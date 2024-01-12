@@ -13,88 +13,77 @@ language_status: "official"
 # Aufnahms- und Eignungsprüfungen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40223819","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40259435","since":"2024-01-12","amended_by":"BGBl. II Nr. 9/2024"} -->
 
 **1. ABSCHNITT**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
-§ 1. Diese Verordnung gilt für die an öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten berufsbildenden mittleren und höheren Schulen, allgemeinbildenden höheren Schulen, Schulen für Berufstätige sowie an den Sonderformen der Mittelschule und der allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen oder sportlichen Ausbildung durchzuführenden Aufnahms- und Eignungsprüfungen.
+§ 1. Diese Verordnung gilt für die an öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten berufsbildenden mittleren und höheren Schulen, allgemeinbildenden höheren Schulen, Schulen für Berufstätige sowie an den Sonderformen der Mittelschule und der allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen, der sportlichen oder der englischsprachigen Ausbildung durchzuführenden Aufnahms- und Eignungsprüfungen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40192734","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40259436","since":"2024-01-12","amended_by":"BGBl. II Nr. 9/2024"} -->
 
 **Zweck der Aufnahms- und Eignungsprüfung**
-§ 2. Die Aufnahms- und Eignungsprüfung dient der Feststellung, ob der Aufnahmsbewerber die Eignung für die betreffende Schule (§ 1) aufweist. Die geistige Eignung ist nach den §§ 4 bis 13, 15 bis 19, 21 bis 28, 30 bis 38 und 40 bis 44, die körperliche Eignung nach den §§ 14a und 46 bis 50 und die Eignung in künstlerischer Hinsicht nach § 20 festzustellen.
+§ 2. Die Aufnahms- und Eignungsprüfung dient der Feststellung, ob die Aufnahmsbewerberin oder der Aufnahmsbewerber die Eignung für die betreffende Schule (§ 1) aufweist. Die geistige Eignung ist nach den §§ 4 bis 13, 15 bis 19, 21 bis 28, 30 bis 38, 40 bis 44 und 52 bis 54, die körperliche Eignung nach den §§ 46 bis 50 und die Eignung in künstlerischer Hinsicht nach § 20 festzustellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40217215","since":"2019-08-28","amended_by":"BGBl. II Nr. 257/2019"} -->
+<!-- {"label":"§ 4","id":"NOR40259437","since":"2024-01-12","amended_by":"BGBl. II Nr. 9/2024"} -->
 
 **2. ABSCHNITT**
-**Eignungsprüfung an den Bildungsanstalten für Elementarpädagogik, an den Bildungsanstalten für Sozialpädagogik (einschließlich der Kollegs) und an den Fachschulen für pädagogische Assistenzberufe**
+**Eignungsprüfung an den Bildungsanstalten für Elementarpädagogik, an den Bildungsanstalten für Sozialpädagogik (einschließlich der Kollegs), an den Fachschulen für pädagogische Assistenzberufe und für die Aufbaulehrgänge für Elementarpädagogik**
 **Umfang der Eignungsprüfung**
-§ 4. Die Eignungsprüfung an den Bildungsanstalten für Elementarpädagogik, den Bildungsanstalten für Sozialpädagogik, den Kollegs für Elementarpädagogik, den Kollegs für Sozialpädagogik sowie den Fachschulen für pädagogische Assistenzberufe hat eine praktische Prüfung zu umfassen.
+§ 4. Die Eignungsprüfung an den Bildungsanstalten für Elementarpädagogik, den Bildungsanstalten für Sozialpädagogik, den Kollegs für Elementarpädagogik, den Kollegs für Sozialpädagogik, den Fachschulen für pädagogische Assistenzberufe sowie den Aufbaulehrgängen für Elementarpädagogik hat eine praktische Prüfung zu umfassen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40217216","since":"2019-08-28","amended_by":"BGBl. II Nr. 257/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40259438","since":"2024-01-12","amended_by":"BGBl. II Nr. 9/2024"} -->
 
 **Prüfungsgebiete der Eignungsprüfungen**
-§ 5. (1) Als Eignungsprüfung ist eine praktische Prüfung abzulegen. Die praktische Prüfung ist an jener Schule abzulegen, an welcher die Aufnahme angestrebt wird, und dient der Feststellung, ob die Aufnahmswerberin oder der Aufnahmsbewerber für die Anforderungen der zu vermittelnden berufsspezifischen Ausbildungsinhalte hinsichtlich
-- 1. der musikalischen Bildbarkeit, insbesondere der Fähigkeit zum Erfassen und Nachvollziehen von Rhythmen und Melodien sowie der Voraussetzung für die Erlernung der im Lehrplan vorgesehenen Instrumente,
-- 2. der Fähigkeit zu schöpferischem Gestalten,
-- 3. der körperlichen Gewandtheit und Belastbarkeit sowie
-- 4. der Kontakt- und Kommunikationsfähigkeit
-geeignet ist. Die Arbeitszeit darf insgesamt vier Stunden nicht überschreiten.
+§ 5. (1) Als Eignungsprüfung ist eine praktische Prüfung abzulegen. Die praktische Prüfung ist an jener Schule abzulegen, an welcher die Aufnahme angestrebt wird, und dient der Feststellung, ob die Aufnahmsbewerberin oder der Aufnahmsbewerber für die Anforderungen der zu vermittelnden berufsspezifischen Ausbildungsinhalte hinsichtlich der Kontakt- und Kommunikationsfähigkeit geeignet ist. Die Arbeitszeit ist zwischen zwei und vier Stunden anzusetzen.
 (2) Die Termine für die praktische Prüfung werden nach den organisatorischen Erfordernissen des Aufnahmsverfahrens durch die zuständige Schulbehörde gemäß § 9 der Aufnahmsverfahrensverordnung, BGBl. II Nr. 317/2006, festgelegt.
-(3) Die in Abs. 1 Z 1 bis 4 genannten Anforderungen gelten entsprechend für die Eignungsprüfung an Fachschulen für pädagogische Assistenzberufe unter Berücksichtigung der für diese Schulform notwendigen Eignung.
+(3) Die in Abs. 1 genannten Anforderungen gelten entsprechend für die Eignungsprüfung an Fachschulen für pädagogische Assistenzberufe unter Berücksichtigung der für diese Schulform notwendigen Eignung.
+(4) Die in Abs. 1 genannten Anforderungen werden jedenfalls durch den positiven Abschluss der Fachschule für pädagogische Assistenzberufe gemäß § 63b des Schulorganisationsgesetzes – SchOG, BGBl. Nr. 242/1962, erfüllt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12119896","since":"1975-06-05"} -->
+<!-- {"label":"§ 8","id":"NOR40259439","since":"2024-01-12","amended_by":"BGBl. II Nr. 9/2024"} -->
 
 **Auswahl der Aufgabenstellungen**
-§ 8. Die für die einzelnen Prüfungsgebiete fachlich zuständigen Prüfer haben einen Vorschlag für die Aufgabenstellungen auszuarbeiten und diesen dem Schulleiter und den übrigen Prüfern zur Kenntnis zu bringen. Die Aufgabenstellungen sind sodann in einer vom Schulleiter einzuberufenden Konferenz der Prüfer festzusetzen. Die Übergabe der Vorschläge an den Schulleiter und die übrigen Prüfer hat so zeitgerecht vor der Abhaltung der Konferenz zu erfolgen, daß diesen ein angemessener Zeitraum zur Verfügung steht, um sich mit den Vorschlägen vertraut machen zu können.
+§ 8. Die fachlich zuständigen Prüferinnen und Prüfer haben einen Vorschlag für die Aufgabenstellungen auszuarbeiten und diesen der Schulleitung zur Kenntnis zu bringen. Die Aufgabenstellungen sind sodann in einer von der Schulleitung einzuberufenden Konferenz der Prüferinnen und Prüfer festzusetzen. Die Übergabe der Vorschläge an die Schulleitung hat so zeitgerecht vor der Abhaltung der Konferenz zu erfolgen, dass dieser ein angemessener Zeitraum zur Verfügung steht, um sich mit den Vorschlägen vertraut machen zu können.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40192737","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
+<!-- {"label":"§ 10","id":"NOR40259440","since":"2024-01-12","amended_by":"BGBl. II Nr. 9/2024"} -->
 
 **Durchführung der praktischen Prüfung**
 § 10. (Anm.: Abs. 1 aufgehoben durch BGBl. II Nr. 440/2006)
 (2) Der Schulleiter hat die für die ordnungsgemäße Durchführung der praktischen Prüfung notwendigen Vorkehrungen zu treffen.
 (Anm.: Abs. 3 aufgehoben durch Z 8, BGBl. I Nr. 114/2017)
-(4) Im Rahmen der praktischen Prüfung ist die Prüfung mehrerer Prüfungskandidaten, sofern es die Eigenart des Prüfungsgebietes ermöglicht, zulässig.
+(4) Die praktische Prüfung ist in einem Einzel- und einem Gruppensetting von bis zu zwei Prüferinnen und Prüfern durchzuführen.
 (5) Bedient sich ein Prüfungskandidat bei der Lösung einer Aufgabe unerlaubter Hilfsmittel oder Hilfen, ist die betreffende Aufgabe nicht zu beurteilen und eine neue Aufgabe zu stellen.
 (6) Die dem Prüfungskandidaten im Rahmen der praktischen Prüfung gestellten Aufgaben sind im Prüfungsprotokoll zu vermerken.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40192738","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
+<!-- {"label":"§ 12","id":"NOR40259441","since":"2024-01-12","amended_by":"BGBl. II Nr. 9/2024"} -->
 
 **Beurteilung der Leistungen bei der Eignungsprüfung**
-§ 12. (1) Die Leistungen der Prüfungskandidatin oder des Prüfungskandidaten bei der praktischen Eignungsprüfung sind bei jedem Prüfungsteil gemäß § 5 Abs. 1 Z 1 bis 4 von der Prüferin oder dem Prüfer zu beurteilen (Einzelbeurteilungen). Grundlage der Beurteilung der Leistungen sind die von der Prüfungskandidatin oder dem Prüfungskandidaten bei der Lösung der Aufgabe erwiesene Kenntnis des Prüfungsgebietes und Eigenständigkeit im Denken. Im Übrigen sind die Bestimmungen des § 11 Abs. 2 und 5 bis 9, des § 12 Abs. 1 Z 4 sowie der §§ 13 und 14 der Leistungsbeurteilungsverordnung, BGBl. Nr. 371/1974, anzuwenden.
+§ 12. (1) Die Leistungen der Prüfungskandidatin oder des Prüfungskandidaten bei der praktischen Eignungsprüfung gemäß § 5 Abs. 1 sind von den Prüferinnen und Prüfern gemäß § 10 Abs. 4 gemeinsam zu beurteilen. Grundlage der Beurteilung der Leistungen sind die von der Prüfungskandidatin oder dem Prüfungskandidaten bei der Lösung der Aufgabe erwiesenen Kompetenzen und Eigenständigkeit im Denken. Im Übrigen sind die Bestimmungen des § 11 Abs. 2 und 5 bis 9, des § 12 Abs. 1 Z 4 sowie der §§ 13 und 14 der Leistungsbeurteilungsverordnung, BGBl. Nr. 371/1974, anzuwenden.
 (2) Auf Grund der Prüfungsergebnisse nach Abs. 1 ist unter Berücksichtigung der bisherigen Schulleistungen in einer Konferenz der Prüfer unter dem Vorsitz des Schulleiters mit unbedingter Mehrheit der abgegebenen Stimmen festzusetzen, ob der Prüfungskandidat die Prüfung „bestanden“ oder wegen mangelnder Eignung „nicht bestanden“ hat (Gesamtbeurteilung). Bei Stimmengleichheit entscheidet der Schulleiter.
 (Anm.: Abs. 3 aufgehoben durch Z 11, BGBl. I Nr. 114/2017)
-(4) Die von der Konferenz der Prüfer (Abs. 2) festgesetzte Gesamtbeurteilung der Leistungen des Prüfungskandidaten ist diesem bekannt zu geben. Hat der Prüfungskandidat die Prüfung bestanden und wird er in die Schule aufgenommen, ist ihm die Gesamtbeurteilung zugleich mit der Aufnahme durch Anschlag an der Amtstafel der Schule oder in anderer geeigneter Weise bekannt zu geben. Hat der Prüfungskandidat die Prüfung nicht bestanden oder zwar bestanden, kann aber wegen Platzmangels oder mangels körperlicher Eignung nicht in die Schule aufgenommen werden, sind ihm die Einzelbeurteilungen sowie die Gesamtbeurteilung zugleich mit der Ablehnung der Aufnahme auf sein Verlangen schriftlich bekannt zu geben.
-(5) Die Einzelbeurteilungen (Abs. 1) und die Gesamtbeurteilung (Abs. 2) sind in das Prüfungsprotokoll aufzunehmen. Das Prüfungsprotokoll ist vom Vorsitzenden und von allen Prüfern zu unterfertigen.
+(4) Die von der Konferenz der Prüfer (Abs. 2) festgesetzte Gesamtbeurteilung der Leistungen des Prüfungskandidaten ist diesem bekannt zu geben. Hat der Prüfungskandidat die Prüfung bestanden und wird er in die Schule aufgenommen, ist ihm die Gesamtbeurteilung zugleich mit der Aufnahme durch Anschlag an der Amtstafel der Schule oder in anderer geeigneter Weise bekannt zu geben. Hat die Prüfungskandidatin oder der Prüfungskandidat die Prüfung nicht bestanden oder zwar bestanden, kann aber wegen Platzmangels nicht in die Schule aufgenommen werden, ist ihr bzw. ihm die Gesamtbeurteilung zugleich mit der Ablehnung der Aufnahme auf ihr bzw. sein Verlangen schriftlich bekannt zu geben.
+(5) Die Gesamtbeurteilung (Abs. 2) ist in das Prüfungsprotokoll aufzunehmen. Das Prüfungsprotokoll ist von der Vorsitzenden bzw. vom Vorsitzenden und von allen Prüferinnen und Prüfern zu unterfertigen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40192739","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
+<!-- {"label":"§ 13","id":"NOR40259442","since":"2024-01-12","amended_by":"BGBl. II Nr. 9/2024"} -->
 
 **Verhinderung und Rücktritt des Prüfungskandidaten**
 § 13. (Anm.: Abs. 1 aufgehoben durch Z 12, BGBl. I Nr. 114/2017)
-(2) Ist eine Prüfungskandidatin oder ein Prüfungskandidat an der Ablegung der praktischen Prüfung oder eines Prüfungsteils der praktischen Prüfung verhindert, so darf sie oder er die praktische Prüfung oder den betreffenden Prüfungsteil in dem auf den Wegfall des Verhinderungsgrundes nächstfolgenden Prüfungstermin mit neuer Aufgabenstellung nachholen. Bereits erfolgte Einzelbeurteilungen (§ 12 Abs. 1) behalten hiebei ihre Gültigkeit. Ist eine Prüfungskandidatin oder ein Prüfungskandidat jedoch nur vorübergehend verhindert, ist ihr oder ihm nach Möglichkeit Gelegenheit zur Fortsetzung der praktischen Prüfung, erforderlichenfalls unter neuer Aufgabenstellung, zu geben.
-(3) Abs. 2 erster und zweiter Satz ist sinngemäß auf jene Fälle anzuwenden, in denen die Prüfungskandidatin oder der Prüfungskandidat von der praktischen Prüfung oder von einem Prüfungsteil der praktischen Prüfung zurücktritt. Nach Entgegennahme der Aufgabenstellung ist der Rücktritt nicht mehr zulässig; die Prüfung bzw. der betreffende Prüfungsteil ist zu beurteilen.
+(2) Ist eine Prüfungskandidatin oder ein Prüfungskandidat an der Ablegung der praktischen Prüfung verhindert, so darf sie oder er die praktische Prüfung in dem auf den Wegfall des Verhinderungsgrundes nächstfolgenden Prüfungstermin mit neuer Aufgabenstellung nachholen. Ist eine Prüfungskandidatin oder ein Prüfungskandidat jedoch nur vorübergehend verhindert, ist ihr oder ihm nach Möglichkeit Gelegenheit zur Fortsetzung der praktischen Prüfung, erforderlichenfalls unter neuer Aufgabenstellung, zu geben.
+(3) Abs. 2 erster und zweiter Satz ist sinngemäß auf jene Fälle anzuwenden, in denen die Prüfungskandidatin oder der Prüfungskandidat von der praktischen Prüfung zurücktritt. Nach Entgegennahme der Aufgabenstellung ist der Rücktritt nicht mehr zulässig; die Prüfung ist zu beurteilen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12119902","since":"1976-06-05"} -->
+<!-- {"label":"§ 14","id":"NOR40259443","since":"2024-01-12","amended_by":"BGBl. II Nr. 9/2024"} -->
 
 **Zeugnis**
-§ 14. (1) Kann der Aufnahmsbewerber wegen Platzmangels nicht in die Schule aufgenommen werden, ist ihm auf sein Verlangen über die Einzelbeurteilungen durch die Prüfer und die Gesamtbeurteilung ein Zeugnis auszustellen.
+§ 14. (1) Kann die Aufnahmsbewerberin oder der Aufnahmsbewerber wegen Platzmangels nicht in die Schule aufgenommen werden, ist ihr bzw. ihm auf ihr bzw. sein Verlangen über die Gesamtbeurteilung ein Zeugnis auszustellen.
 (2) Das Zeugnisformular für das Zeugnis über die Eignungsprüfung ist entsprechend der einen Bestandteil dieser Verordnung bildenden Anlage 1 zu gestalten.
-
-## § 14a
-<!-- {"label":"§ 14a","id":"NOR40192740","since":"2017-04-21"} -->
-
-**Feststellung der körperlichen Eignung im Rahmen der Eignungsprüfung**
-§ 14a. (1) Zur Feststellung der körperlichen Eignung des Aufnahmsbewerbers ist im Rahmen der Eignungsprüfung eine schulärztliche Untersuchung durchzuführen, in deren Rahmen auch eine Aussage über den Grad etwaiger Sprachfehler und deren Behebbarkeit zu treffen ist. Hilfsbefunde von Fachärzten bzw. von Diplomierten Logopäden können eingeholt werden. Bei unbehebbaren Sprachfehlern ist die körperliche Eignung nicht gegeben.
-(2) Sofern die Feststellung gemäß Abs. 1 ergibt, daß der Aufnahmsbewerber körperlich nicht geeignet ist, ist ihm dies zugleich mit der Bekanntgabe der Gesamtbeurteilung (§ 12 Abs. 4) schriftlich mitzuteilen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40140170","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
@@ -118,10 +107,10 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 (2) Die Aufgaben für die schriftliche und die mündliche Prüfung gemäß Abs. 1 sind für die berufsbildenden mittleren Schulen sowie berufsbildenden höheren Schulen dem Lehrstoff der 4. Klasse der Mittelschule zu entnehmen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40192741","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
+<!-- {"label":"§ 17","id":"NOR40259444","since":"2024-01-12","amended_by":"BGBl. II Nr. 9/2024"} -->
 
 **Auswahl der Aufgabenstellungen**
-§ 17. Auf die Auswahl der Aufgabenstellungen ist § 8 anzuwenden.
+§ 17. Die für die einzelnen Prüfungsgebiete fachlich zuständigen Prüfer haben einen Vorschlag für die Aufgabenstellungen auszuarbeiten und diesen dem Schulleiter und den übrigen Prüfern zur Kenntnis zu bringen. Die Aufgabenstellungen sind sodann in einer vom Schulleiter einzuberufenden Konferenz der Prüfer festzusetzen. Die Übergabe der Vorschläge an den Schulleiter und die übrigen Prüfer hat so zeitgerecht vor der Abhaltung der Konferenz zu erfolgen, dass diesen ein angemessener Zeitraum zur Verfügung steht, um sich mit den Vorschlägen vertraut machen zu können.
 
 ## § 17a
 <!-- {"label":"§ 17a","id":"NOR40192758","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
@@ -267,10 +256,10 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 (3) Die Aufgaben für die schriftliche und die mündliche Prüfung gemäß Abs. 1 sowie die Aufgaben der mündlichen Prüfung gemäß Abs. 2 sind dem Lehrstoff der 4. Klasse der Mittelschule zu entnehmen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12119920","since":"1978-04-14","amended_by":"BGBl. Nr. 170/1978"} -->
+<!-- {"label":"§ 32","id":"NOR40259445","since":"2024-01-12","amended_by":"BGBl. II Nr. 9/2024"} -->
 
 **Auswahl der Aufgabenstellungen**
-§ 32. Auf die Auswahl der Aufgabenstellungen findet § 8 Anwendung.
+§ 32. Die für die einzelnen Prüfungsgebiete fachlich zuständigen Prüfer haben einen Vorschlag für die Aufgabenstellungen auszuarbeiten und diesen dem Schulleiter und den übrigen Prüfern zur Kenntnis zu bringen. Die Aufgabenstellungen sind sodann in einer vom Schulleiter einzuberufenden Konferenz der Prüfer festzusetzen. Die Übergabe der Vorschläge an den Schulleiter und die übrigen Prüfer hat so zeitgerecht vor der Abhaltung der Konferenz zu erfolgen, dass diesen ein angemessener Zeitraum zur Verfügung steht, um sich mit den Vorschlägen vertraut machen zu können.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40192748","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
@@ -338,12 +327,15 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 (2) Die Eignungsprüfung für die Aufnahme in eine Sonderform der allgemeinbildenden höheren Schule für Studierende der Musik wird durch den Nachweis der bestandenen Aufnahmsprüfung an der Hochschule für Musik und darstellende Kunst oder an dem Konservatorium mit Öffentlichkeitsrecht ersetzt, an der/dem der Aufnahmsbewerber einen Vorbereitungs- oder Ausbildungslehrgang besucht.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12119930","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
+<!-- {"label":"§ 42","id":"NOR40259446","since":"2024-01-12","amended_by":"BGBl. II Nr. 9/2024"} -->
 
 **Umfang der Eignungsprüfung**
 § 42. (1) Die Eignungsprüfung umfaßt eine praktische Prüfung.
 (2) Die praktische Prüfung für den musikalischen Schwerpunktbereich soll ein Bild von der Fähigkeit des Aufnahmsbewerbers zum Erfassen und Nachvollziehen von Rhythmen, Melodien und einfachen Akkorden ergeben. Vorhandene instrumentale Fertigkeiten des Prüfungskandidaten können dabei mit herangezogen werden.
 (3) Die praktische Prüfung für den bildnerischen Schwerpunktbereich soll ein Bild von den Fähigkeiten des Aufnahmsbewerbers zum Anwenden einfacher graphischer und/oder malerischer Techniken ergeben. Dabei kann die Eignung auch durch das Darstellen einer gezeigten Vorlage aus dem Gedächtnis oder durch Ergänzungsaufgaben mit Strichtests überprüft werden.
+(3a) Die praktische Prüfung für den Schwerpunktbereich Tanz soll ein Bild von den Fähigkeiten der Aufnahmsbewerberin und des Aufnahmsbewerbers ergeben. Die Aufnahmsbewerberinnen und Aufnahmsbewerber zeigen ihre Eignung, ihr Talent, ihr Interesse und ihr Leistungspotenzial in den Bereichen Rhythmus, Bewegungskreativität und tänzerische Bewegungskapazität.
+(3b) Die praktische Prüfung für den Schwerpunktbereich Darstellendes Spiel soll ein Bild von den Fähigkeiten der Aufnahmsbewerberin und des Aufnahmsbewerbers geben, sich individuell und in Gemeinschaft in diverse Rollen und Situationen zu versetzen und diese mit Fantasie auszufüllen. Nach Maßgabe des in der Altersstufe Erwartbaren werden körperliche, stimmliche und emotionale Potenziale einbezogen.
+(3c) Die praktische Prüfung für den Schwerpunktbereich Kreatives Schreiben soll ein Bild von den Fähigkeiten der Aufnahmsbewerberin und des Aufnahmsbewerbers in den Bereichen sprachliche Kreativität, sprachliches Ausdrucksvermögen und Ideenreichtum ergeben. Nicht berücksichtigt werden Rechtschreibleistung und grammatikalische Kenntnisse, vielmehr wird die Eignung anhand einer Aufgabe überprüft, die fantasievolles Erzählen anregt.
 (4) Zusätzlich zur Eignungsprüfung ist auch für die Sonderform an allgemeinbildenden höheren Schulen eine Aufnahmsprüfung nach den Bestimmungen des 5. Abschnittes bzw. des 6. Abschnittes abzulegen, wenn die Voraussetzungen des § 40 des Schulorganisationsgesetzes nicht gegeben sind.
 
 ## § 43
@@ -443,6 +435,45 @@ Thorax (Cor und Pulmo)
 § 51. (1) Kann ein Aufnahmsbewerber wegen Platzmangels nicht in die Schule aufgenommen werden, ist ihm auf sein Verlangen über die Einzelbeurteilungen durch die Prüfer und die Gesamtbeurteilung ein Zeugnis auszustellen.
 (2) Das Zeugnisformular für das Zeugnis über die Eignungsprüfung ist entsprechend der einen Bestandteil dieser Verordnung bildenden Anlage 1 zu gestalten.
 
+## § 52
+<!-- {"label":"§ 52","id":"NOR40259448","since":"2024-01-12","amended_by":"BGBl. II Nr. 9/2024"} -->
+
+**9. ABSCHNITT**
+**Eignungsprüfung an allgemeinbildenden höheren Schulen und Mittelschulen unter besonderer Berücksichtigung der englischsprachigen Ausbildung**
+**Zweck der Eignungsprüfung**
+§ 52. Die Eignungsprüfung dient der Feststellung, ob die Aufnahmsbewerberin oder der Aufnahmsbewerber die erforderliche Eignung im Hinblick auf die besonderen Aufgaben und Anforderungen der Sonderform unter besonderer Berücksichtigung der englischsprachigen Ausbildung besitzt.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR40259449","since":"2024-01-12","amended_by":"BGBl. II Nr. 9/2024"} -->
+
+**Umfang der Eignungsprüfung**
+§ 53. Die Eignungsprüfung umfasst eine mündliche und schriftliche Prüfung. Diese soll die Eignung der Aufnahmsbewerberin oder des Aufnahmsbewerbers im Hinblick auf die besonderen Herausforderungen einer englischsprachigen Ausbildung feststellen. Die mündliche Prüfung kann in Form von angeleiteten Gruppengesprächen stattfinden. Die schriftliche Prüfung kann entfallen, wenn die Eignung unter Berücksichtigung bisheriger einschlägiger Schulleistungen allein aufgrund einer mündlichen Prüfung festgestellt werden kann.
+
+## § 53a
+<!-- {"label":"§ 53a","id":"NOR40259450","since":"2024-01-12","amended_by":"BGBl. II Nr. 9/2024"} -->
+
+**Durchführung der Eignungsprüfung**
+§ 53a. (1) Die Eignungsprüfung ist so zu gestalten, dass die persönliche Eignung der Prüfungskandidatin oder des Prüfungskandidaten im Hinblick auf die Sprachkompetenz festgestellt werden kann. Auf die Durchführung der schriftlichen Prüfung finden die Bestimmungen des § 17a Anwendung.
+(2) Die Schulleitung hat die für die ordnungsgemäße Durchführung der Eignungsprüfung notwendigen Vorkehrungen unter Einbeziehung einer fachlich geeigneten Lehrperson zu treffen; dabei ist auf die Anzahl der Prüfungskandidatinnen und Prüfungskandidaten Bedacht zu nehmen.
+(3) Über die erbrachten Prüfungsleistungen ist von der Prüferin bzw. vom Prüfer ein Prüfungsprotokoll zu führen.
+(4) Tritt während der Prüfung ein unvorhergesehenes Ereignis ein, das die körperliche Sicherheit oder die Gesundheit der Prüfungskandidatinnen und Prüfungskandidaten gefährdet oder den ordnungsgemäßen Ablauf der Prüfung schwerwiegend beeinträchtigt, so ist die Prüfung unverzüglich abzubrechen. In diesem Falle ist die Prüfung nach Möglichkeit im selben Prüfungstermin mit neuer Aufgabenstellung nochmals durchzuführen.
+
+## § 53b
+<!-- {"label":"§ 53b","id":"NOR40259451","since":"2024-01-12","amended_by":"BGBl. II Nr. 9/2024"} -->
+
+**Beurteilung der Leistungen bei der Eignungsprüfung**
+§ 53b. (1) Die Leistungen der Prüfungskandidatin bzw. des Prüfungskandidaten sind von der Prüferin bzw. vom Prüfer zu beurteilen (Einzelbeurteilung). Grundlage der Beurteilung der Leistungen sind die von der Prüfungskandidatin bzw. vom Prüfungskandidaten bei der Lösung der Aufgaben erwiesenen Fähigkeiten im Hinblick auf die Eignung für die besonderen Anforderungen der Schule. Im Übrigen sind die Bestimmungen des § 11 Abs. 2 und 5 bis 8, des § 12 Abs. 1 Z 2 und 3 sowie des § 14 der Leistungsbeurteilungsverordnung anzuwenden.
+(2) Auf Grund der Prüfungsergebnisse nach Abs. 1 ist unter Berücksichtigung allfälliger einschlägiger bisheriger Schulleistungen in einer Konferenz der Prüferinnen und Prüfer unter dem Vorsitz der Schulleitung mit unbedingter Mehrheit der abgegebenen Stimmen festzusetzen, ob die Prüfungskandidatin bzw. der Prüfungskandidat die Eignungsprüfung „bestanden“ oder wegen mangelnder Eignung „nicht bestanden“ hat (Gesamtbeurteilung). Zur Festsetzung der Gesamtbeurteilung sind die von der Prüfungskandidatin bzw. vom Prüfungskandidaten erbrachten Leistungen zu Beginn der Konferenz allen Prüferinnen und Prüfern und der Vorsitzenden bzw. dem Vorsitzenden zugänglich zu machen.
+(3) Die von der Konferenz der Prüferinnen und Prüfer (Abs. 2) festgesetzte Gesamtbeurteilung der Leistungen der Prüfungskandidatin bzw. des Prüfungskandidaten ist dieser bzw. diesem bekanntzugeben. Hat die Prüfungskandidatin bzw. der Prüfungskandidat die Prüfung bestanden und wird sie bzw. er in die Schule aufgenommen, ist ihr bzw. ihm die Gesamtbeurteilung zugleich mit der Aufnahme in die Schule durch Anschlag an der Amtstafel oder in anderer geeigneter Weise bekanntzugeben. Hat die Prüfungskandidatin bzw. der Prüfungskandidat die Prüfung nicht bestanden oder zwar bestanden, kann aber wegen Platzmangels nicht aufgenommen werden, ist die Gesamtbeurteilung zugleich mit der Ablehnung der Aufnahme der Aufnahmsbewerberin bzw. dem Aufnahmsbewerber schriftlich bekanntzugeben.
+(4) Die Einzelbeurteilungen (Abs. 1) und die Gesamtbeurteilung (Abs. 2) sowie die erfolgte Aufnahme oder Ablehnung sind in das Prüfungsprotokoll aufzunehmen. Das Prüfungsprotokoll ist von der Vorsitzenden bzw. vom Vorsitzenden und allen Prüferinnen und Prüfern zu unterfertigen.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR40259452","since":"2024-01-12","amended_by":"BGBl. II Nr. 9/2024"} -->
+
+**Zeugnis**
+§ 54. (1) Kann eine Aufnahmsbewerberin bzw. ein Aufnahmsbewerber wegen Platzmangels nicht in die Schule aufgenommen werden, so ist ihr bzw. ihm auf Verlangen ein Zeugnis über die Einzelbeurteilungen und die Gesamtbeurteilung auszustellen.
+(2) Das Zeugnisformular für das Zeugnis über die Eignungsprüfung ist entsprechend der einen Bestandteil dieser Verordnung bildenden Anlage 1 zu gestalten.
+
 ## § 54a
 <!-- {"label":"§ 54a","id":"NOR40192760","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
 
@@ -452,7 +483,7 @@ Thorax (Cor und Pulmo)
 (2) Soweit in dieser Verordnung auf Bestimmungen anderer Verordnungen verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40223818","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
+<!-- {"label":"§ 55","id":"NOR40259447","since":"2024-01-12","amended_by":"BGBl. II Nr. 9/2024"} -->
 
 **Inkrafttreten**
 § 55. (1) Diese Verordnung tritt mit dem dem Tag ihrer Kundmachung folgenden Tag in Kraft.
@@ -466,6 +497,7 @@ Thorax (Cor und Pulmo)
 (9) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 264/2020 treten wie folgt in Kraft:
 - 1. § 1 (in der Fassung der Z 1), die Überschrift des 7. Abschnitts (in der Fassung der Z 6), die Überschrift des 8. Abschnitts (in der Fassung der Z 8) sowie der Klammerausdruck in der Überschrift des 8. Abschnitts (in der Fassung der Z 10) treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 1 (in der Fassung der Z 2), § 16 Abs. 2, § 31 Abs. 3, die Überschrift des 7. Abschnitts (in der Fassung der Z 5), die Überschrift des 8. Abschnitts (in der Fassung der Z 7) sowie der Klammerausdruck in der Überschrift des 8. Abschnitts (in der Fassung der Z 9) treten mit 1. September 2020 in Kraft.
+(10) § 1, § 2, die Überschrift des 2. Abschnitts, § 4, § 5 Abs. 1, 3 und 4, § 8, § 10 Abs. 4, § 12 Abs. 1, 4 und 5, § 13 Abs. 2 und 3, § 14 Abs. 1, § 17, § 32, § 42 Abs. 3a, 3b und 3c, der 9. Abschnitt samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 9/2024 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt § 14a samt Überschrift außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40192756","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
