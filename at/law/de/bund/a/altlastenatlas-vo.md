@@ -117,7 +117,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 1.12.2020 |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40254016","since":"2023-08-01","amended_by":"BGBl. II Nr. 221/2023"} -->
+<!-- {"label":"Anl. 2","id":"NOR40258406","since":"2024-01-15","amended_by":"BGBl. II Nr. 406/2023"} -->
 
 **Anhang 2**
 | Kärnten |
@@ -337,12 +337,11 @@ language_status: "official"
 | Prioritätenklasse: | gesichert |
 | Datum der Prioritätenklassifizierung: | 1.5.2013 |
 | ALTLAST K26: Holzimprägnierung Leitgeb |
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Völkermarkt Eberndorf Kühnsdorf (76108) .327, 624/1, 627, 628/2, 629/4, 629/5, 630, 631 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Völkermarkt Eberndorf Kühnsdorf (76108) .327, 624/3, 627, 628/2, 629/1, 1251 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 15.9.2007 |
-| Prioritätenklasse: | 2 |
-| Datum der Prioritätenklassifizierung: | 15.9.2007 |
-| *) Mit der Verordnung BGBl. II Nr. 442/2011 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern .328, 629/3, 1195 und 1196 wurden gestrichen, die Grundstücksnummern 624/1 und 629/5 wurden ergänzt. |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 15.1.2024 |
 | ALTLAST K27: Katz Klumpp |
 | Bezirk: | Villach-Land |
 | Gemeinde: | Finkenstein am Faaker See |
@@ -405,9 +404,24 @@ language_status: "official"
 | Datum der Altlastausweisung: | 1.8.2023 |
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 1.8.2023 |
+| ALTLAST K35: Deponie Sittenberg |
+| Bezirk: | Sankt Veit an der Glan |
+| Gemeinde: | Klein St. Paul |
+| Katastralgemeinde: | Sittenberg (74130) |
+| Grundstücksnummern: | 101/1, 102/1 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 15.1.2024 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 15.1.2024 |
+| ALTLAST K36: Betriebsdeponie Wietersdorfer Zementwerke |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Sankt Veit an der Glan Klein St. Paul Wieting (74133) 338/3, 353/1, 355 |
+| Art der Altlast: | Altablagerungen |
+| Datum der Altlastausweisung: | 15.1.2024 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 15.1.2024 |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40254017","since":"2023-08-01","amended_by":"BGBl. II Nr. 221/2023"} -->
+<!-- {"label":"Anl. 3","id":"NOR40258407","since":"2024-01-15","amended_by":"BGBl. II Nr. 406/2023"} -->
 
 **Anhang 3**
 | Niederösterreich |
@@ -1001,8 +1015,8 @@ language_status: "official"
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Lilienfeld Hainfeld Hainfeld (19009) 282/4 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 1.5.2013 |
-| Prioritätenklasse: | 3 |
-| Datum der Prioritätenklassifizierung: | 1.5.2013 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 15.1.2024 |
 | ALTLAST N73: Holzimprägnierung Rütgers Gerasdorf |
 | Bezirk*): Gemeinde: Katastralgemeinde: Grundstücksnummern: | Korneuburg Gerasdorf bei Wien (32404) Kapellerfeld (01709) 744/3 |
 | Art der Altlast: | Altstandort |
@@ -1215,9 +1229,15 @@ language_status: "official"
 | Datum der Altlastausweisung: | 1.8.2023 |
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 1.8.2023 |
+| ALTLAST N100: Deponie Zirkelweg |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Bruck an der Leitha Schwechat Schwechat (05220) 336/2, 344, 364/25 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 15.1.2024 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 15.1.2024 |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40248796","since":"2022-12-15","amended_by":"BGBl. II Nr. 447/2022"} -->
+<!-- {"label":"Anl. 4","id":"NOR40258408","since":"2024-01-15","amended_by":"BGBl. II Nr. 406/2023"} -->
 
 **Anhang 4**
 | Oberösterreich |
@@ -1859,12 +1879,11 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 10.4.2009 |
 | *) Mit der Verordnung BGBl. II Nr. 132/2018 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 664/7, 688/5 wurden ergänzt und die Grundstücksnummern 664/5, 886, 928 gestrichen. |
 | ALTLAST O76: Kokerei Linz |
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Linz Linz St. Peter (45208) 146/12, 147/4, 148/7, 179/1, 324/4, 366, 1063/3, 1063/4 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Linz Linz St. Peter (45208) 146/12, 147/4, 148/7, 179/1, 324/4, 366, 1063/3, 1063/4 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 15.10.2009 |
-| Prioritätenklasse: | 1 |
-| Datum der Prioritätenklassifizierung: | 15.10.2009 |
-| *) Mit der Verordnung BGBl. II Nr. 132/2018 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 148/7 wurde ergänzt. |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 15.1.2024 |
 | ALTLAST O77: Altreifen- und Altgummilager Ohlsdorf |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Gmunden Ohlsdorf Ohlsdorf (42147) 532/8, 1621, 1623, 1625, 1626, 1628 |
 | Art der Altlast: | Altstandort |
@@ -2125,7 +2144,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 15.12.2022 |
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40254018","since":"2023-08-01","amended_by":"BGBl. II Nr. 221/2023"} -->
+<!-- {"label":"Anl. 6","id":"NOR40258409","since":"2024-01-15","amended_by":"BGBl. II Nr. 406/2023"} -->
 
 **Anhang 6**
 | Steiermark |
@@ -2378,6 +2397,12 @@ language_status: "official"
 | Datum der Altlastausweisung: | 1.8.2023 |
 | Prioritätenklasse: | 2 |
 | Datum der Prioritätenklassifizierung: | 1.8.2023 |
+| ALTLAST ST35: Halde Pyrit- und Kupferkiesbergbau Walchen |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Liezen Öblarn Sonnberg (67212) 1127/1, 1248/2 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 15.1.2024 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 15.1.2024 |
 
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"NOR40228001","since":"2020-12-01","amended_by":"BGBl. II Nr. 534/2020"} -->
@@ -2505,10 +2530,10 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 1.7.2017 |
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40238206","since":"2021-10-15","amended_by":"BGBl. II Nr. 428/2021"} -->
+<!-- {"label":"Anl. 8","id":"NOR40258410","since":"2024-01-15","amended_by":"BGBl. II Nr. 406/2023"} -->
 
 **Anhang 8**
-**Vorarlberg**
+| Vorarlberg |
 | ALTLAST V1: Chemische Fabrik Eberle |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Bregenz Hard Hard (91110) 2130, 2134, 2509, 2586/1 |
 | Art der Altlast: | Altstandort |
@@ -2551,6 +2576,12 @@ language_status: "official"
 | Datum der Altlastausweisung: | 15.10.2021 |
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 15.10.2021 |
+| ALTLAST V8 : Verzinkerei Zimmermann |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Dornbirn Dornbirn Dornbirn (92001) 8832/5, 8866, .1954, .3762 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.1.2024 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 15.1.2024 |
 
 ## Anl. 9
 <!-- {"label":"Anl. 9","id":"NOR40248798","since":"2022-12-15","amended_by":"BGBl. II Nr. 447/2022"} -->
