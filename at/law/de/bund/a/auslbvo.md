@@ -13,7 +13,7 @@ language_status: "official"
 # Ausländerbeschäftigungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40253387","since":"2023-06-13","amended_by":"BGBl. II Nr. 176/2023"} -->
+<!-- {"label":"§ 1","id":"NOR40259569","since":"2024-01-17","amended_by":"BGBl. II Nr. 13/2024"} -->
 
 § 1. Vom Geltungsbereich des Ausländerbeschäftigungsgesetzes sind ausgenommen:
 - 1. das ausländische Personal des auf Grund eines Übereinkommens zwischen den Vereinten Nationen und der Österreichischen Bundesregierung errichteten Europäischen Zentrums für Ausbildung und Forschung auf dem Gebiet der sozialen Wohlfahrt (BGBl. Nr. 31/1982) hinsichtlich seiner wissenschaftlichen, pädagogischen, kulturellen und sozialen Tätigkeiten im Rahmen dieses Zentrums;
@@ -21,7 +21,10 @@ language_status: "official"
 - 3. Ausländer hinsichtlich ihrer Tätigkeit als Austauschlehrer und Sprachassistenten an Unterrichtsanstalten und Universitäten im Rahmen zwischenstaatlicher Abkommen und Austauschprogramme;
 - 4. Ausländer hinsichtlich ihrer technischen Tätigkeiten im Rahmen zwischenstaatlicher Abkommen über den Luftverkehr;
 - 5. ausländische Studenten oder Absolventen im Rahmen eines auf Gegenseitigkeit beruhenden Austauschprogrammes, sofern der Austausch über Vereine, bei denen entweder eine österreichische Hochschule Mitglied ist oder welche in Zusammenarbeit mit einer österreichischen Hochschule tätig sind, abgewickelt wird;
-- 6. Ausländerinnen und Ausländer, die über ein Aufenthaltsrecht nach dem Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005 verfügen und in Österreich eine Ausbildung in einem Pflegeassistenzberuf oder im gehobenen Dienst für Gesundheits- und Krankenpflege nach den Bestimmungen des Bundesgesetzes über Gesundheits- und Krankenpflegeberufe – GuKG, BGBl. I Nr. 108/1997 erfolgreich absolviert haben und nach dem GuKG zur Berufsausübung berechtigt sind;
+- 6. Ausländerinnen und Ausländer, die über ein Aufenthaltsrecht nach dem Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen und in Österreich
+  - a) eine Ausbildung in einem Pflegeassistenzberuf oder im gehobenen Dienst für Gesundheits- und Krankenpflege nach den Bestimmungen des Bundesgesetzes über Gesundheits- und Krankenpflegeberufe – GuKG, BGBl. I Nr. 108/1997, oder
+  - b) eine Ausbildung in einem Sozialbetreuungsberuf im Sinne der Vereinbarung gemäß Artikel 15a B-VG zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, BGBl. I Nr. 55/2005, einschließlich der Ausbildungen an Höheren Lehranstalten für Pflege und Sozialbetreuung (§§ 83 oder 84 Schulorganisationsgesetz- SchOG, BGBl. Nr. 242/1962) oder an Fachschulen für Sozialberufe bzw. an Fachschulen für Sozialberufe mit Pflegevorbereitung (§§ 63 oder 63a SchOG)
+absolviert haben und zur Berufsausübung berechtigt sind;
 - 7. Ausländer hinsichtlich ihrer Lehr- oder Forschungstätigkeit an Einrichtungen zur Durchführung von Fachhochschul-Studiengängen gemäß dem Bundesgesetz über Fachhochschul-Studiengänge, BGBl. Nr. 340/1993;
 - 8. Ausländer hinsichtlich ihrer militärfachlichen Tätigkeit an einer Dienststelle des Bundesministeriums für Landesverteidigung;
 - 9. Ausländer hinsichtlich ihrer wissenschaftlichen oder pädagogischen Tätigkeit oder im Rahmen ihrer Ausbildung an der Diplomatischen Akademie und an der Sicherheitsakademie (§ 10a SPG);
@@ -34,7 +37,7 @@ language_status: "official"
 - 16. AusländerInnen, die seit mindestens drei Monaten zum Asylverfahren zugelassen sind, hinsichtlich der Erbringung von einfachen haushaltstypischen Dienstleistungen in Privathaushalten gemäß § 1 Abs. 1 des Dienstleistungsscheckgesetzes (DLSG), BGBl. I Nr. 45/2005.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40253388","since":"2023-06-13","amended_by":"BGBl. II Nr. 176/2023"} -->
+<!-- {"label":"§ 2","id":"NOR40259570","since":"2024-01-17","amended_by":"BGBl. II Nr. 13/2024"} -->
 
 § 2. (1) Diese Verordnung tritt mit 1. Oktober 1990 in Kraft.
 (2) § 1 Z 4, 7 und 8 in der Fassung der Verordnung BGBl. Nr. 729/1993 treten mit 1. November 1993 in Kraft.
@@ -47,3 +50,4 @@ language_status: "official"
 (9) § 1 Z 2, 12, 13, und 14 in der Fassung der Verordnung BGBl. II Nr. 263/2019 tritt mit 1. September 2019 in Kraft.
 (10) § 1 Z 6 und 12 in der Fassung der Verordnung BGBl. II Nr. 325/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (11) § 1 Z 2, 13, und 14 in der Fassung der Verordnung BGBl. II Nr. 176/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(12) § 1 Z 6 in der Fassung der Verordnung BGBl. II Nr. 13/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
