@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Gesundheitsfondsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40028408","since":"2024-01-01","amended_by":"LGBl. Nr. 61/2025"} -->
+<!-- {"label":"§ 1","id":"LBG40026112","since":"2024-01-17","amended_by":"LGBl. Nr. 1/2024"} -->
 
 **1. Hauptstück**
 **Krankenanstaltenfinanzierung und weitere Aufgaben nach den Vereinbarungen gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens sowie Zielsteuerung-Gesundheit**
@@ -104,7 +104,7 @@ Organe des Burgenländischen Gesundheitsfonds sind:
 Der Burgenländische Gesundheitsfonds wird nach Außen durch die oder den Vorsitzenden der Gesundheitsplattform vertreten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40028414","since":"2024-01-01","amended_by":"LGBl. Nr. 61/2025"} -->
+<!-- {"label":"§ 9","id":"LBG40026113","since":"2024-01-17","amended_by":"LGBl. Nr. 1/2024"} -->
 
 **§ 9**
 **Zusammensetzung der Gesundheitsplattform**
@@ -263,7 +263,7 @@ Der Bund verfügt über ein Vetorecht gegen Beschlüsse, die gegen geltendes Rec
 (3) In der Landes-Zielsteuerungskommission erfolgt eine wechselseitige und rechtzeitige Information und Konsultation über Festlegungen zu wesentlichen operativen und finanziellen Angelegenheiten der Leistungserbringung im Gesundheitswesen von Land und Sozialversicherung.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40028421","since":"2024-01-01","amended_by":"LGBl. Nr. 61/2025"} -->
+<!-- {"label":"§ 16","id":"LBG40026114","since":"2024-01-17","amended_by":"LGBl. Nr. 1/2024"} -->
 
 **§ 16**
 **Präsidium**
@@ -321,12 +321,15 @@ Die Geschäftsstelle hat der Bundesgesundheitsagentur zu übermitteln:
 Die Geschäftsstelle hat die Sozialversicherung laufend über die festgelegten vorläufigen und endgültigen Punktewerte im Bereich der leistungsorientierten Krankenanstaltenfinanzierung zu informieren.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"LBG40025384","since":"2023-03-08","amended_by":"LGBl. Nr. 15/2023"} -->
+<!-- {"label":"§ 21a","id":"LBG40026115","since":"2024-01-17","amended_by":"LGBl. Nr. 1/2024"} -->
 
-§ 21a
+**§ 21a**
 **Datenverarbeitung durch den Burgenländischen Gesundheitsfonds**
-(1) Der Burgenländische Gesundheitsfonds ist als Verantwortlicher gemäß Art. 4 Z 7 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, ermächtigt, zu Zwecken der Erstellung der regionalen Strukturpläne Gesundheit und der Qualitätssicherung einschließlich der Sicherstellung der Angelegenheiten der Zielsteuerung-Gesundheit auf Landesebene gemäß Art. 9 der Vereinbarungen gemäß Art. 15a B-VG Zielsteuerung-Gesundheit jene personenbezogenen Daten aus der Ärzteliste und der Ausbildungsstellenverwaltung gemäß § 27a Abs. 2 und 3 ÄrzteG 1998, BGBl. I Nr. 169/1998, in der Fassung des Gesetzes BGBl. I Nr. 172/2021, zu verarbeiten, die die Österreichische Ärztekammer gemäß § 27a ÄrzteG 1998 über standardisierte elektronische Schnittstellen zur Verfügung zu stellen hat.
-(2) Eine Ärztin oder einen Arzt betreffende personenbezogene Daten gemäß Abs. 1 sind zu löschen, sofern diese für die verfolgten Zwecke nicht mehr erforderlich sind, spätestens jedoch nach der Streichung dieser Ärztin oder dieses Arztes aus der Ärzteliste gemäß § 59 Abs. 3 ÄrzteG 1998, BGBl. I Nr. 169/1998, in der Fassung des Gesetzes BGBl. I Nr. 172/2021.
+(1) Der Burgenländische Gesundheitsfonds ist als Verantwortlicher gemäß Art. 4 Z 7 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021 S. 35, ermächtigt, zu Zwecken der Erstellung der regionalen Strukturpläne Gesundheit und der Qualitätssicherung einschließlich der Sicherstellung der Angelegenheiten der Zielsteuerung-Gesundheit auf Landesebene gemäß Art. 9 der Vereinbarungen gemäß Art. 15a B-VG Zielsteuerung-Gesundheit jene personenbezogenen Daten
+- 1. aus der Ärzteliste und der Ausbildungsstellenverwaltung gemäß § 27a Abs. 2 und 3 ÄrzteG 1998, BGBl. I Nr. 169/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2023, die die Österreichische Ärztekammer gemäß § 27a ÄrzteG 1998 über standardisierte elektronische Schnittstellen zur Verfügung zu stellen hat, sowie
+- 2. aus der Zahnärzteliste gemäß § 11a Abs. 2 ZÄG, BGBl. I Nr. 126/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 201/2022, die die Österreichische Zahnärztekammer gemäß § 11a ZÄG über standardisierte elektronische Schnittstellen zur Verfügung zu stellen hat,
+zu verarbeiten.
+(2) Personenbezogene Daten gemäß Abs. 1 Z 1 und 2 sind zu löschen, sofern diese für die verfolgten Zwecke nicht mehr erforderlich sind; im Fall des Abs. 1 Z 1 spätestens nach der Streichung dieser Ärztin oder dieses Arztes aus der Ärzteliste gemäß § 59 Abs. 3 ÄrzteG 1998, im Fall des Abs. 1 Z 2 spätestens nach Streichung dieser oder dieses Angehörigen des zahnärztlichen Berufs oder des Dentistenberufs aus der Zahnärzteliste gemäß § 45 Abs. 2 ZÄG.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG40028423","since":"2024-01-01","amended_by":"LGBl. Nr. 61/2025"} -->
