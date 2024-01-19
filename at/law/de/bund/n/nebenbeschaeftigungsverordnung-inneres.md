@@ -65,8 +65,9 @@ language_status: "official"
 § 6. Verweisungen in dieser Verordnung auf Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40180587","since":"2016-05-01"} -->
+<!-- {"label":"§ 7","id":"NOR40259645","since":"2024-01-19","amended_by":"BGBl. II Nr. 16/2024"} -->
 
 **Inkrafttreten**
 § 7. (1) Die Verordnung tritt mit 1. Mai 2016 in Kraft.
 (2) Die §§ 1 bis 4 gelten auch für solche Nebenbeschäftigungen, die vor Ablauf des 30. April 2016 gemeldet wurden.
+(3) Die §§ 3 und 4 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 16/2024 treten sechs Monate nach Ablauf des Tages der Kundmachung in Kraft.
