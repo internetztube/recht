@@ -24,6 +24,19 @@ Die in der allgemeinen Gebührenklasse zur Verrechnung gelangenden LKFGebühren 
 | Klinik Oberwart | 2,00 Euro |
 | Krankenhaus der Barmherzigen Brüder Eisenstadt GmbH | 2,00 Euro |
 
+## § 2
+<!-- {"label":"§ 2","id":"LBG40026431","since":"2024-02-01"} -->
+
+**§ 2**
+**Sonderklassezuschlag**
+In der Sonderklasse wird zum Ersatz des erhöhten Betriebsaufwandes ein Zuschlag zur LKF-Gebühr verrechnet. Dieser beträgt unter Berücksichtigung der Bestimmungen des GSBG pro Pflegetag:
+| Einbettzimmer | Mehrbettzimmer |
+| Klinik Güssing | 210,50 Euro | 135,20 Euro |
+| Klinik Kittsee | 210,50 Euro | 135,20 Euro |
+| Klinik Oberpullendorf | 210,50 Euro | 135,20 Euro |
+| Klinik Oberwart | 220,00 Euro | 143,40 Euro |
+| Krankenhaus der Barmherzigen Brüder Eisenstadt GmbH | 220,00 Euro | 143,40 Euro |
+
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40026432","since":"2024-01-01"} -->
 
