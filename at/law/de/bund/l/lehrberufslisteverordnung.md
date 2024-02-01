@@ -43,7 +43,7 @@ language_status: "official"
 (11) Die Anlage 1 in der Fassung der Z 1 und 7 der Verordnung BGBl. II Nr. 383/2023 tritt mit 1. Jänner 2024 in Kraft; die Anlagen 1 und 2 in der Fassung der Z 2 bis 6 sowie 8 und 9 der Verordnung BGBl. II Nr. 383/2023 treten mit 1. Februar 2024 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40257705","since":"2024-01-01","amended_by":"BGBl. II Nr. 383/2023"} -->
+<!-- {"label":"Anl. 1","id":"NOR40257707","since":"2024-02-01","amended_by":"BGBl. II Nr. 383/2023"} -->
 
 **Anlage 1 (Lehrberufsliste zu § 1)**
 | Lehrberuf | Lehrzeit in Jahren | Verwandter Lehrberuf | Anrechnung der Lehrzeit auf den verwandten Lehrberuf |
@@ -2418,7 +2418,7 @@ language_status: "official"
 | Zimmerei | 1. 2. 3. | voll voll voll |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40252382","since":"2023-05-01","amended_by":"BGBl. II Nr. 112/2023"} -->
+<!-- {"label":"Anl. 2","id":"NOR40257706","since":"2024-02-01","amended_by":"BGBl. II Nr. 383/2023"} -->
 
 **Anlage 2 (zu § 2)**
 **Ersatz von Lehrabschlussprüfungen**
@@ -2488,6 +2488,8 @@ language_status: "official"
 | Karosseriebautechnik | Lackiertechnik |
 | Karosseriebautechnik | Spengler/Spenglerin |
 | Konstrukteur/Konstrukteurin | Technischer Zeichner/Technische Zeichnerin |
+| Kosmetik (Kosmetologie) / Fußpflege (Podologie) | Fußpflege (Podologie) |
+| Kosmetik (Kosmetologie) / Fußpflege (Podologie) | Kosmetik (Kosmetologie) |
 | Kunststofftechnologie | Kunststoffverfahrenstechnik |
 | Medizinproduktekaufmann/Medizinproduktekauffrau | Einzelhandel – alle Schwerpunkte |
 | Metalltechnik | Metallbearbeitung |
