@@ -5172,12 +5172,6 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 - 2. den selbstständigen Vertragsambulatorien für Labormedizin und den Vertragsfachärztinnen/Vertragsfachärzten für Labordiagnostik für die laboranalytische Auswertung eines PCR-Tests inklusive des verwendeten Materials und die dazugehörige Dokumentation
 jeweils ein pauschales Honorar in Höhe von 25 Euro zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Sozialversicherungsanstalt die ausgewiesenen tatsächlichen Kosten für diese Honorare aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 
-## § 380c
-<!-- {"label":"§ 380c","id":"NOR40253576","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
-
-**Honorar für die Abgabe von COVID-19-Heilmitteln**
-§ 380c. Die Sozialversicherungsanstalt hat den öffentlichen Apotheken und ärztlichen Hausapotheken für die Abgabe eines vom Bund zur Verfügung gestellten und finanzierten Heilmittels zur Behandlung von COVID-19 ein pauschales Honorar in Höhe von 15 Euro zu bezahlen. Abweichend von § 30b Abs. 1 Z 4 drittletzter Satz ASVG bedarf die Verschreibung eines solchen Heilmittels nicht der ärztlichen Bewilligung des chef- und kontrollärztlichen Dienstes.
-
 ## § 381
 <!-- {"label":"§ 381","id":"NOR40226692","since":"2020-10-01","amended_by":"BGBl. I Nr. 105/2020"} -->
 
