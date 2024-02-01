@@ -92,7 +92,7 @@ erteilt werden.
 (4) Auf den Erwerb und Besitz von Suchtgift durch Ärzte, Zahnärzte, Tierärzte, Dentisten, Krankenanstalten, sonstige Einrichtungen, die über ein Arzneimitteldepot verfügen (§ 9 Abs. 1 Suchtmittelgesetz) sowie Personen, an die es von einer Apotheke auf Grund ärztlicher oder zahnärztlicher Verschreibung abgegeben worden ist, ist § 2 Abs. 1 nicht anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40259414","since":"2024-01-01","amended_by":"BGBl. II Nr. 440/2023"} -->
+<!-- {"label":"§ 8","id":"NOR40260175","since":"2024-02-01","amended_by":"BGBl. II Nr. 30/2024"} -->
 
 **Dokumentation**
 § 8. (1) Erzeuger von Suchtgift einschließlich Zubereitungen aus Suchtgift sind verpflichtet, gesonderte Vormerkungen über Suchtgift einschließlich der Zubereitungen zu führen. Diese haben zu umfassen
@@ -109,7 +109,7 @@ erteilt werden.
 - 1. alle Angaben gemäß Abs. 1 Z 1 und 4 bis 7,
 - 2. jeden Bezug im Inland samt Datum sowie Bezugsquelle,
 - 3. jeden Bezug aus dem Ausland samt Datum sowie Bezugsquelle.
-(4) Über die Eignung der jeweiligen Vormerkungen gemäß Abs. 1 bis 3 entscheidet die Bundesministerium für Gesundheit. Kopien der Belege über abgegebene Suchtgiftmengen sind auf Verlangen dem Bundesministerium für Gesundheit, Familie und Jugend zu übersenden.
+(4) Über die Eignung der jeweiligen Vormerkungen gemäß Abs. 1 bis 3 entscheidet die Bundesministerin/der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz. Kopien der Belege über abgegebene Suchtgiftmengen sind auf Verlangen dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz zu übersenden.
 (5) Ärztinnen/Ärzte, Zahnärztinnen/Zahnärzte, Dentistinnen/Dentisten und Tierärztinnen/Tierärzte, die Suchtgift bei der Ausübung ihres Berufes benötigen, die Krankenanstalten, die Einrichtungen stationärer Pflege und Betreuung und die veterinärmedizinischen Kliniken und Anstalten, ferner die im § 6 Abs. 1 genannten Institute und Anstalten sowie die organisierten Notarztdienste haben über Bezug und Verwendung von Suchtgift der Anhänge I, II, IV und V dieser Verordnung derart genaue Vormerkungen zu führen, dass sie den Behörden über Verlangen Auskünfte hierüber erteilen können.
 (6) Die Vormerkungen, die auch automationsunterstützt geführt werden können, sind samt Belegen nach Zeitabschnitten geordnet drei Jahre lang aufzubewahren. Den mit der Überwachung betrauten Amtsorganen ist der Zugang zu den Betriebsstätten und Lagerstätten zu ermöglichen. Auf Verlangen sind den Amtsorganen die Vormerkungen vorzuweisen oder der Behörde zu übersenden.
 
@@ -134,7 +134,7 @@ erteilt werden.
 (4) Das Bundesamt für Sicherheit im Gesundheitswesen hat dem Bundesministerium für Gesundheit bis längstens 10. Juni jeden Jahres die zur Berichterstattung über Suchtgifte an den Kontrollrat der Vereinten Nationen erforderlichen statistischen Daten vorzulegen. § 8 Abs. 2a ist anzuwenden.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40103151","since":"2008-12-20","amended_by":"BGBl. II Nr. 480/2008"} -->
+<!-- {"label":"§ 10a","id":"NOR40260176","since":"2024-02-01","amended_by":"BGBl. II Nr. 30/2024"} -->
 
 **Anbau von Pflanzen der Gattung Cannabis zwecks Gewinnung von Suchtgift für die Herstellung von Arzneimitteln**
 § 10a. (1) Die gemäß § 6a des Suchtmittelgesetzes zum Anbau von Cannabispflanzen zwecks Gewinnung von Suchtgift für die Herstellung von Arzneimitteln sowie damit verbundene wissenschaftliche Zwecke berechtigte Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH hat die mit dem Anbau der Cannabispflanzen im Zusammenhang stehenden Vorgänge durch Führung von Vormerkungen zu dokumentieren. Die Vormerkungen haben zu umfassen
@@ -142,7 +142,7 @@ erteilt werden.
 - 2. jeden Bezug von Cannabissamen oder -pflanzen im Inland, geordnet nach Sorten, samt Datum sowie Bezugsquelle,
 - 3. Ort und Zeit des Anbaus von Cannabispflanzen, geordnet nach Sorten und Mengen; als Anbau gilt jede Art der An- und Aufzucht, der Vermehrung sowie der Inkulturhaltung;
 - 4. die Lage und Größe der Kulturflächen, auf denen der Anbau der Cannabispflanzen erfolgt, geordnet nach Cannabissorten,
-- 5. die Lage und Größe der Fläche, auf der die Lagerung der Cannabispflanzen oder des daraus gewonnen Cannabis erfolgt,
+- 5. die Lage und Größe der Fläche, auf der die Lagerung der Cannabispflanzen oder des daraus gewonnenen Cannabis erfolgt,
 - 6. jede Abgabe von Cannabispflanzen oder von aus den Cannabispflanzen gewonnenem Cannabis, geordnet nach Sorten, sowie das Datum der Abgabe, die abgegebene Menge und den Abnehmer,
 - 7. die im Zuge des Anbaus im jeweiligen Vegetationszyklus oder nach dem Ernten und der Trocknung entsorgte Menge an Ernteresten, letalen Pflanzen, Rückschnittsverlusten sowie an Cannabis,
 - 8. den Bestand an Cannabispflanzen am Ende jedes Vegetationszyklus, geordnet nach Sorten,
@@ -158,10 +158,10 @@ erteilt werden.
 § 11. Auf allen Packungen, in denen Suchtgift in den Verkehr gebracht wird, ist der Suchtgiftinhalt entweder in Hundertteilen (Prozenten) oder in der darin enthaltenen Gewichtsmenge, berechnet auf die Base des Suchtgiftes, anzugeben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40103152","since":"2008-12-20","amended_by":"BGBl. II Nr. 480/2008"} -->
+<!-- {"label":"§ 12","id":"NOR40260177","since":"2024-02-01","amended_by":"BGBl. II Nr. 30/2024"} -->
 
 **Suchtgiftbezug durch Ärzte, Zahnärzte, Dentisten und Tierärzte**
-§ 12. Ärzte und Zahnärzte, Dentisten und Tierärzte dürfen Suchtgift für ihre Hausapotheke und für ihren Praxisbedarf nur aus inländischen öffentlichen Apotheken beziehen.
+§ 12. Ärzte und Zahnärzte, Dentisten und Tierärzte dürfen Suchtgift für ihre Hausapotheke und für ihren Berufsbedarf nur aus inländischen öffentlichen Apotheken beziehen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40103153","since":"2008-12-20","amended_by":"BGBl. II Nr. 480/2008"} -->
@@ -228,10 +228,10 @@ erteilt werden.
 (4) Erweisen sich in besonders schweren Fällen die im Abs. 1 angeführten Mengen für ein Tier als unzureichend, so ist die Verschreibung vom Tierarzt durch den Vermerk „praescriptio indicata“ zu kennzeichnen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40259416","since":"2024-01-01","amended_by":"BGBl. II Nr. 440/2023"} -->
+<!-- {"label":"§ 17","id":"NOR40260178","since":"2024-02-01","amended_by":"BGBl. II Nr. 30/2024"} -->
 
-§ 17. (1) Arzneimittel, die Suchtgift enthalten, dürfen nur für eine Patientin/einen Patienten, für ein krankes Tier, für den Bedarf in einer Praxis oder in einer Krankenanstalt, für die Arzneimittelbevorratung in einer Einrichtung stationärer Pflege und Betreuung gemäß den für Einrichtungen stationärer Pflege und Betreuung geltenden Bestimmungen sowie für den Bedarf einer ärztlichen oder tierärztlichen Hausapotheke verschrieben werden.
-(2) Jede ärztliche, zahnärztliche oder tierärztliche Verschreibung von Suchtgift unterliegt den besonderen Formvorschriften der §§ 18 bis 22. Bei Verschreibung von Suchtgift für den Bedarf einer Krankensanstalt, der durch eine Anstaltsapotheke desselben Rechtsträgers gedeckt wird, sowie bei Verschreibung von Suchtgift für den Bedarf von Stationen innerhalb einer Krankenanstalt kann anstelle des Formblattes gemäß § 18 Abs. 1 auch ein anderes geeignetes Formblatt verwendet werden; von der Kennzeichnung als Suchtgiftverschreibung durch Aufkleben der Suchtgiftvignette kann abgesehen werden.
+§ 17. (1) Arzneimittel, die Suchtgift enthalten, dürfen nur für eine Patientin/einen Patienten, für ein krankes Tier, für den Bedarf in einer Praxis, in einer Krankenanstalt, in einer Einrichtung der Hospiz- und Palliativversorgung oder im Rahmen der mobilen Palliativversorgung im Sinne des Hospiz- und Palliativfondsgesetzes (HosPalFG), BGBl. I Nr. 29/2022, für die Arzneimittelbevorratung in einer Einrichtung stationärer Pflege und Betreuung gemäß den für Einrichtungen stationärer Pflege und Betreuung geltenden Bestimmungen sowie für den Bedarf einer ärztlichen oder tierärztlichen Hausapotheke verschrieben werden.
+(2) Jede ärztliche, zahnärztliche oder tierärztliche Verschreibung von Suchtgift unterliegt den besonderen Formvorschriften der §§ 18 bis 22. Bei Verschreibung von Suchtgift für den Bedarf einer Krankenanstalt, der durch eine Anstaltsapotheke desselben Rechtsträgers gedeckt wird, sowie bei Verschreibung von Suchtgift für den Bedarf von Stationen innerhalb einer Krankenanstalt kann anstelle des Formblattes gemäß § 18 Abs. 1 auch ein anderes geeignetes Formblatt verwendet werden; von der Kennzeichnung als Suchtgiftverschreibung durch Aufkleben der Suchtgiftvignette kann abgesehen werden.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40250732","since":"2023-07-01","amended_by":"BGBl. II Nr. 23/2023"} -->
@@ -242,11 +242,11 @@ erteilt werden.
 (3) Die Verordnung des Suchtgiftes ist von der/dem verschreibenden Ärztin/Arzt, Zahnärztin/Zahnarzt oder Tierärztin/Tierarzt, die Abgabe des Suchtgiftes von der Apotheke zu dokumentieren. Die Dokumentation hat in geeigneter Form zu erfolgen und die in § 19 Abs. 1 Z 1 bis 6 angeführten Angaben zu enthalten. Sofern bei der Verschreibung eine Suchtgiftvignette verwendet wurde, hat die Dokumentation auch die fortlaufende Alphanummerierung der auf der Verordnung aufgebrachten Suchtgiftvignette zu enthalten. Die Dokumentation ist drei Jahre, nach dem Ausstellungsdatum des Rezeptes geordnet, aufzubewahren und auf Verlangen den Behörden zu übersenden oder vorzulegen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40259417","since":"2024-01-01","amended_by":"BGBl. II Nr. 440/2023"} -->
+<!-- {"label":"§ 19","id":"NOR40260179","since":"2024-02-01","amended_by":"BGBl. II Nr. 30/2024"} -->
 
 § 19. (1) Die Suchtgiftverschreibung ist, sofern sie nicht automationsunterstützt ausgefertigt wird, mit Kugelschreiber auszufertigen, und hat folgende Angaben zu enthalten:
 - 1. den Namen und Berufssitz oder Dienstort – bei Wohnsitzärztinnen/-ärzten den Wohnsitz – der Ärztin/des Arztes, der Zahnärztin/des Zahnarztes oder der Tierärztin/des Tierarztes (Stampiglie);
-- 2. den Namen und die Anschrift der Patientin/des Patienten, der Tierhalterin/des Tierhalters oder der Krankenanstalt oder einer behördlichen Aufsicht oder Kontrolle unterliegenden Einrichtung stationärer Pflege und Betreuung, für die das Arzneimittel bestimmt ist; bei Verschreibung für eine Patientin/einen Patienten auch deren/dessen Geburtsjahr; bei Verschreibung für den Praxisbedarf den Vermerk „pro ordinatione“;
+- 2. den Namen und die Anschrift der Patientin/des Patienten, der Tierhalterin/des Tierhalters, der Krankenanstalt oder einer behördlichen Aufsicht oder Kontrolle unterliegenden Einrichtung stationärer Pflege und Betreuung, für die das Arzneimittel bestimmt ist; bei Verschreibung für eine Patientin/einen Patienten auch deren/dessen Geburtsjahr; bei Verschreibung für den Praxisbedarf den Vermerk „pro ordinatione”; bei Verschreibung für den Berufsbedarf in einer Einrichtung der Hospiz- und Palliativversorgung oder im Rahmen der mobilen Palliativversorgung den Vermerk „pro institutione“;
 - 3. die Bezeichnung des verordneten Arzneimittels;
 - 4. die Darreichungsform, Menge und Stärke des verordneten Arzneimittels; die Menge des enthaltenen Suchtgiftes ist ziffernmäßig und wörtlich so anzugeben, dass die verschriebene Suchtgiftmenge eindeutig ersichtlich ist; bei Arzneispezialitäten ist deren Handelsbezeichnung, die Packungsgröße und die Anzahl der verschriebenen Packungen wörtlich anzugeben; in Verschreibungen von Zubereitungen des Anhanges III dieser Verordnung sowie bei automationsunterstützt ausgefertigten Suchtgiftverschreibungen sind die wörtlichen Angaben nicht erforderlich;
 - 5. bei Verschreibungen für eine Patientin/einen Patienten oder ein krankes Tier eine genaue Gebrauchsanweisung; im Falle der Verschreibung einer Depotformulierung gegebenenfalls den Vermerk „ad manus medici“;
@@ -605,7 +605,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (2) Erzeuger und Arzneimittelgroßhändler, denen für das Jahr 1997 eine Bewilligung gemäß § 2 der Suchtgiftverordnung, BGBl. Nr. 390/1979, erteilt worden ist, haben dem Bundesministerium für Arbeit, Gesundheit und Soziales bis 31. Jänner 1998 in dreifacher Ausfertigung Nachweisungen über den Verkehr mit Suchtgift sowie die Erzeugung, Verarbeitung oder Umwandlung von Suchtgift im Jahr 1997 gemäß § 6 der Verordnung BGBl. Nr. 390/1979 vorzulegen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40259418","since":"2024-01-01","amended_by":"BGBl. II Nr. 440/2023"} -->
+<!-- {"label":"§ 35","id":"NOR40260180","since":"2024-02-01","amended_by":"BGBl. II Nr. 30/2024"} -->
 
 § 35. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung BGBl. Nr. 390/1979, zuletzt geändert durch die Verordnung BGBl. II Nr. 177/1997, außer Kraft.
@@ -629,6 +629,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (20) § 18 Abs. 1 dritter Satz, Abs. 1a und Abs. 3 sowie § 19 Abs. 1 Z 7 erster Teilsatz in der Fassung der Verordnung BGBl. II Nr. 23/2023 treten mit 1. Juli 2023 in Kraft. Die Anhänge I.1.b., IV.1. und V.2. in der Fassung der Verordnung BGBl. II Nr. 23/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (21) § 21 Abs. 2a und § 23e Abs. 7 in der Fassung der Verordnung BGBl. II Nr. 209/2023 treten mit 1. Juli 2023 in Kraft. § 21 Abs. 2a und § 23e Abs. 7 zweiter und dritter Satz treten mit Ablauf des 31. Dezember 2024 außer Kraft.
 (22) § 7 Abs. 2e, § 8 Abs. 5, § 9 Abs. 1, § 17 Abs. 1 und § 19 Abs. 1 Z 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 440/2023 treten mit 1. Jänner 2024 in Kraft.
+(23) Die §§ 8 Abs. 4, 10a Abs. 1 Z 5, 12, 17 Abs. 1 und 2 sowie 19 Abs. 1 Z 2 in der Fassung der Verordnung BGBl. II Nr. 30/2024 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40250735","since":"2023-01-28","amended_by":"BGBl. II Nr. 23/2023"} -->
