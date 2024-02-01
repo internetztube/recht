@@ -3133,12 +3133,6 @@ Anm. 1: Art. 4 Z 2 BGBl. I Nr. 28/2021 lautet: „…der Ausdruck „31. Dezembe
 - 2. den selbstständigen Vertragsambulatorien für Labormedizin und den Vertragsfachärztinnen/Vertragsfachärzten für Labordiagnostik für die laboranalytische Auswertung eines PCRTests inklusive des verwendeten Materials und die dazugehörige Dokumentation
 jeweils ein pauschales Honorar in Höhe von 25 Euro zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Versicherungsanstalt die ausgewiesenen tatsächlichen Kosten für diese Honorare aus dem COVID19-Krisenbewältigungsfonds zu ersetzen.
 
-## § 261c
-<!-- {"label":"§ 261c","id":"NOR40260648","since":"2024-01-01","amended_by":"BGBl. I Nr. 19/2024"} -->
-
-**Honorar für die Abgabe von COVID19-Heilmitteln**
-§ 261c. Die Versicherungsanstalt hat den öffentlichen Apotheken und ärztlichen Hausapotheken für die Abgabe eines vom Bund zur Verfügung gestellten und finanzierten Heilmittels zur Behandlung von COVID19 ein pauschales Honorar in Höhe von 15 Euro zu bezahlen. Abweichend von § 30b Abs. 1 Z 4 drittletzter Satz ASVG bedarf die Verschreibung eines solchen Heilmittels nicht der ärztlichen Bewilligung des chef- und kontrollärztlichen Dienstes.
-
 ## § 262
 <!-- {"label":"§ 262","id":"NOR40226700","since":"2020-10-01","amended_by":"BGBl. I Nr. 105/2020"} -->
 
