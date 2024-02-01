@@ -931,10 +931,12 @@ language_status: "official"
 | Waffen- und Munitionshändler/Waffen- und Munitionshändlerin | 1. | voll |
 | Friedhofs- und Ziergärtner/Friedhofs- und Ziergärtnerin | 3 | Florist/Floristin | 1. 2. | voll ½ |
 | Garten- und Grünflächengestaltung | 1. 2. | voll voll |
-| Friseur (Stylist)/Friseurin (Stylistin) | 3 | Kosmetiker/Kosmetikerin | 1. | voll |
+| Friseur (Stylist)/Friseurin (Stylistin) | 3 | Kosmetik (Kosmetologie) | 1. | voll |
+| Kosmetik (Kosmetologie) / Fußpflege (Podologie) | 1. | voll |
 | Maskenbildner/Maskenbildnerin | 1. | voll |
-| Fußpfleger/Fußpflegerin | 2 | Masseur/Masseurin | 1. | voll |
-| Kosmetiker/Kosmetikerin | 1. | voll |
+| Fußpflege (Podologie) | 3 | Kosmetik (Kosmetologie) | 1. 2. | voll voll |
+| Masseur / Masseurin | 1. | voll |
+| Kosmetik (Kosmetologie) / Fußpflege (Podologie) | 1. 2. 3. | voll voll voll |
 | Garten- und Grünflächengestaltung | 3 | Florist/Floristin | 1. 2. | voll 1/3 |
 | Forsttechnik | 1. | voll |
 | Friedhofs- und Ziergärtner/Friedhofs- und Ziergärtnerin | 1. 2. | voll voll |
@@ -1482,9 +1484,14 @@ language_status: "official"
 | Verpackungstechnik | 1. | voll |
 | Waagenhersteller/Waagenherstellerin | 1. | voll |
 | Werkstofftechnik | 1. | voll |
-| Kosmetiker/ Kosmetikerin | 2 | Friseur (Stylist)/Friseurin (Stylistin) | 1. | voll |
-| Fußpfleger/Fußpflegerin | 1. | voll |
-| Masseur/Masseurin | 1. | voll |
+| Kosmetik (Kosmetologie) | 3 | Fußpflege (Podologie) | 1. 2. | voll voll |
+| Friseur (Stylist) / Friseurin (Stylistin) | 1. | voll |
+| Masseur / Masseurin | 1. | voll |
+| Kosmetik (Kosmetologie) / Fußpflege (Podologie) | 1. 2. 3. | voll voll voll |
+| Kosmetik (Kosmetologie) / Fußpflege (Podologie) | 4 | Fußpflege (Podologie) | 1. 2. 3. | voll voll voll |
+| Friseur (Stylist) / Friseurin (Stylistin) | 1. | voll |
+| Kosmetik (Kosmetologie) | 1. 2. 3. | voll voll voll |
+| Masseur / Masseurin | 1. | voll |
 | Kraftfahrzeugtechnik | 3,5 bzw. 4 | Berufskraftfahrer/ Berufskraftfahrerin | 1. | voll |
 | Elektronik | 1. | voll |
 | Fahrradmechatronik | 1. | voll |
@@ -1559,8 +1566,9 @@ language_status: "official"
 | Tapezierer und Dekorateur/Tapeziererin und Dekorateurin | 1. | voll |
 | Vergolden und Staffieren | 1. | voll |
 | Maskenbildner/ Maskenbildnerin (Ausbildungsversuch) | 3 | Friseur (Stylist)/Friseurin (Stylistin) | 1. | voll |
-| Masseur/Masseurin | 3 | Fußpfleger/Fußpflegerin | 1. | voll |
-| Kosmetiker/Kosmetikerin | 1. | voll |
+| Masseur / Masseurin | 3 | Fußpflege (Podologie) | 1. | voll |
+| Kosmetik (Kosmetologie) | 1. | voll |
+| Kosmetik (Kosmetologie) / Fußpflege (Podologie) | 1. | voll |
 | Mechatronik | 3,5 bzw. 4 | Elektronik | 1. | voll |
 | Elektrotechnik | 1. 2. | voll voll |
 | Fahrradmechatronik | 1. | voll |
@@ -2211,7 +2219,7 @@ language_status: "official"
 | Straßenerhaltungsfachmann/ Straßenerhaltungsfachfrau | 1. | voll |
 | Tiefbau | 1. 2. 3. | voll voll voll |
 | Transportbetontechnik | 1. | voll |
-| Tierärztliche Ordinationsassistenz (Ausbildungsversuch) | 3 | Bürokaufmann/Bürokauffrau | 1. | voll |
+| Tierärztliche Ordinationsassistenz | 3 | Bürokaufmann/Bürokauffrau | 1. | voll |
 | Tierpfleger/Tierpflegerin | 1. | voll |
 | Tierpfleger | 3 | Tierärztliche Ordinationsassistenz | 1. | voll |
 | Tischlerei | 3 | Bootbauer/ Bootbauerin | 1. | voll |
@@ -2389,7 +2397,7 @@ language_status: "official"
 | Konstrukteur/Konstrukteurin (Maschinenbautechnik, Metallbautechnik, Stahlbautechnik, Werkzeugbautechnik) | 1. | voll |
 | Metalltechnik | 1. | voll |
 | Prüftechnik | 1. | voll |
-| Zahnärztliche Fachassistenz (Ausbildungsversuch) | 3 | Bürokaufmann/Bürokauffrau | 1. | voll |
+| Zahnärztliche Fachassistenz | 3 | Bürokaufmann/Bürokauffrau | 1. | voll |
 | Zahntechnik | 1. | voll |
 | Zahntechnische Fachassistenz | 1. | voll |
 | Zahntechnische Fachassistenz | 3 | Zahnärztliche Fachassistenz | 1. | voll |
