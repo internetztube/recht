@@ -321,7 +321,7 @@ Wird die Elektrizität aus dem Netz entnommen, kann diese in vollem Umfang als e
 - 2. Der Inhalt der Nachhaltigkeits-Teilnachweise hat Abs. 6 zu entsprechen. Nachhaltigkeits-Teilnachweise sind nach dem von der Umweltbundesamt GmbH veröffentlichten Muster in elNa auszustellen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40248934","since":"2023-01-01","amended_by":"BGBl. II Nr. 452/2022"} -->
+<!-- {"label":"§ 14","id":"NOR40260205","since":"2024-02-02","amended_by":"BGBl. II Nr. 33/2024"} -->
 
 **Registrierung**
 § 14. (1) Betriebe, die Biokraftstoffe oder Biomethan produzieren und die im Bundesgebiet Nachhaltigkeitsnachweise ausstellen, können sich bei der Umweltbundesamt GmbH registrieren lassen. Die Registrierung erfolgt elektronisch über elNa. Im Rahmen der Registrierung prüft die Umweltbundesamt GmbH für die vom Betrieb eingebrachten definierten Betriebszustände die Erfüllung der Anforderungen des Betriebs zur Ausstellung von Nachhaltigkeitsnachweisen.
@@ -339,7 +339,7 @@ Wird die Elektrizität aus dem Netz entnommen, kann diese in vollem Umfang als e
 (6a) Antragsberechtigte für Strommengen gemäß § 2 Z 37 müssen sich bei der Umweltbundesamt GmbH bis spätestens 31. Jänner des dem Berichtsjahr folgenden Jahres registrieren. Im Rahmen der Registrierung ist nach dem von der Umweltbundesamt GmbH veröffentlichten Muster
 - 1. ein Nachweis über den Betrieb mindestens einer öffentlichen oder halb-öffentlichen Ladestation zu erbringen sowie
 - 2. eine von der Umweltbundesamt GmbH durchzuführende Schulung zu absolvieren, insbesondere bezüglich der zu verwendenden elektronische Vorlage sowie der Verwendung von elNa.
-(7) Eine Zertifizierungsstelle, die von einem in Österreich anerkannten Zertifizierungssystem anerkannt ist und in Österreich Betriebe hinsichtlich der Einhaltung der Anforderungen gemäß den §§ 8, 9, 10, 12 und 13 auditiert, muss sich bei der Umweltbundesamt GmbH registrieren. Voraussetzung für die Registrierung ist der Nachweis einer gültigen Akkreditierung gemäß ÖVE/ÖNORM EN ISO/IEC 17065 „Konformitätsbewertung – Anforderungen an Stellen, die Produkte, Prozesse und Dienstleistungen zertifizieren“ vom 1. Februar 2013 und ÖNORM EN ISO 14065 „Allgemeine Grundsätze und Anforderungen an Validierungs- und Verifizierungsstellen von Umweltinformationen“ vom 15. Februar 2022 sowie ein Nachweis der fachlichen Eignung zur Kontrolle der Nachhaltigkeitsanforderungen gemäß den §§ 8, 9, 10, 12 und 13. Für Zertifizierungsstellen, die bis 31. Dezember 2022 in Österreich Audits gemäß den §§ 8, 9, 10, 12 und 13 durchgeführt haben, hat diese Registrierung bis spätestens 1. Jänner 2024 zu erfolgen.
+(7) Eine Zertifizierungsstelle, die von einem in Österreich anerkannten Zertifizierungssystem anerkannt ist und in Österreich Betriebe hinsichtlich der Einhaltung der Anforderungen gemäß den §§ 8, 9, 10, 12 und 13 auditiert, muss sich bei der Umweltbundesamt GmbH registrieren. Für Zertifizierungsstellen, die bis 31. Dezember 2022 in Österreich Audits gemäß den §§ 8, 9, 10, 12 und 13 durchgeführt haben, hat diese Registrierung bis spätestens 1. Jänner 2024 zu erfolgen.
 (8) Die Umweltbundesamt GmbH hat ein Verzeichnis der registrierten Betriebe, der Antragsberechtigten für Strommengen und der Zertifizierungsstellen zu führen und zu veröffentlichen.
 
 ## § 17
