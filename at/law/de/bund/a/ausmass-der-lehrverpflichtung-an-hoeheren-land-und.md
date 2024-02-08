@@ -13,7 +13,7 @@ language_status: "official"
 # Ausmaß der Lehrverpflichtung an Höheren land- und forstwirtschaftlichen Lehranstalten
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40200860","since":"2018-03-29"} -->
+<!-- {"label":"§ 1","id":"NOR40260283","since":"2024-02-08","amended_by":"BGBl. II Nr. 36/2024"} -->
 
 § 1. Die in der Verordnung der Bundesministerin für Bildung über die Lehrpläne für Höhere land- und forstwirtschaftliche Lehranstalten 2016, BGBl. II Nr. 201/2016, genannten Unterrichtsgegenstände werden, soweit sie nicht in den Anlagen 1 bis 6 des Bundesgesetzes über das Ausmaß der Lehrverpflichtung der Bundeslehrer erfasst sind, in die in den folgenden Anlagen angeführten Lehrverpflichtungsgruppen eingestuft:
 | 1. | Höhere Lehranstalt für Landwirtschaft | (Anlage 1.1) |
@@ -25,15 +25,17 @@ language_status: "official"
 | 7. | Höhere Lehranstalt für Landwirtschaft und Ernährung | (Anlage 1.7) |
 | 8. | Höhere Lehranstalt für Lebensmittel- und Biotechnologie | (Anlage 1.8) |
 | 9. | Höhere Lehranstalt für Umwelt- und Ressourcenmanagement | (Anlage 1.9) |
-| 10. | Dreijähriger Aufbaulehrgang der Höheren Lehranstalt für Landwirtschaft | (Anlage 2.1) |
-| 11. | Dreijähriger Aufbaulehrgang der Höheren Lehranstalt für Forstwirtschaft | (Anlage 2.2) |
-| 12. | Dreijähriger Aufbaulehrgang der Höheren Lehranstalt für Landwirtschaft und Ernährung | (Anlage 2.3) |
+| 10. | Höhere Lehranstalt für Informationstechnologie in der Landwirtschaft | (Anlage 1.10) |
+| 11. | Dreijähriger Aufbaulehrgang der Höheren Lehranstalt für Landwirtschaft | (Anlage 2.1) |
+| 12. | Dreijähriger Aufbaulehrgang der Höheren Lehranstalt für Forstwirtschaft | (Anlage 2.2) |
+| 13. | Dreijähriger Aufbaulehrgang der Höheren Lehranstalt für Landwirtschaft und Ernährung | (Anlage 2.3) |
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40200861","since":"2018-03-29"} -->
+<!-- {"label":"§ 2","id":"NOR40260284","since":"2024-02-08","amended_by":"BGBl. II Nr. 36/2024"} -->
 
 § 2. (1) § 1 Abs. 1 Z 1 bis 9 sowie die Anlagen 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8 und 1.9 treten hinsichtlich des I. Jahrganges und II. Jahrganges mit Ablauf des Tages der Kundmachung und hinsichtlich der weiteren Jahrgänge jeweils mit dem 1. September des Folgeschuljahres jahrgangsweise aufsteigend in Kraft.
 (2) § 1 Abs. 1 Z 10 bis 12 sowie die Anlagen 2.1, 2.2 und 2.3 treten hinsichtlich des I. Jahrganges mit Ablauf des Tages der Kundmachung und hinsichtlich der weiteren Jahrgänge jeweils mit dem 1. September des Folgeschuljahres jahrgangsweise aufsteigend in Kraft.
+(3) § 1 Z 10 bis 13 sowie die Anlagen 1.7, 1.10 und 2.3 in der Fassung der Verordnung BGBl. II Nr. 36/2024 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40200862","since":"2018-03-29"} -->
@@ -408,7 +410,7 @@ ____________________
 8 Vier Wochenstunden wahlweise mit „Zweite lebende Fremdsprache“.
 
 ## Anl. 1.7
-<!-- {"label":"Anl. 1.7","id":"NOR40200869","since":"2018-03-29"} -->
+<!-- {"label":"Anl. 1.7","id":"NOR40260289","since":"2024-02-08","amended_by":"BGBl. II Nr. 36/2024"} -->
 
 **Anlage 1.7**
 **HÖHERE LEHRANSTALT FÜR LANDWIRTSCHAFT UND ERNÄHRUNG**
@@ -449,7 +451,7 @@ ____________________
 | Zweite lebende Fremdsprache | (I) |
 | Computerunterstützte Textverarbeitung | (III) |
 | Qualitätsmanagement | (I) |
-| Psychologie und Philosophie | (I) |
+| Psychologie und Philosophie | (III) |
 | Bewegung und Sport | (IVa) |
 | Unverbindliche Übungen | Lehrverpflichtungsgruppe |
 | Musikerziehung | (IVa) |
@@ -460,12 +462,11 @@ ____________________
 | Englisch | (I) |
 | Angewandte Mathematik | (I) |
 | Betriebswirtschaft und Rechnungswesen | (I) |
-____________________
+__________________
 1 Im II. oder III. Jahrgang mit Übungen in elektronischer Datenverarbeitung im Ausmaß von höchstens einer Wochenstunde von der Gesamtwochenstundenzahl.
 2 Mit Übungen.
-3 Inklusive biologischer Produktion.
-4 Inklusive Übungsfirmen.
-5 Sechs Wochenstunden wahlweise mit „Landwirtschaft und Ernährung – Spezialgebiete“.
+3 Inklusive biologischer Produktion. 4 Inklusive Übungsfirmen.
+5 Sechs Wochenstunden wahlweise mit „Landwirtschaft und Ernährung - Spezialgebiete“.
 6 Sechs Wochenstunden wahlweise mit „Zweite lebende Fremdsprache“.
 
 ## Anl. 1.8
@@ -587,6 +588,66 @@ ____________________
 5 Sechs Wochenstunden wahlweise mit „Umwelt- und Ressourcenmanagement – Spezialgebiete“.
 6 Sechs Wochenstunden wahlweise mit „Zweite lebende Fremdsprache“.
 
+## Anl. 1/10
+<!-- {"label":"Anl. 1/10","id":"NOR40260290","since":"2024-02-08","amended_by":"BGBl. II Nr. 36/2024"} -->
+
+**Anlage 1.10**
+**HÖHERE LEHRANSTALT FÜR INFORMATIONSTECHNOLOGIE IN DER LANDWIRTSCHAFT**
+| Pflichtgegenstände | Lehrverpflichtungsgruppe |
+| 1. | Religion/Ethik | (III) |
+| 2. | Gesellschaft und Recht |
+| 2.1 | Geschichte und Politische Bildung, Recht | (III) |
+| 3. | Sprache und Kommunikation |
+| 3.1 | Deutsch1 | (I) |
+| 3.2 | Englisch | (I) |
+| 4. | Natur- und Formalwissenschaften |
+| 4.1 | Naturwissenschaften2 | II |
+| 4.2 | Angewandte Mathematik | (I) |
+| 4.3 | Angewandte Informatik | (I) |
+| 5. | Informationstechnologie in der Landwirtschaft |
+| 5.1 | Softwareentwicklung | I |
+| 5.2 | Elektrotechnik und Elektronik | I |
+| 5.3 | Agrarische Systemtechnik | I |
+| 5.4 | Agrarische Informationssysteme3 | I |
+| 5.5 | Digitale Agrarprojekte und Projektmanagement | I |
+| 5.6 | Medientechnik | II |
+| 5.7 | Landtechnik | I |
+| 5.8 | Landwirtschaftliche Produktion2 4 | I |
+| 5.9 | Forschung und Innovation | II |
+| 5.10 | Laboratorium | I |
+| 5.11 | Landwirtschaftliches und landtechnisches Praktikum | Va |
+| 6. | Wirtschaft und Unternehmensführung, Personale und soziale Kompetenzen |
+| 6.1 | Wirtschaftsgeografie und Globale Entwicklung, Volkswirtschaft | (III) |
+| 6.2 | Betriebswirtschaft und Rechnungswesen2 5 | (I) |
+| 6.3 | Qualitätsmanagement | (I) |
+| 7. | Bewegung und Sport | (IVa) |
+| Alternative Pflichtgegenstände | Lehrverpflichtungsgruppe |
+| Zweite lebende Fremdsprache6 7 | (I) |
+| Informationstechnologie in der Landwirtschaft – Spezialgebiete8 | I |
+| Freigegenstände | Lehrverpflichtungsgruppe |
+| Konversation in lebenden Fremdsprachen | II |
+| Zweite lebende Fremdsprache | (I) |
+| Computerunterstützte Textverarbeitung | (III) |
+| Qualitätsmanagement | (I) |
+| Bewegung und Sport | (IVa) |
+| Unverbindliche Übungen | Lehrverpflichtungsgruppe |
+| Musikerziehung | (IVa) |
+| Förderunterricht | Lehrverpflichtungsgruppe |
+| Deutsch | (I) |
+| Englisch | (I) |
+| Angewandte Mathematik | (I) |
+| Elektrotechnik und Elektronik | (I) |
+| Betriebswirtschaft und Rechnungswesen | (I) |
+______________________
+1 Im II. oder III. Jahrgang mit Übungen in elektronischer Datenverarbeitung im Ausmaß von höchstens einer Wochenstunde von der Gesamtwochenstundenanzahl.
+2 Mit Übungen.
+3 Im IV. und V. Jahrgang mit Übungen in elektronischer Datenverarbeitung im Ausmaß der angeführten Wochenstunden.
+4 Inklusive biologischer Produktion.
+5 Inklusive Übungsfirmen.
+6 Vier Wochenstunden wahlweise mit „Informationstechnologie in der Landwirtschaft – Spezialgebiete“.
+7 In Amtsschriften ist die Bezeichnung der zweiten lebenden Fremdsprache in Klammern anzuführen.
+8 Vier Wochenstunden wahlweise mit „Zweite lebende Fremdsprache“.
+
 ## Anl. 2.1
 <!-- {"label":"Anl. 2.1","id":"NOR40200872","since":"2018-03-29"} -->
 
@@ -704,7 +765,7 @@ ____________________
 7 Vier Wochenstunden wahlweise mit „Zweite lebende Fremdsprache“.
 
 ## Anl. 2.3
-<!-- {"label":"Anl. 2.3","id":"NOR40200874","since":"2018-03-29"} -->
+<!-- {"label":"Anl. 2.3","id":"NOR40260291","since":"2024-02-08","amended_by":"BGBl. II Nr. 36/2024"} -->
 
 **Anlage 2.3**
 **HÖHERE LEHRANSTALT FÜR LANDWIRTSCHAFT UND ERNÄHRUNG – DREIJÄHRIGER AUFBAULEHRGANG**
@@ -742,21 +803,20 @@ ____________________
 | Konversation in lebenden Fremdsprachen | (II) |
 | Zweite lebende Fremdsprache | (I) |
 | Qualitätsmanagement | (I) |
-| Psychologie und Philosophie | (I) |
+| Psychologie und Philosophie | (III) |
 | Bewegung und Sport | (IVa) |
 | Unverbindliche Übungen | Lehrverpflichtungsgruppe |
 | Musikerziehung | (IVa) |
 | Bewegung und Sport | (IVa) |
 | Lerntechnik und Teambildung | III |
-| F. | Förderunterricht | Lehrverpflichtungsgruppe |
+| F. Förderunterricht | Lehrverpflichtungsgruppe |
 | Deutsch | (I) |
 | Englisch | (I) |
 | Angewandte Mathematik | (I) |
 | Betriebswirtschaft und Rechnungswesen | (I) |
-____________________
+___________________
 1 Im I. oder II. Jahrgang mit Übungen in elektronischer Datenverarbeitung im Ausmaß von höchstens einer Wochenstunde von der Gesamtwochenstundenzahl.
 2 Mit Übungen.
-3 Inklusive biologischer Produktion.
-4 Inklusive Übungsfirmen.
+3 Inklusive biologischer Produktion. 4 Inklusive Übungsfirmen.
 5 Vier Wochenstunden wahlweise mit „Landwirtschaft und Ernährung – Spezialgebiete“.
 6 Vier Wochenstunden wahlweise mit „Zweite lebende Fremdsprache“.
