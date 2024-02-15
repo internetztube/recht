@@ -18,20 +18,20 @@ language_status: "official"
 § 1. Eine gemeinsame Versteuerung ist vorzunehmen, wenn steuerpflichtige Bezüge im Sinne des § 2 gleichzeitig einer Person zufließen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40079610","since":"2007-01-01","amended_by":"BGBl. II Nr. 255/2006"} -->
+<!-- {"label":"§ 2","id":"NOR40260315","since":"2024-02-15","amended_by":"BGBl. II Nr. 41/2024"} -->
 
 § 2. (1) Bezüge im Sinne dieser Verordnung sind:
 - 1. Pensionen nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), dem Bauern-Sozialversicherungsgesetz (BSVG), dem Gewerblichen Sozialversicherungsgesetz (GSVG), dem Beamten-Kranken- und Unfallversicherungsgesetz (B-KUVG) sowie dem Bundesbahn-Pensionsgesetz 2000 (BB-PG),
 - 2. Bezüge und Vorteile aus einem früheren Dienstverhältnis zum Bund,
 - 3. Ruhe(Versorgungs)bezüge im Sinne des Bezügegesetzes und des Verfassungsgerichtshofgesetzes.
 (2) Bezüge und Vorteile aus einem früheren Dienstverhältnis zu einem Bundesland oder zur Gemeinde Wien.
-(3) Bezüge und Vorteile aus inländischen Pensionskassen sowie Bezüge aus betrieblichen Kollektivversicherungen im Sinne des § 18f des Versicherungsaufsichtsgesetzes.
+(3) Bezüge und Vorteile aus inländischen Pensionskassen sowie Bezüge aus betrieblichen Kollektivversicherungen im Sinne des § 93 des Versicherungsaufsichtsgesetzes 2016.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40079611","since":"2007-01-01","amended_by":"BGBl. II Nr. 255/2006"} -->
+<!-- {"label":"§ 3","id":"NOR40260316","since":"2024-02-15","amended_by":"BGBl. II Nr. 41/2024"} -->
 
 § 3. (1) Die gemeinsame Versteuerung hat jene bezugsauszahlende Stelle vorzunehmen, die den höheren steuerpflichtigen Bezug auszahlt.
-(2) Abweichend von Abs. 1 hat bei Vorliegen von Bezügen und Vorteilen aus inländischen Pensionskassen oder von Bezügen aus betrieblichen Kollektivversicherungen im Sinne des § 18f des Versicherungsaufsichtsgesetzes die gemeinsame Versteuerung immer von jener Stelle zu erfolgen, die eine Pension oder einen Vorteil aus einem früheren Dienstverhältnis im Sinne des § 2 Abs. 1 oder 2 auszahlt. Bei mehreren derartigen Bezügen hat die gemeinsame Versteuerung jene bezugsauszahlende Stelle vorzunehmen, die den höheren steuerpflichtigen Bezug auszahlt.
+(2) Abweichend von Abs. 1 hat bei Vorliegen von Bezügen und Vorteilen aus inländischen Pensionskassen oder von Bezügen aus betrieblichen Kollektivversicherungen im Sinne des § 93 des Versicherungsaufsichtsgesetzes 2016 die gemeinsame Versteuerung immer von jener Stelle zu erfolgen, die eine Pension oder einen Vorteil aus einem früheren Dienstverhältnis im Sinne des § 2 Abs. 1 oder 2 auszahlt. Bei mehreren derartigen Bezügen hat die gemeinsame Versteuerung jene bezugsauszahlende Stelle vorzunehmen, die den höheren steuerpflichtigen Bezug auszahlt.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40016256","since":"2001-01-01"} -->
