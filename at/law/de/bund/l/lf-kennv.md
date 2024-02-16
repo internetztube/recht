@@ -193,7 +193,7 @@ Z 3 und 4 gelten nicht, wenn zur Arbeitsstoffkennzeichnung nach den §§ 2 oder 
 (2) Arbeitgeberinnen und Arbeitgeber müssen alle betroffenen Arbeitnehmerinnen und Arbeitnehmer in der Bedeutung von Warnzeichen, Gefahrenpiktogrammen, Leucht- und Schallzeichen sowie Sprech- und Handzeichen und in den damit in Zusammenhang stehenden zu ergreifenden Maßnahmen im Sinne des § 197 LAG unterweisen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40237624","since":"2021-09-01"} -->
+<!-- {"label":"§ 10","id":"NOR40260334","since":"2024-02-16","amended_by":"BGBl. II Nr. 44/2024"} -->
 
 **Schlussbestimmungen**
 § 10. (1) Diese Verordnung tritt samt Anhängen und Anlagen am 1. September 2021 in Kraft.
@@ -208,6 +208,7 @@ Z 3 und 4 gelten nicht, wenn zur Arbeitsstoffkennzeichnung nach den §§ 2 oder 
 - 8. Vorarlberg: Verordnung der Agrarbezirksbehörde über die Sicherheits- und Gesundheitsschutzkennzeichnung, die Sicherheits- und Gesundheitsdokumente und die Gesundheitsüberwachung in der Land- und Forstwirtschaft, ABl. Nr. 37/2000;
 - 9. Wien: Verordnung der Wiener Landesregierung über die Sicherheits- und Gesundheitsschutzkennzeichnung für land- und forstwirtschaftliche Arbeitsstätten (Wiener Kennzeichnungsverordnung in der Land- und Forstwirtschaft Wr. KennV Land- und Forstwirtschaft, LGBl. Nr. 39/2000.
 (3) In § 2 Abs. 1 Z 1 und in § 3 Abs. 3 Z 1 tritt jeweils der zweite Satz mit 1. Juni 2024 außer Kraft.
+(4) Die Änderung in der Anlage 1 (Schilder) tritt mit 1. Juni 2024 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40237625","since":"2021-09-01"} -->
