@@ -278,7 +278,7 @@ Die Finanzierung des bei den Tätigkeiten nach Z 1 bis 5 entstehenden Sach- und 
 - 1. Servicestelle für Initiativen und Informationsangebote im Bereich der Medienkompetenz;
 - 2. Servicestelle für Beschwerden und Informationsangebote zum Thema Barrierefreiheit audiovisueller Mediendienste;
 - 3. Schlichtungsstelle nach dem 9b. Abschnitt des AMDG;
-- 4. Beschwerdestelle nach dem KoPl-G;
+- 4. außergerichtliche Streitbeilegungsstelle nach dem KDDG;
 - 5. Beschwerdestelle nach § 89b des Urheberrechtsgesetzes.
 (7) Die RTR-GmbH hat unter der gemeinsamen Verantwortung der beiden Geschäftsführer die Aufgabe des Aufbaus und der Führung eines Kompetenzzentrums gemäß § 20.
 (8) Die RTRGmbH hat unter der gemeinsamen Verantwortung beider Geschäftsführer die Aufgabe des Aufbaus und der Führung einer Servicestelle für Künstliche Intelligenz („KI“) nach Maßgabe des § 20c und § 194a TKG 2021.
@@ -349,7 +349,7 @@ Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTRGmbH begr�
   - a) Servicestelle für Initiativen und Informationsangebote im Bereich der Medienkompetenz (§ 20a);
   - b) Servicestelle für Beschwerden und Informationsangebote zum Thema Barrierefreiheit audiovisueller Mediendienste (§ 20b);
   - c) Schlichtungsstelle nach dem 9b. Abschnitt des AMDG;
-  - d) Beschwerdestelle nach dem KoPl-G;
+  - d) außergerichtliche Streitbeilegungsstelle nach dem KDD-G;
   - e) Beschwerdestelle nach § 89b des Urheberrechtsgesetzes;
   - f) KI-Servicestelle;
 - 6. gegebenenfalls über den Fortgang der Arbeiten im Bereich der Digitalisierung (§ 21 AMD-G);
