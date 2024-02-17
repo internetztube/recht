@@ -23,7 +23,7 @@ language_status: "official"
 (3) Der KommAustria obliegt schließlich die Kontrolle der Bekanntgabepflicht von Medienkooperationen, Werbeaufträgen und Förderungen nach Maßgabe bundesgesetzlicher Vorschriften.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40257614","since":"2024-01-01","amended_by":"BGBl. I Nr. 163/2023"} -->
+<!-- {"label":"§ 2","id":"NOR40258341","since":"2024-02-17","amended_by":"BGBl. I Nr. 182/2023"} -->
 
 **Aufgaben und Ziele der KommAustria**
 § 2. (1) Die Verwaltungsführung und Besorgung der Regulierungsaufgaben im Sinne des § 1 Abs. 1 umfasst die der KommAustria durch gesonderte bundesgesetzliche Vorschriften zugewiesenen Aufgaben, insbesondere:
@@ -41,7 +41,7 @@ language_status: "official"
 - 12. Wahrnehmung der Aufgaben nach dem MedKF-TG, BGBl. I Nr. 125/2011,
 - 13. Wahrnehmung der Aufgaben nach dem 9a. Abschnitt des AMDG,
 - 14. Wahrnehmung der Aufgaben nach dem 9b. Abschnitt des AMDG,
-- 15. Wahrnehmung der Aufgaben nach dem Kommunikationsplattformen-Gesetz (KoPl-G), BGBl. I Nr. 151/2020,
+- 15. Wahrnehmung der Aufgaben nach dem KoordinatorfürdigitaleDienste-Gesetz – KDDG, BGBl. I Nr. 182/2023,
 - 16. Wahrnehmung der Aufsicht über Anbieter großer Online-Plattformen gemäß § 89c des Urheberrechtsgesetzes, BGBl. Nr. 111/1936 und
 - 17. Wahrnehmung der Aufgaben nach dem Terrorinhalte-Bekämpfungs-Gesetz – TIB-G, BGBl. I Nr. 80/2023, in Durchführung von Art. 12 Abs. 1 der Verordnung (EU) Nr. 784/2021 zur Bekämpfung der Verbreitung terroristischer Online-Inhalte, ABl. Nr. L 172 vom 17.05.2021 S. 79.
 (2) Die Förderungsverwaltung im Bereich der Medien im Sinne des § 1 Abs. 2 umfasst die der KommAustria durch gesonderte gesetzliche Bestimmungen übertragenen Aufgaben, insbesondere:
@@ -166,7 +166,7 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
 (3) Die Geschäftsordnung und die Geschäftsverteilung sind in geeigneter Weise zu veröffentlichen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40257615","since":"2024-01-01","amended_by":"BGBl. I Nr. 163/2023"} -->
+<!-- {"label":"§ 13","id":"NOR40258342","since":"2024-02-17","amended_by":"BGBl. I Nr. 182/2023"} -->
 
 **Zuständigkeit**
 § 13. (1) Die KommAustria besorgt jene Aufgaben, die ihr in § 2 dieses Bundesgesetzes sowie auf Grund gesonderter bundesgesetzlicher Regelungen zugewiesen sind.
@@ -208,7 +208,7 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
   - k) Aufgaben nach dem 9a. Abschnitt des AMDG einschließlich der Anwendung gemäß § 48 Abs. 7 ORFG;
   - l) Aufgaben der Regulierungsbehörde nach dem 9b. Abschnitt des AMDG;
   - m) Erlassung von Bescheiden nach § 65 AMDG;
-  - n) Aufgaben der Aufsichtsbehörde nach dem KoPl-G;
+  - n) Aufgaben des Koordinators für digitale Dienste nach der Verordnung (EU) Nr. 2022/2065 über einen Binnenmarkt für digitale Dienste und zur Änderung der Richtlinie 2000/31/EG (Gesetz über digitale Dienste), ABl. Nr. L 277 vom 27. Oktober 2022, S. 1, in der Fassung der Berichtigung ABl. Nr. L 310 vom 1. Dezember 2022 S. 17, (im Folgenden: DSAVerordnung) ergebenden Verpflichtungen und nach dem KDDG;
   - o) Aufgaben der Aufsicht über Anbieter großer Online-Plattformen nach § 89c des Urheberrechtsgesetzgesetzes.
 - 2. Medienförderung:
   - a) Vertriebsförderung (Abschnitt II PresseFG 2004);
@@ -255,7 +255,7 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
 (5) Dem Aufsichtsrat der RTR-GmbH haben je ein fachkundiger Vertreter des Bundeskanzleramtes und des Bundesministeriums für Verkehr, Innovation und Technologie sowie je ein vom Bundeskanzler und ein vom Bundesminister für Verkehr, Innovation und Technologie bestelltes weiteres Mitglied anzugehören. Ferner gehören jeweils ein von der Vollversammlung der KommAustria und ein von der Telekom-Control-Kommission bestimmtes Mitglied dem Aufsichtsrat an.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40260241","since":"2024-01-01","amended_by":"BGBl. I Nr. 6/2024"} -->
+<!-- {"label":"§ 17","id":"NOR40260249","since":"2024-02-17","amended_by":"BGBl. I Nr. 6/2024"} -->
 
 **Aufgaben der RTR-GmbH**
 § 17. (1) Die RTR-GmbH bildet den Geschäftsapparat der KommAustria im Bereich der elektronischen Audiomedien und elektronischen audiovisuellen Medien und der Förderungsverwaltung für Medien. Dabei unterstützt sie die KommAustria unter deren fachlicher Leitung und Weisung bei der Erfüllung der der KommAustria gesetzlich übertragenen Aufgaben und Ziele (§ 2). Soweit die RTRGmbH, Fachbereich Medien, zur Unterstützung der KommAustria tätig wird und dabei personenbezogene Daten verarbeitet, wird sie als Auftragsverarbeiter der KommAustria gemäß Art. 4 Z 8 DSGVO tätig. Die Tätigkeit der RTR-GmbH umfasst insbesondere:
@@ -330,7 +330,7 @@ Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTRGmbH begr�
 (6) Der Bundesminister für Verkehr, Innovation und Technologie ist befugt, sich über alle Gegenstände der Geschäftsführung der Telekom-Control-Kommission, des Postsenats der Telekom-Control-Kommission sowie der Post-Control-Kommission zu unterrichten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40260243","since":"2024-01-01","amended_by":"BGBl. I Nr. 6/2024"} -->
+<!-- {"label":"§ 19","id":"NOR40260250","since":"2024-02-17","amended_by":"BGBl. I Nr. 6/2024"} -->
 
 **Transparenz und Berichterstattung**
 § 19. (1) Entscheidungen der KommAustria und der RTR-GmbH sind unter Berücksichtigung datenschutzrechtlicher Bestimmungen und gesetzlicher Offenlegungspflichten in geeigneter Weise zu veröffentlichen.
@@ -911,12 +911,18 @@ Anm. 1: Art. 2 Z 12 der Novelle BGBl. I Nr. 182/2023 lautet: „In § 35 Abs. 1 
 § 37. Soweit in Bundesgesetzen der KommAustria in erster Instanz Aufgaben und Befugnisse als Regulierungsbehörde zugewiesen sind, stehen diese auch dem Bundesverwaltungsgericht im Rahmen der Wahrnehmung seiner Aufgaben zu.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40254067","since":"2023-09-01","amended_by":"BGBl. I Nr. 80/2023"} -->
+<!-- {"label":"§ 39","id":"NOR40258348","since":"2024-02-17","amended_by":"BGBl. I Nr. 182/2023"} -->
 
 **6. Abschnitt**
 **Verfahrensvorschriften, Schluss- und Übergangsbestimmungen**
 **Verfahrensvorschriften**
-§ 39. (1) Rechtsmittel gegen Entscheidungen der KommAustria nach § 8 ORF-G, nach den § 6b Abs. 3, §§ 11, 12, 15, § 15b Abs. 4, § 28b Abs. 2 und 28d Abs. 4 PrR-G, nach den § 6 Abs. 3, §§ 12, 14, 20, 22, 25 Abs. 5 und 6, § 25a Abs. 9 und 10, §§ 26, 27, 27a und 27b AMD-G, auf der Grundlage von Art. 3 Abs. 1, Art. 4 Abs. 4 sowie Art. 5 Abs. 4, 6 und 7 der Verordnung (EU) Nr. 784/2021 zur Bekämpfung der Verbreitung terroristischer Online-Inhalte, ABl. Nr. L 172 vom 17.05.2021, S. 79, sowie nach dem TKG 2021 haben abweichend von § 13 VwGVG keine aufschiebende Wirkung. Dies gilt auch für Entscheidungen der KommAustria im Rahmen der Rechtsaufsicht. Das Bundesverwaltungsgericht kann die aufschiebende Wirkung im betreffenden Verfahren auf Antrag zuerkennen, wenn nach Abwägung aller berührten Interessen mit dem Vollzug des Bescheides oder mit der Ausübung der mit dem Bescheid eingeräumten Berechtigung für den Beschwerdeführer ein schwerer und nicht wieder gutzumachender Schaden verbunden wäre.
+§ 39. (1) Rechtsmittel gegen Entscheidungen der KommAustria
+- 1. gemäß § 8 ORFG,
+- 2. gemäß § 6b Abs. 3, §§ 11, 12, 15, § 15b Abs. 4, § 28b Abs. 2 und § 28d Abs. 4 PrRG,
+- 3. gemäß § 6 Abs. 3, §§ 12, 14, 20, 22, 25 Abs. 5 und 6, § 25a Abs. 9 und 10, §§ 26, 27, 27a und 27b AMDG,
+- 4. gemäß § 2 Abs. 3 Z 2, 4 und 7, § 4 Abs. 3 und gemäß Art. 51 Abs. 2 lit. e der DSAVerordnung in Verbindung mit § 2 Abs. 3 Z 9 KDDG, sowie
+- 5. gemäß TKG 2021
+haben abweichend von § 13 VwGVG keine aufschiebende Wirkung. Dies gilt auch für Entscheidungen der KommAustria im Rahmen der Rechtsaufsicht. Das Bundesverwaltungsgericht – oder in Angelegenheiten der Z 4 die KommAustria – kann die aufschiebende Wirkung im betreffenden Verfahren auf Antrag zuerkennen, wenn nach Abwägung aller berührten Interessen mit dem Vollzug des Bescheides oder mit der Ausübung der mit dem Bescheid eingeräumten Berechtigung für den Beschwerdeführer ein schwerer und nicht wiedergutzumachender Schaden verbunden wäre.
 (2) Dem Generaldirektor des Österreichischen Rundfunks oder einem von ihm bestellten Vertreter kommt im Verfahren vor der KommAustria und vor dem Bundesverwaltungsgericht, soweit es sich um ein Verfahren auf Grund der Bestimmungen des ORF-Gesetzes handelt, jedenfalls Parteistellung zur Wahrung der Rechte des Österreichischen Rundfunks zu.
 (3) Bei Beschwerden an die KommAustria werden die Tage des Postenlaufs in die Frist nicht eingerechnet.
 (4) Bei der Beurteilung von behaupteten Verletzungen der werberechtlichen Bestimmungen der §§ 34, 37 bis 42 und 46 AMD-G sowie des 3. Abschnitts des ORF-Gesetzes ist auf die Spruchpraxis allgemein anerkannter unabhängiger Selbstregulierungseinrichtungen Bedacht zu nehmen. Als allgemein anerkannte Selbstregulierungseinrichtungen gelten insbesondere solche, die eine breite Repräsentanz der betroffenen Berufsgruppen und hinreichende Transparenz im Hinblick auf Entscheidungsgrundlage, Verfahren und Durchsetzung von Entscheidungen gewährleisten.
