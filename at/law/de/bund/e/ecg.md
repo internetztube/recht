@@ -131,73 +131,38 @@ language_status: "official"
 § 12. Elektronische Vertragserklärungen, andere rechtlich erhebliche elektronische Erklärungen und elektronische Empfangsbestätigungen gelten als zugegangen, wenn sie die Partei, für die sie bestimmt sind, unter gewöhnlichen Umständen abrufen kann. Diese Regelung kann nicht zum Nachteil von Verbrauchern abbedungen werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40025809","since":"2002-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40258260","since":"2024-02-17","amended_by":"BGBl. I Nr. 182/2023"} -->
 
 **5. Abschnitt**
-**Verantwortlichkeit von Diensteanbietern**
-**Ausschluss der Verantwortlichkeit bei Durchleitung**
-§ 13. (1) Ein Diensteanbieter, der von einem Nutzer eingegebene Informationen in einem Kommunikationsnetz übermittelt oder den Zugang zu einem Kommunikationsnetz vermittelt, ist für die übermittelten Informationen nicht verantwortlich, sofern er
-- 1. die Übermittlung nicht veranlasst,
-- 2. den Empfänger der übermittelten Informationen nicht auswählt und
-- 3. die übermittelten Informationen weder auswählt noch verändert.
-(2) Die Übermittlung von Informationen und die Vermittlung des Zugangs im Sinn des Abs. 1 umfassen auch die automatische kurzzeitige Zwischenspeicherung der übermittelten Informationen, soweit diese Zwischenspeicherung nur der Durchführung der Übermittlung im Kommunikationsnetz dient und die Information nicht länger gespeichert wird, als es für die Übermittlung üblicherweise erforderlich ist.
+**Ansprüche gegenüber Vermittlungsdiensteanbietern und Maßnahmen gegen Hass im Netz**
+**Auskunftsansprüche**
+§ 13. (1) Vermittlungsdiensteanbieter haben auf Grund der Anordnung eines inländischen Gerichtes diesem alle Informationen zu übermitteln, an Hand deren die Nutzer ihres Dienstes, mit denen sie Vereinbarungen über die Übermittlung oder Speicherung von Informationen abgeschlossen haben, zur Verhütung, Ermittlung, Aufklärung oder Verfolgung gerichtlich strafbarer Handlungen ermittelt werden können.
+(2) Vermittlungsdiensteanbieter haben auf Grund der Anordnung einer inländischen Verwaltungsbehörde dieser den Namen und die Adressen der Nutzer ihres Dienstes, mit denen sie Vereinbarungen über die Übermittlung oder Speicherung von Informationen abgeschlossen haben, zu übermitteln, sofern die Kenntnis dieser Informationen eine wesentliche Voraussetzung der Wahrnehmung der der Behörde übertragenen Aufgaben bildet.
+(3) Vermittlungsdiensteanbieter haben den Namen und die Adresse eines Nutzers ihres Dienstes, mit dem sie Vereinbarungen über die Übermittlung oder Speicherung von Informationen abgeschlossen haben, auf Verlangen dritten Personen zu übermitteln, sofern diese ein überwiegendes rechtliches Interesse an der Feststellung der Identität eines Nutzers und eines bestimmten rechtswidrigen Sachverhalts sowie überdies glaubhaft machen, dass die Kenntnis dieser Informationen eine wesentliche Voraussetzung für die Rechtsverfolgung bildet.
+(4) Sonstige Auskunfts- und Mitwirkungspflichten der Vermittlungsdiensteanbieter bleiben unberührt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40025810","since":"2002-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40258261","since":"2024-02-17","amended_by":"BGBl. I Nr. 182/2023"} -->
 
-**Ausschluss der Verantwortlichkeit bei Suchmaschinen**
-§ 14. (1) Ein Diensteanbieter, der Nutzern eine Suchmaschine oder andere elektronische Hilfsmittel zur Suche nach fremden Informationen bereitstellt, ist für die abgefragten Informationen nicht verantwortlich, sofern er
-- 1. die Übermittlung der abgefragten Informationen nicht veranlasst,
-- 2. den Empfänger der abgefragten Informationen nicht auswählt und
-- 3. die abgefragten Informationen weder auswählt noch verändert.
-(2) Abs. 1 ist nicht anzuwenden, wenn die Person, von der die abgefragten Informationen stammen, dem Diensteanbieter untersteht oder von ihm beaufsichtigt wird.
+**Verfahren bei Auskunftsanordnungen**
+§ 14. Ein Anspruch auf Erteilung der Informationen nach § 13 Abs. 3 (Auskunftsanordnung) ist vor dem zur Ausübung der Gerichtsbarkeit in Handelssachen berufenen Gerichtshof erster Instanz geltend zu machen, in dessen Sprengel das schädigende Ereignis eingetreten ist oder einzutreten droht; der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40025811","since":"2002-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40258262","since":"2024-02-17","amended_by":"BGBl. I Nr. 182/2023"} -->
 
-**Ausschluss der Verantwortlichkeit bei Zwischenspeicherungen (Caching)**
-§ 15. Ein Diensteanbieter, der von einem Nutzer eingegebene Informationen in einem Kommunikationsnetz übermittelt, ist für eine automatische, zeitlich begrenzte Zwischenspeicherung, die nur der effizienteren Gestaltung der auf Abruf anderer Nutzer erfolgenden Informationsübermittlung dient, nicht verantwortlich, sofern er
-- 1. die Information nicht verändert,
-- 2. die Bedingungen für den Zugang zur Information beachtet,
-- 3. die Regeln für die Aktualisierung der Information, die in allgemein anerkannten und verwendeten Industriestandards festgelegt sind, beachtet,
-- 4. die zulässige Anwendung von Technologien zur Sammlung von Daten über die Nutzung der Information, die in allgemein anerkannten und verwendeten Industriestandards festgelegt sind, nicht beeinträchtigt und
-- 5. unverzüglich eine von ihm gespeicherte Information entfernt oder den Zugang zu ihr sperrt, sobald er tatsächliche Kenntnis davon erhalten hat, dass die Information am ursprünglichen Ausgangsort der Übertragung aus dem Netz entfernt oder der Zugang zu ihr gesperrt wurde oder dass ein Gericht oder eine Verwaltungsbehörde die Entfernung oder Sperre angeordnet hat.
+**Informationsmechanismus für Entfernungsanordnungen**
+§ 15. (1) In einem Verfahren auf Erlassung einer Anordnung zum Vorgehen gegen einen oder mehrere bestimmte rechtswidrige Inhalte (Entfernungsanordnung) zum Schutz der Würde einzelner Menschen hat das Gericht auf Antrag nach Art. 9 der Verordnung über digitale Dienste die Entfernungsanordnung unverzüglich nach Erlassung vorerst nur auf elektronischem Weg an die Kontaktstelle des Vermittlungsdiensteanbieters zu übermitteln. Der Antrag kann in folgenden Situationen gestellt werden:
+- 1. das Verfahren richtet sich nur gegen den Vermittlungsdiensteanbieter, und die Anordnung kann ohne Anhörung des Gegners erlassen werden;
+- 2. das Verfahren richtet sich auch oder nur gegen den Nutzer, der den Inhalt bereitgestellt hat, es wird aber die Übermittlung an einen nicht verfahrensbeteiligten Vermittlungsdiensteanbieter beantragt.
+(2) Die Übermittlung an die Kontaktstelle hat den Mindestanforderungen des Art. 9 Abs. 2 der Verordnung über digitale Dienste zu entsprechen und darf keine Verpflichtung zum Kostenersatz enthalten. Das Gericht hat den Antragsteller unverzüglich nach Einlangen einer Rückmeldung des Vermittlungsdiensteanbieters, spätestens aber nach 14 Tagen ab der elektronischen Übermittlung, zu verständigen, ob und gegebenenfalls welche Rückmeldung eingelangt ist.
+(3) Ein Antrag nach Abs. 1 Z 1 ist gleichzeitig mit dem verfahrenseinleitenden Antrag oder der Klage zu stellen. In diesem Fall sind die verfahrenseinleitenden Schriftstücke und die erlassene Entfernungsanordnung nur dann zuzustellen, wenn der Antragsteller eine solche Zustellung innerhalb von 14 Tagen ab der in Abs. 2 zweiter Satz genannten Verständigung beantragt, widrigenfalls der verfahrenseinleitende Antrag oder die Klage als zurückgenommen gilt und die Entfernungsanordnung keine weitere Rechtswirkung entfaltet.
+(4) Die Bundesministerin für Justiz wird ermächtigt, für den Antrag nach Abs. 1 ein Formblatt aufzulegen und im Internet auf der Website der Justiz abrufbar zu halten.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40025812","since":"2002-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40258263","since":"2024-02-17","amended_by":"BGBl. I Nr. 182/2023"} -->
 
-**Ausschluss der Verantwortlichkeit bei Speicherung fremder Inhalte (Hosting)**
-§ 16. (1) Ein Diensteanbieter, der von einem Nutzer eingegebene Informationen speichert, ist für die im Auftrag eines Nutzers gespeicherten Informationen nicht verantwortlich, sofern er
-- 1. von einer rechtswidrigen Tätigkeit oder Information keine tatsächliche Kenntnis hat und sich in Bezug auf Schadenersatzansprüche auch keiner Tatsachen oder Umstände bewusst ist, aus denen eine rechtswidrige Tätigkeit oder Information offensichtlich wird, oder,
-- 2. sobald er diese Kenntnis oder dieses Bewusstsein erhalten hat, unverzüglich tätig wird, um die Information zu entfernen oder den Zugang zu ihr zu sperren.
-(2) Abs. 1 ist nicht anzuwenden, wenn der Nutzer dem Diensteanbieter untersteht oder von ihm beaufsichtigt wird.
-
-## § 17
-<!-- {"label":"§ 17","id":"NOR40025813","since":"2002-01-01"} -->
-
-**Ausschluss der Verantwortlichkeit bei Links**
-§ 17. (1) Ein Diensteanbieter, der mittels eines elektronischen Verweises einen Zugang zu fremden Informationen eröffnet, ist für diese Informationen nicht verantwortlich,
-- 1. sofern er von einer rechtswidrigen Tätigkeit oder Information keine tatsächliche Kenntnis hat und sich in Bezug auf Schadenersatzansprüche auch keiner Tatsachen oder Umstände bewusst ist, aus denen eine rechtswidrige Tätigkeit oder Information offensichtlich wird, oder,
-- 2. sobald er diese Kenntnis oder dieses Bewusstsein erlangt hat, unverzüglich tätig wird, um den elektronischen Verweis zu entfernen.
-(2) Abs. 1 ist nicht anzuwenden, wenn die Person, von der die Informationen stammen, dem Diensteanbieter untersteht oder von ihm beaufsichtigt wird oder der Diensteanbieter die fremden Informationen als seine eigenen darstellt.
-
-## § 18
-<!-- {"label":"§ 18","id":"NOR40243574","since":"2022-05-01"} -->
-
-**Umfang der Pflichten der Diensteanbieter**
-§ 18. (1) Die in den §§ 13 bis 17 genannten Diensteanbieter sind nicht verpflichtet, die von ihnen gespeicherten, übermittelten oder zugänglich gemachten Informationen allgemein zu überwachen oder von sich aus nach Umständen zu forschen, die auf rechtswidrige Tätigkeiten hinweisen.
-(2) Die in den §§ 13 und 16 genannten Diensteanbieter haben auf Grund der Anordnung eines dazu gesetzlich befugten inländischen Gerichtes diesem alle Informationen zu übermitteln, an Hand deren die Nutzer ihres Dienstes, mit denen sie Vereinbarungen über die Übermittlung oder Speicherung von Informationen abgeschlossen haben, zur Verhütung, Ermittlung, Aufklärung oder Verfolgung gerichtlich strafbarer Handlungen ermittelt werden können.
-(3) Die in § 16 genannten Diensteanbieter haben auf Grund der Anordnung einer Verwaltungsbehörde dieser den Namen und die Adressen der Nutzer ihres Dienstes, mit denen sie Vereinbarungen über die Speicherung von Informationen abgeschlossen haben, zu übermitteln, sofern die Kenntnis dieser Informationen eine wesentliche Voraussetzung der Wahrnehmung der der Behörde übertragenen Aufgaben bildet.
-(4) Die in § 16 genannten Diensteanbieter haben den Namen und die Adresse eines Nutzers ihres Dienstes, mit dem sie Vereinbarungen über die Speicherung von Informationen abgeschlossen haben, auf Verlangen dritten Personen zu übermitteln, sofern diese ein überwiegendes rechtliches Interesse an der Feststellung der Identität eines Nutzers und eines bestimmten rechtswidrigen Sachverhalts sowie überdies glaubhaft machen, dass die Kenntnis dieser Informationen eine wesentliche Voraussetzung für die Rechtsverfolgung bildet.
-(4a) Der Anspruch nach § 18 Abs. 4 ist vor dem zur Ausübung der Gerichtsbarkeit in Handelssachen berufenen Gerichtshof erster Instanz geltend zu machen, in dessen Sprengel das schädigende Ereignis eingetreten ist oder einzutreten droht; der Gerichtshof entscheidet im Verfahren außer Streitsachen.
-(5) Sonstige Auskunfts- und Mitwirkungspflichten der Diensteanbieter gegenüber Behörden oder Gerichten bleiben unberührt.
-
-## § 19
-<!-- {"label":"§ 19","id":"NOR40025815","since":"2002-01-01"} -->
-
-**Weitergehende Vorschriften**
-§ 19. (1) Die §§ 13 bis 18 lassen gesetzliche Vorschriften, nach denen ein Gericht oder eine Behörde dem Diensteanbieter die Unterlassung, Beseitigung oder Verhinderung einer Rechtsverletzung auftragen kann, unberührt.
-(2) Abs. 1 sowie die §§ 13 bis 18 sind auch auf Anbieter anzuwenden, die unentgeltlich elektronische Dienste bereitstellen.
+**Schadenersatz bei Hass im Netz**
+§ 16. Bei einer erheblichen Ehrenbeleidigung einer natürlichen Person in einem elektronischen Kommunikationsnetz hat der Nutzer, der den verletzenden Inhalt bereitgestellt hat, auch eine Entschädigung für die erlittene persönliche Beeinträchtigung zu leisten. Der Anspruch auf Ersatz nach anderen Bestimmungen bleibt unberührt. Die Verantwortung für solche Verletzungen in einem Medium richtet sich bei Dazwischentreten eines Medieninhabers allein nach den Bestimmungen des Mediengesetzes, BGBl. Nr. 314/1981, in der jeweils geltenden Fassung.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40025816","since":"2002-01-01"} -->
@@ -248,24 +213,17 @@ B-VG;
 (2) Bei Gefahr im Verzug kann die Verwaltungsbehörde die von ihr beabsichtigten Maßnahmen auch ohne Verständigung der Kommission und Aufforderung der zuständigen Stelle des anderen Mitgliedstaats erlassen. In diesem Fall hat sie die von ihr ergriffene Maßnahme unverzüglich der Kommission und der zuständigen Stelle unter Angabe der Gründe für die Annahme von Gefahr im Verzug mitzuteilen.
 (3) Die Abs. 1 und 2 sind auf gerichtliche Verfahren nicht anzuwenden.
 
-## § 24
-<!-- {"label":"§ 24","id":"NOR40025820","since":"2002-01-01"} -->
+## § 25
+<!-- {"label":"§ 25","id":"NOR40258264","since":"2024-02-17","amended_by":"BGBl. I Nr. 182/2023"} -->
 
 **7. Abschnitt**
-**Transparenz und Verbindung mit anderen Mitgliedstaaten**
-**Transparenz**
-§ 24. (1) Der Bundesminister für Justiz hat die ihm bekannt gewordenen wesentlichen gerichtlichen oder verwaltungsbehördlichen Entscheidungen im Zusammenhang mit Diensten der Informationsgesellschaft der Europäischen Kommission bekannt zu geben.
-(2) Der Bundesminister für Justiz hat im Internet Informationen über
+**Verbindungsstelle**
+**Verbindungsstelle**
+§ 25. (1) Soweit nicht die Verordnung über digitale Dienste anzuwenden ist, hat die Bundesministerin für Justiz als Verbindungsstelle mit den zuständigen Stellen anderer Mitgliedstaaten und der Europäischen Kommission zusammenzuarbeiten. Sie hat den an sie gelangten Auskunftsbegehren anderer Mitgliedstaaten und der Kommission zu entsprechen und die nicht in ihren Wirkungsbereich fallenden Ersuchen um Amts- oder Rechtshilfe oder Auskünfte an die zuständigen Gerichte oder Verwaltungsbehörden weiterzuleiten.
+(2) Die Bundesministerin für Justiz hat im Internet Informationen über
 - 1. die vertraglichen Rechte und Pflichten der Nutzer sowie über die bei Streitfällen verfügbaren Beschwerde- und Rechtsschutzverfahren einschließlich der praktischen Aspekte dieser Verfahren und
 - 2. die Anschriften von Behörden, Körperschaften öffentlichen Rechts und anderer Stellen, bei denen die Nutzer oder Diensteanbieter weitere Informationen oder praktische Unterstützung erhalten können,
 zu veröffentlichen.
-
-## § 25
-<!-- {"label":"§ 25","id":"NOR40025821","since":"2002-01-01"} -->
-
-**Verbindungsstelle**
-§ 25. (1) Der Bundesminister für Justiz hat als Verbindungsstelle mit den zuständigen Stellen anderer Mitgliedstaaten und der Europäischen Kommission zusammenzuarbeiten. Er hat den an ihn gelangten Auskunftsbegehren anderer Mitgliedstaaten und der Kommission zu entsprechen und die nicht in seinen Wirkungsbereich fallenden Ersuchen um Amts- oder Rechtshilfe oder Auskünfte an die zuständigen Gerichte oder Verwaltungsbehörden weiterzuleiten.
-(2) Der Bundesminister für Justiz hat die Anschriften der ihm bekannt gegebenen Verbindungsstellen anderer Mitgliedstaaten im Internet zu veröffentlichen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40025822","since":"2002-01-01"} -->
@@ -280,6 +238,13 @@ zu veröffentlichen.
 - 4. entgegen § 10 Abs. 1 keine technischen Mittel zur Erkennung und Berichtigung von Eingabefehlern zur Verfügung stellt oder
 - 5. entgegen § 11 die Vertragsbestimmungen und die allgemeinen Geschäftsbedingungen nicht so zur Verfügung stellt, dass sie der Nutzer speichern und wiedergeben kann.
 (2) Eine Verwaltungsübertretung nach Abs. 1 liegt nicht vor, wenn die Tat den Tatbestand einer gerichtlich strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
+
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR40258267","since":"2024-02-17","amended_by":"BGBl. I Nr. 182/2023"} -->
+
+**Zuständigkeit**
+§ 26a. (1) Für die Führung von Verwaltungsstrafverfahren, bei denen der Diensteanbieter im Inland niedergelassen ist, ist die Bezirksverwaltungsbehörde am Sitz der Niederlassung des Unternehmens zuständig. Stellt der Verstoß nach § 26 Abs. 1 Z 1 oder Z 2 gleichzeitig auch einen Verstoß gegen die Verordnung über digitale Dienste dar, so ist die Kommunikationsbehörde Austria (KommAustria) ausschließlich zuständig.
+(2) Richtet sich der Verdacht einer Verwaltungsübertretung gegen einen Diensteanbieter, dessen Hauptniederlassung sich in einem anderen Staat befindet, so ist dieser Verdacht, wenn die Übertretung gleichzeitig auch einen Verstoß gegen die Verordnung über digitale Dienste darstellt, der KommAustria mitzuteilen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40025823","since":"2002-01-01"} -->
