@@ -1168,7 +1168,7 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 - 2. es sich um eine in § 55b Abs. 2 genannte Maßnahme handelt.
 
 ## § 55b
-<!-- {"label":"§ 55b","id":"NOR40202783","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+<!-- {"label":"§ 55b","id":"NOR40258314","since":"2024-02-17","amended_by":"BGBl. I Nr. 182/2023"} -->
 
 **Rückgriff auf eine andere Ermittlungsmaßnahme**
 § 55b. (1) Die Europäische Ermittlungsanordnung ist durch Rückgriff auf eine andere als die in ihr genannte Maßnahme zu vollstrecken, wenn
@@ -1179,7 +1179,7 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 - 2. Übermittlung von Informationen, die sich aus öffentlichen oder den Polizei- oder den Justizbehörden in einem Strafverfahren unmittelbar zugänglichen Datenbanken ergeben;
 - 3. Vernehmung von Beteiligten eines Strafverfahrens, Opfern, Zeugen oder Sachverständigen;
 - 4. Durchführung von Maßnahmen, die nicht mit einer Ausübung von Zwang gegen den Betroffenen verbunden sind;
-- 5. Auskunft über Stamm- und Zugangsdaten nach § 76a StPO.
+- 5. Auskunft über Stamm- und Zugangsdaten nach § 135 Abs. 1a StPO.
 (3) Gibt es im Fall des Abs. 1 Z 1 keine Maßnahme, mit der das gleiche Ergebnis erzielt werden kann wie mit der Durchführung der in der Europäischen Ermittlungsanordnung genannten Maßnahme, so ist der ausstellenden Behörde mitzuteilen, dass es nicht möglich war, die Europäische Ermittlungsanordnung zu vollstrecken.
 
 ## § 55c
@@ -1368,6 +1368,14 @@ ist die ausstellende Behörde um Nachreichung, Vervollständigung oder ergänzen
 (3) Die Übermittlung ist auch ohne Vorliegen eines Ersuchens einer Sicherheitsbehörde oder Finanzstrafbehörde eines anderen Mitgliedstaats zu genehmigen, wenn auf Grund bestimmter Tatsachen anzunehmen ist, dass dadurch die Verfolgung einer Straftat von erheblicher Bedeutung, die einer der in Anhang I.A genannten Kategorien von Straftaten zuzuordnen ist, gefördert oder die Begehung einer solchen Straftat verhindert werden kann.
 (4) Zugleich mit der Genehmigung hat die Staatsanwaltschaft die Zustimmung zur Verwendung der übermittelten Daten und Ergebnisse einer Ermittlung als Beweismittel in einem Strafverfahren im ersuchenden Mitgliedstaat zu erteilen. Bei Daten oder sonstigen Ergebnissen aus einem inländischen Strafverfahren, die durch Ermittlungshandlungen und Beweisaufnahmen erlangt wurden, die einer gerichtlichen Bewilligung bedürfen oder vom Gericht angeordnet und durchgeführt werden, kann diese Zustimmung nur aufgrund eines Rechtshilfeersuchens einer Justizbehörde oder einer Europäischen Ermittlungsanordnung erteilt werden.
 (5) Zur Genehmigung ist die Staatsanwaltschaft zuständig, in deren Sprengel das Strafverfahren, in dem die Ermittlungen geführt werden, anhängig ist oder war.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR40258316","since":"2024-02-17","amended_by":"BGBl. I Nr. 182/2023"} -->
+
+**Ersuchen an Private**
+§ 58. Ein Ersuchen um Übermittlung von Stammdaten (§ 134 Z 1a, § 135 Abs. 1a erster Fall StPO), von Zugangsdaten (§ 134 Z 1b, § 135 Abs. 1a zweiter Fall StPO), um Auskunft über Daten einer Nachrichtenübermittlung (§ 134 Z 2, § 135 Abs. 2 StPO) sowie um Sicherstellung (§ 110 StPO) kann unmittelbar an einen Anbieter (§ 134 Z 6 StPO) in einem anderen Mitgliedstaat übermittelt werden, wenn
+- 1. die begehrten Informationen zur Verhinderung, Untersuchung, Aufdeckung oder Verfolgung von Straftaten oder zur Strafvollstreckung unbedingt erforderlich sind, und
+- 2. die Übermittlung an die zuständige Behörde wirkungslos oder ungeeignet wäre.
 
 ## § 59a
 <!-- {"label":"§ 59a","id":"NOR40202797","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
