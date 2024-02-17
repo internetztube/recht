@@ -66,10 +66,10 @@ language_status: "official"
 § 8. Eine vorbeugende Maßnahme im Sinne dieses Bundesgesetzes ist eine mit Freiheitsentziehung verbundene Maßnahme, die durch eine in den Strafgesetzen vorgesehene gerichtliche Entscheidung neben oder an Stelle einer Strafe ausgesprochen wird. Ist die Dauer einer noch zu vollziehenden Maßnahme unbestimmt, so ist von dem gesetzlich zulässigen Höchstmaß auszugehen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40221804","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
+<!-- {"label":"§ 9","id":"NOR40258305","since":"2024-02-17","amended_by":"BGBl. I Nr. 182/2023"} -->
 
-**Anwendung der Strafprozeßordnung**
-§ 9. (1) Soweit sich aus den Bestimmungen dieses Bundesgesetzes nichts anderes ergibt, ist die Strafprozessordnung 1975, BGBl. Nr. 631/1975 (StPO) sinngemäß anzuwenden.
+**Anwendung der allgemeinen Vorschriften über das Strafverfahren; Einstellung des Ermittlungsverfahrens**
+§ 9. (1) Soweit sich aus den Bestimmungen dieses Bundesgesetzes nichts anderes ergibt, sind die allgemeinen Vorschriften über das Strafverfahren, insbesondere der Strafprozessordnung 1975, BGBl. Nr. 631/1975 (StPO), sinngemäß anzuwenden.
 (2) Auf das Verfahren zur Auslieferung von Personen aus Österreich sind die §§ 64 bis 73 und 381 bis 391 StPO nicht, die §§ 51 bis 53 und § 59 Abs. 2 und 3 StPO aber nur mit der Maßgabe anzuwenden, daß an die Stelle des Einbringens der Anklage der Zeitpunkt der Vernehmung der betroffenen Person zum Auslieferungsersuchen (§ 31 Abs. 1) tritt.
 (3) Von der Verfolgung einer Straftat kann die Staatsanwaltschaft absehen und das Ermittlungsverfahren insoweit einstellen, wenn sich die österreichische Strafgerichtsbarkeit nur auf § 65 Abs. 1 Z 2 des Strafgesetzbuches gründet und öffentliche Interessen dem Absehen von der Verfolgung nicht entgegenstehen, insbesondere eine Bestrafung nicht geboten ist, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken.
 (4) Soll die Überwachung eines von einem ausländischen Gericht Verurteilten übernommen oder die Entscheidung eines ausländischen Gerichtes vollstreckt werden, so kann die Staatsanwaltschaft von der Verfolgung der der ausländischen Verurteilung zu Grunde liegenden Straftat absehen und das Ermittlungsverfahren insoweit einstellen, wenn anzunehmen ist, daß das inländische Gericht keine erheblich strengere Strafe oder vorbeugende Maßnahme als die vom ausländischen Gericht ausgesprochene verhängen würde.
@@ -700,10 +700,10 @@ erwirkt werden, so hat das im inländischen Verfahren zuständige Gericht auf An
 (2) Soweit nicht unmittelbarer Rechtshilfeverkehr vorgesehen ist, kann der Bundesminister für Justiz von der Weiterleitung eines Rechtshilfeersuchens aus einem der in den §§ 2 und 3 Abs. 1 angeführten Gründe absehen.
 
 ## § 71a
-<!-- {"label":"§ 71a","id":"NOR40202948","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 71a","id":"NOR40258306","since":"2024-02-17","amended_by":"BGBl. I Nr. 182/2023"} -->
 
 **Ersuchen an Private**
-§ 71a. (1) Ersuchen um Übermittlung von Stammdaten (§ 76a Abs. 1 StPO) können unmittelbar an den zuständigen Anbieter von Kommunikationsdiensten im ersuchten Staat übermittelt werden, wenn
+§ 71a. (1) Abweichend von § 71 ARHG kann im Einzelfall ein Ersuchen um Übermittlung von Stammdaten (§ 134 Z 1a, § 135 Abs. 1a erster Fall StPO), von Zugangsdaten (§ 134 Z 1b, § 135 Abs. 1a zweiter Fall StPO), um Auskunft über Daten einer Nachrichtenübermittlung (§ 134 Z 2, § 135 Abs. 2 StPO) sowie um Sicherstellung (§ 110 StPO) unmittelbar an einen Anbieter (§ 134 Z 6 StPO) in einem anderen Staat übermittelt werden, wenn
 - 1. die begehrten Informationen zur Verhinderung, Untersuchung, Aufdeckung oder Verfolgung von Straftaten oder zur Strafvollstreckung unbedingt erforderlich sind,
 - 2. das öffentliche Interesse an der Übermittlung die Grundrechte des Betroffenen überwiegt und
 - 3. die Übermittlung an die zuständige Behörde wirkungslos oder ungeeignet wäre.
@@ -809,12 +809,13 @@ erwirkt werden, so hat das im inländischen Verfahren zuständige Gericht auf An
 (5) § 9 Abs. 1 samt Überschrift, § 71a Abs. 1 und § 79 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 182/2023 treten mit 17. Februar 2024 in Kraft.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40221812","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
+<!-- {"label":"§ 79","id":"NOR40258308","since":"2024-02-17","amended_by":"BGBl. I Nr. 182/2023"} -->
 
 **Umsetzung von Richtlinien der Europäischen Union**
 § 79. (1) Die §§ 9a, 58a, 71a und 78 Abs. 1 und 2 dienen der Umsetzung der Richtlinie (EU) 2016/680 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die zuständigen Behörden zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung sowie zum freien Datenverkehr und zur Aufhebung des Rahmenbeschlusses 2008/977/JI des Rates, ABl. Nr. L 119 vom 4.5.2016 S. 89.
 (2) Die §§ 10 bis 41 dienen der Umsetzung der Richtlinie (EU) 2016/800 über Verfahrensgarantien in Strafverfahren für Kinder, die Verdächtige oder beschuldigte Personen in Strafverfahren sind, ABl. Nr. L 132 vom 21.5.2016 S. 1.
 (3) § 29 Abs. 3 dient der Umsetzung der Richtlinie (EU) 2016/1919 über Prozesskostenhilfe für Verdächtige und beschuldigte Personen in Strafverfahren sowie für gesuchte Personen in Verfahren zur Vollstreckung eines Europäischen Haftbefehls, ABl. Nr. L 297 vom 4.11.2016 S. 1.
+(4) § 9 Abs. 1 sowie §§ 29, 31 und 32 dienen der Umsetzung der Richtlinie 2013/48/EU über das Recht auf Zugang zu einem Rechtsbeistand in Strafverfahren und in Verfahren zur Vollstreckung des Europäischen Haftbefehls sowie über das Recht auf Benachrichtigung eines Dritten bei Freiheitsentzug und das Recht auf Kommunikation mit Dritten und mit Konsularbehörden während des Freiheitsentzugs, ABl. Nr. L 294 vom 6.11.2013, S. 1.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40221800","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
