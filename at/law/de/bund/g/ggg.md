@@ -424,7 +424,7 @@ gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 30 Euro)
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren – zusätzlich zu den Änderungen nach Abs. 1 – jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40258353","since":"2024-01-01","amended_by":"BGBl. I Nr. 179/2023"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40258366","since":"2024-02-17","amended_by":"BGBl. I Nr. 182/2023"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
@@ -824,7 +824,7 @@ Zu Z IV:
 | 6. Verfahren über die Abgeltung der Mitwirkung eines Ehegatten im Erwerb des anderen (§ 98 ABGB), | 287 Euro |
 | 7. Anträge auf Feststellung der Rechtmäßigkeit gesonderter Wohnungnahme (§ 92 ABGB), | 87 Euro |
 | 8. Verfahren über die Annahme eines volljährigen Wahlkindes an Kindesstatt (§§ 191 ff ABGB); | 87 Euro |
-| c) | 1. Verfahren über einen Auskunftsanspruch nach § 18 Abs. 4a ECG, | 87 Euro |
+| c) | 1. Verfahren über einen Auskunftsanspruch nach § 14 ECG, | 87 Euro |
 | 2. Todeserklärung und Beweisführung des Todes, | 87 Euro |
 | 3. Kraftloserklärung von Urkunden, | 87 Euro |
 | 4. Verfahren vor dem Bezirksgericht nach § 37 MRG, | 87 Euro |
