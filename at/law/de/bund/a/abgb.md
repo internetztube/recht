@@ -133,12 +133,12 @@ language_status: "official"
 § 19. Jedem, der sich in seinem Rechte gekränkt zu seyn erachtet, steht es frey, seine Beschwerde vor der durch die Gesetze bestimmten Behörde anzubringen. Wer sich aber mit Hintansetzung derselben der eigenmächtigen Hülfe bedienet, oder, wer die Gränzen der Nothwehre überschreitet, ist dafür verantwortlich.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40229400","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
+<!-- {"label":"§ 20","id":"NOR40258351","since":"2024-02-17","amended_by":"BGBl. I Nr. 182/2023"} -->
 
 **Unterlassungs- und Beseitigungsanspruch**
 § 20. (1) Wer in einem Persönlichkeitsrecht verletzt worden ist oder eine solche Verletzung zu besorgen hat, kann auf Unterlassung und auf Beseitigung des widerrechtlichen Zustandes klagen. Der Anspruch auf Unterlassung umfasst auch den Anspruch auf Beseitigung eines der Unterlassungsverpflichtung widerstreitenden Zustandes. Unter den Voraussetzungen des § 17a Abs. 3 können auch die dort genannten Personen klagen.
 (2) Wird in einem Medium im Zusammenhang mit der Tätigkeit eines Arbeit- oder Dienstnehmers dieser in seinem Ansehen oder seiner Privatsphäre verletzt und ist dieses Verhalten geeignet, die Möglichkeiten des Arbeit- oder Dienstgebers, den Arbeit- oder Dienstnehmer einzusetzen, nicht unerheblich zu beeinträchtigen oder das Ansehen des Arbeit- oder Dienstgebers erheblich zu schädigen, so hat dieser unabhängig vom Anspruch des Arbeit- oder Dienstnehmers einen eigenen Anspruch auf Unterlassung und Beseitigung. Entsprechendes gilt für ehrenamtlich Tätige und Organe einer Körperschaft. Die Geltendmachung des Anspruchs des Arbeit- oder Dienstgebers ist nicht von der Zustimmung des Arbeit- oder Dienstnehmers abhängig. Eine Pflicht zur gerichtlichen Geltendmachung für den Arbeit- oder Dienstgeber bezüglich die den Arbeit- oder Dienstnehmer betreffende Persönlichkeitsrechtsverletzung insbesondere aufgrund der arbeitsrechtlichen Fürsorgepflicht besteht nicht.
-(3) Bedient sich derjenige, der eine Verletzung eines Persönlichkeitsrechts begangen hat oder von dem eine solche Verletzung droht, hiezu der Dienste eines Vermittlers, so kann auch dieser auf Unterlassung und Beseitigung geklagt werden. Liegen beim Vermittler die Voraussetzungen für einen Ausschluss der Verantwortlichkeit nach dem ECommerce-Gesetz vor, kann er jedoch erst nach Abmahnung geklagt werden. Diensteanbieter nach § 13 ECommerce-Gesetz gelten nicht als Vermittler im Sinne dieser Bestimmung.
+(3) Bedient sich derjenige, der eine Verletzung eines Persönlichkeitsrechts begangen hat oder von dem eine solche Verletzung droht, hiezu der Dienste eines Vermittlers, so kann auch dieser auf Unterlassung und Beseitigung geklagt werden. Anbieter von Vermittlungsdiensten nach Art. 4 der Verordnung (EU) 2022/2065 über einen Binnenmarkt für digitale Dienste und zur Änderung der Richtlinie 2000/31/EG (Gesetz über digitale Dienste), ABl. Nr. L 277 vom 27.10.2022, S. 1, gelten nicht als Vermittler im Sinne dieser Bestimmung. Liegen beim Vermittler die Voraussetzungen für einen Ausschluss der Verantwortlichkeit nach den Art. 5 und 6 der Verordnung (EU) 2022/2065 vor, kann er erst nach Abmahnung geklagt werden.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40192976","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
@@ -8264,12 +8264,6 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 <!-- {"label":"§ 1489","id":"NOR12019236","since":"1975-01-01","amended_by":"BGBl. Nr. 496/1974"} -->
 
 § 1489. Jede Entschädigungsklage ist in drei Jahren von der Zeit an verjährt, zu welcher der Schade und die Person des Beschädigers dem Beschädigten bekannt wurde, der Schade mag durch Übertretung einer Vertragspflicht oder ohne Beziehung auf einen Vertrag verursacht worden sein. Ist dem Beschädigten der Schade oder die Person des Beschädigers nicht bekannt geworden oder ist der Schade aus einer oder mehreren gerichtlich strafbaren Handlungen, die nur vorsätzlich begangen werden können und mit mehr als einjähriger Freiheitsstrafe bedroht sind, entstanden, so erlischt das Klagerecht nur nach dreißig Jahren.
-
-## § 1490
-<!-- {"label":"§ 1490","id":"NOR12019237","since":"1916-04-01"} -->
-
-§ 1490. (1) Klagen über Ehrenbeleidigungen, die lediglich in Beschimpfungen durch Worte, Schriften oder Geberden bestehen, können nach Verlauf eines Jahres nicht mehr erhoben werden. Besteht aber die Beleidigung in Tätlichkeiten, so dauert das Klagerecht auf Genugtuung durch drei Jahre.
-(2) Auf Schadenersatzklagen wegen Gefährdung des Kredits, des Erwerbes oder des Fortkommens eines andern durch Verbreitung unwahrer Tatsachen sind die Vorschriften des § 1489 anzuwenden.
 
 ## § 1491
 <!-- {"label":"§ 1491","id":"NOR12019238","since":"1812-01-01"} -->

@@ -450,10 +450,10 @@ nach dem Tag des Einlangens zu veröffentlichen. Die Gegendarstellung oder nacht
 (2) Wurde der gerichtlichen Aufforderung nicht fristgerecht oder nicht gehörig entsprochen, so ist auf Antrag des Anklägers oder Antragstellers im selbstständigen Verfahren nach Anhörung des Medieninhabers diesem mit Beschluss die Zahlung einer Geldbuße an den Ankläger oder Antragsteller aufzuerlegen. Eine Geldbuße bis zu 2 000 Euro gebührt für jeden Tag, an dem die Stellen der Website, welche die strafbare Handlung begründen, nach Ablauf der gerichtlichen Frist weiterhin abrufbar sind. Die Höhe der Geldbuße ist nach dem Gewicht des Strafverfahrens oder des selbstständigen Verfahrens, der Bedeutung der die strafbare Handlung begründenden Veröffentlichung und nach den persönlichen oder wirtschaftlichen Umständen des Medieninhabers zu bestimmen. § 20 Abs. 2 bis 4 gilt sinngemäß.
 
 ## § 36b
-<!-- {"label":"§ 36b","id":"NOR40229369","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
+<!-- {"label":"§ 36b","id":"NOR40258277","since":"2024-02-17","amended_by":"BGBl. I Nr. 182/2023"} -->
 
 **Durchsetzung der Einziehung, der Beschlagnahme und der Urteilsveröffentlichung bei Websites gegen Diensteanbieter**
-§ 36b. Hat der Medieninhaber seinen Sitz im Ausland oder kann der Medieninhaber aus anderen Gründen nicht belangt werden, so hat das Gericht auf Antrag des Anklägers oder des Antragstellers im selbstständigen Verfahren dem Hostingdiensteanbieter (§ 16 ECommerce-Gesetz – ECG, BGBl. I Nr. 152/2001) die Löschung der betreffenden Stellen der Website (Einziehung oder Beschlagnahme – §§ 33, 33a, 36) oder die Veröffentlichung der Teile des Urteils (§ 34) aufzutragen.
+§ 36b. Hat der Medieninhaber seinen Sitz im Ausland oder kann der Medieninhaber aus anderen Gründen nicht belangt werden, so hat das Gericht auf Antrag des Anklägers oder des Antragstellers im selbstständigen Verfahren dem Hostingdiensteanbieter (Art. 6 der Verordnung (EU) 2022/2065 über einen Binnenmarkt für digitale Dienste und zur Änderung der Richtlinie 2000/31/EG (Gesetz über digitale Dienste), ABl. Nr. L 277 vom 27.10.2022, S. 1) die Löschung der betreffenden Stellen der Website (Einziehung oder Beschlagnahme – §§ 33, 33a, 36) oder die Veröffentlichung der Teile des Urteils (§ 34) aufzutragen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40065028","since":"2005-07-01","amended_by":"BGBl. I Nr. 49/2005"} -->
