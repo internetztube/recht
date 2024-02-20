@@ -13,7 +13,7 @@ language_status: "official"
 # Ausländerbeschäftigungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40259569","since":"2024-01-17","amended_by":"BGBl. II Nr. 13/2024"} -->
+<!-- {"label":"§ 1","id":"NOR40260386","since":"2024-02-20","amended_by":"BGBl. II Nr. 59/2024"} -->
 
 § 1. Vom Geltungsbereich des Ausländerbeschäftigungsgesetzes sind ausgenommen:
 - 1. das ausländische Personal des auf Grund eines Übereinkommens zwischen den Vereinten Nationen und der Österreichischen Bundesregierung errichteten Europäischen Zentrums für Ausbildung und Forschung auf dem Gebiet der sozialen Wohlfahrt (BGBl. Nr. 31/1982) hinsichtlich seiner wissenschaftlichen, pädagogischen, kulturellen und sozialen Tätigkeiten im Rahmen dieses Zentrums;
@@ -32,12 +32,13 @@ absolviert haben und zur Berufsausübung berechtigt sind;
 - 11. Ausländer, die den Übergangsbestimmungen zur EU-Arbeitnehmerfreizügigkeit unterliegen (§ 32a AuslBG), hinsichtlich ihrer Tätigkeit als Werbemittelverteiler und Zusteller von Tageszeitungen und periodischen Druckschriften, sofern die Beschäftigung der Vollversicherung gemäß § 4 Abs. 1 Z 1 ASVG unterliegt;
 - 12. Ehegatten, eingetragene Partner und Partnerinnen und ledige Kinder bis zum vollendeten 21. Lebensjahr der Angestellten Internationaler Einrichtungen oder Internationaler Nichtregierungsorganisationen einschließlich Quasi-Internationaler Organisationen im Sinne des Amtssitzgesetzes – ASG, BGBl. I Nr. 54/2021; für Kinder mit Behinderung gilt keine Altersbeschränkung;
 - 13. Ehegatten, eingetragene PartnerInnen und ledige Kinder bis zum vollendeten 21. Lebensjahr von Mitgliedern ausländischer diplomatischer oder berufskonsularischer Vertretungen (einschließlich ständiger Vertretungen bei zwischenstaatlichen Organisationen) in der Republik Österreich, die mit diesen Mitgliedern in einem gemeinsamen Haushalt im Bundesgebiet leben, unter der Voraussetzung, dass auf Basis der zugesicherten Gegenseitigkeit auf Grund bilateraler Absichtserklärungen auch die Angehörigen von Mitgliedern österreichischer diplomatischer oder berufskonsularischer Vertretungen (einschließlich ständiger Vertretungen bei zwischenstaatlichen Organisationen) im jeweils anderen Staat oder Gebiet unter den gleichen Voraussetzungen eine Beschäftigung aufnehmen dürfen; für Kinder mit Behinderung gilt keine Altersbeschränkung;
-- 14. Staatsangehörige von Australien, Chile, Israel, Japan, Kanada, der Republik Korea, Neuseeland, Argentinien und Indien sowie Personen mit einem von den zuständigen Behörden in Chinesisch Taipeh oder in Hongkong ausgestellten Reisepass, die das 18. Lebensjahr vollendet und das 31. Lebensjahr nicht überschritten haben, hinsichtlich ihrer Beschäftigung während eines längstens zwölfmonatigen Ferienaufenthalts im Bundesgebiet, sofern österreichische StaatsbürgerInnen in diesen Staaten und Gebieten jeweils auf Basis der Gegenseitigkeit unter den gleichen Voraussetzungen eine Beschäftigung aufnehmen dürfen.
+- 14. Staatsangehörige von Australien, Chile, Israel, Japan, Kanada, der Republik Korea, Neuseeland, Argentinien und Indien sowie Personen mit einem von den zuständigen Behörden in Chinesisch Taipeh oder in Hongkong ausgestellten Reisepass, die das 18. Lebensjahr vollendet und das 31. Lebensjahr nicht überschritten haben, hinsichtlich ihrer Beschäftigung während eines längstens zwölfmonatigen Ferienaufenthalts im Bundesgebiet, sofern österreichische StaatsbürgerInnen in diesen Staaten und Gebieten jeweils auf Basis der Gegenseitigkeit unter den gleichen Voraussetzungen eine Beschäftigung aufnehmen dürfen;
+- 14a. Staatsangehörige der Vereinigten Staaten von Amerika, die das 18. Lebensjahr vollendet und das 31. Lebensjahr nicht überschritten haben, hinsichtlich ihrer Beschäftigung während eines längstens zwölfmonatigen Ferienaufenthalts im Bundesgebiet, sofern österreichische Staatsangehörige in den Vereinigten Staaten von Amerika im Rahmen eines bilateralen Programmes für berufliche Entwicklung und kulturellen Austausch eine Beschäftigung aufnehmen dürfen;
 - 15. Staatsangehörige der Volksrepublik China, die nachweislich ausgebildete Spezialitätenköche/köchinnen in der gehobenen Gastronomie sind, für eine Beschäftigung als Spezialitätenkoch/köchin in der gehobenen Gastronomie über einen Zeitraum von längstens drei Jahren, sofern österreichische Staatsbürger/innen in der Volksrepublik China auf Basis der Gegenseitigkeit unter den gleichen Voraussetzungen eine Beschäftigung aufnehmen dürfen;
 - 16. AusländerInnen, die seit mindestens drei Monaten zum Asylverfahren zugelassen sind, hinsichtlich der Erbringung von einfachen haushaltstypischen Dienstleistungen in Privathaushalten gemäß § 1 Abs. 1 des Dienstleistungsscheckgesetzes (DLSG), BGBl. I Nr. 45/2005.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40259570","since":"2024-01-17","amended_by":"BGBl. II Nr. 13/2024"} -->
+<!-- {"label":"§ 2","id":"NOR40260387","since":"2024-02-20","amended_by":"BGBl. II Nr. 59/2024"} -->
 
 § 2. (1) Diese Verordnung tritt mit 1. Oktober 1990 in Kraft.
 (2) § 1 Z 4, 7 und 8 in der Fassung der Verordnung BGBl. Nr. 729/1993 treten mit 1. November 1993 in Kraft.
@@ -51,3 +52,4 @@ absolviert haben und zur Berufsausübung berechtigt sind;
 (10) § 1 Z 6 und 12 in der Fassung der Verordnung BGBl. II Nr. 325/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (11) § 1 Z 2, 13, und 14 in der Fassung der Verordnung BGBl. II Nr. 176/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (12) § 1 Z 6 in der Fassung der Verordnung BGBl. II Nr. 13/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(11) (Anm.: gemeint: (13)) § 1 Z 14 und 14a in der Fassung der Verordnung BGBl. II Nr. 59/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
