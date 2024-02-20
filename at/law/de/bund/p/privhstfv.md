@@ -13,7 +13,7 @@ language_status: "official"
 # Privathochschul-Studienförderungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40248152","since":"2022-11-04"} -->
+<!-- {"label":"§ 1","id":"NOR40259641","since":"2024-02-20","amended_by":"BGBl. II Nr. 15/2024"} -->
 
 **Begünstigter Personenkreis**
 § 1. Personen gemäß § 2 StudFG, die zu einem gemäß § 24 des Hochschul-Qualitätssicherungsgesetzes (HS-QSG), BGBl. I Nr. 74/2011, akkreditierten Studiengang an nachfolgenden Privathochschulen oder Privatuniversitäten zugelassen sind, werden Förderungen nach den Bestimmungen des Studienförderungsgesetzes gewährt:
@@ -33,8 +33,9 @@ language_status: "official"
 - 14. Gustav Mahler Privatuniversität für Musik,
 - 15. Central European University Private University,
 - 16. Webster Vienna Private University,
-- 17. Charlotte Fresenius Privatuniversität und
-- 18. Stella Vorarlberg Privathochschule für Musik.
+- 17. Charlotte Fresenius Privatuniversität,
+- 18. Stella Vorarlberg Privathochschule für Musik und
+- 19. Joseph Haydn Privathochschule.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40248153","since":"2022-11-04"} -->
@@ -61,7 +62,8 @@ language_status: "official"
 § 5. Mit Ablauf des Tages der Kundmachung dieser Verordnung treten die Verordnung des Bundesministers für Wissenschaft und Forschung über die Studienförderung für Studierende an Privatuniversitäten (Privatuniversitäten-Studienförderungsverordnung – PUStFV), BGBl. II Nr. 50/2008, in der geltenden Fassung, und die Verordnung der Bundesministerin für Bildung, Wissenschaft und Kultur über die Studienförderung für Studierende an der Webster University Vienna, BGBl. II Nr. 294/2001 außer Kraft.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40248157","since":"2022-11-04"} -->
+<!-- {"label":"§ 6","id":"NOR40259642","since":"2024-02-20","amended_by":"BGBl. II Nr. 15/2024"} -->
 
 **Wirksamkeitsbeginn**
-§ 6. Diese Verordnung ist auf Anträge ab dem Wintersemester 2022/23 anzuwenden.
+§ 6. (1) Diese Verordnung ist auf Anträge ab dem Wintersemester 2022/23 anzuwenden.
+(2) Diese Verordnung in der Fassung der Verordnung BGBl. II Nr. 15/2024 tritt mit 20. Februar 2024 in Kraft.
