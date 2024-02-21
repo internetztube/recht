@@ -77,7 +77,7 @@ gesondert zu begrenzen; die Frist hat fünf Jahre zu betragen.
 (4) § 1 Abs. 5 Z 4, § 4 Abs. 5, Anlage A Pkt. 2 und Pkt. 18, Anlage A Fußnote c), i) und j) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40215085","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"Anl. 1","id":"NOR40260389","since":"2024-02-21","amended_by":"BGBl. II Nr. 60/2024"} -->
 
 **ANLAGE A**
 | Emissionsbegrenzungen gemäß § 1 |
@@ -141,7 +141,7 @@ gesondert zu begrenzen; die Frist hat fünf Jahre zu betragen.
 | BSB5 |
 | ber. als O2 |
 | 22. Adsorb. org. geb. | 0,2 mg/l | 0,2 mg/l |
-| Halogene (AOX) | i) | i) |
+| Halogene (AOX) | j) | j) |
 | ber. als Cl |
 | 23. Summe anion. | 1,0 mg/l | keine nachteilige |
 | und nichtion. | Beeinflussung des |
