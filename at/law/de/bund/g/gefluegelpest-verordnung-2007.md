@@ -844,7 +844,7 @@ zu erfolgen.
 - 3. die Entscheidung 2006/437/EG über die Genehmigung eines Handbuchs zur Diagnose der Aviären Influenza gemäß der Richtlinie 2005/94/EG, ABl. Nr. L 237 vom 31.08.2006 S. 1.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40257295","since":"2023-12-05","amended_by":"BGBl. II Nr. 350/2023"} -->
+<!-- {"label":"§ 62","id":"NOR40260449","since":"2024-02-23","amended_by":"BGBl. II Nr. 62/2024"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Diese Verordnung tritt mit 1. November 2007, nicht aber vor Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
@@ -861,9 +861,10 @@ zu erfolgen.
 (10) Die Anlage 1 in der Fassung von BGBl. II Nr. 22/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft
 (11) Die Anlage 1 in der Fassung von BGBl. II Nr. 108/2023 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (12) Die Anlage 1 in der Fassung von BGBl. II Nr. 350/2023 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(13) Die Anlage 1 in der Fassung von BGBl. II Nr. 62/2024 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40257296","since":"2023-12-05","amended_by":"BGBl. II Nr. 350/2023"} -->
+<!-- {"label":"Anl. 1","id":"NOR40260450","since":"2024-02-23","amended_by":"BGBl. II Nr. 62/2024"} -->
 
 **Anlage 1**
 **(zu § 8)**
@@ -990,6 +991,21 @@ Rust
 - 15. Weistrach
 - 16. Wolfsbach
 - 17. Zeillern
+**Im Bezirk Horn die Gemeinden:**
+- 1. Japons
+- 2. Drosendorf-Zissersdorf
+- 3. Langau
+- 4. Geras
+- 5. Pernegg
+- 6. Irnfritz-Messern
+- 7. Weitersfeld
+**im Bezirk Waidhofen an der Thaya die Gemeinden:**
+- 1. Raabs an der Thaya
+- 2. Ludweis-Aigen
+- 3. Groß-Siegharts
+- 4. Karlstein an der Thaya
+- 5. Waidhofen an der Thaya
+- 6. Dietmanns
 **IV. Oberösterreich**
 **die Stadt:**
 Steyr
