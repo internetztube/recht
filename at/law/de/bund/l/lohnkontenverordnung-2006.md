@@ -13,7 +13,7 @@ language_status: "official"
 # Lohnkontenverordnung 2006
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40251239","since":"2023-02-28","amended_by":"BGBl. II Nr. 55/2023"} -->
+<!-- {"label":"§ 1","id":"NOR40260522","since":"2024-02-24","amended_by":"BGBl. II Nr. 64/2024"} -->
 
 § 1. (1) Folgende Daten sind fortlaufend in das Lohnkonto einzutragen:
 - 1. Der gezahlte Arbeitslohn (einschließlich sonstiger Bezüge und Vorteile im Sinne des § 25 EStG 1988) ohne jeden Abzug unter Angabe des Zahltages und des Lohnzahlungszeitraumes,
@@ -37,8 +37,10 @@ language_status: "official"
 - 19. vom Arbeitgeber geleistete Ersätze für Kosten
   - a) des Aufladens an einer öffentlichen Ladestation gemäß § 4c Abs. 1 Z 2 lit. a der Sachbezugswerteverordnung, BGBl. II Nr. 416/2001,
   - b) des Aufladens samt der Lademenge in Kilowattstunden gemäß § 4c Abs. 1 Z 2 lit. b der Sachbezugswerteverordnung,
-  - c) des Aufladens gemäß § 8 Abs. 9 Z 2 der Sachbezugswerteverordnung (pauschale Monatsbeträge) samt dem Nachweis, dass die vom Arbeitnehmer verwendete Ladeeinrichtung nicht in der Lage ist die Lademenge diesem Kraftfahrzeug zuzuordnen und
-  - d) der Anschaffung einer Ladeeinrichtung gemäß § 4c Abs. 1 Z 3 der Sachbezugswerteverordnung.
+  - c) des Aufladens gemäß § 8 Abs. 9 Z 2 der Sachbezugswerteverordnung (pauschale Monatsbeträge) samt dem Nachweis, dass die Zuordnung der Lademenge zu diesem Kraftfahrzeug nicht sichergestellt werden kann und
+  - d) der Anschaffung einer Ladeeinrichtung gemäß § 4c Abs. 1 Z 3 der Sachbezugswerteverordnung,
+- 20. die Zinsenersparnis eines Arbeitnehmers gemäß § 5 Abs. 1 der Sachbezugswerteverordnung; weiters ist ein Nachweis der Gewährung des Gehaltsvorschusses oder Arbeitgeberdarlehens sowie des maßgeblichen Referenzzinssatzes gemäß § 5 Abs. 3 Z 1 der Sachbezugswerteverordnung für die gesamte Laufzeit des Darlehens zum Lohnkonto zu nehmen,
+- 21. die Gewährung einer Start-Up-Mitarbeiterbeteiligung gemäß § 67a EStG 1988, die gesamte Höhe der Beteiligung in Prozent, der Zufluss gemäß § 67a Abs. 3 EStG 1988 sowie die Beendigung des Dienstverhältnisses ohne Zufluss gemäß § 67a Abs. 3 Z 2 EStG 1988.
 (2) Die Daten der Z 1 bis 4 sind getrennt nach
 - – Bezügen, die nach dem Tarif (§ 66 EStG 1988), und
 - – Bezügen, die nach festen Steuersätzen (§ 67 EStG 1988) zu versteuern sind,
@@ -46,17 +48,18 @@ einzutragen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 383/2015)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40251240","since":"2023-02-28","amended_by":"BGBl. II Nr. 55/2023"} -->
+<!-- {"label":"§ 2","id":"NOR40260523","since":"2024-02-24","amended_by":"BGBl. II Nr. 64/2024"} -->
 
 § 2. Folgende Bezüge, die nicht zum steuerpflichtigen Arbeitslohn gehören (§§ 3 und 26 EStG 1988), sind in das Lohnkonto aufzunehmen:
-- 1. Die steuerfreien Bezüge gemäß §§ 3 Abs. 1 Z 4 lit. a, 5 lit. a und c, 8, 9, 10, 11, 12, 13 lit. b, 15 lit. a, b und c, 16, soweit es sich um freiwillige Zuwendungen zur Beseitigung von Katastrophenschäden handelt, 16d, 22, 23, 24, 30 und 35 EStG 1988,
+- 1. Die steuerfreien Bezüge gemäß §§ 3 Abs. 1 Z 4 lit. a, 5 lit. a und c, 8, 9, 10, 11, 12, 13 lit. b, 15 lit. a, b und c, 16, soweit es sich um freiwillige Zuwendungen zur Beseitigung von Katastrophenschäden handelt, 16c, 16d, 22, 23, 24, 30 und 35 EStG 1988,
 - 2. die steuerfreien Bezüge gemäß § 3 Abs. 1 Z 16b EStG 1988, die nicht steuerbaren Leistungen gemäß § 26 Z 4 EStG 1988, soweit es sich um Tagesgelder, Kilometergelder und pauschale Nächtigungsgelder handelt, sowie gemäß § 26 Z 5 lit. b, 6, 7 lit. a und Z 9 EStG 1988; bei § 26 Z 5 lit. b EStG 1988 ist ein Nachweis über die Höhe der Kosten der übernommenen Wochen-, Monats- oder Jahreskarte zum Lohnkonto zu nehmen.
 - 3. steuerfreie Mitarbeiterrabatte gemäß § 3 Abs. 1 Z 21 EStG 1988, die im Einzelfall 20% übersteigen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40067433","since":"2005-08-24"} -->
+<!-- {"label":"§ 3","id":"NOR40260524","since":"2024-02-24","amended_by":"BGBl. II Nr. 64/2024"} -->
 
-§ 3. Für Arbeitnehmer, die ausschließlich Bezüge gemäß § 25 Abs. 1 Z 4 lit. b EStG 1988 erhalten, die den Betrag von monatlich 200 Euro nicht übersteigen, kann die Führung eines Lohnkontos entfallen, sofern die erforderlichen Daten aus anderen Aufzeichnungen hervorgehen.
+§ 3. (1) Für Arbeitnehmer, die ausschließlich Bezüge gemäß § 25 Abs. 1 Z 4 lit. b EStG 1988 erhalten, die den Betrag von monatlich 200 Euro nicht übersteigen, kann die Führung eines Lohnkontos entfallen, sofern die erforderlichen Daten aus anderen Aufzeichnungen hervorgehen.
+(2) Für Arbeitnehmer, die ausschließlich steuerfreie pauschale Reiseaufwandsentschädigungen gemäß § 3 Abs. 1 Z 16c EStG 1988 erhalten, kann die Führung eines Lohnkontos entfallen, sofern die erforderlichen Daten aus anderen Aufzeichnungen hervorgehen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40067434","since":"2005-08-24"} -->
@@ -64,9 +67,10 @@ einzutragen.
 § 4. Die Daten gemäß § 76 Abs. 1 EStG 1988 sowie gemäß Abs. 1 und 2 dieser Verordnung brauchen für Arbeitnehmer, die im Inland weder der beschränkten noch der unbeschränkten Steuerpflicht unterliegen, insoweit nicht in einem Lohnkonto angeführt werden, als sie aus anderen Aufzeichnungen des Arbeitgebers hervorgehen. Dies gilt nicht für Arbeitnehmer, die von inländischen Arbeitgebern ins Ausland entsendet werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40246696","since":"2022-08-10","amended_by":"BGBl. II Nr. 303/2022"} -->
+<!-- {"label":"§ 5","id":"NOR40260525","since":"2024-02-24","amended_by":"BGBl. II Nr. 64/2024"} -->
 
 § 5. (1) Diese Verordnung ist auf Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2005 enden.
 (2) Die Verordnung des Bundesministers für Finanzen, mit der Daten, die in ein Lohnkonto einzutragen sind, sowie Erleichterungen bei der Lohnkontenführung für das Kalenderjahr 2005 festgelegt werden (Lohnkontenverordnung 2005), BGBl. II Nr. 116/2005, tritt außer Kraft.
 (3) Für das Kalenderjahr 2022 ist im Lohnkonto iSd § 1 Abs. 1 einzutragen, ob eine außerordentliche Einmalzahlung nach § 772a ASVG, § 400a GSVG, § 394a BSVG, § 95h PG 1965 oder § 60 Abs. 19 BB-PG zugewendet wurde.
 (4) Für die Kalenderjahre 2022 und 2023 ist zusätzlich zu den Bezügen gemäß § 2 Z 1 die steuerfreie Teuerungsprämie gemäß § 124b Z 408 EStG 1988 in das Lohnkonto aufzunehmen und auszuweisen, in welcher Höhe diese auf Grund einer lohngestaltenden Vorschrift gemäß § 68 Abs. 5 Z 1 bis 7 EStG 1988 geleistet wurde.
+(5) Für das Kalenderjahr 2024 ist zusätzlich zu den Bezügen gemäß § 2 Z 1 die steuerfreie Mitarbeiterprämie gemäß § 124b Z 447 EStG 1988 aufzunehmen.
