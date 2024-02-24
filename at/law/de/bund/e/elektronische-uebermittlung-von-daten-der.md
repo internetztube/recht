@@ -13,12 +13,14 @@ language_status: "official"
 # Elektronische Übermittlung von Daten der Lohnzettel
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40230724","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40260527","since":"2024-02-24","amended_by":"BGBl. II Nr. 65/2024"} -->
 
 § 1. (1) Die elektronische Übermittlung der Daten von
-- – Meldungen gemäß § 3 Abs. 2 EStG 1988,
-- – Lohnzetteln gemäß § 69 Abs. 2 bis 9 sowie § 84 Abs. 1 EStG 1988 und
-- – Mitteilungen gemäß § 109a EStG 1988
+- – Mitteilungen gemäß § 3 Abs. 1 Z 16c EStG 1988,
+- – Mitteilungen gemäß § 3 Abs. 2 EStG 1988,
+- – Lohnzetteln gemäß § 69 Abs. 2 bis 9 sowie § 84 Abs. 1 EStG 1988,
+- – Lohnbescheinigungen gemäß § 84a EStG 1988,
+- – Mitteilungen gemäß § 109a EStG 1988 und
 - – Mitteilungen gemäß § 109b EStG 1988
 hat grundsätzlich über eine Übermittlungsstelle zu erfolgen.
 (2) Die elektronische Übermittlung von Daten gemäß Absatz 1 durch
