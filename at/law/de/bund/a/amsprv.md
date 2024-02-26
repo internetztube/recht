@@ -133,7 +133,7 @@ umfasst den im Folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
   - d) Arbeitsmarktservice Feldkirch in Feldkirch für den Verwaltungsbezirk Feldkirch
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40248981","since":"2023-01-01","amended_by":"BGBl. II Nr. 458/2022"} -->
+<!-- {"label":"§ 4","id":"NOR40258234","since":"2024-02-26","amended_by":"BGBl. II Nr. 398/2023"} -->
 
 § 4. (1) Im Bereich der Landesgeschäftsstelle Wien sind die regionalen Organisationen auch nach fachlichen Gesichtspunkten eingerichtet (§ 19 Abs. 1 letzter Satz AMSG).
 (2) Nach Bezirken sind eingerichtet:
@@ -141,7 +141,7 @@ umfasst den im Folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
 - 2. Arbeitsmarktservice Wien Austria Campus für den 2. Bezirk
 - 3. Arbeitsmarktservice Wien Redergasse für die Bezirke 5/6/7/8
 - 4. Arbeitsmarktservice Wien Währinger Gürtel für die Bezirke 9/19
-- 5. Arbeitsmarktservice Wien Laxenburger Straße für den 10. Bezirk
+- 5. Arbeitsmarktservice Wien Favoritenstraße für den 10. Bezirk
 - 6. Arbeitsmarktservice Wien Hauffgasse für den 11. Bezirk
 - 7. Arbeitsmarktservice Wien Schönbrunner Straße für die Bezirke 12/23
 - 8. Arbeitsmarktservice Wien Hietzinger Kai für die Bezirke 13/14
