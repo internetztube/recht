@@ -972,7 +972,7 @@ haben abweichend von § 13 VwGVG keine aufschiebende Wirkung. Dies gilt auch fü
 § 43. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40258349","since":"2023-12-31","amended_by":"BGBl. I Nr. 182/2023"} -->
+<!-- {"label":"§ 44","id":"NOR40260244","since":"2024-02-27","amended_by":"BGBl. I Nr. 6/2024"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
@@ -1024,6 +1024,7 @@ entfallen.
 - 2. § 35 Abs. 1, 1d, 1e, 1f und 5, § 35a sowie § 46 zweiter Satz mit 2. Jänner 2024 und
 - 3. § 2 Abs. 1 Z 15, § 13 Abs. 4 Z 1 lit. n, § 17 Abs. 6a, § 19 Abs. 3 Z 5a und § 39 Abs. 1 mit 17. Februar 2024.
 Die für die Aufnahme der Tätigkeit der KommAustria und der RTRGmbH in den durch das Bundesgesetz BGBl. I Nr. 182/2023 hinzutretenden Aufgabenbereichen notwendigen organisatorischen und personellen Maßnahmen können bereits vor dem Tag des Inkrafttretens getroffen werden.
+(36) § 17 Abs. 8, § 18 Abs. 3a, § 19 Abs. 3 Z 5a, § 20c samt Überschrift und § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2024 treten mit 1. Jänner 2024 in Kraft.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40257618","since":"2024-01-01","amended_by":"BGBl. I Nr. 163/2023"} -->
