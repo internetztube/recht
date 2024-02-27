@@ -243,7 +243,7 @@ Gemeinden gelten unabhängig von der Zahl ihrer Einwohner als Rechtsträger, die
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 51/2012)
 
 ## Art. 15
-<!-- {"label":"Art. 15","id":"NOR40211946","since":"2019-02-01","amended_by":"BGBl. I Nr. 14/2019"} -->
+<!-- {"label":"Art. 15","id":"NOR40260251","since":"2024-02-27","amended_by":"BGBl. I Nr. 5/2024"} -->
 
 Artikel 15. (1) Soweit eine Angelegenheit nicht ausdrücklich durch die Bundesverfassung der Gesetzgebung oder auch der Vollziehung des Bundes übertragen ist, verbleibt sie im selbständigen Wirkungsbereich der Länder.
 (2) In den Angelegenheiten der örtlichen Sicherheitspolizei, das ist des Teiles der Sicherheitspolizei, der im ausschließlichen oder überwiegenden Interesse der in der Gemeinde verkörperten örtlichen Gemeinschaft gelegen und geeignet ist, durch die Gemeinschaft innerhalb ihrer örtlichen Grenzen besorgt zu werden, wie die Wahrung des öffentlichen Anstandes und die Abwehr ungebührlicherweise hervorgerufenen störenden Lärmes, steht dem Bund die Befugnis zu, die Führung dieser Angelegenheiten durch die Gemeinde zu beaufsichtigen und wahrgenommene Mängel durch Weisungen an den Landeshauptmann (Art. 103) abzustellen. Zu diesem Zweck können auch Inspektionsorgane des Bundes in die Gemeinde entsendet werden; hievon ist in jedem einzelnen Fall der Landeshauptmann zu verständigen.
@@ -251,7 +251,9 @@ Artikel 15. (1) Soweit eine Angelegenheit nicht ausdrücklich durch die Bundesve
 (4) Inwieweit in den Angelegenheiten der Straßenpolizei mit Ausnahme der örtlichen Straßenpolizei (Art. 118 Abs. 3 Z 4) und der Strom- und Schifffahrtspolizei auf Binnengewässern mit Ausnahme der Donau, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer für das Gebiet einer Gemeinde, in dem die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, der Landespolizeidirektion die Vollziehung übertragen wird, wird durch übereinstimmende Gesetze des Bundes und des betreffenden Landes geregelt.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 51/2012)
 (6) Soweit dem Bund bloß die Gesetzgebung über die Grundsätze vorbehalten ist, obliegt innerhalb des bundesgesetzlich festgelegten Rahmens die nähere Ausführung der Landesgesetzgebung. Das Bundesgesetz kann für die Erlassung der Ausführungsgesetze eine Frist bestimmen, die ohne Zustimmung des Bundesrates nicht kürzer als sechs Monate und nicht länger als ein Jahr sein darf. Wird diese Frist von einem Land nicht eingehalten, so geht die Zuständigkeit zur Erlassung des Ausführungsgesetzes für dieses Land auf den Bund über. Sobald das Land das Ausführungsgesetz erlassen hat, tritt das Ausführungsgesetz des Bundes außer Kraft. Sind vom Bund keine Grundsätze aufgestellt, so kann die Landesgesetzgebung solche Angelegenheiten frei regeln. Sobald der Bund Grundsätze aufgestellt hat, sind die landesgesetzlichen Bestimmungen binnen der bundesgesetzlich zu bestimmenden Frist dem Grundsatzgesetz anzupassen.
-(7) Die Kundmachung der im Landesgesetzblatt zu verlautbarenden Rechtsvorschriften (Art. 97 Abs. 1) sowie der Rechtsvorschriften der Gemeinden, der Gemeindeverbände und der sonstigen im Bereich der Vollziehung der Länder eingerichteten Behörden kann im Rahmen des Rechtsinformationssystems des Bundes erfolgen.
+(7) Im Rahmen des Rechtsinformationssystems des Bundes können erfolgen:
+- 1. die Kundmachung der im Landesgesetzblatt zu verlautbarenden Rechtsvorschriften (Art. 97 Abs. 1);
+- 2. die Kundmachung der Rechtsvorschriften sowie die Vornahme sonstiger amtlicher Verlautbarungen der im Bereich der Vollziehung der Länder eingerichteten Organe, der Gemeinden und der Gemeindeverbände.
 (8) In den Angelegenheiten, die nach Art. 11 und 12 der Bundesgesetzgebung vorbehalten sind, steht dem Bund das Recht zu, die Einhaltung der von ihm erlassenen Vorschriften wahrzunehmen.
 (9) Die Länder sind im Bereich ihrer Gesetzgebung befugt, die zur Regelung des Gegenstandes erforderlichen Bestimmungen auch auf dem Gebiet des Straf- und Zivilrechtes zu treffen.
 (10) In Landesgesetzen, durch die die bestehende Organisation der Behörden der allgemeinen staatlichen Verwaltung in den Ländern geändert oder neu geregelt wird, kann eine sprengelübergreifende Zusammenarbeit von Bezirksverwaltungsbehörden einschließlich der Organe der Städte mit eigenem Statut (Art. 116 Abs. 3), insbesondere auch die Übertragung behördlicher Zuständigkeiten, vorgesehen werden.
@@ -1571,7 +1573,7 @@ vorgesehen werden. In den Angelegenheiten der Vollziehung des Bundes, die nicht 
 (5) Von der Zuständigkeit der Verwaltungsgerichte ausgeschlossen sind Rechtssachen, die zur Zuständigkeit der ordentlichen Gerichte oder des Verfassungsgerichtshofes gehören sofern nicht in diesem Gesetz anderes bestimmt ist.
 
 ## Art. 131
-<!-- {"label":"Art. 131","id":"NOR40211957","since":"2019-02-01","amended_by":"BGBl. I Nr. 14/2019"} -->
+<!-- {"label":"Art. 131","id":"NOR40260257","since":"2024-02-27","amended_by":"BGBl. I Nr. 5/2024"} -->
 
 Artikel 131. (1) Soweit sich aus Abs. 2 und 3 nicht anderes ergibt, erkennen über Beschwerden nach Art. 130 Abs. 1 die Verwaltungsgerichte der Länder.
 (2) Soweit sich aus Abs. 3 nicht anderes ergibt, erkennt das Verwaltungsgericht des Bundes über Beschwerden gemäß Art. 130 Abs. 1 in Rechtssachen in den Angelegenheiten der Vollziehung des Bundes, die unmittelbar von Bundesbehörden besorgt werden. Sieht ein Gesetz gemäß Art. 130 Abs. 2 Z 2 eine Zuständigkeit der Verwaltungsgerichte vor, erkennt das Verwaltungsgericht des Bundes über Beschwerden in Rechtssachen in den Angelegenheiten des öffentlichen Auftragswesens, die gemäß Art. 14b Abs. 2 Z 1 in Vollziehung Bundessache sind. Sieht ein Gesetz gemäß Art. 130 Abs. 2 Z 3 eine Zuständigkeit der Verwaltungsgerichte vor, erkennt das Verwaltungsgericht des Bundes über Streitigkeiten in dienstrechtlichen Angelegenheiten der öffentlich Bediensteten des Bundes.
@@ -1581,10 +1583,11 @@ Artikel 131. (1) Soweit sich aus Abs. 2 und 3 nicht anderes ergibt, erkennen üb
 - 2. eine Zuständigkeit der Verwaltungsgerichte des Bundes vorgesehen werden:
   - a) in Rechtssachen in den Angelegenheiten der Umweltverträglichkeitsprüfung für Vorhaben, bei denen mit erheblichen Auswirkungen auf die Umwelt zu rechnen ist (Art. 10 Abs. 1 Z 9 und Art. 11 Abs. 1 Z 7);
   - b) in Rechtssachen in den Angelegenheiten des Art. 14 Abs. 1 und 5;
-  - c) in sonstigen Rechtssachen in den Angelegenheiten der Vollziehung des Bundes, die nicht unmittelbar von Bundesbehörden besorgt werden, sowie in den Angelegenheiten der Art. 11, 12, 14 Abs. 2 und 3 und 14a Abs. 3.
-Bundesgesetze gemäß Z 1 und Z 2 lit. c dürfen nur mit Zustimmung der Länder kundgemacht werden.
+  - c) in sonstigen Rechtssachen in den Angelegenheiten der Vollziehung des Bundes, die nicht unmittelbar von Bundesbehörden besorgt werden, sowie in den Angelegenheiten der Art. 11, 12, 14 Abs. 2 und 3 und 14a Abs. 3 und 4;
+  - d) in Rechtssachen betreffend Beschwerden, Streitigkeiten oder Anträge gemäß Art. 130 Abs. 2 Z 4.
+Bundesgesetze gemäß Z 1 und Z 2 lit. c und d dürfen nur mit Zustimmung der Länder kundgemacht werden.
 (5) Durch Landesgesetz kann in Rechtssachen in den Angelegenheiten des selbständigen Wirkungsbereiches der Länder eine Zuständigkeit der Verwaltungsgerichte des Bundes vorgesehen werden. Art. 97 Abs. 2 gilt sinngemäß.
-(6) Über Beschwerden in Rechtssachen, in denen ein Gesetz gemäß Art. 130 Abs. 2 Z 1 und 4 eine Zuständigkeit der Verwaltungsgerichte vorsieht, erkennen die in dieser Angelegenheit gemäß den Abs. 1 bis 4 dieses Artikels zuständigen Verwaltungsgerichte. Ist gemäß dem ersten Satz keine Zuständigkeit gegeben, erkennen über solche Beschwerden die Verwaltungsgerichte der Länder.
+(6) Über Beschwerden in Rechtssachen, in denen ein Gesetz gemäß Art. 130 Abs. 2 Z 1 und 4 eine Zuständigkeit der Verwaltungsgerichte vorsieht, erkennen die in dieser Angelegenheit gemäß den Abs. 1 bis 5 dieses Artikels zuständigen Verwaltungsgerichte. Ist gemäß dem ersten Satz keine Zuständigkeit gegeben, erkennen über solche Beschwerden die Verwaltungsgerichte der Länder.
 
 ## Art. 132
 <!-- {"label":"Art. 132","id":"NOR40197302","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -1920,7 +1923,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR40249129","since":"2022-12-31","amended_by":"BGBl. I Nr. 222/2022"} -->
+<!-- {"label":"Art. 151","id":"NOR40260259","since":"2024-02-27","amended_by":"BGBl. I Nr. 5/2024"} -->
 
 Artikel 151. (1) Die Art. 78d und 118 Abs. 8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Jänner 1992 in Kraft. Am 1. Jänner 1992 vorhandene Wachkörper bleiben in ihrem Bestand unberührt; diese Bestimmung tritt mit 1. Jänner 1992 in Kraft.
 (2) Die Art. 10 Abs. 1 Z 7, 52a, 78a bis 78c, Art. 102 Abs. 2, die Bezeichnungsänderungen im dritten Hauptstück und in Art. 102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Mai 1993 in Kraft.
@@ -2060,6 +2063,7 @@ Art. 51a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2003 ist bis zum Abla
 (65) Art. 69 Abs. 3 in der Fassung des Art. 19 Z 1 des Bundesgesetzes BGBl. I Nr. 16/2020 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft. Art. 69 Abs. 3 in der Fassung des Art. 19 Z 2 des genannten Bundesgesetzes tritt mit 1. Juli 2023 in Kraft.
 (66) Art. 117 Abs. 3 in der Fassung des Art. 5 Z 1 des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft. Art. 117 Abs. 3 in der Fassung des Art. 5 Z 2 des genannten Bundesgesetzes tritt mit 1. Juli 2023 in Kraft.
 (67) Art. 20 Abs. 5, Art. 122 Abs. 4 und Art. 123 Abs. 2 in der Fassung des Art. 1 des Bundesgesetzes BGBl. I Nr. 141/2022 treten mit 1. Jänner 2023 in Kraft. Art. 20 Abs. 5 in der Fassung des Art. 1 des Bundesgesetzes BGBl. I Nr. 141/2022 ist ausschließlich auf Studien, Gutachten und Umfragen anzuwenden, die ab diesem Zeitpunkt in Auftrag gegeben werden.
+(68) Art. 15 Abs. 7 und Art. 131 Abs. 4 und Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2024 treten mit Ablauf des Tages der Kundmachung in Kraft. Art. 22a, Art. 30 Abs. 7, Art. 52 Abs. 3a, Art. 67a Abs. 3, Art. 121 Abs. 5, Art. 148b Abs. 1 zweiter Satz und Abs. 2 und Art. 148e in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2024 treten mit 1. September 2025 in Kraft; gleichzeitig treten Art. 20 Abs. 3 bis 5, das Auskunftspflicht-Grundsatzgesetz, BGBl. Nr. 286/1987, das Auskunftspflichtgesetz, BGBl. Nr. 287/1987, und die die Angelegenheiten der Auskunftspflicht gemäß Art. 20 Abs. 4 regelnden landesgesetzlichen Bestimmungen außer Kraft. Art. 22a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2024 ist nur auf Informationen von allgemeinem Interesse anzuwenden, die ab dem 1. September 2025 entstehen; früher entstandene Informationen von allgemeinem Interesse können nach Maßgabe der genannten Bestimmung veröffentlicht werden. Auf die am 1. September 2025 anhängigen Verfahren gemäß den Auskunftspflichtgesetzen des Bundes und der Länder sind Art. 20 Abs. 3 und 4 in der bis zu diesem Zeitpunkt geltenden Fassung, die auf Grund des Art. 20 Abs. 4 erlassenen Gesetze und die auf deren Grundlage erlassenen Verordnungen weiter anzuwenden.
 (____________________
 Anm. 1: Die Vereinbarung tritt mit 1.1.2020 in Kraft, vgl. BGBl. I Nr. 106/2019.)
 
