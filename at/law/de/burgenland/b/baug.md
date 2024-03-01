@@ -45,7 +45,7 @@ language_status: "official"
 - 22. Werbe- und Ankündigungseinrichtungen von Wählergruppen, die sich an der Wahlwerbung für die Wahl zu einem allgemeinen Vertretungskörper oder zu den satzungsgebenden Organen einer gesetzlichen beruflichen Vertretung, für die Wahl zum Europäischen Parlament, des Bundespräsidenten oder für Volksabstimmungen, Volksbegehren und Volksbefragungen auf Grund landes- oder bundesgesetzlicher Vorschriften beteiligen, innerhalb von sechs Wochen vor dem Wahltag oder dem Tag der Volksabstimmung, der Volksbefragung oder des Volksbegehrens bis spätestens zwei Wochen danach.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40020726","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
+<!-- {"label":"§ 2","id":"LBG40026222","since":"2024-03-01","amended_by":"LGBl. Nr. 11/2024"} -->
 
 **§ 2**
 **Begriffsbestimmungen**
@@ -60,7 +60,7 @@ language_status: "official"
 (9) Ein Nebengebäude ist ein nicht für Wohnzwecke bestimmtes Gebäude, das aufgrund seiner Art, Größe und seines Verwendungszweckes einem anderen auf demselben Baugrundstück befindlichen Gebäude untergeordnet ist (Geräteschuppen, Gartenhäuschen und dgl.). Bei einer baulichen Verbindung eines Nebengebäudes mit dem Hauptgebäude liegt ein Nebengebäude dann vor, wenn die bauliche, optische sowie die funktionale Selbstständigkeit gegeben ist.
 (10) Ein Vorgarten ist der Grundstückteil zwischen der Grenze der öffentlichen Verkehrsfläche (Straßenfluchtlinie) und der vorderen Baulinie.
 (11) Ermittlung der Gebäudehöhe (Anlage 1):
-- 1. Bei einer Dachneigung bis einschließlich 45° ist die Gebäudehöhe von der Schnittlinie der jewieligen Gebäudefront mit dem verglichenen, gewachsenen Gelände bis zur Schnittlinie der Dachhaut, die auf der Außenwand aufliegt, zu messen. Das Gelände darf nur bis zu einem Höhenunterschied von 3m verglichen werden. Der von außen sichtbare höchste Punkt der Außenwand ist als Bezugspunkt anzunehmen, wenn sich daraus eine größere Höhe ergibt. Die der Dachform entsprechenden Giebelflächen bleiben außer Betracht.
+- 1. Bei einer Dachneigung bis einschließlich 45° ist die Gebäudehöhe von der Schnittlinie der jeweiligen Gebäudefront mit dem verglichenen, gewachsenen Gelände bis zur Schnittlinie der Dachhaut, die auf der Außenwand aufliegt, zu messen. Das Gelände darf nur bis zu einem Höhenunterschied von 3m verglichen werden. Der von außen sichtbare höchste Punkt der Außenwand ist als Bezugspunkt anzunehmen, wenn sich daraus eine größere Höhe ergibt. Die der Dachform entsprechenden Giebelflächen bleiben außer Betracht.
 - 2. Bei einer Dachneigung über 45° ist die Gebäudehöhe so zu ermitteln, dass die Differenz der sich aus dieser Dachneigung ergebenden Firsthöhe zu einer sich aus einer Dachneigung von 45° ergebenden Firsthöhe der Gebäudehöhe nach Z 1 hinzuzurechnen ist.
 - 3. Zurückgesetzte Geschoße sind nicht auf die Gebäudehöhe anzurechnen, wenn sich alle Bauteile innerhalb eines Neigungswinkels von 45°, gemessen von der Schnittlinie der Dachhaut die auf der Außenwand aufliegt bzw. von dem von außen sichtbaren höchsten Punkt der Außenwand, der gemäß Z 1 als Bezugspunkt angenommen wurde, befinden.
 (12) Als verbaute Fläche gilt die senkrechte Projektion des Bauwerkes einschließlich aller raumbildenden oder raumergänzenden Vorbauten, wobei als raumbildend oder raumergänzend jene Bauteile gelten, die wenigstens zwei Wände oder eine Überdachung aufweisen. Davon ausgenommen sind untergeordnete Bauteile (zB Balkone, Dachvorsprünge, Schutzdächer und dgl.).
@@ -344,6 +344,26 @@ hat die Baubehörde die Baubewilligung - erforderlichenfalls unter Auflagen, Bed
 (7) Ergibt die Prüfung des Bauvorhabens, dass die gemäß § 3 maßgeblichen baupolizeilichen Interessen nicht verletzt werden, hat die Baubehörde die Baubewilligung - erforderlichenfalls unter Auflagen, Bedingungen oder Befristungen - mit Bescheid zu erteilen.
 (8) Der Baubewilligungsbescheid ist allen Parteien zuzustellen. Dem Bauwerber sind gleichzeitig mit dem Bescheid zwei mit einem Bewilligungsvermerk (“Baubewilligung”, Bezeichnung der Behörde, Aktenzahl, Ort, Datum und Unterschrift) versehene Ausfertigungen der Baupläne und Baubeschreibungen zurückzustellen, wobei eine auf der Baustelle aufzulegen ist. Mit der Bauausführung darf erst begonnen werden, wenn die Baubewilligung in Rechtskraft erwachsen ist.
 
+## § 18a
+<!-- {"label":"§ 18a","id":"LBG40026223","since":"2024-03-01","amended_by":"LGBl. Nr. 11/2024"} -->
+
+**§ 18a**
+**Verfahren für Seveso-Betriebe**
+(1) Eine nach baurechtlichen Vorschriften des Landes erforderliche Bewilligung für Betriebe, die in den Anwendungsbereich der Richtlinie 2012/18/EU zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG, ABl. Nr. L 197 vom 24.07.2012 S. 1, fallen (Seveso-Betriebe), ist unbeschadet der Erfüllung der sonstigen bau- und raumordnungsrechtlichen Voraussetzungen nur zu erteilen, wenn der im Flächenwidmungsplan festgelegte Auswirkungsbereich eingehalten wird. Der Nachweis obliegt dem Bauwerber im Bauverfahren und ist der Landesregierung bekannt zu geben.
+(2) Der Neu-, Zu- und Umbau von Seveso-Betrieben, die Nutzungsänderung zu einem Seveso-Betrieb sowie die wesentliche Änderung von solchen Betrieben bedürfen einer Bewilligung und sind so zu planen und auszuführen, dass eine erhebliche Erhöhung des Risikos oder der Folgen eines schweren Unfalls, insbesondere hinsichtlich der Anzahl der betroffenen Personen, vermieden oder durch Setzung von sonstigen organisatorischen oder technischen Maßnahmen abgewendet werden kann. Eine wesentliche Änderung von Seveso-Betrieben ist jede Änderung der Anlage, des Betriebs, des Lagers, des Verfahrens oder der Art, der physikalischen Form oder der Menge des gefährlichen Stoffes, aus der sich erhebliche Auswirkungen auf die Gefahren schwerer Unfälle ergeben könnte oder die dazu führen könnte, dass ein Seveso-Betrieb der unteren Klasse im Sinne des Art. 3 Z 2 der Richtlinie 2012/18/EU zu einem Seveso-Betrieb der oberen Klasse im Sinne des Art. 3 Z 3 der Richtlinie 2012/18/EU wird oder umgekehrt.
+(3) Auf Grundstücken innerhalb des Auswirkungsbereichs eines bestehenden Seveso-Betriebs sind Neubauten sowie Zu- und Umbauten und bewilligungspflichtige Änderungen, wenn sie geeignet sind, eine erhebliche Erhöhung des Risikos oder der Folgen eines schweren Unfalls zu bewirken, so zu planen und auszuführen und dürfen nur unter der Voraussetzung bewilligt werden, dass eine erhebliche Erhöhung des Risikos oder der Folgen eines schweren Unfalls, insbesondere hinsichtlich der Anzahl der betroffenen Personen, vermieden oder durch Setzung von sonstigen organisatorischen oder technischen Maßnahmen abgewendet werden kann.
+(4) Für Verfahren gemäß Abs. 2 und 3 gelten folgende Bestimmungen:
+- 1. Die Vorhaben sind bei der jeweiligen Standortgemeinde zur allgemeinen Einsicht während der Amtsstunden für sechs Wochen aufzulegen und nach Maßgabe der technischen Möglichkeiten durch die Standortgemeinde im Internet zugänglich zu machen. Die Auflage ist durch Anschlag an der Amtstafel und im Landesamtsblatt für das Burgenland kundzumachen. Die Kundmachung hat Folgendes zu enthalten:
+  - a) den Gegenstand des Projekts,
+  - b) gegebenenfalls die Tatsache, dass das Projekt Gegenstand einer einzelstaatlichen oder grenzüberschreitenden Umweltverträglichkeitsprüfung oder von Konsultationen zwischen Mitgliedstaaten ist,
+  - c) die zuständige Behörde,
+  - d) den Ort und die Zeit der möglichen Einsichtnahme,
+  - e) den Hinweis auf die Möglichkeit und die Frist zur Abgabe einer Stellungnahme,
+  - f) die Art der möglichen Entscheidungen.
+- 2. Innerhalb der Auflagefrist haben die Parteien gemäß Z 3 das Recht schriftliche Stellungnahmen einzubringen. In der Kundmachung ist auf die Möglichkeit zur Einbringung solcher Stellungnahmen hinzuweisen. Bei der Entscheidung über die Baubewilligung ist auf diese Stellungnahmen Bedacht zu nehmen.
+- 3. Zusätzlich zu den Parteien im Sinne des § 21 Abs. 1 kommt den potentiell betroffenen Personen, Umweltorganisationen, die die Voraussetzungen gemäß § 19 Abs. 6 und 7 Umweltverträglichkeitsprüfungsgesetz 2000 - UVP-G 2000, BGBl. Nr. 697/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2023, erfüllen sowie Umweltorganisationen aus einem anderen Staat, wenn sich die Auswirkungen auf jenen Teil der Umwelt dieses Staates erstrecken, für deren Schutz die Umweltorganisation eintritt und sich die Umweltorganisation im anderen Staat am Verfahren gemäß § 18a beteiligen könnte, wenn dieses Vorhaben im anderen Staat ausgeführt würde, Parteistellung im durchzuführenden Baubewilligungsverfahren zu.
+- 4. Sofern den Parteien gemäß Z 3 nicht bereits auf Grund des § 21 Abs. 1 Parteistellung zukommt, können sie im Bauverfahren die Einhaltung des im Flächenwidmungsplan festgelegten Auswirkungsbereichs gemäß Abs. 1 und die Voraussetzungen des Abs. 2 und 3 als subjektiv-öffentliches Recht im Verfahren geltend machen. Nach Abschluss des Verfahrens hat die Behörde den Bescheid einschließlich aller nachfolgenden Aktualisierungen und die Ergebnisse der vor der Bescheiderlassung durchgeführten Konsultationen sowie eine Erklärung, wie diese im Rahmen der Bescheiderlassung berücksichtigt wurden, im Internet kundzumachen. Werden im Rechtsmittelverfahren Einwendungen oder Gründe erstmals vorgebracht, sind diese nicht zulässig, wenn ihr erstmaliges Vorbringen im Rechtsmittelverfahren missbräuchlich oder unredlich ist.
+
 ## § 19
 <!-- {"label":"§ 19","id":"LBG40008534","since":"2008-07-01","amended_by":"LGBl. Nr. 53/2008"} -->
 
@@ -528,7 +548,7 @@ Eine Nichtigerklärung ist nur zulässig:
 (6) Die Strafgelder fließen der Gemeinde zu, in der die Übertretung begangen wurde.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40024710","since":"2022-06-11","amended_by":"LGBl. Nr. 42/2022"} -->
+<!-- {"label":"§ 35","id":"LBG40026224","since":"2024-03-01","amended_by":"LGBl. Nr. 11/2024"} -->
 
 **§ 35**
 **Inkrafttreten und Übergangsbestimmungen**
@@ -548,15 +568,17 @@ Eine Nichtigerklärung ist nur zulässig:
 (11) Die Änderung im Inhaltsverzeichnis und § 33a in der Fassung des Gesetzes LGBl. Nr. 25/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (12) Die Änderung im Inhaltsverzeichnis und § 33a in der Fassung des Gesetzes LGBl. Nr. 83/2020 treten mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
 (13) § 1 Abs. 2 in der Fassung des Gesetzes, LGBl. Nr. 42/2022, treten mit dem der Kundmachung folgenden Tag in Kraft.
+(14) Das Inhaltsverzeichnis, § 2 Abs. 11 Z 1, § 18a und § 36 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 11/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40020746","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
+<!-- {"label":"§ 36","id":"LBG40026225","since":"2024-03-01","amended_by":"LGBl. Nr. 11/2024"} -->
 
 **§ 36**
 **Umsetzungs- und Informationsverfahrenshinweis**
 (1) Die Burgenländische Baugesetz-Novelle 2008, LGBl. Nr. 53/2008 dient der Umsetzung der Richtlinie 2002/91/EG über die Gesamtenergieeffizienz von Gebäuden, ABl. Nr. L 001 vom 16. 12. 2002 S. 65, und wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EWG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, ABl. Nr. L 204 vom 21. 07. 1998 S. 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05. 08. 1998 S. 18, und der Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20. 12. 2006 S. 81, der Europäischen Kommission notifiziert (Notifikationsnummer 2007/0538/A).
 (2) Die Burgenländische Baugesetz-Novelle 2012, LGBl. Nr. 11/2013, dient der Umsetzung der Richtlinie 2010/31/EU des Europäischen Rates und des Rates vom 19. Mai 2010 über die Gesamtenergieeffizienz von Gebäuden (Neufassung), ABl. Nr. L 153 vom 18.06.2010 und wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EWG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, ABl. Nr. L 204 vom 21.07.1998 S. 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S. 18, und der Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S. 81, der Europäischen Kommission notifiziert (Notifikationsnummer 2012/490/A).
 (3) Die Novelle zum Burgenländischen Baugesetz 1997, LGBl. Nr. 29/2019, wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission notifiziert (Notifikationsnummer 2018/602/A).
+(4) Die Novelle zum Burgenländischen Baugesetz 1997, LGBl. Nr. 11/2024, dient der Umsetzung der Richtlinie 2012/18/EU zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG, ABl. Nr. L 197 vom 24.07.2012 S. 1.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40014194","since":"2013-01-01","amended_by":"LGBl. Nr. 11/2013"} -->

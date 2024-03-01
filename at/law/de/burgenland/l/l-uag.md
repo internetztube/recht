@@ -115,7 +115,7 @@ Im Fall der Abberufung hat für den Rest der Funktionsperiode eine Neubestellung
 Die Burgenländische Landesumweltanwaltschaft unterliegt nicht der Verpflichtung zur Entrichtung von Landes- oder Gemeindeverwaltungsabgaben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40025311","since":"2023-02-02","amended_by":"LGBl. Nr. 8/2023"} -->
+<!-- {"label":"§ 11","id":"LBG40026236","since":"2024-03-01","amended_by":"LGBl. Nr. 11/2024"} -->
 
 **§ 11**
 **Inkrafttretens- und Übergangsbestimmungen**
@@ -124,8 +124,9 @@ Die Burgenländische Landesumweltanwaltschaft unterliegt nicht der Verpflichtung
 (3) § 3 ist sinngemäß auf anhängige Verfahren anzuwenden, wenn nach den Verwaltungsvorschriften eine Verhandlung durchzuführen ist und diese nach dem 1. September 2002 anberaumt wird.
 (4) § 3 Abs. 1 und § 5 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (5) § 2 Abs. 3, § 3 Abs. 1, § 8 Abs. 3, 5 und 6a, § 9 Abs. 1 und die Anlage 1 in der Fassung des Gesetzes LGBl. Nr. 8/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(6) Die Anlage 1 in der Fassung des Gesetzes LGBl. Nr. 11/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40025312","since":"2023-02-02","amended_by":"LGBl. Nr. 8/2023"} -->
+<!-- {"label":"Anl. 1","id":"LBG40026238","since":"2024-03-01","amended_by":"LGBl. Nr. 11/2024"} -->
 
 **Anlage 1**

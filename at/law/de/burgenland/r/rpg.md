@@ -236,6 +236,26 @@ Diese Erklärung ist in geeigneter Form öffentlich zugänglich zu machen.
 **Regelmäßige Überwachung**
 Die Landesregierung hat zu überwachen, ob die Durchführung des Landesraumordnungsplanes oder des Entwicklungsprogrammes erhebliche Auswirkungen auf die Umwelt hat. Erforderlichenfalls ist der Landesraumordnungsplan oder das Entwicklungsprogramm zu ändern.
 
+## § 22a
+<!-- {"label":"§ 22a","id":"LBG40026214","since":"2024-03-01","amended_by":"LGBl. Nr. 11/2024"} -->
+
+**§ 22a**
+**Raumverträglichkeitsprüfung für Seveso-Betriebe**
+(1) Die Verwendung von Flächen für Betriebe, die in den Anwendungsbereich der Richtlinie 2012/18/EU zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG, ABl. Nr. L 197 vom 24.07.2012 S. 1, fallen, ist vom Standpunkt der überörtlichen Raumplanung des Landes nur zulässig, wenn die Landesregierung auf Antrag die Raumverträglichkeit des Vorhabens durch Bescheid festgestellt hat.
+(2) Die Projektwerberin oder der Projektwerber hat dem Antrag alle zur Beurteilung des Gefahrenpotentials und des damit verbundenen Auswirkungsbereichs erforderlichen Unterlagen beizufügen. Der Antrag und die zur Beurteilung der Auswirkungen eines schweren Unfalls erforderlichen Unterlagen sind zur allgemeinen Einsicht beim Amt der Burgenländischen Landesregierung sowie nach Maßgabe der technischen Möglichkeiten im Internet für acht Wochen aufzulegen. Die Auflage ist im Landesamtsblatt für das Burgenland sowie durch Anschlag an den Amtstafeln der Bezirksverwaltungsbehörden und Gemeinden, die vom Auswirkungsbereich der Anlage betroffen sind, kundzumachen. Die Kundmachung hat Folgendes zu enthalten:
+- 1. den Gegenstand des Projekts,
+- 2. gegebenenfalls die Tatsache, dass das Projekt Gegenstand einer einzelstaatlichen oder grenzüberschreitenden Umweltverträglichkeitsprüfung oder von Konsultationen zwischen Mitgliedstaaten ist,
+- 3. die zuständige Behörde,
+- 4. den Ort und die Zeit der möglichen Einsichtnahme,
+- 5. den Hinweis auf die Möglichkeit und die Frist zur Abgabe einer Stellungnahme,
+- 6. die Art der möglichen Entscheidungen.
+(3) Die Auflage- und Kundmachungsfrist läuft ab Verlautbarung im Landesamtsblatt für das Burgenland. Innerhalb der Auflagefrist haben die in Abs. 4 genannten Personen das Recht schriftliche Stellungnahmen zur Raumverträglichkeit einzubringen. Die Kundmachung hat auf die Möglichkeit zur Einbringung solcher Stellungnahmen hinzuweisen. Bei der Entscheidung über die Raumverträglichkeit ist auf diese Stellungnahmen Bedacht zu nehmen.
+(4) Parteistellung haben die Projektwerberin oder der Projektwerber, die Gemeinden, die vom Auswirkungsbereich des Seveso-Betriebs betroffen sind, die Burgenländische Landesumweltanwaltschaft gemäß § 3 Gesetz über die Burgenländische Landesumweltanwaltschaft - Bgld. L-UAG, LGBl. Nr. 78/2002, in der jeweils geltenden Fassung, potentiell betroffene Personen, Umweltorganisationen, die die Voraussetzungen gemäß § 19 Abs. 6 und 7 UVP-G 2000, BGBl. Nr. 697/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2023, erfüllen, sowie Umweltorganisationen aus einem anderen Staat, wenn sich die Auswirkungen auf jenen Teil der Umwelt dieses Staates erstrecken, für deren Schutz die Umweltorganisation eintritt und sich die Umweltorganisation im anderen Staat am Verfahren gemäß § 22a beteiligen könnte, wenn dieses Vorhaben im anderen Staat ausgeführt würde.
+(5) Nach Abschluss des Verfahrens hat die Behörde den Bescheid einschließlich aller nachfolgenden Aktualisierungen und die Ergebnisse der vor der Bescheiderlassung durchgeführten Konsultationen sowie eine Erklärung, wie diese im Rahmen der Bescheiderlassung berücksichtigt wurden, im Internet kundzumachen. Gegen den Bescheid gemäß Abs. 1 steht den Parteien das Recht zu, eine Beschwerde beim Landesverwaltungsgericht und gegen die Entscheidung des Landesverwaltungsgerichts Revision an den Verwaltungsgerichtshof zu erheben. Werden im Rechtsmittelverfahren Einwendungen oder Gründe erstmals vorgebracht, sind diese nicht zulässig, wenn ihr erstmaliges Vorbringen im Rechtsmittelverfahren missbräuchlich oder unredlich ist.
+(6) Die Raumverträglichkeit eines Seveso-Betriebs ist nicht gegeben, wenn im Auswirkungsbereich kein angemessener Abstand zu Wohngebieten, öffentlich genutzten Gebieten einschließlich solcher Bauten, wichtigen Verkehrswegen oder zu unter dem Gesichtspunkt des Naturschutzes besonders wertvollen oder empfindlichen Gebieten gewahrt ist. Zudem darf das Vorhaben nicht im Widerspruch zu Zielen und Maßnahmen von Entwicklungsprogrammen oder Örtlichen Entwicklungskonzepten stehen. Als Auswirkungsbereich gilt der Umgebungsbereich eines Seveso-Betriebs, in dem bei einem schweren Unfall erhebliche Gefährdungen der Sicherheit und Gesundheit von Menschen und der Umwelt nicht ausgeschlossen werden können.
+(7) Die Raumverträglichkeit im Sinne des Abs. 6 ist auch nach der Ansiedlung von Seveso-Betrieben sicherzustellen. Es ist die neuerliche Raumverträglichkeit gemäß Abs. 1 zu prüfen, wenn dies auf Grund von Änderungen von Seveso-Betrieben im Sinne des Art. 11 der Richtlinie 2012/18/EU, die erhebliche Auswirkungen auf die Gefahren bei schweren Unfällen haben könnten oder die dazu führen könnten, dass ein Seveso-Betrieb der unteren Klasse im Sinne des Art. 3 Z 2 der Richtlinie 2012/18/EU zu einem Seveso-Betrieb der oberen Klasse im Sinne des Art. 3 Z 3 der Richtlinie 2012/18/EU wird oder umgekehrt, erforderlich wird.
+(8) Im Bescheid über die Raumverträglichkeit ist der Auswirkungsbereich des Seveso-Betriebs festzulegen. Die Gemeinde hat den festgelegten Auswirkungsbereich im Flächenwidmungsplan zu kennzeichnen. Innerhalb des so gekennzeichneten Auswirkungsbereichs dürfen keine Widmungen erfolgen sowie auf Grund landesgesetzlicher Vorschriften keine Bewilligungen, Genehmigungen und dgl. erteilt werden, wenn deren Verwirklichung zu einer erheblichen Vermehrung des Risikos oder der Folgen eines schweren Unfalls, insbesondere hinsichtlich der Anzahl der betroffenen Personen, führen kann.
+
 ## § 23
 <!-- {"label":"§ 23","id":"LBG40025544","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
 
@@ -443,7 +463,7 @@ notwendig wird.
 (4) Die Landesregierung hat die Form der Flächenwidmungspläne und die Verwendung bestimmter Planzeichen durch Verordnung zu regeln.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40023587","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+<!-- {"label":"§ 32","id":"LBG40026215","since":"2024-03-01","amended_by":"LGBl. Nr. 11/2024"} -->
 
 **§ 32**
 **Inhalt des Flächenwidmungsplanes**
@@ -453,16 +473,11 @@ notwendig wird.
 - 1. jene Flächen, die durch rechtswirksame Planungen und Maßnahmen übergeordneter Stellen besonders gewidmet sind (zB Eisenbahnen, Flugplätze, Bundes- und Landesstraßen, Ver- und Entsorgungsanlagen von überörtlicher Bedeutung, öffentliche Gewässer);
 - 2. jene Flächen, für die auf Grund von Bundes- oder Landesgesetzen Nutzungsbeschränkungen öffentlich-rechtlicher Natur bestehen (zB Naturschutzgebiete, Naturdenkmale, Landschaftsschutzgebiete, Objekte unter Denkmalschutz, Schutz- und Bannwälder, Schutzgebiete nach dem Wasserrechtsgesetz, Überschwemmungsgebiete, Sicherheitszonen der Flugplätze, Gefährdungs- und Feuerbereiche von Eisenbahnen, Gefährdungsbereiche von Schieß- und Sprengmittelanlagen, Schutzstreifen für ober- oder unterirdische Leitungen).
 (4) Fällt der Grund der Kenntlichmachung weg, ist eine Löschung im Flächenwidmungsplan durchzuführen und erforderlichenfalls eine Widmungsart festzulegen.
-(5) Im Flächenwidmungsplan ist darauf Bedacht zu nehmen, dass zwischen den unter den Anwendungsbereich der Richtlinie 2012/18/EU zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG, ABl. Nr. L 197 vom 24.07.2012 S. 1, fallenden Betrieben einerseits, und
-- 1. Bauland im Sinne des § 33,
-- 2. Verkehrsflächen im Sinne des § 39,
-- 3. Grünflächen im Sinne des § 40 und
-- 4. Vorbehaltsflächen im Sinne des § 41
-ein angemessener Schutzabstand gewahrt bleibt.
-(6) Auf das Ziel der Wahrung eines angemessenen Schutzabstandes im Sinne des Abs. 5 ist auch nach der Ansiedlung von Betrieben Bedacht zu nehmen. Es sind entsprechende Planungsmaßnahmen zu setzen, wenn dies aufgrund von Änderungen von Betrieben erforderlich wird. Dasselbe gilt im Fall von neuen Entwicklungen in der Nachbarschaft von Betrieben, einschließlich Verkehrswegen, öffentlich genutzten Örtlichkeiten und Wohngebieten, wenn diese Ansiedlungen oder Entwicklungen Ursache von schweren Unfällen sind oder das Risiko eines schweren Unfalls vergrößern oder die Folgen eines solchen Unfalls verschlimmern können.
+(5) Bei der Erstellung des Flächenwidmungsplanes ist der festgelegte Auswirkungsbereich von Seveso-Betrieben gemäß § 22a Abs. 8 im Flächenwidmungsplan zu kennzeichnen.
+(6) (Anm.: entfallen mit LGBl. Nr. 11/2024)
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40025548","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
+<!-- {"label":"§ 33","id":"LBG40026216","since":"2024-03-01","amended_by":"LGBl. Nr. 11/2024"} -->
 
 **§ 33**
 **Bauland**
@@ -475,7 +490,7 @@ ein angemessener Schutzabstand gewahrt bleibt.
 zulässig, sofern diese keine das örtlich zumutbare Maß übersteigende Gefährdung oder Belästigung der Nachbarinnen und Nachbarn oder übermäßige Belastung des Straßenverkehrs verursachen.
 - 2. Als Dorfgebiete sind solche Flächen vorzusehen, die vornehmlich für Gebäude land- und forstwirtschaftlicher Betriebe und der sonstigen Tierhaltung, die über die übliche Haltung von Haustieren und Nutztieren zur Deckung des Eigenbedarfes hinausgeht sowie die für Gebäude, die der sozialen Infrastruktur dienen, bestimmt sind. Weiters sind Gebäude zulässig, die den wirtschaftlichen, sozialen oder kulturellen Bedürfnissen der Bevölkerung dienen (Wohngebäude samt den dazugehörigen Nebenanlagen, Gebäude für gewerbliche Kleinbetriebe, Gebäude für den Tourismus, öffentliche Gebäude usw.) und sich dem Charakter eines Dorfes anpassen.
 - 3. Als Geschäftsgebiete sind solche Flächen vorzusehen, die vorwiegend für öffentliche Bauten, Verwaltungsgebäude, Handels- und Dienstleistungsbetriebe, für Gebäude und Einrichtungen des Tourismus, für Versammlungs- und Vergnügungsstätten, im Übrigen aber für Wohngebäude samt den dazugehörigen Nebenanlagen bestimmt sind.
-- 4. Als Industriegebiete sind solche Flächen vorzusehen, die für Betriebsgebäude und betriebliche Anlagen, im Übrigen aber für die dazugehörigen Geschäfts- und Verwaltungsgebäude sowie für den Betrieb notwendige Wohngebäude und Einrichtungen bestimmt sind. In Industriegebieten können Zonen ausgewiesen werden, die ausschließlich für Betriebe oder einzelne Arten von Betrieben bestimmt sind, die in den Anwendungsbereich der Richtlinie 2012/18/EU zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG, ABl. Nr. L 197 vom 24.07.2012 S. 1, fallen. Inhaberinnen oder Inhaber von Betrieben, die in den Anwendungsbereich der Richtlinie 2012/18/EU fallen, sind verpflichtet, den Dienststellen des Landes und der Gemeinden auf Verlangen ausreichende Informationen zu den vom Betrieb ausgehenden Risiken als Grundlage für Entscheidungen über die Ansiedlung neuer Seveso-Betriebe, die Änderung bestehender Seveso-Betriebe oder neue Entwicklungen in der Nachbarschaft bestehender Seveso-Betriebe zu übermitteln.
+- 4. Als Industriegebiete sind solche Flächen vorzusehen, die für Betriebsgebäude und betriebliche Anlagen, im Übrigen aber für die dazugehörigen Geschäfts- und Verwaltungsgebäude sowie für den Betrieb notwendige Wohngebäude und Einrichtungen bestimmt sind. In Industriegebieten sind Zonen auszuweisen, die gemäß § 22a ausschließlich für Betriebe oder einzelne Arten von Betrieben bestimmt sind, die in den Anwendungsbereich der Richtlinie 2012/18/EU fallen. Inhaberinnen oder Inhaber von Betrieben, die in den Anwendungsbereich der Richtlinie 2012/18/EU fallen, sind verpflichtet, den Dienststellen des Landes und der Gemeinden auf Verlangen ausreichende Informationen zu den vom Betrieb ausgehenden Risiken als Grundlage für Entscheidungen über die Ansiedlung neuer Seveso-Betriebe, die Änderung bestehender Seveso-Betriebe oder neue Entwicklungen in der Nachbarschaft bestehender Seveso-Betriebe zu übermitteln.
 - 5. Als Betriebsgebiete sind solche Flächen vorzusehen, in denen nur gewerbliche Betriebsanlagen sowie die betriebsnotwendigen Verwaltungs- und Wohngebäude und Lagerplätze errichtet werden dürfen, die keine das örtlich zumutbare Maß übersteigende Beeinträchtigung oder Belästigung der Nachbarinnen und Nachbarn verursachen.
 - 6. Als gemischte Baugebiete sind solche Flächen vorzusehen, auf denen
   - a) Wohngebäude samt den dazugehörigen Nebenanlagen und
@@ -857,7 +872,7 @@ Vorbehaltsflächen ausgewiesen werden.
 (5) Der Gemeinderat kann den Bebauungsplan (Teilbebauungsplan) in begründeten Fällen (zB Widerspruch zum Baurecht, nicht mehr zeitgemäß, nicht bedarfsgerecht) mit Verordnung aufheben. Eine solche Verordnung ist der Landesregierung unverzüglich mitzuteilen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"LBG40025558","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
+<!-- {"label":"§ 50","id":"LBG40026220","since":"2024-03-01","amended_by":"LGBl. Nr. 11/2024"} -->
 
 **§ 50**
 **Bebauungsrichtlinien**
@@ -977,7 +992,7 @@ bewirkte Belastung des Landschaftsbildes erhebt das Land eine Abgabe auf alle Wi
 (2) Soweit Maßnahmen, die in die Zuständigkeit der Bezirksverwaltungsbehörden fallen, sich auf Sprengel mehrerer Bezirksverwaltungsbehörden beziehen, geht die Zuständigkeit auf die Landesregierung über.
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40025561","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
+<!-- {"label":"§ 56","id":"LBG40026217","since":"2024-03-01","amended_by":"LGBl. Nr. 11/2024"} -->
 
 **§ 56**
 **Übergangsbestimmungen**
@@ -995,6 +1010,7 @@ bewirkte Belastung des Landschaftsbildes erhebt das Land eine Abgabe auf alle Wi
 (12) Auf zum Zeitpunkt des Inkrafttretens von überörtlichen Entwicklungsprogrammen oder Eignungszonen bereits gewidmeten Flächen dürfen der Widmung entsprechende Anlagen auch dann errichtet, betrieben und abgeändert werden, wenn sie nicht vom räumlichen Geltungsbereich des überörtlichen Entwicklungsprogrammes oder der Eignungszone umfasst sind.
 (13) Abweichend von § 53b Abs. 4 entsteht der Abgabeanspruch für bereits errichtete Windkraftanlagen (§ 53b Abs. 5 Satz 3) mit dem Inkrafttreten der Novelle LGBl. Nr. 42/2022 und wird erstmals drei Monate nach Ablauf des Monates von dessen Inkrafttreten fällig. Die Höhe dieser Abgabe ist für das Jahr 2022 anteilsmäßig in Bezug zum Jahresbetrag gemäß § 53b Abs. 5 nur für den nach dem Inkrafttreten des Gesetzes verbleibenden Zeitraum festzusetzen.
 (14) Für Verfahren über Einkaufszentren im Sinne des § 37 Abs. 2 des Burgenländischen Raumplanungsgesetzes 2019 - Bgld. RPG 2019, die bis 30. Juni 2023 anhängig gemacht werden und für die bereits erhebliche Investitionen für die Errichtung der Infrastruktur getätigt wurden, sind die Bestimmungen des § 37 Burgenländischen Raumplanungsgesetz 2019, in der Fassung des Gesetzes LGBl. Nr. 90/2022, anzuwenden.
+(15) Für Verfahren zur Erlassung oder Änderung von Bebauungsplänen (Teilbebauungsplänen) die vor Inkrafttreten der Novelle LGBl. Nr. 34/2023 anhängig gemacht wurden, sind die Bestimmungen des § 47 Burgenländisches Raumplanungsgesetz 2019, in der Fassung des Gesetzes LGBl. Nr. 90/2022, anzuwenden.
 
 ## § 57
 <!-- {"label":"§ 57","id":"LBG40024323","since":"2021-12-29","amended_by":"LGBl. Nr. 95/2021"} -->
@@ -1015,7 +1031,7 @@ Durch das vorliegende Gesetz werden folgende Richtlinien der Europäischen Gemei
 Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission und der Bestimmungen der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36 des Europäischen Parlaments und des Rates notifiziert (Notifikationsnummer 2019/116/A).
 
 ## § 59
-<!-- {"label":"§ 59","id":"LBG40026197","since":"2024-02-21","amended_by":"LGBl. Nr. 8/2024"} -->
+<!-- {"label":"§ 59","id":"LBG40026218","since":"2024-03-01","amended_by":"LGBl. Nr. 11/2024"} -->
 
 **§ 59**
 **Inkrafttreten, Außerkrafttreten**
@@ -1028,7 +1044,8 @@ Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/E
 (7) § 53a Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 90/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (8) Das Inhaltsverzeichnis, § 23 Abs. 3, § 24 Abs. 3, § 24a Abs. 14, § 24b Abs. 5, § 33 Abs. 3, §§ 33a, 37, 38, 40a, 42 Abs. 1, § 45 Abs. 2, § 46 Abs. 4 und 5, §§ 47, 47a, 48 Abs. 1, § 50 Abs. 1 und 3, § 52 Abs. 3, § 53c Abs. 7 und § 56 Abs. 14 in der Fassung des Gesetzes LGBl. Nr. 34/2023 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 33 Abs. 4.
 (9) § 24a Abs. 2 Z 9 lit. a und lit. b, Abs. 3, 4, 11 bis 13 in der Fassung des Gesetzes LGBl. Nr. 34/2023 treten mit 1. Jänner 2022 in Kraft.
-(11) § 24a Abs. 2, 5, 8 und 14, § 53a Abs. 4 bis 6 und § 53b Abs. 1, 5 und 7 in der Fassung des Gesetzes LGBl. Nr. 100/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
-(12) In der Fassung des Gesetzes LGBl. Nr. 8/2024 treten in Kraft:
+(10) § 24a Abs. 2, 5, 8 und 14, § 53a Abs. 4 bis 6 und § 53b Abs. 1, 5 und 7 in der Fassung des Gesetzes LGBl. Nr. 100/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(11) In der Fassung des Gesetzes LGBl. Nr. 8/2024 treten in Kraft:
 - 1. § 24a Abs. 2 Z 9 mit 1. Jänner 2022,
 - 2. § 24a Abs. 7 mit dem der Kundmachung folgenden Tag.
+(12) Das Inhaltsverzeichnis, §§ 22a, 32 Abs. 5, § 33 Abs. 3 Z 4, § 50 Abs. 3 Z 2 und § 56 Abs. 15 in der Fassung des Gesetzes LGBl. Nr. 11/2024 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 32 Abs. 6.

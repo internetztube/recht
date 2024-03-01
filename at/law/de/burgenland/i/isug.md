@@ -470,57 +470,12 @@ Geschäfts- und Betriebsgeheimnisse enthaltende Teile dürfen ausgenommen werden
 (6) Im Rahmen einer solchen Überprüfung dürfen Betriebsangehörige über ihre den angewendeten Sicherheitsmanagementsystemen dienenden Tätigkeiten als Auskunftspersonen befragt und Kontrollen des Bestandes an gefährlichen Stoffen vorgenommen werden.
 (7) Nach jeder Vor-Ort-Besichtigung hat die Behörde einen Bericht mit den relevanten Feststellungen bezüglich der Einhaltung des Bewilligungskonsenses durch die betreffende Anlage und Schlussfolgerungen zur etwaigen Notwendigkeit weiterer Maßnahmen zu erstellen. Der Bericht ist der betreffenden Betriebsinhaberin und dem betreffenden Betriebsinhaber der Anlage binnen vier Monaten nach der Vor-Ort-Besichtigung zu übermitteln. Gleichzeitig mit der Übermittlung des Berichts ist eine angemessene Frist zu setzen, innerhalb derer die Betriebsinhaberin und der Betriebsinhaber die weiteren Maßnahmen umzusetzen hat.
 
-## § 15
-<!-- {"label":"§ 15","id":"LBG40023574","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
-
-**§ 15**
-**Pflichten der Behörde**
-(1) Die Behörde hat dem Bundesminister für Wissenschaft, Forschung und Wirtschaft folgende Daten zur Verfügung zu stellen:
-- 1. eine Liste der nach § 13 Abs. 2 gemeldeten Betriebe;
-- 2. nach einem schweren Unfall:
-  - a) Datum, Uhrzeit und Ort des Unfalls;
-  - b) Name der Inhaberin oder des Inhabers und Anschrift des Betriebs;
-  - c) Kurzbeschreibung der Umstände sowie Angabe der beteiligten gefährlichen Stoffe und der unmittelbaren Folgen für Mensch und Umwelt;
-  - d) Kurzbeschreibung der getroffenen Sofortmaßnahmen und der zur Vermeidung einer Wiederholung eines solchen Unfalls unmittelbar notwendigen Sicherheitsvorkehrungen;
-- 3. eine Ausfertigung eines allfälligen Bescheides gemäß § 14 Abs. 3 letzter Satz.
-(2) Die im Abs. 1 Z 2 genannten Angaben sind erforderlichenfalls nach Durchführung einer Inspektion gemäß § 14a zu ergänzen und der zentralen Meldestelle zu übermitteln.
-(3) Nach einem schweren Unfall hat die zuständige Behörde
-- 1. sicherzustellen, dass alle notwendigen Sofortmaßnahmen sowie alle notwendigen mittelfristigen und langfristigen Maßnahmen ergriffen werden,
-- 2. durch Inspektionen, Untersuchungen oder andere geeignete Mittel die für eine vollständige Analyse der technischen, organisatorischen und managementspezifischen Gesichtspunkte des Unfalls erforderlichen Informationen einzuholen,
-- 3. geeignete Maßnahmen zu ergreifen, um sicherzustellen, dass die Betreiberin oder der Betreiber alle erforderlichen Abhilfemaßnahmen trifft,
-- 4. Empfehlungen zu künftigen Verhütungsmaßnahmen abzugeben und
-- 5. die möglicherweise betroffenen Personen von dem eingetretenen Unfall zu unterrichten sowie gegebenenfalls von den Maßnahmen, die ergriffen wurden, um seine Folgen zu mildern.
-(4) Die Behörde hat die Inbetriebnahme oder das Weiterführen des Betriebs ganz oder teilweise zu untersagen, wenn die von der Betriebsinhaberin oder vom Betriebsinhaber getroffenen Maßnahmen zur Verhütung schwerer Unfälle oder zur Begrenzung von Unfallfolgen nach dem Stand der Technik eindeutig unzureichend sind. Gleiches gilt, wenn die Betriebsinhaberin oder der Betriebsinhaber die nach diesem Abschnitt erforderlichen Mitteilungen, Berichte oder sonstigen Informationen nicht fristgerecht übermittelt und deshalb eine Beurteilung des Betriebs nach dem Stand der Technik nicht gewährleistet ist. Die Untersagung ist aufzuheben, wenn die Voraussetzungen nicht mehr vorliegen.
-(5) Die Behörde hat die internen Notfallpläne den für den Katastrophenschutz zuständigen Behörden zur Verfügung zu stellen.
-(6) Die Behörde hat
-- 1. bei Neuerrichtung eines Betriebs,
-- 2. bei Änderung eines Betriebs, die erhebliche Auswirkungen auf die Gefahren bei schweren Unfällen haben könnte,
-- 3. vorsorglich für zu erwartende Änderungen der Flächennutzung in der Umgebung bestehender Betriebe, die das Risiko und die Folgen eines schweren Unfalls vergrößern können,
-Sicherheitsabstände in Konsultation mit den für die örtliche und die überörtliche Raumplanung zuständigen Behörden zu errechnen und der Betriebsinhaberin oder dem Betriebsinhaber bekannt zu geben.
-(7) Die Behörde hat über den Antrag einer Inhaberin oder eines Inhabers eines Betriebs oder von Amts wegen mit Bescheid festzustellen, ob es sich um einen Betrieb im Sinne dieses Abschnitts handelt.
-
 ## § 15a
-<!-- {"label":"§ 15a","id":"LBG40023556","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
+<!-- {"label":"§ 15a","id":"LBG40026234","since":"2024-03-01"} -->
 
 **§ 15a**
 **Öffentliche Konsultationen und Öffentlichkeitsbeteiligung am Entscheidungsverfahren**
-(1) Die Behörde hat der Öffentlichkeit frühzeitig Gelegenheit zu geben, ihren Standpunkt zu spezifischen einzelnen Vorhaben darzulegen, die sich auf Folgendes beziehen:
-- 1. Planungen der Ansiedlung neuer Betriebe nach diesem Abschnitt;
-- 2. wesentliche Änderungen von Betrieben nach diesem Abschnitt, soweit für diese die in § 15 Abs. 6 vorgesehenen Verpflichtungen gelten;
-- 3. neue Entwicklungen in der Nachbarschaft von Betrieben, wenn - im Sinne des § 15 Abs. 6 - die Standortwahl oder die Entwicklungen das Risiko eines schweren Unfalls vergrößern oder die Folgen eines solchen Unfalls verschlimmern können.
-(2) Im Hinblick auf die spezifischen einzelnen Vorhaben gemäß Abs. 1 hat die Behörde nachfolgende Informationen frühzeitig im Verlauf des Entscheidungsverfahrens, spätestens jedoch, sobald die Informationen nach vernünftigem Ermessen zur Verfügung gestellt werden können, auf der Internetseite der Behörde bekanntzugeben. Diese Bekanntmachung hat, unter Wahrung allfälliger Geschäfts- und Betriebsgeheimnisse, jedenfalls zu enthalten:
-- 1. den Gegenstand des spezifischen Vorhabens;
-- 2. gegebenenfalls die Tatsache, dass ein Vorhaben Gegenstand einer einzelstaatlichen oder grenzüberschreitenden Umweltverträglichkeitsprüfung oder von Konsultationen zwischen Österreich und einem anderen Mitgliedstaat ist;
-- 3. Einzelheiten zu den jeweiligen Behörden, die für die Entscheidung zuständig sind, bei denen relevante Informationen erhältlich sind und bei denen Stellungnahmen oder Fragen eingereicht werden können, sowie zu den vorgesehenen Fristen für die Übermittlung von Stellungnahmen oder Fragen;
-- 4. die Art möglicher Entscheidungen oder, soweit vorhanden, den Entscheidungsentwurf;
-- 5. die Angaben dazu, wann, wo und in welcher Weise die einschlägigen Informationen zugänglich sind;
-- 6. die Einzelheiten zu den Vorkehrungen für die Beteiligung und Konsultation der Öffentlichkeit nach Abs. 3.
-(3) Der Öffentlichkeit ist, bevor die Entscheidung über ein spezifisches einzelnes Vorhaben gemäß Abs. 1 ergeht, Gelegenheit zu geben, innerhalb von sechs Wochen nach öffentlicher Bekanntmachung gemäß Abs. 2 gegenüber der Behörde schriftlich Stellung zu nehmen. Zur Berücksichtigung der eingelangten Stellungnahmen hat die Behörde eine Dokumentation zu erstellen. Die Stellungnahmen sind im Rahmen der Entscheidung zusammenfassend zu würdigen und angemessen zu berücksichtigen.
-(4) Die Behörde hat
-- 1. den im Entscheidungsverfahren ergangenen Bescheid und allfällige Abänderungsbescheide sowie
-- 2. die Dokumentation über die eingelangten Stellungnahmen gemäß Abs. 3 zusammen mit einer Erklärung, wie diese im Rahmen der Entscheidung berücksichtigt wurden,
-auf der Internetseite der Behörde zu veröffentlichen.
-(5) Durch Abs. 1 bis 4 werden keine subjektiv-öffentlichen Rechte begründet. Die Bestimmungen des 4. Abschnitts werden dadurch nicht berührt.
+(Anm.: entfallen mit LGBl. Nr. 11/2024)
 
 ## § 16
 <!-- {"label":"§ 16","id":"LBG40007534","since":"2007-03-01"} -->
@@ -757,7 +712,7 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Gemeinschaften
 - 9. Richtlinie 2012/27/EU zur Energieeffizienz, zur Änderung der Richtlinien 2009/125/EG und 2010/30/EU und zur Aufhebung der Richtlinien 2004/8/EG und 2006/32/EG, ABl. Nr. L 315 vom 14.11.2012 S. 1.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40023576","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
+<!-- {"label":"§ 33","id":"LBG40026235","since":"2024-03-01","amended_by":"LGBl. Nr. 11/2024"} -->
 
 **§ 33**
 **Inkrafttreten, Außerkrafttreten**
@@ -771,6 +726,7 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Gemeinschaften
 (6) § 20 Abs. 2 Z 3 in der Fassung des Gesetzes LGBl. Nr. 40/2018 tritt mit 25. Mai 2018 in Kraft.
 Das Inhaltsverzeichnis, die Überschrift zu 2a. Abschnitt Energieeffizienz sowie § 12a, § 29 Abs.1 Z 5a sowie § 32 Z 9 in der Fassung des Gesetzes LGBl. Nr. 28/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (7) Das Inhaltsverzeichnis, § 2 Abs. 1 Z 6 und Abs. 2, § 3 Abs. 1, § 3 Abs. 2 Z 3, 15 und 19 bis 34, § 3 Abs. 3 Z 2, 3, 6 und 8, § 5 Abs. 1 Z 6, § 5 Abs. 1a und 1b, § 6 Abs. 3, § 7 Abs. 1 bis 3c, § 8 Abs. 2c und 2d, §§ 8b bis 8d, die Überschrift des § 9, § 9 Abs. 1a, 4 und 6 bis 6b, § 9a Abs. 8, § 9b, § 12 Abs. 3b, § 13 Abs. 1a, Abs. 2 Z 3 und Abs. 4 Z 2, §§ 14, 14a Abs. 4 Z 4, § 15 Abs. 3, § 15a und § 29 Abs. 1 Z 11 bis 14 sowie Anlage 1 bis Anlage 7 in der Fassung des Gesetzes LGBl. Nr. 26/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(8) Das Inhaltsverzeichnis in der Fassung des Gesetzes LGBl. Nr. 11/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 15a.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40023577","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
