@@ -528,7 +528,7 @@ Die in § 16b Abs. 1, 1a und 4 genannten sonstigen Stellen ermitteln und verarbe
 (5) Hat eine Person, die gemäß § 37 Abs. 3 Z 1 und 2, Abs. 4 Z 2 oder gemäß § 99 Abs. 1 bis 1b, Abs. 2 lit. a, c und d StVO 1960 bestraft wurde, ihren Wohnsitz nicht innerhalb des örtlichen Wirkungsbereiches der Behörde, die das Verwaltungsstrafverfahren durchgeführt hat, so hat die Strafbehörde erster Instanz die Wohnsitzbehörde von der rechtskräftigen Bestrafung zu verständigen.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40245592","since":"2022-10-01","amended_by":"BGBl. I Nr. 121/2022"} -->
+<!-- {"label":"§ 16a","id":"NOR40253993","since":"2024-03-01","amended_by":"BGBl. I Nr. 90/2023"} -->
 
 **Führerscheinregister – Gespeicherte Daten**
 § 16a. (1) Zum Zwecke der Erteilung oder Ausdehnung der Lenkberechtigung oder zur Durchführung sonstiger behördlicher Verfahren sind folgende Daten zu verarbeiten:
@@ -589,7 +589,8 @@ Die in § 16b Abs. 1, 1a und 4 genannten sonstigen Stellen ermitteln und verarbe
   - c) Bestrafungen von Personen, die nicht Besitzer einer Lenkberechtigung sind, wenn die Bestrafung aus Gründen erfolgt ist, die die Entziehung der Lenkberechtigung zur Folge gehabt hätten,
   - d) Übertretungen wegen schwerer Verstöße gemäß § 4 Abs. 6 und 7 innerhalb der Probezeit,
   - e) Bestrafungen gemäß § 99 Abs. 1, 1a, 1b und Abs. 2 lit. a, c und d StVO 1960 und gemäß § 37 Abs. 3 Z 1 und 2, Abs. 4,
-  - f) Bestrafungen wegen Delikten gemäß § 30a Abs. 2;
+  - f) Bestrafungen wegen Delikten gemäß § 30a Abs. 2,
+  - g) Lenkverbot gemäß § 99d Abs. 2 StVO 1960;
 - 6. die maßgeblichen Angaben über eine Bewilligung zur Durchführung von Ausbildungsfahrten (§ 19) und zur Durchführung von Übungsfahrten (§ 122 Abs. 2 KFG 1967) und der Zeitpunkt der Beendigung dieser Tätigkeit;
 (Anm.: Z 7 aufgehoben durch BGBl. I Nr. 61/2011)
 - 8. folgende Daten über Taxi- und Schulbusausweise:
@@ -644,7 +645,7 @@ Die in § 16b Abs. 1, 1a und 4 genannten sonstigen Stellen ermitteln und verarbe
 (2) Daten über Mopedausweise sind bis zur Mitteilung über das Ableben des Besitzers des Mopedausweises längstens aber 100 Jahre nach der erstmaligen Ausstellung des Mopedausweises aufzubewahren.
 
 ## § 16b
-<!-- {"label":"§ 16b","id":"NOR40245598","since":"2022-10-01","amended_by":"BGBl. I Nr. 121/2022"} -->
+<!-- {"label":"§ 16b","id":"NOR40253994","since":"2024-03-01","amended_by":"BGBl. I Nr. 90/2023"} -->
 
 **Verarbeitung der Daten des Führerscheinregisters**
 § 16b. (1) Die Fahrschule darf in die in § 16a Abs. 1 Z 1 lit. a bis i, l, m und Z 2 lit. a, b, c (soweit es das Ergebnis der Verkehrszuverlässigkeitsprüfung betrifft), d, e (soweit es das Ergebnis der Untersuchung betrifft), f (jedoch nicht den Grund für die Befristung, Beschränkung oder Auflage), g bis k und Z 3 lit. a bis e und l bis n genannten Daten Einsicht nehmen. Sofern die Lenkberechtigung aufgrund des ärztlichen Gutachtens durch Zahlencodes einzuschränken ist, dürfen diese Zahlencodes ausschließlich für die Erstellung des vorläufigen Führerscheines in nicht verbalisierter Form abgerufen werden. Die Fahrschule hat folgende Daten elektronisch zu erfassen und im Wege der Datenfernübertragung dem Führerscheinregister zu übermitteln:
@@ -663,7 +664,7 @@ Der Verein hat eine Anfrage an das Zentrale Melderegister durchzuführen. Diese 
 - 2. § 16a Abs. 1 Z 4 lit. a und c bis e,
 - 3. § 16a Abs. 1 Z 4 lit. b soweit es die Verlängerung und den Neubeginn der Probezeit betrifft,
 - 3a. § 16a Abs. 1 Z 4 lit. h soweit es die Anordnung der besonderen Maßnahmen gemäß § 30b betrifft,
-- 4. § 16a Abs. 1 Z 5 lit. a bis e,
+- 4. § 16a Abs. 1 Z 5 lit. a bis g,
 - 5. § 16a Abs. 1 Z 8.
 (Anm.: Z 6 aufgehoben durch BGBl. I Nr. 43/2013)
 (3) Die das jeweilige Verfahren führende Behörde kann auch die in § 16a Z 1 bis 3 genannten Daten in das Führerscheinregister eintragen. Weiters hat sie folgende Daten einzutragen:
@@ -691,14 +692,14 @@ möglich sein. Die in Abs. 1, 1a und 4 genannten beteiligten Stellen dürfen die
 (8) Die gemäß § 16a in das Führerscheinregister aufgenommenen pseudonymisierten Antragsdaten und Daten über ausgestellte Führerscheine aller Führerscheinbehörden sind im Wege der Datenfernübertragung zwecks Erstellung einer bundeseinheitlichen Statistik der Führerscheinangelegenheiten kostenlos der Bundesanstalt Statistik Österreich zu übermitteln.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40245593","since":"2022-08-01","amended_by":"BGBl. I Nr. 121/2022"} -->
+<!-- {"label":"§ 17","id":"NOR40253995","since":"2024-03-01","amended_by":"BGBl. I Nr. 90/2023"} -->
 
 **Führerscheinregister – Löschung der Daten**
 § 17. (1) Verfahrensdaten sind nach folgenden Kriterien logisch zu löschen:
 - 1. bei Verfahren, die zur Erteilung einer Lenkberechtigung führten, nach der Mitteilung über das Ableben des Besitzers, spätestens aber 100 Jahre nach der erstmaligen Erteilung;
 - 2. bei sonstigen Verfahren nach diesem Bundesgesetz spätestens zehn Jahre nach Eintragung oder letzten Änderung des jeweiligen Datensatzes, wenn die aus dem jeweiligen Verfahren resultierenden Registerdaten jedoch erst später zu löschen sind (Abs. 2), mit Löschung der Registerdaten. Spätestens mit Ablauf des Kalenderjahres, in dem die logische Löschung erfolgte, sind die Verfahrensdaten auch physisch zu löschen.
 (2) Registerdaten gemäß § 16a sind nach folgenden Kriterien logisch zu löschen:
-- 1. Daten über ausgestellte Führerscheine sowie sämtliche Verfahrensdaten nach der Mitteilung über das Ableben des Besitzers, spätestens aber 100 Jahre nach der erstmaligen Erteilung einer Lenkberechtigung;
+- 1. Daten über ausgestellte Führerscheine sowie sämtliche Verfahrensdaten und die Daten gemäß § 16a Abs. 1 Z 5 lit. g nach der Mitteilung über das Ableben des Besitzers, spätestens aber 100 Jahre nach der erstmaligen Erteilung einer Lenkberechtigung;
 - 2. Daten gemäß § 16a Abs. 1 Z 4 lit. a und b fünf Jahre nach Zustellung des Bescheides über die Anordnung der Nachschulung oder Verlängerung der Probezeit;
 - 3. Daten gemäß § 16a Abs. 1 Z 4 lit. c bis e und § 16a Abs. 1 Z 5 lit. a bis e fünf Jahre nach Begehung der dem Verfahren zugrundeliegenden strafbaren Handlung oder fünf Jahre nach Zustellung des Entziehungsbescheides oder Bescheides mit dem ein Lenkverbot ausgesprochen wurde; eine Löschung hat jedoch nicht zu erfolgen, wenn die Entziehung einer Lenkberechtigung oder der Ausspruch eines Lenkverbotes für die Dauer von mehr als 18 Monaten erfolgt ist;
 - 4. Daten gemäß § 16a Abs. 1 Z 6 ein Jahr nach der Beendigung der Tätigkeit als Begleiter, spätestens jedoch fünf Jahre nach Antragstellung;
