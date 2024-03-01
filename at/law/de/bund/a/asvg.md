@@ -3778,10 +3778,10 @@ Zuschüsse zur teilweisen Vergütung des Aufwandes für die Entgeltfortzahlung n
 (5) § 175 Abs. 2 Z. 1 und Abs. 6 sind entsprechend anzuwenden.
 
 ## § 177
-<!-- {"label":"§ 177","id":"NOR40121017","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 177","id":"NOR40260727","since":"2024-03-01","amended_by":"BGBl. I Nr. 18/2024"} -->
 
 **Berufskrankheiten.**
-§ 177. (1) Als Berufskrankheiten gelten die in der Anlage 1 zu diesem Bundesgesetz bezeichneten Krankheiten unter den dort angeführten Voraussetzungen, wenn sie durch Ausübung der die Versicherung begründenden Beschäftigung in einem in Spalte 3 der Anlage bezeichneten Unternehmen verursacht sind. Hautkrankheiten gelten nur dann als Berufskrankheiten, wenn und solange sie zur Aufgabe schädigender Tätigkeiten zwingen. Dies gilt nicht, wenn die Hautkrankheit eine Erscheinungsform einer Allgemeinerkrankung ist, die durch Aufnahme einer oder mehrerer der in der Anlage 1 angeführten schädigenden Stoffe in den Körper verursacht wurde.
+§ 177. (1) Als Berufskrankheiten gelten die in der Anlage 1 zu diesem Bundesgesetz bezeichneten Krankheiten unter den dort angeführten Voraussetzungen, wenn sie durch Ausübung der die Versicherung begründenden Beschäftigung in einem in Spalte 3 der Anlage bezeichneten Unternehmen verursacht sind.
 (2) Eine Krankheit, die ihrer Art nach nicht in Anlage 1 zu diesem Bundesgesetz enthalten ist, gilt im Einzelfall als Berufskrankheit, wenn der Träger der Unfallversicherung auf Grund gesicherter wissenschaftlicher Erkenntnisse feststellt, daß diese Krankheit ausschließlich oder überwiegend durch die Verwendung schädigender Stoffe oder Strahlen bei einer vom Versicherten ausgeübten Beschäftigung entstanden ist; diese Feststellung bedarf zu ihrer Wirksamkeit der Zustimmung des Bundesministers für soziale Verwaltung.
 (3) In der Unfallversicherung der nach § 8 Abs. 1 Z 3 lit. h, i und l Teilversicherten stehen die Schul(Universitäts)ausbildung, der Besuch einer institutionellen Kinderbetreuungseinrichtung im letzten Jahr vor Schulpflicht (§ 175 Abs. 4) und die in § 175 Abs. 5 und § 176 Abs. 1 Z 11 und 12 angeführten Tätigkeiten einer Beschäftigung im Sinne der Abs. 1 und 2 gleich.
 
@@ -6968,7 +6968,7 @@ eingebracht, so ist er ohne unnötigen Aufschub an den zuständigen Versicherung
 (2) Die Bezirksgerichte haben einem Ersuchen nach Abs. 1 zu entsprechen; sie haben dabei die sonst für sie geltenden Verfahrensvorschriften anzuwenden.
 
 ## § 363
-<!-- {"label":"§ 363","id":"NOR40264363","since":"2021-07-01","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 363","id":"NOR40264362","since":"2024-03-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Unfallmeldung**
 § 363. (1) Die Dienstgeber und die sonstigen meldepflichtigen Personen oder Stellen (§§ 33 bis 37, 39) haben jeden Arbeitsunfall, durch den eine unfallversicherte Person getötet oder mehr als drei Tage völlig oder teilweise arbeitsunfähig geworden ist, längstens binnen fünf Tagen dem zuständigen Träger der Unfallversicherung auf einem von diesem aufzulegenden Vordruck zu melden. Auf die gleiche Weise haben die meldepflichtigen Personen (Stellen) die Berufskrankheit eines Unfallversicherten binnen fünf Tagen nach dem Beginn der Krankheit (§ 120 Z. 1) dem zuständigen Träger der Unfallversicherung zu melden. Im Falle einer Arbeitskräfteüberlassung obliegen diese Meldepflichten dem/der Beschäftiger/Beschäftigerin nach § 3 Abs. 3 des Arbeitskräfteüberlassungsgesetzes.
@@ -12616,7 +12616,7 @@ Für die Überweisung nach lit. a ist § 63a des Allgemeinen Sozialversicherungs
 (2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40146969","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"Anl. 1","id":"NOR40264384","since":"2024-03-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Anlage 1**
 **Liste der Berufskrankheiten (§ 177)**
