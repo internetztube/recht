@@ -164,13 +164,13 @@ Besondere Meldepflicht
 (3) Betreten Vorgesetzte während des Dienstes den Dienstbereich einer Truppe, so hat der Kommandant der Truppe, in seiner Abwesenheit der Ranghöchste, auf Verlangen des Vorgesetzten Meldung über Art des Dienstes und über seinen Auftrag zu erstatten. Das gleiche gilt für Soldaten, die außerhalb einer Truppe einen dienstlichen Auftrag erfüllen. Die Meldepflicht nach Abs. 1 bleibt hievon unberührt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12067013","since":"1998-01-16","amended_by":"BGBl. II Nr. 7/1998"} -->
+<!-- {"label":"§ 10","id":"NOR40260819","since":"2024-03-07","amended_by":"BGBl. II Nr. 73/2024"} -->
 
 **Verhalten bei Erkrankungen und Verletzungen**
 Ärztliche Betreuung der Soldaten
 § 10. (1) Präsenz- oder Ausbildungsdienst leistende Soldaten, die einer ärztlichen Betreuung bedürfen, sind verpflichtet, nach Maßgabe der gesetzlichen Bestimmungen die militärmedizinischen Einrichtungen des Bundesheeres in Anspruch zu nehmen. Soldaten, die dem Bundesheer auf Grund eines Dienstverhältnisses angehören, können eine militärärztliche Behandlung nach Maßgabe der für sie geltenden besonderen Bestimmungen in Anspruch nehmen.
 Überprüfung der Dienstfähigkeit
-(2) Die Beurteilung der Dienstfähigkeit aller Soldaten obliegt den Militärärzten. Die Dienstfähigkeit der Soldaten, die Präsenz- oder Ausbildungsdienst leisten, ist am Beginn und am Ende der jeweiligen Wehrdienstleistung, darüber hinaus nach den jeweiligen militärischen Erfordernissen zu überprüfen.
+(2) Die Beurteilung der Dienstfähigkeit aller Soldaten obliegt den Militärärzten. Die Dienstfähigkeit der Soldaten, die Präsenz- oder Ausbildungsdienst leisten, ist am Beginn und am Ende der jeweiligen Wehrdienstleistung, darüber hinaus nach den jeweiligen militärischen Erfordernissen zu überprüfen. Die Beurteilung der Dienstfähigkeit kann bei Soldaten entfallen, die zu einem Präsenzdienst in der Dauer von bis zu drei Wochen einberufen wurden und deren Dienstleistung mit keiner erhöhten körperlichen Inanspruchnahme oder Gefahrengeneigtheit verbunden ist. Die Beurteilung der Dienstfähigkeit ist jedoch auch in diesen Fällen durchzuführen, wenn militärische Erfordernisse es erfordern oder wenn es die betreffenden Soldaten gegenüber ihrer zuständigen militärischen Dienststelle schriftlich verlangen.
 Truppenkrankenbuch
 (3) Bei jeder Einheit ist ein Truppenkrankenbuch zu führen, in dem Merkmale der gesundheitlichen Beeinträchtigung und der Grad der Dienstfähigkeit eines erkrankten oder verletzten, Präsenz- oder Ausbildungsdienst leistenden Soldaten festzuhalten sind. Diese Eintragungen sind vom zuständigen Kommandanten zu beachten.
 Unfälle und plötzliche Erkrankungen
@@ -579,7 +579,7 @@ Beendigung der Assistenz
 (2) An anderen Veranstaltungen dürfen Soldaten in Uniform mit Bewilligung des zuständigen Militärkommandanten teilnehmen. Diese Bewilligung darf nur erteilt werden, wenn die Veranstaltung keinen parteipolitischen Charakter trägt und erwartet werden kann, daß sie einen solchen auch nicht durch die Veranstalter erhält.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40219976","since":"2019-12-21","amended_by":"BGBl. II Nr. 422/2019"} -->
+<!-- {"label":"§ 35","id":"NOR40260820","since":"2024-03-07","amended_by":"BGBl. II Nr. 73/2024"} -->
 
 **Schlußbestimmungen**
 § 35. (1) Diese Verordnung tritt mit 1. März 1979 in Kraft.
@@ -587,5 +587,6 @@ Beendigung der Assistenz
 (3) Die Promulgationsklausel, das Inhaltsverzeichnis, § 2 Z 3, § 12 Abs. 2, § 14 Abs. 3, § 22 Abs. 1 und 2, § 24 Abs. 6 sowie § 28, jeweils in der Fassung der Verordnung BGBl. II Nr. 134/2001, treten mit 1. Juli 2001 in Kraft.
 (3a) Die Promulgationsklausel und § 21 Abs. 1, jeweils in der Fassung der Verordnung BGBl. II Nr. 362/2014, treten mit 1. Jänner 2015 in Kraft.
 (3b) § 2a, § 12 Abs. 2 und 5, § 14 und § 22 Abs. 1, jeweils in der Fassung der Verordnung BGBl. II Nr. 422/2019, treten mit dem der Kundmachung folgenden Tag in Kraft.
+(3c) § 10 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 73/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (4) Mit Ablauf des 28. Februar 1979 tritt die Verordnung der Bundesregierung vom 2. Juni 1970, BGBl. Nr. 193, womit die Allgemeinen Dienstvorschriften für das Bundesheer erlassen werden, außer Kraft.
 (5) Mit Ablauf des 30. Juni 2001 treten § 22 Abs. 12 sowie § 25 samt Überschrift außer Kraft.
