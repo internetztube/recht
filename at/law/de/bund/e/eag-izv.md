@@ -13,31 +13,31 @@ language_status: "official"
 # EAG-Investitionszuschüsseverordnung-Strom
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40251435","since":"2023-03-16"} -->
+<!-- {"label":"§ 1","id":"NOR40260891","since":"2024-03-15","amended_by":"BGBl. II Nr. 78/2024"} -->
 
 **Anwendungsbereich**
-§ 1. (1) Diese Verordnung regelt die Durchführung und Abwicklung von Investitionszuschüssen für die Neuerrichtung und Erweiterung von Photovoltaikanlagen und die damit verbundene Neuerrichtung von Stromspeichern, die Neuerrichtung und Revitalisierung von Wasserkraftanlagen, die Neuerrichtung von Windkraftanlagen sowie die Neuerrichtung und Erweiterung von Anlagen auf Basis von Biomasse gemäß den §§ 55, 56, 56a, 57 und 57a des Erneuerbaren-Ausbau-Gesetzes (EAG), BGBl. I Nr. 150/2021, in der Fassung des Bundesgesetzes BGBl. I Nr. 233/2022.
+§ 1. (1) Diese Verordnung regelt die Durchführung und Abwicklung von Investitionszuschüssen für die Neuerrichtung und Erweiterung von Photovoltaikanlagen und die damit verbundene Neuerrichtung von Stromspeichern, die Neuerrichtung und Revitalisierung von Wasserkraftanlagen, die Neuerrichtung von Windkraftanlagen sowie die Neuerrichtung und Erweiterung von Anlagen auf Basis von Biomasse gemäß den §§ 55, 56, 56a, 57 und 57a des Erneuerbaren-Ausbau-Gesetzes (EAG), BGBl. I Nr. 150/2021, in der Fassung des Bundesgesetzes BGBl. I Nr. 198/2023.
 (2) Die in dieser Verordnung bestimmten Investitionszuschüsse sind nur jenen Förderverträgen zugrunde zu legen, zu deren Abschluss die EAG-Förderabwicklungsstelle nach Maßgabe des EAG ermächtigt ist.
-(3) Für Investitionszuschüsse, die eine Schwelle von 15 Millionen Euro pro Unternehmen und Investitionsvorhaben überschreiten, gilt diese Verordnung mit der Maßgabe, dass aufgrund von unionsrechtlichen Beihilferegelungen für die Förderung von Einzelprojekten ein gesondertes Notifikationsverfahren (Einzelnotifikation) erforderlich ist. Die formalrechtlichen Bestimmungen des Kapitels I der Verordnung (EU) Nr. 651/2014 zur Feststellung der Vereinbarkeit bestimmter Gruppen von Beihilfen mit dem Binnenmarkt in Anwendung der Artikel 107 und 108 des Vertrages über die Arbeitsweise der Europäischen Union, ABl. Nr. L 187 vom 26.06.2014 S. 1, zuletzt geändert durch die Verordnung (EU) 2021/1237, ABl. Nr. L 270 vom 29.07.2021 S. 39 (AGVO) gelten entsprechend.
-(4) Investitionszuschüsse für Verbraucher im Sinne des § 1 Abs. 1 Z 2 des Konsumentenschutzgesetzes (KSchG), BGBl. Nr. 140/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2022, werden auf Grundlage der Verordnung (EU) Nr. 1407/2013 über die Anwendung der Artikel 107 und 108 des Vertrags über die Arbeitsweise der Europäischen Union auf De-minimis-Beihilfen, ABl. Nr. L 352 vom 24.12.2013 S. 1, in der Fassung der Verordnung (EU) Nr. 2020/972, ABl. Nr. L 215 vom 07.07.2020 S. 3, gewährt. Dabei darf im Sinne des Art. 3 Abs. 2 der Verordnung (EU) 1407/2013 der Gesamtbetrag der einem Förderwerber gewährten De-minimis-Beihilfen in einem Zeitraum von drei Steuerjahren 200 000 Euro nicht übersteigen.
+(3) Für Investitionszuschüsse, die eine Schwelle von 30 Millionen Euro pro Unternehmen und Investitionsvorhaben überschreiten, gilt diese Verordnung mit der Maßgabe, dass aufgrund von unionsrechtlichen Beihilferegelungen für die Förderung von Einzelprojekten ein gesondertes Notifikationsverfahren (Einzelnotifikation) erforderlich ist. Die formalrechtlichen Bestimmungen des Kapitels I der Verordnung (EU) Nr. 651/2014 zur Feststellung der Vereinbarkeit bestimmter Gruppen von Beihilfen mit dem Binnenmarkt in Anwendung der Artikel 107 und 108 des Vertrages über die Arbeitsweise der Europäischen Union, ABl. Nr. L 187 vom 26.06.2014 S. 1, in der Fassung der Verordnung (EU) 2023/1315, ABl. Nr. L 167 vom 30.06.2023 S. 1 (AGVO), gelten entsprechend.
+(Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 78/2024)
 (5) Die Verordnung des Bundesministers für Finanzen über Allgemeine Rahmenrichtlinien für die Gewährung von Förderungen aus Bundesmitteln (ARR 2014), BGBl. II Nr. 208/2014, in der Fassung der Verordnung BGBl. II Nr. 190/2018, ist subsidiär anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40251436","since":"2023-03-16"} -->
+<!-- {"label":"§ 2","id":"NOR40260892","since":"2024-03-15","amended_by":"BGBl. II Nr. 78/2024"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieser Verordnung bezeichnet der Ausdruck
-- 1. „Altlast“ eine Altlast im Sinne des § 2 Abs. 1 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019;
+- 1. „Altlast“ eine Altlast im Sinne des § 2 Abs. 1 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989, in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2023;
 - 2. „bauliche Anlage“ ein Objekt, das mit dem Boden kraftschlüssig verbunden ist und dessen Herstellung ein wesentliches Maß an bautechnischen Kenntnissen erfordert;
 - 3. „befestigte Fläche“ eine Fläche, die durch menschliches Einwirken so verdichtet wurde, dass die natürliche Versickerungsfähigkeit des Bodens nicht nur unerheblich verändert wurde. Umfasst sind insbesondere Flächen eines Grundstückes, deren Oberfläche mit Asphalt, Beton, Pflastersteinen, Rasenpflastersteinen etc. versehen sind, sofern diese Befestigung bereits 18 Monate vor Antragstellung vorgelegen hat;
 - 4. „Beginn der Arbeiten“ entweder den Beginn der Bauarbeiten für die Investition oder die erste rechtsverbindliche Verpflichtung zur Bestellung von Anlagenteilen oder eine andere Verpflichtung, die die Investition unumkehrbar macht, wobei der früheste dieser Zeitpunkte maßgebend ist; der Kauf von Grundstücken und Vorarbeiten wie die Einholung von Genehmigungen und die Erstellung vorläufiger Durchführbarkeitsstudien gelten nicht als Beginn der Arbeiten. Bei einer Übernahme ist der Beginn der Arbeiten der Zeitpunkt des Erwerbs der unmittelbar mit der erworbenen Betriebsstätte verbundenen Vermögenswerte;
 - 5. „Bergbaustandort“ eine Fläche eines Bergbaubetriebes im Sinne des § 1 Z 24 des Mineralrohstoffgesetzes, BGBl. I Nr. 38/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2022;
-- 6. „Deponiefläche“ eine Fläche, auf der sich eine Deponie im Sinne des § 2 Abs. 7 Z 4 des Abfallwirtschaftsgesetzes 2002, BGBl. I Nr. 102/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2021, befindet;
+- 6. „Deponiefläche“ eine Fläche, auf der sich eine Deponie im Sinne des § 2 Abs. 7 Z 4 des Abfallwirtschaftsgesetzes 2002, BGBl. I Nr. 102/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2023, befindet;
 - 7. „Eigenleistungen“ Leistungen des Förderwerbers oder von einem Unternehmen, an dem der Förderwerber überwiegend beteiligt ist oder das an dem Förderwerber überwiegend beteiligt ist;
 - 8. „Gebäude“ eine bauliche Anlage, bei welcher ein überdeckter, allseits oder überwiegend umschlossener Raum vorhanden ist;
 - 9. „Gesamtfläche“ die von den mechanischen Aufbauten einer Photovoltaikanlage umgrenzte Fläche einschließlich Umrandung;
 - 10. „Inbetriebnahme“ die erstmalige Inbetriebsetzung der Anlage nach Herstellung der technischen Betriebsbereitschaft der Anlage, was durch die Fertigstellungsmeldung an den Netzbetreiber nachzuweisen ist; bei Revitalisierung von Wasserkraftanlagen die erstmalige Inbetriebsetzung nach Durchführung sämtlicher Revitalisierungsmaßnahmen;
-- 11. „Infrastrukturstandort“ eine Fläche eines bestehenden oder früheren Kraftwerkes oder einer Kläranlage, geeignete Bestandteile einer Bundesstraße im Sinne des § 3 des Bundesstraßengesetzes 1971, BGBl. Nr. 286/1971, in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2022, oder einer Landesstraße, Eisenbahninfrastruktur im Sinne des § 10a des Eisenbahngesetzes 1957 (EisbG), BGBl. I Nr. 60/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 231/2021, sowie Eisenbahnanlagen im Sinne des § 10 EisbG. Zu einem Kraftwerksstandort zählen alle Flächen, die eine funktionelle Einheit mit dem Kraftwerk bilden;
+- 11. „Infrastrukturstandort“ eine Fläche eines bestehenden oder früheren Kraftwerkes oder einer Kläranlage, geeignete Bestandteile einer Bundesstraße im Sinne des § 3 des Bundesstraßengesetzes 1971, BGBl. Nr. 286/1971, in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2023, oder einer Landesstraße, Eisenbahninfrastruktur im Sinne des § 10a des Eisenbahngesetzes 1957 (EisbG), BGBl. I Nr. 60/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 231/2021, sowie Eisenbahnanlagen im Sinne des § 10 EisbG. Zu einem Kraftwerksstandort zählen alle Flächen, die eine funktionelle Einheit mit dem Kraftwerk bilden;
 - 12. „Investitionen“ Investitionen, die örtlich gebundene Einrichtungen betreffen und insbesondere Gebäude, Anlagen und Ausrüstungsgüter sowie Dienstleistungen wie Bauarbeiten, Montage, Gutachten und Planungskosten umfassen;
 - 13. „landwirtschaftlich genutzte Fläche“ eine Fläche zur Gewinnung jeglicher Art von pflanzlichen und tierischen Erzeugnissen, eine gemähte, beweidete Fläche und eine ungenutzte Fläche im Bereich der Landwirtschaft;
 - 14. „landwirtschaftliche Produktion von pflanzlichen Erzeugnissen als Hauptnutzung“ die Gewinnung jeglicher Art von pflanzlichen Erzeugnissen, sofern diese von der Fläche abtransportiert und einem wirtschaftlichen Nutzen zugeführt werden;
@@ -45,33 +45,33 @@ language_status: "official"
 - 16. „militärische Fläche“ eine Fläche, die dem Bundesheer ständig zur Verfügung steht zur Errichtung oder Erhaltung militärischer Anlagen oder als militärischer Bereich;
 - 17. „Stromspeicher“ ein stationäres System, das elektrische Energie der Photovoltaikanlage (auf elektrochemischer Basis) in Akkumulatoren aufnehmen und in einer zeitlich verzögerten Nutzung wieder zur Verfügung stellen kann;
 - 18. „Wasserkraftanlage“ eine Anlage auf Basis der erneuerbaren Energiequelle Wasserkraft, wobei abweichend zum Anlagenbegriff gemäß § 5 Abs. 1 Z 3 EAG der Zählpunkt für die Beurteilung des technisch-funktionalen Zusammenhangs nicht maßgeblich ist.
-(2) Im Übrigen gelten die Begriffsbestimmungen des EAG und des Elektrizitätswirtschafts- und organisationsgesetzes 2010 (ElWOG 2010), BGBl. I Nr. 110/2010, in der Fassung des Bundesgesetzes BGBl. I Nr. 234/2022.
+(2) Im Übrigen gelten die Begriffsbestimmungen des EAG und des Elektrizitätswirtschafts- und organisationsgesetzes 2010 (ElWOG 2010), BGBl. I Nr. 110/2010, in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2023.
 (3) Soweit sich die in dieser Verordnung verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für alle Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40251437","since":"2023-03-16"} -->
+<!-- {"label":"§ 3","id":"NOR40260893","since":"2024-03-15","amended_by":"BGBl. II Nr. 78/2024"} -->
 
 **Gegenstand des Investitionszuschusses**
 § 3. (1) Gegenstand des Investitionszuschusses sind Investitionen
 - 1. zur Erzeugung elektrischer Energie durch die Neuerrichtung oder Erweiterung von Photovoltaikanlagen gemäß § 56 Abs. 1 EAG;
 - 2. zur Speicherung von elektrischer Energie aus Photovoltaikanlagen durch die Neuerrichtung von Stromspeichern im Zusammenhang mit der Neuerrichtung oder Erweiterung von Photovoltaikanlagen gemäß § 56 Abs. 2 EAG;
-- 3. zur Erzeugung elektrischer Energie durch die Neuerrichtung oder Revitalisierung von Wasserkraftanlagen gemäß § 56a Abs. 1 und Abs. 1a EAG;
+- 3. zur Erzeugung elektrischer Energie durch die Neuerrichtung oder Revitalisierung von Wasserkraftanlagen gemäß § 56a Abs. 1 EAG;
 - 4. zur Erzeugung elektrischer Energie durch die Neuerrichtung von Windkraftanlagen gemäß § 57 Abs. 1 EAG;
 - 5. zur Erzeugung elektrischer Energie durch die Neuerrichtung oder Erweiterung von Anlagen auf Basis von Biomasse gemäß § 57a Abs. 1 EAG.
 (2) Investitionen in Stromspeicher ohne Neuerrichtung oder Erweiterung von Photovoltaikanlagen und Stromspeicherweiterungen sind nicht Gegenstand des Investitionszuschusses.
-(3) Zur Lagebestimmung der Wasserkraftanlage im Sinne des § 56a Abs. 1 Z 1 und 2 EAG ist der unmittelbare Anlagenbereich gemäß der wasserrechtlichen Bewilligung maßgeblich.
+(3) Zur Lagebestimmung der Wasserkraftanlage im Sinne des § 56a Abs. 1 Z 1 und 2 EAG ist der unmittelbare Anlagenbereich gemäß der wasserrechtlichen Bewilligung maßgeblich. Bei Ausleitungskraftwerken ist zur Lagebestimmung der Wasserkraftanlage zusätzlich auch die gesamte Gewässerstrecke, welche durch die Stelle der Wasserentnahme und rückgabe abgegrenzt wird (Restwasserstrecke) maßgeblich.
 (4) Bei der Erweiterung von Photovoltaikanlagen und Anlagen auf Basis von Biomasse sowie der Revitalisierung von Wasserkraftanlagen sind nur jene Investitionen Gegenstand des Investitionszuschusses, welche im Rahmen der Erweiterung oder Revitalisierung anfallen.
-(5) Werden Anlagenteile von Wasserkraftanlagen neben der Erzeugung von elektrischer Energie auch für andere Zwecke benutzt (Doppelnutzung), sind die Investitionen in diese Anlagenteile zur Gänze nicht förderfähig. Ausgenommen sind bei Trinkwasserkraftanlagen oder Speicherkraftanlagen (auch im Zusammenhang mit Beschneiungsanlagen) Investitionen in die Druckrohrleitung bis zum Krafthaus sowie Investitionen in zugehörige mehrfach genutzte elektrische Anlagenteile, welche mit 30% in die Kostenbasis einbezogen werden. Bei Wasserkraftschnecken, die auch als Fischwanderhilfen benutzt werden (Doppelnutzung), sind Investitionen in mehrfach genutzte Anlagenteile mit 55% in die Kostenbasis einzubeziehen. Sofern nach dem Umweltförderungsgesetz (UFG), BGBl. Nr. 185/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 185/2022, keine Fördermöglichkeit besteht, werden Investitionen nach dem vorstehenden Satz vollständig in die Kostenbasis einbezogen. Die Nutzung von Anlagenteilen zum Hochwasserschutz sowie der Umbau von bestehenden Regulierungsbauten (Sohlschwellen, Dämme, Wehre, etc.) zur Wasserkraftnutzung gelten nicht als Doppelnutzung im Sinne dieser Bestimmung.
+(5) Werden Anlagenteile von Wasserkraftanlagen neben der Erzeugung von elektrischer Energie auch für andere Zwecke benutzt (Doppelnutzung), sind die Investitionen in diese Anlagenteile zur Gänze nicht förderfähig. Ausgenommen sind bei Trinkwasserkraftanlagen oder Speicherkraftanlagen (auch im Zusammenhang mit Beschneiungsanlagen) Investitionen in die Druckrohrleitung bis zum Krafthaus sowie Investitionen in zugehörige mehrfach genutzte elektrische Anlagenteile, welche mit 30% in die Kostenbasis einbezogen werden. Bei Wasserkraftschnecken, die auch als Fischwanderhilfen benutzt werden (Doppelnutzung), sind Investitionen in mehrfach genutzte Anlagenteile mit 55% in die Kostenbasis einzubeziehen. Sofern nach dem Umweltförderungsgesetz (UFG), BGBl. Nr. 185/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 168/2023, keine Fördermöglichkeit besteht, werden Investitionen nach dem vorstehenden Satz vollständig in die Kostenbasis einbezogen. Die Nutzung von Anlagenteilen zum Hochwasserschutz sowie der Umbau von bestehenden Regulierungsbauten (Sohlschwellen, Dämme, Wehre, etc.) zur Wasserkraftnutzung gelten nicht als Doppelnutzung im Sinne dieser Bestimmung.
 (6) Für die dem Förderantrag zugrundeliegende Maßnahme darf, mit Ausnahme von Förderungen nach dem Investitionsprämiengesetz, BGBl. I Nr. 88/2020, in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2021, keine Förderung aufgrund unionsrechtlicher, bundesrechtlicher, landesrechtlicher oder gemeinderechtlicher Bestimmungen in Anspruch genommen werden. Abweichend davon ist bei Photovoltaikanlagen der Kategorien A, B und C (mit und ohne Stromspeicher) sowie bei innovativen Photovoltaikanlagen gemäß § 6 Abs. 5 (mit und ohne Stromspeicher) eine Kombination mit Förderungen nach bundes-, landes- und gemeinderechtlichen Bestimmungen unter Einhaltung der beihilferechtlichen Förderhöchstgrenzen möglich. Bei Wasserkraftanlagen ist, mit Ausnahme von Investitionen, für die eine Förderung nach dem UFG in Anspruch genommen wird, eine Kombination mit Förderungen nach bundes-, landes- und gemeinderechtlichen Bestimmungen unter Einhaltung der beihilferechtlichen Förderhöchstgrenzen möglich.
 (7) Der Förderwerber ist verpflichtet, die EAG-Förderabwicklungsstelle über beabsichtigte, in Behandlung stehende oder erledigte Ansuchen oder Anträge auf Förderung der Maßnahme bei anderen öffentlichen Förderträgern zu informieren und muss alle bereits bezogenen oder beantragten Förderungen der EAG-Förderabwicklungsstelle bekannt geben sowie die bei anderen Förderstellen vorgelegten Unterlagen übermitteln. § 17 Abs. 1 und 2 ARR 2014 ist anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40251438","since":"2023-03-16"} -->
+<!-- {"label":"§ 4","id":"NOR40260894","since":"2024-03-15","amended_by":"BGBl. II Nr. 78/2024"} -->
 
 **Voraussetzungen für die Gewährung eines Investitionszuschusses**
 § 4. (1) Die Gewährung eines Investitionszuschusses erfordert neben der Erfüllung der im EAG angeführten Voraussetzungen, dass
 - 1. zum Zeitpunkt der Einbringung des Förderantrages alle für die Errichtung, Erweiterung oder Revitalisierung der Anlage erforderlichen Genehmigungen in erster Instanz oder erforderlichen Anzeigen vorliegen;
-- 2. zum Zeitpunkt der erstmaligen Einbringung des Förderantrages, ausgenommen im Fall von § 8 Abs. 2, der Beginn der Arbeiten noch nicht erfolgt ist;
+- 2. zum Zeitpunkt der erstmaligen Einbringung des Förderantrages die Inbetriebnahme der zu fördernden Maßnahme noch nicht erfolgt ist; der Beginn der Arbeiten der zu fördernden Maßnahme darf zudem nicht vor dem 21. April 2022 liegen;
 - 3. die Anlage dem Stand der Technik entspricht und sämtliche Sicherheitsanforderungen eingehalten werden. Wasserkraftanlagen müssen zumindest ausreichend Restwasser gemäß § 13 Qualitätszielverordnung Ökologie Oberflächengewässer, BGBl. II Nr. 99/2010, in der Fassung der Verordnung BGBl. II Nr. 128/2019, abgeben sowie im natürlichen Fischlebensraum über eine dem Stand der Technik entsprechende Fischaufstiegshilfe verfügen;
 - 4. sofern örtliche Zäunungsmaßnahmen aus sicherheitstechnischen Gründen erforderlich sind, die Querbarkeit der Zäune insbesondere für Kleinsäuger, Reptilien und Amphibien jedenfalls gewährleistet ist. Dies kann mit Absetzung der Zäunung um mindestens 20 cm vom Boden oder geeignet großen Maschenweiten des Zaunes im bodennahen Bereich, mit Ausnahme von Absturzsicherungen, umgesetzt werden. Sofern Bescheidauflagen davon abweichende Vorgaben enthalten, sind diese umzusetzen;
 - 5. der Förderwerber die für ihn geltenden einschlägigen vergaberechtlichen Bestimmungen beachtet; unterliegt der Förderwerber keinen vergaberechtlichen Bestimmungen, kann die EAGFörderabwicklungsstelle den Förderwerber im Bedarfsfall, soweit dies im Hinblick auf die Höhe des geschätzten Auftragswertes zweckmäßig ist, auffordern, zu Vergleichszwecken zumindest zwei Angebote einzuholen und vorzulegen;
@@ -97,28 +97,26 @@ Diese Maßnahmen gelten nicht für Anlagen, die gemäß § 6 Abs. 2 und 3 vom Ab
 (5) Die Gesamthöhe der einzelnen Förderung richtet sich nach den unionsrechtlichen Vorgaben, den gesetzlichen Bestimmungen des EAG und den Bestimmungen dieser Verordnung. Ein Rechtsanspruch auf Förderung besteht nicht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40251439","since":"2023-03-16"} -->
+<!-- {"label":"§ 5","id":"NOR40260895","since":"2024-03-15","amended_by":"BGBl. II Nr. 78/2024"} -->
 
 **Fördercalls, Fördermittel und Fördersätze**
-§ 5. (1) Für das Jahr 2023 werden die Zeitfenster, in denen Anträge auf Förderung durch Investitionszuschuss bei der EAG-Förderabwicklungsstelle eingebracht werden können (Fördercalls), die bei einem Fördercall zur Verfügung stehenden Fördermittel und die für den jeweiligen Fördercall geltenden fixen bzw. höchstzulässigen Fördersätze wie folgt festgelegt:
+§ 5. (1) Für das Jahr 2024 werden die Zeitfenster, in denen Anträge auf Förderung durch Investitionszuschuss bei der EAG-Förderabwicklungsstelle eingebracht werden können (Fördercalls), die bei einem Fördercall zur Verfügung stehenden Fördermittel und die für den jeweiligen Fördercall geltenden fixen bzw. höchstzulässigen Fördersätze wie folgt festgelegt:
 | Technologie | Fördercalls | Fördermittel | Fördersätze |
-| Photovoltaikanlagen und Stromspeicher Kategorie A: bis 10 kWpeak Kategorie B: 10 kWpeak bis 20 kWpeak Kategorie C: 20 kWpeak bis 100 kWpeak Kategorie D: 100 kWpeak bis 1 000 kWpeak | Kategorie A und B: 23.3.2023 – 6.4.2023 Kategorie C und D: 23.3.2023 – 6.4.2023 | Kategorie A: 78 Mio. Euro Kategorie B: 30 Mio. Euro Kategorie C: 30 Mio. Euro Kategorie D: 30 Mio. Euro | Kategorie A: 285 Euro/kWpeak Kategorie B: 250 Euro/kWpeak Kategorie C: 160 Euro/kWpeak (maximal) Kategorie D: 140 Euro/kWpeak (maximal) Speicher: 200 Euro/kWh |
-| Kategorie A und B: 14.6.2023 – 28.6.2023 Kategorie C und D: 14.6.2023 – 28.6.2023 | Kategorie A: 20 Mio. Euro Kategorie B: 15 Mio. Euro Kategorie C: 5 Mio. Euro Kategorie D: 5 Mio. Euro | Kategorie A: 285 Euro/kWpeak Kategorie B: 250 Euro/kWpeak Kategorie C: 160 Euro/kWpeak (maximal) Kategorie D: 140 Euro/kWpeak (maximal) Speicher: 200 Euro/kWh |
-| Kategorie A und B: 23.8.2023 – 6.9.2023 | Kategorie A: 45 Mio. Euro Kategorie B: 15 Mio. Euro | Kategorie A: 285 Euro/kWpeak Kategorie B: 250 Euro/kWpeak Speicher: 200 Euro/kWh |
-| Kategorie A und B: 9.10.2023 – 23.10.2023 Kategorie C und D: 9.10.2023 – 23.10.2023 | Kategorie A: 25 Mio. Euro Kategorie B: 20 Mio. Euro Kategorie C: 5 Mio. Euro Kategorie D: 5 Mio. Euro | Kategorie A: 285 Euro/kWpeak Kategorie B: 250 Euro/kWpeak Kategorie C: 160 Euro/kWpeak (maximal) Kategorie D: 140 Euro/kWpeak (maximal) Speicher: 200 Euro/kWh |
-| Wasserkraftanlagen gemäß § 56a Abs. 1 EAG (Engpassleistung bis 2 MW) | Kategorie A und B: 23.3.2023 – 15.6.2023 | Kategorie A: 2 Mio. Euro Kategorie B: 2 Mio. Euro | Engpassleistung bis 100 kW: Kategorie A: 2.000 Euro/kW Kategorie B: 2.550 Euro/kW |
-| Engpassleistung über 100 kW bis 2 MW: Kategorie A: 2.000 Euro/kW bis 1.500 Euro/kW (linear interpoliert) Kategorie B: 2.550 Euro/kW bis 2.150 Euro/kW (linear interpoliert) |
-| Kategorie A und B: 21.6.2023 – 13.9.2023 | Kategorie A: 2 Mio. Euro Kategorie B: 4 Mio. Euro | Engpassleistung bis 100 kW: Kategorie A: 2.000 Euro/kW Kategorie B: 2.550 Euro/kW |
-| Engpassleistung über 100 kW bis 2 MW: Kategorie A: 2.000 Euro/kW bis 1.500 Euro/kW (linear interpoliert) Kategorie B: 2.550 Euro/kW bis 2.150 Euro/kW (linear interpoliert) |
-| Kategorie A und B: 20.9.2023 – 13.12.2023 | Kategorie A: 2 Mio. Euro Kategorie B: 2 Mio. Euro | Engpassleistung bis 100 kW: Kategorie A: 2.000 Euro/kW Kategorie B: 2.550 Euro/kW |
-| Engpassleistung über 100 kW bis 2 MW: Kategorie A: 2.000 Euro/kW bis 1.500 Euro/kW (linear interpoliert) Kategorie B: 2.550 Euro/kW bis 2.150 Euro/kW (linear interpoliert) |
-| Wasserkraftanlagen gemäß § 56a Abs. 1a EAG (Engpassleistung über 2 MW bis 25 MW) | Kategorie A und B: 3.5.2023 – 15.11.2023 | Kategorie A und B gesamt: 1 Mio. Euro | Kategorie A: 1.440 Euro/kW Kategorie B: 2.150 Euro/kW |
-| Windkraftanlagen (Engpassleistung von 20 kW bis 1 MW) | 3.5.2023 – 17.5.2023 | 1 Mio. Euro | Engpassleistung 20 kW bis 100 kW: 900 Euro/kW (maximal) |
-| Engpassleistung über 100 kW bis 1 MW: 680 Euro/kW (maximal) |
-| Anlagen auf Basis von Biomasse (Engpassleistung bis 50 kWel) | 3.5.2023 – 17.5.2023 | 3 Mio. Euro | 2.500 Euro/kWel (maximal) |
-| 13.9.2023 – 27.9.2023 | 1 Mio. Euro | 2.500 Euro/kWel (maximal) |
-(2) Von den bei einem Fördercall für Photovoltaikanlagen und Stromspeicher in den Kategorien A und B zur Verfügung stehenden Fördermitteln sind maximal 20% für Anträge von Förderwerbern zu verwenden, die keine Verbraucher im Sinne des § 1 Abs. 1 Z 2 KSchG sind.
-(3) Für Wasserkraftanlagen gemäß § 56a Abs. 1 EAG mit einer Engpassleistung von über 100 kW bis 2 MW (nach Revitalisierung) ist die Höhe des Fördersatzes in Euro pro kW durch lineare Interpolation zu ermitteln.
+| Photovoltaikanlagen und Stromspeicher Kategorie A: bis 10 kWpeak Kategorie B: 10 kWpeak bis 20 kWpeak Kategorie C: 20 kWpeak bis 100 kWpeak Kategorie D: 100 kWpeak bis 1 000 kWpeak | Kategorie A und B: 15.4.2024 – 29.4.2024 Kategorie C und D: 15.4.2024 – 29.4.2024 | Kategorie A: 15 Mio. Euro Kategorie B: 20 Mio. Euro Kategorie C: 25 Mio. Euro Kategorie D: 25 Mio. Euro | Kategorie A: 195 Euro/kWpeak Kategorie B: 185 Euro/kWpeak Kategorie C: 150 Euro/kWpeak (maximal) Kategorie D: 140 Euro/kWpeak (maximal) Speicher: 200 Euro/kWh |
+| Kategorie A und B: 12.6.2024 – 26.6.2024 Kategorie C und D: 12.6.2024 – 26.6.2024 | Kategorie A: 5 Mio. Euro Kategorie B: 5 Mio. Euro Kategorie C: 10 Mio. Euro Kategorie D: 10 Mio. Euro | Kategorie A: 195 Euro/kWpeak Kategorie B: 185 Euro/kWpeak Kategorie C: 150 Euro/kWpeak (maximal) Kategorie D: 140 Euro/kWpeak (maximal) Speicher: 200 Euro/kWh |
+| Kategorie A und B: 7.10.2024 – 21.10.2024 Kategorie C und D: 7.10.2024 – 21.10.2024 | Kategorie A: 5 Mio. Euro Kategorie B: 5 Mio. Euro Kategorie C: 5 Mio. Euro Kategorie D: 5 Mio. Euro | Kategorie A: 195 Euro/kWpeak Kategorie B: 185 Euro/kWpeak Kategorie C: 150 Euro/kWpeak (maximal) Kategorie D: 140 Euro/kWpeak (maximal) Speicher: 200 Euro/kWh |
+| Wasserkraftanlagen gemäß § 56a Abs. 1 EAG (Engpassleistung bis 2 MW) | Kategorie A und B: 21.3.2024 – 13.6.2024 | Kategorie A: 1 Mio. Euro Kategorie B: 3 Mio. Euro | Engpassleistung bis 200 kW: Kategorie A: 2.150 Euro/kW Kategorie B: 2.800 Euro/kW |
+| Engpassleistung über 200 kW bis 2 MW: Kategorie A: 2.150 Euro/kW bis 1.500 Euro/kW (linear interpoliert) Kategorie B: 2.800 Euro/kW bis 2.300 Euro/kW (linear interpoliert) |
+| Kategorie A und B: 25.6.2024 – 17.9.2024 | Kategorie A: 1 Mio. Euro Kategorie B: 2 Mio. Euro | Engpassleistung bis 200 kW: Kategorie A: 2.150 Euro/kW Kategorie B: 2.800 Euro/kW |
+| Engpassleistung über 200 kW bis 2 MW: Kategorie A: 2.150 Euro/kW bis 1.500 Euro/kW (linear interpoliert) Kategorie B: 2.800 Euro/kW bis 2.300 Euro/kW (linear interpoliert) |
+| Kategorie A und B: 24.9.2024 – 17.12.2024 | Kategorie A: 1 Mio. Euro Kategorie B: 2 Mio. Euro | Engpassleistung bis 200 kW: Kategorie A: 2.150 Euro/kW Kategorie B: 2.800 Euro/kW |
+| Engpassleistung über 200 kW bis 2 MW: Kategorie A: 2.150 Euro/kW bis 1.500 Euro/kW (linear interpoliert) Kategorie B: 2.800 Euro/kW bis 2.300 Euro/kW (linear interpoliert) |
+| Windkraftanlagen (Engpassleistung von 20 kW bis 1 MW) | 6.5.2024 – 20.5.2024 | 1 Mio. Euro | Engpassleistung 20 kW bis 100 kW: 600 Euro/kW (maximal) |
+| Engpassleistung über 100 kW bis 1 MW: 500 Euro/kW (maximal) |
+| Anlagen auf Basis von Biomasse (Engpassleistung bis 50 kWel) | 8.5.2024 – 22.5.2024 | 2 Mio. Euro | 2.250 Euro/kWel (maximal) |
+| 11.9.2024 – 25.9.2024 | 2 Mio. Euro | 2.250 Euro/kWel (maximal) |
+(Anm.: Abs. 2 aufgehoben durch BGBl. II Nr. 78)
+(3) Für Wasserkraftanlagen gemäß § 56a Abs. 1 EAG mit einer Engpassleistung von über 200 kW bis 2 MW (nach Revitalisierung) ist die Höhe des Fördersatzes in Euro pro kW durch lineare Interpolation zu ermitteln.
 (4) Im Falle von Revitalisierungen von Wasserkraftanlagen ist für die Bemessung des höchstzulässigen Investitionszuschusses auf die Erhöhung der Engpassleistung oder auf die auf eine fiktive Engpassleistung umgerechnete Erhöhung des Regelarbeitsvermögens abzustellen, wobei der sich aus den folgenden Berechnungsmethoden ergebende höhere Wert heranzuziehen ist:
 - 1. zusätzlich geschaffene Engpassleistung multipliziert mit dem spezifischen Fördersatz je kW nach Revitalisierung gemäß Abs. 1 (Wasserkraftanlagen Kategorie B);
 - 2. Engpassleistung nach Revitalisierung multipliziert mit der Erhöhung des Regelarbeitsvermögens in Prozent (Erhöhung des Regelarbeitsvermögens dividiert durch das gesamte Regelarbeitsvermögen nach Revitalisierung) multipliziert mit dem spezifischen Fördersatz je kW nach Revitalisierung gemäß Abs. 1 (Wasserkraftanlagen Kategorie B).
@@ -154,24 +152,24 @@ Diese Maßnahmen gelten nicht für Anlagen, die gemäß § 6 Abs. 2 und 3 vom Ab
 - 5. Agri-Photovoltaikanlagen, welche die Anforderungen gemäß Abs. 3 erfüllen, mit vertikal montierten Modulen oder aufgeständerten Modulen mit einer Höhe der Modultischunterkante von mindestens zwei Metern über ebenem Boden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40251441","since":"2023-03-16"} -->
+<!-- {"label":"§ 7","id":"NOR40260896","since":"2024-03-15","amended_by":"BGBl. II Nr. 78/2024"} -->
 
 **Förderwerber**
-§ 7. Anträge auf Förderung durch Investitionszuschuss können von natürlichen oder juristischen Personen gestellt werden, die beabsichtigen, Maßnahmen gemäß § 3 Abs. 1 zu setzen.
+§ 7. Anträge auf Förderung durch Investitionszuschuss können von natürlichen oder juristischen Personen gestellt werden, die Maßnahmen gemäß § 3 Abs. 1 setzen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40251442","since":"2023-03-16"} -->
+<!-- {"label":"§ 8","id":"NOR40260897","since":"2024-03-15","amended_by":"BGBl. II Nr. 78/2024"} -->
 
 **Einreichung**
-§ 8. (1) Anträge auf Förderung durch Investitionszuschuss einschließlich der in § 9 vorgesehenen Unterlagen sind vor Beginn der Arbeiten über die von der EAGFörderabwicklungsstelle zur Verfügung zu stellende elektronische Anwendung einzubringen.
-(2) Ist der Förderwerber Verbraucher im Sinne des § 1 Abs. 1 Z 2 KSchG, können Anträge auf Förderung durch Investitionszuschuss, abweichend von Abs. 1, nach Beginn der Arbeiten bei der EAG-Förderabwicklungsstelle eingebracht werden. Der Beginn der Arbeiten darf in diesem Fall nicht vor dem 21. April 2022 liegen. Der erstmalige Antrag auf Förderung durch Investitionszuschuss ist jedenfalls vor Inbetriebnahme der zu fördernden Maßnahme einzubringen.
+§ 8. (1) Anträge auf Förderung durch Investitionszuschuss einschließlich der in § 9 vorgesehenen Unterlagen sind über die von der EAGFörderabwicklungsstelle zur Verfügung zu stellende elektronische Anwendung einzubringen. Der erstmalige Antrag auf Förderung durch Investitionszuschuss ist jedenfalls vor der Inbetriebnahme der zu fördernden Maßnahme einzubringen. Der Beginn der Arbeiten für die zu fördernde Maßnahme darf nicht vor dem 21. April 2022 liegen.
+(Anm.: Abs. 2 aufgehoben durch BGBl. II Nr. 78/2024)
 (3) Anträge müssen innerhalb des jeweiligen Fördercalls bei der EAGFörderabwicklungsstelle einlangen. Ein Antrag gilt als eingelangt, wenn er in den elektronischen Verfügungsbereich der EAG-Förderabwicklungsstelle gelangt ist.
 (4) Werden Unterlagen gemäß § 9 nicht vollständig bei der Einbringung des Förderantrages übermittelt, hat die EAG-Förderabwicklungsstelle den Förderwerber über die formale Unvollständigkeit des Förderantrages schriftlich oder per E-Mail zu informieren und der Förderwerber binnen einer Frist von vier Wochen ab Information durch die EAG-Förderabwicklungsstelle die fehlenden Unterlagen nachzureichen. Werden die fehlenden Unterlagen fristgerecht nachgereicht, gilt der Antrag als zum ursprünglichen Einbringungszeitpunkt vollständig eingebracht. Nach ergebnislosem Verstreichen dieser Frist gelten unvollständige Förderanträge als zurückgezogen.
 (5) Der Förderwerber hat die von der EAG-Förderabwicklungsstelle bereitgestellte elektronische Anwendung nur soweit und nur unter Verwendung solcher Hilfsmittel zu benützen, wie dies zur Erlangung der für ein konkretes Vorhaben benötigten Anträge und Eingaben erforderlich ist. Insbesondere dürfen keinerlei Scheinanträge und Anträge zum Ausschluss Dritter gestellt oder ähnliche Maßnahmen gesetzt werden.
 (6) Die EAG-Förderabwicklungsstelle ist nach vorheriger Ankündigung auf ihrer Internetseite jederzeit berechtigt, die elektronische Anwendung insbesondere für Test- und Wartungszwecke offline zu nehmen. Der Lauf von Fristen ist für die Dauer der Nichtverfügbarkeit der elektronischen Anwendung gehemmt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40251443","since":"2023-03-16"} -->
+<!-- {"label":"§ 9","id":"NOR40260898","since":"2024-03-15","amended_by":"BGBl. II Nr. 78/2024"} -->
 
 **Förderanträge und Unterlagen**
 § 9. (1) Anträge auf Förderung durch Investitionszuschuss müssen die folgenden Angaben enthalten:
@@ -180,7 +178,7 @@ Diese Maßnahmen gelten nicht für Anlagen, die gemäß § 6 Abs. 2 und 3 vom Ab
 - 3. Beschreibung des Vorhabens mit Angabe des Beginns der Arbeiten und des Abschlusses;
 - 4. Standort oder geplanten Standort des Vorhabens;
 - 5. Kosten des Vorhabens;
-- 6. Art der Beihilfe und Höhe der für das Vorhaben benötigten öffentlichen Finanzierung.
+- 6. Höhe des Förderbedarfs, ausgenommen bei gemäß § 5 festgelegtem fixen Fördersatz.
 (2) Dem Antrag auf Förderung sind eine technische Projektbeschreibung, eine Bestätigung über die Möglichkeit eines Anschlusses an das Bahnstromnetz oder an das öffentliche Netz, eine Zusammenstellung der Investitionskosten und ein Nachweis über die erforderlichen Genehmigungen in erster Instanz oder Anzeigen anzuschließen. Zudem gelten anlagenspezifisch nachfolgende Besonderheiten:
 - 1. Bei der Revitalisierung von Wasserkraftanlagen sind die Stromerzeugungsmengen der letzten fünf Betriebsjahre in der technischen Projektbeschreibung anzuführen.
 - 2. Bei Anlagen auf Basis von Biomasse ist die Erreichung des Brennstoffnutzungsgrades bei Antragstellung durch ein Gutachten, ausgestellt von einem Ziviltechniker, einem allgemein beeideten und gerichtlich zertifizierten Sachverständigen oder einem Ingenieurbüro des einschlägigen Fachgebietes nachzuweisen. In den Folgejahren ist die Erreichung des Brennstoffnutzungsgrades von der EAG-Förderabwicklungsstelle stichprobenartig zu überprüfen. In der technischen Projektbeschreibung sind das Konzept über die Rohstoffversorgung, die dem Stand der Technik entsprechenden Maßnahmen zur Vermeidung von Feinstaub sowie die Angaben über die Installation von Wärmezählern aufzunehmen.
@@ -197,20 +195,19 @@ Diese Maßnahmen gelten nicht für Anlagen, die gemäß § 6 Abs. 2 und 3 vom Ab
 (4) Soweit für einzelne Unterlagen oder Informationen für die Stellung eines Antrages von der EAGFörderabwicklungsstelle Datenblätter zur Verfügung gestellt werden, sind diese zu verwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40251444","since":"2023-03-16"} -->
+<!-- {"label":"§ 10","id":"NOR40260899","since":"2024-03-15","amended_by":"BGBl. II Nr. 78/2024"} -->
 
 **Ermittlung der förderfähigen Kosten**
-§ 10. (1) Förderfähig sind ausschließlich die zur Verwirklichung der Umweltschutzziele erforderlichen Kosten der Investition gemäß § 3 Abs. 1. Förderfähig sind zudem nur jene Kosten, die unmittelbar mit der geförderten Leistung in Zusammenhang stehen.
-(2) Bei Photovoltaikanlagen, Wasserkraftanlagen, Windkraftanlagen und Anlagen auf Basis von Biomasse sind die förderfähigen Kosten anhand eines Vergleichs gemäß Art. 41 Abs. 6 lit. b AGVO zwischen den Investitionskosten der Anlage und einer ähnlichen, weniger umweltfreundlichen Investition (Referenzanlage) zu ermitteln. Die Differenz zwischen den Kosten dieser beiden Investitionen entspricht den förderfähigen Kosten. Die EAG-Förderabwicklungsstelle hat die Investitionskosten der Referenzanlage zu ermitteln und inklusive der zugrunde liegenden Annahmen nachvollziehbar auf ihrer Internetseite zu veröffentlichen.
-(3) Bei Stromspeichern, deren Kosten als getrennte Investition gemäß Art. 41 Abs. 6 lit. a AGVO ermittelt werden können, entsprechen die auf den Stromspeicher bezogenen Kosten den förderfähigen Kosten.
+§ 10. (1) Förderfähig sind ausschließlich die für die Neuerrichtung, Erweiterung oder Revitalisierung erforderlichen Kosten der Investition gemäß § 3 Abs. 1. Förderfähig sind zudem nur jene Kosten, die unmittelbar mit der geförderten Leistung in Zusammenhang stehen.
+(Anm.: Abs. 2 und 3 aufgehoben durch BGBl. II Nr. 78/2024)
 (4) Nicht förderfähig sind jedenfalls:
 - 1. Ersatzteile und gebrauchte Anlagenteile;
 - 2. Grundstückskosten (wie auch Pacht, Grundstücksmiete und Kosten für Dienstbarkeiten);
-- 3. Leistungen gemäß § 3 Abs. 1, mit Ausnahme von Planungs- und Gutachtenskosten, die vor erstmaligem Einlangen des Förderantrages bei der EAG-Förderabwicklungsstelle erbracht oder bezogen worden sind; dies gilt nicht bei Anträgen von Verbrauchern gemäß § 8 Abs. 2;
+(Anm.: Z 3 aufgehoben durch BGBl. II Nr. 78/2024)
 - 4. Steuern, Verwaltungsabgaben, Gerichts- und Notariatsgebühren;
 - 5. Kosten für Netzausbaumaßnahmen sowie Kosten für elektrische Einspeiseleitungen, welche vom Antragsteller selbst zu erstellen sind, wenn die Einspeiseleitung 1 000 Meter überschreitet;
 - 6. Bewirtungen, Entschädigungen, Öffentlichkeitsarbeit;
-- 7. Kosten für Straßen und Wege, mit Ausnahme von Zufahrtswegen, die ausschließlich für die umweltrelevante Maßnahme erforderlich sind;
+- 7. Kosten für Straßen und Wege, mit Ausnahme von Zufahrtswegen, die ausschließlich für die zu fördernde Maßnahme erforderlich sind;
 - 8. Finanzierungskosten;
 - 9. Kostenüberschreitungen;
 - 10. Eigenleistungen gemäß § 2 Abs. 1 Z 7;
@@ -222,21 +219,22 @@ Diese Maßnahmen gelten nicht für Anlagen, die gemäß § 6 Abs. 2 und 3 vom Ab
 - 16. Displays.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40251445","since":"2023-03-16"} -->
+<!-- {"label":"§ 11","id":"NOR40260900","since":"2024-03-15","amended_by":"BGBl. II Nr. 78/2024"} -->
 
 **Ausmaß der Förderung**
 § 11. (1) Das Ausmaß der Förderung richtet sich nach den Bestimmungen der §§ 56, 56a, 57 und 57a EAG, Art. 41 AGVO und dieser Verordnung sowie nach Maßgabe der verfügbaren Mittel.
-(2) Die Investitionszuschüsse dürfen maximal 65% der förderfähigen Kosten (netto) für kleine Unternehmen, 55% für mittlere Unternehmen und 45% für große Unternehmen betragen. Hinsichtlich der Unternehmensgröße ist wie folgt zu unterscheiden:
+(1a) Die Höhe des Investitionszuschusses ist mit maximal 30% der förderfähigen Kosten (netto) begrenzt.
+(2) Für innovative Photovoltaikanlagen gemäß § 6 Abs. 5 ist die Höhe des Investitionszuschusses mit maximal 65% der förderfähigen Kosten (netto) für kleine Unternehmen, 55% für mittlere Unternehmen und 45% für große Unternehmen begrenzt. Hinsichtlich der Unternehmensgröße ist wie folgt zu unterscheiden:
 - 1. als kleines Unternehmen gilt ein Unternehmen, das weniger als 50 Personen beschäftigt und dessen Jahresumsatz beziehungsweise Jahresbilanz 10 Millionen Euro nicht übersteigt;
 - 2. als mittleres Unternehmen gilt ein Unternehmen, das weniger als 250 Personen beschäftigt und entweder einen Jahresumsatz von höchstens 50 Millionen Euro erzielt oder dessen Jahresbilanzsumme sich auf höchstens 43 Millionen Euro beläuft und das nicht als kleines Unternehmen unter Z 1 zu subsumieren ist;
 - 3. als großes Unternehmen gilt jedes Unternehmen, das nicht unter Z 1 oder 2 zu subsumieren ist.
 (3) Hinsichtlich sämtlicher weiterer Tatbestandselemente für die Qualifikation von Unternehmen als kleine, mittlere oder große Unternehmen gelten die Bestimmungen des Anhang I AGVO.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40251446","since":"2023-03-16"} -->
+<!-- {"label":"§ 12","id":"NOR40260901","since":"2024-03-15","amended_by":"BGBl. II Nr. 78/2024"} -->
 
 **Fördervertrag**
-§ 12. (1) Der Abschluss des Fördervertrages erfolgt durch die EAG-Förderabwicklungsstelle im Namen der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie. Die EAGFörderabwicklungsstelle hat dem Förderwerber den Fördervertrag über ihre elektronische Anwendung zum selbstständigen elektronischen Abruf (Download) bereitzustellen oder per E-Mail zu übermitteln. Die EAG-Förderabwicklungsstelle hat den Förderwerber über die Bereitstellung zum Download sowie über die positive Entscheidung über den Förderantrag (Annahme) per E-Mail zu informieren. Durch den Zugang dieser E-Mail kommt der Vertrag über die Gewährung eines Investitionszuschusses zu den mit dem Förderwerber im Zuge der Förderantragstellung vereinbarten Bedingungen zustande. Im Falle einer negativen Entscheidung über den Förderantrag ist der Förderwerber unter kurzer Angabe der für die Entscheidung maßgeblichen Gründe von der EAG-Förderabwicklungsstelle schriftlich oder per EMail zu verständigen.
+§ 12. (1) Der Abschluss des Fördervertrages erfolgt durch die EAG-Förderabwicklungsstelle im Namen der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie. Die EAGFörderabwicklungsstelle hat dem Förderwerber den Fördervertrag über ihre elektronische Anwendung zum selbstständigen elektronischen Abruf (Download) bereitzustellen oder per E-Mail zu übermitteln. Die EAG-Förderabwicklungsstelle hat den Förderwerber über die Bereitstellung zum Download sowie über die positive Entscheidung über den Förderantrag (Annahme) per E-Mail zu informieren. Durch den Zugang dieser E-Mail kommt der Vertrag über die Gewährung eines Investitionszuschusses zu den mit dem Förderwerber im Zuge der Förderantragstellung vereinbarten Bedingungen (Allgemeine Vertragsbedingungen) zustande. Im Falle einer negativen Entscheidung über den Förderantrag ist der Förderwerber unter kurzer Angabe der für die Entscheidung maßgeblichen Gründe von der EAG-Förderabwicklungsstelle schriftlich oder per EMail zu verständigen.
 (2) Der Fördervertrag hat insbesondere zu enthalten:
 - 1. die Bezeichnung des Fördernehmers mit insbesondere Geburtsdatum bzw. gegebenenfalls der Stammzahl gemäß § 6 Abs. 3 des EGovernment-Gesetzes, BGBl. I Nr. 10/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2022;
 - 2. den Fördergegenstand;
@@ -249,16 +247,16 @@ Diese Maßnahmen gelten nicht für Anlagen, die gemäß § 6 Abs. 2 und 3 vom Ab
 - 9. Kontrollrechte der EAG-Förderabwicklungsstelle;
 - 10. Bestimmungen über die Einstellung und Rückzahlung der Förderung;
 - 11. sonstige zu vereinbarende Vertragsbestimmungen sowie den Gerichtsstand.
-(3) Darüber hinaus kann der Fördervertrag Vereinbarungen, insbesondere den Erfolg der Maßnahme sichernde sowie die Besonderheiten des Einzelfalles berücksichtigende Bedingungen und Auflagen, enthalten. Bei Nicht-Eintreten oder Nicht-Eintreten im projektierten oder vereinbarten Ausmaß des ökologischen Erfolgs gilt § 15.
+(3) Darüber hinaus kann der Fördervertrag Vereinbarungen, insbesondere den Erfolg der Maßnahme sichernde sowie die Besonderheiten des Einzelfalles berücksichtigende Bedingungen und Auflagen, enthalten. Bei Nicht-Eintreten oder Nicht-Eintreten im projektierten oder vereinbarten Ausmaß des ökologischen Erfolgs gilt § 15. Bei Änderungen der Leistung der zu fördernden Maßnahme ist die bei der Antragstellung angegebene und im Fördervertrag vereinbarte Leistungskategorie maßgeblich für die Höhe des Investitionszuschusses. Sofern die im Fördervertrag vereinbarte Leistung überschritten wird, wird für die Leistungsüberschreitung kein Investitionszuschuss gewährt.
 (4) Die Gewährung einer Förderung ist von der EAG-Förderabwicklungsstelle von der Einhaltung folgender allgemeiner Förderbedingungen abhängig zu machen, wonach der Förderwerber insbesondere
 - 1. die Fördermittel unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit einsetzt und in seiner gesamten Gebarung diese Grundsätze befolgt;
-- 2. die Fördermittel nicht zur Bildung von Rücklagen oder Rückstellungen nach dem Einkommensteuergesetz 1988 (EStG 1988), BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 220/2022, oder dem Unternehmensgesetzbuch, dRGBl. S 219/1897, in der Fassung des Bundesgesetzes BGBl. I Nr. 186/2022, verwendet;
+- 2. die Fördermittel nicht zur Bildung von Rücklagen oder Rückstellungen nach dem Einkommensteuergesetz 1988 (EStG 1988), BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2023, oder dem Unternehmensgesetzbuch, dRGBl. S 219/1897, in der Fassung des Bundesgesetzes BGBl. I Nr. 187/2023, verwendet;
 - 3. über den Anspruch aus einer gewährten Förderung weder durch Abtretung, Anweisung oder Verpfändung noch auf andere Weise verfügt;
 - 4. die Rückzahlungsverpflichtung gemäß § 15 übernimmt;
-- 5. das Gleichbehandlungsgesetz (GlBG), BGBl. I Nr. 66/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020, beachtet, sofern es sich um die Förderung eines Unternehmens handelt, und das Bundes-Behindertengleichstellungsgesetz (BGStG), BGBl. I Nr. 82/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018, sowie das Diskriminierungsverbot gemäß § 7b des Behinderteneinstellungsgesetzes (BEinstG), BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 185/2022, berücksichtigt.
+- 5. das Gleichbehandlungsgesetz (GlBG), BGBl. I Nr. 66/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023, beachtet, sofern es sich um die Förderung eines Unternehmens handelt, und das Bundes-Behindertengleichstellungsgesetz (BGStG), BGBl. I Nr. 82/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018, sowie das Diskriminierungsverbot gemäß § 7b des Behinderteneinstellungsgesetzes (BEinstG), BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 185/2022, berücksichtigt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40251447","since":"2023-03-16"} -->
+<!-- {"label":"§ 13","id":"NOR40260902","since":"2024-03-15","amended_by":"BGBl. II Nr. 78/2024"} -->
 
 **Endabrechnung und Auszahlung**
 § 13. (1) Der Fördernehmer ist verpflichtet, spätestens sechs Monate, bei Wasserkraftanlagen spätestens 24 Monate nach Ende der Frist für die Inbetriebnahme die von ihm erstellte Abrechnung des Vorhabens mit allen zur Beurteilung erforderlichen Unterlagen, einschließlich des von der EAGFörderabwicklungsstelle zur Verfügung zu stellenden Endabrechnungsformulars, in detaillierter und nachvollziehbarer Darstellung der EAGFörderabwicklungsstelle vollständig und einmalig vorzulegen. Diese Frist kann von der EAGFörderabwicklungsstelle einmal um bis zu sechs Monate und bei Wasserkraftanlagen um bis zu neun Monate verlängert werden. Bei ergebnislosem Verstreichen dieser Frist gilt der Antrag auf Investitionszuschuss als zurückgezogen, der Vertrag als aufgelöst und die Zusicherung des Investitionszuschusses als verfallen. Die EAG-Förderabwicklungsstelle hat den Fördernehmer zwei Wochen vor Ablauf dieser Frist schriftlich oder per E-Mail über die Rechtsfolgen der Fristversäumnis zu informieren. Bei fehlenden Unterlagen hat die EAG-Förderabwicklungsstelle den Fördernehmer über die formale Unvollständigkeit der Endabrechnungsunterlagen schriftlich oder per E-Mail zu informieren und den Fördernehmer zur Nachreichung der fehlenden Unterlagen binnen einer angemessenen Frist aufzufordern.
@@ -291,7 +289,7 @@ Diese Maßnahmen gelten nicht für Anlagen, die gemäß § 6 Abs. 2 und 3 vom Ab
 - 4. Bestätigung eines technischen Sachverständigen über den tatsächlichen Ausbau der Engpassleistung und des Regelarbeitsvermögens und über die Erreichung des Brennstoffnutzungsgrades;
 - 5. Nachweis über die Installation eines Wärmezählers;
 - 6. Nachweis über den Anschluss an das öffentliche Netz oder das Bahnstromnetz.
-(7) Bei Bedarf sind der EAG-Förderabwicklungsstelle weitere Unterlagen (zB Datenblatt des Herstellers, Bestätigung der Kostenabrechnung durch einen auf Kosten des Antragstellers zu beauftragenden Wirtschaftsprüfer, Steuerberater oder, sofern zulässig, Revisor) für die Beurteilung der Endabrechnung zu übermitteln.
+(7) Bei Bedarf sind der EAG-Förderabwicklungsstelle weitere Unterlagen (zB Datenblatt des Herstellers, Bestätigung der Kostenabrechnung durch einen auf Kosten des Antragstellers zu beauftragenden Wirtschaftsprüfer, Steuerberater oder, sofern zulässig, Revisor) für die Beurteilung der Endabrechnung zu übermitteln. Bei Ratenzahlungen ist ein Zahlungsnachweis zumindest in der Höhe des auszuzahlenden Investitionszuschusses vorzulegen.
 (8) Die Rechnungen und Zahlungsbelege müssen für jedes Förderprojekt gesondert (keine Zusammenfassung mehrerer Förderprojekte auf einer Rechnung oder einem Zahlungsbeleg) übermittelt werden. Auf den Rechnungen ist der Förderwerber als Rechnungsadressat anzuführen, ausgenommen bei Leasing-Finanzierungen, Mietkauf-Finanzierungen, Contracting-Finanzierungen oder Pachtverträgen. In diesen Fällen ist der Leasing- oder Pachtgeber, der Mietverkäufer oder der Contractor, sofern er nicht ohnehin Förderwerber und Rechnungsadressat ist, als Rechnungsadressat zulässig, wobei die jeweiligen Leasing-, Mietkauf-, Pacht-, oder Contracting-Verträge der EAG-Förderabwicklungsstelle vorzulegen sind.
 (9) Nach Übermittlung und Prüfung der vollständigen Endabrechnungsunterlagen erfolgt die Auszahlung des Investitionszuschusses.
 (10) Die Auszahlung der Fördermittel kann bei Wasserkraftanlagen nach folgendem Modus erfolgen:
@@ -313,12 +311,12 @@ Diese Maßnahmen gelten nicht für Anlagen, die gemäß § 6 Abs. 2 und 3 vom Ab
 - 4. Änderungen in der Art der landwirtschaftlichen Nutzung nach Errichtung der Agri-Photovoltaikanlage gemäß § 6 Abs. 3 oder der innovativen Agri-Photovoltaikanlage gemäß § 6 Abs. 5 Z 5 der EAG-Förderabwicklungsstelle unverzüglich mitzuteilen. Die Änderungen sind zulässig, wenn die EAG-Förderabwicklungsstelle ihre Zustimmung zum aktualisierten Konzept zur landwirtschaftlichen Nutzung erteilt hat.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40251449","since":"2023-03-16"} -->
+<!-- {"label":"§ 15","id":"NOR40260903","since":"2024-03-15","amended_by":"BGBl. II Nr. 78/2024"} -->
 
 **Rückzahlungen**
-§ 15. (1) Der Fördernehmer ist zu verpflichten – unter Vorbehalt der Geltendmachung weitergehender gesetzlicher Ansprüche, insbesondere auch einer Rückzahlungsverpflichtung gemäß § 30b des Ausländerbeschäftigungsgesetzes (AuslBG), BGBl. Nr. 218/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 168/2022, – eine ausbezahlte Förderung über schriftliche Aufforderung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, der EAG-Förderabwicklungsstelle oder der Europäischen Union nach Maßgabe von Abs. 2 und 3 zurückzuzahlen, wobei der Anspruch auf zugesicherte aber noch nicht ausbezahlte Förderungen erlischt und der Vertrag als aufgelöst gilt, wenn
+§ 15. (1) Der Fördernehmer ist zu verpflichten – unter Vorbehalt der Geltendmachung weitergehender gesetzlicher Ansprüche, insbesondere auch einer Rückzahlungsverpflichtung gemäß § 30b des Ausländerbeschäftigungsgesetzes (AuslBG), BGBl. Nr. 218/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2023, – eine ausbezahlte Förderung über schriftliche Aufforderung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, der EAG-Förderabwicklungsstelle oder der Europäischen Union nach Maßgabe von Abs. 2 und 3 zurückzuzahlen, wobei der Anspruch auf zugesicherte aber noch nicht ausbezahlte Förderungen erlischt und der Vertrag als aufgelöst gilt, wenn
 - 1. Organe oder Beauftragte des Bundes, der EAG-Förderabwicklungsstelle oder der Europäischen Union vom Fördernehmer über wesentliche Umstände unrichtig oder unvollständig unterrichtet worden sind;
-- 2. im Fördervertrag vorgesehene Verpflichtungen, Auflagen und Bedingungen vom Fördernehmer nicht eingehalten wurden;
+- 2. im Fördervertrag vorgesehene Verpflichtungen, Auflagen und Bedingungen vom Fördernehmer oder sonstige Fördervoraussetzungen nicht eingehalten wurden;
 - 3. vorgesehene Berichte nicht erstattet, Nachweise nicht erbracht oder erforderliche Auskünfte nicht erteilt worden sind, sofern in diesen Fällen eine schriftliche oder per E-Mail, entsprechend befristete und den ausdrücklichen Hinweis auf die Rechtsfolge der Nichtbefolgung enthaltende Mahnung erfolglos geblieben ist, sowie sonstige in dieser Verordnung vorgesehene Mitteilungen unterlassen wurden;
 - 4. der Fördernehmer nicht aus eigener Initiative umgehend – jedenfalls noch vor einer Kontrolle oder deren Ankündigung – Ereignisse meldet, welche die Durchführung der geförderten Leistung verzögern oder unmöglich machen oder deren wesentliche Abänderung erfordern würden;
 - 5. der Fördernehmer vorgesehene Kontrollmaßnahmen be- oder verhindert oder die Berechtigung zur Inanspruchnahme der Förderung innerhalb des für die Aufbewahrung der Unterlagen vorgesehenen Zeitraumes nicht mehr überprüfbar ist;
@@ -355,7 +353,8 @@ Diese Maßnahmen gelten nicht für Anlagen, die gemäß § 6 Abs. 2 und 3 vom Ab
 (2) Die Kurzbeschreibung ist in einem Tabellenkalkulationsformat zu veröffentlichen, das es ermöglicht, Daten zu suchen, zu extrahieren und problemlos im Internet zu veröffentlichen. Die Informationen sind mindestens zehn Jahre ohne Einschränkungen öffentlich zugänglich und einsehbar zu halten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40251452","since":"2023-03-16"} -->
+<!-- {"label":"§ 18","id":"NOR40260904","since":"2024-03-15","amended_by":"BGBl. II Nr. 78/2024"} -->
 
 **Inkrafttreten**
-§ 18. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
+§ 18. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2) § 1 Abs. 1 und 3, § 2 Abs. 1 Z 1, 6 und 11, § 2 Abs. 2, § 3 Abs. 1 Z 3, § 3 Abs. 3 und 5, § 4 Abs. 1 Z 2, § 5 Abs. 1 und 3, § 7, § 8 Abs. 1, § 9 Abs. 1 Z 6, § 10 Abs. 1 und Abs. 4 Z 7, § 11 Abs. 1a, die Einleitung des § 11 Abs. 2, § 12 Abs. 1 und 3 sowie Abs. 4 Z 2 und 5, § 13 Abs. 7, die Einleitung des § 15 Abs. 1 sowie § 15 Abs. 1 Z 2 in der Fassung der Verordnung BGBl. II Nr. 78/2024 treten mit dem der Kundmachung folgenden Tag in Kraft; zugleich treten § 1 Abs. 4, § 5 Abs. 2, § 8 Abs. 2, § 10 Abs. 2 und 3 sowie Abs. 4 Z 3 außer Kraft. Auf Förderverträge, die auf Grundlage der Verordnung BGBl. II Nr. 64/2023 abgeschlossen wurden, ist die Verordnung BGBl. II Nr. 64/2023 in der Fassung vor der Novelle BGBl. II Nr. 78/2024 anzuwenden.
