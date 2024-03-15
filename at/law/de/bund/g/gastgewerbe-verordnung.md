@@ -13,12 +13,12 @@ language_status: "official"
 # Gastgewerbe-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40038641","since":"2003-01-29"} -->
+<!-- {"label":"§ 1","id":"NOR40260869","since":"2024-03-15","amended_by":"BGBl. II Nr. 76/2024"} -->
 
 **Zugangsvoraussetzungen**
 § 1. (1) Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt eines Gastgewerbes (§ 94 Z 26 GewO 1994) als erfüllt anzusehen:
 - 1. Zeugnis über den erfolgreichen Abschluss einer Fachakademie für Tourismus oder
-- 2. Zeugnisse über den erfolgreichen Abschluss einer Studienrichtung an einer Universität oder eines zur Verleihung eines international gebräuchlichen Mastergrades führenden Universitätslehrganges oder
+(Anm.: Z 2 aufgehoben durch VfGH, BGBl. II Nr. 76/2024)
 - 3. Zeugnis über den erfolgreichen Abschluss eines Fachhochschul-Studienganges, dessen schwerpunktmäßige Ausbildung im Bereich des Tourismus liegt, oder
 - 4. Zeugnisse über den erfolgreichen Abschluss einer Höheren Lehranstalt für Tourismus oder einer Höheren Lehranstalt für Fremdenverkehrsberufe oder deren Sonderformen und Schulversuche, sofern im Rahmen der Schulausbildung ein Praktikum von insgesamt mindestens drei Monaten absolviert wurde, oder
 - 5. Zeugnisse über die erfolgreich abgelegte Lehrabschlussprüfung in einem gastgewerblichen Lehrberuf (Koch, Restaurantfachmann, Hotel- und Gastgewerbeassistent, Systemgastronomiefachmann) oder in einem kaufmännischen Lehrberuf, sofern die kaufmännische Berufsausbildung im Rahmen eines Gastgewerbebetriebes absolviert wurde, oder
