@@ -68,7 +68,7 @@ durchzuführen.
 - 10. Sicherstellung, dass die jeweilige Schulordnung (bei MAB- und GuK-Schulen) bzw. Ausbildungsordnung (bei Sonderausbildungen) für die OTA-Ausbildung zur Anwendung kommt; wenn erforderlich Schaffung ergänzender Regelungen für die OTA-Ausbildung.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40244021","since":"2022-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR40260926","since":"2024-03-16","amended_by":"BGBl. II Nr. 79/2024"} -->
 
 **Lehr- und Fachkräfte**
 § 6. (1) Der Rechtsträger der Ausbildungseinrichtung hat für die OTA-Ausbildung geeignete
@@ -83,7 +83,7 @@ heranzuziehen.
 - 5. Juristen/-innen für rechtliche Ausbildungsinhalte sowie
 - 6. sonstige fachkompetente Personen, die über eine fachspezifische Ausbildung verfügen.
 (3) Lehrkräfte gemäß Abs. 2 haben für den jeweiligen Ausbildungsinhalt fachlich und didaktisch qualifiziert zu sein und über eine entsprechende Berufserfahrung zu verfügen.
-(4) Als Fachkräfte für die praktische Ausbildung sind Personen gemäß Abs. 2 Z 1 bis 4 heranzuziehen, die fachlich und didaktisch für die praktische Anleitung qualifiziert sind und über eine entsprechende Berufserfahrung verfügen. Fachkräften obliegt die fachliche Betreuung und Anleitung der Auszubildenden im Rahmen der praktischen Ausbildung.
+(4) Als Fachkräfte für die praktische Ausbildung sind Personen gemäß Abs. 2 Z 1 bis 4 und 6 heranzuziehen, die fachlich und didaktisch für die praktische Anleitung qualifiziert sind und über eine entsprechende Berufserfahrung verfügen. Fachkräften obliegt die fachliche Betreuung und Anleitung der Auszubildenden im Rahmen der praktischen Ausbildung.
 (5) Sofern dies dem Theorie-Praxis-Transfer dienlich ist, können themenbezogen
 - 1. zur Unterstützung der Lehrkräfte im Rahmen der theoretischen Ausbildung Fachkräfte und
 - 2. zur Unterstützung der Fachkräfte im Rahmen der praktischen Ausbildung Lehrkräfte
@@ -560,10 +560,11 @@ mindestens 50 Jahre ab Ablegung der kommissionellen Abschlussprüfung aufzubewah
 - 3. den Abbruch der Ergänzungsausbildung durch den/die Nostrifikanten/-in gemäß § 40 Abs. 4.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40244060","since":"2022-07-01"} -->
+<!-- {"label":"§ 45","id":"NOR40260927","since":"2024-03-16","amended_by":"BGBl. II Nr. 79/2024"} -->
 
 **Inkrafttreten**
-§ 45. Diese Verordnung tritt mit 1. Juli 2022 in Kraft.
+§ 45. (1) Diese Verordnung tritt mit 1. Juli 2022 in Kraft.
+(2) § 6 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 79/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40244061","since":"2022-07-01"} -->
