@@ -43,15 +43,15 @@ für Kalenderjahre zu erstellen und zu veröffentlichen. Die Erstellung der Stat
 § 4. Statistische Einheiten sind Privathaushalte und deren Mitglieder.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40231092","since":"2021-02-01","amended_by":"BGBl. II Nr. 38/2021"} -->
+<!-- {"label":"§ 5","id":"NOR40260938","since":"2024-03-19","amended_by":"BGBl. II Nr. 80/2024"} -->
 
 **Erhebungsmerkmale**
 § 5. Es sind von den Mitgliedern der Privathaushalte folgende Merkmale zu erheben:
 - 1. die gemäß den delegierten Rechtsakten und Durchführungsrechtsakten zur Verordnung (EU) 2019/1700 im Bereich Einkommen und Lebensbedingungen und für alle Bereiche gemeinsamen verpflichtend zu erhebenden Merkmale;
-- 2. Art der Heizung, Dienstgebernummer, persönliche Zufriedenheit, aktuelles Haushaltseinkommen, die finanziellen Möglichkeiten, die Leistbarkeit von Konsumgütern, die Teilhabemöglichkeiten von im Haushalt lebenden Kindern sowie Kinderbetreuungskosten, ehemaliger Besuch von Kindergarten oder Vorschule und Schulform bei Abschluss der Unterstufe von im Haushalt lebenden Personen ab 16 Jahren, Art, Stundenausmaß und Kostentragung für Aus- und Weiterbildung sowie Kursteilnahmen in den letzten zwölf Monaten, ehemalige Staatsbürgerschaft, Vertrauen in andere Menschen und in das politische System.
+- 2. Art der Heizung, Dienstgebernummer, persönliche Zufriedenheit, aktuelles Haushaltseinkommen, die finanziellen Möglichkeiten, die Leistbarkeit von Konsumgütern, die Teilhabemöglichkeiten von im Haushalt lebenden Kindern sowie Kinderbetreuungskosten, ehemaliger Besuch von Kindergarten oder Vorschule und Schulform bei Abschluss der Unterstufe von im Haushalt lebenden Personen ab 16 Jahren, Art, Teilnahme an Aus- und Weiterbildung sowie Kursteilnahmen in den letzten zwölf Monaten, ehemalige Staatsbürgerschaft, Vertrauen in andere Menschen und in das politische System, Überschuldung.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40231093","since":"2021-02-01","amended_by":"BGBl. II Nr. 38/2021"} -->
+<!-- {"label":"§ 6","id":"NOR40260939","since":"2024-03-19","amended_by":"BGBl. II Nr. 80/2024"} -->
 
 **Erhebungsarten**
 § 6. (1) Die Erhebungsmerkmale gemäß § 5 sind unter Verwendung bereichsspezifischer Personenkennzeichen (bPK) durch Beschaffung von Statistik- und Verwaltungsdaten ohne Namen der Betroffenen auf folgende Arten zu erheben:
@@ -90,7 +90,7 @@ durch Beschaffung von Verwaltungsdaten von der Österreichischen Gesundheitskass
   - b) Zahl der Personen, die in dieser Arbeitsstätte arbeiten, und
   - c) Dienstgebernummer
 durch Heranziehung von Daten des Registers der statistischen Einheiten der Bundesanstalt (§ 25a des Bundesstatistikgesetzes 2000);
-- 5. die Ausbildungsmerkmale der Personen gemäß § 5 Z 1 durch Heranziehung von Daten des Bildungsstandregisters der Bundesanstalt (§ 10 des Bildungsdokumentationsgesetzes);
+- 5. die Ausbildungsmerkmale der Personen gemäß § 5 Z 1 durch Heranziehung von Daten des Bildungsstandregisters der Bundesanstalt (§ 19 des Bildungsdokumentationsgesetzes 2020);
 - 6. die Merkmale der Haushaltsangehörigen
   - a) Geschlecht, Geburtsdatum, Geburtsland,
   - b) Familienstand,
@@ -101,7 +101,14 @@ durch Beschaffung von Verwaltungsdaten der Meldebehörden im Wege des zentralen 
 - 8. die Art und Höhe von Transferleistungen gemäß Familienlastenausgleichsgesetz 1967 durch Beschaffung von Verwaltungsdaten der Abgabenbehörden des Bundes;
 - 9. die Art und Höhe der Leistungen gemäß Schülerbeihilfengesetz 1983 durch Beschaffung von Verwaltungsdaten der Beihilfenbehörden gemäß § 13 des Schülerbeihilfengesetzes 1983;
 - 10. die Art und Höhe der Leistungen gemäß Studienförderungsgesetz 1992 durch Beschaffung von Verwaltungsdaten bei den Studienbeihilfenbehörden gemäß §§ 33 bis 38 des Studienförderungsgesetzes 1992;
-- 11. die Merkmale der Wohnverhältnisse durch Heranziehung der Daten aus dem zentralen Gebäude- und Wohnungsregister der Bundesanstalt gemäß Anlage D Ziffer 3 bis 9 sowie Anlage E Ziffer 1 bis 8 des Bundesgesetzes über das Gebäude- und Wohnungsregister.
+- 11. die Merkmale der Wohnverhältnisse durch Heranziehung der Daten aus dem zentralen Gebäude- und Wohnungsregister der Bundesanstalt gemäß Anlage D Ziffer 3 bis 9 sowie Anlage E Ziffer 1 bis 8 des Bundesgesetzes über das Gebäude- und Wohnungsregister;
+- 12. die Merkmale der verpflichteten Parteien der jeweiligen Exekutionsverfahren
+  - a) Geburtsdatum der verpflichteten Partei,
+  - b) Länderkürzel, Postleitzahl und Ort der Adresse der verpflichteten Partei,
+  - c) Einbringungsdatum des Exekutionsantrags,
+  - d) verfahrensführendes Exekutionsgericht samt Aktenzeichen sowie
+  - e) betriebener Anspruch samt Exekutionsart
+durch Beschaffung der Daten aus dem gemäß § 80 Gerichtsorganisationsgesetz – GOG von den Gerichten geführten Register des Exekutionsverfahrens.
 (2) Die restlichen Merkmale gemäß § 5 sowie jene Merkmale, die im Erhebungszeitpunkt als Verwaltungsdaten nicht oder nicht gemäß den Definitionen der Rechtsakte gemäß § 5 Z 1 verfügbar sind, sind personenbezogen in der Art der Befragung der Haushaltsmitglieder (§ 8 Abs. 4) im Rahmen der Stichprobe gemäß § 7 zu erheben und mit den gemäß Abs. 1 erhobenen Merkmalen zusammenzuführen.
 (3) Soweit die Behörden gemäß Abs. 1 Z 7 bis 11 die Daten bei der Bundesrechenzentrum GmbH verarbeiten, sind diese im Wege der Bundesrechenzentrum GmbH zu beschaffen.
 
@@ -146,11 +153,11 @@ durch Beschaffung von Verwaltungsdaten der Meldebehörden im Wege des zentralen 
 § 12. Gemäß Art. 13 der Verordnung (EU) 2019/1700 hat die Bundesanstalt der Europäischen Kommission innerhalb von drei Monaten nach Ablauf der in Anhang V Z 2 lit. a der Verordnung (EU) 2019/1700 genannten Frist einen Qualitätsbericht vorzulegen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40231098","since":"2021-02-01","amended_by":"BGBl. II Nr. 38/2021"} -->
+<!-- {"label":"§ 13","id":"NOR40260940","since":"2024-03-19","amended_by":"BGBl. II Nr. 80/2024"} -->
 
 **Kostenersatz**
-§ 13. (1) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat der Bundesanstalt den mit den Erhebungen und der Erstellung der Statistiken nach dieser Verordnung verbundenen Aufwand gemäß § 32 des Bundesstatistikgesetzes 2000 abzugelten. Der pauschale Kostenersatz dafür beträgt ab dem Erhebungsjahr 2018 1.149.000 Euro. Der genannte Kostenersatz ist auf der Basis des von der Bundesanstalt ermittelten „Verbraucherpreisindex 2015“ (bzw. des allenfalls an dessen Stelle tretenden Index) wertgesichert, wobei die Indexzahl des Monats in dem diese Verordnung in Kraft tritt die Ausgangsbasis bildet. Diese Wertsicherungsklausel wird jedoch nur jeweils dann angewendet, wenn durch ihre Anwendung eine Erhöhung oder Verminderung des Kostenersatzes um mindestens 5 % eintritt. Der bei einer solchen Anwendung der Wertsicherungsklausel zugrundeliegende Indexwert gilt dann für die nächste Berechnung als Basiszahl. Die Bezahlung erfolgt in drei Teilraten. Die erste Rate ist im Jahr vor dem Erhebungsjahr bis 31. Dezember im Ausmaß von 10% des Gesamtbetrages zu leisten, die zweite Rate ist bis 31. Dezember des Erhebungsjahres im Ausmaß von 60% des Gesamtbetrages zu leisten, die dritte Rate ist bis 31. Dezember des auf das Erhebungsjahr folgenden Jahres im Ausmaß von 30% des Gesamtbetrages zu leisten.
-(2) Im Jahr 2023 sind die Kosten für die Durchführung der Statistiken nach dieser Verordnung einer Evaluierung zu unterziehen und bei Bedarf durch den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen für die Erhebungsjahre ab 2023 neu festzulegen. Für die Evaluierung hat die Bundesanstalt die Unterlagen der internen Kostenrechnung gemäß § 32 Abs. 2 Bundesstatistikgesetz 2000 offen zu legen.
+§ 13. (1) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat der Bundesanstalt den mit den Erhebungen und der Erstellung der Statistiken nach dieser Verordnung verbundenen Aufwand gemäß § 32 des Bundesstatistikgesetzes 2000 abzugelten. Der pauschale Kostenersatz dafür beträgt ab dem Erhebungsjahr 2023 1.397.037 Euro. Der genannte Kostenersatz ist auf der Basis des von der Bundesanstalt ermittelten „Verbraucherpreisindex 2020“ (bzw. des allenfalls an dessen Stelle tretenden Index) wertgesichert, wobei die Indexzahl des Dezembers 2023 die Ausgangsbasis bildet. Diese Wertsicherungsklausel wird jedoch nur jeweils dann angewendet, wenn durch ihre Anwendung eine Erhöhung oder Verminderung des Kostenersatzes um mindestens 5 % eintritt. Der bei einer solchen Anwendung der Wertsicherungsklausel zugrundeliegende Indexwert gilt dann für die nächste Berechnung als Basiszahl. Die Bezahlung erfolgt in drei Teilraten. Die erste Rate ist im Jahr vor dem Erhebungsjahr bis 31. Dezember im Ausmaß von 10% des Gesamtbetrages zu leisten, die zweite Rate ist bis 31. Dezember des Erhebungsjahres im Ausmaß von 60% des Gesamtbetrages zu leisten, die dritte Rate ist bis 31. Dezember des auf das Erhebungsjahr folgenden Jahres im Ausmaß von 30% des Gesamtbetrages zu leisten.
+(2) Im Jahr 2028 sind die Kosten für die Durchführung der Statistiken nach dieser Verordnung einer Evaluierung zu unterziehen und bei Bedarf durch den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen für die Erhebungsjahre ab 2028 neu festzulegen. Für die Evaluierung hat die Bundesanstalt die Unterlagen der internen Kostenrechnung gemäß § 32 Abs. 2 Bundesstatistikgesetz 2000 offen zu legen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40121489","since":"2010-09-01"} -->
@@ -159,30 +166,31 @@ durch Beschaffung von Verwaltungsdaten der Meldebehörden im Wege des zentralen 
 § 14. Soweit in dieser Verordnung personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40231099","since":"2021-02-01","amended_by":"BGBl. II Nr. 38/2021"} -->
+<!-- {"label":"§ 15","id":"NOR40260941","since":"2024-03-19","amended_by":"BGBl. II Nr. 80/2024"} -->
 
 **Verweisungen**
 § 15. Soweit in dieser Verordnung auf andere Rechtsvorschriften verwiesen wird, sind diese in der folgenden Fassung anzuwenden:
 - 1. Verordnung (EU) 2019/1700 zur Schaffung eines gemeinsamen Rahmens für europäische Statistiken über Personen und Haushalte auf der Grundlage von Einzeldaten aus Stichprobenerhebungen, zur Änderung der Verordnungen (EG) Nr. 808/2004, (EG) Nr. 452/2008 und (EG) Nr. 1338/2008 des Europäischen Parlaments und des Rates sowie zur Aufhebung der Verordnung (EG) Nr. 1177/2003 des Europäischen Parlaments und des Rates und der Verordnung (EG) Nr. 577/98 des Rates, ABl. Nr. L 261 vom 14.10.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 267 vom 21.10.2019 S. 16;
-- 2. Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2020;
-- 3. Arbeitsmarktservicegesetz, BGBl. Nr. 313/1994, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 135/2020;
-- 4. Bildungsdokumentationsgesetz, BGBl. I Nr. 12/2002, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 86/2019;
-- 5. Bundesstatistikgesetz 2000, BGBl. I Nr. 163/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018;
-- 6. Bundesgesetz über Regelungen zur Erleichterung des elektronischen Verkehrs mit öffentlichen Stellen (EGovernment-Gesetz – E-GovG), BGBl. I Nr. 10/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2018;
-- 7. EGovernment-Bereichsabgrenzungsverordnung (E-Gov-BerAbgrV), BGBl. II Nr. 289/2004, in der Fassung der Verordnung BGBl. II Nr. 213/2013;
-- 8. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020;
-- 9. Familienzeitbonusgesetz, BGBl. I Nr. 53/2016, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2019;
-- 10. Bundesgesetz über das Gebäude- und Wohnungsregister (GWR-Gesetz), BGBl. I Nr. 9/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2018;
-- 11. Kinderbetreuungsgeldgesetz, BGBl. I Nr. 103/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2020;
-- 12. Meldegesetz 1991, BGBl. Nr. 9/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019;
-- 13. Registerzählungsgesetz, BGBl. I Nr. 33/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018;
-- 14. Schülerbeihilfengesetz 1983, BGBl. Nr. 455/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2018;
-- 15. Bundesgesetz betreffend die bundesweite Gesamtstatistik über Leistungen der Sozialhilfe (Sozialhilfe-Statistikgesetz), BGBl. I Nr. 108/2019;
-- 16. Steuerstatistik-Verordnung, BGBl. II Nr. 229/2003, in der Fassung der Verordnung BGBl. II Nr. 477/2020;
-- 17. Studienförderungsgesetz 1992, BGBl. Nr. 305/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2020.
+- 2. Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2023;
+- 3. Arbeitsmarktservicegesetz – AMSG, BGBl. Nr. 313/1994, in der Fassung des Bundesgesetzes Bundesgesetz BGBl. I Nr. 61/2023;
+- 4. Bildungsdokumentationsgesetz 2020, BGBl. I Nr. 20/2021, in der Fassung des Bundesgesetzes Bundesgesetz BGBl. I Nr. 227/2022;
+- 5. Bundesstatistikgesetz 2000, BGBl. I Nr. 163/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 185/2022;
+- 6. EGovernment-Bereichsabgrenzungsverordnung (E-Gov-BerAbgrV), BGBl. II Nr. 289/2004, in der Fassung der Verordnung BGBl. II Nr. 213/2013;
+- 7. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2023;
+- 8. Familienzeitbonusgesetz – FamZeitbG, BGBl. I Nr. 53/2016, in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023;
+- 9. Bundesgesetz über das Gebäude- und Wohnungsregister (GWR-Gesetz), BGBl. I Nr. 9/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2018;
+- 10. Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023;
+- 11. Meldegesetz 1991, BGBl. Nr. 9/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2023;
+- 12. Registerzählungsgesetz, BGBl. I Nr. 33/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2021;
+- 13. Schülerbeihilfengesetz 1983, BGBl. Nr. 455/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2022;
+- 14. Bundesgesetz betreffend die bundesweite Gesamtstatistik über Leistungen der Sozialhilfe (Sozialhilfe-Statistikgesetz), BGBl. I Nr. 41/2019, in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2022;
+- 15. Steuerstatistik-Verordnung, BGBl. II Nr. 229/2003, in der Fassung der Verordnung BGBl. II Nr. 477/2020;
+- 16. Studienförderungsgesetz 1992 – StudFG, BGBl. Nr. 305/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2022;
+- 17. Gerichtsorganisationsgesetz – GOG, BGBl. Nr. 114/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2023.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40231100","since":"2021-02-01","amended_by":"BGBl. II Nr. 38/2021"} -->
+<!-- {"label":"§ 16","id":"NOR40260942","since":"2024-03-19","amended_by":"BGBl. II Nr. 80/2024"} -->
 
 **Inkrafttreten**
-§ 16. Der Titel und die §§ 1, 5, 6, 7, 8 Abs. 3 und 4, 10, 12, 13 Abs. 1 und 2, 15 sowie 16 in der Fassung BGBl. II Nr. 38/2021 treten mit 1. Februar 2021 in Kraft.
+§ 16. (1) Der Titel und die §§ 1, 5, 6, 7, 8 Abs. 3 und 4, 10, 12, 13 Abs. 1 und 2, 15 sowie 16 in der Fassung BGBl. II Nr. 38/2021 treten mit 1. Februar 2021 in Kraft.
+(2) Der § 5 Z 2, § 6 Abs. 1 Z 5 und Z 12, § 13 samt Überschrift und § 15 samt Überschrift in der Fassung BGBl. II Nr. 80/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
