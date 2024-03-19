@@ -196,11 +196,11 @@ In den Fällen der Z 2 und 3 ist für den Rest der Funktionsdauer eine neue fach
 Dem Landesverwaltungsgericht stehen die bei den Dienststellen des Landes tätigen Amtssachverständigen zur Verfügung.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40021646","since":"2019-11-20","amended_by":"LGBl. Nr. 85/2019"} -->
+<!-- {"label":"§ 16","id":"LBG40026253","since":"2024-03-19","amended_by":"LGBl. Nr. 13/2024"} -->
 
 **§ 16**
 **Revisionsbefugnisse**
-Gegen Erkenntnisse des Landesverwaltungsgerichtes kann die Landesregierung in Angelegenheiten, die in der Gesetzgebung Landessache sind, binnen sechs Wochen ab Zustellung an die belangte Behörde Revision an den Verwaltungsgerichtshof wegen Rechtswidrigkeit gemäß Art. 133 Abs. 8 B-VG erheben.
+Gegen Erkenntnisse des Landesverwaltungsgerichtes kann die Landesregierung in Angelegenheiten, die in der Gesetzgebung Landessache sind, Revision an den Verwaltungsgerichtshof wegen Rechtswidrigkeit gemäß Art. 133 Abs. 8 B-VG erheben.
 
 ## § 17
 <!-- {"label":"§ 17","id":"LBG40024583","since":"2022-04-21","amended_by":"LGBl. Nr. 25/2022"} -->
