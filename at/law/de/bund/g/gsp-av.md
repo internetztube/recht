@@ -2707,7 +2707,7 @@ die – ausgenommen in den Fällen des Abs. 3 Z 5 – laut aktueller Bestandsmel
 (2) Dem Zahlungsantrag ist zusätzlich zu den Angaben und Unterlagen gemäß § 82 eine Bewertung der zum Berichtszeitpunkt feststellbaren Ergebnisse des Projekts beizulegen. Diese Bewertung hat zum Nachweis der Steigerung der Wettbewerbsfähigkeit der Erzeugnisse gemäß § 238 Abs. 1 auch eine Gegenüberstellung der zum Zeitpunkt vor Durchführung des Projekts geschätzten künftigen Exportdaten mit den zum Zeitpunkt nach Durchführung des Projekts festgestellten tatsächlichen Exportdaten zu enthalten.
 
 ## § 242
-<!-- {"label":"§ 242","id":"NOR40259276","since":"2024-01-10","amended_by":"BGBl. II Nr. 3/2024"} -->
+<!-- {"label":"§ 242","id":"NOR40260970","since":"2024-03-21","amended_by":"BGBl. II Nr. 81/2024"} -->
 
 **10. Kapitel**
 **Schlussbestimmungen**
@@ -2719,6 +2719,7 @@ in Kraft und ist auf Sachverhalte anzuwenden, die sich auf die Antragsjahre begi
 (2) Die §§ 7 Abs. 1, 10 Abs. 2, 21 Abs. 1 und 10, 23 Abs. 2 Z 2 lit. c, 26 Abs. 1, 33 Abs. 3 Z 2 lit. a, 40 Abs. 4, 42 Abs. 2, 43 Abs. 3 Z 6, 63 Abs. 7, 65 Abs. 4 und 7, 69 Abs. 2 und 3, 77 Abs. 4, 79 Abs. 1, 80 Abs. 2, 81 Abs. 1 Z 5a, 81 Abs. 2, 83 Abs. 4, 91 Abs. 2, 95 Abs. 5, 97 Abs. 1, 102 Abs. 2, 106 Abs. 2, 123 Z 13, 14 und 15, 129, 145a, 151 Z 3, 156 Abs. 1, 157 Abs. 1, 160 Abs. 2 Z 2, 206 Abs. 4 und 5, 214 Abs. 2, 227 Abs. 1, 232 Abs. 8, 235 Abs. 3, 239 Abs. 8, Anlage 1, Anlage 2 GLÖZ 3, GLÖZ 4 Z 2 und GLÖZ 6 in der Fassung der Verordnung BGBl. II Nr. 289/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (3) Die §§ 21 Abs. 3, 25 Abs. 3 Z 9, 34 Abs. 2 Z 4a, 10 und 11, 45 Abs. 2, 244, Anlage 2 GLÖZ 2, GLÖZ 7 und GLÖZ 8 Z 1 und Z 2 in der Fassung der Verordnung BGBl. II Nr. 289/2023 treten mit 1. Jänner 2024 in Kraft.
 (4) § 102 Abs. 2a in der Fassung der Verordnung BGBl. II Nr. 3/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(5) Anlage 2 GLÖZ 8 Z 4 in der Fassung der Verordnung BGBl. II Nr. 81/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft und ist auf Sachverhalte anzuwenden, die sich auf das Antragsjahr 2024 beziehen.
 
 ## § 243
 <!-- {"label":"§ 243","id":"NOR40248100","since":"2023-01-01"} -->
@@ -2849,7 +2850,7 @@ Im GAP-Strategieplan sind folgende Fördermaßnahmen mit dem Interventionscode u
 78-03 – Wissenstransfer (Bewusstseins-, Weiterbildung, Beratung sowie Pläne und Studien) für außerland- und forstwirtschaftliche Themenfelder
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40255992","since":"2024-01-01","amended_by":"BGBl. II Nr. 289/2023"} -->
+<!-- {"label":"Anl. 2","id":"NOR40260971","since":"2024-03-21","amended_by":"BGBl. II Nr. 81/2024"} -->
 
 **Anlage 2**
 Für die in Anhang III der Verordnung (EU) 2021/2115 genannten GLÖZ-Standards gelten folgende Mindeststandards:
@@ -2937,6 +2938,12 @@ Von diesem Standard ausgenommen sind Landwirte, deren Dauergrünlandanteil an de
 | Naturdenkmal | Polygon |
 | Naturdenkmal | Punkt |
 - 3. Während der Brut- und Nistzeit dürfen Hecken und Bäume – ausgenommen Pflegeschnitt bei Obstbäumen – nicht geschnitten werden. Als Brut- und Nistzeit gilt der Zeitraum von 20. Februar bis 31. August.
+- 4. Für das Antragsjahr 2024 können Landwirte gemäß Art. 1 der Durchführungsverordnung (EU) 2024/587 zur Ermöglichung einer Ausnahmeregelung von der Verordnung (EU) 2021/2115 hinsichtlich der Anwendung des Standards für den guten landwirtschaftlichen und ökologischen Zustand (GLÖZ-Standard) Nr. 8, der Fristen für die Förderfähigkeit von Ausgaben im Rahmen des EGFL und der Vorschriften für Änderungen von GAP-Strategieplänen zur Änderung bestimmter Öko-Regelungen für das Antragsjahr 2024 die Anforderung von Z 1 erfüllen, wenn mindestens 4% der angemeldeten Ackerfläche des Betriebs
+  - a) nach den Bestimmungen von Z 1 lit. a bis c ausgewiesen sind,
+  - b) Leguminosen angebaut werden oder
+  - c) Zwischenfrüchte, die innerhalb der in § 33 Abs. 2 Z 4 und 5 genannten Fristen beantragt und unter Einhaltung der in den Punkten 2.6.4 und 2.6.5 Varianten 1 bis 6 der Sonderrichtlinie ÖPUL 2023 festgelegten Bedingungen angebaut werden, wobei diese Flächen nicht in den Fördermaßnahmen 31-01 und 31-02 gefördert werden können.
+Für den Anbau von Leguminosen und Zwischenfrüchten gemäß lit. b und c gilt ein Pflanzenschutzmittelverbot.
+Als Leguminosen gelten dabei folgende Schlagnutzungsarten: Ackerbohnen-Erbsengemenge, Ackerbohnen-Getreide Gemenge, Ackerbohnen/Feldgemüse, Bitterlupinen, Erbsen-Getreide Gemenge, Erbsen-Getreide Gemenge/Buchweizen, Erbsen-Getreide Gemenge/Feldgemüse, Esparsette, Kichererbsen, Klee, Kleegras, Körnererbsen/Feldgemüse, Luzerne, Peluschken, Platterbsen, Sojabohnen, Sommerackerbohnen, Sommerkörnererbsen, Sommerlinsen, Sommerwicken, Süßlupinen, Wicken-Getreide Gemenge, Winterackerbohnen, Winterkörnererbsen, Winterlinsen, Winterwicken.
 **GLÖZ 9:**
 Umweltsensibles Dauergrünland in Natura-2000-Gebieten darf weder umgewandelt noch umgebrochen werden. Als umweltsensibles Dauergrünland in Natura-2000-Gebieten gelten Almen sowie folgende Lebensraumtypen gemäß Anhang I der Richtlinie 92/43/EWG zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen, ABl. Nr. L 206 vom 22.7.1992 S. 7, welche von den zuständigen Landesdienststellen der AMA gemeldet wurden und somit gemäß § 23 Abs. 2 Z 2 lit. f und g im Invekos-GIS als solche eingezeichnet sind:
 - 1. 1530: pannonische Steppen und Salzwiesen
