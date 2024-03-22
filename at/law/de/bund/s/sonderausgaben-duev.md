@@ -119,6 +119,7 @@ language_status: "official"
 - 4. In einem Abgabenbescheid dürfen betragsmäßig Informationen, die sich auf die übermittlungspflichtigen Organisationen beziehen, nur in einer Beilage ersichtlich gemacht werden. Im Rahmen der automatisationsunterstützten Datenverarbeitung darf diese Beilage für Organwalter nicht einsehbar gemacht werden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40230699","since":"2020-12-18","amended_by":"BGBl. II Nr. 579/2020"} -->
+<!-- {"label":"§ 15","id":"NOR40260977","since":"2024-03-22","amended_by":"BGBl. II Nr. 82/2024"} -->
 
-§ 15. § 10 Abs. 1 Z 2 in der Fassung der Verordnung BGBl. II Nr. 579/2020 tritt mit 1. Jänner 2021 in Kraft.
+§ 15. (1) § 10 Abs. 1 Z 2 in der Fassung der Verordnung BGBl. II Nr. 579/2020 tritt mit 1. Jänner 2021 in Kraft.
+(2) § 6, § 10 Abs. 1 Z 1, Abs. 2 und 3 und § 11 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 82/2024 treten mit 1. Jänner 2024 in Kraft.
