@@ -246,44 +246,50 @@ Im gerichtlichen Verfahren nach den §§ 16, 21 und 28 sowie im Verwaltungsverfa
 (4) Die Dienstnehmerin behält den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400, in den Kalenderjahren, in die Zeiten des Bezuges von Wochengeld nach dem Allgemeinen Sozialversicherungsgesetz fallen, in dem Ausmaß, das dem Teil des Kalenderjahres entspricht, in den keine derartige Zeiten fallen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40018205","since":"2016-10-01","amended_by":"LGBl. Nr. 65/2016"} -->
+<!-- {"label":"§ 19","id":"LBG40026254","since":"2024-03-27","amended_by":"LGBl. Nr. 14/2024"} -->
 
 **5. Abschnitt**
 **Karenz für Dienstnehmerinnen**
 **§ 19**
 **Anspruch auf Karenz**
-(1) Der Dienstnehmerin ist auf ihr Verlangen im Anschluss an die Frist des § 7 Abs. 1 und 2 Karenz gegen Entfall des Arbeitsentgelts bis zum Ablauf des zweiten Lebensjahres des Kindes, soweit im Folgenden nicht anderes bestimmt ist, zu gewähren, wenn sie mit dem Kind im gemeinsamen Haushalt lebt. Das gleiche gilt, wenn anschließend an die Frist nach § 7 Abs. 1 und 2 ein Gebührenurlaub verbraucht wurde oder die Dienstnehmerin durch Krankheit oder Unglücksfall an der Dienstleistung verhindert war.
-(1a) Eine gleichzeitige Inanspruchnahme von Karenz durch beide Elternteile ist ausgenommen im Falle des § 20 Abs. 2 nicht zulässig.
+(1) Der Dienstnehmerin ist auf ihr Verlangen im Anschluss an die Frist des § 7 Abs. 1 und 2 Karenz gegen Entfall des Arbeitsentgelts bis zum Ablauf des 22. Lebensmonats des Kindes, soweit im Folgenden nicht anderes bestimmt ist, zu gewähren, wenn sie mit dem Kind im gemeinsamen Haushalt lebt. Das gleiche gilt, wenn anschließend an die Frist nach § 7 Abs. 1 und 2 ein Gebührenurlaub verbraucht wurde oder die Dienstnehmerin durch Krankheit oder Unglücksfall an der Dienstleistung verhindert war.
+(1a) Abweichend von Abs. 1 hat die Dienstnehmerin Anspruch auf Karenz bis zur Vollendung des 24. Lebensmonats des Kindes, wenn sie im Zeitpunkt der Meldung alleinerziehend ist. Dies ist der Fall, wenn
+- 1. kein anderer Elternteil vorhanden ist oder
+- 2. der andere Elternteil nicht im gemeinsamen Haushalt lebt.
+Die Dienstnehmerin hat das Vorliegen dieser Voraussetzung schriftlich zu bestätigen.
+(1b) Eine gleichzeitige Inanspruchnahme von Karenz durch beide Elternteile ist ausgenommen im Falle des § 20 Abs. 2 nicht zulässig.
 (2) Die Karenz muss mindestens zwei Monate betragen.
 (3) Die Dienstnehmerin hat Beginn und Dauer der Karenz dem Dienstgeber bis zum Ende der Frist des § 7 Abs. 1 bekannt zu geben. Die Dienstnehmerin kann ihrem Dienstgeber spätestens drei Monate, dauert die Karenz jedoch weniger als drei Monate, spätestens zwei Monate vor dem Ende ihrer Karenz bekannt geben, dass sie die Karenz verlängert und bis wann. Hat der andere Elternteil keinen Anspruch auf Karenz, kann die Dienstnehmerin Karenz auch zu einem späteren Zeitpunkt in Anspruch nehmen. In diesem Fall hat sie ihrem Dienstgeber Beginn und Dauer der Karenz spätestens drei Monate vor dem Antritt der Karenz bekannt zu geben. Unbeschadet des Ablaufs dieser Fristen kann Karenz gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
+(3a) Hat der andere Elternteil keinen Anspruch auf Karenz und meldet die Dienstnehmerin den Karenzantritt frühestens nach Ablauf von zwei Monaten ab Ende der Frist gemäß § 7 Abs. 1, verlängert sich der Karenzanspruch bis zum Ablauf des 24. Lebensmonats des Kindes.
 (4) Wird Karenz nach Abs. 1 und 3 in Anspruch genommen, so erstreckt sich der Kündigungs- und Entlassungsschutz nach den §§ 13 und 16 bis zum Ablauf von vier Wochen nach Beendigung der Karenz. Hat der andere Elternteil keinen Anspruch auf Karenz und nimmt die Dienstnehmerin Karenz zu einem späteren Zeitpunkt in Anspruch, so beginnt der Kündigungs- und Entlassungsschutz mit der Bekanntgabe, frühestens jedoch vier Monate vor Antritt der Karenz.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40010797","since":"2010-12-01","amended_by":"LGBl. Nr. 62/2010"} -->
+<!-- {"label":"§ 20","id":"LBG40026255","since":"2024-03-27","amended_by":"LGBl. Nr. 14/2024"} -->
 
 **§ 20**
 **Teilung der Karenz zwischen Mutter und Vater**
-(1) Die Karenz kann zweimal mit dem Vater geteilt werden. Jeder Teil der Karenz der Dienstnehmerin muss mindestens zwei Monate betragen. Er ist in dem in § 19 Abs. 1 festgelegten Zeitpunkt oder im unmittelbaren Anschluss an eine Karenz des Vaters anzutreten.
-(2) Aus Anlass des erstmaligen Wechsels der Betreuungsperson kann die Dienstnehmerin gleichzeitig mit dem Vater Karenz für die Dauer von einem Monat in Anspruch nehmen, wobei in diesem Fall der Anspruch auf Karenz ein Monat vor dem in § 19 Abs. 3 bzw. § 21 Abs. 1 genannten Zeitpunkt endet.
+(1) Die Karenz kann zweimal mit dem Vater geteilt werden. Teilen die Eltern die Karenz, so verlängert sich der Karenzanspruch bis zum Ablauf des 24. Lebensmonats des Kindes. Jeder Teil der Karenz der Dienstnehmerin muss mindestens zwei Monate betragen. Er ist in dem in § 19 Abs. 1 festgelegten Zeitpunkt oder im unmittelbaren Anschluss an eine Karenz des Vaters anzutreten.
+(2) Aus Anlass des erstmaligen Wechsels der Betreuungsperson kann die Dienstnehmerin gleichzeitig mit dem Vater Karenz für die Dauer von einem Monat in Anspruch nehmen, wobei in diesem Fall der Anspruch auf Karenz ein Monat vor dem in Abs. 1 bzw. § 19 Abs. 3 bzw. § 21 Abs. 1 genannten Zeitpunkt endet bzw. zu enden hat.
 (3) Beabsichtigt die Dienstnehmerin, Karenz im Anschluss an eine Karenz des Vaters in Anspruch zu nehmen, hat sie ihrem Dienstgeber spätestens drei Monate vor dem Ende der Karenz des Vaters Beginn und Dauer der Karenz bekannt zu geben. Beträgt die Karenz des Vaters im Anschluss an das Beschäftigungsverbot gemäß § 7 Abs. 1 jedoch weniger als drei Monate, so hat die Dienstnehmerin Beginn und Dauer ihrer Karenz spätestens zum Ende der Frist gemäß § 7 Abs. 1 zu melden. Unbeschadet des Ablaufs dieser Fristen kann Karenz nach Abs. 1 gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
 (4) Der Kündigungs- und Entlassungsschutz gemäß den §§ 13 und 16 beginnt im Fall des Abs. 3 mit der Bekanntgabe, frühestens jedoch vier Monate vor Antritt des Karenzteiles.
 (5) Der Kündigungs- und Entlassungsschutz gemäß den §§ 13 und 16 endet vier Wochen nach dem Ende des jeweiligen Karenzteiles.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40025650","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+<!-- {"label":"§ 21","id":"LBG40026256","since":"2024-03-27","amended_by":"LGBl. Nr. 14/2024"} -->
 
 **§ 21**
 **Aufgeschobene Karenz**
-(1) Die Dienstnehmerin kann mit dem Dienstgeber vereinbaren, dass sie drei Monate ihrer Karenz aufschiebt und bis zur Vollendung des achten Lebensjahres des Kindes verbraucht, sofern im Folgenden nicht anderes bestimmt ist. Dabei sind die dienstlichen Interessen und die Erfordernisse des Anlasses der Inanspruchnahme zu berücksichtigen. Aufgeschobene Karenz kann jedoch nur dann genommen werden, wenn die Karenz nach den §§ 19 oder 20 spätestens
-- 1. mit der Vollendung des 21. Lebensmonates des Kindes,
-- 2. wenn auch der Vater aufgeschobene Karenz in Anspruch nimmt, mit der Vollendung des 18. Lebensmonates des Kindes
+(1) Die Dienstnehmerin kann mit dem Dienstgeber vereinbaren, dass sie drei Monate ihrer Karenz aufschiebt und bis zur Vollendung des achten Lebensjahres des Kindes verbraucht, sofern im Folgenden nicht anderes bestimmt ist. Dabei sind die dienstlichen Interessen und die Erfordernisse des Anlasses der Inanspruchnahme zu berücksichtigen. Aufgeschobene Karenz kann jedoch nur dann genommen werden, wenn die Karenz
+- 1. nach § 19 Abs. 1 spätestens mit der Vollendung des 19. Lebensmonats des Kindes,
+- 2. nach § 19 Abs. 1a und 3a sowie § 20 spätestens mit Ablauf des 21. Lebensmonats des Kindes, oder
+- 3. sofern auch der Vater aufgeschobene Karenz in Anspruch nimmt, spätestens mit Ablauf des 18. Lebensmonats des Kindes
 geendet hat.
 (2) Die Geburt eines weiteren Kindes hindert nicht die Vereinbarung über den Verbrauch der aufgeschobenen Karenz.
-(3) Die Absicht, aufgeschobene Karenz in Anspruch zu nehmen, ist dem Dienstgeber spätestens bis zur Vollendung des 18. Lebensmonates des Kindes bekannt zu geben. Kommt innerhalb von zwei Wochen ab Bekanntgabe keine Einigung zu Stande, kann der Dienstgeber binnen weiterer zwei Wochen wegen der Inanspruchnahme der aufgeschobenen Karenz Klage beim zuständigen Gericht einbringen, widrigenfalls die Zustimmung als erteilt gilt. Die Dienstnehmerin kann bei Nichteinigung oder im Fall der Klage bekannt geben, dass sie anstelle der aufgeschobenen Karenz Karenz bis zum zweiten Lebensjahr des Kindes in Anspruch nimmt. Gleiches gilt, wenn der Klage des Dienstgebers stattgegeben wird.
-(4) Der Beginn des aufgeschobenen Teiles der Karenz ist dem Dienstgeber spätestens drei Monate vor dem gewünschten Zeitpunkt bekannt zu geben. Kommt innerhalb von zwei Wochen ab Bekanntgabe keine Einigung zu Stande, kann die Dienstnehmerin die aufgeschobene Karenz zum gewünschten Zeitpunkt antreten, es sei denn, der Dienstgeber hat binnen weiterer zwei Wochen wegen des Zeitpunktes des Antritts der aufgeschobenen Karenz die Klage beim zuständigen Gericht eingebracht.
+(3) Die Absicht, aufgeschobene Karenz in Anspruch zu nehmen, ist dem Dienstgeber zu den in § 19 Abs. 3 oder § 20 Abs. 3 genannten Zeitpunkten bekannt zu geben. Kommt innerhalb von zwei Wochen ab Bekanntgabe keine Einigung zu Stande, so hat der Dienstgeber die Ablehnung schriftlich zu begründen und kann der Dienstgeber binnen weiterer zwei Wochen wegen der Inanspruchnahme der aufgeschobenen Karenz Klage beim zuständigen Gericht einbringen, widrigenfalls die Zustimmung als erteilt gilt. Die Dienstnehmerin kann bei Nichteinigung oder im Fall der Klage bekannt geben, dass sie anstelle der aufgeschobenen Karenz bis längstens bis zu den in § 19 Abs. 1, 1a und 3a und § 20 Abs. 1 genannten Zeitpunkten in Anspruch nimmt. Gleiches gilt, wenn der Klage des Dienstgebers stattgegeben wird.
+(4) Der Beginn des aufgeschobenen Teils der Karenz ist dem Dienstgeber spätestens drei Monate vor dem gewünschten Zeitpunkt bekannt zu geben. Kommt innerhalb von zwei Wochen ab Bekanntgabe keine Einigung zu Stande, so hat der Dienstgeber die Ablehnung schriftlich zu begründen. Die Dienstnehmerin kann die aufgeschobene Karenz zum gewünschten Zeitpunkt antreten, es sei denn, der Dienstgeber hat binnen weiterer zwei Wochen wegen des Zeitpunktes des Antritts der aufgeschobenen Karenz die Klage beim zuständigen Gericht eingebracht.
 (5) Unbeschadet des Ablaufs der in Abs. 3 und Abs. 4 jeweils erster Satz genannten Fristen kann aufgeschobene Karenz gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
 (6) Wird die aufgeschobene Karenz im Rahmen eines anderen Dienstverhältnisses als jenem, das zur Zeit der Geburt des Kindes bestanden hat, in Anspruch genommen, bedarf es vor Antritt der aufgeschobenen Karenz jedenfalls einer Vereinbarung mit dem neuen Dienstgeber.
-(7) Für Dienstnehmerinnen in einem öffentlich-rechtlichen Dienstverhältnis sind Abs. 3 zweiter bis letzter Satz und Abs. 4 zweiter Satz nicht anzuwenden. Dienstnehmerinnen in einem öffentlich-rechtlichen Dienstverhältnis können die aufgeschobene Karenz zu dem von ihnen gewünschten Zeitpunkt in Anspruch nehmen.
+(7) Für Dienstnehmerinnen in einem öffentlich-rechtlichen Dienstverhältnis sind Abs. 3 zweiter bis letzter Satz und Abs. 4 zweiter und dritter Satz nicht anzuwenden. Dienstnehmerinnen in einem öffentlich-rechtlichen Dienstverhältnis können die aufgeschobene Karenz zu dem von ihnen gewünschten Zeitpunkt in Anspruch nehmen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG40025651","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
@@ -346,14 +352,14 @@ geendet hat.
 Während einer Karenz hat der Dienstgeber die Dienstnehmerin über wichtige Geschehnisse im Landesdienst, die die Interessen der karenzierten Dienstnehmerin berühren, insbesondere organisatorische Umstrukturierungen und Weiterbildungsmaßnahmen, zu informieren.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40025652","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+<!-- {"label":"§ 27","id":"LBG40026257","since":"2024-03-27","amended_by":"LGBl. Nr. 14/2024"} -->
 
 **6. Abschnitt**
 **Teilzeitbeschäftigung und Änderung der Lage der Arbeitszeit für Dienstnehmerinnen**
 **§ 27**
 **Anspruch auf Teilzeitbeschäftigung**
 (1) Die Dienstnehmerin hat einen Anspruch auf Teilzeitbeschäftigung längstens bis zur Vollendung des achten Lebensjahres.
-(2) Beginn, Dauer, Ausmaß und Lage der Teilzeitbeschäftigung sind mit dem Dienstgeber zu vereinbaren, wobei die dienstlichen Interessen und die Interessen der Dienstnehmerin zu berücksichtigen sind.
+(2) Beginn, Dauer, Ausmaß und Lage der Teilzeitbeschäftigung sind mit dem Dienstgeber zu vereinbaren, wobei die dienstlichen Interessen und die Interessen der Dienstnehmerin zu berücksichtigen sind. Kommt innerhalb von zwei Wochen ab Bekanntgabe der beabsichtigten Teilzeitbeschäftigung keine Einigung zustande, so hat der Dienstgeber die Ablehnung schriftlich zu begründen.
 (3) Eine Teilzeitbeschäftigung ist nicht zulässig, wenn die Dienstnehmerin infolge der Teilzeitbeschäftigung aus wichtigen dienstlichen Gründen weder im Rahmen ihres bisherigen Arbeitsplatzes noch auf einem anderen ihrer dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz verwendet werden könnte.
 (4) Voraussetzung für die Inanspruchnahme einer Teilzeitbeschäftigung nach § 27 ist, dass die Dienstnehmerin mit dem Kind im gemeinsamen Haushalt lebt oder eine Obsorge nach den §§ 167 Abs. 2, 177 oder 177b des Allgemeinen bürgerlichen Gesetzbuchs, JGS Nr. 946/1811, gegeben ist und sich der Vater nicht gleichzeitig in Karenz befindet.
 (5) Die Dienstnehmerin kann die Teilzeitbeschäftigung für jedes Kind nur einmal in Anspruch nehmen. Die Teilzeitbeschäftigung muss mindestens zwei Monate dauern. Dieses Recht wird durch das Zurückziehen eines Teilzeitantrages nach Abs. 2 nicht verwirkt.
@@ -378,14 +384,14 @@ Während einer Karenz hat der Dienstgeber die Dienstnehmerin über wichtige Gesc
 (5) Beabsichtigt der Dienstgeber eine Änderung der Teilzeitbeschäftigung oder eine vorzeitige Beendigung, ist Abs. 1 anzuwenden. Kommt binnen vier Wochen ab Bekanntgabe keine Einigung zu Stande, kann der Dienstgeber binnen einer weiteren Woche Klage auf die Änderung oder vorzeitige Beendigung beim Arbeits- und Sozialgericht erheben, andernfalls die Teilzeitbeschäftigung unverändert bleibt. Das Arbeits- und Sozialgericht hat der Klage dann stattzugeben, wenn die dienstlichen Erfordernisse gegenüber den Interessen der Dienstnehmerin im Hinblick auf die beabsichtigte Änderung oder vorzeitige Beendigung überwiegen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40004977","since":"2005-01-01"} -->
+<!-- {"label":"§ 29","id":"LBG40026258","since":"2024-03-27","amended_by":"LGBl. Nr. 14/2024"} -->
 
 **§ 29**
 **Karenz an Stelle von Teilzeitbeschäftigung**
 (1) Kommt zwischen der Dienstnehmerin und dem Dienstgeber keine Einigung über eine Teilzeitbeschäftigung nach § 27 zu Stande, kann die Dienstnehmerin dem Dienstgeber binnen einer Woche bekannt geben, dass sie
 - 1. an Stelle der Teilzeitbeschäftigung oder
-- 2. bis zur Entscheidung des Arbeits- und Sozialgerichtes Karenz, längstens jedoch bis zum Ablauf des zweiten Lebensjahres des Kindes, in Anspruch nimmt.
-(2) Gibt das Gericht der Klage des Dienstgebers in einem Rechtsstreit nach § 28 Abs. 3 statt, kann die Dienstnehmerin binnen einer Woche nach Zugang des Urteils dem Dienstgeber bekannt geben, dass sie Karenz längstens bis zum Ablauf des zweiten Lebensjahres des Kindes in Anspruch nimmt.
+- 2. bis zur Entscheidung des Arbeits- und Sozialgerichtes Karenz, längstens jedoch zu den in § 19 Abs. 1, 1a und 3a und § 20 Abs. 1 genannten Zeitpunkten, in Anspruch nimmt.
+(2) Gibt das Gericht der Klage des Dienstgebers in einem Rechtsstreit nach § 28 Abs. 3 statt, kann die Dienstnehmerin binnen einer Woche nach Zugang des Urteils dem Dienstgeber bekannt geben, dass sie Karenz längstens zu den in § 19 Abs. 1, 1a und 3a und § 20 Abs. 1 genannten Zeitpunkten in Anspruch nimmt.
 
 ## § 30
 <!-- {"label":"§ 30","id":"LBG40004978","since":"2005-01-01"} -->
@@ -411,15 +417,15 @@ Die §§ 27 bis 30 gelten auch für eine Adoptiv- oder Pflegemutter mit der Maß
 Die §§ 27 bis 31 sind auch für eine von der Dienstnehmerin beabsichtigte Änderung der Lage der Arbeitszeit mit der Maßgabe anzuwenden, dass das Ausmaß der Arbeitszeit außer Betracht bleibt.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40004981","since":"2005-01-01"} -->
+<!-- {"label":"§ 33","id":"LBG40026259","since":"2024-03-27","amended_by":"LGBl. Nr. 14/2024"} -->
 
 **§ 33**
 **Spätere Geltendmachung der Karenz**
-(1) Lehnt der Dienstgeber des Vaters eine Teilzeitbeschäftigung ab und nimmt der Vater keine Karenz für diese Zeit in Anspruch, so kann die Dienstnehmerin für diese Zeit, längstens bis zur Vollendung des zweiten Lebensjahres des Kindes Karenz in Anspruch nehmen.
+(1) Lehnt der Dienstgeber des Vaters eine Teilzeitbeschäftigung ab und nimmt der Vater keine Karenz für diese Zeit in Anspruch, so kann die Dienstnehmerin für diese Zeit, längstens bis zu den in § 19 Abs. 1, 1a und 3a und § 20 Abs. 1 genannten Zeitpunkten Karenz in Anspruch nehmen.
 (2) Die Dienstnehmerin hat Beginn und Dauer der Karenz unverzüglich nach der Ablehnung der Teilzeitbeschäftigung durch den Dienstgeber des Vaters bekannt zu geben und die anspruchsbegründenden Umstände nachzuweisen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40015007","since":"2014-01-01","amended_by":"LGBl. Nr. 61/2013"} -->
+<!-- {"label":"§ 34","id":"LBG40026260","since":"2024-03-27","amended_by":"LGBl. Nr. 14/2024"} -->
 
 **§ 34**
 **Teilzeitbeschäftigung für Dienstnehmerinnen in einem öffentlich-rechtlichen Dienstverhältnis**
@@ -438,7 +444,7 @@ liegen.
 (3) § 27 Abs. 8 und 9 ist mit der Maßgabe anzuwenden, dass die Dienstbehörde auf Antrag der Dienstnehmerin eine Änderung des Ausmaßes oder die vorzeitige Beendigung der Teilzeitbeschäftigung verfügen kann, wenn
 - 1. der Grund für die Teilzeitbeschäftigung weggefallen ist und
 - 2. keine wichtigen dienstlichen Interessen entgegenstehen.
-(4) § 29 ist mit der Maßgabe anzuwenden, dass bei Ablehnung der Teilzeitbeschäftigung durch die Dienstbehörde gemäß § 27 Abs. 3 die Dienstnehmerin an Stelle der Teilzeitbeschäftigung oder bis zur rechtskräftigen Entscheidung Karenz beanspruchen kann. Wurde die Teilzeitbeschäftigung rechtskräftig abgelehnt, kann die Beamtin binnen einer Woche nach Rechtskraft bekannt geben, dass sie Karenz längstens bis zum Ablauf des zweiten Lebensjahres des Kindes in Anspruch nimmt.
+(4) § 29 ist mit der Maßgabe anzuwenden, dass bei Ablehnung der Teilzeitbeschäftigung durch die Dienstbehörde gemäß § 27 Abs. 3 die Dienstnehmerin an Stelle der Teilzeitbeschäftigung oder bis zur rechtskräftigen Entscheidung Karenz beanspruchen kann. Wurde die Teilzeitbeschäftigung rechtskräftig abgelehnt, kann die Beamtin binnen einer Woche nach Rechtskraft bekannt geben, dass sie Karenz längstens bis zu den in § 19 Abs. 1, 1a und 3a und § 20 Abs. 1 genannten Zeitpunkten in Anspruch nimmt. Die Ablehnung der Teilzeitbeschäftigung ist schriftlich zu begründen.
 (5) § 30 ist mit der Maßgabe anzuwenden, dass die Bestimmungen über den Kündigungs- und Entlassungsschutz auch während eines Rechtsmittelverfahrens betreffend die Ablehnung der Teilzeitbeschäftigung gelten.
 (6) §§ 28 und 32 sind nicht anzuwenden.
 
@@ -454,19 +460,23 @@ liegen.
 (3) An die Stelle der Begriffe „Dienstnehmer“, „Vater“, „Adoptivvater“ und „Pflegevater“ treten die Begriffe „Dienstnehmerin/Dienstnehmerinnen“, „Mutter“, „Adoptivmutter“ und „Pflegemutter“ im jeweils richtigen grammatikalischen Zusammenhang.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40018208","since":"2016-10-01","amended_by":"LGBl. Nr. 65/2016"} -->
+<!-- {"label":"§ 36","id":"LBG40026261","since":"2024-03-27","amended_by":"LGBl. Nr. 14/2024"} -->
 
 **§ 36**
 **Sonderbestimmungen**
 (1) § 19 ist mit folgenden Maßgaben anzuwenden:
-- 1. Dem Dienstnehmer ist auf sein Verlangen Karenz bis zum Ablauf des zweiten Lebensjahres seines Kindes, sofern im Folgenden nicht anderes bestimmt ist, zu gewähren, wenn er mit dem Kind im gemeinsamen Haushalt lebt; eine gleichzeitige Inanspruchnahme von Karenz durch beide Elternteile ist ausgenommen im Falle des § 20 Abs. 2 nicht zulässig.
+- 1. Dem Dienstnehmer ist auf sein Verlangen Karenz bis zum Ablauf des 22. Lebensmonats seines Kindes, sofern im Folgenden nicht anderes bestimmt ist, zu gewähren, wenn er mit dem Kind im gemeinsamen Haushalt lebt; eine gleichzeitige Inanspruchnahme von Karenz durch beide Elternteile ist ausgenommen im Falle des § 20 Abs. 2 nicht zulässig.
 - 2. Hat die Mutter einen Anspruch auf Karenz, beginnt die Karenz des Dienstnehmers frühestens mit dem Ablauf eines Beschäftigungsverbotes der Mutter nach Geburt eines Kindes (§ 7 Abs. 1, gleichartige österreichische Rechtsvorschriften oder gleichartige Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes).
 - 3. Hat die Mutter keinen Anspruch auf Karenz, beginnt die Karenz des Dienstnehmers frühestens mit dem Ablauf von acht bzw. bei Früh-, Mehrlings- oder Kaiserschnittgeburten zwölf Wochen nach der Geburt. Bezieht die Mutter Betriebshilfe (Wochengeld) nach § 102a Gewerbliches Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978, oder nach § 98 Bauern-Sozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978, und verkürzt sich die Achtwochenfrist vor der Entbindung, so beginnt die Karenz frühestens mit dem in den §§ 102a Abs. 1 Satz 4 GSVG und 98 Abs. 1 Satz 4 BSVG genannten Zeitpunkt.
 - 4. Der Dienstnehmer hat seinem Dienstgeber spätestens acht Wochen nach der Geburt Beginn und Dauer der Karenz bekannt zu geben. Der Dienstnehmer kann seinem Dienstgeber spätestens drei Monate, dauert die Karenz jedoch weniger als drei Monate, spätestens zwei Monate vor dem Ende seiner Karenz bekannt geben, dass er die Karenz verlängert und bis wann. Hat die Mutter keinen Anspruch auf Karenz, kann der Dienstnehmer Karenz auch zu einem späteren Zeitpunkt in Anspruch nehmen. In diesem Fall hat er seinem Dienstgeber Beginn und Dauer der Karenz spätestens drei Monate vor dem Antritt der Karenz bekannt zu geben. Unbeschadet des Ablaufs dieser Fristen kann Karenz gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
+(1a) Abweichend von Abs. 1 hat der Dienstnehmer Anspruch auf Karenz bis zur Vollendung des 24. Lebensmonats des Kindes, wenn er im Zeitpunkt der Meldung alleinerziehend ist. Dies ist der Fall, wenn
+- 1. kein anderer Elternteil vorhanden ist oder
+- 2. der andere Elternteil nicht im gemeinsamen Haushalt lebt.
+Der Dienstnehmer hat das Vorliegen dieser Voraussetzung schriftlich zu bestätigen.
 (2) § 20 ist mit der Maßgabe anzuwenden, dass ein Karenzteil zu dem im Abs. 1 Z 2 oder 3 festgelegten Zeitpunkt oder im unmittelbaren Anschluss an eine Karenz der Mutter beginnt.
 (3) § 27 Abs. 6 gilt mit der Maßgabe, dass
 - 1. der Dienstnehmer die Teilzeitbeschäftigung frühestens mit den in Abs. 1 Z 2 und 3 genannten Zeitpunkten antreten kann und
-- 2. im Falle der Z 1 der Dienstnehmer dies dem Dienstgeber einschließlich Dauer, Ausmaß und Lage der Teilzeitbeschäftigung schriftlich spätestens acht Wochen nach der Geburt des Kindes bekannt zu geben hat.
+- 2. im Falle der Z 1 und Abs. 1a der Dienstnehmer dies dem Dienstgeber einschließlich Dauer, Ausmaß und Lage der Teilzeitbeschäftigung schriftlich spätestens acht Wochen nach der Geburt des Kindes bekannt zu geben hat.
 
 ## § 37
 <!-- {"label":"§ 37","id":"LBG40004985","since":"2005-01-01"} -->
@@ -552,7 +562,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 3. Richtlinie 2019/1158/EU zur Vereinbarkeit von Beruf und Privatleben für Eltern und pflegende Angehörige und zur Aufhebung der Richtlinie 2010/18/EU, ABl. Nr. L 188 vom 12.07.2019 S. 79.
 
 ## § 45
-<!-- {"label":"§ 45","id":"LBG40025654","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+<!-- {"label":"§ 45","id":"LBG40026262","since":"2024-03-27","amended_by":"LGBl. Nr. 14/2024"} -->
 
 **§ 45**
 **In-Kraft-Treten, Außer-Kraft-Treten**
@@ -567,3 +577,4 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 1. das Inhaltsverzeichnis mit 10. März 2021,
 - 2. § 4a Abs. 1 und 4 mit dem der Kundmachung folgenden Tag.
 (9) § 21 Abs. 1 und 2, § 22 Abs. 3, § 27 Abs. 1 und § 44 in der Fassung des Gesetzes LGBl. Nr. 35/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(10) § 19 Abs. 1, 1a, 1b und 3a, § 20 Abs. 1 und 2, § 21 Abs. 1, 3, 4 und 7, § 27 Abs. 2, § 29 Abs. 1 und 2, § 33 Abs. 1, § 34 Abs. 4, § 36 Abs. 1, 1a und 3 in der Fassung des Gesetzes LGBl. Nr. 14/2024 treten mit dem der Kundmachung folgenden Tag in Kraft und gelten für Mütter (Adoptiv- und Pflegemütter) und Väter, deren Kinder ab diesem Zeitpunkt geboren (adoptiert oder in unentgeltliche Pflege genommen) werden.
