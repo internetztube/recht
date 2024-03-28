@@ -75,44 +75,57 @@ sowie die Privatzimmervermietung gemäß Art. III der BVGNovelle 1974, BGBl. Nr.
 (6) Als Betriebe der Land- und Forstwirtschaft gelten auch Arbeitgeberzusammenschlüsse im Sinne des Abschnittes 25.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40232624","since":"2021-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR40260842","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
 
 **Abschnitt 2**
 **Arbeitsvertrag**
 **Abschluss des Arbeitsvertrages**
-§ 5. Der Abschluss des Arbeitsvertrages ist an keine bestimmte Form gebunden.
+§ 5. (1) Der Abschluss des Arbeitsvertrages ist an keine bestimmte Form gebunden.
+(2) Die Arbeitnehmerin bzw. der Arbeitnehmer ist berechtigt, ein Arbeitsverhältnis mit anderen Arbeitgeberinnen bzw. Arbeitgebern einzugehen. Die Arbeitnehmerin bzw. der Arbeitnehmer darf deswegen nicht benachteiligt werden.
+(3) Die Arbeitgeberin bzw. der Arbeitgeber kann im Einzelfall verlangen, dass die Arbeitnehmerin bzw. der Arbeitnehmer die Beschäftigung in einem weiteren Arbeitsverhältnis unterlässt, die
+- 1. mit arbeitszeitrechtlichen Bestimmungen nicht vereinbar ist oder
+- 2. der Verwendung im bestehenden Arbeitsverhältnis abträglich ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40232625","since":"2021-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR40260843","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
 
 **Dienstschein**
-§ 6. (1) Die Arbeitgeberin bzw. der Arbeitgeber hat der Arbeitnehmerin bzw. dem Arbeitnehmer unverzüglich nach Beginn des Arbeitsverhältnisses eine schriftliche Aufzeichnung über die wesentlichen Rechte und Pflichten aus dem Arbeitsvertrag (Dienstschein) auszuhändigen.
+§ 6. (1) Die Arbeitgeberin bzw. der Arbeitgeber hat der Arbeitnehmerin bzw. dem Arbeitnehmer unverzüglich nach Beginn des Arbeitsverhältnisses eine schriftliche Aufzeichnung über die wesentlichen Rechte und Pflichten aus dem Arbeitsvertrag (Dienstschein) auszuhändigen oder nach Wahl der Arbeitnehmerin bzw. des Arbeitnehmers in elektronischer Form zu übermitteln.
 (2) Der Dienstschein hat folgende Angaben zu enthalten:
 - 1. Name und Anschrift der Arbeitgeberin bzw. des Arbeitgebers,
 - 2. Name und Anschrift der Arbeitnehmerin bzw. des Arbeitnehmers,
 - 3. Beginn des Arbeitsverhältnisses,
 - 4. bei Arbeitsverhältnissen auf bestimmte Zeit das Ende des Arbeitsverhältnisses,
-- 5. Dauer der Kündigungsfrist, Kündigungstermine,
-- 6. gewöhnlicher Arbeits(Einsatz)ort, erforderlichenfalls Hinweis auf wechselnde Arbeits(Einsatz)orte,
+- 5. Dauer der Kündigungsfrist, Kündigungstermin, Hinweis auf das einzuhaltende Kündigungsverfahren,
+- 6. gewöhnlicher Arbeits(Einsatz)ort, erforderlichenfalls Hinweis auf wechselnde Arbeits(Einsatz)orte, Sitz des Unternehmens,
 - 7. anrechenbare Vordienstzeiten, allfällige Einstufung in ein generelles Schema,
-- 8. vorgesehene Verwendung,
-- 9. Anfangsbezug (Grundlohn, weitere Entgeltbestandteile wie z. B. Sonderzahlungen), Fälligkeit des Entgelts,
+- 8. vorgesehene Verwendung und kurze Beschreibung der zu erbringenden Arbeitsleistung,
+- 9. Anfangsbezug (Grundlohn, weitere Entgeltbestandteile wie z.B. Sonderzahlungen), gegebenenfalls die Vergütung von Überstunden, Fälligkeit des Entgelts, Art der Auszahlung,
 - 10. Ausmaß des jährlichen Erholungsurlaubes,
 - 11. vereinbarte tägliche oder wöchentliche Normalarbeitszeit der Arbeitnehmerin bzw. des Arbeitnehmers,
-- 12. Bezeichnung der auf den Arbeitsvertrag allenfalls anzuwendenden Normen der kollektiven Rechtsgestaltung (Kollektivvertrag, Satzung, Betriebsvereinbarung) und Hinweis auf den Raum im Betrieb, in dem diese zur Einsichtnahme aufliegen,
-- 13. Name und Anschrift der Betrieblichen Vorsorgekasse (BVKasse) der Arbeitnehmerin bzw. des Arbeitnehmers.
-(3) Hat die Arbeitnehmerin bzw. der Arbeitnehmer die Tätigkeit länger als einen Monat im Ausland zu verrichten, so hat der vor der Aufnahme der Auslandstätigkeit auszuhändigende Dienstschein oder schriftliche Arbeitsvertrag zusätzlich folgende Angaben zu enthalten:
-- 1. voraussichtliche Dauer der Auslandstätigkeit,
-- 2. Währung, in der das Entgelt auszuzahlen ist, sofern es nicht in Euro auszuzahlen ist,
-- 3. allenfalls Bedingungen für die Rückführung nach Österreich und
-- 4. allfällige zusätzliche Vergütung für die Auslandstätigkeit.
+- 12. Bezeichnung der auf den Arbeitsvertrag allenfalls anzuwendenden Normen der kollektiven Rechtsgestaltung (Kollektivvertrag, Satzung, Mindestlohntarif, festgesetzte Lehrlingsentschädigung, Betriebsvereinbarung) und Hinweis auf den Raum im Betrieb, in dem diese zur Einsichtnahme aufliegen,
+- 13. Name und Anschrift des Trägers der Sozialversicherung und der Betrieblichen Vorsorgekasse (BV-Kasse) der Arbeitnehmerin bzw. des Arbeitnehmers,
+- 14. Dauer und Bedingungen einer vereinbarten Probezeit,
+- 15. gegebenenfalls den Anspruch auf eine von der Arbeitgeberin bzw. dem Arbeitgeber bereitgestellte Fortbildung.
+(3) Hat die Arbeitnehmerin bzw. der Arbeitnehmer die Tätigkeit länger als einen Monat im Ausland zu verrichten, so hat der vor ihrer bzw. seiner Abreise auszuhändigende Dienstschein oder schriftliche Arbeitsvertrag zusätzlich folgende Angaben zu enthalten:
+- 1. der Staat, in dem die Arbeitsleistung erbracht werden soll und deren voraussichtliche Dauer,
+- 2. die Währung, in der das Entgelt auszuzahlen ist,
+- 3. allenfalls Bedingungen für die Rückführung nach Österreich,
+- 4. allfällige zusätzliche Vergütung für die Auslandstätigkeit einschließlich eines höheren Mindestentgelts nach den lohnrechtlichen Bestimmungen des Staates, in dem die Arbeitsleistung erbracht wird,
+- 5. allfälliger Aufwandersatz nach anwendbaren österreichischen Bestimmungen und nach den Bestimmungen des Staates, in dem die Arbeitsleistung erbracht wird,
+- 6. einen Hinweis auf die Website des Staates, in dem die Arbeitsleistung erbracht wird, nach Art. 5 Abs. 2 der Richtlinie 2014/67/EU zur Durchsetzung der Richtlinie 96/71/EG über die Entsendung von Arbeitnehmern im Rahmen der Erbringung von Dienstleistungen und zur Änderung der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems ABl. Nr. L 159 vom 28.05.2014, S. 11.
 (4) Keine Verpflichtung zur Aushändigung eines Dienstscheines besteht, wenn
-- 1. die Dauer des Arbeitsverhältnisses höchstens einen Monat beträgt oder
-- 2. ein schriftlicher Arbeitsvertrag ausgehändigt wurde, der alle in Abs. 2 und 3 genannten Angaben enthält, oder
-- 3. ein Arbeitsverhältnis über Gelegenheitsarbeit in der Dauer von höchstens zwei Monaten vorliegt, oder
-- 4. bei Auslandstätigkeit die im Abs. 3 genannten Angaben in anderen schriftlichen Unterlagen enthalten sind.
-(5) Die Angaben gemäß Abs. 2 Z 5, 6, 9 (ausgenommen die Angaben zum Grundlohn), 10 und 11 und Abs. 3 Z 2 bis 4 können auch durch Verweisung auf die für das Arbeitsverhältnis geltenden Bestimmungen im Gesetz oder in Normen der kollektiven Rechtsgestaltung oder in betriebsüblich angewendeten Reiserichtlinien erfolgen.
-(6) Jede Änderung der Angaben gemäß Abs. 2 und 3 ist der Arbeitnehmerin bzw. dem Arbeitnehmer unverzüglich, spätestens jedoch einen Monat nach ihrem Wirksamkeitsbeginn schriftlich mitzuteilen, es sei denn, die Änderung erfolgte durch Änderung von gesetzlichen Bestimmungen oder Normen der kollektiven Rechtsgestaltung, auf die gemäß Abs. 5 verwiesen wurde.
+- 1. ein schriftlicher Arbeitsvertrag ausgehändigt wurde, der alle in Abs. 2 und 3 genannten Angaben enthält, oder
+- 2. ein Arbeitsverhältnis über Gelegenheitsarbeit in der Dauer von höchstens zwei Monaten vorliegt, oder
+- 3. bei Auslandstätigkeit die im Abs. 3 genannten Angaben in anderen schriftlichen Unterlagen enthalten sind.
+(5) Die Angaben gemäß Abs. 2 Z 5, 6, 9 (ausgenommen die Angaben zum Grundlohn), 10, 11, 14, 15 und Abs. 3 Z 2 und 4 können auch durch Verweisung auf die für das Arbeitsverhältnis geltenden Bestimmungen in Gesetzen oder in Normen der kollektiven Rechtsgestaltung oder in betriebsüblich angewendeten Reiserichtlinien erfolgen.
+(6) Jede Änderung der Angaben gemäß Abs. 2 und 3 ist der Arbeitnehmerin bzw. dem Arbeitnehmer unverzüglich, spätestens jedoch am Tag ihres Wirksamwerdens schriftlich mitzuteilen, es sei denn, die Änderung erfolgte durch Änderung von gesetzlichen Bestimmungen oder Normen der kollektiven Rechtsgestaltung, auf die gemäß Abs. 5 verwiesen wurde.
+
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40260849","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
+
+**Nichtaushändigung eines Dienstscheins**
+§ 6a. Hat die Arbeitgeberin oder der Arbeitgeber der Arbeitnehmerin oder dem Arbeitnehmer den Dienstschein nach § 6 Abs. 1 bis 4 nicht ausgehändigt, ist die Arbeitgeberin oder der Arbeitgeber von der Bezirksverwaltungsbehörde mit Geldstrafe von 100 Euro bis zu 436 Euro zu bestrafen. Sind mehr als fünf Arbeitnehmerinnen oder Arbeitnehmer betroffen oder wurde die Arbeitgeberin oder die Arbeitgeber innerhalb der letzten drei Jahre vor der neuerlichen Übertretung nach dieser Bestimmung rechtskräftig bestraft, beträgt die Geldstrafe 500 Euro bis 2000 Euro. Unabhängig von der Anzahl der von der Verwaltungsübertretung betroffenen Arbeitnehmerinnen oder Arbeitnehmer begeht die Arbeitgeberin oder der Arbeitgeber eine einzige Verwaltungsübertretung. Stellt die Bezirksverwaltungsbehörde nach Einleitung des Strafverfahrens fest, dass die Arbeitgeberin oder der Arbeitgeber der Arbeitnehmerin oder dem Arbeitnehmer inzwischen nachweislich einen Dienstschein ausgehändigt hat und das Verschulden der Arbeitgeberin oder des Arbeitgebers gering ist, hat sie von der Verhängung einer Geldstrafe absehen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40232626","since":"2021-07-01"} -->
@@ -154,11 +167,15 @@ sowie die Privatzimmervermietung gemäß Art. III der BVGNovelle 1974, BGBl. Nr.
 (4) Die Arbeitgeberin bzw. der Arbeitgeber hat der Arbeitnehmerin bzw. dem Arbeitnehmer eine Kopie der Anmeldung zur Sozialversicherung gemäß § 33 ASVG, unverzüglich auszuhändigen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40232631","since":"2021-07-01"} -->
+<!-- {"label":"§ 12","id":"NOR40260844","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
 
 **Allgemeine Pflichten aus dem Arbeitsvertrag**
 § 12. (1) Arbeitnehmerinnen und Arbeitnehmer sind verpflichtet, die ihnen obliegenden Arbeiten mit Fleiß und Gewissenhaftigkeit zu leisten. Sie haben in der zugewiesenen Wohnung Ordnung und Reinlichkeit zu halten, die Wohnung und deren Einrichtung sowie die zur Ausführung der Arbeiten verwendeten Werkzeuge, Geräte und Einrichtungen schonend zu benützen und die Haustiere sorgsam und artgerecht zu behandeln. Sie sind verpflichtet, sich gegenüber den Arbeitgeberinnen und Arbeitgebern, deren Familien und den Mitarbeiterinnen und Mitarbeitern anständig und gesittet zu benehmen.
 (2) Arbeitgeberinnen und Arbeitgeber sind verpflichtet, die Arbeitnehmerinnen und Arbeitnehmer dem Recht und der guten Sitte entsprechend zu behandeln und die Arbeitsbedingungen gewissenhaft zu erfüllen. Sie haben die notwendigen Vorkehrungen zum Schutze des Lebens, der Gesundheit und der Integrität und Würde der Arbeitnehmerinnen und Arbeitnehmer zu treffen; insbesondere haben sie für die berufliche Ausbildung und den Schutz der Integrität und Würde der jugendlichen Arbeitnehmerinnen und Arbeitnehmer Sorge zu tragen.
+(3) Ist auf Grund gesetzlicher Vorschriften, Verordnungen, Normen der kollektiven Rechtsgestaltung oder des Arbeitsvertrages eine bestimmte Aus-, Fort- oder Weiterbildung Voraussetzung für die Ausübung einer arbeitsvertraglich vereinbarten Tätigkeit, so
+- 1. ist die Teilnahme der Arbeitnehmerin bzw. des Arbeitnehmers an dieser Aus-, Fort- oder Weiterbildung Arbeitszeit;
+- 2. sind die Kosten für diese Aus-, Fort- oder Weiterbildung von der Arbeitgeberin bzw. dem Arbeitgeber zu tragen, es sei denn, die Kosten werden von einer Dritten bzw. einem Dritten getragen.
+(4) Die Verpflichtungen nach Abs. 3 stehen darüber hinausgehenden Vereinbarungen zugunsten der Arbeitnehmerin bzw. des Arbeitnehmers nicht entgegen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40232632","since":"2021-07-01"} -->
@@ -723,10 +740,10 @@ des nahen Angehörigen verlangen. Die Rückkehr darf frühestens zwei Wochen nac
 (6) Im Übrigen sind § 58 Abs. 4 und 6 sowie § 62 Abs. 4 sinngemäß anzuwenden.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40255868","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
+<!-- {"label":"§ 64","id":"NOR40260845","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
 
 **Kündigung**
-§ 64. (1) Eine Kündigung, die wegen einer beabsichtigten oder tatsächlich in Anspruch genommenen Maßnahme nach den §§ 57 bis 63 ausgesprochen wird, kann bei Gericht angefochten werden. § 354 Abs. 8 gilt sinngemäß. Bei Maßnahmen nach §§ 61 Abs. 1 Z 2, 62 und 63 hat die Arbeitgeberin bzw. der Arbeitgeber auf ein schriftliches Verlangen der Arbeitnehmerin bzw. des Arbeitnehmers eine schriftliche Begründung der Kündigung auszustellen. Die Arbeitnehmerin bzw. der Arbeitnehmer muss die schriftliche Begründung bei sonstigem Ausschluss des Rechts auf Ausstellung binnen fünf Kalendertagen ab dem Zugang der Kündigung verlangen. Die Arbeitgeberin bzw. der Arbeitgeber muss die schriftliche Begründung binnen fünf Kalendertagen ab dem Zugang des Verlangens ausstellen. Der Umstand, dass eine schriftliche Begründung nicht übermittelt wurde, ist für die Rechtswirksamkeit der Beendigung ohne Belang.
+§ 64. (1) Eine Kündigung, die wegen des Verlangens der Arbeitnehmerin bzw. des Arbeitnehmers nach Ausstellung eines Dienstscheins nach § 6, einer zulässigen Mehrfachbeschäftigung nach § 5 Abs. 2 und 3, der Ablehnung einer Vereinbarung nach § 12 Abs. 3 und 4 oder wegen einer beabsichtigten oder tatsächlich in Anspruch genommenen Maßnahme nach den §§ 57, 58, 60 bis 63 ausgesprochen wird, kann bei Gericht angefochten werden. § 354 Abs. 8 gilt sinngemäß. Bei Maßnahmen nach den §§ 5 Abs. 2 und 3, 6, 12 Abs. 3 und 4, 61 Abs. 1 Z 2, 62 und 63 hat die Arbeitgeberin bzw. der Arbeitgeber auf ein schriftliches Verlangen der Arbeitnehmerin bzw. des Arbeitnehmers eine schriftliche Begründung der Kündigung auszustellen. Die Arbeitnehmerin bzw. der Arbeitnehmer muss die schriftliche Begründung bei sonstigem Ausschluss des Rechts auf Ausstellung binnen fünf Kalendertagen ab dem Zugang der Kündigung verlangen. Die Arbeitgeberin bzw. der Arbeitgeber muss die schriftliche Begründung binnen fünf Kalendertagen ab dem Zugang des Verlangens ausstellen. Der Umstand, dass eine schriftliche Begründung nicht übermittelt wurde, ist für die Rechtswirksamkeit der Beendigung ohne Belang.
 (2) Lässt die Arbeitnehmerin oder der Arbeitnehmer eine entgegen Abs. 1 ausgesprochene Kündigung gegen sich gelten, hat sie bzw. er einen Ersatzanspruch im Sinne des § 110 Abs. 1 und 2. Bei der Berechnung dieses Ersatzanspruches ist das ungeschmälerte Entgelt zugrunde zu legen, das zum Beendigungszeitpunkt ohne eine Vereinbarung im Sinne der §§ 57 bis 63 zugestanden wäre.
 
 ## § 65
@@ -750,12 +767,12 @@ des nahen Angehörigen verlangen. Die Rückkehr darf frühestens zwei Wochen nac
 § 66. § 65 ist auch bei der Begleitung von schwersterkrankten Kindern (Wahl-, Pflegekindern oder leiblichen Kindern der Ehegattin bzw. des Ehegatten, der eingetragenen Partnerin bzw. des eingetragenen Partners oder der Lebensgefährtin bzw. des Lebensgefährten) der Arbeitnehmerin bzw. des Arbeitnehmers anzuwenden. Abweichend von § 65 Abs. 1 kann die Maßnahme zunächst für einen bestimmten fünf Monate nicht übersteigenden Zeitraum verlangt werden; bei einer Verlängerung der Maßnahme darf die Gesamtdauer der Maßnahme neun Monate nicht überschreiten. Wurde die Maßnahme bereits voll ausgeschöpft, kann diese höchstens zweimal in der Dauer von jeweils höchstens neun Monaten verlangt werden, wenn die Maßnahme anlässlich einer weiteren medizinisch notwendigen Therapie für das schwersterkrankte Kind erfolgen soll.
 
 ## § 66a
-<!-- {"label":"§ 66a","id":"NOR40254036","since":"2023-11-01","amended_by":"BGBl. I Nr. 109/2023"} -->
+<!-- {"label":"§ 66a","id":"NOR40260846","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
 
 **Begleitung von Kindern bei Rehabilitationsaufenthalt**
-§ 66a. (1) Arbeitnehmerinnen und Arbeitnehmer, deren Kind, Wahl oder Pflegekind oder leibliches Kind der Ehegattin bzw. des Ehegatten, der eingetragenen Partnerin bzw. des eingetragenen Partners oder der Lebensgefährtin bzw. des Lebensgefährten, welches das 14. Lebensjahr noch nicht vollendet hat und dem vom zuständigen Träger der Sozialversicherung ein stationärer Aufenthalt im Rahmen einer Rehabilitationseinrichtung bewilligt wurde, haben für höchstens vier Wochen pro Kalenderjahr zum Zweck der notwendigen Begleitung des Kindes Anspruch auf Freistellung von der Arbeitsleistung gegen Entfall des Entgelts.
+§ 66a. (1) Arbeitnehmerinnen und Arbeitnehmer, deren Kind, Wahl oder Pflegekind oder leibliches Kind der Ehegattin bzw. des Ehegatten, der eingetragenen Partnerin bzw. des eingetragenen Partners oder der Lebensgefährtin bzw. des Lebensgefährten, welches das 14. Lebensjahr noch nicht vollendet hat und dem vom zuständigen Träger der Sozialversicherung oder vom Land im Rahmen der Behindertenhilfe ein stationärer Aufenthalt im Rahmen einer Rehabilitationseinrichtung bewilligt wurde, haben für höchstens vier Wochen pro Kalenderjahr zum Zweck der notwendigen Begleitung des Kindes Anspruch auf Freistellung von der Arbeitsleistung gegen Entfall des Entgelts.
 (2) Eine gleichzeitige Inanspruchnahme der Freistellung durch beide Elternteile ist nicht zulässig, es sei denn, dass die Teilnahme beider Elternteile therapeutisch notwendig ist. Im Fall der gleichzeitigen Inanspruchnahme der Freistellung darf deren Dauer insgesamt höchstens vier Wochen betragen. Die Freistellung kann zwischen den Betreuungspersonen geteilt werden, wobei ein Teil mindestens eine Woche zu betragen hat. Die Inanspruchnahme einer Freistellung nach § 28 im Zusammenhang mit einer Freistellung nach Abs. 1 ist für diesen Anlassfall nicht zulässig.
-(3) Arbeitnehmerinnen und Arbeitnehmer, die eine Freistellung gemäß Abs. 1 in Anspruch nehmen wollen, haben die Bewilligung der Rehabilitation durch den Träger der Sozialversicherung spätestens eine Woche nach deren Zugang der Arbeitgeberin bzw. dem Arbeitgeber unter Bekanntgabe des Beginns und der Dauer der Rehabilitation vorzulegen.
+(3) Arbeitnehmerinnen und Arbeitnehmer, die eine Freistellung gemäß Abs. 1 in Anspruch nehmen wollen, haben die Bewilligung der Rehabilitation durch den Träger der Sozialversicherung oder das Land spätestens eine Woche nach deren Zugang der Arbeitgeberin bzw. dem Arbeitgeber unter Bekanntgabe des Beginns und der Dauer der Rehabilitation vorzulegen.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40254034","since":"2023-11-01","amended_by":"BGBl. I Nr. 109/2023"} -->
@@ -1320,12 +1337,14 @@ das Arbeitsverhältnis auflösen.
 (3) Zeugnisse der Arbeitnehmerin bzw. des Arbeitnehmers, die sich in der Verwahrung der Arbeitgeberin bzw. des Arbeitgebers befinden, sind ihr bzw. ihm auf Verlangen jederzeit auszufolgen.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40232732","since":"2021-07-01"} -->
+<!-- {"label":"§ 113","id":"NOR40260847","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
 
 **Abschnitt 12**
 **Sonstige arbeitsvertragliche Regelungen**
 **Freizügigkeit und Benachteiligungsverbot**
-§ 113. Arbeitnehmerinnen und Arbeitnehmer, die von ihrem Recht auf Freizügigkeit im Sinne des Art. 45 des Vertrages über die Arbeitsweise der Europäischen Union (AEUV) und Art. 1 bis 10 der Verordnung (EU) Nr. 492/2011 über die Freizügigkeit der Arbeitnehmer innerhalb der Union, ABl. Nr. L 141 vom 27.05.2011 S. 1, Gebrauch machen, dürfen als Reaktion auf eine Beschwerde wegen einer Verletzung der durch die Freizügigkeit gemäß Art. 45 AEUV, Art. 1 bis 10 VO (EU) Nr. 492/2011 und Art. 1 der Richtlinie 2014/54 über Maßnahmen zur Erleichterung der Ausübung der Rechte, die Arbeitnehmern im Rahmen der Freizügigkeit zustehen, ABl. Nr. L 128 vom 30.04.2014 S. 8, gewährten Rechte oder wegen der Einleitung eines Verfahrens zur Durchsetzung dieser Rechte weder gekündigt, noch entlassen oder auf andere Weise benachteiligt werden.
+§ 113. Arbeitnehmerinnen bzw. Arbeitnehmer, die eines der folgenden Rechte geltend machen, dürfen als Reaktion darauf weder gekündigt, noch entlassen oder auf andere Weise benachteiligt werden:
+- 1. Recht auf Freizügigkeit im Sinne des Art. 45 des Vertrages über die Arbeitsweise der Europäischen Union, der Art. 1 bis 10 der Verordnung (EU) Nr. 492/2011 über die Freizügigkeit der Arbeitnehmer, ABl. Nr. L 141 vom 27.05.2011 S. 1, sowie des Art. 1 der Richtlinie 2014/54/EU über Maßnahmen zur Erleichterung der Ausübung der Rechte, die Arbeitnehmern im Rahmen der Freizügigkeit zustehen, ABl. Nr. L 128 vom 30.04.2014 S. 8;
+- 2. die sich aus den Bestimmungen der §§ 5 Abs. 2 und 3, 6 sowie § 12 Abs. 3 und 4 ergebenden Rechte.
 
 ## § 114
 <!-- {"label":"§ 114","id":"NOR40232733","since":"2021-07-01"} -->
@@ -5064,7 +5083,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person der Täterin
 - 2. soweit sie dem Land zukommt, die Landesregierung.
 
 ## § 430
-<!-- {"label":"§ 430","id":"NOR40259176","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
+<!-- {"label":"§ 430","id":"NOR40260848","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
 
 **Inkrafttreten**
 § 430. (1) Dieses Bundesgesetz tritt mit 1. Juli 2021 in Kraft. Abweichend davon tritt § 107 mit 1. Oktober 2021 in Kraft und ist nur auf Kündigungen anzuwenden, die nach dem 30. September 2021 ausgesprochen werden.
@@ -5088,6 +5107,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person der Täterin
 (8) Das Inhaltsverzeichnis, § 28 Abs. 3 und 5, § 35 Abs. 1, 1a und 8, § 36 Abs. 1 und 2, § 37 Abs. 1, 3, 4 und 7, § 43 Abs. 1 und 1a, § 44 Abs. 1, § 45, § 48 Abs. 1, § 49 Abs. 1 und 2, § 50 Abs. 2, § 53 Abs. 1, § 61 Abs. 1, § 62 Abs. 2, § 63 Abs. 2, § 64 Abs. 1, § 66, § 67a samt Überschrift, § 133 und § 135a in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 treten mit 1. November 2023 in Kraft. § 35 Abs. 1, 1a und 8, § 36 Abs. 1 und 2, § 37 Abs. 1, 3, 4 und 7, § 43 Abs. 1 und 1a, § 49 Abs. 1 und 2, und § 53 Abs. 1 sind auf Eltern (Adoptiv- oder Pflegeeltern) anzuwenden, deren Kinder ab diesem Tag geboren (adoptiert oder in unentgeltliche Pflege genommen) werden. § 44 Abs. 1, § 45, § 48 Abs. 1 und § 50 Abs. 2 sind auf Eltern (Adoptiv- oder Pflegeeltern) anzuwenden, die die Absicht der Elternteilzeit ab dem 1. November 2023 ihrer Arbeitgeberin bzw. ihrem Arbeitgeber bekannt geben.
 (9) § 28 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 tritt mit 1. November 2023 in Kraft und findet auf Arbeitsverhinderungen Anwendung, die ab diesem Inkrafttreten erfolgen.
 (10) § 30 Abs. 16 und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(11) Das Inhaltsverzeichnis, die §§ 5, 6, 6a samt Überschrift, 12 Abs. 3 und 4, 64 Abs. 1, 66a Abs. 1 und 3 und 113 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2024 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 6 Abs. 1 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2024 gilt für ab diesem Zeitpunkt abgeschlossene Arbeitsverträge.
 
 ## § 431
 <!-- {"label":"§ 431","id":"NOR40233050","since":"2021-07-01"} -->
