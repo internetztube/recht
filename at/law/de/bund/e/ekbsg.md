@@ -121,8 +121,9 @@ betraut.
 (3) Soweit in diesem Bundesgesetz auf andere Gesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40253102","since":"2023-06-22","amended_by":"BGBl. I Nr. 64/2023"} -->
+<!-- {"label":"§ 11","id":"NOR40260623","since":"2024-03-28","amended_by":"BGBl. I Nr. 13/2024"} -->
 
 **Inkrafttreten**
 § 11. (1) Dieses Bundesgesetz tritt mit 1. Dezember 2022 in Kraft.
 (2) § 3 Abs. 2 und § 4 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2023, treten mit 1. Juni 2023 in Kraft.
+(3) § 3 Abs. 1, § 4 Abs. 1, Abs. 2 und Abs. 2a, § 5 Abs. 2 Z 2 bis Z 4, § 8 Abs. 1 und § 9 Abs. 2 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2024 treten mit 1. Jänner 2024 in Kraft.

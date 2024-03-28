@@ -89,7 +89,8 @@ zu erfolgen.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40250115","since":"2022-12-31"} -->
+<!-- {"label":"§ 8","id":"NOR40260628","since":"2024-03-28","amended_by":"BGBl. I Nr. 13/2024"} -->
 
 **Inkrafttreten**
-§ 8. Dieses Bundesgesetz tritt mit 31. Dezember 2022 in Kraft.
+§ 8. (1) Dieses Bundesgesetz tritt mit 31. Dezember 2022 in Kraft.
+(2) § 1 Abs. 3 Z 1, § 2 Abs. 1, § 4 sowie § 6 Abs. 1 und Abs. 2 Z 1 bis 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2024, treten mit 1. Jänner 2024 in Kraft.
