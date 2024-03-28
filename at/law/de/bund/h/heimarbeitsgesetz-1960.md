@@ -50,10 +50,20 @@ language_status: "official"
 (6) Meldungen nach Abs. 1 und 5 sind von Stempelgebühren des Bundes befreit.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40192248","since":"2017-07-01","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 8","id":"NOR40260826","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
 
 **Bekanntgabe der Arbeits- und Lieferungsbedingungen**
-§ 8. (1) Der Auftraggeber hat dem Heimarbeiter unverzüglich nach Abschluss des Vertrags eine schriftliche Aufzeichnung über die jeweils geltenden Arbeits- und Lieferungsbedingungen, insbesondere über die Berechnung des Entgelts, zu übergeben.
+§ 8. (1) Der Auftraggeber hat dem Heimarbeiter unverzüglich nach Abschluss des Vertrags eine schriftliche Aufzeichnung über die jeweils geltenden Lieferungsbedingungen zu übergeben oder nach Wahl des Heimarbeiters in elektronischer Form zu übermitteln. Darüber hinaus hat er unverzüglich nach Beginn des Beschäftigungsverhältnisses, eine schriftliche Aufzeichnung über die wesentlichen Rechte und Pflichten aus dem Vertrag (Dienstzettel) auszuhändigen oder nach Wahl des Heimarbeiters in elektronischer Form zu übermitteln. Solche Aufzeichnungen sind von Stempel- und unmittelbaren Gebühren befreit. Der Dienstzettel hat jedenfalls folgende Angaben zu enthalten:
+- 1. Name und Anschrift des Aufraggebers, Sitz des Betriebes,
+- 2. Name und Anschrift des Heimarbeiters,
+- 3. Beginn des Beschäftigungsverhältnisses,
+- 4. bei Beschäftigungsverhältnissen auf bestimmte Zeit das Ende des Beschäftigungsverhältnisses,
+- 5. Dauer der Frist zur Beendigung des Beschäftigungsverhältnisses,
+- 6. vorgesehene Art der Beschäftigung und eine kurze Beschreibung dieser Beschäftigung,
+- 7. Berechnung und Fälligkeit sowie Art der Auszahlung des Entgelts.
+(1a) Jede Änderung der Angaben gemäß Abs. 1 ist dem Heimarbeiter unverzüglich, spätestens jedoch am Tag ihres Wirksamwerdens schriftlich mitzuteilen, es sei denn, die Änderung erfolgte durch Änderung von Gesetzen.
+(1b) Keine Verpflichtung zur Aushändigung eines Dienstzettels besteht, wenn ein schriftlicher Vertrag über das Beschäftigungsverhältnis ausgehändigt wurde, der alle in Abs. 1 genannten Angaben enthält.
+(1c) Hat das Beschäftigungsverhältnis bereits zum Inkrafttreten nach § 74 Abs. 10 bestanden, so ist dem Heimarbeiter auf sein Verlangen binnen zwei Monaten ein Dienstzettel gemäß Abs. 1 auszuhändigen. Eine solche Verpflichtung des Auftraggebers besteht nicht, wenn eine früher ausgestellte Aufzeichnung oder ein schriftlicher Vertrag über das Beschäftigungsverhältnis alle nach diesem Bundesgesetz erforderlichen Angaben enthält.
 (2) Ein allenfalls anzuwendender Heimarbeitsgesamtvertrag oder Heimarbeitstarif sowie das Entgeltverzeichnis sind an sichtbarer Stelle im Betrieb zur Einsichtnahme durch den Heimarbeiter aufzulegen. Wenn Heimarbeit regelmäßig in die Wohnung oder selbst gewählte Arbeitsstätte des Heimarbeiters gebracht wird, ist diesem anlässlich der ersten Vergabe von Heimarbeit sowie auf dessen Verlangen jederzeit ein Abdruck eines allenfalls anzuwendenden Heimarbeitsgesamtvertrages oder Heimarbeitstarifes sowie des Entgeltverzeichnisses zu übergeben.
 (3) Das Entgeltverzeichnis hat die Artikelnummer oder die Bezeichnung des Arbeitsstückes sowie das Entgelt für jedes einzelne Arbeitsstück und die hierfür vorgesehene Arbeitszeit zu enthalten. Ist dies nicht möglich, so ist eine übersichtliche Berechnungsgrundlage des Entgeltes einzutragen. Bestehende Musterbücher sind beizuschließen. Dies gilt nicht bei der Herstellung neuer Muster, die als Einzelstücke erst auszuarbeiten sind.
 
@@ -442,7 +452,7 @@ S. 441,
 § 73. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 5 Abs. 6 der Bundesminister für Finanzen, hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40247605","since":"2022-11-01","amended_by":"BGBl. I Nr. 167/2022"} -->
+<!-- {"label":"§ 74","id":"NOR40260827","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
 
 **Inkrafttreten**
 § 74. (1) § 8 Abs. 2 lit. c, Abs. 3 erster Satz, Abs. 5 letzter Satz, Abs. 6 und 7, § 9 Abs. 1, § 10, § 12, § 18, § 23 Abs. 2, § 24, § 25, § 26, § 27 Abs. 1 und 2, § 27a, § 27b, § 30 Abs. 2, 4 und 5, § 32 Abs. 2 letzter Satz, § 39 Abs. 4, 5 und 7 und § 64 in der Fassung des Bundesgesetzes BGBl. Nr. 836/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -454,6 +464,7 @@ S. 441,
 (7) § 5 Abs. 1 und 5, § 10 Abs. 6, § 26 Abs. 1, § 34 Abs. 4, § 47 Z 2, § 49 Abs. 6, § 64 und § 65 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2016 treten mit 1. Jänner 2017 in Kraft. Das VI. Hauptstück tritt mit Ablauf des 31. Dezembers 2016 außer Kraft. In Verwaltungsstrafverfahren nach § 54 sind auf Sachverhalte, die sich vor dem 1. Jänner 2017 ereignet haben, die vor dem Inkrafttreten des Bundesgesetzes BGBl I Nr. 44/2016 geltenden Bestimmungen weiterhin anzuwenden.
 (8) § 8 Abs. 2 in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, tritt mit 1. Juli 2017 in Kraft.
 (9) § 23 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 167/2022 tritt mit dem der Kundmachung folgenden Tag außer Kraft.
+(10) § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2024 tritt mit dem auf die Kundmachung folgenden Tag in Kraft und gilt für ab diesem Zeitpunkt abgeschlossene Beschäftigungsverhältnisse.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12094817","since":"1992-12-30","amended_by":"BGBl. Nr. 836/1992"} -->
