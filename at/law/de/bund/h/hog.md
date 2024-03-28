@@ -23,12 +23,12 @@ language_status: "official"
 (4) Ebenso gleichgestellt sind Personen, die wahrscheinlich machen, dass sie als Kinder oder Jugendliche nach dem 9. Mai 1945 bis zum 31. Dezember 1999 bei Unterbringung in Kranken-, Psychiatrie- und Heilanstalten beziehungsweise in diesen vergleichbaren Einrichtungen der Gebietskörperschaften, Gemeindeverbände, Kirchen oder in privaten Einrichtungen, sofern diese funktional für einen Jugendwohlfahrtsträger tätig wurden, Opfer eines vorsätzlichen Gewaltdeliktes im Sinne des Strafgesetzbuches – StGB, BGBl. Nr. 60/1974, in der geltenden Fassung, wurden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40204773","since":"2017-07-01","amended_by":"BGBl. I Nr. 49/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40260610","since":"2024-03-28","amended_by":"BGBl. I Nr. 15/2024"} -->
 
 **Leistung**
 § 2. (1) Die monatliche Rentenleistung beträgt 300 €. Auf die Rentenleistung ist ein nach dem Verbrechensopfergesetz (VOG), BGBl. Nr. 288/1972, wegen einer Schädigung in einem Heim, in Pflegefamilien oder in einer Krankenanstalt oder vergleichbaren Einrichtung erbrachter Ersatz des Verdienstentganges samt einer einkommensabhängigen Zusatzleistung anzurechnen und die Rentenleistung bei Änderung der Höhe des Ersatzes des Verdienstentganges und der einkommensabhängigen Zusatzleistung neuzubemessen. Übergenüsse und Nachträge sind von der gebührenden Rentenleistung abzuziehen oder mit ihr auszuzahlen. Die Rentenleistung gilt nicht als Einkommen im Sinne der Sozialversicherungs- und Sozialentschädigungsgesetze sowie der sonstigen bundesgesetzlichen Regelungen und ist unpfändbar. Von der Rentenleistung sind keine Beiträge zur Krankenversicherung zu entrichten.
 (2) Der Leistungsbetrag ist mit Wirkung ab 1. Jänner 2018 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres mit dem für den Bereich des Allgemeinen Sozialversicherungsgesetzes festgesetzten Anpassungsfaktor zu vervielfachen. Der vervielfachte Betrag ist auf einen Betrag von vollen 10 Cent zu runden; hiebei ist ein Betrag von unter 5 Cent zu vernachlässigen und ein Betrag von 5 Cent an auf 10 Cent zu ergänzen. Der gerundete Betrag ist die Basis der Anpassung für das jeweilige Folgejahr.
-(3) (Verfassungsbestimmung) Die Rentenleistung gilt nicht als Einkommen nach den Mindestsicherungsgesetzen der Länder und den sonstigen landesgesetzlichen Regelungen.
+(3) (Verfassungsbestimmung) Die laufende Rentenleistung gilt nicht als Einkommen, Rentennachzahlungen und angesparte Rentenbeträge gelten nicht als Vermögen nach den Mindestsicherungsgesetzen der Länder oder sonstigen landesgesetzlichen Regelungen. Dies gilt auch für die Entschädigungsleistung nach § 1 Abs. 1.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40204774","since":"2017-07-01","amended_by":"BGBl. I Nr. 49/2018"} -->
