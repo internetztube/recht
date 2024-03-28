@@ -6402,27 +6402,29 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 (4) Im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 44/2000 für die Dienstnehmer günstigere Regelungen in Dienstverträgen oder in Normen der kollektiven Rechtsgestaltung werden durch die Neuregelung des Bundesgesetzes BGBl. I Nr. 44/2000 nicht berührt.
 
 ## § 1164a
-<!-- {"label":"§ 1164a","id":"NOR40053769","since":"2004-08-01","amended_by":"BGBl. I Nr. 77/2004"} -->
+<!-- {"label":"§ 1164a","id":"NOR40260824","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
 
 **Dienstzettel für das freie Dienstverhältnis**
-§ 1164a. (1) Liegt ein freies Dienstverhältnis (§ 4 Abs. 4 Allgemeines Sozialversicherungsgesetz, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung) vor, so hat der Dienstgeber dem freien Dienstnehmer unverzüglich nach dessen Beginn eine schriftliche Aufzeichnung über die wesentlichen Rechte und Pflichten aus dem freien Dienstvertrag (Dienstzettel) auszuhändigen. Solche Aufzeichnungen sind von Stempel- und unmittelbaren Gebühren befreit. Der Dienstzettel hat folgende Angaben zu enthalten:
-- 1. Name und Anschrift des Dienstgebers,
+§ 1164a. (1) Liegt ein freies Dienstverhältnis (§ 4 Abs. 4 Allgemeines Sozialversicherungsgesetz, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung) vor, so hat der Dienstgeber dem freien Dienstnehmer unverzüglich nach dessen Beginn eine schriftliche Aufzeichnung über die wesentlichen Rechte und Pflichten aus dem freien Dienstvertrag (Dienstzettel) auszuhändigen oder nach Wahl des freien Dienstnehmers in elektronischer Form zu übermitteln. Solche Aufzeichnungen sind von Stempel- und unmittelbaren Gebühren befreit. Der Dienstzettel hat folgende Angaben zu enthalten:
+- 1. Name und Anschrift des Dienstgebers, Sitz des Unternehmens,
 - 2. Name und Anschrift des freien Dienstnehmers,
 - 3. Beginn des freien Dienstverhältnisses,
 - 4. bei freien Dienstverhältnissen auf bestimmte Zeit das Ende des freien Dienstverhältnisses,
 - 5. Dauer der Kündigungsfrist, Kündigungstermin,
-- 6. vorgesehene Tätigkeit,
-- 7. Entgelt, Fälligkeit des Entgelts.
-(2) Hat der freie Dienstnehmer seine Tätigkeit länger als einen Monat im Ausland zu verrichten, so hat der vor der Aufnahme der Auslandstätigkeit auszuhändigende Dienstzettel oder schriftliche freie Dienstvertrag zusätzlich folgende Angaben zu enthalten:
-- 1. voraussichtliche Dauer der Auslandstätigkeit,
-- 2. Währung, in der das Entgelt auszuzahlen ist, sofern es nicht in Euro auszuzahlen ist,
-- 3. allenfalls Bedingungen für die Rückführung nach Österreich und
-- 4. allfällige zusätzliche Vergütung für die Auslandstätigkeit.
+- 6. vorgesehene Tätigkeit und eine kurze Beschreibung dieser Tätigkeit,
+- 7. Entgelt, Fälligkeit und Art der Auszahlung des Entgelts,
+- 8. Name und Anschrift des Trägers der Sozialversicherung und der Betrieblichen Vorsorgekasse (BVKasse) des freien Dienstnehmers.
+(2) Hat der freie Dienstnehmer seine Tätigkeit länger als einen Monat im Ausland zu verrichten, so hat der vor seiner Abreise auszuhändigende Dienstzettel oder schriftliche freie Dienstvertrag zusätzlich folgende Angaben zu enthalten:
+- 1. der Staat, in dem die Tätigkeit erbracht werden soll und deren voraussichtliche Dauer,
+- 2. die Währung, in der das Entgelt auszuzahlen ist,
+- 3. allenfalls Bedingungen für die Rückführung nach Österreich,
+- 4. allfällige zusätzliche Vergütung für die Auslandstätigkeit,
+- 5. allfälliger Aufwandersatz und
+- 6. einen Hinweis auf die Website des Staates, in dem die Tätigkeit erbracht wird, nach Art. 5 Abs. 2 der Richtlinie 2014/67/EU zur Durchsetzung der Richtlinie 96/71/EG über die Entsendung von Arbeitnehmern im Rahmen der Erbringung von Dienstleistungen und zur Änderung der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems.
 (3) Keine Verpflichtung zur Aushändigung eines Dienstzettels besteht, wenn
-- 1. die Dauer des freien Dienstverhältnisses höchstens einen Monat beträgt oder
-- 2. ein schriftlicher freier Dienstvertrag ausgehändigt wurde, der alle in Abs. 1 und 2 genannten Angaben enthält, oder
-- 3. bei Auslandstätigkeit die in Abs. 2 genannten Angaben in anderen schriftlichen Unterlagen enthalten sind.
-(4) Jede Änderung der Angaben gemäß Abs. 1 und 2 ist dem freien Dienstnehmer unverzüglich, spätestens jedoch einen Monat nach ihrer Wirksamkeit schriftlich mitzuteilen, es sei denn, die Änderung erfolgte durch Änderung von Gesetzen.
+- 1. ein schriftlicher freier Dienstvertrag ausgehändigt wurde, der alle in Abs. 1 und 2 genannten Angaben enthält, oder
+- 2. bei Auslandstätigkeit die in Abs. 2 genannten Angaben in anderen schriftlichen Unterlagen enthalten sind.
+(4) Jede Änderung der Angaben gemäß Abs. 1 und 2 ist dem freien Dienstnehmer unverzüglich, spätestens jedoch am Tag ihres Wirksamwerdens schriftlich mitzuteilen, es sei denn, die Änderung erfolgte durch Änderung von Gesetzen.
 (5) Hat das freie Dienstverhältnis bereits am 1. Juli 2004 bestanden, so ist dem freien Dienstnehmer auf sein Verlangen binnen zwei Monaten ein Dienstzettel gemäß Abs. 1 auszuhändigen. Eine solche Verpflichtung des Dienstgebers besteht nicht, wenn ein früher ausgestellter Dienstzettel oder ein schriftlicher Vertrag über das freie Dienstverhältnis alle nach diesem Bundesgesetz erforderlichen Angaben enthält.
 (6) Die Bestimmungen der Abs. 1 bis 5 können durch den freien Dienstvertrag weder aufgehoben noch beschränkt werden.
 
@@ -8333,7 +8335,7 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 § 1502. Der Verjährung kann weder im voraus entsagt, noch kann eine längere Verjährungsfrist, als durch die Gesetze bestimmt ist, bedungen werden.
 
 ## § 1503
-<!-- {"label":"§ 1503","id":"NOR40258352","since":"2023-12-31","amended_by":"BGBl. I Nr. 182/2023"} -->
+<!-- {"label":"§ 1503","id":"NOR40260825","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
 
 **Fünftes Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Februar 2013**
@@ -8409,6 +8411,7 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 - 3. § 144 Abs. 2 Z 2 ist auch auf vor dem 1. Jänner 2024 geborene Kinder anzuwenden.
 - 4. Die Wirksamkeit eines Anerkenntnisses nach § 144 Abs. 1 Z 2 und Abs. 2 Z 2 ist nach den Bestimmungen in der Fassung des AbAG 2023 zu beurteilen, wenn die Urkunde über die Bezeichnung der anerkennenden Person dem Standesbeamten nach dem Zeitpunkt des Inkrafttretens zukommt.
 (24) § 20 Abs. 3 in der Fassung des DSABegleitgesetzes, BGBl. I Nr. 182/2023, tritt mit 17. Februar 2024 in Kraft. § 1490 tritt mit Ablauf des 16. Februar 2024 außer Kraft. Die anzuwendenden Bestimmungen in der Fassung des DSABegleitgesetzes wirken nicht auf Ansprüche zurück, die mit Ablauf des 16. Februar 2024 unter Anwendung des § 1490 in der bis dahin geltenden Fassung bereits verjährt sind.
+(25) § 1164a in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2024 tritt mit dem auf die Kundmachung folgenden Tag in Kraft und gilt für ab diesem Zeitpunkt abgeschlossene freie Dienstverträge.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40065249","since":"2005-06-10"} -->

@@ -69,11 +69,11 @@ Die Bestimmungen dieses Gesetzes finden keine Anwendung auf Lehrlinge im Sinne d
 (3) Dem Angestellten ist bei Abschluß des Dienstvertrages vom Dienstgeber eine schriftliche Aufzeichnung über die wesentlichen Rechte und Pflichten aus dem Dienstvertrag auszuhändigen, auf die die Vorschriften des § 2 des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, in der jeweils geltenden Fassung anzuwenden sind.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR12092376","since":"1921-07-01"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40260830","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
 
 **Konkurrenzverbot.**
 **§ 7.**
-(1) Die im § 1 bezeichneten Angestellten dürfen ohne Bewilligung des Dienstgebers weder ein selbständiges kaufmännisches Unternehmen betreiben noch in dem Geschäftszweige des Dienstgebers für eigene oder fremde Rechnung Handelsgeschäfte machen.
+(1) Unbeschadet des § 2i AVRAG dürfen die im § 1 bezeichneten Angestellten ohne Bewilligung des Dienstgebers weder ein selbständiges kaufmännisches Unternehmen betreiben noch im Geschäftszweig des Dienstgebers für eigene oder fremde Rechnung Handelsgeschäfte machen.
 (2) Übertritt der Angestellte diese Vorschrift, so kann der Dienstgeber Ersatz des verursachten Schadens fordern oder statt dessen verlangen, daß die für Rechnung des Angestellten gemachten Geschäfte als für seine Rechnung geschlossen angesehen werden. Bezüglich der für fremde Rechnung geschlossenen Geschäfte kann er die Herausgabe der hiefür bezogenen Vergütung oder Abtretung des Anspruches auf Vergütung begehren.
 (3) Die Ansprüche des Dienstgebers erlöschen in drei Monaten von dem Zeitpunkt an, in dem er Kenntnis von dem Abschlusse des Geschäftes erlangt hat, jedenfalls aber in fünf Jahren von dem Abschlusse des Geschäftes an.
 (4) Angestellten, die bei den im § 2, Z. 5, bezeichneten Dienstgebern angestellt sind, ist untersagt, ohne Einwilligung des Dienstgebers Aufträge, die in das Gebiet der geschäftlichen Tätigkeit des Dienstgebers fallen, auf eigene oder fremde Rechnung zu übernehmen, sofern dadurch das geschäftliche Interesse des Dienstgebers beeinträchtigt wird; ferner ist ihnen untersagt, ohne Einwilligung des Dienstgebers gleichzeitig mit diesem an einem und demselben Wettbewerbe teilzunehmen. Übertritt der Angestellte diese Vorschrift, so kann der Dienstgeber Ersatz des verursachten Schadens fordern. Die Bestimmungen des vorhergehenden Absatzes sind sinngemäß anzuwenden.
@@ -426,7 +426,7 @@ Unberührt bleiben:
 - 2. Die Bestimmungen des Gesetzes vom 30. Juli 1919, St. G. Bl. Nr. 410, betreffend die Schaffung einer Gehaltskasse zur Sicherung von Dienstaltersbezügen der in den öffentlichen und Anstaltsapotheken angestellten Pharmazeuten.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR40255838","since":"2023-10-13","amended_by":"BGBl. I Nr. 115/2023"} -->
+<!-- {"label":"Art. 10","id":"NOR40260831","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
 
 **Artikel X.**
 (1) Dieses Gesetz tritt am 1. Juli 1921 in Wirksamkeit. Es findet auf die an diesem Tage bestehenden Dienstverhältnisse auch dann Anwendung, wenn die Kündigung nach Kundmachung des Gesetzes erfolgt ist.
@@ -450,6 +450,7 @@ Unberührt bleiben:
 - 18. Sehen Normen der kollektiven Rechtsgestaltung für Dienstnehmer günstigere Regelungen zur Entgeltfortzahlung als nach § 8 Abs. 2 in der Fassung vor den Änderungen durch das BGBl. I Nr. 153/2017 vor, gilt für die erfassten Dienstnehmer § 8 Abs. 2 bis zu einer Neuregelung weiterhin in der Fassung vor den Änderungen durch das BGBl. I Nr. 153/2017.
 - 19. § 8 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2019 tritt mit 1. September 2019 in Kraft.
 - 20. § 9a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 tritt mit 1. November 2023 in Kraft und findet auf Dienstverhinderungen Anwendung, die ab diesem Inkrafttreten erfolgen.
+- 21. § 7 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2024 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 ______________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
