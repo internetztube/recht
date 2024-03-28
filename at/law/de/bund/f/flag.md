@@ -635,11 +635,11 @@ Anm. 1: Art. 32 Z 14 der Novelle BGBl. I Nr. 104/2019 lautet: „In § 31d Abs. 
 § 38c. Der Bundesminister für Umwelt, Jugend und Familie hat Richtlinien zu erlassen, in denen das Nähere bestimmt wird. Die Richtlinien sind im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
 
 ## § 38j
-<!-- {"label":"§ 38j","id":"NOR40032734","since":"2002-07-01","amended_by":"BGBl. I Nr. 105/2002"} -->
+<!-- {"label":"§ 38j","id":"NOR40260615","since":"2024-03-28","amended_by":"BGBl. I Nr. 14/2024"} -->
 
 **Abschnitt IIc**
 **Familienhospizkarenz – Härteausgleich**
-§ 38j. (1) Der Bundesminister für soziale Sicherheit und Generationen kann Personen, die zum Zwecke der Sterbebegleitung eines nahen Angehörigen oder der Begleitung von im gemeinsamen Haushalt lebenden, schwerst erkrankten Kindern (Wahl- oder Pflegekindern) eine Familienhospizkarenz
+§ 38j. (1) Der Bundesminister für soziale Sicherheit und Generationen kann Personen, die zum Zwecke der Sterbebegleitung eines nahen Angehörigen oder der Begleitung von schwerst erkrankten Kindern (Wahl- oder Pflegekindern) eine Familienhospizkarenz
 - 1. gemäß §§ 14a oder 14b des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, gegen gänzlichen Entfall des Arbeitsentgelts oder
 - 2. gemäß § 32 des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609, oder
 - 3. nach gleichartigen bundes- oder landesgesetzlichen Regelungen gegen gänzlichen Entfall der Bezüge
