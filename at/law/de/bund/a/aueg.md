@@ -137,23 +137,25 @@ die überlassenen Arbeitskräfte als Fachkräfte erforderlich sind und der Wert 
 (6) Der Beschäftiger hat der überlassenen Arbeitskraft Zugang zu den Wohlfahrtseinrichtungen und -maßnahmen in seinem Betrieb unter den gleichen Bedingungen wie seinen eigenen Arbeitskräften zu gewähren, es sei denn, eine unterschiedliche Behandlung ist aus sachlichen Gründen gerechtfertigt. Zu den Wohlfahrtseinrichtungen und -maßnahmen zählen insbesondere Kinderbetreuungseinrichtungen, Gemeinschaftsverpflegung und Beförderungsmittel.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40142950","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
+<!-- {"label":"§ 11","id":"NOR40260828","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
 
 **Vertragliche Vereinbarungen**
 § 11. (1) Der Überlasser darf eine Arbeitskraft an einen Dritten nur nach Abschluss einer ausdrücklichen Vereinbarung überlassen, die unabhängig von der einzelnen Überlassung insbesondere folgende Bedingungen zwingend festzulegen hat:
-- 1. Namen und Anschrift des Überlassers;
+- 1. Namen, Sitz und Anschrift des Überlassers;
 - 2. Namen und Anschrift der Arbeitskraft;
 - 3. Beginn des Vertragsverhältnisses;
 - 4. bei Vertragsverhältnissen auf bestimmte Zeit das Ende des Vertragsverhältnisses und die Gründe für die Befristung;
-- 5. Dauer der Kündigungsfrist, Kündigungstermin;
+- 5. Dauer der Kündigungsfrist, Kündigungstermin, Hinweis auf das einzuhaltende Kündigungsverfahren;
 - 6. Bundesländer oder Staaten, in denen die überlassene Arbeitskraft beschäftigt werden soll;
 - 7. allfällige Einstufung in ein generelles Schema;
-- 8. vorgesehene Verwendung, voraussichtliche Art der Arbeitsleistung;
-- 9. Anfangsbezug (Grundgehalt oder -lohn, weitere Entgeltbestandteile wie zB Sonderzahlungen), Fälligkeit des Entgelts;
+- 8. vorgesehene Verwendung, voraussichtliche Art der Arbeitsleistung mit kurzer Beschreibung;
+- 9. Anfangsbezug (Grundgehalt oder -lohn, weitere Entgeltbestandteile wie z. B. Sonderzahlungen, Vergütung von Überstunden), Fälligkeit und Art der Auszahlung des Entgelts;
 - 10. Ausmaß des jährlichen Erholungsurlaubes;
-- 11. vereinbarte tägliche oder wöchentliche Normalarbeitszeit;
+- 11. vereinbarte tägliche oder wöchentliche Normalarbeitszeit, gegebenenfalls Angaben zu den Bedingungen für die Änderung von Schichtplänen;
 - 12. Bezeichnung der auf das Vertragsverhältnis allenfalls anzuwendenden Normen der kollektiven Rechtsgestaltung (Kollektivvertrag, Betriebsvereinbarung) und Hinweis auf den Raum im Betrieb, in dem diese zur Einsichtnahme aufliegen;
-- 13. Namen und Anschrift der Betrieblichen Vorsorgekasse (BV-Kasse) des Arbeitnehmers oder für Arbeitnehmer, die dem BUAG unterliegen, Anschrift der Bauarbeiter-Urlaubs- und Abfertigungskasse.
+- 13. Namen und Anschrift des Trägers der Sozialversicherung und der Betrieblichen Vorsorgekasse (BV-Kasse) des Arbeitnehmers oder für Arbeitnehmer, die dem BUAG unterliegen, Anschrift der Bauarbeiter-Urlaubs- und Abfertigungskasse;
+- 14. Dauer und Bedingungen einer vereinbarten Probezeit;
+- 15. gegebenenfalls den Anspruch auf eine vom Arbeitgeber bereitgestellte Fortbildung.
 (2) Verboten sind insbesondere Vereinbarungen und Bedingungen, welche
 - 1. den Anspruch auf Entgelt auf die Dauer der Beschäftigung im Betrieb des Beschäftigers einschränken;
 - 2. die Arbeitszeit wesentlich unter dem Durchschnitt des zu erwartenden Beschäftigungsausmaßes festsetzen oder ein geringeres Ausmaß der Arbeitszeit für überlassungsfreie Zeiten festlegen;
@@ -165,12 +167,18 @@ die überlassenen Arbeitskräfte als Fachkräfte erforderlich sind und der Wert 
 - 8. entgegen § 10 Abs. 6 den Zugang der überlassenen Arbeitskraft zu den Wohlfahrtseinrichtungen oder -maßnahmen des Beschäftigerbetriebes beschränken.
 (3) Vereinbarungen, die sonstige Konventionalstrafen oder Reugelder vorsehen, sind nur insoweit zulässig, als sie nicht nach Gegenstand, Zeit oder Ort und im Verhältnis zu dem geschäftlichen Interesse, das der Überlasser an der Einhaltung der jeweiligen vertraglichen Verpflichtungen hat, eine unbillige finanzielle Belastung der überlassenen Arbeitskraft bewirken.
 (4) Über die Vereinbarung ist der Arbeitskraft unverzüglich nach Beginn des Vertragsverhältnisses ein Dienstzettel auszustellen, der die in Abs. 1 genannten Angaben enthalten muss.
-(5) Verweigert der Überlasser die Ausstellung des Dienstzettels, ist die Arbeitskraft nicht verpflichtet, der Überlassung Folge zu leisten. Ein Dienstzettel ist dann nicht auszustellen, wenn eine schriftliche Vereinbarung ausgehändigt wurde, die alle genannten Angaben enthält. Jede Änderung der Angaben ist der Arbeitskraft unverzüglich, spätestens jedoch einen Monat nach ihrem Wirksamkeitsbeginn, schriftlich mitzuteilen, soweit nicht § 12 anzuwenden ist. Der Dienstzettel ist von Stempel- und Rechtsgebühren des Bundes befreit.
-(6) Hat die Arbeitskraft die Tätigkeit im Ausland zu verrichten, so hat der vor der Aufnahme der Auslandstätigkeit auszuhändigende Dienstzettel oder die schriftliche Vereinbarung zusätzlich folgende Angaben zu enthalten:
-- 1. den Ort und die voraussichtliche Dauer der Auslandstätigkeit,
-- 2. die Währung, in der das Entgelt auszuzahlen ist, sofern es nicht in Euro auszuzahlen ist,
-- 3. eine allfällige zusätzliche Vergütung für die Auslandstätigkeit,
-- 4. allfällige Bedingungen für die Rückführung nach Österreich.
+(5) Verweigert der Überlasser die Ausstellung des Dienstzettels, ist die Arbeitskraft nicht verpflichtet, der Überlassung Folge zu leisten. Ein Dienstzettel ist dann nicht auszustellen, wenn eine schriftliche Vereinbarung ausgehändigt wurde, die alle genannten Angaben enthält. Jede Änderung der Angaben ist der Arbeitskraft unverzüglich, spätestens jedoch am Tag ihres Wirksamwerdens schriftlich mitzuteilen, soweit nicht § 12 anzuwenden ist. Der Dienstzettel ist von Stempel- und Rechtsgebühren des Bundes befreit.
+(6) Hat die Arbeitskraft die Tätigkeit im Ausland zu verrichten, so hat der vor ihrer Abreise auszuhändigende Dienstzettel oder die schriftliche Vereinbarung zusätzlich folgende Angaben zu enthalten:
+- 1. den Staat, den Ort und die voraussichtliche Dauer der Auslandstätigkeit,
+- 2. die Währung, in der das Entgelt auszuzahlen ist,
+- 3. eine allfällige zusätzliche Vergütung für die Auslandstätigkeit einschließlich eines höheren Mindestentgelts nach den lohnrechtlichen Bestimmungen des Staates der Auslandstätigkeit,
+- 4. allfällige Bedingungen für die Rückführung nach Österreich,
+- 5. allfälliger Aufwandersatz nach anwendbaren österreichischen Bestimmungen und nach den Bestimmungen des Staates der Auslandstätigkeit,
+- 6. einen Hinweis auf die Website des Staates der Auslandstätigkeit nach Art. 5 Abs. 2 der Richtlinie 2014/67/EU zur Durchsetzung der Richtlinie 96/71/EG über die Entsendung von Arbeitnehmern im Rahmen der Erbringung von Dienstleistungen und zur Änderung der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems, ABl. Nr. L 159 vom 28.05.2014, S. 11.
+(7) Die Angaben gemäß Abs. 1 Z 5, 6, 9 (ausgenommen die Angaben zum Grundgehalt oder lohn), 10, 11, 14, 15 und Abs. 6 Z 2 und 3 können auch durch Verweisung auf die für das Arbeitsverhältnis geltenden Bestimmungen in Gesetzen oder in Normen der kollektiven Rechtsgestaltung oder in betriebsüblich angewendeten Reiserichtlinien erfolgen.
+(8) Jede Änderung der Angaben gemäß Abs. 1 und 6 ist dem Arbeitnehmer unverzüglich, spätestens jedoch am Tag ihres Wirksamwerdens schriftlich mitzuteilen, es sei denn, die Änderung
+- 1. erfolgte durch Änderung von Gesetzen oder Normen der kollektiven Rechtsgestaltung, auf die gemäß Abs. 7 verwiesen wurde oder die den Grundgehalt oder lohn betreffen oder
+- 2. ergibt sich unmittelbar aus der dienstzeitabhängigen Vorrückung in derselben Verwendungs- oder Berufsgruppe der anzuwendenden Norm der kollektiven Rechtsgestaltung.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40142951","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
@@ -436,7 +444,7 @@ des Betriebes zulässig ist;
 (2) Bei grenzüberschreitender Überlassung gilt die Verwaltungsübertretung als in dem Sprengel der Bezirksverwaltungsbehörde begangen, in dem der Arbeits(Einsatz)ort der nach Österreich entsandten Arbeitnehmer liegt, bei wechselnden Arbeits(Einsatz)orten am Ort der Kontrolle.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40245427","since":"2022-07-20","amended_by":"BGBl. I Nr. 111/2022"} -->
+<!-- {"label":"§ 23","id":"NOR40260829","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
 
 **Abschnitt VI**
 **Schlussbestimmungen**
@@ -469,6 +477,7 @@ des Betriebes zulässig ist;
 (26) § 10 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2021 tritt mit dem Tag in Kraft, mit dem die Änderung des § 1159 ABGB, JGS Nr. 946/1811 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2017 in Kraft tritt.
 (27) Die §§ 1 Abs. 2 Z 2, 1 Abs. 2a, 12a in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2021 treten mit 1. September 2021 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 31. August 2021 ereignen. § 12a in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2021 gilt nicht für Arbeitnehmer im Sinne des § 1 Abs. 9 LSDBG.
 (28) § 12a in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2021 gilt ab dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 111/2022 auch für Arbeitnehmer im Sinne des § 1 Abs. 9 LSD-BG.
+(29) § 11 Abs. 1, 5, 6, 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2024 tritt mit dem auf die Kundmachung folgenden Tag in Kraft und gilt für ab diesem Zeitpunkt abgeschlossene Arbeitsverträge.
 
 ## § 23a
 <!-- {"label":"§ 23a","id":"NOR40181292","since":"2016-06-14","amended_by":"BGBl. I Nr. 44/2016"} -->
