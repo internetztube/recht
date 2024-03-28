@@ -13,7 +13,7 @@ language_status: "official"
 # Hausgehilfen- und Hausangestelltengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12094854","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 1","id":"NOR40260851","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
 
 **Abschnitt I.**
 **Geltungsbereich.**
@@ -26,14 +26,18 @@ language_status: "official"
   - 1. zum Bund, zu einem Land, zu einem Gemeindeverband, zu einer Gemeinde oder zu einem Betrieb, zu einer Stiftung, zu einem Fonds oder zu einer Anstalt, sofern diese Einrichtungen von Organen einer der genannten Gebietskörperschaften oder von Personen verwaltet werden, die hierzu von solchen Gebietskörperschaften bestellt sind,
   - 2. zu einer sonstigen öffentlich-rechtlichen Körperschaft oder zu einem Betrieb, zu einer Stiftung, zu einem Fonds oder zu einer Anstalt, sofern diese Einrichtungen von Organen einer dieser Körperschaften oder von Personen verwaltet werden, die hiezu von solchen Körperschaften bestellt sind;
 - c) Dienstverhältnisse der in den Abs. 1 und 2 geregelten Art, wenn der Dienstnehmer in einer Heil- oder Pflegeanstalt beschäftigt ist, auch wenn sie nicht von einer Gebietskörperschaft oder einer sonstigen öffentlich-rechtlichen Körperschaft geführt werden.
+(5) Soweit in diesem Bundesgesetz personen- oder funktionsbezogene Bezeichnungen noch nicht geschlechtsneutral formuliert sind, gilt die gewählte Form für alle Geschlechter.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12094855","since":"1962-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR40260852","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
 
 **Abschnitt II.**
 **Allgemeine Bestimmungen.**
 **Abschluß und Inhalt des Dienstvertrages.**
-§ 2. (1) Bei Begründung des Dienstverhältnisses sind die wesentlichen Rechte und Pflichten aus dem Dienstverhältnis in einem Dienstschein laut Muster (Anlage zu diesem Bundesgesetz) aufzuzeichnen. Der Dienstschein ist vom Dienstgeber und vom Dienstnehmer, bei Jugendlichen von dessen gesetzlichem Vertreter, zu unterschreiben; eine Gleichschrift desselben ist dem Dienstnehmer auszuhändigen. Diese Vorschriften gelten auch für Abänderungen und Ergänzungen der im Dienstschein aufgezeichneten Rechte und Pflichten. Dienstscheine sind von Stempeln und Rechtsgebühren befreit.
+§ 2. (1) Bei Begründung des Dienstverhältnisses sind die wesentlichen Rechte und Pflichten aus dem Dienstverhältnis in einem Dienstschein laut Muster (Anlage zu diesem Bundesgesetz) aufzuzeichnen. Der Dienstschein ist vom Dienstgeber und vom Dienstnehmer, bei Jugendlichen von dessen gesetzlichem Vertreter, zu unterschreiben; eine Gleichschrift desselben ist dem Dienstnehmer auszuhändigen oder nach Wahl der Dienstnehmerin bzw. des Dienstnehmers in elektronischer Form zu übermitteln. Diese Vorschriften gelten auch für Abänderungen und Ergänzungen der im Dienstschein aufgezeichneten Rechte und Pflichten. Dienstscheine sind von Stempeln und Rechtsgebühren befreit.
+(1a) Jede Änderung der wesentlichen Rechte und Pflichten im Dienstschein (Anlage zu diesem Bundesgesetz) sind der Dienstnehmerin bzw. dem Dienstnehmer unverzüglich, spätestens jedoch am Tag ihres Wirksamwerdens schriftlich mitzuteilen, es sei denn, die Änderung
+- 1. erfolgte durch Änderung von gesetzlichen Bestimmungen oder des für Hausgehilfen und Hausangestellte geltenden Mindestlohntarifes oder
+- 2. ergibt sich unmittelbar aus der dienstzeitabhängigen Vorrückung in derselben Verwendungs- oder Berufsgruppe der anzuwendenden Norm des Mindestlohntarifes.
 (2) Bei Begründung des Dienstverhältnisses hat der Dienstgeber dem Dienstnehmer eine Ausfertigung dieses Bundesgesetzes in jeweils geltender Fassung sowie allfällige anzuwendende Kollektivverträge oder Mindestlohntarife oder ein von der gesetzlichen Interessenvertretung der Dienstnehmer aufgelegtes Merkblatt über den Dienstvertrag der Hausgehilfen auszuhändigen.
 (3) Der Dienstnehmer hat die Dienste in eigener Person zu leisten und den durch den Gegenstand der Dienstleistung gerechtfertigten Anordnungen des Dienstgebers zu entsprechen. Er hat die seiner Obsorge anvertrauten Personen und Sachen pflichtgemäß zu behandeln, im Rahmen des Dienstverhältnisses die Interessen des Dienstgebers wahrzunehmen und die Gebote der Sittlichkeit zu beachten. Er ist ferner zur Verschwiegenheit über alle Wahrnehmungen verpflichtet, die das Familienleben des Dienstgebers und der übrigen Angehörigen seines Hausstandes betreffen.
 
@@ -244,7 +248,7 @@ Das Entgelt der Dienstnehmer darf aus Anlaß der gemäß den vorstehenden Z 1 od
 (2) Das Bundesgesetz vom 26. Februar 1920, StGBl. Nr. 101, über den Dienstvertrag der Hausgehilfen (Hausgehilfengesetz) in der geltenden Fassung wird außer Kraft gesetzt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40198659","since":"2017-11-14","amended_by":"BGBl. I Nr. 153/2017"} -->
+<!-- {"label":"§ 27","id":"NOR40260853","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
 
 **Inkraftsetzung und Vollziehung.**
 § 27. (1) Dieses Bundesgesetz tritt am 1. September 1962 in Kraft.
@@ -260,11 +264,12 @@ Das Entgelt der Dienstnehmer darf aus Anlaß der gemäß den vorstehenden Z 1 od
 (11) § 25 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 tritt mit 1. Juli 2002 in Kraft.
 (12) § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2017 tritt mit 1. Juli 2018 in Kraft und ist auf Dienstverhinderungen anzuwenden, die in nach dem 30. Juni 2018 begonnenen Dienstjahren eingetreten sind. Für zu diesem Zeitpunkt laufende Dienstverhinderungen gilt § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2017 ab Beginn dieses Arbeitsjahres.
 (13) § 11 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2017, tritt mit 1. Juli 2018 in Kraft und ist auf einvernehmliche Beendigungen von Dienstverhältnissen während einer Dienstverhinderung oder im Hinblick auf eine Dienstverhinderung anzuwenden, die eine Auflösung des Dienstverhältnisses nach dem 30. Juni 2018 bewirken.
+(14) Die Änderung des Titels, die §§ 1 Abs. 5, 2 Abs. 1 und 1a, die Z 5, Z 10, Z 22 und 23 der Anlage zu § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2024 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 2 Abs. 1 und 1a sowie die Anlage in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2024 gelten für ab diesem Zeitpunkt abgeschlossene Dienstverträge.
 _______________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12094882","since":"1994-01-01","amended_by":"BGBl. Nr. 459/1993"} -->
+<!-- {"label":"Anl. 1","id":"NOR40260854","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
 
 **Anlage**
 **Dienstschein**
@@ -272,7 +277,7 @@ _______________________
 - 2. Name und Anschrift des Dienstnehmers: .......................................................................................
 - 3. Geburtsdatum des Dienstnehmers: .................................................................................................
 - 4. Beginn, bei Dienstverhältnissen auf bestimmte Zeit auch Ende des Dienstverhältnisses: .............
-- 5. Dauer der vereinbarten Kündigungsfrist: .......................................................................................
+- 5. Dauer der vereinbarten Kündigungsfrist, Kündigungstermin, Hinweis auf das einzuhaltende Kündigungsverfahren gem. § 13 Abs. 2: .......................................................................................
 - 6. Welche Probezeit wurde vereinbart:
 (höchstens 1 Woche) ......................................................................................................................
 - 7. Arbeitsort: ......................................................................................................................................
@@ -289,7 +294,7 @@ Kindergärtner/in mit Befähigungsnachweis .....................................
 Erzieher/in mit Befähigungsnachweis ............................................................................................
 Hausprofessionisten ........................................................................................................................
 - 9. Art der Sonderleistungen: zum Beispiel Krankenbetreuung, Kinderbetreuung, Pflege eines Fahrzeuges, Gartenarbeiten, Wartung von Haustieren usw. ...........................................................
-- 10. Vereinbarung monatlicher (wöchentlicher) Geldbezug: .................................................................
+- 10. Vereinbarung monatlicher (wöchentlicher) Geldbezug sowie gegebenenfalls die Vergütung von Überstunden: .................................................................
 - 11. Vergütung für Sonderleistungen: ....................................................................................................
 - 12. Arbeitnehmeranteil der Sozialversicherung wird vom Arbeitgeber getragen: Ja – Nein 1)
 - 13. Vereinbarte Sachleistungen:
@@ -306,6 +311,8 @@ von .......................................... bis .............................
 - 19. Ein freier Wochennachmittag ab 14 Uhr wird vereinbart für: Montag Dienstag Mittwoch Donnerstag Freitag Samstag
 - 20. Abweichende Vereinbarung der Arbeitszeit, der Freizeit, der Ruhezeit und der Ruhepausen in den Fällen des § 5 Abs. 7 ................................................................................................................
 - 21. Geltender Mindestlohntarif: ............................................................................................................
+- 22. Namen und Anschrift des Trägers der Sozialversicherung und der Betrieblichen Vorsorgekasse (BV-Kasse) des Dienstnehmers:…………………………………………………………………………………..
+- 23. Besteht ein Anspruch auf eine vom Dienstgeber bereitgestellte Fortbildung: Ja – Nein1
 | .................................., am .................................. |
 | (Unterschrift des Dienstgebers) | (Unterschrift des Dienstnehmers) |
 _____________
