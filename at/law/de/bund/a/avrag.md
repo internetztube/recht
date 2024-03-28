@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsvertragsrechts-Anpassungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40153989","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40260832","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
 
 **Geltungsbereich**
 § 1. (1) Dieses Bundesgesetz gilt für Arbeitsverhältnisse, die auf einem privatrechtlichen Vertrag beruhen.
@@ -23,40 +23,43 @@ language_status: "official"
 - 3. zum Bund, auf die dienstrechtliche Vorschriften anzuwenden sind, welche den Inhalt der Arbeitsverhältnisse zwingend regeln;
 - 4. zu Stiftungen, Anstalten oder Fonds, auf die das Vertragsbedienstetengesetz 1948 (VBG), BGBl. Nr. 86, gemäß § 1 Abs. 2 VBG sinngemäß anzuwenden ist.
 (3) Dieses Bundesgesetz gilt nicht für Beschäftigungsverhältnisse, auf die das Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961, anzuwenden ist.
-(4) Auf Arbeitsverhältnisse, für die das Hausgehilfen- und Hausangestelltengesetz (HGHAG), BGBl. Nr. 235/1962, gilt, finden die §§ 2, 2c, 2d, 11 bis 14b, für Hausgehilfen und Hausangestellte von physischen Personen finden auch die §§ 3 bis 6 keine Anwendung.
+(4) Auf Arbeitsverhältnisse, für die das Hausgehilfen- und Hausangestelltengesetz (HGHAG), BGBl. Nr. 235/1962, gilt, finden die §§ 2, 2c, 2d, 11, 11a, 12 bis 14b, für Hausgehilfen und Hausangestellte von physischen Personen finden auch die §§ 3 bis 6 keine Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40177159","since":"2015-12-29","amended_by":"BGBl. I Nr. 152/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40260833","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
 
 **Schriftliche Aufzeichnung des Inhalts des Arbeitsvertrages**
-§ 2. (1) Der Arbeitgeber hat dem Arbeitnehmer unverzüglich nach Beginn des Arbeitsverhältnisses eine schriftliche Aufzeichnung über die wesentlichen Rechte und Pflichten aus dem Arbeitsvertrag (Dienstzettel) auszuhändigen. Solche Aufzeichnungen sind von Stempel- und unmittelbaren Gebühren befreit.
+§ 2. (1) Der Arbeitgeber hat dem Arbeitnehmer unverzüglich nach Beginn des Arbeitsverhältnisses eine schriftliche Aufzeichnung über die wesentlichen Rechte und Pflichten aus dem Arbeitsvertrag (Dienstzettel) auszuhändigen oder nach Wahl des Arbeitnehmers in elektronischer Form zu übermitteln. Solche Aufzeichnungen sind von Stempel- und unmittelbaren Gebühren befreit.
 (2) Der Dienstzettel hat folgende Angaben zu enthalten:
 - 1. Name und Anschrift des Arbeitgebers,
 - 2. Name und Anschrift des Arbeitnehmers,
 - 3. Beginn des Arbeitsverhältnisses,
 - 4. bei Arbeitsverhältnissen auf bestimmte Zeit das Ende des Arbeitsverhältnisses,
-- 5. Dauer der Kündigungsfrist, Kündigungstermin,
-- 6. gewöhnlicher Arbeits(Einsatz)ort, erforderlichenfalls Hinweis auf wechselnde Arbeits(Einsatz)orte,
+- 5. Dauer der Kündigungsfrist, Kündigungstermin, Hinweis auf das einzuhaltende Kündigungsverfahren,
+- 6. gewöhnlicher Arbeits(Einsatz)ort, erforderlichenfalls Hinweis auf wechselnde Arbeits(Einsatz)orte, Sitz des Unternehmens,
 - 7. allfällige Einstufung in ein generelles Schema,
-- 8. vorgesehene Verwendung,
-- 9. die betragsmäßige Höhe des Grundgehalts oder -lohns, weitere Entgeltbestandteile wie z. B. Sonderzahlungen, Fälligkeit des Entgelts,
+- 8. vorgesehene Verwendung und kurze Beschreibung der zu erbringenden Arbeitsleistung,
+- 9. die betragsmäßige Höhe des Grundgehalts oder -lohns, weitere Entgeltbestandteile wie z.B. Sonderzahlungen, gegebenenfalls die Vergütung von Überstunden, Fälligkeit und Art der Auszahlung des Entgelts,
 - 10. Ausmaß des jährlichen Erholungsurlaubes,
-- 11. vereinbarte tägliche oder wöchentliche Normalarbeitszeit des Arbeitnehmers, sofern es sich nicht um Arbeitsverhältnisse handelt, auf die das Hausbesorgergesetz, BGBl. Nr. 16/1970, anzuwenden ist, und
+- 11. vereinbarte tägliche oder wöchentliche Normalarbeitszeit des Arbeitnehmers, sofern es sich nicht um Arbeitsverhältnisse handelt, auf die das Hausbesorgergesetz, BGBl. Nr. 16/1970, anzuwenden ist, gegebenenfalls Angaben zu den Bedingungen für die Änderung von Schichtplänen, und
 - 12. Bezeichnung der auf den Arbeitsvertrag allenfalls anzuwendenden Normen der kollektiven Rechtsgestaltung (Kollektivvertrag, Satzung, Mindestlohntarif, festgesetzte Lehrlingsentschädigung, Betriebsvereinbarung) und Hinweis auf den Raum im Betrieb, in dem diese zur Einsichtnahme aufliegen,
-- 13. Name und Anschrift der Betrieblichen Vorsorgekasse (BV-Kasse) des Arbeitnehmers oder für Arbeitnehmer, die dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz (BUAG), BGBl. Nr. 414/1972, unterliegen, Name und Anschrift der Bauarbeiter-Urlaubs- und Abfertigungskasse.
-(3) Hat der Arbeitnehmer seine Tätigkeit länger als einen Monat im Ausland zu verrichten, so hat der vor der Aufnahme der Auslandstätigkeit auszuhändigende Dienstzettel oder schriftliche Arbeitsvertrag zusätzlich folgende Angaben zu enthalten:
-- 1. voraussichtliche Dauer der Auslandstätigkeit,
-- 2. Währung, in der das Entgelt auszuzahlen ist, sofern es nicht in Euro auszuzahlen ist,
+- 13. Name und Anschrift des Trägers der Sozialversicherung und der Betrieblichen Vorsorgekasse (BVKasse) des Arbeitnehmers oder für Arbeitnehmer, die dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz (BUAG), BGBl. Nr. 414/1972, unterliegen, Name und Anschrift der Bauarbeiter-Urlaubs- und Abfertigungskasse,
+- 14. Dauer und Bedingungen einer vereinbarten Probezeit,
+- 15. gegebenenfalls den Anspruch auf eine vom Arbeitgeber bereitgestellte Fortbildung.
+(3) Hat der Arbeitnehmer seine Tätigkeit länger als einen Monat im Ausland zu verrichten, so hat der vor seiner Abreise auszuhändigende Dienstzettel oder schriftliche Arbeitsvertrag zusätzlich folgende Angaben zu enthalten:
+- 1. der Staat, in dem die Arbeitsleistung erbracht werden soll und deren voraussichtliche Dauer,
+- 2. die Währung, in der das Entgelt auszuzahlen ist,
 - 3. allenfalls Bedingungen für die Rückführung nach Österreich und
-- 4. allfällige zusätzliche Vergütung für die Auslandstätigkeit.
+- 4. allfällige zusätzliche Vergütung für die Auslandstätigkeit einschließlich eines höheren Mindestentgelts nach den lohnrechtlichen Bestimmungen des Staates, in dem die Arbeitsleistung erbracht wird,
+- 5. allfälliger Aufwandersatz nach anwendbaren österreichischen Bestimmungen und nach den Bestimmungen des Staates, in dem die Arbeitsleistung erbracht wird,
+- 6. einen Hinweis auf die Website des Staates, in dem die Arbeitsleistung erbracht wird, nach Art. 5 Abs. 2 der Richtlinie 2014/67/EU zur Durchsetzung der Richtlinie 96/71/EG über die Entsendung von Arbeitnehmern im Rahmen der Erbringung von Dienstleistungen und zur Änderung der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems, ABl. Nr. L 159 vom 28.05.2014, S. 11.
 (4) Keine Verpflichtung zur Aushändigung eines Dienstzettels besteht, wenn
-- 1. die Dauer des Arbeitsverhältnisses höchstens einen Monat beträgt oder
-- 2. ein schriftlicher Arbeitsvertrag ausgehändigt wurde, der alle in Abs. 2 und 3 genannten Angaben enthält, oder
-- 3. bei Auslandstätigkeit die in Abs. 3 genannten Angaben in anderen schriftlichen Unterlagen enthalten sind.
-(5) Die Angaben gemäß Abs. 2 Z 5, 6, 9 (ausgenommen die Angaben zum Grundgehalt oder -lohn), 10 und 11 und Abs. 3 Z 2 bis 4 können auch durch Verweisung auf die für das Arbeitsverhältnis geltenden Bestimmungen in Gesetzen oder in Normen der kollektiven Rechtsgestaltung oder in betriebsüblich angewendeten Reiserichtlinien erfolgen.
-(6) Jede Änderung der Angaben gemäß Abs. 2 und 3 ist dem Arbeitnehmer unverzüglich, spätestens jedoch einen Monat nach ihrer Wirksamkeit schriftlich mitzuteilen, es sei denn, die Änderung
-- 1. erfolgte durch Änderung von Gesetzen oder Normen der kollektiven Rechtsgestaltung, auf die gemäß Abs. 5 verwiesen wurde oder die den Grundgehalt oder -lohn betreffen oder
-- 2. ergibt sich unmittelbar aus der dienstzeitabhängigen Vorrückung in der selben Verwendungs- oder Berufsgruppe der anzuwendenden Norm der kollektiven Rechtsgestaltung.
+- 1. ein schriftlicher Arbeitsvertrag ausgehändigt wurde, der alle in Abs. 2 und 3 genannten Angaben enthält, oder
+- 2. bei Auslandstätigkeit die in Abs. 3 genannten Angaben in anderen schriftlichen Unterlagen enthalten sind.
+(5) Die Angaben gemäß Abs. 2 Z 5, 6, 9 (ausgenommen die Angaben zum Grundgehalt oder lohn), 10, 11, 14, 15 und Abs. 3 Z 2 und 4 können auch durch Verweisung auf die für das Arbeitsverhältnis geltenden Bestimmungen in Gesetzen oder in Normen der kollektiven Rechtsgestaltung oder in betriebsüblich angewendeten Reiserichtlinien erfolgen.
+(6) Jede Änderung der Angaben gemäß Abs. 2 und 3 ist dem Arbeitnehmer unverzüglich, spätestens jedoch am Tag ihres Wirksamwerdens schriftlich mitzuteilen, es sei denn, die Änderung
+- 1. erfolgte durch Änderung von Gesetzen oder Normen der kollektiven Rechtsgestaltung, auf die gemäß Abs. 5 verwiesen wurde oder die den Grundgehalt oder lohn betreffen oder
+- 2. ergibt sich unmittelbar aus der dienstzeitabhängigen Vorrückung in derselben Verwendungs- oder Berufsgruppe der anzuwendenden Norm der kollektiven Rechtsgestaltung.
 (7) Hat das Arbeitsverhältnis bereits bei Inkrafttreten dieses Bundesgesetzes bestanden, so ist dem Arbeitnehmer auf sein Verlangen binnen zwei Monaten ein Dienstzettel gemäß Abs. 1 bis 3 auszuhändigen. Eine solche Verpflichtung des Arbeitgebers besteht nicht, wenn ein früher ausgestellter Dienstzettel oder ein schriftlicher Arbeitsvertrag alle nach diesem Bundesgesetz erforderlichen Angaben enthält.
 (8) § 2 gilt nicht für Arbeitsverhältnisse, auf die § 11 des Arbeitskräfteüberlassungsgesetzes (AÜG), BGBl. Nr. 196/1988, anzuwenden ist.
 
@@ -130,6 +133,15 @@ endet.
 (3) Die Arbeitgeberin oder der Arbeitgeber hat die für das regelmäßige Arbeiten im Homeoffice erforderlichen digitalen Arbeitsmittel bereitzustellen. Davon kann durch Vereinbarung abgewichen werden, wenn die Arbeitgeberin oder der Arbeitgeber die angemessenen und erforderlichen Kosten für die von der Arbeitnehmerin oder dem Arbeitnehmer für die Erbringung der Arbeitsleistung zur Verfügung gestellten digitalen Arbeitsmittel trägt. Die Kosten können auch pauschaliert abgegolten werden.
 (4) Die Vereinbarung nach Abs. 2 kann von einer Arbeitsvertragspartei bei Vorliegen eines wichtigen Grundes unter Einhaltung einer Frist von einem Monat zum Letzten eines Kalendermonats gelöst werden. Die Vereinbarung kann eine Befristung sowie Kündigungsregelungen beinhalten.
 
+## § 2i
+<!-- {"label":"§ 2i","id":"NOR40260838","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
+
+**Mehrfachbeschäftigung**
+§ 2i. (1) Der Arbeitnehmer ist berechtigt, ein Arbeitsverhältnis mit anderen Arbeitgebern einzugehen. Der Arbeitnehmer darf deswegen nicht benachteiligt werden.
+(2) Der Arbeitgeber kann im Einzelfall verlangen, dass der Arbeitnehmer die Beschäftigung in einem weiteren Arbeitsverhältnis unterlässt, die
+- 1. mit arbeitszeitrechtlichen Bestimmungen nicht vereinbar ist oder
+- 2. der Verwendung im bestehenden Arbeitsverhältnis abträglich ist.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40118123","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
@@ -177,10 +189,18 @@ schriftlich zu informieren. Diese Information kann auch durch Aushang an einer g
 (3) Bei Spaltungen im Sinne des Spaltungsgesetzes, Art. XIII des EU-Gesellschaftsrechtsänderungsgesetzes, BGBl. Nr. 304/1996, gilt als Veräußerer jene Gesellschaft, der die Verbindlichkeiten nach dem Spaltungsplan zuzuordnen sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40181300","since":"2017-01-01","amended_by":"BGBl. I Nr. 44/2016"} -->
+<!-- {"label":"§ 7","id":"NOR40260834","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
 
 **Benachteiligungsverbot**
-§ 7. Arbeitnehmer, die von ihrem Recht auf Freizügigkeit im Sinne des Art. 45 des Vertrages über die Arbeitsweise der Europäischen Union (AEUV) und Art. 1 bis 10 der Verordnung (EU) Nr. 492/2011 Gebrauch machen, dürfen als Reaktion auf eine Beschwerde wegen einer Verletzung der durch die Freizügigkeit gemäß Art. 45 AEUV, Art. 1 bis 10 VO 492/2011 und Art. 1 RL 2014/54 gewährten Rechte oder wegen der Einleitung eines Verfahrens zur Durchsetzung dieser Rechte weder gekündigt, noch entlassen oder auf andere Weise benachteiligt werden.
+§ 7. Arbeitnehmer, die eines der folgenden Rechte geltend machen, dürfen als Reaktion darauf weder gekündigt, noch entlassen oder auf andere Weise benachteiligt werden:
+- 1. Recht auf Freizügigkeit im Sinne des Art. 45 des Vertrages über die Arbeitsweise der Europäischen Union, der Art. 1 bis 10 der Verordnung (EU) Nr. 492/2011 über die Freizügigkeit der Arbeitnehmer, ABl. Nr. L 141 vom 27.05.2011 S. 1, sowie des Art. 1 der Richtlinie 2014/54/EU über Maßnahmen zur Erleichterung der Ausübung der Rechte, die Arbeitnehmern im Rahmen der Freizügigkeit zustehen, ABl. Nr. L 128 vom 30.04.2014 S. 8;
+- 2. die sich aus den Bestimmungen der §§ 2, 2i und 11b ergebenden Rechte.
+
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40260839","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
+
+**Nichtaushändigung eines Dienstzettels**
+§ 7a. Hat der Arbeitgeber oder die Arbeitgeberin dem Arbeitnehmer oder der Arbeitnehmerin den Dienstzettel nach § 2 Abs. 1 bis 4 nicht ausgehändigt, ist der Arbeitgeber oder die Arbeitgeberin von der Bezirksverwaltungsbehörde mit Geldstrafe von 100 Euro bis zu 436 Euro zu bestrafen. Sind mehr als fünf Arbeitnehmer oder Arbeitnehmerinnen betroffen oder wurde der Arbeitgeber oder die Arbeitgeberin innerhalb der letzten drei Jahre vor der neuerlichen Übertretung nach dieser Bestimmung rechtskräftig bestraft, beträgt die Geldstrafe 500 Euro bis 2000 Euro. Unabhängig von der Anzahl der von der Verwaltungsübertretung betroffenen Arbeitnehmer oder Arbeitnehmerinnen begeht der Arbeitgeber oder die Arbeitgeberin eine einzige Verwaltungsübertretung. Stellt die Bezirksverwaltungsbehörde nach Einleitung des Strafverfahrens fest, dass der Arbeitgeber oder die Arbeitgeberin dem Arbeitnehmer oder der Arbeitnehmerin inzwischen nachweislich einen Dienstzettel ausgehändigt hat und das Verschulden des Arbeitgebers oder der Arbeitgeberin gering ist, hat sie von der Verhängung einer Geldstrafe absehen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12108891","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
@@ -224,6 +244,15 @@ schriftlich zu informieren. Diese Information kann auch durch Aushang an einer g
 (3) Für die Dauer der Rahmenfrist nach Abs. 1 sind Vereinbarungen über eine Bildungskarenz nach § 11 und über eine Freistellung gegen Entfall des Arbeitsentgeltes nach § 12 unwirksam; davon abweichend ist ein einmaliger Wechsel von Bildungsteilzeit zu Bildungskarenz nach Maßgabe der folgenden Sätze zulässig. Wurde in der Vereinbarung die höchstzulässige Dauer der Bildungsteilzeit von zwei Jahren nicht ausgeschöpft, kann an Stelle von Bildungsteilzeit für die weitere Dauer der Rahmenfrist Bildungskarenz höchstens im halben Ausmaß des nichtausgeschöpften Teils vereinbart werden. Die Mindestdauer der Bildungskarenz muss zwei Monate betragen.
 (4) Fallen in ein Kalenderjahr auch Zeiten einer Bildungsteilzeit, gebühren dem/der Arbeitnehmer/in sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 EStG 1988 in dem der Vollzeit- und Teilzeitbeschäftigung entsprechenden Ausmaß im Kalenderjahr.
 (5) Im Übrigen ist § 11 Abs. 1a, Abs. 3 und Abs. 4 sinngemäß anzuwenden.
+
+## § 11b
+<!-- {"label":"§ 11b","id":"NOR40260840","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
+
+**Aus-, Fort- und Weiterbildung**
+§ 11b. (1) Ist auf Grund gesetzlicher Vorschriften, Verordnungen, Normen der kollektiven Rechtsgestaltung oder des Arbeitsvertrages eine bestimmte Aus-, Fort- oder Weiterbildung Voraussetzung für die Ausübung einer arbeitsvertraglich vereinbarten Tätigkeit, so
+- 1. ist die Teilnahme des Arbeitnehmers an dieser Aus-, Fort- oder Weiterbildung Arbeitszeit;
+- 2. sind die Kosten für diese Aus-, Fort- oder Weiterbildung vom Arbeitgeber zu tragen, es sei denn, die Kosten werden von einem Dritten getragen.
+(2) Die Verpflichtungen nach Abs. 1 stehen darüber hinausgehenden Vereinbarungen zugunsten des Arbeitnehmers nicht entgegen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40149229","since":"2013-07-01"} -->
@@ -317,18 +346,18 @@ des/der nahen Angehörigen verlangen. Die Rückkehr darf frühestens zwei Wochen
 (5) Im Übrigen sind die §§ 11 Abs. 3 und Abs. 4 sowie 14c Abs. 4 sinngemäß anzuwenden.
 
 ## § 14e
-<!-- {"label":"§ 14e","id":"NOR40254012","since":"2023-11-01","amended_by":"BGBl. I Nr. 85/2023"} -->
+<!-- {"label":"§ 14e","id":"NOR40260835","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
 
 **Begleitung von Kindern bei Rehabilitationsaufenthalt**
-§ 14e. (1) Arbeitnehmer/innen, deren Kind, Wahl oder Pflegekind oder leibliches Kind des anderen Ehegatten oder eingetragenen Partners oder Lebensgefährten, welches das 14. Lebensjahr noch nicht vollendet hat und dem vom zuständigen Träger der Sozialversicherung ein stationärer Aufenthalt im Rahmen einer Rehabilitationseinrichtung bewilligt wurde, haben für höchstens vier Wochen pro Kalenderjahr zum Zweck der notwendigen Begleitung des Kindes Anspruch auf Freistellung von der Arbeitsleistung gegen Entfall des Entgelts.
+§ 14e. (1) Arbeitnehmer/innen, deren Kind, Wahl oder Pflegekind oder leibliches Kind des anderen Ehegatten oder eingetragenen Partners oder Lebensgefährten, welches das 14. Lebensjahr noch nicht vollendet hat und dem vom zuständigen Träger der Sozialversicherung oder vom Land im Rahmen der Behindertenhilfe ein stationärer Aufenthalt im Rahmen einer Rehabilitationseinrichtung bewilligt wurde, haben für höchstens vier Wochen pro Kalenderjahr zum Zweck der notwendigen Begleitung des Kindes Anspruch auf Freistellung von der Arbeitsleistung gegen Entfall des Entgelts.
 (2) Eine gleichzeitige Inanspruchnahme der Freistellung durch beide Elternteile ist nicht zulässig, es sei denn, dass die Teilnahme beider Elternteile therapeutisch notwendig ist. Im Fall der gleichzeitigen Inanspruchnahme der Freistellung darf deren Dauer insgesamt höchstens vier Wochen betragen. Die Freistellung kann zwischen den Betreuungspersonen geteilt werden, wobei ein Teil mindestens eine Woche zu betragen hat. Die Inanspruchnahme einer Freistellung nach § 8 Abs. 3 AngG, § 1154b Abs. 5 ABGB und § 16 UrlG im Zusammenhang mit einer Freistellung nach Abs. 1 ist für diesen Anlassfall nicht zulässig.
-(3) Arbeitnehmer/innen, die eine Freistellung gemäß Abs. 1 in Anspruch nehmen wollen, haben die Bewilligung der Rehabilitation durch den Träger der Sozialversicherung spätestens eine Woche nach deren Zugang der/dem Arbeitgeber/in unter Bekanntgabe des Beginns und der Dauer der Rehabilitation vorzulegen.
+(3) Arbeitnehmer/innen, die eine Freistellung gemäß Abs. 1 in Anspruch nehmen wollen, haben die Bewilligung der Rehabilitation durch den Träger der Sozialversicherung oder das Land spätestens eine Woche nach deren Zugang der/dem Arbeitgeber/in unter Bekanntgabe des Beginns und der Dauer der Rehabilitation vorzulegen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40255846","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
+<!-- {"label":"§ 15","id":"NOR40260836","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
 
 **Kündigung**
-§ 15. (1) Eine Kündigung, die wegen der Ablehnung einer Vereinbarung nach § 13a oder wegen einer beabsichtigten oder tatsächlich in Anspruch genommenen Maßnahme nach den §§ 11 bis 14, 14c und 14d ausgesprochen wird, kann bei Gericht angefochten werden. § 105 Abs. 5 ArbVG gilt sinngemäß. Bei Maßnahmen nach §§ 14 Abs. 1 Z 2, 14c und 14d hat der Arbeitgeber auf ein schriftliches Verlangen des Arbeitnehmers eine schriftliche Begründung der Kündigung auszustellen. Der Arbeitnehmer muss die schriftliche Begründung bei sonstigem Ausschluss des Rechts auf Ausstellung binnen fünf Kalendertagen ab dem Zugang der Kündigung verlangen. Der Arbeitgeber muss die schriftliche Begründung binnen fünf Kalendertagen ab dem Zugang des Verlangens ausstellen. Der Umstand, dass eine schriftliche Begründung nicht übermittelt wurde, ist für die Rechtswirksamkeit der Beendigung ohne Belang.
+§ 15. (1) Eine Kündigung, die wegen des Verlangens des Arbeitnehmers nach Ausstellung eines Dienstzettels nach § 2, einer zulässigen Mehrfachbeschäftigung nach § 2i, der Ablehnung einer Vereinbarung nach § 13a oder wegen einer beabsichtigten oder tatsächlich in Anspruch genommenen Maßnahme nach den §§ 11 bis 14, 14c und 14d ausgesprochen wird, kann bei Gericht angefochten werden. § 105 Abs. 5 ArbVG gilt sinngemäß. Bei Maßnahmen nach den §§ 2, 2i, 11b, 14 Abs. 1 Z 2, 14c und 14d hat der Arbeitgeber auf ein schriftliches Verlangen des Arbeitnehmers eine schriftliche Begründung der Kündigung auszustellen. Der Arbeitnehmer muss die schriftliche Begründung bei sonstigem Ausschluss des Rechts auf Ausstellung binnen fünf Kalendertagen ab dem Zugang der Kündigung verlangen. Der Arbeitgeber muss die schriftliche Begründung binnen fünf Kalendertagen ab dem Zugang des Verlangens ausstellen. Der Umstand, dass eine schriftliche Begründung nicht übermittelt wurde, ist für die Rechtswirksamkeit der Beendigung ohne Belang.
 (2) Läßt der Arbeitnehmer eine entgegen Abs. 1 ausgesprochene Kündigung gegen sich gelten, hat er einen Ersatzanspruch im Sinne des § 29 AngG oder des § 1162b ABGB. Bei der Berechnung dieses Ersatzanspruches ist das ungeschmälerte Entgelt zugrunde zu legen, das zum Beendigungszeitpunkt ohne eine Vereinbarung im Sinne der §§ 11 bis 14, 14c und 14d zugestanden wäre.
 (3) Ein Arbeitnehmer in einem nicht betriebsratspflichtigen Betrieb, der als Arbeitnehmer den Jahrgängen 1935 bis 1942, als Arbeitnehmerin den Jahrgängen 1940 bis 1947 angehört, kann die Kündigung binnen einer Woche nach Zugang der Kündigung anfechten, wenn die Kündigung sozial ungerechtfertigt und der Arbeitnehmer bereits sechs Monate im Betrieb oder Unternehmen, dem der Betrieb angehört, beschäftigt ist. Sozial ungerechtfertigt ist eine Kündigung, die wesentliche Interessen des Arbeitnehmers beeinträchtigt, es sei denn, der Arbeitgeber erbringt den Nachweis, dass die Kündigung
 - 1. durch Umstände, die in der Person des Arbeitnehmers gelegen sind und die betrieblichen Interessen nachteilig berühren, oder
@@ -399,7 +428,7 @@ Der Arbeitnehmer hat den Arbeitgeber unverzüglich über die Verkehrsbeschränku
 (3) Abweichend von § 11 Abs. 1 und Abs. 1a und § 11a Abs. 1 verlängern sich Rahmenfrist und höchstmögliche Dauer der Bildungskarenz oder Bildungsteilzeit um jenen Zeitraum, um den sich die Dauer einer zu einem konkreten Ausbildungsziel führenden Ausbildung auf Grund der durch die Corona-Krise bedingten Einschränkungen verlängert. Dies gilt auch für Arbeitnehmer, die den Landarbeitsordnungen der Bundesländer und in Vorarlberg dem Land- und Forstarbeitsgesetz unterliegen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes in Kraft sind.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40255847","since":"2023-10-13","amended_by":"BGBl. I Nr. 115/2023"} -->
+<!-- {"label":"§ 19","id":"NOR40260837","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum 1) in Kraft.
@@ -460,6 +489,7 @@ Der Arbeitnehmer hat den Arbeitgeber unverzüglich über die Verkehrsbeschränku
 - 54. § 18b Abs. 1, 1a, 1b und 1c in der Fassung des Bundesgesetzes BGBl. I Nr. 230/2022 treten mit 1. Jänner 2023 in Kraft und gelten bis zum Ablauf des 7. Juli 2023, hinsichtlich des Vergütungsanspruchs des Arbeitgebers und dessen Abwicklung bis 30. November 2024. § 18b Abs. 2 tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag außer Kraft.
 - 55. § 14e samt Überschrift und § 15a Abs. 1 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2023 treten mit 1. November 2023 in Kraft. § 18b Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2023 tritt rückwirkend mit 1. Jänner 2023 in Kraft.
 - 56. § 14 Abs. 1, § 14b, § 14c Abs. 2, § 14d Abs. 2 und 4a, § 15 Abs. 1 sowie § 16a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 treten mit 1. November 2023 in Kraft.
+- 57. Die §§ 1 Abs. 4, 2 Abs. 1 erster Satz, 2 Abs. 2 bis 6, 2i, 7 samt Überschrift, 7a samt Überschrift, 11b samt Überschrift, § 14e Abs. 1 und 3 und § 15 Abs. 1 und in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2024 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 2 Abs. 2 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2024 gilt für ab diesem Zeitpunkt abgeschlossene Arbeitsverträge.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz, § 7b Abs. 3 und 6, § 7f sowie des § 18b Abs. 1a letzter Satz der/die Bundesminister/in für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
