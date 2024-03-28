@@ -758,24 +758,6 @@ Alle Eingaben, Amtshandlungen und schriftlichen Ausfertigungen in den Angelegenh
 - 11. Übereinkommen über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der internationalen Adoption, BGBl. III Nr. 145/1999, in der Fassung der Kundmachung BGBl. III Nr. 114/2021;
 (2) Verweise in diesem Gesetz auf landesrechtliche Regelungen sind - sofern keine besonderen Anordnungen getroffen wurden - als Verweise auf die jeweils geltende Fassung zu verstehen.
 
-## § 47
-<!-- {"label":"§ 47","id":"LBG40020578","since":"2019-02-01","amended_by":"LGBl. Nr. 4/2019"} -->
-
-**§ 47**
-**Umsetzungshinweise**
-Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Gemeinschaft umgesetzt:
-- 1. Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22; in der Fassung der Richtlinie 2013/25/EU, ABl. Nr. L 158 vom 10.06.2013 S. 368;
-- 2. Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44;
-- 3. Richtlinie 2003/86/EG über das Recht auf Familienzusammenführung, ABl. Nr. L 251 vom 03.10.2003 S. 12;
-- 4. Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, ABl. Nr. L 158 vom 30.04.2004 S. 77;
-- 5. Richtlinie 2009/50/EG über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung, ABl. Nr. L 155 vom 18.06.2009 S. 17;
-- 6. Richtlinie 2011/36/EU zur Verhütung und Bekämpfung des Menschenhandels und zum Schutz seiner Opfer sowie zur Ersetzung des Rahmenbeschlusses 2002/629/JI, ABl. Nr. L 101 vom 15.04.2011 S. 1;
-- 7. Richtlinie 2011/51/EU zur Änderung der Richtlinie 2003/109/EG zur Erweiterung des Anwendungsbereichs auf Personen, die internationalen Schutz genießen, ABl. Nr. L 132 vom 19.05.2011 S. 1;
-- 8. Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1;
-- 9. Richtlinie 2013/55/EU zur Änderung der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen und der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems („IMI-Verordnung“)“, ABl. Nr. L 354 vom 28.12.2013 S. 132;
-- 10. Richtlinie 2011/93/EU zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornografie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI des Rates, ABl. Nr. L 335 vom 17.12.2011 S. 1, in der Fassung der Berichtigung, ABl. Nr. L 018 vom 21.01.2012 S. 7 (2011/93);
-- 11. Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen mit Anspruch auf internationalen Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9, in der Fassung der Berichtigung, ABl. Nr. L 167 vom 30.06.2017 S. 58 (2011/95/EU).
-
 ## § 48
 <!-- {"label":"§ 48","id":"LBG40020579","since":"2019-02-01","amended_by":"LGBl. Nr. 4/2019"} -->
 
@@ -789,7 +771,7 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Gemeinschaft um
 (6) Personen, welche gemäß § 7 Abs. 4 Z 3 Burgenländisches Kinder- und Jugendhilfegesetz - Bgld. KJHG, LGBl. Nr. 62/2013, in der Fassung des Gesetzes LGBl. Nr. 40/2018, mit Aufgaben der Sozialarbeit betraut waren, dürfen ihre bisherige Tätigkeit auch nach Entfall der Z 3 fortsetzen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"LBG40024486","since":"2022-02-03","amended_by":"LGBl. Nr. 7/2022"} -->
+<!-- {"label":"§ 49","id":"LBG40026322","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
 
 **§ 49**
 **Inkrafttreten**
@@ -802,6 +784,7 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Gemeinschaft um
 (7) § 8a Abs. 6 in der Fassung des Gesetzes LGBl. Nr. 31/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (8) Das Inhaltsverzeichnis, die Überschriften der §§ 2, 3, 4 und 21, §§ 1, 3, 4 Z 2a, 8a bis 11, §§ 5, 7 Abs. 2 und 5, § 8 Abs. 1, 2 Z 1 und 2, § 8a Abs. 3, 5 bis 7, § 8b Abs. 1, 2 und 4, § 8c Abs. 1, § 9 Abs. 3, § 10 Abs. 1 bis 4, §§ 11, 11a, 11b, 12 Abs. 1, 3 und 5, §§ 13, 14 Abs. 3, § 15 Abs. 1 und 2 Z 1, 2, 6 und 7, §§ 16, 18, 20, 21 Abs. 2, §§ 23, 23a bis 23c, 24, 25 Abs. 1, § 26 Abs. 1 und 4, § 28 Abs. 5, § 31 Abs. 1 und 2, § 32 Abs. 2, § 33 Abs. 4 und § 35 Abs. 2, § 38 Abs. 1 und § 46 Abs. 1 Z 1 bis 11 in der Fassung des Gesetzes LGBl. Nr. 78/2021 treten mit dem der Kundmachung folgendem Tag in Kraft.
 (9) § 23 Abs. 9, 10, 11, 12 und 13 sowie § 24 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 7/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(10) § 47 in der Fassung des Gesetzes LGBl. Nr. 16/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 50
 <!-- {"label":"§ 50","id":"LBG40014928","since":"2013-12-01"} -->

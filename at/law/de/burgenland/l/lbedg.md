@@ -2093,7 +2093,7 @@ Abweichend von § 64 tritt der Verfall von Erholungsurlaub, dessen Verbrauch aus
 Auf Bedienstete gemäß § 2 Abs. 1, die zum Ausbildungs- oder Präsenzdienst einberufen oder zum Zivildienst zugewiesen werden, ist das Arbeitsplatz-Sicherungsgesetz 1991 sinngemäß anzuwenden.
 
 ## § 143
-<!-- {"label":"§ 143","id":"LBG40025601","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+<!-- {"label":"§ 143","id":"LBG40026296","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
 
 **§ 143**
 **Umsetzungshinweise**
@@ -2105,7 +2105,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 5. Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44,
 - 6. Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, ABl. Nr. L 158 vom 30.04.2004 S. 77,
 - 7. Richtlinie 2006/54/EG zur Verwirklichung des Grundsatzes der Chancengleichheit und Gleichbehandlung von Männern und Frauen in Arbeits- und Beschäftigungsfragen, ABl. Nr. L 204 vom 26.07.2006 S. 23,
-- 8. Richtlinie 2009/50/EG über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung, ABl. Nr. L 155 vom 18.06.2009 S. 17,
+- 8. (Anm.: entfallen mit LGBl. Nr. 16/2024)
 - 9. Richtlinie 2010/18/EG zur Durchführung der von BUSINESSEUROPE, UEAPME, CEEP und EGB geschlossenen überarbeiteten Rahmenvereinbarung über den Elternurlaub und zur Aufhebung der Richtlinie 96/34/EG, ABl. Nr. L 68 vom 18.03.2010 S. 13,
 - 10. Richtlinie 2011/51/EU zur Änderung der Richtlinie 2003/109/EG zur Erweiterung ihres Anwendungsbereichs auf Personen, die internationalen Schutz genießen, ABl. Nr. L 132 vom 19.05.2011 S. 1,
 - 11. Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen mit Anspruch auf internationalen Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9,
@@ -2113,10 +2113,11 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 13. Richtlinie 2011/93/EU zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornografie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI des Rates, ABl. Nr. L 335 vom 17.12.2011 S. 1, in der Fassung der Berichtigung, ABl. Nr. L 018 vom 21.01.2012 S. 7,
 - 14. Richtlinie 2019/1937/EU zum Schutz von Personen, die Verstöße gegen das Unionsrecht melden, ABl. Nr. L 305 vom 26.11.2019 S. 17,
 - 15. Richtlinie 2019/1152/EU über transparente und vorhersehbare Arbeitsbedingungen in der Europäischen Union, ABl. Nr. L 186 vom 11.07.2019 S. 105,
-- 16. Richtlinie 2019/1158/EU zur Vereinbarkeit von Beruf und Privatleben für Eltern und pflegende Angehörige und zur Aufhebung der Richtlinie 2010/18/EU, ABl. Nr. L 188 vom 12.07.2019 S. 79.
+- 16. Richtlinie 2019/1158/EU zur Vereinbarkeit von Beruf und Privatleben für Eltern und pflegende Angehörige und zur Aufhebung der Richtlinie 2010/18/EU, ABl. Nr. L 188 vom 12.07.2019 S. 79,
+- 17. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1.
 
 ## § 144
-<!-- {"label":"§ 144","id":"LBG40026092","since":"2024-01-01","amended_by":"LGBl. Nr. 101/2023"} -->
+<!-- {"label":"§ 144","id":"LBG40026297","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
 
 **§ 144**
 **Inkrafttreten, Außerkrafttreten**
@@ -2141,6 +2142,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 (11) Das Inhaltsverzeichnis, § 28 Abs. 4, die Überschrift des § 30 und § 30 Abs. 1a in der Fassung des Gesetzes LGBl. Nr. 19/2023 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (12) Das Inhaltsverzeichnis, § 6 Abs. 1 bis 3, 7 bis 9, §§ 25, 33 Abs. 3a, § 49 Abs. 2, 3 und 6, § 52 Abs. 1, § 69 Abs. 1 und 9, §§ 78a, 92 Abs. 3, der 10a. Abschnitt samt Überschrift, § 107 Abs. 8 bis 10, § 109 Abs. 2a, § 127 Abs. 8 und § 143 in der Fassung des Gesetzes LGBl. Nr. 35/2023 treten mit der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 46 Abs. 5.
 (13) § 141 Abs. 1 und die Anlage 1 in der Fassung des Gesetzes LGBl. Nr. 101/2023 treten mit 1. Jänner 2024 in Kraft.
+(14) § 143 in der Fassung des Gesetzes LGBl. Nr. 16/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40026093","since":"2024-01-01","amended_by":"LGBl. Nr. 101/2023"} -->

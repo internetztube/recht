@@ -242,7 +242,7 @@ Personen, die eine Berufsbezeichnung nach dem § 3 Abs. 7, § 4 Abs. 4 oder § 5
 (4) Geldstrafen fließen dem Land zu. Die Strafgelder sind für soziale Aufgaben des Landes zu verwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40017847","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
+<!-- {"label":"§ 11","id":"LBG40026323","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
 
 **§ 11**
 **Umsetzungshinweise**
@@ -252,7 +252,8 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Union umgesetz
 - 3. Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 268 vom 15.10.2015 S. 35,
 - 4. Richtlinie 2011/51/EU zur Änderung der Richtlinie 2003/109/EG zur Erweiterung ihres Anwendungsbereichs auf Personen, die internationalen Schutz genießen, ABl. Nr. L 132 vom 19.05.2011 S. 1;
 - 5. Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1;
-- 6. Richtlinie 2014/36/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zwecks Beschäftigung als Saisonarbeitnehmer, ABl. Nr. L 94 vom 28.03.2014 S. 375.
+- 6. Richtlinie 2014/36/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zwecks Beschäftigung als Saisonarbeitnehmer, ABl. Nr. L 94 vom 28.03.2014 S. 375;
+- 7. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG40008048","since":"2007-07-01"} -->
@@ -263,7 +264,7 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Union umgesetz
 (2) Personen, die eine Ausbildung oder Teile von Ausbildungen zur Heimhelferin oder zum Heimhelfer unabhängig von der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, LGBl. Nr. 52/2005, erfolgreich abgeschlossen haben und bereits seit zwei Jahren bei Trägern ambulanter Dienste beschäftigt sind, sind berechtigt, die Berufsbezeichnung „Heimhelferin“ oder „Heimhelfer“ bis zum 30. Juni 2009 zu führen. Ab dem 1. Juli 2009 sind sie nur dann berechtigt, die Berufsbezeichnung „Heimhelferin“ oder „Heimhelfer“ zu führen, wenn sie bis zum 30. Juni 2009 eine Ausbildung über die fehlenden theoretischen Ausbildungsteile sowie eine damit in Zusammenhang stehende zusätzliche praktische Ausbildung gemäß § 5 Abs. 3 erfolgreich absolviert haben.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40023625","since":"2021-05-15","amended_by":"LGBl. Nr. 31/2021"} -->
+<!-- {"label":"§ 13","id":"LBG40026324","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
 
 **§ 13**
 **Inkrafttreten**
@@ -273,3 +274,4 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Union umgesetz
 (4) § 9 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 24/2011 tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
 (5) §§ 7, 7a bis 7d und § 11 in der Fassung des Gesetzes LGBl. Nr. 23/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (6) § 7a Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 31/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(7) § 11 in der Fassung des Gesetzes LGBl. Nr. 16/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.

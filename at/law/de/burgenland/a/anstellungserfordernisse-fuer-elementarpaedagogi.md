@@ -132,7 +132,7 @@ Den in § 3a genannten Ausbildungsnachweisen sind Nachweise über Ausbildungen o
 Eine in einem anderen Bundesland ausgesprochene Anerkennung von Ausbildungsnachweisen im Sinne des § 3a entspricht der Anerkennung nach diesem Gesetz.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40025776","since":"2023-07-25","amended_by":"LGBl. Nr. 55/2023"} -->
+<!-- {"label":"§ 4","id":"LBG40026306","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
 
 **§ 4**
 **Außerkrafttreten und Inkrafttreten**
@@ -142,10 +142,12 @@ Eine in einem anderen Bundesland ausgesprochene Anerkennung von Ausbildungsnachw
 (4) § 3b Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 31/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (5) Der Titel, § 1 Abs. 1 und 2 sowie § 3 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 85/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (6) § 1 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 55/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(7) § 5 in der Fassung des Gesetzes LGBl. Nr. 16/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40018102","since":"2016-07-22","amended_by":"LGBl. Nr. 53/2016"} -->
+<!-- {"label":"§ 5","id":"LBG40026307","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
 
 **§ 5**
 **Umsetzungshinweis**
-Durch die §§ 3a bis 3d dieses Gesetzes wird die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, in der Fassung der Änderung durch die Verordnung (EU) Nr. 213/2011, ABl. Nr. L 59 vom 04.03.2011 S. 4, und der Berichtigung ABl. Nr. L 33 vom 03.02.2009 S. 49, sowie in der Fassung der Änderung der Richtlinie 2013/55/EU und der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystem („IMI-Verordnung“), ABl. Nr. L 354 vom 28.12.2013 S. 132, umgesetzt.
+(1) Durch die §§ 3a bis 3d dieses Gesetzes wird die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, in der Fassung der Änderung durch die Verordnung (EU) Nr. 213/2011, ABl. Nr. L 59 vom 04.03.2011 S. 4, und der Berichtigung ABl. Nr. L 33 vom 03.02.2009 S. 49, sowie in der Fassung der Änderung der Richtlinie 2013/55/EU und der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystem („IMI-Verordnung“), ABl. Nr. L 354 vom 28.12.2013 S. 132, umgesetzt.
+(2) Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1.

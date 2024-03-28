@@ -2993,13 +2993,13 @@ anzuwenden ist und deren privatrechtliches Dienstverhältnis zu einer Gemeinde, 
 Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 Bezug genommen oder verwiesen oder dieses Gesetz für anwendbar erklärt wird, treten an die Stelle der oder zusätzlich zu den bezogenen oder verwiesenen Bestimmungen die Bestimmungen dieses Gesetzes.
 
 ## § 160
-<!-- {"label":"§ 160","id":"LBG40025645","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+<!-- {"label":"§ 160","id":"LBG40026299","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
 
 **§ 160**
 **Umsetzungshinweise**
 (1) Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 1. Richtlinie 89/391/EWG über die Durchführung von Maßnahmen zur Verbesserung der Sicherheit und des Gesundheitsschutzes der Arbeitnehmer bei der Arbeit, ABI. Nr. L 183 vom 29.06.1989 S. 1, in der Fassung der Verodnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1,
-- 2. (entfallen mit LGBl. Nr. 48/2015)
+- 2. (Anm.:entfallen mit LGBl. Nr. 48/2015)
 - 3. Richtlinie 97/81/EG zu der von UNICE, CEEP und EGB geschlossenen Rahmenvereinbarung über Teilzeitarbeit, ABl. Nr. L 014 vom 20.01.1998 S. 9,
 - 4. Richtlinie 1999/70/EG zu der EGB-UNICE-CEEP-Rahmenvereinbarung über befristete Arbeitsverträge, ABl. Nr. L 175 vom 10.07.1999 S. 43,
 - 5. Richtlinie 2000/78/EG zur Festlegung eines allgemeinen Rahmens für die Verwirklichung der Gleichbehandlung in Beschäftigung und Beruf, ABl. Nr. L 303 vom 02.12.2000 S. 16,
@@ -3009,7 +3009,7 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 - 9. Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedsstaaten frei zu bewegen und aufzuhalten, ABI. Nr. L 158 vom 30.04.2004 S. 77,
 - 10. Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, in der Fassung der Änderung durch die Verordnung (EU) Nr. 213/2001, ABl. Nr. L 59 vom 04.03.2001 S. 4, und der Berichtigung ABl. Nr. L 33 vom 03.02.2009 S. 49, sowie in der Fassung der Änderung der Richtlinie 2013/55/EU und der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystem („IMI-Verordnung“), ABl. Nr. L 354 vom 28.12.2013 S. 132.
 - 11. Richtlinie 2006/54/EG zur Verwirklichung des Grundsatzes der Chancengleichheit und Gleichbehandlung von Männern und Frauen in Arbeits-und Beschäftigungsfragen, ABl. Nr. L 204 vom 26.07.2006 S. 23,
-- 12. Richtlinie 2009/50/EG über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung, ABl. Nr. L 155 vom 18.06.2009 S. 17,
+- 12. (Anm.: entfallen mit LGBl. Nr. 16/2024)
 - 13. Richtlinie 2010/18/EG zur Durchführung der von BUSINESSEUROPE, UEAPME, CEEP und EGB geschlossenen überarbeiteten Rahmenvereinbarung über den Elternurlaub und zur Aufhebung der Richtlinie 96/34/EG, ABl. Nr. L 068 vom 18.03.2010 S. 13,
 - 14. Richtlinie 2011/51/EU zur Änderung der Richtlinie 2003/109/EG zur Erweiterung ihres Anwendungsbereiches auf Personen, die internationalen Schutz genießen, ABl. Nr. L 132 vom 19.05.2011 S. 1,
 - 15. Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen mit Anspruch auf internationalen Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9,
@@ -3017,7 +3017,8 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 - 17. Richtlinie 2011/93/EU zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornographie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI des Rates, ABl. Nr. L 335 vom 17.12.2011 S. 1,
 - 18. Richtlinie 2019/1937/EU zum Schutz von Personen, die Verstöße gegen das Unionsrecht melden, ABl. Nr. L 305 vom 26.11.2019 S. 17,
 - 19. Richtlinie 2019/1152/EU über transparente und vorhersehbare Arbeitsbedingungen in der Europäischen Union, ABl. Nr. L 186 vom 11.07.2019 S. 105,
-- 20. Richtlinie 2019/1158/EU zur Vereinbarkeit von Beruf und Privatleben für Eltern und pflegende Angehörige und zur Aufhebung der Richtlinie 2010/18/EU, ABl. Nr. L 188 vom 12.07.2019 S. 79.
+- 20. Richtlinie 2019/1158/EU zur Vereinbarkeit von Beruf und Privatleben für Eltern und pflegende Angehörige und zur Aufhebung der Richtlinie 2010/18/EU, ABl. Nr. L 188 vom 12.07.2019 S. 79,
+- 21. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1.
 (2) Durch § 162 Abs. 7 zweiter und dritter Halbsatz und Abs. 7a wird Art. 16 lit. a der Richtlinie 2000/78/EG zur Festlegung eines allgemeinen Rahmens für die Verwirklichung der Gleichbehandlung in Beschäftigung und Beruf, ABl. Nr. L 303 vom 02.12.2000 S. 16, für den Bereich des Dienstrechts des Landesbediensteten im österreichischen Recht umgesetzt.
 
 ## § 161
@@ -3028,7 +3029,7 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 162
-<!-- {"label":"§ 162","id":"LBG40026095","since":"2023-12-28","amended_by":"LGBl. Nr. 102/2023"} -->
+<!-- {"label":"§ 162","id":"LBG40026300","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
 
 **§ 162**
 **Inkrafttreten, Außerkrafttreten**
@@ -3103,6 +3104,7 @@ zum Gegenstand haben.
 (25) Das Inhaltsverzeichnis, § 11 Abs. 4, §§ 12 und 15 Abs. 6, § 29a Abs. 3a, § 44 Abs. 2, 3 und 6, § 47 Abs. 1, § 76 Abs. 4, § 113 Abs. 1 und 9, § 113a, 8a. Abschnitt samt Überschrift, § 126 Abs. 2a, § 127 Abs. 2a und 7 bis 9, § 133n Abs. 3 und § 160 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 35/2023 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 41 Abs. 5, § 76 Abs. 8, § 78 Abs. 3 und § 133e Abs. 5.
 (26) § 157p Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 73/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 157p Abs. 2a.
 (27) § 157c Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 102/2023 tritt mit 1. November 2015 in Kraft.
+(28) § 160 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 16/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40018083","since":"2015-11-01"} -->

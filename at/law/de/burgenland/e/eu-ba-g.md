@@ -273,7 +273,7 @@ Die Gemeinden haben die in diesem Abschnitt geregelten Angelegenheiten im eigene
 - 3. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2020.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40023544","since":"2021-04-27","amended_by":"LGBl. Nr. 25/2021"} -->
+<!-- {"label":"§ 14","id":"LBG40026325","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
 
 **§ 14**
 **Umsetzungshinweise**
@@ -282,7 +282,7 @@ Durch dieses Gesetz werden in österreichisches Recht umgesetzt:
 - 2. die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 016 vom 23.01.2004 S. 44;
 - 3. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, ABl. Nr. L 158 vom 30.04.2004 S. 77;
 - 4. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22;
-- 5. die Richtlinie 2009/50/EG über die Bedingungen für die Einreise und den Aufenhalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung, ABl. Nr. L 155 vom 18.06.2009 S. 17;
+- 5. (Anm.: entfallen mit LGBl. Nr. 16/2024)
 - 6. die Richtlinie 2011/51/EU zur Änderung der Richtlinie 2003/109/EG zur Erweiterung ihres Anwendungsbereiches auf Personen, die internationalen Schutz genießen, ABl. Nr. L 132 vom 19.05.2011 S. 1;
 - 7. die Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen mit Anspruch auf internationalen Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9;
 - 8. die Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1;
@@ -290,10 +290,11 @@ Durch dieses Gesetz werden in österreichisches Recht umgesetzt:
 - 10. die Richtlinie 2014/36/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zwecks Beschäftigung als Saisonarbeitnehmer, ABl. Nr. L 094 vom 28.03.2014 S. 375;
 - 11. die Richtlinie 2014/66/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen im Rahmen eines unternehmensinternen Transfers, ABl. Nr. L 157 vom 27.05.2014 S. 1;
 - 12. die Richtlinie 2016/801/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zu Forschungs- oder Studienzwecken, zur Absolvierung eines Praktikums, zur Teilnahme an einem Freiwilligendienst, Schüleraustauschprogrammen oder Bildungsvorhaben und zur Ausübung einer Au-pair-Tätigkeit, ABl. Nr. L 132 vom 21.05.2016 S. 21;
-- 13. Richtlinie 2018/958/EU über eine Verhältnismäßigkeitsprüfung vor Erlass neuer Berufsreglementierungen, ABl. Nr. L 173 vom 09.07.2018 S. 25.
+- 13. Richtlinie 2018/958/EU über eine Verhältnismäßigkeitsprüfung vor Erlass neuer Berufsreglementierungen, ABl. Nr. L 173 vom 09.07.2018 S. 25;
+- 14. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40023545","since":"2021-04-27","amended_by":"LGBl. Nr. 25/2021"} -->
+<!-- {"label":"§ 15","id":"LBG40026326","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
 
 **§ 15**
 **Inkrafttreten, Außerkrafttreten**
@@ -302,3 +303,4 @@ Durch dieses Gesetz werden in österreichisches Recht umgesetzt:
 (3) §§ 1 und 14 in der Fassung des Gesetzes LGBl. Nr. 51/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (4) Der Titel, das Inhaltsverzeichnis, §§ 1, 8 Abs. 1 und 2, die Abschnittsbezeichnung und die Überschrift des IIIa. Abschnittes, §§ 11a, 11b Abs. 1 und 2 Z 1, 3 und 4, § 11c Abs. 1 bis 4 und Abs. 5 Z 1, 3 und 4, §§ 11d und 11e, § 11f Abs. 1 und 3, §§ 11g und § 13 Abs. 2, § 14 Z 12 und 13 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (5) (Verfassungsbestimmung) § 11b Abs. 2 Z 2, § 11c Abs. 5 Z 2 und § 11f Abs. 2 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(6) § 14 in der Fassung des Gesetzes LGBl. Nr. 16/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.

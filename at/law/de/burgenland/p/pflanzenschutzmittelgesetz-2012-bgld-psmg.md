@@ -266,7 +266,7 @@ Die Landesregierung hat den Behörden des Bundes die zur Erfüllung unionsrechtl
 - c) die Kontrolle der Verwendung von Pflanzenschutzmitteln gemäß Art. 68 erster Unterabsatz der Verordnung (EG) Nr. 1107/2009 bis zum 31. Mai nach Abschluss des Jahres, auf das sich der Bericht bezieht.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40017843","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
+<!-- {"label":"§ 17","id":"LBG40026316","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
 
 **§ 17**
 **Verweise**
@@ -289,7 +289,7 @@ Die Landesregierung hat den Behörden des Bundes die zur Erfüllung unionsrechtl
 - 7. Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36;
 - 8. Richtlinie 2009/128/EG über einen Aktionsrahmen der Gemeinschaft für die nachhaltige Verwendung von Pestiziden, ABl. Nr. L 309 vom 24.11.2009 S. 71, in der Fassung der Berichtigung ABl. Nr. L 161 vom 29.06.2010 S. 11;
 - 9. Verordnung (EG) Nr. 1107/2009 über das Inverkehrbringen von Pflanzenschutzmitteln und zur Aufhebung der Richtlinien 79/117/EWG und 91/414/EWG des Rates, ABl. Nr. L 309 vom 24.11.2009 S. 1;
-- 10. Richtlinie 2009/50/EG über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung, ABl. Nr. L 155 vom 18.06.2009 S. 17;
+- 10. (Anm.: entfallen mit LGBl. Nr. 16/2024)
 - 11. Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen mit Anspruch auf internationalen Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9;
 - 12. Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1;
 - 13. Richtlinie 2014/36/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zwecks Beschäftigung als Saisonarbeitnehmer, ABl. Nr. L 94 vom 28.03.2014 S. 375;
@@ -315,7 +315,7 @@ Die Landesregierung hat den Behörden des Bundes die zur Erfüllung unionsrechtl
 (4) Die Frist für die Verfolgungsverjährung beträgt ein Jahr.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40017844","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
+<!-- {"label":"§ 19","id":"LBG40026317","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
 
 **§ 19**
 **Umsetzungshinweise**
@@ -328,12 +328,13 @@ Die Landesregierung hat den Behörden des Bundes die zur Erfüllung unionsrechtl
 - 6. Richtlinie 2006/123/EG;
 - 7. Richtlinie 2009/128/EG;
 - 8. Richtlinie 2011/51/EU;
-- 9. Richtlinie 2009/50/EG;
+- 9. (Anm.: entfallen mit LGBl. Nr. 16/2024)
 - 10. Richtlinie 2011/95/EU;
 - 11. Richtlinie 2011/98/EU;
 - 12. Richtlinie 2013/55/EU;
 - 13. Richtlinie 2014/36/EU;
-- 14. Richtlinie 2014/66/EU.
+- 14. Richtlinie 2014/66/EU;
+- 15. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1.
 (2) Dieses Gesetz dient der Vollziehung der Verordnung (EG) Nr. 1107/2009.
 
 ## § 20
@@ -345,7 +346,7 @@ Die Landesregierung hat den Behörden des Bundes die zur Erfüllung unionsrechtl
 (2) Bis 25. November 2015 dürfen Pflanzenschutzmittel von Verwenderinnen oder Verwendern, die sachkundig im Sinne des § 3 Abs. 2 und 3 und § 11 Abs. 1 und 2 des Burgenländischen Pflanzenschutzmittelgesetzes, LGBl. Nr. 32/1995, in der Fassung des Gesetzes LGBl. Nr. 57/2006, sind, ohne Ausbildungsbescheinigung gemäß § 5 verwendet werden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40023623","since":"2021-05-15","amended_by":"LGBl. Nr. 31/2021"} -->
+<!-- {"label":"§ 21","id":"LBG40026318","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
 
 **§ 21**
 **Inkrafttreten, Außerkrafttreten**
@@ -355,3 +356,4 @@ Die Landesregierung hat den Behörden des Bundes die zur Erfüllung unionsrechtl
 (4) § 5 Abs. 10, § 7 Abs. 1, § 17 Abs. 2 und 3 und § 19 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 45/2014 treten mit der Kundmachung folgenden Tag in Kraft.
 (5) §§ 7, 17 Abs. 3 und § 19 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 23/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (6) § 7 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 31/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(7) § 17 Abs. 3 und § 19 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 16/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.

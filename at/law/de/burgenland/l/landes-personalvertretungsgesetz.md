@@ -191,7 +191,7 @@ mitzuwirken sowie
 (2) Von der Akteneinsicht ausgenommen sind Aktenbestandteile, deren Einsichtnahme durch die Personalvertreter eine Schädigung berechtigter Interessen eines Bediensteten oder dritter Personen oder eine Gefährdung der Aufgaben der Behörden herbeiführen oder den Zweck des Verfahrens beeinträchtigen würde. Die Einsichtnahme in einen Personalakt und in automationsunterstützt aufgezeichnete Bedienstetendaten, die über die im Personalverzeichnis enthaltenen Daten hinausgehen, ist nur mit Zustimmung des betroffenen Bediensteten zulässig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40011887","since":"2011-03-01","amended_by":"LGBl. Nr. 18/2011"} -->
+<!-- {"label":"§ 13","id":"LBG40026308","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
 
 **Berufung der Mitglieder der Dienststellenausschüsse (des Landespersonalausschusses)**
 **§ 13**
@@ -202,7 +202,7 @@ mitzuwirken sowie
 (5) Wählbar sind alle wahlberechtigten Bediensteten, die am Tage der Ausschreibung der Wahl
 - 1. volljährig sind und
   - 2. a) die österreichische Staatsbürgerschaft oder
-  - b) die Staatsangehörigkeit eines Landes besitzen, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsbürgern (Inländern).
+  - b) die Staatsangehörigkeit eines Landes besitzen, dessen Angehörigen Österreich auf Grund von Rechtsvorschriften und Verträgen im Rahmen der europäischen Integration oder auf Grund eines Staatsvertrages dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsbürgern (Inländern).
 Im Fall der Z 2 lit. b besteht die Wählbarkeit nicht für Organe, deren Wirkungsbereich zumindest einen Bediensteten in gemäß § 44 LBDG 1997, LGBl. Nr. 17/1998, in der jeweils geltenden Fassung, oder § 6c des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, in der für die Landesvertragsbediensteten jeweils geltenden Fassung, Inländern vorbehaltener Verwendung umfaßt.
 (6) Von der Wählbarkeit sind ausgeschlossen:
 - a) die Mitglieder der Bundesregierung, die Staatssekretäre, der Präsident und der Vizepräsident des Rechnungshofes sowie die Mitglieder einer Landesregierung,
@@ -411,8 +411,15 @@ Die Bediensteten dürfen in der Ausübung ihrer Rechte in der Dienststellenversa
 (3) Anläßlich der erstmaligen Wahl der Personalvertreter obliegt die Bestellung der Wahlausschüsse den Leitern der Dienststellen, bei denen diese Ausschüsse zu bilden sind, für die beim Amt der Landesregierung zu bildenden Wahlausschüsse dem Landeshauptmann als Vorstand des Amtes der Landesregierung. Bei der erstmaligen Zusammensetzung der Wahlausschüsse ist davon auszugehen, daß jede für den betreffenden Ausschuß wahlwerbende Gruppe mindestens einen Vertreter entsenden kann, und zwar auch dann, wenn dadurch die in den §§ 14 Abs. 2 und 15 Abs. 1 festgesetzten Zahlen der Mitglieder der Wahlausschüsse überschritten werden. Bis zum erstmaligen Zusammentritt der Wahlausschüsse haben die diesen Ausschüssen gemäß § 18 obliegenden Aufgaben die Leiter der Dienststellen, bei denen diese Ausschüsse zu bilden sind, für die beim Amt der Landesregierung zu bildenden Wahlausschüsse der Landeshauptmann, wahrzunehmen.
 (4) Die bestehende Provisorische Personalvertretung ist zur Mitwirkung an der Vorbereitung und Durchführung der ersten Wahl heranzuziehen.
 
+## § 31a
+<!-- {"label":"§ 31a","id":"LBG40026310","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
+
+**§ 31a**
+**Umsetzungshinweis**
+Mit diesem Gesetz wird die Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsagenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1, umgesetzt.
+
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40020487","since":"2018-12-20","amended_by":"LGBl. Nr. 75/2018"} -->
+<!-- {"label":"§ 32","id":"LBG40026309","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
 
 **Inkrafttreten und Außerkrafttreten**
 **§ 32**
@@ -421,3 +428,4 @@ Die Bediensteten dürfen in der Ausübung ihrer Rechte in der Dienststellenversa
 (3) § 1 Abs. 1 und 2, § 2 Abs. 1, § 3 Abs. 1 und 2, §§ 4, 5 Abs. 1, § 6 Abs. 7, § 8 Abs. 1, 6 und 7, § 9 Abs. 3 und 4, § 12 Abs. 2, § 13 Abs. 1, 2, 5 und 6, § 18 Abs. 2 und 13, § 20 Abs. 1 und 6, § 24 Abs. 1, 2 und 4, § 26 Abs. 3, § 27 Abs. 1, 2 und 3 und § 30 in der Fassung des Gesetzes LGBl. Nr. 18/2011 treten mit 1. März 2011 in Kraft; gleichzeitig tritt § 13 Abs. 3 zweiter Satz außer Kraft. § 13 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 18/2011 ist erstmals auf die Mitglieder jener Ausschüsse (Landespersonalausschuss, Dienststellenausschüsse) sowie auf jene Vertrauenspersonen anzuwenden, die im Jahr 2011 gewählt werden. Auf Verfahren, die am 1. März 2011 bei der Aufsichtsbehörde, beim Verwaltungsgerichtshof oder beim Verfassungsgerichtshof anhängig sind, ist § 30 in der bis zum Ablauf des 28. Februar 2011 geltenden Fassung anzuwenden.
 (4) § 18 Abs. 2 und 13, § 19 Abs. 6, § 25 Abs. 4 und § 31 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (5) § 28 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 75/2018 tritt mit 1. März 2011 in Kraft. § 28 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 75/2018 ist erstmals auf jene Vertrauenspersonen anzuwenden, die im Jahr 2011 gewählt wurden.
+(6) § 13 Abs. 5 und § 31a in der Fassung des Gesetzes LGBl. Nr. 16/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.

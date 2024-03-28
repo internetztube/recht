@@ -540,8 +540,15 @@ Soweit in diesem Gesetz auf andere Gesetze verwiesen wird und nicht ausdrücklic
 - 3. Hausbesorgergesetz, BGBl. Nr. 16/1970, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 833/1992,
 - 4. Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, in der für die Gemeindevertragsbediensteten jeweils geltenden Fassung.
 
+## § 40a
+<!-- {"label":"§ 40a","id":"LBG40026312","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
+
+**§ 40a**
+**Umsetzungshinweis**
+Mit diesem Gesetz wird die Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1, umgesetzt.
+
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40020044","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
+<!-- {"label":"§ 41","id":"LBG40026311","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
 
 **§ 41**
 **Wirksamkeitsbeginn**
@@ -549,6 +556,7 @@ Soweit in diesem Gesetz auf andere Gesetze verwiesen wird und nicht ausdrücklic
 (2) Verordnungen auf Grund dieses Gesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft gesetzt werden.
 (3) § 19 Abs. 2 und 12, § 25 Abs. 7 und § 30 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (4) § 29 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 40/2018 tritt mit 25. Mai 2018 in Kraft.
+(5) § 40a in der Fassung des Gesetzes LGBl. Nr. 16/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40003174","since":"2002-11-01","amended_by":"LGBl. Nr. 102/2002"} -->

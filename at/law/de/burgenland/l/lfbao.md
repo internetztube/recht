@@ -715,7 +715,7 @@ Wer eine in diesem Gesetz vorgesehene Berufsbezeichnung unbefugt führt, begeht,
 Ansuchen, Bestätigungen, Bescheide oder Zeugnisse auf Grund dieses Gesetzes oder der hiezu erlassenen Verordnung sind von der Entrichtung von Landesverwaltungsabgaben befreit.
 
 ## § 32a
-<!-- {"label":"§ 32a","id":"LBG40017561","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
+<!-- {"label":"§ 32a","id":"LBG40026313","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
 
 **§ 32a**
 **Verweise**
@@ -730,11 +730,12 @@ Ansuchen, Bestätigungen, Bescheide oder Zeugnisse auf Grund dieses Gesetzes ode
 - 1. Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22;
 - 2. Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, ABl. Nr. L 158 vom 30.04.2004 S. 77;
 - 3. Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44;
-- 4. Richtlinie 2009/50/EG über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung, ABl. Nr. L 155 vom 18.06.2009 S. 17;
+- 4. (Anm.: entfallen mit LGBl. Nr. 16/2024)
 - 5. Richtlinie 2011/51/EU zur Änderung der Richtlinie 2003/109/EG zur Erweiterung ihres Anwendungsbereichs auf Personen, die internationalen Schutz genießen, ABl. Nr. L 123 vom 19.05.2011 S. 1;
 - 6. Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen mit Anspruch auf internationalen Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes über ein einheitliches Verfahren, ABl. Nr. L 337 vom 20.12.2011 S. 9;
 - 7. Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1;
-- 8. Richtlinie 2013/25/EU zur Anpassung bestimmter Richtlinien im Bereich des Niederlassungsrechts und des freien Dienstleistungsverkehrs aufgrund des Beitritts der Republik Kroatien, ABl. Nr. L 158 vom 10.06.2013 S. 368.
+- 8. Richtlinie 2013/25/EU zur Anpassung bestimmter Richtlinien im Bereich des Niederlassungsrechts und des freien Dienstleistungsverkehrs aufgrund des Beitritts der Republik Kroatien, ABl. Nr. L 158 vom 10.06.2013 S. 368;
+- 9. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1.
 
 ## § 32b
 <!-- {"label":"§ 32b","id":"LBG40020356","since":"2018-11-30","amended_by":"LGBl. Nr. 63/2018"} -->
@@ -758,7 +759,7 @@ Ansuchen, Bestätigungen, Bescheide oder Zeugnisse auf Grund dieses Gesetzes ode
 (7) Personen, die ab dem Schuljahr 2011/2012 die Berufsbezeichnung „Meisterin der ländlichen Hauswirtschaft“ oder „Meister der ländlichen Hauswirtschaft“ erworben haben, haben die Berufsbezeichnung „Meisterin ländliches Betriebs- und Haushaltsmanagement“ oder „Meister ländliches Betriebs- und Haushaltsmanagement“ zu führen.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"LBG40020245","since":"2018-10-02","amended_by":"LGBl. Nr. 51/2018"} -->
+<!-- {"label":"§ 33a","id":"LBG40026314","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
 
 **§ 33a**
 **Umsetzungshinweise**
@@ -766,7 +767,7 @@ Mit diesem Gesetz werden folgende Richtlinien umgesetzt:
 - 1. Richtlinie 2005/36/EG;
 - 2. Richtlinie 2004/38/EG;
 - 3. Richtlinie 2003/109/EG;
-- 4. Richtlinie 2009/50/EG;
+- 4. (Anm.: entfallen mit LGBl. Nr. 16/2024)
 - 5. Richtlinie 2011/51/EU;
 - 6. Richtlinie 2011/95/EU;
 - 7. Richtlinie 2011/98/EU;
@@ -774,10 +775,11 @@ Mit diesem Gesetz werden folgende Richtlinien umgesetzt:
 - 9. Richtlinie 2013/55/EU;
 - 10. Richtlinie 2014/36/EU;
 - 11. Richtlinie 2014/66/EU;
-- 12. Richtlinie 2016/801/EU.
+- 12. Richtlinie 2016/801/EU;
+- 13. Richtlinie 2021/1883/EU.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40023629","since":"2021-05-15","amended_by":"LGBl. Nr. 31/2021"} -->
+<!-- {"label":"§ 34","id":"LBG40026315","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
 
 **§ 34**
 **Inkrafttreten, Außerkrafttreten**
@@ -788,3 +790,4 @@ Mit diesem Gesetz werden folgende Richtlinien umgesetzt:
 (5) § 33a in der Fassung des Gesetzes LGBl. Nr. 51/2018 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (6) Die Änderung des Inhaltsverzeichnisses und § 32b in der Fassung des Gesetzes LGBl. Nr. 63/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (7) § 30a Abs. 4 und 12 in der Fassung des Gesetzes LGBl. Nr. 31/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(8) § 32a Abs. 2 und § 33a in der Fassung des Gesetzes LGBl. Nr. 16/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
