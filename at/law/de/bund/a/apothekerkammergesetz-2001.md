@@ -23,7 +23,7 @@ language_status: "official"
 (3) Die Apothekerkammer ist berechtigt, das Bundeswappen mit der Aufschrift „Österreichische Apothekerkammer“ zu führen. Die Landesgeschäftsstellen haben in der Aufschrift auf ihren Wirkungsbereich hinzuweisen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40235266","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40260667","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Eigener Wirkungsbereich**
 § 2. (1) Die Apothekerkammer ist berufen, die gemeinsamen beruflichen, wirtschaftlichen und sozialen Belange der selbständigen und angestellten Apotheker wahrzunehmen und zu fördern, die Berufsausübung näher zu regeln, das Standesansehen zu wahren und die Berufspflichten zu überwachen.
@@ -49,8 +49,9 @@ language_status: "official"
 - 6. nähere Vorschriften über die Wahrung des Standesansehens (Disziplinarordnung)
 - 7. Fortbildungsrichtlinien,
 - 8. Weiterbildungsordnung,
-- 9. Leitlinien zur Qualitätssicherung und
-- 10. nähere Vorschriften über die Einrichtung der Schlichtungskommission und das Verfahren vor der Schlichtungskommission.
+- 9. Leitlinien zur Qualitätssicherung,
+- 10. nähere Vorschriften über die Einrichtung der Schlichtungskommission und das Verfahren vor der Schlichtungskommission und
+- 11. Empfehlungen über die angemessene Honorierung pharmazeutischer Leistungen.
 (4) Zur Vertretung der Interessen des Apothekerberufs hat die Österreichische Apothekerkammer insbesondere folgende Aufgaben wahrzunehmen:
 - 1. Stellungnahmen zu Gesetzes- und Verordnungsentwürfen abzugeben,
 - 2. den Behörden Berichte, Gutachten und Vorschläge betreffend das Gesundheitswesen, insbesondere die Arzneimittelversorgung und den Arzneimittelverkehr, die Ausbildung und Fortbildung der Apotheker, die Errichtung von Apotheken sowie die sonstigen das Apothekenwesen und die Pharmazie betreffenden Maßnahmen zu erstatten, sowie rechtliche Maßnahmen anzuregen,
@@ -65,11 +66,12 @@ language_status: "official"
 - 11. Informationen und Dokumentationen über Arzneimittel und sonstige in Apotheken zu führende Waren, insbesondere hinsichtlich Artikelbezeichnung und -nummer, Hersteller beziehungsweise Depositeurfirma, Zulassungsnummer, Zusammensetzung, Inhaltsmenge, Darreichungsform, Anwendungsart, Stärke, Dosierung, Charge, Ablaufdatum und sonstigen Verwendungs- beziehungsweise Warnhinweisen, Wirkung, Neben-, Gegen- und Wechselwirkungen, Abgabebestimmungen jeder Art, Preisen und Synonyma zu erstellen oder erstellen zu lassen und zu verwenden,
 - 12. Verzeichnisse über alle Apotheken, Mitglieder der Apothekerkammer sowie grenzüberschreitende Dienstleistungserbringer gemäß § 3g Apothekengesetz zu führen und dauerhaft zu speichern,
 - 13. bei der Beaufsichtigung der Apotheken mitzuwirken,
-- 14. Verfahren auf Grund des § 14 des Bundesgesetzes gegen den unlauteren Wettbewerb, BGBl. Nr. 448/1984, zu führen und
-- 15. gemäß § 85a des Arzneimittelgesetzes, BGBl. Nr. 185/1983, auf Unterlassung zu klagen.
+- 14. Verfahren auf Grund des § 14 des Bundesgesetzes gegen den unlauteren Wettbewerb, BGBl. Nr. 448/1984, zu führen,
+- 15. gemäß § 85a des Arzneimittelgesetzes, BGBl. Nr. 185/1983, auf Unterlassung zu klagen und
+- 16. die Führung sowie Veröffentlichung einer Liste von Konzessionsinhabern gemäß § 9 Abs. 3 des Apothekengesetzes, RGBl. Nr. 5/1907.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40243893","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
+<!-- {"label":"§ 2a","id":"NOR40260668","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Übertragener Wirkungsbereich**
 § 2a. (1) Im übertragenen Wirkungsbereich hat die Apothekerkammer folgende Aufgaben wahrzunehmen:
@@ -77,12 +79,12 @@ language_status: "official"
 - 1a. die Bewilligung der Ausbildung eines zweiten Aspiranten, gemäß § 4 Abs. 3a der Pharmazeutischen Fachkräfteverordnung,
 - 1b. die Genehmigung der fachlichen Ausbildung der Apotheker im Halbdienst gemäß § 5 Abs. 2 der Pharmazeutischen Fachkräfteverordnung,
 - 1c. die Genehmigung der Unterbrechung der fachlichen Ausbildung der Apotheker gemäß § 5 Abs. 6 der Pharmazeutischen Fachkräfteverordnung,
-- 1d. die Anrechnung von in einem anderen Mitgliedstaat des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft oder in einem Drittland absolvierter Berufspraktika auf die einjährige fachliche Ausbildung für den Apothekerberuf gemäß § 3a Abs. 1a Apothekengesetz und § 5 Abs. 8 Pharmazeutische Fachkräfteverordnung, BGBl. Nr. 40/1930,
+- 1d. die Anrechnung von in einem anderen Mitgliedstaat des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft oder in einem Drittland absolvierter Berufspraktika auf die einjährige fachliche Ausbildung für den Apothekerberuf gemäß § 3a Abs. 3 Apothekengesetz und § 5 Abs. 8 Pharmazeutische Fachkräfteverordnung, BGBl. Nr. 40/1930,
 - 1e. die Untersagung einer erwerbsmäßigen weiteren Beschäftigung während der einjährigen fachlichen Ausbildung gemäß § 6 Abs. 2 Pharmazeutische Fachkräfteverordnung,
 - 1f. die Verweigerung der Bescheinigung des Zeugnisses über die in der Apotheke zugebrachte Ausbildungszeit eines Aspiranten gemäß § 7 Abs. 2 Pharmazeutische Fachkräfteverordnung,
 - 1g. die Abweisung eines Antrages auf Zulassung zur Ablegung der Fachprüfung für den Apothekerberuf gemäß § 9 Abs. 2 Pharmazeutische Fachkräfteverordnung,
 - 2. die Ausstellung der Apothekerausweise gemäß § 3e Abs. 1 Apothekengesetz, RGBl. Nr. 5/1907,
-- 3. die Verleihung des Staatlichen Apothekerdiploms gemäß § 3a Abs. 2 Apothekengesetz,
+- 3. die Verleihung des Staatlichen Apothekerdiploms gemäß § 3a Abs. 5 Apothekengesetz,
 - 4. die Erteilung der allgemeinen Berufsberechtigung gemäß § 3b Abs. 4 Apothekengesetz,
 - 5. die Anerkennung von ausländischen Ausbildungsnachweisen gemäß § 3c und § 3i Apothekengesetz,
 - 6. die Aberkennung der allgemeinen Berufsberechtigung gemäß § 3d Abs. 1 oder 1a Apothekengesetz,
@@ -90,11 +92,11 @@ language_status: "official"
 - 6b. die Erteilung und Entgegennahme von Auskünften gemäß Artikel 56a der Richtlinie 2005/36/EG in der jeweils geltenden Fassung,
 - 6c. die Organisation und Durchführung der Eignungsprüfung gemäß § 3g Abs. 10 Apothekengesetz,
 - 6d. die Aufgaben im Zusammenhang mit dem Nachweis der Berufshaftpflichtversicherung der Apotheken gemäß § 4a Apothekengesetz,
-- 7. die Erteilung der Konzession zum Betrieb einer bestehenden öffentlichen Apotheke gemäß § 51 Abs. 4 Apothekengesetz,
+- 7. die Erteilung der Konzession zum Betrieb einer bestehenden öffentlichen Apotheke gemäß § 51 Abs. 1 zweiter Satz Apothekengesetz,
 - 8. die Erteilung der Bewilligung zum Betrieb einer bestehenden Filialapotheke gemäß §§ 24, 53 iVm § 51 Apothekengesetz,
 - 9. die Genehmigung von Gesellschaftsverträgen sowie deren Änderungen gemäß § 12 Abs. 4 Apothekengesetz,
 - 10. die allenfalls erforderliche Nachprüfung von bestehenden Gesellschaftsverträgen und bei Nichtentsprechen die Antragstellung auf Zurücknahme der Konzession durch die Bezirksverwaltungsbehörde gemäß § 12 Abs. 5 Apothekengesetz,
-- 11. die Bewilligung der Verlegung einer öffentlichen Apotheke, Filialapotheke gemäß § 24 Abs. 7 Apothekengesetz oder Anstaltsapotheke gemäß § 38 Apothekengesetz innerhalb des festgesetzten Standortes gemäß § 14 Abs. 1 Apothekengesetz,
+- 11. die Bewilligung der Verlegung einer öffentlichen Apotheke oder Filialapotheke gemäß § 24 Abs. 7 Apothekengesetz innerhalb des festgesetzten Standortes gemäß § 14 Abs. 1 Apothekengesetz,
 - 12. die Genehmigung von Pachtverträgen sowie deren Änderungen, Genehmigung des Pächters, allfällige Nachprüfung von bestehenden Pachtverträgen und Zurücknahme der Genehmigung gemäß § 17 Abs. 3 und 4 Apothekengesetz,
 - 13. die Genehmigung der Abstandnahme von der Verpachtungspflicht gemäß § 17 Abs. 6 Apothekengesetz,
 - 14. die Genehmigung des verantwortlichen Leiters einer öffentlichen Apotheke gemäß § 17a Apothekengesetz oder des stellvertretenden Leiters einer öffentlichen Apotheke gemäß § 17b Apothekengesetz,
@@ -149,7 +151,7 @@ language_status: "official"
 (6) Hinsichtlich der Verarbeitung personenbezogener Daten im Rahmen des Wahl- und Disziplinarverfahrens sind die Pflichten und Rechte gemäß Art. 13, 14, 18 und 21 der Datenschutz-Grundverordnung ausgeschlossen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40235267","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
+<!-- {"label":"§ 7","id":"NOR40260669","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Mitglieder**
 § 7. (1) Die Apothekerkammer gliedert sich in die Abteilung der selbständigen Apotheker und in die Abteilung der angestellten Apotheker.
@@ -157,7 +159,7 @@ language_status: "official"
 - 1. alle physischen und juristischen Personen, die nach den Bestimmungen des Apothekengesetzes, RGBl. Nr. 5/1907, die Berechtigung zum Betrieb einer öffentlichen Apotheke oder Anstaltsapotheke besitzen und diese Berechtigung auch ausüben;
 - 2. Miteigentümer von öffentlichen Apotheken, die in ihrer Apotheke als pharmazeutische Fachkräfte tätig sind;
 - 3. die Pächter im Falle der Verpachtung einer öffentlichen Apotheke an Stelle der Betriebsrechtsinhaber und Miteigentümer.
-(3) Wird die Apotheke gemäß § 17 Abs. 2 Z 4 Apothekengesetz verpachtet, bleibt ein Verpächter für die Dauer der Verpachtung entgegen Abs. 2 Z 3 zusätzlich zum Pächter Mitglied in der Abteilung der selbständigen Apotheker. Ist ein sonstiges Mitglied aus der Abteilung der selbständigen Apotheker wegen Ausübung einer Funktion in der Österreichischen Apothekerkammer oder der Pharmazeutischen Gehaltskasse für Österreich oder auf Grund eines öffentlichen Mandates an der Ausübung des Apothekerberufes verhindert, bleibt dieses entgegen Abs. 2 Z 2 für die Dauer dieser Funktion Mitglied in der Abteilung der selbständigen Apotheker.
+(3) Wird die Apotheke gemäß § 17 Abs. 2 Z 2 Apothekengesetz verpachtet, bleibt ein Verpächter für die Dauer der Verpachtung entgegen Abs. 2 Z 3 zusätzlich zum Pächter Mitglied in der Abteilung der selbständigen Apotheker. Ist ein sonstiges Mitglied aus der Abteilung der selbständigen Apotheker wegen Ausübung einer Funktion in der Österreichischen Apothekerkammer oder der Pharmazeutischen Gehaltskasse für Österreich oder auf Grund eines öffentlichen Mandates an der Ausübung des Apothekerberufes verhindert, bleibt dieses entgegen Abs. 2 Z 2 für die Dauer dieser Funktion Mitglied in der Abteilung der selbständigen Apotheker.
 (4) Mitglieder in der Abteilung der angestellten Apotheker sind
 - 1. die in öffentlichen oder Anstaltsapotheken tätigen Apotheker oder Personen, die die fachliche Ausbildung für den Apothekerberuf in Apotheken absolvieren (Aspiranten), soweit für diese nicht die Voraussetzungen für die Mitgliedschaft in der Abteilung der selbständigen Apotheker gemäß Abs. 2 gegeben sind,
 - 2. Apotheker, die auf Grund eines Arbeitsvertrages zu einer öffentlichen Apotheke oder zum Rechtsträger einer Anstaltsapotheke im Auftrag dieser Apotheke in einer Krankenanstalt oder einer vergleichbaren Pflegeeinrichtung als Apotheker tätig sind,
@@ -289,7 +291,7 @@ language_status: "official"
 (3) Der Obmann des Abteilungsausschusses leitet die Sitzung, im Falle seiner Verhinderung der Obmannstellvertreter. Beschlüsse werden mit einfacher Mehrheit, hinsichtlich der Abwahl der Obmänner und Obmannstellvertreter sowie der Abwahl von Mitgliedern des Kontrollausschusses mit Zweidrittelmehrheit gefasst.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40023333","since":"2001-09-01"} -->
+<!-- {"label":"§ 14","id":"NOR40260670","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Präsidium**
 § 14. (1) Das Präsidium besteht aus dem Präsidenten, den Vizepräsidenten und den Obmannstellvertretern der beiden Abteilungsausschüsse.
@@ -299,8 +301,9 @@ language_status: "official"
 - 3. die Vorbereitung der Beratungen und der Beschlussfassungen im Kammervorstand,
 - 4. die Besorgung aller sonstigen Aufgaben der Apothekerkammer, sofern diese nicht ausdrücklich einem anderen Organ zugewiesen wurden,
 - 5. die Einsetzung von ad hoc Arbeitsgruppen und Bestellung von Mitgliedern,
-- 6. die Beschlussfassung in dringenden Angelegenheiten, die in die Zuständigkeit des Kammervorstandes fallen, wenn der Kammervorstand nicht rechtzeitig einberufen werden kann oder Fristversäumnis droht, und
-- 7. die Entscheidung in Angelegenheiten, in denen in einer Landesgeschäftsstelle ein Einvernehmen nicht zustande gekommen ist (§ 17 Abs. 4).
+- 6. die Beschlussfassung in dringenden Angelegenheiten, die in die Zuständigkeit des Kammervorstandes fallen, wenn der Kammervorstand nicht rechtzeitig einberufen werden kann oder Fristversäumnis droht,
+- 7. die Entscheidung in Angelegenheiten, in denen in einer Landesgeschäftsstelle ein Einvernehmen nicht zustande gekommen ist (§ 17 Abs. 4) und
+- 8. die Besorgung der Geschäfte einer Landesgeschäftsstelle, wenn beim Präsidenten oder Vizepräsidenten der örtlich zuständigen Landesgeschäftsstelle Gründe vorliegen, die die Unbefangenheit in Zweifel stellen.
 (3) Das Präsidium hat nach Bedarf zur Erledigung der ihm obliegenden Angelegenheiten, mindestens aber einmal monatlich zu tagen. Den Vorsitz führt der Präsident, im Falle seiner Verhinderung der erste Vizepräsident. Der Präsident nimmt an den Abstimmungen nicht teil; er hat beratende Stimme und das Recht der Aussetzung eines Beschlusses gemäß § 15 Abs. 2 Z 8. Der Kammeramtsdirektor nimmt an den Sitzungen des Präsidiums mit beratender Stimme teil.
 (4) Ein Mitglied kann bei seiner Verhinderung das andere Präsidiumsmitglied aus der Abteilung, der das verhinderte Mitglied angehört, bevollmächtigen.
 (5) Beschlüsse werden mit einfacher Mehrheit gefasst. Entscheidungen gemäß Abs. 2 Z 6 sind dem Kammervorstand nachträglich zur Kenntnis zu bringen.
@@ -336,16 +339,18 @@ language_status: "official"
 (4) Den Obmännern können durch Beschluss des Kammervorstandes Aufgaben zur ständigen Wahrnehmung übertragen werden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40150113","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 17","id":"NOR40260671","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Landesgeschäftsstellen**
 § 17. (1) Eine Landesgeschäftsstelle der Apothekerkammer setzt sich aus dem Präsidenten der Landesgeschäftsstelle, dessen Stellvertreter (Vizepräsident der Landesgeschäftsstelle) und den aus dem Bereich der Landesgeschäftsstelle gewählten Mitgliedern des Kammervorstandes zusammen.
 (2) Den Landesgeschäftsstellen obliegt die Besorgung der Geschäfte der Apothekerkammer von regionaler Bedeutung; insbesondere
 - 1. die Besorgung der Geschäfte, die sich aus den Beziehungen einer Apotheke im örtlichen Wirkungsbereich der Landesgeschäftsstelle zu den zuständigen Behörden ergeben,
-- 2. die Erstattung von Vorschlägen und Gutachten betreffend die Errichtung und den Betrieb von Apotheken einschließlich der Beschäftigung von Apothekern sowie die Bestellung von verantwortlichen Leitern,
-- 3. die Mitwirkung bei Apothekenbetriebsüberprüfungen,
-- 4. die örtlichen Vorkehrungen im Rahmen der Ausbildung zum Apothekerberuf,
-- 5. die Evidenthaltung der in ihrem Wirkungskreis tätigen Mitglieder.
+- 2. die Erstattung von Vorschlägen und Gutachten betreffend die Errichtung und den Betrieb von Apotheken einschließlich der Beschäftigung von Apothekern, sofern nicht Gründe vorliegen, die ihre Unbefangenheit in Zweifel stellen,
+- 3. die Entgegennahme der Namhaftmachung der Bestellung eines stellvertretenden Leiters bei vorübergehender Verhinderung des Konzessionsinhabers, Pächters oder verantwortlichen Leiters gemäß § 17b Abs. 1 und 2 Apothekengesetz und gemäß § 38 Apothekengesetz in Verbindung mit § 17b Abs. 1 und 2 Apothekengesetz,
+- 4. die Wahrnehmung von Anhörungsrechten bei der Bestellung eines verantwortlichen Leiters gemäß §§ 17b Abs. 3, 18, 19a Abs. 2, 20 Abs. 1 und 20a Abs. 2 Apothekengesetz,
+- 5. die Mitwirkung bei Apothekenbetriebsüberprüfungen,
+- 6. die örtlichen Vorkehrungen im Rahmen der Ausbildung zum Apothekerberuf,
+- 7. die Evidenthaltung der in ihrem Wirkungskreis tätigen Mitglieder.
 (3) Die Leiter der Landesgeschäftsstellen haben über Vorfälle, die zur disziplinären Verfolgung Anlass geben können, dem Disziplinaranwalt zu berichten (§ 44).
 (4) Die Geschäfte einer Landesgeschäftsstelle werden jeweils vom Landesgeschäftsstellenleiter im Einvernehmen mit seinem Stellvertreter besorgt. Kommt zwischen dem Landesgeschäftsstellenleiter und seinem Stellvertreter über einen Gegenstand ein Einvernehmen nicht zustande, so ist ohne Verzug die Entscheidung des Präsidiums der Apothekerkammer einzuholen.
 (5) Der Leiter einer Landesgeschäftsstelle ist berechtigt, während seiner Funktionsausübung den Titel „Präsident der Landesgeschäftsstelle der Österreichischen Apothekerkammer“ zu führen, sein Stellvertreter den Titel „Vizepräsident der Landesgeschäftsstelle der Österreichischen Apothekerkammer“.
@@ -887,7 +892,7 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 (2) Beschlüsse der Organe der Apothekerkammer, mit Ausnahme der Beschlüsse des Disziplinarrates, die gegen bestehende Vorschriften verstoßen, sind vom Bundesminister für Gesundheit aufzuheben. Die Apothekerkammer hat auf Verlangen der Aufsichtsbehörde die von ihr bezeichneten Beschlüsse vorzulegen. Gegen Bescheide des Bundesministers für Gesundheit steht der Österreichischen Apothekerkammer das Recht der Beschwerde an das Verwaltungsgericht des Landes zu.
 
 ## § 79c
-<!-- {"label":"§ 79c","id":"NOR40235285","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
+<!-- {"label":"§ 79c","id":"NOR40260672","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Rechtsakte im eigenen Wirkungsbereich**
 § 79c. (1) Die Apothekerkammer hat
@@ -904,12 +909,11 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 - 10. den Jahresvoranschlag und den Rechnungsabschluss und (Anm. 1)
 - 11. die Schlichtungsordnung.
 nach Beschlussfassung der Aufsichtsbehörde vorzulegen.
-(2) Der Bundesminister für Gesundheit hat die Akte gemäß Abs. 1 Z 1 bis 9 innerhalb von vier Monaten nach Vorlage aufzuheben, wenn sie den Bestimmungen dieses Bundesgesetzes oder sonstigen Rechtsvorschriften widersprechen.
-(3) Der Bundesminister für Gesundheit hat den Jahresvoranschlag und den Rechnungsabschluss gemäß Abs. 1 Z 10 innerhalb von vier Monaten nach Vorlage zu genehmigen, bzw. die Genehmigung zu versagen, wenn sie den Bestimmungen dieses Bundesgesetzes oder sonstigen Rechtsvorschriften widersprechen.
-(4) Der Präsident der Apothekerkammer kann einen in Aussicht genommenen Beschluss eines Rechtsaktes gemäß Abs. 1 Z 1 bis 9 vor der Beschlussfassung der Aufsichtsbehörde zur Prüfung vorlegen. Die Aufsichtsbehörde kann den in Aussicht genommenen Beschluss zur Verbesserung zurückstellen, insbesondere wenn dieser gesetzlichen Vorschriften widerspricht.
-(5) Die beschlossenen Rechtsakte gemäß Abs. 1 sind unter Hinweis auf die Beschlussfassung allgemein zugänglich unter Angabe des Zeitpunktes der Verlautbarung im Volltext auf der Website der Österreichischen Apothekerkammer kundzumachen und treten, soweit sie keinen späteren Inkrafttretenszeitpunkt vorsehen, nach Ablauf des Tags der Kundmachung in Kraft. Zusätzlich zu der Verlautbarung im Internet kann auch eine Veröffentlichung in der „Österreichischen Apotheker-Zeitung“ erfolgen. Eine Aufhebung gemäß Abs. 2 ist ebenfalls allgemein zugänglich unter Angabe des Zeitpunktes der Verlautbarung auf der Website der Österreichischen Apothekerkammer kundzumachen.
-(6) Die Umlagenordnung gemäß Abs. 1 Z 4 wird mit 1. Jänner des Kalenderjahres, für welches die Umlagenordnung erlassen bzw. die Umlage festgesetzt wurde, wirksam, soweit sie bis spätestens 30. Juni des betroffenen Kalenderjahres kundgemacht wurde.
-(7) Die Bestellung des Disziplinaranwaltes und seines Stellvertreters bedarf der Genehmigung des Bundesministers für Gesundheit. Die Genehmigung ist zu erteilen, wenn die Bestellung diesem Bundesgesetz nicht widerspricht.
+(2) Der Bundesminister für Gesundheit hat die Akte gemäß Abs. 1 Z 1 bis 10 innerhalb von vier Monaten nach Vorlage aufzuheben, wenn sie den Bestimmungen dieses Bundesgesetzes oder sonstigen Rechtsvorschriften widersprechen.
+(3) Der Präsident der Apothekerkammer kann einen in Aussicht genommenen Beschluss eines Rechtsaktes gemäß Abs. 1 Z 1 bis 9 vor der Beschlussfassung der Aufsichtsbehörde zur Prüfung vorlegen. Die Aufsichtsbehörde kann den in Aussicht genommenen Beschluss zur Verbesserung zurückstellen, insbesondere wenn dieser gesetzlichen Vorschriften widerspricht.
+(4) Die beschlossenen Rechtsakte gemäß Abs. 1 sind unter Hinweis auf die Beschlussfassung allgemein zugänglich unter Angabe des Zeitpunktes der Verlautbarung im Volltext auf der Website der Österreichischen Apothekerkammer kundzumachen und treten, soweit sie keinen späteren Inkrafttretenszeitpunkt vorsehen, nach Ablauf des Tags der Kundmachung in Kraft. Zusätzlich zu der Verlautbarung im Internet kann auch eine Veröffentlichung in der „Österreichischen Apotheker-Zeitung“ erfolgen. Eine Aufhebung gemäß Abs. 2 ist ebenfalls allgemein zugänglich unter Angabe des Zeitpunktes der Verlautbarung auf der Website der Österreichischen Apothekerkammer kundzumachen.
+(5) Die Umlagenordnung gemäß Abs. 1 Z 4 wird mit 1. Jänner des Kalenderjahres, für welches die Umlagenordnung erlassen bzw. die Umlage festgesetzt wurde, wirksam, soweit sie bis spätestens 30. Juni des betroffenen Kalenderjahres kundgemacht wurde.
+(6) Die Bestellung des Disziplinaranwaltes und seines Stellvertreters bedarf der Genehmigung des Bundesministers für Gesundheit. Die Genehmigung ist zu erteilen, wenn die Bestellung diesem Bundesgesetz nicht widerspricht.
 (__________________
 Anm. 1: Art. 1 Z 27 der Novelle BGBl. I Nr. 128/2021 lautet: „In § 79c Abs. 1 wird … der Punkt am Ende von Z 10 durch das Wort „und“ ersetzt …“. Da der Punkt am Ende der Z 10 fehlt, wurde das Wort „und“ angefügt.)
 
@@ -930,7 +934,7 @@ Im Fall der Z 4 hat der Bundesminister für Gesundheit einen Regierungskommissä
 § 80. Der Schriftwechsel der Apothekerkammer sowie ihrer Organe mit öffentlichen Behörden und Ämtern ist von den Stempel- und Rechtsgebühren befreit.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40243894","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
+<!-- {"label":"§ 81","id":"NOR40260673","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **8. Abschnitt**
 **Schluss- und Übergangsbestimmungen**
@@ -960,6 +964,7 @@ Im Fall der Z 4 hat der Bundesminister für Gesundheit einen Regierungskommissä
 (20) Die laufende Funktionsperiode der nach diesem Bundesgesetz zum Zeitpunkt der Kundmachung der Änderungen dieses Bundesgesetzes durch BGBl. I Nr. 128/2021 gewählten Organe gemäß § 9 Abs. 1 Z 1 bis 10 verkürzt sich und endet mit Ablauf des 31. März 2022. Die darauf folgende Funktionsperiode der nach diesem Bundesgesetz gewählten Organe gemäß § 9 Abs. 1 Z 1 bis 10 beginnt mit 1. April 2022.
 (21) § 2 Abs. 3 und 4, § 7 Abs. 4, § 9 Abs. 1, § 10 Abs. 5, § 12 Abs. 4, § 13 Abs. 2, § 18a samt Überschrift, § 29 Abs. 3, § 31 Abs. 1, § 34 Abs. 1, § 35 Abs. 1, § 37 Abs. 1, § 42 Abs. 2a und 3, § 47 samt Überschrift, § 48 Abs. 1, § 49 Abs. 2, § 52 Abs. 3 und 4, § 71 Abs. 1 und 2, § 72 Abs. 2 und 3, § 79a Abs. 3 sowie § 79c Abs. 1 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (22) § 2a Abs. 1 Z 5 sowie § 7b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(23) § 2 Abs. 3 Z 9 bis 11, § 2 Abs. 4 Z 14 bis 16, § 2a Abs. 1 Z 1d, 3, 7 und 11, § 7 Abs. 3, § 14 Abs. 2 Z 6 bis 8, § 17 Abs. 2 Z 2 bis 7 und § 79c Abs. 2 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40192347","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
