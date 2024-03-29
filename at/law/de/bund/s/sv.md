@@ -605,7 +605,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (2) Erzeuger und Arzneimittelgroßhändler, denen für das Jahr 1997 eine Bewilligung gemäß § 2 der Suchtgiftverordnung, BGBl. Nr. 390/1979, erteilt worden ist, haben dem Bundesministerium für Arbeit, Gesundheit und Soziales bis 31. Jänner 1998 in dreifacher Ausfertigung Nachweisungen über den Verkehr mit Suchtgift sowie die Erzeugung, Verarbeitung oder Umwandlung von Suchtgift im Jahr 1997 gemäß § 6 der Verordnung BGBl. Nr. 390/1979 vorzulegen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40260180","since":"2024-02-01","amended_by":"BGBl. II Nr. 30/2024"} -->
+<!-- {"label":"§ 35","id":"NOR40261152","since":"2024-03-29","amended_by":"BGBl. II Nr. 90/2024"} -->
 
 § 35. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung BGBl. Nr. 390/1979, zuletzt geändert durch die Verordnung BGBl. II Nr. 177/1997, außer Kraft.
@@ -630,9 +630,10 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (21) § 21 Abs. 2a und § 23e Abs. 7 in der Fassung der Verordnung BGBl. II Nr. 209/2023 treten mit 1. Juli 2023 in Kraft. § 21 Abs. 2a und § 23e Abs. 7 zweiter und dritter Satz treten mit Ablauf des 31. Dezember 2024 außer Kraft.
 (22) § 7 Abs. 2e, § 8 Abs. 5, § 9 Abs. 1, § 17 Abs. 1 und § 19 Abs. 1 Z 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 440/2023 treten mit 1. Jänner 2024 in Kraft.
 (23) Die §§ 8 Abs. 4, 10a Abs. 1 Z 5, 12, 17 Abs. 1 und 2 sowie 19 Abs. 1 Z 2 in der Fassung der Verordnung BGBl. II Nr. 30/2024 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(24) Die Anhänge I.1.b. und IV.1. in der Fassung der Verordnung BGBl. II Nr. 90/2024 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40250735","since":"2023-01-28","amended_by":"BGBl. II Nr. 23/2023"} -->
+<!-- {"label":"Anl. 1","id":"NOR40261153","since":"2024-03-29","amended_by":"BGBl. II Nr. 90/2024"} -->
 
 **Anhang I**
 **I.1. Stoffe und Zubereitungen gemäß § 2 Abs. 1 Suchtmittelgesetz:**
@@ -701,10 +702,11 @@ Dioxaphetylbutyrat
 Diphenoxylat
 Dipipanon
 Drotebanol
-Ecgonin, seine Ester und Derivate, die in Ecgonin und Cocain
-gewandelt werden können
+Ecgonin, seine Ester und Derivate, die in Ecgonin und Cocain gewandelt werden können
+Etazen
 Ethylmethylthiambuten
 Etonitazen
+Etonitazepyn
 Etorphin
 Etoxeridin
 Fentanyl
@@ -728,6 +730,7 @@ Levorphanol
 Metazocin
 Methadon
 Methadon-Zwischenprodukt
+2-Methyl-AP-237
 Methyldesorphin
 Methyldihydromorphin
 3-Methylfentanyl
@@ -769,6 +772,7 @@ Piminodin
 Piritramid
 Proheptazin
 Properidin
+Protonitazen
 Racemethorphan
 Racemoramid
 Racemorphan
@@ -840,13 +844,14 @@ Zubereitungen von Difenoxin, wenn diese je Einzeldosis nicht mehr als 0,5 mg Dif
 Zubereitungen von Diphenoxylat, wenn diese je Einzeldosis nicht mehr als 2,5 mg Diphenoxylat (berechnet als Base) und mindestens 1 Prozent dieser Menge Atropinsulfat enthalten
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40250736","since":"2023-01-28","amended_by":"BGBl. II Nr. 23/2023"} -->
+<!-- {"label":"Anl. 4","id":"NOR40261154","since":"2024-03-29","amended_by":"BGBl. II Nr. 90/2024"} -->
 
 **Anhang IV**
 **IV.1. Stoffe und Zubereitungen des Anhangs II des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 2 Abs. 2 Suchtmittelgesetz):**
 AB-CHMINACA
 AB-FUBINACA
 AB-PINACA
+ADB-BUTINACA
 ADB-FUBINACA
 AM-2201
 Amphetamin
@@ -890,7 +895,8 @@ Paramethyl-4-methylaminorex, 4,4‘-DMAR
 Pentedron
 Phencyclidin
 Phenmetrazin
-α-PHP
+α-Pyrrolidinohexanophenon, α-PHP
+α-Pyrrolidinoisohexanophenon, α-PiHP
 α-Pyrrolidinovalerophenon, α-PVP
 Secobarbital
 UR-144
