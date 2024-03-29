@@ -80,7 +80,7 @@ in österreichisches Recht umgesetzt.
 (3) Werden Daten gemäß Abs. 1 zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, dürfen die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 Datenschutz-Grundverordnung vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40258978","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
+<!-- {"label":"§ 4","id":"NOR40260658","since":"2024-03-29","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Erfordernisse zur Berufsausübung**
 § 4. (1) Zur selbständigen Ausübung des ärztlichen Berufes als approbierte/r Ärztin/Arzt, Ärztin/Arzt für Allgemeinmedizin, Fachärztin/Facharzt oder Ärztin/Arzt mit partiellem Berufszugang (§ 5a Abs. 1a) bedarf es, unbeschadet der §§ 34 bis 37, des Nachweises der Erfüllung der nachfolgend angeführten allgemeinen und besonderen Erfordernisse sowie der Eintragung in die Ärzteliste.
@@ -96,7 +96,7 @@ in österreichisches Recht umgesetzt.
   - b) zusätzlich zu lit. a ein Qualifikationsnachweis zur Ausübung des zahnärztlichen Berufes nach den Bestimmungen des Zahnärztegesetzes (ZÄG), BGBl. I Nr. 126/2005, im Fall einer angestrebten Berufsberechtigung als Facharzt für Mund-, Kiefer- und Gesichtschirurgie;
 - 2. hinsichtlich der Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt ein von der Österreichischen Ärztekammer gemäß § 15 Abs. 1 ausgestelltes Diplom über die besondere Ausbildung in der Allgemeinmedizin oder ein Facharztdiplom, wobei im Fall einer angestrebten Berufsberechtigung als Facharzt für Mund-, Kiefer- und Gesichtschirurgie das Erfordernis gemäß Z 1 lit. b längstens zum Zeitpunkt des Antritts der Facharztprüfung erfüllt sein muss;
 - 3. anstelle der entsprechenden Nachweise gemäß Z 1 und 2 eine entsprechende Berufsqualifikation gemäß § 5 oder § 5a.
-(3a) Näheres über den Nachweis ausreichender Kenntnisse der deutschen Sprache gemäß Abs. 2 Z 4 und über die Organisation und Durchführung der Deutschprüfung, einschließlich eines für die Durchführung der Prüfung zu entrichtenden Prüfungsentgeltes hat die Österreichische Ärztekammer durch Verordnung im übertragenen Wirkungsbereich zu regeln. Voraussetzung für eine allfällig durchzuführende Deutschprüfung ist der Nachweis des Sprachniveaus GER-B2 gemäß dem gemeinsamen europäischen Referenzrahmen für Sprachen des Europarats. Die Deutschprüfung ist in einer mündlichen Prüfung von einer Kommission bestehend aus einer Vertreterin/einem Vertreter der Österreichischen Ärztekammer, einer/einem Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege (§ 1 Z 1 Gesundheits- und Krankenpflegegesetz (GuKG), BGBl. I Nr. 108/1997) und einer Person, die über eine Fachausbildung „Deutsch als Fremdsprache“ verfügt, abzunehmen. Die Kommission fasst ihre Beschlüsse mit einfacher Mehrheit. Bei der Festsetzung des Prüfungsentgeltes ist auf den mit der Organisation und Durchführung der Prüfung verbundenen Zeit- und Sachaufwand Bedacht zu nehmen. Überprüfungen ausreichender Kenntnisse der deutschen Sprache dürfen erst nach der Anerkennung der Berufsqualifikation vorgenommen werden.
+(3a) Näheres über den Nachweis ausreichender Kenntnisse der deutschen Sprache gemäß Abs. 2 Z 4 und über die Organisation und Durchführung der Deutschprüfung, einschließlich eines für die Durchführung der Prüfung zu entrichtenden Prüfungsentgeltes hat die Österreichische Ärztekammer durch Verordnung im übertragenen Wirkungsbereich zu regeln. Bei der Festsetzung des Prüfungsentgeltes ist auf den mit der Organisation und Durchführung der Prüfung verbundenen Zeit- und Sachaufwand Bedacht zu nehmen. Überprüfungen ausreichender Kenntnisse der deutschen Sprache dürfen erst nach der Anerkennung der Berufsqualifikation vorgenommen werden.
 (4) Zur unselbständigen Ausübung des ärztlichen Berufes als Turnusarzt in Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt bedarf es des Nachweises der Erfüllung
 - 1. der allgemeinen Erfordernisse gemäß Abs. 2 und
 - 2. des besonderen Erfordernisses
@@ -173,7 +173,7 @@ zuerkannt worden ist (Personen gemäß Art. 28 der Richtlinie 2011/95/EU), nicht
 (6) Die Verpflichtung zur Absolvierung der Basisausbildung vor Beginn der Ausbildung zum Facharzt gemäß § 8 entfällt für jene Sonderfächer, die in der Verordnung gemäß § 24 Abs. 1 festgelegt worden sind.
 
 ## § 6b
-<!-- {"label":"§ 6b","id":"NOR40250625","since":"2023-01-01","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 6b","id":"NOR40260679","since":"2024-03-29","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Kommission für die ärztliche Ausbildung**
 § 6b. (1) Der für das Gesundheitswesen zuständige Bundesminister hat eine Kommission gemäß § 8 Bundesministeriengesetz 1986 (BMG), BGBl. Nr. 76/1986, zur Beratung in Angelegenheiten der ärztlichen Ausbildung gemäß Abs. 2, jedenfalls unter Einbeziehung von Vertreterinnen/Vertretern der
@@ -183,7 +183,7 @@ zuerkannt worden ist (Personen gemäß Art. 28 der Richtlinie 2011/95/EU), nicht
 - 4. Träger der Sozialversicherung
 einzurichten, wobei bei der Festlegung der Zusammensetzung und der Meinungsbildung gemäß § 8 Abs. 2 BMG die Vertretungsebenen gemäß Z 2 bis 4 insgesamt nicht mehr Sitze und Stimmen haben dürfen als die Vertretungsebene gemäß Z 1. Zwischen den Vertretungsebenen der Z 2 bis 4 ist auf das gleichmäßige Verhältnis der Sitze und Stimmen zu achten.
 (2) Die Kommission für die ärztliche Ausbildung ist zur Beratung in folgenden Angelegenheiten berufen:
-- 1. Wahrnehmung der aufgrund von Bestimmungen dieses Bundesgesetzes zugewiesenen Angelegenheiten hinsichtlich der
+- 1. Wahrnehmung der aufgrund von Bestimmungen dieses Bundesgesetzes zugewiesenen Angelegenheiten insbesondere hinsichtlich der
   - a) Organisation und Administration der Ausbildungszeiten in Lehrpraxen und Lehrgruppenpraxen gemäß § 7 Abs. 4,
   - b) Erarbeitung und Weiterentwicklung des Definitionenhandbuches für die ärztliche Aus- und Weiterbildung gemäß § 13d Abs. 2 sowie
   - c) ausreichenden Zurverfügungstellung von Ausbildungsstellen für die Ausbildung zur Ärztin/zum Arzt für Allgemeinmedizin gemäß § 196,
@@ -264,7 +264,7 @@ Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen. De
 Anm. 1.: Z 10 der Novelle BGBl. I Nr. 17/2023 lautet: „In § 9 Abs. 6 zweiter Satz lautet: „Der Träger der Ausbildungsstätte…“ Offensichtlich gemeint ist § 9 Abs. 6 dritter Satz.)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40258965","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
+<!-- {"label":"§ 10","id":"NOR40260683","since":"2024-03-29","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Ausbildungsstätten für die Ausbildung zum Facharzt**
 § 10. (1) Ausbildungsstätten für die Ausbildung gemäß § 8 sind
@@ -297,7 +297,7 @@ gegenübergestellt werden, sowie
 - 1 die gemäß dem Bundesgesetz über Dokumentation im Gesundheitswesen dokumentierten Daten aus dem Dokumentations- und Informationssystem für Analysen im Gesundheitswesen (DIAG) und,
 - 2. soweit Leistungen gefordert sind, die nicht im DIAG erfasst oder ausgewertet werden können, die trägereigenen organisationseinheitenbezogenen Daten
 heranzuziehen. Der für das Gesundheitswesen zuständige Bundesminister hat Trägern von Krankenanstalten die Schablonen, befüllt mit den Leistungszahlen gemäß Z 1, zur Verfügung zu stellen.
-(5) Zum Zweck der längerfristigen Sicherstellung der fachärztlichen Versorgung der österreichischen Bevölkerung kann die Bundesministerin für Gesundheit nach Anhörung der Kommission für die ärztliche Ausbildung gemäß Artikel 44 der Vereinbarung gemäß Artikel 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens, BGBl. I Nr. 105/2008, in der Fassung BGBl. I Nr. 199/2013, im Rahmen der Verordnung über die Ärzte-Ausbildung (§ 24 Abs. 1) darüber hinaus festlegen, dass vom ausbildungsrechtlichen Erfordernis des Abs. 4 bei der Festsetzung von Ausbildungsstellen in einzelnen zu bestimmenden Sonderfächern für eine zu bestimmende Dauer abzusehen ist, sofern nicht die Bewilligung einer einzigen Ausbildungsstelle angestrebt wird. Zusätzlich kann die Bundesministerin für Gesundheit durch Verordnung Begleitmaßnahmen zur Sicherung der Ausbildungsqualität festlegen.
+(5) Zum Zweck der längerfristigen Sicherstellung der fachärztlichen Versorgung der österreichischen Bevölkerung kann der für das Gesundheitswesen zuständige Bundesminister nach Anhörung der Kommission für die ärztliche Ausbildung gemäß § 6b im Rahmen der Verordnung gemäß § 24 Abs. 1 darüber hinaus festlegen, dass vom ausbildungsrechtlichen Erfordernis des Abs. 4 bei der Festsetzung von Ausbildungsstellen in einzelnen zu bestimmenden Sonderfächern für eine zu bestimmende Dauer abzusehen ist, sofern nicht die Bewilligung einer einzigen Ausbildungsstelle angestrebt wird. Zusätzlich kann der für das Gesundheitswesen zuständige Bundesminister durch Verordnung Begleitmaßnahmen zur Sicherung der Ausbildungsqualität festlegen.
 (6) Die Anerkennung als Ausbildungsstätte und Festsetzung von Ausbildungsstellen hat erforderlichenfalls unter Auflagen und Bedingungen zu erfolgen, wenn deren Erfüllung oder Einhaltung für die gesetzmäßige Ausübung der Ausbildungstätigkeit, die Sicherstellung eines qualitativ hochwertigen Ausbildungsniveaus oder zur Wahrung der Ausbildungsvoraussetzungen nach diesem Gesetz geboten ist.
 (Anm.: Abs. 7 aufgehoben durch Z 14, BGBl. I Nr. 17/2023)
 (8) Die Anerkennung als Ausbildungsstätte ist zurückzunehmen oder einzuschränken, wenn
@@ -327,7 +327,7 @@ Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen. De
 (9) Unter Wahrung der Qualität der Ausbildung kann mit dem Turnusarzt auf dessen Wunsch Teilzeitbeschäftigung vereinbart werden. Die vereinbarte Teilzeitbeschäftigung muss mindestens zwölf Stunden pro Woche betragen. Nachtdienste sowie Wochenend- und Feiertagsdienste sind entsprechend eingeschränkt zu absolvieren. Die Gesamtdauer der Ausbildung wird, sofern Teilzeitbeschäftigung in Anspruch genommen wird, entsprechend verlängert.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40250618","since":"2023-01-01","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 11a","id":"NOR40260685","since":"2024-03-29","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Spezialisierung**
 § 11a. (1) Nach Abschluss der Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt ist eine Spezialisierung in Form einer Weiterbildung, die auch sonderfachübergreifend sein kann, möglich. Die Spezialisierung darf die Dauer von sechsunddreißig Monaten nicht überschreiten.
@@ -336,7 +336,11 @@ Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen. De
 - 2. in Lehrpraxen gemäß § 12, in Lehrgruppenpraxen gemäß § 12a, in Lehrambulatorien gemäß § 13 oder
 - 3. in Einrichtungen, die der medizinischen oder psychosozialen Behandlung, Pflege oder Betreuung dienen, insbesondere Pflegeheime, Altersheime und Hospize,
 zu absolvieren. Einrichtungen, in denen Spezialisierungen absolviert werden können, sind in das elektronisch geführte Verzeichnis der Spezialisierungsstätten aufzunehmen, das laufend zu aktualisieren und auf der Homepage der Österreichischen Ärztekammer zu veröffentlichen ist.
-(3) Näheres über die Dauer, den Inhalt, die Organisation der Spezialisierungen sowie die Qualifikation der für die jeweilige Spezialisierung verantwortlichen Ärzte für Allgemeinmedizin oder Fachärzte hat die Österreichische Ärztekammer durch Verordnung im übertragenen Wirkungsbereich zu regeln.
+(3) Näheres über die
+- 1. Weiterbildungserfordernisse einschließlich Definition der Aufgabengebiete, Ziele, Dauer, Inhalte, Erfolgsnachweise,
+- 2. Anrechnungs- und Übergangsbestimmungen zu den Erfordernissen der Z 1 sowie
+- 3. die Organisation der Spezialisierungen
+hat die Österreichische Ärztekammer durch Verordnung zu regeln.
 
 ## § 11b
 <!-- {"label":"§ 11b","id":"NOR40250626","since":"2023-01-01","amended_by":"BGBl. I Nr. 17/2023"} -->
@@ -379,7 +383,7 @@ zum Zeitpunkt der Eintragung dieses Datums in die Ärzteliste.
 (12) Die Absolvierung einer Spezialisierung durch Ärztinnen/Ärzten in einer Abteilung oder sonstigen Organisationseinheit, die unter ihrer eigenen Leitung steht, ist unzulässig.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40250619","since":"2023-01-01","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 12","id":"NOR40279725","since":"2024-03-29","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Lehrpraxen**
 § 12. (1) Lehrpraxen im Sinne des § 7 Abs. 4 sowie § 8 Abs. 3 und 4 sind die Ordinationsstätten von
@@ -421,7 +425,7 @@ Die/Der Antragstellende hat dem Antrag die zum Nachweis der Voraussetzungen gem�
 (Anm.: Abs. 8 aufgehoben durch Z 21, BGBl. I Nr. 17/2023)
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40250620","since":"2023-01-01","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 12a","id":"NOR40279727","since":"2024-03-29","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Lehrgruppenpraxen**
 § 12a. (1) Lehrgruppenpraxen im Sinne des § 7 Abs. 4 sowie § 8 Abs. 3 und 4 sind jene Gruppenpraxen gemäß § 52a, denen die Anerkennung als Lehrgruppenpraxis
@@ -465,7 +469,7 @@ Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen.
 (Anm.: Abs. 9 aufgehoben durch Z 27, BGBl. I Nr. 17/2023)
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40258966","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
+<!-- {"label":"§ 13","id":"NOR40260688","since":"2024-03-29","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Lehrambulatorien**
 § 13. (1) Lehrambulatorien im Sinne des § 7 Abs. 4 sowie § 8 Abs. 3 und 4 sind jene Krankenanstalten in der Betriebsform selbstständiger Ambulatorien, denen die Anerkennung als Lehrambulatorium
@@ -474,9 +478,8 @@ Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen.
 erteilt worden ist. Die Lehrambulatorien sind in das elektronisch geführte Verzeichnis der Lehrambulatorien aufzunehmen, das laufend zu aktualisieren und auf der Homepage der Österreichischen Ärztekammer zu veröffentlichen ist.
 (2) Die Anerkennung als Lehrambulatorium gemäß Abs. 1 ist zu erteilen, wenn nachweislich
 - 1. im Ambulatorium
-  - a) im Fachgebiet Allgemeinmedizin zumindest eine Ärztin/ein Arzt für Allgemeinmedizin oder
-  - b) in einem Sonderfach zumindest eine Fachärztin/ein Facharzt des betreffenden Sonderfaches
-beschäftigt ist, die/der gemäß lit. a oder b als Ausbildungsverantwortliche/Ausbildungsverantwortlicher die Anleitung und Aufsicht der Turnusärztinnen/Turnusärzte übernimmt,
+- a) im Fachgebiet Allgemeinmedizin zumindest eine Ärztin/ein Arzt für Allgemeinmedizin oder
+- b) in einem Sonderfach zumindest eine Fachärztin/ein Facharzt des betreffenden Sonderfaches beschäftigt ist, die/der gemäß lit. a oder b als Ausbildungsverantwortliche/Ausbildungsverantwortlicher die Anleitung und Aufsicht der Turnusärztinnen/Turnusärzte übernimmt,
 - 2. die/der Ausbildungsverantwortliche im Ambulatorium in einem solchen Ausmaß beschäftigt wird, dass durch deren Anwesenheit während der Betriebszeiten des Lehrambulatoriums eine Tätigkeit der Turnusärztinnen/Turnusärzte nur unter Anleitung und Aufsicht einer/eines für die Ausbildung verantwortlichen Ärztin/Arztes erfolgt,
 - 3. das Ambulatorium über die zur Erreichung des Ausbildungszieles erforderliche räumliche Ausstattung verfügt, wobei der ungestörte Kontakt der Turnusärztin/des Turnusarztes zu den Patientinnen/Patienten insbesondere durch das Vorhandensein eines eigenen Untersuchungsraums ermöglicht wird,
 - 4. das Ambulatorium über alle zur Erreichung des Ausbildungszieles erforderlichen fachlichen Einrichtungen und Geräte einschließlich des erforderlichen Lehr- und Untersuchungsmaterials verfügt,
@@ -643,16 +646,18 @@ verbunden werden soll. Die Anregungs- und Teilnahmerechte gemäß Abs. 2 und 3 w
 zu erlassen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40225248","since":"2020-09-01","amended_by":"BGBl. I Nr. 86/2020"} -->
+<!-- {"label":"§ 14","id":"NOR40260703","since":"2024-03-29","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Anrechnung von Zeiten ärztlicher Aus- oder Weiterbildung und ärztlicher Tätigkeiten**
 § 14. (1) Sofern § 5a nicht zur Anwendung kommt, hat die Österreichische Ärztekammer auf Antrag unter der Voraussetzung der Gleichwertigkeit
 - 1. im Rahmen der Ausbildung zum Arzt für Allgemeinmedizin oder Facharzt oder in einem Additivfach gemäß der Ärztinnen-/Ärzte-Ausbildungsordnung 2006 (ÄAO 2006), BGBl. II Nr. 286/2006, oder der Ärztinnen-/Ärzte-Ausbildungsordnung 2015 (ÄAO 2015), BGBl. II Nr. 147/2015, absolvierte Ausbildungszeiten,
 - 2. im Ausland gemäß den entsprechenden ausländischen Aus- oder Weiterbildungsvorschriften absolvierte ärztliche Aus- oder Weiterbildungszeiten,
 - 3. in einem anderen Mitgliedstaat der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft unter Anleitung und Aufsicht absolvierte Zeiten ärztlicher Tätigkeiten zum Zweck des Erwerbs von auf die Erlangung der Berufsberechtigung als Arzt für Allgemeinmedizin oder als Facharzt gerichteten Kenntnissen, Erfahrungen und Fertigkeiten,
-- 4. Zeiten des Präsenz- oder Ausbildungsdienstes sowie
-- 5. des Zivildienstes
-auf die jeweils für die Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt oder für die Ausbildung in einem Additivfach gemäß der Ärztinnen-/Ärzte-Ausbildungsordnung 2006 (ÄAO 2006), BGBl. II Nr. 286/2006, oder der Ärztinnen-/Ärzte-Ausbildungsordnung 2015 (ÄAO 2015), BGBl. II Nr. 147/2015, vorgesehene Dauer anzurechnen.
+- 4. Zeiten des Präsenz- oder Ausbildungsdienstes,
+- 5. des Zivildienstes,
+(Anm.: Z 6 tritt mit 1.6.2026 in Kraft)
+- 7. hinsichtlich des Erwerbs von Spezialisierungen gemäß § 11a Abs. 1 auch ärztliche Tätigkeiten
+auf die jeweils für die Ausbildung zur Ärztin/zum Arzt für Allgemeinmedizin oder zur Fachärztin/zum Facharzt oder für die Ausbildung in einem Additivfach gemäß der Ärztinnen-/Ärzte-Ausbildungsordnung 2006 (ÄAO 2006), BGBl. II Nr. 286/2006, oder der Ärztinnen-/Ärzte-Ausbildungsordnung 2015 (ÄAO 2015), BGBl. II Nr. 147/2015, oder für die Spezialisierung gemäß der Verordnung gemäß § 11a Abs. 3 vorgesehene Dauer anzurechnen.
 (2) Bei einem Antrag gemäß Abs. 1 hat die Österreichische Ärztekammer den Antragsteller nach Beurteilung von Inhalt und Dauer der absolvierten Zeiten anhand der vorgelegten Unterlagen und unter Berücksichtigung seiner Berufserfahrung, Zusatzausbildung und sonstigen ärztlichen Aus- oder Weiterbildung über die anrechenbaren Ausbildungszeiten zu unterrichten.
 (3) Die Österreichische Ärztekammer hat mit Bescheid innerhalb einer Frist von vier Monaten ab dem Zeitpunkt, zu dem der Antragsteller den Antrag einschließlich der vollständigen Unterlagen einreicht, zu entscheiden.
 
@@ -2526,10 +2531,10 @@ ermächtigt.
 § 119. Mitglieder der Österreichischen Ärztekammer sind die Ärztekammern in den Bundesländern.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40150155","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 120","id":"NOR40260709","since":"2024-03-29","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Organe**
-§ 120. Organe der Österreichischen Ärztekammer sind
+§ 120. Organe der Österreichischen Ärztekammer sind insbesondere
 - 1. die Vollversammlung (§§ 121 und 122),
 - 2. der Vorstand (§ 123),
 - 3. der Präsident und drei Vizepräsidenten (§ 125),
@@ -2680,7 +2685,7 @@ _____________
 Da es keinen Absatz 5 gibt, konnte diese Anweisung nicht eingearbeitet werden.)
 
 ## § 128a
-<!-- {"label":"§ 128a","id":"NOR40253529","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
+<!-- {"label":"§ 128a","id":"NOR40260711","since":"2024-03-29","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Ausbildungskommission**
 § 128a. (1) Die Ausbildungskommission besteht aus elf vom Vorstand der Österreichischen Ärztekammer bestellten Mitgliedern, wobei zwei Mitglieder dem Vorstand der Österreichischen Ärztekammer und je ein Mitglied der in den Bundesländern eingerichteten Ärztekammern angehören müssen. Den Ärztekammern in den Bundesländern steht jeweils ein Vorschlagsrecht für die Bestellung eines Mitgliedes zu. Die Ausbildungskommission hat für die Dauer der Funktionsperiode der Vollversammlung in getrennten Wahlgängen mit einfacher Mehrheit der abgegebenen gültigen Stimmen aus ihrer Mitte den Vorsitzenden und seinen Stellvertreter zu wählen. Näheres hat die Österreichische Ärztekammer in der Geschäftsordnung gemäß Abs. 7 festzulegen.
@@ -2688,9 +2693,9 @@ Da es keinen Absatz 5 gibt, konnte diese Anweisung nicht eingearbeitet werden.)
 (3) Der Präsident der Österreichischen Ärztekammer und der Vorsitzende des Bildungsausschusses sind berechtigt, an den Sitzungen der Ausbildungskommission teilzunehmen und Anträge zu stellen.
 (4) Die Ausbildungskommission ist beschlussfähig, wenn zumindest sieben Mitglieder anwesend sind. Jedes Mitglied hat eine Stimme. Für die Beschlüsse der Ausbildungskommission ist die Zweidrittelmehrheit der abgegebenen gültigen Stimmen erforderlich. Über jeden Antrag ist gesondert abzustimmen.
 (5) Der Ausbildungskommission obliegt
-- 1. die Entscheidung in Verfahren gemäß §§ 14 und 39 Abs. 2 als erste Instanz,
-- 2. die Wahrnehmung des Rechts zur fachlichen Stellungnahme der Österreichischen Ärztekammer in Verfahren gemäß § 6a, § 9, § 10, § 11a Abs. 2, § 12, § 12a, § 13, § 38 und § 235 Abs. 4,
-- 3. die Teilnahme an Visitationen gemäß § 13e, gegebenenfalls durch beauftragte fachkundige ärztliche Standesangehörige,(Anm. 1)
+(Anm.: Z 1 aufgehoben durch Z 76, BGBl. I Nr. 21/2024)
+- 2. die Wahrnehmung des Rechts zur fachlichen Stellungnahme der Österreichischen Ärztekammer in Verfahren gemäß § 13c Abs. 3,
+- 3. die Teilnahme an Visitationen gemäß § 13e, gegebenenfalls durch beauftragte fachkundige ärztliche Standesangehörige,
 - 4. die Beantwortung von individuellen an die Ausbildungskommission herangetragenen Anfragen, sofern sie eine über den Einzelfall hinausgehende Bedeutung haben, sowie
 - 5. die Erstattung von Berichten und Vorschlägen an andere Organe der Österreichischen Ärztekammer sowie der Ärztekammern in den Bundesländern.
 (Anm.: Abs. 6 aufgehoben durch Z 68, BGBl. I Nr. 17/2023)
@@ -3524,12 +3529,12 @@ in Kraft.
 § 234. Die §§ 87 Abs. 4 und 130 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 treten mit 1. Jänner 2015 in Kraft.
 
 ## § 235
-<!-- {"label":"§ 235","id":"NOR40250646","since":"2023-01-01","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 235","id":"NOR40260714","since":"2024-03-29","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Übergangs- und Inkrafttretensbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 82/2014**
 § 235. (1) Dieses Bundesgesetz tritt, sofern sich aus den folgenden Bestimmungen nicht anderes ergibt, mit 1. Jänner 2015 in Kraft.
 (2) Für Personen, die die Berechtigung zur selbständigen Ausübung des ärztlichen Berufes als approbierter Arzt in Österreich anstreben, ist ein Antrag zur Eintragung in die Ärzteliste als approbierter Arzt ab 1. Jänner 2015 nicht mehr zulässig.
-(3) Personen, die bis längstens 31. Mai 2015 eine Ausbildung zum Arzt für Allgemeinmedizin, Facharzt oder in einem Additivfach begonnen haben und in die Ärzteliste eingetragen worden sind, sind berechtigt, diese begonnene Ausbildung gemäß den Bestimmungen des Ärztegesetzes 1998 in der Fassung BGBl. I Nr. 46/2014 abzuschließen. Dies gilt auch für Ausbildungen gemäß § 8 Abs. 5 in Verbindung mit § 10 Abs. 12 und 11 Abs. 9 Ärztegesetz 1998 in der Fassung BGBl I Nr. 46/2014.
+(3) Personen, die bis längstens 31. Mai 2015 eine Ausbildung zum Arzt für Allgemeinmedizin, Facharzt oder in einem Additivfach begonnen haben und in die Ärzteliste eingetragen worden sind, sind berechtigt, diese begonnene Ausbildung gemäß den Bestimmungen des Ärztegesetzes 1998 in der Fassung BGBl. I Nr. 46/2014 abzuschließen. Dies gilt auch für Ausbildungen gemäß § 8 Abs. 5 in Verbindung mit § 10 Abs. 12 und 11 Abs. 9 Ärztegesetz 1998 in der Fassung BGBl I Nr. 46/2014. Sämtliche Ausbildungen gemäß Ärztinnen-/Ärzte-Ausbildungsordnung 2006 sind bis längstens 30. Juni 2030 abzuschließen.
 (4) Anerkannte Ausbildungsstätten gemäß §§ 9, 10 und 11, Lehrpraxen gemäß § 12, Lehrgruppenpraxen gemäß § 12a und Lehrambulatorien gemäß § 13 Ärztegesetz 1998 in der Fassung BGBl. I Nr. 46/2014 gelten hinsichtlich Personen gemäß Abs. 3 auch nach Ablauf des 31. Mai 2015 weiterhin als anerkannte Ausbildungsstätten, Lehrpraxen, Lehrgruppenpraxen oder Lehrambulatorien, einschließlich der Anzahl der dort festgesetzten Ausbildungsstellen. Jene Bestimmungen des Ärztegesetzes 1998 in der Fassung BGBl. I Nr. 46/2014, die sich auf anerkannte Ausbildungsstätten, Lehrpraxen, Lehrgruppenpraxen und Lehrambulatorien beziehen, sind auf diese weiterhin anzuwenden. Der Träger einer Ausbildungsstätte hat im Falle einer Umstrukturierung einer Ausbildungsstätte dies der Österreichischen Ärztekammer unverzüglich schriftlich bekanntzugeben, wobei die Anerkennung weiterhin bestehen bleibt, sofern die Voraussetzungen für eine Anerkennung weiterhin erfüllt sind. Der Lehrpraxisinhaber sowie die Gesellschafter einer Lehrgruppenpraxis haben im Falle einer Standortverlegung der Lehrpraxis oder der Lehrgruppenpraxis dies der Österreichischen Ärztekammer unverzüglich schriftlich bekannt zu geben, wobei die Anerkennung weiterhin bestehen bleibt, sofern die Voraussetzungen für eine Anerkennung weiterhin erfüllt sind.
 (5) Die Basisausbildung gemäß § 6a, die Ausbildung zum Arzt für Allgemeinmedizin gemäß § 7, die Ausbildung zum Facharzt gemäß § 8 oder eine Spezialisierung gemäß § 11a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2014, kann erst ab 1. Juni 2015 begonnen werden.
 (6) Verordnungen auf Grundlage dieses Bundesgesetzes dürfen bereits vor seinem Inkrafttreten erlassen werden. Sie dürfen frühestens mit Inkrafttreten des Bundesgesetzes BGBl. I Nr. 82/2014 in Kraft treten.
@@ -3643,20 +3648,20 @@ mit 1. Jänner 2023 fortzuführen.
 (7) Für die Weiterführung von und Entscheidung in Verfahren gemäß Abs. 5 sowie §§ 6a, 9, 10, 12, 12a und 13 des Ärztegesetzes 1998, die mit Ablauf des 31. Dezember 2022 anhängig gewesenen sind, sind die Bestimmungen des Bundesgesetzes BGBl. I Nr. 17/2023 anzuwenden.
 
 ## § 249
-<!-- {"label":"§ 249","id":"NOR40250648","since":"2023-02-28","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 249","id":"NOR40260715","since":"2024-03-29","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Inkrafttretens- und Außerkrafttretensbestimmungen des Bundesgesetzes BGBl. I Nr. 17/2023**
 § 249. (1) § 117c Abs. 3 in der Fassung der Ärztegesetz-Novelle 2022, BGBl. I Nr. 17/2023, tritt mit 31. Dezember 2023 rückwirkend in Kraft.
-(2) In der Fassung der Ärztegesetz-Novelle 2022, BGBl. I Nr. 17/2023, treten mit 1. Jänner 2023 rückwirkend in Kraft: § 6a Abs. 5, § 6b samt Überschrift, § 7 Abs. 4, § 8 Abs. 4, § 9 Abs. 2, 3a bis 3c, 5, 6 und 9, der Entfall des § 9 Abs. 4, § 10 Abs. 1 und 2, 4a bis 4c, 8 und 11, der Entfall des § 10 Abs. 7, der Entfall des § 11 Abs. 7, § 11a Abs. 2, § 11b samt Überschrift, § 12 Abs. 1, 2, 4, 5 und 5a, der Entfall des § 12 Abs. 3 und 8, § 12a Abs. 1, 2, 4, 5, 6, 6a und 7, der Entfall des § 12a Abs. 3 und 9, § 13 Abs. 1, 2 und 10, der Entfall des § 13 Abs. 3 und 9, §§ 13a bis 13e samt Überschriften, § 24 Abs. 1, § 27 Abs. 1 Z 15, § 27 Abs. 13, §§ 27a und 27b samt Überschriften, § 36 Abs. 1, § 38 Abs. 3 und 4, § 66a Abs. 1, § 117b Abs. 1 Z 16, § 117b Abs. 2 Z 7, § 117c Abs. 1 Z 2, 3 und 7 bis 9, § 117c Abs. 2 Z 1, der Entfall des § 117c Abs. 2 Z 9, § 117c Abs. 2 Z 12, § 117c Abs. 3, § 128a Abs. 5 Z 2 und 3, der Entfall des § 128a Abs. 6, § 196, der Entfall des § 235 Abs. 15 sowie § 248 samt Überschrift.
+(2) In der Fassung der Ärztegesetz-Novelle 2022, BGBl. I Nr. 17/2023, treten mit 1. Jänner 2023 rückwirkend in Kraft: § 6a Abs. 5, § 6b samt Überschrift, § 7 Abs. 4, § 8 Abs. 4, § 9 Abs. 2, 3a bis 3c, 5, 6 und 9, der Entfall des § 9 Abs. 4, § 10 Abs. 1 und 2, 4a bis 4c, 8 und 11, der Entfall des § 10 Abs. 7, der Entfall des § 11 Abs. 7, § 11a Abs. 2, § 11b samt Überschrift, § 12 Abs. 1, 2, 4, 5 und 5a, der Entfall des § 12 Abs. 3 und 8, § 12a Abs. 1, 2, 4, 5, 6, 6a und 7, der Entfall des § 12a Abs. 3 und 9, § 13 Abs. 1, 2 und 10, der Entfall des § 13 Abs. 3 und 9, §§ 13a bis 13e samt Überschriften, § 24 Abs. 1, § 27 Abs. 1 Z 15, § 27 Abs. 13, §§ 27a und 27b samt Überschriften, § 36 Abs. 1, § 38 Abs. 3 und 4, § 66a Abs. 1, § 117b Abs. 1 Z 16, § 117b Abs. 2 Z 7, § 117c Abs. 1 Z 2, 3 und 7 bis 9, § 117c Abs. 2 Z 1, der Entfall des § 117c Abs. 2 Z 9, § 117c Abs. 2 Z 12, § 128a Abs. 5 Z 2 und 3, der Entfall des § 128a Abs. 6, § 196, der Entfall des § 235 Abs. 15 sowie § 248 samt Überschrift.
 (3) In der Fassung der Ärztegesetz-Novelle 2022, BGBl. I Nr. 17/2023, treten mit dem auf die Kundmachung folgenden Tag in Kraft: § 31 Abs. 3 Z 5 und 6, der Entfall des § 36b Abs. 4, § 49 Abs. 1 und 2c, § 62 Abs. 1, 3, 4 und 4a sowie § 109 Abs. 1a.
 (4) In der jeweils geltenden Fassung des Ärztegesetzes 1998 treten mit Ablauf des 31. Dezember 2022 rückwirkend außer Kraft: § 9 Abs. 4, § 10 Abs. 7, § 11 Abs. 7, § 12 Abs. 3 und 8, § 12a Abs. 3 und 9, § 13 Abs. 3 und 9, § 13a samt Überschrift, § 27a samt Überschrift, § 117c Abs. 2 Z 9, § 128a Abs. 6 sowie § 235 Abs. 15.
 (5) In der jeweils geltenden Fassung des Ärztegesetzes 1998 treten mit dem auf die Kundmachung folgenden Tag außer Kraft: § 31 Abs. 3 Z 5 und § 36b Abs. 4.
 
 ## § 250
-<!-- {"label":"§ 250","id":"NOR40258984","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
+<!-- {"label":"§ 250","id":"NOR40260716","since":"2024-03-29","amended_by":"BGBl. I Nr. 21/2024"} -->
 
-**Schlussbestimmungen des Bundesgesetzes BGBl. I Nr. 69/2023**
-§ 250. Ärztinnen/Ärzte mit einer Berechtigung gemäß § 36b Abs. 1 ÄrzteG 1998 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 sind berechtigt, ihre Tätigkeit bis zum 31. Juli 2024 auszuüben.
+**Berechtigungen gemäß § 36b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020**
+§ 250. Ärztinnen/Ärzte, die zum 31. Juli 2024 über eine Berechtigung gemäß § 36b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 verfügen, die Erfordernisse gemäß § 4 Abs. 3 nicht erfüllen und den ärztlichen Beruf im Inland ausüben, sind berechtigt, sich befristet bis 01. August 2028 in die Ärzteliste eintragen zu lassen und innerhalb dieses Zeitraums den ärztlichen Beruf im Inland in Zusammenarbeit mit im Inland zur selbständigen Berufsausübung berechtigten Ärztinnen/Ärzten auszuüben, sofern sie nachweislich bis spätestens 31. Dezember 2024 einen Nostrifizierungsantrag an einer Medizinischen Universität oder an einer Universität, an der eine Medizinische Fakultät eingerichtet ist, gestellt haben. Diese Frist ist nicht verlängerbar.
 
 ## § 251
 <!-- {"label":"§ 251","id":"NOR40258985","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
@@ -3684,6 +3689,29 @@ mit 1. Jänner 2023 fortzuführen.
 
 **Inkrafttretensbestimmung des Bundesgesetzes BGBl. I Nr. 195/2023**
 § 254. § 4 Abs. 3a, § 117f Abs. 2a, § 135 Abs. 1, § 140 Abs. 3 und 5, §§ 149 und 195e Abs. 2, §§ 250 und 251 Abs. 1 sowie § 253 treten mit dem der Kundmachung folgenden Tag in Kraft.
+
+## § 255
+<!-- {"label":"§ 255","id":"NOR40260717","since":"2024-03-29","amended_by":"BGBl. I Nr. 21/2024"} -->
+
+**8. Hauptstück**
+**Schlussbestimmungen des Bundesgesetzes BGBl. I Nr. 21/2024**
+**Allgemeine Schlussbestimmung des Bundesgesetzes BGBl. I Nr. 21/2024**
+§ 255. Verordnungen aufgrund des Bundesgesetzes BGBl. I Nr. 21/2024 dürfen bereits von dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 21/2024 folgenden Tag an erlassen werden. Sie dürfen frühestens mit 1. Juni 2026 in Kraft gesetzt werden.
+
+## § 256
+<!-- {"label":"§ 256","id":"NOR40260718","since":"2024-03-29","amended_by":"BGBl. I Nr. 21/2024"} -->
+
+**Beginn der Ausbildung zur Fachärztin/zum Facharzt für Allgemeinmedizin und Familienmedizin**
+§ 256. Die Ausbildung zur Fachärztin/zum Facharzt für Allgemeinmedizin und Familienmedizin gemäß § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2024, darf, beginnend mit der Basisausbildung gemäß § 6a, erst ab 1. Juni 2026 begonnen werden.
+
+## § 263
+<!-- {"label":"§ 263","id":"NOR40260725","since":"2024-03-29","amended_by":"BGBl. I Nr. 21/2024"} -->
+
+**Inkrafttretens- und Außerkrafttretensbestimmung des Bundesgesetzes BGBl. I Nr. 21/2024**
+§ 263. (1) § 6b Abs. 2 Z 1, § 10 Abs. 5, § 11a Abs. 3, § 12 Abs. 2 Z 7 und Abs. 6, § 12a Abs. 2 Z 7, § 14 Abs. 1 Z 7, § 120, § 128a Abs. 5 Z 2 und 3, § 249 Abs. 2, § 250, § 235 Abs. 3, die Bezeichnung und Überschrift des 8. Hauptstücks, §§ 255 und 256 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2024, treten mit dem auf die Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt § 128a Abs. 5 Z 1 außer Kraft.
+(2) § 262 Abs. 1, 2, 4, 5 und 6 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2024, tritt mit 1. Jänner 2025 in Kraft.
+(3) § 1 samt Überschrift, § 3 Abs. 1 und 4, § 4 Abs. 3 Z 2 und Abs. 6, § 5 Z 1 bis 3, § 5a Abs. 1 bis 3 und 6, die Überschrift zu § 6a, § 6a Abs. 1 und 6, § 6b Abs. 2 Z 1 lit. c, § 7 samt Überschrift, § 8 samt Überschrift, § 9 samt Überschrift, die Überschrift zu § 10, § 10 Abs. 4b Z 2, § 10 Abs. 9, 11 und 13, § 11 Abs. 1 bis 5, 8 und 9, § 12 Abs. 1 und 2 Z 5, § 12a Abs. 1, § 12a Abs. 2 Z 5, § 12a Abs. 4 und 7, § 13 Abs. 1 und 2 Z 1 und 7, § 13 Abs. 6 bis 8, § 13a Abs. 2 und 3, die Überschrift zu § 13c, § 13c Abs. 1, 3 und 6 bis 8, § 13e Abs. 1 und 8, § 14 Abs. 1 Z 6, § 24 Abs. 1 Z 2, 3 und 8, § 24 Abs. 2, § 26 Abs. 1, § 27a Abs. 3, § 27b Abs. 3, § 72 Abs. 1 und 2, § 75b Abs. 2 Z 1 lit. c, § 84 Abs. 1 und 2, § 94 Abs. 1, § 117b Abs. 2 Z 6, § 117c Abs. 2 Z 2, § 126 Abs. 1 und 6, § 129 Abs. 1 und Abs. 3 Z 1 und 2, § 129 Abs. 4 Z 2, § 196, sowie § 257 samt Überschrift, §§ 258 bis 261 samt Überschrift und § 262 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2024, treten mit 1. Juni 2026 in Kraft.
+(4) § 4 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2023 tritt mit dem auf die Kundmachung folgenden Tag außer Kraft. § 4 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2016 tritt mit dem auf die Kundmachung folgenden Tag in Kraft und mit Ablauf des 30. Juni 2024 außer Kraft. § 4 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2024 tritt mit 1. Juli 2024 in Kraft.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40094009","since":"2007-12-29"} -->
