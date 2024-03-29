@@ -3278,6 +3278,13 @@ bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere
 **Schlussbestimmung zu Art. 31 des Bundesgesetzes BGBl. I Nr. 152/2023**
 § 285. § 63 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2023 tritt mit 1. Jänner 2024 in Kraft.
 
+## § 286
+<!-- {"label":"§ 286","id":"NOR40260649","since":"2024-03-29","amended_by":"BGBl. I Nr. 19/2024"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 19/2024**
+§ 286. (1) § 261 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2024 tritt rückwirkend mit 1. Jänner 2024 in Kraft und mit Ablauf des 31. März 2024 außer Kraft.
+(2) § 261c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2024 tritt rückwirkend mit 1. Jänner 2024 in Kraft und mit Ablauf des 31. Jänner 2024 außer Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
