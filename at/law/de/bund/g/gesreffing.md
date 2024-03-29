@@ -79,8 +79,9 @@ Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Dachverbande
 (2) An die Stelle des jeweiligen Betrages nach Abs. 1 Z 1 tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2025 der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40258138","since":"2024-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40260613","since":"2024-03-29","amended_by":"BGBl. I Nr. 23/2024"} -->
 
 **Inkrafttreten und Schlussbestimmung**
 § 5. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2024 in Kraft.
 (2) Bei einer gesetzlichen Änderung des vom Bund nach § 4 Abs. 1 Z 1 an den Gesundheitsreformmaßnahmenfonds zu überweisenden Beitrages sind allfällige nicht bedeckte Aufwendungen für die zusätzlichen ärztlichen Vertragsstellen nach § 1 von den Trägern der Krankenversicherung zu tragen.
+(3) Die §§ 2a, 3 Abs. 1 Z 2a, Abs. 3 Z 2a, Abs. 4, Abs. 5 und Abs. 6 Z 2 bis 5 sowie 4 Abs. 1 in der Fassung des BGBl I Nr. 23/2024 treten mit 1. April 2024 in Kraft. Der Kostenzuschuss nach § 2a wird für ab 1. April 2024 bezogene Medikamente und ab diesem Zeitpunkt erfolgte ärztliche Beratungen geleistet.
