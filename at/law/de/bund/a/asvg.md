@@ -2779,11 +2779,11 @@ sofern die Tat weder den Tatbestand einer in die Zuständigkeit der Gerichte fal
 § 112a. Wer die Auskunfts- oder Einsichtsgewährungspflichten nach § 67a Abs. 8, 8a oder 9 verletzt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe von 1 000 bis 10 000 €, im Wiederholungsfall von 2 000 € bis 20 000 €, zu bestrafen, sofern die Tat weder den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet noch nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40172558","since":"2019-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
+<!-- {"label":"§ 113","id":"NOR40260732","since":"2024-03-29","amended_by":"BGBl. I Nr. 16/2024"} -->
 
 **Beitragszuschläge**
-§ 113. (1) Den in § 111 Abs. 1 genannten Personen (Stellen) können Beitragszuschläge vorgeschrieben werden, wenn die Anmeldung zur Pflichtversicherung nicht vor Arbeitsantritt erstattet wurde.
-(2) Der Beitragszuschlag nach einer unmittelbaren Betretung im Sinne des § 111a setzt sich aus zwei Teilbeträgen zusammen, mit denen die Kosten für die gesonderte Bearbeitung und für den Prüfeinsatz pauschal abgegolten werden. Der Teilbetrag für die gesonderte Bearbeitung beläuft sich auf 400 € je nicht vor Arbeitsantritt angemeldeter Person; der Teilbetrag für den Prüfeinsatz beläuft sich auf 600 €.
+§ 113. (1) Den in § 111 Abs. 1 genannten Personen (Stellen) können nach einer unmittelbaren Betretung Beitragszuschläge vorgeschrieben werden, wenn die Anmeldung zur Pflichtversicherung entgegen § 33 Abs. 1 nicht vor Arbeitsantritt erstattet wurde.
+(2) Der Beitragszuschlag nach einer unmittelbaren Betretung durch eines der in § 111 Abs. 4 genannten Prüforgane setzt sich aus zwei Teilbeträgen zusammen, mit denen die Kosten für die gesonderte Bearbeitung und für den Prüfeinsatz pauschal abgegolten werden. Der Teilbetrag für die gesonderte Bearbeitung beläuft sich auf 400 € je nicht vor Arbeitsantritt angemeldeter Person; der Teilbetrag für den Prüfeinsatz beläuft sich auf 600 €. Bei einer Betretung durch andere Organe ist ausschließlich der Teilbetrag für die gesonderte Bearbeitung vorzuschreiben.
 (3) Bei erstmaliger verspäteter Anmeldung mit unbedeutenden Folgen kann der Teilbetrag für die gesonderte Bearbeitung entfallen und der Teilbetrag für den Prüfeinsatz auf bis zu 300 € herabgesetzt werden. In besonders berücksichtigungswürdigen Fällen kann auch der Teilbetrag für den Prüfeinsatz entfallen.
 
 ## § 114
@@ -12278,7 +12278,7 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (3) Die beruflichen und gesetzlichen Interessenvertretungen der Leistungserbringer/innen nach § 741 Abs. 4 in der am 30. Juni 2023 geltenden Fassung sind ab 1. Juli 2023 berechtigt, über Produkte, welche den Bedarf der Leistungserbringer/innen übersteigen, zugunsten der Bundesländer, der Bundesministerien und sonstiger Bundeseinrichtungen, der Sozialversicherungsträger oder anderer Einrichtungen unentgeltlich zu verfügen. Die Interessenvertretungen haben die Österreichische Gesundheitskasse über die getroffenen Verfügungen zu informieren.
 
 ## § 786
-<!-- {"label":"§ 786","id":"NOR40259025","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
+<!-- {"label":"§ 786","id":"NOR40260737","since":"2024-03-29","amended_by":"BGBl. I Nr. 17/2024"} -->
 
 **Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 69/2023**
 § 786. (1) § 742 Abs. 1 in der Fassung der Z 2 des Bundesgesetzes BGBl. I Nr. 69/2023 tritt rückwirkend mit 5. Mai 2023 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
@@ -12371,7 +12371,7 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (6) Die am 31. Dezember 2023 geltenden gesamtvertraglichen Stellenpläne gelten bis zu einer Einigung über einen Stellenplan nach § 342 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023, längstens jedoch sechs Monate nach Wirksamwerden der jeweiligen Verordnung nach § 23 GZG zur Verbindlicherklärung von Teilen des Regionalen Strukturplanes Gesundheit weiter. Kommt in den sechs Monaten ab Wirksamwerden dieser Verordnung keine Einigung über einen Stellenplan nach § 342 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 zustande, ist § 342 Abs. 1c in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 anzuwenden. Mit Ablauf des 31. Dezember 2025 verlieren die am 31. Dezember 2023 geltenden gesamtvertraglichen Stellenpläne unabhängig vom Wirksamwerden der jeweiligen Verordnung nach § 23 G-ZG zur Verbindlicherklärung von Teilen des Regionalen Strukturplanes Gesundheit ihre Gültigkeit; in diesem Fall kommt § 24a G-ZG zur Anwendung.
 
 ## § 796
-<!-- {"label":"§ 796","id":"NOR40259028","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
+<!-- {"label":"§ 796","id":"NOR40261140","since":"2024-03-29","amended_by":"BGBl. I Nr. 17/2024"} -->
 
 **Verfügung über Impfstoffe und Bedarfsmaterialien zur Verabreichung von COVID-19-Impfstoffen sowie über COVID-19-Arzneimittel**
 § 796. (1) Der/Die Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz wird ermächtigt, über vom Bund angeschaffte COVID19Impfstoffe und über vom Bund angeschaffte Bedarfsmaterialien zur Verabreichung von COVID19Impfstoffen bis zum Ablauf des 30. Juni 2024 zu verfügen und zwar
@@ -12381,6 +12381,14 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
   - a) im Einvernehmen mit dem/der Bundesminister/in für europäische und internationale Angelegenheiten durch die entgeltliche Übereignung von Impfstoffen an internationale Organisationen und Staaten, wobei die Übereignung auch unentgeltlich erfolgen kann, wenn dies entwicklungs-, nachbarschafts- bzw. gesundheitspolitische Gründe nahelegen, oder
   - b) durch die unentgeltliche Übertragung von Bedarfsmaterialien an internationale Organisationen und die entgeltliche oder unentgeltliche Übertragung von Bedarfsmaterialien an andere Staaten.
 (2) Für vom Bund angeschaffte COVID-19-Arzneimittel gilt Abs. 1 mit der Maßgabe, dass der/die Bundesminister/in ermächtigt wird, bis zum Ablauf des 30. April 2024 über diese zu verfügen.
+
+## § 797
+<!-- {"label":"§ 797","id":"NOR40260735","since":"2024-03-29","amended_by":"BGBl. I Nr. 16/2024"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 16/2024**
+§ 797. (1) Die §§ 31a Abs. 9 Z 2 und Abs. 9 zweiter Satz, Abs. 9a sowie Abs. 12 vierter Satz und 545 Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2024 treten mit 1. April 2024 in Kraft.
+(2) § 31a Abs. 9 vorletzter Satz tritt mit Ablauf des 31. März 2024 außer Kraft. Zum 31. März 2024 bestehende vertragliche Vereinbarungen, die zwischen dem Dachverband der Sozialversicherungsträger und einzelnen als Passbehörden (§ 16 des Passgesetzes 1992) tätigen Behörden sowie Bürgermeisterinnen und Bürgermeister abgeschlossen wurden, bleiben bis zur Erlassung einer Verordnung nach § 31a Abs. 9a wirksam.
+(3) § 113 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2024 tritt mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
