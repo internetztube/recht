@@ -12284,7 +12284,7 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 § 786. (1) § 742 Abs. 1 in der Fassung der Z 2 des Bundesgesetzes BGBl. I Nr. 69/2023 tritt rückwirkend mit 5. Mai 2023 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
 (2) § 742 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. März 2024 außer Kraft.
 (2a) § 742c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. Jänner 2024 außer Kraft.
-(3) § 747 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. März 2024 außer Kraft.
+(3) § 747 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. August 2024 außer Kraft.
 (4) § 735 samt Überschrift, § 742a in der Fassung des Bundesgesetzes BGBl. I Nr. 238/2021 samt Überschrift, die §§ 748 und 750 samt Überschriften sowie die §§ 736 Abs. 3 bis 8, 746 Abs. 6 und 7 und 761 Abs. 1 Z 2 treten mit Ablauf des 30. Juni 2023 außer Kraft.
 (5) Die für die Abrechnung des Kostenersatzes durch den Bund aus dem COVID-19-Krisenbewältigungsfonds nach den §§ 735, 736, 742, 742a, 742b, 742c, 746 Abs. 6 und 7, 747, 748 und 750 erforderlichen Unterlagen und Nachweise sind vom Krankenversicherungsträger dem/der Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz für die gesetzmäßigen Aufwendungen
 - – aus den Jahren 2020 bis 2022 bis längstens 31. Dezember 2023,
@@ -12374,13 +12374,13 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 <!-- {"label":"§ 796","id":"NOR40261140","since":"2024-03-29","amended_by":"BGBl. I Nr. 17/2024"} -->
 
 **Verfügung über Impfstoffe und Bedarfsmaterialien zur Verabreichung von COVID-19-Impfstoffen sowie über COVID-19-Arzneimittel**
-§ 796. (1) Der/Die Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz wird ermächtigt, über vom Bund angeschaffte COVID19Impfstoffe und über vom Bund angeschaffte Bedarfsmaterialien zur Verabreichung von COVID19Impfstoffen bis zum Ablauf des 30. Juni 2024 zu verfügen und zwar
+§ 796. (1) Der/Die Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz wird ermächtigt, über vom Bund angeschaffte COVID19Impfstoffe und über vom Bund angeschaffte Bedarfsmaterialien zur Verabreichung von COVID19Impfstoffen bis zum Ablauf des 30. Juni 2025 zu verfügen und zwar
 - 1. durch die entgeltliche Verteilung an inländische Rechtsträger oder Einzelpersonen oder
 - 2. durch die unentgeltliche Verteilung an inländische Rechtsträger oder Einzelpersonen, soweit diese zur Eindämmung von COVID-19 erforderlich ist, oder
 - 3. soweit der Bedarf im Inland gedeckt ist
   - a) im Einvernehmen mit dem/der Bundesminister/in für europäische und internationale Angelegenheiten durch die entgeltliche Übereignung von Impfstoffen an internationale Organisationen und Staaten, wobei die Übereignung auch unentgeltlich erfolgen kann, wenn dies entwicklungs-, nachbarschafts- bzw. gesundheitspolitische Gründe nahelegen, oder
   - b) durch die unentgeltliche Übertragung von Bedarfsmaterialien an internationale Organisationen und die entgeltliche oder unentgeltliche Übertragung von Bedarfsmaterialien an andere Staaten.
-(2) Für vom Bund angeschaffte COVID-19-Arzneimittel gilt Abs. 1 mit der Maßgabe, dass der/die Bundesminister/in ermächtigt wird, bis zum Ablauf des 30. April 2024 über diese zu verfügen.
+(2) Für vom Bund angeschaffte COVID-19-Arzneimittel gilt Abs. 1 mit der Maßgabe, dass der/die Bundesminister/in ermächtigt wird, bis zum Ablauf des 31. Mai 2025 über diese zu verfügen.
 
 ## § 797
 <!-- {"label":"§ 797","id":"NOR40260735","since":"2024-03-29","amended_by":"BGBl. I Nr. 16/2024"} -->
