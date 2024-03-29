@@ -13,15 +13,14 @@ language_status: "official"
 # Apothekengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12128907","since":"1907-01-10"} -->
+<!-- {"label":"§ 1","id":"NOR40260738","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Erster Abschnitt.**
 **Öffentliche Apotheken.**
 **Erster Titel.**
 **Allgemeine Bestimmungen.**
-**§ 1.**
-**Arten der öffentlichen Apotheken.**
-Die für den allgemeinen Verkehr bestimmten Apotheken (öffentliche Apotheken) sind entweder konzessionierte oder Realapotheken.
+**Arzneimittelversorgung**
+§ 1. Den öffentlichen Apotheken obliegt die Arzneimittelversorgung der Bevölkerung. Öffentliche Apotheken sind allgemein zugänglich.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40049835","since":"2002-06-01","amended_by":"BGBl. I Nr. 5/2004"} -->
@@ -31,11 +30,10 @@ Die für den allgemeinen Verkehr bestimmten Apotheken (öffentliche Apotheken) s
 (2) Inhaber einer Konzession zum Betrieb einer Apotheke im Sinne dieses Bundesgesetzes oder einer Berechtigung zum Betrieb einer Apotheke in einer anderen Vertragspartei des EWR-Abkommens oder in der Schweiz, Pächter oder Leiter solcher Apotheken dürfen keine andere öffentliche Apotheke im Sinne dieses Bundesgesetzes pachten oder leiten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40204981","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40260739","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**§ 3.**
 **Persönliche Eignung**
-(1) Zur Erlangung der Konzession zum Betrieb einer öffentlichen Apotheke im Sinne dieses Bundesgesetzes ist erforderlich:
+§ 3. (1) Zur Erlangung der Konzession zum Betrieb einer öffentlichen Apotheke im Sinne dieses Bundesgesetzes ist erforderlich:
 - 1. die österreichische Staatsbürgerschaft oder die Staatsbürgerschaft einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder die Staatsbürgerschaft der Schweizerischen Eidgenossenschaft,
 - 2. die allgemeine Berufsberechtigung als Apotheker gemäß § 3b,
 - 3. die Leitungsberechtigung auf Grund einer nach Erfüllung des Erfordernisses gemäß Z 2 zurückgelegten fachlichen Tätigkeit der in Abs. 2 bezeichneten Art und Dauer,
@@ -43,24 +41,29 @@ Die für den allgemeinen Verkehr bestimmten Apotheken (öffentliche Apotheken) s
 - 5. die Verläßlichkeit mit Beziehung auf den Betrieb einer Apotheke,
 - 6. die gesundheitliche Eignung, die durch ein amtsärztliches Zeugnis nachzuweisen ist und
 - 7. die für die Leitung einer Apotheke erforderlichen Kenntnisse der deutschen Sprache.
-(2) Fachliche Tätigkeit im Sinne des Abs. 1 Z 3 ist eine fünfjährige pharmazeutische Tätigkeit in einer öffentlichen Apotheke oder Anstaltsapotheke in einer Vertragspartei des EWR-Abkommens oder in der Schweiz.
+(2) Fachliche Tätigkeit im Sinne des Abs. 1 Z 3 ist eine fünfjährige pharmazeutische Tätigkeit in einer öffentlichen Apotheke oder Anstaltsapotheke in einer Vertragspartei des EWR-Abkommens oder in der Schweiz. Eine pharmazeutische Tätigkeit in einer Militärapotheke (§ 66a) ist in der Dauer von bis zu zwei Jahren auf die fachliche Tätigkeit gemäß Abs. 1 Z 3 anzurechnen.
 (3) Der Berechnung der Dauer der fachlichen Tätigkeit im Sinne des Abs. 1 Z 3 ist eine im Volldienst tatsächlich zurückgelegte Dienstverwendung zu Grunde zu legen. Im Teildienst zurückgelegte Zeiten sind nur mit ihrem verhältnismäßigen Anteil anzurechnen.
 (4) Näheres über den für die Leitung einer Apotheke erforderlichen Nachweis ausreichender Kenntnisse der deutschen Sprache gemäß Abs. 1 Z 7 und über die Organisation und Durchführung der Deutschprüfung, einschließlich eines für die Durchführung der Prüfung zu entrichtenden Prüfungsentgeltes hat die Österreichische Apothekerkammer durch Verordnung im übertragenen Wirkungsbereich zu regeln. Bei der Festsetzung des Prüfungsentgeltes ist auf den mit der Organisation und Durchführung der Prüfung verbundenen Zeit- und Sachaufwand Bedacht zu nehmen.
 (5) Als Nachweis gemäß Abs. 1 Z 2 gilt für Personen gemäß § 62b Abs. 1 das Zeugnis über die Ablegung der Prüfung für den Apothekerberuf.
-(6) Von der Erlangung der Konzession zum Betrieb einer öffentlichen Apotheke im Sinne dieses Bundesgesetzes ist ausgeschlossen, wer länger als drei Jahre in keiner öffentlichen Apotheke oder Anstaltsapotheke tätig war und nicht seit wenigstens sechs Monaten eine solche Tätigkeit wieder ausübt.
+(6) Von der Erlangung der Konzession zum Betrieb einer öffentlichen Apotheke ist ausgeschlossen, wer
+- 1. länger als drei Jahre in keiner öffentlichen Apotheke oder Anstaltsapotheke tätig war und nicht seit wenigstens sechs Monaten eine solche Tätigkeit wieder ausübt, oder
+- 2. zum Zeitpunkt der Einbringung des Konzessionsantrags das 65. Lebensjahr vollendet hat.
 (7) Von der Erlangung der Konzession zum Betrieb einer neu zu errichtenden öffentlichen Apotheke ist ausgeschlossen, wer im Besitz einer rechtskräftigen Konzession zum Betrieb einer öffentlichen Apotheke ist oder war, wenn nach Zurücklegung der Konzession oder Zurücknahme der Konzession gemäß § 19 Abs. 1 nicht fünf Jahre vergangen sind. Dies gilt nicht, wenn ein Konzessionsinhaber nach Zurücklegung der Konzession für eine bereits in Betrieb genommene Apotheke und Stilllegung des Betriebs um die Konzession zum Betrieb einer neu zu errichtenden öffentlichen Apotheke ansucht.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40179702","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 3a","id":"NOR40260740","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Staatliches Apothekerdiplom**
 § 3a. (1) Personen, die an einer österreichischen Universität den akademischen Grad eines Magisters der Pharmazie erworben haben oder deren ausländischer Studienabschluss von einer österreichischen Universität als dem inländischen Studienabschluss entsprechend nostrifiziert wurde und die die allgemeine Berechtigung zur Berufsausübung erlangen wollen, haben in einer öffentlichen Apotheke oder Anstaltsapotheke eine einjährige fachliche Ausbildung zu absolvieren und die Prüfung für den Apothekerberuf vor der Prüfungskommission der Österreichischen Apothekerkammer erfolgreich abzulegen.
-(1a) Die Österreichische Apothekerkammer hat in anderen Mitgliedstaaten des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft absolvierte Berufspraktika in der Dauer von bis zu sechs Monaten auf die gemäß Abs. 1 zu absolvierende einjährige fachliche Ausbildung in einer öffentlichen Apotheke oder Anstaltsapotheke anzurechnen, sofern sie der nach Abs. 1b erlassenen Verordnung entsprechen, und in einem Drittland absolvierte Berufspraktika zu berücksichtigen.
-(1b) Der Bundesminister für Gesundheit kann durch Verordnung nähere Bestimmungen über die Voraussetzungen für die Anerkennung von in einem anderen Mitgliedstaat des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft absolvierten Berufspraktika oder für die Berücksichtigung von in einem Drittland absolvierten Berufspraktika erlassen.
-(2) Nach Abschluss der Ausbildung gemäß Abs. 1 hat die Österreichische Apothekerkammer im Wege der Landesgeschäftsstelle, bei der die Prüfung für den Apothekerberuf abgelegt wurde, das Staatliche Apothekerdiplom zu verleihen.
+(2) Personen, deren ausländischer Studienabschluss nostrifiziert wurde, haben der Österreichischen Apothekerkammer vor Aufnahme der einjährigen fachlichen Ausbildung gemäß Abs. 1 einen Nachweis der für die Ausübung des Apothekerberufs erforderlichen Kenntnisse der deutschen Sprache zu erbringen. Anderenfalls hat die Österreichische Apothekerkammer den Antritt der einjährigen fachlichen Ausbildung binnen einer Frist von vier Wochen ab Erbringung des Nachweises zu untersagen. § 3b Abs. 2a gilt.
+(3) Die Österreichische Apothekerkammer hat in einem anderen Mitgliedstaat des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft absolvierte Berufspraktika sowie in Militärapotheken (§ 66a) und in Apotheken von akademischen Ausbildungsstätten für Veterinärmedizin absolvierte Zeiten einer fachlichen Ausbildung in der Dauer von bis zu sechs Monaten auf die gemäß Abs. 1 zu absolvierende einjährige fachliche Ausbildung in einer öffentlichen Apotheke oder Anstaltsapotheke anzurechnen, sofern sie der nach Abs. 1b erlassenen Verordnung entsprechen, und in einem Drittland absolvierte Berufspraktika zu berücksichtigen. (Anm. 1)
+(4) Der für das Gesundheitswesen zuständige Bundesminister kann durch Verordnung nähere Bestimmungen über die Voraussetzungen für die Anerkennung von in einem anderen Mitgliedstaat des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft absolvierten Berufspraktika oder für die Berücksichtigung von in einem Drittland absolvierten Berufspraktika erlassen.
+(5) Nach Abschluss der Ausbildung gemäß Abs. 1 hat die Österreichische Apothekerkammer im Wege der Landesgeschäftsstelle, bei der die Prüfung für den Apothekerberuf abgelegt wurde, das Staatliche Apothekerdiplom zu verleihen.
+(__________
+Anm. 1: Art. 1 Z 8 der Novelle BGBl. I Nr. 22/2024 lautet: „In § 3a Abs. 3 wird die Wortfolge „anderen Mitgliedstaaten“ durch die Wortfolge „einem anderen Mitgliedstaat“ ersetzt und nach dem Wort „Berufspraktika“ die Wortfolge „sowie in Militärapotheken (§ 66a) und in Apotheken von akademischen Ausbildungsstätten für Veterinärmedizin absolvierte Zeiten einer fachlichen Ausbildung“ eingefügt.“.“ Gemeint ist nach dem Wort „Berufspraktika“ im ersten Halbsatz.)
 
 ## § 3b
-<!-- {"label":"§ 3b","id":"NOR40179703","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 3b","id":"NOR40260741","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Allgemeine Berufsberechtigung**
 § 3b. (1) Für die Ausübung des Berufes des Apothekers in Österreich ist eine allgemeine Berufsberechtigung erforderlich. Die allgemeine Berufsberechtigung ist gegeben, wenn
@@ -82,17 +85,18 @@ zu erbringen. Die Bescheinigungen dürfen bei ihrer Vorlage nicht älter als dre
 - 2. ein disziplinarrechtliches, verwaltungsrechtliches, verwaltungsstrafrechtliches oder justizstrafrechtliches Verfahren anhängig ist, oder
 - 3. eine disziplinarrechtliche, verwaltungsrechtliche, verwaltungsstrafrechtliche oder justizstrafrechtliche Maßnahme verhängt worden ist.
 (4) Liegen die Voraussetzungen für die Erteilung der allgemeinen Berufsberechtigung gemäß Abs. 1 vor, hat die Österreichische Apothekerkammer mit Bescheid ohne Aufschub innerhalb einer Frist von drei Monaten ab dem Zeitpunkt, zu dem der Antrag samt den erforderlichen Unterlagen vollständig eingereicht worden ist, die allgemeine Berufsberechtigung zur Berufsausübung zu erteilen. Liegen diese Voraussetzungen nicht vor, ist die allgemeine Berufsberechtigung zur Berufsausübung innerhalb einer Frist von drei Monaten zu untersagen.
+(5) Der Beruf des Apothekers darf nur selbständig als Konzessionsinhaber, Miteigentümer oder Pächter einer Apotheke oder unselbständig in einem Anstellungsverhältnis zu einer Apotheke ausgeübt werden.
 
 ## § 3c
-<!-- {"label":"§ 3c","id":"NOR40243899","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
+<!-- {"label":"§ 3c","id":"NOR40260742","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Anerkennung von Ausbildungsnachweisen**
 § 3c. (1) Über Anträge auf Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise (Ausbildungsnachweise), die andere Vertragsparteien des EWR-Abkommens oder die Schweizerische Eidgenossenschaft zur Ausübung des Apothekerberufes ausstellen, hat die Österreichische Apothekerkammer nach Maßgabe der nachstehenden Bestimmungen zu entscheiden.
-(2) Die Österreichische Apothekerkammer hat die in Anhang V Nummer 5.6.2. der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen angeführten Ausbildungsnachweise, ABl. Nr. L 255 vom 30.09.2005 S. 22, in der Fassung der Richtlinie 2013/55/EU, ABl. Nr. L 345 vom 28.12.2013 S. 132, die die Mindestanforderungen für die Ausbildung nach Art. 44 der Richtlinie 2005/36/EG erfüllen, anzuerkennen, wenn die Ausbildungsnachweise von den zuständigen Stellen der Mitgliedstaaten ausgestellt und erforderlichenfalls mit den Bescheinigungen versehen sind, die in Anhang V Nummer 5.6.2. der Richtlinie 2005/36/EG angeführt sind.
+(2) Die Österreichische Apothekerkammer hat die in Anhang V Nummer 5.6.2. der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen angeführten Ausbildungsnachweise, ABl. Nr. L 255 vom 30.09.2005 S. 22, in der Fassung der Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung, ABl. Nr. L 095 vom 9.4.2016 S. 20 und des Delegierten Beschlusses (EU) 2021/2183 zur Änderung des Anhangs V der Richtlinie 2005/36/EG hinsichtlich von Ausbildungsnachweisen und den Titeln von Ausbildungsgängen, ABl. Nr. L 444 S. 16, die die Mindestanforderungen für die Ausbildung nach Art. 44 der Richtlinie 2005/36/EG erfüllen, anzuerkennen, wenn die Ausbildungsnachweise von den zuständigen Stellen der Mitgliedstaaten ausgestellt und erforderlichenfalls mit den Bescheinigungen versehen sind, die in Anhang V Nummer 5.6.2. der Richtlinie 2005/36/EG angeführt sind.
 (3) Die Österreichische Apothekerkammer hat Ausbildungsnachweise, die die Mindestanforderungen für die Ausbildung nach Art. 44 der Richtlinie 2005/36/EG erfüllen, anzuerkennen, wenn die Ausbildungsnachweise zwar nicht den im Anhang V Nummer 5.6.2. der Richtlinie 2005/36/EG verwendeten Bezeichnungen entsprechen, ihnen jedoch eine von den zuständigen Behörden oder Stellen ausgestellte Bescheinigung beigefügt ist, nach der feststeht, oder wenn sonst feststeht, dass diese Ausbildungsnachweise den Abschluss einer Ausbildung nach Art. 44 der Richtlinie 2005/36/EG bestätigen und vom Mitgliedstaat, der sie ausgestellt hat, den im Anhang V Nummer 5.6.2. der Richtlinie 2005/36/EG angeführten Ausbildungsnachweisen gleichgestellt werden.
 (4) Die Österreichische Apothekerkammer hat Ausbildungsnachweise, die nicht alle Anforderungen nach Art. 44 der Richtlinie 2005/36/EG erfüllen, anzuerkennen, sofern
 - 1. diese Nachweise den Abschluss einer Ausbildung belegen, die vor den im Anhang V Nummer 5.6.2. der Richtlinie 2005/36/EG aufgeführten Stichtagen begonnen wurde, oder die Nachweise im jeweiligen Mitgliedstaat die gleiche Rechtsgültigkeit haben, wie die von ihm verliehenen Ausbildungsnachweise und
-- 2. diesen eine Bescheinigung darüber beigefügt ist, dass der Inhaber während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang ununterbrochen tatsächlich und rechtmäßig im Volldienst als Apotheker tätig gewesen ist. Im Teildienst zurückgelegte Zeiten sind dabei mit ihrem verhältnismäßigen Anteil zu berücksichtigen.
+- 2. diesen eine Bescheinigung darüber beigefügt ist, dass der Inhaber während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang ununterbrochen tatsächlich und rechtmäßig im Volldienst in einem Mitgliedstaat des EWRAbkommens oder der Schweizerischen Eidgenossenschaft als Apotheker tätig gewesen ist. Im Teildienst zurückgelegte Zeiten sind dabei mit ihrem verhältnismäßigen Anteil zu berücksichtigen.
 (5) Erfüllt der Antragsteller die Anforderungen der Berufspraxis nach Abs. 4 Z 2 nicht voll, hat die Österreichische Apothekerkammer den Ausbildungsnachweis des Antragstellers auf Grund dessen bisheriger Tätigkeit nach Maßgabe der Abs. 7 und 7a anzuerkennen.
 (6) Von einem Drittstaat ausgestellte Ausbildungsnachweise werden Ausbildungsnachweisen gemäß Abs. 1 gleichgestellt, sofern der Inhaber des Ausbildungsnachweises
 - 1. in einem anderen Mitgliedstaat der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft zur Ausübung des Apothekerberufes berechtigt ist,
@@ -107,7 +111,7 @@ zu erbringen. Die Bescheinigungen dürfen bei ihrer Vorlage nicht älter als dre
 (7d) Der Antragsteller hat
 - 1. einen Nachweis seiner Staatsangehörigkeit,
 - 2. seinen Ausbildungsnachweis, den Nachweis über die Berufsberechtigung im Herkunftsstaat und gegebenenfalls den Nachweis über erworbene Berufserfahrung,
-- 3. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Zuverlässigkeit gemäß § 3b Abs. 3a und
+- 3. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Zuverlässigkeit gemäß § 3b Abs. 3a,
 - 4. eine Bescheinigung des Herkunftsstaates, dass die Berufsausübung nicht vorübergehend oder endgültig untersagt wurde und keine Vorstrafen vorliegen, und
 - 5. einen Nachweis eines Wohnsitzes oder eines Zustellungsbevollmächtigten in Österreich
 vorzulegen. Nachweise gemäß Z 3 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Im Fall begründeter Zweifel und soweit unbedingt geboten, können durch die Österreichische Apothekerkammer zusätzlich beglaubigte Kopien und erforderlichenfalls beglaubigte Übersetzungen der Urkunden und Bescheinigungen verlangt werden. Über eine Änderung des Wohnsitzes oder des Zustellungsbevollmächtigten (Z 5) hat der Antragsteller die Österreichische Apothekerkammer umgehend zu benachrichtigen.
@@ -131,18 +135,19 @@ sind Staatsangehörigen von Vertragsparteien des EWR-Abkommens oder der Schweize
 (16) Liegen die Voraussetzungen für die Ausstellung des Europäischen Berufsausweises nicht vor, hat die Österreichische Apothekerkammer den Antrag auf Ausstellung des Europäischen Berufsausweises mit Bescheid abzuweisen.
 (17) Die Österreichische Apothekerkammer hat einen von ihr ausgestellten Europäischen Berufsausweis eines Apothekers mit Bescheid zu widerrufen, wenn sich herausstellt, dass die Voraussetzungen für seine Ausstellung schon ursprünglich nicht vorgelegen oder nachträglich weggefallen sind.
 (18) Die Österreichische Apothekerkammer hat eingehende Warnungen gemäß den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und des Kapitels II der Durchführungsverordnung (EU) 2015/983 zu bearbeiten und die von ihr ausgestellten Europäischen Berufsausweise der von einer Warnung betroffenen Apotheker zu aktualisieren.
-(19) Der Bundesminister für Gesundheit kann durch Verordnung nähere Bestimmungen über die Verfahren gemäß Abs. 14 bis 18 erlassen.
+(19) Der für das Gesundheitswesen zuständige Bundesminister kann durch Verordnung nähere Bestimmungen über die Verfahren gemäß Abs. 14 bis 18 erlassen.
 
 ## § 3d
-<!-- {"label":"§ 3d","id":"NOR40179705","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 3d","id":"NOR40260743","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Aberkennung und Erlöschen der allgemeinen Berufsberechtigung**
-§ 3d. (1) Die allgemeine Berufsberechtigung eines Apothekers ist von der Österreichischen Apothekerkammer mit Bescheid abzuerkennen, wenn sich herausstellt, dass das Vorliegen der Zuverlässigkeit oder einer wesentlichen Voraussetzung zur Anerkennung eines Ausbildungsnachweises bei Beurteilung der allgemeinen Berufsberechtigung zu Unrecht als erfüllt beurteilt worden ist.
+§ 3d. (1) Die allgemeine Berufsberechtigung eines Apothekers ist von der Österreichischen Apothekerkammer mit Bescheid abzuerkennen, wenn sich herausstellt, dass die Zuverlässigkeit oder eine Voraussetzung für die Erteilung gemäß § 3b Abs. 1 im Zeitpunkt der Erteilung der allgemeinen Berufsberechtigung zu Unrecht als erfüllt beurteilt worden ist.
 (1a) Die Österreichische Apothekerkammer hat die allgemeine Berufsberechtigung eines Apothekers mit Bescheid abzuerkennen, wenn der Apotheker wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe oder zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mehr als sechs Monaten verurteilt wurde, solange die Verurteilung nicht getilgt ist, und nach der Eigenart der begangenen strafbaren Handlung oder nach der Persönlichkeit des Verurteilten hinsichtlich der möglichen Begehung einer gleichen oder ähnlichen strafbaren Handlung für die Ausübung des Apothekerberufes ungeeignet erscheint.
 (2) Die allgemeine Berufsberechtigung eines Apothekers erlischt, wenn in einem Disziplinarerkenntnis ein Verbot der Berufsausübung gemäß § 41 Abs. 1 Z 6 Apothekerkammergesetz 2001 ausgesprochen wird.
 (3) Im Falle der Aberkennung der allgemeinen Berufsberechtigung gemäß Abs. 1 oder 1a kann ein Antrag auf neuerliche Erteilung frühestens nach Ablauf von sechs Monaten nach Rechtskraft des Bescheides gemäß Abs. 1 oder 1a gestellt werden.
 (4) Im Falle des Erlöschens der allgemeinen Berufsberechtigung nach Abs. 2 kann ein Antrag auf neuerliche Erteilung frühestens drei Monate vor Ablauf der Frist gestellt werden, für die dem Antragsteller die Berufsausübung untersagt worden ist.
-(5) Die Österreichische Apothekerkammer hat die zuständigen Behörden der anderen Vertragsparteien des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach Rechtskraft der Entscheidung gemäß Abs. 1, 1a oder 2 oder gemäß § 41 Abs. 1 Z 3, oder Z 5 Apothekerkammergesetz 2001 nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 über die Aberkennung oder das Erlöschen der allgemeinen Berufsberechtigung gemäß den Abs. 1, 1a und 2 zu unterrichten. Hierüber ist der Berufsangehörige schriftlich zu unterrichten. Er kann eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen. Im Falle einer neuerlichen Erteilung der allgemeinen Berufsberechtigung gemäß Abs. 4 sind die zuständigen Behörden der anderen Vertragsparteien des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft unverzüglich über diese Tatsache zu unterrichten und ist die Warnung binnen drei Tagen nach rechtskräftiger Entscheidung aus dem IMI zu löschen.
+(5) Die Österreichische Apothekerkammer hat die zuständigen Behörden der anderen Vertragsparteien des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach Rechtskraft der Entscheidung gemäß Abs. 1, 1a oder 2 oder gemäß § 41 Abs. 1 Z 3, oder Z 5 Apothekerkammergesetz 2001 nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 über die Aberkennung oder das Erlöschen der allgemeinen Berufsberechtigung gemäß den Abs. 1, 1a und 2 oder über die Entziehung des Rechts auf Ausbildung von Aspiranten oder zur Leitung einer Apotheke zu unterrichten. Hierüber ist der Berufsangehörige schriftlich zu unterrichten. Er kann eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen. Im Falle einer neuerlichen Erteilung der allgemeinen Berufsberechtigung gemäß Abs. 4 oder der Wiedererteilung des Rechts auf Ausbildung von Aspiranten oder zur Leitung einer Apotheke sind die zuständigen Behörden der anderen Vertragsparteien des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft unverzüglich über diese Tatsache zu unterrichten und ist die Warnung binnen drei Tagen nach rechtskräftiger Entscheidung aus dem IMI zu löschen.
+(6) Im Falle der Aberkennung oder des Erlöschens der allgemeinen Berufsberechtigung gemäß dieser Bestimmung ist der Österreichischen Apothekerkammer auf deren Verlangen die Urkunde über die Erteilung der allgemeinen Berufsberechtigung unverzüglich zur Einziehung zu übermitteln.
 
 ## § 3e
 <!-- {"label":"§ 3e","id":"NOR40243900","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
@@ -197,13 +202,13 @@ aufgenommen werden.
 (16) Für die Berechtigung zur vorübergehenden Erbringung von Dienstleistungen gilt § 3d sinngemäß.
 
 ## § 3h
-<!-- {"label":"§ 3h","id":"NOR40179709","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 3h","id":"NOR40260744","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Vorübergehende Erbringung von Dienstleistungen – Europäischer Berufsausweis**
 § 3h. (1) Die Österreichische Apothekerkammer hat auf Antrag das Verfahren betreffend die vorübergehende Dienstleistungserbringung gemäß § 3g im Wege des Europäischen Berufsausweises nach den Bestimmungen der Artikel 4a ff der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 durchzuführen.
 (2) Auf Antrag von Personen, die in Österreich den Apothekerberuf rechtmäßig ausüben und in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft im Wege des Europäischen Berufsausweises die vorübergehende Dienstleistungserbringung elektronisch beantragen, sind von der Österreichischen Apothekerkammer die für den Herkunftsstaat nach den Bestimmungen der Artikel 4a ff der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zugewiesenen Aufgaben durchzuführen.
 (3) § 3c Abs. 10a und 16 bis 18 gelten sinngemäß.
-(4) Der Bundesminister für Gesundheit kann durch Verordnung nähere Bestimmungen über das Verfahren gemäß Abs. 1 und 2 festlegen.
+(4) Der für das Gesundheitswesen zuständige Bundesminister kann durch Verordnung nähere Bestimmungen über das Verfahren gemäß Abs. 1 und 2 festlegen.
 
 ## § 3i
 <!-- {"label":"§ 3i","id":"NOR40243904","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
@@ -222,11 +227,10 @@ aufgenommen werden.
 (4) Für den partiellen Berufszugang gilt § 3d sinngemäß.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12128911","since":"1994-01-01","amended_by":"BGBl. Nr. 96/1993"} -->
+<!-- {"label":"§ 4","id":"NOR40260745","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Leitung**
-§ 4. (1) Eine öffentliche Apotheke ist durch den Konzessionsinhaber, Pächter oder Leiter (§§ 17a und 17b) zu führen. Die Leitung ist persönlich auszuüben.
-(2) Der Pächter oder Leiter (§§ 17a und 17b) einer öffentlichen Apotheke muß denselben Bedingungen entsprechen, welche für die Erlangung der Berechtigung zum selbständigen Betrieb einer öffentlichen Apotheke vorgesehen sind.
+§ 4. Eine öffentliche Apotheke ist durch den Konzessionsinhaber, Pächter oder Leiter (§§ 17a und 17b) zu führen. Die Leitung ist persönlich auszuüben.
 
 ## § 4a
 <!-- {"label":"§ 4a","id":"NOR40161741","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
@@ -243,11 +247,25 @@ aufgenommen werden.
 (6) Der Konzessionsinhaber, Pächter oder Leiter hat den Kunden oder den zu ihrer gesetzlichen Vertretung befugten Personen auf Nachfrage Auskunft über die abgeschlossene Berufshaftpflichtversicherung, insbesondere den Versicherer, zu erteilen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40253475","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
+<!-- {"label":"§ 5","id":"NOR40260746","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**Ausbildung, Prüfung und Tätigkeitsbereiche der Apotheker**
-§ 5. (1) Der Bundesminister für Gesundheit, Familie und Jugend hat die Ausbildung, die Verwendung während der Ausbildung und die Prüfung für den Apothekerberuf (§ 3a Abs. 1), die den Apothekern vorbehaltenen Tätigkeiten in Apotheken sowie nähere Bestimmungen über die für den Erhalt der Berechtigung zum Betrieb einer öffentlichen Apotheke oder die für deren Wiedererlangung erforderliche Dienstzeit (§ 3 Abs. 6) nach Anhören der Österreichischen Apothekerkammer durch Verordnung zu regeln. Den Apothekern als pharmazeutischen Fachkräften vorbehaltene Tätigkeiten in Apotheken sind insbesondere die Entwicklung, Herstellung und Prüfung von Arzneimitteln, die Abgabe von den Apotheken vorbehaltenen Arzneimitteln, die Beratungs- und Informationstätigkeit über Arzneimittel sowie die Überprüfung von Arzneimittelvorräten in Krankenanstalten.
-(2) Angehörige des pharmazeutischen Fachpersonals dürfen eigenverantwortlich SARS-CoV-2-Tests durchführen und auswerten. Im Fall der Auswertung der SARS-CoV-2-Tests gilt § 28c Abs. 1, 4 und 5 des Epidemiegesetzes 1950 (EpiG), BGBl. Nr. 186/1950, in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2022.
+**Tätigkeitsbereiche, Ausbildung und Prüfung der Apotheker**
+§ 5. (1) Die den Apothekern vorbehaltenen Tätigkeiten in Apotheken sind insbesondere
+- 1. die Abgabe von den Apotheken vorbehaltenen Arzneimitteln und Medizinprodukten,
+- 2. die klinische Pharmazie einschließlich Medikationsmanagement und Medikationsanalyse,
+- 3. die Entwicklung, Herstellung und Prüfung von Arzneimitteln,
+- 4. die Beratungs- und Informationstätigkeit über Arzneimittel und
+- 5. die Überprüfung von Arzneimittelvorräten in Krankenanstalten.
+Die den Apothekern vorbehaltenen Tätigkeiten dürfen ausschließlich über eine Apotheke ausgeübt werden.
+(2) Apotheker dürfen in Apotheken eigenverantwortlich
+- 1. standardisierte Untersuchungen mittels Schnelltestverfahren (PointofCare-Testing) im Rahmen der patientennahen Labordiagnostik durchführen; dies umfasst die Blutentnahme aus der Kapillare sowie die Sekretentnahme mittels Abstrichs aus der Nase und dem Rachen;
+- 2. medizinische Basisdaten (Puls, Blutdruck, Temperatur, Gewicht, Größe) erheben.
+(3) Apotheken, in denen Tests gemäß Abs. 2 durchgeführt werden, gelten als Einrichtungen des Gesundheitswesens gemäß Art. 2 Z 36 der Verordnung (EU) 2017/745 über Medizinprodukte, zur Änderung der Richtlinie 2001/83/EG, der Verordnung (EG) Nr. 178/2002 und der Verordnung (EG) Nr. 1223/2009 und zur Aufhebung der Richtlinien 90/385/EWG und 93/42/EWG, ABl. Nr. L 117 vom 05.05.2017 S. 1. Sie sind vor Aufnahme ihrer Tätigkeit verpflichtet, dies der zuständigen Bezirksverwaltungsbehörde unter Nachweis ihrer fachlichen Eignung zu melden. Dabei gilt die Tätigkeit als genehmigt, wenn sie nicht innerhalb von acht Wochen untersagt wird. Besteht der begründete Verdacht, dass gegen die Bestimmungen der Verordnung (EU) 2017/745 oder des Medizinproduktegesetzes 2021, BGBl. I Nr. 122/2021 in der Fassung BGBl. I Nr. 27/2023, verstoßen und dadurch eine Gefahr für Leib, Leben oder Gesundheit herbeigeführt wird, hat die zuständige Bezirksverwaltungsbehörde die Tätigkeit zu untersagen.
+(4) Der für das Gesundheitswesen zuständige Bundesminister hat durch Verordnung
+- 1. die Ausbildung, den Verlust der Berechtigung zur Ausbildung, die Verwendung während der Ausbildung und die Prüfung für den Apothekerberuf,
+- 2. die für den Erhalt der Konzession zum Betrieb einer öffentlichen Apotheke oder die für deren Wiedererlangung erforderliche Dienstzeit (§ 3 Abs. 6) und
+- 3. die Verwendung des nichtpharmazeutischen Personals in Apotheken
+nach Anhörung der Österreichischen Apothekerkammer zu regeln.
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR40253474","since":"2023-07-11","amended_by":"BGBl. I Nr. 72/2023"} -->
@@ -266,14 +284,11 @@ sowie dafür zu werben.
 - 5. die Zuweisung an bestimmte Apotheken, wenn dies aus medizinischen Gründen im Einzelfall zur Versorgung des Patienten aufgrund eingeschränkter Verfügbarkeit unbedingt erforderlich ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12128913","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 6","id":"NOR40260747","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**§ 6.**
-**Betriebsanlage und Einrichtung.**
-Die zur Bereitung, zum Verkaufe und zur Aufbewahrung von Heilmitteln, sowie für die Dienstbereitschaft bestimmten Räume einer öffentlichen Apotheke oder einer Filiale einer solchen, sowie die Einrichtungen derselben müssen den Anforderungen entsprechen, welche mit Rücksicht auf die Bedeutung eines klaglosen Betriebes der Apotheken für die öffentliche Sanitätspflege geboten sind.
-Vor der Inbetriebnahme einer öffentlichen Apotheke ist die behördliche Genehmigung für die Betriebsanlage derselben zu erwirken. Eine Änderung der Betriebsanlage bedarf gleichfalls der behördlichen Genehmigung.
-Wenn sich nachträglich Übelstände zeigen, deren Abstellung nach den Vorschriften des ersten Absatzes notwendig ist, so sind die erforderlichen Vorkehrungen nach Maßgabe der behördlichen Anordnungen zu treffen.
-Ein Wechsel in der Person des Inhabers einer öffentlichen Apotheke bedingt nicht eine neue Genehmigung der Betriebsanlage.
+**Betriebsanlage und Ausstattung**
+§ 6. (1) Die Betriebsräume von öffentlichen Apotheken und Filialapotheken sowie deren Ausstattung müssen einen ordnungsgemäßen Apothekenbetrieb und die ordnungsgemäße Arzneimittelversorgung der Bevölkerung sicherstellen.
+(2) Öffentliche Apotheken und Filialapotheken dürfen erst nach einer Genehmigung der Betriebsanlage in Betrieb genommen werden. Jede wesentliche Änderung der Betriebsanlage, die Auswirkungen auf den ordnungsgemäßen Apothekenbetrieb oder die ordnungsgemäße Arzneimittelversorgung haben kann, wie etwa wesentliche räumliche Veränderungen und Umwidmungen von Betriebsräumen, bedarf einer Genehmigung.
 
 ## § 6a
 <!-- {"label":"§ 6a","id":"NOR40203846","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
@@ -283,74 +298,115 @@ Ein Wechsel in der Person des Inhabers einer öffentlichen Apotheke bedingt nich
 (2) Öffentliche Apotheken sind berechtigt, personenbezogene Daten an Dritte zu übermitteln, sofern und in dem Umfang dies gesetzlich vorgesehen ist.
 (3) Die gemäß Abs. 1 verarbeiteten personenbezogenen Daten dürfen so lange gespeichert werden, wie es ihr gesetzlich vorgesehener Zweck erfordert. Hinsichtlich der Verarbeitung personenbezogener Daten gemäß Abs. 1 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 Datenschutz-Grundverordnung ausgeschlossen.
 
-## § 7
-<!-- {"label":"§ 7","id":"NOR12128914","since":"1960-04-16","amended_by":"BGBl. Nr. 86/1960"} -->
+## § 6b
+<!-- {"label":"§ 6b","id":"NOR40260798","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**§ 7.**
-**Regelung des Betriebes Arzneitaxe.**
-Insoweit die Bestimmungen dieses Gesetzes nicht bereits Vorschriften über den Betrieb der Apotheken enthalten, hat die Regelung dieses Betriebes im Verordnungswege zu erfolgen.
-Hiezu gehört insbesondere die Erlassung von Vorschriften darüber, welche Artikel in einer Apotheke geführt werden dürfen und welche Artikel vorrätig gehalten werden müssen, ferner die Festsetzung des Maximalpreises für die vorbezeichneten Artikel und deren Verpackung sowie die Bestimmung des Maximalentgeltes für die im Betriebe der Apotheke geleisteten Arbeiten (Arzneitaxe).
-Bei der Erlassung der Arzneitaxe ist auf die Anordnung entsprechender Nachlässe für den Bedarf der öffentlichen Armenversorgung, für den Bedarf von Kranken- und Humanitätsanstalten und Krankenkassen sowie für Personen, deren Armut durch ein behördliches Zeugnis bestätigt ist, Bedacht zu nehmen.
+**Verschwiegenheit**
+§ 6b. (1) Alle in der Apotheke tätigen Personen sind auch über das Ende ihrer Tätigkeit hinaus zur Verschwiegenheit über alle ihnen ausschließlich in Ausübung ihrer Tätigkeit anvertrauten oder bekannt gewordenen Geheimnisse verpflichtet.
+(2) Die Verschwiegenheitspflicht besteht nicht, wenn
+- 1. eine zulässige Datenübermittlung gemäß § 6a Abs. 2 vorliegt, oder
+- 2. Durchbrechungen der Verschwiegenheit gesetzlich vorgesehen sind, oder
+- 3. die betroffene Person die in der Apotheke tätigen Personen von ihrer Verschwiegenheitspflicht entbunden hat, oder
+- 4. die Offenbarung des Geheimnisses nach Art und Inhalt zum Schutz höherwertiger Interessen
+  - a) der öffentlichen Gesundheitspflege, oder
+  - b) der Rechtspflege, oder
+  - c) von einwilligungsunfähigen Personen im Zusammenhang mit der Bereitstellung der für die Behandlungskontinuität unerlässlichen Eckdaten gegenüber den mit der Pflege betrauten Personen
+unbedingt erforderlich ist.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40260748","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
+
+**Apothekenbetriebsordnung und Arzneitaxe**
+§ 7. (1) Der für das Gesundheitswesen zuständige Bundesminister hat durch Verordnung eine Betriebsordnung für den Betrieb von öffentlichen Apotheken, Filialapotheken, Anstaltsapotheken, von ärztlichen und tierärztlichen Hausapotheken sowie für Apotheken von akademischen Ausbildungsstätten für Veterinärmedizin zu erlassen. Diese hat insbesondere nähere Bestimmungen zu enthalten über:
+- 1. die Ausübung der Tätigkeiten in Apotheken gemäß § 5 Abs. 1,
+- 2. die Apothekenleitung und das Apothekenpersonal,
+- 3. die Betriebsanlage sowie die Mindestgröße, Widmung, Lage, Beschaffenheit, Ausstattung und Einrichtung der Apothekenbetriebsräume,
+- 4. die Geräte und Arbeitsplätze für Zubereitungen,
+- 5. die Verpflichtung zur Vorrathaltung von Arzneimitteln zur ordnungsgemäßen Versorgung der Bevölkerung,
+- 6. die Beschaffenheit und Kennzeichnung der Behältnisse,
+- 7. die Lagerung, Prüfung, magistrale und offizinale Herstellung (Rezeptur und Rezepturvorrat) und Herstellung apothekeneigener Arzneispezialitäten, die Neuverblisterung sowie Abgabe von Arzneimitteln,
+- 8. die Sicherstellung der pharmazeutischen Information und Beratung vor Ort bei Versorgung immobiler Bewohner von Alten- oder Pflegeheimen oder sonstigen Betreuungseinrichtungen,
+- 9. erforderlichenfalls die Kriterien für die Festsetzung der Notfallbereitschaft gemäß § 8 Abs. 3, und
+- 10. die Führung und Aufbewahrung von Vormerkungen und Aufzeichnungen.
+(2) Der für das Gesundheitswesen zuständige Bundesminister hat durch Verordnung die Maximalaufschläge oder Maximalpreise für die an den Verbraucher abzugebenden Arzneimittel und Behältnisse sowie die Maximalvergütungssätze für die bei der Herstellung der Arzneimittel in den Apotheken aufgewendeten Arbeiten festzusetzen. Dabei ist auf die Anordnung entsprechender Nachlässe für den Bund, die Länder und die Gemeinden sowie die von ihnen verwalteten Fonds und Anstalten, die Träger der Sozialversicherung und gemeinnützige Krankenanstalten als begünstigte Bezieher Bedacht zu nehmen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40221535","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 8","id":"NOR40260749","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**Betriebszeiten und Bereitschaftsdienst**
-§ 8. (1) Die Zeiten, während derer die öffentlichen Apotheken für den Kundenverkehr an Werktagen offen zu halten haben (Betriebszeiten), sind von der Bezirksverwaltungsbehörde unter Bedachtnahme auf die örtlichen Verhältnisse so festzusetzen, daß die wöchentliche Betriebszeit 48 Stunden nicht überschreitet und eine tägliche Mittagssperre von ungefähr zwei Stunden eingehalten wird. Befinden sich in einem Ort mehrere öffentliche Apotheken, so sind für sie gleiche Betriebszeiten festzulegen.
-(2) Für die Sperrzeiten ist von der Bezirksverwaltungsbehörde in Orten mit mehreren öffentlichen Apotheken ein Bereitschaftsdienst festzusetzen, wobei die Zahl und Auswahl der Apotheken, die gleichzeitig Bereitschaftsdienst zu versehen haben, dem Bedarf der Bevölkerung anzupassen ist. Die Bereitschaftsdienst haltenden Apotheken haben außerhalb der gemäß Abs. 1 festgesetzten Betriebszeiten ständig dienstbereit zu sein; ein Offenhalten während dieser Zeiten kann von der Bezirksverwaltungsbehörde bewilligt werden, wenn hiefür ein Bedarf gegeben ist.
-(3) In Orten mit nur einer öffentlichen Apotheke muß der Apothekenleiter oder ein anderer allgemein berufsberechtigter Apotheker auch außerhalb der gemäß Abs. 1 festgesetzten Betriebszeiten zur Abgabe von Arzneimitteln in dringenden Fällen rasch erreichbar sein.
-(4) An Sonntagen und gesetzlichen Feiertagen sowie an jenen Tagen, die im betreffenden Bundesland wie Feiertage behandelt werden, haben in Orten mit mehreren öffentlichen Apotheken jene Apotheken bis 12 Uhr für den Kundenverkehr offenzuhalten, die in der folgenden Nacht Bereitschaftsdienst versehen. Die Bezirksverwaltungsbehörde kann anstelle des Offenhaltens einen Bereitschaftsdienst bewilligen, wenn dies die Bedarfslage gestattet. Nach 12 Uhr müssen diese Apotheken für dringende Fälle dienstbereit sein, doch kann die Bezirksverwaltungsbehörde auch ein Offenhalten bis längstens 18 Uhr bewilligen, wenn hiefür ein Bedarf gegeben ist. In Orten mit nur einer öffentlichen Apotheke kann die Bezirksverwaltungsbehörde unter Bedachtnahme auf die nach Abs. 1 zulässige wöchentliche Betriebszeit das Offenhalten der Apotheke an Sonntagen und gesetzlichen Feiertagen sowie an jenen Tagen, die im betreffenden Bundesland wie Feiertage behandelt werden bis längstens 12 Uhr bewilligen, wenn dies die örtlichen Verkehrsgepflogenheiten erfordern.
-(5) Die Bezirksverwaltungsbehörde kann hinsichtlich des Bereitschaftsdienstes öffentlicher Apotheken über die Bestimmungen der Abs. 2 bis 4 hinausgehend einen Dienstturnus von Orten mit nur einer öffentlichen Apotheke untereinander oder mit Orten mit mehreren öffentlichen Apotheken zusammen festsetzen, wenn dies für die Arzneimittelversorgung der Bevölkerung zumutbar ist. In solchen Fällen muß der Apothekenleiter oder ein anderer allgemein berufsberechtigter Apotheker während des Bereitschaftsdienstes zur Abgabe von Arzneimitteln anwesend sein.
-(5a) Apotheken, die innerhalb eines Kalenderjahres an mindestens 80 Tagen Bereitschaftsdienst leisten, dürfen diesen in Ruferreichbarkeit (Abs. 3) verrichten.
-(6) Während der Dauer eines gesteigerten Bedarfes an Arzneimitteln hat die Bezirksverwaltungsbehörde abweichende Regelungen über die Sperrzeit, den Bereitschaftsdienst und die Sonn- und Feiertagsruhe in öffentlichen Apotheken zu treffen.
-(7) Vor Erlassung von Verordnungen nach den Abs. 1 bis 5 ist die Landesgeschäftsstelle der Österreichischen Apothekerkammer und die zuständige Arbeiterkammer zu hören. Auf Grund des Abs. 6 erlassene Verordnungen sind ohne Verzug dem Landeshauptmann, der Österreichischen Apothekerkammer und der zuständigen Arbeiterkammer mitzuteilen.
-(8) Waren, deren Verkauf den Apotheken nicht ausschließlich vorbehalten ist, ausgenommen Mittel zur Leistung Erster Hilfe und Verbandstoffe, dürfen während der Ladenschlußzeiten der zu ihrem Verkauf gleichfalls berechtigten Handelsgewerbetreibenden in Apotheken nicht abgegeben werden.
-(9) Wenn es aufgrund von Krisensituationen erforderlich ist, kann die Bezirksverwaltungsbehörde durch Verordnung oder auf Antrag für einen begrenzten Zeitraum abweichende Regelungen über Betriebszeiten und Notfallbereitschaften vorsehen.
+**Öffnungszeiten und Notfallbereitschaft**
+§ 8. (1) Die Bezirksverwaltungsbehörde hat entsprechend dem Bedarf der Bevölkerung unter Bedachtnahme auf die örtlichen Verhältnisse und die Ordinationszeiten der örtlichen Ärzte für Allgemeinmedizin, die in einem dem § 342 Abs. 1 ASVG entsprechenden Vertragsverhältnis stehen, durch Verordnung verpflichtende Kernöffnungszeiten für öffentliche Apotheken festzusetzen. Dabei ist vorzusehen, dass öffentliche Apotheken an jedem Werktag offen zu halten haben. Die Kernöffnungszeiten dürfen innerhalb einer Kalenderwoche insgesamt 36 Stunden nicht unterschreiten. Befinden sich in einer Ortschaft mehrere öffentliche Apotheken, sind die Kernöffnungszeiten einheitlich festzusetzen.
+(2) Öffentliche Apotheken dürfen über die verpflichtenden Kernöffnungszeiten hinausgehend an Werktagen von Montag bis Freitag von 6 Uhr bis 21 Uhr und an Samstagen von 6 Uhr bis 18 Uhr offen halten, wobei die Gesamtöffnungszeit innerhalb einer Kalenderwoche 72 Stunden nicht überschreiten darf. Der Konzessionsinhaber, Pächter oder Leiter einer öffentlichen Apotheke hat der Bezirksverwaltungsbehörde bis zum 30. Juni jeden Kalenderjahres die Öffnungszeiten seiner Apotheke für das folgende Kalenderjahr schriftlich bekanntzugeben. Dies gilt nicht, sofern die zuletzt bekanntgegebenen Öffnungszeiten beibehalten werden. Die bekanntgegebenen Öffnungszeiten sind für das gesamte Kalenderjahr einzuhalten.
+(3) Außerhalb der gemäß Abs. 1 und 2 festgesetzten Öffnungszeiten hat die Bezirksverwaltungsbehörde durch Verordnung Notfallbereitschaften zur Abgabe von Arzneimitteln in dringenden Fällen anzuordnen. Zahl und Auswahl der öffentlichen Apotheken sind entsprechend dem Bedarf der Bevölkerung unter Bedachtnahme auf die örtlichen Verhältnisse sowie die Ordinationszeiten und Notdienste der örtlichen Ärzte für Allgemeinmedizin, die in einem dem § 342 Abs. 1 ASVG entsprechenden Vertragsverhältnis stehen, festzusetzen.
+(4) In einer Verordnung gemäß Abs. 3 kann die Bezirksverwaltungsbehörde die Notfallbereitschaft einer öffentlichen Apotheke für mehrere Ortschaften anordnen, wenn dies für die Arzneimittelversorgung der Bevölkerung zumutbar ist. Wird eine gemeinsame Notfallbereitschaft bezirks- oder landesübergreifend angeordnet, ist zwischen den zuständigen Bezirksverwaltungsbehörden Einvernehmen herzustellen.
+(5) Während der Notfallbereitschaft hat ein allgemein berufsberechtigter Apotheker in der Apotheke dienstbereit zu sein. Wird für eine öffentliche Apotheke innerhalb eines Kalenderjahrs an mindestens 80 Tagen Notfallbereitschaft angeordnet, kann diese als Rufbereitschaft verrichtet werden.
+(6) Soweit es für die ordnungsgemäße Arzneimittelversorgung unbedingt erforderlich ist, kann in einer Verordnung gemäß Abs. 3 unter Berücksichtigung der betrieblichen Verhältnisse ein Offenhalten während der Notfallbereitschaft vorgesehen werden.
+(7) Die Bezirksverwaltungsbehörde kann durch Verordnung abweichende Regelungen über die Öffnungszeiten und die Notfallbereitschaft für die jeweils erforderliche Dauer anordnen, wenn
+- 1. dies auf Grund eines gesteigerten Bedarfs oder auf Grund von Krisensituationen, höherer Gewalt oder anderen wesentlichen Umständen, die den Betrieb beeinträchtigen, für die ordnungsgemäße Arzneimittelversorgung unbedingt erforderlich ist, oder
+- 2. die Betriebsstätte einer öffentlichen Apotheke vorübergehend nicht oder nur eingeschränkt benutzbar ist.
+(8) Die zuständige Landesgeschäftsstelle der Österreichischen Apothekerkammer und die zuständige Arbeiterkammer sind – außer bei Gefahr in Verzug – vor Erlassung von Verordnungen nach dieser Bestimmung zu befassen. Verordnungen sind diesen unverzüglich mitzuteilen.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40150102","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 8a","id":"NOR40260750","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**Apothekeneigene Zustelleinrichtungen**
-§ 8a. Innerhalb eines Umkreises von sechs Straßenkilometern von der Betriebsstätte der bestehenden öffentlichen Apotheke dürfen dringend benötigte Arzneimittel an Patienten durch apothekeneigene Zustelleinrichtungen zugestellt werden.
+**Zustellung von Arzneimitteln**
+§ 8a. (1) In begründeten Einzelfällen dürfen öffentliche Apotheken in ihrem jeweiligen Versorgungsgebiet dringend benötigte Arzneimittel an Patienten zustellen oder die Zustellung veranlassen, wenn ein zeitlicher Aufschub der Behandlung einen erheblichen gesundheitlichen Nachteil des Patienten befürchten lässt und die Beschaffung der Arzneimittel aus einer öffentlichen Apotheke nicht mehr rechtzeitig möglich ist.
+(2) Öffentliche Apotheken dürfen Arzneimittel in bedarfsgerechtem Umfang an immobile Bewohner von Alten- oder Pflegeheimen oder sonstiger Betreuungseinrichtungen zustellen oder die Zustellung veranlassen, wenn eine Beratung vor Ort sichergestellt wird. Dringend benötigte Arzneimittel müssen während der Öffnungszeiten innerhalb einer Stunde dem Bewohner übergeben werden können.
+(3) Sofern dies aus Gründen der Arzneimittelsicherheit erforderlich ist, hat der für das Gesundheitswesen zuständige Bundesminister durch Verordnung nähere Bestimmungen hinsichtlich der Anforderungen an die Zustellung zu erlassen.
+
+## § 8b
+<!-- {"label":"§ 8b","id":"NOR40260799","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
+
+**Dislozierte Abgabestellen**
+§ 8b. (1) Öffentliche Apotheken dürfen auf Grund einer Bewilligung Arzneimittel in dislozierten Abgabestellen in ihrem jeweiligen Versorgungsgebiet abgeben.
+(2) Als dislozierte Abgabestelle gilt eine örtlich von der Offizin getrennte Einrichtung, in der innerhalb kurzer, eingeschränkter Zeiträume ein beschränktes Warensortiment an Arzneimitteln abgegeben wird. Zum beschränkten Warensortiment zählen insbesondere vorbestellte und solche Arzneimittel, an denen ein wiederholter und regelmäßig erhöhter Bedarf besteht.
+(3) Eine Bewilligung gemäß Abs. 1 ist zu erteilen, wenn der Bedarf an einer dislozierten Abgabestelle gegeben ist. Ein Bedarf besteht jedenfalls nicht, wenn sich in der Ortschaft, für die eine solche Einrichtung beantragt wird, eine öffentliche Apotheke oder eine Filialapotheke befindet.
+(4) Der für das Gesundheitswesen zuständige Bundesminister hat unter Bedachtnahme auf die Arzneimittelsicherheit durch Verordnung nähere Bestimmungen hinsichtlich
+- 1. der Erteilung und Zurücknahme der Bewilligung,
+- 2. der Bemessung des Bedarfs,
+- 3. der Abgabezeiten innerhalb der in einer Verordnung gemäß § 8 festgelegten Öffnungszeiten, wobei die Gesamtöffnungszeit innerhalb einer Kalenderwoche zehn Stunden nicht überschreiten darf, sowie deren Veröffentlichung,
+- 4. der personellen und räumlichen Einrichtung und Ausstattung der Abgabestelle und
+- 5. sonstiger Anforderungen zur Sicherstellung der Arzneimittelsicherheit
+zu erlassen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40029560","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 9","id":"NOR40260751","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Zweiter Titel.**
 **Konzessionierte Apotheken.**
-**§ 9.**
-**Konzession.**
-Der Betrieb einer öffentlichen Apotheke, welche nicht auf einem Realrechte beruht (radizierte, verkäufliche Apotheken), ist nur auf Grund einer besonderen behördlichen Bewilligung (Konzession) zulässig.
-Im Konzessionsbescheid ist als Standort der Apotheke eine Gemeinde, eine Ortschaft, ein Stadtbezirk oder ein Teil eines solchen Gebietes zu bestimmen. Bei Apotheken, welche schon früher betrieben worden sind, ist der bisherige Standort aufrecht zu erhalten. Die Konzession hat nur für den Standort Geltung.
+**Konzession**
+§ 9. (1) Der Betrieb einer öffentlichen Apotheke ist nur auf Grund einer Bewilligung (Konzession) zulässig.
+(2) Im Konzessionsbescheid ist als Standort der Apotheke eine Gemeinde, eine Ortschaft, ein Stadtbezirk oder ein Teil eines solchen Gebietes zu bestimmen.
+(3) Die Österreichische Apothekerkammer hat auf ihrer Website eine aktuelle Liste aller Konzessionsinhaber zu veröffentlichen, sofern die jeweilige Apotheke tatsächlich in Betrieb ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40188120","since":"2016-12-07","amended_by":"BGBl. I Nr. 103/2016"} -->
+<!-- {"label":"§ 10","id":"NOR40260752","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Sachliche Voraussetzungen der Konzessionserteilung**
 § 10. (1) Die Konzession für eine neu zu errichtende öffentliche Apotheke ist zu erteilen, wenn
 - 1. in der Gemeinde des Standortes der öffentlichen Apotheke ein Arzt seinen ständigen Berufssitz hat und
 - 2. ein Bedarf an einer neu zu errichtenden öffentlichen Apotheke besteht.
 (2) Ein Bedarf besteht nicht, wenn
-- 1. sich zum Zeitpunkt der Antragstellung in der Gemeinde der in Aussicht genommenen Betriebsstätte eine ärztliche Hausapotheke befindet und weniger als zwei Vertragsstellen nach § 342 Abs. 1 ASVG (volle Planstellen) von Ärzten für Allgemeinmedizin besetzt sind, oder
+- 1. zum Zeitpunkt der Antragstellung in der Gemeinde der in Aussicht genommenen Betriebsstätte eine ärztliche Hausapotheke von einem Arzt für Allgemeinmedizin in einem § 342 Abs. 1 ASVG entsprechenden Vertragsverhältnis betrieben wird und im Stellenplan gemäß § 342 Abs. 1 ASVG weniger als zwei Vertragsstellen nach § 342 Abs. 1 ASVG (volle Planstellen) für Ärzte für Allgemeinmedizin enthalten sind, oder
 - 2. die Entfernung zwischen der in Aussicht genommenen Betriebsstätte der neu zu errichtenden öffentlichen Apotheke und der Betriebsstätte der nächstgelegenen bestehenden öffentlichen Apotheke weniger als 500 m beträgt oder
 - 3. die Zahl der von der Betriebsstätte einer der umliegenden bestehenden öffentlichen Apotheken aus weiterhin zu versorgenden Personen sich in Folge der Neuerrichtung verringert und weniger als 5 500 betragen wird.
 (3) Ein Bedarf gemäß Abs. 2 Z 1 besteht auch dann nicht, wenn sich zum Zeitpunkt der Antragstellung in der Gemeinde der in Aussicht genommenen Betriebsstätte der öffentlichen Apotheke
-- 1. eine ärztliche Hausapotheke und
+- 1. eine von einem Arzt für Allgemeinmedizin in einem § 342 Abs. 1 ASVG entsprechenden Vertragsverhältnis betriebene ärztliche Hausapotheke und
 - 2. eine Vertragsgruppenpraxis befindet, die versorgungswirksam höchstens eineinhalb besetzten Vertragsstellen nach Abs. 2 Z 1 entspricht und in der Gemeinde keine weitere Vertragsstelle nach § 342 Abs. 1 ASVG von einem Arzt für Allgemeinmedizin besetzt ist.
 (3a) In einem Zeitraum, während dessen ein Gesamtvertrag gemäß § 341 ASVG nicht besteht, besteht ein Bedarf gemäß Abs. 2 Z 1 dann nicht, wenn in der Gemeinde der in Aussicht genommenen Betriebsstätte der neu zu errichtenden öffentlichen Apotheke weniger als zwei Ärzte für Allgemeinmedizin zum Zeitpunkt der Antragstellung ihren ständigen Berufssitz haben und sich dort eine ärztliche Hausapotheke befindet.
 (3b) Bei der Prüfung gemäß Abs. 2 Z 1 sind bloß vorübergehende Vertragsstellen, die einmalig und auf höchstens 3 Jahre befristet sind, nicht zu berücksichtigen.
 (4) Zu versorgende Personen gemäß Abs. 2 Z 3 sind die ständigen Einwohner aus einem Umkreis von vier Straßenkilometern von der Betriebsstätte der bestehenden öffentlichen Apotheke, die auf Grund der örtlichen Verhältnisse aus dieser bestehenden öffentlichen Apotheke weiterhin zu versorgen sein werden.
-(5) Beträgt die Zahl der ständigen Einwohner im Sinne des Abs. 4 weniger als 5 500, so sind die auf Grund der Beschäftigung, der Inanspruchnahme von Einrichtungen und des Verkehrs in diesem Gebiet zu versorgenden Personen bei der Bedarfsfeststellung zu berücksichtigten.
+(5) Beträgt die Zahl der ständigen Einwohner im Sinne des Abs. 4 weniger als 5 500, so sind die auf Grund der Beschäftigung, der Inanspruchnahme von Einrichtungen und des Verkehrs in diesem Gebiet zu versorgenden Personen bei der Bedarfsfeststellung zu berücksichtigen.
+(5a) Von einer Filialapotheke zu versorgende Personen gemäß Abs. 4 und 5 sind bei der Prüfung gemäß Abs. 2 Z 3 nur insoweit zu berücksichtigen, als sie ohne Bestand der Filialapotheke von jener öffentlichen Apotheke, für die die Filialapotheke bewilligt wurde, zu versorgen wären.
 (6) Die Entfernung gemäß Abs. 2 Z 2 darf ausnahmsweise unterschritten werden, wenn es besondere örtliche Verhältnisse im Interesse einer ordnungsgemäßen Arzneimittelversorgung der Bevölkerung dringend gebieten.
 (6a) Die Zahl der von der Betriebsstätte einer oder mehrerer der umliegenden bestehenden öffentlichen Apotheken aus weiterhin zu versorgenden Personen gemäß Abs. 2 Z 3 ist zu unterschreiten, wenn es auf Grund besonderer örtlicher Verhältnisse im Interesse einer ordnungsgemäßen Arzneimittelversorgung der Bevölkerung unter Berücksichtigung des Versorgungsangebots durch bestehende Apotheken einschließlich Filialapotheken und ärztlichen Hausapotheken geboten ist.
-(7) Zur Frage des Bedarfes an einer neu zu errichtenden öffentlichen Apotheke ist ein Gutachten der Österreichischen Apothekerkammer einzuholen. Soweit gemäß § 29 Abs. 3 und 4 Ärzte betroffen sind, ist auch ein Gutachten der Österreichischen Ärztekammer einzuholen.
+(7) Zur Frage des Bedarfes an einer neu zu errichtenden öffentlichen Apotheke ist ein Gutachten der Österreichischen Apothekerkammer einzuholen. Soweit gemäß § 29 Abs. 3 und 4 Ärzte betroffen sind, ist auch ein Gutachten der Österreichischen Ärztekammer einzuholen. Dabei sind die Akten des Verwaltungsverfahrens vollständig zu übermitteln.
 (8) Als bestehende Apotheken im Sinne des Abs. 2 Z 2 und 3 gelten auch alle nach der Kundmachung BGBl. I Nr. 53/1998 rechtskräftig erteilten Konzessionen zur Errichtung einer öffentlichen Apotheke.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40049849","since":"2004-02-14","amended_by":"BGBl. I Nr. 5/2004"} -->
+<!-- {"label":"§ 11","id":"NOR40260753","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Taxe für die Konzessionserteilung**
-§ 11. (1) Für die Erteilung der Konzession zum Betrieb einer öffentlichen Apotheke hat der Konzessionsinhaber eine Taxe an die Pharmazeutische Gehaltskasse für Österreich zu entrichten.
+§ 11. (1) Für die Erteilung der Konzession zum Betrieb einer öffentlichen Apotheke hat der Konzessionsinhaber mit Rechtskraft der Konzessionserteilung eine Taxe an die Pharmazeutische Gehaltskasse für Österreich zu entrichten. Wurde gegen die Konzessionserteilung ein außerordentliches Rechtsmittel an den Verfassungsgerichtshof oder den Verwaltungsgerichtshof erhoben, ist die Taxe mit Inbetriebnahme der Apotheke, spätestens jedoch mit Beendigung des Verfahrens zu entrichten.
 (2) Die Taxe beträgt für die Erteilung einer Konzession zum Betrieb einer
 - 1. neu zu errichtenden Apotheke 25 vH,
 - 2. bestehenden öffentlichen Apotheke 50 vH
@@ -358,182 +414,158 @@ der für einen angestellten Apotheker im Volldienst zu entrichtenden Gehaltskass
 (3) Die Pharmazeutische Gehaltskasse für Österreich hat die Taxe ihrer Wohlfahrts- und Unterstützungseinrichtung (§ 1 Abs. 2 Z 5 des Gehaltskassengesetzes 2002) zuzuführen. Sie ist für die Versorgung der pharmazeutischen Fachkräfte und ihrer Hinterbliebenen zu verwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40029561","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 12","id":"NOR40260754","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Konzession und Rechtsform des Betriebes öffentlicher Apotheken**
 § 12. (1) Die Konzession zum Betrieb einer öffentlichen Apotheke ist ein persönliches Betriebsrecht und darf auf andere nicht übertragen werden. Der Apothekenbetrieb hat, soweit im folgenden nichts anderes bestimmt ist, in der Rechtsform eines Einzelunternehmens des Konzessionsinhabers zu erfolgen.
-(2) Die Errichtung und der Betrieb einer öffentlichen Apotheke in der Rechtsform einer Personengesellschaft nach handels- und sonstigen zivilrechtlichen Vorschriften ist nur zulässig, wenn zur Gewährleistung ausreichender rechtlicher und wirtschaftlicher Verfügungsmacht im Apothekenunternehmen der Konzessionsinhaber
+(2) Die Errichtung und der Betrieb einer öffentlichen Apotheke in der Rechtsform einer Personengesellschaft nach unternehmens- und sonstigen zivilrechtlichen Vorschriften ist nur zulässig, wenn zur Gewährleistung ausreichender rechtlicher und wirtschaftlicher Verfügungsmacht im Apothekenunternehmen der Konzessionsinhaber
 - 1. Gesellschafter mit ausschließlicher Geschäftsführungs- und Vertretungsbefugnis, insbesondere allein berechtigt ist, sämtliche für die ordnungsgemäße Arzneimittelversorgung der Bevölkerung notwendigen Maßnahmen durchzuführen, und
-- 2. über eine Beteiligung am gesamten Apothekenunternehmen von mehr als der Hälfte verfügt. Dieser Bestimmung wird auch entsprochen, wenn der Konzessionsinhaber über eine wesentliche Beteiligung am gesamten Apothekenunternehmen von mindestens einem Viertel verfügt sowie berechtigt und verpflichtet ist, seine Beteiligung entweder durch Übergang von Todes wegen oder längstens innerhalb von zehn Jahren durch Übergang unter Lebenden auf insgesamt mehr als die Hälfte des gesamten Apothekenunternehmens zu erhöhen. Die Beteiligung am gesamten Apothekenunternehmen ist nach dem Verhältnis der Ansprüche des Konzessionsinhabers im Falle seines Ausscheidens aus der Gesellschaft zu den Ansprüchen der übrigen Gesellschafter im Falle ihres Ausscheidens festzustellen.
+- 2. über eine Beteiligung an der Apothekengesellschaft von mindestens 51 Prozent verfügt. Die Beteiligung am gesamten Apothekenunternehmen ist nach dem Verhältnis der Ansprüche des Konzessionsinhabers im Falle seines Ausscheidens aus der Gesellschaft zu den Ansprüchen der übrigen Gesellschafter im Falle ihres Ausscheidens festzustellen.
 (3) Die Errichtung und der Betrieb einer öffentlichen Apotheke in der Rechtsform einer juristischen Person oder einer Kommanditgesellschaft mit einer juristischen Person als persönlich haftender Gesellschafter sowie die Erteilung einer Prokura sind unzulässig, ebenso die Errichtung und der Betrieb einer öffentlichen Apotheke in der Rechtsform einer stillen Gesellschaft, wenn die im Abs. 2 geforderten Voraussetzungen nicht gegeben sind.
 (4) Vereinbarungen jeder Art über Errichtung und Betrieb einer öffentlichen Apotheke gemäß Abs. 2 sowie Änderungen solcher Vereinbarungen bedürfen der Genehmigung durch die Österreichische Apothekerkammer. Entsprechen Vereinbarungen oder Änderungen derselben nicht den in Abs. 2 geforderten Voraussetzungen, ist die Genehmigung zu versagen. Den Abs. 1 bis 3 widersprechende Erklärungen, Vereinbarungen oder Beschlüsse jeder Art sowie Treuhandverträge sind für die Vertragspartner rechtsunwirksam.
 (5) Bestehende Vereinbarungen gemäß Abs. 4 können von der Österreichischen Apothekerkammer jederzeit nachgeprüft werden. Liegen die Konzessionsvoraussetzungen gemäß Abs. 1 bis 3 nicht mehr vor, so hat die Österreichische Apothekerkammer die Zurücknahme der Konzession durch die Bezirksverwaltungsbehörde zu beantragen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12128921","since":"1907-01-10"} -->
+<!-- {"label":"§ 13","id":"NOR40260755","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**§ 13.**
 **Betriebspflicht**
-Der Inhaber einer öffentlichen Apotheke sowie der verantwortliche Leiter einer solchen ist verpflichtet, den Betrieb der Apotheke ununterbrochen aufrecht zu erhalten; ebenso darf bei der Übernahme einer Apotheke durch einen Dritten in deren Betriebe keine Unterbrechung eintreten.
-Beabsichtigt der Inhaber der Apotheke den Betrieb einzustellen, so hat er mindestens zwei Monate vorher der Behörde die Anheimsagung der Konzession anzuzeigen.
-Wird der Betrieb einer öffentlichen konzessionierten Apotheke gegen die vorstehenden Vorschriften unterbrochen oder eingestellt, so kann die Behörde den Betrieb, falls die Aufrechterhaltung desselben durchführbar und mit Rücksicht auf das Bedürfnis der Bevölkerung wünschenswert ist, für Rechnung des Inhabers der Apotheke bis zur Wiederaufnahme durch den Berechtigten oder bis zur vorschriftsmäßigen Anheimsagung der Konzession von Amts wegen einem verantwortlichen Leiter oder Stellvertreter übertragen, dessen Entlohnung von der Behörde nach Anhörung der Standesvertretung festgesetzt wird.
+§ 13. (1) Der Konzessionsinhaber, Pächter oder Leiter (§§ 17a und 17b) einer öffentlichen Apotheke hat den Betrieb der Apotheke ununterbrochen aufrecht zu erhalten. Dies gilt auch für Dritte im Fall der Übernahme einer Apotheke.
+(2) Beabsichtigt der Konzessionsinhaber, Pächter oder verantwortliche Leiter die Stilllegung des Betriebs, hat er dies mindestens zwei Monate vorher der Bezirksverwaltungsbehörde anzuzeigen.
+(3) Wird die Stilllegung des Betriebs nicht oder nicht rechtzeitig angezeigt, kann die Bezirksverwaltungsbehörde zur Aufrechterhaltung der Arzneimittelversorgung der Bevölkerung von Amts wegen den Betrieb längstens bis zur Erreichung der Anzeigefrist gemäß Abs. 2 einem verantwortlichen Leiter übertragen. Dies gilt auch, wenn der Betrieb entgegen Abs. 1 unterbrochen wird, bis zur Wiederaufnahme durch den Berechtigten.
+(4) Die Entlohnung des verantwortlichen Leiters gemäß Abs. 3 wird von der Bezirksverwaltungsbehörde nach Anhörung der Österreichischen Apothekerkammer festgesetzt. Der Betrieb erfolgt auf Kosten des Konzessionsinhabers, Pächters, Fortbetriebsberechtigten gemäß § 15 Abs. 2 oder 3, der Verlassenschaft gemäß § 15 Abs. 5 oder der Insolvenzmasse gemäß § 15 Abs. 6.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40029562","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 14","id":"NOR40260756","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Verlegung**
-§ 14. (1) Die Verlegung einer Apotheke innerhalb des festgesetzten Standortes (§ 9 Abs. 2) bedarf der Genehmigung durch die Österreichische Apothekerkammer.
-(2) Die Verlegung einer öffentlichen Apotheke an einen anderen Standort ist von der Bezirksverwaltungsbehörde zu bewilligen, wenn die Voraussetzungen des § 10 zutreffen und überdies von dem neuen Standort aus der Bedarf des Gebietes besser befriedigt werden kann.
+§ 14. (1) Die Verlegung einer öffentlichen Apotheke innerhalb des festgesetzten Standorts (§ 9 Abs. 2) ist nur auf Grund einer Bewilligung der Österreichischen Apothekerkammer zulässig.
+(2) Die Verlegung einer öffentlichen Apotheke an einen anderen Standort ist nur auf Grund einer Bewilligung der Bezirksverwaltungsbehörde zulässig. Die Bewilligung ist zu erteilen, wenn die Voraussetzungen des § 10 erfüllt sind und der Bedarf vom in Aussicht genommenen Standort aus besser gedeckt werden kann.
+(3) Die Verlegung einer öffentlichen Apotheke an einen erweiterten Standort ist nur auf Grund einer Bewilligung der Bezirksverwaltungsbehörde zulässig. Die Bewilligung ist zu erteilen, wenn die Voraussetzungen für das Vorliegen eines Bedarfs gemäß § 10 Abs. 2 Z 2 und 3 erfüllt sind und der Bedarf vom in Aussicht genommenen Standort aus besser gedeckt werden kann. § 10 Abs. 4 bis 8 gilt.
+(4) Die Bewilligung kann zurückgenommen werden, wenn die Apotheke nicht innerhalb von drei Jahren ab Rechtskraft des Bewilligungsbescheides verlegt wird.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40113055","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 15","id":"NOR40260757","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**§ 15.**
-**Übergang von Apotheken.**
-Wenn eine öffentliche Apotheke, welche auf Grund einer Konzession betrieben wird, durch Rechtsgeschäfte unter Lebenden oder im Erbwege auf einen anderen übergeht, so muß dieser, falls er die Apotheke betreiben will, eine neue Konzession erwirken.
-(2) Geht eine solche Apotheke nach dem Tode des Konzessionsinhabers durch gesetzliche Erbfolge oder durch Rechtsgeschäfte von Todes wegen auf den überlebenden Ehegatten oder den überlebenden eingetragenen Partner oder auf Kinder (Wahlkinder) des Konzessionsinhabers über, so kann die Apotheke für Rechnung des überlebenden Ehegatten oder des überlebenden eingetragenen Partners bis zu dessen Verehelichung oder Begründung einer eingetragenen Partnerschaft, längstens jedoch durch fünf Jahre nach dem Übergang der Apotheke, für Rechnung der Kinder (Wahlkinder) bis zur Vollendung des 24. Lebensjahres auf Grundlage der alten Konzession fortbetrieben werden.
-(3) Ist eines der Kinder (Wahlkinder), auf welche die Apotheke nach dem Tode des Konzessionsinhabers durch gesetzliche Erbfolge oder durch Rechtsgeschäfte von Todes wegen übergeht, ordentlicher Hörer der Studienrichtung Pharmazie oder pharmazeutische Fachkraft, so kann die Apotheke auf Grundlage der alten Konzession weiterbetrieben werden, bis dieses Kind (Wahlkind) die Eignung zum selbständigen Betriebe gemäß § 3 erlangt, jedoch längstens bis es das 35. Lebensjahr vollendet hat.
-Der Fortbetrieb der Apotheke während eines Konkursverfahrens für Rechnung der Konkursmasse sowie während einer exekutiven Zwangsverwaltung durch einen Dritten oder während einer exekutiven Zwangsverwaltung erfolgt auf Grundlage der Konzession des Schuldners.
-Während der Dauer einer Verlassenschaftsabhandlung bedarf es zur Fortführung einer öffentlichen Apotheke für Rechnung der Masse keiner neuen Konzession.
+**Übergang von Apotheken und Fortbetriebsrecht**
+§ 15. (1) Der Betrieb einer öffentlichen Apotheke, die durch Rechtsgeschäfte unter Lebenden oder im Erbweg auf einen anderen übergeht, ist nur auf Grund einer Konzession zulässig.
+(2) Abs. 1 gilt nicht, wenn eine öffentliche Apotheke nach dem Tod des Konzessionsinhabers auf den Ehegatten oder eingetragenen Partner, einen Elternteil oder Kinder (Wahlkinder) ersten Grades übergeht (Fortbetriebsrecht). Diesfalls darf die Apotheke auf Rechnung des Fortbetriebsberechtigten längstens für die Dauer von fünf Jahren nach dem Übergang der Apotheke, bei Kindern jedoch längstens bis zur Vollendung des 24. Lebensjahres fortbetrieben werden.
+(3) Das Fortbetriebsrecht gemäß Abs. 2 gilt für Kinder, die ordentliche Studierende der Pharmazie, Aspiranten oder Apotheker sind, bis zur Erlangung der Eignung zum selbständigen Betrieb gemäß § 3, längstens jedoch bis zur Vollendung des 35. Lebensjahrs.
+(4) Im Fall eines ordentlichen Studiums der Pharmazie gemäß Abs. 3 gilt:
+- 1. Der Österreichischen Apothekerkammer ist halbjährlich eine aktuelle Studienbestätigung über die Fortsetzung des Studiums sowie ein aktueller Studienerfolgsnachweis im Ausmaß von mindestens 15 ECTSPunkten vorzulegen. § 2 Abs. 1 lit. b Satz 3, 4 und 8 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376/1967 in der Fassung des BGBl. I Nr. 82/2023, gilt.
+- 2. Das Fortbetriebsrecht erlischt mit Vollendung des 29. Lebensjahrs, wenn das Studium nicht bis zu diesem Zeitpunkt abgeschlossen wurde.
+(5) Bis zur rechtskräftigen Beendigung des Verlassenschaftsverfahrens ist für den Fortbetrieb einer öffentlichen Apotheke auf Rechnung der Verlassenschaft keine neue Konzession erforderlich.
+(6) Während eines Insolvenzverfahrens oder einer Zwangsverwaltung darf die Apotheke auf Grundlage der Konzession des Schuldners fortbetrieben werden. Der Fortbetrieb während eines Insolvenzverfahrens erfolgt auf Rechnung der Insolvenzmasse.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12128924","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 16","id":"NOR40260758","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**§ 16.**
 **Beschränkung der Übertragung**
-Eine öffentliche Apotheke, welche noch nicht fünf Jahre besteht, darf durch Rechtsgeschäfte unter Lebenden auf andere nicht übertragen werden. Alle gegenteiligen Vereinbarungen sind für die Vereinbarungsparteien rechtsunwirksam.
-Auf öffentliche Apotheken, welche im Sinne der Vorschriften des § 15, zweiter, dritter und fünfter Absatz, nach dem Tode des Konzessionsinhabers fortgeführt werden, findet die Bestimmung dieses Paragraphen keine Anwendung.
+§ 16. Eine öffentliche Apotheke darf durch Rechtsgeschäfte unter Lebenden nur auf andere übertragen werden, sofern sie mindestens fünf Jahre betrieben wurde oder gemäß § 15 fortbetrieben wird.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40049850","since":"2004-02-14","amended_by":"BGBl. I Nr. 5/2004"} -->
+<!-- {"label":"§ 17","id":"NOR40260759","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Verpachtung**
-§ 17. (1) Öffentliche Apotheken, die gemäß § 15 Abs. 2 und 3 fortbetrieben werden, sind für die Dauer dieses Fortbetriebes an einen leitungsberechtigten Apotheker zu verpachten.
-(2) Öffentliche Apotheken sind ferner zu verpachten, wenn der Konzessionsinhaber
-- 1. durch behördliche Verfügung oder durch Disziplinarerkenntnis von der Leitung einer Apotheke für mehr als drei Jahre entfernt wurde
-- 2. aus gesundheitlichen Gründen voraussichtlich länger als drei Jahre zur Leitung nicht mehr befähigt ist,
-- 3. nach Vollendung des 65. Lebensjahres oder wegen Erreichung der Voraussetzungen für den Bezug einer Alterspension von der Leitung der Apotheke zurücktritt oder
-- 4. aus einem anderen Grund, der von der Behörde als auch im öffentlichen Interesse gelegen angesehen wird, von der Leitung der Apotheke zurücktritt.
+§ 17. (1) Öffentliche Apotheken sind zu verpachten, wenn
+- 1. sie gemäß § 15 Abs. 2 und 3 fortbetrieben werden, für die Dauer des Fortbetriebs, oder
+- 2. der Konzessionsinhaber für mehr als drei Jahre von der Leitung einer Apotheke abberufen wurde, oder
+- 3. dem Konzessionsinhaber die Leitung aus gesundheitlichen Gründen voraussichtlich länger als drei Jahre nicht möglich ist, oder
+- 4. der Konzessionsinhaber nach Vollendung des 65. Lebensjahrs oder wegen Erreichung der Voraussetzungen für den Bezug einer Alterspension von der Leitung der Apotheke zurücktritt, oder
+- 5. der Konzessionsinhaber aus einem anderen im öffentlichen Interesse gelegenen Grund von der Leitung der Apotheke zurücktritt, oder
+- 6. das Verlassenschaftsverfahren gemäß § 15 Abs. 5 drei Jahre nach dem Tod des Konzessionsinhabers noch nicht beendet wurde.
+(1a) Abs. 1 Z 1 gilt nicht, wenn der fortbetriebsberechtigte Ehegatte, eingetragene Partner oder Elternteil wegen Erreichens der Altersgrenze gemäß § 3 Abs. 6 Z 2 von der Erteilung einer Konzession ausgeschlossen ist, jedoch die persönliche Eignung gemäß § 3 Abs. 1 erfüllt und die Apotheke selbst leitet.
+(2) Der Konzessionsinhaber darf die öffentliche Apotheke in folgenden Fällen verpachten:
+- 1. während des Verlassenschaftsverfahrens gemäß § 15 Abs. 5 vor dem Zeitpunkt gemäß Abs. 1 Z 6, oder
+- 2. wenn er wegen Ausübung einer Funktion in der Österreichischen Apothekerkammer oder der Pharmazeutischen Gehaltskasse für Österreich oder auf Grund eines öffentlichen Mandats von der Leitung der Apotheke zurücktritt.
 (3) Pachtverträge sowie deren Änderung bedürfen der Genehmigung durch die Österreichische Apothekerkammer. Die Genehmigung ist zu versagen, wenn
-- 1. der Pächter die persönlichen Voraussetzungen nach § 3 nicht erfüllt;
+- 1. der Pächter die persönlichen Voraussetzungen nach § 3 Abs. 1 und 6 nicht erfüllt;
 - 2. der Vertrag Bestimmungen enthält, deren wirtschaftliche Auswirkungen die ordnungsgemäße Arzneimittelversorgung der Bevölkerung gefährden oder
 - 3. der Vertrag die wirtschaftlichen Beziehungen zwischen Verpächter und Pächter nicht vollständig und eindeutig regelt.
 (4) Bestehende Pachtverträge können von der Österreichischen Apothekerkammer jederzeit von Amts wegen oder auf Antrag eines Vertragsteiles nachgeprüft werden. Ergibt die Nachprüfung einen der in Abs. 3 angeführten Versagungsgründe, so hat die Österreichische Apothekerkammer die Genehmigung des Pachtvertrages zurückzunehmen. Dem Abs. 3 widersprechende Erklärungen, Vereinbarungen oder Beschlüsse jeder Art sowie Treuhandverträge sind für Verpächter und Pächter rechtsunwirksam.
-(5) Apotheken, die dem Verpachtungszwang unterliegen, können während eines Zeitraumes bis zu sechs Monaten, gerechnet ab dem dem Eintritt der Verpachtungsvoraussetzungen folgenden Monatsersten, durch einen verantwortlichen Leiter betrieben werden.
+(5) Apotheken, die der Verpachtungspflicht unterliegen, können während eines Zeitraumes bis zu sechs Monaten, gerechnet ab dem dem Eintritt der Verpachtungsvoraussetzungen folgenden Monatsersten, durch einen verantwortlichen Leiter betrieben werden.
 (6) Ist trotz Vorliegens der Verpflichtung zur Verpachtung die Verpachtung einer öffentlichen Apotheke aus Gründen, die der Inhaber nicht verschuldet hat, nicht möglich, so kann die Österreichische Apothekerkammer für die Dauer des Vorliegens dieser Gründe von der Verpachtungsverpflichtung absehen und die Führung dieser Apotheke durch einen verantwortlichen Leiter genehmigen.
-(7) Ist eine öffentliche Apotheke zu verpachten, wird jedoch der Abschluss des Pachtvertrages oder dessen Vorlage zur Genehmigung verzögert, so hat die Bezirksverwaltungsbehörde die zur Verpachtung erforderlichen Anordnungen zu treffen; sie kann sofern diese Anordnungen nicht möglich oder zielführend sind auch die Schließung der Apotheke verfügen.
+(7) Ist eine öffentliche Apotheke zu verpachten, wird jedoch der Abschluss des Pachtvertrages oder dessen Vorlage zur Genehmigung verzögert, so hat die Österreichische Apothekerkammer die zuständige Bezirksverwaltungsbehörde unverzüglich über diese Tatsache zu informieren. Die Bezirksverwaltungsbehörde hat die zur Verpachtung erforderlichen Anordnungen zu treffen; sie kann – sofern diese Anordnungen nicht möglich oder zielführend sind auch die Schließung der Apotheke verfügen.
 (8) Die Weiterverpachtung einer Apotheke ist verboten.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40029564","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 17a","id":"NOR40260760","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**Leitung und stellvertretende Leitung**
-§ 17a. Eine öffentliche Apotheke, die nicht vom Konzessionsinhaber oder vom Pächter geleitet wird, ist durch einen verantwortlichen Leiter zu führen. Dieser bedarf der Genehmigung durch die Österreichische Apothekerkammer. Die Genehmigung darf nur erteilt werden, wenn der Konzessionsinhaber oder der Pächter verhindert ist, die Apotheke selbst zu leiten.
+**Bestellung eines verantwortlichen Leiters**
+§ 17a. Eine öffentliche Apotheke, die nicht vom Konzessionsinhaber oder vom Pächter geleitet wird, ist durch einen verantwortlichen Leiter zu führen. Dieser bedarf der Genehmigung durch die Österreichische Apothekerkammer. Die Genehmigung darf nur erteilt werden, wenn der Konzessionsinhaber oder der Pächter verhindert ist, die Apotheke selbst zu leiten. Die Österreichische Apothekerkammer hat die Genehmigung zu erteilen, wenn der verantwortliche Leiter die Voraussetzungen des § 3 Abs. 1 und 6 erfüllt. Ist die öffentliche Apotheke Teil einer unvertretenen Verlassenschaft, hat die Bezirksverwaltungsbehörde einen verantwortlichen Leiter zu bestellen.
 
 ## § 17b
-<!-- {"label":"§ 17b","id":"NOR40029565","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 17b","id":"NOR40260761","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-§ 17b. (1) Ist der Konzessionsinhaber, der Pächter oder der verantwortliche Leiter vorübergehend verhindert, den Betrieb der Apotheke selbst zu führen, so hat er einen geeigneten Stellvertreter zu bestellen und gleichzeitig der Österreichischen Apothekerkammer namhaft zu machen. Wenn der Konzessionsinhaber, der Pächter oder der verantwortliche Leiter durch mehr als sechs Wochen ununterbrochen an der Führung des Betriebes der Apotheke verhindert ist, so hat er die Genehmigung des Stellvertreters durch die Österreichische Apothekerkammer zu erwirken. Die Österreichische Apothekerkammer hat die Genehmigung zu erteilen, wenn der Stellvertreter den Erfordernissen des § 3 Abs. 1 entspricht.
-(2) Bei vorübergehender Verhinderung des Konzessionsinhabers, des Pächters oder des verantwortlichen Leiters können auch Personen als Stellvertreter mit der Führung des Betriebes für eine nicht länger als sechs Wochen währende Zeit betraut werden, die den Erfordernissen des § 3 Abs. 1 Z 2 bis 7 entsprechen, deren fachliche Tätigkeit jedoch noch nicht fünf Jahre gedauert hat.
-(3) Wenn eine Bestellung nach Abs. 1 unterblieben ist, so hat die Behörde die Leitung bis zur Behebung des vorbezeichneten Mangels für Rechnung des Inhabers der Apotheke von Amts wegen einem Stellvertreter zu übertragen. Dessen Entlohnung ist von der Behörde nach Anhören der Österreichischen Apothekerkammer festzusetzen. Ist die Bestellung eines Stellvertreters nicht möglich, so hat die Behörde die Schließung der Apotheke bis zur Behebung des Mangels anzuordnen. Gegen einen solchen Bescheid ist kein ordentliches Rechtsmittel zulässig.
+**Bestellung eines stellvertretenden Leiters**
+§ 17b. (1) Ist der Konzessionsinhaber, der Pächter oder der verantwortliche Leiter vorübergehend verhindert, den Betrieb der Apotheke selbst zu führen, so hat er einen geeigneten stellvertretenden Leiter zu bestellen und gleichzeitig der Österreichischen Apothekerkammer namhaft zu machen. Wenn der Konzessionsinhaber, der Pächter oder der verantwortliche Leiter durch mehr als sechs Wochen ununterbrochen an der Führung des Betriebes der Apotheke verhindert ist, so hat er die Genehmigung des stellvertretenden Leiters durch die Österreichische Apothekerkammer zu erwirken. Die Österreichische Apothekerkammer hat die Genehmigung zu erteilen, wenn der stellvertretende Leiter den Erfordernissen des § 3 Abs. 1 und 6 entspricht.
+(2) Bei vorübergehender Verhinderung des Konzessionsinhabers, des Pächters oder des verantwortlichen Leiters können auch Personen als stellvertretender Leiter mit der Führung des Betriebes für eine nicht länger als sechs Wochen währende Zeit betraut werden, die den Erfordernissen des § 3 Abs. 1 Z 1 und 3 und Abs. 6 nicht entsprechen.
+(3) Wird kein stellvertretender Leiter gemäß Abs. 1 bestellt, hat die Bezirksverwaltungsbehörde bis zur Nachholung der Verpflichtung die Leitung auf Rechnung des Konzessionsinhabers oder Pächters der Apotheke, des Fortbetriebsberechtigten gemäß § 15 Abs. 2 oder 3, der Verlassenschaft gemäß § 15 Abs. 5 oder der Insolvenzmasse gemäß § 15 Abs. 6 von Amts wegen einem verantwortlichen Leiter vorübergehend zu übertragen. Dessen Entlohnung ist von der Bezirksverwaltungsbehörde nach Anhörung der Österreichischen Apothekerkammer festzusetzen. Kann ein verantwortlicher Leiter nicht bestellt werden, hat die Bezirksverwaltungsbehörde die Schließung der Apotheke bis zur Bestellung eines solchen anzuordnen. Einer gegen einen solchen Bescheid erhobenen Beschwerde kommt keine aufschiebende Wirkung zu.
+(4) Die Abs. 1 bis 3 gelten auch, wenn eine Verpachtung im Fall des § 17 Abs. 2 Z 2 unterbleibt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12128928","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 18","id":"NOR40260762","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**§ 18.**
-**Zeitweise Entfernung des Konzessionsinhabers von der Leitung der Apotheke.**
-Der Inhaber einer Konzession zum Betriebe einer öffentlichen Apotheke ist durch die Behörde von der Leitung der Apotheke auf eine bestimmte Zeit zu entfernen, wenn er wegen Übertretung der auf den Betrieb von Apotheken bezüglichen Vorschriften von der Verwaltungsbehörde gemäß den Bestimmungen dieses Gesetzes wiederholt bestraft wurde und unter den gegebenen Umständen das gesetzliche Erfordernis der Verläßlichkeit beeinträchtigt erscheint. Diese Maßnahme ist längstens innerhalb dreier Monate nach dem Tage, an welchem das letzte Straferkenntnis rechtskräftig geworden ist, zu verfügen.
-Wenn der Konzessionsinhaber von der Leitung der Apotheke im Sinne der vorstehenden Vorschrift auf bestimmte Zeit entfernt wurde, so hat die Behörde den Betrieb der Apotheke während dieser Zeit, falls die Aufrechterhaltung desselben durchführbar ist, über Ansuchen des Konzessionsinhabers oder mit Rücksicht auf das Bedürfnis der Bevölkerung von Amts wegen für Rechnung des Konzessionsinhabers einem verantwortlichen Leiter oder Stellvertreter zu übertragen, dessen Entlohnung von der Behörde nach Anhörung der Standesvertretung festgesetzt wird. Andernfalls ist der Betrieb der Apotheke während der betreffenden Zeit einzustellen.
-(Anm.: Abs. 3 aufgehoben durch Art. I Z 18, BGBl. Nr. 502/1984)
+**Vorübergehende Abberufung des Konzessionsinhabers von der Leitung der Apotheke**
+§ 18. Bestehen auf Grund des begründeten Verdachts wiederholter Übertretungen der Bestimmungen nach diesem Bundesgesetz Zweifel an der Verlässlichkeit des Konzessionsinhabers, ist dieser vorübergehend von der Leitung der Apotheke abzuberufen. Diesfalls ist für diesen Zeitraum ein verantwortlicher Leiter zu bestellen, sofern eine Einstellung des Betriebs der öffentlichen Apotheke die ordnungsgemäße Arzneimittelversorgung beeinträchtigen würde. Dessen Entlohnung ist von der Bezirksverwaltungsbehörde nach Anhörung der Österreichischen Apothekerkammer festzusetzen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40076134","since":"2006-03-29","amended_by":"BGBl. I Nr. 41/2006"} -->
+<!-- {"label":"§ 19","id":"NOR40260763","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**§ 19.**
-**Zurücknahme der Konzession.**
-Die Zurücknahme der Konzession zum Betriebe einer öffentlichen Apotheke kann erfolgen:
-- 1. wenn die Apotheke nicht innerhalb von fünf Jahren nach Rechtskraft des Konzessionsbescheides eröffnet wird,
+**Zurücknahme der Konzession**
+§ 19. (1) Die Zurücknahme der Konzession zum Betriebe einer öffentlichen Apotheke kann erfolgen:
+- 1. wenn die Apotheke nicht innerhalb von drei Jahren nach Rechtskraft des Konzessionsbescheides eröffnet wird oder
 - 2. wenn der Betrieb der Apotheke durch mehr als sechs Monate unterbrochen wird.
 (2) Die Konzession ist zu entziehen, wenn
-- 1. beim Konzessionsinhaber der Mangel einer der in 3 Abs. 1 bezeichneten Konzessionsvoraussetzungen vorliegt;
+- 1. beim Konzessionsinhaber der Mangel einer der in § 3 Abs. 1 bezeichneten Konzessionsvoraussetzungen vorliegt,
 - 2. die im § 12 Abs. 1 bis 3 bezeichneten Konzessionsvoraussetzungen nicht vorliegen oder
 - 3. die Konzession entgegen der Vorschrift des § 2 erteilt wurde und der gesetzwidrige Zustand fortbesteht.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR12128930","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 19a","id":"NOR40260764","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-§ 19a. (1) Eine öffentliche Apotheke, die ohne Konzession betrieben wird, ist von der Behörde unverzüglich zu schließen. Gegen einen solchen Bescheid ist kein ordentliches Rechtsmittel zulässig.
-(2) Falls die Aufrechterhaltung des Betriebes einer solchen Apotheke mit Rücksicht auf den Bedarf der Bevölkerung erforderlich ist, so kann die Behörde den Inhaber dieser Apotheke oder auf dessen Rechnung einen verantwortlichen Leiter mit der Fortführung des Betriebes für einen angemessenen Zeitraum betrauen. Die Entlohnung des Leiters ist von der Behörde nach Anhören der Österreichischen Apothekerkammer festzusetzen.
+**Behördliche Schließung der Apotheke**
+§ 19a. (1) Eine öffentliche Apotheke, die ohne Konzession betrieben wird, ist von der Bezirksverwaltungsbehörde unverzüglich zu schließen. Einer gegen einen solchen Bescheid erhobenen Beschwerde kommt keine aufschiebende Wirkung zu.
+(2) Falls die Aufrechterhaltung des Betriebes einer solchen Apotheke zur ordnungsgemäßen Arzneimittelversorgung erforderlich ist, hat die Bezirksverwaltungsbehörde den Inhaber dieser Apotheke oder auf dessen Rechnung einen verantwortlichen Leiter mit der Fortführung des Betriebes für einen angemessenen Zeitraum zu betrauen. Die Entlohnung des verantwortlichen Leiters ist von der Behörde nach Anhörung der Österreichischen Apothekerkammer festzusetzen. Ein Bedarf an einer vorübergehenden Fortführung besteht jedenfalls nicht, wenn in der Ortschaft, in der sich eine solche Apotheke befindet, eine andere öffentliche Apotheke betrieben wird.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12128931","since":"1994-01-01","amended_by":"BGBl. Nr. 96/1993"} -->
+<!-- {"label":"§ 20","id":"NOR40260765","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**Entfernung des verantwortlichen Leiters oder Stellvertreters.**
-§ 20. (1) Auf die Entfernung des Pächters, des verantwortlichen Leiters oder eines Stellvertreters von der Führung des Betriebes einer Apotheke sind § 18 Abs. 1 und § 19 Abs. 2 Z 1 sinngemäß anzuwenden.
-(2) Der Pächter, verantwortliche Leiter oder Stellvertreter ist von der Führung des Betriebes der Apotheke auch dann zu entfernen, wenn seine Bestellung entgegen § 4 Abs. 2 erfolgte oder wenn er späterhin mit dem Betrieb einer anderen öffentlichen Apotheke für eigene Rechnung beginnt, ohne von der Leitung der ersten Apotheke zurückzutreten.
+**Abberufung des Pächters, des verantwortlichen Leiters oder des stellvertretenden Leiters**
+§ 20. (1) Für die Abberufung des Pächters, des verantwortlichen Leiters oder des stellvertretenden Leiters von der Führung des Betriebs einer Apotheke gelten § 18 und § 19 Abs. 2 Z 1.
+(2) Der Pächter, verantwortliche oder stellvertretende Leiter ist von der Führung des Betriebs der Apotheke ferner abzuberufen, wenn
+- 1. die für seine Bestellung erforderlichen persönlichen Voraussetzungen schon ursprünglich nicht erfüllt waren oder nachträglich weggefallen sind, oder
+- 2. er mit dem Betrieb einer anderen öffentlichen Apotheke auf eigene Rechnung beginnt, ohne von der Leitung der ersten Apotheke zurückzutreten.
 
 ## § 20a
-<!-- {"label":"§ 20a","id":"NOR12128932","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 20a","id":"NOR40260766","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Vorläufige Enthebung von der Leitung bei Verdacht einer strafbaren Handlung**
-§ 20a. (1) Wenn die Verläßlichkeit des Konzessionsinhabers, Pächters oder verantwortlichen Leiters wegen Verdachtes einer strafbaren Handlung beeinträchtigt erscheint, so hat die Behörde den Betreffenden unverzüglich von der Leitung der Apotheke vorläufig zu entheben. Vor der Enthebung ist die Österreichische Apothekerkammer zu hören.
-(2) § 18 Abs. 2 ist sinngemäß anzuwenden.
-
-## § 21
-<!-- {"label":"§ 21","id":"NOR12128933","since":"1985-01-01"} -->
-
-**Dritter Teil**
-**Realapotheken.**
-**§ 21.**
-**Realgerechtsame.**
-Die Realeigenschaft der zu Recht bestehenden radizierten und verkäuflichen Apotheken (Realapotheken) bleibt unverändert; ebenso bleiben für die Beurteilung der Realeigenschaft einer Apotheke die bisherigen Vorschriften in Geltung.
-Neue Realapotheken dürfen nicht gegründet werden.
-Der Partei obliegt es, die zur Anerkennung der Realeigenschaft einer Apotheke erforderlichen Nachweise selbst beizubringen.
-(4) Für öffentliche Apotheken, deren Betrieb auf einem Realrecht beruht, ist ein Standort in sinngemäßer Anwendung des § 9 Abs. 2 erster Satz festzulegen.
-
-## § 22
-<!-- {"label":"§ 22","id":"NOR12128934","since":"1994-01-01"} -->
-
-**Betrieb der Realapotheken.**
-§ 22. (1) Der Besitzer einer Realapotheke, der diese selbst leiten will, bedarf einer Genehmigung der Behörde. Er hat in seiner Person die Voraussetzungen für den selbständigen Betrieb einer Apotheke nach § 3 zu erfüllen.
-(2) Der Besitzer einer Realapotheke ist von der Leitung der Apotheke ausgeschlossen, wenn er gleichzeitig eine andere Apotheke leitet (§ 2).
-(3) Wenn der Besitzer einer Realapotheke diese nicht selbst leitet, so ist sie gemäß § 17 zu verpachten.
-(4) Ist der Besitzer der Realapotheke eine Gebietskörperschaft oder eine andere Körperschaft öffentlichen Rechtes, so ist ein verantwortlicher Leiter zu bestellen oder die Apotheke zu verpachten.
-(5) Auf Realapotheken sind die §§ 17b, 18, 19 Abs. 2, 19a, 20 und 20a sinngemäß anzuwenden.
-
-## § 23
-<!-- {"label":"§ 23","id":"NOR12128935","since":"1985-01-01"} -->
-
-§ 23. Der § 22 Abs. 4 und 5 gilt auch für Apotheken, deren Betriebsrecht auf § 61 beruht.
+§ 20a. (1) Wenn die Verläßlichkeit des Konzessionsinhabers, Pächters, verantwortlichen oder stellvertretenden Leiters wegen Verdachtes einer strafbaren Handlung beeinträchtigt erscheint, so hat die Behörde den Betreffenden unverzüglich von der Leitung der Apotheke vorläufig zu entheben. Vor der Enthebung ist die Österreichische Apothekerkammer zu hören.
+(2) § 18 zweiter und dritter Satz ist sinngemäß anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40098478","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
+<!-- {"label":"§ 24","id":"NOR40260767","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Vierter Titel**
 **Filialapotheken**
-§ 24. (1) Dem Inhaber einer öffentlichen Apotheke ist die Bewilligung zum Betrieb einer Filialapotheke für eine Ortschaft, in der sich keine öffentliche Apotheke oder ärztliche Hausapotheke befindet, zu erteilen, wenn diese Ortschaft nicht mehr als vier Straßenkilometer von der Betriebsstätte der öffentlichen Apotheke entfernt ist und der Bedarf nach einer Verabreichungsstelle von Arzneimitteln besteht.
-(2) Die Filialapotheke darf nur im Zusammenhang mit der öffentlichen Apotheke, für die sie bewilligt wurde, betrieben werden.
-(3) Der Betrieb einer Filialapotheke unterliegt der Aufsicht des verantwortlichen Leiters der öffentlichen Apotheke, für welche die Filialapotheke bewilligt wurde. Die Arzneimittelabgabe darf nur durch diesen verantwortlichen Leiter oder sonstige allgemein berufsberechtigte pharmazeutische Fachkräfte (§ 5 Abs. 1) erfolgen.
-(4) Die Betriebszeiten einer Filialapotheke sind unter Berücksichtigung des Bedarfes nach Anhören der Österreichischen Apothekerkammer von der Bezirksverwaltungsbehörde so festzusetzen, daß zumindest ein zeitweises Offenhalten an Werktagen gegeben ist. Eine Dienstbereitschaft außerhalb der jeweils festgesetzten Offenhaltezeiten entfällt.
-(5) Filialapotheken haben als räumliche Erfordernisse mindestens eine Offizin, einen Waschraum und eine entsprechende sanitäre Einrichtung aufzuweisen. Nähere Vorschriften über die Anlage und Einrichtung dieser Räumlichkeiten hat der Bundesminister für Gesundheit und Umweltschutz durch Verordnung zu erlassen.
-(6) Dem Inhaber einer öffentlichen Apotheke darf nur der Betrieb einer Filialapotheke bewilligt werden.
-(7) Für Filialapotheken gelten § 9 Abs. 2 und § 14 Abs. 1 sinngemäß.
+§ 24. (1) Der Betrieb einer Filialapotheke ist nur auf Grund einer Bewilligung zulässig. Eine Filialapotheke darf nur im Zusammenhang mit der öffentlichen Apotheke, für die sie bewilligt wurde, betrieben werden. Es darf der Betrieb von höchstens drei Filialapotheken bewilligt werden.
+(2) Die Bewilligung ist dem Konzessionsinhaber oder dem gemäß § 15 Abs. 2 und 6 Fortbetriebsberechtigten zu erteilen, wenn
+- 1. sich in der Ortschaft keine öffentliche Apotheke, Filialapotheke oder ärztliche Hausapotheke befindet,
+- 2. die Apotheke, für die die Filialapotheke beantragt wird, zu den drei nächstgelegenen öffentlichen Apotheken gehört, und
+- 3. dadurch nicht im Hinblick auf eine der umliegenden bestehenden öffentlichen Apotheken mit Ausnahme jener öffentlichen Apotheke, für die die Filialapotheke beantragt wird, die Voraussetzungen des § 10 Abs. 2 Z 2 oder 3 und Abs. 6a erfüllt sind.
+(3) Die Bewilligung kann dauerhaft oder für einen begrenzten Zeitraum erteilt werden.
+(4) Der Betrieb einer Filialapotheke unterliegt der Aufsicht des Konzessionsinhabers, Pächters oder Leiters der öffentlichen Apotheke, für die die Filialapotheke bewilligt wurde. Der Konzessionsinhaber hat für jede Filialapotheke einen verantwortlichen Apotheker zu bestellen und unverzüglich der Österreichischen Apothekerkammer namhaft zu machen. Konzessionsinhaber, Pächter oder Leiter einer Apotheke sowie verantwortliche Apotheker einer anderen Filialapotheke sind von der Bestellung zum verantwortlichen Apotheker ausgeschlossen. Die Arzneimittelabgabe darf nur durch allgemein berufsberechtigte Apotheker (§ 5) erfolgen.
+(5) Die Bezirksverwaltungsbehörde hat die Öffnungszeiten nach Anhörung der zuständigen Landesgeschäftsstelle der Österreichischen Apothekerkammer und der zuständigen Arbeiterkammer nach Maßgabe des § 8 Abs. 1 so festzusetzen, dass zumindest ein zeitweises Offenhalten an Werktagen sichergestellt ist und die Gesamtöffnungszeit innerhalb einer Kalenderwoche 72 Stunden nicht überschreitet. Auf Antrag kann eine Notfallbereitschaft außerhalb der jeweils festgesetzten Öffnungszeiten bewilligt werden, wenn dies für die ordnungsgemäße Arzneimittelversorgung erforderlich ist.
+(6) Filialapotheken haben mindestens eine Offizin und eine sanitäre Anlage aufzuweisen.
+(7) Die §§ 9 Abs. 2, 14 Abs. 1 und 19a Abs. 2 gelten.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12128937","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 25","id":"NOR40260768","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-§ 25. Wird eine Filialapotheke für einen vorübergehenden Bedarf bewilligt, so ist gleichzeitig die Dauer der Bewilligung festzusetzen.
-
-## § 26
-<!-- {"label":"§ 26","id":"NOR12128938","since":"1985-01-01"} -->
-
-§ 26. (1) Wird eine Filialapotheke für eine jährlich wiederkehrende Periode bewilligt, so ist die Dauer der Periode, während welcher die Filialapotheke betrieben werden muß, zu bestimmen.
-(2) Wird der Betrieb der Filialapotheke nicht jeweils zu dem von der Behörde bestimmten Termin eröffnet oder während der Betriebsperiode länger als einen Monat unterbrochen, so kann die Bewilligung zurückgenommen werden.
-
-## § 27
-<!-- {"label":"§ 27","id":"NOR12128939","since":"1985-01-01"} -->
-
-§ 27. Die Bewilligung zum Betrieb einer Filialapotheke ist von der Behörde zurückzunehmen, wenn in der Umgebung eine neue öffentliche Apotheke in Betrieb genommen wird und die Betriebsstätte der Filialapotheke von der Betriebsstätte der neuen öffentlichen Apotheke nicht mehr als eine Wegstrecke von vier Kilometern entfernt ist. Gegen den Bescheid ist ein ordentliches Rechtsmittel nicht zulässig.
+**Zurücknahme der Bewilligung einer Filialapotheke**
+§ 25. (1) Die Bewilligung einer Filialapotheke ist zurückzunehmen, wenn eine neue öffentliche Apotheke in einer Entfernung von nicht mehr als vier Straßenkilometern in Betrieb genommen wird.
+(2) Die Bewilligung einer Filialapotheke kann zurückgenommen werden, wenn diese nicht innerhalb von zwei Jahren ab Rechtskraft des Bewilligungsbescheides eröffnet wird.
+(3) Wird der Betrieb einer Filialapotheke für einen begrenzten Zeitraum bewilligt, kann die Bewilligung zurückgenommen werden, wenn der Betrieb der Filialapotheke nicht jeweils zu dem von der Behörde bestimmten Termin eröffnet oder während der Betriebsperiode länger als einen Monat unterbrochen wird.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40180740","since":"2016-06-03","amended_by":"BGBl. I Nr. 30/2016"} -->
@@ -577,14 +609,13 @@ In einem Zeitraum, während dessen ein Gesamtvertrag gemäß § 341 ASVG nicht b
 (3) Der hausapothekenführende Arzt ist berechtigt und verpflichtet, ein Arzneimittel aus der ärztlichen Hausapotheke zu verabfolgen, wenn es von einem anderen Arzt verordnet wurde und aus einer öffentlichen Apotheke nicht mehr rechtzeitig beschafft werden könnte.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40203844","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 31","id":"NOR40260769","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**§ 31.**
-**Vorschriften für den Betrieb von ärztlichen Hausapotheken.**
-Die Hausapotheke muß von dem Arzte selbst geführt und darf daher nicht durch einen Dritten betrieben oder verpachtet werden.
-In der Hausapotheke dürfen Hilfskräfte zum selbständigen Dispensieren von Arzneien nicht verwendet werden.
+**Vorschriften für den Betrieb von ärztlichen Hausapotheken**
+§ 31. (1) Die Hausapotheke muß von dem Arzte selbst geführt und darf daher nicht durch einen Dritten betrieben oder verpachtet werden.
+(2) In der Hausapotheke dürfen Hilfskräfte zum selbständigen Dispensieren von Arzneien nicht verwendet werden.
 (3) Der Arzt darf die zur Einrichtung und Ergänzung seiner Hausapotheke erforderlichen Drogen, chemischen und pharmazeutischen Präparate sowie sonstige arzneiliche Zubereitungen nur aus einer öffentlichen Apotheke im Europäischen Wirtschaftsraum beziehen.
-Die Bestimmungen der §§ 6, erster und dritter Absatz, 6a und 7 finden auf ärztliche Hausapotheken analoge Anwendung.
+(4) § 6 Abs. 1 und § 6a gelten.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40256659","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
@@ -594,13 +625,15 @@ Die Bestimmungen der §§ 6, erster und dritter Absatz, 6a und 7 finden auf ärz
 (2) Die Bestimmungen des § 7 Abs. 1 und 2 finden auf tierärztliche Hausapotheken analoge Anwendung,
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12128947","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 35","id":"NOR40260770","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Dritter Abschnitt.**
 **Anstaltsapotheken.**
 **Bewilligung zum Betriebe von Anstaltsapotheken.**
 § 35. (1) Öffentlichen und gemeinnützigen nichtöffentlichen Krankenanstalten kann der Betrieb eigener Anstaltsapotheken bewilligt werden.
+(1a) Der Antrag auf Erteilung der Bewilligung zum Betrieb einer Anstaltsapotheke ist der Österreichischen Apothekerkammer zu übermitteln und dieser binnen sechs Wochen Gelegenheit zur Stellungnahme zu geben.
 (2) Die Bewilligung zum Betrieb einer Anstaltsapotheke kann auf andere nicht übertragen werden.
+(3) § 6 gilt.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40258959","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
@@ -618,60 +651,78 @@ abgegeben werden.
 (3) An andere Personen dürfen Arzneimittel nur dann abgegeben werden, wenn die Beschaffung des Arzneimittels dringend geboten ist und aus einer öffentlichen Apotheke nicht rechtzeitig erfolgen kann, worüber die Bestätigung eines Arztes beizubringen ist. In einem solchen Falle darf die Abgabe des Arzneimittels nicht verweigert werden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12128949","since":"1907-01-10"} -->
+<!-- {"label":"§ 37","id":"NOR40260771","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**§ 37.**
-**Verantwortlicher Leiter.**
-Der Betrieb einer Anstaltsapotheke darf nur durch einen verantwortlichen Leiter ausgeübt werden, dessen Bestellung der behördlichen Genehmigung unterliegt.
-Die Verpachtung einer Anstaltsapotheke ist unzulässig.
+**Verantwortlicher Leiter**
+§ 37. (1) Der Betrieb einer Anstaltsapotheke darf nur durch einen verantwortlichen Leiter ausgeübt werden, dessen Bestellung der Genehmigung durch die Österreichische Apothekerkammer unterliegt.
+(2) Die Verpachtung einer Anstaltsapotheke ist unzulässig.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12128950","since":"1994-01-01","amended_by":"BGBl. Nr. 96/1993"} -->
+<!-- {"label":"§ 38","id":"NOR40260772","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Sonstige Vorschriften**
-§ 38. Für Anstaltsapotheken gelten § 2 Abs. 2, §§ 4 bis 7, § 9 Abs. 2, § 10 Abs. 2 Z 3, § 14 Abs. 1, § 17b Abs. 1 und 2, § 20 und § 20a sinngemäß.
+§ 38. (1) Für Anstaltsapotheken gelten § 2 Abs. 2, §§ 4 bis 7, , § 17b Abs. 1 und 2, § 20 und § 20a sinngemäß.
+(2) Unabhängig von einer vorübergehenden Verhinderung des verantwortlichen Leiters (§ 17b Abs. 1) dürfen bis zu zwei stellvertretende Leiter bestellt werden, wenn dies aus betrieblichen Gründen erforderlich ist.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40049853","since":"2004-02-14","amended_by":"BGBl. I Nr. 5/2004"} -->
+<!-- {"label":"§ 39","id":"NOR40260773","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**§ 39.**
-**Betriebseinstellung.**
-Ist für eine im Betriebe befindliche Anstaltsapotheke kein verantwortlicher Leiter oder im Falle der Verhinderung desselben kein Stellvertreter (§ 17b) bestellt, so ist der Betrieb der Apotheke bis zur Behebung dieses Mangels einzustellen.
+**Betriebseinstellung**
+§ 39. Ist für eine im Betriebe befindliche Anstaltsapotheke kein verantwortlicher Leiter oder im Falle der Verhinderung desselben kein Stellvertreter (§ 17b) bestellt, so ist der Betrieb der Apotheke bis zur Behebung dieses Mangels einzustellen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12128952","since":"1907-01-10"} -->
+<!-- {"label":"§ 40","id":"NOR40260774","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**§ 40.**
-**Zurücknahme der Bewilligung.**
-Wenn die Anstalt, die Krankenkassa oder der Krankenkassenverband die erhaltene Bewilligung zum Betriebe einer Anstaltsapotheke mißbraucht, so ist dieselbe von der Behörde zurückzunehmen.
-Die Bewilligung kann ferner zurückgenommen werden, wenn einer der im § 19, Z 1 und 2, erwähnten Fälle eintritt.
+**Zurücknahme der Bewilligung und Untersagung des Betriebs**
+§ 40. (1) Wenn die Krankenanstalt die Bewilligung zum Betriebe einer Anstaltsapotheke missbraucht, ist diese zurückzunehmen.
+(2) Die Bewilligung kann ferner zurückgenommen werden, wenn einer der im § 19 Abs. 1 Z 1 und 2 erwähnten Fälle eintritt.
+(3) Der Betrieb der Anstaltsapotheke ist unverzüglich zu untersagen,
+- 1. wenn die Voraussetzungen des § 35 wegfallen, oder
+- 2. bei wiederholtem Verstoß gegen § 36, sofern dadurch eine Gefahr für Leib, Leben oder Gesundheit einer Person entstanden ist.
+
+## § 40a
+<!-- {"label":"§ 40a","id":"NOR40260800","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
+
+**Apotheken von akademischen Ausbildungsstätten für Veterinärmedizin**
+§ 40a. (1) Akademischen Ausbildungsstätten für Veterinärmedizin kann der Betrieb eigener Apotheken bewilligt werden, sofern dies zur Behandlung von Tieren in der Ausbildungsstätte erforderlich ist.
+(2) Arzneimittel dürfen nur zur Behandlung von Tieren in Ausbildungsstätten gemäß Abs. 1 erworben, hergestellt, gelagert oder abgegeben werden.
+(3) § 35 Abs. 2 und die §§ 37 bis 40 gelten.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40021277","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 41","id":"NOR40260775","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Vierter Abschnitt.**
 **Strafbestimmungen.**
-**Strafen.**
-§ 41. (1) Wer den Bestimmungen dieses Bundesgesetzes oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung zuwiderhandelt, begeht, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 4 360 Euro zu bestrafen.
-(2) Die Geldstrafen fließen dem Wohlfahrts- und Unterstützungsfonds der Pharmazeutischen Gehaltskasse für Österreich zu.
+**Strafbestimmungen**
+§ 41. (1) Wer
+- 1. eine öffentliche Apotheke, Filialapotheke, ärztliche Hausapotheke oder Anstaltsapotheke ohne Bewilligung betreibt, oder
+- 2. den sonstigen Bestimmungen dieses Bundesgesetzes oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung zuwiderhandelt und dadurch eine schwerwiegende Gefahr für Leib, Leben oder Gesundheit einer Person herbeiführt,
+begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 10 000 Euro, im Wiederholungsfall bis zu 20 000 Euro, zu bestrafen.
+(2) Wer gegen die Öffnungszeiten oder Notfallbereitschaften verstößt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 5 000 Euro, im Wiederholungsfall bis zu 10 000 Euro, zu bestrafen.
+(3) Wer den sonstigen Bestimmungen dieses Bundesgesetzes oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung zuwiderhandelt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 500 Euro, im Wiederholungsfall bis zu 7 000 Euro, zu bestrafen.
+(4) Der Versuch ist strafbar.
+(5) Die Eingänge aus den nach diesem Bundesgesetz verhängten Geldstrafen fließen dem Wohlfahrts- und Unterstützungsfonds der Pharmazeutischen Gehaltskasse für Österreich zu.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40029566","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 44","id":"NOR40260776","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Fünfter Abschnitt.**
 **Behörden und Verfahren.**
-**§ 44.**
 **Zuständigkeit der Bezirksverwaltungsbehörde**
-Die Handhabung der Vorschriften dieses Gesetzes obliegt, insoweit das Gesetz nicht andere Anordnungen enthält oder die Kompetenz der Gerichte eintritt, in erster Instanz der Bezirksverwaltungsbehörde, in deren Zuständigkeitsbereich die Apotheke, die Filiale oder der Notapparat sich befindet oder in Aussicht genommen ist.
-Wo daher im Texte dieses Gesetzes eine Verwaltungsbehörde oder Behörde ohne nähere Bezeichnung erwähnt wird, ist darunter die Bezirksverwaltungsbehörde zu verstehen.
+§ 44. Die Vollziehung dieses Bundesgesetzes obliegt, sofern nichts anderes bestimmt ist, der Bezirksverwaltungsbehörde.
+
+## § 44a
+<!-- {"label":"§ 44a","id":"NOR40260801","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
+
+**Entscheidungen nach diesem Bundesgesetz**
+§ 44a. (1) Bescheide auf Grund dieses Bundesgesetzes können unter Bedingungen und Auflagen erlassen werden. Auflagen, deren Erfüllung den Schutz der Gesundheit oder die Arzneimittelsicherheit gewährleisten sollen, dürfen auch nachträglich vorgeschrieben werden.
+(2) Bescheide auf Grund dieses Bundesgesetzes sind unverzüglich der Österreichischen Apothekerkammer zu übermitteln.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40161738","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 45","id":"NOR40260777","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**§ 45.**
 **Beschwerde**
-(1) Auf Beschwerden gegen Entscheidungen und Verfügungen der Bezirksverwaltungsbehörden, welche auf Grund der Vorschriften dieses Gesetzes oder der in Durchführung desselben erlassenen Anordnungen getroffen werden, finden die in dieser Hinsicht im Verfahren vor den Bezirksverwaltungsbehörden geltenden allgemeinen Vorschriften Anwendung.
-(2) Gegen Bescheide der Österreichischen Apothekerkammer in den in § 2a Abs. 1 des Apothekerkammergesetzes, 2001, BGBl. I Nr. 111, genannten Aufgaben kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
+§ 45. Gegen Bescheide der Österreichischen Apothekerkammer, die im übertragenen Wirkungsbereich erlassen werden (§ 2a Abs. 1 des Apothekerkammergesetzes 2001, BGBl. I Nr. 65/2022), kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
 
 ## § 45a
 <!-- {"label":"§ 45a","id":"NOR40098480","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
@@ -680,136 +731,192 @@ Wo daher im Texte dieses Gesetzes eine Verwaltungsbehörde oder Behörde ohne n�
 § 45a. Die auf Grund dieses Bundesgesetzes ergehenden Bescheide, Schriftsätze und veranlassten Amtshandlungen sind von den Gebühren und den Verwaltungsabgaben des Bundes befreit, soweit sie in die Zuständigkeit der Österreichischen Apothekerkammer fallen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40029568","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 46","id":"NOR40260778","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**Gesuch um die Konzession zum Betriebe einer öffentlichen Apotheke.**
+**Antrag auf Erteilung der Konzession zum Betrieb einer öffentlichen Apotheke**
 § 46. (1) Ein Antrag auf Erteilung der Konzession zum Betrieb einer bestehenden Apotheke ist bei der Österreichischen Apothekerkammer einzubringen. Ein Antrag auf Erteilung der Konzession zum Betrieb einer neu zu errichtenden öffentlichen Apotheke ist bei der Bezirksverwaltungsbehörde, in deren Verwaltungsgebiet der Standort der Apotheke in Aussicht genommen ist, einzubringen.
-(2) Einem solchen Antrag sind die Belege über das Vorhandensein der im § 3 Abs. 1 bezeichneten Voraussetzungen für die persönliche Eignung anzuschließen; ferner hat der Bewerber, falls er eine bereits bestehende Apotheke als Einzelunternehmen fortbetreiben will, durch eine notariell oder gerichtlich beglaubigte Urkunde den Übergang des gesamten Apothekenunternehmens an ihn unter der Voraussetzung der Konzessionserteilung nachzuweisen. Falls der Bewerber eine öffentliche Apotheke als Personengesellschaft errichten oder fortbetreiben will, so hat er die rechtliche und wirtschaftliche Verfügungsmacht gemäß § 12 unter der Voraussetzung der Konzessionserteilung durch Vorlage der entsprechenden Vereinbarungen nachzuweisen.
-(3) Gleichzeitig mit der Einbringung des Antrages auf die Bewilligung zum Betrieb einer neu zu errichtenden Apotheke hat der Bewerber auch einen Vorschuß auf die Kosten für die im § 48 Abs. 1 vorgeschriebene Verlautbarung der Bewerbung zu erlegen.
-(4) Ist der Konzessionswerber bereits im Besitz einer Konzession zum Betrieb einer öffentlichen Apotheke, so muß er zugleich diese Konzession bedingungsweise für den Fall der Erlangung einer neuen Konzession zurücklegen. Ebenso hat der Konzessionswerber, welcher eine ihm eigentümliche Realapotheke betreibt, den Nachweis zu erbringen, daß er sich für den Fall der Konzessionserteilung der Realapotheke entäußert hat.
-(5) Über einen Antrag auf Erweiterung des bei Erteilung der Konzession zum Betrieb einer öffentlichen Apotheke gemäß § 9 Abs. 2 festgesetzten Standortes oder um nachträgliche Festsetzung des Standortes, wenn dieser bei Erteilung der Konzession nicht gemäß § 9 Abs. 2 bestimmt wurde, ist das für die Konzessionserteilung vorgesehene Verfahren durchzuführen.
+(2) Dem Antrag sind folgende Unterlagen anzuschließen:
+- 1. Belege für das Vorliegen der Voraussetzungen der persönlichen Eignung gemäß § 3,
+- 2. bei Übernahme einer bereits bestehenden öffentlichen Apotheke
+  - a) eine notariell oder gerichtlich beglaubigte Ausfertigung des zugrunde liegenden Vertrags, und
+  - b) beim beabsichtigten Betrieb einer öffentlichen Apotheke als Personengesellschaft den Gesellschaftsvertrag, wobei gegebenenfalls auch ein Nachweis für den Übergang der Gesellschaftsanteile auf die Gesellschafter zu erbringen ist. Zusätzlich sind alle zwischen den Gesellschaftern abgeschlossenen Vereinbarungen, die in direktem oder indirektem Zusammenhang mit dem Betrieb der Apotheke stehen, vorzulegen, sofern dies zur Beurteilung der Voraussetzungen gemäß § 12 Abs. 2 erforderlich ist.
+(3) Bei Einbringung des Antrags ist eine Gebühr für die Erstellung des Gutachtens gemäß § 10 Abs. 7 an die Österreichische Apothekerkammer zu entrichten. Die Gebühr beträgt 75 Prozent der für einen angestellten Apotheker im Volldienst zu entrichtenden Gehaltskassenumlage (§ 9 des Gehaltskassengesetzes 2002).
+(4) Liegt bereits eine Konzession zum Betrieb einer öffentlichen Apotheke vor, ist diese gleichzeitig mit der Einbringung eines Antrags unter der Bedingung der Konzessionserteilung zurückzulegen.
+(5) Über einen Antrag um nachträgliche Festsetzung des Standortes, wenn dieser bei Erteilung der Konzession nicht gemäß § 9 Abs. 2 bestimmt wurde, ist das für die Konzessionserteilung vorgesehene Verfahren durchzuführen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40029569","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 47","id":"NOR40260779","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**Abweisung ohne weiteres Verfahren.**
-§ 47. (1) Die Bezirksverwaltungsbehörde hat den Antrag ohne weiteres Verfahren abzuweisen, wenn aus dem Konzessionsantrag und den angeschlossenen Belegen hervorgeht, daß den im § 46 bezeichneten Erfordernissen nicht entsprochen wurde.
-(2) Ein Konzessionsantrag eines Bewerbers ist von der Bezirksverwaltungsbehörde auch dann ohne weiteres Verfahren abzuweisen, wenn ein früherer Antrag eines anderen Bewerbers um die Errichtung einer neuen Apotheke an demselben Standort wegen des Fehlens der im § 10 bezeichneten sachlichen Voraussetzungen abgewiesen worden ist, von dem Datum der Zustellung des letzten in der Angelegenheit ergangenen Bescheides an gerechnet nicht mehr als zwei Jahre vergangen sind und eine wesentliche Veränderung in den für die frühere Entscheidung maßgebenden lokalen Verhältnissen nicht eingetreten ist. Ohne weiteres Verfahren abzuweisen ist ein Antrag für den Standort einer gemäß § 3 Abs. 7 geschlossenen Apotheke vor Ablauf von zwei Jahren nach Zurücklegung der Konzession. Ebenso ist zu verfahren, wenn in der Gemeinde des angesuchten Standortes die Bewilligung zur Errichtung einer Filialapotheke vor weniger als fünf Jahren erteilt wurde.
+**Ablehnung ohne weiteres Verfahren**
+§ 47. (1) Der Antrag auf Erteilung der Konzession zum Betrieb einer neu zu errichtenden öffentlichen Apotheke ist der Österreichischen Apothekerkammer zu übermitteln. Die Österreichische Apothekerkammer hat eine Stellungnahme abzugeben, wenn
+- 1. die persönliche Eignung gemäß § 3 oder die sonstigen Erfordernisse gemäß § 46 nicht erfüllt werden, oder
+- 2. der Antragsteller bereits einen Antrag auf Erteilung der Konzession zum Betrieb einer öffentlichen Apotheke gestellt hat.
+(2) Der Antrag ist ohne weiteres Verfahren abzulehnen, wenn
+- 1. die Voraussetzungen des Abs. 1 Z 1 nicht erfüllt sind, oder
+- 2. ein Antrag für den Standort einer gemäß § 3 Abs. 7 geschlossenen Apotheke vor Ablauf von zwei Jahren nach Zurücklegung der Konzession gestellt wird, oder
+- 3. ein früherer Konzessionsantrag eines anderen Antragstellers für denselben Standort wegen des Fehlens der Voraussetzungen gemäß § 10 abgewiesen wurde und sich die örtlichen und sachlichen Gegebenheiten nicht wesentlich geändert haben, oder
+- 4. der Antragsteller bereits einen Antrag auf Erteilung der Konzession zum Betrieb einer öffentlichen Apotheke gestellt hat, oder
+- 5. in einem Umkreis von vier Straßenkilometern von der in Aussicht genommenen Betriebsstätte eine rechtskräftig bewilligte Filialapotheke vor weniger als sieben Jahren in Betrieb genommen wurde.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40076140","since":"2006-03-29","amended_by":"BGBl. I Nr. 41/2006"} -->
+<!-- {"label":"§ 48","id":"NOR40260780","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**§ 48.**
-**Verlautbarung bei Neuerrichtungen.**
-Längstens innerhalb 14 Tagen nach Einlangen eines Gesuches um die Bewilligung zum Betriebe einer neu zu errichtenden Apotheke hat die Bezirksverwaltungsbehörde, falls das Gesuch nicht im Sinne der Bestimmungen des vorhergehenden Paragraphen ohne weiteres Verfahren abgewiesen worden ist, die Bewerbung unter Anführung des Namens, der Berufsstellung und des Wohnortes des Gesuchstellers und des für die Apotheke in Aussicht genommenen Standortes auf Kosten des Gesuchstellers in der für amtliche Bekanntmachungen bestimmten Zeitung zu verlautbaren.
-(2) In diese Verlautbarung ist eine Bestimmung aufzunehmen, daß die Inhaber öffentlicher Apotheken sowie gemäß § 29 Abs. 3 und 4 betroffene Ärzte, welche den Bedarf an der neuen öffentlichen Apotheke als nicht gegeben erachten, etwaige Einsprüche gegen die Neuerrichtung innerhalb längstens sechs Wochen, vom Tage der Verlautbarung an gerechnet, bei der Bezirksverwaltungsbehörde, in deren Bezirk der Standort der neuen öffentlichen Apotheke in Aussicht genommen ist, geltend machen können, daß später einlangende Einsprüche aber nicht in Betracht gezogen werden.
-(3) Gleichzeitig mit der Verlautbarung der Kundmachung in der amtlichen Zeitung hat die Bezirksverwaltungsbehörde eine Ausfertigung der Kundmachung der zuständigen Standesvertretung der Apotheker und der Ärztekammer zu übermitteln.
+**Kundmachung bei Neuerrichtungen**
+§ 48. (1) Die Bezirksverwaltungsbehörde hat zu veranlassen, dass Anträge, die nicht gemäß § 47 ab- oder zurückgewiesen werden, innerhalb von sechs Wochen unter Anführung des Namens und des für die Apotheke in Aussicht genommenen Standorts auf der Website der Österreichischen Apothekerkammer kundgemacht werden.
+(2) Im Verfahren über die Neuerrichtung haben folgende Personen Parteistellung:
+- 1. Konzessionsinhaber;
+- 2. bei als Personengesellschaft betriebenen öffentlichen Apotheken die Gesellschaft, vertreten durch den Konzessionsinhaber;
+- 3. Pächter;
+- 4. Fortbetriebsberechtigte gemäß § 15 Abs. 2;
+- 5. Insolvenzverwalter;
+- 6. behördlich bestellte verantwortliche Leiter;
+- 7. gemäß § 29 Abs. 3 und 4 betroffene Ärzte;
+- 8. Mitbewerber;
+- 9. mit der Vertretung der Verlassenschaft betraute Personen.
+(3) In der Kundmachung gemäß Abs. 1 sind die Personen, denen Parteistellung zukommt, aufzulisten und ist darauf hinzuweisen, dass diese innerhalb von sechs Wochen Einwendungen gegen die Neuerrichtung bei der örtlich zuständigen Bezirksverwaltungsbehörde einbringen können. Ferner ist darauf hinzuweisen, dass die Parteistellung endet, sofern innerhalb der Einspruchsfrist keine Einwendungen erhoben werden. § 42 Abs. 3 und 4 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51/1991, gilt.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40029571","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 49","id":"NOR40260781","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**§ 49.**
-**Vorverfahren.**
-(1) Wenn die Errichtung einer neuen öffentlichen Apotheke beabsichtigt ist, so hat die Bezirksverwaltungsbehörde den Gemeinden des Standortes und der in Betracht kommenden Umgebung unter Festsetzung einer Frist von längstens vier Wochen Gelegenheit zur Äußerung über die Konzessionsbewerbung zu geben.
-(2) Kommen bei der Errichtung der Apotheke mit Rücksicht auf den für dieselbe gewählten Standort auch in anderen politischen Bezirken gelegene Gemeinden in Betracht, so ist das Einvernehmen dieser Gemeinden und gegebenenfalls anderer Bezirksverwaltungsbehörden in gleicher Weise durch die zuständige Bezirksverwaltungsbehörde zu erzielen.
-
-## § 50
-<!-- {"label":"§ 50","id":"NOR40029572","since":"2002-08-01"} -->
-
-**Mitwirkung der Standesvertretung**
-§ 50. Nach Durchführung der Erhebungen gemäß § 49 hat die Bezirksverwaltungsbehörde die zuständige Standesvertretung der Apotheker und die Ärztekammer einzuladen, innerhalb von vier Wochen beim Amtssitz der Bezirksverwaltungsbehörde Einsicht in das Gesuch und die Gesuchsbeilagen zu nehmen und allenfalls in dieser Frist eine Äußerung abzugeben.
+**Befassung der Gemeinde**
+§ 49. Die Bezirksverwaltungsbehörde hat der Gemeinde, in deren Gemeindegebiet der in Aussicht genommene Standort der neu zu errichtenden Apotheke liegt, und den Nachbargemeinden Gelegenheit zur Stellungnahme binnen vier Wochen zu geben.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40150104","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 51","id":"NOR40260782","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**§ 51.**
 **Entscheidung über den Konzessionsantrag**
-(1) Über Anträge auf Erteilung einer Konzession zur Errichtung einer neuen öffentlichen Apotheke entscheidet die Bezirksverwaltungsbehörde, in deren Verwaltungsgebiet der Standort der Apotheke in Aussicht genommen ist.
-(2) Kommen in dem im § 49 Abs. 1 vorgesehenen Fall mit Rücksicht auf den für die Apotheke gewählten Standort auch Gemeinden des Verwaltungsgebietes anderer Bezirksverwaltungsbehörden in Betracht, so hat die gemäß Abs. 1 zuständige Behörde über die Konzessionserteilung im Einvernehmen mit diesen Bezirksverwaltungsbehörden zu entscheiden. Wenn zwischen den Bezirksverwaltungsbehörden eines Landes eine Übereinstimmung nicht zustande kommt, entscheidet der Landeshauptmann. Wenn zwischen den Bezirksverwaltungsbehörden mehrerer Länder eine Übereinstimmung nicht zustande kommt, entscheidet der Bundesminister für soziale Sicherheit und Generationen.
-(3) Gegen eine Entscheidung der Bezirksverwaltungsbehörde, mit welcher die Konzession zum selbständigen Betriebe einer öffentlichen Apotheke verweigert wird, steht dem Antragsteller, gegen die Erteilung der Konzession aber denjenigen Inhabern öffentlicher Apotheken und gemäß § 29 Abs. 3 und 4 betroffenen Ärzten, welche gemäß § 48 Abs. 2 rechtzeitig einen Einspruch erhoben haben, die Beschwerde an das Verwaltungsgericht des Landes zu.
-(4) Über Anträge auf Erteilung der Konzession zum Betrieb einer bestehenden öffentlichen Apotheke entscheidet die Österreichische Apothekerkammer. Im Verfahren sind § 47 Abs. 2 und die §§ 48 bis 50 nicht anzuwenden.
-(5) Im Bescheid, mit welchem die Konzession zum Betrieb einer öffentlichen Apotheke erteilt wird, ist die Verpflichtung zur Entrichtung der Konzessionstaxe (§ 11) auszusprechen.
+§ 51. (1) Über Anträge auf Erteilung einer Konzession zur Errichtung einer neuen öffentlichen Apotheke entscheidet die Bezirksverwaltungsbehörde. Über Anträge auf Erteilung der Konzession zum Betrieb einer bestehenden öffentlichen Apotheke entscheidet die Österreichische Apothekerkammer.
+(2) Gegen Bescheide, mit denen ein Konzessionsantrag abgelehnt wird, steht dem Antragsteller, gegen Bescheide, mit denen ein Konzessionsantrag bewilligt wird, sonstigen Parteien Beschwerde an das Landesverwaltungsgericht zu.
+(3) Im Bescheid, mit dem ein Konzessionsantrag bewilligt wird, ist auch die Entrichtung der Konzessionstaxe (§ 11) anzuordnen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12128964","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 52","id":"NOR40260783","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**Gesuch um die Genehmigung der Betriebsführung von Realapotheken.**
-§ 52. Der Besitzer einer Realapotheke, der diese selbst leiten will, hat bei der Behörde unter Nachweis des Besitzes der Realgerechtsame und des Vorliegens der persönlichen Voraussetzungen (§ 3) die Genehmigung zu beantragen.
+**Verfahren zur Verlegung einer Apotheke**
+§ 52. (1) Für das Verfahren zur Verlegung innerhalb des Standortes gelten die §§ 48 und 51 mit der Maßgabe, dass
+- 1. der Antrag innerhalb von 14 Tagen auf der Website der Österreichischen Apothekerkammer kundzumachen ist,
+- 2. die Einspruchsfrist vier Wochen beträgt, und
+- 3. sich Einsprüche und Rechtsmittel der Personen gemäß § 48 Abs. 2 darauf beschränken, ob die Voraussetzungen des § 14 Abs. 1 vorliegen.
+Eine mündliche Verhandlung findet nicht statt.
+(2) Für Verfahren zur Verlegung an einen anderen oder erweiterten Standort gelten die §§ 46 Abs. 3 und 48 bis 51.
+
+## § 52a
+<!-- {"label":"§ 52a","id":"NOR40260802","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
+
+**Gemeinsame Verfahrensbestimmungen für die Konzessionserteilung und die Verlegung einer Apotheke**
+§ 52a. (1) Im Antrag auf Erteilung der Konzession zum Betrieb einer neu zu errichtenden öffentlichen Apotheke oder auf Verlegung einer Apotheke hat der Antragsteller die in Aussicht genommene Betriebsstätte zu benennen.
+(2) Dem Antrag gemäß Abs. 1 ist eine detaillierte Beschreibung und planliche Darstellung der beantragten Standortgrenzen anzuschließen. Dies gilt nicht für Verlegungen innerhalb des Standorts.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12128965","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 53","id":"NOR40260784","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**Verfahren bei der Bewilligung zum Betriebe von Filialen, ärztlichen Hausapotheken und Anstaltsapotheken.**
-§ 53. Für das Verfahren bei Anträgen auf Bewilligung zum Betrieb einer Filiale einer öffentlichen Apotheke sowie zur Haltung einer ärztlichen Hausapotheke im Sinne des § 29 und zum Betrieb einer Anstaltsapotheke sind die §§ 47 bis 51 sinngemäß anzuwenden.
+**Verfahren zur Bewilligung von Filialapotheken**
+§ 53. Für das Verfahren zur Bewilligung von Filialapotheken gelten die §§ 10 Abs. 7, 46 Abs. 3 und 47 bis 52a.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40098481","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
+<!-- {"label":"§ 54","id":"NOR40260785","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**Zuständigkeit der Behörden bei Verlegung**
-§ 54. Über Anträge auf Genehmigung der Verlegung einer öffentlichen Apotheke gemäß § 14 Abs. 2 an einen anderen Standort entscheidet die Bezirksverwaltungsbehörde. Vor der Entscheidung sind die Österreichische Apothekerkammer und die örtlich zuständige Ärztekammer zu hören.
+**Verfahren zur Bewilligung von ärztlichen Hausapotheken**
+§ 54. (1) Der Antrag auf Erteilung der Bewilligung zur Haltung einer ärztlichen Hausapotheke ist innerhalb von sechs Wochen unter Anführung des Namens und des Berufssitzes auf Kosten des Antragstellers im amtlichen Kundmachungsorgan kundzumachen. § 48 Abs. 2 gilt.
+(2) Bei Einbringung des Antrags ist ein Vorschuss auf die Kosten für die Kundmachung gemäß Abs. 1 zu entrichten.
+(3) § 46 Abs. 4 und §§ 47 bis 51 gelten.
+(4) Der Antrag ist unverzüglich der zuständigen Ärztekammer und der Österreichischen Apothekerkammer zur Stellungnahme binnen sechs Wochen zu übermitteln.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40029576","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 55","id":"NOR40260786","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**Verfahren, betreffend die Bestellung eines verantwortlichen Leiters oder Stellvertreters.**
-§ 55. (1) Der Antrag auf Genehmigung des verantwortlichen Leiters oder Stellvertreters zum Betrieb einer nicht vom Konzessionsinhaber oder Pächter geleiteten öffentlichen Apotheke oder Filialapotheke sowie einer Anstaltsapotheke ist bei der Österreichischen Apothekerkammer unter Anschluß der Belege über das Vorhandensein der im § 3 Abs. 1 bezeichneten Voraussetzungen für die persönliche Eignung des zu Bestellenden einzubringen.
-Die Bestellung eines verantwortlichen Leiters oder Stellvertreters für den Betrieb einer öffentlichen Apotheke auf Grund der gesetzlichen Vorschriften erfolgt durch die Behörde nach Einholung eines Vorschlages der zuständigen Standesvertretung über die zu bestellende Person.
+**Verfahren zur Bestellung eines verantwortlichen oder stellvertretenden Leiters**
+§ 55. (1) Einem Antrag gemäß §§ 17a, 17b, 37 Abs. 1 und 38 Abs. 2 sind Nachweise über das Vorliegen der Voraussetzungen gemäß § 3 Abs. 1 und 6 beizulegen.
+(2) Vor der amtswegigen Bestellung gemäß §§ 17b Abs. 3, 18 zweiter Satz, 19a Abs. 2, 20 Abs. 1 und 20a Abs. 2 ist ein Vorschlag der Österreichischen Apothekerkammer zur Person und Entlohnung einzuholen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40049856","since":"2004-02-14","amended_by":"BGBl. I Nr. 5/2004"} -->
+<!-- {"label":"§ 56","id":"NOR40260787","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**§ 56.**
-**Verfahren bei der Genehmigung von Betriebsanlagen.**
-Die Genehmigung der Betriebsanlage einer öffentlichen Apotheke oder einer Filiale einer solchen sowie einer Anstaltsapotheke ist unter Beibringung der erforderlichen Beschreibungen und planlichen Darstellungen bei der zuständigen Bezirksverwaltungsbehörde erster Instanz anzusuchen.
-Die Behörde hat über das Ansuchen die erforderlichen Erhebungen zu pflegen und nach Maßgabe des Ergebnisses dieser Erhebungen zu entscheiden.
-Die Entscheidung hat im Falle der Genehmigung der Anlage die bezüglich der Einrichtung und des Betriebes der Apotheke etwa notwendigen Bedingungen und Beschränkungen zu enthalten.
+**Verfahren zur Genehmigung von Betriebsanlagen**
+§ 56. Dem Antrag gemäß § 6 Abs. 2 sind Beschreibungen und planliche Darstellungen beizulegen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40049857","since":"2004-02-14","amended_by":"BGBl. I Nr. 5/2004"} -->
+<!-- {"label":"§ 57","id":"NOR40260788","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**§ 57.**
-**Schätzung der Vorräte von Hausapotheken.**
-In dem im § 29, vorletzter Absatz, vorgesehenen Falle ist die Schätzung der brauchbaren Vorräte der Hausapotheke, welche von dem Inhaber der neu errichteten öffentlichen Apotheke übernommen werden müssen, von der Bezirksverwaltungsbehörde erster Instanz, in deren Bezirke die Hausapotheke gelegen ist, über Ansuchen eines der Beteiligten anzuordnen.
-Die Schätzung erfolgt unter der Leitung eines Vertreters dieser Behörde durch zwei von derselben zu bestellenden Sachverständige; dem Schätzungsakte sind der Inhaber der öffentlichen und der Hausapotheke oder deren Vertreter beizuziehen.
-Der Schätzung der Vorräte sind die Marktpreise der betreffenden Artikel zu Grunde zu legen.
+**Schätzung der Vorräte von Hausapotheken**
+§ 57. (1) In dem im § 29, vorletzter Absatz, vorgesehenen Falle ist die Schätzung der brauchbaren Vorräte der Hausapotheke, welche von dem Inhaber der neu errichteten öffentlichen Apotheke übernommen werden müssen, von der Bezirksverwaltungsbehörde erster Instanz, in deren Bezirke die Hausapotheke gelegen ist, über Ansuchen eines der Beteiligten anzuordnen.
+(2) Die Schätzung erfolgt unter der Leitung eines Vertreters dieser Behörde durch zwei von derselben zu bestellenden Sachverständige; dem Schätzungsakte sind der Inhaber der öffentlichen und der Hausapotheke oder deren Vertreter beizuziehen.
+(3) Der Schätzung der Vorräte sind die Marktpreise der betreffenden Artikel zu Grunde zu legen.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR40260803","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
+
+**Verfahren zur Genehmigung von Gesellschaftsverträgen**
+§ 58. (1) Dem Antrag gemäß § 12 Abs. 4 sind Nachweise über das Vorliegen der Voraussetzungen gemäß § 12 Abs. 2 beizulegen. § 46 Abs. 2 Z 2 lit. b gilt.
+(2) Die Verträge und Vereinbarungen gemäß Abs. 1 sind nach Aufforderung der Österreichischen Apothekerkammer auch zum Zweck der Nachprüfung gemäß § 12 Abs. 5 vorzulegen.
+
+## § 58a
+<!-- {"label":"§ 58a","id":"NOR40260804","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
+
+**Verfahren zur Genehmigung von Pachtverträgen**
+§ 58a. Dem Antrag gemäß § 17 Abs. 3 sind
+- 1. Nachweise über das Vorliegen der Voraussetzungen des § 17 Abs. 3,
+- 2. der Pachtvertrag, und
+- 3. alle zwischen den Vertragsparteien abgeschlossenen Vereinbarungen, die in direktem oder indirektem Zusammenhang mit dem Betrieb der Apotheke stehen, sofern dies zur Beurteilung der Voraussetzungen gemäß § 17 Abs. 3 erforderlich ist,
+beizulegen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12128971","since":"1907-01-10"} -->
+<!-- {"label":"§ 59","id":"NOR40260789","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**§ 59.**
-**Zwangsmittel.**
-Bei Vollziehung der gemäß den Bestimmungen dieses Gesetzes getroffenen Anordnungen ist die Behörde berechtigt, die zur Sicherung des Erfolges nötigen Maßregeln, wie die Beschlagnahme von Vorräten, die Schließung von Betriebsstätten, zu ergreifen.
-Die nach Maßgabe der Vorschriften dieses Gesetzes von der Behörde auferlegten Geldstrafen sowie die Beträge, welche als Entlohnung für einen von Amts wegen bestellten verantwortlichen Leiter oder Stellvertreter festgesetzt werden, können im Wege der politischen oder gerichtlichen Exekution eingebracht werden.
+**Betriebsüberprüfungen von Apotheken**
+§ 59. (1) Der für das Gesundheitswesen zuständige Bundesminister hat durch Verordnung Vorschriften über Betriebsüberprüfungen von öffentlichen Apotheken, Filialapotheken, Anstaltsapotheken sowie von ärztlichen und tierärztlichen Hausapotheken zu erlassen. Diese hat insbesondere nähere Bestimmungen zu enthalten über:
+- 1. Häufigkeit und Intervalle von regelmäßigen Betriebsüberprüfungen,
+- 2. die Beiziehung von
+  - a) pharmazeutischen Sachverständigen,
+  - b) Vertretern der Österreichischen Apothekerkammer, der Österreichischen Ärztekammer oder der Österreichischen Tierärztekammer,
+  - c) Bediensteten der Österreichischen Agentur für Gesundheit und Ernährungssicherheit,
+  - d) Bediensteten des für das Gesundheitswesen zuständigen Bundesministeriums oder von diesem namhaft gemachten Sachverständigen,
+- 3. Niederschriften und
+- 4. Informationspflichten über Betriebsüberprüfungen.
+(2) Organe der Bezirksverwaltungsbehörde und beigezogene Sachverständige sind berechtigt alle Betriebsräume zu betreten, zu besichtigen, zu überprüfen, in alle einschlägigen Unterlagen Einsicht zu nehmen und davon kostenlos Abschriften oder Kopien herzustellen, elektronische Kopien anzufertigen, Fotos und Videoaufnahmen anzufertigen und Proben nach Maßgabe der Abs. 3 bis 7 zu entnehmen. Für beigezogene Sachverständige gilt § 6b.
+(3) Die Kontrolle der erforderlichen Beschaffenheit der Arzneimittel kann durch stichprobenartige Probennahme erfolgen, insbesondere wenn die begründete Annahme der vorschriftswidrigen Beschaffenheit besteht.
+(4) Arzneimittel, die einen offenkundigen Mangel aufweisen, sind sofort im Zuge der Amtshandlung außer Verkehr zu ziehen; eine fachtechnische Untersuchung hat nicht zu erfolgen.
+(5) Jede entnommene Probe ist – sofern dies möglich ist – in zwei annähernd gleiche Teile zu teilen und amtlich zu verschließen. Ist die so gewonnene Probenmenge für die fachtechnische Untersuchung unzureichend, so kann nach schriftlicher Dokumentation des Sachverhaltes auf eine Teilung verzichtet werden. Ein Teil der entnommenen Probe ist der amtlichen Untersuchung durch das Bundesinstitut für Arzneimittel bzw. die Österreichische Agentur für Gesundheit und Ernährungssicherheit zuzuführen, der andere Teil verbleibt versiegelt bei der Einrichtung zu Beweiszwecken.
+(6) Bei der Übermittlung zur amtlichen Untersuchung ist auf dem Probenbegleitschein anzugeben, welcher Verdacht der vorschriftswidrigen Beschaffenheit besteht. Weiters ist das Ablaufdatum anzugeben.
+(7) Die Probe muss in einer für die Analyse ausreichenden Menge entnommen und in einem für den Transport geeigneten Behältnis verpackt werden. Eine Kopie des Prüfzertifikats ist beizufügen oder unverzüglich nachzureichen.
+
+## § 59a
+<!-- {"label":"§ 59a","id":"NOR40260805","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
+
+§ 59a. (1) Wird auf Grund des Ergebnisses der Probenuntersuchung festgestellt, dass eine Ware den Vorschriften der einschlägigen Bestimmungen nicht entspricht, sind Maßnahmen zu verfügen, die das Inverkehrbringen hindern oder beschränken.
+(2) In Fällen drohender Gefahr für die Gesundheit von Mensch oder Tier durch Arzneimittel sind entsprechend dem Ausmaß der Gefährdung
+- 1. Auflagen vorzuschreiben, um die Einhaltung der Bestimmungen dieses Bundesgesetzes sicherzustellen, oder, sofern dies nicht ausreicht,
+- 2. die gänzliche oder teilweise Schließung des Betriebs, die Stilllegung technischer Einrichtungen oder sonstige das Inverkehrbringen von Arzneimitteln hindernde Maßnahmen zu verfügen.
+(3) In Fällen unmittelbar drohender Gefahr durch Arzneimittel können Maßnahmen gemäß Abs. 2 auch ohne vorausgegangenes Verfahren an Ort und Stelle getroffen werden; hierüber ist jedoch binnen zwei Wochen ein schriftlicher Bescheid zu erlassen, widrigenfalls die getroffene Maßnahme als aufgehoben gilt.
+
+## § 59b
+<!-- {"label":"§ 59b","id":"NOR40260806","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
+
+§ 59b. Unabhängig von Überprüfungen gemäß § 59 können
+- 1. durch die Bezirksverwaltungsbehörde ohne vorherige Ankündigung, und
+- 2. über Auftrag des für das Gesundheitswesen zuständigen Bundesministeriums durch Bedienstete der Österreichischen Agentur für Gesundheit und Ernährungssicherheit, des für das Gesundheitswesen zuständigen Bundesministeriums oder von diesem beauftragte Sachverständige
+Proben entnommen werden. § 59 Abs. 2 bis 7 und § 59a gelten.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40049858","since":"2004-02-14","amended_by":"BGBl. I Nr. 5/2004"} -->
+<!-- {"label":"§ 60","id":"NOR40260790","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
-**§ 60.**
-**Staatsaufsicht.**
-Die Überwachung des gesamten Apothekenwesens obliegt den Bezirksverwaltungsbehörden und in oberster Instanz dem Ministerium des Innern.
-Die Aufsicht über die Apotheken wird von Amts wegen ausgeübt.
-Nähere Bestimmungen über die Handhabung des staatlichen Aufsichtsrechtes können im Verordnungswege erlassen werden.
+**Übermittlung von Ausfertigungen**
+§ 60. Die Bezirksverwaltungsbehörden und Landesverwaltungsgerichte haben Ausfertigungen ihrer in Vollziehung dieses Bundesgesetzes erlassenen Entscheidungen unverzüglich der Österreichischen Apothekerkammer zu übermitteln.
 
 ## § 60a
-<!-- {"label":"§ 60a","id":"NOR40049859","since":"2004-02-14","amended_by":"BGBl. I Nr. 5/2004"} -->
+<!-- {"label":"§ 60a","id":"NOR40260791","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Eigener Wirkungsbereich der Gemeinde**
-§ 60a. Die im § 49 Abs. 1 und 2 und § 53 geregelten Aufgaben der Gemeinde sind solche des eigenen Wirkungsbereiches.
+§ 60a. Die in § 49 geregelte Aufgabe der Gemeinde ist eine solche des eigenen Wirkungsbereichs.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12128974","since":"1907-01-10"} -->
+<!-- {"label":"§ 61","id":"NOR40260792","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Sechster Abschnitt.**
 **Schlußbestimmungen.**
-**§ 61.**
-**Aufrechterhaltung erworbener Rechte.**
-Die auf Grund der früheren Vorschriften erworbenen Rechte zum Betriebe von Apotheken für eigene oder fremde Rechnung bleiben aufrecht.
-
-## § 62
-<!-- {"label":"§ 62","id":"NOR40016939","since":"2001-03-03"} -->
-
-**Übergangsvorschrift**
-§ 62. Wurde eine Konzession für eine öffentliche Apotheke nach dem 1. April 1998 und vor dem Inkrafttreten dieses Bundesgesetzes, in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2001 erteilt, so ist die Bewilligung zur Haltung einer ärztlichen Hausapotheke, die im Umkreis von vier Straßenkilometern um diese öffentliche Apotheke besteht, mit Ablauf von zwei Jahren nach dem Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2001 zurückzunehmen. Erfolgt die Inbetriebnahme der öffentlichen Apotheke aber nach diesem Zeitpunkt, so ist die Bewilligung zur Haltung der ärztlichen Hausapotheke mit Inbetriebnahme dieser öffentlichen Apotheke zurückzunehmen.
+**Apotheken sui generis**
+§ 61. (1) Auf Apotheken, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in der Stammfassung RGBl. Nr. 5/1907 bereits betrieben wurden (Apotheken sui generis), finden die Bestimmungen über die Konzession keine Anwendung. Dies gilt auch für § 6 Abs. 2, sofern seither keine wesentliche Änderung der Betriebsanlage eingetreten ist.
+(2) Für Apotheken sui generis ist ein verantwortlicher Leiter zu bestellen oder die Apotheke zu verpachten.
 
 ## § 62a
 <!-- {"label":"§ 62a","id":"NOR40150105","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
@@ -822,10 +929,10 @@ Die auf Grund der früheren Vorschriften erworbenen Rechte zum Betriebe von Apot
 (6) Auf im Zeitpunkt des Inkrafttretens der Apothekengesetznovelle BGBl. I Nr. 75/2008 anhängige Verfahren ist die Rechtslage vor dem Inkrafttreten dieses Bundesgesetzes weiterhin anzuwenden.
 
 ## § 62b
-<!-- {"label":"§ 62b","id":"NOR40098483","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
+<!-- {"label":"§ 62b","id":"NOR40260793","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 § 62b. (1) Für Apotheker, die an einer österreichischen Universität den akademischen Grad eines Magisters der Pharmazie erworben haben oder deren ausländischer Studienabschluss von einer österreichischen Universität als dem inländischen Studienabschluss entsprechend nostrifiziert wurde, und die die Prüfung für den Apothekerberuf vor dem 1. Jänner 1994 abgelegt haben, ist die allgemeine Berufsberechtigung gegeben, sofern kein Tatbestand vorliegt, der nach § 3d zu einer Aberkennung oder dem Erlöschen der allgemeinen Berufsberechtigung führt.
-(2) Apotheker, die zum Zeitpunkt des Inkrafttretens des § 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2008 rechtmäßig als vertretungsberechtigter oder leitungsberechtigter Apotheker tätig sind, sind ohne zusätzliche Erteilung der allgemeinen Berufsberechtigung weiterhin berechtigt, als Apotheker tätig zu sein.
+(2) Apotheker, die zum Zeitpunkt des Inkrafttretens des § 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2008 rechtmäßig als vertretungsberechtigter oder leitungsberechtigter Apotheker tätig sind, sind ohne zusätzliche Erteilung der allgemeinen Berufsberechtigung weiterhin berechtigt, als Apotheker tätig zu sein.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40150107","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
@@ -846,10 +953,11 @@ Die für den Bedarf der bewaffneten Macht hinsichtlich des Arzneiwesens erlassen
 (Anm.: Abs. 2 aufgehoben durch Art. I Z 42, BGBl. Nr. 502/1984)
 
 ## § 66a
-<!-- {"label":"§ 66a","id":"NOR40223149","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
+<!-- {"label":"§ 66a","id":"NOR40260794","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Militärapotheken**
-§ 66a. Der Bund betreibt im Vollzugsbereich des Bundesministeriums für Landesverteidigung in unmittelbarem und überwiegendem Zusammenhang mit der Erfüllung der Aufgaben des Bundesheeres gemäß § 2 des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, Militärapotheken. Die Festlegung der Zahl und der konkreten Orte, an denen Militärapotheken eingerichtet werden, hat durch die Bundesministerin oder den Bundesminister für Landesverteidigung auf Grund militärischer Notwendigkeiten zu erfolgen. Auf Errichtung und Betrieb von Militärapotheken sind die Bestimmungen der §§ 3a Abs. 1, 3b, § 3c, 3d, 3e, 3f, 5, 45a, 66 und 67 dieses Bundesgesetzes anwendbar. Im Falle eines Einsatzes des Bundesheeres gemäß § 2 Abs. 1 lit. a bis d WG 2001 kann von den Bestimmungen dieses Bundesgesetzes zum Zwecke der Aufrechterhaltung der Sanitätsversorgung aus zwingenden Notwendigkeiten abgewichen werden.
+§ 66a. (1) Der Bund betreibt im Vollzugsbereich des Bundesministeriums für Landesverteidigung in unmittelbarem und überwiegendem Zusammenhang mit der Erfüllung der Aufgaben des Bundesheeres gemäß § 2 des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, Militärapotheken. Die Festlegung der Zahl und der konkreten Orte, an denen Militärapotheken eingerichtet werden, hat durch die Bundesministerin oder den Bundesminister für Landesverteidigung auf Grund militärischer Notwendigkeiten zu erfolgen. Auf Errichtung und Betrieb von Militärapotheken sind die Bestimmungen der §§ 3a Abs. 3, 3b, 3c, 3d, 3e, 3f, 5, 45a, 66 und 67 dieses Bundesgesetzes anwendbar. Im Falle eines Einsatzes des Bundesheeres gemäß § 2 Abs. 1 lit. a bis d WG 2001 kann von den Bestimmungen dieses Bundesgesetzes zum Zwecke der Aufrechterhaltung der Sanitätsversorgung aus zwingenden Notwendigkeiten abgewichen werden.
+(2) Militärapotheken dürfen Arzneimittel nur an Heeresangehörige abgeben. Dies gilt nicht, wenn die Abgabe in Erfüllung der Aufgaben des Bundesheeres dringend geboten ist und die Beschaffung aus einer öffentlichen Apotheke nicht rechtzeitig erfolgen kann.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40049860","since":"2004-02-14","amended_by":"BGBl. I Nr. 5/2004"} -->
@@ -858,11 +966,11 @@ Die für den Bedarf der bewaffneten Macht hinsichtlich des Arzneiwesens erlassen
 (2) Verweise in diesem Bundesgesetz auf andere Bundesgesetze beziehen sich auf deren jeweils geltende Fassung.
 
 ## § 67a
-<!-- {"label":"§ 67a","id":"NOR40179706","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 67a","id":"NOR40260795","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Umsetzung von Unionsrecht**
 § 67a. Durch dieses Bundesgesetz werden
-- 1. die Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30. September 2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 305 vom 24.10.2014 S. 115;
+- 1. die Richtlinie 2005/36/EG und des Delegierten Beschlusses (EU) 2016/790 zur Änderung des Anhangs V der Richtlinie 2005/36/EG hinsichtlich von Ausbildungsnachweisen und den Titeln von Ausbildungsgängen, ABl. Nr. L 134 vom 24.05.2016 S. 135;
 - 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114/6 vom 30. April 2002 S. 6, zuletzt geändert durch den Beschluss des Gemischten Ausschusses Nr. 1/2015, ABl. Nr. L 148/38 vom 13.6.2015;
 - 3. die Richtlinie 2003/109/EG des Rates vom 25. November 2003 betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23. Jänner 2004, S. 44;
 - 4. die Richtlinie 2004/38/EG des Europäischen Parlaments und des Rates vom 29. April 2004 über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30. April 2004, S. 77, in der berichtigten Fassung, ABl. Nr. L 229 vom 29. Juni 2004, S. 35;
@@ -882,7 +990,7 @@ in österreichisches Recht umgesetzt.
 Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR40258960","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
+<!-- {"label":"§ 68a","id":"NOR40260796","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 § 68a. (1) § 2, § 3 Abs. 1 bis 6, § 3a Abs. 2 und 3, § 4, § 17b Abs. 2, § 20 Abs. 2, § 22 Abs. 2 und § 38 in der Fassung des Bundesgesetzes BGBl. Nr. 96/1993 treten mit Inkrafttreten des EWR-Abkommens *) für Österreich in Kraft. § 8 Abs. 2 und Abs. 5a sowie § 36 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2002 treten einen Monat nach dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 33/2002 folgenden Monatsersten in Kraft.
 § 36 Abs. 3 tritt zum gleichen Zeitpunkt außer Kraft.
@@ -902,14 +1010,20 @@ Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
 (14) § 5a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (14) § 34 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 186/2023 tritt mit 1. Jänner 2024 in Kraft.
 (15) § 36 Abs. 1 Z 1a und 3 und Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 treten mit 1. Jänner 2024 in Kraft.
+(15) Wurde eine Konzession für eine öffentliche Apotheke vor dem Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2024 rechtskräftig erteilt, ist § 19 Abs. 1 Z 1 in der Fassung vor dem Inkrafttreten dieses Bundesgesetzes BGBl. I Nr. 22/2024 weiterhin anzuwenden.
+(16) Wurde die Bewilligung zur Verlegung einer Apotheke vor dem Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2024 rechtskräftig erteilt, gilt § 14 Abs. 4 mit der Maßgabe, dass die Bewilligung frühestens drei Jahre nach Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2024 zurückgenommen werden kann.
+(17) Wurde die Bewilligung zum Betrieb einer Filialapotheke vor dem Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2024 rechtskräftig erteilt, so gilt § 25 Abs. 2 mit der Maßgabe, dass die Bewilligung frühestens zwei Jahre nach Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2024 zurückgenommen werden kann.
+(18) Auf im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 22/2024 bereits bestehende Personengesellschaften ist § 12 Abs. 2 beim nächsten Wechsel des Konzessionsinhabers, spätestens jedoch mit Ablauf von zehn Jahren ab Inkrafttreten des Bundesgesetzes BGBl. I Nr. 22/2024 anzuwenden.
+(19) Auf im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 22/2024 bereits betriebene Apotheken ist § 19a Abs. 2 in der Fassung vor dem Inkrafttreten dieses Bundesgesetzes BGBl. I Nr. 22/2024 weiterhin anzuwenden.
+(20) Der Titel, § 1 samt Überschrift, § 3 samt Überschrift, § 3a, § 3b Abs. 5, § 3c Abs. 2, Abs. 4 Z 2, Abs. 7d Z 3 und Abs. 19, § 3d Abs. 1, 5 und 6, § 3h Abs. 4, § 4, §§ 5 und 6 samt Überschriften, §§ 6b bis 9 samt Überschriften, § 10 Abs. 2 Z 1, Abs. 3 Z 1, Abs. 5, Abs. 5a und Abs. 7, § 11 Abs. 1, § 12 Abs. 2, §§ 13 bis 16 samt Überschriften, § 17 Abs. 1, 1a, 2, Abs. 3 Z 1, Abs. 5 und 7, §§ 17a bis 20 samt Überschriften, § 20a Abs. 1 und 2, § 24, § 25 samt Überschrift, § 31 samt Überschrift, § 35 Abs. 1a und 3, § 37 samt Überschrift, § 38, §§ 39 bis 41 samt Überschriften, §§ 44 bis 45 und §§ 46 bis 49 samt Überschriften, §§ 51 bis 59 samt Überschriften, §§ 59a und 59b, §§ 60 bis 61 samt Überschriften, § 62b Abs. 2, § 66a, § 67a Z 1, § 68a Abs. 15 bis 19 und § 69 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2024 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten der Dritte Teil des Ersten Abschnitts, §§ 26 und 27, § 50 samt Überschrift und § 62 samt Überschrift außer Kraft.
 ___________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12128983","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 69","id":"NOR40260797","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Vollziehung**
-§ 69. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Gesundheit und Umweltschutz, hinsichtlich des § 12 Abs. 4 und des § 15 Abs. 2 im Einvernehmen mit dem Bundesminister für Justiz betraut.
+§ 69. Mit der Vollziehung dieses Bundesgesetzes ist der für das Gesundheitswesen zuständige Bundesminister, hinsichtlich des § 12 Abs. 4 und des § 15 Abs. 2 im Einvernehmen mit dem Bundesminister für Justiz betraut.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161694","since":"1990-06-30"} -->
