@@ -211,7 +211,7 @@ notwendig sind, Stamm- und Verrechnungsdaten, Verordnungsdaten, zahlungspflichti
 (3) Ebenso sind Ansprüche des Dienstnehmers wegen einer vom Dienstgeber verschuldeten vorzeitigen Beendigung des Dienstverhältnisses einschließlich einer allfälligen Abfertigung sowie Ansprüche wegen einer vom Dienstgeber verschuldeten Verzögerung des Dienstantrittes nur gegen den Dienstgeber geltend zu machen. Dies gilt auch für Ansprüche des Dienstnehmers auf eine allfällige Urlaubsersatzleistung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40235288","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
+<!-- {"label":"§ 19","id":"NOR40260660","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Anspruch auf Anrechnung von Dienstzeiten**
 § 19. (1) Den von der Gehaltskasse zu besoldenden Dienstnehmern sind ohne Ansuchen für die Vorrückung in höhere Bezüge anzurechnen:
@@ -228,6 +228,7 @@ notwendig sind, Stamm- und Verrechnungsdaten, Verordnungsdaten, zahlungspflichti
   - a) einer wissenschaftlichen, mit der pharmazeutischen Berufsausbildung zusammenhängenden Lehrtätigkeit an Instituten und Laboratorien der österreichischen Universitäten nach Abschluss des Doktoratstudiums im Höchstausmaß von fünf Jahren,
   - b) einer pharmazeutisch fachlichen Tätigkeit in behördlich autorisierten Untersuchungsanstalten, in der inländischen pharmazeutischen Industrie oder im inländischen pharmazeutischen Großhandel, bis zum Höchstausmaß von zwei Jahren,
   - c) einer Tätigkeit als Angestellter einer Standesvertretung der Apotheker oder des offiziellen Kundmachungsorgans der Gehaltskasse,
+  - d) einer pharmazeutisch fachlichen Tätigkeit in einer Militärapotheke im Höchstausmaß von fünf Jahren,
 - 5. Zeiten, während derer der Dienstnehmer – sofern er Bürger einer der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft ist – in einem Mitgliedstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz als angestellter Apotheker in einer öffentlichen Apotheke oder Krankenhausapotheke beschäftigt war,
 - 6. Zeiten einer Berufstätigkeit als Apotheker in öffentlichen Apotheken oder in Krankenhausapotheken außerhalb des Geltungsbereichs des Abkommens über den Europäischen Wirtschaftsraum und der Schweiz für Staatsangehörige der Staaten, die Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind, oder für Staatsangehörige der Schweizerischen Eidgenossenschaft, sowie Zeiten einer Berufstätigkeit als Apotheker in öffentlichen Apotheken oder in Krankenhausapotheken außerhalb Österreichs für Staatsangehörige von Staaten, die nicht Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum, oder nicht Staatsangehörige der Schweizerischen Eidgenossenschaft sind, jeweils bis zum Höchstausmaß von zwei Jahren,
 - 7. Zeiten der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes.
@@ -242,12 +243,13 @@ notwendig sind, Stamm- und Verrechnungsdaten, Verordnungsdaten, zahlungspflichti
 - 2. Zeiten, während derer der Dienstnehmer aus anderen nicht in seiner Person gelegenen Gründen an der Ausübung des Apothekerberufes verhindert war.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40235289","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
+<!-- {"label":"§ 21","id":"NOR40260661","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 **Anrechnungsbetrag**
 § 21. (1) Für Anrechnungen nach § 19 Abs. 2 Z 1 bis 4 und 6 ist ein Anrechnungsbetrag für jeden angerechneten Monat zu entrichten. Die Höhe des Anrechnungsbetrages beträgt für jeden angerechneten Kalendermonat
-- 1. gemäß § 19 Abs. 2 Z 1 bis 3a 0,5 vH und
-- 2. gemäß § 19 Abs. 2 Z 4 und Z 6 10 vH
+- 1. gemäß § 19 Abs. 2 Z 1 bis 3a 0,5 vH,
+- 2. gemäß § 19 Abs. 2 Z 4 und Z 6 10 vH und
+- 3. gemäß § 19 Abs. 2 Z 4 lit. d 5 vH
 der Gehaltskassenumlage für einen Apotheker im Volldienst.
 (2) Für angerechnete Teile eines Kalendermonats ist der aliquote Teil des Anrechnungsbetrages zu entrichten.
 (3) Der Anrechnungsbetrag ist von jener Gehaltskassenumlage zu berechnen, die in jenem Zeitpunkt gilt, in dem das Ansuchen eingelangt ist. Anrechnungsbeträge fließen in die Umlagenkasse.
@@ -784,7 +786,7 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 § 75. Die im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bestehenden Organe der Gehaltskasse bleiben bis zum Ablauf der Funktionsperiode der Delegiertenversammlung der Österreichischen Apothekerkammer, die bei Wirksamkeitsbeginn dieses Bundesgesetzes tätig ist, in ihrem Amt.
 
 ## § 75a
-<!-- {"label":"§ 75a","id":"NOR40243898","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
+<!-- {"label":"§ 75a","id":"NOR40260662","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
 § 75a. (1) § 19 Abs. 2 Z 5 und 6 sowie § 19 Abs. 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 5/2004 treten mit 1. Juni 2002 in Kraft.
 (2) § 44 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 tritt mit 1. Jänner 2014 in Kraft.
@@ -792,6 +794,7 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 (4) § 5 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
 (5) § 19 Abs. 2 Z 3a, § 21 Abs. 1 Z 1, § 48 Abs. 1, § 53 Abs. 1 sowie § 71 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (6) § 1 Abs. 2 Z 1 und § 3a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(7) § 19 Abs. 2 Z 4 lit. d und § 21 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40026090","since":"2002-01-01"} -->
