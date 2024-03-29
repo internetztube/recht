@@ -12390,6 +12390,13 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (2) § 31a Abs. 9 vorletzter Satz tritt mit Ablauf des 31. März 2024 außer Kraft. Zum 31. März 2024 bestehende vertragliche Vereinbarungen, die zwischen dem Dachverband der Sozialversicherungsträger und einzelnen als Passbehörden (§ 16 des Passgesetzes 1992) tätigen Behörden sowie Bürgermeisterinnen und Bürgermeister abgeschlossen wurden, bleiben bis zur Erlassung einer Verordnung nach § 31a Abs. 9a wirksam.
 (3) § 113 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2024 tritt mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 
+## § 798
+<!-- {"label":"§ 798","id":"NOR40260729","since":"2024-03-29","amended_by":"BGBl. I Nr. 18/2024"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 18/2024**
+§ 798. (1) Die §§ 177 Abs. 1, 363 Abs. 1, 2, 4 und 5 sowie die Anlage 1 zum ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2024 treten mit 1. März 2024 in Kraft.
+(2) Leidet der/die Versicherte am 1. März 2024 an einer Krankheit, die erst auf Grund des Bundesgesetzes BGBl. I Nr. 18/2024 als Berufskrankheit gilt (Anlage 1, Lfd. Nr. 5.2.2., 5.2.3., 7.4.2. und 7.7.1.), oder ist er/sie vor dem 1. März 2024 an einer solchen Krankheit gestorben, so sind an ihn/sie oder an seine/ihre Hinterbliebenen die Leistungen der Unfallversicherung zu erbringen, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist. Die Leistungen sind frühestens ab 1. März 2024 zu erbringen, wenn der Antrag bis zum Ablauf des 28. Februar 2025 gestellt wird; wird der Antrag nach dem 28. Februar 2025 gestellt, so gebühren die Leistungen frühestens ab dem Tag der Antragstellung.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
