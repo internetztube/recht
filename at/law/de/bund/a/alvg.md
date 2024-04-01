@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitslosenversicherungsgesetz 1977
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40176617","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40251855","since":"2024-04-01","amended_by":"BGBl. I Nr. 29/2023"} -->
 
 **Artikel I**
 **Umfang der Versicherung**
@@ -778,9 +778,9 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (7) Ist der regionalen Geschäftsstelle das Ende des Unterbrechungs- oder Ruhenszeitraumes im Vorhinein bekannt und überschreitet die Unterbrechung oder das Ruhen den Zeitraum von 62 Tagen nicht, so ist von der regionalen Geschäftsstelle ohne gesonderte Geltendmachung und ohne Wiedermeldung über den Anspruch zu entscheiden. Die arbeitslose Person ist in diesem Fall im Sinne des § 50 Abs. 1 verpflichtet, den Eintritt in ein Arbeitsverhältnis oder sonstige maßgebende Änderungen, die im Unterbrechungs- oder Ruhenszeitraum eintreten, der regionalen Geschäftsstelle zu melden. In allen übrigen Fällen ist der Anspruch neuerlich geltend zu machen.
 
 ## Art. 3 § 47
-<!-- {"label":"Art. 3 § 47","id":"NOR40191792","since":"2017-05-01","amended_by":"BGBl. I Nr. 38/2017"} -->
+<!-- {"label":"Art. 3 § 47","id":"NOR40251684","since":"2024-04-01","amended_by":"BGBl. I Nr. 20/2023"} -->
 
-§ 47. (1) Wird der Anspruch auf Arbeitslosengeld oder Notstandshilfe anerkannt, so ist der bezugsberechtigten Person eine Mitteilung auszustellen, aus der insbesondere Beginn, Ende und Höhe des Leistungsanspruches hervorgehen. In der Mitteilung ist darauf hinzuweisen, dass die bezugsberechtigte Person, wenn sie mit der zuerkannten Leistung nicht einverstanden ist, das Recht hat, binnen drei Monaten nach Zustellung der Mitteilung einen Bescheid über den Leistungsanspruch zu verlangen. Wird der Anspruch nicht anerkannt oder binnen drei Monaten nach Zustellung der Mitteilung ein Bescheid verlangt, so ist darüber ein Bescheid zu erlassen. Wird binnen drei Monaten nach Zustellung der Mitteilung kein Bescheid über den Leistungsanspruch verlangt, so liegt eine entschiedene Sache vor, die keinem weiteren Rechtszug unterliegt. Ausfertigungen, die im Wege der automationsunterstützten Datenverarbeitung erstellt wurden, bedürfen weder einer Unterschrift noch einer Beglaubigung.
+§ 47. (1) Wird der Anspruch auf Arbeitslosengeld oder Notstandshilfe anerkannt, so ist der bezugsberechtigten Person eine Mitteilung auszustellen, aus der insbesondere Beginn, Ende und Höhe des Leistungsanspruches hervorgehen. In der Mitteilung ist darauf hinzuweisen, dass die bezugsberechtigte Person, wenn sie mit der zuerkannten Leistung nicht einverstanden ist, das Recht hat, binnen drei Monaten nach Zustellung der Mitteilung einen Bescheid über den Leistungsanspruch zu verlangen. Wird der Anspruch nicht anerkannt oder binnen drei Monaten nach Zustellung der Mitteilung ein Bescheid verlangt, so ist darüber ein Bescheid zu erlassen. Wird binnen drei Monaten nach Zustellung der Mitteilung kein Bescheid über den Leistungsanspruch verlangt, so liegt eine entschiedene Sache vor, die keinem weiteren Rechtszug unterliegt.
 (2) Personen, die Kontrollmeldungen einzuhalten haben, sind von der regionalen Geschäftsstelle in geeigneter Weise darüber zu informieren. Insbesondere muss jeweils die Zeit und der Ort der einzuhaltenden Kontrollmeldungen eindeutig bekannt gegeben werden.
 
 ## Art. 3 § 48
