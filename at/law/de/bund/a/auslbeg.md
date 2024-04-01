@@ -408,13 +408,13 @@ in dem gleichen Unternehmen oder der gleichen Unternehmensgruppe beschäftigt wa
 (10) Die fachliche Zuständigkeit der Geschäftsstellen des Arbeitsmarktservice richtet sich nach der Arbeitsmarktsprengelverordnung, BGBl. Nr. 928/1994, in der jeweils geltenden Fassung.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40193157","since":"2017-10-01","amended_by":"BGBl. I Nr. 66/2017"} -->
+<!-- {"label":"§ 20","id":"NOR40251685","since":"2024-04-01","amended_by":"BGBl. I Nr. 21/2023"} -->
 
 **Entscheidung**
 § 20. (1) Über Anträge gemäß § 19, über den Widerruf einer Sicherungsbescheinigung, Beschäftigungsbewilligung oder Entsendebewilligung oder eines Befreiungsscheines und über die Untersagung der Beschäftigung gemäß § 18 Abs. 12 entscheidet die nach § 19 Abs. 1, 3 und 4 zuständige regionale Geschäftsstelle des Arbeitsmarktservice.
 (2) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, ist vor Entscheidungen und vor der Ausstellung von Bestätigungen gemäß § 18 Abs. 12 und 13 der Regionalbeirat anzuhören. Eine allfällige Äußerung im Rahmen der Anhörung ist binnen einer Woche abzugeben. Der Regionalbeirat kann festlegen, dass die Ausstellung von Sicherungsbescheinigungen und von Bestätigungen gemäß § 18 Abs. 12 und 13 sowie die Erteilung von Beschäftigungsbewilligungen und Entsendebewilligungen insbesondere bei Vorliegen einer bestimmten Arbeitsmarktlage oder bestimmter persönlicher Umstände der Ausländer als befürwortet gelten. Eine derartige Festlegung ist nur zulässig, wenn sie von einem Mitglied des Regionalbeirates oder des Landesdirektoriums angeregt wird und arbeitsmarktpolitischen Interessen nicht entgegensteht.
 (3) Eine Bescheidausfertigung über die Beschäftigungsbewilligung bzw. über den Widerruf einer solchen ist auch dem Ausländer unabhängig von seiner Stellung im Verfahren (§ 21) zuzustellen. Gleiches gilt für die Anzeigebestätigung gemäß § 3 Abs. 5 und für die Entsendebewilligung nach § 18. Die Ausfertigung der Beschäftigungsbewilligung für den Ausländer hat Angaben über die in Aussicht gestellte Entlohnung zu enthalten.
-(4) Die Ausfertigungen der nach diesem Bundesgesetz vorgesehenen Bescheide und Bescheinigungen, die im Wege elektronischer Datenverarbeitungsanlagen oder in einem ähnlichen Verfahren hergestellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung.
+(4) Die Ausfertigungen der nach diesem Bundesgesetz vorgesehenen Bescheinigungen, die im Wege elektronischer Datenverarbeitungsanlagen oder in einem ähnlichen Verfahren hergestellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung.
 
 ## § 20a
 <!-- {"label":"§ 20a","id":"NOR40149352","since":"2014-01-01","amended_by":"BGBl. I Nr. 72/2013"} -->
