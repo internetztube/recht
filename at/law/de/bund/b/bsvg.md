@@ -5590,17 +5590,6 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 (3) Jener Teil des Pensionsversicherungsbeitrages für Pflichtversicherte nach § 2 Abs. 1 Z 2, der sich aus der Erhöhung der Beitragsgrundlage nach § 23 Abs. 6 Z 1 durch das Bundesgesetz BGBl. I Nr. 73/2020 von einem Drittel auf die Hälfte der Beitragsgrundlage des Betriebsführers/der Betriebsführerin ergibt, ist abweichend von § 24 Abs. 2 und 3 allein aus Mitteln des Bundes zu tragen.
 (4) In Fällen, in denen durch die Absenkung des Prozentsatzes nach § 140 Abs. 7 von 13% auf 10% durch das Bundesgesetz BGBl. I Nr. 73/2020 ein Anspruch auf Ausgleichszulage entsteht, gebührt diese abweichend von § 144 Abs. 2 mit Erfüllung der Voraussetzungen, frühestens ab 1. Jänner 2020, wenn der Antrag auf Ausgleichszulage im Jahr 2020 gestellt wird.
 
-## § 374
-<!-- {"label":"§ 374","id":"NOR40253563","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
-
-**COVID-19-Test im niedergelassenen Bereich**
-§ 374. (1) Die im niedergelassenen Bereich tätigen Vertragsärztinnen und Vertragsärzte, Vertragsgruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Vertragsambulatorien für Labormedizin sind berechtigt, bei den nach diesem Bundesgesetz krankenversicherten Personen und deren anspruchsberechtigten Angehörigen Tests für den Nachweis des Vorliegens einer Infektion mit SARS-CoV2 (COVID-19-Test) durchzuführen, sofern bei der betreffenden Person Symptome vorliegen, die eine Infektion mit SARS-CoV-2 vermuten lassen.
-(2) Bei Testungen nach Abs. 1 ist ein Antigentest durchzuführen. Nach jedem fünften positiven Testergebnis eines Antigentests ist von der jeweiligen Vertragspartnerin/dem jeweiligen Vertragspartner zusätzlich eine Probe für einen PCR-Test zu entnehmen und an ein Vertragsambulatorium für Labormedizin oder eine Vertragsfachärztin/einen Vertragsfacharzt für Labordiagnostik zur laboranalytischen Auswertung zu übermitteln.
-(3) Die Sozialversicherungsanstalt hat für einen COVID-19-Test nach Abs. 2
-- 1. den Vertragsärztinnen und Vertragsärzten, Vertragsgruppenpraxen bzw. Primärversorgungseinheiten für die Durchführung des Antigentests, für die Probenentnahmen samt Material, die Auswertung des Antigentests, die Übermittlung der Probe für den PCR-Test und die dazugehörige Dokumentation sowie
-- 2. den selbstständigen Vertragsambulatorien für Labormedizin und den Vertragsfachärztinnen/Vertragsfachärzten für Labordiagnostik für die laboranalytische Auswertung eines PCR-Tests inklusive des verwendeten Materials und die dazugehörige Dokumentation
-jeweils ein pauschales Honorar in Höhe von 25 Euro zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Sozialversicherungsanstalt die ausgewiesenen tatsächlichen Kosten für diese Honorare aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
-
 ## § 375
 <!-- {"label":"§ 375","id":"NOR40226694","since":"2020-10-01","amended_by":"BGBl. I Nr. 105/2020"} -->
 
