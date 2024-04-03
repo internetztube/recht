@@ -228,10 +228,19 @@ Abbildung 8: P-Q/Pmax-Profil von nichtsynchronen Stromerzeugungsanlagen der Type
 **Zeiträume zur Erreichung des Sollwerts der Wirkleistungsabgabe sowie Toleranzbereich für den neuen Sollwert**
 § 24. Ergänzend zu Art. 15 Abs. 2 lit. a der Verordnung (EU) 2016/631 wird für die Typen C und D festgelegt, dass die Zeiträume zur Erreichung des Sollwerts der Wirkleistungsabgabe durch die festgelegten Gradienten gemäß § 23 bestimmt werden. Der Toleranzbereich für den neuen Sollwert beträgt ± 5 % der Maximalkapazität Pmax.
 
+## § 24a
+<!-- {"label":"§ 24a","id":"NOR40261271","since":"2024-04-03","amended_by":"BGBl. II Nr. 95/2024"} -->
+
+**Gruppenfreistellung – Freistellung gemäß Art. 63 der Verordnung (EU) 2016/631**
+§ 24a. Stromerzeugungsanlagen an einem Netzanschlusspunkt mit einer Spannung ≥ 110 kV gelten hinsichtlich der Anwendbarkeit der Anforderungen für den Netzanschluss als Stromerzeugungsanlagen
+- 1. des Typs A im Sinne der Verordnung (EU) 2016/631 und dieser Verordnung, wenn sie eine Maximalkapazität (Pmax) ≥ 0,8 kW und 250 kW haben;
+- 2. des Typs B im Sinne der Verordnung (EU) 2016/631 und dieser Verordnung, wenn sie eine Maximalkapazität (Pmax) ≥ 250 kW und 5 MW haben.
+
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40255665","since":"2023-09-16","amended_by":"BGBl. II Nr. 271/2023"} -->
+<!-- {"label":"§ 25","id":"NOR40261270","since":"2024-04-03","amended_by":"BGBl. II Nr. 95/2024"} -->
 
 **Inkrafttreten und Befristung**
 § 25. (1) Diese Verordnung tritt mit 27.04.2019 in Kraft.
 (1a) § 15 Abs. 2a und § 16 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 271/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
-(2) Diese Verordnung tritt mit dem Ablauf des 26.04.2024 außer Kraft.
+(2) § 24a samt Überschrift in der Fassung der RfG Anforderungs-V – 1. Novelle 2024, BGBl. II Nr. 95/2024, tritt mit dem Ablauf des Tages der Kundmachung in Kraft.
+(3) Diese Verordnung tritt mit dem Ablauf des 30.09.2028 außer Kraft.
