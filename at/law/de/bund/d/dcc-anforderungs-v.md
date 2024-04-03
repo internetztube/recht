@@ -120,8 +120,8 @@ Die dazugehörige P-Komponente (in MW) entspricht der Referenzscheinleistung Sre
 (4) Ergänzend zu Art. 29 Abs. 2 lit. g der Verordnung (EU) 2016/1388 wird festgelegt, dass die Verbrauchseinheit in der Lage sein muss, Änderungen der Netzfrequenz innerhalb von 0,4 Sekunden zu erkennen und darauf zu reagieren.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40217310","since":"2019-09-07"} -->
+<!-- {"label":"§ 10","id":"NOR40261268","since":"2024-04-03","amended_by":"BGBl. II Nr. 94/2024"} -->
 
 **Inkrafttreten und Befristung**
 § 10. (1) Diese Verordnung tritt mit 07.09.2019 in Kraft.
-(2) Diese Verordnung tritt mit dem Ablauf des 06.09.2024 außer Kraft.
+(2) Diese Verordnung tritt mit dem Ablauf des 30.09.2028 außer Kraft.
