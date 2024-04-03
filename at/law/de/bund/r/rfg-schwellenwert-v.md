@@ -27,8 +27,8 @@ language_status: "official"
 | 0,25 MW | 35 MW | 50 MW |
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40213329","since":"2019-04-27"} -->
+<!-- {"label":"§ 3","id":"NOR40261269","since":"2024-04-03","amended_by":"BGBl. II Nr. 96/2024"} -->
 
 **Inkrafttreten**
 § 3. (1) Diese Verordnung tritt mit 27. April 2019 in Kraft.
-(2) Diese Verordnung tritt mit dem Ablauf des 26. April 2024 außer Kraft.
+(2) Diese Verordnung tritt mit dem Ablauf des 30. September 2028 außer Kraft.
