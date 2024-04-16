@@ -25,7 +25,7 @@ language_status: "official"
 § 2. Diese Verordnung samt Anhang tritt mit dem auf die Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40242955","since":"2022-03-16","amended_by":"BGBl. II Nr. 113/2022"} -->
+<!-- {"label":"Anl. 1","id":"NOR40256913","since":"2024-04-16","amended_by":"BGBl. II Nr. 323/2023"} -->
 
 **Anhang**
 **zur Verordnung des Bundesministers für Finanzen gemäß § 3b Abs. 3 des ABBAG-Gesetzes betreffend Richtlinien über die Gewährung eines Verlustersatzes durch die COVID-19 Finanzierungsagentur des Bundes GmbH (COFAG) (VO über die Gewährung eines Verlustersatzes)**
@@ -50,7 +50,7 @@ language_status: "official"
 - 2.1 Über Auftrag des Bundesministers für Finanzen wurde die COVID-19 Finanzierungsagentur des Bundes GmbH (COFAG) durch die ABBAG – Abbaumanagementgesellschaft des Bundes (ABBAG) geschaffen.
 - 2.2 Der COFAG wurde über Auftrag des Bundesministers für Finanzen gemäß § 2 Abs. 2a ABBAG-Gesetz die Erbringung von Dienstleistungen und das Ergreifen von finanziellen Maßnahmen übertragen, die zur Erhaltung der Zahlungsfähigkeit, Vermeidung einer insolvenzrechtlichen Überschuldung und Überbrückung von Liquiditätsschwierigkeiten von Unternehmen im Zusammenhang mit der Ausbreitung von COVID-19 und den dadurch verursachten wirtschaftlichen Auswirkungen geboten sind.
 - 2.3 Die COFAG wurde vom Bundesminister für Finanzen beauftragt, einen finanziellen Ersatz an Unternehmen zu gewähren, die durch die Ausbreitung von COVID-19 Verluste erleiden.
-- 2.4 Die COFAG hat den Verlustersatz nach diesen Richtlinien zu gewähren. Innerhalb dieser Richtlinien sind die Organe der COFAG bei den Entscheidungen über einen Verlustersatz weisungsfrei.
+- 2.4 Die COFAG hat den Verlustersatz nach diesen Richtlinien zu gewähren.
 - 3 Begünstigte Unternehmen
 - 3.1 Ein Verlustersatz darf nur zu Gunsten von Unternehmen gewährt werden, bei denen sämtliche nachstehende Voraussetzungen erfüllt sind:
   - 3.1.1 das Unternehmen hat seinen Sitz oder eine Betriebsstätte in Österreich;
