@@ -13,7 +13,7 @@ language_status: "official"
 # Lebenshaltungs- und Wohnkosten-Ausgleichs-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40253496","since":"2023-07-01","amended_by":"BGBl. I Nr. 68/2023"} -->
+<!-- {"label":"§ 1","id":"NOR40261005","since":"2024-04-18","amended_by":"BGBl. I Nr. 35/2024"} -->
 
 **Zweck**
 § 1. (1) Mit diesem Bundesgesetz soll ein finanzieller Beitrag des Bundes zur leichteren Bewältigung von teuerungsbedingten Mehraufwendungen des täglichen Lebens von akut unterstützungsbedürftigen Personen und Haushalten geleistet werden. Zu den Maßnahmen des Bundes zählen:
@@ -26,6 +26,7 @@ language_status: "official"
 (2) Dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz werden Mittel für Unterstützungsmaßnahmen gemäß Abs. 1 Z 1 in Höhe von 60 Millionen Euro für die Jahre 2022 bis 2026 zur Verfügung gestellt. Davon entfallen auf das Jahr 2022 5 Millionen Euro, auf die Jahre 2023 bis 2025 jeweils 15 Millionen Euro und auf das Jahr 2026 10 Millionen Euro.
 (2a) Dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz werden für die Jahre 2023 und 2024 weitere 55 Millionen Euro für Unterstützungsmaßnahmen gemäß Abs. 1 Z 1 zusätzlich zur Verfügung gestellt. Davon entfallen auf das Jahr 2023 30 Millionen Euro, auf das Jahr 2024 25 Millionen Euro.
 (2b) Dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz werden für das Jahr 2024 weitere 25 Millionen Euro für Unterstützungsmaßnahmen gemäß Abs. 1 Z 1 zusätzlich zur Verfügung gestellt.
+(2c) Dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz werden für das Jahr 2024 weitere 60 Millionen Euro für Unterstützungsmaßnahmen gemäß Abs. 1 Z 1 zusätzlich zur Verfügung gestellt.
 (3) Für die Einmalzahlungen gemäß Abs. 1 Z 2 werden 38 Millionen Euro in der UG 21 bereitgestellt.
 (4) Hierfür werden
 - 1. für Zuwendungen gemäß Abs. 1 Z 3 124 Millionen,
@@ -179,7 +180,7 @@ erfüllen.
 § 7. Mit der Vollziehung der §§ 3d und 3e sind die in § 3e Abs. 1 erster Satz genannten Bundesminister für ihren jeweiligen Verantwortungsbereich betraut. Mit der Vollziehung der anderen Bestimmungen dieses Bundesgesetzes ist der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz betraut.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40255755","since":"2023-10-13","amended_by":"BGBl. I Nr. 119/2023"} -->
+<!-- {"label":"§ 8","id":"NOR40261007","since":"2024-04-18","amended_by":"BGBl. I Nr. 35/2024"} -->
 
 **Inkrafttreten**
 § 8. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft und mit 31. Dezember 2026 außer Kraft.
@@ -188,3 +189,4 @@ erfüllen.
 (4) § 1 Abs. 1 und 4, § 2 Abs. 1, § 3a, § 3b, § 3c sowie § 5 Abs. 2, 3 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (5) § 1 Abs. 1, § 2 Abs. 1a und 2, § 3d, § 3e, § 4 Abs. 1, § 5, § 6 Abs. 1 Z 3 sowie § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (6) § 3a Abs. 2 erster Satz, § 3d Abs. 2, § 4 Abs. 1 sowie § 5 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2023 treten rückwirkend mit 1. Juli 2023 in Kraft.
+(7) § 1 Abs. 2c in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
