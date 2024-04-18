@@ -159,11 +159,11 @@ nicht geboten erscheint, um den Beschuldigten von der Begehung strafbarer Handlu
 § 18. Das Gericht kann die Probezeit nach einem Schuldspruch unter Vorbehalt der Strafe, nach einer bedingten Strafnachsicht oder einer bedingten Entlassung aus einer wegen einer Jugendstraftat verhängten Freiheitsstrafe nach Ablauf von mindestens einem Jahr vorzeitig beenden und das Absehen vom Strafausspruch, die bedingte Strafnachsicht oder die bedingte Entlassung für endgültig erklären, wenn neue Tatsachen bekräftigen, daß der Verurteilte keine weiteren strafbaren Handlungen begehen werde. Vor der Beschlußfassung ist der Bewährungshelfer zu hören.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40254235","since":"2023-09-01","amended_by":"BGBl. I Nr. 98/2023"} -->
+<!-- {"label":"§ 19","id":"NOR40261199","since":"2024-04-18","amended_by":"BGBl. I Nr. 34/2024"} -->
 
 **Sonderbestimmungen für Straftaten junger Erwachsener**
 § 19. (1) Gegen eine Person, die zur Zeit der Tat das einundzwanzigste Lebensjahr noch nicht vollendet hat, darf auf keine strengere als eine Freiheitsstrafe von fünfzehn Jahren erkannt werden. Das Mindestmaß aller angedrohten zeitlichen Freiheitsstrafen richtet sich nach jenem bei Jugendlichen (§ 5 Z 2 lit. a, 3 und 4).
-(2) § 5 Z 1, 6a, 6b und 9, die §§ 7, 8 Abs. 1, 3 und 4, die §§ 12, 13, 14 (soweit er auf §§ 12 und 13 verweist), 15, 16, 17, 17a, 17b, 17c und 18 gelten in allen Fällen, in denen die Tat vor Vollendung des einundzwanzigsten Lebensjahres begangen wurde, entsprechend.
+(2) § 5 Z 1, 6a, 6b und 9, die §§ 7, 8 Abs. 1, 3 und 4, die §§ 12, 13, 14 (soweit er auf §§ 12 und 13 verweist), 15, 16, 17, 17a, 17c und 18 gelten in allen Fällen, in denen die Tat vor Vollendung des einundzwanzigsten Lebensjahres begangen wurde, entsprechend.
 (3) Sind Werte oder Schadensbeträge einer Straftat, die vor Vollendung des einundzwanzigsten Lebensjahres begangen wurde, mit jenen einer Straftat, die nach diesem Zeitpunkt begangen wurde, zusammenzurechnen (§ 29 StGB), so richten sich die Strafdrohungen nach § 19 Abs. 1; begründet jedoch allein die Summe der Werte oder Schadensbeträge der nach dem genannten Zeitpunkt begangenen Straftaten eine höhere Strafdrohung, so ist diese maßgeblich.
 (4) Abweichend von Abs. 1 bleibt es bei den Strafandrohungen der allgemeinen Strafgesetze, wenn der Täter eine der folgenden Taten begangen hat und diese mit Freiheitsstrafe im Höchstmaß von mindestens fünf Jahren bedroht ist, wobei auf keine strengere Freiheitsstrafe als von zwanzig Jahren erkannt werden darf:
 - 1. eine strafbare Handlung gegen Leib und Leben,
@@ -278,7 +278,7 @@ Steht ein Sachverständiger der Kinder- und Jugendpsychiatrie nicht oder nicht r
 kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40254237","since":"2023-09-01","amended_by":"BGBl. I Nr. 98/2023"} -->
+<!-- {"label":"§ 35","id":"NOR40261200","since":"2024-04-18","amended_by":"BGBl. I Nr. 34/2024"} -->
 
 **Festnahme und Untersuchungshaft bei jugendlichen Beschuldigten**
 § 35. (1) Wenn und sobald der Zweck der Festnahme (§§ 170 bis 172 StPO) oder der Untersuchungshaft (§ 173 StPO) durch familienrechtliche Verfügungen, allenfalls in Verbindung mit einem gelinderen Mittel (§§ 172 Abs. 2 und 173 Abs. 5 StPO), erreicht werden kann oder bereits erreicht ist, ist der Jugendliche freizulassen. Überdies darf die Untersuchungshaft nur dann verhängt werden, wenn die mit ihr verbundenen Nachteile für die Persönlichkeitsentwicklung und für das Fortkommen des Jugendlichen nicht außer Verhältnis zur Bedeutung der Tat und zu der zu erwartenden Strafe stehen.
@@ -287,7 +287,7 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 (2) Die Ermittlung der für die Entscheidung über die Untersuchungshaft maßgeblichen Umstände kann insbesondere auch durch Organe der Jugendgerichtshilfe erfolgen; diese sind den Haftverhandlungen nach Möglichkeit beizuziehen.
 (3) Ein jugendlicher Beschuldigter ist jedenfalls zu enthaften, wenn er sich schon drei Monate, handelt es sich jedoch um ein Verbrechen, das in die Zuständigkeit des des Landesgerichts als Schöffen- oder Geschworenengericht fällt, schon ein Jahr in Untersuchungshaft befindet, ohne daß die Hauptverhandlung begonnen hat. Im zuletzt genannten Fall darf die Untersuchungshaft über sechs Monate hinaus nur dann aufrechterhalten oder fortgesetzt werden, wenn dies wegen besonderer Schwierigkeiten oder besonderen Umfangs der Untersuchung im Hinblick auf das Gewicht des Haftgrundes unvermeidbar ist.
 (3a) Bei jugendlichen Angeklagten sind die §§ 174 Abs. 4 und 175 Abs. 5 StPO nicht anzuwenden. Mit Einbringen der Anklage verlängert sich die jeweilige Haftfrist (§ 175 Abs. 2 StPO) um eine Woche. Die Rechtswirksamkeit der Anklageschrift (§§ 213 Abs. 4, 215 Abs. 6 StPO) oder die Anordnung der Hauptverhandlung nach § 485 Abs. 1 Z 4 StPO löst sodann eine Haftfrist von einem Monat aus; ab weiterer Fortsetzung der Untersuchungshaft beträgt die Haftfrist zwei Monate. Würde die Haftfrist vor Beginn der Hauptverhandlung ablaufen und kann der Angeklagte nicht enthaftet werden, so hat das Gericht eine Haftverhandlung durchzuführen. Gleiches gilt, wenn der Angeklagte seine Enthaftung beantragt und darüber nicht ohne Verzug in einer Hauptverhandlung entschieden werden kann. Nach Zustellung der Urteilsausfertigung ist die Wirksamkeit eines Beschlusses auf Verhängung oder Fortsetzung der Untersuchungshaft durch die Haftfrist nicht mehr begrenzt.
-(4) Von der Festnahme eines Jugendlichen, der nicht sogleich wieder freigelassen werden kann, sind ohne unnötigen Aufschub jedenfalls ein Erziehungsberechtigter oder ein mit dem Jugendlichen in Hausgemeinschaft lebender Angehöriger sowie die Jugendgerichtshilfe, ein für den Jugendlichen allenfalls bereits bestellter Bewährungshelfer und der Kinder- und Jugendhilfeträger zu verständigen, es sei denn, daß der Jugendliche dem aus einem triftigen Grund widerspricht.
+(4) Von der Festnahme eines Jugendlichen, der nicht sogleich wieder freigelassen werden kann, sind ohne unnötigen Aufschub jedenfalls ein Erziehungsberechtigter oder ein mit dem Jugendlichen in Hausgemeinschaft lebender Angehöriger sowie die Jugendgerichtshilfe, ein für den Jugendlichen allenfalls bereits bestellter Bewährungshelfer und der Kinder- und Jugendhilfeträger zu verständigen, es sei denn, daß der Jugendliche dem aus einem triftigen Grund oder die Verständigung dem Kindeswohl widerspricht.
 
 ## § 35a
 <!-- {"label":"§ 35a","id":"NOR40177419","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
@@ -332,12 +332,12 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 (3) § 123 Abs. 3 und 5 bis 7 StPO sind anzuwenden. Die Ergebnisse der medizinischen Untersuchung sind schriftlich festzuhalten.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40221701","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
+<!-- {"label":"§ 38","id":"NOR40261201","since":"2024-04-18","amended_by":"BGBl. I Nr. 34/2024"} -->
 
 **Mitwirkung des gesetzlichen Vertreters**
 § 38. (1) Soweit der Beschuldigte das Recht hat, gehört zu werden oder bei Ermittlungen oder Beweisaufnahmen anwesend zu sein, steht dieses Recht auch dem gesetzlichen Vertreter eines jugendlichen Beschuldigten zu. Gleiches gilt für das Recht auf Akteneinsicht, es sei denn, dass der gesetzliche Vertreter verdächtig ist, sich an der Straftat beteiligt zu haben.
-(1a) Die Belehrungen, die der Jugendliche nach § 32a erhalten hat, sind so bald wie möglich auch dem gesetzlichen Vertreter zur Kenntnis zu bringen.
-(2) Ladungen zur Vernehmung als Beschuldigter, Mitteilungen nach den §§ 200 Abs. 4, 201 Abs. 4 und 203 Abs. 3 StPO und nach § 35 des Suchtmittelgesetzes sowie der vorläufige Rücktritt von der Verfolgung und die vorläufige Einstellung des Strafverfahrens nach den §§ 201 Abs. 1, 203 Abs. 1 StPO sowie §§ 35 und 37 des Suchtmittelgesetzes, die Anklageschrift, der Strafantrag, der Antrag auf Unterbringung und gerichtliche Entscheidungen, mit denen der Jugendliche einer strafbaren Handlung schuldig gesprochen, die Strafe bestimmt, die Haft verhängt, fortgesetzt oder aufgehoben oder eine bedingte Strafnachsicht oder bedingte Entlassung widerrufen wird, sind auch dem gesetzlichen Vertreter bekanntzumachen, wenn dessen Aufenthalt bekannt und im Inland gelegen ist. Unter diesen Voraussetzungen ist der gesetzliche Vertreter gegebenenfalls von der Anordnung einer mündlichen Verhandlung mit dem Beifügen zu benachrichtigen, dass seine Teilnahme empfohlen werde.
+(1a) Die Belehrungen, die der Jugendliche nach § 32a erhalten hat, sind so bald wie möglich auch dem gesetzlichen Vertreter zur Kenntnis zu bringen, es sei denn, dass dies dem Kindeswohl widerspricht.
+(2) Ladungen zur Vernehmung als Beschuldigter, Mitteilungen nach den §§ 200 Abs. 4, 201 Abs. 4 und 203 Abs. 3 StPO und nach § 35 des Suchtmittelgesetzes sowie der vorläufige Rücktritt von der Verfolgung und die vorläufige Einstellung des Strafverfahrens nach den §§ 201 Abs. 1, 203 Abs. 1 StPO sowie §§ 35 und 37 des Suchtmittelgesetzes, die Anklageschrift, der Strafantrag, der Antrag auf Unterbringung und gerichtliche Entscheidungen, mit denen der Jugendliche einer strafbaren Handlung schuldig gesprochen, die Strafe bestimmt, die Haft verhängt, fortgesetzt oder aufgehoben oder eine bedingte Strafnachsicht oder bedingte Entlassung widerrufen wird, sind – sofern dies nicht dem Kindeswohl widerspricht – auch dem gesetzlichen Vertreter bekanntzumachen, wenn dessen Aufenthalt bekannt und im Inland gelegen ist. Unter diesen Voraussetzungen ist der gesetzliche Vertreter gegebenenfalls von der Anordnung einer mündlichen Verhandlung mit dem Beifügen zu benachrichtigen, dass seine Teilnahme empfohlen werde.
 (3) Der gesetzliche Vertreter ist berechtigt, für den Jugendlichen auch gegen dessen Willen Einspruch gegen die Anklageschrift oder den Antrag auf Unterbringung zu erheben und alle Rechtsmittel und sonstigen Rechtsbehelfe zu ergreifen, die das Gesetz dem Jugendlichen gewährt. Die Frist zur Erhebung von Rechtsmitteln und Rechtsbehelfen läuft für den gesetzlichen Vertreter von dem Tag, an dem die Frist für den Jugendlichen beginnt. Ist dem gesetzlichen Vertreter die Entscheidung bekanntzumachen, so läuft sie von dem Tag, an dem sie ihm eröffnet wird, es sei denn, daß die Entscheidung in einer mündlichen Verhandlung ergangen ist, an welcher der gesetzliche Vertreter trotz ordnungsgemäßer Benachrichtigung nicht teilgenommen hat.
 (4) Ist dem Gericht bekannt, daß Pflege und Erziehung des jugendlichen Beschuldigten jemand anderem als dem gesetzlichen Vertreter zukommen, so stehen die in den Abs. 1 bis 3 angeführten Rechte auch diesem zu.
 (5) Die Rechte des gesetzlichen Vertreters mit Ausnahme des Rechtes, auf die Ergreifung von Rechtsmitteln gegen ein Urteil zu verzichten, stehen dem Verteidiger zu,
@@ -566,7 +566,7 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 (8) Im Strafregister sind Verurteilungen nach den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen bis zum 31. Dezember 1989 unter den Bezeichnungen der §§ 12 und 13 des Jugendgerichtsgesetzes 1961 ersichtlich zu machen. Mit 1. Jänner 1990 sind alle Verurteilungen nach den §§ 12 und 13 des Jugendgerichtsgesetzes 1961 und den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen unter den neuen Bezeichnungen der §§ 12 und 13 dieses Bundesgesetzes ersichtlich zu machen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40254239","since":"2023-07-21","amended_by":"BGBl. I Nr. 98/2023"} -->
+<!-- {"label":"§ 63","id":"NOR40261202","since":"2024-04-18","amended_by":"BGBl. I Nr. 34/2024"} -->
 
 **Inkrafttretens- und Übergangsbestimmungen zu Novellen ab dem Jahr 2004**
 § 63. (1) § 24 und seine Überschrift treten mit Ablauf des 31. Dezember 2004 außer Kraft.
@@ -586,6 +586,7 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 (15) § 17b, § 17c, § 19 Abs. 2, § 32 Abs. 5, § 35 Abs. 1b und § 46a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2023 treten mit 1. September 2023 in Kraft. § 17b und § 32 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022 treten nicht in Kraft.
 (16) Für im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 98/2023 strafrechtlich Untergebrachte, bei denen nach § 5 Z 6b keine Anlasstat vorliegen würde, hat der Anstaltsleiter, im Fall der Unterbringung in einer öffentlichen Krankenanstalt (§ 158 Abs. 4, § 167a Abs. 1 StVG) deren Leiter – sofern die bedingte Entlassung nicht ohnehin schon zuvor erfolgt – bis zum 31. Dezember 2023 eine Fallkonferenz einzuberufen, für die im Übrigen § 17c sinngemäß gilt. Sofern in der Folge die Voraussetzungen hierfür vorliegen, sind die betroffenen Untergebrachten bedingt zu entlassen.
 (17) Beschlüsse, die bis Ablauf des 31. August 2023 gefasst wurden und mit denen – gestützt auf § 5 Z 6b oder § 17b in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022 – eine Entlassung ausgesprochen wurde, sind ohne Wirkung.
+(18) § 19 Abs. 2, § 35 Abs. 4 und § 38 Abs. 1a und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40177424","since":"2015-12-29","amended_by":"BGBl. I Nr. 154/2015"} -->
@@ -594,10 +595,11 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 § 64. Änderungen der sachlichen Zuständigkeit und der Zusammensetzung der Gerichte durch dieses Bundesgesetz haben auf anhängige Strafverfahren keinen Einfluß. Ist jedoch im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes eine Anklageschrift oder ein Strafantrag noch nicht eingebracht worden, so sind diese beim nunmehr zuständigen Gericht einzubringen. Dieses Gericht ist auch zuständig, wenn nach Inkrafttreten dieses Bundesgesetzes ein Urteil infolge einer Nichtigkeitsbeschwerde, Berufung oder Wiederaufnahme des Strafverfahrens aufgehoben wird.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40221686","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
+<!-- {"label":"§ 65","id":"NOR40261203","since":"2024-04-18","amended_by":"BGBl. I Nr. 34/2024"} -->
 
 **Umsetzung von Richtlinien der Europäischen Union**
-§ 65. Dieses Bundesgesetz dient der Umsetzung der Richtlinie (EU) 2016/800 über Verfahrensgarantien in Strafverfahren für Kinder, die Verdächtige oder beschuldigte Personen in Strafverfahren sind, ABl. Nr. L 132 vom 21.5.2016 S. 1.
+§ 65. (1) Dieses Bundesgesetz dient der Umsetzung der Richtlinie (EU) 2016/800 über Verfahrensgarantien in Strafverfahren für Kinder, die Verdächtige oder beschuldigte Personen in Strafverfahren sind, ABl. Nr. L 132 vom 21.5.2016 S. 1.
+(2) Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/48/EU über das Recht auf Zugang zu einem Rechtsbeistand in Strafverfahren und in Verfahren zur Vollstreckung des Europäischen Haftbefehls sowie über das Recht auf Benachrichtigung eines Dritten bei Freiheitsentzug und das Recht auf Kommunikation mit Dritten und mit Konsularbehörden während des Freiheitsentzugs, ABl. Nr. L 294 vom 06.11.2013 S. 1.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40177425","since":"2015-12-29","amended_by":"BGBl. I Nr. 154/2015"} -->
