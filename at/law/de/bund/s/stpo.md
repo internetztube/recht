@@ -653,9 +653,9 @@ aufzuheben.
 (4) Für einen Minderjährigen und eine volljährige Person, die einen gesetzlichen Vertreter nach § 1034 Abs. 1 Z 2 oder 3 ABGB hat, kann der gesetzliche Vertreter selbst gegen ihren Willen einen Verteidiger bevollmächtigen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40221669","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
+<!-- {"label":"§ 59","id":"NOR40261194","since":"2024-04-18","amended_by":"BGBl. I Nr. 34/2024"} -->
 
-§ 59. (1) Wird ein Beschuldigter, der noch keinen Verteidiger hat, festgenommen oder zur sofortigen Vernehmung vorgeführt (§ 153 Abs. 3), so ist ihm vor seiner Vernehmung zu ermöglichen, einen Verteidiger zu verständigen, beizuziehen und zu bevollmächtigen, es sei denn, der Beschuldigte erklärt ausdrücklich, auf diese Beiziehung während der Dauer der Anhaltung durch die Kriminalpolizei (§ 50 Abs. 3) zu verzichten. In diesem Fall ist der Beschuldigte auf die jederzeitige Möglichkeit des Widerrufs dieses Verzichts hinzuweisen. Nach seiner Einlieferung in die Justizanstalt ist dem Beschuldigten die unverzügliche Verständigung und Beiziehung eines Verteidigers zu ermöglichen.
+§ 59. (1) Wird ein Beschuldigter, der noch keinen Verteidiger hat, festgenommen oder zur sofortigen Vernehmung vorgeführt (§ 153 Abs. 3), so ist ihm vor seiner Vernehmung zu ermöglichen, einen Verteidiger zu verständigen, beizuziehen und zu bevollmächtigen, es sei denn, der Beschuldigte erklärt ausdrücklich, auf diese Beiziehung während der Dauer der Anhaltung durch die Kriminalpolizei (§ 50 Abs. 3) zu verzichten. In diesem Fall ist der Beschuldigte auf die Folgen dieses Verzichts und die jederzeitige Möglichkeit, diesen zu widerrufen, hinzuweisen. Nach seiner Einlieferung in die Justizanstalt ist dem Beschuldigten die unverzügliche Verständigung und Beiziehung eines Verteidigers zu ermöglichen.
 (2) Der Kontakt mit dem Verteidiger darf bis zur Einlieferung des Beschuldigten in die Justizanstalt auf das für die Erteilung der Vollmacht und eine allgemeine Rechtsauskunft notwendige Ausmaß beschränkt werden, soweit aufgrund besonderer Umstände eine sofortige Vernehmung oder andere unverzügliche Ermittlungen unbedingt notwendig erscheinen, um eine erhebliche Beeinträchtigung der Ermittlungen oder von Beweismitteln abzuwenden. In diesem Fall ist dem Beschuldigten sogleich oder innerhalb von 24 Stunden eine schriftliche Begründung der Kriminalpolizei für diese Beschränkung zuzustellen.
 (3) Der Beschuldigte kann sich mit seinem Verteidiger verständigen, ohne dabei überwacht zu werden.
 (4) Sofern der Beschuldigte in den in Abs. 1 genannten Fällen nicht einen frei gewählten Verteidiger (§ 58 Abs. 2) beizieht, so ist ihm bis zur Entscheidung über die Verhängung der Untersuchungshaft auf Verlangen die Kontaktaufnahme mit einem „Verteidiger in Bereitschaft“ zu ermöglichen, der sich zur Übernahme einer solchen Verteidigung bereit erklärt hat. Die Rechtsanwaltskammern haben Listen der Verteidiger, die sich zur Übernahme solcher Verteidigungen in Bereitschaft bereit erklärt haben, zu führen und deren jederzeitige Erreichbarkeit sicherzustellen. Der Bundesminister für Justiz ist ermächtigt, den Österreichischen Rechtsanwaltskammertag vertraglich mit der Einrichtung eines solchen rechtsanwaltlichen Bereitschaftsdienstes zu beauftragen.
@@ -1904,11 +1904,11 @@ Anm. 1: Art. 1 Z 57 der Novelle BGBl. I Nr. 157/2024 lautet: „§ 157 Abs. 2 wi
 (4) Sofern der Beschuldigte zur Gegenüberstellung beigezogen wird, ist auch seinem Verteidiger Gelegenheit zur Teilnahme zu geben.
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR40189436","since":"2017-01-01","amended_by":"BGBl. I Nr. 121/2016"} -->
+<!-- {"label":"§ 164","id":"NOR40261195","since":"2024-04-18","amended_by":"BGBl. I Nr. 34/2024"} -->
 
 **Vernehmung des Beschuldigten**
 § 164. (1) Vor Beginn der Vernehmung ist zu prüfen, ob Übersetzungshilfe gemäß § 56 erforderlich ist. Anschließend ist dem Beschuldigten mitzuteilen, welcher Tat er verdächtig ist. Sodann ist er im Sinn des Abs. 2 und darüber zu informieren, dass er berechtigt sei, sich zur Sache zu äußern oder nicht auszusagen und sich zuvor mit einem Verteidiger zu beraten, soweit dieser Kontakt nicht gemäß § 59 Abs. 2 beschränkt werden kann. Der Beschuldigte ist auch darauf aufmerksam zu machen, dass seine Aussage seiner Verteidigung dienen, aber auch als Beweis gegen ihn Verwendung finden könne.
-(2) Der Beschuldigte hat das Recht, seiner Vernehmung einen Verteidiger beizuziehen. Nimmt er dieses Recht in Anspruch, so ist die Vernehmung bis zum Eintreffen des Verteidigers aufzuschieben, es sei denn, dass damit eine unangemessene Verlängerung der Anhaltung verbunden wäre. Der Verteidiger darf sich an der Vernehmung selbst auf keine Weise beteiligen, jedoch nach deren Abschluss oder nach thematisch zusammenhängenden Abschnitten Fragen an den Beschuldigten richten und Erklärungen abgeben. Über die Beantwortung einzelner Fragen darf sich jedoch der Beschuldigte nicht mit dem Verteidiger beraten. Von der Beiziehung eines Verteidigers darf nur abgesehen werden, soweit dies aufgrund besonderer Umstände unbedingt erforderlich erscheint, um durch eine sofortige Vernehmung oder andere unverzügliche Ermittlungen eine erhebliche Gefahr für die Ermittlungen oder eine Beeinträchtigung von Beweismitteln abzuwenden. In diesem Fall ist dem Beschuldigten sogleich oder innerhalb von 24 Stunden eine Anordnung der Staatsanwaltschaft oder eine schriftliche Begründung der Kriminalpolizei für diese Beschränkung zuzustellen und nach Möglichkeit eine Ton- oder Bildaufnahme (§ 97) anzufertigen.
+(2) Der Beschuldigte hat das Recht, seiner Vernehmung einen Verteidiger beizuziehen; § 59 Abs. 1 gilt sinngemäß. Nimmt er dieses Recht in Anspruch, so ist die Vernehmung bis zum Eintreffen des Verteidigers aufzuschieben. Der Verteidiger darf sich an der Vernehmung selbst auf keine Weise beteiligen, jedoch nach deren Abschluss oder nach thematisch zusammenhängenden Abschnitten Fragen an den Beschuldigten richten und Erklärungen abgeben. Über die Beantwortung einzelner Fragen darf sich jedoch der Beschuldigte nicht mit dem Verteidiger beraten. Von der Beiziehung eines Verteidigers darf nur abgesehen werden, soweit dies aufgrund besonderer Umstände unbedingt erforderlich erscheint, um durch eine sofortige Vernehmung oder andere unverzügliche Ermittlungen eine erhebliche Gefahr für die Ermittlungen oder eine Beeinträchtigung von Beweismitteln abzuwenden. In diesem Fall ist dem Beschuldigten sogleich oder innerhalb von 24 Stunden eine Anordnung der Staatsanwaltschaft oder eine schriftliche Begründung der Kriminalpolizei für diese Beschränkung zuzustellen und nach Möglichkeit eine Ton- oder Bildaufnahme (§ 97) anzufertigen.
 (3) Der Beschuldigte ist zunächst über seine persönlichen Verhältnisse zu befragen. Dann ist ihm Gelegenheit zu geben, sich in einer zusammenhängenden Darstellung zu dem gegen ihn erhobenen Tatvorwurf zu äußern. Zu schwierigen Fragen, die besondere Sachkunde voraussetzen oder eine Beurteilung durch einen Sachverständigen erfordern, ist ihm zu gestatten, sich binnen angemessener Frist ergänzend schriftlich zu äußern.
 (4) Es dürfen weder Versprechungen oder Vorspiegelungen noch Drohungen oder Zwangsmittel angewendet werden, um den Beschuldigten zu einem Geständnis oder zu anderen Angaben zu bewegen. Die Freiheit seiner Willensentschließung und seiner Willensbetätigung sowie sein Erinnerungsvermögen und seine Einsichtsfähigkeit dürfen durch keinerlei Maßnahmen oder gar Eingriffe in seine körperliche Integrität beeinträchtigt werden. Dem Beschuldigten gestellte Fragen müssen deutlich und klar verständlich und dürfen nicht unbestimmt, mehrdeutig oder verfänglich sein. Fragen, mit denen ihm Umstände vorgehalten werden, die erst durch seine Antwort festgestellt werden sollen, dürfen nur dann gestellt werden, wenn dies zum Verständnis des Zusammenhanges erforderlich ist; solche Fragen und die darauf gegebenen Antworten sind wörtlich zu protokollieren. Fragen, die eine vom Beschuldigten nicht zugestandene Tatsache als bereits zugestanden behandeln, sind nicht zulässig.
 
@@ -1975,7 +1975,7 @@ Anm. 1: Art. 1 Z 57 der Novelle BGBl. I Nr. 157/2024 lautet: „§ 157 Abs. 2 wi
 (3) Festnahme und Anhaltung sind nicht zulässig, soweit sie zur Bedeutung der Sache außer Verhältnis stehen (§ 5).
 
 ## § 171
-<!-- {"label":"§ 171","id":"NOR40221674","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
+<!-- {"label":"§ 171","id":"NOR40261196","since":"2024-04-18","amended_by":"BGBl. I Nr. 34/2024"} -->
 
 **Anordnung**
 § 171. (1) Die Festnahme ist durch die Staatsanwaltschaft auf Grund einer gerichtlichen Bewilligung anzuordnen und von der Kriminalpolizei durchzuführen.
@@ -1983,7 +1983,7 @@ Anm. 1: Art. 1 Z 57 der Novelle BGBl. I Nr. 157/2024 lautet: „§ 157 Abs. 2 wi
 - 1. in den Fällen des § 170 Abs. 1 Z 1 und
 - 2. in den Fällen des § 170 Abs. 1 Z 2 bis 4, wenn wegen Gefahr im Verzug eine Anordnung der Staatsanwaltschaft nicht rechtzeitig eingeholt werden kann.
 (3) Im Fall des Abs. 1 ist dem Beschuldigten sogleich oder innerhalb von vierundzwanzig Stunden nach seiner Festnahme die Anordnung der Staatsanwaltschaft und deren gerichtliche Bewilligung zuzustellen; im Falle des Abs. 2 eine schriftliche Begründung der Kriminalpolizei über Tatverdacht und Haftgrund.
-(4) Dem Beschuldigten ist sogleich oder unmittelbar nach seiner Festnahme schriftlich in einer für ihn verständlichen Art und Weise sowie in einer Sprache, die er versteht, Rechtsbelehrung (§ 50) zu erteilen, die ihn darüber hinaus zu informieren hat, dass er
+(4) Dem Beschuldigten ist sogleich oder unmittelbar nach seiner Festnahme schriftlich in einer für ihn verständlichen Art und Weise sowie in einer Sprache, die er versteht, Rechtsbelehrung (§ 50, § 59 Abs. 1) zu erteilen, die ihn darüber hinaus zu informieren hat, dass er
 - 1. soweit er nicht freizulassen ist (§ 172 Abs. 2), ohne unnötigen Aufschub in die Justizanstalt eingeliefert und dem Gericht zur Entscheidung über die Haft vorgeführt werden wird (§§ 172 Abs. 1 und 3 und 174 Abs. 1), sowie
 - 2. berechtigt ist,
   - a. einen Angehörigen oder eine andere Vertrauensperson und einen Verteidiger unverzüglich von seiner Festnahme zu verständigen oder verständigen zu lassen (Art. 4 Abs. 7 BVG über den Schutz der persönlichen Freiheit),wobei ihm auf Verlangen die Kontaktaufnahme mit einem „Verteidiger in Bereitschaft“ (§ 59 Abs. 4) zu ermöglichen ist, dessen Kosten er unter den Voraussetzungen des § 59 Abs. 5 nicht zu tragen hat,
@@ -4659,7 +4659,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40258340","since":"2023-12-31","amended_by":"BGBl. I Nr. 182/2023"} -->
+<!-- {"label":"§ 514","id":"NOR40261197","since":"2024-04-18","amended_by":"BGBl. I Nr. 34/2024"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4732,6 +4732,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (51) Die Einträge im Inhaltsverzeichnis zum 21. Hauptstück, § 48 Abs. 2, § 61 Abs. 1 Z 2, § 66a Abs. 2 Z 5, § 281 Abs. 1 Z 3 und 5 (Anm.: offensichtlich gemeint Z 3 und Z 8), § 345 Abs. 1 Z 4, die Abschnittsbezeichnung und Abschnittsüberschrift zum 1. Abschnitt des 21. Hauptstücks, §§ 429 bis 434g, die Abschnittsbezeichnung und Abschnittsüberschrift zum 2. Abschnitt des 21. Hauptstücks, § 435 Abs. 1, § 437, § 438, § 439 Abs. 1 und 2, § 440, § 441, § 442, die Abschnittsbezeichnung und Abschnittsüberschrift zum 3. und 4. Abschnitt des 21. Hauptstücks, § 492 Abs. 1, § 494a Abs. 2, § 495 Abs. 1 und § 497 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022, treten mit 1. März 2023 in Kraft; gleichzeitig tritt § 436 außer Kraft.
 (52) § 30 Abs. 1 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2023, tritt mit Ablauf des 30. November 2023 außer Kraft.
 (53) Die Einträge im Inhaltsverzeichnis zum 5. Abschnitt des 8. Hauptstücks und zu § 135, § 20a Abs. 1 Z 1, § 71 Abs. 1 und 2, die Überschrift des 5. Abschnittes des 8. Hauptstücks, § 134 Z 1a, 1b, 2, 2a, 5 und 6, die Überschrift zu § 135, § 135 Abs. 1a und 2b, § 137 Abs. 1 und 3, § 138 Abs. 1, 2, 3 und 5, § 170 Abs. 1 Z 2 und § 252 Abs. 1 und 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 182/2023, treten mit 17. Februar 2024 in Kraft; gleichzeitig treten der Eintrag im Inhaltsverzeichnis zu § 76a und § 76a samt Überschrift außer Kraft. § 514 Abs. 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 182/2023, tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(54) § 59 Abs. 1, § 164 Abs. 2 und § 171 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -4759,7 +4760,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (11) § 438 in der Fassung BGBl. I Nr. 71/2014 ist auf Betroffene nach § 21 Abs. 2 StGB bis zum 28. Februar 2027 anzuwenden.
 
 ## § 516a
-<!-- {"label":"§ 516a","id":"NOR40250166","since":"2022-12-31","amended_by":"BGBl. I Nr. 223/2022"} -->
+<!-- {"label":"§ 516a","id":"NOR40261198","since":"2024-04-18","amended_by":"BGBl. I Nr. 34/2024"} -->
 
 **Umsetzung von Richtlinien der Europäischen Union**
 § 516a. (1) §§ 50, 171 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2013 dienen der Umsetzung der Richtlinie 2012/13/EU über das Recht auf Belehrung und Unterrichtung in Strafverfahren ABl. Nr. L 142 vom 01. 06. 2012 S 1.
@@ -4777,6 +4778,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (12) § 66b in der Fassung des Bundesgesetzblattes BGBl. I Nr. 148/2020 dient der Umsetzung der Richtlinie 2012/29/EU über Mindeststandards für die Rechte, die Unterstützung und den Schutz von Opfern von Straftaten sowie zur Ersetzung des Rahmenbeschlusses 2001/220/JI, ABl. Nr. L 315 vom 14.11.2012, S. 57.
 (13) § 209b in der Fassung des Bundesgesetzes BGBl. I Nr. 243/2021 dient der Umsetzung der Richtlinie 2019/1/EU zur Stärkung der Wettbewerbsbehörden der Mitgliedstaaten im Hinblick auf eine wirksamere Durchsetzung der Wettbewerbsvorschriften und zur Gewährleistung des reibungslosen Funktionierens des Binnenmarkts, ABl. Nr. L 11 vom 14.01.2019 S. 3.
 (14) § 66a Abs. 2 Z 5, § 431 Abs. 4 und § 434g Abs. 7 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 223/2022 dienen der Umsetzung der Richtlinie 2012/29/EU über Mindeststandards für die Rechte, die Unterstützung und den Schutz von Opfern von Straftaten sowie zur Ersetzung des Rahmenbeschlusses 2001/220/JI, ABl. Nr. L 315 vom 14.11.2012 S. 57.
+(15) § 59 Abs. 1, § 164 Abs. 2 und § 171 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2024 dienen der Umsetzung der Richtlinie 2013/48/EU über das Recht auf Zugang zu einem Rechtsbeistand in Strafverfahren und in Verfahren zur Vollstreckung des Europäischen Haftbefehls sowie über das Recht auf Benachrichtigung eines Dritten bei Freiheitsentzug und das Recht auf Kommunikation mit Dritten und mit Konsularbehörden während des Freiheitsentzugs, ABl. Nr. L 294 vom 06.11.2013 S. 1.
 
 ## § 517
 <!-- {"label":"§ 517","id":"NOR40050678","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->

@@ -258,11 +258,15 @@ Wenn keiner dieser Zuständigkeitsgründe in Betracht kommen kann, ist die Behö
 § 32a. Beschuldigte haben in jeder Lage des Verfahrens das Recht, mit einem Verteidiger Kontakt aufzunehmen, ihn zu bevollmächtigen und sich mit ihm zu besprechen, ohne dabei überwacht zu werden. Als Verteidiger sind die in § 48 Abs. 1 Z 5 der Strafprozeßordnung 1975 – StPO, BGBl. Nr. 631/1975, genannten Personen zugelassen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40205635","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
+<!-- {"label":"§ 33","id":"NOR40261210","since":"2024-04-18","amended_by":"BGBl. I Nr. 34/2024"} -->
 
 **Vernehmung**
 § 33. (1) Jeder Beschuldigte ist bei Beginn seiner ersten Vernehmung über den Vornamen und den Familiennamen, Tag und Ort der Geburt, die Staatsangehörigkeit, den Personenstand, die Beschäftigung und den Wohnort sowie über die Einkommens- und Vermögensverhältnisse und allfällige Sorgepflichten zu befragen. Sind die Angaben darüber schon in den Akten enthalten, so sind sie dem Beschuldigten zur Anerkennung oder Richtigstellung vorzuhalten.
-(2) Der Beschuldigte ist, erforderlichenfalls unter Beiziehung eines Dolmetschers, in einer für ihn verständlichen Sprache über die gegen ihn erhobenen Anschuldigungen, über das Recht, sich zur Sache zu äußern oder nicht auszusagen, und über das Recht auf Beiziehung eines Verteidigers zu belehren. Der Umstand der Belehrung sowie der Verzicht auf Beiziehung eines Verteidigers sind schriftlich festzuhalten.
+(2) Der Beschuldigte ist, erforderlichenfalls unter Beiziehung eines Dolmetschers, in einer für ihn verständlichen Sprache zu informieren:
+- 1. über die gegen ihn erhobenen Anschuldigungen, und über das Recht, sich zur Sache zu äußern oder nicht auszusagen;
+- 2. über das Recht auf Beiziehung eines Verteidigers;
+- 3. über die Möglichkeit eines Verzichts auf das Recht auf Beiziehung eines Verteidigers, die möglichen Folgen eines solchen Verzichts und über die Möglichkeit, den Verzicht jederzeit während des Strafverfahrens zu widerrufen.
+Eine Verzichtserklärung muss freiwillig und unmissverständlich abgegeben werden. Die Erteilung der Information sowie ein allfälliger Verzicht auf das Recht auf Beiziehung eines Verteidigers sind schriftlich festzuhalten.
 (3) Der Beschuldigte darf zur Beantwortung der an ihn gestellten Fragen nicht gezwungen werden. Er darf nicht durch Zwangsmittel, Drohungen, Versprechungen oder Vorspiegelungen zu Äußerungen genötigt oder bewogen werden. Die Stellung von Fragen, in welchen eine nicht zugestandene Tatsache als bereits zugestanden angenommen wird, ist nicht zulässig. Fragen, wodurch Umstände vorgehalten werden, die erst durch die Antwort festgestellt werden sollen, dürfen erst dann gestellt werden, wenn der Befragte nicht in anderer Weise zu einer Erklärung über dieselben geführt werden konnte; die Fragen sind in solchen Fällen wörtlich in die Niederschrift aufzunehmen. Der Beschuldigte darf nicht durch Zwangsstrafen zur Herausgabe von Tatgegenständen und Beweismitteln verhalten werden.
 
 ## § 33a
@@ -314,9 +318,9 @@ Bei einer wesentlichen Änderung der für diese Beurteilung maßgeblichen Umstä
 - 3. der Betretene trotz Abmahnung in der Fortsetzung der strafbaren Handlung verharrt oder sie zu wiederholen sucht.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40205666","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
+<!-- {"label":"§ 36","id":"NOR40261211","since":"2024-04-18","amended_by":"BGBl. I Nr. 34/2024"} -->
 
-§ 36. (1) Jeder Festgenommene ist unverzüglich der nächsten sachlich zuständigen Behörde zu übergeben oder aber, wenn der Grund der Festnahme schon vorher wegfällt, freizulassen. Die Behörde hat den Angehaltenen unverzüglich zu vernehmen. Hat er von seinem Recht auf Beiziehung eines Verteidigers Gebrauch gemacht, so ist die Vernehmung bis zum Eintreffen des Verteidigers aufzuschieben, es sei denn, dass damit eine erhebliche Gefährdung der Ermittlungen oder eine Beeinträchtigung von Beweismitteln verbunden wäre; eine solche Beschränkung des Rechts auf Beiziehung eines Verteidigers ist schriftlich festzuhalten. Die Anhaltung darf keinesfalls länger als 24 Stunden dauern.
+§ 36. (1) Jeder Festgenommene ist unverzüglich der nächsten sachlich zuständigen Behörde zu übergeben oder aber, wenn der Grund der Festnahme schon vorher wegfällt, freizulassen. Die Behörde hat den Angehaltenen unverzüglich zu vernehmen. Hat er von seinem Recht auf Beiziehung eines Verteidigers Gebrauch gemacht, so ist die Vernehmung bis zum Eintreffen des Verteidigers aufzuschieben, es sei denn, eine sofortige Vernehmung erscheint aus besonderen Gründen unbedingt erforderlich, um eine erhebliche Beeinträchtigung der Ermittlungen oder von Beweismitteln abzuwenden; eine solche Beschränkung des Rechts auf Beiziehung eines Verteidigers ist schriftlich festzuhalten. Die Anhaltung darf keinesfalls länger als 24 Stunden dauern.
 (2) Für die Anhaltung gilt § 53c Abs. 1 und 2 sinngemäß; das Erfordernis genügenden Tageslichtes kann jedoch entfallen, sofern ausreichende künstliche Beleuchtung vorhanden ist.
 (3) Dem Festgenommenen ist ohne unnötigen Aufschub zu gestatten, einen Angehörigen (§ 36a AVG) oder eine sonstige Person seines Vertrauens zu verständigen und Kontakt mit einem Verteidiger aufzunehmen und diesen zu bevollmächtigen. Einem Festgenommenen, der nicht österreichischer Staatsbürger ist, ist ferner zu gestatten, die konsularische Vertretung seines Heimatstaates unverzüglich von der Festnahme zu verständigen und mit dieser Kontakt aufzunehmen. Bestehen gegen eine Verständigung durch den Festgenommenen selbst Bedenken, so hat die Behörde die Verständigung vorzunehmen.
 (4) Der Angehaltene darf von Angehörigen (§ 36a AVG), von seinem Verteidiger sowie von den konsularischen Vertretern seines Heimatstaates besucht werden. Für den Brief- und Besuchsverkehr gilt § 53c Abs. 3 bis 5 sinngemäß.
@@ -719,16 +723,16 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 § 67. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40206173","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
+<!-- {"label":"§ 68","id":"NOR40261212","since":"2024-04-18","amended_by":"BGBl. I Nr. 34/2024"} -->
 
 **Umsetzung von Richtlinien der Europäischen Union**
 § 68. (1) § 46 Abs. 1a und § 64 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2018 dienen der Umsetzung der Richtlinie 2010/64 EU über das Recht auf Dolmetschleistungen und Übersetzungen in Strafverfahren, ABl. Nr. L 280 vom 26.10.2010 S. 1.
 (2) § 33 Abs. 2, § 36a, § 44b und § 46 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2018 dienen der Umsetzung der Richtlinie 2012/13/EU über das Recht auf Belehrung und Unterrichtung in Strafverfahren, ABl. Nr. L 142 vom 01.06.2012 S. 1.
-(3) § 32a, § 33 Abs. 2, § 36, § 40 Abs. 2, § 43 Abs. 4 und § 44 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2018 dienen der Umsetzung der Richtlinie 2013/48/EU über das Recht auf Zugang zu einem Rechtsbeistand in Strafverfahren und in Verfahren zur Vollstreckung des Europäischen Haftbefehls sowie über das Recht auf Benachrichtigung eines Dritten bei Freiheitsentzug und das Recht auf Kommunikation mit Dritten und mit Konsularbehörden während des Freiheitsentzugs, ABl. Nr. L 294 vom 06. 11.2013 S. 1.
+(3) § 32a, § 33 Abs. 2, § 36, § 40 Abs. 2, § 43 Abs. 4 und § 44 Abs. 1 Z 3 in der Fassung der Bundesgesetze BGBl. I Nr. 57/2018 und BGBl. I Nr. 34/2024 dienen der Umsetzung der Richtlinie 2013/48/EU über das Recht auf Zugang zu einem Rechtsbeistand in Strafverfahren und in Verfahren zur Vollstreckung des Europäischen Haftbefehls sowie über das Recht auf Benachrichtigung eines Dritten bei Freiheitsentzug und das Recht auf Kommunikation mit Dritten und mit Konsularbehörden während des Freiheitsentzugs, ABl. Nr. L 294 vom 06. 11.2013 S. 1.
 (4) § 34a in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2018 dient der Umsetzung der Richtlinie 2016/343/EU über die Stärkung bestimmter Aspekte der Unschuldsvermutung und des Rechts auf Anwesenheit in der Verhandlung in Strafverfahren, ABl. Nr. L 65 vom 11.3.2016 S. 1.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40254639","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
+<!-- {"label":"§ 69","id":"NOR40261213","since":"2024-04-18","amended_by":"BGBl. I Nr. 34/2024"} -->
 
 **Inkrafttreten**
 § 69. (1) § 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 867/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -760,6 +764,7 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 - 3. Verordnungen auf Grund der §§ 47 Abs. 2, 49a Abs. 1 und 50 Abs. 1 können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem 1. Jänner 2019 in Kraft gesetzt werden. Verordnungen, die auf Grund der §§ 47 Abs. 2 und 49a Abs. 1 in der bis zum Ablauf des 31. Dezember 2018 geltenden Fassung erlassen wurden, bleiben bis zur Erlassung von Verordnungen auf Grund der §§ 47 Abs. 2 und 49a Abs. 1 weiter in Kraft.
 (21) § 38 und § 59 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, treten mit 1. August 2018 in Kraft.
 (22) § 42 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2023 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
+(23) § 33 Abs. 2, § 36 Abs. 1 dritter Satz und § 68 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40206172","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
