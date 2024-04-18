@@ -144,16 +144,16 @@ beizutragen und
 - 13. die Stärkung der Energieeffizienz als wesentlichen Grundpfeiler des staatlichen Handelns im Energie- und Klimabereich, um volkswirtschaftliche und budgetäre Nachteile zu vermeiden, die ansonsten nur mit unverhältnismäßig großem Aufwand oder überhaupt nicht mehr zu beheben sind (Vermeidung von negativen Lock-in-Effekten).
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40253254","since":"2023-06-15","amended_by":"BGBl. I Nr. 59/2023"} -->
+<!-- {"label":"§ 36","id":"NOR40261156","since":"2024-04-18","amended_by":"BGBl. I Nr. 29/2024"} -->
 
 **Umsetzung von Unionsrecht**
 § 36. Durch dieses Bundesgesetz wird die Richtlinie 2012/27/EU zur Energieeffizienz, zur Änderung der Richtlinien 2009/125/EG und 2010/30/EU und zur Aufhebung der Richtlinien 2004/8/EG und 2006/32/EG, ABl. Nr. L 315 vom 14.11.2012 S. 1, in der Fassung der
 - 1. Richtlinie (EU) 2018/2002 zur Änderung der Richtlinie 2012/27/EU, ABl. Nr. L 328 vom 21.12.2018 S. 210, und
 - 2. Verordnung (EU) 2018/1999 über das Governance-System für die Energieunion und für den Klimaschutz, zur Änderung der Verordnungen (EG) Nr. 663/2009 und (EG) Nr. 715/2009, der Richtlinien 94/22/EG, 98/70/EG, 2009/31/EG, 2009/73/EG, 2010/31/EU, 2012/27/EU und 2013/30/EU, der Richtlinien 2009/119/EG und 2015/652/EU und zur Aufhebung der Verordnung (EU) Nr. 525/2013, ABl. Nr. L 328 vom 21.12.2018 S. 1,
-umgesetzt.
+sowie Art. 12 Abs. 1 und 2, Anhang VII in Verbindung mit Art. 32 der Richtlinie (EU) 2023/1791 zur Energieeffizienz und zur Änderung der Verordnung (EU) 2023/955, ABl. Nr. L 231 vom 20.09.2023 S. 1, umgesetzt.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40253255","since":"2023-06-15","amended_by":"BGBl. I Nr. 59/2023"} -->
+<!-- {"label":"§ 37","id":"NOR40261157","since":"2024-04-18","amended_by":"BGBl. I Nr. 29/2024"} -->
 
 **Begriffsbestimmungen**
 § 37. Im Sinne dieses Gesetzes bezeichnet der Ausdruck
@@ -208,14 +208,15 @@ herbeizuführen;
   - d) laufend Verbesserungen und Qualitätssicherungen gewährleistet;
 - 31. „mittlere Unternehmen“ Unternehmen mit höchstens 249 Beschäftigten und mit einem Umsatz von höchstens 50 Millionen Euro oder einer Bilanzsumme von höchstens 43 Millionen Euro, sofern sie nicht kleine Unternehmen (Z 29) sind;
 - 32. „NEKP“ den integrierten nationalen Energie- und Klimaplan für Österreich gemäß Art. 3 der Verordnung (EU) 2018/1999;
-- 33. „Sanierungskonzept“ eine erweiterte Energieberatung, die
+- 33. „Rechenzentrum“ eine Struktur oder eine Gruppe von Strukturen, die für die Beherbergung, die Vernetzung und den Betrieb von Computersystemen oder Servern und zugehöriger Ausrüstung für die Speicherung, Verarbeitung bzw. Verbreitung von Daten sowie für verbundene Tätigkeiten genutzt wird gemäß Anhang A Nummer 2.6.3.1.16. der Verordnung (EG) Nr. 1099/2008 über die Energiestatistik, ABl. Nr. L 304 vom 14.11.2008 S. 1;
+- 34. „Sanierungskonzept“ eine erweiterte Energieberatung, die
   - a) von befugten Personen vor Ort durchgeführt wird;
   - b) der energetischen Bewertung des Gebäudes dient;
   - c) dem Stand der Technik entspricht;
   - d) die technisch richtige Reihenfolge zur Umsetzung der Maßnahmen enthält und
   - e) eine Abschätzung der Vollkosten und der Fördermöglichkeiten enthält;
-- 34. „Unternehmen“ jede auf Dauer angelegte Organisation selbstständiger wirtschaftlicher Tätigkeit;
-- 35. „wesentlicher Energieverbrauchsbereich“ den Energieverbrauch in den Bereichen
+- 35. „Unternehmen“ jede auf Dauer angelegte Organisation selbstständiger wirtschaftlicher Tätigkeit;
+- 36. „wesentlicher Energieverbrauchsbereich“ den Energieverbrauch in den Bereichen
   - a) „Gebäude“ als Summe aller energieverbrauchenden Geräte und Geräteteile einer Konstruktion mit Dach und Wänden, deren Innenraumklima unter Einsatz von Energie konditioniert wird, und die Geräte und Geräteteile nicht den Bereichen gemäß lit. b und c zuzuordnen sind;
   - b) „Produktionsprozess“ als Summe aller für die Herstellung von Gütern und Objekten erforderlichen Geräte und Geräteteile und
   - c) „Transport“ als Summe aller für die Beförderung von Personen oder Gütern eingesetzten Fahrzeuge und Fahrzeugteile,
@@ -511,7 +512,7 @@ Als wirtschaftlich durchführbar gemäß Abs. 1 Z 3 sind insbesondere Maßnahmen
 (3) Die Verpflichtungen nach Abs. 1 und 2 gelten nicht für den Erwerb oder die Anmietung von Gebäuden oder Gebäudeteilen, die für die Zwecke der Landesverteidigung genutzt werden, sofern die Anwendung der Verpflichtungen diesen Zwecken entgegensteht.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40253268","since":"2023-06-15","amended_by":"BGBl. I Nr. 59/2023"} -->
+<!-- {"label":"§ 50","id":"NOR40261158","since":"2024-04-18","amended_by":"BGBl. I Nr. 29/2024"} -->
 
 **Energieeinsparungen des Bundes und der BIG**
 § 50. (1) Der Bund hat in seinem Gebäudebestand anrechenbare Energieeffizienzmaßnahmen zu setzen, um seine Energieeinsparverpflichtung gemäß Abs. 2 zu gewährleisten. Anrechenbare Energieeffizienzmaßnahmen für die Zwecke dieser Bestimmung sind insbesondere
@@ -520,7 +521,7 @@ Als wirtschaftlich durchführbar gemäß Abs. 1 Z 3 sind insbesondere Maßnahmen
 - 3. Sanierungsmaßnahmen;
 - 4. Energieeffizienzmaßnahmen, die der Erfüllung der jeweiligen landesgesetzlich festgelegten Mindestanforderungen an die Gesamtenergieeffizienz nach Art. 4 Abs. 1 der Richtlinie 2010/31/EU dienen;
 - 5. Energieberatungen, sofern daraus nachweisbare Endenergieeinsparungen erzielt werden und
-- 6. sonstige Maßnahmen, die gemäß § 30 anrechenbar sind.
+- 6. sonstige Maßnahmen, die gemäß § 62 anrechenbar sind.
 (2) Die Energieeinsparverpflichtung des Bundes beträgt
 - 1. für 1. Jänner 2021 bis 31. Dezember 2030 390 Terajoule und
 - 2. ab 1. Jänner 2031 – soweit bundesgesetzlich nichts anderes festgelegt wird – den Wert gemäß Z 1.
@@ -671,7 +672,7 @@ Nach Ablauf der Aufbewahrungsfrist sind die Unterlagen zu löschen.
 (8) Soweit die Bundesrechenzentrum GmbH (im Folgenden: „BRZ GmbH“) von der E-Control mit der Errichtung, dem Betrieb und der Wartung einer Datenbank zur Erfassung, Verwaltung, Verarbeitung und Analyse von Daten, die gemäß den Bestimmungen dieses Bundesgesetzes zu übermittelt sind, betraut wird, besteht hinsichtlich dieser von der BRZ GmbH zu erbringenden Leistungen Betriebspflicht.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40253278","since":"2023-06-15","amended_by":"BGBl. I Nr. 59/2023"} -->
+<!-- {"label":"§ 60","id":"NOR40261159","since":"2024-04-18","amended_by":"BGBl. I Nr. 29/2024"} -->
 
 **Meldepflichten**
 § 60. (1) Der E-Control sind insbesondere zu melden:
@@ -685,6 +686,11 @@ Nach Ablauf der Aufbewahrungsfrist sind die Unterlagen zu löschen.
 (2) Energielieferantinnen und Energielieferanten, die mehr als 25 GWh an Endverbraucherinnen und Endverbraucher in Österreich im Bemessungsjahr an Endenergie abgesetzt haben, haben der E-Control die abgesetzte Menge zum 30. Juni des Folgejahres zu melden. Die an Haushalte abgesetzte Menge an Endenergie ist gesondert anzugeben, soweit diese Daten technisch oder wirtschaftlich machbar erhoben werden können.
 (3) Bei der Ermittlung des Schwellenwertes gemäß Abs. 2 ist der Energieabsatz von Energielieferantinnen und Energielieferanten, die zu mehr als 50 % im Eigentum eines anderen Unternehmens stehen oder zu mehr als 50 % Eigentum an anderen Unternehmen halten, konzernweise zusammenzurechnen.
 (4) Das Bestehen eines beherrschenden Einflusses gemäß § 244 Abs. 2 Z 3 UGB hat zur Folge, dass innerhalb der konzernweisen Zusammenrechnung gemäß Abs. 3 diese Unternehmen gleich zu behandeln sind wie Unternehmen, die zu mehr als 50 % im Eigentum eines anderen Unternehmens stehen.
+(5) Die gemäß § 72a Abs. 1 verpflichteten Personen haben der EControl unverzüglich zu melden:
+- 1. die Veröffentlichung von Mindestangaben gemäß § 72a Abs. 1 samt Übermittlung der veröffentlichten Mindestangaben gemäß § 72a Abs. 3 und
+- 2. die Änderung von veröffentlichten Mindestangaben gemäß § 72a Abs. 1 und 3.
+Die verpflichteten Personen sind für die inhaltliche Richtigkeit der Angaben verantwortlich.
+(6) Die gemäß § 72a Abs. 1 verpflichteten Personen haben die Meldepflichten in die Europäische Datenbank über Rechenzentren, wie sie in einem delegierten Rechtsakt gemäß Art. 33 Abs. 3 der Richtlinie (EU) 2023/1791 festgelegt sind, zu erfüllen. Die E-Control kann Meldungen in die Europäische Datenbank über Rechenzentren gemäß den Bestimmungen eines delegierten Rechtsaktes gemäß Art. 33 Abs. 3 der Richtlinie (EU) 2023/1791 vornehmen.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40253279","since":"2023-06-15","amended_by":"BGBl. I Nr. 59/2023"} -->
@@ -823,15 +829,15 @@ bei der Renovierung bestehender Gebäude kann die Zusätzlichkeit entfallen;
 (7) Die E-Control hat in anonymisierter Form eine jährlich aktualisierte Aufstellung über eingeleitete Strafverfahren wegen Verwaltungsübertretungen nach diesem Bundesgesetz, deren Ausgang und die Dokumentation der Wahrung ihrer Parteistellung gemäß Abs. 3 zu führen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40253287","since":"2023-06-15","amended_by":"BGBl. I Nr. 59/2023"} -->
+<!-- {"label":"§ 69","id":"NOR40261161","since":"2024-04-18","amended_by":"BGBl. I Nr. 29/2024"} -->
 
 **Finanzierung und Kostenvorschreibungen**
 § 69. (1) Die Aufgabenbereiche der E-Control nach diesem Bundesgesetz sind in zwei Subrechnungskreise zu unterteilen. Diese sind
 - 1. Subrechnungskreis 1 für die administrativen Gesamtkosten der Aufgaben gemäß den Bestimmungen des 3. Abschnitts des 3. Teils und
 - 2. Subrechnungskreis 2 für alle nicht unter Z 1 fallenden Aufgaben im öffentlichen Interesse, wie insbesondere die Kosten für die Einzelverbrauchserfassung gemäß den Bestimmungen des 5. Abschnitts des 3. Teils und die Berichtspflichten der E-Control gemäß § 70.
-(2) Der Bund leistet der E-Control für die von ihr nach diesem Bundesgesetz zu erfüllenden Aufgaben pro Geschäftsjahr ab Kundmachung dieses Bundesgesetzes mit Wirksamkeit ab dem Geschäftsjahr 2023 einen Beitrag von 900 000 Euro. Der Beitrag ist zumindest in zwei Teilen jeweils am 1. Jänner des Geschäftsjahres und 30. Juni des Geschäftsjahres an die E-Control zu überweisen, wobei der erste Teil 70 % des Gesamtbetrags zu betragen hat. Ein allenfalls verbleibender Betrag zur Finanzierung des Subrechnungskreises 1 ist auf das folgende Geschäftsjahr zu übertragen.
+(2) Der Bund leistet der E-Control für die von ihr nach diesem Bundesgesetz zu erfüllenden Aufgaben pro Geschäftsjahr ab Kundmachung dieses Bundesgesetzes mit Wirksamkeit ab dem Geschäftsjahr 2023 einen Beitrag von 900 000 Euro. Der Beitrag ist zumindest in zwei Teilen jeweils spätestens bis zum 5. Jänner und 30. Juni des Geschäftsjahres an die E-Control zu überweisen, wobei der erste Teil 70 % des Gesamtbetrags zu betragen hat. Ein allenfalls verbleibender Betrag zur Finanzierung des Subrechnungskreises 1 ist auf das folgende Geschäftsjahr zu übertragen.
 (3) Die E-Control hat organisatorische Vorkehrungen zu treffen, um eine getrennte Erfassung der Aufwendungen und Erträge der jeweiligen Subrechnungskreise von den übrigen Tätigkeitsbereichen (Elektrizität und Erdgas) sowie der von ihr im allgemeinen öffentlichen Interesse sonst zu erledigenden Aufgaben zu gewährleisten (Kostenrechnung). Kosten, die nicht direkt den einzelnen Subrechnungskreisen zugeordnet werden können, können von der E-Control unter Verwendung angemessener Umlageschlüssel zugeordnet werden.
-(4) Im Jahresabschluss der E-Control gemäß § 31 E-ControlG, BGBl. I Nr. 110/2010, sind sämtliche Aufwendungen und Erträge für die Subrechnungskreise 1 und 2 gesondert unter dem Titel „Energieeffizienz“ auszuweisen. Allfällige Überschüsse aus Pauschalbeiträgen gemäß Abs. 4 sind auf die Kostenvorschreibungen des Folgejahres anzurechnen. Der Personalaufwand ist gesondert darzulegen.
+(4) Im Jahresabschluss der E-Control gemäß § 31 E-ControlG, BGBl. I Nr. 110/2010, sind sämtliche Aufwendungen und Erträge für die Subrechnungskreise 1 und 2 gesondert unter dem Titel „Energieeffizienz“ auszuweisen.
 (5) Im Budget der E-Control gemäß § 30 Abs. 1 und 2 E-ControlG sind Personal- und Sachaufwendungen sowie Erträge getrennt nach Subrechnungskreisen 1 und 2 entsprechend zu berücksichtigen. Die E-Control hat im Rahmen der Budgeterstellung sicherzustellen, dass eine für die Wahrnehmung ihrer Aufgaben angemessene personelle und finanzielle Ressourcenausstattung sichergestellt wird.
 (6) Zusätzlich zu Abs. 2 kann der Bund nach Maßgabe der für die im jährlichen Bundesfinanzgesetz für diesen Zweck vorgesehenen Mittel einen weiteren Kostenbeitrag leisten, wenn dies trotz wirtschaftlicher, sparsamer und zweckmäßiger Gebarung der E-Control zur Abdeckung notwendiger Aufsichtskosten erforderlich ist.
 
@@ -882,6 +888,18 @@ an die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovatio
 § 72. (1) Die E-Control hat einschlägige Marktteilnehmerinnen und Marktteilnehmer auf ihrer Website über relevante Energieeffizienzinstrumente und -mechanismen sowie Finanz- und Rechtsrahmen zur Verbesserung der Energieeffizienz zu informieren.
 (2) Die E-Control hat verfügbare Energiedienstleistungsverträge und Klauseln, die in solchen Verträgen aufgenommen werden sollen, zur Verfügung zu stellen oder zugänglich zu machen.
 
+## § 72a
+<!-- {"label":"§ 72a","id":"NOR40261165","since":"2024-04-18","amended_by":"BGBl. I Nr. 29/2024"} -->
+
+**Rechenzentren**
+§ 72a. (1) Eigentümerinnen und Eigentümer und Betreiberinnen und Betreiber von Rechenzentren haben, wenn sie eine elektrische Nennleistung für Informationstechnologie von mindestens 500 kW installiert haben, ab 15. Mai 2024 und danach jährlich bis zum 15. Mai jeden Kalenderjahres die in Abs. 3 angeführten Mindestangaben zu veröffentlichen und aktuell zu halten, mit Ausnahme von Informationen, die Geheimhaltungsinteressen, wie insbesondere Verschwiegenheitspflichten oder Betriebs- und Geschäftsgeheimnissen, unterliegen.
+(2) Von der Verpflichtung gemäß Abs. 1 ausgenommen sind Rechenzentren, die ausschließlich zum Endzweck der Landesverteidigung und des Bevölkerungsschutzes, wie insbesondere Zivil- und Katastrophenschutz, genutzt werden oder ihre Dienste erbringen.
+(3) Folgende Mindestangaben sind jeweils auf der Website der verpflichteten Rechenzentren zu veröffentlichen:
+- 1. Name des Rechenzentrums, Name der Eigentümerin bzw. des Eigentümers und der Betreiberin bzw. des Betreibers des Rechenzentrums, Datum der Inbetriebnahme des Rechenzentrums und Gemeinde, in der sich das Rechenzentrum befindet;
+- 2. Fläche des Rechenzentrums, installierte Leistung, jährlicher eingehender und ausgehender Datenverkehr und Menge der im Rechenzentrum gespeicherten und verarbeiteten Daten;
+- 3. Effizienz des Rechenzentrums im letzten vollen Kalenderjahr entsprechend den wesentlichen Leistungsindikatoren, wie insbesondere für Energieverbrauch, Stromnutzung, Temperatursollwerte, Abwärmenutzung, Wasserverbrauch und Nutzung erneuerbarer Energien und
+- 4. über Z 1 bis 3 hinausgehende Informationen gemäß den Bestimmungen eines delegierten Rechtsaktes gemäß Art. 33 Abs. 3 der Richtlinie (EU) 2023/1791.
+
 ## § 73
 <!-- {"label":"§ 73","id":"NOR40253291","since":"2023-06-15","amended_by":"BGBl. I Nr. 59/2023"} -->
 
@@ -897,12 +915,12 @@ an die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovatio
 (4) Die Bestimmungen des Bundesstatistikgesetzes 2000 über das Statistikgeheimnis sind bei der Erfüllung der Aufgaben nach Abs. 1 bis 3 von der Bundesanstalt „Statistik Österreich“ anzuwenden.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40253292","since":"2023-06-15","amended_by":"BGBl. I Nr. 59/2023"} -->
+<!-- {"label":"§ 74","id":"NOR40261162","since":"2024-04-18","amended_by":"BGBl. I Nr. 29/2024"} -->
 
 **8. Abschnitt**
 **Übergangsbestimmungen**
 **Allgemeine Übergangsbestimmungen**
-§ 74. (1) Das Kalenderjahr der letzten Meldungen gemäß § 41 Abs. 2 Z 3 ist als Grundlage für die Berechnung der nächsten Meldungen gemäß Art. 8 Abs. 4 der Richtlinie 2012/27/EU heranzuziehen.
+§ 74. (1) Das Kalenderjahr der letzten Meldungen gemäß § 9 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2020 ist als Grundlage für die Berechnung der nächsten Meldungen gemäß Art. 8 Abs. 4 der Richtlinie 2012/27/EU heranzuziehen.
 (2) Die Strafbarkeit von Verwaltungsübertretungen gemäß § 31, die vor der Kundmachung dieses Bundesgesetzes BGBl. I Nr. 59/2023 begangen worden sind, ist nach dem zur Zeit der Tat geltenden Recht zu beurteilen. War die Strafverfolgung zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes BGBl. I Nr. 59/2023 bereits eingeleitet, ist das Verfahren nach bisherigem Recht fortzusetzen.
 (3) Die Verpflichtung für juristische Personen des öffentlichen Rechts gemäß § 42 in Verbindung mit § 37 Z 34, deren vorrangiger Zweck auf wirtschaftliche Tätigkeit ausgerichtet ist, beginnt mit 1. Jänner 2025.
 
@@ -921,10 +939,10 @@ an die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovatio
 (9) Bis zum Inkrafttreten des § 59 Abs. 1 sind sämtliche Meldungen und sonstige Anbringen an die E-Control unter Verwendung der von der E-Control vorgegebenen Formate elektronisch zu übermitteln.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40253294","since":"2023-06-15","amended_by":"BGBl. I Nr. 59/2023"} -->
+<!-- {"label":"§ 76","id":"NOR40261166","since":"2024-04-18","amended_by":"BGBl. I Nr. 29/2024"} -->
 
 **Übergangsbestimmungen für Energiedienstleisterinnen und Energiedienstleister**
-§ 76. (1) Die E-Control hat die im Register der nationalen Energieeffizienz-Monitoringstelle gemäß § 17 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2020 eingetragenen Energiedienstleisterinnen und Energiedienstleister in die elektronische Liste gemäß § 13 zu übernehmen.
+§ 76. (1) Die E-Control hat die im Register der nationalen Energieeffizienz-Monitoringstelle gemäß § 17 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2020 eingetragenen Energiedienstleisterinnen und Energiedienstleister in die elektronische Liste gemäß § 45 zu übernehmen.
 (2) Gemäß § 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2020 zugelassene Energiedienstleisterinnen und Energiedienstleister haben die erforderlichen Nachweise ihrer fachlicher Requalifizierung wie folgt zu erbringen: Bei erstmaliger Zulassung in den Kalenderjahren
 - 1. 2015 bis 2016 bis 31. Dezember 2024;
 - 2. 2017 bis 2018 bis 31. Dezember 2026 und
@@ -973,13 +991,14 @@ an die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovatio
 § 78. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen in männlicher oder weiblicher Form angeführt sind, beziehen sie sich auf alle Geschlechter.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40253297","since":"2023-06-15","amended_by":"BGBl. I Nr. 59/2023"} -->
+<!-- {"label":"§ 79","id":"NOR40261164","since":"2024-04-18","amended_by":"BGBl. I Nr. 29/2024"} -->
 
 **In- und Außerkrafttreten**
-§ 79. Für das In- und Außerkrafttreten der durch das Bundesgesetz BGBl. I Nr. 59/2023 erlassenen, geänderten und aufgehobenen Bestimmungen gilt Folgendes:
+§ 79. (1) Für das In- und Außerkrafttreten der durch das Bundesgesetz BGBl. I Nr. 59/2023 erlassenen, geänderten und aufgehobenen Bestimmungen gilt Folgendes:
 - 1. Das Inhaltsverzeichnis, die Überschrift des 1. Teils, Bezeichnung und Überschrift des 2. Teils, die Bezeichnung des § 34, der 3. Teil mit Ausnahme des § 59 Abs. 1 sowie die Anhänge 1 und 2 in der Fassung des genannten Bundesgesetzes treten mit dem auf die Kundmachung folgenden Tag in Kraft. Gleichzeitig treten die §§ 2 bis 5 und 8 samt Überschriften, Bezeichnung und Überschrift des 2. Teils, der 3. bis 7. Teil, Bezeichnung und Überschrift des 8. Teils, die §§ 29, 30, 32 und 34 samt Überschriften und die Anhänge I bis V in der Fassung vor dem genannten Bundesgesetz sowie die Verordnung über die Richtlinien für die Tätigkeit der nationalen Energieeffizienz-Monitoringstelle (Energieeffzienz-Richtlinienverordnung), BGBl. II Nr. 394/2015, in der Fassung der Verordnung BGBl. II Nr. 172/2016 und der Kundmachung BGBl. II Nr. 83/2019, außer Kraft.
 - 2. § 59 Abs. 1 in der Fassung des genannten Bundesgesetzes tritt 14 Monate nach dem auf die Kundmachung folgenden Tag in Kraft.
 - 3. § 74 Abs. 1 und 2, § 75 und § 76 Abs. 1 in der Fassung des genannten Bundesgesetzes treten mit Ablauf des 31. Dezember 2026 außer Kraft
+(2) § 36, § 37 Z 33 bis 36, § 50 Abs. 1 Z 6, § 60 Abs. 5 und 6, § 69 Abs. 2 und 4, § 72a samt Überschrift, § 74 Abs. 1 und § 76 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2024 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 68 Abs. 4 Z 3 lit. f tritt mit 15. Mai 2025 in Kraft.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40253298","since":"2023-06-15","amended_by":"BGBl. I Nr. 59/2023"} -->
