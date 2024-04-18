@@ -60,7 +60,7 @@ gewährt,
 werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40258565","since":"2024-01-01","amended_by":"BGBl. I Nr. 168/2023"} -->
+<!-- {"label":"§ 6","id":"NOR40261068","since":"2024-04-18","amended_by":"BGBl. I Nr. 31/2024"} -->
 
 **Nationale Mittel**
 § 6. (1) Für den Einsatz nationaler Mittel gelten die in den folgenden Absätzen getroffenen Regelungen.
@@ -108,7 +108,7 @@ Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch gen
 - 2. für Zwecke der Ausweitung und Dekarbonisierung von Fernwärme- und Fernkältesystemen gemäß § 24 Abs. 1 Z 1a Förderungen zusagen und Aufträge erteilen, die in den Jahren 2021 bis 2030 jährlich einem Barwert von jeweils maximal 30 Millionen Euro zuzüglich eines Barwertes in Höhe von insgesamt 316,9 Millionen Euro für den Zeitraum 2023 bis 2027 entsprechen, wobei in den Jahren 2022 bis 2024 der jährliche Barwert jedenfalls 15 Millionen Euro beträgt; nicht ausgeschöpfte Zusagerahmen eines Jahres können auch in die Folgejahre übertragen werden;
 - 3. für Zwecke der Transformation der Industrie (§ 23 Abs. 4) Förderungen zusagen und Aufträge erteilen, die in den Jahren 2023 bis 2030 insgesamt einem Barwert von insgesamt maximal 2 975 Millionen Euro entsprechen.
 (2g) Die Bundesministerin für Landwirtschaft, Regionen und Tourismus kann auf Grund von Hochwasserschäden im Mai und Juni des Jahres 2013 in den Jahren 2013 bis 2015 zusätzlich zu Abs. 2, 2a und 2b im Rahmen einer Sondertranche für Zwecke der Siedlungswasserwirtschaft (§§16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt einem Barwert von maximal 20 Millionen Euro entspricht.
-(2h) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann für Zwecke der Kreislaufwirtschaft Förderungen zusagen und Aufträge erteilen, die im Jahr 2024 einem Barwert von maximal 83 Millionen Euro, im Jahr 2025 einem Barwert von maximal 78 Millionen Euro sowie in den Jahren 2026 und 2027 einem jährlichen maximalen Barwert von 51 Millionen Euro entsprechen. Nicht zugesagte oder durch Auftragserteilungen gebundene oder nicht in Anspruch genommene Mittel eines Jahres können auch in Folgejahren zugesagt oder eingesetzt werden.
+(2h) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann für Zwecke der Kreislaufwirtschaft Förderungen zusagen und Aufträge erteilen, die im Jahr 2024 einem Barwert von maximal 133 Millionen Euro, im Jahr 2025 einem Barwert von maximal 78 Millionen Euro sowie in den Jahren 2026 und 2027 einem jährlichen maximalen Barwert von 51 Millionen Euro entsprechen. Nicht zugesagte oder durch Auftragserteilungen gebundene oder nicht in Anspruch genommene Mittel eines Jahres können auch in Folgejahren zugesagt oder eingesetzt werden.
 (2i) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann für Zwecke des Flächenrecyclings Förderungen zusagen und Aufträge erteilen, wobei in den Jahren 2026 und 2027 der jährliche Barwert jedenfalls 2 Millionen Euro beträgt. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Förderungsmittel können neuerlich zugesagt oder vergeben werden. Nicht zugesagte oder durch Auftragserteilungen gebundene oder nicht in Anspruch genommene Mittel eines Jahres können auch in Folgejahren zugesagt oder eingesetzt werden.
 (3) Der Aufwand für folgende Aufträge gemäß § 12 Abs. 8 ist ganz oder teilweise aus Mitteln gemäß Abs. 1 zu tragen:
 - 1. Aufträge nach § 17 Abs. 1 Z 6 und § 21 unter Einrechnung in den Zusagerahmen gemäß § 6 Abs. 2 und 2a;
@@ -397,7 +397,7 @@ Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation u
 (4) Im Rahmen der Förderung der Transformation der Industrie unterstützt die Umweltförderung im Inland die größtmögliche Reduktion von Treibhausgasemissionen aus der Verbrennung von fossilen Energieträgern oder unmittelbar aus industriellen Produktionsprozessen, um so zur Dekarbonisierung dieser Wirtschaftsbereiche bis 2040 sowie zur Aufrechterhaltung und Stärkung des Industrie- und Wirtschaftsstandortes Österreich beizutragen. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat auf Basis erster Erkenntnisse aus einer Pilotphase (2023 bis 2025) beginnend ab 2026 die Wirkungsweisen und die Kosteneffektivität der Förderungen, insbesondere im Hinblick auf die Zielsetzungen dieses Bundesgesetzes, zu evaluieren.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40257509","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 24","id":"NOR40261069","since":"2024-04-18","amended_by":"BGBl. I Nr. 31/2024"} -->
 
 **Förderungsgegenstand**
 § 24. (1) Es können gefördert werden
@@ -417,9 +417,9 @@ Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation u
   - b) Beratungsleistungen, die entweder im Zusammenhang mit den in Z 1 bis 5 genannten Maßnahmen notwendig sind oder die im Zusammenhang mit diesen Maßnahmen stehen und im Rahmen von regionalen Programmen abgewickelt werden, sowie Leistungen von Dienstleistern zur energetischen Optimierung,
 und
 - 8. laufende Kosten
-  - a) im Zusammenhang mit öko-innovativen Investitionen gemäß Z 1, sofern die Gesamtheit der Kosten der Investition und des Betriebs nicht durch entsprechende Einnahmen erwirtschaftet werden kann, wobei für die Förderung lediglich erhöhte laufende Kosten maximal bis zu einem Zeitraum von zehn Jahren berücksichtigt werden können, oder
+  - a) im Zusammenhang mit Investitionen gemäß Z 1, wobei für die Förderung lediglich erhöhte laufende Kosten maximal bis zu einem Zeitraum von zehn Jahren berücksichtigt werden können, oder
   - b) im Zusammenhang mit Investitionen gemäß Z 1 lit. d, sofern die Gesamtheit der Kosten der Investition und des Betriebs nicht durch entsprechende Einnahmen erwirtschaftet werden kann, wobei für die Förderung lediglich erhöhte laufende Kosten maximal bis zu einem Zeitraum von fünf Jahren berücksichtigt werden können.
-(2) Für die Zwecke der Transformation der Industrie können Kosten von Maßnahmen bei stationären Anlagen zur größtmöglichen Reduktion von Treibhausgasemissionen aus der direkten Verbrennung von fossilen Energieträgern oder unmittelbar aus industriellen Produktionsprozessen gemäß Abs. 1 Z 1 und Abs. 1 Z 8 lit. a gefördert werden.
+(2) Für die Zwecke der Transformation der Industrie können Kosten von Maßnahmen bei stationären Anlagen zur größtmöglichen Reduktion von Treibhausgasemissionen aus der Verbrennung von fossilen Energieträgern oder unmittelbar aus industriellen Produktionsprozessen gemäß Abs. 1 Z 1 und Abs. 1 Z 8 lit. a gefördert werden.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40252083","since":"2024-01-01","amended_by":"BGBl. I Nr. 34/2023"} -->
@@ -932,7 +932,7 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1a Z 1 zuzuschlagen sind.
 (2) Die in diesem Bundesgesetz verwendeten Funktionsbezeichnungen sind geschlechtsneutral zu verstehen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40257514","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 53","id":"NOR40261327","since":"2024-04-18","amended_by":"BGBl. I Nr. 31/2024"} -->
 
 **Inkrafttreten**
 § 53. (1) Dieses Bundesgesetz tritt mit 1. April 1993 in Kraft.
@@ -968,6 +968,8 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1a Z 1 zuzuschlagen sind.
 (28) § 6 Abs. 2f Z 2, § 6a, § 25 Abs. 1 Z 4 sowie der Anhang in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (29) Der Schlusssatz des § 25 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2023 außer Kraft.
 (30) Der Titel, § 1 Z 2, 4, 5 und 6, § 5 Z 1 lit. b, § 6 Abs. 1a Z 6 und 7, Abs. 1b Z 6 und 7, Abs. 2f Z 1a bis 1c sowie Abs. 2h und 2i, § 6a Z 1 und der letzte Satz, § 7 Z 3, 5 und 6, § 23 Abs. 1 Z 1 und 2 und der letzte Satz sowie Abs. 4, § 24 Abs. 1 Z 3, 5 und 7 lit. b, § 27, die Überschrift des 4. Abschnitts, § 34 Abs. 2, der 5c. Abschnitt sowie § 49 Z 1 in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, treten mit 1. Jänner 2024 in Kraft. Gleichzeitig treten § 24 Abs. 1 Z 4 sowie die §§ 29a und 30a samt Überschriften außer Kraft.
+(31) § 1 Z 4, § 5 Z 1, § 29, § 30 Z 1 und 3 bis 5, § 31 Z 3, § 32, § 33a und § 34 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2024 treten mit 1. Jänner 2025 in Kraft. Zugleich treten § 31 Z 1 und § 33 zweiter Satz in der zu diesem Zeitpunkt geltenden Fassung außer Kraft.
+(31) § 6 Abs. 2h und § 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40252082","since":"2023-04-21","amended_by":"BGBl. I Nr. 34/2023"} -->
