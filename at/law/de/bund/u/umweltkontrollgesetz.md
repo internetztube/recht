@@ -256,7 +256,7 @@ zu nominieren sind.
 betraut.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40257524","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 21","id":"NOR40261217","since":"2024-04-18","amended_by":"BGBl. I Nr. 30/2024"} -->
 
 **Inkrafttreten**
 § 21. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1999 in Kraft.
@@ -266,3 +266,4 @@ betraut.
 (5) § 11 Abs. 2 erster Satz in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Jänner 2013 in Kraft.
 (6) § 6 Abs. 1 lit. a in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (7) § 11 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, tritt mit 1. Jänner 2024 in Kraft.
+(8) § 6 Abs. 2 Z 22 und 23 und § 11 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2024 treten mit 1. Jänner 2025 in Kraft.
