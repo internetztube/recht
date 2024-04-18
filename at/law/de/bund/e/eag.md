@@ -736,7 +736,7 @@ verlängert werden, wenn der Bieter glaubhaft darlegt, dass die Ursachen für di
 (6) Die für Förderungen nach dieser Bestimmung aufzubringenden finanziellen Mittel haben auf die jährlichen Ausschreibungs- bzw. Vergabevolumen keinen Einfluss.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40259283","since":"2024-01-01","amended_by":"BGBl. I Nr. 198/2023"} -->
+<!-- {"label":"§ 55","id":"NOR40261137","since":"2024-04-18","amended_by":"BGBl. I Nr. 27/2024"} -->
 
 **2. Hauptstück**
 **Investitionszuschüsse für die Neuerrichtung, Revitalisierung und Erweiterung von Anlagen**
@@ -750,7 +750,7 @@ verlängert werden, wenn der Bieter glaubhaft darlegt, dass die Ursachen für di
 (7) Der Investitionszuschuss ist mit der Inbetriebnahme der Anlage und der erfolgten Prüfung der entsprechenden Endabrechnungsunterlagen über die Investitionshöhe durch die EAGFörderabwicklungsstelle auszubezahlen. Vor Auszahlung sind der EAGFörderabwicklungsstelle die Inbetriebnahme und die Registrierung in der Herkunftsnachweisdatenbank gemäß § 81 nachzuweisen. Akontierungszahlungen sind bei Vorliegen von Sicherstellungen (z. B. Bankgarantien) zulässig.
 (8) Wird die Anlage nicht innerhalb der in den §§ 56 Abs. 14, 56a Abs. 7, 57 Abs. 8 und 57a Abs. 8 jeweils vorgesehenen Frist in Betrieb genommen, gilt der Antrag auf Investitionszuschuss als zurückgezogen und der Fördervertrag als aufgelöst. Die dadurch freiwerdenden Fördermittel sind dem nachfolgenden Fördercall entsprechend zuzuschlagen. Die Frist kann von der EAGFörderabwicklungsstelle, sofern nicht anders bestimmt, einmal um bis zu sechs Monate verlängert werden, wenn der Fördernehmer glaubhaft darlegt, dass die Ursachen für die nicht-fristgerechte Inbetriebnahme nicht in seinem Einflussbereich liegen.
 (9) Bei der Gewährung des Investitionszuschusses ist sicherzustellen, dass die unionsrechtlichen Beihilfebestimmungen eingehalten werden. Wird für die zu fördernde Maßnahme eine Betriebsförderung nach dem 1. Hauptstück gewährt, ist die Gewährung eines Investitionszuschusses ausgeschlossen. Ob und welche sonstigen Förderungen aus öffentlichen Mitteln einschließlich EUMitteln den Bezug eines Investitionszuschusses ausschließen, ist durch Verordnung gemäß § 58 zu bestimmen.
-(10) Sofern für die zu fördernde Maßnahme der ermäßigte Umsatzsteuersatz gemäß § 28 Abs. 62 des Umsatzsteuergesetzes 1994 (UStG 1994), BGBl. Nr. 663/1994, anzuwenden ist bzw. angewandt wurde, ist die Gewährung eines Investitionszuschusses ausgeschlossen.
+(10) Sofern für die zu fördernde Maßnahme der ermäßigte Umsatzsteuersatz gemäß § 28 Abs. 62 des Umsatzsteuergesetzes 1994 (UStG 1994), BGBl. Nr. 663/1994, anzuwenden ist bzw. angewandt wurde, ist die Gewährung eines Investitionszuschusses ausgeschlossen. Dies gilt nicht, sofern der Förderwerber zum Zeitpunkt der Antragstellung ein Mitglied der Kammern der gewerblichen Wirtschaft ist, einer Pflichtversicherung gemäß dem Gewerblichen Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978, oder dem Freiberuflichen-Sozialversicherungsgesetz (FSVG), BGBl. Nr. 624/1978 unterliegt oder von der Pflichtversicherung gemäß § 5 GSVG ausgenommen ist und nicht vollständig vom Vorsteuerabzug gemäß § 12 Abs. 3 UStG 1994 ausgeschlossen ist, oder dem Bauern-Sozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978, unterliegt und seine Umsätze nicht gemäß § 22 UStG 1994, sondern nach den allgemeinen Vorschriften des UStG 1994 versteuert.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40259284","since":"2024-01-01","amended_by":"BGBl. I Nr. 198/2023"} -->
@@ -1494,7 +1494,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 10 000 Euro zu
 - 5. im Übrigen die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40259300","since":"2024-01-01","amended_by":"BGBl. I Nr. 198/2023"} -->
+<!-- {"label":"§ 103","id":"NOR40261138","since":"2024-04-18","amended_by":"BGBl. I Nr. 27/2024"} -->
 
 **Inkrafttreten**
 § 103. (1) (Verfassungsbestimmung) Die Bestimmungen dieses Bundesgesetzes treten, soweit nicht anderes bestimmt wird, mit dem der Kundmachung folgenden Tag in Kraft.
@@ -1511,6 +1511,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 10 000 Euro zu
 - 3. § 72 Abs. 1, 2 und 6 sowie § 72a Abs. 2 in der Fassung des Art. 1 Z 17, 19, 23 und 26 des Bundesgesetzes BGBl. I Nr. 198/2023 treten mit 1. Jänner 2024 in Kraft und mit Ablauf des 31. Dezember 2025 außer Kraft.
 - 4. § 72 Abs. 3, 4 und 5 in der Fassung des Art. 1 Z 21 des Bundesgesetzes BGBl. I Nr. 198/2023 treten mit 1. Jänner 2024 in Kraft.
 - 5. § 72 Abs. 1, 2, 5 und 6 sowie § 72a Abs. 1 und 2 in der Fassung des Art. 1 Z 18, 20, 22, 24, 25 und 27 des Bundesgesetzes BGBl. I Nr. 198/2023 treten mit 1. Jänner 2026 in Kraft.
+(10) § 55 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (_________________
 Anm. 1: gemäß BGBl. I Nr. 13/2022 ist der Zeitpunkt der 1.1.2022)
 
