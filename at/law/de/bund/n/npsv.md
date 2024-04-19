@@ -22,12 +22,13 @@ language_status: "official"
 (3) Anlage III enthält zur Veranschaulichung Beispiele chemischer Strukturformeln in Bezug auf die in der Anlage II erfassten Substanzen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40251722","since":"2023-03-23","amended_by":"BGBl. II Nr. 73/2023"} -->
+<!-- {"label":"§ 2","id":"NOR40261440","since":"2024-04-19","amended_by":"BGBl. II Nr. 106/2024"} -->
 
 § 2. (1) Diese Verordnung tritt mit 1. Jänner 2012 in Kraft.
 (2) § 1 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 286/2016 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (3) Die Anlage I in der Fassung der Verordnung BGBl. II Nr. 168/2019 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (4) Die Anlagen II und III in der Fassung der Verordnung BGBl. II Nr. 73/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(5) Die Anlagen II und III in der Fassung der Verordnung BGBl. II Nr. 106/2024 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40215405","since":"2019-06-27","amended_by":"BGBl. II Nr. 168/2019"} -->
@@ -43,13 +44,13 @@ language_status: "official"
 | Salvinorin A | (2S,4aR,6aR,7R,9S,10aS,10bR)-Methyl-9-Acetoxy-2-(Furan-3-yl)-6a,10b-Dimethyl-4,10-Dioxo-Dodecahydro-1H-Benzo[f]-Isochromen-7-Carboxylat |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40251723","since":"2023-03-23","amended_by":"BGBl. II Nr. 73/2023"} -->
+<!-- {"label":"Anl. 2","id":"NOR40261441","since":"2024-04-19","amended_by":"BGBl. II Nr. 106/2024"} -->
 
 **Anlage II**
 (Anm.: Anlage II als PDF dokumentiert)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40251724","since":"2023-03-23","amended_by":"BGBl. II Nr. 73/2023"} -->
+<!-- {"label":"Anl. 3","id":"NOR40261442","since":"2024-04-19","amended_by":"BGBl. II Nr. 106/2024"} -->
 
 **Anlage III**
 **Strukturformeln – Beispiele zu Anlage II**
