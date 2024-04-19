@@ -92,7 +92,7 @@ zu verwenden.
 (6) Wird die Zuwiderhandlung gegen die Bestimmungen des § 8 Abs. 1 und 2 jedoch durch eine Person begangen, die dem Heeresdisziplinarrecht unterliegt, findet Abs. 1 keine Anwendung; über eine solche Person ist jedoch, unbeschadet der strafgesetzlichen Verantwortlichkeit, ein Disziplinarverfahren gemäß den Bestimmungen des Heeresdisziplinargesetzes 2002, BGBl. I Nr. 167 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2006 durchzuführen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40260999","since":"2024-01-01","amended_by":"BGBl. I Nr. 39/2024"} -->
+<!-- {"label":"§ 10","id":"NOR40261001","since":"2024-04-19","amended_by":"BGBl. I Nr. 39/2024"} -->
 
 **Abgaben- und Gebührenbefreiung**
 § 10. (1) Das Österreichische Rote Kreuz und seine Zweigvereine gemäß § 1 Abs 1 gelten abgabenrechtlich als Körperschaften des öffentlichen Rechts.
@@ -128,13 +128,14 @@ Das Einholen von Meldeauskünften durch den Suchdienst des Österreichischen Rot
 - 6. die Zuwendung des vorangegangenen Kalenderjahres gemäß § 3 Abs. 1 zurückzuzahlen, sofern die Berichtslegung und Abrechnung nicht fristgerecht oder nicht vollständig erfolgt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40231539","since":"2021-03-26","amended_by":"BGBl. I Nr. 55/2021"} -->
+<!-- {"label":"§ 11","id":"NOR40261000","since":"2024-04-19","amended_by":"BGBl. I Nr. 39/2024"} -->
 
 **Inkrafttreten**
 § 11. (1) Dieses Bundesgesetz tritt mit 1. Februar 2008 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz vom 27. Juni 1962 über den Schutz des Zeichens und den Namen des Roten Kreuzes (Rotkreuzschutzgesetz), BGBl. Nr. 196/1962, außer Kraft.
 (3) § 2 Abs. 4 in der Fassung BGBl. I Nr. 37/2018 tritt mit 25. Mai 2018 in Kraft.
 (4) Die §§ 10a bis 10c samt Überschriften und Einträgen im Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2021 treten rückwirkend mit 1. Jänner 2020 in Kraft. Die Zuwendung für das Jahr 2020 ist dem Österreichischen Roten Kreuz vom Bundesminister für Inneres ohne unnötigen Aufschub in voller Höhe anzuweisen. § 10b Abs. 3 ist auf das Jahr 2020 mit der Maßgabe anzuwenden, dass der zahlenmäßige Nachweis und der Bericht über die gesetzmäßige Verwendung der Zuwendung bis zum 31. August 2021 zu erfolgen hat.
+(5) § 10 Abs. 1 samt Überschrift und Eintrag im Inhaltsverzeichnis tritt mit 1. Jänner 2024 in Kraft.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40231540","since":"2021-03-26","amended_by":"BGBl. I Nr. 55/2021"} -->
