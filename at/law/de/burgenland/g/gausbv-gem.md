@@ -29,15 +29,16 @@ Diese Verordnung regelt die Grundausbildung für die Gemeindebediensteten der En
 Mit der Grundausbildung sollen den Gemeindebediensteten nicht nur im Bereich des Fachwissens, sondern auch im Bereich des Methoden-, Handlungs- und Organisationswissens jene Kenntnisse und Fähigkeiten vermittelt werden, die für den vorgesehenen Aufgabenbereich erforderlich und geeignet sind, die Qualität der Aufgabenerfüllung sicherzustellen. Die Entwicklung der Gemeindebediensteten soll durch die Grundausbildung unterstützt und die persönliche Arbeitszufriedenheit gefördert werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40023633","since":"2021-06-09","amended_by":"LGBl. Nr. 33/2021"} -->
+<!-- {"label":"§ 3","id":"LBG40026343","since":"2024-04-20","amended_by":"LGBl. Nr. 21/2024"} -->
 
 **§ 3**
 **Aufbau der Grundausbildung**
 (1) Die Grundausbildung erfolgt durch praktische Verwendung (Schulung am Arbeitsplatz), durch Selbststudium sowie durch einen Ausbildungslehrgang (Präsenzunterricht und/oder E-Learning).
 (2) Die praktische Verwendung hat beim Gemeindeamt oder - in Städten mit eigenem Statut - beim Magistrat, bei einer nachgeordneten Dienststelle der Gemeinde oder bei Einrichtungen im Sinne des § 30 Abs. 1 Bgld. GemBG 2014 zu erfolgen und mindestens ein Jahr - für Gemeindebedienstete der Entlohnungsgruppen gv3, gv4, c und d mindestens sechs Monate - zu dauern.
+(3) Bei Vorliegen besonders berücksichtigungswürdiger Umstände kann die praktische Verwendung teilweise nachgesehen werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40023634","since":"2021-06-09","amended_by":"LGBl. Nr. 33/2021"} -->
+<!-- {"label":"§ 4","id":"LBG40026344","since":"2024-04-20","amended_by":"LGBl. Nr. 21/2024"} -->
 
 **2. Abschnitt**
 **Ausbildungslehrgang**
@@ -46,7 +47,7 @@ Mit der Grundausbildung sollen den Gemeindebediensteten nicht nur im Bereich des
 (1) Für den Ausbildungslehrgang sind die in der Anlage angeführten Gegenstände vorzusehen, die in getrennten Modulen in der Dauer von jeweils höchstens drei Tagen von den Gemeindebediensteten der jeweiligen Verwendungen gemeinsam zu absolvieren sind.
 (2) Im Rahmen der Grundausbildung für die Entlohnungsgruppen gv1, gv2, a und b sind die Module 1 bis 14 und im Rahmen der Grundausbildung für die Entlohnungsgruppen gv3, gv4, c und d sind die Module 1 bis 12 verpflichtend im dafür vorgesehenen Ausmaß zu absolvieren.
 (3) Die Module sollen zeitlich so angeboten werden, dass deren Absolvierung in einem Zeitraum von höchstens einem Jahr möglich ist. Dabei können die Module 1 und 6, 2 bis 4, 7 bis 9, 10 bis 12 sowie 13 und 14 auch zusammengefasst innerhalb von zwei Wochen (Modulblock) absolviert werden.
-(4) Der Abschluss der praktischen Verwendung gemäß § 3 Abs. 2 ist Voraussetzung für die Absolvierung der Module 1 bis 9.
+(4) Der Abschluss der praktischen Verwendung gemäß § 3 Abs. 2 ist, sofern diese nicht nach § 3 Abs. 3 teilweise nachgesehen wurde, Voraussetzung für die Absolvierung der Module 1 bis 9.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG40023635","since":"2021-06-09","amended_by":"LGBl. Nr. 33/2021"} -->
@@ -156,7 +157,7 @@ Bezug zu nehmen.
 (3) Werden Gemeindebedienstete, die eine Grundausbildung bereits vor dem Inkrafttreten dieser Verordnung erfolgreich abgeschlossen haben (§ 154 Abs. 1 Bgld. GemBG 2014), in die nächsthöhere Entlohnungsgruppe überstellt, entscheidet die oder der Vorsitzende der Prüfungskommission über die Anrechnung der bereits erfolgreich abgelegten Dienstprüfung oder von Teilen dieser Prüfung auf die nach dieser Verordnung abzulegende Prüfung. Bei dieser Entscheidung sind die Grundsätze der Abs. 1 und 2 und des § 13 Abs. 1 zu beachten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40023641","since":"2021-06-09","amended_by":"LGBl. Nr. 33/2021"} -->
+<!-- {"label":"§ 15","id":"LBG40026345","since":"2024-04-20","amended_by":"LGBl. Nr. 21/2024"} -->
 
 **5. Abschnitt**
 **Schlussbestimmungen**
@@ -167,6 +168,7 @@ Bezug zu nehmen.
 (3) § 3 Abs. 2, § 4 Abs. 1, § 6 Abs. 2 und § 13 Abs. 2 Z 4 in der Fassung der Verordnung LGBl. Nr. 86/2018 treten mit 1. Jänner 2019 in Kraft.
 (4) § 3 Abs. 1, § 4 Abs. 1 und 3, § 5 Abs. 1, § 6 Abs. 2, § 7 Abs. 1, § 8 Abs. 1 sowie §§ 10 und 11 in der Fassung der Verordnung LGBl. Nr. 33/2021 treten mit 1. Juni 2021 in Kraft.
 (5) Inhalte von Grundausbildungen, die vor dem 1. Juni 2021 begonnen wurden, sind im Sinne der §§ 13 und 14 anzurechnen. Die Grundausbildung ist nach den ab dem 1. Juni 2021 geltenden Bestimmungen abzuschließen.
+(6) § 3 Abs. 3 sowie § 4 Abs. 4 in der Fassung der Verordnung LGBl. Nr. 21/2024 treten mit der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40018158","since":"2016-09-01"} -->
