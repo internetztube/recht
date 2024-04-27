@@ -194,7 +194,7 @@ Die Haftung des Auftraggebers wird zum Zeitpunkt des Zugangs der schriftlichen I
 (5) Das Verwenden von personenbezogenen Daten ist nur zulässig, soweit dies die Erfüllung der sich aus diesem Bundesgesetz ergebenden Aufgaben zwingend erfordert.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40245408","since":"2022-07-20","amended_by":"BGBl. I Nr. 111/2022"} -->
+<!-- {"label":"§ 12","id":"NOR40261504","since":"2024-04-27","amended_by":"BGBl. I Nr. 45/2024"} -->
 
 **Erhebungen des Amtes für Betrugsbekämpfung**
 § 12. (1) Das Amt für Betrugsbekämpfung ist berechtigt, das Bereithalten der Unterlagen nach den §§ 21, 21a und 22 zu überwachen sowie in Bezug auf Arbeitnehmer mit gewöhnlichem Arbeitsort außerhalb Österreichs, die nicht dem ASVG unterliegen, die zur Kontrolle des unter Beachtung der jeweiligen Einstufungskriterien zustehenden Entgelts (Lohnkontrolle) im Sinne des § 29 erforderlichen Erhebungen durchzuführen. Die Organe des Amtes für Betrugsbekämpfung sind berechtigt,
@@ -203,16 +203,18 @@ Die Haftung des Auftraggebers wird zum Zeitpunkt des Zugangs der schriftlichen I
 - 3. in die zur Erhebung erforderlichen Unterlagen (§§ 21, 21a und 22) Einsicht zu nehmen, Ablichtungen dieser Unterlagen anzufertigen und – soweit kein Einsatz mobiler Arbeitnehmer im Sinne der Richtlinie (EU) 2020/1057 oder von Anhang 31 Teil A Abschnitt 2 des Abkommens mit dem Vereinigten Königreich Großbritannien und Nordirland vorliegt – die Übermittlung dieser Unterlagen zu fordern, wobei die Unterlagen bis zum Ablauf des der Aufforderung zweitfolgenden Werktages abzusenden sind. Erfolgt bei innerhalb eines Arbeitstages wechselnden Arbeits(Einsatz)orten die Kontrolle nicht am ersten Arbeits(Einsatz)ort, sind die Unterlagen dem Amt für Betrugsbekämpfung nachweislich zu übermitteln, wobei die Unterlagen bis zum Ablauf des der Aufforderung zweitfolgenden Werktages abzusenden sind. Für die Übermittlung gebührt kein Ersatz der Aufwendungen,
 - 4. die Übermittlung von im § 22 aufgezählten Lohnunterlagen auch bis zu einem Monat nach der Beendigung der Entsendung oder Überlassung zu verlangen. Diese Unterlagen sind vom Arbeitgeber oder Überlasser binnen 14 Tagen ab dem Zugang des Verlangens beim Arbeitgeber zu übermitteln,
 - 5. im Falle der Entsendung mobiler Arbeitnehmer im Sinne der Richtlinie (EU) 2020/1057 nach Österreich die Übermittlung folgender Unterlagen nach der Beendigung der Entsendung über die mit dem Binnenmarkt-Informationssystem (IMI) nach der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Verordnung (EU) 2020/1055, ABl. Nr. L 249 vom 31.07.2020 S. 17, und die Richtlinie (EU) 2020/1057, verbundene öffentliche Schnittstelle zu verlangen:
-  - a) die in § 21a Abs. 2 aufgezählten Unterlagen,
-  - b) den Arbeitsvertrag oder gleichwertige Unterlagen im Sinne des Art. 3 der Richtlinie 91/533/EWG über die Pflicht des Arbeitgebers zur Unterrichtung des Arbeitnehmers über die für seinen Arbeitsvertrag oder sein Arbeitsverhältnis geltenden Bedingungen, ABl. Nr. L 288 vom 18.10.1991 S. 32, sowie – für den Kalendermonat oder die Kalendermonate der Entsendung – Lohnzettel, Lohnzahlungsnachweise oder Banküberweisungsbelege, Unterlagen betreffend die Lohneinstufung und Arbeitszeitaufzeichnungen.
+  - a) die in § 21a Abs. 2 aufgezählten Unterlagen (Fahrtenschreiberaufzeichnungen und Frachtbriefe),
+  - b) den Arbeitsvertrag oder gleichwertige Unterlagen im Sinne des Art. 3 der Richtlinie 91/533/EWG über die Pflicht des Arbeitgebers zur Unterrichtung des Arbeitnehmers über die für seinen Arbeitsvertrag oder sein Arbeitsverhältnis geltenden Bedingungen, ABl. Nr. L 288 vom 18.10.1991 S. 32, sowie – für den Kalendermonat oder die Kalendermonate der Entsendung – Lohnzettel (Gehaltsabrechnungen), Lohnzahlungsnachweise oder Banküberweisungsbelege (Zahlungsnachweis), Unterlagen betreffend die Lohneinstufung und Arbeitszeitaufzeichnungen (Zeiterfassungsbogen).
 Diese Unterlagen sind vom Verkehrsunternehmer binnen acht Wochen nach dem Tag der Aufforderung über die mit dem Binnenmarkt-Informationssystem (IMI) verbundene öffentliche Schnittstelle zu übermitteln.
 - 6. im Falle der Entsendung mobiler Arbeitnehmer im Sinne des Abkommens mit dem Vereinigten Königreich Großbritannien und Nordirland nach Österreich die Übermittlung folgender Unterlagen nach der Beendigung der Entsendung über die mit dem Binnenmarkt-Informationssystem (IMI) verbundene öffentliche Schnittstelle zu verlangen:
-  - a) die in § 21a Abs. 2 aufgezählten Unterlagen,
-  - b) den Arbeitsvertrag oder ein gleichwertiges Dokument, sowie – für den Kalendermonat oder die Kalendermonate der Entsendung – Lohnzettel, Lohnzahlungsnachweise oder Banküberweisungsbelege, Unterlagen betreffend die Lohneinstufung und Arbeitszeitaufzeichnungen.
+  - a) die in § 21a Abs. 2 aufgezählten Unterlagen (Fahrtenschreiberaufzeichnungen und Frachtbriefe),
+  - b) den Arbeitsvertrag oder ein gleichwertiges Dokument, sowie – für den Kalendermonat oder die Kalendermonate der Entsendung – Lohnzettel (Gehaltsabrechnungen), Lohnzahlungsnachweise oder Banküberweisungsbelege (Zahlungsnachweis), Unterlagen betreffend die Lohneinstufung und Arbeitszeitaufzeichnungen (Zeiterfassungsbogen).
 Diese Unterlagen sind vom Verkehrsunternehmer binnen acht Wochen nach dem Tag der Aufforderung über die mit dem Binnenmarkt-Informationssystem (IMI) verbundene öffentliche Schnittstelle zu übermitteln.
 - 7. Einsicht in die Datenbank im Kompetenzzentrum LSDB zu nehmen;
 - 8. Einsicht in die Datenbank des Dachverbandes der Sozialversicherungsträger zu nehmen, die der Speicherung der im Zusammenhang mit der Ausstellung eines PD A1 nach den Verordnungen (EG) Nr. 883/2004 und Nr. 987/2009 übermittelten Informationen dient.
 - 9. Einsicht in die Entsendemeldungen nach § 19a zu nehmen.
+(1a) Werden entgegen § 21a Abs. 2 Unterlagen nicht bereitgehalten oder nicht in elektronischer Form zugänglich gemacht, darf das Amt für Betrugsbekämpfung vom Verkehrsunternehmer die Übermittlung der nach § 21a Abs. 2 fehlenden Unterlagen abseits der mit dem Binnenmarkt-Informationssystem (IMI) verbundenen öffentlichen Schnittstelle verlangen. Die Aufforderung zur Übermittlung kann auch nach § 41 Abs. 1a zugestellt werden. Die Unterlagen sind vom Verkehrsunternehmer binnen einer Woche nach dem Tag der Aufforderung in Papierform oder elektronischer Form zu übermitteln. Eine elektronische Form hat mit einem Format zu erfolgen, das für die Übermittlung der mit dem Binnenmarkt-Informationssystem (IMI) verbundenen öffentlichen Schnittstelle erforderlich wäre. Im Falle einer nach diesem Absatz ergangenen Aufforderung findet für die von der Aufforderung umfassten Unterlagen Abs. 1 Z 5 lit. a und Abs. 1 Z 6 lit. a keine Anwendung.
+(1b) Wird bei einer Entsendung entgegen § 21a Abs. 1 die Meldung nach § 19a nicht bereitgehalten oder nicht in elektronischer Form zugänglich gemacht, darf – unbeschadet des Abs. 1a – das Amt für Betrugsbekämpfung vom Verkehrsunternehmer die Übermittlung der in Abs. 1 Z 5 lit. b oder Abs. 1 Z 6 lit. b aufgezählten Unterlagen auch abseits der mit dem Binnenmarkt-Informationssystem (IMI) verbundenen öffentlichen Schnittstelle verlangen. Die Aufforderung zur Übermittlung kann auch nach § 41 Abs. 1a zugestellt werden. Die Unterlagen sind vom Verkehrsunternehmer binnen acht Wochen nach dem Tag der Aufforderung in Papierform oder elektronischer Form zu übermitteln. Eine elektronische Form hat mit einem Format zu erfolgen, das für die Übermittlung der mit dem Binnenmarkt-Informationssystem (IMI) verbundenen öffentlichen Schnittstelle erforderlich wäre. Abs. 1 Z 5 und 6 bleibt unberührt, jedoch ersetzt eine Aufforderung nach Abs. 1 Z 5 lit. b oder Abs. 1 Z 6 lit. b eine Aufforderung nach diesem Absatz.
 (2) Das Amt für Betrugsbekämpfung hat die Ergebnisse der Erhebungen in Bezug auf die Lohnkontrolle dem Kompetenzzentrum LSDB zu übermitteln und auf Ersuchen des Kompetenzzentrums LSDB konkret zu bezeichnende weitere Erhebungen zu übermittelten Erhebungsergebnissen oder Erhebungen auf Grund von begründeten Mitteilungen durch Dritte durchzuführen.
 
 ## § 13
@@ -291,11 +293,11 @@ notwendig sind. Die gegenseitige Amtshilfe und Zusammenarbeit schließt die Zust
 (6) Ein Ersatz für den aus der gegenseitigen Amtshilfe und Zusammenarbeit entstehenden Aufwand darf von anderen EU-Mitgliedstaaten oder EWR-Staaten nicht gefordert werden.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40245417","since":"2022-02-02","amended_by":"BGBl. I Nr. 111/2022"} -->
+<!-- {"label":"§ 17a","id":"NOR40261505","since":"2024-04-27","amended_by":"BGBl. I Nr. 45/2024"} -->
 
 **Zusammenarbeit mit Behörden anderer EU-Mitgliedstaaten und gegenseitige Amtshilfe im Straßenverkehr nach der Richtlinie (EU) 2020/1057**
 § 17a. (1) Das Amt für Betrugsbekämpfung hat mit den zuständigen Behörden und Stellen anderer EUMitgliedstaaten bei den Aufgaben gemäß Art. 1 Abs. 11 lit. c und Unterabs. 2 und 3 der Richtlinie (EU) 2020/1057 zusammenzuarbeiten. Diese Zusammenarbeit umfasst im Wege der Amtshilfe die Bereitstellung von Unterlagen und das Ersuchen um entsprechende Bereitstellung nach Art. 1 Abs. 11 lit. c und Unterabs. 2 und 3 der Richtlinie (EU) 2020/1057.
-(2) Im Falle eines von einer zuständigen Behörde oder Stelle eines anderen EUMitgliedstaates oder EWR-Staates an das Amt für Betrugsbekämpfung gerichteten Ersuchens nach Art. 1 Abs. 11 lit. c und Unterabs. 2 der Richtlinie (EU) 2020/1057 hat dieses die angeforderten Unterlagen innerhalb von längstens 25 Arbeitstagen nach dem Zeitpunkt des Ersuchens über das Binnenmarkt-Informationssystem (IMI) bereitzustellen.
+(2) Im Falle eines von einer zuständigen Behörde oder Stelle eines anderen EUMitgliedstaates an das Amt für Betrugsbekämpfung gerichteten Ersuchens nach Art. 1 Abs. 11 lit. c und Unterabs. 2 der Richtlinie (EU) 2020/1057 hat dieses die angeforderten Unterlagen innerhalb von längstens 25 Arbeitstagen nach dem Zeitpunkt des Ersuchens über das Binnenmarkt-Informationssystem (IMI) bereitzustellen.
 (3) Im Übrigen bleibt § 17 unberührt.
 
 ## § 17b
@@ -318,36 +320,36 @@ notwendig sind. Die gegenseitige Amtshilfe und Zusammenarbeit schließt die Zust
 § 18a. Verkehrsunternehmer mit Niederlassung im Inland haben nach Aufforderung durch das Amt für Betrugsbekämpfung diesem binnen einer Woche jene Unterlagen zur Verfügung zu stellen, die erforderlich sind, damit das Amt für Betrugsbekämpfung einem Amtshilfeersuchen im Sinne des § 17a oder § 17b nachkommen kann.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40245410","since":"2022-02-02","amended_by":"BGBl. I Nr. 111/2022"} -->
+<!-- {"label":"§ 19","id":"NOR40261506","since":"2024-04-27","amended_by":"BGBl. I Nr. 45/2024"} -->
 
 **4. Abschnitt**
 **Formale Verpflichtungen bei grenzüberschreitendem Arbeitseinsatz**
 **Meldepflicht bei Entsendung oder Überlassung aus einem EU-Mitgliedstaat oder EWR-Staat oder der Schweizerischen Eidgenossenschaft**
 § 19. (1) Arbeitgeber und Überlasser mit Sitz in einem EUMitgliedstaat oder EWRStaat oder der Schweizerischen Eidgenossenschaft haben die Beschäftigung von nach Österreich entsandten Arbeitnehmern und nach Österreich überlassenen Arbeitskräften zu melden. Die Meldung hat für jede Entsendung oder Überlassung gesondert zu erfolgen. Nachträgliche Änderungen bei den Angaben gemäß Abs. 3 oder Abs. 4 sind unverzüglich zu melden (Änderungsmeldung). Ein Beschäftiger, der einen Arbeitnehmer zu einer Arbeitsleistung nach Österreich entsendet, gilt in Bezug auf die Meldepflichten nach diesem Absatz und den Abs. 2 und 3 als Arbeitgeber.
-(2) Die Entsendung oder Überlassung im Sinne des Abs. 1 ist vor der jeweiligen Arbeitsaufnahme der Zentralen Koordinationsstelle zu melden. Im Fall von mobilen Arbeitnehmern im Transportbereich (§ 1 Abs. 9) ist die Meldung vor der Einreise in das Bundesgebiet zu erstatten. Die Meldung hat ausschließlich automationsunterstützt über die elektronischen Formulare des Bundesministeriums für Finanzen zu erfolgen. Arbeitgeber haben im Fall einer Entsendung der Ansprechperson nach § 23 oder, sofern nur ein Arbeitnehmer entsandt wird, diesem die Meldung in Abschrift auszuhändigen oder in elektronischer Form zur Verfügung zu stellen.
+(2) Die Entsendung oder Überlassung im Sinne des Abs. 1 ist vor der jeweiligen Arbeitsaufnahme der Zentralen Koordinationsstelle zu melden. Im Fall von mobilen Arbeitnehmern im Transportbereich (§ 1 Abs. 9) ist die Meldung vor der Einreise in das Bundesgebiet zu erstatten. Die Meldung hat ausschließlich automationsunterstützt über die elektronischen Formulare des Bundesministeriums für Finanzen zu erfolgen.
 (3) Die Meldung nach Abs. 1 hat für jede Entsendung gesondert zu erfolgen und hat folgende Angaben zu enthalten; nachträgliche Änderungen bei den Angaben sind unverzüglich zu melden:
 - 1. Name, Anschrift und Gewerbeberechtigung oder Unternehmensgegenstand des Arbeitgebers im Sinne des Abs. 1, Umsatzsteueridentifikationsnummer,
-- 2. Name und Anschrift der zur Vertretung nach außen Berufenen des Arbeitgebers,
-- 3. Name und Anschrift der Ansprechperson nach § 23 aus dem Kreis der nach Österreich entsandten Arbeitnehmer oder der in Österreich niedergelassenen zur berufsmäßigen Parteienvertretung befugten Personen (§ 21 Abs. 2 Z 4),
+- 2. Name und Anschrift der nach den Vorschriften des Sitzstaates des Arbeitgebers zur Vertretung des Arbeitgebers nach außen Berufenen,
+- 3. Name und Anschrift der in Österreich anwesenden Ansprechperson, die Aufgaben nach § 23 bei einer Kontrolle am Arbeits(Einsatz)ort wahrnehmen kann,
 - 4. Name und Anschrift des Auftraggebers (Generalunternehmers),
 - 5. die Namen, Anschriften, Geburtsdaten, Sozialversicherungsnummern und zuständigen Sozialversicherungsträger sowie die Staatsangehörigkeit der nach Österreich entsandten Arbeitnehmer,
 - 6. Zeitraum der Entsendung insgesamt sowie Beginn und voraussichtliche Dauer der Beschäftigung der einzelnen Arbeitnehmer in Österreich, Dauer und Lage der vereinbarten Normalarbeitszeit der einzelnen Arbeitnehmer,
 - 7. die Höhe des dem einzelnen Arbeitnehmer nach den österreichischen Rechtsvorschriften gebührenden Entgelts und Beginn des Arbeitsverhältnisses beim Arbeitgeber,
 - 8. Ort (genaue Anschrift) der Beschäftigung in Österreich (auch andere Einsatzorte in Österreich),
 - 9. in den Fällen des § 21 Abs. 2 Angabe der Person (genaue Anschrift) oder der Zweigniederlassung (genaue Anschrift), bei der die Melde-, Sozialversicherungs- und Lohnunterlagen bereitgehalten werden,
-- 10. die Art der Tätigkeit und Verwendung des Arbeitnehmers unter Berücksichtigung des maßgeblichen österreichischen Kollektivvertrages,
+- 10. die Art der Tätigkeit und Verwendung des Arbeitnehmers,
 - 11. sofern für die Beschäftigung der entsandten Arbeitnehmer im Sitzstaat des Arbeitgebers eine behördliche Genehmigung erforderlich ist, jeweils die ausstellende Behörde sowie die Geschäftszahl, das Ausstellungsdatum und die Geltungsdauer oder eine Abschrift der Genehmigung,
 - 12. sofern die entsandten Arbeitnehmer im Sitzstaat des Arbeitgebers eine Aufenthaltsgenehmigung benötigen, jeweils die ausstellende Behörde sowie die Geschäftszahl, das Ausstellungsdatum und die Geltungsdauer oder eine Abschrift der Genehmigung.
 (4) Die Meldung nach Abs. 1 hat für jede Überlassung gesondert zu erfolgen und hat folgende Angaben zu enthalten; nachträgliche Änderungen bei den Angaben sind unverzüglich zu melden:
 - 1. Name und Anschrift des Überlassers,
-- 2. Name und Anschrift des zur Vertretung nach außen Berufenen des Überlassers,
+- 2. Name und Anschrift des nach den Vorschriften des Sitzstaates des Überlassers zur Vertretung des Überlassers nach außen Berufenen,
 - 3. Name und Anschrift des Beschäftigers sowie dessen Umsatzsteueridentifikationsnummer und dessen Gewerbebefugnis oder Unternehmensgegenstand,
 - 4. Name, Anschriften, Geburtsdaten, Sozialversicherungsnummern und Sozialversicherungsträger sowie Staatsangehörigkeit der überlassenen Arbeitnehmer oder arbeitnehmerähnlichen Personen,
 - 5. Beginn und voraussichtliche Dauer der Beschäftigung der einzelnen überlassenen Arbeitnehmer oder arbeitnehmerähnliche Personen beim Beschäftiger,
 - 6. Orte der Beschäftigung, jeweils unter genauer Angabe der Anschrift, in Österreich,
 - 7. in den Fällen des § 21 Abs. 3 Angabe der Person (genaue Anschrift) oder der Zweigniederlassung (genaue Anschrift), bei der die Melde-, Sozialversicherungs- und Lohnunterlagen bereitgehalten werden,
 - 8. Höhe des jedem einzelnen Arbeitnehmer oder arbeitnehmerähnlichen Person nach den österreichischen Rechtsvorschriften gebührenden Entgelts,
-- 9. Art der Tätigkeit und Verwendung der einzelnen Arbeitnehmer oder arbeitnehmerähnlichen Personen unter Berücksichtigung des maßgeblichen österreichischen Kollektivvertrages,
+- 9. Art der Tätigkeit und Verwendung der einzelnen Arbeitnehmer oder arbeitnehmerähnlichen Personen,
 - 10. sofern für die Beschäftigung der überlassenen Arbeitnehmer oder arbeitnehmerähnlichen Personen im Sitzstaat des Überlassers eine behördliche Genehmigung erforderlich ist, jeweils die ausstellende Behörde sowie die Geschäftszahl, das Ausstellungsdatum und die Geltungsdauer oder eine Abschrift der Genehmigung,
 - 11. sofern die überlassenen Arbeitnehmer oder arbeitnehmerähnlichen Personen im Sitzstaat des Überlassers eine Aufenthaltsgenehmigung benötigen, jeweils die ausstellende Behörde sowie die Geschäftszahl, das Ausstellungsdatum und die Geltungsdauer oder eine Abschrift der Genehmigung.
 (5) Ist in Erfüllung von Dienstleistungsverträgen, von Dienstverschaffungsverträgen oder innerhalb eines Konzerns im Sinne des § 15 AktG und des § 115 GmbHG der wiederholte grenzüberschreitende Einsatz von Arbeitnehmern vereinbart, kann abweichend von Abs. 1 und Abs. 2 vor der erstmaligen Arbeitsaufnahme eine Meldung der Entsendungen oder Überlassungen in Bezug auf einen inländischen Auftraggeber oder Beschäftiger jeweils für einen Zeitraum von bis zu sechs Monaten (Rahmenzeitraum) erstattet werden. Der Beschäftigungsort im Sinn des Abs. 3 Z 8 oder Abs. 4 Z 6 ist für jeden Auftraggeber oder Beschäftiger gesondert zu melden. Die Unterlagen nach den §§ 19, 21 und 22 sind für die Dauer des Rahmenzeitraums am Arbeits(Einsatz)ort bereitzuhalten oder unmittelbar an diesem Ort und im Zeitpunkt der Erhebung elektronisch zugänglich zu machen. § 21 Abs. 2 ist anzuwenden.
@@ -355,12 +357,12 @@ notwendig sind. Die gegenseitige Amtshilfe und Zusammenarbeit schließt die Zust
 (6) Erfasst der grenzüberschreitende Einsatz des Arbeitnehmers die Erfüllung von mit mehreren Auftraggebern geschlossenen gleichartigen Dienstleistungsverträgen, können in der Meldung nach Abs. 1 alle Auftraggeber angeführt werden, sofern die Erfüllung der Dienstleistungsverträge durchgehend im Bundesgebiet und innerhalb einer Woche erfolgt.
 (7) Die Meldung der Entsendung nach Abs. 1 von mobilen Arbeitnehmern im Transportbereich (§ 1 Abs. 9) hat ausschließlich nach diesem Absatz für jeweils einen Zeitraum von sechs Monaten zu erfolgen und hat folgende Angaben zu enthalten; nachträgliche Änderungen bei den Angaben sind unverzüglich zu melden:
 - 1. Name, Anschrift und Gewerbeberechtigung oder Unternehmensgegenstand des Arbeitgebers im Sinne des Abs. 1, Umsatzsteueridentifikationsnummer,
-- 2. Name und Anschrift der zur Vertretung nach außen Berufenen des Arbeitgebers,
-- 3. sofern nicht der jeweilige Lenker des Fahrzeuges Ansprechperson ist (§ 23 zweiter Satz), Name und Anschrift der Ansprechperson nach § 23 aus dem Kreis der in Österreich niedergelassenen zur berufsmäßigen Parteienvertretung befugten Personen (§ 21 Abs. 2 Z 4), hinsichtlich von Ansprechpersonen bei anderen Transportmitteln gilt Abs. 3 Z 3,
-- 4. die Namen, Anschriften, Geburtsdaten, Sozialversicherungsnummern und zuständigen Sozialversicherungsträger sowie die Staatsangehörigkeit der nach Österreich innerhalb des Meldezeitraums voraussichtlich in Österreich tätigen Arbeitnehmer,
+- 2. Name und Anschrift der nach den Vorschriften des Sitzstaates des Arbeitgebers zur Vertretung des Arbeitgebers nach außen Berufenen,
+- 3. Name und Anschrift der in Österreich anwesenden Ansprechperson, die Aufgaben nach § 23 bei einer Kontrolle am Arbeits(Einsatz)ort wahrnehmen kann,
+- 4. die Namen, Anschriften, Geburtsdaten, Sozialversicherungsnummern und zuständigen Sozialversicherungsträger sowie die Staatsangehörigkeit der innerhalb des Meldezeitraums voraussichtlich in Österreich tätigen Arbeitnehmer,
 - 5. behördliche Kennzeichen der von den in der Z 4 genannten Arbeitnehmern verwendeten Fahrzeuge,
 - 6. die Höhe des dem einzelnen Arbeitnehmer nach den österreichischen Rechtsvorschriften gebührenden Entgelts und Beginn des Arbeitsverhältnisses beim Arbeitgeber,
-- 7. die Art der Tätigkeit und Verwendung des Arbeitnehmers unter Berücksichtigung des maßgeblichen österreichischen Kollektivvertrages,
+- 7. die Art der Tätigkeit und Verwendung des Arbeitnehmers,
 - 8. sofern für die Beschäftigung der entsandten Arbeitnehmer im Sitzstaat des Arbeitgebers eine behördliche Genehmigung erforderlich ist, jeweils die ausstellende Behörde sowie die Geschäftszahl, das Ausstellungsdatum und die Geltungsdauer oder eine Abschrift der Genehmigung,
 - 9. sofern die entsandten Arbeitnehmer im Sitzstaat des Arbeitgebers eine Aufenthaltsgenehmigung benötigen, jeweils die ausstellende Behörde sowie die Geschäftszahl, das Ausstellungsdatum und die Geltungsdauer oder eine Abschrift der Genehmigung.
 (8) Abs. 1 bis 3 und 5 bis 7 gelten nicht für die Entsendung mobiler Arbeitnehmer im Sinne der Richtlinie (EU) 2020/1057.
@@ -399,7 +401,7 @@ elektronisch zu übermitteln.
 (4) Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz ist im Rahmen der Erfüllung der ihm übertragenen Aufgaben für Zwecke der Arbeitsmarktpolitik berechtigt, auf automationsunterstütztem Weg Einsicht in die von der Zentralen Koordinationsstelle hinsichtlich der Meldungen einer Entsendung nach § 19 Abs. 3 geführte Datenbank zu nehmen, wobei die Befugnis zur Einsichtnahme folgende Daten umfasst: Betriebsdaten (Firmenname und –adresse), Arbeitnehmerdaten der entsandten Person (Name, Geburtsdatum, Sozialversicherungsnummer, Sozialversicherungsträger, Wohnsitz, ausgeübte Tätigkeit, Entgelthöhe, Beschäftigungsdauer, Beschäftigungsort), Daten inländischer Auftraggeber (Firmenname und Adresse des Beschäftigerbetriebs oder des Generalunternehmers in Österreich) sowie genehmigungspflichtige Beschäftigung.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40237307","since":"2021-09-01","amended_by":"BGBl. I Nr. 174/2021"} -->
+<!-- {"label":"§ 21","id":"NOR40261507","since":"2024-04-27","amended_by":"BGBl. I Nr. 45/2024"} -->
 
 **Bereithaltung von Meldeunterlagen, Sozialversicherungsunterlagen und behördlicher Genehmigung**
 § 21. (1) Arbeitgeber mit Sitz in einem EUMitgliedstaat oder EWRStaat oder der Schweizerischen Eidgenossenschaft haben folgende Unterlagen am Arbeits(Einsatz)ort im Inland während des Entsendezeitraums bereitzuhalten oder diese dem Amt für Betrugsbekämpfung oder der Bauarbeiter-Urlaubs- und Abfertigungskasse unmittelbar vor Ort und im Zeitpunkt der Erhebung in elektronischer Form zugänglich zu machen:
@@ -408,11 +410,10 @@ elektronisch zu übermitteln.
 - 3. die behördliche Genehmigung der Beschäftigung der entsandten Arbeitnehmer im Sitzstaat des Arbeitgebers gemäß § 19 Abs. 3 Z 11 oder Abs. 7 Z 8, sofern eine solche erforderlich ist.
 Bei innerhalb eines Arbeitstages wechselnden Arbeits(Einsatz)orten sind die erforderlichen Unterlagen am ersten Arbeits(Einsatz)ort bereitzuhalten oder in elektronischer Form zugänglich zu machen. Bei mobilen Arbeitnehmern im Transportbereich sind die vorgenannten Unterlagen bereits ab Einreise in das Bundesgebiet im Fahrzeug bereitzuhalten oder in elektronischer Form zugänglich zu machen. Ein Beschäftiger, der einen Arbeitnehmer zu einer Arbeitsleistung nach Österreich entsendet, gilt in Bezug auf die Verpflichtung nach dieser Bestimmung als Arbeitgeber.
 (2) Abweichend von Abs. 1 sind, ausgenommen im Fall eines mobilen Arbeitnehmers im Transportbereich, die Unterlagen im Inland bei
-- 1. der in der Meldung nach § 19 Abs. 3 Z 3 genannten Ansprechperson, oder
-- 2. einer im Inland eingetragenen Zweigniederlassung, an der der ausländische Arbeitgeber seine Tätigkeit nicht nur gelegentlich ausübt, oder
-- 3. einer inländischen selbständigen Tochtergesellschaft oder der inländischen Muttergesellschaft eines Konzerns im Sinne des § 15 AktG oder § 115 GmbHG oder
-- 4. einem im Inland niedergelassenen berufsmäßigen Parteienvertreter im Sinne des Wirtschaftstreuhandberufsgesetzes 2017 (WTBG), BGBl. I Nr. 137/2017, der Rechtsanwaltsordnung (RAO), RGBl. Nr. 96/1868 und der Notariatsordnung (NO), RGBl. Nr. 75/1871,
-bereitzuhalten oder unmittelbar an den in den Z 1 bis 4 genannten Orten und im Zeitpunkt der Erhebung in elektronischer Form zugänglich zu machen, sofern dies in der Meldung nach § 19 Abs. 3 Z 9 angeführt ist. Erfolgt die Erhebung des Amtes für Betrugsbekämpfung oder der Bauarbeiter-Urlaubs- und Abfertigungskasse außerhalb der Geschäftszeiten des berufsmäßigen Parteienvertreters, hat dieser nach Aufforderung durch das Amt für Betrugsbekämpfung oder der Bauarbeiter-Urlaubs- und Abfertigungskasse die Unterlagen bis zum Ablauf des zweitfolgenden Werktages zu übermitteln. Für die Übermittlung gebührt kein Ersatz der Aufwendungen.
+- 1. einer im Inland eingetragenen Zweigniederlassung, an der der ausländische Arbeitgeber seine Tätigkeit nicht nur gelegentlich ausübt, oder
+- 2. einer inländischen selbständigen Tochtergesellschaft oder der inländischen Muttergesellschaft eines Konzerns im Sinne des § 15 AktG oder § 115 GmbHG oder
+- 3. einem im Inland niedergelassenen berufsmäßigen Parteienvertreter im Sinne des Wirtschaftstreuhandberufsgesetzes 2017 (WTBG), BGBl. I Nr. 137/2017, der Rechtsanwaltsordnung (RAO), RGBl. Nr. 96/1868 und der Notariatsordnung (NO), RGBl. Nr. 75/1871,
+bereitzuhalten oder unmittelbar an den in den Z 1 bis 3 genannten Orten und im Zeitpunkt der Erhebung in elektronischer Form zugänglich zu machen, sofern dies in der Meldung nach § 19 Abs. 3 Z 9 angeführt ist. Erfolgt die Erhebung des Amtes für Betrugsbekämpfung oder der Bauarbeiter-Urlaubs- und Abfertigungskasse außerhalb der Geschäftszeiten des berufsmäßigen Parteienvertreters, hat dieser nach Aufforderung durch das Amt für Betrugsbekämpfung oder der Bauarbeiter-Urlaubs- und Abfertigungskasse die Unterlagen bis zum Ablauf des zweitfolgenden Werktages zu übermitteln. Für die Übermittlung gebührt kein Ersatz der Aufwendungen.
 (3) Der Beschäftiger hat für jede überlassene Arbeitskraft für die Dauer der Überlassung folgende Unterlagen am Arbeits(Einsatz)ort im Inland bereitzuhalten oder diese dem Amt für Betrugsbekämpfung oder der Bauarbeiter-Urlaubs- und Abfertigungskasse unmittelbar vor Ort und im Zeitpunkt der Erhebung in elektronischer Form zugänglich zu machen:
 - 1. Unterlagen über die Anmeldung der Arbeitskraft zur Sozialversicherung (Sozialversicherungsdokument E 101 oder A 1), sofern für die überlassene Arbeitskraft keine Sozialversicherungspflicht in Österreich besteht; kann der Überlasser zum Zeitpunkt der Erhebung durch Nachweise in deutscher oder englischer Sprache belegen, dass ihm die Erwirkung der Ausstellung dieser Dokumente durch den zuständigen Sozialversicherungsträger vor der Überlassung nicht möglich war, sind gleichwertige Unterlagen in deutscher oder englischer Sprache (Antrag auf Ausstellung des Sozialversicherungsdokuments E 101 oder A 1 und Dokumente, aus denen sich ergibt, dass der Arbeitnehmer für die Dauer der Entsendung der ausländischen Sozialversicherung unterliegt) bereitzuhalten;
 - 2. die Meldung gemäß § 19 Abs. 1 und 4;
@@ -448,10 +449,10 @@ zur Überprüfung des dem entsandten Arbeitnehmer für die Dauer der Beschäftig
 (2) Bei einer grenzüberschreitenden Arbeitskräfteüberlassung trifft die Verpflichtung zur Bereithaltung der Lohnunterlagen nach Abs. 1 den inländischen Beschäftiger. Der Überlasser hat dem Beschäftiger die Lohnunterlagen nach Abs. 1 nachweislich bereitzustellen. § 21 Abs. 2 findet sinngemäß Anwendung.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40245412","since":"2022-07-20","amended_by":"BGBl. I Nr. 111/2022"} -->
+<!-- {"label":"§ 23","id":"NOR40261508","since":"2024-04-27","amended_by":"BGBl. I Nr. 45/2024"} -->
 
 **Ansprechperson**
-§ 23. (1) Die in der Meldung nach § 19 Abs. 3 Z 3 genannte Ansprechperson hat nach den Bestimmungen dieses Bundesgesetzes Unterlagen bereitzuhalten, Dokumente entgegenzunehmen und Auskünfte zu erteilen. Die Ansprechperson hat dem Kreis der nach Österreich entsandten Arbeitnehmer anzugehören oder eine in Österreich niedergelassene und zur berufsmäßigen Parteienvertretung befugte Person (§ 21 Abs. 2 Z 4) zu sein. Bei der Entsendung von mobilen Arbeitnehmern im Transportbereich ist der jeweilige Lenker des Kraftfahrzeuges Ansprechperson, es sei denn, der Arbeitgeber meldet eine zur berufsmäßigen Parteienvertretung befugte Person (§ 21 Abs. 2 Z 4) als Ansprechperson.
+§ 23. (1) Die in der Meldung nach § 19 Abs. 3 Z 3 genannte Ansprechperson muss ihre Aufgaben bei einer Kontrolle am Arbeit(Einsatz)ort wahrnehmen können, wie nach den Bestimmungen dieses Bundesgesetzes Unterlagen zugänglich machen, Dokumente entgegennehmen und Auskünfte erteilen. Die Ansprechperson muss in Österreich anwesend sein. Sie kann insbesondere ein nach Österreich entsandter Arbeitnehmer oder eine in Österreich niedergelassene und zur berufsmäßigen Parteienvertretung befugte Person (§ 21 Abs. 2 Z 3) sein.
 (2) Abs. 1 gilt nicht für mobile Arbeitnehmer, die im Sinne der Richtlinie (EU) 2020/1057 nach Österreich entsandt sind.
 
 ## § 24
@@ -490,9 +491,9 @@ begeht unabhängig von der Anzahl der von der Verwaltungsübertretung betroffene
 (2) Wer als Beschäftiger im Falle einer grenzüberschreitenden Arbeitskräfteüberlassung die erforderlichen Unterlagen entgegen § 21 Abs. 3 nicht bereithält oder zugänglich macht, begeht unabhängig von der Anzahl der von der Verwaltungsübertretung betroffenen Arbeitnehmer eine einzige Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 20 000 Euro zu bestrafen.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40245422","since":"2022-07-20","amended_by":"BGBl. I Nr. 111/2022"} -->
+<!-- {"label":"§ 26a","id":"NOR40261509","since":"2024-04-27","amended_by":"BGBl. I Nr. 45/2024"} -->
 
-**Verstöße im Zusammenhang mit den Melde- und Bereithaltungspflichten bei Entsendung im Straßenverkehr**
+**Verstöße im Zusammenhang mit den Melde- und Bereithaltungspflichten im Straßenverkehr**
 § 26a. (1) Wer als Verkehrsunternehmer im Sinne des § 19a oder des § 21a
 - 1. die Meldung oder die Meldung über nachträgliche Änderungen bei den Angaben (Änderungsmeldung) entgegen § 19a nicht, nicht rechtzeitig oder nicht vollständig erstattet oder
 - 2. in der Meldung oder Änderungsmeldung vorsätzlich unrichtige Angaben erstattet oder
@@ -510,10 +511,11 @@ begeht unabhängig von der Anzahl der von der Verwaltungsübertretung betroffene
 (4) Ebenso ist nach Abs. 3 zu bestrafen, wer als Arbeitgeber entgegen § 14 Abs. 2 die Einsichtnahme in die Unterlagen verweigert.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40245423","since":"2022-07-20","amended_by":"BGBl. I Nr. 111/2022"} -->
+<!-- {"label":"§ 27a","id":"NOR40261510","since":"2024-04-27","amended_by":"BGBl. I Nr. 45/2024"} -->
 
-**Vereitelungshandlungen im Zusammenhang mit der Kontrolle bei Entsendung im Straßenverkehr**
-§ 27a. Wer als Verkehrsunternehmer im Sinne des § 19a die erforderlichen Unterlagen entgegen § 12 Abs. 1 Z 5 oder 6 nicht übermittelt, begeht unabhängig von der Anzahl der von der Verwaltungsübertretung betroffenen Arbeitnehmer eine einzige Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 40 000 Euro zu bestrafen.
+**Vereitelungshandlungen im Zusammenhang mit der Kontrolle im Straßenverkehr**
+§ 27a. (1) Wer als Verkehrsunternehmer im Sinne des § 19a die erforderlichen Unterlagen entgegen § 12 Abs. 1 Z 5 oder 6 nicht übermittelt, begeht unabhängig von der Anzahl der von der Verwaltungsübertretung betroffenen Arbeitnehmer eine einzige Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 40 000 Euro zu bestrafen.
+(2) Wer als Verkehrsunternehmer die erforderlichen Unterlagen entgegen § 12 Abs. 1a oder 1b nicht übermittelt, begeht unabhängig von der Anzahl der von der Verwaltungsübertretung betroffenen Arbeitnehmer eine einzige Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 40 000 Euro zu bestrafen.
 
 ## § 27b
 <!-- {"label":"§ 27b","id":"NOR40245424","since":"2022-07-20","amended_by":"BGBl. I Nr. 111/2022"} -->
@@ -557,27 +559,27 @@ hat sie von der Verhängung einer Strafe abzusehen. Ebenso ist von der Verhängu
 § 30. Wer als Arbeitgeber, Überlasser oder als Beschäftiger im Sinne des § 19 Abs. 1 den Widerruf der Bestellung oder das Ausscheiden von verantwortlichen Beauftragten entgegen § 24 Abs. 2 nicht meldet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe von 41 Euro bis 4.140 Euro, im Wiederholungsfall mit Geldstrafe von 83 Euro bis 4.140 Euro zu bestrafen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40181718","since":"2017-01-01"} -->
+<!-- {"label":"§ 31","id":"NOR40261511","since":"2024-04-27","amended_by":"BGBl. I Nr. 45/2024"} -->
 
 **Untersagung der Dienstleistung**
-§ 31. (1) Die zuständige Bezirksverwaltungsbehörde hat dem Arbeitgeber im Sinne der §§ 3 Abs. 2, 8 Abs. 1 oder 19 Abs. 1, bei einer grenzüberschreitenden Überlassung dem Überlasser, die Ausübung der den Gegenstand der Dienstleistung bildenden Tätigkeit für die Dauer von mindestens einem Jahr und höchstens fünf Jahren zu untersagen, wenn der Arbeitgeber gemäß
-- 1. den §§ 26 Abs. 1 Z 1 oder Z 2 oder 27 Abs. 2 oder 3 wiederholt oder
+§ 31. (1) Die zuständige Bezirksverwaltungsbehörde hat dem Arbeitgeber im Sinne der §§ 3 Abs. 2, 8 Abs. 1, 19 Abs. 1 oder dem Verkehrsunternehmer im Sinne des 19a, bei einer grenzüberschreitenden Überlassung dem Überlasser, die Ausübung der den Gegenstand der Dienstleistung bildenden Tätigkeit für die Dauer von mindestens einem Jahr und höchstens fünf Jahren zu untersagen, wenn der Arbeitgeber oder Verkehrsunternehmer gemäß
+- 1. den §§ 26 Abs. 1 Z 1 oder Z 2, oder 26a Abs. 1, oder 27 Abs. 2 oder 3, oder 27a wiederholt oder
 - 2. den §§ 28 oder 29 Abs. 1 in Bezug auf mehr als drei Arbeitnehmer oder im Wiederholungsfall nach den §§ 28 oder 29 Abs. 1
-rechtskräftig bestraft wurde oder ihm eine solche Bestrafung zuzurechnen ist. Eine Bestrafung ist dem Arbeitgeber dann zuzurechnen, wenn diese Bestrafung gegen den Arbeitgeber selbst oder gegen den zur Vertretung nach außen Berufenen (§ 9 Abs. 1 VStG) oder gegen den verantwortlich Beauftragten (§ 9 Abs. 2 oder 3 VStG) rechtskräftig verhängt wurde. § 19 VStG (ausgenommen § 19 Abs. 2 letzter Satz VStG) ist für die Bemessung des Zeitraums der Untersagung sinngemäß anzuwenden. Der Bescheid über die Untersagung der Dienstleistung ist dem Bundesminister für Wissenschaft, Forschung und Wirtschaft im Hinblick auf die §§ 373a bis 373e der Gewerbeordnung 1994, BGBl. Nr. 194/1994, sowie der Zentralen Koordinationsstelle elektronisch zu übermitteln.
-(2) Von einer Untersagung nach Abs. 1 ist abzusehen, wenn der Arbeitgeber oder der Überlasser glaubhaft macht, dass er konkrete technische, organisatorische oder personelle Maßnahmen getroffen hat, die geeignet sind, die nochmalige Begehung der Verwaltungsübertretung zu verhindern und die Einbringung der verhängten Geldstrafe erfolgt ist. Als derartige Maßnahmen gelten etwa
+rechtskräftig bestraft wurde oder ihm eine solche Bestrafung zuzurechnen ist. Eine Bestrafung ist dem Arbeitgeber oder Verkehrsunternehmer dann zuzurechnen, wenn diese Bestrafung gegen den Arbeitgeber oder Verkehrsunternehmer selbst oder gegen den zur Vertretung nach außen Berufenen (§ 9 Abs. 1 VStG) oder gegen den verantwortlich Beauftragten (§ 9 Abs. 2 oder 3 VStG) rechtskräftig verhängt wurde. § 19 VStG (ausgenommen § 19 Abs. 2 letzter Satz VStG) ist für die Bemessung des Zeitraums der Untersagung sinngemäß anzuwenden. Der Bescheid über die Untersagung der Dienstleistung ist dem Bundesminister für Wissenschaft, Forschung und Wirtschaft im Hinblick auf die §§ 373a bis 373e der Gewerbeordnung 1994, BGBl. Nr. 194/1994, sowie der Zentralen Koordinationsstelle elektronisch zu übermitteln.
+(2) Von einer Untersagung nach Abs. 1 ist abzusehen, wenn der Arbeitgeber, Verkehrsunternehmer oder der Überlasser glaubhaft macht, dass er konkrete technische, organisatorische oder personelle Maßnahmen getroffen hat, die geeignet sind, die nochmalige Begehung der Verwaltungsübertretung zu verhindern und die Einbringung der verhängten Geldstrafe erfolgt ist. Als derartige Maßnahmen gelten etwa
 - 1. die Einführung eines qualitativ hochwertigen Berichts- und Kontrollwesens,
 - 2. die Einschaltung eines Organs der inneren Revision zur regelmäßigen Überprüfung der Einhaltung der maßgeblichen Vorschriften,
 - 3. die Einführung von internen Haftungs- und Schadenersatzregelungen zur Einhaltung der maßgeblichen Vorschriften.
-(3) Die Bezirksverwaltungsbehörde hat bei der Beurteilung nach Abs. 2 das Vorbringen des Arbeitgebers oder des Überlassers zu prüfen und die von diesem gesetzten Maßnahmen in ein Verhältnis zur Anzahl und zur Schwere der begangenen Verwaltungsübertretungen zu setzen. Bei der Beurteilung der Schwere der Verwaltungsübertretungen ist insbesondere die Zahl der betroffenen Arbeitnehmer und bei einer Verwaltungsübertretung nach § 29 Abs. 1 das Ausmaß der Unterentlohnung zu berücksichtigen.
+(3) Die Bezirksverwaltungsbehörde hat bei der Beurteilung nach Abs. 2 das Vorbringen des Arbeitgebers, des Verkehrsunternehmers oder des Überlassers zu prüfen und die von diesem gesetzten Maßnahmen in ein Verhältnis zur Anzahl und zur Schwere der begangenen Verwaltungsübertretungen zu setzen. Bei der Beurteilung der Schwere der Verwaltungsübertretungen ist insbesondere die Zahl der betroffenen Arbeitnehmer und bei einer Verwaltungsübertretung nach § 29 Abs. 1 das Ausmaß der Unterentlohnung zu berücksichtigen.
 (4) Wer trotz Untersagung nach Abs. 1 eine Tätigkeit erbringt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 2 000 Euro bis 20 000 Euro zu bestrafen.
 (5) § 18 AÜG oder vergleichbare österreichische Rechtsvorschriften bleiben unberührt.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40237314","since":"2021-09-10","amended_by":"BGBl. I Nr. 174/2021"} -->
+<!-- {"label":"§ 32","id":"NOR40261512","since":"2024-04-27","amended_by":"BGBl. I Nr. 45/2024"} -->
 
 **Parteistellung in Verwaltungs(straf)verfahren**
 § 32. (1) Parteistellung in Verwaltungs(straf)verfahren hat:
-- 1. nach den §§ 26, 27 Abs. 1, 2 oder 3, 28 das Amt für Betrugsbekämpfung, in den Fällen des § 29 Abs. 1 in Verbindung mit § 13 das Kompetenzzentrum LSDB,
+- 1. nach den §§ 26, 26a, 27 Abs. 1, 2 oder 3, 27a, 27b, 27c und 28 das Amt für Betrugsbekämpfung, in den Fällen des § 29 Abs. 1 in Verbindung mit § 13 das Kompetenzzentrum LSDB,
 - 2. nach den § 29 Abs. 1 in Verbindung mit § 14 und in den Fällen des § 27 Abs. 1 zweiter Satz und § 27 Abs. 4 der zuständige Träger der Krankenversicherung,
 - 3. nach den §§ 26, 27 Abs. 1 zweiter Satz, § 27 Abs. 2 und 27 Abs. 3, 28 und 29 Abs. 1 in Verbindung mit § 15 die Bauarbeiter-Urlaubs- und Abfertigungskasse,
 auch wenn die Anzeige nicht durch die in den Z 1 bis 3 genannten Einrichtungen erfolgt. Diese können gegen den Bescheid einer Verwaltungsbehörde Beschwerde beim Verwaltungsgericht und gegen das Erkenntnis oder den Beschluss eines Verwaltungsgerichts Revision beim Verwaltungsgerichtshof erheben.
@@ -651,10 +653,10 @@ auf Ersuchen eines anderen EU- oder EWR-Vertragsstaats im Inland.
 § 38. Inländische Behörden haben bei der Entscheidung über die Einstellung eines nach diesem Hauptstück geführten Verwaltungsstrafverfahrens die Tatsache zu berücksichtigen, dass die Rechtsdurchsetzung und Strafverfolgung in Fällen des § 36 wegen ihrer Beziehung zu mehr als einem Staat einen vergleichsweise höheren Aufwand erfordern kann. Diese Tatsache allein rechtfertigt die Einstellung eines Verwaltungsstrafverfahrens nach § 45 Abs. 1 Z 6 VStG nicht.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40181726","since":"2017-01-01"} -->
+<!-- {"label":"§ 39","id":"NOR40261513","since":"2024-04-27","amended_by":"BGBl. I Nr. 45/2024"} -->
 
 **Verwendung des Binnenmarkt-Informationssystems (IMI)**
-§ 39. Inländische Verwaltungsbehörden und Gerichte, die gemäß § 36 Z 2 oder 3 mit dem Ersuchen oder Entsprechen von Ersuchen um Zustellung und Vollstreckung von Entscheidungen befasst sind, haben zu diesem Zweck IMI zu verwenden.
+§ 39. Inländische Verwaltungsbehörden und Gerichte, die gemäß § 36 Z 2 oder 3 mit der Zustellung oder Vollstreckung von Entscheidungen befasst sind, haben vorrangig IMI zu verwenden. Für die Zustellung einer Entscheidung in einem anderen EUMitgliedstaat oder EWRStaat gilt davon abweichend § 45 zweiter Satz. Die Rechtswirksamkeit behördlicher Handlungen der Zustellung und Vollstreckung bleibt vom Grundsatz der vorrangigen Verwendung des IMI unberührt.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40181727","since":"2017-01-01"} -->
@@ -666,11 +668,11 @@ auf Ersuchen eines anderen EU- oder EWR-Vertragsstaats im Inland.
 (4) Örtlich zuständig für Vorkehrungen nach dem dritten Abschnitt (§§ 43, 44, 46, 48 und 49) ist dasjenige Amt der Landesregierung, in dessen Sprengel die um Zustellung oder Vollstreckung ersuchende Behörde ihren Sitz hat. Örtlich zuständig für Vorkehrungen nach dem vierten Abschnitt (§§ 53 bis 56, 58 Abs. 2, §§ 59 und 65) ist dasjenige Amt der Landesregierung, in dessen Sprengel die Person, gegen die sich die Entscheidung richtet, ihren Sitz oder Wohnsitz hat.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40245414","since":"2022-07-20","amended_by":"BGBl. I Nr. 111/2022"} -->
+<!-- {"label":"§ 41","id":"NOR40261514","since":"2024-04-27","amended_by":"BGBl. I Nr. 45/2024"} -->
 
 **2. Abschnitt**
 **Zustellung an ausländische Arbeitgeber im Inland**
-§ 41. (1) Für die Anwendung dieses Bundesgesetzes gilt als Abgabestelle im Sinne des § 2 Z 4 des Zustellgesetzes (ZustG), BGBl. Nr. 200/1982, auch die im Inland gelegene Betriebsstätte, Betriebsräumlichkeit, auswärtige Arbeitsstelle oder Arbeitsstätte, an der der Arbeitnehmer tätig ist. Für eine Zustellung an dieser Abgabestelle kann sowohl die Person, für die das Dokument inhaltlich bestimmt ist (Empfänger im materiellen Sinn) als auch die in § 19 Abs. 3 Z 3 bezeichnete Ansprechperson als Empfänger im Sinne des § 2 Z 1 ZustG bezeichnet werden. An dieser Abgabestelle darf der in § 19 Abs. 3 Z 3 bezeichneten Ansprechperson auch dann zugestellt werden, wenn der Empfänger im materiellen Sinn als Empfänger im Sinne des § 2 Z 1 ZustG bezeichnet wurde oder der Empfänger im materiellen Sinn sich nicht regelmäßig an der Abgabestelle aufhält. Wurde entgegen § 19 Abs. 3 Z 3 keine Ansprechperson bezeichnet oder kann der aus dem Kreis der nach Österreich entsandten Arbeitnehmer bezeichneten Ansprechperson nicht zugestellt werden, darf Arbeitnehmern des ausländischen Arbeitgebers zugestellt werden, wobei es auf den regelmäßigen Aufenthalt des Empfängers im materiellen Sinn oder des Empfängers im Sinne des § 2 Z 1 ZustG nicht ankommt. Die in § 19 Abs. 3 Z 3 bezeichnete Ansprechperson kann auch für Zustellungen außerhalb dieser Abgabestelle als Empfänger im Sinne des § 2 Z 1 ZustG bezeichnet werden.
+§ 41. (1) Für die Anwendung dieses Bundesgesetzes gilt als Abgabestelle im Sinne des § 2 Z 4 des Zustellgesetzes (ZustG), BGBl. Nr. 200/1982, auch die im Inland gelegene Betriebsstätte, Betriebsräumlichkeit, auswärtige Arbeitsstelle oder Arbeitsstätte, an der der Arbeitnehmer tätig ist. Für eine Zustellung an dieser Abgabestelle kann sowohl die Person, für die das Dokument inhaltlich bestimmt ist (Empfänger im materiellen Sinn) als auch die in § 19 Abs. 3 Z 3 bezeichnete Ansprechperson als Empfänger im Sinne des § 2 Z 1 ZustG bezeichnet werden. An dieser Abgabestelle darf der in § 19 Abs. 3 Z 3 bezeichneten Ansprechperson auch dann zugestellt werden, wenn der Empfänger im materiellen Sinn als Empfänger im Sinne des § 2 Z 1 ZustG bezeichnet wurde oder der Empfänger im materiellen Sinn sich nicht regelmäßig an der Abgabestelle aufhält. Wurde entgegen § 19 Abs. 3 Z 3 keine Ansprechperson bezeichnet oder kann der Ansprechperson, ausgenommen jener nach § 21 Abs. 2 Z 3, an der Abgabestelle nicht zugestellt werden, darf Arbeitnehmern des ausländischen Arbeitgebers zugestellt werden, wobei es auf den regelmäßigen Aufenthalt des Empfängers im materiellen Sinn oder des Empfängers im Sinne des § 2 Z 1 ZustG nicht ankommt. Die in § 19 Abs. 3 Z 3 bezeichnete Ansprechperson kann auch für Zustellungen außerhalb dieser Abgabestelle als Empfänger im Sinne des § 2 Z 1 ZustG bezeichnet werden.
 (1a) Abs. 1 ist auf den Einsatz mobiler Arbeitnehmer im Sinne der Richtlinie (EU) 2020/1057 oder von Anhang 31 Teil A Abschnitt 2 des Abkommens mit dem Vereinigten Königreich Großbritannien und Nordirland mit der Maßgabe anzuwenden, dass anstelle der Ansprechperson dem Fahrer zugestellt werden darf.
 (2) Liegt der begründete Verdacht einer Verwaltungsübertretung nach den §§ 26, 27, 28, 29 Abs. 1 oder 31 Abs. 4 vor und ist auf Grund bestimmter Tatsachen anzunehmen, dass die Zustellung von Dokumenten aus Gründen, die in dem Empfänger im materiellen Sinn oder in der in § 19 Abs. 3 Z 3 bezeichneten Ansprechperson liegen, unmöglich oder wesentlich erschwert sein wird, kann die Bezirksverwaltungsbehörde dem Empfänger im materiellen Sinn durch Bescheid auftragen, innerhalb einer Frist von mindestens zwei Wochen für das gegenständliche Verfahren einen Zustellungsbevollmächtigten namhaft zu machen. Unter den im ersten Satz genannten Voraussetzungen kann das Amt für Betrugsbekämpfung dem Empfänger im materiellen Sinn auftragen, innerhalb einer Frist von mindestens zwei Wochen für aus der Erhebung resultierende Verfahren einen Zustellungsbevollmächtigten namhaft zu machen. § 10 Abs. 1 zweiter bis vierter Satz und Abs. 2 ZustG ist sinngemäß anzuwenden; die Abgabestelle nach Abs. 1 gilt nicht als Abgabestelle nach § 10 Abs. 2 Z 2 ZustG.
 
@@ -704,15 +706,15 @@ im EU-Mitgliedstaat oder EWR-Staat, in dem der Beschuldigte, gegen den eine Geld
 (2) Teilt die gemäß § 43 um Zustellung oder Vollstreckung ersuchte ausländische Behörde nicht innerhalb eines Monats mit, welche weiteren Maßnahmen sie veranlasst, hat das gemäß § 40 Abs. 4 örtlich zuständige Amt der Landesregierung bzw. die inländische Behörde, das oder die gemäß § 43 um Zustellung oder Vollstreckung ersucht hat, die ausländische Behörde um entsprechende Auskunft zu ersuchen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40181732","since":"2017-01-01"} -->
+<!-- {"label":"§ 45","id":"NOR40261515","since":"2024-04-27","amended_by":"BGBl. I Nr. 45/2024"} -->
 
 **2. Unterabschnitt**
 **Erwirkung der Zustellung der Entscheidungen inländischer Behörden in einem anderen EU-Mitgliedstaat oder EWR-Staat**
 **Grundsätze**
-§ 45. Die inländische Behörde, die eine in § 42 genannte Entscheidung gefällt hat, hat zu veranlassen, dass diese Entscheidung einem Beschuldigten mit Sitz oder Wohnsitz in einem anderen EU-Mitgliedstaat oder EWR-Staat zugestellt wird. Erscheint die Zustellung im Inland nach § 41 und den Regelungen des Zustellgesetzes im Vorhinein aussichtslos oder erweist sie sich als unmöglich, ist eine Zustellung im Mitgliedstaat, in dem der Beschuldigte seinen Sitz oder Wohnsitz hat, entsprechend § 46 zu veranlassen.
+§ 45. Die inländische Behörde, die eine in § 42 genannte Entscheidung gefällt hat, hat zu veranlassen, dass diese Entscheidung einem Beschuldigten mit Sitz oder Wohnsitz in einem anderen EUMitgliedstaat oder EWRStaat zugestellt wird. Erscheint die Zustellung im Inland nach § 41 und den Regelungen des ZustG im Vorhinein aussichtslos oder erweist sie sich als unmöglich, ist zunächst entsprechend § 11 ZustG eine Zustellung im Postweg in demjenigen Mitgliedstaat zu versuchen, in dem der Beschuldigte seinen Sitz oder Wohnsitz hat. Erweist sich der Versuch einer Zustellung im Postweg als ergebnislos oder als für das weitere Verfahren nicht zweckentsprechend, hat die inländische Behörde die Zustellung entsprechend § 46 zu veranlassen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40181733","since":"2017-01-01"} -->
+<!-- {"label":"§ 46","id":"NOR40261516","since":"2024-04-27","amended_by":"BGBl. I Nr. 45/2024"} -->
 
 **Ersuchen um Zustellung in einem anderen EU-Mitgliedstaat oder EWR-Staat**
 § 46. (1) Die Zustellung einer Entscheidung in einem anderen EU-Mitgliedstaat oder EWR-Staat ist durch die inländische Behörde, die die Entscheidung gefällt hat, entweder selbst oder im Weg eines Ersuchens an das gemäß § 40 Abs. 4 örtlich zuständige Amt der Landesregierung zu veranlassen.
@@ -725,8 +727,9 @@ im EU-Mitgliedstaat oder EWR-Staat, in dem der Beschuldigte, gegen den eine Geld
 - 6. die Angabe der Höhe der Geldstrafe;
 - 7. das Datum, bis zu dem spätestens die Entscheidung zugestellt werden sollte.
 (3) Dem Ersuchen sind beizufügen:
-- 1. die zuzustellende Entscheidung;
-- 2. eine Übersetzung der zuzustellenden Entscheidung in eine Amtssprache des EU-Mitgliedstaats oder EWR-Staats, in dem der Beschuldigte seinen Sitz oder Wohnsitz hat.
+- 1. Informationen und Dokumente, aus denen ein vorangegangener Zustellversuch im Postweg nach § 45 hervorgeht;
+- 2. die zuzustellende Entscheidung;
+- 3. eine Übersetzung der zuzustellenden Entscheidung in eine Amtssprache des EU-Mitgliedstaats oder EWR-Staats, in dem der Beschuldigte seinen Sitz oder Wohnsitz hat.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40181734","since":"2017-01-01"} -->
@@ -864,10 +867,10 @@ Das gemäß § 40 Abs. 4 örtlich zuständige Amt der Landesregierung hat nach �
 § 59. Ein Amt der Landesregierung, das entsprechend § 51 Z 2 um Vollstreckung der Entscheidung einer Verwaltungsbehörde ersucht wurde, hat bei örtlicher Zuständigkeit die Bezirksverwaltungsbehörde, die als Vollstreckungsbehörde für den im Ersuchen angeführten Wohnsitz oder Sitz des Verpflichteten örtlich zuständig ist, um Vollstreckung der Entscheidung zu ersuchen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40181747","since":"2017-01-01"} -->
+<!-- {"label":"§ 60","id":"NOR40261517","since":"2024-04-27","amended_by":"BGBl. I Nr. 45/2024"} -->
 
 **Anzuwendendes Verfahrensrecht**
-§ 60. Auf das Verfahren der Vollstreckung verwaltungsbehördlicher Entscheidungen anderer EU-Mitgliedstaaten oder EWR-Staaten sind das Verwaltungsvollstreckungsgesetz 1991 (VVG), BGBl Nr. 53/1991, und § 6 des EU-Verwaltungsstrafvollstreckungsgesetzes (EU-VStVG), BGBl. I Nr. 3/2008, anzuwenden.
+§ 60. Auf das Verfahren der Vollstreckung verwaltungsbehördlicher Entscheidungen anderer EUMitgliedstaaten oder EWRStaaten sind § 54b VStG, das Verwaltungsvollstreckungsgesetz 1991 (VVG), BGBl Nr. 53/1991, und § 6 des EUVerwaltungsstrafvollstreckungsgesetzes (EUVStVG), BGBl. I Nr. 3/2008, anzuwenden.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40181748","since":"2017-01-01"} -->
@@ -948,7 +951,7 @@ Das gemäß § 40 Abs. 4 örtlich zuständige Amt der Landesregierung hat nach �
 - 3. hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40245415","since":"2022-07-20","amended_by":"BGBl. I Nr. 111/2022"} -->
+<!-- {"label":"§ 72","id":"NOR40261518","since":"2024-04-27","amended_by":"BGBl. I Nr. 45/2024"} -->
 
 **Inkrafttreten**
 § 72. (1) Dieses Bundesgesetzes tritt mit 1. Jänner 2017 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2016 ereignen.
@@ -963,3 +966,4 @@ Das gemäß § 40 Abs. 4 örtlich zuständige Amt der Landesregierung hat nach �
 (10) Die §§ 1 Abs. 2, 3, 5 bis 9, 2 Abs. 2, 3 und 4, 3 Abs. 5 und 7, 12 Abs. 1 Z 3 bis 6, 14 samt Überschrift, 15 Abs. 2, 19, 21, 22, 24 Abs. 1 erster Satz, 25a, 26 bis 28 samt Überschriften, 29 Abs. 1, 33, 34 samt Überschrift, 35 Abs. 2 und 4 und die Überschrift zu § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2021 treten mit 1. September 2021 in Kraft und sind auf Entsendungen und Überlassungen anzuwenden, die nach dem 31. August 2021 begonnen haben. Die §§ 2 Abs. 3 und 35 Abs. 6 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 174/2021 treten mit Ablauf des 31. August 2021 außer Kraft und sind auf Sachverhalte anzuwenden, die sich vor dem 1. September 2021 ereignet haben. Die §§ 2 Abs. 3 und 3 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2021 gelten nicht für Arbeitnehmer im Sinne des § 1 Abs. 9. Die §§ 11 Abs. 1 Z 3, 20 Abs. 1 und 2 Z 1, 32 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2021 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft. Die §§ 26 bis 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2021 sind auf alle zum Zeitpunkt des Inkrafttretens dieser Bestimmungen anhängigen Verfahren einschließlich von Verfahren vor dem Verwaltungsgerichtshof und Verfassungsgerichtshof anzuwenden.
 (11) § 1 Abs. 9, § 1a samt Überschrift, § 2 Abs. 3a und die §§ 17a, 17b und 18a samt Überschriften sowie § 19 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2022 treten mit 2. Februar 2022 in Kraft. § 1 Abs. 8 Z 1, § 2 Abs. 5, § 12 Abs. 1, § 15 Abs. 2, § 19a samt Überschrift, § 21a samt Überschrift, § 22 Abs. 1a und 1c, § 23, § 26a samt Überschrift, §§ 27a bis 27c samt Überschrift, § 35 Abs. 1, 2 und 4 und § 41 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2022 treten mit Ablauf des Tages ihrer Kundmachung in Kraft und sind auf Entsendungen anzuwenden, die nach dem Tag ihrer Kundmachung begonnen haben. Meldungen nach § 19 Abs. 7, die für mobile Arbeitnehmer im Sinne der Richtlinie (EU) 2020/1057 vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 111/2022 erstattet wurden, gelten für den in der Meldung genannten Zeitraum weiter.
 (12) § 2 Abs. 3 und § 3 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2021 gelten ab dem 2. Februar 2022 auch für Arbeitnehmer im Sinne des § 1 Abs. 9.
+(13) § 12 Abs. 1a und 1b, § 19 Abs. 2 bis 4 und 7, § 21 Abs. 2, § 23, die Überschrift zu § 27a, § 27a Abs. 2, § 31 und § 41 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2024 treten mit Ablauf des Tages ihrer Kundmachung in Kraft und sind auf Entsendungen, Überlassungen und Einsätze anzuwenden, die nach dem Tag ihrer Kundmachung begonnen haben. § 32 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2024 tritt mit Ablauf des Tages der Kundmachung in Kraft und ist auch auf Verwaltungsstrafverfahren anzuwenden, die zum Zeitpunkt des Inkrafttretens dieser Bestimmung vor der Bezirksverwaltungsbehörde oder dem Landesverwaltungsgericht anhängig sind.
