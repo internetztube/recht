@@ -77,7 +77,7 @@ language_status: "official"
 (6) Die Verlängerung der Akkreditierung als Privatuniversität erfolgt gemäß den Voraussetzungen des § 3 Abs. 1 und § 4 Abs. 1.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40237253","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 5","id":"NOR40261593","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Organisation und Personal**
 § 5. (1) Jede Privathochschule hat durch Erlassung einer Satzung die zur Erfüllung ihrer Aufgaben erforderlichen Ordnungsvorschriften festzulegen. Die Satzung hat die Prinzipien der Hochschulautonomie zu achten und den internationalen hochschulischen Standards zu entsprechen. Die Satzung ist zu veröffentlichen.
@@ -88,7 +88,7 @@ language_status: "official"
 - 4. Gewährleistung der Mitsprache der Studierenden in akademischen Angelegenheiten;
 - 5. Bestimmungen über die Studien;
 - 6. Richtlinien für akademische Ehrungen;
-- 7. Richtlinien für Berufungsverfahren an Privathochschulen oder Berufungs- und Habilitationsverfahren an Privatuniversitäten.
+- 7. Richtlinien für Berufungsverfahren an Privathochschulen oder Berufungs- und Habilitationsverfahren an Privatuniversitäten;
 (3) Die Privathochschule und die dort tätigen Personen sind berechtigt, sonstige Bezeichnungen und Titel des Universitätswesens zu verwenden, und zwar jeweils mit dem Zusatz „der Privathochschule“ oder „der Privatuniversität …“. Die Verwendung der Bezeichnungen und Titel gemäß Universitätsgesetz 2002 – UG, BGBl. I Nr. 120/2002, ist nur zulässig, sofern den diesen Bestimmungen zugrundeliegenden Voraussetzungen und Verfahren sinngemäß entsprochen wird.
 (4) Die Lehrenden der Privathochschule sind hinsichtlich der Bestimmungen des Niederlassungs- und Aufenthaltsgesetzes, BGBl. I Nr. 100/2005, und des Ausländerbeschäftigungsgesetzes, BGBl. Nr. 218/1975, sowie der auf der Grundlage dieser Bundesgesetze erlassenen Verordnungen den Lehrenden an öffentlichen österreichischen Universitäten gleichgestellt.
 (5) Die Privathochschulen haben die Gleichstellung der Geschlechter und die ausgeglichene Repräsentanz der Geschlechter in allen Positionen und Funktionen zu beachten. Privathochschulen in der Form juristischer Personen des privaten Rechts haben das Gleichbehandlungsgesetz (GlBG), BGBl. I Nr. 66/2004, zu beachten.
@@ -211,7 +211,7 @@ language_status: "official"
 § 13. Die in diesem Bundesgesetz enthaltenen Verweisungen auf andere Bundesgesetze gelten als Verweisungen auf die jeweils geltende Fassung.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40258254","since":"2024-01-01","amended_by":"BGBl. I Nr. 188/2023"} -->
+<!-- {"label":"§ 14","id":"NOR40261599","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Inkrafttreten, Außerkrafttreten, Übergangsbestimmungen und Vollziehung**
 § 14. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2021 in Kraft.
@@ -234,3 +234,11 @@ language_status: "official"
 (9) Die Akkreditierung von Lehrgängen zur Weiterbildung und Universitätslehrgängen gemäß § 8 Abs. 4 in der Fassung vor dem 1. Oktober 2021 ist bis zum 30. September 2023 möglich.
 (10) Die Zulassung zu einem Universitätslehrgang gemäß § 3 Abs. 4 PUG sowie Lehrgängen zur Weiterbildung und Universitätslehrgängen gemäß § 8 Abs. 4 dieses Bundesgesetzes in der Fassung vor dem 1. Oktober 2021 ist bis längstens 30. September 2023 zulässig. Teilnehmerinnen und Teilnehmer, die bis zum 30. September 2023 in Lehrgänge zur Weiterbildung oder Universitätslehrgänge aufgenommen werden, haben den Lehrgang oder Universitätslehrgang ab dem 1. Oktober 2023 binnen der dreifachen Dauer der im Curriculum festgelegten Studienzeit abzuschließen. Für diese Teilnehmerinnen und Teilnehmer sind die Bestimmungen dieses Bundesgesetzes in der Fassung vor dem 1. Oktober 2021 weiterhin anzuwenden.
 (11) § 6 Abs. 2 tritt mit Ablauf des 31. Dezember 2023 außer Kraft.
+(12) § 2 Abs. 1 Z 1 und 2, Abs. 2 Z 5, Abs. 3 Z 4, Abs. 4 und 5, § 5 Abs. 1, Abs. 2 Z 1, 2, 5 und 8 sowie Abs. 2a und Abs. 3, § 7 Abs. 1 Z 5, 6 und 7 und Abs. 6, § 8 Abs. 4, 5 und 6, § 10a Abs. 3, 7, 8, 8a und 9, § 10b Abs. 1, § 12 Abs. 1 und 2 sowie § 14 Abs. 4 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2024 treten mit 1. Juli 2024 in Kraft.
+(13) Abweichend von Abs. 12 kommt § 5 Abs. 1, Abs. 2 Z 1 und Abs. 2a in der Fassung des Bundesgesetzes BGBl I Nr. I 50/2024 für bereits akkreditierte Privathochschulen ab dem 1. Jänner 2027 zur Anwendung.
+(14) § 7 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2024 kommt für Programmakkreditierungen, die ab dem 1. Jänner 2023 erteilt wurden, zur Anwendung.
+(15) Die Veröffentlichung der Verträge gemäß § 8 Abs. 6, die zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 50/2024 als einschlägige Studien bereits akkreditiert sind, hat bis spätestens 31. Dezember 2025 zu erfolgen.
+(16) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2024 ist für zum Zeitpunkt des Inkrafttretens des genannten Bundesgesetzes bei der Agentur für Qualitätssicherung und Akkreditierung Austria anhängige Verfahren anzuwenden.
+(17) § 10a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2024 kommt für institutionelle Akkreditierungen, die ab dem 1. Jänner 2022 erteilt wurden, zur Anwendung.
+(18) Die Zulassung zu einem Hochschul- oder Universitätslehrgang gemäß § 10a Abs. 8 letzter Satz in der Fassung des BGBI. I Nr. 177/2021, ist bis längstens 30. September 2024 zulässig. Teilnehmerinnen und Teilnehmer, die bis zum 30. September 2024 zu diesen Lehrgängen aufgenommen wurden, haben den Hochschul- oder Universitätslehrgang ab 1. Oktober 2024 binnen der dreifachen Dauer der im Curriculum festgelegten Studienzeit abzuschließen. Für diese Teilnehmerinnen und Teilnehmer sind die Bestimmungen dieses Bundesgesetzes in der Fassung vor dem 1. Juli 2024 weiterhin anzuwenden.
+(19) Änderungen in der Satzung, die aufgrund von § 2 und § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2024 notwendig sind, sind bis zum Ablauf des 30. August 2025 umzusetzen.
