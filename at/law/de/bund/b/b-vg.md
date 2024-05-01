@@ -120,12 +120,12 @@ Artikel 10. (1) Bundessache ist die Gesetzgebung und die Vollziehung in folgende
 (Anm.: Abs. 4 bis 6 aufgehoben durch BGBl. Nr. 1013/1994)
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR40211942","since":"2020-01-01","amended_by":"BGBl. I Nr. 14/2019"} -->
+<!-- {"label":"Art. 11","id":"NOR40261486","since":"2024-05-01","amended_by":"BGBl. I Nr. 47/2024"} -->
 
 Artikel 11. (1) Bundessache ist die Gesetzgebung, Landessache die Vollziehung in folgenden Angelegenheiten:
 - 1. Staatsbürgerschaft;
 - 2. berufliche Vertretungen, soweit sie nicht unter Art. 10 fallen, jedoch mit Ausnahme jener auf land- und forstwirtschaftlichem Gebiet sowie auf dem Gebiet des Berg- und Schiführerwesens und des in den selbständigen Wirkungsbereich der Länder fallenden Sportunterrichtswesens;
-- 3. Volkswohnungswesen mit Ausnahme der Förderung des Wohnbaus und der Wohnhaussanierung;
+- 3. Volkswohnungswesen mit Ausnahme der Förderung des Wohnbaus, der Förderung der Wohnhaussanierung und der Erhebung öffentlicher Abgaben zum Zweck der Vermeidung der Nicht- oder Mindernutzung;
 - 4. Straßenpolizei;
 - 5. Assanierung;
 - 6. Binnenschifffahrt hinsichtlich der Schifffahrtskonzessionen, Schifffahrtsanlagen und Zwangsrechte an solchen Anlagen, soweit sie sich nicht auf die Donau, den Bodensee, den Neusiedlersee und auf Grenzstrecken sonstiger Grenzgewässer bezieht; Strom- und Schifffahrtspolizei auf Binnengewässern mit Ausnahme der Donau, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer;
@@ -1923,7 +1923,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR40260259","since":"2024-02-27","amended_by":"BGBl. I Nr. 5/2024"} -->
+<!-- {"label":"Art. 151","id":"NOR40261487","since":"2024-05-01","amended_by":"BGBl. I Nr. 47/2024"} -->
 
 Artikel 151. (1) Die Art. 78d und 118 Abs. 8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Jänner 1992 in Kraft. Am 1. Jänner 1992 vorhandene Wachkörper bleiben in ihrem Bestand unberührt; diese Bestimmung tritt mit 1. Jänner 1992 in Kraft.
 (2) Die Art. 10 Abs. 1 Z 7, 52a, 78a bis 78c, Art. 102 Abs. 2, die Bezeichnungsänderungen im dritten Hauptstück und in Art. 102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Mai 1993 in Kraft.
@@ -2064,6 +2064,7 @@ Art. 51a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2003 ist bis zum Abla
 (66) Art. 117 Abs. 3 in der Fassung des Art. 5 Z 1 des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft. Art. 117 Abs. 3 in der Fassung des Art. 5 Z 2 des genannten Bundesgesetzes tritt mit 1. Juli 2023 in Kraft.
 (67) Art. 20 Abs. 5, Art. 122 Abs. 4 und Art. 123 Abs. 2 in der Fassung des Art. 1 des Bundesgesetzes BGBl. I Nr. 141/2022 treten mit 1. Jänner 2023 in Kraft. Art. 20 Abs. 5 in der Fassung des Art. 1 des Bundesgesetzes BGBl. I Nr. 141/2022 ist ausschließlich auf Studien, Gutachten und Umfragen anzuwenden, die ab diesem Zeitpunkt in Auftrag gegeben werden.
 (68) Art. 15 Abs. 7 und Art. 131 Abs. 4 und Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2024 treten mit Ablauf des Tages der Kundmachung in Kraft. Art. 22a, Art. 30 Abs. 7, Art. 52 Abs. 3a, Art. 67a Abs. 3, Art. 121 Abs. 5, Art. 148b Abs. 1 zweiter Satz und Abs. 2 und Art. 148e in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2024 treten mit 1. September 2025 in Kraft; gleichzeitig treten Art. 20 Abs. 3 bis 5, das Auskunftspflicht-Grundsatzgesetz, BGBl. Nr. 286/1987, das Auskunftspflichtgesetz, BGBl. Nr. 287/1987, und die die Angelegenheiten der Auskunftspflicht gemäß Art. 20 Abs. 4 regelnden landesgesetzlichen Bestimmungen außer Kraft. Art. 22a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2024 ist nur auf Informationen von allgemeinem Interesse anzuwenden, die ab dem 1. September 2025 entstehen; früher entstandene Informationen von allgemeinem Interesse können nach Maßgabe der genannten Bestimmung veröffentlicht werden. Auf die am 1. September 2025 anhängigen Verfahren gemäß den Auskunftspflichtgesetzen des Bundes und der Länder sind Art. 20 Abs. 3 und 4 in der bis zu diesem Zeitpunkt geltenden Fassung, die auf Grund des Art. 20 Abs. 4 erlassenen Gesetze und die auf deren Grundlage erlassenen Verordnungen weiter anzuwenden.
+(69) Art. 11 Abs. 1 Z 3 in der Fassung des Bundesverfassungsgesetzes BGBl. I Nr. 47/2024 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesverfassungsgesetzes in Kraft.
 (____________________
 Anm. 1: Die Vereinbarung tritt mit 1.1.2020 in Kraft, vgl. BGBl. I Nr. 106/2019.)
 
