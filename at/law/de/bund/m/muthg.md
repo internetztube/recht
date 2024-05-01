@@ -549,7 +549,7 @@ zu übermitteln.
 insofern Auskünfte über die Behandlung zu erteilen, als diese das Vertrauensverhältnis zur behandelten Person nicht gefährden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40217998","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 32","id":"NOR40261760","since":"2024-05-01","amended_by":"BGBl. I Nr. 49/2024"} -->
 
 **Verschwiegenheitspflicht**
 § 32. (1) Musiktherapeuten (Musiktherapeutinnen) sowie ihre Hilfspersonen einschließlich Studierende der Musiktherapie sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes oder ihrer praktischen musiktherapeutischen Ausbildung anvertrauten oder bekannt gewordenen Geheimnisse verpflichtet.
@@ -564,7 +564,7 @@ nachkommen.
 - 3. nicht handlungs- oder entscheidungsfähige oder wegen Gebrechlichkeit, Krankheit oder einer geistigen Behinderung wehrlose Volljährige misshandelt, gequält, vernachlässigt oder sexuell missbraucht werden oder worden sind.
 (5) Eine Pflicht zur Anzeige nach Abs. 4 besteht nicht, wenn
 - 1. die Anzeige dem ausdrücklichen Willen der volljährigen handlungs- oder entscheidungsfähigen Patientin/des volljährigen handlungs- oder entscheidungsfähigen Patienten widersprechen würde, sofern keine unmittelbare Gefahr für diese/diesen oder eine andere Person besteht, oder
-- 2. die Anzeige im konkreten Fall die berufliche Tätigkeit beeinträchtigen würde, deren Wirksamkeit eines persönlichen Vertrauensverhältnisses bedarf, sofern nicht eine unmittelbare Gefahr für diese oder eine andere Person besteht, oder
+- 2. die Anzeige im konkreten Fall die berufliche Tätigkeit beeinträchtigen würde, deren Wirksamkeit eines persönlichen Vertrauensverhältnisses bedarf, oder
 - 3. Musiktherapeuten (Musiktherapeutinnen), die ihre berufliche Tätigkeit im Dienstverhältnis ausüben, eine entsprechende Meldung an den Dienstgeber erstattet haben und durch diesen eine Anzeige an die Kriminalpolizei oder die Staatsanwaltschaft erfolgt ist.
 (6) Weiters kann in Fällen des Abs. 4 Z 2 die Anzeige unterbleiben, wenn sich der Verdacht gegen einen Angehörigen (§ 72 StGB) richtet, sofern dies das Wohl des Kindes oder Jugendlichen erfordert und eine Mitteilung an die Kinder- und Jugendhilfeträger und gegebenenfalls eine Einbeziehung einer Kinderschutzeinrichtung an einer Krankenanstalt erfolgt.
 
@@ -590,9 +590,9 @@ nachkommen.
 (6) Der geschädigte Dritte kann den ihm zustehenden Schadenersatzanspruch im Rahmen des betreffenden Versicherungsvertrages auch gegen den Versicherer geltend machen. Der Versicherer und der ersatzpflichtige Versicherte haften als Gesamtschuldner.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40179911","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 35","id":"NOR40261761","since":"2024-05-01","amended_by":"BGBl. I Nr. 49/2024"} -->
 
-**7. Abschnitt**
+**8. Abschnitt**
 **Strafbestimmungen**
 **Strafbestimmungen**
 § 35. (1) Wer
@@ -611,16 +611,16 @@ zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zustän
 (5) Die Verjährungsfrist beträgt abweichend von § 31 Abs. 1 Verwaltungsstrafgesetz 1991 (VStG), BGBl. Nr. 52/1991, ein Jahr.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40205103","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
+<!-- {"label":"§ 36","id":"NOR40261855","since":"2024-05-01","amended_by":"BGBl. I Nr. 49/2024"} -->
 
-**8. Abschnitt**
+**9. Abschnitt**
 **Übergangsbestimmungen**
 **Berechtigung zur eigenverantwortlichen Berufsausübung der Musiktherapie**
 § 36. (1) Der Bundesminister (Die Bundesministerin) für Gesundheit, Familie und Jugend hat, erforderlichenfalls nach Einholung eines Sachverständigengutachtens und allenfalls einer persönlichen Anhörung, auch jene Personen in die Musiktherapeutenliste einzutragen, die die Eintragung in die Musiktherapeutenliste bis längstens zwei Jahren nach Inkrafttreten dieses Bundesgesetzes beim Bundesminister (bei der Bundesministerin) für Gesundheit, Familie und Jugend beantragt haben und folgende Voraussetzungen erfüllen:
 - 1. Nachweis der Universitätsreife,
 - 2. Glaubhaftmachung einer zumindest insgesamt dreijährigen musiktherapeutischen Tätigkeit im Ausmaß von zumindest zehn Therapieeinheiten pro Woche in den letzten zehn Jahren vor Inkrafttreten dieses Bundesgesetzes,
 - 3. Handlungsfähigkeit in allen Belangen im Hinblick auf die Berufsausübung,
-- 4. Nachweis der zur Erfüllung der Berufspflichten erforderlichen gesundheitliche Eignung,
+- 4. Nachweis der zur Erfüllung der Berufspflichten erforderlichen gesundheitliche (Anm. 1) Eignung,
 - 5. Nachweis der zur Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit sowie
 - 6. entweder Nachweis der erfolgreichen Absolvierung einer der nachfolgenden Ausbildungen:
   - a) Sonderlehrgang für Musikheilkunde an der Akademie für Musik und darstellende Kunst Wien,
@@ -636,6 +636,8 @@ zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zustän
 (4) Die im Abs. 1 genannten Personen sind nach Eintragung in die Musiktherapeutenliste zur Führung der Berufsbezeichnung „Musiktherapeut“ („Musiktherapeutin“) berechtigt und im Zusammenhang mit der Berufsausübung hiezu verpflichtet.
 (5) Personen mit einer Qualifikation gemäß Abs. 1 Z 7 haben nach Eintragung in die Musiktherapeutenliste, abweichend von § 28, in- oder ausländische Fortbildungsveranstaltungen einschließlich Supervision insgesamt im Ausmaß von 180 Einheiten innerhalb eines Zeitraumes von drei Jahren ab dem Zeitpunkt der Eintragung in die Musiktherapeutenliste zu absolvieren. Die Absolvierung dieser besonderen Fortbildung ist dem Bundesminister (der Bundesministerin) für Gesundheit, Familie und Jugend unaufgefordert unmittelbar nach Ablauf dieser Frist schriftlich nachzuweisen. Die ungerechtfertigte Nichterfüllung gilt als Wegfall einer für die Berufsausübung der Musiktherapie erforderlichen Voraussetzung.
 (6) Im Übrigen sind die Bestimmungen dieses Bundesgesetzes anzuwenden.
+(_______
+Anm. 1: Art. 2 Z 16 der Novelle BGBl. I Nr. 49/2024 lautet: „In … § 36 Abs. 1 Z 4 … wird jeweils nach dem Wort „gesundheitlichen“ der Klammerausdruck „(somatischen und psychischen)“ eingefügt.“ Diese Anweisung konnte nicht durchgeführt werden.)
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40205104","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
@@ -661,15 +663,15 @@ absolviert wurden,
 Anm. 1: Art. 2 Z 16 der Novelle BGBl. I Nr. 49/2024 lautet: „In … § 37 Abs. 1 Z 5 wird jeweils nach dem Wort „gesundheitlichen“ der Klammerausdruck „(somatischen und psychischen)“ eingefügt.“ Diese Anweisung konnte nicht durchgeführt werden.)
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40099621","since":"2009-07-01"} -->
+<!-- {"label":"§ 38","id":"NOR40261763","since":"2024-05-01","amended_by":"BGBl. I Nr. 49/2024"} -->
 
-**9. Abschnitt**
+**10. Abschnitt**
 **Schlussbestimmungen**
 **Vollziehung**
 § 38. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister (die Bundesministerin) für Gesundheit, Familie und Jugend betraut.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40205105","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
+<!-- {"label":"§ 39","id":"NOR40261764","since":"2024-05-01","amended_by":"BGBl. I Nr. 49/2024"} -->
 
 **Inkrafttreten**
 § 39. (1) Dieses Bundesgesetz tritt mit 1. Juli 2009 in Kraft.
@@ -679,3 +681,4 @@ Anm. 1: Art. 2 Z 16 der Novelle BGBl. I Nr. 49/2024 lautet: „In … § 37 Abs.
 - 1. das Inhaltsverzeichnis, § 3a samt Überschrift und § 19 Abs. 4 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, in Kraft und
 - 2. § 30 Abs. 3 außer Kraft.
 (5) § 12 Abs. 2 Z 1, § 13 Abs. 2 Z 1, § 18 Abs. 1, 2, 3 und 4, § 27 Abs. 4 und 5, § 30 Abs. 1 Z 5, § 30 Abs. 2 und 6, § 31 Abs. 2 Z 1, § 32 Abs. 2, § 34 Abs. 5, § 36 Abs. 1 Z 3 und § 37 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 treten mit 1. Juli 2018 in Kraft.
+(6) §§ 12 Abs. 2 und 13 Abs. 2, § 14 Abs. 1, 1a und 3, § 14a Abs. 1 Z 3, Abs. 2, 3, 6, 7 und 8, § 14e Abs. 1, § 15 Abs. 2, 4, 5, 6, 7, 8, 9 und 10, § 15a samt Überschrift, §§ 16, 16a, 17 und 18 samt Überschriften, § 20 Abs. 3, § 26 Abs. 1 Z 1, Abs. 2 Z 1 und Abs. 5, § 27 Abs. 6, § 27a samt Überschrift, § 32 Abs. 5 Z 1, §§ 34a bis 34e samt Überschriften, § 36 Abs. 1 Z 4 sowie § 37 Abs. 1 Z 5 und § 37a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2024 treten mit 1. Jänner 2025 in Kraft; gleichzeitig tritt § 6 Abs. 4 außer Kraft.
