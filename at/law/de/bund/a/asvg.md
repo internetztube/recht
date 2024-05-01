@@ -1334,7 +1334,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 2 300,10 €
 gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40259098","since":"2024-01-01","amended_by":"BGBl. I Nr. 200/2023"} -->
+<!-- {"label":"§ 49","id":"NOR40261473","since":"2024-05-01","amended_by":"BGBl. I Nr. 46/2024"} -->
 
 **Entgelt.**
 § 49. (1) Unter Entgelt sind die Geld- und Sachbezüge zu verstehen, auf die der pflichtversicherte Dienstnehmer (Lehrling) aus dem Dienst(Lehr)verhältnis Anspruch hat oder die er darüber hinaus auf Grund des Dienst(Lehr)verhältnisses vom Dienstgeber oder von einem Dritten erhält.
@@ -1384,7 +1384,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
   - c) der MitarbeiterInnenrabatt im Einzelfall 20% nicht übersteigt oder – soweit dies nicht zur Anwendung kommt – der Gesamtbetrag der MitarbeiterInnenrabatte 1 000 Euro im Kalenderjahr nicht übersteigt.
 - 30. steuerfreie Zulagen und Bonuszahlungen nach § 124b Z 350 lit. a, steuerfreie Teuerungsprämien nach § 124b Z 408 lit. a und b sowie steuerfreie Mitarbeiterprämien nach § 124b Z 447 EStG 1988;
 - 31. der Wert der digitalen Arbeitsmittel, die Dienstgeber/innen ihren Dienstnehmer/inne/n für die berufliche Tätigkeit unentgeltlich überlassen, und ein Homeoffice-Pauschale, wenn und soweit dieses nach § 26 Z 9 lit. a EStG 1988 nicht zu den Einkünften aus nichtselbständiger Arbeit gehört;
-- 32. steuerfreie Zuschüsse oder sonstige Leistungen nach § 3 Abs. 1 Z 38 lit. a dritter Teilstrich und lit. c EStG 1988.
+- 32. steuerfreie Zuschüsse oder sonstige Leistungen nach § 3 Abs. 1 Z 38 lit. a dritter Teilstrich und lit. c EStG 1988;
 (4) Der Dachverband kann, wenn dies zur Wahrung einer einheitlichen Beurteilung der Beitragspflicht bzw. Beitragsfreiheit von Bezügen dient, nach Anhörung der Interessenvertretungen der Dienstnehmer und Dienstgeber feststellen, ob und inwieweit Bezüge im Sinne des Abs. 3 Z 1, 2, 6 oder 11 nicht als Entgelt im Sinne des Abs. 1 gelten. Die Feststellung hat auch das Ausmaß (Höchstausmaß) der Bezüge bzw. Bezugsteile zu enthalten, das nicht als Entgelt im Sinne des Abs. 1 gilt. Derartige Feststellungen sind im Internet zu verlautbaren und für alle Sozialversicherungsträger und Behörden verbindlich. Die Feststellungen sind rückwirkend ab dem Wirksamkeitsbeginn der zugrundeliegenden Regelungen im Sinne des Abs. 3 vorzunehmen.
 (5) Die Bestimmungen der Abs. 1 bis 4 sind auf den Arbeitsverdienst der im § 44 Abs. 1 Z. 4 bezeichneten Personen sinngemäß anzuwenden. Die besonderen Lohnzuschläge (Unkostenzuschläge) gelten jedoch bei den Heimarbeitern, soweit sie 10 v. H. des Entgelts nicht übersteigen, bei den den Heimarbeitern arbeitsrechtlich gleichgestellten Personen (Zwischenmeister, Stückmeister), soweit sie 25 v. H. des Entgelts nicht übersteigen, nicht als Entgelt im Sinne der Abs. 1 und 2. Bei den Zwischenmeistern (Stückmeistern) gelten ferner die Beträge, die von diesen Personen an die in ihrem Betrieb beschäftigten Dienstnehmer und Heimarbeiter als Arbeitslohn gezahlt werden, ferner die Dienstgeberanteile am Sozialversicherungsbeitrag (Arbeitslosenversicherungsbeitrag), der Dienstgeberanteil am Wohnbauförderungsbeitrag, der Dienstgeberbeitrag nach den besonderen Vorschriften über den Familienlastenausgleich und der Entgeltfortzahlungsbeitrag nach dem Entgeltfortzahlungsgesetz nicht als Entgelt im Sinne der Abs. 1 und 2. Über das im zweiten Satz bestimmte Ausmaß hinaus werden besondere Lohnzuschläge (Unkostenzuschläge) nur dann als nicht zum Entgelt gehörend anerkannt, wenn und insoweit sich dies auf Grund von Nachweisungen im Einzelfall bei sinngemäßer Anwendung des Abs. 3 als gerechtfertigt erweist.
 (6) Die Versicherungsträger, die Verwaltungsbehörden, das Bundesverwaltungsgericht und die Landesverwaltungsgerichte sind an rechtskräftige Entscheidungen der Gerichte, in denen Entgeltansprüche des Dienstnehmers (Lehrlings) festgestellt werden, gebunden. Dieser Bindung steht die Rechtskraft der Beitragsvorschreibung nicht entgegen. Diese Bindung tritt nicht ein, wenn der gerichtlichen Entscheidung kein streitiges Verfahren vorangegangen ist oder ein Anerkenntnisurteil gefällt oder ein gerichtlicher Vergleich geschlossen wurde. Die Gerichte erster Instanz haben je eine Ausfertigung der rechtskräftigen Entscheidungen über Entgeltansprüche von Dienstnehmern (Lehrlingen) binnen vier Wochen ab Rechtskraft an die Österreichische Gesundheitskasse zu übersenden; gleiches gilt für gerichtliche Vergleiche über die genannten Ansprüche.
@@ -2331,7 +2331,7 @@ zu entsenden. Bei der Entsendung ist das Verhältnis der Finanzierungsverantwort
 (2) Bei Personen, die mit Dienstleistungsscheck entlohnt werden, entsteht ein Anspruch auf Leistungen der Krankenversicherung nur dann, wenn die für das Bestehen der Pflichtversicherung maßgeblichen Dienstleistungsschecks spätestens bis zum Ablauf des nächsten Kalendermonates an die Österreichische Gesundheitskasse übermittelt wurden, es sei denn, dass der Dienstnehmer/die Dienstnehmerin schwer wiegende Gründe für die verspätete Übermittlung nachweist.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40206234","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
+<!-- {"label":"§ 86","id":"NOR40261465","since":"2024-05-01","amended_by":"BGBl. I Nr. 46/2024"} -->
 
 **Anfall der Leistungen.**
 § 86. (1) Soweit nichts anderes bestimmt ist, fallen die sich aus den Leistungsansprüchen ergebenden Leistungen mit dem Entstehen des Anspruches (§ 85) an.
@@ -2341,7 +2341,7 @@ zu entsenden. Bei der Entsendung ist das Verhältnis der Finanzierungsverantwort
 - 2. Alle übrigen Pensionen fallen mit Erfüllung der Anspruchsvoraussetzungen an, wenn sie auf einen Monatsersten fällt, sonst mit dem der Erfüllung der Voraussetzungen folgenden Monatsersten, sofern die Pension binnen einem Monat nach Erfüllung der Voraussetzungen beantragt wird. Wird der Antrag auf die Pension erst nach Ablauf dieser Frist gestellt, so fällt die Pension mit dem Stichtag an. Für den Anfall einer Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit ist zusätzlich die Aufgabe oder Karenzierung der Tätigkeit, auf Grund welcher der (die) Versicherte als invalid (berufsunfähig, dienstunfähig) gilt, erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe 3 nach § 4 des Bundespflegegeldgesetzes, BGBl. Nr. 110/1993, oder nach den Bestimmungen der Landespflegegeldgesetze. Werden dem (der) Versicherten medizinische oder berufliche Maßnahmen der Rehabilitation gewährt und sind ihm (ihr) diese Maßnahmen unter Berücksichtigung der Dauer und des Umfanges seiner (ihrer) Ausbildung sowie der von ihm (ihr) bisher ausgeübten Tätigkeit zumutbar, so fällt die Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit erst dann an, wenn durch die Rehabilitationsmaßnahmen die Wiedereingliederung des (der) Versicherten in das Berufsleben nicht bewirkt werden kann.
 (4) Leistungen aus der Unfallversicherung fallen, wenn innerhalb von zwei Jahren nach Eintritt des Versicherungsfalles weder der Anspruch von Amts wegen festgestellt noch ein Antrag auf Feststellung des Anspruches gestellt wurde, mit dem Tag der späteren Antragstellung bzw. mit dem Tag der Einleitung des Verfahrens an, das zur Feststellung des Anspruches führt. Wird eine Unfallmeldung innerhalb von zwei Jahren nach Eintritt des Versicherungsfalles erstattet, so gilt der Zeitpunkt des Einlangens der Unfallmeldung beim Unfallversicherungsträger als Tag der Einleitung des Verfahrens, wenn dem Versicherten zum Zeitpunkt der späteren Antragstellung oder Einleitung des Verfahrens noch ein Anspruch auf Rentenleistungen zusteht. Wird für ein doppelt verwaistes Kind ein Antrag auf Waisenrente nach einem Elternteil gestellt, so ist dieser Antrag rechtswirksam für den Anspruch auf Waisenrente bzw. Waisenpension nach beiden Elternteilen und gilt für alle Unfallversicherungsträger bzw. Pensionsversicherungsträger nach diesem oder einem anderen Bundesgesetz.
 (5) Entfällt für eine Leistung aufgrund der Bestimmung des § 235 Abs. 3 lit. c die Wartezeit, so fällt diese Leistung frühestens mit dem Tag der Entlassung des Versicherten aus dem Präsenz- oder Ausbildungsdienst an.
-(6) Abweichend von Abs. 3 Z 2 fallen bei einer Entziehung des Rehabilitationsgeldes nach § 99 Abs. 3 Z 1 lit. b sublit. dd die Leistungen aus dem Versicherungsfall der geminderten Arbeitsfähigkeit ohne weitere Antragstellung an, wobei Stichtag im Sinne des § 223 Abs. 2 der der Wirksamkeit der Entziehung folgende Tag ist und die Wartezeit (§ 236) als erfüllt gilt.
+(6) Bei einer Entziehung des Rehabilitationsgeldes nach § 99 Abs. 3 Z 1 lit. b sublit. dd fallen die Leistungen aus dem Versicherungsfall der geminderten Arbeitsfähigkeit ohne weitere Antragstellung mit dem Stichtag an, wobei Stichtag im Sinne des § 223 Abs. 2 der der Wirksamkeit der Entziehung folgende Tag ist und die Wartezeit (§ 236) als erfüllt gilt. Abs. 3 Z 2 dritter Satz ist anzuwenden.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12093548","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
@@ -2462,7 +2462,7 @@ zu entsenden. Bei der Entsendung ist das Verhältnis der Finanzierungsverantwort
 § 98a. Die Exekutionsordnung regelt, inwieweit Leistungsansprüche nach diesem Bundesgesetz pfändbar sind.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40211061","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 99","id":"NOR40261466","since":"2024-05-01","amended_by":"BGBl. I Nr. 46/2024"} -->
 
 **Entziehung von Leistungsansprüchen.**
 § 99. (1) Sind die Voraussetzungen des Anspruches auf eine laufende Leistung nicht mehr vorhanden, so ist die Leistung zu entziehen, sofern nicht der Anspruch gemäß § 100 Abs. 1 ohne weiteres Verfahren erlischt.
@@ -2472,11 +2472,11 @@ zu entsenden. Bei der Entsendung ist das Verhältnis der Finanzierungsverantwort
 (3) Die Entziehung einer Leistung wird wirksam
 - 1. mit dem Ablauf des Kalendermonates, der auf die Zustellung des Bescheides folgt,
   - a) wenn der Entziehungsgrund in der Wiederherstellung oder Besserung des körperlichen oder geistigen Zustandes der anspruchsberechtigten Person liegt;
-  - b) wenn im Fall des Bezuges von Rehabilitationsgeld unter Inanspruchnahme des Kompetenzzentrums Begutachtung (§ 307g) oder der Begutachtungsstelle der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau festgestellt wird, dass
+  - b) wenn im Fall des Bezuges von Rehabilitationsgeld unter Inanspruchnahme des Kompetenzzentrums Begutachtung (§ 307g nach diesem Bundesgesetz, § 171a GSVG und § 163a BSVG) oder der Begutachtungsstelle der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau festgestellt wird, dass
     - aa) vorübergehende Invalidität (Berufsunfähigkeit) nicht mehr vorliegt oder
     - bb) die zu rehabilitierende Person die ihr zumutbare Mitwirkung an medizinischen Maßnahmen der Rehabilitation verweigert oder
     - cc) berufliche Maßnahmen der Rehabilitation (bezogen auf das Berufsfeld nach § 222 Abs. 3) zweckmäßig und zumutbar sind oder
-    - dd) Invalidität (Berufsunfähigkeit) voraussichtlich dauerhaft vorliegt;
+    - dd) Invalidität (Berufsunfähigkeit) voraussichtlich dauerhaft vorliegt oder Erwerbsunfähigkeit (§ 133 GSVG und § 124 BSVG) vorliegt;
 - 2. in allen anderen Fällen mit dem Ende des Kalendermonates, in dem der Entziehungsgrund eingetreten ist.
 (4) Die Entziehung einer Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit ist nach der Erreichung des Anfallsalters für die Alterspension bzw. Knappschaftsalterspension (§§ 253 bzw. 276) nicht mehr zulässig.
 
@@ -5125,12 +5125,10 @@ für 2026: 3 199,99 €)
 § 257. Als Hinterbliebenenpensionen gebühren Witwenpensionen, Witwerpensionen, Pensionen für hinterbliebene eingetragene PartnerInnen und Waisenpensionen, wenn die Wartezeit erfüllt ist (§ 236). Für diese Leistungen gilt die Wartezeit jedenfalls als erfüllt, wenn der Versicherte bis zum Tod Anspruch auf Pension aus der Pensionsversicherung hatte.
 
 ## § 258
-<!-- {"label":"§ 258","id":"NOR12115916","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 258","id":"NOR40261468","since":"2024-05-01","amended_by":"BGBl. I Nr. 46/2024"} -->
 
 **Witwen(Witwer)pension**
-§ 258. (1) Anspruch auf
-- 1. Witwenpension hat die Witwe nach dem Tod des versicherten Ehegatten;
-- 2. Witwerpension hat der Witwer nach dem Tod der versicherten Ehegattin.
+§ 258. (1) Anspruch auf Witwenpension hat die Witwe nach dem Tod des versicherten Ehegatten bzw. der versicherten Ehegattin; Anspruch auf Witwerpension hat der Witwer nach dem Tod der versicherten Ehegattin bzw. des versicherten Ehegatten.
 (2) Die Pension nach Abs. 1 gebührt bis zum Ablauf von 30 Kalendermonaten nach dem Letzten des Monats des Todes des (der) versicherten Ehegatten (Ehegattin),
 - 1. wenn der überlebende Ehegatte bei Eintritt des Versicherungsfalles des Todes des (der) Versicherten das 35. Lebensjahr noch nicht vollendet hat, es wäre denn, daß die Ehe mindestens zehn Jahre gedauert hat;
 - 2. wenn der überlebende Ehegatte bei Eintritt des Versicherungsfalles des Todes des (der) Versicherten das 35. Lebensjahr bereits vollendet hat und die Ehe in einem Zeitpunkt geschlossen wurde, in dem der andere Ehegatte einen bescheidmäßig zuerkannten Anspruch auf eine Pension aus einem Versicherungsfall des Alters oder der geminderten Arbeitsfähigkeit mit Ausnahme des Knappschaftssoldes und der Knappschaftspension hatte, es wäre denn, daß
@@ -12386,6 +12384,16 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 **Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 18/2024**
 § 798. (1) Die §§ 177 Abs. 1, 363 Abs. 1, 2, 4 und 5 sowie die Anlage 1 zum ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2024 treten mit 1. März 2024 in Kraft.
 (2) Leidet der/die Versicherte am 1. März 2024 an einer Krankheit, die erst auf Grund des Bundesgesetzes BGBl. I Nr. 18/2024 als Berufskrankheit gilt (Anlage 1, Lfd. Nr. 5.2.2., 5.2.3., 7.4.2. und 7.7.1.), oder ist er/sie vor dem 1. März 2024 an einer solchen Krankheit gestorben, so sind an ihn/sie oder an seine/ihre Hinterbliebenen die Leistungen der Unfallversicherung zu erbringen, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist. Die Leistungen sind frühestens ab 1. März 2024 zu erbringen, wenn der Antrag bis zum Ablauf des 28. Februar 2025 gestellt wird; wird der Antrag nach dem 28. Februar 2025 gestellt, so gebühren die Leistungen frühestens ab dem Tag der Antragstellung.
+
+## § 799
+<!-- {"label":"§ 799","id":"NOR40261472","since":"2024-05-01","amended_by":"BGBl. I Nr. 46/2024"} -->
+
+**Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 46/2024**
+§ 799. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2024 in Kraft:
+- 1. mit dem der Kundmachung folgenden Tag die §§ 86 Abs. 6, 99 Abs. 3 Z 1 lit. b, Abs. 3 Z 1 lit. b sublit. dd und 258 Abs. 1;
+- 2. mit 1. Juli 2024 die §§ 49 Abs. 3 Z 33 und 100 Abs. 3;
+- 3. rückwirkend mit 3. Jänner 2020 die §§ 444 Abs. 5, 449 Abs. 2 erster Satz und 538z Abs. 6.
+(2) § 86 Abs. 3 Z 1 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 ist auch dann anzuwenden, wenn der Versicherungsfall vor dem 15. August 2018 eingetreten ist.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
