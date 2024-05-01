@@ -3274,6 +3274,12 @@ bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere
 § 286. (1) § 261 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2024 tritt rückwirkend mit 1. Jänner 2024 in Kraft und mit Ablauf des 31. März 2024 außer Kraft.
 (2) § 261c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2024 tritt rückwirkend mit 1. Jänner 2024 in Kraft und mit Ablauf des 31. Jänner 2024 außer Kraft.
 
+## § 287
+<!-- {"label":"§ 287","id":"NOR40261485","since":"2024-05-01","amended_by":"BGBl. I Nr. 46/2024"} -->
+
+**Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 46/2024**
+§ 287. Die §§ 151 Abs. 5, 155 Abs. 2 und 4 sowie 168c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2024 treten rückwirkend mit 3. Jänner 2020 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
