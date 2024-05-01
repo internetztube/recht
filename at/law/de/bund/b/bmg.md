@@ -129,9 +129,9 @@ language_status: "official"
 (5) In den Fällen des § 7 Abs. 3 bis 5 kann hinsichtlich der Geschäftsbehandlung eine von den Abs. 1 bis 4 abweichende Regelung getroffen werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12011681","since":"1986-02-21"} -->
+<!-- {"label":"§ 11","id":"NOR40261444","since":"2024-05-01","amended_by":"BGBl. I Nr. 44/2024"} -->
 
-§ 11. Soweit ein Bundesminister einen Staatssekretär mit der Besorgung bestimmter Geschäfte betraut hat, ist der Staatssekretär berechtigt, Weisungen zu erteilen.
+§ 11. Soweit ein Bundesminister einen Staatssekretär mit der Besorgung bestimmter Geschäfte betraut hat, ist der Staatssekretär berechtigt, Weisungen zu erteilen. Der Bundesminister hat die Betrauung, deren Zeitpunkt und den Umfang der Aufgaben unverzüglich im Bundesgesetzblatt zu verlautbaren.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40086322","since":"2007-03-01","amended_by":"BGBl. I Nr. 6/2007"} -->
@@ -413,7 +413,7 @@ Auf Grund der nach diesem Bundesgesetz eintretenden Änderungen im Wirkungsberei
 Mit diesem Bundesgesetz wird die Richtlinie 2014/56/EU Richtlinie 2014/56/EU zur Änderung der Richtlinie 2006/43/EG über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, ABl. Nr. L 158 vom 27.05.2014 S. 196 umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40245507","since":"2022-07-18","amended_by":"BGBl. I Nr. 98/2022"} -->
+<!-- {"label":"Anl. 1","id":"NOR40261446","since":"2024-05-01","amended_by":"BGBl. I Nr. 44/2024"} -->
 
 **Anlage zu § 2**
 **Teil 1**
@@ -519,6 +519,14 @@ Koordination der allgemeinen Integrationspolitik.
 Beiräte und Expertengruppen in Angelegenheiten der Integration.
 Förderungen auf dem Gebiet der Integration einschließlich Stiftungen und Fonds.
 - 29. Angelegenheiten des Zivildienstes.
+- 30. Angelegenheiten der Digitalisierung einschließlich der staatlichen Verwaltung für das Service und die Interaktion mit Bürgern und Unternehmen.
+Dazu gehört insbesondere auch:
+Allgemeine Digitalisierungsstrategie.
+Angelegenheiten des EGovernments.
+Koordination und zusammenfassende Behandlung in Angelegenheiten der Informationstechnologien.
+Allgemeine Angelegenheiten einschließlich der Koordination, der Planung und des Einsatzes der automationsunterstützten Datenverarbeitung sowie der Beurteilung von Anwendungen der automationsunterstützten Datenverarbeitung unter Gesichtspunkten der Wirtschaftlichkeit, Zweckmäßigkeit und Sparsamkeit und des ressortübergreifenden Wirkungscontrollings sowie der Verwaltungsreform und des Datenschutzes.
+Koordination in Angelegenheiten der elektronischen Informationsübermittlung.
+Bereitstellung eines ressortübergreifenden elektronischen Bürgerinformationssystems. Bereitstellung des Rechtsinformationssystems und des E-Rechts.
 **B. Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport**
 - 1. Angelegenheiten der Kunst; Bundestheater.
 - 2. Angelegenheiten der Filmförderung.
@@ -631,7 +639,7 @@ Soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen,
 Die Verwaltung der Anteilsrechte des Bundes an der Schloß Schönbrunn Kultur- und Betriebsgesellschaft m.b.H. und der Schönbrunner Tiergartengesellschaft m.b.H., solange der Bund Gesellschafter ist.
 - 18. Baukoordinierung.
 - 19. Bundesmobilienverwaltung.
-Dazu gehören insbesondere auch die Angelegenheiten des Hofmobiliendepots - Möbel Museum Wien und der Silberkammer.
+Dazu gehören insbesondere auch die Angelegenheiten des Hofmobiliendepots – Möbel Museum Wien und der Silberkammer.
 - 20. Angelegenheiten des Bau-, Wohnungs- und Siedlungswesens.
 Dazu gehören insbesondere auch:
 Angelegenheiten des Wiederaufbaues der durch die Kriegsereignisse zerstörten Bauten; Wohnbauförderung einschließlich der Angelegenheiten der zu diesem Zweck errichteten Fonds. Volkswohnungswesen und Kleingartenwesen.
@@ -713,15 +721,7 @@ Dazu gehört insbesondere auch das Finanzcontrolling für ausgegliederte Rechtst
 - 13. Angelegenheiten des Bergwesens.
 - 14. Die Regulierung des Post- und Telekommunikationswesens.
 Dazu gehören insbesondere auch die fernmeldetechnischen Angelegenheiten des Hörfunks und des Fernsehens.
-- 15. Angelegenheiten der Digitalisierung einschließlich der staatlichen Verwaltung für das Service und die Interaktion mit Bürgern und Unternehmen.
-Dazu gehört insbesondere auch:
-Allgemeine Digitalisierungsstrategie.
-Angelegenheiten des EGovernments.
-Koordination und zusammenfassende Behandlung in Angelegenheiten der Informationstechnologien.
-Allgemeine Angelegenheiten einschließlich der Koordination, der Planung und des Einsatzes der automationsunterstützten Datenverarbeitung sowie der Beurteilung von Anwendungen der automationsunterstützten Datenverarbeitung unter Gesichtspunkten der Wirtschaftlichkeit, Zweckmäßigkeit und Sparsamkeit und des ressortübergreifenden Wirkungscontrollings sowie der Verwaltungsreform und des Datenschutzes.
-Koordination in Angelegenheiten der elektronischen Informationsübermittlung.
-Bereitstellung eines ressortübergreifenden elektronischen Bürgerinformationssystems. Bereitstellung des Rechtsinformationssystems und des E-Rechts.
-Angelegenheiten der BRZ GmbH.
+- 15. Angelegenheiten der BRZ GmbH.
 **G. Bundesministerium für Inneres**
 - 1. Angelegenheiten des Sicherheitswesens, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 Dazu gehören insbesondere auch:
