@@ -44,7 +44,7 @@ Die Bestimmungen des Bundesgesetzes über die externe Qualitätssicherung im Hoc
 (2) Die öffentlichen Pädagogischen Hochschulen sind anerkannte postsekundäre Bildungseinrichtungen im Sinne des § 35 Z 1.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40237265","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 3","id":"NOR40261635","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Rechtspersönlichkeit**
 § 3. (1) Der öffentlichen Pädagogischen Hochschule kommt insofern Rechtspersönlichkeit zu, als sie berechtigt ist, im eigenen Namen und für eigene Rechnung
@@ -61,9 +61,9 @@ Die Bestimmungen des Bundesgesetzes über die externe Qualitätssicherung im Hoc
   - c) eigenständige Wahrnehmung der sich aus der Verordnung (EU) Nr. 1288/2013 und daran anschließende Folgeprogramme sowie der Finanzvereinbarungen gemäß lit. b für teilnehmende Einrichtungen ergebenden Rechte und Pflichten,
   - d) Annahme von Förderungen und Weiterleitung dieser Förderungen oder Teile dieser an Begünstigte oder andere teilnehmende Einrichtungen sowie eigenständige Verfügung über diese Förderungen im Rahmen der Vorgaben der Verordnung (EU) Nr. 1288/2013 und daran anschließende Folgeprogramme und
 - 9. den Abschluss von Rechtsgeschäften zur Erfüllung der unter Z 1 bis 8 genannten Aufgaben.
-(2) Die §§ 4 bis 7 finden auf Hochschullehrgänge gemäß Abs. 1 Z 4 Anwendung.
+(2) Die §§ 4 bis 7 finden auf Hochschullehrgänge gemäß Abs. 1 Z 5 Anwendung.
 (3) Im Rahmen der eigenen Rechtspersönlichkeit wird die Pädagogische Hochschule durch den Rektor oder die Rektorin, oder im jeweiligen Zuständigkeitsbereich durch den Vizerektor oder die Vizerektorin, nach außen vertreten. Der Abschluss von Rechtsgeschäften bedarf der vorherigen Genehmigung durch den Hochschulrat, wenn die zu vereinbarende Tätigkeit voraussichtlich länger als drei Jahre dauern wird oder wenn das zu vereinbarende Gesamtentgelt eines derartigen Vertrages 400 000 Euro übersteigt.
-(4) Tätigkeiten im Rahmen der eigenen Rechtspersönlichkeit sind nur insofern zulässig, als dadurch der Betrieb der Pädagogischen Hochschule in Vollziehung hoheitlicher Aufgaben (§ 8) nicht beeinträchtigt wird sowie die leitenden Grundsätze (§ 9) nicht verletzt werden. Hoheitliche Aufgaben sind insbesondere die Aus-, Fort- und Weiterbildung von Lehrerinnen und Lehrern und in allgemein pädagogischen Berufsfeldern gemäß §§ 38 bis 38d und § 39 Abs. 1 bis 3, die Begleitung und Beratung von Schulen zu deren Qualitätsentwicklung, die wissenschaftlich-berufsfeldbezogene Forschung sowie die Führung von Praxisschulen gemäß § 22.
+(4) Tätigkeiten im Rahmen der eigenen Rechtspersönlichkeit sind nur insofern zulässig, als dadurch der Betrieb der Pädagogischen Hochschule in Vollziehung hoheitlicher Aufgaben (§ 8) nicht beeinträchtigt wird sowie die leitenden Grundsätze (§ 9) nicht verletzt werden. Hoheitliche Aufgaben sind insbesondere die Aus-, Fort- und Weiterbildung von Lehrerinnen und Lehrern und in allgemein pädagogischen Berufsfeldern gemäß §§ 38 bis 38c und § 39 Abs. 1 bis 3, die Begleitung und Beratung von Schulen zu deren Qualitätsentwicklung, die wissenschaftlich-berufsfeldbezogene Forschung sowie die Führung von Praxisschulen gemäß § 22.
 (5) Auf Dienst- und Werkverträge, die im Rahmen des Abs. 1 abgeschlossen werden, findet das auf die Art der Tätigkeit jeweils zutreffende Gesetz Anwendung. Ein Dienstverhältnis zum Bund wird nicht begründet. In folgenden Angelegenheiten können die Bediensteten der Pädagogischen Hochschulen Tätigkeiten für die Teilrechtsfähigkeit im Rahmen ihres Dienstverhältnisses zum Bund erbringen:
 - 1. Tätigkeiten gemäß Abs. 1 Z 8 und
 - 2. wissenschaftliche und künstlerische Arbeiten sowie Untersuchungen und Befundungen zum Zwecke der wissenschaftlichen Forschung und Entwicklung im öffentlich-rechtlichen Bildungsauftrag, die von der Europäischen Union oder von anderen nationalen, zwischenstaatlichen oder internationalen Organisationen gefördert werden.
@@ -146,7 +146,7 @@ anzuerkennen. Z 2 gilt nur für Hochschullehrgänge, die an öffentlichen Pädag
 (3) Im Rahmen jeder Pädagogischen Hochschule ist eine Praxisschule für die Volksschule oder für die Mittelschule gemäß § 22 zu führen. Es kann darüber hinaus bei Bedarf eine weitere Praxisschule für die jeweils andere Schulart gemäß § 22 geführt werden, wenn an der betreffenden Pädagogischen Hochschule Studierende in Lehramtsstudien für diesen Altersbereich ausgebildet werden. Ferner können bei Bedarf mit Zustimmung des Schulerhalters weitere Schulen als Praxisschulen herangezogen werden, sofern an diesen entsprechend ausgebildete Lehrerinnen und Lehrer (Praxislehrerinnen und -lehrer) zur Verfügung stehen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40237267","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 9","id":"NOR40261636","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Leitende Grundsätze**
 § 9. (1) Die Pädagogischen Hochschulen und sämtliche im Rahmen dieses Bundesgesetzes angebotenen Studienangebote haben durch die Vermittlung von fundiertem, auf den neuesten wissenschaftlichen Erkenntnissen basierendem Fachwissen und umfassenden Lehrkompetenzen sicher zu stellen, dass die österreichische Lehrerinnen- und Lehrerbildung die Unterrichtsqualität an den österreichischen Schulen gewährleistet.
@@ -158,7 +158,7 @@ anzuerkennen. Z 2 gilt nur für Hochschullehrgänge, die an öffentlichen Pädag
 - 1. die Vielfalt wissenschaftlicher Theorien, Methoden und Lehrmeinungen,
 - 2. die Verbindung von Forschung und Lehre,
 - 3. die Lernfreiheit,
-- 3a. Sicherstellung guter wissenschaftlicher Praxis und akademischer Integrität,
+- 3a. Integrität im wissenschaftlichen und künstlerischen Studien-, Lehr- und Forschungsbetrieb,
 - 4. die Berücksichtigung der Erfordernisse der Berufszugänge,
 - 5. die Berücksichtigung der besonderen Bedürfnisse der Berufsbildung,
 - 6. die Mitsprache der Studierenden, insbesondere bei Studienangelegenheiten und bei der Qualitätssicherung der Lehre,
@@ -200,7 +200,7 @@ wahrzunehmen.
 (4) Die Nutzung von Mitteln der elektronischen Kommunikation für Sitzungen der Kollegialorgane, des Arbeitskreises für Gleichbehandlungsfragen sowie der Curricularkommission ist zulässig. Personen, die mit Mitteln der elektronischen Kommunikation an der Sitzung teilnehmen, gelten als persönlich anwesend. Näheres ist in der jeweiligen Geschäftsordnung zu regeln, wobei insbesondere die sichere Identifizierung der Mitglieder und zuverlässige Feststellung der Erfüllung von Beschlusserfordernissen sicherzustellen sind.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40237268","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 12","id":"NOR40261637","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Hochschulrat**
 § 12. (1) Der Hochschulrat besteht aus fünf Mitgliedern, die in verantwortungsvollen Positionen in der Gesellschaft, insbesondere im Bereich der Bildung, der Wissenschaft, der Ökonomie, der Kultur, des Rechts bzw. an einer postsekundären Bildungseinrichtung, tätig sind oder waren und auf Grund ihrer hervorragenden Kenntnisse, Qualifikationen und Erfahrungen einen Beitrag zur Erreichung der Ziele und Aufgaben der Pädagogischen Hochschule leisten können. Dem Hochschulrat gehören an:
@@ -230,7 +230,7 @@ angehören. Die Mitgliedschaft in mehr als einem Hochschulrat (mit Ausnahme des 
 - 2. durch Verzicht,
 - 3. durch Abberufung,
 - 4. durch Tod.
-(4) Die Funktionsperiode der Mitglieder gemäß Abs. 1 Z 1 und 3 sowie Abs. 2 beträgt fünf Jahre. Eine Wiederbestellung für die unmittelbar folgende Funktionsperiode ist nur ein Mal zulässig. Bei vorzeitigem Ausscheiden eines Mitglieds des Hochschulrates ist für den Rest der Funktionsperiode ein neues Mitglied auf dieselbe Art wie das ausgeschiedene Mitglied zu bestellen.
+(4) Die Funktionsperiode der Mitglieder gemäß Abs. 1 Z 2, 3 und 4 sowie Abs. 2 beträgt fünf Jahre. Eine Wiederbestellung für die unmittelbar folgende Funktionsperiode ist nur ein Mal zulässig. Bei vorzeitigem Ausscheiden eines Mitglieds des Hochschulrates ist für den Rest der Funktionsperiode ein neues Mitglied auf dieselbe Art wie das ausgeschiedene Mitglied zu bestellen.
 (5) Ein Mitglied des Hochschulrats kann vor Ablauf der Funktionsperiode vom bestellenden Organ mit Bescheid von seiner Funktion abberufen werden wegen
 - 1. einer schweren Pflichtverletzung,
 - 2. einer strafgerichtlichen Verurteilung,
@@ -240,7 +240,7 @@ angehören. Die Mitgliedschaft in mehr als einem Hochschulrat (mit Ausnahme des 
 (7) Der Hochschulrat ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist. Für einen Beschluss ist die unbedingte Mehrheit der abgegebenen gültigen Stimmen erforderlich. Bei Stimmengleichheit entscheidet der oder die Vorsitzende. Die Vertretung eines an einer Beratung oder Beschlussfassung verhinderten Mitgliedes sowie die Übertragung des Stimmrechtes an eine andere Person sind unzulässig. Erforderlichenfalls können andere Personen als Fachleute mit beratender Stimme beigezogen und Ausschüsse eingerichtet werden.
 (8) Das Rektorat, der oder die Vorsitzende des Hochschulkollegiums, der oder die Vorsitzende des Arbeitskreises für Gleichbehandlungsfragen und der oder die Vorsitzende der Hochschülerinnen- und Hochschülerschaft oder der Hochschulvertretung an der betreffenden Pädagogischen Hochschule haben das Recht, in den Sitzungen des Hochschulrates zu Tagesordnungspunkten angehört zu werden, die ihren Aufgabenbereich betreffen.
 (9) Der Hochschulrat hat folgende Aufgaben:
-- 1. Ausschreibung der Funktionen der Rektorin oder des Rektors spätestens acht Monate vor dem voraussichtlichen Freiwerden dieser Funktion oder innerhalb von drei Monaten ab dem Zeitpunkt der Abberufung oder des Ausscheidens sowie die Durchführung des Auswahlverfahrens und die Erstellung eines Gutachtens gemäß § 13 Abs. 3 für die Bestellung durch die zuständige Bundesministerin oder den zuständigen Bundesminister,
+- 1. Ausschreibung der Funktionen der Rektorin oder des Rektors spätestens zehn Monate vor dem voraussichtlichen Freiwerden dieser Funktion oder innerhalb von drei Monaten ab dem Zeitpunkt der Abberufung oder des Ausscheidens sowie die Durchführung des Auswahlverfahrens und die Erstellung eines Gutachtens gemäß § 13 Abs. 3 für die Bestellung durch die zuständige Bundesministerin oder den zuständigen Bundesminister,
 - 1a. Stellungnahme bei Wiederbestellung von amtierenden Rektorinnen und Rektoren (§ 13 Abs. 4),
 - 1b. Stellungnahme zum Vorschlag der Rektorin oder des Rektors betreffend die Bestellung der Vizerektorinnen und Vizerektoren durch die zuständige Bundesministerin oder den zuständigen Bundesminister,
 - 2. Beratung des Rektorates in wesentlichen strategischen, ökonomischen und wissenschaftlichen Angelegenheiten der Hochschulentwicklung,
@@ -258,7 +258,7 @@ angehören. Die Mitgliedschaft in mehr als einem Hochschulrat (mit Ausnahme des 
 (12) Der Hochschulrat hat eine Geschäftsordnung zu beschließen, die die näheren Bestimmungen über die Geschäftsführung festzulegen hat.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40224750","since":"2021-04-01","amended_by":"BGBl. I Nr. 101/2020"} -->
+<!-- {"label":"§ 13","id":"NOR40261638","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Rektor, Rektorin**
 § 13. (1) Der Rektor bzw. die Rektorin leitet die Pädagogische Hochschule, ist der oder die Vorgesetzte des an der Pädagogischen Hochschule tätigen Lehr- und Verwaltungspersonals, vertritt die Pädagogische Hochschule nach außen und koordiniert die Tätigkeit der Organe der Pädagogischen Hochschule. Er bzw. sie hat darüber hinaus alle Aufgaben nach diesem Bundesgesetz wahrzunehmen, die nicht einem anderen Hochschulorgan zugewiesen sind.
@@ -272,7 +272,7 @@ bestellt werden.
 - 1. welche der Bewerberinnen und Bewerber als nicht geeignet und welche Bewerberinnen und Bewerber als geeignet anzusehen sind und
 - 2. welche von den geeigneten Bewerberinnen und Bewerbern bezogen auf die in der Ausschreibung gewichteten besonderen Kenntnisse und Fähigkeiten in höchstem, welche in hohem und welche in geringerem Ausmaß geeignet sind,
 zu enthalten. Die Bestellung erfolgt durch das zuständige Regierungsmitglied für eine Funktionsperiode von fünf Studienjahren, wobei bei einer Bestellung vor dem 1. Oktober dasjenige Studienjahr, während dessen die Bestellung erfolgt, als erstes Studienjahr gilt. Die Bewerberin oder der Bewerber hat keinen Rechtsanspruch auf Betrauung mit der ausgeschriebenen Funktion. Sie oder er hat keine Parteistellung.
-(4) Gibt die amtierende Rektorin oder der amtierende Rektor bis längstens neun Monate vor dem Ende der Funktionsperiode sowie vor der Ausschreibung der Funktion ihr oder sein Interesse bekannt, die Funktion für eine weitere Funktionsperiode auszuüben, kann eine Bestellung durch die zuständige Bundesministerin oder den zuständigen Bundesminister ohne Ausschreibung erfolgen. Vor der Bestellung hat die zuständige Bundesministerin oder der zuständige Bundesminister die zuständigen Organe der Personalvertretung(en), den Arbeitskreis für Gleichbehandlungsfragen, den Hochschulrat und das Hochschulkollegium darüber zu informieren. Diese haben das Recht, binnen drei Wochen eine begründete schriftliche Stellungnahme abzugeben.
+(4) Gibt die amtierende Rektorin oder der amtierende Rektor bis längstens elf Monate vor dem Ende der Funktionsperiode sowie vor der Ausschreibung der Funktion ihr oder sein Interesse bekannt, die Funktion für eine weitere Funktionsperiode auszuüben, kann eine Bestellung durch die zuständige Bundesministerin oder den zuständigen Bundesminister ohne Ausschreibung erfolgen. Vor der Bestellung hat die zuständige Bundesministerin oder der zuständige Bundesminister die zuständigen Organe der Personalvertretung(en), den Arbeitskreis für Gleichbehandlungsfragen, den Hochschulrat und das Hochschulkollegium darüber zu informieren. Diese haben das Recht, binnen drei Wochen eine begründete schriftliche Stellungnahme abzugeben.
 (5) Kommt bis zum Ablauf der Funktionsperiode die Bestellung eines neuen Organs nicht zustande, hat das bis dahin im Amt gewesene Organ seine Funktion bis zur Bestellung eines neuen Organs vorübergehend weiter auszuüben.
 (6) Der Rektor oder die Rektorin steht in einem auf die Dauer der Ausübung der Funktion zeitlich befristeten, besonderen vertraglichen Dienstverhältnis zum Bund gemäß § 36 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86/1948. Die Aufnahme in dieses Dienstverhältnis erfolgt durch das zuständige Regierungsmitglied. Wird eine Person zum Rektor oder zur Rektorin bestellt, die bereits in einem Dienstverhältnis zum Bund steht, so ist sie für die Dauer der Ausübung der Funktion im bereits bestehenden Dienstverhältnis unter Entfall der Bezüge beurlaubt.
 (7) Das zuständige Regierungsmitglied kann den Rektor bzw. die Rektorin wegen einer schweren Pflichtverletzung, einer strafgerichtlichen Verurteilung oder, wenn der Rektor bzw. die Rektorin sich für die Erfüllung der dienstlichen Aufgaben als gesundheitlich ungeeignet erweist, vorzeitig von seiner bzw. ihrer Funktion abberufen. Dem Hochschulrat, dem Hochschulkollegium, den nach dem Bundes-Personalvertretungsgesetz zuständigen Organen der Personalvertretung(en) und dem Arbeitskreis für Gleichbehandlungsfragen ist die Möglichkeit der Abgabe einer Stellungnahme einzuräumen.
@@ -438,20 +438,20 @@ Der Rektor oder die Rektorin kann nach Maßgabe der Größe und Aufgabenfülle d
 (10) Dem Hochschulrat und dem Rektorat ist jährlich ein Tätigkeitsbericht des Arbeitskreises für Gleichbehandlungsfragen zu übermitteln.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40224756","since":"2021-01-01","amended_by":"BGBl. I Nr. 101/2020"} -->
+<!-- {"label":"§ 22","id":"NOR40261639","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **5. Abschnitt**
 **Praxisschulen**
 **Organisatorische Stellung von Praxisschulen**
 § 22. (1) In Pädagogische Hochschulen eingegliederte Praxisschulen sind Schulen im Sinne des Art. 14 Abs. 5 lit. a des Bundes-Verfassungsgesetzes, BGBl. Nr. 1/1930.
-(2) Sofern mit Zustimmung des Schulerhalters andere als in Abs. 1 genannte Schulen als Praxisschulen herangezogen werden, bleibt deren organisatorische Stellung unberührt.
+(2) Sofern mit Zustimmung des Schulerhalters andere als in Abs. 1 genannte Schulen als Praxisschulen herangezogen werden, bleibt deren organisatorische Stellung unberührt. In den Verordnungen gemäß § 20 Abs. 1 des Land- und forstwirtschaftlichen Bundesschulgesetzes, BGBl. Nr. 175/1966, kann festgelegt werden, dass eine Schule als eingegliederte Praxisschule mit der Zusatzbezeichnung „höhere land- und forstwirtschaftliche Modell- und Forschungsschule (Praxisschule)“ zum Namen der Schule geführt werden kann.
 (3) Planstellen für Lehrpersonen an eingegliederten Praxisschulen gemäß Abs. 1 sowie die Funktion der Schulleitung an eingegliederten Praxisschulen gemäß Abs. 1 sind durch das Rektorat auf der beim Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport eingerichteten Website „Karriere Öffentlicher Dienst“ auszuschreiben. Die Ausschreibung kann zusätzlich auf andere geeignete Weise erfolgen. Die Besetzung erfolgt gemäß den dienstrechtlichen Bestimmungen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40075794","since":"2007-10-01"} -->
+<!-- {"label":"§ 23","id":"NOR40261640","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Aufgaben der Praxisschulen**
-§ 23. Die Praxisschule hat zusätzlich zu den im Schulorganisationsgesetz, BGBl. Nr. 242/1962, genannten Aufgaben die Aufgabe, an der Einführung der Studierenden in die Erziehungs- und Unterrichtspraxis im Sinne einer berufsnahen schulpraktischen Ausbildung mitzuwirken sowie neue Wege der Unterrichtsgestaltung zu erproben. Sie hat weiters die Aufgabe, die erziehungs- und unterrichtspraktische Ausbildung im Hinblick auf die Schulwirklichkeit zu ergänzen und zu festigen.
+§ 23. Die Praxisschule hat zusätzlich zu den im Schulorganisationsgesetz, BGBl. Nr. 242/1962, und im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, genannten Aufgaben die Aufgabe, an der Einführung der Studierenden in die Erziehungs- und Unterrichtspraxis im Sinne einer berufsnahen schulpraktischen Ausbildung mitzuwirken sowie neue Wege der Unterrichtsgestaltung zu erproben. Sie hat weiters die Aufgabe, die erziehungs- und unterrichtspraktische Ausbildung im Hinblick auf die Schulwirklichkeit zu ergänzen und zu festigen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40202607","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -484,7 +484,7 @@ Der Rektor oder die Rektorin kann nach Maßgabe der Größe und Aufgabenfülle d
 (3) Ist der Hochschulrat im Sinne des Abs. 2 oder in einer Angelegenheit des § 12 säumig, hat das zuständige Regierungsmitglied die Ersatzvornahme vorzunehmen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40224769","since":"2021-04-01","amended_by":"BGBl. I Nr. 101/2020"} -->
+<!-- {"label":"§ 28","id":"NOR40261641","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **7. Abschnitt**
 **Innerer Aufbau der Pädagogischen Hochschule**
@@ -499,7 +499,7 @@ Der Rektor oder die Rektorin kann nach Maßgabe der Größe und Aufgabenfülle d
 - 6. Richtlinien für akademische Ehrungen,
 - 7. Art und Ausmaß der Einbindung der Absolventinnen und Absolventen der Pädagogischen Hochschule,
 - 8. generelle Richtlinien für die Durchführung, Veröffentlichung und Umsetzung von Evaluierungen.
-(3) In die Satzung können Bestimmungen betreffend Maßnahmen bei Plagiaten oder anderem Vortäuschen von wissenschaftlichen oder künstlerischen Leistungen im Rahmen von schriftlichen Seminar- und Prüfungsarbeiten, Bachelorarbeiten sowie wissenschaftlichen und künstlerischen Arbeiten aufgenommen werden. Darüber hinaus kann das Rektorat über einen allfälligen Ausschluss vom Studium in der Dauer von höchstens zwei Semestern bei schwerwiegendem und vorsätzlichem Plagiieren oder schwerwiegendem und vorsätzlichem anderen Vortäuschen von wissenschaftlichen oder künstlerischen Leistungen im Rahmen von Abschlussarbeiten (Bachelorarbeiten sowie wissenschaftliche und künstlerische Arbeiten) mit Bescheid entscheiden.
+(Anm.: Abs. 3 aufgehoben durch Art. 2 Z 13, BGBl. I Nr. 50/2024)
 (4) In die Satzung können Bestimmungen über die Verwendung von Fremdsprachen bei der Abhaltung von Lehrveranstaltungen und Prüfungen und bei der Abfassung von wissenschaftlichen Arbeiten aufgenommen werden.
 
 ## § 29
@@ -575,7 +575,7 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (3) Die Pädagogischen Hochschulen unterliegen der Kontrolle durch den Rechnungshof.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40237283","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 35","id":"NOR40261642","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **2. Hauptstück**
 **Studienrecht**
@@ -588,7 +588,7 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 - 3. Bachelorstudien sind die ordentlichen Studien, die der wissenschaftlichen und künstlerischen Berufsvorbildung oder Berufsausbildung und der Qualifizierung für berufliche Tätigkeiten dienen, welche die Anwendung wissenschaftlicher und künstlerischer Erkenntnisse und Methoden erfordern. Diese Studien erfüllen die Anforderungen des Art. 11 lit. d der Richtlinie 2005/36/EG. Sie sind nicht in Studienabschnitte gegliedert.
 - 4. Masterstudien sind die ordentlichen Studien, die der Vertiefung und Ergänzung der wissenschaftlichen und künstlerischen Berufsvorbildung oder Berufsausbildung auf der Grundlage von Bachelorstudien dienen. Diese Studien erfüllen die Anforderungen des Art. 11 lit. e der Richtlinie 2005/36/EG. Sie sind nicht in Studienabschnitte gegliedert.
 - 5. Erweiterungsstudien sind ordentliche Studien, die dem Zweck dienen, die in einem ordentlichen Studium erworbenen Kompetenzen um zusätzliche Kompetenzen zu erweitern.
-- 6. Ein Unterrichtsfach entspricht einem Unterrichtsgegenstand oder einem Fachbereich an Sekundarschulen.
+- 6. Ein Unterrichtsfach entspricht einem Unterrichtsgegenstand oder einem Fachbereich oder zwei einander überschneidenden Unterrichtsgegenständen oder Fachbereichen an Sekundarschulen.
 - 7. Ein kohärentes Fächerbündel im Lehramtsstudium Sekundarstufe (Allgemeinbildung) entspricht mehr als zwei einander inhaltlich überschneidenden Unterrichtsfächern.
 - 8. Ein Fächerbündel im Lehramtsstudium Sekundarstufe (Berufsbildung) entspricht mehreren gebündelten Unterrichtsfächern.
 - 9. Eine Spezialisierung im Lehramtsstudium Sekundarstufe (Allgemeinbildung) ist die Ausrichtung auf ein von einem Unterrichtsfach der Sekundarstufe verschiedenes, in den Curricula näher zu umschreibendes Fachgebiet, in welchem die oder der Studierende vertiefende Kenntnisse erlangt.
@@ -616,13 +616,13 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 - 31. Gemeinsam eingerichtete Studien sind Studien, die auf Grund von Vereinbarungen zwischen einer oder mehreren österreichischen Pädagogischen Hochschulen, Universitäten, Erhaltern von Fachhochschul-Studiengängen, Privathochschulen oder Privatuniversitäten durchgeführt werden, wobei ein gleichlautendes Curriculum zu erlassen ist.
 - 32. Nostrifizierung ist die Anerkennung eines ausländischen Studienabschlusses als Abschluss eines inländischen ordentlichen Studiums.
 - 33. Qualifikationsprofil ist jener Teil des Curriculums, der beschreibt, welche wissenschaftlichen und beruflichen Qualifikationen die Studierenden durch die Absolvierung des betreffenden Studiums erwerben.
-- 34. Ein Plagiat liegt jedenfalls dann vor, wenn Texte, Inhalte oder Ideen übernommen und als eigene ausgegeben werden. Dies umfasst insbesondere die Aneignung und Verwendung von Textpassagen, Theorien, Hypothesen, Erkenntnissen oder Daten durch direkte, paraphrasierte oder übersetzte Übernahme ohne entsprechende Kenntlichmachung und Zitierung der Quelle und der Urheberin oder des Urhebers.
-- 35. Vortäuschen von wissenschaftlichen oder künstlerischen Leistungen liegt jedenfalls dann vor, wenn jemand unerlaubte Hilfsmittel benutzt oder sich bei der Verfassung einer schriftlichen Arbeit oder Ablegung einer Prüfung oder bei der Erstellung einer künstlerischen Arbeit unerlaubter Weise einer anderen Person bedient (insbesondere Inanspruchnahme einer von einer dritten Person erstellten Auftragsarbeit) oder wenn Daten und Ergebnisse erfunden oder gefälscht werden.
+(Anm.: Z 34 und 35 aufgehoben durch Art. 2 Z 16, BGBl. I Nr. 50/2024)
 - 36. Pädagogisch-praktische Studien bestehen aus begleiteten Praktika vornehmlich an Schulen sowie den jeweiligen Begleitlehrveranstaltungen und fokussieren vorrangig auf die Planung, Durchführung, systematische Reflexion und Weiterentwicklung von Unterricht. Sie stellen fachwissenschaftliche, fachdidaktische und bildungswissenschaftliche Bezüge her und initiieren auf Basis einer forschenden Grundhaltung Verknüpfungen und Reflexionsprozesse mit dem Ziel, Studierende in ihrer professionellen Weiterentwicklung sowie bei der Realisierung der Praktika zu unterstützen.
-- 37. Gute wissenschaftliche Praxis bedeutet, im Rahmen der Aufgaben und Ziele der jeweiligen Einrichtung die rechtlichen Regelungen, ethischen Normen und den aktuellen Erkenntnisstand des jeweiligen Faches einzuhalten.
+(Anm.: Z 37 aufgehoben durch Art. 2 Z 16, BGBl. I Nr. 50/2024)
 - 38. Lernergebnisse sind diejenigen Kenntnisse, Fertigkeiten und Kompetenzen, die im Rahmen eines Studiums, in einer Aus-, Fort- oder Weiterbildung, im Arbeitsprozess oder in einem nicht geregelten Lernprozess erworben werden und im Hinblick auf eine berufliche Tätigkeit oder eine weitere Ausbildung eingesetzt werden können. Im Rahmen eines Studiums erworbene Lernergebnisse werden insbesondere im Qualifikationsprofil zu diesem Studium beschrieben.
 - 39. Bildungsniveau ist die Gesamtheit aller Bildungsqualifikationen, die nach Ausbildungen erworben wurden, welche auf Grund gesetzlicher Bestimmungen dasselbe Zugangsniveau haben und akademische bzw. berufliche Berechtigungen auf derselben Stufe vermitteln.
 - 40. Validierung ist ein Verfahren, welches jedenfalls die Verfahrensschritte Identifizierung, Dokumentation und Bewertung von bereits erworbenen Lernergebnissen zum Zweck der Anerkennung als Prüfungen oder andere Studienleistungen umfasst.
+- 41. Kurzzeitmobilität von Studierenden ist der Besuch einzelner Lehrveranstaltungen in physischer bzw. virtueller Form bis zu insgesamt 15 ECTS-Anrechnungspunkten, die den Studierenden eine internationale Lernerfahrung im Rahmen des Programms Erasmus+ (z. B. Blended Intensive Programmes), der „European Universities“-Allianzen oder der Absolvierung von Microcredentials ermöglichen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40232412","since":"2021-10-01","amended_by":"BGBl. I Nr. 93/2021"} -->
@@ -699,7 +699,7 @@ Die im SchOG genannten Aufgaben der Schularten sind entsprechend zu berücksicht
 (3) Absolventinnen und Absolventen eines sechssemestrigen Lehramtsstudiums können dieses Lehramtsstudium abweichend von Abs. 1 um ein oder mehrere Unterrichtsfächer, Spezialisierungen, Schwerpunkte, kohärente Fächerbündel oder Fächerbündel (letzteres im Lehramtsstudium Sekundarstufe [Berufsbildung]) gemäß § 38c Abs. 2 erweitern.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40250444","since":"2022-12-31","amended_by":"BGBl. I Nr. 227/2022"} -->
+<!-- {"label":"§ 39","id":"NOR40261645","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Hochschullehrgänge**
 § 39. (1) An den Pädagogischen Hochschulen sind Hochschullehrgänge zur Fort- und Weiterbildung
@@ -708,7 +708,7 @@ Die im SchOG genannten Aufgaben der Schularten sind entsprechend zu berücksicht
 nach den inhaltlichen Vorgaben der zuständigen Bundesministerin oder des zuständigen Bundesministers oder mit deren oder dessen Ermächtigung zur Wahrung der regionalen Erfordernisse nach den inhaltlichen Vorgaben der Bildungsdirektionen einzurichten.
 (2) Es sind Hochschullehrgänge zur Ausbildung von Erzieherinnen und Erziehern für die Freizeit an ganztägigen Schulformen (Hochschullehrgänge für Freizeitpädagogik) sowie Hochschullehrgänge zur Qualifikation für die Erteilung von Lernhilfe an ganztägigen Schulformen (für Erzieherinnen und Erzieher für die Lernhilfe) einzurichten, deren Arbeitsaufwand jeweils 60 ECTS-Anrechnungspunkte beträgt.
 (3) Es können Hochschullehrgänge zur wissenschaftlich-berufsfeldbezogenen oder künstlerisch-berufsbezogenen Weiterbildung als außerordentliche Bachelor- oder Masterstudien bedarfsgerecht nach Maßgabe der Schwerpunktsetzungen der zuständigen Bundesministerin oder des zuständigen Bundesministers eingerichtet werden. Diese Hochschullehrgänge sind ordentlichen Bachelor- und Masterstudien gleichwertig und berechtigen zur Zulassung zu ordentlichen Masterstudien und zur Zulassung zu Doktoratsstudien nach Maßgabe der entsprechenden Bestimmungen.
-(3a) Es können nach Maßgabe des Bedarfs Hochschullehrgänge für das Lehramt Sekundarstufe (Allgemeinbildung), Hochschullehrgänge für den Religionsunterricht, Hochschullehrgänge für Elementarpädagogik, Hochschullehrgänge für den Quereinstieg Elementarpädagogik sowie Hochschullehrgänge für Inklusive Elementarpädagogik angeboten werden. Die Hochschullehrgänge für das Lehramt Sekundarstufe (Allgemeinbildung) können nach Maßgabe des Bedarfs auch als außerordentliche Masterstudien eingerichtet werden.
+(3a) Es können nach Maßgabe des Bedarfs Hochschullehrgänge für das Lehramt Sekundarstufe (Allgemeinbildung), Hochschullehrgänge für das Lehramt Sekundarstufe (Berufsbildung), Hochschullehrgänge für den Religionsunterricht, Hochschullehrgänge für Elementarpädagogik, Hochschullehrgänge für den Quereinstieg Elementarpädagogik sowie Hochschullehrgänge für Inklusive Elementarpädagogik angeboten werden. Die Hochschullehrgänge für das Lehramt Sekundarstufe (Allgemeinbildung) und Sekundarstufe (Berufsbildung) können nach Maßgabe des Bedarfs auch als außerordentliche Masterstudien eingerichtet werden.
 (4) Im Rahmen der eigenen Rechtspersönlichkeit der Pädagogischen Hochschule können in sämtlichen pädagogischen Berufsfeldern Hochschullehrgänge (insbesondere zur wissenschaftlichen Fort- und Weiterbildung) eingerichtet werden, die auf andere pädagogische Berufsfelder als jene der Bachelor- und Masterstudien ausgerichtet sind. Die Hochschule für Agrar- und Umweltpädagogik Wien kann darüber hinaus auch Hochschullehrgänge in Berufsfeldern gemäß § 38 Abs. 4 einrichten, wenn diese auf andere pädagogische Berufsfelder als jene der Bachelor- und Masterstudien oder auf Berufsfelder des land- und forstwirtschaftlichen Beratungs- und Förderdienstes ausgerichtet sind. Diese Hochschullehrgänge können auch als außerordentliche Bachelor- oder Masterstudien eingerichtet werden. Sie sind ordentlichen Bachelor- und Masterstudien gleichwertig und berechtigen zur Zulassung zu ordentlichen Masterstudien und zur Zulassung zu Doktoratsstudien nach Maßgabe der entsprechenden Bestimmungen.
 (5) Hochschullehrgänge können auch als gemeinsame Studienprogramme oder als gemeinsam eingerichtete Studien und während der lehrveranstaltungsfreien Zeit angeboten und zur wirtschaftlichen und organisatorischen Unterstützung in Zusammenarbeit mit anderen Rechtsträgern durchgeführt werden. Abweichend davon ist für Hochschullehrgänge auch eine erweiterte Zusammenarbeit mit einer außerhochschulischen Bildungseinrichtung möglich. In diesem Fall sind Verträge insbesondere über die Festlegung der Leistungen, die die beteiligten Einrichtungen zu erbringen haben, die Durchführung und die Finanzierung zu schließen. Diese Verträge sind ohne Personenbezug sowie ohne Angabe von privaten Finanzierungsquellen und von Betriebs- und Geschäftsgeheimissen auf den Webseiten der beteiligten Einrichtungen zu veröffentlichen.
 (6) Im Curriculum eines Hochschullehrgangs kann eine Höchststudiendauer vorgesehen werden, die mindestens die vorgesehene Studienzeit zuzüglich zwei Semestern umfasst.
@@ -744,17 +744,17 @@ nach den inhaltlichen Vorgaben der zuständigen Bundesministerin oder des zustä
 (2) Bei der Gestaltung des Studienangebotes ist auch die besondere Situation berufstätiger Studierender und sind deren Berufserfahrungen zu berücksichtigen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40237288","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 41","id":"NOR40261646","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Studieneingangs- und Orientierungsphase**
-§ 41. (1) Die Studieneingangs- und Orientierungsphase ist als Teil aller ordentlichen Bachelorstudien so zu gestalten, dass sie der oder dem Studierenden einen Überblick über die wesentlichen Inhalte des jeweiligen Studiums und dessen weiteren Verlauf vermittelt und eine sachliche Entscheidungsgrundlage für die persönliche Beurteilung ihrer oder seiner Studienwahl schafft. Die Studieneingangs- und Orientierungsphase findet im ersten Semester des Studiums statt und besteht aus mehreren Lehrveranstaltungen, die insgesamt mindestens 8 und höchstens 20 ECTS-Anrechnungspunkte umfassen. Auf den Bedarf berufstätiger Studierender ist Bedacht zu nehmen.
+§ 41. (1) Die Studieneingangs- und Orientierungsphase ist als Teil aller ordentlichen Bachelorstudien so zu gestalten, dass sie der oder dem Studierenden einen Überblick über die wesentlichen Inhalte des jeweiligen Studiums und dessen weiteren Verlauf vermittelt und eine sachliche Entscheidungsgrundlage für die persönliche Beurteilung ihrer oder seiner Studienwahl schafft. Die Studieneingangs- und Orientierungsphase findet im ersten Semester des Studiums statt und besteht aus mehreren Lehrveranstaltungen, die insgesamt mindestens 8 und höchstens 20 ECTS-Anrechnungspunkte umfassen. Auf den Bedarf berufstätiger Studierender ist Bedacht zu nehmen. In Bachelorstudien für die Sekundarstufe (Berufsbildung) an Pädagogischen Hochschulen mit Ausnahme der Bachelorstudien für die Fachbereiche Information und Kommunikation (Angewandte Digitalisierung), Mode und Design und Ernährung ist keine Studieneingangs- und Orientierungsphase vorzusehen.
 (2) Die §§ 43, 43a, 44, 45, 46, 52g, 56, 62 und 63 gelten auch für die Studieneingangs- und Orientierungsphase. Innerhalb der Studieneingangs- und Orientierungsphase müssen mindestens zwei Prüfungen vorgesehen werden, für die in jedem Semester mindestens zwei Prüfungstermine anzusetzen sind, wobei ein Prüfungstermin auch während der lehrveranstaltungsfreien Zeit abgehalten werden kann. Der positive Erfolg bei allen Lehrveranstaltungen und Prüfungen der Studieneingangs- und Orientierungsphase berechtigt zur Absolvierung der weiteren Lehrveranstaltungen und Prüfungen sowie zum Verfassen der im Curriculum vorgesehenen Bachelorarbeiten.
-(3) Im Curriculum kann festgelegt werden, dass vor der vollständigen Absolvierung der Studieneingangs- und Orientierungsphase weiterführende Lehrveranstaltungen im Ausmaß von bis zu 22 ECTS-Anrechnungspunkten absolviert werden dürfen, wobei gemäß § 56 anerkannte Prüfungen, andere Studienleistungen, Tätigkeiten und Qualifikationen darin nicht einzurechnen sind.
+(3) Im Curriculum kann festgelegt werden, dass vor der vollständigen Absolvierung der Studieneingangs- und Orientierungsphase weiterführende Lehrveranstaltungen im Ausmaß von bis zu 22 ECTS-Anrechnungspunkten absolviert werden dürfen, wobei gemäß § 56 anerkannte Prüfungen, andere Studienleistungen, Tätigkeiten und Kompetenzen darin nicht einzurechnen sind.
 (4) Die Zulassung zum Studium erlischt, wenn die oder der Studierende bei einer für sie oder ihn im Rahmen der Studieneingangs- und Orientierungsphase vorgeschriebenen Prüfung auch bei der letzten zulässigen Wiederholung negativ beurteilt wurde.
 (5) Die Studieneingangs- und Orientierungsphase dient der Orientierung über die wesentlichen Studieninhalte und nicht als quantitative Zugangsbeschränkung.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40250445","since":"2022-12-31","amended_by":"BGBl. I Nr. 227/2022"} -->
+<!-- {"label":"§ 42","id":"NOR40261647","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Curricula**
 § 42. (1) An den Pädagogischen Hochschulen sind für die einzelnen Studien (ausgenommen Hochschullehrgänge mit weniger als 30 ECTS-Anrechnungspunkten) und nach Maßgabe der §§ 38c Abs. 4 und 38d Abs. 2 Curricula zu erlassen.
@@ -774,11 +774,12 @@ nach den inhaltlichen Vorgaben der zuständigen Bundesministerin oder des zustä
 - 2. der Hochschullehrgänge zur Ausbildung von Erzieherinnen und Erziehern für die Freizeit an ganztägigen Schulformen (Hochschullehrgänge für Freizeitpädagogik),
 - 3. der Hochschullehrgänge zur Qualifikation für die Erteilung von Lernhilfe an ganztägigen Schulformen (für Erzieherinnen und Erzieher für die Lernhilfe),
 - 4. der Hochschullehrgänge für das Lehramt Sekundarstufe (Allgemeinbildung),
-- 5. der Hochschullehrgänge für den Religionsunterricht,
-- 6. der Hochschullehrgänge für Elementarpädagogik,
-- 7. Hochschullehrgänge für Inklusive Elementarpädagogik sowie
-- 8. Hochschullehrgänge für den Quereinstieg Elementarpädagogik
-durch Verordnung Grundsätze für die nähere Gestaltung der Curricula (einschließlich der Prüfungsordnungen) festzulegen, soweit dies im Hinblick auf eine einheitliche Ausbildung erforderlich ist. Die Verordnung hat insbesondere Qualifikationsziele, Umfang der jedenfalls verpflichtend vorzusehenden Studienfachbereiche sowie nähere Bestimmungen über die Bachelor- und Masterarbeiten vorzusehen, wobei hinsichtlich Z 5 der Grundsatz des § 7 Abs. 3a zu beachten ist.
+- 5. der Hochschullehrgänge für das Lehramt Sekundarstufe (Berufsbildung),
+- 6. der Hochschullehrgänge für den Religionsunterricht,
+- 7. der Hochschullehrgänge für Elementarpädagogik,
+- 8. Hochschullehrgänge für Inklusive Elementarpädagogik sowie
+- 9. Hochschullehrgänge für den Quereinstieg Elementarpädagogik
+durch Verordnung Grundsätze für die nähere Gestaltung der Curricula (einschließlich der Prüfungsordnungen) festzulegen, soweit dies im Hinblick auf eine einheitliche Ausbildung erforderlich ist. Die Verordnung hat insbesondere Qualifikationsziele, Umfang der jedenfalls verpflichtend vorzusehenden Studienfachbereiche sowie nähere Bestimmungen über die Bachelor- und Masterarbeiten vorzusehen, wobei hinsichtlich Z 6 der Grundsatz des § 7 Abs. 3a zu beachten ist.
 (14) Die Erarbeitung, Erstellung und Änderung der Curricula für die Hochschullehrgänge für das Lehramt Sekundarstufe (Allgemeinbildung) gemäß § 39 Abs. 3a hat abweichend von § 17 Abs. 8 durch eine Arbeitsgruppe bestehend aus höchstens zwölf Mitgliedern mit der jeweils erforderlichen Expertise in Fachdidaktik und Bildungswissenschaften unter Einbeziehung jener Universitäten, mit welchen eine Vereinbarung gemäß § 39b in Lehramtsstudien besteht, zu erfolgen. Höchstens sechs Mitglieder werden vom Rektorat auf Vorschlag des Hochschulkollegiums und höchstens sechs Mitglieder von den Rektoraten auf Vorschlag der Senate einvernehmlich von den beteiligten Universitäten entsendet, wobei auf eine Ausgewogenheit der Geschlechter zu achten ist. Wird dem Hochschulkollegium bis 1. März des Kalenderjahres, in welchem bis 30. Juni ein Curriculum aufgrund rechtlicher Regelungen zu erlassen oder zu ändern ist, kein Curriculum vorgelegt, so geht die Zuständigkeit der Erarbeitung, Erstellung und Änderung der Curricula auf das Hochschulkollegium über.
 
 ## § 42a
@@ -832,12 +833,12 @@ Näheres ist in der Satzung zu regeln.
 (5) Der oder dem Studierenden ist Einsicht in die Beurteilungsunterlagen und in die Prüfungsprotokolle zu gewähren, wenn sie oder er dies innerhalb von sechs Monaten ab Bekanntgabe der Beurteilung verlangt. Die Beurteilungsunterlagen umfassen auch die bei der betreffenden Prüfung gestellten Prüfungsfragen. Die oder der Studierende ist berechtigt, diese Unterlagen zu vervielfältigen. Vom Recht auf Vervielfältigung und einer Einsichtnahme auf elektronischem Weg ausgenommen sind Multiple Choice-Fragen inklusive der jeweiligen Antwortmöglichkeiten.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40232427","since":"2021-10-01","amended_by":"BGBl. I Nr. 93/2021"} -->
+<!-- {"label":"§ 45","id":"NOR40261649","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Nichtigerklärung von Beurteilungen**
 § 45. (1) Das für die studienrechtlichen Angelegenheiten zuständige Organ hat die Beurteilung mit Bescheid für nichtig zu erklären, wenn
 - 1. bei einer Prüfung die Anmeldung zu dieser Prüfung erschlichen wurde oder
-- 2. bei einer Prüfung oder einer wissenschaftlichen oder künstlerischen Arbeit die Beurteilung, insbesondere durch ein Plagiat gemäß § 35 Z 34 oder durch Vortäuschen von wissenschaftlichen oder künstlerischen Leistungen gemäß § 35 Z 35, erschlichen wurde.
+- 2. bei einer Prüfung oder einer wissenschaftlichen oder künstlerischen Arbeit die Beurteilung, insbesondere durch schwerwiegendes wissenschaftliches oder künstlerisches Fehlverhalten im Sinne des § 2a Abs. 3 Z 2 bis 5 HSQSG, erschlichen wurde.
 (2) Die Prüfung, deren Beurteilung für nichtig erklärt wurde, ist auf die Gesamtzahl der Wiederholungen anzurechnen.
 (3) Prüfungen, die außerhalb des Wirkungsbereiches einer Fortsetzungsmeldung (§ 55) abgelegt wurden, und Beurteilungen wissenschaftlicher sowie künstlerischer Arbeiten, die außerhalb des Wirkungsbereiches einer Fortsetzungsmeldung erfolgten, sind absolut nichtig. Eine Anrechnung auf die Gesamtzahl der Wiederholungen erfolgt nicht.
 
@@ -907,7 +908,7 @@ Näheres ist in der Satzung zu regeln.
 (3) Anlässlich der Übergabe der Masterarbeit ist die Verfasserin oder der Verfasser berechtigt, den Ausschluss der Benützung des abgelieferten Exemplars für längstens fünf Jahre nach der Übergabe zu beantragen. Dem Antrag ist vom für die studienrechtlichen Angelegenheiten zuständigen Organ stattzugeben, wenn die oder der Studierende glaubhaft macht, dass wichtige rechtliche oder wirtschaftliche Interessen der oder des Studierenden gefährdet sind.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40205582","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 50","id":"NOR40261650","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **3a. Abschnitt**
 **Beginn und Fortsetzung des Studiums, Aufnahmeverfahren**
@@ -931,7 +932,7 @@ Näheres ist in der Satzung zu regeln.
   - l) die Vertretungseinrichtungen der Studierenden, somit insbesondere die Österreichische Hochschülerinnen- und Hochschülerschaft, die jeweilige Hochschülerinnen- und Hochschülerschaft sowie
   - m) die Ombudsstelle für Studierende
 zu informieren sind und
-- 2. eine Einführung in die gute wissenschaftliche Praxis zu geben ist.
+- 2. eine Einführung in die gute wissenschaftliche oder künstlerische Praxis zu geben ist.
 Es ist zulässig, die Orientierungsveranstaltungen und die Orientierungsinformationen auch im Zusammenwirken mit anderen Rechtsträgern, insbesondere mit der Österreichischen Hochschülerinnen- und Hochschülerschaft, zu veranstalten oder zur Verfügung zu stellen.
 (5) Zur studienbegleitenden Beratung sind Anfängerinnen- und Anfängertutorien einzurichten, welche die Studierenden bei der Bewältigung der leistungsmäßigen, organisatorischen und sozialen Anforderungen des ersten Studienjahres unterstützen sollen und von den Studierenden besucht werden können. Es ist zulässig, diese Anfängerinnen- und Anfängertutorien auch im Zusammenwirken mit anderen Rechtsträgern, insbesondere mit der Österreichischen Hochschülerinnen- und Hochschülerschaft zu veranstalten.
 (6) Das Rektorat hat für den Fall, dass aus Platzgründen nicht alle Studienwerberinnen und Studienwerber zugelassen werden können, für alle in gleicher Weise geltende Zulassungskriterien durch Verordnung festzulegen. In diesem Fall können bei gemeinsam eingerichteten Studien die Rektorate der beteiligten Bildungseinrichtungen durch gleichlautende Verordnungen eine den Kapazitäten entsprechende Anzahl von Studienanfängerinnen und -anfängern sowie für alle in gleicher Weise geltende Zulassungskriterien festlegen.
@@ -959,7 +960,7 @@ eine abweichende Regelung für die allgemeine Zulassungsfrist zu treffen.
 Weitere Ausnahmefälle können vom Rektorat nach Anhörung des Hochschulkollegiums festgelegt werden.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40237291","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 52","id":"NOR40261651","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Zulassung zu ordentlichen Studien**
 § 52. (1) Die Zulassung zu einem ordentlichen Studium setzt voraus:
@@ -976,9 +977,9 @@ Weitere Ausnahmefälle können vom Rektorat nach Anhörung des Hochschulkollegiu
 (5) Die befristete Zulassung gemäß § 50 Abs. 2 setzt voraus, dass ein Kooperationsvertrag zwischen den beteiligten Bildungseinrichtungen besteht, der die Bedingungen für die Zusammenarbeit, den Austausch der Studierenden und die Durchführung näher regelt. Mit der Nominierung durch die Partnerbildungseinrichtungen gelten die allgemeine und die besondere Universitätsreife als nachgewiesen.
 (6) Nach dem Erlöschen der Zulassung wegen der negativen Beurteilung bei der letzten zulässigen Wiederholung einer Prüfung (§ 59 Abs. 1 Z 3) ist die neuerliche Zulassung an der Pädagogischen Hochschule oder bei gemeinsam eingerichteten Studien an den beteiligten Bildungseinrichtungen, für jene Studien, bei denen die Absolvierung derselben Prüfung verpflichtend vorgesehen ist, nicht zulässig. Beim Lehramtsstudium Sekundarstufe (Allgemeinbildung) ist davon abweichend eine neuerliche Zulassung zum Studium ausschließlich für jene Unterrichtsfächer oder Spezialisierungen zulässig, bei denen die Absolvierung derselben Prüfung nicht verpflichtend vorgesehen ist. Erlischt bei einem Lehramtsstudium die Zulassung aufgrund des § 59 Abs. 1 Z 7, ist eine neuerliche Zulassung zu einem Lehramtsstudium nicht zulässig. Erlischt bei einem Studium die Zulassung aufgrund des § 59 Abs. 1 Z 8, ist eine neuerliche Zulassung zu einem Studium nur möglich, wenn eine Gefährdung nicht mehr festgestellt werden kann. Erlischt bei einem Studium die Zulassung aufgrund des § 59 Abs. 1 Z 2a, ist eine neuerliche Zulassung zu diesem Studium an derselben Pädagogischen Hochschule oder bei gemeinsam eingerichteten Studien an denselben beteiligten Bildungseinrichtungen erst nach Ablauf von zwei Studienjahren zulässig.
 (7) Die gleichzeitige Zulassung für dasselbe Studium an mehr als einer Pädagogischen Hochschule oder Universität in Österreich ist unzulässig. Weitere Zulassungen für dasselbe Studium an anderen Pädagogischen Hochschulen oder Universitäten leiden im Sinne des § 68 Abs. 4 Z 4 AVG an einem mit Nichtigkeit bedrohten Fehler und sind vom Rektorat von Amts wegen für nichtig zu erklären. Beim Lehramtsstudium Sekundarstufe (Allgemeinbildung) liegt dasselbe Studium vor, wenn ein Unterrichtsfach oder eine Spezialisierung ident ist.
-(8) Die Ablegung von Prüfungen für ein Studium an einer anderen österreichischen Pädagogischen Hochschule oder Universität als jene oder jener der Zulassung ist nur zulässig, wenn
+(8) Die Ablegung von Prüfungen und anderen Studienleistungen für ein Studium an einer anderen österreichischen Pädagogischen Hochschule oder Universität als jener der Zulassung ist nur zulässig, wenn
 - 1. das Curriculum oder das Curriculum eines gemeinsam mit einer anderen Pädagogischen Hochschule oder Universität eingerichteten Studiums dies vorsieht, oder
-- 2. das für die studienrechtlichen Angelegenheiten zuständige Organ die Ablegung der Prüfung an der anderen Pädagogischen Hochschule oder Universität im Voraus genehmigt, weil die Ablegung der betreffenden Prüfung an der Pädagogischen Hochschule oder bei gemeinsam eingerichteten Studien an den beteiligten Pädagogischen Hochschulen und Universitäten nicht möglich ist.
+- 2. das für die studienrechtlichen Angelegenheiten zuständige Organ die Ablegung der Prüfung oder anderen Studienleistung an der anderen Pädagogischen Hochschule oder Universität im Voraus genehmigt, weil die Ablegung der betreffenden Prüfung oder anderen Studienleistung an der Pädagogischen Hochschule oder bei gemeinsam eingerichteten Studien an den beteiligten Pädagogischen Hochschulen und Universitäten nicht möglich ist.
 (9) Personen, deren Erstsprache nicht Deutsch ist, haben die Kenntnis der deutschen Sprache nachzuweisen. Die Kenntnis der deutschen Sprache wird insbesondere durch ein Reifeprüfungszeugnis auf Grund des Unterrichts in deutscher Sprache nachgewiesen. Kann der Nachweis der deutschen Sprache nicht erbracht werden, so hat das Rektorat die Ablegung einer Ergänzungsprüfung vorzuschreiben, die vor der Zulassung abzulegen ist. Die Ergänzungsprüfung ist im Rahmen des Besuches eines dafür eingerichteten Hochschullehrganges oder Universitätslehrganges abzulegen. Für die Ablegung einer solchen Ergänzungsprüfung gilt § 63 Abs. 10b zweiter bis fünfter Satz UG sinngemäß.
 
 ## § 52a
@@ -993,21 +994,21 @@ Weitere Ausnahmefälle können vom Rektorat nach Anhörung des Hochschulkollegiu
 (5) Die Zulassung von Absolventinnen und Absolventen sechssemestriger Bachelorstudien für das Lehramt an Pädagogischen Hochschulen zu einem Masterstudium für das Lehramt setzt abweichend von Abs. 1 die Absolvierung eines Erweiterungsstudiums gemäß § 38d Abs. 1 voraus.
 
 ## § 52b
-<!-- {"label":"§ 52b","id":"NOR40232432","since":"2021-10-01","amended_by":"BGBl. I Nr. 93/2021"} -->
+<!-- {"label":"§ 52b","id":"NOR40261653","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
-**Allgemeine Universitätsreife**
+**Allgemeine Universitätsreife (Hochschulzugang)**
 § 52b. (1) Die allgemeine Universitätsreife ist durch eine der folgenden Urkunden nachzuweisen:
 - 1. ein österreichisches Reifeprüfungszeugnis, ein österreichisches Reife- und Diplomprüfungszeugnis oder ein Zeugnis über die Berufsreifeprüfung sowie diesen durch völkerrechtliche Vereinbarung gleichwertige Zeugnisse,
 - 2. ein österreichisches Zeugnis über die Zuerkennung der Studienberechtigung für eine bestimmte Studienrichtungsgruppe an einer Pädagogischen Hochschule, Universität oder Fachhochschule,
 - 3. eine Urkunde über den Abschluss eines mindestens dreijährigen Studiums (auf Vollzeitbasis oder 180 ECTS-Anrechnungspunkte) an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung,
 - 4. ein „IB Diploma“ nach den Bestimmungen der „International Baccalaureate Organization“ oder
 - 5. ein Europäisches Abiturzeugnis gemäß Art. 5 Abs. 2 der Vereinbarung über die Satzung der Europäischen Schulen, BGBl. III Nr. 173/2005.
-(2) Die allgemeine Universitätsreife kann darüber hinaus durch eine ausländische Qualifikation nachgewiesen werden, wenn kein wesentlicher Unterschied zur allgemeinen Universitätsreife gemäß Abs. 1 Z 1 besteht. Ein wesentlicher Unterschied besteht jedenfalls nicht, wenn
+(2) Die allgemeine Universitätsreife kann darüber hinaus durch eine ausländische Qualifikation nachgewiesen werden, wenn kein wesentlicher Unterschied zur allgemeinen Universitätsreife gemäß Abs. 1 Z 1 besteht. Anhaltspunkte für das Fehlen eines wesentlichen Unterschiedes liegen insbesondere vor, wenn
 - 1. die Qualifikation im Ausstellungsstaat Zugang zu allen Sektoren von Hochschulen vermittelt,
 - 2. die Dauer der Schulzeit mindestens zwölf Jahre beträgt und
 - 3. allgemeinbildende Ausbildungsinhalte überwiegen, was durch die Absolvierung von sechs allgemeinbildenden Unterrichtsfächern (zwei Sprachen, Mathematik, ein naturwissenschaftliches, ein geisteswissenschaftliches sowie ein weiteres allgemeinbildendes Unterrichtsfach) in der Sekundarstufe II nachgewiesen wird.
 Beträgt die Schulzeit gemäß Z 2 nur elf Jahre oderfehlen Ausbildungsinhalte gemäß Z 3, kann das Rektorat insgesamt bis zu vier Ergänzungsprüfungen vorschreiben, die vor der Zulassung abzulegen sind.
-(3) Für ein Bachelorstudium für das Lehramt Sekundarstufe (Berufsbildung) kann abweichend von Abs. 1 die allgemeine Universitätsreife durch erfolgreiche Ablegung einer Meisterprüfung oder eine gleichzuhaltende Qualifikation, jeweils in Verbindung mit einer mindestens dreijährigen Berufspraxis, ersetzt werden. Die allgemeine Universitätsreife ist für Studierende der Lehramtsstudien für die Sekundarstufe (Berufsbildung) bis zum Erlangen von 120 ECTS-Anrechnungspunkten nachzuweisen.
+(3) Durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers kann für bestimmte Fachbereiche oder Fächerbündel (Berufsbildung) eines Bachelorstudiums für das Lehramt Sekundarstufe (Berufsbildung) an einer Pädagogischen Hochschule die allgemeine Universitätsreife durch erfolgreiche Ablegung einer Meisterprüfung oder eine gleichzuhaltende Qualifikation, jeweils in Verbindung mit einer mindestens dreijährigen Berufspraxis, ersetzt werden. Die allgemeine Universitätsreife ist für Studierende der Lehramtsstudien für die Sekundarstufe (Berufsbildung) bis zum Erlangen von 120 ECTS-Anrechnungspunkten nachzuweisen.
 (4) Der Nachweis der allgemeinen Universitätsreife gilt durch den Nachweis der Zulassungsvoraussetzung gemäß § 52a Abs. 1 jedenfalls als erbracht.
 
 ## § 52c
@@ -1064,7 +1065,7 @@ und eine insgesamt vierjährige Ausbildungsdauer (allenfalls durch Absolvierung 
 (6) Die näheren Bestimmungen über die Feststellung der Eignung zu den Bachelorstudien für das Lehramt Sekundarstufe (Berufsbildung) sind durch Verordnung des zuständigen Regierungsmitgliedes sowie nach den Anforderungen der Curricula durch Verordnung des Hochschulkollegiums festzulegen.
 
 ## § 52f
-<!-- {"label":"§ 52f","id":"NOR40250446","since":"2022-12-31","amended_by":"BGBl. I Nr. 227/2022"} -->
+<!-- {"label":"§ 52f","id":"NOR40261654","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Zulassung zu außerordentlichen Studien**
 § 52f. (1) Die Zulassung zu den außerordentlichen Studien setzt den Nachweis der allfälligen im Curriculum eines Hochschullehrganges geforderten Voraussetzungen voraus.
@@ -1076,14 +1077,14 @@ und eine insgesamt vierjährige Ausbildungsdauer (allenfalls durch Absolvierung 
 - 2. Voraussetzung der Zulassung zu einem außerordentlichen Masterstudium ist der Abschluss eines fachlich in Frage kommenden Bachelorstudiums mit mindestens 180 ECTS-Anrechnungspunkten, eines anderen fachlich in Frage kommenden Studiums mindestens desselben hochschulischen Bildungsniveaus an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung oder ein im Curriculum festgelegtes Studium und eine mehrjährige einschlägige Berufserfahrung. Zum Ausgleich wesentlicher fachlicher Unterschiede können Ergänzungsprüfungen vorgeschrieben werden. Das Rektorat kann festlegen, welche dieser Ergänzungsprüfungen Voraussetzung für die Ablegung von im Curriculum vorgesehenen Prüfungen sind.
 (2b) Die Zulassung zu Hochschullehrgängen, die als außerordentliche Bachelor- oder Masterstudien zur wissenschaftlich-berufsfeldbezogenen Weiterbildung gemäß § 39 Abs. 3 eingerichtet sind, setzt zusätzlich zu den Voraussetzungen gemäß Abs. 1 und Abs. 2a ein aktives Dienstverhältnis als Lehrerin oder Lehrer oder ein aktives Dienst- oder Arbeitsverhältnis in allgemeinen pädagogischen Professionsfeldern der Betreuung von Kindern und Jugendlichen an Pädagogischen Hochschulen, in Bildungsdirektionen, an Schulen, an elementarpädagogischen Bildungseinrichtungen oder in Horten voraus. Hinsichtlich eines außerordentlichen Masterstudiums zur wissenschaftlich-berufsfeldbezogenen Weiterbildung kann die zuständige Bundesministerin oder der zuständige Bundesminister in einer Verordnung eine einem fachlich in Frage kommenden Studium gemäß Abs. 2a Z 2 gleichzuhaltende Ausbildung festlegen.
 (3) Voraussetzung für die Zulassung zu einem Hochschullehrgang zur Qualifikation für die Erteilung von Lernhilfe an ganztägigen Schulformen (für Erzieherinnen und Erzieher für die Lernhilfe) ist die allgemeine Universitätsreife.
-(3a) Voraussetzung für die Zulassung zu den Hochschullehrgängen für das Lehramt Sekundarstufe (Allgemeinbildung) gemäß § 39 Abs. 3a sind der Abschluss eines Studiums im Umfang von mindestens 180 ECTS-Anrechnungspunkten an einer anerkannten postsekundären Bildungseinrichtung und ein aktives Dienstverhältnis als Lehrerin oder Lehrer.
+(3a) Voraussetzung für die Zulassung zu den Hochschullehrgängen für das Lehramt Sekundarstufe (Allgemeinbildung) sowie zu den Hochschullehrgängen für das Lehramt Sekundarstufe (Berufsbildung) gemäß § 39 Abs. 3a sind der Abschluss eines Studiums im Umfang von mindestens 180 ECTS-Anrechnungspunkten an einer anerkannten postsekundären Bildungseinrichtung und ein aktives Dienstverhältnis als Lehrerin oder Lehrer.
 (3b) Voraussetzung für die Zulassung zum Hochschullehrgang für den Religionsunterricht gemäß § 39 Abs. 3a sind der Abschluss eines Studiums im Umfang von mindestens 180 ECTS-Anrechnungspunkten an einer anerkannten postsekundären Bildungseinrichtung und ein aktives Dienstverhältnis als Lehrerin oder Lehrer.
 (3c) Voraussetzung für die Zulassung zum Hochschullehrgang für Elementarpädagogik gemäß § 39 Abs. 3a sind der Abschluss eines fachlich in Frage kommenden Studiums im Umfang von mindestens 180 ECTS-Anrechnungspunkten an einer anerkannten postsekundären Bildungseinrichtung.
 (3d) Voraussetzung für die Zulassung zum Hochschullehrgang Inklusive Elementarpädagogik gemäß § 39a Abs. 3a ist die erfolgreiche Ablegung eines Abschlusses gemäß § 1 Z 1 des Anstellungserfordernisse-Grundsatzgesetzes, BGBl. Nr. 406/1968, in der geltenden Fassung.
 (3e) Voraussetzung für die Zulassung zum Hochschullehrgang für den Quereinstieg Elementarpädagogik gemäß § 39 Abs. 3a sind der Abschluss eines Studiums im Umfang von mindestens 180 ECTS-Anrechnungspunkten an einer anerkannten postsekundären Bildungseinrichtung.
 (4) Die zuständige Bundesministerin oder der zuständige Bundesminister
 - 1. hat durch Verordnung weitere Bestimmungen über die Zulassungsvoraussetzungen betreffend den Hochschullehrgang zur Ausbildung von Erzieherinnen und Erziehern für die Freizeit an ganztägigen Schulformen (Hochschullehrgang für Freizeitpädagogik) und den Hochschullehrgang zur Qualifikation für die Erteilung von Lernhilfe an ganztägigen Schulformen (Hochschullehrgang für Erzieherinnen und Erzieher für die Lernhilfe) festzulegen;
-- 2. kann durch Verordnung weitere Bestimmungen über die Zulassungsvoraussetzungen betreffend die Hochschullehrgänge für das Lehramt Sekundarstufe (Allgemeinbildung), den Hochschullehrgang für den Religionsunterricht, den Hochschullehrgang für Elementarpädagogik, den Hochschullehrgang für den Quereinstieg Elementarpädagogik sowie den Hochschullehrgang für Inklusive Elementarpädagogik festlegen.
+- 2. kann durch Verordnung weitere Bestimmungen über die Zulassungsvoraussetzungen betreffend die Hochschullehrgänge für das Lehramt Sekundarstufe (Allgemeinbildung), die Hochschullehrgänge für das Lehramt Sekundarstufe (Berufsbildung), den Hochschullehrgang für den Religionsunterricht, den Hochschullehrgang für Elementarpädagogik, den Hochschullehrgang für den Quereinstieg Elementarpädagogik sowie den Hochschullehrgang für Inklusive Elementarpädagogik festlegen.
 (5) Nach dem Erlöschen der Zulassung wegen der negativen Beurteilung bei der letzten zulässigen Wiederholung einer Prüfung ist die neuerliche Zulassung für diesen Hochschullehrgang ausgeschlossen.
 
 ## § 52g
@@ -1132,12 +1133,12 @@ und eine insgesamt vierjährige Ausbildungsdauer (allenfalls durch Absolvierung 
 (5) Die Meldung der Fortsetzung des Studiums ist im Studierendenausweis (§ 54) zu vermerken.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40232436","since":"2021-10-01","amended_by":"BGBl. I Nr. 93/2021"} -->
+<!-- {"label":"§ 56","id":"NOR40261655","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **3b. Abschnitt**
 **Anerkennungen**
-**Anerkennung von Prüfungen, anderen Studienleistungen, Tätigkeiten und Qualifikationen**
-§ 56. (1) Positiv beurteilte Prüfungen und andere Studienleistungen sind bis zu dem in Abs. 4 Z 6 festgelegten Höchstausmaß anzuerkennen, wenn
+**Anerkennung von Prüfungen, anderen Studienleistungen, Tätigkeiten und Kompetenzen**
+§ 56. (1) Positiv beurteilte Prüfungen und andere Studienleistungen sind anzuerkennen, wenn
 - 1. keine wesentlichen Unterschiede hinsichtlich der erworbenen Kompetenzen (Lernergebnisse) bestehen und
 - 2. sie an einer der folgenden Bildungseinrichtungen abgelegt wurden:
   - a) einer anerkannten postsekundären Bildungseinrichtung gemäß § 35 Z 1;
@@ -1148,25 +1149,19 @@ Einer oder einem Studierenden eines Hochschullehrgangs sind darüber hinaus posi
 - 1. wissenschaftliche Tätigkeiten oder wissenschafts- oder ausbildungsbezogene Praktika in Betrieben oder Forschungseinrichtungen außerhalb der Pädagogischen Hochschule und bei gemeinsam eingerichteten Studien außerhalb der beteiligten Bildungseinrichtungen, die eine wissenschaftliche Berufsvorbildung vermitteln können;
 - 2. künstlerische Tätigkeiten und kunstbezogene Praktika in Organisationen und Unternehmen außerhalb der Pädagogischen Hochschule und bei gemeinsam eingerichteten Studien außerhalb der beteiligten Bildungseinrichtungen, die eine künstlerische Berufsvorbildung vermitteln können;
 - 3. einschlägige berufliche Tätigkeiten mit pädagogischen Anteilen für Lehramtsstudien sowie instrumental(gesangs-)-, religions- und wirtschaftspädagogischen Studien.
-(3) Andere berufliche oder außerberufliche Qualifikationen können nach Durchführung einer Validierung der Lernergebnisse bis zu dem in Abs. 4 Z 6 festgelegten Höchstausmaß anerkannt werden. In diesem Fall sind Regelungen zum Verfahren zur Validierung der Lernergebnisse gemäß den in der Satzung festgelegten Standards aufzunehmen.
-(4) Für Anerkennungen von Prüfungen, anderen Studienleistungen, Tätigkeiten und Qualifikationen gilt Folgendes:
+(3) Andere berufliche oder außerberufliche Kompetenzen können nach Durchführung einer Validierung der Lernergebnisse bis zu dem in Abs. 4 Z 6 festgelegten Höchstausmaß anerkannt werden. In diesem Fall sind Regelungen zum Verfahren zur Validierung der Lernergebnisse gemäß den in der Satzung festgelegten Standards aufzunehmen.
+(4) Für Anerkennungen von Prüfungen, anderen Studienleistungen, Tätigkeiten und Kompetenzen gilt Folgendes:
 - 1. Die Anerkennung erfolgt auf Antrag der oder des Studierenden für ein ordentliches oder außerordentliches Studium.
-- 2. Die Anerkennung für bereits vor der Zulassung absolvierte Prüfungen, andere Studienleistungen, Tätigkeiten und Qualifikationen gemäß Abs. 1 bis 3 ist bis spätestens Ende des zweiten Semesters zu beantragen.
+(Anm.: Z 2 aufgehoben durch Art. 2 Z 53, BGBl. I Nr. 50/2024)
 - 3. Die für die Beurteilung notwendigen Unterlagen sind von der Antragstellerin oder dem Antragsteller dem Antrag anzuschließen.
 - 4. Die Anerkennung erfolgt durch Bescheid des für die studienrechtlichen Angelegenheiten zuständigen Organs für ein ordentliches oder außerordentliches Studium. Über Anerkennungsanträge ist abweichend von § 73 AVG spätestens zwei Monate nach Einlangen des Antrages zu entscheiden. Für Beschwerden gegen den Bescheid gilt § 25 Abs. 2. § 50 Abs. 9 ist sinngemäß anzuwenden.
-- 5. Die Anerkennung von Prüfungen, die entgegen der Bestimmung des § 52 Abs. 7 und 8 an einer anderen Pädagogischen Hochschule oder Universität abgelegt wurden, ist ausgeschlossen.
-- 6. Die Pädagogische Hochschule kann absolvierte Prüfungen gemäß Abs. 1 Z 2 lit. b und c bis zu einem Höchstausmaß von 60 ECTS-Anrechnungspunkten sowie berufliche oder außerberufliche Qualifikationen bis zu einem Höchstausmaß von 60 ECTS-Anrechnungspunkten anerkennen. Diese Anerkennungen sind bis zu einem Höchstausmaß von insgesamt 90 ECTS-Anrechnungspunkten zulässig.
+- 5. Die Anerkennung von Prüfungen und anderen Studienleistungen, die entgegen der Bestimmung des § 52 Abs. 7 und 8 an einer anderen Pädagogischen Hochschule oder Universität abgelegt wurden, ist ausgeschlossen.
+- 6. Die Pädagogische Hochschule kann absolvierte Prüfungen gemäß Abs. 1 Z 2 lit. b und c bis zu einem Höchstausmaß von 60 ECTS-Anrechnungspunkten sowie berufliche oder außerberufliche Kompetenzen bis zu einem Höchstausmaß von 60 ECTS-Anrechnungspunkten anerkennen. Diese Anerkennungen sind bis zu einem Höchstausmaß von insgesamt 90 ECTS-Anrechnungspunkten zulässig.
 - 7. Die Anerkennung als Prüfung gilt als Prüfungsantritt und positive Beurteilung der entsprechenden im Curriculum vorgeschriebenen Prüfung in dem Studium, für welches die Anerkennung erfolgt.
-- 8. Anerkannte Prüfungen, andere Studienleistungen, Tätigkeiten und Qualifikationen sind mit der Bezeichnung „anerkannt“ einschließlich der Anzahl jener ECTS-Anrechnungspunkte auszuweisen, die im Curriculum für die anerkannte Prüfung oder andere Studienleistung vorgesehen ist.
+- 8. Anerkannte Prüfungen, andere Studienleistungen, Tätigkeiten und Kompetenzen sind mit der Bezeichnung „anerkannt“ einschließlich der Anzahl jener ECTS-Anrechnungspunkte auszuweisen, die im Curriculum für die anerkannte Prüfung oder andere Studienleistung vorgesehen ist.
 - 9. Die Anerkennung von Prüfungen kann auch durch Verordnung des für die studienrechtlichen Angelegenheiten zuständigen Organs erfolgen.
 (5) Auf Antrag ordentlicher Studierender, die Teile ihres Studiums im Ausland durchführen wollen, ist im Voraus mit Bescheid festzustellen, welche der geplanten Prüfungen und anderen Studienleistungen anerkannt werden.
-(6) Positiv beurteilte Prüfungen, die außerordentliche Studierende abgelegt haben, sind für ordentliche Studien bei nicht wesentlichen Unterschieden nur insoweit anzuerkennen, als sie
-- 1. im Rahmen von Hochschullehrgängen oder Universitätslehrgängen,
-- 2. vor der vollständigen Ablegung der Reifeprüfung oder der Studienberechtigungsprüfung,
-- 3. vor der Zulassungsprüfung für den Nachweis der sportlichen Eignung für das Studium, für welches die Prüfung anerkannt werden soll,
-- 4. vor der Zulassungsprüfung für den Nachweis der künstlerischen Eignung für das Studium, für welches die Prüfung anerkannt werden soll, oder
-- 5. vor der vollständigen Absolvierung der Eignungsfeststellung für das Lehramtsstudium, für welches die Prüfung anerkannt werden soll,
-abgelegt wurden.
+(Anm.: Abs. 6 aufgehoben durch Art. 2 Z 55, BGBl. I Nr. 50/2024)
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40196595","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
@@ -1270,10 +1265,10 @@ bescheidmäßig zu beurlauben. Weitere Gründe können in der Satzung festgelegt
 (6) In der Satzung kann zum Schutz werdender oder stillender Mütter festgelegt werden, dass einzelne oder alle Bestimmungen des 3. Abschnitts (§ 3 bis § 9) des Mutterschutzgesetzes 1979, BGBl. Nr. 221/1979, hinsichtlich bestimmter Lehrveranstaltungen und Prüfungen für Studierende sinngemäß anwendbar sind.
 
 ## § 63a
-<!-- {"label":"§ 63a","id":"NOR40232454","since":"2021-10-01","amended_by":"BGBl. I Nr. 93/2021"} -->
+<!-- {"label":"§ 63a","id":"NOR40261656","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Mindeststudienleistung**
-§ 63a. (1) In Bachelorstudien sind die Studierenden verpflichtet, in jedem Studium, zu dem eine Zulassung besteht, in den ersten vier Semestern insgesamt eine Studienleistung im Umfang von mindestens 16 ECTS-Anrechnungspunkten zu absolvieren. Anerkennungen gemäß § 56 sind nur dann auf die Mindeststudienleistung anzurechnen, wenn die der Anerkennung zugrundeliegende Prüfung, andere Studienleistung, Tätigkeit und Qualifikation während der betreffenden Semester erbracht wurde.
+§ 63a. (1) In Bachelorstudien sind die Studierenden verpflichtet, in jedem Studium, zu dem eine Zulassung besteht, in den ersten vier Semestern insgesamt eine Studienleistung im Umfang von mindestens 16 ECTS-Anrechnungspunkten zu absolvieren. Anerkennungen gemäß § 56 sind nur dann auf die Mindeststudienleistung anzurechnen, wenn die der Anerkennung zugrundeliegende Prüfung, andere Studienleistung, Tätigkeit und Kompetenz während der betreffenden Semester erbracht wurde.
 (2) ECTS-Anrechnungspunkte für das Erreichen der Mindeststudienleistung können im Wintersemester bis zum 31. Oktober und im Sommersemester bis zum 31. März erbracht werden. Für die Berechnung der Zahl der ECTS-Anrechnungspunkte ist der Zeitpunkt der Absolvierung der Leistung maßgeblich.
 (3) Semester, für die eine Beurlaubung vorliegt, sind in die in Abs. 1 festgelegten vier Semester nicht einzurechnen.
 (4) Gemäß § 59 Abs. 1 Z 2a erlischt die Zulassung zum Studium mit 1. November oder 1. April, wenn der oder die Studierende die Mindeststudienleistungen gemäß Abs. 1 nicht erbracht hat.
@@ -1291,7 +1286,7 @@ bescheidmäßig zu beurlauben. Weitere Gründe können in der Satzung festgelegt
 - c) Sanktionen bei Nichterfüllung der Vereinbarung (insbesondere keine Rückerstattung des Studienbeitrages, etc.).
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40237324","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 64","id":"NOR40261658","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **5. Abschnitt**
 **Akademische Grade, Nostrifizierung**
@@ -1305,7 +1300,7 @@ zu verleihen.
 - 2. als außerordentliche Masterstudien und im Umfang von mindestens 120 ECTS-Anrechnungspunkten ist der akademische Grad „Master Professional“, abgekürzt „MPr“,
 zu verleihen.
 (3) Der Arbeitsumfang für ein außerordentliches Masterstudium kann in Ausnahmefällen weniger ECTS-Anrechnungspunkte betragen, wenn dieses in Umfang und Anforderungen mit mehreren fachlich in Frage kommenden ausländischen Masterstudien vergleichbar ist.
-(4) Wenn die Abs. 1 bis 3 nicht zur Anwendung kommen, darf die akademische Bezeichnung „Akademische ...“ bzw. „Akademischer ...“ mit einem die Inhalte des jeweiligen Hochschullehrganges charakterisierenden Zusatz festgelegt werden, die bei Abschluss jener Hochschullehrgänge zu verleihen ist, die mindestens 60 ECTS-Anrechnungspunkte umfassen.
+(4) Wenn die Abs. 1 bis 3 nicht zur Anwendung kommen, darf für Hochschullehrgänge, die mindestens 60 ECTS-Anrechnungspunkte umfassen, die akademische Bezeichnung „Akademische ...“ bzw. „Akademischer ...“ mit einem die Inhalte des jeweiligen Hochschullehrganges charakterisierenden Zusatz festgelegt werden.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40237325","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
@@ -1327,14 +1322,14 @@ zu verleihen.
 (7) Zur Unterstützung der internationalen Mobilität der Studierenden sowie der Absolventinnen und Absolventen ist dem Verleihungsbescheid ein Anhang (Diploma Supplement) gemäß Art. IX.3 des Übereinkommens über die Anerkennung von Qualifikationen im Hochschulbereich in der europäischen Region, BGBl. III Nr. 71/1999, anzuschließen. Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat durch Verordnung festzulegen, in welcher Form das Diploma Supplement auszustellen ist.
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR40196605","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 65a","id":"NOR40261659","since":"2024-05-01"} -->
 
 **Verleihung des akademischen Grades „Bachelor of Education“ aufgrund hochschulischer Nachqualifizierung**
 § 65a. (1) Auf Antrag ist Personen, die
 - 1. eine insgesamt sechssemestrige Lehramtsausbildung,
 - 2. eine Lehramtsausbildung unter sechs Semestern sowie ein zusätzliches Lehramt oder
 - 3. eine Lehramtsausbildung unter sechs Semestern im Bereich der Berufsbildung sowie eine nach den zum Zeitpunkt der Zulassung geltenden Aufnahmevoraussetzungen erforderliche facheinschlägige Vorbildung und bzw. oder Berufspraxis in Vollbeschäftigung im Ausmaß von mindestens einem Jahr
-nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvorschriften erfolgreich abgeschlossen oder erlangt haben, nach Absolvierung von berufsbegleitenden Ergänzungsstudien sowie einer Bachelorarbeit im Gesamtausmaß von 39 ECTS-Anrechnungspunkten (davon 9 ECTS-Anrechnungspunkte für die Bachelorarbeit) der akademische Grad „Bachelor of Education, BEd“ zu verleihen. Der Antrag ist an einer Pädagogischen Hochschule oder an einer anerkannten privaten Pädagogischen Hochschule zu stellen, an der das entsprechende Bachelorstudium geführt wird. Das zuständige Regierungsmitglied hat durch Verordnung die näheren Regelungen über die Gestaltung des berufsbegleitenden Ergänzungsstudiums zu erlassen. Dabei können Qualifikationen, die erlangt wurden, zur Gänze oder zum Teil nach den Anforderungen des Rahmencurriculums anerkannt werden. Diesbezüglich kommen beispielsweise einschlägige Ausbildungen wie ein erfolgreich abgeschlossenes Universitäts- oder Fachhochschulstudium, ein weiteres Lehramtsstudium (sofern dieses nicht Zugangsvoraussetzung gemäß § 65a Abs. 1 Z 2 ist), berufsbegleitende Fort- und Weiterbildungen wie Universitäts- oder Hochschullehrgänge, auf Lehramtsstudien aufbauende Studien zur Erlangung zusätzlicher Lehrbefähigungen, Zusatzausbildungen für Sonderschullehrerinnen und -lehrer oder weitere inhaltlich und anforderungsmäßig entsprechende Zusatzqualifikationen, Projektbetreuungen, Führungstätigkeiten im Schulbereich, einschlägige Veröffentlichungen sowie sonstige für den Beruf der Pädagoginnen und Pädagogen relevante Qualifikationen in Betracht. Abweichend von § 57 können auch Hausarbeiten sowie andere Arbeiten zur Anerkennung kommen, sofern sie den Anforderungen einer Bachelorarbeit an der Pädagogischen Hochschule inhaltlich entsprechen. Die Qualifikationen sind in einem Kompetenzportfolio zu dokumentieren.
+nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvorschriften erfolgreich abgeschlossen oder erlangt haben, nach Absolvierung von professionsbegleitenden Hochschullehrgängen, die abweichend von § 52f Abs. 2 ein aktives Dienstverhältnis als Lehrerin oder Lehrer oder ein aktives Dienstverhältnis mit dem Bund, den Ländern oder Gemeinden oder ein aktives Dienst- oder Arbeitsverhältnis an Pädagogischen Hochschulen, an Universitäten, an Fachhochschulen, an Schulen, an elementarpädagogischen Bildungseinrichtungen oder in Horten voraussetzt, sowie einer Bachelorarbeit im Gesamtausmaß von 39 ECTS-Anrechnungspunkten (davon 9 ECTS-Anrechnungspunkte für die Bachelorarbeit) der akademische Grad „Bachelor of Education, BEd“ zu verleihen. Der Antrag ist an einer Pädagogischen Hochschule oder an einer anerkannten privaten Pädagogischen Hochschule zu stellen, an der das entsprechende Bachelorstudium geführt wird. Das zuständige Regierungsmitglied hat durch Verordnung die näheren Regelungen über die Gestaltung des professionsbegleitenden Hochschullehrgangs zu erlassen. Dabei können Qualifikationen, die erlangt wurden, zur Gänze oder zum Teil nach den Anforderungen des Rahmencurriculums anerkannt werden. Diesbezüglich kommen beispielsweise einschlägige Ausbildungen wie ein erfolgreich abgeschlossenes Universitäts- oder Fachhochschulstudium, ein weiteres Lehramtsstudium (sofern dieses nicht Zugangsvoraussetzung gemäß § 65a Abs. 1 Z 2 ist), berufsbegleitende Fort- und Weiterbildungen wie Universitäts- oder Hochschullehrgänge, auf Lehramtsstudien aufbauende Studien zur Erlangung zusätzlicher Lehrbefähigungen, Zusatzausbildungen für Sonderschullehrerinnen und -lehrer oder weitere inhaltlich und anforderungsmäßig entsprechende Zusatzqualifikationen, Projektbetreuungen, Führungstätigkeiten im Schulbereich, einschlägige Veröffentlichungen sowie sonstige für den Beruf der Pädagoginnen und Pädagogen relevante Qualifikationen in Betracht. Abweichend von § 57 können auch Hausarbeiten sowie andere Arbeiten zur Anerkennung kommen, sofern sie den Anforderungen einer Bachelorarbeit an der Pädagogischen Hochschule inhaltlich entsprechen. Die Qualifikationen sind in einem Kompetenzportfolio zu dokumentieren.
 (2) § 65 Abs. 3 findet Anwendung.
 
 ## § 66
@@ -1344,10 +1339,19 @@ nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvors
 § 66. Das Recht der Führung von akademischen Graden erfolgt nach Maßgabe des § 88 UG. Der akademische Grad ist dem Namen nachzustellen.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40232448","since":"2021-10-01","amended_by":"BGBl. I Nr. 93/2021"} -->
+<!-- {"label":"§ 67","id":"NOR40261660","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Widerruf inländischer akademischer Grade oder akademischer Bezeichnungen**
-§ 67. Der Verleihungsbescheid ist von dem für die studienrechtlichen Angelegenheiten zuständigen Organ aufzuheben und einzuziehen, wenn sich nachträglich ergibt, dass der akademische Grad oder die akademische Bezeichnung insbesondere durch gefälschte Zeugnisse oder durch das Vortäuschen von wissenschaftlichen oder künstlerischen Leistungen erschlichen worden ist. Bei Erweiterungsstudien ist das Abschlusszeugnis für nichtig zu erklären und einzuziehen, wenn sich nachträglich ergibt, dass der Abschluss insbesondere durch gefälschte Zeugnisse oder durch das Vortäuschen von wissenschaftlichen oder künstlerischen Leistungen erschlichen worden ist.
+§ 67. (1) Der Verleihungsbescheid ist von dem für die studienrechtlichen Angelegenheiten zuständigen Organ aufzuheben und einzuziehen, wenn sich nachträglich ergibt, dass der akademische Grad oder die akademische Bezeichnung insbesondere
+  - a. durch gefälschte Zeugnisse,
+  - b. durch gefälschte Urkunden oder
+  - c. durch schwerwiegendes wissenschaftliches oder künstlerisches Fehlverhalten im Sinne des § 2a Abs. 3 Z 2 bis 5 HSQSG
+erschlichen worden ist. Bei Erweiterungsstudien ist das Abschlusszeugnis für nichtig zu erklären und einzuziehen, wenn sich nachträglich ergibt, dass der Abschluss insbesondere
+  - a. durch gefälschte Zeugnisse,
+  - b. durch gefälschte Urkunden oder
+  - c. durch schwerwiegendes wissenschaftliches oder künstlerisches Fehlverhalten im Sinne des § 2a Abs. 3 Z 2 bis 5 HSQSG
+erschlichen worden ist.
+(2) Die Aufhebung und Einziehung des Verleihungsbescheides aufgrund eines Plagiats in einer Bachelor- oder Masterarbeit ist nur im Zeitraum von zehn Jahren ab dem Zeitpunkt der Beurteilung der Bachelor- oder Masterarbeit zulässig.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40196608","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
@@ -1495,7 +1499,7 @@ um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro f
 - 3. im Übrigen die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40250447","since":"2022-12-31","amended_by":"BGBl. I Nr. 227/2022"} -->
+<!-- {"label":"§ 80","id":"NOR40261663","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **In-Kraft-Treten**
 § 80. (1) Dieses Bundesgesetz tritt wie folgt in Kraft:
@@ -1566,6 +1570,16 @@ Verordnungen auf Grund des Bundesgesetzes BGBl. I Nr. 129/2017 können bereits a
 - 7. Am 30. September 2021 bereits eingerichtete Studien gemäß § 38 Abs. 1a Z 3 gemäß der Fassung vor dem Bundesgesetz BGBl. I Nr. 177/2021 können unter folgenden Voraussetzungen weiterhin angeboten werden: Es können Studierende bis zum 30. September 2029 zu diesen Studien zugelassen werden. Ab diesem Zeitpunkt ist das Studium von allen zu diesem Zeitpunkt zu diesen Studien zugelassenen Studierenden in der doppelten vorgesehenen Studienzeit abzuschließen. Für die Studienwerberinnen und Studienwerber hinsichtlich dieses Studiums sind die Bestimmungen dieses Bundesgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 177/2021 anzuwenden. Eine Zulassung zu Studien gemäß § 38a Abs. 1a Z 3 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 177/2021 ist nach dem 30. September 2029 nicht mehr zulässig.
 (22) § 39 Abs. 1 und 3a, § 42 Abs. 13 Z 5 bis 7 sowie § 52f Abs. 3d und Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021 treten mit dem Ablauf des Tages der Kundmachung in Kraft.
 (23) § 39 Abs. 3a, § 42 Abs. 13 Z 6 bis 8, § 52f Abs. 3e und Abs. 4 Z 2 sowie § 80 Abs. 21 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2022 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(24) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 50/2024 geänderten oder eingefügten Bestimmungen und das Außerkrafttreten der durch dieses Bundesgesetz entfallenen Bestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
+- 1. Die den § 82g betreffende Zeile des Inhaltsverzeichnisses, § 3 Abs. 2 und 4 § 12 Abs. 4, § 22 Abs. 2, § 23, § 35 Z 6, § 39 Abs. 3a, § 41 Abs. 1, § 42 Abs. 13, § 52b Abs. 3, § 52f Abs. 3a und 4, § 64 Abs. 4 § 65a Abs. 1 sowie § 82g samt Überschrift treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 35 Z 5a, 7 und 8, § 38 Abs. 1, Abs. 1a Z 7 und Abs. 2 bis 2b, § 38c Abs. 1, 2, 4, 5 und 6, § 42 Abs. 1 und Abs. 3, § 43 Abs. 4, § 52a Abs. 2 und 2a, § 56 Abs. 3a, § 63b Abs. 3 sowie § 74a Abs. 1 Z 4 treten mit 1. Oktober 2024 in Kraft; gleichzeitig treten die den § 38d sowie die Anlage betreffende Zeile im Inhaltsverzeichnis, § 38d, § 52a Abs. 5 sowie § 69 Abs. 1 Z 4 sowie die Anlage außer Kraft;
+- 3. Auf Lehramtsstudien
+  - a) der Primarstufe können § 38 Abs. 1 Z 1 und Abs. 2, § 38c Abs. 2, 5 und 6, § 38d samt Überschrift, § 52a Abs. 2 und Punkt 1. der Anlage zum HSQSG in der Fassung vor dem Bundesgesetz BGBl. I Nr. 50/2024 bis spätestens 30. September 2025 weiterhin angewendet werden; Änderungen der Curricula, die aufgrund der Änderungen der genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2024 erforderlich sind, können ab Kundmachung dieses Bundesgesetzes erlassen werden und sind bis 30. Juni 2025 zu erlassen;
+  - b) der Sekundarstufe (Allgemeinbildung und Berufsbildung) können § 38 Abs. 1 Z 2 und Z 3, Abs. 2a und Abs. 2b, § 38c Abs. 1 und 2, § 38d samt Überschrift, § 41 Abs. 1, § 52a Abs. 2 und die Anlage zum HSQSG mit Ausnahme des Punktes 1. in der Fassung vor dem Bundesgesetz BGBl. I Nr. 50/2024 bis spätestens 30. September 2026 weiterhin angewendet werden; Änderungen der Curricula, die aufgrund der Änderungen der genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2024 erforderlich sind, können ab Kundmachung dieses Bundesgesetzes erlassen werden und sind bis 30. Juni 2026 zu erlassen;
+- 4. § 65a tritt mit Ablauf des 30. September 2025 außer Kraft.
+(25) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 50/2024 geänderten oder eingefügten Bestimmungen und das Außerkrafttreten der durch dieses Bundesgesetz entfallenen Bestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
+- 1. Die den § 52b und 56 betreffenden Zeilen des Inhaltsverzeichnisses, § 9 Abs. 6 Z 3a, § 12 Abs. 9 Z 1, § 13 Abs. 4, § 35 Z 41, § 41 Abs. 3, § 45 Abs. 1 Z 2, § 50 Abs. 4 Z 2, § 52 Abs. 8, die Überschrift des § 52b, § 52b Abs. 2, die Überschrift des § 56, § 56 Abs. 1, 3 und 4 Z 5, 6 und 8, § 63a Abs. 1 sowie § 67 Abs. 1 und 2 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 28 Abs. 3, § 35 Z 34, 35 und 37 sowie § 56 Abs. 4 Z 2 und Abs. 6 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40075852","since":"2007-10-01"} -->
@@ -1616,6 +1630,19 @@ Verordnungen auf Grund des Bundesgesetzes BGBl. I Nr. 129/2017 können bereits a
 (2) Die am 31. März 2021 amtierenden Vizerektorinnen und Vizerektoren bleiben entsprechend der in ihren Sonderverträgen gemäß § 36 des Vertragsbedienstetengesetzes 1948 festgelegten Befristungen im Amt. § 13 Abs. 5 und § 14 Abs. 6 sind anwendbar.
 (3) Für am 31. März 2021 laufende Ausschreibungs- und Auswahlverfahren gemäß den §§ 13 und 14 gelten bis zum Abschluss dieser Verfahren und Bestellung durch die zuständige Bundesministerin oder den zuständigen Bundesminister die Regelungen in der Fassung vor dem Bundesgesetz BGBl. I Nr. 101/2020.
 (4) Wahlordnungen für die Wahl des Mitglieds im Hochschulrat gemäß § 28 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2020 können bereits ab dem der Kundmachung dieses Bundesgesetzes folgenden Tag erlassen werden sowie in Kraft treten. Sie sind bis spätestens 31. Dezember 2020 zu erlassen und haben spätestens am 1. Jänner 2021 in Kraft zu treten. Vorbereitungshandlungen für die Wahl des Mitglieds im Hochschulrat, die Wahl des Mitglieds im Hochschulrat hinsichtlich der Funktionsperiode ab 1. April 2021 sowie die Mitteilung an die zuständige Bundesministerin oder den zuständigen Bundesminister gemäß § 17 Abs. 1 Z 2c in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2020 können bereits ab dem der Kundmachung dieses Bundesgesetzes folgenden Tag durchgeführt werden und sind bis spätestens 31. März 2021 durchzuführen.
+
+## § 82g
+<!-- {"label":"§ 82g","id":"NOR40261664","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
+
+**Übergangsrecht zum Bundesgesetz BGBl. I Nr. 50/2024**
+§ 82g. (1) Studierende, die ein Bachelor- oder Masterstudium für das Lehramt Primarstufe oder Sekundarstufe (Allgemeinbildung oder Berufsbildung) gemäß der Rechtslage vor dem Bundesgesetz BGBl. I Nr. 50/2024 begonnen haben, sind berechtigt, dieses Studium
+- 1. nach den Bestimmungen der vor dem Bundesgesetz BGBl. I Nr. 50/2024 geltenden Rechtslage innerhalb einer angemessenen Frist gemäß Abs. 3 fortzusetzen oder
+- 2. nach den Bestimmungen der ab dem Bundesgesetz BGBl. I Nr. 50/2024 geltenden Rechtslage fortzuführen.
+(2) Wird das Bachelorstudium für das Lehramt Primarstufe oder Sekundarstufe (Berufsbildung) innerhalb der in Abs. 1 Z 1 genannten Frist beendet bzw. wurde dieses bereits beendet, so ist die bzw. der Studierende berechtigt, das Masterstudium nach den Bestimmungen der vor dem Bundesgesetz BGBl. I Nr. 50/2024 geltenden Rechtslage innerhalb einer angemessenen Frist abzuschließen.
+(3) Wird das Bachelorstudium für das Lehramt Sekundarstufe (Allgemeinbildung) innerhalb der in Abs. 1 Z 1 genannten Frist beendet bzw. wurde dieses bereits beendet, ist das Masterstudium ab der Änderung bzw. Neuerlassung des Curriculums nach den Bestimmungen der ab dem Bundesgesetz BGBl. I Nr. 50/2024 geltenden Rechtslage zu betreiben. Auf höchstmögliche Anerkennungen von Prüfungen und Studienleistungen aus dem Bachelorstudium ist Bedacht zu nehmen.
+(4) Die Fristen gemäß Abs. 1 Z 1 und Abs. 2 sind in den auf Basis des Bundesgesetzes BGBl. I Nr. 50/2024 zu erlassenden Curricula festzulegen und haben jedenfalls die vorgesehene Studiendauer zuzüglich zweier Semester und für Studierende, die die vorgesehene Studiendauer bereits erreicht haben, jedenfalls zwei weitere Semester, zu umfassen. Wird das jeweilige Studium nicht innerhalb der Frist beendet, so findet Abs. 1 Z 2 Anwendung.
+(5) Bei einem Wechsel in das auf Basis des Bundesgesetzes BGBl. I Nr. 50/2024 erlassene Curriculum eines Bachelor- oder Masterstudiums für das Lehramt ist auf höchstmögliche Anerkennungsmöglichkeiten Bedacht zu nehmen.
+(6) Studierende, die vor dem Studienjahr 2024/25 ein Erweiterungsstudium gemäß § 38d begonnen haben, sind berechtigt, dieses Studium innerhalb einer angemessenen Frist zu beenden. Absolventinnen und Absolventen eines Erweiterungsstudiums für die Zulassung zu einem Masterstudium für das Lehramt Primarstufe oder Sekundarstufe (Berufsbildung) sind berechtigt, ein solches Masterstudium nach den Bestimmungen der vor dem Bundesgesetz BGBl. I Nr. 50/2024 geltenden Rechtslage innerhalb einer angemessenen Frist abzuschließen. Die Fristen gemäß diesem Absatz sind durch das Rektorat festzulegen und haben jedenfalls die vorgesehene Studiendauer zuzüglich zweier Semester und für Studierende, die die vorgesehene Studiendauer bereits erreicht haben, jedenfalls zwei weitere Semester, zu umfassen.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40075854","since":"2006-04-01"} -->
