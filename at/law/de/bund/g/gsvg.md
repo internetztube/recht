@@ -620,11 +620,11 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 (5) Die Gutschriften sind jeweils im Rahmen der Beitragsvorschreibung für das dritte Quartal auf den Beitragskonten der Versicherten flüssig zu machen
 
 ## § 27g
-<!-- {"label":"§ 27g","id":"NOR40259150","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
+<!-- {"label":"§ 27g","id":"NOR40261460","since":"2024-05-01","amended_by":"BGBl. I Nr. 46/2024"} -->
 
 **Beitragsübernahme des Bundes für erwerbstätige Pensionsbezieher/innen**
 § 27g. (1) Wird neben dem Bezug einer Pensionsleistung aus eigener Pensionsversicherung ab dem Monatsersten nach Erreichung des Regelpensionsalters eine die Pflichtversicherung nach diesem Bundesgesetz begründende Erwerbstätigkeit ausgeübt, so trägt der Bund abweichend von § 27 Abs. 2 Z 1 den auf die Pflichtversicherten entfallenden Teil des Beitrages zur Pensionsversicherung bis zum Ausmaß von 10,25% des zweifachen Betrages nach § 5 Abs. 2 ASVG.
-(2) Bei gleichzeitiger Ausübung mehrerer die Pflichtversicherung nach diesem oder einem anderen Bundesgesetz begründenden Erwerbstätigkeiten ist die Beitragsübernahme durch den Bund für den jeweiligen Kalendermonat mit dem Ausmaß nach Abs. 1 begrenzt. Die versicherte Person hat Beitragsteile, die infolge dieser Begrenzung nicht durch die Beitragsübernahme gedeckt sind und auch sonst nicht entrichtet wurden, auf Grund der Vorschreibung durch den zuständigen Versicherungsträger nachzuentrichten. Das Nähere über den für die Vorschreibung der Nachentrichtung zuständigen Versicherungsträger sowie die Nachentrichtung in Teilbeträgen bei Vorliegen berücksichtigungswürdiger Umstände im Sinne des § 76 Abs. 3 ist in den Richtlinien nach § 30a Abs. 1 Z 33 ASVG festzulegen.
+(2) Bei gleichzeitiger Ausübung mehrerer die Pflichtversicherung nach diesem oder einem anderen Bundesgesetz begründenden Erwerbstätigkeiten ist die Beitragsübernahme durch den Bund für den jeweiligen Kalendermonat mit dem Ausmaß nach Abs. 1 begrenzt. Die versicherte Person hat Beitragsteile, die infolge dieser Begrenzung nicht durch die Beitragsübernahme gedeckt sind und auch sonst nicht entrichtet wurden, auf Grund der Vorschreibung durch den zuständigen Versicherungsträger nachzuentrichten. Das Nähere über den für die Vorschreibung der Nachentrichtung zuständigen Versicherungsträger sowie die Nachentrichtung in Teilbeträgen bei Vorliegen berücksichtigungswürdiger Umstände im Sinne des § 76 Abs. 3 ist in den Richtlinien nach § 30a Abs. 1 Z 33 ASVG festzulegen. Aus verwaltungsökonomischen Gründen kann darin lediglich eine stichprobenartige Kontrolle bei gleichzeitiger Ausübung mehrerer Erwerbstätigkeiten vorgesehen werden.
 (3) Der Bund hat die nach Abs. 1 von ihm zu tragenden Beitragsteile dem Pensionsversicherungsträger monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
 
 ## § 28
@@ -956,7 +956,7 @@ Liegt der Stichtag im November oder im Dezember des der Anpassung vorangegangene
 § 54. Die Ansprüche auf die Leistungen aus der Kranken- und Pensionsversicherung entstehen in dem Zeitpunkt, in dem die hiefür vorgesehenen Voraussetzungen erfüllt werden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40204936","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
+<!-- {"label":"§ 55","id":"NOR40261461","since":"2024-05-01","amended_by":"BGBl. I Nr. 46/2024"} -->
 
 **Anfall der Leistungen**
 § 55. (1) Soweit nichts anderes bestimmt ist, fallen die sich aus den Leistungsansprüchen ergebenden Leistungen mit dem Entstehen des Anspruches (§ 54) an.
@@ -968,6 +968,7 @@ Liegt der Stichtag im November oder im Dezember des der Anpassung vorangegangene
 erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe 3 gemäß § 4 des Bundespflegegeldgesetzes, BGBl. Nr. 110/1993, oder nach den Bestimmungen der Landespflegegeldgesetze. Werden dem (der) Versicherten medizinische oder berufliche Maßnahmen der Rehabilitation gewährt und sind ihm (ihr) diese Maßnahmen unter Berücksichtigung der Dauer und des Umfanges seiner (ihrer) Ausbildung sowie der von ihm (ihr) bisher ausgeübten Tätigkeit zumutbar, so fällt die Pension aus dem Versicherungsfall der Erwerbsunfähigkeit erst dann an, wenn durch die Rehabilitationsmaßnahmen die Wiedereingliederung des (der) Versicherten in das Berufsleben nicht bewirkt werden kann.
 (Anm.: Abs. 3 aufgehoben durch Art. I Z 13, BGBl. Nr. 610/1987)
 (4) Entfällt für eine Leistung auf Grund der Bestimmung des § 120 Abs. 2 lit. c die Wartezeit, so fällt diese Leistung frühestens mit dem Tag der Entlassung des Versicherten aus dem Präsenz- oder Ausbildungsdienst an.
+(5) Bei einer Entziehung des Rehabilitationsgeldes nach § 99 Abs. 3 Z 1 lit. b sublit. dd ASVG fallen die Leistungen aus dem Versicherungsfall der Erwerbsunfähigkeit ohne weitere Antragstellung mit dem Stichtag an, wobei Stichtag im Sinne des § 113 Abs. 2 der der Wirksamkeit der Entziehung folgende Tag ist und die Wartezeit (§ 120) als erfüllt gilt. Abs. 2 Z 2 dritter und vierter Satz sind anzuwenden.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12098532","since":"1979-01-01"} -->
@@ -2283,10 +2284,10 @@ wenn innerhalb der letzten 15 Jahre vor dem Stichtag (§ 113 Abs. 2) in zumindes
 § 135. Als Hinterbliebenenpensionen werden Witwenpensionen, Witwerpensionen, Pensionen für hinterbliebene eingetragene PartnerInnen und Waisenpensionen gewährt, wenn die Wartezeit (§ 120) und die besonderen Voraussetzungen gemäß den §§ 136 und 138 erfüllt sind. Die Wartezeit gilt jedenfalls als erfüllt, wenn der (die) Versicherte bis zum Tod Anspruch auf Pension aus der Pensionsversicherung nach diesem Bundesgesetz hatte.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR12116059","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
+<!-- {"label":"§ 136","id":"NOR40261462","since":"2024-05-01","amended_by":"BGBl. I Nr. 46/2024"} -->
 
 **Witwen(Witwer)pension**
-§ 136. (1) Anspruch auf Witwen(Witwer)pension hat die Witwe nach dem Tod des versicherten Ehegatten bzw. der Witwer nach dem Tod der versicherten Ehegattin. Nimmt die Witwe (der Witwer) die Alters(Erwerbsunfähigkeits)pension gemäß § 134 in Anspruch, so steht ihr (ihm) ein Anspruch auf Witwen(Witwer)pension nicht zu.
+§ 136. (1) Anspruch auf Witwenpension hat die Witwe nach dem Tod des versicherten Ehegatten bzw. der versicherten Ehegattin; Anspruch auf Witwerpension hat der Witwer nach dem Tod der versicherten Ehegattin bzw. des versicherten Ehegatten.
 (2) Die Pension nach Abs. 1 gebührt bis zum Ablauf von 30 Kalendermonaten nach dem Letzten des Monats des Todes des (der) versicherten Ehegatten (Ehegattin),
 - 1. wenn der überlebende Ehegatte bei Eintritt des Versicherungsfalles des Todes des (der) Versicherten das 35. Lebensjahr noch nicht vollendet hat, es wäre denn, daß die Ehe mindestens zehn Jahre gedauert hat;
 - 2. wenn der überlebende Ehegatte bei Eintritt des Versicherungsfalles des Todes des (der) Versicherten das 35. Lebensjahr bereits vollendet hat und die Ehe in einem Zeitpunkt geschlossen wurde, in dem der andere Ehegatte einen bescheidmäßig zuerkannten Anspruch auf eine Pension aus einem Versicherungsfall des Alters oder der geminderten Arbeitsfähigkeit mit Ausnahme des Knappschaftssoldes und der Knappschaftspension hatte, es wäre denn, daß
@@ -5532,6 +5533,13 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (2) Die Verrechnung der Beitragsübernahme nach § 27g in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023 erfolgt rückwirkend nach Vorliegen der erforderlichen technischen Anpassungen in allen betroffenen Systemen.
 (3) § 27g in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023 tritt mit Ablauf des 31. Dezember 2025 außer Kraft. Die Verrechnung der Beitragsübernahme nach § 27g in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023 in Fällen, in denen die Pflichtversicherung oder die Beitragspflicht in der Pensionsversicherung nach diesem Bundesgesetz für die Jahre 2024 und 2025 erst nach dem 31. Dezember 2025 festgestellt wird, bleibt davon unberührt.
 (4) Der Dachverband hat bis zum 31. März 2025 eine Evaluierung der Beitragsübernahme durch den Bund (§ 27g) unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz im übertragenen Wirkungsbereich vorzunehmen. Der Evaluierungsbericht ist dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz vorzulegen und von diesem an den Nationalrat zu übermitteln.
+
+## § 412
+<!-- {"label":"§ 412","id":"NOR40261463","since":"2024-05-01","amended_by":"BGBl. I Nr. 46/2024"} -->
+
+**Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 46/2024**
+§ 412. (1) Die §§ 27g Abs. 2, 55 Abs. 5 und 136 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(2) § 55 Abs. 2 Z 1 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 ist auch dann anzuwenden, wenn der Versicherungsfall vor dem 1. Juli 2018 eingetreten ist.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
