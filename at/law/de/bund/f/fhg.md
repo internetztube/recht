@@ -435,7 +435,7 @@ unberechtigt verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Ta
 (2) Die in diesem Bundesgesetz enthaltenen Verweisungen auf andere Bundesgesetze sind Verweisungen auf die jeweils geltende Fassung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40258256","since":"2024-01-01","amended_by":"BGBl. I Nr. 188/2023"} -->
+<!-- {"label":"§ 26","id":"NOR40261611","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Inkrafttreten**
 § 26. (1) Dieses Bundesgesetz tritt, soweit in Abs. 2 nichts anderes bestimmt ist, mit 1. Oktober 1993 in Kraft.
@@ -453,6 +453,7 @@ unberechtigt verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Ta
 (13) Das Inhaltsverzeichnis, § 1 Abs. 1, § 3 Abs. 2 Z 2, 10 und 11, § 3a, § 4 Abs. 3 und Abs. 5 Z 4, § 9 samt Überschrift, § 10 Abs. 3 Z 4 und 10, § 12 Abs. 3 und 4, § 13a samt Überschrift sowie § 23a in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2021 treten mit 1. Oktober 2021 in Kraft.
 (14) § 2a Abs. 2 und § 25 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (14) § 2 Abs. 7 tritt mit Ablauf des 31. Dezember 2023 außer Kraft.
+(16) Das Inhaltsverzeichnisses, § 2 Abs. 6, § 3 Abs. 1 und Abs. 2 Z 1a, § 8 Abs. 3 Z 6 und Abs. 7, § 9 Abs. 6, 7, 7a und 8, § 10 Abs. 3 Z 10, § 12 samt Überschrift, § 13 Abs. 6, § 20 sowie § 27 Abs. 20 bis 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2024 treten mit 1. Juli 2024 im Bundesgesetzblatt in Kraft. Gleichzeitig tritt § 24 samt Überschrift außer Kraft.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40237281","since":"2021-09-10","amended_by":"BGBl. I Nr. 177/2021"} -->
