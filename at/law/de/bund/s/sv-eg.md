@@ -184,6 +184,14 @@ Näheres zu den Abs. 4 und 5 wird insbesondere durch die Krankenordnung entsprec
 (2) Die Beschäftigungszeiten bei einer internationalen Organisation bzw. bei einer Einrichtung der Europäischen Union sind für die Anwendung des Abs. 1 nur dann wie eine Versicherungszeit zu berücksichtigen, wenn die betreffende Person während einer solchen Beschäftigung dem Pensionsfonds der Organisation oder einer sonstigen Pensionsvorsorge, die für die Bediensteten der Organisation geschaffen wurde, angehört hat. Sofern die internationale Organisation bzw. die Einrichtung der Europäischen Union die Beschäftigungszeiten nicht bekannt gibt, hat die betroffene Person diese nachzuweisen.
 (3) Abs. 1 ist nicht anzuwenden, wenn von der in einem Bundesgesetz oder einem von Österreich geschlossenen Abkommen vorgesehenen Möglichkeit des Erwerbs von Versicherungszeiten in der österreichischen Pensionsversicherung für Beschäftigungszeiten bei einer internationalen Organisation bzw. einer Einrichtung der Europäischen Union Gebrauch gemacht wurde oder ein Abkommen für diesen Fall bereits eine Zusammenrechnung von Zeiten vorsieht.
 
+## § 8e
+<!-- {"label":"§ 8e","id":"NOR40261475","since":"2024-05-01","amended_by":"BGBl. I Nr. 46/2024"} -->
+
+**Währungsumrechnung von Beträgen in Fremdwährungen**
+§ 8e. (1) Wurden Beträge in Fremdwährungen im Anwendungsbereich der Verordnung und der Durchführungsverordnung umgerechnet, erfolgt eine neue Umrechnung dieser Beträge, sobald eine Kursveränderung von mehr als 10% gegenüber der letzten Umrechnung eintritt. Der neue Umrechnungskurs ist ab dem ersten Tag des Monats zu berücksichtigen, der auf den Monat folgt, in welchem die Kursveränderung eingetreten ist.
+(2) Sind außerhalb des Anwendungsbereichs der Verordnung und der Durchführungsverordnung im Bereich der Kranken-, Unfall- und Pensionsversicherung Beträge in Fremdwährungen zu berücksichtigen, so hat der zuständige österreichische Träger die Umrechnung unter entsprechender Anwendung der für die Umrechnung im Anwendungsbereich der Verordnung und Durchführungsverordnung einschließlich des Abs. 1 geltenden Regelungen vorzunehmen, wobei Beträge aus anderen Staaten wie Beträge aus Mitgliedstaaten der Europäischen Union zu berücksichtigen sind. Als Umrechnungskurse sind die von der Österreichischen Nationalbank veröffentlichten Tagesreferenzkurse heranzuziehen. Für Fremdwährungen, für die keine Tagesreferenzkurse vorliegen, sind die von der Österreichischen Nationalbank veröffentlichten Monatsendstände maßgebend.
+(3) Abweichende Regelungen in Abkommen über soziale Sicherheit oder auf deren Grundlage geschlossenen Verwaltungsvereinbarungen bleiben von Abs. 1 und 2 unberührt.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12108123","since":"1994-01-01"} -->
 
@@ -273,6 +281,11 @@ Näheres zu den Abs. 4 und 5 wird insbesondere durch die Krankenordnung entsprec
 § 9m. (1) Die §§ 1 Abs. 1 Z 8, 4 Abs. 1 bis 7, 5 Abs. 1 bis 5 sowie 7 und 9, 6 Abs. 1, 2 und 4, 7 Abs. 5, 7a Abs. 1, 2 und 4 sowie 7b Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
 (2) § 7 Abs. 1 tritt mit Ablauf des 31. Dezember 2019 außer Kraft.
 (3) Aufgaben, die in Abkommen dem Hauptverband bzw. einer Gebietskrankenkasse zugewiesen sind, werden ab 1. Jänner 2020 vom Dachverband bzw. von der Österreichischen Gesundheitskasse wahrgenommen.
+
+## § 9n
+<!-- {"label":"§ 9n","id":"NOR40261476","since":"2024-05-01","amended_by":"BGBl. I Nr. 46/2024"} -->
+
+§ 9n. § 8e samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40134502","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
