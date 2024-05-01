@@ -628,3 +628,9 @@ Ein gemeinsamer Rechnungskreis ist von der Hauptversammlung der Sozialversicheru
 **Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 179/2022**
 § 55. (1) Die §§ 18 Abs. 6 und 20 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2022 treten mit 1. Jänner 2023 in Kraft; § 17 Abs. 6 Z 5 tritt mit Ablauf des 31. Dezember 2022 außer Kraft.
 (2) Personen, die vor dem 1. Jänner 2023 als Versicherungsvertreter/innen in einen Verwaltungskörper entsendet werden, haben den Nachweis des Besuchs einer regelmäßig vom Dachverband durchzuführenden Informationsveranstaltung für angehende Versicherungsvertreter/innen bis längstens zum Ablauf des 31. Dezember 2023 bei sonstiger Enthebung zu erbringen.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR40261481","since":"2024-05-01","amended_by":"BGBl. I Nr. 46/2024"} -->
+
+**Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 46/2024**
+§ 56. Die §§ 31 Abs. 6, 37 Abs. 2 und 4 sowie 49 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2024 treten rückwirkend mit 3. Jänner 2020 in Kraft.
