@@ -12265,21 +12265,6 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (2) Der Bund hat der Österreichischen Gesundheitskasse die ausgewiesenen tatsächlichen Kosten für die bis 30. Juni 2023 beschafften Produkte und für die bis 31. Dezember 2023 notwendige Logistik und Lagerhaltung aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (3) Die beruflichen und gesetzlichen Interessenvertretungen der Leistungserbringer/innen nach § 741 Abs. 4 in der am 30. Juni 2023 geltenden Fassung sind ab 1. Juli 2023 berechtigt, über Produkte, welche den Bedarf der Leistungserbringer/innen übersteigen, zugunsten der Bundesländer, der Bundesministerien und sonstiger Bundeseinrichtungen, der Sozialversicherungsträger oder anderer Einrichtungen unentgeltlich zu verfügen. Die Interessenvertretungen haben die Österreichische Gesundheitskasse über die getroffenen Verfügungen zu informieren.
 
-## § 786
-<!-- {"label":"§ 786","id":"NOR40260737","since":"2024-03-29","amended_by":"BGBl. I Nr. 17/2024"} -->
-
-**Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 69/2023**
-§ 786. (1) § 742 Abs. 1 in der Fassung der Z 2 des Bundesgesetzes BGBl. I Nr. 69/2023 tritt rückwirkend mit 5. Mai 2023 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
-(2) § 742 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. März 2024 außer Kraft.
-(2a) § 742c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. Jänner 2024 außer Kraft.
-(3) § 747 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. August 2024 außer Kraft.
-(4) § 735 samt Überschrift, § 742a in der Fassung des Bundesgesetzes BGBl. I Nr. 238/2021 samt Überschrift, die §§ 748 und 750 samt Überschriften sowie die §§ 736 Abs. 3 bis 8, 746 Abs. 6 und 7 und 761 Abs. 1 Z 2 treten mit Ablauf des 30. Juni 2023 außer Kraft.
-(5) Die für die Abrechnung des Kostenersatzes durch den Bund aus dem COVID-19-Krisenbewältigungsfonds nach den §§ 735, 736, 742, 742a, 742b, 742c, 746 Abs. 6 und 7, 747, 748 und 750 erforderlichen Unterlagen und Nachweise sind vom Krankenversicherungsträger dem/der Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz für die gesetzmäßigen Aufwendungen
-- – aus den Jahren 2020 bis 2022 bis längstens 31. Dezember 2023,
-- – aus dem Jahr 2023 bis längstens 31. Dezember 2024,
-- – aus dem Jahr 2024 bis längstens 31. März 2025
-bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere wenn die erforderlichen Unterlagen und Nachweise aus sachlichen Gründen nicht rechtzeitig beigebracht werden können, kann diese Frist auf Antrag durch den/die Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz unter Angabe einer neuen Frist verlängert werden.
-
 ## § 787
 <!-- {"label":"§ 787","id":"NOR40254577","since":"2023-07-20","amended_by":"BGBl. I Nr. 82/2023"} -->
 
