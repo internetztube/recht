@@ -1,0 +1,138 @@
+---
+title: "Grundausbildungsverordnung – Allgemeiner Verwaltungsdienst BMI"
+short: "Grundausbildungsverordnung – Allgemeiner Verwaltungsdienst BMI"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 115/2024"
+source_id: "20012580"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Grundausbildungsverordnung – Allgemeiner Verwaltungsdienst BMI
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40261909","since":"2024-05-08"} -->
+
+**Anwendungsbereich**
+§ 1. Diese Verordnung regelt die Grundausbildungen für jene Bediensteten im Ressortbereich des Bundesministeriums für Inneres (BMI), die aufgrund des VBG 1948 oder dienstvertraglicher Vereinbarungen zur Absolvierung einer Grundausbildung verpflichtet sind, oder für die gemäß BDG 1979 der erfolgreiche Abschluss einer Grundausbildung als Ernennungs- oder Definitivstellungserfordernis vorgesehen ist. Dies ist die Grundausbildung für
+- 1. die rechtswissenschaftliche Verwendungsgruppe A1 / Entlohnungsgruppe v1 (Anlage 1);
+- 2. die sonstige wissenschaftliche Verwendungsgruppe A1 / Entlohnungsgruppe v1 sowie für die RIVIT-Gruppen 1, 2 und 3 (Anlage 2);
+- 3. die Verwendungsgruppe A2 / Entlohnungsgruppe v2 sowie für die RIVIT-Gruppen 4, 5 und 6 (Anlage 3);
+- 4. die Verwendungsgruppen A3 und A4 / Entlohnungsgruppen v3 und v4 sowie für die RIVITGruppen 7 und 8 (Anlage 4).
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40261910","since":"2024-05-08"} -->
+
+**Ausbildungsziel**
+§ 2. Ausbildungsziel ist der Erwerb von Grund- und Übersichtskenntnissen sowie fachlicher, sozialer und methodischer Fähigkeiten und Kenntnisse über die Besonderheiten des Dienstes im Innenressort, um den Anforderungen des jeweiligen Aufgabenbereichs professionell und verantwortungsvoll nachzukommen. Der Lehrstoff ist entsprechend dem neuesten Stand der Wissenschaft, den dienstlichen Erfordernissen sowie den aktuellen pädagogisch-didaktischen Grundsätzen zu vermitteln.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40261911","since":"2024-05-08"} -->
+
+**Bereitstellung und Leitung**
+§ 3. (1) Die Sicherheitsakademie (SIAK) hat für die in § 1 Z 1 bis 4 angeführten Grundausbildungen nach Maßgabe des dienstlichen Bedarfs Grundausbildungslehrgänge bereitzustellen. Die Leitung der Grundausbildungslehrgänge obliegt der SIAK.
+(2) Der Direktor der SIAK hat für jeden Grundausbildungslehrgang eine Lehrgangsleitung mit der unmittelbaren organisatorischen Durchführung sowie der dafür erforderlichen Wahrnehmung der Dienst- und Fachaufsicht zu betrauen.
+(3) Die SIAK hat qualifizierte Lehrkräfte gemäß § 4 Sicherheitsakademie-Bildungsverordnung (SIAK-BV), BGBl. II Nr. 451/2015, in der jeweils geltenden Fassung, heranzuziehen. Die Qualifikation umfasst neben fachlichen und pädagogisch-didaktischen Kompetenzen auch entsprechende digitale Kompetenzen, um bei Bedarf teilnehmerinnen- und teilnehmergerechtes Distance-Learning durchführen zu können. Die Koordinierung der Lehrkräfte und die notwendige inhaltliche Abstimmung sind von der Lehrgangsleitung sicherzustellen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40261912","since":"2024-05-08"} -->
+
+**Aufbau, Form und Inhalte**
+§ 4. (1) Die Grundausbildungen sind in Form von Grundausbildungslehrgängen zu gestalten. Der genaue Aufbau der jeweiligen Grundausbildung ist in den Anlagen 1 bis 4 abgebildet.
+(2) Die Lehrgänge setzen sich aus Ausbildungsmodulen zusammen. Struktur, Dauer sowie Lehr- und Lernziele der Ausbildungsmodule sind von der SIAK in einem Ausbildungsplan festzulegen. Eine Unterrichtseinheit wird mit der Dauer von 50 Minuten festgelegt.
+(3) Die einzelnen Ausbildungsmodule sind nach den Kalkülen „bestanden“ oder „nicht bestanden“ zu beurteilen oder als „teilgenommen“, „nicht teilgenommen“ oder „angerechnet“ zu werten.
+(4) Soweit zweckmäßig können Teile eines Grundausbildungslehrgangs auch mittels IT-unterstütztem Lehren und Lernen (wie insbesondere in Blended-Learning-Formaten und e-Modulen), als Ausbildung am Arbeitsplatz ebenso wie mittels Hausarbeiten gestaltet werden. Eine Ausbildung am Arbeitsplatz dient der Einführung in die Aufgaben der vorgesehenen Verwendung.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40261913","since":"2024-05-08"} -->
+
+**Zuweisung**
+§ 5. (1) Die Zuweisung zu einem Grundausbildungslehrgang erfolgt durch die zuständige Dienstbehörde nach Maßgabe der im BDG 1979 sowie im VBG 1948 vorgesehenen Voraussetzungen.
+(2) Die SIAK kann bei Vorliegen der Voraussetzungen des § 11 Abs. 2 letzter Satz des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2022, auch die Teilnahme von Bediensteten anderer Gebietskörperschaften an Grundausbildungslehrgängen gegen Kostenersatz (§ 6 Abs. 3 SIAK-BV) zulassen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40261914","since":"2024-05-08"} -->
+
+**Widerruf der Zuweisung**
+§ 6. Die Zuweisung eines Bediensteten zu einem Grundausbildungslehrgang ist über Anregung der Lehrgangsleitung von der zuständigen Dienstbehörde zu widerrufen, wenn aufgrund bestimmter Tatsachen, insbesondere aufgrund seiner im Grundausbildungslehrgang gezeigten Leistungen oder Verhaltensweisen, angenommen werden kann, dass er das Ausbildungsziel nicht erreichen wird.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40261915","since":"2024-05-08"} -->
+
+**Dienstprüfung**
+§ 7. (1) Die Grundausbildung wird durch die Ablegung einer Dienstprüfung vor einem Prüfungssenat (§ 9) abgeschlossen. Die Anlagen 1 bis 4 beinhalten den Inhalt und Aufbau der Dienstprüfung für die jeweilige Grundausbildung.
+(2) Voraussetzung für die Zulassung zur Dienstprüfung ist das Erreichen der gemäß § 4 Abs. 2 definierten Lehr- und Lernziele aller Ausbildungsmodule der jeweiligen Grundausbildung.
+(3) Der Bedienstete hat in jedem Ausbildungsmodul grundsätzlich mindestens 75 % der von der SIAK gemäß § 4 Abs. 2 erster Satz festgelegten Dauer anwesend zu sein, andernfalls ist das betreffende Ausbildungsmodul zu wiederholen. Bei Vorliegen besonders berücksichtigungswürdiger Gründe können von der SIAK Ausnahmen gewährt werden.
+(4) Die Dienstprüfung kann mit dem Kalkül „mit Auszeichnung bestanden“, „bestanden“ und „nicht bestanden“ abgelegt werden.
+(5) Eine nicht bestandene Dienstprüfung kann zweimal wiederholt werden. Für die Wiederholungen ist von der Lehrgangsleitung eine angemessene, sechs Monate nicht übersteigende, Reprobationsfrist festzulegen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40261916","since":"2024-05-08"} -->
+
+**Prüfungskommission**
+§ 8. (1) Der Bundesminister für Inneres hat auf Vorschlag des Direktors der SIAK für die Durchführung von Dienstprüfungen (§ 7) eine Prüfungskommission für die Dauer von fünf Jahren zu bestellen. Vorsitzender der Prüfungskommission ist der Direktor der SIAK, im Falle seiner Verhinderung der Leiter des Zentrums für Grundausbildung. Die nachträgliche Bestellung zusätzlicher Mitglieder ist zulässig.
+(2) Die Zugehörigkeit zur Prüfungskommission endet mit dem Ausscheiden aus dem aktiven Personalstand des Bundes. Sie ruht vom Tag der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluss, während der Zeit der (vorläufigen) Suspendierung vom Dienst, während einer Karenzierung sowie bei einer Außerdienststellung.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40261917","since":"2024-05-08"} -->
+
+**Prüfungssenate**
+§ 9. Prüfungssenate bestehen aus drei Mitgliedern der Prüfungskommission. Der Direktor der SIAK, im Falle seiner Verhinderung der Leiter des Zentrums für Grundausbildung, bestimmt den Vorsitz des Prüfungssenats und die beiden weiteren Mitglieder. Mindestens ein Mitglied des Prüfungssenats hat eine weibliche Bedienstete zu sein.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40261918","since":"2024-05-08"} -->
+
+**Zeugnis**
+§ 10. (1) Über die bestandene Dienstprüfung ist ein Zeugnis auszustellen. Wurde der Grundausbildungslehrgang mit dem Kalkül „mit Auszeichnung bestanden“ (§ 7 Abs. 4) abgeschlossen, ist dieser Umstand im Zeugnis zu vermerken.
+(2) Das Original des Zeugnisses ist dem Bediensteten auszuhändigen. Eine Kopie des Zeugnisses ist im Personalakt abzulegen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40261919","since":"2024-05-08"} -->
+
+**Anrechnungsbestimmungen**
+§ 11. (1) Auf Antrag der oder des Bediensteten können nach den Grundsätzen des § 30 BDG 1979 auch anderweitige Ausbildungen, sonstige Qualifizierungsmaßnahmen, Berufserfahrung oder selbständige Arbeiten nach Anhörung der SIAK angerechnet werden. Anrechenbar sind grundsätzlich nur solche Leistungen, die innerhalb von zehn Jahren vor Beginn des betreffenden Grundausbildungslehrgangs abgeschlossen wurden.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40261920","since":"2024-05-08"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 12. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40261921","since":"2024-05-08"} -->
+
+**Schluss- und Übergangsbestimmungen**
+§ 13. (1) Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft. Gleichzeitig tritt die Verordnung des Bundesministers für Inneres über die Grundausbildung für Bedienstete des Allgemeinen Verwaltungsdienstes im Bundesministerium für Inneres (Grundausbildungsverordnung – Allgemeiner Verwaltungsdienst des BMI), BGBl. II Nr. 154/2017, außer Kraft. Sie ist jedoch auf Grundausbildungen für den polizeiärztlichen Dienst gemäß § 1 Z 2 Grundausbildungsverordnung – Allgemeiner Verwaltungsdienst des BMI, BGBl. II Nr. 154/2017, in der Fassung des Bundesgesetzes BGBl. II Nr. 265/2019, sowie für die Verwendung gemäß § 12b Abs. 1 Grenzkontrollgesetz gemäß § 1 Z 5 Grundausbildungsverordnung – Allgemeiner Verwaltungsdienst des BMI, BGBl. II Nr. 154/2017, in der Fassung des Bundesgesetzes BGBl. II Nr. 265/2019, weiterhin anzuwenden.
+(2) Grundausbildungen des Allgemeinen Verwaltungsdienstes im Ressortbereich des BMI, die vor dem Inkrafttreten dieser Verordnung erfolgreich abgeschlossen wurden, gelten als Grundausbildungen im Sinne dieser Verordnung.
+(3) Vor dem Inkrafttreten dieser Verordnung begonnene Grundausbildungslehrgänge können nach den Bestimmungen dieser Verordnung durchgeführt und abgeschlossen werden, wenn deren Anwendung zur Erreichung des Ausbildungsziels für zweckmäßig erachtet wird. Ansonsten sind diese Grundausbildungslehrgänge nach den Vorschriften weiterzuführen und zu beenden, die bei Beginn des Grundausbildungslehrgangs in Kraft waren.
+(4) Die im Zeitpunkt des Inkrafttretens dieser Verordnung bestellte Prüfungskommission ist bis zur Bestellung der neuen Prüfungskommission bestellt.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40261922","since":"2024-05-08"} -->
+
+**Anlage 1**
+**Grundausbildung für die rechtswissenschaftliche Verwendungsgruppe A1/Entlohnungsgruppe v1**
+(Anm.: Anlage 1 als PDF dokumentiert)
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40261923","since":"2024-05-08"} -->
+
+**Anlage 2**
+**Grundausbildung für die sonstige wissenschaftliche Verwendungsgruppe A1/Entlohnungsgruppe v1 sowie für die RIVIT-Gruppen 1, 2 und 3**
+(Anm.: Anlage 2 als PDF dokumentiert)
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40261924","since":"2024-05-08"} -->
+
+**Anlage 3**
+**Grundausbildung für die Verwendungsgruppe A2/Entlohnungsgruppe v2 sowie für die RIVIT-Gruppen 4, 5 und 6**
+(Anm.: Anlage 3 als PDF dokumentiert)
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR40261925","since":"2024-05-08"} -->
+
+**Anlage 4**
+**Grundausbildung für die Verwendungsgruppen A3 und A4/Entlohnungsgruppen v3 und v4 sowie für die RIVIT-Gruppen 7 und 8**
+(Anm.: Anlage 4 als PDF dokumentiert)
