@@ -22,7 +22,7 @@ language_status: "official"
 (3) Bei allen personenbezogenen Formulierungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40260360","since":"2024-02-16","amended_by":"BGBl. II Nr. 57/2024"} -->
+<!-- {"label":"§ 2","id":"NOR40262033","since":"2024-05-17","amended_by":"BGBl. II Nr. 122/2024"} -->
 
 **Definitionen**
 § 2. Gemäß dieser Verordnung ist
@@ -33,7 +33,9 @@ language_status: "official"
 - 5. „Lebensmittelbetrieb“: ein Betrieb gemäß § 3 Z 12 LMSVG;
 - 6. „Gefährdung“: ein biologisches, chemisches, physikalisches oder radiologisches Agens im Wasser oder ein anderer Aspekt des Zustands von Wasser, das/der die menschliche Gesundheit beeinträchtigen kann;
 - 7. „Gefährdungsereignis“: ein Ereignis, das zu Gefährdungen in Bezug auf das System zur Versorgung mit Wasser für den menschlichen Gebrauch führt oder bewirkt, dass Gefährdungen für dieses System nicht beseitigt werden;
-- 8. „Risiko“: eine Kombination der Wahrscheinlichkeit des Eintretens eines Gefährdungsereignisses und des Schadensausmaßes, sollten die Gefährdung und das Gefährdungsereignis im System zur Versorgung mit Wasser für den menschlichen Gebrauch auftreten.
+- 8. „Risiko“: eine Kombination der Wahrscheinlichkeit des Eintretens eines Gefährdungsereignisses und des Schadensausmaßes, sollten die Gefährdung und das Gefährdungsereignis im System zur Versorgung mit Wasser für den menschlichen Gebrauch auftreten;
+- 9. „Ausgangsstoff“: ein Stoff, der zur Herstellung von organischen Materialien oder von Zusatzmitteln für zementgebundene Werkstoffe absichtlich zugesetzt wurde;
+- 10. „Zusammensetzung“: die chemische Zusammensetzung eines metallenen Werkstoffs, eines Emails, eines keramischen oder eines anderen anorganischen Werkstoffs.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40260361","since":"2024-02-16","amended_by":"BGBl. II Nr. 57/2024"} -->
@@ -91,25 +93,44 @@ Sind aus Gründen der Sicherung der einwandfreien Beschaffenheit des Wassers an 
 - 7. Änderungen, die einen grundlegenden Einfluss auf die Ergebnisse der mit dem Antrag nach § 7 Z 4 vorgelegten Risikobewertung haben können, unverzüglich der zuständigen Behörde zu melden.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40260368","since":"2024-02-16","amended_by":"BGBl. II Nr. 57/2024"} -->
+<!-- {"label":"§ 5a","id":"NOR40262034","since":"2024-05-17","amended_by":"BGBl. II Nr. 122/2024"} -->
 
 **Risikobewertung und Risikomanagement**
 § 5a. (1) Der Betreiber einer Wasserversorgungsanlage hat die Wasserversorgungsanlage einer Risikobewertung und die Ergebnisse einem Risikomanagement zu unterziehen. Die Risikobewertung bezieht sich auf die in Anhang I Teil A, B und C genannten Parameter sowie die Stoffe der in § 3 Abs. 3 genannten Beobachtungsliste und muss sich auf die allgemeinen Grundsätze der Risikobewertung stützen, die in Verbindung mit Normen wie beispielsweise der Norm EN 15975-2 „Sicherheit der Trinkwasserversorgung – Leitlinien für das Risiko- und Krisenmanagement“ aufgestellt wurden.
 (2) Im Rahmen der Risikobewertung der Wasserversorgungsanlage
-- 1. werden die Ergebnisse aus den Überwachungsprogrammen gemäß den §§ 59c bis 59g des Wasserrechtsgesetzes 1959 berücksichtigt;
+- 1. werden die Ergebnisse aus der Risikobewertung gemäß § 5b Abs. 1 berücksichtigt;
 - 2. wird die Wasserversorgungsanlage von der Wassergewinnungsanlage über die Aufbereitung, Speicherung und Verteilung des Wassers bis zur Übergabestelle beschrieben; und
 - 3. werden die Gefährdungen und Gefährdungsereignisse in der Wasserversorgungsganlage identifiziert und die Risiken bewertet, die diese Gefahren und Ereignisse für die menschliche Gesundheit darstellen können, unter Berücksichtigung der Risiken, die sich für die Qualität des Wassers für den menschlichen Gebrauch aus dem Klimawandel, Wasserverlusten und undichten Rohrleitungen ergeben.
 (3) Auf der Grundlage der Ergebnisse der nach Abs. 2 durchgeführten Risikobewertung hat der Betreiber einer Wasserversorgungsanlage die für das ermittelte Risiko geeignetsten Risikomanagementmaßnahmen zu treffen. Geeignete Risikomanagementmaßnahmen sind
 - 1. Festlegung und Durchführung von Maßnahmen zur Risikobeherrschung, um die in der Wasserversorgungsanlage erkannten Risiken, die die Qualität von Wasser für den menschlichen Gebrauch gefährden können, zu verhindern oder zu mindern;
-- 2. Festlegung und Durchführung von Maßnahmen zur Risikobeherrschung in der Wasserversorgungsanlage zur Minderung von Risiken aus den Einzugsgebieten von Entnahmestellen, die die Qualität von Wasser für den menschlichen Gebrauch gefährden können; diese Verpflichtung trifft den Betreiber einer Wasserversorgungsanlage unter der Voraussetzung, dass die Festlegung solcher Maßnahmen in seinem Einflussbereich liegt und das Risiko nicht durch bereits in den Maßnahmenprogrammen gemäß § 55f des Wasserrechtsgesetzes 1959 vorgesehenen oder getroffenen Maßnahmen oder durch Maßnahmen der für die Umsetzung der Maßnahmenprogramme zuständigen Behörde beherrscht werden kann;
+- 2. Festlegung und Durchführung von Maßnahmen zur Risikobeherrschung in der Wasserversorgungsanlage zur Minderung von Risiken aus den Einzugsgebieten von Entnahmestellen, die die Qualität von Wasser für den menschlichen Gebrauch gefährden können; diese Verpflichtung trifft den Betreiber einer Wasserversorgungsanlage unter der Voraussetzung, dass die Festlegung solcher Maßnahmen in seinem Einflussbereich liegt und das Risiko nicht durch bereits im Rahmen des Risikomanagements gemäß § 5b Abs. 2 oder in den Maßnahmenprogrammen gemäß § 55f des Wasserrechtsgesetzes 1959 – WRG 1959, BGBl. Nr. 215/1959, zuletzt geändert durch BGBl. I Nr. 73/2018, vorgesehenen oder getroffenen Maßnahmen oder durch Maßnahmen der für die Umsetzung der Maßnahmenprogramme zuständigen Behörde beherrscht werden kann;
 - 3. Durchführung von Untersuchungen gemäß § 5 Z 2 und 3;
 - 4. Sicherstellung, dass in den Fällen, in denen die Aufbereitung oder Verteilung von Wasser für den menschlichen Gebrauch eine Desinfektion einschließt, die Effizienz des angewendeten Desinfektionsverfahrens überprüft wird und jegliche Kontamination durch Desinfektionsnebenprodukte möglichst gering gehalten wird, ohne das Desinfektionsverfahren zu beeinträchtigen, dass jegliche Kontamination durch zur Aufbereitung verwendeter Stoffe und Produkte möglichst gering gehalten wird und dass die Einhaltung der allgemeinen Anforderungen gemäß § 3 durch im Wasser verbleibende Stoffe nicht gefährdet wird;
 - 5. Überprüfung, ob in der Wasserversorgungsanlage eingesetzte und mit Wasser für den menschlichen Gebrauch in Berührung kommende Materialien und Werkstoffe, sowie zur Aufbereitung verwendete Stoffe und Produkte den für sie geltenden Anforderungen genügen.
 (4) Die Risikobewertung und die daraus abgeleiteten Risikomanagementmaßnahmen werden vom Betreiber der Wasserversorgungsanlage regelmäßig überprüft und bei Bedarf aktualisiert. Der Zeitabstand zwischen den Überprüfungen beträgt maximal sechs Jahre.
 (5) Wasserversorgungsanlagen, aus denen ≤ 10 m³ Wasser pro Tag abgegeben oder ≤ 50 Personen versorgt werden, sind von der Verpflichtung gemäß Abs. 1 ausgenommen. Für Wasserversorgungsanlagen, aus denen 10 m³ und ≤ 100 m³ Wasser pro Tag abgegeben oder ˃ 50 und ≤ 500 Personen versorgt werden, ist die Risikobewertung gemäß Abs. 1 dann verpflichtend, wenn die zuständige Behörde dies für erforderlich erachtet, um sicherzustellen, dass die Qualität des Wassers für den menschlichen Gebrauch nicht gefährdet wird. Die in einem solchen Fall verpflichtende Risikobewertung ist dem Betreiber der Wasserversorgungsanlage mit Bescheid vorzuschreiben.
 
+## § 5b
+<!-- {"label":"§ 5b","id":"NOR40262041","since":"2024-05-17","amended_by":"BGBl. II Nr. 122/2024"} -->
+
+**Risikobewertung und Risikomanagement der Einzugsgebiete von Entnahmestellen von Wasser für den menschlichen Gebrauch**
+§ 5b. (1) Das Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz hat ein Projekt zur Erhebung der verfügbaren Daten in Zusammenhang mit der Erstellung einer Risikobewertung der Einzugsgebiete von Entnahmestellen von Wasser für den menschlichen Gebrauch unter Mitwirkung des Bundesministeriums für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft sowie unter Einbeziehung des Landeshauptmannes durchzuführen. Für dieses Projekt sind aus den Bestandsaufnahmen gemäß § 55d WRG 1959 und den Überwachungsmaßnahmen gemäß §§ 59c bis 59g WRG 1959 bereitstehende Informationen heranzuziehen. Die Betreiber von Wasserversorgungsanlagen haben zu diesem Zweck die Rohwasserdaten zur Verfügung zu stellen, wenn sie in den Einzugsgebieten von Entnahmestellen zur Feststellung von Trends oder erhöhter Konzentrationen von Parametern Untersuchungen durchführen. Das Projekt umfasst Folgendes:
+- 1. Charakterisierung der Einzugsgebiete von Entnahmestellen, einschließlich
+  - a) deren Angabe und Kartierung,
+  - b) Kartierung der gemäß § 34 WRG 1959 festgelegten Wasserschutzgebiete,
+  - c) Georeferenzierung aller Entnahmestellen in den Einzugsgebieten, wobei sichergestellt wird, dass sensible Daten im Sinne der öffentlichen Gesundheit und der öffentlichen Sicherheit nur den Projektbetreibern und den Betreibern von Wasserversorgungsanlagen übermittelt werden, und
+  - d) Beschreibung der Flächennutzungs-, Abfluss- und Anreicherungsprozesse in den Einzugsgebieten von Entnahmestellen.
+- 2. Identifizierung der Gefährdungen und Gefährdungsereignisse in den Einzugsgebieten von Entnahmestellen sowie Bewertung deren möglicher Risiken für die Qualität des Wassers für den menschlichen Gebrauch. Bei dieser Bewertung werden mögliche Risiken geprüft, die eine Verschlechterung der Wasserqualität in einem Ausmaß bewirken könnten, sodass dies ein Risiko für die menschliche Gesundheit darstellt.
+- 3. Geeignete Überwachung des Oberflächenwassers oder Grundwassers oder von beidem in den Einzugsgebieten von Entnahmestellen oder des Rohwassers in Hinblick auf die ermittelten Gefährdungsereignisse relevante Parameter, Stoffe oder Schadstoffe.
+(2) Auf Grundlage der Ergebnisse gemäß Abs. 1 wird vom Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz eine Risikobewertung durchgeführt und werden Risikomanagementmaßnahmen zur Verhinderung oder Beherrschung der erkannten Risiken gesetzt. Das Risikomanagement umfasst Folgendes:
+- 1. die Festlegung und Durchführung von Präventiv- und Minderungsmaßnahmen zusätzlich zu den in den Maßnahmenprogrammen gemäß § 55f WRG 1959 vorgesehenen Maßnahmen, soweit das zur Sicherung der Qualität von Wasser für den menschlichen Gebrauch erforderlich ist;
+- 2. die Überwachung des Oberflächenwassers oder Grundwassers oder von beidem in den Einzugsgebieten von Entnahmestellen oder des Rohwassers auf Parameter, Stoffe oder Schadstoffe, die ein Risiko für die menschliche Gesundheit durch den Konsum von Wasser darstellen oder zu einer nicht hinnehmbaren Verschlechterung der Qualität des Wassers für den menschlichen Gebrauch führen könnten, sofern sie in den Überwachungsmaßnahmen der Überwachungsprogrammen gemäß den §§ 55c bis 55f WRG 1959 nicht berücksichtigt wurden;
+- 3. die Bewertung, ob die Festlegung oder Anpassung von Schutzgebieten gemäß § 34 WRG 1959 notwendig ist.
+(3) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz und der Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft stellen für ihren jeweiligen Aufgabenbereich sicher, dass die betroffenen Betreiber von Wasserversorgungsanlagen sowie der Landeshauptmann Zugang zu den Informationen der Risikobewertung erhalten.
+(4) Die Risikobewertung und die daraus abgeleiteten Risikomanagementmaßnahmen werden regelmäßig überprüft und bei Bedarf aktualisiert. Der Zeitabstand zwischen den Überprüfungen beträgt maximal sechs Jahre.
+
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40260363","since":"2024-02-16","amended_by":"BGBl. II Nr. 57/2024"} -->
+<!-- {"label":"§ 6","id":"NOR40262035","since":"2024-05-17","amended_by":"BGBl. II Nr. 122/2024"} -->
 
 **Information**
 § 6. (1) Der Betreiber einer Wasserversorgungsanlage hat die Abnehmer über die aktuelle Qualität des Wassers zu informieren. Die Information hat auf Basis der aktuellen Untersuchungsergebnisse gemäß § 5 zu erfolgen.
@@ -118,22 +139,31 @@ Sind aus Gründen der Sicherung der einwandfreien Beschaffenheit des Wassers an 
 - 2. über Informationsblätter der Gemeinden (zB Gemeindezeitung) oder
 - 3. auf elektronische Weise durch Veröffentlichung auf der Internetseite des Infoportals Trinkwasser oder
 - 4. auf eine andere geeignete Weise über
-  - a) die aktuellen Überwachungsergebnisse für die in Anhang I Teil A, B und C aufgeführten Parameter mit den festgelegten Parameterwerten, einschließlich der in Anhang II Teil A Tabelle 1 festgelegten Probenahmehäufigkeiten sowie geologisch bedingter zulässiger Abweichungen bei den Parameterwerten für Antimon, Bor, Nitrit (samt Nutzungseinschränkungen), Selen und Uran (samt Nutzungseinschränkungen) und
+  - a) die aktuellen Überwachungsergebnisse für die in Anhang I Teil A, B und C aufgeführten Parameter mit den festgelegten Parameterwerten, einschließlich der in Anhang II Teil A Tabelle 1 festgelegten Probenahmehäufigkeiten sowie geologisch bedingter zulässiger Abweichungen bei den Parameterwerten für Antimon, Bor, Nitrit (samt Nutzungseinschränkungen), Selen und Uran (samt Nutzungseinschränkungen);
   - b) die Analysenergebnisse folgender Parameter in der in Klammer angeführten Einheit
     - – Gesamthärte (°dH)
     - – Carbonathärte (°dH; Säurekapazität bis pH 4,3)
-    - – Kalium, Kalzium und Magnesium (mg/l)
+    - – Kalium, Kalzium und Magnesium (mg/l);
+  - c) den Preis von Wasser für den menschlichen Gebrauch pro Liter und Kubikmeter, wenn diese Informationen dem Betreiber der Wasserversorgungsanlage zur Verfügung stehen;
+  - d) die vom Abnehmer verbrauchte Wassermenge zusammen mit den jährlichen Entwicklungen beim Verbrauch, mindestens pro Jahr oder pro Abrechnungszeitraum, wenn dies technisch machbar ist und wenn diese Informationen dem Betreiber der Wasserversorgungsanlage zur Verfügung stehen;
+  - e) Vergleiche des jährlichen Wasserverbrauchs des Abnehmers mit dem Durchschnittsverbrauch der Abnehmer, wenn dem Betreiber der Wasserversorgungsanlage die Informationen nach lit. d zur Verfügung stehen; und
+  - f) im Falle einer Wasserversorgungsanlage, aus der ≥ 10 000 m³ Wasser pro Tag abgegeben oder ≥ 50 000 Personen versorgt werden,
+    - – die Gesamtleistung der Wasserversorgungsanlage in Bezug auf ihre Effizienz und ihre Wasserverlustkennzahlen, sobald diese Informationen vorliegen, spätestens jedoch ab dem 12. Jänner 2026;
+    - – die Eigentumsstruktur der Wasserversorgung durch den Betreiber der Wasserversorgungsanlage;
+    - – Informationen über die Struktur des Entgelts pro Kubikmeter Wasser, einschließlich der fixen und variablen Kosten, falls die Kosten mittels eines Entgeltsystems gedeckt werden;
+    - – wenn verfügbar, eine Zusammenfassung und Statistiken hinsichtlich Verbraucherbeschwerden, die beim Betreiber der Wasserversorgungsanlage zu Angelegenheiten, die in den Anwendungsbereich der vorliegenden Verordnung fallen, eingegangen sind;
 zu informieren.
 Wenn auf Grund der Anforderungen gemäß Anhang II oder auf Grund der Risikobewertung gemäß § 5a keine Untersuchung auf Pestizide oder andere Parameter erforderlich ist, muss an Stelle der Analysenergebnisse auf diesen Umstand hingewiesen werden. Zu diesen Parametern sind jeweils auch die Parameterwerte gemäß Anhang I Teil B anzugeben.
 (3) Ist zu erwarten, dass bei den einzelnen Abnehmern die Konzentrationen der Parameter unterschiedlich sind oder schwanken (zB bei Mischung von Wässern unterschiedlicher Beschaffenheit), ist der auf Grund der vorliegenden Analysenergebnisse mögliche Schwankungsbereich anzugeben.
-(4) Der Betreiber einer Wasserversorgungsanlage hat die Abnehmer online, in anderer digitaler Form oder auf begründetes Ersuchen auf andere geeignete Weise über die in der Wasserversorgungsanlage angewendeten Wassergewinnungsverfahren, einschließlich der gegebenenfalls verwendeten Arten der Wasseraufbereitung und Desinfektion, zu informieren und einschlägige Informationen über die gemäß § 5a vorgenommene Risikobewertung zur Verfügung zu stellen.
+(4) Der Betreiber einer Wasserversorgungsanlage hat die Abnehmer online, in anderer digitaler Form oder auf begründetes Ersuchen auf andere geeignete Weise über das Versorgungsgebiet, die Anzahl der versorgten Personen sowie die in der Wasserversorgungsanlage angewendeten Wassergewinnungsverfahren, einschließlich der gegebenenfalls verwendeten Arten der Wasseraufbereitung und Desinfektion, zu informieren und einschlägige Informationen über die gemäß § 5a vorgenommene Risikobewertung zur Verfügung zu stellen.
 (5) Der Betreiber einer Wasserversorgungsanlage, der auf Grund eines Bescheides gemäß § 8 höher belastetes Wasser abgibt, hat die Abnehmer zunächst unverzüglich und in weiterer Folge einmal jährlich gemäß Abs. 2 über den betreffenden Parameter, den für die Abweichung vorgesehenen höchstzulässigen Wert, die Dauer der Abweichung sowie den dazugehörigen Parameterwert gemäß Anhang I Teil B zu informieren. Stellt die Abweichung für bestimmte Bevölkerungsgruppen ein besonderes Risiko dar, ist bei der Information darauf hinzuweisen; wenn möglich, werden Maßnahmen zur Reduzierung des Risikos empfohlen.
 (6) Die Information über weitere Parameter erfolgt auf schriftliche Anfrage des Verbrauchers gemäß Abs. 1. Die Bekanntgabe erfolgt durch schriftliche Information.
 (7) Der Betreiber einer Wasserversorgungsanlage hat die Abnehmer darauf hinzuweisen, dass die Informationen gemäß Abs. 2 bis 6 allen Verbrauchern in geeigneter Weise (z. B. durch Aushang im Gebäude) oder durch Übermittlung eines Hyperlinks zu den vom Betreiber zur Verfügung gestellten Onlineinformationen zur Kenntnis zu bringen sind. Die geologisch bedingten zulässigen Abweichungen bei den Parameterwerten für Antimon, Bor, Nitrit (samt Nutzungseinschränkungen), Selen und Uran (samt Nutzungseinschränkungen) entsprechend Anhang I Teil B Anmerkungen 2, 6, 12, 18 und 20 sind beispielsweise durch Fettdruck oder Unterstreichung hervorzuheben.
 (8) Auf begründetes Ersuchen erhalten die Verbraucher Zugang zu historischen Daten zu den in Abs. 2 genannten Informationen, sofern verfügbar bis zu zehn Jahre zurückreichend, gerechnet ab dem Datum des Inkrafttretens der Verordnung BGBl. II Nr. 57/2024.
+(9) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat im Sinne des vorsorgenden Gesundheitsschutzes Informationen und Empfehlungen zum sicheren Umgang mit Wasser für den menschlichen Gebrauch zu veranlassen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40260364","since":"2024-02-16","amended_by":"BGBl. II Nr. 57/2024"} -->
+<!-- {"label":"§ 7","id":"NOR40262036","since":"2024-05-17","amended_by":"BGBl. II Nr. 122/2024"} -->
 
 **Überwachung**
 § 7. Die zuständige Behörde
@@ -148,8 +178,8 @@ Wenn auf Grund der Anforderungen gemäß Anhang II oder auf Grund der Risikobewe
     - g) Nitrit,
     - h) Messungen im Zusammenhang mit Desinfektionsmaßnahmen (zB Chlor, Chlordioxid, Ozon, UV-Durchlässigkeit);
   - 3. kann vom Betreiber einer Wasserversorgungsanlage eingerichtete kontinuierliche Messverfahren zur Überwachung einzelner Parameter des Anhangs I zulassen;
-  - 4. kann auf Antrag des Betreibers einer Wasserversorgungsanlage die Verkürzung der Parameterliste gemäß Anhang II Teil A Z 2 oder die Verringerung der Probenahmehäufigkeiten gemäß Anhang II Teil A Z 3 genehmigen, wenn die Bedingungen gemäß Anhang II Teil B Z 4 erfüllt sind. Die Genehmigung erfolgt auf Basis einer Risikobewertung gemäß § 5a, die vom Betreiber mit einer Zusammenfassung der Ergebnisse vorzulegen ist, und kann für maximal sechs Jahre erteilt werden. Im Falle einer Verlängerung ist mit dem Antrag das Ergebnis einer aktuellen Überprüfung der Risikobewertung vorzulegen;
-  - 5. kann bei der Festlegung der zu überwachenden Pestizide unter Berücksichtigung der in Anhang II Teil B Z 4 lit. h genannten Kriterien die Liste gemäß Anhang I Teil B Anmerkung 6 um jene Pestizide reduzieren, deren Auftreten bei der konkreten Wasserversorgungsanlage nicht anzunehmen ist, oder hat bei der Festlegung der zu überwachenden Pestizide die Liste gemäß Anhang I Teil B Anmerkung 6 um jene Pestizide zu erweitern, deren Auftreten bei der konkreten Wasserversorgungsanlage anzunehmen ist. Die von der zuständigen Behörde festgelegten und vom Betreiber der Wasserversorgungsanlage zu überwachenden Pestizide sind mindestens alle sechs Jahre zu überprüfen;
+  - 4. kann auf Antrag des Betreibers einer Wasserversorgungsanlage die Verkürzung der Parameterliste gemäß Anhang II Teil A Z 2 oder die Verringerung der Probenahmehäufigkeiten gemäß Anhang II Teil A Z 3 genehmigen, wenn die Bedingungen gemäß Anhang II Teil B Z 2 erfüllt sind. Die Genehmigung erfolgt auf Basis einer Risikobewertung gemäß § 5a, die vom Betreiber mit einer Zusammenfassung der Ergebnisse vorzulegen ist, und kann für maximal sechs Jahre erteilt werden. Im Falle einer Verlängerung ist mit dem Antrag das Ergebnis einer aktuellen Überprüfung der Risikobewertung vorzulegen;
+  - 5. kann bei der Festlegung der zu überwachenden Pestizide unter Berücksichtigung der in Anhang II Teil B Z 2 lit. h genannten Kriterien die Liste gemäß Anhang I Teil B Anmerkung 13 um jene Pestizide reduzieren, deren Auftreten bei der konkreten Wasserversorgungsanlage nicht anzunehmen ist, oder hat bei der Festlegung der zu überwachenden Pestizide die Liste gemäß Anhang I Teil B Anmerkung 13 um jene Pestizide zu erweitern, deren Auftreten bei der konkreten Wasserversorgungsanlage anzunehmen ist. Die von der zuständigen Behörde festgelegten und vom Betreiber der Wasserversorgungsanlage zu überwachenden Pestizide sind mindestens alle sechs Jahre zu überprüfen;
   - 6. kann die Parameterliste oder die Probenahmehäufigkeit gemäß Anhang II für eine Wasserversorgungsanlage erweitern bzw. erhöhen, wenn es die Überwachung der Einhaltung der einwandfreien Wasserqualität erfordert;
   - 7. kann Wasserversorgungsanlagen, die ≤ 10 m³ Wasser pro Tag abgeben und nicht öffentliche Einrichtungen, wie Kindergärten, Schulen oder Krankenhäuser, versorgen, auf Antrag von der Untersuchungspflicht gemäß Anhang II ausnehmen, wenn sie in ihrer Beurteilung zu dem Schluss kommt, dass der Schutz der menschlichen Gesundheit vor nachteiligen Einflüssen gewährleistet ist. Die Möglichkeit eine solche Ausnahme zu beantragen besteht auch für Lebensmittelbetriebe, die der Herstellung von Hartkäse innerhalb eines saisonal eingeschränkten Zeitraumes dienen. Ausnahmen, welche von der zuständigen Behörde gewährt wurden, sind in Abständen von fünf Jahren einer Prüfung zu unterziehen und allenfalls neu zu entscheiden.
 
@@ -181,13 +211,14 @@ Mit dem Antrag sind vom Betreiber der Wasserversorgungsanlage alle zur Verfügun
 (9) Die in Abs. 5 genannten Informationen sind betreffend Bescheide gemäß Abs. 8 von der zuständigen Behörde nach Abschluss des Verfahrens an das Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz weiterzuleiten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40021626","since":"2001-09-01"} -->
+<!-- {"label":"§ 9","id":"NOR40262037","since":"2024-05-17","amended_by":"BGBl. II Nr. 122/2024"} -->
 
 § 9. (1) Die Erteilung einer Ausnahme gemäß § 8 ist nicht erforderlich, wenn die Nichteinhaltung der Parameterwerte unerheblich ist und das Problem mittels Abhilfemaßnahmen innerhalb von 30 Tagen behoben werden kann. In diesem Fall legt die zuständige Behörde den für die Abweichung vorgesehenen höchstzulässigen Wert und die Frist zur Beseitigung des Problems fest.
 (2) Abs. 1 darf nicht angewendet werden, wenn ein Parameterwert während der vorangegangenen zwölf Monate über insgesamt mehr als 30 Tage nicht eingehalten worden ist.
+(3) Die Erteilung einer Ausnahme gemäß § 8 ist nicht zulässig, wenn Wasser in Flaschen oder anderen Behältnissen in Verkehr gebracht wird.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40260366","since":"2024-02-16","amended_by":"BGBl. II Nr. 57/2024"} -->
+<!-- {"label":"§ 10","id":"NOR40262038","since":"2024-05-17","amended_by":"BGBl. II Nr. 122/2024"} -->
 
 **Schlussbestimmungen**
 § 10. (1) Diese Verordnung tritt mit dem ihrer Kundmachung folgenden Monatsersten in Kraft.
@@ -204,7 +235,11 @@ außer Kraft.
 (6) § 2, § 3 Abs. 3, § 5 Z 1 lit. b und c, § 5 Z 1 letzter Absatz, § 5 Z 4, § 5 Z 5, § 5a, § 6 Abs. 2, 4, 7 und 8, § 7 Z 4 und 5, § 8 Abs. 1, 6, 8 und 9, § 10 Abs. 8 und 9, § 11, Anhang I, Anhang II und Anhang III Teil B in der Fassung der Verordnung BGBl. II Nr. 57/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (7) Anhang II Teil B Z 2 und 3 sowie Anhang III Teil B Tabelle 2 in der Fassung der Verordnung BGBl. II Nr. 304/2001, zuletzt geändert durch BGBl. II Nr. 362/2017, treten mit dem der Kundmachung folgenden Tag außer Kraft.
 (8) Bestehende Anpassungen am Überwachungsprogramm gemäß § 7 Z 4 und 5, in der Fassung der Verordnung BGBl. II Nr. 362/2017, auf Basis von Risikobewertungen gemäß Anhang II Teil B sowie bestehende Ausnahmen gemäß § 8 Abs. 1, in der Fassung der Verordnung BGBl. II Nr. 362/2017, bleiben bis zum Ablauf der für die jeweilige Wasserversorgunganlage festgelegten Fristen in Geltung.
-(9) Die Risikobewertung und das Risikomanagement sind für die Wasserversorgungsanlagen gemäß § 5a Abs. 2 und 3 bis zum 12. Jänner 2029 das erste Mal durchzuführen.
+(9) Die Risikobewertung und das Risikomanagement sind
+- 1. für die Einzugsgebiete von Entnahmestellen gemäß § 5b Abs. 1 und 2 bis zum 12. Juli 2027 und
+- 2. für die Wasserversorgungsanlagen gemäß § 5a Abs. 2 und 3 bis zum 12. Jänner 2029
+das erste Mal durchzuführen.
+(10) § 2 Z 8, 9 und 10, § 5a Abs. 2 Z 1, § 5a Abs. 3 Z 2, § 5b samt Überschrift, § 6 Abs. 2 Z 4, § 6 Abs. 4 und 9, § 7 Z 4 und 5, § 9 Abs. 3, § 10 Abs. 9, Anhang I Teil B Anmerkung 13 und Anhang II Teil A Z 2.1 bis 2.3 in der Fassung der Verordnung BGBl. II Nr. 122/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40260367","since":"2024-02-16","amended_by":"BGBl. II Nr. 57/2024"} -->
@@ -212,7 +247,7 @@ außer Kraft.
 § 11. Durch diese Verordnung werden die Richtlinie (EU) 2020/2184, ABl. Nr. L 435 vom 23.12. 2020 S. 1, und die Richtlinie 2013/51/Euratom, ABl. Nr. L 296 vom 7.11.2013 S. 12, in österreichisches Recht umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40260369","since":"2024-02-16","amended_by":"BGBl. II Nr. 57/2024"} -->
+<!-- {"label":"Anl. 1","id":"NOR40262039","since":"2024-05-17","amended_by":"BGBl. II Nr. 122/2024"} -->
 
 **Anhang I**
 **Parameter und Parameterwerte**
@@ -291,7 +326,7 @@ Für Wasser, das in Flaschen oder sonstigen Behältnissen in Verkehr gebracht wi
 | – organische Rodentizide, |
 | – organische Schleimbekämpfungsmittel, |
 | – verwandte Produkte (u. a. Wachstumsregulatoren) |
-| und ihre Metaboliten im Sinne von Artikel 3 Nummer 32 der Verordnung (EG) Nr. 1107/2009 des Europäischen Parlaments und des Rates über das Inverkehrbringen von Pflanzenschutzmitteln, ABl. Nr. L 309 vom 24. November 2009, die als für Wasser für den menschlichen Gebrauch als relevant eingestuft werden. |
+| und ihre Metaboliten im Sinne von Artikel 3 Nummer 32 der Verordnung (EG) Nr. 1107/2009 des Europäischen Parlaments und des Rates über das Inverkehrbringen von Pflanzenschutzmitteln, ABl. Nr. L 309 vom 24. November 2009, die als für Wasser für den menschlichen Gebrauch als relevant eingestuft werden. Ein Pestizid-Metabolit wird als für Wasser für den menschlichen Gebrauch relevant eingestuft, wenn Grund zur Annahme besteht, dass er in Bezug auf seine pestizide Zielwirkung mit dem Ausgangswirkstoff vergleichbare inhärente Eigenschaften aufweist oder dass er an sich oder in Form seiner Transformationsprodukte ein Risiko für die menschliche Gesundheit darstellt. |
 | Es brauchen nur solche Pestizide überwacht werden, deren Vorhandensein in einer bestimmten Wasserversorgung anzunehmen ist. Das Vorhandensein folgender Pestizide (einschließlich der relevanten Metaboliten, Abbau- und Reaktionsprodukte) ist anzunehmen: |
 | 1. 2,4-D |
 | 2. Alachlor |
@@ -423,7 +458,7 @@ Radioaktivität (Indikatorparameter)
 *) alle Radon-Zerfallsprodukte außer Blei-210 und Polonium-210.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40260370","since":"2024-02-16","amended_by":"BGBl. II Nr. 57/2024"} -->
+<!-- {"label":"Anl. 2","id":"NOR40262040","since":"2024-05-17","amended_by":"BGBl. II Nr. 122/2024"} -->
 
 **Anhang II**
 **Überwachung**
@@ -454,6 +489,8 @@ Eisen (Anmerkung 5)
 Bei desinfiziertem Wasser (je nach Art des eingesetzten Desinfektionsverfahrens):
 – Trübung (NTU) unmittelbar vor oder nach der Desinfektion
 Chlorung:
+– Konzentration an Chlorverbindungen
+Behandlung mit Chlordioxid:
 – Konzentration an Chlordioxid
 Ozonung:
 – Konzentration an Ozon
@@ -467,6 +504,8 @@ Alle Parameter des Anhangs I
 Bei desinfiziertem Wasser (je nach Art des eingesetzten Desinfektionsverfahrens):
 – Trübung (NTU) unmittelbar vor oder nach der Desinfektion
 Chlorung:
+– Konzentration an Chlorverbindungen
+Behandlung mit Chlordioxid:
 – Konzentration an Chlordioxid
 Ozonung:
 – Konzentration an Ozon
@@ -504,6 +543,8 @@ Aluminium (Anmerkung 4)
 Bei desinfiziertem Wasser (je nach Art des eingesetzten Desinfektionsverfahrens):
 – Trübung (NTU) unmittelbar vor oder nach der Desinfektion
 Chlorung:
+– Konzentration an Chlorverbindungen
+Behandlung mit Chlordioxid:
 – Konzentration an Chlordioxid
 Ozonung:
 – Konzentration an Ozon
