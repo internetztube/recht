@@ -19,14 +19,14 @@ language_status: "official"
 § 1. Diese Verordnung gilt für die Mitglieder des Gründungskonvents gemäß § 6 Abs. 6 des Bundesgesetzes über die Gründung des Institute of Digital Sciences Austria, BGBl. I Nr. 120/2022.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40253188","since":"2023-06-03"} -->
+<!-- {"label":"§ 2","id":"NOR40262051","since":"2024-05-18","amended_by":"BGBl. II Nr. 125/2024"} -->
 
 **Festlegung der Vergütung**
-§ 2. (1) Die Vergütung für die Mitglieder des Gründungskonvents beträgt in den ersten 12 Monaten der Tätigkeit pro Monat:
+§ 2. (1) Die Vergütung für die Mitglieder des Gründungskonvents beträgt in den ersten 24 Monaten der Tätigkeit pro Monat:
 | Einfaches Mitglied | EUR 2.000,-- |
 | Stellvertretende Vorsitzende oder stellvertretender Vorsitzender | EUR 4.000,-- |
 | Vorsitzende oder Vorsitzender | EUR 4.500,-- |
-(2) Ab dem 13. Monat der Tätigkeit beträgt die Vergütung pro Monat:
+(2) Ab dem 25. Monat der Tätigkeit beträgt die Vergütung pro Monat:
 | Einfaches Mitglied | EUR 1.000,-- |
 | Stellvertretende Vorsitzende oder stellvertretender Vorsitzender | EUR 1.200,-- |
 | Vorsitzende oder Vorsitzender | EUR 1.500,-- |
