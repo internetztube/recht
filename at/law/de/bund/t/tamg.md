@@ -668,10 +668,10 @@ Die Ausnahmen gemäß Z 1 und 2 gelten nicht für Stoffe gemäß Anhang II der R
 (7) In den Gemeinden Mittelberg und Jungholz kann abweichend von Abs. 1 Z 2 auch ein in Deutschland für die Anwendung bei einer nicht der Lebensmittelgewinnung dienenden Tierart für dasselbe Anwendungsgebiet zugelassenes Tierarzneimittel angewendet werden.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40258820","since":"2024-01-01"} -->
+<!-- {"label":"§ 59","id":"NOR40260633","since":"2024-05-22","amended_by":"BGBl. I Nr. 53/2024"} -->
 
 **Zulassungsüberschreitende Anwendung bei der Lebensmittelgewinnung dienenden wasserlebenden Tierarten**
-§ 59. (1) Abweichend von § 56 Abs. 1 dürfen bei Vorliegen eines Therapienotstandes (§ 56 Abs. 2) der Lebensmittelgewinnung dienende im Wasser lebende Tierarten entsprechend Art. 114 der Verordnung (EU) Nr. 6/2019 mit folgenden Tierarzneimitteln oder Arzneimitteln behandelt werden:
+§ 59. (1) Abweichend von § 56 Abs. 1 dürfen bei Vorliegen eines Therapienotstandes (§ 56 Abs. 2) der Lebensmittelgewinnung dienende im Wasser lebende Tierarten entsprechend Art. 114 der Verordnung (EU) 2019/6 mit folgenden Tierarzneimitteln oder Arzneimitteln behandelt werden:
 - 1. mit einem gemäß der Verordnung (EU) 2019/6 in Österreich oder einem anderen Mitgliedstaat für die Anwendung bei derselben oder bei einer anderen der Lebensmittelgewinnung dienenden Art von Wassertieren für dasselbe Anwendungsgebiet oder für ein anderes Anwendungsgebiet zugelassenen Tierarzneimitteln,
 - 2. wenn kein Tierarzneimittel gemäß Z 1 verfügbar ist, mit einem gemäß der Verordnung (EU) 2019/6 in Österreich oder in einem anderen Mitgliedstaat für die Anwendung bei einer der Lebensmittelgewinnung dienenden landlebenden Tierart zugelassenen Tierarzneimittel, das einen in dem gemäß Art. 114 Abs. 3 Verordnung (EU) 2019/6 erstellten Verzeichnis aufgeführten Wirkstoff enthält,
 - 3. wenn kein Tierarzneimittel gemäß Z 1 oder 2 verfügbar ist, mit einem Arzneimittel, das gemäß § 7 AMG oder der Verordnung (EG) Nr. 726/2004 zugelassen ist und das in dem gemäß Art. 114 Abs. 3 der Verordnung (EU) 2019/6 erstellten Verzeichnis aufgeführte Wirkstoffe enthält, oder
@@ -1136,7 +1136,7 @@ macht sich, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Ge
 § 92. Soweit dieses Bundesgesetz auf andere Bundesgesetze verweist, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden. Soweit dieses Bundesgesetz auf Rechtsakte der Europäischen Union verweist, sind diese in ihrer zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes geltenden Fassung anzuwenden.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40259255","since":"2024-01-01","amended_by":"BGBl. I Nr. 194/2023"} -->
+<!-- {"label":"§ 93","id":"NOR40260637","since":"2024-05-22","amended_by":"BGBl. I Nr. 53/2024"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 93. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2024 in Kraft. Gleichzeitig tritt das Tierarzneimittelkontrollgesetz – TAKG, BGBl. I Nr. 28/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018, außer Kraft.
@@ -1166,6 +1166,7 @@ macht sich, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Ge
 - 17. Bundesgesetz über die Besteuerung der Umsätze (Umsatzsteuergesetz 1994 – UStG 1994), BGBl. Nr. 663/1994,
 - 18. Bundesgesetz über die Prüfung der Umweltverträglichkeit (Umweltverträglichkeitsprüfungsgesetz 2000 – UVPG 2000), BGBl. Nr. 697/1993.
 (9) Das Inhaltsverzeichnis, § 3 Abs. 1 Z 4, § 10, § 22 Abs. 1, § 38 Abs. 4, die Überschrift zu § 54, § 61 Abs. 6 und die Überschrift zu § 88 in der Fassung des Bundesgesetzes BGBl. I Nr. 194/2023 treten an dem der Kundmachung des Tierarzneimittelgesetzes, BGBl. I Nr. 186/2023, folgenden Tag, frühestens aber am 2. Jänner 2024, in Kraft. § 64 (Anm.: von Novelle nicht betroffen) in der Fassung des Bundesgesetzes BGBl. I Nr. 1942023 (Anm.: BGBl. I Nr. 194/2023) tritt mit 1. Juli 2024 in Kraft.
+(9) § 59 Abs. 1, in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2024 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. § 23 Abs. 1, § 62, § 64 und § 79 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2024 treten mit 1. Juli 2024 in Kraft.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR40258855","since":"2024-01-01"} -->
