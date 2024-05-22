@@ -470,8 +470,9 @@ verwaltet, bearbeitet und automatisch ausgetauscht werden.
 - 3. der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz für alle übrigen Bestimmungen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40258924","since":"2024-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR40260645","since":"2024-05-22","amended_by":"BGBl. I Nr. 53/2024"} -->
 
 **Inkrafttretens- und Übergangsbestimmungen**
 § 27. (1) Dieses Bundesgesetz tritt mit 01. Januar 2024 in Kraft.
 (2) Laboratorien gemäß § 17 Abs. 2, die nach den bis zum Inkrafttreten dieses Bundesgesetzes geltenden Vorschriften zugelassen sind, behalten diese Zulassung im bisherigen Umfang.
+(3) Die §§ 20 und 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2024 treten mit 1. Juli 2024 in Kraft.
