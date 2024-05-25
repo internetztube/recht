@@ -25,7 +25,7 @@ language_status: "official"
 § 2. Diese Verordnung samt Anhang tritt mit dem auf die Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40256913","since":"2024-04-16","amended_by":"BGBl. II Nr. 323/2023"} -->
+<!-- {"label":"Anl. 1","id":"NOR40262732","since":"2024-05-25","amended_by":"BGBl. II Nr. 131/2024"} -->
 
 **Anhang**
 **zur Verordnung des Bundesministers für Finanzen gemäß § 3b Abs. 3 des ABBAG-Gesetzes betreffend Richtlinien über die Gewährung eines Verlustersatzes durch die COVID-19 Finanzierungsagentur des Bundes GmbH (COFAG) (VO über die Gewährung eines Verlustersatzes)**
@@ -164,7 +164,7 @@ Ist der Antragseinbringer nicht der Antragsteller, so bestätigt der Antragstell
 - 7.3 Die COFAG entscheidet über den Antrag gemäß den internen Zuständigkeitsregeln, die in den Aufträgen des Bundesministers für Finanzen, dem Gesellschaftsvertrag der COFAG und den Geschäftsordnungen der Organe der COFAG festgelegt sind.
 - 7.4 Sollte ein Unternehmen mit mehr als 250 Mitarbeitern beim Bund eine finanzielle Unterstützung des Bundes in Form von Eigenmitteln beziehungsweise eigenmittelähnlichen oder vergleichbaren Instrumenten oder Subventionen im Zusammenhang mit der Ausbreitung von COVID-19, die nicht von diesen Richtlinien umfasst ist, erhalten, ist darüber gemeinsam mit der Gewährung des Zuschusses nach diesen Richtlinien zu entscheiden.
 - 7.5 Eine vom Antrag abweichende Entscheidung der COFAG ist unter Beilegung der von der Finanzverwaltung übermittelten Risikoanalyse gegenüber dem Antragsteller zu begründen.
-- 7.6 Der Verlustersatz wird auf Grundlage einer privatrechtlichen Vereinbarung gewährt. Auf die Gewährung eines Verlustersatzes besteht kein Rechtsanspruch.
+- 7.6 Der Verlustersatz wird auf Grundlage einer privatrechtlichen Vereinbarung gewährt.
 - 8 Prüfung und Rückzahlung des Verlustersatzes
 - 8.1 Die nachträgliche Überprüfung des Verlustersatzes erfolgt nach den Bestimmungen des CFPG. Bei einem Verlustersatz an Unternehmen, die im Wirtschaftsjahr, in das die Gewährung des Verlustersatzes fällt, Umsatzerlöse im Sinne des § 189a Z 5 UGB von EUR 40 Millionen oder mehr erzielt haben, ist jedenfalls eine Einzelfallprüfung ex-post vorzunehmen. Fällt die Gewährung des Verlustersatzes in ein Rumpfwirtschaftsjahr, so sind für die Berechnung der Umsatzgrenze für die verpflichtende nachträgliche Überprüfung sämtliche Wirtschaftsjahre heranzuziehen, die im steuerlichen Veranlagungszeitraum enden, in dem der Verlustersatz gewährt wurde. Im Hinblick auf die übrigen Unternehmen, die einen Verlustersatz erhalten haben, sind gleichartige Prüfungen auf Basis von Stichproben vorzunehmen.
 - 8.2 Im Zuge der nachträglichen Überprüfung wird insbesondere ermittelt, ob die im Antrag angeführten Angaben zum Umsatzausfall gemäß Punkt 4.4.5 sowie zum Verlust gemäß Punkt 4.2 den tatsächlichen Verhältnissen entsprechen.
