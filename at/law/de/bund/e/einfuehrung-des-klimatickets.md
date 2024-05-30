@@ -152,7 +152,7 @@ schriftlich (postalisch oder E-Mail) mit.
 (4) Das Verkehrsunternehmen kann nach gemäß Abs. 3 erfolgter Mitteilung des Bundes für den Fall, dass der Rückmeldung gemäß Abs. 2 nicht entsprochen wurde, innerhalb von 4 Wochen (einlangend) beim Bund (Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie) bei sonstiger Präklusion einen schriftlichen Antrag (postalisch oder E-Mail) auf Erlassung eines Bescheides über die Berechnungsergebnisse stellen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40256015","since":"2023-10-03","amended_by":"BGBl. II Nr. 293/2023"} -->
+<!-- {"label":"§ 12","id":"NOR40262288","since":"2024-05-30","amended_by":"BGBl. II Nr. 136/2024"} -->
 
 **Inkrafttreten**
 § 12. (1) Diese Verordnung tritt mit dem ihrer Kundmachung folgenden Tag in Kraft.
@@ -161,12 +161,14 @@ schriftlich (postalisch oder E-Mail) mit.
 (4) § 2 Zi. 2, § 6 Abs. 4, § 8 Abs. 3, § 8 Abs. 5, § 8 Abs. 6, § 11 Abs. 2, § 11 Abs. 3 sowie die Beilage 1, die Beilage 2 und die Beilage 4 in der Fassung der Verordnung BGBl. II Nr. 323/2022 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung im Bundesgesetzblatt in Kraft.
 (5) § 6 Abs. 4, § 8 Abs. 3 sowie die Beilage 1, die Beilage 2 und die Beilage 4 in der Fassung der Verordnung BGBl. II Nr. 425/2022 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung im Bundesgesetzblatt in Kraft.
 (6) Die Beilagen 1 und 4 in der Fassung der Verordnung BGBl. II Nr. 136/2023 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung im Bundesgesetzblatt in Kraft.
-(7) Die Beilagen 1 und 4 in der Fassung der Verordnung BGBl. II Nr. 293/2023 treten mit 1. Oktober 2023 in Kraft.
+(7) Die Beilagen 1 und 4 in der Fassung der Verordnung BGBl. II Nr. 293/2023 treten mit 1. Oktober 2023 in Kraft
+(8) Die Beilagen 1 und 4 in der Fassung der Verordnung BGBl. II Nr. 136/2024 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung im Bundesgesetzblatt in Kraft.
+(9) Die Beilage 5 in der Fassung der Verordnung BGBl. II Nr. 136/2024 tritt mit 1. Juli 2024 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40256016","since":"2023-10-01","amended_by":"BGBl. II Nr. 293/2023"} -->
+<!-- {"label":"Anl. 1","id":"NOR40262289","since":"2024-05-30","amended_by":"BGBl. II Nr. 136/2024"} -->
 
-**Beilage 1: Allgemeine Geschäftsbedingungen für den Kauf des KlimaTickets**
+**Beilage 1: Allgemeine Geschäftsbedingungen für den Kauf des KlimaTicket Ö**
 **AGB Geltungsbereich und Änderungen**
 § 1 (1) Die nachstehenden Geschäftsbedingungen (im Folgenden AGB genannt) sind Bestandteil jedes Kaufvertrags, der zwischen der Republik Österreich (Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, im Folgenden Bund genannt), vertreten durch die One Mobility Ticketing GmbH, und den Kundinnen bzw. Kunden zum Erwerb eines KlimaTicket Ö abgeschlossen wird.
 (2) Mit dem Kauf des KlimaTicket Ö (im Folgenden auch Ticket genannt) wird zwischen dem Bund und den Kundinnen bzw. Kunden kein Beförderungsvertrag abgeschlossen. Der Beförderungsvertrag kommt ausschließlich zwischen der Inhaberin bzw. dem Inhaber des Tickets und dem jeweiligen in Anspruch genommenen Verkehrsunternehmen, welches die konkrete Beförderungsleistung anbietet, zustande.
@@ -250,7 +252,7 @@ Für alle Kundengruppen gibt es die Möglichkeit, die Ticketkategorie KlimaTicke
 § 13 (1) Der Verlust oder der Diebstahl des Tickets in Scheckkartenform ist umgehend gemeinsam mit einer Anzeige bei der zuständigen Behörde, persönlich bei einer Servicestelle, telefonisch unter 0800 24 00 50 oder mittels Kontaktformular unter www.klimaticket.at/kontakt zu melden. Nach Bearbeitung der Meldung wird das Ticket gesperrt. Sobald die Meldung erfolgt ist, ist die Inhaberin bzw. der Inhaber des Tickets vom Missbrauchsrisiko befreit. Gegen Zahlung des Ersatzleistungsentgelts (siehe Anhang 4) werden bei den Servicestellen ein vorläufiges Ticket ausgestellt und ein Ersatzticket bestellt.
 (2) Bei Verlust des Tickets am Postweg erhält die Inhaberin bzw. der Inhaber des Tickets kostenlos ein Ersatzticket, sofern der Verlust innerhalb von sechs Wochen ab Erwerb persönlich bei einer Servicestelle, telefonisch unter 0800 24 00 50 oder mittels Kontaktformular unter www.klimaticket.at/kontakt gemeldet wird. Bis das Ersatzticket zugestellt wird, wird ein kostenloses vorläufiges Ticket ausgestellt. Wird der Verlust des Tickets erst nach Ablauf der sechswöchigen Frist gemeldet, ist für die Ausstellung eines Ersatztickets das Ersatzleistungsentgelt (siehe Anhang 4) zu bezahlen.
 **Ungültiges Ticket**
-§ 14 (1) Weist ein Fahrgast bei einer Ticketkontrolle ein ungültiges Ticket vor, wird dieses durch das Kontrollpersonal gegen Bestätigung der Abnahme eingezogen.
+§ 14 (1) Weist ein Fahrgast bei einer Ticketkontrolle ein ungültiges Ticket vor, wird dieses durch das Kontrollpersonal gegen Bestätigung der Abnahme ersatzlos eingezogen.
 (2) Das Ticket ist ungültig, wenn
 - 1. die Nutzung nicht den gegenständlichen AGB entspricht, insbesondere, wenn der Gültigkeitszeitraum des Tickets schon abgelaufen ist oder die Ticketkategorie einer Kundengruppe genutzt wird, deren Berechtigungsvoraussetzungen die Inhaberin bzw. der Inhaber des Tickets nicht erfüllt
 - 2. die Identität des Fahrgasts nicht mit jener auf dem Ticket übereinstimmt
@@ -372,9 +374,9 @@ Anm. 3: Z 17 der Novelle BGBl. II Nr. 136/2023 lautet: „In der Beilage 1 wird 
 | Mahnentgelt (ab zweitem Mahnschreiben) | € 10 |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40256017","since":"2023-10-01","amended_by":"BGBl. II Nr. 293/2023"} -->
+<!-- {"label":"Anl. 4","id":"NOR40262290","since":"2024-05-30","amended_by":"BGBl. II Nr. 136/2024"} -->
 
-**Beilage 4: Allgemeine Geschäftsbedingungen für das KlimaTicket Ö Bundesheer/Zivildienst/Freiwilligendienst**
+**Geltungsbereich KlimaTicket Ö**
 **AGB Geltungsbereich und Änderungen**
 § 1. (1) Die nachstehenden Geschäftsbedingungen (im Folgenden AGB genannt) sind Bestandteil jedes Vertrags zum Erhalt eines KlimaTicket Ö Bundesheer/Zivildienst/Freiwilligendienst, der zwischen der Republik Österreich (Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, im Folgenden Bund genannt), vertreten durch die One Mobility Ticketing GmbH, und dem Wehrdienstleistenden bzw. Zivildienstleistenden bzw. dem/der Freiwilligen abgeschlossen wird.
 (2) Mit dem Erhalt des KlimaTicket Ö Bundesheer/Zivildienst/Freiwilligendienst (im Folgenden auch Ticket genannt) wird zwischen dem Bund und der Ticketinhaberin bzw. dem Ticketinhaber kein Beförderungsvertrag abgeschlossen. Der Beförderungsvertrag kommt ausschließlich zwischen der Inhaberin bzw. dem Inhaber des Tickets und dem jeweiligen in Anspruch genommenen Verkehrsunternehmen, welches die konkrete Beförderungsleistung anbietet, zustande.
@@ -386,7 +388,7 @@ Anm. 3: Z 17 der Novelle BGBl. II Nr. 136/2023 lautet: „In der Beilage 1 wird 
 - 1. KlimaTicket Ö Bundesheer
 - 2. KlimaTicket Ö Zivildienst
 - 3. KlimaTicket Ö Freiwilligendienst
-**Geltungsbereich Klimaticket Ö**
+**Geltungsbereich KlimaTicket Ö**
 § 4. (1) Persönlicher Geltungsbereich
 - 1. Das KlimaTicket Ö Bundesheer/Zivildienst/Freiwilligendienst ist ein personengebundenes Ticket und nicht übertragbar. Es lautet auf den Namen der Inhaberin bzw. des Inhabers des Tickets, der beim Ausstellungsvorgang anzugeben ist.
 (2) Zeitlicher Geltungsbereich
@@ -452,7 +454,7 @@ Anm. 1: Z 16 der Novelle BGBl. II Nr. 293/2023 lautet: „16. In der Beilage 4 w
 (_______
 Anm. 2: Z 20 der Novelle BGBl. II Nr. 293/2023 lautet: „20. In der Beilage 4 wird in § 12 Abs. 1 letzter Satz das Wort „wird“ durch das Wort „werden“ ersetzt.“ Diese Anweisung konnte nicht durchgeführt werden.)
 **Ungültiges Ticket**
-§ 13. (1) Weist ein Fahrgast bei einer Ticketkontrolle ein ungültiges Ticket vor, wird dieses durch das Kontrollpersonal gegen Bestätigung der Abnahme eingezogen.
+§ 13. (1) Weist ein Fahrgast bei einer Ticketkontrolle ein ungültiges Ticket vor, wird dieses durch das Kontrollpersonal gegen Bestätigung der Abnahme ersatzlos eingezogen.
 (2) Das Ticket ist ungültig, wenn
 - 1. die Nutzung nicht den gegenständlichen AGB entspricht, insbesondere, wenn der Gültigkeitszeitraum des Tickets schon abgelaufen ist oder die Ticketkategorie einer Kundengruppe genutzt wird, deren Berechtigungsvoraussetzungen die Inhaberin bzw. der Inhaber des Tickets nicht erfüllt
 - 2. die Identität des Fahrgasts nicht mit jener auf dem Ticket übereinstimmt
@@ -499,7 +501,7 @@ Anm. 2: Z 20 der Novelle BGBl. II Nr. 293/2023 lautet: „20. In der Beilage 4 w
 - • San Candido/Innichen
 - • Brennero/Brenner
 - • Sopron
-**Anhang 2: Strecken im Ausland mit Anerkennung des Klimaticket Ö**
+**Anhang 2: Strecken im Ausland mit Anerkennung des KlimaTicket Ö**
 **Teil 1 – Gemäß den Tarifbestimmungen der teilnehmenden Verkehrsverbundorganisationsgesellschaften**
 - • auf dem ungarischen Abschnitt zwischen Loipersbach-Schattendorf und Deutschkreutz
 - • auf dem ungarischen Abschnitt zwischen Baumgarten und Sopron
