@@ -28,11 +28,11 @@ language_status: "official"
 (6) Mittel der Sicherheits- und Gesundheitsschutzkennzeichnung müssen ihrer Art entsprechend regelmäßig gereinigt, gewartet, auf ihre tatsächliche Wirksamkeit überprüft sowie bei Bedarf instandgesetzt oder erneuert werden.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40172676","since":"2015-07-01","amended_by":"BGBl. II Nr. 184/2015"} -->
+<!-- {"label":"§ 1a","id":"NOR40172677","since":"2024-06-01","amended_by":"BGBl. II Nr. 184/2015"} -->
 
 **Arbeitsstoffkennzeichnung – Behälter**
 § 1a. (1) Die Kennzeichnung nach § 44 Abs. 2 ASchG von Behältern (einschließlich sichtbar verlegter Rohrleitungen), die gefährliche chemische Arbeitsstoffe enthalten, muss eine Bezeichnung des Arbeitsstoffs sowie Angaben über die möglichen Gefahren, die mit seiner Einwirkung verbunden sind, und über notwendige Sicherheitsmaßnahmen beinhalten, und weiters aufweisen:
-- 1. Gefahrenpiktogramme entsprechend der Verordnung (EG) Nr. 1272/2008 (CLP-Verordnung), wenn der Arbeitsstoff einer der in § 40 Abs. 1 ASchG genannten Gefahrenklassen zuzuordnen ist. Stattdessen kann, sofern in Anhang 1.2 dieser Verordnung ein den gefährlichen Eigenschaften des Arbeitsstoffes entsprechendes Warnzeichen vorgesehen ist, das dasselbe Symbol aufweist, wie das Gefahrenpiktogramm nach der CLP-Verordnung, bis zum 1. Juni 2024 auch dieses verwendet werden.
+- 1. Gefahrenpiktogramme entsprechend der Verordnung (EG) Nr. 1272/2008 (CLP-Verordnung), wenn der Arbeitsstoff einer der in § 40 Abs. 1 ASchG genannten Gefahrenklassen zuzuordnen ist.
 - 2. Warnzeichen nach Anhang 1.2 dieser Verordnung, wenn der gefährliche Arbeitsstoff keiner der in § 40 Abs. 1 ASchG genannten Gefahrenklassen zuzuordnen ist, aber andere gefährliche Eigenschaften i.S.d. § 40 Abs. 1 ASchG aufweist und in Anhang 1.2 ein den gefährlichen Eigenschaften des Arbeitsstoffes entsprechendes Warnzeichen vorgesehen ist.
 (2) Das Warnzeichen „Allgemeine Gefahr“ darf für die Kennzeichnung von Behältern (einschließlich sichtbar verlegter Rohrleitungen), die gefährliche Arbeitsstoffe enthalten, nicht verwendet werden.
 (3) Die Kennzeichnung nach Abs. 1 kann
@@ -53,7 +53,7 @@ language_status: "official"
 über die möglichen Gefahren, die mit der Einwirkung verbunden sind, und über notwendige Sicherheitsmaßnahmen, informiert und unterwiesen werden.
 
 ## § 1b
-<!-- {"label":"§ 1b","id":"NOR40172678","since":"2015-07-01","amended_by":"BGBl. II Nr. 184/2015"} -->
+<!-- {"label":"§ 1b","id":"NOR40172679","since":"2024-06-01","amended_by":"BGBl. II Nr. 184/2015"} -->
 
 **Arbeitsstoffkennzeichnung – Räume oder Bereiche**
 § 1b. (1) Eine Kennzeichnung von Räumen oder Bereichen (einschließlich Schränken) nach § 44 Abs. 3 ASchG muss bei Lagerung erheblichen Mengen gefährlicher Arbeitsstoffe erfolgen, sofern nicht bei Betreten des Raumes oder Bereiches die Kennzeichnung der einzelnen Behälter eindeutig erkennbar ist. Lagerräume, die zur Lagerung erheblicher Mengen von explosionsgefährlichen oder brandgefährlichen Arbeitsstoffen bestimmt sind, müssen jedenfalls gekennzeichnet werden. Dies gilt auch für Lagerräume zur Lagerung erheblicher Mengen von gesundheitsgefährdenden Arbeitsstoffen der Gefahrenklassen
@@ -95,7 +95,7 @@ language_status: "official"
   - g. akute Toxizität (Gefahrenklasse 3.1), Kategorie 1 bis 3
   - h. spezifische Zielorgan-Toxizität, einmalige Exposition (Gefahrenklasse 3.8), Kategorie 1.
 (3) Die Kennzeichnung von Räumen oder Bereichen nach § 44 Abs. 3 ASchG muss erfolgen mit:
-- 1. Gefahrenpiktogrammen entsprechend der Verordnung (EG) Nr. 1272/2008 (CLP-Verordnung), wenn der gefährliche Arbeitsstoff einer der in § 40 Abs. 1 ASchG genannten Gefahrenklassen zuzuordnen ist. Stattdessen kann, sofern in Anhang 1.2 dieser Verordnung ein den gefährlichen Eigenschaften des Arbeitsstoffes entsprechendes Warnzeichen vorgesehen ist, bis zum 1. Juni 2024 auch dieses verwendet werden.
+- 1. Gefahrenpiktogrammen entsprechend der Verordnung (EG) Nr. 1272/2008 (CLP-Verordnung), wenn der gefährliche Arbeitsstoff einer der in § 40 Abs. 1 ASchG genannten Gefahrenklassen zuzuordnen ist.
 - 2. Warnzeichen nach Anhang 1.2 dieser Verordnung, wenn der gefährliche Arbeitsstoff keiner der in § 40 Abs. 1 ASchG genannten Gefahrenklassen zuzuordnen ist, aber andere gefährliche Eigenschaften i.S.d. § 40 Abs. 1 ASchG aufweist und in Anhang 1.2 ein den gefährlichen Eigenschaften des Arbeitsstoffes entsprechendes Warnzeichen vorgesehen ist;
 - 3. dem Warnzeichen „Allgemeine Gefahr“ nach Anhang 1.2 dieser Verordnung, wenn der gefährliche Arbeitsstoff keiner der in § 40 Abs. 1 ASchG genannten Gefahrenklassen zuzuordnen ist, aber andere gefährliche Eigenschaften i.S.d. § 40 Abs. 1 ASchG aufweist und in Anhang 1.2 kein den gefährlichen Eigenschaften des Arbeitsstoffes entsprechendes Warnzeichen vorgesehen ist. Das Warnzeichen „Allgemeine Gefahr“ muss durch einen verbalen Hinweis auf die konkreten gefährlichen Eigenschaften des Arbeitsstoffes ergänzt werden.
 
