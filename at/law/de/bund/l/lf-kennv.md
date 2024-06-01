@@ -46,7 +46,7 @@ language_status: "official"
 
 **Arbeitsstoffkennzeichnung – Behälter**
 § 2. (1) Die Kennzeichnung nach § 227 Abs. 2 LAG von Behältern (einschließlich sichtbar verlegter Rohrleitungen), die gefährliche chemische Arbeitsstoffe enthalten, muss eine Bezeichnung des Arbeitsstoffes sowie Angaben über die möglichen Gefahren, die mit seiner Einwirkung verbunden sind und über notwendige Sicherheitsmaßnahmen beinhalten, und weiters aufweisen:
-- 1. Gefahrenpiktogramme entsprechend der Verordnung (EG) Nr. 1272/2008 (CLP-Verordnung), wenn der Arbeitsstoff einer der in § 223 Abs. 2 LAG genannten Gefahrenklassen zuzuordnen ist. Stattdessen kann, sofern in Anlage 1.2 dieser Verordnung ein den gefährlichen Eigenschaften des Arbeitsstoffes entsprechendes Warnzeichen vorgesehen ist, das dasselbe Symbol aufweist, wie das Gefahrenpiktogramm nach der CLP-Verordnung, bis zum 1. Juni 2024 auch dieses verwendet werden.
+- 1. Gefahrenpiktogramme entsprechend der Verordnung (EG) Nr. 1272/2008 (CLP-Verordnung), wenn der Arbeitsstoff einer der in § 223 Abs. 2 LAG genannten Gefahrenklassen zuzuordnen ist.
 - 2. Warnzeichen nach Anlage 1.2 dieser Verordnung, wenn der gefährliche Arbeitsstoff keiner der in § 223 Abs. 2 LAG genannten Gefahrenklassen zuzuordnen ist, aber andere gefährliche Eigenschaften im Sinne des § 223 Abs. 2 LAG aufweist und in Anlage 1.2 ein den gefährlichen Eigenschaften des Arbeitsstoffes entsprechendes Warnzeichen vorgesehen ist.
 (2) Das Warnzeichen „Allgemeine Gefahr“ darf für die Kennzeichnung von Behältern (einschließlich sichtbar verlegter Rohrleitungen), die gefährliche Arbeitsstoffe enthalten, nicht verwendet werden.
 (3) Die Kennzeichnung nach Abs. 1 kann
@@ -109,7 +109,7 @@ language_status: "official"
   - g) akute Toxizität (Gefahrenklasse 3.1), Kategorie 1 bis 3,
   - h) spezifische Zielorgan-Toxizität, einmalige Exposition (Gefahrenklasse 3.8), Kategorie 1.
 (3) Die Kennzeichnung von Räumen oder Bereichen nach § 227 Abs. 2 LAG muss erfolgen mit:
-- 1. Gefahrenpiktogrammen entsprechend der Verordnung (EG) Nr. 1272/2008 (CLP-Verordnung), wenn der gefährliche Arbeitsstoff einer der in § 223 Abs. 3 LAG genannten Gefahrenklassen zuzuordnen ist. Stattdessen kann, sofern in Anlage 1.2 dieser Verordnung ein den gefährlichen Eigenschaften des Arbeitsstoffes entsprechendes Warnzeichen vorgesehen ist, bis zum 1. Juni 2024 auch dieses verwendet werden;
+- 1. Gefahrenpiktogrammen entsprechend der Verordnung (EG) Nr. 1272/2008 (CLP-Verordnung), wenn der gefährliche Arbeitsstoff einer der in § 223 Abs. 3 LAG genannten Gefahrenklassen zuzuordnen ist.
 - 2. Warnzeichen nach Anlage 1.2 dieser Verordnung, wenn der gefährliche Arbeitsstoff keiner der in § 223 Abs. 2 LAG genannten Gefahrenklassen zuzuordnen ist, aber andere gefährliche Eigenschaften im Sinne des § 223 Abs. 3 LAG aufweist und in Anlage 1.2 ein den gefährlichen Eigenschaften des Arbeitsstoffes entsprechendes Warnzeichen vorgesehen ist;
 - 3. dem Warnzeichen „Allgemeine Gefahr“ nach Anlage 1.2 dieser Verordnung, wenn der gefährliche Arbeitsstoff keiner der in § 223 Abs. 3 LAG genannten Gefahrenklassen zuzuordnen ist, aber andere gefährliche Eigenschaften im Sinne des § 223 Abs. 3 LAG aufweist und in Anlage 1.2 kein den gefährlichen Eigenschaften des Arbeitsstoffes entsprechendes Warnzeichen vorgesehen ist. Das Warnzeichen „Allgemeine Gefahr“ muss durch einen verbalen Hinweis auf die konkreten gefährlichen Eigenschaften des Arbeitsstoffes ergänzt werden.
 
