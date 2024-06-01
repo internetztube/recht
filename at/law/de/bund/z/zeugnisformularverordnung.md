@@ -41,7 +41,7 @@ language_status: "official"
 (11) Anstelle von Zeugnisformularen können dieser Verordnung entsprechende automationsunterstützte Ausfertigungen, unter Verwendung von Papier mit hellgrünem Unterdruck gemäß Anlage 1, hergestellt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40260378","since":"2024-02-16","amended_by":"BGBl. II Nr. 56/2024"} -->
+<!-- {"label":"§ 3","id":"NOR40260383","since":"2024-06-01","amended_by":"BGBl. II Nr. 56/2024"} -->
 
 **2. Abschnitt**
 **Zeugnisse, Schulbesuchsbestätigungen**
@@ -163,8 +163,8 @@ Die Beurteilung in den Pflichtgegenständen ....................................
 (Anm.: Abs. 6a aufgehoben durch Art. 6 Z 4, BGBl. II Nr. 465/2020)
 (7) Auf einem gemäß der Anlage 6 zu gestaltenden Beiblatt zum Semesterzeugnis der semestrierten Oberstufe sind dann, wenn ein Unterrichtsgegenstand oder mehrere Unterrichtsgegenstände nicht oder mit „Nicht genügend“ beurteilt wurden, derjenige Teilbereich oder diejenigen Teilbereiche der Bildungs- und Lehraufgabe sowie des Lehrstoffs des betreffenden Unterrichtsgegenstandes und Semesters gemäß dem Lehrplan vollständig zu benennen, der oder die für die Nichtbeurteilung oder die Beurteilung mit „Nicht genügend“ maßgeblich waren. Zudem können ergänzende pädagogische Ausführungen im Beiblatt vermerkt werden. § 2 Abs. 9 ist anzuwenden.
 (7a) Auf einem gemäß der Anlage 7 zu gestaltenden Beiblatt zum Semesterzeugnis sind hinsichtlich des letzten Semesters von berufsbildenden Schulen die mit dem Abschluss der Schule verbundenen gewerblichen Berechtigungen anzuführen.
-(8) Im Falle schulautonomer Lehrplanbestimmungen sowie an Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung kann im Zeugnisformular oder im Anhang zu diesem die jeweilige Stundentafel oder in anderer geeigneter Weise ein Hinweis auf die schulautonome Lehrplanbestimmung vermerkt werden.
-(9) Im Falle schulautonomer Schwerpunktsetzung an der Oberstufe der allgemein bildenden höheren Schulen ist im Zeugnisformular in der die Schulart (Schulform) betreffenden Zeile die Bezeichnung des gewählten Schwerpunktes entsprechend der Verordnung über die Lehrpläne der allgemein bildenden höheren Schulen, BGBl. Nr. 88/1985, in der jeweils geltenden Fassung, als Klammerausdruck anzuführen.
+(8) Im Falle schulautonomer Lehrplanbestimmungen ist im Zeugnisformular oder im Anhang zu diesem die jeweilige Stundentafel anzuführen oder in geeigneter Weise ein Hinweis auf die schulautonome Lehrplanbestimmung zu vermerken. An Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung kann die jeweilige Stundentafel im Zeugnisformular oder im Anhang zu diesem angeführt oder ein entsprechender Hinweis im Zeugnisformular aufgenommen werden.
+(9) Im Falle schulautonomer Schwerpunktsetzung an allgemein bildenden höheren Schulen ist im Zeugnisformular in der die Schulart (Schulform) betreffenden Zeile die Bezeichnung des Schwerpunktes als Klammerausdruck anzuführen. Abweichend davon ist im Falle der Führung eines Oberstufenrealgymnasiums mit autonomer Schwerpunktsetzung in der die Schulart (Schulform) betreffenden Zeile die Bezeichnung „Oberstufenrealgymnasium mit autonomer Schwerpunktsetzung im Bereich“ anzuführen und um die Kurzbezeichnung des Schwerpunktes zu ergänzen.
 (10) In das Jahreszeugnis der letzten Schulstufe bzw. das Jahres- und Abschlusszeugnis der Berufsschule oder in einen Anhang zu diesen Zeugnissen ist die jeweilige von der zuständigen Schulbehörde verordnete Stundentafel oder, im Falle von Lehrplänen gemäß § 3a der Verordnung über die Lehrpläne für Berufsschulen, BGBl. Nr. 430/1976 in der jeweils geltenden Fassung, sowie im Falle von Lehrplänen gemäß § 4 der Verordnung über die Lehrpläne für Berufsschulen (Lehrplan 2016), BGBl. II Nr. 211/2016 in der jeweils geltenden Fassung, ein geeigneter Hinweis auf den individuellen oder generellen Lehrplan aufzunehmen.
 
 ## § 4
