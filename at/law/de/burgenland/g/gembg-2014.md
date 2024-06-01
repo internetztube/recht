@@ -805,7 +805,8 @@ Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungssch
 
 **§ 59**
 **Entlohnung bei Teilzeitbeschäftigung**
-Nicht vollbeschäftigte Gemeindebedienstete erhalten den ihrer Arbeitszeit entsprechenden Teil des Monatsentgelts; die Kinderzulage gebührt jedoch in ungekürzter Höhe.
+(1) Nicht vollbeschäftigte Gemeindebedienstete erhalten den ihrer Arbeitszeit entsprechenden Teil des Monatsentgelts; die Kinderzulage gebührt jedoch in ungekürzter Höhe.
+(2) Vom Monatsentgelt im Sinne des Abs. 1 ist jener Anteil in Abzug zu bringen, mit denen die zeitlichen Mehrleistungen abgegolten werden.
 
 ## § 60
 <!-- {"label":"§ 60","id":"LBG40017441","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
@@ -823,7 +824,7 @@ Nicht vollbeschäftigte Gemeindebedienstete erhalten den ihrer Arbeitszeit entsp
 
 **§ 61**
 **Kinderzulage**
-(1) Die Gemeindebediensteten beziehen Kinderzulagen in der Höhe von 14,50 Euro monatlich - soweit im Abs. 3 nicht anderes bestimmt ist - für jedes der folgenden Kinder, für das Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967 bezogen wird oder für das nur deshalb keine Familienbeihilfe bezogen wird, weil für dieses Kind eine gleichartige ausländische Beihilfe bezogen wird:
+(1) Die Gemeindebediensteten beziehen Kinderzulagen in der Höhe von 15,60 Euro monatlich - soweit im Abs. 3 nicht anderes bestimmt ist - für jedes der folgenden Kinder, für das Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967 bezogen wird oder für das nur deshalb keine Familienbeihilfe bezogen wird, weil für dieses Kind eine gleichartige ausländische Beihilfe bezogen wird:
 - 1. eheliche Kinder,
 - 2. legitimierte Kinder,
 - 3. Wahlkinder,
@@ -1260,7 +1261,7 @@ Gemeindebedienstete haben in jedem Kalenderjahr Anspruch auf Erholungsurlaub.
 - 2. 33 Arbeitstage bei einem Dienstalter von 25 Jahren.
 (2) In dem Kalenderjahr, in dem das Dienstverhältnis der Gemeindebediensteten begründet wurde, beträgt das Urlaubsausmaß für jeden begonnenen Monat des Dienstverhältnisses ein Zwölftel des jährlichen Ausmaßes. Hat das Dienstverhältnis in diesem Kalenderjahr ununterbrochen sechs Monate gedauert, so gebührt der volle Erholungsurlaub.
 (3) Fallen in ein Kalenderjahr Zeiten
-- 1. eines Karenzurlaubs, einer Außerdienststellung gemäß § 102, einer Dienstfreistellung gemäß § 114 oder § 116 Abs. 1,
+- 1. eines Karenzurlaubs, einer Außerdienststellung gemäß § 102, einer Dienstfreistellung gemäß §§ 113b, 114 oder 116 Abs. 1,
 - 2. einer Karenz nach dem Bgld. MVKG oder
 - 3. einer ungerechtfertigten Abwesenheit vom Dienst,
 so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in dem Ausmaß, das dem um die Dauer dieser Zeiten verkürzten Kalenderjahr entspricht. In den Fällen der Z 1 tritt die Aliquotierung bereits ab dem Zeitpunkt der jeweiligen Verfügung und im Fall der Z 2 ab Antritt ein.
@@ -1561,8 +1562,20 @@ betraut zu werden. Bei der Zuweisung eines Arbeitsplatzes einer anderen Dienstst
 
 § 113a
 **Sonstige Rechte**
-(1) Gemeindebedienstete, die eine zulässige Nebenbeschäftigung gemäß § 51 ausüben oder eine Telearbeit nach § 29a, eine Herabsetzung der regelmäßigen Wochendienstzeit zur Betreuung eines Kindes nach § 44, eine Pflegeteilzeit nach § 47, einen Frühkarenzurlaub nach § 107 oder eine Pflegefreistellung nach § 113 beantragen oder in Anspruch nehmen, dürfen deswegen durch die Vertreterin oder den Vertreter des Dienstgebers nicht benachteiligt werden.
+(1) Gemeindebedienstete, die eine zulässige Nebenbeschäftigung gemäß § 51 ausüben oder eine Telearbeit nach § 29a, eine Herabsetzung der regelmäßigen Wochendienstzeit zur Betreuung eines Kindes nach § 44, eine Pflegeteilzeit nach § 47, einen Frühkarenzurlaub nach § 107 oder eine Pflegefreistellung nach § 113 oder eine Freistellung zur Begleitung eines Kindes bei Rehabilitationsaufenthalt gemäß § 113b beantragen oder in Anspruch nehmen, dürfen deswegen durch die Vertreterin oder den Vertreter des Dienstgebers nicht benachteiligt werden.
 (2) Gemeindebedienstete, die die in Abs. 1 aufgezählten Rechte geltend machen, dürfen als Reaktion darauf nicht benachteiligt werden. Dasselbe gilt für das Recht auf Zurverfügungstellung von Informationen zum Dienstverhältnis nach § 12 Abs. 2.
+
+## § 113b
+<!-- {"label":"§ 113b","id":"LBG40026648","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
+
+**§ 113b**
+**Freistellung zur Begleitung eines Kindes bei Rehabilitationsaufenthalt**
+(1) Gemeindebedienstete, deren eigenes Kind, Stief-, Wahl- oder Pflegekind oder leibliches Kind des anderen Ehegatten, eingetragenen Partners oder Lebensgefährten, welches das 14. Lebensjahr noch nicht vollendet hat und dem vom zuständigen Träger der Sozialversicherung oder vom Land im Rahmen der Behindertenhilfe ein stationärer Aufenthalt im Rahmen einer Rehabilitationseinrichtung bewilligt wurde, haben für die Dauer von höchstens vier Wochen pro Kalenderjahr zum Zweck der notwendigen Begleitung des Kindes Anspruch auf Dienstfreistellung unter Entfall der Bezüge.
+(2) Gemeindebedienstete, die eine Freistellung gemäß Abs. 1 in Anspruch nehmen wollen, haben die Bewilligung der Rehabilitation spätestens eine Woche nach deren Zugang dem Dienstgeber unter Bekanntgabe des Beginns und der Dauer der Rehabilitation vorzulegen.
+(3) Eine gleichzeitige Inanspruchnahme der Freistellung durch beide Elternteile ist nicht zulässig, es sei denn, dass die Teilnahme beider Elternteile therapeutisch notwendig ist und vom zuständigen Sozialversicherungsträger oder vom Land bewilligt wurde. Im Fall der gleichzeitigen Inanspruchnahme der Freistellung darf deren Dauer insgesamt höchstens vier Wochen betragen. Die Freistellung kann zwischen den Betreuungspersonen geteilt werden, wobei ein Teil mindestens eine Woche zu betragen hat.
+(4) Bei einem Nichtantritt der Rehabilitationsmaßnahme durch das Kind ist der Dienstgeber zu verständigen.
+(5) Die Inanspruchnahme einer Freistellung nach § 71 Abs. 7, § 113, § 133k Abs. 7 oder anderen Freistellungsmöglichkeiten wegen Dienstverhinderung in Kombination mit einer Freistellung gemäß Abs. 1 ist für diesen Anlassfall nicht zulässig.
+(6) Auf die Zeit der Dienstfreistellung zur Begleitung eines Kindes bei Rehabilitationsaufenthalt gemäß Abs. 1 Z 3 ist § 109 Abs. 2 anzuwenden.
 
 ## § 114
 <!-- {"label":"§ 114","id":"LBG40020497","since":"2018-12-20","amended_by":"LGBl. Nr. 74/2018"} -->
@@ -1788,11 +1801,12 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 - 2. einer Herabsetzung der regelmäßigen Wochendienstzeit zur Betreuung eines Kindes nach § 44,
 - 3. einer Pflegeteilzeit nach § 47,
 - 4. einer zulässigen Nebenbeschäftigung nach § 51,
-- 5. eines Frühkarenzurlaubes nach § 107 oder
-- 6. einer Pflegefreistellung nach § 113
+- 5. eines Frühkarenzurlaubes nach § 107,
+- 6. einer Pflegefreistellung nach § 113 oder
+- 7. einer Freistellung zur Begleitung eines Kindes bei Rehabilitationsaufenthalt nach § 113b
 gekündigt werden. Gleiches gilt für das Verlangen nach Zurverfügungstellung von Informationen zum Dienstverhältnis nach § 12 Abs. 2.
 (8) Werden Gemeindebedienstete im ersten Jahr des Dienstverhältnisses gekündigt und sind sie der Ansicht aufgrund eines in Abs. 7 genannten Umstandes gekündigt worden zu sein, können sie eine schriftliche Begründung der Kündigung verlangen.
-(9) Sind Gemeindebedienstete der Ansicht aufgrund eines in Abs. 7 Z 4 bis 6 genannten Umstandes oder des Verlangens nach Zurverfügungstellung von Informationen zum Dienstverhältnis nach § 12 Abs. 2 gekündigt worden zu sein, trägt der Dienstgeber die Beweislast dafür, dass die Kündigung aus anderen Gründen erfolgt ist.
+(9) Sind Gemeindebedienstete der Ansicht aufgrund eines in Abs. 7 Z 4 bis 7 genannten Umstandes oder des Verlangens nach Zurverfügungstellung von Informationen zum Dienstverhältnis nach § 12 Abs. 2 gekündigt worden zu sein, trägt der Dienstgeber die Beweislast dafür, dass die Kündigung aus anderen Gründen erfolgt ist.
 
 ## § 128
 <!-- {"label":"§ 128","id":"LBG40016487","since":"2015-01-01"} -->
@@ -1883,7 +1897,7 @@ haben, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses i
 - 2. die aliquoten Sonderzahlungen (ein Sechstel des Betrags nach Z 1) und
 - 3. die pauschalierten Nebengebühren und Vergütungen, die auch während eines Erholungsurlaubs gebührt hätten.
 Die Ersatzleistung gebührt in dem Ausmaß der Bemessungsbasis, das dem Verhältnis des aliquoten Urlaubsausmaßes unter Anrechnung bereits verbrauchten Erholungsurlaubs gemäß Abs. 1 zum vollen Urlaubsausmaß entspricht. Die Umrechnung des Urlaubsausmaßes von Arbeitstagen auf Werktage hat in der Weise zu erfolgen, dass elf Arbeitstagen zwölf Werktage entsprechen.
-(3) Eine Ersatzleistung gebührt nicht, wenn die Gemeindebediensteten ohne wichtigen Grund vorzeitig austreten.
+(3) Abweichend von Abs. 1 und 2 gebührt im Fall eines unberechtigten vorzeitigen Austritts keine Ersatzleistung für die fünfte und sechste Woche des Anspruchs auf Erholungsurlaub aus dem laufenden Urlaubsjahr.
 (4) Bei einem bereits erfolgten Verbrauch des Erholungsurlaubs über das aliquote Ausmaß hinaus sind die zu viel empfangenen Leistungen von den Gemeindebediensteten nicht rückzuerstatten, außer bei Beendigung des Dienstverhältnisses durch
 - 1. unberechtigten vorzeitigen Austritt oder
 - 2. verschuldete Entlassung.
@@ -1894,7 +1908,7 @@ Die Ersatzleistung gebührt in dem Ausmaß der Bemessungsbasis, das dem Verhält
 - 3. Kündigung durch die Gemeinde oder
 - 4. einvernehmliche Auflösung,
 ist der Berechnung der Ersatzleistung im Sinne des Abs. 2 jenes Beschäftigungsausmaß zugrunde zu legen, das in dem Kalenderjahr, in dem der Urlaubsanspruch entstanden ist, für die Gemeindebediensteten überwiegend maßgebend war.
-(7) Die Ersatzleistung nach den Abs. 1, 2, 5 und 6 gebührt den Erben, wenn das Dienstverhältnis durch Tod der Gemeindebediensteten endet.
+(7) Die Ersatzleistung nach den Abs. 1, 2, 3, 5 und 6 gebührt den Erben, wenn das Dienstverhältnis durch Tod der Gemeindebediensteten endet.
 (8) Eine vor der Kundmachung des Landesgesetzes LGBl. Nr. 32/2017 bemessene Urlaubsersatzleistung, bei der die Beträge nach Abs. 2 Z 2 und 3 nicht in die Bemessungsbasis eingerechnet wurden, ist nur auf Antrag neu zu bemessen.
 
 ## § 132
@@ -2952,38 +2966,38 @@ anzuwenden ist und deren privatrechtliches Dienstverhältnis zu einer Gemeinde, 
 **Verweise**
 (1) Soweit in diesem Gesetz auf andere Landesgesetze verwiesen wird und nicht ausdrücklich etwas anderes bestimmt wird, sind diese Landesgesetze in der jeweils geltenden Fassung anzuwenden.
 (2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung anzuwenden:
-- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022,
-- 2. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018,
+- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2024,
+- 2. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2023,
 - 3. Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2022,
 - 4. Arbeitsplatz-Sicherungsgesetz 1991 - APSG, BGBl. Nr. 683/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2021,
-- 5. Arbeitsvertragsrechts-Anpassungsgesetz - AVRAG, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2022,
-- 6. Behinderteneinstellungsgesetz (BEinstG), BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2021,
+- 5. Arbeitsvertragsrechts-Anpassungsgesetz - AVRAG, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023,
+- 6. Behinderteneinstellungsgesetz (BEinstG), BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 185/2022,
 - 7. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018,
-- 8. Gesetz über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung - BAK-G, BGBl. I Nr. 72/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2019,
-- 9. Bundespflegegeldgesetz - BPGG, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2022,
-- 10. Eingetragene Partnerschaft-Gesetz - EPG, BGBl. I Nr. 135/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2021 und der Kundmachung BGBl. I Nr. 161/2017,
-- 11. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2022,
-- 12. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2022,
-- 13. Gehaltsgesetz 1956 - GehG, BGBl. Nr. 54/1956, in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2022,
+- 8. Gesetz über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung - BAK-G, BGBl. I Nr. 72/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2023,
+- 9. Bundespflegegeldgesetz - BPGG, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2023,
+- 10. Eingetragene Partnerschaft-Gesetz - EPG, BGBl. I Nr. 135/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2021,
+- 11. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2023,
+- 12. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2023,
+- 13. Gehaltsgesetz 1956 - GehG, BGBl. Nr. 54/1956, in der Fassung des Bundesgesetzes BGBl. I Nr. 166/2023,
 - 14. Heeresentschädigungsgesetz - HEG, BGBl. I Nr. 162/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018,
 - 15. Heeresversorgungsgesetz - HVG, BGBl. Nr. 27/1964, in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015,
-- 16. Hochschulgesetz 2005, BGBl. I Nr. 30/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021,
-- 17. Kriegsopferversorgungsgesetz 1957 - KOVG 1957, BGBl. Nr. 152/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2021,
-- 18. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2022,
-- 19. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2022,
-- 20. Opferfürsorgegesetz, BGBl. Nr. 183/1947, in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2021,
-- 21. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022,
-- 22. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022,
-- 23. Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 242/2021,
-- 24. Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 243/2021,
-- 25. Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2019,
-- 26. Universitätsgesetz 2002 - UG, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2021,
+- 16. Hochschulgesetz 2005, BGBl. I Nr. 30/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2022,
+- 17. Kriegsopferversorgungsgesetz 1957 - KOVG 1957, BGBl. Nr. 152/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 215/2022,
+- 18. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2023,
+- 19. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023,
+- 20. Opferfürsorgegesetz, BGBl. Nr. 183/1947, in der Fassung des Bundesgesetzes BGBl. I Nr. 215/2022,
+- 21. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023,
+- 22. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023,
+- 23. Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2023,
+- 24. Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 182/2023,
+- 25. Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022,
+- 26. Universitätsgesetz 2002 - UG, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2023,
 - 27. Unvereinbarkeits- und Transparenz-Gesetz (Unv-Transparenz-G), BGBl. Nr. 330/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2021,
-- 28. Vertragsbedienstetengesetz 1948 - VBG, BGBl. Nr. 86/1948, in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2022,
+- 28. Vertragsbedienstetengesetz 1948 - VBG, BGBl. Nr. 86/1948, in der Fassung des Bundesgesetzes BGBl. I Nr. 166/2023,
 - 29. Volksgruppengesetz - VoGrG, BGBl. Nr. 396/1976, in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2013,
-- 30. Wehrgesetz 2001 - WG 2001, BGBl. I Nr. 146/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2019,
-- 31. Zivildienstgesetz 1986 - ZDG, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2021 und der Kundmachungen BGBl. I Nr. 169/2021 sowie BGBl. I Nr. 144/2022,
-- 32. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2020.
+- 30. Wehrgesetz 2001 - WG 2001, BGBl. I Nr. 146/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 207/2022,
+- 31. Zivildienstgesetz 1986 - ZDG, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 208/2022,
+- 32. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 205/2022.
 
 ## § 159
 <!-- {"label":"§ 159","id":"LBG40017474","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
@@ -3105,6 +3119,10 @@ zum Gegenstand haben.
 (26) § 157p Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 73/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 157p Abs. 2a.
 (27) § 157c Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 102/2023 tritt mit 1. November 2015 in Kraft.
 (28) § 160 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 16/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(29) In der Fassung des Gesetzes LGBl. Nr. 34/2024 treten in Kraft:
+- 1. das Inhaltsverzeichnis, §§ 57, 58 Abs. 1, § 68 Abs. 7, § 69 Abs. 4, §§ 133g, 133i Abs. 1, § 133j Abs. 1, das IVb. Hauptstück samt §§ 133s bis 133v, 150c Abs. 1, §§ 151, 151c Abs. 1a, § 157q mit 1. Jänner 2024,
+- 2. § 92 Abs. 3, § 113a Abs. 1, §§ 113b, 127 Abs. 7 und 9, § 131 Abs. 3 und 7, § 158 Abs. 2 mit dem auf die Kundmachung folgenden Tag,
+- 3. § 61 Abs. 1 mit dem auf die Kundmachung folgenden Monatsersten.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40018083","since":"2015-11-01"} -->

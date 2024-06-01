@@ -357,7 +357,7 @@ In den Verfahren gemäß den §§ 20a bis 20d sind alle Schriftsätze der Partei
 (5) Die §§ 4, 5, 11, 12, 13 und die Anlage 1 des LBDG 1997 sind nicht anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40024585","since":"2022-04-21","amended_by":"LGBl. Nr. 25/2022"} -->
+<!-- {"label":"§ 22","id":"LBG40026616","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 22**
 **Amtsenthebung**
@@ -370,7 +370,7 @@ In den Verfahren gemäß den §§ 20a bis 20d sind alle Schriftsätze der Partei
 - 1. es schriftlich darum ansucht, ohne dass ihm von der Landesregierung die Verwendung bei einer anderen Dienststelle mit Bescheid zugesagt wurde; dieses Ansuchen gilt als Erklärung des Austritts gemäß § 22 LBDG 1997,
 - 2. es seinen Austritt gemäß § 22 LBDG 1997 erklärt,
 - 3. eine rechtskräftige strafgerichtliche Verurteilung im Sinne des § 27 Abs. 1 des Strafgesetzbuches vorliegt,
-- 4. es auf seinen Antrag oder über seine Erklärung gemäß § 15a oder § 16 LBDG 1997 in den Ruhestand versetzt wird,
+- 4. es auf seinen Antrag oder über seine Erklärung gemäß § 15a LBDG 1997 in den Ruhestand versetzt wird,
 - 5. es die Voraussetzungen für den Übertritt in den Ruhestand (§ 14 Abs. 1 LBDG 1997) erfüllt,
 - 6. ein Disziplinarerkenntnis auf Entlassung lautet oder
 - 7. über das Mitglied durch drei aufeinanderfolgende Kalenderjahre die Feststellung getroffen worden ist, dass es den von ihm zu erwartenden Arbeitserfolg trotz Ermahnung nicht aufweist.
@@ -521,7 +521,7 @@ Die §§ 39 bis 43 LBDG 1997 sind auf die Mitglieder des Landesverwaltungsgerich
 (2) Gegen Entscheidungen des Disziplinargerichtes (§ 32 Abs. 2 Z 2) kann auch die Disziplinaranwältin oder der Disziplinaranwalt Revision an den Verwaltungsgerichtshof erheben.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40014694","since":"2014-01-01"} -->
+<!-- {"label":"§ 34","id":"LBG40026618","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 34**
 **Versetzung in den Ruhestand**
@@ -530,7 +530,6 @@ Die §§ 39 bis 43 LBDG 1997 sind auf die Mitglieder des Landesverwaltungsgerich
 (3) Mitglieder des Landesverwaltungsgerichtes, die wegen Dienstunfähigkeit in den Ruhestand versetzt worden sind, dürfen nur dann nach § 17 LBDG 1997 wieder in den Dienststand aufgenommen werden, wenn sie
 - 1. der Wiederaufnahme in den Dienststand zugestimmt haben oder
 - 2. gleichzeitig mit der Wiederaufnahme in den Dienststand neuerlich zu Landesverwaltungsrichterinnen oder Landesverwaltungsrichtern ernannt werden.
-(4) § 16a LBDG 1997 ist nicht anzuwenden.
 
 ## § 35
 <!-- {"label":"§ 35","id":"LBG40014695","since":"2014-01-01"} -->
@@ -554,13 +553,14 @@ Für die Mitglieder des Landesverwaltungsgerichtes sind folgende Verwendungsbeze
 (2) Die für den Unabhängigen Verwaltungssenat Burgenland zuständigen Personalvertretungsorgane nehmen - abweichend von § 23 des Burgenländischen Landes-Personalvertretungsgesetzes - die der Personalvertretung obliegenden Aufgaben hinsichtlich der Bediensteten des Landesverwaltungsgerichtes bis zum Ablauf der Zeit, für die sie gewählt wurden (§ 13 Abs. 1 des Burgenländischen LandesPersonalvertretungsgesetzes), wahr.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40020070","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
+<!-- {"label":"§ 37","id":"LBG40026619","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **3. Hauptstück**
 **Schlussbestimmungen**
 **§ 37**
 **Datenschutzbestimmungen**
 (1) Das Amt der Landesregierung und das Landesverwaltungsgericht dürfen von Bewerbern und Bewerberinnen für das Amt als Landesverwaltungsrichter und Landesverwaltungsrichterin Identifikationsdaten, Erreichbarkeitsdaten, Staatsbürgerschaftsdaten, Daten über Ausbildungen, berufliche Tätigkeiten sowie Gesundheitsdaten verarbeiten.
+(1a) Das Landesverwaltungsgericht darf die zur Ausübung seiner justiziellen Tätigkeit und zur Wahrnehmung der ihm sonst gesetzlich übertragenen Aufgaben erforderlichen personenbezogenen Daten Dritter verarbeiten.
 (2) Das Landesverwaltungsgericht darf ferner folgende personenbezogene Daten verarbeiten:
 - 1. von Mitgliedern des Landesverwaltungsgerichtes: Daten über Aufgaben und Funktionen im Landesverwaltungsgericht, über sonstige Tätigkeiten und Funktionen sowie über die Arbeitsleistung;
 - 2. von fachkundigen Laienrichtern und Laienrichterinnen: Identifikationsdaten, Erreichbarkeitsdaten, Staatsbürgerschaftsdaten, Daten über Aufgaben im Landesverwaltungsgericht, Daten über Ausbildungen, berufliche Tätigkeiten und Funktionen.
@@ -568,6 +568,7 @@ Für die Mitglieder des Landesverwaltungsgerichtes sind folgende Verwendungsbeze
 (4) Das Amt der Landesregierung, der Präsident oder die Präsidentin, die Vollversammlung und die Ausschüsse dürfen die personenbezogenen Daten nur verarbeiten, sofern sie für die Erfüllung ihrer gesetzlichen Aufgaben erforderlich sind.
 (5) Das Landesverwaltungsgericht hat die personenbezogenen Daten, sobald diese für die Erfüllung der gesetzlichen Aufgaben bzw. für die Zwecke des jeweiligen Verfahrens nicht mehr erforderlich sind, zu löschen.
 (6) Als Identifikationsdaten im Sinne des Abs. 1 sowie des Abs. 2 Z 2 gelten der Vor- und Familien- oder Nachname, das Geburtsdatum, allfällige akademische Grade, Standesbezeichnungen und Titel.
+(7) Über Beschwerden von Personen wegen behaupteter Verletzung ihrer Rechte nach der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG - Datenschutz - Grundverordnung, ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021 S. 35, durch das Landesverwaltungsgericht in Ausübung seiner gerichtlichen Zuständigkeiten (Art. 130 Abs. 2a des Bundes-Verfassungsgesetzes - B-VG, BGBl. Nr. 1/1930, in der Fassung BGBl. I Nr. 5/2024) entscheidet das Landesverwaltungsgericht durch Senat. § 85 Abs. 3 bis 5 erster Satz Gerichtsorganisationsgesetz - GOG, RGBl. Nr. 217/1896, in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2023, gilt sinngemäß.
 
 ## § 38
 <!-- {"label":"§ 38","id":"LBG40014698","since":"2014-01-01"} -->
@@ -578,7 +579,7 @@ Für die Mitglieder des Landesverwaltungsgerichtes sind folgende Verwendungsbeze
 (2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der in § 197 Abs. 3 LBDG 1997 zitierten Fassung anzuwenden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40025439","since":"2023-03-10","amended_by":"LGBl. Nr. 17/2023"} -->
+<!-- {"label":"§ 39","id":"LBG40026620","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 39**
 **Inkrafttreten, Außerkrafttreten**
@@ -606,3 +607,6 @@ Für die Mitglieder des Landesverwaltungsgerichtes sind folgende Verwendungsbeze
 (16) § 6 Abs. 1 und 6a, § 17 Abs. 4a und 7, § 19 Abs. 2a, § 22 Abs. 3 und § 33 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 25/2022 treten mit dem der Kundmachung folgenden Tag in Kraft. § 7 Abs. 6 und 7, in der Fassung des Gesetzes LGBl. Nr. 25/2022 treten mit 1. Jänner 2022 in Kraft.
 (17) § 24 Abs. 4, 7, 8 und 9 in der Fassung des Gesetzes LGBl. Nr. 84/2022 treten mit 1. Jänner 2022 in Kraft.
 (18) § 24 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 17/2023 tritt mit 1. Jänner 2023 in Kraft.
+(19) In der Fassung des Gesetzes LGBl. Nr. 34/2024 treten in Kraft:
+- 1. § 24 Abs. 4 mit 1. Jänner 2024,
+- 2. § 22 Abs. 2 Z 4, § 37 Abs. 1a und 7 mit dem der Kundmachung folgenden Tag; gleichzeitig entfällt § 34 Abs. 4.

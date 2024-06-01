@@ -126,12 +126,14 @@ Die Objektivierungskommission kann bei Bedarf Sachverständige oder Auskunftsper
 (2) Nach der Entscheidung über die Besetzung der Planstelle hat die Landesregierung alle Bewerberinnen und Bewerber, die nicht berücksichtigt worden sind, formlos zu verständigen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40025482","since":"2023-03-10","amended_by":"LGBl. Nr. 19/2023"} -->
+<!-- {"label":"§ 12","id":"LBG40026658","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 12**
-(1) Der Bestellung der Landesamtsdirektorin oder des Landesamtsdirektors, ihrer oder seiner Stellvertreterin oder ihres oder seines Stellvertreters, der Bestellung der Gruppenvorständinnen oder -vorstände, Abteilungsvorständinnen oder -vorstände des Amtes der Landesregierung, Bezirkshauptfrauen oder -männer sowie Leiterinnen oder Leiter der dem Amt der Landesregierung sonst nachgeordneten Dienststellen und Anstalten des Landes hat eine öffentliche Ausschreibung voranzugehen. § 2 gilt sinngemäß.
+(1) Der Bestellung der Landesamtsdirektorin oder des Landesamtsdirektors, ihrer oder seiner Stellvertreterin oder ihres oder seines Stellvertreters, der Bestellung der Gruppenvorständinnen oder -vorstände, Abteilungsvorständinnen oder -vorstände des Amtes der Landesregierung, Bezirkshauptfrauen oder -männer sowie Leiterinnen oder Leiter der dem Amt der Landesregierung sonst nachgeordneten Dienststellen und Anstalten des Landes hat eine öffentliche Ausschreibung, sofern Abs. 4 nichts anderes bestimmt, voranzugehen. § 2 gilt sinngemäß.
 (2) Ein geeignetes Management- und Personalberatungsunternehmen hat die Eignung der vorhandenen Bewerberinnen und Bewerber zu prüfen und auf Grund dieser Prüfung eine Empfehlung an die Landesregierung abzugeben.
 (3) Die Abs. 1 und 2 sind auch auf die Bestellung von in den Landesdienst neu aufzunehmende Funktionsträgerinnen und Funktionsträgern anzuwenden.
+(4) Die Landesamtsdirektorin oder der Landesamtsdirektor, ihre oder seine Stellvertreterin oder ihre oder sein Stellvertreter, sind für die Dauer der Funktionsperiode der Landesregierung zu bestellen. Im Falle einer Weiterbestellung ist keine öffentliche Ausschreibung erforderlich.
+(5) Bis zu einer allfälligen Neubestellung einer Nachfolgerin oder eines Nachfolgers hat die Landesamtsdirektorin oder der Landesamtsdirektor bzw. ihre oder seine Stellvertreterin oder ihre oder sein Stellvertreter ihre oder seine Funktion weiter auszuüben.
 
 ## § 13
 <!-- {"label":"§ 13","id":"LBG40025483","since":"2023-03-10","amended_by":"LGBl. Nr. 19/2023"} -->
@@ -167,7 +169,7 @@ Der Beurteilung des Erfolges in der Verwendung in einer Leitungsfunktion sind je
 Die Landesregierung hat dem Landtag jährlich über die auf Grund dieses Gesetzes unter Befassung der Objektivierungskommission getätigten Erstaufnahmen, über Erstaufnahmen gemäß § 1 Abs. 2 Z 2 und über Bestellungen gemäß § 12 und Abberufungen gemäß § 13b Abs. 2 zu berichten. Insbesondere sind in diesem Bericht, im Fall der Abweichung von der durch die Objektivierungskommission vorgenommenen Reihung (§ 8), oder im Falle der Abweichung von dem von der Objektivierungskommission erstatteten Gutachten (§ 13a Abs. 2) die hiefür maßgebenden Gründe anzuführen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40025487","since":"2023-03-10","amended_by":"LGBl. Nr. 19/2023"} -->
+<!-- {"label":"§ 15","id":"LBG40026659","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 15**
 (1) § 1 Abs. 1 und Abs. 2 Z 2, 3 und 4, § 2 Abs. 1 Z 2 und 3, Abs. 2 und Abs. 3, § 3 Abs. 1 Z 3 und 4 und Abs. 2, § 4 Abs. 1, 2, 3 und 7a, § 5 Abs. 1, § 7 Abs. 1, 4, 5 und 6, § 8 Abs. 1, § 9 Abs. 1, 3 und 5, § 10 Abs. 1, §§ 11 und 12 Abs. 1 und 3 und §§ 13, 13a, 13b und 14 in der Fassung des Gesetzes LGBl. Nr. 28/2008 treten mit 1. März 2008 in Kraft.
@@ -175,6 +177,7 @@ Die Landesregierung hat dem Landtag jährlich über die auf Grund dieses Gesetze
 (3) § 9 Abs. 1 in der Fassung der Z 1 des Gesetzes LGBl. Nr. 25/2020, tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft. § 9 Abs. 1 in der Fassung der Z 2 des Gesetzes LGBl. Nr. 25/2020 tritt mit 1. Jänner 2021 in Kraft.
 (4) § 9 Abs. 1 in der Fassung der Z 1 des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft. § 9 Abs. 1 in der Fassung der Z 2 des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2022 in Kraft.
 (5) § 1 Abs. 1 und 2, § 3 Abs. 1, § 4 Abs. 3, § 7 Abs. 3, § 8 Abs. 3, § 9 Abs. 2 und 3, § 10 Abs. 2, § 12 Abs. 1 und 3, §§ 13 bis 13b und § 14 in der Fassung des Gesetzes LGBl. Nr. 19/2023 treten mit dem auf die Kundmachung folgenden Tag in Kraft. Die im Zeitpunkt des Inkrafttretens des Gesetzes LGBl. Nr. 19/2023 befristet bestehende Verwendungen in Leitungsfunktionen sind ab diesem Zeitpunkt als unbefristete Bestellungen rechtswirksam.
+(6) § 12 Abs. 1, 4 und 5 in der Fassung des Gesetzes LGBl. Nr. 34/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40007967","since":"1997-10-01","amended_by":"LGBl. Nr. 57/1997"} -->

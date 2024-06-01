@@ -145,12 +145,12 @@ Wird eine Bedienstete oder ein Bediensteter aus einem Dienstverhältnis zum Land
 - 2. Bedienstete, die gemäß § 1 des Burgenländischen Personalzuweisungsgesetz-Krankenanstalten - Bgld. PG-K, LGBl. Nr. 1/1993, der Burgenländischen Krankenanstalten-Gesellschaft m.b.H. (KRAGES) zur Dienstleistung zugewiesen sind.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40021757","since":"2020-01-01"} -->
+<!-- {"label":"§ 10","id":"LBG40026570","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 10**
 **Berechnung der Dauer des Dienstverhältnisses für Rechte (Dienstzeit)**
 (1) Der für alle von der Dauer des Dienstverhältnisses abhängigen Rechte entscheidende Zeitraum beginnt mit dem Tag der Aufnahme in das Dienstverhältnis zum Land und endet mit dem Ausscheiden aus dem Dienstverhältnis (Dienstzeit).
-(2) Die Zeit einer Karenz nach dem Bgld. MVKG während des Dienstverhältnisses oder einer gänzlichen Familienhospizfreistellung (§ 70 Abs. 1 Z 3) bleibt für Rechte, die sich nach der Dauer der Dienstzeit richten, wirksam.
+(2) Die Zeit einer Karenz nach dem Bgld. MVKG während des Dienstverhältnisses, einer Freistellung zur Begleitung eines Kindes bei Rehabilitationsaufenthalt (§ 69a) oder einer gänzlichen Familienhospizfreistellung (§ 70 Abs. 1 Z 3) bleibt für Rechte, die sich nach der Dauer der Dienstzeit richten, wirksam.
 (3) Die Zeit des Karenzurlaubes nach § 74 Abs. 4 Z 1, §§ 76 und 77 wird mit dem Tag des Wiederantritts des Dienstes zur Hälfte für alle von der Dauer des Dienstverhältnisses abhängigen Rechte wirksam.
 (4) Die Zeit folgender Karenzurlaube ist im nachstehenden zeitlichen Höchstausmaß für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen:
 - 1. Karenzurlaube, die kraft Gesetzes eintreten, die gesamte Dauer,
@@ -739,7 +739,7 @@ Sicherheitsvertrauenspersonen und Bedienstete, die als Präventivfachkräfte ode
 Die Einführung und Verwendung von Kontrollmaßnahmen und technischen Systemen, welche die Menschenwürde berühren, ist unzulässig.
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40021805","since":"2020-01-01"} -->
+<!-- {"label":"§ 58","id":"LBG40026571","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **6. Abschnitt**
 **Recht auf Erholungsurlaub**
@@ -749,7 +749,7 @@ Die Einführung und Verwendung von Kontrollmaßnahmen und technischen Systemen, 
 (2) In jedem Kalenderjahr gebührt ein Erholungsurlaub im Ausmaß von 25 Arbeitstagen (30 Werktagen), dieses erhöht sich ab dem Kalenderjahr, in dem der 43. Geburtstag liegt, auf 30 Arbeitstage (36 Werktage).
 (3) In dem Kalenderjahr, in dem das Dienstverhältnis begründet wurde, beträgt das Urlaubsausmaß für jeden begonnenen Monat des Dienstverhältnisses ein Zwölftel des jährlichen Ausmaßes. Ergeben sich bei der Ermittlung des Urlaubsausmaßes Teile von Tagen, so sind sie auf ganze Tage aufzurunden.
 (4) Fallen in ein Kalenderjahr Zeiten
-- 1. eines Karenzurlaubes, einer gänzlichen Außerdienststellung gemäß § 66 Abs. 3 und 4 (wegen Ausübung des Mandates im Nationalrat, Bundesrat oder Landtag) oder § 68 (Übernahme einer bestimmten öffentlichen Funktion) oder der gänzlichen Dienstfreistellung § 70 Abs. 1 Z 3 (Familienhospiz) oder gemäß § 72 Abs. 1 (Sabbatical),
+- 1. eines Karenzurlaubes, einer gänzlichen Außerdienststellung gemäß § 66 Abs. 3 und 4 (wegen Ausübung des Mandates im Nationalrat, Bundesrat oder Landtag) oder § 68 (Übernahme einer bestimmten öffentlichen Funktion) oder der gänzlichen Dienstfreistellung nach § 70 Abs. 1 Z 3 (Familienhospiz) oder nach § 69a (Rehabilitationsfreistellung) oder gemäß § 72 Abs. 1 (Sabbatical),
 - 2. einer Karenz nach dem Bgld. MVKG oder
 - 3. einer ungerechtfertigten Abwesenheit vom Dienst,
 so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in dem Ausmaß, das dem um die Dauer dieser Zeiten verkürzten Kalenderjahr entspricht. In den Fällen der Z 1 tritt die Aliquotierung bereits ab dem Zeitpunkt der jeweiligen Verfügung und im Fall der Z 2 ab Antritt ein.
@@ -876,6 +876,17 @@ ist, ist für die Dauer dieser Funktion außer Dienst zu stellen.
 (7) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige Vereinbarung mit dem Dienstgeber angetreten werden.
 (8) Die Dauer einer Urlaubsunterbrechung gemäß § 63 Abs. 5 ist auf das Ausmaß nach den Abs. 3 und 4 anzurechnen.
 (9) Im Fall der notwendigen Pflege ihres oder seines erkrankten Kindes (Wahl- oder Pflegekindes) hat auch jene Bedienstete oder jener Bediensteter Anspruch auf Pflegefreistellung nach Abs. 4 und 7, die oder der nicht mit ihrem oder seinem erkrankten Kind (Wahl- oder Pflegekind) im gemeinsamen Haushalt lebt.
+
+## § 69a
+<!-- {"label":"§ 69a","id":"LBG40026584","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
+
+**§ 69a**
+**Freistellung zur Begleitung eines Kindes bei Rehabilitationsaufenthalt**
+(1) Die oder der Bedienstete, deren bzw. dessen eigenes Kind, Stief-, Wahl- oder Pflegekind oder leibliches Kind des anderen Ehegatten, eingetragenen Partners oder Lebensgefährten, welches das 14. Lebensjahr noch nicht vollendet hat und dem vom zuständigen Träger der Sozialversicherung oder vom Land im Rahmen der Behindertenhilfe ein stationärer Aufenthalt im Rahmen einer Rehabilitationseinrichtung bewilligt wurde, hat für die Dauer von höchstens vier Wochen pro Kalenderjahr zum Zweck der notwendigen Begleitung des Kindes Anspruch auf Dienstfreistellung unter Entfall der Bezüge.
+(2) Bedienstete, die eine Freistellung gemäß Abs. 1 in Anspruch nehmen wollen, haben die Bewilligung der Rehabilitation spätestens eine Woche nach deren Zugang dem Dienstgeber unter Bekanntgabe des Beginns und der Dauer der Rehabilitation vorzulegen.
+(3) Eine gleichzeitige Inanspruchnahme der Freistellung durch beide Elternteile ist nicht zulässig, es sei denn, dass die Teilnahme beider Elternteile therapeutisch notwendig ist und vom zuständigen Sozialversicherungsträger oder vom Land bewilligt wurde. Im Fall der gleichzeitigen Inanspruchnahme der Freistellung darf deren Dauer insgesamt höchstens vier Wochen betragen. Die Freistellung kann zwischen den Betreuungspersonen geteilt werden, wobei ein Teil mindestens eine Woche zu betragen hat.
+(4) Bei einem Nichtantritt der Rehabilitationsmaßnahme durch das Kind ist der Dienstgeber zu verständigen.
+(5) Die Inanspruchnahme einer Freistellung nach §§ 69 und 88 Abs. 7 oder anderen Freistellungsmöglichkeiten wegen Dienstverhinderung in Kombination mit einer Freistellung gemäß Abs. 1 ist für diesen Anlassfall nicht zulässig.
 
 ## § 70
 <!-- {"label":"§ 70","id":"LBG40021817","since":"2020-01-01"} -->
@@ -1009,15 +1020,15 @@ Der gemeinsame Haushalt nach Z 1 besteht weiter, wenn sich das Kind mit erheblic
 betraut zu werden. Bei der Zuweisung eines Arbeitsplatzes einer anderen Dienststelle ist nach Möglichkeit auf Wünsche der oder des Bediensteten Bedacht zu nehmen, die sich auf die örtliche Lage des Arbeitsplatzes beziehen.
 
 ## § 78a
-<!-- {"label":"§ 78a","id":"LBG40025607","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+<!-- {"label":"§ 78a","id":"LBG40026572","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 78a**
 **Sonstige Rechte**
-(1) Die oder der Bedienstete, die oder der eine zulässige Nebenbeschäftigung gemäß § 22 ausübt oder eine Telearbeit nach § 33, eine Herabsetzung der regelmäßigen Wochendienstzeit zur Betreuung eines Kindes nach § 49, eine Pflegeteilzeit nach § 52, einen Frühkarenzurlaub nach § 75 oder eine Pflegefreistellung nach § 69 beantragt oder in Anspruch nimmt, darf deswegen durch die Vertreterin oder den Vertreter des Dienstgebers nicht benachteiligt werden.
+(1) Die oder der Bedienstete, die oder der eine zulässige Nebenbeschäftigung gemäß § 22 ausübt oder eine Telearbeit nach § 33, eine Herabsetzung der regelmäßigen Wochendienstzeit zur Betreuung eines Kindes nach § 49, eine Pflegeteilzeit nach § 52, einen Frühkarenzurlaub nach § 75 oder eine Pflegefreistellung nach § 69 oder eine Freistellung zur Begleitung eines Kindes bei Rehabilitationsaufenthalt gemäß § 69a beantragt oder in Anspruch nimmt, darf deswegen durch die Vertreterin oder den Vertreter des Dienstgebers nicht benachteiligt werden.
 (2) Die oder der Bedienstete, die oder der eines der in Abs. 1 aufgezählten Rechte geltend macht, darf als Reaktion darauf nicht benachteiligt werden. Dasselbe gilt für das Recht auf Zurverfügungstellung von Informationen zum Dienstverhältnis nach § 6 Abs. 2, 7 und 8.
 
 ## § 79
-<!-- {"label":"§ 79","id":"LBG40021826","since":"2020-01-01"} -->
+<!-- {"label":"§ 79","id":"LBG40026573","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **9. Abschnitt**
 **Recht auf Besoldung**
@@ -1027,7 +1038,7 @@ betraut zu werden. Bei der Zuweisung eines Arbeitsplatzes einer anderen Dienstst
 (2) Das Monatsgehalt der oder des Bediensteten beginnt jeweils in der ersten Gehaltsstufe des Gehaltsbandes der Modellstelle, der ihr oder sein Arbeitsplatz zugeordnet ist. Die Abgeltung des Erfahrungsanstieges erfolgt dadurch, dass die oder der Bedienstete in die nächsthöhere Gehaltsstufe des Gehaltsbandes vorrückt, wenn sie oder er die für das Erreichen der vorgesehenen Dauer in der aktuellen Gehaltsstufe (Verweildauer) vollendet hat. Die Vorrückung wird mit dem der Vollendung der Verweildauer folgenden Monatsersten wirksam.
 (3) Die Verweildauer gemäß Abs. 2 beträgt in den Gehaltsstufen 1 bis 5 jeweils zwei Jahre, in den Gehaltsstufen 6 und 7 jeweils drei Jahre, in der Gehaltsstufe 8 vier Jahre und in den Gehaltsstufen 9 bis 10 jeweils fünf Jahre.
 (4) Zeiten einer einschlägigen Berufstätigkeit sind für den Erfahrungsanstieg im tatsächlichen Ausmaß anrechenbar. Eine Berufstätigkeit ist einschlägig, wenn durch sie fachliche Kenntnisse und Erfahrungen erworben wurden, wodurch bereits mit Aufnahme der Tätigkeit des betreffenden Arbeitsplatzes eine fachlich höhere Qualität des Arbeitserfolges zu erwarten ist, als ohne diese zusätzlichen Zeiten der Vortätigkeit.
-(5) Die oder der Bedienstete ist mit Zusammenhang mit der Aufnahme bzw. der Zuweisung eines Arbeitsplatzes einer anderen Modellstelle nachweislich über die Möglichkeit der Berücksichtigung einer einschlägigen Berufstätigkeit bei der Anrechnung für den Erfahrungsanstieg gemäß Abs. 4 zu belehren. Teilt die oder der Bedienstete innerhalb von drei Monaten nach dieser Belehrung eine einschlägige Berufstätigkeit nicht mit, ist eine spätere Berücksichtigung unzulässig. Die oder der Bedienstete hat die einschlägige Berufstätigkeit und deren Zeiten (zB durch Dienstzeugnisse und Arbeitsplatzbeschreibungen) innerhalb eines Jahres nach der Belehrung nachzuweisen. Gelingt der Nachweis innerhalb dieser Frist nicht, ist eine Berücksichtigung unzulässig.
+(5) Die oder der Bedienstete ist im Zusammenhang mit der Aufnahme bzw. der Zuweisung eines Arbeitsplatzes der ersten Modellstelle nachweislich über die Möglichkeit der Berücksichtigung einer einschlägigen Berufstätigkeit bei der Anrechnung für den Erfahrungsanstieg gemäß Abs. 4 zu belehren. Teilt die oder der Bedienstete innerhalb von drei Monaten nach dieser Belehrung eine einschlägige Berufstätigkeit nicht mit, ist eine spätere Berücksichtigung unzulässig. Die oder der Bedienstete hat die einschlägige Berufstätigkeit und deren Zeiten (zB durch Dienstzeugnisse und Arbeitsplatzbeschreibungen) innerhalb eines Jahres nach der Belehrung nachzuweisen. Gelingt der Nachweis innerhalb dieser Frist nicht, ist eine Berücksichtigung unzulässig.
 (6) Soweit es zur Gewinnung einer besonders qualifizierten und erfahrenen Person (zB bei Vorliegen von Zusatzausbildungen oder -qualifikationen, die für die Aufgabenerfüllung besonders wertvoll sind) in Mangelberufen für eine bestimmte Modellstelle notwendig ist, kann die oder der Betreffende anlässlich der Aufnahme in das Dienstverhältnis in einer höheren Gehaltstufe des Gehaltsbandes der Modellstelle, der ihr oder sein Arbeitsplatz zugeordnet ist, eingereiht werden, als jene Gehaltsstufe, die sich bei Anwendung von Abs. 2 bis 4 ergibt.
 (7) Wird im Zuge einer Verwendungsänderung der oder dem Bediensteten ein gleichwertiger Arbeitsplatz (Umreihung) zugewiesen, ist die oder der Bedienstete in jene Gehaltsstufe des Gehaltsbandes der neuen Modellstelle einzustufen, die betragsmäßig der zu diesem Zeitpunkt gebührenden Gehaltstufe der bisherigen Verwendung entspricht oder, wenn betragsmäßig eine entsprechende Gehaltsstufe nicht besteht, im geringsten Ausmaß überschreitet. Eine Einstufung kann jedoch maximal in die letzte Gehaltsstufe des Gehaltsbandes der neuen Modellstelle erfolgen.
 (8) Im Falle einer Höherreihung (Verwendungsänderung durch Zuweisung eines höherwertigen Arbeitsplatzes) ist die oder der Bedienstete in jene Gehaltsstufe des Gehaltsbandes der neuen Modellstelle einzustufen, die betragsmäßig in den Gehaltsbändern 1 bis 5 um 1,5%, ab den Gehaltsbändern 6 um 3% und bei Zuordnung eines Arbeitsplatzes der Berufsfamilie „Führung“ oder der Berufsfamilie „Führung-Gesundheit“ im Gehaltsschema B1 sowie bei der Zuordnung eines Arbeitsplatzes der Berufsfamilie „Ärztinnen bzw. Ärzte“ in die Modellfunktionen „Erste Führungsebene Ärztinnen bzw. Ärzte“ und „Ärztliche Leitung“, bei der Berufsfamilie „Pflege“ in die Modellfunktion „Mittleres und Basales Pflegemanagement“ und bei der Berufsfamilie „Medizinisch-Technischer Dienst/Hebammen“ in die Modellfunktion „Leitung Gehobener Medizinisch-Technischer Dienst/Leitung Hebammen“ im Gehaltsschema B2 um 5%, über der zu diesem Zeitpunkt gebührenden Gehaltstufe der bisherigen Verwendung entspricht, oder, wenn betragsmäßig eine entsprechende Gehaltsstufe nicht besteht, im geringsten Ausmaß diese Prozentsätze überschreitet. Eine Einstufung kann jedoch maximal in die letzte Gehaltsstufe des Gehaltsbandes der neuen Modellstelle erfolgen.
@@ -1046,11 +1057,11 @@ betraut zu werden. Bei der Zuweisung eines Arbeitsplatzes einer anderen Dienstst
 Außer dem Monatsbezug gebührt der oder dem Bediensteten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50% des Monatsbezuges, die ihr oder ihm für den Monat der Auszahlung zustehen. Steht die oder der Bedienstete während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuss des vollen Monatsgehalts (zB wegen Karenzurlaub, wegen Beschäftigung nicht im vollen Beschäftigungsausmaß), so gebührt ihr oder ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt beim Ausscheiden aus dem Dienstverhältnis jedenfalls der Monat des Ausscheidens.
 
 ## § 81
-<!-- {"label":"§ 81","id":"LBG40021828","since":"2020-01-01"} -->
+<!-- {"label":"§ 81","id":"LBG40026574","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 81**
 **Kinderzulage**
-(1) Eine Kinderzulage von 14,50 Euro monatlich gebührt - soweit im Abs. 3 nicht anderes bestimmt ist - für jedes der folgenden Kinder, für das Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967 bzw. eine gleichartige ausländische Beihilfe bezogen wird:
+(1) Eine Kinderzulage von 15,60 Euro monatlich gebührt - soweit im Abs. 3 nicht anderes bestimmt ist - für jedes der folgenden Kinder, für das Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967 bzw. eine gleichartige ausländische Beihilfe bezogen wird:
 - 1. eheliche Kinder,
 - 2. legitimierte Kinder,
 - 3. Wahlkinder,
@@ -1115,7 +1126,7 @@ Die Kinderzulage gebührt in ungekürzter Höhe.
 (5) Abs. 4 ist nicht anzuwenden, wenn die oder der Bedienstete unmittelbar nach Beendigung des vertraglichen Dienstverhältnisses in ein öffentlich-rechtliches Dienstverhältnis aufgenommen wird. In diesem Fall ist das Sabbatical nach den für Beamtinnen und Beamte geltenden Bestimmungen weiterzuführen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"LBG40023810","since":"2020-01-01","amended_by":"LGBl. Nr. 53/2021"} -->
+<!-- {"label":"§ 87","id":"LBG40026575","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 87**
 **Anfall und Ende des Anspruchs auf Bezüge, Entfall der Bezüge**
@@ -1132,9 +1143,10 @@ Die Kinderzulage gebührt in ungekürzter Höhe.
 - 3. der Dienstfreistellung zur Gänze gemäß § 70 Abs. 1 Z 3 (Familienhospiz),
 - 4. der eigenmächtigen Abwesenheit vom Dienst, ohne einen ausreichenden Entschuldigungsgrund nachzuweisen, für die Gesamtdauer der ungerechtfertigten Abwesenheit,
 - 5. des Vollzugs einer wegen einer strafbaren Handlung verhängten Freiheitsstrafe oder der zugleich mit einer solchen Freiheitsstrafe angeordneten, mit Freiheitsentziehung verbundenen Maßnahme,
-- 6. eines Tätigkeitsverbots gemäß § 220b des Strafgesetzbuches.
+- 6. eines Tätigkeitsverbots gemäß § 220b des Strafgesetzbuches,
+- 7. der Freistellung zur Begleitung eines Kindes bei Rehabilitationsaufenthalt gemäß § 69a.
 (7) In den Fällen des Abs. 6 entfallen vom ersten Tag des Eintritts des betreffenden Ereignisses bis zum Tag des Wiederantrittes des Dienstes die Bezüge.
-(8) Ist jedoch im Fall des Abs. 6 Z 1 bis 3 die oder der Bedienstete nach Beendigung des Karenzurlaubes, der Karenz, der Außerdienststellung oder Dienstfreistellung am Dienstantritt wegen Krankheit, Unfall oder anderer wichtiger ihre oder seine Person betreffende Gründe, an denen sie oder ihn kein Verschulden trifft, verhindert, tritt an die Stelle des Tages des Wiederantritts des Dienstes der auf das Ende des Karenzurlaubes, der Außerdienststellung oder Dienstfreistellung folgende Arbeitstag.
+(8) Ist jedoch im Fall des Abs. 6 Z 1 bis 3 und Z 7 die oder der Bedienstete nach Beendigung des Karenzurlaubes, der Karenz, der Außerdienststellung, Dienstfreistellung oder Rehabilitationsfreistellung am Dienstantritt wegen Krankheit, Unfall oder anderer wichtiger ihre oder seine Person betreffende Gründe, an denen sie oder ihn kein Verschulden trifft, verhindert, tritt an die Stelle des Tages des Wiederantritts des Dienstes der auf das Ende des Karenzurlaubes, der Außerdienststellung, Dienstfreistellung oder Rehabilitationsfreistellung folgende Arbeitstag.
 
 ## § 88
 <!-- {"label":"§ 88","id":"LBG40021835","since":"2020-01-01"} -->
@@ -1450,7 +1462,7 @@ die §§ 19 und 19a des Bgld. L-GBG sinngemäß.
 (3) Haben Dienstverhinderungen wegen Unfall oder Krankheit oder aus den Gründen des § 88 Abs. 7 ein Jahr gedauert, so endet das Dienstverhältnis mit Ablauf dieser Frist, es sei denn, dass vorher seine Fortsetzung vereinbart wurde. Bei der Berechnung der einjährigen Frist gilt eine Dienstverhinderung, die innerhalb von sechs Monaten nach Wiederantritt des Dienstes eintritt, als Fortsetzung der früheren Dienstverhinderung. Der Dienstgeber hat die Bedienstete oder den Bediensteten spätestens drei Monate vor Ablauf der Frist nachweislich vom bevorstehenden Ende des Dienstverhältnisses zu verständigen. Erfolgt die nachweisliche Verständigung später, endet das Dienstverhältnis drei Monate nach dieser Verständigung, sofern die oder der Bedienstete bis dahin den Dienst nicht wieder angetreten hat und vor Ablauf dieser Frist auch keine Verlängerung des Dienstverhältnisses vereinbart worden ist. Die Verständigung gilt auch dann als nachweislich erfolgt, wenn sie auf eine Weise zugestellt oder hinterlegt wurde, die den Vorschriften des Zustellgesetzes über die Zustellung zu eigenen Handen oder über eine nachfolgende Hinterlegung entspricht. Abgabestelle ist jedenfalls auch eine von der oder dem Bediensteten dem Dienstgeber bekanntgegebene Wohnadresse.
 
 ## § 107
-<!-- {"label":"§ 107","id":"LBG40025623","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+<!-- {"label":"§ 107","id":"LBG40026576","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 107**
 **Kündigung**
@@ -1477,11 +1489,12 @@ die §§ 19 und 19a des Bgld. L-GBG sinngemäß.
 - 2. einer Herabsetzung der regelmäßigen Wochendienstzeit zur Betreuung eines Kindes nach § 49,
 - 3. einer Pflegeteilzeit nach § 52,
 - 4. einer zulässigen Nebenbeschäftigung nach § 22,
-- 5. eines Frühkarenzurlaubes nach § 75 oder
-- 6. einer Pflegefreistellung nach § 69
+- 5. eines Frühkarenzurlaubes nach § 75,
+- 6. einer Pflegefreistellung nach § 69 oder
+- 7. einer Freistellung zur Begleitung eines Kindes bei Rehabilitationsaufenthalt gemäß § 69a
 gekündigt werden. Gleiches gilt für das Verlangen nach Zurverfügungstellung von Informationen zum Dienstverhältnis nach § 6 Abs. 2, 7 und 8.
 (9) Wird die oder der Bedienstete im ersten Jahr des Dienstverhältnisses gekündigt und ist sie oder er der Ansicht aufgrund eines in Abs. 8 genannten Umstandes gekündigt worden zu sein, kann sie oder er eine schriftliche Begründung der Kündigung verlangen.
-(10) Ist die oder der Bedienstete der Ansicht aufgrund eines in Abs. 8 Z 4 bis 6 genannten Umstandes oder des Verlangens nach Zurverfügungstellung von Informationen zum Dienstverhältnis nach § 6 Abs. 2 oder 8 gekündigt worden zu sein, trägt der Dienstgeber die Beweislast dafür, dass die Kündigung aus anderen Gründen erfolgt ist.
+(10) Ist die oder der Bedienstete der Ansicht aufgrund eines in Abs. 8 Z 4 bis 7 genannten Umstandes oder des Verlangens nach Zurverfügungstellung von Informationen zum Dienstverhältnis nach § 6 Abs. 2 oder 8 gekündigt worden zu sein, trägt der Dienstgeber die Beweislast dafür, dass die Kündigung aus anderen Gründen erfolgt ist.
 
 ## § 108
 <!-- {"label":"§ 108","id":"LBG40021855","since":"2020-01-01"} -->
@@ -1521,7 +1534,7 @@ Die Kündigungsfrist endet, wenn sie nach Wochen bemessen ist, mit dem Ablauf ei
 (7) Eine vorzeitige Auflösung kann nur binnen eines Monats nach Beendigung des Dienstverhältnisses bei Gericht angefochten werden.
 
 ## § 110
-<!-- {"label":"§ 110","id":"LBG40021857","since":"2020-01-01"} -->
+<!-- {"label":"§ 110","id":"LBG40026577","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 110**
 **Urlaubsersatzleistung bei Beendigung des Dienstverhältnisses**
@@ -1531,13 +1544,14 @@ Die Kündigungsfrist endet, wenn sie nach Wochen bemessen ist, mit dem Ablauf ei
 - 2. die aliquoten Sonderzahlungen (ein Sechstel des Betrags nach Z 1) und
 - 3. die pauschalierten Vergütungen.
 Maßgebend sind der Monatsbezug und die pauschalierten Vergütungen, die für den Zeitraum des gesamten Erholungsurlaubes des Kalenderjahres der Beendigung des Dienstverhältnisses gebühren würden, wobei von der am Ende des Dienstverhältnisses erreichten besoldungsrechtlichen Stellung der oder des Bediensteten auszugehen ist. Die Ersatzleistung gebührt in dem Ausmaß der Bemessungsbasis, das dem Verhältnis des aliquoten Urlaubsausmaßes unter Anrechnung bereits verbrauchten Erholungsurlaubes gemäß Abs. 1 zum vollen Urlaubsausmaß entspricht. Die Umrechnung des Urlaubsausmaßes von Arbeitstagen auf Werktage hat in der Weise zu erfolgen, dass elf Arbeitstagen zwölf Werktage entsprechen.
-(3) Eine Ersatzleistung gemäß Abs. 1 und 2 gebührt nicht, wenn die oder der Bedienstete ohne wichtigen Grund vorzeitig austritt oder in ein öffentlich-rechtliches Dienstverhältnis zum Land übernommen wird.
+(3) Eine Ersatzleistung gemäß Abs. 1 und 2 gebührt nicht, wenn die oder der Bedienstete in ein öffentlich-rechtliches Dienstverhältnis zum Land übernommen wird.
+(3a) Im Fall der Beendigung des Dienstverhältnisses durch unberechtigten vorzeitigen Austritt sind die Abs. 1 und 2 mit der Maßgabe anzuwenden, dass für die fünfte und sechste Woche des Anspruchs auf Erholungsurlaub aus dem laufenden Urlaubsjahr keine Ersatzleistung gebührt.
 (4) Bei einem bereits erfolgten Verbrauch des Erholungsurlaubes über das aliquote Ausmaß hinaus sind die zu viel empfangenen Leistungen von der oder dem Bediensteten nicht rückzuerstatten, außer bei Beendigung des Dienstverhältnisses durch
 - 1. unberechtigten vorzeitigen Austritt oder
 - 2. Entlassung.
 (5) Für nicht verbrauchte Erholungsurlaube aus vorangegangenen Kalenderjahren gebührt eine Ersatzleistung in der Höhe der Bezüge und Vergütungen gemäß Abs. 2 Z 1 bis 3, die der oder dem Bediensteten während des Erholungsurlaubes zugekommen wären, wenn sie oder er diesen in dem Kalenderjahr verbraucht hätte, in dem der Urlaubsanspruch entstanden ist. Dabei ist von der am Ende des jeweiligen Kalenderjahres erreichten besoldungsrechtlichen Stellung auszugehen. Für bereits verfallenen Erholungsurlaub gebührt keine Ersatzleistung.
 (6) Bei Beschäftigung nicht im vollen Beschäftigungsausmaß (zB vereinbarte Teilbeschäftigung, teilweise Außerdienststellung, teilweise Dienstfreistellung, Herabsetzung der Wochenarbeitszeit), ist der Berechnung der Ersatzleistung im Sinne des Abs. 2 jenes Beschäftigungsausmaß zugrunde zu legen, das in dem Kalenderjahr, in dem der Urlaubsanspruch entstanden ist, für die Bedienstete oder den Bediensteten überwiegend maßgebend war.
-(7) Die Ersatzleistung nach den Abs. 1, 2, 5 und 6 gebührt den Erben, wenn das Dienstverhältnis durch Tod der oder des Bediensteten endet.
+(7) Die Ersatzleistung nach den Abs. 1, 2, 3a, 5 und 6 gebührt den Erben, wenn das Dienstverhältnis durch Tod der oder des Bediensteten endet.
 
 ## § 111
 <!-- {"label":"§ 111","id":"LBG40021858","since":"2020-01-01"} -->
@@ -1610,7 +1624,7 @@ Beim Ausscheiden aus dem Dienstverhältnis ist der oder dem Bediensteten ein sch
 - 9. der 18. Abschnitt (Schlussbestimmungen).
 
 ## § 116
-<!-- {"label":"§ 116","id":"LBG40025430","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
+<!-- {"label":"§ 116","id":"LBG40026578","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 116**
 **Rechte der Verwaltungspraktikantinnen und Verwaltungspraktikanten**
@@ -1630,8 +1644,8 @@ Beim Ausscheiden aus dem Dienstverhältnis ist der oder dem Bediensteten ein sch
 - 3. eine allfällige Kinderzulage und
 - 4. die Vergütungen, die auch während einer Freistellung gebührt hätten.
 Die Ersatzleistung gebührt in dem Ausmaß der Bemessungsbasis, das dem Verhältnis des aliquoten Freistellungsausmaßes unter Anrechnung bereits verbrauchter Freistellungen gemäß Abs. 5 zum Freistellungsanspruch für zwölf Monate entspricht.
-(7) Eine Ersatzleistung gebührt nicht, wenn die Verwaltungspraktikantin oder der Verwaltungspraktikant ohne wichtigen Grund vorzeitig austritt oder in ein Dienstverhältnis zum Land übernommen wird. § 110 Abs. 4 ist mit der Maßgabe anzuwenden, dass an die Stelle des Erholungsurlaubes der Freistellungsanspruch tritt.
-(8) Die Ersatzleistung nach den Abs. 5 und 6 gebührt den Erbinnen und Erben, wenn das Verwaltungspraktikum durch Tod der Verwaltungspraktikantin oder des Verwaltungspraktikanten endet.
+(7) Eine Ersatzleistung gebührt nicht, wenn die Verwaltungspraktikantin oder der Verwaltungspraktikant in ein Dienstverhältnis zum Land übernommen wird. § 110 Abs. 4 ist mit der Maßgabe anzuwenden, dass an die Stelle des Erholungsurlaubes der Freistellungsanspruch tritt. Im Fall eines unberechtigten vorzeitigen Austritts der Verwaltungspraktikantin oder des Verwaltungspraktikanten gebührt keine Ersatzleistung für einen allenfalls bestehenden Freistellungsanspruch über die vierte Woche des Anspruchs auf Freistellung aus dem laufenden Urlaubsjahr.
+(8) Die Ersatzleistung nach den Abs. 5, 6 und 7 gebührt den Erbinnen und Erben, wenn das Verwaltungspraktikum durch Tod der Verwaltungspraktikantin oder des Verwaltungspraktikanten endet.
 
 ## § 117
 <!-- {"label":"§ 117","id":"LBG40021864","since":"2020-01-01"} -->
@@ -1973,7 +1987,7 @@ Die Stundensätze erhöhen sich im selben Prozentsatz wie sich der Referenzbetra
 (5) Die Leitungszulage gemäß Abs. 2 gebührt in aliquotem Ausmaß und bei einem Beschäftigungsausmaß von mindestens 20 Wochenstunden. Abweichend davon gebührt die Leitungszulage aliquot, wenn ein Anspruch auf Teilzeitbeschäftigung nach dem Bgld. MVKG, Herabsetzung der regelmäßigen Wochenarbeitszeit zur Betreuung eines Kindes (§ 49), Pflegeteilzeit (§ 52) oder Wiedereingliederungsteilzeit (§ 53) besteht.
 
 ## § 137
-<!-- {"label":"§ 137","id":"LBG40021884","since":"2020-01-01"} -->
+<!-- {"label":"§ 137","id":"LBG40026579","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **16. Abschnitt**
 **Optionsrecht**
@@ -2000,7 +2014,7 @@ Die Stundensätze erhöhen sich im selben Prozentsatz wie sich der Referenzbetra
 mitzuberücksichtigen.
 (6) Die Bestimmungen des 6. Abschnittes betreffend den Erholungsurlaub gelten ab dem der Wirksamkeit der Erklärung gemäß Abs. 2 folgenden 1. Jänner. Auf nicht verbrauchte Erholungsurlaube gemäß § 53 Bgld. LVBG 2013 aus vorangegangen Kalenderjahren findet § 64 Anwendung. Erholungsurlaube des Kalenderjahres, in dem die Erklärung wirksam geworden ist, gelten gemäß § 61 als verbraucht.
 (7) Nach § 46 Abs. 1 Bgld. LVBG 2013 in Verbindung mit § 31 Bgld. LBBG 2001 erhaltene Jubiläumszuwendungen gelten als entsprechende Treueprämien gemäß § 103.
-(8) Für Vertragsbedienstete gemäß Abs. 1 ist die Höhe einer fiktiven Abfertigung im Sinne des § 82 Bgld. LVBG 2013 zum Zeitpunkt der Wirksamkeit der Optionserklärung festzustellen. Diese ist mit Dienstgebererklärung der oder dem Bediensteten mitzuteilen. Endet das Dienstverhältnis, entsteht unter den Voraussetzungen des § 82 Bgld. LVBG 2013, Anspruch auf den gemäß dem ersten Satz festgestellten Betrag, erhöht um denselben Prozentsatz, wie sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 seit der Wirksamkeit der Erklärung erhöht hat.
+(8) Für Vertragsbedienstete gemäß Abs. 1 ist die Höhe einer fiktiven Abfertigung im Sinne des § 82 Bgld. LVBG 2013 am Tag vor der Wirksamkeit der Optionserklärung festzustellen. Diese ist mit Dienstgebererklärung der oder dem Bediensteten mitzuteilen. Endet das Dienstverhältnis, entsteht unter den Voraussetzungen des § 82 Bgld. LVBG 2013, Anspruch auf den gemäß dem ersten Satz festgestellten Betrag, erhöht um denselben Prozentsatz, wie sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 seit der Wirksamkeit der Erklärung erhöht hat.
 
 ## § 138
 <!-- {"label":"§ 138","id":"LBG40021885","since":"2020-01-01"} -->
@@ -2039,48 +2053,48 @@ Abweichend von § 64 tritt der Verfall von Erholungsurlaub, dessen Verbrauch aus
 (2) Soweit in diesem Gesetz auf das Burgenländische Mutterschutz- und Väter-Karenzgesetz - Bgld. MVKG verwiesen wird und nicht ausdrücklich anderes bestimmt ist, gilt dieser Verweis auch als Verweis auf gleichartige österreichische Rechtsvorschriften.
 
 ## § 141
-<!-- {"label":"§ 141","id":"LBG40026091","since":"2024-01-01","amended_by":"LGBl. Nr. 101/2023"} -->
+<!-- {"label":"§ 141","id":"LBG40026580","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 141**
 **Verweisung auf Bundesgesetze und -verordnungen**
 (1) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung anzuwenden:
-- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022,
-- 2. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018,
-- 3. Arbeitsverfassungsgesetz - ArbVG, BGBl. Nr. 22/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2022,
+- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2024,
+- 2. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2023,
+- 3. Arbeitsverfassungsgesetz - ArbVG, BGBl. Nr. 22/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2023,
 - 4. Arbeitsplatz-Sicherungsgesetz 1991 - APSG, BGBl. Nr. 683/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2021,
-- 5. Arbeitsvertragsrechts-Anpassungsgesetz - AVRAG, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2022,
-- 6. Arzneimittelgesetz - AMG, BGBl. Nr. 185/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2022,
-- 7. Ärztegesetz 1998 - ÄrzteG 1998, BGBl. I Nr. 169/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2022,
-- 8. Behinderteneinstellungsgesetz (BEinstG), BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2021,
-- 9. Berufsausbildungsgesetz - BAG, BGBl. Nr. 142/1969, in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2022,
+- 5. Arbeitsvertragsrechts-Anpassungsgesetz - AVRAG, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023,
+- 6. Arzneimittelgesetz - AMG, BGBl. Nr. 185/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 193/2023,
+- 7. Ärztegesetz 1998 - ÄrzteG 1998, BGBl. I Nr. 169/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2023,
+- 8. Behinderteneinstellungsgesetz (BEinstG), BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 185/2022,
+- 9. Berufsausbildungsgesetz - BAG, BGBl. Nr. 142/1969, in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2023,
 - 10. Betriebliches Mitarbeiter- und Selbständigenvorsorgegesetz - BMSVG, BGBl. I Nr. 100/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 199/2021,
 - 11. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018,
-- 12. Bundespflegegeldgesetz - BPGG, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2022,
-- 13. Eingetragene Partnerschaft-Gesetz - EPG, BGBl. I Nr. 135/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2021 und der Kundmachung BGBl. I Nr. 161/2017,
-- 14. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2022,
+- 12. Bundespflegegeldgesetz - BPGG, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2023,
+- 13. Eingetragene Partnerschaft-Gesetz - EPG, BGBl. I Nr. 135/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2021,
+- 14. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2023,
 - 15. Entwicklungshelfergesetz, BGBl. Nr. 574/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2018,
-- 16. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2022,
-- 17. Gesundheits- und Krankenpflegegesetz - GuKG, BGBl. I Nr. 108/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2022,
+- 16. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2023,
+- 17. Gesundheits- und Krankenpflegegesetz - GuKG, BGBl. I Nr. 108/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2023,
 - 18. Heeresentschädigungsgesetz - HEG, BGBl. I Nr. 162/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018,
 - 19. Krankenanstalten-Arbeitszeitgesetz - KA-AZG, BGBl. Nr. 8/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2022,
-- 20. Kriegsopferversorgungsgesetz 1957 - KOVG 1957, BGBl. Nr. 152/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2021,
+- 20. Kriegsopferversorgungsgesetz 1957 - KOVG 1957, BGBl. Nr. 152/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 215/2022,
 - 21. Landesvertragslehrpersonengesetz 1966 - LVG, BGBl. Nr. 172/1966, in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2022,
-- 22. Land- und forstwirtschaftliches Landeslehrpersonen-Dienstrechtsgesetz - LLDG 1985, BGBl. Nr. 296/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2022,
-- 23. Medizinproduktegesetz 2021, BGBl. Nr. 122/2021, in der Fassung des Bundesgesetzes BGBl. I Nr. 192/2021,
-- 24. Mietrechtsgesetz - MRG, BGBl. Nr. 520/1981, in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2021,
-- 25. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2022,
-- 26. Opferfürsorgegesetz, BGBl. Nr. 183/1947, in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2021,
-- 27. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022,
+- 22. Land- und forstwirtschaftliches Landeslehrpersonen-Dienstrechtsgesetz - LLDG 1985, BGBl. Nr. 296/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2023,
+- 23. Medizinproduktegesetz 2021, BGBl. Nr. 122/2021, in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2023,
+- 24. Mietrechtsgesetz - MRG, BGBl. Nr. 520/1981, in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2023,
+- 25. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023,
+- 26. Opferfürsorgegesetz, BGBl. Nr. 183/1947, in der Fassung des Bundesgesetzes BGBl. I Nr. 215/2022,
+- 27. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023,
 - 28. Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022,
-- 29. Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 242/2021,
-- 30. Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 243/2021,
-- 31. Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2019,
-- 32. Universitätsgesetz 2002 - UG, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2021,
+- 29. Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2023,
+- 30. Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 182/2023,
+- 31. Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022,
+- 32. Universitätsgesetz 2002 - UG, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2023,
 - 33. Unvereinbarkeit- und Transparenz-Gesetz (Unv-Transparenz-G), BGBl. Nr. 330/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2021,
 - 34. Verwaltungsvollstreckungsgesetz 1991 - VVG, BGBl. Nr. 53/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2022,
-- 35. Wehrgesetz 2001 - WG 2001, BGBl. I Nr. 146/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2019,
-- 36. Zivildienstgesetz 1986 - ZDG, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2021 und der Kundmachungen BGBl. I Nr. 169/2021 sowie BGBl. I Nr. 144/2022,
-- 37. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2020.
+- 35. Wehrgesetz 2001 - WG 2001, BGBl. I Nr. 146/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 207/2022,
+- 36. Zivildienstgesetz 1986 - ZDG, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 208/2022,
+- 37. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 205/2022.
 (2) Soweit in diesem Gesetz auf Verordnungen des Bundes verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung anzuwenden:
 - 1. Ärztinnen-/Ärzte-Ausbildungsordnung 2006 - ÄAO 2006, BGBl. II Nr. 286/2006, in der Fassung der Verordnung BGBl. II Nr. 147/2015,
 - 2. Ärztinnen-/Ärzte-Ausbildungsordnung 2015 - ÄAO 2015, BGBl. II Nr. 147/2015, in der Fassung der Verordnung BGBl. II Nr. 49/2022.
@@ -2117,7 +2131,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 17. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1.
 
 ## § 144
-<!-- {"label":"§ 144","id":"LBG40026297","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
+<!-- {"label":"§ 144","id":"LBG40026581","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 144**
 **Inkrafttreten, Außerkrafttreten**
@@ -2143,9 +2157,13 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 (12) Das Inhaltsverzeichnis, § 6 Abs. 1 bis 3, 7 bis 9, §§ 25, 33 Abs. 3a, § 49 Abs. 2, 3 und 6, § 52 Abs. 1, § 69 Abs. 1 und 9, §§ 78a, 92 Abs. 3, der 10a. Abschnitt samt Überschrift, § 107 Abs. 8 bis 10, § 109 Abs. 2a, § 127 Abs. 8 und § 143 in der Fassung des Gesetzes LGBl. Nr. 35/2023 treten mit der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 46 Abs. 5.
 (13) § 141 Abs. 1 und die Anlage 1 in der Fassung des Gesetzes LGBl. Nr. 101/2023 treten mit 1. Jänner 2024 in Kraft.
 (14) § 143 in der Fassung des Gesetzes LGBl. Nr. 16/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(15) In der Fassung des Gesetzes LGBl. Nr. 34/2024 treten in Kraft:
+- 1. das Inhaltsverzeichnis, §§ 136b bis 136d und die Anlage 2 mit 1. Jänner 2024,
+- 2. § 10 Abs. 2, § 58 Abs. 4, §§ 69a, 78a Abs. 1, § 79 Abs. 5, § 87 Abs. 6 und 8, § 107 Abs. 8 und 10, § 110 Abs. 3, 3a und 7, § 116 Abs. 7 und 8, § 137 Abs. 8 und § 141 Abs. 1 sowie die Anlage 1 mit dem der Kundmachung folgenden Tag,
+- 3. § 81 Abs. 1 mit dem der Kundmachung folgenden Monatsersten.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40026093","since":"2024-01-01","amended_by":"LGBl. Nr. 101/2023"} -->
+<!-- {"label":"Anl. 1","id":"LBG40026582","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **Anlage 1**
 
