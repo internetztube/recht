@@ -42,7 +42,7 @@ language_status: "official"
 (6) Mittel der Sicherheits- und Gesundheitsschutzkennzeichnung müssen ihrer Art entsprechend regelmäßig gereinigt, gewartet, auf ihre tatsächliche Wirksamkeit überprüft sowie bei Bedarf instand gesetzt oder erneuert werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40237616","since":"2021-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR40237629","since":"2024-06-01"} -->
 
 **Arbeitsstoffkennzeichnung – Behälter**
 § 2. (1) Die Kennzeichnung nach § 227 Abs. 2 LAG von Behältern (einschließlich sichtbar verlegter Rohrleitungen), die gefährliche chemische Arbeitsstoffe enthalten, muss eine Bezeichnung des Arbeitsstoffes sowie Angaben über die möglichen Gefahren, die mit seiner Einwirkung verbunden sind und über notwendige Sicherheitsmaßnahmen beinhalten, und weiters aufweisen:
@@ -67,7 +67,7 @@ language_status: "official"
 über die möglichen Gefahren, die mit der Einwirkung verbunden sind, und über notwendige Sicherheitsmaßnahmen informiert und unterwiesen werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40237617","since":"2021-09-01"} -->
+<!-- {"label":"§ 3","id":"NOR40237630","since":"2024-06-01"} -->
 
 **Arbeitsstoffkennzeichnung – Räume oder Bereiche**
 § 3. (1) Eine Kennzeichnung von Räumen oder Bereichen (einschließlich Schränken) nach § 227 Abs. 3 LAG muss bei Lagerung erheblicher Mengen gefährlicher Arbeitsstoffe erfolgen, sofern nicht bei Betreten des Raumes oder Bereiches die Kennzeichnung der einzelnen Behälter eindeutig erkennbar ist. Lagerräume, die zur Lagerung erheblicher Mengen von explosionsgefährlichen oder brandgefährlichen Arbeitsstoffen bestimmt sind, müssen jedenfalls gekennzeichnet werden. Dies gilt auch für Lagerräume zur Lagerung erheblicher Mengen von gesundheitsgefährdenden Arbeitsstoffen der Gefahrenklassen
@@ -211,49 +211,49 @@ Z 3 und 4 gelten nicht, wenn zur Arbeitsstoffkennzeichnung nach den §§ 2 oder 
 (4) Die Änderung in der Anlage 1 (Schilder) tritt mit 1. Juni 2024 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40237625","since":"2021-09-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40260335","since":"2024-06-01","amended_by":"BGBl. II Nr. 44/2024"} -->
 
 **Anlage 1: SCHILDER**
 **1.1. VERBOTSZEICHEN**
 **Eigenmerkmale:**
 Form: rund; schwarzes Piktogramm auf weißem Grund, Rand und Querbalken (von links oben nach rechts unten in einem Neigungswinkel von 45° zur Horizontalen) rot; die Sicherheitsfarbe Rot muss mindestens 35% der Oberfläche des Zeichens ausmachen.
 **Zu verwendende Zeichen:**
-| /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img1is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img2is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img3is.jpg |
-| /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img4is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img5is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img6is.jpg |
-| /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img7is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img8is.jpg |
+| /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img1is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img2is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img3is.jpg |
+| /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img4is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img5is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img6is.jpg |
+| /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img7is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img8is.jpg |
 1.2. WARNZEICHEN
 **Eigenmerkmale:**
 Form: dreieckig; schwarzes Piktogramm auf gelbem Grund, schwarzer Rand; die Sicherheitsfarbe Gelb muss mindestens 50% der Oberfläche des Zeichens ausmachen.
 **Zu verwendende Zeichen:**
-| /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img9is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img10is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img11is.jpg |
-| /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img12is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img13is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img14is.jpg |
-| /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img15is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img16is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img17is.jpg |
-| /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img18is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img19is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img20is.jpg |
-| /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img21is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img22is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img23is.jpg |
-| /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img24is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img25is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img26is.jpg |
+| /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img9is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img10is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img11is.jpg |
+| /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img12is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img13is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img14is.jpg |
+| /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img15is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img16is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img17is.jpg |
+| /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img18is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img19is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img20is.jpg |
+| /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img21is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img22is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img23is.jpg |
+| /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img24is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img25is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img26is.jpg |
 **1.3. GEBOTSZEICHEN**
 **Eigenmerkmale:**
 Form: rund; weißes Piktogramm auf blauem Grund; die Sicherheitsfarbe Blau muss mindestens 50% der Oberfläche des Zeichens ausmachen.
 **Zu verwendende Zeichen:**
-| /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img27is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img28is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img29is.jpg |
-| /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img30is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img31is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img32is.jpg |
-| /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img33is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img34is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img35is.jpg |
-| /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img36is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img37is.jpg |
+| /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img27is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img28is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img29is.jpg |
+| /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img30is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img31is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img32is.jpg |
+| /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img33is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img34is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img35is.jpg |
+| /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img36is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img37is.jpg |
 **1.4. RETTUNGSZEICHEN**
 **Eigenmerkmale:**
 Form: rechteckig oder quadratisch; weißes Piktogramm auf grünem Grund; die Sicherheitsfarbe Grün muss mindestens 50% der Oberfläche des Zeichens ausmachen.
 **Zu verwendende Zeichen:**
-| /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img38is.png | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img39is.jpg |
-| /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img40is.jpg |
-| /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img41is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img42is.png |
-| /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img43is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img44is.png | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img45is.png |
-| /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img46is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img47is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img48is.jpg |
+| /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img38is.png | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img39is.jpg |
+| /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img40is.jpg |
+| /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img41is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img42is.png |
+| /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img43is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img44is.png | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img45is.png |
+| /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img46is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img47is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img48is.jpg |
 **1.5. HINWEISSCHILDER FÜR MATERIAL ZUR BRANDBEKÄMPFUNG**
 **Eigenmerkmale:**
 Form: rechteckig oder quadratisch; weißes Piktogramm auf rotem Grund; die Sicherheitsfarbe Rot muss mindestens 50% der Oberfläche des Zeichens ausmachen.
 **Zu verwendende Zeichen:**
-| /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img49is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img50is.png | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img51is.jpg |
-| /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img52is.jpg | /Dokumente/Bundesnormen/NOR40237625/hauptdokument.img53is.jpg |
+| /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img49is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img50is.png | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img51is.jpg |
+| /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img52is.jpg | /Dokumente/Bundesnormen/NOR40260335/hauptdokument.img53is.jpg |
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40237627","since":"2021-09-01"} -->
