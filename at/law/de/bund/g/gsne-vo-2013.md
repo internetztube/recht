@@ -456,7 +456,7 @@ Alle Rechnungen sind am 15. des dem Leistungserbringungsmonat folgenden Monats f
 (5) Die Multiplikatoren gemäß § 3 Abs. 9 Z 3 und Z 4 sind erstmals für day-ahead-Kapazitäten sowie für Rest of the Day- und Within Day-Produkte mit einem Laufzeitbeginn ab 1. Oktober 2017, 6 Uhr, anwendbar; bis zu diesem Zeitpunkt gilt der Multiplikator 1.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40259227","since":"2024-01-01","amended_by":"BGBl. II Nr. 396/2023"} -->
+<!-- {"label":"§ 21","id":"NOR40262308","since":"2024-06-01","amended_by":"BGBl. II Nr. 138/2024"} -->
 
 **Inkrafttreten**
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
@@ -485,6 +485,7 @@ Alle Rechnungen sind am 15. des dem Leistungserbringungsmonat folgenden Monats f
 (24) § 2 Abs. 1 Z 13, § 10 Abs. 8 Z 1 und 2, § 11 Abs. 3 Z 6 und 7, § 12 Abs. 2 und 6, § 13 Abs. 2 Z 1 bis 3, § 14 Abs. 7 Z 1 bis 3, § 17 Abs. 2 bis 6 und § 19, in der Fassung der GSNE-VO 2013 – Novelle 2023, BGBl. II Nr. 465/2022, treten mit Beginn des Gastages 1. Jänner 2023 in Kraft.
 (25) § 2 Abs. 1 Z 13 zweiter Satz, in der Fassung der Verordnung BGBl. II Nr. 74/2023, tritt mit Beginn des Gastages 1. April 2023 in Kraft.
 (26) § 2 Abs. 1 Z 2a erster und zweiter Satz, 11b und 13, § 3 Abs. 2a und 3a, § 4 Abs. 2a, § 7 Abs. 2, § 10 Abs. 3 und 8, § 11 Abs. 3 Z 6 und 7, § 12 Abs. 2, 6 und 7, § 13 Abs. 2 und 3, § 14 Abs. 7, § 16 Abs. 1, § 17 Abs. 2 bis 6 sowie § 19 Z 1 bis 3, in der Fassung der Verordnung BGBl. II Nr. 396/2023, treten mit Beginn des Gastages 1. Jänner 2024 in Kraft. § 2 Abs. 1 Z 2a letzter Satz tritt mit Beginn des Gastages 1. Jänner 2025 in Kraft. Die Anzahl und Einteilung der Brennwertbezirke nach § 2 Abs. 1 Z 2a sind durch die Netzbetreiber auf Aufforderung der Regulierungsbehörde jederzeit vorzulegen und falls erforderlich neu festzulegen.
+(27) § 3 Abs. 2 bis Abs. 3a, Abs. 6 und Abs. 6 (Anm.: offensichtlich gemeint Abs. 5) sowie Abs. 8a bis Abs. 9a, § 4 Abs. 2, Abs. 2a, Abs. 6 und Abs. 7, § 7 Abs. 2, § 12 Abs. 4 und Abs. 5 sowie Anlage 3a, in der Fassung der GSNE-VO 2013 – 2. Novelle 2024, BGBl. II Nr. 138/2024, treten mit Beginn des Gastages 1. Jänner 2025 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40223692","since":"2021-01-01","amended_by":"BGBl. II Nr. 254/2020"} -->
@@ -524,13 +525,15 @@ qdiffK = die Differenz zwischen nominierter Stundenrate am Ein- bzw. Ausspeisepu
 hK = die Anzahl der Stunden innerhalb des Leistungsmonats, für deren Dauer die Transportdienstleistung eingeschränkt wird.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40249073","since":"2022-12-17","amended_by":"BGBl. II Nr. 465/2022"} -->
+<!-- {"label":"Anl. 3","id":"NOR40262309","since":"2024-06-01","amended_by":"BGBl. II Nr. 138/2024"} -->
 
 **Anlage 3 (zu § 3 und § 4)**
 **Referenzpreismethode gemäß Art. 6 ff der Verordnung (EU) Nr. 2017/460 sowie Festlegung eines mengenbasierten Entgelts gemäß Art. 4 Abs. 3 lit. a der Verordnung (EU) Nr. 2017/460**
 (Anm.: Anlage 3 und die Ergänzung der Anlage 3 betreffend ein mengenbasiertes Entgelt, BGBl. II Nr. 176/2022 als PDF dokumentiert.
 Die Novellierungsanweisung Z 2, BGBl. II Nr. 465/2022, konnte nicht eingearbeitet werden und lautet:
-„In § 4 Abs. 2 Z 1, § 4 Abs. 6 Z 1, § 4 Abs. 7 Z 1 sowie in den Kapiteln 1.1, 1.2, 2.1 und 4.3 der Anlage 3 wird jeweils das Wort „7-fields“ durch die Wortfolge „Penta West“ ersetzt.“)
+„In § 4 Abs. 2 Z 1, § 4 Abs. 6 Z 1, § 4 Abs. 7 Z 1 sowie in den Kapiteln 1.1, 1.2, 2.1 und 4.3 der Anlage 3 wird jeweils das Wort „7-fields“ durch die Wortfolge „Penta West“ ersetzt.“
+Die Novellierungsanweisung Z 18, BGBl. II Nr. 138/2024, konnte nicht eingearbeitet werden und lautet:
+„In Anlage 3 wird das Datum „30.9.2024“ durch das Datum „31.12.2024“ ersetzt.“)
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40259228","since":"2023-12-16","amended_by":"BGBl. II Nr. 396/2023"} -->
