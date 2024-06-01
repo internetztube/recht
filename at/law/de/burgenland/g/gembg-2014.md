@@ -801,7 +801,7 @@ Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungssch
 (2) Ergibt sich die Notwendigkeit, Gemeindebedienstete des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Gemeindebediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihnen für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das sie in der höheren Entlohnungsgruppe Anspruch hätten, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
 
 ## § 59
-<!-- {"label":"§ 59","id":"LBG40016418","since":"2015-01-01"} -->
+<!-- {"label":"§ 59","id":"LBG40026631","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 59**
 **Entlohnung bei Teilzeitbeschäftigung**
@@ -819,7 +819,7 @@ Nicht vollbeschäftigte Gemeindebedienstete erhalten den ihrer Arbeitszeit entsp
 (5) Die Gemeinden haben die Gemeindebediensteten der jeweils in Betracht kommenden Grundausbildung zuzuweisen. Erfolgt die Zuweisung nicht so rechtzeitig, dass die Gemeindebediensteten die Grundausbildung innerhalb der nach Abs. 2 für ihre Entlohnungsgruppe vorgesehenen Frist abschließen können, gilt die Ausbildungsphase abweichend von Abs. 4 als mit dem Tag vollendet, der sich aus Abs. 2 ergibt.
 
 ## § 61
-<!-- {"label":"§ 61","id":"LBG40016420","since":"2015-01-01"} -->
+<!-- {"label":"§ 61","id":"LBG40026632","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 61**
 **Kinderzulage**
@@ -1251,7 +1251,7 @@ In diesen Fällen ist der Jubiläumszuwendung das Monatsentgelt, welches der vol
 Gemeindebedienstete haben in jedem Kalenderjahr Anspruch auf Erholungsurlaub.
 
 ## § 92
-<!-- {"label":"§ 92","id":"LBG40019175","since":"2015-11-01","amended_by":"LGBl. Nr. 32/2017"} -->
+<!-- {"label":"§ 92","id":"LBG40026635","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 92**
 **Ausmaß des Erholungsurlaubs**
@@ -1557,7 +1557,7 @@ betraut zu werden. Bei der Zuweisung eines Arbeitsplatzes einer anderen Dienstst
 (9) Im Fall der notwendigen Pflege ihres erkrankten Kindes (Wahl- oder Pflegekindes) haben auch jene Gemeindebediensteten Anspruch auf Pflegefreistellung nach Abs. 4 und 7, die nicht mit ihrem erkrankten Kind (Wahl- oder Pflegekind) im gemeinsamen Haushalt leben.
 
 ## § 113a
-<!-- {"label":"§ 113a","id":"LBG40025647","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+<!-- {"label":"§ 113a","id":"LBG40026636","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 § 113a
 **Sonstige Rechte**
@@ -1761,7 +1761,7 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 (6) Eine vorzeitige Auflösung kann nur binnen eines Monats nach Beendigung des Dienstverhältnisses bei Gericht angefochten werden.
 
 ## § 127
-<!-- {"label":"§ 127","id":"LBG40025642","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+<!-- {"label":"§ 127","id":"LBG40026637","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 127**
 **Kündigung**
@@ -1873,7 +1873,7 @@ haben, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses i
 (12) Im Falle einer Teilzeitbeschäftigung ist bei Vorliegen der Voraussetzungen für den Anspruch auf Altersteilzeitgeld (§ 27 Arbeitslosenversicherungsgesetz) bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts das vorangegangene Beschäftigungsausmaß zugrunde zu legen.
 
 ## § 131
-<!-- {"label":"§ 131","id":"LBG40019178","since":"2017-05-25","amended_by":"LGBl. Nr. 32/2017"} -->
+<!-- {"label":"§ 131","id":"LBG40026638","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 131**
 **Ansprüche bei Beendigung des Dienstverhältnisses**
@@ -2944,7 +2944,7 @@ anzuwenden ist und deren privatrechtliches Dienstverhältnis zu einer Gemeinde, 
 (6) Mit Wirksamkeit der Optionserklärung findet § 4 GemBÜG 2014 sinngemäß auf die Optanten Anwendung.
 
 ## § 158
-<!-- {"label":"§ 158","id":"LBG40025076","since":"2022-10-28","amended_by":"LGBl. Nr. 82/2022"} -->
+<!-- {"label":"§ 158","id":"LBG40026646","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **X. HAUPTSTÜCK**
 **Schlussbestimmungen**
@@ -3029,7 +3029,7 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 162
-<!-- {"label":"§ 162","id":"LBG40026300","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
+<!-- {"label":"§ 162","id":"LBG40026647","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 162**
 **Inkrafttreten, Außerkrafttreten**
