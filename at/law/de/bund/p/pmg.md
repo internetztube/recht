@@ -34,7 +34,7 @@ language_status: "official"
 - b) durch ein Unternehmen erfolgen, das ausschließlich im Eigentum von Medieninhabern oder Verlegern steht und dessen Zweck der Transport und die Zustellung von Zeitungen oder Zeitschriften an Empfängerinnen oder Empfänger ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40208874","since":"2018-12-01","amended_by":"BGBl. I Nr. 78/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40262227","since":"2024-06-06","amended_by":"BGBl. I Nr. 54/2024"} -->
 
 **Begriffsbestimmungen**
 § 3. Im Sinne dieses Bundesgesetzes bedeutet:
@@ -57,7 +57,8 @@ die Zustellung an die auf der betreffenden Sendung befindliche Anschrift;
 - 13. „Wertsendungen“ eine Postsendung, die durch den Postdiensteanbieter in Höhe des von der Absenderin oder vom Absender angegebenen Wertes gegen Verlust, Entwendung oder Beschädigung versichert wird;
 - 14. „Absenderin“ oder „Absender“ die natürliche oder juristische Person, die Urheberin oder Urheber von Postsendungen ist;
 - 15. „Nutzerin“ oder „Nutzer“ die natürliche oder juristische Person, die einen Postdienst als Absenderin oder Absender oder als Empfängerin oder Empfänger in Anspruch nimmt;
-- 16. „Direktwerbung“ eine Sendung, die allein aus Anzeigen-, Marketing- oder Werbematerial besteht und, von Namen, Anschrift und Kennnummer des Empfängers sowie anderen, die Art der Mitteilung nicht verändernden Anpassungen abgesehen, eine identische Mitteilung an mindestens 100 Empfänger ist.
+- 16. „Direktwerbung“ eine Sendung, die allein aus Anzeigen-, Marketing- oder Werbematerial besteht und, von Namen, Anschrift und Kennnummer des Empfängers sowie anderen, die Art der Mitteilung nicht verändernden Anpassungen abgesehen, eine identische Mitteilung an mindestens 100 Empfänger ist;
+- 17. „Premiumsendung“ eine Postsendung mit der Zusatzleistung Premium, die im Jahresdurchschnitt mindestens zu einem Anteil von 95% am ersten auf den Einlieferungstag folgenden Werktag, ausgenommen Samstag, und mindestens zu einem Anteil von 98% spätestens am zweiten auf den Einlieferungstag folgenden Werktag, ausgenommen Samstag, zugestellt wird; die restlichen Premiumsendungen müssen innerhalb von vier Werktagen, ausgenommen Samstag, ab dem Einlieferungstag zugestellt werden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40112359","since":"2011-01-01"} -->
@@ -103,7 +104,7 @@ Diese Information ist jährlich bis 1. März des Folgejahres vorzulegen.
 (9) Die Bundesministerin für Verkehr, Innovation und Technologie kann durch Verordnung für die dem Universaldienst zuzurechnenden Dienstleistungen nähere Bestimmungen erlassen, wie insbesondere über die Berichtspflicht an die Regulierungsbehörde und die Weiterentwicklung des Universaldienstes.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40112362","since":"2009-12-05"} -->
+<!-- {"label":"§ 7","id":"NOR40262228","since":"2024-06-06","amended_by":"BGBl. I Nr. 54/2024"} -->
 
 **Post-Geschäftsstellen**
 § 7. (1) Eine flächendeckende Versorgung mit Post-Geschäftsstellen im Sinne des § 6 gilt als gegeben, sofern den Nutzerinnen und Nutzern bundesweit mindestens 1 650 Post-Geschäftsstellen zur Verfügung stehen. In Gemeinden größer 10 000 Einwohnerinnen oder Einwohner und allen Bezirkshauptstädten ist zu gewährleisten, dass für mehr als 90% der Einwohnerinnen oder Einwohner eine Post-Geschäftsstelle in maximal 2 000 Metern oder in allen anderen Regionen eine Post-Geschäftsstelle in maximal 10 000 Metern erreichbar ist.
@@ -113,7 +114,7 @@ Diese Information ist jährlich bis 1. März des Folgejahres vorzulegen.
 - 2. die Erbringung des Universaldienstes durch eine andere eigen- oder fremdbetriebene PostGeschäftsstelle gewährleistet ist.
 (4) Der Universaldienstbetreiber hat den Nachweis der dauerhaft ausgeschlossenen nicht kostendeckenden Führung einer eigenbetriebenen Post-Geschäftsstelle im Sinne des Abs. 3 auf Basis der diese Post-Geschäftsstelle betreffenden nach Erlöskategorien und Kostenarten aufgegliederten Filialergebnisrechnung aus dem Kostenrechnungssystem des Universaldienstbetreibers zu führen.
 (5) Vor der beabsichtigten Schließung einer eigenbetriebenen Post-Geschäftsstelle hat der Universaldienstbetreiber die von dieser Post-Geschäftsstelle bisher versorgten Gemeinden zeitgerecht zu informieren und im einvernehmlichen Zusammenwirken mit den betroffenen Gemeinden innerhalb von drei Monaten alternative Lösungen zu suchen, mit dem Bemühen, den Standort zu erhalten. Dabei ist insbesondere auch auf regionale Gegebenheiten Bedacht zu nehmen. Der Universaldienstbetreiber hat den betroffenen Gemeinden Unterlagen vorzulegen, welche die Voraussetzungen gemäß Abs. 3 belegen. Unbeschadet allfälliger Vorschläge der Gemeinden hat der Universaldienstbetreiber den betroffenen Gemeinden jedenfalls konkrete Vorschläge zur Erhaltung der Versorgungsqualität zu unterbreiten.
-(6) Der Universaldienstbetreiber hat vor der beabsichtigten Schließung einer eigenbetriebenen PostGeschäftsstelle der Regulierungsbehörde die Unterlagen zum Nachweis der Einhaltung der Voraussetzungen gemäß Abs. 3 Z 1 und der Einladung der betroffenen Gemeinde durch den Universaldienstbetreiber, Gespräche mit ihm zu führen und alternative Lösungen zu suchen; und diese in Papierform und in elektronisch verarbeitbarer Form zur Prüfung vorzulegen. Die Regulierungsbehörde ist berechtigt, diese durch Sachverständige (Wirtschaftsprüfer) überprüfen zu lassen. Ab Vorlage der Unterlagen gemäß erstem Satz ist die Schließung der eigenbetriebenen Post-Geschäftsstelle, auf die sich die Prüfung bezieht, vorläufig untersagt. Stellt die Regulierungsbehörde fest, dass die Voraussetzungen des § 7 Abs. 3 nicht vorliegen, hat die Regulierungsbehörde die Schließung der betreffenden eigenbetriebenen Post-Geschäftsstelle endgültig bescheidmäßig zu untersagen. Andernfalls hat sie das Prüfungsverfahren einzustellen. Sollte das Prüfungsverfahren durch die Regulierungsbehörde binnen drei Monaten ab Vorlage der Unterlagen gemäß erstem Satz weder bescheidmäßig eingestellt noch die Schließung endgültig bescheidmäßig untersagt worden sein, gilt die Schließung der eigenbetriebenen Post-Geschäftsstelle als nicht untersagt.
+(6) Der Universaldienstbetreiber hat vor der beabsichtigten Schließung einer eigenbetriebenen PostGeschäftsstelle der Regulierungsbehörde die Unterlagen zum Nachweis der Einhaltung der Voraussetzungen gemäß Abs. 3 Z 1 und der Einladung der betroffenen Gemeinde durch den Universaldienstbetreiber, Gespräche mit ihm zu führen und alternative Lösungen zu suchen; und diese in elektronisch verarbeitbarer Form zur Prüfung vorzulegen. Die Regulierungsbehörde ist berechtigt, diese durch Sachverständige (Wirtschaftsprüfer) überprüfen zu lassen. Ab Vorlage der Unterlagen gemäß erstem Satz ist die Schließung der eigenbetriebenen Post-Geschäftsstelle, auf die sich die Prüfung bezieht, vorläufig untersagt. Stellt die Regulierungsbehörde fest, dass die Voraussetzungen des § 7 Abs. 3 nicht vorliegen, hat die Regulierungsbehörde die Schließung der betreffenden eigenbetriebenen Post-Geschäftsstelle endgültig bescheidmäßig zu untersagen. Andernfalls hat sie das Prüfungsverfahren einzustellen. Sollte das Prüfungsverfahren durch die Regulierungsbehörde binnen drei Monaten ab Vorlage der Unterlagen gemäß erstem Satz weder bescheidmäßig eingestellt noch die Schließung endgültig bescheidmäßig untersagt worden sein, gilt die Schließung der eigenbetriebenen Post-Geschäftsstelle als nicht untersagt.
 (7) Ist die Versorgung durch eine fremdbetriebene Post-Geschäftsstelle nicht oder nicht mehr möglich, so ist die Erbringung des Universaldienstes jedenfalls sicherzustellen. Sofern die Vorgaben gemäß Abs. 1 und 2 erfüllt sind, kann dies auch durch alternative Versorgungslösungen erfolgen.
 
 ## § 8
@@ -139,10 +140,10 @@ Diese Information ist jährlich bis 1. März des Folgejahres vorzulegen.
 (3) Ist die Wohn- oder Geschäftsadresse der Empfängerin oder des Empfängers nur unter unverhältnismäßigen Schwierigkeiten zu erreichen, fehlt eine leicht zugängliche Vorrichtung zur Zustellung von Briefsendungen oder ist die Zustellung unverhältnismäßig schwierig oder mit Gefahr für den Zusteller verbunden, so kann die Empfängerin oder der Empfänger von der Zustellung ausgeschlossen werden. Die Empfängerin oder der Empfänger ist vorab darüber zu informieren; es ist ihr oder ihm Gelegenheit zu geben, die für die Zustellung fehlenden Voraussetzungen zu erfüllen. Sofern der Universaldienstbetreiber unzustellbare Postsendungen für die Empfängerin oder den Empfänger in einer Post-Geschäftsstelle zur Abholung bereithält, ist er berechtigt, die Übergabe dieser Postsendungen von der Entrichtung eines angemessenen Entgelts für die Bereithaltung abhängig zu machen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40176227","since":"2015-11-27","amended_by":"BGBl. I Nr. 134/2015"} -->
+<!-- {"label":"§ 11","id":"NOR40262229","since":"2024-06-06","amended_by":"BGBl. I Nr. 54/2024"} -->
 
 **Laufzeiten**
-§ 11. (1) Die an einem Werktag, ausgenommen Samstag, bis zur Schlusszeit zur Beförderung übergebenen (eingelieferten) inländischen, im Rahmen des Universaldienstes zu befördernden Briefsendungen müssen im Jahresdurchschnitt mindestens zu einem Anteil von 95% am ersten auf den Einlieferungstag folgenden Werktag, ausgenommen Samstag, und mindestens zu einem Anteil von 98% spätestens am zweiten auf den Einlieferungstag folgenden Werktag, ausgenommen Samstag, zugestellt werden; die restlichen Briefsendungen müssen innerhalb von 4 Werktagen, ausgenommen Samstag, ab dem Einlieferungstag zugestellt werden. Dies gilt nicht für Direktwerbung und non-Priority-Briefsendungen im Universaldienst, wobei für letztere die Laufzeitvorgaben des § 32 Abs. 4 Z 1 zur Anwendung gelangen. Die Schlusszeit ist in jeder Post-Geschäftsstelle kundzumachen.
+§ 11. (1) Die an einem Werktag, ausgenommen Samstag, bis zur Schlusszeit zur Beförderung übergebenen (eingelieferten) inländischen, im Rahmen des Universaldienstes zu befördernden Briefsendungen müssen im Jahresdurchschnitt mindestens zu einem Anteil von 85% am dritten auf den Einlieferungstag folgenden Werktag, ausgenommen Samstag, zugestellt werden; die restlichen Briefsendungen müssen innerhalb von vier Werktagen, ausgenommen Samstag, ab dem Einlieferungstag zugestellt werden; die restlichen Briefsendungen müssen innerhalb von 4 Werktagen, ausgenommen Samstag, ab dem Einlieferungstag zugestellt werden. Dies gilt nicht für Direktwerbung, Premiumsendungen und nonPriority-Briefsendungen im Universaldienst, wobei für letztere die Laufzeitvorgaben des § 32 Abs. 4 Z 1 zur Anwendung gelangen. Die Schlusszeit ist in jeder Post-Geschäftsstelle kundzumachen.
 (2) Die an einem Werktag, ausgenommen Samstag, bis zur Schlusszeit im Rahmen des Universaldienstes zur Beförderung übergebenen (eingelieferten) inländischen Paketsendungen müssen im Jahresdurchschnitt mindestens zu einem Anteil von 90% spätestens am zweiten auf den Einlieferungstag folgenden Werktag, ausgenommen Samstag, zugestellt werden. Die restlichen Paketsendungen sind spätestens am fünften auf den Einlieferungstag folgenden Werktag, ausgenommen Samstag, zuzustellen. Die Schlusszeit ist in jeder Post-Geschäftsstelle kundzumachen.
 (3) Für an einem Werktag, ausgenommen Samstag, ankommende grenzüberschreitende innergemeinschaftliche, im Rahmen des Universaldienstes zu befördernde Priority-Briefsendungen und Paketsendungen gilt, dass diese Sendungen im Jahresdurchschnitt mindestens zu einem Anteil von 85% spätestens am dritten auf den Einlieferungstag folgenden Werktag, ausgenommen Samstag, und mindestens zu einem Anteil von 97% spätestens am fünften auf den Einlieferungstag folgenden Werktag, ausgenommen Samstag, zugestellt werden müssen. Ausgenommen sind Brief- und Paketsendungen, die dem Zoll zu stellen sind.
 (4) Die an einem Werktag, ausgenommen Samstag, bis zur Schlusszeit gemäß Abs. 1 bzw. Abs. 2 im Rahmen des Universaldienstes eingelieferten abgehenden grenzüberschreitenden innergemeinschaftlichen Priority-Briefsendungen und Paketsendungen müssen im Jahresdurchschnitt mindestens zu einem Anteil von 85 % spätestens am dritten und mindestens zu einem Anteil von 97% spätestens am fünften auf den Einlieferungstag folgenden Werktag, ausgenommen Samstag, zugestellt werden. Ausgenommen sind Brief- und Paketsendungen, die dem Zoll zu stellen sind.
@@ -343,7 +344,7 @@ Diese Information ist jährlich bis 1. März des Folgejahres vorzulegen.
 (4) Jedermann ist berechtigt, die Dienste sämtlicher Postdiensteanbieter im Universaldienstbereich unter den Bedingungen der veröffentlichten Allgemeinen Geschäftsbedingungen und Entgelte in Anspruch zu nehmen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40176228","since":"2015-11-27","amended_by":"BGBl. I Nr. 134/2015"} -->
+<!-- {"label":"§ 32","id":"NOR40262230","since":"2024-06-06","amended_by":"BGBl. I Nr. 54/2024"} -->
 
 **Pflichten der Postdiensteanbieter**
 § 32. (1) Anbieter eines Postdienstes haben in geeigneter Form dafür zu sorgen, dass Mitarbeiterinnen und Mitarbeiter im Zustelldienst dem Unternehmen zugeordnet werden können. Sie haben weiters durch geeignete Kennzeichnung sicherzustellen, dass die von ihnen beförderten Postsendungen ihrem Unternehmen zugeordnet werden können.
@@ -354,7 +355,7 @@ Diese Information ist jährlich bis 1. März des Folgejahres vorzulegen.
 - 2. Die an einem Werktag, ausgenommen Samstag, bis zur Schlusszeit zur Beförderung übergebenen (eingelieferten) inländischen Paketsendungen im Universaldienstbereich müssen im Jahresdurchschnitt mindestens zu einem Anteil von 85% am dritten auf den der Einlieferung folgenden Werktag, ausgenommen Samstag, zugestellt werden. Die restlichen Paketsendungen sind innerhalb von 8 Werktagen zuzustellen.
 Die Schlusszeiten sind in geeigneter Weise kundzumachen.
 (5) Postdiensteanbieter haben die Nachsendungen von Postsendungen, die Rücksendung unzustellbarer Stücke und die Verständigung bei gescheitertem Zustellversuch zu regeln. Die Nutzerinnen und Nutzer sind über die in den Abs. 2 bis 4 geforderten Maßnahmen in geeigneter Form zu informieren.
-(6) Postdiensteanbieter haben zumindest jährlich vergleichbare, angemessene und aktuelle Informationen über die Qualität ihrer Dienste, insbesondere die Laufzeiten der beförderten Postsendungen anhand der von der ÖNORM EN 13850 vorgegebenen Methodik, zu veröffentlichen und der Regulierungsbehörde auf deren Anforderung vor der Veröffentlichung in Papierform und elektronisch verarbeitbarer Form bekannt zu geben.
+(6) Postdiensteanbieter haben zumindest jährlich vergleichbare, angemessene und aktuelle Informationen über die Qualität ihrer Dienste, insbesondere die Laufzeiten der beförderten Postsendungen anhand der von der ÖNORM EN 13850 vorgegebenen Methodik, zu veröffentlichen und der Regulierungsbehörde auf deren Anforderung vor der Veröffentlichung in elektronisch verarbeitbarer Form bekannt zu geben.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40112388","since":"2011-01-01"} -->
@@ -363,7 +364,7 @@ Die Schlusszeiten sind in geeigneter Weise kundzumachen.
 § 33. Die Regulierungsbehörde hat eine von den Postdiensteanbietern unabhängige Einrichtung zu beauftragen, mindestens einmal jährlich die durchschnittlichen Laufzeiten der Briefsendungen sämtlicher Anbieter anhand der von der ÖNORM EN 13850 vorgegebenen Methodik und die durchschnittlichen Laufzeiten der Paketsendungen sämtlicher Anbieter anhand von Echtdaten zu messen, wobei die beauftragte Einrichtung die gleichen bzw. nach Möglichkeit vergleichbare Messmethoden anzuwenden hat. Die Regulierungsbehörde hat die Ergebnisse dieser Messungen in geeigneter Weise zu veröffentlichen. Die Kosten der Messungen haben die jeweiligen Postdiensteanbieter zu tragen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40112389","since":"2011-01-01"} -->
+<!-- {"label":"§ 34","id":"NOR40262231","since":"2024-06-06","amended_by":"BGBl. I Nr. 54/2024"} -->
 
 **Hausbriefkästen, Hausbrieffachanlagen**
 § 34. (1) Die Zustellung von Briefsendungen hat durch Einwurf in eine dafür vorgesehene Einrichtung oder durch persönliche Übergabe an die Empfängerin oder den Empfänger oder die Ersatzempfängerin oder den Ersatzempfänger zu erfolgen. Die Empfängerin oder der Empfänger hat sicherzustellen, dass eine geeignete und zugängliche Vorrichtung zur Zustellung von Briefsendungen (Hausbriefkasten) vorhanden ist.
@@ -377,7 +378,7 @@ Die Schlusszeiten sind in geeigneter Weise kundzumachen.
 (7) Beim Austausch eines Hausbriefkastens sind die Anforderungen gemäß Abs. 2 einzuhalten. Beim Austausch einer Hausbrieffachanlage sind die Anforderungen gemäß Abs. 2, 4 und 5 einzuhalten.
 (8) Hausbrieffachanlagen, die nicht den Anforderungen gemäß Abs. 2, 4 und 5 entsprechen, sind durch den Universaldienstbetreiber nach einem von ihm der Regulierungsbehörde vorzulegenden Austauschkonzept bis 31. Dezember 2012 auszutauschen. Die Eigentümer der Gebäude, in denen sich diese Hausbrieffachanlagen befinden, sind verpflichtet, den Austausch unentgeltlich zu ermöglichen. Nach erfolgtem Austausch gehen diese Hausbrieffachanlagen unentgeltlich in das Eigentum der Eigentümer der Gebäude über.
 (9) Die nicht anteiligen Kosten des gemäß Abs. 8 vorzunehmenden Austausches der Hausbrieffachanlagen, die nicht den Anforderungen gemäß Abs. 2, 4 und 5 entsprechen, marktgerechte Finanzierungskosten sowie die Kosten der Abwicklung des Austausches durch den Universaldienstbetreiber sind dem Universaldienstbetreiber auf dessen Antrag zu ersetzen. Betreiber von konzessionierten Postdiensten einschließlich des Universaldienstbetreibers mit einem Jahresumsatz von mehr als einer Million Euro aus dieser Tätigkeit haben zu dem Ersatz dieser Kosten in jenem Bundesland oder jener Landeshauptstadt, in dem oder der ihr Versorgungsgebiet liegt, nach folgendem Schlüssel beizutragen: 90 von Hundert dieser Kosten sind auf die Beitragspflichtigen nach dem Verhältnis ihres Marktanteiles in jenem Bundesland oder jener Landeshauptstadt, in dem oder der ihr Versorgungsgebiet liegt, basierend auf den Berechnungsmodalitäten gemäß § 14 Abs. 2 aufzuteilen, 10 von Hundert dieser Kosten sind auf die Beitragspflichtigen entsprechend der Anzahl der Marktteilnehmer in jenem Bundesland oder jener Landeshauptstadt, in dem oder der ihr Versorgungsgebiet liegt, aufzuteilen. Die Umsätze von Betreibern von konzessionierten Postdiensten, die unter einheitlicher Leitung im Sinn des § 15 AktG einer Personengesellschaft oder einer natürlichen oder juristischen Person stehen, sind zusammenzurechnen.
-(10) Der Universaldienstbetreiber hat der Regulierungsbehörde die Kosten gemäß Abs. 9 jeweils bis zum 30. Juni des Folgejahres bekannt zu geben und unter Anschluss entsprechender Belege in Papierform und elektronisch verarbeitbarer Form nachzuweisen. Die Abwicklung des Kostenersatzes gemäß Abs. 9 obliegt der Regulierungsbehörde. Der Kostenersatz ist ab Inkrafttreten dieses Bundesgesetzes im gleichen Verhältnis auf fünf Jahre aufzuteilen und jährlich neu zu berechnen.
+(10) Der Universaldienstbetreiber hat der Regulierungsbehörde die Kosten gemäß Abs. 9 jeweils bis zum 30. Juni des Folgejahres bekannt zu geben und unter Anschluss entsprechender Belege in elektronisch verarbeitbarer Form nachzuweisen. Die Abwicklung des Kostenersatzes gemäß Abs. 9 obliegt der Regulierungsbehörde. Der Kostenersatz ist ab Inkrafttreten dieses Bundesgesetzes im gleichen Verhältnis auf fünf Jahre aufzuteilen und jährlich neu zu berechnen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40112390","since":"2011-01-01"} -->
@@ -389,11 +390,11 @@ Die Schlusszeiten sind in geeigneter Weise kundzumachen.
 (4) Kommt zwischen den beteiligten Postdiensteanbietern eine Vereinbarung innerhalb von drei Monaten nicht zustande, so kann die Regulierungsbehörde angerufen werden. Diese hat über den begründeten Antrag der sie anrufenden Partei innerhalb einer Frist von drei Monaten zu entscheiden. In dieser Entscheidung sind die Bedingungen, einschließlich eines kostenorientierten Entgeltes, festzulegen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40112391","since":"2011-01-01"} -->
+<!-- {"label":"§ 36","id":"NOR40262232","since":"2024-06-06","amended_by":"BGBl. I Nr. 54/2024"} -->
 
 **Postleitzahlen**
 § 36. (1) Der Universaldienstbetreiber hat die Verwendung seiner Postleitzahlen anderen Postdienstleistern unentgeltlich zu gestatten.
-(2) Die vom Universaldienstbetreiber verwendeten Postleitzahlen und deren Änderungen sind der Regulierungsbehörde in Papierform und elektronisch verarbeitbarer Form zu übermitteln und von dieser im Internet zu veröffentlichen.
+(2) Die vom Universaldienstbetreiber verwendeten Postleitzahlen und deren Änderungen sind der Regulierungsbehörde in elektronisch verarbeitbarer Form zu übermitteln und von dieser im Internet zu veröffentlichen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40238341","since":"2021-11-01"} -->
@@ -535,10 +536,10 @@ zu entsenden. Für jeden Vertreter ist ein Ersatzmitglied zu bestellen. Die Tät
 (2) Soweit die Regulierungsbehörde von der Europäischen Kommission oder von den Regulierungsbehörden anderer Mitgliedsstaaten Informationen übermittelt erhält, die von der informierenden Stelle als vertraulich bezeichnet werden, stellt sie die vertrauliche Behandlung sicher.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40112404","since":"2011-01-01"} -->
+<!-- {"label":"§ 49","id":"NOR40262233","since":"2024-06-06","amended_by":"BGBl. I Nr. 54/2024"} -->
 
 **Informationspflichten**
-§ 49. (1) Postdiensteanbieter sind verpflichtet, der Bundesministerin für Verkehr, Innovation und Technologie und der Regulierungsbehörde auf schriftliches Verlangen die Auskünfte in Papierform und elektronisch verarbeitbarer Form zu erteilen, die für diese Organe jeweils für den Vollzug dieses Gesetzes und der einschlägigen internationalen Vorschriften notwendig sind.
+§ 49. (1) Postdiensteanbieter sind verpflichtet, der Bundesministerin für Verkehr, Innovation und Technologie und der Regulierungsbehörde auf schriftliches Verlangen die Auskünfte in elektronisch verarbeitbarer Form zu erteilen, die für diese Organe jeweils für den Vollzug dieses Gesetzes und der einschlägigen internationalen Vorschriften notwendig sind.
 (2) Diese Informationen sind binnen der hiefür gesetzten Frist und nach dem Zeitplan und in den Einzelheiten vorzulegen, die verlangt werden. Die verlangten Informationen müssen für die Wahrnehmung der gesetzlich übertragenen Aufgaben erforderlich sein. Das Verlangen ist zu begründen und dem Betroffenen mitzuteilen, für welchen Zweck die bereitgestellten Informationen benutzt werden sollen. Die Regulierungsbehörde oder die von ihr Beauftragten sind zu diesem Zweck auch berechtigt, in die Geschäftsaufzeichnungen Einsicht zu nehmen.
 (3) Werden die Auskünfte nicht erteilt, hat die Bundesministerin für Verkehr, Innovation und Technologie oder die Regulierungsbehörde darüber mit Bescheid abzusprechen.
 
@@ -555,11 +556,11 @@ zu entsenden. Für jeden Vertreter ist ein Ersatzmitglied zu bestellen. Die Tät
 (2) Bei Ausübung der Maßnahmen nach Abs. 1 hat die Behörde auf die Angemessenheit der Maßnahme im Hinblick auf deren wirtschaftliche Auswirkung auf den Erbringer des Postdienstes Bedacht zu nehmen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40112406","since":"2011-01-01"} -->
+<!-- {"label":"§ 51","id":"NOR40262234","since":"2024-06-06","amended_by":"BGBl. I Nr. 54/2024"} -->
 
 **Aufsichtsverfahren**
 § 51. (1) Hat die Regulierungsbehörde Anhaltspunkte dafür, dass ein Postdiensteanbieter gegen die Vorschriften dieses Bundesgesetzes, gegen die Bestimmungen einer auf Grund dieses Bundesgesetzes erlassenen Verordnung oder gegen einen auf Grund dieses Bundesgesetzes erlassenen Bescheid verstößt, hat sie dies dem Unternehmen mitzuteilen und gleichzeitig Gelegenheit einzuräumen, zu den Vorhalten Stellung zu nehmen oder etwaige Mängel in angemessener Frist nach Erhalt der Mitteilung abzustellen.
-(2) Die Regulierungsbehörde kann die Vorlage von Unterlagen zum Nachweis der Einhaltung der in Abs. 1 genannten Vorschriften in Papierform und elektronisch verarbeitbarer Form verlangen und diese auch durch Sachverständige überprüfen lassen.
+(2) Die Regulierungsbehörde kann die Vorlage von Unterlagen zum Nachweis der Einhaltung der in Abs. 1 genannten Vorschriften in elektronisch verarbeitbarer Form verlangen und diese auch durch Sachverständige überprüfen lassen.
 (3) Stellt die Regulierungsbehörde fest, dass nach Ablauf der gesetzten Frist die Verstöße, deretwegen das Aufsichtsverfahren eingeleitet wurde, nicht abgestellt sind, ordnet sie mit Bescheid die gebotenen, angemessenen Maßnahmen an, die die Einhaltung der verletzten Bestimmungen sicherstellen, und setzt eine angemessene Frist fest, innerhalb der der Maßnahme zu entsprechen ist.
 (4) Die Zuwiderhandlung ist von der Regulierungsbehörde mit Bescheid festzustellen. Für den Fall, dass ein Verstoß nach Abs. 1 bereits abgestellt wurde, ist dies ebenfalls mit Bescheid festzustellen.
 (5) Partei in diesem Verfahren ist der Postdiensteanbieter, auf den sich die Aufsichtsmaßnahmen nach Abs. 1 bis 3 beziehen.
@@ -594,7 +595,7 @@ zu entsenden. Für jeden Vertreter ist ein Ersatzmitglied zu bestellen. Die Tät
 (2) Die RTR-GmbH hat die Beschwerden zu überprüfen. Ergibt die Überprüfung Grund zur Annahme, dass der Universaldienst beeinträchtigt sein könnte, so hat sie die Beschwerde ohne unnötigen Aufschub an die Post-Control-Kommission weiterzuleiten. Diese hat entsprechende Aufsichtsmaßnahmen einzuleiten. Der Beschwerdeführer ist über das Ergebnis der Überprüfung zu informieren.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40112410","since":"2011-01-01"} -->
+<!-- {"label":"§ 55","id":"NOR40262235","since":"2024-06-06","amended_by":"BGBl. I Nr. 54/2024"} -->
 
 **6. Abschnitt**
 **Strafbestimmungen**
@@ -615,7 +616,7 @@ zu entsenden. Für jeden Vertreter ist ein Ersatzmitglied zu bestellen. Die Tät
 - 13. entgegen § 34 Abs. 6 und 7 als Gebäudeeigentümer nicht dafür sorgt, dass Hausbriefkästen oder Hausbrieffachanlagen bei Neuerrichtung eines Gebäudes oder bei Austausch einer Hausbrieffachanlage den Anforderungen gemäß § 34 Abs. 2, 4 und 5 entsprechen oder entgegen § 34 Abs. 8 als Gebäudeeigentümer die Errichtung bzw. den Austausch von Hausbrieffachanlagen nicht gestattet oder entgegen § 34 Abs. 8 und 9 oder § 35 Abs. 1 als Universaldienstbetreiber die Finanzierung des Austausches nicht übernimmt oder nicht dafür sorgt, dass eine bestehende Hausbrieffachanlage den Anforderungen des § 34 Abs. 2, 4 und 5 entspricht;
 - 14. Aufträgen gemäß § 49 Abs. 1 nicht innerhalb der gesetzten Frist nachkommt;
 - 15. entgegen § 49 Abs. 1 von der Bundesministerin für Verkehr, Innovation und Technologie oder von der Regulierungsbehörde verlangten Auskünfte nicht erteilt;
-- 16. entgegen § 7 Abs. 6, § 32 Abs. 6, § 34 Abs. 10, § 36 Abs. 2, § 49 Abs. 1 und § 51 Abs. 2 der Regulierungsbehörde die verlangten Unterlagen nicht in Papierform und in elektronischer verarbeitbarer Form übermittelt.
+- 16. entgegen § 7 Abs. 6, § 32 Abs. 6, § 34 Abs. 10, § 36 Abs. 2, § 49 Abs. 1 und § 51 Abs. 2 der Regulierungsbehörde die verlangten Unterlagen nicht in elektronischer verarbeitbarer Form übermittelt.
 - 17. einer auf Grund dieses Bundesgesetzes erlassenen Verordnung oder einem auf Grund dieses Bundesgesetzes erlassenen Bescheid zuwiderhandelt.
 (2) Eine Verwaltungsübertretung gemäß Abs. 1 liegt nicht vor, wenn die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
 (3) Die Behörde kann Verpflichteten, welche die Verpflichtungen nach diesem Bundesgesetz verletzen, darauf hinweisen und ihnen auftragen, den gesetzmäßigen Zustand innerhalb einer von ihr festgelegten angemessenen Frist herzustellen, wenn Gründe zur Annahme bestehen, dass auch ohne Straferkenntnis ein rechtskonformes Verhalten erfolgen wird. Dabei hat sie auf die mit einer solchen Aufforderung verbundenen Rechtsfolgen hinzuweisen.
