@@ -2000,7 +2000,7 @@ Für die Änderung dieser Arbeitsstätten ist eine Bewilligung gemäß § 92 Abs
 (7) Wurden Verwaltungsübertretungen nach Abs. 1, 2, 3, 5 und 6 nicht im Inland begangen, gelten sie als an jenem Ort begangen, an dem sie festgestellt wurden.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40245748","since":"2022-07-28","amended_by":"BGBl. I Nr. 115/2022"} -->
+<!-- {"label":"§ 131","id":"NOR40262245","since":"2024-06-06","amended_by":"BGBl. I Nr. 56/2024"} -->
 
 **Inkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1995 in Kraft, soweit im 9. Abschnitt nicht anderes bestimmt ist.
@@ -2027,6 +2027,7 @@ Für die Änderung dieser Arbeitsstätten ist eine Bewilligung gemäß § 92 Abs
 (18) Das Inhaltsverzeichnis zu § 52a und § 56 sowie § 16 Abs. 1, § 52a samt Überschrift, § 56 samt Überschrift, § 77 Z 4a, § 77a Abs. 2, § 78a Abs. 1, § 82 Z 4a, § 99 Z 2, § 112 Abs. 3 und § 130 Abs. 1 Z 13, 20 und 21 in der Fassung BGBl. I Nr. 126/2017 treten am 1. August 2017 in Kraft. Zum gleichen Zeitpunkt tritt § 62 Abs. 7 außer Kraft. Das Inhaltsverzeichnis zu § 30 und § 30 samt Überschrift in der Fassung BGBl. I Nr. 126/2017 treten am 1. Mai 2018 in Kraft.
 (19) Die § 57 Abs. 4, 78a Abs. 1, 89 Abs. 1 und 91 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
 (20) Das Inhaltsverzeichnis zu § 82c, § 96a und § 127a, § 11 Abs. 5, § 77a Abs. 3a, § 78 Abs. 2a (Anm.: offensichtlich gemeint § 78a Abs. 2a) und § 82c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2022 treten mit 1. Juli 2022 in Kraft.
+(21) Das Inhaltsverzeichnis zu § 101a und § 101a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2024 treten mit 1. Jänner 2024 in Kraft.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR40144462","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
