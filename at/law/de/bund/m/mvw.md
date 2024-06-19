@@ -46,19 +46,19 @@ language_status: "official"
 - 10. Tagesmischprobe: eine über die tatsächliche Abwasserablaufzeit innerhalb eines Zeitraumes von 24 Stunden mengenproportional gezogene Mischprobe.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40214662","since":"2019-05-24"} -->
+<!-- {"label":"§ 4","id":"NOR40262660","since":"2024-06-19","amended_by":"BGBl. II Nr. 159/2024"} -->
 
 **Anforderungen an die Überwachung der Begrenzung für Abwasseremissionen und zur Messung von Emissionen aus Punktquellen**
 § 4. (1) Die in Anlage A genannten Vorschriften legen methodische Anforderungen an die Überwachung der Begrenzung für Abwasseremissionen und zur Messung von Emissionen aus Punktquellen fest. Unter Methodenvorschriften werden insbesondere Vorschriften betreffend die Abwassermengenmessung sowie die Probenahme von Abwasser und Probenbehandlung (Probenkonservierung und -homogenisierung), die Analyse, die Art der Messung der Abwasserparameter und die Qualitätssicherung verstanden. Sie sind im Rahmen der Allgemeinen Abwasseremissionsverordnung (AAEV), BGBl. II Nr. 186/1996 in der Fassung der Verordnung BGBl. II Nr. 63/2018, und der branchenspezifischen Abwasseremissionsverordnungen gemäß § 4 Abs. 3 AAEV sowie der Emissionsregisterverordnung 2017 (EmRegV-OW 2017), BGBl. II Nr. 207/2017 in der Fassung der Verordnung BGBl. II Nr. 63/2018, anzuwenden.
 (2) Die Abwassermengenmessung ist entsprechend der allgemeinen Vorgaben des Abschnittes I der Anlage A, die Probenahme von Abwasser und Probenbehandlung (Probenkonservierung und-homogenisierung) sind entsprechend der allgemeinen Vorgaben des Abschnittes I und der konkretisierten Vorgaben des Abschnittes II der Anlage A vorzunehmen, sofern nicht in Abschnitt V abweichende Bestimmungen festgelegt werden. Die Entnahme einer Abwasserprobe aus einem Abwasserstrom hat an einer Stelle zu erfolgen, an der die entnommene Probe repräsentativ ist für die Beschaffenheit des Gesamtabwassers oder an der durch äußere technische Maßnahmen die Repräsentativität der Probe für den Gesamtabwasserstrom sichergestellt werden kann. Für einen rasch veränderlichen Parameter, der nicht unmittelbar nach der Probenahme untersucht wird, sind Probenkonservierungsmaßnahmen vorzusehen.
-(3) Die Art der Probenahme von Abwasser wird für jeden Parameter in Spalte 3 des Abschnittes II und des Abschnittes VI der Anlage A festgelegt:
+(3) Die Art der Probenahme von Abwasser wird für jeden Parameter in Spalte 3 der Abschnitte II, VI und VII der Anlage A festgelegt:
 - 1. Die Konzentration und Fracht des Abwasserparameters sind an Hand einer mengenproportionalen nicht abgesetzten homogenisierten Tagesmischprobe (mit „M“ abgekürzt) zu bestimmen. Bei der diskontinuierlichen Entleerung eines Stapelbehälters gilt die Stichprobe als mengenproportionale Probenahme für das entleerte Abwasservolumen.
 - 2. Die Konzentration und Fracht des Abwasserparameters sind an Hand von Stichproben (mit „S“ abgekürzt) zu bestimmen. Die tägliche Häufigkeit und die Intervalle der Stichprobenahme sind in Abhängigkeit vom Abflussverhalten des Abwasserparameters festzulegen. Konzentration und Fracht sind mengenproportional (in Ausnahmefällen zeitproportional) zu ermitteln.
 Für einzelne Parameter bestimmter branchenspezifischer Abwasseremissionsverordnungen werden von den in den Z 1 und 2 festgelegten Probenahmearten abweichende oder spezielle Bestimmungen zur Probenahme in Abschnitt V festgelegt.
-(4) Die Analyse der Parameter zur Überwachung der Begrenzung für Abwasseremissionen und zur Messung von Emissionen aus Punktquellen ist entsprechend den Analysemethoden der Spalte 2 des Abschnittes II und des Abschnittes VI der Anlage A oder gleichwertigen Analysemethoden vorzunehmen:
+(4) Die Analyse der Parameter zur Überwachung der Begrenzung für Abwasseremissionen und zur Messung von Emissionen aus Punktquellen ist entsprechend den Analysemethoden der Spalte 2 der Abschnitte II, VI und VII der Anlage A oder gleichwertigen Analysemethoden vorzunehmen:
 - 1. Im Rahmen der Eigenüberwachung gilt eine Analysemethode als gleichwertig, wenn ihre Bestimmungsgrenze bei höchstens 30% der zu überwachenden Emissionsbegrenzung liegt.
 - 2. Im Rahmen der Fremdüberwachung gilt eine Analysemethode als gleichwertig, wenn sie den Anforderungen der DIN 38402-71 (DEV A 71), „Gleichwertigkeit von zwei Analyseverfahren auf Grund des Vergleichs von Analyseergebnissen und deren statistischer Auswertung; Vorgehensweise für quantitative Merkmale mit kontinuierlichem Wertespektrum“, November 2002, entspricht.
-Sind für einen Parameter in Spalte 2 des Abschnittes II und des Abschnittes VI der Anlage A mehrere Methoden angegeben, können diese alternativ angewendet werden. Die Analyse der Prioritären Stoffe im Abwasser im Rahmen der Messung von Emissionen aus Punktquellen gemäß EmRegV-OW 2017 ist mit jenen Analysemethoden vorzunehmen, die die in Spalte 5 des Abschnittes VI der Anlage A vorgegebenen MBG erreichen.
+Sind für einen Parameter in Spalte 2 der Abschnitte II, VI und VII der Anlage A mehrere Methoden angegeben, können diese alternativ angewendet werden. Die Analyse der Prioritären Stoffe im Abwasser im Rahmen der Messung von Emissionen aus Punktquellen gemäß EmRegV-OW 2017 ist mit jenen Analysemethoden vorzunehmen, die die in Spalte 5 des Abschnittes VI der Anlage A vorgegebenen MBG erreichen. Die Analyse der in Abwasseremissionsverordnungen genannten BVT-Beobachtungsparameter, die nicht als Prioritäre Stoffe in Abschnitt VI der Anlage A genannt sind, ist mit jenen Analysemethoden vorzunehmen, die die in Spalte 5 des Abschnittes VII der Anlage A vorgegebenen MBG erreichen.
 (5) Die Art der Messung der Abwasserparameter wird für jeden Parameter in Spalte 4 des Abschnittes II und des Abschnittes VI der Anlage A festgelegt:
 - 1. Der Abwasserparameter ist direkt im Abwasser oder aus der unfiltrierten Probe (mit „D“ abgekürzt) zu bestimmen. Schreibt eine bestimmte Methode aus gerätetechnischen Gründen die Filtration der Probe zur Entfernung störender Partikel vor, ist diesen Vorgaben zu entsprechen. In diesen Fällen darf die Filtration den Gehalt des Parameters nicht verändern.
 - 2. Der Abwasserparameter ist aus der unfiltrierten Probe nach Aufschluss (Gesamtgehalt – mit „G“ abgekürzt) zu bestimmen.
@@ -160,12 +160,13 @@ Institute, die über eine Akkreditierung gemäß Bundesgesetz über die Akkredit
 § 8. Für eine bei Inkrafttreten dieser Verordnung bestehende Abwassereinleitung gemäß §§ 32 und 32b WRG 1959 sind die in Anlagen A bis C beschriebenen Methoden und technischen Normen anzuwenden. Dabei ist für den Parameter „Fischtoxizität“ die Methode des Parameters „Fischeitoxizität“ und für den Parameter „Summe der Kohlenwasserstoffe“ die Methode des Parameters „Kohlenwasserstoff-Index“ heranzuziehen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40219204","since":"2019-11-19","amended_by":"BGBl. II Nr. 332/2019"} -->
+<!-- {"label":"§ 9","id":"NOR40262661","since":"2024-06-19","amended_by":"BGBl. II Nr. 159/2024"} -->
 
 **Inkrafttreten**
 § 9. (1) Diese Verordnung tritt zum gleichen Zeitpunkt wie die Methodenanpassungsverordnung Wasser, BGBl. II Nr. 128/2019, in Kraft.
 (2) Die Anlagen A bis D in der Fassung der Verordnung BGBl. II Nr. 133/2019, treten am 24. Mai 2019 in Kraft.
 (3) Anlage A Abschnitt V in der Fassung der Verordnung BGBl. II Nr. 332/2019 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(4) § 4 Abs. 3 bis 4 und Anlage A in der Fassung der Verordnung BGBl. II Nr. 159/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40214668","since":"2019-05-24"} -->
@@ -179,7 +180,7 @@ Institute, die über eine Akkreditierung gemäß Bundesgesetz über die Akkredit
 - 5. Richtlinie 2010/75/EU über Industrieemissionen (integrierte Vermeidung und Verminderung der Umweltverschmutzung) (im Folgenden: IE-Richtlinie) (ABl. Nr. L 334 vom 17.12.2010 S. 17, in der Fassung der Berichtigung ABl. Nr. L 158 vom 19.06.2012 S. 25).
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40219205","since":"2019-11-19","amended_by":"BGBl. II Nr. 332/2019"} -->
+<!-- {"label":"Anl. 1","id":"NOR40262662","since":"2024-06-19","amended_by":"BGBl. II Nr. 159/2024"} -->
 
 **Anlage A**
 **Methodenvorschriften für Emissionsmessungen**
@@ -798,6 +799,12 @@ Die Analyse der Prioritären Stoffe im Abwasser im Rahmen der Messung von Emissi
 - g) Dampfraumanalyse mit massenspektrometrischem Detektor.
 - h) In Abweichung von der Norm ist zur Vermeidung falsch positiver Befunde von Diuron anstelle des Reversed-Phase-C18-Festphasenmaterials ein schwach polares Material (zB polar modifiziertes Polystyrol-Divinylbenzol-Copolymer) zu verwenden.
 - i) Die angegebene Mindestbestimmungsgrenze kann zB mit Gaschromatographie-Hochauflösungsmassenspektrometrie-Kopplung (GC-HRMS) nach Anreicherung durch Flüssig-Flüssig-Extraktion erreicht werden.
+**Abschnitt VII**
+Die Analyse der in den Abwasseremissionsverordnungen genannten BVT-Beobachtungsparameter im Abwasser für die Meldung gemäß § 5 Abs. 1 EmRegV-OW 2017 ist mit folgenden Analysenmethoden vorzunehmen:
+| 1 | 2 | 3 | 4 | 5 |
+| Parameter | Methode | Probe | Messung | MBG |
+| Chlorid | ÖNORM EN ISO 10304-1; 2016-03-01; | M | D | 1,0 mg/l |
+| ÖNORM EN ISO 15682; 2002-01-01 | M | D | 1,0 mg/l |
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40214705","since":"2019-05-24","amended_by":"BGBl. II Nr. 133/2019"} -->
