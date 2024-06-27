@@ -313,11 +313,11 @@ Eine positive Beurteilung ist bei den Beurteilungsstufen gemäß Z 1 und 2 gegeb
 (3) Die Beurteilung, ob gerechtfertigte Abwesenheitsgründe im Sinne der Lehrgangsordnung vorliegen, obliegt dem/der Lehrgangsleiter/in nach Anhörung des/der Teilnehmers/-in und erforderlichenfalls des/der Dienstgebers/-in.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40156465","since":"2013-10-01"} -->
+<!-- {"label":"§ 26","id":"NOR40262726","since":"2024-06-27","amended_by":"BGBl. II Nr. 164/2024"} -->
 
 **Kommissionelle Abschlussprüfung – Wiederholungsmöglichkeiten**
 § 26. (1) Wird die kommissionelle Abschlussprüfung mit „nicht bestanden“ beurteilt, darf diese zweimal vor der Prüfungskommission wiederholt werden.
-(2) Die erste Wiederholung der kommissionellen Abschlussprüfung ist innerhalb von drei Monaten nach der ersten kommissionellen Abschlussprüfung, die zweite Wiederholung ist innerhalb von drei Monaten nach dem Termin der ersten Wiederholung vorzusehen.
+(2) Die erste Wiederholung der kommissionellen Abschlussprüfung ist innerhalb von sechs Monaten nach der ersten kommissionellen Abschlussprüfung, die zweite Wiederholung ist innerhalb von sechs Monaten nach dem Termin der ersten Wiederholung vorzusehen.
 (3) Die Termine für die Wiederholung der kommissionellen Abschlussprüfung sind von der Lehrgangsleitung festzusetzen.
 (4) Wird die zweite Wiederholungsprüfung der kommissionellen Abschlussprüfung mit „nicht bestanden“ beurteilt, scheidet der/die Teilnehmer/in automatisch aus dem Lehrgang aus. Die theoretische Ausbildung kann gemäß § 27 wiederholt werden.
 
@@ -587,16 +587,24 @@ mindestens 50 Jahre ab Ablegung der kommissionellen Abschlussprüfung aufzubewah
 (3) Die Ausstellung der Bestätigung mittels automationsunterstützter Datenverarbeitung ist zulässig.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40156487","since":"2013-10-01"} -->
+<!-- {"label":"§ 48","id":"NOR40262727","since":"2024-06-27","amended_by":"BGBl. II Nr. 164/2024"} -->
 
 **Bestätigung über die Ergänzungsausbildung**
 § 48. (1) Über die im Rahmen der Ergänzungsausbildung absolvierten Ergänzungsprüfungen ist eine Bestätigung gemäß dem Muster der Anlage 11 auszustellen. Die nicht zutreffenden geschlechtsspezifischen Bezeichnungen sind zu streichen. Es ist zulässig, Bestätigungen nur mit den jeweils erforderlichen geschlechtsspezifischen Bezeichnungen auszustellen.
 (2) Die Bestätigung gemäß Abs. 1 ist vom/von der Vorsitzenden der Prüfungskommission zu unterzeichnen.
-(3) Der/Die Landeshauptmann/Landeshauptfrau hat im Nostrifikationsbescheid einzutragen:
+(3) Die Österreichische Zahnärztekammer hat im Nostrifikationsbescheid einzutragen:
 - 1. die erfolgreiche Absolvierung der Ergänzungsausbildung,
 - 2. die gemäß § 44 Abs. 2 ohne Erfolg absolvierte Ergänzungsausbildung und
 - 3. den Abbruch der Ergänzungsausbildung durch den/die Nostrifikanten/-in gemäß § 44 Abs. 3.
 (4) Die Ausstellung der Bestätigung mittels automationsunterstützter Datenverarbeitung ist zulässig.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR40262728","since":"2024-06-27","amended_by":"BGBl. II Nr. 164/2024"} -->
+
+**6. Hauptstück**
+**Inkrafttreten**
+§ 49. (1) Der Eintrag zum 6. Hauptstück in der Inhaltsübersicht sowie § 26 Abs. 2, § 48 Abs. 3 und das 6. Hauptstück in der Fassung der Verordnung BGBl. II Nr. 164/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(2) § 23 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 164/2024 tritt mit 1. September 2024 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40156488","since":"2013-10-01"} -->
