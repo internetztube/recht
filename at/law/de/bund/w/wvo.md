@@ -1027,7 +1027,7 @@ Im Donauraum gelten diese Bestimmungen nicht für die Benutzung der Geräte, son
 - 3. Schnelle Schiffe in Fahrt müssen ein Radargerät benutzen.
 
 ## § 407
-<!-- {"label":"§ 407","id":"NOR40253830","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
+<!-- {"label":"§ 407","id":"NOR40253871","since":"2024-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 4.07 Automatisches Identifikationssystem für die Binnenschifffahrt (Inland-AIS) und System zur elektronischen Darstellung von Binnenschifffahrtskarten und von damit verbundenen Informationen (Inland ECDIS)
 - 1. Fahrzeuge müssen mit einem Inland-AIS-Gerät ausgerüstet sein, das den Vorschriften des Internationalen Standards für Schiffsverfolgung und Aufspürung in der Binnenschifffahrt (VTT) (Resolution Nr. 63) bzw. in der Europäischen Union der Durchführungsverordnung (EU) Nr. 415/2007 zu den technischen Spezifikationen für Schiffsverfolgungs- und aufspürungssysteme nach Artikel 5 der Richtlinie 2005/44/EG, ABl. L 105 vom 23.4.2007, S. 35, geändert durch die Durchführungsverordnung (EU) Nr. 689/2012, ABl. L 202 vom 28.7.2012, S. 5, und der Vollzugsordnung für den Funkdienst der ITU entspricht. Diese Geräte müssen gemäß den Vorschriften der zuständigen Behörde zertifiziert und installiert und in gutem Betriebszustand sein. Die zuständige Behörde kann die Seeschiffe von diesen Vorschriften befreien. In Österreich müssen die Geräte auch den diesbezüglichen Vorschriften der geltenden UNECE-Resolution über die technischen Vorschriften für Binnenschiffe (Resolution 61) bzw. der geltenden Richtlinie 2016/1629/EU entsprechen. Die Bestimmungen dieser Z 1 gelten in Österreich auch für Seeschiffe.
@@ -1068,6 +1068,7 @@ Diese Vorschriften gelten nicht für folgende Fahrzeuge:
 - 8. Kleinfahrzeuge, die AIS nutzen, müssen zusätzlich mit einer in einem guten Betriebszustand befindlichen und auf Empfang geschalteten Sprechfunkanlage für den Verkehrskreis Schiff-Schiff ausgerüstet sein.
 - 9. Für Fahrzeuge, die ein nach den Vorschriften der IMO typzugelassenes AIS-Gerät der Klasse A oder ein AIS-Gerät der Klasse B verwenden, gelten die Regelungen nach Z 1 entsprechend.
 - 10. In Österreich hat der Schiffsführer die über Inland-AIS empfangenen Daten als Hinweise im Rahmen der allgemeinen Sorgfaltspflicht zu berücksichtigen.
+- 11. In Österreich müssen Fahrzeuge gemäß Z 1, ausgenommen Fähren, auch mit Inland-ECDIS-Geräten, die mit den Inland-AIS-Geräten verbunden sind, ausgerüstet sein. Die Inland-ECDIS-Geräte müssen für den Navigationsmodus zugelassen sein oder den Mindestanforderungen für Inland ECDIS im Informationsmodus gemäß Durchführungsverordnung (EU) 2018/1973 zur Änderung der Durchführungsverordnung (EU) Nr. 909/2013 zu den technischen Spezifikationen für das System zur elektronischen Darstellung von Binnenschifffahrtskarten und von damit verbundenen Informationen (Inland ECDIS), ABl. Nr. L 324 vom 19.12.2018 S. 1, entsprechen.
 
 ## § 501
 <!-- {"label":"§ 501","id":"NOR40212792","since":"2019-02-01"} -->
