@@ -13,20 +13,21 @@ language_status: "official"
 # KommAustria-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40134533","since":"2011-12-28","amended_by":"BGBl. I Nr. 125/2011"} -->
+<!-- {"label":"§ 1","id":"NOR40263229","since":"2024-07-01","amended_by":"BGBl. I Nr. 90/2024"} -->
 
 **1. Abschnitt**
 **Regulierungsbehörde**
 **Kommunikationsbehörde Austria**
 § 1. (1) Zur Verwaltungsführung und Besorgung der Regulierungsaufgaben im Bereich der elektronischen Audiomedien und der elektronischen audiovisuellen Medien einschließlich der Aufsicht über den Österreichischen Rundfunk und seine Tochtergesellschaften, ist die Kommunikationsbehörde Austria („KommAustria“) eingerichtet.
 (2) Der KommAustria obliegt weiters die Förderungsverwaltung für Medien nach Maßgabe bundesgesetzlicher Vorschriften.
-(3) Der KommAustria obliegt schließlich die Kontrolle der Bekanntgabepflicht von Medienkooperationen, Werbeaufträgen und Förderungen nach Maßgabe bundesgesetzlicher Vorschriften.
+(3) Der KommAustria obliegt die Kontrolle der Bekanntgabepflicht von Medienkooperationen, Werbeaufträgen und Förderungen sowie die Besorgung weiterer Aufgaben im Medienbereich nach Maßgabe bundesgesetzlicher Vorschriften.
+(4) Die KommAustria ist zuständige Behörde für die Wahrnehmung der Aufgaben gemäß § 2 Abs. 1 des Koordinator-für-digitale-Dienste-Gesetzes (KDDG), BGBl. I Nr. 182/2023.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40258341","since":"2024-02-17","amended_by":"BGBl. I Nr. 182/2023"} -->
+<!-- {"label":"§ 2","id":"NOR40263230","since":"2024-07-01","amended_by":"BGBl. I Nr. 90/2024"} -->
 
 **Aufgaben und Ziele der KommAustria**
-§ 2. (1) Die Verwaltungsführung und Besorgung der Regulierungsaufgaben im Sinne des § 1 Abs. 1 umfasst die der KommAustria durch gesonderte bundesgesetzliche Vorschriften zugewiesenen Aufgaben, insbesondere:
+§ 2. (1) Die Verwaltungsführung und Besorgung der Regulierungsaufgaben im Sinne des § 1 Abs. 1 und 3 umfasst die der KommAustria durch gesonderte bundesgesetzliche Vorschriften zugewiesenen Aufgaben, insbesondere:
 - 1. Zuordnungs- und Zulassungsverfahren nach dem PrR-G, BGBl. I Nr. 32/2001, und dem AMD-G, BGBl. I Nr. 84/2001,
 - 2. Verfahren zur Mitbenützung von Sendeanlagen nach § 8 ORF-G, BGBl. I Nr. 83/2001,
 - 3. Vorbereitung, Einführung und Weiterentwicklung von digitalem Rundfunk,
@@ -42,8 +43,9 @@ language_status: "official"
 - 13. Wahrnehmung der Aufgaben nach dem 9a. Abschnitt des AMDG,
 - 14. Wahrnehmung der Aufgaben nach dem 9b. Abschnitt des AMDG,
 - 15. Wahrnehmung der Aufgaben nach dem KoordinatorfürdigitaleDienste-Gesetz – KDDG, BGBl. I Nr. 182/2023,
-- 16. Wahrnehmung der Aufsicht über Anbieter großer Online-Plattformen gemäß § 89c des Urheberrechtsgesetzes, BGBl. Nr. 111/1936 und
-- 17. Wahrnehmung der Aufgaben nach dem Terrorinhalte-Bekämpfungs-Gesetz – TIB-G, BGBl. I Nr. 80/2023, in Durchführung von Art. 12 Abs. 1 der Verordnung (EU) Nr. 784/2021 zur Bekämpfung der Verbreitung terroristischer Online-Inhalte, ABl. Nr. L 172 vom 17.05.2021 S. 79.
+- 16. Wahrnehmung der Aufsicht über Anbieter großer Online-Plattformen gemäß § 89c des Urheberrechtsgesetzes, BGBl. Nr. 111/1936,
+- 17. Wahrnehmung der Aufgaben nach dem Terrorinhalte-Bekämpfungs-Gesetz – TIB-G, BGBl. I Nr. 80/2023, in Durchführung von Art. 12 Abs. 1 der Verordnung (EU) Nr. 784/2021 zur Bekämpfung der Verbreitung terroristischer Online-Inhalte, ABl. Nr. L 172 vom 17.05.2021 S. 79 und
+- 18. die Abgabe von Stellungnahmen in Verfahren vor der Datenschutzbehörde gemäß § 9 Abs. 1 oder 1a des Datenschutzgesetzes – DSG, BGBl. I Nr. 165/1999.
 (2) Die Förderungsverwaltung im Bereich der Medien im Sinne des § 1 Abs. 2 umfasst die der KommAustria durch gesonderte gesetzliche Bestimmungen übertragenen Aufgaben, insbesondere:
 - 1. Verwaltung und Vergabe der Mittel nach dem PresseFG 2004, BGBl. I Nr. 136/2003,
 - 2. Verwaltung und Vergabe der Mittel nach Abschnitt II des PubFG, BGBl. Nr. 369/2004,
@@ -59,9 +61,8 @@ language_status: "official"
 - 7. die Schaffung und Bewahrung einer modernen und qualitativ hoch stehenden Kommunikationsinfrastruktur zur Förderung der Standortqualität auf hohem Niveau;
 - 8. die Förderung der Wirksamkeit der Instrumente der Selbstkontrolle;
 - 9. die Sicherstellung geeigneter Maßnahmen der Plattform-Anbieter (§ 2 Z 37a AMDG) zum Schutz der Allgemeinheit vor verbotenen und schädlichen Inhalten;
-- 10. Sicherstellung effektiver und transparenter Maßnahmen der Diensteanbieter von Kommunikationsplattformen;
-- 11. Sicherstellung des Schutzes der Anliegen von Nutzern großer Online-Plattformen mittels Aufsicht über die Bereitstellung von Informationen und die Einrichtung von Beschwerdeverfahren durch die Anbieter solcher Plattformen und
-- 12. die Gewährleistung einer offenen und demokratischen Gesellschaft durch Bekämpfung des Missbrauchs von Hostingdiensten für die Verbreitung terroristischer Online-Inhalte.
+- 10. Sicherstellung des Schutzes der Anliegen von Nutzern großer Online-Plattformen mittels Aufsicht über die Bereitstellung von Informationen und die Einrichtung von Beschwerdeverfahren durch die Anbieter solcher Plattformen und
+- 11. die Gewährleistung einer offenen und demokratischen Gesellschaft durch Bekämpfung des Missbrauchs von Hostingdiensten für die Verbreitung terroristischer Online-Inhalte.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40255593","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
@@ -166,7 +167,7 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
 (3) Die Geschäftsordnung und die Geschäftsverteilung sind in geeigneter Weise zu veröffentlichen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40258342","since":"2024-02-17","amended_by":"BGBl. I Nr. 182/2023"} -->
+<!-- {"label":"§ 13","id":"NOR40263231","since":"2024-07-01","amended_by":"BGBl. I Nr. 90/2024"} -->
 
 **Zuständigkeit**
 § 13. (1) Die KommAustria besorgt jene Aufgaben, die ihr in § 2 dieses Bundesgesetzes sowie auf Grund gesonderter bundesgesetzlicher Regelungen zugewiesen sind.
@@ -192,6 +193,7 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
   - d) Angelegenheiten der Organe des Österreichischen Rundfunks und ihrer Beschlüsse;
   - e) Angelegenheiten des Wettbewerbsverhaltens des Österreichischen Rundfunks und der wirtschaftlichen Gebarung, soweit diese durch das ORF-Gesetz der Regulierungsbehörde zugewiesen ist;
   - f) sonstige Verfahren über Beschwerden und Anträge.
+- 14. die Abgabe von Stellungnahmen in Verfahren vor der Datenschutzbehörde gemäß § 9 Abs. 1 oder 1a DSG.
 (4) Folgende Angelegenheiten sind jedenfalls durch Einzelmitglieder zu erledigen:
 - 1. bei elektronischen Audiomedien und elektronischen audiovisuelle Medien:
   - a) Zuordnungs- und Zulassungsverfahren nach dem PrR-G und AMD-G, sofern es sich um Einparteienverfahren handelt, sowie Ausschreibungen von Amts wegen;
@@ -255,14 +257,14 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
 (5) Dem Aufsichtsrat der RTR-GmbH haben je ein fachkundiger Vertreter des Bundeskanzleramtes und des Bundesministeriums für Verkehr, Innovation und Technologie sowie je ein vom Bundeskanzler und ein vom Bundesminister für Verkehr, Innovation und Technologie bestelltes weiteres Mitglied anzugehören. Ferner gehören jeweils ein von der Vollversammlung der KommAustria und ein von der Telekom-Control-Kommission bestimmtes Mitglied dem Aufsichtsrat an.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40260249","since":"2024-02-17","amended_by":"BGBl. I Nr. 6/2024"} -->
+<!-- {"label":"§ 17","id":"NOR40263232","since":"2024-07-01","amended_by":"BGBl. I Nr. 90/2024"} -->
 
 **Aufgaben der RTR-GmbH**
-§ 17. (1) Die RTR-GmbH bildet den Geschäftsapparat der KommAustria im Bereich der elektronischen Audiomedien und elektronischen audiovisuellen Medien und der Förderungsverwaltung für Medien. Dabei unterstützt sie die KommAustria unter deren fachlicher Leitung und Weisung bei der Erfüllung der der KommAustria gesetzlich übertragenen Aufgaben und Ziele (§ 2). Soweit die RTRGmbH, Fachbereich Medien, zur Unterstützung der KommAustria tätig wird und dabei personenbezogene Daten verarbeitet, wird sie als Auftragsverarbeiter der KommAustria gemäß Art. 4 Z 8 DSGVO tätig. Die Tätigkeit der RTR-GmbH umfasst insbesondere:
+§ 17. (1) Die RTRGmbH bildet den Geschäftsapparat der KommAustria bei allen dieser zukommenden Aufgaben der Regulierung, der Aufsicht und der Förderungsverwaltung. Dabei unterstützt sie die KommAustria unter deren fachlicher Leitung und Weisung bei der Erfüllung der der KommAustria gesetzlich übertragenen Aufgaben und Ziele (§ 2). Soweit die RTRGmbH, Fachbereich Medien, zur Unterstützung der KommAustria tätig wird und dabei personenbezogene Daten verarbeitet, wird sie als Auftragsverarbeiter der KommAustria gemäß Art. 4 Z 8 DSGVO tätig. Die Tätigkeit der RTR-GmbH umfasst insbesondere:
 - 1. die administrative Unterstützung in Verwaltungsverfahren sowie die Information der Öffentlichkeit über die Tätigkeiten der KommAustria und der RTR-GmbH;
 - 2. die fachliche Unterstützung in technischen, wirtschaftlichen und rechtlichen Angelegenheiten in den von dieser zu führenden Verfahren. Der RTR-GmbH obliegt in diesem Bereich insbesondere die Erstellung technischer und wirtschaftlicher Gutachten, die Durchführung von Berechnungen des Versorgungsvermögens und Störpotentials von Übertragungskapazitäten, die Durchführung von Qualitätsmessungen, die Betreuung internationaler Koordinierungsverfahren und die Vorbereitung und Auswertung der Ergebnisse internationaler Konferenzen;
 - 3. die Unterstützung bei der Digitalisierung des Rundfunks in Österreich gemäß dem 6. Abschnitt des AMD-G, insbesondere die organisatorische Betreuung der Digitalen Plattform Austria, die Vorbereitung der Erstellung und Veröffentlichung eines Digitalisierungskonzeptes sowie der Digitalisierungsberichte, die Erstellung technischer Gutachten und die Durchführung von Berechnungen für die frequenztechnische Planung, die Vorbereitung der Ausschreibung der Multiplex-Plattform und der Zulassungsverfahren;
-- 4. die fachliche und administrative Unterstützung in allen Angelegenheiten der Verwaltung und der Vergabe von Fördermitteln nach § 2 Abs. 2 und in den Angelegenheiten nach § 2 Abs. 3.
+- 4. die fachliche und administrative Unterstützung in allen Angelegenheiten der Verwaltung und der Vergabe von Fördermitteln nach § 2 Abs. 2;
 (2) Die RTR-GmbH bildet den Geschäftsapparat der Telekom-Control-Kommission. Dabei unterstützt sie die Telekom-Control-Kommission unter deren fachlicher Leitung und Weisung bei der Erfüllung der der Telekom-Control-Kommission gesetzlich übertragenen Aufgaben (§ 198 TKG 2021) und Ziele (§ 1 Abs. 2 TKG 2021) sowohl durch administrative Unterstützung als auch durch fachliche Unterstützung in technischen, wirtschaftlichen und rechtlichen Angelegenheiten in den von dieser zu führenden Verfahren. Der RTR-GmbH obliegt weiters die Information der Öffentlichkeit über die Tätigkeit der Telekom-Control-Kommission und der RTR-GmbH.
 (3) Die RTR-GmbH bildet den Geschäftsapparat der Post-Control-Kommission. Dabei unterstützt sie die Post-Control-Kommission unter deren fachlicher Leitung bei der Erfüllung und Erreichung der der Post-Control-Kommission gesetzlich übertragenen Aufgaben (§ 40 Postmarktgesetz, BGBl. I Nr. 123/2009) sowohl durch administrative Unterstützung als auch durch fachliche Unterstützung in wirtschaftlichen und rechtlichen Angelegenheiten in den von dieser zu führenden Verfahren. Der RTR-GmbH obliegt weiters die Information der Öffentlichkeit über die Tätigkeit der Post-Control-Kommission und der RTR-GmbH in Angelegenheiten des Postwesens.
 (4) Der RTR-GmbH obliegt unter der Verantwortung des Geschäftsführers für den Fachbereich Telekommunikation und Post die Wahrnehmung der ihr zugewiesenen Aufgaben nach dem TKG 2021, dem Postmarktgesetz, BGBl. I Nr. 123/2009, nach § 7 ECG, BGBl. I Nr. 152/2000, und nach dem KartG 2005.
@@ -272,7 +274,8 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
 - 2. Verwaltung und Vergabe der Mittel aus dem Fernsehfonds Austria;
 - 3. Verwaltung und Vergabe der Mittel aus dem Fonds zur Förderung des nichtkommerziellen Rundfunks;
 - 4. Verwaltung und Vergabe der Mittel aus dem Fonds zur Förderung des privaten Rundfunks;
-- 5. Verwaltung und Vergabe der Mittel aus dem Fonds zur Förderung der digitalen Transformation.
+- 5. Verwaltung und Vergabe der Mittel aus dem Fonds zur Förderung der digitalen Transformation;
+- 6. Verwaltung und Vergabe von Mitteln zur Förderung der Produktion von Audio-Podcasts.
 Die Finanzierung des bei den Tätigkeiten nach Z 1 bis 5 entstehenden Sach- und Personalaufwands erfolgt ausschließlich aus den Mitteln der jeweiligen Fonds.
 (6a) Die RTRGmbH hat ferner unter der Verantwortung des Geschäftsführers für den Fachbereich Medien folgende Aufgaben eigenständig wahrzunehmen:
 - 1. Servicestelle für Initiativen und Informationsangebote im Bereich der Medienkompetenz;
@@ -310,13 +313,13 @@ Die Finanzierung des bei den Tätigkeiten nach Z 1 bis 5 entstehenden Sach- und 
 (8) Erlischt die Funktion des Geschäftsführers gemäß Abs. 6 Z 2 bis 10, ist der Geschäftsführer für den Fachbereich Medien der RTR-GmbH interimistisch mit der Geschäftsführung des Fachbereiches Telekommunikation und Post betraut, bis ein neuer Geschäftsführer in Anwendung von Abs. 1 bestellt worden ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40260242","since":"2024-01-01","amended_by":"BGBl. I Nr. 6/2024"} -->
+<!-- {"label":"§ 18","id":"NOR40263233","since":"2024-07-01","amended_by":"BGBl. I Nr. 90/2024"} -->
 
 **Aufträge und Aufsicht**
 § 18. (1) Im Rahmen ihrer Tätigkeit für die KommAustria ist die RTR-GmbH ausschließlich an die Aufträge und fachlichen Weisungen des Vorsitzenden und der Mitglieder gebunden.
 (2) Im Rahmen ihrer Tätigkeit für die Telekom-Control-Kommission sowie die Post-Control-Kommission ist die RTR-GmbH ausschließlich an die Aufträge und fachlichen Weisungen des Vorsitzenden oder des in der Geschäftsordnung der Telekom-Control-Kommission sowie der Post-Control-Kommission bezeichneten Mitglieds gebunden.
 (3) Unbeschadet der Rechte der Generalversammlung und des Aufsichtsrates gemäß dem GmbH-Gesetz, RGBl. Nr. 58/1906, obliegt die Aufsicht über die Tätigkeit der RTR-GmbH
-- 1. soweit es sich um fachliche und unmittelbar zusammenhängende organisatorische Angelegenheiten im Bereich der elektronischen Audiomedien und der elektronischen audiovisuellen Medien sowie der Förderungsverwaltung der KommAustria im Bereich der Medien und im Bereich der Wahrnehmung der Aufgaben nach dem MedKF-TG oder dem TIB-G handelt, dem Vorsitzenden der KommAustria;
+- 1. soweit es sich um fachliche und unmittelbar zusammenhängende organisatorische Angelegenheiten im Bereich der elektronischen Audiomedien und der elektronischen audiovisuellen Medien sowie der Förderungsverwaltung der KommAustria im Bereich der Medien und im Bereich der Wahrnehmung der Aufgaben nach dem MedKFTG, dem TIBG oder dem KDDG handelt, dem Vorsitzenden der KommAustria;
 - 2. soweit es sich um fachliche und unmittelbar zusammenhängende organisatorische Angelegenheiten im Bereich der von der RTR-GmbH im Fachbereich Medien eigenständig wahrzunehmenden Aufgaben handelt, dem Bundeskanzler;
 - 3. soweit es sich um fachliche und unmittelbar zusammenhängende organisatorische Angelegenheiten im Telekommunikations- und Postbereich handelt, dem Bundesminister für Verkehr, Innovation und Technologie.
 Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTR-GmbH begründete Weisungen erteilen; dies gilt jedoch nicht im Fall der Z 3, soweit die RTR-GmbH Aufgaben nach § 17 Abs. 2 und 3 wahrnimmt. Im Fall der Z 2 und 3 sind diese Weisungen schriftlich zu erteilen und zu veröffentlichen.
@@ -481,6 +484,15 @@ Anm. 1: Die Novellierungsanweisung in Art. 2 Z 13, BGBl. I Nr. 150/2020 lautet: 
 **Besondere Voraussetzungen**
 § 25. In den Richtlinien können für die einzelnen Verwendungszwecke besondere Voraussetzungen wie insbesondere bestimmte Nachweise über das Vorliegen besonderer Erfahrungen, Befugnisse oder Fähigkeiten für die Gewährung von Mitteln oder ein Mindestmaß für den Eigenanteil festgelegt werden.
 
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40263240","since":"2024-07-01","amended_by":"BGBl. I Nr. 90/2024"} -->
+
+**Förderung der Produktion von Audio-Podcasts**
+§ 25a. (1) Zur Unterstützung der Produktion von Serien abonnierbarer und im Internet abrufbarer Audiodateien (Audio-Podcasts) zu den Themenbereichen Medien- und Digitalkompetenz, Information, Kultur, Bildung, Wissenschaft sowie Forschung sind der RTRGmbH jährlich 0,5 Millionen Euro per 1. August aus dem Bundeshaushalt zu überweisen.
+(2) Die Mittel gemäß Abs. 1 sind von der RTRGmbH unter einem gesonderten Konto nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Medien entsprechend den folgenden Bestimmungen zu verwenden.
+(3) Auf die Fördertätigkeit zugunsten der Produktion von Audio-Podcasts finden § 21 Abs. 2, § 23 Abs. 1 und 3 bis 5, § 24 Abs. 1 Z 1 und 2, Abs. 3 bis 5 und § 25 mit der Maßgabe Anwendung, dass in den für diese Förderung erstellten Richtlinien als Fördervoraussetzungen auch Regelungen über die Erscheinungshäufigkeit, Regelmäßigkeit, Mindestdauer, -anzahl und -downloadzahl von Audio-Podcasts einer Serie festzulegen sind.
+(4) Die Beratung der RTRGmbH bei der Vergabe von Mitteln und die Abgabe von Stellungnahmen zu den Förderungsansuchen obliegt dem gemäß § 33h eingerichteten Beirat.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40255597","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
 
@@ -523,18 +535,18 @@ Die Förderung ist hinsichtlich der Z 1 mit 80 %, hinsichtlich der Z 2 und 3 mit
 - 4. durch Verzicht auf die Funktion.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40255598","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
+<!-- {"label":"§ 29","id":"NOR40263235","since":"2024-07-01","amended_by":"BGBl. I Nr. 90/2024"} -->
 
 **Fonds zur Förderung des nichtkommerziellen Rundfunks**
-§ 29. (1) Zur Förderung des privaten nichtkommerziellen Rundfunks und seiner Inhalte sind der RTR-GmbH jährlich 5 Millionen Euro vom Bund in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen. Diese Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung „Fonds zur Förderung des nichtkommerziellen Rundfunks“ nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Medien nach Maßgabe dieses Bundesgesetzes zu verwenden.
+§ 29. (1) Zur Förderung des privaten nichtkommerziellen Rundfunks und seiner Inhalte sind der RTR-GmbH jährlich 6,25 Millionen Euro vom Bund in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen. Diese Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung „Fonds zur Förderung des nichtkommerziellen Rundfunks“ nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Medien nach Maßgabe dieses Bundesgesetzes zu verwenden.
 (2) Die Mittel dienen der Förderung des nichtkommerziellen Rundfunks innerhalb der österreichischen Medienlandschaft sowie seiner Unterstützung in der Erbringung eines vielfältigen und hochwertigen Programmangebots, welches insbesondere einen Beitrag zur Förderung der österreichischen Kultur, des österreichischen und europäischen Bewusstseins sowie der Information und Bildung der Bevölkerung leistet. Die Mittel können nach Maßgabe der zu erstellenden Richtlinien insbesondere für die Förderung des Programmangebotes durch finanzielle Unterstützung der Herstellung und Erstausstrahlung von Sendungen oder der Förderung von Projekten, welche zur Herstellung und Ausstrahlung von Sendungen führen, ferner für die Förderung der facheinschlägigen Aus- und Weiterbildung der programmgestaltenden, kaufmännischen und rundfunktechnischen Mitarbeiter von Veranstaltern oder für die Förderung der Durchführung und Verbesserung qualitativer und quantitativer Reichweitenerhebungen und vergleichbarer Datenerhebungen von oder im Auftrag von Veranstaltern verwendet werden.
 (3) Aus den Mitteln des Fonds können nur nichtkommerzielle Hörfunkveranstalter nach dem PrR-G und nichtkommerzielle Fernsehveranstalter nach dem AMD-G, die audiovisuelle Rundfunkprogramme im Sinne des Artikels I Abs. 1 des Bundesverfassungsgesetzes über die Sicherung der Unabhängigkeit des Rundfunks veranstalten (Veranstalter), sofern sie über eine Zulassung nach dem PrRG oder dem AMDG verfügen oder in einem Verzeichnis nach § 6a Abs. 4 PrRG oder § 3 Abs. 8 AMDG geführt werden, gefördert werden, ebenso nichtkommerzielle Veranstalter, die nicht der österreichischen Rechtshoheit unterliegen, aber ein speziell auf österreichisches Publikum ausgerichtetes Rundfunkprogramm ausstrahlen. Nichtkommerzielle Veranstalter sind solche, die nicht auf Gewinn ausgerichtet sind und deren Programm keine Werbung beinhaltet und die einen offenen Zugang der Allgemeinheit zur Gestaltung von Sendungen ihres Programms gewährleisten. Von der Förderung ausgeschlossen sind nicht der österreichischen Rechtshoheit unterliegende Veranstalter, die von der Veranstaltung von Rundfunk nach § 10 Abs. 2 Z 4 AMD-G oder § 8 Z 4 PrR-G ausgeschlossen wären. Im Rahmen der Ausbildungsförderung können auch Rechtsträger von Veranstaltern gefördert werden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40255599","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
+<!-- {"label":"§ 30","id":"NOR40263236","since":"2024-07-01","amended_by":"BGBl. I Nr. 90/2024"} -->
 
 **Fonds zur Förderung des privaten Rundfunks**
-§ 30. (1) Zur Förderung der Vielfalt der privaten Rundfunkprogramme und ihrer Inhalte sind der RTR-GmbH jährlich 20 Millionen Euro vom Bund zu überweisen, wobei 50 vH der Mittel per 30. Jänner und jeweils 25 vH der Mittel per 30. Juni und per 30. Dezember zu überweisen sind. Diese Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung „Fonds zur Förderung des privaten Rundfunks“ („Privatrundfunkfonds“) nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Medien nach Maßgabe dieser Bestimmung und der hierzu erlassenen Richtlinien zu verwenden.
+§ 30. (1) Zur Förderung der Vielfalt der privaten Rundfunkprogramme und ihrer Inhalte sind der RTR-GmbH jährlich 25 Millionen Euro vom Bund zu überweisen, wobei 50 vH der Mittel per 30. Jänner und jeweils 25 vH der Mittel per 30. Juni und per 30. Dezember zu überweisen sind. Diese Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung „Fonds zur Förderung des privaten Rundfunks“ („Privatrundfunkfonds“) nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Medien nach Maßgabe dieser Bestimmung und der hierzu erlassenen Richtlinien zu verwenden.
 (2) Die Mittel dienen der Förderung des österreichischen dualen Rundfunksystems, der Vielfalt des privaten, hierbei auch des lokalen und regionalen Programmangebots innerhalb der österreichischen Medienlandschaft sowie der Unterstützung der Erbringung eines vielfältigen und hochwertigen Programmangebots, welches insbesondere einen Beitrag zur Förderung der österreichischen Kultur, des österreichischen und europäischen Bewusstseins sowie der Information und Bildung und im Wege des Fernsehens auch zur Förderung der Medienkompetenz der Bevölkerung leistet. § 29 Abs. 2 zweiter Satz ist anzuwenden.
 (3) Aus den Mitteln des Privatrundfunkfonds können Hörfunkveranstalter nach dem PrR-G und Fernsehveranstalter nach dem AMD-G, die audiovisuelle Rundfunkprogramme im Sinne des Artikels I Abs. 1 des Bundesverfassungsgesetzes über die Sicherung der Unabhängigkeit des Rundfunks veranstalten (Veranstalter), sofern sie über eine Zulassung nach dem PrRG oder dem AMDG verfügen oder in einem Verzeichnis nach § 6a Abs. 4 PrRG oder § 3 Abs. 8 AMDG geführt werden, gefördert werden, ebenso Veranstalter, die nicht der österreichischen Rechtshoheit unterliegen, aber ein speziell auf österreichisches Publikum ausgerichtetes Rundfunkprogramm ausstrahlen. Von der Förderung ausgeschlossen sind Veranstalter im Sinne des § 29 Abs. 3 sowie nicht der österreichischen Rechtshoheit unterliegende Veranstalter, die von der Veranstaltung von Rundfunk nach § 10 Abs. 2 Z 4 AMD-G oder § 8 Z 4 PrR-G ausgeschlossen wären. Im Rahmen der Ausbildungsförderung können auch Rechtsträger von Veranstaltern gefördert werden.
 (4) Die Förderung in Bezug auf Programme und Sendungen,
@@ -864,10 +876,10 @@ wurden (Beitragspflichtige).
 (3) § 34 Abs. 3 bis 15 gilt sinngemäß, wobei an die Stelle der Telekom-Control-Kommission die Post-Control-Kommission tritt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40258346","since":"2024-01-02","amended_by":"BGBl. I Nr. 182/2023"} -->
+<!-- {"label":"§ 35","id":"NOR40263237","since":"2024-07-01","amended_by":"BGBl. I Nr. 90/2024"} -->
 
 **Finanzierung und Verwaltung der Finanzmittel für den Fachbereich Medien**
-§ 35. (1) Zur Finanzierung des in Erfüllung der Aufgaben nach § 2 Abs. 1 Z 1 und 2, Z 4 bis 11, Z 13 und Abs. 2 und § 13 Abs. 4 Z 1 lit. d sowie des gemäß § 39a entstehenden Aufwandes der KommAustria (Abs. 14) sowie des in Erfüllung der Aufgaben nach § 17 Abs. 1 Z 1, 2, 4 und 5 sowie Abs. 6a Z 1 und 2 und Abs. 7 entstehenden Aufwandes der RTRGmbH im Fachbereich Medien dienen einerseits Finanzierungsbeiträge und andererseits Mittel aus dem Bundeshaushalt. Der Zuschuss aus dem Bundeshaushalt in Höhe von 3 282 000 Euro jährlich ist der RTRGmbH in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen. Über die Verwendung dieser Mittel ist von der KommAustria und der RTRGmbH jährlich bis 30. April des Folgejahres dem Bundeskanzler zu berichten und ein Rechnungsabschluss vorzulegen. Die Gesamtsumme des durch Finanzierungsbeiträge zu leistenden übrigen Aufwandes der RTRGmbH darf jährlich höchstens 4 200 000 Euro betragen. Die genannten Beträge vermindern oder erhöhen sich ab dem Jahr 2025 in jenem Maße, in dem sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2020 oder der an seine Stelle tretende Index des Vorjahres verändert hat. (Anm. 1)
+§ 35. (1) Zur Finanzierung des in Erfüllung der Aufgaben nach § 2 Abs. 1 Z 1 und 2, Z 4 bis 11, Z 13 und Abs. 2 und § 13 Abs. 4 Z 1 lit. d sowie des gemäß § 39a entstehenden Aufwandes der KommAustria (Abs. 14) sowie des in Erfüllung der Aufgaben nach § 17 Abs. 1 Z 1, 2, 4 und 5 sowie Abs. 6a Z 1 und 2 und Abs. 7 entstehenden Aufwandes der RTRGmbH im Fachbereich Medien dienen einerseits Finanzierungsbeiträge und andererseits Mittel aus dem Bundeshaushalt. Der Zuschuss aus dem Bundeshaushalt in Höhe von 3 450 000 Euro jährlich ist der RTRGmbH in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen. Über die Verwendung dieser Mittel ist von der KommAustria und der RTRGmbH jährlich bis 30. April des Folgejahres dem Bundeskanzler zu berichten und ein Rechnungsabschluss vorzulegen. Die Gesamtsumme des durch Finanzierungsbeiträge zu leistenden übrigen Aufwandes der RTRGmbH darf jährlich höchstens 3 450 000 Euro betragen. Die genannten Beträge vermindern oder erhöhen sich ab dem Jahr 2025 in jenem Maße, in dem sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2020 oder der an seine Stelle tretende Index des Vorjahres verändert hat.
 (1a) Zur Finanzierung des in Erfüllung der Aufgaben nach § 2 Abs. 1 Z 16 entstehenden Aufwandes der KommAustria und des in Erfüllung der Aufgaben nach § 17 Abs. 6a Z 5 entstehenden Aufwandes der RTRGmbH sind die gemäß Abs. 1 aus dem Bundeshaushalt gewährten Mittel heranzuziehen. Abs. 1 dritter Satz über den Bericht zur Verwendung dieser Mittel ist anzuwenden. Auf der Grundlage dieses auf die Tätigkeit nach den §§ 89b und 89c des Urheberrechtsgesetzes bezogenen Berichts ist von der RTRGmbH und der KommAustria die Entwicklung des diesbezüglichen Aufwands in dem vom Bericht erfassten Kalenderjahr zu evaluieren.
 (1b) Zur Finanzierung des in Erfüllung der Aufgaben nach § 2 Abs. 1 Z 12 entstehenden Aufwandes der KommAustria und des diesbezüglich in Erfüllung der Aufgaben als Geschäftsstelle entstehenden Aufwandes der RTRGmbH sind die gemäß Abs. 1 aus dem Bundeshaushalt gewährten Mittel um den Betrag von 592 000 Euro zu erhöhen. Dieser Erhöhungsbetrag ist nach Maßgabe des Abs. 1 beginnend mit dem Jahr 2025 zu valorisieren.
 (1c) Zur Finanzierung des in Erfüllung der Aufgaben nach § 2 Abs. 1 Z 17 entstehenden Aufwandes der KommAustria und des in Erfüllung der Aufgaben als Geschäftsstelle nach § 2 TIBG entstehenden Aufwandes der RTRGmbH stellt der Bund im Jahr 2023 einmalig einen Betrag für die Einrichtung von ITSchnittstellen und eines Beschwerdeportals in Höhe von maximal 70 000 Euro sowie für den Aufwand der RTRGmbH einen Betrag von 296 000 Euro zur Verfügung. Für das Jahr 2024 stellt der Bund weiters für den Aufwand der RTRGmbH einen Betrag von 876 000 Euro zur Verfügung. Zur Ermittlung der ab dem Jahr 2025 gebührenden Beträge ist die Valorisierungsregel des Abs. 1 letzter Satz anzuwenden. Diese Mittel sind der RTRGmbH in zwei gleich hohen Teilbeträgen per 31. Jänner und 30. Juni zu überweisen. Abs. 1 dritter Satz ist anzuwenden.
@@ -887,8 +899,6 @@ wurden (Beitragspflichtige).
 (12) Für den Fall, dass ein Beitragspflichtiger der Verpflichtung zur Entrichtung des Finanzierungsbeitrages nicht oder nicht ordnungsgemäß nachkommt, hat die KommAustria die Entrichtung des Finanzierungsbeitrages mit Bescheid vorzuschreiben. Ebenso sind Gutschriften und Nachforderungen im Sinne des Abs. 11 auf Antrag bescheidmäßig festzustellen.
 (13) Zur Ermittlung der Finanzierungsbeiträge sind der RTR-GmbH, der KommAustria sowie den von ihr beauftragten Wirtschaftsprüfern auf Verlangen Auskünfte zu erteilen und in begründeten Fällen und im erforderlichen Ausmaß Einschau in die Aufzeichnungen und Bücher zu gewähren.
 (14) Für die in der KommAustria tätigen Mitglieder hat die RTR-GmbH dem Bund den gesamten Aktivitätsaufwand samt Nebenkosten zu ersetzen. Diese Kosten sind bei Festlegung der Finanzierungsbeiträge für die Branche Medien zu berücksichtigen.
-(__________
-Anm. 1: Art. 2 Z 12 der Novelle BGBl. I Nr. 182/2023 lautet: „In § 35 Abs. 1 wird der Betrag „2 250 000 Euro“ durch den Betrag „3 450 000 Euro“, der Betrag „3 500 000 Euro“ durch den Betrag „3 450 000 Euro“ und die Jahreszahl „2022“ durch die Jahreszahl „2025“ ersetzt.“ Diese Novellierungsanweisung konnte nicht eingearbeitet werden.)
 
 ## § 35a
 <!-- {"label":"§ 35a","id":"NOR40258347","since":"2024-01-02","amended_by":"BGBl. I Nr. 182/2023"} -->
