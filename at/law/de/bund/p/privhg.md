@@ -22,14 +22,14 @@ language_status: "official"
 (3) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981, auch im Anwendungsbereich dieses Bundesgesetzes anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40232297","since":"2021-10-01","amended_by":"BGBl. I Nr. 93/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40261592","since":"2024-07-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **2. Abschnitt**
 **Privathochschulen**
 **Akkreditierungsvoraussetzungen**
 § 2. (1) Für die Antragstellung zur Erlangung der Akkreditierung als Privathochschule und für die Dauer der Akkreditierung muss die Bildungseinrichtung folgende Voraussetzungen erfüllen:
-- 1. Sie muss eine juristische Person mit Sitz und wissenschaftlichem und/oder künstlerischem Lehr- und Forschungsbetrieb in Österreich sein;
-- 2. Sie muss einen Entwicklungsplan vorlegen, der unter Berücksichtigung der Zielsetzungen der Bildungseinrichtung, die Schwerpunkte und Maßnahmen in Lehre und Forschung sowie die strukturelle und inhaltliche Entwicklungsplanung, das Personal, die Gleichstellung der Geschlechter und den Aufbau eines Qualitätsmanagementsystems umfasst;
+- 1. Die Trägereinrichtung muss eine juristische Person mit Sitz in Österreich sein, und die Bildungseinrichtung muss ihren wissenschaftlichen und/oder künstlerischen Lehr- und Forschungsbetrieb in Österreich ausüben;
+- 2. Sie muss einen Entwicklungsplan vorlegen, der unter Berücksichtigung der Zielsetzungen der Bildungseinrichtung, die Schwerpunkte und Maßnahmen in Lehre und Forschung bzw. Entwicklung und Erschließung der Künste sowie die strukturelle und inhaltliche Entwicklungsplanung, das Personal, die Gleichstellung der Geschlechter und den Aufbau eines Qualitätsmanagementsystems umfasst;
 - 3. Sie muss einen Satzungsentwurf gemäß § 5 Abs. 2 vorlegen;
 - 4. Sie muss jedenfalls zwei Studien in einer oder mehreren wissenschaftlichen oder künstlerischen Disziplinen, die zu einem akademischen Grad führen, welcher im internationalen Standard für mindestens dreijährige Vollzeitstudien verliehen wird, sowie mindestens zwei darauf aufbauende Studien anbieten. Bei der erstmaligen Antragstellung sind die Studienpläne für die geplanten Studien vorzulegen;
 - 5. Sie muss für Forschung bzw. Entwicklung und Erschließung der Künste und Lehre in den für die durchzuführenden Studien wesentlichen Fächern ein dem internationalen Standard entsprechendes, wissenschaftliches oder wissenschaftlich-künstlerisches ausgewiesenes Lehr- und Forschungspersonal verpflichten;
@@ -40,14 +40,14 @@ language_status: "official"
 - 2. Freiheit des künstlerischen Schaffens, der Vermittlung von Kunst und ihrer Lehre (Art. 17a des Staatsgrundgesetzes über die allgemeinen Rechte der Staatsbürger);
 - 3. Verbindung von Forschung und Lehre;
 - 4. Vielfalt wissenschaftlicher und künstlerischer Theorien, Methoden und Lehrmeinungen;
-- 5. Sicherstellung guter wissenschaftlicher Praxis und akademischer Integrität.
+- 5. Integrität im wissenschaftlichen und künstlerischen Studien-, Lehr- und Forschungsbetrieb;
 (3) Für die Akkreditierung von Studien an einer Privathochschule sind jedenfalls folgende Voraussetzungen zu erfüllen:
 - 1. Die Studienpläne müssen materiellen, fachlichen und formalen Anforderungen nach internationalen Standards entsprechen;
 - 2. Für die Durchführung des Studiengangs ist an allen Standorten ausreichend qualifiziertes Lehr- und Forschungspersonal vorhanden;
 - 3. Der Studiengang muss die Bedingungen der Prüfbereiche gemäß § 24 HS-QSG erfüllen;
-- 4. Sind die dem Abschluss des Studiums an einer Privathochschule zu erwerbenden Qualifikationen Voraussetzungen für den Zugang zu einem reglementierten Beruf, hat die Bildungseinrichtung im Rahmen des Akkreditierungsverfahrens den Nachweis der Anerkennung der Qualifikation für die Berufsübung zu erbringen.
-(4) Anträge auf Akkreditierung als Privathochschule sowie auf Akkreditierung von Studien einer Privathochschule sind an die Agentur für Qualitätssicherung und Akkreditierung Austria zu richten.
-(5) Juristische Personen mit Sitz in Österreich, die nach den Bestimmungen des HS-QSG akkreditiert sind, haben die Bezeichnung Privathochschule im Namenszug der Bildungseinrichtung anzuführen.
+- 4. Sind die mit dem Abschluss des Studiums an einer Privathochschule zu erwerbenden Qualifikationen Voraussetzungen für den Zugang zu einem reglementierten Beruf, muss die Bildungseinrichtung den Nachweis der Anerkennung der Qualifikation für die Berufsausübung sowie eine Bedarfs- und Akzeptanzerhebung für den geplanten Studiengang erbringen.
+(4) Anträge auf Akkreditierung als Privathochschule sowie auf Akkreditierung von Studien einer Privathochschule sind an die Agentur für Qualitätssicherung und Akkreditierung Austria zu richten. Privathochschulen, die erstmalig institutionell akkreditiert wurden, dürfen weitere Anträge auf Akkreditierung von Studien nur dann einbringen, wenn die Privathochschule den Studienbetrieb der akkreditierten Studien gemäß Abs. 1 Z 4 bereits aufgenommen hat.
+(5) Juristische Personen mit Sitz in Österreich (Trägereinrichtung), die nach den Bestimmungen des HS-QSG akkreditiert sind, haben die Bezeichnung Privathochschule im Namenszug der Bildungseinrichtung anzuführen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40225364","since":"2021-01-01"} -->
@@ -77,7 +77,7 @@ language_status: "official"
 (6) Die Verlängerung der Akkreditierung als Privatuniversität erfolgt gemäß den Voraussetzungen des § 3 Abs. 1 und § 4 Abs. 1.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40261593","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
+<!-- {"label":"§ 5","id":"NOR40261600","since":"2024-07-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Organisation und Personal**
 § 5. (1) Jede Privathochschule hat durch Erlassung einer Satzung die zur Erfüllung ihrer Aufgaben erforderlichen Ordnungsvorschriften festzulegen. Die Satzung hat die Prinzipien der Hochschulautonomie zu achten und den internationalen hochschulischen Standards zu entsprechen. Die Satzung ist zu veröffentlichen.
@@ -102,7 +102,7 @@ language_status: "official"
 (Anm.: Abs. 2 mit Ablauf des 31.12.2023 außer Kraft getreten)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40225368","since":"2021-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40261594","since":"2024-07-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Berichtswesen**
 § 7. (1) Jede Privathochschule hat der Agentur für Qualitätssicherung und Akkreditierung Austria bis Ende März jeden Jahres einen Bericht über die Entwicklung im abgelaufenen Studienjahr vorzulegen. Der Jahresbericht dient der qualitativen und quantitativen Darstellung der Leistungen und Aktivitäten der Privathochschule. Dieser Bericht hat jedenfalls folgende Inhalte zu umfassen:
@@ -110,22 +110,26 @@ language_status: "official"
 - 2. Qualitative Darstellung und Analyse der Entwicklungen in den Bereichen Studien und Lehre, Forschung bzw. Entwicklung und Erschließung der Künste, Internationalität, Kooperationen, inklusive der Darstellung von wesentlichen Änderungen gegenüber dem letzten Akkreditierungsantrag oder dem letzten Jahresbericht;
 - 3. Quantitative Darstellung und Analyse der Entwicklung der Studierenden, der Absolventinnen und Absolventen, des Personals sowie der Finanzierungsstrukturen der Privathochschule;
 - 4. Darstellung und Analyse der Maßnahmen zur Förderung des wissenschaftlichen und wissenschaftlich-künstlerischen Nachwuchses an Privatuniversitäten;
-- 5. Darstellung und Analyse von Maßnahmen der Gleichstellung der Geschlechter.
+- 5. Darstellung und Analyse von Maßnahmen der Gleichstellung der Geschlechter;
+- 6. Darstellung der Umsetzung, der im Rahmen der institutionellen Akkreditierung vorgelegten Konzepte und Pläne, bis zur ersten Verlängerung dieser Akkreditierung;
+- 7. qualitative und quantitative Darstellung und Analyse der Entwicklungen im Bereich Weiterbildung gemäß § 10a.
 (2) Die Agentur für Qualitätssicherung und Akkreditierung Austria ist ermächtigt, Vorgaben zur Struktur des Berichtes mittels Verordnung festzulegen. Die Berichte sind von den Privathochschulen und der Agentur für Qualitätssicherung und Akkreditierung Austria mit Ausnahme der Angabe von privaten Finanzierungsquellen sowie von Betriebs- und Geschäftsgeheimnissen auf deren Webseiten zu veröffentlichen.
 (3) Privathochschulen haben an statistischen Erhebungen zur Bereitstellung von Informationen über den Studienbetrieb gemäß den entsprechenden gesetzlichen Bestimmungen mitzuwirken und diese Informationen auch der Agentur für Qualitätssicherung und Akkreditierung Austria zur Verfügung zu stellen. Die Agentur für Qualitätssicherung und Akkreditierung Austria und die zuständige Bundesministerin oder der zuständige Bundesminister sowie von diesen beauftragte Auftragsverarbeiter sind berechtigt, zur Erfüllung ihrer Aufgaben personenbezogene Daten gemäß Art. 4 Nr. 1 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, (im Folgenden: DSGVO), von Studierenden und dem Personal der Privathochschulen zu verarbeiten.
 (4) Die zuständige Bundesministerin oder der zuständige Bundesminister ist berechtigt, sich über alle Angelegenheiten von Privathochschulen zu informieren. Die Privathochschulen sind verpflichtet, der zuständigen Bundesministerin oder dem zuständigen Bundesminister Auskünfte zu erteilen, Unterlagen über bezeichnete Gegenstände vorzulegen, angeordnete Erhebungen anzustellen sowie Überprüfungen an Ort und Stelle vornehmen zu lassen.
 (5) Wenn Gebietskörperschaften die Akkreditierung einer Privathochschule gemäß § 2 beabsichtigen oder einer solchen geldwerte Leistungen zukommen sollen, ist dies vor Einbringen des Antrags zur Akkreditierung der zuständigen Bundesministerin oder dem zuständigen Bundesminister bekannt zu geben.
+(6) Jede Privathochschule hat frühestens drei und spätestens fünf Jahre nach einer Programmakkreditierung gemäß § 2 Abs. 3 eine interne Evaluierung der Umsetzung der jeweiligen Studien an die Agentur für Qualitätssicherung und Akkreditierung Austria vorzulegen. Diese Evaluierung hat jedenfalls die Umsetzungsschritte in den Prüfbereichen der Programmakkreditierung und eine Darstellung der Einbindung in das Qualitätsmanagementsystem zu umfassen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40237254","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 8","id":"NOR40261595","since":"2024-07-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **3. Abschnitt Studien und Studierende**
 **Studien**
 § 8. (1) Privathochschulen sind berechtigt, an die Absolventinnen und Absolventen der an ihr durchgeführten Studien akademische Grade, auch in gleichlautender Bezeichnung mit den im UG, geregelten akademischen Graden, zu verleihen. Die den akademischen Graden des UG gleichlautenden akademischen Grade haben die rechtliche Wirkung der akademischen Grade gemäß UG. Bietet die Privathochschule gleichlautende akademische Grade wie an Universitäten gemäß UG an, so müssen diese Studien mit den entsprechenden Studien an öffentlichen Universitäten in Bezug auf das Ergebnis der Gesamtausbildung gleichwertig sein.
 (2) Privathochschulen können als akademische Ehrungen die Bezeichnungen „Ehrensenatorin“ oder „Ehrensenator“ und „Ehrenbürgerin“ oder „Ehrenbürger“ verleihen sowie die Erneuerung verliehener akademischer Grade vornehmen. Privatuniversitäten können zudem den akademischen Ehrengrad „Doktorin oder Doktor honoris causa“ („Dr. h.c.“) aufgrund besonderer wissenschaftlicher oder wissenschaftlich-künstlerischer Leistungen verleihen. Nähere Bestimmungen sind in der Satzung festzulegen.
 (3) Studien dürfen auch als gemeinsame Studienprogramme oder als gemeinsam eingerichtete Studien angeboten werden. Gemeinsame Studienprogramme (joint programmes) sind Studien, die auf Grund von Vereinbarungen zwischen zwei oder mehreren Universitäten, Pädagogischen Hochschulen, Fachhochschulen, Privathochschulen, Privatuniversitäten oder ausländischen anerkannten postsekundären Bildungseinrichtungen durchgeführt und abgeschlossen werden. Ein gemeinsames Studienprogramm kann zu einem joint degree führen, wobei eine gemeinsame Urkunde über die Verleihung des gemeinsamen akademischen Grades auszustellen ist. Ein gemeinsames Studienprogramm kann zu einem double degree führen, wobei zwei Urkunden über die Verleihung der akademischen Grade auszustellen sind. Ein gemeinsames Studienprogramm kann zu einem multiple degree führen, wobei mehrere Urkunden über die Verleihung der akademischen Grade auszustellen sind. Gemeinsam eingerichtete Studien sind Studien, die auf Grund von Vereinbarungen zwischen einer oder mehreren österreichischen Universitäten, Pädagogischen Hochschulen, Fachhochschulen, Privathochschulen oder Privatuniversitäten durchgeführt werden, wobei ein gleichlautendes Curriculum zu erlassen ist. Wenn die beteiligten Bildungseinrichtungen beschließen, ein gemeinsames Studienprogramm oder ein gemeinsam eingerichtetes Studium nicht mehr durchzuführen, ist von den beteiligten Bildungseinrichtungen Vorsorge zu treffen, dass Studierenden der Abschluss des Studiums innerhalb einer angemessenen Frist, die jedenfalls die Studiendauer zuzüglich von zwei Semestern zu umfassen hat, möglich ist.
-(4) Die Privathochschule kann absolvierte Prüfungen gemäß § 78 Abs. 1 Z 2 lit. b und c UG bis zu einem Höchstausmaß von 60 ECTS-Anrechnungspunkten sowie berufliche oder außerberufliche Qualifikationen bis zu einem Höchstausmaß von 60 ECTS-Anrechnungspunkten anerkennen. Diese Anerkennungen sind bis zu einem Höchstausmaß von insgesamt 90 ECTS-Anrechnungspunkten zulässig. Anerkennungen von anerkannten postsekundären Bildungseinrichtungen gemäß § 51 Abs. 2 Z 1 UG sind unbegrenzt möglich.
-(5) Die Privathochschule kann berufliche oder außerberufliche Qualifikationen nach Durchführung einer Validierung der Lernergebnisse bis zu dem in Abs. 4 festgelegten Höchstausmaß anerkennen. In diesem Fall sind die Regelungen und Standards zum Verfahren zur Validierung der Lernergebnisse in der Satzung festzulegen.
+(4) Die Privathochschule kann absolvierte Prüfungen im Sinne des § 78 Abs. 1 Z 2 lit. b und c UG bis zu einem Höchstausmaß von 60 ECTS-Anrechnungspunkten sowie berufliche oder außerberufliche Kompetenzen bis zu einem Höchstausmaß von 60 ECTS-Anrechnungspunkten anerkennen. Diese Anerkennungen sind bis zu einem Höchstausmaß von insgesamt 90 ECTS-Anrechnungspunkten zulässig. Anerkennungen von anerkannten postsekundären Bildungseinrichtungen im Sinne des § 51 Abs. 2 Z 1 UG sind unbegrenzt möglich.
+(5) Die Privathochschule kann berufliche oder außerberufliche Kompetenzen nach Durchführung einer Validierung der Lernergebnisse bis zu dem in Abs. 4 festgelegten Höchstausmaß anerkennen. In diesem Fall sind die Regelungen und Standards zum Verfahren zur Validierung der Lernergebnisse in der Satzung festzulegen.
+(6) Ist für Studien, deren zu erwerbende Qualifikationen Voraussetzung für den Zugang zu einem reglementierten Beruf sind, eine Zusammenarbeit mit einem außerhochschulischen Rechtsträger notwendig, sind Verträge insbesondere über die Festlegungen der Leistungen, die die beteiligten Einrichtungen zu erbringen haben, die Durchführung und die Finanzierung zu schließen. Diese Verträge sind ohne Personenbezug sowie ohne die Angabe von Betriebs- und Geschäftsgeheimnissen von der Privathochschule auf deren Webseite zu veröffentlichen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40237255","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
@@ -146,34 +150,36 @@ language_status: "official"
 (7) Studien zur Erlangung eines Lehramtes können nur als gemeinsam eingerichtete Studien im Sinne von § 54 Abs. 9 UG sowie § 38 Abs. 2c HG mit zumindest einer Universität und bzw. oder Pädagogischen Hochschule durchgeführt werden.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40237258","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 10a","id":"NOR40261596","since":"2024-07-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Hochschullehrgänge und Universitätslehrgänge**
 § 10a. (1) Privathochschulen sind berechtigt, in den Fachrichtungen der bei ihnen akkreditierten Studien auch Hochschullehrgänge zur Weiterbildung einzurichten, und Privatuniversitäten sind berechtigt, in den Fachrichtungen der bei ihnen akkreditierten Studien auch Universitätslehrgänge zur Weiterbildung einzurichten. Diese sind in die hochschulinterne Qualitätssicherung und -entwicklung einzubinden. Die Qualität der Lehre ist durch wissenschaftlich, wissenschaftlich-künstlerisch, künstlerisch oder berufspraktisch und didaktisch entsprechend qualifiziertes Lehrpersonal sicherzustellen.
 (2) Hochschullehrgänge an Privathochschulen und Universitätslehrgänge an Privatuniversitäten gelten als außerordentliche Studien analog zu § 51 Abs. 1 Z 20 UG.
-(3) Die Einrichtung von Hochschullehrgängen oder Universitätslehrgängen kann nur zusätzlich zu den in § 2 genannten Studien erfolgen.
+(3) Die Einrichtung von Hochschullehrgängen oder Universitätslehrgängen kann nur zusätzlich zu den in § 2 genannten Studien erfolgen. Im Fall von Privathochschulen, die erstmalig institutionell akkreditiert wurden, ist die Einrichtung von Hochschullehrgängen oder Universitätslehrgängen, in denen ein akademischer Grad verliehen werden soll, frühestens zwei Jahre nach Aufnahme des Studienbetriebs der in § 2 genannten Studien zulässig.
 (4) Hochschullehrgänge oder Universitätslehrgänge können auch als Bachelorstudien und Masterstudien eingerichtet werden. Der Arbeitsaufwand für Bachelorstudien hat 180 ECTS-Anrechnungspunkte und für Masterstudien 120 ECTS-Anrechnungspunkte zu betragen. Der Arbeitsaufwand für ein Masterstudium kann in Ausnahmefällen weniger ECTS-Anrechnungspunkte betragen, wenn dieses in Umfang und Anforderungen mit mehreren fachlich in Frage kommenden ausländischen Masterstudien vergleichbar ist.
 (5) Hochschullehrgänge oder Universitätslehrgänge können auch als gemeinsame Studienprogramme oder als gemeinsam eingerichtete Studien angeboten und durchgeführt werden.
 (6) Hochschullehrgänge oder Universitätslehrgänge können zur wirtschaftlichen und organisatorischen Unterstützung in Zusammenarbeit mit einem außerhochschulischen Rechtsträger angeboten und durchgeführt werden. Abweichend davon ist für Hochschullehrgänge oder Universitätslehrgänge, in denen der akademische Grad „Bachelor Professional“ oder „Master Professional“ verliehen werden soll, eine erweiterte Zusammenarbeit mit einer außerhochschulischen Bildungseinrichtung erforderlich. In diesem Fall sind Verträge insbesondere über die Festlegungen der Leistungen, die die beteiligten Einrichtungen zu erbringen haben, die Durchführung und die Finanzierung zu schließen. Diese Verträge sind ohne Personenbezug sowie die Angabe von privaten Finanzierungsquellen und von Betriebs- und Geschäftsgeheimissen auf den Webseiten der beteiligten Einrichtungen zu veröffentlichen.
 (7) Voraussetzung für die Zulassung
-- 1. zu Hochschullehrgängen oder Universitätslehrgängen mit Bachelorabschluss ist die allgemeine Universitätsreife und eine mehrjährige einschlägige Berufserfahrung.
-- 2. zu Hochschullehrgängen oder Universitätslehrgängen, in denen der akademische Grad „Bachelor Professional“ verliehen werden soll, ist eine einschlägige berufliche Qualifikation oder eine mehrjährige einschlägige Berufserfahrung. Wenn es das Curriculum erfordert, können Ergänzungsprüfungen vorgesehen werden. Das zuständige Organ der Privathochschule kann festlegen, welche dieser Ergänzungsprüfungen Voraussetzung für die Ablegung von im Curriculum des Lehrganges vorgesehenen Prüfungen sind.
-(8) Voraussetzung der Zulassung zu Hochschullehrgängen oder Universitätslehrgängen mit Masterabschluss ist der Abschluss eines fachlich in Frage kommenden Bachelorstudiums mit mindestens 180 ECTS-Anrechnungspunkten, eines anderen fachlich in Frage kommenden Studiums mindestens desselben hochschulischen Bildungsniveaus an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung oder ein im Curriculum des Universitätslehrganges definiertes Studium und eine mehrjährige einschlägige Berufserfahrung. Zum Ausgleich wesentlicher fachlicher Unterschiede können Ergänzungsprüfungen vorgeschrieben werden. Das zuständige Organ der Privathochschule kann festlegen, welche dieser Ergänzungsprüfungen Voraussetzung für die Ablegung von im Curriculum des Universitätslehrganges vorgesehen Prüfungen sind. Abweichend davon kann für Hochschullehrgänge oder Universitätslehrgänge, in denen der akademische Grad „Executive Master of Business Administration“ verliehen wird, im Curriculum auch eine einschlägige berufliche Qualifikation als Zulassungsvoraussetzung festgelegt werden, sofern Zulassungsbedingungen, Umfang und Anforderungen mit Zulassungsbedingungen, Umfang und Anforderungen mehrerer fachlich in Frage kommender ausländischer Masterstudien vergleichbar sind.
-(9) Hochschullehrgänge oder Universitätslehrgänge sind in die Bestimmungen über die Studien gemäß § 5 Abs. 2 Z 5 aufzunehmen. Die Einrichtung von Hochschullehrgängen oder Universitätslehrgängen, die mit einem akademischen Grad enden, ist der zuständigen Bundesministerin bzw. dem zuständigen Bundesminister innerhalb angemessener Frist und unter folgenden Angaben bekannt zu geben:
-- 1. Art des Hochschullehrgangs oder Universitätslehrgangs;
-- 2. Akademischer Abschluss;
-- 3. ECTS-Anrechnungspunkte;
-- 4. Dauer des Lehrgangs in Semestern.
+- 1. zu Hochschullehrgängen oder Universitätslehrgängen mit Bachelorabschluss ist der Nachweis der im Curriculum des betreffenden Lehrganges geforderten Voraussetzungen und eine mehrjährige einschlägige Berufserfahrung.
+- 2. zu Hochschullehrgängen oder Universitätslehrgängen, in denen der akademische Grad „Bachelor Professional“ verliehen werden soll, ist eine einschlägige formale berufliche Qualifikation oder eine mehrjährige einschlägige Berufserfahrung. Wenn es das Curriculum erfordert, können weitere Voraussetzungen und Ergänzungsprüfungen vorgesehen werden. Das zuständige Organ der Privathochschule kann festlegen, welche dieser Ergänzungsprüfungen Voraussetzung für die Ablegung von im Curriculum des Lehrganges vorgesehenen Prüfungen sind.
+(8) Voraussetzung der Zulassung zu Hochschullehrgängen oder Universitätslehrgängen mit Masterabschluss ist der Abschluss eines fachlich in Frage kommenden Bachelorstudiums, eines anderen fachlich in Frage kommenden Studiums mindestens desselben hochschulischen Bildungsniveaus an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung oder ein im Curriculum des Universitätslehrganges definiertes Studium mit mindestens 180 ECTS-Anrechnungspunkten und eine mehrjährige einschlägige Berufserfahrung. Wenn es das Curriculum erfordert, können weitere Voraussetzungen vorgesehen werden. Zum Ausgleich wesentlicher fachlicher Unterschiede können Ergänzungsprüfungen vorgeschrieben werden. Das zuständige Organ der Privathochschule kann festlegen, welche dieser Ergänzungsprüfungen Voraussetzung für die Ablegung von im Curriculum des Universitätslehrganges vorgesehen Prüfungen sind.
+(8a) Abweichend von Abs. 8 kann für Hochschullehrgänge oder Universitätslehrgänge, in denen der akademische Grad „Master of Business Administration“ gemäß § 10b Abs. 1 Z 3 oder „Executive Master of Business Administration“ gemäß § 10b Abs. 1 Z 4 verliehen wird, im Curriculum auch eine mehrjährige einschlägige Berufserfahrung als Zulassungsvoraussetzung festgelegt werden, sofern Zugangsbedingungen, Umfang und Anforderungen mit Zugangsbedingungen, Umfang und Anforderungen mehrerer fachlich in Frage kommender ausländischer Masterstudien nachweislich vergleichbar sind. Wenn es das Curriculum erfordert, können weitere Voraussetzungen vorgesehen werden. Für diese Lehrgänge kommt Abs. 4 letzter Satz nicht zur Anwendung.
+(9) Hochschullehrgänge oder Universitätslehrgänge sind in die Bestimmungen über die Studien gemäß § 5 Abs. 2 Z 5 aufzunehmen. Die Einrichtung von Hochschullehrgängen oder Universitätslehrgängen, die mit einem akademischen Grad enden, ist der zuständigen Bundesministerin bzw. dem zuständigen Bundesminister nach Beschluss der Einrichtung durch das zuständige Organ der Privathochschule und vor Veröffentlichung auf der Webseite innerhalb angemessener Frist und unter folgenden Angaben bekannt zu geben:
+- 1. Art des Hochschullehrgangs oder Universitätslehrgangs sowie dessen vollständige Bezeichnung,
+- 2. Curriculum, Studienordnung, Vertrag über die erweiterte Zusammenarbeit mit einer außerhochschulischen Bildungseinrichtung (ohne Personenbezug sowie die Angabe von privaten Finanzierungsquellen und von Betriebs- und Geschäftsgeheimnissen) sowie ein Muster des Ausbildungsvertrags,
+- 3. Akademischer Abschluss,
+- 4. ECTSAnrechnungspunkte und
+- 5. Dauer des Lehrgangs in Semestern und Zeitpunkt des Studienstarts.
 
 ## § 10b
-<!-- {"label":"§ 10b","id":"NOR40237259","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 10b","id":"NOR40261597","since":"2024-07-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Akademischer Grad und akademische Bezeichnung für Absolventinnen und Absolventen von Hochschullehrgängen und Universitätslehrgängen**
 § 10b. (1) Den Absolventinnen und Absolventen
-- 1. von außerordentlichen Bachelorstudien ist der akademische Grad „Bachelor of Arts (Continuing Education)“, abgekürzt „BA (CE)“, „Bachelor of Science (Continuing Education)“, abgekürzt „BSc (CE)“, oder „Bachelor Professional“, abgekürzt „BPr“, zu verleihen;
-- 2. von außerordentlichen Masterstudien ist der akademische Grad „Master of Arts (Continuing Education)“, abgekürzt „MA (CE)“, „Master of Science (Continuing Education)“, abgekürzt „MSc (CE)“, oder „Master Professional“, abgekürzt „MPr“, zu verleihen;
-- 3. von Master-Lehrgängen im Bereich „Business Administration“ ist der akademische Grad „Master of Business Administration“, abgekürzt „MBA“, zu verleihen, sofern Umfang und Anforderungen mit Umfang und Anforderungen mehrerer fachlich in Frage kommender ausländischer Masterstudien nachweislich vergleichbar sind;
-- 4. von Master-Lehrgängen im Bereich „Business Administration“ ist der akademische Grad „Executive Master of Business Administration“, abgekürzt „EMBA“, zu verleihen, sofern Zulassungsbedingungen, Umfang und Anforderungen mit Zulassungsbedingungen, Umfang und Anforderungen mehrerer fachlich in Frage kommender ausländischer Masterstudien nachweislich vergleichbar sind.
+- 1. von außerordentlichen Bachelorstudien ist der akademische Grad „Bachelor of Arts (Continuing Education)“, abgekürzt „BA (CE)“, „Bachelor of Science (Continuing Education)“, abgekürzt „BSc (CE)“, „Bachelor of Engineering (Continuing Education)“, abgekürzt „Beng (CE)“, oder „Bachelor Professional“, abgekürzt „BPr“, zu verleihen;
+- 2. von außerordentlichen Masterstudien ist der akademische Grad „Master of Arts (Continuing Education)“, abgekürzt „MA (CE)“, „Master of Science (Continuing Education)“, abgekürzt „MSc (CE)“, „Master of Engineering (Continuing Education)“, abgekürzt „Meng (CE)“, oder „Master Professional“, abgekürzt „MPr“, zu verleihen;
+- 3. von Master-Lehrgängen im Bereich „Business Administration“ ist der akademische Grad „Master of Business Administration“, abgekürzt „MBA“, zu verleihen, sofern Zugangsbedingungen, Umfang und Anforderungen mit Zugangsbedingungen, Umfang und Anforderungen mehrerer fachlich in Frage kommender ausländischer MBAMasterstudien nachweislich vergleichbar sind;
+- 4. von Master-Lehrgängen im Bereich „Business Administration“ ist der akademische Grad „Executive Master of Business Administration“, abgekürzt „EMBA“, zu verleihen, sofern Zugangsbedingungen, Umfang und Anforderungen mit Zugangsbedingungen, Umfang und Anforderungen mehrerer fachlich in Frage kommender ausländischer EMBAMasterstudien nachweislich vergleichbar sind;
 - 5. von Master-Lehrgängen im Bereich „Recht“ ist der akademische Grad „Master of Laws“, abgekürzt „LL.M.“, zu verleihen, sofern Zulassungsbedingungen, Umfang und Anforderungen mit Zulassungsbedingungen, Umfang und Anforderungen mehrerer fachlich in Frage kommender ausländischer Masterstudien nachweislich vergleichbar sind.
 (2) Wenn Abs. 1 nicht zur Anwendung kommt, darf die Bezeichnung „Akademische …“ bzw. „Akademischer …“ mit einem die Inhalte des jeweiligen Hochschullehrganges oder Universitätslehrganges charakterisierenden Zusatz festgelegt werden, die den Absolventinnen und Absolventen jener Hochschullehrgänge oder Universitätslehrgänge zu verleihen ist, die mindestens 60 ECTS-Anrechnungspunkte umfassen.
 
@@ -190,17 +196,18 @@ language_status: "official"
 (7) Auf die Aufbewahrung von privathochschulspezifischen Daten ist § 53 UG anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40225373","since":"2021-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40261598","since":"2024-07-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Studienrechtliche Mindestanforderungen**
-§ 12. (1) In den Bestimmungen über die Studien gemäß § 5 Abs. 2 Z 5 sind insbesondere folgende Angelegenheiten zu regeln:
+§ 12. (1) In den Bestimmungen über die Studien und Hochschul- oder Universitätslehrgänge gemäß § 5 Abs. 2 Z 5 sind insbesondere folgende Angelegenheiten zu regeln:
 - 1. Zulassung zum Studium und Fortsetzung des Studiums;
 - 2. Unterbrechung des Studiums und Erlöschen der Zulassung zum Studium;
-- 3. Beurteilung von und Wiederholung von Prüfungen;
+- 3. Beurteilung von und Wiederholung von Prüfungen, sowie Einsichtnahme in Beurteilungsunterlagen;
 - 4. Anerkennung von formalen, nicht-formalen und informellen Kompetenzen;
 - 5. Regelungen hinsichtlich der Abfassung von Bachelorarbeiten, Master- oder Diplomarbeiten sowie Dissertationen und Betreuung von wissenschaftlichen Arbeiten;
-- 6. Regelungen von Verfahren zur Behandlung von Beschwerden.
-(2) Die Satzungsteile gemäß Abs. 1 und die Studienpläne der Studien sind von der Privathochschule auf deren Webseite zu veröffentlichen.
+- 6. Regelungen von Verfahren zur Behandlung von Beschwerden;
+- 7. Regelungen bezüglich Aberkennung oder Widerruf akademischer Grade.
+(2) Die Satzungsteile gemäß Abs. 1 und die Studienpläne der Studien und der Hochschul- oder Universitätslehrgänge sind von der Privathochschule auf deren Webseite zu veröffentlichen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40225374","since":"2021-01-01"} -->
@@ -211,7 +218,7 @@ language_status: "official"
 § 13. Die in diesem Bundesgesetz enthaltenen Verweisungen auf andere Bundesgesetze gelten als Verweisungen auf die jeweils geltende Fassung.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40261599","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
+<!-- {"label":"§ 14","id":"NOR40261601","since":"2024-07-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Inkrafttreten, Außerkrafttreten, Übergangsbestimmungen und Vollziehung**
 § 14. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2021 in Kraft.
