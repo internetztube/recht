@@ -45,11 +45,11 @@ language_status: "official"
 § 4. Der Erfolgsausweis gemäß der Anlage A2 ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum zwanzigsten Bankarbeitstag des Folgemonats zu übermitteln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40251609","since":"2023-03-17","amended_by":"BGBl. II Nr. 67/2023"} -->
+<!-- {"label":"§ 5","id":"NOR40262370","since":"2024-07-01","amended_by":"BGBl. II Nr. 144/2024"} -->
 
 **Risikoausweis**
 § 5. (1) Kreditinstitute haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
-- 1. Anlage A3b, sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten;
+(Anm.: Z 1 aufgehoben durch Art. 1 Z 1, BGBl. II Nr. 144/2024)
 (Anm.: Z 2 aufgehoben durch BGBl. II Nr. 432/2021)
 - 3. Anlage REMBM, REMGAP, REMHE und REMHR, wobei hievon abweichend
   - a) kleine und nicht komplexe Institute gemäß Art. 4 Abs. 1 Nr. 145 der Verordnung (EU) Nr. 575/2013 von der Anlage REMBM nur die Tabellen R01.00, R03.00 und R12.00 melden,
@@ -67,9 +67,9 @@ an ein gemäß dieser Ziffer meldendes Kreditinstitut richtet.
 (2) Kreditinstitute aus Mitgliedstaaten, die in Österreich gemäß § 9 Abs. 1 BWG über eine Zweigstelle tätig werden, haben den Risikoausweis gemäß § 74 Abs. 1 BWG gemäß der Anlage A3g zu gliedern.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40251610","since":"2023-03-17","amended_by":"BGBl. II Nr. 67/2023"} -->
+<!-- {"label":"§ 6","id":"NOR40262371","since":"2024-07-01","amended_by":"BGBl. II Nr. 144/2024"} -->
 
-§ 6. (1) Der Risikoausweis gemäß der Anlage A3b ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zu den in Art. 3 der Durchführungsverordnung (EU) 2021/451 festgelegten Einreichungsterminen für vierteljährliche Meldungen an die Oesterreichische Nationalbank zu übermitteln.
+§ 6. (Anm.: Abs. 1 aufgehoben durch Art. 1 Z 1, BGBl. II Nr. 144/2024)
 (2) Der Risikoausweis gemäß den Anlagen REMBM und REMHE ist nach Ablauf eines jeden Geschäftsjahres, spätestens aber bis zum 15. Tag des sechstfolgenden Monats zu melden. Der Risikoausweis gemäß der Anlage REMHR ist nach Ablauf jedes zweiten Geschäftsjahres, spätestens aber bis zum 15. Tag des sechstfolgenden Monats zu melden. Der Risikoausweis gemäß der Anlage REMGAP ist nach Ablauf jedes dritten Geschäftsjahres, spätestens aber bis zum 15. Tag des sechstfolgenden Monats zu melden.
 (3) Der Risikoausweis gemäß der Anlage A3g ist unverzüglich nach Ablauf eines jeden Kalenderjahres, spätestens aber bis zum zwanzigsten Bankarbeitstag nach dem Meldestichtag zu übermitteln.
 
@@ -128,18 +128,11 @@ an ein gemäß dieser Ziffer meldendes Kreditinstitut richtet.
 
 § 8. Der Vermögens- und Erfolgsausweis gemäß der Anlage B1 ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zwei Monate nach dem Meldestichtag zu übermitteln.
 
-## § 9
-<!-- {"label":"§ 9","id":"NOR40251617","since":"2023-03-17"} -->
-
-§ 9. (1) Verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend der Anlage B3b zu gliedern, sofern ein Konzernabschluss gemäß § 59 BWG erstellt wird. Sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten.
-(2) Verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend der Anlage C3b zu gliedern, sofern ein Konzernabschluss gemäß § 59a BWG erstellt wird. Sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten.
-(Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 67/2023)
-
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40238249","since":"2021-10-15","amended_by":"BGBl. II Nr. 432/2021"} -->
+<!-- {"label":"§ 10","id":"NOR40262372","since":"2024-07-01","amended_by":"BGBl. II Nr. 144/2024"} -->
 
-§ 10. (1) Verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG haben den Vermögens-, Erfolgs- und Risikoausweis gemäß §§ 7 bis 9 im laufenden Jahr nicht zu übermitteln, sofern ein Konzernabschluss gemäß § 59 BWG erstellt wird und wenn die Differenz zwischen dem Betriebsergebnis des Konzerns und dem gemäß der Anlage 2 zu Art. I § 43 BWG, Teil 2, IV. zusammengesetzten Betriebsergebnis des nicht-konsolidierten Jahresabschlusses des übergeordneten Kreditinstitutes nicht mehr als 5 vH dieses Betriebsergebnisses des übergeordneten Kreditinstituts beträgt, wobei für die Feststellung der Meldebefreiung jeweils die Werte des vorangegangenen Geschäftsjahres heranzuziehen sind. Die Befreiung von der Meldeverpflichtung gilt auch für übergeordnete Kreditinstitute, die einen Konzernabschluss gemäß § 59a BWG erstellen, wobei als Maßstab für die Freigrenze das Betriebsergebnis des Konzerns heranzuziehen ist.
-(2) Wird die in Abs. 1 normierte Grenze überschritten, so hat die Übermittlung des Vermögens-, Erfolgs- und Risikoausweises gemäß §§ 7 bis 9 ab dem ersten Meldestichtag des auf den Bilanzstichtag, an dem das Überschreiten festgestellt wurde, folgenden Geschäftsjahres zu erfolgen.
+§ 10. (1) Verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG haben den Vermögens-, Erfolgs- und Risikoausweis gemäß §§ 7 und 8 im laufenden Jahr nicht zu übermitteln, sofern ein Konzernabschluss gemäß § 59 BWG erstellt wird und wenn die Differenz zwischen dem Betriebsergebnis des Konzerns und dem gemäß der Anlage 2 zu Art. I § 43 BWG, Teil 2, IV. zusammengesetzten Betriebsergebnis des nicht-konsolidierten Jahresabschlusses des übergeordneten Kreditinstitutes nicht mehr als 5 vH dieses Betriebsergebnisses des übergeordneten Kreditinstituts beträgt, wobei für die Feststellung der Meldebefreiung jeweils die Werte des vorangegangenen Geschäftsjahres heranzuziehen sind. Die Befreiung von der Meldeverpflichtung gilt auch für übergeordnete Kreditinstitute, die einen Konzernabschluss gemäß § 59a BWG erstellen, wobei als Maßstab für die Freigrenze das Betriebsergebnis des Konzerns heranzuziehen ist.
+(2) Wird die in Abs. 1 normierte Grenze überschritten, so hat die Übermittlung des Vermögens-, Erfolgs- und Risikoausweises gemäß §§ 7 und 8 ab dem ersten Meldestichtag des auf den Bilanzstichtag, an dem das Überschreiten festgestellt wurde, folgenden Geschäftsjahres zu erfolgen.
 
 ## § 10a
 <!-- {"label":"§ 10a","id":"NOR40251611","since":"2023-03-17","amended_by":"BGBl. II Nr. 67/2023"} -->
@@ -170,9 +163,9 @@ an ein gemäß dieser Ziffer meldendes Kreditinstitut richtet.
 (3) Die Meldung gemäß den Anlagen I1a, I1b und I3 ist unverzüglich nach Ablauf eines jeden Geschäftsjahres, spätestens aber bis zum 15. des drittfolgenden Monats zu übermitteln. Die Meldung gemäß der Anlage I2b ist unverzüglich nach Ablauf eines jeden Geschäftsjahres, spätestens aber bis zum 11. des zweitfolgenden Monats zu übermitteln. Die Meldung gemäß der Anlage I2a ist unverzüglich nach Ablauf eines jeden Kalenderhalbjahres, spätestens aber bis zum 11. des zweitfolgenden Kalendermonats zu übermitteln.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40251612","since":"2023-03-17","amended_by":"BGBl. II Nr. 67/2023"} -->
+<!-- {"label":"§ 11","id":"NOR40262374","since":"2024-07-01","amended_by":"BGBl. II Nr. 144/2024"} -->
 
-§ 11. (1) Der Risikoausweis gemäß den Anlagen B3b und C3b ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zwei Monate nach dem Meldestichtag zu übermitteln.
+§ 11. (Anm.: Abs. 1 aufgehoben durch Art. 1 Z 4, BGBl. II Nr. 144/2024)
 (2) Der Risikoausweis gemäß den Anlagen REMBM und REMHE für die Kreditinstitutsgruppe ist nach Ablauf eines jeden Geschäftsjahres, spätestens aber bis zum 15. Tag des sechstfolgenden Monats zu melden.
 (3) Der Risikoausweis gemäß der Anlage G1 ist unverzüglich nach Ablauf eines jeden Kalenderjahres, spätestens aber bis zum 15. März des auf den Meldestichtag folgenden Jahres zu übermitteln.
 
@@ -189,29 +182,19 @@ an ein gemäß dieser Ziffer meldendes Kreditinstitut richtet.
 § 12. (1) Verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG haben den Vermögens- und Erfolgsausweis gemäß § 74 Abs. 1 BWG für die im geprüften Konzernabschluss gemäß § 59 vollkonsolidierten ausländischen Kreditinstitute entsprechend der Anlage D1 zu gliedern.
 (2) Die Daten des Vermögensausweises sind auf Basis des entsprechenden Meldestichtages, jene des Erfolgsausweises sind unterjährig auf kumulierter Basis zu melden.
 
-## § 13
-<!-- {"label":"§ 13","id":"NOR40238256","since":"2021-10-15"} -->
-
-§ 13. (1) Verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG haben den Risikoausweis der im geprüften Konzernabschluss gemäß § 59 BWG vollkonsolidierten ausländischen Kreditinstitute gemäß § 74 Abs. 1 BWG entsprechend der Anlage D3b zu gliedern. Sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten.
-(2) Verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG haben den Risikoausweis der im geprüften Konzernabschluss gemäß § 59a BWG vollkonsolidierten ausländischen Kreditinstitute gemäß § 74 Abs. 1 BWG entsprechend der Anlage E3b zu gliedern. Sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten.
-
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40188369","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
+<!-- {"label":"§ 14","id":"NOR40262375","since":"2024-07-01","amended_by":"BGBl. II Nr. 144/2024"} -->
 
-§ 14. Der Vermögens-, Erfolgs- und Risikoausweis gemäß
-- 1. Anlage D1;
-- 2. Anlage D3b;
-- 3. Anlage E3b
-ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum fünfzehnten Kalendertag des zweiten Folgemonats, zum vierten Quartal spätestens innerhalb von zwei Monaten nach Abschluss des Kalenderjahres zu übermitteln.
+§ 14. Der Vermögens-, Erfolgs- und Risikoausweis gemäß Anlage D1 ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum fünfzehnten Kalendertag des zweiten Folgemonats, zum vierten Quartal spätestens innerhalb von zwei Monaten nach Abschluss des Kalenderjahres zu übermitteln.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40238259","since":"2022-01-01","amended_by":"BGBl. II Nr. 432/2021"} -->
+<!-- {"label":"§ 14a","id":"NOR40262376","since":"2024-07-01","amended_by":"BGBl. II Nr. 144/2024"} -->
 
 **Ausnahmen von der Meldung**
-§ 14a. (1) Auf verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG sind die §§ 7, 8, 12 und 14 Z 1 nicht anzuwenden, sofern das übergeordnete Kreditinstitut der Kreditinstitutsgruppe gemäß § 30 Abs. 5 BWG der Meldeverpflichtung gemäß Art. 5 der Verordnung (EU) 2015/534 unterliegt.
+§ 14a. (1) Auf verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG sind die §§ 7, 8, 12 und 14 nicht anzuwenden, sofern das übergeordnete Kreditinstitut der Kreditinstitutsgruppe gemäß § 30 Abs. 5 BWG der Meldeverpflichtung gemäß Art. 5 der Verordnung (EU) 2015/534 unterliegt.
 (2) Kreditinstitute, von denen die zuständige Behörde gemäß Art. 24 Abs. 2 der Verordnung (EU) Nr. 575/2013 verlangt, die Bewertung von Vermögenswerten und außerbilanziellen Posten und die Ermittlung der Eigenmittel gemäß den Internationalen Rechnungslegungsstandards nach Maßgabe der Verordnung (EG) Nr. 1606/2002 vorzunehmen, sind von der Verpflichtung zur Meldung des Vermögensausweises Anlage A1a (§ 1 Abs. 1 Z 1 in Verbindung mit § 2) sowie des Erfolgsausweises Anlage A2 (§ 3 Abs. 1 in Verbindung mit § 4) ausgenommen. Diese Kreditinstitute haben folgende Meldungen unter Anwendung der Internationalen Rechnungslegungsstandards nach Maßgabe der Verordnung (EG) Nr. 1606/2002 zu melden:
 - 1. den Vermögensausweis Anlage A1c (§ 1 Abs. 1 Z 3),
-- 2. den Risikoausweis Anlage A3b (§ 5 Abs. 1 Z 1), sowie,
+(Anm.: Z 2 aufgehoben durch Art. 1 Z 8, BGBl. II Nr. 144/2024)
 - 3. sofern eine Meldeverpflichtung gemäß Art. 7, Art. 13 oder Art. 14 der Verordnung (EU) 2015/534
   - a) nicht besteht, die Meldung von Finanzinformationen gemäß Anhang III Teil 1 der Durchführungsverordnung (EU) 2021/451 im Umfang der Meldebögen F 01.01 bis F 01.03, F 02.00, F 03.00 und F 07.01,
   - b) besteht, zusätzlich die Meldung von Finanzinformationen gemäß Anhang III Teil 1 der Durchführungsverordnung (EU) 2021/451 im Umfang der Meldebögen F 03.00 und F 07.01.
@@ -224,6 +207,12 @@ Die Meldungen gemäß dieser Ziffer sind mit Stand an den Meldestichtagen gemä�
 **Meldungen gemäß der Verordnung (EU) 2015/534**
 § 14b. (1) Kreditinstitute, die gemäß Art. 6, 7, 13 oder 14 der Verordnung (EU) 2015/534 zur Meldung aufsichtlicher Finanzinformationen verpflichtet sind, haben diese Meldungen nach den Meldestichtagen gemäß der Verordnung (EU) 2015/534 zu den in Art. 3 der Durchführungsverordnung (EU) 2021/451 festgelegten Einreichungsterminen an die Oesterreichische Nationalbank zu übermitteln.
 (2) Verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG die gemäß Art. 11 Abs. 4 oder 6 der Verordnung (EU) 2015/534 zur Meldung aufsichtlicher Finanzinformationen verpflichtet sind, haben diese Meldungen unverzüglich, spätestens aber zwei Monate nach dem Meldestichtag gemäß der Verordnung (EU) 2015/534 an die Oesterreichische Nationalbank zu übermitteln.
+
+## § 14c
+<!-- {"label":"§ 14c","id":"NOR40262381","since":"2024-07-01","amended_by":"BGBl. II Nr. 144/2024"} -->
+
+**Meldungen zum Zinsrisiko für bestimmte Nicht-CRR-Kreditinstitute**
+§ 14c. Kreditinstitute gemäß § 3 Abs. 6 und 10 BWG haben Meldungen entsprechend Art. 20a der Durchführungsverordnung (EU) 2021/451 im dort für kleine und nicht komplexe Institute vorgesehenen Umfang zu den in den Art. 2 und 3 dieser Verordnung festgelegten Meldestichtagen und Einreichungsterminen an die Oesterreichische Nationalbank zu übermitteln.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40224936","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
@@ -238,17 +227,17 @@ Die Meldungen gemäß dieser Ziffer sind mit Stand an den Meldestichtagen gemä�
 § 16. Die Meldungen sind in standardisierter Form mittels elektronischer Übermittlung an die Oesterreichische Nationalbank zu erstatten. Die Übermittlung muss bestimmten, von der FMA nach Anhörung der Oesterreichischen Nationalbank bekannt gegebenen Mindestanforderungen entsprechen.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40244858","since":"2022-10-01","amended_by":"BGBl. II Nr. 230/2022"} -->
+<!-- {"label":"§ 16a","id":"NOR40262378","since":"2024-07-01","amended_by":"BGBl. II Nr. 144/2024"} -->
 
 **Verweise**
 § 16a. Für Verweise auf Rechtsakte in dieser Verordnung gilt Folgendes:
-- 1. Soweit auf Bestimmungen des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 199/2021 anzuwenden;
-- 2. soweit auf Bestimmungen der Verordnung (EU) Nr. 575/2013 verwiesen wird, bezieht sich dies auf die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Verordnung (EU) 2021/558, ABl. Nr. L 116 vom 06.04.2021 S. 25;
-- 3. soweit auf Bestimmungen der Durchführungsverordnung (EU) 2021/451 verwiesen wird, bezieht sich dies auf die Durchführungsverordnung (EU) 2021/451 zur Festlegung technischer Durchführungsstandards für die Anwendung der Verordnung (EU) Nr. 575/2013 auf die aufsichtlichen Meldungen der Institute und zur Aufhebung der Durchführungsverordnung (EU) Nr. 680/2014, ABl. Nr. L 97 vom 19.03.2021 S. 1, in der Fassung der Berichtigung ABl. Nr. L 410 vom 18.11.2021 S. 201;
+- 1. soweit auf Bestimmungen des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2023 anzuwenden;
+- 2. soweit auf Bestimmungen der Verordnung (EU) Nr. 575/2013 verwiesen wird, bezieht sich dies auf die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Verordnung (EU) 2023/2869, ABl. Nr. L 2023/2869 vom 20.12.2023;
+- 3. soweit auf Bestimmungen der Durchführungsverordnung (EU) 2021/451 verwiesen wird, bezieht sich dies auf die Durchführungsverordnung (EU) 2021/451 zur Festlegung technischer Durchführungsstandards für die Anwendung der Verordnung (EU) Nr. 575/2013 auf die aufsichtlichen Meldungen der Institute und zur Aufhebung der Durchführungsverordnung (EU) Nr. 680/2014, ABl. Nr. L 97 vom 19.03.2021 S. 1, in der Fassung der Durchführungsverordnung (EU) 2024/855, ABl. Nr. L 2024/855 vom 24.04.2024;
 - 4. soweit auf Bestimmungen der Verordnung (EU) Nr. 1024/2013 verwiesen wird, bezieht sich dies auf die Verordnung (EU) Nr. 1024/2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank, ABl. Nr. L 287 vom 29.10.2013 S. 63, in der Fassung der Berichtigung ABl. Nr. L 218 vom 19.08.2015 S. 82;
 - 5. soweit auf Bestimmungen der Verordnung (EG) Nr. 1606/2002 verwiesen wird, bezieht sich dies auf die Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards, ABl. Nr. L 243 vom 11.09.2002 S. 1, in der Fassung der Verordnung (EG) Nr. 297/2008, ABl. Nr. L 97 vom 09.04.2008 S. 62;
-- 6. soweit auf Bestimmungen der Verordnung (EU) 2015/534 verwiesen wird, bezieht sich dies auf die Verordnung (EU) 2015/534 über die Meldung aufsichtlicher Finanzinformationen (EZB/2015/13), ABl. Nr. L 86 vom 31.03.2015 S. 13, in der Fassung der Verordnung (EU) 2021/943, ABl. Nr. L 210 vom 14.06.2021 S. 1;
-- 7. soweit auf Bestimmungen der Kreditinstitute-Immobilienfinanzierungsmaßnahmen-Verordnung – KIM-V, BGBl. II Nr. 230/2022, verwiesen wird, ist diese in der Stammfassung anzuwenden.
+- 6. soweit auf Bestimmungen der Verordnung (EU) 2015/534 verwiesen wird, bezieht sich dies auf die Verordnung (EU) 2015/534 über die Meldung aufsichtlicher Finanzinformationen (EZB/2015/13), ABl. Nr. L 86 vom 31.03.2015 S. 13, in der Fassung der Verordnung (EU) 2023/1678, ABl. Nr. L 216 vom 01.09.2023 S. 93;
+- 7. soweit auf Bestimmungen der Kreditinstitute-Immobilienfinanzierungsmaßnahmen-Verordnung – KIM-V, BGBl. II Nr. 230/2022, verwiesen wird, ist diese in der Fassung der Verordnung BGBl. II Nr. 79/2023 anzuwenden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40262379","since":"2024-06-08","amended_by":"BGBl. II Nr. 144/2024"} -->
@@ -320,15 +309,6 @@ Anm. 1: richtig wäre „§ 14a Abs. 2 vorletzter und letzter Satz“)
 **gemäß § 3 Abs. 1 VERA-V**
 (Anm.: Anlage A2 als PDF dokumentiert)
 
-## Anl. 1/3b
-<!-- {"label":"Anl. 1/3b","id":"NOR40251625","since":"2023-06-30"} -->
-
-**Anlage A3b**
-**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
-**Risikoausweis unkonsolidiert**
-**Zinsrisiko gemäß § 5 Abs. 1 Z 1 VERA-V**
-(Anm.: Anlage A3b als PDF dokumentiert)
-
 ## Anl. 1/3g
 <!-- {"label":"Anl. 1/3g","id":"NOR40224943","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
 
@@ -346,16 +326,6 @@ Anm. 1: richtig wäre „§ 14a Abs. 2 vorletzter und letzter Satz“)
 **gemäß § 7 Abs. 1 VERA-V**
 (Anm.: Anlage B1 als PDF dokumentiert)
 
-## Anl. 2/3b_u._3_3b
-<!-- {"label":"Anl. 2/3b_u._3_3b","id":"NOR40251626","since":"2023-06-30"} -->
-
-**Anlage B3b und C3b**
-**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
-**Risikoausweis konsolidiert**
-**Zinsrisiko**
-**gemäß § 9 Abs. 1 und 2 VERA-V**
-(Anm.: Anlage B3b und C3b als PDF dokumentiert)
-
 ## Anl. 4/1
 <!-- {"label":"Anl. 4/1","id":"NOR40224947","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
 
@@ -364,16 +334,6 @@ Anm. 1: richtig wäre „§ 14a Abs. 2 vorletzter und letzter Satz“)
 **Vermögens- und Erfolgsausweis für Auslandstöchter nach § 59 BWG**
 **gemäß § 12 Abs. 1 VERA-V**
 (Anm.: Anlage D1 als PDF dokumentiert)
-
-## Anl. 4/3b_u._5_3b
-<!-- {"label":"Anl. 4/3b_u._5_3b","id":"NOR40251627","since":"2023-06-30"} -->
-
-**Anlage D3b und E3b**
-**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
-**Risikoausweis Auslandstochterbanken**
-**Zinsrisiko**
-**gemäß § 13 Abs. 1 und 2 VERA-V**
-(Anm.: Anlage D3b und E3b als PDF dokumentiert)
 
 ## Anl. 7/1
 <!-- {"label":"Anl. 7/1","id":"NOR40224949","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
