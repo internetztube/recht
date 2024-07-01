@@ -40,7 +40,7 @@ language_status: "official"
 (18) Aushubmaterial im Sinne dieses Bundesgesetzes ist Material, welches durch Ausheben oder Abräumen des Bodens oder des Untergrundes anfällt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40191903","since":"2017-07-01","amended_by":"BGBl. I Nr. 58/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40261228","since":"2024-07-01","amended_by":"BGBl. I Nr. 30/2024"} -->
 
 **II. ABSCHNITT**
 **Altlastenbeitrag**
@@ -50,7 +50,9 @@ language_status: "official"
   - a) das Einbringen von Abfällen in einen Deponiekörper, auch wenn damit deponiebautechnische oder andere Zwecke verbunden sind (zB Fahrstraßen, Rand- und Stützwälle, Zwischen- oder Oberflächenabdeckungen einschließlich Methanoxidationsschichten und Rekultivierungsschichten),
   - b) das mehr als einjährige Lagern von Abfällen zur Beseitigung oder das mehr als dreijährige Lagern von Abfällen zur Verwertung,
   - c) das Verfüllen von Geländeunebenheiten (ua. das Verfüllen von Baugruben oder Künetten) oder das Vornehmen von Geländeanpassungen (ua. die Errichtung von Dämmen oder Unterbauten von Straßen, Gleisanlagen oder Fundamenten) oder der Bergversatz mit Abfällen,
-- 2. das Verbrennen von Abfällen in einer Verbrennungs- oder Mitverbrennungsanlage im Sinne der Abfallverbrennungsverordnung, BGBl. II Nr. 389/2002, in der Fassung der Verordnung BGBl. II Nr. 135/2013; nicht als Verbrennung gilt der Einsatz von Ersatzrohstoffen gemäß § 3 Z 20 der Abfallverbrennungsverordnung mit einem Aschegehalt von mindestens 80 Prozent bezogen auf die Trockenmasse,
+- 2. das Verbrennen von Abfällen in einer Verbrennungs- oder Mitverbrennungsanlage im Sinne der Abfallverbrennungsverordnung, BGBl. II Nr. 389/2002, in der Fassung der Verordnung BGBl. II Nr. 135/2013; nicht als Verbrennung gelten
+  - a) der Einsatz von Ersatzrohstoffen gemäß § 3 Z 20 der Abfallverbrennungsverordnung mit einem Aschegehalt von mindestens 80 Prozent bezogen auf die Trockenmasse oder
+  - b) der Einsatz von Abfällen aus Verfahren zur Rückgewinnung von Metallen oder Metallverbindungen (R4 gemäß Anhang 2 AWG 2002) in einer metallurgischen Flüssigphase, sofern der Metallgehalt der eingesetzten Ersatzrohstoffe jenem des abbauwürdigen natürlichen Rohgesteins (§ 8 des Mineralrohstoffgesetzes, BGBl. I Nr. 38/1999) entspricht und Metalle oder Metallverbindungen gewonnen werden, deren Metallgehalt mindestens 80 Prozent beträgt,
 - 3. das Verwenden von Abfällen zur Herstellung von Brennstoffprodukten,
 - 3a. das Einbringen von Abfällen, ausgenommen hüttenspezifische Abfälle, in einen Hochofen zur Herstellung von Roheisen oder das Verwenden von Abfällen zur Herstellung von Produkten für das Einbringen in einen Hochofen zur Herstellung von Roheisen, ausgenommen hüttenspezifische Abfälle,
 - 4. das Befördern von Abfällen zu einer Tätigkeit gemäß Z 1 bis 3a außerhalb des Bundesgebietes, auch dann, wenn dieser Tätigkeit ein oder mehrere Behandlungsverfahren vorgeschaltet sind, um die jeweilige beitragspflichtige Tätigkeit zu ermöglichen.
