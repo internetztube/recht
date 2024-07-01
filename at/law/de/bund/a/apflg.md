@@ -27,10 +27,11 @@ language_status: "official"
 (2) Durch abgestimmte Maßnahmen in den in Abs. 1 angeführten Politikbereichen sind die Jugendlichen bestmöglich zu unterstützen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40185552","since":"2016-08-01"} -->
+<!-- {"label":"§ 3","id":"NOR40262640","since":"2024-07-01","amended_by":"BGBl. I Nr. 67/2024"} -->
 
 **Geltungsbereich**
-§ 3. Die Ausbildungspflicht betrifft Jugendliche bis zur Vollendung des 18. Lebensjahres, die die allgemeine Schulpflicht erfüllt haben und sich nicht nur vorübergehend in Österreich aufhalten.
+§ 3. (1) Die Ausbildungspflicht betrifft Jugendliche bis zur Vollendung des 18. Lebensjahres, die die allgemeine Schulpflicht erfüllt haben und sich nicht nur vorübergehend in Österreich aufhalten.
+(2) Das Ausbildungspflichtgesetz betrifft auch Jugendliche bis zur Vollendung des 18. Lebensjahres, die sich aufgrund einer Verordnung gemäß § 62 Abs. 1 des Asylgesetzes 2005 – AsylG 2005, BGBl. I Nr. 100/2005, im Bundesgebiet aufhalten.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40259129","since":"2024-01-01","amended_by":"BGBl. I Nr. 174/2023"} -->
