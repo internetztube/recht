@@ -163,23 +163,16 @@ Unter Waldbrand im Sinne dieses Gesetzes ist ein Feuer auf einer Grundfläche zu
 (5) Zu den Sicherungsvorkehrungen nach Löschung des Brandes (Brandwache) sind der Waldeigentümer, dessen Forstpersonal oder Waldarbeiter, im Bedarfsfalle auch die Feuerwehr und das Aufgebot heranzuziehen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40015570","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 17","id":"LBG40027108","since":"2024-07-01","amended_by":"LGBl. Nr. 68/2024"} -->
 
 **§ 17**
-(1) Die Gemeinde hat gegenüber dem Bund Anspruch auf Ersatz der durch eine Waldbrandbekämpfung verursachten Kosten für den Einsatz der öffentlichen Feuerwehr einschließlich der Verpflegungskosten sowie für Schäden an deren Fahrzeugen, Geräten, Werkzeugen und Ausrüstungsgegenständen.
-(2) Jedermann, dem auf Grund einer Anordnung gemäß § 15 Kosten für die Erbringung von Sachleistungen (einschließlich der Kosten für den Einsatz des zur Verfügung gestellten Bedienungspersonals) bzw. für Schäden an den zur Verfügung gestellten Bekämpfungsmitteln erwachsen sind, hat gegenüber dem Bund Anspruch auf Kostenersatz einschließlich des Ersatzes des nachgewiesenen Verdienstentganges.
-(3) Anträge auf Kostenersatz gemäß Abs. 1 sind von der Gemeinde bei sonstigem Verlust des Anspruches binnen drei Monaten nach Beendigung der Waldbrandbekämpfung über die Bezirksverwaltungsbehörde dem zuständigen Bundesministerium vorzulegen.
-(4) Anträge auf Kostenersatz gemäß Abs. 2 sind bei sonstigem Verlust des Anspruches binnen drei Monaten nach Beendigung der Waldbrandbekämpfung bei der Gemeinde einzubringen. Diese hat die Anträge umgehend auf ihre sachliche und rechnerische Richtigkeit zu prüfen und unverzüglich über die Bezirksverwaltungsbehörde dem zuständigen Bundesministerium vorzulegen.
-(5) Sofern innerhalb von drei Monaten nach Vorlage eines Antrages im Sinne der Abs. 3 und 4 an das zuständige Bundesministerium eine gütliche Einigung über den Anspruch dem Grunde und der Höhe noch nicht zustande kommt, hat auf Antrag des Anspruchsberechtigten die Bezirksverwaltungsbehörde den Anspruch mit Bescheid festzusetzen.
-(6) (Anm.: entfallen mit LGBl. Nr. 79/2013)
-(7) Durch Abs. 1 und 2 werden allenfalls bestehende Schadenersatzansprüche des Bundes nicht berührt.
+(Anm.: entfallen mit LGBl. Nr. 68/2024)
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40015571","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 18","id":"LBG40027109","since":"2024-07-01","amended_by":"LGBl. Nr. 68/2024"} -->
 
 **§ 18**
-(1) Für die auf Grund von Maßnahmen gemäß § 16 Abs. 4 verursachten Schäden steht gegenüber dem Bund ein Anspruch auf angemessenen Aufwandersatz zu.
-(2) § 17 Abs. 4, 5 und 7 gilt sinngemäß.
+(Anm.: entfallen mit LGBl. Nr. 68/2024)
 
 ## § 19
 <!-- {"label":"§ 19","id":"LBG12003111","since":"1987-09-17"} -->
@@ -199,12 +192,12 @@ Unter Waldbrand im Sinne dieses Gesetzes ist ein Feuer auf einer Grundfläche zu
 (2) Werden hiebei Beschädigungen der Ufer, Brücken, Schutz- oder Regulierungswerke festgestellt, so hat die Gemeinde hierüber unverzüglich der Behörde zur weiteren Verfügung zu berichten.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG12003113","since":"1987-09-17"} -->
+<!-- {"label":"§ 21","id":"LBG40027111","since":"2024-07-01","amended_by":"LGBl. Nr. 68/2024"} -->
 
 **5. Abschnitt**
 **Eigener Wirkungsbereich der Gemeinde**
 **§ 21**
-Die Geltendmachung von Ansprüchen der Gemeinde gemäß § 17, die Entgegennahme, Prüfung und Vorlage von Anträgen gemäß § 17 Abs. 4 bzw. § 18 Abs. 2 sowie die nach § 20 zu besorgenden Aufgaben sind Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde.
+Die nach § 20 zu besorgenden Aufgaben sind Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG12003114","since":"1987-09-17"} -->
