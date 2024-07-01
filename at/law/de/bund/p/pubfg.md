@@ -81,7 +81,7 @@ language_status: "official"
 (BGBl. Nr. 357/1982, Art. I Z 1)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40162277","since":"2014-05-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 7","id":"NOR40263217","since":"2024-07-01","amended_by":"BGBl. I Nr. 95/2024"} -->
 
 § 7. (1) Förderungsmittel nach diesem Bundesgesetz können Verlegern periodischer Druckschriften gewährt werden, sofern diese Druckschriften
 - 1. mindestens viermal jährlich und höchstens vierzigmal jährlich zum Verkauf erscheinen und nicht mehr als 50 vH der Auflage gratis abgeben;
@@ -97,9 +97,7 @@ language_status: "official"
 - 2. Gewalt gegen Menschen als Mittel der Politik befürworten, oder
 - 3. wiederholt zur allgemeinen Mißachtung der Rechtsordnung auf einem bestimmten Rechtsgebiet auffordern.
 (2a) Der Vorsitzende des Beirates hat auf Verlangen eines Beiratmitgliedes vom Bundeskanzleramt ein Gutachten über die Frage einzuholen, ob bei einer Druckschrift ein Ausschlussgrund gemäß Abs. 2 vorliegt. Das Verlangen des Beiratmitgliedes hat einen konkreten Beitrag eines Druckwerkes und den möglichen Ausschlussgrund nach Abs. 2 zu spezifizieren.
-(3) Von der Förderung sind periodische Druckschriften ausgeschlossen,
-- 1. an denen Gebietskörperschaften oder juristische Personen des öffentlichen Rechts mit Ausnahme von gesetzlich anerkannten Kirchen und Religionsgesellschaften als Eigentümer, Herausgeber oder Verleger beteiligt sind oder
-- 2. die von einer Gebietskörperschaft eine andere Förderung erhalten.
+(3) Von der Förderung sind Medieninhaber periodischer Druckschriften ausgeschlossen, an denen Gebietskörperschaften oder juristische Personen des öffentlichen Rechts mit Ausnahme von gesetzlich anerkannten Kirchen und Religionsgesellschaften beteiligt sind oder bei denen diese Rechtsträger als Herausgeber oder Verleger fungieren.
 (4) Förderungsmittel dürfen nur gewährt werden, wenn sich Eigentümer, Herausgeber und Verleger der zu fördernden periodischen Druckschrift verpflichten, diese ausschließlich zur Deckung von Aufwendungen für die geförderte periodische Druckschrift zu verwenden.
 (5) Wird in einer periodischen Druckschrift eine gerichtlich strafbare Handlung nach § 283 StGB oder nach den Bestimmungen des Verbotsgesetzes verwirklicht, so entfällt – vorausgesetzt es liegt eine rechtskräftige Verurteilung dieser Tat vor – die Förderungswürdigkeit für das Kalenderjahr, in dem die rechtskräftige Verurteilung erfolgt.
 (6) Bei Entfall der Förderungswürdigkeit sind allfällige bereits ausbezahlte Mittel unverzüglich zurückzufordern oder mit auszuzahlenden Fördermitteln gegenzurechnen.
