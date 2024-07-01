@@ -30,7 +30,7 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 (2) Ausgenommen von der Arbeitslosenversicherungspflicht sind
 - a) Personen, die die allgemeine Schulpflicht noch nicht beendet haben, sowie Personen, die der allgemeinen Schulpflicht nicht unterliegen oder von ihr befreit sind, bis zum 1. Juli des Kalenderjahres, in dem sie das 15. Lebensjahr vollenden;
 - b) Dienstnehmer, die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund, zu einem Land, einem Gemeindeverband oder einer Gemeinde sowie zu einem von diesen Körperschaften verwalteten Betrieb, einer solchen Unternehmung, Anstalt, Stiftung oder einem solchen Fonds stehen, sofern sie gemäß § 5 Abs. 1 Z 3, 3a lit. b, 3b lit. b, 4 und 12 des Allgemeinen Sozialversicherungsgesetzes von der Vollversicherung nach § 4 des Allgemeinen Sozialversicherungsgesetzes ausgenommen sind;
-- c) Personen, die nach § 2 Abs. 1 Z 2 des Bauern-Sozialversicherungsgesetzes, BGBl. Nr. 559/1978, pflichtversichert sind.
+- c) Personen, die nach § 2 Abs. 1 Z 2 des Bauern-Sozialversicherungsgesetzes, BGBl. Nr. 559/1978, pflichtversichert sind;
 - d) Dienstnehmer, Heimarbeiter und selbständige Pecher, die nach der Höhe des Entgelts geringfügig beschäftigt sind;
 - e) Personen, denen eine im § 22 Abs. 1 genannte Leistung zuerkannt wurde oder welche die Anspruchsvoraussetzungen für eine im § 22 Abs. 1 genannte Leistung, ausgenommen die Korridorpension, erfüllen, oder die jenes Lebensalter, das ein Jahr nach dem gesetzlichen Mindestalter für eine Korridorpension liegt, vollendet haben, ab dem Beginn des folgenden Kalendermonats;
 - f) Teilnehmerinnen und Teilnehmer am Freiwilligen Sozialjahr, am Freiwilligen Umweltschutzjahr, am Gedenkdienst oder am Friedens- und Sozialdienst im Ausland nach dem Freiwilligengesetz, BGBl. I Nr. 17/2012, hinsichtlich dieser gemäß § 4 Abs. 1 Z 11 ASVG versicherten Tätigkeit;
@@ -193,7 +193,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 - b) wer selbständig erwerbstätig ist;
 - c) wer ein Urlaubsentgelt nach dem Bauarbeiter-Urlaubsgesetz 1972, BGBl. Nr. 414, in der jeweils geltenden Fassung bezieht, in der Zeit, für die das Urlaubsentgelt gebührt;
 - d) wer, ohne in einem Dienstverhältnis zu stehen, im Betrieb des Ehegatten, der Ehegattin, des eingetragenen Partners, der eingetragenen Partnerin, des Lebensgefährten, der Lebensgefährtin, eines Elternteils oder eines Kindes tätig ist;
-- e) wer eine Freiheitsstrafe verbüßt oder auf behördliche Anordnung in anderer Weise angehalten wird.
+- e) wer eine Freiheitsstrafe verbüßt oder auf behördliche Anordnung in anderer Weise angehalten wird;
 - f) wer in einer Schule oder einem geregelten Lehrgang – so als ordentlicher Hörer einer Hochschule, als Schüler einer Fachschule oder einer mittleren Lehranstalt – ausgebildet wird oder, ohne daß ein Dienstverhältnis vorliegt, sich einer praktischen Ausbildung unterzieht;
 - g) ein Lehrbeauftragter in den Semester- und Sommerferien;
 - h) wer beim selben Dienstgeber eine Beschäftigung aufnimmt, deren Entgelt die im § 5 Abs. 2 ASVG angeführten Beträge nicht übersteigt, es sei denn, daß zwischen der vorhergehenden Beschäftigung und der neuen geringfügigen Beschäftigung ein Zeitraum von mindestens einem Monat gelegen ist.
@@ -335,7 +335,7 @@ Für Maßnahmen im Sinne des Abs. 6 kann das Ruhen des Arbeitslosengeldes wegen 
 (7) Anstelle eines Unternehmens kann die Einrichtung im Sinne des Abs. 6 lit. a auch bereitgestellt werden
 - 1. durch eine Gebietskörperschaft oder eine andere geeignete juristische Person, wenn ein Unternehmen infolge von Insolvenztatbeständen im Sinne des § 1 Abs. 1 des Insolvenz-Entgeltsicherungsgesetzes, BGBl. Nr. 324/1977, oder aus anderen schwerwiegenden Gründen dazu nicht in der Lage ist, oder
 - 2. durch die gesetzliche Interessenvertretung der Arbeitgeber im Zusammenhang mit wirtschaftlichen Schwierigkeiten in bestimmten Wirtschaftszweigen oder
-- 3. durch die kollektivvertragsfähigen Körperschaften der Arbeitgeber oder auch der Arbeitnehmer im Zusammenhang mit außergewöhnlichen wirtschaftlichen Schwierigkeiten vor allem zur Ausbildung junger Arbeitsloser.
+- 3. durch die kollektivvertragsfähigen Körperschaften der Arbeitgeber oder auch der Arbeitnehmer oder eine andere geeignete juristische Person im Zusammenhang mit außergewöhnlichen wirtschaftlichen Schwierigkeiten vor allem zur Ausbildung junger Arbeitsloser.
 (8) Vor der Festsetzung der Zuschussleistung im Sinne des Abs. 6 lit. e sind die in Betracht kommenden kollektivvertraglichen Körperschaften der Dienstgeber und der Dienstnehmer anzuhören, wenn dieser nicht bereits im Rahmen des Konzeptes gemäß Abs. 6 lit. a zugestimmt worden ist.
 (9) Die Maßnahme ist mit Bescheid anzuerkennen, wobei nur das betreffende Unternehmen oder die Einrichtung, sofern sie Rechtspersönlichkeit besitzt, Parteistellung hat. Die Anerkennung der Maßnahme kann mit Auflagen verbunden werden, die der Sicherstellung der Einhaltung der gesetzlichen Voraussetzungen dienen.
 (10) Arbeitslosengeld mit Verlängerung der Bezugsdauer gemäß Abs. 5 ist zu gewähren, wenn der Arbeitslose an einer von der Landesgeschäftsstelle anerkannten Maßnahme einer Einrichtung der beruflichen Rehabilitation teilnimmt. Die Maßnahme ist bei Erfüllung der Voraussetzungen des Abs. 6 lit. b und c mit Bescheid anzuerkennen, wobei nur die Einrichtung, die sie durchführt, Parteistellung hat.
@@ -345,7 +345,7 @@ Für Maßnahmen im Sinne des Abs. 6 kann das Ruhen des Arbeitslosengeldes wegen 
 
 **Fortbezug**
 § 19. (1) Arbeitslosen, die das zuerkannte Arbeitslosengeld nicht bis zur zulässigen Höchstdauer in Anspruch nehmen, ist der Fortbezug des Arbeitslosengeldes für die restliche zulässige Bezugsdauer zu gewähren,
-- a) wenn die Geltendmachung innerhalb eines Zeitraumes von fünf Jahren gerechnet vom Tag des letzten Bezuges des Arbeitslosengeldes, erfolgt und
+- a) wenn die Geltendmachung innerhalb eines Zeitraumes von fünf Jahren, gerechnet vom Tag des letzten Bezuges des Arbeitslosengeldes, erfolgt und
 - b) wenn, abgesehen von der Anwartschaft, die Voraussetzungen für den Anspruch erfüllt sind.
 Die Frist nach lit. a verlängert sich darüber hinaus um Zeiträume gemäß § 15 und gemäß § 81 Abs. 10 und 8.
 (2) Der Anspruch auf Fortbezug des Arbeitslosengeldes ist nicht gegeben, wenn der Arbeitslose die Voraussetzungen für eine neue Anwartschaft erfüllt.
@@ -836,7 +836,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 <!-- {"label":"Art. 3 § 55","id":"NOR40262567","since":"2024-07-01","amended_by":"BGBl. I Nr. 66/2024"} -->
 
 **Mitwirkung der Gemeinden**
-§ 55. (1) Die Gemeinden sind auf Verlangen der Landesgeschäftsstelle verpflichtet, bei der Geltendmachung des Anpruches, bei der Kontrollmeldung und bei der Auszahlung des Arbeitslosengeldes mitzuwirken.
+§ 55. (1) Die Gemeinden sind auf Verlangen der Landesgeschäftsstelle verpflichtet, bei der Geltendmachung des Anspruches, bei der Kontrollmeldung und bei der Auszahlung des Arbeitslosengeldes mitzuwirken.
 (2) Den Gemeinden kann der ihnen aus der Mitwirkung nach Abs. 1 erwachsende Verwaltungsmehraufwand vergütet werden. Das Ausmaß der Vergütung bestimmt der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## Art. 3 § 56
