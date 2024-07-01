@@ -272,10 +272,10 @@ vorzulegen. Nach Einlangen dieser Erklärungen im Bundesamt für Sicherheit im G
 (6) Auf die Kennzeichnung radioaktiver Tierarzneimittel ist § 17 Abs. 6 AMG sinngemäß anzuwenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40258784","since":"2024-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR40260632","since":"2024-07-01","amended_by":"BGBl. I Nr. 53/2024"} -->
 
 **Chargenfreigabe**
-§ 23. (1) Der Chargenfreigabe unterliegen für die Anwendung am oder im Tier bestimmte immunologische Veterinärarzneispezialitäten, die aus Impfstoffen, Toxinen, Sera oder Allergenen bestehen und zur Abwehr von anzeigepflichtigen Tierseuchen gemäß § 16 Tierseuchengesetz bestimmt sind.
+§ 23. (1) Der Chargenfreigabe unterliegen für die Anwendung am oder im Tier bestimmte immunologische Veterinärarzneispezialitäten, die aus Impfstoffen, Toxinen, Sera oder Allergenen bestehen und zur Abwehr von anzeigepflichtigen Tierseuchen gemäß § 2 Abs. 1 Tiergesundheitsgesetz 2024, BGBl. I Nr. 53/2024 bestimmt sind.
 (2) § 26 AMG ist sinngemäß anzuwenden.
 (3) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz benennt mittels Verordnung Kontrolllabore, welche auch Untersuchungen gemäß Art. 128 der Verordnung (EU) 2019/6 durchführen.
 
@@ -734,10 +734,10 @@ Die Behandlung von anderen Tieren im selben Bestand oder im Bestand eines Teilbe
 (9) Arzneimittel, die antimikrobielle Wirkstoffe gemäß des Anhangs der gemäß Art. 37 Abs. 5 der Verordnung (EU) 2019/6 erlassenen Durchführungsverordnung (EU) 2022/1255 der Kommission vom 19. Juli 2022 zur Bestimmung von antimikrobiellen Wirkstoffen oder Gruppen antimikrobieller Wirkstoffe, die gemäß der Verordnung (EU) 2019/6 des Europäischen Parlaments und des Rates der Behandlung bestimmter Infektionen beim Menschen vorbehalten bleiben müssen, Abl. Nr. L 191 vom 20.7.2022, S. 58, enthalten, werden nicht gemäß § 57, 58 und 59 angewendet.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40258823","since":"2024-01-01"} -->
+<!-- {"label":"§ 62","id":"NOR40260634","since":"2024-07-01","amended_by":"BGBl. I Nr. 53/2024"} -->
 
 **Sonderbestimmungen für immunologische Tierarzneimittel**
-§ 62. Die Anwendung immunologischer Tierarzneimittel zur Seuchenbekämpfung sowie im Interesse der Tiergesundheit, des Tierschutzes und der öffentlichen Gesundheit erfolgt gemäß Art. 110 der Verordnung (EU) 2019/6. § 12 Tierseuchengesetz, RGBl. Nr. 177/1909, bleibt davon unberührt.
+§ 62. Die Anwendung immunologischer Tierarzneimittel zur Seuchenbekämpfung sowie im Interesse der Tiergesundheit, des Tierschutzes und der öffentlichen Gesundheit erfolgt gemäß Art. 110 der Verordnung (EU) 2019/6. § 29 Tiergesundheitsgesetz 2024, bleibt davon unberührt.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40258824","since":"2024-01-01"} -->
@@ -748,7 +748,7 @@ Die Behandlung von anderen Tieren im selben Bestand oder im Bestand eines Teilbe
 (3) Eine Wartezeit ist bei homöopathischen Tierarzneimitteln oder Arzneimitteln gemäß Abs. 1 und 2 nicht notwendig.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40258825","since":"2024-01-01"} -->
+<!-- {"label":"§ 64","id":"NOR40260635","since":"2024-07-01","amended_by":"BGBl. I Nr. 53/2024"} -->
 
 **Einbindung von Tierhaltern in die Arzneimittelanwendung**
 § 64. (1) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat unter Bedachtnahme auf die Erfordernisse der Arzneimittelsicherheit, des Konsumentenschutzes, der Tiergesundheit und des Tierschutzes durch Verordnung festzulegen, welche Tierarzneimittel (Veterinärarzneispezialitäten bzw. deren Wirkstoffe) von der Tierärztin bzw. vom Tierarzt im Rahmen der Bestimmungen des Abs. 2 oder des § 4 oder des § 15 des Tierärztegesetzes den Tierhalterinnen bzw. Tierhaltern überlassen werden dürfen. Hiebei können, soweit dies zum Schutz der Gesundheit von Tier oder Mensch oder für die Umwelt erforderlich ist, auch nähere Bestimmungen über die Anwendung der Tierarzneimittel festgelegt werden.
@@ -764,7 +764,17 @@ Die Behandlung von anderen Tieren im selben Bestand oder im Bestand eines Teilbe
 - 3. unter Bedachtnahme auf die Erfordernisse zur Minimierung des Einsatzes von Tierarzneimitteln und der haltungsbedingten Beeinträchtigungen bei der tierischen Erzeugung und
 - 4. unter Berücksichtigung der Besonderheiten der jeweils einzubeziehenden Tierarten sowie der jeweiligen Betriebsstruktur in Österreich
 festzulegen.
-(5) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat zu seiner Beratung einen Beirat „Tiergesundheitsdienst Österreich“ einzusetzen, in welchem der Bundesminister oder eine von ihm bestellte Vertreterin bzw. ein von ihm bestellter Vertreter den Vorsitz führt. Ein Entsendungsrecht in diesen Beirat kommt der Österreichischen Tierärztekammer mit vier Vertretern, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs mit vier Vertretern, den Tiergesundheitsdiensten in den Ländern mit je einem Vertreter, der Bundesarbeitskammer mit einem Vertreter, der Wirtschaftskammer Österreich mit einem Vertreter, dem Bundesministerium für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft mit einem Vertreter sowie dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz mit einem Vertreter zu.
+(5) Die Bundesministerin bzw. der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat zu ihrer bzw. seiner Beratung hinsichtlich der Festlegung von Tierarzneimitteln gemäß Abs. 1 einen Tierarzneimittelbeirat einzurichten. Dem Tierarzneimittelbeirat gehören als Mitglieder an:
+- 1. Eine Vertreterin bzw. ein Vertreter des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz als Vorsitzende bzw. als Vorsitzender,
+- 2. Eine Vertreterin bzw. ein Vertreter des Bundesamtes für Sicherheit im Gesundheitsweisen,
+- 3. eine Vertreterin bzw. ein Vertreter der Tiergesundheitsdienste gemäß Abs. 2,
+- 4. eine Vertreterin bzw. ein Vertreter der Österreichischen Tierärztekammer,
+- 5. eine Vertreterin bzw. ein Vertreter der Präsidentenkonferenz der Landwirtschaftskammern Österreichs,
+- 6. eine Vertreterin bzw. ein Vertreter der Bundesarbeitskammer,
+- 7. eine Vertreterin bzw. ein Vertreter der österreichischen Bundeswirtschaftskammer sowie
+- 8. eine Vertreterin bzw. ein Vertreter der Veterinärmedizinischen Universität Wien.
+Der bzw. die Vorsitzende kann weitere Personen mit beratender Stimme zu Sitzungen des Tierarzneimittelbeirates zulassen.
+(6) Die Bundesministerin bzw. der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz kann gemäß § 56 Abs. 5 Z 3 spezielle Tierarzneimittel, welche ausschließlich im Rahmen von Tiergesundheitsprogrammen der TGDArzneimittelanwenderin bzw. dem TGDArzneimittelanwender überlassen werden dürfen, nach Anhörung des Tierarzneimittelbeirats mit Verordnung in den Amtlichen Verbraucher- und Veterinärnachrichten festlegen. In dieser Verordnung können auch die Inhalte des Tiergesundheitsprogrammes festgelegt werden.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40258826","since":"2024-01-01"} -->
@@ -950,7 +960,7 @@ Diese Aufzeichnungen sind mindestens fünf Jahre von der letzten Eintragung an a
 (5) Für gemäß Abs. 1 entnommene Proben gebührt keine Entschädigung.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40258840","since":"2024-01-01"} -->
+<!-- {"label":"§ 79","id":"NOR40260636","since":"2024-07-01","amended_by":"BGBl. I Nr. 53/2024"} -->
 
 **Sicherstellung und Beschlagnahme**
 § 79. (1) Die Organwalter der zuständigen Behörde haben Waren vorläufig zu beschlagnahmen oder sicherzustellen,
@@ -961,7 +971,7 @@ Sie haben darüber der bzw. dem Betroffenen sofort eine Bescheinigung auszustell
 (2) Der die vorläufige Beschlagnahme oder Sicherstellung durchführende Organwalter der zuständigen Behörde hat, je nachdem, ob der Verdacht einer gerichtlich strafbaren Handlung oder einer Verwaltungsübertretung vorliegt, der Staatsanwaltschaft unverzüglich über die Sicherstellung zu berichten oder von der Verwaltungsbehörde unverzüglich einen förmlichen Beschlagnahmebescheid einzuholen.
 (3) Das Verfügungsrecht über die vorläufig beschlagnahmten oder sichergestellten Waren steht zunächst der Behörde, der der Organwalter angehört, und wenn der Verstoß eine Verwaltungsübertretung darstellt, ab Erlassung des Beschlagnahmebescheides der Behörde, die den Beschlagnahmebescheid erlassen hat, zu. Wenn der Verstoß eine gerichtlich strafbare Handlung darstellt, steht das Verfügungsrecht ab Einlangen des Berichtes bei der Staatsanwaltschaft dieser, ab Einbringen der Anklage dem Gericht zu.
 (4) Während der Beschlagnahme oder der Sicherstellung dürfen Proben der Ware nur über Auftrag der zuständigen Behörde entnommen werden.
-(5) Die Abs. 1 bis 4 gelten sinngemäß auch für den Fall, dass die Einfuhr bzw. Verbringung gemäß § 7 Tierärztegesetz oder § 12 Tierseuchengesetz erfolgt ist.
+(5) Die Abs. 1 bis 4 gelten sinngemäß auch für den Fall, dass die Einfuhr bzw. Verbringung gemäß § 7 Tierärztegesetz oder § 29 Tiergesundheitsgesetz 2024, BGBl. I Nr. 53/2024 erfolgt ist.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40258841","since":"2024-01-01"} -->
