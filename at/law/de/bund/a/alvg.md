@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitslosenversicherungsgesetz 1977
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40251855","since":"2024-04-01","amended_by":"BGBl. I Nr. 29/2023"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40262561","since":"2024-07-01","amended_by":"BGBl. I Nr. 66/2024"} -->
 
 **Artikel I**
 **Umfang der Versicherung**
@@ -179,7 +179,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (2) Der Ausschluss vom Bezug des Arbeitslosengeldes ist in berücksichtigungswürdigen Fällen, wie zB wegen Aufnahme einer anderen Beschäftigung, freiwilliger Beendigung eines Dienstverhältnisses oder einer Erwerbstätigkeit aus zwingenden gesundheitlichen Gründen oder Einstellung der Erwerbstätigkeit wegen drohender Überschuldung oder Zahlungsunfähigkeit oder bei Saisonabhängigkeit wegen Saisonende, nach Anhörung des Regionalbeirates ganz oder teilweise nachzusehen.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR40240905","since":"2022-01-01","amended_by":"BGBl. I Nr. 216/2021"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40262562","since":"2024-07-01","amended_by":"BGBl. I Nr. 66/2024"} -->
 
 **Arbeitslosigkeit**
 § 12. (1) Arbeitslos ist, wer
@@ -312,7 +312,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (4) Ist die Unterlassung einer rechtzeitigen Antragstellung auf einen Fehler der Behörde, der Amtshaftungsfolgen auslösen kann, wie zum Beispiel eine mangelnde oder unrichtige Auskunft, zurück zu führen, so kann die zuständige Landesgeschäftsstelle die regionale Geschäftsstelle amtswegig unter Berücksichtigung der Zweckmäßigkeit und der Erfolgsaussichten in einem Amtshaftungsverfahren zu einer Zuerkennung des Arbeitslosengeldes ab einem früheren Zeitpunkt, ab dem die übrigen Voraussetzungen für die Gewährung der Leistung vorliegen, ermächtigen.
 
 ## Art. 2 § 18
-<!-- {"label":"Art. 2 § 18","id":"NOR40166379","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"Art. 2 § 18","id":"NOR40262564","since":"2024-07-01","amended_by":"BGBl. I Nr. 66/2024"} -->
 
 **Dauer des Bezuges**
 § 18. (1) Das Arbeitslosengeld wird für 20 Wochen gewährt. Es wird für 30 Wochen gewährt, wenn vor Geltendmachung des Anspruches arbeitslosenversicherungspflichtige Beschäftigungen in der Dauer von 156 Wochen nachgewiesen werden.
@@ -341,7 +341,7 @@ Für Maßnahmen im Sinne des Abs. 6 kann das Ruhen des Arbeitslosengeldes wegen 
 (10) Arbeitslosengeld mit Verlängerung der Bezugsdauer gemäß Abs. 5 ist zu gewähren, wenn der Arbeitslose an einer von der Landesgeschäftsstelle anerkannten Maßnahme einer Einrichtung der beruflichen Rehabilitation teilnimmt. Die Maßnahme ist bei Erfüllung der Voraussetzungen des Abs. 6 lit. b und c mit Bescheid anzuerkennen, wobei nur die Einrichtung, die sie durchführt, Parteistellung hat.
 
 ## Art. 2 § 19
-<!-- {"label":"Art. 2 § 19","id":"NOR40099682","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"Art. 2 § 19","id":"NOR40262565","since":"2024-07-01","amended_by":"BGBl. I Nr. 66/2024"} -->
 
 **Fortbezug**
 § 19. (1) Arbeitslosen, die das zuerkannte Arbeitslosengeld nicht bis zur zulässigen Höchstdauer in Anspruch nehmen, ist der Fortbezug des Arbeitslosengeldes für die restliche zulässige Bezugsdauer zu gewähren,
@@ -496,12 +496,15 @@ bereits in Bildungsteilzeit befinden und Bildungsteilzeitgeld beziehen, besteht 
 (6) Zeiträume, in denen Wiedereingliederungsgeld bezogen wurde, sind hinsichtlich der Beurteilung der Voraussetzungen des Abs. 1 Z 3 so zu behandeln, als ob keine Herabsetzung der Arbeitszeit und keine Verminderung des Entgelts vorgelegen wären.
 
 ## Art. 2 § 27
-<!-- {"label":"Art. 2 § 27","id":"NOR40255758","since":"2024-01-01","amended_by":"BGBl. I Nr. 118/2023"} -->
+<!-- {"label":"Art. 2 § 27","id":"NOR40259136","since":"2024-07-01","amended_by":"BGBl. I Nr. 189/2023"} -->
 
 **Altersteilzeitgeld**
 § 27. (1) Ein Arbeitgeber, der ältere ArbeitnehmerInnen beschäftigt, die ihre Arbeitszeit verringern, und diesen einen Lohnausgleich gewährt, hat Anspruch auf Altersteilzeitgeld.
 (2) Altersteilzeitgeld gebührt für längstens fünf Jahre für Personen, die das Regelpensionsalter nach spätestens fünf Jahren vollenden sowie
-- 1. in den letzten 25 Jahren vor der Geltendmachung des Anspruches (Rahmenfrist) 780 Wochen arbeitslosenversicherungspflichtig beschäftigt waren, wobei auf die Anwartschaft anzurechnende Zeiten gemäß § 14 Abs. 4 und 5 berücksichtigt und die Rahmenfrist um arbeitslosenversicherungsfreie Zeiten der Betreuung von Kindern bis zur Vollendung des 15. Lebensjahres erstreckt werden,
+- 1. in den letzten 25 Jahren vor der Geltendmachung des Anspruches (Rahmenfrist) 780 Wochen arbeitslosenversicherungspflichtig beschäftigt waren, wobei auf die Anwartschaft anzurechnende Zeiten gemäß § 14 Abs. 4 und 5 berücksichtigt und die Rahmenfrist
+  - – um arbeitslosenversicherungsfreie Zeiten der Betreuung von Kindern bis zur Vollendung des 15. Lebensjahres und
+  - – um arbeitslosenversicherungsfreie Zeiträume einer selbständigen Erwerbstätigkeit, die der Pflichtversicherung in der Pensionsversicherung unterliegen oder gemäß § 5 GSVG von der Pflichtversicherung in der Pensionsversicherung ausgenommen sind,
+erstreckt werden,
 - 2. auf Grund einer vertraglichen Vereinbarung ihre Normalarbeitszeit, die im letzten Jahr der gesetzlichen oder kollektivvertraglich geregelten Normalarbeitszeit entsprochen oder diese höchstens um 40 vH unterschritten hat, auf 40 bis 60 vH verringert haben,
 - 3. auf Grund eines Kollektivvertrages, einer Betriebsvereinbarung oder einer vertraglichen Vereinbarung
   - a) bis zur Höchstbeitragsgrundlage gemäß § 45 ASVG einen Lohnausgleich in der Höhe von mindestens 50 vH des Unterschiedsbetrages zwischen dem in den letzten zwölf vollen Kalendermonaten (bei kürzerer Beschäftigungszeit in einem neuen Betrieb während dieser kürzeren, mindestens drei volle Kalendermonate betragenden Zeit) vor der Herabsetzung der Normalarbeitszeit durchschnittlich gebührenden Entgelt (Oberwert) und dem Entgelt, das im gleichen Zeitraum bei entsprechend verringerter Arbeitszeit gebührt hätte (Unterwert), erhalten und
@@ -830,7 +833,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 § 54. Die näheren Bestimmungen über die Auszahlung der Leistungen nach diesem Bundesgesetz werden durch Verordnung der Bundesministerin oder des Bundesministers für Arbeit, Soziales, Gesundheit und Konsumentenschutz im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen erlassen.
 
 ## Art. 3 § 55
-<!-- {"label":"Art. 3 § 55","id":"NOR40174009","since":"2016-01-01","amended_by":"BGBl. I Nr. 106/2015"} -->
+<!-- {"label":"Art. 3 § 55","id":"NOR40262567","since":"2024-07-01","amended_by":"BGBl. I Nr. 66/2024"} -->
 
 **Mitwirkung der Gemeinden**
 § 55. (1) Die Gemeinden sind auf Verlangen der Landesgeschäftsstelle verpflichtet, bei der Geltendmachung des Anpruches, bei der Kontrollmeldung und bei der Auszahlung des Arbeitslosengeldes mitzuwirken.
