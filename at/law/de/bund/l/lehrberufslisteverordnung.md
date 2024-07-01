@@ -43,7 +43,7 @@ language_status: "official"
 (11) Die Anlage 1 in der Fassung der Z 1 und 7 der Verordnung BGBl. II Nr. 383/2023 tritt mit 1. Jänner 2024 in Kraft; die Anlagen 1 und 2 in der Fassung der Z 2 bis 6 sowie 8 und 9 der Verordnung BGBl. II Nr. 383/2023 treten mit 1. Februar 2024 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40257707","since":"2024-02-01","amended_by":"BGBl. II Nr. 383/2023"} -->
+<!-- {"label":"Anl. 1","id":"NOR40262851","since":"2024-07-01","amended_by":"BGBl. II Nr. 179/2024"} -->
 
 **Anlage 1 (Lehrberufsliste zu § 1)**
 | Lehrberuf | Lehrzeit in Jahren | Verwandter Lehrberuf | Anrechnung der Lehrzeit auf den verwandten Lehrberuf |
@@ -209,13 +209,12 @@ language_status: "official"
 | Tiefbau | 1. | voll |
 | Tiefbauspezialist/Tiefbauspezialistin | 1. | voll |
 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 3 | Bautechnische Assistenz | 1. 2. | voll voll |
-| Geoinformationstechnik | 1. | voll |
 | Konstrukteur/Konstrukteurin | 1. | voll |
 | Konstrukteur/Konstrukteurin – Schwerpunkt Elektroinstallationstechnik | 1. | voll |
 | Konstrukteur/Konstrukteurin – Schwerpunkt Installations- und Gebäudetechnik | 1. | voll |
 | Technischer Zeichner/ Technische Zeichnerin | 1. 2. | voll voll |
-| Vermessungstechniker/ Vermessungstechnikerin | 1. | voll |
-| Bauwerksabdichtungs-technik (Ausbildungsversuch) | 3 | Dachdecker/Dachdeckerin | 1. | voll |
+| Vermessungs- und Geoinformationstechnik | 1. | voll |
+| Bauwerkabdichtungs-technik | 3 | Dachdecker/Dachdeckerin | 1. | voll |
 | Spengler/Spenglerin | 1. | voll |
 | Wärme-, Kälte-, Schall- und Brandschutztechnik | 1. | voll |
 | Bekleidungsfertiger/ Bekleidungsfertigerin | 2 | Bekleidungsgestaltung | 1. 2. | voll voll |
@@ -272,7 +271,6 @@ language_status: "official"
 | Betonbauspezialist / Betonbauspezialistin | 1. 2. | voll voll |
 | Hochbau | 1. | voll |
 | Hochbauspezialist / Hochbauspezialistin | 1. | voll |
-| Maurer / Maurerin | 1. | voll |
 | Prüftechnik – Baustoffe | 1. | voll |
 | Tiefbau | 1. | voll |
 | Tiefbauspezialist / Tiefbauspezialistin | 1. | voll |
@@ -351,7 +349,8 @@ language_status: "official"
 | Blechblasinstrumenten-erzeugung | 3 | – | – |
 | Bodenleger/ Bodenlegerin | 3 | Hochbau | 1. | voll |
 | Tapezierer und Dekorateur/ Tapeziererin und Dekorateurin | 1. | voll |
-| Bootbauer/Bootbauerin | 3 | Kunststoffverfahrenstechnik | 1. | voll |
+| Bootbauer/Bootbauerin | 3 | Faserverbundtechnik | 1. | voll |
+| Kunststoffverfahrenstechnik | 1. | voll |
 | Kunststofftechnologie | 1. | voll |
 | Skibautechnik | 1. | voll |
 | Tischlerei | 1. | voll |
@@ -578,8 +577,7 @@ language_status: "official"
 | Verwaltungsassistent/Verwaltungsassistentin | 1. | voll |
 | Waffen- und Munitionshändler/Waffen- und Munitionshändlerin | 1. | voll |
 | Drucktechnik | 3,5 | Buchbindetechnik und Postpresstechnologie | 1. | voll |
-| Druckvorstufentechnik | 3,5 | Geoinformationstechnik | 1. | voll |
-| Medienfachmann/Medienfachfrau | 1. | voll |
+| Druckvorstufentechnik | 3,5 | Medienfachmann/Medienfachfrau | 1. | voll |
 | Reprografie | 1. | voll |
 | E-Commerce-Kaufmann/ E-Commerce-Kauffrau | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. 2. | voll voll |
@@ -733,6 +731,7 @@ language_status: "official"
 | Prozesstechnik | 1. | voll |
 | Veranstaltungstechnik | 1. | Voll |
 | Elektrotechnik | 3,5 bzw. 4 | Elektronik | 1. | voll |
+| Fernwärmetechnik | 1. | voll |
 | Kälteanlagentechnik | 1. | voll |
 | Konstrukteur/Konstrukteurin |
 | – Elektroinstallationstechnik | 1. 2. | voll voll |
@@ -797,10 +796,27 @@ language_status: "official"
 | Metallbearbeitung | 1. | voll |
 | Metalltechnik | 1. | voll |
 | Sportgerätefachkraft | 1. | voll |
+| Faserverbundtechnik (Ausbildungsversuch) | 3 | Bootbauer/Bootbauerin | 1. | voll |
+| Kunststofftechnologie | 1. 2. | voll voll |
+| Kunststoffverfahrenstechnik | 1. 2. | voll voll |
+| Prozesstechnik | 1. | voll |
+| Skibautechnik | 1. 2. | voll voll |
+| Tischlereitechnik – Schwerpunkt Modell- und Formenbau | 1. | voll |
 | Fassbinder/Fassbinderin | 3 | Tischlerei | 1. | voll |
 | Tischlereitechnik – Schwerpunkte Planung und Produktion | 1. | voll |
 | Wagner/Wagnerin | 1. | voll |
 | Feinoptik | 3,5 | Augenoptik | 1. 2. | voll voll |
+| Fernwärmetechnik (Ausbildungsversuch) | 3,5 | Elektrotechnik | 1. | voll |
+| Installations- und Gebäudetechnik | 1. | voll |
+| Kälteanlagentechnik | 1. | voll |
+| Konstrukteur – Schwerpunkt Installations- und Gebäudetechnik/ Konstrukteurin – Schwerpunkt Installations- und Gebäudetechnik | 1. | voll |
+| Konstrukteur – Schwerpunkt Maschinenbautechnik/ Konstrukteurin – Schwerpunkt Maschinenbautechnik | 1. | voll |
+| Konstrukteur – Schwerpunkt Metallbautechnik/ Konstrukteurin – Schwerpunkt Metallbautechnik | 1. | voll |
+| Konstrukteur – Schwerpunkt Stahlbautechnik/ Konstrukteurin – Schwerpunkt Stahlbautechnik | 1. | voll |
+| Mechatronik | 1. | voll |
+| Metallbearbeitung | 1. | voll |
+| Metalltechnik | 1. | voll |
+| Spengler/ Spenglerin | 1. | voll |
 | Fertigteilhausbau | 3 | Hochbau | 1. | voll |
 | Holztechnik | 1. | voll |
 | Hochbauspezialist/Hochbauspezialistin – Neubau | 1. | voll |
@@ -931,6 +947,7 @@ language_status: "official"
 | Waffen- und Munitionshändler/Waffen- und Munitionshändlerin | 1. | voll |
 | Friedhofs- und Ziergärtner/Friedhofs- und Ziergärtnerin | 3 | Florist/Floristin | 1. 2. | voll ½ |
 | Garten- und Grünflächengestaltung | 1. 2. | voll voll |
+| Klimagärtnerin/ Klimagärtner | 1. 2. | voll voll |
 | Friseur (Stylist)/Friseurin (Stylistin) | 3 | Kosmetik (Kosmetologie) | 1. | voll |
 | Kosmetik (Kosmetologie) / Fußpflege (Podologie) | 1. | voll |
 | Maskenbildner/Maskenbildnerin | 1. | voll |
@@ -940,6 +957,7 @@ language_status: "official"
 | Garten- und Grünflächengestaltung | 3 | Florist/Floristin | 1. 2. | voll 1/3 |
 | Forsttechnik | 1. | voll |
 | Friedhofs- und Ziergärtner/Friedhofs- und Ziergärtnerin | 1. 2. | voll voll |
+| Klimagärtnerin/ Klimagärtner | 1. 2. 3. | voll voll voll |
 | Straßenerhaltungsfachmann/ Straßenerhaltungsfachfrau | 1. | voll |
 | Gastronomiefachmann/ Gastronomiefachfrau | 4 | Fleischverarbeitung | 1. | voll |
 | Hotelkaufmann/Hotelkauffrau | 1. | voll |
@@ -949,10 +967,6 @@ language_status: "official"
 | Konditorei (Zuckerbäckerei) | 1. | voll |
 | Restaurantfachmann/Restaurantfachfrau | 1. 2. 3. | voll voll voll |
 | Systemgastronomiefachkraft | 1. | voll |
-| Geoinformationstechnik | 3 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 1. | voll |
-| Druckvorstufentechnik | 1. | voll |
-| Technischer Zeichner/Technische Zeichnerin | 1. | voll |
-| Vermessungstechniker/ Vermessungstechnikerin | 1. | voll |
 | Gerberei | 3 | Chemieverfahrenstechnik | 1. | voll |
 | Abwassertechnik | 1. | voll |
 | Präparator/Präparatorin | 1. | voll |
@@ -978,7 +992,6 @@ language_status: "official"
 | Hohlglasveredler – Kugeln Hohlglasveredler – Kugeln | 1. | voll |
 | Glasverfahrenstechnik (Ausbildungsversuch) | 3,5 | Glasbautechnik | 1. | voll |
 | Glasmacherei | 1. | voll |
-| Holztechnik | 1. | voll |
 | Lebensmitteltechnik | 1. | voll |
 | Metallbearbeitung | 1. | voll |
 | Metalltechnik | 1. | voll |
@@ -1089,7 +1102,6 @@ language_status: "official"
 | Holzblasinstrumentenerzeugung | 3 | – | – |
 | Holztechnik | 3 bzw. 3,5 bzw. 4 | Fertigteilhausbau | 1. | voll |
 | Forsttechnik | 1. | voll |
-| Glasverfahrenstechnik | 1. | voll |
 | Prozesstechnik | 1. | voll |
 | Skibautechnik | 1. | voll |
 | Tischlerei | 1. | voll |
@@ -1295,14 +1307,16 @@ language_status: "official"
 | Waffen- und Munitionshändler/ Waffen- und Munitionshändlerin | 1. | voll |
 | Informationstechnologie – Schwerpunkt Systemtechnik | 4 | Applikationsentwicklung – Coding | 1. | voll |
 | – Schwerpunkt Betriebstechnik | Mechatronik | 1. | voll |
-| Installations- und Gebäudetechnik | 3 bzw. 4 | Kälteanlagentechniker/ Kälteanlagentechnikerin | 1. | voll |
+| Installations- und Gebäudetechnik | 3 bzw. 4 | Fernwärmetechnik | 1. | voll |
+| Kälteanlagentechnik | 1. | voll |
 | Konstrukteur/Konstrukteurin (Maschinenbautechnik, Metallbautechnik, Stahlbautechnik) | 1. | voll |
 | Konstrukteur – Schwerpunkt Installations- und Gebäudetechnik/Konstrukteurin – Schwerpunkt Installations- und Gebäudetechnik | 1. 2. | voll voll |
 | Metallbearbeitung | 1. | voll |
 | Metalltechnik | 1. | voll |
 | Spengler/Spenglerin | 1. | voll |
-| Kälteanlagentechniker/ Kälteanlagentechnikerin | 3,5 | Elektronik | 1. | voll |
+| Kälteanlagentechnik | 3,5 | Elektronik | 1. | voll |
 | Elektrotechnik | 1. | voll |
+| Fernwärmetechnik | 1. | voll |
 | Installations- und Gebäudetechnik | 1. | voll |
 | Konstrukteur/Konstrukteurin – Schwerpunkt Elektroinstallationstechnik | 1. | voll |
 | Konstrukteur/Konstrukteurin – Schwerpunkt Installations- und Gebäudetechnik | 1. | voll |
@@ -1363,6 +1377,8 @@ language_status: "official"
 | Platten- und Fliesenleger/Platten- und Fliesenlegerin | 1. | voll |
 | Kerammaler/ Kerammalerin | 2 | Hohlglasveredler/Hohlglasveredlerin – Glasmalerei | 1. | voll |
 | Klavierbau | 3,5 | – | – |
+| Klimagärtnerin/ Klimagärtner (Ausbildungsversuch) | 3 | Friedhofs- und Ziergärtner/ Friedhofs- und Ziergärtnerin | 1. 2. | voll voll |
+| Garten- und Grünflächengestaltung | 1. 2. 3. | voll voll voll |
 | Koch/Köchin | 3 | Fleischverarbeitung | 1. | voll |
 | Gastronomiefachmann/Gastronomiefachfrau | 1. 2. 3. | voll voll voll |
 | Hotelkaufmann/Hotelkauffrau | 1. | voll |
@@ -1382,10 +1398,11 @@ language_status: "official"
 | Konstrukteur – Schwerpunkt Elektroinstallationstechnik/ Konstrukteurin – Schwerpunkt Elektroinstallationstechnik | 4 | Bautechnischer Zeichner/Bautechnische Zeichnerin | 1. | voll |
 | Elektronik | 1. | voll |
 | Elektrotechnik | 1. 2. | voll voll |
-| Kälteanlagentechniker/ Kälteanlagentechnikerin | 1. | voll |
+| Kälteanlagentechnik | 1. | voll |
 | Mechatronik | 1. | voll |
 | Technischer Zeichner/ Technische Zeichnerin | 1. 2. 3. 4. | voll voll voll voll |
 | Konstrukteur – Schwerpunkt Installations- und Gebäudetechnik/ Konstrukteurin – Schwerpunkt Installations- und Gebäudetechnik | 4 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 1. | voll |
+| Fernwärmetechnik | 1. | voll |
 | Installations- und Gebäudetechnik | 1. 2. | voll voll |
 | Kälteanlagentechnik, | 1. | voll |
 | Metalltechnik | 1. | voll |
@@ -1397,10 +1414,11 @@ language_status: "official"
 | Elektronik | 1. | voll |
 | Elektrotechnik | 1. | voll |
 | Entsorgungs- und Recyclingfachkraft | 1. | voll |
+| Fernwärmetechnik | 1. | voll |
 | Gießereitechnik | 1. | voll |
 | Hufschmied/Hufschmiedin | 1. | voll |
 | Installations- und Gebäudetechnik | 1. | voll |
-| Kälteanlagentechniker/ Kälteanlagentechnikerin | 1. | voll |
+| Kälteanlagentechnik | 1. | voll |
 | Kraftfahrzeugtechnik | 1. | voll |
 | Land- und Baumaschinentechnik | 1. 2. | voll voll |
 | Luftfahrzeugtechnik | 1. | voll |
@@ -1422,16 +1440,17 @@ language_status: "official"
 | Konstrukteur – Schwerpunkt Metallbautechnik/ Konstrukteurin – Schwerpunkt Metallbautechnik | 4 | Bautechnischer Zeichner/Bautechnische Zeichnerin | 1. | voll |
 | Elektrotechnik | 1. | voll |
 | Entsorgungs- und Recyclingfachkraft | 1. | voll |
+| Fernwärmetechnik | 1. | voll |
 | Gießereitechnik | 1. | voll |
 | Hufschmied/Hufschmiedin | 1. | voll |
 | Installations- und Gebäudetechnik | 1. | voll |
-| Kälteanlagentechniker/ Kälteanlagentechnikerin | 1. | voll |
+| Kälteanlagentechnik | 1. | voll |
 | Karosseriebautechnik | 1. | voll |
 | Land- und Baumaschinentechnik | 1. | voll |
 | 2. | voll |
 | Metalltechnik | 1. 2. | voll voll |
 | Mechatronik | 1. | voll |
-| Metalldesign – Gürtlerei | 1. | voll |
+| Metalldesign | 1. | voll |
 | Metallgießer/Metallgießerin | 1. | voll |
 | Metallurgie und Umformtechnik | 1. | voll |
 | Tischlereitechnik – Schwerpunkt Modell- und Formenbau | 1. | voll |
@@ -1445,15 +1464,16 @@ language_status: "official"
 | Werkstofftechnik | 1. | voll |
 | Konstrukteur – Schwerpunkt Stahlbautechnik/ Konstrukteurin – Schwerpunkt Stahlbautechnik | 4 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 1. | voll |
 | Entsorgungs- und Recyclingfachkraft | 1. | voll |
+| Fernwärmetechnik | 1. | voll |
 | Gießereitechnik | 1. | voll |
 | Hufschmied/ Hufschmiedin | 1. | voll |
 | Installations- und Gebäudetechnik | 1. | voll |
-| Kälteanlagentechniker/ Kälteanlagentechnikerin | 1. | voll |
+| Kälteanlagentechnik | 1. | voll |
 | Karosseriebautechnik | 1. | voll |
 | Land- und Baumaschinentechnik | 1. 2. | voll voll |
 | Metalltechnik | 1. 2. | voll voll |
 | Mechatronik | 1. | voll |
-| Metalldesign – Gürtlerei | 1. | voll |
+| Metalldesign | 1. | voll |
 | Metallgießer/Metallgießerin | 1. | voll |
 | Metallurgie und Umformtechnik | 1. | voll |
 | Tischlereitechnik – Schwerpunkt Modell- und Formenbau | 1. | voll |
@@ -1469,7 +1489,7 @@ language_status: "official"
 | Elektronik | 1. | voll |
 | Entsorgungs- und Recyclingfachkraft | 1. | voll |
 | Gießereitechnik | 1. | voll |
-| Kälteanlagentechniker/ Kälteanlagentechnikerin | 1. | voll |
+| Kälteanlagentechnik | 1. | voll |
 | Kraftfahrzeugtechnik | 1. | voll |
 | Land- und Baumaschinentechnik | 1. | voll |
 | Luftfahrzeugtechnik | 1. | voll |
@@ -1502,13 +1522,15 @@ language_status: "official"
 | Mechatronik | 1. | voll |
 | Metalltechnik | 1. | voll |
 | Kupferschmied | 3 | Spengler/Spenglerin | 1. 2. | voll voll |
-| Kunststoffverfahrenstechnik | 3 | Bootbauer/Bootbauerin | 1. | voll |
-| Kunststofftechnologie | 1. 2. 3. | voll voll voll |
+| Kunststofftechnologie | 4 | Bootbauer/Bootbauerin | 1. | voll |
+| Faserverbundtechnik | 1. 2. | voll voll |
+| Kunststoffverfahrenstechnik | 1. 2. 3. | voll voll voll |
 | Tischlereitechnik – Schwerpunkt Modell- und Formenbau | 1. | voll |
 | Prozesstechnik | 1. | voll |
 | Skibautechnik | 1. | voll |
-| Kunststofftechnologie | 4 | Bootbauer/Bootbauerin | 1. | voll |
-| Kunststoffverfahrenstechnik | 1. 2. 3. | voll voll voll |
+| Kunststoffverfahrenstechnik | 3 | Bootbauer/Bootbauerin | 1. | voll |
+| Faserverbundtechnik | 1. 2. | voll voll |
+| Kunststofftechnologie | 1. 2. 3. | voll voll voll |
 | Tischlereitechnik – Schwerpunkt Modell- und Formenbau | 1. | voll |
 | Prozesstechnik | 1. | voll |
 | Skibautechnik | 1. | voll |
@@ -1572,6 +1594,7 @@ language_status: "official"
 | Mechatronik | 3,5 bzw. 4 | Elektronik | 1. | voll |
 | Elektrotechnik | 1. 2. | voll voll |
 | Fahrradmechatronik | 1. | voll |
+| Fernwärmetechnik | 1. | voll |
 | Informationstechnologie – Schwerpunkt Systemtechnik – Schwerpunkt Betriebstechnik | 1. 1. | voll voll |
 | Kälteanlagentechnik | 1. 2. | voll voll |
 | Konstrukteur/Konstrukteurin – Schwerpunkt Elektroinstallations-technik – Schwerpunkt Maschinenbautechnik – Schwerpunkt Metallbautechnik – Schwerpunkt Stahlbautechnik – Schwerpunkt Werkzeugbautechnik | 1. 1. 1. 1. 1. | voll voll voll voll voll |
@@ -1623,6 +1646,7 @@ language_status: "official"
 | Waffen- und Munitionshändler/ Waffen- und Munitionshändlerin | 1. | voll |
 | Metallbearbeitung | 3 | Elektrotechnik | 1. | voll |
 | Fahrradmechatronik | 1. | voll |
+| Fernwärmetechnik | 1. | voll |
 | Glasverfahrenstechnik | 1. | voll |
 | Gleisbautechnik | 1. | voll |
 | Hufschmied/ Hufschmiedin | 1. | voll |
@@ -1659,6 +1683,7 @@ language_status: "official"
 | Elektronik | 1. | voll |
 | Elektrotechnik | 1. | voll |
 | Fahrradmechatronik | 1. | voll |
+| Fernwärmetechnik | 1. | voll |
 | Fertigungsmesstechnik | 1. | voll |
 | Gießereitechnik | 1. | voll |
 | Glasverfahrenstechnik | 1. | voll |
@@ -1862,6 +1887,7 @@ language_status: "official"
 | Chemieverfahrenstechnik | 1. 2. | voll voll |
 | Elektronik | 1. | voll |
 | Elektrotechnik | 1. | voll |
+| Faserverbundtechnik | 1. | voll |
 | Fertigungsmesstechnik | 1. | voll |
 | Glasverfahrenstechnik | 1. 2. | voll voll |
 | Holztechnik | 1. | voll |
@@ -1958,6 +1984,7 @@ language_status: "official"
 | Mechatronik | 1. | voll |
 | Prozesstechnik | 1. | voll |
 | Skibautechnik | 3 | Bootbauer/Bootbauerin | 1. | voll |
+| Faserverbundtechnik | 1. 2. | voll voll |
 | Holztechnik | 1. | voll |
 | Kunststoffverfahrenstechnik | 1. | voll |
 | Kunststofftechnologie | 1. | voll |
@@ -2041,6 +2068,7 @@ language_status: "official"
 | Verwaltungsassistent/ Verwaltungsassistentin | 1. | voll |
 | Spengler/Spenglerin | 3 | Dachdecker/Dachdeckerin | 1. | voll |
 | Bauwerksabdichtungstechnik | 1. | voll |
+| Fernwärmetechnik | 1. | voll |
 | Installations- und Gebäude-technik (Modullehrberuf) | 1. | voll |
 | Karosseriebautechnik | 1. | voll |
 | Konstrukteur/Konstrukteurin – Schwerpunkt Installations- und Gebäudetechnik – Schwerpunkt Metallbautechnik – Schwerpunkt Stahlbautechnik | 1. | voll |
@@ -2146,8 +2174,8 @@ language_status: "official"
 | Sattlerei – Reitsportsattlerei – Taschnerei – Fahrzeugsattlerei | 1. 1. 1. 2. | voll voll voll voll |
 | Sonnenschutztechnik | 1. | voll |
 | Technischer Zeichner/ Technische Zeichnerin | 3,5 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 1. 2. | voll voll |
-| Geoinformationstechnik | 1. | voll |
 | Konstrukteur/ Konstrukteurin alle Schwerpunkte | 1. 2. | voll voll |
+| Vermessungs- und Geoinformationstechnik | 1. | voll |
 | Textilchemie | 3,5 | Chemieverfahrenstechnik | 1. | voll |
 | Labortechnik | 1. | voll |
 | Textilreiniger | 1. | voll |
@@ -2204,7 +2232,6 @@ language_status: "official"
 | Hochbau | 1. 2. | voll voll |
 | Hochbauspezialist/Hochbauspezialistin | 1. 2. | voll voll |
 | Land- und Baumaschinentechnik | 1. | voll |
-| Maurer/Maurerin | 1. 2. | voll voll |
 | Straßenerhaltungsfachmann/-frau | 1. | voll |
 | Tiefbau | 1. 2. 3. | voll voll voll |
 | Transportbetontechnik | 1. | voll |
@@ -2230,7 +2257,8 @@ language_status: "official"
 | Wagner/ Wagnerin | 1. | voll |
 | Zimmerei | 1. | voll |
 | Zimmereitechnik | 1. | voll |
-| Tischlereitechnik – Schwerpunkt Modell- und Formenbau | 4 | Gießereitechnik | 1. | voll |
+| Tischlereitechnik – Schwerpunkt Modell- und Formenbau | 4 | Faserverbundtechnik | 1. | voll |
+| Gießereitechnik | 1. | voll |
 | Konstrukteur/ Konstrukteurin – Schwerpunkte Maschinenbautechnik, Metallbautechnik, Stahlbautechnik und Werkzeugbautechnik | 1. | voll |
 | Kunststoffverfahrenstechnik | 1. | voll |
 | Kunststofftechnologie | 1. | voll |
@@ -2251,7 +2279,6 @@ language_status: "official"
 | Betonfertigteiltechnik | 1. 2. | voll voll |
 | Hochbau | 1. | voll |
 | Hochbauspezialist/Hochbauspezialistin | 1. | voll |
-| Maurer/Maurerin | 1. | voll |
 | Prüftechnik – Schwerpunkt Baustoffe | 1. 2. | voll voll |
 | Prüftechnik – Schwerpunkt Physik | 1. | voll |
 | Prozesstechnik | 1. | voll |
@@ -2265,8 +2292,8 @@ language_status: "official"
 | Verfahrenstechnik für die Getreidewirtschaft | 3 | Lebensmitteltechnik | 1. | voll |
 | Vergolden und Staffieren | 3 | Beschriftungsdesign und Werbetechnik | 1. | voll |
 | Maler und Beschichtungstechniker/ Malerin und Beschichtungstechnikerin | 1. | voll |
-| Vermessungstechniker | 3,5 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 1. | voll |
-| Geoinformationstechnik | 1. | voll |
+| Vermessungs- und Geoinformationstechnik | 3 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 1. | voll |
+| Technischer Zeichner/ Technische Zeichnerin | 1. | voll |
 | Verpackungstechnik | 3,5 | Buchbindetechnik und Postpresstechnologie | 1. | voll |
 | Glasverfahrenstechnik | 1. | voll |
 | Kartonagewarenerzeuger/ Kartonagewarenerzeugerin | 1. 2. 3. | voll voll voll |
@@ -2426,7 +2453,7 @@ language_status: "official"
 | Zimmerei | 1. 2. 3. | voll voll voll |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40257706","since":"2024-02-01","amended_by":"BGBl. II Nr. 383/2023"} -->
+<!-- {"label":"Anl. 2","id":"NOR40262852","since":"2024-07-01","amended_by":"BGBl. II Nr. 179/2024"} -->
 
 **Anlage 2 (zu § 2)**
 **Ersatz von Lehrabschlussprüfungen**
@@ -2442,6 +2469,7 @@ language_status: "official"
 | Bekleidungsgestaltung | Bekleidungsfertiger/Bekleidungsfertigerin |
 | Betonbauspezialist/Betonbauspezialistin – Konstruktiver Betonbau | Betonbau |
 | Betonbauspezialist/Betonbauspezialistin – Stahlbetonhochbau | Betonbau |
+| Betriebsdienstleister/ Betriebsdienstleisterin | Bürokaufmann/ Bürokauffrau |
 | Betriebslogistikkaufmann/Betriebslogistikkauffrau | Bürokaufmann/Bürokauffrau |
 | Buch- und Medienwirtschaft – Buch- und Musikalienhandel | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin |
 | Buch- und Medienwirtschaft – Buch- und Musikalienhandel | Buch- und Medienwirtschaft – Buch- und Pressegroßhandel |
@@ -2494,7 +2522,6 @@ language_status: "official"
 | Kanzleiassistent/Kanzleiassistentin | Bürokaufmann/Bürokauffrau |
 | Karosseriebautechnik | Metalltechnik – Hauptmodul Fahrzeugbautechnik |
 | Karosseriebautechnik | Lackiertechnik |
-| Karosseriebautechnik | Spengler/Spenglerin |
 | Konstrukteur/Konstrukteurin | Technischer Zeichner/Technische Zeichnerin |
 | Kosmetik (Kosmetologie) / Fußpflege (Podologie) | Fußpflege (Podologie) |
 | Kosmetik (Kosmetologie) / Fußpflege (Podologie) | Kosmetik (Kosmetologie) |
@@ -2514,7 +2541,6 @@ language_status: "official"
 | Speditionskaufmann/Speditionskauffrau | Bürokaufmann/Bürokauffrau |
 | Speditionslogistik | Bürokaufmann/Bürokauffrau |
 | Sportadministrator/Sportadministratorin | Bürokaufmann/Bürokauffrau |
-| Steinmetz/Steinmetzin | Betonfertigungstechnik |
 | Steinmetztechnik | Steinmetz/Steinmetzin |
 | Steuerassistenz | Bürokaufmann/Bürokauffrau |
 | Tapezierer und Dekorateur/ Tapeziererin und Dekorateurin | Polsterer/Polsterin |
@@ -2529,9 +2555,11 @@ language_status: "official"
 | Zimmereitechnik | Zimmerei |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40221025","since":"2020-05-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40262853","since":"2024-07-01","amended_by":"BGBl. II Nr. 179/2024"} -->
 
 **Anlage 3 (zu § 3)**
 **Anrechnung von Lehrzeiten, die in Lehrberufen außerhalb des Berufsausbildungsgesetzes zurückgelegt wurden**
-- 1. Der gemäß Art. 1 § 3 Abs. 2 des land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 298/1990, in der geltenden Fassung, eingerichtete Lehrberuf Ländliches Betriebs- und Haushaltsmanagement ist mit dem Lehrberuf Betriebsdienstleister/Betriebsdienstleisterin verwandt. Die im Lehrberuf Ländliches Betriebs- und Haushaltsmanagement zurückgelegte Lehrzeit wird im vollen Ausmaß des ersten und zweiten Lehrjahres auf die Lehrzeit im Lehrberuf Betriebsdienstleister/Betriebsdienstleisterin angerechnet.
-- 2. Die gemäß Art. I § 3 Abs. 2 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 298/1990, in der geltenden Fassung, eingerichtete Ausbildung in der Forstwirtschaft ist mit dem Lehrberuf Forsttechnik verwandt. Die in der Ausbildung in der Forstwirtschaft zurückgelegte Lehrzeit wird im vollen Ausmaß des ersten und zweiten Lehrjahres auf die Lehrzeit im Lehrberuf Forsttechnik angerechnet.
+| Land- und forstwirtschaftliche Berufsausbildung gemäß § 5 Abs. 1 des Land- und forstwirtschaftlichen Berufsausbildungsgesetz 2024 – LFBAG 2024, BGBl. I Nr. 42 /2024 | Verwandter Lehrberuf | Ausmaß der Anrechnung auf den verwandten Lehrberuf |
+| Ländliches Betriebs- und Haushaltsmanagement | Betriebsdienstleister/ Betriebsdienstleisterin | 1., 2. und 3. Lehrjahr |
+| Forstwirtschaft | Forsttechnik | 1. und 2. Lehrjahr |
+| Gartenbau | Klimagärtnerin/ Klimagärtner | 1. und 2. Lehrjahr |
