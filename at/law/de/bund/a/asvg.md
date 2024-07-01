@@ -1334,7 +1334,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 2 300,10 €
 gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40261473","since":"2024-05-01","amended_by":"BGBl. I Nr. 46/2024"} -->
+<!-- {"label":"§ 49","id":"NOR40261464","since":"2024-07-01","amended_by":"BGBl. I Nr. 46/2024"} -->
 
 **Entgelt.**
 § 49. (1) Unter Entgelt sind die Geld- und Sachbezüge zu verstehen, auf die der pflichtversicherte Dienstnehmer (Lehrling) aus dem Dienst(Lehr)verhältnis Anspruch hat oder die er darüber hinaus auf Grund des Dienst(Lehr)verhältnisses vom Dienstgeber oder von einem Dritten erhält.
@@ -2481,7 +2481,7 @@ zu entsenden. Bei der Entsendung ist das Verhältnis der Finanzierungsverantwort
 (4) Die Entziehung einer Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit ist nach der Erreichung des Anfallsalters für die Alterspension bzw. Knappschaftsalterspension (§§ 253 bzw. 276) nicht mehr zulässig.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40216117","since":"2020-01-01","amended_by":"BGBl. I Nr. 84/2019"} -->
+<!-- {"label":"§ 100","id":"NOR40261467","since":"2024-07-01","amended_by":"BGBl. I Nr. 46/2024"} -->
 
 **Erlöschen von Leistungsansprüchen.**
 § 100. (1) Der Anspruch auf eine laufende Leistung erlischt ohne weiteres Verfahren
@@ -2489,7 +2489,10 @@ zu entsenden. Bei der Entsendung ist das Verhältnis der Finanzierungsverantwort
 - b) in der Unfallversicherung und in der Pensionsversicherung mit dem Tod des Anspruchsberechtigten, mit der Verheiratung oder mit der Begründung einer eingetragenen Partnerschaft der renten(pensions)berechtigten Witwe oder hinterbliebenen eingetragenen Partnerin [des renten(pensions)berechtigten Witwers oder hinterbliebenen eingetragenen Partners], mit dem Wegfall der Voraussetzungen für die Annahme der Verschollenheit, mit der Vollendung des 18. Lebensjahres bei Waisenrenten (-pensionen), Geschwisterrenten und Kinderzuschüssen, mit dem Wegfall der Voraussetzungen für die Gewährung von Übergangsgeld sowie nach Ablauf der Dauer, für die eine Rente (Pension) zuerkannt wurde. Für den Kalendermonat, in dem der Grund des Wegfalles eingetreten ist, gebührt nur der verhältnismäßige Teil der Rente (Pension), der Ausgleichszulage und des Bonus nach § 299a, des Kinderzuschusses und des Übergangsgeldes, wobei der Kalendermonat einheitlich mit 30 Tagen anzunehmen ist und der verhältnismäßige Teil sich nach der Anzahl der Tage im betreffenden Kalendermonat bis zum Eintritt des Wegfallgrundes bestimmt;
 - c) in der Pensionsversicherung überdies in den Fällen des § 310; die Pension und allfällige Zuschüsse gebühren noch für den Monat, der dem Einlangen des Antrages nach § 308 Abs. 1 dieses Bundesgesetzes, nach § 172 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes oder nach § 164 Abs. 1 des Bauern-Sozialversicherungsgesetzes beim zuständigen Versicherungsträger folgt.
 (2) Der Anspruch auf eine laufende Leistung aus eigener Pensionsversicherung erlischt ferner mit dem Anfall eines Anspruches auf eine andere laufende Leistung aus eigener Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz; § 275 Abs. 2 erster Satz und § 277 Abs. 3 erster Satz bleiben hievon unberührt. Beträge, die nach Erlöschen des früheren Anspruches noch geleistet wurden, sind von den aus dem neuen Anspruch für den gleichen Zeitraum zu leistenden Beträgen einzubehalten und gegebenenfalls dem aus dem früheren Anspruch verpflichteten Versicherungsträger zu überweisen.
-(3) Der Anspruch auf Rehabilitationsgeld aus der Krankenversicherung (§ 143a) erlischt mit dem Anfall einer (vorzeitigen) Alterspension nach diesem oder einem anderen Bundesgesetz.
+(3) Der Anspruch auf Rehabilitationsgeld aus der Krankenversicherung (§ 143a) erlischt
+- 1. mit dem Anfall einer (vorzeitigen) Alterspension bzw. Knappschaftsalterspension nach diesem oder einem anderen Bundesgesetz oder
+- 2. mit Erfüllung der Voraussetzungen für den Anspruch auf Alterspension nach § 253 bzw. Knappschaftsalterspension nach § 276 (§ 130 GSVG, § 121 BSVG oder § 4 Abs. 1 APG), wenn sie auf einen Monatsersten fällt, sonst mit dem der Erfüllung der Voraussetzungen folgenden Monatsersten.
+§ 100 Abs. 2 letzter Satz ist anzuwenden.
 (4) Der Anspruch auf Wiedereingliederungsgeld aus der Krankenversicherung (§ 143d) erlischt mit dem Anfall einer Eigenpension aus der gesetzlichen Pensionsversicherung nach diesem oder einem anderen Bundesgesetz.
 
 ## § 101
@@ -11918,11 +11921,12 @@ Anm.: Art. 1 Z 9 der Novelle BGBl. I Nr. 28/2021 lautet: „In den §§ 735 Abs.
 (Anm.: Abs. 6 und 7 aufgehoben durch Art. 4 Z 1, BGBl. I Nr. 69/2023)
 
 ## § 747
-<!-- {"label":"§ 747","id":"NOR40253554","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
+<!-- {"label":"§ 747","id":"NOR40262589","since":"2024-07-01"} -->
 
 **Impfung gegen SARS-CoV-2 im niedergelassenen Bereich**
 § 747. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Österreichischen Gesundheitskasse durchzuführen.
 (2) Die Österreichische Gesundheitskasse hat für die Durchführung der Impfung samt Aufklärung und Dokumentation ein pauschales Honorar in Höhe von 15 Euro zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Österreichischen Gesundheitskasse die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
+(2a) Abs. 2 gilt auch für Impfungen, die von einer durch ein Bundesland oder eine Gemeinde eingerichteten öffentlichen Impfstelle durchgeführt wurden.
 (3) Für den Fall, dass der nach Abs. 1 oder nach § 384 Abs. 1 GSVG, § 378 Abs. 1 BSVG beziehungsweise § 263 Abs. 1 BKUVG vom Bund zur Verfügung gestellte Impfstoff im Wege der öffentlichen Apotheken bezogen wird, hat die Österreichische Gesundheitskasse diesen für ihre Leistung ein Honorar in Höhe von fünf Euro pro Vial (Impffläschchen) zu bezahlen. Abs. 2 letzter Satz ist anzuwenden.
 
 ## § 749
