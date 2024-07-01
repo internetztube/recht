@@ -109,7 +109,7 @@ Kontrolle liegt bei einem Aktienanteil von 50 vH zuzüglich einer Aktie oder ein
 § 4. Eigentümer und wirtschaftliche Eigentümer von Rechtsträgern (einschließlich wirtschaftliche Eigentümer aufgrund von Anteilen an Aktien und Inhaberaktien, Stimmrechten, Beteiligungen oder anderen Formen von Kontrolle) haben diesen alle für die Erfüllung der Sorgfaltspflichten (§ 3) erforderlichen Dokumente und Informationen zur Verfügung zu stellen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40258444","since":"2024-04-01","amended_by":"BGBl. I Nr. 179/2023"} -->
+<!-- {"label":"§ 5","id":"NOR40258445","since":"2024-07-01","amended_by":"BGBl. I Nr. 179/2023"} -->
 
 **Meldung der Daten durch die Rechtsträger**
 § 5. (1) Die Rechtsträger haben die folgenden Daten über ihre wirtschaftlichen Eigentümer an die Bundesanstalt Statistik Österreich als Auftragsverarbeiterin der Registerbehörde zu melden:
@@ -124,13 +124,15 @@ Wenn ein wirtschaftlicher Eigentümer verstorben ist, ist dies anzugeben; Diesfa
   - a) die Informationen gemäß Z 1 über den indirekten wirtschaftlichen Eigentümer;
   - b) sofern es sich bei einem obersten Rechtsträger um einen Rechtsträger gemäß § 1 handelt, die Stammzahl sowie den Anteil an Aktien, Stimmrechten oder die Beteiligung des wirtschaftlichen Eigentümers am obersten Rechtsträger;
   - c) sofern es sich bei einem obersten Rechtsträger um einen mit § 1 vergleichbaren Rechtsträger mit Sitz in einem anderen Mitgliedstaat oder einem Drittland handelt, den Namen und den Sitz des Rechtsträgers, die Rechtsform, die der Stammzahl und dem Stammregister entsprechenden Identifikatoren sowie den Anteil an Aktien, Stimmrechten oder die Beteiligung des wirtschaftlichen Eigentümers am obersten Rechtsträger.
-Indirekte wirtschaftliche Eigentümer sind nicht zu melden, wenn deren wirtschaftliches Eigentum durch einen obersten Rechtsträger gemäß § 2 Z 2 und 3 begründet wird, der selbst als Rechtsträger im Register eingetragen ist.
+Indirekte wirtschaftliche Eigentümer sind nicht zu melden, wenn deren wirtschaftliches Eigentum durch einen obersten Rechtsträger gemäß § 2 Z 2 oder 3 begründet wird, der selbst als Rechtsträger im Register eingetragen ist, es sei denn, es wird ausdrücklich auf die automatisationsunterstützte Übernahme der wirtschaftlichen Eigentümer aus der Meldung dieses obersten Rechtsträgers verzichtet.
 - 3. die Art und den Umfang des wirtschaftlichen Interesses für jeden wirtschaftlichen Eigentümer durch die Angabe
   - a) im Fall des § 2 Z 1 lit. a ob der Rechtsträger im Eigentum des wirtschaftlichen Eigentümers steht (unter Angabe des Anteils an Aktien oder der Beteiligung) oder der wirtschaftliche Eigentümer Stimmrechte hält (unter Angabe des Anteils) oder auf andere Weise unter der Kontrolle des wirtschaftlichen Eigentümers steht (unter Angabe des Anteils auf den Kontrolle ausgeübt wird, sofern sich dieser ermitteln lässt, und unter Angabe, ob ein relevantes Treuhandschaftsverhältnis vorliegt und ob der wirtschaftliche Eigentümer Treuhänder oder Treugeber ist);
   - b) im Fall des § 2 Z 1 lit. b ob der wirtschaftliche Eigentümer der Führungsebene des Rechtsträgers angehört und ob kein wirtschaftlicher Eigentümer vorhanden ist oder ob nach Ausschöpfung aller Möglichkeiten die wirtschaftlichen Eigentümer nicht festgestellt und überprüft werden konnten;
-  - c) im Fall des § 2 Z 2 welche der unter § 2 Z 2 lit. a bis d spezifizierte Funktion der wirtschaftliche Eigentümer ausübt oder ob der wirtschaftliche Eigentümer eine andere Form der Kontrolle gemäß § 2 Z 2 lit. e ausübt.
-  - d) im Fall des § 2 Z 3 welche der unter § 2 Z 3 lit. a sublit. aa bis cc oder lit. b sublit. aa bis cc spezifizierte Funktion der wirtschaftliche Eigentümer bei Privatstiftungen oder Stiftungen und Fonds gemäß § 1 Abs. 2 Z 15 und 16 ausübt oder ob der wirtschaftliche Eigentümer eine andere Form der Kontrolle gemäß § 2 Z 3 lit. a sublit. dd oder lit. b sublit. dd ausübt.
+  - c) im Fall des § 2 Z 2 welche der unter § 2 Z 2 lit. a bis d spezifizierte Funktion der wirtschaftliche Eigentümer ausübt oder ob der wirtschaftliche Eigentümer eine andere Form der Kontrolle gemäß § 2 Z 2 lit. e ausübt und unter Angabe, ob der wirtschaftliche Eigentümer Treuhänder oder Treugeber ist. Bei Trustors/Settlors die Angabe des jeweiligen Anteils an den Vermögenswerten, die zugewendet wurden unter Berücksichtigung von mit Zu- und Nachstiftungen vergleichbaren Vorgängen;
+  - d) im Fall des § 2 Z 3 welche der unter § 2 Z 3 lit. a sublit. aa bis cc oder lit. b sublit. aa bis cc spezifizierte Funktion der wirtschaftliche Eigentümer bei Privatstiftungen oder Stiftungen und Fonds gemäß § 1 Abs. 2 Z 15 und 16 ausübt oder ob der wirtschaftliche Eigentümer eine andere Form der Kontrolle gemäß § 2 Z 3 lit. a sublit. dd oder lit. b sublit. dd ausübt und unter Angabe, ob der wirtschaftliche Eigentümer Treuhänder oder Treugeber ist. Bei Stiftern, Gründern und Personen, die bei trustähnlichen Vereinbarungen eine vergleichbare Funktion bekleiden, die Angabe des jeweiligen Anteils an den Vermögenswerten, die zugewendet wurden unter Berücksichtigung von Zu- und Nachstiftungen und vergleichbaren Vorgängen;
   - e) in allen übrigen Fällen, dass das wirtschaftliche Eigentum auf sonstige Weise hergestellt wird.
+Bei Rechtsträgern gemäß § 2 Z 2 und 3 ist ein allfälliger Begünstigtenkreis anzugeben.
+- 3a. die Angabe, ob ein für die Ermittlung des wirtschaftlichen Eigentums relevantes Treuhandschaftsverhältnis vorliegt.
 - 4. bei Meldungen durch einen berufsmäßigen Parteienvertreter (§ 9 Abs. 1 Z 6 bis 10) die Angabe,
   - a) ob die wirtschaftlichen Eigentümer durch den berufsmäßigen Parteienvertreter gemäß den Anforderungen dieses Bundesgesetzes festgestellt und überprüft wurden,
   - b) ob ein Compliance-Package (§ 5a) übermittelt wird und bejahendenfalls, ob dessen Inhalt von allen Verpflichteten oder nur auf Anfrage eingesehen werden kann (eingeschränktes Compliance-Package). Im Falle eines eingeschränkten Compliance-Packages, gegebenenfalls ob bestimmten Verpflichteten Einsicht gewährt werden soll. Bei eingeschränkten Compliance-Packages ist anzugeben, ob der berechtigte Parteienvertreter oder der Rechtsträger oder beide Freigaben erteilen können;
@@ -217,7 +219,7 @@ von den jeweils zuständigen Behörden in den Fällen gemäß Z 1 bis 3 unverzü
 § 8. Der Bundesminister für Finanzen hat die Bundesanstalt Statistik Österreich und die Bundesrechenzentrum GmbH mit der Errichtung, inklusive der Herstellung der erforderlichen Anbindungen, dem Betrieb und der Weiterentwicklung des Registers zu beauftragen. Die Kooperation zwischen Bundesanstalt Statistik Österreich und der Bundesrechenzentrum GmbH hat in Abstimmung mit dem Bundesminister für Finanzen zu erfolgen. Die Leistungen der Bundesanstalt Statistik Österreich sind gemäß § 32 des Bundesstatistikgesetzes 2000 und die Leistungen der Bundesrechenzentrum GmbH sind gemäß § 5 BRZ GmbH zu erbringen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40254716","since":"2023-09-01","amended_by":"BGBl. I Nr. 97/2023"} -->
+<!-- {"label":"§ 9","id":"NOR40254717","since":"2024-07-01","amended_by":"BGBl. I Nr. 97/2023"} -->
 
 **Einsicht der Verpflichteten in das Register**
 § 9. (1) Die nachfolgend Genannten gelten als Verpflichtete im Sinne dieses Bundesgesetzes und sind nach Maßgabe des Abs. 2 zur Einsicht in das Register berechtigt:
@@ -267,6 +269,8 @@ von den jeweils zuständigen Behörden in den Fällen gemäß Z 1 bis 3 unverzü
 - 7a. die Angabe, ob die wirtschaftlichen Eigentümer durch einen berufsmäßigen Parteienvertreter festgestellt und überprüft wurden;
 - 7b. die Angabe, ob ein gültiges Compliance-Package für den Rechtsträger eingesehen werden kann;
 - 7c. wenn die wirtschaftlichen Eigentümer gemäß § 2 Z 1 lit. b festgestellt wurden, die Angabe, ob nach Ausschöpfung aller Möglichkeiten die wirtschaftlichen Eigentümer nicht festgestellt und überprüft werden konnten;
+(Anm.: Z 7d tritt mit 10.12.2024 in Kraft)
+- 7e. die Angabe, ob relevante Treuhandschaften gemäß § 5 Abs. 1 Z 3a vorliegen;
 - 8. den Umstand, dass ein aufrechter Vermerk gemäß § 11 Abs. 4 und § 13 Abs. 3 vorliegt;
 - 9. die Angabe, ob und aus welcher Quelle die Daten von der Bundesanstalt Statistik Österreich übernommen wurden und bei den gemeldeten Daten den Hinweis, dass es sich um Daten handelt, die vom Rechtsträger gemeldet wurden;
 - 10. den Hinweis, dass keine Gewähr für die Richtigkeit und Vollständigkeit der Daten übernommen werden kann.
