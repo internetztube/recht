@@ -137,7 +137,7 @@ nach Maßgabe der für die Beschäftigung ausländischer Arbeitnehmer geltenden 
 (6) Die Kammer kann bei berechtigten Zweifeln von den zuständigen Behörden des Niederlassungsmitgliedstaats vorrangig im Wege des Behördenkooperationssystems IMI (Internal Market Information System) der Europäischen Kommission alle Informationen über die Rechtmäßigkeit der Niederlassung gemäß Art. 4 Z 8 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S 1 (im Folgenden: DSGVO) anfordern sowie Informationen darüber, dass keine berufsbezogenen disziplinar- oder strafrechtlichen Sanktionen vorliegen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40243914","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
+<!-- {"label":"§ 8","id":"NOR40260630","since":"2024-07-01","amended_by":"BGBl. I Nr. 53/2024"} -->
 
 **Tierärzteliste**
 § 8. (1) Die Kammer hat im übertragenen Wirkungsbereich eine Liste der Tierärztinnen und Tierärzte, die die Erfordernisse für eine Berufsausübung in Österreich erfüllen (Tierärzteliste), zu führen, wobei jeder eingetragenen Person eine unverwechselbare Nummer (Tierärztenummer) zuzuweisen ist.
@@ -160,8 +160,9 @@ nach Maßgabe der für die Beschäftigung ausländischer Arbeitnehmer geltenden 
 - 15. Eröffnung und Schließung von tierärztlichen Hausapotheken unter Angabe der jeweiligen Identifikationsnummer der tierärztlichen Hausapotheke (§ 24);
 - 16. Beteiligung an einer Tierärztegesellschaft gemäß § 18;
 - 17. TGD-Teilnahme(n);
-- 18. amtliche Beauftragungen.
-(3) Die unter Abs. 2 Z 1 und 2 sowie Z 8 bis 15 angeführten Daten sind öffentlich. Jeder ist berechtigt, in den öffentlichen Teil der Tierärzteliste Einsicht zu nehmen sowie gegen Kostenersatz Kopien zu erhalten.
+- 18. amtliche Beauftragungen;
+- 19. Ermächtigung zur Ausstellung eines Heimtierausweises gemäß § 26 des Tiergesundheitsgesetzes 2024, BGBl. I Nr. 53/2024.
+(3) Die unter Abs. 2 Z 1 und 2, Z 8 bis 15 und Z 19 angeführten Daten sind öffentlich. Jeder ist berechtigt, in den öffentlichen Teil der Tierärzteliste Einsicht zu nehmen sowie gegen Kostenersatz Kopien zu erhalten.
 (4) Angehörige des tierärztlichen Berufs können darüber hinaus
 - 1. spezielle veterinärmedizinische Tätigkeitsbereiche,
 - 2. sonstige die Berufsausübung betreffende besondere Kenntnisse und Fertigkeiten sowie
