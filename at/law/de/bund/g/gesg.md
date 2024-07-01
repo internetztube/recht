@@ -154,15 +154,18 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (8) Zur Beratung und Sicherstellung der Funktionsfähigkeit des Büros sowie des Meinungsaustausches mit den involvierten Behörden, Bundesministerien, gesetzlichen Interessenvertretungen der Wirtschaftsbeteiligten und interessierten Wirtschaftsbeteiligten ist ein Beirat einzurichten. Den Vorsitz in diesem Beirat führt ein/eine von der Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz ernannter Bediensteter/ernannte Bedienstete des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz. Der Beirat hat in regelmäßigen Abständen, jedenfalls einmal pro Jahr, zu tagen. Das Büro hat für den Beirat eine Geschäftsordnung zu erstellen und diese auf der Internetseite des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz einschließlich des Datums der Veröffentlichung allgemein zugänglich kundzumachen.
 
 ## § 6c
-<!-- {"label":"§ 6c","id":"NOR40227923","since":"2022-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 6c","id":"NOR40260638","since":"2024-07-01","amended_by":"BGBl. I Nr. 53/2024"} -->
 
 **Dritter Abschnitt**
 **Einrichtung des Bundesamtes für Verbrauchergesundheit**
 **Bundesamt für Verbrauchergesundheit**
 § 6c. (1) Dem Bundesamt für Verbrauchergesundheit obliegt die Vollziehung folgender Aufgaben, die ihm in den jeweiligen Bundesgesetzen zugewiesen sind:
-- 1. Organisation und Durchführung der amtlichen Kontrollen von Sendungen, die beim Eingang in die Europäische Union gemäß Titel II Kapitel V der Verordnung (EU) 2017/625 samt Änderungsrechtsakten, delegierten Rechtsakten und Durchführungsrechtsakten kontrolliert werden sowie von Tieren und Waren, die aufgrund veterinär- oder lebensmittelrechtlicher Bestimmungen sowie den Bestimmungen nach dem EU-Qualitätsregelungen-Durchführungsgesetz (EU-QuaDG), BGBl. I Nr. 130/2015, beim Eingang in die Europäische Union zu kontrollieren sind, sofern hierfür die Zuständigkeit des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz gegeben ist;
+- 1. Organisation und Durchführung der amtlichen Kontrollen von Sendungen, die beim Eingang in die Europäische Union gemäß Titel II Kapitel V der Verordnung (EU) 2017/625 samt Änderungsrechtsakten, delegierten Rechtsakten und Durchführungsrechtsakten kontrolliert werden sowie von Tieren und Waren, die aufgrund veterinär- oder lebensmittelrechtlicher Bestimmungen sowie den Bestimmungen nach dem EU-Qualitätsregelungen-Durchführungsgesetz (EU-QuaDG), BGBl. I Nr. 130/2015, beim Eingang in die Europäische Union zu kontrollieren sind, sofern hierfür die Zuständigkeit des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz gegeben ist. Die Ablehnung des Eingangs von Waren in die Europäische Union mittels Bescheid erfolgt auf ausdrückliches Verlangen des verantwortlichen Unternehmers;
 - 2. Erteilung von Ausfuhrberechtigungen, die aufgrund veterinär- oder lebensmittelrechtlicher Bestimmungen sowie den Bestimmungen nach dem EU-QuaDG, erforderlich sind, sowie die damit zusammenhängenden Kontrollen;
-- 3. Ausstellung amtlicher Bescheinigungen oder amtlicher Attestierungen für Tiere, Waren und Erzeugnisse nach den geltenden veterinärrechtlichen und lebensmittelrechtlichen Bestimmungen über die freie Handelbarkeit sowie zum Zwecke der Ausfuhr von solchen Tier- und Warensendungen in Drittländer auf Antrag des Verfügungsbefugten, wenn für den jeweiligen Staat eine solche vorgesehen ist. Grundlage für die Ausstellung dieser Bescheinigungen oder Attestierungen sind Verkehrsfähigkeitsgutachten, die von der Agentur gemäß § 65 LMSVG, einer Untersuchungsstelle der Länder gemäß § 72 LMSVG oder von einer gemäß § 73 LMSVG hierzu berechtigen Person, stammen;
+- 2a. Bewilligung der Verwendung ansteckungsfähiger Erreger meldepflichtiger Tierseuchen gemäß § 30 des Tiergesundheitsgesetzes 2024, BGBl. I Nr. 53/2024;
+- 2b. Erfüllung bestimmter Aufgaben im Rahmen der Tierseuchenbekämpfung gemäß § 4 Abs. 4 des Tiergesundheitsgesetzes 2024;
+- 3. Ausstellung amtlicher Bescheinigungen und Beglaubigungen für Waren und Erzeugnisse nicht tierischen Ursprungs nach den geltenden lebensmittelrechtlichen Bestimmungen über die freie Handelbarkeit sowie zum Zwecke der Ausfuhr von solchen Warensendungen in Drittländer auf Antrag des Verfügungsbefugten, wenn für den jeweiligen Staat eine solche vorgesehen ist. Grundlage für die Ausstellung von Bescheinigungen sind Verkehrsfähigkeitsgutachten sowie Sicherheitsbewertungen, die von der Agentur gemäß § 65 LMSVG, einer Untersuchungsstelle der Länder gemäß § 72 LMSVG oder von einer gemäß § 73 LMSVG hierzu berechtigen Person, stammen;
+- 3a. Ausstellung amtlicher Bescheinigungen und Beglaubigungen für Waren und Erzeugnisse tierischen Ursprungs über die freie Handelbarkeit nach veterinärrechtlichen Vorschriften sowie zum Zwecke der Ausfuhr von solchen Sendungen in Drittländer auf Antrag des Verfügungsbefugten, wenn für den jeweiligen Staat eine solche vorgesehen ist und keine Zuständigkeit anderer Behörden für die Ausstellung dieser Bescheinigungen oder Beglaubigungen gegeben ist;
 - 4. Amtliche Kontrolle von Waren, die dem LMSVG unterliegen und über das Internet oder andere Fernabsatzkanäle aus Vertragsstaaten der EU, EWR-Staaten oder Drittstaaten in Österreich zum Verkauf angeboten werden, einschließlich „mystery shopping“ gemäß Art. 36 der Verordnung (EU) 2017/625 oder Schwerpunktaktionen der Europäischen Kommission und
 - 5. Festlegung und Einhebung sämtlicher mit der Aufgabenerfüllung des Bundesamts für Verbrauchergesundheit in Zusammenhang stehenden Gebühren.
 (2) Das Bundesamt für Verbrauchergesundheit ist eine unmittelbar nachgeordnete Dienststelle des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz ist die weisungsberechtigte Oberbehörde.
@@ -476,17 +479,18 @@ können binnen eines Jahres nach Erlassung einer Verordnung gemäß § 19 Abs. 2
 (3) Die Wertansätze für das übergegangene Vermögen sind anlässlich der Eröffnungsbilanz festzulegen, die bis 1. Mai 2003 zu erstellen ist. Für die Bestimmung der Wertansätze in der Eröffnungsbilanz besteht keine Bindung an die Anschaffungs- und Herstellungskosten. Die Wertansätze der technischen Einrichtungen und Anlagen sind entsprechend ihrer Nutzungsmöglichkeit unter Berücksichtigung des gegenwärtigen Standes der Technik festzulegen. Der Wert des übergegangenen Vermögens ist in eine nicht gebundene Kapitalrücklage (§ 224 Abs. 3 A II 2 des Handelsgesetzbuches, dRGBl. S 219/1897) einzustellen. Die Eröffnungsbilanz hat als Anlage eine zusammenfassende Darstellung der Aktiven und Passiven der Agentur zu enthalten, die nachvollziehbar und betriebsnotwendig diesem Bereich zuzuordnen sind und aus der die übergehenden Gläubiger- und Schuldnerpositionen erkennbar sind. Die Anlage hat darüber hinaus alle nicht aus der Bilanz ersichtlichen Vermögenswerte, Rechtsverhältnisse und Belastungen zu enthalten, die zu den übergegangenen Einrichtungen gehören. Soweit in diesem Bundesgesetz nicht anders geregelt, sind auf den Vermögensübergang die aktienrechtlichen Vorschriften über die Gründung mit Sacheinlagen (§ 6a Abs. 4 des Gesetzes vom 6. März 1906 über Gesellschaften mit beschränkter Haftung, RGBl. Nr. 58/1906) mit Ausnahme der Prüfberichte der Geschäftsführer und des Aufsichtsrates gemäß § 25 Abs. 1 des Aktiengesetzes 1965, BGBl. Nr. 98, sinngemäß anzuwenden. Die Eröffnungsbilanz ist durch einen gerichtlich bestellten Prüfer zu prüfen und zu bestätigen; der Prüfbericht gilt als Prüfbericht gemäß § 25 Abs. 2 Z 4 des Aktiengesetzes 1965, BGBl. Nr. 98. Die Eröffnungsbilanz ist in den Bekanntmachungsblättern zu veröffentlichen. Die Veröffentlichung ist zum Firmenbuch einzureichen.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40227934","since":"2022-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 17a","id":"NOR40260639","since":"2024-07-01","amended_by":"BGBl. I Nr. 53/2024"} -->
 
 **Drittes Hauptstück**
-**Durchführungsbestimmungen zum Eingang von Waren und Tieren gemäß Verordnung (EU) 2017/625 (Anm. 1)**
+**Durchführungsbestimmungen zum Eingang von Waren und Tieren (Anm. 1)**
 **Zuständige Behörde**
 § 17a. (1) Das Bundesamt für Verbrauchergesundheit gemäß § 6c ist die zuständige Behörde für amtliche Kontrollen des Waren- und Viehverkehrs mit dem Ausland mit Staaten, die nicht im Anhang I der Verordnung (EU) 2017/625 genannt sind oder aufgrund von Verträgen oder Abkommen wie Staaten im Anhang I der Verordnung (EU) 2017/625 zu behandeln sind, sofern hierfür die Zuständigkeit des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz gegeben ist. Das Bundesamt für Verbrauchergesundheit ist für die Organisation und Durchführung der Grenzkontrolle verantwortlich.
 (2) Dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz obliegt die Zulassung und Benennung der Grenzkontrollstellen gemäß den Art. 59, 61 und 62 der Verordnung (EU) 2017/625.
 (3) Die Führung von Grenzkontrollstellen obliegt dem Bundesamt für Verbrauchergesundheit. Die Zulassung weiterer Kontrollstellen obliegt dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz auf Vorschlag des Bundesamtes für Verbrauchergesundheit.
 (4) Das Bundesamt für Verbrauchergesundheit hat ein Verzeichnis gemäß Art. 60 der Verordnung (EU) 2017/625 über die Grenzkontrollstellen zu führen und diese auf der Internetseite des Bundesamtes für Verbrauchergesundheit zu veröffentlichen.
 (_______________
-Anm. 1: Art. 34 Z 43 des Budgetbegleitgesetzes 2021, BGBl. I Nr. 135/2020, lautet: „Das Dritte Hauptstück erhält die Bezeichnung „Durchführungsbestimmungen zum Eingang von Waren und Tieren gemäß Verordnung (EU) 2017/625“…“. Trotz nicht eindeutiger Anweisung wurde diese sinngemäß durchgeführt.)
+Anm. 1: Art. 34 Z 43 des Budgetbegleitgesetzes 2021, BGBl. I Nr. 135/2020, lautet: „Das Dritte Hauptstück erhält die Bezeichnung „Durchführungsbestimmungen zum Eingang von Waren und Tieren gemäß Verordnung (EU) 2017/625“…“. Trotz nicht eindeutiger Anweisung wurde diese sinngemäß durchgeführt.
+Art. 2 Z 5 der Novelle BGBl. I Nr. 53/2024 lautet: „In der Überschrift des Dritten Hauptstückes entfällt die Wortfolge „gemäß der Verordnung (EU) 2017/625“.“. Richtig wäre: „In der Überschrift des Dritten Hauptstückes entfällt die Wortfolge „gemäß Verordnung (EU) 2017/625“.“. Trotz nicht eindeutiger Anweisung wurde diese sinngemäß durchgeführt.)
 
 ## § 17b
 <!-- {"label":"§ 17b","id":"NOR40240754","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
@@ -496,19 +500,19 @@ Anm. 1: Art. 34 Z 43 des Budgetbegleitgesetzes 2021, BGBl. I Nr. 135/2020, laute
 (2) Der Eingang und die Kontrolle von Sendungen von Waren gemäß § 3 Z 7 lit. b bis e LMSVG, gemäß § 3 Z 8 LMSVG und gemäß § 3 Abs. 6 EU-QuaDG in die Europäische Union haben nach Maßgabe der anwendbaren EU-rechtlichen Bestimmungen an einer Grenzkontrollstelle, an einer zugelassenen Kontrollstelle oder am Ort der Überlassung zum zollrechtlich freien Verkehr zu erfolgen.
 
 ## § 17c
-<!-- {"label":"§ 17c","id":"NOR40227936","since":"2022-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 17c","id":"NOR40260640","since":"2024-07-01","amended_by":"BGBl. I Nr. 53/2024"} -->
 
 **Kontrollorgane**
-§ 17c. Die Grenzkontrollen sind durch besonders geschulte und fachlich befähigte Organe gemäß § 6c Abs. 5, die vom Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz bestellt worden sind, durchzuführen.
+§ 17c. Die Grenzkontrollen sind durch besonders geschulte und fachlich befähigte Personen gemäß § 6c, die vom Bundesamt für Verbrauchergesundheit bestellt worden sind, durchzuführen.
 
 ## § 17d
-<!-- {"label":"§ 17d","id":"NOR40240755","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
+<!-- {"label":"§ 17d","id":"NOR40260641","since":"2024-07-01","amended_by":"BGBl. I Nr. 53/2024"} -->
 
 **Gebühren für die Grenzkontrolle**
 § 17d. (1) Die Gebühren sind durch das Bundesamt für Verbrauchergesundheit mit Bescheid vorzuschreiben und müssen den Vorschriften der Europäischen Union, insbesondere Anhang IV der Verordnung (EU) 2017/625 entsprechen.
 (2) Die Grenzkontrollgebühr ist dem zum Zeitpunkt der Kontrolle verantwortlichen Unternehmer, dem Anmelder oder der Anmelderin oder, wenn keine Zollanmeldung vorliegt, der Person, die die Verpflichtung nach Art. 135 Abs. 1 Unionszollkodex zu erfüllen hat, mit Bescheid vorzuschreiben. Für die Vorschreibung, Einhebung und zwangsweise Einbringung sind das AVG und das VVG anzuwenden. Der Unternehmer, der Anmelder oder die Anmelderin hat die Gebühren nachweislich an das Bundesamt für Verbrauchergesundheit zu bezahlen.
 (3) Abs. 2 gilt auch für Kontrollen gemäß Kapitel VII der Verordnung (EU) 2018/848, insbesondere Art. 45, die an einem Ort gemäß § 17b Abs. 2 durchgeführt werden.
-(4) Abs. 2 gilt auch für Kontrollgebühren § 48 Abs. 3 des LMSVG, BGBl. I Nr. 13/2006, in Verbindung mit § 2 Abs. 1 der LMSVG-Abgabenverordnung (LMSVG-AbV), BGBl. II Nr. 381/2006.
+(4) Für Sendungen, die nicht gemäß § 47 Abs. 2 LMSVG angemeldet wurden, sind, zusätzlich zur Grenzkontrollgebühr gemäß Abs. 2, Gebühren für die Bereitstellung zu entrichten.
 (5) Sind Gebühren nicht in den europäischen Bestimmungen geregelt, gelten die Bestimmungen gemäß § 6d.
 (6) Bis zur Erlassung dieses Gebührentarifs bleiben die nach den in § 6c Abs. 1 angeführten Bundesgesetzen jeweils erlassenen Gebühren in Geltung.
 
