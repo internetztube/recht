@@ -42,6 +42,20 @@ language_status: "official"
 - 3. Akkreditierung ist die formelle staatliche Anerkennung einer Bildungseinrichtung (institutionelle Akkreditierung) oder von Studien (Programmakkreditierung) anhand von definierten Kriterien und Standards.
 - 4. Zertifizierung ist die formelle Bescheinigung der Konformität des Qualitätsmanagementsystems einer Bildungseinrichtung mit definierten Kriterien und Standards.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40261627","since":"2024-07-01","amended_by":"BGBl. I Nr. 50/2024"} -->
+
+**Integrität im wissenschaftlichen und künstlerischen Studien-, Lehr- und Forschungsbetrieb**
+§ 2a. (1) Integrität im wissenschaftlichen und künstlerischen Studien-, Lehr- und Forschungsbetrieb an Bildungseinrichtungen gemäß § 1 Abs. 1 umfasst über die Einhaltung guter wissenschaftlicher oder künstlerischer Praxis hinaus eine Kultur der wissenschaftlichen oder künstlerischen Redlichkeit und Qualität. Sie bestimmt das Handeln der an diesen Bildungseinrichtungen beteiligten Personen in Wissenschaft und Forschung, Entwicklung und Erschließung der Künste sowie Lehre und Studium.
+(2) Gute wissenschaftliche oder künstlerische Praxis ist die Einhaltung rechtlicher Regelungen, ethischer Normen und des aktuellen Erkenntnisstands des jeweiligen Faches im Rahmen der Aufgaben und Ziele der jeweiligen Bildungseinrichtung. Bestimmte Formen der Nichteinhaltung guter wissenschaftlicher oder künstlerischer Praxis sind wissenschaftliches oder künstlerisches Fehlverhalten.
+(3) Jedenfalls als wissenschaftliches oder künstlerisches Fehlverhalten zu qualifizieren ist, wenn jemand
+- 1. die Forschungstätigkeit oder die künstlerische Tätigkeit anderer Personen behindert oder sabotiert,
+- 2. unerlaubte Hilfsmittel benützt, wozu auch die missbräuchliche Nutzung von Anwendungen Künstlicher Intelligenz zählt,
+- 3. sich bei der Verfassung einer schriftlichen Arbeit oder Ablegung einer Prüfung oder bei der Erstellung einer künstlerischen Arbeit unerlaubterweise einer anderen Person bedient oder eine von einer dritten Person erstellte Auftragsarbeit in Anspruch nimmt (Ghostwriting);
+- 4. Texte, Ideen oder künstlerische Werke gänzlich oder in Teilen übernimmt und als eigene ausgibt, insbesondere davon umfasst ist, wenn jemand Textpassagen, Theorien, Hypothesen, Erkenntnisse oder Daten durch direkte, paraphrasierte oder übersetzte Übernahme, ohne die Quelle und die Urheberin oder den Urheber entsprechend kenntlich zu machen und zu zitieren, verwendet (Plagiat) oder
+- 5. Daten oder Ergebnisse erfindet oder fälscht.
+(4) In den Satzungen der Bildungseinrichtungen gemäß § 1 Abs. 1 sind nähere Regelungen zur Integrität im wissenschaftlichen und künstlerischen Studien-, Lehr- und Forschungsbetrieb, zur guten wissenschaftlichen oder künstlerischen Praxis und hinsichtlich wissenschaftlichem oder künstlerischem Fehlverhalten aufzunehmen. Darüber hinaus können Bestimmungen betreffend Maßnahmen bei wissenschaftlichem oder künstlerischem Fehlverhalten insbesondere im Rahmen von Seminar- und Prüfungsarbeiten, Bachelorarbeiten sowie wissenschaftlichen und künstlerischen Arbeiten aufgenommen werden. Das entscheidungsbefugte Organ der Bildungseinrichtung gemäß § 1 Abs. 1 kann über einen allfälligen Ausschluss vom Studium in der Dauer von höchstens zwei Semestern entscheiden, wenn das wissenschaftliche oder künstlerische Fehlverhalten schwerwiegend ist und die bzw. der Studierende dabei vorsätzlich gehandelt hat. Gegen diesen Bescheid ist eine Beschwerde an das Bundesverwaltungsgericht zulässig.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40237356","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
 
@@ -279,13 +293,13 @@ nominiert werden.
 (2) Die Agentur für Qualitätssicherung und Akkreditierung Austria hat die Höhe der Verfahrenspauschale für Akkreditierungsverfahren gemäß § 18 Abs. 2 und 3 festzulegen und entsprechend zu veröffentlichen. Die Festlegung bedarf der Genehmigung durch die zuständige Bundesministerin oder den zuständigen Bundesminister.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40237360","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 21","id":"NOR40261614","since":"2024-07-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Veröffentlichung der Verfahrensergebnisse**
-§ 21. Die Ergebnisse der Audits, der Akkreditierungsverfahren und der Überprüfungsverfahren für Lehrgänge zur Weiterbildung sind sowohl von der Agentur als auch von der antragstellenden Bildungseinrichtung zu veröffentlichen. Dies umfasst den Ergebnisbericht des Qualitätssicherungsverfahrens und die Entscheidung der Qualitätssicherungsagentur einschließlich der Begründung der Entscheidung. Ausgenommen von der Veröffentlichung sind jedenfalls personenbezogene Daten und jene Berichtsteile, die sich auf Finanzierungsquellen sowie Geschäfts- und Betriebsgeheimnisse beziehen.
+§ 21. Die Ergebnisse der Audits, der Akkreditierungsverfahren und der Überprüfungsverfahren für Lehrgänge zur Weiterbildung sind spätestens zwei Monate nach Abschluss der Verfahren sowohl von der Agentur als auch von der antragstellenden Bildungseinrichtung zu veröffentlichen. Dies umfasst den Ergebnisbericht des Qualitätssicherungsverfahrens und die Entscheidung der Qualitätssicherungsagentur einschließlich der Begründung der Entscheidung. Ausgenommen von der Veröffentlichung sind jedenfalls personenbezogene Daten und jene Berichtsteile, die sich auf Finanzierungsquellen sowie Geschäfts- und Betriebsgeheimnisse beziehen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40237361","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 22","id":"NOR40261615","since":"2024-07-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Audit und Zertifizierung**
 § 22. (1) Die Zertifizierung des Qualitätsmanagementsystems einer Bildungseinrichtung hat durch ein Audit gemäß den in Abs. 2 genannten Prüfbereichen zu erfolgen.
@@ -295,8 +309,9 @@ nominiert werden.
 - 3. Einbindung von Internationalisierung und gesellschaftlichen Zielsetzungen in das Qualitätsmanagementsystem;
 - 4. Informationssysteme und Beteiligung von Interessengruppen;
 - 5. Strukturen und Verfahren der Qualitätssicherung von Universitätslehrgängen gemäß § 56 UG, von Hochschullehrgängen gemäß § 9 FHG und von Hochschullehrgängen gemäß § 39 HG;
-- 6. Strukturen und Verfahren der Qualitätssicherung hinsichtlich Begleitung und Beratung von Bildungsinstitutionen durch öffentliche Pädagogische Hochschulen und anerkannte private Pädagogische Hochschulen.
-- 7. Strukturen und Verfahren der Qualitätssicherung gemäß § 14 Abs. 2 UG an Universitäten.
+- 6. Strukturen und Verfahren der Qualitätssicherung hinsichtlich Begleitung und Beratung von Bildungsinstitutionen durch öffentliche Pädagogische Hochschulen und anerkannte private Pädagogische Hochschulen;
+- 7. Strukturen und Verfahren der Qualitätssicherung gemäß § 14 Abs. 2 UG an Universitäten;
+- 8. Strukturen und Verfahren zur Sicherstellung der Integrität im wissenschaftlichen und künstlerischen Studien-, Lehr- und Forschungsbetrieb.
 Neben diesen Prüfbereichen können die Bildungseinrichtungen mit der durchführenden Agentur einen Prüfbereich als Vertiefung des Audits wählen, wenn dies in Hinblick auf die institutionelle Profilbildung und Entwicklung und die Weiterentwicklung von Strukturen und Verfahren der Qualitätssicherung dienlich ist.
 (3) Die Ausgestaltung der Verfahren unter Beachtung der Prüfbereiche erfolgt durch die durchführende Qualitätssicherungsagentur, dies ist von der Qualitätssicherungsagentur auf ihrer Webseite zu veröffentlichen.
 (4) Die Zertifizierung ist auf sieben Jahre befristet. Die Zertifizierung ist bis zum Abschluss eines laufenden Audit-Verfahrens zu verlängern.
@@ -305,7 +320,7 @@ Neben diesen Prüfbereichen können die Bildungseinrichtungen mit der durchführ
 (7) Wird keine Zertifizierung oder eine Zertifizierung mit Auflagen erteilt oder ein nach Auffassung der Bildungseinrichtung unrichtiger Ergebnisbericht abgegeben, besteht die Möglichkeit, den Ergebnisbericht oder die Zertifizierung von der Beschwerdekommission überprüfen zu lassen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40225348","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+<!-- {"label":"§ 23","id":"NOR40261616","since":"2024-07-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Akkreditierung von Fachhochschulen und Fachhochschul-Studiengängen**
 § 23. (1) Die Akkreditierung als Fachhochschule oder von Fachhochschul-Studiengängen hat nach den Akkreditierungsvoraussetzungen gemäß FHG und den in Abs. 3 oder 4 genannten Prüfbereichen zu erfolgen.
@@ -319,7 +334,8 @@ Neben diesen Prüfbereichen können die Bildungseinrichtungen mit der durchführ
 - 6. Finanzierung und Ressourcen;
 - 7. nationale und internationale Kooperationen;
 - 8. Qualitätsmanagementsystem;
-- 9. Personal unter besonderer Berücksichtigung der ausgeglichenen Repräsentanz der Geschlechter in allen Positionen und Funktionen.
+- 9. Personal unter besonderer Berücksichtigung der ausgeglichenen Repräsentanz der Geschlechter in allen Positionen und Funktionen;
+- 10. Sicherstellung der Integrität im wissenschaftlichen und künstlerischen Studien-, Lehr- und Forschungsbetrieb.
 (4) Die Prüfbereiche der Programmakkreditierung für den beantragten Fachhochschul-Studiengang umfassen jedenfalls:
 - 1. Studiengang und Studiengangsmanagement;
 - 2. Personal;
@@ -341,13 +357,14 @@ Neben diesen Prüfbereichen können die Bildungseinrichtungen mit der durchführ
 (8) Die erstmalige Akkreditierung einer Bildungseinrichtung kann nicht unter Auflagen erfolgen. Eine Verlängerung der institutionellen Akkreditierung kann unter Auflagen erfolgen, wenn im Zuge des Akkreditierungsverfahrens Mängel festgestellt werden, die als innerhalb eines bestimmten Zeitraums behebbar eingestuft werden. Wird die Akkreditierung mit Auflagen erteilt, hat die Bildungseinrichtung innerhalb eines Zeitraums von bis zu zwei Jahren nachzuweisen, dass die Auflagen erfüllt wurden. Erfolgt dies nicht, ist die Akkreditierung mit Bescheid zu widerrufen.
 (8a) Die erstmalige Programmakkreditierung kann nicht unter Auflagen erfolgen. Davon ausgenommen sind Programmakkreditierungen an Fachhochschulen, die bereits ein Audit gemäß § 22 erfolgreich durchgeführt haben.
 (9) Nach ununterbrochener Akkreditierungsdauer von zwölf Jahren ist die Fachhochschule einem Audit gemäß § 22 zu unterziehen. In weiterer Folge hat ein Audit alle sieben Jahre stattzufinden.
+(9a) Bei Fachhochschulen, die gemäß Abs. 9 unbefristet akkreditiert sind und deren Qualitätsmanagementsystem gemäß § 22 zertifiziert ist, bedarf eine Änderung der Anzahl der Studienplätze keiner Änderung des Akkreditierungsbescheids.
 (10) Die Regelung des Abs. 4 gilt sinngemäß für die Antragstellung zur Akkreditierung von weiteren Studien.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40225349","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+<!-- {"label":"§ 24","id":"NOR40261617","since":"2024-07-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Akkreditierung von Privathochschulen oder Privatuniversitäten und Studien an Privathochschulen oder Privatuniversitäten**
-§ 24. (1) Die Akkreditierung als Privathochschule oder Privatuniversität und von Studien an Privathochschulen oder Privatuniversitäten hat nach den Akkreditierungsvoraussetzungen gemäß PrivHG und den in Abs. 3, 4 oder 5 genannten Prüfbereichen zu erfolgen.
+§ 24. (1) Die Akkreditierung als Privathochschule oder Privatuniversität und von Studien an Privathochschulen oder Privatuniversitäten hat nach den Akkreditierungsvoraussetzungen gemäß PrivHG und den in Abs. 3, 4, 4a oder 5 genannten Prüfbereichen zu erfolgen.
 (2) Jene juristischen Personen, die erstmalig einen Antrag auf Akkreditierung als Privathochschule stellen, sind einer institutionellen Akkreditierung und Programmakkreditierungen zu unterziehen.
 (3) Die Prüfbereiche der institutionellen Akkreditierung umfassen jedenfalls:
 - 1. Zielsetzung und Profilbildung;
@@ -358,7 +375,8 @@ Neben diesen Prüfbereichen können die Bildungseinrichtungen mit der durchführ
 - 6. Finanzierung und Ressourcen;
 - 7. nationale und internationale Kooperationen;
 - 8. Qualitätsmanagementsystem;
-- 9. Personal unter besonderer Berücksichtigung der ausgeglichenen Repräsentanz der Geschlechter in allen Positionen und Funktionen.
+- 9. Personal unter besonderer Berücksichtigung der ausgeglichenen Repräsentanz der Geschlechter in allen Positionen und Funktionen;
+- 10. Sicherstellung der Integrität im wissenschaftlichen und künstlerischen Studien-, Lehr- und Forschungsbetrieb.
 (4) Die Prüfbereiche der Programmakkreditierung für den beantragten Studiengang umfassen jedenfalls:
 - 1. Studiengang und Studiengangsmanagement;
 - 2. Personal;
@@ -366,6 +384,13 @@ Neben diesen Prüfbereichen können die Bildungseinrichtungen mit der durchführ
 - 4. Finanzierung und Infrastruktur;
 - 5. Forschung und Entwicklung;
 - 6. nationale und internationale Kooperationen.
+(4a) Die Prüfbereiche der Verlängerung der Programmakkreditierung für Studien, deren Qualifikationen die Voraussetzungen für den Zugang zu einem reglementierten Beruf sind, umfassen jedenfalls:
+- 1. Studiengang und etabliertes Studiengangsmanagement;
+- 2. haupt- und nebenberuflich beschäftigtes Personal (Vollzeitäquivalente und Köpfe);
+- 3. Qualitätssicherung und Einbindung in das Qualitätsmanagementsystem;
+- 4. Finanzierung und vorhandene Infrastruktur;
+- 5. Einbindung in Forschung und Entwicklung und Nachweis von Forschungsleistungen;
+- 6. Nachweis von nationalen und internationalen Kooperationen.
 (5) Die Prüfbereiche der Programmakkreditierung für Lehrgänge zur Weiterbildung und Universitätslehrgänge umfassen jedenfalls:
 - 1. Lehrgang und Lehrgangsmanagement;
 - 2. Personal;
@@ -387,9 +412,10 @@ Neben diesen Prüfbereichen können die Bildungseinrichtungen mit der durchführ
 (10) Nach einer ununterbrochenen Akkreditierungsdauer von zwölf Jahren kann die Akkreditierung für einen Zeitraum von sechs bis zwölf Jahren erfolgen.
 (11) Die Regelungen der Abs. 3 bis 5 gelten sinngemäß für die Antragstellung zur Akkreditierung einer Privathochschule als Privatuniversität und von weiteren Studien.
 (12) Eine Verlängerung der Programmakkreditierung ist nicht möglich. Die Verlängerung der Akkreditierung der Studien erfolgt im Rahmen der Verlängerung der institutionellen Akkreditierung gemäß Abs. 8.
+(13) Abweichend von Abs. 12 hat die Verlängerung der Programmakkreditierung von Studien, deren Qualifikationen die Voraussetzungen für den Zugang zu einem reglementierten Beruf sind, nach sechs Jahren durch Programmakkreditierung zu erfolgen. Eine Verlängerung der Akkreditierung der Studien im Rahmen der Verlängerung der institutionellen Akkreditierung ist erst nach einer ununterbrochenen Akkreditierungsdauer der Studien von zwölf Jahren zulässig.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40225350","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+<!-- {"label":"§ 25","id":"NOR40261618","since":"2024-07-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Zuständigkeit und Verfahren zur Akkreditierung**
 § 25. (1) Über einen Antrag auf Akkreditierung und auf Verlängerung der Akkreditierung hat das Board als die für die Akkreditierung zuständige Behörde zu entscheiden.
@@ -405,25 +431,35 @@ Neben diesen Prüfbereichen können die Bildungseinrichtungen mit der durchführ
 - 3. Die Bundesministerin oder der Bundesminister ist nicht sachlich in Betracht kommende Oberbehörde nach § 73 Abs. 2 AVG.
 - 4. Die Agentur für Qualitätssicherung und Akkreditierung Austria kann im Akkreditierungsverfahren die Erstellung eines gemeinsamen Gutachtens der Gutachterinnen und Gutachter vorsehen.
 - 5. Den Gutachterinnen und Gutachtern stehen pauschalierte Gebühren zu. Das Ausmaß der Gebühren ist vom Board der Agentur für Qualitätssicherung und Akkreditierung Austria im Einvernehmen mit der zuständigen Bundesministerin oder dem zuständigen Bundesminister durch Verordnung festzulegen.
+- 6. Im Falle einer Entscheidung zum Erlöschen oder Widerruf einer Programmakkreditierung oder institutionellen Akkreditierung darf ab dem Zeitpunkt der Zustellung des Bescheids eine Aufnahme von Studierenden im betroffenen Studiengang oder im Falles des Erlöschens oder des Widerrufs der institutionellen Akkreditierung an allen an der Fachhochschule, Privathochschule oder Privatuniversität angebotenen Studien nicht mehr erfolgen.
+- 7. Die Agentur für Qualitätssicherung und Akkreditierung Austria kann Informationen zum Verfahrensstand auch dann veröffentlichen, wenn Rechtsmittel gegen den Bescheid eingebracht wurden.
+- 8. Die Frist einer Akkreditierung sowie die Frist für die Erfüllung von Auflagen beginnt mit dem Zeitpunkt der Zustellung des Akkreditierungsbescheides zu laufen.
+(7) Ein Antrag auf Verlängerung einer befristeten Akkreditierung ist spätestens neun Monate vor Ablauf der Akkreditierung einzubringen. Ist das Verfahren zur Verlängerung der Akkreditierung nicht binnen neun Monaten abgeschlossen, so verlängert sich die Akkreditierung bis zur rechtskräftigen Entscheidung über den Antrag.
+(8) Wird gegen eine Entscheidung zur Akkreditierung bzw. deren Verlängerung und allfällig damit verbundenen Auflagen ein Rechtsmittel erhoben, wird der Lauf der Frist der Akkreditierungsdauer oder die Frist zur Auflagenerfüllung gehemmt.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40230935","since":"2021-01-08","amended_by":"BGBl. I Nr. 20/2021"} -->
+<!-- {"label":"§ 26","id":"NOR40261619","since":"2024-07-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Erlöschen und Widerruf der Akkreditierung**
-§ 26. (1) Die Akkreditierung erlischt:
-- 1. im Falle einer befristeten Akkreditierung durch Zeitablauf, wenn nicht spätestens neun Monate vor Ablauf der Akkreditierung ein Antrag auf Verlängerung gestellt wurde. Ist das Verfahren zur Verlängerung der Akkreditierung nicht binnen neun Monaten abgeschlossen, so verlängert sich die Akkreditierung bis zum Abschluss des Verfahrens. Das Erlöschen ist mit Bescheid festzustellen;
+§ 26. (1) Die Akkreditierung erlischt
+- 1. im Falle einer befristeten Akkreditierung durch Zeitablauf;
 - 2. im Falle der Auflösung der juristischen Person, die als Rechtsträger der Bildungseinrichtung fungierte, mit dem Zeitpunkt ihrer Auflösung;
 - 3. durch Widerruf aller Programmakkreditierungen oder der institutionellen Akkreditierung der Bildungseinrichtung;
 - 4. im Falle der Nichterfüllung von Auflagen;
-- 5. im Falle eines Antrags der Bildungseinrichtung auf Einstellung einer Akkreditierung.
+- 5. im Falle eines Antrags der Bildungseinrichtung auf Einstellung einer Akkreditierung;
+- 6. bei Nichtaufnahme des Studienbetriebs innerhalb von vierundzwanzig Monaten nach Eintreten der Rechtskraft der institutionellen Akkreditierung oder der Programmakkreditierung.
+Das Erlöschen ist mit Bescheid festzustellen.
 (2) Die Akkreditierung ist durch das Board mit Bescheid zu widerrufen:
 - 1. bei Wegfall der gesetzlichen Akkreditierungsvoraussetzungen gemäß FHG oder PrivHG;
-- 2. bei Verweigerung der Berichts- und Informationspflichten und der Mitwirkung an statistischen Erhebungen gemäß Bildungsdokumentationsgesetz 2020, BGBl. I Nr. 20/2021 und FHG;
-- 3. bei Anbieten nicht-akkreditierter Studien, die zu akademischen Graden führen sollen;
-- 4. bei schweren Verstößen gegen gesetzliche Regelungen, wenn dadurch der ordnungsgemäße Betrieb des Studienganges gefährdet ist;
-- 5. in den in §§ 23 und 24 genannten Fällen.
-(3) Im Falle des Erlöschens oder des Widerrufes der Akkreditierung von Fachhochschul-Studiengängen oder von Studien an Privathochschulen oder Privatuniversitäten hat der Erhalter oder der Träger der Privathochschule oder Privatuniversität der Agentur für Qualitätssicherung und Akkreditierung Austria einen Plan zur Abwicklung vorzulegen, der den Studierenden der betroffenen Studien einen Studienabschluss innerhalb eines die vorgeschriebene Studiendauer um ein Jahr nicht übersteigenden Zeitraumes ermöglicht. Der Plan bedarf der Genehmigung durch die Agentur für Qualitätssicherung und Akkreditierung Austria, die Genehmigung kann mit Auflagen erteilt werden. Zur Finanzierung auslaufender Studien ist vom Erhalter oder vom Träger der Privatuniversität finanzielle Vorsorge zu treffen. Diese muss im Zuge des Akkreditierungsverfahrens nachgewiesen werden.
-(4) Um Studierenden einen Studienabschluss gemäß Abs. 3 zu ermöglichen, kann das Board eine einmalig befristete Programmakkreditierung für die betroffenen Studien erteilen.
+- 2. bei Verstoß gegen § 5 Abs. 2a PrivHG;
+- 3. bei Verweigerung der Berichts- und Informationspflichten und der Mitwirkung an statistischen Erhebungen gemäß Bildungsdokumentationsgesetz 2020, BGBl. I Nr. 20/2021 und FHG;
+- 4. bei Anbieten von Studien, die nicht akkreditiert sind;
+- 5. bei schweren Verstößen gegen gesetzliche Regelungen, wenn dadurch der ordnungsgemäße Betrieb des Studienganges gefährdet ist;
+- 6. in den in §§ 23 und 24 genannten Fällen.
+(3) Im Falle des Erlöschens oder des Widerrufes der Akkreditierung von Fachhochschul-Studiengängen oder von Studien an Privathochschulen oder Privatuniversitäten hat der Erhalter oder der Träger der Privathochschule oder Privatuniversität der Agentur für Qualitätssicherung und Akkreditierung Austria einen Plan zur Abwicklung vorzulegen, der den Studierenden der betroffenen Studien einen Studienabschluss innerhalb eines die vorgeschriebene Studiendauer um ein Jahr nicht übersteigenden Zeitraumes ermöglicht. Der Plan bedarf der Genehmigung durch die Agentur für Qualitätssicherung und Akkreditierung Austria, die Genehmigung kann mit Auflagen erteilt werden. Zur Finanzierung auslaufender Studien ist vom Erhalter oder vom Träger der Privatuniversität finanzielle Vorsorge zu treffen. Der Plan hat jedenfalls Angaben zu Personal, Infrastruktur und Finanzierung zu enthalten. Diese muss im Zuge des Akkreditierungsverfahrens nachgewiesen werden.
+(4) Im Falle des Erlöschens oder Widerrufs gelten die betroffenen Studien bis zur Entscheidung über die Genehmigung des Plans zur Abwicklung weiterhin als akkreditiert. Eine Aufnahme von neuen Studierenden ist nicht zulässig.
+(5) Um Studierenden einen Studienabschluss gemäß Abs. 3 zu ermöglichen, kann das Board eine einmalig befristete Programmakkreditierung für die betroffenen Studien erteilen.
+(6) Der Plan zur Abwicklung ist von der Agentur für Qualitätssicherung und Akkreditierung Austria und der Hochschule ohne Personenbezug und unter Wahrung von Betriebs- und Geschäftsgeheimnissen auf deren Webseite zu veröffentlichen.
 
 ## § 26a
 <!-- {"label":"§ 26a","id":"NOR40237364","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
@@ -446,21 +482,21 @@ Neben diesen Prüfbereichen können die Bildungseinrichtungen mit der durchführ
 (7) Wird die Durchführung eines Lehrganges untersagt, ist den Studierenden ein Studienabschluss zu ermöglichen und es dürfen keine Studierenden mehr in den Lehrgang aufgenommen werden. Die Bildungseinrichtung hat der Agentur für Qualitätssicherung und Akkreditierung Austria einen Plan zur Abwicklung vorzulegen, der den Studierenden des betreffenden Lehrganges einen Studienabschluss innerhalb eines die vorgeschriebene Studiendauer um ein Jahr nicht übersteigenden Zeitraumes ermöglicht. Der Plan bedarf der Genehmigung durch die Agentur für Qualitätssicherung und Akkreditierung Austria, die Genehmigung kann mit Auflagen erteilt werden. Die Finanzierung auslaufender Lehrgänge ist von der Bildungseinrichtung zu tragen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40225352","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+<!-- {"label":"§ 27","id":"NOR40261620","since":"2024-07-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **5. Abschnitt**
 **Studien ausländischer Bildungseinrichtungen**
 **Meldeverfahren**
 § 27. (1) Studien ausländischer Bildungseinrichtungen in Österreich, die
 - 1. in ihrem Herkunfts- bzw. Sitzstaat als postsekundär im Sinne des § 51 Abs. 2 Z 1 UG anerkannt sind und
-- 2. mit österreichischen Studien und akademischen Graden vergleichbar sind,
+- 2. mit österreichischen Studien jedenfalls in Bezug auf akademische Grade, ECTS-Anrechnungspunkte, Studiendauer und Qualifikationsniveau vergleichbar sind,
 sind vor Aufnahme des Studienbetriebs einem Meldeverfahren zu unterziehen.
 (2) Das Anbieten von Studien, welche mit österreichischen Studien nicht vergleichbar sind, ist unzulässig. Bildungseinrichtungen, die in ihrem jeweiligen Herkunfts- bzw. Sitzstaat nicht als postsekundär im Sinne des § 51 Abs. 2 Z 1 UG anerkannt sind, dürfen Studien in Österreich nicht anbieten.
-(3) Meldestelle ist die Agentur für Qualitätssicherung und Akkreditierung Austria. Auf das Verfahren sind das AVG und das Zustellgesetz anzuwenden. § 20 Abs. 1, § 25 Abs. 3 erster und zweiter Satz sowie § 25 Abs. 6 gelten sinngemäß.
+(3) Meldestelle ist die Agentur für Qualitätssicherung und Akkreditierung Austria. Auf das Verfahren sind das AVG und das Zustellgesetz anzuwenden. § 20 Abs. 1, § 25 Abs. 3 erster und zweiter Satz, § 25 Abs. 6 und § 26 Abs. 1 Z 5 und 6 gelten sinngemäß.
 (4) Die Entscheidung über die Meldung ist auf längstens sechs Jahre zu befristen und kann mit Auflagen versehen werden.
 (5) Ist das Meldeverfahren positiv entschieden, dürfen die Bildungseinrichtungen den Studienbetrieb in Österreich aufnehmen und durchführen.
 (6) Die Meldestelle hat ein Verzeichnis der Meldeverfahren zu führen, auf dem neuesten Stand zu halten und zu veröffentlichen. Das Verzeichnis hat jedenfalls Informationen zur Bildungseinrichtung, den Studien und den Ergebnissen des Meldeverfahrens zu umfassen. Die Bundesministerin oder der Bundesminister ist darüber regelmäßig zu informieren.
-(7) Mit der Entscheidung über die Meldung der Studien ist keine Feststellung der Gleichwertigkeit mit österreichischen Studien und entsprechenden österreichischen akademischen Graden verbunden. Die Studien und akademischen Grade gelten als solche des Herkunfts- bzw. Sitzstaates der Bildungseinrichtung. Ausländische Bildungseinrichtungen sind verpflichtet, im Rahmen ihrer Marktkommunikation und ihres Außenauftrittes in Österreich auf diesen Umstand in schriftlicher und optisch hervorgehobener Form hinzuweisen.
+(7) Mit der Entscheidung über die Meldung der Studien ist keine Feststellung der Gleichwertigkeit mit österreichischen Studien und entsprechenden österreichischen akademischen Graden verbunden. Die Studien und akademischen Grade gelten als solche des Herkunfts- bzw. Sitzstaates der Bildungseinrichtung. Ausländische Bildungseinrichtungen und österreichische Kooperationspartner sind verpflichtet, auf deren Webseiten sowie im Rahmen ihrer Marktkommunikation und ihres Außenauftritts in Österreich auf diesen Umstand in schriftlicher und optisch hervorgehobener Form hinzuweisen.
 (8) Für das Erlöschen der Entscheidung über die Meldung ist § 26 Abs. 1 Z 1, 2 und 4 sinngemäß anzuwenden.
 (9) Der Widerruf der Entscheidung über die Meldung hat bei Verweigerung der Informationspflichten und Mitwirkung an statistischen Erhebungen gemäß Abs. 10 oder bei Wegfall der gesetzlichen Voraussetzungen gemäß § 27a Abs. 1 und § 27b Abs. 1 und 2 zu erfolgen.
 (10) Die Bildungseinrichtung hat der Agentur für Qualitätssicherung und Akkreditierung Austria folgende Änderungen und Daten zu melden:
@@ -470,39 +506,42 @@ sind vor Aufnahme des Studienbetriebs einem Meldeverfahren zu unterziehen.
 (12) Studierende an ausländischen Bildungseinrichtungen sind berechtigt, sich zu Informations- und Beratungszwecken an die Ombudsstelle für Studierende zu wenden.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40225353","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+<!-- {"label":"§ 27a","id":"NOR40261621","since":"2024-07-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Meldeverfahren für Bildungseinrichtungen aus EU/EWR**
 § 27a. (1) Bildungseinrichtungen aus Mitgliedstaaten der Europäischen Union (EU) und Staaten des Europäischen Wirtschaftsraums (EWR) haben vor Aufnahme des Studienbetriebs Folgendes vorzulegen:
 - 1. Urkunde über die Anerkennung als postsekundäre Bildungseinrichtung im Sinne des § 51 Abs. 2 Z 1 UG;
 - 2. Urkunden über die Anerkennung des jeweiligen Studiums und der akademischen Grade im Herkunfts- bzw. Sitzstaat;
-- 3. Anführung der in Österreich geplanten Studien samt den Studienplänen, den akademischen Graden sowie österreichischen Kooperationspartnern;
-- 4. Bestätigung der Hochschule, dass das jeweilige Studium, dessen Zugangsbedingungen, Umfang und Anforderungen den entsprechenden Vorgaben im Herkunfts- bzw. Sitzstaat entspricht, insbesondere:
+- 3. Studienpläne der in Österreich geplanten Studien samt Anführung der akademischen Grade, der Durchführungsorte sowie österreichischen Kooperationspartner;
+- 4. Ergebnisse von Verfahren der Qualitätssicherung der in Österreich geplanten Studien, welche im Falle von Kooperationen auch den österreichischen Leistungsteil umfassen, durch eine im EQAR registrierte oder eine andere international anerkannte und unabhängige Qualitätssicherungsagentur;
+- 5. Bestätigung der Hochschule, dass das jeweilige Studium, dessen Zugangsbedingungen, Umfang und Anforderungen den entsprechenden Vorgaben im Herkunfts- bzw. Sitzstaat entspricht, insbesondere:
   - a. Zulassung der Studierenden in Österreich zum Studium nach den Vorgaben im Herkunfts-bzw. Sitzstaat;
   - b. Anerkennung und Anrechnung von formalen, nicht-formalen und informellen Qualifikationen nach den Vorgaben im Herkunfts- bzw. Sitzstaat;
-- 5. Garantie der Bildungseinrichtung, dass im Falle einer Einstellung des Studienbetriebs in Österreich alle Studierenden ihr Studium beenden können.
+- 6. Garantie der Bildungseinrichtung, dass im Falle einer Einstellung des Studienbetriebs in Österreich alle Studierenden ihr Studium beenden können. Die Garantie hat den Nachweis zu umfassen, dass eine entsprechende rechtsverbindliche Information an die Studierenden erfolgt.
 (2) Das Board hat nach Durchführung eines öffentlichen Begutachtungsverfahrens eine Verordnung zu erlassen, in der Festlegungen hinsichtlich der methodischen Verfahrensgrundsätze des Meldeverfahrens zu treffen sind.
-(3) Die Meldestelle hat die vorgelegten Unterlagen zu überprüfen. Sind die Nachweise vollständig, echt und richtig, so ist über das Meldeverfahren positiv zu entscheiden und die Bildungseinrichtung und ihre Studien in das Verzeichnis gemäß § 27 Abs. 6 aufzunehmen.
-(4) Entstehen bei einer Bildungseinrichtung begründete Zweifel an der Bestätigung gemäß Abs. 1 Z 4, hat die Agentur für Qualitätssicherung und Akkreditierung Austria nach Rücksprache mit der Bildungseinrichtung entsprechende Informationen im Herkunfts- bzw. Sitzstaat einzuholen. Kann aufgrund dieser Informationen die Erfüllung der entsprechenden Vorgaben im Herkunfts- bzw. Sitzstaat nicht erbracht werden, ist die Entscheidung über die Meldung zu widerrufen. Die Studienabschlüsse, die ab dem Zeitpunkt des Widerrufs der Entscheidung über die Meldung erfolgen, werden nicht anerkannt.
-(5) Die Ergebnisse des Meldeverfahrens sind von der Bildungseinrichtung spätestens zwei Wochen nach Abschluss des Verfahrens auf deren Webseite zu veröffentlichen.
+(3) Die Meldestelle hat die vorgelegten Unterlagen zu überprüfen. Sind die Nachweise vollständig, echt und richtig, so ist über das Meldeverfahren positiv zu entscheiden und die Bildungseinrichtung und ihre Studien in das Verzeichnis gemäß § 27 Abs. 6 aufzunehmen. Können diese Nachweise nicht vollständig, echt und richtig erbracht werden, kann sich die Bildungseinrichtung einem Meldeverfahren gemäß § 27b unterziehen.
+(4) Die Ergebnisse des Meldeverfahrens sind von der Bildungseinrichtung sowie österreichischen Kooperationspartnern spätestens zwei Wochen nach Abschluss des Verfahrens auf deren Webseite zu veröffentlichen.
 
 ## § 27b
-<!-- {"label":"§ 27b","id":"NOR40225354","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+<!-- {"label":"§ 27b","id":"NOR40261622","since":"2024-07-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Meldeverfahren für Bildungseinrichtungen aus Drittstaaten**
 § 27b. (1) Bildungseinrichtungen aus Drittstaaten haben sich vor Aufnahme des Studienbetriebs einer externen Evaluierung zu unterziehen und Folgendes vorzulegen:
 - 1. Urkunde über die Anerkennung als postsekundäre Bildungseinrichtung im Sinne des § 51 Abs. 2 Z 1 UG;
 - 2. Urkunden über Anerkennung des jeweiligen Studiums und der akademischen Grade im Herkunfts- bzw. Sitzstaat;
-- 3. Anführung der in Österreich geplanten Studien samt den Studienplänen, den akademischen Graden sowie österreichischen Kooperationspartnern;
-- 4. Garantie der Bildungseinrichtung, dass im Falle einer Einstellung des Studienbetriebs in Österreich alle Studierenden ihr Studium beenden können.
-(2) Die externe Evaluierung erfolgt gemäß internationalen Standards durch die Agentur für Qualitätssicherung und Akkreditierung Austria. Die Prüfbereiche der Evaluierung der Bildungseinrichtung umfassen jedenfalls:
+- 3. Studienpläne der in Österreich geplanten Studien samt Anführung der akademischen Grade, Durchführungsorte sowie österreichischen Kooperationspartner;
+- 4. Garantie der Bildungseinrichtung, dass im Falle einer Einstellung des Studienbetriebs in Österreich alle Studierenden ihr Studium beenden können. Die Garantie hat den Nachweis zu umfassen, dass eine entsprechende rechtsverbindliche Information an die Studierenden erfolgt.
+(2) Die externe Evaluierung erfolgt gemäß internationalen Standards durch die Agentur für Qualitätssicherung und Akkreditierung Austria. Die Prüfbereiche der Evaluierung der in Österreich geplanten Studien umfassen jedenfalls:
 - 1. Qualitätssicherung Studiengang bzw. Institution (Einbindung in das Qualitätsmanagementsystem der Bildungseinrichtung);
 - 2. Sicherung der Leistungsfähigkeit (Finanzierung, Infrastruktur, Personal);
-- 3. Studienorganisation und Information für Studierende (Zulassung zum Studium, Anrechnung und Anerkennung von formalen, nicht-formalen und informellen Qualifikationen, Studienrecht, Qualifikationsniveau des Studiengangs).
+- 3. Studienorganisation und Information für Studierende (Zulassung zum Studium, Anrechnung und Anerkennung von formalen, nicht-formalen und informellen Qualifikationen, Studienrecht);
+- 4. Qualifikationsniveau des Studiengangs;
+- 5. Kooperationen mit österreichischen Bildungseinrichtungen bei der Durchführung des jeweiligen Studiums in Österreich.
 Bei der Durchführung der Evaluierung sind vorhandene Ergebnisse von Verfahren der externen Qualitätssicherung zu berücksichtigen, sofern diese durch eine im EQAR registrierte oder eine andere international anerkannte und unabhängige Qualitätssicherungsagentur durchgeführt wurden und das Verfahren der externen Qualitätssicherung Informationen zum Nachweis der Erfüllung der Prüfbereiche liefert.
 (3) Das Board hat nach Durchführung eines öffentlichen Begutachtungsverfahrens eine Verordnung zu erlassen, in der Festlegungen hinsichtlich der Prüfbereiche und methodischen Verfahrensgrundsätze des Meldeverfahrens zu treffen sind.
 (4) Die Meldestelle hat die vorgelegten Unterlagen zu überprüfen. Sind die Nachweise vollständig, echt und richtig und wird das Evaluierungsverfahren positiv entschieden, sind die Bildungseinrichtung und ihre Studien in das Verzeichnis gemäß § 27 Abs. 6 aufzunehmen.
-(5) Die Ergebnisse des Meldeverfahrens sind von der Bildungseinrichtung spätestens zwei Wochen nach Abschluss des Verfahrens auf deren Webseite zu veröffentlichen.
+(5) Die Ergebnisse des Meldeverfahrens sind von der Bildungseinrichtung sowie österreichischen Kooperationspartnern spätestens zwei Wochen nach Abschluss des Verfahrens auf deren Webseite zu veröffentlichen.
+(6) Sind an den in Österreich geplanten ausländischen Studien Bildungseinrichtungen aus EU, EWR und Drittstaaten beteiligt (gemeinsames Studienprogramm), kommt das Meldeverfahren gemäß Abs. 1 und 2 zur Anwendung.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40225361","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
@@ -620,11 +659,11 @@ Soweit erforderlich, ist auch die Verarbeitung besonderer Kategorien personenbez
 (Anm.: Datenschutz-Folgenabschätzung zur Ombudsstelle siehe Anlage 2)
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40163009","since":"2014-07-10","amended_by":"BGBl. I Nr. 45/2014"} -->
+<!-- {"label":"§ 32","id":"NOR40261623","since":"2024-07-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **9. Abschnitt**
 **Strafbestimmung**
-§ 32. Wer vorsätzlich oder grob fahrlässig einen Studiengang oder eine Bildungseinrichtung, die nach den Bestimmungen dieses Bundesgesetzes zu akkreditieren ist oder in das Verzeichnis gemäß § 27 Abs. 6 aufgenommen sein muss, ohne Vorliegen einer entsprechenden Akkreditierung oder Aufnahme in das entsprechende Verzeichnis betreibt oder dem Hochschulwesen eigentümliche Bezeichnungen oder akademische Grade, ohne nach den Bestimmungen dieses Bundesgesetzes dazu berechtigt zu sein, verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung, die von der örtlich zuständigen Bezirksverwaltungsbehörde mit einer Geldstrafe von bis zu 25.000 Euro zu bestrafen ist.
+§ 32. Wer vorsätzlich oder grob fahrlässig einen Studiengang oder eine Bildungseinrichtung, die nach den Bestimmungen dieses Bundesgesetzes zu akkreditieren ist oder in das Verzeichnis gemäß § 27 Abs. 6 aufgenommen sein muss, ohne Vorliegen einer entsprechenden Akkreditierung oder Aufnahme in das entsprechende Verzeichnis betreibt, begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung, die von der örtlich zuständigen Bezirksverwaltungsbehörde mit einer Geldstrafe von bis zu 25.000 Euro zu bestrafen ist.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40201950","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
@@ -658,7 +697,7 @@ Soweit erforderlich, ist auch die Verarbeitung besonderer Kategorien personenbez
 § 35a. Soweit keine personenbezogenen Daten gemäß Art. 9 Abs. 1 DSGVO verarbeitet werden, erfüllen die aufgrund von § 30 vorgenommenen Datenverarbeitungen die Voraussetzungen des Art. 35 Abs. 10 DSGVO für einen Entfall der Datenschutz-Folgenabschätzung, sodass insbesondere weder die Agentur für Qualitätssicherung und Akkreditierung Austria noch die zuständigen Bundesministerinnen oder Bundesminister noch die Ombudsstelle für Studierende eine Datenschutz-Folgenabschätzung durchführen müssen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40237362","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 36","id":"NOR40261624","since":"2024-07-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Übergangsbestimmungen**
 § 36. (1) Die erstmalige Nominierung der Mitglieder der Generalversammlung nach § 11 hat bis 1. Oktober 2011 zu erfolgen. Bei Säumigkeit geht die Zuständigkeit zur Nominierung auf die zuständige Bundesministerin oder den zuständigen Bundesminister über.
@@ -674,6 +713,10 @@ Soweit erforderlich, ist auch die Verarbeitung besonderer Kategorien personenbez
 (11) Die erstmalige Nominierung der Mitglieder der Generalversammlung nach § 11 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2020 hat bis 30. November 2020 zu erfolgen. Bei Säumigkeit geht die Zuständigkeit zur Nominierung auf die zuständige Bundesministerin oder den zuständigen Bundesminister über.
 (12) Die Pädagogischen Hochschulen haben das erste Audit gemäß § 22 zwischen 1. Jänner 2023 und 31. Dezember 2025 durchzuführen und zu beenden. Dieses Audit hat nach einheitlichen Standards zu erfolgen, die für die einzelnen Pädagogischen Hochschulen im Ziel- und Leistungsplan gemäß § 30 HG festgelegt werden.
 (13) § 24 Abs. 5 ist anzuwenden, bis alle Studierenden ihr Studium gemäß § 14 Abs. 9 PrivHG beendet haben.
+(14) § 22, § 23, § 24, § 27a und § 27b in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2024 kommen für zum Zeitpunkt des Inkrafttretens des genannten Bundesgesetzes anhängige Verfahren nicht zur Anwendung. Die Änderungen in § 25 des Bundesgesetzes BGBl. Nr. 50/2024 sind für diese Verfahren anzuwenden.
+(15) Die Agentur für Qualitätssicherung und Akkreditierung Austria hat für alle zeitlich befristet akkreditierten hochschulischen Bildungseinrichtungen und Studien bis zum 31. Dezember 2024 einen an die Änderung in § 25 Abs. 6 Z 8 des Bundesgesetzes BGBl. I Nr. 50/2024 angepassten Bescheid unter Berücksichtigung des Zeitpunkts der Zustellung des zuletzt erlassenen Bescheids über die institutionelle Akkreditierung oder Programmakkreditierung zu erlassen.
+(16) § 24 Abs. 13 ist für zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 50/2024 akkreditierte Studien, die noch nicht im Rahmen der institutionellen Akkreditierung verlängert wurden, anzuwenden.
+(17) Bis 30. September 2026 kann die Anlage in der Fassung vor dem Bundesgesetz BGBl. I 50/2024 weiterhin angewendet werden.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40261625","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
@@ -702,30 +745,29 @@ Soweit erforderlich, ist auch die Verarbeitung besonderer Kategorien personenbez
 - 3. im Übrigen die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40196403","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"Anl. 1","id":"NOR40261626","since":"2024-07-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Anlage**
 **zu § 30a Abs. 1 Z 4**
 | Rahmenvorgaben für die Begutachtung der Curricula durch den Qualitätssicherungsrat für Pädagoginnen- und Pädagogenbildung |
-| Der Qualitätssicherungsrat für Pädagoginnen- und Pädagogenbildung orientiert sich in der Erstellung seiner Stellungnahmen im Rahmen der Curricula-Begutachtungsverfahren zu den Curricula der Lehramtsstudien an folgenden Rahmenvorgaben zur Studienarchitektur: Die Curricula von Bachelor- und Masterstudien für das Lehramt haben kompetenzorientiert gestaltet zu sein. Sie haben die Entwicklung professionsorientierter Kompetenzen wie allgemeiner und spezieller pädagogischer Kompetenzen, fachlicher und didaktischer, inklusiver, interkultureller, interreligiöser und sozialer Kompetenzen, Diversitäts- und Genderkompetenzen und Professionsverständnis zu berücksichtigen sowie ein umfassendes Verständnis für die Bildungsaufgabe zu fördern. |
+| Der Qualitätssicherungsrat für Pädagoginnen- und Pädagogenbildung orientiert sich in der Erstellung seiner Stellungnahmen im Rahmen der Curricula-Begutachtungsverfahren zu den Curricula der Lehramtsstudien an folgenden Rahmenvorgaben zur Studienarchitektur: Die Curricula von Bachelor- und Masterstudien haben Themenfelder zum Aufwachsen in einer globalisierten, digitalisierten, inklusiven, vielsprachigen und heterogenen Gesellschaft als integrale Anforderung an eine Pädagoginnen- und Pädagogenbildung aufzunehmen. Sie haben kompetenzorientiert gestaltet zu sein und sich auf ein Kompetenzmodell zu beziehen. Die Entwicklung professionsorientierter Kompetenzen wie allgemeiner und spezieller pädagogischer Kompetenzen, fachlicher und didaktischer Kompetenzen (insbesondere auch Inklusive Pädagogik und EDidaktik), sozialer Kompetenzen, Diversitätskompetenz (inklusiver, interkultureller, interreligiöser, sprachensensibler) Kompetenzen für Deutsch als Zweitsprache und Genderkompetenz (insbesondere zur Gleichstellung der Geschlechter) und ein begründetes und differenzsensibles Professionsverständnis mit einem reflexiven Habitus sind zu integrieren und die Kenntnis des Schul- und Dienstrechts sicher zu stellen. Darüber hinaus haben die Curricula jedenfalls im Master einen Schwerpunkt auf die Entwicklung eines Professionsverständnisses und eines Berufsethos zu legen, bei welchem ein umfassendes Verständnis für den Bildungsauftrag sowie ein gemeinschaftssichernder und demokratiefördernder Umgang mit Ausgrenzungen und Diskriminierungen wie Rassismen, Sexismen. Antiziganismus und Antisemitismen ausdifferenziert wird. |
 | Rahmenvorgaben für Lehramtsstudien: |
-| 1. Für Bachelor- und Masterstudien für das Lehramt Primarstufe |
-| 1.1. Bachelorstudium im Umfang von 240 ECTS-Anrechnungspunkten; davon: a) 40 bis 50 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen; b) 120 bis 130 ECTS-Anrechnungspunkte für Elementar- und Primarstufenpädagogik und didaktik mit Schwerpunkt im jeweiligen Altersbereich (Elementar- oder Primarstufe), wobei der Anteil der Fachdidaktik im Gesamtstudium zumindest 20 % zu umfassen hat; c) 60 bis 80 ECTS-Anrechnungspunkte für den Schwerpunkt: im Rahmen der Inklusiven Pädagogik Sonder- und Heilpädagogik, Interkulturelle Pädagogik, Mehrsprachigkeit, gendersensible Pädagogik etc.; Inklusive Pädagogik ist jedenfalls als Schwerpunkt vorzusehen; für Altersbereiche: Elementarpädagogik; für Sozialpädagogik; fachspezifische Schwerpunkte. Im Curriculum ist im Qualifikationsprofil darzulegen, für welche Einsatzmöglichkeiten sich Absolventinnen und Absolventen des jeweiligen Schwerpunkts qualifizieren. d) pädagogisch-praktische Studien sind zu integrieren, wobei Praktika im Rahmen der pädagogisch-praktischen Studien zumindest im Umfang von 10 ECTS-Anrechnungspunkten vorgesehen werden müssen. |
-| 1.2. Masterstudium im Umfang von mindestens 60 ECTS-Anrechnungspunkten: a) Bezug zur pädagogischen Tätigkeit und zur Wissenschaft; b) der Anteil für allgemeine bildungswissenschaftliche Grundlagen muss so groß sein, dass zusammen mit dem Anteil im Bachelorstudium mindestens 60 ECTS- Anrechnungspunkte im Gesamtstudium enthalten sind; c) pädagogisch praktische Studien sind zu integrieren. Der Anteil an pädagogisch-praktischen Studien muss so groß sein, dass zusammen mit dem Anteil im Bachelorstudium mindestens 40 ECTS-Anrechnungspunkte im Gesamtstudium enthalten sind; d) falls nach Absolvierung eines Bachelorstudiums für die Primarstufe die Elementar- und die Primarstufe abgedeckt werden sollen, erhöht sich der Aufwand des Masterstudiums auf mindestens 90 ECTS-Anrechnungspunkte. Für Absolventinnen und Absolventen eines Lehramtsstudiums Sekundarstufe (Allgemeinbildung) kann ein Masterstudium für das Lehramt Primarstufe in Form eines weiteren Masterstudiums im Umfang von mindestens 90 ECTS- Anrechnungspunkten angeboten werden. |
+| 1. Für Bachelor-, Master- und Erweiterungsstudien für das Lehramt Primarstufe |
+| 1.1. Bachelorstudium im Umfang von 180 ECTS-Anrechnungspunkten, davon: a) 25 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen, davon jeweils 3 bis 6 ECTS-Anrechnungspunkte für Deutsch als Zweitsprache und sprachliche Bildung sowie Inklusive Pädagogik, wobei eine Verschiebung in lit. b vorgesehen werden kann; b) 100 ECTS-Anrechnungspunkte für Elementar- und Primarstufenpädagogik und didaktik; c) 30 ECTS-Anrechnungspunkte für aa) Schwerpunkt: zB Medienpädagogik, Berufsorientierung, Mehrsprachigkeit und Diversität, MINT (Mathematik, Informatik, Naturwissenschaften und Technik); für Altersbereiche: Elementarpädagogik; für Sozialpädagogik; fachspezifische Schwerpunkte oder bb) Schwerpunkt (erweiterte Lehrbefähigung Inklusive Pädagogik, Minderheitensprachen, Deutsch als Zweitsprache und sprachliche Bildung, Religionspädagogik) oder cc) Wahl- und Vertiefungsfächer, welche in Module von jeweils 10 ECTSAnrechnungspunkte zu gliedern sind; Im Curriculum ist im Qualifikationsprofil darzulegen, für welche Einsatzmöglichkeiten sich Absolventinnen und Absolventen des jeweiligen Schwerpunkts qualifizieren. d) 25 ECTS-Anrechnungspunkte für pädagogisch-praktische Studien, wobei für begleitete Praxis zumindest 15 ECTSAnrechnungspunkte vorgesehen werden müssen. |
+| 1.2. Masterstudium im Umfang von 120 ECTS-Anrechnungspunkten, davon: a) 20 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen, davon jeweils 3 bis 6 ECTS-Anrechnungspunkte für Deutsch als Zweitsprache und sprachliche Bildung sowie Inklusive Pädagogik, wobei eine Verschiebung in lit. b vorgesehen werden kann; b) 20 ECTS-Anrechnungspunkte für Elementar- und Primarstufenpädagogik und –didaktik, c) 30 ECTS-Anrechnungspunkte für Schwerpunkt/Schwerpunkt (erweiterte Lehrbefähigung) /Wahl- und Vertiefungsfächer gemäß lit. 1.1. lit. c; d) 20 ECTS-Anrechnungspunkte für pädagogisch-praktische Studien, wobei für begleitete Praxis zumindest 10 ECTSAnrechnungspunkte vorgesehen werden müssen; e) 30 ECTS-Anrechnungspunkte für die Masterarbeit einschließlich der Masterprüfung und allfälliger Begleitlehrveranstaltungen. Einführende Lehrveranstaltungen gemäß § 3 Abs. 12 des Landesvertragslehrpersonengesetzes 1966 – LVG, BGBl. Nr. 172/1966, und begleitete berufliche Tätigkeiten, die im Rahmen der Induktionsphase (§ 5 LVG) absolviert werden, sind im Ausmaß von bis zu 20 ECTS-Anrechnungspunkten anzuerkennen. Darüber hinaus können, sofern das Masterstudium als professionsbegleitendes Lehramtsstudium angeboten wird, berufliche Tätigkeiten auf Anteile des Masterstudiums gemäß lit. d angerechnet werden. |
+| 1.3. Masterstudien für Absolventinnen und Absolventen eines Lehramtsstudiums Sekundarstufe (Allgemeinbildung): Für Absolventinnen und Absolventen eines Lehramtsstudiums Sekundarstufe (Allgemeinbildung) kann ein Masterstudium für das Lehramt Primarstufe in Form eines weiteren Masterstudiums im Umfang von 60 ECTS- Anrechnungspunkten angeboten werden. |
 | 2. Für Bachelor- und Masterstudien für das Lehramt Sekundarstufe (Allgemeinbildung) |
-| 2.1. Bachelorstudium im Umfang von 240 ECTS-Anrechnungspunkten, davon: a) 40 bis 50 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen; b) pro Unterrichtsfach 95 bis 100 ECTS-Anrechnungspunkte für fachbezogene Fachdidaktik und Fachwissenschaften bzw. 190 bis 200 ECTS-Anrechnungspunkte für mehr als zwei einander inhaltlich überschneidende Fächer (kohärentes Fächerbündel); c) oder statt 2. Unterrichtsfach Spezialisierung im Umfang von 95 bis 100 ECTS-Anrechnungspunkten (im Rahmen der Inklusiven Pädagogik: Sonder- und Heilpädagogik, Interkulturelle Pädagogik, Mehrsprachigkeit, gendersensible Pädagogik etc., Medienpädagogik, Berufsorientierung etc.; für Altersbereiche: Primarstufenpädagogik). Inklusive Pädagogik ist jedenfalls als Spezialisierung vorzusehen; d) von den für die fachbezogene Fachdidaktik und Fachwissenschaft vorgesehenen ECTS-Anrechnungspunkten hat der Anteil der Fachdidaktik pro Unterrichtsfach oder Spezialisierung oder kohärentem Fächerbündel im Gesamtstudium zumindest 20 % zu umfassen; e) pädagogisch-praktische Studien sind zu integrieren, wobei Praktika im Rahmen der pädagogisch-praktischen Studien zumindest im Umfang von 10 ECTS-Anrechnungspunkten vorgesehen werden müssen. |
-| 2.2. Masterstudium im Umfang von mindestens 90 ECTS-Anrechnungspunkten: a) Bezug zur pädagogischen Tätigkeit und zur Wissenschaft; b) der Anteil für allgemeine bildungswissenschaftliche Grundlagen muss so groß sein, dass zusammen mit dem Anteil im Bachelorstudium mindestens 60 ECTS-Anrechnungspunkte im Gesamtstudium enthalten sind; c) im Gesamtstudium müssen mindestens 115 ECTS-Anrechnungspunkte fachbezogene Teile pro Unterrichtsfach oder Spezialisierung bzw. mindestens 230 ECTS-Anrechnungspunkte für mehr als zwei einander inhaltlich überschneidende Fächer (kohärentes Fächerbündel) enthalten sein. d.) von den für die fachbezogene Fachdidaktik und Fachwissenschaft vorgesehenen ECTS-Anrechnungspunkten hat der Anteil der Fachdidaktik pro Unterrichtsfach oder Spezialisierung oder kohärentem Fächerbündel im Gesamtstudium zumindest 20 % zu umfassen; e.) pädagogisch-praktische Studien sind zu integrieren. Der Anteil an pädagogisch-praktischen Studien muss so groß sein, dass zusammen mit dem Anteil im Bachelorstudium mindestens 40 ECTS-Anrechnungspunkte im Gesamtstudium enthalten sind. Für Absolventinnen und Absolventen eines Lehramtsstudiums Primarstufe mit Schwerpunkt in einem fachlichen Bildungsbereich kann ein Masterstudium für das Lehramt Sekundarstufe (Allgemeinbildung) in Form eines weiteren Masterstudiums im Umfang von mindestens 90 ECTS-Anrechnungspunkten angeboten werden. |
-| 3. Für Masterstudien für das Lehramt Sekundarstufe (Allgemeinbildung) in nur einem Unterrichtsfach: |
-| 3.1. Zulassungsvoraussetzungen: a) Absolvierung eines fachlich in Frage kommenden Studiums an einer anerkannten postsekundären Bildungseinrichtung im Ausmaß von mindestens 180 ECTS-Anrechnungspunkten und b) Nachweis einer facheinschlägigen Berufspraxis im Umfang von mindestens 3.000 Stunden. |
-| 3.2. Masterstudium im Umfang von 120 ECTS-Anrechnungspunkten, davon: a) Bezug zur pädagogischen Tätigkeit und zur Wissenschaft; b) mindestens 45 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen; c) mindestens 23 ECTS-Anrechnungspunkte für Fachdidaktik; d) pädagogisch-praktische Studien im Ausmaß von 30 ECTS- Anrechnungspunkten sind zu integrieren, wobei Praktika im Rahmen der pädagogisch-praktischen Studien zumindest im Umfang von 10 ECTS-Anrechnungspunkten vorgesehen werden müssen. |
-| 4. Für Bachelor- und Masterstudien für das Lehramt Sekundarstufe (Berufsbildung): |
-| 4.1. Zulassungsvoraussetzungen: a) eine facheinschlägige Berufsabschlussprüfung oder gleichzuhaltende Eignung (zB Meisterprüfung, Konzessionsprüfung, Abschluss einer facheinschlägigen BHS); b) eine mindestens dreijährige facheinschlägige Berufspraxis; Ausnahmen sind durch Verordnung der Bundesministerin oder des Bundesministers für Bildung zu regeln. |
-| 4.2. Bachelorstudium im Umfang von 240 ECTS-Anrechnungspunkten, davon: a) 60 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen; davon können maximal 30 ECTS-Anrechnungspunkten für eine Berufspraxis mit pädagogischen Anteilen angerechnet werden; b) 120 ECTS-Anrechnungspunkte für berufsfachliche Grundlagen; davon können maximal 120 ECTS-Anrechnungspunkte für eine mindestens dreijährige facheinschlägige Berufspraxis angerechnet werden; falls keine mindestens dreijährige facheinschlägige Berufspraxis vorliegt, können maximal 60 ECTS-Anrechnungspunkte angerechnet werden; c) 60 ECTS-Anrechnungspunkte für Fachdidaktik; davon können maximal 30 ECTS-Anrechnungspunkte für eine Berufspraxis mit pädagogischen Anteilen angerechnet werden; d) pädagogisch-praktische Studien sind zu integrieren. |
-| 4.3. Masterstudium im Umfang von mindestens 60 ECTS-Anrechnungspunkten: a) Bezug zur pädagogischen Tätigkeit und zur Wissenschaft; b) pädagogische Spezialisierungen (z B Inklusive Pädagogik, Sonder- und Heilpädagogik, Sozialpädagogik; Berufsorientierung, Mehrsprachigkeit, Medienpädagogik usw.). |
-| 5. Für facheinschlägige Studien ergänzende Studien zur Erlangung eines Lehramtes im Bereich der Sekundarstufe (Berufsbildung): |
-| 5.1. Zulassungsvoraussetzungen: a) Absolvierung eines facheinschlägigen Studiums an einer anerkannten postsekundären Bildungseinrichtung im Ausmaß von mindestens 240-300 ECTS-Anrechnungspunkten; b) eine mindestens dreijährige facheinschlägige Berufspraxis; Ausnahmen sind durch Verordnung der Bundesministerin oder des Bundesministers für Bildung zu regeln. |
-| 5.2. Bachelorstudium im Umfang von 240 ECTS-Anrechnungspunkten, davon: a) 180 ECTS-Anrechnungspunkte, die aus dem facheinschlägigen Studium angerechnet werden; b) 60 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen und Fachdidaktik; c) pädagogisch-praktische Studien sind zu integrieren. |
-| 5.3. Masterstudium im Umfang von mindestens 60 ECTS-Anrechnungspunkten: a) Bezug zur pädagogischen Tätigkeit und zur Wissenschaft; b) pädagogische Spezialisierungen (z B Inklusive Pädagogik, Sonder- und Heilpädagogik, Sozialpädagogik; Berufsorientierung, Mehrsprachigkeit, Medienpädagogik usw.).“ |
+| 2.1. Bachelorstudium im Umfang von 180 ECTS-Anrechnungspunkten, davon: a) mindestens 15 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen, davon jeweils 3 bis 6 ECTS-Anrechnungspunkte für Deutsch als Zweitsprache und sprachliche Bildung sowie Inklusive Pädagogik, wobei eine Verschiebung in lit. b vorgesehen werden kann; b) mindestens 60 ECTS-Anrechnungspunkte pro Unterrichtsfach für Fachwissenschaften, davon mindestens 10 ECTSAnrechnungspunkte pro Unterrichtsfach für fachbezogene Fachdidaktik; c) mindestens 60 ECTS-Anrechnungspunkte für die Spezialisierung statt dem zweiten Unterrichtsfach (zB im Rahmen der Inklusiven Pädagogik, Medienpädagogik, Deutsch als Zweitsprache und sprachliche Bildung, Berufsorientierung; für Altersbereiche: Primarstufenpädagogik); Inklusive Pädagogik und Deutsch als Zweitsprache ist jedenfalls als Spezialisierung vorzusehen; d) mindestens 20 ECTS-Anrechnungspunkte für pädagogisch-praktische Studien, wobei für begleitete Praxis zumindest 10 ECTS-Anrechnungspunkte vorgesehen werden müssen. |
+| 2.2. Bachelorstudium im Umfang von 210 ECTS-Anrechnungspunkten (Fächerbündel (Allgemeinbildung)), davon: a) mindestens 15 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen, davon jeweils 3 bis 6 ECTS-Anrechnungspunkte für Deutsch als Zweitsprache und sprachliche Bildung sowie Inklusive Pädagogik, wobei eine Verschiebung in lit. b vorgesehen werden kann; b) mindestens 150 ECTS-Anrechnungspunkte für das Fächerbündel (Allgemeinbildung)statt zwei Unterrichtsfächern oder einem Unterrichtsfach und einer Spezialisierung, davon 20 ECTS-Anrechnungspunkte für fachbezogene Fachdidaktik; c) mindestens 20 ECTS-Anrechnungspunkte für pädagogisch-praktische Studien, wobei für begleitete Praxis zumindest 10 ECTS-Anrechnungspunkte vorgesehen werden müssen. |
+| 2.3. Masterstudium im Umfang von 120 ECTS-Anrechnungspunkten, davon: a) Im Gesamtstudium muss der Anteil für allgemeine bildungswissenschaftliche Grundlagen zusammen mit dem Anteil im Bachelorstudium 30 ECTS-Anrechnungspunkte betragen; davon sind sowohl im Bachelorstudium als auch im Masterstudium jeweils 3 bis 6 ECTS-Anrechnungspunkte für Deutsch als Zweitsprache und sprachliche Bildung sowie für Inklusive Pädagogik vorzusehen, wobei im Masterstudium eine Verschiebung in lit. b oder d möglich ist; b) im Gesamtstudium müssen die fachbezogenen Anteile pro Unterrichtsfach zusammen mit dem Anteil im Bachelorstudium 100 bis 110 ECTS-Anrechnungspunkte betragen, davon 15 ECTSAnrechnungspunkte pro Unterrichtsfach für fachbezogene Fachdidaktik oder c) im Gesamtstudium muss der Anteil für die Spezialisierung statt dem zweiten Unterrichtsfach entsprechend Punkt 2.1.c zusammen mit dem Anteil im Bachelorstudium 100 bis 110 ECTS-Anrechnungspunkte betragen oder d) im Gesamtstudium muss der Anteil für das Fächerbündel (Allgemeinbildung) statt zwei Unterrichtsfächern oder einem Unterrichtsfach und einer Spezialisierung, zusammen mit dem Anteil im Bachelorstudium 230 bis 240 ECTS-Anrechnungspunkte betragen, davon 40 ECTS-Anrechnungspunkte für fachbezogene Fachdidaktik; e) im Gesamtstudium muss der Anteil für pädagogisch-praktische Studien zusammen mit dem Anteil im Bachelorstudium 30 bis 40 ECTS-Anrechnungspunkte betragen, davon 14 bis 18 ECTS-Anrechnungspunkte für Begleitlehrveranstaltungen; f) 30 ECTS-Anrechnungspunkte für die Masterarbeit einschließlich der Masterprüfung und allfälliger Begleitlehrveranstaltungen. Einführende Lehrveranstaltungen gemäß § 38 Abs. 12 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86/1948 – VBG, und begleitete berufliche Tätigkeiten im Rahmen der Induktionsphase (§ 39 des VBG) sind im Ausmaß von bis zu 20 ECTS-Anrechnungspunkten anzuerkennen. Darüber hinaus können, sofern das Masterstudium als professionsbegleitendes Lehramtsstudium angeboten wird, berufliche Tätigkeiten auf Anteile des Masterstudiums gemäß lit. e angerechnet werden. |
+| 2.4. Masterstudien für Absolventinnen und Absolventen des Lehramtsstudiums Primarstufe: Für Absolventinnen und Absolventen eines Lehramtsstudiums Primarstufe mit Schwerpunkt in einem fachlichen Bildungsbereich kann ein Masterstudium für das Lehramt Sekundarstufe (Allgemeinbildung) in Form eines weiteren Masterstudiums im Umfang von mindestens 90 ECTS-Anrechnungspunkten angeboten werden. |
+| 3. Für Bachelor- und Masterstudien für das Lehramt Sekundarstufe (Berufsbildung) |
+| 3.1. Bachelorstudium im Umfang von 180 ECTS-Anrechnungspunkten für die Fachbereiche der dualen Berufsausbildung sowie Technik und Gewerbe, für den Fachbereich Erziehung, Bildungs- und Entwicklungsbegleitung sowie für den Fachbereich Soziales, davon: a) 25 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen, davon jeweils 3 bis 6 ECTS-Anrechnungspunkte für Deutsch als Zweitsprache und sprachliche Bildung sowie Inklusive Pädagogik, wobei eine Verschiebung in lit. b vorgesehen werden kann; b) 130 ECTS-Anrechnungspunkte für berufsfachliche Grundlagen, davon 30 ECTSAnrechnungspunkte für Fachdidaktik; es kann eine mindestens dreijährige facheinschlägige Berufspraxis pauschal auf höchstens 90 ECTS-Anrechnungspunkte für berufsfachliche Grundlagen anerkannt werden; falls die Berufspraxis weniger als drei Jahre beträgt, können höchstens 60 ECTS-Anrechnungspunkte anerkannt werden; c) 25 ECTS-Anrechnungspunkte für pädagogisch-praktische Studien. |
+| 3.2. Bachelorstudium im Umfang von 180 ECTS-Anrechnungspunkten für den Fachbereich Ernährung, für den Fachbereich Information und Kommunikation (Angewandte Digitalisierung), für den Fachbereich Mode und Design, für den Fachbereich land- und forstwirtschaftliche Berufsbildung sowie für den Fachbereich Agrar und Ernährung sowie für den Fachbereich Naturwissenschaften (Umwelt), davon: a) 25 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen, davon jeweils 3 bis 6 ECTS-Anrechnungspunkte für Deutsch als Zweitsprache und sprachliche Bildung sowie Inklusive Pädagogik, wobei eine Verschiebung in lit. b vorgesehen werden kann; b) 135 ECTS-Anrechnungspunkte für berufsfachliche Grundlagen, davon 35 ECTSAnrechnungspunkte für Fachdidaktik; c) 20 ECTS-Anrechnungspunkte für pädagogisch-praktische Studien, wobei für begleitete Praxis zumindest 10 ECTS-Anrechnungspunkte vorgesehen werden müssen. |
+| 3.3. Masterstudium im Umfang von 120 ECTS-Anrechnungspunkten, davon: a) 20 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen, davon jeweils 3 bis 6 ECTS-Anrechnungspunkte für Deutsch als Zweitsprache und sprachliche Bildung sowie Inklusive Pädagogik, wobei eine Verschiebung in lit. b vorgesehen werden kann; b) 40 ECTS-Anrechnungspunkte für (berufs)fachliche Vertiefung, davon 10 ECTSAnrechnungspunkte für Fachdidaktik, oder pädagogische Schwerpunkte (zB Inklusive Pädagogik, Mehrsprachigkeit und Diversität, Medienpädagogik); c) 30 ECTS-Anrechnungspunkte für pädagogisch-praktische Studien; d) 30 ECTS-Anrechnungspunkte für die Masterarbeit einschließlich der Masterprüfung und allfälliger Begleitlehrveranstaltungen. Einführende Lehrveranstaltungen gemäß § 3 Abs. 12 LVG bzw. § 38 Abs. 12 VBG sowie begleitete berufliche Tätigkeiten im Rahmen der Induktionsphase (§ 5 LVG bzw. § 39 VBG bzw. § 5 des Land- und forstwirtschaftlichen Landesvertragslehrpersonengesetzes – LLVG, BGBl. Nr. 244/1969) sind im Ausmaß von bis zu 20 ECTS-Anrechnungspunkten anzuerkennen. Darüber hinaus können, sofern das Masterstudium als professionsbegleitendes Lehramtsstudium angeboten wird, berufliche Tätigkeiten auf Anteile des Masterstudiums gemäß lit. c angerechnet werden. |
+| 4. Für facheinschlägige Studien ergänzende Studien zur Erlangung eines Lehramtes im Bereich der Sekundarstufe (Berufsbildung) |
+| 4.1. Bachelorstudium im Umfang von 180 ECTS-Anrechnungspunkten, davon: a) 20 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen und Fachdidaktik, davon jeweils 3 bis 6 ECTS-Anrechnungspunkte für Deutsch als Zweitsprache und sprachliche Bildung sowie Inklusive Pädagogik, wobei eine Verschiebung in lit. b vorgesehen werden kann; b) 140 ECTS-Anrechnungspunkte berufsfachliche Grundlagen, davon 20 ECTSAnrechnungspunkte für Fachdidaktik; es werden pauschal 120 ECTSAnrechnungspunkte für berufsfachliche Grundlagen anerkannt; c) 20 ECTS-Anrechnungspunkte für pädagogisch-praktische Studien. |
+| 4.2. Masterstudium im Umfang von 120 ECTS-Anrechnungspunkten, davon: a) 20 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen, davon jeweils 3 bis 6 ECTS-Anrechnungspunkte für Deutsch als Zweitsprache und sprachliche Bildung sowie Inklusive Pädagogik, wobei eine Verschiebung in lit. b vorgesehen werden kann; b) 40 ECTS-Anrechnungspunkte für (berufs)fachliche Vertiefung, davon 10 ECTSAnrechnungspunkte für Fachdidaktik, oder pädagogische Schwerpunkte (zB Inklusive Pädagogik, Mehrsprachigkeit und Diversität, Medienpädagogik); c) 30 ECTS-Anrechnungspunkte für pädagogisch-praktische Studien; d) 30 ECTS-Anrechnungspunkte für die Masterarbeit einschließlich der Masterprüfung und allfälliger Begleitlehrveranstaltungen. Einführende Lehrveranstaltungen gemäß § 3 Abs. 12 LVG bzw. § 38 Abs. 12 VBG und begleitete berufliche Tätigkeiten, die im Rahmen der Induktionsphase (§ 5 LVG bzw. § 39 VBG) absolviert werden, sind im Ausmaß von bis zu 20 ECTS-Anrechnungspunkten anzuerkennen. Darüber hinaus können, sofern das Masterstudium als professionsbegleitendes Lehramtsstudium angeboten wird, berufliche Tätigkeiten auf Anteile des Masterstudiums gemäß lit. c angerechnet werden. |
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40213509","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
