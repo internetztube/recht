@@ -80,16 +80,23 @@ language_status: "official"
 <!-- {"label":"§ 5","id":"NOR40261600","since":"2024-07-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Organisation und Personal**
-§ 5. (1) Jede Privathochschule hat durch Erlassung einer Satzung die zur Erfüllung ihrer Aufgaben erforderlichen Ordnungsvorschriften festzulegen. Die Satzung hat die Prinzipien der Hochschulautonomie zu achten und den internationalen hochschulischen Standards zu entsprechen. Die Satzung ist zu veröffentlichen.
+§ 5. (1) Jede Privathochschule hat durch Erlassung einer Satzung die zur Erfüllung ihrer Aufgaben erforderlichen Ordnungsvorschriften festzulegen. Die Satzung hat
+- 1. die Prinzipien der Hochschulautonomie zu achten,
+- 2. den internationalen hochschulischen Standards zu entsprechen,
+- 3. die Verantwortung für den akademischen Betrieb durch hochschulische Organe zu gewährleisten sowie
+- 4. eine generelle Festlegung zur strategischen Steuerung der Bildungseinrichtung in Abstimmung mit der Trägereinrichtung zu enthalten.
+Die Satzung ist zu veröffentlichen.
 (2) In der Satzung sind insbesondere folgende Angelegenheiten zu regeln:
-- 1. Leitende Grundsätze und Aufgaben der Privathochschule;
-- 2. Organe der Privathochschule;
+- 1. Leitende Grundsätze und Aufgaben der Privathochschule sowie das Verhältnis der Trägereinrichtung zu den Organen der Privathochschule;
+- 2. Organe der Privathochschule (insbesondere Leitungsorgan, Kollegialorgan, Aufsichtsorgan);
 - 3. Gleichstellung der Geschlechter insbesondere durch einen Gleichstellungsplan;
 - 4. Gewährleistung der Mitsprache der Studierenden in akademischen Angelegenheiten;
-- 5. Bestimmungen über die Studien;
+- 5. Bestimmungen über die Studien und Hochschul- oder Universitätslehrgänge;
 - 6. Richtlinien für akademische Ehrungen;
 - 7. Richtlinien für Berufungsverfahren an Privathochschulen oder Berufungs- und Habilitationsverfahren an Privatuniversitäten;
-(3) Die Privathochschule und die dort tätigen Personen sind berechtigt, sonstige Bezeichnungen und Titel des Universitätswesens zu verwenden, und zwar jeweils mit dem Zusatz „der Privathochschule“ oder „der Privatuniversität …“. Die Verwendung der Bezeichnungen und Titel gemäß Universitätsgesetz 2002 – UG, BGBl. I Nr. 120/2002, ist nur zulässig, sofern den diesen Bestimmungen zugrundeliegenden Voraussetzungen und Verfahren sinngemäß entsprochen wird.
+- 8. Bestimmungen über die Sicherstellung der Integrität im wissenschaftlichen und künstlerischen Studien-, Lehr- und Forschungsbetrieb sowie guter wissenschaftlicher oder künstlerischer Praxis in allen Leistungsbereichen.
+(2a) Dem Leitungsorgan und Kollegialorgan gemäß Abs. 2 Z 2 dürfen keine Personen mit Beteiligung an der Trägereinrichtung oder der Beteiligung an einer juristischen Person, die eine Beteiligung an der Trägereinrichtung besitzt, angehören.
+(3) Die Privathochschule und die dort tätigen Personen sind berechtigt, sonstige Bezeichnungen und Titel des Universitätswesens zu verwenden, und zwar jeweils mit dem Zusatz „der Privathochschule“ oder „der Privatuniversität …“. Entsprechende Bestimmungen zu den Voraussetzungen und Verfahren der Verwendung sind in der Satzung festzulegen. Die Verwendung der Bezeichnungen und Titel gemäß Universitätsgesetz 2002 – UG, BGBl. I Nr. 120/2002, ist nur zulässig, sofern den diesen Bestimmungen zugrundeliegenden Voraussetzungen und Verfahren sinngemäß entsprochen wird.
 (4) Die Lehrenden der Privathochschule sind hinsichtlich der Bestimmungen des Niederlassungs- und Aufenthaltsgesetzes, BGBl. I Nr. 100/2005, und des Ausländerbeschäftigungsgesetzes, BGBl. Nr. 218/1975, sowie der auf der Grundlage dieser Bundesgesetze erlassenen Verordnungen den Lehrenden an öffentlichen österreichischen Universitäten gleichgestellt.
 (5) Die Privathochschulen haben die Gleichstellung der Geschlechter und die ausgeglichene Repräsentanz der Geschlechter in allen Positionen und Funktionen zu beachten. Privathochschulen in der Form juristischer Personen des privaten Rechts haben das Gleichbehandlungsgesetz (GlBG), BGBl. I Nr. 66/2004, zu beachten.
 (6) An jeder Privathochschule ist ein Betriebsrat nach den Bestimmungen des §§50 ff Arbeitsverfassungsgesetzes (ArbVG), BGBl. Nr. 22/1974, zu wählen. Gemäß § 22a des Behinderteneinstellungsgesetzes (BEinstG), BGBl. Nr. 22/1970, sind Behindertenvertrauenspersonen zu wählen.
@@ -228,7 +235,7 @@ language_status: "official"
 - 1. Die nach PUG und HS-QSG verliehenen Berechtigungen bleiben von den Regelungen dieses Bundesgesetzes bis zur nächsten Verlängerung der Akkreditierung unberührt.
 - 2. Wird ein Antrag auf Verlängerung der Akkreditierung bis 31. Dezember 2023 gestellt, so hat dieses Verfahren nach den Voraussetzungen des PUG zu erfolgen.
 - 3. Die Voraussetzungen gemäß § 2 Abs. 1 Z 4 sind mit der nächstfolgenden Verlängerung der Akkreditierung anzuwenden.
-- 4. Privatuniversitäten nach PUG dürfen die Bezeichnung „Privatuniversität“ auch ohne Akkreditierung eines Doktoratsstudiums bis längstens zur nächstfolgenden Verlängerung der Akkreditierung nach diesem Bundesgesetz führen. Werden zu diesem Zeitpunkt die Voraussetzungen zur Akkreditierung als Privatuniversität gemäß § 4 nicht erfüllt, dann ist der Betrieb als Privathochschule weiter zu führen sofern die gesetzlichen Bestimmungen erfüllt werden.
+- 4. Privatuniversitäten nach PUG dürfen die Bezeichnung „Privatuniversität“ auch ohne Akkreditierung eines Doktoratsstudiums bis längstens zur nächstfolgenden Verlängerung der Akkreditierung führen. Werden zu diesem Zeitpunkt die Voraussetzungen zur Akkreditierung als Privatuniversität gemäß § 4 nicht erfüllt, dann ist der Betrieb als Privathochschule weiter zu führen sofern die gesetzlichen Bestimmungen erfüllt werden.
 (5) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich der in den §§ 5 Abs. 4 und 11 Abs. 2 vorgesehenen Anwendung des Niederlassungs- und Aufenthaltsgesetzes die Bundesministerin oder der Bundesminister für Inneres;
 - 2. hinsichtlich der in § 11 Abs. 3 vorgesehenen Anwendung der sozialversicherungsrechtlichen Bestimmungen betreffend die Mitversicherung von Kindern und Selbstversicherung in der Krankenversicherung die Bundesministerin oder der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz;
