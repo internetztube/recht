@@ -5629,11 +5629,12 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 (5) § 135a in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2021 ist auf Pensionen anzuwenden, deren Stichtag nach dem 31. Dezember 2021 liegt.
 
 ## § 378
-<!-- {"label":"§ 378","id":"NOR40253561","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
+<!-- {"label":"§ 378","id":"NOR40262613","since":"2024-07-01","amended_by":"BGBl. I Nr. 65/2024"} -->
 
 **Impfung gegen SARS-CoV-2 im niedergelassenen Bereich**
 § 378. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Sozialversicherungsanstalt durchzuführen.
 (2) Die Sozialversicherungsanstalt hat für die Durchführung der Impfung samt Aufklärung und Dokumentation ein pauschales Honorar in Höhe von 15 Euro zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Sozialversicherungsanstalt die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
+(3) Abs. 2 gilt auch für Impfungen, die von einer durch ein Bundesland oder eine Gemeinde eingerichteten öffentlichen Impfstelle durchgeführt wurden.
 
 ## § 379
 <!-- {"label":"§ 379","id":"NOR40230081","since":"2020-12-24","amended_by":"BGBl. I Nr. 158/2021"} -->
