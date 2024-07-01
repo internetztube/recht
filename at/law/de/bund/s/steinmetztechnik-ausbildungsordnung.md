@@ -20,7 +20,7 @@ language_status: "official"
 (2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Steinmetztechniker oder Steinmetztechnikerin) zu bezeichnen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40204549","since":"2018-06-01"} -->
+<!-- {"label":"§ 2","id":"NOR40262831","since":"2024-07-01","amended_by":"BGBl. II Nr. 183/2024"} -->
 
 **Berufsprofil**
 § 2. Durch die Berufsausbildung im Lehrbetrieb und in der Berufsschule soll der im Lehrberuf Steinmetztechnik ausgebildete Lehrling befähigt werden, die nachfolgenden Tätigkeiten fachgerecht, selbständig und eigenverantwortlich ausführen zu können:
@@ -33,14 +33,15 @@ language_status: "official"
 - 7. Gestalten, Herstellen und Versetzen von Denkmalen,
 - 8. Planen und Herstellen von Steinerzeugnissen nach eigenen Ideen oder nach Vorgaben, Erstellen der dazu notwendigen Zeichnungen sowie Durchführen von Berechnungen (zB Kalkulieren des Materialverbrauchs),
 - 9. Rechnergestütztes Erstellen und Bearbeiten von Zeichnungen (CAD) und Datenüberleitung,
-- 10. Auswählen und Zusammenstellen von Werkstoffen und Hilfsstoffen sowie Mitarbeiten bei Kalkulationen,
-- 11. Erstellen von einfachen CNC-Programmen sowie Bearbeiten von Natursteinen und künstlichen Steinen (zB zum Gestalten von Flächen) unter Verwendung rechnergestützter Maschinen,
-- 12. Mitwirken bei der Steinrestaurierung und Steinkonservierung in der Denkmalpflege,
-- 13. Mitwirken bei der Auftragsabwicklung wie Arbeitsvorbereitung, beim Organisieren, Durchführen und Überwachen des Auftrages, bei der Koordination mit anderen Gewerken sowie beim Organisieren der betrieblichen Logistik,
-- 14. Anlegen von Dokumentationen über die Arbeitsabläufe sowie über Arbeitsstunden, auch unter Verwendung rechnergestützter Systeme,
-- 15. Beraten von Kunden/Kundinnen hinsichtlich der Gestaltung oder Pflege von Produkten,
-- 16. Durchführen von Qualitätskontrollen an Werkstücken,
-- 17. Ausführen der Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards.
+- 10. Auswählen und Zusammenstellen von Werkstoffen und Hilfsstoffen,
+- 11. Mitarbeiten bei Kalkulationen für Steinprodukte,
+- 12. Erstellen von einfachen CNC-Programmen sowie Bearbeiten von Natursteinen und künstlichen Steinen (zB zum Gestalten von Flächen) unter Verwendung rechnergestützter Maschinen,
+- 13. Mitwirken bei der Steinrestaurierung und Steinkonservierung in der Denkmalpflege,
+- 14. Mitwirken bei der Auftragsabwicklung wie Arbeitsvorbereitung, beim Organisieren, Durchführen und Überwachen des Auftrages, bei der Koordination mit anderen Gewerken sowie beim Organisieren der betrieblichen Logistik,
+- 15. Anlegen von Dokumentationen über die Arbeitsabläufe sowie über Arbeitsstunden, auch unter Verwendung rechnergestützter Systeme,
+- 16. Beraten von Kunden/Kundinnen hinsichtlich der Gestaltung oder Pflege von Produkten,
+- 17. Durchführen von Qualitätskontrollen an Werkstücken,
+- 18. Ausführen der Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40204550","since":"2018-06-01"} -->
@@ -146,14 +147,14 @@ language_status: "official"
 (2) Dem Lehrling ist vom Lehrberechtigten im Laufe des 2. bzw. 3. Lehrjahres im Rahmen der Ausbildungszeit Gelegenheit zu geben, eine Ausbildung für die im Betrieb verwendeten Hebe- bzw. Transportmittel zu besuchen, sofern diese Ausbildung nicht von der Berufsschule vermittelt wird oder dort angeboten wird.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40204552","since":"2019-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40262832","since":"2024-07-01","amended_by":"BGBl. II Nr. 183/2024"} -->
 
 **Lehrabschlussprüfung**
 **Gliederung**
 § 5. (1) Die Lehrabschlussprüfung gliedert sich in eine theoretische und in eine praktische Prüfung.
 (2) Die theoretische Prüfung umfasst die Gegenstände Bautechnik, Angewandte Mathematik und Fachzeichnen.
 (3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat/die Prüfungskandidatin das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
-(4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
+(4) Die praktische Prüfung umfasst die Gegenstände „Prüfarbeit“, „Technische Ausarbeitung“ und „Fachgespräch“.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40204553","since":"2019-01-01"} -->
@@ -199,36 +200,32 @@ language_status: "official"
 (3) Die Prüfung ist nach 90 Minuten zu beenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40204557","since":"2019-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40262833","since":"2024-07-01","amended_by":"BGBl. II Nr. 183/2024"} -->
 
 **Praktische Prüfung**
 **Prüfarbeit**
 § 10. (1) Die Prüfung hat nach Angabe der Prüfungskommission die Bearbeitung eines betrieblichen Arbeitsauftrags zu umfassen.
-(2) Die Prüfarbeit hat folgende Aufgaben unter Einschluss von Arbeitsplanung, Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit, allenfalls erforderliche Maßnahmen zum Umweltschutz und Maßnahmen der Qualitätskontrolle zu umfassen:
-Herstellung eines Werkstückes,
-Rechnergestütztes Erstellen einer Zeichnung samt Kalkulation.
-Die einzelnen Schritte bei der Durchführung der Aufgabe sind händisch oder rechnergestützt zu dokumentieren. Die Prüfungskommission kann dem Prüfungskandidaten/der Prüfungskandidatin anlässlich der Aufgabenstellung hiefür entsprechende Unterlagen zur Verfügung stellen.
-(3) Die Prüfungskommission hat unter Bedachtnahme auf den Zweck der Lehrabschlussprüfung, die Anforderungen der Berufspraxis und das Tätigkeitsgebiet des Lehrbetriebs jedem Prüfungskandidaten/jeder Prüfungskandidatin eine Prüfarbeit zu stellen, die in der Regel in sieben Arbeitsstunden ausgearbeitet werden kann. Hierbei ist der Aufgabe gemäß Abs. 2 Z 1 eine Dauer von fünf Stunden und der Aufgabe gemäß Abs. 2 Z 2 eine Dauer von zwei Stunden zugrunde zu legen.
-(4) Die Prüfung ist nach acht Stunden zu beenden.
+(2) Die Aufgabe hat sich auf die Herstellung eines Werkstückes unter Einschluss von Arbeitsplanung, Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit, allenfalls erforderliche Maßnahmen zum Umweltschutz und Maßnahmen der Qualitätskontrolle zu erstrecken. Die einzelnen Schritte bei der Ausführung der Aufgabe sind von Hand oder rechnergestützt zu dokumentieren.
+(3) Die Prüfungskommission hat unter Bedachtnahme auf den Zweck der Lehrabschlussprüfung, die Anforderungen der Berufspraxis und den Tätigkeitsbereich des Lehrbetriebes jeder zur Prüfung antretenden Person eine Aufgabe zu stellen, die im Regelfall in sechs Arbeitsstunden durchgeführt werden kann.
+(4) Die Prüfarbeit ist nach sieben Stunden zu beenden.
 (5) Für die Bewertung sind folgende Kriterien maßgebend:
-- 1. Aufgabe gemäß Abs. 2 Z 1:
-  - a) Fachgerechte Ausführung,
-  - b) Sauberkeit und Exaktheit der Ausführung,
-  - c) Verwendung von Werkzeugen, Geräten und Maschinen.
-- 1. Aufgabe gemäß Abs. 2 Z 2:
-  - a) Anordnung und Darstellung der Ansichten und Schnitte,
-  - b) normgerechte Ausführung der Zeichnungen,
-  - c) korrekte Berechnungen,
-  - d) fachgerechte Arbeitsweise.
+- 1. Fachgerechte Ausführung,
+- 2. Sauberkeit und Exaktheit der Ausführung,
+- 3. Verwendung von richtigen Werkzeugen, Geräten und Maschinen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40204558","since":"2019-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40262834","since":"2024-07-01","amended_by":"BGBl. II Nr. 183/2024"} -->
 
-**Fachgespräch**
-§ 11. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
-(2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüflings festzustellen. Im Fachgespräch soll der Prüfling zeigen, dass er fachbezogene Probleme und deren Lösungen darstellen, die für einen Auftrag relevanten fachlichen Hintergründe aufzeigen und die Vorgehensweise bei der Ausführung dieses Auftrags begründen kann.
-(3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hierbei sind Materialproben, Werkzeuge, Demonstrationsobjekte oder Schautafeln heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sowie über einschlägige Umweltschutzmaßnahmen und Entsorgungsmaßnahmen sind mit einzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen zu führen.
-(4) Das Fachgespräch soll für jeden Prüfungskandidaten/jede Prüfungskandidatin 25 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüfungskandidaten/der Prüfungskandidatin nicht möglich ist.
+**Technische Ausarbeitung**
+§ 11. (1) Die Prüfung hat nach Angabe der Prüfungskommission die Bearbeitung eines betrieblichen Arbeitsauftrags zu umfassen.
+(2) Die Aufgabe hat das rechnergestützte Erstellen einer Zeichnung samt Kalkulation zu umfassen. Die einzelnen Schritte bei der Ausführung der Aufgabe sind von Hand oder rechnergestützt zu dokumentieren.
+(3) Die Prüfungskommission hat unter Bedachtnahme auf den Zweck der Lehrabschlussprüfung, die Anforderungen der Berufspraxis und den Tätigkeitsbereich des Lehrbetriebes jeder zur Prüfung antretenden Person eine Aufgabe zu stellen, die im Regelfall in zweieinhalb Arbeitsstunden durchgeführt werden kann.
+(4) Die Prüfarbeit ist nach drei Stunden zu beenden.
+(5) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. Anordnung und Darstellung der Ansichten und Schnitte,
+- 2. normgerechte Ausführung der Zeichnungen,
+- 3. korrekte Berechnungen,
+- 4. fachgerechte Arbeitsweise.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40204559","since":"2019-01-01"} -->
@@ -244,18 +241,12 @@ Die einzelnen Schritte bei der Durchführung der Aufgabe sind händisch oder rec
 § 13. Nach erfolgreich abgelegter Lehrabschlussprüfung im Lehrberuf Steinmetz/in kann eine eingeschränkte Zusatzprüfung gemäß § 27 Abs. 2 des Berufsausbildungsgesetzes (BAG) im Lehrberuf Steinmetztechnik abgelegt werden. Diese erstreckt sich auf den Gegenstand Prüfarbeit eingeschränkt auf das rechnergestützte Erstellen einer Zeichnung samt Kalkulation. Für diese Zusatzprüfung gelten §§ 10 und 12 sinngemäß.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40204561","since":"2019-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40262828","since":"2024-07-01","amended_by":"BGBl. II Nr. 183/2024"} -->
 
-**Ablegung der Teilprüfung über den Fachbereich der Berufsreifeprüfung anlässlich der Lehrabschlussprüfung**
-§ 14. (1) Gemäß § 4 Abs. 3 des Bundesgesetzes über die Berufsreifeprüfung, BGBl. I Nr. 68/1997, in der geltenden Fassung, in Verbindung mit § 22a Abs. 1 des Berufsausbildungsgesetzes kann anlässlich der erfolgreichen Ablegung der Lehrabschlussprüfung für einen Lehrberuf mit vierjähriger Ausbildungszeit zur Teilprüfung über den Fachbereich der Berufsreifeprüfung angetreten werden.
-(2) Die Teilprüfung über den Fachbereich der Berufsreifeprüfung besteht gemäß § 3 Abs. 1 Z 4 des Bundesgesetzes über die Berufsreifeprüfung aus einer schriftlichen Klausurarbeit und einer mündlichen Prüfung. Sie ist mit einer Note zu beurteilen.
-(3) Die Klausurarbeit ist fünfstündig. Das Thema muss aus dem Berufsfeld, einschließlich des fachlichen Umfelds, des Prüfungskandidaten/der Prüfungskandidatin stammen.
-(4) Die mündliche Prüfung ist in Form einer Auseinandersetzung mit der Klausurarbeit unter Einschluss des fachlichen Umfelds auf höherem Niveau durchzuführen. Sie hat vor der gesamten Prüfungskommission stattzufinden.
-(5) Die Prüfungskommission für die Teilprüfung über den Fachbereich der Berufsreifeprüfung anlässlich der Lehrabschlussprüfung eines Lehrberufes mit vierjähriger Ausbildungszeit besteht aus einem/einer fachkundigen Experten/Expertin gemäß § 8a des Bundesgesetzes über die Berufsreifeprüfung als Vorsitzenden/er und zwei Beisitzern der Lehrabschlussprüfungskommission, die für die Durchführung der Prüfung und die Beurteilung der Leistungen als Prüfer im Sinne des § 8a des Bundesgesetzes über die Berufsreifeprüfung fungieren.
-(6) Die Lehrlingsstelle hat spätestens drei Monate vor dem voraussichtlichen Prüfungstermin dem Landesschulrat gegenüber die für die Vorsitzführung in Aussicht genommene Person vorzuschlagen und den in Aussicht genommenen Prüfungstermin bekannt zu geben. Die Lehrlingsstelle hat gemeinsam mit dem/der Vorsitzenden unverzüglich, längstens jedoch binnen vier Wochen nach dessen Bestellung die konkreten Prüfungstermine festzulegen.
-(7) Gleichzeitig mit dem Vorschlag des/der für die Vorsitzführung in Aussicht genommenen fachkundigen Experten/Expertin sind dem Landesschulrat die Aufgabenstellungen der schriftlichen Klausurarbeiten zu übermitteln. Die Aufgabenstellungen der mündlichen Prüfung sind dem/der Vorsitzenden spätestens am Prüfungstag vor Beginn der Prüfung zur Genehmigung vorzulegen.
-(8) Die Beurteilung der Prüfung gemäß Abs. 2 erfolgt durch die Prüfer/innen im Einvernehmen mit dem/der Vorsitzenden. Im Zweifel gibt die Stimme des/der Vorsitzenden den Ausschlag.
-(9) Die Prüfung gemäß Abs. 2 kann anlässlich der Lehrabschlussprüfung nicht wiederholt werden. Bei Nichtbestehen erfolgt die Zulassung zur Berufsreifeprüfung nach den Bestimmungen des Bundesgesetzes über die Berufsreifeprüfung.
+**Eingeschränkte Zusatzprüfung**
+§ 14. (1) Nach erfolgreich abgelegter Lehrabschlussprüfung im Lehrberuf „Steinmetz/Steinmetzin“ kann eine eingeschränkte Zusatzprüfung gemäß § 27 Abs. 2 des Berufsausbildungsgesetzes (BAG), BGBl. Nr. 142/1969, in der jeweils geltenden Fassung, im Lehrberuf Steinmetztechnik abgelegt werden. Diese erstreckt sich auf die Gegenstände „Technische Ausarbeitung“ und „Fachgespräch“.
+(2) Der im Rahmen einer eingeschränkten Zusatzprüfung zu prüfende Gegenstand „Fachgespräch“ dauert im Regelfall 15 Minuten und hat sich auf Themen der Steinmetztechnik zu beziehen. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission sonst keine zweifelsfreie Bewertung der Leistung der zur Prüfung antretenden Person möglich ist.
+(3) Für die Zusatzprüfung sind die §§ 11 bis 13 anzuwenden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40204562","since":"2018-07-06"} -->
