@@ -13,11 +13,11 @@ language_status: "official"
 # Maskenbildner/Maskenbildnerin-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40204519","since":"2018-06-01"} -->
+<!-- {"label":"§ 1","id":"NOR40262810","since":"2024-07-04","amended_by":"BGBl. II Nr. 180/2024"} -->
 
 **Lehrberuf Maskenbildner/Maskenbildnerin**
 § 1. (1) Der Lehrberuf Maskenbildner/Maskenbildnerin für Theater-, Bühne-, Foto-, Film- und Fernsehproduktionen inklusive hochauflösender Medien ist mit einer Lehrzeit von drei Jahren als Ausbildungsversuch eingerichtet.
-(2) In die Ausbildung im Lehrberuf Maskenbildner/Maskenbildnerin kann bis zum Ablauf des 31. Mai 2024 eingetreten werden.
+(2) In die Ausbildung im Lehrberuf Maskenbildner/Maskenbildnerin kann bis zum Ablauf des 31. Dezember 2026 eingetreten werden.
 (3) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Maskenbildner oder Maskenbildnerin) zu bezeichnen.
 
 ## § 2
