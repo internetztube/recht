@@ -13,11 +13,11 @@ language_status: "official"
 # Sportgerätefachkraft-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40215805","since":"2019-08-01"} -->
+<!-- {"label":"§ 1","id":"NOR40262825","since":"2024-07-04","amended_by":"BGBl. II Nr. 182/2024"} -->
 
 **Lehrberuf Sportgerätefachkraft**
 § 1. (1) Der Lehrberuf Sportgerätefachkraft ist mit einer Lehrzeit von drei Jahren als Ausbildungsversuch eingerichtet.
-(2) In die Ausbildung im Lehrberuf Sportgerätefachkraft kann bis zum Ablauf des 31. August 2024 eingetreten werden.
+(2) In die Ausbildung im Lehrberuf Sportgerätefachkraft kann bis zum Ablauf des 31. Dezember 2026 eingetreten werden.
 (3) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf als Sportgerätefachkraft zu bezeichnen.
 
 ## § 2
