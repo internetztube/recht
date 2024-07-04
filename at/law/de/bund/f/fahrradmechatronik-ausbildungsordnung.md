@@ -13,11 +13,11 @@ language_status: "official"
 # Fahrradmechatronik-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40215670","since":"2019-08-01"} -->
+<!-- {"label":"§ 1","id":"NOR40262806","since":"2024-07-04","amended_by":"BGBl. II Nr. 177/2024"} -->
 
 **Lehrberuf Fahrradmechatronik**
 § 1. (1) Der Lehrberuf Fahrradmechatronik ist mit einer Lehrzeit von drei Jahren als Ausbildungsversuch eingerichtet.
-(2) In die Ausbildung im Lehrberuf Fahrradmechatronik kann bis zum Ablauf des 31. August 2024 eingetreten werden.
+(2) In die Ausbildung im Lehrberuf Fahrradmechatronik kann bis zum Ablauf des 31. Dezember 2026 eingetreten werden.
 (3) Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Fahrradmechatroniker oder Fahrradmechatronikerin) zu bezeichnen.
 
 ## § 2
