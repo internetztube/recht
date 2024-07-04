@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Baugesetz 1997
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40024709","since":"2022-06-11","amended_by":"LGBl. Nr. 42/2022"} -->
+<!-- {"label":"§ 1","id":"LBG40026709","since":"2024-07-04","amended_by":"LGBl. Nr. 42/2024"} -->
 
 **I. Abschnitt**
 **Allgemeines**
@@ -27,7 +27,7 @@ language_status: "official"
 - 4. Bauwerke oder Bauten im Zusammenhang mit Ver- und Entsorgungsleitungen und -anlagen (Freileitungen, Umspannwerke, Trafostationen, Kabelstationen, Kabelleitungen, Gasleitungen, Gasreduzierstationen, Fernwärmeleitungen, Funkleitungseinrichtungen, Pumpstationen, ELadestationen und dgl.) und Abwasserreinigungsanlagen, soweit für diese Bauwerke eine Bewilligungs- oder Anzeigepflicht nach anderen Gesetzen des Bundes oder des Landes besteht,
 - 5. militärische Bauwerke, ausgenommen Gebäude,
 - 6. Bauwerke, ausgenommen Gebäude, für die Bewilligungen nach den wasserrechtlichen, forstrechtlichen oder schifffahrtsrechtlichen Vorschriften erforderlich sind,
-- 7. Sonnenkollektoren und Photovoltaikanlagen bis 20 kW Engpassleistung, die bei Gebäuden der Gebäudeklasse 1, 2 und 3 parallel zu Dach- oder Wandflächen auf diesen aufliegen oder in diese eingefügt sind, sowie Energiespeicheranlagen mit einer Kapazität von bis zu 20 kWh,
+- 7. Sonnenkollektoren und Photovoltaikanlagen bis 20 kW Engpassleistung, die bei Gebäuden der Gebäudeklasse 1, 2 und 3 parallel zu Dach- oder Wandflächen auf diesen aufliegen oder in diese eingefügt sind oder bis zu einem maximalen Winkel von 15 Grad aufgeständert werden und ein lotrechter Abstand zwischen Dacheindeckung und höchstem Punkt der Sonnenkollektoren oder der Photovoltaikanlage nicht mehr als 30 cm beträgt, sowie Energiespeicheranlagen mit einer Kapazität von bis zu 20 kWh,
 - 8. Anlagen zur Erzeugung von elektrischer Energie, Umwandlung von Strom in Wasserstoff oder synthetisches Gas und Energiespeicheranlagen, sofern diese Anlagen einer Genehmigungspflicht nach dem Burgenländischen Elektrizitätswesengesetz 2006, LGBl. Nr. 59/2006, in der jeweils geltenden Fassung unterliegen, sowie Gas-, Erdöl-, Fernwärmeleitungen und elektrische Leitungsanlagen,
 - 9. Baustelleneinrichtungen samt Bautafeln für die Dauer der Bauphase,
 - 10. Gruften und Grabstellen, die dem Burgenländischen Leichen- und Bestattungswesengesetz 2019, LGBl. Nr. 76/2018, in der jeweils geltenden Fassung, unterliegen,
@@ -548,7 +548,7 @@ Eine Nichtigerklärung ist nur zulässig:
 (6) Die Strafgelder fließen der Gemeinde zu, in der die Übertretung begangen wurde.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40026224","since":"2024-03-01","amended_by":"LGBl. Nr. 11/2024"} -->
+<!-- {"label":"§ 35","id":"LBG40026710","since":"2024-07-04","amended_by":"LGBl. Nr. 42/2024"} -->
 
 **§ 35**
 **Inkrafttreten und Übergangsbestimmungen**
@@ -569,6 +569,7 @@ Eine Nichtigerklärung ist nur zulässig:
 (12) Die Änderung im Inhaltsverzeichnis und § 33a in der Fassung des Gesetzes LGBl. Nr. 83/2020 treten mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
 (13) § 1 Abs. 2 in der Fassung des Gesetzes, LGBl. Nr. 42/2022, treten mit dem der Kundmachung folgenden Tag in Kraft.
 (14) Das Inhaltsverzeichnis, § 2 Abs. 11 Z 1, § 18a und § 36 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 11/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(15) § 1 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 42/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 36
 <!-- {"label":"§ 36","id":"LBG40026225","since":"2024-03-01","amended_by":"LGBl. Nr. 11/2024"} -->
