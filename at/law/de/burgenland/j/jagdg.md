@@ -45,7 +45,7 @@ Dieses Gesetz hat zum Ziel,
 (6) Personen, die nur auf Grund und im Rahmen einer Jagderlaubnis oder auf Grund eines Abschussauftrages (Abschussbeauftragte) jagen, sind nicht jagdausübungsberechtigt im Sinne dieses Gesetzes.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40023465","since":"2023-01-01","amended_by":"LGBl. Nr. 31/2022"} -->
+<!-- {"label":"§ 3","id":"LBG40026681","since":"2024-07-04","amended_by":"LGBl. Nr. 37/2024"} -->
 
 **§ 3**
 **Begriffsbestimmungen**
@@ -55,7 +55,7 @@ Rot-, Reh-, Dam-, Muffel-, Schwarz-, Sika-, Gams- und Elchwild (Schalenwild);
 Feldhase, Wildkaninchen;
 Braunbär, Waschbär, Luchs, Marderhund, Dachs, Wolf, Fuchs, Goldschakal, Baum- oder Edelmarder, Stein- oder Hausmarder, Iltisse, großes Wiesel oder Hermelin, kleines Wiesel, Fischotter, Wildkatze (Raubwild);
 - 2. Federwild:
-Trappen, Auerwild, Birkwild, Haselwild, Rebhuhn, Fasane, Wachtel, Wildtruthuhn, Wildtauben, Schnepfen, Wildgänse, Wildenten, Reiher, Rallen, Kormoran, Tag- und Nachtgreifvögel, Kolkrabe, Eichelhäher, Aaskrähe und Elster.
+Trappen, Auerwild, Birkwild, Haselwild, Rebhuhn, Fasane, Wachtel, Wildtruthuhn, Wildtauben, Schnepfen, Wildgänse, Wildenten, Reiher, Rallen, Kormoran, Tag- und Nachtgreifvögel, Kolkrabe, Eichelhäher.
 (2) Die Landesregierung kann durch Verordnung einzelne Tierarten des Abs. 1 näher definieren.
 (3) Als bewegtes Wild im Sinne dieses Gesetzes sind Wildtiere anzusehen, welche durch Jagdhunde und/oder Treiberinnen und Treiber zum Zweck der Erlegung mobilisiert werden.
 (4) Wildbestandsveränderungen in umfriedeten Eigenjagdgebieten werden als Zu- und Abgänge bezeichnet. Abgänge sind Lebendabgabe, Abschüsse von Wildtieren und Fallwild. Zugänge sind alle Bestandserhöhungen außer der Geburt.
@@ -63,9 +63,10 @@ Trappen, Auerwild, Birkwild, Haselwild, Rebhuhn, Fasane, Wachtel, Wildtruthuhn, 
 (6) Eine Kirrung dient der punktuellen Anlockung von Wild außerhalb von Fütterungen durch Vorlage geringer Mengen artgerechter Futtermittel, um das Wild zu beobachten oder zu erlegen.
 (7) Eine Notzeit liegt dann vor, wenn das Wild wegen Witterungs- und Bodenverhältnissen (zB hohe, gefrorene Schneedecke, Zeiten nach langen Schnee- oder Kälteperioden, Überschwemmungen, lang andauernde Trockenheit oder ähnliche Naturereignisse) eine ausreichende natürliche Äsung und Wasserversorgung nicht erlangen kann.
 (8) Unter offener Gehegehaltung wird die Haltung von Federwild in Gehegen verstanden, die in erster Linie dem bestmöglichen Schutz dieser Wildarten vor Raubwild und Raubzeug gemäß § 70 Abs. 1 dient und gewährleistet, dass das Federwild jederzeit fliegend frei ein- oder auswechseln kann. Im Rahmen der offenen Gehegehaltung darf das Federwild nicht, wie durch Aufscheuchen, Schnabelbrennen, Schnabelsperren oder Flügelstutzen, gequält werden.
-(9) Bezirksjägermeisterin oder Bezirksjägermeister ist ein Organ der Bezirksverwaltungsbehörde, welches in einem Dienstverhältnis mit dem Land Burgenland steht oder mit Aufgaben der jagdlichen Verwaltung von dieser beliehen wurde.
-(10) Landesjägermeisterin oder Landesjägermeister ist ein Organ der Landesregierung, welches in einem Dienstverhältnis mit dem Land Burgenland steht oder von der Landesregierung mit Aufgaben der jagdlichen Verwaltung beliehen wurde. Wesentliche Aufgaben der Landesjägermeisterin oder des Landesjägermeisters sind die Koordination von übergeordneten jagdlichen Maßnahmen, die jagdfachliche Abstimmung der Abschussplanung und Trophäenbewertung zwischen den Jagdbezirken sowie die Organisation von Schulungs- und Informationsveranstaltungen.
+(9) Bezirksjägermeisterin oder Bezirksjägermeister ist ein Organ der Bezirksverwaltungsbehörde, welches in einem Dienstverhältnis mit dem Land Burgenland steht oder mit Aufgaben der jagdlichen Verwaltung beliehen wurde. In ihrer Funktion sind auf eine Bezirksjägermeisterin oder einen Bezirksjägermeister in ihrem oder seinem jeweiligen Zuständigkeitsbereich die Bestimmungen des § 100 nicht anzuwenden. Im Verhinderungsfall oder bei Befangenheit einer Bezirksjägermeisterin oder eines Bezirksjägermeisters hat die Landesjagdkoordinatorin oder der Landesjagdkoordinator eine andere Bezirksjägermeisterin oder einen anderen Bezirksjägermeister zur Vertretung zu entsenden.
+(10) Landesjagdkoordinatorin oder Landesjagdkoordinator ist ein Organ der Landesregierung, welches in einem Dienstverhältnis mit dem Land Burgenland steht oder von der Landesregierung mit Aufgaben der jagdlichen Verwaltung beliehen wurde. Wesentliche Aufgaben der Landesjagdkoordinatorin oder des Landesjagdkoordinators sind die Koordination von übergeordneten jagdlichen Maßnahmen, die jagdliche Abstimmung der Abschussplanung und Trophäenbewertung zwischen den Jagdbezirken sowie die Organisation von Schulungs- und Informationsveranstaltungen. Im Verhinderungsfall hat das für Jagdangelegenheiten zuständige Mitglied der Landesregierung zu entscheiden, wer die Landesjagdkoordinatorin oder den Landesjagdkoordinator vertritt.
 (11) Das gesamte Landesgebiet ist in Jagdbezirke gegliedert. Die Jagdbezirke entsprechen den politischen Bezirken, wobei der politische Bezirk Eisenstadt-Umgebung und die Freistädte Eisenstadt und Rust zu einem Jagdbezirk zusammengefasst sind.
+(12) Bereichshundeführer sind Hundeführer, die sich bereiterklären, für die Nachsuche mit ihren entsprechend der Verordnungen auf Grund dieses Gesetzes ausgebildeten Jagdhunden zu Verfügung zu stehen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG40018892","since":"2017-05-01"} -->
@@ -373,7 +374,7 @@ Die näheren Bestimmungen über die Vorbereitung und Durchführung der Wahl und 
 (4) Wenn die Obfrau oder der Obmann des Jagdausschusses ihren oder seinen Obliegenheiten nicht nachkommt, hat die Bezirksverwaltungsbehörde diese oder diesen mit Bescheid des Amtes als Obfrau oder Obmann zu entheben und die Wahl einer neuen Obfrau oder eines neuen Obmannes zu veranlassen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40024659","since":"2022-05-12","amended_by":"LGBl. Nr. 31/2022"} -->
+<!-- {"label":"§ 32","id":"LBG40026682","since":"2024-07-04","amended_by":"LGBl. Nr. 37/2024"} -->
 
 **IV. Hauptstück**
 **Verwertung der Genossenschaftsjagd**
@@ -384,7 +385,7 @@ Die näheren Bestimmungen über die Vorbereitung und Durchführung der Wahl und 
 (1) Die Genossenschaftsjagd ist mit den sich aus den § 16 Abs. 7 und § 43 ergebenden Ausnahmen
 - 1. im Wege des freien Übereinkommens (§ 36) oder
 - 2. im Wege der öffentlichen Versteigerung (§§ 38 ff) zu verpachten.
-Der Jagdausschuss hat in der laufenden Jagdperiode einen Beschluss mit Zustimmung von mindestens zwei Drittel sämtlicher Mitglieder des Jagdausschusses zu fällen, in welcher Form die Verpachtung zu erfolgen hat. Kommt dieser Beschluss nicht zu Stande, ist das Genossenschaftsjagdgebiet zu versteigern.
+Der Jagdausschuss hat in der laufenden Jagdperiode einen Beschluss mit Zustimmung von mindestens zwei Drittel der abgegebenen Stimmen zu fällen, in welcher Form die Verpachtung zu erfolgen hat. Kommt dieser Beschluss nicht zu Stande, ist das Genossenschaftsjagdgebiet zu versteigern.
 (2) Die Verpachtung hat, abgesehen von den Fällen der § 42 Abs. 4 und § 36 Abs. 3, für die Dauer der Jagdperiode zu erfolgen.
 (3) Den einzelnen Mitgliedern der Jagdgenossenschaft steht in dieser ihrer Eigenschaft die Ausübung der Jagd auf dem Genossenschaftsjagdgebiet nicht zu.
 
@@ -447,11 +448,11 @@ Zur Pachtung einer Genossenschaftsjagd sind nur zugelassen:
 (3) Eine Verpachtung im Wege des freien Übereinkommens für die restliche Dauer der Jagdperiode ist auch dann zulässig, wenn das Pachtverhältnis im Laufe der Jagdperiode kraft Gesetzes erloschen ist oder rechtskräftig aufgelöst wurde. Der diesbezügliche Beschluss des Jagdausschusses ist binnen acht Wochen nach Rechtskraft der Entscheidung, mit dem das Erlöschen festgestellt oder das Pachtverhältnis aufgelöst wurde, zu fassen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40018925","since":"2017-05-01"} -->
+<!-- {"label":"§ 37","id":"LBG40026683","since":"2024-07-04","amended_by":"LGBl. Nr. 37/2024"} -->
 
 **§ 37**
 **Anzeige der Verpachtung**
-(1) Die Obfrau oder der Obmann des Jagdausschusses hat die im Wege des freien Übereinkommens erfolgte Verpachtung nach Ablauf der in § 36 Abs. 2 angeführten Frist mit allen Unterlagen unter Vorlage der Beschlüsse gemäß § 32 Abs. 1 und § 36 Abs. 2 binnen fünf Werktagen der Bezirksverwaltungsbehörde anzuzeigen.
+(1) Die Obfrau oder der Obmann des Jagdausschusses hat die im Wege des freien Übereinkommens erfolgte Verpachtung nach Ablauf der in § 36 Abs. 2 angeführten Frist mit allen Unterlagen unter Vorlage der Beschlüsse gemäß § 32 Abs. 1 und § 36 Abs. 2 binnen fünf Werktagen der Bezirksverwaltungsbehörde formlos anzuzeigen.
 (2) Die Bezirksverwaltungsbehörde hat binnen acht Wochen ab Einlangen der Anzeige den Beschluss oder die Beschlüsse gemäß Abs. 1 aufzuheben, wenn dieser oder diese nicht den Bestimmungen dieses Gesetzes, insbesondere des § 36 Abs. 1 und 2, entspricht oder entsprechen. Die Bezirksverwaltungsbehörde hat, wenn Widersprüche gegen den Beschluss oder die Beschlüsse erhoben wurden, gegebenenfalls auch auszusprechen, dass keine Aufhebungsgründe vorliegen. Diese Entscheidung ist den Widerspruch erhebenden Parteien zuzustellen.
 (3) Hat die Bezirksverwaltungsbehörde innerhalb der in Abs. 2 genannten Frist die Beschlüsse nicht aufgehoben oder erklärt, dass keine Aufhebungsgründe vorliegen, hat die Obfrau oder der Obmann des Jagdausschusses die Kundmachung der Beschlüsse durch zwei Wochen an der Amtstafel der Gemeinde mit der Beifügung zu veranlassen, dass die Bezirksverwaltungsbehörde keinen Grund zur Aufhebung der Beschlüsse erkannt hat.
 (4) Der Jagdausschuss kann binnen acht Wochen nach Rechtskraft des Bescheides, mit dem der Beschluss des Jagdausschusses aufgehoben wurde, eine weitere Verpachtung im Wege des freien Übereinkommens vornehmen. Hiebei sind die Abs. 1 bis 3 anzuwenden. Wird auch dieser Beschluss aufgehoben, ist die Jagd öffentlich zu versteigern.
@@ -587,17 +588,17 @@ Die Pächterin oder der Pächter hat der Jagdgenossenschaft binnen zwei Wochen n
 (2) Sofern es zu keinem einstimmigen Beschluss des Jagdausschusses über eine andere Verwendung des Pachtbetrages im Sinne des § 50 Abs. 6 und 7 kommt, sind die auf die einzelnen vereinigten Genossenschaftsjagdgebiete entfallenden Teilbeträge von der Bezirksverwaltungsbehörde nach dem Schlüssel festzulegen, der gemäß § 50 Abs. 1 für die Verteilung des Pachtbetrages unter die Eigentümerinnen und Eigentümer der das Genossenschaftsjagdgebiet bildenden Grundstücke anzuwenden ist.
 
 ## § 50
-<!-- {"label":"§ 50","id":"LBG40023390","since":"2021-02-27","amended_by":"LGBl. Nr. 8/2021"} -->
+<!-- {"label":"§ 50","id":"LBG40026684","since":"2024-07-04","amended_by":"LGBl. Nr. 37/2024"} -->
 
 **§ 50**
 **Verwendung des Pachtbetrages**
 (1) Der Pachtbetrag einschließlich eines im Sinne des § 18 Abs. 3 etwa entrichteten Entgeltes ist abzüglich der die Jagdgenossenschaft belastenden Kosten der Verwaltung auf alle Eigentümerinnen und Eigentümer der das Genossenschaftsjagdgebiet bildenden Grundstücke unter Zugrundelegung des Flächenausmaßes der Grundstücke aufzuteilen. Dabei haben jene Grundstücke außer Betracht zu bleiben, auf denen die Jagd ruht (§ 20 Abs. 1 und 2).
 (2) 10% des jährlichen Jagdpachtbetrages sind für wildschadensverhütende Maßnahmen oder, wenn ein derartiger Bedarf nicht besteht, für lebensraumverbessernde Maßnahmen im jeweiligen Jagdjahr, spätestens allerdings bis zum Ende der Jagdperiode, zu verwenden, wobei der jeweilige Betrag auf Hunderterbeträge gerundet werden kann. Über die Verwendung des Pachtentgelts für wildschadensverhütende oder lebensraumverbessernde Maßnahmen ist gemeinsam mit der oder dem Jagdausübungsberechtigten zu entscheiden und darüber im Jagdausschuss sodann ein Beschluss zu fassen. Kommt es über die wildschadensverhütenden oder lebensraumverbessernden Maßnahmen zu keinem Einvernehmen zwischen dem Jagdausschuss und der oder dem Jagdausübungsberechtigten, hat die Bezirksverwaltungsbehörde auf Antrag der oder des Jagdausübungsberechtigten oder des Jagdausschusses über die Errichtung und Durchführung derartiger Maßnahmen zu entscheiden, wobei die Auswirkungen auf die Wildschadensituation zu berücksichtigen sind. Der Beschluss oder die rechtskräftige Entscheidung der Bezirksverwaltungsbehörde sind gemäß § 30 Abs. 10 auszuhängen.
 (3) Der auf einen Jagdeinschluss (§ 16 Abs. 3) entfallende Pachtbetrag ist nur unter die Eigentümerinnen und Eigentümer jener Grundstücke, die den Jagdeinschluss bilden, zu verteilen.
-(4) Innerhalb von vier Wochen nach dem jeweiligen Erlag des jährlichen Pachtbetrages hat der Jagdausschuss ein Verzeichnis der auf die einzelnen Grundbesitzerinnen und Grundbesitzer nach dem zugrundegelegten Maßstab (Abs. 1) entfallenden Anteile durch zwei Wochen im Gemeindeamt zur öffentlichen Einsicht aufzulegen. Die Auflage ist mit dem Beifügen kundzumachen, dass Beschwerden gegen die Feststellung der Anteile innerhalb zweier Wochen, von dem Anschlag der Kundmachung an gerechnet, schriftlich bei der Obfrau oder dem Obmann des Jagdausschusses einzubringen sind. Eingebrachte Beschwerden sind von der Obfrau oder dem Obmann des Jagdausschusses ohne Verzug der Bezirksverwaltungsbehörde vorzulegen, die hierüber entscheidet. Die Gemeinde hat dem Jagdausschuss in die zur Berechnung der Pachtbetragsanteile erforderlichen Unterlagen Einsicht zu gewähren.
+(4) Bis zum 15. April jeden Jahres hat der Jagdausschuss ein Verzeichnis der auf die einzelnen Grundbesitzerinnen und Grundbesitzer nach dem zugrundegelegten Maßstab (Abs. 1) entfallenden Anteile durch zwei Wochen im Gemeindeamt zur öffentlichen Einsicht aufzulegen. Die Auflage ist mit dem Beifügen kundzumachen, dass Beschwerden gegen die Feststellung der Anteile innerhalb zweier Wochen, von dem Anschlag der Kundmachung an gerechnet, schriftlich bei der Obfrau oder dem Obmann des Jagdausschusses einzubringen sind. Eingebrachte Beschwerden sind von der Obfrau oder dem Obmann des Jagdausschusses ohne Verzug der Bezirksverwaltungsbehörde vorzulegen, die hierüber entscheidet. Die Gemeinde hat dem Jagdausschuss in die zur Berechnung der Pachtbetragsanteile erforderlichen Unterlagen Einsicht zu gewähren.
 (5) Nach rechtskräftiger Bestimmung der Anteile hat die Obfrau oder der Obmann des Jagdausschusses in ortsüblicher Weise kundzumachen, dass die Grundbesitzerinnen und Grundbesitzer ihre Anteile binnen einer kalendermäßig festzusetzenden Frist von sechs Monaten beheben können. Anteilsbeträge, die binnen dieser Frist nicht behoben werden, verfallen zu Gunsten der Jagdgenossenschaft.
 (5a) Die Bezirksverwaltungsbehörde kann die Frist nach Abs. 5 auf Antrag der Grundbesitzerin oder des Grundbesitzers bei Vorliegen eines wichtigen Grundes um bis zu drei Monate verlängern. Ein wichtiger Grund liegt insbesondere dann vor, wenn die Ausbreitung einer Epidemie oder vergleichbare Ereignisse die rechtzeitige Behebung der Anteile maßgeblich erschweren und diese Ereignisse weder vorsätzlich noch grob fahrlässig von den Beteiligten herbeigeführt worden ist.
-(6) Entgegen der vorstehenden Bestimmungen kann der Jagdausschuss eine andere Verwendung des Pachtbetrages beschließen, wenn die vorgesehene Verwendung im allgemeinen Interesse der Land- und Forstwirtschaft liegt, der Bewirtschaftung der land- und forstwirtschaftlichen Grundstücke dienlich ist, zur Bestreitung der Kosten, die für die im Genossenschaftsjagdgebiet liegenden Grundstücke anfallen erforderlich ist, oder der Lebensraumverbesserung dient. Ein solcher Beschluss ist innerhalb von vier Wochen nach Erlag des jährlichen Pachtbetrages zu fassen und bedarf der Zustimmung von mindestens zwei Dritteln sämtlicher Mitglieder des Jagdausschusses. Der Beschluss ist unverzüglich zwei Wochen hindurch zur allgemeinen Einsicht aufzulegen und an der Amtstafel der Gemeinde anzuschlagen. Er tritt nur dann in Kraft, wenn nicht mehr als 35% der sonst Bezugsberechtigten - nach der Fläche gerechnet - dagegen Widerspruch erhebt. Darauf ist in der Verlautbarung hinzuweisen.
+(6) Entgegen der vorstehenden Bestimmungen kann der Jagdausschuss eine andere Verwendung des Pachtbetrages beschließen, wenn die vorgesehene Verwendung im allgemeinen Interesse der Land- und Forstwirtschaft liegt, der Bewirtschaftung der land- und forstwirtschaftlichen Grundstücke dienlich ist, zur Bestreitung der Kosten, die für die im Genossenschaftsjagdgebiet liegenden Grundstücke anfallen erforderlich ist, oder der Lebensraumverbesserung dient. Ein solcher Beschluss ist bis zum 31. März jeden Jahres zu fassen und bedarf der Zustimmung von mindestens zwei Dritteln der abgegebenen Stimmen. Der Beschluss ist unverzüglich zwei Wochen hindurch zur allgemeinen Einsicht aufzulegen und an der Amtstafel der Gemeinde anzuschlagen. Er tritt nur dann in Kraft, wenn nicht mehr als 35% der sonst Bezugsberechtigten - nach der Fläche gerechnet - dagegen Widerspruch erhebt. Darauf ist in der Verlautbarung hinzuweisen.
 (7) Bei einem gemeinschaftlichen Genossenschaftsjagdgebiet hat der Jagdausschuss einen Beschluss im Sinne des Abs. 6 für jeden zu einer Gemeinde gehörenden Teil des gemeinschaftlichen Genossenschaftsjagdgebietes gesondert zu fassen, falls nicht sämtliche Mitglieder des Jagdausschusses der anderen als der im Abs. 1 genannten Verwendung des Pachtbetrages zustimmen.
 (8) Die Aufteilung oder andere Verwendung des Pachtbetrages darf erst nach Eintritt der Rechtswirksamkeit der Verpachtung bzw. nach Ablauf des Jagdjahres erfolgen.
 
@@ -708,15 +709,16 @@ mit sich zu führen und diese auf Verlangen dem Jagdschutzorgan oder den Organen
 (4) Jagdpächterinnen und Jagdpächter und Eigenjagdberechtigte, die das Eigenjagdgebiet nicht verpachtet und keine Jagdverwalterin oder keinen Jagdverwalter im Sinne des § 59 bestellt haben, haben sich innerhalb von zwei Monaten nach Beginn des Jagdjahres eine Jagdkarte zu lösen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"LBG40024661","since":"2022-10-01","amended_by":"LGBl. Nr. 31/2022"} -->
+<!-- {"label":"§ 61","id":"LBG40026685","since":"2024-07-04","amended_by":"LGBl. Nr. 37/2024"} -->
 
 **§ 61**
 **Jagdkarte**
-(1) Die Jagdkarte hat Gültigkeit für das Bundesland Burgenland. Sie ist gültig, wenn sie für das laufende Jagdjahr den Nachweis über die Bezahlung der Jagdkartenabgabe und über den Bestand einer Jagdhaftpflichtversicherung enthält. Durch Einzahlung im laufenden Jagdjahr vor Ausübung der Jagd, spätestens aber bis zum 1. März des jeweiligen Jagdjahres, behält die Jagdkarte ihre Gültigkeit. Bei Neuanträgen ist die Jagdkarte ab dem Zeitpunkt der Ausstellung gültig. Der Bestand einer Jagdhaftpflichtversicherung wird durch Bezahlung des Beitrages an den Burgenländischen Landesjagdverband bis zum 31. Dezember 2021 nachgewiesen. Ab 1. Jänner 2022 wird die Jagdhaftpflichtversicherung und deren Einhebung durch das Land Burgenland organisiert.
+(1) Die Jagdkarte hat Gültigkeit für das Bundesland Burgenland. Sie ist gültig, wenn sie für das laufende Jagdjahr den Nachweis über die Bezahlung der Jagdkartenabgabe und über den Bestand einer Jagdhaftpflichtversicherung enthält. Durch Einzahlung im laufenden Jagdjahr vor Ausübung der Jagd, spätestens aber bis zum 1. März des jeweiligen Jagdjahres, behält die Jagdkarte ihre Gültigkeit. Bei Neuanträgen ist die Jagdkarte ab dem Zeitpunkt der Ausstellung gültig. Ab 1. Jänner 2022 wird die Jagdhaftpflichtversicherung und deren Einhebung durch das Land Burgenland organisiert.
 (2) Die Mindestversicherungssumme für die Jagdhaftpflichtversicherung wird unter Bedachtnahme auf die schutzwürdigen Interessen der durch einen Jagdunfall betroffenen Personen, auf die wirtschaftlichen Verhältnisse und auf die durch die Jagdausübung möglicherweise entstehenden Schäden - mit Ausnahme der Jagd- und Wildschäden - durch Verordnung der Landesregierung bestimmt.
 (3) Voraussetzung für das Erlangen der Jagdkarte ist
 - 1. das Nichtvorliegen eines Verweigerungsgrundes (§ 64),
-- 2. die jagdliche Eignung der Bewerberin oder des Bewerbers.
+- 2. die jagdliche Eignung der Bewerberin oder des Bewerbers,
+- 3. eine nach den waffenrechtlichen Vorschriften erforderliche Ausnahmebewilligung zum Besitz von Jagdwaffen und Jagdmunition.
 (4) Bei erstmaliger Bewerbung um eine Jagdkarte hat die Bewerberin oder der Bewerber den Nachweis der jagdlichen Eignung durch die erfolgreiche Ablegung einer Prüfung vor einer bei der Bezirksverwaltungsbehörde einzurichtenden Prüfungskommission zu erbringen (Jagdprüfung).
 (5) Der Nachweis der jagdlichen Eignung gilt auch als erbracht, wenn die Bewerberin oder der Bewerber im Besitze einer gültigen Jagdkarte für ein anderes Bundesland ist. Erfolgreich abgelegte Prüfungen an der Universität für Bodenkultur oder der erfolgreiche Abschluss einer öffentlichen oder mit Öffentlichkeitsrecht ausgestatteten Schule ersetzen die Jagdprüfung voll oder zum Teil, wenn die Landesregierung durch Verordnung feststellt, dass diese Prüfungen auf Grund der Studien(Lehr)pläne den in § 63 angeführten Prüfungsstoff voll oder zum Teil umfassen.
 (6) Von Staatsangehörigen aus EU-Mitgliedstaaten oder EWR-Vertragsstaaten oder der Schweizerischen Eidgenossenschaft kann der Nachweis der jagdlichen Eignung auch durch Vorlage eines Nachweises (in beglaubigter Übersetzung) erbracht werden, der zur Jagdausübung in seinem Wohnsitzstaat berechtigt. Von österreichischen Staatsbürgerinnen und Staatsbürgern, die einen Wohnsitz ausschließlich in einem solchen Staat haben, kann der Nachweis der jagdlichen Eignung auch durch Vorlage eines Nachweises (in beglaubigter Übersetzung) erbracht werden, der zur Jagdausübung im Staat ihres Wohnsitzes berechtigt. Für die übrigen Staatsangehörigen gilt der Nachweis der jagdlichen Eignung erbracht, wenn sie in den letzten 20 Jahren wenigstens einmal im Besitz einer gültigen Jagdkarte eines Staates waren, in dem vor Ausstellung der ersten Jagdkarte die erfolgreiche Ablegung einer gleichartigen jagdlichen Eignungsprüfung vorgeschrieben ist. Als gleichartig ist eine jagdliche Eignungsprüfung anzusehen, wenn sie im Wesentlichen die Prüfungsthemen des § 63 Abs. 4 beinhaltet.
@@ -740,18 +742,18 @@ mit sich zu führen und diese auf Verlangen dem Jagdschutzorgan oder den Organen
 (6) Die Bezirksverwaltungsbehörde hat die Ausstellung von Jagdgastkarten für längstens drei Jahre zu verbieten oder bereits ausgestellte Jagdgastkarten ohne Rückersatz der hiefür entrichteten Jagdkartenabgabe einzuziehen, wenn die oder der Jagdausübungsberechtigte wegen Übertretung der Vorschriften dieses Gesetzes bestraft wurde.
 
 ## § 63
-<!-- {"label":"§ 63","id":"LBG40023393","since":"2021-02-27","amended_by":"LGBl. Nr. 8/2021"} -->
+<!-- {"label":"§ 63","id":"LBG40026686","since":"2024-07-04","amended_by":"LGBl. Nr. 37/2024"} -->
 
 **§ 63**
 **Jagdprüfung**
 (1) Zur Jagdprüfung dürfen nur Personen zugelassen werden,
-- 1. die das 16. Lebensjahr vollendet haben. Prüfungswerberinnen und Prüfungswerber vom vollendeten 16. bis zum vollendeten 18. Lebensjahr dürfen zur Prüfung nur zugelassen werden, wenn sie die Zustimmung der gesetzlichen Vertretung und eine nach den waffenrechtlichen Vorschriften erforderliche Ausnahmebewilligung zum Besitz von Jagdwaffen und Jagdmunition nachweisen;
+- 1. die das 16. Lebensjahr vollendet haben. Prüfungswerberinnen und Prüfungswerber vom vollendeten 16. bis zum vollendeten 18. Lebensjahr dürfen zur Prüfung nur zugelassen werden, wenn sie die Zustimmung der gesetzlichen Vertretung nachweisen;
 - 2. bei denen keine Gründe für die Verweigerung der Jagdkarte gemäß § 64 vorliegen;
 - 3. die eine Bestätigung über den Besuch eines Erste-Hilfe-Kurses vorlegen. Diese Voraussetzung entfällt für Personen, die nachweisen, dass sie bereits auf Grund einer beruflichen Ausbildung ausreichende Kenntnisse in Erster Hilfe haben;
 - 4. die die Prüfungsgebühr entrichtet haben.
 (2) Über das Ansuchen auf Zulassung entscheidet die nach dem Hauptwohnsitz der Prüfungswerberin oder des Prüfungswerbers zuständige Bezirksverwaltungsbehörde, wenn der Hauptwohnsitz außerhalb des Bundeslandes Burgenland liegt, die Bezirksverwaltungsbehörde, bei der die Prüfungswerberin oder der Prüfungswerber zur Ablegung der Jagdprüfung angesucht hat. Erfolgt die Vorbereitung auf die Prüfung im Rahmen einer Schulausbildung in einer öffentlichen oder mit Öffentlichkeitsrecht ausgestatteten Schule, kann auf Antrag der Prüfungswerberin oder des Prüfungswerbers bei der Bezirksverwaltungsbehörde die Prüfung abgelegt werden, in deren Zuständigkeitsbereich die Schule liegt.
-(3) Die Prüfung findet vor einer Prüfungskommission statt. Die Prüfungskommission besteht aus der vorsitzenden Bezirkshauptfrau oder dem vorsitzenden Bezirkshauptmann oder einer oder einem von ihr oder ihm bestellten rechtskundigen Bediensteten, der Bezirksjägermeisterin oder dem Bezirksjägermeister, im Verhinderungsfall kann die Landesjägermeisterin oder der Landesjägermeister eine andere Bezirksjägermeisterin oder einen anderen Bezirksjägermeister entsenden, und einer veterinärmedizinischen Amtssachverständigen oder einem veterinärmedizinischen Amtssachverständigen. In den Städten mit eigenem Statut Eisenstadt und Rust steht die Funktion des Vorsitzes der Bürgermeisterin oder dem Bürgermeister oder einer oder einem von ihr oder ihm bestellten rechtskundigen Bediensteten zu.
-(4) Die Prüfung ist nicht öffentlich; alle Prüflinge können jedoch eine Vertrauensperson beiziehen. Die Prüfung besteht aus einem theoretischen und einem praktischen Teil. Die Prüfungswerberin oder der Prüfungswerber hat zunächst in einem 45 Minuten nicht übersteigenden mündlichen Teil der Prüfung die zur ordnungsgemäßen Ausübung der Jagd unerlässlichen Kenntnisse in folgenden Prüfungsgegenständen vor der Kommission nachzuweisen:
+(3) Die Prüfung findet vor einer Prüfungskommission statt. Die Prüfungskommission besteht aus der vorsitzenden Bezirkshauptfrau oder dem vorsitzenden Bezirkshauptmann oder einer oder einem von ihr oder ihm bestellten rechtskundigen Bediensteten, der Bezirksjägermeisterin oder dem Bezirksjägermeister und einer veterinärmedizinischen Amtssachverständigen oder einem veterinärmedizinischen Amtssachverständigen. In den Städten mit eigenem Statut Eisenstadt und Rust steht die Funktion des Vorsitzes der Bürgermeisterin oder dem Bürgermeister oder einer oder einem von ihr oder ihm bestellten rechtskundigen Bediensteten zu.
+(4) Die Prüfung ist nicht öffentlich; alle Prüflinge können jedoch eine Begleitperson beiziehen. Die Prüfung besteht aus einem theoretischen und einem praktischen Teil. Die Prüfungswerberin oder der Prüfungswerber hat zunächst in einem 45 Minuten nicht übersteigenden mündlichen Teil der Prüfung die zur ordnungsgemäßen Ausübung der Jagd unerlässlichen Kenntnisse in folgenden Prüfungsgegenständen vor der Kommission nachzuweisen:
 - 1. die für die Ausübung der Jagd maßgebenden Rechtsvorschriften einschließlich der grundlegenden Bestimmungen des Natur-, Tier- und Umweltschutzrechtes sowie des Forstrechtes und Waffenrechtes,
 - 2. die Handhabung der gebräuchlichen Jagdwaffen und Munition sowie die hiebei zu beobachtenden Vorsichtsmaßregeln,
 - 3. die Erkennungsmerkmale und Lebensweise des heimischen Wildes,
@@ -843,7 +845,7 @@ Wenn Umstände, derentwegen die Ausstellung einer Jagdkarte zu verweigern ist, e
 Die Landesregierung hat Form und Inhalt der zu verwendenden Vordrucke für die vorläufigen Jagdkarten, Jagdkarten, Jagdgastkarten und Jagderlaubnisscheine mit Verordnung zu regeln.
 
 ## § 70
-<!-- {"label":"§ 70","id":"LBG40018958","since":"2017-05-01"} -->
+<!-- {"label":"§ 70","id":"LBG40026687","since":"2024-07-04","amended_by":"LGBl. Nr. 37/2024"} -->
 
 **VII. Hauptstück**
 **Jagdschutz und Jagdschutzorgane**
@@ -853,7 +855,7 @@ Die Landesregierung hat Form und Inhalt der zu verwendenden Vordrucke für die v
 (2) Die zur Ausübung des Jagdschutzes berufenen Organe sind demnach insbesondere verpflichtet, in ihrem dienstlichen Wirkungskreis
 - 1. Personen, die des Wilddiebstahls verdächtig sind oder jagdrechtlichen Vorschriften zuwiderhandeln, anzuhalten, ihre Identität festzustellen und ihnen gefangenes oder erlegtes Wild, Eier des Federwildes, Abwurfstangen, Waffen, Fanggeräte, Speichermedien, Fotofallen sowie Hunde und Frettchen abzunehmen;
 - 2. die Interessen des Naturschutzes wahrzunehmen.
-(3) Jagdschutzorgane sind ermächtigt, wildernde Hunde sowie Katzen, welche in einer Entfernung von mehr als 200 m von Wohn- und Wirtschaftsgebäuden in Feld oder Wald umherstreunen, zu töten. Das Recht zur Tötung von Hunden besteht nicht gegenüber Jagd-, Blinden-, Polizei- und Hirtenhunden, wenn sie als solche erkennbar sind, für die ihnen zukommenden Aufgaben verwendet werden und sich nur vorübergehend der Einwirkung ihrer Besitzerinnen und Besitzer entzogen haben;
+(3) Jagdschutzorgane sind ermächtigt, wildernde Hunde sowie Katzen, welche in einer Entfernung von mehr als 200 m von Wohn- und Wirtschaftsgebäuden in Feld oder Wald umherstreunen, zu töten. Das Recht zur Tötung von Hunden besteht nicht gegenüber Jagd-, Assistenz-, Polizei- und Hirtenhunden, wenn sie als solche erkennbar sind, für die ihnen zukommenden Aufgaben verwendet werden und sich nur vorübergehend der Einwirkung ihrer Besitzerinnen und Besitzer entzogen haben;
 (4) Jagdausübungsberechtigte sind ebenso wie Jagdschutzorgane zum Abschuss von Raubzeug berechtigt.
 (5) Den Eigentümerinnen und Eigentümern der gemäß Abs. 3 getöteten Hunde und Katzen gebührt kein Schadenersatz. Jeder Abschuss eines Hundes ist der Besitzerin oder dem Besitzer, oder wenn diese oder dieser nicht bekannt ist, dem Gemeindeamt, in dessen Gemeindebereich der Hund abgeschossen wurde, innerhalb einer Woche zu melden.
 (6) Die Landesregierung kann zusätzlich mit Verordnung die Aufgaben des Jagdschutzes gemäß Abs. 1 bis 4 näher bestimmen.
@@ -908,7 +910,7 @@ Die Landesregierung hat Form und Inhalt der zu verwendenden Vordrucke für die v
 (4) Bei jeglicher Beendigung der Tätigkeit des Jagdschutzorganes ist der Vermerk der Bestellung auf der Jagdkarte durch die Bezirksverwaltungsbehörde zu löschen. Das Dienstabzeichen ist vom Jagdschutzorgan unverzüglich der Bezirksverwaltungsbehörde vorzulegen.
 
 ## § 75
-<!-- {"label":"§ 75","id":"LBG40023397","since":"2021-02-27","amended_by":"LGBl. Nr. 8/2021"} -->
+<!-- {"label":"§ 75","id":"LBG40026688","since":"2024-07-04","amended_by":"LGBl. Nr. 37/2024"} -->
 
 **§ 75**
 **Prüfung zum Jagdschutzorgan**
@@ -921,7 +923,7 @@ Die Landesregierung hat Form und Inhalt der zu verwendenden Vordrucke für die v
 - 1. dem Vorsitz
   - a) der Bezirkshauptfrau oder dem Bezirkshauptmann oder einer oder einem von ihr oder ihm bestellten rechtskundigen Bediensteten oder
   - b) in Städten mit eigenem Statut aus der Bürgermeisterin oder dem Bürgermeister oder einer oder einem rechtskundigen Bediensteten des Magistrates;
-- 2. der Bezirksjägermeisterin oder dem Bezirksjägermeister, im Verhinderungsfall kann die Landesjägermeisterin oder der Landesjägermeister eine andere Bezirksjägermeisterin oder einen anderen Bezirksjägermeister entsenden und
+- 2. der Bezirksjägermeisterin oder dem Bezirksjägermeister und
 - 3. einer veterinärmedizinischen Amtssachverständigen oder einem veterinärmedizinischen Amtssachverständigen.
 (4) Die Landesregierung hat durch Verordnung die näheren Vorschriften über die Prüfung zu regeln, und zwar
 - 1. über den Prüfungsstoff und die Fortbildungskurse,
@@ -1020,7 +1022,7 @@ Die Ausnahmebewilligung ist unter der Voraussetzung zu erteilen, dass die Popula
 (6) Für die in Verkehr gesetzten Eier ist der von der Landesregierung im Verordnungsweg näher zu regelnde Nachweis der Herkunft und des Aufzuchtzweckes erforderlich. Der Nachweis der Herkunft und des Aufzuchtzweckes hat zu enthalten: Name und Wohnort der Eigentümerin oder des Eigentümers des Federwildes, Standort des Betriebes, in dem das Federwild gehalten wird, Art des Federwildes, Tag, an dem die Eier in Verkehr gesetzt wurden, Name und Wohnort der Empfängerin oder des Empfängers, Ort und Zweck der Aufzucht.
 
 ## § 82
-<!-- {"label":"§ 82","id":"LBG40023482","since":"2021-03-12","amended_by":"LGBl. Nr. 11/2021"} -->
+<!-- {"label":"§ 82","id":"LBG40026689","since":"2024-07-04","amended_by":"LGBl. Nr. 37/2024"} -->
 
 **IX. Hauptstück**
 **Vorschriften für die Jagdbetriebsführung**
@@ -1037,9 +1039,9 @@ Die Ausnahmebewilligung ist unter der Voraussetzung zu erteilen, dass die Popula
 - 4. eine Aufgliederung des zum Abschuss beantragten Rehwildes in männliche und weibliche Stücke, ausgenommen die im Laufe des Jagdjahres gesetzten Kitze;
 - 5. eine Aufteilung der Trophäen tragenden Wildstücke in Altersklassen;
 - 6. die Wildschadenssituation im Jagdgebiet (insbesondere die Anzahl der bekannt gewordenen Wildschäden, das Ausmaß der geschädigten Flächen oder der Schadenssumme und deren Kulturgattung und die schädigende Wildart).
-(4) Bei Rehwild ist der Abschussplan von der oder dem Jagdausübungsberechtigten und von der Obfrau oder dem Obmann des Jagdausschusses bei Genossenschaftsjagdgebieten oder von der Verpächterin oder dem Verpächter eines Eigenjagdgebietes zu unterfertigen. Der so vorgelegte Abschussplan ist bei Rehwild zu erfüllen, sofern die Bezirksverwaltungsbehörde den Parteien des Verfahrens nicht bis längstens 1. April eine Entscheidung über die Abschussverfügung zustellt. Fehlt die Unterschrift der Verpächterin oder des Verpächters, so hat die Behörde den Abschussplan für Rehwild ebenso zu verfügen, wie bei nicht rechtzeitiger, mangelhafter oder nicht dem Abs. 5 entsprechender Vorlage durch die oder den Jagdausübungsberechtigten.
+(4) Bei Rehwild ist der Abschussplan von der oder dem Jagdausübungsberechtigten und von der Obfrau oder dem Obmann des Jagdausschusses bei Genossenschaftsjagdgebieten oder von der Verpächterin oder dem Verpächter eines Eigenjagdgebietes zu unterfertigen. Der so vorgelegte Abschussplan ist bei Rehwild zu erfüllen, sofern nach Zustimmung der Bezirksjägermeisterin oder des Bezirksjägermeisters die Bezirksverwaltungsbehörde den Parteien des Verfahrens nicht bis längstens 1. April eine Entscheidung über die Abschussverfügung zustellt. Fehlt die Unterschrift der Verpächterin oder des Verpächters, so hat die Behörde den Abschussplan für Rehwild ebenso zu verfügen, wie bei nicht rechtzeitiger, mangelhafter oder nicht dem Abs. 5 entsprechender Vorlage durch die oder den Jagdausübungsberechtigten.
 (5) Lässt der Abschussplan für Rehwild im Aufbau der Altersklassen und des Geschlechtsverhältnisses einen qualitativ guten, der Größe und den Äsungsverhältnissen der Planungseinheit angepassten und den Interessen der Land- und Forstwirtschaft nicht widersprechenden Wildstand erwarten, so ist er zur Kenntnis zu nehmen und gilt als genehmigt.
-(6) Für alle abschussplanpflichtigen Schalenwildarten außer Rehwild hat die Bezirksverwaltungsbehörde für einen dreijährigen Planungszeitraum ohne unnötigen Aufschub bis 1. April des ersten, vierten und siebenten Jagdjahres der Jagdperiode einen Abschussplan im Sinne des Abs. 5 zu verfügen, wobei beim Rotwild die Verfügung in der Form zu ergehen hat, dass Kahlwild als Mindestabschuss und Hirsche als Höchstabschuss zu verfügen sind. Als kleinste Planungseinheit für den Wildbestand gilt dabei der Hegering. Dabei ist eine Sachverständige oder ein Sachverständiger aus dem Bereich Forst und Jagd beizuziehen, die Burgenländische Landwirtschaftskammer, die Hegeringleiterin oder der Hegeringleiter oder eine von ihr oder ihm im Hegering einvernehmlich bestimmte und von der Hegeringleiterin oder vom Hegeringleiter namhaft gemachte Person, die über die Wildstandverhältnisse und jagdlichen Planungsgrundlagen Auskunft geben kann, zu hören.
+(6) Für alle abschussplanpflichtigen Schalenwildarten außer Rehwild hat die Bezirksverwaltungsbehörde auf Vorschlag der Bezirksjägermeisterin oder des Bezirksjägermeisters für einen dreijährigen Planungszeitraum ohne unnötigen Aufschub bis 1. April des ersten, vierten und siebenten Jagdjahres der Jagdperiode einen Abschussplan im Sinne des Abs. 5 zu verfügen, wobei beim Rotwild die Verfügung in der Form zu ergehen hat, dass Kahlwild als Mindestabschuss und Hirsche als Höchstabschuss zu verfügen sind. Als kleinste Planungseinheit gilt der Hegering. Die Burgenländische Landwirtschaftskammer und die Hegeringleiterin oder der Hegeringleiter oder eine von ihr oder ihm im Hegering einvernehmlich bestimmte und von der Hegeringleiterin oder vom Hegeringleiter namhaft gemachte Person, die über die Wildstandverhältnisse und jagdliche Planungsgrundlagen Auskunft geben kann, sind dabei von der Bezirksjägermeisterin oder dem Bezirksjägermeister zu hören.
 (7) In Gebieten, in denen eine Hege des abschussplanpflichtigen Schalenwildes im Hinblick auf die Interessen der Land- und Forstwirtschaft nicht vertretbar ist, hat die Bezirksverwaltungsbehörde über Antrag der oder des Jagdausübungsberechtigten oder von Amts wegen ohne Rücksicht auf den Wildstand, der auch durch Rückschlüsse auf den getätigten Abschuss ermittelt werden kann, Abschüsse in jenem Ausmaß zu genehmigen oder zu verfügen, die eine Ausbreitung oder Vermehrung der betreffenden Wildart hintanhalten oder eine wirksame Verminderung des Wildbestandes ermöglichen.
 (8) Für Gebiete gemäß Abs. 7 sowie für Jagdgebiete, die wegen ihres geringen Flächenausmaßes bei Schalenwild ausgenommen Rehwild einen biologisch richtigen Altersklassenaufbau und die Regulierung eines ausgewogenen Geschlechterverhältnisses nicht zulassen, ist der Abschuss bestimmter Wildstücke für mehrere aneinandergrenzende Jagdgebiete mit der Auflage zu verfügen, dass die Erfüllung des Abschusses in einem dieser Jagdgebiete den Abschuss in den anderen Jagdgebieten ausschließt.
 (9) Im Verfahren betreffend den Abschussplan kommt den Jagdausübungsberechtigten und den Verpächterinnen und Verpächtern Parteistellung zu. Die aufschiebende Wirkung einer Beschwerde gegen die Genehmigung des Abschussplanes oder gegen die Verfügung des Abschusses kann dann ausgeschlossen werden, wenn die vorzeitige Vollstreckung aus zwingenden Gründen des öffentlichen Interesses geboten ist und nach Abwägung aller berührten Interessen, insbesondere des seuchenhygienischen Interesses mit dem Vollzug oder mit der Ausübung der mit Bescheid eingeräumten Berechtigung für die anderen Parteien kein unverhältnismäßiger Nachteil verbunden wäre. Sofern hinsichtlich des Ausschlusses der aufschiebenden Wirkung in einer gesonderten Entscheidung abgesprochen wird, kommt einer dagegen erhobenen Beschwerde keine aufschiebende Wirkung zu.
@@ -1053,7 +1055,7 @@ Die Ausnahmebewilligung ist unter der Voraussetzung zu erteilen, dass die Popula
 (14) Die Bezirksverwaltungsbehörde hat auf Antrag der oder des Jagdausübungsberechtigten, der Verpächterin oder des Verpächters oder von Amts wegen den von ihr verfügten oder genehmigten Abschuss abzuändern, wenn dies in Folge Gefährdung einer Wildart durch Naturkatastrophen oder Seuchen, auf Grund der Wildschadensituation oder aus wildbiologischen oder jagdwirtschaftlichen Gründen erforderlich erscheint.
 
 ## § 83
-<!-- {"label":"§ 83","id":"LBG40023483","since":"2021-03-12","amended_by":"LGBl. Nr. 11/2021"} -->
+<!-- {"label":"§ 83","id":"LBG40026758","since":"2024-07-04","amended_by":"LGBl. Nr. 38/2024"} -->
 
 **§ 83**
 **Sonderbestimmungen zum Schutz von Weinbaukulturen**
@@ -1078,13 +1080,14 @@ beauftragen. Die Beauftragung hat auch die Verpflichtung zur Führung von Aufzei
 (6) Die Gemeinde hat eine Zusammenfassung der in ihrem Bereich von den beauftragten Personen erstatteten Meldungen in eine Liste, die das Meldedatum, den Meldezeitraum, die Anzahl der gemeldeten Abschüsse und die Namen der Meldeverpflichteten enthält, einzutragen und diese Zusammenfassung der Landesregierung bis 31. Dezember des laufenden Jahres zu übermitteln.
 
 ## § 84
-<!-- {"label":"§ 84","id":"LBG40023399","since":"2021-02-27","amended_by":"LGBl. Nr. 8/2021"} -->
+<!-- {"label":"§ 84","id":"LBG40026690","since":"2024-07-04","amended_by":"LGBl. Nr. 37/2024"} -->
 
 **§ 84**
 **Durchführung des Abschussplanes**
 (1) Die oder der Jagdausübungsberechtigte hat den genehmigten oder verfügten Abschussplan in Zahl und Gliederung jährlich einzuhalten, wobei bei jenen Wildarten, für die ein Mindestabschuss vorgegeben ist, in jedem Jahr eine Übererfüllung des Mindestabschusses von 20% zulässig ist, wobei auf ganze Stücke aufzurunden ist. Jede Unterschreitung des Abschusses ist in der Abschussliste zu begründen.
 (2) Auf den bewilligten Abschussplan oder auf die Abschussverfügung ist jedes im Jagdgebiet ab Beginn des Jagdjahres erlegte oder gefallene Wildstück ohne Rücksicht auf dessen Verwertbarkeit anzurechnen.
 (3) Kümmerndes, offensichtlich krankes oder sichtbar verletztes Wild darf unbeschadet der Bestimmungen des Tierseuchengesetzes - TSG, RGBl. Nr. 177/1909, in der Fassung des Gesetzes BGBl. I Nr. 163/2015 über den genehmigten Abschussplan selbst während der Schonzeit erlegt werden, wenn dies zur Gesunderhaltung des Bestandes oder zur Behebung von Qualen des Wildes unerlässlich ist. Die Erlegung ist unverzüglich nach dem Abschuss unter Darlegung der hiefür maßgebenden Gründe der Bezirksverwaltungsbehörde bekannt zu geben und ihr oder ihm auf Verlangen vorzulegen. Für verletzte Stücke ist ein tierärztliches Gutachten über die Art und Ursache der Verletzung der Anzeige anzuschließen.
+(4) Erlegte Wildtiere, deren Schusszeit nicht mit dem Jagdjahr endet, sind jener Abschussliste des Jagdjahres hinzuzuzählen, für das der Abschussplan verfügt wurde. Zu Beginn einer Jagdperiode dürfen vom Jagdausübungsberechtigten Wildtiere abschussplanpflichtiger Wildarten nur dann erlegt werden, wenn der Abschussplan des Vorjahres nicht zur Gänze erfüllt wurde, die Wildart nicht geschont ist und noch kein neuer Abschussplan vorliegt.
 
 ## § 85
 <!-- {"label":"§ 85","id":"LBG40023400","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
@@ -1098,13 +1101,13 @@ beauftragen. Die Beauftragung hat auch die Verpflichtung zur Führung von Aufzei
 (5) Für umfriedete Eigenjagdgebiete gilt ausschließlich die Bestimmung des § 10 Abs. 4.
 
 ## § 86
-<!-- {"label":"§ 86","id":"LBG40023401","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
+<!-- {"label":"§ 86","id":"LBG40026691","since":"2024-07-04","amended_by":"LGBl. Nr. 37/2024"} -->
 
 **§ 86**
 **Trophäenbewertung**
 (1) Die Bezirksverwaltungsbehörde hat zur Überprüfung und Bewertung der getätigten Abschüsse von Amts wegen oder auf Antrag der Hegeringleiterin oder des Hegeringleiters, der Jagdleiterin oder des Jagdleiters, der oder des Eigenjagdberechtigten oder der Jagdverwalterin oder des Jagdverwalters die Durchführung der Bewertung von Trophäen zu veranlassen.
-(2) Beim Rehwild erfolgt die Bewertung durch die Hegeringleiterin oder den Hegeringleiter und durch die Bezirksverwaltungsbehörde. Dabei sind von der Erlegerin oder dem Erleger die Trophäen der Rehböcke der Klasse I mit dem linken Unterkieferast und die Trophäen der Rehböcke der Klasse II zur Bewertung samt Trophäenanhänger vorzulegen. Die Bewertung ist durch die Bezirksverwaltungsbehörde zu organisieren.
-(3) Bei männlichem adultem Rot-, Dam- und Muffelwild erfolgt die Bewertung durch eine Kommission bestehend aus der jeweils zuständigen Hegeringleiterin oder dem jeweils zuständigen Hegeringleiter, der Bezirksjägermeisterin oder dem Bezirksjägermeister und einer Bezirksjägermeisterin oder einem Bezirksjägermeister eines anderen Bezirkes. Für die Bewertung sind beim Muffelwild die Trophäen, bei Rot- und Damwild neben den Trophäen auch der linke Unterkiefer der erlegten Hirsche von der Erlegerin oder dem Erleger vorzulegen. Die Rothirschtrophäen sind zusätzlich mit dem Oberkiefer samt Trophäenanhänger von der Erlegerin oder dem Erleger vorzulegen. Ist die Erlegerin oder der Erleger oder die oder der Jagdausübungsberechtigte mit dem Ergebnis der Bewertung durch die Bewertungskommission nicht einverstanden, ist von der Bezirksverwaltungsbehörde, in dem das Jagdgebiet liegt, auf Basis des Bewertungsergebnisses mit Bescheid zu entscheiden.
+(2) Beim Rehwild hat eine stichprobenweise Bewertung der im jeweiligen Hegering erlegten Rehböcke zu erfolgen. Die Auswahl der zu prüfenden Trophäen erfolgt durch die Bezirksjägermeisterin oder den Bezirksjägermeister auf Grund der Eintragungen in die gemäß § 85 zu führenden Abschusslisten. Dabei hat die Bezirksjägermeisterin oder der Bezirksjägermeister mit der Hegeringleiterin oder dem Hegeringleiter Termin und Ort vorzugeben, an dem von den Erlegerinnen und Erlegern die Trophäen der Rehböcke der Klasse I mit dem linken Unterkieferast und die Trophäen der Rehböcke der Klasse II zur Bewertung samt Trophäenanhänger vorzulegen sind. Über das Ergebnis der Bewertungen ist ein Protokoll anzufertigen, das bei der Bezirksverwaltungsbehörde zu hinterlegen und von dieser bis zum Ende der Jagdperiode aufzubewahren ist.
+(3) Bei männlichem adulten Rot-, Dam- und Muffelwild erfolgt die Bewertung durch die Bezirksjägermeisterin oder den Bezirksjägermeister und die jeweils zuständige Hegeringleiterin oder den jeweils zuständigen Hegeringleiter. Kann bei der Bewertung einer Trophäe kein einvernehmliches Ergebnis erzielt werden, ist eine Bezirksjägermeisterin oder ein Bezirksjägermeister eines anderen Bezirkes beizuziehen. § 3 Abs. 9 letzter Satz ist sinngemäß anzuwenden. Für die Bewertung sind beim Muffelwild die Trophäen, bei Rot- und Damwild neben den Trophäen auch der linke Unterkiefer der erlegten Hirsche von der Erlegerin oder dem Erleger vorzulegen. Die Rothirschtrophäen sind zusätzlich mit dem Oberkiefer samt Trophäenanhänger von der Erlegerin oder dem Erleger vorzulegen. Über das Ergebnis der Bewertung ist ein Protokoll anzufertigen, das bei der Bezirksverwaltungsbehörde zu hinterlegen und von dieser bis zum Ende der Jagdperiode aufzubewahren ist. Ist die Erlegerin oder der Erleger oder die oder der Jagdausübungsberechtigte mit dem Ergebnis der Bewertung nicht einverstanden, ist auf Antrag einer der genannten Personen von der Bezirksverwaltungsbehörde, in dem das Jagdgebiet liegt, auf Basis des Bewertungsergebnisses mit Bescheid zu entscheiden. Ein solcher Antrag kann binnen 14 Tagen ab Hinterlegung des Protokolls bei der Bezirksverwaltungsbehörde gestellt werden.
 (4) Die zu bewertenden Trophäen sind, soweit gemäß Abs. 3 vorgesehen, gemeinsam mit dem linken Unterkiefer während des laufenden und des folgenden Jagdjahres, längstens jedoch bis zur Beurteilung der Trophäe oder bis zum Abschluss eines etwaig anhängigen Verfahrens, von der oder dem Jagdausübungsberechtigten aufzubewahren und auf Verlangen der Behörde vorzulegen.
 (5) Der Bewertungstermin ist von der Bezirksverwaltungsbehörde, in der das Jagdgebiet liegt, im Einvernehmen mit der Hegeringleiterin oder dem Hegeringleiter festzulegen. Die Bewertung kann während des Jagdjahres erfolgen oder nach Abschluss des Jagdjahres spätestens bis zum 1. März des dem Jagdjahr folgenden Jahres. Nach Möglichkeit ist über die Vorgangsweise im Bescheid gemäß § 82 darüber abzusprechen. Die Vorlage hat an dem von der Behörde nach Rücksprache mit der Hegeringleiterin oder dem Hegeringleiter festgesetzten Ort zu erfolgen. Die vorgelegten Trophäen sind dauerhaft zu kennzeichnen.
 (6) Die Landesregierung hat mit Verordnung die Kriterien der Bewertung sowie ein Muster für die Trophäenanhänger betreffend Zuordnung der Erlegerin oder des Erlegers zur Trophäe festzulegen.
@@ -1140,11 +1143,11 @@ Die oder der Jagdausübungsberechtigte ist verpflichtet, für eine pflegliche un
 (9) Die Bestimmungen des Abs. 1 bis 8 gelten nicht für umfriedete Eigenjagdgebiete und Wildgehege.
 
 ## § 89
-<!-- {"label":"§ 89","id":"LBG40023403","since":"2021-02-27","amended_by":"LGBl. Nr. 8/2021"} -->
+<!-- {"label":"§ 89","id":"LBG40026692","since":"2024-07-04","amended_by":"LGBl. Nr. 37/2024"} -->
 
 **§ 89**
 **Jagdeinrichtungen**
-(1) Der oder dem Jagdausübungsberechtigten ist die Errichtung von Anlagen für den Jagdbetrieb, wie von Futterstellen, Kirrungen, ständigen Ansitzen, Jagdhütten, Jagdsteigen, Wildzäunen und dergleichen nur mit Zustimmung der Grundeigentümerin oder des Grundeigentümers gestattet. Die Bezirksverwaltungsbehörde hat jedoch auch ohne diese Zustimmung die Bewilligung zur Errichtung solcher Jagdeinrichtungen mit Ausnahme von Wildzäunen unbeschadet der nach anderen gesetzlichen Vorschriften etwa sonst noch erforderlichen Genehmigungen dann zu erteilen, wenn der Grundeigentümerin oder dem Grundeigentümer der Sachlage nach die Duldung der Anlage zugemutet werden kann. Diese Anlagen sind der nachfolgenden Pächterin oder dem nachfolgenden Pächter des jeweiligen Jagdgebietes auf Verlangen gegen angemessene Entschädigung zu überlassen. Bezüglich des Gegenstandes, des Umfanges und der Ermittlung der Entschädigung an die Grundeigentümerin oder den Grundeigentümer für die Duldung der Jagdeinrichtungen und für die Überlassung der Jagdeinrichtungen an die Jagdnachfolgerin oder den Jagdnachfolger gelten sinngemäß die Bestimmungen des Eisenbahn-Enteignungsentschädigungsgesetzes - EisbEG, BGBl. Nr. 71/1954, in der Fassung des Gesetzes BGBl. I Nr. 111/2010.
+(1) Der oder dem Jagdausübungsberechtigten ist die Errichtung von Anlagen für den Jagdbetrieb, wie von Futterstellen, Kirrungen, ständigen Ansitzen, Jagdhütten, Jagdsteigen, Wildzäunen und dergleichen nur mit Zustimmung der Grundeigentümerin oder des Grundeigentümers gestattet. Die Bezirksverwaltungsbehörde hat jedoch auch ohne diese Zustimmung die Bewilligung zur Errichtung solcher Jagdeinrichtungen mit Ausnahme von Wildzäunen unbeschadet der nach anderen gesetzlichen Vorschriften etwa sonst noch erforderlichen Genehmigungen dann zu erteilen, wenn der Grundeigentümerin oder dem Grundeigentümer der Sachlage nach die Duldung der Anlage zugemutet werden kann. Diese Anlagen sind der nachfolgenden Jagdausübungsberechtigten oder dem nachfolgenden Jagdausübungsberechtigten des jeweiligen Jagdgebietes auf Verlangen gegen angemessene Entschädigung zu überlassen. Bezüglich des Gegenstandes, des Umfanges und der Ermittlung der Entschädigung an die Grundeigentümerin oder den Grundeigentümer für die Duldung der Jagdeinrichtungen und für die Überlassung der Jagdeinrichtungen an die Jagdnachfolgerin oder den Jagdnachfolger gelten sinngemäß die Bestimmungen des Eisenbahn-Enteignungsentschädigungsgesetzes - EisbEG, BGBl. Nr. 71/1954, in der Fassung des Gesetzes BGBl. I Nr. 111/2010.
 (2) Die Benützung nichtöffentlicher Wege mit Fahrzeugen zum Zwecke der Wildbringung und der Wildfütterung ist gestattet, wenn öffentliche Wege nicht zur Verfügung stehen. Die Halterin oder der Halter nichtöffentlicher Wege ist nicht verpflichtet, dafür zu sorgen, dass sich die Wege in einem für diese Benützung geeigneten Zustand befinden. Sie oder er kann für Schäden, die von der oder dem Jagdausübungsberechtigten oder den in ihrem oder seinem Jagdbetrieb tätigen Personen verursacht wurden, eine Entschädigung beanspruchen, die im Streitfall von der Bezirksverwaltungsbehörde festzusetzen ist.
 (3) Herstellungen, die einwechselndes Wild behindern wieder auszuwechseln (Einsprünge), dürfen nicht errichtet werden. Ebenso ist die Errichtung von Zäunen für jagdliche Zwecke, die nicht zur Anlage von Wildgehegen und umfriedeten Eigenjagdgebieten dienen, und von anderen Hindernissen für den Wildwechsel verboten.
 (4) Jagdeinrichtungen, die nicht dem Gesetz entsprechen, sind von der oder dem Jagdausübungsberechtigten zu entfernen. Im Streitfall hat die Bezirksverwaltungsbehörde darüber bescheidmäßig zu entscheiden.
@@ -1206,7 +1209,7 @@ Wenn die oder der Jagdausübungsberechtigte und die von ihr oder ihm im Jagdbetr
 (3) Soweit dies zur Durchsetzung der Maßnahmen nach Abs. 2 erforderlich ist, hat die Behörde die Maßnahmen mit Bescheid vorzuschreiben. Abschussaufträge im Sinne des Abs. 2 kann sie auch ohne entsprechende Verordnungsregelung nach Abs. 2 mit Bescheid erteilen, wenn dies zur Vorbeugung und Bekämpfung von ansteckenden Wildkrankheiten bzw. zur Erhaltung eines gesunden Wildbestandes erforderlich ist. Vor Erteilung eines solchen Abschussauftrages ist jedenfalls eine veterinärmedizinische und eine wildbiologische Stellungnahme einzuholen. Der Abschussauftrag hat auf die notwendige Anzahl von Tieren zu lauten und eine angemessene Frist für den Abschuss zu enthalten.
 
 ## § 95
-<!-- {"label":"§ 95","id":"LBG40023405","since":"2021-02-27","amended_by":"LGBl. Nr. 8/2021"} -->
+<!-- {"label":"§ 95","id":"LBG40026693","since":"2024-07-04","amended_by":"LGBl. Nr. 37/2024"} -->
 
 **§ 95**
 **Verbote sachlicher Art**
@@ -1229,7 +1232,7 @@ Wenn die oder der Jagdausübungsberechtigte und die von ihr oder ihm im Jagdbetr
 - 8. Personen unter 14 Jahren zur Treibjagd zu verwenden;
 - 9. Schalenwild zu Einsprüngen anzulocken oder Schalenwild zu Anlockungszwecken in umzäunten Flächen zu halten;
 - 10. ohne Genehmigung der Landesregierung nicht autochthones Wild auszusetzen;
-- 11. Hochstände und Ansitze in einer geringeren Entfernung als 100 m von der Jagdgebietsgrenze ohne Zustimmung der oder des benachbarten Jagdausübungsberechtigten zu errichten und zu unterhalten, sofern es sich nicht um eine Grenze zu einem anderen Bundesland handelt, in dem keine gleichlautende Bestimmung besteht und keine Gegenseitigkeit vereinbart ist. Mobile, temporäre Hochstände und Ansitze dürfen in der Vegetationszeit von 1. März bis 1. November bis längstens 14 Tage nach der Ernte der Hauptfrucht auch an der Reviergrenze errichtet werden, sofern die Errichtung bei Feldern erfolgt, an die unmittelbar, also innerhalb von zehn Metern, Wald eines anderen Jagdgebietes angrenzt, die Errichtung zur Abwehr von Wildschäden erforderlich ist und diese Hochstände und Ansitze in der Zeit von 2. November bis Ende Februar entfernt werden;
+- 11. Hochstände und Ansitze in einer geringeren Entfernung als 100 m von der Jagdgebietsgrenze ohne Zustimmung der oder des benachbarten Jagdausübungsberechtigten zu errichten und zu unterhalten, sofern es sich nicht um eine Grenze zu einem anderen Bundesland oder Staat handelt, in dem keine gleichlautende Bestimmung besteht und keine Gegenseitigkeit vereinbart ist. Mobile, temporäre Hochstände und Ansitze dürfen in der Vegetationszeit von 1. März bis 1. November bis längstens 14 Tage nach der Ernte der Hauptfrucht auch an der Reviergrenze errichtet werden, sofern die Errichtung bei Feldern erfolgt, an die unmittelbar, also innerhalb von zehn Metern, Wald eines anderen Jagdgebietes angrenzt, die Errichtung zur Abwehr von Wildschäden erforderlich ist und diese Hochstände und Ansitze in der Zeit von 2. November bis Ende Februar entfernt werden;
 - 12. Wild aus Kraftfahrzeugen oder Luftfahrzeugen zu beschießen;
 - 13. Federwild aus fahrenden Booten zu beschießen;
 - 14. eingefangenes oder aufgezogenes Wild zu jagdlichen Zwecken auszuwildern. § 10 Abs. 6 bleibt von diesem Verbot unberührt;
@@ -1265,16 +1268,16 @@ An Orten, an denen die Jagd die Ordnung oder Sicherheit stören oder das Leben v
 Angrenzende Jagdgebiete oder Teile von angrenzenden Jagdgebieten, die ähnliche Lebensräume aufweisen und möglichst durch natürliche Grenzen von anderen Jagdgebieten abgeschlossen sind, sind in dem Umfang, als dies eine nachhaltige Jagdbewirtschaftung erfordert, zu einem Hegering zusammenzufassen. Die Bildung der Hegeringe hat nach Anhörung der betroffenen Hegeringleiterinnen und Hegeringleiter und des Bezirksjagdbeirates durch die örtlich zuständige Bezirksverwaltungsbehörde, wenn sich der Hegering aber über mehrere Verwaltungsbezirke erstrecken soll, durch die Landesregierung zu erfolgen.
 
 ## § 99
-<!-- {"label":"§ 99","id":"LBG40023408","since":"2023-02-01","amended_by":"LGBl. Nr. 8/2021"} -->
+<!-- {"label":"§ 99","id":"LBG40026694","since":"2024-07-04","amended_by":"LGBl. Nr. 37/2024"} -->
 
 **§ 99**
 **Hegeringleitung**
-(1) Für jeden Hegering sind eine Hegeringleiterin oder ein Hegeringleiter und bei Bedarf zwei Vertrauenspersonen für die Dauer der Jagdperiode zu wählen.
-(2) Die Wahl erfolgt durch die Einzelpächterin oder den Einzelpächter oder die Jagdleiterin oder den Jagdleiter oder die Eigenjagdberechtigte oder den Eigenjagdberechtigten oder die Jagdverwalterin oder den Jagdverwalter jener Reviere, die zu einem Hegering zusammengefasst sind, in geheimer Wahl für die Dauer der Jagdperiode. Jedem Jagdrevier steht eine Stimme zu. Die Wahl ist durch die Bezirksverwaltungsbehörde in einer Sitzung mit den Wahlberechtigten zu organisieren. Wahlvorschläge sind spätestens bis vor Beginn der Wahlhandlung bei der Vertreterin oder dem Vertreter der Bezirksverwaltungsbehörde abzugeben und haben die Zustimmung der Person, die sich der Wahl stellt, zu enthalten. Als gewählt gilt jene Person, bei Anwesenheit von zwei Dritteln der Stimmberechtigten, die die absolute Mehrheit auf sich vereinigen kann. Bei Stimmengleichheit entscheidet das Los. Zu der Sitzung, in der Wahlen stattfinden, ist acht Tage vorher nachweislich schriftlich einzuladen. Zu Hegeringleiterinnen oder Hegeringleitern und Vertrauenspersonen dürfen nur Jagdausübungsberechtigte aus dem Hegering gewählt werden. Scheidet die Hegeringleiterin oder der Hegeringleiter oder die allenfalls gewählten Vertrauenspersonen aus, ist eine neuerliche Wahl durchzuführen. Die Funktionsperiode endet dann mit dem Ende der Jagdperiode.
-(3) Wird trotz zweier getrennt abgehaltener Wahlversuche keine Hegeringleiterin oder kein Hegeringleiter gewählt, ist von der Bezirksverwaltungsbehörde eine Person aus den in Abs. 2 genannten Personen mit den Aufgaben vorübergehend zu betrauen.
+(1) Für jeden Hegering sind eine Hegeringleiterin oder ein Hegeringleiter und ein oder zwei Vertrauenspersonen für die Dauer der Jagdperiode zu wählen. Dabei ist von den Wahlberechtigten auch festzulegen, wer im Verhinderungsfall von den Vertrauenspersonen die Hegeringleiterin oder den Hegeringleiter vertritt.
+(2) Die Wahl erfolgt durch die Einzelpächterin oder den Einzelpächter oder die Jagdleiterin oder den Jagdleiter oder die Eigenjagdberechtigte oder den Eigenjagdberechtigten oder die Jagdverwalterin oder den Jagdverwalter jener Reviere, die zu einem Hegering zusammengefasst sind, in geheimer Wahl für die Dauer der Jagdperiode. Die Wahlberechtigten können sich dabei nach Vorlage einer schriftlichen Vollmacht vertreten lassen. Jedem Jagdrevier steht eine Stimme zu. Die Wahl ist durch die Bezirksverwaltungsbehörde in einer Sitzung mit den Wahlberechtigten zu organisieren. Wahlvorschläge sind spätestens bis vor Beginn der Wahlhandlung bei der Vertreterin oder dem Vertreter der Bezirksverwaltungsbehörde abzugeben und haben die Zustimmung der Person, die sich der Wahl stellt, zu enthalten. Als gewählt gilt - bei Anwesenheit von zwei Dritteln der Stimmberechtigten - jene Person, die die absolute Mehrheit auf sich vereinigen kann. Bei Stimmengleichheit entscheidet das Los. Zu der Sitzung, in der Wahlen stattfinden, ist acht Tage vorher nachweislich schriftlich einzuladen. Zu Hegeringleiterinnen oder Hegeringleitern und Vertrauenspersonen dürfen nur Personen gewählt werden, die die Voraussetzungen des § 34 Abs. 1 erfüllen. Scheidet die Hegeringleiterin oder der Hegeringleiter oder die allenfalls gewählten Vertrauenspersonen aus oder wird einer dieser Personen die Jagdkarte entzogen, ist eine neuerliche Wahl durchzuführen. Die Funktionsperiode endet dann mit dem Ende der Jagdperiode. Jede Person kann nur in einem Hegering zur Hegeringleiterin oder zum Hegeringleiter oder zur Vertrauensperson gewählt werden.
+(3) Wird trotz zweier getrennt abgehaltener Wahlversuche keine Hegeringleiterin oder kein Hegeringleiter gewählt, ist von der Bezirksverwaltungsbehörde eine Person aus der Mitte der Jagdausübungsberechtigten des Hegeringes vorübergehend mit den Aufgaben zu betrauen.
 (4) Die Hegeringleiterin oder der Hegeringleiter ist berechtigt, in die Abschusspläne und Abschusslisten jederzeit Einsicht zu nehmen und die im laufenden Jagdjahr erbeuteten Trophäen zu besichtigen.
 (5) Die Hegeringleiterin oder der Hegeringleiter hat die ihr oder ihm in diesem Gesetz übertragenen Aufgaben wahrzunehmen und die Interessen der Jagdreviere des Hegeringes zu vertreten.
-(6) Die Hegeringleiterin oder der Hegeringleiter hat zur Wahrnehmung ihrer oder seiner Obliegenheiten bei Bedarf, jedoch mindestens dreimal pro Kalenderjahr, alle Jagdleiterinnen und Jagdleiter und Jagdschutzorgane ihres oder seines Hegeringes zu einer Hegeringsitzung unter ihrem oder seinem Vorsitz schriftlich einzuladen.
+(6) Die Hegeringleiterin oder der Hegeringleiter hat zur Wahrnehmung ihrer oder seiner Obliegenheiten bei Bedarf, jedoch mindestens einmal pro Kalenderjahr, alle Jagdleiterinnen und Jagdleiter und Jagdschutzorgane ihres oder seines Hegeringes sowie die Bezirksjägermeisterin oder den Bezirksjägermeister zu einer Hegeringsitzung unter ihrem oder seinem Vorsitz schriftlich einzuladen.
 (7) Aus der Mitte der Hegeringleiterinnen und Hegeringleiter sind zwei Vertreterinnen oder Vertreter für den Bezirksjagdbeirat zu wählen. Diese Wahl ist durch die Bezirksverwaltungsbehörde zu organisieren. Abs. 2 ist sinngemäß anzuwenden.
 
 ## § 100
@@ -1683,7 +1686,7 @@ Schäden, welche an Grund und Boden, an land- und forstwirtschaftlichen Kulturen
 (Anm.: § 157 entfallen mit LGBL. Nr. 74/2019)
 
 ## § 158
-<!-- {"label":"§ 158","id":"LBG40023414","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
+<!-- {"label":"§ 158","id":"LBG40026695","since":"2024-07-04","amended_by":"LGBl. Nr. 37/2024"} -->
 
 **§ 158**
 **Jagdkataster, digitale Abschusserfassung und Jagdstatistik**
@@ -1702,6 +1705,7 @@ Schäden, welche an Grund und Boden, an land- und forstwirtschaftlichen Kulturen
 (6) Die Bezirksverwaltungsbehörde kann die in der Jagddatenbank verarbeiteten Daten zur Erhebung und Bekämpfung von Seuchen und Krankheiten an die zuständigen Behörden gemäß den Bestimmungen des Lebensmittelsicherheits- und Verbraucherschutzgesetzes - LMSVG, BGBl. I Nr. 13/2006, in der Fassung des Gesetzes BGBl. I Nr. 37/2018, übermitteln.
 (7) Zusätzlich kann die Bezirksverwaltungsbehörde Daten betreffend Jagdgebiete gemäß Abs. 3 Z 4 an die Organe des öffentlichen Sicherheitsdienstes aus Gründen der Verkehrssicherheit sowie die Daten des Abs. 3 Z 7 an die Forstbehörden gemäß den Bestimmungen des Forstgesetzes 1975, BGBl. Nr. 440/1975, in der Fassung des Gesetzes BGBl. I Nr. 56/2016, übermitteln.
 (8) Sowohl die Jagdgenossenschaft als auch die Gemeinden sind berechtigt jene Daten, die zur Durchführung der Wahlen gemäß § 23 erforderlich sind, zu verarbeiten.
+(9) Die Bezirksverwaltungsbehörde kann die in der Jagddatenbank verarbeiteten Daten gemäß Abs. 3 an die Landesregierung und das Amt der Landesregierung zur Erfüllung ihrer gesetzlichen Aufgaben übermitteln. Die Landesregierung und das Amt der Landesregierung sind berechtigt, die auf Grund dieses Gesetzes von ihnen erhobenen Daten und die ihnen von den Bezirksverwaltungsbehörden auf Grund dieses Gesetzes übermittelten Daten zur Erfüllung ihrer gesetzlichen Aufgaben zu verarbeiten.
 
 ## § 159
 <!-- {"label":"§ 159","id":"LBG40019047","since":"2017-05-01"} -->
@@ -1734,7 +1738,7 @@ Die Ausübung des Eigenjagdrechtes und die Pachtung von Jagdeinschlüssen (§ 34
 (2) Die Organe des öffentlichen Sicherheitsdienstes haben den Jagdschutzorganen über deren Ersuchen zur Sicherung der Ausübung der Befugnisse gemäß den §§ 70 ff im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 
 ## § 162
-<!-- {"label":"§ 162","id":"LBG40021611","since":"2019-10-24","amended_by":"LGBl. Nr. 74/2019"} -->
+<!-- {"label":"§ 162","id":"LBG40026696","since":"2024-07-04","amended_by":"LGBl. Nr. 37/2024"} -->
 
 **§ 162**
 **Strafbestimmungen**
@@ -1770,7 +1774,8 @@ Die Ausübung des Eigenjagdrechtes und die Pachtung von Jagdeinschlüssen (§ 34
 - 15. gegen die Bestimmungen über die Wildfütterung als Jagdausübungsberechtigte oder Jagdausübungsberechtigter verstößt (§ 88);
 - 16. in anderer Weise als gemäß Abs. 1 Z 9 gegen die Bestimmungen über die Wildfolge (§ 91) verstößt;
 - 17. das Auftreten einer Wildkrankheit nicht meldet (§ 94);
-- 18. gegen ein Verbot sachlicher Art gemäß § 95 Abs. 1 Z 2 bis 5, 8 und 9, 11 bis 13, 15 und 16 verstößt oder die örtlichen Beschränkungen bei der Ausübung der Jagd (§ 97) nicht beachtet.
+- 18. gegen ein Verbot sachlicher Art gemäß § 95 Abs. 1 Z 2 bis 5, 8 und 9, 11 bis 13, 15 und 16 verstößt oder die örtlichen Beschränkungen bei der Ausübung der Jagd (§ 97) nicht beachtet;
+- 19. die Auskünfte gemäß § 168 nicht erteilt.
 (3) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis 1 100 Euro, im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen, wer
 - 1. einer in diesem Gesetz verfügten Anzeige- oder Meldepflicht nicht oder nicht fristgerecht nachkommt;
 - 2. verpflichtet ist, Listen oder sonstige Unterlagen zu führen oder der Behörde vorzulegen, diese Unterlagen nicht oder nicht ordnungsgemäß führt oder der Behörde nicht oder nicht ordnungsgemäß oder nicht fristgerecht vorlegt;
@@ -1787,7 +1792,7 @@ Die Ausübung des Eigenjagdrechtes und die Pachtung von Jagdeinschlüssen (§ 34
 - 13. als jagdfremde Person Wild ankirrt (§ 101 Abs. 6);
 - 14. sonstigen Geboten, Verboten oder Beschränkungen nach diesem Gesetz, einer Verordnung nach diesem Gesetz sowie Auflagen, Bedingungen und Fristen in Bescheiden zuwider handelt.
 (4) Der Versuch ist strafbar.
-(5) Die Bezirksverwaltungsbehörde hat den Burgenländischen Landesjagdverband von jeder rechtskräftigen Bestrafung nach diesem Gesetz in Kenntnis zu setzen.
+(5) (Anm.: entfallen mit LGBl. Nr. 37/2024)
 (6) Die Verfolgung wegen Übertretungen der §§ 78 bis 80, 81 Abs. 1 und 2, § 82 Abs. 1, § 84 Abs. 1 und § 87 ist unzulässig, wenn gegen sie binnen einem Jahr von der Behörde keine Verfolgungshandlung vorgenommen worden ist.
 
 ## § 163
@@ -1869,11 +1874,11 @@ Schadenersatzansprüche, die aus der Verletzung des Jagdrechtes abgeleitet werde
 (3) Bei der Regelung des Jagdwertes hat die Umsatzsteuer außer Betracht zu bleiben.
 
 ## § 168
-<!-- {"label":"§ 168","id":"LBG40023417","since":"2022-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
+<!-- {"label":"§ 168","id":"LBG40026697","since":"2024-07-04","amended_by":"LGBl. Nr. 37/2024"} -->
 
 **§ 168**
 **Auskunftspflicht**
-Die zur Leistung der Jagdabgabe Verpflichteten haben dem Amt der Burgenländischen Landesregierung oder einer von ihr ermächtigten Stelle auf Verlangen alle mit der Bemessung der Jagdabgabe zusammenhängenden Auskünfte zu erteilen.
+Die zur Leistung der Jagdabgabe Verpflichteten und die Jagdausschüsse haben dem Amt der Burgenländischen Landesregierung oder einer von ihm ermächtigten Stelle auf Verlangen alle mit der Bemessung der Jagdabgabe zusammenhängenden Auskünfte zu erteilen.
 
 ## § 169
 <!-- {"label":"§ 169","id":"LBG40023418","since":"2022-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
@@ -1884,7 +1889,7 @@ Die zur Leistung der Jagdabgabe Verpflichteten haben dem Amt der Burgenländisch
 (2) Die Jagdabgabe ist mit Ende März des jeweils laufenden Jagdjahres fällig. Die Kaution gemäß § 47 kann auch für die Jagdabgabe herangezogen werden.
 
 ## § 170
-<!-- {"label":"§ 170","id":"LBG40024666","since":"2022-05-12","amended_by":"LGBl. Nr. 31/2022"} -->
+<!-- {"label":"§ 170","id":"LBG40026698","since":"2024-07-04","amended_by":"LGBl. Nr. 37/2024"} -->
 
 **XVI. Hauptstück**
 **Schlussbestimmungen**
@@ -1916,9 +1921,10 @@ Die zur Leistung der Jagdabgabe Verpflichteten haben dem Amt der Burgenländisch
 - 1. § 32 Abs. 1 mit dem der Kundmachung folgenden Tag,
 - 2. § 60 Abs. 1, § 61 Abs. 7, § 67 Abs. 2 und 5, §§ 69, 73 Abs. 3, 4 und 5, § 74 Abs. 4 und § 171 Abs. 14 mit 1. Oktober 2022,
 - 3. § 3 Abs. 10 mit 1. Jänner 2023.
+(23) § 3 Abs. 1, 9, 10 und 12, § 32 Abs. 1, § 37 Abs. 1, § 50 Abs. 4 und 6, § 61 Abs. 1 und 3, § 63 Abs. 1, 3 und 4, § 70 Abs. 3, § 75 Abs. 3, § 82 Abs. 4 und 6, § 84 Abs. 4, § 86 Abs. 2 und 3, § 89 Abs. 1, § 95 Abs. 1, § 99 Abs. 1 bis 3 und 6, § 158 Abs. 9, § 162 Abs. 2, §§ 168 und 171 Abs. 15 und 16 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 162 Abs. 5.
 
 ## § 171
-<!-- {"label":"§ 171","id":"LBG40024538","since":"2023-01-01","amended_by":"LGBl. Nr. 13/2022"} -->
+<!-- {"label":"§ 171","id":"LBG40026699","since":"2024-07-04","amended_by":"LGBl. Nr. 37/2024"} -->
 
 **§ 171**
 **Funktionsperioden, Bescheide, Verfahren**
@@ -1936,3 +1942,5 @@ Die zur Leistung der Jagdabgabe Verpflichteten haben dem Amt der Burgenländisch
 (12) Von der in § 50 Abs. 4 und 6 vorgesehenen Vierwochenfrist kann bei Vorliegen außergewöhnlicher, länger dauernder Umstände, welche die Durchführung aus Interesse des Schutzes der Gesundheit der Mitglieder erschweren (COVID-19-Pandemie), abgesehen werden und die Auflage der Liste gemäß § 50 Abs. 4 sowie der Beschluss nach § 50 Abs. 6 beim Wegfall des Hinderungsgrundes umgehend nachgeholt werden.
 (Anm.: Abs. 13 entfällt laut LGBl. Nr. 13/2022)
 (14) Jagdkarten, Vermerke der Beizjagdprüfung und die Dienstausweise der Jagdschutzorgane, die vor Inkrafttreten dieses Gesetzes, LGBl. Nr. 31/2022, ausgestellt wurden, behalten ihre Gültigkeit. Sofern jedoch eine Jagdkarte nach diesem Gesetz beantragt wird, ist die bisherige Jagdkarte zu entwerten oder der Behörde zu retournieren. Erfolgen Änderungen bei der Bestellung von Jagdschutzorganen, sind diese Änderungen auf der Jagdkarte gemäß § 73 Abs. 3 einzutragen.
+(15) Hegeringleiterinnen und Hegeringleiter und Vertrauenspersonen, die vor Inkrafttreten des Gesetzes LGBl. Nr. 37/2024 in der laufenden Jagdperiode gewählt wurden, behalten ihre Funktion bis zum Ende der Jagdperiode.
+(16) Abschusspläne, die auf Grund des § 82 Abs. 6 vor Inkrafttreten des Gesetzes LGBl. Nr. 37/2024 verfügt wurden, behalten ihre Gültigkeit.
