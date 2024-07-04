@@ -765,8 +765,9 @@ Der Hotel- und Restaurantfachmann/Die Hotel- und Restaurantfachfrau wählt im Ra
 (9) Die Prüfung gemäß Abs. 2 kann anlässlich der Lehrabschlussprüfung nicht wiederholt werden. Bei Nichtbestehen erfolgt die Zulassung zur Berufsreifeprüfung nach den Bestimmungen des BRPG.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40262921","since":"2024-07-01","amended_by":"BGBl. II Nr. 178/2024"} -->
+<!-- {"label":"§ 17","id":"NOR40262811","since":"2024-07-04","amended_by":"BGBl. II Nr. 178/2024"} -->
 
 **Inkrafttreten und Schlussbestimmungen**
 § 17. (1) Diese Verordnung tritt mit 1. Mai 2020 in Kraft.
 (2) Entsprechend einer Vereinbarung des Lehrberechtigten und des Lehrlings können bereits bestehende Lehrverträge in der Doppellehre Hotelkaufmann/Restaurantfachmann / Hotelkauffrau/Restaurantfachfrau bei voller Lehrzeitanrechnung auf den Lehrberuf Hotel- und Restaurantfachmann/Hotel- und Restaurantfachfrau umprotokolliert werden.
+(3) Die §§ 4 bis 16 und die Paragraphenbezeichnung des § 17 in der Fassung der Verordnung BGBl. II Nr. 178/2024 treten mit 1. Juli 2024 in Kraft.
