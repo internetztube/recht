@@ -13,12 +13,11 @@ language_status: "official"
 # Bauwerksabdichtungstechnik-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40215643","since":"2019-08-01"} -->
+<!-- {"label":"§ 1","id":"NOR40262807","since":"2024-07-04","amended_by":"BGBl. II Nr. 176/2024"} -->
 
 **Lehrberuf Bauwerksabdichtungstechnik**
-§ 1. (1) Der Lehrberuf Bauwerksabdichtungstechnik ist mit einer Lehrzeit von drei Jahren als Ausbildungsversuch eingerichtet.
-(2) In die Ausbildung im Lehrberuf Bauwerkabdichtungstechnik kann bis zum Ablauf des 31. August 2024 eingetreten werden.
-(3) Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Bauwerksabdichtungstechniker oder Bauwerksabdichtungstechnikerin) zu bezeichnen.
+§ 1. (1) Der Lehrberuf Bauwerksabdichtungstechnik ist mit einer Lehrzeit von drei Jahren eingerichtet.
+(2) Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Bauwerksabdichtungstechniker oder Bauwerksabdichtungstechnikerin) zu bezeichnen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40215644","since":"2019-08-01"} -->
@@ -213,14 +212,9 @@ language_status: "official"
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht Genügend“ bewerteten Prüfungsgegenstände zu prüfen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40215654","since":"2019-07-05"} -->
-
-**Evaluierung**
-§ 12. Die Zweckmäßigkeit der Ausbildung im Lehrberuf Bauwerkabdichtungstechnik ist mit wissenschaftlicher Begleitung zu evaluieren. Der Bundes-Berufsausbildungsbeirat hat bis zum 31. Dezember 2023 ein Gutachten (Befund, Motivenbericht und Schlussfolgerungen) über die Überführung des Lehrberufes in die Regelausbildung an die Bundesministerin für Digitalisierung und Wirtschaftsstandort zu erstatten.
-
-## § 13
-<!-- {"label":"§ 13","id":"NOR40215655","since":"2019-07-05"} -->
+<!-- {"label":"§ 12","id":"NOR40262809","since":"2024-07-04","amended_by":"BGBl. II Nr. 176/2024"} -->
 
 **Inkrafttreten und Schlussbestimmungen**
-§ 13. (1) Die Bestimmungen der §§ 1 bis 3 betreffend die Ausbildungsordnung für den Lehrberuf Bauwerksabdichtungstechnik treten mit 1. August 2019 in Kraft.
+§ 12. (1) Die Bestimmungen der §§ 1 bis 3 betreffend die Ausbildungsordnung für den Lehrberuf Bauwerksabdichtungstechnik treten mit 1. August 2019 in Kraft.
 (2) Die Bestimmungen der §§ 4 bis 11 betreffend die Lehrabschlussprüfung für den Lehrberuf Bauwerksabdichtungstechnik treten mit 1. Januar 2020 in Kraft.
+(3) Die §§ 1 und § 12 in der Fassung der Verordnung BGBl. II Nr. 176/2024 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
