@@ -551,6 +551,7 @@ liegen.
 - 1. eine Teilzeitbeschäftigung jedenfalls nicht zulässig ist, wenn die Bedienstete infolge der Teilzeitbeschäftigung aus wichtigen dienstlichen Gründen weder im Rahmen ihres bisherigen Arbeitsplatzes noch auf einem anderen ihrer dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz verwendet werden könnte, wobei die Ablehnung schriftlich zu begründen ist, und
 - 2. im § 15n Abs. 1 die Verweisung auf die §§ 10 und 12 mit den Änderungen anzuwenden ist, die sich aus den §§ 20 bis 22 ergeben.
 (13) § 15f Abs. 4 ist nicht anzuwenden. Wird der gemeinsame Haushalt der Mutter mit dem Kind aufgehoben, so endet die Karenz nach diesem Bundesgesetz. Die Bedienstete gilt ab diesem Zeitpunkt bis zum Ende der ursprünglich nach diesem Bundesgesetz gewährten Karenz als gegen Entfall der Bezüge im Sinne der dienstrechtlichen Vorschriften beurlaubt. Wenn es der Dienstgeber jedoch begehrt, hat die Bedienstete vorzeitig den Dienst anzutreten.
+(13a) § 15f Abs. 4a ist auf öffentlich-rechtliche Dienstnehmerinnen mit der Maßgabe anzuwenden, dass ein vorzeitiges Ende der Karenz nicht gewährt werden kann.
 (14) § 15e Abs. 2 ist auf Richterinnen nicht anzuwenden.
 (15) § 15r ist nicht anzuwenden auf
 - 1. öffentlich-rechtliche Dienstnehmerinnen und
