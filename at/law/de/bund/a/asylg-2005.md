@@ -803,14 +803,14 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 (6) Die Entziehung ist nur zulässig, wenn dies zur Erreichung der im Art. 8 Abs. 2 EMRK genannten Ziele dringend geboten ist.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40171187","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 62","id":"NOR40262632","since":"2024-07-05","amended_by":"BGBl. I Nr. 67/2024"} -->
 
 **3. Abschnitt:**
 **Aufenthaltsrecht für Vertriebene**
 **Aufenthaltsrecht für Vertriebene**
 § 62. (1) Für Zeiten eines bewaffneten Konfliktes oder sonstiger die Sicherheit ganzer Bevölkerungsgruppen gefährdender Umstände kann die Bundesregierung im Einvernehmen mit dem Hauptausschuss des Nationalrates mit Verordnung davon unmittelbar betroffenen Gruppen von Fremden, die anderweitig keinen Schutz finden (Vertriebene), ein vorübergehendes Aufenthaltsrecht im Bundesgebiet gewähren. Bis zum Inkrafttreten dieser Verordnung ist der Aufenthalt von Vertriebenen im Bundesgebiet geduldet. Dies ist dem Fremden durch die Behörde zu bestätigen.
 (2) In der Verordnung gemäß Abs. 1 sind Einreise und Dauer des Aufenthaltes der Fremden unter Berücksichtigung der Umstände des besonderen Falles zu regeln.
-(3) Wird infolge der längeren Dauer der in Abs. 1 genannten Umstände eine dauernde Integration erforderlich, kann in der Verordnung festgelegt werden, dass bestimmte Gruppen der Aufenthaltsberechtigten einen Antrag auf Erteilung eines Aufenthaltstitels wirksam im Inland stellen können und dass ihnen der Aufenthaltstitel trotz Vorliegens eines Versagungsgrundes erteilt werden kann.
+(3) Wird infolge der längeren Dauer der in Abs. 1 genannten Umstände eine dauernde Integration der Aufenthaltsberechtigten oder bestimmter Gruppen davon erforderlich, können in der Verordnung gemäß Abs. 1 von den Bestimmungen des NAG abweichende Bedingungen bei Erteilung von Aufenthaltstiteln festgelegt werden. In der Verordnung kann insbesondere vorgesehen werden, dass Aufenthaltstitel abweichend von § 21 Abs. 1 NAG im Inland beantragt und trotz Fehlens von Erteilungsvoraussetzungen nach dem 1. oder 2. Teil des NAG erteilt werden können, sowie inwieweit der bisherige rechtmäßige Aufenthalt als Vertriebener als Niederlassung (§ 2 Abs. 2 NAG) gilt.
 (4) Die Behörde hat das durch die Verordnung eingeräumte Aufenthaltsrecht durch Ausstellung eines Ausweises für Vertriebene von Amts wegen zu bestätigen. Der Ausweis ist als „Ausweis für Vertriebene“ zu bezeichnen, kann verlängert werden und genügt zur Erfüllung der Passpflicht. Der Bundesminister für Inneres legt durch Verordnung die Form und den Inhalt des Ausweises sowie der Bestätigung gemäß Abs. 1 fest.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 70/2015)
 
@@ -885,7 +885,7 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 (Anm.: lit. b aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40249209","since":"2022-12-31","amended_by":"BGBl. I Nr. 221/2022"} -->
+<!-- {"label":"§ 73","id":"NOR40262633","since":"2024-07-05","amended_by":"BGBl. I Nr. 67/2024"} -->
 
 **Zeitlicher Geltungsbereich**
 § 73. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -912,8 +912,9 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 (22) § 58 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft.
 (23) § 2 Abs. 1 Z 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (24) § 58 Abs. 9 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2021 tritt mit 1. Mai 2021 in Kraft.
-(24) § 57 Abs. 1 Z 3 und Abs. 4 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, tritt mit 1. Juli 2021 in Kraft.
+(24a) § 57 Abs. 1 Z 3 und Abs. 4 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, tritt mit 1. Juli 2021 in Kraft.
 (25) § 58 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2020 tritt mit 1. Juli 2022 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
+(26) § 62 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2024 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40067776","since":"2006-01-01"} -->
