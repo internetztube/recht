@@ -897,7 +897,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 - 8. des 4. und 5. Teiles der Bundesminister für Wirtschaft und Arbeit und der Bundesminister für Finanzen im Rahmen ihres Wirkungsbereiches betraut.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40239151","since":"2021-12-11","amended_by":"BGBl. I Nr. 199/2021"} -->
+<!-- {"label":"§ 73","id":"NOR40262507","since":"2024-07-05","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **Inkrafttreten**
 § 73. (1) § 30 Abs. 2 Z 6, § 30 Abs. 3 Z 9, § 31 Abs. 1 Z 5 und die Anlagen 1 und 2 zu § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
@@ -938,6 +938,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 (36) § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2021 tritt rückwirkend mit 1. Jänner 2020 in Kraft.
 (37) § 1 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2021 tritt mit 1. Juli 2021 in Kraft. Mit diesem Tag entfällt auch § 6 Abs. 4 letzter Satz.
 (38) § 30 Abs. 3 Z 8 lit. c und § 31 Abs. 1 Z 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 199/2021 treten mit 8. Juli 2022 in Kraft.
+(39) § 7 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024 tritt rückwirkend mit 1. September 2022 in Kraft und ist anzuwenden, wenn hinsichtlich der Arbeitnehmerin der in § 120 Z 3 ASVG festgelegte Zeitpunkt nach Ablauf des 31. August 2022 eintrat. Trat dieser Zeitpunkt vor dem Tag der Kundmachung des Bundesgesetzes BGBl. I Nr. 64/2024 ein, ist diese Bestimmung nur anwendbar, wenn ein Antrag nach § 800 Abs. 2 ASVG bewilligt wurde.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195793","since":"2017-07-27"} -->
