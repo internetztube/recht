@@ -743,7 +743,7 @@ beschäftigt.
 § 33b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40257950","since":"2023-12-31","amended_by":"BGBl. I Nr. 175/2023"} -->
+<!-- {"label":"§ 34","id":"NOR40262622","since":"2024-07-05","amended_by":"BGBl. I Nr. 67/2024"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -755,7 +755,7 @@ beschäftigt.
 (7) § 4 Abs. 3 Z 15, § 14d Abs. 1, § 26 Abs. 5 und § 28 Abs. 1 Z 4 lit. c in der Fassung des Bundesgesetzes BGBl. Nr. 19/1993 treten mit 1. Jänner 1993 in Kraft.
 (Anm.: Abs. 8 aufgehoben durch Art. III Z 4, BGBl. Nr. 502/1993)
 (9) § 28b in der Fassung des Bundesgesetzes BGBl. Nr. 463/1993 tritt mit 1. Juli 1993 in Kraft.
-(10) § 1 Abs. 2 lit. m in der Fassung des Bundesgesetzes BGBl. Nr. 501/1993 tritt gleichzeitig mit dem EWR-Abkommen *) in Kraft.
+(10) § 1 Abs. 2 lit. m in der Fassung des Bundesgesetzes BGBl. Nr. 501/1993 tritt gleichzeitig mit dem EWR-Abkommen in Kraft.
 (11) § 2 Abs. 4 und § 4 Abs. 10 in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 treten mit 1. August 1993 in Kraft.
 (12) § 4 Abs. 3 Z 16 in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 tritt mit 1. August 1993 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach dem 1. August 1993 ereignen.
 (13) Die §§ 2 Abs. 4, 3 Abs. 3, 4 und 5, 4 Abs. 6 Z 1 und Abs. 9, 4b Abs. 2 Z 2, 5 Abs. 3, 6 Abs. 1 und 3, 8 Abs. 2, 14 Abs. 2, 14d Abs. 1 und 2, 14f Abs. 3, 15 Abs. 4, 16 Abs. 3, 18 Abs. 3, 4, 5, 6 und 7, 19 Abs. 1, 3, 4 und 7, 20, 20a, 20b, 22, 23, 26 Abs. 1 und 5, 27, 28 Abs. 1 Z 2 und Abs. 3, 28a, 30 und 30a in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft. Bis zum Inkrafttreten einer entsprechenden Verordnung des Bundesministers für Arbeit und Soziales gemäß § 74 Abs. 1 des Arbeitsmarktservicegesetzes, BGBl. Nr. 313/1994, obliegen die Aufgaben und Befugnisse der Arbeitsinspektorate und des Bundesministers für Arbeit und Soziales gemäß §§ 28a, 30 und 30a den jeweiligen Landesgeschäftsstellen des Arbeitsmarktservice und die Aufgaben und Befugnisse der Arbeitsinspektorate gemäß §§ 26, 27 und 28 den jeweiligen regionalen Geschäftsstellen des Arbeitsmarktservice.
@@ -805,8 +805,7 @@ beschäftigt.
 (57) § 1 Abs. 2 lit. k, § 12d und die Anlagen A, B, C und D in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (58) § 4 Abs. 3 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2022 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (59) Die §§ 12a und 13 Abs. 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
-________________________________
-*) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+(60) § 20e Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2024 treten mit 1. Oktober 2024 in Kraft.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40223617","since":"2020-07-01","amended_by":"BGBl. I Nr. 98/2020"} -->
