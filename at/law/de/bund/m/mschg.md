@@ -71,7 +71,7 @@ zu erfolgen.
 (2) Ist eine Änderung der Arbeitsbedingungen aus objektiven Gründen nicht möglich oder dem Dienstgeber oder der Dienstnehmerin nicht zumutbar, so ist die Dienstnehmerin auf einem anderen Arbeitsplatz zu beschäftigen. Besteht kein geeigneter Arbeitsplatz, so ist die Dienstnehmerin von der Arbeit freizustellen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40235154","since":"2021-07-01","amended_by":"BGBl. I Nr. 119/2021"} -->
+<!-- {"label":"§ 3","id":"NOR40262510","since":"2024-07-05","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **Abschnitt 3**
 **Beschäftigungsverbote**
@@ -83,6 +83,7 @@ zu erfolgen.
 - 2. welche Fachärzte ein Freistellungszeugnis ausstellen können,
 - 3. nähere Bestimmungen über Ausstellung, Form und Inhalt des Freistellungszeugnisses.
 Eine Freistellung wegen anderer als der in dieser Verordnung genannter medizinischer Indikationen ist im Einzelfall auf Grund eines Zeugnisses eines Arbeitsinspektionsarztes oder eines Amtsarztes vorzunehmen.
+(3a) Ist das Arbeitsverhältnis zum Zeitpunkt der Vorlage des Freistellungszeugnisses nach Abs. 3 karenziert, tritt das Beschäftigungsverbot nach Abs. 3 erst nach Ende der Karenz ein.
 (4) Werdende Mütter haben, sobald ihnen ihre Schwangerschaft bekannt ist, dem Dienstgeber hievon unter Bekanntgabe des voraussichtlichen Geburtstermines Mitteilung zu machen. Darüber hinaus sind sie verpflichtet, innerhalb der vierten Woche vor dem Beginn der Achtwochenfrist (Abs. 1) den Dienstgeber auf deren Beginn aufmerksam zu machen. Auf Verlangen des Dienstgebers haben werdende Mütter eine ärztliche Bescheinigung über das Bestehen der Schwangerschaft und den voraussichtlichen Zeitpunkt ihrer Entbindung vorzulegen. Bei einem vorzeitigen Ende der Schwangerschaft ist der Dienstgeber zu verständigen.
 (5) Allfällige Kosten für einen weiteren Nachweis der Schwangerschaft und des voraussichtlichen Zeitpunktes der Entbindung, der vom Dienstgeber verlangt wird, hat der Dienstgeber zu tragen.
 (6) Der Dienstgeber ist verpflichtet, unverzüglich nach Kenntnis von der Schwangerschaft einer Dienstnehmerin (Heimarbeiterin) oder, wenn er eine ärztliche Bescheinigung darüber verlangt hat (Abs. 4), unverzüglich nach Vorlage dieser Bescheinigung dem zuständigen Arbeitsinspektorat schriftlich Mitteilung zu machen. Hiebei sind Name, Alter, Tätigkeit und der Arbeitsplatz der werdenden Mutter sowie der voraussichtliche Geburtstermin anzugeben. Ist der Betrieb vom Wirkungsbereich der Arbeitsinspektion ausgenommen, so hat der Dienstgeber die Mitteilung über die Schwangerschaft einer Dienstnehmerin an die gemäß § 35 Abs. 1 berufene Behörde zu richten. Eine Abschrift der Meldung an die Arbeitsinspektion oder die sonst zuständige Behörde ist der Dienstnehmerin (Heimarbeiterin) vom Dienstgeber zu übergeben. Ist in einem Betrieb eine eigene arbeitsmedizinische Betreuung eingerichtet, so hat der Dienstgeber auch den Leiter der arbeitsmedizinischen Betreuung über die Schwangerschaft einer Dienstnehmerin zu informieren.
@@ -239,13 +240,13 @@ nicht beschäftigt werden, wenn das Arbeitsinspektorat auf Antrag der Dienstnehm
 § 13. Im gerichtlichen Verfahren nach den §§ 10 Abs. 3 und 4, 12 und 22 sowie im Verwaltungsverfahren nach § 4 Abs. 2 Z 9, Abs. 4 und 5, § 4a Abs. 3, § 5 Abs. 4, § 6 Abs. 3, § 7 Abs. 3 und § 9 Abs. 3 ist die Dienstnehmerin Partei.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40178135","since":"2016-01-01","amended_by":"BGBl. I Nr. 149/2015"} -->
+<!-- {"label":"§ 14","id":"NOR40262511","since":"2024-07-05","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **Weiterzahlung des Arbeitsentgelts**
 § 14. (1) Macht die Anwendung des § 2b, des § 4, des § 4a, des § 5 Abs. 3 und 4 oder des § 6, soweit § 10a Abs. 3 nicht anderes bestimmt, eine Änderung der Beschäftigung im Betrieb erforderlich, so hat die Dienstnehmerin Anspruch auf das Entgelt, das dem Durchschnittsverdienst gleichkommt, den sie während der letzten 13 Wochen des Dienstverhältnisses vor dieser Änderung bezogen hat. Fallen in diesen Zeitraum Zeiten, während derer die Dienstnehmerin infolge Erkrankung oder Kurzarbeit nicht das volle Entgelt bezogen hat, so verlängert sich der Zeitraum von dreizehn Wochen um diese Zeiten; diese Zeiten bleiben bei der Berechnung des Durchschnittsverdienstes außer Betracht. Die vorstehende Regelung gilt auch, wenn sich durch die Änderung der Beschäftigung der Dienstnehmerin eine Verkürzung der Arbeitszeit ergibt, mit der Maßgabe, daß der Berechnung des Entgelts die Arbeitszeit zugrunde zu legen ist, die für die Dienstnehmerin ohne Änderung der Beschäftigung gelten würde. Bei Saisonarbeit in einer im § 4 Abs. 2 Z 9 bezeichneten Art ist der Durchschnittsverdienst der letzten dreizehn Wochen nur für die Zeit weiterzugewähren, während der solche Arbeiten im Betrieb verrichtet werden; für die übrige Zeit ist das Entgelt weiterzugewähren, das die Dienstnehmerin ohne Vorliegen der Schwangerschaft erhalten hätte.
 (2) Dienstnehmerinnen, die gemäß § 3 Abs. 3 nicht beschäftigt werden dürfen, und Dienstnehmerinnen, für die auf Grund des § 2b, des § 4, des § 4a, des § 5 Abs. 3 und 4 oder des § 6 keine Beschäftigungsmöglichkeit im Betrieb besteht, haben Anspruch auf ein Entgelt, für dessen Berechnung Abs. 1 mit der Maßgabe anzuwenden ist, dass im Falle des § 3 Abs. 3 der Durchschnittsverdienst nach den letzten 13 Wochen vor Eintritt des Beschäftigungsverbotes zu berechnen ist.
-(3) Der Anspruch nach Abs. 1 und 2 besteht nicht für Zeiten, während derer Wochengeld oder Krankengeld nach dem Allgemeinen Sozialversicherungsgesetz bezogen werden kann; ein Anspruch auf einen Zuschuß des Dienstgebers zum Krankengeld wird hiedurch nicht berührt.
-(4) Die Dienstnehmerin behält den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, in den Kalenderjahren, in die Zeiten des Bezuges von Wochengeld nach dem Allgemeinen Sozialversicherungsgesetz fallen, in dem Ausmaß, das dem Teil des Kalenderjahres entspricht, in den keine derartigen Zeiten fallen.
+(3) Der Anspruch nach Abs. 1 und 2 besteht nicht für Zeiten, während derer Wochengeld, Sonderwochengeld oder Krankengeld nach dem Allgemeinen Sozialversicherungsgesetz bezogen werden kann; ein Anspruch auf einen Zuschuß des Dienstgebers zum Krankengeld wird hiedurch nicht berührt.
+(4) Die Dienstnehmerin behält den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, in den Kalenderjahren, in die Zeiten des Bezuges von Wochengeld oder Sonderwochengeld nach dem Allgemeinen Sozialversicherungsgesetz fallen, in dem Ausmaß, das dem Teil des Kalenderjahres entspricht, in den keine derartigen Zeiten fallen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40255811","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
@@ -330,7 +331,7 @@ und die mit dem Kind im selben Haushalt lebt, hat Anspruch auf Karenz.
 (3) Mit Zustimmung des Dienstgebers kann eine Beschäftigung im Sinne des Abs. 2 auch mit einem anderen Dienstgeber vereinbart werden.
 
 ## § 15f
-<!-- {"label":"§ 15f","id":"NOR40255814","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
+<!-- {"label":"§ 15f","id":"NOR40262512","since":"2024-07-05","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **Sonstige gemeinsame Vorschriften zur Karenz**
 § 15f. (1) Die Dienstnehmerin behält den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommenssteuergesetzes 1988 in den Kalenderjahren, in die Zeiten einer Karenz fallen, in dem Ausmaß, das dem Teil des Kalenderjahres entspricht, in den keine derartigen Zeiten fallen. Für die Dienstnehmerin günstigere Regelungen werden dadurch nicht berührt. Zeiten der Karenz werden bei Rechtsansprüchen, die sich nach der Dauer der Dienstzeit richten, für jedes Kind in vollem in Anspruch genommenen Umfang bis zur maximalen Dauer gemäß den § 15 Abs. 1, 1a und 3a, § 15a Abs. 1 und § 15c Abs. 2 Z 3 und Abs. 3 angerechnet.
@@ -340,6 +341,7 @@ und die mit dem Kind im selben Haushalt lebt, hat Anspruch auf Karenz.
 - 1. dass sie keine Karenz in Anspruch nimmt, oder
 - 2. über Beginn und Dauer der Karenz.
 (4) Die Karenz endet vorzeitig, wenn der gemeinsame Haushalt mit dem Kind aufgehoben wird und der Dienstgeber den vorzeitigen Antritt des Dienstes begehrt.
+(4a) Ein vorzeitiges Ende der Karenz kann nicht vereinbart werden, wenn der Dienstnehmerin bereits ein Freistellungszeugnis nach § 3 Abs. 3 ausgestellt wurde und sie nach dem Ende der Karenz bei Vorlage des Zeugnisses nicht beschäftigt werden dürfte. Die Dienstnehmerin hat in der Vereinbarung schriftlich zu bestätigen, dass ihr kein Freistellungszeugnis nach § 3 Abs. 3 ausgestellt wurde.
 (5) Die Dienstnehmerin hat ihrem Dienstgeber den Wegfall des gemeinsamen Haushaltes mit dem Kind unverzüglich bekannt zu geben und über Verlangen des Dienstgebers ihren Dienst wieder anzutreten.
 
 ## § 15g
@@ -513,7 +515,7 @@ Anm. 1: Art. 20 Z 1 der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, lautet:
 § 22a. Beamtinnen und Vertragsbedienstete, die gemäß § 3 Abs. 3 nicht beschäftigt werden dürfen, haben keinen Anspruch nach § 14 Abs. 2 für Zeiten, während derer ein Anspruch nach § 13d Gehaltsgesetz 1956 (GehG), BGBl Nr. 54 oder § 24b VBG besteht.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40255821","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
+<!-- {"label":"§ 23","id":"NOR40274675","since":"2024-07-05","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 § 23. (1) § 15 Abs. 3 letzter Satz und § 15a Abs. 3 letzter Satz sind mit der Maßgabe anzuwenden, dass Karenz gewährt werden kann, sofern nicht zwingende dienstliche Gründe entgegenstehen.
 (2) § 15b ist mit der Maßgabe anzuwenden, dass die Beamtin aufgeschobene Karenz zu dem von ihr gewünschten Zeitpunkt in Anspruch nehmen kann.
@@ -658,7 +660,7 @@ liegen.
 (5) Soweit § 35 Abs. 3 eine Befreiung von den Stempelgebühren vorsieht, ist der Bundesminister für Finanzen und soweit diese Bestimmung eine Befreiung von den Bundesverwaltungsabgaben vorsieht, der Bundesminister für Arbeit im Einvernehmen mit dem Bundesminister für Finanzen mit der Vollziehung betraut.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40255822","since":"2023-10-13","amended_by":"BGBl. I Nr. 115/2023"} -->
+<!-- {"label":"§ 40","id":"NOR40262513","since":"2024-07-05","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 § 40. (1) Die §§ 3 Abs. 4, 6 und 7, 4 Abs. 2 Z 2, 4, 9 und 10, 4 Abs. 5 und 6, 5 Abs. 1 und 5, 8, 10 Abs. 4 und 6, 10a, 11, 12, 14 Abs. 1 und 4, 15 Abs. 2, 15c Abs. 2 bis 6, 15d Abs. 1, 19, 21, 22, 23 Abs. 2, 24, 25, 27, 29 Abs. 1, 35, 36, 37 Abs. 1, 39 Abs. 1 Z 4 lit. c und 38a sowie der Entfall der §§ 26 und 28, in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
 (2) § 36 und die Bezeichnung des früheren § 39 Abs. 6 als § 40 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -710,3 +712,4 @@ liegen.
 (31) § 23 Abs. 5 in der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, tritt mit 1. August 2019 in Kraft und gilt für Mütter (Adoptiv- oder Pflegemütter), deren Kinder ab diesem Zeitpunkt geboren (adoptiert oder in unentgeltliche Pflege genommen) werden.
 (32) § 15 Abs. 1, 1a, 1b und 3a, § 15a Abs. 1 und 2, § 15b Abs. 1, 3, 4 und 7, § 15f Abs. 1 und 1a, § 15m Abs. 1 und 2, § 15q Abs. 1 und § 23 Abs. 3, 4a und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 treten mit 1. November 2023 in Kraft und sind auf Mütter (Adoptiv- oder Pflegemütter) anzuwenden, deren Kinder ab diesem Tag geboren (adoptiert oder in unentgeltliche Pflege genommen) werden.
 (33) § 15h Abs. 1, § 15i, § 15l Abs. 1, § 15n Abs. 2 und § 23 Abs. 8, 11, 12, 16 und 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 treten mit 1. November 2023 in Kraft und sind auf Mütter (Adoptiv- oder Pflegemütter) anzuwenden, die die Absicht der Elternteilzeit ab dem 1. November 2023 ihrem Dienstgeber bekannt geben.
+(34) § 3 Abs. 3a, § 14 Abs. 3 und 4 und § 15f Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024 treten mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
