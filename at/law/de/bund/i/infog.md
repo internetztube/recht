@@ -232,7 +232,10 @@ language_status: "official"
 § 27. Der Präsident des Nationalrates kann im Einzelfall nach Beratung in der Präsidialkonferenz von § 13 abweichende Regelungen hinsichtlich des Umganges mit und der Verteilung von klassifizierten Informationen des Nationalrates erlassen. Der Vorsitzende des Bundesrates kann im Einzelfall nach Beratung in der Präsidialkonferenz von § 16 abweichende Regelungen hinsichtlich des Umganges mit und der Verteilung von klassifizierten Informationen des Bundesrates erlassen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40167164","since":"2015-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40262676","since":"2024-07-05","amended_by":"BGBl. I Nr. 70/2024"} -->
 
 **Inkrafttreten**
-§ 28. Dieses Bundesgesetz tritt mit 1. Jänner 2015 in Kraft.
+§ 28. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2015 in Kraft.
+(2) In der Fassung des Bundesgesetzes BGBl. I Nr. 70/2024 treten in Kraft:
+- 1. § 1 Abs. 1, § 3 Abs. 5, die Überschrift zu § 3a, § 3a Abs. 1 bis 3, §§ 3b und 3c samt Überschriften, § 6 Abs. 5, § 10 Abs. 1, § 15 sowie § 17 samt Überschrift mit 15. Juli 2024;
+- 2. (Verfassungsbestimmung) § 3a Abs. 4 mit 15. Juli 2024.
