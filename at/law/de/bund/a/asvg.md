@@ -12388,6 +12388,14 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 - 3. rückwirkend mit 3. Jänner 2020 die §§ 444 Abs. 5, 449 Abs. 2 erster Satz und 538z Abs. 6.
 (2) § 86 Abs. 3 Z 1 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 ist auch dann anzuwenden, wenn der Versicherungsfall vor dem 15. August 2018 eingetreten ist.
 
+## § 800
+<!-- {"label":"§ 800","id":"NOR40262587","since":"2024-07-05","amended_by":"BGBl. I Nr. 64/2024"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 64/2024**
+§ 800. (1) Die §§ 5 Abs. 3 Z 2, 8 Abs. 1 Z 1 lit. h und Abs. 1 Z 2 lit. a, 10 Abs. 6a und Abs. 6b Z 1, 31c Abs. 3 Z 3 lit. e, 36 Abs. 1 Z 11, 44 Abs. 1 Z 12, 138 Abs. 2 lit. i und j, 158 Abs. 5, 162 Abs. 1, Abs. 3a und Abs. 3b, 163 samt Überschrift und 168 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024 treten rückwirkend mit 1. September 2022 in Kraft und sind anzuwenden, wenn der in § 120 Z 3 festgelegte Zeitpunkt nach Ablauf des 31. August 2022 eintrat.
+(2) Trat der in § 120 Z 3 festgelegte Zeitpunkt vor dem Tag der Kundmachung des Bundesgesetzes BGBl. I Nr. 64/2024 ein, so kann ein Antrag auf Sonderwochengeld nach § 163 oder auf Nachbemessung des Wochengeldes aufgrund § 162 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024 bis 30. Juni 2025 gestellt werden. Besteht ein rückwirkender Anspruch auf Sonderwochengeld für Zeiträume, in welchen das Entgelt nach § 14 Abs. 2 MSchG oder vergleichbaren österreichischen Rechtsvorschriften fortgezahlt wurde, so ruht das Sonderwochengeld.
+(3) § 162 Abs. 3 lit. c tritt rückwirkend mit 1. November 2023 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
