@@ -226,7 +226,7 @@ language_status: "official"
 2. wenn Personalangelegenheiten der Bediensteten des Rechnungshofes zur Verhandlung gelangen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40124475","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 25","id":"NOR40262667","since":"2024-07-05","amended_by":"BGBl. I Nr. 71/2024"} -->
 
 | VI. Abschnitt. |
 **Schlußbestimmungen.**
@@ -237,6 +237,7 @@ language_status: "official"
 - 2. der Titel, § 3 Abs. 2 Z 2 und 3, § 11 Abs. 1, § 12 Abs. 2, § 15 Abs. 4 erster Satz, § 17, § 18 Abs. 1 erster und zweiter Satz und Abs. 6 zweiter Satz und § 19 mit 1. Jänner 2011.
 (4) § 9 samt Überschrift in der Fassung des Art. 3 Z 1 des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft und mit Ablauf des 31. Dezember 2012 außer Kraft.
 (5) § 9 samt Überschrift in der Fassung des Art. 3 Z 2 des Budgetbegleitgesetzes 2011 tritt mit 1. Jänner 2013 in Kraft.
+(6) § 3a und § 24a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2024 treten mit 15. Juli 2024 in Kraft.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12003716","since":"1948-08-14"} -->

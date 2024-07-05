@@ -13,7 +13,7 @@ language_status: "official"
 # Volksanwaltschaftsgesetz 1982
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40135045","since":"2012-07-01","amended_by":"BGBl. I Nr. 1/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40262680","since":"2024-07-05","amended_by":"BGBl. I Nr. 71/2024"} -->
 
 **I. ABSCHNITT**
 **Organisation der Volksanwaltschaft**
@@ -21,7 +21,7 @@ language_status: "official"
 (2) Außer der Beschlussfassung über die Geschäftsordnung und die Geschäftsverteilung gemäß Art. 148h Abs. 4 B-VG unterliegen der kollegialen Beschlussfassung der Volksanwaltschaft:
 - 1. Empfehlungen, Fristsetzungsanträge und Anregungen von Maßnahmen der Dienstaufsicht gemäß Art. 148c B-VG,
 - 2. Berichte an den Nationalrat und den Bundesrat gemäß Art. 148d Abs. 1 B-VG,
-- 3. Anträge an den Verfassungsgerichtshof gemäß Art. 148e, Art. 148f und Art. 148i Abs. 1 zweiter Satz B-VG,
+- 3. Anträge an den Verfassungsgerichtshof gemäß Art. 139 Abs. 1 Z 5 und 6, Art. 148f und Art. 148i Abs. 1 zweiter Satz B-VG,
 - 4. Stellungnahmen in Verfahren zur Begutachtung von Gesetzes- und Verordnungsentwürfen (§ 7 Abs. 1),
 - 5. Anregungen einer Änderung oder Erlassung von Gesetzen (§ 7 Abs. 2),
 - 6. die Bestellung und Abberufung der Mitglieder der Kommissionen (§ 12 Abs. 2 und 4) sowie der oder des Vorsitzenden, deren bzw. dessen Stellvertreterin oder Stellvertreters und der sonstigen Mitglieder und Ersatzmitglieder des Menschenrechtsbeirats (§ 15 Abs. 3 und 6),
@@ -188,7 +188,7 @@ Die Abberufung der von einer Nichtregierungsorganisation nominierten Mitglieder 
 § 22. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 10 der Bundesminister für Finanzen, im übrigen der Bundeskanzler betraut.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40231532","since":"2021-03-26","amended_by":"BGBl. I Nr. 56/2021"} -->
+<!-- {"label":"§ 23","id":"NOR40262682","since":"2024-07-05","amended_by":"BGBl. I Nr. 71/2024"} -->
 
 **Inkrafttreten**
 § 23. (1) Der Titel und § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 treten mit 1. Jänner 1999 in Kraft.
@@ -196,3 +196,6 @@ Die Abberufung der von einer Nichtregierungsorganisation nominierten Mitglieder 
 (3) Bei der erstmaligen Bestellung der Mitglieder der Kommissionen ist die Hälfte der Mitglieder für drei Jahre und die andere Hälfte für sechs Jahre zu bestellen.
 (4) Mit 1. Juli 2012 gehen die für die Besorgung der Aufgaben der Geschäftsstelle des Menschenrechtsbeirats vorgesehenen Planstellen des Bundesministeriums für Inneres in den Planstellenbereich der Volksanwaltschaft über. Bedienstete, die ausschließlich oder überwiegend Aufgaben besorgen, die nunmehr in den Wirkungsbereich der Volksanwaltschaft fallen, werden in deren Planstellenbereich übernommen. Die Bundesministerin oder der Bundesminister für Inneres stellt nach Anhörung des zuständigen Dienststellenausschusses mit Bescheid fest, welche Beamten des Bundesministeriums für Inneres ausschließlich oder überwiegend Aufgaben besorgen, die nunmehr in den Wirkungsbereich der Volksanwaltschaft fallen. Für Vertragsbedienstete gilt das Gleiche mit der Maßgabe, dass anstelle eines Bescheides eine Dienstgebererklärung tritt. Den auf eine Planstelle der Volksanwaltschaft übernommenen Bediensteten ist eine der bisherigen Verwendung zumindest gleichwertige Verwendung zuzuweisen, sofern nicht wichtige dienstliche Interessen entgegenstehen. Der Bestand, die Zusammensetzung und die Funktionsperiode der beim Bundesministerium für Inneres und bei der Volksanwaltschaft eingerichteten Personalvertretungsorgane werden von der Übernahme von Bediensteten nach diesem Absatz nicht berührt.
 (5) § 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2021 tritt mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 56/2021 in Kraft.
+(6) In der Fassung des Bundesgesetzes BGBl. I Nr. 71/2024 treten in Kraft:
+- 1. § 1 Abs. 2 Z 3 mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes;
+- 2. § 5 mit 15. Juli 2024.
