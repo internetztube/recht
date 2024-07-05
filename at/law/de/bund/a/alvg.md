@@ -996,7 +996,7 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 § 78. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40259137","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40262570","since":"2024-07-05","amended_by":"BGBl. I Nr. 66/2024"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1181,7 +1181,8 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 (180) § 20 Abs. 7 und § 82 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2023 treten mit 1. Jänner 2023 in Kraft. § 67 ist für die Nachverrechnung des Bildungsbonus (§ 20 Abs. 7) nicht anzuwenden.
 (181) § 20 Abs. 6, § 27 Abs. 2 bis 5 und § 82 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2023 treten mit 1. Jänner 2024 in Kraft.
 (182) § 8 Abs. 5 und § 81 Abs. 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2023 treten mit 1. Jänner 2024 in Kraft.
-(182) § 27 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023 tritt mit 1. Juli 2024 in Kraft.
+(183) § 27 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023 tritt mit 1. Juli 2024 in Kraft.
+(184) § 17 sowie § 46 und § 46a jeweils samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2024 treten mit 1. Juli 2025 in Kraft. § 1 Abs. 2, § 12 Abs. 3, § 18 Abs. 7 Z 3, § 19 Abs. 1 sowie § 55 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2024 treten mit 1. Juli 2024 in Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40255760","since":"2023-10-13","amended_by":"BGBl. I Nr. 118/2023"} -->
