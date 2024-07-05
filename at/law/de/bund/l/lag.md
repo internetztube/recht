@@ -517,7 +517,7 @@ geendet hat.
 (3) Mit Zustimmung der Arbeitgeberin bzw. des Arbeitgebers kann eine Beschäftigung im Sinne des Abs. 2 auch mit anderen Arbeitgeberinnen bzw. Arbeitgebern vereinbart werden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40255858","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
+<!-- {"label":"§ 43","id":"NOR40262522","since":"2024-07-05","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **Sonstige gemeinsame Vorschriften zur Elternkarenz**
 § 43. (1) Die Arbeitnehmerin bzw. der Arbeitnehmer behält den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommensteuergesetzes – EstG 1988, BGBl. Nr. 400, in den Kalenderjahren, in welche Zeiten einer Karenz fallen, in dem Ausmaß, das dem Teil des Kalenderjahres entspricht, in den keine derartigen Zeiten fallen. Für die Arbeitnehmerin bzw. den Arbeitnehmer günstigere Regelungen werden dadurch nicht berührt. Zeiten der Karenz werden bei Rechtsansprüchen, die sich nach der Dauer der Dienstzeit richten, für jedes Kind im vollen in Anspruch genommenen Umfang bis zur maximalen Dauer gemäß § 35 Abs. 1, 1a und 8, § 36 Abs. 1 und § 38 Abs. 4 und 5 angerechnet. Die Zeit einer Karenz ist auf die Dauer der Lehrzeit nicht anzurechnen.
@@ -525,6 +525,7 @@ geendet hat.
 (2) Fallen in das jeweilige Arbeitsjahr Zeiten einer Karenz, so gebührt ein Urlaub, soweit dieser noch nicht verbraucht worden ist, in dem Ausmaß, das dem um die Dauer der Karenz verkürzten Dienstjahr entspricht. Ergeben sich bei der Berechnung des Urlaubsausmaßes Teile von Werktagen, so sind diese auf ganze Werktage aufzurunden.
 (3) Die Arbeitgeberin bzw. der Arbeitgeber hat der Arbeitnehmerin bzw. dem Arbeitnehmer auf Verlangen eine von der Arbeitnehmerin bzw. vom Arbeitnehmer mit zu unterfertigende Bestätigung über Beginn und Dauer der Karenz auszustellen.
 (4) Die Karenz endet vorzeitig, wenn der gemeinsame Haushalt mit dem Kind aufgehoben wird und die Arbeitgeberin bzw. der Arbeitgeber den vorzeitigen Antritt des Dienstes verlangt.
+(4a) Ein vorzeitiges Ende der Karenz kann nicht vereinbart werden, wenn der Arbeitnehmerin bereits ein Freistellungszeugnis nach § 170 Abs. 2 ausgestellt wurde und sie nach dem Ende der Karenz bei Vorlage des Zeugnisses nicht beschäftigt werden dürfte. Die Arbeitnehmerin hat in der Vereinbarung schriftlich zu bestätigen, dass ihr kein Freistellungszeugnis nach § 170 Abs. 2 ausgestellt wurde.
 (5) Die Arbeitnehmerin bzw. der Arbeitnehmer hat der Arbeitgeberin bzw. dem Arbeitgeber den Wegfall des gemeinsamen Haushaltes mit dem Kind unverzüglich bekannt zu geben und über Verlangen der Arbeitgeberin bzw. des Arbeitgebers seinen Dienst wieder anzutreten.
 
 ## § 44
@@ -1938,7 +1939,7 @@ sind ausschließlich Aufzeichnungen über die Dauer der Tagesarbeitszeit zu füh
 (2) Ist eine Änderung der Arbeitsbedingungen aus objektiven Gründen nicht möglich oder der Arbeitgeberin bzw. dem Arbeitgeber oder der Arbeitnehmerin nicht zumutbar, so ist die Arbeitnehmerin auf einem anderen Arbeitsplatz zu beschäftigen. Besteht kein geeigneter Arbeitsplatz, so ist die Arbeitnehmerin von der Arbeit freizustellen.
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR40232789","since":"2021-07-01"} -->
+<!-- {"label":"§ 170","id":"NOR40262524","since":"2024-07-05","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **Beschäftigungsverbot vor der Geburt**
 § 170. (1) Werdende Mütter dürfen in den letzten acht Wochen vor der voraussichtlichen Entbindung (Achtwochenfrist) nicht beschäftigt werden. Die Achtwochenfrist wird auf Grund eines ärztlichen Zeugnisses berechnet. Erfolgt die Entbindung zu einem früheren oder späteren als dem im Zeugnis angegebenen Zeitpunkt, so verkürzt oder verlängert sich diese Frist entsprechend.
@@ -1947,6 +1948,7 @@ sind ausschließlich Aufzeichnungen über die Dauer der Tagesarbeitszeit zu füh
 - 2. welche Fachärzte ein Freistellungszeugnis ausstellen können,
 - 3. nähere Bestimmungen über Ausstellung, Form und Inhalt des Freistellungszeugnisses.
 Eine Freistellung wegen anderer als der in dieser Verordnung genannter medizinischer Indikationen ist im Einzelfall auf Grund eines Zeugnisses einer Amtsärztin oder eines Amtsarztes vorzunehmen.
+(2a) Ist das Arbeitsverhältnis zum Zeitpunkt der Vorlage des Freistellungszeugnisses nach Abs. 2 karenziert, tritt das Beschäftigungsverbot nach Abs. 2 erst nach Ende der Karenz ein.
 (3) Werdende Mütter haben, sobald ihnen ihre Schwangerschaft bekannt ist oder eine vorzeitige Beendigung der Schwangerschaft eingetreten ist, der Arbeitgeberin bzw. dem Arbeitgeber dies mitzuteilen. Darüber hinaus sind sie verpflichtet, innerhalb der vierten Woche vor dem Beginn der Achtwochenfrist (Abs. 1) die Arbeitgeberin bzw. den Arbeitgeber auf deren Beginn aufmerksam zu machen. Auf Verlangen der Arbeitgeberin bzw. des Arbeitgebers haben sie über das Bestehen der Schwangerschaft und den Zeitpunkt ihrer voraussichtlichen Entbindung eine ärztliche Bescheinigung vorzulegen. Allfällige Kosten für einen weiteren Nachweis über das Bestehen der Schwangerschaft und über den Zeitpunkt der voraussichtlichen Entbindung, der von der Arbeitgeberin bzw. vom Arbeitgeber verlangt wird, hat die Arbeitgeberin bzw. der Arbeitgeber zu tragen.
 (4) Die Arbeitgeberin bzw. der Arbeitgeber ist verpflichtet, unverzüglich nach Erlangung der Kenntnis von der Schwangerschaft einer Arbeitnehmerin oder, wenn sie bzw. er eine ärztliche Bescheinigung darüber verlangt hat, unverzüglich nach Vorlage dieser Bescheinigung der zuständigen Land- und Forstwirtschaftsinspektion davon Mitteilung zu machen. Dabei sind Name, Alter und Tätigkeit der werdenden Mutter bekanntzugeben.
 (5) Ist die werdende Mutter durch notwendige schwangerschaftsbedingte Vorsorgeuntersuchungen, insbesondere solche nach der MutterKindPass-Verordnung, BGBl. II Nr. 470/2001, die außerhalb der Arbeitszeit nicht möglich oder nicht zumutbar sind, an der Dienstleistung verhindert, hat sie Anspruch auf Fortzahlung des Entgelts.
@@ -2043,13 +2045,13 @@ nicht beschäftigt werden, wenn die Land- und Forstwirtschaftsinspektion auf Ant
 § 179. Arbeitnehmerinnen können während der Schwangerschaft und bis zum Ablauf von vier Monaten nach der Entbindung sowie bis zum Ablauf von vier Wochen nach einer erfolgten Fehlgeburt bei sonstiger Rechtsunwirksamkeit nur aus den im § 109 Abs. 2 ausdrücklich angeführten Gründen nach Zustimmung des Gerichtes entlassen werden. In den Fällen des § 109 Abs. 2 Z 1 und 3 ist der durch die Schwangerschaft bzw. durch die Entbindung oder Fehlgeburt der Arbeitnehmerin bedingte außerordentliche Gemütszustand zu berücksichtigen. § 55 ist anzuwenden.
 
 ## § 180
-<!-- {"label":"§ 180","id":"NOR40232799","since":"2021-07-01"} -->
+<!-- {"label":"§ 180","id":"NOR40262525","since":"2024-07-05","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **Weiterzahlung des Arbeitsentgelts**
 § 180. (1) Macht die Anwendung der §§ 169, 171, 172 Abs. 3 und 4, 173, § 174 Abs. 1 oder § 187 Abs. 3, soweit § 178 Abs. 3 nicht anderes bestimmt, eine Änderung der Beschäftigung im Betrieb erforderlich, so hat die Arbeitnehmerin Anspruch auf ein Entgelt, das dem Durchschnittsverdienst gleichkommt, den sie während der letzten 13 Wochen des Arbeitsverhältnisses vor dieser Änderung bezogen hat. Fallen in den Zeitraum von 13 Wochen Zeiten, während der die Arbeitnehmerin infolge Erkrankung oder Kurzarbeit nicht das volle Entgelt bezogen hat, so verlängert sich der Zeitraum von 13 Wochen um diese Zeiten. Diese Zeiten bleiben bei der Berechnung des Durchschnittsverdienstes außer Betracht. Die vorstehende Regelung gilt auch, wenn sich durch die Änderung der Beschäftigung der Arbeitnehmerin eine Verkürzung der Arbeitszeit ergibt, mit der Maßgabe, dass der Berechnung des Entgeltes die Arbeitszeit zugrunde zu legen ist, die für die Arbeitnehmerin ohne Änderung der Beschäftigung gelten würde. Bei Saisonarbeit mit Akkord- oder Prämienentlohnung ist der Durchschnittsverdienst der letzten 13 Wochen nur für die Zeit weiter zu gewähren, während der solche Arbeiten im Betriebe verrichtet werden, für die übrige Zeit ist das Entgelt weiter zu gewähren, das die Arbeitnehmerin ohne Vorliegen der Schwangerschaft erhalten hätte.
 (2) Arbeitnehmerinnen, die gemäß § 170 Abs. 2 nicht beschäftigt werden dürfen, und Arbeitnehmerinnen, für die auf Grund der §§ 169, 171, 172 Abs. 3 und 4, 173, § 174 Abs. 1 oder § 187 Abs. 3 keine Beschäftigungsmöglichkeit im Betrieb besteht, haben Anspruch auf ein Entgelt, für dessen Berechnung Abs. 1 mit der Maßgabe anzuwenden ist, dass im Falle des § 170 Abs. 2 der Durchschnittsverdienst nach den letzten 13 Wochen vor Eintritt des Beschäftigungsverbotes zu berechnen ist.
-(3) Der Anspruch nach Abs. 1 und 2 besteht nicht für Zeiten, während deren Wochengeld oder Krankengeld nach dem ASVG bezogen werden kann. Ein Anspruch auf einen Zuschuss der Arbeitgeberin bzw. des Arbeitgebers zum Krankengeld wird dadurch nicht berührt.
-(4) Die Arbeitnehmerin behält den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 EStG 1988, in den Kalenderjahren, in welche Zeiten des Bezuges von Wochengeld nach dem ASVG fallen, in dem Ausmaß, das dem Teil des Kalenderjahres entspricht, in den keine derartigen Zeiten fallen.
+(3) Der Anspruch nach Abs. 1 und 2 besteht nicht für Zeiten, während deren Wochengeld, Sonderwochengeld oder Krankengeld nach dem ASVG bezogen werden kann. Ein Anspruch auf einen Zuschuss der Arbeitgeberin bzw. des Arbeitgebers zum Krankengeld wird dadurch nicht berührt.
+(4) Die Arbeitnehmerin behält den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 EStG 1988, in den Kalenderjahren, in welche Zeiten des Bezuges von Wochengeld oder Sonderwochengeld nach dem ASVG fallen, in dem Ausmaß, das dem Teil des Kalenderjahres entspricht, in den keine derartigen Zeiten fallen.
 
 ## § 181
 <!-- {"label":"§ 181","id":"NOR40232800","since":"2021-07-01"} -->
@@ -5083,7 +5085,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person der Täterin
 - 2. soweit sie dem Land zukommt, die Landesregierung.
 
 ## § 430
-<!-- {"label":"§ 430","id":"NOR40260848","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
+<!-- {"label":"§ 430","id":"NOR40262526","since":"2024-07-05","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **Inkrafttreten**
 § 430. (1) Dieses Bundesgesetz tritt mit 1. Juli 2021 in Kraft. Abweichend davon tritt § 107 mit 1. Oktober 2021 in Kraft und ist nur auf Kündigungen anzuwenden, die nach dem 30. September 2021 ausgesprochen werden.
@@ -5108,6 +5110,8 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person der Täterin
 (9) § 28 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 tritt mit 1. November 2023 in Kraft und findet auf Arbeitsverhinderungen Anwendung, die ab diesem Inkrafttreten erfolgen.
 (10) § 30 Abs. 16 und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (11) Das Inhaltsverzeichnis, die §§ 5, 6, 6a samt Überschrift, 12 Abs. 3 und 4, 64 Abs. 1, 66a Abs. 1 und 3 und 113 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2024 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 6 Abs. 1 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2024 gilt für ab diesem Zeitpunkt abgeschlossene Arbeitsverträge.
+(12) § 43 Abs. 4a, § 170 Abs. 2a, und § 180 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024 treten mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
+(13) § 87 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024 tritt rückwirkend mit 1. September 2022 in Kraft und ist anzuwenden, wenn hinsichtlich der Arbeitnehmerin der in § 120 Z 3 ASVG festgelegte Zeitpunkt nach Ablauf des 31. August 2022 eintrat. Trat dieser Zeitpunkt vor dem Tag der Kundmachung des Bundesgesetzes BGBl. I Nr. 64/2024 ein, ist diese Bestimmung nur anwendbar, wenn ein Antrag nach § 800 Abs. 2 ASVG bewilligt wurde.
 
 ## § 431
 <!-- {"label":"§ 431","id":"NOR40233050","since":"2021-07-01"} -->
