@@ -3249,7 +3249,7 @@ Anm. 1: Art. 4 Z 2 BGBl. I Nr. 28/2021 lautet: „…der Ausdruck „31. Dezembe
 (2) Personen, die vor dem 1. Jänner 2023 als Versicherungsvertreter/innen in einen Verwaltungskörper entsendet werden, haben den Nachweis des Besuchs einer regelmäßig vom Dachverband durchzuführenden Informationsveranstaltung für angehende Versicherungsvertreter/innen bis längstens zum Ablauf des 31. Dezember 2023 bei sonstiger Enthebung zu erbringen.
 
 ## § 284
-<!-- {"label":"§ 284","id":"NOR40260651","since":"2024-03-29","amended_by":"BGBl. I Nr. 17/2024"} -->
+<!-- {"label":"§ 284","id":"NOR40262644","since":"2024-07-05","amended_by":"BGBl. I Nr. 65/2024"} -->
 
 **Schlussbestimmungen zu Art. 7 des Bundesgesetzes BGBl. I Nr. 69/2023**
 § 284. (1) § 261 Abs. 1 in der Fassung der Z 2 des Bundesgesetzes BGBl. I Nr. 69/2023 tritt rückwirkend mit 5. Mai 2023 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
@@ -3280,6 +3280,13 @@ bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere
 
 **Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 46/2024**
 § 287. Die §§ 151 Abs. 5, 155 Abs. 2 und 4 sowie 168c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2024 treten rückwirkend mit 3. Jänner 2020 in Kraft.
+
+## § 288
+<!-- {"label":"§ 288","id":"NOR40262639","since":"2024-07-05","amended_by":"BGBl. I Nr. 64/2024"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 64/2024**
+§ 288. (1) Die §§ 1 Abs. 1 Z 39 und 40, 3 Z 1, 5 Abs. 1 Z 9 und 10, 6 Abs. 1 Z 8 und 9 sowie 84 Abs. 1, Abs. 4 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024 treten rückwirkend mit 1. September 2022 in Kraft und sind anzuwenden, wenn der in § 120 Z 3 festgelegte Zeitpunkt nach Ablauf des 31. August 2022 eintrat.
+(2) Trat der der in § 120 Z 3 festgelegte Zeitpunkt vor dem Tag der Kundmachung des Bundesgesetzes BGBl. I Nr. 64/2024 ein, so kann ein Antrag auf Sonderwochengeld nach § 163 oder auf Nachbemessung des Wochengeldes aufgrund § 162 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024 bis 30. Juni 2025 gestellt werden. Besteht ein rückwirkender Anspruch auf Sonderwochengeld für Zeiträume, in welchen das Entgelt nach § 14 Abs. 2 MSchG oder vergleichbaren österreichischen Rechtsvorschriften fortgezahlt wurde, so ruht das Sonderwochengeld.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
