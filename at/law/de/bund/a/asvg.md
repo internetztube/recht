@@ -12273,6 +12273,22 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (2) Der Bund hat der Österreichischen Gesundheitskasse die ausgewiesenen tatsächlichen Kosten für die bis 30. Juni 2023 beschafften Produkte und für die bis 31. Dezember 2023 notwendige Logistik und Lagerhaltung aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (3) Die beruflichen und gesetzlichen Interessenvertretungen der Leistungserbringer/innen nach § 741 Abs. 4 in der am 30. Juni 2023 geltenden Fassung sind ab 1. Juli 2023 berechtigt, über Produkte, welche den Bedarf der Leistungserbringer/innen übersteigen, zugunsten der Bundesländer, der Bundesministerien und sonstiger Bundeseinrichtungen, der Sozialversicherungsträger oder anderer Einrichtungen unentgeltlich zu verfügen. Die Interessenvertretungen haben die Österreichische Gesundheitskasse über die getroffenen Verfügungen zu informieren.
 
+## § 786
+<!-- {"label":"§ 786","id":"NOR40262590","since":"2024-07-05","amended_by":"BGBl. I Nr. 65/2024"} -->
+
+**Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 69/2023**
+§ 786. (1) § 742 Abs. 1 in der Fassung der Z 2 des Bundesgesetzes BGBl. I Nr. 69/2023 tritt rückwirkend mit 5. Mai 2023 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
+(2) § 742 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. März 2024 außer Kraft.
+(2a) § 742c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. Jänner 2024 außer Kraft.
+(3) § 747 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. März 2025 außer Kraft.
+(4) § 735 samt Überschrift, § 742a in der Fassung des Bundesgesetzes BGBl. I Nr. 238/2021 samt Überschrift, die §§ 748 und 750 samt Überschriften sowie die §§ 736 Abs. 3 bis 8, 746 Abs. 6 und 7 und 761 Abs. 1 Z 2 treten mit Ablauf des 30. Juni 2023 außer Kraft.
+(5) Die für die Abrechnung des Kostenersatzes durch den Bund aus dem COVID-19-Krisenbewältigungsfonds nach den §§ 735, 736, 742, 742a, 742b, 742c, 746 Abs. 6 und 7, 747, 748 und 750 erforderlichen Unterlagen und Nachweise sind vom Krankenversicherungsträger dem/der Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz für die gesetzmäßigen Aufwendungen
+- – aus den Jahren 2020 bis 2022 bis längstens 31. Dezember 2023,
+- – aus dem Jahr 2023 bis längstens 31. Dezember 2024,
+- – aus dem Jahr 2024 bis längstens 31. Dezember 2025,
+- – aus dem Jahr 2025 bis längstens 31. März 2026
+bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere wenn die erforderlichen Unterlagen und Nachweise aus sachlichen Gründen nicht rechtzeitig beigebracht werden können, kann diese Frist auf Antrag durch den/die Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz unter Angabe einer neuen Frist verlängert werden.
+
 ## § 787
 <!-- {"label":"§ 787","id":"NOR40254577","since":"2023-07-20","amended_by":"BGBl. I Nr. 82/2023"} -->
 
@@ -12395,6 +12411,14 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 § 800. (1) Die §§ 5 Abs. 3 Z 2, 8 Abs. 1 Z 1 lit. h und Abs. 1 Z 2 lit. a, 10 Abs. 6a und Abs. 6b Z 1, 31c Abs. 3 Z 3 lit. e, 36 Abs. 1 Z 11, 44 Abs. 1 Z 12, 138 Abs. 2 lit. i und j, 158 Abs. 5, 162 Abs. 1, Abs. 3a und Abs. 3b, 163 samt Überschrift und 168 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024 treten rückwirkend mit 1. September 2022 in Kraft und sind anzuwenden, wenn der in § 120 Z 3 festgelegte Zeitpunkt nach Ablauf des 31. August 2022 eintrat.
 (2) Trat der in § 120 Z 3 festgelegte Zeitpunkt vor dem Tag der Kundmachung des Bundesgesetzes BGBl. I Nr. 64/2024 ein, so kann ein Antrag auf Sonderwochengeld nach § 163 oder auf Nachbemessung des Wochengeldes aufgrund § 162 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024 bis 30. Juni 2025 gestellt werden. Besteht ein rückwirkender Anspruch auf Sonderwochengeld für Zeiträume, in welchen das Entgelt nach § 14 Abs. 2 MSchG oder vergleichbaren österreichischen Rechtsvorschriften fortgezahlt wurde, so ruht das Sonderwochengeld.
 (3) § 162 Abs. 3 lit. c tritt rückwirkend mit 1. November 2023 in Kraft.
+
+## § 802
+<!-- {"label":"§ 802","id":"NOR40262591","since":"2024-07-05","amended_by":"BGBl. I Nr. 65/2024"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 65/2024**
+§ 802. (1) § 786 Abs. 3 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2024 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(2) § 747 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2024 tritt mit 1. Juli 2024 in Kraft und mit Ablauf des 31. März 2025 außer Kraft.
+(3) § 158 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2024 tritt mit 1. September 2024 in Kraft und ist auf ab diesem Zeitpunkt in Anspruch genommene Leistungen anwendbar.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
