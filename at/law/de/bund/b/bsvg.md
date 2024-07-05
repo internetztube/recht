@@ -5896,18 +5896,19 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (3) § 46 Abs. 1a ist bei den Pensionsanpassungen für die Kalenderjahre 2024 und 2025 nicht anzuwenden.
 
 ## § 403
-<!-- {"label":"§ 403","id":"NOR40260808","since":"2024-03-29","amended_by":"BGBl. I Nr. 17/2024"} -->
+<!-- {"label":"§ 403","id":"NOR40262614","since":"2024-07-05","amended_by":"BGBl. I Nr. 65/2024"} -->
 
 **Schlussbestimmungen zu Art. 6 des Bundesgesetzes BGBl. I Nr. 69/2023**
 § 403. (1) § 374 Abs. 1 in der Fassung der Z 2 des Bundesgesetzes BGBl. I Nr. 69/2023 tritt rückwirkend mit 5. Mai 2023 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
 (2) § 374 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. März 2024 außer Kraft.
 (2a) § 374c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. Jänner 2024 außer Kraft.
-(3) § 378 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. August 2024 außer Kraft.
+(3) § 378 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. März 2025 außer Kraft.
 (4) § 374a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 238/2021, § 387a samt Überschrift und § 372 Abs. 1 bis 4 treten mit Ablauf des 30. Juni 2023 außer Kraft.
 (5) Die für die Abrechnung des Kostenersatzes durch den Bund aus dem COVID-19-Krisenbewältigungsfonds nach den §§ 372, 374, 374a, 374b, 374c und 378 erforderlichen Unterlagen und Nachweise sind von der Sozialversicherungsanstalt dem/der Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz für die gesetzmäßigen Aufwendungen
 - – aus den Jahren 2020 bis 2022 bis längstens 31. Dezember 2023,
 - – aus dem Jahr 2023 bis längstens 31. Dezember 2024,
-- – aus dem Jahr 2024 bis längstens 31. März 2025
+- – aus dem Jahr 2024 bis längstens 31. Dezember 2025,
+- – aus dem Jahr 2025 bis längstens 31. März 2026
 bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere wenn die erforderlichen Unterlagen und Nachweise aus sachlichen Gründen nicht rechtzeitig beigebracht werden können, kann diese Frist auf Antrag durch den/die Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz unter Angabe einer neuen Frist verlängert werden.
 
 ## § 404
@@ -5946,6 +5947,14 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 **Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 46/2024**
 § 407. (1) Die §§ 24g Abs. 2, 51 Abs. 6 und 127 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (2) § 51 Abs. 2 Z 1 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 ist auch dann anzuwenden, wenn der Versicherungsfall vor dem 1. Juli 2018 eingetreten ist.
+
+## § 408
+<!-- {"label":"§ 408","id":"NOR40262615","since":"2024-07-05","amended_by":"BGBl. I Nr. 65/2024"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 65/2024**
+§ 408. (1) § 403 Abs. 3 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2024 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(2) § 378 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2024 tritt mit 1. Juli 2024 in Kraft und mit Ablauf des 31. März 2025 außer Kraft.
+(3) § 97 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2024 tritt mit 1. September 2024 in Kraft und ist auf ab diesem Zeitpunkt in Anspruch genommene Leistungen anwendbar.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
