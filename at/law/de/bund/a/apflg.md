@@ -254,7 +254,7 @@ Die Schulen, die Lehrlingsstellen und die nicht vom AMS oder SMS beauftragten Tr
 (5) Mit der Vollziehung aller Maßnahmen, die unmittelbar aus Mitteln des Ausgleichstaxfonds finanziert werden, ist der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz betraut.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40259135","since":"2023-12-31","amended_by":"BGBl. I Nr. 174/2023"} -->
+<!-- {"label":"§ 21","id":"NOR40262641","since":"2024-07-05","amended_by":"BGBl. I Nr. 67/2024"} -->
 
 **Inkrafttreten**
 § 21. (1) Dieses Bundesgesetz tritt, mit Ausnahme der §§ 4, 13 und 17, mit 1. August 2016 in Kraft und gilt in Bezug auf Jugendliche, die frühestens mit Ende des Schuljahres 2016/2017 ihre allgemeine Schulpflicht erfüllt haben. Vorbereitungshandlungen zur Durchführung dieses Bundesgesetzes, einschließlich des Abschlusses entsprechender Vereinbarungen und Verträge, können bereits ab dem Tag nach der Kundmachung dieses Bundesgesetzes begonnen werden.
@@ -265,3 +265,4 @@ Die Schulen, die Lehrlingsstellen und die nicht vom AMS oder SMS beauftragten Tr
 (6) § 5 Abs. 2 und § 13 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
 (7) § 8 Abs. 3, § 11 Abs. 6 Z 2 sowie § 13 Abs. 2 und Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2020 treten mit 1. Jänner 2021 in Kraft.
 (8) § 4 Abs. 4, § 13 Abs. 1, 5 und 6, § 15 Abs. 2 sowie § 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2023 treten mit 1. Jänner 2024 in Kraft.
+(9) § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2024 tritt mit 1. Juli 2024 in Kraft.
