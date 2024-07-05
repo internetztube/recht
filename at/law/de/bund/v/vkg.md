@@ -139,10 +139,10 @@ geendet hat.
 (3) Mit Zustimmung des Arbeitgebers kann eine Beschäftigung im Sinne des Abs. 2 auch mit einem anderen Arbeitgeber vereinbart werden.
 
 ## § 7c
-<!-- {"label":"§ 7c","id":"NOR40022232","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 7c","id":"NOR40262508","since":"2024-07-05","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **Anwendung sonstiger Bestimmungen des Mutterschutzgesetzes**
-§ 7c. Für den Anspruch auf sonstige, insbesondere einmalige Bezüge (§ 67 Abs. 1 des Einkommensteuergesetzes 1988) und für Rechtsansprüche des Arbeitnehmers, die sich nach der Dauer der Dienstzeit richten, gilt § 15f Abs. 1 MSchG, für den Urlaubsanspruch § 15f Abs. 2 MSchG und für den Anspruch auf eine Dienstwohnung gilt während der Dauer seines Kündigungs- und Entlassungsschutzes § 16 MSchG.
+§ 7c. Für den Anspruch auf sonstige, insbesondere einmalige Bezüge (§ 67 Abs. 1 des Einkommensteuergesetzes 1988) und für Rechtsansprüche des Arbeitnehmers, die sich nach der Dauer der Dienstzeit richten, gilt § 15f Abs. 1 MSchG, für den Urlaubsanspruch § 15f Abs. 2 MSchG und für den Anspruch auf eine Dienstwohnung gilt während der Dauer seines Kündigungs- und Entlassungsschutzes § 16 MSchG. Für Vereinbarungen über ein vorzeitiges Ende der Karenz ist § 15f Abs. 4a MSchG für Elternteile nach § 1 Abs. 1a anzuwenden.
 
 ## § 7d
 <!-- {"label":"§ 7d","id":"NOR40255834","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
@@ -255,7 +255,7 @@ angetreten werden. In diesem Fall hat der Arbeitnehmer dies dem Arbeitgeber eins
 § 9a. Der Arbeitnehmer kann bei Inanspruchnahme einer Karenz nach §§ 2, 3, 5, 6 oder 9 bis spätestens drei Monate vor Ende der Karenz seinen vorzeitigen Austritt aus dem Arbeitsverhältnis erklären. Dauert die Karenz weniger als drei Monate hat der Arbeitnehmer seinen vorzeitigen Austritt spätestens zwei Monate vor dem Ende der Karenz zu erklären.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40255832","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
+<!-- {"label":"§ 10","id":"NOR40274706","since":"2024-07-05","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Abschnitt 5**
 **Sonderbestimmungen für Bedienstete des öffentlichen Dienstes**
@@ -353,7 +353,7 @@ liegen.
 - 4. im übrigen der Bundesminister für Arbeit und Soziales, hinsichtlich der Befreiung von Bundesverwaltungsabgaben im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40255833","since":"2023-10-13","amended_by":"BGBl. I Nr. 115/2023"} -->
+<!-- {"label":"§ 14","id":"NOR40262509","since":"2024-07-05","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **Inkrafttreten**
 § 14. (1) § 8 Abs. 2 bis 5, § 8 Abs. 6 zweiter Satz, § 9 Abs. 1, §§ 12 und 13 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -386,6 +386,7 @@ liegen.
 (21) § 10 Abs. 9a in der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, tritt mit 1. August 2019 in Kraft und gilt für Väter (Adoptiv- oder Pflegeväter), deren Kinder ab diesem Zeitpunkt geboren (adoptiert oder in unentgeltliche Pflege genommen) werden.
 (22) § 2 Abs. 1, 1a und 5a, § 3 Abs. 1 und 2, § 4 Abs. 1, 3, 4 und 6a, § 7d samt Überschrift, § 8e Abs. 1 und 2, § 9 Abs. 1 und § 10 Abs. 6, 6a und 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023, treten mit 1. November 2023 in Kraft und sind auf Väter (Adoptiv- oder Pflegeväter) anzuwenden, deren Kinder ab diesem Zeitpunkt geboren (adoptiert oder in unentgeltliche Pflege genommen) werden.
 (23) § 8 Abs. 1, § 8a, § 8d Abs. 1, § 8f Abs. 2 und § 10 Abs. 10, 13, 14, 17 und 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 treten mit 1. November 2023 in Kraft und sind auf Väter (Adoptiv- oder Pflegeväter) anzuwenden, die die Absicht der Elternteilzeit ab dem 1. November 2023 ihrem Arbeitgeber bekannt geben.
+(24) § 7c in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024 tritt mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 18
 <!-- {"label":"Art. 18","id":"NOR12104239","since":"1990-01-01"} -->
