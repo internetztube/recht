@@ -1171,7 +1171,7 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40259146","since":"2024-01-01","amended_by":"BGBl. I Nr. 200/2023"} -->
+<!-- {"label":"§ 55","id":"NOR40262521","since":"2024-07-05","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1271,6 +1271,7 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 (62) § 41 Abs. 5a Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2023 tritt mit 1. Jänner 2023 in Kraft, ist auf die Kalenderjahre 2023 und 2024 anzuwenden und tritt mit Ablauf des 31. Dezember 2024 außer Kraft.
 (63) § 55 Abs. 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2023 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
 (64) § 41 Abs. 4 lit. i und j in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2023 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft und ist erstmalig ab dem Kalenderjahr 2024 anzuwenden.
+(65) § 39a Abs. 3 und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024 tritt rückwirkend mit 1. September 2022 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
