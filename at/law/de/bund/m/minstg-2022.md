@@ -172,11 +172,26 @@ wenn es auf Grund eines Freischeines (§ 12 Abs. 1) eingeführt, abgegeben oder 
 (Anm.: Abs. 5 aufgehoben durch Art. 59 Z 2, BGBl. I Nr. 104/2019)(6) Erstattungs- und Vergütungsanträge sind nur für volle Kalendermonate zulässig. Sie sind bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Aufnahme oder die Verwendung des Mineralöls, Kraftstoffs oder Heizstoffs folgenden Kalenderjahres zu stellen.
 (7) Soweit einem Vergütungsantrag nach Abs. 4 in Verbindung mit § 4 Abs. 1 Z 5 entsprochen wird, unterbleibt eine schriftliche Erledigung. Der Vergütungsbetrag ist an die betreffende Vertretung oder internationale Einrichtung zu leisten.
 
-## § 6
-<!-- {"label":"§ 6","id":"NOR40062993","since":"2007-10-01","amended_by":"BGBl. I Nr. 180/2004"} -->
+## § 7
+<!-- {"label":"§ 7","id":"NOR40262620","since":"2024-07-06","amended_by":"BGBl. I Nr. 72/2024"} -->
 
 **2. Steuererstattung und Steuervergütung in besonderen Fällen**
-(Anm.: § 6 aufgehoben durch BGBl. I Nr. 180/2004)
+**Temporäre Agrardieselvergütung**
+§ 7. (1) Für Gasöl der Unterpositionen 2710 19 43 bis 2710 19 48 und 2710 20 11 bis 2710 20 19 der Kombinierten Nomenklatur, für das die Mineralölsteuer gemäß § 3 Abs. 1 Z 4 entrichtet wurde und das in land- und forstwirtschaftlichen Fahrzeugen, Maschinen und Geräten zum Antrieb unmittelbar für land- und forstwirtschaftliche Zwecke eingesetzt wird, steht aus den Mitteln der Mineralölsteuer auf Antrag für die Vergütungszeiträume
+- a) 1. Juli 2023 bis 31. Dezember 2023 (Vergütungszeitraum I)
+- b) 1. Jänner 2024 bis 31. Dezember 2024 (Vergütungszeitraum II)
+- c) 1. Jänner 2025 bis 31. Dezember 2025 (Vergütungszeitraum III)
+eine Steuerbegünstigung in Höhe von 0,07 Euro je Liter im Wege einer pauschalen Vergütung (Abs. 5) zu.
+(2) Vergütungsberechtigt ist der Betriebsinhaber eines land- und forstwirtschaftlichen Betriebes. Die Vergütung für eine bestimmte Fläche steht jenem Betriebsinhaber zu, der im betreffenden Kalenderjahr eine Fläche zeitlich überwiegend bewirtschaftet hat oder bewirtschaftet.
+(3) Der Antrag auf Vergütung ist für den betreffenden Vergütungszeitraum bei der Agrarmarkt Austria zu stellen. Dabei gelten die Mehrfachanträge gemäß § 34 der Verordnung mit Regeln zur Anwendung des GAPStrategieplans (GAPStrategieplan-Anwendungsverordnung – GSPAV), BGBl. II Nr. 403/2022, zuletzt geändert durch die Verordnung BGBl. II Nr. 81/2024, für die jeweiligen Kalenderjahre als Antragstellung im Sinne dieses Bundesgesetzes für den betreffenden Vergütungszeitraum. Die Auszahlung der Vergütungsbeträge erfolgt durch das Zollamt Österreich zu zwei Terminen (erster Termin für Vergütungszeiträume I und II, zweiter Termin für Vergütungszeitraum III). Beträge unter 20 Euro werden nicht ausbezahlt.
+(4) Übersteigen insgesamt die gemäß Abs. 1 beantragten Vergütungssummen
+- a) für die Vergütungszeiträume I und II den Betrag von zusammen 45 Millionen Euro,
+- b) für den Vergütungszeitraum III den Betrag von 30 Millionen Euro,
+wird den Antragstellern der zu vergütende Betrag aliquot bis zum jeweiligen Gesamtbetrag der Vergütung nach lit. a oder lit. b gekürzt.
+(5) Für die Ermittlung des Ausmaßes der Vergütung ist ein pauschalierter Verbrauch an Gasöl, abhängig von der Art und dem Ausmaß der bewirtschafteten Flächen, anzunehmen.
+(6) Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft und der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie durch Verordnung
+- 1. den Kreis der begünstigungsfähigen land- und forstwirtschaftlichen Zwecke (Abs. 1), das Verfahren einschließlich Antragstellung und Nachweise sowie die Durchführung des Vergütungsverfahrens durch die Agrarmarkt Austria und das Zollamt Österreich näher zu regeln und
+- 2. den Verbrauch je Hektar bewirtschafteter Fläche nach Abs. 5 und unterteilt nach Art der Bewirtschaftung festzulegen, wobei die Verbrauchswerte aus dem tatsächlichen durchschnittlichen Verbrauch abhängig von der Bewirtschaftungsart abzuleiten sind, gestützt auf die im Zusammenhang mit den Entlastungsmaßnahmen für die Land- und Forstwirtschaft aufgrund des Nationalen Emissionszertifikatehandelsgesetzes 2022 (NEHG 2022), BGBl. I Nr. 10/2022, von der Bundesanstalt für Agrarwirtschaft und Bergbauernfragen bereits erstellten Daten.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40219015","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -192,7 +207,7 @@ wenn die Antriebsenergie des mit Gasöl betriebenen Motors ausschließlich für 
 (4) Der Antrag auf Mineralölsteuervergütung ist beim Zollamt Österreich schriftlich einzubringen. Der Antrag ist nur für volle Kalendermonate zulässig und bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verwendung des Gasöls folgenden Kalenderjahres zu stellen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40219016","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 9","id":"NOR40262616","since":"2024-07-06","amended_by":"BGBl. I Nr. 72/2024"} -->
 
 **3. Gekennzeichnetes Gasöl**
 **Begriff, Verwendung**
@@ -213,7 +228,7 @@ ist verboten.
 (9) Jede Veränderung, Beeinträchtigung oder Beseitigung der Kennzeichnung, die außerhalb eines im Abs. 3 bezeichneten Steuerlagers vorgenommen wird, ist verboten.
 (10) Im Steuergebiet ist die Verwendung von Mineralöl der im § 3 Abs. 1 Z 3 und Z 4 bezeichneten Art, das außerhalb des Steuergebietes für Zwecke einer Steuerbegünstigung gekennzeichnet wurde, verboten. Dies gilt jedoch nicht
 - 1. für nach Abs. 2 gekennzeichnetes Gasöl, das zu einem im Abs. 6 angeführten Zweck verwendet wird,
-- 2. in jenen Fällen, in denen im grenzüberschreitenden Verkehr eine steuerfreie Verbringung des Mineralöls in das Steuergebiet zulässig ist, auch für Treibstoffe im Hauptbehälter (§ 41 Abs. 6) von grenzüberschreitend eingesetzten land- und forstwirtschaftlichen Fahrzeugen, Arbeitsmaschinen und Arbeitsgeräten, die im Regelfall öffentliche Straßen nur benutzen, um zu ihrem vorgesehenen Einsatzort zu gelangen, es sei denn das Mineralöl wird als Treibstoff für andere Kraftfahrzeuge verwendet.
+- 2. in jenen Fällen, in denen im grenzüberschreitenden Verkehr eine steuerfreie Verbringung des Mineralöls in das Steuergebiet zulässig ist, auch für Treibstoffe im Hauptbehälter (§ 42 Abs. 8) von grenzüberschreitend eingesetzten land- und forstwirtschaftlichen Fahrzeugen, Arbeitsmaschinen und Arbeitsgeräten, die im Regelfall öffentliche Straßen nur benutzen, um zu ihrem vorgesehenen Einsatzort zu gelangen, es sei denn das Mineralöl wird als Treibstoff für andere Kraftfahrzeuge verwendet.
 (11) Der Zusatz von weiteren Kennzeichnungsstoffen zu gekennzeichnetem Gasöl ist verboten, wenn durch diesen Zusatz die Kennzeichnung nach Abs. 2 oder eine andere, nach unionsrechtlichen Vorschriften oder den Vorschriften eines Mitgliedstaates vorgesehene Kennzeichnung beeinträchtigt wird oder werden könnte.
 
 ## § 10
@@ -349,7 +364,7 @@ durch eine Verwendung nach dieser Abgabe und in jenen Fällen, in denen der Kraf
 (9) Eine Verwendung von Mineralöl oder Heizstoff zum Verheizen liegt vor, wenn das Mineralöl oder der Heizstoff verheizt oder in einen Behälter eingefüllt wird, der mit der Anlage, die zum Heizen dient, in Verbindung steht, oder wenn ein Behälter, in dem sich ein Mineralöl oder ein Heizstoff befindet, mit einer Anlage, die zum Heizen dient, verbunden wird. Als Verwender gilt im ersten Fall, wer das Mineralöl oder den Heizstoff verwendet, im zweiten Fall, wer das Mineralöl oder den Heizstoff in den Behälter einfüllt, und im dritten Fall, wer die Verbindung des Behälters mit der Anlage herstellt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40240633","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 22","id":"NOR40262617","since":"2024-07-06","amended_by":"BGBl. I Nr. 72/2024"} -->
 
 **Steuerschuldner**
 § 22. (1) Steuerschuldner ist oder sind
@@ -357,7 +372,6 @@ durch eine Verwendung nach dieser Abgabe und in jenen Fällen, in denen der Kraf
 - 2. in den Fällen des § 21 Abs. 1 Z 2 und 3 der Inhaber des Freischeins, wenn er vor Entstehung der Steuerschuld die Verfügungsmacht am Mineralöl erlangt hat, sonst der Lieferer;
 - 3. in den Fällen des § 21 Abs. 1 Z 3a der Steuerlagerinhaber als Versender oder der registrierte Versender (§ 33) und daneben jede andere Person, die Sicherheit geleistet hat, die Person, die das Mineralöl aus der Beförderung entnommen hat oder in deren Namen das Mineralöl entnommen wurde, sowie jede Person, die an der unrechtmäßigen Entnahme beteiligt war oder wusste oder hätte wissen müssen, dass die Entnahme unrechtmäßig war;
 - 4. in den Fällen des § 21 Abs. 1 Z 4 und 6 sowie des § 21 Abs. 2 der Verwender, der Lieferer oder derjenige, der das steuerfrei bezogene Mineralöl oder die steuerfrei bezogenen Kraftstoffe oder Heizstoffe zu einem nicht begünstigten Zweck abgibt oder verwendet;
-- 4. in den Fällen des § 21 Abs. 1 Z 5, wenn der Kraftstoff oder der Heizstoff im Rahmen eines Betriebes abgegeben wird, dessen Geschäftsleitung sich im Steuergebiet befindet, der Inhaber dieses Betriebes; ist dies nicht der Fall, der Verwender;
 - 5. in den Fällen des § 21 Abs. 1 Z 5, wenn der Kraftstoff oder der Heizstoff im Rahmen eines Betriebes abgegeben wird, dessen Geschäftsleitung sich im Steuergebiet befindet, der Inhaber dieses Betriebes; ist dies nicht der Fall, die Person, auf deren Veranlassung die Abgabe erfolgt oder der Verwender;
 - 6. in den Fällen des § 21 Abs. 1 Z 7 die Person, die nach den Zollvorschriften verpflichtet ist, das Mineralöl anzumelden oder in deren Namen das Mineralöl angemeldet wird, im Falle einer indirekten Vertretung auch die Person, in deren Auftrag die Zollanmeldung abgegeben wird;
 - 7. in den Fällen des § 21 Abs. 1 Z 8 jede Person, die an einem unrechtmäßigen Eingang beteiligt ist;
@@ -633,7 +647,7 @@ Für das Erlöschen einer Zertifizierung nach Abs. 1 Z 1 oder Abs. 2 Z 1 gilt §
 (9) Eine Zertifizierung nach Abs. 1 Z 2 oder Abs. 2 Z 2 ist auch für natürliche Personen erforderlich, die Mineralöl in den Fällen des § 43 Abs. 2 in das Steuergebiet oder aus dem Steuergebiet verbringen oder verbringen lassen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40240648","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 42","id":"NOR40262618","since":"2024-07-06","amended_by":"BGBl. I Nr. 72/2024"} -->
 
 **Bezug zu gewerblichen Zwecken**
 § 42. (1) Wird von einem zertifizierten Versender versandtes Mineralöl aus dem steuerrechtlich freien Verkehr eines anderen Mitgliedstaates zu gewerblichen Zwecken durch einen zertifizierten Empfänger bezogen, entsteht die Steuerschuld dadurch, dass der zertifizierte Empfänger
@@ -651,8 +665,13 @@ Soll Mineralöl nicht nur gelegentlich bezogen werden, kann das Zollamt Österre
 Für die Anmeldung und Entrichtung der Steuer gilt § 23 Abs. 8 und 9 sinngemäß.
 (6) Die Steuerschuld entsteht nicht, wenn das im Steuergebiet in Gewahrsame gehaltene Mineralöl
 - 1. für einen anderen Mitgliedstaat bestimmt ist und unter Einhaltung des Verfahrens nach § 40 durch das Steuergebiet befördert wird oder
-- 2. sich an Bord eines zwischen dem Steuergebiet und einem anderen Mitgliedstaat verkehrenden Wasser- oder Luftfahrzeugs befindet, aber nicht im Steuergebiet zum Verkauf steht.
+- 2. sich an Bord eines zwischen dem Steuergebiet und einem anderen Mitgliedstaat verkehrenden Wasser- oder Luftfahrzeugs befindet, aber nicht im Steuergebiet zum Verkauf steht oder
+- 3. sich als Treibstoff in Hauptbehältern von Beförderungsmitteln, Spezialcontainern, Arbeitsmaschinen und -geräten, land- und forstwirtschaftlichen Fahrzeugen sowie Kühl- und Klimaanlagen befindet.
 (7) § 21 Abs. 5 gilt sinngemäß.
+(8) Hauptbehälter im Sinne dieses Bundesgesetzes sind
+- 1. die vom Hersteller für alle Kraftfahrzeuge desselben Typs fest eingebauten Behälter, die die unmittelbare Verwendung des Treibstoffs für den Antrieb der Kraftfahrzeuge und gegebenenfalls für das Funktionieren der Kühlanlage oder sonstiger Anlagen während des Transports ermöglichen. Als Hauptbehälter gelten auch Gasbehälter in Kraftfahrzeugen, die unmittelbar mit Gas betrieben werden können, sowie die Behälter für sonstige Einrichtungen, mit denen die Fahrzeuge gegebenenfalls ausgerüstet sind, und
+- 2. die vom Hersteller in alle Container desselben Typs fest eingebauten Behälter, die die unmittelbare Verwendung des Treibstoffs für das Funktionieren der Kühlanlage oder sonstiger Anlagen von Spezialcontainern während des Transports ermöglichen.
+Spezialcontainer im Sinne dieses Bundesgesetzes sind alle Behälter mit Vorrichtungen, die speziell für Systeme der Kühlung, Sauerstoffzufuhr oder Wärmeisolierung oder für andere Systeme geeignet sind.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40240649","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
@@ -884,7 +903,7 @@ Werden im Betrieb ausschließlich biogene Stoffe verwendet, die im Betrieb selbs
 (3) Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 11 der Bundesminister für Finanzen und die Bundesministerin für Justiz je nach ihrem Wirkungsbereich und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40246247","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 63","id":"NOR40262619","since":"2024-07-06","amended_by":"BGBl. I Nr. 72/2024"} -->
 
 § 63. (1) Durch das Bundesgesetz BGBl. I Nr. 227/2021 werden die Richtlinie (EU) 2020/262 einschließlich der Richtlinie 2019/2235 zur Änderung der Richtlinie 2006/112/EG über das gemeinsame Mehrwertsteuersystem und der Richtlinie 2008/118/EG über das allgemeine Verbrauchsteuersystem in Bezug auf Verteidigungsanstrengungen im Rahmen der Union, ABl. Nr. L 336 vom 30.12.2019, S. 10, in österreichisches Recht umgesetzt. Bezugnahmen in anderen Rechtsvorschriften auf die Richtlinie 2008/118/EG gelten als Bezugnahmen auf die Richtlinie (EU) 2020/262.
 (2) Soweit in den Abs. 3 bis 7 nicht anderes bestimmt ist,
@@ -901,3 +920,4 @@ Diese Verpflichtungen gelten bis zum Ablauf des 31. Dezember 2023 nicht, wenn di
 (7) §§ 1 bis 65 in der vor dem Bundesgesetz BGBl. I Nr. 227/2021 geltenden Fassung bleiben vorbehaltlich anderweitiger Regelungen in Abs. 6 weiterhin auf Mineralöl, Kraftstoffe und Heizstoffe anzuwenden, für die die Steuerschuld vor dem 13. Februar 2023 entstanden ist.
 (8) § 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2022 tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft und ist vorbehaltlich der Erfüllung EU-rechtlicher, insbesondere beihilfenrechtlicher Verpflichtungen ab 1. Mai 2022 anzuwenden. § 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2022 tritt mit Ablauf des 30. Juni 2023 außer Kraft, bleibt jedoch weiterhin auf Anträge anwendbar, die sich auf den Vergütungszeitraum beziehen. Der Bundesminister für Finanzen ist ermächtigt, Verordnungen auf Grund von § 7a Abs. 6 rückwirkend in Kraft zu setzen.
 (9) § 7a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022 tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft. § 7a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022 tritt mit Ablauf des 30. Juni 2023 außer Kraft, bleibt jedoch weiterhin auf Anträge anwendbar, die sich auf den Vergütungszeitraum beziehen.
+(10) § 7, § 9 Abs. 10, § 22 Abs. 1, § 42 Abs. 6 Z 2 und 3 und Abs. 8, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2024, treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft. § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2024 ist vorbehaltlich der Erfüllung EU-rechtlicher, insbesondere beihilfenrechtlicher Verpflichtungen ab 1. Juli 2023 anzuwenden. Der Bundesminister für Finanzen ist ermächtigt, Verordnungen auf Grund von § 7 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2024 rückwirkend in Kraft zu setzen.
