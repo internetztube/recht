@@ -155,13 +155,14 @@ language_status: "official"
 § 10. Alle in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40210199","since":"2018-12-19","amended_by":"BGBl. II Nr. 341/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40263046","since":"2024-07-06","amended_by":"BGBl. II Nr. 193/2024"} -->
 
 **In-Kraft-Treten**
 § 11. (1) Diese Verordnung tritt am 1. Jänner 2005 jedoch nicht vor dem Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
 (2) Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 57/2012 tritt mit 1. März 2012 in Kraft.
 (3) § 2 Abs. 9 sowie die Anlagen 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 68/2016 treten mit 1. April 2016 in Kraft.
 (4) § 9 Z 12 sowie Punkt 3. der Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 341/2018 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
+(5) Die Punkte 1.2., 1.9., 1.10., 3.1. und 4.2. der Anlage 1, Punkt 9.2.4. und 11.2.1. der Anlage 2 sowie Punkt 4.2.3. der Anlage 3 in der Fassung der Verordnung BGBl. II Nr. 193/2024 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft, gleichzeitig tritt Punkt 4.2.8. der Anlage 3 außer Kraft.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40180425","since":"2016-03-25","amended_by":"BGBl. II Nr. 68/2016"} -->
@@ -171,7 +172,7 @@ language_status: "official"
 (2) Vom Tierhalter/Von der Tierhalterin bereits vor Inkrafttreten der Verordnung BGBl. II Nr. 68/2016 verwendete Boxen für den Transport und die Unterbringung von Schlittenhunden, die den Vorgaben von Anlage 1 Punkt 1.8. Abs. 2 lit. b) nicht entsprechen, dürfen bis zum 31. Dezember 2016 weiter verwendet werden. Vom Tierhalter/Von der Tierhalterin vor Inkrafttreten der Verordnung BGBl. II Nr. 68/2016 verwendete Haltungseinrichtungen für Tauben haben jedenfalls ab 1. Jänner 2017 Anlage 2 Punkt 3 der Verordnung BGBl. II Nr. 68/2016 zu entsprechen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40210200","since":"2018-12-19","amended_by":"BGBl. II Nr. 341/2018"} -->
+<!-- {"label":"Anl. 1","id":"NOR40263047","since":"2024-07-06","amended_by":"BGBl. II Nr. 193/2024"} -->
 
 **Anlage 1**
 **Mindestanforderungen an die Haltung von Säugetieren**
@@ -188,7 +189,7 @@ language_status: "official"
 (2) Wer einen Hund im Freien hält, hat dafür zu sorgen, dass dem Hund eine Schutzhütte zur Verfügung steht, die den Anforderungen nach Abs. 3 entspricht und außerhalb der Schutzhütte zusätzlich ein witterungsgeschützter, schattiger, wärmegedämmter Liegeplatz zur Verfügung steht.
 (3) Die Schutzhütte muss aus wärmedämmendem Material hergestellt und so beschaffen sein, dass der Hund sich daran nicht verletzen und trocken liegen kann. Sie muss einen der Wetterseite abgewandten Zugang haben, über eine für den Hund geeignete Unterlage verfügen, trocken und sauber gehalten werden und so bemessen sein, dass der Hund
 - 1. sich darin verhaltensgerecht bewegen und hinlegen kann und
-- 2. den Innenraum mit seiner Körperwärme warm halten kann, sofern die Schutzhütte nicht beheizbar ist.
+- 2. den Innenraum mit seiner Körperwärme warmhalten kann, sofern die Schutzhütte nicht beheizbar ist.
 (4) Werden Hunde im Freien in Gruppen gehalten, so müssen die Hundehütten und Liegeplätze so dimensioniert und in so großer Zahl vorhanden sein, dass alle Tiere der Gruppe sie gleichzeitig konfliktfrei nützen können.
 **1.3. Anforderungen an die Haltung von Hunden in Räumen**
 (1) Ein Hund darf nur in Räumen gehalten werden, bei denen der Einfall von natürlichem Tageslicht sichergestellt ist. Die Flächen der Öffnungen für das Tageslicht müssen bei der Haltung in Räumen, die nach ihrer Zweckbestimmung nicht dem Aufenthalt von Menschen dienen, grundsätzlich 12,5% der Bodenfläche betragen; dies gilt nicht, wenn dem Hund ständig ein Auslauf ins Freie zur Verfügung steht. Bei geringem Tageslichteinfall sind die Räume entsprechend dem natürlichen Tag-/Nachtrhythmus zusätzlich zu beleuchten.
@@ -250,6 +251,31 @@ language_status: "official"
 - 1. Die Teilnahme an sogenannten Trainingscamps ist erst erlaubt, wenn die teilnehmenden Tiere mindestens den 12. Lebensmonat vollendet haben.
 - 2. Die Teilnahme an Sprintrennen (6 km bis max. 18 km) ist erst erlaubt, wenn die teilnehmenden Tiere mindestens den 15. Lebensmonat vollendet haben.
 - 3. Die Teilnahme an Mitteldistanzrennen (bis max. 25 km) oder Langdistanzrennen (bis max. 70 km) ist erst erlaubt, wenn die teilnehmenden Tiere mindestens den 18. Lebensmonat vollendet haben.
+**1.9. Hütehunde zum Hüten von landwirtschaftlichen Nutztieren**
+(1) Allgemeines:
+- 1. Beim Einsatz mehrerer Hütehunde bei einer Herde dürfen nur miteinander verträgliche Hunde gemeinsam eingesetzt werden.
+- 2. Hütehunde, die während ihrer Tätigkeit ihre Leistung verweigern, dürfen, unabhängig von der Ursache, nur mit üblichen Stimmsignalen, jedoch nicht mit Zwang, Druck, physischer Einwirkung, In-Angst-Versetzen oder anderen nicht-tierschutzkonformen Methoden zum Weiterarbeiten veranlasst werden.
+- 3. Die fachgerechte Ausbildung und Arbeit von Hütehunden stellt keinen Verstoß gegen § 5 Abs. 2 Z 4 TSchG dar.
+(2) Für die Unterbringung in Boxen während des Transports sind die Bestimmungen des Punktes 1.8. Abs. 2 sinngemäß anzuwenden. Dies gilt ebenso, wenn für die allenfalls erforderliche kurzfristige Sicherung der Tiere anstelle des Anbindens eine Unterbringung in Boxen vor Ort erfolgen soll.
+**1.10. Herdenschutzhunde bei der Ausbildung und beim Einsatz zum Schutz von landwirtschaftlichen Nutztieren in Alm- oder Weidehaltung vor Beutegreifern**
+(1) Ausbildung:
+- 1. Die fachlichen Kriterien und Anforderungen zur Beurteilung von Betrieben und Hunden gemäß Z 2 und 3 sind von einer mit dem konfliktarmen Zusammenleben von landwirtschaftlichen Nutztieren und großen Beutegreifern befassten Institution, in der Bund und Länder vertreten sind, zu veröffentlichen.
+- 2. Die Ausbildung von Herdenschutzhunden darf nur in Betrieben erfolgen, die durch die Institution gemäß Z 1 oder einer anderen von der zuständigen Landesregierung dafür autorisierten Institution, entsprechend den gemäß Z 1 festgelegten Kriterien und Anforderungen, als geeignet beurteilt wurden.
+- 3. Es dürfen nur solche Hunde ausgebildet werden, die von einer in Z 1 oder Z 2 genannten Institution entsprechend den gemäß Z 1 festgelegten Kriterien und Anforderungen als geeignet befunden wurden. Die Ausbildung hat gemeinsam mit bereits ausgebildeten oder in Ausbildung befindlichen Hunden zu erfolgen. Die Bestimmungen der Abs. 2 Z 2, Abs. 3, 4 und 5 gelten auch während der Ausbildung der Hunde.
+(2) Einsatz:
+- 1. Herdenschutzhunde dürfen nur eingesetzt werden, wenn sie das 18. Lebensmonat vollendet haben und von einer in Abs. 1 Z 1 oder Z 2 genannten Institution in einem Gutachten als geeignet beurteilt wurden oder sich in Ausbildung befinden. Auch ausländische Gutachten und Zertifikate können von der Institution gemäß Abs. 1 Z 1 berücksichtigt werden.
+- 2. Der Einsatz der Herdenschutzhunde bei einer Herde in nicht eingezäunter Almhaltung darf nur unter menschlicher Anleitung und Begleitung im zumindest überwiegenden Teil des Tages erfolgen. Beim Einsatz auf eingezäunten Weiden hat mindestens zwei Mal am Tag eine Betreuung durch den Hundehalter zu erfolgen.
+- 3. Die Anzahl der Hunde im gemeinsamen Einsatz ist auf die Größe der zu schützenden Herde und den Bestand der Beutegreifer im Einsatzgebiet abzustimmen. Es sind mindestens zwei Hunde gemeinsam einzusetzen.
+- 4. Beim Einsatz mehrerer Herdenschutzhunde oder von Herdenschutzhunden gemeinsam mit Hütehunden bei einer Herde in Alm- oder Weidehaltung dürfen nur miteinander verträgliche Tiere gemeinsam eingesetzt werden.
+(3) Besondere Haltungsbestimmungen in Alm- oder Weidehaltung:
+- 1. Von den Bestimmungen des Punktes 1.2. Abs. 2 bis 4 kann für Herdenschutzhunde während ihrer Tätigkeit zum Schutz von landwirtschaftlichen Nutztieren in Alm- oder Weidehaltung vor Beutegreifern abgegangen werden, sofern sichergestellt ist, dass den Hunden ein artgerechtes Ruheverhalten ermöglicht wird und ein angemessener Schutz vor der Witterung, der jenem der Herde entspricht, möglich ist.
+- 2. Die Haltung hinter Zäunen oder zeitweise in geschlossenen Einrichtungen zum Schutz vor Witterung oder Beutegreifern gilt nicht als Zwingerhaltung. Die Haltung hinter stromführenden Zäunen gemeinsam mit der Herde ist zulässig.
+- 3. Sofern für die landwirtschaftlichen Nutztiere in Alm- oder Weidehaltung eine überdachte, trockene und eingestreute Liegefläche zur Verfügung gestellt wird, muss in diesem Bereich ein Rückzugsort vorhanden sein, der eine selbstständige Absonderung des Herdenschutzhundes von den ausgewachsenen landwirtschaftlichen Nutztieren ermöglicht. Der Rückzugsort muss trocken sein und ausreichend Schutz vor Zugluft und Kälte bieten und so dimensioniert sein, dass er von allen eingesetzten Herdenschutzhunden gleichzeitig konfliktfrei genutzt werden kann.
+(4) Haltung in Ställen außerhalb der Alm- oder Weidesaison:
+- 1. Herdenschutzhunde sollen außerhalb der Alm- oder Weidesaison gemeinsam mit landwirtschaftlichen Nutztieren gehalten werden. Dies ist auch anzustreben, wenn die Herdenschutzhunde zum Arbeitseinsatz im Herdenschutz physisch nicht mehr in der Lage sind.
+- 2. Die Anforderungen der Punkte 1.1. und 1.3. müssen jedenfalls auch in Stallhaltung sinngemäß erfüllt werden. Insbesondere sind die Aufrechterhaltung des Sozialkontakts mit Menschen und das Bewegungsbedürfnis entsprechend zu berücksichtigen. Ein entsprechender Rückzugsort muss vorhanden sein, der eine selbstständige Absonderung des Herdenschutzhundes von den ausgewachsenen landwirtschaftlichen Nutztieren ermöglicht.
+- 3. Sofern dem Hund kein entsprechender Auslauf zur Verfügung steht, ist Punkt 1.4. Abs. 1 sinngemäß anzuwenden.
+(5) Für die Unterbringung in Boxen während des Transports sind die Bestimmungen des Punktes 1.8. Abs. 2 sinngemäß anzuwenden. Dies gilt ebenso, wenn für die allenfalls erforderliche kurzfristige Sicherung der Tiere anstelle des Anbindens eine Unterbringung in Boxen vor Ort erfolgen soll.
 **2. Mindestanforderungen für die Haltung von Katzen**
 (1) Katzen dürfen nicht in Käfigen. gehalten werden. Eine Ausnahme stellt die kurzfristige Unterbringung der Tiere zur veterinärmedizinischen Behandlung dar.
 (2) Die Anbindehaltung von Katzen ist auch kurzfristig nicht erlaubt
@@ -265,7 +291,7 @@ language_status: "official"
 **3. Mindestanforderungen für die Haltung von Kleinnagern**
 **3.1. Allgemeine Haltungsbedingungen:**
 (1) Den Tieren ist ausreichend Beschäftigungsmaterial zur Verfügung zu stellen. Nagetieren muss Nagematerial in Form von gesundheitlich unbedenklichem Holz, Ästen und dergleichen ständig zur Verfügung stehen.
-(2) Die Käfige müssen rechteckig sein. Und je nach Tierart hinsichtlich ihrere Größe mindestens die in 3.2. bis 3.9. festgelegten Abmessungen aufweisen.
+(2) Die Käfige müssen rechteckig sein. Und je nach Tierart hinsichtlich ihrer Größe mindestens die in 3.2. bis 3.9. festgelegten Abmessungen aufweisen.
 (3) Gitterkäfige müssen querverdrahtet sein und aus korrosionsbeständigem und nicht reflektierendem Material bestehen. Die Gitterweite muss so gewählt werden, dass ein Hängenbleiben der darin lebenden Tiere ausgeschlossen ist.
 (4) Glasbecken dürfen nur dann Verwendung finden, wenn sie über ausreichend dimensionierte, seitlich angebrachte Belüftungsöffnungen verfügen und oben nicht dicht geschlossen sind.
 (5) Die Haltungseinrichtung muss dreidimensional strukturiert sein. Kleinnagern sind Rückzugsmöglichkeiten in Form von Häuschen, Papprollen, Rohren, Wurzeln oder zuvor heißgebrühter Korkeiche anzubieten. Nagern muss Nagematerial in Form von Holz, Ästen und dergleichen immer zur Verfügung stehen.
@@ -314,10 +340,10 @@ language_status: "official"
 **4.2. Käfighaltung in geschlossenen Räumen:**
 (1) Der Käfig muss stabil konstruiert sein und über einen festen Boden verfügen. Gitter- und Rostböden sind verboten.
 (2) Der Käfig muss für ein bis zwei Tiere über eine begeh- und nutzbare Grundfläche von mindestens 2 m2 verfügen. Für jedes weitere Tier beträgt die zusätzliche Mindestgrundfläche 0,5 m2.
-(4) Die begeh- und nutzbare Grundfläche soll über zwei, höchstens drei Etagen verteilt sein.
-(5) Die Käfighöhe hat mindestens 60 cm zu betragen. Bei mehretagigen Käfigen hat die Käfighöhe je Etage mindestens 60 cm zu betragen.
-(6) Der Käfig ist mit Schlafkisten, Spiel-, Versteckmöglichkeiten auszustatten, die leicht reinigbar sind.
-(7) Der Käfig ist mit einer Grabemöglichkeit mit einer Mindestfläche von 0,3 m2 auszustatten.
+(3) Die begeh- und nutzbare Grundfläche soll über zwei, höchstens drei Etagen verteilt sein.
+(4) Die Käfighöhe hat mindestens 60 cm zu betragen. Bei mehretagigen Käfigen hat die Käfighöhe je Etage mindestens 60 cm zu betragen.
+(5) Der Käfig ist mit Schlafkisten, Spiel-, Versteckmöglichkeiten auszustatten, die leicht reinigbar sind.
+(6) Der Käfig ist mit einer Grabemöglichkeit mit einer Mindestfläche von 0,3 m2 auszustatten.
 **4.3. Permanente Käfighaltung in einem Außengehege:**
 (1) Die Grundfläche des Außengeheges hat für ein bis zwei Tiere mindestens 10 m2 zu betragen. Für jedes weitere Tier beträgt die zusätzliche Mindestgrundfläche 2,5 m2.
 (2) Das Außengehege muss teilweise überdacht und beschattet sein.
@@ -1028,7 +1054,7 @@ Ein ganzjähriger Zugang zur Außenanlage ist zu gewährleisten.
 (5) Den Tieren sind pflanzliche Nahrung in Form von Heu, Grünfutter, Kraftfutter, Obst und Gemüse und Salzlecksteine anzubieten. Laub und Zweige sind ad libitum anzubieten.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40180427","since":"2016-04-01","amended_by":"BGBl. II Nr. 68/2016"} -->
+<!-- {"label":"Anl. 2","id":"NOR40263048","since":"2024-07-06","amended_by":"BGBl. II Nr. 193/2024"} -->
 
 **Anlage 2**
 **Mindestanforderungen an die Haltung von Vögeln**
@@ -1277,10 +1303,10 @@ für bis zu 6 Ibisse 10 m2,für jedes weitere Tier 0,5 m2 mehr.
 (2) Flamingos sind in Gruppen von mindestens 5 Paaren zu halten.
 (3) Die Haltung muss in Freianlagen mit offenem, flachen Landteil mit Naturboden, Sand oder Gras, und weitläufigem Wasserteil mit flachen und tiefen Zonen von 0-1 m erfolgen. Für den Nestbau (Bruthügel) ist mit Lehm durchsetzter Sand, Schlamm oder Mergel zur Verfügung zu stellen. In den Wintermonaten muss eine beheizte Innenanlage zur Verfügung stehen. Einige Arten wie zum Beispiel Rosa Flamingos dürfen ganzjährig in der Außenanlage gehalten werden, sofern die Wasserflächen eisfrei gehalten werden.
 (4) Mindestmaße der Außenanlage:
-- 1. für bis zu 10 Flamingos 100 m2, für jedes weitere Tier 2,5 m2 mehr
+- 1. für 10 Flamingos 100 m2, für jedes weitere Tier 2,5 m2 mehr
 - 2. davon Wasserbecken: mindestens 20 m2; für jedes weitere Tier 1 m2 mehr
 (5) Mindestmaße der Innenanlage:
-- 1. für bis zu 10 Flamingos 20 m2, für jedes weitere Tier 1 m2 mehr
+- 1. für 10 Flamingos 20 m2, für jedes weitere Tier 1 m2 mehr
 - 2. davon Wasserbecken: mindestens 10 m2, für jedes weitere Tier 0,5 m2 mehr
 **10. Mindestanforderungen an die Haltung von Kranichvögeln**
 (1) Die Mindestanforderungen gelten für Vögel der Ordnung Kranichvögel (Gruiformes) mit der Familie Kraniche (Gruidae).
@@ -1314,7 +1340,7 @@ für subtropische Arten: 10 m2.
 (10) Volieren müssen so eingerichtet sein, dass zielgerichtete und möglichst lange Flüge ausgeführt werden können. Einrichtungsgegenstände dürfen die Flugaktivitäten nicht behindern. Sitzgelegenheiten müssen in den oberen Bereichen der Voliere angebracht sein und unterschiedliche Oberflächenstrukturen aufweisen.
 (11) Von außen einsehbare Volieren müssen Rückzugsmöglichkeiten bieten, von denen aus die Vögel die Umgebung beobachten können.
 (12) Es müssen leicht zu reinigende Fütterungseinrichtungen und ein Badebecken in einer Größe der Gesamtlänge des Vogels vorhanden sein, die ebenso wie die Sitzstangen so anzubringen sind, dass ein Verschmutzen durch Exkremente verhindert wird.
-(13) Die Größenangaben der nachstehenden Tabelle beziehen sich auf die Haltung eines Paares, wobei auch bei Einzelhaltung die jeweiligen Mindestmaße nicht unterschritten werden dürfen. Detaillierte Angaben zu Mindestmaßen für häufig gehaltene Arten sowie zu deren Temperaturansprüchen sind der Anlage zu entnehmen.
+(13) Die Größenangaben der nachstehenden Tabelle beziehen sich auf die Haltung eines Paares, wobei auch bei Einzelhaltung die jeweiligen Mindestmaße nicht unterschritten werden dürfen. Detaillierte Angaben zu Mindestmaßen für häufig gehaltene Arten sowie zu deren Temperaturansprüchen sind dem Punkt 11.4.3. zu entnehmen.
 | Tierart | Mindestfläche m2 | Mindesthöhe m | Für jedes weitere Tier Mindestfläche m2 |
 | Kondore, große Geier, große Adler | 60 | 3 | 15 |
 | Kleine Neuweltgeier, kleine Adler | 30 | 2,5 | 10 |
@@ -1685,7 +1711,7 @@ Außerhalb der Brutzeit Schwarmhaltung möglich.
 (5) Den Tieren sind Nektar und kleine Insekten, vor allem Drosophila-Arten, anzubieten. Das Futter muss täglich mindestens zweimal frisch zubereitet werden. Auf äußerste Sauberkeit aller Futtergefäße ist besonders zu achten.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40137010","since":"2012-03-08","amended_by":"BGBl. II Nr. 57/2012"} -->
+<!-- {"label":"Anl. 3","id":"NOR40263049","since":"2024-07-06","amended_by":"BGBl. II Nr. 193/2024"} -->
 
 **Anlage 3:**
 **Mindestanforderungen an die Haltung von Reptilien**
@@ -3659,7 +3685,7 @@ Terrarium/Ausstattung
 | Beleuchtungsdauer: | täglich 12-14 Stunden; UV-Bestrahlung täglich |
 | Luftfeuchtigkeit: | 60-80 %, nachts höher |
 | Bodenfeuchtigkeit: | größeren Teil des Bodengrundes permanent feucht halten |
-Besondere Hinweise: Verkürzung der Beleuchtungsdauer um 2-3 Stunden und Absenkung der Tagestemperatur um 8-10 °C mit Verringerung der Feuchtigkeit für ca. zwei Monate im Jahr; diese Art kann in Gruppen gehaltne werden, bei Auftreten von Territorialverhalten unterlegene Tiere aus dem Becken nehmen; die Haltung in normal temperierten Wohnräumen ist nicht zu empfehlen
+Besondere Hinweise: Verkürzung der Beleuchtungsdauer um 2-3 Stunden und Absenkung der Tagestemperatur um 8-10 °C mit Verringerung der Feuchtigkeit für ca. zwei Monate im Jahr; diese Art kann in Gruppen gehalten werden, bei Auftreten von Territorialverhalten unterlegene Tiere aus dem Becken nehmen; die Haltung in normal temperierten Wohnräumen ist nicht zu empfehlen
 **4.2.4. Chamaeleo (Trioceros) montium (Bergchamäleon)**
 Terrarium/Mindestmaße
 | Anzahl und Größe der Tiere | Grundfläche m² | Höhe m | zusätzliche Fläche für jedes weitere Tier m² |
@@ -3717,20 +3743,7 @@ Terrarium/Ausstattung
 | Luftfeuchtigkeit: | über 60 % |
 | Bodenfeuchtigkeit: | Bodengrund permanent leicht feucht halten |
 Besondere Hinweise: Tiere können territorial sein, deshalb Vorsicht bei Haltung mehrerer Tiere in einem Terrarium; Tiere trinken Tropfen, deshalb täglich sprühen
-**4.2.8. Chamaeleo (Trioceros) hoehnelii (Helmchamäleon)**
-Terrarium/Mindestmaße
-| Anzahl und Größe der Tiere | Grundfläche m² | Höhe m | zusätzliche Fläche für jedes weitere Tier m² |
-| 1-2 Tiere, bis 10 cm | 0,10 | 0,50 | 0,05 |
-| 1-2 Tiere, 10-20 cm | 0,40 | 0,60 | 0,10 |
-| 1-2 adulte Tiere | 0,60 | 0,80 | 0,20 |
-Terrarium/Ausstattung
-| Einrichtung: | gut belüftetes Becken mit mehrere verzweigte Kletteräste; robuste Pflanzen mit dichtem Blattwerk; kleines Wasserbecken bzw. Tropftränke; Lichtquelle, die in Form von einem oder mehreren nicht zu warmen Spots, UV-Strahler |
-| Bodengrund: | Torf, Torf-Erde-Gemisch, Erde |
-| Temperatur: | tagsüber 20-25 ºC; punktuell bis 30 ºC; nachts 5-15 ºC |
-| Beleuchtungsdauer: | täglich 12-14 Stunden; UV-Bestrahlung täglich |
-| Luftfeuchtigkeit: | 60-80 %, nachts höher |
-| Bodenfeuchtigkeit: | größeren Teil des Bodengrundes permanent feucht halten |
-Besondere Hinweise: Verkürzung der Beleuchtungsdauer um 2-3 Stunden und Absenkung der Tagestemperatur um 8-10 °C mit Verringerung der Feuchtigkeit für ca. zwei Monate im Jahr; diese Art kann in Gruppen gehaltne werden, bei Auftreten von Territorialverhalten unterlegene Tiere aus dem Becken nehmen; die Haltung in normal temperierten Wohnräumen ist nicht zu empfehlen
+(Anm.: Punkt 4.2.8. aufgehoben durch BGBl. II Nr. 193/2924)
 **5. Mindestanforderungen an die Haltung von Krokodilen**
 **5. 1. Allgemeine Haltungsbedingungen**
 (1) Die meisten Krokodile sind für die Haltung durch Privatpersonen nicht geeignet, da sie sehr groß werden und ein Alter von 40 bis über 100 Jahre erreichen. Das muss bei der Anschaffung berücksichtigt werden.
