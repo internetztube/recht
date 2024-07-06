@@ -880,7 +880,7 @@ begeht eine Verwaltungsübertretung. Diese Person ist zu bestrafen im Fall der Z
 (2) Gegen Erkenntnisse und Beschlüsse des Bundesverwaltungsgerichtes über Beschwerden gegen Bescheide nach diesem Bundesgesetz steht auch dem Bundesminister für Landesverteidigung das Recht zu, beim Verwaltungsgerichtshof Revision zu erheben.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40218326","since":"2019-10-26","amended_by":"BGBl. I Nr. 102/2019"} -->
+<!-- {"label":"§ 61","id":"NOR40262495","since":"2024-07-06","amended_by":"BGBl. I Nr. 77/2024"} -->
 
 **In- und Außerkrafttreten**
 § 61. (1) Dieses Bundesgesetz tritt, mit Ausnahme des § 61 Abs. 4, mit 1. Juli 2001 in Kraft.
@@ -897,6 +897,7 @@ begeht eine Verwaltungsübertretung. Diese Person ist zu bestrafen im Fall der Z
 (1k) Das Inhaltsverzeichnis, § 11 Abs. 2 und 5, § 22 Abs. 3 bis 5, § 23 Abs. 2, § 31 Abs. 3, § 32 Abs. 1, § 35 Abs. 3 und 4, § 54, § 56 samt Überschrift, § 57 Abs. 6 und § 58 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 181/2013, treten mit 1. Jänner 2014 in Kraft.
 (1l) Das Inhaltsverzeichnis betreffend die Einträge zu den §§ 5a, 15 und 22, § 1 Abs. 6, § 5a samt Überschrift, § 15 samt Überschrift, die Überschrift zu § 22, § 22 Abs. 1, § 24 Abs. 1, § 25 Abs. 3 Z 1, § 54 Abs. 4 sowie § 57 Abs. 6, jeweils in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (1m) Das Inhaltsverzeichnis, § 1 Abs. 2, 7 und 12, § 3 Abs. 3, § 9 Abs. 1, § 10 Abs. 1, § 17, § 22 Abs. 1a und 1b, 2a bis 2c und 3, § 22a, § 24 Abs. 1, § 25 Abs. 1, 3, 4 und 6, § 26 Abs. 2, § 33 Abs. 3, § 43 Abs. 5, § 48 Abs. 2 bis 4, § 54 Abs. 5, § 57 Abs. 1 bis 3 und 5, § 60a sowie § 63, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2019, treten mit 1. Dezember 2019 in Kraft.
+(1n) Das Inhaltsverzeichnis sowie § 22 Abs. 2a, 2b und 2c, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2024, treten mit 1. September 2024 in Kraft.
 (2) Mit Ablauf des 30. Juni 2001 treten außer Kraft:
 - 1. das Militärleistungsgesetz, BGBl. Nr. 174/1968, und
 - 2. der Art. I Z 8 des III. Hauptstückes des Militärstrafgesetzes.
