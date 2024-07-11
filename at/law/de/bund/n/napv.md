@@ -13,7 +13,7 @@ language_status: "official"
 # Nitrat-Aktionsprogramm-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40249603","since":"2023-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40263399","since":"2024-07-11","amended_by":"BGBl. II Nr. 198/2024"} -->
 
 **Ziele und Begriffsbestimmungen**
 § 1. (1) Ziel dieses Programms ist es, die durch Nitrat aus landwirtschaftlichen Quellen verursachte oder ausgelöste Gewässerverunreinigung zu verringern und weiterer Gewässerverunreinigung dieser Art vorzubeugen.
@@ -27,17 +27,23 @@ language_status: "official"
 - 7. landwirtschaftliche Nutzflächen: Flächen, die als Ackerfläche, Dauergrünland oder als Obstanlage, Weingarten, Reb- und Baumschule, Forstbaumschule (auf Ackerflächen oder Dauergrünland), Energieholzfläche oder Christbaumfläche genutzt werden.
 - 8. leichtlösliche stickstoffhältige Düngemittel: Düngemittel, in denen der darin enthaltene Stickstoff einen Anteil von mehr als 20% in Form der leichtlöslichen Stickstoffverbindungen Nitrat-N, Ammonium-N oder Carbamid-N (= Harnstoff) aufweist. Zu diesen Düngemitteln zählen Mineraldünger (auch in flüssiger Form), flüssige Wirtschaftsdünger (Jauche, Gülle), Legehühnerfrischkot, der Feststoffanteil aus separierten Güllen, Biogasgüllen und Gärrückstände. Die für diese Düngemittel geltenden Regelungen sind auch für die Ausbringung von nicht entwässertem Klärschlamm anzuwenden.
 - 9. langsam lösliche stickstoffhältige Düngemittel: Düngemittel, in denen der darin enthaltene Stickstoff einen Anteil von weniger als 20% in Form der leichtlöslichen Stickstoffverbindungen Nitrat-N, Ammonium-N oder Carbamid-N (= Harnstoff) aufweist. Zu diesen Düngemitteln zählen Festmist, Legehühnertrockenkot, Kompost, Carbokalk sowie andere Sekundärrohstoffe und organische Düngemittel sowie der Feststoffanteil aus Gärrückständen der Wein- und Obstverarbeitung. Die für diese Düngemittel geltenden Regelungen sind auch für die Ausbringung von entwässertem Klärschlamm und Klärschlammkompost anzuwenden.
-- 10. Mineralischer stickstoffhältiger Dünger: Dünger, der stickstoffhältige Nährstoffe in anorganischer Form enthält, welche durch physikalische oder industrielle chemische Verfahren gewonnen werden; dazu zählen auch Kalkstickstoff, Harnstoff sowie seine Kondensate und Anlagerungsverbindungen.
-- 11. Schlag: zusammenhängende landwirtschaftliche Nutzfläche eines Bewirtschafters, die mit einer Kulturart bebaut oder stillgelegt ist.
-- 12. Stickstoff – jahreswirksam: ist für Wirtschaftsdünger das Produkt aus Stickstoff nach Abzug der Stall- und Lagerverluste gemäß Anlage 4 sowie der Ausbringungsverluste (13% für Gülle, Biogasgülle und Jauche sowie 9% für Stallmist und Kompost des Stickstoffgehalts von Wirtschaftsdünger nach Abzug der Stall- und Lagerverluste) multipliziert mit dem Faktor der Jahreswirksamkeit. Der Faktor der Jahreswirksamkeit beträgt für Stallmist 50%, für Rottemist 30%, für Kompost 10%, für Jauche 100%, für Rindergülle 70%, für Schweinegülle 80% und für Hühnergülle 85%. Der Faktor der Jahreswirksamkeit für Biogasgülle und Gärrückstände mit überwiegenden Anteilen aus tierischen Ausscheidungen entspricht dem Faktor des überwiegenden Anteils der tierischen Ausscheidung. Der Faktor der Jahreswirksamkeit für nicht entwässerten Klärschlamm (TM-Gehalt 15%) entspricht dem Faktor für Rindergülle, für entwässerten Klärschlamm (TM-Gehalt 15%) dem Faktor für Stallmist. Bei mineralischen stickstoffhältigen Düngemitteln sind 100% des Stickstoffs jahreswirksam.
-- 13. Wirtschaftsdünger: tierische Ausscheidungen (Stallmist, Jauche, Gülle) oder eine Mischung aus Einstreu und tierischen Ausscheidungen, auch in verarbeiteter Form.
+- 10. letzte Hauptfrucht: jene Kultur, die auf einem Standort als letzte Kultur in demselben Kalenderjahr geerntet wird.
+- 11. mehrjährige Gemüsekulturen, Blühpflanzen und Erdbeeren: Gemüsekulturen, Blühpflanzen und Erdbeeren, die im Frühjahr oder im Frühsommer gepflanzt und in mehreren Folgejahren geerntet werden.
+- 12. Mineralischer stickstoffhältiger Dünger: Dünger, der stickstoffhältige Nährstoffe in anorganischer Form enthält, welche durch physikalische oder industrielle chemische Verfahren gewonnen werden; dazu zählen auch Kalkstickstoff, Harnstoff sowie seine Kondensate und Anlagerungsverbindungen.
+- 13. Schlag: zusammenhängende landwirtschaftliche Nutzfläche eines Bewirtschafters, die mit einer Kulturart bebaut oder stillgelegt ist.
+- 14. Stickstoff – jahreswirksam: ist für Wirtschaftsdünger das Produkt aus Stickstoff nach Abzug der Stall- und Lagerverluste gemäß Anlage 4 sowie der Ausbringungsverluste (13% für Gülle, Biogasgülle und Jauche sowie 9% für Stallmist und Kompost des Stickstoffgehalts von Wirtschaftsdünger nach Abzug der Stall- und Lagerverluste) multipliziert mit dem Faktor der Jahreswirksamkeit. Der Faktor der Jahreswirksamkeit beträgt für Stallmist 50%, für Rottemist 30%, für Kompost 10%, für Jauche 100%, für Rindergülle 70%, für Schweinegülle 80% und für Hühnergülle 85%. Der Faktor der Jahreswirksamkeit für Biogasgülle und Gärrückstände mit überwiegenden Anteilen aus tierischen Ausscheidungen entspricht dem Faktor des überwiegenden Anteils der tierischen Ausscheidung. Der Faktor der Jahreswirksamkeit für nicht entwässerten Klärschlamm (TM-Gehalt 15%) entspricht dem Faktor für Rindergülle, für entwässerten Klärschlamm (TM-Gehalt 15%) dem Faktor für Stallmist. Bei mineralischen stickstoffhältigen Düngemitteln sind 100% des Stickstoffs jahreswirksam.
+- 15. Wirtschaftsdünger: tierische Ausscheidungen (Stallmist, Jauche, Gülle) oder eine Mischung aus Einstreu und tierischen Ausscheidungen, auch in verarbeiteter Form.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40249604","since":"2023-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40263400","since":"2024-07-11","amended_by":"BGBl. II Nr. 198/2024"} -->
 
 **Zeiträume, in denen stickstoffhältige Düngemittel nicht auf landwirtschaftlichen Nutzflächen ausgebracht werden dürfen**
 § 2. (1) Für das Ausbringen von stickstoffhältigen Düngemitteln auf Ackerflächen, ausgenommen Ackerfutterflächen, gilt:
-- 1. Das Ausbringen von leichtlöslichen stickstoffhältigen Düngemitteln ist ab der Ernte der Hauptfrucht verboten. Abweichend davon ist das Ausbringen dieser Düngemittel auf Raps, Gerste oder Zwischenfrüchten bis 31. Oktober zulässig, sofern der Anbau bis 15. Oktober erfolgt ist.
+- 1. Das Ausbringen von leichtlöslichen stickstoffhältigen Düngemitteln ist ab der Ernte der letzten Hauptfrucht – jedenfalls aber nach dem 15. Oktober – verboten. Abweichend davon ist das Ausbringen dieser Düngemittel bis 31. Oktober zulässig,
+  - a) auf Raps, Gerste oder Zwischenfrüchten, sofern der Anbau bis 15. Oktober erfolgt ist,
+  - b) auf im Folgejahr zu erntende oder mehrjährige Gemüsekulturen, sofern der Anbau bis 31. August erfolgt ist,
+  - c) auf im Folgejahr zu erntende oder mehrjährige Blühkulturen, die zur Saatgutvermehrung oder Heil- und Gewürzpflanzennutzung verwendet werden, sofern der Anbau bis 31. August erfolgt ist, oder
+  - d) auf Erdbeeren, sofern der Anbau bis 31. August erfolgt ist.
 - 2. Das Ausbringen von langsam löslichen, stickstoffhältigen Düngemitteln ist ab dem 30. November verboten.
 - 3. Der Zeitraum, in dem stickstoffhältige Düngemitteln nicht ausgebracht werden dürfen, endet am 15. Februar des Folgejahres. Abweichend davon ist das Ausbringen von stickstoffhältigen Düngemitteln auf Kulturen mit frühem Stickstoffbedarf wie Durum-Weizen, Raps und Gerste sowie für Kulturen unter Vlies oder Folie ab dem 1. Februar des Folgejahres wieder zulässig.
 (2) Auf Grünland und Ackerfutterflächen ist das Ausbringen von stickstoffhältigen Düngemitteln ab 30. November bis 15. Februar des Folgejahres verboten.
@@ -108,13 +114,13 @@ Wenn eine natürliche Böschungsoberkante nicht eindeutig erkennbar ist, so ist 
 Stallmist von Küken und Junghennen für Legezwecke unter einem halben Jahr sowie von Legehennen und Hähnen darf nicht in Form von Feldmieten zwischengelagert werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40249609","since":"2023-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40263401","since":"2024-07-11","amended_by":"BGBl. II Nr. 198/2024"} -->
 
 **Begrenzung für das Ausbringen von stickstoffhältigen Düngemitteln auf landwirtschaftlichen Nutzflächen**
 § 7. (1) Der auf den Boden ausgebrachte Wirtschaftsdünger, einschließlich des von den Tieren selbst ausgebrachten Dungs, darf im Durchschnitt der landwirtschaftlich genutzten Fläche des Betriebes jene Menge nicht überschreiten, die 170 kg Stickstoff nach Abzug der Stall- und Lagerverluste je Hektar und Jahr beträgt. Die Berechnung des aus Wirtschaftsdünger anfallenden Stickstoffs erfolgt entsprechend der Tabelle in Anlage 4.
 (2) Für die Ausbringung von stickstoffhältigen Düngemitteln auf landwirtschaftlichen Nutzflächen ist die Düngemenge gemäß Anlage 3 zu begrenzen.
-(3) Die Ausbringung von leichtlöslichen stickstoffhältigen Düngemitteln ist mit 60 kg Stickstoff nach Abzug der Stall- und Lagerverluste je Hektar begrenzt
-- 1. auf Ackerflächen nach der Ernte der letzten Hauptfrucht bis 31. Oktober, wenn Raps, Gerste oder eine Zwischenfrucht bis 15. Oktober angebaut wird,
+(3) Die Ausbringung von leichtlöslichen stickstoffhältigen Düngemitteln ist unter Einhaltung der Vorgaben der Anlage 3 mit 60 kg Stickstoff nach Abzug der Stall- und Lagerverluste je Hektar begrenzt
+- 1. auf Ackerflächen nach der Ernte der letzten Hauptfrucht bis 31. Oktober, wenn eine Düngung gemäß § 2 Abs. 1 zulässig ist,
 - 2. auf Dauergrünland und Ackerfutterflächen in der Zeit vom 1. Oktober bis 29. November oder
 - 3. nach dem Ende des Verbotszeitraumes auf durch Auftauen am Tag des Aufbringens aufnahmefähige Böden, die nicht wassergesättigt sind und eine lebende Pflanzendecke aufweisen.
 (4) Eine Bewilligungspflicht gemäß § 32 Abs. 2 lit. f WRG 1959 bzw. weitergehende Regelungen hinsichtlich des Ausbringens von Stickstoffdüngemitteln in wasserrechtlich besonders geschützten Gebieten oder nach bodenschutzrechtlichen Vorgaben bleiben unberührt.
@@ -271,7 +277,7 @@ Der Ammomiumanteil für Biogasgülle und Gärrückstände mit überwiegendem Ant
 Für nicht angeführte Wirtschaftsdünger, sonstige organische Dünger und Klärschlamm sind Werte aus der einschlägigen Fachliteratur abzuleiten.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40249617","since":"2023-01-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40263402","since":"2024-07-11","amended_by":"BGBl. II Nr. 198/2024"} -->
 
 **Anlage 3**
 **Begrenzung der auf die landwirtschaftlichen Nutzflächen ausgebrachten Stickstoffmenge**
@@ -407,7 +413,7 @@ Liegt kein Ergebnis einer repreäsentativen Bodenprobe zum Anbauzeitpunkt der je
 | Zuckermais | 20 | 60 |
 | Zwiebel (Sommer) trocken | 30 | 30 |
 Für nicht aufgelistete Gemüsekulturen sind die Werte für den Mindestvorrat im Boden und die Stickstoffnachlieferung aus Ernterückständen der Vorkultur gemäß der Richtlinie für die Sachgerechte Düngung im Garten- und Feldgemüsebau abzuleiten.
-Für im Folgejahr angebaute Folgekulturen sind die in Tabelle 1 Spalte 2 festgelegten Werte um 50% zu reduzieren.
+Für im Folgejahr zu erntende Folgekulturen sind die in Tabelle 1 Spalte 2 festgelegten Werte um 50% zu reduzieren.
 **Abschnitt III**
 **Stickstoffnachlieferung aus Vorfrucht und Ernterückständen**
 **Tabelle 1: Stickstoffnachlieferung aus Vorfrucht oder Ernterückständen in kg N/ha:**
@@ -435,12 +441,12 @@ Der Stickstoffbedarf der angebauten Kultur auf Ackerflächen ist zur Berücksich
 | Leguminosenanteil 60 % | 60 |
 | Luzerne als Grünbrache ein oder mehrjährig | 6 t TM/ha | 60 |
 | 6 t TM/ha | 110 |
-Für auf Gemüsekulturen nachfolgende Kulturen sind die entsprechenden Vorfruchtwirkungen gemäß Abschnitt II Tabelle 1 Spalten 1 und 2 zu berücksichtigen.
+Für auf Gemüsekulturen nachfolgende Kulturen sind die entsprechenden Vorfruchtwirkungen gemäß Abschnitt II Tabelle 1 Spalten 1 und 2 sowie den letzten beiden Sätzen des Abschnitts II zu ermitteln.
 **Abschnitt IV**
 **Sickstoffmenge durch das Bewässerungswasser**
 Bei Bewässerung von Kulturen ist die mit dem Bewässerungswasser zugeführte Stickstoffmenge in Abhängigkeit von Bewässerungsmenge und dem Nitratgehalt des Grundwasserkörpers ab einer Menge von 10 kg N/ha abzuziehen.
 Die Ermittlung des Nitratgehaltes im Bewässerungswasser erfolgt mit Hilfe von Teststreifen oder mit vergleichbaren Methoden. Die Berechnung der Stickstoffmenge durch das Bewässerungswasser in Abhängigkeit des Nitratgehaltes erfolgt mit folgender Formel:
-/Dokumente/Bundesnormen/NOR40249617/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40263402/hauptdokument.img1is.png
 mit
 N-Menge [kg N/ha]: Stickstoffmenge, die mit dem Bewässerungswasser zugeführt wird
 NO3-Gehalt [mg/l]: Nitratgehalt des Bewässerungswassers
