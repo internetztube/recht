@@ -1535,10 +1535,10 @@ Dieses Bundesgesetz kann nur auf Grund von Selbständigen Anträgen von Abgeordn
 § 108a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40253335","since":"2023-06-08","amended_by":"BGBl. I Nr. 54/2023"} -->
+<!-- {"label":"§ 109","id":"NOR40263204","since":"2024-07-12","amended_by":"BGBl. I Nr. 81/2024"} -->
 
 **§ 109**
-(1) Dieses Bundesgesetz tritt — mit Ausnahme des § 86 — mit 1. Oktober 1975 in Kraft; § 86 tritt mit 1. Juli 1976 in Kraft.
+(1) Dieses Bundesgesetz tritt – mit Ausnahme des § 86 – mit 1. Oktober 1975 in Kraft; § 86 tritt mit 1. Juli 1976 in Kraft.
 (2) Mit Inkrafttreten dieses Bundesgesetzes verliert das Bundesgesetz vom 6. Juli 1961, BGBl. Nr. 178, betreffend die Geschäftsordnung des Nationalrates, seine Wirksamkeit.
 (3) § 8 Abs. 3, § 21 Abs. 1a, § 28b Abs. 2 bis 5, § 95 Abs. 5, § 96 Abs. 1 bis 4 und § 100 Abs. 1 Ziffer 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2009, treten mit 1. April 2009 in Kraft.
 (4) § 31f tritt mit Ablauf des gemäß § 12 Abs. 1 EU-Informationsgesetz in der Fassung BGBl. I Nr. 113/2011 kundzumachenden Tages in Kraft. Hinsichtlich der Dokumente gemäß § 12 Abs. 2 EU-Informationsgesetz in der Fassung BGBl. I Nr. 113/2011 findet § 31f jedoch erst mit dem Ablauf des gemäß § 12 Abs. 2 EU-Informationsgesetz im Bundesgesetzblatt kundzumachenden Tages Anwendung.
@@ -1553,6 +1553,7 @@ Dieses Bundesgesetz kann nur auf Grund von Selbständigen Anträgen von Abgeordn
 (13) § 8 Abs. 3 Z 5 und 6, § 29 Abs. 2 lit. i, § 31g, § 37a Abs. 1 (Anm.: offensichtlich gemeint § 37a Abs. 1a), § 87 Abs. 4, 4a und 4b sowie § 99 Abs. 2 und 3 in der Fassung des Art. 2 des Bundesgesetzes BGBl. I Nr. 141/2022 treten mit 1. Jänner 2023 in Kraft.
 (14) § 8 Abs. 3 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2023 tritt mit 15. Juni 2023 in Kraft. Gleichzeitig tritt § 8 Abs. 3 Z 6 außer Kraft.
 (15) § 8 Abs. 4 Z 2 und § 41a in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2023 treten mit 15. Juni 2023 in Kraft.
+(16) § 7a, § 14 Abs. 8 bis 10, § 23b Abs. 3 und 4, § 37a Abs. 1 zweiter Satz, § 47 Abs. 1 zweiter Satz und § 98 Abs. 5 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2024 treten mit 15. Juli 2024 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40232233","since":"2021-04-01","amended_by":"BGBl. I Nr. 63/2021"} -->
