@@ -500,14 +500,14 @@ Artikel 30. (1) Der Nationalrat wählt aus seiner Mitte den Präsidenten, den zw
 (6) Bei der Vollziehung der nach diesem Artikel dem Präsidenten des Nationalrates zustehenden Verwaltungsangelegenheiten ist dieser oberstes Verwaltungsorgan und übt diese Befugnisse allein aus. Die Erlassung von Verordnungen steht dem Präsidenten des Nationalrates insoweit zu, als diese ausschließlich in diesem Artikel geregelte Verwaltungsangelegenheiten betreffen.
 
 ## Art. 30a
-<!-- {"label":"Art. 30a","id":"NOR40166550","since":"2015-01-01","amended_by":"BGBl. I Nr. 102/2014"} -->
+<!-- {"label":"Art. 30a","id":"NOR40262607","since":"2024-07-15","amended_by":"BGBl. I Nr. 68/2024"} -->
 
-Artikel 30a. Der besondere Schutz und die Geheimhaltung von Informationen im Bereich des Nationalrates und des Bundesrates werden auf Grund eines besonderen Bundesgesetzes geregelt. Das Bundesgesetz über die Informationsordnung des Nationalrates und des Bundesrates kann vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden. Es bedarf überdies der in Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen zu erteilenden Zustimmung des Bundesrates.
+Artikel 30a. Der besondere Schutz und die Geheimhaltung von Informationen und der Schutz personenbezogener Daten im Bereich des Nationalrates und des Bundesrates werden auf Grund eines besonderen Bundesgesetzes geregelt. Das Bundesgesetz über die Informationsordnung des Nationalrates und des Bundesrates kann vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden. Es bedarf überdies der in Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen zu erteilenden Zustimmung des Bundesrates.
 
 ## Art. 30b
-<!-- {"label":"Art. 30b","id":"NOR40215561","since":"2019-07-09","amended_by":"BGBl. I Nr. 57/2019"} -->
+<!-- {"label":"Art. 30b","id":"NOR40262608","since":"2024-07-15","amended_by":"BGBl. I Nr. 68/2024"} -->
 
-Artikel 30b. (1) Zur Erlassung von Disziplinarerkenntnissen und zur Entscheidung über Suspendierungen hinsichtlich der Beamten der Parlamentsdirektion, des Rechnungshofes und der Volksanwaltschaft wird bei der Parlamentsdirektion eine Disziplinarkommission eingerichtet.
+Artikel 30b. (1) Zur Erlassung von Disziplinarerkenntnissen und zur Entscheidung über Suspendierungen hinsichtlich der Beamten der Parlamentsdirektion, des Rechnungshofes, der Volksanwaltschaft und des Parlamentarischen Datenschutzkomitees wird bei der Parlamentsdirektion eine Disziplinarkommission eingerichtet.
 (2) Die Mitglieder der Disziplinarkommission und die Disziplinaranwälte sind vom Präsidenten des Nationalrates, vom Präsidenten des Rechnungshofes und vom Vorsitzenden der Volksanwaltschaft zu bestellen.
 (3) Die näheren Bestimmungen über die Organisation und das Verfahren der Disziplinarkommission sowie die Stellung und Bestellung der Disziplinaranwälte werden durch Bundesgesetz getroffen.
 
@@ -1538,9 +1538,9 @@ Artikel 127c. Ist in einem Land ein Landesrechnungshof eingerichtet, können dur
 (Anm.: Z 4 aufgehoben durch BGBl. I Nr. 51/2012)
 
 ## Art. 128
-<!-- {"label":"Art. 128","id":"NOR12003730","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
+<!-- {"label":"Art. 128","id":"NOR40262609","since":"2024-07-15","amended_by":"BGBl. I Nr. 68/2024"} -->
 
-Artikel 128. Die näheren Bestimmungen über die Einrichtung und Tätigkeit des Rechnungshofes werden durch Bundesgesetz getroffen.
+Artikel 128. Die näheren Bestimmungen über die Einrichtung und Tätigkeit des Rechnungshofes, einschließlich des Schutzes personenbezogener Daten im Bereich des Rechnungshofes, werden durch Bundesgesetz getroffen.
 
 ## Art. 129
 <!-- {"label":"Art. 129","id":"NOR40197299","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -1898,9 +1898,9 @@ Artikel 148i. (1) Durch Landesverfassungsgesetz können die Länder die Volksanw
 (3) Ein Land, das hinsichtlich der Aufgaben nach Art. 148a Abs. 3 von der Ermächtigung des Abs. 1 nicht Gebrauch macht, hat durch Landesverfassungsgesetz eine Einrichtung mit den Aufgaben nach Art. 148a Abs. 3 gleichartigen Aufgaben für den Bereich der Landesverwaltung zu schaffen und zur Besorgung dieser Aufgaben den Art. 148c und Art. 148d entsprechende Regelungen zu treffen.
 
 ## Art. 148j
-<!-- {"label":"Art. 148j","id":"NOR40045868","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 148j","id":"NOR40262610","since":"2024-07-15","amended_by":"BGBl. I Nr. 68/2024"} -->
 
-Artikel 148j. Nähere Bestimmungen zur Ausführung dieses Hauptstückes sind bundesgesetzlich zu treffen.
+Artikel 148j. Nähere Bestimmungen zur Ausführung dieses Hauptstückes, einschließlich des Schutzes personenbezogener Daten im Bereich der Volksanwaltschaft, sind bundesgesetzlich zu treffen.
 
 ## Art. 149
 <!-- {"label":"Art. 149","id":"NOR40197306","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
