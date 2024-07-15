@@ -82,6 +82,11 @@ language_status: "official"
 (3) Für den Zusammenschluss zu einem Klub und den Bestand eines Klubs ist die Zahl von mindestens fünf Mitgliedern erforderlich.
 (4) Die Ergebnisse der Konstituierung eines Klubs sowie Veränderungen derselben sind dem Präsidenten unverzüglich schriftlich mitzuteilen.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40263205","since":"2024-07-15","amended_by":"BGBl. I Nr. 81/2024"} -->
+
+§ 7a. Die parlamentarischen Klubs machen dem Präsidenten je einen Datenschutzbeauftragten namhaft; diese gelten damit für die Dauer der jeweiligen Gesetzgebungsperiode als zu gemeinsamen Datenschutzbeauftragten des Nationalrates und des Bundesrates gewählt.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40253334","since":"2023-06-15","amended_by":"BGBl. I Nr. 54/2023"} -->
 
@@ -151,7 +156,7 @@ Jeder Abgeordnete, dessen Wahlschein in der Parlamentsdirektion hinterlegt ist, 
 (8) Der Präsident führt die Liste von Personen zur Wahl des Verfahrensrichters, des Verfahrensanwalts bzw. deren Stellvertreter für einen Untersuchungsausschuss gemäß § 7 Abs. 1 VOUA.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40147674","since":"2013-02-14","amended_by":"BGBl. I Nr. 31/2013"} -->
+<!-- {"label":"§ 14","id":"NOR40263199","since":"2024-07-15","amended_by":"BGBl. I Nr. 81/2024"} -->
 
 **§ 14**
 (1) Der Präsident übt das Hausrecht in den Parlamentsgebäuden aus und erläßt nach Beratung in der Präsidialkonferenz die Hausordnung.
@@ -161,7 +166,9 @@ Jeder Abgeordnete, dessen Wahlschein in der Parlamentsdirektion hinterlegt ist, 
 (5) Bei der Vollziehung der dem Präsidenten des Nationalrates nach Art. 30 B-VG zustehenden Verwaltungsangelegenheiten ist dieser oberstes Verwaltungsorgan und übt diese Befugnisse allein aus. Die Erlassung von Verordnungen steht dem Präsidenten des Nationalrates insoweit zu, als diese ausschließlich im Art. 30 B-VG geregelte Verwaltungsangelegenheiten betreffen.
 (6) Dem Präsidenten obliegt die Vorsorge für den Stenographendienst und allfällige andere Aufnahmen von den Verhandlungen (Ton- und Bildaufnahmen).
 (7) Am Beginn jeder Gesetzgebungsperiode und nach größeren Veränderungen auch während einer solchen veranlaßt der Präsident die Herausgabe einer Liste der Abgeordneten durch die Parlamentsdirektion. Diese Liste hat neben dem Namen des jeweiligen Abgeordneten folgende Angaben zu enthalten: in welchem Wahlkreis (Wahlkreisverband) er gewählt wurde, welchem Klub er angehört und schließlich seine Wohn- beziehungsweise Postanschrift. Die Aufnahme weiterer Angaben kann der Präsident nach Beratung in der Präsidialkonferenz verfügen.
-(8) Andere Veröffentlichungen sind dem Präsidenten anheimgestellt, wobei er einen Beschluß des Nationalrates einholen kann.
+(8) Veröffentlichungen nach diesem Bundesgesetz veranlasst der Präsident. Andere Veröffentlichungen sind dem Präsidenten anheimgestellt, wobei er einen Beschluß des Nationalrates einholen kann.
+(9) Hegt der Präsident datenschutzrechtliche Bedenken gegen eine Veröffentlichung personenbezogener Daten, die nicht auf Grundlage eines Beschlusses erfolgt, so hat er die gemeinsamen Datenschutzbeauftragten einzubinden. Beziehen sich die datenschutzrechtlichen Bedenken auf die Veröffentlichung personenbezogener Daten in einem parlamentarischen Dokument, das von Abgeordneten erstellt oder im Nationalrat eingebracht wurde, hat der Präsident die betreffenden Abgeordneten und den vom betreffenden parlamentarischen Klub namhaft gemachten Datenschutzbeauftragten einzubinden. Bei einer datenschutzrechtlichen Prüfung sind die schutzwürdigen Interessen an der Geheimhaltung personenbezogener Daten gegenüber anderen Interessen, insbesondere Kontroll- und Transparenzinteressen sowie der Freiheit der Meinungsäußerung, abzuwägen. Der Präsident hat das Ergebnis einer für den Nationalrat vorgenommenen datenschutzrechtlichen Prüfung zu begründen und gegebenenfalls die betreffenden Abgeordneten darüber zu informieren.
+(10) Der Präsident entscheidet für den Nationalrat über datenschutzrechtliche Anträge von betroffenen Personen und vertritt den Nationalrat in behördlichen oder gerichtlichen Verfahren in datenschutzrechtlichen Angelegenheiten des Nationalrates. Die gemeinsamen Datenschutzbeauftragten sind einzubinden. Bezieht sich ein Antrag oder Verfahren auf personenbezogene Daten, die von einzelnen oder mehreren Abgeordneten für den Nationalrat verarbeitet wurden bzw. werden, hat der Präsident die betreffenden Abgeordneten unter Setzung einer angemessenen Frist aufzufordern, ihm gegenüber zu diesem Antrag bzw. Verfahren schriftlich Stellung zu nehmen, und er hat den vom betreffenden parlamentarischen Klub namhaft gemachten Datenschutzbeauftragten einzubinden. Er hat seine für den Nationalrat vorzunehmende Entscheidung zu begründen und gegebenenfalls die betreffenden Abgeordneten darüber zu informieren.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12008318","since":"1975-10-01"} -->
@@ -298,10 +305,12 @@ Schriftliche begründete Einsprüche gegen die Festsetzung eines Ordnungsgeldes 
 (3) Die im Abs. 1 erwähnten Dokumente gelten im Sinne der Geschäftsordnung als elektronisch vervielfältigt und verteilt, wenn sie den Abgeordneten elektronisch übermittelt wurden.
 
 ## § 23b
-<!-- {"label":"§ 23b","id":"NOR40232234","since":"2021-08-01","amended_by":"BGBl. I Nr. 63/2021"} -->
+<!-- {"label":"§ 23b","id":"NOR40263200","since":"2024-07-15","amended_by":"BGBl. I Nr. 81/2024"} -->
 
 § 23b. (1) Vorlagen der Bundesregierung sowie Selbständige Anträge von Abgeordneten oder Ausschüssen auf Erlassung von Gesetzen, Gesetzesanträge des Bundesrates und Volksbegehren sind auf der Website des Parlaments zu veröffentlichen. Während des parlamentarischen Gesetzgebungsverfahrens können dazu Stellungnahmen abgegeben werden. Die einlangenden Stellungnahmen sind zu veröffentlichen, jene von Privatpersonen allerdings nur mit deren Einwilligung.
 (2) Abs. 1 gilt für Petitionen und Bürgerinitiativen mit der Maßgabe, dass Stellungnahmen dazu während ihrer parlamentarischen Behandlung abgegeben werden können.
+(3) Zu Ministerialentwürfen bei der Parlamentsdirektion eingebrachte oder der Parlamentsdirektion übermittelte Stellungnahmen sind auf der Website des Parlaments zu veröffentlichen, jene von Privatpersonen allerdings nur mit deren Einwilligung.
+(4) Für den Inhalt der Stellungnahmen gemäß Abs. 1 bis 3 sowie der schriftlichen Äußerungen gemäß § 40 Abs. 1 sind die jeweiligen Einbringer datenschutzrechtlich verantwortlich.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12017123","since":"1998-10-23","amended_by":"BGBl. I Nr. 163/1998"} -->
@@ -683,9 +692,9 @@ in Österreich gewählte Mitglieder des Europäischen Parlaments mit beratender 
 (7) Jeder Ausschuss kann von Sitzungen oder Teilen einer Sitzung alle Personen ausschließen, die weder dem Nationalrat angehören noch gemäß den §§ 18 Abs. 1 und 20 Abs. 1 und 5 zur Teilnahme an den Verhandlungen berechtigt sind. Die Präsidenten des Nationalrates können niemals von der Sitzung eines Ausschusses ausgeschlossen werden.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"NOR40245781","since":"2023-01-01","amended_by":"BGBl. I Nr. 141/2022"} -->
+<!-- {"label":"§ 37a","id":"NOR40263201","since":"2024-07-15","amended_by":"BGBl. I Nr. 81/2024"} -->
 
-§ 37a. (1) In öffentlichen Sitzungen der Ausschüsse des Nationalrates wird der Öffentlichkeit nach Maßgabe der räumlichen Möglichkeiten, unter Bevorzugung von Medienvertretern, Zutritt gewährt. Ton- und Bildaufnahmen sind zulässig. Öffentlich sind
+§ 37a. (1) In öffentlichen Sitzungen der Ausschüsse des Nationalrates wird der Öffentlichkeit nach Maßgabe der räumlichen Möglichkeiten, unter Bevorzugung von Medienvertretern, Zutritt gewährt. Ton- und Bildaufnahmen sind zulässig; die Sitzungen können nach Maßgabe technischer Möglichkeiten gesendet und in einer Weise veröffentlicht werden, dass sie der Öffentlichkeit orts- und zeitunabhängig zugänglich sind. Öffentlich sind
 - 1. die Debatte und Abstimmung über Berichte der Bundesregierung und ihrer Mitglieder sowie über Berichte der Bundesminister in EU-Angelegenheiten gemäß § 28b,
 - 2. die Debatten und Abstimmungen des Hauptausschusses in Angelegenheiten der Europäischen Union, soweit sich nicht aus Abs. 3 und 4 anderes ergibt. Die Öffentlichkeit kann auf Antrag eines Abgeordneten aus wichtigen Gründen – auch für Teile der Beratungen – ausgeschlossen werden,
 - 3. die Anhörung von Sachverständigen und Auskunftspersonen bei der Vorberatung von bedeutsamen Gesetzentwürfen und Staatsverträgen, sofern dies ein Ausschuss beschließt,
@@ -801,10 +810,10 @@ Kann ein Untersuchungsausschuß innerhalb einer ihm gemäß § 43 gesetzten Fris
 (7) Der Präsident ist innerhalb einer Tagung verpflichtet, eine Sitzung innerhalb derselben Frist wie in Abs. 6 einzuberufen, wenn dies von einem Drittel der Abgeordneten oder der Bundesregierung verlangt wird.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12012454","since":"1989-01-01","amended_by":"BGBl. Nr. 720/1988"} -->
+<!-- {"label":"§ 47","id":"NOR40263202","since":"2024-07-15","amended_by":"BGBl. I Nr. 81/2024"} -->
 
 **§ 47**
-(1) Die Sitzungen des Nationalrates sind öffentlich.
+(1) Die Sitzungen des Nationalrates sind öffentlich. Sie können nach Maßgabe technischer Möglichkeiten gesendet und in einer Weise veröffentlicht werden, dass sie der Öffentlichkeit orts- und zeitunabhängig zugänglich sind.
 (2) Die Öffentlichkeit wird ausgeschlossen, wenn es vom Präsidenten oder von einem Fünftel der Abgeordneten verlangt und vom Nationalrat nach Entfernung der Zuhörer beschlossen wird.
 (3) Über eine unter Ausschluß der Öffentlichkeit durchgeführte Verhandlung wird ein Amtliches Protokoll (§ 51) verfaßt und in derselben Sitzung vorgelesen. Wird keine Einwendung erhoben, so gilt es als genehmigt. Über allfällige Einwendungen hat der Präsident noch innerhalb dieser Sitzung zu entscheiden. Ob dieses Protokoll veröffentlicht wird, hängt von dem noch während des Ausschlusses der Öffentlichkeit zu fassenden Beschlusse des Nationalrates ab.
 (4) Desgleichen kann der Nationalrat beschließen, daß auch über die unter Ausschluß der Öffentlichkeit durchgeführte Verhandlung ein Stenographisches Protokoll verfaßt wird, über dessen Veröffentlichung der Nationalrat ebenfalls Beschluß zu fassen hat.
@@ -1399,14 +1408,14 @@ Der Nationalrat ist befugt, die Geschäftsführung der Bundesregierung zu überp
 (6) Als erster Redner gelangt in der Regel der Erstunterzeichner des Vorschlages gemäß Abs. 1 mit einer Redezeit von 10 Minuten zu Wort. Das zuständige Mitglied der Bundesregierung oder der im Sinne des § 19 Abs. 1 zum Wort gemeldete Staatssekretär ist verpflichtet, eine einleitende Stellungnahme zum Thema abzugeben, die gleichfalls zehn Minuten nicht überschreiten soll. Die Redezeit aller weiteren Teilnehmer an der Aktuellen Stunde darf nicht mehr als fünf Minuten betragen, wobei in der Regel von jedem Klub zwei Redner zum Wort gelangen sollen. Die Bestimmungen über die tatsächliche Berichtigung finden keine Anwendung.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40166738","since":"2015-01-01","amended_by":"BGBl. I Nr. 99/2014"} -->
+<!-- {"label":"§ 98","id":"NOR40263203","since":"2024-07-15","amended_by":"BGBl. I Nr. 81/2024"} -->
 
 **XIV. Parlamentarische Enqueten und Enquete-Kommissionen**
 § 98. (1) Der Hauptausschuß des Nationalrates kann auf Antrag eines seiner Mitglieder die Abhaltung einer parlamentarischen Enquete (Einholung schriftlicher Äußerungen sowie Anhörung von Sachverständigen und anderen Auskunftspersonen unter Anwendung des § 40 Abs. 1 und 3) über Angelegenheiten, in denen die Gesetzgebung Bundessache ist, beschließen. Bei der Verhandlung über einen solchen Antrag können Abänderungs- und Zusatzanträge von jedem in der Sitzung stimmberechtigten Abgeordneten gestellt werden. Der Hauptausschuß kann einen Beschluß auf Abhaltung einer Enquete jederzeit — unter Einhaltung der im § 42 Abs. 2 genannten Beschlußerfordernisse — abändern.
 (2) Der Antrag auf Abhaltung einer Enquete gemäß Abs. 1 ist dem Präsidenten schriftlich zu überreichen und hat jedenfalls Gegenstand, Teilnehmerkreis und Tag der parlamentarischen Enquete zu enthalten.
 (3) Wird in einer Sitzung des Hauptausschusses von mindestens einem Drittel der stimmberechtigten Abgeordneten verlangt, daß ein solcher Antrag in Verhandlung genommen wird, hat der Präsident diesen auf die Tagesordnung der nächstfolgenden Sitzung des Hauptausschusses zu stellen. Auch ohne ein diesbezügliches Verlangen ist ein solcher Antrag jedenfalls innerhalb von sechs Monaten nach seiner Überreichung in Verhandlung zu nehmen.
 (4) In gleicher Weise kann der Hauptausschuß eine Enquete-Kommission zur Vorbereitung von Entscheidungen über umfangreiche und bedeutsame Angelegenheiten einsetzen, wobei dieser auch eine Frist zur Berichterstattung gesetzt werden kann. Der diesbezügliche Antrag im Sinne des Abs. 2 hat jedenfalls den genauen Auftrag an die Kommission sowie die Zusammensetzung derselben zu enthalten. Die Enquete-Kommission hat ihre Arbeit mit einem Bericht an den Nationalrat abzuschließen, wobei alle Meinungen wiederzugeben sind.
-(5) Die Enquete-Kommission kann beschließen, Teile ihrer Sitzungen im Sinne des § 37a Abs. 1 öffentlich abzuhalten. Ton- und Bildaufnahmen sind zulässig.
+(5) Die Enquete-Kommission kann beschließen, Teile ihrer Sitzungen im Sinne des § 37a Abs. 1 öffentlich abzuhalten. Ton- und Bildaufnahmen sind zulässig; die Sitzungen können nach Maßgabe technischer Möglichkeiten gesendet und in einer Weise veröffentlicht werden, dass sie der Öffentlichkeit orts- und zeitunabhängig zugänglich sind.
 (6) Die Gesamtzahl der Enquete-Kommissionen, die ihren abschließenden Bericht noch nicht erstattet haben, darf drei nicht übersteigen.
 (7) Auf die Tätigkeiten der Enquete-Kommissionen finden die Bestimmungen dieses Bundesgesetzes über das Ausschußverfahren sinngemäß Anwendung.
 
