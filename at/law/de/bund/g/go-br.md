@@ -68,7 +68,7 @@ language_status: "official"
 (3) Der Bundesrat hat anläßlich jedes Wechsels im Vorsitz gemäß Abs. 1 aus seiner Mitte zwei Vizepräsidenten sowie mindestens zwei Schriftführer und mindestens zwei Ordner zu wählen. Die Wahlen sind nach den Grundsätzen des Verhältniswahlrechtes (d’Hondt’sches Verfahren) mit der Maßgabe durchzuführen, daß der erstgewählte Vizepräsident und der erstgewählte Schriftführer nicht der Fraktion des Präsidenten angehören dürfen. Auf jede Fraktion hat mindestens ein Ordner zu entfallen. Die Gewählten bleiben bis zur Durchführung einer Neuwahl im Amt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40170451","since":"2015-05-14","amended_by":"BGBl. I Nr. 53/2015"} -->
+<!-- {"label":"§ 7","id":"NOR40263496","since":"2024-07-15","amended_by":"BGBl. I Nr. 82/2024"} -->
 
 **Präsident**
 § 7. (1) Der Präsident des Bundesrates hat dafür zu sorgen, daß die dem Bundesrat obliegenden Aufgaben erfüllt und die Verhandlungen unter Vermeidung jedes unnötigen Aufschubes durchgeführt werden. Der Präsident hat weiters darauf zu achten, daß die Würde und die Rechte des Bundesrates gewahrt werden.
@@ -80,6 +80,8 @@ language_status: "official"
 (7) Im Einvernehmen mit den Vizepräsidenten erstellt der Präsident den Voranschlagsentwurf für den Bundesrat. Über die den Bundesrat betreffenden finanzgesetzlichen Ansätze verfügt der Präsident.
 (8) Zu den Aufgaben des Präsidenten zählt ferner die Erstellung eines Arbeitsplanes für die Sitzungen des Bundesrates, der nach Beratung in der Präsidialkonferenz möglichst für 12 Monate im Voraus erstellt wird.
 (9) Der Präsident veranlaßt die Herausgabe eines Verzeichnisses der Bundesräte. In das Verzeichnis der Bundesräte sind neben der Wohn- bzw. Postanschrift auch Angaben darüber aufzunehmen, wann und von welchem Landtag die Wahl in den Bundesrat erfolgt ist und welcher Fraktion der Bundesrat angehört. Ebenso sind frühere Mandatszeiten im Bundesrat anzuführen. Das Verzeichnis ist nach größeren Veränderungen neu aufzulegen. Außerdem können auch sonstige persönliche Angaben wie zB die Geburtsdaten der Bundesräte in das Verzeichnis aufgenommen werden. Andere Veröffentlichungen sind dem Präsidenten anheimgestellt.
+(10) Veröffentlichungen veranlasst der Präsident. Hegt der Präsident datenschutzrechtliche Bedenken gegen eine Veröffentlichung personenbezogener Daten, die nicht auf Grundlage eines Beschlusses erfolgt, so hat er die gemeinsamen Datenschutzbeauftragten einzubinden. Beziehen sich die datenschutzrechtlichen Bedenken auf die Veröffentlichung personenbezogener Daten in einem parlamentarischen Dokument, das von Bundesräten erstellt oder im Bundesrat eingebracht wurde, hat der Präsident die betreffenden Bundesräte und den vom betreffenden parlamentarischen Klub namhaft gemachten Datenschutzbeauftragten einzubinden. Bei einer datenschutzrechtlichen Prüfung sind die schutzwürdigen Interessen an der Geheimhaltung personenbezogener Daten gegenüber anderen Interessen, insbesondere Kontroll- und Transparenzinteressen sowie der Freiheit der Meinungsäußerung, abzuwägen. Der Präsident hat das Ergebnis einer für den Bundesrat vorgenommenen Prüfung zu begründen und gegebenenfalls die betreffenden Bundesräte darüber zu informieren.
+(11) Der Präsident entscheidet für den Bundesrat über datenschutzrechtliche Anträge von betroffenen Personen und vertritt den Bundesrat in behördlichen oder gerichtlichen Verfahren in datenschutzrechtlichen Angelegenheiten des Bundesrates. Die gemeinsamen Datenschutzbeauftragten sind einzubinden. Bezieht sich ein Antrag oder Verfahren auf personenbezogene Daten, die von einzelnen oder mehreren Bundesräten für den Bundesrat verarbeitet wurden bzw. werden, hat der Präsident die betreffenden Bundesräte unter Setzung einer angemessenen Frist aufzufordern, ihm gegenüber zu diesem Antrag bzw. Verfahren schriftlich Stellung zu nehmen, und er hat den vom betreffenden parlamentarischen Klub namhaft gemachten Datenschutzbeauftragten einzubinden. Er hat seine für den Bundesrat vorzunehmende Entscheidung zu begründen und gegebenenfalls die betreffenden Bundesräte darüber zu informieren.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12012488","since":"1988-07-01"} -->
@@ -151,11 +153,11 @@ language_status: "official"
 (6) Wenn eine im Ausschuss vertretene Fraktion dies verlangt, fordert der Präsident vom zuständigen Bundesminister eine schriftliche Information zu einem Europäischen Dokument gemäß den Bestimmungen des EU-InfoG, BGBl. I Nr. 113/2011, an. Jeder Fraktion stehen in einem Jahr mindestens drei solche Verlangen zu, über weitere Verlangen entscheidet der Präsident nach Beratung in der Präsidialkonferenz. Darüber hinaus kann jede Fraktion eine schriftliche Information über einen bevorstehenden Beschluss in Angelegenheiten gemäß § 5 Z 1 bis 5 EU-InfoG mit der Einschränkung verlangen, dass zu jedem bevorstehendem Beschluss nur ein solches Verlangen eingebracht werden kann.
 
 ## § 13b
-<!-- {"label":"§ 13b","id":"NOR40170454","since":"2015-05-14","amended_by":"BGBl. I Nr. 53/2015"} -->
+<!-- {"label":"§ 13b","id":"NOR40263497","since":"2024-07-15","amended_by":"BGBl. I Nr. 82/2024"} -->
 
 § 13b. (1) Für die Mitwirkung des EU-Ausschusses gemäß Art. 23e B-VG sowie hinsichtlich der Beratung von Anträgen auf Erhebung einer Klage gemäß § 21a finden die für die Ausschüsse des Bundesrates geltenden Bestimmungen des IV. Abschnittes sinngemäß Anwendung, sofern diese Geschäftsordnung nichts anderes bestimmt.
 (2) Die Beratungen des EU-Ausschusses über Vorhaben im Rahmen der Europäischen Union sind vertraulich oder geheim, wenn Vorschriften der Europäischen Union betreffend die Geheimhaltung von solchen Vorhaben beziehungsweise von Unterlagen, die sich darauf beziehen, oder die Vorschriften des InfOG dies erfordern. Jedenfalls vertraulich sind Beratungen und Verhandlungen, in denen klassifizierte Informationen der Stufen 1 und 2 nach dem InfOG verwendet werden. Beratungen und Verhandlungen, in denen klassifizierte Informationen der Stufen 3 und 4 nach dem InfOG verwendet werden, sind geheim.
-(3) Verhandlungen des EU-Ausschusses über Vorhaben im Rahmen der Europäischen Union sind unbeschadet des Abs. 2 öffentlich, wobei der Öffentlichkeit nach Maßgabe der räumlichen Möglichkeiten, unter Bevorzugung von Medienvertretern, Zutritt gewährt wird. Ton- und Bildaufnahmen sind zulässig, wenn dies der Ausschuss beschließt. Auf Antrag eines Ausschussmitgliedes kann aus wichtigen Gründen auch für Teile der Beratung die Öffentlichkeit ausgeschlossen werden.
+(3) Verhandlungen des EU-Ausschusses über Vorhaben im Rahmen der Europäischen Union sind unbeschadet des Abs. 2 öffentlich, wobei der Öffentlichkeit nach Maßgabe der räumlichen Möglichkeiten, unter Bevorzugung von Medienvertretern, Zutritt gewährt wird. Ton- und Bildaufnahmen sind zulässig, wenn dies der Ausschuss beschließt; sie können diesfalls nach Maßgabe technischer Möglichkeiten gesendet und in einer Weise veröffentlicht werden, dass sie der Öffentlichkeit orts- und zeitunabhängig zugänglich sind. Auf Antrag eines Ausschussmitgliedes kann aus wichtigen Gründen auch für Teile der Beratung die Öffentlichkeit ausgeschlossen werden.
 (4) Jeder Bundesrat sowie die in Österreich gewählten Mitglieder des Europäischen Parlaments sind vorbehaltlich des § 13b Abs. 2 sowie des § 31 Abs. 2 berechtigt, bei den Verhandlungen des EU-Ausschusses über Vorhaben im Rahmen der Europäischen Union mit beratender Stimme anwesend zu sein. An vertraulichen bzw. geheimen Sitzungen gemäß § 13b Abs. 2 dürfen jedoch nur Personen teilnehmen, die dem Ausschuss als Mitglieder angehören oder für die betreffende Klassifizierungsstufe gemäß § 16 InfOG oder die gemäß § 29 Abs. 1 und 2 oder § 30 Abs. 2 berechtigt sind. Über die Teilnahme von anderen Personen entscheidet der Ausschuss. Diese sind vom Ausschussvorsitzenden über die Wahrung der Vertraulichkeit und die Folgen der Preisgabe geschützter Informationen zu belehren.
 (5) Der Vorsitzende des Ausschusses hat das Recht, auf die Tagesordnung einer Sitzung den Punkt „Aussprache über aktuelle Fragen in Angelegenheiten im Rahmen der Europäischen Union“ zu stellen. Er ist dazu verpflichtet, wenn dies der Ausschuss vor Eingang in die Tagesordnung beschließt. In der Aussprache können nur Anträge zur Geschäftsbehandlung gestellt werden. Der Vorsitzende hat das Recht, die Aussprache nach einer ausreichenden Erörterung für beendet zu erklären.
 (6) Vor Eingang in die Debatte über ein Vorhaben im Rahmen der Europäischen Union kann der Vorsitzende dem zuständigen Bundesminister beziehungsweise einem von diesem entsandten Angehörigen des Ressorts das Wort zu einem einleitenden Bericht über das Vorhaben und die Haltung des zuständigen Bundesministers zu dem Vorhaben erteilen.
@@ -179,6 +181,12 @@ Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründe
 § 14. (1) Bundesräte, die auf Grund von Vorschlägen derselben Partei durch die Landtage gewählt werden, haben das Recht, sich zu einer Fraktion zusammenzuschließen. Für die Anerkennung als Fraktion ist der Zusammenschluß von mindestens fünf Bundesräten erforderlich.
 (2) Bundesräte, bei denen die Voraussetzungen nach Abs. 1 nicht zutreffen, können sich nur mit Zustimmung des Bundesrates zu einer Fraktion zusammenschließen.
 (3) Die Bildung einer Fraktion ist vom Fraktionsvorsitzenden dem Präsidenten schriftlich mitzuteilen.
+
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40263501","since":"2024-07-15","amended_by":"BGBl. I Nr. 82/2024"} -->
+
+**Datenschutzbeauftragte**
+§ 14a. Für den Nationalrat und den Bundesrat werden gemeinsame Datenschutzbeauftragte gewählt. Die Wahl richtet sich nach § 7a des Geschäftsordnungsgesetzes 1975, BGBl. Nr. 410/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2024.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40114845","since":"2010-01-01","amended_by":"BGBl. I Nr. 154/2009"} -->
@@ -289,12 +297,13 @@ Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründe
 (2) Der Bundesrat kann seinen Wünschen über die Ausübung der Vollziehung in Form von Entschließungen Ausdruck geben.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12012522","since":"1988-07-01"} -->
+<!-- {"label":"§ 25","id":"NOR40263498","since":"2024-07-15","amended_by":"BGBl. I Nr. 82/2024"} -->
 
 **Eingaben an den Bundesrat**
-§ 25. (1) Eingaben (Petitionen) an den Bundesrat können nur dann einen Gegenstand der Verhandlung bilden, wenn sie von einem Bundesrat überreicht werden. Sie werden in der Regel weder verlesen noch in Druck gelegt, doch sind sie in der Parlamentsdirektion zur Einsicht für alle Bundesräte aufzulegen.
+§ 25. (1) Eingaben (Petitionen) an den Bundesrat können nur dann einen Gegenstand der Verhandlung bilden, wenn sie von einem Bundesrat überreicht werden. Sie werden in der Regel weder verlesen noch in Druck gelegt, doch sind sie auf der Website des Parlaments zu veröffentlichen.
 (2) Der Präsident weist Eingaben, die von einem Bundesrat überreicht wurden, je nach ihrem Inhalt den Ausschüssen zu, die zur Vorberatung verwandter Gegenstände eingesetzt sind.
 (3) Eingaben, über die die Ausschüsse innerhalb von sechs Monaten nach der Zuweisung keinen Bericht erstatten, sind vom Präsidenten an das jeweils zuständige Mitglied der Bundesregierung zur geeignet erscheinenden Veranlassung weiterzuleiten.
+(4) Während der parlamentarischen Behandlung einer Eingabe können dazu Stellungnahmen abgegeben werden. Die einlangenden Stellungnahmen sind auf der Website des Parlaments zu veröffentlichen, jene von Privatpersonen allerdings nur mit deren Einwilligung. Für den Inhalt der Stellungnahmen sind die jeweiligen Einbringer datenschutzrechtlich verantwortlich.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12012524","since":"1988-07-01"} -->
@@ -409,10 +418,10 @@ Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründe
 § 35. Der Bundesrat wird von seinem Präsidenten an den Sitz des Nationalrates einberufen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12012543","since":"1988-07-01"} -->
+<!-- {"label":"§ 36","id":"NOR40263499","since":"2024-07-15","amended_by":"BGBl. I Nr. 82/2024"} -->
 
 **Öffentliche und nicht öffentliche Verhandlungen**
-§ 36. (1) Die Verhandlungen des Plenums des Bundesrates sind öffentlich.
+§ 36. (1) Die Verhandlungen des Plenums des Bundesrates sind öffentlich. Ton- und Bildaufnahmen von den Verhandlungen können nach Maßgabe technischer Möglichkeiten gesendet und in einer Weise veröffentlicht werden, dass sie der Öffentlichkeit orts- und zeitunabhängig zugänglich sind.
 (2) Die Öffentlichkeit wird ausgeschlossen, wenn dies auf Vorschlag des Präsidenten oder auf Antrag von mindestens einem Fünftel der anwesenden Bundesräte vom Plenum des Bundesrates beschlossen wird. Zuhörer haben vor einer allfälligen Debatte bzw. vor der Abstimmung darüber den Sitzungssaal zu verlassen.
 (3) Der Bundesrat kann beschließen, ob und inwieweit seine unter Ausschluß der Öffentlichkeit geführten Verhandlungen bzw. die von ihm gefaßten Beschlüsse vertraulich zu behandeln sind. Der Beschluß auf Vertraulichkeit der Verhandlungen ist für alle an den Verhandlungen Teilnehmenden verbindlich.
 
@@ -801,7 +810,7 @@ Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründe
 § 71. Wer zur Teilnahme an den Verhandlungen berechtigt ist, kann den Präsidenten ersuchen, den Ruf „zur Sache“ oder „zur Ordnung“ zu erteilen. Dies gilt auch für einen nachträglichen Ordnungsruf gemäß § 70 Abs. 3.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40263500","since":"2024-07-12","amended_by":"BGBl. I Nr. 82/2024"} -->
+<!-- {"label":"§ 72","id":"NOR40263502","since":"2024-07-15","amended_by":"BGBl. I Nr. 82/2024"} -->
 
 **VIII. Schlußbestimmungen**
 **Inkrafttreten und Aufhebung bisheriger Vorschriften**
