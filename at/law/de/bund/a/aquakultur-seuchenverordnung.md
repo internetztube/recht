@@ -453,14 +453,15 @@ Weiters hat die Bezirksverwaltungsbehörde durch den Amtstierarzt oder andere ge
 § 35. Mit dieser Verordnung wird die Richtlinie 2006/88/EG mit Gesundheits- und Hygienevorschriften für Tiere in Aquakultur und Aquakulturerzeugnisse und zur Verhütung und Bekämpfung bestimmter Wassertierkrankheiten, ABl. Nr. L 328 vom 24. 11. 2006, S. 14, sowie die Richtlinie 2008/53/EG zur Änderung von Anhang IV der Richtlinie 2006/88/EG des Rates in Bezug auf die Frühlingsvirämie des Karpfens (SVC), ABl. Nr. 117 vom 30. 4. 2008, S. 27, in österreichisches Recht umgesetzt.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40110872","since":"2009-10-01"} -->
+<!-- {"label":"§ 36","id":"NOR40263789","since":"2024-07-17","amended_by":"BGBl. II Nr. 202/2024"} -->
 
 **Inkrafttreten und Außerkrafttreten**
 § 36. (1) Diese Verordnung tritt mit 1. Oktober 2009 in Kraft.
 (2) Mit Ablauf des 30. September 2009 tritt die Fischseuchenverordnung 2005, BGBl. II Nr. 49/2006, außer Kraft.
+(3) Anhang 1 Punkt 2 in der Fassung der Verordnung BGBl. II Nr. 202/2024 tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40167714","since":"2015-01-13","amended_by":"BGBl. II Nr. 2/2015"} -->
+<!-- {"label":"Anl. 1","id":"NOR40263790","since":"2024-07-17","amended_by":"BGBl. II Nr. 202/2024"} -->
 
 **Anhang 1**
 **Anzeigepflichtige Seuchen und dafür empfängliche Arten**
@@ -474,11 +475,10 @@ Weiters hat die Bezirksverwaltungsbehörde durch den Amtstierarzt oder andere ge
 | 2. Nicht exotische Seuchen |
 | FISCHE | Virale hämorrhagische Septikämie (VHS) | Hering (Clupea spp.), Fellchen (Coregonus sp.), Hecht (Esox lucius), Schellfisch (Gadus aeglefinus), Pazifischer Kabeljau (G. macrocephalus), Dorsch (G. morhua), Pazifischer Lachs (Oncorhynchus spp.), Regenbogenforelle (O. mykiss), Seequappe (Onos mustelus), Forelle (Salmo trutta), Steinbutt (Scophthalmus maximus), Sprotte (Sprattussprattus), Äsche (Thymallus thymallus) und japanische Flunder (Paralichthys olivaceus) |
 | Infektiöse hämatopoetische Nekrose (IHN) | Keta-Lachs (Oncorhynchus keta), Silberlachs (O. kisutch), Japan-Lachs (O. masou), Regenbogenforelle (O. mykiss), Rotlachs (O. nerka), Biwa-Forelle (O. rhodurus), Königslachs (O. tshawytscha) und Atlantischer Lachs (Salmo salar) |
-| Koi-Herpes-Viruserkrankung | Karpfen (Cyprinus carpio) |
 | Infektiöse Anämie der Lachse (ISA): Infektion mit Genotyp HPR-deletiert der Art Isavirus (ISAV) | Regenbogenforelle (Oncorhynchus mykiss), Atlantischer Lachs (Salmo salar) und Forelle (Salmo trutta) |
 | WEICHTIERE | Infektion mit Marteilia refringens | Australische Flachauster (Crassostrea angasi), Chilenische Flachauster (Crassostrea chilensis), Europäische Auster (Ostrea edulis), Argentinische Auster (Ostrea puelchana), Miesmuschel (Mytilus edulis) und Mittelmeer-Miesmuschel (M. galloprovincialis) |
 | Infektion mit Bonamia ostreae | Australische Flachauster (Crassostrea angasi), Chilenische Flachauster (Crassostrea chilensis), Westamerikanische Auster (Ostrea conchaphila), Asiatische Auster (Ostrea denselammellosa), Europäische Auster (Ostrea edulis), Argentinische Auster (Ostrea puelchana) |
-| KREBSTIERE | White spot disease | Alle Krebse der Ordnung Dekapoda“ |
+| KREBSTIERE | White spot disease | Alle Krebse der Ordnung Dekapoda |
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40110874","since":"2009-10-01"} -->
