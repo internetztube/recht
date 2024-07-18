@@ -78,11 +78,10 @@ language_status: "official"
 (8) Gemäß § 92 Abs. 5 UG und § 71 Abs. 5 HG ist Studierenden, die auf Grund eines unvorhergesehenen und unabwendbaren Eintritts eines Beurlaubungsgrundes während des Semesters beurlaubt wurden, auf Antrag ein bereits bezahlter Studienbeitrag rückzuerstatten, sofern der Zeitraum der Beurlaubung mehr als die Hälfte des betreffenden Semesters umfasst, wobei die lehrveranstaltungsfreie Zeit nicht zu berücksichtigen ist. Für eine solche Rückerstattung hat daher eine Beurlaubung im Wintersemester bis spätestens 30. November und im Sommersemester bis spätestens 30. April zu erfolgen. Ein solcher Antrag auf Rückerstattung des Studienbeitrages ist für das Wintersemester bis 28. oder 29. Februar, ein Antrag auf Rückerstattung des Studienbeitrages für das Sommersemester ist bis 30. September zu stellen.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40259705","since":"2024-01-24","amended_by":"BGBl. II Nr. 20/2024"} -->
+<!-- {"label":"§ 4a","id":"NOR40263881","since":"2024-07-18","amended_by":"BGBl. II Nr. 205/2024"} -->
 
-**Erlass und Rückerstattung des Studienbeitrages für ukrainische und iranische Staatsangehörige**
-§ 4a. (1) Studierenden mit ukrainischer Staatsangehörigkeit ist der Studienbeitrag für das Sommersemester 2022, das Wintersemester 2022/23, das Sommersemester 2023, das Wintersemester 2023/24 und das Sommersemester 2024 zu erlassen bzw. rückzuerstatten. Die ukrainische Staatsangehörigkeit ist durch eine Urkunde über die Angehörigeneigenschaft zu diesem Staat oder einen Reisepass nachzuweisen.
-(2) Studierenden mit iranischer Staatsangehörigkeit ist der Studienbeitrag für das Sommersemester 2023 zu erlassen. Die iranische Staatsangehörigkeit ist durch eine Urkunde über die Angehörigeneigenschaft zu diesem Staat oder einen Reisepass nachzuweisen.
+**Erlass und Rückerstattung des Studienbeitrags für ukrainische Staatsangehörige**
+§ 4a. Studierenden mit ukrainischer Staatsangehörigkeit ist der Studienbeitrag für das Sommersemester 2024 und das Wintersemester 2024/25 zu erlassen bzw. rückzuerstatten. Die ukrainische Staatsangehörigkeit ist durch eine Urkunde über die Angehörigeneigenschaft zu diesem Staat oder einen Reisepass nachzuweisen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40246756","since":"2022-08-09","amended_by":"BGBl. II Nr. 301/2022"} -->
@@ -101,7 +100,7 @@ language_status: "official"
 § 6. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der geltenden Fassung anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40259706","since":"2024-01-24","amended_by":"BGBl. II Nr. 20/2024"} -->
+<!-- {"label":"§ 7","id":"NOR40263882","since":"2024-07-18","amended_by":"BGBl. II Nr. 205/2024"} -->
 
 **Inkrafttreten**
 § 7. (1) Diese Verordnung tritt mit 1. Juli 2019 in Kraft und ist erstmals für die Einhebung des Studienbeitrages für das Sommersemester 2020 anzuwenden.
@@ -109,6 +108,7 @@ language_status: "official"
 (3) § 4a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 31/2023 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (4) § 4a Abs. 1 erster Satz in der Fassung der Verordnung 187/2023 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (5) § 4a Abs. 1 erster Satz in der Fassung der Verordnung BGBl. II Nr. 20/2024 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(6) § 4a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 205/2024 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40216323","since":"2019-07-01"} -->
