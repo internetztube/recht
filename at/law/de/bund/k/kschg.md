@@ -455,13 +455,11 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 (2) § 28 Abs. 2 ist anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12041214","since":"2001-01-01","amended_by":"BGBl. I Nr. 185/1999"} -->
+<!-- {"label":"§ 29","id":"NOR40263850","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
 
 **Klageberechtigung**
 § 29. (1) Der Anspruch kann von der Wirtschaftskammer Österreich, der Bundesarbeitskammer, dem Österreichischen Landarbeiterkammertag, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, dem Österreichischen Gewerkschaftsbund, dem Verein für Konsumenteninformation und dem Österreichischen Seniorenrat geltend gemacht werden.
-(2) Liegt der Ursprung des Verstoßes (§§ 28 Abs. 1 und 28a Abs. 1) in Österreich, so kann der Anspruch auch von jeder der im Amtsblatt der Europäischen Gemeinschaften von der Kommission gemäß Artikel 4 Abs. 3 der Richtlinie 98/27/EG über Unterlassungsklagen zum Schutz der Verbraucherinteressen, ABl. Nr. L 166 vom 11. Juni 1998, S 51, veröffentlichten Stellen und Organisationen eines anderen Mitgliedstaates der Europäischen Union geltend gemacht werden, sofern
-- 1. die von dieser Einrichtung geschützten Interessen in diesem Mitgliedstaat beeinträchtigt werden und
-- 2. der in der Veröffentlichung angegebene Zweck der Einrichtung diese Klagsführung rechtfertigt.
+(2) Liegt der Ursprung des Verstoßes (§§ 28 Abs. 1 und 28a Abs. 1) in Österreich, so kann der Anspruch auch von den von der Kommission gemäß Art. 5 der Richtlinie 2020/1828/EU über Verbandsklagen zum Schutz der Kollektivinteressen der Verbraucher und zur Aufhebung der Richtlinie 2009/22/EG, ABl. Nr. L 409 vom 4. Dezember 2020 S. 1, veröffentlichten Stellen und Organisationen eines anderen Mitgliedstaates der Europäischen Union geltend gemacht werden, sofern deren Satzungszweck die Klagsführung rechtfertigt und die von dieser Einrichtung geschützten Interessen in diesem Mitgliedstaat beeinträchtigt werden.
 (3) Die Veröffentlichung ist bei Klagseinbringung nachzuweisen.
 
 ## § 30
@@ -577,7 +575,7 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 § 41. Mit dem Inkrafttreten dieses Bundesgesetzes tritt der Art. 8 Z 6 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich vom 24. Dezember 1938, deutsches RGBl. 1 Seite 1999, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976, außer Kraft. Diese Bestimmung ist jedoch auf Handelsgeschäfte, die vor diesem Zeitpunkt geschlossen worden sind, weiterhin anzuwenden.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40245468","since":"2022-07-20","amended_by":"BGBl. I Nr. 109/2022"} -->
+<!-- {"label":"§ 41a","id":"NOR40263851","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
 
 § 41a. (1) Die §§ 3 Abs. 1, 16 Abs. 1 Z 1, 19 Z 2 und 26b sowie die §§ 12a, 26c und 31b bis 31f in der Fassung des Bundesgesetzes BGBl. Nr. 247/1993 treten mit demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraum, die §§ 31b bis 31f jedoch frühestens mit 1. Mai 1994.
 (2) Die neuen Bestimmungen sind auf Verträge, die vor den im Abs. 1 genannten Zeitpunkten geschlossen worden sind, nicht anzuwenden.
@@ -621,6 +619,7 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 (37) § 28a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 tritt mit dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
 (38) § 28a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2022 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (39) §§ 5a, 32 und 32a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2022 treten mit dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft und sind in dieser Fassung auf Verträge anzuwenden, die nach der Kundmachung geschlossen werden.
+(40) § 29 Abs. 2 in der Fassung der Verbandsklagen-Richtlinie-Umsetzungs-Novelle, BGBl. I Nr. 85/2024, tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40050352","since":"2004-07-01","amended_by":"BGBl. I Nr. 12/2004"} -->

@@ -4668,11 +4668,156 @@ Gegen diese Entscheidung ist ein Rechtsmittel nicht zulässig.
 § 618. Für Schiedsverfahren in Arbeitsrechtssachen nach § 50 Abs. 1 ASGG gilt § 617 Abs. 2 bis Abs. 8 und Abs. 10 und 11 sinngemäß, wobei an die Stelle der die Gerichtsbarkeit in bürgerlichen Rechtssachen ausübenden Landesgerichte die Landesgerichte als Arbeits- und Sozialgerichte treten, an die Stelle des Handelsgerichts Wien das Arbeits- und Sozialgericht Wien; das Verfahren über die Klage auf Aufhebung eines Schiedsspruchs und die Klage auf Feststellung des Bestehens oder Nichtbestehens eines Schiedsspruchs richtet sich nach den Bestimmungen des Arbeits- und Sozialgerichtsgesetzes. Der Oberste Gerichtshof entscheidet durch einen nach den Grundsätzen der §§ 10 ff. ASGG zusammengesetzten Senat.
 
 ## § 619
-<!-- {"label":"§ 619","id":"NOR40254133","since":"2023-07-20","amended_by":"BGBl. I Nr. 77/2023"} -->
+<!-- {"label":"§ 619","id":"NOR40263911","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
+
+**Fünfter Abschnitt**
+**Kollektive Rechtsverfolgung**
+**Erster Titel**
+**Verbandsklage auf Unterlassung**
+§ 619. (1) Macht eine Qualifizierte Einrichtung gemäß den §§ 1 bis 3 und 5 Abs. 5 QEG Ansprüche auf Unterlassung von Verstößen, welche die kollektiven Interessen von Verbrauchern beeinträchtigen oder zu beeinträchtigen drohen, gegen einen Unternehmer mit Klage gemäß § 5 Abs. 3 Z 1 QEG geltend, so sind die Bestimmungen dieses Titels anzuwenden.
+(2) Die Qualifizierte Einrichtung hat in einer Klage gemäß Abs. 1 hinreichende Angaben zu den davon betroffenen Verbrauchern zu machen.
+(3) Eine Klage auf Unterlassung ist unbegründet, wenn der Unternehmer nach Abmahnung durch eine klageberechtigte Qualifizierte Einrichtung binnen zwei Wochen eine mit angemessener Konventionalstrafe (§ 1336 ABGB) besicherte Unterlassungserklärung abgibt.
+(4) Die Einbringung einer Klage gemäß Abs. 1 hemmt bei allen betroffenen Verbrauchern den Lauf der Verjährungsfrist für die mit dem Streitgegenstand der Klage in Zusammenhang stehenden Ansprüche der Verbraucher gegen die beklagte Partei bis zur rechtskräftigen Beendigung dieses Verfahrens. Ab rechtskräftiger Beendigung dieses Verfahrens verbleibt dem Verbraucher jedenfalls noch eine Frist von sechs Monaten, um diesen Anspruch mit Klage oder Beitritt zu einem Verbandsklageverfahren auf Abhilfe geltend zu machen.
+
+## § 620
+<!-- {"label":"§ 620","id":"NOR40263854","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
+
+§ 620. (1) Für die Durchführung des Verbandsklageverfahrens auf Unterlassung gemäß § 619 ist in erster Instanz ohne Rücksicht auf den Wert des Streitgegenstands das Handelsgericht Wien ausschließlich zuständig. In diesen Rechtssachen kommt dem Handelsgericht Wien auch die ausschließliche Zuständigkeit für einstweilige Verfügungen zu.
+(2) Die Änderung dieses Gerichtsstands durch Vereinbarung der Parteien ist unzulässig.
+(3) In den in Abs. 1 genannten Verfahren sind § 7 Abs. 2 erster Satz und § 8 Abs. 2 JN nicht anzuwenden.
+
+## § 621
+<!-- {"label":"§ 621","id":"NOR40263855","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
+
+§ 621. (1) Bei Vorliegen eines berechtigten Interesses hat das Gericht der obsiegenden Partei auf deren Antrag die Befugnis zuzusprechen, das Urteil, Teile dieses Urteils oder eine berichtigende Erklärung innerhalb bestimmter Frist auf Kosten des Gegners zu veröffentlichen. Die Art der Veröffentlichung ist im Urteil zu bestimmen.
+(2) Dieser Antrag ist spätestens vier Wochen nach Rechtskraft des Urteils zu stellen. Ist der Antrag erst nach Schluss der mündlichen Streitverhandlung gestellt worden, so hat hierüber das Gericht erster Instanz nach Rechtskraft des Urteils mit Beschluss zu entscheiden.
+(3) Das Gericht erster Instanz hat auf Antrag der obsiegenden Partei die Kosten der Veröffentlichung festzusetzen und deren Ersatz dem Gegner aufzutragen. Auf Antrag der obsiegenden Partei kann es der unterlegenen Partei auch die Vorauszahlung der voraussichtlich für die Veröffentlichung auflaufenden Kosten binnen einer Frist von vier Wochen auftragen. Von einem Auftrag zur Vorauszahlung der Kosten ist abzusehen, wenn die unterlegene Partei bescheinigt, dass ihre Einkommens- und Vermögensverhältnisse eine solche Leistung derzeit nicht zulassen. Der Lauf der Frist zur Urteilsveröffentlichung wird durch einen Antrag auf Erlag der voraussichtlichen Veröffentlichungskosten bis zum Tag des Einlangens der Vorauszahlung oder der Abweisung dieses Antrags gehemmt. Die obsiegende Partei hat nach erfolgter Veröffentlichung der unterlegenen Partei hierüber unter Bekanntgabe der tatsächlich aufgelaufenen Kosten einen Mehrbetrag samt Zinsen zurückzuerstatten.
+(4) Die Veröffentlichung auf Grund eines rechtskräftigen Urteils oder eines anderen vollstreckbaren Exekutionstitels ist vom Medienunternehmer ohne unnötigen Aufschub vorzunehmen.
+
+## § 622
+<!-- {"label":"§ 622","id":"NOR40263856","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
+
+§ 622. Zur Sicherung des Unterlassungsanspruchs gemäß § 5 Abs. 1 QEG können einstweilige Verfügungen erlassen werden.
+
+## § 623
+<!-- {"label":"§ 623","id":"NOR40263857","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
+
+**Zweiter Titel**
+**Verbandsklage auf Abhilfe**
+**Anwendungsbereich**
+§ 623. Die Bestimmungen dieses Titels sind anzuwenden, wenn eine Qualifizierte Einrichtung eine Verbandsklage auf Abhilfe gemäß § 5 Abs. 3 Z 1 lit b und Z 2 QEG gegen einen Unternehmer erhebt.
+
+## § 624
+<!-- {"label":"§ 624","id":"NOR40263858","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
+
+**Verbandsklage auf Abhilfe**
+§ 624. (1) Die Klage hat ein bestimmtes Begehren auf Abhilfe von zumindest 50 Verbrauchern auf Grund von im Wesentlichen gleichartigen Sachverhalten gegen denselben Unternehmer zu enthalten, das von der Qualifizierten Einrichtung geltend gemacht wird, und die Tatsachen, auf welche sich die Ansprüche in Haupt- und Nebensachen gründen, im Einzelnen kurz und vollständig anzugeben.
+(2) Die Klage kann das Begehren der Qualifizierten Einrichtung enthalten, ein Recht oder Rechtsverhältnis, von dessen Bestehen oder Nichtbestehen die Entscheidung des Rechtsstreits ganz oder zum Teil abhängt, und das alle vom geltend gemachten Anspruch betroffenen Verbraucher in derselben Weise betrifft, durch Urteil vorweg festzustellen (Zwischenfeststellungsurteil), wenn die betroffenen Verbraucher ein rechtliches Interesse daran haben, dass jenes Recht oder Rechtsverhältnis durch eine gerichtliche Entscheidung alsbald festgestellt werde. Ebenso kann der erste Schriftsatz der beklagten Partei ein derartiges Begehren enthalten.
+(3) Die Klage kann die Erklärung enthalten, dass weitere Verbraucher dem Verbandsklageverfahren auf Abhilfe gemäß Abs. 1 beitreten können, deren Ansprüche gegen den Unternehmer auf im Wesentlichen gleichartigen Sachverhalten beruhen. Die abstrakten Kriterien, die ein Anspruch aufweisen muss, um vom Verfahren betroffen zu sein, und die Voraussetzungen, unter denen diese Verbraucher beitreten können, sind von der Qualifizierten Einrichtung genau anzugeben.
+(4) Die Klage muss vom Satzungszweck der Qualifizierten Einrichtung umfasst sein. In der Klage ist auszuführen, weshalb dies der Fall ist. Die Satzung und die für die Veröffentlichung gemäß § 627 erforderlichen Informationen (§ 627 Abs. 2 Z 1 bis 4) sind der Klage anzuschließen.
+(5) In einem Verfahren über eine Verbandsklage auf Abhilfe reicht es aus, wenn in der Klage oder der Beitrittserklärung die Ansprüche soweit substantiiert sind, dass diejenigen Tatsachen und Beweisanbote enthalten sind, die der Qualifizierten Einrichtung mit zumutbarem Aufwand zugänglich sind und die die Plausibilität der Ansprüche ausreichend stützen.
+
+## § 625
+<!-- {"label":"§ 625","id":"NOR40263859","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
+
+**Prüfung der Verbandsklage auf Abhilfe**
+§ 625. Die Behandlung von Prozesseinreden gegen Einzelansprüche kann zurückgestellt werden, solange durch die begehrte Entscheidung die nötige Anzahl an Verbrauchern nicht berührt ist und wenn die Entscheidung über die Durchführung eines Verbandsklageverfahrens schon vorher spruchreif ist.
+
+## § 626
+<!-- {"label":"§ 626","id":"NOR40263860","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
+
+**Entscheidung über die Durchführung eines Verbandsklageverfahrens auf Abhilfe**
+§ 626. (1) Das Fehlen einer allgemeinen oder besonderen Voraussetzung für das Verbandsklageverfahren hat das Gericht von Amts wegen oder auf Einrede durch Zurückweisung der Klage wahrzunehmen. Andernfalls hat es die Durchführung des Verfahrens mit Beschluss anzuordnen. Über die Ansprüche auf Abhilfe einzelner Verbraucher ist erst nach Rechtskraft der Entscheidung über allfällige Zwischenfeststellungsanträge zu entscheiden.
+(2) Wird die Durchführung des Verfahrens angeordnet, so ist in dem Beschluss auch auszusprechen, welche Streitpunkte zunächst gemeinsam verhandelt und vorweg entschieden werden sollen.
+
+## § 627
+<!-- {"label":"§ 627","id":"NOR40263861","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
+
+**Veröffentlichung der Entscheidung**
+§ 627. (1) Das Gericht hat die Entscheidung über die Durchführung eines Verbandsklageverfahrens nach ihrer Rechtskraft in der Ediktsdatei zu veröffentlichen.
+(2) Zusätzlich zu der Entscheidung ist
+- 1. die Information, dass eine Verbandsklage auf Abhilfe eingebracht wurde, der sich ein Verbraucher durch Beitritt anschließen kann,
+- 2. eine Darstellung der Voraussetzungen, der Frist und der Wirkungen einer Anmeldung eines Anspruchs,
+- 3. die von der klagenden Partei anzugebende Adresse für die Anmeldung von Ansprüchen,
+- 4. das Beitrittsformular oder ein Link zum Beitrittsformular,
+- 5. eine Belehrung über die Voraussetzungen, den Ablauf und die Wirkungen eines Verfahrens sowie
+- 6. auf Antrag der beklagten Partei ihr Vorbringen
+zu veröffentlichen.
+(3) Die Veröffentlichungen sind von Amts wegen zu löschen, wenn seit ihrer Aufnahme in die Ediktsdatei vier Monate vergangen sind.
+
+## § 628
+<!-- {"label":"§ 628","id":"NOR40263862","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
+
+**Beitritt**
+§ 628. (1) Einer Verbandsklage auf Abhilfe kann jeder Verbraucher im Wege der Qualifizierten Einrichtung beitreten, dessen Anspruch auf einem im Wesentlichen gleichartigen Sachverhalt beruht und für den dieselben Tatfragen entscheidungserheblich sind. Der Beitritt kann von der Qualifizierten Einrichtung ohne Angabe von Gründen abgelehnt werden.
+(2) Der Beitritt hat durch einen Schriftsatz der Qualifizierten Einrichtung zu erfolgen, die dem Gericht und der beklagten Partei gegenüber den Beitritt des Verbrauchers anzeigt. Der Beitritt hat die Tatsachen, auf die sich der Anspruch gründet, kurz und vollständig anzugeben und ein Begehren zu enthalten, sowie die Erklärung, dass der Anspruch weder im Inland noch im Ausland geltend gemacht wurde oder wird.
+(3) Ein Beitritt kann bis drei Monate nach Veröffentlichung der Entscheidung über die Durchführung eines Verbandsklageverfahrens gemäß § 627 Abs. 1 ZPO erfolgen.
+(4) Der Beitritt hat die Wirkung, dass der Anspruch, mit dem ein Verbraucher der Verbandsklage beigetreten ist, als streitanhängig gilt und sich die Wirkungen der Entscheidung des Gerichts auch auf den vom Verbraucher geltend gemachten Anspruch auf Abhilfe erstrecken. Ein Beitritt ist zurückzuweisen, wenn der im Beitritt geltend gemachte Anspruch bereits in einem Einzelverfahren oder in einem anderen Verbandsklageverfahren geltend gemacht wird.
+(5) Eine Zurücknahme des Beitritts ist unzulässig.
+
+## § 629
+<!-- {"label":"§ 629","id":"NOR40263863","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
+
+**Besondere Bestimmungen zur Prozessfähigkeit der Qualifizierten Einrichtung**
+§ 629. (1) Ergeben sich in einem Verbandsklageverfahren auf Abhilfe Bedenken, ob eine Qualifizierte Einrichtung die für sie vorgeschriebenen Kriterien einhält, so hat das Gericht diese Bedenken an die zuständige Aufsicht weiterzuleiten.
+(2) Leitet das Gericht Bedenken an die zuständige Aufsicht weiter oder erhält es Kenntnis davon, dass die zuständige Aufsicht ein Verfahren gegen die klagende Qualifizierte Einrichtung eingeleitet hat, das auf die Aberkennung der Eigenschaft als Qualifizierte Einrichtung abzielt, weil Bedenken bestehen, so hat es bis zur rechtskräftigen Erledigung eines über diese Bedenken eingeleiteten Verfahrens auch eine begonnene Verhandlung fortzusetzen, darf jedoch die Endentscheidung vor rechtskräftiger Erledigung der Aufsicht über die Bedenken nicht fällen.
+(3) Wird der klagenden Qualifizierten Einrichtung die Anerkennung als Qualifizierte Einrichtung rechtskräftig aberkannt oder die Qualifizierte Einrichtung rechtskräftig aufgelöst, so hat das Gericht das Verfahren zu beenden und die Klage zurückzuweisen. Das Gericht hat über die Verfahrenskosten in sinngemäßer Anwendung des § 51 zu entscheiden.
+(4) Mit Beendigung des Verfahrens gemäß Abs. 3 endet die Streitanhängigkeit der Ansprüche der dem Verfahren beigetretenen Verbraucher und die Hemmung der Verjährung dieser Ansprüche.
+
+## § 630
+<!-- {"label":"§ 630","id":"NOR40263869","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
+
+**Besondere Bestimmungen über Zuständigkeit und Gerichtsbesetzung**
+§ 630. (1) Für die Durchführung des Verbandsklageverfahrens auf Abhilfe ist in erster Instanz ohne Rücksicht auf den Wert des Streitgegenstands ausschließlich das Handelsgericht Wien zuständig. In diesen Rechtssachen kommt dem Handelsgericht Wien auch die ausschließliche Zuständigkeit für einstweilige Verfügungen zu.
+(2) Die Änderung dieses Gerichtsstands durch Vereinbarung der Parteien ist unzulässig.
+(3) Im Verbandsklageverfahren auf Abhilfe sind § 7 Abs. 2 erster Satz und § 8 Abs. 2 JN nicht anzuwenden.
+
+## § 631
+<!-- {"label":"§ 631","id":"NOR40263870","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
+
+**Besondere Bestimmungen über den Vergleich**
+§ 631. (1) Ein Vergleich zwischen der Qualifizierten Einrichtung und der beklagten Partei muss zu seiner Wirksamkeit vom Gericht bestätigt werden.
+(2) Das Gericht darf einen Vergleich nur dann bestätigen, wenn der Vergleich nicht im Widerspruch zu zwingenden Bestimmungen des nationalen Rechts steht und keine Bestimmungen enthält, die nicht vollstreckbar sind.
+(3) Ein gerichtlich bestätigter Vergleich bindet auch die beigetretenen Verbraucher.
+(4) Die durch einen Vergleich erwirkte Abhilfe erfolgt unbeschadet etwaiger weiterer den Verbrauchern gemäß dem Unionsrecht oder dem nationalen Recht zustehender Abhilfe, die nicht Gegenstand dieses Vergleichs war.
+
+## § 632
+<!-- {"label":"§ 632","id":"NOR40263871","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
+
+**Besondere Bestimmungen über den Kostenersatz**
+§ 632. Hat ein Verbraucher, der dem Verfahren beigetreten ist, durch Vorsatz Verfahrenskosten verursacht, so kann das Gericht auf Antrag einer Partei aussprechen, dass der Verbraucher für diese Verfahrenskosten solidarisch mit jener Partei haftet, die zu ihrem Ersatz verurteilt wird. Dieser Antrag ist spätestens mit der Vorlage des Kostenverzeichnisses zu stellen, das die betreffenden Kosten enthält.
+
+## § 633
+<!-- {"label":"§ 633","id":"NOR40263872","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
+
+**Besonderheiten der Entscheidung**
+§ 633. Wenn das Gericht in einem Urteil oder in einem Beschluss der beklagten Partei die Verpflichtung zu einer Leistung auferlegt, so hat es zugleich auszusprechen, dass schuldbefreiend nur an die Qualifizierte Einrichtung geleistet werden kann, wenn und soweit diese das bis zum Schluss der mündlichen Verhandlung erster Instanz beantragt hat.
+
+## § 634
+<!-- {"label":"§ 634","id":"NOR40263873","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
+
+**Veröffentlichungen**
+§ 634. (1) Das Gericht hat die Entscheidungen über
+- 1. die Durchführung eines Verbandsklageverfahrens auf Abhilfe (§ 626),
+- 2. den Zwischenfeststellungsantrag,
+- 3. die einzelnen geltend gemachten Ansprüche sowie
+- 4. die Bestätigung eines Vergleichs (§ 631)
+in der Ediktsdatei zu veröffentlichen.
+(2) Das Gericht kann über Abs. 1 hinaus auch weitere Entscheidungen oder Informationen im Verbandsklageverfahren auf Abhilfe in der Ediktsdatei veröffentlichen, wenn der Zweck des Verfahrens dies erfordert.
+
+## § 635
+<!-- {"label":"§ 635","id":"NOR40263874","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
+
+**Verjährung**
+§ 635. Der Beitritt eines Verbrauchers zu einer Verbandsklage auf Abhilfe hemmt die Verjährung des im Beitritt geltend gemachten Anspruchs. Der Beitritt hemmt den Ablauf von Verjährungsfristen rückwirkend mit dem Zeitpunkt der Einbringung der Verbandsklage auf Abhilfe bei Gericht. Nach Zurückweisung einer Verbandsklage auf Abhilfe verbleibt einem Verbraucher, der mit einem Anspruch bereits beigetreten war, jedenfalls noch eine Frist von drei Monaten ab Rechtskraft der Zurückweisungsentscheidung, um den Anspruch in einem Einzelverfahren oder durch Beitritt zu einer Verbandsklage geltend machen.
+
+## § 636
+<!-- {"label":"§ 636","id":"NOR40263852","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
 
 **Siebenter Teil**
-**Inkrafttreten, Schluss- und Übergangsbestimmungen**
-§ 619. (1) Die §§ 502, 549 und die Änderungen der Abschnittsbezeichnungen in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2020, treten mit 1. Jänner 2021 in Kraft. Die §§ 502 und 549 sind auf Klagen anzuwenden, die nach dem 31. Dezember 2020 eingebracht werden. § 502 Abs. 5 Z 5 in der Fassung des Bundesgesetzes 148/2020 tritt mit Ablauf des 31. Dezember 2030 außer Kraft und ist auf Verfahren, in denen die Klage nach dem 31. Dezember 2030 eingebracht wird, nicht mehr anzuwenden.
+**Schlussbestimmungen**
+**In- und Außerkrafttreten; Übergangsbestimmungen**
+§ 636. (1) Die §§ 502, 549 und die Änderungen der Abschnittsbezeichnungen in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2020, treten mit 1. Jänner 2021 in Kraft. Die §§ 502 und 549 sind auf Klagen anzuwenden, die nach dem 31. Dezember 2020 eingebracht werden. § 502 Abs. 5 Z 5 in der Fassung des Bundesgesetzes 148/2020 tritt mit Ablauf des 31. Dezember 2030 außer Kraft und ist auf Verfahren, in denen die Klage nach dem 31. Dezember 2030 eingebracht wird, nicht mehr anzuwenden.
 (2) Für das Inkrafttreten der Zivilverfahrens-Novelle 2022 (ZVN 2022), BGBl. I Nr. 61/2022, gilt Folgendes:
 - 1. Die §§ 64, 68, 70, 71, 73b, 75, 82, 84, 85, 180, 183, 207 bis 213, 219, 227, 236, 251, 286, 297, 299, 306, 316, 354, 357, 396, 414, 417, 418, 419, 426, 433a, 437, 460, 499, 502, 540 und 544 samt Überschriften in der Fassung der ZVN 2022 treten mit 1. Mai 2022 in Kraft. Die §§ 80 und 214 bis 217 und 219 Abs. 3 treten mit 30. April 2022 außer Kraft. § 502 Abs. 5 Z 6 in der Fassung der ZVN 2022 tritt mit Ablauf des 30. April 2032 außer Kraft.
 - 2. Die §§ 1 bis 7 der Kaiserlichen Verordnung vom 14. März 1915 über die Abfassung und Unterfertigung von gerichtlichen Entscheidungen in Zivil- und Strafsachen und von Protokollen bei dauernder Verhinderung des Richters oder des Schriftführers; RGBl. Nr. 372/1915, werden mit Ablauf des 30. April 2022 aufgehoben. Sie sind auf Urteile und Beschlüsse, die vor dem 1. Mai 2022 verkündet werden, weiter anzuwenden.
@@ -4688,6 +4833,13 @@ Gegen diese Entscheidung ist ein Rechtsmittel nicht zulässig.
 - 12. Die §§ 414, 417, 418 und 426 in der Fassung der ZVN 2022 sind auf Urteile anzuwenden, die nach dem 30. April 2022 gefällt werden.
 - 13. § 502 Abs. 5 Z 6 in der Fassung der ZVN 2022 ist auf Verfahren anzuwenden, in denen die Klage nach dem 30. April 2022 und vor dem 1. Mai 2032 eingebracht wird.
 (3) § 132a, § 134 Z 1 und § 460 Z 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2023 treten mit 14. Juli 2023 in Kraft.
+(4) Der Fünfte Abschnitt des Sechsten Theils, die Überschrift des Siebenden Teils, Bezeichnung und Überschrift des § 636 sowie § 637 samt Überschrift in der Fassung der Verbandsklagen-Richtlinie- Umsetzungs-Novelle, BGBl. I Nr. 85/2024, treten mit dem auf die Kundmachung folgenden Tag in Kraft. Der Fünfte Abschnitt des Sechsten Theils ist auf Verfahren anzuwenden, in denen die Klage nach dem Tag der Kundmachung eingebracht wird. Mit dieser Novelle wird die Richtlinie 2020/1828/EU des Europäischen Parlaments und des Rates über Verbandsklagen zum Schutz der Kollektivinteressen der Verbraucher und zur Aufhebung der Richtlinie 2009/22/EG, ABl. Nr. L 409 vom 4. Dezember 2022 S. 1, umgesetzt
+
+## § 637
+<!-- {"label":"§ 637","id":"NOR40263876","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
+
+**Umsetzungshinweise**
+§ 637. Mit der Verbandsklagen-Richtlinie-Umsetzungs-Novelle, BGBl. I Nr. 85/2024, wird die Richtlinie 2020/1828/EU des Europäischen Parlaments und des Rates über Verbandsklagen zum Schutz der Kollektivinteressen der Verbraucher und zur Aufhebung der Richtlinie 2009/22/EG, ABl. Nr. L 409 vom 4. Dezember 2022 S. 1 umgesetzt.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40152970","since":"2013-07-12"} -->
