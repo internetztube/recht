@@ -60,7 +60,7 @@ language_status: "official"
 (Anm.: Abs. 5 aufgehoben durch BGBl. II Nr. 135/2000)
 
 ## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR40255719","since":"2023-09-16","amended_by":"BGBl. II Nr. 269/2023"} -->
+<!-- {"label":"Art. 1 § 5","id":"NOR40263890","since":"2024-07-18","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 § 5. (1) Artikel I § 4 Abs. 1 lit. f sowie die Änderungen der Anlagen A, B und C 1 dieser Verordnung durch die Verordnung BGBl. Nr. 528/1992 treten mit 1. September 1992 in Kraft.
 (2) Artikel I § 3, Artikel I § 4 sowie die Änderungen der Anlagen dieser Verordnung durch die Verordnung BGBl. Nr. 546/1993 treten mit 1. September 1993 in Kraft.
@@ -114,6 +114,7 @@ language_status: "official"
 (30) Die nachstehenden Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 269/2023 treten wie folgt in bzw. außer Kraft:
 - 1. § 6 sowie Anlage A Sechster Teil lit. a und Achter Teil treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden ab dem Schuljahr 2023/24 Anwendung;
 - 2. § 6 tritt mit Ablauf des 31. August 2026 außer Kraft.
+(31) Anlage A Vierter, Fünfter, Sechster und Neunter Teil in der Fassung der Verordnung BGBl. II Nr. 204/2024 tritt hinsichtlich der 1. Schulstufe mit 1. September 2024 und hinsichtlich der weiteren Schulstufen jeweils mit 1. September der Folgejahre schulstufenweise aufsteigend in Kraft und kann von diesen Zeitpunkten abweichend an der Praxisvolksschule der Pädagogischen Hochschule in Salzburg ab 1. September 2024 angewendet werden.
 
 ## Art. 1 § 6
 <!-- {"label":"Art. 1 § 6","id":"NOR40255721","since":"2023-09-16","amended_by":"BGBl. II Nr. 269/2023"} -->
