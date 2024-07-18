@@ -13,7 +13,7 @@ language_status: "official"
 # Externistenprüfungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40253235","since":"2023-06-03","amended_by":"BGBl. II Nr. 166/2023"} -->
+<!-- {"label":"§ 1","id":"NOR40263934","since":"2024-07-18","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung gilt für
@@ -31,7 +31,7 @@ im Bereich der vom Regelungsbereich des Schulunterrichtsgesetzes erfassten Schul
 - 5. über Pflichtpraktika, die während des Unterrichtsjahres durchgeführt werden;
 - 6. über praktischen Unterricht (Werkstätte, Bauhof, Laboratorien u. ä.);
 - 7. über Kindergarten-, Hort- und Heimpraxis sowie Praxis in Bildungsanstalten für Elementarpädagogik und Praxis der Sozialpädagogik in Bildungsanstalten für Sozialpädagogik;
-- 8. über Werkerziehung (Technisches Werken, Textiles Werken); sofern der Nachweis über den erfolgreichen Abschluß der achten Schulstufe erbracht werden soll, ist die Ablegung einer Externistenprüfung über Werkerziehung (Technisches Werken, Textiles Werken) jedoch zulässig.
+- 8. über Technik und Design; sofern der Nachweis über den erfolgreichen Abschluß der achten Schulstufe erbracht werden soll, ist die Ablegung einer Externistenprüfung über Technik und Design jedoch zulässig.
 (3) Die Bestimmungen über die Ablegung von Externistenprüfungen gelten auch für die auf Grund des § 11 Abs. 4, des § 13 Abs. 3 und des § 23 Abs. 2 des Schulpflichtgesetzes 1985, BGBl. Nr. 76, abzulegenden Prüfungen zum Nachweis des zureichenden Erfolges des Besuches von Privatschulen ohne Öffentlichkeitsrecht oder häuslichen Unterrichtes sowie des Besuches von im Ausland gelegenen Schulen.
 (Anm.: Abs. 4 und 5 aufgehoben durch BGBl. II Nr. 230/2016)
 (5a) Die Studienberechtigungsprüfung ist durch Externistenprüfungen gemäß Abs. 1 Z 1 über folgende Prüfungsgebiete abzulegen:
@@ -368,7 +368,7 @@ Zusatzprüfung(en): ................. Beurteilung: ...........”
 § 25. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40253242","since":"2023-06-03","amended_by":"BGBl. II Nr. 166/2023"} -->
+<!-- {"label":"§ 26","id":"NOR40263935","since":"2024-07-18","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 § 26. (1) § 1 Abs. 2 Z 8, § 2 Abs. 1 Z 5, § 3 Abs. 1 bis 10, § 6 Abs. 3 lit. b und c, § 9 Abs. 2, 3 und 4, § 20 Abs. 1 Z 3 und Abs. 14 sowie § 24 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 643/1992 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (2) § 1 Abs. 2 und 5a, § 2 Abs. 1a und 2, § 2a, § 3 Abs. 6, 7, 9 und 9a, § 4 Abs. 1a, § 6 Abs. 1, 3, 4 und 6, § 7 Abs. 1, § 8 Abs. 1, § 9 Abs. 3, § 12 Abs. 1, § 16 Abs. 2, 5 und 6, § 20 Abs. 1, 3, 5, 9, 12, 18 und 19, § 23a sowie die Anlagen 1, 3, 4, 8, 11 und 12 dieser Verordnung jeweils in der Fassung der Verordnung BGBl. Nr. 671/1993 treten mit 1. September 1993 in Kraft.
@@ -392,6 +392,7 @@ Zusatzprüfung(en): ................. Beurteilung: ...........”
 - 1. § 1 Abs. 1 Z 2a, § 16 Abs. 1a und 2 sowie § 17 Abs. 1 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt;
 - 2. § 2 Abs. 1 Z 4 lit. a, Abs. 3 und 4, § 7 Abs. 2 sowie § 9 Abs. 3 Z 1 mit 1. September 2023;
 - 3. § 5 Abs. 2a mit 1. Jänner 2024.
+(10) § 1 Abs. 2 Z 8 in der Fassung der Verordnung BGBl. II Nr. 204/2024 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12120578","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
