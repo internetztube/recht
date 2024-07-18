@@ -54,6 +54,13 @@ language_status: "official"
 § 7. (1) Findet der Beklagte die Bewertung des Streitgegenstandes nach den §§ 56 oder 59 der Jurisdiktionsnorm durch den Kläger zu hoch oder zu niedrig, so kann er spätestens bei der ersten zur mündlichen Streitverhandlung bestimmten Tagsatzung die Bewertung bemängeln. Wird der Wert des Verfahrensgegenstandes im außerstreitigen Verfahren von den Parteien unterschiedlich bezeichnet, so ist dies einer Bemängelung der Bewertung gleichzuhalten.
 (2) Mangels einer Einigung der Parteien hat das Gericht möglichst ohne weitere Erhebungen und ohne die Erledigung wesentlich zu verzögern oder Kosten zu verursachen, den Streitgegenstand für die Anwendung dieses Bundesgesetzes im Rahmen der von den Parteien behaupteten Beträge zu bewerten. Gleiches gilt im außerstreitigen Verfahren für die Bewertung des Verfahrensgegenstandes. Dieser Beschluss kann durch ein Rechtsmittel nicht angefochten werden.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40263880","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
+
+§ 7a. (1) In Verbandsklageverfahren auf Abhilfe gemäß §§ 623 ff. ZPO hat die Qualifizierte Einrichtung einen Zwischenfeststellungsantrag gemäß § 624 Abs. 2 ZPO bereits in der Verbandsklage auf Abhilfe betraglich zu bewerten. Die Qualifizierte Einrichtung ist bei dieser Bewertung an keine gesetzlichen Bewertungsregeln gebunden. Bemängelt der Beklagte eine solche Bewertung nicht spätestens bei der ersten zur mündlichen Streitverhandlung bestimmten Tagsatzung, so hat das Gericht diesen Betrag als Bemessungsgrundlage (§ 3) für das gesamte Verbandsklageverfahren auf Abhilfe bis zur Entscheidung über den Zwischenfeststellungsantrag zugrunde zu legen. Unterlässt die Qualifizierte Einrichtung eine Bewertung oder erfolgt eine rechtzeitige Bemängelung der Bewertung durch den Beklagten, so ist bei der Ermittlung der Bemessungsgrundlage des Zwischenfeststellungsantrags im Verbandsklageverfahren auf Abhilfe gemäß den §§ 4 und 12 vorzugehen; § 7 Abs. 2 ist anzuwenden.
+(2) Die Verbandsklage auf Abhilfe (§ 624 ZPO) und alle Schriftsätze oder Tagsatzungen, die sich nur oder auch auf einen Zwischenfeststellungsantrag der Qualifizierten Einrichtung gemäß § 624 Abs. 2 ZPO beziehen, sind auf der Basis der Bemessungsgrundlage gemäß Abs. 1 zu entlohnen.
+(3) Abweichend von Abs. 1 und 2 sind die Beitrittserklärungen gemäß § 628 ZPO sowie alle anderen Schriftsätze und Tagsatzungen, die sich nur auf Individualansprüche beziehen, gemäß der sich für den jeweiligen Schriftsatz oder für die jeweilige Tagsatzung ergebenden Bemessungsgrundlage zu entlohnen.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40047108","since":"2005-01-01","amended_by":"BGBl. I Nr. 113/2003"} -->
 
@@ -156,13 +163,14 @@ eingeschränkt wird.
 - c) in Rechtssachen vor dem Bezirksgericht 1 000 Euro.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40016654","since":"1969-07-01"} -->
+<!-- {"label":"§ 15","id":"NOR40263877","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
 
 **Erhöhung der Entlohnung bei mehreren Personen**
-§ 15. Dem Rechtsanwalt gebührt eine Erhöhung seiner Entlohnung, wenn er in einer Rechtssache (§ 1) mehrere Personen vertritt oder mehreren Personen gegenübersteht. Die Erhöhung beträgt:
+§ 15. (1) Dem Rechtsanwalt gebührt eine Erhöhung seiner Entlohnung, wenn er in einer Rechtssache (§ 1) mehrere Personen vertritt oder mehreren Personen gegenübersteht. Die Erhöhung beträgt:
 - a) wenn nur auf einer Seite zwei vom Rechtsanwalt vertretene oder ihm gegenüberstehende Personen vorhanden sind 10 v. H.,
 - b) für jede weitere von ihm vertretene und für jede weitere ihm gegenüberstehende Person je 5 v. H.,
 jedoch nie mehr als insgesamt 50 v. H. der Verdienstsumme einschließlich des Einheitssatzes; Reisekosten, Entschädigung für Zeitversäumnis und sonstige Auslagen zählen hiebei nicht zur Verdienstsumme.
+(2) Abs. 1 gilt nicht in Verbandsklageverfahren auf Abhilfe gemäß den §§ 623 ff. ZPO bis zur Entscheidung über einen Zwischenfeststellungsantrag der Qualifizierten Einrichtung gemäß § 624 Abs. 2 ZPO.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40114649","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
@@ -266,7 +274,7 @@ ab 1.5.2023: 9,50 Euro)
 (6) § 10 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 tritt mit 1. März 2014 in Kraft und ist auf Anträge anzuwenden, die nach dem 28. Februar 2014 bei Gericht eingebracht werden.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40258439","since":"2023-12-31","amended_by":"BGBl. I Nr. 179/2023"} -->
+<!-- {"label":"§ 26a","id":"NOR40263878","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
 
 **Inkrafttreten und Übergangsbestimmungen ab 1. Jänner 2017**
 § 26a. (1) §§ 10 und 23 Abs. 5 sowie die Tarifposten 1 und 3 C in der Fassung des Berufsrechts-Änderungsgesetzes 2016, BGBl. I Nr. 10/2017, treten mit 1. Jänner 2017 in Kraft. Die Tarifposten 1 und 3 C in der Fassung des Berufsrechts-Änderungsgesetzes 2016 sind auf Leistungen anzuwenden, die nach dem 31. Dezember 2016 erbracht werden.
@@ -275,6 +283,7 @@ ab 1.5.2023: 9,50 Euro)
 (4) § 24 Abs. 1 und Tarifpost 1 Abschnitt III in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, treten mit 1. Juli 2021 in Kraft.
 (5) § 3, Tarifpost 1 Abschnitt IV, Tarifpost 2 Abschnitt I Z 4 und Abschnitt II Z 4 sowie Tarifpost 3 A Abschnitt I Z 4 lit. a in der Fassung des Restrukturierungs- und Insolvenz-Richtlinie-Umsetzungsgesetzes, BGBl. I Nr. 147/2021, treten mit 17. Juli 2021 in Kraft.
 (6) § 10 Z 5 in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2023, BGBl. I Nr. 179/2023, tritt mit 1. Jänner 2024 in Kraft und ist auf Anträge anzuwenden, die nach dem 31. Dezember 2023 bei Gericht eingebracht werden.
+(7) § 7a und § 15 sowie Tarifpost 1, Tarifpost 2 Abschnitt I Z 1 lit. a und Abschnitt III, Tarifpost 3 A Abschnitt IV, Tarifpost 3 B Abschnitt III und Tarifpost 3 C Abschnitt IV in der Fassung der Verbandsklagen-Richtlinie-Umsetzungs-Novelle, BGBl. I Nr. 85/2024, treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40016667","since":"1969-07-01"} -->
@@ -364,7 +373,7 @@ Durch dieses Bundesgesetz werden
 (Anm.: Z 27 bis 30 betrifft andere Rechtsvorschriften)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40237059","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
+<!-- {"label":"Anl. 1","id":"NOR40263879","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
 
 **Tarif**
 **Tarifpost 1**
@@ -426,7 +435,7 @@ um 2,70 Euro (Anm. 1) mehr,
 über 363 360 Euro
 überdies vom Mehrbetrag
 über 363 360 Euro 0,05 vT,
-jedoch nie mehr als 208,20 Euro. (Anm. 13)
+jedoch nie mehr als 208,20 Euro (Anm. 13) bzw. nie mehr als 225,20 Euro in Verbandsklageverfahren auf Abhilfe gemäß §§ 623 ff. ZPO.
 Anmerkung zu Tarifpost 1:
 In Exekutionsverfahren auf bewegliche körperliche Sachen und auf Geldforderungen werden mit der Entlohnung des Exekutionsantrags bzw. des Antrags des betreibenden Gläubigers nach Tarifpost 3A Abschnitt I Z 2 auch alle innerhalb von zehn Monaten nach Bewilligung der Exekution eingebrachten, unter Tarifpost 1 fallenden Schriftsätze des betreibenden Gläubigers abgegolten.
 (___________
@@ -459,7 +468,7 @@ ab 1.5.2023: 312,20 Euro)
 **Tarifpost 2**
 I. Für folgende Schriftsätze:
 - 1. im Zivilprozeß:
-(Anm.: lit. a aufgehoben durch BGBl. Nr. 135/1983)
+  - a) Beitrittserklärungen gemäß § 628 ZPO sowie die Äußerungen dazu;
   - b) Saldoklagen, Darlehensklagen, Klagen auf Zahlung des Kaufpreises beweglicher Sachen oder des Entgeltes für Arbeiten und Dienste, Klagen auf Zahlung von Versicherungsprämien oder Beiträge zu Körperschaften, Klagen auf Bezahlung des Bestandzinses, Klagen und Anträge nach § 549 ZPO, Wechselmandatsklagen und scheckrechtliche Rückgriffsklagen, sofern eine kurze Darstellung des Sachverhaltes möglich ist;
   - c) Beantwortungen von Klagen, Widersprüche gegen Versäumungsurteile, Einsprüche gegen Zahlungsbefehle und Einwendungen gegen Zahlungsaufträge sowie gegen Unterlassungsaufträge nach § 549 ZPO, soweit diese Schriftsätze nicht unter Tarifpost 1 fallen und sich auf die bloße Bestreitung der Angaben in der Klage und auf den Antrag auf Abweisung der Klage oder auf Aufhebung des Zahlungs- oder Unterlassungsauftrages beschränken; ferner Beantwortungen von Klagen, Widersprüche gegen Versäumungsurteile, Einsprüche gegen Zahlungsbefehle und Einwendungen gegen Zahlungsaufträge sowie gegen Unterlassungsaufträge nach § 549 ZPO, sofern sie sich auf Klagen nach lit. b beziehen, nicht unter Tarifpost 1 fallen und eine kurze Darstellung der Tatsachen und Umstände, auf welche sich die Einwendungen, Anträge und Einreden der beklagten Partei gründen, möglich ist.
   - d) Aufkündigungen und Anträge nach § 567 der Zivilprozeßordnung sowie Einwendungen dagegen, wenn sich diese Schriftsätze auf die Anführung oder Bestreitung der Kündigungsgründe beschränken und keine Sachverhaltsdarstellung enthalten;
@@ -520,6 +529,7 @@ Anmerkungen zu Tarifpost 2:
 (Anm.: Z 1 aufgehoben durch BGBl. Nr. 519/1995)
 - 2. Für die Zeit des Zuwartens zu einer in Tarifpost 2 genannten Tagsatzung nach einer halben Stunde Wartezeit bis zur Vornahme der Amtshandlung gebührt für jede weitere, wenn auch nur begonnene halbe Stunde ein Viertel der Entlohnung nach Tarifpost 2, jedoch nie mehr als 6 Euro (Anm. 15) für die halbe Stunde.
 - 3. Ist der Rechtsanwalt zu einer in Tarifpost 2 genannten Tagsatzung erschienen, von deren Abberaumung er nicht rechtzeitig verständigt oder die mangels Zustellausweises nicht abgehalten worden ist, so gebührt die Hälfte der Entlohnung nach Tarifpost 2, jedoch nie mehr als 11,90 Euro (Anm. 1).
+III. In Verbandsklageverfahren auf Abhilfe gemäß §§ 623 ff. ZPO gebührt für die im Abschnitt I Z 1 genannten Schriftsätze und für die erste Stunde der in Abschnitt II Z 1 genannten Tagsatzungen die in Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 1 068,70 Euro; für jede weitere, wenn auch nur begonnene Stunde einer Tagsatzung gebührt die Hälfte dieser Entlohnung, jedoch nie mehr als 534,40 Euro.
 (___________
 Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 14,90 Euro
 gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 17,90 Euro
@@ -604,6 +614,7 @@ für alle Tagsatzungen, soweit sie nicht unter Tarifpost 2 fallen;
   - b) Tagsatzungen, an denen mehrere nicht durch denselben Rechtsanwalt vertretene Parteien oder Beteiligte teilnehmen oder bei denen über widerstreitende Anträge verhandelt wird:
 für die erste Stunde jeder Tagsatzung die im Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 13 860,20 Euro (Anm. 13), für jede weitere, wenn auch nur begonnene Stunde einer Tagsatzung die Hälfte dieser Entlohnung, jedoch nie mehr als 6 930,20 Euro (Anm. 14).
 III. Für die Teilnahme an der Befundaufnahme durch Sachverständige gebührt in allen Verfahren die im Abschnitt II festgesetzte Entlohnung, sofern die Beiziehung der Parteienvertreter über ausdrücklichen Auftrag des Gerichts erfolgt.
+IV. In Verbandsklageverfahren auf Abhilfe gemäß §§ 623 ff. ZPO gebührt für die im Abschnitt I Z 1 und 5 genannten Schriftsätze und für die erste Stunde der in Abschnitt II Z 1 genannten Tagsatzungen die in Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 2 123,70 Euro; für jede weitere, wenn auch nur begonnene Stunde einer Tagsatzung gebührt die Hälfte dieser Entlohnung, jedoch nie mehr als 1 061,90 Euro.
 (___________
 Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 29,20 Euro
 gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 35,10 Euro
@@ -663,6 +674,7 @@ Ia. für Schriftsätze nach § 473a ZPO die Hälfte der in Abschnitt I festgeset
 II. für mündliche Verhandlungen über eine Berufung oder einen Rekurs:
 für die erste Stunde einer jeden Verhandlung die in Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 17 325,30 Euro, (Anm. 13)
 für jede weitere, wenn auch nur begonnene Stunde einer Verhandlung die Hälfte dieser Entlohnung, jedoch nie mehr als 8 662,70 Euro (Anm. 14).
+III. In Verbandsklageverfahren auf Abhilfe gemäß §§ 623 ff. ZPO gebührt für die in den Abschnitten I und Ia genannten Schriftsätze und für die erste Stunde der in Abschnitt II genannten Verhandlungen die im Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 2 651,50 Euro; für jede weitere, wenn auch nur begonnene Stunde einer Verhandlung gebührt die Hälfte dieser Entlohnung, jedoch nie mehr als 1 325,80 Euro.
 (___________
 Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 36,40 Euro
 gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 43,70 Euro
@@ -729,6 +741,7 @@ Anmerkungen zu Tarifpost 3:
 - 3. Ist der Rechtsanwalt zu einer in Tarifpost 3 genannten Tagsatzung erschienen, von deren Abberaumung er nicht rechtzeitig verständigt oder die mangels Zustellausweises nicht abgehalten worden ist, so gebührt die Hälfte der Entlohnung nach Tarifpost 2, jedoch nie mehr als 23,30 Euro. (Anm. 16)
 - 4. Bei Verbindung des Antrages auf Erlassung einstweiliger Verfügungen mit der Klage, mit einem verfahrenseinleitenden Antrag oder mit einem Exekutionsantrag gebührt bei Anträgen auf Bewilligung des abgesonderten Wohnortes in Ehesachen eine Erhöhung um 10 v. H., bei anderen Anträgen um 25 v. H. der auf den Schriftsatz entfallenden Entlohnung.
 - 5. Bei Verbindung der Anregung auf Einholung einer Vorabentscheidung durch den Gerichtshof der Europäischen Gemeinschaften mit einem Rechtsmittelschriftsatz gebührt, wenn die Anregung eingehend rechtlich begründet ist, eine Erhöhung um 50 vH der auf den Schriftsatz entfallenden Entlohnung.
+IV. In Verbandsklageverfahren auf Abhilfe gemäß §§ 623 ff. ZPO gebührt für die im Abschnitt I genannten Schriftsätze und für die erste Stunde der in Abschnitt II genannten Verhandlungen die im Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 3 182,60 Euro; für jede weitere, wenn auch nur begonnene Stunde einer Verhandlung gebührt die Hälfte dieser Entlohnung, jedoch nie mehr als 1 591,30 Euro.
 (___________
 Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 43,70 Euro
 gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 52,50 Euro
