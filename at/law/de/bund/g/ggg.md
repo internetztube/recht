@@ -185,7 +185,7 @@ bei prätorischen Vergleichen (§ 433 ZPO), Mediationsvergleichen, Vergleichen n
 § 14. Bemessungsgrundlage ist, soweit nicht im folgenden etwas anderes bestimmt wird, der Wert des Streitgegenstandes nach den Bestimmungen der §§ 54 bis 60 JN.
 
 ## Art. 1 § 15
-<!-- {"label":"Art. 1 § 15","id":"NOR40087523","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"Art. 1 § 15","id":"NOR40263864","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
 
 **Besondere Bestimmungen**
 § 15. (1) Als Wert einer unbeweglichen Sache ist das Dreifache des Einheitswerts anzusehen. Wird vom Zahlungspflichtigen nachgewiesen, dass der Verkehrswert der Sache geringer ist als das Dreifache des Einheitswerts, so ist der Verkehrswert maßgebend; Gleiches gilt, wenn für die Sache kein Einheitswert festgestellt ist.
@@ -194,7 +194,14 @@ bei prätorischen Vergleichen (§ 433 ZPO), Mediationsvergleichen, Vergleichen n
 (3a) Ist ein Geldbetrag in anderer Weise als in einem Leistungsbegehren, etwa durch ein Feststellungs- oder Unterlassungsbegehren, Gegenstand einer Klage, so bildet ungeachtet einer Bewertung durch den Kläger nach § 56 Abs. 2 der Jurisdiktionsnorm – dieser Geldbetrag die Bemessungsgrundlage.
 (4) Bei einstweiligen Verfügungen außerhalb eines Zivilprozesses dient der Wert des zu sichernden Anspruchs als Bemessungsgrundlage.
 (5) Für Klagen auf künftige Leistung von Ehegattenunterhalt (einschließlich des nachehelichen Unterhalts) ist das Einfache der Jahresleistung als Bemessungsgrundlage anzunehmen. Wird der Anspruch aber auf eine kürzere Zeit als ein Jahr geltend gemacht, so dient der Gesamtbetrag der beanspruchten Leistungen als Bemessungsgrundlage. Bei gemeinsamer Geltendmachung von künftigem und bereits fällig gewordenem Unterhalt sind der sich nach den vorstehenden Regelungen ergebende Betrag für den künftigen Unterhalt und der für die Vergangenheit geforderte Betrag zusammenzurechnen.
-(6) Für Klagen auf Aufhebung eines Schiedsspruchs (§ 611 ZPO, Artikel XXIII und XXV EGZPO) ist der Wert des Gegenstandes des im Schiedsspruch entschiedenen Streites maßgebend. Für eine nur teilweise Anfechtung eines Schiedsspruchs durch Aufhebungsklage und für die Erhebung von Aufhebungsklagen durch beide Seiten ist § 18 Abs. 2 Z 3 entsprechend anzuwenden. Betrifft eine Aufhebungsklage nur die Entscheidung des Schiedsgerichts über seine Zuständigkeit (§ 611 Abs. 1 zweiter Satz ZPO), so hat abweichend von der Regel des ersten Satzes der Kläger den Wert des Streitgegenstandes in der Aufhebungsklage anzugeben; unterlässt er eine Bewertung, so gilt der Betrag von 4 000 Euro als Streitwert. Für eine Klage auf Feststellung des Bestehens eines Schiedsspruchs (§ 612 ZPO) ist der Wert des Gegenstandes des im Schiedsspruch entschiedenen Streites maßgebend, für eine Klage auf Feststellung des Nichtbestehens eines Schiedsspruchs (§ 612 ZPO) der Wert des Streitgegenstandes, über den nach den Klagsbehauptungen kein Schiedsspruch ergangen ist.
+(6) Für Klagen auf Aufhebung eines Schiedsspruchs (§ 611 ZPO, Artikel XXIII und XXV EGZPO) ist der Wert des Gegenstandes des im Schiedsspruch entschiedenen Streites maßgebend. Für eine nur teilweise Anfechtung eines Schiedsspruchs durch Aufhebungsklage und für die Erhebung von Aufhebungsklagen durch beide Seiten ist § 18 Abs. 2 Z 3 entsprechend anzuwenden. Betrifft eine Aufhebungsklage nur die Entscheidung des Schiedsgerichts über seine Zuständigkeit (§ 611 Abs. 1 zweiter Satz ZPO), so hat abweichend von der Regel des ersten Satzes der Kläger den Wert des Streitgegenstandes in der Aufhebungsklage anzugeben; unterlässt er eine Bewertung, so gilt der Betrag von 5 000 Euro als Streitwert. Für eine Klage auf Feststellung des Bestehens eines Schiedsspruchs (§ 612 ZPO) ist der Wert des Gegenstandes des im Schiedsspruch entschiedenen Streites maßgebend, für eine Klage auf Feststellung des Nichtbestehens eines Schiedsspruchs (§ 612 ZPO) der Wert des Streitgegenstandes, über den nach den Klagsbehauptungen kein Schiedsspruch ergangen ist.
+
+## Art. 1 § 15a
+<!-- {"label":"Art. 1 § 15a","id":"NOR40263868","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
+
+**Sonderregelungen für Verbandsklageverfahren auf Abhilfe**
+§ 15a. (1) In Verbandsklageverfahren auf Abhilfe gemäß §§ 623 ff. ZPO ist die Bewertung eines Zwischenfeststellungsantrags gemäß § 624 Abs. 2 ZPO durch die Qualifizierte Einrichtung gemäß § 7a Abs. 1 erster Satz RATG auch für die Zwecke der Gebührenbemessung maßgeblich. Unterlässt die Qualifizierte Einrichtung eine Bewertung, ist gemäß § 14 und § 15 Abs. 3a vorzugehen. Die Summe dieses Begehrens und der gleichzeitig geltend gemachten Begehren auf Abhilfe (§ 624 Abs. 1 ZPO) bildet eine einheitliche Bemessungsgrundlage für das gesamte Verbandsklageverfahren auf Abhilfe bis zur Entscheidung über den Zwischenfeststellungsantrag. Ein Beitritt gemäß § 628 ZPO bleibt für die Zwecke der Gebührenbemessung außer Betracht. Wenn über die mit Beitritt geltend gemachten Ansprüche ein gerichtlicher Vergleich geschlossen wird, der rechtswirksam wird, dann ist § 18 Abs. 2 Z 2 anzuwenden.
+(2) Auf Antrag ist nach rechtskräftiger Entscheidung über den Zwischenfeststellungsantrag der Teil von den gemäß Abs. 1 entrichteten Gerichtsgebühren gemäß der Tarifpost 1 zurückzuzahlen, der auf Ansprüche entfällt, über die noch kein Endurteil ergangen ist.
 
 ## Art. 1 § 16
 <!-- {"label":"Art. 1 § 16","id":"NOR40229315","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
@@ -222,12 +229,12 @@ bei prätorischen Vergleichen (§ 433 ZPO), Mediationsvergleichen, Vergleichen n
 - b) bei den zur Zuständigkeit der Gerichtshöfe gehörigen Streitigkeiten ein Betrag von 6 500 Euro.
 
 ## Art. 1 § 18
-<!-- {"label":"Art. 1 § 18","id":"NOR40260992","since":"2024-04-19","amended_by":"BGBl. I Nr. 37/2024"} -->
+<!-- {"label":"Art. 1 § 18","id":"NOR40263865","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
 
 **Wertänderungen**
 § 18. (1) Die Bemessungsgrundlage bleibt für das ganze Verfahren gleich.
 (2) Hievon treten folgende Ausnahmen ein:
-- 1. Wird der Streitwert gemäß § 7 RATG geändert, so bildet – unbeschadet des § 16 – der geänderte Streitwert die Bemessungsgrundlage. Bereits entrichtete Mehrbeträge sind zurückzuzahlen.
+- 1. Wird der Streitwert gemäß § 7 oder § 7a RATG geändert, so bildet – unbeschadet des § 16 – der geänderte Streitwert die Bemessungsgrundlage. Bereits entrichtete Mehrbeträge sind zurückzuzahlen.
 - 2. Wird der Wert des Streitgegenstandes infolge einer Erweiterung des Klagebegehrens geändert oder ist Gegenstand des Vergleichs eine Leistung, deren Wert ein bereits klageweise geltend gemachtes Begehren übersteigt, so ist die Pauschalgebühr unter Zugrundelegung des höheren Streitwerts zu berechnen; die bereits entrichtete Pauschalgebühr ist einzurechnen. Übersteigt die so ermittelte Ergänzungsgebühr im Fall eines Vergleichs den Betrag, der bei Abschluss eines prätorischen Vergleichs über die nicht verfahrensgegenständlichen Ansprüche angefallen wäre, so ist die Ergänzungsgebühr auf diesen Betrag zu reduzieren. Die Erwähnung oder Bekräftigung einer bereits bestehenden Verpflichtung, die entweder nicht zahlenmäßig festgelegt ist oder für die bereits ein Exekutionstitel besteht, in einem Vergleich ist nicht zu berücksichtigen, wenn aus dem Vergleichstext hervorgeht, dass diese Verpflichtung mit dem Vergleich nicht neu entstehen soll.
 (Anm.: Z 2a aufgehoben durch Art. 6 Z 14, BGBl. I Nr. 61/2022)
 - 3. Betrifft das Rechtsmittelverfahren oder das Verfahren über eine Wiederaufnahms- oder Nichtigkeitsklage nur einen Teil des ursprünglichen Streitgegenstandes, so ist in diesem Verfahren für die Berechnung nur der Wert dieses Teiles maßgebend. Bei wechselseitig erhobenen Rechtsmitteln sind die Pauschalgebühren nach Maßgabe der Anträge eines jeden der beiden Streitteile gesondert zu berechnen und vom jeweiligen Rechtsmittelwerber zu entrichten. Ist der von der Anfechtung betroffene Teil nicht nur ein Geldanspruch, so hat ihn der Rechtsmittelwerber in der Rechtsmittelschrift zu bewerten; unterläßt er dies, ist der Bemessung der Pauschalgebühr für das Rechtsmittelverfahren der ganze Wert des ursprünglichen Streitgegenstandes zugrunde zu legen.
@@ -244,10 +251,11 @@ bei prätorischen Vergleichen (§ 433 ZPO), Mediationsvergleichen, Vergleichen n
 (4) Eine Änderung der Bemessungsgrundlage für die Pauschalgebühren tritt nicht ein, wenn das Exekutionsverfahren auf einen Teil des vollstreckbaren oder zu sichernden Anspruches eingeschränkt wird.
 
 ## Art. 1 § 19a
-<!-- {"label":"Art. 1 § 19a","id":"NOR40023416","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
+<!-- {"label":"Art. 1 § 19a","id":"NOR40263866","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
 
 **Ia. Streitgenossenzuschlag**
-§ 19a. Die in den Tarifposten 1 bis 4 angeführten Gebühren erhöhen sich, wenn in einer Rechtssache mehrere Personen gemeinsam einen Anspruch gerichtlich geltend machen oder gerichtlich in Anspruch genommen werden oder wenn mehrere Personen gemeinsam ein Rechtsmittel erheben oder wenn dem Rechtsmittelwerber mehrere Personen als Rechtsmittelgegner gegenüberstehen. Die Erhöhung beträgt 10 vH, wenn zumindest auf einer Seite zwei Streitgenossen (Antragsteller, Antragsgegner), Rechtsmittelwerber oder Rechtsmittelgegner vorhanden sind, und 5 vH für jeden weiteren Streitgenossen (Antragsteller, Antragsgegner), Rechtsmittelwerber oder Rechtsmittelgegner, jedoch nie mehr als insgesamt 50 vH; Erhöhungsbeträge, die nicht auf volle 10 Cent lauten, sind auf die nächsten vollen 10 Cent aufzurunden.
+§ 19a. (1) Die in den Tarifposten 1 bis 4 angeführten Gebühren erhöhen sich, wenn in einer Rechtssache mehrere Personen gemeinsam einen Anspruch gerichtlich geltend machen oder gerichtlich in Anspruch genommen werden oder wenn mehrere Personen gemeinsam ein Rechtsmittel erheben oder wenn dem Rechtsmittelwerber mehrere Personen als Rechtsmittelgegner gegenüberstehen. Die Erhöhung beträgt 10 vH, wenn zumindest auf einer Seite zwei Streitgenossen (Antragsteller, Antragsgegner), Rechtsmittelwerber oder Rechtsmittelgegner vorhanden sind, und 5 vH für jeden weiteren Streitgenossen (Antragsteller, Antragsgegner), Rechtsmittelwerber oder Rechtsmittelgegner, jedoch nie mehr als insgesamt 50 vH; Erhöhungsbeträge, die nicht auf volle 10 Cent lauten, sind auf die nächsten vollen 10 Cent aufzurunden.
+(2) Abs. 1 gilt nicht in Verbandsklageverfahren auf Abhilfe gemäß §§ 623 ff. ZPO.
 
 ## Art. 1 § 20
 <!-- {"label":"Art. 1 § 20","id":"NOR12033556","since":"1988-01-01","amended_by":"BGBl. Nr. 646/1987"} -->
@@ -1246,7 +1254,7 @@ Mit diesem Bundesgesetz wird die Richtlinie 2012/17/EU zur Änderung der Richtli
 § 1. Verordnungen zur Vollziehung dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Gleiches gilt für Richtlinien und sonstige organisatorische und technische Maßnahmen zur Vorbereitung der zeitgerechten Umsetzung dieses Bundesgesetzes. Die Verordnungen und Richtlinien dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Wirksamkeit gesetzt werden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40260994","since":"2024-04-19","amended_by":"BGBl. I Nr. 37/2024"} -->
+<!-- {"label":"Art. 6","id":"NOR40263867","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
 
 **ARTIKEL VI**
 **In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen**
@@ -1362,6 +1370,7 @@ Mit diesem Bundesgesetz wird die Richtlinie 2012/17/EU zur Änderung der Richtli
 - 80. Tarifpost 10 in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2023, BGBl. I Nr. 179/2023, tritt mit 1. Jänner 2024 in Kraft und ist auf Fälle anzuwenden, in denen der Gebühren auslösende Sachverhalt nach dem 31. Dezember 2023 abschließend verwirklicht wird. § 31a ist auf die mit dem Gesellschaftsrechts-Änderungsgesetz 2023 neu geschaffenen oder geänderten Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung die für Dezember 2020 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex ist, wobei die Z 75 anzuwenden ist.
 - 81. Tarifpost 12 lit. c Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 182/2023 tritt mit 17. Februar 2024 in Kraft. § 31a ist auf Tarifpost 12 lit. c Z 1 mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung die für Dezember 2020 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex ist, wobei die Z 75 anzuwenden ist.
 - 82. §§ 25a bis 25c in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2024 treten am Tag nach der Verlautbarung in Kraft. Die Bestimmungen treten am 1. Juli 2026 außer Kraft, sind aber auf Fälle weiterhin anzuwenden, in denen der Grundbuchsantrag vor diesem Zeitpunkt bei Gericht einlangt, und im Fall des § 25a Abs. 3 unter den dort genannten Voraussetzungen auch danach. Die Einnahmenminderungen wirken sich nicht nachteilig auf die in der UG 13 ausgabenseitig zur Verfügung stehenden Budgetmittel aus.
+- 83. §§ 15 Abs. 6, 15a samt Überschrift, 18 Abs. 2 Z 1 und 19a in der Fassung der VerbandsklagenRichtlinie-Umsetzungs-Novelle, BGBl. I Nr. 85/2024, treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40137632","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
