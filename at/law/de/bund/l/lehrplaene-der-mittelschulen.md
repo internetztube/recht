@@ -29,7 +29,7 @@ language_status: "official"
 - 7. Lehrplan der Abteilungen für den Unterricht in ungarischer Sprache, die in Mittelschulen mit deutscher Unterrichtssprache eingerichtet sind (Anlage 7).
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40255183","since":"2023-08-12","amended_by":"BGBl. II Nr. 239/2023"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40263954","since":"2024-07-18","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 § 2. (1) Diese Verordnung sowie die Anlagen zu dieser Verordnung (mit Ausnahme der Lehrpläne für den Religionsunterricht) treten mit 1. September 2012 in Kraft und finden auf
 - 1. die jeweils ersten Klassen der Hauptschulen, die gemäß § 130a Abs. 1 und 3 des Schulorganisationsgesetzes als Mittelschulen geführt werden, schulstufenweise aufsteigend Anwendung,
@@ -52,6 +52,9 @@ language_status: "official"
 (10) Die nachstehenden Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 239/2023 treten wie folgt in bzw. außer Kraft:
 - 1. § 3 tritt mit 1. September 2023 in Kraft und mit 1. September 2026 außer Kraft;
 - 2. § 1 Z 5a und 5b sowie die Anlagen 1, 2, 3, 4, 5, 5a, 5b, 6 und 7 treten hinsichtlich der 1. Klasse mit 1. September 2023, hinsichtlich der 2. Klasse mit 1. September 2024 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft.
+(11) Die nachstehend genannten Bestimmungen dieser Verordnung sowie die Anlage zu dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 204/2024 treten wie folgt in Kraft:
+- 1. § 1 Z 6a, 7 und 8, Anlage 1 Fünfter und Achter Teil, Anlage 2 Sechster und Achter Teil, Anlage 3 Sechster und Achter Teil sowie Anlage 4 Sechster und Achter Teil treten hinsichtlich der 1. und 2. Klassen mit 1. September 2024, hinsichtlich der 3. Klassen mit 1. September 2025 und hinsichtlich der 4. Klassen mit 1. September 2026 in Kraft;
+- 2. die Anlagen 6a und 8 treten hinsichtlich der 1. Klassen mit 1. September 2024 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft.
 
 ## Art. 1 § 3
 <!-- {"label":"Art. 1 § 3","id":"NOR40255184","since":"2023-09-01","amended_by":"BGBl. II Nr. 239/2023"} -->

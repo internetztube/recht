@@ -327,15 +327,14 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 (2) Die Eignungsprüfung für die Aufnahme in eine Sonderform der allgemeinbildenden höheren Schule für Studierende der Musik wird durch den Nachweis der bestandenen Aufnahmsprüfung an der Hochschule für Musik und darstellende Kunst oder an dem Konservatorium mit Öffentlichkeitsrecht ersetzt, an der/dem der Aufnahmsbewerber einen Vorbereitungs- oder Ausbildungslehrgang besucht.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40259446","since":"2024-01-12","amended_by":"BGBl. II Nr. 9/2024"} -->
+<!-- {"label":"§ 42","id":"NOR40263932","since":"2024-07-18","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Umfang der Eignungsprüfung**
 § 42. (1) Die Eignungsprüfung umfaßt eine praktische Prüfung.
 (2) Die praktische Prüfung für den musikalischen Schwerpunktbereich soll ein Bild von der Fähigkeit des Aufnahmsbewerbers zum Erfassen und Nachvollziehen von Rhythmen, Melodien und einfachen Akkorden ergeben. Vorhandene instrumentale Fertigkeiten des Prüfungskandidaten können dabei mit herangezogen werden.
 (3) Die praktische Prüfung für den bildnerischen Schwerpunktbereich soll ein Bild von den Fähigkeiten des Aufnahmsbewerbers zum Anwenden einfacher graphischer und/oder malerischer Techniken ergeben. Dabei kann die Eignung auch durch das Darstellen einer gezeigten Vorlage aus dem Gedächtnis oder durch Ergänzungsaufgaben mit Strichtests überprüft werden.
-(3a) Die praktische Prüfung für den Schwerpunktbereich Tanz soll ein Bild von den Fähigkeiten der Aufnahmsbewerberin und des Aufnahmsbewerbers ergeben. Die Aufnahmsbewerberinnen und Aufnahmsbewerber zeigen ihre Eignung, ihr Talent, ihr Interesse und ihr Leistungspotenzial in den Bereichen Rhythmus, Bewegungskreativität und tänzerische Bewegungskapazität.
-(3b) Die praktische Prüfung für den Schwerpunktbereich Darstellendes Spiel soll ein Bild von den Fähigkeiten der Aufnahmsbewerberin und des Aufnahmsbewerbers geben, sich individuell und in Gemeinschaft in diverse Rollen und Situationen zu versetzen und diese mit Fantasie auszufüllen. Nach Maßgabe des in der Altersstufe Erwartbaren werden körperliche, stimmliche und emotionale Potenziale einbezogen.
-(3c) Die praktische Prüfung für den Schwerpunktbereich Kreatives Schreiben soll ein Bild von den Fähigkeiten der Aufnahmsbewerberin und des Aufnahmsbewerbers in den Bereichen sprachliche Kreativität, sprachliches Ausdrucksvermögen und Ideenreichtum ergeben. Nicht berücksichtigt werden Rechtschreibleistung und grammatikalische Kenntnisse, vielmehr wird die Eignung anhand einer Aufgabe überprüft, die fantasievolles Erzählen anregt.
+(3a) Die praktische Prüfung für einen schulautonomen musischen Schwerpunktbereich soll ein Bild von den Fähigkeiten der Aufnahmsbewerberin und des Aufnahmsbewerbers ergeben. Die Aufnahmsbewerberinnen und Aufnahmsbewerber zeigen ihre Eignung, ihr Talent, ihr Interesse und ihr Leistungspotenzial im jeweiligen schulautonomen musischen Schwerpunktbereich.
+(Anm.: Abs. 3b und 3c aufgehoben durch Art. 6 Z 1, BGBl. II Nr. 204/2024)
 (4) Zusätzlich zur Eignungsprüfung ist auch für die Sonderform an allgemeinbildenden höheren Schulen eine Aufnahmsprüfung nach den Bestimmungen des 5. Abschnittes bzw. des 6. Abschnittes abzulegen, wenn die Voraussetzungen des § 40 des Schulorganisationsgesetzes nicht gegeben sind.
 
 ## § 43
@@ -483,7 +482,7 @@ Thorax (Cor und Pulmo)
 (2) Soweit in dieser Verordnung auf Bestimmungen anderer Verordnungen verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40259447","since":"2024-01-12","amended_by":"BGBl. II Nr. 9/2024"} -->
+<!-- {"label":"§ 55","id":"NOR40263933","since":"2024-07-18","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Inkrafttreten**
 § 55. (1) Diese Verordnung tritt mit dem dem Tag ihrer Kundmachung folgenden Tag in Kraft.
@@ -498,6 +497,7 @@ Thorax (Cor und Pulmo)
 - 1. § 1 (in der Fassung der Z 1), die Überschrift des 7. Abschnitts (in der Fassung der Z 6), die Überschrift des 8. Abschnitts (in der Fassung der Z 8) sowie der Klammerausdruck in der Überschrift des 8. Abschnitts (in der Fassung der Z 10) treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 1 (in der Fassung der Z 2), § 16 Abs. 2, § 31 Abs. 3, die Überschrift des 7. Abschnitts (in der Fassung der Z 5), die Überschrift des 8. Abschnitts (in der Fassung der Z 7) sowie der Klammerausdruck in der Überschrift des 8. Abschnitts (in der Fassung der Z 9) treten mit 1. September 2020 in Kraft.
 (10) § 1, § 2, die Überschrift des 2. Abschnitts, § 4, § 5 Abs. 1, 3 und 4, § 8, § 10 Abs. 4, § 12 Abs. 1, 4 und 5, § 13 Abs. 2 und 3, § 14 Abs. 1, § 17, § 32, § 42 Abs. 3a, 3b und 3c, der 9. Abschnitt samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 9/2024 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt § 14a samt Überschrift außer Kraft.
+(11) § 42 Abs. 3a in der Fassung der Verordnung BGBl. II Nr. 204/2024 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt § 42 Abs. 3b und 3c außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40192756","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->

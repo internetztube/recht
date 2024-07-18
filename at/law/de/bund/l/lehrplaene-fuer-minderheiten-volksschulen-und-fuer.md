@@ -31,7 +31,7 @@ language_status: "official"
 § 4. Artikel I § 1, § 3 und die Anlagen 1 bis 3 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 451/1995 sowie der Entfall des Artikels I § 2 durch die Verordnung BGBl. Nr. 451/1995 treten mit 1. September 1995 in Kraft.
 
 ## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR40255722","since":"2023-09-16","amended_by":"BGBl. II Nr. 269/2023"} -->
+<!-- {"label":"Art. 1 § 5","id":"NOR40263912","since":"2024-07-18","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 § 5. (1) Anlage 1 vierter Teil Abschnitt C sowie siebenter Teil Abschnitt B dieser Verordnung in der Fassung der Verordnung 356/1996 tritt mit 1. September 1996 in Kraft.
 (2) Die Anlagen 1 vierter und siebenter Teil, 2 siebenter Teil und 3 siebenter Teil dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 303/1998 treten wie folgt in Kraft:
@@ -62,6 +62,7 @@ Ablauf des 31. August 2002 und hinsichtlich der 4. Klasse mit Ablauf des 31. Aug
 (11) Die nachstehenden Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 269/2023 treten wie folgt in bzw. außer Kraft:
 - 1. § 6 tritt mit mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in und mit Ablauf des 31. August 2026 außer Kraft;
 - 2. Anlage 1, Vierter Teil und Sechster Teil lit. a sowie Anlage 2, Vierter Teil, Sechster Teil lit. a und Neunter Teil sowie Anlage 3, Vierter Teil und Sechster Teil lit. a und b treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden ab dem Schuljahr 2023/24 Anwendung.
+(12) Die Anlagen 1, 2 und 3, jeweils Vierter und Fünfter Teil in der Fassung der Verordnung BGBl. II Nr. 204/2024 treten hinsichtlich der Vorschulstufe, der 1. Schulstufe sowie der 2. Schulstufe mit 1. September 2024, hinsichtlich der 3. Schulstufe mit 1. September 2025 und hinsichtlich der 4. Schulstufe mit 1. September 2026 in Kraft.
 
 ## Art. 1 § 6
 <!-- {"label":"Art. 1 § 6","id":"NOR40255723","since":"2023-09-16","amended_by":"BGBl. II Nr. 269/2023"} -->
