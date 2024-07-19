@@ -171,14 +171,20 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 (6) Von der orthopädischen Versorgung (§ 2 Z 3) sind Personen ausgeschlossen, die auf Grund gesetzlicher Vorschriften Anspruch auf gleichartige Leistungen haben. Schadenersatzansprüche auf Grund bürgerlichrechtlicher Vorschriften gelten nicht als gleichartige Leistungen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40202464","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 9","id":"NOR40263640","since":"2024-07-19","amended_by":"BGBl. I Nr. 99/2024"} -->
 
 **Anträge auf Hilfeleistungen und ihre Erledigung**
 § 9. (1) Anträge auf Hilfeleistungen sind vom Bundesamt für Soziales und Behindertenwesen entgegenzunehmen. Erfolgt der Antrag bei einer nicht zuständigen Behörde, bei einem Sozialversicherungsträger oder einem Gemeindeamt, so ist er unverzüglich an das Bundesamt für Soziales und Behindertenwesen weiterzuleiten und gilt als ursprünglich bei der zuständigen Behörde eingebracht.
 (2) Über Anträge auf Gewährung von Hilfeleistungen nach § 2 entscheidet das Bundesamt für Soziales und Behindertenwesen.
 (3) Das Bundesamt für Soziales und Behindertenwesen hat festzustellen, ob wegen des dem Antrag zugrunde liegenden Sachverhaltes ein gerichtliches Strafverfahren eingeleitet worden ist und, gegebenenfalls, in welcher Lage sich dieses Verfahren befindet. Die Strafgerichte erster Instanz und die Staatsanwaltschaft haben eine entsprechende Anfrage des Bundesamtes für Soziales und Behindertenwesen unverzüglich zu beantworten. Hat die Staatsanwaltschaft die Anzeige zurückgelegt oder ist sie von der Verfolgung oder der Anklage zurückgetreten, so hat sie die Gründe hiefür mitzuteilen. Ferner haben die Finanzämter, Sicherheitsbehörden, Gemeinden, öffentlichen und privaten Krankenanstalten, Krankenfürsorgeanstalten und Sozialversicherungsträger auf Verlangen über die im Rahmen ihres Wirkungsbereiches festgestellten Tatsachen Auskunft zu geben. Die Auskunftspflicht erstreckt sich jedoch nicht auf Tatsachen, die aus finanzbehördlichen Bescheiden des Leistungswerbers ersichtlich sind.
+  - (3a) 1. Staatsanwaltschaften und Gerichte haben gemäß den Bestimmungen der Strafprozeßordnung 1975 (StPO), BGBl. Nr. 361/1975, folgende ermittelte personenbezogene Daten dem Bundesamt für Soziales und Behindertenwesen nach Maßgabe des § 76 Abs. 4 StPO zur Beurteilung der Anspruchsvoraussetzungen, der beantragten Hilfeleistungen, der Ausschlussgründe und des Überganges von Ersatzansprüchen gemäß §§ 1, 2, 8 und 12 zu übermitteln:
+    - a) Personen- und Adressdaten des antragstellenden Opfers, der Verdächtigen, Beschuldigten oder Zeugen der jeweiligen Tathandlung, deren Aussagen für die Beurteilung der Straftat nach § 1 Abs. 1 VOG notwendig sind,
+    - b) Daten betreffend die Opfereigenschaft, nämlich Bezeichnung, Ort und Zeitraum der Gewaltausübung,
+    - c) Gesundheitsdaten des Opfers und
+    - d) Daten über eine strafrechtliche Verurteilung in Zusammenhang mit der beantragten Hilfeleistung.
+  - 2. Eine Übermittlung der personenbezogenen Daten gemäß Z 1 erfolgt auf Anforderung des Bundesamtes für Soziales und Behindertenwesen und setzt voraus, dass diese für das Verfahren unbedingt erforderlich sind, weil ansonsten keine oder keine vorzeitige Entscheidung über die geltend gemachten Ansprüche erfolgen könnte. Nach Übermittlung von personenbezogenen Daten von Staatsanwaltschaften und Gerichten ist einer weiteren Anforderung des Bundesamtes für Soziales und Behindertenwesen zu entsprechen, sofern aufgrund des Standes des Strafverfahrens bei der ersten Übermittlung noch nicht alle Daten nach Z 1 lit. a bis d übermittelt werden konnten.
 (4) Soweit die Feststellung des Sachverhaltes von Fragen abhängt, die in das Gebiet ärztlichen Fachwissens fallen, sind die laut Verzeichnis des Bundesamtes für Soziales und Behindertenwesen bestellten ärztlichen Sachverständigen zu befragen. Andere als die laut Verzeichnis des Bundesamtes für Soziales und Behindertenwesen bestellten Sachverständigen dürfen nur dann beigezogen werden, wenn Gefahr im Verzug ist, die erforderliche Untersuchung des Opfers nicht oder nur mit Erschwernissen möglich wäre oder für ein Fach keine Sachverständigen bestellt sind. Für die Entlohnung für Zeitversäumnis und Mühewaltung der ärztlichen Sachverständigen gilt der § 91 des Kriegsopferversorgungsgesetzes 1957.
-(5) Die zur Vollziehung dieses Bundesgesetzes zuständigen Behörden sind ermächtigt, die personenbezogenen Daten von Anspruchsberechtigten oder Anspruchswerbern nach diesem Bundesgesetz insbesondere betreffend Generalien, Versicherungsnummer, Art und Einschätzung der Gesundheitsschädigung, das sind personenbezogene Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von Einkünften zur Feststellung der Zugehörigkeit zum anspruchsberechtigten Personenkreis und der Gebührlichkeit der Leistungen nach diesem Bundesgesetz insoweit zu verarbeiten, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Die BRZ GmbH hat als Auftragsverarbeiter gemäß Art. 4 Z 8 der Datenschutz-Grundverordnung bei der Verarbeitung und dem Vollzug des Gesetzes entsprechend mitzuwirken.
+(5) Die zur Vollziehung dieses Bundesgesetzes zuständigen Behörden sind ermächtigt, die personenbezogenen Daten von Anspruchsberechtigten oder Anspruchswerbern nach diesem Bundesgesetz insbesondere betreffend Generalien, Versicherungsnummer, Art und Einschätzung der Gesundheitsschädigung, das sind personenbezogene Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von Einkünften zur Feststellung der Zugehörigkeit zum anspruchsberechtigten Personenkreis und der Gebührlichkeit der Leistungen nach diesem Bundesgesetz insoweit zu verarbeiten, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Das Bundesamt für Soziales und Behindertenwesen hat angemessene Vorkehrungen zur Wahrung der Geheimhaltungsinteressen zu treffen. Zugriffs- wie auch Leserechte auf die von den Staatsanwaltschaften und Gerichten übermittelte personenbezogenen Daten sind nach den Aufgaben (Rollen) der jeweiligen Organisationseinheiten und Bediensteten des Bundesamtes für Soziales und Behindertenwesen zu gestalten und nur im zu bearbeitenden Einzelfall zulässig. Die Daten sind nur für die unbedingt erforderliche Dauer aufzubewahren und, sofern diese für die Beurteilung der Anspruchsvoraussetzungen, der beantragten Hilfeleistungen, der Ausschlussgründe und des Überganges von Ersatzansprüchen gemäß §§ 1, 2, 8 und 12 nicht mehr erforderlich sind, zu löschen. Die BRZ GmbH hat als Auftragsverarbeiter gemäß Art. 4 Z 8 der Datenschutz-Grundverordnung bei der Verarbeitung und dem Vollzug des Gesetzes entsprechend mitzuwirken.
 
 ## § 9a
 <!-- {"label":"§ 9a","id":"NOR40149740","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
@@ -396,7 +402,7 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 § 15r. § 113a Abs. 18 des Kriegsopferversorgungsgesetzes 1957 ist anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40218029","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 16","id":"NOR40263641","since":"2024-07-19","amended_by":"BGBl. I Nr. 99/2024"} -->
 
 **Inkrafttreten**
 § 16. Dieses Bundesgesetz tritt am 1. September 1972 in Kraft.
@@ -423,15 +429,16 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 (20) § 9 Abs. 5 und § 9c Abs. 2 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (21) Die §§ 4 Abs. 2 Z 2 und Abs. 3, 4a und 7a Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
 (22) Die §§ 1 Abs. 9, 8 Abs. 3, 10 Abs. 1 erster Satz und 10 Abs. 1a in der Fassung des Gewaltschutzgesetzes 2019 BGBl. I Nr. 105/2019 treten mit 1. Jänner 2020 in Kraft. Die §§ 1 Abs. 9 und 10 Abs. 1 erster Satz in der Fassung des Gewaltschutzgesetzes 2019 BGBl. I Nr. 105/2019 sind auf Handlungen im Sinne des § 1 Abs. 1 anzuwenden, die ab dem Inkrafttreten dieses Bundesgesetzes begangen wurden.
+(23) § 15r in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2024 tritt mit 1. Jänner 2024 in Kraft.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40149762","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
+<!-- {"label":"§ 17","id":"NOR40263642","since":"2024-07-19","amended_by":"BGBl. I Nr. 99/2024"} -->
 
 **Vollziehung und Durchführung**
 § 17. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut
 - 1. hinsichtlich der §§ 4, 5a und 9a der Bundesminister für Arbeit und Soziales,
 - 2. hinsichtlich des § 9 Abs. 3 letzter Satz und Abs. 4 letzter Satz des § 11 sowie des § 15 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen,
-- 3. hinsichtlich des § 9 Abs. 3 zweiter und dritter Satz sowie des § 12 der Bundesminister für Justiz,
+- 3. hinsichtlich des § 9 Abs. 3 zweiter und dritter Satz, Abs. 3a sowie des § 12 der Bundesminister für Justiz,
 - 4. hinsichtlich des § 14 der Bundesminister für Justiz und der Bundesminister für Inneres und
 - 5. hinsichtlich des § 9 Abs. 3 vorletzter Satz der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Inneres.
 (2) Mit der Durchführung der vom Bund als Träger von Privatrechten nach diesem Bundesgesetz zu besorgenden Aufgaben ist
