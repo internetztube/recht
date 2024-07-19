@@ -518,12 +518,13 @@ ist verboten.
 - 2. die Informationen gemäß § 19 Abs. 6 durch die Gesundheit Österreich GmbH zu erfolgen haben.
 
 ## § 26d
-<!-- {"label":"§ 26d","id":"NOR40242701","since":"2022-07-01","amended_by":"BGBl. I Nr. 15/2022"} -->
+<!-- {"label":"§ 26d","id":"NOR40264080","since":"2024-07-19","amended_by":"BGBl. I Nr. 100/2024"} -->
 
 **Qualifikationsnachweis**
 § 26d. (1) Als Qualifikationsnachweis in der Operationstechnischen Assistenz gilt ein Diplom über die mit Erfolg abgeschlossene Ausbildung in der Operationstechnischen Assistenz (§ 26f).
 (2) Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis in der Operationstechnischen Assistenz ausgestellt wurde, hat der/die Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz auf Antrag die Anerkennung in der Operationstechnischen Assistenz zu erteilen, sofern die erworbene Berufsqualifikation der österreichischen Ausbildung gleichwertig ist. § 16 Abs. 2 bis 12 ist anzuwenden.
 (3) Personen, die eine im Ausland staatlich anerkannte Ausbildung in der Operationstechnischen Assistenz absolviert haben, die nicht unter Abs. 2 fällt, sind berechtigt, die Anerkennung ihres Qualifikationsnachweises beim Landeshauptmann/bei der Landeshauptfrau zu beantragen. § 17 ist anzuwenden.
+(4) Personen, denen die Anerkennung in der Operationstechnischen Assistenz gemäß Abs. 2 oder 3 an die Bedingung der Absolvierung einer Ausgleichsmaßnahme geknüpft wurde, sind berechtigt, innerhalb von zwei Jahren ab Erlassung des Anerkennungs- bzw. Nostrifikationsbescheids die Operationsassistenz auszuüben, sofern sie die Voraussetzungen gemäß § 14 Abs. 2 Z 1 bis 3 erfüllen; diese Frist ist nicht verlängerbar.
 
 ## § 26e
 <!-- {"label":"§ 26e","id":"NOR40242702","since":"2022-07-01","amended_by":"BGBl. I Nr. 15/2022"} -->
@@ -870,7 +871,7 @@ zuwiderhandelt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe
 (3) Auch der Versuch gemäß Abs. 1 und 2 ist strafbar.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40242697","since":"2022-03-01","amended_by":"BGBl. I Nr. 15/2022"} -->
+<!-- {"label":"§ 42","id":"NOR40264091","since":"2024-07-19","amended_by":"BGBl. I Nr. 100/2024"} -->
 
 **Inkrafttreten**
 § 42. (1) Dieses Bundesgesetz mit Ausnahme der §§ 27 bis 34 sowie 40 tritt mit 1. Jänner 2013 in Kraft.
@@ -884,6 +885,8 @@ zuwiderhandelt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe
 (7) § 19 Abs. 7 und 8 und § 28 Abs. 5 und 6 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 1. Juli 2018 in Kraft.
 (8) Mit 1. Juli 2018 treten § 14 Abs. 1 Z 1a, § 19 Abs. 8 Z 1 und § 28 Abs. 1 Z 1, 1a und 2 und Abs. 6 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 in Kraft.
 (9) Mit 1. Juli 2022 treten der Titel, das Inhaltsverzeichnis, § 1 Abs. 1, 3 und 4, § 3a Abs. 1, § 8 Abs. 1, das 2a. Hauptstück samt Überschrift, § 40a samt Überschrift sowie § 41 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2022 in Kraft. Die Verordnung auf Grund des § 26h in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2022 kann bereits ab dem auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 15/2022 folgenden Tag erlassen werden, sie darf jedoch frühestens mit 1. Juli 2022 in Kraft gesetzt werden.
+(10) § 26d Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(11) Das Inhaltsverzeichnis, das 3. Hauptstück, § 40 Abs. 5 und 6 sowie § 41 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2024 treten mit 1. Jänner 2025 in Kraft.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40142516","since":"2013-01-01"} -->
