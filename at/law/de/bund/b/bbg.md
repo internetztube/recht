@@ -25,12 +25,12 @@ language_status: "official"
 § 1a. Soweit im Folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12104681","since":"1990-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR40263884","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 **ABSCHNITT I**
 **KOORDINIERUNG DER MASSNAHMEN ZUR REHABILITATION BEHINDERTER MENSCHEN**
 **Koordinierung**
-§ 2. Die Träger der Rehabilitation haben die von ihnen nach den Bundesgesetzen zu erbringenden Maßnahmen nach den Bestimmungen dieses Abschnittes aufeinander abzustimmen. Wenn und soweit es erforderlich ist, haben sie zu diesem Zweck Vereinbarungen zu schließen.
+§ 2. Die Träger der Rehabilitation haben die von ihnen nach den Bundesgesetzen zu erbringenden Maßnahmen nach den Bestimmungen dieses Abschnittes aufeinander abzustimmen. Wenn und soweit es erforderlich ist, haben sie zu diesem Zweck Vereinbarungen zu schließen. Maßnahmen gemäß den §§ 24 ff können im übertragenen Wirkungsbereich nach den Weisungen des Bundesministers oder der Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz auf der Grundlage der nach § 24 Abs. 1 erlassenen Richtlinien von den Trägern der Rehabilitation gemäß § 3 Abs. 1 Z 1 bis 3 vollzogen werden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40018821","since":"2001-07-01","amended_by":"BGBl. I Nr. 60/2001"} -->
@@ -82,7 +82,7 @@ language_status: "official"
 (3) Maßnahmen zur beruflichen Rehabilitation und damit zusammenhängende Maßnahmen der sozialen Rehabilitation sind unbeschadet der noch abzuschließenden Vereinbarungen gemäß Artikel 15a B-VG durch die Sozialversicherungsträger, das Bundesamt für Soziales und Behindertenwesen und das Arbeitsmarktservice einvernehmlich zu erbringen. Das Ausmaß der Kostentragung richtet sich nach den gemäß § 2 abgeschlossenen Vereinbarungen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40198308","since":"2018-01-01","amended_by":"BGBl. I Nr. 155/2017"} -->
+<!-- {"label":"§ 8","id":"NOR40271107","since":"2024-07-19","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **ABSCHNITT II**
 **BUNDESBEHINDERTENBEIRAT**
@@ -95,27 +95,44 @@ language_status: "official"
 (3) Der Bundesbehindertenbeirat ist in allen wichtigen Fragen der Behindertenhilfe vom Bundesminister für Arbeit und Soziales zu hören. Er kann zur Vorbereitung und Behandlung bestimmter Aufgaben Ausschüsse einsetzen.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 60/2001)
 
-## § 9
-<!-- {"label":"§ 9","id":"NOR40215256","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40263889","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
-§ 9. (1) Dem Beirat gehören als stimmberechtigte Mitglieder an:
-- 1. der Vorsitzende,
-- 2. je ein Vertreter der im Nationalrat vertretenen Parteien,
-- 3. je ein Vertreter/eine Vertreterin des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz, des Bundesministeriums für Gesundheit, des Bundesministeriums für Familie und Jugend, des Bundesministeriums für Wissenschaft, Forschung und Wirtschaft sowie des Bundesministeriums für Bildung und Frauen,
-- 4. zwei Vertreter der Bundesländer,
-- 5. ein Vertreter des Dachverbandes der Sozialversicherungsträger,
-- 6. je drei Vertreter der Dienstgeber- und Dienstnehmerorganisationen,
-- 7. acht Vertreter/Vertreterinnen der organisierten Menschen mit Behinderung, der organisierten Selbstvertreter und der organisierten Kriegsopfer,
-- 8. der Behindertenanwalt (§ 13b),
-- 9. ein Vertreter des Österreichischen Seniorenrates,
-- 10. der/die Vorsitzende des Monitoringausschusses (§13).
-(2) Den Vorsitz führt der Bundesminister für Arbeit und Soziales oder ein von ihm aus dem Stande der Bediensteten des Bundesministeriums für Arbeit und Soziales bestellter Vertreter.
-(3) Der Vorsitzende ist berechtigt, Fachleute mit beratender Stimme beizuziehen. Sind Fragen zu behandeln, durch welche die Zuständigkeit eines Bundesministeriums berührt wird, das nicht im Abs. 1 Z 3 angeführt ist, so hat der Vorsitzende auch einen Vertreter dieses Bundesministeriums als stimmberechtigtes Mitglied beizuziehen.
-(4) Die Funktionsperiode des Beirates beträgt vier Jahre. Nach Ablauf der Funktionsperiode hat der alte Beirat die Geschäfte so lange weiterzuführen, bis der neue Beirat zusammentritt. Die Zeit der Weiterführung der Geschäfte durch den alten Beirat zählt auf die vierjährige Funktionsperiode des neuen Beirates.
-(5) Die Bürogeschäfte des Beirates sind vom Bundesministerium für Arbeit und Soziales zu führen.
+§ 8a. (1) Die Kommission gemäß § 8 Abs. 3 setzt sich aus den Mitgliedern des Bundesbehindertenbeirates gemäß § 9 Abs. 1 Z 7 bis 9 zusammen. Mit dem Ende der Mitgliedschaft zum Bundesbehindertenbeirat endet auch die Mitgliedschaft zur Kommission. Die Kommission ist berechtigt, Fachleute mit beratender Stimme beizuziehen. Ein Vertreter oder eine Vertreterin des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz ist berechtigt, an den Sitzungen der Kommission mit beratender Stimme teilzunehmen.
+(2) Die stimmberechtigten Mitglieder der Kommission wählen für die Dauer der Funktionsperiode der Kommission mit einfacher Mehrheit aus ihrer Mitte einen Vorsitzenden oder eine Vorsitzende und die erforderliche Anzahl von Stellvertretungen. Die Namen der oder des gewählten Vorsitzenden und dessen oder deren Stellvertretungen sind dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz unverzüglich zu nennen.
+(3) Die Sitzungen der Kommission werden vom Vorsitzenden oder von der Vorsitzenden bei Bedarf, mindestens jedoch zweimal pro Jahr, unter Bekanntgabe der Tagesordnung einberufen. Über jede Sitzung der Kommission ist durch den Österreichischen Behindertenrat ein Protokoll zu führen, das vom Vorsitzenden oder von der Vorsitzenden der Kommission zu unterfertigen ist. Den Mitgliedern sowie dem Bundesminister oder der Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz ist eine Protokollausfertigung zu übermitteln. Die Sitzungen der Kommission sind nicht öffentlich, über ihren Verlauf und die Ergebnisse ist Verschwiegenheit zu wahren. Die Kommission kann dem Bundesbehindertenbeirat die Veröffentlichung von Gutachten, Stellungnahmen und Empfehlungen gemäß § 8 Abs. 2 Z 2 vorschlagen.
+(4) Die Kommission hat zur Sicherstellung der Erfüllung der ihr übertragenen Aufgaben eine Geschäftsordnung zu beschließen. Die Geschäftsordnung beziehungsweise Änderungen der Geschäftsordnung sind vom Bundesminister oder von der Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz nach Anhörung des Bundesbehindertenbeirates zu genehmigen. Die Geschäftsordnung hat insbesondere nähere Bestimmungen über
+- 1. die Einberufung und den Ablauf der Sitzungen,
+- 2. die konkrete Ausgestaltung des Tätigkeitsberichtes,
+- 3. die Wahl des oder der Vorsitzenden und der Stellvertretungen,
+- 4. dessen oder deren Abberufung sowie
+- 5. die Anwesenheit und die Beschlussfassung in den Sitzungen
+zu enthalten.
+(5) Die Bürogeschäfte der Kommission sind vom Österreichischen Behindertenrat zu führen.
+(6) Auf die Weiterführung der Geschäfte nach dem Ende der Funktionsperiode ist die Bestimmung des § 9 Abs. 4 anzuwenden. Die Tätigkeit in der Kommission ist ein unbesoldetes Ehrenamt. Den Mitgliedern und den gemäß § 8a Abs. 1 beigezogenen Fachleuten gebührt für die Teilnahme an den Sitzungen der Kommission der Ersatz der Reise- und Aufenthaltskosten unter Anwendung der für Schöffen und Geschworene geltenden Bestimmungen des Gebührenanspruchsgesetzes, BGBl. Nr. 136/1975, in der jeweils geltenden Fassung.
+(7) Die Kommission hat jährlich einen Tätigkeitsbericht an den Bundesbehindertenbeirat zu legen sowie diesem mündlich zu berichten.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40263886","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
+
+§ 9. (1) Dem Bundesbehindertenbeirat gehören als stimmberechtigte Mitglieder an:
+- 1. der oder die Vorsitzende,
+- 2. je eine Vertretung der im Nationalrat vertretenen Parteien,
+- 3. je eine Vertretung der Bundesministerien,
+- 4. drei Personen als Vertretung der Bundesländer,
+- 5. eine Vertretung des Dachverbandes der Sozialversicherungsträger,
+- 6. je drei Personen als Vertretung der Dienstgeber- und Dienstnehmerorganisationen,
+- 7. Vertreter und Vertreterinnen der organisierten Menschen mit Behinderungen, der organisierten Selbstvertreter und Selbstvertreterinnen und der organisierten Kriegsopfer entsprechend der Anzahl der Vertreter und Vertreterinnen der Bundesministerien, der Bundesländer sowie des Dachverbandes der Sozialversicherungsträger,
+- 8. der Behindertenanwalt oder die Behindertenanwältin (§ 13a),
+- 9. der oder die Vorsitzende des Monitoringausschusses (§ 13j),
+- 10. ein Vertreter oder eine Vertreterin des Österreichischen Seniorenrates.
+(2) Den Vorsitz im Bundesbehindertenbeirat führt der Bundesminister oder die Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz oder ein oder eine von ihm oder ihr aus dem Stande der Bediensteten des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz bestellter Vertretung.
+(3) Der oder die Vorsitzende ist berechtigt, Fachleute mit beratender Stimme beizuziehen.
+(4) Die Funktionsperiode des Bundesbehindertenbeirates beträgt fünf Jahre. Nach Ablauf der Funktionsperiode hat der alte Beirat die Geschäfte so lange weiterzuführen, bis der neue Beirat zusammentritt.
+(5) Die Bürogeschäfte des Beirates sind vom Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz zu führen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40215257","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 10","id":"NOR40271109","since":"2024-07-19","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 10. (1) Die im § 9 Abs. 1 Z 2 bis 7 und Z 9 genannten Mitglieder werden vom Bundesminister für Arbeit und Soziales in den Beirat berufen. Das Vorschlagsrecht steht zu:
 - 1. Für die im § 9 Abs. 1 Z 2 genannten Mitglieder den Klubs der im Nationalrat vertretenen Parteien, und wenn kein Klub vorhanden ist, den Abgeordneten der Partei gemeinsam;
@@ -135,75 +152,142 @@ language_status: "official"
 (2) Die Mitgliedschaft im Beirat ist ein unbesoldetes Ehrenamt. Den Mitgliedern (Ersatzmitgliedern) und den gemäß § 9 Abs. 3 beigezogenen Fachleuten gebührt für die Teilnahme an den Sitzungen des Beirates und seiner Ausschüsse der Ersatz der Reise- und Aufenthaltskosten unter Anwendung der für Schöffen und Geschworne geltenden Bestimmungen des Gebührenanspruchsgesetzes 1975, BGBl. Nr. 136.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40100642","since":"2008-10-26","amended_by":"BGBl. I Nr. 109/2008"} -->
+<!-- {"label":"§ 12","id":"NOR40263888","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
-§ 12. (1) Die Sitzungen des Beirates werden vom Vorsitzenden nach Bedarf einberufen, mindestens aber einmal im Jahr. Der Beirat ist auch dann einzuberufen, wenn mindestens ein Drittel seiner Mitglieder dies unter schriftlicher Bekanntgabe des Verhandlungsgegenstandes beantragt.
-(2) Die Einladungen an die Mitglieder sollen mit der Tagesordnung nach Möglichkeit 14 Tage vor der Sitzung zugestellt werden.
-(3) Wenn alle Mitglieder ordnungsgemäß geladen sind, ist der Beirat bei Anwesenheit von mindestens der Hälfte seiner Mitglieder beschlußfähig. Wurden die Mitglieder ordnungsgemäß geladen, ist der Beirat auch dann beschlußfähig, wenn nach Ablauf von 30 Minuten ab dem anberaumten Sitzungsbeginn weniger als die Hälfte der geladenen Mitglieder anwesend ist. Er faßt seine Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
-(4) Der Beirat hat aus seiner Mitte einen Schriftführer zu wählen. Über jede Sitzung ist durch Bedienstete des Bundesministeriums für Arbeit und Soziales ein Protokoll zu führen, das vom Schriftführer und vom Vorsitzenden zu unterfertigen ist. Den Mitgliedern und Ersatzmitgliedern ist eine Protokollausfertigung zu übermitteln.
-(5) Der Bundesminister für Arbeit und Soziales hat ein Mitglied (Ersatzmitglied) von seiner Funktion jedenfalls zu entheben,
+§ 12. (1) Die Sitzungen des Beirates werden vom Vorsitzenden oder von der Vorsitzenden nach Bedarf einberufen, mindestens aber einmal im Jahr. Der Beirat ist auch dann einzuberufen, wenn mindestens ein Drittel seiner Mitglieder dies unter schriftlicher Bekanntgabe des Verhandlungsgegenstandes beantragt.
+(2) Die Einladungen an die Mitglieder sollen mit der Tagesordnung nach Möglichkeit drei Wochen vor der Sitzung zugestellt werden.
+(3) Wenn alle Mitglieder ordnungsgemäß geladen sind, ist der Beirat bei Anwesenheit von mindestens der Hälfte seiner Mitglieder beschlussfähig. Wurden die Mitglieder ordnungsgemäß geladen, ist der Beirat auch dann beschlussfähig, wenn nach Ablauf von 30 Minuten ab dem anberaumten Sitzungsbeginn weniger als die Hälfte der geladenen Mitglieder anwesend ist. Er fasst seine Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden oder der Vorsitzenden. Sofern bei der Beschlussfassung vom Vorschlag der Kommission gemäß § 8a Abs. 3 letzter Satz abgewichen wird, muss dies im Sitzungsprotokoll des Bundesbehindertenbeirates vermerkt und die seitens der Kommission geschäftsordnungsgemäß beschlossene Empfehlung dem Sitzungsprotokoll des Bundesbehindertenbeirates angefügt werden.
+(4) Über jede Sitzung ist durch Bedienstete des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz ein Protokoll zu führen. Den Mitgliedern und Ersatzmitgliedern ist eine Protokollausfertigung zu übermitteln.
+(5) Die Beschlüsse des Bundesbehindertenbeirates sind der Bundesregierung schriftlich zur Kenntnis zu bringen und auf der Website des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz zu veröffentlichen.
+(6) Der Bundesminister oder die Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz hat ein Mitglied (Ersatzmitglied) von seiner Funktion jedenfalls zu entheben,
 - 1. wenn es dies beantragt;
 - 2. wenn jene Stelle, auf deren Vorschlag das Mitglied (Ersatzmitglied) bestellt wurde, die Enthebung beantragt;
 - 3. wenn das Mitglied (Ersatzmitglied) sich der Vernachlässigung seiner Pflichten schuldig gemacht hat.
 
-## § 13a
-<!-- {"label":"§ 13a","id":"NOR40163649","since":"2014-08-12","amended_by":"BGBl. I Nr. 66/2014"} -->
+## § 13
+<!-- {"label":"§ 13","id":"NOR40263936","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 **ABSCHNITT IIa**
-**BERICHT ÜBER DIE LAGE DER BEHINDERTEN MENSCHEN**
-§ 13a. (1) Der Bundesminister für soziale Sicherheit und Generationen hat im Zusammenwirken mit den anderen Mitgliedern der Bundesregierung in regelmäßigen Abständen einen Bericht über die Lage der behinderten Menschen in Österreich zu erstellen.
+**BERICHT DER BUNDESREGIERUNG ÜBER DIE LAGE DER MENSCHEN MIT BEHINDERUNGEN IN ÖSTERREICH**
+§ 13. (1) Der Bundesminister oder die Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz hat im Zusammenwirken mit den anderen Mitgliedern der Bundesregierung in regelmäßigen Abständen einen Bericht über die Lage der Menschen mit Behinderungen in Österreich zu erstellen.
 (2) Im Sinne des § 1 ist insbesondere zu berichten über
-- 1. die Maßnahmen zur Sicherung der bestmöglichen Teilnahme von Menschen mit Behinderung an allen Bereichen des gesellschaftlichen Lebens und deren Auswirkungen,
+- 1. die Maßnahmen zur Sicherung der bestmöglichen Teilnahme von Menschen mit Behinderungen an allen Bereichen des gesellschaftlichen Lebens und deren Auswirkungen,
 - 2. die Auswirkungen des Bundes-Behindertengleichstellungsgesetzes (BGBl. I Nr. 82/2005),
-- 3. die Tätigkeit des Behindertenanwalts (Abschnitt IIb),
-- 4. die in Umsetzung der UN-Konvention „Übereinkommen über die Rechte von Menschen mit Behinderungen“ getroffenen Maßnahmen.
+- 3. die Tätigkeit des Behindertenanwalts oder der Behindertenanwältin (Abschnitt IIb),
+- 4. die in Umsetzung des Übereinkommens der Vereinten Nationen vom 13. Dezember 2006 über die Rechte von Menschen mit Behinderungen (UNBehindertenrechtskonvention, BGBl. III Nr. 105/2006) getroffenen Maßnahmen.
 (3) Die Bundesregierung hat den Bericht dem Nationalrat vorzulegen.
 
-## § 13b
-<!-- {"label":"§ 13b","id":"NOR40066879","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR40263937","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 **ABSCHNITT IIb**
-**BEHINDERTENANWALT**
-§ 13b. Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat einen Anwalt für Gleichbehandlungsfragen für Menschen mit Behinderungen (Behindertenanwalt) zu bestellen.
+**BEHINDERTENANWALT ODER BEHINDERTENANWÄLTIN**
+§ 13a. (1) Beim Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz ist die Funktion eines Anwalts oder einer Anwältin für Gleichbehandlungsfragen für Menschen mit Behinderungen (Behindertenanwalt oder Behindertenanwältin) einzurichten und sind der Behindertenanwalt oder die Behindertenanwältin sowie eine Stellvertretung für den Anwalt oder die Anwältin für Gleichbehandlungsfragen für Menschen mit Behinderungen (stellvertretender Behindertenanwalt:stellvertretende Behindertenanwältin) vom Bundesminister oder von der Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz zu bestellen.
+(2) Zur Führung der laufenden Geschäfte ist vom Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz nach Bedarf in den Landesstellen des Bundesamtes für Soziales und Behindertenwesen ein Büro einzurichten.
+(3) Für die sachlichen und personellen Erfordernisse des Behindertenanwaltes oder der Behindertenanwältin sowie der einzurichtenden Büros in den Landesstellen des Bundesamtes für Soziales und Behindertenwesen hat das Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz aufzukommen, wobei die Grundsätze der Wirkungsorientierung gemäß § 2 Abs. 1 des Bundesgesetzes über die Führung des Bundeshaushaltes (Bundeshaushaltsgesetz 2013 – BHG 2013), BGBl. I Nr. 139/2009, in der jeweils geltenden Fassung zu berücksichtigen sind.
+(4) Die den in den Landesstellen des Bundesamtes für Soziales und Behindertenwesen einzurichtenden Büros zur Dienstleistung zugewiesenen Mitarbeiter oder Mitarbeiterinnen unterliegen der Dienst- und Fachaufsicht durch den Behindertenanwalt oder die Behindertenanwältin.
+
+## § 13b
+<!-- {"label":"§ 13b","id":"NOR40263938","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
+
+**Aufgaben des Behindertenanwalts oder der Behindertenanwältin**
+§ 13b. (1) Der Behindertenanwalt oder die Behindertenanwältin ist zuständig für die Beratung und Unterstützung von Personen, die sich im Sinne des Bundes-Behindertengleichstellungsgesetzes (BGStG), BGBl. I Nr. 82/2005, in der jeweils geltenden Fassung oder der §§ 7a bis 7q des Behinderteneinstellungsgesetzes (BEinstG), BGBl. Nr. 22/1970, in der jeweils geltenden Fassung diskriminiert fühlen. Er oder sie kann zu diesem Zweck Sprechstunden und Sprechtage im gesamten Bundesgebiet abhalten. Der Behindertenanwalt oder die Behindertenanwältin ist in Ausübung seiner oder ihrer Tätigkeit selbständig, unabhängig und an keine Weisungen gebunden.
+(2) Der Behindertenanwalt oder die Behindertenanwältin kann Untersuchungen zum Thema der Diskriminierung von Menschen mit Behinderungen durchführen sowie Berichte veröffentlichen und Empfehlungen zu allen die Diskriminierung von Menschen mit Behinderungen berührenden Fragen abgeben.
+(3) Der Behindertenanwalt oder die Behindertenanwältin kann, falls erforderlich, auf Grund einer behaupteten Diskriminierung eines Menschen mit Behinderung den Arbeitgeber oder die Arbeitgeberin oder den sonst Verantwortlichen oder die sonst Verantwortliche zur Abgabe einer schriftlichen Stellungnahme auffordern. Er oder sie kann auch weitere Auskünfte vom Arbeitgeber oder von der Arbeitgeberin, vom Betriebsrat oder von den Beschäftigten des betroffenen Betriebes oder von sonst Verantwortlichen oder von weiteren Auskunftspersonen einholen. Diese sind verpflichtet, dem Behindertenanwalt oder der Behindertenanwältin die für die Durchführung seiner oder ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
+(4) Vermutet der Behindertenanwalt oder die Behindertenanwältin eine Diskriminierung eines Menschen mit Behinderung, kann er oder sie
+- 1. um Auskunft und Mitwirkung der Bundesverwaltung ersuchen. Das Auskunftsersuchen hat den Sachverhalt der vermuteten Diskriminierung zu enthalten und ist zu begründen, weshalb um Stellungnahme ersucht wird. Die Stellungnahme der Bundesverwaltung hat schriftlich zu erfolgen, wobei der Behindertenanwalt oder die Behindertenanwältin erforderlichenfalls weitere Auskünfte einholen kann.
+- 2. die in Betracht kommenden Träger der Sozialversicherung um Auskunft über die sozialversicherungsrechtliche Beitragsgrundlage sowie über die Beitragsgrundlage nach dem Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetz – BMSVG, BGBl. I Nr. 100/2002, in der jeweils geltenden Fassung von Personen ersuchen, deren Einkommen für die Entscheidung über die vermutete Diskriminierung unbedingt erforderlich sind. Der Behindertenanwalt oder die Behindertenanwältin hat hiezu Namen, Geburtsdatum und Versicherungsnummer der betroffenen Personen sowie Namen der Arbeitgeber oder Arbeitgeberinnen der betroffenen Personen bekannt zu geben. Die in Betracht kommenden Träger der Sozialversicherung sind verpflichtet, dem Behindertenanwalt oder der Behindertenanwältin die für die Durchführung seiner oder ihrer Aufgaben erforderlichen Auskünfte zu erteilen. Die in Betracht kommenden Träger der Sozialversicherung haften nicht für Nachteile, die bei der Erfüllung ihrer Auskunftspflichten auf Grund von Unvollständigkeiten oder Unrichtigkeiten der in ihren Anlagen enthaltenen Daten entstehen. Der Behindertenanwalt oder die Behindertenanwältin ist verpflichtet, über diese ihm oder ihr im Rahmen der Auskunftserteilung bekannt gewordenen Daten Verschwiegenheit zu bewahren. Als Ausnahme davon darf der Behindertenanwalt oder die Behindertenanwältin diese ihm oder ihr im Rahmen der Auskunftserteilung bekannt gewordenen Daten in anonymisierter Form an die von der vermuteten Diskriminierung betroffene Person weitergeben, wenn damit der von der Diskriminierung betroffene Mensch mit Behinderung die Diskriminierung verfolgen kann.
+(5) Ist der Behindertenanwalt oder die Behindertenanwältin der Auffassung, dass eine Diskriminierung eines Menschen mit Behinderung vorliegt, so kann er oder sie ein Anbringen, mit dem die Schlichtung gemäß §§ 14 ff BGStG, BGBl. I Nr. 82/2005, in der jeweils geltenden Fassung begehrt wird, beim Bundesamt für Soziales und Behindertenwesen einbringen.
+(6) Der Behindertenanwalt oder die Behindertenanwältin kann Verbandsklagen nach § 13 BGStG, BGBl. I Nr. 82/2005, in der jeweils geltenden Fassung einbringen.
+(7) Der Behindertenanwalt oder die Behindertenanwältin hat jährlich einen Tätigkeitsbericht an den Bundesminister oder die Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz zu legen sowie dem Bundesbehindertenbeirat (§ 8) mündlich zu berichten. Der Bundesminister oder die Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz hat diesen Bericht dem Nationalrat vorzulegen.
+(8) Der Behindertenanwalt oder die Behindertenanwältin ist zur Verarbeitung von personenbezogenen Daten von natürlichen und juristischen Personen im Sinne der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (DSGVO), ABl. Nr. L 119 vom 04.05.2016 S. 1, zuletzt berichtigt durch ABl. Nr. L 74 vom 04.03.2021 S. 35 ermächtigt, insoweit dies zur Erfüllung der ihm oder ihr gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist.
+- 1. Stammdaten der beratenen oder unterstützten Personen mit Behinderungen:
+  - a) Vornamen und Familiennamen,
+  - b) Sozialversicherungsnummer und Geburtsdatum,
+  - c) Geschlecht,
+  - d) Staatsangehörigkeit, Aufenthalts- und Arbeitsberechtigungen,
+  - e) Adresse des Wohnsitzes oder Aufenthaltsortes,
+  - f) Telefon- und Faxnummer,
+  - g) E-Mail-Adresse.
+- 2. Personenbezogene Daten über wirtschaftliche und soziale Rahmenbedingungen:
+  - a) Familienstand (einschließlich Lebensgemeinschaft),
+  - b) unterhaltsberechtigte Familienangehörige,
+  - c) Ausbildung, Erwerbstätigkeit und Status der Person (erwerbstätig, arbeitslos, Pensionist oder Pensionistin, in Schul- oder Berufsausbildung, selbstversichert, Zugehörigkeit zum Kreis der begünstigten Behinderten, Inhaber oder Inhaberin einer Amtsbescheinigung oder eines Opferausweises),
+  - d) Einkommen (eigenes Einkommen, Partner- oder Partnerinneneinkommen, Haushaltseinkommen),
+  - e) Art, Inhalt, Dauer und Höhe gewährter Förder- und Unterstützungsmaßnahmen.
+- 3. Personenbezogene Daten einer Behinderung:
+  - a) Funktionseinschränkungen,
+  - b) Grad der Behinderung.
+- 4. Allgemeine Kontaktdaten juristischer Personen und sonstiger Unternehmen:
+  - a) Rechtsform,
+  - b) Bezeichnung,
+  - c) Bezeichnung laut Unternehmensregister (UR) der Bundesanstalt Statistik Österreich gemäß § 25 des Bundesstatistikgesetzes 2000, BGBl. I Nr. 163/1999, in der jeweils geltenden Fassung,
+  - d) Firmenbuchnummer,
+  - e) Kennzahl im Unternehmensregister (KUR),
+  - f) Einstufung als juristische Person im Unternehmensregister,
+  - g) Firmensitz,
+  - h) Kontaktinformation.
+- 5. Angaben zu den bei der juristischen Person und bei sonstigen Unternehmen beschäftigten Personen:
+  - a) Arbeitsverträge,
+  - b) nähere Angaben zum Arbeitsverhältnis,
+  - c) Arbeitszeitaufzeichnungen,
+  - d) Abwesenheiten,
+  - e) Gehaltsbelege,
+  - f) Qualifizierungs- und Karriereschritte.
+(9) Die Funktion des Behindertenanwalts oder der Behindertenanwältin ist hauptberuflich auszuüben. Der Behindertenanwalt oder die Behindertenanwältin ist zur gewissenhaften Ausübung der Funktion verpflichtet. Der Behindertenanwalt oder die Behindertenanwältin ist in Zusammenhang mit der Verarbeitung von personenbezogenen Daten Verantwortlicher oder Verantwortliche gemäß Art. 4 Z 7 DSGVO und hat bei der Datenverarbeitung die in Art. 32 DSGVO festgelegten Datensicherheitsmaßnahmen einzuhalten. Der Zugriff auf personenbezogene Daten ist auf den Behindertenanwalt oder die Behindertenanwältin, den stellvertretenden Behindertenanwalt oder die stellvertretende Behindertenanwältin und die Mitarbeiter und Mitarbeiterinnen der Büros nach § 13a Abs. 2 zu beschränken. Alle gespeicherten, personenbezogenen Daten sind unverzüglich zu löschen, wenn sie zur Erfüllung der gesetzlichen Aufgaben nicht mehr erforderlich sind.
+(10) Die Landesstellen des Bundesamtes für Soziales und Behindertenwesen haben den Behindertenanwalt oder die Behindertenanwältin bei der Erfüllung seiner oder ihrer Aufgaben, insbesondere bei der Abhaltung von Sprechtagen, nach Bedarf zu unterstützen.
 
 ## § 13c
-<!-- {"label":"§ 13c","id":"NOR40202316","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 13c","id":"NOR40263939","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
-**Aufgaben des Behindertenanwalts**
-§ 13c. (1) Der Behindertenanwalt ist zuständig für die Beratung und Unterstützung von Personen, die sich im Sinne des Bundes-Behindertengleichstellungsgesetzes (BGStG), BGBl. I Nr. 82/2005, oder der §§ 7a bis 7q des Behinderteneinstellungsgesetzes (BEinstG), BGBl. Nr. 22/1970, in der jeweils geltenden Fassung diskriminiert fühlen. Er kann zu diesem Zweck Sprechstunden und Sprechtage im gesamten Bundesgebiet abhalten. Der Behindertenanwalt ist in Ausübung seiner Tätigkeit selbständig, unabhängig und an keine Weisungen gebunden.
-(2) Der Behindertenanwalt kann Untersuchungen zum Thema der Diskriminierung von Menschen mit Behinderungen durchführen sowie Berichte veröffentlichen und Empfehlungen zu allen die Diskriminierung von Menschen mit Behinderungen berührenden Fragen abgeben.
-(3) Der Behindertenanwalt kann Verbandsklagen im Sinne des § 13 BGStG einbringen.
-(4) Der Behindertenanwalt hat jährlich einen Tätigkeitsbericht an den Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz zu legen sowie dem Bundesbehindertenbeirat (§ 8) mündlich zu berichten. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat diesen Bericht dem Nationalrat vorzulegen.
-(5) Der Behindertenanwalt ist zur Verarbeitung von personenbezogenen Daten im Sinne der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung – DSGVO) ermächtigt, insoweit dies zur Erfüllung der ihm gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Die in Frage kommenden personenbezogenen Datenarten sind insbesondere:
-- 1. Name,
-- 2. Sozialversicherungsnummer und Geburtsdatum,
-- 3. Geschlecht,
-- 4. Grad der Behinderung sowie
-- 5. medizinische Gutachten.
+**Bestellung und Besoldung des Behindertenanwalts oder der Behindertenanwältin**
+§ 13c. (1) Der Behindertenanwalt oder die Behindertenanwältin ist auf die Dauer von fünf Jahren zu bestellen. Durch die Bestellung zum Behindertenanwalt oder zur Behindertenanwältin wird die dienstrechtliche Stellung eines oder einer öffentlich-rechtlich oder vertraglich beschäftigten Bundesbediensteten nicht verändert.
+(2) Für die Dauer der Verwendung als Behindertenanwalt oder Behindertenanwältin gebührt eine fixe Bezahlung
+- 1. des oder der öffentlich-rechtlich beschäftigten Bundesbediensteten in der Höhe gemäß § 31 Abs. 2 Z 1 des Bundesgesetzes vom 29. Feber 1956 über die Bezüge der Bundesbeamten (Gehaltsgesetz 1956 – GehG), BGBl. Nr. 54/1956, in der jeweils geltenden Fassung;
+- 2. des oder der vertraglich beschäftigten Bundesbediensteten in der Höhe gemäß § 74 Abs. 2 Z 1 des Bundesgesetzes vom 17. März 1948 über das Dienst- und Besoldungsrecht der Vertragsbediensteten des Bundes (Vertragsbedienstetengesetz 1948 – VBG), BGBl. Nr. 86/1948, in der jeweils geltenden Fassung.
+Der Behindertenanwalt oder die Behindertenanwältin hat Anspruch auf den Ersatz der Reise- und Aufenthaltskosten unter Anwendung der Reisegebührenvorschrift 1955, BGBl. Nr. 133/1955, in der jeweils geltenden Fassung.
+(3) Durch die Bestellung einer nicht in einem öffentlich-rechtlichen oder vertraglichen Bundesdienstverhältnis stehenden Person zum Behindertenanwalt oder zur Behindertenanwältin wird ein auf die Dauer der Funktion gemäß Abs. 1 befristetes vertragliches Dienstverhältnis zum Bund nach dem Bundesgesetz vom 17. März 1948 über das Dienst- und Besoldungsrecht der Vertragsbediensteten des Bundes (Vertragsbedienstetengesetz 1948 – VBG), BGBl. Nr. 86/1948, in der jeweils geltenden Fassung begründet, wobei eine Bezahlung nach Maßgabe des Abs. 2 Z 2 und ein Ersatz der Reise- und Aufenthaltskosten nach Maßgabe des Abs. 2 letzter Satz gebührt.
+(4) Der Bundesminister oder die Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz hat vor Bestellung und vor Weiterbestellung eines Behindertenanwalts oder einer Behindertenanwältin die Funktion unter sinngemäßer Anwendung der §§ 1 und 5 Abs. 2, 2a, 3, 4 und 8 sowie § 6 des Bundesgesetzes vom 25. Jänner 1989 über die Ausschreibung bestimmter Funktionen und Arbeitsplätze sowie die Besetzung von Planstellen im Bundesdienst und über die Änderung des Bundes-Personalvertretungsgesetzes (Ausschreibungsgesetz 1989 – AusG), BGBl. Nr. 85/1989, in der jeweils geltenden Fassung öffentlich auszuschreiben. Menschen mit Behinderungen sind ausdrücklich zur Bewerbung einzuladen. Bei Weiterbestellung ist § 4 Abs. 4 des Bundesgesetzes vom 17. März 1948 über das Dienst- und Besoldungsrecht der Vertragsbediensteten des Bundes (Vertragsbedienstetengesetz 1948 – VBG), BGBl. Nr. 86/1948, in der jeweils geltenden Fassung nicht anzuwenden; durch die Weiterbestellung wird, wenn in der vorangegangenen Funktionsperiode das Dienstverhältnis befristet war, neuerlich ein befristetes Dienstverhältnis begründet.
+(5) Zum Behindertenanwalt oder zur Behindertenanwältin kann nur bestellt werden, wer volle Handlungsfähigkeit besitzt.
+(6) Zur Beurteilung der Eignung für die Funktion des Behindertenanwaltes oder der Behindertenanwältin sind nachstehende Kriterien mit gleicher Gewichtung heranzuziehen:
+- 1. besondere Erfahrungen und Kenntnisse auf den Gebieten der Belange von Menschen mit Behinderungen, wie insbesondere des Gleichbehandlungsrechts und des Arbeits- und Sozialrechts sowie Kenntnisse im Hinblick auf die Aufgabengebiete des Behindertenanwalts oder der Behindertenanwältin, der öffentlichen Verwaltung und Erfahrung mit Öffentlichkeitsarbeit;
+- 2. Managementkompetenzen, wie insbesondere Führungs- und Managementerfahrung, Organisationstalent, strategisches Denken, Zielorientiertheit und Entscheidungsfähigkeit;
+- 3. sozial-kommunikative Kompetenzen, wie insbesondere Eignung zur Menschenführung, Kommunikationsfähigkeit, Verhandlungsfähigkeit und Teamfähigkeit;
+Bei gleicher Eignung ist einem Menschen mit Behinderungen bei der Bestellung der Vorzug zu geben.
+(7) Der Österreichische Behindertenrat hat mit denjenigen Bewerbern oder Bewerberinnen, die seitens des Österreichischen Behindertenrats in die engere Wahl gezogen werden, ein öffentliches Hearing durchzuführen. Zu diesem Zweck ist der Bundesminister oder die Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz ermächtigt, die Bewerbungsunterlagen einschließlich personenbezogener Daten an den Österreichischen Behindertenrat zu übermitteln. Zur Beurteilung der Eignung der Bewerber oder Bewerberinnen ist eine Kommission durch den Österreichischen Behindertenrat zu bilden. Bei der Auswahl der Kommissionsmitglieder ist seitens des Österreichischen Behindertenrats darauf hinzuwirken, dass ein ausgewogenes Verhältnis hinsichtlich Geschlecht und Behinderungsform vorliegt. Der Österreichische Behindertenrat führt das öffentliche Hearing unabhängig und weisungsfrei durch. Nach Durchführung des öffentlichen Hearings ist dem Bundesminister:der Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz innerhalb von drei Monaten, ab dem Ablauf der Bewerbungsfrist, ein begründetes, barrierefreies Gutachten vorzulegen. Der Österreichische Behindertenrat ist Verantwortlicher gemäß Art. 4 Z 7 DSGVO und hat bei der Datenverarbeitung die in Art. 32 DSGVO festgelegten Datensicherheitsmaßnahmen einzuhalten. Alle gespeicherten, personenbezogenen Daten sind unverzüglich zu löschen, wenn sie zur Erfüllung der gesetzlichen Aufgaben nicht mehr erforderlich sind.
+(8) Das Gutachten hat insbesondere zu enthalten:
+- 1. die Angabe, welche der Bewerber oder Bewerberinnen als nicht geeignet und welche Bewerber oder Bewerberinnen als geeignet anzusehen sind und
+- 2. welche von den geeigneten Bewerber oder Bewerberinnen bezogen auf die in der Ausschreibung gewichteten besonderen Kenntnisse und Fähigkeiten in höchstem, welche in hohem und welche in geringerem Ausmaß geeignet sind.
+(9) Der Bundesminister oder die Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz hat in geeigneter Form zu veröffentlichen:
+- 1. geschlechterweise aufgeschlüsselt die Anzahl der im Gutachten für die Ausübung der ausgeschriebenen Funktion als geeignet angesehenen Bewerber oder Bewerberinnen gegliedert nach dem Ausmaß ihrer Eignung,
+- 2. die Vornamen und Familiennamen der Mitglieder der Kommission.
+Zusätzlich haben die Veröffentlichungen auf der elektronischen Verlautbarungs- und Informationsplattform des Bundes (EVI) zu erfolgen oder sind diese darauf zugänglich zu machen. Diese Veröffentlichungen haben nach Erstattung des Gutachtens an den Bundesminister oder die Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz zu erfolgen.
+(10) Bewerber oder Bewerberinnen haben keinen Rechtsanspruch auf Bestellung mit der ausgeschriebenen Funktion. Sie haben keine Parteistellung. Nach der Vergabe der Funktion hat der Bundesminister oder die Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz alle Bewerber oder Bewerberinnen, die nicht berücksichtigt worden sind, hievon formlos zu verständigen.
+(11) Der Bundesminister oder die Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz hat die Veröffentlichung gemäß Abs. 9 durch Angabe des Namens der Person zu ergänzen, die zum Behindertenanwalt oder zur Behindertenanwältin bestellt wurde. Die Veröffentlichungen haben gleichzeitig mindestens einen Monat und maximal sechs Monate ersichtlich zu bleiben.
+(12) Der Bundesminister oder die Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz hat nach Einlangen der Bewerbungen und vor der Bestellung des Behindertenanwalts oder der Behindertenanwältin nach Durchführung des Hearings durch den Österreichischen Behindertenrat den Bundesbehindertenbeirat (§ 8) anzuhören.
 
 ## § 13d
-<!-- {"label":"§ 13d","id":"NOR40205183","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
+<!-- {"label":"§ 13d","id":"NOR40263940","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
-**Bestellung des Behindertenanwalts**
-§ 13d. (1) Der Behindertenanwalt ist auf die Dauer von vier Jahren zu bestellen. Eine Wiederbestellung ist zulässig. Nach Ablauf der vierjährigen Funktionsperiode hat der amtierende Behindertenanwalt die Geschäfte so lange weiterzuführen, bis ein neuer Behindertenanwalt bestellt ist. Die Zeit der Weiterführung der Geschäfte durch den amtierenden Behindertenanwalt zählt auf die Funktionsperiode des neu bestellten Behindertenanwalts.
-(2) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat vor Bestellung (vor der Wiederbestellung) eines Behindertenanwalts die Funktion öffentlich auszuschreiben. Menschen mit Behinderung sind ausdrücklich zur Bewerbung einzuladen.
-(3) Zum Behindertenanwalt kann nur bestellt werden, wer volle Handlungsfähigkeit besitzt und folgende Voraussetzungen aufweist:
-- 1. besondere Erfahrungen und Kenntnisse auf den Gebieten der Belange von Menschen mit Behinderung, der Gleichbehandlung und der entsprechenden Rechtsvorschriften,
-- 2. Kenntnisse des Arbeits- und Sozialrechts,
-- 3. praktische Erfahrungen im Hinblick auf die Aufgabengebiete des Behindertenanwalts.
-Bei gleicher sonstiger Eignung ist einem Menschen mit Behinderung bei der Bestellung der Vorzug zu geben.
-(4) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat nach Einlangen der Bewerbungen und vor der Bestellung (vor der Wiederbestellung) des Behindertenanwalts den Bundesbehindertenbeirat (§8) anzuhören. Die im § 10 Abs. 1 Z 6 genannte Vereinigung hat mit den in die engere Wahl gezogenen Bewerbern/Bewerberinnen ein öffentliches Hearing durchzuführen.
-(5) Der Behindertenanwalt ist zur gewissenhaften Ausübung seiner Funktion und – sofern er nicht der Amtsverschwiegenheit gemäß Art. 20 BVG unterliegt – zur Verschwiegenheit über alle ihm in Ausübung seiner Tätigkeit bekannt gewordenen Geschäfts- und Betriebsgeheimnisse sowie privaten personenbezogenen Daten und Familienverhältnisse verpflichtet.
-(6) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat den Behindertenanwalt von seiner Funktion zu entheben, wenn dieser die Enthebung beantragt oder die Pflichten seiner Funktion vernachlässigt.
-(7) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat einen Bediensteten seines Ressorts als Stellvertreter des Behindertenanwalts zu bestellen, der diesen im Fall einer aus einem wichtigen Grund eingetretenen vorübergehenden Verhinderung für die Dauer von höchstens 12 Monaten vertritt. Der Behindertenanwalt hat seine Verhinderung dem Bundesminister für Arbeit, Soziales und Konsumentenschutz mitzuteilen. Die Abs. 3 bis 6, § 13c und § 13e Abs. 2 sind anzuwenden.
+**Funktionsdauer und Enthebung**
+§ 13d. (1) Die Funktion des Behindertenanwalts oder der Behindertenanwältin endet
+- 1. mit Ablauf der Funktionsperiode, wenn keine Weiterbestellung erfolgt,
+- 2. mit Auflösung des Dienstverhältnisses,
+- 3. mit Ausscheiden aus dem Dienststand,
+- 4. mit der Enthebung vom Amt,
+- 5. mit Ablauf des Monats, in dem er oder sie das 65. Lebensjahr vollendet.
+(2) Der Bundesminister oder die Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz hat den Behindertenanwalt oder die Behindertenanwältin von seiner oder ihrer Funktion zu entheben, wenn er oder sie
+- 1. schriftlich darum ersucht,
+- 2. sich Verfehlungen von solcher Art und Schwere zu Schulden kommen lässt, dass die weitere Ausübung seiner oder ihrer Funktion den Interessen der Funktion abträglich wäre.
 
 ## § 13e
-<!-- {"label":"§ 13e","id":"NOR40163651","since":"2014-08-12","amended_by":"BGBl. I Nr. 66/2014"} -->
+<!-- {"label":"§ 13e","id":"NOR40263943","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
-**Geschäftsführung und Kosten**
-§ 13e. (1) Zur Führung der laufenden Geschäfte ist beim Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz ein Büro einzurichten. Für die sachlichen und personellen Erfordernisse hat das Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz aufzukommen. Die Landesstellen des Bundesamtes für Soziales und Behindertenwesen haben den Behindertenanwalt bei der Erfüllung seiner Aufgaben, insbesondere bei der Abhaltung von Sprechtagen, nach Bedarf zu unterstützen.
-(2) Steht der Behindertenanwalt im aktiven Bundesdienst, steht ihm unter Fortzahlung seiner Dienstbezüge die zur Erfüllung seiner Aufgaben notwendige freie Zeit zu; die Inanspruchnahme ist dem Dienstvorgesetzten mitzuteilen. Er hat Anspruch auf den Ersatz der Reisegebühren nach den für ihn geltenden Vorschriften.
-(3) In allen anderen Fällen gebührt ihm neben dem Ersatz der Reise- und Aufenthaltskosten unter sinngemäßer Anwendung der für Schöffen und Geschworene geltenden Bestimmungen des Gebührenanspruchsgesetzes 1975, BGBl. Nr. 136, für seine Tätigkeit eine Aufwandsentschädigung in Höhe von 70% des Ausgangsbetrages gemäß § 2 des Bundesgesetzes über die Bezüge der obersten Organe des Bundes, der Mitglieder des Nationalrates und des Bundesrates und die von Österreich entsandten Mitglieder des Europäischen Parlaments (Bundesbezügegesetz-BBezG), BGBl. I Nr. 64/1997.
+**Aufgaben und Bestellung des stellvertretenden Behindertenanwalts oder der stellvertretenden Behindertenanwältin**
+§ 13e. (1) Der Bundesminister oder die Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz hat einen Bediensteten oder eine Bedienstete seines oder ihres Ressorts als Stellvertreter oder Stellvertreterin des Behindertenanwalts oder der Behindertenanwältin für die Dauer von fünf Jahren zu bestellen. Nach Ablauf der fünfjährigen Funktionsperiode hat der stellvertretende Behindertenanwalt oder die stellvertretende Behindertenanwältin die Vertretungsfunktion so lange weiter auszuüben, bis ein neuer stellvertretender Behindertenanwalt oder eine neue stellvertretende Behindertenanwältin bestellt ist.
+(2) Der stellvertretende Behindertenanwalt oder die stellvertretende Behindertenanwältin vertritt den Behindertenanwalt oder die Behindertenanwältin in Fällen einer längerfristigen, durchgehenden Verhinderung. Der Behindertenanwalt oder die Behindertenanwältin oder das Büro des Behindertenanwaltes oder der Behindertenanwältin hat seine oder ihre Verhinderung unverzüglich dem Bundesminister oder der Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz mitzuteilen.
+(3) Der stellvertretende Behindertenanwalt oder die stellvertretende Behindertenanwältin steht im Falle der Vertretung des Behindertenanwalts oder der Behindertenanwältin unter Fortzahlung seiner oder ihrer Dienstbezüge die zur Erfüllung seiner oder ihrer Aufgaben notwendige freie Zeit zu und gebührt ihm:ihr im Falle einer längerfristigen durchgehenden Vertretung gemäß §§ 36b und 37 des Bundesgesetzes vom 29. Feber 1956 über die Bezüge der Bundesbeamten (Gehaltsgesetz 1956 – GehG), BGBl. Nr. 54/1956, in der jeweils geltenden Fassung beziehungsweise § 74 Abs. 6 des Bundesgesetzes vom 17. März 1948 über das Dienst- und Besoldungsrecht der Vertragsbediensteten des Bundes (Vertragsbedienstetengesetz 1948 – VBG), BGBl. Nr. 86/1948, in der jeweils geltenden Fassung eine Aufzahlung unter Berücksichtigung des § 13c Abs. 2 und der Ersatz der Reise- und Aufenthaltskosten nach Maßgabe des § 13c Abs. 2 letzter Satz; die Inanspruchnahme ist dem oder der Dienst- und Fachvorgesetzten mitzuteilen.
+(4) § 13b sowie § 13c Abs. 4 bis 12 sind für den stellvertretenden Behindertenanwalt oder die stellvertretende Behindertenanwältin mit der Maßgabe anzuwenden, dass die Ausschreibung ressortintern zu erfolgen hat, wobei in die gemäß § 13c Abs. 7 zu bildende Kommission des Österreichischen Behindertenrats der Behindertenanwalt oder die Behindertenanwältin als zusätzliches stimmberechtigtes Mitglied zu berufen ist.
 
 ## § 13f
 <!-- {"label":"§ 13f","id":"NOR40198313","since":"2018-01-01","amended_by":"BGBl. I Nr. 155/2017"} -->
@@ -245,10 +329,10 @@ als stimmberechtigte Mitglieder, darüber hinaus je ein Vertreter des Bundesmini
 § 13i. In Angelegenheiten, die in Gesetzgebung Bundessache und in Vollziehung Landessache sind, sind die Aufgaben gemäß § 13g Abs. 1 und 2 von den in Ausführung des § 13h geschaffenen oder benannten Stellen wahrzunehmen.
 
 ## § 13j
-<!-- {"label":"§ 13j","id":"NOR40198317","since":"2018-01-01","amended_by":"BGBl. I Nr. 155/2017"} -->
+<!-- {"label":"§ 13j","id":"NOR40263941","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 **Bestellung der Mitglieder**
-§ 13j. (1) Die Mitglieder (Ersatzmitglieder) des Ausschusses werden vom Bundesminister für Arbeit, Soziales und Konsumentenschutz bestellt. Das Vorschlagsrecht für die Mitglieder (Ersatzmitglieder) gemäß § 13g Abs. 1 Z 1 bis 4 kommt der in § 10 Abs. 1 Z 6 genannten Dachorganisation zu. § 10 Abs. 2 ist dabei sinngemäß anzuwenden. Für jedes Ausschussmitglied sind Ersatzmitglieder in der erforderlichen Anzahl zu bestellen.
+§ 13j. (1) Die Mitglieder (Ersatzmitglieder) des Ausschusses werden vom Bundesminister für Arbeit, Soziales und Konsumentenschutz bestellt. Das Vorschlagsrecht für die Mitglieder (Ersatzmitglieder) gemäß § 13g Abs. 1 Z 1 bis 4 kommt dem Österreichischen Behindertenrat zu. § 10 Abs. 2 ist dabei sinngemäß anzuwenden. Für jedes Ausschussmitglied sind Ersatzmitglieder in der erforderlichen Anzahl zu bestellen.
 (2) Im Vorfeld der Bestellung sind durch die in Abs. 1 genannte Organisation Konsultationen mit anderen im Behindertenbereich tätigen Organisationen, insbesondere auch der Selbstbestimmt-Leben-Bewegung, und dem amtierenden Monitoringausschuss zu führen. Die Auswahl der Mitglieder (Ersatzmitglieder) hat möglichst ausgewogen und nach objektiven, pluralistischen und partizipativen Kriterien zu erfolgen.
 (3) Mitglied (Ersatzmitglied) des Ausschusses kann nur sein, wer die Voraussetzungen für die Berufung in den Bundesbehindertenbeirat erfüllt (§ 11).
 (4) Die stimmberechtigten Mitglieder wählen für die Dauer der Funktionsperiode mit einfacher Mehrheit aus ihrer Mitte einen Vorsitzenden und mindestens einen Stellvertreter. Der Vorsitzende und dessen Stellvertreter können jeweils mit Zweidrittelmehrheit abgewählt werden.
@@ -340,12 +424,12 @@ Vor der Enthebung eines Mitglieds (Ersatzmitglieds) ist der Monitoringausschuss 
 § 21. Der Bundesminister für Arbeit und Soziales kann dem Bundesamt für Soziales und Behindertenwesen zur Erreichung des im § 1 umschriebenen Zieles weitere Aufgaben aus den Sachgebieten übertragen, die dem Bundesministerium für Arbeit und Soziales in der Anlage zu § 2 des Bundesministeriengesetzes 1986, BGBl. Nr. 76, in der jeweils geltenden Fassung zugewiesen sind.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40248418","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 22","id":"NOR40263944","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 **ABSCHNITT IV**
 **UNTERSTÜTZUNGSFONDS FÜR MENSCHEN MIT BEHINDERUNG**
 **Fonds, Begünstigte**
-§ 22. (1) Zur besonderen Hilfe für Menschen mit Behinderung wird ein Fonds errichtet. Dieser Fonds trägt die Bezeichnung „Unterstützungsfonds für Menschen mit Behinderung“. Zuwendungen aus dem Fonds können Menschen mit Behinderung gewährt werden, die durch ein insbesondere mit ihrer Behinderung im Zusammenhang stehendes Ereignis in eine soziale Notlage geraten sind, sofern rasche Hilfestellung die Notlage zu mildern oder zu beseitigen vermag. Vor Gewährung einer Zuwendung von mehr als 1 817 Euro ist die Vereinigung, auf die die Voraussetzungen des § 10 Abs. 1 Z 6 zutreffen, anzuhören. Projekte und Maßnahmen gemäß § 33 können mit Mitteln gemäß § 28 Abs. 2 gefördert werden.
+§ 22. (1) Zur besonderen Hilfe für Menschen mit Behinderung wird ein Fonds errichtet. Dieser Fonds trägt die Bezeichnung „Unterstützungsfonds für Menschen mit Behinderung“. Zuwendungen aus dem Fonds können Menschen mit Behinderung gewährt werden, die durch ein insbesondere mit ihrer Behinderung im Zusammenhang stehendes Ereignis in eine soziale Notlage geraten sind, sofern rasche Hilfestellung die Notlage zu mildern oder zu beseitigen vermag. Vor Gewährung einer Zuwendung von mehr als 1 817 Euro ist der Österreichische Behindertenrat anzuhören. Projekte und Maßnahmen gemäß § 33 können mit Mitteln gemäß § 28 Abs. 2 gefördert werden.
 (2) Empfänger von Zuwendungen aus dem Fonds können nur sein:
 - 1. behinderte Menschen, die österreichische Staatsbürger sind oder ihren ständigen Aufenthalt im Bundesgebiet haben;
 - 2. Personen, die nach dem Ableben eines behinderten Menschen Kosten zu tragen haben, für die eine Zuwendung gemäß Z 1 beantragt war und auch in Betracht gekommen wäre, sofern dadurch eine soziale Härte beseitigt werden kann;
@@ -382,13 +466,14 @@ Vor der Enthebung eines Mitglieds (Ersatzmitglieds) ist der Monitoringausschuss 
 § 27. Die Ansuchen um Gewährung von Zuwendungen sind unter Anschluss der Nachweise für das Vorliegen der Voraussetzungen beim Bundesministerium für Arbeit, Soziales und Konsumentenschutz, beim Bundesamt für Soziales und Behindertenwesen oder bei einem Rehabilitationsträger gemäß § 3 einzubringen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40248419","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 28","id":"NOR40263945","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 **Mittel**
 § 28. (1) Die Mittel des Fonds werden insbesondere aufgebracht durch
 - 1. Zuwendungen, Schenkungen, Erbschaften und Vermächtnisse sowie
 - 2. Zinsen und sonstige Erträgnisse des Fondsvermögens.
 (2) Zur Erfüllung der Aufgaben des Fonds gemäß § 33 werden die erforderlichen Mittel insbesondere durch Zuwendungen aus allgemeinen Budgetmitteln des Bundeshaushalts in Höhe von je 50 Mio. Euro in den Jahren 2023 und 2024 aufgebracht.
+(3) Zusätzlich zu den gemäß Abs. 2 zur Verfügung gestellten Mitteln werden zur Erfüllung der Aufgaben des Fonds gemäß § 33 aus allgemeinen Budgetmitteln des Bundeshaushalts Mittel in Höhe von 50 Mio. Euro dem Fonds zugewiesen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40035671","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
@@ -415,19 +500,19 @@ Vor der Enthebung eines Mitglieds (Ersatzmitglieds) ist der Monitoringausschuss 
 § 32. Der aus der Vollziehung der Bestimmungen über den Unterstützungsfonds für Menschen mit Behinderung erwachsende Verwaltungsaufwand ist vom Bund zu tragen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40248422","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 33","id":"NOR40263946","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 **Förderung von Teilhabeprojekten**
-§ 33. Die Mittel des Fonds gemäß § 28 Abs. 2 können für Projekte und Maßnahmen von gemeinnützigen Organisationen, Gebietskörperschaften, Gemeindeverbänden und Fonds öffentlichen Rechts gewährt werden, wenn diese zur Umsetzung des Übereinkommens über die Rechte von Menschen mit Behinderungen sowie des Fakultativprotokolls zum Übereinkommen über die Rechte von Menschen mit Behinderungen, BGBl. III Nr. 155/2008, verwendet werden und von überregionaler Bedeutung sind. Solche Projekte sind insbesondere:
+§ 33. Die Mittel des Fonds gemäß § 28 Abs. 2 und 3 können für Projekte und Maßnahmen von gemeinnützigen Organisationen, Gebietskörperschaften, Gemeindeverbänden und Fonds öffentlichen Rechts gewährt werden, wenn diese zur Umsetzung des Übereinkommens über die Rechte von Menschen mit Behinderungen sowie des Fakultativprotokolls zum Übereinkommen über die Rechte von Menschen mit Behinderungen, BGBl. III Nr. 155/2008, verwendet werden und von überregionaler Bedeutung sind. Solche Projekte sind insbesondere:
 - 1. Maßnahmen zur Qualitätssicherung,
 - 2. Öffentlichkeitsarbeit zur Bewusstseinsbildung für Anliegen von Menschen mit Behinderungen und
 - 3. innovative Maßnahmen zur Harmonisierung der Projekte und Angebote im Bereich der Behindertenhilfe.
 
 ## § 39a
-<!-- {"label":"§ 39a","id":"NOR40198310","since":"2018-01-01","amended_by":"BGBl. I Nr. 155/2017"} -->
+<!-- {"label":"§ 39a","id":"NOR40263947","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
-**Abschnitt Va**
-**Assistenzhunde, Therapiebegleithunde**
+**ABSCHNITT Va**
+**ASSISTENZHUNDE, THERAPIEBEGLEITHUNDE**
 § 39a. (1) Ein Assistenzhund ist ein Hund, der sich bei Nachweis der erforderlichen Gesundheit und seiner wesensmäßigen Eignung sowie nach Absolvierung einer speziellen Ausbildung – vor allem im Hinblick auf Sozial- und Umweltverhalten, Unterordnung und spezifische Hilfeleistungen – besonders zur Unterstützung eines Menschen mit Behinderung eignet.
 (2) Assistenzhunde sollen zum Zwecke der Erweiterung der Selbstbestimmung und Teilhabe von Menschen mit Behinderung in allen Lebensbereichen eingesetzt werden und dauernd bei der betroffenen Person leben. Darüber hinaus leisten sie einen wertvollen Beitrag zur Kommunikation und zum Abbau von einstellungsmäßigen Barrieren.
 (3) Als Assistenzhunde gelten Blindenführhunde, Servicehunde und Signalhunde nach Maßgabe der Absätze 4 bis 6 und 7.
@@ -436,10 +521,10 @@ Vor der Enthebung eines Mitglieds (Ersatzmitglieds) ist der Monitoringausschuss 
 (6) Der Signalhund soll dazu beitragen, die Wahrnehmungsprobleme gehörloser Personen und von Menschen mit schwerer Hörbehinderung auszugleichen. Signalhunde werden speziell dafür ausgebildet, Geräusche und Laute durch physische Berührung anzuzeigen. Als Signalhunde werden auch Hunde bezeichnet, die Menschen mit chronischen Erkrankungen bei damit verbundenen gefährdenden Zuständen unterstützen und Veränderungen des Stoffwechsels sowie der Körperhaltung, die auf eine bevorstehende gesundheitsgefährdende Situation hindeuten, frühzeitig wahrnehmen und anzeigen. Es handelt sich dabei insbesondere um Hunde, die speziell für Menschen mit Diabetes, Epilepsie oder einer anderen neurologischen Beeinträchtigung eingesetzt werden.
 (6a) Der Therapiebegleithund ist ein mit seinem Halter und seiner Halterin für die therapeutische Arbeit ausgebildeter und geprüfter Hund, der durch gezielten Einsatz positive Auswirkungen auf das Erleben und Verhalten von Menschen mit Behinderung erzielen soll. Der Hund hilft durch seine Anwesenheit und ist Teil des therapeutischen Konzepts.
 (7) Hunde, die Aufgaben aus mehreren Bereichen erfüllen, werden nach der Hauptfunktion bezeichnet.
-(8) Voraussetzung für die Bezeichnung als „Assistenzhund“ und hinsichtlich der Gewährung einer finanziellen Unterstützung aus öffentlichen Mitteln zu dessen Anschaffung ist die positive Beurteilung durch ein gemeinsames Gutachten von Sachverständigen, zu denen jedenfalls eine Person mit Behinderung gehören muss, die selber einen Hund in dem jeweiligen bzw. in einem ähnlichen Einsatzbereich nutzt. Bei dieser Beurteilung ist vor allem auf Gesundheit, Sozial- und Umweltverhalten, Unterordnung, spezifische Hilfeleistungen im jeweiligen Einsatzbereich sowie auf das funktionierende Zusammenspiel des Menschen mit Behinderung mit dem Hund Bedacht zu nehmen.
-(8a) Voraussetzung für die Bezeichnung als „Therapiebegleithund“ ist eine Ausbildung und die positive Beurteilung durch ein Gutachten von Sachverständigen. Bei dieser Beurteilung ist vor allem auf Gesundheit, Sozial- und Umweltverhalten, Unterordnung, Kontrollierbarkeit und auf das funktionierende Zusammenspiel mit Menschen mit Behinderung sowie mit dem eigenen Halter oder der eigenen Halterin Bedacht zu nehmen.
+(8) Voraussetzung für die Bezeichnung als „Assistenzhund“ und hinsichtlich der Gewährung einer finanziellen Unterstützung aus öffentlichen Mitteln zu dessen Anschaffung ist eine Ausbildung des Assistenzhundes und des Assistenzhundehalters oder der Assistenzhundehalterin, sowie die positive Beurteilung durch ein gemeinsames Gutachten von Sachverständigen, zu denen jedenfalls eine Person mit Behinderung gehören muss, die selber einen Hund in dem jeweiligen bzw. in einem ähnlichen Einsatzbereich nutzt. Bei dieser Beurteilung ist vor allem auf Gesundheit, Sozial- und Umweltverhalten, Unterordnung, spezifische Hilfeleistungen im jeweiligen Einsatzbereich sowie auf das funktionierende Zusammenspiel des Menschen mit Behinderung mit dem Hund Bedacht zu nehmen.
+(8a) Voraussetzung für die Bezeichnung als „Therapiebegleithund“ ist eine Ausbildung des Therapiebegleithundes und des Therapiebegleithundehalters oder der Therapiebegleithundehalterin, sowie die positive Beurteilung durch ein Gutachten von Sachverständigen. Bei dieser Beurteilung ist vor allem auf Gesundheit, Sozial- und Umweltverhalten, Unterordnung, Kontrollierbarkeit und auf das funktionierende Zusammenspiel mit Menschen mit Behinderung sowie mit dem eigenen Halter oder der eigenen Halterin Bedacht zu nehmen.
 (9) Die Halter/die Halterinnen von Assistenzhunden und Therapiebegleithunden haben dafür Sorge zu tragen, den Hund artgerecht zu versorgen, die Fertigkeiten mit ihrem Hund zu trainieren, Vorsorge für Pausen und Freizeit des Hundes zu treffen, alles für die Gesundheiterhaltung des Hundes beizutragen, eine regelmäßige gesundheitliche Kontrolle des Hundes durchzuführen und die Unterordnung als Basisanforderung regelmäßig zu üben. Die Vergabe einer Förderung aus öffentlichen Mitteln beinhaltet daher auch die vertragliche Vereinbarung zwischen Ausbildungsstelle und Assistenzhundehalter zu regelmäßigen Maßnahmen der Qualitätssicherung.
-(10) Mit der Beurteilung von Assistenzhunden und Therapiebegleithunden ist eine Institution zu beauftragen, die eigene wissenschaftliche Tätigkeit im Bereich Veterinärmedizin, Ethik in der Mensch-Tier-Beziehung und Kognitionsforschung betreibt. Nähere Bestimmungen über die Kriterien zur Beurteilung sowie die Anforderungen an die die Beurteilung durchführende Stelle sowie die Qualitätssicherungsmaßnahmen von Assistenzhunden und Therapiebegleithunden sind vom Bundesminister für Arbeit, Soziales und Konsumentenschutz in Form von Richtlinien festzulegen. Diese Richtlinien haben im Bundesministerium für Arbeit, Soziales und Konsumentenschutz sowie bei allen Rehabilitationsträgern (§ 3) zur Einsichtnahme aufzuliegen.
+(10) Mit der Beurteilung von Assistenzhunden und Therapiebegleithunden ist eine Institution zu beauftragen, die eigene wissenschaftliche Tätigkeit im Bereich Veterinärmedizin, Ethik in der Mensch-Tier-Beziehung und Kognitionsforschung betreibt. Nähere Bestimmungen über die Kriterien zur Beurteilung und Ausbildung, die Anforderungen an die die Beurteilung durchführende Stelle sowie die Qualitätssicherungsmaßnahmen von Assistenzhunden und Therapiebegleithunden sind vom Bundesminister oder von der Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz in Form von Richtlinien festzulegen. Diese Richtlinien sind auf der Website des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz zu veröffentlichen.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40035675","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
@@ -465,15 +550,16 @@ Vor der Enthebung eines Mitglieds (Ersatzmitglieds) ist der Monitoringausschuss 
 (3) Entspricht ein Behindertenpasswerber oder der Inhaber eines Behindertenpasses ohne triftigen Grund einer schriftlichen Aufforderung zum Erscheinen zu einer zumutbaren ärztlichen Untersuchung nicht, verweigert er eine für die Entscheidungsfindung unerlässliche ärztliche Untersuchung oder weigert er sich, die zur Durchführung des Verfahrens unerlässlichen Angaben zu machen, ist das Verfahren einzustellen. Er ist nachweislich auf die Folgen seines Verhaltens hinzuweisen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40190951","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 42","id":"NOR40263948","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
-§ 42. (1) Der Behindertenpass hat den Vornamen sowie den Familiennamen, das Geburtsdatum eine allfällige Versicherungsnummer und den festgestellten Grad der Behinderung oder der Minderung der Erwerbsfähigkeit zu enthalten und ist mit einem Lichtbild auszustatten. Zusätzliche Eintragungen, die dem Nachweis von Rechten und Vergünstigungen dienen, sind auf Antrag des behinderten Menschen zulässig. Die Eintragung ist vom Bundesamt für Soziales und Behindertenwesen vorzunehmen.
+§ 42. (1) Der Behindertenpass ist ein amtlicher Lichtbildausweis und hat den Vornamen sowie den Familiennamen, das Geburtsdatum und den festgestellten Grad der Behinderung zu enthalten und ist mit einem Lichtbild auszustatten. Zusätzliche Eintragungen, die dem Nachweis von Rechten und Vergünstigungen dienen, sind auf Antrag des Menschen mit Behinderungen zulässig. Die Eintragung ist vom Bundesamt für Soziales und Behindertenwesen vorzunehmen.
 (2) Der Behindertenpaß ist unbefristet auszustellen, wenn keine Änderung in den Voraussetzungen zu erwarten ist.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12109837","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 43","id":"NOR40263949","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 § 43. (1) Treten Änderungen ein, durch die behördliche Eintragungen im Behindertenpaß berührt werden, hat das Bundesamt für Soziales und Behindertenwesen diese zu berichtigen oder erforderlichenfalls einen neuen Behindertenpaß auszustellen. Bei Wegfall der Voraussetzungen ist der Behindertenpaß einzuziehen.
+(1a) Liegt die Zusatzeintragung „Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauerhafter Mobilitätseinschränkung aufgrund einer Behinderung“ oder ein gültiger Behindertenpass nicht mehr vor, hat der Inhaber oder die Inhaberin den gemäß § 29b Abs. 1 des Bundesgesetzes vom 6. Juli 1960, mit dem Vorschriften über die Straßenpolizei erlassen werden (Straßenverkehrsordnung 1960 – StVO 1960), BGBl. Nr. 159/1960, in der jeweils geltenden Fassung ausgestellten Ausweis (Parkausweis für Menschen mit Behinderungen) dem Bundesamt für Soziales und Behindertenwesen unverzüglich abzuliefern; kommt der Inhaber oder die Inhaberin dieser Verpflichtung nicht nach, so ist der Parkausweis für Menschen mit Behinderungen nach Maßgabe des § 29b Abs. 1a StVO 1960, BGBl. Nr. 159/1960, in der jeweils geltenden Fassung vom Bundesamt für Soziales und Behindertenwesen einzuziehen.
 (2) Der Besitzer des Behindertenpasses ist verpflichtet, dem Bundesamt für Soziales und Behindertenwesen binnen vier Wochen jede Änderung anzuzeigen, durch die behördliche Eintragungen im Behindertenpaß berührt werden, und über Aufforderung dem Bundesamt für Soziales und Behindertenwesen den Behindertenpaß vorzulegen.
 
 ## § 44
@@ -483,14 +569,24 @@ Vor der Enthebung eines Mitglieds (Ersatzmitglieds) ist der Monitoringausschuss 
 (2) Wenn der Behindertenpaß gemäß Abs. 1 ungültig ist oder der Verlust des Behindertenpasses glaubhaft gemacht wurde, ist ein neuer Behindertenpaß auszustellen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40163655","since":"2014-08-12","amended_by":"BGBl. I Nr. 66/2014"} -->
+<!-- {"label":"§ 45","id":"NOR40263950","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 § 45. (1) Anträge auf Ausstellung eines Behindertenpasses, auf Vornahme einer Zusatzeintragung oder auf Einschätzung des Grades der Behinderung sind unter Anschluß der erforderlichen Nachweise bei dem Bundesamt für Soziales und Behindertenwesen einzubringen.
-(2) Ein Bescheid ist nur dann zu erteilen, wenn einem Antrag gemäß Abs. 1 nicht stattgegeben, das Verfahren eingestellt (§ 41 Abs. 3) oder der Pass eingezogen wird. Dem ausgestellten Behindertenpass kommt Bescheidcharakter zu.
+(1a) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, personenbezogene Daten wie Lichtbilder in der Reihenfolge
+- 1. aus den Beständen der Passbehörden (§§ 22a ff des Passgesetzes 1992, BGBl. Nr. 839/1992, in der jeweils geltenden Fassung),
+- 2. aus den Beständen der mit der Registrierung des Elektronischen Identitätsnachweises – EID betrauten Behörden (§§ 4a und 4b des EGovernment-Gesetzes – EGovG, BGBl. I Nr. 10/2004, in der jeweils geltenden Fassung),
+- 3. aus den Beständen des Führerscheinregisters (§§ 16 ff und 35 des Führerscheingesetzes – FSG, BGBl. I Nr. 120/1997, in der jeweils geltenden Fassung),
+- 4. aus den Beständen des Zentralen Fremdenregisters (§ 26 des BFAVerfahrensgesetzes, BGBl. I Nr. 87/2012, in der jeweils geltenden Fassung)
+automationsunterstützt im Rahmen einer Online-Abfrage unter Verwendung des bereichsspezifischen Personenkennzeichens (bPK) nach § 9 EGovG zu verarbeiten. Für die Verarbeitung der Bilddaten ist das Bundesamt für Soziales und Behindertenwesen Verantwortlicher nach Art. 4 Z 7 DSGVO. Überdies steht der Benutzung eines Lichtbildwerks oder eines Lichtbilds im Sinne des § 74 des Urheberrechtsgesetzes, BGBl. I Nr. 111/1936, in der jeweils geltenden Fassung zu diesem Zweck das Urheberrecht nicht entgegen.
+(1b) Sofern in den Beständen nach Abs. 1a Z 1 bis 4 kein Lichtbild vorhanden ist, ist der Antragsteller oder die Antragstellerin verpflichtet, das Lichtbild dem Bundesamt für Soziales und Behindertenwesen beizubringen. Für die Anforderungen an die beizubringenden Lichtbilder gelten die Bestimmungen der Passgesetz-Durchführungsverordnung, BGBl. II Nr. 223/2006, in der jeweils geltenden Fassung.
+(1c) Die automationsunterstützte Übernahme der Lichtbilder gemäß Abs. 1a ist erst möglich, wenn die notwendigen technischen Voraussetzungen vorliegen. Der Bundesminister oder die Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz hat das Vorliegen dieser Voraussetzungen mit Verordnung festzustellen. Die entsprechende Verordnung kann vor dem Inkrafttreten dieses Bundesgesetzes erlassen werden, darf jedoch nicht vor diesem in Kraft treten. (Anm. 1)
+(2) Ein Bescheid ist nur dann zu erteilen, wenn einem Antrag gemäß Abs. 1 nicht stattgegeben, das Verfahren eingestellt (§ 41 Abs. 3), der Behindertenpass gemäß § 43 Abs. 1 oder der Parkausweis für Menschen mit Behinderungen gemäß § 43 Abs. 1a eingezogen wird. Dem ausgestellten Behindertenpass kommt Bescheidcharakter zu. Der Behindertenpass ist kein Nachweis im Sinne des § 14 Abs. 1 des Behinderteneinstellungsgesetzes (BEinstG), BGBl. Nr. 22/1970, in der jeweils geltenden Fassung.
 (3) In Verfahren auf Ausstellung eines Behindertenpasses, auf Vornahme von Zusatzeintragungen oder auf Einschätzung des Grades der Behinderung hat die Entscheidung des Bundesverwaltungsgerichts durch den Senat zu erfolgen.
 (4) Bei Senatsentscheidungen in Verfahren gemäß Abs. 3 hat eine Vertreterin oder ein Vertreter der Interessenvertretung der Menschen mit Behinderung als fachkundige Laienrichterin oder fachkundiger Laienrichter mitzuwirken. Die fachkundigen Laienrichterinnen oder Laienrichter (Ersatzmitglieder) haben für die jeweiligen Agenden die erforderliche Qualifikation (insbesondere Fachkunde im Bereich des Sozialrechts) aufzuweisen.
-(5) Die im § 10 Abs. 1 Z 6 des Bundesbehindertengesetzes genannte Vereinigung entsendet die Vertreterin oder den Vertreter der Interessenvertretung der Menschen mit Behinderung. Hinsichtlich der Aufteilung des Nominierungsrechtes auf gleichartige Vereinigungen ist § 10 Abs. 2 des Bundesbehindertengesetzes anzuwenden. Für jede Vertreterin und jeden Vertreter ist jeweils auch die erforderliche Anzahl von Ersatzmitgliedern zu entsenden.
+(5) Der Österreichische Behindertenrat entsendet die Vertretung der Interessenvertretung der Menschen mit Behinderungen. Für jede Vertretung ist jeweils auch die erforderliche Anzahl von Ersatzmitgliedern zu entsenden.
 (6) Reisekosten, die einem behinderten Menschen dadurch erwachsen, dass er im Zusammenhang mit einem Verfahren auf Ausstellung eines Behindertenpasses einer Ladung des Sozialministeriumservice Folge leistet, sind in dem im § 49 des Kriegsopferversorgungsgesetzes 1957 angeführten Umfang zu ersetzen. Der Ersatz der Reisekosten entfällt, wenn die Fahrtstrecke (Straßenkilometer) zwischen dem Wohnort und dem Ort der Untersuchung 50 km (einfache Strecke) nicht übersteigt.
+(_____________________
+Anm. 1: vgl. BGBl. II Nr. 35/2025)
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40170149","since":"2015-07-01","amended_by":"BGBl. I Nr. 57/2015"} -->
@@ -515,7 +611,7 @@ Vor der Enthebung eines Mitglieds (Ersatzmitglieds) ist der Monitoringausschuss 
 - 5. begünstigte Behinderte im Sinne des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, ab einem Grad der Behinderung von 70%.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40263951","since":"2024-01-01","amended_by":"BGBl. I Nr. 98/2024"} -->
+<!-- {"label":"§ 50","id":"NOR40263952","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 **ABSCHNITT VIII**
 **KOSTENERSATZ FÜR BEHINDERTENORGANISATIONEN**
@@ -538,12 +634,11 @@ Vor der Enthebung eines Mitglieds (Ersatzmitglieds) ist der Monitoringausschuss 
 (2) Die Träger der Sozialversicherung sind verpflichtet, auf Ersuchen des Bundesamtes für Soziales und Behindertenwesen in Ermittlungsverfahren im Sinne dieses Bundesgesetzes mitzuwirken. Im Rahmen dieser Mitwirkungspflicht haben sie für die im Folgenden genannten Zwecke die erforderlichen personenbezogenen Daten betreffend Generalien der Antragswerber, Versicherungsnummer, Minderung der Erwerbsfähigkeit/Grad der Behinderung, Gesundheitsschädigungen sowie Art und Höhe von Geldleistungen an das Bundesamt für Soziales und Behindertenwesen zum Zweck der Gewährung von Zuwendungen aus dem Unterstützungsfonds für Menschen mit Behinderung, der Ausstellung eines Behindertenpasses, Förder-, Beratungs- und Unterstützungsmaßnahmen oder der Einräumung einer Fahrpreisermäßigung zu übermitteln.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40248420","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 53","id":"NOR40263961","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 **Verarbeitung von Daten**
 § 53. (1) Die zur Durchführung des Behinderteneinstellungsgesetzes automationsunterstützt verarbeiteten personenbezogenen Daten über begünstigte Personen und Förderungswerber betreffend Name, Adresse, Versicherungsnummer, Grad der Behinderung, Gesundheitsschädigungen und Einkommen dürfen vom Bundesamt für Soziales und Behindertenwesen zu den im § 52 Abs. 2 angeführten Zwecken verarbeitet werden.
-(Anm.: Abs. 2 aufgehoben durch Art. 31 Z 8, BGBl. I Nr. 32/2018)
-(3) Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz und das Bundesamt für Soziales und Behindertenwesen sind insoweit zur Verarbeitung von personenbezogenen Daten ermächtigt, als dies zur Erfüllung der ihnen gesetzlich zum Zweck der Angelegenheiten der Gewährung von Zuwendungen aus dem Unterstützungsfonds für Menschen mit Behinderung, der Ausstellung eines Behindertenpasses, der Einräumung einer Fahrpreisermäßigung oder der Vollziehung dieses Bundesgesetzes übertragenen Aufgaben eine wesentliche Voraussetzung ist. Personenbezogene Daten betreffend eine Behinderung im Sinne der Z 3 dürfen vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz und dem Bundesamt für Soziales und Behindertenwesen nur für Zwecke der Angelegenheiten der Gewährung von Zuwendungen aus dem Unterstützungsfonds für Menschen mit Behinderung, der Ausstellung eines Behindertenpasses, der Einräumung einer Fahrpreisermäßigung oder der Förder-, Beratungs- und Unterstützungsmaßnahmen verarbeitet werden. Verpflichtungen, die sich auf Grund anderer Rechtsvorschriften ergeben, bleiben unberührt.
+(2) Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz und das Bundesamt für Soziales und Behindertenwesen sind insoweit zur Verarbeitung von personenbezogenen Daten ermächtigt, als dies zur Erfüllung der ihnen gesetzlich zum Zweck der Angelegenheiten der Gewährung von Zuwendungen aus dem Unterstützungsfonds für Menschen mit Behinderung, der Ausstellung eines Behindertenpasses, der Einräumung einer Fahrpreisermäßigung oder der Vollziehung dieses Bundesgesetzes übertragenen Aufgaben eine wesentliche Voraussetzung ist. Personenbezogene Daten betreffend eine Behinderung im Sinne der Z 3 dürfen vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz und dem Bundesamt für Soziales und Behindertenwesen nur für Zwecke der Angelegenheiten der Gewährung von Zuwendungen aus dem Unterstützungsfonds für Menschen mit Behinderung, der Ausstellung eines Behindertenpasses, der Einräumung einer Fahrpreisermäßigung oder der Förder-, Beratungs- und Unterstützungsmaßnahmen verarbeitet werden. Verpflichtungen, die sich auf Grund anderer Rechtsvorschriften ergeben, bleiben unberührt.
 - 1. Stammdaten der Behindertenpassinhaber, einschließlich antragsstellende Personen (§§ 40 ff), Beratung suchende Menschen mit Behinderung (§§ 14 und 17), Förderungswerber (§§ 22 und 33) und Personen, denen Sach- oder Geldleistungen im Rahmen von Projekten gemäß § 33 gewährt werden:
   - a) Namen (Vornamen, Familiennamen),
   - b) Sozialversicherungsnummer und Geburtsdatum,
@@ -562,11 +657,18 @@ Vor der Enthebung eines Mitglieds (Ersatzmitglieds) ist der Monitoringausschuss 
 - 3. personenbezogene Daten einer Behinderung:
   - a) Funktionseinschränkungen,
   - b) Grad der Behinderung.
+(3) Das Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz, die Sozialversicherungsträger und das Arbeitsmarktservice sowie andere öffentliche Stellen dürfen nach gesetzlichen Vorschriften verarbeitete Daten des eigenen staatlichen Tätigkeitsbereichs, verknüpft mit dem verschlüsselten bereichsspezifischen Personenkennzeichen „Amtliche Statistik“, der Bundesanstalt Statistik Österreich zum Zweck der Zusammenführung mit Daten betreffend Menschen mit Behinderungen und der nachfolgenden wissenschaftlichen oder statistischen Auswertung übermitteln. Eine Rückübermittlung zusammengeführter indirekt personenbezogener Daten oder die Rückführung auf einen direkten Personenbezug darf nicht erfolgen. Die Bundesanstalt erstellt wissenschaftliche oder statistische Auswertungen nach Beauftragung durch den Bundesminister:die Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz. Die Bundesanstalt Statistik Austria erbringt ihre Leistungen nach diesem Bundesgesetz gegen Kostenersatz gemäß § 32 Abs. 4 Z 2 des Bundesstatistikgesetzes 2000, in der jeweils geltenden Fassung.
 (Anm.: Abs. 3a aufgehoben durch Art. 31 Z 13, BGBl. I Nr. 32/2018)
-(4) Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz, die Sozialversicherungsträger und das Arbeitsmarktservice dürfen nach gesetzlichen Vorschriften verarbeitete Daten des eigenen staatlichen Tätigkeitsbereichs, verknüpft mit dem verschlüsselten bereichspezifischen Personenkennzeichen „Amtliche Statistik“ der Bundesanstalt Statistik Österreich zum Zweck der Zusammenführung mit Daten betreffend Menschen mit Behinderungen und der nachfolgenden wissenschaftlichen oder statistischen Auswertung übermitteln. Eine Rückübermittlung zusammengeführter indirekt personenbezogener Daten oder die Rückführung auf einen direkten Personenbezug darf nicht erfolgen. Die Bundesanstalt erstellt die wissenschaftlichen oder statistischen Auswertungen nach Beauftragung durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz. Die Bundesanstalt erbringt ihre Leistungen nach diesem Bundesgesetz gegen Kostenersatz gemäß § 32 Abs. 4 Z 2 des Bundesstatistikgesetzes 2000. Die gemäß diesem Absatz übermittelten und für Zwecke wissenschaftlicher oder statistischer Auswertungen zusammengeführten indirekt personenbezogenen Daten sind nach drei Jahren jedenfalls zu löschen.
+(4) Öffentliche Stellen nach Abs. 3 sind:
+- 1. Der Bund, die Länder, die Gemeinden und Gemeindeverbände,
+- 2. Einrichtungen, die
+  - a) zu dem besonderen Zweck gegründet wurden, im Allgemeininteresse liegende Aufgaben zu erfüllen, die nicht gewerblicher Art sind und
+  - b) zumindest teilrechtsfähig sind und
+  - c) überwiegend vom Bund, von den Ländern, Gemeinden, Gemeindeverbänden oder von anderen Einrichtungen finanziert werden oder hinsichtlich ihrer Leitung der Aufsicht durch diese unterliegen oder deren Verwaltungs-, Leitungs- oder Aufsichtsorgan mehrheitlich aus Mitgliedern besteht, die vom Bund, von den Ländern, Gemeinden, Gemeindeverbänden oder anderen Einrichtungen ernannt worden sind,
+- 3. Verbände, die sich aus zwei oder mehreren öffentlichen Stellen gemäß Z 1 und 2 zusammensetzen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40248421","since":"2022-12-07","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 54","id":"NOR40263962","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 **Inkrafttreten**
 § 54. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft.
@@ -596,9 +698,11 @@ Vor der Enthebung eines Mitglieds (Ersatzmitglieds) ist der Monitoringausschuss 
 (22) § 13c Abs. 5, § 13d Abs. 5, § 30 letzter Satz, § 52 Abs. 2 zweiter Satz, die Überschrift zu § 53 sowie § 53 Abs. 1 und 3 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 53 Abs. 2 und 3a tritt mit Ablauf des 24. Mai 2018 außer Kraft.
 (23) § 13d Abs. 3 erster Satz in der Fassung des Bundesgesetzes, BGBl. I Nr. 59/2018 tritt mit 1. Juli 2018 in Kraft.
 (24) Das Inhaltsverzeichnis, § 22 Abs. 1, § 28, § 33 samt Überschrift sowie § 53 Abs. 3 Z 1 in der Fassung des Budgetbegleitgesetzes 2023, BGBl. I Nr. 185/2022, treten mit 1. Jänner 2023 in Kraft.
+(25) Das Inhaltsverzeichnis, § 2, § 8 Abs. 1, § 8 Abs. 2 Z 1 bis 4, § 8 Abs. 3 bis 5, § 8a, § 9, § 10, § 12, die Überschriften zu ABSCHNITT IIa und ABSCHNITT IIb, § 13, § 13a, § 13b samt Überschrift, § 13c samt Überschrift, § 13d samt Überschrift, § 13e samt Überschrift, § 13j, § 22 Abs. 1, § 28 Abs. 3, § 33, die Überschrift zu ABSCHNITT Va, § 39a Abs. 8 und Abs. 8a, § 39a Abs. 10, § 42 Abs. 1, § 43 Abs. 1a, § 45 Abs. 1a bis 1c, § 45 Abs. 2 und Abs. 5, die Überschrift zu ABSCHNITT VIII, § 50 Abs. 2 bis Abs. 5, § 53 Abs. 3 und Abs. 4, § 55 Abs. 7 und § 56 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2024 treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
+(26) § 13l Abs. 1 und § 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2024 treten rückwirkend mit 1. Jänner 2024 in Kraft.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40157310","since":"2014-06-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 55","id":"NOR40263963","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 § 55. (1) Abschnitt IVa dieses Bundesgesetzes gilt für Personen, die einen Rentenanspruch aus der gesetzlichen Unfallversicherung oder einer gesetzlichen Unfallversorgung aus einem spätestens am 31. Dezember 2003 eingetretenen Versicherungsfall haben.
 (2) Ansuchen an den Nationalfonds, die vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 60/2001 beim Bundesamt für Soziales und Behindertenwesen eingelangt sind, gelten nach Inkrafttreten dieses Bundesgesetzes als Ansuchen an den Unterstützungsfonds für Menschen mit Behinderung.
@@ -606,19 +710,19 @@ Vor der Enthebung eines Mitglieds (Ersatzmitglieds) ist der Monitoringausschuss 
 (4) Die Bestimmung des § 41 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2010 ist auf zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängige Verfahren nicht anzuwenden. Diese Verfahren sind unter Zugrundelegung der bis zum 31. August 2010 geltenden Vorschriften zu Ende zu führen. Dies gilt bis 31. August 2013 auch für Verfahren nach §§ 40ff, sofern zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes ein rechtskräftiger Bescheid nach §§ 40ff oder auf Grund der Bestimmungen des § 14 des Behinderteneinstellungsgesetzes vorliegt.
 (5) Im Falle eines Antrages auf Neufestsetzung des Grades der Behinderung nach Ablauf des 31. August 2013 hat die Einschätzung unter Zugrundelegung der Bestimmungen der Einschätzungsverordnung (BGBl. II Nr. 261/2010) zu erfolgen. Im Falle einer von Amts wegen durchgeführten Nachuntersuchung bleibt – bei objektiv unverändertem Gesundheitszustand – der festgestellte Grad der Behinderung unberührt.
 (6) Verfahren gemäß § 36, die am 31. Dezember 2010 beim Sozialministeriumservice oder der Bundesberufungskommission anhängig sind, sind nach den bis zum 31. Dezember 2010 geltenden Vorschriften zu Ende zu führen.
+(7) Mit Inkrafttreten dieses Gesetzes sind die in diesem Gesetz vorgesehenen befristeten Funktionsperioden anzuwenden, wobei die Zeit der bisherigen Funktionsperioden auf die neuen Funktionsperioden anzurechnen ist. Bei Bestellungen auf unbestimmte Zeit beginnt die Funktionsperiode mit Inkrafttreten des BGBl. I Nr. 98/2024.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40100646","since":"2009-01-01","amended_by":"BGBl. I Nr. 109/2008"} -->
+<!-- {"label":"§ 56","id":"NOR40263964","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 **Vollziehung**
 § 56. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich der §§ 2 bis 7 der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundeskanzler;
-- 2. hinsichtlich des § 10 Abs. 1 Z 2 die Bundesminister für Soziales und Konsumentenschutz, für Finanzen, für Gesundheit, Familie und Jugend, für Wirtschaft und Arbeit sowie das Bundeskanzleramt;
-- 3. hinsichtlich des § 13a Abs. 3 und des § 13d Abs. 2 die Bundesregierung;
+- 2. hinsichtlich des § 10 Abs. 1 Z 2 die Bundesregierung;
+- 3. hinsichtlich des § 13 Abs. 3 die Bundesregierung;
 - 4. hinsichtlich der §§ 29 und 51 die Bundesminister für Finanzen und für Justiz;
-- 5. hinsichtlich des § 13e Abs. 3, des § 32, des Abschnittes IVa und der §§ 36 Abs. 1, 37 und 52 Abs. 1 der Bundesminister für Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen;
+(Anm.: Z 5 aufgehoben durch Art. 1 Z 69, BGBl. I Nr. 98/2024)
 - 6. hinsichtlich § 48 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz;
-- 7. hinsichtlich aller übrigen Bestimmungen der Bundesminister für soziale Sicherheit und Generationen;
 - 7. hinsichtlich des § 45 Abs. 3 (Verfassungsbestimmung) die Bundesregierung.
 - 8. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Soziales und Konsumentenschutz.
 
