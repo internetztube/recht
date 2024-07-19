@@ -143,7 +143,7 @@ mitzuwirken.
 - 3. Durchführungsrichtlinie 2012/52/EU der Kommission vom 20. Dezember 2012 mit Maßnahmen zur Erleichterung der Anerkennung von in einem anderen Mitgliedstaat ausgestellten ärztlichen Verschreibungen (ABl. L 356 vom 22.12.2012, S. 68).
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40258993","since":"2024-01-01","amended_by":"BGBl. I Nr. 194/2023"} -->
+<!-- {"label":"§ 8","id":"NOR40264005","since":"2024-07-19","amended_by":"BGBl. I Nr. 100/2024"} -->
 
 § 8. (1) Die Bestimmungen der §§ 2 Abs. 2 und 3, 3, 4 und 6 dieses Bundesgesetzes treten am 1. Oktober 1973 in Kraft.
 (2) Mit Ausnahme der §§ 3, 4 und 6 tritt dieses Bundesgesetz hinsichtlich der Abgabe pharmazeutischer Spezialitäten, die bis 30. September 1973 gemäß den Bestimmungen der Spezialitätenordnung, BGBl. Nr. 99/1947, in der Fassung der Verordnungen BGBl. Nr. 112/1948 und BGBl. Nr. 126/1952 zugelassen wurden, erst am 1. Oktober 1974 in Kraft; bis zu diesem Zeitpunkt hat das Bundesministerium für Gesundheit und Umweltschutz die gemäß § 7 der Spezialitätenordnung erlassenen Bescheide hinsichtlich des Vermerkes, daß die pharmazeutische Spezialität nur über ärztliche oder tierärztliche Verschreibung abgegeben werden darf, entsprechend den Bestimmungen dieses Bundesgesetzes und der auf Grund dieses Bundesgesetzes erlassenen Verordnung abzuändern.
@@ -157,8 +157,10 @@ mitzuwirken.
 (10) § 6b in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (11) § 3 Abs. 1 lit. h und i sowie Abs. 4 und § 3a Abs. 1 lit. g und h sowie Abs.3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (12) Der Titel, § 1 Abs. 1, 2a, 3, 4 und 5, § 2, §2a, § 3 Abs. 1 Einleitungssatz, § 3a Abs. 1 Einleitungssatz, Abs. 1 lit. c und d, § 4 Abs. 1 und 2, § 5 Abs. 1, 4 und 5, § 6, § 6a, § 7, § 7b sowie § 9 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 186/2023 treten mit 1. Jänner 2024 in Kraft; gleichzeitig tritt § 1 Abs. 1a außer Kraft.
-(12) § 2a und § 3 Abs. 1 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 treten mit 1. Jänner 2024 in Kraft.
-(13) § 3 Abs. 5 und § 4 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 194/2023 treten mit 1. Jänner 2024 in Kraft.
+(13) § 2a und § 3 Abs. 1 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 treten mit 1. Jänner 2024 in Kraft.
+(14) § 3 Abs. 5 und § 4 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 194/2023 treten mit 1. Jänner 2024 in Kraft.
+(15) § 1 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2024 tritt mit 1. September 2025 in Kraft.
+(16) § 1 Abs. 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2024 tritt mit 1. September 2025 in Kraft.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40256737","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
