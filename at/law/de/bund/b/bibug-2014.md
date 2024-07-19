@@ -1146,11 +1146,11 @@ Anm. 1: Z 30 der Novelle BGBl. I Nr. 66/2020 lautet: „§ 63 Abs. 5 2. Satz wir
 (3) (Verfassungsbestimmung) Mit der Vollziehung des § 52j Abs. 1 und § 52k Abs. 1 und 3 ist die Bundesregierung betraut.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40250095","since":"2022-12-31","amended_by":"BGBl. I Nr. 232/2022"} -->
+<!-- {"label":"§ 75","id":"NOR40263778","since":"2024-07-19","amended_by":"BGBl. I Nr. 86/2024"} -->
 
-**Sonderregelungen – COVID-19 – UEZG**
+**Sonderregelungen – COVID-19**
 § 75. (Anm.: Abs. 1 mit 31.12.2022 außer Kraft getreten)
-(2) Die zur selbständigen Ausübung des Bilanzbuchhaltungsberufs Bilanzbuchhalter Berechtigten sind zur Beratung, Vertretung und zur Ausstellung von Bestätigungen und Feststellungen betreffend Maßnahmen im Zusammenhang mit der Bewältigung der COVID19Krisensituation und betreffend Förderungen nach dem Unternehmens-Energiekostenzuschussgesetz (UEZG), BGBl. I. Nr. 117/2022) und der aufgrund des § 5 UEZG erlassenen Förderrichtlinien berechtigt.
+(2) Die zur selbständigen Ausübung des Bilanzbuchhaltungsberufs Bilanzbuchhalter Berechtigten sind zur Beratung, Vertretung und zur Ausstellung von Bestätigungen und Feststellungen betreffend Maßnahmen im Zusammenhang mit der Bewältigung der COVID19Krisensituation und betreffend Förderungen nach dem Unternehmens-Energiekostenzuschussgesetz (UEZG), BGBl. I. Nr. 117/2022, und der aufgrund des § 5 UEZG erlassenen Förderrichtlinien berechtigt. Weiters sind sie zur Beratung und Vertretung in Angelegenheiten der Rückerstattung gemäß COFAG-Neuordnungs- und Abwicklungsgesetz, BGBl. I Nr. 86/2024, berechtigt.
 (3) Im Rahmen der Tätigkeiten gemäß Abs. 2 ist die Haftung des Berufsberechtigten auf Fälle von Vorsatz und grober Fahrlässigkeit, im Falle grober Fahrlässigkeit mit der zehnfachen Mindestversicherungssumme gemäß § 10, höchstens jedoch mit der Höhe des erlangten oder erhaltenen Vorteils oder abgewehrten Nachteils begrenzt, soweit nicht aufgrund ausdrücklicher gesetzlich zwingender Bestimmungen andere Haftungsbeschränkungen anzuwenden sind oder eine Haftungsbegrenzung ausdrücklich ausgeschlossen ist.
 
 ## Art. 1
