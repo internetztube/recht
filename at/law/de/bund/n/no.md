@@ -117,12 +117,12 @@ Diese Wissensgebiete sind in einem zur Sicherstellung der für die Ausübung des
 (4) Ein von einem Staatsangehörigen eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft an einer Universität zurückgelegtes und mit einem rechtswissenschaftlichen akademischen Grad abgeschlossenes anderes rechtswissenschaftliches Studium entspricht nur bei Gleichwertigkeit den Erfordernissen nach Abs. 1. Die Gleichwertigkeit der Ausbildung und ihrer Inhalte ist dann gegeben, wenn die Kenntnisse und Fähigkeiten des Studienabsolventen den durch Absolvierung eines Studiums des österreichischen Rechts nach den Abs. 2 und 3 bescheinigten Kenntnissen und Fähigkeiten entsprechen. Die Prüfung der Gleichwertigkeit, gegebenenfalls auch deren Herstellung bei nur teilweiser Entsprechung hat nach den Vorschriften des ersten Abschnittes des Ausbildungs- und Berufsprüfungsanrechnungsgesetzes zu erfolgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40221766","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
+<!-- {"label":"§ 7","id":"NOR40263733","since":"2024-07-19","amended_by":"BGBl. I Nr. 93/2024"} -->
 
 § 7. (1) Die Führung der Rechtsanwaltschaft oder eines besoldeten Staatsamtes, mit Ausnahme des Lehramtes, kann mit dem Amte des Notars nicht vereinigt werden. Unter der Führung eines besoldeten Staatsamtes ist
 - 1. jede Tätigkeit als Mitglied der Bundesregierung, als Staatssekretär, als Mitglied einer Landesregierung, als Präsident des Nationalrates, als Obmann eines Klubs im Nationalrat, als Präsident des Rechnungshofes oder eines Landesrechnungshofes oder als Mitglied der Volksanwaltschaft,
 - 2. jede Tätigkeit als Mitglied des Verwaltungsgerichtshofs, als Staatsanwalt oder als Richter der ordentlichen Gerichtsbarkeit oder eines Verwaltungsgerichts sowie
-- 3. jede entgeltliche Tätigkeit, die unter der Leitung der obersten Organe des Bundes oder der Länder, des Vorsitzenden der Volksanwaltschaft oder des Präsidenten des Rechnungshofes durch ernannte berufsmäßige Organe erfolgt,
+- 3. jede entgeltliche Tätigkeit, die unter der Leitung der obersten Organe des Bundes oder der Länder, des Vorsitzenden der Volksanwaltschaft oder des Präsidenten des Rechnungshofes erfolgt,
 zu verstehen. Keine Unvereinbarkeit liegt im Fall der Bekleidung eines Mandats einer gesetzgebenden Körperschaft vor.
 (2) Auch ist dem Notare jedes Geschäft untersagt, welches an sich oder dessen fortgesetzter Betrieb mit der Ehre und Würde des Standes unvereinbar ist, oder durch welches das volle Vertrauen in seine Unparteilichkeit und in die Glaubwürdigkeit der von ihm ausgehenden Urkunden erschüttert werden könnte.
 (3) Die Berufsbezeichnung „Notar“ darf nur der Firma einer Notar-Partnerschaft beigefügt und nur bei einer solchen als Geschäftszweig (§ 3 Z 5 FBG) angegeben und in das Firmenbuch eingetragen werden. Gleiches gilt auch für alle auf die Amtstätigkeit eines Notars hindeutenden Begriffe und Wendungen.
@@ -626,13 +626,12 @@ Keine der unter Z 1 bis 8 angeführten öffentlichen Funktionen umfasst Funktion
 (4) Die elektronischen Abbilder der Identitätsnachweise der Parteien, notwendigen Zeugen, Dolmetscher und Vertrauenspersonen sowie die bei der Bestätigung der Identität nach Abs. 1 erhobenen Ausweis- und Urkundendaten sind vom Notar automationsunterstützt zu speichern oder auf andere geeignete Weise aufzubewahren.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40015705","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 56","id":"NOR40263742","since":"2024-07-19","amended_by":"BGBl. I Nr. 93/2024"} -->
 
-§ 56. (1) Die Beiziehung von zwei Actszeugen ist nothwendig:
-- a) wenn ein Notariatsact über einen Erbvertrag oder eine andere letztwillige Anordnung errichtet wird;
-- b) wenn eine der Parteien nicht schreiben kann oder
-- c) der Sprache, in welcher der Act aufgenommen wird, nicht kundig, oder
-- d) blind, taub oder stumm ist.
+§ 56. (1) Die Beiziehung von zwei Aktszeugen ist notwendig, wenn
+- 1. ein Notariatsakt über einen Erbvertrag oder eine andere letztwillige Anordnung errichtet wird,
+- 2. eine der Parteien nicht schreiben kann oder der Sprache, in welcher der Akt aufgenommen wird, nicht kundig ist, oder
+- 3. eine der Parteien blind, gehörlos, hochgradig hörbehindert oder sprachbehindert ist.
 (2) Statt der beiden Zeugen kann auch ein zweiter Notar zugezogen werden.
 (3) Es ist den Parteien unbenommen, auch in anderen als den obenbezeichneten Fällen der Errichtung eines Notariatsactes Zeugen zuzuziehen.
 
@@ -653,26 +652,26 @@ Keine der unter Z 1 bis 8 angeführten öffentlichen Funktionen umfasst Funktion
 (2) Auf ausdrückliches Verlangen der Parteien können die Zeugen zwar von der Vorlesung des Actes ausgeschlossen werden; doch müssen in einem solchen Falle die Parteien in Gegenwart der Zeugen ihre Unterschrift beisetzen und ausdrücklich erklären, daß die Urkunde ihnen vorgelesen oder von ihnen selbst gelesen worden, und daß dieselbe ihrem Willen entsprechend ist, und daß dieß geschehen sei, muß in der Urkunde ausdrücklich angeführt werden.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40015708","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 59","id":"NOR40263743","since":"2024-07-19","amended_by":"BGBl. I Nr. 93/2024"} -->
 
 **§ 59.**
-(1) Bei der Aufnahme eines Notariatsakts mit einem Blinden müssen die Aktszeugen bei der Vorlesung des Aktes seinem ganzen Inhalt nach sowie bei der Einwilligung und Unterzeichnung durch die Parteien anwesend sein.
+(1) Bei der Aufnahme eines Notariatsakts mit einer blinden Person müssen die Aktszeugen bei der Vorlesung des Aktes seinem ganzen Inhalt nach sowie bei der Einwilligung und Unterzeichnung durch die Parteien anwesend sein.
 (2) Daß dieß geschehen, muß in dem Acte ausdrücklich angeführt werden.
-(3) Dasselbe gilt rücksichtlich der Aufnahme eines Notariatsactes mit einem Stummen oder Tauben, und es sind überdieß die in den §§. 60 und 61 enthaltenen Vorschriften zu beobachten.
+(3) Dasselbe gilt bei der Aufnahme eines Notariatsakts mit einer gehörlosen, hochgradig hörbehinderten oder sprachbehinderten Person, wobei hier ferner die Förmlichkeiten nach den §§ 60 und 61 zu beachten sind.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40114714","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 60","id":"NOR40263744","since":"2024-07-19","amended_by":"BGBl. I Nr. 93/2024"} -->
 
-§. 60. (1) Ein Tauber, welcher lesen kann, muß den Act selbst lesen und ausdrücklich bestätigen, daß er denselben gelesen und seinem Willen entsprechend gefunden habe. Diese Bestätigung muß in dem Acte vor der Unterschrift angeführt werden.
-(2) Kann der Taube nicht lesen, so muß außer den Actszeugen noch eine Person seines Vertrauens beigezogen werden, welche seine Gebärdensprache versteht.
-(3) Als Vertrauenspersonen können ohne Unterschied des Geschlechtes auch solche Personen, welche mit dem Tauben verwandt oder verschwägert oder durch Adoption oder das Eheband verbunden sind, beigezogen werden. Im Uebrigen müssen auch solche Vertrauenspersonen die Eigenschaften fähiger Actszeugen besitzen.
-(4) Ueber das Verständniß der Gebärdensprache von Seite des Tauben muß sich der Notar durch Versuche, welche sich nicht auf den Gegenstand des Actes beziehen, gehörig überzeugen. Daß dieß geschehen, muß in dem Acte ausdrücklich angeführt werden.
+§ 60. (1) Eine gehörlose oder hochgradig hörbehinderte Person, die lesen kann, muss den Notariatsakt selbst lesen und ausdrücklich bestätigen, dass sie denselben gelesen hat und dieser ihrem Willen entspricht. Diese Bestätigung muss im Notariatsakt vor der Unterschrift angeführt werden.
+(2) Kann die gehörlose oder hochgradig hörbehinderte Person nicht lesen, so muss außer den Aktszeugen noch eine ihrer Gebärdensprache kundige Vertrauensperson beigezogen werden.
+(3) Als Vertrauenspersonen können auch solche Personen, die mit der gehörlosen oder hochgradig hörbehinderten Person verwandt oder verschwägert oder durch Ehe oder eingetragene Partnerschaft oder aufgrund einer Adoption oder Pflegeelternschaft verbunden sind, beigezogen werden. Im Übrigen müssen auch solche Vertrauenspersonen die Eigenschaften fähiger Aktszeugen besitzen.
+(4) Der Notar hat sich in geeigneter Weise davon zu überzeugen, dass die gehörlose oderhochgradig hörbehinderte Person der Gebärdensprache hinreichend mächtig ist und sich in dieser verständigen kann. Dass dies erfolgt ist, ist im Notariatsakt ausdrücklich anzuführen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40114715","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 61","id":"NOR40263745","since":"2024-07-19","amended_by":"BGBl. I Nr. 93/2024"} -->
 
-§. 61. (1) Ist ein Notariatsact mit einem Stummen oder Taubstummen aufzunehmen, welcher des Lesens und Schreibens kundig ist, so muß er den Notariatsact selbst lesen und eigenhändig darauf schreiben, daß er denselben gelesen und seinem Willen entsprechend gefunden habe. Im Falle eines elektronisch errichteten Notariatsaktes muss er diese Bestätigung eigenhändig auf einen Papierausdruck dieses Notariatsaktes schreiben. Ein elektronisches Abbild dieses Papierausdrucks ist sodann dem Notariatsakt als Beilage beizufügen und mit diesem unter der Geschäftszahl des Notariatsakts im Urkundenarchiv des österreichischen Notariats nach § 140e zu speichern.
-(2) Ist er des Lesens oder Schreibens nicht kundig, so müssen zwei seiner Gebärdensprache kundige Personen seines Vertrauens beigezogen werden.
+§. 61. (1) Ist ein Notariatsakt mit einer sprachbehinderten Person aufzunehmen, welche des Lesens und Schreibens kundig ist, so muß sie den Notariatsakt selbst lesen und eigenhändig darauf schreiben, daß sie denselben gelesen und ihrem Willen entsprechend gefunden habe. Im Falle eines elektronisch errichteten Notariatsaktes muss sie diese Bestätigung eigenhändig auf einen Papierausdruck dieses Notariatsaktes schreiben. Ein elektronisches Abbild dieses Papierausdrucks ist sodann dem Notariatsakt als Beilage beizufügen und mit diesem unter der Geschäftszahl des Notariatsakts im Urkundenarchiv des österreichischen Notariats nach § 140e zu speichern.
+(2) Ist die sprachbehinderte Person des Lesens oder Schreibens nicht kundig, so muss eine ihrer Gebärdensprache kundige Vertrauensperson beigezogen werden.
 (3) Die Vorschriften des §. 60, Absatz 3 und 4, finden auch in diesem Falle Anwendung.
 
 ## § 62
@@ -776,9 +775,9 @@ Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz hat mit V
 (2) Besteht der letztwillig Verfügende dessenungeachtet auf diesen Bestimmungen, so hat der Notar zwar die letztwillige Anordnung aufzunehmen, jedoch die von ihm gemachte Vorstellung darin ausdrücklich anzuführen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40173224","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 72","id":"NOR40263749","since":"2024-07-19","amended_by":"BGBl. I Nr. 93/2024"} -->
 
-§ 72. Ist der letztwillig Verfügende blind, taub, stumm oder taubstumm, so müssen auch in diesem Falle die in den §§. 59-61 gegebenen Vorschriften, und wenn wegen der Sprachunkenntniß desselben einer der in den §§. 62-64 bezeichneten Fälle eintritt, auch die dort gegebenen Vorschriften beobachtet werden.
+§ 72. Ist der letztwillig Verfügende blind, gehörlos, hochgradig hörbehindert oder sprachbehindert, so müssen auch in diesem Falle die in den §§. 59-61 gegebenen Vorschriften, und wenn wegen der Sprachunkenntniß desselben einer der in den §§. 62-64 bezeichneten Fälle eintritt, auch die dort gegebenen Vorschriften beobachtet werden.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR40015723","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -847,7 +846,7 @@ die Fachprüfung für Übersetzer bestanden haben, sind auch berufen, die Richti
 (4) Die Eintragung in das Geschäftsregister und die Einlegung einer Urschrift in die Acten des Notars ist nicht erforderlich.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40244399","since":"2022-07-01","amended_by":"BGBl. I Nr. 71/2022"} -->
+<!-- {"label":"§ 79","id":"NOR40263750","since":"2024-07-19","amended_by":"BGBl. I Nr. 93/2024"} -->
 
 **Beglaubigung von Unterschriften und Handzeichen sowie der Echtheit der Schrift**
 § 79. (1) Der Notar kann die Echtheit einer händischen Unterschrift (firmenmäßigen Zeichnung) oder eines Handzeichens auf einer Papierurkunde beziehungsweise die Echtheit einer elektronischen Signatur (firmenmäßigen Zeichnung) auf einer elektronisch errichteten Urkunde beurkunden, wenn die Partei
@@ -873,7 +872,7 @@ zu enthalten hat. Die Anschrift der Partei ist nach deren Angaben beizufügen. I
 (7) Ist der Beteiligte blind oder des Lesens unkundig, so soll ihm vor der Beglaubigung der Unterschrift oder des Handzeichens die Urkunde vorgelesen werden.
 (8) Der Notar kann auch die Echtheit der Schrift der Partei beurkunden, wenn die Partei die Schrift vor dem Notar eigenhändig gesetzt oder als eigenhändig von ihr stammend anerkannt hat. Abs. 1 und 4 bis 7 gelten sinngemäß.
 (9) Abweichend von Abs. 1 Z 1 und 4 kann der Notar unter sinngemäßer Anwendung des § 69b Abs. 2 und 3 auch die Echtheit der Unterschrift oder der elektronischen Signatur einer nicht physisch anwesenden Partei beurkunden. Der Notar muss dabei mit der Partei vor und während ihrer Unterschrifts- oder Signaturleistung unter Nutzung einer elektronischen Kommunikationsmöglichkeit durch eine optische und akustische Zweiweg-Verbindung ununterbrochen und solange verbunden sein, dass von ihm der Vorgang der Anbringung der händischen Unterschrift oder der elektronischen Signatur eindeutig und lückenlos mitverfolgt werden kann. Bei einer händischen Unterschrift hat die Partei dem elektronischen Abbild des von ihr unterfertigten Dokuments auch ihre elektronische Signatur beizufügen. Zusätzlich zu den sonstigen Voraussetzungen hat der Notar vor der Beglaubigung der Echtheit einer Unterschrift auch einen optischen Vergleich zwischen dem an ihn elektronisch übermittelten Dokument und der der Partei nach der Anbringung der Unterschrift vorliegenden Urkunde vorzunehmen. Der vom Notar anzubringende Beglaubigungsvermerk (Abs. 5) hat auch die Angabe zu enthalten, dass die Beglaubigung auf der Grundlage dieser Bestimmung unter Nutzung einer elektronischen Kommunikationsmöglichkeit durch eine optische und akustische Zweiweg-Verbindung zustande gekommen ist.
-(10) Nach Maßgabe der Regelungen der vorstehenden Absätze kann der Notar auch die Echtheit einer händischen Unterschrift in Bezug auf eine elektronisch errichtete Urkunde beglaubigen. Zu diesem Zweck muss der Notar die elektronische Urkunde aus dem Urkundenarchiv des österreichischen Notariats nach § 140e abrufen und von ihr einen Ausdruck herstellen. In der Folge ist dieser Ausdruck mit der händischen Unterschrift der physisch vor dem Notar anwesenden Partei zu versehen und vom Notar am Schluss mit einem Hinweis auf seine Eigenschaft als öffentlicher Notar und unter Beifügung seines Amtssiegels händisch zu unterschreiben. Sodann hat der Notar dieses Dokument elektronisch bereitzustellen, mit seiner elektronischen Beurkundungssignatur zu versehen und im Urkundenarchiv des österreichischen Notariats nach § 140e zu speichern. Darüber hinaus kann nach Maßgabe der Regelungen der vorstehenden Absätze die Echtheit einer elektronischen Signatur durch den Notar auch in Bezug auf eine auf Papier errichtete Urkunde beglaubigt werden. Zu diesem Zweck muss die Urkunde in elektronischer Form im Urkundenarchiv (§ 140e) gespeichert sein. Die zu beurkundende elektronische Signatur ist einer aus dem Urkundenarchiv (§ 140e) abgerufenen verkehrsfähigen elektronischen Version dieser gespeicherten Urkunde beizufügen und vom Notar nach Abs. 9 elektronisch zu beglaubigen. Dieses mit seiner elektronischen Beurkundungssignatur versehene Dokument hat der Notar im Urkundenarchiv (§ 140e) zu speichern.
+(10) Nach Maßgabe der Regelungen der vorstehenden Absätze kann der Notar auch die Echtheit einer händischen Unterschrift in Bezug auf eine elektronisch errichtete Urkunde beglaubigen. Zu diesem Zweck muss der Notar die elektronische Urkunde aus dem Urkundenarchiv des österreichischen Notariats nach § 140e abrufen und von ihr einen Ausdruck herstellen. In der Folge ist dieser Ausdruck mit der händischen Unterschrift der physisch vor dem Notar anwesenden Partei zu versehen oder gegebenenfalls nach Abs. 2 vorzugehen und vom Notar am Schluss mit einem Hinweis auf seine Eigenschaft als öffentlicher Notar und unter Beifügung seines Amtssiegels händisch zu unterschreiben. Sodann hat der Notar dieses Dokument elektronisch bereitzustellen, mit seiner elektronischen Beurkundungssignatur zu versehen und im Urkundenarchiv des österreichischen Notariats nach § 140e zu speichern. Darüber hinaus kann nach Maßgabe der Regelungen der vorstehenden Absätze die Echtheit einer elektronischen Signatur durch den Notar auch in Bezug auf eine auf Papier errichtete Urkunde beglaubigt werden. Zu diesem Zweck muss die Urkunde in elektronischer Form im Urkundenarchiv (§ 140e) gespeichert sein. Die zu beurkundende elektronische Signatur ist einer aus dem Urkundenarchiv (§ 140e) abgerufenen verkehrsfähigen elektronischen Version dieser gespeicherten Urkunde beizufügen und vom Notar elektronisch zu beglaubigen. Dieses mit seiner elektronischen Beurkundungssignatur versehene Dokument hat der Notar im Urkundenarchiv (§ 140e) zu speichern.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40097906","since":"2008-07-01","amended_by":"BGBl. I Nr. 68/2008"} -->
@@ -2148,7 +2147,7 @@ begeht eine Standespflichtverletzung.
 (3) Die Organe der Schiedsgerichte sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR40245818","since":"2022-09-17","amended_by":"BGBl. I Nr. 147/2022"} -->
+<!-- {"label":"§ 189","id":"NOR40263763","since":"2024-07-19","amended_by":"BGBl. I Nr. 93/2024"} -->
 
 **XIII. Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 2015**
@@ -2168,7 +2167,12 @@ begeht eine Standespflichtverletzung.
 (14) §§ 69b Abs. 1, 79 Abs. 9 und 90a in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2020 treten mit 1. Jänner 2021 in Kraft.
 (15) § 87c Abs. 3 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, tritt mit 1. Juli 2021 in Kraft.
 (16) § 6 Abs. 2, § 6a Abs. 1, § 11 Abs. 3, § 33 Abs. 1, 3 und 4, § 62 Abs. 1, § 63 Abs. 2, § 68 Abs. 1, § 69b Abs. 4a, § 78 Abs. 1, § 79 Abs. 9 und 10, § 82 Abs. 3 und 4, § 119 Abs. 3, § 125a Abs. 3, § 125b Abs. 1, § 131 Abs. 2, § 131a, § 135 Abs. 4a, § 141d Abs. 3a, § 141f Abs. 2a sowie § 154 Abs. 1 in der Fassung des Berufsrechts-Änderungsgesetzes 2022, BGBl. I Nr. 71/2022, treten mit 1. Juli 2022 in Kraft. § 140h Abs. 2 in der Fassung des Berufsrechts-Änderungsgesetzes 2022 tritt mit 1. März 2023 in Kraft.
-(16) § 140h Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2022 tritt mit 1. Juli 2023 in Kraft.
+(17) § 140h Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2022 tritt mit 1. Juli 2023 in Kraft.
+(18) In der Fassung des Berufsrechts-Änderungsgesetzes 2024, BGBl. I Nr. 93/2024, treten in Kraft:
+- 1. § 7 Abs. 1 Z 3, § 56 Abs. 1, § 59 Abs. 1 und 3, § 60, § 61 Abs. 1 und 2, § 72, § 79 Abs. 10 und § 189 Abs. 16 und 17 mit Ablauf des Tages der Kundmachung,
+- 2. § 11 Abs. 3 Z 4, § 23 Abs. 1 Z 2 und 3a, § 24 Abs. 2, § 25 Z 1 lit. a, § 52, § 55 Abs. 1 Z 1a, § 63 Abs. 1a, § 68 Abs. 1 lit. f, § 117a Abs. 3, § 121 Abs. 2 und § 140a Abs. 2 Z 8 mit 1. August 2024,
+- 3. § 36a Abs. 5 und 6, § 37 Abs. 5 und 8, § 69b Abs. 5, § 82 Abs. 1 und 2, § 109a Abs. 7, § 112 Abs. 5, § 113, § 140a Abs. 2 Z 13, § 140d Abs. 1, § 154 Abs. 1, 3, 4 und 6, § 158 Abs. 1 Z 2 und § 161 Abs. 5 mit 1. Jänner 2025 und
+- 4. § 140i Abs. 1 und 3 in der Fassung dieses Bundesgesetzes mit 15. Jänner 2025.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40196785","since":"2017-09-16"} -->
