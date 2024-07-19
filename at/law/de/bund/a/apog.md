@@ -51,12 +51,12 @@ language_status: "official"
 (7) Von der Erlangung der Konzession zum Betrieb einer neu zu errichtenden öffentlichen Apotheke ist ausgeschlossen, wer im Besitz einer rechtskräftigen Konzession zum Betrieb einer öffentlichen Apotheke ist oder war, wenn nach Zurücklegung der Konzession oder Zurücknahme der Konzession gemäß § 19 Abs. 1 nicht fünf Jahre vergangen sind. Dies gilt nicht, wenn ein Konzessionsinhaber nach Zurücklegung der Konzession für eine bereits in Betrieb genommene Apotheke und Stilllegung des Betriebs um die Konzession zum Betrieb einer neu zu errichtenden öffentlichen Apotheke ansucht.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40260740","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
+<!-- {"label":"§ 3a","id":"NOR40264067","since":"2024-07-19","amended_by":"BGBl. I Nr. 100/2024"} -->
 
 **Staatliches Apothekerdiplom**
 § 3a. (1) Personen, die an einer österreichischen Universität den akademischen Grad eines Magisters der Pharmazie erworben haben oder deren ausländischer Studienabschluss von einer österreichischen Universität als dem inländischen Studienabschluss entsprechend nostrifiziert wurde und die die allgemeine Berechtigung zur Berufsausübung erlangen wollen, haben in einer öffentlichen Apotheke oder Anstaltsapotheke eine einjährige fachliche Ausbildung zu absolvieren und die Prüfung für den Apothekerberuf vor der Prüfungskommission der Österreichischen Apothekerkammer erfolgreich abzulegen.
 (2) Personen, deren ausländischer Studienabschluss nostrifiziert wurde, haben der Österreichischen Apothekerkammer vor Aufnahme der einjährigen fachlichen Ausbildung gemäß Abs. 1 einen Nachweis der für die Ausübung des Apothekerberufs erforderlichen Kenntnisse der deutschen Sprache zu erbringen. Anderenfalls hat die Österreichische Apothekerkammer den Antritt der einjährigen fachlichen Ausbildung binnen einer Frist von vier Wochen ab Erbringung des Nachweises zu untersagen. § 3b Abs. 2a gilt.
-(3) Die Österreichische Apothekerkammer hat in einem anderen Mitgliedstaat des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft absolvierte Berufspraktika sowie in Militärapotheken (§ 66a) und in Apotheken von akademischen Ausbildungsstätten für Veterinärmedizin absolvierte Zeiten einer fachlichen Ausbildung in der Dauer von bis zu sechs Monaten auf die gemäß Abs. 1 zu absolvierende einjährige fachliche Ausbildung in einer öffentlichen Apotheke oder Anstaltsapotheke anzurechnen, sofern sie der nach Abs. 1b erlassenen Verordnung entsprechen, und in einem Drittland absolvierte Berufspraktika zu berücksichtigen. (Anm. 1)
+(3) Die Österreichische Apothekerkammer hat in einem anderen Mitgliedstaat des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft absolvierte Berufspraktika sowie in Militärapotheken (§ 66a) und in Apotheken von akademischen Ausbildungsstätten für Veterinärmedizin absolvierte Zeiten einer fachlichen Ausbildung in der Dauer von bis zu sechs Monaten auf die gemäß Abs. 1 zu absolvierende einjährige fachliche Ausbildung in einer öffentlichen Apotheke oder Anstaltsapotheke anzurechnen, sofern sie der nach Abs. 4 erlassenen Verordnung entsprechen, und in einem Drittland absolvierte Berufspraktika zu berücksichtigen. (Anm. 1)
 (4) Der für das Gesundheitswesen zuständige Bundesminister kann durch Verordnung nähere Bestimmungen über die Voraussetzungen für die Anerkennung von in einem anderen Mitgliedstaat des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft absolvierten Berufspraktika oder für die Berücksichtigung von in einem Drittland absolvierten Berufspraktika erlassen.
 (5) Nach Abschluss der Ausbildung gemäß Abs. 1 hat die Österreichische Apothekerkammer im Wege der Landesgeschäftsstelle, bei der die Prüfung für den Apothekerberuf abgelegt wurde, das Staatliche Apothekerdiplom zu verleihen.
 (__________
@@ -247,7 +247,7 @@ aufgenommen werden.
 (6) Der Konzessionsinhaber, Pächter oder Leiter hat den Kunden oder den zu ihrer gesetzlichen Vertretung befugten Personen auf Nachfrage Auskunft über die abgeschlossene Berufshaftpflichtversicherung, insbesondere den Versicherer, zu erteilen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40260746","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
+<!-- {"label":"§ 5","id":"NOR40264068","since":"2024-07-19","amended_by":"BGBl. I Nr. 100/2024"} -->
 
 **Tätigkeitsbereiche, Ausbildung und Prüfung der Apotheker**
 § 5. (1) Die den Apothekern vorbehaltenen Tätigkeiten in Apotheken sind insbesondere
@@ -260,7 +260,7 @@ Die den Apothekern vorbehaltenen Tätigkeiten dürfen ausschließlich über eine
 (2) Apotheker dürfen in Apotheken eigenverantwortlich
 - 1. standardisierte Untersuchungen mittels Schnelltestverfahren (PointofCare-Testing) im Rahmen der patientennahen Labordiagnostik durchführen; dies umfasst die Blutentnahme aus der Kapillare sowie die Sekretentnahme mittels Abstrichs aus der Nase und dem Rachen;
 - 2. medizinische Basisdaten (Puls, Blutdruck, Temperatur, Gewicht, Größe) erheben.
-(3) Apotheken, in denen Tests gemäß Abs. 2 durchgeführt werden, gelten als Einrichtungen des Gesundheitswesens gemäß Art. 2 Z 36 der Verordnung (EU) 2017/745 über Medizinprodukte, zur Änderung der Richtlinie 2001/83/EG, der Verordnung (EG) Nr. 178/2002 und der Verordnung (EG) Nr. 1223/2009 und zur Aufhebung der Richtlinien 90/385/EWG und 93/42/EWG, ABl. Nr. L 117 vom 05.05.2017 S. 1. Sie sind vor Aufnahme ihrer Tätigkeit verpflichtet, dies der zuständigen Bezirksverwaltungsbehörde unter Nachweis ihrer fachlichen Eignung zu melden. Dabei gilt die Tätigkeit als genehmigt, wenn sie nicht innerhalb von acht Wochen untersagt wird. Besteht der begründete Verdacht, dass gegen die Bestimmungen der Verordnung (EU) 2017/745 oder des Medizinproduktegesetzes 2021, BGBl. I Nr. 122/2021 in der Fassung BGBl. I Nr. 27/2023, verstoßen und dadurch eine Gefahr für Leib, Leben oder Gesundheit herbeigeführt wird, hat die zuständige Bezirksverwaltungsbehörde die Tätigkeit zu untersagen.
+(3) Apotheken, in denen Tests gemäß Abs. 2 durchgeführt werden, sind vor Aufnahme ihrer Tätigkeit verpflichtet, dies der zuständigen Bezirksverwaltungsbehörde unter Nachweis ihrer fachlichen Eignung zu melden. Dabei gilt die Tätigkeit als genehmigt, wenn sie nicht innerhalb von acht Wochen untersagt wird. Besteht der begründete Verdacht, dass gegen die Bestimmungen der Verordnung (EU) 2017/746 oder des Medizinproduktegesetzes 2021, BGBl. I Nr. 122/2021 in der Fassung BGBl. I Nr. 27/2023, verstoßen und dadurch eine Gefahr für Leib, Leben oder Gesundheit herbeigeführt wird, hat die zuständige Bezirksverwaltungsbehörde die Tätigkeit zu untersagen.
 (4) Der für das Gesundheitswesen zuständige Bundesminister hat durch Verordnung
 - 1. die Ausbildung, den Verlust der Berechtigung zur Ausbildung, die Verwendung während der Ausbildung und die Prüfung für den Apothekerberuf,
 - 2. die für den Erhalt der Konzession zum Betrieb einer öffentlichen Apotheke oder die für deren Wiedererlangung erforderliche Dienstzeit (§ 3 Abs. 6) und
@@ -650,6 +650,15 @@ abgegeben werden.
 (2) Die Abgabe von Arzneimitteln an Einrichtungen stationärer Pflege und Betreuung ist nur dann zulässig, wenn diese der behördlichen Aufsicht oder Kontrolle unterliegen, und durch die abgebende Anstaltsapotheke oder einen Konsiliarapotheker die vorschriftsmäßige Lagerung und Beschaffenheit des Arzneimittelvorrats mindestens einmal vierteljährlich überprüft wird.
 (3) An andere Personen dürfen Arzneimittel nur dann abgegeben werden, wenn die Beschaffung des Arzneimittels dringend geboten ist und aus einer öffentlichen Apotheke nicht rechtzeitig erfolgen kann, worüber die Bestätigung eines Arztes beizubringen ist. In einem solchen Falle darf die Abgabe des Arzneimittels nicht verweigert werden.
 
+## § 36a
+<!-- {"label":"§ 36a","id":"NOR40264070","since":"2024-07-19","amended_by":"BGBl. I Nr. 100/2024"} -->
+
+**Tätigkeiten nach ärztlicher Anordnung**
+§ 36a. Apotheker sind in Krankenanstalten nach Maßgabe ärztlicher oder zahnärztlicher Anordnung oder nach Maßgabe einer ärztlich freigegebenen schriftlichen Handlungsanleitung zu folgenden Tätigkeiten berechtigt:
+- 1. Austausch eines verordneten Arzneimittels;
+- 2. Anpassung der Darreichungsform, Menge und Stärke des verordneten Arzneimittels;
+- 3. Beendigung, Fortsetzung oder Unterbrechung der Arzneimitteltherapie.
+
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40260771","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
 
@@ -990,7 +999,7 @@ in österreichisches Recht umgesetzt.
 Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR40260796","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
+<!-- {"label":"§ 68a","id":"NOR40264069","since":"2024-07-19","amended_by":"BGBl. I Nr. 100/2024"} -->
 
 § 68a. (1) § 2, § 3 Abs. 1 bis 6, § 3a Abs. 2 und 3, § 4, § 17b Abs. 2, § 20 Abs. 2, § 22 Abs. 2 und § 38 in der Fassung des Bundesgesetzes BGBl. Nr. 96/1993 treten mit Inkrafttreten des EWR-Abkommens *) für Österreich in Kraft. § 8 Abs. 2 und Abs. 5a sowie § 36 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2002 treten einen Monat nach dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 33/2002 folgenden Monatsersten in Kraft.
 § 36 Abs. 3 tritt zum gleichen Zeitpunkt außer Kraft.
@@ -1008,14 +1017,15 @@ Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
 (12) § 3c Abs. 9 Z 2, § 3e Abs. 1 und 3, § 3f Abs. 1a, § 3g Abs. 1, Abs. 3 Z 3 und Abs. 8 sowie § 3i samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (13) § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft. Apotheken, die vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 69/2023 bereits gemäß § 28c Abs. 1 EpiG in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2022 gemeldet sind, bedürfen keiner neuerlichen Meldung.
 (14) § 5a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
-(14) § 34 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 186/2023 tritt mit 1. Jänner 2024 in Kraft.
-(15) § 36 Abs. 1 Z 1a und 3 und Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 treten mit 1. Jänner 2024 in Kraft.
-(15) Wurde eine Konzession für eine öffentliche Apotheke vor dem Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2024 rechtskräftig erteilt, ist § 19 Abs. 1 Z 1 in der Fassung vor dem Inkrafttreten dieses Bundesgesetzes BGBl. I Nr. 22/2024 weiterhin anzuwenden.
-(16) Wurde die Bewilligung zur Verlegung einer Apotheke vor dem Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2024 rechtskräftig erteilt, gilt § 14 Abs. 4 mit der Maßgabe, dass die Bewilligung frühestens drei Jahre nach Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2024 zurückgenommen werden kann.
-(17) Wurde die Bewilligung zum Betrieb einer Filialapotheke vor dem Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2024 rechtskräftig erteilt, so gilt § 25 Abs. 2 mit der Maßgabe, dass die Bewilligung frühestens zwei Jahre nach Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2024 zurückgenommen werden kann.
-(18) Auf im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 22/2024 bereits bestehende Personengesellschaften ist § 12 Abs. 2 beim nächsten Wechsel des Konzessionsinhabers, spätestens jedoch mit Ablauf von zehn Jahren ab Inkrafttreten des Bundesgesetzes BGBl. I Nr. 22/2024 anzuwenden.
-(19) Auf im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 22/2024 bereits betriebene Apotheken ist § 19a Abs. 2 in der Fassung vor dem Inkrafttreten dieses Bundesgesetzes BGBl. I Nr. 22/2024 weiterhin anzuwenden.
-(20) Der Titel, § 1 samt Überschrift, § 3 samt Überschrift, § 3a, § 3b Abs. 5, § 3c Abs. 2, Abs. 4 Z 2, Abs. 7d Z 3 und Abs. 19, § 3d Abs. 1, 5 und 6, § 3h Abs. 4, § 4, §§ 5 und 6 samt Überschriften, §§ 6b bis 9 samt Überschriften, § 10 Abs. 2 Z 1, Abs. 3 Z 1, Abs. 5, Abs. 5a und Abs. 7, § 11 Abs. 1, § 12 Abs. 2, §§ 13 bis 16 samt Überschriften, § 17 Abs. 1, 1a, 2, Abs. 3 Z 1, Abs. 5 und 7, §§ 17a bis 20 samt Überschriften, § 20a Abs. 1 und 2, § 24, § 25 samt Überschrift, § 31 samt Überschrift, § 35 Abs. 1a und 3, § 37 samt Überschrift, § 38, §§ 39 bis 41 samt Überschriften, §§ 44 bis 45 und §§ 46 bis 49 samt Überschriften, §§ 51 bis 59 samt Überschriften, §§ 59a und 59b, §§ 60 bis 61 samt Überschriften, § 62b Abs. 2, § 66a, § 67a Z 1, § 68a Abs. 15 bis 19 und § 69 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2024 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten der Dritte Teil des Ersten Abschnitts, §§ 26 und 27, § 50 samt Überschrift und § 62 samt Überschrift außer Kraft.
+(15) § 34 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 186/2023 tritt mit 1. Jänner 2024 in Kraft.
+(16) § 36 Abs. 1 Z 1a und 3 und Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 treten mit 1. Jänner 2024 in Kraft.
+(17) Wurde eine Konzession für eine öffentliche Apotheke vor dem Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2024 rechtskräftig erteilt, ist § 19 Abs. 1 Z 1 in der Fassung vor dem Inkrafttreten dieses Bundesgesetzes BGBl. I Nr. 22/2024 weiterhin anzuwenden.
+(18) Wurde die Bewilligung zur Verlegung einer Apotheke vor dem Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2024 rechtskräftig erteilt, gilt § 14 Abs. 4 mit der Maßgabe, dass die Bewilligung frühestens drei Jahre nach Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2024 zurückgenommen werden kann.
+(19) Wurde die Bewilligung zum Betrieb einer Filialapotheke vor dem Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2024 rechtskräftig erteilt, so gilt § 25 Abs. 2 mit der Maßgabe, dass die Bewilligung frühestens zwei Jahre nach Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2024 zurückgenommen werden kann.
+(20) Auf im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 22/2024 bereits bestehende Personengesellschaften ist § 12 Abs. 2 beim nächsten Wechsel des Konzessionsinhabers, spätestens jedoch mit Ablauf von zehn Jahren ab Inkrafttreten des Bundesgesetzes BGBl. I Nr. 22/2024 anzuwenden.
+(21) Auf im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 22/2024 bereits betriebene Apotheken ist § 19a Abs. 2 in der Fassung vor dem Inkrafttreten dieses Bundesgesetzes BGBl. I Nr. 22/2024 weiterhin anzuwenden.
+(22) Der Titel, § 1 samt Überschrift, § 3 samt Überschrift, § 3a, § 3b Abs. 5, § 3c Abs. 2, Abs. 4 Z 2, Abs. 7d Z 3 und Abs. 19, § 3d Abs. 1, 5 und 6, § 3h Abs. 4, § 4, §§ 5 und 6 samt Überschriften, §§ 6b bis 9 samt Überschriften, § 10 Abs. 2 Z 1, Abs. 3 Z 1, Abs. 5, Abs. 5a und Abs. 7, § 11 Abs. 1, § 12 Abs. 2, §§ 13 bis 16 samt Überschriften, § 17 Abs. 1, 1a, 2, Abs. 3 Z 1, Abs. 5 und 7, §§ 17a bis 20 samt Überschriften, § 20a Abs. 1 und 2, § 24, § 25 samt Überschrift, § 31 samt Überschrift, § 35 Abs. 1a und 3, § 37 samt Überschrift, § 38, §§ 39 bis 41 samt Überschriften, §§ 44 bis 45 und §§ 46 bis 49 samt Überschriften, §§ 51 bis 59 samt Überschriften, §§ 59a und 59b, §§ 60 bis 61 samt Überschriften, § 62b Abs. 2, § 66a, § 67a Z 1, § 68a Abs. 15 bis 19 und § 69 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2024 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten der Dritte Teil des Ersten Abschnitts, §§ 26 und 27, § 50 samt Überschrift und § 62 samt Überschrift außer Kraft.
+(23) § 3a Abs. 3, § 5 Abs. 3 und § 36a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 ___________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
