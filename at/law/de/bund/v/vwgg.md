@@ -13,14 +13,14 @@ language_status: "official"
 # Verwaltungsgerichtshofgesetz 1985
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40213798","since":"2019-05-01","amended_by":"BGBl. I Nr. 33/2019"} -->
+<!-- {"label":"§ 1","id":"NOR40263268","since":"2024-07-19","amended_by":"BGBl. I Nr. 88/2024"} -->
 
 **I. ABSCHNITT**
 **Einrichtung des Verwaltungsgerichtshofes**
 **Mitglieder**
 § 1. (1) Der Verwaltungsgerichtshof besteht aus einem Präsidenten, einem Vizepräsidenten und der erforderlichen Zahl von sonstigen Mitgliedern (Senatspräsidenten und Räten).
 (2) Die zu besetzenden Planstellen des Präsidenten und des Vizepräsidenten sind vom Bundeskanzler auszuschreiben, die Planstellen der sonstigen Mitglieder vom Präsidenten. Die Ausschreibung hat möglichst sechs Monate vor, spätestens jedoch drei Monate nach Freiwerden der Planstelle zu erfolgen. Soweit sie vom selben Organ auszuschreiben sind, können mehrere Planstellen gemeinsam ausgeschrieben werden und kann mit der Ausschreibung einer Planstelle die Ausschreibung der durch die Ernennung auf diese Planstelle allenfalls freiwerdenden Planstelle (Folgeposten) verbunden werden.
-(3) Die Planstelle ist im „Amtsblatt zur Wiener Zeitung“ und in den für amtliche Kundmachungen bestimmten Landeszeitungen auszuschreiben; die Ausschreibung kann daneben auch auf andere geeignete Weise verlautbart werden.
+(3) Die Planstelle ist auf der elektronischen Verlautbarungs- und Informationsplattform des Bundes und in den für amtliche Kundmachungen bestimmten Landeszeitungen auszuschreiben; die Ausschreibung kann daneben auch auf andere geeignete Weise verlautbart werden.
 (4) Für die Planstellen der Mitglieder des Verwaltungsgerichtshofes mit Ausnahme des Präsidenten und des Vizepräsidenten sind von der Vollversammlung Dreiervorschläge zu erstatten und vom Präsidenten dem Bundeskanzler vorzulegen.
 
 ## § 2
@@ -151,6 +151,14 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 § 17. (1) Beim Verwaltungsgerichtshof ist ein Evidenzbüro einzurichten.
 (2) Der Präsident hat ein Mitglied des Verwaltungsgerichtshofes zum Leiter des Evidenzbüros zu bestellen. Der Leiter des Evidenzbüros hat dem Präsidenten über Erkenntnisse und Beschlüsse, die von der bisherigen Rechtsprechung abweichen, zu berichten.
 (3) Dem Evidenzbüro obliegt insbesondere die Registrierung der Erkenntnisse des Verwaltungsgerichtshofes, im Bedarfsfall auch der Entscheidungen anderer oberster Gerichte und des einschlägigen Schrifttums.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40263270","since":"2024-07-19","amended_by":"BGBl. I Nr. 88/2024"} -->
+
+**Übertragung in elektronische Dokumente**
+§ 18. (1) Soweit der Verwaltungsgerichtshof die die Rechtssache betreffenden Akten elektronisch führt, sind einlangende nichtelektronische Dokumente von der Geschäftsstelle nach dem Stand der Technik in ein elektronisches Dokument zu übertragen. Die bildliche und inhaltliche Übereinstimmung des elektronischen Dokuments mit dem ursprünglichen Schriftsatz bzw. der ursprünglichen Beilage und die Unveränderbarkeit und Aufwärtskompatibilität des elektronischen Dokuments sind sicherzustellen. Der Zeitpunkt der Übertragung ist unveränderbar zu dokumentieren.
+(2) Ist die Übertragung in ein elektronisches Dokument nicht möglich oder untunlich oder wurden Beilagen auf Papier in Urschrift oder im Original vorgelegt, sind die nichtelektronischen Dokumente gesondert aufzubewahren.
+(3) Nichtelektronische Dokumente können, sofern sie nicht gemäß Abs. 2 gesondert aufzubewahren oder gemäß § 30c Abs. 2 zurückzustellen sind, sechs Monate nach der Übertragung in ein elektronisches Dokument gemäß Abs. 1 vernichtet werden.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12011204","since":"1985-01-05"} -->
@@ -789,7 +797,7 @@ fassen.
 § 78. Mit der Vollziehung des § 24a ist, soweit darin nicht anderes bestimmt ist, der Bundesminister für Finanzen betraut, mit der Vollziehung der sonstigen Bestimmungen dieses Bundesgesetzes, soweit in den §§ 49 und 54 bis 56 nicht anderes bestimmt ist, die Bundesregierung.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40262714","since":"2024-07-05","amended_by":"BGBl. I Nr. 70/2024"} -->
+<!-- {"label":"§ 79","id":"NOR40263269","since":"2024-07-19","amended_by":"BGBl. I Nr. 88/2024"} -->
 
 **Inkrafttreten**
 § 79. (1) § 24 Abs. 1 und Abs. 2 bis 4, § 34 Abs. 2 und 4, § 36 Abs. 2 dritter Satz, § 39 Abs. 2 Z 6, § 43 Abs. 8 sowie die Absatzbezeichnung des Abs. 9, § 48 Abs. 1 Z 1, § 49 Abs. 1, die Änderung in § 55 Abs. 1, § 55 Abs. 4, die Absatzänderung in § 58 und § 58 Abs. 2 und § 72 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 treten mit 1. September 1997 in Kraft. § 33a samt Überschrift in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 1998 in Kraft.
@@ -834,6 +842,7 @@ Soweit durch das Verwaltungsgerichtsbarkeits-Übergangsgesetz – VwGbk-ÜG, BGB
 - 3. § 24 Abs. 1 zweiter Satz, § 30a Abs. 6 bis 8, § 30b Abs. 2 und § 46 Abs. 3 erster Satz mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 109/2021.
 (25) Der Eintrag im Inhaltsverzeichnis zu § 30c, § 25a Abs. 4a, § 30a Abs. 8, § 30b Abs. 2, § 30c samt Überschrift, § 44 Abs. 2 und § 47 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2023 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 (26) § 24a Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2024 tritt mit 15. Juli 2024 in Kraft.
+(26) Das Inhaltsverzeichnis, § 1 Abs. 3 und § 18 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2024 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40148113","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->

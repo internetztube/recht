@@ -13,14 +13,14 @@ language_status: "official"
 # Verfassungsgerichtshofgesetz 1953
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40147793","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40263280","since":"2024-07-19","amended_by":"BGBl. I Nr. 88/2024"} -->
 
 **1. Teil**
 **Organisation des Verfassungsgerichtshofes**
 § 1. (1) Der Verfassungsgerichtshof besteht aus einem Präsidenten, einem Vizepräsidenten, zwölf weiteren Mitgliedern und sechs Ersatzmitgliedern.
 (2) Wird die Stelle eines Mitgliedes oder Ersatzmitgliedes des Verfassungsgerichtshofes voraussichtlich innerhalb der nächsten drei Monate frei oder ist ein solches Amt erledigt, so hat der Präsident dies dem Vorsitzenden jenes Organs mitzuteilen, das gemäß Art. 147 Abs. 2 des Bundes-Verfassungsgesetzes – B-VG, BGBl. Nr. 1/1930, den Ernennungsvorschlag zu erstatten hat.
 (3) Der Vorsitzende (Abs. 2) hat die Stelle unverzüglich, spätestens jedoch einen Monat nach ihrem Freiwerden zur allgemeinen Bewerbung auszuschreiben. Soweit sie vom selben Vorsitzenden (Abs. 2) auszuschreiben sind, können mehrere Stellen gemeinsam ausgeschrieben werden und kann mit der Ausschreibung einer Stelle die Ausschreibung der durch die Ernennung allenfalls freiwerdenden Stelle verbunden werden.
-(4) Die Ausschreibung ist im „Amtsblatt zur Wiener Zeitung“ und in den für amtliche Kundmachungen bestimmten Landeszeitungen zu veröffentlichen.
+(4) Die Ausschreibung ist auf der elektronischen Verlautbarungs- und Informationsplattform des Bundes und in den für amtliche Kundmachungen bestimmten Landeszeitungen zu veröffentlichen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40095744","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
@@ -38,9 +38,9 @@ language_status: "official"
 (5) Der Präsident kann dem Vizepräsidenten auch, abgesehen vom Fall des Abs. 2, den Vorsitz bei Verhandlungen und Beratungen übertragen. Der Vizepräsident ist berechtigt, an den Verhandlungen, in denen er nicht den Vorsitz führt, als Stimmführer teilzunehmen.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40189035","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
+<!-- {"label":"§ 3a","id":"NOR40263281","since":"2024-07-19","amended_by":"BGBl. I Nr. 88/2024"} -->
 
-§ 3a. Die §§ 1 bis 4 und 16 des Gerichtsorganisationsgesetzes – GOG, RGBl. Nr. 217/1896, gelten sinngemäß mit der Maßgabe, dass die Hausordnung durch Bereitstellung im Internet kundzumachen ist.
+§ 3a. Die §§ 1 bis 14 und 15a bis 16 des Gerichtsorganisationsgesetzes – GOG, RGBl. Nr. 217/1896, gelten sinngemäß mit der Maßgabe, dass die Hausordnung durch Bereitstellung im Internet kundzumachen ist.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40147795","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -104,12 +104,12 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 - 2. Für jene Teile der Ansprüche nach Z 1, die bis 150% der jeweils geltenden monatlichen Höchstbeitragsgrundlage des § 45 ASVG betragen, sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen ist ein um 5,7 Prozentpunkte erhöhter Beitrag zu entrichten.
 
 ## § 5i
-<!-- {"label":"§ 5i","id":"NOR12016256","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"§ 5i","id":"NOR40263282","since":"2024-07-19","amended_by":"BGBl. I Nr. 88/2024"} -->
 
-§ 5i. (Verfassungsbestimmung) (1) Die Geldentschädigung nach § 4 und die sonstigen Bezüge, Ruhebezüge und Entgelte, die ein Mitglied des Verfassungsgerichtshofes von einem Rechtsträger, der der Kontrolle des Rechnungshofes unterliegt, erhält, darf insgesamt den Bezug eines Bundesministers nicht übersteigen.
+§ 5i. (Verfassungsbestimmung) (1) Die Geldentschädigung nach § 4 und die sonstigen Bezüge, Ruhebezüge und Entgelte, die ein Mitglied des Verfassungsgerichtshofes von einem Rechtsträger, der der Kontrolle des Rechnungshofes unterliegt, erhält, dürfen insgesamt den Bezug eines Bundesministers nicht übersteigen.
 (2) Für ehemalige Mitglieder des Verfassungsgerichtshofes ist Abs. 1 mit der Maßgabe anzuwenden, daß an die Stelle der Geldentschädigung nach § 4 der Ruhebezug (Zulage) nach den §§ 5b und 5c zu treten hat.
 (3) Übersteigt die Summe der Ansprüche nach Abs. 1 oder 2 die dort genannten Grenzen, so ist der Bezug nach § 4 entsprechend zu kürzen.
-(4) Hat ein Mitglied oder ehemaliges Mitglied des Verfassungsgerichtshofes einen Anspruch auf Geldleistungen auf Grund einer Tätigkeit oder früheren Tätigkeit in einem Organ der Europäischen Gemeinschaften (Art. 23c Abs. 1 B-VG), sind abweichend von Abs. 3 die Ansprüche nach den Abs. 1 oder 2 nur in dem Ausmaß auszuzahlen, um das die Summe der Ansprüche auf Geldleistungen (ausgenommen jene, die ausdrücklich als Abgeltung für durch den Wohnsitz am Dienstort entstehende Aufwendungen gewährt werden) von diesen Organen der Europäischen Gemeinschaft hinter der in den Abs. 1 oder 2 angeführten Höchstgrenze zurückbleibt.
+(4) Hat ein Mitglied oder ehemaliges Mitglied des Verfassungsgerichtshofes einen Anspruch auf Geldleistungen auf Grund einer Tätigkeit oder früheren Tätigkeit in einem Organ der Europäischen Union, sind abweichend von Abs. 3 die Ansprüche nach den Abs. 1 oder 2 nur in dem Ausmaß auszuzahlen, um das die Summe der Ansprüche auf Geldleistungen (ausgenommen jene, die ausdrücklich als Abgeltung für durch den Wohnsitz am Dienstort entstehende Aufwendungen gewährt werden) von diesen Organen der Europäischen Union hinter der in den Abs. 1 oder 2 angeführten Höchstgrenze zurückbleibt.
 (5) Das Mitglied oder ehemalige Mitglied des Verfassungsgerichtshofes hat sämtliche der in den Abs. 1 bis 4 angeführten Ansprüche auf Geldleistungen sowie Änderungen derselben allen auszahlenden Stellen unverzüglich zu melden.
 (6) Die Abs. 1 bis 5 sind auch auf die Versorgungsbezüge der Hinterbliebenen von ehemaligen Mitgliedern des Verfassungsgerichtshofes anzuwenden.
 
@@ -185,9 +185,15 @@ Wird eine der in den Z 1 und 2 genannten Tätigkeiten nach erfolgter Bestellung 
 (2) Vor wichtigen Personalmaßnahmen, insbesondere vor Aufnahmen in den Personalstand und vor der Betrauung von Angehörigen des Verwaltungspersonals mit leitenden Funktionen, ist der aus dem Präsidenten, dem Vizepräsidenten und den ständigen Referenten des Verfassungsgerichtshofes bestehende Personalsenat zu hören.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40095747","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 13a","id":"NOR40263287","since":"2024-07-19","amended_by":"BGBl. I Nr. 88/2024"} -->
 
-§ 13a. (1) Beim Verfassungsgerichtshof ist ein Evidenzbüro einzurichten. Betraut der Präsident ein Mitglied des Verfassungsgerichtshofes mit der Leitung des Evidenzbüros, so ist jenes hinsichtlich der geldentschädigungs- und pensionsrechtlichen Ansprüche einem ständigen Referenten gleichgestellt.
+§ 13a. (1) Die Mitglieder des Verfassungsgerichtshofes werden bei der Ausübung ihres Amtes von verfassungsrechtlichen Mitarbeiterinnen und Mitarbeitern unterstützt. Diese müssen das Studium der Rechtswissenschaften abgeschlossen haben.
+(2) Ein auf bestimmte Zeit eingegangenes Dienstverhältnis einer verfassungsrechtlichen Mitarbeiterin bzw. eines verfassungsrechtlichen Mitarbeiters verlängert sich um Zeiten eines Beschäftigungsverbotes gemäß den §§ 3 bis 5 des Mutterschutzgesetzes 1979 – MSchG, BGBl. Nr. 221/1979, und um Zeiten einer Karenz gemäß dem MSchG bzw. dem Väter-Karenzgesetz – VKG, BGBl. Nr. 651/1989. Eine solche Verlängerung gilt nicht als Verlängerung gemäß § 4 Abs. 4 des Vertragsbedienstetengesetzes 1948 – VBG, BGBl. Nr. 86/1948.
+
+## § 13b
+<!-- {"label":"§ 13b","id":"NOR40263283","since":"2024-07-19","amended_by":"BGBl. I Nr. 88/2024"} -->
+
+§ 13b. (1) Beim Verfassungsgerichtshof ist ein Evidenzbüro einzurichten. Betraut der Präsident ein Mitglied des Verfassungsgerichtshofes mit der Leitung des Evidenzbüros, so ist jenes hinsichtlich der geldentschädigungs- und pensionsrechtlichen Ansprüche einem ständigen Referenten gleichgestellt.
 (2) Dem Evidenzbüro obliegt insbesondere die übersichtliche Erfassung der Erkenntnisse des Verfassungsgerichtshofes, im Bedarfsfall auch der Entscheidungen anderer oberster Gerichte und des einschlägigen Schrifttums.
 
 ## § 14
@@ -297,9 +303,9 @@ Wird eine der in den Z 1 und 2 genannten Tätigkeiten nach erfolgter Bestellung 
 (2) Die Verlegung wird durch den Gerichtshof beschlossen, wenn dieser versammelt ist, sonst von dem Präsidenten verfügt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40189029","since":"2017-02-01","amended_by":"BGBl. I Nr. 24/2017"} -->
+<!-- {"label":"§ 22","id":"NOR40263284","since":"2024-07-19","amended_by":"BGBl. I Nr. 88/2024"} -->
 
-§ 22. Der Präsident ordnet die Verhandlung an. Die Verhandlung ist an der Amtstafel und im „Amtsblatt zur Wiener Zeitung“ vorher kundzumachen. Darüber hinaus kann sie im Internet auf der Website www.vfgh.gv.at bekannt gemacht werden.
+§ 22. Der Präsident ordnet die Verhandlung an. Die Verhandlung ist an der Amtstafel und auf der elektronischen Verlautbarungs- und Informationsplattform des Bundes vorher kundzumachen. Darüber hinaus kann sie im Internet auf der Website www.vfgh.gv.at bekannt gemacht werden.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12004577","since":"1953-07-05"} -->
@@ -329,9 +335,9 @@ Wird eine der in den Z 1 und 2 genannten Tätigkeiten nach erfolgter Bestellung 
 (2) Wenn das Erkenntnis nicht sofort nach Schluss der mündlichen Verhandlung gefällt werden kann, so wird es entweder mündlich in einer besonderen, den Beteiligten nach Schluss der Verhandlung sofort bekanntzugebenden öffentlichen Tagsatzung verkündet oder nach Ermessen des Gerichtshofes auf schriftlichem Wege durch Zustellung einer Ausfertigung bekanntgemacht.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12004581","since":"1984-08-01","amended_by":"BGBl. Nr. 297/1984"} -->
+<!-- {"label":"§ 27","id":"NOR40263285","since":"2024-07-19","amended_by":"BGBl. I Nr. 88/2024"} -->
 
-§ 27. Der Ersatz der Kosten des Verfahrens findet nur statt, wenn er in diesem Gesetz ausdrücklich vorgesehen ist. Wird der Zuspruch von Kosten beantragt, so brauchen regelmäßig anfallende Kosten, insbesondere für den Antrag (die Beschwerde) und für die Teilnahme an Verhandlungen, nicht ziffernmäßig verzeichnet werden.
+§ 27. Der Ersatz der Kosten des Verfahrens findet nur statt, wenn er in diesem Gesetz ausdrücklich vorgesehen ist. Wird der Zuspruch von Kosten beantragt, so brauchen regelmäßig anfallende Kosten, insbesondere für den Antrag (die Beschwerde) und für die Teilnahme an Verhandlungen, nicht ziffernmäßig verzeichnet zu werden.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40147885","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -1066,7 +1072,7 @@ Es dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen
 - 2. zwischen einem Landesvolksanwalt und der Landesregierung oder einem Mitglied der Landesregierung über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Landesvolksanwalts regeln (Art. 148i Abs. 2 B-VG).
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40254663","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
+<!-- {"label":"§ 94","id":"NOR40263286","since":"2024-07-19","amended_by":"BGBl. I Nr. 88/2024"} -->
 
 **3. Teil**
 **Schlussbestimmungen**
@@ -1122,6 +1128,8 @@ Art. 1 Z 1, Z 1e und Z 4a dieses Bundesgesetzes entfallen, § 7 Abs. 2, § 17 Ab
 (36) Die §§ 60 und 64a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 (37) Die Überschrift zu Abschnitt A des 2. Hauptstückes und § 36g in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2022 treten mit 1. Jänner 2023 in Kraft.
 (38) § 20 Abs. 3, § 39 Abs. 2, § 57a Abs. 1 Z 9, § 62a Abs. 1 Z 9 und § 74 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2023 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft. Gleichzeitig tritt § 57a Abs. 1 Z 4, 5 und 10 außer Kraft.
+(39) § 1 Abs. 4, § 3a, § 13a, die Paragraphenbezeichnung des § 13b, § 22 und § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2024 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
+(40) (Verfassungsbestimmung) § 5i Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2024 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40139463","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
