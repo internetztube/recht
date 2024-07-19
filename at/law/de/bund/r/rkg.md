@@ -20,13 +20,15 @@ language_status: "official"
 (2) Das Österreichische Rote Kreuz ist als Bestandteil der Internationalen Rotkreuz- und Rothalbmondbewegung an deren Grundsätze gebunden; dies gilt auch für die von ihm gemäß Abs. 1 ermächtigten Einrichtungen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40203282","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40263552","since":"2024-07-19","amended_by":"BGBl. I Nr. 103/2024"} -->
 
 **Aufgaben**
 § 2. (1) Das Österreichische Rote Kreuz führt diejenigen Aufgaben durch, die sich aus den Genfer Abkommen zum Schutze der Opfer des Krieges vom 12. August 1949, BGBl. Nr. 155/1953, den beiden Zusatzprotokollen zu den Genfer Abkommen von 1977, BGBl. Nr. 527/1982 (in der Folge „Genfer Abkommen und Zusatzprotokolle“), den einschlägigen Beschlüssen der Internationalen Rotkreuz- und Rothalbmondkonferenzen und aus den diesbezüglichen Bestimmungen seiner Satzung ergeben.
 (2) Als freiwillige Hilfsgesellschaft unterstützt das Österreichische Rote Kreuz die österreichischen Behörden im humanitären Bereich. Die Bedingungen für diese Unterstützung und die Übertragung von Aufgaben an das Österreichische Rote Kreuz, einschließlich der Regelung der Kostentragung, werden in Vereinbarungen zwischen den zuständigen österreichischen Behörden und dem Österreichischen Roten Kreuz festgelegt.
 (3) Die österreichischen Behörden unterstützen das Österreichische Rote Kreuz im Rahmen ihrer organisatorischen und finanziellen Möglichkeiten bei der Erfüllung der in Abs. 1 genannten Aufgaben.
 (4) Bei der Durchführung des Vermisstensuchdiensts, der Übermittlung von Rotkreuz-Familiennachrichten und von Familienzusammenführungen gemäß den Genfer Abkommen und Zusatzprotokollen ist das Österreichische Rote Kreuz ermächtigt, die dazu erforderlichen Auskünfte einzuholen und die dazu erforderlichen personenbezogenen Daten zu verarbeiten und zu übermitteln.
+(5) Das Österreichische Rote Kreuz und seine Zweigvereine sind befugt, im Rahmen ihrer humanitären Aufgaben Bedürftige nach Sicherstellung einer pharmazeutischen Beratung unentgeltlich mit Arzneimitteln zu versorgen und die für diese Zwecke notwendigen Vorräte an Arzneimitteln zu halten. Arzneimittel dürfen vom Hersteller, Depositeur, Arzneimittel-Großhändler oder Apotheken an das Österreichische Rote Kreuz bzw. seine Zweigvereine abgegeben werden. Diesfalls gelten die Arzneimittel im Sinne der arzneimittelrechtlichen Vorschriften als abgegeben.
+(6) Das Österreichische Rote Kreuz und seine Zweigvereine haben zur Sicherstellung der pharmazeutischen Beratung gemäß Abs. 5 einen Konsiliarapotheker zu bestellen. Dieser hat die Arzneimittel hinsichtlich der vorschriftsmäßigen Aufbewahrung und Beschaffenheit mindestens einmal vierteljährlich zu überprüfen und allfällige Mängel der Bezirksverwaltungsbehörde zu melden. Zum Konsiliarapotheker darf nur ein Magister der Pharmazie bestellt werden, der die Berechtigung zur Ausübung der fachlichen Tätigkeit im Apothekenbetrieb nach erfolgter praktischer Ausbildung erlangt hat und zumindest im überwiegenden Ausmaß in einer inländischen Apotheke tätig und in der Lage ist, die genannten Aufgaben zu erfüllen. Die Bestellung bedarf der Genehmigung der Bezirksverwaltungsbehörde.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40096198","since":"2008-02-01"} -->
@@ -81,7 +83,7 @@ zu verwenden.
 (4) Das unter Abs. 1 lit. c angeführte Zeichen oder ein Zeichen, das eine Nachahmung davon darstellt, darf verwendet werden, wenn diese Verwendung in Zeiten eines bewaffneten Konflikts nicht den Anschein erweckt, als ob dadurch der Schutz der Genfer Abkommen und Zusatzprotokolle gewährleistet wird, und sofern die Rechte zur Verwendung dieser Zeichen vor dem 8. Dezember 2005 erworben wurden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40096205","since":"2008-02-01"} -->
+<!-- {"label":"§ 9","id":"NOR40263553","since":"2024-07-19","amended_by":"BGBl. I Nr. 103/2024"} -->
 
 **Verwaltungsstrafen**
 § 9. (1) Wer den Bestimmungen des § 8 Abs. 1 und 2 zuwiderhandelt, begeht, sofern nicht ein gerichtlich zu ahndender Tatbestand vorliegt, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 360,-- Euro bis 3 600,-- Euro zu bestrafen.
@@ -90,6 +92,8 @@ zu verwenden.
 (4) Auf Antrag des Österreichischen Roten Kreuzes ist im Verwaltungsstrafbescheid auf die Veröffentlichung der Teile des Bescheides auf Kosten des Verurteilten zu erkennen, deren Mitteilung zur Unterrichtung der Öffentlichkeit über die Verwaltungsübertretung und ihre Verfolgung erforderlich ist. Die zu veröffentlichenden Teile sind im Bescheid anzuführen. Die Bestimmungen des Mediengesetzes, BGBl. Nr. 314/1981 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2005, über die Urteilsveröffentlichung sind anzuwenden.
 (5) Dem Österreichischen Roten Kreuz kommt im gesamten Verwaltungsverfahren Parteistellung gemäß § 8 AVG, BGBl. Nr. 51/1991 in der jeweils geltenden Fassung, zu.
 (6) Wird die Zuwiderhandlung gegen die Bestimmungen des § 8 Abs. 1 und 2 jedoch durch eine Person begangen, die dem Heeresdisziplinarrecht unterliegt, findet Abs. 1 keine Anwendung; über eine solche Person ist jedoch, unbeschadet der strafgesetzlichen Verantwortlichkeit, ein Disziplinarverfahren gemäß den Bestimmungen des Heeresdisziplinargesetzes 2002, BGBl. I Nr. 167 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2006 durchzuführen.
+7) Wer den Bestimmungen des § 2 Abs. 5 und 6 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 3 500 Euro, im Wiederholungsfall bis zu 7 000 Euro, zu bestrafen.
+(8) Wer den Bestimmungen des § 2 Abs. 5 und 6 zuwiderhandelt und dadurch eine schwerwiegende Gefahr für Leib, Leben oder Gesundheit einer Person herbeiführt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 10 000 Euro, im Wiederholungsfall bis zu 20 000 Euro, zu bestrafen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40261001","since":"2024-04-19","amended_by":"BGBl. I Nr. 39/2024"} -->
@@ -115,7 +119,7 @@ zu verwenden.
 (5) Die in Abs. 1 genannte Zuwendung ist nach drei Jahren ab dem Inkrafttreten dieses Bundesgesetzes einer Evaluierung zu unterziehen.
 
 ## § 10c
-<!-- {"label":"§ 10c","id":"NOR40231543","since":"2021-03-26","amended_by":"BGBl. I Nr. 55/2021"} -->
+<!-- {"label":"§ 10c","id":"NOR40263554","since":"2024-07-19","amended_by":"BGBl. I Nr. 103/2024"} -->
 
 **Zuwendungsvertrag**
 § 10c. (1) Vor erstmaliger Auszahlung der Zuwendung gemäß § 10b hat der Bund mit dem Österreichischen Roten Kreuz einen Vertrag abzuschließen, der alle Bedingungen und Auflagen enthält, die den der Zweckwidmung entsprechenden sowie sparsamen, wirtschaftlichen und zweckmäßigen Einsatz der ausbezahlten Bundesmittel sicherstellen. In diesem Vertrag werden neben den in Abs. 2 genannten Verpflichtungen auch die näheren Modalitäten der Abrechnung und Berichtslegung gemäß § 10b Abs. 3 und 4 festgelegt.
@@ -125,10 +129,10 @@ zu verwenden.
 - 3. nach vorheriger Terminvereinbarung Einsicht in seine Bücher und Belege sowie in sonstige der Überprüfung der zur Erreichung der in § 10b Abs. 1 genannten Ziele gesetzten Maßnahmen dienenden Unterlagen, soweit sie die Zuwendung des Bundes betreffen, und bei Bedarf die Besichtigung an Ort und Stelle durch Vertreter des Bundesministers für Inneres zu gestatten und die erforderlichen Auskünfte im Zusammenhang mit diesen Maßnahmen zu erteilen,
 - 4. die Prüfung der Verwendung der Zuwendungsmittel durch die hierfür zuständigen Stellen des Bundes und den Rechnungshof im Sinne des § 13 Abs. 3 Rechnungshofgesetz 1948 (RHG), BGBl. Nr. 144/1948, zu ermöglichen,
 - 5. seine Ansprüche aus dem Zuwendungsvertrag nicht zu zedieren und
-- 6. die Zuwendung des vorangegangenen Kalenderjahres gemäß § 3 Abs. 1 zurückzuzahlen, sofern die Berichtslegung und Abrechnung nicht fristgerecht oder nicht vollständig erfolgt.
+- 6. die Zuwendung des vorangegangenen Kalenderjahres gemäß § 10b Abs. 1 zurückzuzahlen, sofern die Berichtslegung und Abrechnung nicht fristgerecht oder nicht vollständig erfolgt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40261000","since":"2024-04-19","amended_by":"BGBl. I Nr. 39/2024"} -->
+<!-- {"label":"§ 11","id":"NOR40263555","since":"2024-07-19","amended_by":"BGBl. I Nr. 103/2024"} -->
 
 **Inkrafttreten**
 § 11. (1) Dieses Bundesgesetz tritt mit 1. Februar 2008 in Kraft.
@@ -136,6 +140,7 @@ zu verwenden.
 (3) § 2 Abs. 4 in der Fassung BGBl. I Nr. 37/2018 tritt mit 25. Mai 2018 in Kraft.
 (4) Die §§ 10a bis 10c samt Überschriften und Einträgen im Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2021 treten rückwirkend mit 1. Jänner 2020 in Kraft. Die Zuwendung für das Jahr 2020 ist dem Österreichischen Roten Kreuz vom Bundesminister für Inneres ohne unnötigen Aufschub in voller Höhe anzuweisen. § 10b Abs. 3 ist auf das Jahr 2020 mit der Maßgabe anzuwenden, dass der zahlenmäßige Nachweis und der Bericht über die gesetzmäßige Verwendung der Zuwendung bis zum 31. August 2021 zu erfolgen hat.
 (5) § 10 Abs. 1 samt Überschrift und Eintrag im Inhaltsverzeichnis tritt mit 1. Jänner 2024 in Kraft.
+(6) § 2 Abs. 5 und § 10c Abs. 2 Z 6 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40231540","since":"2021-03-26","amended_by":"BGBl. I Nr. 55/2021"} -->
