@@ -141,7 +141,7 @@ Ihm gehören an:
 (6) § 4 Abs. 3 und § 5 sind sinngemäß anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40245724","since":"2022-07-29","amended_by":"BGBl. I Nr. 142/2022"} -->
+<!-- {"label":"§ 12","id":"NOR40263218","since":"2024-07-19","amended_by":"BGBl. I Nr. 95/2024"} -->
 
 **ABSCHNITT III**
 § 12. (1) § 2 Abs. 3 gilt in den Jahren 1973 bis 1978 mit der Maßgabe, daß bis zu 50 vH der den Rechtsträgern gewährten Förderungsmittel für unbewegliches Vermögen aufgewendet werden dürfen, das der Unterbringung dieser Rechtsträger dient.
@@ -159,6 +159,7 @@ Ihm gehören an:
 (13) § 9 Abs. 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (14) § 9 Abs. 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2021 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
 (15) § 5a idF BGBl. I Nr. 142/2022 tritt mit 1. Jänner 2023 in Kraft.
+(16) § 7 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2024 tritt mit 1. Juli 2024 in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40048074","since":"2004-01-01","amended_by":"BGBl. I Nr. 136/2003"} -->
