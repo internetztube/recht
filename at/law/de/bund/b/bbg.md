@@ -86,14 +86,19 @@ language_status: "official"
 
 **ABSCHNITT II**
 **BUNDESBEHINDERTENBEIRAT**
-§ 8. (1) Beim Bundesministerium für Arbeit und Soziales ist ein Bundesbehindertenbeirat zu errichten.
+§ 8. (1) Beim Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz ist ein Bundesbehindertenbeirat zu errichten.
 (2) Dem Bundesbehindertenbeirat obliegen
-- 1. die Beratung des Bundesministers für Arbeit und Soziales in allen grundsätzlichen Fragen der Behindertenpolitik;
-- 2. die Abgabe von Gutachten und Stellungnahmen sowie die Erstattung von Empfehlungen in allen wichtigen, die Interessen behinderter Menschen berührenden Angelegenheiten;
-- 3. die Unterstützung des Bundesministers für Arbeit und Soziales bei der Koordinierung der gesetzlichen und sonstigen Maßnahmen auf dem Gebiete der Behindertenhilfe insbesondere im Zusammenhang mit dem Nationalen Aktionsplan Behinderung 2012-2020;
-- 4. die Unterstützung des Bundesministers für Arbeit, Soziales und Konsumentenschutz bei der Koordinierung der Maßnahmen in Umsetzung des Übereinkommens der Vereinten Nationen über die Rechte von Menschen mit Behinderungen (BGBl. III Nr. 105/2016).
-(3) Der Bundesbehindertenbeirat ist in allen wichtigen Fragen der Behindertenhilfe vom Bundesminister für Arbeit und Soziales zu hören. Er kann zur Vorbereitung und Behandlung bestimmter Aufgaben Ausschüsse einsetzen.
-(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 60/2001)
+- 1. die Beratung der Bundesregierung in allen grundsätzlichen Fragen der Behindertenpolitik;
+- 2. die Abgabe von Gutachten und Stellungnahmen sowie die Erstattung von Empfehlungen in allen wichtigen, die Interessen von Menschen mit Behinderungen berührenden Angelegenheiten;
+- 3. die Unterstützung der Bundesregierung bei der Koordinierung der gesetzlichen und sonstigen Maßnahmen auf dem Gebiete der Behindertenpolitik insbesondere im Zusammenhang mit dem Nationalen Aktionsplan Behinderung;
+- 4. die Unterstützung des Bundesministers oder der Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz bei der Koordinierung der Maßnahmen in Umsetzung des Übereinkommens der Vereinten Nationen vom 13. Dezember 2006 über die Rechte von Menschen mit Behinderungen (UNBehindertenrechtskonvention, BGBl. III Nr. 105/2016).
+(3) Der Bundesbehindertenbeirat ist in allen wichtigen Fragen der Behindertenpolitik von der Bundesregierung zu hören. Beim Bundesbehindertenbeirat ist eine Kommission einzurichten, die zu den Aufgaben gemäß Abs. 2 Z 2 bis 4 Vorschläge an den Bundesbehindertenbeirat erstatten kann. Die Vorschläge der Kommission sind vom Bundesbehindertenbeirat zu behandeln. Die Mitglieder der Kommission sind in ihrer Tätigkeit unabhängig und an keine Weisungen gebunden. Der Österreichische Behindertenrat hat zur konstituierenden Sitzung der Kommission einzuladen. Die Einladung zur erstmaligen Sitzung hat innerhalb von sechs Monaten nach Inkrafttreten dieses Gesetzes zu erfolgen.
+(4) Der Bundesbehindertenbeirat und die Kommission sind zur Verarbeitung von personenbezogenen Daten im Sinne der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (DSGVO), ABl. Nr. L 119 vom 04.05.2016 S. 1, zuletzt berichtigt durch ABl. Nr. L 74 vom 04.03.2021 S. 35 ermächtigt, insoweit dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Die in Frage kommenden personenbezogenen Datenarten sind:
+- 1. Vorname und Familienname,
+- 2. Geburtsdatum,
+- 3. Geschlecht sowie
+- 4. Grad der Behinderung.
+(5) Der Bundesbehindertenbeirat und die Kommission sind in Zusammenhang mit der Verarbeitung von personenbezogenen Daten Verantwortliche gemäß Art. 4 Z 7 DSGVO und haben bei der Datenverarbeitung die in Art. 32 DSGVO festgelegten Datensicherheitsmaßnahmen einzuhalten. Alle gespeicherten, personenbezogenen Daten sind unverzüglich zu löschen, wenn sie zur Erfüllung der gesetzlichen Aufgaben nicht mehr erforderlich sind.
 
 ## § 8a
 <!-- {"label":"§ 8a","id":"NOR40263889","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
@@ -134,16 +139,18 @@ zu enthalten.
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40271109","since":"2024-07-19","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-§ 10. (1) Die im § 9 Abs. 1 Z 2 bis 7 und Z 9 genannten Mitglieder werden vom Bundesminister für Arbeit und Soziales in den Beirat berufen. Das Vorschlagsrecht steht zu:
+§ 10. (1) Die im § 9 Abs. 1 Z 2 bis 7 und Z 10 genannten Mitglieder werden vom Bundesminister oder von der Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz in den Beirat berufen. Das Vorschlagsrecht steht zu:
 - 1. Für die im § 9 Abs. 1 Z 2 genannten Mitglieder den Klubs der im Nationalrat vertretenen Parteien, und wenn kein Klub vorhanden ist, den Abgeordneten der Partei gemeinsam;
-- 2. für die im § 9 Abs. 1 Z 3 und Abs. 3 genannten Mitglieder den zuständigen Bundesministern;
+- 2. für die im § 9 Abs. 1 Z 3 genannten Mitglieder den zuständigen Bundesminister oder Bundesministerinnen;
 - 3. für die im § 9 Abs. 1 Z 4 genannten Mitglieder den Bundesländern gemeinsam;
 - 4. für das im § 9 Abs. 1 Z 5 genannte Mitglied dem Dachverband der Sozialversicherungsträger;
-- 5. für die im § 9 Abs. 1 Z 6 genannten Mitglieder hinsichtlich je eines Vertreters der Wirtschaftskammer Österreich, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, der Vereinigung der Österreichischen Industrie, der Bundesarbeitskammer, dem Österreichischen Landarbeiterkammertag und dem Österreichischen Gewerkschaftsbund;
-- 6. für die im § 9 Abs. 1 Z 7 genannten Mitglieder der Vereinigung, die für das gesamte Bundesgebiet als Dachorganisation konstituiert ist und in der die Mehrzahl jener Vereinigungen vertreten ist, die gemäß deren Satzungen für das ganze Bundesgebiet gebildet sind, Zweigorganisationen besitzen und die Förderung der wirtschaftlichen, sozialen und kulturellen Interessen von behinderten Menschen zum Ziele haben.
-(2) Bestehen nebeneinander mehrere Vereinigungen, auf die die Voraussetzungen des Abs. 1 Z 6 zutreffen, so ist für die Aufteilung des Vorschlagsrechtes das zwischen ihnen erzielte Übereinkommen maßgebend. Kommt eine Vereinbarung über das Vorschlagsrecht nicht zustande, so entscheidet hierüber der Bundesminister für Arbeit und Soziales unter Bedachtnahme auf die Mitgliederstärke der in Betracht kommenden Vereinigungen.
-(3) Wird der Vorschlag nicht innerhalb von zwei Monaten nach Einladung durch den Bundesminister für Arbeit und Soziales erstattet, so verringert sich für die Dauer der Nichtausübung des Vorschlagsrechtes die Mitgliederzahl des Beirates um die Anzahl der nicht zur Besetzung vorgeschlagenen Mitglieder.
-(4) Für jedes Beiratsmitglied sind Ersatzmitglieder in der erforderlichen Anzahl zu bestellen.
+- 5. für die im § 9 Abs. 1 Z 6 genannten Mitglieder hinsichtlich je eines Vertreters oder einer Vertreterin der Wirtschaftskammer Österreich, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, der Vereinigung der Österreichischen Industrie, der Bundesarbeitskammer, dem Österreichischen Landarbeiterkammertag und dem Österreichischen Gewerkschaftsbund;
+- 6. für die im § 9 Abs. 1 Z 7 genannten Mitglieder dem Österreichischen Behindertenrat;
+- 7. für das im § 9 Abs. 1 Z 10 genannte Mitglied dem Österreichischen Seniorenrat.
+(2) Hinsichtlich des Vorschlags der Mitglieder gemäß § 9 Abs. 1 Z 7 hat der Österreichische Behindertenrat im Vorfeld darauf zu achten, Konsultationen mit anderen im Behindertenbereich tätigen Organisationen, wie der Selbstbestimmt-Leben-Bewegung, den Selbstvertretungs-Organisationen sowie Betroffenenvereinigungen von Menschen mit psychischen Erkrankungen, insbesondere jenen Organisationen, die nicht Mitglied des Österreichischen Behindertenrats sind, zu führen. Die Auswahl der Mitglieder und Ersatzmitglieder hat möglichst ausgewogen und nach objektiven, pluralistischen und partizipativen Kriterien zu erfolgen.
+(3) Die Besetzungsvorschläge für den Bundesbehindertenbeirat nach Abs. 1 Z 6 sind leicht auffindbar und barrierefrei auf der Website des Österreichischen Behindertenrats zu veröffentlichen.
+(4) Wird der Vorschlag nicht innerhalb von zwei Monaten nach Einladung durch den Bundesminister oder die Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz erstattet, so verringert sich für die Dauer der Nichtausübung des Vorschlagsrechtes die Mitgliederzahl des Bundesbehindertenbeirates um die Anzahl der nicht zur Besetzung vorgeschlagenen Mitglieder.
+(5) Für jedes Beiratsmitglied sind Ersatzmitglieder in der erforderlichen Anzahl zu bestellen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40100641","since":"2009-01-01","amended_by":"BGBl. I Nr. 109/2008"} -->
