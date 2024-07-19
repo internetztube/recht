@@ -57,8 +57,9 @@ nachweist.
 § 4. Wer die in diesem Bundesgesetz geschützten Bezeichnungen entgegen den Bestimmungen der §§ 1 und 2 unbefugt führt oder der Bestimmung des § 3 Abs. 1 zweiter Satz zuwiderhandelt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 15 000 Euro zu bestrafen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40261145","since":"2024-03-29"} -->
+<!-- {"label":"§ 5","id":"NOR40263138","since":"2024-07-19","amended_by":"BGBl. I Nr. 101/2024"} -->
 
 **Schlussbestimmungen**
 § 5. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz betraut.
+(3) § 2 Abs. 3 tritt rückwirkend mit 29. März 2024 in Kraft.
