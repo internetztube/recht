@@ -4659,7 +4659,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40261197","since":"2024-04-18","amended_by":"BGBl. I Nr. 34/2024"} -->
+<!-- {"label":"§ 514","id":"NOR40263196","since":"2024-07-19","amended_by":"BGBl. I Nr. 96/2024"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4733,6 +4733,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (52) § 30 Abs. 1 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2023, tritt mit Ablauf des 30. November 2023 außer Kraft.
 (53) Die Einträge im Inhaltsverzeichnis zum 5. Abschnitt des 8. Hauptstücks und zu § 135, § 20a Abs. 1 Z 1, § 71 Abs. 1 und 2, die Überschrift des 5. Abschnittes des 8. Hauptstücks, § 134 Z 1a, 1b, 2, 2a, 5 und 6, die Überschrift zu § 135, § 135 Abs. 1a und 2b, § 137 Abs. 1 und 3, § 138 Abs. 1, 2, 3 und 5, § 170 Abs. 1 Z 2 und § 252 Abs. 1 und 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 182/2023, treten mit 17. Februar 2024 in Kraft; gleichzeitig treten der Eintrag im Inhaltsverzeichnis zu § 76a und § 76a samt Überschrift außer Kraft. § 514 Abs. 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 182/2023, tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (54) § 59 Abs. 1, § 164 Abs. 2 und § 171 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(55) Der Eintrag im Inhaltsverzeichnis zu § 196a, § 31 Abs. 1 Z 6 und 7, § 33 Abs. 2, § 196a samt Überschrift und § 393a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2024 treten mit 1. August 2024 in Kraft.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -4742,7 +4743,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (2) Soweit in diesem Gesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 516
-<!-- {"label":"§ 516","id":"NOR40250165","since":"2022-12-31","amended_by":"BGBl. I Nr. 223/2022"} -->
+<!-- {"label":"§ 516","id":"NOR40263197","since":"2024-07-19","amended_by":"BGBl. I Nr. 96/2024"} -->
 
 **Übergangsbestimmungen**
 § 516. (1) Die durch das Strafprozessreformgesetz und das Bundesgesetz, BGBl. I Nr. 93/2007, geänderten Verfahrensbestimmungen dieses Bundesgesetzes sind in Strafverfahren nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines solchen Urteils ist jedoch im Sinne der neuen Verfahrensbestimmungen vorzugehen.
@@ -4758,6 +4759,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (9) Die Bestimmungen der §§ 194 Abs. 3 Z 1 und 209a Abs. 1 Z 1 in der Fassung des Bundesgesetzes, BGBl. I Nr. 108/2010, sind, soweit sie auf die Zuständigkeit der WKStA verweisen, bis zum Inkrafttreten der Bestimmungen über die Zuständigkeit der WKStA gemäß § 514 Abs. 13 in der Fassung des Bundesgesetzes, BGBl. I Nr. 108/2010 auf die KStA anzuwenden.
 (10) Die Bestimmungen der § 32 Abs. 1 und Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 sind in Strafverfahren nicht anzuwenden, in denen vor ihrem Inkrafttreten Anklage eingebracht wurde. Die Bestimmung des § 108a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 ist in jenen Strafverfahren anzuwenden, die nach ihrem Inkrafttreten beginnen (§ 1 Abs. 2).
 (11) § 438 in der Fassung BGBl. I Nr. 71/2014 ist auf Betroffene nach § 21 Abs. 2 StGB bis zum 28. Februar 2027 anzuwenden.
+(12) § 196a und § 393a in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2024 sind auf Verfahren anzuwenden, in denen die in § 196a Abs. 1 und in § 393a Abs. 1 genannten verfahrensbeendenden Entscheidungen ab dem 1. Jänner 2024 rechtskräftig geworden sind. Ist in diesen Verfahren bereits über einen Beitrag zu den Kosten der Verteidigung nach § 393a StPO in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2022 entschieden worden, so kann ein neuerlicher Antrag auf Zuerkennung eines Beitrags zu den Kosten für die Verteidigung gestellt werden. Für die Entscheidung über diesen Antrag ist § 393a in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2024 anzuwenden, wobei bei der Festsetzung der Höhe des Beitrags zu den Kosten der Verteidigung der bereits zugesprochene Beitrag zu berücksichtigen ist. Für vor dem 1. Jänner 2024 rechtskräftig gewordene verfahrensbeendende Entscheidungen gilt weiterhin § 393a in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2022.
 
 ## § 516a
 <!-- {"label":"§ 516a","id":"NOR40261198","since":"2024-04-18","amended_by":"BGBl. I Nr. 34/2024"} -->
