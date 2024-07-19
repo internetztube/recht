@@ -305,10 +305,11 @@ gemäß BGBl. II Nr. 314/2024 für 2025: 24,4 €)
 (2) Für die Maßnahme nach Abs. 1 ist ein Betrag von höchstens 102 Mio. Euro aus Mitteln des COVID19-Krisenbewältigungsfonds bereitzustellen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40247543","since":"2022-11-01","amended_by":"BGBl. I Nr. 174/2022"} -->
+<!-- {"label":"§ 16","id":"NOR40263998","since":"2024-07-19","amended_by":"BGBl. I Nr. 97/2024"} -->
 
 § 16. (1) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres, erstmals mit 1. Jänner 2023, sind die Beträge an Familienbeihilfe gemäß § 8 und Mehrkindzuschlag gemäß § 9 mit dem Anpassungsfaktor des § 108f des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, zu vervielfachen. Der Vervielfachung sind die Beträge zugrunde zu legen, die am 31. Dezember des vorangegangenen Jahres in Geltung stehen. Die vervielfachten Beträge sind kaufmännisch auf eine Dezimalstelle zu runden.
-(2) Die Bundesministerin für Frauen, Familie, Integration und Medien hat für das folgende Kalenderjahr die vervielfachten Beträge des Abs. 1 bis spätestens 15. November eines jeden Jahres zu ermitteln und mit Verordnung kundzumachen.
+(1a) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres, erstmals mit 1. Jänner 2025, sind die Beträge gemäß §§ 5 Abs. 1 und 6 Abs. 3 jeweils mit dem Anpassungsfaktor des § 108f ASVG zu vervielfachen. Der Vervielfachung sind die Beträge zugrunde zu legen, die am 31. Dezember des vorangegangenen Jahres in Geltung stehen. Die vervielfachten Beträge sind kaufmännisch auf volle Euro zu runden.
+(2) Die Bundesministerin für Frauen, Familie, Integration und Medien hat für das folgende Kalenderjahr die vervielfachten Beträge der Abs. 1 und 1a bis spätestens 15. November eines jeden Jahres zu ermitteln und mit Verordnung kundzumachen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40217811","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -1171,7 +1172,7 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40262521","since":"2024-07-05","amended_by":"BGBl. I Nr. 64/2024"} -->
+<!-- {"label":"§ 55","id":"NOR40263999","since":"2024-07-19","amended_by":"BGBl. I Nr. 97/2024"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1272,6 +1273,7 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 (63) § 55 Abs. 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2023 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
 (64) § 41 Abs. 4 lit. i und j in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2023 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft und ist erstmalig ab dem Kalenderjahr 2024 anzuwenden.
 (65) § 39a Abs. 3 und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024 tritt rückwirkend mit 1. September 2022 in Kraft.
+(66) § 5 Abs. 1 und § 6 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2024 treten mit 1. Jänner 2024 in Kraft und sind für Zeiträume ab 1. Jänner 2024 anzuwenden. § 16 Abs. 1a und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2024 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft und ist erstmals für Zeiträume ab dem Kalenderjahr 2025 anzuwenden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
