@@ -314,7 +314,7 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 § 29. Innerhalb von sechs Monaten nach der Eröffnung des umgestellten Grundbuchs sind unbeglaubigte Grundbuchsabschriften von den Gerichtsgebühren befreit.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40225242","since":"2020-07-25","amended_by":"BGBl. I Nr. 81/2020"} -->
+<!-- {"label":"§ 30","id":"NOR40263288","since":"2024-07-19","amended_by":"BGBl. I Nr. 91/2024"} -->
 
 **Inkrafttreten**
 § 30. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1981 in Kraft.
@@ -328,6 +328,8 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 (9) Entspricht die zum Zeitpunkt der elektronischen Umschreibung nach § 2a im Grundbuch eingetragene Schreibweise des Namens oder der Firma einer natürlichen oder juristischen Person mangels Verwendung diakritischer Zeichen nicht der tatsächlichen Schreibweise dieses Namens oder dieser Firma, so ist die Schreibweise auf Antrag zu berichtigen. Eine solche Eingabe ist von Gerichtsgebühren befreit, wenn sie keine anderen Anträge enthält und auf die Inanspruchnahme der Gebührenbefreiung nach dieser Bestimmung hingewiesen wird.
 (10) § 6a samt Überschrift in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft und ist auf Abfragen anzuwenden, die nach dem 24. Mai 2018 durchgeführt wurden.
 (11) § 10 Abs. 2 und 3 in der Fassung der Grundbuchs-Novelle 2020, BGBl. I Nr. 81/2020, tritt mit 1. Oktober 2020 in Kraft.
+(12) Die §§ 6b und 6c samt Überschriften in der Fassung der Grundbuchs-Novelle 2024, BGBl. I Nr. 91/2024, treten mit 1. September 2024 in Kraft.
+(13) Die Aufnahme von Bewilligungsurkunden in die Urkundendatenbank (§ 2 Abs. 4), die vor Inkrafttreten dieses Gesetzes erfolgt ist, kann über pauschalen Auftrag der Bundesministerin für Justiz auch automationsunterstützt vom Status „öffentlich abfragbar“ auf den Status „nicht öffentlich abfragbar“ geändert werden.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40099954","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
