@@ -333,7 +333,7 @@ Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTRGmbH begr�
 (6) Der Bundesminister für Verkehr, Innovation und Technologie ist befugt, sich über alle Gegenstände der Geschäftsführung der Telekom-Control-Kommission, des Postsenats der Telekom-Control-Kommission sowie der Post-Control-Kommission zu unterrichten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40260250","since":"2024-02-17","amended_by":"BGBl. I Nr. 6/2024"} -->
+<!-- {"label":"§ 19","id":"NOR40263234","since":"2024-07-19","amended_by":"BGBl. I Nr. 90/2024"} -->
 
 **Transparenz und Berichterstattung**
 § 19. (1) Entscheidungen der KommAustria und der RTR-GmbH sind unter Berücksichtigung datenschutzrechtlicher Bestimmungen und gesetzlicher Offenlegungspflichten in geeigneter Weise zu veröffentlichen.
@@ -348,6 +348,8 @@ Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTRGmbH begr�
   - b. aus dem Fernsehfonds Austria;
   - c. aus dem Fonds zur Förderung des nichtkommerziellen Rundfunks;
   - d. aus dem Fonds zur Förderung des privaten Rundfunks;
+  - e. aus dem Fonds zur Förderung der digitalen Transformation;
+  - f. aus den Mitteln zur Förderung der Produktion von Audio-Podcasts;
 - 5a. über die Tätigkeit als
   - a) Servicestelle für Initiativen und Informationsangebote im Bereich der Medienkompetenz (§ 20a);
   - b) Servicestelle für Beschwerden und Informationsangebote zum Thema Barrierefreiheit audiovisueller Mediendienste (§ 20b);
@@ -982,7 +984,7 @@ haben abweichend von § 13 VwGVG keine aufschiebende Wirkung. Dies gilt auch fü
 § 43. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40260244","since":"2024-02-27","amended_by":"BGBl. I Nr. 6/2024"} -->
+<!-- {"label":"§ 44","id":"NOR40263238","since":"2024-07-19","amended_by":"BGBl. I Nr. 90/2024"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
@@ -1035,9 +1037,10 @@ entfallen.
 - 3. § 2 Abs. 1 Z 15, § 13 Abs. 4 Z 1 lit. n, § 17 Abs. 6a, § 19 Abs. 3 Z 5a und § 39 Abs. 1 mit 17. Februar 2024.
 Die für die Aufnahme der Tätigkeit der KommAustria und der RTRGmbH in den durch das Bundesgesetz BGBl. I Nr. 182/2023 hinzutretenden Aufgabenbereichen notwendigen organisatorischen und personellen Maßnahmen können bereits vor dem Tag des Inkrafttretens getroffen werden.
 (36) § 17 Abs. 8, § 18 Abs. 3a, § 19 Abs. 3 Z 5a, § 20c samt Überschrift und § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2024 treten mit 1. Jänner 2024 in Kraft.
+(37) § 1 Abs. 3 und 4, § 2 Abs. 1 und Abs. 3 Z 10 und 11, § 13 Abs. 3, § 17 Abs. 1 und 6, § 18 Abs. 3 Z 1, § 19 Abs. 5, § 25a samt Paragrafenüberschrift, § 29 Abs. 1, § 30 Abs. 1 und § 35 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2024 treten mit 1. Juli 2024 in Kraft.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40257618","since":"2024-01-01","amended_by":"BGBl. I Nr. 163/2023"} -->
+<!-- {"label":"§ 45","id":"NOR40263239","since":"2024-07-19","amended_by":"BGBl. I Nr. 90/2024"} -->
 
 **Übergangsbestimmung**
 § 45. (1) Für den Zeitraum vom 20. August 2003 bis zum 31. Dezember 2004 sind der durch die Erfüllung von in § 5a Abs. 1 Z 1 und 2 und in § 5a Abs. 6 in Verbindung mit § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005 genannten Aufgaben entstandene Aufwand der RTR-GmbH für den Fachbereich Rundfunk sowie der in diesem Zeitraum durch die Erfüllung von in § 2 Abs. 1 Z 1, 2 und Z 4 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005 genannten Aufgaben entstandene Aufwand der KommAustria (§ 10a Abs. 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005) einerseits durch Finanzierungsbeiträge von in Österreich niedergelassenen Rundfunkveranstaltern (Beitragspflichtige) und andererseits durch Mittel aus dem Bundeshaushalt im Verhältnis 75:25 mit der Maßgabe zu bestreiten, dass Unternehmen, deren Umsatz im Jahr 2004 den Betrag von 45000 Euro unterschritten hat, nicht zur Leistung des Finanzierungsbeitrages heranzuziehen und ihre Umsätze im Jahr 2004 nicht bei der Berechnung des branchenspezifischen Gesamtumsatzes zu berücksichtigen sind.
@@ -1062,6 +1065,9 @@ Die für die Aufnahme der Tätigkeit der KommAustria und der RTRGmbH in den durc
 (19a) Der RTRGmbH ist per 1. Februar 2024 einmalig für das Jahr 2024 – zur Abgeltung der in diesem Jahr anfallenden Setup-Kosten – ein Betrag in der Höhe von 80 000 Euro aus Mitteln aus dem Bundeshaushalt zu überweisen.
 (20) § 3 Abs. 2 erster Satz ist für die im Hinblick auf § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2023 zusätzlich zu bestellenden Mitglieder der KommAustria mit der Maßgabe anzuwenden, dass ihre Tätigkeit mit Ablauf des 30. September 2028 endet.
 (19) Abweichend von § 35 Abs. 1 ist der RTRGmbH im Kalenderjahr 2024 per 1. Februar ein zusätzlicher Betrag in der Höhe von 100 000 Euro aus Mitteln aus dem Bundeshaushalt zu überweisen.
+(21) Im Kalenderjahr 2024 ist der RTRGmbH per 1. August 2024 ein Betrag von 0,168 Millionen Euro aus Mitteln aus dem Bundeshaushalt zu überweisen.
+(22) Abweichend von § 21 Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2024 ist der RTRGmbH in den Jahren 2024 bis 2029 zur Förderung digitaler Übertragungstechniken und digitaler Anwendungen nach Maßgabe der §§ 21 bis 25 jährlich ein Betrag von 1,5 Millionen Euro aus Mitteln aus dem Bundeshaushalt zu überweisen. Für das Jahr 2024 ist der dafür zum bereits überwiesenen Betrag von 0,5 Millionen Euro hinzutretende Betrag in der Höhe von 1 Million Euro per 1. August 2024 aus dem Bundeshaushalt zu überweisen.
+(23) Für das Jahr 2024 ist der RTRGmbH jeweils die Differenz zwischen den nach § 29 Abs. 1 und § 30 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2024 zu gewährenden Beträgen und den gemäß § 29 Abs. 1 und § 30 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2024 zur Verfügung zu stellenden Beträgen per 1. August 2024 aus dem Bundeshaushalt zu überweisen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40260248","since":"2024-01-02","amended_by":"BGBl. I Nr. 6/2024"} -->
