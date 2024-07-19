@@ -82,7 +82,7 @@ language_status: "official"
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 567/1985)
 
 ## Art. 2 § 6
-<!-- {"label":"Art. 2 § 6","id":"NOR40185382","since":"2016-08-01","amended_by":"BGBl. I Nr. 62/2016"} -->
+<!-- {"label":"Art. 2 § 6","id":"NOR40264106","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 **Angemessene Vorkehrungen und Förderungsmaßnahmen**
 § 6. (1) Dienstgeber haben bei der Beschäftigung von begünstigten Behinderten auf deren Gesundheitszustand jede nach Beschaffenheit der Betriebsgattung und nach Art der Betriebsstätte und der Arbeitsbedingungen mögliche Rücksicht zu nehmen. Das Bundesamt für Soziales und Behindertenwesen hat einvernehmlich mit den Dienststellen des Arbeitsmarktservice und mit den übrigen Rehabilitationsträgern dahingehend zu wirken und zu beraten, daß die Behinderten in ihrer sozialen Stellung nicht absinken, entsprechend ihren Fähigkeiten und Kenntnissen eingesetzt und durch Leistungen der Rehabilitationsträger und Maßnahmen der Dienstgeber soweit gefördert werden, daß sie sich im Wettbewerb mit Nichtbehinderten zu behaupten vermögen.
@@ -91,7 +91,7 @@ language_status: "official"
 - a) zu den Kosten der durch die Behinderung bedingten technischen Arbeitshilfen;
 - b) zur Schaffung von Arbeits- und Ausbildungsplätzen, die sich für begünstigte Behinderte besonders eignen;
 - c) zu den Lohn- und Ausbildungskosten für begünstigte Behinderte (§ 2 Abs. 1 und 3), mit denen ein Dienstverhältnis neu begründet wird (Einstellungsbeihilfen), oder die infolge ihrer Behinderung entweder die volle Leistungsfähigkeit nicht zu erreichen vermögen, oder deren Arbeits- oder Ausbildungsplatz ohne die Gewährung von Leistungen aus dem Ausgleichstaxfonds gefährdet wäre;
-- d) zu den Kosten von Maßnahmen beruflicher Assistenz, insbesondere Jugendcoaching, Produktionsschulen, Berufsausbildungsassistenz (§ 8b des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969), Arbeitsassistenz und Job Coaching sowie anderer Assistenzmaßnahmen, insbesondere Persönliche Assistenz am Arbeitsplatz und Beratungsleistungen für Unternehmen;
+- d) zu den Kosten von Maßnahmen beruflicher Assistenz, insbesondere Jugendcoaching, AusbildungsFit, Berufsausbildungsassistenz (§ 8b des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969), Arbeitsassistenz und Jobcoaching sowie anderer Assistenzmaßnahmen, insbesondere Persönliche Assistenz am Arbeitsplatz, Betriebsservice und sonstige Beratungsleistungen für Unternehmen;
 - e) für die Ein-, Um- oder Nachschulung, zur beruflichen Weiterbildung sowie zur Arbeitserprobung;
 - f) zu den sonstigen Kosten, die nachweislich mit dem Antritt oder der Ausübung einer Beschäftigung verbunden sind;
 - g) zur Gründung einer den Lebensunterhalt sichernden selbständigen Erwerbstätigkeit sowie zur pauschalen Abgeltung eines im laufenden Betrieb entstehenden behinderungsbedingten Mehraufwandes des behinderten Unternehmers.
@@ -408,7 +408,7 @@ für 2026: 512 Euro)
 (3) Die Prämie ist auf Forderungen des Ausgleichstaxfonds gegen den zum Empfang der Prämie berechtigten Dienstgeber anzurechnen.
 
 ## Art. 2 § 10
-<!-- {"label":"Art. 2 § 10","id":"NOR40248415","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"Art. 2 § 10","id":"NOR40264107","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 **Ausgleichstaxfonds**
 § 10. (1) Beim Bundesministerium für Arbeit, Gesundheit und Soziales wird der Ausgleichstaxfonds gebildet. Er hat Rechtspersönlichkeit und wird vom Bundesminister für Arbeit, Gesundheit und Soziales vertreten und unter Anhörung eines Beirates gemäß Abs. 2 verwaltet. Das Vermögen des Fonds besteht aus den rechtskräftig vorgeschriebenen Ausgleichstaxen, den Zinsen und sonstigen Zuwendungen.
@@ -425,19 +425,19 @@ für 2026: 512 Euro)
 - c) vor Verzicht auf die Rückzahlung eines nach § 10a Abs. 5 gewährten und fälligen Betrages sowie auf die Eintreibung einer rechtskräftig vorgeschriebenen Ausgleichstaxe
 anzuhören.
 (7) Dem Beirat obliegt es,
-- a) Empfehlungen zu grundsätzlichen Fragen der beruflichen Integration Behinderter abzugeben;
-- b) Vorschläge betreffend die Gewährung einer Förderung an einen Integrativen Betrieb (§ 11), die im Einzelfall den Betrag von 72 673 Euro übersteigt, zu erstatten.
+- a) Empfehlungen zu grundsätzlichen Fragen der beruflichen Teilhabe von Menschen mit Behinderungen abzugeben;
+- b) Vorschläge betreffend die Gewährung einer Förderung an einen Integrativen Betrieb (§ 11), die im Einzelfall den Betrag von 150 000 Euro übersteigt, zu erstatten.
 (8) Den Mitgliedern des Beirates sind die für die Wahrnehmung ihrer Aufgaben erforderlichen Informationen zur Verfügung zu stellen.
 (9) Für die dem Bund aus der Verwaltung des Ausgleichstaxfonds entstehenden Kosten hat der Ausgleichstaxfonds dem Bund jährlich einen Pauschalbetrag von 0,75 vH der jeweils im Vorjahr eingegangenen Ausgleichstaxen zu ersetzen.
 
 ## Art. 2 § 10a
-<!-- {"label":"Art. 2 § 10a","id":"NOR40198289","since":"2018-01-01","amended_by":"BGBl. I Nr. 155/2017"} -->
+<!-- {"label":"Art. 2 § 10a","id":"NOR40264108","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 **Verwendung der Mittel des Ausgleichstaxfonds**
 § 10a. (1) Die Mittel des Ausgleichstaxfonds sind insbesondere zu verwenden für
 - a) Zwecke der beruflichen Eingliederung für die im Sinne dieses Bundesgesetzes begünstigten Behinderten (§ 2 Abs. 1 und 3) und die in den Abs. 2 und 3 angeführten Personen; für alle diese Personen jedoch nur dann, wenn sie ihren dauernden Aufenthalt im Bundesgebiet haben oder im Bundesgebiet dauerhaft einer Erwerbstätigkeit oder Berufsausbildung nachgehen;
 - b) Zwecke der Fürsorge für die nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, und Heeresversorgungsgesetz, BGBl. Nr. 27/1964, versorgungsberechtigten Personen und deren nicht selbsterhaltungsfähige Kinder sowie für die nach dem Opferfürsorgegesetz Versorgungsberechtigten (§ 6 Z 5 Opferfürsorgegesetz, BGBl. Nr. 183/1947);
-- c) die Gewährung von Zuschüssen und Darlehen zur Errichtung, zum Ausbau, zur Ausstattung und zum laufenden Betrieb von Integrativen Betrieben (§ 11) sowie zur Sicherung der Arbeitsplätze in Integrativen Betrieben und zur Erhaltung ihrer Wettbewerbsfähigkeit unter Berücksichtigung der vom jeweiligen Integrativen Betrieb erzielten Wertschöpfung;
+- c) die Gewährung von Zuschüssen und Darlehen zur Errichtung, zum Ausbau, zur Ausstattung und zum laufenden Betrieb von Integrativen Betrieben (§ 11) sowie zur Sicherung der Arbeitsplätze in Integrativen Betrieben und zur Erhaltung ihrer Wettbewerbsfähigkeit unter Berücksichtigung der vom jeweiligen Integrativen Betrieb erzielten wirtschaftlichen Leistungsfähigkeit;
 - d) die Gewährung von Zuschüssen und Darlehen für Maßnahmen nach § 6 Abs. 2;
 - e) Information und Forschung betreffend die beruflichen und sozialen Angelegenheiten von Behinderten oder von Behinderung bedrohten Personen;
 - f) Prämien für Dienstgeber (§ 9a);
@@ -475,23 +475,40 @@ Bei einem Verzicht auf eine Forderung ist jedenfalls auszubedingen, daß ein Wid
 (8) Zuwendungen aus den Mitteln des Ausgleichstaxfonds auf der Grundlage von § 10a Abs. 1 gelten nicht als Entgelt im Sinne des Umsatzsteuergesetzes 1994, BGBl. I Nr. 663.
 
 ## Art. 2 § 11
-<!-- {"label":"Art. 2 § 11","id":"NOR40198290","since":"2018-01-01","amended_by":"BGBl. I Nr. 155/2017"} -->
+<!-- {"label":"Art. 2 § 11","id":"NOR40264109","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 **Integrative Betriebe**
-§ 11. (1) Integrative Betriebe im Sinne dieses Bundesgesetzes sind die von Gebietskörperschaften, Körperschaften des öffentlichen Rechtes, von Trägern der freien Wohlfahrtspflege oder sonstigen Rechtspersonen (Rechtsträgern) geführten Einrichtungen zur Beschäftigung begünstigter Behinderter, die wegen Art und Schwere der Behinderung noch nicht oder nicht wieder auf dem allgemeinen Arbeitsmarkt tätig sein können, bei denen aber eine wirtschaftlich verwertbare Mindestleistungsfähigkeit vorliegt.
-(2) Der Integrative Betrieb muß es den begünstigten Behinderten ermöglichen, ihre Leistungsfähigkeit mit dem Ziel der Eingliederung in den freien Arbeitsmarkt zu entwickeln, zu erhöhen oder wiederzugewinnen.
-(3) Der Bundesminister für Arbeit, Gesundheit und Soziales als Vertreter des Ausgleichstaxfonds hat als Grundlage für die Förderung aus den Mitteln des Fonds im Rahmen eines für Arbeitsplätze in Integrativen Betrieben im Einvernehmen mit den anderen Rehabilitationsträgern zu erstellenden Bedarfsplanes Richtlinien zu erlassen.
-(4) Die Förderung einer im Abs. 1 genannten Werkstätte aus Mitteln des Ausgleichstaxfonds kann insbesondere erfolgen, wenn
-- a) die beschäftigten begünstigten Behinderten nach dem Kollektivvertrag der jeweiligen Sparte, in der sie beschäftigt sind, entlohnt werden und nach den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes als Vollversicherte pflichtversichert sind;
+§ 11. (1) Integrative Betriebe im Sinne dieses Bundesgesetzes sind die von Gebietskörperschaften, Körperschaften des öffentlichen Rechtes, von Trägern der freien Wohlfahrtspflege oder sonstigen Rechtspersonen (Rechtsträgern) geführten Einrichtungen zur Beschäftigung und Qualifizierung von Menschen mit Behinderungen, die wegen Art und Schwere der Behinderungen noch nicht oder nicht wieder auf dem allgemeinen Arbeitsmarkt tätig sein können, bei denen aber eine wirtschaftlich verwertbare Mindestleistungsfähigkeit vorliegt. Unter Menschen mit Behinderungen, die in den Integrativen Betrieben im Sinne dieses Bundesgesetzes beschäftigt oder qualifiziert werden, sind begünstigt Behinderte sowie Menschen mit Behinderungen gemäß § 10a Abs. 2 lit. a und lit. b zu verstehen.
+(2) Der Integrative Betrieb muss es Menschen mit Behinderungen insbesondere im Rahmen der Qualifizierung ermöglichen, ihre Vermittlungsfähigkeit mit dem Ziel der Eingliederung in den allgemeinen Arbeitsmarkt zu entwickeln, zu erhöhen oder wiederzugewinnen. Im Rahmen der Beschäftigung verpflichtet sich der Integrative Betrieb, die Menschen mit Behinderungen entsprechend ihren Fähigkeiten und Kenntnissen bestmöglich einzusetzen.
+(3) Der Bundesminister oder die Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz als Vertreter oder Vertreterin des Ausgleichstaxfonds hat als Grundlage für die Förderung aus den Mitteln des Fonds für Arbeits- und Ausbildungsplätze in Integrativen Betrieben nach Anhörung des Beirates gemäß § 10 Abs. 6 lit. b Richtlinien zu erlassen.
+(4) Die Förderung eines im Abs. 1 genannten Integrativen Betriebes aus Mitteln des Ausgleichstaxfonds kann insbesondere erfolgen, wenn
+- a) die beschäftigten Menschen mit Behinderungen nach dem Kollektivvertrag der jeweiligen Sparte, in der sie beschäftigt sind, entlohnt werden und nach den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes als Vollversicherte pflichtversichert sind;
 - b) der Integrative Betrieb in baulicher und personeller Hinsicht die Voraussetzungen erfüllt, die eine wirtschaftliche Führung zulassen;
-- c) durch begleitende Dienste die medizinische, soziale, heilpädagogische und psychologische Betreuung der beschäftigten Behinderten sichergestellt ist;
+- c) durch begleitende Dienste die medizinische, soziale, heilpädagogische und psychologische Betreuung der Menschen mit Behinderungen im Integrativen Betrieb sichergestellt ist;
 - d) Möglichkeiten für Arbeitserprobung und Arbeitstraining vorgesehen sind;
 - e) sich der Rechtsträger des Integrativen Betriebes verpflichtet, diese nach den Grundsätzen der Wirtschaftlichkeit und Sparsamkeit zu führen;
 - f) sich der Rechtsträger des Integrativen Betriebes ferner verpflichtet, im Falle einer Förderung durch den Ausgleichstaxfonds die von diesem Fonds zur Verfügung gestellten einheitlichen Grundlagen für Verrechnung und Buchführung anzuwenden, dem Fonds alljährlich die Bilanz sowie die Finanzierungspläne für das Folgejahr vorzulegen und den vom Fonds namhaft gemachten Vertretern Einsicht in alle Bücher und Unterlagen zu gewähren;
-- g) der Integrative Betrieb die in den Richtlinien (Abs. 3) festzulegende Mindestwertschöpfung nicht unterschreitet.
-(5) Vor Aufnahme in einen Integrativen Betrieb, der Förderungsmittel aus dem Ausgleichstaxfonds erhält oder in Anspruch zu nehmen beabsichtigt, ist ein Team zu befassen, dem als Mitglieder je ein Vertreter des Arbeitsmarktservice, des Bundesamtes für Soziales und Behindertenwesen, des Landes (Behindertenhilfe) und der Leiter jenes Integrativen Betriebes angehören, in dem der begünstigte Behinderte beschäftigt werden soll. Es tagt am Sitz jener Werkstätte, in der der begünstigte Behinderte aufgenommen werden soll und ist je nach Bedarf von jenem Teammitglied einzuberufen, von dem der Vorschlag für die Aufnahme des begünstigten Behinderten in den Integrativen Betrieb ausgeht. Für die Beiziehung von weiteren Sachverständigen gilt § 6 Abs. 5 letzter Satz sinngemäß. Auf die Aufnahme eines begünstigten Behinderten in den Integrativen Betrieb besteht kein Rechtsanspruch. Die Befassung der Teammitglieder und Sachverständigen kann auch mittels elektronischer Medien erfolgen.
-(6) Beim Bundesministerium für Arbeit, Gesundheit und Soziales ist ein Verzeichnis über die im Sinne dieses Bundesgesetzes aus dem Ausgleichstaxfonds geförderten Integrativen Betriebe zu führen.
+- g) der Integrative Betrieb die in den Richtlinien (Abs. 3) festzulegende wirtschaftliche Mindestleistungsfähigkeit nicht unterschreitet.
+(5) Vor Aufnahme in einen Integrativen Betrieb, der Förderungsmittel aus dem Ausgleichstaxfonds erhält oder in Anspruch zu nehmen beabsichtigt, ist ein Team zu befassen, dem als Mitglieder je eine Vertretung des Arbeitsmarktservice, des Bundesamtes für Soziales und Behindertenwesen, des Landes (Behindertenhilfe) und die Geschäftsführung jenes Integrativen Betriebes angehören, in den der Mensch mit Behinderungen beschäftigt oder qualifiziert werden soll. Zum Zweck der Beratungen können folgende personenbezogene Daten des Menschen mit Behinderungen verarbeitet werden:
+- 1. Stammdaten des Menschen mit Behinderungen:
+  - a) Vornamen und Familiennamen,
+  - b) Sozialversicherungsnummer und Geburtsdatum,
+  - c) Geschlecht,
+  - d) Staatsangehörigkeit, Aufenthalts- und Arbeitsberechtigungen,
+  - e) Adresse des Wohnsitzes oder Aufenthaltsortes,
+  - f) Telefonnummer,
+  - g) E-Mailadresse.
+- 2. Personenbezogene Daten betreffend eine Behinderung:
+  - a) Grad der Behinderung,
+  - b) Funktionseinschränkungen,
+  - c) Gesundheitseinschränkungen.
+- 3. Personenbezogene Daten über wirtschaftliche und soziale Rahmenbedingungen:
+  - a) Ausbildung und Status (erwerbstätig, arbeitslos, Pensionist oder Pensionistin, in Schul- oder Berufsausbildung, selbstversichert) und
+  - b) Art, Inhalt, Dauer und Höhe gewährter Förder- und Unterstützungsmaßnahmen.
+Die Mitglieder des Teams gelten als gemeinsame Verantwortliche im Sinne des Art. 26 DSGVO. Das Team tagt am Sitz jenes Integrativen Betriebes, in den der Mensch mit Behinderungen aufgenommen werden soll, und ist je nach Bedarf von jenem Teammitglied einzuberufen, von dem der Vorschlag für die Aufnahme des Menschen mit Behinderungen in den Integrativen Betrieb ausgeht. Für die Beiziehung von weiteren Sachverständigen gilt § 6 Abs. 5 letzter Satz sinngemäß. Auf die Aufnahme eines Menschen mit Behinderungen in den Integrativen Betrieb besteht kein Rechtsanspruch. Die Befassung der Teammitglieder und Sachverständigen kann auch mittels elektronischer Medien erfolgen.
+(6) Beim Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz ist ein Verzeichnis über die im Sinne dieses Bundesgesetzes aus dem Ausgleichstaxfonds geförderten Integrativen Betriebe zu führen.
 (7) Bei Aufträgen im Bereich der Bundesverwaltung, die von Integrativen Betrieben im Sinne dieses Bundesgesetzes ausgeführt werden können, sind diese Integrativen Betriebe in jedem Fall zur Anbotstellung einzuladen bzw. von ihnen Angebote einzuholen.
+(8) Von Integrativen Betrieben als gemäß §§ 34 ff der Bundesabgabenordnung – BAO, BGBl. 194/1961, in der jeweils geltenden Fassung, begünstigte Rechtsträger unterhaltene wirtschaftliche Geschäftsbetriebe sind als unentbehrliche Hilfsbetriebe im Sinne des § 45 Abs. 2 BAO zu behandeln, wenn die begünstigten Zwecke im Hinblick auf die Konzeption der Integrativen Betriebe nicht anders als durch den wirtschaftlichen Geschäftsbetrieb erreichbar sind.
 
 ## Art. 2 § 11a
 <!-- {"label":"Art. 2 § 11a","id":"NOR12116781","since":"1999-01-13","amended_by":"BGBl. I Nr. 17/1999"} -->
@@ -528,7 +545,7 @@ Bei einem Verzicht auf eine Forderung ist jedenfalls auszubedingen, daß ein Wid
 (4) Die laufenden Geschäfte des Behindertenausschusses hat die Landesstelle des Bundesamtes für Soziales und Behindertenwesen zu führen.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR40264104","since":"2016-07-31","amended_by":"BGBl. I Nr. 98/2024"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR40264105","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 **Feststellung der Begünstigung**
 § 14. (1) Als Nachweis für die Zugehörigkeit zum Kreis der begünstigten Behinderten gilt die letzte rechtskräftige Entscheidung über die Einschätzung des Grades der Minderung der Erwerbsfähigkeit mit mindestens 50 vH
@@ -553,7 +570,7 @@ Die Feststellung des Grades der Minderung der Erwerbsfähigkeit im Nachweis gilt
 (2) Endet das Dienstverhältnis eines begünstigten Behinderten, für den Sach- oder Geldleistungen zur Gänze oder anteilig aus den Mitteln des Ausgleichstaxfonds an den Dienstgeber erbracht wurden, ist dieser verpflichtet, die Beendigung dieses Dienstverhältnisses – ungeachtet der Vorschriften des § 8 – binnen zwei Wochen dem Bundesamt für Soziales und Behindertenwesen anzuzeigen, das unverzüglich mit der örtlich zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice wegen der Vermittlung eines Behinderten nach Abs. 1 das Einvernehmen herzustellen hat.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR40202309","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40264110","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 **Auskunfts- und Meldepflicht**
 § 16. (1) Die Dienstgeber haben den zur Durchführung dieses Bundesgesetzes berufenen amtlichen Organen alle erforderlichen Auskünfte zu erteilen und Einblick in ihre Betriebsstätten oder Dienststellen zu gewähren, soweit dies im Interesse der begünstigten Behinderten (§ 2) erforderlich ist.
@@ -561,7 +578,7 @@ Die Feststellung des Grades der Minderung der Erwerbsfähigkeit im Nachweis gilt
 (3) Die Auskunfts- und Meldepflicht für den Bereich des Bundes obliegt dem Bundeskanzleramt, für den Bereich eines Landes dem Amt der Landesregierung und für den Bereich einer Gemeinde dem nach der Gemeindeordnung zuständigen Organ.
 (4) Die im Abs. 3 genannten Gebietskörperschaften können die Meldung gemäß Abs. 2 auf maschinell verwertbaren Datenträgern erstatten.
 (5) Wenn die für die Überprüfung der Erfüllung der Beschäftigungspflicht und für die Berechnung und Vorschreibung der Ausgleichstaxen bzw. für die Berechnung von Prämien erforderlichen personenbezogenen Daten von den Trägern der Sozialversicherung auf maschinell verwertbaren Datenträgern dem Bundesamt für Soziales und Behindertenwesen zur Verfügung gestellt werden (§ 22 Abs. 2), ist der Dienstgeber von der alljährlichen Vorlage der Verzeichnisse und vom Erfordernis der Antragstellung auf Gewährung von Prämien gemäß § 9a Abs. 1 zu befreien.
-(6) Über die Befreiung gemäß Abs. 5 haben das Bundesamt für Soziales und Behindertenwesen dem Dienstgeber nachweislich eine Benachrichtigung zuzustellen, in der die Art und der Umfang der von den Sozialversicherungsträgern übermittelten personenbezogenen Daten und die Dauer, für die die Befreiung gilt, anzuführen sind. Die Befreiung von der Vorlage des Verzeichnisses bzw. vom Erfordernis der Antragstellung auf Prämien gemäß § 9a Abs. 1 erlischt, wenn der Dienstgeber in drei aufeinanderfolgenden Jahren nicht der Beschäftigungspflicht unterliegt.
+(6) Über die Befreiung gemäß Abs. 5 hat das Bundesamt für Soziales und Behindertenwesen dem Dienstgeber oder der Dienstgeberin eine Benachrichtigung zuzustellen, in der die Art und der Umfang der von den Sozialversicherungsträgern übermittelten personenbezogenen Daten und die Dauer, für die die Befreiung gilt, anzuführen sind. Die Befreiung von der Vorlage des Verzeichnisses bzw. vom Erfordernis der Antragstellung auf Prämien gemäß § 9a Abs. 1 erlischt, wenn der Dienstgeber in drei aufeinanderfolgenden Jahren nicht der Beschäftigungspflicht unterliegt.
 (7) Wenn die für die Berechnung von Prämien gemäß § 9a Abs. 1 erforderlichen personenbezogenen Daten für nicht der Einstellungspflicht unterliegende Dienstgeber von den Trägern der Sozialversicherung auf maschinell verwertbaren Datenträgern dem Bundesamt für Soziales und Behindertenwesen zur Verfügung gestellt werden (§ 22 Abs. 2), kann das Bundesamt für Soziales und Behindertenwesen den Dienstgeber vom Erfordernis der jährlichen Antragstellung befreien. Diese Befreiung erlischt, wenn in drei aufeinanderfolgenden Jahren die Voraussetzungen für die Gewährung einer Prämie gemäß § 9a Abs. 1 nicht mehr vorliegen. Für die Ausstellung der Benachrichtigung über diese Befreiung gilt Abs. 6 erster Satz sinngemäß.
 (8) Die Übermittlung von personenbezogenen Daten aus dem Verzeichnis gemäß Abs. 2, die den Gesundheitszustand einer Person betreffen, an andere als die im Abs. 2 genannten Empfänger ist unzulässig.
 
@@ -613,14 +630,14 @@ im Wege der automationsunterstützten Datenverarbeitung erlassen worden sind, ka
 (2) Dem Ausgleichstaxfonds (§ 10 Abs. 1) kommt im Beschwerdeverfahren über Ausgleichstaxen oder Prämien Parteistellung zu.
 
 ## Art. 2 § 19b
-<!-- {"label":"Art. 2 § 19b","id":"NOR40149383","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"Art. 2 § 19b","id":"NOR40264111","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 § 19b. (1) In Verfahren über Beschwerden in Rechtssachen in den Angelegenheiten der §§ 8, 9, 9a und 14 Abs. 2 entscheidet das Bundesverwaltungsgericht durch den Senat.
 (2) Bei Senatsentscheidungen in Kündigungsverfahren (§ 8) haben zwei Vertreterinnen oder Vertreter der Arbeitgeber, eine Vertreterin oder ein Vertreter der Arbeitnehmer und eine Vertreterin oder ein Vertreter der Interessenvertretung der Menschen mit Behinderung als fachkundige Laienrichterinnen oder Laienrichter mitzuwirken.
-(3) Die Vertreterinnen oder Vertreter der Arbeitgeber sind bei Senatsentscheidungen nach Abs. 2 von der Wirtschaftskammer Österreich zu entsenden. Die Vertreterin oder der Vertreter der Arbeitnehmer wird von der Bundesarbeitskammer entsandt. Die im § 10 Abs. 1 Z 6 des Bundesbehindertengesetzes genannte Vereinigung entsendet die Vertreterin oder den Vertreter der Interessenvertretung der Menschen mit Behinderung. Hinsichtlich der Aufteilung des Nominierungsrechtes auf gleichartige Vereinigungen ist § 10 Abs. 2 des Bundesbehindertengesetzes anzuwenden. Für jede Vertreterin und jeden Vertreter ist jeweils auch die erforderliche Anzahl von Ersatzmitgliedern zu entsenden.
+(3) Die Vertretung der Arbeitgeber und Arbeitgeberinnen sind bei Senatsentscheidungen nach Abs. 2 von der Wirtschaftskammer Österreich zu entsenden. Die Vertretung der Arbeitnehmer und Arbeitnehmerinnen werden von der Bundesarbeitskammer entsandt. Der Österreichische Behindertenrat entsendet die Vertretung der Interessenvertretung der Menschen mit Behinderungen. Für jeden Vertreter und jede Vertreterin ist jeweils auch die erforderliche Anzahl von Ersatzmitgliedern zu entsenden.
 (4) Bei Senatsentscheidungen in Verfahren gemäß §§ 9 und 9a haben je eine Vertreterin oder ein Vertreter der Arbeitgeber und der Arbeitnehmer als fachkundige Laienrichterinnen oder Laienrichter mitzuwirken.
 (5) Die Vertreterin oder der Vertreter der Arbeitgeber ist bei Senatsentscheidungen nach Abs. 4 von der Wirtschaftskammer Österreich zu entsenden. Die Vertreterin oder der Vertreter der Arbeitnehmer wird von der Bundesarbeitskammer entsandt. Für jede Vertreterin und jeden Vertreter ist jeweils auch die erforderliche Anzahl von Ersatzmitgliedern zu entsenden.
-(6) Bei Senatsentscheidungen in Verfahren gemäß § 14 Abs. 2 hat eine Vertreterin oder ein Vertreter der Interessenvertretung der Menschen mit Behinderung als fachkundige Laienrichterin oder fachkundiger Laienrichter mitzuwirken. Abs. 3 dritter und vierter Satz sind anzuwenden. Für die Vertreterin oder den Vertreter ist jeweils auch die erforderliche Anzahl von Ersatzmitgliedern zu entsenden.
+(6) Bei Senatsentscheidungen in Verfahren gemäß § 14 Abs. 2 hat ein Vertreter oder eine Vertreterin der Interessenvertretung der Menschen mit Behinderungen als fachkundiger Laienrichter oder fachkundige Laienrichterin mitzuwirken. Abs. 3 dritter Satz ist anzuwenden. Für den Vertreter oder die Vertreterin ist jeweils auch die erforderliche Anzahl von Ersatzmitgliedern zu entsenden.
 (7) Die fachkundigen Laienrichterinnen oder Laienrichter (Ersatzmitglieder) in Verfahren nach Abs. 2, 4 und 6 haben für die jeweiligen Agenden die erforderliche Qualifikation (insbesondere Fachkunde im Bereich des Sozial- und Arbeitsrechts) aufzuweisen.
 
 ## Art. 2 § 20
@@ -636,13 +653,13 @@ im Wege der automationsunterstützten Datenverarbeitung erlassen worden sind, ka
 § 21. Wer trotz nachweislicher Aufforderung durch das Bundesamt für Soziales und Behindertenwesen die Abschrift des Verzeichnisses über die Beschäftigung von begünstigten Behinderten (§ 2) bzw. von Inhabern einer Amtsbescheinigung oder eines Opferausweises (§ 5 Abs. 3) gemäß § 16 Abs. 2 nicht vorlegt, wer in die Verzeichnisabschrift vorsätzlich unwahre Angaben aufnimmt oder wer die Anzeigeverpflichtung nach § 15 Abs. 2 verletzt, begeht, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 727 Euro zu bestrafen. Die Geldstrafen fließen dem Ausgleichstaxfonds zu.
 
 ## Art. 2 § 22
-<!-- {"label":"Art. 2 § 22","id":"NOR40202311","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"Art. 2 § 22","id":"NOR40264112","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 **Mitwirkung bei der Durchführung des Gesetzes**
 § 22. (1) Alle Behörden, Ämter, Anstalten und Körperschaften des öffentlichen Rechtes sind verpflichtet, im Ermittlungsverfahren zur Durchführung dieses Bundesgesetzes mitzuwirken.
 (2) Die Mitwirkung gemäß Abs. 1 erstreckt sich bei den Trägern der Sozialversicherung auch auf die Übermittlung der gespeicherten personenbezogenen Daten über Dienstgeber und Versicherte auf maschinell verwertbaren Datenträgern, soweit diese personenbezogenen Daten für die Beurteilung der Einstellungspflicht und deren Erfüllung, die Berechnung und Vorschreibung der Ausgleichstaxen und Prämien sowie die Erfassung der begünstigten Personen (§§ 2 und 5 Abs. 3) und der Förderungswerber (§ 10a Abs. 2, 3 und 3a) eine wesentliche Voraussetzung bilden.
 (3) Die Mitwirkung an der Berechnung und Vorschreibung der Ausgleichstaxen und Prämien (§§ 9 und 9a) sowie am Verfahren nach diesem Bundesgesetz obliegt nach Maßgabe des § 2 Abs. 1 bis 4 des Bundesgesetzes über die Bundesrechenzentrum GmbH, BGBl. Nr. 757/1996, der Bundesrechenzentrum GmbH.
-(4) Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz und das Bundesamt für Soziales und Behindertenwesen sind insoweit zur Verarbeitung von personenbezogenen Daten betreffend Dienstgeber, einschließlich deren Dienstnehmer, begünstigte Personen (§§ 2 und 5 Abs. 3), Förderungswerber (§ 10a), Integrative Betriebe (§ 11) sowie Ausbildungseinrichtungen (§ 11a) ermächtigt, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben (§§ 1, 6, 7k, 7l, 7m, 7n, 8, 8a, 9, 9a, 10, 10a, 11, 11a, 12, 14, 15, 17, 17a, 18 und 26) eine wesentliche Voraussetzung ist. Personenbezogene Daten betreffend eine Behinderung im Sinne der Z 3 dürfen vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz und dem Bundesamt für Soziales und Behindertenwesen nur für Zwecke der Angelegenheiten der Feststellung des Grades der Behinderung und der Zugehörigkeit zum Kreis der begünstigten Behinderten (§§ 2 und 14), der Schlichtungsverfahren (§§ 7k, 7l, 7m, 7n), der Zustimmung zur Kündigung (§ 8) sowie der Gewährung von Fördermaßnahmen und Unterstützungsmaßnahmen (§§ 6, 10a, 11, 11a und 15) verarbeitet werden. Für Zwecke der Angelegenheiten der Überprüfung der Beschäftigungspflicht (§§ 1, 9, 9a, 16 bis 18) dürfen vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz und dem Bundesamt für Soziales und Behindertenwesen die personenbezogenen Daten im Sinne der Z 3 betreffend die Zugehörigkeit zum Kreis der begünstigten Behinderten verarbeitet werden. Verpflichtungen, die sich auf Grund anderer Rechtsvorschriften ergeben, bleiben unberührt.
+(4) Das Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz und das Bundesamt für Soziales und Behindertenwesen sind insoweit zur Verarbeitung von personenbezogenen Daten betreffend Dienstgeber und Dienstgeberinnen, einschließlich deren Dienstnehmer und Dienstnehmerinnen, begünstigte Personen (§§ 2 und 5 Abs. 3), Förderungswerber oder Förderwerberinnen (§ 10a), Integrative Betriebe (§ 11) sowie Ausbildungseinrichtungen (§ 11a) ermächtigt, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben (§§ 1, 6, 7k, 7l, 7m, 7n, 8, 8a, 9, 9a, 10, 10a, 11, 11a, 12, 14, 15, 17, 17a, 18 und 26) eine wesentliche Voraussetzung ist. Personenbezogene Daten betreffend eine Behinderung im Sinne der Z 3 dürfen vom Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz und dem Bundesamt für Soziales und Behindertenwesen nur für Zwecke der Angelegenheiten der Feststellung des Grades der Behinderung und der Zugehörigkeit zum Kreis der begünstigten Behinderten (§§ 2 und 14), der Schlichtungsverfahren (§§ 7k, 7l, 7m, 7n), der Zustimmung zur Kündigung (§ 8) sowie der Gewährung von Fördermaßnahmen und Unterstützungsmaßnahmen einschließlich der in diesem Zusammenhang stehenden statistischen Auswertungen (§§ 6, 10a, 11, 11a und 15) verarbeitet werden. Für Zwecke der Angelegenheiten der Überprüfung der Beschäftigungspflicht (§§ 1, 9, 9a, 16 bis 18) und der Beratung und Sensibilisierung (§§ 6, 10a) dürfen vom Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz und dem Bundesamt für Soziales und Behindertenwesen die personenbezogenen Daten im Sinne der Z 3 betreffend die Zugehörigkeit zum Kreis der begünstigten Behinderten und unternehmensbezogene Daten im Sinne der Z 5 verarbeitet werden. Verpflichtungen, die sich auf Grund anderer Rechtsvorschriften ergeben, bleiben unberührt.
 Die in Frage kommenden Datenarten sind:
 - 1. Stammdaten der begünstigten Personen, einschließlich antragstellender Personen (§§ 2 und 5 Abs. 3) und Förderungswerber (§ 10a):
   - a) Namen (Vornamen, Familiennamen),
@@ -722,6 +739,52 @@ Die in Frage kommenden Datenarten sind:
 **Behindertenvertretung im öffentlichen Dienst**
 § 22b. Für die Dienststellen des Bundes, der Länder und Gemeinden, die nicht unter die Bestimmungen des Arbeitsverfassungsgesetzes fallen, gelten unter Zugrundelegung der gesetzlichen Vorschriften über die Personalvertretung die Bestimmungen des § 22a mit der Maßgabe, dass die Tätigkeitsdauer fünf Jahre beträgt.
 
+## Art. 2 § 22c
+<!-- {"label":"Art. 2 § 22c","id":"NOR40264113","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
+
+**Barrierefreiheitsbeauftragte**
+§ 22c. (1) Alle Bundesministerien einschließlich ihrer nachgeordneten Dienststellen, der Präsident oder die Präsidentin des Verfassungsgerichtshofes, des Verwaltungsgerichtshofes, des Rechnungshofes, des Nationalrates und des Bundesrates, die Volksanwaltschaft sowie das Bundesverwaltungsgericht und das Bundesfinanzgericht haben in ihrem Zuständigkeitsbereich Barrierefreiheitsbeauftragte sowie die erforderliche Anzahl von Stellvertretungen einzurichten.
+
+## Art. 2 § 22d
+<!-- {"label":"Art. 2 § 22d","id":"NOR40264114","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
+
+**Aufgaben**
+§ 22d. (1) Die Barrierefreiheitsbeauftragten und ihre Stellvertretungen sind berufen, sich innerhalb ihrer Organisation mit Fragen der umfassenden Barrierefreiheit – einschließlich der Vornahme angemessener Vorkehrungen – für Bedienstete sowie externe Personen zu befassen.
+Insbesondere sollen sie
+- a) Missstände aufzeigen und Veränderungsvorschläge einbringen;
+- b) den regelmäßigen Austausch mit den jeweiligen Behindertenvertrauenspersonen pflegen;
+- c) mit den Personen zusammenarbeiten, die zuständig sind für die Umsetzung der Barrierefreiheit insbesondere
+  - 1. im baulichen Bereich,
+  - 2. im Bereich der Informations- und Kommunikationstechnologie,
+  - 3. bei der Ausstattung von Arbeitsplätzen,
+  - 4. bei der Erstellung von Sicherheits-, Krisen- und Notfallplänen sowie beim Management im Sicherheits-, Krisen- und Notfall,
+  - 5. bei der Planung und Organisation von Veranstaltungen,
+  - 6. bei der Öffentlichkeits- und Informationsarbeit sowie
+  - 7. in Vergabeverfahren;
+- d) sich ressortübergreifend mit anderen Barrierefreiheitsbeauftragten austauschen sowie
+- e) mit Experten oder Expertinnen in den Behindertenorganisationen zusammenarbeiten.
+(2) Die in Abs. 1 genannten Stellen haben die Barrierefreiheitsbeauftragten und deren Stellvertretungen in die Planungsprozesse aller Maßnahmen einzubeziehen, die im Zusammenhang mit der umfassenden Barrierefreiheit für Menschen mit Behinderungen relevant sind.
+
+## Art. 2 § 22e
+<!-- {"label":"Art. 2 § 22e","id":"NOR40264115","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
+
+**Bestellung**
+§ 22e. (1) Voraussetzung für die Bestellung ist, dass die oder der Bedienstete dem Personalstand der in § 22c aufgezählten Stellen angehört.
+(2) Die für die Tätigkeit als Barrierefreiheitsbeauftragte und deren Stellvertreter und Stellvertreterinnen geeignete Personen sind für eine Funktionsdauer von fünf Jahren zu bestellen. Die Bestellung bedarf der Zustimmung der oder des zu bestellenden Bediensteten. Wiederbestellungen sind zulässig.
+
+## Art. 2 § 22f
+<!-- {"label":"Art. 2 § 22f","id":"NOR40264116","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
+
+**Rechtsstellung**
+§ 22f. (1) Die Tätigkeit als Barrierefreiheitsbeauftragter oder Barrierefreiheitsbeauftragte (Stellvertretung) ist ehrenamtlich neben den Berufspflichten und möglichst ohne Beeinträchtigung des Dienstbetriebes auszuüben. Dabei ist auf die zusätzliche Belastung aus dieser Tätigkeit Rücksicht zu nehmen.
+(2) Den Barrierefreiheitsbeauftragten steht unter Fortzahlung ihrer Dienstbezüge die zur Erfüllung ihrer Aufgaben sowie die für die erforderliche Aus-, Weiter- und Fortbildung notwendige freie Zeit zu; die Inanspruchnahme ist der oder dem Dienstvorgesetzten mitzuteilen.
+
+## Art. 2 § 22g
+<!-- {"label":"Art. 2 § 22g","id":"NOR40264117","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
+
+**Verschwiegenheitspflicht**
+§ 22g. Die Barrierefreiheitsbeauftragten (Stellvertretungen) haben über alle ihnen ausschließlich in Ausübung ihres Amtes bekannt gewordenen Dienst- und Betriebsgeheimnisse Verschwiegenheit zu bewahren.
+
 ## Art. 2 § 23
 <!-- {"label":"Art. 2 § 23","id":"NOR40149381","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
@@ -750,7 +813,7 @@ Die in Frage kommenden Datenarten sind:
 (Anm.: Abs. 7 Vollziehungsklausel)
 
 ## Art. 3 § 25
-<!-- {"label":"Art. 3 § 25","id":"NOR40248416","since":"2022-12-07","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"Art. 3 § 25","id":"NOR40264119","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 **Artikel III**
 **Übergangs- und Schlußbestimmungen**
@@ -783,13 +846,15 @@ Die in Frage kommenden Datenarten sind:
 (25) § 10 Abs. 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020 tritt mit 1. Jänner 2021 in Kraft.
 (26) § 7a Abs. 3, § 7s, § 8 Abs. 5 zweiter Satz, § 8 Abs. 6 lit. a, § 22a Abs. 10 und § 26 lit. d in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2021 treten mit 1. Juli 2021 in Kraft.
 (27) § 10 Abs. 1c in der Fassung des Budgetbegleitgesetzes 2023, BGBl. I Nr. 185/2022, tritt mit 1. Jänner 2023 in Kraft.
+(28) § 6 Abs. 2 lit. d, § 10 Abs. 7 lit. a und b, § 10a Abs. 1 lit. c, § 11 Abs. 1 bis 4, § 11 Abs. 4 lit. a, c und g, Abs. 5, Abs. 6 und 8, § 14 Abs. 1, § 16 Abs. 6, § 19b Abs. 3 und 6, die Einleitung des § 22 Abs. 4, § 22c samt Überschrift, § 22d samt Überschrift, § 22e samt Überschrift, § 22f samt Überschrift, § 22g samt Überschrift sowie § 25a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2024 treten mit Ablauf des Tages ihrer Kundmachung in Kraft. § 14 Abs. 7 tritt rückwirkend mit 31. Juli 2016 in Kraft.
+(29) § 22h in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2024 tritt mit 1. Jänner 2025 in Kraft.
 
 ## Art. 3 § 25a
-<!-- {"label":"Art. 3 § 25a","id":"NOR40149382","since":"2013-04-18","amended_by":"BGBl. I Nr. 72/2013"} -->
+<!-- {"label":"Art. 3 § 25a","id":"NOR40264120","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 **Umsetzungshinweis**
 § 25a. (1) Durch die Bestimmungen der §§ 6 Abs. 1a, 7a bis 7r sowie 24a bis 24f dieses Bundesgesetzes wird die Richtlinie 2000/78/EG des Rates vom 27. November 2000 zur Festlegung eines allgemeinen Rahmens für die Verwirklichung der Gleichbehandlung in Beschäftigung und Beruf, ABl. Nr. L 303, für den Bereich der Menschen mit Behinderungen im Rahmen der Gesetzgebungskompetenz des Bundes umgesetzt.
-(2) Durch die Bestimmungen des § 2 Abs. 1 Z 1 und 3 wird die Richtlinie 2003/109/EG des Rates vom 25. November 2003 betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, die Richtlinie 2004/38/EG des Europäischen Parlaments und des Rates vom 29. April 2004 über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, und die Richtlinie 2011/98/EU des Europäischen Parlaments und des Rates vom 13. Dezember 2011 über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, umgesetzt.
+(2) Durch die Bestimmungen des § 2 Abs. 1 Z 1 und 3 wird die Richtlinie 2003/109/EG des Rates vom 25. November 2003 betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, die Richtlinie 2004/38/EG des Europäischen Parlaments und des Rates vom 29. April 2004 über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, und die Richtlinie (EU) 2024/1233 des Europäischen Parlaments und des Rates vom 24. April 2024 über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, die Richtlinie 2011/95/EU des Europäischen Parlaments und des Rates vom 13. Dezember 2011 über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen mit Anspruch auf internationalen Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, die Richtlinie (EU) 2016/801 des Europäischen Parlaments und des Rates vom 11. Mai 2016 über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zu Forschungs- oder Studienzwecken, zur Absolvierung eines Praktikums, zur Teilnahme an einem Freiwilligendienst, Schüleraustauschprogrammen oder Bildungsvorhaben und zur Ausübung einer AupairTätigkeit und die Richtlinie (EU) 2021/1883 des Europäischen Parlaments und des Rates vom 20. Oktober 2021 über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, umgesetzt.
 
 ## Art. 3 § 26
 <!-- {"label":"Art. 3 § 26","id":"NOR40232285","since":"2021-07-01","amended_by":"BGBl. I Nr. 78/2021"} -->
