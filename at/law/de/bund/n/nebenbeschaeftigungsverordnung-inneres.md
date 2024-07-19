@@ -25,32 +25,37 @@ language_status: "official"
 § 2. Für Bedienstete, die im Rahmen ihrer dienstlichen Aufgaben maßgeblichen Einfluss auf die Gewährung von Förderungen und auf die dazu notwendigen Vorbereitungsmaßnahmen haben, sind Nebenbeschäftigungen als Organe von juristischen Personen, Personengesellschaften sowie sonstiger Rechtsträger, die für solche Förderungen aus dem jeweiligen Einflussbereich des Bediensteten in Betracht kommen, jedenfalls unzulässig.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40180583","since":"2016-05-01"} -->
+<!-- {"label":"§ 3","id":"NOR40259643","since":"2024-07-19","amended_by":"BGBl. II Nr. 16/2024"} -->
 
 **Vergabeverfahren**
-§ 3. (1) Für Bedienstete, die im Rahmen ihrer dienstlichen Aufgaben maßgeblichen Einfluss auf Vergabeverfahren nach dem Bundesvergabegesetz 2006 (BVergG 2006), BGBl. I Nr. 17/2006, und auf die dazu notwendigen Vorbereitungsmaßnahmen haben, sind Nebenbeschäftigungen im Geschäftsbereich von Bewerbern, Bietern und Auftragnehmern nach diesem Bundesgesetz sowie sonstigen Unternehmen, die jeweils mit dem Bereich des Bundesministeriums für Inneres in einer Geschäftsbeziehung stehen, jedenfalls unzulässig, wenn diese Geschäftsbeziehungen im jeweils in Betracht kommenden Einflussbereich des Bediensteten liegen.
-(2) Abs. 1 ist auch auf Vergabeverfahren anzuwenden, die nicht dem BVergG 2006 unterliegen.
+§ 3. (1) Für Bedienstete, die im Rahmen ihrer dienstlichen Aufgaben maßgeblichen (Anm. 1) Einfluss auf Vergabeverfahren nach dem Bundesvergabegesetz 2018 – BVergG 2018, BGBl. I Nr. 65/2018, und auf die dazu notwendigen Vorbereitungsmaßnahmen haben, (Anm. 2) sind Nebenbeschäftigungen im Geschäftsbereich von Bewerbern, Bietern und Auftragnehmern nach diesem Bundesgesetz sowie sonstigen Unternehmen, die jeweils mit dem Bereich des Bundesministeriums für Inneres in einer Geschäftsbeziehung stehen, jedenfalls unzulässig, wenn diese Geschäftsbeziehungen im jeweils in Betracht kommenden Einflussbereich des Bediensteten liegen.
+(2) Abs. 1 ist auch auf Vergabeverfahren anzuwenden, die nicht dem BVergG 2018 unterliegen.
+(________
+Anm. 1: Z 1 der Novelle BGBl. II Nr. 16/2024 lautet: „In § 3 Abs. 1 entfällt das Wort „maßgeblich“,…“ Diese Anweisungen konnte nicht durchgeführt werden.
+Anm 2: Z 1 der Novelle BGBl. II Nr. 16/2024 lautet: „In § 3 Abs. 1 … wird … nach der Wortfolge „notwendige Vorbereitungsmaßnahmen haben,“ die Wortfolge „insbesondere durch Beteiligung an der Durchführung eines Vergabeverfahrens oder durch Einfluss auf den Ausgang des Verfahrens oder eines Abschnittes desselben,“ eingefügt. Diese Anweisung konnte nicht durchgeführt werden.)
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40180584","since":"2016-05-01"} -->
+<!-- {"label":"§ 4","id":"NOR40259644","since":"2024-07-19","amended_by":"BGBl. II Nr. 16/2024"} -->
 
-**Exekutivbedienstete**
-§ 4. (1) Für Exekutivbedienstete (Abs. 3) sind jedenfalls folgende Nebenbeschäftigungen unzulässig:
+**Weitere unzulässige Nebenbeschäftigungen**
+§ 4. (1) Für alle Bediensteten sind jedenfalls folgende Nebenbeschäftigungen unzulässig:
+- 1. Versicherungstätigkeit oder die Tätigkeit als Tippgeber (§ 376 Z 18 Abs. 8 Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994), jeweils unter Verwertung von im Zusammenhang mit einer konkreten Amtshandlung dienstlich erworbenen Kenntnissen hinsichtlich bestehender oder potentieller Kunden;
+- 2. Vermittlung von spezifischen sicherheits- und kriminalpolizeilichen Kenntnissen und Fertigkeiten außerhalb tertiärer Bildungseinrichtungen in Konkurrenz zu Angeboten der Sicherheitsakademie (§ 11 Sicherheitspolizeigesetz – SPG, BGBl. Nr. 566/1991).
+(2) Für Exekutivbedienstete (Abs. 4) sind jedenfalls folgende Nebenbeschäftigungen unzulässig:
 - 1. Personenschutz;
 - 2. Portierdienste;
 - 3. Berufsdetektiv;
 - 4. Aufstellung und/oder Betrieb von Geschwindigkeitsmessgeräten;
-- 5. sonstige Tätigkeit im Kernbereich des Sicherheitsgewerbes (§ 94 Z 62 Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994);
+- 5. sonstige Tätigkeit im Kernbereich des Sicherheitsgewerbes (§ 94 Z 62 GewO 1994);
 - 6. Tätigkeit im Waffengewerbe (Büchsenmacher) einschließlich des Waffenhandels (§ 94 Z 80 GewO 1994);
-- 7. Versicherungstätigkeit unter Verwertung von im Zusammenhang mit einer konkreten Amtshandlung dienstlich erworbenen Kenntnissen hinsichtlich bestehender oder potentieller Kunden;
-- 8. Tätigkeit im Rahmen von Inkassoinstituten (§ 94 Z 36 GewO 1994);
-- 9. Vermittlung von spezifischen sicherheits- und kriminalpolizeilichen Kenntnissen und Fertigkeiten in Konkurrenz zu Angeboten der Sicherheitsakademie gemäß § 11 Sicherheitspolizeigesetz (SPG), BGBl. Nr. 566/1991.
-(2) Im örtlichen Wirkungsbereich ihrer dienstlichen Tätigkeit sind überdies folgende Nebenbeschäftigungen unzulässig:
+- 7. Ordner-und Kontrolldienste;
+- 8. Tätigkeit im Rahmen von Inkassoinstituten (§ 94 Z 36 GewO 1994).
+(3) Im örtlichen Wirkungsbereich ihrer dienstlichen Tätigkeit sind überdies folgende Nebenbeschäftigungen für Exekutivbedienstete (Abs. 4) unzulässig:
 - 1. Fahrlehrer;
-- 2. Taxi- oder Autobuslenker;
-- 3. Ordner- und Kontrolldienste;
+- 2. Berufskraftfahrer, insbesondere Taxi- oder Autobuslenker;
+- 3. Botendienste;
 - 4. Transportbegleiter (Verkehrslotse).
-(3) Exekutivbedienstete sind Beamte des Aktivstandes sowie Vertragsbedienstete, die dem Wachkörper Bundespolizei angehören oder gemäß § 5 Abs. 2 SPG zur Ausübung unmittelbarer Befehls- und Zwangsgewalt ermächtigt sind, und die sich nicht in einem Urlaub unter Entfall der Bezüge befinden.
+(4) Exekutivbedienstete sind Beamte des Aktivstandes sowie Vertragsbedienstete, die dem Wachkörper Bundespolizei angehören oder gemäß § 5 Abs. 2 SPG zur Ausübung unmittelbarer Befehls- und Zwangsgewalt ermächtigt sind, und die sich nicht in einem Urlaub unter Entfall der Bezüge befinden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40180585","since":"2016-05-01"} -->
