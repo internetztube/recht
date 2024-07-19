@@ -243,7 +243,7 @@ Gemeinden gelten unabhängig von der Zahl ihrer Einwohner als Rechtsträger, die
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 51/2012)
 
 ## Art. 15
-<!-- {"label":"Art. 15","id":"NOR40260251","since":"2024-02-27","amended_by":"BGBl. I Nr. 5/2024"} -->
+<!-- {"label":"Art. 15","id":"NOR40277961","since":"2024-07-19","amended_by":"BGBl. I Nr. 41/2026"} -->
 
 Artikel 15. (1) Soweit eine Angelegenheit nicht ausdrücklich durch die Bundesverfassung der Gesetzgebung oder auch der Vollziehung des Bundes übertragen ist, verbleibt sie im selbständigen Wirkungsbereich der Länder.
 (2) In den Angelegenheiten der örtlichen Sicherheitspolizei, das ist des Teiles der Sicherheitspolizei, der im ausschließlichen oder überwiegenden Interesse der in der Gemeinde verkörperten örtlichen Gemeinschaft gelegen und geeignet ist, durch die Gemeinschaft innerhalb ihrer örtlichen Grenzen besorgt zu werden, wie die Wahrung des öffentlichen Anstandes und die Abwehr ungebührlicherweise hervorgerufenen störenden Lärmes, steht dem Bund die Befugnis zu, die Führung dieser Angelegenheiten durch die Gemeinde zu beaufsichtigen und wahrgenommene Mängel durch Weisungen an den Landeshauptmann (Art. 103) abzustellen. Zu diesem Zweck können auch Inspektionsorgane des Bundes in die Gemeinde entsendet werden; hievon ist in jedem einzelnen Fall der Landeshauptmann zu verständigen.
@@ -1622,7 +1622,7 @@ Artikel 133. (1) Der Verwaltungsgerichtshof erkennt über
 (9) Auf die Beschlüsse der Verwaltungsgerichte sind die für ihre Erkenntnisse geltenden Bestimmungen dieses Artikels sinngemäß anzuwenden. Inwieweit gegen Beschlüsse der Verwaltungsgerichte Revision erhoben werden kann, bestimmt das die Organisation und das Verfahren des Verwaltungsgerichtshofes regelnde besondere Bundesgesetz.
 
 ## Art. 134
-<!-- {"label":"Art. 134","id":"NOR40139717","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 134","id":"NOR40263244","since":"2024-07-19","amended_by":"BGBl. I Nr. 88/2024"} -->
 
 Artikel 134. (1) Die Verwaltungsgerichte und der Verwaltungsgerichtshof bestehen aus je einem Präsidenten, einem Vizepräsidenten und der erforderlichen Zahl von sonstigen Mitgliedern.
 (2) Den Präsidenten, den Vizepräsidenten und die sonstigen Mitglieder des Verwaltungsgerichtes eines Landes ernennt die Landesregierung; diese hat, soweit es sich nicht um die Stelle des Präsidenten oder des Vizepräsidenten handelt, Dreiervorschläge der Vollversammlung des Verwaltungsgerichtes oder eines aus ihrer Mitte zu wählenden Ausschusses, der aus dem Präsidenten, dem Vizepräsidenten und mindestens fünf sonstigen Mitgliedern des Verwaltungsgerichtes des Landes zu bestehen hat, einzuholen. Die Mitglieder der Verwaltungsgerichte der Länder müssen das Studium der Rechtswissenschaften oder die rechts- und staatswissenschaftlichen Studien abgeschlossen haben und über eine fünfjährige juristische Berufserfahrung verfügen.
@@ -1632,6 +1632,8 @@ Artikel 134. (1) Die Verwaltungsgerichte und der Verwaltungsgerichtshof bestehen
 (6) Zum Präsidenten oder Vizepräsidenten eines Verwaltungsgerichtes oder des Verwaltungsgerichtshofes kann nicht ernannt werden, wer eine der in Abs. 5 bezeichneten Funktionen in den letzten fünf Jahren ausgeübt hat.
 (7) Die Mitglieder der Verwaltungsgerichte und des Verwaltungsgerichtshofes sind Richter. Art. 87 Abs. 1 und 2 und Art. 88 Abs. 1 und 2 sind mit der Maßgabe sinngemäß anzuwenden, dass die Altersgrenze, mit deren Erreichung die Mitglieder der Verwaltungsgerichte der Länder in den dauernden Ruhestand treten oder ihr Dienstverhältnis endet, durch Landesgesetz bestimmt wird.
 (8) Die Diensthoheit gegenüber den beim Verwaltungsgerichtshof Bediensteten wird vom Präsidenten ausgeübt.
+(9) Der Präsident des Verwaltungsgerichtshofes ist berechtigt, an den Verhandlungen über die den Verwaltungsgerichtshof betreffenden Untergliederungen des Entwurfes des Bundesfinanzgesetzes in den Ausschüssen (Unterausschüssen) des Nationalrates teilzunehmen und auf sein Verlangen jedes Mal gehört zu werden. Näheres bestimmt das Bundesgesetz über die Geschäftsordnung des Nationalrates.
+(10) Durch Bundesgesetz können Zuständigkeiten des Präsidenten des Verwaltungsgerichtshofes für die Mitwirkung an der Bestellung von Organen vorgesehen werden.
 
 ## Art. 135
 <!-- {"label":"Art. 135","id":"NOR40139697","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
@@ -1818,16 +1820,18 @@ Artikel 146. (1) Die Exekution der Erkenntnisse des Verfassungsgerichtshofes nac
 (2) Die Exekution der übrigen Erkenntnisse des Verfassungsgerichtshofes liegt dem Bundespräsidenten ob. Sie ist nach dessen Weisungen durch die nach seinem Ermessen hiezu beauftragten Organe des Bundes oder der Länder einschließlich des Bundesheeres durchzuführen. Der Antrag auf Exekution solcher Erkenntnisse ist vom Verfassungsgerichtshof beim Bundespräsidenten zu stellen. Die erwähnten Weisungen des Bundespräsidenten bedürfen, wenn es sich um Exekutionen gegen den Bund oder gegen Bundesorgane handelt, keiner Gegenzeichnung nach Art. 67.
 
 ## Art. 147
-<!-- {"label":"Art. 147","id":"NOR40152549","since":"2014-01-01","amended_by":"BGBl. I Nr. 114/2013"} -->
+<!-- {"label":"Art. 147","id":"NOR40263245","since":"2024-07-19","amended_by":"BGBl. I Nr. 88/2024"} -->
 
 Artikel 147. (1) Der Verfassungsgerichtshof besteht aus einem Präsidenten, einem Vizepräsidenten, zwölf weiteren Mitgliedern und sechs Ersatzmitgliedern.
 (2) Den Präsidenten, den Vizepräsidenten, sechs weitere Mitglieder und drei Ersatzmitglieder ernennt der Bundespräsident auf Vorschlag der Bundesregierung; diese Mitglieder und Ersatzmitglieder sind aus dem Kreis der Richter, Verwaltungsbeamten und Professoren eines rechtswissenschaftlichen Faches an einer Universität zu entnehmen. Die übrigen sechs Mitglieder und drei Ersatzmitglieder ernennt der Bundespräsident auf Grund von Vorschlägen, die für drei Mitglieder und zwei Ersatzmitglieder der Nationalrat und für drei Mitglieder und ein Ersatzmitglied der Bundesrat erstatten. Drei Mitglieder und zwei Ersatzmitglieder müssen ihren ständigen Wohnsitz außerhalb der Bundeshauptstadt Wien haben. Verwaltungsbeamte des Dienststandes, die zu Mitgliedern oder Ersatzmitgliedern ernannt werden, sind unter Entfall ihrer Bezüge außer Dienst zu stellen. Dies gilt nicht für zum Ersatzmitglied ernannte Verwaltungsbeamte, die von allen weisungsgebundenen Tätigkeiten befreit worden sind, für die Dauer dieser Befreiung.
 (3) Die Mitglieder und die Ersatzmitglieder des Verfassungsgerichtshofes müssen das Studium der Rechtswissenschaften oder die rechts- und staatswissenschaftlichen Studien abgeschlossen haben und über eine zehnjährige juristische Berufserfahrung verfügen.
 (4) Dem Verfassungsgerichtshof können Mitglieder der Bundesregierung, einer Landesregierung, eines allgemeinen Vertretungskörpers oder des Europäischen Parlaments nicht angehören; für Mitglieder eines allgemeinen Vertretungskörpers oder des Europäischen Parlaments, die auf eine bestimmte Gesetzgebungs- oder Funktionsperiode gewählt wurden, dauert die Unvereinbarkeit auch bei vorzeitigem Verzicht auf das Mandat bis zum Ablauf der Gesetzgebungs- oder Funktionsperiode fort. Endlich können dem Verfassungsgerichtshof Personen nicht angehören, die Angestellte oder sonstige Funktionäre einer politischen Partei sind.
-(5) Zum Präsidenten oder Vizepräsidenten des Verfassungsgerichtshofes kann nicht ernannt werden, wer eine der im Abs. 4 bezeichneten Funktionen in den letzten fünf Jahren ausgeübt hat.
+(5) Zum Präsidenten oder Vizepräsidenten des Verfassungsgerichtshofes kann nicht ernannt werden, wer eine der im Abs. 4 bezeichneten Funktionen in den letzten fünf Jahren ausgeübt hat. Zum sonstigen Mitglied oder Ersatzmitglied des Verfassungsgerichtshofes kann nicht ernannt werden, wer eine dieser Funktionen in den letzten drei Jahren ausgeübt hat.
 (6) Auf die Mitglieder und die Ersatzmitglieder des Verfassungsgerichtshofes finden Art. 87 Abs. 1 und 2 und Art. 88 Abs. 2 Anwendung; die näheren Bestimmungen werden in dem gemäß Art. 148 ergehenden Bundesgesetz geregelt. Als Altersgrenze, nach deren Erreichung ihr Amt endet, wird der 31. Dezember des Jahres bestimmt, in dem das Mitglied oder das Ersatzmitglied das siebzigste Lebensjahr vollendet hat.
 (7) Wenn ein Mitglied oder Ersatzmitglied drei aufeinanderfolgenden Einladungen zu einer Verhandlung des Verfassungsgerichtshofes ohne genügende Entschuldigung keine Folge geleistet hat, so hat dies nach seiner Anhörung der Verfassungsgerichtshof festzustellen. Diese Feststellung hat den Verlust der Mitgliedschaft oder der Eigenschaft als Ersatzmitglied zur Folge.
 (8) Die Diensthoheit gegenüber den beim Verfassungsgerichtshof Bediensteten wird vom Präsidenten ausgeübt.
+(9) Der Präsident des Verfassungsgerichtshofes ist berechtigt, an den Verhandlungen über die den Verfassungsgerichtshof betreffenden Untergliederungen des Entwurfes des Bundesfinanzgesetzes in den Ausschüssen (Unterausschüssen) des Nationalrates teilzunehmen und auf sein Verlangen jedes Mal gehört zu werden. Näheres bestimmt das Bundesgesetz über die Geschäftsordnung des Nationalrates.
+(10) Durch Bundesgesetz können Zuständigkeiten des Präsidenten des Verfassungsgerichtshofes für die Mitwirkung an der Bestellung von Organen vorgesehen werden.
 
 ## Art. 148
 <!-- {"label":"Art. 148","id":"NOR40045858","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
@@ -1923,7 +1927,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR40262611","since":"2024-07-05","amended_by":"BGBl. I Nr. 68/2024"} -->
+<!-- {"label":"Art. 151","id":"NOR40264122","since":"2024-07-19","amended_by":"BGBl. I Nr. 89/2024"} -->
 
 Artikel 151. (1) Die Art. 78d und 118 Abs. 8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Jänner 1992 in Kraft. Am 1. Jänner 1992 vorhandene Wachkörper bleiben in ihrem Bestand unberührt; diese Bestimmung tritt mit 1. Jänner 1992 in Kraft.
 (2) Die Art. 10 Abs. 1 Z 7, 52a, 78a bis 78c, Art. 102 Abs. 2, die Bezeichnungsänderungen im dritten Hauptstück und in Art. 102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Mai 1993 in Kraft.
