@@ -72,7 +72,7 @@ Der Ausschuss der Rechtsanwaltskammer hat Leitlinien dazu zu beschließen, unter
 (4) Die praktische Verwendung kann frühestens vom erfolgreichen Abschluss eines Studiums des österreichischen Rechts (§ 3) an gerechnet werden. Eine mehrfache Berücksichtigung von Zeiten nach Abs. 1 bis 3 ist ausgeschlossen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40244472","since":"2022-07-01","amended_by":"BGBl. I Nr. 71/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40263823","since":"2024-07-19","amended_by":"BGBl. I Nr. 93/2024"} -->
 
 § 3. (1) Das zur Ausübung der Rechtsanwaltschaft erforderliche Studium des österreichischen Rechts ist an einer Universität zurückzulegen und mit einem rechtswissenschaftlichen akademischen Grad abzuschließen, wobei diesem auch mehrere Studien (§§ 54 ff Universitätsgesetz 2002) zu Grunde liegen können. Die Studiendauer hat mindestens vier Jahre mit einem Arbeitsaufwand von zumindest 240 ECTS-Anrechnungspunkten (§ 54 Abs. 2 Universitätsgesetz 2002) zu betragen.
 (2) Im Rahmen des Studiums nach Abs. 1 sind nachweislich angemessene Kenntnisse über folgende Wissensgebiete zu erwerben:
@@ -83,7 +83,7 @@ Der Ausschuss der Rechtsanwaltskammer hat Leitlinien dazu zu beschließen, unter
 - 5. Europarecht; allgemeines Völkerrecht,
 - 6. erforderlichenfalls sonstige rechtswissenschaftliche Wissensgebiete und
 - 7. Grundlagen des Rechts; wirtschaftswissenschaftliche Wissensgebiete; sonstige Wissensgebiete mit Bezug zum Recht.
-Diese Wissensgebiete sind in einem zur Sicherstellung der für die Ausübung des Berufs des Rechtsanwalts erforderlichen rechtswissenschaftlichen Ausbildung angemessenen Umfang vorzusehen. Der Arbeitsaufwand für diese Wissensgebiete hat insgesamt zumindest 200 ECTS-Anrechnungspunkte zu betragen, wobei auf rechtswissenschaftliche Wissensgebiete zumindest 150 ECTS-Anrechnungspunkte zu entfallen haben. Der Nachweis der Kenntnisse ist durch positiv abgelegte Prüfungen und/oder positiv beurteilte schriftliche Arbeiten einschließlich der Arbeit nach Abs. 3 zu erbringen, wobei der Gegenstand der Prüfung oder Arbeit jeweils auch mehreren Wissengebieten entnommen sein kann.
+Diese Wissensgebiete sind in einem zur Sicherstellung der für die Ausübung des Berufs des Rechtsanwalts erforderlichen rechtswissenschaftlichen Ausbildung angemessenen Umfang vorzusehen. Der Arbeitsaufwand für diese Wissensgebiete hat insgesamt zumindest 200 ECTS-Anrechnungspunkte zu betragen, wobei auf rechtswissenschaftliche Wissensgebiete zumindest 150 ECTS-Anrechnungspunkte zu entfallen haben. Der Nachweis der Kenntnisse ist durch positiv abgelegte Prüfungen und/oder positiv beurteilte schriftliche Arbeiten einschließlich der Arbeit nach Abs. 3 zu erbringen, wobei der Gegenstand der Prüfung oder Arbeit jeweils auch mehreren Wissensgebieten entnommen sein kann.
 (3) Im Rahmen des Studiums ist auch eine schriftliche, positiv beurteilte Arbeit zu erstellen, deren inhaltlicher Schwerpunkt auf einem oder mehreren der in Abs. 2 genannten rechtswissenschaftlichen Wissensgebiete gelegen sein muss und die dem Nachweis der Fähigkeit zum selbständigen rechtswissenschaftlichen Arbeiten dient.
 (4) Ein von einem Staatsangehörigen der Mitgliedstaaten der Europäischen Union und der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum sowie der Schweizerischen Eidgenossenschaft an einer Universität zurückgelegtes und mit einem rechtswissenschaftlichen akademischen Grad abgeschlossenes anderes rechtswissenschaftliches Studium entspricht nur bei Gleichwertigkeit den Erfordernissen nach Abs. 1. Die Gleichwertigkeit der Ausbildung und ihrer Inhalte ist dann gegeben, wenn die Kenntnisse und Fähigkeiten des Studienabsolventen den durch Absolvierung eines Studiums des österreichischen Rechts nach den Abs. 2 und 3 bescheinigten Kenntnissen und Fähigkeiten entsprechen. Die Prüfung der Gleichwertigkeit, gegebenenfalls auch deren Herstellung bei nur teilweiser Entsprechung hat nach den Vorschriften des ersten Abschnittes des Ausbildungs- und Berufsprüfungsanrechnungsgesetzes zu erfolgen.
 
@@ -276,14 +276,14 @@ Keine der unter Z 1 bis 8 angeführten öffentlichen Funktionen umfasst Funktion
 (6) Der Rechtsanwalt ist verpflichtet, sich fortzubilden. Dies gilt insbesondere für jene Wissensgebiete, welche Gegenstand des Studiums (§ 3) und der Rechtsanwaltsprüfung (§ 20 RAPG) sind.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40221679","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
+<!-- {"label":"§ 10a","id":"NOR40263826","since":"2024-07-19","amended_by":"BGBl. I Nr. 93/2024"} -->
 
 § 10a. (1) Eine von einem Rechtsanwalt übernommene Treuhandschaft muss von diesem eigenverantwortlich ausgeübt werden. Die Übernahme von Bürgschaften und die Darlehens- oder Kreditgewährung sind ihm in diesem Zusammenhang untersagt. Die vom Rechtsanwalt im Rahmen der Treuhandschaft zu besorgenden Aufgaben sind in dem schriftlich abzuschließenden Treuhandauftrag vollständig festzulegen. Der Rechtsanwalt hat die von ihm übernommenen Treuhandschaften in ein Verzeichnis mit fortlaufender Nummerierung einzutragen.
 (2) Übersteigt der Treuhanderlag einer Treuhandschaft den Betrag von 40 000 Euro oder ist für die Treuhandschaft eine Absicherung in einer Treuhandeinrichtung der Rechtsanwaltskammer in einer anderen gesetzlichen Vorschrift angeordnet, so ist die Treuhandschaft jedenfalls über eine von der Rechtsanwaltskammer zu führende Treuhandeinrichtung abzuwickeln. Dies gilt nicht für Beträge, die der Rechtsanwalt im Rahmen einer Prozessführung oder Forderungsbetreibung, der Verwaltung von Vermögen oder der Tätigkeit als Insolvenzverwalter entgegennimmt oder die der Entrichtung von Gerichtsgebühren, Steuern oder Abgaben gewidmet sind.
 (3) Liegt eine über eine Treuhandeinrichtung der Rechtsanwaltskammer zu sichernde Treuhandschaft vor, so hat der Rechtsanwalt die Treuhandschaft vor der ersten Verfügung über den Treuhanderlag der Treuhandeinrichtung zu melden. Eine entsprechende Meldung hat der Rechtsanwalt auch bei Beendigung der Treuhandschaft zu erstatten.
 (4) Der Rechtsanwalt hat der Treuhandeinrichtung eine Überprüfung der ordnungsgemäßen Abwicklung der von ihm übernommenen Treuhandschaften nach den Richtlinien gemäß § 27 Abs. 1 lit. g durch entsprechende Auskünfte und durch Einsichtnahme in alle die von ihm übernommenen Treuhandschaften betreffenden Unterlagen einschließlich des von ihm nach Abs. 1 zu führenden Verzeichnisses zu ermöglichen. In diesem Umfang hat sich der Rechtsanwalt von seiner Partei von der Verpflichtung zur Verschwiegenheit entbinden zu lassen.
 (5) Liegen konkrete Anhaltspunkte dafür vor, dass der Rechtsanwalt der Verpflichtung zur Abwicklung von Treuhandschaften über die Treuhandeinrichtung nicht oder nicht hinreichend nachkommt, so kann bei ihm eine Überprüfung nach Abs. 5 auch losgelöst von einer konkreten Treuhandschaft erfolgen. Diesfalls bezieht sich das Auskunfts- und Einsichtnahmerecht der Rechtsanwaltskammer auf alle vom Rechtsanwalt abzuwickelnden oder bereits abgewickelten Treuhandschaften im Sinn des Abs. 2.
-(6) Der Rechtsanwalt ist verpflichtet, Beiträge zur Aufbringung der Prämien der von der Rechtsanwaltskammer zur Sicherung der Rechte der Treugeber abzuschließenden Versicherung (§ 23 Abs. 4) zu leisten, wobei die Beiträge unabhängig von der Anzahl der vom einzelnen Rechtsanwalt über die Treuhandeinrichtung abgewickelten Treuhandschaften für alle Kammermitglieder aus dem Kreis der Rechtsanwälte gleich hoch zu bemessen sind.
+(6) Der Rechtsanwalt ist verpflichtet, Beiträge zur Aufbringung der Prämien der von der Rechtsanwaltskammer zur Sicherung der Rechte der Treugeber abzuschließenden Versicherung (§ 23 Abs. 6) zu leisten, wobei die Beiträge unabhängig von der Anzahl der vom einzelnen Rechtsanwalt über die Treuhandeinrichtung abgewickelten Treuhandschaften für alle Kammermitglieder aus dem Kreis der Rechtsanwälte gleich hoch zu bemessen sind.
 (7) Bei Datenverarbeitungen zur Führung der Treuhandeinrichtung richten sich die sich aus Art. 12 bis 22 und Art. 34 DSGVO sowie aus dem Recht auf Auskunft, Richtigstellung und Löschung nach § 1 DSG ergebenden Rechte und Pflichten sowie deren Durchsetzung nach den Vorschriften dieses Bundesgesetzes und den nach § 27 Abs. 1 lit. g erlassenen Richtlinien. Sonstige Rechte und Pflichten des Verantwortlichen für diese Datenverarbeitungen treffen die Rechtsanwaltskammer, soweit nicht in diesem Bundesgesetz oder in den nach § 27 Abs. 1 lit. g erlassenen Richtlinien eine Zuständigkeit des einzelnen Rechtsanwalts angeordnet ist.
 
 ## § 10b
@@ -734,9 +734,9 @@ Die Präsidenten der Rechtsanwaltskammern haben der Vertreterversammlung jedenfa
 (2) Die Vertretung eines Delegierten durch einen anderen derselben oder einer anderen Rechtsanwaltskammer ist zulässig.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40190399","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 40","id":"NOR40263829","since":"2024-07-19","amended_by":"BGBl. I Nr. 93/2024"} -->
 
-§ 40. (1) Die Vertreterversammlung ist beschlussfähig, wenn mindestens sechs Rechtsanwaltskammern durch die Mehrheit ihrer Delegierten oder deren Bevollmächtigte (§ 39 Abs. 3) vertreten sind.
+§ 40. (1) Die Vertreterversammlung ist beschlussfähig, wenn mindestens sechs Rechtsanwaltskammern durch die Mehrheit ihrer Delegierten oder deren Bevollmächtigte (§ 39 Abs. 2) vertreten sind.
 (2) Die Vertreterversammlung fasst ihre Beschlüsse mit einfacher Mehrheit. Hierbei hat jeder Delegierte eine Stimme. Für das Zustandekommen eines Beschlusses ist überdies erforderlich, dass für ihn jeweils die Mehrheit der Delegierten von mindestens sechs Rechtsanwaltskammern stimmt. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden (§ 41 Abs. 3) den Ausschlag; ist der Vorsitzende nicht auch Delegierter, so hat er nur bei Stimmengleichheit ein Stimmrecht.
 (3) Der Vertreterversammlung obliegen:
 - 1. die Erlassung von Richtlinien (§ 37);
@@ -749,9 +749,9 @@ Die Präsidenten der Rechtsanwaltskammern haben der Vertreterversammlung jedenfa
 - 7. die Erlassung der Geschäftsordnung des Österreichischen Rechtsanwaltskammertags.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40114102","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 41","id":"NOR40263830","since":"2024-07-19","amended_by":"BGBl. I Nr. 93/2024"} -->
 
-§ 41. (1) Die Vertreterversammlung wählt unter den für Beschlüsse erforderlichen Voraussetzungen (§ 40 Abs. 1 und 2) aus den Mitgliedern der einzelnen Rechtsanwaltskammern den Präsidenten und drei Präsidenten-Stellvertreter des Österreichischen Rechtsanwaltskammertags, wobei in diese Funktionen sowie in die Funktion eines Rechnungsprüfers nur Rechtsanwälte gewählt werden können. Der Präsident und die drei Präsidenten-Stellvertreter gehören für die Dauer ihres Amtes der Vertreterversammlung auch dann an, wenn sie nicht Delegierte sind, haben jedoch in diesem Fall – vorbehaltlich des § 40 Abs. 2 letzter Satz – kein Stimmrecht.
+§ 41. (1) Die Vertreterversammlung wählt unter den für Beschlüsse erforderlichen Voraussetzungen (§ 40 Abs. 1 und 2) aus den Mitgliedern der einzelnen Rechtsanwaltskammern den Präsidenten und drei Präsidenten-Stellvertreter des Österreichischen Rechtsanwaltskammertags, wobei in diese Funktionen sowie in die Funktion eines Rechnungsprüfers nur Rechtsanwälte gewählt werden können. Das Wahlergebnis ist im Internet auf der Website des Österreichischen Rechtsanwaltskammertags unverzüglich und allgemein zugänglich zu veröffentlichen. Der Präsident und die drei Präsidenten-Stellvertreter gehören für die Dauer ihres Amtes der Vertreterversammlung auch dann an, wenn sie nicht Delegierte sind, haben jedoch in diesem Fall – vorbehaltlich des § 40 Abs. 2 letzter Satz – kein Stimmrecht.
 (2) Die Amtsdauer des Präsidenten und der Präsidenten-Stellvertreter beträgt drei Jahre. Scheidet während dieser Zeit einer der Gewählten aus und findet eine Ersatzwahl statt, so tritt der neu Gewählte für die restliche Amtsdauer an die Stelle des Ausgeschiedenen. Der § 25 Abs. 2 und 3 gilt sinngemäß. Für die Abberufung des Präsidenten und der Präsidenten-Stellvertreter gilt § 40 Abs. 1 und 2 mit der Maßgabe, daß dafür eine Mehrheit von zwei Dritteln der in geheimer Wahl mit Stimmzetteln abgegebenen Stimmen der Vertreterversammlung erforderlich ist.
 (3) Der Präsident oder einer der Präsidenten-Stellvertreter führt den Vorsitz in der Vertreterversammlung.
 (4) Der Präsident hat die Vertreterversammlung nach Bedarf, mindestens jedoch einmal jährlich und überdies auf Verlangen von zwei Rechtsanwaltskammern oder von mindestens fünf Delegierten jederzeit einzuberufen. Zwischen Einberufung und Tagung hat ein Zeitraum von mindestens vierzehn Tagen zu liegen.
@@ -860,7 +860,7 @@ verteilt wird. Bestellungen und Entlohnungsansprüche von nach § 61 Abs. 3 StPO
 (3) Kommt der Österreichische Rechtsanwaltskammertag seiner Pflicht zur Erlassung der Satzung für die Versorgungseinrichtungen der Rechtsanwaltskammern trotz Aufforderung durch den Bundesminister für Justiz nicht oder nicht in einer dem Gesetz entsprechenden Weise nach, so hat der Bundesminister für Justiz durch Verordnung die Satzung zu erlassen. Eine solche Verordnung tritt außer Kraft, sobald der Österreichische Rechtsanwaltskammertag den gesetzgemäßen Zustand herstellt. Der Bundesminister für Justiz hat das Außerkrafttreten im Bundesgesetzblatt kundzumachen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40244485","since":"2022-07-01","amended_by":"BGBl. I Nr. 71/2022"} -->
+<!-- {"label":"§ 50","id":"NOR40263831","since":"2024-07-19","amended_by":"BGBl. I Nr. 93/2024"} -->
 
 § 50. (1) Jeder Rechtsanwalt und Rechtsanwaltsanwärter sowie deren Hinterbliebene haben bei Vorliegen der Voraussetzungen und bei Eintritt des Versorgungsfalls Anspruch auf Alters-, Berufsunfähigkeits- und Hinterbliebenenversorgung.
 (2) Dieser Anspruch ist in der Satzung der Versorgungseinrichtungen nach festen Regeln festzusetzen. Hierbei sind folgende Grundsätze zu beachten:
@@ -871,8 +871,8 @@ verteilt wird. Bestellungen und Entlohnungsansprüche von nach § 61 Abs. 3 StPO
   - b) im Fall der Berufsunfähigkeitsversorgung das Nichterreichen der für Leistungen nach lit. a maßgeblichen Altersgrenzen;
 ferner muss der Rechtsanwalt oder Rechtsanwaltsanwärter mindestens fünf Jahre beitragspflichtig gewesen sein oder den Beruf als Rechtsanwalt unter einer der in der Anlage zum EIRAG, Art. I BGBl. I Nr. 27/2000 in der jeweils geltenden Fassung, angeführten Bezeichnungen in einem Mitgliedstaat der Europäischen Union, einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft mindestens fünf Jahre berechtigt ausgeübt haben (Wartezeit); die Wartezeit erhöht sich auf zehn Jahre, wenn sie erst nach Vollendung des 50. Lebensjahrs des Rechtsanwalts oder Rechtsanwaltsanwärters zu laufen begonnen hat;
   - c) im Fall der Alters- und Berufsunfähigkeitsversorgung
-    - aa) der Verzicht auf die Ausübung der Rechtsanwaltschaft im In- und Ausland;
-    - bb) bei niedergelassenen europäischen Rechtsanwälten darüber hinaus eine Bescheinigung der im Herkunftsstaat zuständigen Stelle über diesen Verzicht;
+    - aa) der Verzicht auf die Ausübung der Rechtsanwaltschaft im Inland;
+(Anm.: sublit. bb aufgehoben durch Art. 3 Z 14, BGBl. I Nr. 93/2024)
     - cc) der Verzicht auf die Eintragung in die Verteidigerliste;
   - d) im Fall der Witwen-(Witwer)Versorgung, dass die Ehe vor Vollendung des 55. Lebensjahrs des verstorbenen Rechtsanwalts oder Rechtsanwaltsanwärters geschlossen worden ist, es sei denn, dass die Ehe zum Zeitpunkt des Todes des Rechtsanwalts oder Rechtsanwaltsanwärters aufrecht war und bis zu diesem Zeitpunkt mindestens fünf Jahre aufrecht bestanden hat und der Altersunterschied zwischen dem verstorbenen Rechtsanwalt oder Rechtsanwaltsanwärter und der Witwe beziehungsweise dem Witwer weniger als 20 Jahre beträgt oder dass der Ehe Kinder entstammen;
   - e) im Fall der Versorgung des geschiedenen Ehegatten, dass
@@ -903,7 +903,7 @@ Die unter lit. bb und cc genannten Voraussetzungen entfallen, wenn der Ehegatte 
 (4) Die Leistungsordnung kann über die vorstehenden Bestimmungen hinausgehende Leistungen vorsehen, besonders höhere Versorgungsleistungen, um den Anspruchsberechtigten eine den durchschnittlichen Lebensverhältnissen eines Rechtsanwalts oder Rechtsanwaltsanwärters angemessene Lebensführung zu ermöglichen, sowie angemessene Todfallsbeiträge und Abfindungsleistungen. Sie kann auch nach der Dauer der Eintragung in die Liste einer Rechtsanwaltskammer oder der Dauer der Beitragszahlung in eine Versorgungseinrichtung einer Rechtsanwaltskammer oder dem Zeitpunkt der Inanspruchnahme der Versorgungsleistung abgestufte Leistungen vorsehen. Bei der Bemessung solcher zusätzlicher Leistungen ist jedoch auf die wirtschaftliche Leistungsfähigkeit der Kammermitglieder Bedacht zu nehmen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40244486","since":"2022-07-01","amended_by":"BGBl. I Nr. 71/2022"} -->
+<!-- {"label":"§ 53","id":"NOR40263833","since":"2024-07-19","amended_by":"BGBl. I Nr. 93/2024"} -->
 
 § 53. (1) Die Umlagenordnung hat die Beiträge für die Versorgungseinrichtung so zu bemessen, dass unter Berücksichtigung des der betreffenden Rechtsanwaltskammer zukommenden Teils der Pauschalvergütung die Auszahlung der Leistungen langfristig gesichert ist. Zu diesem Zweck sind unter Berücksichtigung mittelfristiger Finanzierungserfordernisse nach versicherungsmathematischen Grundsätzen zu berechnende Rücklagen zu bilden. In der Umlagen- und Leistungsordnung kann für Bezieher von Leistungen aus der Alters-, der Berufsunfähigkeits- sowie der Hinterbliebenenversorgung jeweils befristet für eine Höchstdauer von zehn Jahren ein Pensionssicherungsbeitrag von nicht mehr als 2,5 vH der jeweils zur Auszahlung gelangenden monatlichen Bruttoleistung festgesetzt werden, wenn nach versicherungsmathematischen Grundsätzen die Deckung der Versorgungsleistungen kurzfristig nur durch eine außergewöhnliche Erhöhung der Umlagen erreicht werden könnte, die die wirtschaftliche Leistungsfähigkeit der Kammermitglieder übersteigen würde.
 (1a) Abs. 1 gilt nicht für Versorgungseinrichtungen nach dem Kapitaldeckungsverfahren.
@@ -913,7 +913,7 @@ Die unter lit. bb und cc genannten Voraussetzungen entfallen, wenn der Ehegatte 
 - 3. die Beiträge so zu bemessen sind, dass die unterschiedliche Belastung im Rahmen der Verfahrenshilfe und die Nichterbringung von Verfahrenshilfeleistungen durch niedergelassene europäische Rechtsanwälte (§ 13 Z 3 EIRAG) und Rechtsanwaltsanwärter Berücksichtigung finden;
 - 4. in berücksichtigungswürdigen Fällen eine Stundung oder eine gänzliche oder teilweise Befreiung von der Leistung der Umlagen erfolgt, insbesondere
   - a) Rechtsanwältinnen und Rechtsanwälte
-    - aa) im Fall einer Antragstellung innerhalb eines Jahres ab der Geburt ihres Kindes, der Annahme eines minderjährigen Kindes an Kindes Statt oder der Übernahme eines minderjährigen Kindes in unentgeltliche Pflege für einen Zeitraum von höchstens zwölf Kalendermonaten oder
+    - aa) im Fall einer Antragstellung innerhalb eines Jahres ab der Geburt ihres Kindes, der Annahme eines minderjährigen Kindes an Kindes Statt oder der Übernahme eines minderjährigen Kindes in unentgeltliche Pflege für einen Zeitraum von höchstens 24 Kalendermonaten oder
     - bb) während des Ruhens der Berechtigung zur Ausübung der Rechtsanwaltschaft gemäß § 34 Abs. 2 Z 1 lit. d auf Antrag
 lediglich den für Rechtsanwaltsanwärterinnen und Rechtsanwaltsanwärter maßgeblichen Beitrag zu entrichten haben;
   - b) Rechtsanwältinnen und Rechtsanwaltsanwärterinnen auf Antrag für die Dauer eines Beschäftigungsverbots nach § 3 Abs. 1 bis 3 und § 5 Abs. 1 und 2 Mutterschutzgesetz 1979 oder des einem solchen Beschäftigungsverbot entsprechenden Zeitraums zur Gänze von der Leistung der Umlagen befreit werden;
@@ -981,7 +981,7 @@ In der Umlagenordnung kann ferner vorgesehen werden, dass die Beiträge der Rech
 (3) Die Organe der Schiedsgerichte sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40252029","since":"2023-04-21","amended_by":"BGBl. I Nr. 39/2023"} -->
+<!-- {"label":"§ 60","id":"NOR40263832","since":"2024-07-19","amended_by":"BGBl. I Nr. 93/2024"} -->
 
 **X. Abschnitt**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Jänner 2016**
@@ -1009,6 +1009,7 @@ außer Kraft.
 (19) § 2 Abs. 1, § 3 Abs. 1, § 15 Abs. 5, § 21 Abs. 3, § 21a Abs. 1, § 21c, § 22 Abs. 1 und 2a, § 24 Abs. 2, § 27 Abs. 2, § 30 Abs. 4, § 32, die Abschnittsüberschrift des IV. Abschnitts, § 34 Abs. 2, § 34a Abs. 5, § 34b Abs. 1, § 36 Abs. 1, § 50 Abs. 2 und § 53 Abs. 2 in der Fassung des Berufsrechts-Änderungsgesetzes 2022, BGBl. I Nr. 71/2022, treten mit 1. Juli 2022 in Kraft. § 24a Abs. 8 erster Satz, § 27 Abs. 5a erster Satz und § 60 Abs. 15 in der Fassung des Berufsrechts-Änderungsgesetzes 2022 treten mit Ablauf des Tages der Kundmachung in Kraft. § 24a Abs. 8 erster Satz und § 27 Abs. 5a erster Satz in der Fassung des Berufsrechts-Änderungsgesetzes 2022 treten mit Ablauf des 31. Dezember 2022 außer Kraft.
 (20) § 24a Abs. 8 erster Satz, § 27 Abs. 5a erster Satz und § 60 Abs. 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 224/2022 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft. § 24a Abs. 8 erster Satz und § 27 Abs. 5a erster Satz in der Fassung dieses Bundesgesetzes treten mit Ablauf des 30. Juni 2023 außer Kraft.
 (21) § 23 Abs. 8 und § 27a Abs. 1, 2a und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2023 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
+(22) § 3 Abs. 2, § 10a Abs. 6, § 40 Abs. 1, § 41 Abs. 1, § 50 Abs. 2 Z 2 lit. c sublit. aa und § 53 Abs. 2 Z 4 lit. a sublit. aa in der Fassung des Berufsrechts-Änderungsgesetzes 2024, BGBl. I Nr. 93/2024, treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft, gleichzeitig tritt § 50 Abs. 2 Z 2 lit. c sublit. bb außer Kraft. § 8a Abs. 9 und 10, § 9 Abs. 5 und 8, § 23 Abs. 2 und 3 sowie § 36 Abs. 1 Z 10 in der Fassung dieses Bundesgesetzes treten mit 1. Jänner 2025 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40196807","since":"2017-09-16"} -->
