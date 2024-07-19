@@ -1571,7 +1571,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 (3) Gegen einen nach Abs. 2 ergangenen Beschluss des Disziplinarsenats können die Disziplinaranwältin oder der Disziplinaranwalt und die oder der Beschuldigte Beschwerde erheben.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40134093","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 111","id":"NOR40263816","since":"2024-07-19","amended_by":"BGBl. I Nr. 93/2024"} -->
 
 **II. ABSCHNITT**
 **Disziplinargericht und Parteien**
@@ -1581,7 +1581,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 - 2. das Oberlandesgericht Graz für alle im Sprengel des Oberlandesgerichtes Wien ernannten Richteramtsanwärterinnen und Richteramtsanwärter, Richterinnen und Richter mit Ausnahme der Präsidentin oder des Präsidenten und der Vizepräsidentinnen oder der Vizepräsidenten des Oberlandesgerichtes sowie für alle im Sprengel der Oberstaatsanwaltschaft Wien ernannten Staatsanwältinnen und Staatsanwälte mit Ausnahme der Leiterin und des Leiters und der Ersten Stellvertreterin oder des Ersten Stellvertreters der Leiterin oder des Leiters der Oberstaatsanwaltschaft,
 - 3. das Oberlandesgericht Linz für alle im Sprengel des Oberlandesgerichtes Innsbruck ernannten Richteramtsanwärterinnen und Richteramtsanwärter, Richterinnen und Richter mit Ausnahme der Präsidentin oder des Präsidenten und der Vizepräsidentin oder des Vizepräsidenten des Oberlandesgerichtes sowie für alle im Sprengel der Oberstaatsanwaltschaft Innsbruck ernannten Staatsanwältinnen und Staatsanwälte mit Ausnahme der Leiterin und des Leiters und der Ersten Stellvertreterin oder des Ersten Stellvertreters der Leiterin oder des Leiters der Oberstaatsanwaltschaft,
 - 4. das Oberlandesgericht Innsbruck für alle im Sprengel des Oberlandesgerichtes Linz ernannten Richteramtsanwärterinnen und Richteramtsanwärter, Richterinnen und Richter mit Ausnahme der Präsidentin oder des Präsidenten und der Vizepräsidentin oder des Vizepräsidenten des Oberlandesgerichtes sowie für alle im Sprengel der Oberstaatsanwaltschaft Linz ernannten Staatsanwältinnen und Staatsanwälte mit Ausnahme der Leiterin und des Leiters und der Ersten Stellvertreterin oder des Ersten Stellvertreters der Leiterin oder des Leiters der Oberstaatsanwaltschaft,
-- 5. der Oberste Gerichtshof für die Richterinnen und Richter des Obersten Gerichtshofes und für die Präsidentinnen oder Präsidenten und Vizepräsidentinnen oder Vizepräsidenten der Oberlandesgerichte sowie für die Mitglieder der Generalprokuratur und die Leiterinnen und Leiter sowie die Ersten Stellvertreterinnen und Stellvertreter der Leiterinnen und Leiter der Oberstaatsanwaltschaften.
+- 5. der Oberste Gerichtshof für die Richterinnen und Richter des Obersten Gerichtshofes und für die Präsidentinnen oder Präsidenten und Vizepräsidentinnen oder Vizepräsidenten der Oberlandesgerichte sowie für die Mitglieder der Generalprokuratur und die Leiterinnen und Leiter sowie die Ersten Stellvertreterinnen und Stellvertreter der Leiterinnen und Leiter der Oberstaatsanwaltschaften und die in § 205 genannten Staatsanwältinnen und Staatsanwälte.
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR40230472","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
@@ -2709,7 +2709,7 @@ Es beträgt:
 § 211b. Bei Bediensteten, bei denen das Besoldungsdienstalter nach § 12 GehG festgesetzt wird, sind Zeiten der Gerichtspraxis als Zeiten nach § 12 Abs. 3 GehG anrechenbar, soweit sie die Dauer nach § 5 Abs. 2 des Rechtspraktikantengesetzes (RPG), BGBl. Nr. 644/1987, überschreiten.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40257751","since":"2023-12-29","amended_by":"BGBl. I Nr. 166/2023"} -->
+<!-- {"label":"§ 212","id":"NOR40263817","since":"2024-07-19","amended_by":"BGBl. I Nr. 93/2024"} -->
 
 **7. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2917,6 +2917,7 @@ anzuwenden und
 (79) In der Fassung der Dienstrechts-Novelle 2023, BGBl. I Nr. 166/2023, treten in Kraft:
 - 1. § 66 Abs. 1 und 12, § 67, § 68, § 168 Abs. 2, § 169a, § 170 Abs. 1, § 190 Abs. 1 und 7, § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 mit 1. Jänner 2024;
 - 2. § 32 Abs. 7 und § 50 Abs. 4 mit dem der Kundmachung folgenden Tag.
+(80) § 111 Z 5 in der Fassung des Berufsrechts-Änderungsgesetzes 2024, BGBl. I Nr. 93/2024, tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 212a
 <!-- {"label":"§ 212a","id":"NOR40168568","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
