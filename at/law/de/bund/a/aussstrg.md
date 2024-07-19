@@ -2124,6 +2124,12 @@ Der Beglaubigungsvermerk ist entsprechend dem Antrag entweder auf der Papierurku
 **Inkrafttreten des Bundesgesetzes BGBl. I Nr. 77/2023**
 § 207q. § 18 Abs. 2 und 3, § 30 Abs. 2, § 31 Abs. 6, § 78 Abs. 4, § 95 Abs. 2, § 107 Abs. 1 Z 2a, § 118 Abs. 4, § 120a, § 121 Abs. 6 und § 131 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2023 treten mit 14. Juli 2023 in Kraft.
 
+## § 207r
+<!-- {"label":"§ 207r","id":"NOR40263295","since":"2024-07-19","amended_by":"BGBl. I Nr. 91/2024"} -->
+
+**Inkrafttreten des Bundesgesetzes BGBl. I Nr. 91/2024**
+§ 207r. § 93 Abs. 4 und § 178 Abs. 4. in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2024 treten mit 1. September 2024 in Kraft.
+
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40046836","since":"2005-01-01"} -->
 
