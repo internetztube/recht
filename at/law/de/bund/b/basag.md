@@ -3082,7 +3082,7 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 § 163. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR40250091","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
+<!-- {"label":"§ 164","id":"NOR40263608","since":"2024-07-20","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Verweise**
 § 164. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
@@ -3096,7 +3096,7 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 - 7. Richtlinie (EU) 2019/879 zur Änderung der Richtlinie 2014/59/EU in Bezug auf die Verlustabsorptions- und Rekapitalisierungskapazität von Kreditinstituten und Wertpapierfirmen und der Richtlinie 98/26/EG, ABl. Nr. L 150 vom 07.06.2019 S. 296, in der Fassung der Berichtigung ABl. Nr. L 283 vom 31.08.2020 S. 2.
 - 8. Verordnung (EU) 2019/2033 über Aufsichtsanforderungen an Wertpapierfirmen und zur Änderung der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 575/2013, (EU) Nr. 600/2014 und (EU) Nr. 806/2014, ABl. Nr. L 314 vom 05.12.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 261 vom 22.07.2021 S. 60.
 - 9. Richtlinie (EU) 2019/2034 über die Beaufsichtigung von Wertpapierfirmen und zur Änderung der Richtlinien 2002/87/EG, 2009/65/EG, 2011/61/EG, 2013/36/EU, 2014/59/EU und 2014/65/EU, ABl. Nr. L 314 vom 05.12.2019 S. 64, in der Fassung der Berichtigung ABl. Nr. L 214 vom 17.06.2021, S. 74.
-- 10. Verordnung (EU) 2021/23 über einen Rahmen für die Sanierung und Abwicklung zentraler Gegenparteien und zur Änderung der Verordnungen (EU) Nr. 1095/2010, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 806/2014 und (EU) 2015/2365 sowie der Richtlinien 2002/47/EG, 2004/25/EG, 2007/36/EG, 2014/59/EU und (EU) 2017/1132, ABl. Nr. L 22 vom 22.01.2021 S. 1.
+- 10. Verordnung (EU) 2021/23 über einen Rahmen für die Sanierung und Abwicklung zentraler Gegenparteien und zur Änderung der Verordnungen (EU) Nr. 1095/2010, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 806/2014 und (EU) 2015/2365 sowie der Richtlinien 2002/47/EG, 2004/25/EG, 2007/36/EG, 2014/59/EU und (EU) 2017/1132, ABl. Nr. L 22 vom 22.01.2021 S. 1;
 (Anm.: Abs. 3 und 4 aufgehoben durch Art. 8 Z 17, BGBl. I Nr. 237/2022)
 
 ## § 165
@@ -3113,7 +3113,7 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 § 166. Mit der Vollziehung dieses Bundesgesetzes ist bezüglich der Befreiung von Gebühren nach dem GGG 1984 der Bundesminister für Justiz, hinsichtlich § 32 Abs. 4, § 59, § 60, § 117, § 118 Abs. 5 und § 119 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR40250094","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
+<!-- {"label":"§ 167","id":"NOR40263609","since":"2024-07-20","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Inkrafttreten und Anwendung**
 § 167. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2015 in Kraft.
@@ -3128,6 +3128,7 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 (10) § 1 Abs. 4, § 3 Abs. 3, § 65 Abs. 4 und § 164 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2022 treten mit 12. August 2022 in Kraft.
 (11) § 160 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 ist erstmalig auf das FMAGeschäftsjahr 2023 anzuwenden. Vorauszahlungen sind erstmalig für das FMAGeschäftsjahr 2024 vorzuschreiben.
 (12) § 2 Z 3, 3b und 21, § 3 Abs. 5, § 4a Abs. 1 bis 4, § 50 Abs. 4 und 5, § 100 Abs. 3 bis 5, § 125 Abs. 1 bis 4, § 126 Abs. 1, 2, 5 und 6, § 127 Abs. 1, § 160 Abs. 1 und 1a, § 164 Abs. 2, § 167 und § 168 in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 treten mit 1. Februar 2023 in Kraft. § 123 Abs. 8 und § 164 Abs. 3 und 4 treten mit Ablauf des 31. Januar 2023 außer Kraft.
+(13) § 20 Abs. 5 Z 3 und 17, Anlage zu § 9 Z 16, Anlage zu § 21 Z 14, 14a, Anlage zu § 27 Z 4 und Z 4a, § 164 Abs. 2 Z 11 und § 168 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 treten mit 17. Jänner 2025 in Kraft.
 
 ## § 168
 <!-- {"label":"§ 168","id":"NOR40250093","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
