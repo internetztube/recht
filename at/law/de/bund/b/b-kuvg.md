@@ -3310,6 +3310,12 @@ bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere
 - 3. rückwirkend mit 1. Jänner 2020 die §§ 1 Abs. 1 Z 6, 2 Abs. 1 Z 4 und 26a Abs. 2 Z 1.
 (2) § 153 Abs. 3 tritt mit Ablauf des Tages der Kundmachung außer Kraft.
 
+## § 291
+<!-- {"label":"§ 291","id":"NOR40264460","since":"2024-07-20","amended_by":"BGBl. I Nr. 110/2024"} -->
+
+**Schlussbestimmung zu Art. 6 des Bundesgesetzes BGBl. I Nr. 110/2024**
+§ 291. § 90 Abs. 1a und 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2024 tritt mit 1. Jänner 2025 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
