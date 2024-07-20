@@ -206,11 +206,11 @@ Hiebei genügt es, wenn der Vorwurf zwar nicht den Eigentümer des Gegenstands, 
 (4) Ist die Zusatzstrafe (Abs. 3) im verwaltungsbehördlichen Finanzstrafverfahren zu verhängen, so ist es ohne Einfluß, ob die vorangegangene Bestrafung durch eine Finanzstrafbehörde anderer sachlicher oder örtlicher Zuständigkeit oder durch das Gericht erfolgt ist. Wird die Zusatzstrafe durch ein Gericht verhängt, so hat dieses auch die vorangegangene Bestrafung durch eine Finanzstrafbehörde zu berücksichtigen.
 
 ## Art. 1 § 22
-<!-- {"label":"Art. 1 § 22","id":"NOR40178603","since":"2016-01-01","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"Art. 1 § 22","id":"NOR40264214","since":"2024-07-20","amended_by":"BGBl. I Nr. 107/2024"} -->
 
 § 22. (1) Hat jemand durch eine Tat oder durch mehrere selbständige Taten Finanzvergehen und strafbare Handlungen anderer Art begangen und wird über diese vom Gericht gleichzeitig erkannt, so sind die Strafen für die Finanzvergehen nach Maßgabe des § 21 gesondert von den Strafen für die anderen strafbaren Handlungen zu verhängen.
 (2) Ist ein Finanzvergehen auf betrügerische Weise oder durch Täuschung begangen worden, so ist die Tat ausschließlich nach diesem Bundesgesetz zu ahnden.
-(3) Sind von einem Täter Finanzvergehen und im Zusammenhang damit strafbare Handlungen nach § 223 StGB oder § 293 StGB begangen worden, so sind ausschließlich die Finanzvergehen zu ahnden.
+(3) Sind von einem Täter Finanzvergehen und im Zusammenhang damit strafbare Handlungen nach § 223 StGB, § 225a StGB oder § 293 StGB begangen worden, so sind ausschließlich die Finanzvergehen zu ahnden.
 (4) Hat jemand strafbare Handlungen nach §§ 163a oder 163b StGB ausschließlich im Zusammenhang mit einer Abgabenhinterziehung (§ 33) begangen, indem er eine wesentliche Information wirtschaftlich nachteilig falsch oder unvollständig darstellt, so ist nur das Finanzvergehen zu bestrafen.
 
 ## Art. 1 § 23
@@ -305,25 +305,25 @@ erlitten hat, jedoch in beiden Fällen nur, soweit die Haft nicht bereits auf ei
 (3) Wird die im § 15 BAO vorgeschriebene Anzeige innerhalb der dort vorgeschriebenen Frist ordnungsgemäß erstattet, so ist sie einer Selbstanzeige derjenigen, welche die im § 15 BAO bezeichnete Erklärung abzugeben unterlassen oder unrichtig oder unvollständig abgegeben haben, gleichzuhalten; die Bestimmungen des § 29 gelten sinngemäß.
 
 ## Art. 1 § 30a
-<!-- {"label":"Art. 1 § 30a","id":"NOR40166767","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"Art. 1 § 30a","id":"NOR40264215","since":"2024-07-20","amended_by":"BGBl. I Nr. 107/2024"} -->
 
 **Strafaufhebung in besonderen Fällen (Verkürzungszuschlag)**
-§ 30a. (1) Die Abgabenbehörden sind berechtigt, eine Abgabenerhöhung von 10 % der im Zuge einer abgabenrechtlichen Überprüfungsmaßnahme festgestellten Nachforderungen, soweit hinsichtlich der diese begründenden Unrichtigkeiten der Verdacht eines Finanzvergehens besteht, festzusetzen, sofern dieser Betrag für ein Jahr (einen Veranlagungszeitraum) insgesamt 10 000 Euro, in Summe jedoch 33 000 Euro nicht übersteigt, sich der Abgabe- oder Abfuhrpflichtige spätestens 14 Tage nach Festsetzung der Abgabennachforderung mit dem Verkürzungszuschlag einverstanden erklärt oder diesen beantragt und er auf die Erhebung eines Rechtsmittels gegen die Festsetzung der Abgabenerhöhung wirksam verzichtet. Werden die Abgabenerhöhung und die dieser zugrunde liegenden Abgabennachforderungen innerhalb eines Monats nach deren Festsetzung tatsächlich mit schuldbefreiender Wirkung zur Gänze entrichtet, so tritt Straffreiheit hinsichtlich der im Zusammenhang mit diesen Abgabennachforderungen begangenen Finanzvergehen ein. Ein Zahlungsaufschub darf nicht gewährt werden.
+§ 30a. (1) Die Abgabenbehörden sind berechtigt, eine Abgabenerhöhung von 10 % der im Zuge einer abgabenrechtlichen Überprüfungsmaßnahme festgestellten Nachforderungen, soweit hinsichtlich der diese begründenden Unrichtigkeiten der Verdacht eines Finanzvergehens besteht, festzusetzen, sofern dieser Betrag in Summe 33 000 Euro nicht übersteigt, sich der Abgabe- oder Abfuhrpflichtige spätestens 14 Tage nach Festsetzung der Abgabennachforderung mit dem Verkürzungszuschlag einverstanden erklärt oder diesen beantragt und er auf die Erhebung eines Rechtsmittels gegen die Festsetzung der Abgabenerhöhung wirksam verzichtet. Werden die Abgabenerhöhung und die dieser zugrundeliegenden Abgabennachforderungen innerhalb eines Monats nach deren Festsetzung tatsächlich mit schuldbefreiender Wirkung zur Gänze entrichtet, so tritt Straffreiheit hinsichtlich der im Zusammenhang mit diesen Abgabennachforderungen begangenen Finanzvergehen ein. Für die der Abgabenerhöhung zugrundeliegenden Abgabennachforderungen kann die Monatsfrist durch Gewährung von Zahlungserleichterungen (§ 212 BAO) auf höchstens sechs Monate verlängert werden. Für die Abgabenerhöhung darf ein Zahlungsaufschub nicht gewährt werden.
 (2) Werden mehrere Überprüfungsmaßnahmen gleichzeitig oder in unmittelbarer Folge durchgeführt, so ist die Summe aller Verkürzungsbeträge für die Zulässigkeit der Festsetzung einer Abgabenerhöhung nach Abs. 1 maßgeblich.
 (3) Tritt wegen Nichteinhaltung der Erfordernisse des Abs. 1 Straffreiheit nicht ein, so entfällt ab diesem Zeitpunkt die Verpflichtung zur Entrichtung der Abgabenerhöhung. Allenfalls bis dahin entrichtete Beträge sind gutzuschreiben.
 (4) Im Falle einer nachträglichen Herabsetzung der Abgabenschuld hat die Berechnung der Abgabenerhöhung unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen.
-(5) Die Festsetzung einer Abgabenerhöhung nach Abs. 1 ist im Zusammenhang mit Eingangs- und Ausgangsabgaben sowie mit Finanzvergehen, die mit einer Mindestgeldstrafe bedroht sind, unzulässig.
+(5) Die Festsetzung einer Abgabenerhöhung nach Abs. 1 ist im Zusammenhang mit Eingangs- und Ausgangsabgaben sowie mit § 11 Abs. 3 des Mineralölsteuergesetzes 2022 (MinStG 2022), BGBl. Nr. 630/1994, unzulässig.
 (6) Die Festsetzung einer Abgabenerhöhung ist weiters ausgeschlossen, wenn hinsichtlich der betroffenen Abgaben bereits ein Finanzstrafverfahren anhängig ist, eine Selbstanzeige vorliegt oder es einer Bestrafung bedarf, um den Täter von der Begehung weiterer Finanzvergehen abzuhalten.
 (7) Die Festsetzung der Abgabenerhöhung stellt keine Verfolgungshandlung dar. Die strafrechtliche Verfolgung einer weiteren, hinsichtlich derselben Abgabenart und desselben Erhebungszeitraumes bewirkten Abgabenverkürzung oder einer Nichtentrichtung (Nichtabfuhr) von Selbstbemessungsabgaben wird dadurch nicht gehindert.
 (8) Die Abgabenerhöhung gilt als Nebenanspruch im Sinne des § 3 BAO.
 (9) Ungeachtet der Straffreiheit ist auf Verfall von Monopolgegenständen zu erkennen. Dies gilt auch für Behältnisse und Beförderungsmittel der im § 17 Abs. 2 lit. b bezeichneten Art, es sei denn, dass die besonderen Vorrichtungen entfernt werden können; die Kosten hat der Abgabepflichtige zu ersetzen. Ein Wertersatz ist nicht aufzuerlegen.
 
 ## Art. 1 § 31
-<!-- {"label":"Art. 1 § 31","id":"NOR40254859","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"Art. 1 § 31","id":"NOR40264216","since":"2024-07-20","amended_by":"BGBl. I Nr. 107/2024"} -->
 
 **Verjährung der Strafbarkeit.**
 § 31. (1) Die Strafbarkeit eines Finanzvergehens erlischt durch Verjährung. Die Verjährungsfrist beginnt, sobald die mit Strafe bedrohte Tätigkeit abgeschlossen ist oder das mit Strafe bedrohte Verhalten aufhört. Gehört zum Tatbestand ein Erfolg, so beginnt die Verjährungsfrist erst mit dessen Eintritt zu laufen. Sie beginnt aber nie früher zu laufen als die Verjährungsfrist für die Festsetzung der Abgabe, gegen die sich die Straftat richtet.
-(2) Die Verjährungsfrist beträgt für den Abgabenbetrug (§ 39) mit einem 500 000 Euro übersteigenden strafbestimmenden Wertbetrag und für den grenzüberschreitenden Umsatzsteuerbetrug (§ 40) zehn Jahre, für Finanzordnungswidrigkeiten nach §§ 49 bis 49e drei Jahre, für andere Finanzordnungswidrigkeiten ein Jahr und für die übrigen Finanzvergehen fünf Jahre.
+(2) Die Verjährungsfrist beträgt für den Abgabenbetrug (§ 39) mit einem 500 000 Euro übersteigenden strafbestimmenden Wertbetrag und für den grenzüberschreitenden Umsatzsteuerbetrug (§ 40) zehn Jahre, für Finanzordnungswidrigkeiten nach §§ 49 bis 49e und § 51b drei Jahre, für andere Finanzordnungswidrigkeiten ein Jahr und für die übrigen Finanzvergehen fünf Jahre.
 (3) Begeht der Täter während der Verjährungsfrist ein vorsätzliches Finanzvergehen, auf das § 25 oder § 191 StPO nicht anzuwenden ist, so tritt die Verjährung nicht ein, bevor auch für diese Tat die Verjährungsfrist abgelaufen ist.
 (4) In die Verjährungsfrist werden nicht eingerechnet:
 - a) die Zeit, während der nach einer gesetzlichen Vorschrift die Verfolgung nicht eingeleitet oder fortgesetzt werden kann;
@@ -379,7 +379,7 @@ bewirkt und dies nicht nur für möglich, sondern für gewiß hält.
 (3) Die grob fahrlässige Abgabenverkürzung wird mit einer Geldstrafe bis zum Einfachen des maßgeblichen Verkürzungsbetrages (der ungerechtfertigten Abgabengutschrift) geahndet. § 33 Abs. 5 zweiter Satz ist sinngemäß anzuwenden.
 
 ## Art. 1 § 35
-<!-- {"label":"Art. 1 § 35","id":"NOR40216014","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"Art. 1 § 35","id":"NOR40264217","since":"2024-07-20","amended_by":"BGBl. I Nr. 107/2024"} -->
 
 **Schmuggel und Hinterziehung von Eingangs- oder Ausgangsabgaben.**
 § 35. (1) Des Schmuggels macht sich schuldig, wer
@@ -388,7 +388,7 @@ bewirkt und dies nicht nur für möglich, sondern für gewiß hält.
 (2) Der Hinterziehung von Eingangs- oder Ausgangsabgaben macht sich schuldig, wer, ohne den Tatbestand des Abs. 1 zu erfüllen, vorsätzlich unter Verletzung einer zollrechtlichen Anzeige-, Offenlegungs- oder Wahrheitspflicht eine Verkürzung von Eingangs- oder Ausgangsabgaben bewirkt. Die Abgabenverkürzung ist bewirkt, wenn eine entstandene Eingangs- oder Ausgangsabgabenschuld bei ihrer Entstehung nicht oder zu niedrig festgesetzt wird und in den Fällen des § 33 Abs. 3 lit. b bis f.
 (3) Der Hinterziehung von Eingangs- oder Ausgangsabgaben macht sich ferner schuldig, wer vorsätzlich eine Verkürzung einer solchen Abgabe dadurch bewirkt, daß er eingangs- oder ausgangsabgabepflichtige Waren vorschriftswidrig im Zollgebiet der Union befördert, veredelt, lagert, vorübergehend verwahrt, verwendet oder verwertet, und es unterläßt, dies dem Zollamt vorher anzuzeigen.
 (4) Der Schmuggel wird mit einer Geldstrafe bis zum Zweifachen des auf die Waren entfallenden Abgabenbetrages, die Hinterziehung von Eingangs- oder Ausgangsabgaben mit einer Geldstrafe bis zum Zweifachen des Verkürzungsbetrages geahndet. Der Geldstrafe ist an Stelle des Regelzollsatzes der Präferenzzollsatz zugrunde zu legen, wenn der Beschuldigte nachweist, daß die Voraussetzungen für dessen Inanspruchnahme gegeben waren. Neben der Geldstrafe ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu zwei Jahren, übersteigt der strafbestimmende Wertbetrag 100 000 Euro, auf Freiheitsstrafe bis zu vier Jahren zu erkennen. Auf Verfall ist nach Maßgabe des § 17 zu erkennen.
-(5) Umsatz- und Verbrauchsteuern sind mit jenen Beträgen dem strafbestimmenden Wertbetrag zugrunde zu legen, die bei Entstehung der Steuerschuld im Inland anzusetzen wären, es sei denn, der Beschuldigte weist deren Höhe durch einen rechtskräftigen Bescheid des zur Abgabenerhebung zuständigen anderen Mitgliedstaates der Europäischen Union nach.
+(5) Umsatz- und Verbrauchsteuern sind mit jenen Beträgen dem strafbestimmenden Wertbetrag zugrunde zu legen, die bei Entstehung der Steuerschuld im Inland anzusetzen wären, es sei denn, der Beschuldigte weist deren Höhe durch einen rechtskräftigen Bescheid des zur Abgabenerhebung zuständigen anderen Mitgliedstaates der Europäischen Union nach. In den Fällen des Abs. 1 gelten die Eingangsabgaben für Zwecke der Berechnung des strafbestimmenden Wertbetrages jedenfalls als im Inland entstanden.
 
 ## Art. 1 § 36
 <!-- {"label":"Art. 1 § 36","id":"NOR40173951","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
@@ -461,10 +461,10 @@ und der Einnahmenausfall an Umsatzsteuer im Gemeinschaftsgebiet (§ 1 Abs. 3 Ums
 (3) Die Strafschärfung gilt nur für diejenigen Beteiligten, bei denen die Voraussetzungen des Abs. 1 vorliegen.
 
 ## Art. 1 § 43
-<!-- {"label":"Art. 1 § 43","id":"NOR40123245","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 43","id":"NOR40264218","since":"2024-07-20","amended_by":"BGBl. I Nr. 107/2024"} -->
 
 **Verbotene Herstellung von Tabakwaren**
-§ 43. (1) Der verbotenen Herstellung von Tabakwaren (§§ 2 f. Tabaksteuergesetz 1995) macht sich schuldig, wer vorsätzlich ohne die nach dem Tabaksteuergesetz 1995 erforderliche Bewilligung gewerblich im Steuergebiet Tabakwaren herstellt.
+§ 43. (1) Der verbotenen Herstellung von Tabakwaren (§§ 2 und 3 Tabaksteuergesetz 2022 – TabStG 2022, BGBl. Nr. 704/1994) macht sich schuldig, wer vorsätzlich ohne die nach dem TabStG 2022 erforderliche Bewilligung gewerblich im Steuergebiet Tabakwaren herstellt.
 (2) Der verbotenen Herstellung von Tabakwaren macht sich auch schuldig, wer mit dem Vorsatz, sich oder einem anderen die Begehung der in Abs. 1 mit Strafe bedrohten Handlung zu ermöglichen, Räumlichkeiten, Anlagen, Geräte und Vorrichtungen, Rohstoffe, Hilfsstoffe, Halbfabrikate oder Verpackungen, die nach ihrer besonderen Beschaffenheit dazu bestimmt sind, Tabakwaren zu erzeugen, zu bearbeiten oder zu verarbeiten, errichtet, anfertigt, von einem anderen übernimmt, sich oder einem anderen verschafft, einem anderen überlässt oder sonst besitzt.
 (3) Die verbotene Herstellung von Tabakwaren wird mit einer Geldstrafe bis zu 100 000 Euro geahndet. Auf Verfall ist nach Maßgabe des § 17 zu erkennen; er umfasst auch die Geräte, Vorrichtungen, Rohstoffe, Hilfsstoffe, Halbfabrikate und Verpackungen.
 (4) Wer die im Abs. 1 bezeichnete Tat fahrlässig begeht, ist mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
@@ -616,6 +616,12 @@ Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 50 000 Euro geahnd
 
 § 51a. (1) Einer Finanzordnungswidrigkeit macht sich schuldig, wer, ohne hiedurch den Tatbestand eines anderen Finanzvergehens zu erfüllen, vorsätzlich abgaben- oder monopolrechtlich zu führende Bücher, Aufzeichnungen oder Aufzeichnungssysteme, die automatisationsunterstützt geführt werden, durch Gestaltung oder Einsatz eines Programms, mit dessen Hilfe Daten verändert, gelöscht oder unterdrückt werden können, verfälscht.
 (2) Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 25 000 Euro geahndet.
+
+## Art. 1 § 51b
+<!-- {"label":"Art. 1 § 51b","id":"NOR40264221","since":"2024-07-20","amended_by":"BGBl. I Nr. 107/2024"} -->
+
+§ 51b. (1) Einer Finanzordnungswidrigkeit macht sich schuldig, wer mit dem Vorsatz, einen Geschäftsvorgang vorzutäuschen oder dessen wahren Gehalt zu verschleiern, für abgaben- oder monopolrechtlich zu führende Bücher oder Aufzeichnungen Belege verfälscht, falsche oder unrichtige Belege herstellt oder verfälschte, falsche oder unrichtige Belege verwendet.
+(2) Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 100 000 Euro geahndet.
 
 ## Art. 1 § 52
 <!-- {"label":"Art. 1 § 52","id":"NOR40093327","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
@@ -1519,9 +1525,9 @@ Die Öffentlichkeit ist auszuschließen:
 (5) Ist ein Einspruch nicht mehr zulässig, so hat die Strafverfügung die Wirkung eines rechtskräftigen Erkenntnisses.
 
 ## Art. 1 § 146
-<!-- {"label":"Art. 1 § 146","id":"NOR40246348","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"Art. 1 § 146","id":"NOR40264219","since":"2024-07-20","amended_by":"BGBl. I Nr. 107/2024"} -->
 
-§ 146. (1) Das Zollamt Österreich kann bei geringfügigen Finanzvergehen durch Strafverfügung Geldstrafen nach Maßgabe der Strafsätze der §§ 33 bis 37, 44 bis 46, 48 bis 48b und 51 sowie des § 91 Alkoholsteuergesetz 2022 – AlkStG 2022, BGBl. I Nr. 227/2021 und des § 11 Mineralölsteuergesetz 2022 – MinStG 2022, BGBl. I Nr. 227/2021, jedoch nur bis zu einem Höchstausmaß von 3 000 Euro, verhängen und, soweit dies in den §§ 33, 35, 37, 44 und 46 sowie in § 91 AlkStG 2022 und in § 11 MinStG 2022 vorgesehen ist, den Verfall aussprechen (vereinfachte Strafverfügung). Eine solche Strafverfügung darf nur erlassen werden, wenn sich der Beschuldigte nach Bekanntgabe der in Aussicht genommenen Strafe mit der Erlassung der vereinfachten Strafverfügung einverstanden erklärt und auf die Erhebung eines Einspruchs schriftlich verzichtet. Ein Einspruchsverzicht kann binnen drei Tagen schriftlich oder zur Niederschrift widerrufen werden. Kosten des Strafverfahrens sind nicht zu ersetzen.
+§ 146. (1) Das Zollamt Österreich kann bei geringfügigen Finanzvergehen durch Strafverfügung Geldstrafen nach Maßgabe der Strafsätze der §§ 33 bis 37, 44 bis 46, 48 bis 48b und 51 sowie des § 91 Alkoholsteuergesetz 2022 – AlkStG 2022, BGBl. Nr. 703/1994 und des § 11 Mineralölsteuergesetz 2022 – MinStG 2022, BGBl. Nr. 630/1994, jedoch nur bis zu einem Höchstausmaß von 3 000 Euro, verhängen und, soweit dies in den §§ 33, 35, 37, 44 und 46 sowie in § 91 AlkStG 2022 und in § 11 MinStG 2022 vorgesehen ist, den Verfall aussprechen (vereinfachte Strafverfügung). Eine solche Strafverfügung darf nur erlassen werden, wenn sich der Beschuldigte nach Bekanntgabe der in Aussicht genommenen Strafe mit der Erlassung der vereinfachten Strafverfügung einverstanden erklärt und auf die Erhebung eines Einspruchs schriftlich verzichtet. Kosten des Strafverfahrens sind nicht zu ersetzen.
 (2) Als geringfügige Finanzvergehen gelten:
 - 1. Finanzordnungswidrigkeiten nach § 51;
 - 2. die Finanzvergehen nach den §§ 33, 35 und 37 Abs. 1, sofern der strafbestimmende Wertbetrag oder die Summe der strafbestimmenden Wertbeträge (§ 53 Abs. 1) 1 500 Euro nicht übersteigt; als strafbestimmender Wertbetrag hat der auf die Ware entfallende Abgabenbetrag oder der hinterzogene Abgabenbetrag zu gelten;
@@ -2066,6 +2072,12 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 **Zu den §§ 81 bis 83**
 § 200a. Der Finanzstrafbehörde sind gerichtliche Erledigungen und andere Schriftstücke, die ihr nach den Bestimmungen dieses Bundesgesetzes mitzuteilen sind, grundsätzlich ohne Zustellnachweis zuzustellen. Die Ladung zur Hauptverhandlung, gerichtliche Erledigungen und andere Schriftstücke, gegen die der Finanzstrafbehörde ein Rechtsmittel oder ein Rechtsbehelf zusteht, sind ihr mit Zustellnachweis (§§ 13 bis 20 des Zustellgesetzes) zuzustellen oder durch Telefax oder im elektronischen Rechtsverkehr (§ 89a GOG) zu übermitteln.
 
+## Art. 1 § 200b
+<!-- {"label":"Art. 1 § 200b","id":"NOR40264222","since":"2024-07-20","amended_by":"BGBl. I Nr. 107/2024"} -->
+
+**Zu § 100**
+§ 200b. Die Finanzstrafbehörden unterliegen nicht der Berichtspflicht nach § 100 Abs. 3a StPO.
+
 ## Art. 1 § 201
 <!-- {"label":"Art. 1 § 201","id":"NOR40088733","since":"2008-01-01","amended_by":"BGBl. I Nr. 44/2007"} -->
 
@@ -2484,7 +2496,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 - 6. § 34 Abs. 3 des Gebührengesetzes 1957, BGBl. Nr. 267.
 
 ## Art. 4 § 265
-<!-- {"label":"Art. 4 § 265","id":"NOR40261209","since":"2024-04-18","amended_by":"BGBl. I Nr. 34/2024"} -->
+<!-- {"label":"Art. 4 § 265","id":"NOR40264220","since":"2024-07-20","amended_by":"BGBl. I Nr. 107/2024"} -->
 
 § 265. (1) Dieses Bundesgesetz tritt am 1. Jänner 1959, die Regelung der Abs. 3 und 6 jedoch am 30. Juni 1958 in Kraft.
 (1a) § 176 Abs. 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -2535,6 +2547,8 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (3) § 49c in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2019 tritt mit 1. Juli 2020 in Kraft. § 49d in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2019 tritt mit 1. Jänner 2020 in Kraft.
 (4) § 49e in der Fassung des Bundesgesetzes BGBI. I Nr. 106/2023 (Anm.: BGBl. I Nr. 106/2023) tritt mit 1. Jänner 2024 in Kraft.
 (5) § 77 Abs. 1, § 84 Abs. 2, § 85 Abs. 4 und § 182 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(Anm.: Abs. 6 wurde nicht vergeben)
+(7) § 22 Abs. 3, § 30a Abs. 1 und 5, § 31 Abs. 2, § 35 Abs. 5, § 43 Abs. 1 § 51b, § 146 Abs. 1 und § 200b in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 4 § 265a
 <!-- {"label":"Art. 4 § 265a","id":"NOR40246355","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
