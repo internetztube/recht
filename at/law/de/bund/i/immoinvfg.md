@@ -150,7 +150,7 @@ Die Kapitalanlagegesellschaften für Immobilien haben der FMA alle erforderliche
 (7) Bei Immobilienspezialfonds können im Rechenschaftsbericht die Fondsbestimmungen entfallen. Bei Immobilienspezialfonds kann die Auflage des Rechenschaftsberichts und Halbjahresberichts in der Depotbank entfallen, der Prüfbericht über den Rechenschaftsbericht ist den Inhabern von Immobilienspezialfonds jedenfalls zu übermitteln. Halbjahresberichte von Immobilienspezialfonds und der Prüfbericht über den Rechenschaftsbericht sind der Finanzmarktaufsichtsbehörde nur auf Anforderung einzureichen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40124277","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 14","id":"NOR40263488","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 **Gewinn und Gewinnverwendung**
 § 14. (1) Der Jahresgewinn eines Immobilienfonds ist an die Anteilinhaber in dem Ausmaß auszuschütten, in dem es die Fondsbestimmungen vorsehen. Insoweit keine Ausschüttung erfolgt, ist vom nicht ausgeschütteten Jahresgewinn ein Betrag in Höhe der gemäß § 40 darauf entfallenden Kapitalertragsteuer einschließlich des gemäß § 124b Z 186 des Einkommensteuergesetzes 1988 freiwillig geleisteten Betrages auszuzahlen. Zum Ertrag gehören auch Beträge, die neu hinzukommende Anteilinhaber für den zum Ausgabetag ausgewiesenen Ertrag gemäß Abs. 2 Z 1 und 3 leisten (Ertragsausgleich). Die Auszahlung kann für Immobilienfonds oder bestimmte Gattungen von Anteilscheinen eines Immobilienfonds unterbleiben, wenn durch die den Fonds verwaltende Kapitalanlagegesellschaft für Immobilien in eindeutiger Form nachgewiesen wird, dass die ausgeschütteten und ausschüttungsgleichen Erträge sämtlicher Inhaber der ausgegebenen Anteilscheine entweder nicht der inländischen Einkommen- oder Körperschaftsteuer unterliegen oder die Voraussetzungen für eine Befreiung gemäß § 94 des Einkommensteuergesetzes 1988 vorliegen. Als solcher Nachweis gilt das kumulierte Vorliegen von Erklärungen sowohl der Depotbank als auch der Kapitalanlagegesellschaft für Immobilien, dass ihnen kein Verkauf an solche Personen bekannt ist, sowie von Fondsbestimmungen, die den ausschließlichen Vertrieb bestimmter Gattungen im Ausland vorsehen.
@@ -158,10 +158,10 @@ Die Kapitalanlagegesellschaften für Immobilien haben der FMA alle erforderliche
 - 1. Bewirtschaftungsgewinnen
 - 2. Aufwertungsgewinnen und
 - 3. Wertpapier- und Liquiditätsgewinnen
-zusammen. Als Gewinn gelten auch Ausschüttungen von inländischen Grundstücks-Gesellschaften (§§ 23 ff), soweit diese nicht auf Veräußerungsgewinne von Immobilienveräußerungen zurückzuführen sind. Gewinne von ausländischen Grundstücks-Gesellschaften (§§ 23 ff) sind unmittelbar dem Immobilienfonds zuzurechen. Ein Ausgleich von Verlusten ist zunächst vorrangig innerhalb der einzelnen Gewinnarten durchzuführen. Danach ist ein Ausgleich zwischen den einzelnen Gewinnen gemäß Z 1 bis 3 vorzunehmen. Ein Vortrag von Verlusten ist in jedem Falle unzulässig.
+zusammen. Als Gewinn im Sinne der Z 1 gelten auch Ausschüttungen von inländischen Grundstücks-Gesellschaften (§§ 23 ff), soweit diese nicht auf Veräußerungsgewinne von Immobilienveräußerungen zurückzuführen sind. Gewinne von ausländischen Grundstücks-Gesellschaften (§§ 23 ff) sind unmittelbar dem Immobilienfonds zuzurechnen. Ein Ausgleich von Verlusten ist zunächst vorrangig innerhalb der einzelnen Gewinnarten durchzuführen. Danach ist ein Ausgleich zwischen den Gewinnen gemäß Z 1 und 2 vorzunehmen. Ein Vortrag von Verlusten ist in jedem Falle unzulässig.
 (3) Die Bewirtschaftungsgewinne errechnen sich aus den erhaltenen Erträgen für die entgeltliche Überlassung der jeweiligen Immobilien (Vermögen gemäß § 21) zuzüglich sonstiger Erträge aus der laufenden Bewirtschaftung, soweit diese nicht den Gewinnen gemäß Abs. 2 Z 2 und 3 zuzurechnen sind, abzüglich damit im Zusammenhang stehender Aufwendungen. Die Geltendmachung einer Abschreibung gemäß § 204 UGB für Wertminderung von Gebäuden ist unzulässig. Für Kosten, die durch Hintanhaltung oder Beseitigung von baulichen Schäden aus Abnutzung, Alterung und Witterungseinflüssen entstehen, ist eine Rücklage in Höhe von einem Zehntel bis zu einem Fünftel der Nettomieteinnahmen als Aufwand abzuziehen (Instandhaltungsrücklage). Eine Durchführung derartiger Maßnahmen ist kein gewinnmindernder Aufwand.
 (4) Aufwertungsgewinne sind 80% der Bewertungsdifferenzen auf der Grundlage korrekter Bewertungen gemäß § 29 abzüglich damit im Zusammenhang stehender Aufwendungen. Aufwendungen sind um 20% zu kürzen und dürfen nur insoweit abgezogen werden als keine Berücksichtigung bei Bewirtschaftungsgewinnen oder bei Wertpapier- und Liquiditätsgewinnen zu erfolgen hat. Dies gilt auch für Beteiligungen an Grundstücks-Gesellschaften (§§ 23 ff), deren Gewinne gemäß Abs. 2 nicht direkt dem Immobilienfonds zuzurechnen sind, soweit die Wertschwankungen auf Bewertungsdifferenzen im Sinne der vorangehenden Sätze zurückzuführen sind.
-(5) Wertpapier- und Liquiditätsgewinne sind Gewinne aus Zinsen von Vermögen gemäß den §§ 32 und 33.
+(5) Wertpapier- und Liquiditätsgewinne sind Erträge aus Vermögen gemäß den §§ 32 und 33.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40097986","since":"2008-05-08","amended_by":"BGBl. I Nr. 69/2008"} -->
@@ -413,7 +413,7 @@ verletzt, begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit ei
 § 39. Verletzt eine Depotbank Bestimmungen dieses Bundesgesetzes oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung oder eines Bescheides, so sind die §§ 70 Abs. 4 und 96 BWG mit der Maßgabe anzuwenden, dass an die Stelle des Konzessionsentzuges gemäß § 70 Abs. 4 Z 3 BWG, die Rücknahme der Bewilligung gemäß § 35 tritt.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40216190","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 40","id":"NOR40263489","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 **Steuern**
 § 40. (1)
@@ -443,7 +443,7 @@ durch Verordnung näher zu regeln.
 (4) Werden Anteilscheine oder Anteile an einem AIF in Immobilien nicht in tatsächlicher und rechtlicher Hinsicht an einen unbestimmten Personenkreis angeboten, und erfolgt eine Veranlagung, sind die Ausschüttungen oder als ausgeschüttet geltende Gewinne gemäß 14 Abs. 4 um ein Viertel zu erhöhen.
 (5) Bei der erstmaligen Anwendung der Abs. 1 bis 4 auf bereits bestehende Organismen sind der Ermittlung der dem § 14 Abs. 4 entsprechenden Aufwertungsgewinne die steuerlichen Anschaffungskosten der Immobilien zu Grunde zu legen, wobei § 30 Abs. 3 zweiter und dritter Satz des Einkommensteuergesetzes 1988 sinngemäß anzuwenden sind. Die bis zur erstmaligen Anwendung der Abs. 1 bis 4 entstandenen Aufwertungsgewinne können gleichmäßig auf das Jahr der erstmaligen Anwendung und die vier nächsten Geschäftsjahre verteilt werden.
 (6) Für Erträge, die nicht unter Abs. 1 Z 1 lit. a oder b fallen, gilt Folgendes:
-- 1. Für Einkünfte im Sinne des § 27 des Einkommensteuergesetzes 1988 sind § 186 Abs. 1 bis 4 und Abs. 6 und § 58 Abs. 2 zweiter Satz des Investmentfondsgesetzes 2011 sinngemäß anzuwenden.
+- 1. Für Einkünfte im Sinne des § 27 des Einkommensteuergesetzes 1988, auf die ein besonderer Steuersatz gemäß § 27a Abs. 1 des Einkommensteuergesetzes 1988 anwendbar ist, sind § 186 Abs. 1 bis 4 und Abs. 6 und § 58 Abs. 2 zweiter Satz des Investmentfondsgesetzes 2011 sinngemäß anzuwenden.
 - 2. Für andere Einkünfte ist § 186 Abs. 5 Z 2 bis 3 und Abs. 6 des Investmentfondsgesetzes 2011 sinngemäß anzuwenden.
 
 ## § 41
