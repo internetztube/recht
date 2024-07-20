@@ -734,7 +734,9 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (47) § 2 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2022 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (48) § 2 Abs. 3 Z 23, § 19 Abs. 1 und 5e sowie § 26b Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 treten mit 1. Februar 2023 in Kraft.
 (49) § 2 Abs. 3 Z 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2023 tritt mit 1. Juli 2023 in Kraft.
-(49) § 2 Abs. 3 Z 24, § 22b Abs. 1, § 22c Abs. 1 und § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2023 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(50) § 2 Abs. 3 Z 24, § 22b Abs. 1, § 22c Abs. 1 und § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2023 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(51) § 2 Abs. 1 Z 23 und Abs. 3 Z 21, § 18 Abs. 1, § 19 Abs. 1, 5 und 5f, § 22b Abs. 1, § 22c Abs. 1, § 22d Abs. 1 sowie § 26b Z 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2024 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(52) § 2 Abs. 1 bis 4, § 18 Abs. 1 sowie § 19 Abs. 1 und Abs. 5g in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 treten mit 17. Jänner 2025 in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40020515","since":"2001-08-08"} -->
