@@ -122,10 +122,10 @@ sowie die Privatzimmervermietung gemäß Art. III der BVGNovelle 1974, BGBl. Nr.
 (6) Jede Änderung der Angaben gemäß Abs. 2 und 3 ist der Arbeitnehmerin bzw. dem Arbeitnehmer unverzüglich, spätestens jedoch am Tag ihres Wirksamwerdens schriftlich mitzuteilen, es sei denn, die Änderung erfolgte durch Änderung von gesetzlichen Bestimmungen oder Normen der kollektiven Rechtsgestaltung, auf die gemäß Abs. 5 verwiesen wurde.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40260849","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
+<!-- {"label":"§ 6a","id":"NOR40264616","since":"2024-07-20"} -->
 
 **Nichtaushändigung eines Dienstscheins**
-§ 6a. Hat die Arbeitgeberin oder der Arbeitgeber der Arbeitnehmerin oder dem Arbeitnehmer den Dienstschein nach § 6 Abs. 1 bis 4 nicht ausgehändigt, ist die Arbeitgeberin oder der Arbeitgeber von der Bezirksverwaltungsbehörde mit Geldstrafe von 100 Euro bis zu 436 Euro zu bestrafen. Sind mehr als fünf Arbeitnehmerinnen oder Arbeitnehmer betroffen oder wurde die Arbeitgeberin oder die Arbeitgeber innerhalb der letzten drei Jahre vor der neuerlichen Übertretung nach dieser Bestimmung rechtskräftig bestraft, beträgt die Geldstrafe 500 Euro bis 2000 Euro. Unabhängig von der Anzahl der von der Verwaltungsübertretung betroffenen Arbeitnehmerinnen oder Arbeitnehmer begeht die Arbeitgeberin oder der Arbeitgeber eine einzige Verwaltungsübertretung. Stellt die Bezirksverwaltungsbehörde nach Einleitung des Strafverfahrens fest, dass die Arbeitgeberin oder der Arbeitgeber der Arbeitnehmerin oder dem Arbeitnehmer inzwischen nachweislich einen Dienstschein ausgehändigt hat und das Verschulden der Arbeitgeberin oder des Arbeitgebers gering ist, hat sie von der Verhängung einer Geldstrafe absehen.
+§ 6a. Hat die Arbeitgeberin oder der Arbeitgeber der Arbeitnehmerin oder dem Arbeitnehmer den Dienstschein nach § 6 Abs. 1 bis 4 nicht ausgehändigt, ist die Arbeitgeberin oder der Arbeitgeber von der Bezirksverwaltungsbehörde mit Geldstrafe von 100 Euro bis zu 436 Euro zu bestrafen. Sind mehr als fünf Arbeitnehmerinnen oder Arbeitnehmer betroffen oder wurde die Arbeitgeberin oder der Arbeitgeber innerhalb der letzten drei Jahre vor der neuerlichen Übertretung nach dieser Bestimmung rechtskräftig bestraft, beträgt die Geldstrafe 500 Euro bis 2000 Euro. Unabhängig von der Anzahl der von der Verwaltungsübertretung betroffenen Arbeitnehmerinnen oder Arbeitnehmer begeht die Arbeitgeberin oder der Arbeitgeber eine einzige Verwaltungsübertretung. Stellt die Bezirksverwaltungsbehörde nach Einleitung des Strafverfahrens fest, dass die Arbeitgeberin oder der Arbeitgeber der Arbeitnehmerin oder dem Arbeitnehmer inzwischen nachweislich einen Dienstschein ausgehändigt hat und das Verschulden der Arbeitgeberin oder des Arbeitgebers gering ist, hat sie von der Verhängung einer Geldstrafe abzusehen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40232626","since":"2021-07-01"} -->
@@ -4105,7 +4105,7 @@ Bei Berechnung der jährlichen Präventionszeiten für die jeweiligen Arbeitsst�
 (3) Durch die Abs. 1 und 2 werden die sich aus § 343 ergebenden Zustimmungsrechte des Betriebsrates nicht berührt.
 
 ## § 345
-<!-- {"label":"§ 345","id":"NOR40232964","since":"2021-07-01"} -->
+<!-- {"label":"§ 345","id":"NOR40264619","since":"2024-07-20","amended_by":"BGBl. I Nr. 110/2024"} -->
 
 **Betriebsvereinbarungen**
 § 345. (1) Betriebsvereinbarungen im Sinne des § 129 können in folgenden Angelegenheiten abgeschlossen werden:
@@ -4137,10 +4137,9 @@ Bei Berechnung der jährlichen Präventionszeiten für die jeweiligen Arbeitsst�
 - 26. Maßnahmen der betrieblichen Frauenförderung (Frauenförderpläne) sowie Maßnahmen zur besseren Vereinbarkeit von Betreuungspflichten und Beruf;
 - 27. Festlegung des Beginns und Verlängerung der Frist für die vorübergehende Beibehaltung des Zuständigkeitsbereiches (§ 306);
 - 28. Festlegung von Rahmenbedingungen für die Übertrittsmöglichkeit in das Abfertigungsrecht nach den §§ 86 bis 95 oder nach dem BMSVG;
-- 29. Festlegung von Rahmenbedingungen für Arbeit im Homeoffice.
+- 29. Festlegung von Rahmenbedingungen für Arbeit in Telearbeit.
 (2) Kommt in den in Abs. 1 Z 1 bis 8 bezeichneten Angelegenheiten zwischen Betriebsinhaberin bzw. Betriebsinhaber und Betriebsrat über den Abschluss, die Abänderung oder Aufhebung einer solchen Betriebsvereinbarung eine Einigung nicht zustande, so entscheidet insoweit eine Regelung durch Kollektivvertrag oder Satzung nicht vorliegt auf Antrag eines der Streitteile die land- und forstwirtschaftliche Schlichtungsstelle.
-(3) In Betrieben, in denen dauernd nicht mehr als 35 Arbeitnehmerinnen und Arbeitnehmer beschäftigt werden, ist Abs. 1 Z 9, in Betrieben, in denen dauernd weniger als 20 Arbeitnehmerinnen und Arbeitnehmer beschäftigt werden, auch Abs. 1 Z 6 nicht anzuwenden;
-- 29. Festlegung von Rahmenbedingungen für Arbeit im Homeoffice.
+(3) In Betrieben, in denen dauernd nicht mehr als 35 Arbeitnehmerinnen und Arbeitnehmer beschäftigt werden, ist Abs. 1 Z 9, in Betrieben, in denen dauernd weniger als 20 Arbeitnehmerinnen und Arbeitnehmer beschäftigt werden, auch Abs. 1 Z 6 nicht anzuwenden.
 
 ## § 346
 <!-- {"label":"§ 346","id":"NOR40232965","since":"2021-07-01"} -->
@@ -5085,7 +5084,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person der Täterin
 - 2. soweit sie dem Land zukommt, die Landesregierung.
 
 ## § 430
-<!-- {"label":"§ 430","id":"NOR40262526","since":"2024-07-05","amended_by":"BGBl. I Nr. 64/2024"} -->
+<!-- {"label":"§ 430","id":"NOR40264620","since":"2024-07-20","amended_by":"BGBl. I Nr. 110/2024"} -->
 
 **Inkrafttreten**
 § 430. (1) Dieses Bundesgesetz tritt mit 1. Juli 2021 in Kraft. Abweichend davon tritt § 107 mit 1. Oktober 2021 in Kraft und ist nur auf Kündigungen anzuwenden, die nach dem 30. September 2021 ausgesprochen werden.
@@ -5112,6 +5111,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person der Täterin
 (11) Das Inhaltsverzeichnis, die §§ 5, 6, 6a samt Überschrift, 12 Abs. 3 und 4, 64 Abs. 1, 66a Abs. 1 und 3 und 113 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2024 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 6 Abs. 1 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2024 gilt für ab diesem Zeitpunkt abgeschlossene Arbeitsverträge.
 (12) § 43 Abs. 4a, § 170 Abs. 2a, und § 180 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024 treten mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 (13) § 87 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024 tritt rückwirkend mit 1. September 2022 in Kraft und ist anzuwenden, wenn hinsichtlich der Arbeitnehmerin der in § 120 Z 3 ASVG festgelegte Zeitpunkt nach Ablauf des 31. August 2022 eintrat. Trat dieser Zeitpunkt vor dem Tag der Kundmachung des Bundesgesetzes BGBl. I Nr. 64/2024 ein, ist diese Bestimmung nur anwendbar, wenn ein Antrag nach § 800 Abs. 2 ASVG bewilligt wurde.
+(14) Das Inhaltsverzeichnis sowie § 13 samt Überschrift, § 257 Abs. 6 und § 345 Abs. 1 Z 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2024 treten mit 1. Jänner 2025 in Kraft. § 13 ist auf ab diesem Zeitpunkt neu geschlossene Telearbeitsvereinbarungen sowie auf bestehende Vereinbarungen gemäß § 13 Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 110/2024 anzuwenden. § 6a und § 345 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2024 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 431
 <!-- {"label":"§ 431","id":"NOR40233050","since":"2021-07-01"} -->
