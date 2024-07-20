@@ -164,7 +164,7 @@ language_status: "official"
 - 3. für den Verkehr auf solchen Eisenbahnen.
 
 ## § 9b
-<!-- {"label":"§ 9b","id":"NOR40078894","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 9b","id":"NOR40263657","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Stand der Technik**
 § 9b. Der Stand der Technik im Sinne dieses Bundesgesetzes ist der auf den einschlägigen wissenschaftlichen Erkenntnissen beruhende Entwicklungsstand fortschrittlicher technologischer Verfahren, Einrichtungen, Bau- und Betriebsweisen, deren Funktionstüchtigkeit erwiesen und erprobt ist. Bei der Bestimmung des Standes der Technik sind insbesondere vergleichbare Verfahren, Einrichtungen, Bau- oder Betriebsweisen heranzuziehen und die Verhältnismäßigkeit zwischen dem Aufwand für die nach der vorgesehenen Betriebsform erforderlichen technischen Maßnahmen und dem dadurch bewirkten Nutzen für die jeweils zu schützenden Interessen zu berücksichtigen.
@@ -217,7 +217,7 @@ language_status: "official"
 so ist vorher die Entscheidung des Bundesministers für Verkehr, Innovation und Technologie einzuholen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40241077","since":"2021-12-31","amended_by":"BGBl. I Nr. 231/2021"} -->
+<!-- {"label":"§ 12","id":"NOR40263658","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Behördenzuständigkeit**
 § 12. (1) Soweit sich aus diesem Bundesgesetz keine Zuständigkeit der Bundesministerin/des Bundesministers für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, der Schienen-Control Kommission oder der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH oder einer Bezirksverwaltungsbehörde ergibt, ist der Landeshauptmann als Behörde zuständig für alle Angelegenheiten der Nebenbahnen, Straßenbahnen und nicht-öffentlichen Eisenbahnen einschließlich des Verkehrs auf all diesen Eisenbahnen.
@@ -309,7 +309,7 @@ einen Staatskommissär entsenden, der über die von ihm gemachten Wahrnehmungen 
 § 14b. Die Konzession ist für eine bestimmte, unter Bedachtnahme auf das öffentliche Interesse an der geplanten Eisenbahn zu bemessende Zeit zu verleihen. Diese Zeit läuft ab dem Tage der Betriebseröffnung der ersten Teilstrecke. In der Konzession ist eine angemessene Betriebseröffnungsfrist festzusetzen.
 
 ## § 14c
-<!-- {"label":"§ 14c","id":"NOR40078905","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 14c","id":"NOR40263659","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Erwerb einer Eisenbahn**
 § 14c. Dem Erwerber einer öffentlichen Eisenbahn ist auf Antrag eine neue Konzession für die restliche Dauer der ursprünglichen zu verleihen, wenn die Voraussetzungen für die Verleihung der Konzession gegeben sind.
@@ -378,7 +378,7 @@ beizulegen ist auch der aktuelle Lagebericht; gesondert darzustellen sind:
 (2) Diese Voraussetzungen müssen während der gesamten Dauer der Verkehrsgenehmigung vorliegen.
 
 ## § 15c
-<!-- {"label":"§ 15c","id":"NOR40216400","since":"2019-07-23","amended_by":"BGBl. I Nr. 60/2019"} -->
+<!-- {"label":"§ 15c","id":"NOR40263660","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Zuverlässigkeit**
 § 15c. Bedenken gegen die Zuverlässigkeit des Antragstellers bestehen jedenfalls dann, wenn
@@ -441,7 +441,7 @@ erlassen worden ist; schwerwiegend sind dabei auch Verstöße, die durch den Ums
 - 8. dem Sanierungsplan vom Insolvenzgericht die Bestätigung versagt wurde.
 
 ## § 15j
-<!-- {"label":"§ 15j","id":"NOR40241080","since":"2021-12-31","amended_by":"BGBl. I Nr. 231/2021"} -->
+<!-- {"label":"§ 15j","id":"NOR40263661","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Mitteilungspflichten**
 § 15j. (1) Die Behörde hat die Erteilung, die Aussetzung, die Entziehung, die Einschränkung oder sonstige Änderungen der Verkehrsgenehmigung unverzüglich der Eisenbahnagentur der Europäischen Union mitzuteilen.
@@ -515,7 +515,7 @@ erlassen worden ist; schwerwiegend sind dabei auch Verstöße, die durch den Ums
 - 3. mit dem Tod oder sonstigem Erlöschen der Rechtspersönlichkeit des Inhabers der Verkehrskonzession.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40176424","since":"2015-11-27","amended_by":"BGBl. I Nr. 137/2015"} -->
+<!-- {"label":"§ 17","id":"NOR40263662","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **4. Hauptstück**
 **Genehmigung für nicht-öffentliche Eisenbahnen**
@@ -577,7 +577,7 @@ erlassen worden ist; schwerwiegend sind dabei auch Verstöße, die durch den Ums
 § 18d. Bei vorübergehenden Störungen des Betriebes einer öffentlichen Eisenbahn oder bei einer Einstellung aus Sicherheitsgründen (§ 19b) ist ein zur Erbringung von Eisenbahnverkehrsdiensten auf öffentlichen Eisenbahnen berechtigtes Eisenbahnunternehmen während dieses Zeitraumes berechtigt, den allgemeinen Personen-, Reisegepäck- oder Güterverkehr mit Fahrzeugen durchzuführen, die nicht an Schienen gebunden sind.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40228445","since":"2020-12-23","amended_by":"BGBl. I Nr. 143/2020"} -->
+<!-- {"label":"§ 19","id":"NOR40263663","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **6. Hauptstück**
 **Pflichten des Eisenbahnunternehmens**
@@ -598,7 +598,7 @@ und hat diesbezüglich die notwendigen Vorkehrungen zu treffen.
 (6) In Verzeichnissen zu Verordnungen gemäß Abs. 4 und 5 können, soweit Dokumentationen über ihren vollständigen Inhalt vorliegen und diese Dokumentationen für jedermann gleichermaßen zugänglich sind, österreichische und internationale Normen, technische Spezifikationen, technische Regelungen oder sonstige technische Vorschriften angeführt werden, bei deren Anwendung davon auszugehen ist, dass den grundlegenden Anforderungen nach dem Stand der Technik entsprochen wird oder die bei der Beurteilung, ob dem entsprochen wird, wichtig oder hilfreich sind. Diese Verzeichnisse können durch Kundmachung des Bundesministers für Verkehr, Innovation und Technologie dem aktuellen Stand angepasst werden.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40228446","since":"2020-12-23","amended_by":"BGBl. I Nr. 143/2020"} -->
+<!-- {"label":"§ 19a","id":"NOR40263664","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Regelmäßig wiederkehrende Überprüfungen**
 § 19a. (1) Eisenbahnunternehmen, die über kein zertifiziertes oder genehmigtes Sicherheitsmanagementsystem im Sinne des 11. Teiles verfügen, haben durch akkreditierte Konformitätsbewertungsstellen im Rahmen des fachlichen Umfanges ihrer Akkreditierung, Ziviltechniker, jeweils im Rahmen ihrer Befugnisse, Technische Büros-Ingenieurbüros im Rahmen ihrer Fachgebiete oder durch im Verzeichnis gemäß § 40 geführte Personen, jeweils im Rahmen ihres eisenbahntechnischen Fachgebietes, in einem Zeitraum von jeweils fünf Jahren regelmäßig wiederkehrend prüfen zu lassen, ob Eisenbahnanlagen, Betriebsmittel einschließlich der Schienenfahrzeuge und sonstiges Zugehör den Bestimmungen dieses Bundesgesetzes, den auf Grund dieses Bundesgesetzes erlassenen Verordnungen und den auf Grund dieses Bundesgesetzes erlassenen eisenbahnrechtlichen Baugenehmigungs-, Bauartgenehmigungs- und Betriebsbewilligungsbescheiden noch entsprechen. Über jede wiederkehrende Prüfung ist eine der Behörde vorzulegende Prüfbescheinigung auszustellen, die insbesondere festgestellte Mängel und Vorschläge zu deren Behebung zu enthalten hat.
@@ -641,7 +641,7 @@ gegenüber der Behörde zur Empfangnahme von Dokumenten zu bevollmächtigen und 
 § 20a. Zwischen der Eisenbahn und ihrer Umgebung sind vom Eisenbahnunternehmen auf seine Kosten Einfriedungen oder Schutzbauten herzustellen, zu erhalten und zu erneuern, soweit dies aus Sicherheitsgründen erforderlich ist. Ob dieses Erfordernis vorliegt, wird im eisenbahnrechtlichen Baugenehmigungsverfahren festgestellt. Erweist sich später eine Abweichung vom bestehenden Zustand als erforderlich, so hat die Kosten der Herstellung, Erhaltung und Erneuerung zu tragen, wer sie verursacht hat. Diese Bestimmungen finden keine Anwendung, soweit eine andere Vereinbarung besteht oder getroffen wird.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40176428","since":"2015-11-27","amended_by":"BGBl. I Nr. 137/2015"} -->
+<!-- {"label":"§ 21","id":"NOR40263665","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Betriebsleiter**
 § 21. (1) Ein zum Bau und zum Betrieb von Eisenbahnen berechtigtes Eisenbahnunternehmen hat einen Betriebsleiter zu bestellen, der für die Sicherheit und Ordnung des Betriebes der Eisenbahn einschließlich der Eisenbahnanlagen, Betriebsmittel und des sonstigen Zugehörs sowie des Betriebes von Schienenfahrzeugen auf der Eisenbahn verantwortlich ist.
@@ -708,10 +708,10 @@ schriftliche Auskunft über die im Register enthaltenen Daten und Angaben erteil
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 25/2010)
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40176431","since":"2015-11-27","amended_by":"BGBl. I Nr. 137/2015"} -->
+<!-- {"label":"§ 22a","id":"NOR40263518","since":"2024-07-20","amended_by":"BGBl. I Nr. 114/2024"} -->
 
 **Tarife samt Bedingungen**
-§ 22a. Die Tarife für die Erbringung von Eisenbahnverkehrsdiensten im Personenverkehr auf Hauptbahnen und vernetzten Nebenbahnen haben die Beförderungsbedingungen einschließlich der Entschädigungsbedingungen insbesondere gemäß dem Eisenbahn-Beförderungs- und Fahrgastrechtegesetz (EisbBFG), BGBl. I Nr. 40/2013, und der Verordnung (EG) Nr. 1371/2007 über die Rechte und Pflichten der Fahrgäste im Eisenbahnverkehr, ABl. Nr. L 315 vom 03.12.2007 S 14, zu enthalten.
+§ 22a. Die Tarife für die Erbringung von Eisenbahnverkehrsdiensten im Personenverkehr auf Hauptbahnen und vernetzten Nebenbahnen haben die Beförderungsbedingungen einschließlich der Entschädigungsbedingungen insbesondere gemäß dem Eisenbahn-Beförderungs- und Fahrgastrechtegesetz (EisbBFG), BGBl. I Nr. 40/2013, und der Verordnung (EU) 2021/782 über die Rechte und Pflichten der Fahrgäste im Eisenbahnverkehr, ABl. Nr. L 172 vom 17.05.2021 S. 1, zu enthalten.
 
 ## § 22b
 <!-- {"label":"§ 22b","id":"NOR40176432","since":"2015-11-27","amended_by":"BGBl. I Nr. 137/2015"} -->
@@ -723,10 +723,10 @@ schriftliche Auskunft über die im Register enthaltenen Daten und Angaben erteil
 (4) Die Pflichten gemäß Abs. 1, Abs. 2 und Abs. 3 treffen auch die Verkehrsverbundorganisationsgesellschaften bezüglich der im jeweiligen Verkehrsverbund geltenden Tarife.
 
 ## § 22c
-<!-- {"label":"§ 22c","id":"NOR40216423","since":"2019-07-23","amended_by":"BGBl. I Nr. 60/2019"} -->
+<!-- {"label":"§ 22c","id":"NOR40263519","since":"2024-07-20","amended_by":"BGBl. I Nr. 114/2024"} -->
 
 **Notfallpläne für die Hilfeleistungserbringung**
-§ 22c. Eisenbahnverkehrsunternehmen haben für den Fall, dass bei Erbringung von Personenverkehrsdiensten größere Störungen auftreten, Notfallpläne für die Erbringung von Hilfeleistungen für Fahrgäste im Sinne des Art. 18 der Verordnung (EG) Nr. 1371/2007 aufzustellen und sicherzustellen, dass diese Pläne ordnungsgemäß aufeinander abgestimmt sind.
+§ 22c. Eisenbahnverkehrsunternehmen haben für den Fall, dass bei Erbringung von Personenverkehrsdiensten größere Störungen auftreten, Notfallpläne für die Erbringung von Hilfeleistungen für Fahrgäste im Sinne des Art. 20 der Verordnung (EU) 2021/782 aufzustellen und sicherzustellen, dass diese Pläne ordnungsgemäß aufeinander abgestimmt sind.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40078948","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
@@ -770,7 +770,7 @@ schriftliche Auskunft über die im Register enthaltenen Daten und Angaben erteil
 (6) Wird die dauernde Einstellung des Betriebes einer Eisenbahn oder eines Streckenteiles derselben bewilligt, so hat die Behörde gleichzeitig die Konzession insoweit für erloschen zu erklären.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40134555","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
+<!-- {"label":"§ 29","id":"NOR40263666","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Auflassung einer Eisenbahn**
 § 29. (1) Dauernd betriebseingestellte Eisenbahnen oder dauernd betriebseingestellte Teile einer Eisenbahn sind aufzulassen, sofern sie nicht weiterhin dafür vorgesehen sind, ganz oder teilweise, unmittelbar oder mittelbar der Abwicklung oder der Sicherung des Betriebes einer Eisenbahn, des Betriebes von Schienenfahrzeugen auf einer Eisenbahn oder des Verkehrs auf einer Eisenbahn zu dienen. Solange nicht aufgelassen ist, gilt § 19 Abs. 2 auch für den Inhaber der dauernd betriebseingestellten Eisenbahn oder des dauernd betriebseingestellten Teiles einer Eisenbahn. Der Inhaber der aufzulassenden Eisenbahn oder von aufzulassenden Teilen einer Eisenbahn hat der im Abs. 2 angeführten Behörde anzuzeigen, welche Eisenbahnanlagen er zu beseitigen beabsichtigt und die Vorkehrungen anzuzeigen, die er im Hinblick auf die Belange der öffentlichen Sicherheit und zur Vermeidung von Schäden an öffentlichem oder privatem Gut zu treffen beabsichtigt, die durch die aufzulassende Eisenbahn oder von aufzulassenden Teilen einer Eisenbahn verursacht werden könnten.
@@ -880,7 +880,7 @@ schriftliche Auskunft über die im Register enthaltenen Daten und Angaben erteil
 (2) Abs. 1 gilt nicht, wenn der Verfassungsgerichtshof oder Verwaltungsgerichtshof einer Beschwerde, die zur Aufhebung des Baugenehmigungsbescheides geführt hat, die aufschiebende Wirkung zuerkannt hat.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40228452","since":"2020-12-23","amended_by":"BGBl. I Nr. 143/2020"} -->
+<!-- {"label":"§ 32","id":"NOR40263667","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **2. Abschnitt**
 **Bauartgenehmigung**
@@ -893,7 +893,7 @@ schriftliche Auskunft über die im Register enthaltenen Daten und Angaben erteil
 - 2. die in einem anderen Staat behördlich oder in einer sonst in diesem Staat zulässigen Form zugelassen sind.
 
 ## § 32a
-<!-- {"label":"§ 32a","id":"NOR40176436","since":"2015-11-27","amended_by":"BGBl. I Nr. 137/2015"} -->
+<!-- {"label":"§ 32a","id":"NOR40263669","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Antrag**
 § 32a. (1) Die Erteilung der Bauartgenehmigung ist bei der Behörde unter Beigabe eines Bauentwurfes in dreifacher Ausfertigung zu beantragen.
@@ -910,7 +910,7 @@ schriftliche Auskunft über die im Register enthaltenen Daten und Angaben erteil
 - 6. sonstigen Personen mit Hauptwohnsitz (Sitz) in anderen Mitgliedstaaten der Europäischen Union, in anderen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum und in der Schweizerischen Eidgenossenschaft, wenn diese Personen in diesen Staaten zur Erstattung von Gutachten im Bereich der Schienenfahrzeugtechnik in Zulassungsverfahren bestellt werden dürfen.
 
 ## § 32b
-<!-- {"label":"§ 32b","id":"NOR40078966","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 32b","id":"NOR40263670","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Genehmigungsvoraussetzungen**
 § 32b. (1) Die Bauartgenehmigung ist zu erteilen, wenn ein in Betrieb zu nehmendes Schienenfahrzeug oder ein in Betrieb zu nehmendes, verändertes Schienenfahrzeug dem Stand der Technik zum Zeitpunkt der Einbringung des verfahrenseinleitenden Antrages bei der Behörde unter Berücksichtigung der Sicherheit und Ordnung des Betriebes der Eisenbahn, des Betriebes anderer Schienenfahrzeuge auf der Eisenbahn und des Verkehrs auf der Eisenbahn, auf der es betrieben werden soll, entspricht.
@@ -918,26 +918,26 @@ schriftliche Auskunft über die im Register enthaltenen Daten und Angaben erteil
 (3) Für die Inbetriebnahme gebrauchter ausländischer Schienenfahrzeuge ist abweichend von Abs. 1 eine Bauartgenehmigung auch dann zu erteilen, wenn dem Stand der Technik nicht zum Zeitpunkt der Einbringung des verfahrenseinleitenden Antrages, sondern zum Zeitpunkt seiner erstmaligen Zulassung im Ausland entsprochen ist, und durch Vorkehrungen sichergestellt wird, dass trotz Abweichung vom Stand der Technik zum Zeitpunkt der Einbringung des verfahrenseinleitenden Antrages die Sicherheit und Ordnung des Betriebes der Eisenbahn, des Betriebes anderer Schienenfahrzeuge auf der Eisenbahn und des Verkehrs auf der Eisenbahn, auf der es betrieben werden soll, gewährleistet sind.
 
 ## § 32c
-<!-- {"label":"§ 32c","id":"NOR40078967","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 32c","id":"NOR40263671","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Berechtigungen**
 § 32c. (1) In der Bauartgenehmigung ist festzulegen, auf welchen Arten von öffentlichen oder nicht-öffentlichen Eisenbahnen und gegebenenfalls unter welchen Bedingungen das von der Bauartgenehmigung erfasste Schienenfahrzeug uneingeschränkt oder eingeschränkt betrieben werden darf.
 (2) Die Bauartgenehmigung berechtigt für sich, noch vor Erteilung einer Betriebsbewilligung, zur Inbetriebnahme der von der Bauartgenehmigung erfassten Schienenfahrzeuge außerhalb von Beförderungen im allgemeinen Personen-, Reisegepäck- oder Güterverkehr.
 
 ## § 32d
-<!-- {"label":"§ 32d","id":"NOR40078968","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 32d","id":"NOR40263672","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Befristung in der Bauartgenehmigung**
 § 32d. In der Bauartgenehmigung ist unter Berücksichtigung der zu erwartenden Entwicklung des Standes der Technik eine angemessene Frist festzusetzen, innerhalb der Schienenfahrzeuge, veränderte Schienenfahrzeuge oder gebrauchte ausländische Schienenfahrzeuge der Bauartgenehmigung entsprechend in Betrieb genommen werden dürfen. Sofern in der Zwischenzeit keine Änderung des Standes der Technik eingetreten ist, hat die Behörde auf rechtzeitig gestellten Antrag diese Frist für einen solchen Zeitraum zu verlängern, innerhalb dessen keine maßgebliche Änderung des Standes der Technik zu erwarten ist.
 
 ## § 32e
-<!-- {"label":"§ 32e","id":"NOR40078969","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 32e","id":"NOR40263673","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Befristete Erprobung von Schienenfahrzeugen**
 § 32e. Im Ermittlungsverfahren kann die Behörde insbesondere auch anordnen, dass eine zeitlich befristete Erprobung gebauter oder veränderter Schienenfahrzeuge sowie bestehender gebrauchter ausländischer Schienenfahrzeuge außerhalb von Beförderungen im allgemeinen Personen-, Reisegepäck- oder Güterverkehr zu erfolgen hat, sofern dies für eine ausreichende Beurteilung der Erfordernisse der Sicherheit und Ordnung des Betriebes dieser Schienenfahrzeuge notwendig erscheint. Dabei kann die Behörde die näheren Kriterien für die Erprobung festlegen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40078970","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 33","id":"NOR40263674","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **2. Unterabschnitt**
 **Eisenbahnsicherungstechnische Einrichtungen**
@@ -1047,7 +1047,7 @@ Voraussetzung ist, dass diese Bauten, Veränderungen, Inbetriebnahmen und Abtrag
 - 5. natürliche Personen, die für die Erstattung von Gutachten der erforderlichen Art im Allgemeinen beeidet sind.
 
 ## § 40a
-<!-- {"label":"§ 40a","id":"NOR40078996","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 40a","id":"NOR40263675","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Vorarbeiten**
 § 40a. (1) Zur Durchführung von Vorarbeiten zur Ausarbeitung eines Bauentwurfes für neue oder für die Veränderung bestehender Eisenbahnen oder Eisenbahnanlagen erhält der Bauherr das Recht, auf fremden Liegenschaften die zur Vorbereitung des Bauvorhabens erforderlichen Arbeiten unter möglichster Schonung fremder Rechte und Interessen vorzunehmen oder von einem Beauftragten vornehmen zu lassen. Er hat den hiedurch verursachten Schaden zu ersetzen.
@@ -1061,7 +1061,7 @@ Voraussetzung ist, dass diese Bauten, Veränderungen, Inbetriebnahmen und Abtrag
 § 40b. Der Bund kann durch den Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen eine Haupt- oder Nebenbahn, soweit keine andere Vereinbarung getroffen ist, nach den sinngemäß anzuwendenden Bestimmungen des Eisenbahn-Enteignungsentschädigungsgesetzes, BGBl. Nr. 71/1954, einlösen, wenn dies aus öffentlichen Verkehrsinteressen erforderlich ist.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40228483","since":"2020-12-23","amended_by":"BGBl. I Nr. 143/2020"} -->
+<!-- {"label":"§ 41","id":"NOR40263676","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Ausländische Rechtsakte**
 § 41. In anderen Mitgliedstaaten der Europäischen Union, in anderen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweizer Eidgenossenschaft erteilte Genehmigungen, Bewilligungen oder sonstige für die Ausübung der Zugangsrechte erforderliche Rechtsakte, die inhaltlich den nach diesem Bundesgesetz erforderlichen entsprechen, werden letzteren gleichgehalten; ausgenommen davon sind einer Sicherheitsbescheinigung Teil B, einer nach dem 31. Oktober 2020 erteilten Genehmigung für das Inverkehrbringen von Schienenfahrzeugen und einer nach dem 31. Oktober 2020 erteilten Fahrzeugtypengenehmigung entsprechende Genehmigungen, Bewilligungen oder sonstige Rechtsakte. Darüber hinaus können ausländische Genehmigungen, Bewilligungen oder sonstige für die Ausübung der Zugangsrechte erforderliche Rechtsakte, soweit hiefür nicht staatsvertragliche Regelungen bestehen, auf Antrag mit Bescheid der Behörde anerkannt werden, wenn der Antragsteller einen zugrunde liegenden gleichwertigen Sicherheitsstandard belegt. Demgemäß gleichzuhaltende oder mit Bescheid anerkannte ausländische Genehmigungen, Bewilligungen oder sonstige Rechtsakte ersetzen die inhaltlich entsprechenden nach diesem Bundesgesetz erforderlichen Genehmigungen, Bewilligungen oder sonstigen Rechtsakte.
@@ -1102,7 +1102,7 @@ Voraussetzung ist, dass diese Bauten, Veränderungen, Inbetriebnahmen und Abtrag
 (3) Bei Anlagen in der Umgebung bestehender Eisenbahnen trifft die Verpflichtung zur zündungssicheren Herstellung sowie Erhaltung und Erneuerung die Besitzer der Anlagen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40079002","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 44","id":"NOR40263677","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Beseitigung eines verbotswidrigen Zustandes**
 § 44. Die Bezirksverwaltungsbehörde hat auf Antrag des Eisenbahnunternehmens die Beseitigung eines
@@ -1111,7 +1111,7 @@ Voraussetzung ist, dass diese Bauten, Veränderungen, Inbetriebnahmen und Abtrag
 herbeigeführten Zustandes anzuordnen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40079003","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 45","id":"NOR40263678","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Beseitigung eingetretener Gefährdungen**
 § 45. Die innerhalb des Gefährdungsbereiches durch Naturereignisse (wie Lawinen, Erdrutsch, natürlicher Pflanzenwuchs) eingetretenen Gefährdungen der Eisenbahn (§ 43 Abs. 1) sind vom Eisenbahnunternehmen zu beseitigen. Wenn der Verfügungsberechtigte hiezu seine Zustimmung verweigert, so hat ihm die Bezirksverwaltungsbehörde auf Antrag des Eisenbahnunternehmens die Duldung der Beseitigung aufzutragen.
@@ -1158,7 +1158,7 @@ herbeigeführten Zustandes anzuordnen.
 § 47c. Der Bundesminister für Verkehr, Innovation und Technologie kann für alle oder für einzelne Arten von Eisenbahnen durch Verordnung Vorschriften erlassen, in denen das zum Schutze der Eisenbahnanlagen, des Betriebes einer Eisenbahn, des Betriebes von Schienenfahrzeugen auf einer Eisenbahn und des Verkehrs auf einer Eisenbahn gebotene Verhalten (§§ 43 Abs. 1, 46, 47, 47a und 47b) näher bestimmt wird.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40117171","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 48","id":"NOR40263679","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **4. Teil**
 **Kreuzungen mit Verkehrswegen, Eisenbahnübergänge**
@@ -1187,7 +1187,7 @@ und demgemäß in die Kostenteilungsmasse einzubeziehen sind und in welchem Ausm
 (3) Der Bundesminister für Verkehr, Innovation und Technologie kann zwecks möglichster Hintanhaltung von Gefährdungen im Verkehr durch Verordnung Vorschriften über das Verhalten bei Annäherung an schienengleiche Eisenbahnübergänge und bei Übersetzung solcher Übergänge sowie über die Beachtung der den schienengleichen Eisenbahnübergang sichernden Verkehrszeichen erlassen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40138946","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 50","id":"NOR40263680","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Bildverarbeitende technische Einrichtungen**
 § 50. (1) Für Zwecke der automationsunterstützten Feststellung einer entgegen einer Verordnung nach § 49 Abs. 3 im Bereich von schienengleichen Eisenbahnübergängen durch Verkehrsteilnehmer begangenen
@@ -1245,7 +1245,7 @@ Diese Unternehmen und die Antragsteller haben hiebei die Pflichten auf Grund des
 (2) Die Zuständigkeiten des Kartellgerichtes bleiben unberührt.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40176446","since":"2015-11-27","amended_by":"BGBl. I Nr. 137/2015"} -->
+<!-- {"label":"§ 54","id":"NOR40263681","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **6. Teil**
 **Regulierung des Schienenverkehrsmarktes**
@@ -1303,7 +1303,7 @@ Voraussetzung für eine solche Ausnahme ist das Vorliegen einer Entscheidung der
 (7) Werden die Bestimmungen über die getrennte Rechnungsführung (Abs. 2 bis 4) nicht eingehalten, ist den betreffenden Eisenbahnverkehrsunternehmen und integrierten Eisenbahnunternehmen von der Schienen-Control Kommission bescheidmäßig die Herstellung einer gesetzeskonformen Rechnungsführung aufzutragen.
 
 ## § 55a
-<!-- {"label":"§ 55a","id":"NOR40176511","since":"2015-11-27","amended_by":"BGBl. I Nr. 137/2015"} -->
+<!-- {"label":"§ 55a","id":"NOR40263683","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Leitstrategie für den Ausbau der Eisenbahninfrastruktur**
 § 55a. (1) Der Bundesminister für Verkehr, Innovation und Technologie hat eine Leitstrategie zu veröffentlichen, wie die Eisenbahninfrastruktur im österreichischen Eisenbahnsystem der Haupt- und vernetzten Nebenbahnen mit Hilfe öffentlicher Mittel ausgestaltet werden soll, um auf der Grundlage einer dauerhaft tragfähigen Finanzierung dem künftigen Mobilitätsbedarf im Hinblick auf die Instandhaltung, die Erneuerung und den Ausbau der Eisenbahninfrastruktur gerecht zu werden. Überdies soll auf die allgemeinen Erfordernisse für das Eisenbahnsystem der Europäischen Union einschließlich der Zusammenarbeit mit benachbarten Drittstaaten Bedacht genommen werden.
@@ -1348,7 +1348,7 @@ Voraussetzung für eine solche Ausnahme ist das Vorliegen einer Entscheidung der
 (4) Die Mobilität der Personen, die mit der Wahrnehmung wesentlicher Funktionen betraut sind, darf nicht zu Interessenkonflikten führen.
 
 ## § 55e
-<!-- {"label":"§ 55e","id":"NOR40216426","since":"2019-07-23","amended_by":"BGBl. I Nr. 60/2019"} -->
+<!-- {"label":"§ 55e","id":"NOR40263684","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Unparteilichkeit hinsichtlich Verkehrsmanagement und Instandhaltungsplanung**
 § 55e. (1) Eisenbahninfrastrukturunternehmen haben ihre Aufgaben im Zusammenhang mit dem Verkehrsmanagement und der Instandhaltungsplanung auf transparente und diskriminierungsfreie Weise auszuführen; diesbezüglich entscheidungsbefugte Personen müssen frei von Interessenkonflikten sein.
@@ -1389,7 +1389,7 @@ Vor dem 24. Dezember 2016 gewährte Darlehen zwischen rechtlichen Einheiten eine
 (4) Die gemäß Abs. 1 und 2 abgeschlossenen Verträge hat das Eisenbahninfrastrukturunternehmen der Schienen-Control Kommission innerhalb eines Monats nach Vertragsabschluss vorzulegen.
 
 ## § 55h
-<!-- {"label":"§ 55h","id":"NOR40241113","since":"2021-12-31","amended_by":"BGBl. I Nr. 231/2021"} -->
+<!-- {"label":"§ 55h","id":"NOR40263685","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Wahrnehmung von Funktionen durch verschiedene Eisenbahninfrastrukturunternehmen**
 § 55h. (1) Es ist zulässig, dass die mit dem Bau und dem Betrieb von Eisenbahnen verbundenen Funktionen nicht nur von einem einzigen Eisenbahninfrastrukturunternehmens, sondern auch von verschiedenen Eisenbahninfrastrukturunternehmen, einschließlich Parteien öffentlich-privater Partnerschaften, auf Grundlage eines schriftlichen Kooperationsvertrages wahrgenommen werden dürfen, soferne all diese den Anforderungen der §§ 55c bis 55f genügen.
@@ -1440,7 +1440,7 @@ Vor dem 24. Dezember 2016 gewährte Darlehen zwischen rechtlichen Einheiten eine
 (2) Fahrwegkapazität ist die Möglichkeit, für einen Teil der Eisenbahninfrastruktur für einen bestimmten Zeitraum begehrte Zugtrassen einzuplanen, wobei unter Zugtrasse die Fahrwegkapazität zu verstehen ist, die erforderlich ist, damit ein Zug zu einer bestimmten Zeit zwischen zwei Orten verkehren kann.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40216403","since":"2019-07-23","amended_by":"BGBl. I Nr. 60/2019"} -->
+<!-- {"label":"§ 57","id":"NOR40263686","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Zugangsberechtigte**
 § 57. (1) Zugangsberechtigte sind:
@@ -1611,7 +1611,7 @@ Zusätzlich ist in diesem Abschnitt im Einzelnen anzugeben, welche Maßnahmen ge
 (6) Eisenbahninfrastrukturunternehmen haben der Schienen-Control Kommission das Unternehmen bzw. die andere geeignete Stelle bekannt zu geben, an das bzw. an die sie die mit der Funktion einer entgelterhebenden Stelle verbundenen Aufgaben ganz oder teilweise vertraglich übertragen haben.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40241090","since":"2021-12-31","amended_by":"BGBl. I Nr. 231/2021"} -->
+<!-- {"label":"§ 63","id":"NOR40263687","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **2. Abschnitt**
 **Zuweisung von Fahrwegkapazität**
@@ -1656,7 +1656,7 @@ Zusätzlich ist in diesem Abschnitt im Einzelnen anzugeben, welche Maßnahmen ge
 (8) Inländische Zuweisungsstellen haben für Zwecke der netzübergreifenden Zuweisung von Fahrwegkapazität sicherzustellen, dass sich ein Fahrwegkapazitätsberechtigter an eine einzige Anlaufstelle wenden kann. Diese Anlaufstelle kann eine der beteiligten Zuweisungsstellen oder eine von den Zuweisungsstellen gemeinsam eingerichtete Stelle sein.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40228488","since":"2020-12-23","amended_by":"BGBl. I Nr. 143/2020"} -->
+<!-- {"label":"§ 65","id":"NOR40263688","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Netzfahrplanerstellung**
 § 65. (1) Sämtliche geplante Zugbewegungen und Bewegungen des rollenden Materials auf von Zugangsrechten betroffenen Eisenbahninfrastrukturen sind in einem Netzfahrplan, der von der Zuweisungsstelle einmal im Kalenderjahr zu erstellen ist, festzulegen. Das jeweilige zeitliche Intervall der Netzfahrpläne ist im Rahmen der Zusammenarbeit der Zuweisungsstellen unter Berücksichtigung unionsrechtlicher Festlegungen einvernehmlich festzusetzen. Sollte eine solche einvernehmliche Festlegung nicht zustande kommen, ist dieses Intervall durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie festzusetzen.
@@ -2100,17 +2100,18 @@ Zugang zu diesen Anschlussbahnen zwecks Erbringung von Eisenbahnverkehrsdiensten
 (Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 137/2015)
 
 ## § 78a
-<!-- {"label":"§ 78a","id":"NOR40176482","since":"2015-11-27","amended_by":"BGBl. I Nr. 137/2015"} -->
+<!-- {"label":"§ 78a","id":"NOR40263520","since":"2024-07-20","amended_by":"BGBl. I Nr. 114/2024"} -->
 
 **Außergerichtliche Streitbeilegung mit Kunden**
-§ 78a. (1) Unbeschadet der Zuständigkeit der ordentlichen Gerichte oder der Behörden können Gebietskörperschaften, Interessenvertretungen und Kunden Beschwerden in Streit- bzw. Beschwerdefällen, welche die Beförderung von Fahrgästen, Reisegepäck oder Gütern auf Haupt- und Nebenbahnen betreffen und die mit einem Eisenbahnunternehmen oder mit einer Verkehrsverbundorganisationsgesellschaft, sofern sie im Zusammenhang mit derartigen Eisenbahnverkehrsdiensten stehen, nicht befriedigend gelöst worden sind, bei der Agentur für Passagier- und Fahrgastrechte einbringen. Sie hat die von Gebietskörperschaften und Interessenvertretungen eingebrachten Beschwerden im Einzelnen zu behandeln. Die von Kunden eingebrachten Beschwerden von grundsätzlicher Bedeutung oder überdurchschnittlicher Häufung gleich gelagerter Beschwerden können zusammenfassend behandelt werden.
-(2) Unbeschadet der Zuständigkeit der ordentlichen Gerichte oder der Behörden können Gebietskörperschaften, Interessenvertretungen und Fahrgäste insbesondere auch Beschwerden wegen behaupteter Verstöße gegen anzuwendende Bestimmungen der Verordnung (EG) Nr. 1371/2007 über die Rechte und Pflichten der Fahrgäste im Eisenbahnverkehr, ABl. Nr. L 315 vom 03.12.2007 S. 14 in der jeweils geltenden Fassung, oder des Eisenbahn-Beförderungs- und Fahrgastrechtegesetzes, sowie wegen behaupteter rechtswidriger Regelungen in den Beförderungsbedingungen einschließlich der Entschädigungsbedingungen (§ 22a) bei der Agentur für Passagier- und Fahrgastrechte einbringen. Diese Beschwerden sind im Einzelnen zu behandeln.
+§ 78a. (1) Unbeschadet der Zuständigkeit der ordentlichen Gerichte können Interessenvertretungen und Kunden Beschwerden in Streit- bzw. Beschwerdefällen, welche die Beförderung von Fahrgästen und Reisegepäck auf Haupt- und Nebenbahnen betreffen und die mit einem Eisenbahnunternehmen, Bahnhofsbetreiber, Reiseveranstalter, Fahrkartenverkäufer sowie mit einem innerstädtischen Verkehrsbetrieb oder mit einer Verkehrsverbundorganisationsgesellschaft, sofern sie im Zusammenhang mit derartigen Eisenbahnverkehrsdiensten stehen, nicht befriedigend gelöst worden sind, bei der Agentur für Passagier- und Fahrgastrechte einbringen. Sie hat die eingebrachten Beschwerden im Einzelnen zu behandeln.
+(2) Unbeschadet der Zuständigkeit der ordentlichen Gerichte können Interessenvertretungen und Fahrgäste insbesondere auch Beschwerden wegen behaupteter Verstöße gegen anzuwendende Bestimmungen der Verordnung (EU) 2021/782, des Eisenbahn-Beförderungs- und Fahrgastrechtegesetzes oder der Beilage 1 der Verordnung über die Einführung des Klimatickets BGBl. II Nr. 363/2021, in der Fassung BGBl. II Nr. 136/2024, sowie wegen behaupteter rechtswidriger Regelungen in den Beförderungsbedingungen einschließlich der Entschädigungsbedingungen (§ 22a) bei der Agentur für Passagier- und Fahrgastrechte einbringen. Diese Beschwerden sind im Einzelnen zu behandeln.
 (3) Von Beschwerden gemäß Abs. 1 oder 2 betroffene Unternehmen haben an einem Schlichtungsverfahren mitzuwirken und alle zur Beurteilung der Sachlage erforderlichen Auskünfte zu erteilen sowie erforderlichen Unterlagen vorzulegen.
-(4) Bei der Streitbeilegung gemäß Abs. 1 und 2 ist die im Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte festgelegte Verfahrensweise anzuwenden.
-(5) Die Agentur für Passagier- und Fahrgastrechte hat die Schienen-Control Kommission über gemäß Abs. 2 behandelte und die Entschädigungsbedingungen betreffende Beschwerden zu informieren, wenn es zu keiner einvernehmlichen Lösung kommt. Die Schienen-Control Kommission kann bei einer Beschwerde eines Fahrgasts über die Fahrpreisentschädigung bei Verspätungen oder Zugausfällen aussprechen, dass die Empfehlung der Agentur für Passagier- und Fahrgastrechte wegen eines behaupteten Verstoßes gegen anzuwendende Bestimmungen der Verordnung (EG) Nr. 1371/2007 oder des Eisenbahn-Beförderungs- und Fahrgastrechtegesetzes für verbindlich erklärt wird.
+(4) Eine Beschwerde gemäß Abs. 2 kann bei der Agentur für Passagier- und Fahrgastrechte eingebracht werden, nachdem die Interessenvertretung oder der Fahrgast das Eisenbahnunternehmen, den Fahrkartenverkäufer oder den Bahnhofsbetreiber gemäß Art. 28 Abs. 2 der Verordnung (EU) 2021/782 befasst hat und es zu keiner Einigung gekommen ist oder binnen einem Monat, in begründeten Fällen binnen höchstens drei Monaten ab Eingang der Beschwerde keine endgültige Beantwortung durch das Eisenbahnunternehmen, den Fahrkartenverkäufer oder den Bahnhofsbetreiber erfolgte.
+(5) Bei der Streitbeilegung gemäß Abs. 1 und 2 ist die im Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte, BGBl. I Nr. 61/2015, in der jeweils geltenden Fassung, festgelegte Verfahrensweise anzuwenden.
+(6) Die Agentur für Passagier- und Fahrgastrechte hat die SchienenControl Kommission über gemäß Abs. 2 behandelte Beschwerden zu informieren, wenn es zu keiner einvernehmlichen Lösung kommt. Die SchienenControl Kommission kann bei einer Beschwerde eines Fahrgasts über die Fahrpreisentschädigung, Erstattung sowie Hilfeleistung bei Verspätungen oder Zugausfällen, über den erhöhtem Fahrpreis oder sonstige Nebengebühren sowie über den Ausschluss von der Beförderung aussprechen, dass die Empfehlung der Agentur für Passagier- und Fahrgastrechte wegen eines behaupteten Verstoßes gegen anzuwendende Bestimmungen der Verordnung (EU) 2021/782, des Eisenbahn-Beförderungs- und Fahrgastrechtegesetzes oder der Beilage 1 der Verordnung über die Einführung des Klimatickets für verbindlich erklärt wird.
 
 ## § 78b
-<!-- {"label":"§ 78b","id":"NOR40147623","since":"2013-02-26","amended_by":"BGBl. I Nr. 40/2013"} -->
+<!-- {"label":"§ 78b","id":"NOR40264203","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Unwirksamkeitserklärung durch die Schienen-Control Kommission**
 § 78b. (1) Die Schienen-Control Kommission hat von Amts wegen Beförderungsbedingungen, einschließlich der Entschädigungsbedingungen, für die Erbringung von Eisenbahnverkehrsleistungen im Personenverkehr auf Hauptbahnen und vernetzten Nebenbahnen ganz oder teilweise für unwirksam zu erklären, wenn sie gegen bundesrechtliche, unmittelbar anzuwendende unionsrechtliche oder völkerrechtliche Rechtsvorschriften verstoßen.
@@ -2224,7 +2225,7 @@ Zugang zu diesen Anschlussbahnen zwecks Erbringung von Eisenbahnverkehrsdiensten
 (4) Die Mitglieder und die für sie bestellten Ersatzmitglieder sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40176487","since":"2015-11-27","amended_by":"BGBl. I Nr. 137/2015"} -->
+<!-- {"label":"§ 84","id":"NOR40263689","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Verfahrensvorschrift**
 § 84. (1) Die Schienen-Control Kommission hat im behördlichen Verfahren das AVG, im Strafverfahren das VStG und im Vollstreckungsverfahren das Verwaltungsvollstreckungsgesetz 1991 – VVG, BGBl. Nr. 53/1991, anzuwenden.
@@ -2277,7 +2278,7 @@ Zugang zu diesen Anschlussbahnen zwecks Erbringung von Eisenbahnverkehrsdiensten
 § 85. Die Mitglieder der Schienen-Control Kommission haben Anspruch auf Ersatz der angemessenen Reisekosten und Barauslagen sowie auf ein Sitzungsgeld. Der Bundesminister für Verkehr, Innovation und Technologie kann im Einvernehmen mit dem Bundesminister für Finanzen unter Bedachtnahme auf den Umfang der von der Schienen-Control Kommission zu besorgenden Aufgaben durch Verordnung pauschalierte Beträge für das Sitzungsgeld festlegen.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40228501","since":"2020-12-23","amended_by":"BGBl. I Nr. 143/2020"} -->
+<!-- {"label":"§ 86","id":"NOR40263690","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **8. Teil**
 **Interoperabilität**
@@ -2396,7 +2397,7 @@ Zugang zu diesen Anschlussbahnen zwecks Erbringung von Eisenbahnverkehrsdiensten
 (3) Nationale Vorschriften im Sinne diese Gesetzesteiles sind rechtlich verbindliche Normen, die die Sicherheit des Betriebes von Eisenbahnen, die Sicherheit des Betriebes von Schienenfahrzeugen auf Eisenbahnen und die Sicherheit des Verkehrs auf Eisenbahnen regeln und welche für Eisenbahnunternehmen und sonstige Dritte gelten.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40228515","since":"2020-12-23","amended_by":"BGBl. I Nr. 143/2020"} -->
+<!-- {"label":"§ 100","id":"NOR40263691","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Erfüllung der grundlegenden Anforderungen**
 § 100. (1) Die Teilsysteme müssen den grundlegenden Anforderungen entsprechen. Liegt für ein strukturelles Teilsystem eine EG-Prüferklärung über die Konformität mit den dafür einschlägigen TSI oder eine Prüferklärung über die Konformität mit nationalen Vorschriften vor, gilt die widerlegbare Vermutung, dass das strukturelle Teilsystem den grundlegenden Anforderungen entspricht. Es dürfen dabei nur solche nationalen Vorschriften Gegenstand einer Prüferklärung sein, die der Europäischen Kommission notifiziert worden sind.
@@ -2416,7 +2417,7 @@ Zugang zu diesen Anschlussbahnen zwecks Erbringung von Eisenbahnverkehrsdiensten
 (6) Bei der Notifizierung neuer nationaler Vorschriften und der im Abs. 3 angeführten nationalen Vorschriften hat die Behörde zu begründen, inwieweit diese nationalen Vorschriften notwendig sind, um solche grundlegenden Anforderungen zu erfüllen, die noch nicht von den TSI erfasst sind.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40241096","since":"2021-12-31","amended_by":"BGBl. I Nr. 231/2021"} -->
+<!-- {"label":"§ 101","id":"NOR40263692","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Nichtanwendbarkeit der TSI**
 § 101. (1) In folgenden Fällen hat die Behörde auf Antrag bestimmte TSI zur Gänze oder teilweise mit Bescheid für nicht anwendbar zu erklären:
@@ -2844,7 +2845,7 @@ sachverständige Prüfer zu bestellen, die zuverlässig und für die jeweilige B
 § 149. Die Behörde hat ein Verzeichnis der gemäß § 148 bestellten sachverständigen Prüfer zu führen und im Internet bereitzustellen.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40176498","since":"2015-11-27","amended_by":"BGBl. I Nr. 137/2015"} -->
+<!-- {"label":"§ 150","id":"NOR40263693","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Begutachtungsbefugnis**
 § 150. (1) Zu Begutachtungen, ob die im § 148 angeführten Fachkenntnisse vorhanden sind, sind ausschließlich die im Verzeichnis gemäß § 149 geführten sachverständigen Prüfer befugt. Zur Begutachtung, ob die schienenbahnbezogenen Fachkenntnisse und die notwendigen Sprachkenntnisse zum selbständigen Führen und Bedienen von Triebfahrzeugen auf einer Eisenbahn, die sich in einem anderen Mitgliedstaat der Europäischen Union oder in einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum befindet, vorhanden sind, sind ausschließlich die von dem betreffenden Mitgliedstaat oder der betreffenden Vertragspartei zugelassenen oder anerkannten Personen oder Stellen befugt.
@@ -2870,7 +2871,7 @@ sachverständige Prüfer zu bestellen, die zuverlässig und für die jeweilige B
 § 151. Der Erwerb der Kenntnisse und Fähigkeiten, die zur Erlangung einer Fahrerlaubnis und einer Bescheinigung notwendig sind, hat in einer Triebfahrzeugführer-Schulungseinrichtung durch die Teilnahme an theoretischen Lehrveranstaltungen und durch eine praktische Verwendung am Triebfahrzeug zu erfolgen. Darüber hat der Betreiber einer Triebfahrzeugführer-Schulungseinrichtung eine Teilnahmebestätigung auszustellen.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR40228564","since":"2020-12-23","amended_by":"BGBl. I Nr. 143/2020"} -->
+<!-- {"label":"§ 152","id":"NOR40263694","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Triebfahrzeugführer-Schulungseinrichtung**
 § 152. (1) Der Betrieb einer Triebfahrzeugführer-Schulungseinrichtung zur Vermittlung der für die Erlangung einer Fahrerlaubnis oder der für die Erlangung einer Bescheinigung notwendigen Kenntnisse und Fähigkeiten bedarf der Genehmigung der Behörde, die zu erteilen ist, wenn die Eignung zum Betrieb einer Triebfahrzeugführer-Schulungseinrichtung nachgewiesen ist. Es sind Unterlagen vorzulegen, anhand derer nachgewiesen wird, dass eine Vermittlung der notwendigen Kenntnisse und Fähigkeiten vor allem dadurch sichergestellt ist, dass das entsprechend qualifizierte Schulungspersonal und die notwendigen Lehrbehelfe, Anlagen und Betriebsmittel vorhanden sind.
@@ -3084,7 +3085,7 @@ schriftliche Auskunft über die im Bescheinigungs-Register enthaltenen Daten und
 § 173. Die Benennung einer Konformitätsbewertungsstelle durch die Behörde hat vollständige Angaben zu den Konformitätsbewertungstätigkeiten, dem betreffenden Konformitätsbewertungsmodul oder -modulen und dem Produkt oder den Produkten sowie die einschlägige Akkreditierungsurkunde zu enthalten.
 
 ## § 174
-<!-- {"label":"§ 174","id":"NOR40228624","since":"2020-12-23","amended_by":"BGBl. I Nr. 143/2020"} -->
+<!-- {"label":"§ 174","id":"NOR40263696","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Aufnahme der Tätigkeit**
 § 174. Eine benannte Konformitätsbewertungsstelle darf erst dann die Aufgaben einer benannten Stelle wahrnehmen, wenn weder die Europäische Kommission noch die anderen Mitgliedstaaten der Europäischen Union innerhalb von zwei Wochen nach Durchführung der Benennung durch die Behörde erhoben haben.
@@ -3188,7 +3189,7 @@ schriftliche Auskunft über die im Bescheinigungs-Register enthaltenen Daten und
 (3) Der Behörde sind auf Verlangen Informationen über die Akkreditierung einer internen Stelle von den Unternehmen, dem sie angehört, oder von der Bundesministerin/vom Bundesminister für Digitalisierung und Wirtschaftsstandort zu übermitteln.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR40228635","since":"2020-12-23","amended_by":"BGBl. I Nr. 143/2020"} -->
+<!-- {"label":"§ 185","id":"NOR40263697","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **11. Teil**
 **Spezielle Sicherheitsbestimmungen**
@@ -3265,10 +3266,10 @@ schriftliche Auskunft über die im Bescheinigungs-Register enthaltenen Daten und
 (2) Eisenbahnverkehrsunternehmen und Eisenbahninfrastrukturunternehmen haben entsprechend den Ergebnissen der Bewertung der Risiken, die sich aus ihren eigenen Tätigkeiten ergeben, jedes weitere Element in das Sicherheitsmanagementsystem aufzunehmen, das erforderlich ist, um Sicherheitsrisiken abzudecken.
 
 ## § 192
-<!-- {"label":"§ 192","id":"NOR40228642","since":"2020-12-23","amended_by":"BGBl. I Nr. 143/2020"} -->
+<!-- {"label":"§ 192","id":"NOR40263522","since":"2024-07-20","amended_by":"BGBl. I Nr. 114/2024"} -->
 
 **Hilfe für Unfallopfer**
-§ 192. Nach einem schweren Unfall haben die daran beteiligten Eisenbahnverkehrsunternehmen den Fahrgästen, die Opfer des schweren Unfalls geworden sind, Hilfe anzubieten, bestehend in der Unterstützung bei Beschwerdeverfahren gemäß der Verordnung (EG) Nr. 1371/2007 und anderen in einem solchen Zusammenhang eingerichteten unionsrechtlichen Beschwerdeverfahren, und unter anderem bestehend in der Leistung psychologischer Hilfe für diese Fahrgäste und deren Familienangehörige.
+§ 192. Nach einem schweren Unfall haben die daran beteiligten Eisenbahnverkehrsunternehmen den Fahrgästen, die Opfer des schweren Unfalls geworden sind, Hilfe anzubieten, bestehend in der Unterstützung bei Beschwerdeverfahren gemäß der Verordnung (EU) 2021/782 und anderen in einem solchen Zusammenhang eingerichteten unionsrechtlichen Beschwerdeverfahren, und unter anderem bestehend in der Leistung psychologischer Hilfe für diese Fahrgäste und deren Familienangehörige.
 
 ## § 193
 <!-- {"label":"§ 193","id":"NOR40228643","since":"2020-12-23","amended_by":"BGBl. I Nr. 143/2020"} -->
@@ -3290,7 +3291,7 @@ schriftliche Auskunft über die im Bescheinigungs-Register enthaltenen Daten und
 § 194. Die Ausübung von Zugang auf der Eisenbahninfrastruktur von Hauptbahnen und von vernetzten Nebenbahnen darf nur solchen Eisenbahnverkehrsunternehmen gewährt werden, die Inhaber einer einheitlichen Sicherheitsbescheinigung sind. Mit der einheitlichen Sicherheitsbescheinigung ist nachgewiesen, dass das betreffende Eisenbahnverkehrsunternehmen ein Sicherheitsmanagementsystem eingeführt hat und in der Lage ist, einen sicheren Betrieb im geplanten geografischen Tätigkeitsgebiet durchzuführen. Aus dieser einheitlichen Sicherheitsbescheinigung muss ersichtlich sein, dass die vom Zugang betroffenen Eisenbahnen im geographischen Tätigkeitsgebiet des Eisenbahnverkehrsunternehmens liegen. Weiters muss der auf diesen Eisenbahnen zu erbringende Eisenbahnverkehrsdienst als von der einheitlichen Sicherheitsbescheinigung erfasste Art und Umfang des Betriebes aufscheinen.
 
 ## § 195
-<!-- {"label":"§ 195","id":"NOR40241111","since":"2021-12-31","amended_by":"BGBl. I Nr. 231/2021"} -->
+<!-- {"label":"§ 195","id":"NOR40263698","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Ausstellung, Aktualisierung und Erneuerung**
 § 195. (1) Soweit nicht die Eisenbahnagentur der Europäischen Union zuständig ist, ist die Behörde für die Ausstellung, Erneuerung und Aktualisierung der einheitlichen Sicherheitsbescheinigung entsprechend den Vorgaben in den von der Europäischen Kommission gemäß Art. 10 Abs. 10 der Richtlinie (EU) 2016/798 zu erlassenden Durchführungsrechtsakten zuständig.
@@ -3350,7 +3351,7 @@ eingeführt hat. Der Nachweis gemäß Z 1 gilt jedenfalls dann als erbracht anzu
 Mit der Erteilung der Sicherheitsgenehmigung gelten das eingeführte Sicherheitsmanagementsystem einschließlich der eingeführten Verfahren und Bestimmungen zur Erfüllung der für eine sichere Planung und Instandhaltung sowie einen sicheren Betrieb der Eisenbahn erforderlichen Anforderungen als genehmigt.
 
 ## § 201
-<!-- {"label":"§ 201","id":"NOR40228651","since":"2020-12-23","amended_by":"BGBl. I Nr. 143/2020"} -->
+<!-- {"label":"§ 201","id":"NOR40263699","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Gültigkeit und Erneuerung der Sicherheitsgenehmigung**
 § 201. Die Sicherheitsgenehmigung ist mit einer Gültigkeitsdauer von fünf Jahren zu versehen. Sie ist auf Antrag des Eisenbahninfrastrukturunternehmens, dem die im § 199 angeführten Nachweise beizulegen sind, von der Behörde zu erneuern, wenn die im § 200 angeführten Genehmigungsvoraussetzungen vorliegen.
@@ -3427,7 +3428,7 @@ Mit der Erteilung der Sicherheitsgenehmigung gelten das eingeführte Sicherheits
 (4) Ausbesserungswerke haben die Anforderungen anzuwenden, die in den gemäß Art. 14 Abs. 8 lit. a) der Richtlinie (EU) 2016/798 zu erlassenden Durchführungsrechtsakten festgelegt werden und die sich auf die zu zertifizierenden Funktionen und Tätigkeiten beziehen.
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR40228661","since":"2020-12-23","amended_by":"BGBl. I Nr. 143/2020"} -->
+<!-- {"label":"§ 211","id":"NOR40263700","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Zertifizierung des Instandhaltungssystems für Güterwagen**
 § 211. (1) Eine für die Instandhaltung von Güterwagen zuständige Stelle darf diese Tätigkeit nur ausüben, wenn sie über eine Instandhaltungsstellen-Bescheinigung verfügt, die von einer gemäß Akkreditierungsgesetz 2012 entsprechend akkreditierten Zertifizierungsstelle entsprechend den Vorgaben der gemäß Art. 14 Abs. 6 der Richtlinie (EU) 2016/798 zu erlassenden Durchführungsrechtsakte auszustellen ist.
@@ -3485,7 +3486,7 @@ Mit der Erteilung der Sicherheitsgenehmigung gelten das eingeführte Sicherheits
 (2) Eisenbahnverkehrsunternehmen, die Inhaber einer einheitlichen Sicherheitsbescheinigung sind, haben die Behörde von jeder wesentlichen Änderung der im Abs. 1 angeführten Informationen in Kenntnis zu setzen.
 
 ## § 217
-<!-- {"label":"§ 217","id":"NOR40228667","since":"2020-12-23","amended_by":"BGBl. I Nr. 143/2020"} -->
+<!-- {"label":"§ 217","id":"NOR40263701","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Arbeits-, Fahr- und Ruhezeiten der Triebfahrzeugführer**
 § 217. Die für die Überwachung der Einhaltung der Bestimmungen über die Arbeits-, Fahr- und Ruhezeiten für Triebfahrzeugführer gemäß Arbeitszeitgesetz, BGBl. 461/1969, zuständigen Arbeitsinspektorate haben mit der Behörde zusammenzuarbeiten, damit sie ihre Rolle bei der Überwachung der Sicherheit des Betriebes einer Eisenbahn und der Sicherheit des Betriebes von Schienenfahrzeugen auf der Eisenbahn wahrnehmen kann.
@@ -3652,7 +3653,7 @@ Mit der Erteilung der Sicherheitsgenehmigung gelten das eingeführte Sicherheits
 - 12. entgegen § 115 Abs. 2 nicht für die Anbringung einer europäischen Fahrzeugnummer auf einem Schienenfahrzeug sorgt.
 
 ## § 229
-<!-- {"label":"§ 229","id":"NOR40228677","since":"2020-12-23","amended_by":"BGBl. I Nr. 143/2020"} -->
+<!-- {"label":"§ 229","id":"NOR40263702","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 § 229. Eine Verwaltungsübertretung begeht und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 14 000 Euro zu bestrafen, wer
 - 1. entgegen § 194 Zugang auf Hauptbahnen oder vernetzten Nebenbahnen ausübt, ohne Inhaber einer einheitlichen Sicherheitsbescheinigung zu sein, von deren ausgewiesenen geographischen Tätigkeitsgebiet die betreffenden Eisenbahnen nicht erfasst sind,
@@ -3677,16 +3678,19 @@ Mit der Erteilung der Sicherheitsgenehmigung gelten das eingeführte Sicherheits
 - 3. auf einer im § 125 Abs. 1 angeführten Eisenbahn Triebfahrzeuge selbständig führt und bedient, obwohl er entweder kein Inhaber einer Bescheinigung ist oder die Eisenbahn nicht in seiner Bescheinigung ausgewiesen ist.
 
 ## § 232
-<!-- {"label":"§ 232","id":"NOR40228577","since":"2020-12-23","amended_by":"BGBl. I Nr. 143/2020"} -->
+<!-- {"label":"§ 232","id":"NOR40263523","since":"2024-07-20","amended_by":"BGBl. I Nr. 114/2024"} -->
 
 § 232. (1) Wer
 - 1. in die Tarife keine Beförderungs- oder Entschädigungsbedingungen gemäß § 22a aufnimmt,
 - 2. der Pflicht zur Bekanntgabe der Beförderungsbedingungen gemäß § 22b nicht nachkommt,
-- 3. die für den Entschädigungsanpruch notwendigen Personen- und Fahrausweisdaten nicht unentgeltlich, in einer einvernehmlich festzulegenden Form und innerhalb einer einvernehmlich festgelegten Frist gemäß § 4 Abs. 2 des Eisenbahn-Beförderungs- und Fahrgastrechtegesetzes zur Verfügung stellt,
+(Anm.: Z 3 aufgehoben durch Art. 3 Z 6, BGBl. I Nr. 114/2024)
 - 4. gegen die im § 78a Abs. 3 vorgesehenen Verpflichtungen, an einem Schlichtungsverfahren mitzuwirken, erforderliche Auskünfte zu erteilen und erforderliche Unterlagen vorzulegen, verstößt, oder
 - 5. einem Bescheid der Schienen-Control Kommission gemäß § 78b zuwider handelt,
-begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 7 000 Euro, im Wiederholungsfalle bis zu 10 000 Euro zu bestrafen.
-(2) Wer gegen Bestimmungen der Verordnung (EG) Nr. 1371/2007 oder gegen andere Bestimmungen des 1. bis 3. Hauptstückes des 1. Teiles des EisbBFG verstößt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 7 000 Euro, im Wiederholungsfalle mit einer Geldstrafe bis zu 10 000 Euro zu bestrafen.
+begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 7 000 Euro, im Wiederholungsfalle bis zu 10 000 Euro zu bestrafen.(Anm. 1)
+(2) Wer gegen Bestimmungen der Verordnung (EU) 2021/782 verstößt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafte bis zu 7 000 Euro, im Wiederholungsfalle mit einer Geldstrafe bis zu 10 000 Euro zu bestrafen. Zuständige Behörde für das Strafverfahren ist die Bezirksverwaltungsbehörde, sofern nicht gemäß Art. 35 Abs. 2 der Verordnung (EU) 2021/782 die SchienenControl GmbH zuständig ist.
+(3) Wer gegen Bestimmungen des 1. bis 3. Hauptstückes des 1. Teiles des EisbBFG verstößt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafte bis zu 7 000 Euro, im Wiederholungsfalle mit einer Geldstrafe bis zu 10 000 Euro zu bestrafen.
+(______________________
+Anm. 1: Art. 3 Z 6 der Novelle BGBl. I Nr. 114/2024 lautet: „In § 232 Abs. 1 entfällt die Z 3; die bisherigen Z 4 und 5 die Bezeichnung (3) und (4).“. Der 2. Teil dieser Anweisung konnte nicht durchgeführt werden.)
 
 ## § 233
 <!-- {"label":"§ 233","id":"NOR40228578","since":"2020-12-23","amended_by":"BGBl. I Nr. 143/2020"} -->
@@ -3745,7 +3749,7 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde m
 § 239. Zum Zeitpunkt der Kundmachung des Bundesgesetzes BGBl. I Nr. 38/2004 zum Bau und zum Betrieb von Straßenbahnen und Nebenbahnen, die nicht mit anderen Haupt- oder Nebenbahnen vernetzt sind, verliehene Konzessionen berechtigen weiterhin zur Erbringung von Eisenbahnverkehrsdiensten auf den in diesen Konzessionen ausgewiesenen Eisenbahnen.
 
 ## § 240
-<!-- {"label":"§ 240","id":"NOR40228585","since":"2020-12-23","amended_by":"BGBl. I Nr. 143/2020"} -->
+<!-- {"label":"§ 240","id":"NOR40263703","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Übergangsbestimmungen zur Novelle BGBl. I Nr. 125/2006**
 § 240. (1) Zum Zeitpunkt der Kundmachung des Bundesgesetzes BGBl. I Nr. 125/2006 zum Bau und zum Betrieb einer nicht-öffentlichen Eisenbahn erteilte Genehmigungen berechtigen weiterhin zur Erbringung von Eisenbahnverkehrsdiensten auf den in der Genehmigung ausgewiesenen Eisenbahnen.
@@ -3806,7 +3810,7 @@ ist eine Ermittlung dahingehend, ob die im § 129 angeführten Voraussetzungen v
 § 242. Bis zur Neuerlassung einer Verordnung ist die Verordnung der Bundesministerin für Verkehr, Innovation und Technologie über die Sitzungsgelder der Schienen-Control Kommission, BGBl. II Nr. 108/2012, für die Teilnahme von Mitgliedern an Sitzungen der neu eingerichteten Schienen-Control Kommission anzuwenden.
 
 ## § 243
-<!-- {"label":"§ 243","id":"NOR40228681","since":"2020-12-23","amended_by":"BGBl. I Nr. 143/2020"} -->
+<!-- {"label":"§ 243","id":"NOR40263704","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Übergangsbestimmungen zur Novelle BGBl. I Nr. 143/2020**
 § 243. (1) Bis zur Betriebsbereitschaft des europäischen Fahrzeugeinstellungsregisters gelten weiterhin die §§ 108 und 109 sowie 112 bis 116 in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 143/2020.
@@ -3834,7 +3838,7 @@ ist eine Ermittlung dahingehend, ob die im § 129 angeführten Voraussetzungen v
 betraut.
 
 ## § 245
-<!-- {"label":"§ 245","id":"NOR40228589","since":"2020-12-23","amended_by":"BGBl. I Nr. 143/2020"} -->
+<!-- {"label":"§ 245","id":"NOR40264204","since":"2024-07-20","amended_by":"BGBl. I Nr. 115/2024"} -->
 
 **Inkraftreten, Außerkrafttreten**
 § 245. (1) § 10a, § 14 Abs. 6 erster Satz, § 17 Abs. 2, § 22 Abs. 1 letzter Satz, § 28, § 30 lit. b, § 52 Abs. 1, die §§ 54 bis 75 samt Überschriften, die §§ 77 bis 85 samt Überschriften, § 88, § 91 Abs. 7 und 8, § 93 Abs. 4 und § 96 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 166/1999 sowie die Änderung der Bezeichnung der §§ 54 bis 61 treten mit 1. Jänner 2000 in Kraft.
