@@ -957,10 +957,10 @@ betrieben werden.
 eingesetzt wird. § 52 findet keine Anwendung.
 
 ## § 48a
-<!-- {"label":"§ 48a","id":"NOR40239624","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
+<!-- {"label":"§ 48a","id":"NOR40263570","since":"2024-07-20","amended_by":"BGBl. I Nr. 111/2024"} -->
 
 **Einrichtungen für den Vertrieb an Privatkunden**
-§ 48a. (1) Unbeschadet der Vorgaben des Art. 26 der Verordnung (EU) 2015/760 hat der AIFM in jedem Mitgliedstaat, in dem er Anteile an einem AIF an Privatkunden zu vertreiben beabsichtigt, Einrichtungen zur Wahrnehmung folgender Aufgaben bereitzustellen:
+§ 48a. (1) Der AIFM hat in jedem Mitgliedstaat, in dem er Anteile an einem AIF an Privatkunden zu vertreiben beabsichtigt, Einrichtungen zur Wahrnehmung folgender Aufgaben bereitzustellen:
 - 1. Verarbeitung der Zeichnungs-, Rückkauf- und Rücknahmeaufträge und Leistung weiterer Zahlungen an die Anteilseigner für Anteile des AIF nach Maßgabe der in den Unterlagen des AIF festgelegten Voraussetzungen;
 - 2. Information der Anleger darüber, wie die unter Z 1 genannten Leistungen erbracht und Aufträge erteilt werden können und wie Rückkaufs- und Rücknahmeerlöse ausgezahlt werden;
 - 3. Erleichterung der Handhabung von Informationen über die Wahrnehmung von Anlegerrechten aus Anlagen in AIF in dem Mitgliedstaat, in dem der AIF vertrieben wird;
@@ -1298,7 +1298,7 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 - 6. sonstige Informationen, die wichtig sind, um zu verstehen, wie die Verwaltung und der Vertrieb von AIF durch AIFM in der Union in der Praxis funktioniert.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40249780","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
+<!-- {"label":"§ 71","id":"NOR40264188","since":"2024-07-20","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Verweise und Verordnungen**
 § 71. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich anderes angeordnet.
@@ -1336,7 +1336,7 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 (3) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 
 ## § 71a
-<!-- {"label":"§ 71a","id":"NOR40245924","since":"2022-07-20","amended_by":"BGBl. I Nr. 112/2022"} -->
+<!-- {"label":"§ 71a","id":"NOR40264185","since":"2024-07-20","amended_by":"BGBl. I Nr. 111/2024"} -->
 
 **Umsetzungshinweis**
 § 71a. (1) Mit dem Bundesgesetz BGBl. I Nr. 135/2013 werden
@@ -1355,6 +1355,7 @@ geschaffen.
 - 1. der Verordnung (EU) 2019/2088 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor, ABl. Nr. L 17 vom 09.12.2019 S. 1, in der Fassung der Verordnung (EU) 2020/852, ABl. Nr. L 198 vom 22.06.2020 S. 13, und
 - 2. der Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088, ABl. Nr. L 198 vom 22.06.2020 S. 13.
 (7) Das Bundesgesetz BGBl. I Nr. 112/2022 dient dem Wirksamwerden der Richtlinie (EU) 2021/2261 zur Änderung der Richtlinie 2009/65/EG im Hinblick auf die Verwendung von Basisinformationsblättern durch Verwaltungsgesellschaften von Organismen für gemeinsame Anlagen in Wertpapieren (OGAW), ABl. Nr. L 455 vom 20.12.2021 S. 15.
+(8) Das Bundesgesetz BGBl. I Nr. 111/2024 dient dem Wirksamwerden der Verordnung (EU) 2015/760 über europäische langfristige Investmentfonds, ABl. Nr. L 123 vom 19.05.2015, S. 98, in der Fassung der Verordnung (EU) 2023/606, ABl. Nr. L 80 vom 20.03.2023 S. 1.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40153917","since":"2013-07-22"} -->
@@ -1369,7 +1370,7 @@ geschaffen.
 § 73. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Finanzen betraut.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40254681","since":"2023-07-22","amended_by":"BGBl. I Nr. 111/2023"} -->
+<!-- {"label":"§ 74","id":"NOR40264186","since":"2024-07-20","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Inkrafttreten**
 § 74. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 35 bis 37, §§ 39 bis 46, § 56 Abs. 5 und 6 und § 60 mit 22. Juli 2013 in Kraft. § 60 tritt mit dem der Kundmachung folgenden Tag in Kraft. §§ 35 bis 37 und §§ 39 bis 46 gelten gemäß dem von der Europäischen Kommission nach Artikel 67 Abs. 6 der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakte und erst ab dem darin bestimmten Zeitpunkt.
