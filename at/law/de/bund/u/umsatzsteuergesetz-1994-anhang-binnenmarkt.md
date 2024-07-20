@@ -215,14 +215,14 @@ Art. 12. (1) Der Unternehmer kann neben den in § 12 Abs. 1 Z 1 und 2 genannten 
 (4) § 12 Abs. 2 Z 2 gilt nicht für den innergemeinschaftlichen Erwerb.
 
 ## Art. 18
-<!-- {"label":"Art. 18","id":"NOR40106443","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"Art. 18","id":"NOR40263814","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 **Aufzeichnungspflichten**
 Art. 18. (1) Aus den Aufzeichnungen müssen die Bemessungsgrundlagen
 – für den innergemeinschaftlichen Erwerb von Gegenständen und
 – für die Lieferungen, für die die Steuer gemäß Art. 25 Abs. 5 geschuldet wird,
 jeweils getrennt nach Steuersätzen, sowie die hierauf entfallenden Steuerbeträge zu ersehen sein.
-Aus den Aufzeichnungen des Erwerbers, der eine inländische Umsatzsteuer-Identifikationsnummer verwendet, müssen die Entgelte für die Lieferungen im Sinne des Art. 25 Abs. 5 sowie die Umsatzsteuer-Identifikationsnummern der Empfänger dieser Lieferungen zu ersehen sein.
+Aus den Aufzeichnungen des Erwerbers, der eine inländische Umsatzsteuer-Identifikationsnummer verwendet, müssen die Entgelte für die Lieferungen im Sinne des Art. 25 Abs. 5 sowie die Umsatzsteuer-Identifikationsnummern der Abnehmer dieser Lieferungen zu ersehen sein.
 (2) Gegenstände, die der Unternehmer zu seiner Verfügung vom Inland in das übrige Gemeinschaftsgebiet verbringt, müssen aufgezeichnet werden, wenn es sich um eine vorübergehende Verwendung im Sinne des Art. 3 Abs. 1 Z 1 lit. e bis g handelt.
 (3) Gegenstände, die der Unternehmer von einem im übrigen Gemeinschaftsgebiet ansässigen Unternehmer im Sinne des § 3a Abs. 5 Z 1 und 2 zur Ausführung von Arbeiten an diesen beweglichen körperlichen Gegenständen oder zur Begutachtung erhält, müssen aufgezeichnet werden.
 
