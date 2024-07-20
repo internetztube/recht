@@ -49,7 +49,7 @@ versicherten Personen.
 (2) Als Zeiten einer Pflichtversicherung nach Abs. 1 Z 1 gelten auch Zeiten einer Pflichtversicherung nach § 225 Abs. 1 Z 4 bis 7 ASVG, für die ein Überweisungs- oder Anrechnungsbetrag geleistet wurde, sowie Zeiten einer Anhaltung nach § 506a ASVG.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40252096","since":"2023-04-21","amended_by":"BGBl. I Nr. 36/2023"} -->
+<!-- {"label":"§ 4","id":"NOR40264435","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **ABSCHNITT 2**
 **Leistungen**
@@ -65,7 +65,7 @@ versicherten Personen.
 (5) Für die Erfüllung der Mindestversicherungszeit nach Abs. 1 gelten als Versicherungsmonate, die auf Grund einer Erwerbstätigkeit erworben wurden, auch folgende Zeiten:
 - 1. Zeiten einer Selbstversicherung nach den §§ 18a und 18b ASVG;
 - 2. Zeiten einer Weiterversicherung nach § 17 ASVG für den in § 77 Abs. 6 ASVG genannten Personenkreis, Zeiten einer Weiterversicherung nach § 12 GSVG für den in § 33 Abs. 9 GSVG genannten Personenkreis und Zeiten einer Weiterversicherung nach § 9 BSVG für den in § 28 Abs. 6 BSVG genannten Personenkreis;
-- 3. Zeiten einer Familienhospizkarenz nach den §§ 14a und 14b des Arbeitsvertragsrechts-Anpassungsgesetzes, BGBl. Nr. 459/1993, nach § 78d des Beamten-Dienstrechtsgesetzes 1979 und nach § 32 AlVG;
+- 3. Zeiten einer Familienhospizkarenz, Pflegekarenz, Pflegeteilzeit und Zeiten der Begleitung von Kindern bei Rehabilitationsaufenthalt nach den §§ 14a bis 14e des Arbeitsvertragsrechts-Anpassungsgesetzes, BGBl. Nr. 459/1993, nach §§ 50e, 75a und 78d des Beamten-Dienstrechtsgesetzes 1979 und nach § 32 AlVG;
 - 4. Zeiten einer Pflichtversicherung nach § 8 Abs. 1 Z 2 lit. j ASVG.
 (6) Bei der Anwendung von Abs. 2 Z 2 und Abs. 3 Z 2 bleiben außer Betracht:
 - 1. eine Pflichtversicherung auf Grund einer Beschäftigung als HausbesorgerIn im Sinne des Hausbesorgergesetzes, wenn das aus dieser Beschäftigung erzielte Entgelt das nach § 5 Abs. 2 ASVG jeweils in Betracht kommende Monatseinkommen nicht übersteigt;
@@ -97,13 +97,13 @@ Das Ausmaß der Leistung ergibt sich aus der Leistung nach Z 1, wenn die Zahl de
 (3) Liegen ausschließlich Versicherungsmonate nach diesem Bundesgesetz vor, so sind bei der Anwendung des Abs. 2 jene Teilgutschriften, die bis zum Ablauf des Kalenderjahres der Vollendung des 18. Lebensjahres erworben wurden, sowie die darauf entfallenden Versicherungszeiten nur dann zu berücksichtigen, wenn dies für die versicherte Person günstiger ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40060231","since":"2005-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40264436","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Hinterbliebenenpensionen (Abfindung), Ausmaß**
 § 7. Die §§ 264, 266 und 269 ASVG, die §§ 145, 147 und 148a GSVG sowie die §§ 136, 138 und 139a BSVG sind so anzuwenden, dass
-- 1. dann, wenn die versicherte Person im Zeitpunkt des Todes noch keinen Anspruch auf Pension hatte, für die Ermittlung der Leistung die Invaliditäts- oder Berufsunfähigkeits- oder Erwerbsunfähigkeitspension nach § 6 und die Alterspension nach § 5 zu berechnen ist;
+- 1. dann, wenn die versicherte Person im Zeitpunkt des Todes noch keinen Anspruch auf Pension hatte, für die Ermittlung der Leistung die Invaliditäts- oder Berufsunfähigkeits- oder Erwerbsunfähigkeitspension nach § 6 und die Alterspension nach § 5 (gegebenenfalls in Verbindung mit § 25 Abs. 4 und 5) zu berechnen ist;
 - 2. dann, wenn die versicherte Person im Zeitpunkt des Todes Anspruch auf Invaliditäts- oder Berufsunfähigkeits- oder Erwerbsunfähigkeitspension hatte und nach deren Anfall weitere Versicherungsmonate der Pflichtversicherung erworben hat, die Leistung für jeden dieser Monate unter Anrechnung auf die nach § 6 Abs. 2 zweiter Satz begrenzten Zurechnungsmonate um 0,25% zu erhöhen ist;
-- 3. dann, wenn die versicherte Person im Zeitpunkt des Todes Anspruch auf Korridorpension (§ 4 Abs. 2) oder Schwerarbeitspension (§ 4 Abs. 3) hatte und nach deren Anfall weitere Versicherungsmonate der Pflichtversicherung erworben hat, die Leistung unter sinngemäßer Anwendung des § 9 Abs. 2 von Amts wegen neu festzustellen ist;
+- 3. dann, wenn die versicherte Person im Zeitpunkt des Todes Anspruch auf Korridorpension (§ 4 Abs. 2) oder Schwerarbeitspension (§ 4 Abs. 3) oder eine vorzeitige Alterspension nach § 25 Abs. 4 und 5 hatte und nach deren Anfall weitere Versicherungsmonate der Pflichtversicherung erworben hat, die Leistung unter sinngemäßer Anwendung des § 9 Abs. 2 (gegebenenfalls in Verbindung mit § 25 Abs. 4 bis 6) von Amts wegen neu festzustellen ist;
 - 4. die Abfindung anstelle des Sechsfachen der Bemessungsgrundlage sechs Vierzehntel und anstelle des Dreifachen der Bemessungsgrundlage drei Vierzehntel jener Bemessungsgrundlage, die bei einem Arbeitsunfall zum Stichtag (§ 223 Abs. 2 ASVG) gegolten hätte, beträgt.
 
 ## § 8
@@ -424,6 +424,12 @@ die §§ 25 Abs. 7 GSVG und 23 Abs. 12 BSVG sind in diesen Fällen nicht anzuwen
 
 **Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 189/2023**
 § 35. Die §§ 5 Abs. 4, 9 Abs. 1 und 13a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023 treten mit 1. Jänner 2024 in Kraft.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR40264437","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
+
+**Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 106/2024 (16. Novelle)**
+§ 36. Die §§ 4 Abs. 5 Z 3 sowie 7 Z 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40110395","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
