@@ -13,7 +13,7 @@ language_status: "official"
 # Bankwesengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40249814","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40263584","since":"2024-07-20","amended_by":"BGBl. I Nr. 111/2024"} -->
 
 **I. Allgemeine Bestimmungen**
 **Kredit- und Finanzinstitute**
@@ -64,7 +64,7 @@ Unternehmen, deren Geschäftsgegenstand zur Gänze von § 3 Abs. 2 WAG 2018 abge
 - 6. die Erbringung von Schließfachverwaltungsdiensten;
 - 7. die Erbringung von Zahlungsdiensten gemäß § 1 Abs. 2 des Zahlungsdienstegesetzes 2018 – ZaDiG 2018, BGBl. I Nr. 17/2018;
 - 8. Die Ausgabe von E-Geld gemäß § 1 Abs. 1 E-Geldgesetz 2010, BGBl. I Nr. 107/2010.
-(3) Kreditinstitute sind auch zur Durchführung der in Abs. 1 Z 22 (Wechselstubengeschäft) und Abs. 2 Z 1 bis 6 genannten Tätigkeiten berechtigt, weiters zur Erbringung des in § 1 Abs. 2 Z 6 ZaDiG 2018 genannten Finanztransfergeschäftes sowie zu den in § 7 Abs. 2 Z 2 ZaDiG 2018 genannten Tätigkeiten und zur Durchführung aller sonstigen Tätigkeiten, die in unmittelbarem Zusammenhang mit der Banktätigkeit entsprechend dem jeweiligen Konzessionsumfang stehen oder Hilfstätigkeiten in Bezug auf diese darstellen, wie insbesondere die Vermittlung von Bausparverträgen, von Unternehmen und Betrieben, von Investmentfondsanteilen, von Eigenmittelanteilen, die Erbringung von Dienstleistungen im Bereich der automatischen Datenverarbeitung sowie der Vertrieb von Kreditkarten. Weiters sind sie im Rahmen der devisenrechtlichen Bestimmungen zum Handel mit Münzen und Medaillen sowie mit Barren aus Gold berechtigt, ferner zur Vermietung von Schrankfächern (Safes) unter Mitverschluss durch die Vermieter. Sie sind auch zur Erbringung der in § 3 Abs. 2 Z 1 bis 3 WAG 2018 genannten Wertpapierdienstleistungen und der Datenbereitstellungsdienste gemäß § 1 Z 60 und Z 62 WAG 2018 sowie Art. 2 Abs. 1 Nr. 34 und 36 der Verordnung (EU) Nr. 600/2014 berechtigt; zur Erbringung von Datenbereitstellungsdiensten allerdings nur, soweit es sich um Datenbereitstellungsdienste mit begrenzter Bedeutung für den Binnenmarkt nach Maßgabe des aufgrund von Art. 2 Abs. 3 der Verordnung (EU) Nr. 600/2014 erlassenen delegierten Rechtsaktes handelt. Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 1 und Z 3 oder gemäß Abs. 1 Z 2 haben, sind zur Durchführung der in § 1 Abs. 2 Z 1 bis 5, 7 und 8 ZaDiG 2018 genannten Zahlungsdienste berechtigt und Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 6 haben, sind zur Durchführung der in § 1 Abs. 2 Z 5 ZaDiG 2018 genannten Zahlungsdienste berechtigt. Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 1 und 3 oder gemäß Abs. 1 Z 2 oder Z 6 haben, sind zur Ausgabe von E-Geld gemäß § 1 Abs. 1 E-Geldgesetz 2010 berechtigt. Im Übrigen bedarf die gewerbliche Erbringung von Zahlungsdiensten nach § 1 Abs. 2 ZaDiG 2018 und die Ausgabe von E-Geld gemäß § 1 Abs. 1 E-Geldgesetz 2010 durch Kreditinstitute einer Konzession der FMA, die sich nach den Konzessionsvoraussetzungen des BWG richtet. Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 1, 3, 7 oder 8 haben, sind zur Vermittlung des jeweiligen Bankgeschäfts gemäß Abs. 1 Z 18 lit. a bis d berechtigt.
+(3) Kreditinstitute sind auch zur Durchführung der in Abs. 1 Z 22 (Wechselstubengeschäft) und Abs. 2 Z 1 bis 6 genannten Tätigkeiten berechtigt, weiters zur Erbringung des in § 1 Abs. 2 Z 6 ZaDiG 2018 genannten Finanztransfergeschäftes sowie zu den in § 7 Abs. 2 Z 2 ZaDiG 2018 genannten Tätigkeiten und zur Durchführung aller sonstigen Tätigkeiten, die in unmittelbarem Zusammenhang mit der Banktätigkeit entsprechend dem jeweiligen Konzessionsumfang stehen oder Hilfstätigkeiten in Bezug auf diese darstellen, wie insbesondere die Vermittlung von Bausparverträgen, von Unternehmen und Betrieben, von Investmentfondsanteilen, von Eigenmittelanteilen, die Erbringung von Dienstleistungen im Bereich der automatischen Datenverarbeitung sowie der Vertrieb von Kreditkarten. Weiters sind sie im Rahmen der devisenrechtlichen Bestimmungen zum Handel mit Münzen und Medaillen sowie mit Barren aus Gold berechtigt, ferner zur Vermietung von Schrankfächern (Safes) unter Mitverschluss durch die Vermieter. Sie sind auch zur Erbringung der in § 3 Abs. 2 Z 1 bis 3 WAG 2018 genannten Wertpapierdienstleistungen und der Datenbereitstellungsdienste gemäß § 1 Z 60 und Z 62 WAG 2018 sowie Art. 2 Abs. 1 Nr. 34 und 36 der Verordnung (EU) Nr. 600/2014 berechtigt; zur Erbringung von Datenbereitstellungsdiensten allerdings nur, soweit es sich um Datenbereitstellungsdienste mit begrenzter Bedeutung für den Binnenmarkt nach Maßgabe des aufgrund von Art. 2 Abs. 3 der Verordnung (EU) Nr. 600/2014 erlassenen delegierten Rechtsaktes handelt. Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 1 und Z 3 oder gemäß Abs. 1 Z 2 haben, sind zur Durchführung der in § 1 Abs. 2 Z 1 bis 5, 7 und 8 ZaDiG 2018 genannten Zahlungsdienste berechtigt und Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 6 haben, sind zur Durchführung der in § 1 Abs. 2 Z 5 ZaDiG 2018 genannten Zahlungsdienste berechtigt. Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 1 und 3 oder gemäß Abs. 1 Z 2 oder Z 6 haben, sind zur Ausgabe von E-Geld gemäß § 1 Abs. 1 E-Geldgesetz 2010 berechtigt. Im Übrigen bedarf die gewerbliche Erbringung von Zahlungsdiensten nach § 1 Abs. 2 ZaDiG 2018 und die Ausgabe von E-Geld gemäß § 1 Abs. 1 E-Geldgesetz 2010 durch Kreditinstitute einer Konzession der FMA, die sich nach den Konzessionsvoraussetzungen des BWG richtet. Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 1, 3, 7 oder 8 haben, sind zur Vermittlung des jeweiligen Bankgeschäfts gemäß Abs. 1 Z 18 lit. a bis d berechtigt. Kreditinstitute sind unter den in der Verordnung (EU) 2023/1114 genannten Voraussetzungen auch zur Ausgabe vermögenswertereferenzierter Token gemäß Art. 3 Abs. 1 Nr. 6 der Verordnung (EU) 2023/1114 und zur Durchführung von Kryptowerte-Dienstleistungen gemäß Art. 3 Abs. 1 Nr. 16 der Verordnung (EU) 2023/1114 berechtigt.
 (4) Der Bundesminister für Finanzen kann durch Verordnung die Liste der Tätigkeiten der Abs. 1 und 2 ändern oder ergänzen, wenn dies auf Grund von inhaltlich ausreichend bestimmten Verpflichtungen der Republik Österreich, die sich aus dem Beitritt zur Europäischen Union ergeben, erforderlich ist; sofern die Liste der Tätigkeiten des Abs. 2 geändert oder ergänzt wird, hat der Bundesminister für Finanzen die Verordnung im Einvernehmen mit dem Bundesministerin für Digitalisierung und Wirtschaftsstandort zu erlassen.(Anm. 1)
 (5) Bei der Entscheidung von Rechtsstreitigkeiten aus Bankgeschäften ist der Einwand, daß dem Anspruch ein als Spiel oder Wette zu beurteilendes Differenzgeschäft zugrunde liegt, unzulässig, sofern zumindest eine Vertragspartei zur gewerblichen Durchführung solcher Bankgeschäfte berechtigt ist.
 (6) § 1346 Abs. 2 ABGB ist auf Haftungen, die Kreditinstitute im Rahmen ihres Geschäftsbetriebs übernehmen, nicht anzuwenden.
@@ -160,7 +160,7 @@ das oder die von der FMA oder einer Behörde oder Stelle gemäß § 77 Abs. 5 Z 
 (Anm.: Z 76 aufgehoben durch BGBl. I Nr. 184/2013)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40249816","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40263577","since":"2024-07-20","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes und der Verordnung (EU) Nr. 575/2013 finden keine Anwendung auf
@@ -471,10 +471,10 @@ Die FMA hat den zuständigen Behörden des Aufnahmemitgliedstaates ferner mitzut
 (3) Der Zeitpunkt, an dem die grenzüberschreitende Spaltung wirksam wird, ist nach dem Personalstatut der übernehmenden Gesellschaft zu beurteilen. Die Vorstände der an der Spaltung beteiligten Gesellschaften haben die Spaltung zur Eintragung bei dem Gericht, in dessen Sprengel die übernehmende Gesellschaft ihren Sitz hat, anzumelden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40195799","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 11","id":"NOR40263585","since":"2024-07-20","amended_by":"BGBl. I Nr. 111/2024"} -->
 
 **Finanzinstitute aus Mitgliedstaaten in Österreich**
-§ 11. (1) Die in den Nummern 2 bis 15 des Anhangs I zur Richtlinie 2013/36/EU angeführten Tätigkeiten dürfen in Österreich von einem CRR-Finanzinstitut mit Sitz in einem Mitgliedstaat über eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs erbracht werden, soweit es auf Grund der Vorschriften des Sitzstaates dazu berechtigt ist und folgende Voraussetzungen erfüllt werden:
+§ 11. (1) Die in den Nummern 2 bis 17 des Anhangs I zur Richtlinie 2013/36/EU angeführten Tätigkeiten dürfen in Österreich von einem CRR-Finanzinstitut mit Sitz in einem Mitgliedstaat über eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs erbracht werden, soweit es auf Grund der Vorschriften des Sitzstaates dazu berechtigt ist und folgende Voraussetzungen erfüllt werden:
 - 1. Das Mutterunternehmen ist in dem Mitgliedstaat, dessen Recht auf das Tochterunternehmen Anwendung findet, als CRR-Kreditinstitut zugelassen und hat seinen Sitz in dem betreffenden Mitgliedstaat;
 - 2. die betreffenden Tätigkeiten werden im Hoheitsgebiet desselben Mitgliedstaates tatsächlich ausgeübt;
 - 3. das Mutterunternehmen hält mindestens 90 vH der mit den Anteilen oder Aktien des Tochterunternehmens verbundenen Stimmrechte;
@@ -491,7 +491,7 @@ Die FMA hat den zuständigen Behörden des Aufnahmemitgliedstaates ferner mitzut
 - 5. die Anschrift, unter der die Unterlagen des Finanzinstitutes gemäß Abs. 1 oder 2 in Österreich angefordert werden können;
 - 6. die Namen der verantwortlichen Leiter der Zweigstelle.
 Das Finanzinstitut hat der FMA jede Änderung der Angaben nach Z 4 bis 6 schriftlich anzuzeigen, wobei die Verfahrensbestimmungen gemäß § 9 Abs. 5 gelten.
-(4) Das erstmalige Tätigwerden in Österreich im Wege des freien Dienstleistungsverkehrs erfordert eine Mitteilung der zuständigen Behörde des Herkunftmitgliedstaates an die FMA, welche der Tätigkeiten nach den Nummern 2 bis 15 des Anhangs I zur Richtlinie 2013/36/EU ausgeübt werden sollen.
+(4) Das erstmalige Tätigwerden in Österreich im Wege des freien Dienstleistungsverkehrs erfordert eine Mitteilung der zuständigen Behörde des Herkunftmitgliedstaates an die FMA, welche der Tätigkeiten nach den Nummern 2 bis 17 des Anhangs I zur Richtlinie 2013/36/EU ausgeübt werden sollen.
 (5) Finanzinstitute gemäß Abs. 1 oder Abs. 2, die in Österreich über eine Zweigstelle
 - 1. Tätigkeiten nach § 1 Abs. 1 Z 2 bis 8, 11 oder 15 bis 17 erbringen, haben die §§ 34 bis 39a, 39e, 41, 44 Abs. 3 bis 6, 60 bis 63, 74 bis 75 und 94 einzuhalten;
 - 2. Tätigkeiten nach § 1 Abs. 2 erbringen, haben § 39 Abs. 3 und § 41 einzuhalten;
@@ -503,10 +503,10 @@ In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die übrigen
 In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die Bestimmungen der Verordnung (EU) Nr. 575/2013, die übrigen in § 69 genannten Bundesgesetze und die auf Grund der vorgenannten Bestimmungen erlassenen Verordnungen und Bescheide einzuhalten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40195800","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 13","id":"NOR40263586","since":"2024-07-20","amended_by":"BGBl. I Nr. 111/2024"} -->
 
 **Tochterunternehmen von Finanzinstituten aus Mitgliedstaaten in Österreich**
-§ 13. (1) Die in den Nummern 2 bis 15 des Anhangs I zur Richtlinie 2013/36/EU angeführten Tätigkeiten dürfen in Österreich über eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs durch ein CRR-Finanzinstitut erbracht werden, das ein Tochterunternehmen von solchen Finanzinstituten ist, die die in § 11 Abs. 1 Z 1 bis 5 oder § 11 Abs. 2 genannten Voraussetzungen erfüllen. Das in Österreich tätig werdende Finanzinstitut (Enkelunternehmen) muss auf Grund der Vorschriften seines Sitzstaates zur Ausübung dieser Tätigkeiten im Sitzstaat berechtigt sein.
+§ 13. (1) Die in den Nummern 2 bis 17 des Anhangs I zur Richtlinie 2013/36/EU angeführten Tätigkeiten dürfen in Österreich über eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs durch ein CRR-Finanzinstitut erbracht werden, das ein Tochterunternehmen von solchen Finanzinstituten ist, die die in § 11 Abs. 1 Z 1 bis 5 oder § 11 Abs. 2 genannten Voraussetzungen erfüllen. Das in Österreich tätig werdende Finanzinstitut (Enkelunternehmen) muss auf Grund der Vorschriften seines Sitzstaates zur Ausübung dieser Tätigkeiten im Sitzstaat berechtigt sein.
 (2) Weiters müssen folgende Voraussetzungen erfüllt werden:
 - 1. Das Mutterfinanzinstitut ist in dem Mitgliedstaat, dessen Recht auf sein Tochterunternehmen Anwendung findet, auf Grund von dessen Vorschriften zur Ausübung seiner Tätigkeiten als Finanzinstitut berechtigt;
 - 2. die betreffenden Tätigkeiten werden im Hoheitsgebiet desselben Mitgliedstaates vom Enkelunternehmen tatsächlich ausgeübt;
@@ -2249,7 +2249,7 @@ löst die Nichteinhaltung der aufsichtlichen Vorgabe gemäß Abs. 3 nicht die Be
 zu berücksichtigen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40198743","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
+<!-- {"label":"§ 71","id":"NOR40263582","since":"2024-07-20","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Vor-Ort-Prüfungen**
 § 71. (1) Prüfungen gemäß § 70 Abs. 1 Z 3 und 4 sind dem betroffenen Kreditinstitut mit Beginn der Prüfungshandlungen mitzuteilen. Ist eine Vereitelung des Prüfungszwecks durch eine Vorankündigung nicht anzunehmen und ist die Vorankündigung zur leichteren und rascheren Prüfungsdurchführung auf Grund organisatorischer Vorbereitungen des Kreditinstituts zweckmäßig, so kann die Prüfung vor Beginn angekündigt werden. Bei Prüfungen von Zweigstellen und Repräsentanzen sowie Unternehmen der Kreditinstitutsgruppe außerhalb Österreichs ist spätestens gleichzeitig die zuständige Behörde des Aufnahmestaates von der beabsichtigten Prüfung zu verständigen, sofern nicht bereits eine Einzelzustimmung gemäß Abs. 7 erteilt wurde. Die Prüfungsorgane sind mit einem schriftlichen Prüfungsauftrag zu versehen und haben sich vor Beginn der Prüfung unaufgefordert auszuweisen sowie den Prüfungsauftrag vorzuweisen.
@@ -3517,7 +3517,7 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 § 104. Die Worte „Bank“ und „öffentlich-rechtliche Kreditanstalt“ werden in allen Bundesgesetzlichen Regelungen durch die Worte „Kreditinstitut“ und „öffentlich-rechtliches Kreditinstitut“ ersetzt.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40254331","since":"2024-01-01","amended_by":"BGBl. I Nr. 106/2023"} -->
+<!-- {"label":"§ 105","id":"NOR40264190","since":"2024-07-20","amended_by":"BGBl. I Nr. 111/2024"} -->
 
 **Verweise und Verordnungen**
 § 105. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
@@ -3545,6 +3545,7 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 - 1. Richtlinie (EU) 2019/2034 über die Beaufsichtigung von Wertpapierfirmen und zur Änderung der Richtlinien 2002/87/EG, 2009/65/EG, 2011/61/EU, 2013/36/EU, 2014/59/EU und 2014/65/EU, ABl. Nr. L 314 vom 05.12.2019 S. 64, in der Fassung der Berichtigung ABl. Nr. L 214 vom 17.06.2021, S. 74;
 - 2. Verordnung (EU) 2019/2033 über Aufsichtsanforderungen an Wertpapierfirmen und zur Änderung der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 575/2013, (EU) Nr. 600/2014 und (EU) Nr. 806/2014, ABl. Nr. L 314 vom 05.12.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 261 vom 22.07.2021 S. 60.
 (21) Soweit in diesem Bundesgesetz auf die Verordnung (EU) Nr. 904/2010 verwiesen wird, so ist, sofern nichts anderes angeordnet ist, die Verordnung (EU) Nr. 904/2010 über die Zusammenarbeit der Verwaltungsbehörden und die Betrugsbekämpfung auf dem Gebiet der Mehrwertsteuer, ABl. Nr. L 268 vom 12.10.2010 S. 1, in der Fassung der Verordnung (EU) 2020/283, ABl. Nr. L 62 vom 02.03.2020 S. 1, anzuwenden.
+(22) Soweit in diesem Bundesgesetz auf die Verordnung (EU) 2023/1114 verwiesen wird, so ist, sofern nichts Anderes angeordnet ist, die Verordnung (EU) 2023/1114 über Märkte für Kryptowerte und zur Änderung der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 1095/2010 sowie der Richtlinien 2013/36/EU und (EU) 2019/1937, ABl. Nr. L 150 vom 09.06.2023 S. 40, in der Fassung der Verordnung (EU) 2023/2869, ABl. Nr. L 2023/2869 vom 20.12.2023, anzuwenden.
 
 ## § 106
 <!-- {"label":"§ 106","id":"NOR40195819","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
@@ -3577,7 +3578,7 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 (3) § 99b, § 99d Abs. 5 und § 103 Z 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40254682","since":"2023-07-22","amended_by":"BGBl. I Nr. 106/2023"} -->
+<!-- {"label":"§ 107","id":"NOR40264193","since":"2024-07-20","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
