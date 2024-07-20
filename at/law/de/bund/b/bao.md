@@ -239,6 +239,16 @@ Dies gilt nur insoweit, als der Erwerber im Zeitpunkt der Übereignung die in Be
 § 27. (1) Körperschaften, Personenvereinigungen sowie Vermögensmassen haben ihren Sitz im Sinn der Abgabenvorschriften an dem Ort, der durch Gesetz, Vertrag, Satzung, Stiftungsbrief und dergleichen bestimmt ist. Fehlt es an einer solchen Bestimmung, so gilt als Sitz der Ort der Geschäftsleitung.
 (2) Als Ort der Geschäftsleitung ist der Ort anzunehmen, an dem sich der Mittelpunkt der geschäftlichen Oberleitung befindet.
 
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR40263549","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
+
+§ 27a. (1) Für ein Rechtsgebilde, das
+- 1. seinen Sitz im Ausland und seinen Ort der Geschäftsleitung in Österreich hat,
+- 2. einer inländischen juristischen Person des privaten Rechts vergleichbar ist und
+- 3. nach dem Recht des Staates, in dem es seinen Sitz hat, rechtsfähig ist,
+gilt Folgendes: Erledigungen sind an dieses zu richten, soweit es nach den Abgabenvorschriften der Abgabenschuldner ist. Dies gilt auch dann, wenn es nach den Bestimmungen des bürgerlichen Rechts mangels Rechtsfähigkeit nicht als juristische Person zu behandeln ist. Die für juristische Personen geltenden Abgabenvorschriften sind auf dieses Rechtsgebilde sinngemäß anzuwenden.
+(2) Die Beteiligten haften für die Abgabenschulden des Rechtsgebildes im Sinn des Abs. 1, insoweit sie bei diesem nicht eingebracht werden können, wenn das Rechtsgebilde bis unmittelbar vor dem Verlust seiner Rechtsfähigkeit (Abs. 1 Z 3) seinen Sitz nicht in einem Mitgliedstaat der Europäischen Union oder in einem Staat des Europäischen Wirtschaftsraumes hatte. Das gilt auch dann, wenn das Rechtsgebilde seinen Sitz in einem Staat hat oder unmittelbar vor dem Verlust seiner Rechtsfähigkeit hatte, der die Europäische Union oder den Europäischen Wirtschaftsraum verlassen hat.
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12043799","since":"1962-01-01"} -->
 
@@ -698,17 +708,17 @@ von Abgabepflichtigen, die unter § 61 Abs. 1 Z 5 bis 8 fallen und denen noch ke
 - 6. die Erhebung der Einkommensteuer durch Abzug vom Arbeitslohn für Bezüge und Vorteile von Arbeitgebern ohne Betriebsstätte im Sinn des § 81 EStG 1988 im Inland sowie für die Entgegennahme und Bearbeitung von Lohnbescheinigungen gemäß § 84a Abs. 1 EStG 1988 (§ 47 Abs. 1 EStG 1988).
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40258395","since":"2024-01-01","amended_by":"BGBl. I Nr. 187/2023"} -->
+<!-- {"label":"§ 61","id":"NOR40263541","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 **Zuständigkeit des Finanzamtes für Großbetriebe**
 § 61. (1) Das Finanzamt für Großbetriebe ist in Bezug auf die in Abs. 2 und 3 genannten Angelegenheiten zuständig für
 - 1. Abgabepflichtige, die einen Gewerbebetrieb, eine Betriebsstätte oder einen wirtschaftlichen Geschäftsbetrieb unterhalten, wenn entweder die beiden zuletzt gemäß Abs. 5 bekannt gegebenen Umsatzerlöse (§ 189a Z 5 des Unternehmensgesetzbuches – UGB, dRGBl. S. 219/1897) oder die in den beiden zuletzt abgegebenen Steuererklärungen gemäß § 21 Abs. 4 UStG 1994 erklärten Umsätze gemäß § 1 Abs. 1 Z 1 UStG 1994 jeweils mehr als 10 Millionen Euro überschritten haben. Das Unterschreiten dieser Grenze ist unbeachtlich,
   - a) wenn ein Insolvenzverfahren mangels kostendeckenden Vermögens rechtskräftig nicht eröffnet wird,
-  - b) wenn es zu einer Liquidation im Rahmen eines Insolvenzverfahrens kommt,
+  - b) wenn es zu einer Liquidation kommt,
   - c) wenn ein Konkursverfahren nach § 123a oder § 139 IO aufgehoben wird oder
   - d) bis zur rechtskräftigen Bestätigung eines Sanierungsplans.
 - 2. Körperschaften des öffentlichen Rechts, wenn die in den beiden zuletzt abgegebenen Steuererklärungen gemäß § 21 Abs. 4 UStG 1994 erklärten Umsätze gemäß § 1 Abs. 1 Z 1 UStG 1994 jeweils mehr als 10 Millionen Euro überschritten haben – in diesem Fall ist das Finanzamt für Großbetriebe auch für sämtliche Betriebe gewerblicher Art dieser Körperschaft des öffentlichen Rechts zuständig;
-- 3. Abgabepflichtige, die in einem länderbezogenen Bericht gemäß § 2 Z 6 des Verrechnungspreisdokumentationsgesetzes – VPDG, BGBl. I Nr. 77/2016, der für das zweitvorangegangene Wirtschaftsjahr übermittelt worden (§ 8 VPDG) oder eingegangen ist (§ 12 VPDG) angeführt werden;
+- 3. Geschäftseinheiten einer berichtspflichtigen multinationalen Unternehmensgruppe gemäß § 3 Abs. 1 des Verrechnungspreisdokumentationsgesetzes – VPDG, BGBl. I Nr. 77/2016;
 - 4. die Oesterreichische Nationalbank;
 - 5. alle Unternehmen, die der Aufsicht aufgrund eines der in § 2 des Finanzmarktaufsichtsbehördengesetzes – FMABG, BGBl. I Nr. 97/2001, genannten Bundesgesetze unterliegen;
 - 6. Privatstiftungen im Sinn des Privatstiftungsgesetzes – PSG, BGBl. Nr. 694/1993 und vergleichbare ausländische Einrichtungen sowie der Stiftungseingangssteuer unterliegende Vermögensmassen;
@@ -719,7 +729,7 @@ von Abgabepflichtigen, die unter § 61 Abs. 1 Z 5 bis 8 fallen und denen noch ke
   - b) seinen Sitz nicht in Österreich hat;
 - 10. Abgabepflichtige, die Teil einer Organschaft im Sinn des § 2 Abs. 2 Z 2 UStG 1994 sind, wenn der Organträger oder zumindest ein Organ gemäß Z 1 bis 3 oder 5 bis 9 in die Zuständigkeit des Finanzamtes für Großbetriebe fällt;
 - 11. Abgabepflichtige, für die der Wechsel in die begleitende Kontrolle rechtskräftig festgestellt worden ist.
-- 12. Abgabepflichtige, die als Geschäftseinheit einer Unternehmensgruppe, als Joint Venture oder als Geschäftseinheit eines Joint Venture in einem Mindeststeuerbericht gemäß § 73 Mindestbesteuerungsgesetz (MinBestG), BGBl I Nr. 187/2023, oder in einer Voranmeldung für die Mindeststeuer gemäß § 77 MinBestG angeführt werden, die für das zweitvorangegangene Wirtschaftsjahr übermittelt worden oder eingegangen sind.
+- 12. Geschäftseinheiten einer Unternehmensgruppe gemäß § 3 des Mindestbesteuerungsgesetzes – MinBestG, BGBl. I Nr. 187/2023, Joint Venture gemäß § 61 Abs. 5 MinBestG und Geschäftseinheiten eines Joint Venture gemäß § 61 Abs. 6 MinBestG.
 (2) Das Finanzamt für Großbetriebe ist für die in Abs. 1 angeführten Abgabepflichtigen zuständig für die Erhebung sämtlicher bundesgesetzlich geregelter Abgaben. Ausgenommen davon sind
 - 1. die Abgaben, die durch das Zollamt Österreich zu erheben sind (§ 62),
 - 2. die Gebühren im Sinn des Gebührengesetzes 1957, BGBl. Nr. 267/1957,
@@ -784,7 +794,7 @@ Davon ausgenommen sind die Ernennung von Schiedsrichtern, die Einsetzung eines S
 (2) Die Ortsgemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg) fallen nicht in den Zuständigkeitsbereich des Zollamtes Österreich. Das gilt nicht für die Erhebung des Altlastenbeitrages.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40224293","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
+<!-- {"label":"§ 64","id":"NOR40263542","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 **5. Zentrale Services**
 **Organisation und Aufgaben**
@@ -793,8 +803,9 @@ Davon ausgenommen sind die Ernennung von Schiedsrichtern, die Einsetzung eines S
 - 1. die Sicherstellung einer einheitlichen Rechtsauslegung und Vollziehung,
 - 2. die Prüfung der Abgabenbehörden des Bundes und des Amtes für Betrugsbekämpfung gemäß § 115 des Bundeshaushaltsgesetzes 2013 – BHG 2013, BGBl. I Nr. 139/2009, in Verbindung mit § 129 Abs. 2 der Bundeshaushaltsverordnung 2013 – BHV 2013, BGBl. II Nr. 266/2010,
 - 3. die Entwicklung, der Aufbau und die Optimierung von EDV-technischen Lösungen für die Budgetgebarung im Umfang der Aufgaben eines haushaltsleitenden Organes (§ 6 Abs. 2 BHG 2013) für das gesamte Finanzressort,
-- 4. die Aus- und Weiterbildung der Bediensteten und
-- 5. die Unterstützung im Bereich der Datenverarbeitung.
+- 4. die Aus- und Weiterbildung der Bediensteten,
+- 5. die Unterstützung im Bereich der Datenverarbeitung und
+- 6. die Wahrnehmung von Aufgaben in Shared Service Funktion für die gesamte Bundesfinanzverwaltung, insbesondere in Bereichen der Infrastruktur, ITBetreuung und des Personalwesens.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40224289","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
@@ -1057,12 +1068,12 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 (2) In den Fällen des Abs. 1 ist eine elektronische Zustellung nur über ein Zustellsystem gemäß § 28 Abs. 3 ZustG zulässig.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40254847","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 101","id":"NOR40263543","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 § 101. (1) Ist eine schriftliche Ausfertigung an mehrere Personen gerichtet, die dieselbe abgabenrechtliche Leistung schulden oder die gemeinsam zu einer Abgabe heranzuziehen sind, und haben diese der Abgabenbehörde keinen gemeinsamen Zustellungsbevollmächtigten bekanntgegeben, so gilt mit der Zustellung einer einzigen Ausfertigung an eine dieser Personen die Zustellung an alle als vollzogen, wenn auf diese Rechtsfolge in der Ausfertigung hingewiesen wird.
 (Anm.: Abs. 2 aufgehoben durch Art. 8 Z 1,BGBl. I Nr. 117/2016)
-(3) Schriftliche Ausfertigungen, die in einem Feststellungsverfahren an eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit gerichtet sind (§ 191 Abs. 1 lit. a und c), können einer nach § 81 vertretungsbefugten Person oder abweichend von § 81 Abs. 2 auch einem Zustellungsbevollmächtigten nach § 9 Abs. 1 ZustG zugestellt werden. Mit der Zustellung einer einzigen Ausfertigung an diese Person gilt die Zustellung an alle Mitglieder der Personenvereinigung oder Personengemeinschaft als vollzogen, wenn auf diese Rechtsfolge in der Ausfertigung hingewiesen wird.
-(4) Schriftliche Ausfertigungen, die nach Beendigung einer Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit in einem Feststellungsverfahren (§ 188) an diejenigen ergehen, denen gemeinschaftliche Einkünfte zugeflossen sind (§ 191 Abs. 1 lit. c), können einer nach § 81 vertretungsbefugten Person oder abweichend von § 81 Abs. 2 auch einem Zustellungsbevollmächtigten nach § 9 Abs. 1 ZustG zugestellt werden. Mit der Zustellung einer einzigen Ausfertigung an diese Person gilt die Zustellung an alle, denen der Bescheid gemeinschaftliche Einkünfte zurechnet, als vollzogen, wenn auf diese Rechtsfolge in der Ausfertigung hingewiesen wird.
+(3) Schriftliche Ausfertigungen, die in einem Feststellungsverfahren an eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit gerichtet sind (§ 191 Abs. 1 lit. a und c), können einer nach § 81 vertretungsbefugten Person oder einem Zustellungsbevollmächtigten nach § 9 Abs. 1 ZustG zugestellt werden. Mit der Zustellung einer einzigen Ausfertigung an diese Person gilt die Zustellung an alle Mitglieder der Personenvereinigung oder Personengemeinschaft als vollzogen, wenn auf diese Rechtsfolge in der Ausfertigung hingewiesen wird.
+(4) Schriftliche Ausfertigungen, die nach Beendigung einer Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit in einem Feststellungsverfahren (§ 188) an diejenigen ergehen, denen gemeinschaftliche Einkünfte zugeflossen sind (§ 191 Abs. 1 lit. c), können einer nach § 81 vertretungsbefugten Person oder einem Zustellungsbevollmächtigten nach § 9 Abs. 1 ZustG zugestellt werden. Mit der Zustellung einer einzigen Ausfertigung an diese Person gilt die Zustellung an alle, denen der Bescheid gemeinschaftliche Einkünfte zurechnet, als vollzogen, wenn auf diese Rechtsfolge in der Ausfertigung hingewiesen wird.
 
 ## § 102
 <!-- {"label":"§ 102","id":"NOR40211774","since":"2019-12-01","amended_by":"BGBl. I Nr. 104/2018"} -->
@@ -1117,10 +1128,10 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 (3) Gegen die Ablehnung eines Antrages auf Verlängerung einer Frist ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40093315","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
+<!-- {"label":"§ 111","id":"NOR40263544","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 **J. Zwangs-, Ordnungs- und Mutwillensstrafen**
-§ 111. (1) Die Abgabenbehörden sind berechtigt, die Befolgung ihrer auf Grund gesetzlicher Befugnisse getroffenen Anordnungen zur Erbringung von Leistungen, die sich wegen ihrer besonderen Beschaffenheit durch einen Dritten nicht bewerkstelligen lassen, durch Verhängung einer Zwangsstrafe zu erzwingen. Zu solchen Leistungen gehört auch die elektronische Übermittlung von Anbringen und Unterlagen, wenn eine diesbezügliche Verpflichtung besteht.
+§ 111. (1) Die Abgabenbehörden sind berechtigt, die Befolgung ihrer Anordnungen zur Erbringung von Leistungen, die sich wegen ihrer besonderen Beschaffenheit durch einen Dritten nicht bewerkstelligen lassen, durch Verhängung einer Zwangsstrafe zu erzwingen. Zu solchen Leistungen gehört auch die elektronische Übermittlung von Anbringen und Unterlagen, wenn eine diesbezügliche Verpflichtung besteht.
 (2) Bevor eine Zwangsstrafe festgesetzt wird, muß der Verpflichtete unter Androhung der Zwangsstrafe mit Setzung einer angemessenen Frist zur Erbringung der von ihm verlangten Leistung aufgefordert werden. Die Aufforderung und die Androhung müssen schriftlich erfolgen, außer wenn Gefahr im Verzug ist.
 (3) Die einzelne Zwangsstrafe darf den Betrag von 5 000 Euro nicht übersteigen.
 (4) Gegen die Androhung einer Zwangsstrafe ist ein abgesondertes Rechtsmittel nicht zulässig.
@@ -1466,10 +1477,10 @@ Unternehmer haben jede Änderung der tatsächlichen Verhältnisse für die Erlas
 (2) Sind amtliche Vordrucke für Abgabenerklärungen aufgelegt, so sind die Abgabenerklärungen unter Verwendung dieser Vordrucke abzugeben. Soweit Abgabenerklärungen, für die die Einreichung im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise zugelassen ist, in einer solchen Weise eingereicht werden, entfällt die Verpflichtung zur Verwendung der amtlichen Vordrucke. Die Versicherungsnummer (§ 30c Abs. 1 Z 1 ASVG), die Firmenbuchnummer (§ 30 Firmenbuchgesetz) und die Melderegisterzahl (§ 16 Meldegesetz 1991), sofern diese bekannt ist, sind anzugeben, wenn dies für die Abgabenerklärungen vorgesehen ist.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR40254849","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 134","id":"NOR40263545","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 § 134. (1) Die Abgabenerklärungen für die Einkommensteuer, die Körperschaftsteuer, die Umsatzsteuer sowie für die Feststellung der Einkünfte (§ 188) sind bis zum Ende des Monates April jeden Folgejahres einzureichen. Diese Abgabenerklärungen sind bis Ende des Monates Juni einzureichen, wenn die Übermittlung elektronisch erfolgt. Der Bundesminister für Finanzen kann diese Fristen bei Vorliegen außergewöhnlicher Umstände, die eine längere Frist rechtfertigen, mit Verordnung erstrecken.
-(2) Die Abgabenbehörde kann im Einzelfall auf begründeten Antrag die in Abgabenvorschriften bestimmte Frist zur Einreichung einer Abgabenerklärung verlängern. Wird einem Antrag auf Verlängerung der Frist zur Einreichung der Abgabenerklärung nicht stattgegeben, so ist für die Einreichung der Abgabenerklärung eine Nachfrist von mindestens einer Woche zu setzen.
+(2) Die Abgabenbehörde kann im Einzelfall auf begründeten Antrag die in Abgabenvorschriften bestimmte Frist zur Einreichung einer Abgabenerklärung verlängern. Wird ein Antrag auf Verlängerung der Frist zur Einreichung der Abgabenerklärung abgewiesen, so ist für die Einreichung der Abgabenerklärung eine Nachfrist von mindestens einer Woche zu setzen.
 
 ## § 134a
 <!-- {"label":"§ 134a","id":"NOR40258397","since":"2024-01-01","amended_by":"BGBl. I Nr. 201/2023"} -->
@@ -2175,7 +2186,7 @@ Von der Erlassung eines Bescheides gemäß Z 1 kann abgesehen werden, wenn der A
 § 205b. Für Landes- und Gemeindeabgaben gilt § 205a nicht.
 
 ## § 205c
-<!-- {"label":"§ 205c","id":"NOR40246317","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 205c","id":"NOR40263546","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 **Umsatzsteuerzinsen**
 § 205c. (1) Mit Umsatzsteuerzinsen zu verzinsen ist
@@ -2194,7 +2205,7 @@ Von der Erlassung eines Bescheides gemäß Z 1 kann abgesehen werden, wenn der A
 - 2. im Fall von Nachforderungen
   - a) solange ein den Voranmeldungszeitraum beinhaltender Veranlagungsbescheid (§ 21 Abs. 4 UStG 1994) noch nicht erlassen wurde, ab dem 91. Tag nach Fälligkeit der Vorauszahlung bis zur Bekanntgabe des Bescheides bzw. Erkenntnisses,
   - b) danach ab dem 1. Oktober des Folgejahres bis zur Bekanntgabe des Bescheides bzw. des Erkenntnisses.
-Gutschriften sind nur insoweit zu verzinsen, als der Überschuss in der Voranmeldung oder der Umsatzsteuerjahreserklärung geltend gemacht wurde.
+Gutschriften sind nur insoweit zu verzinsen, als der Überschuss in der Voranmeldung oder der Umsatzsteuerjahreserklärung geltend gemacht wurde. Unterschiedsbeträge zu Gunsten des Abgabepflichtigen sind nur insoweit zu verzinsen, als die betreffenden Beträge entrichtet oder dafür zuvor Nachforderungszinsen festgesetzt wurden.
 (3) Abgabepflichtige können in Fällen des Abs. 2 innerhalb eines Jahres ab Bekanntgabe des zuletzt ergangenen Bescheides, mit dem Umsatzsteuerzinsen festgesetzt werden, zusätzlich eine Verzinsung im Sinn des Abs. 1 Z 1 lit. b ab dem 91. Tag nach Einlangen der Voranmeldung bis zum 90. Tag nach Einlangen der Umsatzsteuerjahreserklärung beantragen. Wurden die Umsatzsteuerzinsen nicht festgesetzt, ist der Antrag innerhalb eines Jahres ab Bekanntgabe des Umsatzsteuerjahresbescheides zu stellen. Der Antrag ist über FinanzOnline einzubringen und hat zu enthalten:
 - 1. den Voranmeldungszeitraum,
 - 2. die erstmalige Erklärung und
@@ -2766,7 +2777,7 @@ Der Antrag kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der
 (2) Wird einer Bescheidbeschwerde gegen einen gemäß § 299 Abs. 1 oder § 300 Abs. 1 aufhebenden Bescheid oder gegen einen die Wiederaufnahme des Verfahrens bewilligenden oder verfügenden Bescheid (§ 307 Abs. 1) entsprochen, so ist eine gegen den den aufgehobenen Bescheid ersetzenden Bescheid (§ 299 Abs. 2 bzw. § 300 Abs. 3) oder eine gegen die Sachentscheidung (§ 307 Abs. 1) gerichtete Bescheidbeschwerde mit Beschwerdevorentscheidung (§ 262) oder mit Beschluss (§ 278) als gegenstandslos zu erklären.
 
 ## § 262
-<!-- {"label":"§ 262","id":"NOR40145149","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 262","id":"NOR40263547","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 **9. Beschwerdevorentscheidung**
 § 262. (1) Über Bescheidbeschwerden ist nach Durchführung der etwa noch erforderlichen Ermittlungen von der Abgabenbehörde, die den angefochtenen Bescheid erlassen hat, mit als Beschwerdevorentscheidung zu bezeichnendem Bescheid abzusprechen.
@@ -2775,6 +2786,10 @@ Der Antrag kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der
 - b) wenn die Abgabenbehörde die Bescheidbeschwerde innerhalb von drei Monaten ab ihrem Einlangen dem Verwaltungsgericht vorlegt.
 (3) Wird in der Bescheidbeschwerde lediglich die Gesetzwidrigkeit von Verordnungen, die Verfassungswidrigkeit von Gesetzen oder die Rechtswidrigkeit von Staatsverträgen behauptet, so ist keine Beschwerdevorentscheidung zu erlassen, sondern die Bescheidbeschwerde unverzüglich dem Verwaltungsgericht vorzulegen.
 (4) Weiters ist keine Beschwerdevorentscheidung zu erlassen, wenn der Bundesminister für Finanzen den angefochtenen Bescheid erlassen hat.
+(5) Die Erlassung einer Beschwerdevorentscheidung hat auch zu unterbleiben, wenn
+- 1. sich die Beschwerde gegen die Zurückweisung einer Streitbeilegungsbeschwerde gemäß § 15 Abs. 2 EUBStbG richtet,
+- 2. sich die Beschwerde dagegen richtet, dass kein Zugang zum schiedsgerichtlichen Verfahren gemäß § 18 Abs. 1 EUBStbG gewährt worden ist oder
+- 3. sich die Beschwerde dagegen richtet, dass der Antrag auf Einsetzung eines Schiedsgerichts gemäß § 33 Abs. 1 EUBStbG als nicht zulässig oder nicht fristgerecht eingebracht gewertet worden ist.
 
 ## § 263
 <!-- {"label":"§ 263","id":"NOR40145098","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -3399,7 +3414,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40262248","since":"2024-06-06","amended_by":"BGBl. I Nr. 56/2024"} -->
+<!-- {"label":"§ 323","id":"NOR40263548","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -3493,6 +3508,7 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 (80) § 39, § 40 Abs. 2 und 3, § 40a Z 1, § 40b, § 41 Abs. 1, 2, 4 und 5, § 42, § 43, § 44 Abs. 2, § 45a und § 126 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 188/2023, treten mit 1. Jänner 2024 in Kraft.
 (81) § 80 Abs. 3 und § 160 Abs. 3, in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2023, treten mit 1. Jänner 2024 in Kraft.
 (82) § 134a Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 201/2023 tritt mit 1. Jänner 2024 in Kraft und ist erstmalig auf Abgabenerklärungen anzuwenden, die einen Veranlagungszeitraum betreffen, der nach dem 31. Dezember 2022 endet.
+(83) § 27a, § 61 Abs. 1 Z 1 lit. b, Z 3 und Z 12, § 64 Abs. 2, § 101 Abs. 3 und 4, § 111 Abs. 1, § 134 Abs. 2, § 205c Abs. 2 und § 262 Abs. 5, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2024, treten am Tag nach der Kundmachung in Kraft. § 27a ist auf alle Fälle anzuwenden, in denen der Bescheid zur Festsetzung der Abgabe im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes noch nicht bekannt gegeben ist.
 (______________
 Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 mit BGBl. II Nr. 140/2019 kundgemacht.)
 
