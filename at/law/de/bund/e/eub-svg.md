@@ -182,6 +182,11 @@ jeden Wechsel zwischen einem österreichischen pensionsversicherungsfreien Diens
 - 1. rückwirkend mit 1. Jänner 2005 die §§ 1 Z 1, 2 und 6, 2 Abs. 1 bis 3 und Abs. 5, 3, 4, 5 Abs. 1, 6, 8, 9 Abs. 1 und 2, 10, 11 samt Überschrift, 12 Abs. 1 bis 7, 13, 14 samt Überschrift sowie 15 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2006 sowie die Aufhebung der §§ 1 Z 3 und 12 Abs. 8;
 - 2. rückwirkend mit 1. Mai 2003 die §§ 16 und 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2006.
 
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40264474","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
+
+§ 19a. Die §§ 1 Z 7, 2 Abs. 4 Z 1 und 2, 2 Abs. 4 Z 5, 4 samt Überschrift, 6 letzter Satz, 7, 9 Abs. 3, 12 Abs. 3 Z 1 lit. b, 12 Abs. 3 Z 2 lit. c und 13 samt Überschrift in der Fassung BGBl. I Nr. 106/2024 treten rückwirkend mit 1. Jänner 2020 in Kraft.
+
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40080219","since":"2003-05-01","amended_by":"BGBl. I Nr. 118/2006"} -->
 
