@@ -450,7 +450,7 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 (7) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, die in Abs. 6 Z 1 angeführten Datenarten im Einzelfall aus der Anwendung Pflegegeldinformation – PFIF des Dachverbandes der Sozialversicherungsträger abzufragen.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40245797","since":"2023-01-01","amended_by":"BGBl. I Nr. 129/2022"} -->
+<!-- {"label":"§ 21b","id":"NOR40264533","since":"2024-07-20","amended_by":"BGBl. I Nr. 109/2024"} -->
 
 § 21b. (1) Zum Zweck der Unterstützung der 24-Stunden-Betreuung pflegebedürftiger Personen im Sinne des HBeG können nach Maßgabe der dafür zur Verfügung stehenden Mittel aus dem Unterstützungsfonds für Menschen mit Behinderung (§ 22 des Bundesbehindertengesetzes) Zuwendungen an pflegebedürftige Personen oder deren Angehörige gewährt werden.
 (2) Voraussetzungen für die Gewährung einer Zuwendung sind:
@@ -461,7 +461,7 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 - 5.
   - a) eine theoretische Ausbildung der Betreuungskraft, die im Wesentlichen der Ausbildung eines Heimhelfers nach der Vereinbarung gemäß Artikel 15a B-VG zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, BGBl. I Nr. 55/2005, entspricht oder,
   - b) dass die Betreuungskraft seit mindestens sechs Monaten die Betreuung im Sinne des HBeG oder gemäß § 159 GewO 1994 nach den Erfordernissen einer sachgerechten Betreuung des Förderwerbers durchgeführt hat oder
-  - c) eine Befugnis der Betreuungskraft gemäß §§ 3b oder 15 Abs. 7 des Gesundheits- und Krankenpflegegesetzes (GuKG), BGBl. I Nr. 108/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008, oder gemäß § 50b des Ärztegesetzes 1998, BGBl. I Nr. 169, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008.
+  - c) eine Befugnis der Betreuungskraft gemäß §§ 3b oder 15 Abs. 6 Gesundheits- und Krankenpflegegesetz (GuKG), BGBl. I Nr. 108/1997, in der jeweils geltenden Fassung, oder gemäß § 50b Ärztegesetz 1998, BGBl. I Nr. 169/1998, in der jeweils geltenden Fassung.
 Eine dieser Voraussetzungen muss ab 1. Jänner 2009 erfüllt sein. Von der Voraussetzung der Z 4 kann auf die Dauer von längstens 6 Monaten ab In-Kraft-Treten dieser Bestimmung abgesehen werden.
 (3) Aus verwaltungsökonomischen Gründen können die Zuwendungen auf der Basis einer entsprechenden Vereinbarung an Gebietskörperschaften, Körperschaften öffentlichen Rechts oder Sozialversicherungsträger ausbezahlt werden, sofern damit der Zweck der Zuwendung erreicht wird.
 (4) Der Bundesminister für Soziales und Konsumentenschutz hat nähere Bestimmungen über die Voraussetzungen, unter denen eine Zuwendung im Sinne des Abs. 1 gewährt werden kann (wie die Höhe der Zuwendung, besonders berücksichtigungswürdige Umstände, Abwicklung, Maßnahmen der Qualitätssicherung), in Form von Richtlinien zu erlassen. Vor Erlassung dieser Richtlinien ist der Bundesbehindertenbeirat (§ 8 des Bundesbehindertengesetzes) zu hören. Diese Richtlinien haben im Bundesministerium für Soziales und Konsumentenschutz zur Einsichtnahme aufzuliegen.
@@ -493,6 +493,12 @@ Eine dieser Voraussetzungen muss ab 1. Jänner 2009 erfüllt sein. Von der Vorau
   - c) Geburtsdatum,
   - d) Versicherungsstatus,
   - e) Adresse.
+(7a) Der Dachverband der Sozialversicherungsträger hat zur Feststellung der Voraussetzungen einer Zuwendung zur Unterstützung der 24Stunden-Betreuung pflegebedürftiger Personen gemäß § 21b dem Bundesamt für Soziales und Behindertenwesen folgende personenbezogene Daten der pflegebedürftigen Person elektronisch aus der Anwendung Pflegegeldinformation – PFIF automationsunterstützt zu übermitteln:
+- 1. Pflegegeldstufe und Änderungen der Pflegegeldstufe,
+- 2. Vorliegen, Wegfall und Änderung des Erschwerniszuschlages,
+- 3. Vorliegen und Wegfall der Mobilitätshilfe im engeren Sinn,
+- 4. Vorliegen und Wegfall einer Legalzession gemäß § 13 BPGG,
+- 5. Krankenhausaufenthalte des Pflegegeldbeziehers bzw. der Pflegegeldbezieherin, die eine Dauer von drei Monaten übersteigen.
 (8) Zur Feststellung, ob eine selbstständige Personenbetreuungskraft im gesetzlichen Ausmaß (voll)versichert und im Haushalt des jeweiligen Förderungswerbers bzw. der jeweiligen Förderungswerberin angemeldet ist, wird das Bundesamt für Soziales und Behindertenwesen ermächtigt, die in Abs. 7 Z 3 genannten personenbezogenen Daten, regelmäßig und automationsunterstützt vom Dachverband der Sozialversicherungsträger sowie über die gemäß § 2a SMSG, BGBl. I Nr. 18/2017, geführte Kontaktdatenbank abzufragen und zu verarbeiten.
 (9) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, zur Erfüllung der ihm obliegenden Aufgaben im Zusammenhang mit der Kostenabrechnung und zur Information, personenbezogene Daten an die Länder, an den Fonds Soziales Wien und an die Pensionsversicherungsanstalt elektronisch zu übermitteln.
 (9a) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, zum Zweck der Bedarfs- und Entwicklungsplanung im Zusammenhang mit der 24-Stunden-Betreuung die personenbezogenen Daten pflegebedürftiger Personen gemäß Abs. 7 Z 1 lit. a, b, g h, i und m an die für die Aufgabenerfüllung zuständigen Ämter der Landesregierungen, Magistrate, Bezirkshauptmannschaften, Gemeinden und an den Fonds Soziales Wien auf deren Anfrage zu übermitteln, sofern diese für die Aufgabenerfüllung in deren örtlichen und sachlichen Zuständigkeitsbereich erforderlich sind und pseudonymisierte Daten vom jeweiligen Übermittlungsempfänger mit nachvollziehbarer Begründung nicht als ausreichend dargelegt werden. Das Bundesamt für Soziales und Behindertenwesen hat bei der Datenübermittlung die in Artikel 32 Datenschutz-Grundverordnung festgelegten Datensicherheitsmaßnahmen einzuhalten. Die verarbeiteten personenbezogenen Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden, spätestens jedoch mit Ablauf eines Jahres ab dem Zeitpunkt der Übermittlung.
@@ -577,11 +583,11 @@ beim Bundesamt für Soziales und Behindertenwesen einzubringen. Wird der Antrag 
 (3) In Fällen einer Familienhospizkarenz sind die Abs. 1 und 2 sinngemäß anzuwenden.
 
 ## § 21g
-<!-- {"label":"§ 21g","id":"NOR40257210","since":"2023-12-23","amended_by":"BGBl. I Nr. 161/2023"} -->
+<!-- {"label":"§ 21g","id":"NOR40264534","since":"2024-07-20","amended_by":"BGBl. I Nr. 109/2024"} -->
 
 **3c. Abschnitt**
 **Angehörigenbonus bei Selbst- oder Weiterversicherung**
-§ 21g. (1) Personen, die einen nahen Angehörigen oder eine nahe Angehörige mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach § 5 dieses Gesetzes in häuslicher Umgebung pflegen und sich aufgrund dieser Tätigkeit gemäß § 18a oder § 18b ASVG in der Pensionsversicherung selbstversichert haben oder gemäß § 77 Abs. 6 ASVG, § 28 Abs. 6 BSVG oder § 33 Abs. 9 GSVG in der Pensionsversicherung weiterversichert haben, gebührt der Angehörigenbonus im Jahr 2023 in Höhe von 750 Euro und in weiterer Folge jährlich in Höhe von 1.500 Euro.
+§ 21g. (1) Personen, die einen nahen Angehörigen oder eine nahe Angehörige mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach § 5 dieses Gesetzes in häuslicher Umgebung pflegen und sich aufgrund dieser Tätigkeit gemäß § 18a oder § 18b ASVG in der Pensionsversicherung selbstversichert haben oder gemäß § 77 Abs. 6 ASVG, § 28 Abs. 6 BSVG oder § 33 Abs. 9 GSVG in der Pensionsversicherung weiterversichert haben, gebührt der Angehörigenbonus monatlich in Höhe von 125 Euro (Anm. 1).
 (2) Der Angehörigenbonus ist von Amts wegen bei Vorliegen der Voraussetzungen gem. Abs. 1 höchstens für ein Jahr rückwirkend jedoch frühestens ab 1. Juli 2023 an die anspruchsberechtigte Person durch den für die Selbstversicherung nach § 18a oder § 18b ASVG bzw. den für die Weiterversicherung gemäß § 77 Abs. 6 ASVG, § 28 Abs. 6 BSVG oder § 33 Abs. 9 GSVG zuständigen Entscheidungsträger in monatlichen Teilbeträgen zur Auszahlung zu bringen. In jenen Fällen, in denen sowohl eine Selbstversicherung in der Pensionsversicherung nach § 18a oder § 18b ASVG, als auch eine Weiterversicherung in der Pensionsversicherung nach § 77 Abs. 6 ASVG, § 28 Abs. 6 BSVG oder § 33 Abs. 9 GSVG vorliegt, gebührt der Angehörigenbonus nur einmal.
 (3) Über die Gewährung oder Entziehung des Angehörigenbonus entscheidet der jeweils zuständige Entscheidungsträger nach Abs. 2 mittels Bescheid. In jenen Fällen, in denen sowohl eine Selbstversicherung in der Pensionsversicherung nach § 18a oder § 18b ASVG, als auch eine Weiterversicherung in der Pensionsversicherung nach § 77 Abs. 6 ASVG, § 28 Abs. 6 BSVG oder § 33 Abs. 9 GSVG vorliegt, richtet sich die Zuständigkeit nach der Selbstversicherung. Die Zuständigkeit zur Gewährung des Angehörigenbonus wird durch eine später erworbene zusätzliche Selbstversicherung in der Pensionsversicherung nach § 18a oder § 18b ASVG nicht berührt.
 (4) Die Entscheidungsträger sind ermächtigt, die für die Durchführung des nach Abs. 1 gewährten Angehörigenbonus in Abs. 5 angeführten, personenbezogenen Daten zu verarbeiten.
@@ -604,16 +610,19 @@ beim Bundesamt für Soziales und Behindertenwesen einzubringen. Wird der Antrag 
 (6) Die Entscheidungsträger sind ermächtigt, die in Abs. 5 Z 1 angeführten Datenarten der pflegebedürftigen Person im Einzelfall zur Feststellung eines Anspruches nach Abs. 1 aus der Anwendung Pflegegeldinformation – PFIF des Dachverbandes der Sozialversicherungsträger abzufragen.
 (7) Der Angehörigenbonus gilt nicht als Einkommen im Sinne von bundesgesetzlichen Vorschriften und ist unpfändbar und unverpfändbar.
 (8) § 9 Abs. 3 erster Satz und Abs. 5 erster Satz, § 10 auch iVm § 39 ASVG, § 19 GSVG und § 17 BSVG, § 11, § 17 Abs. 2, § 18 Abs. 4, § 21, § 23, § 24, § 26 und § 27 Abs. 5 sind sinngemäß anzuwenden.
-(9) Der in Abs. 1 genannte Betrag von 1.500 Euro ist mit Wirkung vom 1. Jänner 2025 und in der Folge mit Wirkung vom 1. Jänner jeden Jahres mit dem Anpassungsfaktor (§ 108f ASVG) zu vervielfachen und auf volle 10 Cent zu runden. Der Vervielfachung sind die für das jeweils vorangegangene Jahr ermittelten und gerundeten Beträge zugrunde zu legen. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat den sich ergebenden Betrag für jedes Jahr durch Verordnung festzustellen. Diese Verordnung kann auch rückwirkend in Kraft gesetzt werden.
+(9) Der in Abs. 1 genannte Betrag ist mit Wirkung vom 1. Jänner 2025 und in der Folge mit Wirkung vom 1. Jänner jeden Jahres mit dem Anpassungsfaktor (§ 108f ASVG) zu vervielfachen und auf volle 10 Cent zu runden. Der Vervielfachung sind die für das jeweils vorangegangene Jahr ermittelten und gerundeten Beträge zugrunde zu legen. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat den sich ergebenden Betrag für jedes Jahr durch Verordnung festzustellen. Diese Verordnung kann auch rückwirkend in Kraft gesetzt werden.
+(______________
+Anm. 1: gemäß BGBl. II Nr. 417/2024 für 2025: 130,80 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 134,30 €)
 
 ## § 21h
-<!-- {"label":"§ 21h","id":"NOR40257211","since":"2023-12-23","amended_by":"BGBl. I Nr. 161/2023"} -->
+<!-- {"label":"§ 21h","id":"NOR40264535","since":"2024-07-20","amended_by":"BGBl. I Nr. 109/2024"} -->
 
 **Angehörigenbonus**
-§ 21h. (1) Personen, die einen nahen Angehörigen oder eine nahe Angehörige mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach § 5 dieses Gesetzes in häuslicher Umgebung seit mindestens einem Jahr überwiegend pflegen und keinen Anspruch auf einen Angehörigenbonus nach § 21g dieses Gesetzes haben, gebührt der Angehörigenbonus im Jahr 2023 in Höhe von 750 Euro und in weiterer Folge jährlich in Höhe von 1.500 Euro. Der Angehörigenbonus kann aufgrund eines Pflegefalles nur einem pflegenden nahen Angehörigen zuerkannt werden. Einem pflegenden Angehörigen kann der Angehörigenbonus nur aufgrund eines Pflegefalls zuerkannt werden.
+§ 21h. (1) Personen, die einen nahen Angehörigen oder eine nahe Angehörige mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach § 5 dieses Gesetzes in häuslicher Umgebung seit mindestens einem Jahr überwiegend pflegen und keinen Anspruch auf einen Angehörigenbonus nach § 21g dieses Gesetzes haben, gebührt der Angehörigenbonus monatlich in Höhe von 125 Euro (Anm. 1). Der Angehörigenbonus kann aufgrund eines Pflegefalles nur einem pflegenden nahen Angehörigen zuerkannt werden. Einem pflegenden Angehörigen kann der Angehörigenbonus nur aufgrund eines Pflegefalls zuerkannt werden.
 (2) Der Anspruch nach Abs. 1 besteht nur, wenn
 - 1. der nahe Angehörige oder die nahe Angehörige die Person mit Anspruch auf Pflegegeld seit mindestens einem Jahr vor dem Beginn des Anspruchs auf den Angehörigenbonus überwiegend gepflegt hat und in diesem Zeitraum ein Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 bestanden hat und
-- 2. das monatliche Netto-Jahresdurchschnittseinkommen des nahen Angehörigen oder der nahen Angehörigen im Kalenderjahr, welches der Antragstellung vorangeht, einen Betrag von 1.500 Euro pro Monat nicht übersteigt. Für die Ermittlung der Höhe dieses Einkommens ist der § 264 Abs. 5 ASVG sinngemäß anzuwenden und vom Jahresbruttoeinkommen die einbehaltenen SV-Beiträge, Kammerumlage, Wohnbauförderung und die insgesamt einbehaltene Lohnsteuer oder die Einkommensteuer in Abzug zu bringen. Als monatliches Netto-Jahresdurchschnittseinkommen gilt ein Zwölftel des so ermittelten Betrages. Der Nachweis ist durch den letzten rechtskräftigen Einkommensteuerbescheid, durch Lohnzettel, eine Einnahmen-Ausgaben-Rechnung, eine Einkommensteuererklärung, eine wahrheitsgemäße Erklärung über das Einkommen oder durch Bestätigungen der, die Einkommen auszahlenden Stellen, zu erbringen.
+- 2. das monatliche Netto-Jahresdurchschnittseinkommen des nahen Angehörigen oder der nahen Angehörigen im Kalenderjahr, welches der Antragstellung vorangeht, einen Betrag von 1.500 Euro (Anm. 2) pro Monat nicht übersteigt. Für die Ermittlung der Höhe dieses Einkommens ist der § 264 Abs. 5 ASVG sinngemäß anzuwenden und vom Jahresbruttoeinkommen die einbehaltenen SV-Beiträge, Kammerumlage, Wohnbauförderung und die insgesamt einbehaltene Lohnsteuer oder die Einkommensteuer in Abzug zu bringen. Als monatliches Netto-Jahresdurchschnittseinkommen gilt ein Zwölftel des so ermittelten Betrages. Der Nachweis ist durch den letzten rechtskräftigen Einkommensteuerbescheid, durch Lohnzettel, eine Einnahmen-Ausgaben-Rechnung, eine Einkommensteuererklärung, eine wahrheitsgemäße Erklärung über das Einkommen oder durch Bestätigungen der, die Einkommen auszahlenden Stellen, zu erbringen.
 (3) Der Angehörigenbonus ist auf Antrag bei Vorliegen der Voraussetzungen gem. Abs. 1 und 2 frühestens ab 1. Juli 2023 an die anspruchsberechtigte Person durch den zuständigen Entscheidungsträger in monatlichen Teilbeträgen zur Auszahlung zu bringen. Liegen die Anspruchsvoraussetzungen des Abs. 1 und Abs. 2 deshalb erst nach dem 1. Juli 2023 vor, weil der Jahreszeitraum gem. Abs. 2 Z 1 erst nach diesem erfüllt ist, gebührt der Angehörigenbonus rückwirkend ab 1. Juli 2023. Wird der Jahreszeitraum des Abs. 2 Z 1 erst vollständig nach dem 1. Juli 2023 erfüllt, gebührt der Angehörigenbonus ein Jahr rückwirkend gerechnet ab dem auf die Antragstellung folgenden Monat.
 (4) Über die Gewährung, Entziehung oder Ablehnung des Angehörigenbonus entscheidet der jeweils für das Pflegegeld der gepflegten Person zuständige Entscheidungsträger mittels Bescheid.
 (5) Die zuständigen Entscheidungsträger sind ermächtigt, die für die Durchführung der nach Abs. 1 gewährten Zuwendung in Abs. 6 angeführten, personenbezogenen Daten zu verarbeiten.
@@ -639,7 +648,12 @@ beim Bundesamt für Soziales und Behindertenwesen einzubringen. Wird der Antrag 
 (8) Der Angehörigenbonus gilt nicht als Einkommen im Sinne von bundesgesetzlichen Vorschriften und ist unpfändbar und unverpfändbar.
 (9) Ein Wegfall der Voraussetzungen gemäß Abs. 1 und 2 ist dem zuständigen Entscheidungsträger binnen 4 Wochen zu melden und führt zu einer Entziehung des Angehörigenbonus durch den zuständigen Entscheidungsträger. Wird nach der Gewährung in weiterer Folge die Einkommensgrenze gemäß Abs. 2 Z 2 in einem vorangegangenen Kalenderjahr überschritten, ist der Angehörigenbonus, mit dem auf die Feststellung folgenden Monat zu entziehen.
 (10) § 9 Abs. 3 erster Satz und Abs. 5 erster Satz, § 10, § 11, § 17 Abs. 2, § 18 Abs. 4, § 21, § 23, § 24, § 25 Abs. 1, § 26 und § 27 Abs. 5 sind sinngemäß anzuwenden.
-(11) Der in Abs. 2 Z 2 genannte Betrag ist mit Wirkung vom 1. Jänner 2025 und in der Folge mit Wirkung vom 1. Jänner jeden Jahres mit der Aufwertungszahl (§ 108a ASVG), der in Abs. 1 genannte Betrag von 1.500 Euro ist mit Wirkung vom 1. Jänner 2025 und in der Folge mit Wirkung vom 1. Jänner jeden Jahres mit dem Anpassungsfaktor (§ 108f ASVG) zu vervielfachen und auf volle 10 Cent zu runden. Der Vervielfachung sind die für das jeweils vorangegangene Jahr ermittelten und gerundeten Beträge zugrunde zu legen. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat die sich ergebenden Beträge für jedes Jahr durch Verordnung festzustellen. Diese Verordnung kann auch rückwirkend in Kraft gesetzt werden.
+(11) Der in Abs. 2 Z 2 genannte Betrag ist mit Wirkung vom 1. Jänner 2025 und in der Folge mit Wirkung vom 1. Jänner jeden Jahres mit der Aufwertungszahl (§ 108a ASVG), der in Abs. 1 genannte Betrag ist mit Wirkung vom 1. Jänner 2025 und in der Folge mit Wirkung vom 1. Jänner jeden Jahres mit dem Anpassungsfaktor (§ 108f ASVG) zu vervielfachen und auf volle 10 Cent zu runden. Der Vervielfachung sind die für das jeweils vorangegangene Jahr ermittelten und gerundeten Beträge zugrunde zu legen. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat die sich ergebenden Beträge für jedes Jahr durch Verordnung festzustellen. Diese Verordnung kann auch rückwirkend in Kraft gesetzt werden.
+(______________
+Anm. 1: gemäß BGBl. II Nr. 417/2024 für 2025: 130,80 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 134,30 €
+Anm. 2: für 2025: 1 594,50 €
+für 2026: 1 710,90 €)
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40215215","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -744,7 +758,7 @@ Für Personen nach
 § 32. Die Entscheidungsträger und Gerichte sind ermächtigt, die auf Grund der im § 3 genannten Normen verarbeiteten personenbezogenen Daten von Anspruchsberechtigten oder Anspruchswerbern nach diesem Bundesgesetz betreffend Generalien, Versicherungsnummer, Art und Einschätzung der Gesundheitsschädigung, das sind personenbezogene Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes zu verarbeiten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40241448","since":"2022-07-01","amended_by":"BGBl. I Nr. 251/2021"} -->
+<!-- {"label":"§ 33","id":"NOR40264536","since":"2024-07-20","amended_by":"BGBl. I Nr. 109/2024"} -->
 
 **Mitwirkung**
 § 33. (1) Die Entscheidungsträger und die übrigen Träger der Sozialversicherung, die Bezirksverwaltungsbehörden und Ämter der Landesregierungen sind verpflichtet, auf Verlangen einander sowie den Gerichten die zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes erforderlichen personenbezogenen Daten betreffend Generalien der Anspruchsberechtigten oder Anspruchswerber, Versicherungsnummer, Zugehörigkeit zum anspruchsberechtigten Personenkreis (§ 3), Art und Einschätzung der Gesundheitsschädigung, das sind personenbezogene Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zu übermitteln.
@@ -774,7 +788,12 @@ Für Personen nach
 - 2. Beginn der Leistung,
 - 3. Datum und Grund der Einstellung des Leistungsbezuges.
 Die beim Dachverband der Sozialversicherungsträger dafür anfallenden Kosten sind von den Ländern zu ersetzen.
-(Anm.: Abs. 7 mit Ablauf des 30.6.2022 außer Kraft getreten)
+(7) Der Dachverband der Sozialversicherungsträger ist ermächtigt, folgende personenbezogene Daten der pflegebedürftigen Person in pseudonymisierter Form aus der Anwendung Pflegegeldinformation – PFIF an die Gesundheit Österreich GmbH zu wissenschaftlichen Forschungszwecken sowie zu statistischen Zwecken zur Erfüllung der Aufgaben der Gesellschaft gemäß § 4 des Bundesgesetzes über die Gesundheit Österreich GmbH, BGBl. I Nr. 132/2006 in der jeweils geltenden Fassung, elektronisch zu übermitteln:
+- 1. Pflegegeldstufe,
+- 2. Veränderung der Pflegegeldstufe,
+- 3. Anzahl der Ruhenstage pro Monat,
+- 4. Erschwerniszuschlag,
+- 5. Postleitzahl.
 (8) Abs. 7 tritt mit Ablauf des 30. Juni 2022 außer Kraft.
 
 ## § 33a
@@ -1115,7 +1134,7 @@ Anm. 1: vgl. BGBl. II Nr. 335/2023)
 (5) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz nach Maßgabe der technischen und organisatorischen Möglichkeiten durch Verordnung zu bestimmen. Die entsprechende Verordnung ist bis spätestens 31. Dezember 2023 zu erlassen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40259054","since":"2023-12-31","amended_by":"BGBl. I Nr. 170/2023"} -->
+<!-- {"label":"§ 49","id":"NOR40264537","since":"2024-07-20","amended_by":"BGBl. I Nr. 109/2024"} -->
 
 **Inkrafttreten**
 § 49. (1) § 4 Abs. 1, § 5, § 9 Abs. 1 und Abs. 3 Z 2, § 12, § 13 Abs. 1, § 14a, § 17, § 25 Abs. 1, § 32 und § 47 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
@@ -1166,6 +1185,7 @@ Anm. 1: vgl. BGBl. II Nr. 335/2023)
 (36) § 21c Abs. 3b sowie § 21d Abs. 2 Z 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2023 treten mit 1. November 2023 in Kraft.
 (37) § 21g Abs. 3 letzter Satz, § 21g Abs. 8, § 21h Abs. 1 erster Satz, § 21h Abs. 2 Z 2 letzter Satz, § 21h Abs. 3, § 48g Abs. 11 bis 13 sowie § 48h Abs. 1 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (38) § 48d Abs. 3 tritt gleichzeitig mit dem Inkrafttreten des Finanzausgleichsgesetzes 2024, BGBl. I Nr. 168/2023 außer Kraft.
+(39) § 21b Abs. 2 Z 5 lit. c und Abs. 7a, § 21g Abs. 1 und Abs. 9 erster Satz, § 21h Abs. 1 erster Satz und Abs. 11 erster Satz sowie § 33 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161597","since":"1995-07-01"} -->
