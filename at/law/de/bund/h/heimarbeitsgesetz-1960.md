@@ -50,11 +50,11 @@ language_status: "official"
 (6) Meldungen nach Abs. 1 und 5 sind von Stempelgebühren des Bundes befreit.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40260826","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
+<!-- {"label":"§ 8","id":"NOR40264540","since":"2024-07-20","amended_by":"BGBl. I Nr. 110/2024"} -->
 
 **Bekanntgabe der Arbeits- und Lieferungsbedingungen**
 § 8. (1) Der Auftraggeber hat dem Heimarbeiter unverzüglich nach Abschluss des Vertrags eine schriftliche Aufzeichnung über die jeweils geltenden Lieferungsbedingungen zu übergeben oder nach Wahl des Heimarbeiters in elektronischer Form zu übermitteln. Darüber hinaus hat er unverzüglich nach Beginn des Beschäftigungsverhältnisses, eine schriftliche Aufzeichnung über die wesentlichen Rechte und Pflichten aus dem Vertrag (Dienstzettel) auszuhändigen oder nach Wahl des Heimarbeiters in elektronischer Form zu übermitteln. Solche Aufzeichnungen sind von Stempel- und unmittelbaren Gebühren befreit. Der Dienstzettel hat jedenfalls folgende Angaben zu enthalten:
-- 1. Name und Anschrift des Aufraggebers, Sitz des Betriebes,
+- 1. Name und Anschrift des Auftraggebers, Sitz des Betriebes,
 - 2. Name und Anschrift des Heimarbeiters,
 - 3. Beginn des Beschäftigungsverhältnisses,
 - 4. bei Beschäftigungsverhältnissen auf bestimmte Zeit das Ende des Beschäftigungsverhältnisses,
