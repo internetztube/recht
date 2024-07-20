@@ -2438,7 +2438,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 § 193. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR40244325","since":"2022-06-09","amended_by":"BGBl. I Nr. 69/2022"} -->
+<!-- {"label":"§ 194","id":"NOR40263601","since":"2024-07-20","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Inkrafttreten**
 § 194. (1) Dieses Bundesgesetz tritt am 3. Jänner 2018 in Kraft. § 94 ist auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2017 beginnen.
@@ -2452,6 +2452,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 (9) § 93 Abs. 10 und § 153 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I. Nr. 190/2021 (Anm.: richtig: BGBl. I Nr. 190/2021) treten mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft.
 (10) § 92 Abs. 1, § 93 Abs. 2 Z 6, § 95 Abs. 1, § 106 Abs. 1 Z 31, 32 und 34, § 190 Abs. 4 Z 16 und Abs. 5 Z 13 und § 192a Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 treten mit dem auf die Kundmachung folgenden Tag in Kraft. Das Inhaltverzeichnis hinsichtlich der Einträge zum 5. Abschnitt des 1. Hauptstücks, der 5 Abschnitt des 1. Hauptstücks, § 105 Abs. 1 Z 1 und Abs. 2 Z 1 und § 106 Abs. 1 Z 33 treten mit Ablauf des Tages der Kundmachung außer Kraft.
 (11) Das Inhaltsverzeichnis, § 18 Abs. 1, Abs. 1a und Abs. 3, § 19 Abs. 2, 3 und Abs. 5 Z 2, § 20 Abs. 1a, § 190 Abs. 4 Z 16 und § 192a Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2022 treten mit dem auf die Kundmachung folgenden Tag in Kraft. Das Inhaltverzeichnis hinsichtlich § 100 und § 100 treten mit Ablauf des 31. Jänner 2022 außer Kraft. § 133 Z 7 tritt mit Ablauf des Tages der Kundmachung außer Kraft.
+(12) § 10 Abs. 1, § 11 Abs. 1, § 21 Abs. 1 Z 2, § 190 Abs. 5 Z 19 und 20 sowie § 192a Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 treten mit 17. Jänner 2025 in Kraft. § 21 Abs. 1 Z 3 tritt mit Ablauf des 16. Jänner 2025 außer Kraft.
 
 ## § 195
 <!-- {"label":"§ 195","id":"NOR40216693","since":"2019-06-10","amended_by":"BGBl. I Nr. 64/2019"} -->
