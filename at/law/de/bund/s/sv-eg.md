@@ -287,6 +287,13 @@ Näheres zu den Abs. 4 und 5 wird insbesondere durch die Krankenordnung entsprec
 
 § 9n. § 8e samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
+## § 9o
+<!-- {"label":"§ 9o","id":"NOR40264441","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
+
+§ 9o. Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2024 in Kraft:
+- 1. rückwirkend mit 1. Jänner 2021 § 1 Abs. 3;
+- 2. rückwirkend mit 1. Jänner 2020 die §§ 1 Abs. 1 Z 6, 2 Abs. 1 lit. b und 8a.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40134502","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
