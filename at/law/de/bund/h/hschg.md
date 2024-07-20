@@ -99,7 +99,7 @@ language_status: "official"
 (4) Vertragliche Vereinbarungen oder einseitige Anordnungen sind, insoweit sie von den Vorschriften dieses Bundesgesetzes abweichen, ohne eine der Voraussetzungen des Abs. 1 bis 3 zu erfüllen, rechtsunwirksam.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40251200","since":"2023-02-25"} -->
+<!-- {"label":"§ 5","id":"NOR40263633","since":"2024-07-20","amended_by":"BGBl. I Nr. 111/2024"} -->
 
 **Begriffsbestimmungen**
 § 5. Im Sinne dieses Bundesgesetzes bedeutet
@@ -119,7 +119,7 @@ language_status: "official"
 - 10. „Rechtsträger des öffentlichen Sektors“: Juristische Personen des öffentlichen Sektors im Sinne der Z 7 zuzüglich der Organisationseinheiten und jener natürlichen Personen, deren Handeln der juristischen Person des öffentlichen Sektors zuzurechnen ist;
 - 11. „Rechtsträger des privaten Sektors“: Unternehmen im Sinne der Z 14 zuzüglich sonstiger rechtsfähiger Personenvereinigungen und natürlicher Personen, die nicht eine der Merkmale der Z 10 erfüllen;
 - 12. „Rechtsverletzung“: Verstoß gegen eine der in § 3 Abs. 3 bis 5 genannten Rechtsvorschriften oder deren Ziel oder Zweck, erhebliche Missstände und Unregelmäßigkeiten in den in § 3 Abs. 3 bis 5 genannten Bereichen sowie darauf bezogene Verschleierungs- und versuchte Verschleierungshandlungen;
-- 13. „Richtlinie 2019/1937/EU“: Richtlinie 2019/1937/EU zum Schutz von Personen, die Verstöße gegen das Unionsrecht melden, ABl. Nr. L 305 vom 26.11.2019 S. 17 in der Fassung der Verordnung (EU) Nr. 2020/1503, ABl. Nr. L 347 vom 20.10.2020 S. 1, und der Verordnung (EU) Nr. 2022/1925, ABl. Nr. L 265 vom 12.10.2022 S. 1;
+- 13. „Richtlinie 2019/1937/EU“: Richtlinie 2019/1937/EU zum Schutz von Personen, die Verstöße gegen das Unionsrecht melden, ABl. Nr. L 305 vom 26.11.2019 S. 17, zuletzt geändert durch die Verordnung (EU) 2024/573, ABl. Nr. L 2024/573 vom 20.02.2024;
 - 14. „Unternehmen“: juristische Person des Privatrechts oder rechtsfähige Personengesellschaft, die nicht eine der Merkmale der Z 7 erfüllt;
 - 15. „Veröffentlichung“: Hinweisgebung durch öffentliches Zugänglichmachen eines Hinweises.
 
@@ -431,9 +431,10 @@ begeht eine Verwaltungsübertretung und ist, wenn die Tat nicht nach einer ander
 § 27. Mit der Vollziehung insbesondere des § 12 Abs. 3 sind die Präsidentin oder der Präsident des Nationalrates, die oder der Vorsitzende der Volksanwaltschaft, die Präsidentin oder der Präsident des Rechnungshofes, die Präsidentin oder der Präsident des Verfassungsgerichtshofes, die Präsidentin oder der Präsident des Verwaltungsgerichtshofes, die Bundespräsidentin oder der Bundespräsident, mit der Vollziehung der übrigen Bestimmungen dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister in ihrem oder seinem jeweiligen Zuständigkeitsbereich betraut.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40251223","since":"2023-02-25"} -->
+<!-- {"label":"§ 28","id":"NOR40263634","since":"2024-07-20","amended_by":"BGBl. I Nr. 111/2024"} -->
 
 **Inkrafttreten**
 § 28. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft, ausgenommen die §§ 11 bis 13 hinsichtlich der Unternehmen und juristischen Personen des öffentlichen Sektors mit weniger als 250 Beschäftigten. Für die Einrichtung von internen und externen Stellen gilt eine Übergangsfrist von sechs Monaten ab dem Inkrafttreten dieses Bundesgesetzes.
 (2) Die §§ 11 bis 13 treten hinsichtlich der Unternehmen und juristischen Personen mit weniger als 250 Beschäftigten am 17. Dezember 2023 in Kraft.
+(2a) § 5 Z 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2024 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (3) Die Regelungen dieses Bundesgesetzes sind im Jahr 2026 vom Bundesminister oder von der Bundesministerin für Arbeit und Wirtschaft zu evaluieren.
