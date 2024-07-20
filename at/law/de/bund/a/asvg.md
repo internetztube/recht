@@ -12456,6 +12456,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 **Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 109/2024**
 § 805. § 292 Abs. 4 lit. o in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2024 tritt mit 1. Jänner 2025 in Kraft.
 
+## § 806
+<!-- {"label":"§ 806","id":"NOR40264391","since":"2024-07-20","amended_by":"BGBl. I Nr. 110/2024"} -->
+
+**Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 110/2024**
+§ 806. § 49 Abs. 3 Z 31 sowie § 175 Abs. 1a und 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2024 treten mit 1. Jänner 2025 in Kraft.“
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 

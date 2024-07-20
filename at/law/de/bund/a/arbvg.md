@@ -2934,7 +2934,7 @@ zu erfolgen hat.
 § 271. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 272
-<!-- {"label":"§ 272","id":"NOR40253120","since":"2023-08-01","amended_by":"BGBl. I Nr. 60/2023"} -->
+<!-- {"label":"§ 272","id":"NOR40264546","since":"2024-07-20","amended_by":"BGBl. I Nr. 110/2024"} -->
 
 **IX. Teil**
 **Wirksamkeitsbeginn und Vollziehung**
@@ -2954,7 +2954,7 @@ zu erfolgen hat.
 - 10. § 144 Abs. 2, 3 und 4, § 145 Abs. 6, § 147 letzter Satz und § 148 Abs. 5 hinsichtlich der Aufgaben des Präsidenten des Gerichtshofes und der Kanzleibediensteten, der Bundesminister für Justiz,
 - 11. aller übrigen Bestimmungen der Bundesminister für soziale Verwaltung betraut.
 (3) Verordnungen auf Grund der Bestimmungen dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Zeitpunkt in Kraft gesetzt werden.
-(4) § 8 Z 2, § 29, § 31 Abs. 5, 6 und 7, § 32 Abs. 3, § 40 Abs. 4a, § 52 Abs. 1 erster Satz, § 62b Abs. 1 letzter Satz, § 62c, § 73 Abs. 1, § 74, § 82 Abs. 6, § 85 Abs. 1, §§ 88a und 88b, § 108 Abs. 2a und 4, § 109 Abs. 3, § 110 Abs. 6, 6a und 6b, § 113 Abs. 5, § 114 Abs. 2 und 3, § 117 Abs. 5, § 118 Abs. 6, § 123 Abs. 4, § 131f sowie § 170 in der Fassung des Bundesgesetzes BGBl. Nr. 460/1993 treten mit 1. Juli 1993 in Kraft. § 53 Abs. 1, § 108 Abs. 1 letzter Satz, § 109 Abs. 1 Z 1a und Abs. 1a, § 126 Abs. 5, § 132 Abs. 1 letzter Satz, Abs. 2 zweiter Satz und Abs. 4 letzter Satz, sowie § 160 Abs. 1 und Abs. 2 Z 3 treten gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *) in Kraft.
+(4) § 8 Z 2, § 29, § 31 Abs. 5, 6 und 7, § 32 Abs. 3, § 40 Abs. 4a, § 52 Abs. 1 erster Satz, § 62b Abs. 1 letzter Satz, § 62c, § 73 Abs. 1, § 74, § 82 Abs. 6, § 85 Abs. 1, §§ 88a und 88b, § 108 Abs. 2a und 4, § 109 Abs. 3, § 110 Abs. 6, 6a und 6b, § 113 Abs. 5, § 114 Abs. 2 und 3, § 117 Abs. 5, § 118 Abs. 6, § 123 Abs. 4, § 131f sowie § 170 in der Fassung des Bundesgesetzes BGBl. Nr. 460/1993 treten mit 1. Juli 1993 in Kraft. § 53 Abs. 1, § 108 Abs. 1 letzter Satz, § 109 Abs. 1 Z 1a und Abs. 1a, § 126 Abs. 5, § 132 Abs. 1 letzter Satz, Abs. 2 zweiter Satz und Abs. 4 letzter Satz, sowie § 160 Abs. 1 und Abs. 2 Z 3 treten gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum in Kraft.
 (5) §§ 92a, 105 Abs. 3 Z 1 lit. g, 113 Abs. 2 Z 5 und Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 450/1994 treten mit 1. Jänner 1995 in Kraft. § 99a tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
 (6) § 146 Abs. 2a in der Fassung des Bundesgesetzes BGBl. Nr. 417/1996 tritt mit 1. August 1996 in Kraft und ist auf Verfahren vor der Schlichtungsstelle anzuwenden, deren Errichtung nach dem 31. Juli 1996 beantragt worden ist.
 (7) § 1 Abs. 2 Z 1, § 21 Abs. 1 erster Satz, § 49 Abs. 1 erster Satz, § 62c Abs. 1, § 70 Z 4, § 105 Abs. 3 Z 1 lit. h, § 110 Abs. 6b, § 112 Abs. 4, § 129 Abs. 3 Z 3, § 141 Abs. 2 und 3, § 145 Abs. 2 und 5, § 160 Abs. 3 und § 169 in der Fassung des Bundesgesetzes BGBl. Nr. 601/1996 treten mit 1. Oktober 1996 in Kraft. Die §§ 166 bis 168 treten mit Ablauf des 30. September 1996 außer Kraft. § 40 Abs. 4b, § 105 Abs. 3 Z 1 lit. j, § 113 Abs. 2 Z 6 und 7, Abs. 4 Z 4 und 5, Abs. 5 Z 5 und 6 sowie die Bestimmungen des V. Teiles in der Fassung des Bundesgesetzes BGBl. Nr. 601/1996 treten mit 22. September 1996 in Kraft.
@@ -2989,8 +2989,7 @@ zu erfolgen hat.
 (36) § 97 Abs. 1 Z 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2021 tritt mit 1. April 2021 in Kraft.
 (37) § 92a Abs. 3 und § 105 Abs. 3 Z 1 lit. g) in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2022 treten mit 1. Juli 2022 in Kraft.
 (38) § 113 Abs. 2 Z 13 und 14, Abs. 4 Z 12 und 13, Abs. 5 Z 12 und 13, § 218 Abs. 3a, die Überschrift des VIII. Teiles, die Bezeichnung und Überschrift des 1. Hauptstückes des VIII. Teiles, § 258 Abs. 1 Einleitungsteil, Abs. 1 Z 1 und Abs. 3, § 259 Abs. 1 und 2, § 261 Abs. 1 und 3, § 262 samt Überschrift, die Bestimmungen des 2. und 3. Hauptstückes des VIII. Teiles sowie die Paragraphenbezeichnungen der §§ 271 und 272 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2023 treten mit 1. August 2023 in Kraft.
-_________________________
-*) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen
+(39) § 97 Abs. 1 Z 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2024 tritt mit 1. Jänner 2025 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40062844","since":"2005-02-16"} -->

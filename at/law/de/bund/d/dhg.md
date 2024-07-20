@@ -65,9 +65,10 @@ language_status: "official"
 (2) Abs. 1 gilt nicht für eine Aufrechnung auf Grund eines rechtskräftigen Urteils.
 
 ## Art. 1 § 8
-<!-- {"label":"Art. 1 § 8","id":"NOR40232056","since":"2021-04-01","amended_by":"BGBl. I Nr. 61/2021"} -->
+<!-- {"label":"Art. 1 § 8","id":"NOR40264544","since":"2024-07-20","amended_by":"BGBl. I Nr. 110/2024"} -->
 
-§ 8. § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2021 tritt mit 1. April 2021 in Kraft.
+§ 8. (1) § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2021 tritt mit 1. April 2021 in Kraft.
+(2) § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2024 tritt mit 1. Jänner 2025 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161161","since":"1983-03-23"} -->
