@@ -2488,7 +2488,7 @@ Die Informationen gemäß Z 2 sind auch dem ESRB im Einklang mit Art. 15 der Ver
 - 2. der Anteilinhaber das depotführende Kreditinstitut beauftragt, den Gegenwert der zum Zeitpunkt der Erfüllung der Voraussetzungen gemäß Z 1 vorhandenen Anteile, oder die Anteile selbst, an ein Versicherungsunternehmen seiner Wahl als Einmalprämie für eine vom Anteilinhaber nachweislich abgeschlossene Pensionszusatzversicherung (§ 108b des Einkommensteuergesetzes 1988) zu überweisen.
 
 ## § 186
-<!-- {"label":"§ 186","id":"NOR40254755","since":"2024-01-01","amended_by":"BGBl. I Nr. 111/2023"} -->
+<!-- {"label":"§ 186","id":"NOR40263477","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 **4. Teil**
 **Steuern**
@@ -2755,7 +2755,7 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 4. Die Herausgabeansprüche gemäß Z 3 verjähren mit Ablauf des 31. Dezember 2032.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR40249869","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
+<!-- {"label":"§ 196","id":"NOR40263478","since":"2024-07-20","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Verweise und Verordnungen**
 § 196. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich anderes angeordnet.
@@ -2786,7 +2786,7 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 25. Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088, ABl. Nr. L 198 vom 22.06.2020 S. 13;
 - 26. Delegierte Richtlinie (EU) 2021/1270 zur Änderung der Richtlinie 2010/43/EU in Bezug auf die von Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) zu berücksichtigenden Nachhaltigkeitsrisiken und – faktoren, ABl. Nr. L 277 vom 02.08.2021 S. 141;
 - 27. Verordnung (EU) Nr. 1286/2014 über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsanlageprodukte (PRIIP), ABl. Nr. L 352 vom 09.12.2014 S. 1 in der Fassung der Verordnung (EU) 2019/1156 zur Erleichterung des grenzüberschreitenden Vertriebs von Organismen für gemeinsame Anlagen und zur Änderung der Verordnungen (EU) Nr. 345/2013, (EU) Nr. 346/2013 und (EU) Nr. 1286/2014, ABl. Nr. L 188 vom 12.07.2019 S. 55.
-- 27. Verordnung (EU) 2019/2033 über Aufsichtsanforderungen an Wertpapierfirmen und zur Änderung der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 575/2013, (EU) Nr. 600/2014 und (EU) Nr. 806/2014, ABl. Nr. L 314 vom 05.12.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 261 vom 22.07.2021 S. 60;
+- 28. Verordnung (EU) 2019/2033 über Aufsichtsanforderungen an Wertpapierfirmen und zur Änderung der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 575/2013, (EU) Nr. 600/2014 und (EU) Nr. 806/2014, ABl. Nr. L 314 vom 05.12.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 261 vom 22.07.2021 S. 60;
 (3) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 (4) Soweit in anderen Bundesgesetzen auf Bestimmungen des InvFG 1993 verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
@@ -2846,7 +2846,7 @@ geschaffen.
 - 3. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40254754","since":"2023-07-22","amended_by":"BGBl. I Nr. 111/2023"} -->
+<!-- {"label":"§ 200","id":"NOR40263480","since":"2024-07-20","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Inkrafttreten**
 § 200. (1) Dieses Bundesgesetz tritt mit 1. September 2011 in Kraft.
@@ -2889,6 +2889,7 @@ geschaffen.
 (35) § 134 Abs. 6, § 137 Abs. 4, § 138 Abs. 8, § 142 Abs. 3, § 196 Abs. 2 Z 27 und § 196a Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2022 treten mit 1. Jänner 2023 in Kraft.
 (36) § 6 Abs. 2 Z 12 lit. a, § 8 Abs. 2 und § 196 Abs. 2 Z 3, 7, 13, 17 und 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 treten mit 1. Februar 2023 in Kraft. § 6 Abs. 2 Z 12 lit. c tritt mit Ablauf des 31. Januar 2023 außer Kraft.
 (37) § 164 Abs. 3 Z 8, § 166 Abs. 3 sowie § 186 Abs. 1, 3 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2023 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 186 Abs. 5 Z 2 lit. c und d in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2023 treten mit 1. Jänner 2024 in Kraft und sind erstmalig auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2023 beginnen.
+(38) § 10 Abs. 4a, § 36 Abs. 4 erster und dritter Satz, § 196 Abs. 2 Z 29 und § 196a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 treten mit 17. Jänner 2025 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40200808","since":"2018-04-25"} -->
