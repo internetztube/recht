@@ -197,10 +197,10 @@ schriftlich zu informieren. Diese Information kann auch durch Aushang an einer g
 - 2. die sich aus den Bestimmungen der §§ 2, 2i und 11b ergebenden Rechte.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40260839","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
+<!-- {"label":"§ 7a","id":"NOR40264613","since":"2024-07-20","amended_by":"BGBl. I Nr. 110/2024"} -->
 
 **Nichtaushändigung eines Dienstzettels**
-§ 7a. Hat der Arbeitgeber oder die Arbeitgeberin dem Arbeitnehmer oder der Arbeitnehmerin den Dienstzettel nach § 2 Abs. 1 bis 4 nicht ausgehändigt, ist der Arbeitgeber oder die Arbeitgeberin von der Bezirksverwaltungsbehörde mit Geldstrafe von 100 Euro bis zu 436 Euro zu bestrafen. Sind mehr als fünf Arbeitnehmer oder Arbeitnehmerinnen betroffen oder wurde der Arbeitgeber oder die Arbeitgeberin innerhalb der letzten drei Jahre vor der neuerlichen Übertretung nach dieser Bestimmung rechtskräftig bestraft, beträgt die Geldstrafe 500 Euro bis 2000 Euro. Unabhängig von der Anzahl der von der Verwaltungsübertretung betroffenen Arbeitnehmer oder Arbeitnehmerinnen begeht der Arbeitgeber oder die Arbeitgeberin eine einzige Verwaltungsübertretung. Stellt die Bezirksverwaltungsbehörde nach Einleitung des Strafverfahrens fest, dass der Arbeitgeber oder die Arbeitgeberin dem Arbeitnehmer oder der Arbeitnehmerin inzwischen nachweislich einen Dienstzettel ausgehändigt hat und das Verschulden des Arbeitgebers oder der Arbeitgeberin gering ist, hat sie von der Verhängung einer Geldstrafe absehen.
+§ 7a. Hat der Arbeitgeber oder die Arbeitgeberin dem Arbeitnehmer oder der Arbeitnehmerin den Dienstzettel nach § 2 Abs. 1 bis 4 nicht ausgehändigt, ist der Arbeitgeber oder die Arbeitgeberin von der Bezirksverwaltungsbehörde mit Geldstrafe von 100 Euro bis zu 436 Euro zu bestrafen. Sind mehr als fünf Arbeitnehmer oder Arbeitnehmerinnen betroffen oder wurde der Arbeitgeber oder die Arbeitgeberin innerhalb der letzten drei Jahre vor der neuerlichen Übertretung nach dieser Bestimmung rechtskräftig bestraft, beträgt die Geldstrafe 500 Euro bis 2000 Euro. Unabhängig von der Anzahl der von der Verwaltungsübertretung betroffenen Arbeitnehmer oder Arbeitnehmerinnen begeht der Arbeitgeber oder die Arbeitgeberin eine einzige Verwaltungsübertretung. Stellt die Bezirksverwaltungsbehörde nach Einleitung des Strafverfahrens fest, dass der Arbeitgeber oder die Arbeitgeberin dem Arbeitnehmer oder der Arbeitnehmerin inzwischen nachweislich einen Dienstzettel ausgehändigt hat und das Verschulden des Arbeitgebers oder der Arbeitgeberin gering ist, hat sie von der Verhängung einer Geldstrafe abzusehen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12108891","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
@@ -428,10 +428,10 @@ Der Arbeitnehmer hat den Arbeitgeber unverzüglich über die Verkehrsbeschränku
 (3) Abweichend von § 11 Abs. 1 und Abs. 1a und § 11a Abs. 1 verlängern sich Rahmenfrist und höchstmögliche Dauer der Bildungskarenz oder Bildungsteilzeit um jenen Zeitraum, um den sich die Dauer einer zu einem konkreten Ausbildungsziel führenden Ausbildung auf Grund der durch die Corona-Krise bedingten Einschränkungen verlängert. Dies gilt auch für Arbeitnehmer, die den Landarbeitsordnungen der Bundesländer und in Vorarlberg dem Land- und Forstarbeitsgesetz unterliegen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes in Kraft sind.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40260837","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
+<!-- {"label":"§ 19","id":"NOR40264614","since":"2024-07-20","amended_by":"BGBl. I Nr. 110/2024"} -->
 
 **Inkrafttreten und Vollziehung**
-§ 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum 1) in Kraft.
+§ 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum in Kraft.
 - 1. Die §§ 8 bis 10 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 450/1994 treten mit 1. Jänner 1995 in Kraft. (Anm.: in der Aufzählung fehlt die Umbenennung der §§ 8 bis 10 in §§ 11 bis 13)
 - 2. § 7 Abs. 2, 4 und 5 und § 7a dieses Bundesgesetzes, in der Fassung des Bundesgesetzes BGBl. Nr. 895/1995, treten mit 1. Jänner 1996 in Kraft.
 - 3. § 5 Abs. 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 754/1996 tritt mit 1. Jänner 1997 in Kraft.
@@ -490,13 +490,12 @@ Der Arbeitnehmer hat den Arbeitgeber unverzüglich über die Verkehrsbeschränku
 - 55. § 14e samt Überschrift und § 15a Abs. 1 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2023 treten mit 1. November 2023 in Kraft. § 18b Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2023 tritt rückwirkend mit 1. Jänner 2023 in Kraft.
 - 56. § 14 Abs. 1, § 14b, § 14c Abs. 2, § 14d Abs. 2 und 4a, § 15 Abs. 1 sowie § 16a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 treten mit 1. November 2023 in Kraft.
 - 57. Die §§ 1 Abs. 4, 2 Abs. 1 erster Satz, 2 Abs. 2 bis 6, 2i, 7 samt Überschrift, 7a samt Überschrift, 11b samt Überschrift, § 14e Abs. 1 und 3 und § 15 Abs. 1 und in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2024 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 2 Abs. 2 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2024 gilt für ab diesem Zeitpunkt abgeschlossene Arbeitsverträge.
+- 58. § 2h samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2024 tritt mit 1. Jänner 2025 in Kraft und ist auf ab diesem Zeitpunkt neu geschlossene Telearbeitsvereinbarungen sowie auf bestehende Vereinbarungen gemäß § 2h Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 110/2024 anzuwenden. § 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2024 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz, § 7b Abs. 3 und 6, § 7f sowie des § 18b Abs. 1a letzter Satz der/die Bundesminister/in für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
   - a) für Dienstverhältnisse zum Bund der/die Bundeskanzler/in,
   - b) für die übrigen Arbeitsverhältnisse der/die Bundesministerin für Arbeit, Soziales und Konsumentenschutz.
-______________________
-1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40062847","since":"2005-02-16"} -->
