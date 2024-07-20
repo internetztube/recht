@@ -22,11 +22,11 @@ language_status: "official"
 (2) Die Erhebung der Mindeststeuer von in Österreich gelegenen Geschäftseinheiten einer Unternehmensgruppe gemäß § 3 erfolgt im Wege der nationalen Ergänzungssteuer (NES) nach Maßgabe des § 6, der Primär-Ergänzungssteuer (PES) nach Maßgabe der §§ 7 bis 11 und der Sekundär-Ergänzungssteuer (SES) nach Maßgabe der §§ 12 und 13.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40258634","since":"2023-12-31"} -->
+<!-- {"label":"§ 2","id":"NOR40263434","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 **Begriffsbestimmungen**
 § 2. Für die Zwecke dieses Bundesgesetzes gelten folgende Begriffsbestimmungen:
-- 1. „Einheit“ bezeichnet ein Rechtsgebilde, das einen eigenen Abschluss zu erstellen hat, oder eine juristische Person.
+- 1. „Einheit“ bezeichnet ein Rechtsgebilde, das einen eigenen Abschluss erstellt oder zu erstellen hat, oder eine juristische Person. Der Begriff „Einheit“ umfasst nicht Gebietskörperschaften oder Einrichtungen der öffentlichen Hand, die hoheitliche Aufgaben wahrnehmen.
 - 2. „Geschäftseinheit“ bezeichnet
   - a) eine Einheit, die Teil einer multinationalen Unternehmensgruppe (Z 4) oder einer großen inländischen Gruppe (Z 5) ist, und
   - b) eine Betriebsstätte (Z 13) eines Stammhauses (Z 41), das Teil einer multinationalen Unternehmensgruppe gemäß lit. a ist,
@@ -247,11 +247,11 @@ Eine anerkannte auszahlbare Steuergutschrift umfasst keine Steuerbeträge, die a
 (3) Die abgabepflichtige Geschäftseinheit für die nach Abs. 1 zu entrichtende PES bestimmt sich nach Maßgabe von § 76.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40258641","since":"2023-12-31"} -->
+<!-- {"label":"§ 9","id":"NOR40263435","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 **PESPflicht bei Vorliegen einer im Teileigentum stehenden Muttergesellschaft in Österreich**
 § 9. (1) Ist eine in Österreich gelegene und im Teileigentum stehende Muttergesellschaft zu einem Zeitpunkt während des Geschäftsjahres an einer in einem anderen Steuerhoheitsgebiet gelegenen oder staatenlosen niedrig besteuerten Geschäftseinheit unmittelbar oder mittelbar beteiligt, unterliegt sie in Bezug auf diese niedrig besteuerte Geschäftseinheit für das betroffene Geschäftsjahr der PES.
-(2) Die Bestimmungen des Abs. 1 sind nicht anzuwenden, wenn die Eigenkapitalbeteiligungen an der im Teileigentum stehenden Muttergesellschaft unmittelbar oder mittelbar vollständig von einer anderen im Teileigentum derselben Unternehmensgruppe stehenden ausländischen Muttergesellschaft gehalten werden und diese verpflichtet ist, für das betroffene Geschäftsjahr eine anerkannte PESRegelung auf die niedrig besteuerte Geschäftseinheit anzuwenden.
+(2) Die Bestimmungen des Abs. 1 sind nicht anzuwenden, wenn die Eigenkapitalbeteiligungen an der im Teileigentum stehenden Muttergesellschaft unmittelbar oder mittelbar vollständig von einer anderen im Teileigentum derselben Unternehmensgruppe stehenden Muttergesellschaft gehalten werden und diese verpflichtet ist, für das betroffene Geschäftsjahr eine anerkannte PESRegelung auf die niedrig besteuerte Geschäftseinheit anzuwenden.
 (3) Die abgabepflichtige Geschäftseinheit für die nach Abs. 1 zu entrichtende PES bestimmt sich nach Maßgabe von § 76.
 
 ## § 10
@@ -280,7 +280,7 @@ Eine anerkannte auszahlbare Steuergutschrift umfasst keine Steuerbeträge, die a
 § 12. Die gemäß § 76 abgabepflichtige Geschäftseinheit einer multinationalen Unternehmensgruppe unterliegt der SES in Höhe des Österreich für das betroffene Geschäftsjahr gemäß § 13 zuzurechnenden Betrags (SESBetrag).
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40258645","since":"2023-12-31"} -->
+<!-- {"label":"§ 13","id":"NOR40263436","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 **Berechnung und Zurechnung des SES-Betrags**
 § 13. (1) Der Österreich für eine multinationale Unternehmensgruppe mit in Österreich gelegenen Geschäftseinheiten zuzurechnende SESBetrag ist zu ermitteln, indem der gemäß Abs. 2 zu bestimmende Gesamtbetrag der SES der multinationalen Unternehmensgruppe mit dem gemäß Abs. 5 zu bestimmenden SESProzentsatz für Österreich multipliziert wird.
@@ -288,9 +288,9 @@ Eine anerkannte auszahlbare Steuergutschrift umfasst keine Steuerbeträge, die a
 (3) Der SESBetrag einer niedrig besteuerten Geschäftseinheit ist mit null anzusetzen, wenn in dem betroffenen Geschäftsjahr alle Eigenkapitalbeteiligungen der obersten Muttergesellschaft an der niedrig besteuerten Geschäftseinheit unmittelbar oder mittelbar von einer oder mehreren Muttergesellschaften gehalten werden, die für das betroffene Geschäftsjahr auf die niedrig besteuerte Geschäftseinheit eine anerkannte PESRegelung anzuwenden haben.
 (4) Findet Abs. 3 keine Anwendung, entspricht der SES-Betrag einer niedrig besteuerten Geschäftseinheit dem gemäß § 47 berechneten Ergänzungssteuerbetrag der niedrig besteuerten Geschäftseinheit, vermindert um den einer Muttergesellschaft zuzurechnenden Anteil am Ergänzungssteuerbetrag der niedrig besteuerten Geschäftseinheit, sofern dieser Anteil nach einer anerkannten PESRegelung zu entrichten ist.
 (5) Der SESProzentsatz für Österreich ist für jedes Geschäftsjahr und für jede multinationale Unternehmensgruppe nach der folgenden Formel zu ermitteln:
-| 50 % × | Zahl der Beschäftigten in Österreich (Anm. 1) Zahl der Beschäftigten in allen SES-Steuerhoheitsgebieten |
-| + |
-| 50 % × | Gesamtwert der materiellen Vermögenswerte in Österreich (Anm. 1) Gesamtwert der materiellen Vermögenswerte in allen SES-Steuerhoheitsgebieten |
+/Dokumente/Bundesnormen/NOR40263436/hauptdokument.img1is.png
+**+**
+/Dokumente/Bundesnormen/NOR40263436/hauptdokument.img2is.png
 Dabei gilt Folgendes:
 - 1. Ein SESSteuerhoheitsgebiet ist ein Steuerhoheitsgebiet, in dem im betroffenen Geschäftsjahr eine anerkannte SESRegelung in Geltung steht.
 - 2. Die Zahl der Beschäftigten in Österreich ist die Gesamtzahl der Beschäftigten aller in Österreich gelegenen Geschäftseinheiten der multinationalen Unternehmensgruppe.
@@ -307,8 +307,6 @@ Für Betriebsstätten gilt Folgendes:
 (9) Entsteht den in einem Steuerhoheitsgebiet gelegenen Geschäftseinheiten durch den diesem Steuerhoheitsgebiet zuzurechnenden SESBetrag kein zusätzlicher zahlungswirksamer Steueraufwand für das betroffene Geschäftsjahr, ist in den nachfolgenden Geschäftsjahren der SESProzentsatz des Steuerhoheitsgebietes solange mit null anzusetzen, bis den Geschäftseinheiten aufgrund des für das vorangegangene Geschäftsjahr zugerechneten SESBetrags ein zahlungswirksamer Steueraufwand entstanden ist, der insgesamt die Höhe des diesem Steuerhoheitsgebiet für das vorangegangene Geschäftsjahr zugerechneten SESBetrag erreicht.
 (10) Die Zahl der Beschäftigten und der Nettobuchwert der materiellen Vermögenswerte der Geschäftseinheiten einer multinationalen Unternehmensgruppe, die in einem Steuerhoheitsgebiet gelegen sind, dessen SESProzentsatz für ein Geschäftsjahr gemäß Abs. 9 mit null anzusetzen ist, sind bei der Ermittlung des SESProzentsatzes für Österreich für das betroffene Geschäftsjahr von den Elementen der in Abs. 5 festgelegten Formel auszunehmen.
 (11) Die Abs. 9 und 10 kommen nicht für Geschäftsjahre zur Anwendung, in denen die Anwendung dieser Bestimmungen dazu führen würde, dass der SESProzentsatz einer multinationalen Unternehmensgruppe in allen Steuerhoheitsgebieten, in denen im betroffenen Geschäftsjahr eine anerkannte SESRegelung in Geltung steht, mit null angesetzt würde.
-(___________________
-Anm. 1: Die Divison sollte in Bruchstrich-Schreibweise dargestellt werden. In der Regierungsvorlage des Mindestbesteuerungsgesetzes ist ein Bruchstrich in dieser Division enthalten. Sie wurde jedoch ohne Bruchstrich vom Parlament beschlossen.)
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40258646","since":"2023-12-31"} -->
@@ -377,7 +375,7 @@ zu entrichten sind.
 - 4. Aufwandswirksame nicht anerkannte erstattungsfähige Anrechnungssteuern (§ 2 Z 37).
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40258649","since":"2023-12-31"} -->
+<!-- {"label":"§ 17","id":"NOR40263437","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 **Ausgenommene Dividenden**
 § 17. (1) Der Jahresüberschuss oder Jahresfehlbetrag einer Geschäftseinheit ist zu vermindern um ausgenommene Dividenden (Abs. 2).
@@ -385,18 +383,18 @@ zu entrichten sind.
 - 1. Eine kurzfristige Portfoliobeteiligung liegt vor, wenn diese
   - a) der Unternehmensgruppe zum Zeitpunkt der Ausschüttung oder für Zwecke von § 18 Abs. 2 Z 3 im Zeitpunkt der Veräußerung einen Anspruch von weniger als 10 % am Gewinn, Kapital, den Rücklagen oder den Stimmrechten an einer Einheit vermittelt (Portfoliobeteiligung) und
   - b) zum Zeitpunkt der Ausschüttung für einen Zeitraum von weniger als einem Jahr von der Geschäftseinheit in deren wirtschaftlichem Eigentum gehalten wird.
-- 2. Eine optierte Portfoliobeteiligung liegt vor, wenn auf Antrag sämtliche von der Geschäftseinheit erhaltene Dividenden oder andere Ausschüttungen aus Portfoliobeteiligungen (Z 1 erster Teilstrich) bei der Ermittlung ihres Mindeststeuer-Gewinns oder -Verlusts einbezogen werden. Dieses Wahlrecht ist im Hinblick auf die jeweilige Geschäftseinheit unter Berücksichtigung von § 74 auszuüben und gilt für fünf Jahre.
+- 2. Eine optierte Portfoliobeteiligung liegt vor, wenn auf Antrag sämtliche von der Geschäftseinheit erhaltene Dividenden oder andere Ausschüttungen aus Portfoliobeteiligungen (Z 1 lit. a) bei der Ermittlung ihres Mindeststeuer-Gewinns oder -Verlusts einbezogen werden. Dieses Wahlrecht ist im Hinblick auf die jeweilige Geschäftseinheit unter Berücksichtigung von § 74 auszuüben und gilt für fünf Jahre.
 - 3. Eine Eigenkapitalbeteiligung an einer Investmenteinheit im Sinne des § 2 Z 30 liegt vor, wenn für diese das Wahlrecht für steuerpflichtige Ausschüttungen nach Maßgabe von § 68 in Anspruch genommen wird.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40258650","since":"2023-12-31"} -->
+<!-- {"label":"§ 18","id":"NOR40263438","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 **Ausgenommene Gewinne oder Verluste aus Eigenkapitalbeteiligungen**
 § 18. (1) Der Jahresüberschuss oder Jahresfehlbetrag einer Geschäftseinheit ist zu erhöhen um ausgenommene Verluste und zu vermindern um ausgenommene Gewinne aus Eigenkapitalbeteiligungen (Abs. 2); dies gilt nicht in Fällen des Abs. 4.
 (2) Als ausgenommene Gewinne oder Verluste aus Eigenkapitalbeteiligungen gelten im Jahresüberschuss oder Jahresfehlbetrag einer Geschäftseinheit enthaltene Gewinne oder Verluste
-- 1. aufgrund von Änderungen des beizulegenden Zeitwerts von Eigenkapitalbeteiligungen mit Ausnahme von Portfoliobeteiligungen (§ 17 Abs. 2 Z 1 erster Teilstrich),
+- 1. aufgrund von Änderungen des beizulegenden Zeitwerts von Eigenkapitalbeteiligungen mit Ausnahme von Portfoliobeteiligungen (§ 17 Abs. 2 Z 1 lit. a),
 - 2. in Bezug auf Eigenkapitalbeteiligungen, die nach der Equity-Methode bilanziert werden, oder
-- 3. aus Veräußerungen von Eigenkapitalbeteiligungen mit Ausnahme von Portfoliobeteiligungen (§ 17 Abs. 2 Z 1 erster Teilstrich).
+- 3. aus Veräußerungen von Eigenkapitalbeteiligungen mit Ausnahme von Portfoliobeteiligungen (§ 17 Abs. 2 Z 1 lit. a).
 (3) Auf Antrag gelten als ausgenommene Gewinne oder Verluste aus Eigenkapitalbeteiligungen auch Fremdwährungsgewinne oder -verluste einer Geschäftseinheit, wenn diese
 - 1. die Absicherung von Währungsrisiken aus Eigenkapitalbeteiligungen betreffen,
 - 2. im Konzernabschluss im sonstigen Ergebnis verbucht werden und
@@ -606,10 +604,10 @@ Der Marktbasispreis ist 80 % des Kapitalwerts der Steuergutschrift, wobei
 - 2. Aufwendungen, die in mittelbarem wirtschaftlichem Zusammenhang mit Tätigkeiten gemäß Abs. 2 oder 3 stehen, sind im Verhältnis der Umsatzerlöse der Geschäftseinheit aus diesen Tätigkeiten im Verhältnis zu ihren Gesamtumsatzerlösen zuzuordnen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40258667","since":"2023-12-31"} -->
+<!-- {"label":"§ 35","id":"NOR40263439","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 **Zuordnung der Gewinne oder Verluste zwischen Stammhaus und Betriebsstätte**
-§ 35. (1) Bei einer Betriebsstätte im Sinne des § 2 Z 3 lit. b in Verbindung mit Z 13 lit. a, b oder c ist deren Jahresüberschuss oder Jahresfehlbetrag der in einem eigenen Abschluss der Betriebsstätte ausgewiesene Jahresüberschuss oder Jahresfehlbetrag. Wird kein eigener Abschluss für die Betriebsstätte erstellt, entsprechen ihr Jahresüberschuss oder Jahresfehlbetrag jenem Betrag, der in ihrem eigenen Abschluss ausgewiesen worden wäre, wenn dieser gesondert und im Einklang mit dem für die Erstellung des Konzernabschlusses der obersten Muttergesellschaft verwendeten Rechnungslegungsstandard aufgestellt worden wäre.
+§ 35. (1) Bei einer Betriebsstätte gemäß § 2 Z 13 lit. a, b oder c ist deren Jahresüberschuss oder Jahresfehlbetrag der in einem eigenen Abschluss der Betriebsstätte ausgewiesene Jahresüberschuss oder Jahresfehlbetrag. Wird kein eigener Abschluss für die Betriebsstätte erstellt, entsprechen ihr Jahresüberschuss oder Jahresfehlbetrag jenem Betrag, der in ihrem eigenen Abschluss ausgewiesen worden wäre, wenn dieser gesondert und im Einklang mit dem für die Erstellung des Konzernabschlusses der obersten Muttergesellschaft verwendeten Rechnungslegungsstandard aufgestellt worden wäre.
 (2) Der Jahresüberschuss oder Jahresfehlbetrag gemäß Abs. 1 ist derart anzupassen, dass
 - 1. bei einer Betriebsstätte gemäß § 2 Z 13 lit. a oder b nur die Erträge und Aufwendungen berücksichtigt werden, die ihr gemäß dem anwendbaren Doppelbesteuerungsabkommen oder gemäß den Rechtsvorschriften des Belegenheitsstaates unabhängig von der Höhe der steuerpflichtigen Erträge und der abzugsfähigen Aufwendungen in diesem Steuerhoheitsgebiet zuzuordnen sind;
 - 2. bei einer Betriebsstätte gemäß § 2 Z 13 lit. c nur die Erträge und Aufwendungen berücksichtigt werden, die ihr gemäß Art. 7 des OECDMusterabkommens zur Vermeidung der Doppelbesteuerung von Einkommen und Vermögen in der jeweils geltenden Fassung zugeordnet würden.
@@ -678,16 +676,16 @@ erhoben werden,
 Der Bundesminister für Finanzen kann im Einklang mit internationalen Vereinbarungen mit Verordnung näher festlegen, unter welchen Voraussetzungen eine Hinzurechnung nach Z 5 erfolgt.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40258672","since":"2023-12-31"} -->
+<!-- {"label":"§ 40","id":"NOR40263440","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 **Kürzungen**
 § 40. Die laufenden erfassten Steuern (§ 37) einer Geschäftseinheit für das Geschäftsjahr sind um die Beträge folgender Posten zu kürzen:
 - 1. Laufender Steueraufwand betreffend Erträge, die von der Berechnung der Mindeststeuer-Gewinne oder -Verluste nach dem 3. Abschnitt ausgenommen werden;
-- 2. nicht anerkannte auszahlbare Steuergutschriften (§ 2 Z 40),nicht-marktfähige und übertragbare Steuergutschriften sowie andere Steuergutschriften, die den laufenden Steueraufwand nicht vermindert haben; dies gilt bei nicht-marktfähigen und übertragbaren Steuergutschriften auch für
+- 2. nicht anerkannte auszahlbare Steuergutschriften (§ 2 Z 40), nicht-marktfähige und übertragbare Steuergutschriften sowie andere Steuergutschriften, die den laufenden Steueraufwand nicht vermindert haben; dies gilt bei nicht-marktfähigen und übertragbaren Steuergutschriften auch für
   - a) das Entgelt für deren Übertragung beim originär Anspruchsberechtigten,
   - b) die Differenz zwischen dem Nennwert und dem Kaufpreis beim Erwerber, soweit die Steuergutschrift im Geschäftsjahr zur Minderung der angepassten erfassten Steuern genutzt wird, und
   - c) den Veräußerungsgewinn beim Erwerber aus der Weiterübertragung.
-- 3. erstattete oder gutgeschriebene erfassten Steuern, die im Abschluss nicht als Verminderung des laufenden Steueraufwands behandelt wurden, ausgenommen für anerkannte auszahlbare Steuergutschriften (§ 2 Z 39);
+- 3. erstattete oder gutgeschriebene erfassten Steuern, die im Abschluss nicht als Verminderung des laufenden Steueraufwands behandelt wurden, ausgenommen für anerkannte auszahlbare Steuergutschriften (§ 2 Z 39) sowie marktfähige und übertragbare Steuergutschriften (§ 27 Abs. 4);
 - 4. laufender Steueraufwand für eine unsichere Steuerposition und
 - 5. laufender Steueraufwand, der voraussichtlich nicht binnen drei Jahren nach Ende des Geschäftsjahres entrichtet wird.
 
@@ -761,9 +759,9 @@ Gebietsfremde Gewinne der Geschäftseinheit im Sinne dieser Vorschrift sind Eink
 (6) Übt eine transparente Einheit, die oberste Muttergesellschaft ist, das Wahlrecht gemäß Abs. 1 aus, wird der verlustbedingte latente Steueranspruch unter Berücksichtigung der Mindeststeuer-Verluste der transparenten Gesellschaft nach der Kürzung gemäß § 63 Abs. 2 berechnet.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40258676","since":"2023-12-31"} -->
+<!-- {"label":"§ 44","id":"NOR40263441","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
-**Besondere Zurechnung von erfassten Steuern einer Geschäftseinheit zu einer anderen Geschäftseinheit [Art. 24 RL]**
+**Besondere Zurechnung von erfassten Steuern einer Geschäftseinheit zu einer anderen Geschäftseinheit**
 § 44. (1) Die erfassten Steuern (§ 38) einer Geschäftseinheit im Zusammenhang mit Betriebsstätten (Z 1), volltransparenten Einheiten (Z 2), hybriden Einheiten (Z 3), einer Hinzurechnungsbesteuerung (Z 4) und einer Ausschüttung (Z 5) werden anderen Geschäftseinheiten wie folgt zugerechnet:
 - 1. Der im Abschluss einer Geschäftseinheit enthaltene Betrag der erfassten Steuern, der sich auf die Mindeststeuer-Gewinne oder -Verluste einer Betriebsstätte bezieht, wird dieser Betriebsstätte zugerechnet.
 - 2. Der im Abschluss einer volltransparenten Einheit enthaltene Betrag der erfassten Steuern, der sich auf die Mindeststeuer-Gewinne oder -Verluste bezieht, die gemäß § 36 Abs. 3 ihrem gruppenzugehörigen Gesellschafter zugerechnet werden, wird diesem gruppenzugehörigen Gesellschafter ebenfalls zugerechnet.
@@ -970,17 +968,17 @@ Dabei gilt, dass innerhalb einer Unternehmensgruppe sämtliche Geschäftseinheit
 - 4. Die für Joint Ventures und ihre Geschäftseinheiten zu entrichtende NES ist nicht von den Mitgliedern der Joint Venture-Gruppe im jeweiligen Steuerhoheitsgebiet zu entrichten, sondern von im jeweiligen Steuerhoheitsgebiet gelegenen Geschäftseinheiten der Unternehmensgruppe der am Joint Venture beteiligten Muttergesellschaft.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40258686","since":"2023-12-31"} -->
+<!-- {"label":"§ 54","id":"NOR40263442","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 **Vereinfachte Berechnung für unwesentliche Geschäftseinheiten**
 § 54. Für Zwecke des § 52 Abs. 1 Z 2 gilt für unwesentliche Geschäftseinheiten folgende vereinfachte Berechnung:
 - 1. Die Mindeststeuer-Umsatzerlöse und der Mindeststeuer-Gewinn oder -Verlust der Geschäftseinheit entsprechen den im länderbezogenen Bericht auszuweisenden Erträgen der Geschäftseinheit, gekürzt um von anderen Geschäftseinheiten der Unternehmensgruppe erhaltene Gewinnausschüttungen und den im sonstigen Ergebnis erfassten Umsatzerlösen und Erträgen.
-- 2. Die angepassten erfassten Steuern entsprechen den im länderbezogenen Bericht auszuweisenden für dieses Geschäftsjahr gezahlten und rückgestellten Ertragsteuern. Nicht darunter fallen Erträge oder Aufwendungen aus der Bildung oder Auflösung aktiver und passiver latenter Steuern, Aufwendungen aus der Bildung von Rückstellungen für unsichere Steuerpositionen sowie sonstige periodenfremde Steueraufwands- oder Steuerertragspositionen.
+- 2. Die angepassten erfassten Steuern entsprechen den im länderbezogenen Bericht auszuweisenden für dieses Geschäftsjahr gezahlten und rückgestellten Ertragsteuern. Nicht darunter fallen Erträge oder Aufwendungen aus der Bildung oder Auflösung aktiver und passiver latenter Steuern, Erträge oder Aufwendungen im Zusammenhang mit unsicheren Steuerpositionen sowie sonstige periodenfremde Steueraufwands- oder Steuerertragspositionen.
 - 3. Die Z 1 und 2 sind auf unwesentliche Geschäftseinheiten mit Erträgen über 50 Millionen Euro nur anzuwenden, wenn die Daten aus dem länderbezogenen Bericht aus Finanzkonten stammen, die auf Basis eines anerkannten Rechnungslegungsstandards (§ 2 Z 25) oder eines zugelassenen Rechnungslegungsstandards (§ 2 Z 26) erstellt worden sind.
 „Unwesentliche Geschäftseinheiten“ sind alle Geschäftseinheiten einer Unternehmensgruppe, die aufgrund von Wesentlichkeitserwägungen für das Geschäftsjahr nicht in einen durch einen externen Prüfer testierten Konzernabschluss einbezogen worden sind.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40258687","since":"2023-12-31"} -->
+<!-- {"label":"§ 55","id":"NOR40263443","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 **Vereinfachte Berechnung anhand eines länderbezogenen Berichts (temporärer CbCRSafe-Harbour)**
 § 55. (1) Für Geschäftsjahre, die am oder vor dem 31. Dezember 2026 beginnen, aber vor dem 1. Juli 2028 enden (Übergangszeitraum), gilt für Zwecke des § 52 Abs. 1 Z 2 Folgendes:
@@ -997,13 +995,13 @@ Dabei gilt, dass innerhalb einer Unternehmensgruppe sämtliche Geschäftseinheit
 - 3. Für Zwecke des Routinegewinntests gilt:
   - a) Der Mindeststeuer-Nettogewinn oder -verlust entspricht dem im qualifizierten länderbezogenen Bericht auszuweisenden Vorsteuergewinn oder -verlust, erhöht um einen nicht realisierten Nettoverlust aus der Bewertung zum beizulegenden Zeitwert.
   - b) Es sind nur solche Geschäftseinheiten zu berücksichtigen, die nach den Regelungen des länderbezogenen Berichts in diesem Steuerhoheitsgebiet gelegen sind. Einheiten, die zum Verkauf stehen, oder ausgeschlossene Einheiten (§ 4) sind nicht zu berücksichtigen.
-(2) Für große inländische Gruppen (§ 2 Z 5) ist Abs. 1 sinngemäß anzuwenden, wobei der Mindeststeuer-Nettogewinn oder -verlust und die Mindeststeuer-Umsatzerlöse auf Basis der qualifizierten Finanzberichterstattung zu ermitteln sind.
+(2) Für große inländische Gruppen (§ 2 Z 5) und multinationale Unternehmensgruppen, die nicht zur Erstellung eines länderbezogenen Berichts verpflichtet sind, ist Abs. 1 sinngemäß anzuwenden, wobei der Mindeststeuer-Nettogewinn oder -verlust und die Mindeststeuer-Umsatzerlöse auf Basis der qualifizierten Finanzberichterstattung zu ermitteln sind.
 (3) Für die Anwendung der vorstehenden Bestimmungen gelten folgende Begriffsbestimmungen:
 - 1. Ein länderbezogener Bericht ist qualifiziert, wenn dieser auf Grundlage einer qualifizierten Finanzberichterstattung erstellt wurde. Als solche qualifizierte Finanzberichterstattung gelten:
   - a) Die Finanzkonten, die zur Erstellung des Konzernabschlusses der obersten Muttergesellschaft verwendet werden; oder
   - b) Jahresabschlüsse der Geschäftseinheiten, die entweder nach einem anerkannten Rechnungslegungsstandard (§ 2 Z 25) oder einem zugelassenen Rechnungslegungsstandard (§ 2 Z 26) erstellt werden, sofern die in diesen Abschlüssen enthaltenen Informationen auf der Grundlage dieses Rechnungslegungsstandards fortgeführt werden und verlässlich sind; oder
   - c) im Falle einer Geschäftseinheit, die allein aus Gründen der Größe oder der Wesentlichkeit nicht in den Konzernabschluss der Unternehmensgruppe einbezogen wird, der Jahresabschluss, der für die Erstellung des länderbezogenen Berichts der Unternehmensgruppe verwendet wird.
-Der Bundesminister für Finanzen kann im Einklang mit internationalen Vereinbarungen mit Verordnung näher festlegen, unter welchen Voraussetzungen eine qualifizierte Finanzberichterstattung und ein qualifzierter länderbezogener Bericht vorliegen .
+Der Bundesminister für Finanzen kann im Einklang mit internationalen Vereinbarungen mit Verordnung näher festlegen, unter welchen Voraussetzungen eine qualifizierte Finanzberichterstattung und ein qualifizierter länderbezogener Bericht vorliegen .
 - 2. Ein nicht realisierter Nettoverlust aus der Bewertung zum beizulegenden Zeitwert ist die Summe aller Verluste, verringert um etwaige Gewinne, die auf einer Änderung des beizulegenden Zeitwerts von Eigenkapitalbeteiligungen (§ 2 Z 23), die keine Portfoliobeteiligungen (§ 17 Abs. 2 Z 1 erster Teilstrich) darstellen, beruhen. Dies gilt nur, wenn dieser 50 000 000 Euro insgesamt für ein Steuerhoheitsgebiet übersteigt.
 (4) Die folgenden Geschäftseinheiten, Unternehmensgruppen oder Steuerhoheitsgebiete sind von der Anwendung des temporären CbCRSafe-Harbours ausgeschlossen:
 - 1. Staatenlose Geschäftseinheiten;
@@ -1012,6 +1010,11 @@ Der Bundesminister für Finanzen kann im Einklang mit internationalen Vereinbaru
 - 4. Steuerhoheitsgebiete, in denen Geschäftseinheiten gelegen sind, für die ein Antrag nach § 65 gestellt wurde (anerkanntes Ausschüttungssteuersystem);
 - 5. Steuerhoheitsgebiete, für die in einem vergangenen Geschäftsjahr die Voraussetzungen für die Anwendung von Abs. 1 nicht erfüllt waren oder für die diese nicht beantragt worden ist. Dies gilt nicht, wenn in dem betreffenden Steuerhoheitsgebiet im vorherigen Geschäftsjahr keine Geschäftseinheit der Unternehmensgruppe gelegen war.
 (5) Stellt sich nachträglich heraus, dass die Voraussetzungen nach Abs. 1 nicht erfüllt waren, entfällt die Anwendung des Abs. 1 für dieses sowie die folgenden Geschäftsjahre rückwirkend.
+(6) Bei der vereinfachten Berechnung gemäß Abs. 1 sind der im qualifizierten länderbezogenen Bericht auszuweisende Vorsteuergewinn und der in der qualifizierten Finanzberichterstattung auszuweisende Ertragsteueraufwand um Aufwendungen im Zusammenhang mit einer nach dem 15. Dezember 2022 vereinbarten hybriden Gestaltung zu neutralisieren. Als hybride Gestaltung gilt eine Gestaltung, die
+- 1. zu einem Abzug von Aufwendungen ohne korrespondierende Erfassung von Erträgen,
+- 2. zu einem doppelten Abzug von Aufwendungen ohne doppelte Erfassung von Erträgen oder
+- 3. zu einer doppelten steuerlichen Berücksichtigung von Aufwendungen ohne doppelte Erfassung der entsprechenden steuerpflichtigen Erträge führt.
+Der Bundesminister für Finanzen kann im Einklang mit internationalen Vereinbarungen mit Verordnung die Voraussetzungen für das Vorliegen einer hybriden Gestaltung und die Vorgangsweise bei der Neutralisierung der damit im Zusammenhang stehenden Aufwendungen näher festlegen.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40258688","since":"2023-12-31"} -->
@@ -1092,12 +1095,15 @@ Der Bundesminister für Finanzen kann im Einklang mit internationalen Vereinbaru
 - 2. „Nicht begünstigte Gewinne oder Verluste“ bezeichnet die steuerpflichtigen Gewinne oder Verluste der übertragenden Geschäftseinheit aus einer Umstrukturierung. Sind die die nach den Rechnungslegungsvorschriften ausgewiesenen Gewinne oder Verluste aus der Umstrukturierung geringer, sind diese als nicht begünstigte Gewinne anzusetzen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40258693","since":"2023-12-31"} -->
+<!-- {"label":"§ 61","id":"NOR40263444","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 **Joint Ventures**
 § 61. (1) Die Berechnung der Ergänzungssteuerbeträge eines Joint Venture (Abs. 5) und seiner Geschäftseinheiten erfolgt im Einklang mit den Abschnitten 3 bis 8, als handle es sich um Geschäftseinheiten einer separaten Unternehmensgruppe und bei dem Joint Venture um deren oberste Muttergesellschaft (Joint Venture-Gruppe).
-(2) Die NESPflicht von Joint Ventures und ihren Geschäftseinheiten und die Höhe der für sie als NES zu entrichtenden Mindeststeuer ist unter sinngemäßer Anwendung von § 6 zu ermitteln. Abgabepflichtige Einheit für die Joint Venture-Gruppe ist das Joint Venture oder ein von dem Joint Venture beauftragtes Mitglied der Joint Venture-Gruppe.
-(3) Eine Muttergesellschaft einer Unternehmensgruppe, die eine unmittelbare oder mittelbare Eigenkapitalbeteiligung an einem Joint Venture oder an einer Geschäftseinheit eines Joint Venture (Abs. 6) hält, hat die PES-Regelung auf dieses Mitglied der Joint Venture-Gruppe anzuwenden und den ihr zuzurechnenden Anteil an dessen Ergänzungssteuerbetrag zu entrichten. Ist die Muttergesellschaft in Österreich gelegen, unterliegt sie in Bezug auf dieses Mitglied der Joint Venture-Gruppe für das betroffene Geschäftsjahr nach Maßgabe der §§ 8 bis 12 der PES, wobei sich die abgabepflichtige Geschäftseinheit nach Maßgabe von § 76 bestimmt.
+(2) Die NESPflicht von Joint Ventures und ihren Geschäftseinheiten und die Höhe der für sie als NES zu entrichtenden Mindeststeuer ist unter sinngemäßer Anwendung von § 6 zu ermitteln. Abweichend von § 76 Abs. 2 erster Satz ist hinsichtlich der NES Abgabepflichtige der Mindeststeuer der Joint Venture-Gruppe:
+- 1. Die von dem Joint Venture beauftragte in Österreich gelegene Geschäftseinheit des Joint Venture oder,
+- 2. wenn keine Beauftragung im Sinne der Z 1 erfolgte, das im Sinne des § 76 Abs. 3 oberste in Österreich gelegene Mitglied der Joint Venture-Gruppe oder,
+- 3. wenn die Voraussetzungen von Z 1 und Z 2 nicht vorliegen, das wirtschaftlich bedeutendste in Österreich gelegene Mitglied der Joint Venture-Gruppe.
+(3) Eine Muttergesellschaft einer Unternehmensgruppe, die eine unmittelbare oder mittelbare Eigenkapitalbeteiligung an einem Joint Venture oder an einer Geschäftseinheit eines Joint Venture (Abs. 6) hält, hat die PES-Regelung auf dieses Mitglied der Joint Venture-Gruppe anzuwenden und den ihr zuzurechnenden Anteil an dessen Ergänzungssteuerbetrag zu entrichten. Ist die Muttergesellschaft in Österreich gelegen, unterliegt sie in Bezug auf dieses Mitglied der Joint Venture-Gruppe für das betroffene Geschäftsjahr nach Maßgabe der §§ 7 bis 11 der PES, wobei sich die abgabepflichtige Geschäftseinheit nach Maßgabe von § 76 bestimmt.
 (4) Der Ergänzungssteuerbetrag der Joint Venture-Gruppe ist für Zwecke der PES und SES der Anteil an den für die einzelnen Mitglieder der Joint Venture-Gruppe berechneten Ergänzungssteuerbeträgen, welcher der obersten Muttergesellschaft zuzurechnen ist, in deren Konzernabschluss die Finanzergebnisse des Joint Venture erfasst sind. Ist dieser Ergänzungssteuerbetrag der Joint Venture-Gruppe nicht zur Gänze gemäß den Bestimmungen in Abs. 3 nach einer anerkannten PESRegelung zu entrichten, so ist der verbleibende Teil nach einer anerkannten SESRegelung zu entrichten. Zu diesem Zwecke ist der Ergänzungssteuerbetrag der Joint-Venture-Gruppe in dem Ausmaß zu kürzen, in dem gemäß Abs. 3 einer oder mehreren Muttergesellschaften ein Anteil an einem Ergänzungssteuerbetrag eines Mitglieds der Joint-Venture-Gruppe zuzurechnen ist. Der danach verbleibende Betrag ist als SESBetrag dem gemäß § 13 Abs. 2 ermittelten Gesamtbetrag der SES der multinationalen Unternehmensgruppe hinzuzufügen und nach einer anerkannten SESRegelung zu entrichten. Sind Geschäftseinheiten dieser multinationalen Unternehmensgruppe in Österreich gelegen, unterliegt die gemäß § 76 abgabepflichtige Geschäftseinheit nach Maßgabe der §§ 12 und 13 hinsichtlich des Österreich zuzurechnenden SESBetrages der SES.
 (5) „Joint Venture“ bezeichnet eine Einheit, deren Finanzergebnisse nach der Equity-Methode im Konzernabschluss der obersten Muttergesellschaft erfasst werden, sofern die oberste Muttergesellschaft unmittelbar oder mittelbar eine Eigenkapitalbeteiligung von mindestens 50 % an ihr hält. Ein Joint Venture umfasst nicht:
 - 1. Eine oberste Muttergesellschaft einer Unternehmensgruppe, die eine anerkannte PESRegelung anwenden muss,
@@ -1274,11 +1280,11 @@ Dabei gilt Folgendes:
 (2) An die Stelle der Pflicht zur Einreichung des Mindeststeuerberichts der in Österreich gelegenen Geschäftseinheit oder der benannten örtlichen Einheit tritt die Pflicht, dem Finanzamt für Großbetriebe die Identität der Einheit, die den Mindeststeuerbericht einreichen wird, sowie das Steuerhoheitsgebiet, in dem diese gelegen ist, mitzuteilen („Mitteilung“).
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40258703","since":"2023-12-31"} -->
+<!-- {"label":"§ 71","id":"NOR40263445","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 **Sondervorschrift für Mehrmüttergruppen**
 § 71. (1) Jede in Österreich gelegene Geschäftseinheit, die oberste Muttergesellschaft einer Mehrmüttergruppe im Sinne des § 62 ist, hat die Pflicht zur Einreichung eines Mindeststeuerberichts.
-(2) Die Pflicht zur Einreichung des Mindeststeuerberichts durch eine in Österreich gelegene Geschäftseinheit, die oberste Muttergesellschaft einer Mehrmüttergruppe ist, entfällt, wenn die obersten Muttergesellschaften eine einzige als berichtspflichtig benannte Einheit im Sinne des § 2 Z 45 benannt haben und das Steuerhoheitsgebiet, in dem die benannte Einheit gelegen ist, für das Geschäftsjahr mit Österreich ein in Kraft befindliches anerkanntes Abkommen zwischen den zuständigen Behörden geschlossen hat.
+(2) Die Pflicht zur Einreichung des Mindeststeuerberichts durch eine in Österreich gelegene Geschäftseinheit, die oberste Muttergesellschaft einer Mehrmüttergruppe ist, entfällt, wenn die obersten Muttergesellschaften eine einzige als berichtspflichtig benannte Einheit im Sinne des § 2 Z 45 benannt haben und das Steuerhoheitsgebiet, in dem die benannte Einheit gelegen ist, für das Geschäftsjahr mit Österreich ein in Kraft befindliches anerkanntes Abkommen zwischen den zuständigen Behörden geschlossen hat (§ 70 Abs. 1).
 (3) Die Pflicht jeder in Österreich gelegenen Geschäftseinheit, einen Mindeststeuerbericht im Sinne des § 69 Abs. 1 einzureichen, bleibt unberührt, sofern der Mindeststeuerbericht weder von einer der obersten Muttergesellschaften der Mehrmüttergruppe noch einer von diesen als berichtspflichtig benannten Einheit (§ 2 Z 45) noch einer von den in Österreich gelegenen Geschäftseinheiten benannten örtlichen Einheit (§ 69 Abs. 2) eingereicht wurde.
 (4) Der Mindeststeuerbericht hat Angaben zu jeder der Gruppen, aus denen sich die Mehrmüttergruppe zusammensetzt, zu enthalten.
 
@@ -1304,23 +1310,23 @@ Dabei gilt Folgendes:
 - 4. eine Aufzeichnung der in Anspruch genommenen Wahlrechte (§ 74).
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40258706","since":"2023-12-31"} -->
+<!-- {"label":"§ 74","id":"NOR40263446","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 **Wahlrechte**
 § 74. (1) Die in § 4 Abs. 2, § 17 Abs. 2 Z 2, § 18 Abs. 3 und 4, §§ 25, 28, 31 sowie §§ 67 und 68 genannten Wahlrechte gelten jeweils für fünf Jahre, beginnend in dem Jahr, in dem das Wahlrecht in Anspruch genommen wurde. Das Wahlrecht wird automatisch erneuert, sofern die berichtspflichtige Geschäftseinheit (§ 2 Z 8) das Wahlrecht nicht am Ende des Fünfjahreszeitraums widerruft. Ein Widerruf eines Wahlrechts gilt für fünf Jahre, beginnend mit dem Ende des Jahres, in dem der Widerruf erfolgt.
 (2) Die in § 24, § 29 Z 1, § 41 Abs. 4, § 42 Abs. 9, § 45 Abs. 3, § 48 Abs. 2, § 50 Abs. 1, § 65 Abs. 1 und § 80 Abs. 4 und 5 genannten Wahlrechte gelten jeweils für ein Jahr. Das Wahlrecht wird automatisch erneuert, sofern die berichtspflichtige Geschäftseinheit das Wahlrecht nicht am Ende des Jahres widerruft.
-(3) Ist eine in Österreich gelegene Geschäftseinheit berichtspflichtig, hat sie die Inanspruchnahme oder den Widerruf eines der in den Abs. 1 und 2 genannten Wahlrechte sowie der Wahlrechte gemäß §§ 43 und 60 gemäß § 73 Z 4 gegenüber dem Finanzamt für Großbetriebe zu erklären.
+(3) Ist eine in Österreich gelegene Geschäftseinheit berichtspflichtig, hat sie die Inanspruchnahme oder den Widerruf eines der in den Abs. 1 und 2 genannten Wahlrechte sowie der Wahlrechte gemäß §§ 43, 52 und 60 gegenüber dem Finanzamt für Großbetriebe zu erklären.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40258707","since":"2023-12-31"} -->
+<!-- {"label":"§ 75","id":"NOR40263447","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 **Strafbestimmung**
-§ 75. (1) Eines Finanzvergehens macht sich schuldig, wer ohne hierdurch den Tatbestand eines anderen Finanzvergehens zu erfüllen, vorsätzlich eine Verpflichtung nach den §§ 69 bis 73 oder nach einer gemäß § 79 Abs. 1 ergangenen Verordnung dadurch verletzt, dass der Mindeststeuerbericht nicht, nicht vollständig oder nicht rechtzeitig übermittelt wird.
+§ 75. (1) Eines Finanzvergehens macht sich schuldig, wer vorsätzlich eine Verpflichtung nach den §§ 69 bis 73 oder nach einer gemäß § 79 Abs. 1 ergangenen Verordnung dadurch verletzt, dass der Mindeststeuerbericht nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übermittelt wird.
 (2) Das Finanzvergehen wird mit einer Geldstrafe bis zu 100 000 Euro geahndet.
 (3) Wer die Tat nach Abs. 1 grob fahrlässig begeht, ist mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40258708","since":"2023-12-31"} -->
+<!-- {"label":"§ 76","id":"NOR40263448","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 **Entstehung des Abgabenanspruchs, Abgabenschuld und Haftung**
 § 76. (1) Der Abgabenanspruch für die Mindeststeuer eines Geschäftsjahres entsteht mit Ablauf des Kalenderjahres, in dem das Geschäftsjahr endet. Besteuert werden alle Geschäftsjahre, die im jeweiligen Kalenderjahr enden (Voranmeldungszeitraum).
@@ -1336,7 +1342,7 @@ Eine staatliche Einheit mit dem Hauptzweck der Verwaltung oder Anlage der Vermö
 (4) Bei Ausscheiden der abgabepflichtigen Geschäftseinheit aus der Unternehmensgruppe oder Untergang der abgabepflichtigen Geschäftseinheit nach Ablauf des Voranmeldungszeitraums kann die oberste Muttergesellschaft innerhalb von drei Monaten ab Ausscheiden oder Untergang eine andere in Österreich gelegene Geschäftseinheit beauftragen. Erfolgt keine Beauftragung, ist die abgabepflichtige Geschäftseinheit nach Maßgabe von Abs. 2 Z 2 und Z 3 zum Ablauf des jeweiligen Voranmeldungszeitraumes zu bestimmen. Die nunmehr abgabepflichtige Geschäftseinheit tritt für abgelaufene Voranmeldungszeiträume an die Stelle der bis zum Ausscheiden oder Untergang abgabepflichtigen Geschäftseinheit; im Fall des rückwirkenden Ereignisses (§ 77 Abs. 4) gilt dies auch für Voranmeldungszeiträume, für die eine Voranmeldung bereits eingereicht wurde.
 (5) Der Nachweis über die Beauftragung der abgabepflichtigen Einheit durch die oberste Muttergesellschaft oder über deren Widerruf ist vor Ablauf des Voranmeldungszeitraums (Abs. 2) bzw. vor Ablauf der Dreimonatsfrist (Abs. 4) von der abgabepflichtigen Geschäftseinheit zu erbringen. Das Ausscheiden oder der Untergang einer abgabepflichtigen Geschäftseinheit sind dem Finanzamt für Großbetriebe unverzüglich anzuzeigen.
 (6) Nach Maßgabe der gesellschaftsrechtlichen Erfordernisse kann die abgabepflichtige Geschäftseinheit von anderen Geschäftseinheiten einen Ausgleich für die von ihr entrichtete Mindeststeuer fordern. Dieser Ausgleich ist steuerneutral.
-(7) Jede in Österreich gelegene Geschäftseinheit haftet für die Mindeststeuer. Bei der Ermessensübung hat das Finanzamt für Großbetriebe insbesondere die hierarchische Stellung der haftungspflichtigen Geschäftseinheiten in der Unternehmensgruppe, ihre rechtliche und wirtschaftliche Verflechtung mit der gemäß Abs. 2 abgabepflichtigen Geschäftseinheit, das Beteiligungsausmaß nicht gruppenzugehöriger Gesellschafter an diesen sowie deren Beitrag zur Höhe der Mindeststeuer zu berücksichtigen.
+(7) Jede in Österreich gelegene Geschäftseinheit haftet für die Mindeststeuer. Bei der Ermessensübung hat das Finanzamt für Großbetriebe insbesondere die hierarchische Stellung der haftungspflichtigen Geschäftseinheiten in der Unternehmensgruppe, ihre rechtliche und wirtschaftliche Verflechtung mit der abgabepflichtigen Geschäftseinheit, das Beteiligungsausmaß nicht gruppenzugehöriger Gesellschafter an diesen sowie deren Beitrag zur Höhe der Mindeststeuer zu berücksichtigen.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40258709","since":"2023-12-31"} -->
@@ -1367,6 +1373,13 @@ Eine staatliche Einheit mit dem Hauptzweck der Verwaltung oder Anlage der Vermö
 - 6. die Anzeige von Änderungen gemäß § 77 Abs. 4 und
 - 7. die Unterrichtung über den Beginn der Anfangsphase der internationalen Tätigkeit gemäß § 81 Abs. 4
 elektronisch im Verfahren FinanzOnline einzubringen sind.
+
+## § 79a
+<!-- {"label":"§ 79a","id":"NOR40263449","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
+
+**Währungsumrechnungen**
+§ 79a. (1) Wird der Konzernabschluss nicht in Euro aufgestellt, sind die auf Euro lautenden Beträge in § 2 Z 27, § 3 Abs. 1, § 14 Abs. 2 Z 4, § 21 Z 2, § 45 Abs. 3 und 6, § 50 Abs. 1, § 52 Abs. 1 Z 2, § 54 Abs. 1, § 55 Abs. 3 und § 81 Abs. 2 Z 2 zum Devisenkurs der Europäischen Zentralbank des letzten Monats des Kalenderjahres umzurechnen, das dem Beginn des Geschäftsjahres vorangeht.
+(2) Wird der Ergänzungssteuerbetrag für das betroffene Geschäftsjahr nicht in Euro ermittelt, ist dieser zum Devisenkurs der Europäischen Zentralbank des letzten Monats des betroffenen Geschäftsjahres umzurechnen.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40258712","since":"2023-12-31"} -->
