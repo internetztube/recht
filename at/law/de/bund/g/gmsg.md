@@ -99,6 +99,12 @@ language_status: "official"
 (2) Der Saldo oder Wert eines Kontos wird zum letzten Tag des Kalenderjahrs ermittelt.
 (3) Ist eine Saldo- oder Wertgrenze zum letzten Tag eines Kalenderjahrs zu ermitteln, so muss der betreffende Saldo oder Wert zum letzten Tag des Meldezeitraums ermittelt werden, der mit diesem Kalenderjahr oder innerhalb dieses Kalenderjahrs endet.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40264228","since":"2024-07-20","amended_by":"BGBl. I Nr. 107/2024"} -->
+
+**Aufbewahrungspflicht**
+§ 7a. Ein meldendes Finanzinstitut hat die erforderlichen Dokumente und Informationen, die für die Erfüllung der Sorgfaltspflichten nach den Hauptstücken 3 bis 7 erforderlich sind, bis 7 Jahre nach Ablauf des Meldezeitraumes, auf den sich die Dokumente und Informationen beziehen, aufzubewahren.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40174155","since":"2016-01-01"} -->
 
@@ -965,10 +971,10 @@ macht sich eines Finanzvergehens schuldig und ist mit Geldstrafe bis zu 200 000 
 (2) Wer die Tat nach Abs. 1 grob fahrlässig begeht, ist mit Geldstrafe bis zu 100 000 Euro zu bestrafen.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40174255","since":"2016-01-01"} -->
+<!-- {"label":"§ 108","id":"NOR40264226","since":"2024-07-20","amended_by":"BGBl. I Nr. 107/2024"} -->
 
 **Verletzung der Sorgfaltsverpflichtung**
-§ 108. (1) Wer, ohne den Tatbestand des § 107 zu verwirklichen, vorsätzlich die Sorgfaltsverpflichtungen nach den Hauptstücken 3 bis 7 verletzt, macht sich eines Finanzvergehens schuldig und ist mit Geldstrafe bis zu 20 000 Euro zu bestrafen.
+§ 108. (1) Wer, ohne den Tatbestand des § 107 zu verwirklichen, vorsätzlich die Aufbewahrungspflicht nach § 7a oder die Sorgfaltsverpflichtungen nach den Hauptstücken 3 bis 7 verletzt, macht sich eines Finanzvergehens schuldig und ist mit einer Geldstrafe bis zu 20 000 Euro zu bestrafen.
 (2) Wer die Tat nach Abs. 1 grob fahrlässig begeht, ist mit Geldstrafe bis zu 10 000 Euro zu bestrafen.
 
 ## § 108a
@@ -1044,7 +1050,7 @@ macht sich eines Finanzvergehens schuldig und ist mit Geldstrafe bis zu 200 000 
 § 116. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40218769","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 117","id":"NOR40264227","since":"2024-07-20","amended_by":"BGBl. I Nr. 107/2024"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2016 in Kraft.
@@ -1052,6 +1058,7 @@ macht sich eines Finanzvergehens schuldig und ist mit Geldstrafe bis zu 200 000 
 (3) § 5 Abs. 1 in der Fassung des BGBl. I Nr. 62/2018 tritt mit 1. Jänner 2019 in Kraft.
 (4) § 4 Abs. 3, § 5 Abs. 2, § 11 Abs. 2, § 11 Abs. 3, § 15, § 22 Abs. 3 und § 111, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2019, treten mit 1. Jänner 2020 in Kraft.
 (5) § 3 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
+(6) § 7a und § 108 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40189929","since":"2016-12-31"} -->
