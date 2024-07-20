@@ -88,7 +88,7 @@ nicht berührt.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 57/2008)
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40254185","since":"2023-07-22","amended_by":"BGBl. I Nr. 108/2023"} -->
+<!-- {"label":"§ 3a","id":"NOR40264583","since":"2024-07-20","amended_by":"BGBl. I Nr. 109/2024"} -->
 
 **Unterstützung bei der Basisversorgung**
 § 3a. (1) Angehörige von Sozialbetreuungsberufen nach der Vereinbarung gemäß Artikel 15a Bundes-Verfassungsgesetz (B-VG) zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, BGBl. I Nr. 55/2005, die
@@ -96,7 +96,7 @@ nicht berührt.
 - 2. das Ausbildungsmodul gemäß Anlage 2 Punkt 2 der Vereinbarung über Sozialbetreuungsberufe absolviert haben,
 sind zur Durchführung unterstützender Tätigkeiten bei der Basisversorgung gemäß Anlage 2 Punkt 3 der Vereinbarung über Sozialbetreuungsberufe berechtigt.
 (2) Der Bundesminister für Gesundheit, Familie und Jugend hat durch Verordnung nähere Bestimmungen über die Durchführung des Ausbildungsmoduls gemäß Abs. 1 Z 2, insbesondere über Lehrkräfte, Prüfungen und Zeugnisse, festzulegen.
-(3) Darüber hinaus sind Personen, die im Rahmen eines Dienstverhältnisses zu Trägern von Einrichtungen der Behindertenbetreuung, die behördlich bewilligt sind oder der behördlichen Aufsicht unterliegen, behinderte Menschen in multiprofessionellen Teams, deren Aufgabe die ganzheitliche Begleitung und Betreuung der behinderten Menschen ist, in einer Gruppe von höchstens zwölf behinderten Menschen betreuen, nach Maßgabe der Abs. 4 bis 6 zur Durchführung unterstützender Tätigkeiten bei der Basisversorgung an den von ihnen betreuten Personen berechtigt.
+(3) Darüber hinaus sind Personen, die im Rahmen eines Dienstverhältnisses zu Trägern von Einrichtungen der Behindertenbetreuung, die behördlich bewilligt sind oder der behördlichen Aufsicht unterliegen, behinderte Menschen in multiprofessionellen Teams, deren Aufgabe die ganzheitliche Begleitung und Betreuung der behinderten Menschen ist, in einer kleinen Gruppe betreuen, nach Maßgabe der Abs. 4 bis 6 zur Durchführung unterstützender Tätigkeiten bei der Basisversorgung an den von ihnen betreuten Personen berechtigt.
 (4) Personen gemäß Abs. 3 dürfen die unterstützenden Tätigkeiten bei der Basisversorgung nur durchführen, sofern sie
 - 1. das Ausbildungsmodul gemäß Abs. 1 Z 2 absolviert haben,
 - 2. diese Tätigkeiten nicht überwiegend durchführen,
@@ -168,7 +168,7 @@ im Einzelfall ausgeübt werden, sofern die Person gemäß Abs. 1 dauernd oder zu
 (3) Sie dürfen im Falle drohender Gefahr des Todes oder einer beträchtlichen Körperverletzung oder Gesundheitsschädigung eines Menschen ihre fachkundige Hilfe nicht verweigern.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40155709","since":"2013-10-25","amended_by":"BGBl. I Nr. 185/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40264584","since":"2024-07-20","amended_by":"BGBl. I Nr. 109/2024"} -->
 
 **Pflegedokumentation**
 § 5. (1) Angehörige der Gesundheits- und Krankenpflegeberufe haben bei Ausübung ihres Berufes die von ihnen gesetzten gesundheits- und krankenpflegerischen Maßnahmen zu dokumentieren.
@@ -177,7 +177,7 @@ im Einzelfall ausgeübt werden, sofern die Person gemäß Abs. 1 dauernd oder zu
 - 1. den betroffenen Patienten, Klienten oder pflegebedürftigen Menschen,
 - 2. deren gesetzlichen Vertretern oder
 - 3. Personen, die von den betroffenen Patienten, Klienten oder pflegebedürftigen Menschen bevollmächtigt wurden,
-Einsicht in die Pflegedokumentation zu gewähren und gegen Kostenersatz die Herstellung von Kopien zu ermöglichen.
+Einsicht in die Pflegedokumentation zu gewähren und eine erste Kopie unentgeltlich zur Verfügung zu stellen.
 (4) Bei freiberuflicher Berufsausübung (§ 36) sind die Aufzeichnungen sowie die sonstigen der Dokumentation dienlichen Unterlagen mindestens zehn Jahre aufzubewahren.
 
 ## § 6
@@ -305,49 +305,20 @@ ist verboten.
 - 3. Verabreichung von Sauerstoff.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40185025","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 15","id":"NOR40264587","since":"2024-07-20","amended_by":"BGBl. I Nr. 109/2024"} -->
 
 **Kompetenzen bei medizinischer Diagnostik und Therapie**
-§ 15. (1) Die Kompetenzen des gehobenen Dienstes für Gesundheits- und Krankenpflege bei medizinischer Diagnostik und Therapie umfassen die eigenverantwortliche Durchführung medizinisch-diagnostischer und medizinisch-therapeutischer Maßnahmen und Tätigkeiten nach ärztlicher Anordnung.
-(2) Im Rahmen der Kompetenzen bei medizinischer Diagnostik und Therapie haben ärztliche Anordnungen schriftlich zu erfolgen. Die erfolgte Durchführung ist durch den Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege zu dokumentieren.
-(3) Die ärztliche Anordnung kann mündlich erfolgen, sofern
-- 1. die Dringlichkeit der Maßnahmen und Tätigkeiten dies erfordert oder diese bei unmittelbarer Anwesenheit des anordnenden Arztes vorgenommen werden und
-- 2. die Eindeutigkeit und Zweifelsfreiheit der Anordnung sichergestellt sind.
-Eine Übermittlung der schriftlichen Anordnung per Telefax oder im Wege automationsunterstützter Datenübertragung ist nach Maßgabe des Gesundheitstelematikgesetzes 2012, BGBl. I Nr. 111/2012, zulässig, sofern die Dokumentation gewährleistet ist. Die schriftliche Dokumentation der ärztlichen Anordnung hat unverzüglich zu erfolgen.
-(4) Die Kompetenzen bei medizinischer Diagnostik und Therapie umfassen insbesondere:
-- 1. Verabreichung von Arzneimitteln, einschließlich Zytostatika und Kontrastmitteln,
-- 2. Vorbereitung und Verabreichung von Injektionen und Infusionen,
-- 3. Punktion und Blutentnahme aus den Kapillaren, dem periphervenösen Gefäßsystem, der Arterie Radialis und der Arterie Dorsalis Pedis sowie Blutentnahme aus dem zentralvenösen Gefäßsystem bei liegendem Gefäßzugang,
-- 4. Legen und Wechsel periphervenöser Verweilkanülen, einschließlich Aufrechterhaltung deren Durchgängigkeit sowie gegebenenfalls Entfernung derselben,
-- 5. Wechsel der Dialyselösung im Rahmen der Peritonealdialyse,
-- 6. Verabreichung von Vollblut und/oder Blutbestandteilen, einschließlich der patientennahen Blutgruppenüberprüfung mittels Bedside-Tests,
-- 7. Setzen von transurethralen Kathetern zur Harnableitung, Instillation und Spülung bei beiden Geschlechtern sowie Restharnbestimmung mittels Einmalkatheter,
-- 8. Messung der Restharnmenge mittels nichtinvasiver sonographischer Methoden einschließlich der Entscheidung zur und Durchführung der Einmalkatheterisierung,
-- 9. Vorbereitung, Assistenz und Nachsorge bei endoskopischen Eingriffen,
-- 10. Assistenztätigkeiten bei der chirurgischen Wundversorgung,
-- 11. Entfernen von Drainagen, Nähten und Wundverschlussklammern sowie Anlegen und Wechsel von Verbänden und Bandagen,
-- 12. Legen und Entfernen von transnasalen und transoralen Magensonden,
-- 13. Durchführung von Klistieren, Darmeinläufen und -spülungen,
-- 14. Absaugen aus den oberen Atemwegen sowie dem Tracheostoma,
-- 15. Wechsel von suprapubischen Kathetern und perkutanen gastralen Austauschsystemen,
-- 16. Anlegen von Miedern, Orthesen und elektrisch betriebenen Bewegungsschienen bei vorgegebener Einstellung des Bewegungsausmaßes,
-- 17. Bedienung von zu- und ableitenden Systemen,
-- 18. Durchführung des Monitorings mit medizin-technischen Überwachungsgeräten einschließlich Bedienung derselben,
-- 19. Durchführung standardisierter diagnostischer Programme,
-- 20. Durchführung medizinisch-therapeutischer Interventionen (z. B. Anpassung von Insulin-, Schmerz- und Antikoagulantientherapie), insbesondere nach Standard Operating Procedures (SOP),
-- 21. Anleitung und Unterweisung von Patienten sowie Personen, denen gemäß § 50a oder § 50b ÄrzteG 1998 einzelne ärztliche Tätigkeiten übertragen wurden, nach Maßgabe der ärztlichen Anordnung.
-(5) Im Rahmen der Kompetenzen bei Diagnostik und Therapie sind Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege berechtigt, nach Maßgabe der ärztlichen Anordnung
-- 1. an Angehörige eines Pflegeassistenzberufs, der Desinfektionsassistenz, der Ordinationsassistenz und der Operationsassistenz und
-- 2. an in Ausbildung zu einem Gesundheitsberuf stehende Personen
-einzelne ärztliche Tätigkeiten weiter zu übertragen, sofern und soweit diese vom Tätigkeitsbereich des entsprechenden Gesundheitsberufs umfasst sind, und die Aufsicht über deren Durchführung wahrzunehmen.
-(6) Im Rahmen der Kompetenzen bei Diagnostik und Therapie sind Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege berechtigt, nach Maßgabe der ärztlichen Anordnung folgende Tätigkeiten im Einzelfall an Personen gemäß § 3b und § 3c weiter zu übertragen:
-- 1. Verabreichung von Arzneimitteln,
-- 2. Anlegen von Bandagen und Verbänden,
-- 3. Verabreichung von subkutanen Insulininjektionen und subkutanen Injektionen von blutgerinnungshemmenden Arzneimitteln,
-- 4. Blutentnahme aus der Kapillare zur Bestimmung des Blutzuckerspiegels mittels Teststreifens,
-- 5. einfache Wärme- und Lichtanwendungen.
-§ 3b Abs. 3 bis 6 und § 3c Abs. 2 bis 5 sind anzuwenden.
-(7) Im Rahmen der Kompetenzen bei Diagnostik und Therapie sind Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege berechtigt, nach Maßgabe der ärztlichen Anordnung an Personen gemäß § 50a ÄrzteG 1998 einzelne ärztliche Tätigkeiten weiter zu übertragen und die erforderliche Anleitung und Unterweisung zu erteilen. Sie haben sich zu vergewissern, dass diese über die erforderlichen Fähigkeiten zur Durchführung der Tätigkeiten verfügen, und auf die Möglichkeit der Ablehnung der Übertragung der entsprechenden ärztlichen Tätigkeiten gesondert hinzuweisen. Familien- und pflegschaftsrechtlich gebotene Maßnahmen bleiben unberührt.
+§ 15. (1) Die Kompetenzen des gehobenen Dienstes für Gesundheits- und Krankenpflege bei medizinischer Diagnostik und Therapie umfassen die eigenverantwortliche Durchführung von bzw. Mitwirkung bei medizinisch-diagnostischen und medizinisch-therapeutischen Maßnahmen und Tätigkeiten zur Behandlung, Betreuung und Beratung in allen Versorgungsformen und Versorgungsstufen nach ärztlicher Anordnung. Für die Durchführung standardisierter diagnostischer Maßnahmen als Vorbereitung des medizinischen Behandlungspfads oder als Überwachungsmaßnahme einer medizinischen Behandlung kann eine generelle ärztliche Anordnung erfolgen.
+(2) Der Umfang der Kompetenzen gemäß Abs. 1 ergibt sich aus den in der Ausbildung der Gesundheits- und Krankenpflege, in Weiterbildungen und gegebenenfalls im Rahmen von Höherqualifizierungen erworbenen Kenntnissen und Fertigkeiten im Bereich der medizinischen Diagnostik und Therapie.
+(3) Nicht delegierbar gemäß Abs. 1 ist die eigenverantwortliche Durchführung von medizinischen Maßnahmen,
+- 1. die nicht vom Berufsbild der Gesundheits- und Krankenpflege bzw. gegebenenfalls vorliegender Höherqualifizierungen in der Gesundheits- und Krankenpflege erfasst sind oder
+- 2. für deren fachgerechte Durchführung das Vorliegen einer ärztlichen Qualifikation bzw. berufsspezifischen Qualifikation in einem anderen Gesundheitsberuf Voraussetzung ist.
+(4) Im Rahmen der Zusammenarbeit mit anderen Gesundheitsberufen sind Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege berechtigt,
+- 1. Patienten und Klienten an jene Berufsangehörigen weiterzuempfehlen, die aufgrund ihrer beruflichen Kompetenzen für eine fachgerechte Behandlung, Betreuung und Beratung qualifiziert sind, bzw. über den weiteren Behandlungspfad zu informieren, sowie
+- 2. nach Maßgabe der ärztlichen Anordnung einzelne Tätigkeiten der medizinischen Diagnostik und Therapie an Angehörige eines Pflegeassistenzberufs, der Desinfektionsassistenz, der Ordinationsassistenz und der Operationsassistenz und an in Ausbildung zu einem Gesundheitsberuf stehende Personen weiter zu übertragen und gegebenenfalls die Aufsicht über deren Durchführung wahrzunehmen, sofern und soweit diese vom Tätigkeitsbereich des entsprechenden Gesundheitsberufs umfasst sind.
+(5) Weiters sind Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege nach Maßgabe der ärztlichen Anordnung berechtigt, einzelne Tätigkeiten der medizinischen Diagnostik und Therapie
+- 1. an Personen gemäß § 3b und § 3c weiter zu übertragen, wobei § 3b Abs. 3 bis 6 und § 3c Abs. 2 bis 5 anzuwenden sind, sowie
+- 2. an Personen gemäß § 50a ÄrzteG 1998 weiter zu übertragen und die erforderliche Anleitung und Unterweisung zu erteilen, wobei § 50a Abs. 1 zweiter und dritter Satz ÄrzteG 1998 anzuwenden ist.
 
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR40254194","since":"2024-01-01","amended_by":"BGBl. I Nr. 108/2023"} -->
@@ -600,32 +571,33 @@ umfaßt die Verantwortung für die Qualität der Pflege und für die Organisatio
 (Anm.: Abs. 3 mit Ablauf des 31.12.2023 außer Kraft getreten)
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40254187","since":"2023-07-22","amended_by":"BGBl. I Nr. 108/2023"} -->
+<!-- {"label":"§ 28","id":"NOR40264596","since":"2024-07-20","amended_by":"BGBl. I Nr. 109/2024"} -->
 
 **Qualifikationsnachweis – Inland**
-§ 28. (1) Als Qualifikationsnachweis gilt ein Diplom über eine mit Erfolg abgeschlossene Ausbildung an
-- 1. einer Schule für Gesundheits- und Krankenpflege nach den Bestimmungen dieses Bundesgesetzes oder
-- 2. einer Schule für Kinder- und Jugendlichenpflege nach den Bestimmungen dieses Bundesgesetzes oder
-- 3. einer Schule für psychiatrische Gesundheits- und Krankenpflege nach den Bestimmungen dieses Bundesgesetzes oder
-- 4. einer Krankenpflegeschule, einer Kinderkrankenpflegeschule oder einer Ausbildungsstätte für die psychiatrische Krankenpflege nach den Bestimmungen des Krankenpflegegesetzes.
-(2) Einem Qualifikationsnachweis gemäß Abs. 1 Z 1 ist eine Urkunde über einen an einer österreichischen fachhochschulischen Einrichtung erfolgreich abgeschlossenen Fachhochschul-Bachelorstudiengang gemäß Fachhochschulgesetz (FHG), BGBl. Nr. 340/1993, in der allgemeinen Gesundheits- und Krankenpflege gleichgehalten, sofern dieser
-- 1. unter der Leitung eines Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege steht und
-- 2. der Verordnung gemäß Abs. 3 entspricht.
-(3) Der Bundesminister für Gesundheit, Familie und Jugend hat für Ausbildungen gemäß Abs. 2 nähere Bestimmungen über die Kompetenzen, die im Rahmen des Fachhochschul-Bachelorstudienganges erworben werden müssen, einschließlich der Mindestanforderungen an die Ausbildungen durch Verordnung festzulegen. Vor Erlassung der Verordnung ist die gesetzliche Interessenvertretung der Dienstnehmer aus dem Bereich der Gesundheits- und Krankenpflege zu hören.
+§ 28. (1) Qualifikationsnachweise im gehobenen Dienst für Gesundheits- und Krankenpflege sind:
+- 1. Urkunde über einen an einer österreichischen fachhochschulischen Einrichtung erfolgreich abgeschlossenen Fachhochschul-Bachelorstudiengang gemäß Fachhochschulgesetz (FHG), BGBl. Nr. 340/1993, in der allgemeinen Gesundheits- und Krankenpflege;
+- 2. Diplom über eine mit Erfolg abgeschlossene Ausbildung an einer Schule für Gesundheits- und Krankenpflege nach den Bestimmungen dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 120/2016;
+- 3. Diplom über eine mit Erfolg abgeschlossene Ausbildung an einer Schule für Kinder- und Jugendlichenpflege nach den Bestimmungen dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 120/2016;
+- 4. Diplom über eine mit Erfolg abgeschlossene Ausbildung einer Schule für psychiatrische Gesundheits- und Krankenpflege nach den Bestimmungen dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 120/2016;
+- 5. Diplom über eine mit Erfolg abgeschlossene Ausbildung einer Krankenpflegeschule, einer Kinderkrankenpflegeschule oder einer Ausbildungsstätte für die psychiatrische Krankenpflege nach den Bestimmungen des Krankenpflegegesetzes, BGBl. Nr. 102/1961.
+(2) Fachhochschul-Bachelorstudiengänge gemäß Abs. 1 Z 1 haben
+- 1. unter der Leitung eines Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege zu stehen und
+- 2. der Verordnung gemäß Abs. 3 zu entsprechen.
+(3) Der Bundesminister für Gesundheit, Familie und Jugend hat für Fachhochschul-Bachelorstudiengänge gemäß Abs. 1 Z 1 nähere Bestimmungen über die Kompetenzen, die im Rahmen des Fachhochschul-Bachelorstudienganges erworben werden müssen, einschließlich der Mindestanforderungen an die Ausbildungen durch Verordnung festzulegen.
 (4) Die Agentur für Qualitätssicherung und Akkreditierung Austria hat
 - 1. bei der Bearbeitung der Anträge auf Akkreditierung, Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege zwei vom Bundesminister für Gesundheit nominierte Sachverständige zur Beurteilung der Übereinstimmung der Anträge bzw. der Fachhochschul-Bachelorstudiengänge mit den Anforderungen der Verordnung gemäß Abs. 3 heranzuziehen,
 - 2. bei der Entscheidung über Anträge auf Akkreditierung, Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege das Einvernehmen des Bundesministers für Gesundheit einzuholen,
 - 3. eine Abschrift der Entscheidung über die Akkreditierung, Verlängerung oder den Widerruf der Akkreditierung eines Fachhochschul-Bachelorstudienganges für die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege dem Bundesminister für Gesundheit zu übermitteln und
-- 4. einen jährlichen Bericht über den Stand der Entwicklungen betreffend Ausbildungen in der allgemeinen Gesundheits- und Krankenpflege im Fachhochschulbereich im abgelaufenen Kalenderjahr einschließlich Informationen über die einzelnen Studienbetriebe und den kurz-, mittel- und längerfristigen Bedarf bis 30. September eines jeden Jahres dem Bundesminister für Gesundheit zu erstatten.
+- 4. einen jährlichen Bericht über den Stand der Entwicklungen betreffend Ausbildungen in der allgemeinen Gesundheits- und Krankenpflege im Fachhochschulbereich im abgelaufenen Kalenderjahr einschließlich Informationen über die einzelnen Studienbetriebe bis 30. September eines jeden Jahres dem Bundesminister für Gesundheit zu erstatten.
 Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssicherung und Akkreditierung Austria im Rahmen der kontinuierlichen begleitenden Aufsicht über akkreditierte Fachhochschul-Bachelorstudiengänge mit der Evaluierung der Einhaltung der in der Verordnung gemäß Abs. 3 festgelegten Anforderungen zu beauftragen (§ 3 Abs. 3 Z 5 und 8 Hochschul-Qualitätssicherungsgesetz-HS-QSG, BGBl. I Nr. 74/2011). Bei der Evaluierung sind zwei vom Bundesminister für Gesundheit nominierte Sachverständige beizuziehen.
-(5) Die Urkunde gemäß Abs. 2 hat
+(5) Die Urkunde gemäß Abs. 1 Z 1 hat
 - 1. die Berufsbezeichnung „Diplomierte Gesundheits- und Krankenpflegerin“/“Diplomierter Gesundheits- und Krankenpfleger“ und
 - 2. den Hinweis „Diplom gemäß Anhang V Nr. 5.2.2. der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen
 zu enthalten.
-(6) Personen mit einem Qualifikationsnachweis in der allgemeinen Gesundheits- und Krankenpflege gemäß Abs. 1 Z 1 und 4, die in einen Fachhochschul-Bachelorstudiengang in der allgemeinen Gesundheits- und Krankenpflege oder in ein entsprechendes Upgrade-Programm aufgenommen werden, ist ihre bereits absolvierte Ausbildung und gegebenenfalls ihre Berufserfahrung durch die Fachhochschule im Ausmaß von mindestens 120 ECTS anzuerkennen.
+(6) Personen mit einem Qualifikationsnachweis in der allgemeinen Gesundheits- und Krankenpflege gemäß gemäß Abs. 1 Z 2 und 5, die in einen Fachhochschul-Bachelorstudiengang in der allgemeinen Gesundheits- und Krankenpflege oder in ein entsprechendes Upgrade-Programm aufgenommen werden, ist ihre bereits absolvierte Ausbildung und gegebenenfalls ihre Berufserfahrung durch die Fachhochschule im Ausmaß von mindestens 120 ECTS anzuerkennen.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40244596","since":"2022-06-11","amended_by":"BGBl. I Nr. 82/2022"} -->
+<!-- {"label":"§ 28a","id":"NOR40264597","since":"2024-07-20","amended_by":"BGBl. I Nr. 109/2024"} -->
 
 **EWR-Anerkennung**
 § 28a. (1) Der Bundesminister für Gesundheit hat von einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft im gehobenen Dienst für Gesundheits- und Krankenpflege ausgestellte Qualifiaktionsnachweise gemäß §§ 29 oder 30 auf Antrag als Qualifiktionsnachweise im entsprechenden gehobenen Dienst für Gesundheits- und Krankenpflege anzuerkennen.
@@ -644,7 +616,10 @@ vorzulegen.
 - 1. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG eine automatische Anerkennung vorgesehen ist (§ 29 Abs. 1 Z 1 bis 3), innerhalb von drei Monaten und
 - 2. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (§ 29 Abs. 1 Z 4 bis 6 und § 30), innerhalb von vier Monaten
 nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dienstleistungsgesetz, BGBl. I Nr. 100/2011, ist anzuwenden.
-(7) Personen, bei denen auf Grund wesentlicher Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation die Anerkennung im gehobenen Dienst für Gesundheits- und Krankenpflege unter der Bedingung der Absolvierung von Ausgleichsmaßnahmen erfolgt, sind berechtigt, sich in der Pflegefachassistenz in das Gesundheitsberuferegister eintragen zu lassen und innerhalb von zwei Jahren ab Erlassung des Anerkennungsbescheids die Pflegefachassistenz auszuüben; diese Frist ist nicht verlängerbar.
+(7) Personen,
+- 1. bei denen auf Grund wesentlicher Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation die Anerkennung im gehobenen Dienst für Gesundheits- und Krankenpflege unter der Bedingung der Absolvierung von Ausgleichsmaßnahmen erfolgt, oder
+- 2. deren im Herkunftsstaat erworbene Qualifikation im gehobenen Dienst für Gesundheits- und Krankenpflege ohne die Bedingung der Absolvierung von Ausgleichsmaßnahmen anerkannt wurde, die aber noch nicht über die für die Berufsausübung im gehobenen Dienst für Gesundheits- und Krankenpflege erforderlichen Kenntnisse der deutschen Sprache verfügen,
+sind berechtigt, sich in der Pflegefachassistenz in das Gesundheitsberuferegister eintragen zu lassen und innerhalb von zwei Jahren ab Eintragung in das Gesundheitsberuferegister die Pflegefachassistenz auszuüben; diese Frist ist nicht verlängerbar.
 (8) In Fällen, in denen auf Grund wesentlicher Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation die Anerkennung an die Bedingung der erfolgreichen Absolvierung einer Ausgleichsmaßnahme geknüpft wird, ist die Erfüllung der vorgeschriebenen Ausgleichsmaßnahme vom Bundesminister für Gesundheit im Anerkennungsbescheid einzutragen.
 (9) Sofern im Rahmen des Verfahrens festgestellt wird, dass der Antragsteller gefälschte Berufsqualifikationsnachweise verwendet hat, hat der Bundesminister für Gesundheit die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger gerichtlicher Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der Berufsangehörige schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 (10) Der Bundesminister für Gesundheit hat im Rahmen der Anwendung der Richtlinie 2005/36/EG mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte unter Sicherstellung der Vertraulichkeit der ausgetauschten Informationen, insbesondere im Wege des Binnenmarktinformationssystems (IMI) im Sinne der IMI-Verordnung, einzuholen und zu erteilen.
@@ -705,11 +680,11 @@ sind Qualifikationsnachweise gemäß § 28a Abs. 1 und 2 nach den Bestimmungen d
 - 2. die betroffenen Patienten, Klienten oder pflegebedürftigen Menschen, die Dienstgeber bzw. die Dienstleistungsempfänger eindeutig über den Umfang ihrer beruflichen Tätigkeiten zu informieren.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40244597","since":"2022-06-11","amended_by":"BGBl. I Nr. 82/2022"} -->
+<!-- {"label":"§ 31","id":"NOR40264599","since":"2024-07-20","amended_by":"BGBl. I Nr. 109/2024"} -->
 
 **Qualifikationsnachweis – außerhalb des EWR**
-§ 31. (1) Eine im Ausland erworbene Urkunde über eine erfolgreich absolvierte Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege, die nicht unter §§ 28a ff. fällt, gilt als Qualifikationsnachweis, wenn der an einer ausländischen Fachhochschule oder einer vergleichbaren postsekundären oder tertiären Bildungseinrichtung erworbene Grad als an einem Fachhochschul-Bachelorstudiengang gemäß § 28 Abs. 2 erworbener akademischer Grad gemäß § 6 Abs. 6 FHG nostrifiziert wurde.
-(1a) Personen, bei denen im Rahmen der Nostrifikation gemäß Abs. 1 festgestellt wurde, dass die Gleichwertigkeit grundsätzlich gegeben ist und nur einzelne Ergänzungen auf die volle Gleichwertigkeit fehlen, sind berechtigt, sich in der Pflegefachassistenz in das Gesundheitsberuferegister eintragen zu lassen und innerhalb von zwei Jahren ab Erlassung des Nostrifikationsbescheids die Pflegefachassistenz auszuüben; diese Frist ist nicht verlängerbar.
+§ 31. (1) Eine im Ausland erworbene Urkunde über eine erfolgreich absolvierte Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege, die nicht unter §§ 28a ff. fällt, gilt als Qualifikationsnachweis, wenn der an einer ausländischen Fachhochschule oder einer vergleichbaren postsekundären oder tertiären Bildungseinrichtung erworbene Grad als an einem Fachhochschul-Bachelorstudiengang gemäß § 28 Abs. 2 erworbener akademischer Grad gemäß § 6 Abs. 6 FHG unter Berücksichtigung im Rahmen einschlägiger Berufserfahrung erworbener Kompetenzen nostrifiziert wurde.
+(1a) Personen, bei denen im Rahmen der Nostrifikation gemäß Abs. 1 festgestellt wurde, dass die Gleichwertigkeit grundsätzlich gegeben ist und nur einzelne Ergänzungen auf die volle Gleichwertigkeit fehlen, sind berechtigt, sich in der Pflegefachassistenz in das Gesundheitsberuferegister eintragen zu lassen und innerhalb von zwei Jahren ab Eintragung in das Gesundheitsberuferegister die Pflegefachassistenz auszuüben; diese Frist ist nicht verlängerbar.
 (2) Weiters gilt als Qualifikationsnachweis eine im Ausland erworbene Urkunde über eine erfolgreich absolvierte Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege, wenn
 - 1. die Gleichwertigkeit der Urkunde mit einem österreichischen Diplom gemäß § 32 dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 75/2016 festgestellt oder die Urkunde den vor Inkrafttreten dieses Bundesgesetzes geltenden Regelungen des Krankenpflegegesetzes als gleichwertig anerkannt wurde und
 - 2. die im Nostrifikationsbescheid vorgeschriebenen Bedingungen erfüllt sind.
@@ -878,21 +853,18 @@ erfolgreich absolviert wurden, sind auf die entsprechenden Prüfungen und Prakti
 (Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 6/2004)
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR40193108","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
+<!-- {"label":"§ 65a","id":"NOR40264608","since":"2024-07-20","amended_by":"BGBl. I Nr. 109/2024"} -->
 
-**Anerkennung – Lehr- und Führungsaufgaben**
-§ 65a. (1) Der Bundesminister für Gesundheit und Frauen hat durch Verordnung
-- 1. ordentliche Studien und Universitätslehrgänge gemäß Universitätsgesetz 2002 (UG 2002), BGBl. I Nr. 120/2002,
-- 2. Universitätslehrgänge gemäß Bundesgesetz über die Universität für Weiterbildung Krems (DUK-Gesetz 2004), BGBl. I Nr. 22/2004,
-- 3. Lehrgänge universitären Charakters gemäß Universitäts-Studiengesetz (UniStG), BGBl. I Nr. 48/1997,
-- 4. Fachhochschul-Studiengänge oder Lehrgänge zur Weiterbildung gemäß Fachhochschul-Studiengesetz und
-- 5. Studien gemäß Privatuniversitätengesetz (PUG), BGBl. I Nr. 74/2011,
-als Ausbildung für Lehraufgaben bzw. für Führungsaufgaben gemäß § 17 anzuerkennen, sofern sie die Vermittlung der für die Ausübung von Lehraufgaben bzw. für Führungsaufgaben gemäß § 23 bzw. §§ 24 f. erforderlichen Kenntnisse und Fertigkeiten gewährleisten.
-(2) Zur fachlichen Beurteilung ist ein Gutachten des Gesundheits- und Krankenpflege-Beirats gemäß § 65c einzuholen.
-(3) Dem Bundesminister für Gesundheit und Frauen sind
-- 1. alle Änderungen von Studienplänen von Ausbildungen, die gemäß Abs. 1 anerkannt sind, und
-- 2. Studienpläne von Ausbildungen, die für eine Anerkennung gemäß Abs. 1 geeignet erscheinen,
-von der jeweiligen Ausbildungseinrichtung innerhalb von vier Wochen nach deren Inkrafttreten zur Kenntnis zu bringen.
+**Höherqualifizierung – Lehr- und Führungsaufgaben**
+§ 65a. (1) Für Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege sind zur Höherqualifizierung, die für die Ausübung von Lehraufgaben gemäß § 17 Abs. 5 und für Führungsaufgaben gemäß § 17 Abs. 6 erforderlich sind, Spezialisierungsausbildungen nach den hochschulrechtlichen Regelungen anzubieten.
+(2) Der für das Gesundheitswesen zuständige Bundesminister hat durch Verordnung
+- 1. die für die Ausübung von Lehraufgaben und von Führungsaufgaben zu vermittelnden Qualifikationsprofile festzulegen und
+- 2. die Studiengänge nach den hochschulrechtlichen Regelungen, die die Vermittlung der Qualifikationen gemäß Z 1 gewährleisten, als Ausbildungen für Lehraufgaben bzw. für Führungsaufgaben anzuerkennen.
+(3) Der Gesundheits- und Krankenpflege-Beirat gemäß § 65c hat die fachliche Grundlage für die Qualifikationsprofile gemäß Abs. 2 Z 1 und Richtlinien für die Anerkennung gemäß Abs. 2 Z 2 festzulegen. Voraussetzung für die Anerkennung von Studiengängen als Ausbildung für Lehraufgaben bzw. für Führungsaufgaben ist die Einholung eines Gutachtens des Gesundheits- und Krankenpflege-Beirats.
+(4) Dem für das Gesundheitswesen zuständigen Bundesminister sind
+- 1. alle Änderungen von Studienplänen von Ausbildungen, die gemäß Abs. 2 Z 2 anerkannt sind, und
+- 2. Studienpläne von Ausbildungen, für die eine Anerkennung gemäß Abs. 2 Z 2 angestrebt wird,
+von der jeweiligen Ausbildungseinrichtung unter Nachweis der Erfüllung der Anerkennungsvoraussetzungen zu übermitteln.
 
 ## § 65c
 <!-- {"label":"§ 65c","id":"NOR40193109","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
@@ -1056,7 +1028,7 @@ Sie sind Gesundheits- und Krankenpflegeberufe zur Unterstützung von Angehörige
 (3) Im Rahmen der medizinischen Diagnostik und Therapie führen Pflegeassistenzberufe die ihnen von Ärzten übertragenen oder von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege weiterübertragenen Maßnahmen durch.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40254189","since":"2023-07-22","amended_by":"BGBl. I Nr. 108/2023"} -->
+<!-- {"label":"§ 83","id":"NOR40264602","since":"2024-07-20","amended_by":"BGBl. I Nr. 109/2024"} -->
 
 **Tätigkeitsbereich der Pflegeassistenz**
 § 83. (1) Der Tätigkeitsbereich der Pflegeassistenz umfasst die Durchführung folgender Aufgaben:
@@ -1069,7 +1041,7 @@ Sie sind Gesundheits- und Krankenpflegeberufe zur Unterstützung von Angehörige
 - 3. Durchführung der ihnen entsprechend ihrem Qualifikationsprofil von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege übertragenen Pflegemaßnahmen,
 - 4. Information, Kommunikation und Begleitung.
 - 5. Mitwirkung an der praktischen Ausbildung in der Pflegeassistenz.
-Die Durchführung von Pflegemaßnahmen darf nur nach Anordnung und unter Aufsicht von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege erfolgen. Im extramuralen Bereich haben Anordnungen schriftlich zu erfolgen. Eine Übermittlung der schriftlichen Anordnung per Telefax oder im Wege automationsunterstützter Datenübertragung ist nach Maßgabe des Gesundheitstelematikgesetzes 2012 zulässig, sofern die Dokumentation gewährleistet ist.
+Die Durchführung von Pflegemaßnahmen darf nur nach Anordnung und unter Aufsicht von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege erfolgen..
 (3) Das Handeln in Notfällen gemäß Abs. 1 Z 2 umfasst:
 - 1. Erkennen und Einschätzen von Notfällen und Setzen entsprechender Maßnahmen und
 - 2. eigenverantwortliche Durchführung lebensrettender Sofortmaßnahmen, solange und soweit ein Arzt nicht zur Verfügung steht, insbesondere
@@ -1090,30 +1062,51 @@ die Verständigung eines Arztes ist unverzüglich zu veranlassen.
 - 8. Absaugen aus den oberen Atemwegen sowie dem Tracheostoma in stabilen Pflegesituationen,
 - 9. Erhebung und Überwachung von medizinischen Basisdaten (Puls, Blutdruck, Atmung, Temperatur, Bewusstseinslage, Gewicht, Größe, Ausscheidungen) sowie
 - 10. einfache Wärme-, Kälte- und Lichtanwendungen.
-Im Rahmen der Mitwirkung bei Diagnostik und Therapie hat die Durchführung der Tätigkeiten im Einzelfall nach schriftlicher ärztlicher Anordnung und unter Aufsicht von Ärzten oder Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege zu erfolgen. Nach Maßgabe des § 15 Abs. 5 kann die Anordnung auch durch Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege erfolgen. Eine Übermittlung der schriftlichen Anordnung per Telefax oder im Wege automationsunterstützter Datenübertragung ist nach Maßgabe des Gesundheitstelematikgesetzes 2012 zulässig, sofern die Dokumentation gewährleistet ist.
+Im Rahmen der Mitwirkung bei Diagnostik und Therapie hat die Durchführung der Tätigkeiten im Einzelfall nach ärztlicher Anordnung und unter Aufsicht von Ärzten oder Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege zu erfolgen. Nach Maßgabe des § 15 Abs. 4 Z 2 kann die Anordnung auch durch Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege erfolgen.
 (5) Die Aufsicht gemäß Abs. 2 und 4 kann in Form einer begleitenden in regelmäßigen Intervallen auszuübenden Kontrolle erfolgen, sofern
 - 1. die Anordnung durch den Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege bzw. den Arzt schriftlich erfolgt und deren Dokumentation gewährleistet ist,
 - 2. die Möglichkeit der Rückfrage bei einem Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege bzw. Arzt gewährleistet ist und
 - 3. die Kontrollintervalle nach Maßgabe pflegerischer und ärztlicher einschließlich qualitätssichernder Notwendigkeiten durch den Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege bzw. durch den Arzt schriftlich festgelegt sind.
 
 ## § 83a
-<!-- {"label":"§ 83a","id":"NOR40254190","since":"2023-07-22","amended_by":"BGBl. I Nr. 108/2023"} -->
+<!-- {"label":"§ 83a","id":"NOR40264603","since":"2024-07-20","amended_by":"BGBl. I Nr. 109/2024"} -->
 
 **Tätigkeitsbereich der Pflegefachassistenz**
-§ 83a. (1) Der Tätigkeitsbereich der Pflegefachassistenz umfasst
-- 1. die eigenverantwortliche Durchführung der ihnen von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege oder Ärzten übertragenen Aufgaben der Pflegeassistenz gemäß § 83 Abs. 2 und 4,
-- 2. das Handeln in Notfällen gemäß § 83 Abs. 3,
-- 3. die eigenverantwortliche Durchführung der ihnen von Ärzten übertragenen weiteren Tätigkeiten im Rahmen der Mitwirkung bei Diagnostik und Therapie gemäß Abs. 2 und
-- 4. die Anleitung und Unterweisung von Auszubildenden der Pflegeassistenzberufe.
-(2) Weitere Tätigkeiten im Rahmen der Mitwirkung bei Diagnostik und Therapie gemäß Abs. 1 Z 3 sind:
-- 1. Durchführung standardisierter diagnostischer Programme, wie EKG, EEG, BIA, Lungenfunktionstest,
-- 2. Legen und Entfernen von transnasalen und transoralen Magensonden,
-- 3. Setzen und Entfernen von transurethralen Kathetern, ausgenommen bei Kindern,
-- 4. Legen, Wechsel und Entfernung von subkutanen und periphervenösen Verweilkanülen,
-- 4a. Verabreichung von subkutanen Injektionen und subkutanen Infusionen,
-- 5. Anlegen von Miedern, Orthesen und elektrisch betriebenen Bewegungsschienen nach vorgegebener Einstellung.
-(3) Die Durchführung der Pflegemaßnahmen gemäß § 83 Abs. 2 und der Anleitung und Unterweisung von Auszubildenden der Pflegeassistenzberufe hat nach Anordnung von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege zu erfolgen. Im extramuralen Bereich haben Anordnungen schriftlich zu erfolgen. Eine Übermittlung der schriftlichen Anordnung per Telefax oder im Wege automationsunterstützter Datenübertragung ist nach Maßgabe des Gesundheitstelematikgesetzes 2012 zulässig, sofern die Dokumentation gewährleistet ist.
-(4) Die Durchführung der Tätigkeiten im Rahmen der Mitwirkung bei Diagnostik und Therapie gemäß § 83 Abs. 4 und § 83a Abs. 2 hat im Einzelfall nach schriftlicher ärztlicher Anordnung zu erfolgen. Nach Maßgabe des § 15 Abs. 5 kann die Anordnung auch durch Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege erfolgen. Eine Übermittlung der schriftlichen Anordnung per Telefax oder im Wege automationsunterstützter Datenübertragung ist nach Maßgabe des Gesundheitstelematikgesetzes 2012 zulässig, sofern die Dokumentation gewährleistet ist.
+§ 83a. (1) Der Tätigkeitsbereich der Pflegefachassistenz umfasst die eigenverantwortliche Durchführung folgender Aufgaben:
+- 1. Mitwirkung an und Durchführung von Pflegemaßnahmen (Abs. 2),
+- 2. Handeln in Notfällen (Abs. 3),
+- 3. Mitwirkung bei medizinischer Diagnostik und Therapie (Abs. 4).
+(2) Die Pflegemaßnahmen gemäß Abs. 1 Z 1 umfassen:
+- 1. Mitwirkung beim Pflegeassessment,
+- 2. Beobachtung des Gesundheitszustands,
+- 3. Durchführung der ihnen entsprechend ihrem Qualifikationsprofil von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege übertragenen Pflegemaßnahmen,
+- 4. Anleitung und Unterweisung von Auszubildenden der Pflegeassistenzberufe.
+Die Durchführung von Pflegemaßnahmen darf nur nach Anordnung von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege erfolgen.
+(3) Das Handeln in Notfällen gemäß Abs. 1 Z 2 umfasst:
+- 1. Erkennen und Einschätzen von Notfällen und Setzen entsprechender Maßnahmen und
+- 2. eigenverantwortliche Durchführung lebensrettender Sofortmaßnahmen, solange und soweit ein Arzt nicht zur Verfügung steht, insbesondere
+  - a) Herzdruckmassage und Beatmung mit einfachen Beatmungshilfen,
+  - b) Durchführung der Defibrillation mit halbautomatischen Geräten oder Geräten im halbautomatischen Modus sowie
+  - c) Verabreichung von Sauerstoff;
+die Verständigung eines Arztes ist unverzüglich zu veranlassen.
+(4) Die Mitwirkung bei medizinischer Diagnostik und Therapie gemäß Abs. 1 Z 3 umfasst:
+- 1. Verabreichung von lokal, transdermal sowie über Gastrointestinal- und/oder Respirationstrakt zu verabreichenden Arzneimitteln,
+- 2. Durchführung von Mikro- und Einmalklistieren,
+- 3. Legen und Entfernen von transnasalen und transoralen Magensonden sowie Durchführung von Sondenernährung bei liegenden Magensonden,
+- 4. Setzen und Entfernen von transurethralen Kathetern, ausgenommen bei Kindern,
+- 5. Erhebung und Überwachung von medizinischen Basisdaten (Puls, Blutdruck, Atmung, Temperatur, Bewusstseinslage, Gewicht, Größe, Ausscheidungen),
+- 6. standardisierte Blut-, Harn- und Stuhluntersuchungen sowie Blutentnahme aus der Kapillare im Rahmen der patientennahen Labordiagnostik und Durchführung von Schnelltestverfahren (Point-of-Care-Tests),
+- 7. Durchführung standardisierter diagnostischer Programme, wie EKG, EEG, BIA, Lungenfunktionstest,
+- 8. Blutentnahme aus der Vene,
+- 9. Legen, Wechsel und Entfernung von subkutanen und periphervenösen Verweilkanülen,
+- 10. Verabreichung von subkutanen Injektionen,
+- 11. Verabreichung von subkutanen Infusionen und intravenösen Infusionen ohne medikamentösen Wirkstoff zur Hydration bei liegendem periphervenösen Gefäßzugang,
+- 12. Ab- und Anschließen laufender Infusionen ausgenommen Zytostatika und Transfusionen mit Vollblut und/oder Blutbestandteilen, bei liegendem periphervenösen Gefäßzugang, die Aufrechterhaltung dessen Durchgängigkeit sowie gegebenenfalls die Entfernung desselben,
+- 13. Durchführung einfacher Wundversorgung, einschließlich Anlegen von Verbänden, Wickeln und Bandagen, und Assistenz bei der chirurgischen Wundversorgung,
+- 14. Absaugen aus den oberen Atemwegen sowie dem Tracheostoma in stabilen Pflegesituationen,
+- 15. einfache Wärme-, Kälte- und Lichtanwendungen,
+- 16. Anlegen von Miedern, Orthesen und elektrisch betriebenen Bewegungsschienen nach vorgegebener Einstellung.
+Im Rahmen der Mitwirkung bei Diagnostik und Therapie hat die Durchführung der Tätigkeiten im Einzelfall nach ärztlicher Anordnung zu erfolgen. Nach Maßgabe des § 15 Abs. 4 Z 2 kann die Anordnung auch durch Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege erfolgen.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR40185043","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
@@ -1171,7 +1164,7 @@ enthält. Diese Hinweise setzen den positiven Abschluss der Pflegefachassistenza
 enthält. Diese Hinweise setzen den positiven Abschluss der Lehrabschlussprüfung in der Pflegefachassistenz voraus.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40254191","since":"2023-07-22","amended_by":"BGBl. I Nr. 108/2023"} -->
+<!-- {"label":"§ 87","id":"NOR40264604","since":"2024-07-20","amended_by":"BGBl. I Nr. 109/2024"} -->
 
 **Qualifikationsnachweis – EWR**
 § 87. (1) Der Bundesminister für Gesundheit hat Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis in der Pflegeassistenz bzw. Pflegefachassistenz ausgestellt wurde, auf Antrag den Qualifikationsnachweis in der Pflegeassistenz bzw. Pflegefachassistenz anzuerkennen.
@@ -1194,8 +1187,8 @@ im Anerkennungsbescheid einzutragen.
 - 2. in Fällen des Abs. 2 der Landeshauptmann
 die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger gerichtlicher Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der Berufsangehörige schriftlich zu unterrichten der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 (10) Der Bundesminister für Gesundheit bzw. der Landeshauptmann hat im Rahmen der Anwendung der Richtlinie 2005/36/EG mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte unter Sicherstellung der Vertraulichkeit der ausgetauschten Informationen, insbesondere im Wege des Binnenmarktinformationssystems (IMI) im Sinne der IMI-Verordnung, einzuholen und zu erteilen.
-(11) Personen, denen die Anerkennung in der Pflegefachassistenz gemäß Abs. 3 an die Bedingung der Absolvierung einer Eignungsprüfung oder eines Anpassungslehrgangs geknüpft wurde, sind berechtigt, sich in der Pflegeassistenz in das Gesundheitsberuferegister eintragen zu lassen und innerhalb von zwei Jahren ab Erlassung des Anerkennungsbescheids die Pflegeassistenz auszuüben; diese Frist ist nicht verlängerbar.
-(12) Personen, denen die Anerkennung in der Pflegeassistenz gemäß Abs. 3 an die Bedingung der Absolvierung einer Eignungsprüfung oder eines Anpassungslehrgangs geknüpft wurde, sind berechtigt, sich befristet auf zwei Jahre ab Erlassung des Anerkennungsbescheids in der Pflegeassistenz in das Gesundheitsberuferegister eintragen zu lassen und innerhalb dieses Zeitraums die Pflegeassistenz unter Anleitung und Aufsicht von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege auszuüben; diese Frist ist nicht verlängerbar.
+(11) Personen, denen die Anerkennung in der Pflegefachassistenz gemäß Abs. 3 an die Bedingung der Absolvierung einer Eignungsprüfung oder eines Anpassungslehrgangs geknüpft wurde, sind berechtigt, sich in der Pflegeassistenz in das Gesundheitsberuferegister eintragen zu lassen und innerhalb von zwei Jahren ab Eintragung in das Gesundheitsberuferegister die Pflegeassistenz auszuüben; diese Frist ist nicht verlängerbar.
+(12) Personen, denen die Anerkennung in der Pflegeassistenz gemäß Abs. 3 an die Bedingung der Absolvierung einer Eignungsprüfung oder eines Anpassungslehrgangs geknüpft wurde, sind berechtigt, sich in der Pflegeassistenz in das Gesundheitsberuferegister eintragen zu lassen und innerhalb von zwei Jahren ab Eintragung in das Gesundheitsberuferegister die Pflegeassistenz unter Anleitung und Aufsicht von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege auszuüben; diese Frist ist nicht verlängerbar.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR40185047","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
@@ -1206,7 +1199,7 @@ die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnen
 - 2. die im Nostrifikationsbescheid vorgeschriebenen Bedingungen erfüllt sind.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40254192","since":"2023-07-22","amended_by":"BGBl. I Nr. 108/2023"} -->
+<!-- {"label":"§ 89","id":"NOR40264605","since":"2024-07-20","amended_by":"BGBl. I Nr. 109/2024"} -->
 
 **Nostrifikation**
 § 89. (1) Personen, die eine im Ausland staatlich anerkannte Ausbildung in der Pflegeassistenz bzw. Pflegefachassistenz absolviert haben und beabsichtigen, in Österreich eine Tätigkeit in der Pflegeassistenz bzw. Pflegefachassistenz auszuüben, sind berechtigt, die Anerkennung ihrer außerhalb Österreichs erworbenen Urkunden über eine mit Erfolg abgeschlossene Ausbildung in der Pflegeassistenz bzw. Pflegefachassistenz beim Landeshauptmann jenes Landes, in dessen Bereich
@@ -1225,8 +1218,8 @@ gelegen ist, zu beantragen.
 (6) Der Landeshauptmann hat zu prüfen, ob die vom Antragsteller im Ausland absolvierte Ausbildung unter Berücksichtigung der einschlägigen Berufserfahrung hinsichtlich des Gesamtumfanges, der Ausbildungsinhalte und der erworbenen Kompetenzen der österreichischen Ausbildung gleichwertig ist.
 (7) Der Landeshauptmann hat die Gleichwertigkeit gemäß Abs. 6 bescheidmäßig festzustellen. Sofern die Prüfung gemäß Abs. 6 ergibt, dass für die Ausübung des Tätigkeitsbereichs der Pflegeassistenz bzw. der Pflegefachassistenz Ausbildungsinhalte bzw. Kompetenzen nicht ausreichend vermittelt wurden, ist die Nostrifikation an eine Ergänzungsausbildung an einer Schule für Gesundheits- und Krankenpflege bzw. einem Lehrgang für Pflegeassistenz zu knüpfen. Die Absolvierung der vorgeschriebenen Ergänzungsausbildung ist vom Landeshauptmann im Nostrifikationsbescheid einzutragen.
 (8) Nähere Vorschriften über die Zulassung zu und die Durchführung der Ergänzungsausbildung gemäß Abs. 7 hat der für das Gesundheitswesen zuständige Bundesminister festzulegen.
-(9) Personen, denen die Nostrifikation in der Pflegefachassistenz gemäß Abs. 7 an die Bedingung der Absolvierung einer Ergänzungsausbildung geknüpft wurde, sind berechtigt, sich befristet auf zwei Jahre ab Erlassung des Nostrifikationsbescheids in der Pflegeassistenz in das Gesundheitsberuferegister eintragen zu lassen und innerhalb dieses Zeitraums die Pflegeassistenz auszuüben; diese Frist ist nicht verlängerbar.
-(10) Personen, denen die Nostrifikation in der Pflegeassistenz gemäß Abs. 7 an die Bedingung der Absolvierung einer Ergänzungsausbildung geknüpft wurde, sind berechtigt, sich befristet auf zwei Jahre ab Erlassung des Nostrifikationsbescheids in der Pflegeassistenz in das Gesundheitsberuferegister eintragen zu lassen und innerhalb dieses Zeitraums die Pflegeassistenz unter Anleitung und Aufsicht von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege auszuüben; diese Frist ist nicht verlängerbar.
+(9) Personen, denen die Nostrifikation in der Pflegefachassistenz gemäß Abs. 7 an die Bedingung der Absolvierung einer Ergänzungsausbildung geknüpft wurde, sind berechtigt, sich in der Pflegeassistenz in das Gesundheitsberuferegister eintragen zu lassen und innerhalb von zwei Jahre ab Eintragung in das Gesundheitsberuferegister die Pflegeassistenz auszuüben; diese Frist ist nicht verlängerbar.
+(10) Personen, denen die Nostrifikation in der Pflegeassistenz gemäß Abs. 7 an die Bedingung der Absolvierung einer Ergänzungsausbildung geknüpft wurde, sind berechtigt, sich in der Pflegeassistenz in das Gesundheitsberuferegister eintragen zu lassen und innerhalb von zwei Jahren ab Eintragung in das Gesundheitsberuferegister die Pflegeassistenz unter Anleitung und Aufsicht von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege auszuüben; diese Frist ist nicht verlängerbar.
 
 ## § 89a
 <!-- {"label":"§ 89a","id":"NOR40254195","since":"2023-07-22","amended_by":"BGBl. I Nr. 108/2023"} -->
@@ -1562,7 +1555,7 @@ unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung 
 (2) Berufsausweise gemäß § 10, die Angehörigen der Gesundheits- und Krankenpflegeberufe vor dem 1. Juli 2018 ausgestellt wurden, verlieren mit Ausstellung eines Berufsausweises nach dem Gesundheitsberuferegister-Gesetz, spätestens aber mit Ablauf des 31. Dezember 2019, ihre Gültigkeit.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40254193","since":"2023-07-22","amended_by":"BGBl. I Nr. 108/2023"} -->
+<!-- {"label":"§ 117","id":"NOR40264607","since":"2024-07-20","amended_by":"BGBl. I Nr. 109/2024"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -1641,6 +1634,9 @@ Die zum Ablauf des 31. Dezember 2019 anhängigen Verfahren gemäß § 32 sind na
 (39) § 86 Abs. 1a, 1b, 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2023, treten mit dem der Kundmachung folgenden Tag in Kraft.
 (40) § 3a Abs. 4a bis 6, § 3b Abs. 3, § 28 Abs. 6, § 44, § 83 Abs. 4 Z 2b, § 83a Abs. 2 Z 3, § 87 Abs. 12, § 89 und § 89a in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (41) Das Inhaltsverzeichnis und § 15a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2023 treten mit 1. Jänner 2024 in Kraft.
+(42) Der Eintrag zu § 65a im Inhaltsverzeichnis sowie § 3a Abs. 3, § 5 Abs. 3, § 15, § 28 Abs. 1 bis 6, § 28a Abs. 7, § 31 Abs. 1 und 1a, § 65a samt Überschrift, § 83 Abs. 2 und 4, § 83a, § 87 Abs. 11 und 12 und § 89 Abs. 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(43) Die Einträge zu § 15b, § 20, § 22, § 22a, zum 5. Abschnitt des 2. Hauptstücks, zu § 65b und § 116c im Inhaltsverzeichnis sowie § 13 Z 4, § 15b samt Überschrift, § 17 Abs. 2, 3 und 3a, die Überschrift zu § 20, § 20 Abs. 1a, die Überschrift zu § 22, § 22 Abs. 1, die Überschrift zu § 22a, § 22a Abs. 2 und 3, § 30 Abs. 1, die Überschrift des 5. Abschnitts des 2. Hauptstücks, § 65b samt Überschrift und § 116c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2024 treten mit 1. September 2025 in Kraft; gleichzeitig treten die Einträge zu §§ 22c und § 70a im Inhaltsverzeichnis sowie die §§ 22c und 70a samt Überschriften außer Kraft. Verordnungen gemäß § 65b Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2024 können bereits ab dem der Kundmachung des BGBl. I Nr. 109/2024 folgenden Tag erlassen werden und treten frühestens mit 1. September 2025 in Kraft.
+(44) § 11 Abs. 2, § 23 Z 2, § 24 Abs. 1, § 25 Abs. 1 und § 64 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2024 treten mit 1. Jänner 2033 in Kraft; gleichzeitig treten die Einträge zu §§ 65, 66 bis 70 und 73 im Inhaltsverzeichnis sowie die §§ 65, 66 bis 70 und 73 samt Überschriften außer Kraft.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12140689","since":"1997-09-01"} -->
