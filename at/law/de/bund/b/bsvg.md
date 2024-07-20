@@ -5966,6 +5966,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 - 5. rückwirkend mit 1. Jänner 2020 § 147a Abs. 5 Z 2.
 (2) § 5 Landarbeitsgesetz 1984 ist in der Zeit vom 1. Jänner 2020 bis zum Ablauf des 30. Juni 2021 in der am 31. Dezember 2019 geltenden Fassung weiterhin anzuwenden.
 
+## § 410
+<!-- {"label":"§ 410","id":"NOR40264433","since":"2024-07-20","amended_by":"BGBl. I Nr. 109/2024"} -->
+
+**Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 109/2024**
+§ 410. § 140 Abs. 4 lit. m in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2024 tritt mit 1. Jänner 2025 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
