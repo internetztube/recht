@@ -13,22 +13,31 @@ language_status: "official"
 # Eisenbahn-Beförderungs- und Fahrgastrechtegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40148431","since":"2013-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40263466","since":"2024-07-20","amended_by":"BGBl. I Nr. 114/2024"} -->
 
 **1. Teil**
 **Beförderung von Personen**
 **1. Hauptstück**
-**Fahrgastrechte nach der Verordnung (EG) Nr. 1371/2007**
+**Fahrgastrechte nach der Verordnung (EU) 2021/782**
 **Anwendungsbereich**
-§ 1. Die Bestimmungen der Verordnung (EG) Nr. 1371/2007 über die Rechte und Pflichten der Fahrgäste im Eisenbahnverkehr, ABl. Nr. L 315 vom 03.12.2007 S 14, sind auf Beförderungen von Fahrgästen durch Eisenbahnverkehrsunternehmen auf Hauptbahnen und vernetzten Nebenbahnen anzuwenden.
+§ 1. Die Bestimmungen der Verordnung (EU) 2021/782 über die Rechte und Pflichten der Fahrgäste im Eisenbahnverkehr, ABl. Nr. L 172 vom 17.05.2021 S. 1, sind auf Beförderungen von Fahrgästen durch Eisenbahnverkehrsunternehmen auf Hauptbahnen und vernetzten Nebenbahnen anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40148432","since":"2013-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR40263467","since":"2024-07-20","amended_by":"BGBl. I Nr. 114/2024"} -->
 
 **Ausnahmen vom Anwendungsbereich**
-§ 2. (1) Vom Anwendungsbereich der Verordnung (EG) Nr. 1371/2007 ist eine Beförderung im Stadtverkehr ausgenommen. Dies gilt jedoch nicht für die Art. 9, Art. 11, Art. 12, Art. 19, Art. 20 Abs. 1 und Art. 26 der Verordnung (EG) Nr. 1371/2007.
-(2) Von der Anwendung auf eine Beförderung im Vorort- und Regionalverkehr sind die Art. 16, Art. 17, Art. 18 Abs. 4 und Art. 28 der Verordnung (EG) Nr. 1371/2007 ausgenommen. Für Beförderungen im Vorort- und Regionalverkehr ist weiters die Anwendung des Art. 15 in Verbindung mit Anhang I Titel IV Kapitel II der Verordnung (EG) Nr. 1371/2007 insoweit ausgenommen, als ein Fahrgast verpflichtet ist, vorrangig zumutbare alternative öffentliche Verkehrsmittel zu benützen, und die Höhe einer Entschädigung mit 50 Euro für eine erforderliche Taxibenützung und mit 80 Euro für eine erforderliche Übernachtung begrenzt ist. Für Personen mit Behinderung und Personen mit eingeschränkter Mobilität sind auch jene Kosten, die notwendig waren und die Höchstbeträge der Entschädigung übersteigen, zu ersetzen.
-(3) Der Vorort- und Regionalverkehr ist in den Entschädigungsbedingungen der Eisenbahnunternehmen mit der Zuggattungsbezeichnung für die jeweiligen Züge auszuweisen.
+§ 2. (1) Vom Anwendungsbereich der Verordnung (EU) 2021/782 ist eine Beförderung im Stadtverkehr ausgenommen. Dies gilt jedoch nicht für folgende Bestimmungen der Verordnung (EU) 2021/782:
+- 1. Art. 5 (nichtdiskriminierende Vertragsbedingungen und Tarife),
+- 2. Art. 11 (Verfügbarkeit von Fahrkarten und Buchungen),
+- 3. Art. 13 (Haftung für Fahrgäste und Gepäck),
+- 4. Art. 14 (Versicherung und Haftungsdeckung),
+- 5. Art. 21 bis 23 (Anspruch auf Beförderung, Information von Personen mit Behinderungen und Personen mit eingeschränkter Mobilität sowie Hilfeleistung an Bahnhöfen und im Zug,
+- 6. Art. 27 (persönliche Sicherheit der Fahrgäste) und
+- 7. Art. 28 (Beschwerden)
+(2) Von der Anwendung auf eine Beförderung im Vorortverkehr ist Art. 12 (Durchgangsfahrkarten) und von der Anwendung auf eine Beförderung im Vorort- und Regionalverkehr sind Art. 18 Abs. 5, Art. 19 Abs. 1 bis 4 und Abs. 7 bis 9, Art. 20 Abs. 4 sowie Art. 29 Abs. 1 und 2 der Verordnung (EU) 2021/782 ausgenommen. Für Beförderungen im Vorort- und Regionalverkehr ist weiters die Anwendung des Art. 17 (Haftung für Verspätungen, verpasste Anschlüsse und Zugausfälle) in Verbindung mit Anhang I Titel IV Kapitel II der Verordnung (EU) 2021/782 insofern ausgenommen, als ein Fahrgast verpflichtet ist, vorrangig zumutbare alternative öffentliche Verkehrsmittel zu benützen, und die Höhe einer Entschädigung mit 65 Euro für eine erforderliche Taxibenützung und mit 100 Euro für eine erforderliche Übernachtung begrenzt ist. Für Personen mit Behinderung und Personen mit eingeschränkter Mobilität sind auch jene Kosten zu ersetzen, die notwendig waren und die Höchstbeträge der Entschädigung übersteigen.
+(3) Die Anwendung des Art. 10 der Verordnung (EU) 2021/782 ist für ein Eisenbahninfrastrukturunternehmen solange ausgenommen, als es für ein solches technisch nicht durchführbar ist, Echtzeitdaten gemäß Art. 10 Abs. 1 der Verordnung (EU) 2021/782 an Eisenbahnunternehmen, Fahrkartenverkäufer, Reiseveranstalter oder Bahnhofsbetreiber weiterzugeben. Zuständige Stelle für die im Art. 2 Abs. 5 der Verordnung (EU) 2021/782 vorgesehene Überprüfung ist die SchienenControl GmbH. Im Zuge der Überprüfung kann die SchienenControl GmbH vom Eisenbahninfrastrukturunternehmen die Erbringung eines Nachweises verlangen, dass eine Weitergabe von Echtzeitdaten gemäß Art. 10 Abs. 1 der Verordnung (EU) 2021/782 technisch nicht durchführbar ist.
+(4) Der Vorort- und Regionalverkehr ist in den Entschädigungsbedingungen der Eisenbahnunternehmen mit der Zuggattungsbezeichnung für die jeweiligen Züge auszuweisen.
+(5) Der im Abs. 1 verwendete Begriff des Stadtverkehrs umfasst jenen Verkehr, dessen Hauptzweck es ist den Verkehrsbedarf eines Stadtgebietes abzudecken. Der Begriff des Vorortverkehrs umfasst jenen Verkehr, dessen Hauptzweck es ist den Verkehrsbedarf zwischen einem Stadtgebiet und dem Umland abzudecken. Der Begriff Regionalverkehr bezeichnet jenen Verkehr, dessen Hauptzweck es ist, die Verkehrsbedürfnisse einer — gegebenenfalls auch grenzüberschreitenden — Region abzudecken.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40148433","since":"2013-07-01"} -->
@@ -39,19 +48,19 @@ language_status: "official"
 § 3. Die Bestimmungen dieses Hauptstückes sind auf Beförderungen von Fahrgästen mit Jahreskarten oder anderen Zeitfahrkarten auf Hauptbahnen und vernetzten Nebenbahnen anzuwenden. Beförderungen im Stadtverkehr sind ausgenommen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40203981","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 4","id":"NOR40263469","since":"2024-07-20","amended_by":"BGBl. I Nr. 114/2024"} -->
 
 **Fahrpreisentschädigungen Jahreskarten**
 § 4. (1) Fahrgäste, die über eine Jahreskarte verfügen, und denen während deren Geltungsdauer wiederholt Zugverspätungen oder Zugausfälle widerfahren, haben Anspruch auf eine Entschädigung. Für eine Jahreskarte kann nur einmal eine Entschädigung beansprucht werden, wobei bei übertragbaren Jahreskarten die Angaben der Person maßgeblich sind, welche die Jahreskarte erwarb.
 Nachstehende Modalitäten sind dabei einzuhalten:
-- 1. Die Jahreskarte muss zu Beförderungen auf Hauptbahnen und vernetzten Nebenbahnen berechtigen und die Inanspruchnahme der konkret benützten Strecke muss von der Person, welche die Jahreskarte erwarb, bestätigt werden.
+- 1. Die Jahreskarte muss zur Beförderung auf Hauptbahnen und vernetzten Nebenbahnen berechtigen. Bei streckenbezogenen Jahreskarten muss die Inanspruchnahme der konkret benützten Strecke von der Person, welche die Jahreskarte erwarb, angegeben werden.
 - 2. Die vom Eisenbahnunternehmen vorgegebenen Modalitäten für die Fahrpreisentschädigung und die Höhe des Pünktlichkeitsgrades dürfen für die Fahrgäste nicht unangemessen und unzumutbar sein.
-- 3. Bei Nichterreichen eines vom Eisenbahnunternehmen im Vorhinein bekanntzugebenden Pünktlichkeitsgrades erhalten Fahrgäste mit Jahreskarten einmal im Jahr zum Ende der Geltungsdauer unaufgefordert den sich aus Z 5 ergebenden Gesamtbetrag der Entschädigung. Die Entschädigung kann in Form von Gutscheinen erfolgen, auf Wunsch des Fahrgasts muss sie allerdings in Form eines Geldbetrages erfolgen. Die näheren Bestimmungen sind in den Beförderungsbedingungen festzulegen. Die Höhe des Pünktlichkeitsgrades hat für die Züge im Vorort- und Regionalverkehr mindestens 95% zu entsprechen.
+- 3. Bei Nichterreichen eines vom Eisenbahnunternehmen im Vorhinein bekanntzugebenden Pünktlichkeitsgrades erhalten Fahrgäste mit Jahreskarten einmal im Jahr zum Ende der Geltungsdauer unaufgefordert den sich aus Z 5 ergebenden Gesamtbetrag der Entschädigung. Die Entschädigung kann in Form von Gutscheinen erfolgen, auf Wunsch des Fahrgasts muss sie allerdings in Form eines Geldbetrages erfolgen. Die näheren Bestimmungen sind in den Beförderungsbedingungen festzulegen. Die Höhe des Pünktlichkeitsgrades hat für Züge im Vorort- und Regionalverkehr mindestens 95% zu entsprechen. Für Jahreskarten, die in einem Verkehrsnetz gelten, ist der Pünktlichkeitsgrad für den gesamten Geltungsbereich und bei streckenbezogenen Jahreskarten für die konkret vom Fahrgast angegebene Strecke bzw. angegebenen Strecken heran zu ziehen.
 - 4. Ob der Pünktlichkeitsgrad erreicht wird oder nicht, ist im Vorort- und Regionalverkehr jeweils pro Monat zu ermitteln.
-- 5. Die Höhe der bei Nichterreichen des Pünktlichkeitsgrades zu gewährenden Entschädigung ist vom Eisenbahnunternehmen ebenfalls im Vorhinein bekanntzugeben. Die Entschädigung ist anteilig für jeden Monat, in dem der Pünktlichkeitsgrad nicht erreicht wurde, festzusetzen. Die Beträge haben mindestens 10% des rechnerisch auf diesen Monat entfallenden Fahrpreises des konkret auf diese Strecke entfallenden Bahnanteiles einer Jahreskarte zu betragen und sind jedenfalls auf 50 Cent Beträge auf- oder abzurunden, wobei Beträge von 1 bis 25 Cent sowie von 51 bis 75 Cent abgerundet und alle anderen Beträge aufgerundet werden.
+- 5. Die Höhe der bei Nichterreichen des Pünktlichkeitsgrades zu gewährenden Entschädigung ist vom Eisenbahnunternehmen ebenfalls im Vorhinein bekanntzugeben. Die Entschädigung ist anteilig für jeden Monat, in dem der Pünktlichkeitsgrad nicht erreicht wurde, festzusetzen. Die Beträge haben mindestens 10% des rechnerisch auf diesen Monat und auf das jeweilige Eisenbahnunternehmen entfallenden Fahrpreises des Bahnanteiles einer Jahreskarte oder bei streckenbezogenen Jahreskarten auf den konkret auf diese Strecke entfallenden Fahrpreises zu betragen und sind jedenfalls auf 50 Cent Beträge auf- oder abzurunden, wobei Beträge von 1 bis 25 Cent sowie von 51 bis 75 Cent abgerundet und alle anderen Beträge aufgerundet werden.
 (2) Die Jahreskarten verwaltenden Stellen, Verkehrsverbundorganisationsgesellschaften und Eisenbahnunternehmen haben dafür zu sorgen, dass die Fahrgäste mit Jahreskarten über ihre Rechte und Pflichten in geeigneter Art und Weise informiert werden. Die Jahreskarten verwaltenden Stellen und Verkehrsverbundorganisationsgesellschaften haben für die Ermittlung der Entschädigungsbeträge den Eisenbahnunternehmen unter Berücksichtigung der Bestimmungen der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/45/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, und des Datenschutzgesetzes – DSG, BGBl. I Nr. 165/1999, in der jeweils geltenden Fassung, die für den Entschädigungsanspruch notwendigen Personen- und Fahrausweisdaten unentgeltlich, in einer einvernehmlich festzulegenden Form und innerhalb einer einvernehmlich festgelegten Frist zur Verfügung zu stellen.
 (3) Die Eisenbahnunternehmen haben auch für die Anwendung der Regelung über die Fahrpreisentschädigungen für Fahrgäste mit Jahreskarten, unter Beteiligung der Vertretungsorganisationen von Personen mit Behinderung und Personen mit eingeschränkter Mobilität für deren Beförderung, Dienstqualitätsnormen festzulegen und jährlich zusammen mit ihrem Geschäftsbericht zu veröffentlichen.
-(4) Die Eisenbahnunternehmen haben auf ihrer Internetseite unentgeltlich die durchschnittliche monatliche Verspätung ihrer Züge im Personenverkehr auf Hauptbahnen und vernetzten Nebenbahnen in der Form auszuweisen, dass es allen am Verfahren für die Fahrpreisentschädigung teilnehmenden Fahrgästen mit Jahreskarten grundsätzlich möglich ist, festzustellen, ob ein Anspruch auf Fahrpreisentschädigung besteht.
+(4) Die Eisenbahnunternehmen haben auf ihrer Internetseite und, sofern vorhanden, im automatisierten Entschädigungssystem des Eisenbahnunternehmens, unentgeltlich die monatliche Verspätung ihrer Züge im Personenverkehr auf Hauptbahnen und vernetzten Nebenbahnen der zumindest letzten 18 Monate in der Form auszuweisen, dass es allen am Verfahren für die Fahrpreisentschädigung teilnehmenden Fahrgästen mit Jahreskarten grundsätzlich möglich ist, festzustellen, ob ein Anspruch auf Fahrpreisentschädigung besteht. Alle Ansprüche auf Entschädigung sind erloschen, wenn sie beim Eisenbahnunternehmen nicht innerhalb einer Frist von einem Jahr geltend gemacht worden sind. Die Frist beginnt mit dem auf den Ablauf der Geltungsdauer der Jahreskarte folgenden Tag.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40148435","since":"2013-07-01"} -->
@@ -60,14 +69,14 @@ Nachstehende Modalitäten sind dabei einzuhalten:
 § 5. Fahrgäste, die eine andere Zeitfahrkarte besitzen und denen während der Gültigkeitsdauer ihrer Fahrkarte wiederholt Verspätungen oder Zugausfälle widerfahren, ist in den Entschädigungsbedingungen der Eisenbahnunternehmen eine angemessene Entschädigung zu gewähren.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40148436","since":"2013-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR40263472","since":"2024-07-20","amended_by":"BGBl. I Nr. 114/2024"} -->
 
 **3. Hauptstück**
 **Weitere Fahrgastrechte und sonstige Bestimmungen**
 **1. Abschnitt**
 **Weitere Fahrgastrechte**
 **Anwendungsbereich**
-§ 6. Die Bestimmungen dieses Abschnittes sind auf Beförderungen von Fahrgästen auf Hauptbahnen und vernetzten Nebenbahnen anzuwenden, soweit nicht die Bestimmungen der Verordnung (EG) Nr. 1371/2007 anzuwenden sind. Beförderungen im Stadtverkehr fallen nicht unter den Anwendungsbereich dieses Abschnittes.
+§ 6. Die Bestimmungen dieses Abschnittes sind auf Beförderungen von Fahrgästen auf Hauptbahnen und vernetzten Nebenbahnen anzuwenden, soweit nicht die Bestimmungen der Verordnung (EU) 2021/782 anzuwenden sind. Beförderungen im Stadtverkehrs fallen, mit Ausnahme des § 9, nicht unter den Anwendungsbereich dieses Abschnittes.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40148437","since":"2013-07-01"} -->
@@ -76,57 +85,59 @@ Nachstehende Modalitäten sind dabei einzuhalten:
 § 7. Versäumt ein Fahrgast die Abfahrt des Zuges, so hat er keinen Anspruch auf Entschädigung. In den Beförderungsbedingungen ist jedoch festzulegen, unter welchen Bedingungen der Fahrpreis zu erstatten ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40148438","since":"2013-07-01"} -->
+<!-- {"label":"§ 8","id":"NOR40263473","since":"2024-07-20","amended_by":"BGBl. I Nr. 114/2024"} -->
 
-**Verspätung und Ausfall des Zuges**
-§ 8. (1) Wird aufgrund einer Zugverspätung der Anschluss an einen anderen Zug versäumt, fällt der Zug ganz oder auf einer Teilstrecke aus oder hat der Zug mehr als sechzig Minuten Verspätung, kann der Fahrgast
-- 1. auf die Weiterfahrt verzichten und eine gebührenfreie anteilsmäßige Erstattung des Fahrpreises nach den in den Beförderungsbedingungen festgesetzten Bedingungen beantragen und gegebenenfalls seine unentgeltliche Rückbeförderung samt Hand- bzw. Reisegepäck mit dem nächsten geeigneten Zug zum Fahrtantrittsbahnhof bzw. –haltestelle beanspruchen oder
-- 2. seine Fahrt fortsetzen, wobei die Weiterbeförderung ohne Erhebung eines zusätzlichen Fahrpreises zu erfolgen hat.
-(2) In den Fällen des Abs. 1 Z 1 zweiter Halbsatz und Z 2 hat das Eisenbahnunternehmen, soweit erforderlich, die Geltungsdauer des Fahrausweises zu verlängern und diesen für die erste Wagenklasse, für eine Zuggattung mit höherem Fahrpreis oder für den neuen Beförderungsweg gültig zu schreiben.
+**Verspätung, Ausfall und Überfüllung des Zuges**
+§ 8. (1) Bei einer Verspätung des Zuges gemäß Art. 18 Abs. 1 der Verordnung (EU) 2021/782, einem Ausfall des Zuges, eines versäumten Anschlusses aufgrund einer Zugverspätung oder bei einer Zugräumung aufgrund einer Überfüllung des Zuges hat das Eisenbahnunternehmen, soweit erforderlich, die Geltungsdauer des Fahrausweises zu verlängern und diesen für eine Zuggattung mit höherem Fahrpreis gültig zu schreiben, sofern der Fahrgast seine Fahrt fortsetzt oder die unentgeltliche Rückbeförderung samt Hand- bzw. Reisegepäck zum Fahrtantrittsbahnhof bzw. -haltestelle beansprucht.
+(2) Die Verpflichtungen aus Art. 18 Abs. 3 und Art. 20 Abs. 4 der Verordnung (EU) 2021/782 gelten auch im Fall einer Zugräumung aufgrund einer Überfüllung des Zuges.
 (3) Das Eisenbahnunternehmen hat dem Fahrgast auf Verlangen den versäumten Anschluss, den Ausfall oder die Verspätung des Zuges zu bescheinigen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40148439","since":"2013-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR40263474","since":"2024-07-20","amended_by":"BGBl. I Nr. 114/2024"} -->
 
 **Erstattung**
 § 9. (1) Das Eisenbahnunternehmen hat bei Fahrausweisen für Einzelfahrten bis vor dem ersten Geltungstag, bei Zeitfahrkarten und Gruppenfahrausweisen innerhalb deren Geltungsdauer den Fahrpreis ganz oder teilweise zu erstatten, wenn der Fahrausweis nicht oder nur teilweise oder bei Gruppenfahrausweisen von einer geringeren Teilnehmeranzahl ausgenützt worden ist.
-(2) In den Beförderungsbedingungen ist festzulegen, unter welchen Bedingungen der Fahrpreis zu erstatten ist. Erstattungsbeträge unter 4 Euro können von einer Auszahlung ausgeschlossen werden. Das Eisenbahnunternehmen kann die Erstattung von Fahrausweisen beim Kauf über einen bestimmten Vertriebsweg an die Einhaltung besonderer Bedingungen knüpfen.
-(3) Der Erstattungsbetrag gemäß Abs. 1 ist gebührenfrei auszuzahlen, wenn der Fahrausweis aus Gründen, die das Eisenbahnunternehmen zu vertreten hat, nicht oder nur teilweise ausgenutzt worden ist.
-(4) Die Zahlung bzw. die Zahlungsanweisung zur Erstattung hat außer in entsprechend begründeten Fällen innerhalb von zwei Monaten nach Einreichung des vollständigen Antrages auf Erstattung zu erfolgen.
-(5) Alle Ansprüche auf Erstattung sind erloschen, wenn sie beim Eisenbahnunternehmen nicht innerhalb einer Frist von sechs Monaten geltend gemacht worden sind. Die Frist beginnt mit dem auf den Ablauf der Geltungsdauer des Fahrausweises folgenden Tag.
-(6) Diese Bestimmungen zur Erstattung gelten auch für die Verkehrsverbundorganisationsgesellschaften bezüglich der Erbringung von Eisenbahnverkehrsleistungen.
+(Anm.: Abs. 2 tritt mit 1.1.2025 in Kraft)
+(3) In den Beförderungsbedingungen ist festzulegen, unter welchen Bedingungen der Fahrpreis zu erstatten ist. Erstattungsbeträge unter vier Euro pro Person können von einer Auszahlung ausgeschlossen werden. Das Eisenbahnunternehmen kann die Erstattung von Fahrausweisen beim Kauf über einen bestimmten Vertriebsweg an die Einhaltung besonderer Bedingungen knüpfen.
+(4) Der Erstattungsbetrag gemäß Abs. 1 und 2 ist auch nach dem ersten Geltungstag gebührenfrei auszuzahlen, wenn der Fahrausweis oder die Reservierung aus Gründen, die das Eisenbahnunternehmen zu vertreten hat, nicht oder nur teilweise ausgenutzt worden ist. Der Erstattungsbetrag ist dabei auch bei Beträgen die unter der in Abs. 3 festgelegten Betrag liegen, vollständig und ohne Erhebung von Gebühren auszubezahlen.
+(5) Die Zahlung bzw. die Zahlungsanweisung zur Erstattung hat außer in entsprechend begründeten Fällen innerhalb von 30 Tagen nach Einreichung des vollständigen Antrages auf Erstattung zu erfolgen.
+(6) Das Eisenbahnunternehmen hat Anträge der Fahrgäste auf Erstattung des Fahrpreises mindestens am Fahrkartenschalter, im Postweg und barrierefrei über die eigene Internetseite anzunehmen; dies gilt auch für Anträge der Fahrgäste auf Entschädigung.
+(7) Alle Ansprüche auf Erstattung sind erloschen, wenn sie beim Eisenbahnunternehmen nicht innerhalb einer Frist von einem Jahr geltend gemacht worden sind. Die Frist beginnt mit dem auf den Ablauf der Geltungsdauer des Fahrausweises folgenden Tag.
+(8) Diese Bestimmungen gelten auch für die Fahrkartenverkäufer und die Verkehrsverbundorganisationsgesellschaften bezüglich der Erbringung von Eisenbahnverkehrsdiensten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40148440","since":"2013-07-01"} -->
+<!-- {"label":"§ 10","id":"NOR40263507","since":"2024-07-20","amended_by":"BGBl. I Nr. 114/2024"} -->
 
 **2. Abschnitt**
 **Sonstige Bestimmungen über die Beförderung von Personen**
 **Anwendungsbereich**
-§ 10. Die Bestimmungen dieses Abschnittes sind auf Beförderungen von Fahrgästen auf Hauptbahnen und Nebenbahnen anzuwenden, soweit nicht die Bestimmungen der Verordnung (EG) Nr. 1371/2007 anzuwenden sind.
+§ 10. Die Bestimmungen dieses Abschnittes sind auf Beförderungen von Fahrgästen auf Hauptbahnen und Nebenbahnen anzuwenden, soweit nicht die Bestimmungen der Verordnung (EU) 2021/782 anzuwenden sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40148441","since":"2013-07-01"} -->
+<!-- {"label":"§ 11","id":"NOR40263508","since":"2024-07-20","amended_by":"BGBl. I Nr. 114/2024"} -->
 
 **Beförderungspflicht**
 § 11. (1) Das Eisenbahnunternehmen hat Personen zu befördern, sofern
 - 1. der Fahrgast die für die Beförderung maßgebenden Regelungen einhält,
 - 2. die Beförderung der Fahrgäste mit den normalen Beförderungsmitteln, die den regelmäßigen Bedürfnissen des Verkehrs genügen, möglich ist, und
 - 3. die Beförderung nicht durch Umstände verhindert wird, welche das Eisenbahnunternehmen nicht abwenden und denen es auch nicht abhelfen kann.
-(2) Die näheren Bestimmungen über die vorübergehende Aussetzung der Beförderungspflicht sind in den Beförderungsbedingungen festzulegen.
+(2) Die näheren Bestimmungen über die vorübergehende Aussetzung der Beförderungspflicht sind in den Beförderungsbedingungen festzulegen. Auf die Rechte und den Schutz von Kindern und Minderjährigen ist besonders zu achten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40148442","since":"2013-07-01"} -->
+<!-- {"label":"§ 12","id":"NOR40263509","since":"2024-07-20","amended_by":"BGBl. I Nr. 114/2024"} -->
 
 **Kundmachung von Tarifen und Fahrplänen**
-§ 12. (1) Das Eisenbahnunternehmen hat Fahrpläne und Tarife, welche die Beförderungsbedingungen sowie die Fahrpreise enthalten, zu erstellen und die Fahrpläne und die Tarife auf seine Kosten zu veröffentlichen. Die Fahrpläne und die Tarife sind zumindest auf der Internetseite des Eisenbahnunternehmens zu veröffentlichen und unentgeltlich auszuweisen. Auf der Internetseite des Eisenbahnunternehmens sind auch eine Zusammenfassung der jeweils wichtigsten Tarifänderungen und die bis zu einem Jahr alten Fassungen der Tarife zu veröffentlichen und unentgeltlich bereitzustellen. Die Tarife sind in den mit Personal besetzten Verkaufsstellen der Eisenbahnunternehmen auf Anfrage unentgeltlich zur Verfügung zu stellen. Eine Zusammenfassung der wichtigsten Tarifbestimmungen ist entsprechend den örtlichen Gegebenheiten in den Bahnhöfen bzw. beim Verkauf von Fahrausweisen in Zügen auch beim Fahrkartenautomaten oder in anderer geeigneter Weise auszuhängen.
-(2) Änderungen der Fahrpläne und der Tarife dürfen erst nach der Veröffentlichung angewendet werden.
-(3) Die Bahnhofsbetreiber haben den Eisenbahnunternehmen die Erfüllung der ihnen auferlegten Kundmachungs- und sonstigen Informationspflichten zu ermöglichen. Die Bahnhofsbetreiber haben überdies für die Kundmachung der in den Bahnhöfen und Haltestellen jeweils relevanten Fahrpläne in geeigneter Form zu sorgen. Zusätzlich ist über die Fahrpreise in geeigneter Form zu informieren.
-(4) Die Tarife sind allen Personen gegenüber in gleicher Weise anzuwenden. Das Eisenbahnunternehmen kann jedoch Ermäßigungen der Fahrpreise oder der Nebengebühren sowie sonstige Begünstigungen für bestimmte Personengruppen gewähren.
-(5) Die Tarife sind klar, verständlich und transparent zu fassen.
-(6) Die Pflichten gemäß Abs. 1, 2, 4 und 5 treffen auch die Verkehrsverbundorganisationsgesellschaften bezüglich der im jeweiligen Verkehrsverbund geltenden Tarife.
+§ 12. (1) Das Eisenbahnunternehmen hat Fahrpläne und Tarife, welche die Beförderungsbedingungen sowie die Fahrpreise enthalten, zu erstellen und die Fahrpläne und die Tarife auf seine Kosten zu veröffentlichen. Die Fahrpläne und die Tarife sind zumindest auf der Internetseite des Eisenbahnunternehmens zu veröffentlichen und unentgeltlich auszuweisen. Die Veröffentlichung der Fahrpreise kann auch auf der Internetseite des Eisenbahnunternehmens mittels Preisabfrage erfolgen.
+(2) Eisenbahnunternehmen haben den Gesamtpreis und die Zusammensetzung der Preise inklusive der vom Eisenbahnunternehmen abzuführenden Steuern und Gebühren bei den Preisabfragen, im Warenkorb vor Abschluss der Buchung und in den Buchungsbestätigungen oder auf den Fahrausweisen anzugeben. Auf der Internetseite des Eisenbahnunternehmens sind auch eine Zusammenfassung der jeweils wichtigsten Änderungen der Beförderungsbedingungen und die bis zu einem Jahr alten Fassungen zu veröffentlichen und unentgeltlich bereitzustellen.
+(3) Die Beförderungsbedingungen sind in den mit Personal besetzten Verkaufsstellen der Eisenbahnunternehmen auf Anfrage unentgeltlich zur Verfügung zu stellen. Über die wichtigste Beförderungsbedingungen ist entsprechend den örtlichen Gegebenheiten in den Bahnhöfen, am Fahrkartenautomaten oder in den Zügen, sofern Fahrausweise in diesen verkauft werden, in geeigneter Weise zu informieren.
+(4) Änderungen der Fahrpläne und der Tarife dürfen erst nach der Veröffentlichung angewendet werden.
+(5) Die Bahnhofsbetreiber haben den Eisenbahnunternehmen und den Verkehrsverbundorganisationsgesellschaften die Erfüllung der ihnen auferlegten Kundmachungs- und sonstigen Informationspflichten zu ermöglichen. Die Bahnhofsbetreiber haben überdies für die Kundmachung der in den Bahnhöfen und Haltestellen jeweils relevanten Fahrpläne in geeigneter und barrierefreier Form zu sorgen.
+(6) Die Tarife sind allen Personen gegenüber in gleicher Weise anzuwenden. Das Eisenbahnunternehmen kann jedoch Ermäßigungen der Fahrpreise oder der Nebengebühren sowie sonstige Begünstigungen für bestimmte Personengruppen gewähren. Bei Preisabfragen über die Internetseite des Eisenbahnunternehmens oder über eine im weiten Umfang verfügbare Informationstechnik ist der jeweils günstigste Preis klar ersichtlich auszuweisen.
+(7) Die Tarife sind klar, verständlich und transparent zu fassen. Spätestens vor Abschluss der Buchung ist auf die konkreten Stornierungs- und Erstattungsbestimmungen hinzuweisen.
+(8) Die Pflichten gemäß den Abs. 1, 2, 3, 4, 6 und 7 treffen auch die Fahrkartenverkäufer und die Verkehrsverbundorganisationsgesellschaften bezüglich der im jeweiligen Verkehrsverbund geltenden Tarife.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40148443","since":"2013-07-01"} -->
+<!-- {"label":"§ 13","id":"NOR40263510","since":"2024-07-20","amended_by":"BGBl. I Nr. 114/2024"} -->
 
 **Fahrausweise**
 § 13. (1) Den Fahrgästen sind Fahrausweise zur Verfügung zu stellen.
@@ -137,23 +148,26 @@ Nachstehende Modalitäten sind dabei einzuhalten:
 - 3. erforderlichenfalls bei der Identitätsfeststellung mitwirken.
 (4) Die Bediensteten der Eisenbahnunternehmen haben sich gegenüber den Fahrgästen auf Verlangen auszuweisen.
 (5) Das Einbehalten von Fahrausweisen oder sonstigen mit der Beförderung im Zusammenhang stehenden Ausweisen ist zu bestätigen.
-(6) Unbeschadet des Art. 9 der Verordnung (EG) Nr. 1371/2007 haben die Eisenbahnunternehmen Fahrausweise mindestens am Fahrkartenschalter, am Fahrkartenautomaten oder in den Zügen anzubieten.
-(7) Die Pflichten gemäß Abs. 1 bis 6 treffen auch die Verkehrsverbundorganisationsgesellschaften und ihre Bediensteten bezüglich der Erbringung von Eisenbahnverkehrsleistungen.
+(6) Art. 11 Abs. 2, Abs. 3 und Abs. 4 Unterabs. 1 und 2 der Verordnung (EU) 2021/782 gilt auch für Beförderungen auf Nebenbahnen durch Eisenbahnunternehmen, die über keine Verkehrsgenehmigung gemäß § 15 EisbG verfügen.
+(7) Eisenbahnunternehmen können vorschreiben, dass Personen mit Behinderungen als solche entsprechend den Rechtsvorschriften und Gepflogenheiten ihres Wohnsitzlandes anerkannt sein müssen, um in den Fällen des Art. 11 Abs. 4 Unterabs. 1 der Verordnung (EU) 2021/782 Fahrausweise im Zug ohne Nebengebühren erwerben zu können.
+(8) Gibt es am Fahrtantrittsbahnhof bzw. an der Fahrtantrittshaltestelle keinen Fahrkartenschalter oder keinen Fahrkartenautomaten und auch keine andere Möglichkeit Fahrausweise im Voraus zu erwerben, so ist den Fahrgästen zu gestatten, Fahrausweise im Zug ohne Nebengebühren zu kaufen. Eisenbahnunternehmen können dieses Recht aus vernünftigen Gründen der Sicherheit oder der Reservierungspflicht einschränken oder verweigern.
+(9) Die Pflichten gemäß Abs. 1 bis 8 treffen auch die Verkehrsverbundorganisationsgesellschaften und ihre Bediensteten bezüglich der Erbringung von Eisenbahnverkehrsdiensten.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40148444","since":"2013-07-01"} -->
+<!-- {"label":"§ 14","id":"NOR40263511","since":"2024-07-20","amended_by":"BGBl. I Nr. 114/2024"} -->
 
 **Betreten der Bahnsteige**
-§ 14. Bahnsteige können grundsätzlich ohne Fahrausweis betreten werden, ausgenommen es sind klar erkennbare Bahnsteigsperren eingerichtet.
+§ 14. (1) Bahnsteige können grundsätzlich ohne Fahrausweise betreten werden, ausgenommen es sind klar erkennbare Bahnsteigsperren eingerichtet.
+(2) Bahnsteigsperren können dauerhaft oder auch anlassbezogen mobil eingerichtet werden. Eisenbahnunternehmen oder Bahnhofsbetreiber haben dafür zu sorgen, dass die Bahnsteigsperren für den Fahrgast klar erkennbar sind.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40148445","since":"2013-07-01"} -->
+<!-- {"label":"§ 15","id":"NOR40263512","since":"2024-07-20","amended_by":"BGBl. I Nr. 114/2024"} -->
 
 **Erhöhter Fahrpreis und sonstige Nebengebühren**
-§ 15. (1) Die Eisenbahnunternehmen, Bahnhofsbetreiber und Verkehrsverbundorganisationsgesellschaften können neben dem Fahrpreis Nebengebühren, etwa wenn der Fahrgast über keinen gültigen Fahrausweis verfügt, verlangen und eine außergerichtliche Einbringung von ausständigen Forderungen betreiben oder betreiben lassen. Die gerichtliche Geltendmachung der Forderungen wird dadurch nicht berührt.
-(2) Die Eisenbahnunternehmen, Bahnhofsbetreiber und Verkehrsverbundorganisationsgesellschaften haben zuerst zu versuchen, offene Forderungen mittels einer schriftlichen Mahnung einzufordern. Begründete und binnen einem Monat erhobene Einsprüche sind inhaltlich zu beantworten, bevor weitere außergerichtliche Betreibungs- oder Einbringungsmaßnahmen durchgeführt werden. Die Einspruchsfrist beginnt an dem der Überreichung oder der Zustellung der Forderung folgenden Tag.
-(3) Wenn ein Fahrgast nachweist, im Zeitpunkt der Feststellung Inhaber eines gültigen Fahrausweises gewesen zu sein, etwa durch Nachbringen eines namentlich auf seine Person ausgestellten Fahr-, Ermäßigungs-, Freifahrt- oder sonstigen Ausweises, ist der erhöhte Fahrpreis auf maximal 10% zu reduzieren.
-(4) Auf die Rechte und den Schutz von Kindern und Minderjährigen ist besonders zu achten.
+§ 15. (1) Die Eisenbahnunternehmen, Bahnhofsbetreiber und Verkehrsverbundorganisationsgesellschaften können neben dem Fahrpreis Nebengebühren, etwa wenn der Fahrgast über keinen gültigen Fahrausweis verfügt, verlangen und eine außergerichtliche Einbringung von ausständigen Forderungen betreiben oder betreiben lassen. Auf Einspruchsmöglichkeiten und -fristen ist durch das Unternehmen angemessen hinzuweisen. Die gerichtliche Geltendmachung der Forderungen wird dadurch nicht berührt.
+(2) Die Eisenbahnunternehmen, Bahnhofsbetreiber und Verkehrsverbundorganisationsgesellschaften haben zuerst zu versuchen, offene Forderungen schriftlich einzufordern. Begründete und binnen einem Monat erhobene Einsprüche sind inhaltlich zu beantworten, bevor eine Mahnung ergeht und weitere außergerichtliche Betreibungs- oder Einbringungsmaßnahmen durchgeführt werden. Die Einspruchsfrist beginnt an dem der Überreichung oder der Zustellung der Forderung folgenden Tag.
+(3) Wenn ein Fahrgast nachweist, im Zeitpunkt der Feststellung Inhaber eines gültigen Fahrausweises gewesen zu sein, etwa durch Nachbringen eines namentlich auf seine Person ausgestellten Fahr-, Ermäßigungs-, Freifahrt- oder sonstigen Ausweises, ist der erhöhte Fahrpreis um mindestens 90% zu reduzieren. Dies gilt sinngemäß auch für die Reduktion von sonstigen Nebengebühren sowie beim Erwerb eines neuen Fahrausweises ohne erhöhten Fahrpreis.
+(4) Auf die Rechte und den Schutz von Kindern und Minderjährigen ist besonders zu achten. Dies gilt insbesondere bei der Strafhöhe und der Handhabung des Mahn- und Inkassowesens.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40148446","since":"2013-07-01"} -->
@@ -175,23 +189,31 @@ Nachstehende Modalitäten sind dabei einzuhalten:
 (2) In den Fahrplänen ist ersichtlich zu machen, in welchen Zügen Plätze reserviert werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40148449","since":"2013-07-01"} -->
+<!-- {"label":"§ 19","id":"NOR40263513","since":"2024-07-20","amended_by":"BGBl. I Nr. 114/2024"} -->
 
 **Verhalten der Fahrgäste**
-§ 19. (1) Das Eisenbahnunternehmen kann Fahrgäste, welche die vorgeschriebene Ordnung oder Sicherheit im Betrieb von Schienenfahrzeugen auf einer Eisenbahn oder den Verkehr auf einer Eisenbahn oder die zu ihrer Aufrechterhaltung getroffenen Anordnungen der vom Eisenbahnunternehmen beschäftigten oder beauftragten Personen nicht beachten oder sonst auf Grund ihres Zustandes oder ihres Verhaltens stören, von der Beförderung ausschließen; Fahrgäste mit Behinderung dürfen jedoch nicht aufgrund ihres auf die Behinderung zurückzuführenden Verhaltens ausgeschlossen werden. Die Fahrgäste haben diesfalls keinen Anspruch auf Erstattung des Fahrpreises und der sonstigen Kosten oder auf Entschädigung.
-(2) Fahrgäste, gegen die ein rechtskräftiges Straferkenntnis wegen schwerwiegender bzw. wiederholter Verstöße gegen die vorgeschriebene Ordnung oder Sicherheit im Betrieb von Schienenfahrzeugen auf einer Eisenbahn oder den Verkehr auf einer Eisenbahn oder die zu ihrer Aufrechterhaltung getroffenen Anordnungen der Bediensteten der Eisenbahnunternehmen vorliegt, können vom Eisenbahnunternehmen befristet oder gegebenenfalls auch dauerhaft von der Beförderung ausgeschlossen werden.
+§ 19. (1) Das Eisenbahnunternehmen kann Fahrgäste, welche
+- 1. die vorgeschriebene Ordnung oder Sicherheit im Betrieb von Schienenfahrzeugen auf einer Eisenbahn oder den Verkehr auf einer Eisenbahn oder die zu ihrer Aufrechterhaltung getroffenen Anordnungen der vom Eisenbahnunternehmen beschäftigten oder beauftragten Personen nicht beachten,
+- 2. eine Gefahr für die Sicherheit der Mitreisenden sowie vom Eisenbahnunternehmen beschäftigte oder beauftragte Personen darstellen,
+- 3. bei tätlichen Angriffen gegenüber Mitreisenden sowie vom Eisenbahnunternehmen beschäftigte oder beauftragte Personen oder
+- 4. sonst auf Grund ihres Zustandes oder ihres Verhaltens die Mitreisenden in unzumutbarer Weise belästigen,
+von der Beförderung ohne Vorliegen eines rechtskräftigen Straferkenntnisses für maximal sechs Monate ausschließen; Fahrgäste mit Behinderung dürfen jedoch nicht aufgrund ihres auf die Behinderung zurückzuführenden Verhaltens ausgeschlossen werden. Soweit der Ausschluss rechtmäßig erfolgt ist, haben die Fahrgäste diesfalls keinen Anspruch auf Erstattung des Fahrpreises und der sonstigen Kosten oder auf Entschädigung.
+(2) Fahrgäste, gegen die ein rechtskräftiges Straferkenntnis wegen schwerwiegender bzw. wiederholter Verstöße gegen die vorgeschriebene Ordnung oder Sicherheit im Betrieb von Schienenfahrzeugen auf einer Eisenbahn oder den Verkehr auf einer Eisenbahn oder die zu ihrer Aufrechterhaltung getroffenen Anordnungen der vom Eisenbahnunternehmen beschäftigten oder beauftragten Personen vorliegt, können vom Eisenbahnunternehmen befristet oder gegebenenfalls auch dauerhaft von der Beförderung ausgeschlossen werden.
+(3) Das Eisenbahnunternehmen hat dem Fahrgast schriftlich über einen Beförderungsausschluss nach den Abs. 1 und 2 zu unterrichten. Unbeschadet der Zuständigkeit der ordentlichen Gerichte können betroffene Fahrgäste sich zur Überprüfung der Recht- und Verhältnismäßigkeit eines ausgesprochenen befristeten oder dauerhaften Beförderungsausschlusses an die Agentur für Passagier- und Fahrgastrechte wenden. Eisenbahnunternehmen haben, die Fahrgäste im Zuge des schriftlich ausgesprochenen Beförderungsausschlusses über diese Überprüfungsmöglichkeit zu informieren.
+(4) Diese Bestimmungen gelten sinngemäß auch für Bahnhofsbetreiber und Verkehrsverbundorganisationsgesellschaften.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40148466","since":"2015-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40263514","since":"2024-07-20","amended_by":"BGBl. I Nr. 114/2024"} -->
 
 **Informationspflichten**
-§ 20. (1) Die Eisenbahnunternehmen, Bahnhofsbetreiber, Fahrkartenverkäufer und Verkehrsverbundorganisationsgesellschaften haben sofern möglich Informationen im Voraus, aktuell und in der am besten geeigneten Form bereitzustellen.
-(2) Die Eisenbahnunternehmen haben den Fahrgästen die Informationen gemäß Art. 8 Abs. 1 und 2 der Verordnung (EG) Nr. 1371/2007 bei Beförderungen im Vorort- und Regionalverkehr insoweit zu erteilen, als sie zumutbarerweise zur Verfügung gestellt werden können.
-(3) Die Fahrgäste sind über allfällige Störungen, über Aktivitäten, die voraussichtlich zu Störungen wie Verspätungen oder Zugausfällen von Verkehrsdiensten führen und die voraussichtlichen Auswirkungen, zu informieren. Dies hat angemessen, nach Verfügbarkeit und je nach Umfang und Zeitpunkt des Bekanntwerdens der Störung zu geschehen. Die Informationen sind über die verfügbaren Informationskanäle wie über die jeweilige Internetseite des Eisenbahnunternehmens, am Bahnhof oder im Zug bereitzustellen, beispielsweise am Fahrkartenschalter, vom Zugbegleiter, über Monitore oder Aushänge oder auf sonstige geeignete Weise. Bei personenbezogenen Buchungen wie Reservierungen besteht eine erhöhte Informationsverpflichtung über sonstige Informationstechniken, sofern die Kontaktdaten dem Eisenbahnunternehmen bekannt sind.
+§ 20. (1) Die Eisenbahnunternehmen, Bahnhofsbetreiber, Fahrkartenverkäufer, Reiseveranstalter und Verkehrsverbundorganisationsgesellschaften haben, sofern möglich, Informationen im Voraus, aktuell und in der am besten geeigneten Form bereitzustellen.
+(2) Art. 9 der Verordnung (EU) 2021/782 gilt auch für Beförderungen auf Nebenbahnen durch Eisenbahnunternehmen, die über keine Verkehrsgenehmigung gemäß § 15 EisbG verfügen und für Verkehrsverbundorganisationsgesellschaften.
+(3) Die Fahrgäste sind über allfällige Störungen, über Aktivitäten, die voraussichtlich zu Störungen wie Verspätungen oder Zugausfällen von Verkehrsdiensten führen, und die voraussichtlichen Auswirkungen, zu informieren. Dies hat angemessen, nach Verfügbarkeit und je nach Umfang und Zeitpunkt des Bekanntwerdens der Störung zu geschehen. Die Informationen sind über die verfügbaren Informationskanäle wie über die jeweilige Internetseite des Eisenbahnunternehmens, am Bahnhof oder im Zug bereitzustellen, beispielsweise am Fahrkartenschalter, vom Zugbegleiter, über Monitore oder Aushänge oder auf sonstige geeignete Weise. Bei personenbezogenen Buchungen wie Reservierungen besteht eine erhöhte Informationsverpflichtung über sonstige Informationstechniken, sofern die Kontaktdaten dem Eisenbahnunternehmen, Fahrkartenverkäufer oder der Verkehrsverbundorganisationsgesellschaft bekannt sind.
 (4) Der Fahrgast hat sich angemessen und rechtzeitig über allfällige Störungen wie Verspätungen oder Zugausfälle zu informieren.
-(5) Die Eisenbahnunternehmen, Bahnhofsbetreiber und Verkehrsverbundorganisationsgesellschaften haben die Fahrgäste im Bahnhof und auf ihren Internetseiten angemessen über ihre Kontaktdaten, die der eigenen Beschwerdestelle sowie die der Schienen-Control GmbH als Schlichtungsstelle zu informieren. Diese Information erstreckt sich insbesondere auch auf Personen mit Behinderungen und eingeschränkter Mobilität und auf Fragen der Sicherheit, bei Betriebsstörungen, bei Unfällen und des Gepäckverlustes.
-(6) Die Eisenbahnunternehmen und die Verkehrsverbundorganisationsgesellschaften haben die Fahrgäste angemessen über die ihnen zustehenden Rechte und Pflichten zu informieren.
-(7) Ist die Vorlage einer Beschwerde an die Schienen-Control GmbH gemäß § 78a Eisenbahngesetz 1957 (EisbG), BGBl. Nr. 60 in der jeweils geltenden Fassung, zulässig, haben Eisenbahnunternehmen, Bahnhofsbetreiber und Verkehrsverbundorganisationsgesellschaften bei der Beantwortung einer Beschwerde von Fahrgästen auf diese Möglichkeit hinzuweisen
+(5) Die Eisenbahnunternehmen, Fahrkartenverkäufer und Verkehrsverbundorganisationsgesellschaften haben die Fahrgäste angemessen über die ihnen zustehenden Rechte und Pflichten zu informieren.
+(6) Eisenbahnunternehmen und Bahnhofsbetreiber haben für Personen mit Behinderungen und Personen mit eingeschränkter Mobilität zentrale Anlaufstellen gemäß Art. 24 lit. f der Verordnung (EU) 2021/782 zu errichten und zu betreiben.
+(7) Unbeschadet Art. 28 der Verordnung (EU) 2021/782 haben Eisenbahnunternehmen, Bahnhofsbetreiber, Fahrkartenverkäufer und Verkehrsverbundorganisationsgesellschaften die Fahrgäste darüber zu informieren, wie diese Beschwerden wegen behaupteter Verstöße gegen anzuwendende Bestimmungen der Verordnung (EU) 2021/782, dieses Bundesgesetzes oder der Beilage 1 der Verordnung über die Einführung des Klimatickets, BGBl. II Nr. 363/2021 in der Fassung der Verordnung BGBl. II Nr. 136/2024, sowie wegen behaupteter rechtswidriger Regelungen in den Beförderungsbedingungenen, einschließlich der Entschädigungsbedingungen gemäß § 22a EisbG, einbringen können.
+(8) Der Fahrgast hat die Beschwerde innerhalb von drei Monaten nach dem Vorfall einzubringen. Die Beantwortung der Beschwerde hat innerhalb von einem Monat, in entsprechend begründeten Fällen innerhalb höchstens drei Monate nach Einreichung der Beschwerde zu erfolgen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40148451","since":"2013-07-01"} -->
@@ -200,27 +222,27 @@ Nachstehende Modalitäten sind dabei einzuhalten:
 § 21. Das Eisenbahnunternehmen ist beim Betrieb von Schienenfahrzeugen auf einer Eisenbahn oder beim Verkehr auf einer Eisenbahn berechtigt, die im Zusammenhang mit der Beförderung erforderlichen Nebenleistungen selbst zu erbringen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40148452","since":"2013-07-01"} -->
+<!-- {"label":"§ 22","id":"NOR40263515","since":"2024-07-20","amended_by":"BGBl. I Nr. 114/2024"} -->
 
 **4. Hauptstück**
 **Fahrgastbeirat**
 **Einrichtung eines Fahrgastbeirates**
-§ 22. (1) Der Bundesminister/die Bundesministerin für Verkehr, Innovation und Technologie errichtet einen Fahrgastbeirat und ernennt dessen Mitglieder.
-(2) Die Aufgabe des Fahrgastbeirates ist insbesondere die Beratung des Bundesministers/der Bundesministerin in Angelegenheiten der Fahrgastrechte sowie der Qualitätskriterien für die vom Bund bestellten gemeinwirtschaftlichen Leistungen.
+§ 22. (1) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie errichtet einen Fahrgastbeirat und ernennt dessen Mitglieder.
+(2) Die Aufgabe des Fahrgastbeirates ist insbesondere die Beratung der Bundesministerin bzw. des Bundesministers für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie in Angelegenheiten der Fahrgastrechte sowie der Qualitätskriterien für die vom Bund bestellten gemeinwirtschaftlichen Leistungen.
 (3) Der Fahrgastbeirat setzt sich aus seinen Mitgliedern zusammen; es sind dies
-- 1. ein Vertreter/eine Vertreterin des Bundesministeriums für Verkehr, Innovation und Technologie,
-- 2. ein Vertreter/eine Vertreterin des Bundesministeriums für Wirtschaft, Familie und Jugend,
-- 3. ein Vertreter/eine Vertreterin des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz,
-- 4. ein Vertreter/eine Vertreterin der Schienen-Control GmbH,
-- 5. ein Vertreter/eine Vertreterin der Bundesarbeitskammer,
-- 6. ein Vertreter/eine Vertreterin der Wirtschaftskammer Österreich.
-(4) Der Bundesminister/die Bundesministerin für Verkehr, Innovation und Technologie führt den Vorsitz des Fahrgastbeirates. Dieser/diese kann einen dauernden Stellvertreter/eine dauernde Stellvertreterin bestimmen.
+- 1. ein Mitglied des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie,
+- 2. ein Mitglied des Bundeskanzleramts,
+- 3. ein Mitglied des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz,
+- 4. ein Mitglied der SchienenControl GmbH,
+- 5. ein Mitglied der Bundesarbeitskammer,
+- 6. ein Mitglied der Wirtschaftskammer Österreich.
+(4) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie führt den Vorsitz des Fahrgastbeirates. Sie bzw. er kann eine dauernde Stellvertretung bestimmen.
 (5) Die Bestellung der Mitglieder des Fahrgastbeirates ist auf die Dauer von vier Jahren zu beschränken und kann jederzeit ohne Angabe von Gründen widerrufen werden. Für jedes Mitglied ist ein Ersatzmitglied zu bestellen. Dieses ist berechtigt an den Sitzungen des Fahrgastbeirates teilzunehmen.
 (6) Die Mitgliedschaft im Fahrgastbeirat ist ehrenamtlich und begründet keinen Anspruch auf Entschädigung oder auf einen Ersatz von Reisekosten.
-(7) Der Vorsitzende/die Vorsitzende des Fahrgastbeirates bzw. deren dauernder Stellvertreter/dauernde Stellvertreterin können im Einzelfall Nichtmitglieder (Auskunftspersonen, Sachverständige) zur Mitarbeit im Fahrgastbeirat heranziehen.
-(8) Die Sitzungen des Fahrgastbeirates sind von dem Vorsitzenden/der Vorsitzenden mindestens jährlich sowie dann einzuberufen, wenn dies die Hälfte der Beiratsmitglieder schriftlich verlangt. Zu den Sitzungen des Fahrgastbeirates ist stets unter Bekanntgabe der Tagesordnung und mit angemessener Vorlaufzeit einzuberufen.
-(9) Die Sitzungen des Fahrgastbeirates sind nicht öffentlich. Über die den Mitgliedern im Zusammenhang mit ihrer Tätigkeit im Fahrgastbeirat zu ihrer Kenntnis gelangenden Informationen, Daten und Angelegenheiten ist Stillschweigen zu bewahren. Dies gilt nicht für die Berichterstattung eines Mitgliedes an die jeweils entsendende Organisation.
-(10) Der Fahrgastbeirat hat sich mit Zweidrittelmehrheit eine Geschäftsordnung zu geben, die der Genehmigung des Bundesministers/der Bundesministerin für Verkehr, Innovation und Technologie bedarf.
+(7) Die Vorsitzende bzw. der Vorsitzende des Fahrgastbeirates bzw. die dauernde Stellvertretung können im Einzelfall Nichtmitglieder (Auskunftspersonen, Sachverständige) zur Mitarbeit im Fahrgastbeirat heranziehen.
+(8) Die Sitzungen des Fahrgastbeirates sind von der Vorsitzenden bzw. dem Vorsitzenden mindestens jährlich sowie dann einzuberufen, wenn dies die Hälfte der Beiratsmitglieder schriftlich verlangt. Die Sitzungen des Fahrgastbeirates sind stets unter Bekanntgabe der Tagesordnung und mit angemessener Vorlaufzeit einzuberufen.
+(9) Die Sitzungen des Fahrgastbeirates sind nicht öffentlich. Die Mitglieder haben über im Zusammenhang mit ihrer Tätigkeit im Fahrgastbeirat zu ihrer Kenntnis gelangenden Informationen, Daten und Angelegenheiten Stillschweigen zu bewahren. Dies gilt nicht für die Berichterstattung eines Mitgliedes an die jeweils entsendende Organisation.
+(10) Der Fahrgastbeirat hat sich mit Zweidrittelmehrheit eine Geschäftsordnung zu geben, die der Genehmigung der Bundesministerin bzw. des Bundesministers für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie bedarf.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40148453","since":"2013-07-01"} -->
@@ -292,6 +314,12 @@ Nachstehende Modalitäten sind dabei einzuhalten:
 **Anwendungsbereich**
 § 31. Auf die Nutzung der Eisenbahninfrastruktur für Beförderungen auf Hauptbahnen und Nebenbahnen sind der Art. 1 § 2, die Art. 3 bis 23 und der Art. 25 des Anhangs E (CUI) des Übereinkommens vom 9. Mai 1980, BGBl. Nr. 225/1985, über den internationalen Eisenbahnverkehr (COTIF) in der Fassung des Protokolls vom 3. Juni 1999, BGBl. III Nr. 122/2006, in der für Österreich geltenden Fassung auch dann anzuwenden, wenn diese Beförderung nicht unter den Anwendungsbereich des Anhangs E (CUI) zum Übereinkommen vom 9. Mai 1980 über den internationalen Eisenbahnverkehr (COTIF) in der Fassung des Protokolls vom 3. Juni 1999 fällt.
 
+## § 31a
+<!-- {"label":"§ 31a","id":"NOR40263517","since":"2024-07-20","amended_by":"BGBl. I Nr. 114/2024"} -->
+
+**Geschlechtsneutrale Bezeichnung**
+§ 31a. Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen sind geschlechtsneutral zu verstehen.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40148462","since":"2013-07-01"} -->
 
@@ -301,9 +329,12 @@ Nachstehende Modalitäten sind dabei einzuhalten:
 § 32. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister/die Bundesministerin für Verkehr, Innovation und Technologie, in zivilrechtlichen Belangen im Einvernehmen mit dem Bundesminister/der Bundesministerin für Justiz, betraut.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40203982","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 33","id":"NOR40263516","since":"2024-07-20","amended_by":"BGBl. I Nr. 114/2024"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 33. (1) Dieses Bundesgesetz tritt mit 1. Juli 2013 in Kraft. § 4 Abs. 4 tritt mit 1. Jänner 2014 in Kraft. § 20 Abs. 3 letzter Satz tritt mit 1. Jänner 2015 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes am 1. Juli 2013 treten das Bundesgesetz vom 10. März 1988 über die Beförderung von Personen, Reisegepäck und Gütern mit der Eisenbahn (Eisenbahnbeförderungsgesetz — EBG), BGBl. Nr. 180/1988, und das Bundesgesetz zur Verordnung (EG) Nr. 1371/2007 über die Rechte und Pflichten der Fahrgäste im Eisenbahnverkehr, BGBl. I Nr. 25/2010, außer Kraft.
 (3) § 4 Abs. 2 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
+(4) Das Inhaltsverzeichnis, die Überschrift 1. Hauptstücks des 1. Teils, § 1, § 2 samt Überschrift, § 4 Abs. 1 und 4, die §§ 6 sowie 8 samt Überschriften, die Paragraphenüberschrift zu § 9, 9 Abs. 1 und 3 bis 8, § 10, § 11 Abs. 2, die §§ 12, 13, 14, 15, 19, 20, 22 sowie 31a jeweils samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2024 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(5) § 4 Abs. 5, § 5 und § 9 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2024 treten mit 1. Jänner 2025 in Kraft.
+(6) § 2 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2024 tritt mit Ablauf des 7. Juni 2030 außer Kraft.
