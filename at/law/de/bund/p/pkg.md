@@ -1544,7 +1544,7 @@ Die Frist für die Übermittlung der Daten betreffend das Geschäftsjahr 2019 be
 - 4. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40243415","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
+<!-- {"label":"§ 51","id":"NOR40263605","since":"2024-07-20","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Inkrafttreten; Außerkrafttreten**
 § 51. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft, die §§ 2 Abs. 2, 24 Abs. 1, 3, 4, 6 und 7 sowie 48 in der Fassung des Bundesgesetzes BGBl. Nr. 20/1992 treten mit 1. Jänner 1991 in Kraft.
@@ -1591,6 +1591,7 @@ Die Frist für die Übermittlung der Daten betreffend das Geschäftsjahr 2019 be
 (42) § 6a Abs. 8, § 19 Abs. 7, § 19b Abs. 1 und § 46 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft. § 45 und § 47a treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 (43) § 5 Z 2a und 4 bis 8, § 6 Abs. 1, § 7 Abs. 1, 2a, 6 und 7, § 8 Abs. 2 Z 1 und Abs. 4, § 9 Z 6 und 9, § 11a Abs. 2 Z 2, Abs. 6 und 7, § 11b Abs. 1, 4, 5 und 9, §§ 11c bis 11h samt Überschriften, § 12 Abs. 1, § 12a Abs. 1 Z 5, § 14 Abs. 1 und 2, § 16a Abs. 4b, § 17, Abs. 1a bis 1c, § 19 Abs. 1a, 2, 2a, 3 bis 5b und 6, § 20 Abs. 1, 2a Z 2 und Abs. 3, § 21 samt Überschrift, §§ 21a bis 21e samt Überschriften, § 22a samt Überschrift, § 23 Abs. 1 Z 3, § 24a Abs. 8, § 25, § 25a Abs. 3, § 26 Abs. 1, 1a bis 1c und 4 bis 6, § 30 Abs. 4 und 5, § 30a Abs. 1, 1a und 2, § 33 Abs. 2 bis 2b, 3 und 8, § 33a Abs. 1, 3 Z 1 und 1a und Abs. 5, § 33c Abs. 5, § 33f Abs. 5, § 33g Abs. 1, 2 Z 1 und Abs. 4, §§ 33h und 33i samt Überschriften, § 34, § 35 Abs. 1, § 36, § 36a, § 46a Abs. 1 und 2, § 47, §§ 47a und 47b samt Überschriften, § 49 Abs. 3 und § 49b Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2018 treten mit 1. Jänner 2019 in Kraft. § 9 Z 10, § 11a Abs. 8, § 19 Abs. 7, § 20a samt Überschrift, § 25a Abs. 4, § 30a Abs. 4, § 32 samt Überschrift, § 33 Abs. 8a und 8b, die Anlage 1 und 2 zu Artikel I, § 30, sowie die Verordnung der Finanzmarktaufsichtsbehörde (FMA) über Mindeststandards für das Risikomanagement bei Pensionskassen, BGBl. II Nr. 360/2006, zuletzt geändert durch BGBl. II Nr. 145/2015, treten mit Ablauf des 31. Dezember 2018 außer Kraft.
 (44) § 7 Abs. 2, Z 9 Z 10, § 19 Abs. 2 Z 2 und 2a, § 30 Abs. 3, § 33 Abs. 2c und 2d, § 46a Abs. 1, § 49b Abs. 1 Z 9 bis 11 und § 49c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 12a Abs. 1 Z 8 tritt mit Ablauf des Tages der Kundmachung außer Kraft.
+(45) § 11e Abs. 5, § 49b Abs. 1a Z 11 und 12 und § 49c Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 treten mit 17. Jänner 2025 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40209190","since":"2018-12-01"} -->
