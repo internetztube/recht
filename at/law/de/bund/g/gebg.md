@@ -413,7 +413,7 @@ Tarifpost
 (3) Von den Verwaltungsabgaben des Bundes befreit sind
 - 1. Bestätigungen über die Antragstellung gemäß Artikel 18 Abs. 1 lit. b des Abkommens über den Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft (Austrittsabkommen);
 - 2. Strafregisterbescheinigungen, die aufgrund einer gebührenbefreiten Eingabe gemäß § 14 Tarifpost 6 Abs. 5 Z 28 ausgestellt werden.
-(Anm.: Tarifpost)
+(Anm.: Tarifpost 15)
 **15. Zulassungsscheine und Überstellungsfahrtscheine (§§ 41 und 46 KFG, BGBl. Nr. 267, in der jeweils geltenden Fassung)**
 (1) Bescheinigungen, die von einer gemäß § 40a KFG 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung, eingerichteten Zulassungsstelle
 | a) | aus Anlaß der Zulassung zum Verkehr über die erfolgte Zulassung ausgestellt werden (Zulassungsschein), feste Gebühr …….………………..…………....... | 119,80 Euro, |
@@ -532,9 +532,9 @@ Tarifpost
 (4) Die Anträge auf Ausstellung der in Abs. 1 aufgezählten Schriften sind von der Gebührenpflicht des § 14 Tarifpost 6 befreit. Schriften gemäß Abs. 1 sind von der Gebührenpflicht des § 14 Tarifposten 2 und 14 befreit. Protokolle (Niederschriften), die in den Verfahren zur Ausstellung der Schriften gemäß Abs. 1 errichtet werden, sind von der Gebührenpflicht des § 14 Tarifpost 7 befreit.
 (5) Die Ausstellung der in Abs. 1 angeführten Schriften und die in diesen Verfahren vorgenommenen Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit.
 (6) Erfolgt die Ausstellung einer Schrift gemäß Abs. 1 durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft ein Pauschalbetrag zu. Dieser beträgt in den Fällen
-- 1. des Abs. 1 Z 7 je Sprengmittelschein 20 Euro,
-- 2. des Abs. 1 Z 8 je Schießmittelschein 20 Euro,
-- 3. des Abs. 1 Z 9 je Bewilligung 20 Euro.
+- 1. des Abs. 1 Z 6 je Sprengmittelschein 20 Euro,
+- 2. des Abs. 1 Z 7 je Schießmittelschein 20 Euro,
+- 3. des Abs. 1 Z 8 je Bewilligung 20 Euro.
 Tarifpost
 **25 Verfahren zur Erteilung von Genehmigungen oder Bescheinigungen im Zusammenhang mit Exemplaren wildlebender Tier- und Pflanzenarten**
 (1) Antragsgebühr
