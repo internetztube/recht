@@ -243,7 +243,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 551,1 €)
 - 5. in der Pensionsversicherung überdies Lehrlinge, sofern sie nach den Vorschriften über die Krankenversicherung öffentlich Bediensteter bei der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau versichert sind.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40264327","since":"2022-09-01","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 8","id":"NOR40264328","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Sonstige Teilversicherung.**
 § 8. (1) Nur in den nachstehend angeführten Versicherungen sind überdies auf Grund dieses Bundesgesetzes versichert (teilversichert):
@@ -420,7 +420,7 @@ Anm. 1: Soweit auf den Begriff „fachmännischer Laienrichter“ in der jeweili
 (5) Zur Pensionsversicherung der Angestellten gehören auch die nach § 8 Abs. 1 Z 2 lit. a bis g und k versicherten Personen, die zuletzt in diesem Zweig der Pensionsversicherung pflichtversichert waren oder bisher nicht in der Pensionsversicherung pflichtversichert waren.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40211018","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 15","id":"NOR40264329","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **c) Knappschaftliche Pensionsversicherung.**
 § 15. (1) Zur knappschaftlichen Pensionsversicherung gehören die in der Pensionsversicherung pflichtversicherten Personen, die in knappschaftlichen Betrieben mit wesentlich bergmännischen oder diesen gleichgestellten Arbeiten im Sinne der Anlagen 9 und 10 zu diesem Bundesgesetz beschäftigt sind.
@@ -433,7 +433,7 @@ Anm. 1: Soweit auf den Begriff „fachmännischer Laienrichter“ in der jeweili
 (5) Zur knappschaftlichen Pensionsversicherung gehören auch die nach § 8 Abs. 1 Z 2 lit. a bis g versicherten Personen, die zuletzt in diesem Zweig der Pensionsversicherung pflichtversichert waren.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40211019","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 16","id":"NOR40264330","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **3. UNTERABSCHNITT.**
 **Freiwillige Versicherung.**
@@ -553,7 +553,7 @@ Ab dem erstmaligen Beginn der Selbstversicherung (Abs. 5) gelten die Voraussetzu
 (6) Die selbstversicherte Person ist dem Zweig der Pensionsversicherung nach diesem Bundesgesetz zugehörig, in dem sie zuletzt Versicherungszeiten erworben hat. Liegen keine Versicherungszeiten in der Pensionsversicherung nach diesem Bundesgesetz vor, so ist die selbstversicherte Person der Pensionsversicherung der Angestellten zugehörig.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40114481","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 19","id":"NOR40264331","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Selbstversicherung in der Unfallversicherung.**
 § 19. (1) In der Unfallversicherung können der Selbstversicherung hinsichtlich der nachstehend angeführten Tätigkeiten beitreten, soweit es sich nicht um im § 11 des Bauern-Sozialversicherungsgesetzes genannte Personen handelt:
@@ -2243,7 +2243,7 @@ Anm. 1: Art. 1 Z 17 der Novelle BGBl. I Nr. 100/2018 lautet: „In der jeweils g
 § 83. Die Bestimmungen über Eintreibung und Sicherung, Haftung, Verjährung und Rückforderung von Beiträgen gelten entsprechend für Verzugszinsen und Verwaltungskostenersätze bei zwangsweiser Eintreibung.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40211057","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 84","id":"NOR40264340","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **6. UNTERABSCHNITT.**
 **Unterstützungsfonds.**
@@ -2335,7 +2335,7 @@ zu entsenden. Bei der Entsendung ist das Verhältnis der Finanzierungsverantwort
 (2) Bei Personen, die mit Dienstleistungsscheck entlohnt werden, entsteht ein Anspruch auf Leistungen der Krankenversicherung nur dann, wenn die für das Bestehen der Pflichtversicherung maßgeblichen Dienstleistungsschecks spätestens bis zum Ablauf des nächsten Kalendermonates an die Österreichische Gesundheitskasse übermittelt wurden, es sei denn, dass der Dienstnehmer/die Dienstnehmerin schwer wiegende Gründe für die verspätete Übermittlung nachweist.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40261465","since":"2024-05-01","amended_by":"BGBl. I Nr. 46/2024"} -->
+<!-- {"label":"§ 86","id":"NOR40264341","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Anfall der Leistungen.**
 § 86. (1) Soweit nichts anderes bestimmt ist, fallen die sich aus den Leistungsansprüchen ergebenden Leistungen mit dem Entstehen des Anspruches (§ 85) an.
@@ -2369,7 +2369,7 @@ zu entsenden. Bei der Entsendung ist das Verhältnis der Finanzierungsverantwort
 (3) Das Erfordernis eines rechtskräftigen Strafurteiles entfällt, wenn ein solches wegen des Todes, der Abwesenheit oder eines anderen in der betreffenden Person liegenden Grundes nicht gefällt werden kann.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40256476","since":"2023-11-16","amended_by":"BGBl. I Nr. 133/2023"} -->
+<!-- {"label":"§ 89","id":"NOR40264342","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Ruhen der Leistungsansprüche bei Haft und Auslandsaufenthalt**
 § 89. (1) Die Leistungsansprüche ruhen
@@ -2859,7 +2859,7 @@ gewährt werden.
 (5) Beim Tod des Versicherten, des sonst nach § 122 Anspruchsberechtigten oder eines Angehörigen (§ 123) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 436,04 € gezahlt werden.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40242769","since":"2022-01-01","amended_by":"BGBl. I Nr. 29/2022"} -->
+<!-- {"label":"§ 117","id":"NOR40264343","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Leistungen**
 § 117. Als Leistungen der Krankenversicherung werden nach Maßgabe der Bestimmungen dieses Bundesgesetzes gewährt:
@@ -2881,7 +2881,7 @@ gewährt werden.
 § 119. Die Leistungen der Krankenversicherung werden auch gewährt, wenn es sich um die Folgen eines Arbeitsunfalles (§§ 175 und 176) oder um eine Berufskrankheit (§ 177) handelt.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40196105","since":"2018-01-01","amended_by":"BGBl. I Nr. 126/2017"} -->
+<!-- {"label":"§ 120","id":"NOR40264344","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Eintritt des Versicherungsfalles.**
 § 120. Der Versicherungsfall gilt als eingetreten:
@@ -3176,7 +3176,7 @@ durch einen Klinischen Psychologen oder eine Klinische Psychologin nach § 25 Ab
 (6) In den Fällen der Inanspruchnahme einer Leistung eines Psychotherapeuten (Abs. 1 Z 3) hat der (die) Versicherte an den Vertragspartner für Rechnung des Versicherungsträgers einen Behandlungsbeitrag in der Höhe von 20% des jeweiligen Vertragshonorares zu zahlen, wenn Gesamtverträge nach § 349 Abs. 2 bestehen.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40259068","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
+<!-- {"label":"§ 136","id":"NOR40264345","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Heilmittel.**
 § 136. (1) Die Heilmittel umfassen
@@ -3546,7 +3546,7 @@ für 2026: 26,87 €)
 (3) Der Krankenversicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 ist anzuwenden.
 
 ## § 155
-<!-- {"label":"§ 155","id":"NOR40211076","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 155","id":"NOR40264347","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **6. UNTERABSCHNITT.**
 **Maßnahmen zur Festigung der Gesundheit; Krankheitsverhütung**
@@ -3593,7 +3593,7 @@ für 2026: 26,87 €)
 (5) Die Leistungen nach §§ 159 bis 161 sind den nach § 8 Abs. 1 Z 1 lit. h teilversicherten Personen auch zu gewähren, wenn der im § 120 Z 3 festgelegte Zeitpunkt bereits vor Beginn der Teilversicherung eingetreten ist.
 
 ## § 159
-<!-- {"label":"§ 159","id":"NOR12093646","since":"1992-01-01","amended_by":"BGBl. Nr. 676/1991"} -->
+<!-- {"label":"§ 159","id":"NOR40264348","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Ärztlicher Beistand, Hebammenbeistand und Beistand durch diplomierte Kinderkranken- und Säuglingsschwestern**
 § 159. Ärztlicher Beistand, Hebammenbeistand und Beistand durch diplomierte Kinderkranken- und Säuglingsschwestern werden in entsprechender Anwendung der §§ 134 und 135 gewährt. Hat die Anspruchsberechtigte nicht die Vertragspartner (§ 338) oder die eigenen Einrichtungen (Vertragseinrichtungen) des Versicherungsträgers in Anspruch genommen, so gebührt ihr Kostenersatz gemäß § 131.
@@ -4330,13 +4330,13 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (5) Werden laufende Unterhaltsleistungen bzw. Einkünfte im Sinne des Abs. 4 bereits im Zeitpunkt des Wiederauflebens der Witwen(Witwer)rente bezogen, wird die Anrechnung ab diesem Zeitpunkt wirksam; in allen anderen Fällen mit dem Beginn des Kalendermonates, der auf den Eintritt des Anrechnungsgrundes folgt.
 
 ## § 216
-<!-- {"label":"§ 216","id":"NOR40154302","since":"2013-08-01","amended_by":"BGBl. I Nr. 139/2013"} -->
+<!-- {"label":"§ 216","id":"NOR40264350","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Rente für hinterbliebene eingetragene Partner/Partnerinnen**
 § 216. Die Bestimmungen über die Witwen(Witwer)rente nach den §§ 215, 215a, 217 und 220 sind auf hinterbliebene eingetragene Partner/Partnerinnen und eingetragene Partnerschaften nach dem EPG sinngemäß anzuwenden.
 
 ## § 217
-<!-- {"label":"§ 217","id":"NOR40154303","since":"2013-08-01","amended_by":"BGBl. I Nr. 139/2013"} -->
+<!-- {"label":"§ 217","id":"NOR40264351","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Eheschließung nach dem Eintritt des Versicherungsfalles.**
 § 217. (1) Die Witwe (der Witwer) hat keinen Anspruch auf Rente, wenn die Ehe erst nach dem Eintritt des Versicherungsfalles geschlossen worden und der Tod innerhalb des ersten Jahres der Ehe eingetreten ist, es sei denn,
@@ -4429,7 +4429,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 § 224. Unter Versicherungszeiten sind die in den §§ 225 und 226 angeführten Beitragszeiten und die in den §§ 227, 227a, 228, 228a und 229 angeführten Ersatzzeiten zu verstehen.
 
 ## § 225
-<!-- {"label":"§ 225","id":"NOR40178779","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 225","id":"NOR40264352","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Beitragszeiten nach dem 31. Dezember 1955.**
 § 225. (1) Als Beitragszeiten aus der Zeit nach dem 31. Dezember 1955 sind anzusehen:
@@ -4504,7 +4504,7 @@ Die dem eingezahlten Betrag entsprechenden Versicherungszeiten werden mit seinem
 (Anm.: Abs. 6 aufgehoben durch BGBl. Nr. 20/1994)
 
 ## § 227a
-<!-- {"label":"§ 227a","id":"NOR40192730","since":"2017-03-01","amended_by":"BGBl. I Nr. 49/2017"} -->
+<!-- {"label":"§ 227a","id":"NOR40264353","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Ersatzzeiten für Zeiten der Kindererziehung aus der Zeit nach dem 31. Dezember 1955 und vor dem 1. Jänner 2005**
 § 227a. (1) Als Ersatzzeiten aus der Zeit nach dem 31. Dezember 1955 und vor dem 1. Jänner 2005 gelten überdies in dem Zweig der Pensionsversicherung, in dem die letzte vorangegangene Beitragszeit bzw. beim Fehlen einer solchen, in dem die erste nachfolgende Beitragszeit vorliegt, bei einer (einem) Versicherten, die (der) ihr (sein) Kind (Abs. 2) tatsächlich und überwiegend erzogen hat, die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten, gezählt ab der Geburt des Kindes. Im Fall einer Mehrlingsgeburt verlängert sich diese Frist auf 60 Kalendermonate.
@@ -4976,7 +4976,7 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 101/2000)
 
 ## § 252
-<!-- {"label":"§ 252","id":"NOR40164104","since":"2014-07-01","amended_by":"BGBl. I Nr. 56/2014"} -->
+<!-- {"label":"§ 252","id":"NOR40264354","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Kinder**
 § 252. (1) Als Kinder gelten bis zum vollendeten 18. Lebensjahr:
@@ -5132,7 +5132,7 @@ für 2026: 3 199,99 €)
 § 257. Als Hinterbliebenenpensionen gebühren Witwenpensionen, Witwerpensionen, Pensionen für hinterbliebene eingetragene PartnerInnen und Waisenpensionen, wenn die Wartezeit erfüllt ist (§ 236). Für diese Leistungen gilt die Wartezeit jedenfalls als erfüllt, wenn der Versicherte bis zum Tod Anspruch auf Pension aus der Pensionsversicherung hatte.
 
 ## § 258
-<!-- {"label":"§ 258","id":"NOR40261468","since":"2024-05-01","amended_by":"BGBl. I Nr. 46/2024"} -->
+<!-- {"label":"§ 258","id":"NOR40264355","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Witwen(Witwer)pension**
 § 258. (1) Anspruch auf Witwenpension hat die Witwe nach dem Tod des versicherten Ehegatten bzw. der versicherten Ehegattin; Anspruch auf Witwerpension hat der Witwer nach dem Tod der versicherten Ehegattin bzw. des versicherten Ehegatten.
@@ -5859,7 +5859,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 - 8. Grundsätze für die Gewährung von Maßnahmen der Rehabilitation für die im § 300 Abs. 1 bezeichneten Pensionsbezieher.
 
 ## § 307d
-<!-- {"label":"§ 307d","id":"NOR40211083","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 307d","id":"NOR40264358","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Gesundheitsvorsorge der Pensionsversicherungsträger**
 § 307d. (1) Die Pensionsversicherungsträger können unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft, unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit und auf die Auslastung der zur Verfügung stehenden Einrichtungen Versicherten und Pensionisten geeignete Maßnahmen der Gesundheitsvorsorge gewähren.
@@ -6152,7 +6152,7 @@ gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, wenn sie im Über
 - 2. Leistungen der Sozialhilfe, die wegen des Arbeitsunfalles (der Berufskrankheit) gewährt werden, aus den ihnen entsprechenden Leistungen der Unfallversicherung.
 
 ## § 327
-<!-- {"label":"§ 327","id":"NOR12093865","since":"1980-01-01","amended_by":"BGBl. Nr. 530/1979"} -->
+<!-- {"label":"§ 327","id":"NOR40264359","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Ersatzleistungen aus der Pensionsversicherung.**
 § 327. Aus den Renten der Pensionsversicherung gebührt dem Träger der Sozialhilfe Ersatz für jede Leistung der Sozialhilfe im Sinne des § 324, für die nicht schon ein Ersatzanspruch nach § 325 oder nach § 326 besteht. Andere Leistungen der Pensionsversicherung als die Renten dürfen zur Befriedigung des Ersatzanspruches nicht herangezogen werden.
@@ -6414,7 +6414,7 @@ Die gekündigte Primärversorgungseinheit kann innerhalb von zwei Wochen die Kü
 (3) Ist ein solcher Gesamtvertrag nicht anwendbar, so müssen Regelungen über die Verrechenbarkeit von Leistungen, die von angestellten Ärztinnen/Ärzten für Vertragsärztinnen/Vertragsärzte sowie Vertragsgruppenpraxen auf Kosten der Krankenversicherungsträger erbracht werden, im jeweiligen Einzelvertrag erfolgen.
 
 ## § 343
-<!-- {"label":"§ 343","id":"NOR40259074","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
+<!-- {"label":"§ 343","id":"NOR40264361","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Aufnahme der Ärzte in den Vertrag und Auflösung des Vertragsverhältnisses.**
 § 343. (1) Die Entscheidung über die Ausschreibung einer Stelle und die Einleitung des Verfahrens zur Auswahl der Vertragsärztinnen/Vertragsärzte und der Vertrags-Gruppenpraxen obliegt den Trägern der Krankenversicherung. Die Auswahl der Vertragsärztinnen/Vertragsärzte und der Vertrags-Gruppenpraxen und der Abschluss der Einzelverträge zwischen dem zuständigen Träger der Krankenversicherung und dem Arzt/der Ärztin oder der Gruppenpraxis erfolgt nach den Bestimmungen des Gesamtvertrages und im Einvernehmen mit der zuständigen Ärztekammer. Mit approbierten Ärztinnen/Ärzten (§ 44 Abs. 1 ÄrzteG 1998) kann kein Einzelvertrag abgeschlossen werden, es sei denn, der Arzt/die Ärztin hat gemäß Artikel 29 der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen das Recht erworben, den ärztlichen Beruf als Arzt/Ärztin für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben.
@@ -7350,7 +7350,7 @@ Die Versicherungsvertreter/innen nach Z 1, die zugleich Mitglieder des Verwaltun
 (7) Scheidet ein Vorsitzender/eine Vorsitzende (ein Stellvertreter/eine Stellvertreterin) eines Verwaltungskörpers infolge Enthebung (§ 423) vom Amt als Versicherungsvertreter/in aus und tritt nachträglich die Entscheidung über diese Enthebung außer Kraft, so erlöschen mit dem gleichen Zeitpunkt die rechtlichen Wirkungen einer bereits erfolgten Wahl des Nachfolgers/der Nachfolgerin und es ist neuerlich eine entsprechende Wahl durchzuführen.
 
 ## § 431
-<!-- {"label":"§ 431","id":"NOR40211156","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 431","id":"NOR40264366","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Angelobung der Versicherungsvertreter/innen**
 § 431. Die Obmänner/Obfrauen und ihre Stellvertreter/innen, die Vorsitzenden der Hauptversammlung sowie der Landesstellenausschüsse und ihre Stellvertreter/innen sind von der Aufsichtsbehörde, die übrigen Versicherungsvertreter/innen vom Obmann/von der Obfrau bzw. vom vorläufigen Verwalter/von der vorläufigen Verwalterin anzugeloben und dabei nachweislich auf ihre Pflichten nach § 424 hinzuweisen.
@@ -7482,7 +7482,7 @@ nur dann fassen, wenn ein Bedarf für das jeweilige Bauvorhaben besteht. Die Bed
 (4) Dem/Der Vorsitzenden obliegt die Vertretung der Hauptversammlung gegenüber den Versicherungsträgern. Er/Sie hat insbesondere für die rechtzeitige Einberufung der Hauptversammlung Sorge zu tragen, die Sitzungen der Hauptversammlung zu leiten und die Sitzungspolizei wahrzunehmen. Die näheren Bestimmungen sind in einer von der Hauptversammlung zu beschließenden „Geschäftsordnung der Hauptversammlung“ (§ 456a) zu treffen.
 
 ## § 441c
-<!-- {"label":"§ 441c","id":"NOR40211165","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 441c","id":"NOR40264367","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Aufgaben der Konferenz**
 § 441c. (1) Der Konferenz obliegt die Besorgung aller Aufgaben des Dachverbandes, die nicht ausdrücklich der Hauptversammlung zugewiesen sind. Sie vertritt den Dachverband nach außen.
@@ -7570,7 +7570,7 @@ Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkann
 § 446a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß den §§ 23 Abs. 6, 24 Abs. 2 und 25 Abs. 2 bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz (§ 446 Abs. 3) im Einvernehmen mit dem Bundesminister für Finanzen. Das Gleiche gilt für Beschlüsse der Verwaltungskörper über Finanzierungs- und Betreibermodelle im Sinne des § 81 Abs. 2 sowie für die Gründung von Tochtergesellschaften bzw. die Beteiligung an weiteren Vereinen und Gesellschaften im Rahmen solcher Finanzierungs- und Betreibermodelle.
 
 ## § 447
-<!-- {"label":"§ 447","id":"NOR40211173","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 447","id":"NOR40264369","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Genehmigung zu Veränderungen von Vermögensbeständen**
 § 447. (1) Beschlüsse der Verwaltungskörper über Veränderungen im Bestand von Liegenschaften, insbesondere über deren Erwerbung, Belastung oder Veräußerung, oder über die Errichtung oder Erweiterung von Gebäuden bedürfen zu ihrer Wirksamkeit der Genehmigung des Bundesministers/der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz. Das gleiche gilt für den Umbau von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist.
@@ -7595,7 +7595,7 @@ Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkann
 Nähere Regelungen sind durch die Geschäftsordnung zu treffen. Dem Bundesministerium für Arbeit, Soziales, Gesundheit und Konsumentenschutz und dem Bundesministerium für Finanzen ist im Rahmen der Zielsteuerung Gesundheit zu berichten.
 
 ## § 447f
-<!-- {"label":"§ 447f","id":"NOR40264370","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 447f","id":"NOR40264375","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Beiträge der Träger der Sozialversicherung für die Krankenanstaltenfinanzierung; Ausgleichsfonds**
 § 447f. (1) Die Träger der Sozialversicherung leisten an die Landesgesundheitsfonds ab dem Jahr 2008 einen Pauschalbeitrag für Leistungen der Krankenanstalten nach § 148 Z 3. Die Pauschalbeiträge ab dem Jahr 2009 errechnen sich aus dem jeweiligen Jahresbeitrag des Vorjahres, erhöht um jenen Prozentsatz, um den die Beitragseinnahmen der Träger der Krankenversicherung gegenüber dem jeweils vorangegangenen Jahr gestiegen sind. Mehreinnahmen aus
@@ -7973,7 +7973,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (5) Die nach den Abs. 1 bis 4 übermittelten Daten dürfen nur zur Feststellung des Bestandes und Umfanges von Leistungen der Krankenversicherung bzw. der Krankenfürsorge verwendet werden.
 
 ## § 460
-<!-- {"label":"§ 460","id":"NOR40211194","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 460","id":"NOR40264373","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **ABSCHNITT IX**
 **Bedienstete**
@@ -8129,7 +8129,7 @@ Die Mitteilung ist einer Meldung gemäß § 56 gleichzuhalten. Für Personen, di
 (2) Die Pflichtversicherung endet mit dem Ablauf des Kalendermonates, in dem die Voraussetzungen hiefür wegfallen.
 
 ## § 471i
-<!-- {"label":"§ 471i","id":"NOR40211197","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 471i","id":"NOR40264376","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Träger der Krankenversicherung**
 § 471i. Zur Durchführung der Krankenversicherung ist die Österreichische Gesundheitskasse berufen, es sei denn, die versicherte Person ist
@@ -11730,7 +11730,7 @@ Unabhängig davon kann die Konferenz weitere Personalkörper oder Mitarbeiter/in
 (2) Der Richtsatz nach § 293 Abs. 1 lit. a sublit. aa in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2019 ist abweichend von § 293 Abs. 2 für das Kalenderjahr 2020 (rückwirkend) mit dem Faktor 1,036 zu vervielfachen.
 
 ## § 728
-<!-- {"label":"§ 728","id":"NOR40218692","since":"2019-10-23","amended_by":"BGBl. I Nr. 98/2019"} -->
+<!-- {"label":"§ 728","id":"NOR40264382","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Pensionsanpassung 2020**
 § 728. (1) Abweichend von § 108h Abs. 1 erster Satz sowie Abs. 2 und 2a ist die Pensionserhöhung für das Kalenderjahr 2020 nicht mit dem Anpassungsfaktor, sondern wie folgt vorzunehmen: Das Gesamtpensionseinkommen (Abs. 2) ist zu erhöhen
@@ -12411,6 +12411,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 § 800. (1) Die §§ 5 Abs. 3 Z 2, 8 Abs. 1 Z 1 lit. h und Abs. 1 Z 2 lit. a, 10 Abs. 6a und Abs. 6b Z 1, 31c Abs. 3 Z 3 lit. e, 36 Abs. 1 Z 11, 44 Abs. 1 Z 12, 138 Abs. 2 lit. i und j, 158 Abs. 5, 162 Abs. 1, Abs. 3a und Abs. 3b, 163 samt Überschrift und 168 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024 treten rückwirkend mit 1. September 2022 in Kraft und sind anzuwenden, wenn der in § 120 Z 3 festgelegte Zeitpunkt nach Ablauf des 31. August 2022 eintrat.
 (2) Trat der in § 120 Z 3 festgelegte Zeitpunkt vor dem Tag der Kundmachung des Bundesgesetzes BGBl. I Nr. 64/2024 ein, so kann ein Antrag auf Sonderwochengeld nach § 163 oder auf Nachbemessung des Wochengeldes aufgrund § 162 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024 bis 30. Juni 2025 gestellt werden. Besteht ein rückwirkender Anspruch auf Sonderwochengeld für Zeiträume, in welchen das Entgelt nach § 14 Abs. 2 MSchG oder vergleichbaren österreichischen Rechtsvorschriften fortgezahlt wurde, so ruht das Sonderwochengeld.
 (3) § 162 Abs. 3 lit. c tritt rückwirkend mit 1. November 2023 in Kraft.
+
+## § 801
+<!-- {"label":"§ 801","id":"NOR40264318","since":"2024-07-20","amended_by":"BGBl. I Nr. 105/2024"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 105/2024**
+§ 801. (1) § 31d Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2024 tritt mit 30. September 2024 in Kraft.
 
 ## § 802
 <!-- {"label":"§ 802","id":"NOR40262591","since":"2024-07-05","amended_by":"BGBl. I Nr. 65/2024"} -->
