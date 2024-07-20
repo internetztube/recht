@@ -38,7 +38,7 @@ einzurichten.
 - 3. bei Erfüllung von Aufgaben der Zentralstelle Internationale Zusammenarbeit gemäß § 3 Z 4 lit. a und c.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40246233","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40264223","since":"2024-07-20","amended_by":"BGBl. I Nr. 107/2024"} -->
 
 **Aufgaben**
 § 3. Dem Amt für Betrugsbekämpfung obliegt insbesondere
@@ -57,7 +57,14 @@ soweit diese Aufgaben mit Ausnahme der lit. b nicht gemäß § 53 FinStrG in die
   - e) die Vollziehung anderer durch unmittelbar anwendbares Recht der Europäischen Union oder Bundesgesetz außerhalb der Abgabenvorschriften dem Amt für Betrugsbekämpfung oder dessen Organen übertragenen Aufgaben,
   - f) die Vollziehung der im AuslBG und im LSD-BG der Zentralen Koordinationsstelle im Sinne des § 2 Abs. 3 Z 1 übertragenen Aufgaben,
   - g) die Vollziehung der in § 82 Abs. 9 KFG 1967 dem Daten-, Informations- und Aufbereitungscenter übertragenen Aufgaben im Sinne des § 2 Abs. 3 Z 2,
-  - h) die Wahrnehmung der Rechte und Pflichten im Dienste der Strafrechtspflege gemäß § 6 des Sozialbetrugsbekämpfungsgesetzes – SBBG, BGBl. I Nr. 113/2015 sowie die Vornahme von Maßnahmen gegen Scheinunternehmen gemäß § 8 SBBG;
+  - h) die Wahrnehmung der Rechte und Pflichten im Dienste der Strafrechtspflege gemäß § 6 des Sozialbetrugsbekämpfungsgesetzes – SBBG, BGBl. I Nr. 113/2015, und gemäß § 28c AuslBG, sowie die Vornahme von Maßnahmen gegen Scheinunternehmen gemäß § 8 und § 8a SBBG;
+  - i) im Rahmen der Vollziehung von Aufgaben gemäß lit. a, e und h die Erhebung, ob
+    - – den versicherungsrechtlichen Bestimmungen und den Meldungsverpflichtungen des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBl. Nr. 189/1955,
+    - – den Anzeigepflichten des Arbeitslosenversicherungsgesetzes 1977 – AlVG, BGBl. Nr. 609/1977,
+    - – den Bestimmungen, deren Missachtung die Tatbestände der § 366 Abs. 1 Z 1 oder § 367 Z 54 der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, erfüllt, und
+    - – den Bestimmungen, deren Missachtung die Tatbestände der § 28 Abs. 2 Z 7, Abs. 3 Z 6, Abs. 3a bzw. Abs. 5 Z 5 oder Z 8 des Arbeitszeitgesetzes – AZG, BGBl. Nr. 461/1969, erfüllt,
+entsprochen wird. In Verwaltungsstrafverfahren nach § 71 AlVG und den betroffenen Bestimmungen der GewO 1994 oder des AZG hat das Amt für Betrugsbekämpfung Parteistellung, wenn die Übertretung durch das Amt für Betrugsbekämpfung festgestellt worden ist. In diesem Fall ist das Amt für Betrugsbekämpfung berechtigt, Beschwerden gegen Bescheide, Einsprüche gegen Strafverfügungen sowie Revisionen an den Verwaltungsgerichtshof zu erheben.
+  - j) die Durchführung von vereinfachten Verfahren wegen Finanzordnungswidrigkeiten gemäß § 51 Abs. 1 lit. c und d FinStrG im Zusammenhang mit der Verpflichtung zur Verwendung eines technisch vor Manipulation gesicherten Aufzeichnungssystems (§ 131b BAO) und der Belegerteilungsverpflichtung (§ 132a BAO);
 - 3. im Geschäftsbereich Steuerfahndung
   - a) die Durchführung von Ermittlungsmaßnahmen und Beweisaufnahmen nach den Bestimmungen des FinStrG,
   - b) die Wahrnehmung der Rechte und Pflichten im Dienste der Strafrechtspflege gemäß § 196 Abs. 1 FinStrG,
@@ -103,10 +110,11 @@ vorgenommen werden.
 (2) Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40224297","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
+<!-- {"label":"§ 8","id":"NOR40264224","since":"2024-07-20","amended_by":"BGBl. I Nr. 107/2024"} -->
 
 **Inkrafttreten, Übergangsregelungen**
 § 8. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2021 in Kraft.
 (2) Im Zusammenhang mit im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängigen Verwaltungs- und Verwaltungsstrafverfahren im Sinne des § 3 Z 2 lit. e geht die den Abgabenbehörden gesetzlich eingeräumte Parteistellung auf das Amt für Betrugsbekämpfung über.
 (3) § 1 und § 3 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten nicht in Kraft.
 (4) § 1 und § 3 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020, treten mit 1. Jänner 2021 in Kraft.
+(5) § 3 Z 2 lit. h bis j in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2024 tritt am Tag nach der Kundmachung in Kraft; § 3 Z 2 lit. i ist auf Verfahren anzuwenden, für die eine Verfolgungshandlung nach dem 1. September 2024 vorgenommen wird.
