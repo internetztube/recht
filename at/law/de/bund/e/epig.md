@@ -50,7 +50,7 @@ language_status: "official"
 (2) Die Verpflichtung zur Anzeige obliegt den unter Z 2 bis 8 bezeichneten Personen nur dann, wenn ein in der obigen Aufzählung unter Z 1 bis 7 früher genannter Verpflichteter nicht vorhanden ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40253514","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
+<!-- {"label":"§ 4","id":"NOR40264123","since":"2024-07-20","amended_by":"BGBl. I Nr. 105/2024"} -->
 
 **Register der anzeigepflichtigen Krankheiten**
 § 4. (1) Der für das Gesundheitswesen zuständige Bundesminister hat ein elektronisches Register betreffend die Anzeigen nach § 1 Abs. 1 und 2, § 2 Abs. 2 und die Anzeigen nach §§ 5 und 11 des Tuberkulosegesetzes, BGBl. Nr. 127/1968, zu betreiben. Der für das Gesundheitswesen zuständige Bundesminister ist Verantwortlicher. Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1.
@@ -60,7 +60,7 @@ language_status: "official"
 (4) Im Register werden folgende Datenkategorien verarbeitet:
 - 1. Daten zur Identifikation von Erkrankten, einer Erkrankung Verdächtigen, Gebissenen, Verstorbenen oder Ausscheidern (Name, Geschlecht, Geburtsdatum, Wohnsitz, soweit vorhanden Telefonnummer und E-Mail-Adresse, Sozialversicherungsnummer und bereichsspezifisches Personenkennzeichen (§ 9 E-GovG, BGBl. I Nr. 10/2004)),
 - 2. gegebenenfalls Sterbedaten (Datum, Todesursache, Autopsiestatus),
-- 3. die für die anzeigepflichtige Krankheit relevanten klinischen Daten (Vorgeschichte und Krankheitsverlauf) sowie die in § 24c Abs. 2 Z 2 GTelG 2012 genannten Angaben und Labordaten,
+- 3. die für die anzeigepflichtige Krankheit relevanten klinischen Daten (Vorgeschichte und Krankheitsverlauf) sowie die in § 24c Abs. 2 GTelG 2012 genannten Angaben und Labordaten,
 - 4. Daten zum Umfeld des Erkrankten, einer Erkrankung Verdächtigen, Gebissenen, Verstorbenen oder Ausscheiders, soweit sie in Bezug zur anzeigepflichtigen Erkrankung stehen, sowie Daten zur Identifikation von Kontaktpersonen (Name, Telefonnummer, E-Mail-Adresse, Wohnsitz) und
 - 5. Daten zu den getroffenen Vorkehrungsmaßnahmen.
 (5) Bei der Datenverarbeitung gemäß Abs. 2 bis 4 ist die Verwendung des Namens und des bereichsspezifischen Personenkennzeichens GH zulässig.
@@ -630,7 +630,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (4) Die Verordnungen vom 17. Dezember 1917, RGBl. Nr. 490, betreffend die Bekämpfung der Malaria (Wechselfieber), vom 16. Juni 1923, BGBl. Nr. 329, betreffend die Anzeigepflicht bei Varicellen (Windpocken) und vom 11. Jänner 1927, BGBl. Nr. 38, betreffend die Anzeigepflicht bei Poliomyelitis anterior acuta und Encephalitis lethargica epidemica, sind mit Wirksamkeitsbeginn des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, aufgehoben worden. (BGBl. Nr. 151/1947, Artikel IV Abs. 4.)
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40253526","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
+<!-- {"label":"§ 50","id":"NOR40264124","since":"2024-07-20","amended_by":"BGBl. I Nr. 105/2024"} -->
 
 **Wirksamkeit des Gesetzes.**
 § 50. (1) Dieses Gesetz ist in der Fassung des Gesetzes vom 17. Februar 1920, StGBl. Nr. 83 (Epidemiegesetznovelle), und des Bundesgesetzes vom 3. Dezember 1925, BGBl. Nr. 449 (II. Epidemiegesetznovelle), sowie der Bestimmungen des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, Artikel II Z 5 und Artikel III sowie IV Abs. 3 und 4 – nach Aufhebung der bezüglichen reichsrechtlichen Vorschriften durch das Bundesgesetz vom 18. Juni 1947, BGBl. Nr. 151, Artikel I Z 6 – am 22. August 1947 wieder in Kraft getreten.
@@ -678,6 +678,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 - – betreffend das Jahr 2023 bis längstens 30. September 2024
 bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere wenn die erforderlichen Unterlagen aus sachlichen Gründen nicht rechtzeitig beigebracht werden können, kann diese Frist auf Antrag durch den für das Gesundheitswesen zuständigen Bundesminister unter Angabe einer neuen Frist verlängert werden.
 (39) Vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 69/2023 bereits im Register der anzeigepflichtigen Krankheiten (§ 4) gespeicherte Daten, die im Zusammenhang mit SARS-CoV-2 auf Grund dieses Bundesgesetzes verarbeitet wurden, dürfen nach Maßgabe des § 4 bis zum Ablauf des 31. Dezember 2024 verarbeitet werden.
+(40) § 4 Abs. 4 Z in der Fassung des Bundesgesetzes BGBl. I. Nr. 105/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (____________________
 Anm. 1: Die technischen Voraussetzungen für die Vollziehung des § 25a EpiG sind ab 14. Jänner 2021 gegeben (vgl. § 13 der COVID-19-Einreiseverordnung, BGBl. II Nr. 445/2020).)
 
