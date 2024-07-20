@@ -430,7 +430,7 @@ Anm. 1: Soweit auf den Begriff „fachmännischer Laienrichter“ in der jeweili
 - 2. gefristete (zeitweilig eingestellte) Betriebe der im Abs. 2 bezeichneten Art;
 - 3. die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau mit ihren Einrichtungen der Krankenbehandlung hinsichtlich jener Versicherten, die nach § 551 Abs. 16 der knappschaftlichen Pensionsversicherung zugehören.
 (4) Zur knappschaftlichen Pensionsversicherung gehören ferner Personen, die in nichtknappschaftlichen Betrieben tätig sind, hinsichtlich einer Beschäftigung mit Arbeiten im Bereich eines knappschaftlichen oder gleichgestellten Betriebes, die dem Aufschluß, der Gewinnung oder der Förderung von Bodenschätzen, dem Schutze der Belegschaft oder der Erhaltung des Bergwerks oder gefristeter (zeitweilig eingestellter) Bergbauanlagen dienen, sofern es sich nicht um einmalige kurzfristige Arbeiten dieser Art, wie insbesondere Reparatur- oder Montagearbeiten, handelt.
-(5) Zur knappschaftlichen Pensionsversicherung gehören auch die nach § 8 Abs. 1 Z 2 lit. a bis g versicherten Personen, die zuletzt in diesem Zweig der Pensionsversicherung pflichtversichert waren.
+(5) Zur knappschaftlichen Pensionsversicherung gehören auch die nach § 8 Abs. 1 Z 2 lit. a bis g sowie lit. j und k versicherten Personen, die zuletzt in diesem Zweig der Pensionsversicherung pflichtversichert waren.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40264330","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
@@ -440,7 +440,7 @@ Anm. 1: Soweit auf den Begriff „fachmännischer Laienrichter“ in der jeweili
 **Selbstversicherung in der Krankenversicherung**
 § 16. (1) Personen, die nicht in einer gesetzlichen Krankenversicherung pflichtversichert sind, können sich, solange ihr Wohnsitz im Inland gelegen ist, in der Krankenversicherung auf Antrag selbstversichern.
 (2) Abs. 1 gilt für
-- 1. ordentliche Studierende an einer Lehranstalt oder eines Fachhochschul-Studienganges im Sinne des § 3 Abs. 1 Z 1 bis 7 des Studienförderungsgesetzes 1992, die im Rahmen des für die betreffende Studienart vorgeschriebenen normalen Studienganges inskribiert (zum Studium zugelassen) sind,
+- 1. ordentliche Studierende an einer Lehranstalt oder eines Fachhochschul-Studienganges im Sinne des § 3 Abs. 1 Z 1 bis 6 des Studienförderungsgesetzes 1992, die im Rahmen des für die betreffende Studienart vorgeschriebenen normalen Studienganges inskribiert (zum Studium zugelassen) sind,
 - 2. Personen, die im Hinblick auf das Fehlen der Gleichwertigkeit ihres Reifezeugnisses Lehrveranstaltungen, Hochschulkurse oder Hochschullehrgänge, die der Vorbereitung auf das Hochschulstudium dienen, besuchen,
 - 3. Personen, die zur Studienberechtigungsprüfung im Sinne des Studienberechtigungsgesetzes zugelassen sind oder sich auf Prüfungen zwecks Zulassung zu einem Fachhochschul-Studiengang vorbereiten und die zwecks Vorbereitung auf diese Prüfungen Kurse bzw. Lehrgänge an Universitäten, Hochschulen, Einrichtungen der Erwachsenenbildung, privaten Werkmeisterschulen mit Öffentlichkeitsrecht, Einrichtungen, die Fachhochschul-Studiengänge durchführen, oder staatlich organisierte Lehrgänge besuchen, sowie
 - 4. Hörer (Lehrgangsteilnehmer) der Diplomatischen Akademie in Wien
@@ -558,10 +558,8 @@ Ab dem erstmaligen Beginn der Selbstversicherung (Abs. 5) gelten die Voraussetzu
 **Selbstversicherung in der Unfallversicherung.**
 § 19. (1) In der Unfallversicherung können der Selbstversicherung hinsichtlich der nachstehend angeführten Tätigkeiten beitreten, soweit es sich nicht um im § 11 des Bauern-Sozialversicherungsgesetzes genannte Personen handelt:
 - 1. selbständig Erwerbstätige, wenn der Sitz ihres Betriebes im Inland ist,
-- 2. mit Zustimmung der/des selbständig Erwerbstätigen deren/dessen Ehegatte/Ehegattin, deren/dessen eingetragene Partnerin/eingetragener Partner, Kinder, Enkel, Wahl- und Stiefkinder sowie die Eltern, Großeltern, Wahl- und Stiefeltern, wenn diese in ihrem/seinem Betrieb tätig sind,
-- 3. Lehrkräfte in Betriebsstätten, Lehrwerkstätten, Fachschulen, Berufsschulen, Schulungskursen und ähnlichen Einrichtungen,
-alle diese Personen jedoch nur, wenn sie ihren Wohnsitz im Inland haben und nicht schon in dieser Tätigkeit in der Unfallversicherung pflichtversichert sind,
-- 4. Personen, die auf Grund ihrer Tätigkeit im Rahmen organisierter Rettungsdienste, deren Zweckwidmung auf Einsätze zur Leistung erster ärztlicher Hilfe in Notfällen im Inland ausgerichtet ist, Bezüge erhalten; alle diese Personen jedoch nur, wenn sie ihren Wohnsitz im Inland haben und nicht schon in dieser Tätigkeit in der Unfallversicherung pflichtversichert sind.
+- 2. mit Zustimmung der/des selbständig Erwerbstätigen deren/dessen Ehegatte/Ehegattin, deren/dessen eingetragene Partnerin/eingetragener Partner, Kinder, Enkel, Wahl- und Stiefkinder sowie die Eltern, Großeltern, Wahl- und Stiefeltern, wenn diese in ihrem/seinem Betrieb tätig sind.
+(Anm.: Z 3 und 4 aufgehoben durch Art. 1 Z 8, BGBl. I Nr. 106/2024)
 (2) Die Selbstversicherung nach Abs. 1 beginnt mit dem auf den Beitritt folgenden Tag.
 (3) Die Selbstversicherung endet
 - 1. mit dem Wegfall ihrer Voraussetzungen;
@@ -2256,15 +2254,15 @@ Anm. 1: Art. 1 Z 17 der Novelle BGBl. I Nr. 100/2018 lautet: „In der jeweils g
 - 1. die Allgemeine Unfallversicherungsanstalt bis zu 1 vT der Erträge an Versicherungsbeiträgen,
 - 2. die Träger der Pensionsversicherung von den Erträgen an Versicherungsbeiträgen bis zu den nachstehend angeführten Tausendsätzen, und zwar
   - a) die Pensionsversicherungsanstalt bis zu 1,0 vT,
-  - b) die Versicherungsanstalt für Eisenbahnen und Bergbau bis zu 1,5 vT
+  - b) die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau bis zu 1,5 vT
 (Anm.: lit. c aufgehoben durch BGBl. I Nr. 145/2003)
 überweisen.
-(4) Die Versicherungsanstalt für Eisenbahnen und Bergbau als Träger der Unfallversicherung kann zur Auffüllung des Unterstützungsfonds einen Zuschlag zu den Unfallversicherungsbeiträgen bis zu 3 vT dieser Beiträge einheben.
+(4) Die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau als Träger der Unfallversicherung kann zur Auffüllung des Unterstützungsfonds einen Zuschlag zu den Unfallversicherungsbeiträgen bis zu 3 vT dieser Beiträge einheben.
 (5) Überweisungen nach Abs. 3 und 4 dürfen nur so weit erfolgen, daß die Mittel des Unterstützungsfonds am Ende des Geschäftsjahres
 - 1. bei den Trägern der Unfallversicherung den Betrag von 15 vT und
 - 2. bei den Trägern der Pensionsversicherung den nachstehend angeführten Tausendsatz, und zwar
   - a) bei der Pensionsversicherungsanstalt 2,0 vT,
-  - b) bei der Versicherungsanstalt für Eisenbahnen und Bergbau 3,0 vT
+  - b) bei der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau 3,0 vT
 (Anm.: lit. c aufgehoben durch BGBl. I Nr. 145/2003)
 der Erträge an Versicherungsbeiträgen nicht übersteigen.
 (6) Die Mittel des Unterstützungsfonds können in besonders berücksichtigungswürdigen Fällen, insbesondere in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des zu Unterstützenden, für Unterstützungen nach Maßgabe der hiefür vom Verwaltungsrat zu erlassenden bundesweit einheitlichen Richtlinien verwendet werden.
@@ -2342,7 +2340,7 @@ zu entsenden. Bei der Entsendung ist das Verhältnis der Finanzierungsverantwort
 (2) Nach dem Tode des Empfängers einer Versehrtenrente fallen Hinterbliebenenrenten aus der Unfallversicherung mit dem Tag an, der auf den Tod des Rentenempfängers folgt.
 (3) Pensionen aus der Pensionsversicherung fallen an:
 - 1. Hinterbliebenenpensionen fallen mit dem dem Eintritt des Versicherungsfalles folgenden Tag an, wenn der Antrag binnen sechs Monaten nach Eintritt des Versicherungsfalles gestellt wird. Wird der Antrag nach Ablauf dieser Frist gestellt, so fällt die Pension erst mit dem Tag der Antragstellung an. Ist die anspruchsberechtigte Person bei Ablauf dieser Frist minderjährig oder in ihrer Geschäftsfähigkeit eingeschränkt, so endet die Frist mit Ablauf von sechs Monaten nach dem Eintritt der Volljährigkeit oder dem Wiedererlangen der Geschäftsfähigkeit. Die Antragsfrist verlängert sich bei Waisenpensionsberechtigten um die Dauer eines Verfahrens zur Feststellung der Vaterschaft. Bei nachträglicher amtlicher Feststellung des Todestages beginnt die Antragsfrist erst mit dem Zeitpunkt dieser Feststellung. Wird für ein doppelt verwaistes Kind ein Antrag auf Waisenpension nach einem Elternteil gestellt, so ist dieser Antrag rechtswirksam für den Anspruch auf Waisenpension bzw. Waisenrente nach beiden Elternteilen und gilt für alle Pensionsversicherungsträger bzw. Unfallversicherungsträger nach diesem oder einem anderen Bundesgesetz.
-- 2. Alle übrigen Pensionen fallen mit Erfüllung der Anspruchsvoraussetzungen an, wenn sie auf einen Monatsersten fällt, sonst mit dem der Erfüllung der Voraussetzungen folgenden Monatsersten, sofern die Pension binnen einem Monat nach Erfüllung der Voraussetzungen beantragt wird. Wird der Antrag auf die Pension erst nach Ablauf dieser Frist gestellt, so fällt die Pension mit dem Stichtag an. Für den Anfall einer Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit ist zusätzlich die Aufgabe oder Karenzierung der Tätigkeit, auf Grund welcher der (die) Versicherte als invalid (berufsunfähig, dienstunfähig) gilt, erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe 3 nach § 4 des Bundespflegegeldgesetzes, BGBl. Nr. 110/1993, oder nach den Bestimmungen der Landespflegegeldgesetze. Werden dem (der) Versicherten medizinische oder berufliche Maßnahmen der Rehabilitation gewährt und sind ihm (ihr) diese Maßnahmen unter Berücksichtigung der Dauer und des Umfanges seiner (ihrer) Ausbildung sowie der von ihm (ihr) bisher ausgeübten Tätigkeit zumutbar, so fällt die Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit erst dann an, wenn durch die Rehabilitationsmaßnahmen die Wiedereingliederung des (der) Versicherten in das Berufsleben nicht bewirkt werden kann.
+- 2. Alle übrigen Pensionen fallen mit Erfüllung der Anspruchsvoraussetzungen an, wenn sie auf einen Monatsersten fällt, sonst mit dem der Erfüllung der Voraussetzungen folgenden Monatsersten, sofern die Pension binnen einem Monat nach Erfüllung der Voraussetzungen beantragt wird. Wird der Antrag auf die Pension erst nach Ablauf dieser Frist gestellt, so fällt die Pension mit dem Stichtag an. Für den Anfall einer Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit ist zusätzlich die Aufgabe oder Karenzierung der Tätigkeit, auf Grund welcher der (die) Versicherte als invalid (berufsunfähig, dienstunfähig) gilt, erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe 3 nach § 4 des Bundespflegegeldgesetzes, BGBl. Nr. 110/1993, oder nach den Bestimmungen der Landespflegegeldgesetze.
 (4) Leistungen aus der Unfallversicherung fallen, wenn innerhalb von zwei Jahren nach Eintritt des Versicherungsfalles weder der Anspruch von Amts wegen festgestellt noch ein Antrag auf Feststellung des Anspruches gestellt wurde, mit dem Tag der späteren Antragstellung bzw. mit dem Tag der Einleitung des Verfahrens an, das zur Feststellung des Anspruches führt. Wird eine Unfallmeldung innerhalb von zwei Jahren nach Eintritt des Versicherungsfalles erstattet, so gilt der Zeitpunkt des Einlangens der Unfallmeldung beim Unfallversicherungsträger als Tag der Einleitung des Verfahrens, wenn dem Versicherten zum Zeitpunkt der späteren Antragstellung oder Einleitung des Verfahrens noch ein Anspruch auf Rentenleistungen zusteht. Wird für ein doppelt verwaistes Kind ein Antrag auf Waisenrente nach einem Elternteil gestellt, so ist dieser Antrag rechtswirksam für den Anspruch auf Waisenrente bzw. Waisenpension nach beiden Elternteilen und gilt für alle Unfallversicherungsträger bzw. Pensionsversicherungsträger nach diesem oder einem anderen Bundesgesetz.
 (5) Entfällt für eine Leistung aufgrund der Bestimmung des § 235 Abs. 3 lit. c die Wartezeit, so fällt diese Leistung frühestens mit dem Tag der Entlassung des Versicherten aus dem Präsenz- oder Ausbildungsdienst an.
 (6) Bei einer Entziehung des Rehabilitationsgeldes nach § 99 Abs. 3 Z 1 lit. b sublit. dd fallen die Leistungen aus dem Versicherungsfall der geminderten Arbeitsfähigkeit ohne weitere Antragstellung mit dem Stichtag an, wobei Stichtag im Sinne des § 223 Abs. 2 der der Wirksamkeit der Entziehung folgende Tag ist und die Wartezeit (§ 236) als erfüllt gilt. Abs. 3 Z 2 dritter Satz ist anzuwenden.
@@ -2373,7 +2371,7 @@ zu entsenden. Bei der Entsendung ist das Verhältnis der Finanzierungsverantwort
 
 **Ruhen der Leistungsansprüche bei Haft und Auslandsaufenthalt**
 § 89. (1) Die Leistungsansprüche ruhen
-- 1. in der Kranken-, Unfall- und Pensionsversicherung, solange der Anspruchsberechtigte oder sein Angehöriger (§ 123), für den die Leistung gewährt wird, eine Freiheitsstrafe verbüßt oder im Fall des § 21 Abs. 2 des Strafgesetzbuches (StGB), BGBl. Nr. 60/1974, in einem forensisch-therapeutischen Zentrum oder in den Fällen der §§ 22 und 23 StGB in einer der dort genannten Anstalten untergebracht ist;
+- 1. in der Kranken-, Unfall- und Pensionsversicherung, solange der Anspruchsberechtigte oder sein Angehöriger (§ 123), für den die Leistung gewährt wird, im In- oder Ausland eine Freiheitsstrafe verbüßt oder im Fall des § 21 Abs. 2 des Strafgesetzbuches (StGB), BGBl. Nr. 60/1974, in einem forensisch-therapeutischen Zentrum oder in den Fällen der §§ 22 und 23 StGB in einer der dort genannten Anstalten untergebracht ist;
 - 2. in der Krankenversicherung überdies für die Dauer der Untersuchungshaft;
 - 3. in der Kranken- und Unfallversicherung hinsichtlich der Geldleistungen – mit Ausnahme der Versehrtenrenten (§§ 203 bis 205a, 207 und 210) und der Hinterbliebenenrenten (§§ 215 bis 220) – solange sich die anspruchsberechtigte Person im Ausland aufhält.
 (2) Das Ruhen von Renten(Pensions)ansprüchen aus der Unfallversicherung und aus der Pensionsversicherung nach Abs. 1 tritt nicht ein, wenn die Freiheitsstrafe oder die Anhaltung nicht länger als einen Monat währt.
@@ -2868,7 +2866,7 @@ gewährt werden.
 - 3. aus dem Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit oder der geminderten Arbeitsfähigkeit: Krankengeld (§§ 138 bis 143) oder Rehabilitationsgeld (§ 143a);
 - 3a. aus dem Versicherungsfall der Wiedereingliederung nach langem Krankenstand: Wiedereingliederungsgeld (§ 143d);
 - 4. aus dem Versicherungsfall der Mutterschaft:
-  - a) ärztlicher Beistand, Hebammenbeistand sowie Beistand durch diplomierte Kinderkranken- und Säuglingsschwestern (§ 159);
+  - a) ärztlicher Beistand, Hebammenbeistand sowie Beistand durch Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege (§ 159);
   - b) Heilmittel und Heilbehelfe (§ 160);
   - c) Pflege in einer Krankenanstalt (§ 161);
   - d) Wochengeld (§ 162).
@@ -2888,7 +2886,7 @@ gewährt werden.
 - 1. im Versicherungsfall der Krankheit mit dem Beginn der Krankheit, das ist ein regelwidriger Körper- oder Geisteszustand, der die Krankenbehandlung notwendig macht;
 - 2. im Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit mit dem Beginn der durch eine Krankheit im Sinne der Z. 1 herbeigeführten Arbeitsunfähigkeit;
 - 2a. im Versicherungsfall der Wiedereingliederung nach langem Krankenstand mit dem tatsächlichen Beginn der Wiedereingliederungsteilzeit nach § 13a AVRAG;
-- 3. im Versicherungsfall der Mutterschaft mit dem Beginn der achten Woche vor der voraussichtlichen Entbindung; wenn aber die Entbindung vor diesem Zeitpunkt erfolgt, mit der Entbindung; ist der Tag der voraussichtlichen Entbindung nicht festgestellt worden, mit dem Beginn der achten Woche vor der Entbindung. Darüber hinaus gilt der Versicherungsfall der Mutterschaft bei Dienstnehmerinnen und Bezieherinnen einer Leistung nach dem AlVG oder KBGG in jenem Zeitpunkt und für jenen Zeitraum als eingetreten, in dem im Einzelfall bei Dienstnehmerinnen nach § 4 Abs. 2 auf Grund eines fachärztlichen, arbeitsinspektionsärztlichen oder amtsärztlichen, bei Dienstnehmerinnen nach § 4 Abs. 4 auf Grund eines fachärztlichen oder amtsärztlichen Zeugnisses nachgewiesen wird, dass das Leben oder die Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre. Der Versicherungsfall der Mutterschaft gilt auch mit Beginn eines Beschäftigungsverbotes nach § 13a Abs. 5 Tabakgesetz als eingetreten.
+- 3. im Versicherungsfall der Mutterschaft mit dem Beginn der achten Woche vor der voraussichtlichen Entbindung; wenn aber die Entbindung vor diesem Zeitpunkt erfolgt, mit der Entbindung; ist der Tag der voraussichtlichen Entbindung nicht festgestellt worden, mit dem Beginn der achten Woche vor der Entbindung. Darüber hinaus gilt der Versicherungsfall der Mutterschaft bei Dienstnehmerinnen und Bezieherinnen einer Leistung nach dem AlVG oder KBGG in jenem Zeitpunkt und für jenen Zeitraum als eingetreten, in dem im Einzelfall bei Dienstnehmerinnen nach § 4 Abs. 2 auf Grund eines fachärztlichen, arbeitsinspektionsärztlichen oder amtsärztlichen, bei Dienstnehmerinnen nach § 4 Abs. 4 auf Grund eines fachärztlichen oder amtsärztlichen Zeugnisses nachgewiesen wird, dass das Leben oder die Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre.
 (Anm.: Z 4 aufgehoben durch BGBl. Nr. 609/1987)
 
 ## § 120a
@@ -3184,7 +3182,7 @@ durch einen Klinischen Psychologen oder eine Klinische Psychologin nach § 25 Ab
 - b) die sonstigen Mittel, die zur Beseitigung oder Linderung der Krankheit oder zur Sicherung des Heilerfolges dienen.
 (2) Die Kosten der Heilmittel werden vom Träger der Krankenversicherung durch Abrechnung mit den Apotheken übernommen. Die Apotheken übermitteln zum Zweck der Versorgungsforschung auch die der Abrechnung entsprechenden Daten, wenn keine Abrechnung des Heilmittels mit dem Träger der Krankenversicherung erfolgt, da die Rezeptgebühr nach Abs. 3 höher ist als der sonst der Krankenversicherung (inklusive Umsatzsteuer) verrechnete Preis.
 (3) Für jedes auf einem Rezept verordnete und auf Rechnung des Versicherungsträgers bezogene Heilmittel ist, soweit im Folgenden nichts anderes bestimmt wird, eine Rezeptgebühr in der Höhe von 4,35 € (Anm. 1) zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. Der vervielfachte Betrag ist auf fünf Cent zu runden. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle auf Rechnung des Versicherungsträgers zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
-(4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden. Der Versicherungsträger hat für diese Fälle besondere Rezeptvordrucke aufzulegen, die mit dem Vermerk „rezeptgebührenfrei“ zu versehen sind.
+(4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden.
 (5) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten nach Maßgabe der vom Dachverband hiezu erlassenen Richtlinien von der Einhebung der Rezeptgebühr abzusehen.
 (6) Der Versicherungsträger hat von der Einhebung der Rezeptgebühr auch bei Erreichen der in den Richtlinien nach § 30a Abs. 1 Z 15 vorgesehenen Obergrenze abzusehen.
 (_______________
@@ -3192,7 +3190,8 @@ Anm. 1: gemäß BGBl. II Nr. 348/2019 für 2020: 6,30 €
 gemäß BGBl. II Nr. 576/2020 für 2021: 6,50 €
 gemäß BGBl. II Nr. 590/2021 für 2022: 6,65 €
 gemäß BGBl. II Nr. 459/2022 für 2023: 6,85 €
-gemäß BGBl. II Nr. 407/2023 für 2024: 7,10 €)
+gemäß BGBl. II Nr. 407/2023 für 2024: 7,10 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 7,55 €)
 
 ## § 137
 <!-- {"label":"§ 137","id":"NOR40061065","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
@@ -3557,8 +3556,8 @@ für 2026: 26,87 €)
 - 2. Unterbringung in Kuranstalten zur Verhinderung
   - a) einer unmittelbar drohenden Krankheit,
   - b) der Verschlimmerung einer bestehenden Krankheit;
-- 3. die Übernahme der Reisekosten in den Fällen der Z 1 bis 3 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen.
-(3) Werden Versicherte (Angehörige) für Rechnung des Krankenversicherungsträgers in einer der in Abs. 2 Z 1 bis 3 angeführten Einrichtungen (ausgenommen die Fälle der Zuschussgewährung durch den Krankenversicherungsträger) untergebracht, so haben diese eine Zuzahlung zu leisten, deren Höhe sich nach § 154a Abs. 7 zweiter bis vierter Satz richtet. Sie ist sogleich bei Antritt des Aufenthaltes im Voraus an den Krankenversicherungsträger zu leisten.
+- 3. die Übernahme der Reisekosten in den Fällen der Z 1 und 2 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen.
+(3) Werden Versicherte (Angehörige) für Rechnung des Krankenversicherungsträgers in einer der in Abs. 2 Z 1 und 2 angeführten Einrichtungen (ausgenommen die Fälle der Zuschussgewährung durch den Krankenversicherungsträger) untergebracht, so haben diese eine Zuzahlung zu leisten, deren Höhe sich nach § 154a Abs. 7 zweiter bis vierter Satz richtet. Sie ist sogleich bei Antritt des Aufenthaltes im Voraus an den Krankenversicherungsträger zu leisten.
 (4) Die Maßnahmen zur Festigung der Gesundheit können auch nach Maßgabe der vom Dachverband hiezu erlassenen Richtlinien (§ 30a Abs. 1 Z 28) durch Gewährung von Zuschüssen für Landaufenthalt und Aufenthalt in Kurorten bzw. Kuranstalten erbracht werden.
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 676/1991)
 
@@ -3595,8 +3594,8 @@ für 2026: 26,87 €)
 ## § 159
 <!-- {"label":"§ 159","id":"NOR40264348","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
-**Ärztlicher Beistand, Hebammenbeistand und Beistand durch diplomierte Kinderkranken- und Säuglingsschwestern**
-§ 159. Ärztlicher Beistand, Hebammenbeistand und Beistand durch diplomierte Kinderkranken- und Säuglingsschwestern werden in entsprechender Anwendung der §§ 134 und 135 gewährt. Hat die Anspruchsberechtigte nicht die Vertragspartner (§ 338) oder die eigenen Einrichtungen (Vertragseinrichtungen) des Versicherungsträgers in Anspruch genommen, so gebührt ihr Kostenersatz gemäß § 131.
+**Ärztlicher Beistand, Hebammenbeistand und Beistand durch Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege**
+§ 159. Ärztlicher Beistand, Hebammenbeistand und Beistand durch Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die eine Spezialisierung in Kinder- und Jugendlichenpflege nach § 17 Abs. 2 Z 1 GuKG haben, werden in entsprechender Anwendung der §§ 134 und 135 gewährt. Hat die Anspruchsberechtigte nicht die Vertragspartner/innen (§ 338) oder die eigenen Einrichtungen (Vertragseinrichtungen) des Versicherungsträgers in Anspruch genommen, so gebührt ihr Kostenersatz nach § 131.
 
 ## § 160
 <!-- {"label":"§ 160","id":"NOR12093647","since":"1956-01-01"} -->
@@ -4333,14 +4332,14 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 <!-- {"label":"§ 216","id":"NOR40264350","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Rente für hinterbliebene eingetragene Partner/Partnerinnen**
-§ 216. Die Bestimmungen über die Witwen(Witwer)rente nach den §§ 215, 215a, 217 und 220 sind auf hinterbliebene eingetragene Partner/Partnerinnen und eingetragene Partnerschaften nach dem EPG sinngemäß anzuwenden.
+§ 216. Die Bestimmungen über die Witwen(Witwer)rente nach den §§ 215, 215a, 217 und 220 sind auf hinterbliebene eingetragene Partner/Partnerinnen und eingetragene Partnerschaften nach dem EPG sinngemäß anzuwenden. Für den Anspruch auf Witwen(Witwer)rente sind Zeiten der eingetragenen Partnerschaft nach dem EPG und Zeiten der Ehe mit ein und derselben Person zusammenzurechnen.
 
 ## § 217
 <!-- {"label":"§ 217","id":"NOR40264351","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Eheschließung nach dem Eintritt des Versicherungsfalles.**
 § 217. (1) Die Witwe (der Witwer) hat keinen Anspruch auf Rente, wenn die Ehe erst nach dem Eintritt des Versicherungsfalles geschlossen worden und der Tod innerhalb des ersten Jahres der Ehe eingetreten ist, es sei denn,
-- 1. daß in dieser Ehe ein Kind geboren oder durch die Ehe legitimiert wurde oder
+- 1. daß in dieser Ehe ein Kind oder vor der Eheschließung ein gemeinsames Kind geboren wurde oder
 - 2. daß die Witwe sich im Zeitpunkt des Todes des Versicherten erwiesenermaßen im Zustand der Schwangerschaft befunden hat.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 139/2013)
 
@@ -4437,7 +4436,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
   - a) von jenem Tag einer die Pflichtversicherung begründenden Beschäftigung oder eines Lehr- oder Ausbildungsverhältnisses an, ab dem für diese Zeiten das Recht auf Feststellung der Verpflichtung zur Zahlung von Beiträgen noch nicht verjährt war (§ 68 Abs. 1),
   - b) sonst von jenem Tag einer die Pflichtversicherung begründenden Beschäftigung oder eines Lehr- oder Ausbildungsverhältnisses an, ab dem für diese Zeiten verjährte Beiträge wirksam (§ 230) nachentrichtet worden sind (§ 68a);
 - 2. Zeiten einer Pflichtversicherung in der Pensionsversicherung auf Grund einer selbständigen Erwerbstätigkeit (§ 4 Abs. 3 in der am 31. Dezember 1999 geltenden Fassung), sofern die Beiträge wirksam (§ 230) entrichtet worden sind;
-- 2a. Zeiten einer Pflichtversicherung in der Pensionsversicherung nach § 8 Abs. 1 Z 2 lit. a bis g und j dieses Bundesgesetzes und nach Art. II Abschnitt 2a AlVG, für die der Bund, das Bundesministerium für Landesverteidigung und Sport, das Arbeitsmarktservice oder ein öffentlicher Fonds Beiträge zu zahlen hat;
+- 2a. Zeiten einer Pflichtversicherung in der Pensionsversicherung nach § 8 Abs. 1 Z 2 lit. a bis g sowie j und k dieses Bundesgesetzes und nach Art. II Abschnitt 2a AlVG, für die der Bund, das Bundesministerium für Landesverteidigung und Sport, das Arbeitsmarktservice oder ein öffentlicher Fonds Beiträge zu zahlen hat;
 - 3. Zeiten einer freiwilligen Versicherung, wenn die Beiträge innerhalb von zwölf Monaten nach Ablauf des Beitragszeitraumes, für den sie gelten sollen, oder auf Grund einer nachträglichen Selbstversicherung nach § 18 oder § 18a in Verbindung mit § 669 Abs. 3 wirksam (§ 230) entrichtet worden sind;
 - 4. Zeiten einer pensionsversicherungsfreien Beschäftigung, für die ein Überweisungsbetrag an einen Versicherungsträger geleistet worden ist;
 - 5. Zeiten, für die ein Überweisungsbetrag oder erstattete Beiträge nach § 311 dieses Bundesgesetzes, nach § 175 des Gewerblichen Sozialversicherungsgesetzes bzw. nach § 167 des Bauern-Sozialversicherungsgesetzes zurückgezahlt worden sind, sofern diese Zeiten in dem Überweisungsbetrag bzw. bei der Erstattung der Beiträge als Beitragszeiten im Sinne dieses Bundesgesetzes berücksichtigt worden waren, sowie Zeiten, für die aus Anlaß der Aufnahme in das pensionsversicherungsfreie Dienstverhältnis vom Dienstnehmer an den Dienstgeber ein besonderer Pensionsbeitrag geleistet worden ist, sofern für diese Zeiten ein Überweisungsbetrag nach § 311 geleistet worden ist;
@@ -4515,7 +4514,7 @@ Die dem eingezahlten Betrag entsprechenden Versicherungszeiten werden mit seinem
 - 5. die Wahlkinder;
 - 6. die Pflegekinder, sofern die Übernahme der unentgeltlichen Pflege nach dem 31. Dezember 1987 erfolgte.
 (3) Liegt die Geburt (Annahme an Kindes Statt, Übernahme der unentgeltlichen Pflege des Kindes) eines weiteren Kindes vor dem Ablauf der 48-Kalendermonate-Frist (60-Kalendermonate-Frist), so erstreckt sich diese nur bis zu dieser neuerlichen Geburt (Annahme an Kindes Statt, Übernahme der unentgeltlichen Pflege des Kindes); endet die Erziehung des weiteren Kindes (Abs. 1) vor Ablauf dieser 48-Kalendermonate-Frist (60-Kalendermonate-Frist), sind die folgenden Kalendermonate bis zum Ablauf wieder zu zählen.
-(4) Anspruch für ein und dasselbe Kind besteht in den jeweiligen Zeiträumen nur für die Person, die das Kind tatsächlich und überwiegend erzogen hat. Für die Zuordnung zum jeweiligen Elternteil gelten die Abs. 5, 6 und 7.
+(4) Anspruch für ein und dasselbe Kind besteht in den jeweiligen Zeiträumen nur für die Person, die das Kind tatsächlich und überwiegend erzogen hat. Für die Zuordnung zum jeweiligen Elternteil gelten die Abs. 5 und 6.
 (5) Für den Elternteil,
 - 1. der im maßgeblichen Zeitraum Kinderbetreuungsgeld, Karenzgeld, Sondernotstandshilfe oder eine Leistung nach dem Betriebshilfegesetz bezogen hat, oder
 - 2. der im maßgeblichen Zeitraum nicht der Pflichtversicherung in der Pensionsversicherung unterlag, während der andere Elternteil in der Pensionsversicherung pflichtversichert war,
@@ -4989,7 +4988,7 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 - 1. sich in einer Schul- oder Berufsausbildung befindet, die seine Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Kindeseigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, verlängert sich nur dann, wenn für sie
   - a) entweder Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967 bezogen wird oder
   - b) zwar keine Familienbeihilfe bezogen wird, sie jedoch ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967 in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992 betreiben;
-- 2. als Teilnehmer/in des Freiwilligen Sozialjahres, des Freiwilligen Umweltschutzjahres, des Gedenkdienstes oder des Friedens- und Sozialdienstes im Ausland tätig ist, längstens bis zur Vollendung des 27. Lebensjahres;
+- 2. als Teilnehmer/in des Freiwilligen Sozialjahres, des Freiwilligen Umweltschutzjahres, des Gedenkdienstes oder des Friedens- und Sozialdienstes im Ausland nach den Abschnitten 2 bis 4 des Freiwilligengesetzes, BGBl. I Nr. 17/2012, tätig ist, längstens bis zur Vollendung des 27. Lebensjahres;
 - 3. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z 1 oder des in Z 2 genannten Zeitraumes infolge Krankheit oder Gebrechens erwerbsunfähig ist.
 (3) Die Kindeseigenschaft nach Abs. 2 Z 3, die wegen Ausübung einer die Pflichtversicherung begründenden Erwerbstätigkeit weggefallen ist, lebt mit Beendigung dieser Erwerbstätigkeit wieder auf, wenn Erwerbsunfähigkeit infolge Krankheit oder Gebrechens weiterhin vorliegt.
 
@@ -5145,7 +5144,7 @@ für 2026: 3 199,99 €)
 - 3. wenn der überlebende Ehegatte bei Eintritt des Versicherungsfalles des Todes des (der) Versicherten das 35. Lebensjahr bereits vollendet hat und die Ehe in einem Zeitpunkt geschlossen wurde, in dem der Ehegatte bereits das 65. Lebensjahr (die Ehegattin bereits das 60. Lebensjahr) überschritten und keinen bescheidmäßig zuerkannten Anspruch auf eine in Z 2 bezeichnete Pension hatte, es wäre denn, daß die Ehe zwei Jahre gedauert hat.
 Wäre der überlebende Ehegatte im Zeitpunkt des Ablaufs der Frist, für die die Pension zuerkannt wurde, in sinngemäßer Anwendung der §§ 254 Abs. 1 Z 1 und 255 Abs. 3 als invalid anzusehen und wurde die Weitergewährung der Pension spätestens innerhalb von drei Monaten nach deren Wegfall beantragt, so ist die Pension für die weitere Dauer der Invalidität zuzuerkennen. Der Anspruch auf eine befristet zuerkannte bzw. für die Dauer der Invalidität weitergewährte Witwen(Witwer)pension erlischt ohne weiteres Verfahren, wenn sich der Bezieher (die Bezieherin) einer solchen Pension wiederverehelicht.
 (3) Abs. 2 gilt nicht,
-- 1. wenn in der Ehe ein Kind geboren oder durch die Ehe ein Kind legitimiert wurde oder die Witwe sich im Zeitpunkt des Todes des Ehegatten erwiesenermaßen im Zustand der Schwangerschaft befunden hatte oder in diesem Zeitpunkt dem Haushalt der Witwe (des Witwers) ein Kind des (der) Verstorbenen angehörte, das Anspruch auf Waisenpension hat;
+- 1. wenn in der Ehe ein Kind oder vor der Eheschließung ein gemeinsames Kind geboren wurde oder die Witwe sich im Zeitpunkt des Todes des Ehegatten erwiesenermaßen im Zustand der Schwangerschaft befunden hatte oder in diesem Zeitpunkt dem Haushalt der Witwe (des Witwers) ein Kind des (der) Verstorbenen angehörte, das Anspruch auf Waisenpension hat;
 - 2. wenn die Ehe vor dem 12. Juni 1949 geschlossen worden ist;
 - 3. wenn die Ehe von Personen geschlossen wurde, die bereits früher miteinander verheiratet gewesen sind und bei Fortdauer der früheren Ehe der Witwen(Witwer)pensionsanspruch nicht ausgeschlossen gewesen wäre.
 (4) Die Pension nach Abs. 1 gebührt nach Maßgabe der Abs. 2 und 3 auch
@@ -5157,6 +5156,7 @@ deren (dessen) Ehe mit dem (der) Versicherten für nichtig erklärt, aufgehoben 
 - c) auf Grund einer vor Auflösung (Nichtigerklärung) der Ehe eingegangenen vertraglichen Verpflichtung,
 - d) regelmäßig zur Deckung des Unterhaltsbedarfs ab einem Zeitpunkt nach der Rechtskraft der Scheidung bis zu seinem (ihrem) Tod, mindestens während der Dauer des letzten Jahres vor seinem (ihrem) Tod, wenn die Ehe mindestens zehn Jahre gedauert hat,
 sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
+(5) Für den Anspruch auf Witwen(Witwer)pension sind Zeiten der eingetragenen Partnerschaft nach dem EPG und Zeiten der Ehe mit ein und derselben Person zusammenzurechnen.
 
 ## § 259
 <!-- {"label":"§ 259","id":"NOR40154323","since":"2013-08-01","amended_by":"BGBl. I Nr. 139/2013"} -->
@@ -5866,12 +5866,12 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 (2) Als Maßnahmen im Sinne des Abs. 1 kommen insbesondere in Frage:
 - 1. Aufenthalt in Kurorten bzw. Kuranstalten oder Zuschüsse zu einem solchen nach Maßgabe der vom Dachverband hiezu erlassenen Richtlinien (§ 30a Abs. 1 Z 28);
 - 2. Unterbringung in Krankenanstalten, die vorwiegend der Rehabilitation dienen;
-- 3. die Übernahme der Reise- und Transportkosten in den Fällen der Z 1 bis 4 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen.
+- 3. die Übernahme der Reise- und Transportkosten in den Fällen der Z 1 und 2 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen.
 § 155 Abs. 3 gilt entsprechend.
 (3) Die Pensionsversicherungsträger können Krankenanstalten, die vorwiegend der Rehabilitation dienen, für diagnostische Zwecke zugänglich machen.
 (4) Die Pensionsversicherungsträger können Maßnahmen der Gesundheitsvorsorge auch Angehörigen (§ 123) eines Versicherten gewähren, sofern die Gefahr einer tuberkulösen Erkrankung besteht.
 (5) Der Pensionsversicherungsträger kann die Durchführung von Maßnahmen der Gesundheitsvorsorge einem Krankenversicherungsträger übertragen. Er hat dem Krankenversicherungsträger die ausgewiesenen tatsächlichen Kosten zu ersetzen.
-(6) Werden Versicherte (PensionsbezieherInnen) für Rechnung des Pensionsversicherungsträgers in einer der in Abs. 2 Z 1 bis 4 angeführten Einrichtungen (ausgenommen die Fälle der Zuschussgewährung durch den Pensionsversicherungsträger) untergebracht, so haben diese eine Zuzahlung zu leisten, deren Höhe sich nach § 154a Abs. 7 zweiter bis vierter Satz richtet. Sie ist sogleich bei Antritt des Aufenthaltes im Voraus an den Pensionsversicherungsträger zu leisten.
+(6) Werden Versicherte (PensionsbezieherInnen) für Rechnung des Pensionsversicherungsträgers in einer der in Abs. 2 Z 1 und 2 angeführten Einrichtungen (ausgenommen die Fälle der Zuschussgewährung durch den Pensionsversicherungsträger) untergebracht, so haben diese eine Zuzahlung zu leisten, deren Höhe sich nach § 154a Abs. 7 zweiter bis vierter Satz richtet. Sie ist sogleich bei Antritt des Aufenthaltes im Voraus an den Pensionsversicherungsträger zu leisten.
 
 ## § 307e
 <!-- {"label":"§ 307e","id":"NOR40021994","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
@@ -6155,7 +6155,7 @@ gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, wenn sie im Über
 <!-- {"label":"§ 327","id":"NOR40264359","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Ersatzleistungen aus der Pensionsversicherung.**
-§ 327. Aus den Renten der Pensionsversicherung gebührt dem Träger der Sozialhilfe Ersatz für jede Leistung der Sozialhilfe im Sinne des § 324, für die nicht schon ein Ersatzanspruch nach § 325 oder nach § 326 besteht. Andere Leistungen der Pensionsversicherung als die Renten dürfen zur Befriedigung des Ersatzanspruches nicht herangezogen werden.
+§ 327. Aus den Renten und dem Übergangsgeld nach § 306 der Pensionsversicherung gebührt dem Träger der Sozialhilfe Ersatz für jede Leistung der Sozialhilfe im Sinne des § 324, für die nicht schon ein Ersatzanspruch nach § 325 oder nach § 326 besteht. Andere Leistungen der Pensionsversicherung als die Renten und das Übergangsgeld nach § 306 dürfen zur Befriedigung des Ersatzanspruches nicht herangezogen werden.
 
 ## § 328
 <!-- {"label":"§ 328","id":"NOR12093866","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
@@ -6434,7 +6434,7 @@ Die gekündigte Primärversorgungseinheit kann innerhalb von zwei Wochen die Kü
 - 9. der Kündigung des Einzelvertrages mit einem oder mehreren anderen Krankenversicherungsträgern nach diesem oder einem anderen Bundesgesetz.
 In den Fällen der Z 4 bis 7 kann eine Vertrags-Gruppenpraxis das Erlöschen des Einzelvertrages verhindern, wenn sie innerhalb von vier Wochen ab Rechtskraft der gerichtlichen Entscheidung oder nach Ablauf des jeweiligen Kalendervierteljahres, in welchem die Altersgrenze erreicht wurde, den betroffenen Gesellschafter aus der Vertrags-Gruppenpraxis ausschließt. Die Wiederaufnahme eines ausgeschlossenen Gesellschafters in eine Vertrags-Gruppenpraxis kann nur mit Zustimmung der zuständigen Sozialversicherungsträger erfolgen. Die Rechtsfolge des Erlöschens des Einzelvertrages nach Z 4 und 5 kann nicht nach § 44 Abs. 2 StGB nachgesehen werden. Im Fall der Z 9 erlischt das Vertragsverhältnis zu dem Zeitpunkt, zu dem die Nachbesetzung der gekündigten Planstelle erfolgt.
 (2a) Ein zum Zeitpunkt der Erlassung einer Verordnung nach § 23 G-ZG bestehendes Vertragsverhältnis nach Abs. 2 mit einem Vertragsarzt/einer Vertragsärztin bleibt durch die Erlassung einer solchen Verordnung unberührt.
-(3) Der Träger der Krankenversicherung ist zur Auflösung des Vertragsverhältnisses mit einem Vertragsarzt oder mit einer Vertrags-Gruppenpraxis verpflichtet, wenn der Arzt oder ein Gesellschafter einer Vertrags-Gruppenpraxis die Staatsbürgerschaft eines Mitgliedstaates des Europäischen Wirtschaftsraumes oder die Berechtigung zur Ausübung des ärztlichen Berufes verliert oder wenn ihm diese Berechtigung von Anfang an fehlte oder wenn im Einvernehmen mit der zuständigen Ärztekammer festgestellt wird, dass die Voraussetzungen, die zur Bestellung des Vertragsarztes oder der Vertrags-Gruppenpraxis erforderlich sind, von Anfang an nicht gegeben waren. Abs. 2 letzter Satz gilt sinngemäß.
+(3) Der Träger der Krankenversicherung ist zur Auflösung des Vertragsverhältnisses mit einer Vertragsärztin/einem Vertragsarzt oder mit einer Vertrags-Gruppenpraxis verpflichtet, wenn die Ärztin/der Arzt oder eine Gesellschafterin/ein Gesellschafter einer Vertrags-Gruppenpraxis die Berechtigung zur Ausübung des ärztlichen Berufes verliert oder wenn ihr/ihm diese Berechtigung von Anfang an fehlte oder wenn im Einvernehmen mit der zuständigen Ärztekammer festgestellt wird, dass die Voraussetzungen, die zur Bestellung der Vertragsärztin/des Vertragsarztes oder der Vertrags-Gruppenpraxis erforderlich sind, von Anfang an nicht gegeben waren. Die Verpflichtung zur Auflösung des Vertragsverhältnisses mit einer Vertrags-Gruppenpraxis besteht nicht, wenn diese die/den betroffene/n Gesellschafter/in binnen vier Wochen ab Eintritt des Auflösungsgrundes aus der Vertrags- Gruppenpraxis ausschließt. Die Wiederaufnahme eines ausgeschlossenen Gesellschafters in eine Vertrags-Gruppenpraxis kann nur mit Zustimmung der zuständigen Sozialversicherungsträger erfolgen.
 (4) Das Vertragsverhältnis kann unbeschadet der Bestimmungen der Abs. 2 und 3 von beiden Teilen unter Einhaltung einer dreimonatigen Kündigungsfrist zum Ende eines Kalendervierteljahres gekündigt werden. Der Krankenversicherungsträger kann nur wegen wiederholter nicht unerheblicher oder wegen schwerwiegender Vertrags- oder Berufspflichtverletzungen unter Angabe der Gründe schriftlich kündigen. Der gekündigte Arzt/die gekündigte Ärztin oder die gekündigte Vertrags-Gruppenpraxis kann innerhalb von zwei Wochen die Kündigung bei der Landesschiedskommission mit Einspruch anfechten. Die Landesschiedskommission hat innerhalb von sechs Monaten nach Einlangen des Einspruches über diesen zu entscheiden. Der Einspruch hat bis zum Tag der Entscheidung der Landesschiedskommission aufschiebende Wirkung. Eine Vertrags-Gruppenpraxis kann die Kündigung des Einzelvertrages abwenden, wenn sie innerhalb von acht Wochen ab Rechtskraft der Kündigung jenen Gesellschafter/jene Gesellschafterin, der/die ausschließlich den jeweiligen Kündigungsgrund gesetzt hat, aus der Vertrags-Gruppenpraxis ausschließt. Eine vom gekündigten Arzt/von der gekündigten Ärztin (von der gekündigten Gruppenpraxis) eingebrachte Beschwerde an das Bundesverwaltungsgericht hat ohne Zustimmung des Krankenversicherungsträgers keine aufschiebende Wirkung.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 61/2010)
 
@@ -7353,7 +7353,12 @@ Die Versicherungsvertreter/innen nach Z 1, die zugleich Mitglieder des Verwaltun
 <!-- {"label":"§ 431","id":"NOR40264366","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Angelobung der Versicherungsvertreter/innen**
-§ 431. Die Obmänner/Obfrauen und ihre Stellvertreter/innen, die Vorsitzenden der Hauptversammlung sowie der Landesstellenausschüsse und ihre Stellvertreter/innen sind von der Aufsichtsbehörde, die übrigen Versicherungsvertreter/innen vom Obmann/von der Obfrau bzw. vom vorläufigen Verwalter/von der vorläufigen Verwalterin anzugeloben und dabei nachweislich auf ihre Pflichten nach § 424 hinzuweisen.
+§ 431. (1) Die Obmänner/Obfrauen und ihre Stellvertreter/innen, die Vorsitzenden der Hauptversammlung sowie der Landesstellenausschüsse und ihre Stellvertreter/innen sind von der Aufsichtsbehörde anzugeloben und dabei nachweislich auf ihre Pflichten nach § 424 hinzuweisen.
+(2) Für die übrigen Versicherungsvertreter/innen gilt Abs. 1 mit der Maßgabe, dass diese
+- 1. im Verwaltungsrat vom Obmann/von der Obfrau,
+- 2. in der Hauptversammlung vom/von der Vorsitzenden der Hauptversammlung,
+- 3. in den Landesstellenausschüssen vom/von der Vorsitzenden des Landesstellenausschusses
+bzw. vom vorläufigen Verwalter/von der vorläufigen Verwalterin anzugeloben sind.
 
 ## § 432
 <!-- {"label":"§ 432","id":"NOR40211157","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -7488,6 +7493,7 @@ nur dann fassen, wenn ein Bedarf für das jeweilige Bauvorhaben besteht. Die Bed
 § 441c. (1) Der Konferenz obliegt die Besorgung aller Aufgaben des Dachverbandes, die nicht ausdrücklich der Hauptversammlung zugewiesen sind. Sie vertritt den Dachverband nach außen.
 (2) Die Konferenz kann unter Aufrechterhaltung ihrer eigenen Verantwortlichkeit die Besorgung bestimmter laufender Angelegenheiten dem Büro des Dachverbandes übertragen; § 432 Abs. 1 letzter Satz ist sinngemäß anzuwenden.
 (3) Die Konferenz hat einen Jahresbericht des Dachverbandes und der bei ihm errichteten Fonds zu erstellen, der aus dem Rechnungsabschluss und den statistischen Nachweisungen besteht.
+(4) Beschlüsse der Konferenz über die Erstellung von Dienstpostenplänen (§ 460 Abs. 1), soweit sie sich auf die Gehaltsgruppen F (Höherer Dienst) und G (Leitender Dienst) der Dienstordnung A für die Angestellten bei den Sozialversicherungsträgern Österreichs (DO. A) erstrecken, bedürfen der Genehmigung durch die Aufsichtsbehörde im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 441d
 <!-- {"label":"§ 441d","id":"NOR40211166","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -7573,8 +7579,8 @@ Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkann
 <!-- {"label":"§ 447","id":"NOR40264369","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Genehmigung zu Veränderungen von Vermögensbeständen**
-§ 447. (1) Beschlüsse der Verwaltungskörper über Veränderungen im Bestand von Liegenschaften, insbesondere über deren Erwerbung, Belastung oder Veräußerung, oder über die Errichtung oder Erweiterung von Gebäuden bedürfen zu ihrer Wirksamkeit der Genehmigung des Bundesministers/der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz. Das gleiche gilt für den Umbau von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist.
-(1a) Beschlüsse der Verwaltungskörper über den Abschluss von Bestandverträgen bedürfen zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz.
+§ 447. (1) Beschlüsse der Verwaltungskörper über Veränderungen im Bestand von Liegenschaften, insbesondere über deren Erwerbung, Belastung oder Veräußerung, oder über die Errichtung oder Erweiterung von Gebäuden bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen. Das gleiche gilt für den Umbau von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist.
+(1a) Beschlüsse der Verwaltungskörper über den Abschluss von Bestandverträgen bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen.
 (2) Die Genehmigung gemäß Abs. 1 ist nicht erforderlich,
 - 1. wenn dem Beschluß ein Betrag zugrunde liegt, der das Dreitausendfache der Höchstbeitragsgrundlage gemäß § 45 Abs. 1 nicht übersteigt, oder
 - 2. wenn Erhaltungs- oder Instandsetzungsarbeiten mit genehmigungspflichtigen Vorhaben in keinem ursächlichen Zusammenhang stehen.
@@ -7981,9 +7987,9 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (1a) Der Dachverband und die Krankenversicherungsträger sind berechtigt, zur Unterstützung der Ausbildung von Turnusärztinnen und ärzten nach den §§ 12 und 12a des Ärztegesetzes 1998 befristete Ausbildungsverhältnisse im Rahmen eines Dienstverhältnisses einzugehen. Diese Dienstverhältnisse sind im Dienstpostenplan nicht zu berücksichtigen.
 (2) Am 31. Dezember 1993 bereits bestehende Sonderverträge über die Höhe einer Leitungszulage bleiben unberührt.
 (3) Die Bediensteten der Versicherungsträger (des Dachverbandes) unterstehen dienstlich dem Verwaltungsrat (der Konferenz). Der Obmann/Die Obfrau (der/die Vorsitzende der Konferenz) ist berechtigt, nach Maßgabe der dienstrechtlichen Bestimmungen eine einstweilige Enthebung vom Dienst zu verfügen.
-(3a) Die leitenden Angestellten und die leitenden Ärzte (Ärztinnen) der im § 427 Abs. 1 Z 1 bis 4 genannten Versicherungsträger sowie deren ständige StellvertreterInnen sind im Wege einer öffentlichen Ausschreibung für jeweils fünf Jahre zu bestellen; Wiederbestellungen sind zulässig. Davon abweichende Vereinbarungen sind rechtsunwirksam.
+(3a) Die leitenden Angestellten und die leitenden Ärzte (Ärztinnen) der im § 427 genannten Versicherungsträger sowie deren ständige StellvertreterInnen sind im Wege einer öffentlichen Ausschreibung für jeweils fünf Jahre zu bestellen; Wiederbestellungen sind zulässig. Davon abweichende Vereinbarungen sind rechtsunwirksam.
 (3b) Ist ein Bediensteter (eine Bedienstete) eines Versicherungsträgers (des Dachverbandes) mit einer Funktion nach Abs. 3a betraut worden, so darf er (sie) nach Ablauf der Befristung mit einem Dienstposten betraut werden, der mit einer Verschlechterung der Entgelt- oder sonstigen Arbeitsbedingungen verbunden ist.
-(4) Der leitende Angestellte und der leitende Arzt der im § 427 Abs. 1 Z 1 bis 4 genannten Versicherungsträger und des Dachverbandes dürfen erst nach vorher eingeholter Zustimmung des jeweils zuständigen Bundesministers (§ 446 Abs. 3 Z 1 und 2) bestellt und entlassen werden.
+(4) Der leitende Angestellte und der leitende Arzt der im § 427 genannten Versicherungsträger und des Dachverbandes dürfen erst nach vorher eingeholter Zustimmung des jeweils zuständigen Bundesministers (§ 446 Abs. 3 Z 1 und 2) bestellt und entlassen werden.
 (4a) Für den leitenden Angestellten/die leitende Angestellte der im § 427 Z 1 und 3 genannten Versicherungsträger dürfen jeweils drei ständige Stellvertreter/innen bestellt werden; für den leitenden Angestellten/die leitende Angestellte des im § 427 Z 2 genannten Versicherungsträgers dürfen zwei ständige Stellvertreter/innen bestellt werden. Für jeden leitenden Arzt/jede leitende Ärztin darf jeweils nur ein ständiger Stellvertreter/eine ständige Stellvertreterin bestellt werden.
 (5) Der Bedienstete hat beim Dienstantritt dem Obmann (dem/der Verbandsvorsitzenden) durch Handschlag zu geloben, die Gesetze der Republik Österreich unverbrüchlich zu beachten, sich mit ganzer Kraft dem Dienst zu widmen, seine Dienstobliegenheiten gewissenhaft, unparteiisch und uneigennützig zu erfüllen, jederzeit auf die Wahrung der öffentlichen Interessen bedacht zu sein, die dienstlichen Anordnungen seiner Vorgesetzten zu befolgen, das Dienstgeheimnis treu zu bewahren und bei seinem Verhalten in und außer Dienst sich seiner Stellung angemessen zu betragen. Die Angelobung der Bediensteten der Landesstellen kann vom Obmann einem anderen Versicherungsvertreter übertragen werden. Über die Pflichtenangelobung ist eine Niederschrift aufzunehmen, die der Bedienstete zu unterzeichnen hat.
 
@@ -8132,10 +8138,7 @@ Die Mitteilung ist einer Meldung gemäß § 56 gleichzuhalten. Für Personen, di
 <!-- {"label":"§ 471i","id":"NOR40264376","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Träger der Krankenversicherung**
-§ 471i. Zur Durchführung der Krankenversicherung ist die Österreichische Gesundheitskasse berufen, es sei denn, die versicherte Person ist
-- 1. bereits auf Grund einer Vollversicherung oder
-- 2. unter Bedachtnahme auf § 26 für alle geringfügigen Beschäftigungsverhältnisse im gesamten Kalenderjahr
-einem anderen im § 23 Abs. 1 angeführten Versicherungsträger zugehörig. Sodann ist dieser Träger zur Durchführung der Krankenversicherung zuständig.
+§ 471i. Zur Durchführung der Krankenversicherung ist die Österreichische Gesundheitskasse berufen.
 
 ## § 471j
 <!-- {"label":"§ 471j","id":"NOR12115955","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
@@ -11738,7 +11741,7 @@ Unabhängig davon kann die Konferenz weitere Personalkörper oder Mitarbeiter/in
 - 2. wenn es über 1 111 € bis zu 2 500 € monatlich beträgt, um jenen Prozentsatz, der zwischen den genannten Werten von 3,6% auf 1,8% linear absinkt;
 - 3. wenn es über 2 500 € bis zu 5 220 € monatlich beträgt, um 1,8%;
 - 4. wenn es über 5 220 € monatlich beträgt, um 94 €.
-(2) Das Gesamtpensionseinkommen einer Person ist die Summe aller ihrer Pensionen aus der gesetzlichen Pensionsversicherung, auf die nach den am 31. Dezember 2019 in Geltung gestandenen Vorschriften Anspruch bestand, jedoch vor Anwendung von Ruhens- und Wegfallsbestimmungen sowie der Bestimmungen nach § 86 Abs. 3 Z 2 dritter und vierter Satz. Ausgenommen sind Kinderzuschüsse, die Ausgleichszulage, Pensionen, die nach § 108h Abs. 1 letzter Satz für das Kalenderjahr 2020 nicht anzupassen sind, befristete Pensionen, deren Anspruchsdauer mit Ablauf des 31. Dezember 2019 endet, sowie Hinterbliebenenpensionen, für die sich am 31. Dezember 2019 durch die Anwendung des § 264 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt. Als Teil des Gesamtpensionseinkommens gelten auch alle Leistungen, die vom Sonderpensionenbegrenzungsgesetz, BGBl. I Nr. 46/2014, erfasst sind, wenn die pensionsbeziehende Person am 31. Dezember 2019 darauf Anspruch hat. Zum Gesamtpensionseinkommen sind heranzuziehen:
+(2) Das Gesamtpensionseinkommen einer Person ist die Summe aller ihrer Pensionen aus der gesetzlichen Pensionsversicherung, auf die nach den am 31. Dezember 2019 in Geltung gestandenen Vorschriften Anspruch bestand, jedoch vor Anwendung von Ruhens- und Wegfallsbestimmungen sowie der Bestimmungen nach § 86 Abs. 3 Z 2 dritter und vierter Satz. Ausgenommen sind Kinderzuschüsse, die Ausgleichszulage, befristete Pensionen, deren Anspruchsdauer mit Ablauf des 31. Dezember 2019 endet, sowie Hinterbliebenenpensionen, für die sich am 31. Dezember 2019 durch die Anwendung des § 264 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt. Als Teil des Gesamtpensionseinkommens gelten auch alle Leistungen, die vom Sonderpensionenbegrenzungsgesetz, BGBl. I Nr. 46/2014, erfasst sind, wenn die pensionsbeziehende Person am 31. Dezember 2019 darauf Anspruch hat. Zum Gesamtpensionseinkommen sind heranzuziehen:
 - 1. eine Hinterbliebenenpension in der Höhe, in der sie im Dezember 2019 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer Erhöhung nach § 264 Abs. 6 oder einer Verminderung nach § 264 Abs. 6a gebührt hat;
 - 2. eine Invaliditäts(Berufsunfähigkeits)pension in der Höhe, in der sie im Dezember 2019 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer sich nach § 254 Abs. 6 und 7 ergebenden Teilpension gebührt hat.
 (3) Bezieht eine Person zwei oder mehrere Pensionen aus der gesetzlichen Pensionsversicherung, die zum Gesamtpensionseinkommen nach Abs. 2 zählen, so ist der Erhöhungsbetrag nach Abs. 1 auf die einzelne Pension im Verhältnis der Pensionen zueinander aufzuteilen.
@@ -12425,6 +12428,21 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 § 802. (1) § 786 Abs. 3 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2024 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) § 747 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2024 tritt mit 1. Juli 2024 in Kraft und mit Ablauf des 31. März 2025 außer Kraft.
 (3) § 158 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2024 tritt mit 1. September 2024 in Kraft und ist auf ab diesem Zeitpunkt in Anspruch genommene Leistungen anwendbar.
+
+## § 803
+<!-- {"label":"§ 803","id":"NOR40264383","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
+
+**Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 106/2024 (90. Novelle)**
+§ 803. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2024 in Kraft:
+- 1. mit dem der Kundmachung folgenden Tag die §§ 8 Abs. 1 Z 3 lit. i, 15 Abs. 5, 16 Abs. 2 Z 1, 19 Abs. 1 Z 2, 75a Abs. 3, 84 Abs. 3 Z 2 lit. b sowie 4 und 5 Z 2 lit. b, 86 Abs. 3 Z 2, 89 Abs. 1 Z 1, 117 Z 4 lit. a, 120 Z 3, 136 Abs. 4, 155 Abs. 2 Z 3 und Abs. 3, 159 samt Überschrift, 216 letzter Satz, 217 Abs. 1 Z 1, 225 Abs. 1 Z 2a, 227a Abs. 4, 252 Abs. 2 Z 2, 258 Abs. 3 Z 1 und Abs. 5, 307d Abs. 2 Z 3 und Abs. 6, 324 Abs. 4, 327, 343 Abs. 3, 431 samt Überschrift, 441c Abs. 4, 447f Abs. 9, 449 Abs. 2, 460 Abs. 3a und 4, 471i samt Überschrift und 728 Abs. 2 zweiter Satz;
+- 2. mit 1. Jänner 2025 die §§ 262a Abs. 1 und 3 sowie 286a Abs. 1 und 3;
+- 3. rückwirkend mit 1. März 2024 die Nrn. 5.2.4., 5.2.5. und 6.2.11. bis 6.2.15 der Anlage 1;
+- 4. rückwirkend mit 1. Jänner 2024 § 70a Abs. 1;
+- 5. rückwirkend mit 14. Oktober 2023 § 430 Abs. 3b;
+- 6. rückwirkend mit 1. Juli 2021 die §§ 27 Abs. 1, 51 Abs. 1 Z 1 lit. c, 176 Abs. 1 Z 1, 363 Abs. 3 Z 2 und 365 Abs. 3;
+- 7. rückwirkend mit 1. Jänner 2020 die §§ 5 Abs. 1 Z 3 lit. c und d, 7 Z 4 lit. o und Z 5, 8 Abs. 1 Z 3 lit. e, 28 Z 2 lit. d, 30d Abs. 1 letzter Satz, 31b Abs. 2, 74 Abs. 3 Z 3, 154a Abs. 7, 342e Abs. 1, 441g samt Überschrift, 446a, 447f Abs. 7a dritter Satz, Abs. 10 letzter Satz, Abs. 12 letzter Satz, Abs. 14 letzter Satz und Abs. 15, 455 Abs. 3, 447i Abs. 5 und 455 Abs. 3 sowie die Überschrift zu § 727;
+- 8. rückwirkend mit 1. Jänner 2019 die §§ 538w Abs. 1 Z 2 lit. e und 538z Abs. 1.
+(2) § 19 Abs. 1 Z 3 und 4 tritt mit Ablauf des Tages der Kundmachung außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
