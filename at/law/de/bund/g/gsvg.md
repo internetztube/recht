@@ -5562,6 +5562,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 - 3. rückwirkend mit 1. Jänner 2024 die §§ 2 Abs. 1 Z 3, 36 Abs. 1 und 92 Abs. 1 und 2;
 - 4. rückwirkend mit 1. Jänner 2020 § 156a Abs. 5 Z 2.
 
+## § 415
+<!-- {"label":"§ 415","id":"NOR40264410","since":"2024-07-20","amended_by":"BGBl. I Nr. 109/2024"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 109/2024**
+§ 415. § 149 Abs. 4 lit. m in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2024 tritt mit 1. Jänner 2025 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
