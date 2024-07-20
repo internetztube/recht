@@ -986,11 +986,11 @@ Liegt der Stichtag im November oder im Dezember des der Anpassung vorangegangene
 (3) Das Erfordernis eines rechtskräftigen Strafurteils entfällt, wenn ein solches wegen des Todes, der Abwesenheit oder eines anderen, in der betreffenden Person liegenden Grundes nicht gefällt werden kann.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40256491","since":"2023-11-16","amended_by":"BGBl. I Nr. 133/2023"} -->
+<!-- {"label":"§ 54","id":"NOR40264415","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Ruhen der Leistungsansprüche bei Haft und Auslandsaufenthalt**
 § 54. (1) Die Leistungsansprüche ruhen
-- 1. in der Kranken-, Unfall- und Pensionsversicherung, solange der Anspruchsberechtigte oder sein Angehöriger (§ 78), für den die Leistung gewährt wird, eine Freiheitsstrafe verbüßt oder im Fall des § 21 Abs. 2 des Strafgesetzbuches (StGB), BGBl. Nr. 60/1974, in einem forensisch-therapeutischen Zentrum oder in den Fällen der §§ 22 und 23 StGB in einer der dort genannten Anstalten untergebracht ist;
+- 1. in der Kranken-, Unfall- und Pensionsversicherung, solange der Anspruchsberechtigte oder sein Angehöriger (§ 78), für den die Leistung gewährt wird, im In- oder Ausland eine Freiheitsstrafe verbüßt oder im Fall des § 21 Abs. 2 des Strafgesetzbuches (StGB), BGBl. Nr. 60/1974, in einem forensisch-therapeutischen Zentrum oder in den Fällen der §§ 22 und 23 StGB in einer der dort genannten Anstalten untergebracht ist;
 - 2. in der Krankenversicherung überdies für die Dauer der Untersuchungshaft;
 - 3. in der Unfallversicherung hinsichtlich der Geldleistungen mit Ausnahme der Betriebsrenten (§§ 149d bis 149f und 149l) und der Hinterbliebenenrenten (§§ 149o bis 149t), solange sich die anspruchsberechtigte Person im Ausland aufhält.
 (2) Das Ruhen von Renten(Pensions)ansprüchen gemäß Abs. 1 tritt nicht ein, wenn die Freiheitsstrafe oder die Anhaltung nicht länger als einen Monat währt.
@@ -1303,7 +1303,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 § 79. Ist der Pensionist (§ 4 Z. 1) oder ein Angehöriger des Pensionisten (§ 78) in einer Versorgungsanstalt oder in einer Anstalt der Sozialhilfe, in der er im Rahmen seiner gesamten Betreuung ärztliche Hilfe und Heilmittel erhält, untergebracht, so besteht während der Dauer dieser Unterbringung für seine Person kein Anspruch auf diese Leistungen der Krankenversicherung.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40242793","since":"2022-03-19","amended_by":"BGBl. I Nr. 30/2022"} -->
+<!-- {"label":"§ 80","id":"NOR40264416","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Arten der Erbringung der Leistungen, Kostenbeteiligung**
 § 80. (1) Die Leistungen werden als Sachleistungen, als Geldleistungen durch Kostenerstattung oder durch Kostenzuschüsse erbracht.
@@ -1319,16 +1319,16 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (4) Der Versicherungsträger kann von der Einhebung des Kostenanteiles absehen
 - a) bei allen Leistungen, wenn der vorzuschreibende Kostenanteil 1,09 € nicht übersteigt und die Einhebung mit Kosten verbunden wäre, die in keinem angemessenen Verhältnis zur Höhe des Kostenanteiles stehen;
 - b) bei Sachleistungen, wenn die an die Vertragspartner zu leistende Vergütung durch vertragliche Regelungen in Pauschbeträgen unabhängig von der dem einzelnen Anspruchsberechtigten erbrachten Leistung festgesetzt ist;
-- c) bei Sachleistungen, wenn durch die abgeschlossenen vertraglichen Regelungen die Vergütung rückwirkend erhöht wird, für den auf die Erhöhung entfallenden Kostenanteil.
-(Anm.: lit. d aufgehoben durch BGBl. Nr. 113/1986)
+- c) bei Sachleistungen, wenn durch die abgeschlossenen vertraglichen Regelungen die Vergütung rückwirkend erhöht wird, für den auf die Erhöhung entfallenden Kostenanteil;
+- d) für die Dauer einer Chemo- oder Strahlentherapie nach Maßgabe der Satzung des Versicherungsträgers, wobei die finanzielle Leistungsfähigkeit des Versicherungsträgers, die Art und Frequenz der Leistungserbringung, gesundheitliche Zielvorgaben und die wirtschaftlichen Verhältnisse der Versicherten zu berücksichtigen sind.
 (5) Der Kostenanteil ist bei Bestehen einer diesbezüglichen Vereinbarung mit den Vertragspartnerinnen und Vertragspartnern von diesen, ansonsten nachträglich vom Versicherungsträger einzuheben. Im Falle der Einhebung durch den Versicherungsträger ist der Kostenanteil längstens innerhalb eines Monates nach erfolgter Vorschreibung einzuzahlen. Der Kostenanteil kann, wenn dies der Verwaltungsvereinfachung dient, auch gemeinsam mit den Beiträgen vorgeschrieben werden, in diesem Fall wird er mit den Beiträgen fällig. Im übrigen gelten für die Einhebung des Kostenanteiles die Bestimmungen der §§ 33 Abs. 2 und 36 bis 40, § 33 Abs. 2 jedoch mit der Maßgabe, daß Teilzahlungen zur Gänze vorrangig auf den Rückstand an Kostenanteilen angerechnet werden.
 (6) Zur Eintreibung des Kostenanteiles ist dem Versicherungsträger die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1991).
 (7) Zahlungen, die auf Grund anderer gesetzlicher Bestimmungen für den Versicherten geleistet werden, sind auf den vom Versicherten zu entrichtenden Kostenanteil anzurechnen.
 (8) Für eine als Krankenbehandlung erbrachte ambulante Tumorbehandlung durch eine punktförmige Bestrahlung des Tumors mit Protonen und/oder Kohlenstoffionen ist ein Kostenzuschuss nach Abs. 1 festzusetzen. Die Höhe des Kostenzuschusses hat sich am Ausmaß der durchschnittlichen Kostentragung von ausländischen gesetzlichen Versicherungsträgern mit Sitz in einem Mitgliedstaat des Europäischen Wirtschaftsraumes für diese Behandlung zu orientieren, wenn diese Behandlung im betreffenden Staat ebenfalls ambulant erfolgt.
 (____________________
-Anm. 1: gemäß BGBl. II Nr. 590/2021 für 2022: 10,97 €
-gemäß BGBl. II Nr. 459/2022 für 2023: 11,31 €
-gemäß BGBl. II Nr. 407/2023 für 2024: 11,71 €)
+Anm. 1: gemäß BGBl. II Nr. 407/2023 für 2024: 11,71 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 12,45 €
+gemäß BGBl. II Nr. 263/2025 für 2026:13,36 € )
 
 ## § 80a
 <!-- {"label":"§ 80a","id":"NOR40061346","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
@@ -1403,23 +1403,20 @@ durch einen Klinischen Psychologen oder eine Klinische Psychologin nach § 25 Ab
 (5) Die Satzung bestimmt unter Bedachtnahme auf Abs. 4, unter welchen Voraussetzungen für gehunfähig erkrankte Versicherte und Angehörige der Transport mit einem Krankentransportwagen zur Inanspruchnahme ärztlicher Hilfe sowie der Ersatz der Kosten für die Inanspruchnahme eines Lohnfuhrwerkes bzw. privaten Kraftfahrzeuges gewährt werden können. Die medizinische Notwendigkeit eines solchen Transportes muß ärztlich bescheinigt sein.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40211473","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 86","id":"NOR40264417","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Heilmittel**
 § 86. (1) Die Heilmittel umfassen
 - a) die notwendigen Arzneien und
 - b) die sonstigen Mittel, die zur Beseitigung oder Linderung der Krankheit oder zur Sicherung des Heilerfolges dienen.
-(2) Die Kosten der Heilmittel sind vom Versicherungsträger durch Abrechnung mit den Apotheken zu übernehmen. Ein Kostenanteil des Versicherten (§ 80 Abs. 2) ist nicht einzuheben.
+(2) Die Kosten der Heilmittel sind vom Versicherungsträger durch Abrechnung mit den Apotheken zu übernehmen. Ein Kostenanteil des Versicherten (§ 80 Abs. 2) ist nicht einzuheben. Die Apotheken übermitteln zum Zweck der Versorgungsforschung auch die der Abrechnung entsprechenden Daten, wenn keine Abrechnung des Heilmittels mit dem Träger der Krankenversicherung erfolgt, da die Rezeptgebühr nach Abs. 3 höher ist als der sonst der Krankenversicherung (inklusive Umsatzsteuer) verrechnete Preis.
 (3) Für jedes auf einem Rezept verordnete und auf Rechnung des Versicherungsträgers bezogene Heilmittel ist als Kostenbeteiligung eine Rezeptgebühr in der Höhe von 4,35 € (Anm. 1) zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag. Der vervielfachte Betrag ist auf fünf Cent zu runden. Die Satzung kann, soweit dies für die Sicherstellung der finanziellen Leistungsfähigkeit des Versicherungsträgers erforderlich ist, die Rezeptgebühr im Fall des Abs. 5 als verminderte Rezeptgebühr, deren Höchstausmaß 50% der jeweils geltenden Rezeptgebühr nicht übersteigen darf, festsetzen. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle für Rechnung des Versicherungsträgers zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
-(4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden. Der Versicherungsträger hat für diese Fälle besondere Rezeptvordrucke aufzulegen, die mit dem Vermerk „rezeptgebührenfrei“ zu versehen sind.
+(4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden.
 (5) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten nach Maßgabe der vom Dachverband der Sozialversicherungsträger hiezu erlassenen Richtlinien von der Einhebung der Rezeptgebühr dann abzusehen, wenn durch die Satzung gemäß Abs. 3 nichts anderes bestimmt wird.
 (6) Der Versicherungsträger hat von der Einhebung der Rezeptgebühr auch bei Erreichen der in den Richtlinien des Dachverbandes nach § 30a Abs. 1 Z 15 ASVG vorgesehenen Obergrenze abzusehen.
 (____________________
-Anm. 1: gemäß BGBl. II Nr. 348/2019 für 2020: 6,30 €
-gemäß BGBl. II Nr. 576/2020 für 2021: 6,50 €
-gemäß BGBl. II Nr. 590/2021 für 2022: 6,65 €
-gemäß BGBl. II Nr. 459/2022 für 2023: 6,85 €
-gemäß BGBl. II Nr. 407/2023 für 2024: 7,10 €)
+Anm. 1: gemäß BGBl. II Nr. 407/2023 für 2024: 7,10 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 7,55 €)
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40242781","since":"2022-03-19","amended_by":"BGBl. I Nr. 32/2022"} -->
@@ -1593,13 +1590,13 @@ für 2026: 26,87 €)
 (3) Der Versicherungsträger als Krankenversicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 ist anzuwenden.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40241536","since":"2021-12-31","amended_by":"BGBl. I Nr. 237/2021"} -->
+<!-- {"label":"§ 97","id":"NOR40264419","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Leistungen aus dem Versicherungsfall der Mutterschaft**
 § 97. (1) Der Versicherungsfall der Mutterschaft umfasst den nach seinem Eintritt (§ 76 Z 2) liegenden Zeitraum der Schwangerschaft, die Entbindung und die sich daraus ergebenden Folgen, soweit diese Folgen nicht als Versicherungsfall der Krankheit anzusehen sind.
 (2) Die Leistungen aus dem Versicherungsfall der Mutterschaft gemäß Abs. 4 bis 7 gebühren auch für die im § 78 Abs. 2 genannten Angehörigen und für die gemäß § 78 Abs. 7 in der Satzung den Angehörigen gleichgestellten Personen.
 (3) Die Leistungen im Falle der Mutterschaft für die Ehegattin eines Versicherten werden auch nach der Auflösung der Ehe durch Tod des Versicherten, Aufhebung oder Scheidung gewährt, wenn die Entbindung vor dem Ablauf des 302. Tages nach der Auflösung der Ehe stattfindet.
-(4) Ärztlicher Beistand, Hebammenbeistand und Beistand durch diplomierte Kinderkranken- und Säuglingsschwestern werden in entsprechender Anwendung der §§ 84, 85 und 88 gewährt.
+(4) Ärztlicher Beistand, Hebammenbeistand und Beistand durch Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die eine Spezialisierung in Kinder- und Jugendlichenpflege nach § 17 Abs. 2 Z 1 GuKG haben, werden in entsprechender Anwendung der §§ 84, 85 und 88 gewährt.
 (5) Heilmittel und Heilbehelfe werden in entsprechender Anwendung der §§ 86 bis 88 gewährt.
 (6) Als freiwillige Leistungen können vom Versicherungsträger auch Behelfe zur Mutter- und Säuglingspflege (Windeln, Einschlagtücher, wasserundurchlässige Einlagen, Hautpuder und dergleichen) beigestellt werden.
 (7) Für die Entbindung ist Pflege in einer Krankenanstalt längstens für zehn Tage zu gewähren; die Bestimmungen der §§ 90 bis 93 sind hiebei entsprechend anzuwenden. Wenn es der Zustand der Wöchnerin oder die Entfernung ihres Wohnsitzes erfordert, sind auch die Beförderungskosten in die oder aus der Anstalt zu übernehmen.
@@ -1635,7 +1632,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 72,18 €)
 § 99b. Der Ausgleichsfonds für Familienbeihilfen leistet der Sozialversicherungsanstalt der Selbständigen einen Beitrag in der Höhe von 70% der Aufwendungen für die Leistungen nach § 98.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40211476","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 100","id":"NOR40264420","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Maßnahmen zur Festigung der Gesundheit**
 § 100. (1) Der Versicherungsträger als Krankenversicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit Maßnahmen zur Festigung der Gesundheit gewähren.
@@ -1644,9 +1641,9 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 72,18 €)
 - 2. Unterbringung in Kuranstalten zur Verhinderung
   - a) einer unmittelbar drohenden Krankheit,
   - b) der Verschlimmerung einer bestehenden Krankheit;
-- 3. die Übernahme der Reisekosten in den Fällen der Z 1 bis 3 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen;
+- 3. die Übernahme der Reisekosten in den Fällen der Z 1 und 2 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen;
 - 4. Übernahme von Kosten für Betriebshelfer und Haushaltshelferinnen.
-(3) Werden Versicherte (Angehörige) für Rechnung des Versicherungsträgers als Krankenversicherungsträger in einer der in Abs. 2 Z 1 bis 3 angeführten Einrichtungen (ausgenommen die Fälle der Zuschussgewährung durch den Versicherungsträger als Krankenversicherungsträger) untergebracht, so haben diese eine Zuzahlung zu leisten, deren Höhe sich nach § 96a Abs. 7 zweiter bis vierter Satz richtet. Sie ist sogleich bei Antritt des Aufenthaltes im Voraus an den Versicherungsträger als Krankenversicherungsträger zu leisten.
+(3) Werden Versicherte (Angehörige) für Rechnung des Versicherungsträgers als Krankenversicherungsträger in einer der in Abs. 2 Z 1 und 2 angeführten Einrichtungen (ausgenommen die Fälle der Zuschussgewährung durch den Versicherungsträger als Krankenversicherungsträger) untergebracht, so haben diese eine Zuzahlung zu leisten, deren Höhe sich nach § 96a Abs. 7 zweiter bis vierter Satz richtet. Sie ist sogleich bei Antritt des Aufenthaltes im Voraus an den Versicherungsträger als Krankenversicherungsträger zu leisten.
 (4) Die Maßnahmen zur Festigung der Gesundheit können auch nach Maßgabe der vom Dachverband hiezu erlassenen Richtlinien (§ 30a Abs. 1 Z 28 ASVG) durch Gewährung von Zuschüssen für Landaufenthalt und Aufenthalt in Kurorten bzw. Kuranstalten erbracht werden.
 
 ## § 101
@@ -1989,14 +1986,14 @@ Die Tagesbeitragsgrundlage gemäß § 242 Abs. 2 ASVG ist mit der Zahl der inner
 (10) Wenn innerhalb eines Beitragsjahres die Höchstbeitragsgrundlage mit einem anderen Wirksamkeitsbeginn als dem 1. Jänner bzw. dem Beginn des Beitragszeitraumes Jänner geändert wurde, gilt die jeweils höhere Höchstbeitragsgrundlage für das ganze Jahr.
 
 ## § 118b
-<!-- {"label":"§ 118b","id":"NOR40252093","since":"2023-04-21","amended_by":"BGBl. I Nr. 36/2023"} -->
+<!-- {"label":"§ 118b","id":"NOR40264421","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Erstattung von Beiträgen in der Pensionsversicherung**
 § 118b. (1) Überschreitet in einem Kalenderjahr
 - 1. bei einer oder mehreren die Pflichtversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeiten oder
 - 2. bei einer oder mehreren die Pflichtversicherung nach dem ASVG begründenden Beschäftigungen und einer oder mehreren die Pflichtversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeiten oder
 - 3. bei einer oder mehreren die Pflichtversicherung nach dem GSVG/FSVG und nach diesem Bundesgesetz begründenden Erwerbstätigkeiten
-die Summe aller Beitragsgrundlagen der Pflichtversicherung – einschließlich der Sonderzahlungen – die Summe der monatlichen Höchstbeitragsgrundlagen nach § 48 GSVG für die im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit, wobei sich deckende Beitragsmonate nur ein Mal zu zählen sind, so hat die versicherte Person Anspruch auf Beitragserstattung nach Abs. 2. Dies gilt nicht, wenn ausschließlich Beiträge nach dem ASVG und/oder GSVG entrichtet wurden; in diesen Fällen erfolgt die Beitragserstattung nach § 70 ASVG oder nach § 127b GSVG.
+die Summe aller Beitragsgrundlagen der Pflichtversicherung – einschließlich der Sonderzahlungen – die Summe der monatlichen Höchstbeitragsgrundlagen nach § 48 GSVG für die im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit, wobei sich deckende Beitragsmonate nur ein Mal zu zählen sind, so hat die versicherte Person Anspruch auf Beitragserstattung nach Abs. 2. Dies gilt nicht, wenn ausschließlich Beiträge nach dem ASVG und/oder GSVG/FSVG entrichtet wurden; in diesen Fällen erfolgt die Beitragserstattung nach § 70 ASVG oder nach § 127b GSVG.
 (2) Der versicherten Person sind zu erstatten:–
 - 1. 45% der auf den Überschreitungsbetrag entfallenden Beiträge nach dem ASVG,
 - 2. die auf den Überschreitungsbetrag entfallenden Beiträge nach § 27 Abs. 2 Z 1 GSVG oder nach § 8 FSVG in voller Höhe und
@@ -2019,7 +2016,7 @@ und zwar bis zum 30. Juni des Kalenderjahres, das dem Jahr der gänzlichen Entri
 - 7. nach § 106 Abs. 1 Z 6 die Beitragsgrundlage gemäß § 12 Abs. 1 des Bundesbezügegesetzes bzw. die der Bemessung der Pensionsbeiträge gemäß den §§ 12, 19a und 23g des Bezügegesetzes zugrundeliegenden Bezüge, soweit hiefür gemäß § 49h Abs. 3 des Bezügegesetzes ein Überweisungsbetrag geleistet worden ist.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40164108","since":"2014-07-01","amended_by":"BGBl. I Nr. 56/2014"} -->
+<!-- {"label":"§ 119","id":"NOR40264422","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Kinder**
 § 119. (1) Als Kinder gelten bis zum vollendeten 18. Lebensjahr:
@@ -2032,7 +2029,7 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 - 1. sich in einer Schul- oder Berufsausbildung befindet, die seine Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Kindeseigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, verlängert sich nur dann, wenn für sie
   - a) entweder Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967 bezogen wird oder
   - b) zwar keine Familienbeihilfe bezogen wird, sie jedoch ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967 in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992 betreiben;
-- 2. als Teilnehmer/in des Freiwilligen Sozialjahres, des Freiwilligen Umweltschutzjahres, des Gedenkdienstes oder des Friedens- und Sozialdienstes im Ausland nach dem Freiwilligengesetz, BGBl. I Nr. 17/2012, tätig ist, längstens bis zur Vollendung des 27. Lebensjahres;
+- 2. als Teilnehmer/in des Freiwilligen Sozialjahres, des Freiwilligen Umweltschutzjahres, des Gedenkdienstes oder des Friedens- und Sozialdienstes im Ausland nach den Abschnitten 2 bis 4 des Freiwilligengesetzes, BGBl. I Nr. 17/2012, tätig ist, längstens bis zur Vollendung des 27. Lebensjahres;
 - 3. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z 1 oder des in Z 2 genannten Zeitraumes infolge Krankheit oder Gebrechens erwerbsunfähig ist.
 (3) Die Kindeseigenschaft nach Abs. 2 Z 3, die wegen Ausübung einer die Pflichtversicherung begründenden Erwerbstätigkeit weggefallen ist, lebt mit Beendigung dieser Erwerbstätigkeit wieder auf, wenn Erwerbsunfähigkeit infolge Krankheit oder Gebrechens weiterhin vorliegt.
 
@@ -2197,7 +2194,7 @@ für 2026: 3 199,99 €)
 § 126. Als Hinterbliebenenpensionen werden Witwenpensionen, Pensionen für hinterbliebene eingetragene PartnerInnen, Witwerpensionen und Waisenpensionen gewährt, wenn die Wartezeit (§ 111) und die besonderen Voraussetzungen gemäß den §§ 127 und 129 erfüllt sind. Die Wartezeit gilt jedenfalls als erfüllt, wenn der (die) Versicherte bis zum Tod Anspruch auf eine Pension aus der Pensionsversicherung nach diesem Bundesgesetz hatte.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40261490","since":"2024-05-01","amended_by":"BGBl. I Nr. 46/2024"} -->
+<!-- {"label":"§ 127","id":"NOR40264434","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Witwen(Witwer)pension**
 § 127. (1) Anspruch auf Witwenpension hat die Witwe nach dem Tod des versicherten Ehegatten bzw. der versicherten Ehegattin; Anspruch auf Witwerpension hat der Witwer nach dem Tod der versicherten Ehegattin bzw. des versicherten Ehegatten.
@@ -2210,7 +2207,7 @@ für 2026: 3 199,99 €)
 - 3. wenn der überlebende Ehegatte bei Eintritt des Versicherungsfalles des Todes des (der) Versicherten das 35. Lebensjahr bereits vollendet hat und die Ehe in einem Zeitpunkt geschlossen wurde, in dem der Ehegatte bereits das 65. Lebensjahr (die Ehegattin bereits das 60. Lebensjahr) überschritten und keinen bescheidmäßig zuerkannten Anspruch auf eine in Z 2 bezeichnete Pension hatte, es wäre denn, daß die Ehe zwei Jahre gedauert hat.
 Wäre der überlebende Ehegatte im Zeitpunkt des Ablaufs der Frist, für die die Pension zuerkannt wurde, in sinngemäßer Anwendung der §§ 254 Abs. 1 Z 1 und 255 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes als invalid anzusehen und wurde die Weitergewährung der Pension spätestens innerhalb von drei Monaten nach deren Wegfall beantragt, so ist die Pension für die weitere Dauer der Invalidität zuzuerkennen. Der Anspruch auf eine befristet zuerkannte bzw. für die Dauer der Invalidität weitergewährte Witwen(Witwer)pension erlischt ohne weiteres Verfahren, wenn sich der Bezieher (die Bezieherin) einer solchen Pension wiederverehelicht.
 (3) Abs. 2 gilt nicht,
-- 1. wenn in der Ehe ein Kind geboren oder durch die Ehe ein Kind legitimiert wurde oder die Witwe sich im Zeitpunkt des Todes des Ehegatten erwiesenermaßen im Zustand der Schwangerschaft befunden hatte oder in diesem Zeitpunkt dem Haushalt der Witwe (des Witwers) ein Kind des (der) Verstorbenen angehörte, das Anspruch auf Waisenpension hat;
+- 1. wenn in der Ehe ein Kind oder vor der Eheschließung ein gemeinsames Kind geboren wurde oder die Witwe sich im Zeitpunkt des Todes des Ehegatten erwiesenermaßen im Zustand der Schwangerschaft befunden hatte oder in diesem Zeitpunkt dem Haushalt der Witwe (des Witwers) ein Kind des (der) Verstorbenen angehörte, das Anspruch auf Waisenpension hat;
 - 2. wenn die Ehe von Personen geschlossen wurde, die bereits früher miteinander verheiratet gewesen sind und bei Fortdauer der früheren Ehe der Witwen(Witwer)pensionsanspruch nicht ausgeschlossen gewesen wäre.
 (4) Die Pension nach Abs. 1 gebührt nach Maßgabe der Abs. 2 und 3 auch
 - 1. der Frau,
@@ -2221,6 +2218,7 @@ deren (dessen) Ehe mit dem (der) Versicherten für nichtig erklärt, aufgehoben 
 - c) auf Grund einer vor Auflösung (Nichtigerklärung) der Ehe eingegangenen vertraglichen Verpflichtung,
 - d) regelmäßig zur Deckung des Unterhaltsbedarfs ab einem Zeitpunkt nach der Rechtskraft der Scheidung bis zu seinem (ihrem) Tod, mindestens während der Dauer des letzten Jahres vor seinem (ihrem) Tod, wenn die Ehe mindestens zehn Jahre gedauert hat,
 sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
+(5) Für den Anspruch auf Witwen(Witwer)pension sind Zeiten der eingetragenen Partnerschaft nach dem EPG und Zeiten der Ehe mit ein und derselben Person zusammenzurechnen.
 
 ## § 128
 <!-- {"label":"§ 128","id":"NOR40154188","since":"2013-08-01","amended_by":"BGBl. I Nr. 139/2013"} -->
@@ -3125,11 +3123,11 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (5) Werden laufende Unterhaltsleistungen bzw. Einkünfte im Sinne des Abs. 4 bereits im Zeitpunkt des Wiederauflebens der Witwen(Witwer)rente bezogen, wird die Anrechnung ab diesem Zeitpunkt wirksam; in allen anderen Fällen mit dem Beginn des Kalendermonates, der auf den Eintritt des Anrechnungsgrundes folgt.
 
 ## § 149q
-<!-- {"label":"§ 149q","id":"NOR40154191","since":"2013-08-01","amended_by":"BGBl. I Nr. 139/2013"} -->
+<!-- {"label":"§ 149q","id":"NOR40264425","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Eheschließung nach dem Eintritt des Versicherungsfalles**
 § 149q. (1) Die Witwe (der Witwer) hat keinen Anspruch auf Rente, wenn die Ehe erst nach dem Eintritt des Versicherungsfalles geschlossen worden und der Tod innerhalb des ersten Jahres der Ehe eingetreten ist, es sei denn,
-- 1. daß in dieser Ehe ein Kind geboren oder durch die Ehe legitimiert wurde oder
+- 1. daß in dieser Ehe ein Kind oder vor der Eheschließung ein gemeinsames Kind geboren wurde oder
 - 2. daß die Witwe sich im Zeitpunkt des Todes des Versicherten erwiesenermaßen im Zustand der Schwangerschaft befunden hat.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 139/2013)
 
@@ -3147,10 +3145,10 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 § 149s. Alle Hinterbliebenenrenten dürfen zusammen 80% der Bemessungsgrundlage nicht übersteigen und sind innerhalb dieses Höchstausmaßes verhältnismäßig zu kürzen. Hiebei gilt in Fällen des § 148f Abs. 3, wenn eine Witwen(Witwer)rente beteiligt ist, der höhere, in allen übrigen Fällen der niedrigere Betrag als Bemessungsgrundlage. Eine Witwen(Witwer)rente nach § 149o Abs. 2 und 3 ist nicht zu berücksichtigen.
 
 ## § 149t
-<!-- {"label":"§ 149t","id":"NOR40154192","since":"2013-08-01","amended_by":"BGBl. I Nr. 139/2013"} -->
+<!-- {"label":"§ 149t","id":"NOR40264426","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Rente für hinterbliebene eingetragene Partner/Partnerinnen**
-§ 149t. Die Bestimmungen über die Witwen(Witwer)rente nach den §§ 149o bis 149q und 149s sind auf hinterbliebene eingetragene Partner/Partnerinnen und eingetragene Partnerschaften nach dem EPG sinngemäß anzuwenden.
+§ 149t. Die Bestimmungen über die Witwen(Witwer)rente nach den §§ 149o bis 149q und 149s sind auf hinterbliebene eingetragene Partner/Partnerinnen und eingetragene Partnerschaften nach dem EPG sinngemäß anzuwenden. Für den Anspruch auf Witwen(Witwer)rente sind Zeiten der eingetragenen Partnerschaft nach dem EPG und Zeiten der Ehe mit ein und derselben Person zusammenzurechnen.
 
 ## § 150
 <!-- {"label":"§ 150","id":"NOR40125279","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -3266,18 +3264,18 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 § 160. Der Versicherungsträger hat die von ihm jeweils zu treffenden Maßnahmen der Rehabilitation mit den in Frage kommenden Versicherungsträgern und Einrichtungen zu koordinieren und aufeinander abzustimmen. § 307c des Allgemeinen Sozialversicherungsgesetzes gilt entsprechend.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR40211481","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 161","id":"NOR40264427","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Gesundheitsvorsorge des Versicherungsträgers**
 § 161. (1) Der Versicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft, unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit und auf die Auslastung der zur Verfügung stehenden Einrichtungen Versicherten und Pensionisten geeignete Maßnahmen der Gesundheitsvorsorge gewähren.
 (2) Als Maßnahmen im Sinne des Abs. 1 kommen insbesondere in Frage
 - 1. Aufenthalt in Kurorten bzw. Kuranstalten oder Zuschüsse zu einem solchen nach Maßgabe der vom Dachverband hiezu erlassenen Richtlinien (§ 30a Abs. 1 Z 28 ASVG);
 - 2. Unterbringung in Krankenanstalten, die vorwiegend der Rehabilitation dienen;
-- 3. die Übernahme der Reise- und Transportkosten in den Fällen der Z 1 bis 4 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen.
+- 3. die Übernahme der Reise- und Transportkosten in den Fällen der Z 1 und 2 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen.
 § 100 Abs. 3 gilt entsprechend.
 (3) Der Versicherungsträger kann Krankenanstalten, die vorwiegend der Rehabilitation dienen, für diagnostische Zwecke zugänglich machen.
 (4) Der Versicherungsträger kann Maßnahmen der Gesundheitsvorsorge auch Angehörigen (§ 151) eines Versicherten gewähren, sofern die Gefahr einer tuberkulösen Erkrankung besteht.
-(5) Werden Versicherte (PensionsbezieherInnen) für Rechnung des Versicherungsträgers als Pensionsversicherungsträger in einer der in Abs. 2 Z 1 bis 4 angeführten Einrichtungen (ausgenommen die Fälle der Zuschussgewährung durch den Versicherungsträger als Pensionsversicherungsträger) untergebracht, so haben diese eine Zuzahlung zu leisten, deren Höhe sich nach § 96a Abs. 7 zweiter bis vierter Satz richtet. Sie ist sogleich bei Antritt des Aufenthaltes im Voraus an den Versicherungsträger als Pensionsversicherungsträger zu leisten.
+(5) Werden Versicherte (PensionsbezieherInnen) für Rechnung des Versicherungsträgers als Pensionsversicherungsträger in einer der in Abs. 2 Z 1 und 2 angeführten Einrichtungen (ausgenommen die Fälle der Zuschussgewährung durch den Versicherungsträger als Pensionsversicherungsträger) untergebracht, so haben diese eine Zuzahlung zu leisten, deren Höhe sich nach § 96a Abs. 7 zweiter bis vierter Satz richtet. Sie ist sogleich bei Antritt des Aufenthaltes im Voraus an den Versicherungsträger als Pensionsversicherungsträger zu leisten.
 
 ## § 162
 <!-- {"label":"§ 162","id":"NOR40022096","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
@@ -3471,10 +3469,10 @@ Diese Beiträge sind dem (der) Versicherten auf Antrag auch dann zu erstatten, w
 (2) Leistungen der Sozialhilfe, die wegen Krankheit oder Mutterschaft gewährt werden, sind aus den ihnen entsprechenden Leistungen der Krankenversicherung zu ersetzen.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40006277","since":"1979-01-01"} -->
+<!-- {"label":"§ 175","id":"NOR40264428","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Ersatzleistungen aus der Pensionsversicherung**
-§ 175. Aus den Pensionen der Pensionsversicherung gebührt dem Träger der Sozialhilfe Ersatz für jede Leistung der Sozialhilfe im Sinne des § 173, für die nicht schon ein Ersatzanspruch gemäß § 174 oder gegenüber einem sonstigen Träger der Krankenversicherung bzw. gegenüber einem Träger der Unfallversicherung besteht. Andere Leistungen der Pensionsversicherung als die Pensionen dürfen zur Befriedigung des Ersatzanspruches nicht herangezogen werden.
+§ 175. Aus den Pensionen und dem Übergangsgeld nach § 156 der Pensionsversicherung gebührt dem Träger der Sozialhilfe Ersatz für jede Leistung der Sozialhilfe im Sinne des § 173, für die nicht schon ein Ersatzanspruch gemäß § 174 oder gegenüber einem sonstigen Träger der Krankenversicherung bzw. gegenüber einem Träger der Unfallversicherung besteht. Andere Leistungen der Pensionsversicherung als die Pensionen und das Übergangsgeld nach § 156 dürfen zur Befriedigung des Ersatzanspruches nicht herangezogen werden.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR40006278","since":"1979-01-01"} -->
@@ -5553,7 +5551,7 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 - 3. Der Richtsatz nach § 141 Abs. 1 lit. a sublit. aa in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 ist abweichend von § 141 Abs. 2 für das Kalenderjahr 2020 (rückwirkend) mit dem Faktor 1,036 zu vervielfachen.
 
 ## § 370
-<!-- {"label":"§ 370","id":"NOR40219071","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 370","id":"NOR40264429","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Pensionsanpassung 2020**
 § 370. (1) Abweichend von § 46 Abs. 1 erster Satz sowie Abs. 2 und 2a ist die Pensionserhöhung für das Kalenderjahr 2020 nicht mit dem Anpassungsfaktor, sondern wie folgt vorzunehmen: Das Gesamtpensionseinkommen (Abs. 2) ist zu erhöhen
@@ -5561,7 +5559,7 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 - 2. wenn es über 1 111 € bis zu 2 500 € monatlich beträgt, um jenen Prozentsatz, der zwischen den genannten Werten von 3,6% auf 1,8% linear absinkt;
 - 3. wenn es über 2 500 € bis zu 5 220 € monatlich beträgt, um 1,8%;
 - 4. wenn es über 5 220 € monatlich beträgt, um 94 €.
-(2) Das Gesamtpensionseinkommen einer Person ist die Summe aller ihrer Pensionen aus der gesetzlichen Pensionsversicherung, auf die nach den am 31. Dezember 2019 in Geltung gestandenen Vorschriften Anspruch bestand, jedoch vor Anwendung von Ruhens- und Wegfallsbestimmungen sowie der Bestimmungen nach § 51 Abs. 2 Z 2 dritter und vierter Satz. Ausgenommen sind Kinderzuschüsse, die Ausgleichszulage, Pensionen, die nach § 46 Abs. 1 letzter Satz für das Kalenderjahr 2020 nicht anzupassen sind, befristete Pensionen, deren Anspruchsdauer mit Ablauf des 31. Dezember 2019 endet, sowie Hinterbliebenenpensionen, für die sich am 31. Dezember 2019 durch die Anwendung des § 136 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt. Als Teil des Gesamtpensionseinkommens gelten auch alle Leistungen, die vom Sonderpensionenbegrenzungsgesetz, BGBl. I Nr. 46/2014, erfasst sind, wenn die pensionsbeziehende Person am 31. Dezember 2019 darauf Anspruch hat. Zum Gesamtpensionseinkommen sind heranzuziehen:
+(2) Das Gesamtpensionseinkommen einer Person ist die Summe aller ihrer Pensionen aus der gesetzlichen Pensionsversicherung, auf die nach den am 31. Dezember 2019 in Geltung gestandenen Vorschriften Anspruch bestand, jedoch vor Anwendung von Ruhens- und Wegfallsbestimmungen sowie der Bestimmungen nach § 51 Abs. 2 Z 2 dritter und vierter Satz. Ausgenommen sind Kinderzuschüsse, die Ausgleichszulage, befristete Pensionen, deren Anspruchsdauer mit Ablauf des 31. Dezember 2019 endet, sowie Hinterbliebenenpensionen, für die sich am 31. Dezember 2019 durch die Anwendung des § 136 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt. Als Teil des Gesamtpensionseinkommens gelten auch alle Leistungen, die vom Sonderpensionenbegrenzungsgesetz, BGBl. I Nr. 46/2014, erfasst sind, wenn die pensionsbeziehende Person am 31. Dezember 2019 darauf Anspruch hat. Zum Gesamtpensionseinkommen sind heranzuziehen:
 - 1. eine Hinterbliebenenpension in der Höhe, in der sie im Dezember 2019 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer Erhöhung nach § 136 Abs. 6 oder einer Verminderung nach § 136 Abs. 6a gebührt hat;
 - 2. eine Erwerbsunfähigkeitspension in der Höhe, in der sie im Dezember 2019 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer sich nach § 123 Abs. 5 und 6 ergebenden Teilpension gebührt hat.
 (3) Bezieht eine Person zwei oder mehrere Pensionen aus der gesetzlichen Pensionsversicherung, die zum Gesamtpensionseinkommen nach Abs. 2 zählen, so ist der Erhöhungsbetrag nach Abs. 1 auf die einzelne Pension im Verhältnis der Pensionen zueinander aufzuteilen.
@@ -5955,6 +5953,18 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 § 408. (1) § 403 Abs. 3 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2024 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) § 378 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2024 tritt mit 1. Juli 2024 in Kraft und mit Ablauf des 31. März 2025 außer Kraft.
 (3) § 97 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2024 tritt mit 1. September 2024 in Kraft und ist auf ab diesem Zeitpunkt in Anspruch genommene Leistungen anwendbar.
+
+## § 409
+<!-- {"label":"§ 409","id":"NOR40264430","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
+
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 106/2024 (47. Novelle)**
+§ 409. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2024 in Kraft:
+- 1. mit dem der Kundmachung folgenden Tag die §§ 54 Abs. 1 Z 1, 80 Abs. 4 lit. c und d, 86 Abs. 2 letzter Satz und 4, 97 Abs. 4, 100 Abs. 2 Z 3 und Abs. 3, 118b Abs. 1, 119 Abs. 2 Z 2, 127 Abs. 3 Z 1 und Abs. 5, 149t letzter Satz, 149q Abs. 1 Z 1, 161 Abs. 2 Z 3 und Abs. 5, 175 sowie 370 Abs. 2 zweiter Satz;
+- 2. mit 1. Jänner 2025 § 135a Abs. 1 und 3;
+- 3. rückwirkend mit 1. Jänner 2024 § 33c Abs. 1;
+- 4. rückwirkend mit 1. Juli 2021 die §§ 2 Abs. 1 und 20 Abs. 8 sowie die Anlage 2 Z 1 und 10;
+- 5. rückwirkend mit 1. Jänner 2020 § 147a Abs. 5 Z 2.
+(2) § 5 Landarbeitsgesetz 1984 ist in der Zeit vom 1. Jänner 2020 bis zum Ablauf des 30. Juni 2021 in der am 31. Dezember 2019 geltenden Fassung weiterhin anzuwenden.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
