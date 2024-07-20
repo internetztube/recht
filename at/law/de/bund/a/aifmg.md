@@ -1324,7 +1324,7 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 - 19. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 074 vom 04.03.2021 S. 35;
 - 20. Verordnung (EU) Nr. 345/2013 über Europäische Risikokapitalfonds, ABl. Nr. L 115 vom 25.04.2013, S. 1, in der Fassung der Verordnung (EU) 2019/1156, ABl. Nr. L 188 vom 12.07.2019 S. 55;
 - 21. Verordnung (EU) Nr. 346/2013 über Europäische Fonds für soziales Unternehmertum, ABl. Nr. L 115 vom 25.04.2013, S. 18, in der Fassung der Verordnung (EU) 2019/1156, ABl. Nr. L 188 vom 12.07.2019 S. 55;
-- 22. Verordnung (EU) 2015/760 über europäische langfristige Investmentfonds, ABl. Nr. L 123 vom 19.05.2015, S. 98;
+- 22. Verordnung (EU) 2015/760 über europäische langfristige Investmentfonds, ABl. Nr. L 123 vom 19.05.2015, S. 98, in der Fassung der Verordnung (EU) 2023/606, ABl. Nr. L 80 vom 20.03.2023 S. 1;
 - 23. Verordnung (EU) 2017/1131 über Geldmarktfonds, ABl. Nr. L 169 vom 30.06.2017 S. 8 in der Fassung der Delegierten Verordnung (EU) 2018/990, ABl. Nr. L 177 vom 13.07.2018 S. 1;
 - 24. Verordnung (EU) 2017/2402 zur Festlegung eines allgemeinen Rahmens für Verbriefungen und zur Schaffung eines spezifischen Rahmens für einfache, transparente und standardisierte Verbriefung und zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 648/2012, ABl. Nr. L 347 vom 28.12.2017 S. 35, in der Fassung der Verordnung (EU) 2021/557, ABl. Nr. L 116 vom 06.04.2021 S. 1;
 - 25. Verordnung (EU) 2019/1156 zur Erleichterung des grenzüberschreitenden Vertriebs von Organismen für gemeinsame Anlagen und zur Änderung der Verordnungen (EU) Nr. 345/2013, (EU) Nr. 346/2013 und (EU) Nr. 1286/2014, ABl. Nr. L 188 vom 12.07.2019 S. 55;
@@ -1332,7 +1332,7 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 - 27. Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088, ABl. Nr. L 198 vom 22.06.2020 S. 13;
 - 28. Verordnung (EU) 2017/1129 über den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist und zur Aufhebung der Richtlinie 2003/71/EG, ABl. 168 vom 30.06.2017 S. 12, in der Fassung der Verordnung (EU) 2021/337, ABl. Nr. L 68 vom 26.02.2021 S. 1;
 - 29. Richtlinie 2014/59/EU zur Festlegung eines Rahmens für die Sanierung und Abwicklung von Kreditinstituten und Wertpapierfirmen und zur Änderung der Richtlinie 82/891/EWG, der Richtlinien 2001/24/EG, 2002/47/EG, 2004/25/EG, 2005/56/EG, 2007/36/EG, 2011/35/EU, 2012/30/EU und 2013/36/EU sowie der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 190, in der Fassung der Verordnung (EU) 2021/23, ABl. Nr. 22 vom 22.02.2021 S. 1;
-- 30. Verordnung (EU) 2019/2033 über Aufsichtsanforderungen an Wertpapierfirmen und zur Änderung der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 575/2013, (EU) Nr. 600/2014 und (EU) Nr. 806/2014, ABl. Nr. L 314 vom 05.12.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 261 vom 22.07.2021 S. 60.
+- 30. Verordnung (EU) 2019/2033 über Aufsichtsanforderungen an Wertpapierfirmen und zur Änderung der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 575/2013, (EU) Nr. 600/2014 und (EU) Nr. 806/2014, ABl. Nr. L 314 vom 05.12.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 261 vom 22.07.2021 S. 60;
 (3) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 
 ## § 71a
@@ -1393,6 +1393,8 @@ geschaffen.
 (18) In § 48 treten die Abs. 5 Z 7, Abs. 7 Z 11, Abs. 8a Z 6, Abs. 8c Z 10 und Abs. 8e Z 5, in § 49 die Abs. 3 Z 5 und Abs. 4 und § 71a Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2022 mit 1. Jänner 2023 in Kraft.
 (19) § 4 Abs. 6, § 7 Abs. 5 und § 71 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 treten mit 1. Februar 2023 in Kraft.
 (20) § 58 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2023 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(21) § 48a Abs. 1, § 71 Abs. 2 Z 22 sowie § 71a Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2024 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(22) § 16 Abs. 2, § 71 Abs. 2 Z 31 sowie § 71a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 treten mit 17. Jänner 2025 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195157","since":"2017-07-27"} -->
