@@ -127,13 +127,13 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (3) Kein geringfügiges Beschäftigungsverhältnis nach Abs. 1 Z 5 liegt vor, wenn das im Kalendermonat gebührende Entgelt den in § 5 Abs. 2 ASVG genannten Betrag nur deshalb nicht übersteigt, weil infolge Arbeitsmangels im Betrieb die sonst übliche Zahl von Arbeitsstunden nicht erreicht wird (Kurzarbeit) oder die für mindestens einen Monat oder auf unbestimmte Zeit vereinbarte Beschäftigung im Lauf des betreffenden Kalendermonates begonnen oder geendet hat oder unterbrochen wurde.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40262625","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
+<!-- {"label":"§ 3","id":"NOR40264445","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Ausnahmen von der Unfallversicherung**
 § 3. Von der Unfallversicherung sind ausgenommen:
 - 1. Personen, die Sonderwochengeld nach § 163 ASVG beziehen;
 - 2. Personen, denen bei einem Dienstunfall oder einer Berufskrankheit Anspruch auf Leistungen zusteht, die den Leistungen der Unfallversicherung nach diesem Bundesgesetz mindestens gleichwertig sind, sofern dieser Anspruch auf einem der in § 1 bezeichneten Dienstverhältnisse oder auf einer der dort bezeichneten Funktionen beruht. Die Gleichwertigkeit ist als gegeben anzunehmen, wenn die Leistungsansprüche auf einer landesgesetzlichen Regelung über Unfallfürsorge beruhen. Andernfalls entscheidet das Bundesministerium für soziale Verwaltung über die Gleichwertigkeit, wobei die Gesamtansprüche mit Rücksicht auf den besonderen Personenkreis nach Billigkeit zu veranschlagen sind.
-- 3. Personen, die Anspruch auf eine Pensionsleistung bzw. auf Übergangsgeld der in § 1 Abs. 1 Z 7, 12, 14 lit. b, 18, 29, 30, 33, 34 lit. c und 36 bezeichneten Art haben, sowie die im § 2 Abs. 1 Z 8 bezeichneten Personen;
+- 3. Personen, die Anspruch auf eine Geldleistung der in § 1 Abs. 1 Z 7, 12, 14 lit. b, 18, 29, 30, 33, 34 lit. c und 36 bezeichneten Art haben, sowie die im § 2 Abs. 1 Z 8 bezeichneten Personen;
 - 4. Personen, die Anspruch auf einen Emeritierungsbezug haben;
 - 5. Personen, die Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz beziehen;
 - 6. Personen, die Familienzeitbonus nach dem Familienzeitbonusgesetz beziehen.
@@ -718,10 +718,10 @@ Vergütung für die Mitwirkung an fremden Aufgaben nach § 82.
 (2) Im Falle des Abs. 1 gebühren den im Inland wohnenden bedürftigen Angehörigen des Versicherten, wenn ihr Unterhalt mangels anderweitiger Versorgung vorwiegend von diesem bestritten wurde und nicht ihre Beteiligung an der in Abs. 1 bezeichneten gerichtlich strafbaren Handlung durch rechtskräftiges Strafurteil festgestellt ist, bei Zutreffen der übrigen Voraussetzungen die Hinterbliebenenrenten; es ist hiebei anzunehmen, daß der Tod des Versehrten als Folge eines Dienstunfalles eingetreten sei, doch dürfen diese Hinterbliebenenrenten bei Lebzeiten des Versehrten zeitlich und der Höhe nach das Ausmaß der verwirkten Leistungen nicht übersteigen. Die Leistungsansprüche der Hinterbliebenen nach dem Ableben des Versehrten werden hiedurch nicht berührt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40256499","since":"2023-11-16","amended_by":"BGBl. I Nr. 133/2023"} -->
+<!-- {"label":"§ 35","id":"NOR40264447","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Ruhen der Leistungsansprüche bei Haft und Auslandsaufenthalt**
-§ 35. (1) Die Leistungsansprüche ruhen, solange der Anspruchsberechtigte eine Freiheitsstrafe verbüßt oder im Fall des § 21 Abs. 2 des Strafgesetzbuches (StGB), BGBl. Nr. 60/1974, in einem forensisch-therapeutischen Zentrum oder in den Fällen der §§ 22 und 23 StGB in einer der dort genannten Anstalten untergebracht ist. Für die Dauer der Untersuchungshaft ruhen die Leistungsansprüche in der Krankenversicherung. Geldleistungen mit Ausnahme der Versehrtenrenten (§§ 101 bis 106 und 108) und der Hinterbliebenenrenten (§§ 112 bis 116) ruhen überdies, solange sich die anspruchsberechtigte Person im Ausland aufhält.
+§ 35. (1) Die Leistungsansprüche ruhen, solange der Anspruchsberechtigte im In- oder Ausland eine Freiheitsstrafe verbüßt oder im Fall des § 21 Abs. 2 des Strafgesetzbuches (StGB), BGBl. Nr. 60/1974, in einem forensisch-therapeutischen Zentrum oder in den Fällen der §§ 22 und 23 StGB in einer der dort genannten Anstalten untergebracht ist. Für die Dauer der Untersuchungshaft ruhen die Leistungsansprüche in der Krankenversicherung. Geldleistungen mit Ausnahme der Versehrtenrenten (§§ 101 bis 106 und 108) und der Hinterbliebenenrenten (§§ 112 bis 116) ruhen überdies, solange sich die anspruchsberechtigte Person im Ausland aufhält.
 (2) Das Ruhen von Rentenansprüchen nach diesem Bundesgesetz tritt nicht ein, wenn
 - 1. die Freiheitsstrafe oder die Anhaltung nicht länger als einen Monat währt,
 - 2. der Auslandsaufenthalt auf dienstlichem Auftrag beruht oder in einem Kalenderjahr zwei Monate nicht überschreitet.
@@ -877,14 +877,14 @@ gewährt werden.
 (5) Beim Tod des Versicherten, des sonst nach § 55 Anspruchsberechtigten oder eines Angehörigen (§ 56) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit der Versicherungsanstalt ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 436,04 € gezahlt werden.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40242802","since":"2022-01-01","amended_by":"BGBl. I Nr. 29/2022"} -->
+<!-- {"label":"§ 52","id":"NOR40264448","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Leistungen**
 § 52. Als Leistungen der Krankenversicherung werden nach Maßgabe der Bestimmungen dieses Bundesgesetzes gewährt:
 - 1. Zur Früherkennung von Krankheiten Vorsorge(Gesunden)untersuchungen (§ 61a);
 - 2. aus dem Versicherungsfall der Krankheit: Krankenbehandlung einschließlich jener im Rahmen der Hospiz- und Palliativversorgung (§§ 62 bis 65), erforderlichenfalls medizinische Hauskrankenpflege (§ 71) oder Anstaltspflege (§§ 66 bis 68);
 - 3. aus dem Versicherungsfall der Mutterschaft:
-  - a) ärztlicher Beistand, Hebammenbeistand sowie Beistand durch diplomierte Kinderkranken- und Säuglingsschwestern (§ 76);
+  - a) ärztlicher Beistand, Hebammenbeistand sowie Beistand durch Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege (§ 76);
   - b) Heilmittel und Heilbehelfe (§ 77);
   - c) Pflege in einer Krankenanstalt (§ 78).
 (Anm.: lit. d aufgehoben durch BGBl. I Nr. 101/2000)
@@ -1072,23 +1072,20 @@ durch einen Klinischen Psychologen oder eine Klinische Psychologin nach § 25 Ab
 (4) In den durch die Satzung unter Bedachtnahme auf eine ökonomische Beistellung der ärztlichen Hilfe und auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt festzusetzenden Fällen der Inanspruchnahme der ärztlichen Hilfe hat der Versicherte einen Behandlungsbeitrag zu entrichten. Die Höhe des Behandlungsbeitrags ist durch die Satzung unter Bedachtnahme auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt festzusetzen, wobei der Kostenanteil 20 % der dem Versicherungsträger erwachsenden Kosten nicht überschreiten darf. § 22 Abs. 6 gilt entsprechend. Für jene Leistungen, die durch Zahlungen der Landesgesundheitsfonds abgegolten werden oder die die Versicherungsanstalt mit einem Pauschale abgilt, kann die Höhe des Behandlungsbeitrages in der Satzung bestimmt werden. Diese Behandlungsbeiträge haben sich an jenen Beträgen zu orientieren, die bei Inanspruchnahme eines Vertragspartners mit Einzelleistungshonorierung vorgeschrieben werden. Der Behandlungsbeitrag ist in der Regel nachträglich vorzuschreiben. Er ist längstens innerhalb eines Monates nach erfolgter Vorschreibung einzuzahlen. Erfolgt die Einzahlung nicht innerhalb dieser Zeit, erhöht sich der Behandlungsbeitrag um 10 v. H. Zur Eintreibung des Behandlungsbeitrages wird der Versicherungsanstalt die Einbringung im Verwaltungsweg gewährt (§ 3 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1991 – VVG, BGBl. Nr. 53/1991). Die Versicherungsanstalt kann bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten von der Einhebung des Behandlungsbeitrages absehen oder einen bereits entrichteten Behandlungsbeitrag rückerstatten.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40211592","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 64","id":"NOR40264449","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Heilmittel**
 § 64. (1) Die Heilmittel umfassen
 - 1. die notwendigen Arzneien und
 - 2. die sonstigen Mittel, die zur Beseitigung oder Linderung der Krankheit oder zur Sicherung des Heilerfolges dienen.
-(2) Die Kosten der Heilmittel werden von der Versicherungsanstalt durch Abrechnung mit den Apotheken übernommen.
+(2) Die Kosten der Heilmittel werden von der Versicherungsanstalt durch Abrechnung mit den Apotheken übernommen. Die Apotheken übermitteln zum Zweck der Versorgungsforschung auch die der Abrechnung entsprechenden Daten, wenn keine Abrechnung des Heilmittels mit dem Träger der Krankenversicherung erfolgt, da die Rezeptgebühr nach Abs. 3 höher ist als der sonst der Krankenversicherung (inklusive Umsatzsteuer) verrechnete Preis.
 (3) Für jedes auf einem Rezept verordnete und auf Rechnung der Versicherungsanstalt bezogene Heilmittel ist, soweit im Folgenden nicht anderes bestimmt wird, eine Rezeptgebühr in der Höhe von 4,35 € (Anm. 1) zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachte Betrag. Der vervielfachte Betrag ist auf fünf Cent zu runden. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle auf Rechnung der Versicherungsanstalt zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
 (4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden.
 (5) Die Versicherungsanstalt hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit der Anspruchsberechtigten nach Maßgabe der Richtlinien des Dachverbandes von der Einhebung der Rezeptgebühr abzusehen oder eine bereits entrichtete Rezeptgebühr rückzuerstatten.
 (6) Der Versicherungsträger hat von der Einhebung der Rezeptgebühr auch bei Erreichen der in den Richtlinien des Dachverbandes nach § 30a Abs. 1 Z 15 ASVG vorgesehenen Obergrenze abzusehen.
 (___________________
-Anm. 1: gemäß BGBl. II Nr. 348/2019 für 2020: 6,30 €
-gemäß BGBl. II Nr. 576/2020 für 2021: 6,50 €
-gemäß BGBl. II Nr. 590/2021 für 2022: 6,65 €
-gemäß BGBl. II Nr. 459/2022 für 2023: 6,85 €
-gemäß BGBl. II Nr. 407/2023 für 2024: 7,10 €)
+Anm. 1: gemäß BGBl. II Nr. 407/2023 für 2024: 7,10 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 7,55 €)
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40062239","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
@@ -1178,12 +1175,12 @@ für 2026: 26,87 €)
 § 67. Wird der Erkrankte bei der Gewährung der Anstaltspflege gemäß § 66 in einer Krankenanstalt, mit der die Versicherungsanstalt in einem Vertragsverhältnis steht, aufgenommen, so hat die Krankenanstalt die Aufnahme binnen acht Tagen der Versicherungsanstalt anzuzeigen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40174445","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
+<!-- {"label":"§ 68","id":"NOR40264450","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Beziehungen zu den Krankenanstalten**
 § 68. (1) (Grundsatzbestimmung) Für die Regelung der Beziehungen der Versicherungsanstalt zu den landesgesundheitsfondsfinanzierten Krankenanstalten sind die Bestimmungen des § 148 des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe anzuwenden, daß die Krankenanstalten verpflichtet sind, die gemäß § 66 anspruchsberechtigten Erkrankten in die allgemeine Gebührenklasse aufzunehmen und die Versicherungsanstalt abweichend von § 148 Z 10 dritter Satz des Allgemeinen Sozialversicherungsgesetzes berechtigt ist, vertragliche Vereinbarungen über Leistungen im Sinne des § 59 Abs. 1 zweiter Satz zu treffen.
 (2) (Grundsatzbestimmung) Die Verträge mit den in Abs. 1 genannten Krankenanstalten bedürfen zu ihrer Rechtsgültigkeit der schriftlichen Form und haben insbesondere nähere Bestimmungen über die Einweisung, die Überprüfung der Identität des Patienten/der Patientin und die rechtmäßige Verwendung der ecard, die Einsichtnahme in alle Unterlagen für die Beurteilung des Krankheitsfalles, wie zB in die Krankengeschichte, Röntgenaufnahmen, Laboratoriumsbefunde, ferner über die ärztliche Untersuchung durch einen vom Versicherungsträger beauftragten Facharzt/eine vom Versicherungsträger beauftragte Fachärztin in der Anstalt im Einvernehmen mit dieser zu enthalten. Die Überprüfung der Identität ist für Patienten/Patientinnen bis zum vollendeten 14. Lebensjahr nur im Zweifelsfall vorzunehmen. Die Krankenanstalten sind verpflichtet, die ecard und die ecard-Infrastruktur nach Maßgabe der technischen Verfügbarkeit zu verwenden.
-(3) Für Krankenanstalten nach Abs. 2 ist § 149 Abs. 3, 3a, 3b, 4 und 6 ASVG mit der Maßgabe anzuwenden, dass die Versicherungsanstalt berechtigt ist, vertragliche Vereinbarungen über Leistungen im Sinne des § 59 Abs. 1 zweiter Satz zu treffen und die Höhe der Zahlungen und die Zahlungsbedingungen hiefür festzulegen.
+(3) Für Krankenanstalten nach Abs. 2 ist § 149 Abs. 3, 3a, 3b und 4 ASVG mit der Maßgabe anzuwenden, dass die Versicherungsanstalt berechtigt ist, vertragliche Vereinbarungen über Leistungen im Sinne des § 59 Abs. 1 zweiter Satz zu treffen und die Höhe der Zahlungen und die Zahlungsbedingungen hiefür festzulegen.
 
 ## § 68a
 <!-- {"label":"§ 68a","id":"NOR40016212","since":"2002-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
@@ -1279,10 +1276,10 @@ für 2026: 26,87 €)
 (3) Ergibt sich bei der Anwendung des Abs. 2, daß ein Anspruch auf die Leistungen im Falle der Mutterschaft gegen die Versicherungsanstalt und einen anderen Versicherungsträger begründet ist, so werden diese Leistungen nur einmal gewährt. Leistungspflichtig ist der Versicherungsträger, der zuerst in Anspruch genommen wird. Das gleiche gilt, wenn bei der Anwendung des Abs. 2 ein Anspruch gegen die Versicherungsanstalt mehrfach begründet ist, mit der Maßgabe, daß bei Geldleistungen die höhere Leistung gebührt.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12095556","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+<!-- {"label":"§ 76","id":"NOR40264451","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
-**Ärztlicher Beistand, Hebammenbeistand und Beistand durch diplomierte Kinderkranken- und Säuglingsschwestern**
-§ 76. Ärztlicher Beistand, Hebammenbeistand und Beistand durch diplomierte Kinderkranken- und Säuglingsschwestern werden in entsprechender Anwendung der §§ 55 und 63 Abs. 1 bis 3 gewährt. Hat die Anspruchsberechtigte nicht die Vertragspartner (§ 128) oder die eigenen Einrichtungen (Vertragseinrichtungen) der Versicherungsanstalt in Anspruch genommen, so gebührt ihr Kostenersatz gemäß § 59.
+**Ärztlicher Beistand, Hebammenbeistand und Beistand durch Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege**
+§ 76. Ärztlicher Beistand, Hebammenbeistand und Beistand durch Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die eine Spezialisierung in Kinder- und Jugendlichenpflege nach § 17 Abs. 2 Z 1 GuKG haben, werden in entsprechender Anwendung der §§ 55 und 63 Abs. 1 bis 3 gewährt. Hat die Anspruchsberechtigte nicht die Vertragspartner/innen (§ 128) oder die eigenen Einrichtungen (Vertragseinrichtungen) der Versicherungsanstalt in Anspruch genommen, so gebührt ihr Kostenersatz nach § 59.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12095557","since":"1967-07-01"} -->
@@ -1718,17 +1715,17 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
   - bb) nach dem Tod des Mannes (der Frau) eine Waisenrente für ein Kind im Sinne des § 56 Abs. 2 Z 2 und Abs. 3 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam oder als Stiefkind an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 56 Abs. 2 Z 6) mit dem anderen Elternteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR40154145","since":"2013-08-01","amended_by":"BGBl. I Nr. 139/2013"} -->
+<!-- {"label":"§ 114","id":"NOR40264452","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Eheschließung nach dem Eintritt des Versicherungsfalles**
-§ 114. (1) Die Witwe (Der Witwer) hat keinen Anspruch auf Rente, wenn die Ehe erst nach dem Eintritt des Versicherungsfalles geschlossen worden und der Tod innerhalb des ersten Jahres der Ehe eingetreten ist, es sei denn, daß aus der Ehe ein Kind hervorgegangen ist oder hervorgeht oder daß durch die Ehe ein Kind legitimiert wurde.
+§ 114. (1) Die Witwe (Der Witwer) hat keinen Anspruch auf Rente, wenn die Ehe erst nach dem Eintritt des Versicherungsfalles geschlossen worden und der Tod innerhalb des ersten Jahres der Ehe eingetreten ist, es sei denn, daß aus der Ehe ein Kind hervorgegangen ist oder hervorgeht oder daß vor der Ehe ein gemeinsames Kind geboren wurde.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 139/2013)
 
 ## § 114a
-<!-- {"label":"§ 114a","id":"NOR40154146","since":"2013-08-01","amended_by":"BGBl. I Nr. 139/2013"} -->
+<!-- {"label":"§ 114a","id":"NOR40264453","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Rente für hinterbliebene eingetragene Partner/Partnerinnen**
-§ 114a. Die Bestimmungen über die Witwen(Witwer)rente nach den §§ 112 bis 114 und 116 sind auf hinterbliebene eingetragene Partner/Partnerinnen und eingetragene Partnerschaften nach dem EPG sinngemäß anzuwenden.
+§ 114a. Die Bestimmungen über die Witwen(Witwer)rente nach den §§ 112 bis 114 und 116 sind auf hinterbliebene eingetragene Partner/Partnerinnen und eingetragene Partnerschaften nach dem EPG sinngemäß anzuwenden. Für den Anspruch auf Witwen(Witwer)rente sind Zeiten der eingetragenen Partnerschaft nach dem EPG und Zeiten der Ehe mit ein und derselben Person zusammenzurechnen.
 
 ## § 115
 <!-- {"label":"§ 115","id":"NOR12095601","since":"1988-01-01","amended_by":"BGBl. Nr. 612/1987"} -->
@@ -2004,10 +2001,15 @@ Vor der Enthebung des Versicherungsvertreters/der Versicherungsvertreterin nach 
 (5) Scheidet ein Vorsitzender/eine Vorsitzende (ein Stellvertreter/eine Stellvertreterin) eines Verwaltungskörpers infolge Enthebung (§ 135) vom Amt als Versicherungsvertreter/in aus und tritt nachträglich die Entscheidung über diese Enthebung außer Kraft, so erlöschen mit dem gleichen Zeitpunkt die rechtlichen Wirkungen einer bereits erfolgten Wahl seines Nachfolgers/seiner Nachfolgerin und es ist neuerlich eine entsprechende Wahl durchzuführen.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40211609","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 140","id":"NOR40264455","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Angelobung der Versicherungsvertreter/innen**
-§ 140. Der Obmann/Die Obfrau der Versicherungsanstalt, sein/ihr Stellvertreter bzw. seine/ihre Stellvertreterin, die Vorsitzenden der Hauptversammlung sowie der Landesstellenausschüsse und ihre Stellvertreter/innen sind von der Aufsichtsbehörde, die übrigen Versicherungsvertreter/innen vom Obmann/von der Obfrau bzw. vom vorläufigen Verwalter/von der vorläufigen Verwalterin anzugeloben und dabei nachweislich auf ihre Pflichten nach § 136 hinzuweisen.
+§ 140. (1) Der Obmann/Die Obfrau der Versicherungsanstalt, sein/ihr Stellvertreter bzw. seine/ihre Stellvertreterin, die Vorsitzenden der Hauptversammlung sowie der Landesstellenausschüsse und ihre Stellvertreter/innen sind von der Aufsichtsbehörde anzugeloben und dabei nachweislich auf ihre Pflichten nach § 136 hinzuweisen.
+(2) Für die übrigen Versicherungsvertreter/innen gilt Abs. 1 mit der Maßgabe, dass diese
+- 1. im Verwaltungsrat vom Obmann/von der Obfrau,
+- 2. in der Hauptversammlung vom/von der Vorsitzenden der Hauptversammlung,
+- 3. in den Landesstellenausschüssen vom/von der Vorsitzenden des Landesstellenausschusses
+bzw. vom vorläufigen Verwalter/von der vorläufigen Verwalterin anzugeloben sind.
 
 ## § 141
 <!-- {"label":"§ 141","id":"NOR40211610","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -2122,7 +2124,7 @@ Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkann
 (4) Der Versicherungsträger hat dafür zu sorgen, dass die Veranlagung durch Personen erfolgt, die dafür fachlich geeignet sind und eine entsprechende Berufserfahrung nachweisen können. Für jede Vermögensanlage ist begleitend ein Risikomanagement durchzuführen. Eine angemessene Funktionstrennung zwischen der Veranlagung und dem Risikomanagement ist zu gewährleisten.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR40211618","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 153","id":"NOR40264456","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Genehmigung zu Veränderungen von Vermögensbeständen**
 § 153. (1) Beschlüsse der Verwaltungskörper über Veränderungen im Bestand von Liegenschaften, insbesondere über deren Erwerbung, Belastung oder Veräußerung, oder über die Errichtung oder Erweiterung von Gebäuden bedürfen zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen. Das gleiche gilt für den Umbau von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist.
@@ -2130,11 +2132,11 @@ Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkann
 (2) Die Genehmigung gemäß Abs. 1 ist nicht erforderlich,
 - 1. wenn dem Beschluß ein Betrag zugrunde liegt, der das Dreitausendfache der Höchstbeitragsgrundlage gemäß § 45 Abs. 1 ASVG nicht übersteigt, oder
 - 2. wenn Erhaltungs- oder Instandsetzungsarbeiten mit genehmigungspflichtigen Vorhaben in keinem ursächlichen Zusammenhang stehen.
-(2a) Die Genehmigung nach Abs. 3 ist nicht erforderlich, wenn
+(2a) Die Genehmigung nach Abs. 1a ist nicht erforderlich, wenn
 - 1. die den beschlussgegenständlichen Bestandvertrag betreffende Gesamtfläche weniger als 500 m2 beträgt und
 - 2. der Jahresbruttobestandzins des beschlussgegenständlichen Bestandvertrages das Tausendfache der Höchstbeitragsgrundlage nach § 45 Abs. 1 ASVG nicht übersteigt und
 - 3. der beschlussgegenständliche Bestandvertrag keinen Kündigungsverzicht von mehr als zehn Jahren vorsieht.
-(3) Beschlüsse der Verwaltungskörper über Angelegenheiten nach den Abs. 2 und 2a sind binnen einem Monat nach Beschlußfassung dem Bundesminister für Arbeit, Gesundheit und Soziales anzuzeigen.
+.(Anm.: Abs. 3 aufgehoben durch Art. 4 Z 15, BGBl. I Nr. 106/2024)
 
 ## § 153a
 <!-- {"label":"§ 153a","id":"NOR40211619","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -2143,12 +2145,13 @@ Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkann
 § 153a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen nach § 9 Abs. 3 bedürfen zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundesministerin für Finanzen. Das Gleiche gilt für Beschlüsse der Verwaltungskörper über Finanzierungs- und Betreibermodelle im Sinne des § 27 Abs. 2.
 
 ## § 154
-<!-- {"label":"§ 154","id":"NOR40211620","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 154","id":"NOR40264457","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **ABSCHNITT IV**
 **Aufsicht des Bundes**
 **Aufsichtsbehörde**
 § 154. (1) Die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau samt ihren Anstalten und Einrichtungen unterliegt der Aufsicht des Bundes. Die Aufsicht ist von der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz auszuüben.
+(1a) Der Aufsicht des Bundes unterliegen auch die im Rahmen von Finanzierungs- und Betreibermodellen nach § 27 Abs. 2 errichteten (gegründeten) Vereine, Fonds oder Gesellschaften mit beschränkter Haftung bzw. Vereine, Fonds oder Gesellschaften mit beschränkter Haftung, an denen die Versicherungsanstalt im Rahmen eines solchen Finanzierungs- und Betreibermodells beteiligt ist. Dies gilt jedenfalls so lange, als die Beteiligung der Versicherungsanstalt ein Ausmaß von mindestens 50% umfasst oder die Gesellschafts- oder Stimmrechtsanteile mindestens 50% betragen. Im Fall einer Minderheitsbeteiligung der Versicherungsanstalt sind die Aufsichtsrechte des Bundes in geeigneter Weise sicherzustellen.
 (2) Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz kann bestimmte Bedienstete ihres Bundesministeriums mit der Aufsicht über die Versicherungsanstalt betrauen; der Bundesminister für Finanzen kann zu den Sitzungen der Verwaltungskörper der Versicherungsanstalt einen Vertreter/eine Vertreterin zur Wahrung der finanziellen Interessen des Bundes entsenden. Den mit der Ausübung der Aufsicht bzw. mit der Wahrung der Interessen des Bundes betrauten Bediensteten und ihren Stellvertreter/inne/n sind Aufwandsentschädigungen zu gewähren, deren Höhe 14% bzw. für die Stellvertreter/innen 7% des Gehaltes eines Abgeordneten zum Nationalrat entspricht und die monatlich auszuzahlen sind. Bei mehrfacher Aufsichtstätigkeit gebührt nur eine, und zwar die jeweils höhere Aufwandsentschädigung.
 (3) Der Vertreter/Die Vertreterin der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz kann gegen Beschlüsse eines Verwaltungskörpers, die gegen eine Rechtsvorschrift oder in wichtigen Fragen (§ 155 Abs. 2) gegen den Grundsatz der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit verstoßen oder die die finanziellen Interessen des Bundes berühren, Einspruch mit aufschiebender Wirkung erheben. Der Vertreter/Die Vertreterin des Bundesministers für Finanzen kann Einspruch mit aufschiebender Wirkung gegen Beschlüsse erheben, die die finanziellen Interessen des Bundes berühren oder in wichtigen Fragen (§ 155 Abs. 2) gegen den Grundsatz der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit verstoßen. Der/Die Vorsitzende hat die Durchführung des Beschlusses, gegen den Einspruch erhoben wurde, vorläufig aufzuschieben und die Entscheidung der Aufsichtsbehörde einzuholen. Bei einem Einspruch des Vertreters/der Vertreterin des Bundesministers für Finanzen hat die Aufsichtsbehörde die Entscheidung im Einvernehmen mit dem Bundesminister für Finanzen zu treffen.
 
@@ -3296,6 +3299,16 @@ bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere
 § 289. (1) § 284 Abs. 3 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2024 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) § 263 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2024 tritt mit 1. Juli 2024 in Kraft und mit Ablauf des 31. März 2025 außer Kraft.
 (3) § 74 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2024 tritt mit 1. September 2024 in Kraft und ist auf ab diesem Zeitpunkt in Anspruch genommene Leistungen anzuwenden.
+
+## § 290
+<!-- {"label":"§ 290","id":"NOR40264458","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
+
+**Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 106/2024 (44. Novelle)**
+§ 290. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2024 in Kraft:
+- 1. mit dem der Kundmachung folgenden Tag die §§ 3 Z 3, 52 Z 3 lit. a, 64 Abs. 2 letzter Satz, 68 Abs. 3, 76 samt Überschrift, 114 Abs. 1, 114a letzter Satz, 140 samt Überschrift, 153 Abs. 2a und 154 Abs. 1a;
+- 2. rückwirkend mit 14. Oktober 2023 § 139 Abs. 2a;
+- 3. rückwirkend mit 1. Jänner 2020 die §§ 1 Abs. 1 Z 6, 2 Abs. 1 Z 4 und 26a Abs. 2 Z 1.
+(2) § 153 Abs. 3 tritt mit Ablauf des Tages der Kundmachung außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
