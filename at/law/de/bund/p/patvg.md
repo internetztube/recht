@@ -174,10 +174,10 @@ zu speichern.
 (3) Bei der Speicherung von Patientenverfügungen im Wege der ELGA-Ombudsstelle (§ 14a Abs. 4) ist entgegen § 22 Abs. 2 Z 5 GTelG 2012 der Name jener natürlichen Person zu protokollieren, die die Aufnahme der Patientenverfügung im Wege der ELGA-Ombudsstelle tatsächlich verlangt hat.
 
 ## § 14d
-<!-- {"label":"§ 14d","id":"NOR40211870","since":"2019-01-16","amended_by":"BGBl. I Nr. 12/2019"} -->
+<!-- {"label":"§ 14d","id":"NOR40264125","since":"2024-07-20","amended_by":"BGBl. I Nr. 105/2024"} -->
 
 **Technische Spezifikation und Umsetzung**
-§ 14d. Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz kann im Sinn des § 28 Abs. 2 GTelG 2012 mit Verordnung Folgendes festlegen:
+§ 14d. Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz kann im Sinn des § 28a GTelG 2012 mit Verordnung Folgendes festlegen:
 - 1. die Struktur, das Format sowie die Standards gemäß § 27 Abs. 7, 8 und 9 GTelG 2012, die für
   - a) Patientenverfügungen in ELGA, sowie
   - b) die Schnittstellen zur Aufnahme von Patientenverfügungen gemäß § 14a Abs. 4, die
@@ -206,12 +206,13 @@ zu verwenden sind, wobei international anerkannte Standards, die wirtschaftliche
 § 17. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40211866","since":"2019-01-16","amended_by":"BGBl. I Nr. 12/2019"} -->
+<!-- {"label":"§ 18","id":"NOR40264126","since":"2024-07-20","amended_by":"BGBl. I Nr. 105/2024"} -->
 
 **In-Kraft-Treten**
 § 18. (1) Dieses Bundesgesetz tritt mit dem auf den Monat seiner Kundmachung folgenden Monatsersten in Kraft. Patientenverfügungen, die zu diesem Zeitpunkt bereits errichtet sind, sind hinsichtlich ihrer Wirksamkeit nach diesem Bundesgesetz zu beurteilen.
 (2) § 2 Abs. 1, § 3, § 5, § 7 Abs. 3 und § 14 Abs. 2 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 59/2018 treten mit 1. Juli 2018 in Kraft.
-(2) § 1 Abs. 2 und 3, § 2 Abs. 3, die §§ 6 bis 9, § 14 Abs. 3 und die §§ 14a bis 14d sowie § 18a samt Überschriften und die Überschrift des dritten Abschnitts in der Fassung der PatVG-Novelle 2018, BGBl. I Nr. 12/2019, treten mit dem der Kundmachung folgenden Tag in Kraft.
+(3) § 1 Abs. 2 und 3, § 2 Abs. 3, die §§ 6 bis 9, § 14 Abs. 3 und die §§ 14a bis 14d sowie § 18a samt Überschriften und die Überschrift des dritten Abschnitts in der Fassung der PatVG-Novelle 2018, BGBl. I Nr. 12/2019, treten mit dem der Kundmachung folgenden Tag in Kraft.
+(4) § 14d in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 18a
 <!-- {"label":"§ 18a","id":"NOR40211871","since":"2019-01-16","amended_by":"BGBl. I Nr. 12/2019"} -->
