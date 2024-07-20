@@ -284,13 +284,18 @@ Die Versicherungsvertreter/innen nach den Z 1 und 2 sind in der Hauptversammlung
 (5) Scheidet ein Vorsitzender/eine Vorsitzende (ein Stellvertreter/eine Stellvertreterin) eines Verwaltungskörpers infolge Enthebung (§ 20) vom Amt als Versicherungsvertreter/in aus und tritt nachträglich die Entscheidung über diese Enthebung außer Kraft, so erlöschen mit dem gleichen Zeitpunkt die rechtlichen Wirkungen einer bereits erfolgten Wahl des Nachfolgers/der Nachfolgerin und es ist neuerlich eine entsprechende Wahl durchzuführen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40210655","since":"2020-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40264503","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Angelobung der Versicherungsvertreter/innen**
-§ 25. Der Obmann/Die Obfrau des Versicherungsträgers, sein/ihr Stellvertreter bzw. seine/ihre Stellvertreterin, die Vorsitzenden der Hauptversammlung sowie der Landesstellenausschüsse und ihre Stellvertreter/innen sind von der Aufsichtsbehörde, die übrigen Versicherungsvertreter/innen vom Obmann/von der Obfrau bzw. vom vorläufigen Verwalter/von der vorläufigen Verwalterin anzugeloben und dabei nachweislich auf ihre Pflichten nach § 21 hinzuweisen.
+§ 25. (1) Der Obmann/Die Obfrau des Versicherungsträgers, sein/ihr Stellvertreter bzw. seine/ihre Stellvertreterin, die Vorsitzenden der Hauptversammlung sowie der Landesstellenausschüsse und ihre Stellvertreter/innen sind von der Aufsichtsbehörde anzugeloben und dabei nachweislich auf ihre Pflichten nach § 21 hinzuweisen.
+(2) Für die übrigen Versicherungsvertreter/innen gilt Abs. 1 mit der Maßgabe, dass diese
+- 1. im Verwaltungsrat vom Obmann/von der Obfrau,
+- 2. in der Hauptversammlung vom/von der Vorsitzenden der Hauptversammlung,
+- 3. in den Landesstellenausschüssen vom/von der Vorsitzenden des Landesstellenausschusses
+bzw. vom vorläufigen Verwalter/von der vorläufigen Verwalterin anzugeloben sind.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40210656","since":"2020-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR40264504","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **ABSCHNITT III**
 **Aufgaben der Verwaltungskörper**
@@ -302,7 +307,7 @@ Die Versicherungsvertreter/innen nach den Z 1 und 2 sind in der Hauptversammlung
 - 4. die Vertretung des Versicherungsträgers nach außen in jenen Angelegenheiten, die nicht der Beschlussfassung des Verwaltungsrates oder der Hauptversammlung bedürfen.
 Dem Verwaltungsrat ist über die laufenden Verwaltungsgeschäfte nach Z 1 gemäß der Geschäftsordnung nachträglich, mindestens halbjährlich Bericht zu erstatten.
 (2) Die Vertretungsbefugnis natürlicher Personen wird durch eine Bescheinigung der Aufsichtsbehörde oder einen Auszug aus dem die sonstigen Betroffenen erfassenden Teil des Ergänzungsregisters (§ 6 Abs. 4 in Verbindung mit § 2 Z 7 des EGovernment-Gesetzes, BGBl. I Nr. 10/2004) nachgewiesen.
-(3) Beschlüsse des Verwaltungsrates werden mit einfacher Mehrheit der Stimmen gefasst. Für Beschlüsse über den Abschluss von Verträgen mit den im Sechsten Teil des ASVG bezeichneten Vertragspartner/inne/n sind jedoch bis zur Zusammenführung der Rechnungskreise nach § 52 Abs. 5 drei Viertel der Stimmen erforderlich, danach die einfache Stimmenmehrheit.
+(3) Beschlüsse des Verwaltungsrates werden mit einfacher Mehrheit der Stimmen gefasst. Für Beschlüsse über den Abschluss von Verträgen mit den im Sechsten Teil des ASVG bezeichneten Vertragspartner/inne/n sind jedoch bis zur Zusammenführung der Rechnungskreise nach § 53 Abs. 7 drei Viertel der Stimmen erforderlich, danach die einfache Stimmenmehrheit.
 (4) In folgenden Angelegenheiten bedürfen Beschlüsse des Verwaltungsrates zu ihrer Wirksamkeit der Zweidrittelmehrheit der gültig abgegebenen Stimmen:
 - 1. die dauernde Veranlagung von Vermögensbeständen;
 - 2. der Abschluss von Verträgen mit den im Sechsten Teil bezeichneten und sonstigen Vertragspartner/inne/n, wenn diese Verträge eine wesentliche dauernde Belastung des Versicherungsträgers herbeiführen;
@@ -315,7 +320,7 @@ nur dann fassen, wenn ein Bedarf für das jeweilige Bauvorhaben besteht. Die Bed
 (6) Beschlüsse des Verwaltungsrates über die Erstellung von Dienstpostenplänen (§ 45 Abs. 1), soweit sie sich auf die Gehaltsgruppen F (Höherer Dienst) und G (Leitender Dienst) der Dienstordnung A für die Angestellten bei den Sozialversicherungsträgern Österreichs (DO. A) erstrecken, bedürfen der Genehmigung durch die Aufsichtsbehörde im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40210657","since":"2020-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR40264505","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Aufgaben der Hauptversammlung**
 § 27. (1) Die Hauptversammlung des Versicherungsträgers hat jährlich mindestens zweimal zusammenzutreten. Sie ist vom Verwaltungsrat einzuberufen. Ihr ist vorbehalten:
@@ -324,7 +329,7 @@ nur dann fassen, wenn ein Bedarf für das jeweilige Bauvorhaben besteht. Die Bed
 - 3. die Beschlussfassung über die Entlastung des Verwaltungsrates;
 - 4. die Beschlussfassung über die Satzung und Krankenordnung sowie ihre Änderungen.
 (2) Der beeidete Wirtschaftsprüfer/Die beeidete Wirtschaftsprüferin nach Abs. 1 Z 2 ist von der Hauptversammlung zu beauftragen.
-(3) Die Beschlüsse der Hauptversammlung werden mit einfacher Mehrheit der Stimmen gefasst. Für Beschlüsse betreffend Angelegenheiten nach Abs. 1 Z 1 sind jedoch bis zur Zusammenführung der Rechnungskreise nach § 53 Abs. 6 drei Viertel der abgegebenen Stimmen erforderlich, danach die einfache Stimmenmehrheit. Über die im Abs. 1 Z 2 bis 4 genannten Gegenstände kann nur mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen gültig Beschluss gefasst werden. Bei Ablehnung der Entlastung hat die Aufsichtsbehörde zu entscheiden.
+(3) Die Beschlüsse der Hauptversammlung werden mit einfacher Mehrheit der Stimmen gefasst. Für Beschlüsse betreffend Angelegenheiten nach Abs. 1 Z 1 sind jedoch bis zur Zusammenführung der Rechnungskreise nach § 53 Abs. 7 drei Viertel der abgegebenen Stimmen erforderlich, danach die einfache Stimmenmehrheit. Über die im Abs. 1 Z 2 bis 4 genannten Gegenstände kann nur mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen gültig Beschluss gefasst werden. Bei Ablehnung der Entlastung hat die Aufsichtsbehörde zu entscheiden.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40210658","since":"2020-01-01"} -->
@@ -403,19 +408,19 @@ Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkann
 (4) Der Versicherungsträger hat dafür zu sorgen, dass die Veranlagung durch Personen erfolgt, die dafür fachlich geeignet sind und eine entsprechende Berufserfahrung nachweisen können. Für jede Vermögensanlage ist begleitend ein Risikomanagement durchzuführen. Eine angemessene Funktionstrennung zwischen der Veranlagung und dem Risikomanagement ist zu gewährleisten.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40230082","since":"2020-12-24","amended_by":"BGBl. I Nr. 158/2020"} -->
+<!-- {"label":"§ 34","id":"NOR40264506","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Genehmigung zu Veränderungen von Vermögensbeständen**
-§ 34. (1) Beschlüsse der Verwaltungskörper über Veränderungen im Bestand von Liegenschaften, insbesondere über deren Erwerbung, Belastung oder Veräußerung, oder über die Errichtung oder Erweiterung von Gebäuden bedürfen zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz und den Bundesminister für Finanzen. Das gleiche gilt für den Umbau von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist.
+§ 34. (1) Beschlüsse der Verwaltungskörper über Veränderungen im Bestand von Liegenschaften, insbesondere über deren Erwerbung, Belastung oder Veräußerung, oder über die Errichtung oder Erweiterung von Gebäuden bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen. Das gleiche gilt für den Umbau von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist.
 (2) Die Genehmigung nach Abs. 1 ist nur erforderlich,
 - 1. wenn dem Beschluss ein Betrag zugrunde liegt, der das Dreitausendfache der Höchstbeitragsgrundlage nach § 45 Abs. 1 ASVG übersteigt, oder
 - 2. wenn Erhaltungs- oder Instandsetzungsarbeiten mit genehmigungspflichtigen Vorhaben in ursächlichem Zusammenhang stehen.
-(3) Beschlüsse des Verwaltungsrates über den Abschluss von Bestandverträgen bedürfen zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz und den Bundesminister für Finanzen.
+(3) Beschlüsse des Verwaltungsrates über den Abschluss von Bestandverträgen bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen.
 (4) Die Genehmigung nach Abs. 3 ist nur erforderlich, wenn
 - 1. die den beschlussgegenständlichen Bestandvertrag betreffende Gesamtfläche mindestens 500 m² beträgt oder
 - 2. der Jahresbruttobestandzins auf Grund des beschlussgegenständlichen Bestandvertrages das Tausendfache der Höchstbeitragsgrundlage nach § 45 Abs. 1 ASVG übersteigt oder
 - 3. der beschlussgegenständliche Bestandvertrag einen Kündigungsverzicht von mehr als zehn Jahren vorsieht.
-(5) Beschlüsse des Verwaltungsrates über Angelegenheiten nach dem Abs. 2 und 4 sind binnen einem Monat nach Beschlussfassung der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz anzuzeigen.
+(Anm.: Abs. 5 aufgehoben durch Art. 6 Z 6, BGBl. I Nr. 106/2024)
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40264507","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
@@ -471,7 +476,7 @@ Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkann
 § 40a. Gegen Bescheide der Aufsichtsbehörde und wegen Verletzung ihrer Entscheidungspflicht kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40210673","since":"2020-01-01"} -->
+<!-- {"label":"§ 41","id":"NOR40264508","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **ABSCHNITT VI**
 **Satzung, Krankenordnung und Geschäftsordnungen**
@@ -481,14 +486,14 @@ Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkann
 - 2. über die Form der Kundmachungen und rechtsverbindlichen Akte;
 - 3. über die in regelmäßigen Abständen abzuhaltenden Informationsveranstaltungen, zu der Versicherte einzuladen sind.
 (2) Durch die Satzung des Versicherungsträgers kann vorgesehen werden, dass Angelegenheiten, die in den Wirkungsbereich des Verwaltungsrates oder der Hauptversammlung fallen, bei Gefahr im Verzug zur Abwendung eines dem Versicherungsträger drohenden Schadens bzw. zur Sicherung eines dem Versicherungsträger entgehenden Vorteiles vorläufig durch Verfügung des Obmannes/der Obfrau des Verwaltungsrates zu regeln sind, wenn der in Betracht kommende Verwaltungskörper nicht rechtzeitig zusammentreten kann. Die Verfügungen sind nur dann gültig, wenn sie im Einvernehmen mit dem Stellvertreter/der Stellvertreterin des/der Vorsitzenden des Verwaltungsrates getroffen werden, bei dessen/deren Abwesenheit oder Verhinderung auch ohne deren Mitwirkung. Der/Die Vorsitzende des Verwaltungsrates hat in derartigen Fällen vom zuständigen Verwaltungskörper die nachträgliche Genehmigung einzuholen.
-(3) Änderungen der Satzung des Versicherungsträgers, die durch Änderungen der Rechtslage oder der Vertragslage (§ 13) erforderlich oder zulässig geworden sind, können rückwirkend mit jenem Zeitpunkt vorgenommen werden, mit dem sich die damit zusammenhängende Rechtslage oder Vertragslage (§ 13) geändert hat.
+(3) Änderungen der Satzung des Versicherungsträgers, die durch Änderungen der Rechtslage oder der Vertragslage (§ 14) erforderlich oder zulässig geworden sind, können rückwirkend mit jenem Zeitpunkt vorgenommen werden, mit dem sich die damit zusammenhängende Rechtslage oder Vertragslage (§ 14) geändert hat.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40210674","since":"2020-01-01"} -->
+<!-- {"label":"§ 42","id":"NOR40264509","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Krankenordnung**
 § 42. (1) Der Versicherungsträger hat eine Krankenordnung aufzustellen, die insbesondere die Pflichten der Versicherten und der Leistungsempfänger im Leistungsfall, das Verfahren bei Inanspruchnahme von Leistungen der Krankenversicherung und die Kontrolle der Kranken zu regeln hat. § 43 ist anzuwenden.
-(2) Änderungen der Krankenordnung, die durch Änderungen der Rechtslage oder der Vertragslage (§ 13) erforderlich oder zulässig geworden sind, können rückwirkend mit jenem Zeitpunkt vorgenommen werden, mit dem sich die damit zusammenhängende Rechtslage oder Vertragslage (§ 13) geändert hat.
+(2) Änderungen der Krankenordnung, die durch Änderungen der Rechtslage oder der Vertragslage (§ 14) erforderlich oder zulässig geworden sind, können rückwirkend mit jenem Zeitpunkt vorgenommen werden, mit dem sich die damit zusammenhängende Rechtslage oder Vertragslage (§ 14) geändert hat.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40210675","since":"2020-01-01"} -->
@@ -634,3 +639,13 @@ Ein gemeinsamer Rechnungskreis ist von der Hauptversammlung der Sozialversicheru
 
 **Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 46/2024**
 § 56. Die §§ 31 Abs. 6, 37 Abs. 2 und 4 sowie 49 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2024 treten rückwirkend mit 3. Jänner 2020 in Kraft.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR40264512","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
+
+**Schlussbestimmungen zu Art. 6 des Bundesgesetzes BGBl. I Nr. 106/2024 (1. Novelle)**
+§ 57. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2024 in Kraft:
+- 1. mit dem der Kundmachung folgenden Tag die §§ 25 samt Überschrift, 26 Abs. 3, 27 Abs. 3, 41 Abs. 3 und 42 Abs. 2;
+- 2. rückwirkend mit 14. Oktober 2023 § 24 Abs. 2a;
+- 3. rückwirkend mit 1. Jänner 2020 die §§ 35 und 53 Abs. 10 sowie die Überschriften zu § 3 und zu Abschnitt II des Dritten Teiles.
+(2) § 34 Abs. 5 tritt mit Ablauf des Tages der Kundmachung außer Kraft.
