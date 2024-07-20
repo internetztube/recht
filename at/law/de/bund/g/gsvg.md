@@ -1427,7 +1427,7 @@ durch einen Klinischen Psychologen oder eine Klinische Psychologin nach § 25 Ab
   - b. die sonstigen Mittel, die zur Beseitigung oder Linderung der Krankheit oder zur Sicherung des Heilerfolges dienen.
 (2) Die Kosten der Heilmittel sind vom Versicherungsträger durch Abrechnung mit den Apotheken zu übernehmen. Ein Kostenanteil der/s Versicherten (§ 86) ist nicht einzuheben. Die Apotheken übermitteln zum Zweck der Versorgungsforschung auch die der Abrechnung entsprechenden Daten, wenn keine Abrechnung des Heilmittels mit dem Träger der Krankenversicherung erfolgt, da die Rezeptgebühr nach Abs. 3 höher ist als der sonst der Krankenversicherung (inklusive Umsatzsteuer) verrechnete Preis.
 (3) Für jedes auf einem Rezept verordnete und auf Rechnung des Versicherungsträgers bezogene Heilmittel ist als Kostenbeteiligung eine Rezeptgebühr in der Höhe von 4,35 € (Anm. 1) zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag. Der vervielfachte Betrag ist auf fünf Cent zu runden. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle auf Rechnung des Versicherungsträgers zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
-(4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden. Der Versicherungsträger hat für diese Fälle besondere Rezeptvordrucke aufzulegen, die mit dem Vermerk „rezeptgebührenfrei“ zu versehen sind.
+(4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden.
 (5) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten nach Maßgabe der vom Dachverband der Sozialversicherungsträger hiezu erlassenen Richtlinien von der Einhebung der Rezeptgebühr abzusehen.
 (6) Der Versicherungsträger hat von der Einhebung der Rezeptgebühr auch bei Erreichen der in den Richtlinien des Dachverbandes nach § 30a Abs. 1 Z 15 ASVG vorgesehenen Obergrenze abzusehen.
 (__________________
@@ -1435,7 +1435,8 @@ Anm. 1: gemäß BGBl. II Nr. 348/2019 für 2020: 6,30 €
 gemäß BGBl. II Nr. 576/2020 für 2021: 6,50 €
 gemäß BGBl. II Nr. 590/2021 für 2022: 6,65 €
 gemäß BGBl. II Nr. 459/2022 für 2023: 6,85 €
-gemäß BGBl. II Nr. 407/2023 für 2024: 7,10 €)
+gemäß BGBl. II Nr. 407/2023 für 2024: 7,10 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 7,55 €)
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR40061370","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
