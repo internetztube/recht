@@ -12444,6 +12444,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 - 8. rückwirkend mit 1. Jänner 2019 die §§ 538w Abs. 1 Z 2 lit. e und 538z Abs. 1.
 (2) § 19 Abs. 1 Z 3 und 4 tritt mit Ablauf des Tages der Kundmachung außer Kraft.
 
+## § 804
+<!-- {"label":"§ 804","id":"NOR40264386","since":"2024-07-20","amended_by":"BGBl. I Nr. 107/2024"} -->
+
+**Schlussbestimmung zu Art. 3 des BGBl. I Nr. 107/2024**
+§ 804. § 111a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2024 tritt am 1. September 2024 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
