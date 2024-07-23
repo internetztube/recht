@@ -268,7 +268,7 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 § 23a. Über einzelne Module kann auf Antrag des Studierenden auch ohne Besuch des Moduls bis zum Ende des Halbjahres, welches von seiner Zahl dem vorletzten Semester der Ausbildung entspricht, eine Modulprüfung abgelegt werden. Prüfer ist ein vom Schulleiter (bei Abteilungsgliederung an berufsbildenden Schulen vom Abteilungsvorstand) zu bestellender fachkundiger Lehrer. § 23 Abs. 3 bis 6, 8 und 9 finden Anwendung. Eine Wiederholung von Modulprüfungen ist nicht zulässig.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40119695","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
+<!-- {"label":"§ 24","id":"NOR40264639","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Zeugnisse**
 § 24. (1) Dem Studierenden ist am Ende jedes Halbjahres ein Zeugnis über alle in diesem Halbjahr absolvierten Module und auf seinen Antrag ein Zeugnis über sämtliche zu einem bestimmten Zeitpunkt erfolgreich oder nicht erfolgreich abgeschlossene Module auszustellen.
@@ -281,9 +281,9 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 - 6. Teilnahmevermerke bei verbindlichen und unverbindlichen Übungen,
 - 7. Vermerke über eine allfällige Befreiung von der Teilnahme an Pflichtgegenständen und verbindlichen Übungen,
 - 8. einen Vermerk über eine allfällige Ablegung einer vorgezogenen Teilprüfung (§ 35 Abs. 4) und über die Beurteilung im Prüfungsgebiet bzw. in den Prüfungsgebieten,
-- 9. Ort und Datum der Ausstellung, Unterschrift des Schulleiters (bei Abteilungsgliederung des Abteilungsvorstandes), Rundsiegel der Schule.
+- 9. Ort und Datum der Ausstellung, Unterschrift der Schulleitung (bei Abteilungsgliederung des Abteilungsvorstandes), Rundsiegel der Schule oder Amtssignatur (§ 19 Abs. 1 des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004) anstelle von Unterschrift und Rundsiegel.
 (3) Im Zeitpunkt des erfolgreichen Abschlusses aller Module über die lehrplanmäßigen Pflichtgegenstände und der Teilnahme an verbindlichen Übungen ist ein Abschlusszeugnis auszustellen, wenn nicht gemäß § 39 Abs. 1 ein Zeugnis über eine abschließende Prüfung ausgestellt wird. In das Abschlusszeugnis können Vermerke über durch den Schulbesuch erworbene Berechtigungen (auch im Hinblick auf die EU-rechtliche Anerkennung von Diplomen und beruflichen Befähigungsnachweisen) aufgenommen werden.
-(4) Für die Formulare von Zeugnissen sind die für öffentliche Schulen vorgesehenen Unterdruckpapiere zu verwenden.
+(Anm.: Abs. 4 aufgehoben durch Art. 3 Z 2a, BGBl. I Nr. 121/2024)
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40119696","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
@@ -347,7 +347,7 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 (4) Auf Privatschulen finden die vorstehenden Absätze mit der Maßgabe Anwendung, daß der Privatschulerhalter darüber hinausgehende Gründe für die Beendigung des Schulbesuches anläßlich der Aufnahme vereinbaren kann, soweit dadurch nicht § 4 Abs. 3 des Schulorganisationsgesetzes berührt wird.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40196895","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 33","id":"NOR40264640","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **8. Abschnitt**
 **Abschließende Prüfungen; Externistenprüfungen**
@@ -357,10 +357,13 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 - 2. einer Hauptprüfung.
 (2) Die Vorprüfung besteht aus schriftlichen, mündlichen, grafischen und/oder praktischen Prüfungen.
 (3) Die Hauptprüfung besteht aus
-- 1. einer abschließenden Arbeit (einschließlich deren Präsentation und Diskussion), die selbständig und außerhalb der Unterrichtszeit zu erstellen ist (in höheren Schulen auf vorwissenschaftlichem Niveau; mit Abschluss- oder Diplomcharakter),
+- 1. an höheren Schulen einer selbständig außerhalb der Unterrichtszeit zu erstellenden abschließenden Arbeit auf vorwissenschaftlichem Niveau (einschließlich deren Präsentation und Diskussion),
+  - a) an berufsbildenden höheren Schulen mit Diplomcharakter,
+  - b) an allgemein bildenden höheren Schulen mit Abschlusscharakter, insbesondere einer forschenden, gestalterischen oder künstlerischen Arbeit (einschließlich der Dokumentation des Entstehungsprozesses).
 - 2. einer Klausurprüfung, die schriftliche, grafische und/oder praktische Klausurarbeiten und allfällige mündliche Kompensationsprüfungen umfasst, und
 - 3. einer mündlichen Prüfung, die mündliche Teilprüfungen umfasst.
 (4) Das zuständige Regierungsmitglied hat für die betreffenden Schularten (Schulformen, Fachrichtungen) nach deren Aufgaben und Lehrplänen sowie unter Bedachtnahme auf die Gleichwertigkeit der Prüfung durch Verordnung nähere Festlegungen über die Prüfungsform zu treffen. Im Fall von Übergangslehrplänen oder -lehrplanabweichungen gemäß § 6 Abs. 1a des Schulorganisationsgesetzes sind entsprechend abgeänderte Prüfungsordnungen zu erlassen und gemäß § 66 an den betroffenen Schulen kundzumachen.
+(5) An allgemein bildenden höheren Schulen kann bis einschließlich des Schuljahres 2028/29 anstelle der abschließende Arbeit gemäß Abs. 3 Z 1 lit. b eine weitere Klausurarbeit gemäß Abs. 3 Z 1 oder eine weitere mündliche Teilprüfung gemäß Abs. 3 Z 2 abgelegt werden. In der Verordnung gemäß Abs. 4 ist ein Datum festzulegen, bis zu welchem die Prüfungskandidatin oder der -kandidat der Schulleitung schriftlich bekannt zu geben hat, ob sie oder er eine abschließende Arbeit verfassen oder eine weitere (zusätzliche) schriftliche Klausurarbeit oder mündliche Teilprüfung ablegen will. Die Anmeldezahlen sind an die Bildungsdirektionen zu melden.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40247619","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
@@ -450,7 +453,7 @@ Die Bestimmungen des § 35 Abs. 2 Z 1 und 2 sowie Abs. 3 bleiben unberührt. An 
 - 4. „nicht bestanden“, wenn die Leistungen in einem oder mehreren Prüfungsgebieten nicht oder mit „Nicht genügend“ beurteilt werden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40235388","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
+<!-- {"label":"§ 39","id":"NOR40264642","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Prüfungszeugnisse**
 § 39. (1) Die Leistungen des Prüfungskandidaten oder der Prüfungskandidatin bei der Vorprüfung und auf Antrag des oder der Studierenden auch bei vorgezogenen Teilprüfungen der Hauptprüfung sowie bei der abschließenden Arbeit sind in einem Zeugnis über die Vorprüfung bzw. über die vorgezogene Teilprüfung der Hauptprüfung bzw. über die abschließende Arbeit zu beurkunden. Die Gesamtbeurteilung der Leistungen des Prüfungskandidaten oder der Prüfungskandidatin ist in einem Zeugnis über die abschließende Prüfung zu beurkunden.
@@ -464,7 +467,7 @@ Die Bestimmungen des § 35 Abs. 2 Z 1 und 2 sowie Abs. 3 bleiben unberührt. An 
 - 7. allenfalls die Entscheidung über die Zulässigkeit einer Wiederholung von Teilprüfungen (§ 40);
 - 8. allenfalls Vermerke über durch den Schulbesuch erworbene Berechtigungen (auch im Hinblick auf die EU-rechtliche Anerkennung von Diplomen und beruflichen Befähigungsnachweisen);
 - 9. die Bescheinigung des Ausbildungsniveaus nach Artikel 11 der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt berichtigt durch ABl. Nr. L 305 vom 24.10.2014 S. 115, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013, S. 132;
-- 10. Ort und Datum der Ausstellung, Unterschrift des oder der Vorsitzenden der Prüfungskommission, Rundsiegel der Schule.
+- 10. Ort und Datum der Ausstellung, Unterschrift des oder der Vorsitzenden der Prüfungskommission, Rundsiegel der Schule oder Amtssignatur (§ 19 Abs. 1 des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004) anstelle von Unterschrift und Rundsiegel.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40240080","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
@@ -619,12 +622,14 @@ abzulegen.
 § 55. Der Studierende hat außer den sonst gesetzlich festgelegten Rechten das Recht, sich im Rahmen der Förderung der Unterrichtsarbeit (§ 43) an der Gestaltung des Unterrichtes und der Wahl der Unterrichtsmittel zu beteiligen; ferner hat er das Recht auf Anhörung sowie auf Abgabe von Vorschlägen und Stellungnahmen.
 
 ## § 55a
-<!-- {"label":"§ 55a","id":"NOR40202558","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 55a","id":"NOR40264643","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Studierendenkarte**
-§ 55a. (1) Auf Verlangen und Einwilligung sowie gegen Ersatz der Gestehungskosten ist der oder dem Studierenden eine Studierendenkarte auszustellen. Die Studierendenkarte dient dem Nachweis der Eigenschaft als Studierende oder Studierender an der betreffenden Schule. Sie hat jedenfalls die Bezeichnung der Schule, den oder die Vor- sowie Familiennamen und ein Lichtbild der oder des Studierenden, deren bzw. dessen Geburtsdatum und das Ausstellungsdatum zu enthalten.
-(2) Die Studierendenkarte kann mit Einwilligung der oder des Studierenden darüber hinaus mit weiteren Funktionalitäten ausgestattet sein und elektronische Verknüpfungen zu anderen Dienstleistern aufweisen. Die Einwilligung hiefür ist schriftlich zu erteilen und kann jederzeit schriftlich widerrufen werden. Informationen über Verknüpfungen zu anderen Dienstleistern dürfen seitens der Schule nicht gespeichert werden.
-(Anm.: Abs. 3 aufgehoben durch Art. 52 Z 3, BGBl. I Nr. 32/2018)
+§ 55a. (1) Auf Verlangen und Einwilligung sowie gegen Ersatz der Gestehungskosten ist der oder dem Studierenden eine Studierendenkarte auszustellen. Die Studierendenkarte dient dem Nachweis der Eigenschaft als Studierende oder Studierender an der betreffenden Schule. Sie hat die Bezeichnung der Schule, den oder die Vor- sowie Familiennamen, den Wohnort, von dem aus die Schule besucht wird und ein Lichtbild der oder des Studierenden, deren bzw. dessen Geburtsdatum und das Ausstellungsdatum bzw. die Gültigkeitsdauer zu enthalten.
+(2) Die Studierendenkarte im Scheckkartenformat („edu.card“) ist darüber hinaus mit einem Sicherheits-Hologrammstreifen mit Kippeffekt ausgestattet und kann mit Einwilligung der oder des Studierenden elektronische Verknüpfungen aufweisen. Die Einwilligung hiefür ist schriftlich zu erteilen und kann jederzeit schriftlich widerrufen werden. Informationen über Verknüpfungen zu anderen Dienstleistern dürfen seitens der Schule nicht gespeichert werden.
+(3) Der Nachweis der Studierendeneigenschaft kann für Studierende für den maximalen Zeitraum eines Schuljahres auch mittels elektronischem Zertifikat erfolgen („edu.digicard“). Die edu.digicard ist auf Antrag der oder des Studierenden bereitzustellen. Die Beantragung des Zertifikats erfolgt mittels elektronischem Identitätsnachweis (EID) gemäß § 2 Z 10 sowie § 4 EGovG im Wege des Bildungsportals gemäß § 6e Bildungsdokumentationsgesetz 2020 – BilDokG 2020, BGBl. I Nr. 20/2021, für das die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung als datenschutzrechtliche Verantwortliche oder als datenschutzrechtlicher Verantwortlicher (Art. 4 Z 7 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (DatenschutzGrundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, DSGVO) fungiert. Die Ausstellung des Zertifikats hat in Form eines QRCodes zu erfolgen, der die Überprüfung von Authentizität, Gültigkeit und Integrität des Zertifikats in einer Prüf-App nach dem jeweiligen Stand der Technik ermöglicht. Die edu.digicard hat die in § 55a Abs. 1 letzter Satz enthaltenen Daten zu enthalten. Die Ausstellung der Zertifikate und die Bereitstellung hat für die betreffenden Studierenden kostenlos zu erfolgen.
+(4) Für den Nachweis in vereinfachter Form gemäß § 4 Abs. 6 EGovG können die Daten gemäß Abs. 1 für die Dauer von höchstens 14 Monaten zum EID dieser Person gespeichert werden. Es ist in der Applikation ersichtlich zu machen, wann die Daten zuletzt aktualisiert wurden.
+(5) Zum Zweck der Eintragung der in Abs. 1 genannten Daten in die Personenbindung gemäß § 4 Abs. 2 EGovG sowie zum Zweck des Nachweises deren Bestands in vereinfachter Form gemäß § 4 Abs. 6 EGovG sind diese aus dem Datenverbund der Schulen gemäß § 6 BilDokG 2020 der Stammzahlenregisterbehörde zugänglich zu machen.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40119714","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
@@ -682,7 +687,7 @@ abzulegen.
 § 60. In den Angelegenheiten dieses Bundesgesetzes ist die oder der minderjährige Studierende (Aufnahmsbewerberin oder Aufnahmsbewerber, Prüfungskandidatin oder Prüfungskandidat) zum selbständigen Handeln befugt, sofern sie oder er entscheidungsfähig ist.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40196902","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 61","id":"NOR40264644","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Verfahren**
 § 61. (1) Für Entscheidungen auf Grund dieses Bundesgesetzes, die von anderen Organen als den Schulbehörden (Schulleiter, Abteilungsvorstand, Lehrerkonferenz, Prüfungskommission usw.) zu erlassen sind, finden die allgemeinen Verfahrensbestimmungen des AVG keine Anwendung und sind die Absätze 2 bis 4 anzuwenden.
@@ -693,8 +698,16 @@ abzulegen.
 - 2. den Inhalt der Entscheidung unter Anführung der angewendeten Gesetzesstellen;
 - 3. die Begründung, wenn dem Standpunkt des Studierenden (Aufnahmsbewerbers, Prüfungskandidaten) nicht vollinhaltlich Rechnung getragen wird;
 - 4. Datum der Entscheidung;
-- 5. die Unterschrift des entscheidenden Organs, bei Kollegialorganen des Vorsitzenden;
+- 5. die Unterschrift des entscheidenden Organs, bei Kollegialorganen des Vorsitzenden oder die Amtssignatur (§ 19 Abs. 1 EGovG) anstelle der Unterschrift;
 - 6. die Belehrung über die Widerspruchsmöglichkeit, wenn dem Ansuchen nicht vollinhaltlich stattgegeben wird.
+
+## § 61a
+<!-- {"label":"§ 61a","id":"NOR40264648","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+
+**Elektronische Zustellungen und Urkundenarchiv**
+§ 61a. (1) Nach Maßgabe der vorhandenen technischen und organisatorischen Voraussetzungen können nicht nachweisliche Zustellungen an die Studierenden auch elektronisch erfolgen und zwar im Wege des von der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung betriebenen Kommunikationssystems Bildungsportal gemäß § 6e BilDokG 2020. Voraussetzung dafür ist die Aktivierung eines Nutzerkontos am Bildungsportal durch die jeweilige Teilnehmerin oder den jeweiligen Teilnehmer. Über die so erfolgte Zustellung ist die Teilnehmerin oder der Teilnehmer im Wege der hinterlegten E-Mail-Adresse oder in einer anderen technisch geeigneten Weise zu informieren. Die Wirksamkeit der Zustellung wird durch die Hinterlegung einer unrichtigen oder ungültigen E-Mail-Adresse nicht gehindert.
+(2) Nachweisliche elektronische Zustellungen haben gemäß § 35 des Zustellgesetzes – ZustG, BGBl. Nr. 200/1982, im Wege eines zugelassenen Zustelldienstes zu erfolgen.
+(3) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung ist ermächtigt vorzusehen, dass die Echtheit der über das Bildungsportal amtssignierten Urkunden mit Hilfe eines Codes in einem Urkundenarchiv des Bildungsportals gemäß § 6e BilDokG 2020 überprüft werden kann. Personen können aus diesem Urkundenarchiv ihnen zugeordnete Urkunden auch zu einem späteren Zeitpunkt im Wege des Bildungsportals erneut übermittelt bekommen. Die näheren technischen Verfahren sind durch die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung im Verordnungsweg festzulegen.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40150790","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
@@ -725,7 +738,7 @@ abzulegen.
 (4) Mit einer Ersatzbestätigung sind die gleichen Berechtigungen wie mit dem abhanden gekommenen Zeugnis verbunden.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40202559","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 65","id":"NOR40264645","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Klassenbücher**
 § 65. (1) An jeder Schule ist für jede Klasse ein Klassenbuch zu führen. Das Klassenbuch dient dazu, zur Sicherstellung und zum Nachweis der Ordnungsgemäßheit des Unterrichts Vorgänge zu dokumentieren, die im Zusammenhang mit der Organisation und der Durchführung von Unterricht stehen.
@@ -737,7 +750,7 @@ abzulegen.
 - 5. Termine für Schularbeiten und Tests,
 - 6. Anmerkungen zu den einzelnen Unterrichtsstunden: Beginn und Ende der Unterrichtsstunde, behandelter Lehrstoff, durchgeführte Prüfungen, besondere Vorkommnisse wie zB Abweichungen vom Stundenplan (Stundentausch, Supplierung, Entfall, Schulveranstaltungen ua.),
 - 7. Anmerkungen zu den einzelnen Studierenden: Fernbleiben, Aufgaben und Funktionen, besondere Vorkommnisse ua.
-Besondere Kategorien personenbezogener Daten im Sinne des Art. 9 Abs. 1 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, dürfen nur dann im Klassenbuch vermerkt werden, wenn deren Dokumentation für die Zweckerreichung gemäß Abs. 1 ein erhebliches öffentliches Interesse darstellt.
+Besondere Kategorien personenbezogener Daten im Sinne des Art. 9 Abs. 1 der Datenschutz-Grundverordnung dürfen nur dann im Klassenbuch vermerkt werden, wenn deren Dokumentation für die Zweckerreichung gemäß Abs. 1 ein erhebliches öffentliches Interesse darstellt.
 (3) Klassenbücher sind gesichert und vor dem Zugriff anderer Personen als dem an der Schule tätigen Lehr- und Verwaltungspersonal geschützt zu verwahren. Sie können statt in Schriftform auch elektronisch geführt werden, wobei das Einräumen von Abfrageberechtigungen und das Schaffen von Einsichts- oder Zugriffsmöglichkeiten für andere Personen als dem an der Schule tätigen Lehr- und Verwaltungspersonal sowie Studierende nicht zulässig sind. Für Studierende darf ein Personenbezug nur hinsichtlich der eigenen Person hergestellt werden. Es sind Datensicherheitsmaßnahmen gemäß Art. 32 der Datenschutz-Grundverordnung zu treffen und es sind die Bestimmungen des § 6 des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, über das Datengeheimnis anzuwenden.
 (4) Klassenbücher sind unter Beachtung der Zugriffsbeschränkungen und Datensicherheitsmaßnahmen drei Jahre ab dem Ende des letzten Schuljahres der betreffenden Klasse oder des betreffenden Jahrganges an der Schule aufzubewahren.
 (5) Klassenbücher von öffentlichen Schulen, die aufgelassen werden, sind von der zuständigen Schulbehörde zur Aufbewahrung zu übernehmen.
@@ -789,7 +802,7 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 (2) Die Bestimmungen des Religionsunterrichtsgesetzes bleiben unberührt.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40247621","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
+<!-- {"label":"§ 69","id":"NOR40264646","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Inkrafttreten**
 § 69. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft.
@@ -838,6 +851,13 @@ Anwendung. Mit Zustimmung des Schulgemeinschaftsausschusses können die Bestimmu
 (20) § 34 Abs. 2 Z 2, § 38 Abs. 3 vierter Satz und Abs. 3 letzter Satz sowie § 40 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021 treten mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; § 72 samt Überschrift tritt mit 1. Mai 2022 außer Kraft.
 (21) § 72b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (22) § 32 Abs. 1 Z 4, § 34 Abs. 4 und § 36 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2022 treten mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(23) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2024 treten wie folgt in Kraft:
+- 1. § 24 Abs. 2 Z 9, § 39 Abs. 2 Z 10, § 55a, § 61 Abs. 4 Z 5, § 61a samt Überschrift sowie § 65 Abs. 2 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und sind nach Maßgabe der technischen Möglichkeiten anzuwenden;
+- 2. § 33 Abs. 3 Z 1 und Abs. 5 sowie § 72a Abs. 1 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und finden auf abschließende Prüfungen ab dem Haupttermin 2026 Anwendung;
+- 3. § 34 Abs. 2 Z 2 tritt mit 1. März 2025 in Kraft;
+- 4. § 72a Abs. 2 samt Überschrift tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft;
+- 5. § 24 Abs. 4 sowie § 72b samt Überschrift treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes außer Kraft;
+- 6. § 33 Abs. 5 tritt mit 1. Jänner 2030 außer Kraft.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40202561","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -852,18 +872,10 @@ Anwendung. Mit Zustimmung des Schulgemeinschaftsausschusses können die Bestimmu
 § 71. § 65 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 56/2016 ist für Protokolle und Aufzeichnungen, die bis 31. August 2016 angefertigt wurden, weiter anzuwenden.
 
 ## § 72a
-<!-- {"label":"§ 72a","id":"NOR40230650","since":"2021-01-08","amended_by":"BGBl. I Nr. 19/2021"} -->
+<!-- {"label":"§ 72a","id":"NOR40264647","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
-**Abschließende Prüfungen einschließlich Reife- und Diplomprüfungen für die Schuljahre 2019/20 und 2020/21**
-§ 72a. In Ausnahme zu den Bestimmungen des 5. bis 8. Abschnittes dieses Bundesgesetzes über abschließende Prüfungen einschließlich Reife- und Diplomprüfungen kann der Bundesminister für Bildung, Wissenschaft und Forschung für die genannten Prüfungen für die Schuljahre 2019/20 und 2020/21 mit Verordnung Regelungen treffen. Diese Verordnung muss zumindest Regelungen über Form und Umfang der Prüfungen, die Zusammensetzung der Prüfungskommissionen, die Prüfungstermine, die Zulassung zur Prüfung, die Prüfungsgebiete, die Aufgabenstellungen und den Prüfungsvorgang enthalten.
-
-## § 72b
-<!-- {"label":"§ 72b","id":"NOR40244977","since":"2022-07-01"} -->
-
-**Festlegung von Fristen und schuljahresübergreifenden Regelungen für die Schuljahre 2019/20 bis 2022/23 aufgrund von Maßnahmen zur Bekämpfung von COVID-19**
-§ 72b. In Ausnahme zu den Bestimmungen dieses Bundesgesetzes kann der Bundesminister für Bildung, Wissenschaft und Forschung für die Schuljahre 2019/20 bis 2022/23 mit Verordnung
-- 1. bestehende Stichtage abweichend festsetzen und gesetzliche Fristen verkürzen, verlängern oder verlegen,
-- 2. die Schulleitung ermächtigen, in Abstimmung mit den die einzelnen Unterrichtsgegenstände unterrichtenden Lehrerinnen und Lehrern von der Aufteilung der Bildungs- und Lehraufgaben und des Lehrstoffes, auf die einzelnen Schulstufen und Semester in den Lehrplänen abzuweichen,
-- 3. den Einsatz von elektronischer Kommunikation für die Abhaltung von Konferenzen, für Unterricht und Leistungsfeststellung und beurteilung regeln und
-- 4. für Schularten, Schulformen, Schulen, Schulstandorte, einzelne Klassen oder Gruppen oder Teile von diesen einen ortsungebundenen Unterricht mit oder ohne angeleitetem Erarbeiten des Lehrstoffes anordnen.
-Diese Verordnung muss unter Angabe der Geltungsdauer und einer neuen Regelung jene gesetzlichen Bestimmungen benennen, von welchen abgewichen werden soll und kann rückwirkend mit 16. März 2020 in Kraft gesetzt werden.
+**Übergangsrecht betreffend die autonome Entscheidung über die Erstellung einer vorwissenschaftlichen Arbeit an allgemein bildenden höheren Schulen**
+§ 72a. (1) Für Prüfungskandidatinnen und -kandidaten die an einer allgemein bildenden höheren Schule bis zum Ende des Schuljahres 2023/24 zumindest erstmalig zur abschließenden Prüfung zugelassen wurden, gelten die Bestimmungen über die abschließenden Prüfungen in der Fassung vor dem Bundesgesetzblatt BGBl. I Nr. 121/2024.
+(2) Im Schuljahr 2024/25 können Studierende, die sich erstmals zur abschließenden Prüfung anmelden, bis zum 30. September 2024 der Schulleitung schriftlich bekannt geben,
+- 1. anstelle der abschließenden Arbeit eine weitere schriftliche Klausurprüfung oder mündliche Teilprüfung ablegen zu wollen oder
+- 2. im Einvernehmen mit der betreuenden Lehrperson ein bereits festgelegtes und genehmigtes Thema für die abschließende Arbeit durch eine forschende, gestalterische oder künstlerische Arbeit gemäß § 33 Abs. 3 Z 1 lit. b zu ersetzten.
