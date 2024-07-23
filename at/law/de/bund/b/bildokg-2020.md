@@ -27,7 +27,7 @@ language_status: "official"
 (2) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes, BGBl. Nr. 341/1981, auch im Anwendungsbereich dieses Bundesgesetzes anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40230938","since":"2021-01-08"} -->
+<!-- {"label":"§ 2","id":"NOR40264678","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes sind zu verstehen:
@@ -70,9 +70,21 @@ language_status: "official"
   - a) unter bPK-AS das bereichsspezifische Personenkennzeichen des Tätigkeitsbereichs „Amtliche Statistik“,
   - b) unter bPK-BF das bereichsspezifische Personenkennzeichen des Tätigkeitsbereichs „Bildung und Forschung“, und
   - c) unter bPK-SV das bereichsspezifische Personenkennzeichen des Tätigkeitsbereichs „Sozialversicherung“
-gemäß der EGovernment-Bereichsabgrenzungsverordnung – E-Gov-BerAbgrV, BGBl. II Nr. 289/2004,
-- 15. unter einem verschlüsselten bPK: ein bPK, das einer Verschlüsselung gemäß § 13 Abs. 2 E-GovG zugeführt wurde und
-- 16. unter bildungseinrichtungsspezifischem Personenkennzeichen: ein Personenkennzeichen, das von einer Bildungseinrichtung den ihr zugehörigen Schülerinnen und Schülern oder Studierenden zu Zwecken der Schülerinnen- und Schüler- oder Studierendenverwaltung zugewiesen wird.
+gemäß der EGovernment-Bereichsabgrenzungsverordnung – E-Gov-BerAbgrV, BGBl. II Nr. 289/2004;
+- 15. unter einem verschlüsselten bPK: ein bPK, das einer Verschlüsselung gemäß § 13 Abs. 2 E-GovG zugeführt wurde;
+- 16. unter bildungseinrichtungsspezifischem Personenkennzeichen: ein Personenkennzeichen, das von einer Bildungseinrichtung den ihr zugehörigen Schülerinnen und Schülern oder Studierenden zu Zwecken der Schülerinnen- und Schüler- oder Studierendenverwaltung zugewiesen wird;
+- 17. unter „Bildungsstammportal“: ein Anmeldeportal für Schülerinnen und Schüler, Lehrpersonen sowie Erziehungsberechtigte zum Zweck der Benutzer- und Berechtigungsverwaltung für den Zugang zu ITSystemen und Diensten;
+- 18. unter „Bildungsportalverbund“: die Gesamtheit der Bildungsstammportale, deren Betreiberinnen und Betreiber einer Vereinbarung zu gemeinsamen Rechten, Pflichten und Nutzungsbedingungen (Bildungsportalverbundvereinbarung) beigetreten sind;
+- 19. unter „Bildungsportal“: das Bildungsportal des Bundes – bildung.gv.at, ein Anwendungsportal, das nach erfolgter Anmeldung am Bildungsstammportal Zugriff auf die ITSysteme und Dienste ermöglicht, für die eine entsprechende Berechtigung vorliegt;
+- 20. unter „ITSysteme und Dienste“: Systeme und Dienste gemäß Art. 32 DSGVO, die insbesondere in Schulen zur Erfüllung der gesetzlichen Aufgaben bzw. im öffentlichen Interesse sowie zur Durchführung von Datenverarbeitungen der Schulverwaltung, der Unterrichtsdokumentation und zu Zwecken des IKTgestützten Unterrichts gemäß § 14a SchUG eingesetzt werden;
+- 21. unter „Personenstammdaten“ folgende Daten von Schülerinnen und Schülern sowie deren Erziehungsberechtigten, die aus öffentlichen Registern zu übermitteln sind:
+  - a) Namen, Geburtsdatum, Hauptwohnsitz, weitere Wohnsitze, Geschlecht, Staatsangehörigkeit aus dem Zentralen Melderegister (ZMR) gemäß § 16 Meldegesetz 1991 (MeldeG), BGBl. Nr. 9/1992, bzw. dem Ergänzungsregister für natürliche Personen gemäß § 6 Abs. 4 E-GovG,
+  - b) das bereichsspezifische Personenkennzeichen Bildung und Forschung – bPK (BF) – sowie weitere rechtlich benötigte verschlüsselte bereichsspezifische Personenkennzeichen anderer Bereiche aus dem Stammzahlenregister,
+  - c) besondere Personenstandsdaten zur Geburt gemäß § 2 Abs. 3 Z 1 des Personenstandsgesetzes 2013 – PStG 2013, BGBl. I Nr. 16/2013, eingeschränkt auf Elterndaten gemäß § 2 Abs. 2 Z 1 bis 3, 5 bis 7 PStG 2013, aus dem Zentralen Personenstandsregister (ZPR) zum Zweck der Ermittlung der dort eingetragenen Eltern als vermutliche Erziehungsberechtigte der Schülerinnen und Schüler,
+  - d) das Lichtbild der Schülerin bzw. des Schülers aus dem Identitätsdokumentenregister, dem Führerscheinregister sowie dem Fremdenregister zum Zweck der Ausstellung der Schülerkarten gemäß § 5 Abs. 1 Z 11,
+  - e) Daten der Schülerinnen und Schüler gemäß § 5 Abs. 1 Z 1 bis 4 und 12 bis 15 aus den Evidenzen der Schülerinnen und Schüler,
+  - f) die Schulerhalterin oder der Schulerhalter, die Schulbezeichnung sowie die Anschrift der Schule;
+- 22. unter „Bildungsdaten“: jene mit dem Schulbesuch zusammenhängenden Daten, die keine Personenstammdaten sind und die im Zuge der Ausbildung gemäß den schulrechtlichen Vorschriften zu verarbeiten sind. Darunter sind Daten gemäß § 5 Abs. 1 Z 16 bis 20 sowie Daten der Anlagen 1 bis 3 und 6 zu verstehen. Diese Daten werden nur in den lokalen Evidenzen der jeweils besuchten Schule verarbeitet, sowie gemäß den Bestimmungen dieses Bundesgesetzes im Datenverbund der Schulen zu gesetzlich festgelegten Zwecken bereitgestellt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40230939","since":"2021-01-08"} -->
@@ -93,19 +105,26 @@ im automationsunterstützten Datenverkehr bekannt zu geben.
 (7) Geben Personen, auf die Abs. 6 zutrifft, der Bildungseinrichtung eine Sozialversicherungsnummer später bekannt oder können bPK später erzeugt werden, so ist bei dessen bzw. deren erstmaliger Übermittlung an die Bundesanstalt „Statistik Österreich“ das Ersatzkennzeichen zum Zweck der eindeutigen Zuordnung zusätzlich anzugeben. Die Bundesanstalt „Statistik Österreich“ hat alle Datensätze dieser Personen auf das bPK bzw., falls kein bPK erzeugt werden konnte, auf die Sozialversicherungsnummer, zusammenzuführen und entsprechend zu speichern. Stimmen die so ermittelten Daten zur Person nicht überein, so hat auf Verlangen der Bundesanstalt „Statistik Österreich“ der Dachverband der österreichischen Sozialversicherungsträger die Sozialversicherungsnummern zu den verschlüsselten bPK-SV zu ermitteln und die Sozialversicherungsnummern mit den bPK-BF und bPK-AS, jeweils in verschlüsselter Form, an die Bundesanstalt „Statistik Österreich“ zum Zwecke der Datenbereinigung zu übermitteln.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40230940","since":"2021-01-08"} -->
+<!-- {"label":"§ 4","id":"NOR40264679","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Allgemeine datenschutzrechtliche Bestimmungen**
 § 4. (1) Verantwortliche im Sinne des Art. 4 Z 7 DSGVO sind
-- 1. für die Evidenzen der Schülerinnen und Schüler gemäß § 5 Abs. 1 und 2 und jene der Studierenden an den Bildungseinrichtungen deren Leiterinnen oder Leiter im Sinne des § 2 Z 8 und 10, bezüglich der Einrichtungen gemäß § 2 Z 4 lit. e deren Erhalterin, sowie
-- 2. bezüglich der Evidenzen der Schülerinnen und Schüler gemäß § 5 Abs. 3 und 4 die zuständige Bildungsdirektorin oder der zuständige Bildungsdirektor.
-(2) Werden Zwecke der und Mittel zur Verarbeitung durch Verantwortliche gemäß Abs. 1 gemeinsam mit der zuständigen Bundesministerin oder dem zuständigen Bundesminister festgelegt, so sind die in Abs. 1 genannten Verantwortlichen und die zuständige Bundesministerin oder der zuständige Bundesminister gemeinsam Verantwortliche gemäß Art. 26 DSGVO. Für diese Fälle sind die jeweiligen Verpflichtungen der gemeinsam Verantwortlichen in transparenter Form in einer Vereinbarung festzulegen. Das gilt nicht in den Fällen von Verarbeitungen nach gesetzlichen Vorgaben oder nach Vorgaben der zuständigen Bundesministerin oder des zuständigen Bundesministers, in denen folgende Aufgaben jedenfalls von der zuständigen Bundesministerin oder dem zuständigen Bundesminister zu erfüllen sind:
-- 1. Führung von Verzeichnissen von Verarbeitungstätigkeiten gemäß Art. 30 DSGVO sowie
-- 2. Durchführung allfälliger Datenschutz-Folgenabschätzungen gemäß Art. 35 DSGVO.
+- 1. die jeweilige Schulleiterin bzw. der jeweilige Schulleiter hinsichtlich
+  - a) der Rechtmäßigkeit der Verarbeitung personenbezogener Daten und Einhaltung der Grundsätze des Art. 5 DSGVO durch die Bildungseinrichtung,
+  - b) der Wahrung der organisatorischen Datensicherheitsmaßnahmen durch die Bildungseinrichtung gemäß § 9 IKTSchulverordnung, BGBl. II Nr. 382/2021, sowie
+  - c) der Wahrung der Rechte der betroffenen Schülerinnen oder Schüler einer Bildungseinrichtung sowie deren Erziehungsberechtigter,
+wobei die Schulleiterin bzw. der Schulleiter hinsichtlich ihrer datenschutzrechtlichen Aufgaben durch eine Datenschutzbeauftragte oder einen Datenschutzbeauftragten in der zuständigen Schulbehörde zu unterstützen ist;
+- 2. die Stelle des öffentlichen Bereichs bzw. eine Schulerhalterin oder ein Schulerhalter, die bzw. der über die technisch-organisatorische Ausgestaltung und den Einsatz der ITSysteme und Dienste entscheidet, hinsichtlich der Gewährleistung der Datensicherheit derselben (zB einer Schulverwaltungssoftware und deren Hosting);
+- 3. die zuständige Bildungsdirektorin oder der zuständige Bildungsdirektor für die Evidenzen der Schülerinnen und Schüler hinsichtlich des gleichwertigen Unterrichts für die der allgemeinen Schulpflicht unterliegenden Schülerinnen und Schüler gemäß § 5 Abs. 3 und 4 und
+- 4. die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung für
+  - a) die Gesamtevidenzen der Schülerinnen und Schüler und der Studierenden, die Durchführung von Vorhaben im öffentlichen Interesse gemäß § 13, den Datenverbund der Schulen und das Bildungsstammportal des Bundes, wobei die Bundesrechenzentrum GmbH (BRZ GmbH) den Datenverbund der Schulen und das Bildungsstammportal des Bundes als Auftragsverarbeiterin gemäß Art. 4 Z 8 DSGVO nach Maßgabe eines Vertrages gemäß Art. 28 Abs. 3 DSGVO betreibt,
+  - b) das Bildungsportal sowie
+  - c) für alle IT-Systeme und Dienste, die seitens der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung bereitgestellt werden oder in denen Daten aus dem Datenverbund der Schulen zu Zwecken des Schulrechtsvollzugs verarbeitet werden.
+(Anm.: Abs. 2 aufgehoben durch Art. 4 Z 5, BGBl I Nr. 121/2024)
 (3) Die zuständige Bundesministerin oder der zuständige Bundesminister hat durch Verordnung festzulegen:
 - 1. geeignete technische und organisatorische Maßnahmen zur Gewährleistung der Sicherheit der Datenverarbeitung gemäß Art. 32 DSGVO (das sind insbesondere Maßnahmen zur sicheren Authentifizierung und sicheren Datenübertragung auf Endgeräten, Mindestanforderungen an die eingesetzte Hostingumgebung sowie Leitlinien für von den Bildungseinrichtungen festzulegenden IT-Nutzungsbedingungen),
-- 2. geeignete technische und organisatorische Maßnahmen zur Abfrage insbesondere im Stammzahlenregister zur Ausstattung mit bereichsspezifischen Personenkennzeichen gemäß den §§ 9 und 10 E-GovG (insbesondere Schnittstellendefinitionen, Übertragungsprotokolle und Datenformate zwischen den Softwareprodukten) und
-- 3. den Inhalt der Vereinbarung gemäß Abs. 2.
+- 2. geeignete technische und organisatorische Maßnahmen zur Abfrage insbesondere im Stammzahlenregister zur Ausstattung mit bereichsspezifischen Personenkennzeichen gemäß den §§ 9 und 10 E-GovG (insbesondere Abfragezeitpunkte, Schnittstellendefinitionen, Übertragungsprotokolle und Datenformate zwischen den Softwareprodukten) und
+- 3. im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Inneres geeignete technische und organisatorische Maßnahmen zur Abfrage im ZMR zur Ausstattung mit Meldedaten gemäß § 2 Z 21 lit. a, sowie im ZPR zur Ausstattung mit allgemeinen Personenstandsdaten der Eltern von Schülerinnen und Schülern (insbesondere Abfragezeitpunkte, Schnittstellendefinitionen, Übertragungsprotokolle und Datenformate zwischen den Softwareprodukten).
 (4) Die zuständige Bundesministerin oder der zuständige Bundesminister hat
   - a) den Bildungsdirektorinnen und Bildungsdirektoren sowie
   - b) der Leiterin oder dem Leiter des Instituts des Bundes für Qualitätssicherung im österreichischen Schulwesen (IQS) unbeschadet des § 5 Abs. 2 IQS-G
@@ -130,7 +149,7 @@ nach dem Abgang der Schülerin oder des Schülers von der Bildungseinrichtung au
 (8) Die Bundesanstalt „Statistik Österreich“ hat hinsichtlich der gemäß § 18 Abs. 2 für Zwecke der Bundesstatistik zum Bildungswesen übermittelten Daten in jedem Datensatz spätestens 60 Jahre nach der letzten Datenmeldung zu dieser Schülerin oder diesem Schüler bzw. dieser oder diesem Studierenden den Personenbezug zu löschen. Davon abweichend ist der Personenbezug zum Datum gemäß § 18 Abs. 2 Z 1 lit. o spätestens 20 Jahre nach der letzten Datenmeldung zu dieser Schülerin oder diesem Schüler zu löschen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40250451","since":"2022-12-31","amended_by":"BGBl. I Nr. 227/2022"} -->
+<!-- {"label":"§ 5","id":"NOR40264680","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **2. Abschnitt**
 **Datenverarbeitungen hinsichtlich der Schülerinnen und Schüler**
@@ -159,7 +178,7 @@ automationsunterstützt im Rahmen einer Online-Abfrage unter Verwendung des bere
 - 16. das von den Erziehungsberechtigten bzw. von der Schülerin oder dem Schüler angegebene Religionsbekenntnis;
 - 17. einen festgestellten sonderpädagogischen Förderbedarf;
 - 18. die Inanspruchnahme einer Ausbildung gemäß § 8b Abs. 1 oder 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969;
-- 19. mit dem Schulbesuch zusammenhängende Daten über die Sprachen der Schülerinnen und Schüler (Erstsprachen, im Alltag gebrauchte Sprachen), die Form der Sprachförderung in der Unterrichtssprache Deutsch, die Verletzung der Schulpflicht, die Teilnahme an Unterrichts- und Betreuungsangeboten, insbesondere dem muttersprachlichen Unterricht, die Schul- bzw. Unterrichtsorganisation sowie den Bildungsverlauf, den Schulerfolg, insbesondere den Erfolg bei abschließenden Prüfungen, Externistenprüfungen, die einer abschließenden Prüfung entsprechen, sowie bei der Berufsreifeprüfung, sowie Informationen aus den Kompetenzerhebungen, gemäß Anlage 1 und
+- 19. mit dem Schulbesuch zusammenhängende Daten über die Sprachen der Schülerinnen und Schüler (Erstsprachen, im Alltag gebrauchte Sprachen), die Form der Sprachförderung in der Unterrichtssprache Deutsch, die Verletzung der Schulpflicht, die Teilnahme an Unterrichts- und Betreuungsangeboten, insbesondere dem Erstsprachenunterricht,, die Schul- bzw. Unterrichtsorganisation sowie den Bildungsverlauf, den Schulerfolg, insbesondere den Erfolg bei abschließenden Prüfungen, Externistenprüfungen, die einer abschließenden Prüfung entsprechen, sowie bei der Berufsreifeprüfung, sowie Informationen aus den Kompetenzerhebungen, gemäß Anlage 1 und
 - 20. andere für Vollzugsaufgaben an der Schule notwendige Daten gemäß Anlage 2.
 (2) Im Fall der Ablegung einer Externistenprüfung gemäß § 42 SchUG oder § 42 SchUG-BKV, einer Studienberechtigungsprüfung gemäß 8c des Schulorganisationsgesetzes, einer Berufsreifeprüfung als Externistenprüfung gemäß § 1 Abs. 3 BRPG (einschließlich der an anerkannten Lehrgängen gemäß § 8 BRPG durchgeführten Teilprüfungen), einer Pflichtschulabschluss-Prüfung als Externistenprüfung gemäß § 1 Abs. 2 des Pflichtschulabschluss-Prüfungs-Gesetzes, BGBl. I Nr. 72/2012, (einschließlich der an anerkannten Lehrgängen gemäß § 8 des Pflichtschulabschluss-Prüfungs-Gesetzes durchgeführten Teilprüfungen) sowie im Fall der Ablegung einer Prüfung gemäß den §§ 11 Abs. 4, 13 Abs. 3 und 22 Abs. 4 des Schulpflichtgesetzes 1985, BGBl. Nr. 76/1985, hat die Schulleiterin oder der Schulleiter sowie die Leiterin oder der Leiter eines Erwachsenenbildungsinstituts jener Bildungseinrichtung, an der die Externistenprüfung bzw. die Teilprüfung durchgeführt wird, die Prüfungskandidatinnen und -kandidaten evident zu halten. Die Schulleiterin oder der Schulleiter sowie die Leiterin oder der Leiter eines Erwachsenenbildungsinstituts hat zu Zwecken der Prüfungskommission sowie der Gesamtevidenz nach Maßgabe der technischen Möglichkeiten automationsunterstützt prüfungskandidatinnen- und prüfungskandidatenbezogene Daten gemäß Abs. 1 Z 1 bis 10, 12, 13 und 15, gemäß Anlage 3 – bei Erwachsenenbildungsinstituten die Erwachsenenbildungsinstitutskennzahl statt der Schulkennzahl – zu verarbeiten.
 (3) Die zuständige Bildungsdirektorin oder der zuständige Bildungsdirektor hat für Zwecke der Ermittlung der der allgemeinen Schulpflicht unterliegenden Schülerinnen und Schüler gemäß § 16 des Schulpflichtgesetzes 1985 nach Maßgabe der technischen Möglichkeiten automationsunterstützt folgende Daten hinsichtlich der Teilnahme an einem gleichwertigen Unterricht gemäß § 11 Abs. 1 und 2 sowie § 13 Abs. 1 und 2 des Schulpflichtgesetzes 1985 schülerinnen- und schülerbezogen zu verarbeiten:
@@ -178,12 +197,12 @@ automationsunterstützt im Rahmen einer Online-Abfrage unter Verwendung des bere
 - 13. die Eigenschaft als ordentliche oder außerordentliche Schülerin bzw. ordentlicher oder außerordentlicher Schüler;
 - 14. das Datum und die Form der Beendigung der jeweiligen Ausbildung unter Angabe der Bezeichnung der beendeten Ausbildung;
 - 15. einen festgestellten sonderpädagogischen Förderbedarf und
-- 16. andere mit der Erfüllung der Schulpflicht zusammenhängende Daten, soweit zutreffend, über die Verletzung der Schulpflicht sowie den Bildungsverlauf gemäß Anlage 1.
+- 16. andere mit der Erfüllung der Schulpflicht zusammenhängende Daten, soweit zutreffend, über die Verletzung der Schulpflicht sowie den Bildungsverlauf gemäß Anlage 1 sowie die Daten der Erziehungsberechtigten gemäß Anlage 2 Z 9.
 Die Daten zur erfolgten oder nicht erfolgten Ablegung und zum Ergebnis einer Prüfung gemäß § 11 Abs. 4 oder § 13 Abs. 3 des Schulpflichtgesetzes 1985 sind von der Schulleiterin oder dem Schulleiter jener Bildungseinrichtung, an der eine solche Prüfung durchzuführen ist, der zuständigen Bildungsdirektorin oder dem zuständigen Bildungsdirektor bekannt zu geben und von dieser oder diesem zu verarbeiten. Dies gilt auch hinsichtlich der Befreiungen vom Besuch der Berufsschule durch die Schulleiterin oder den Schulleiter gemäß § 23 Abs. 3 und 4 des Schulpflichtgesetzes 1985.
 (4) Sofern keine Prüfung gemäß § 11 Abs. 4 des Schulpflichtgesetzes 1985 erforderlich ist oder von einer Prüfung gemäß § 13 Abs. 3 des Schulpflichtgesetzes 1985 abgesehen wird sowie bei Befreiung vom Besuch der Berufsschule gemäß § 23 des Schulpflichtgesetzes 1985 und bei Befreiung vom Schulbesuch gemäß § 15 des Schulpflichtgesetzes 1985 hat die jeweils zuständige Bildungsdirektorin oder der jeweils zuständige Bildungsdirektor nach Maßgabe der technischen Möglichkeiten automationsunterstützt personenbezogene Daten gemäß Abs. 1 Z 2 bis 10 und 12 sowie Anlage 3 Z 2 zu verarbeiten.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40244501","since":"2022-06-11","amended_by":"BGBl. I Nr. 76/2022"} -->
+<!-- {"label":"§ 5a","id":"NOR40264681","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Datenverarbeitungen zum Zweck des Schulbesuchs vertriebener junger Menschen aus der Ukraine**
 § 5a. (1) Zum Zweck der Unterrichtsorganisation, der Sicherstellung der Erfüllung der allgemeinen Schulpflicht sowie der Gewährleistung des Rechtes auf Bildung gemäß Art. 2 des 1. Zusatzprotokolls der Europäischen Menschenrechtskonvention – EMRK, BGBl. Nr. 210/1958, haben die Leiterinnen und Leiter von Bildungseinrichtungen gemäß § 2 Z 1 und 2 wöchentlich der jeweils zuständigen Bildungsdirektion die Leiterinnen und Leiter von Zentrallehranstalten dem Bundesminister für Bildung, Wissenschaft und Forschung, im Wege der Bundesrechenzentrum GmbH (BRZ) als Auftragsverarbeiterin der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung im Sinne des Art. 4 Z 8 der Datenschutz-Grundverordnung nachstehend genannte personenbezogene Daten hinsichtlich jener Schülerinnen und Schüler mit ukrainischer Staatsangehörigkeit die ab dem 24. Februar 2022 in die Schule aufgenommen wurden, automationsunterstützt zu übermitteln:
@@ -200,13 +219,7 @@ Die Daten zur erfolgten oder nicht erfolgten Ablegung und zum Ergebnis einer Pr�
 - 11. die Ausstellungsbehörde, das Ausstellungsdatum und die Ausstellungsnummer vorgelegter (Reise)Dokumente und
 - 12. die Kontaktdaten der Erziehungsberechtigten einschließlich jener für die elektronische Kommunikation gemäß § 70a SchUG.
 (2) Die Bildungsdirektionen haben die Daten gemäß Abs. 1 der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung im Wege der BRZ automationsunterstützt zu übermitteln.
-(3) Der Bundesminister oder die Bundesministerin für Inneres hat als Auftragsverarbeiter (Art. 4 Z 8 der Datenschutz-Grundverordnung) für die Meldebehörden als gemeinsame Verantwortliche (Art. 4 Z 7 in Verbindung mit Art. 26 der Datenschutz-Grundverordnung) gemäß § 16a Abs. 3 des Meldegesetzes 1991, BGBl. Nr. 9/1992, (MeldeG) aus dem Datenbestand des Zentralen Melderegisters (ZMR) der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung im Wege der BRZ wöchentlich automationsunterstützt einen Datenauszug hinsichtlich jener Personen mit ukrainischer Staatsbürgerschaft, zu denen ab dem Stichtag 24. Februar 2022 erstmalig ein Datensatz im ZMR angelegt wurde und die sich im siebenten bis 20. Lebensjahr befinden, zu übermitteln, der folgende Informationen enthält:
-- 1. die Namen (Vor- und Familiennamen),
-- 2. das Geburtsdatum,
-- 3. den Geburtsort,
-- 4. das Geschlecht,
-- 5. den Hauptwohnsitz und allfällige weitere die Wohnadressen in Österreich,
-- 6. soweit vorhanden: die Ausstellungsbehörde, das Ausstellungsdatum und die Ausstellungsnummer vorgelegter (Reise-)Dokumente.
+(3) Dazu sind die erforderlichen Daten gemäß § 6a sowie, soweit vorhanden, die Ausstellungsbehörde, das Ausstellungsdatum und die Ausstellungsnummer vorgelegter (Reise)Dokumente zu übermitteln.
 (4) Durch automationsunterstützten Abgleich der Daten gemäß Abs. 1 bis 3 werden wöchentlich jene Personen festgestellt, die
 - 1. in den Datenmeldungen gemäß Abs. 1 bis 3,
 - 2. ausschließlich in den Datenmeldungen gemäß Abs. 1 und 2,
@@ -215,35 +228,98 @@ erfasst sind. Die Datensätze sind mit Ende des Schuljahres zu löschen.
 (5) Hinsichtlich der nur gemäß Abs. 4 Z 3 erfassten Personen hat die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung den Bildungsdirektionen im Wege der BRZ die entsprechenden Datensätze automationsunterstützt zu übermitteln. Diese haben sodann Vorkehrungen zur Sicherstellung (bei schulpflichtigen Schülerinnen und Schülern) bzw. Ermöglichung des Schulbesuchs zu treffen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40230943","since":"2021-01-08"} -->
+<!-- {"label":"§ 6","id":"NOR40264682","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Datenverbund der Schulen**
-§ 6. (1) Für den Bereich der Schulen gemäß § 2 Z 1 wird ein Datenverbund zur Vollziehung der mit der Aufnahme von Schülerinnen und Schülern in Zusammenhang stehenden Rechtsvorschriften eingerichtet.
-(2) Gemeinsam Verantwortliche des Datenverbundes der Schulen im Sinne des Art. 4 Z 7 in Verbindung mit Art. 26 DSGVO sind die Schulleiterinnen und Schulleiter. Die Bundesrechenzentrum GmbH (BRZ-GmbH) betreibt den Datenverbund der Schulen als Auftragsverarbeiterin gemäß Art. 4 Z 8 DSGVO nach Maßgabe eines Vertrages gemäß Art. 28 Abs. 3 DSGVO.
-(3) Der Datenverbund der Schulen dient ausschließlich dem Zweck des Austauschs schülerinnen- und schülerbezogener Daten anlässlich eines Schulwechsels sowie der Vollständigkeit und der Richtigkeit der bei einem Schulwechsel in den Evidenzen der Schülerinnen und Schüler zu verarbeitenden Schülerinnen- und Schülerdaten.
-(4) Schulleiterinnen und Schulleiter haben im Datenverbund der Schulen folgende Daten zu verarbeiten:
-- 1. schülerinnen- und schülerbezogene Daten gemäß Anlage 4 Z 1, sofern die Schülerinnen und Schüler
-  - a) die letzte lehrplanmäßig vorgesehene Schulstufe einer betreffenden Schulart, ausgenommen einer allgemeinbildenden höheren oder berufsbildenden höheren Schule, oder die 4. Klasse der allgemeinbildenden höheren Schule besuchen oder
-  - b) angeben, die Aufnahme in eine andere Schule anzustreben, sowie
-- 2. schülerinnen- und schülerbezogene Daten gemäß Anlage 4 Z 2
-  - a) im Fall der Beendigung der Eigenschaft als Schülerin oder Schüler durch diese oder diesen oder
-  - b) auf Anfrage der Schulleiterin oder des Schulleiters einer die betreffende Schülerin oder den betreffenden Schüler aufnehmenden Schule bei einer Schulleiterin oder einem Schulleiter jener Schule, die die Schülerin oder der Schüler zuvor besucht hat.
-(5) Abfrageberechtigt sind die Schulleiterinnen und Schulleiter
-- 1. hinsichtlich der Daten gemäß Anlage 4 Z 1 der an der betreffenden Schule angemeldeten Schülerinnen und Schüler und
-- 2. hinsichtlich der Daten gemäß Anlage 4 Z 2 der an der betreffenden Schule aufgenommenen Schülerinnen und Schüler.
-(6) Mit der erfolgten Abfrage des Schülerinnen- und Schülerdatensatzes der die Schülerin oder den Schüler aufnehmenden Schule ist dieser unverzüglich aus dem Datenverbund der Schulen zu löschen. Werden Daten an den Datenverbund der Schulen übermittelt, jedoch nicht abgefragt, so sind diese spätestens am Ende des der Übermittlung drittfolgenden Schuljahres aus dem Datenverbund der Schulen zu löschen.
-(7) Schulleiterinnen und Schulleiter
-- 1. von an der betreffenden Schule angemeldeten, jedoch nicht aufgenommenen Schülerinnen und Schülern oder
-- 2. von Schülerinnen und Schülern, welche an der betreffenden Schule angemeldet sind und diese im kommenden Schuljahr nicht besuchen,
-haben die aus dem Datenverbund abgefragten Daten gemäß Anlage 4 Z 1 spätestens mit 31. Dezember des auf die Schülerinnen- oder Schüleranmeldung folgenden Schuljahres zu löschen.
-(8) Die BRZ-GmbH ist als Auftragsverarbeiterin des Datenverbundes der Schulen verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen. Sie hat Abfragen von gemäß Abs. 5 Abfrageberechtigten nur dann zuzulassen, wenn die Datensicherheitsmaßnahmen gemäß § 4 Abs. 5 nachgewiesen werden. § 4 Abs. 6 ist sinngemäß anzuwenden. Die Abfrage ist seitens der BRZ-GmbH so einzurichten, dass nur unter der Verwendung von Antragsdaten nach den jeweiligen gesetzlichen Bestimmungen auf die Daten von Schülerinnen und Schülern zugegriffen werden kann.
-(9) Die näheren Bestimmungen zu den Stichtagen, Verfahrensabläufen, technischen Verfahren und Formaten der Datenverarbeitung, zum Verfahren der Übermittlung von Daten an die abfrageberechtigten Einrichtungen gemäß Abs. 5 sowie zu den Datensicherheitsmaßnahmen sind durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers zu regeln.
+§ 6. (1) Für den Bereich der Schulen gemäß § 2 Z 1 und der Schulbehörden wird ein Datenverbund der Schulen bei der Bundesministerin bzw. beim Bundesminister für Bildung, Wissenschaft und Forschung zu folgenden Zwecken eingerichtet:
+- 1. für die Verarbeitung von Personenstammdaten der Schülerinnen und Schüler sowie deren Erziehungsberechtigten anlässlich der erstmaligen Aufnahme von Schülerinnen und Schülern an einer Schule (§ 6a);
+- 2. für die Bereitstellung von Personenstammdaten und Bildungsdaten der Schülerinnen und Schüler zum Zweck der Durchführung der Beendigung des Besuchs einer Schule und Aufnahme an einer anderen Schule (§ 6b);
+- 3. für die Verarbeitung von Personenstammdaten der Schülerinnen und Schüler sowie deren Erziehungsberechtigten zum Zweck der schulorganisatorischen Planung, insbesondere gemäß § 8a Abs. 3 SchOG bzw. § 8a Abs. 3 Land- und forstwirtschaftliches Bundesschulgesetz, sowie zum Zweck der Ermittlung der der allgemeinen Schulpflicht unterliegenden Schülerinnen und Schüler gemäß § 5 Abs. 3 und 4 iVm § 16 Schulpflichtgesetz 1985;
+- 4. für die Durchführung vordefinierter statistischer Auswertungen zum Zweck der Steuerung und des Qualitätsmanagements (§ 6c);
+- 5. für die Verarbeitung personenbezogener Daten der Schülerinnen und Schüler sowie deren Erziehungsberechtigten im Fall dringend gebotener Maßnahmen im Zuge des Krisenmanagements zur Abwendung unmittelbar drohender Gefahren für Leib und Leben;
+- 6. für die Verarbeitung von Personenstammdaten und Bildungsdaten der Schülerinnen und Schüler, deren Erziehungsberechtigten und der Lehrpersonen zum Zweck des Identitäts- und Berechtigungsmanagements für die Nutzung von (IT)Systemen und Diensten (§§ 6d und 6e);
+- 7. für den Austausch von gesetzlich definierten Daten über die Schnittstelle zum Register- und Systemverbund mit anderen öffentlichen Stellen entsprechend deren gesetzlichen Aufträgen und
+- 8. für die Zuordnung von bereichsspezifischen Personenkennzeichen (BF) sowie von weiteren benötigten verschlüsselten bereichsspezifischen Personenkennzeichen anderer Bereiche zu den Schülerinnen und Schülern im gleichwertigen Unterricht und deren Erziehungsberechtigten aus dem Stammzahlenregister und die Bereitstellung dieser Personenkennzeichen gemäß § 8 EGovernmentgesetz für am Bildungsportal angebundene ITSysteme und Dienste.
+(2) Der Datenverbund der Schulen hat die Personenstammdaten und Bildungsdaten gemäß § 2 Z 21 und 22 zu enthalten, die im Rahmen des Besuchs einer Bildungseinrichtung gemäß § 2 Z 1 gemäß den schulrechtlichen Anforderungen zu verarbeiten sind. Der Name, das Geburtsdatum, die E-Mailadresse sowie das bereichsspezifische Personenkennzeichen (BF) sind nach dem letzten Schulbesuch sieben Schuljahre, Daten der abschließenden Prüfungen, der Externistenprüfungen, die abschließenden Prüfungen entsprechen sowie der Berufsreifeprüfungen nach Ablegung der letzten Teilprüfung drei Jahre und weitere Personenstammdaten sowie Bildungsdaten ein Schuljahr lang im Datenverbund aufzubewahren. Wenn eine Person nach Ablauf eines Jahres nach dem Ende ihres Schulbesuches die Löschung der sie betreffenden Daten beantragt, so sind diese Daten im Datenverbund zu löschen.
+(3) Personenbezogene Abfragen sind nur zulässig, soweit dies zur Erfüllung einer gesetzlich übertragenen Aufgabe erforderlich ist. Abfrageberechtigt sind in ihrem jeweils sachlichen und örtlichen Zuständigkeitsbereich:
+- 1. hinsichtlich Abs. 1 Z 1 bis 6 die Schulleiterinnen und Schulleiter;
+- 2. hinsichtlich Abs. 1 Z 1 bis 6 und 8 die Leiterinnen und Leiter der jeweils zuständigen Schulbehörde und
+- 3. hinsichtlich Abs. 1 Z 1, Z 4 bis 8 die zuständige Bundesministerin bzw. der zuständige Bundesminister.
+(4) Die näheren Bestimmungen zu den Verfahrensabläufen, technischen Verfahren und Formaten der Datenverarbeitung, zum Verfahren der Übermittlung von Daten an die abfrageberechtigten Einrichtungen gemäß Abs. 3 sowie zu den Datensicherheitsmaßnahmen sind durch Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung zu regeln.
+
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40264691","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+
+**Verarbeitung von Personenstammdaten anlässlich der erstmaligen Aufnahme von Schülerinnen und Schülern an einer Schule**
+§ 6a. (1) Zum Zweck der Durchführung der erstmaligen Aufnahme von Schülerinnen und Schülern an einer Schule hat die Bundesministerin oder der Bundesminister für Inneres zu allen in Österreich gemeldeten Kindern, die gemäß § 2 Schulpflichtgesetz 1985 im darauffolgenden Schuljahr schulpflichtig werden, die folgenden Daten der BRZGmbH als Auftragsverarbeiterin der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung zu übermitteln:
+- 1. deren Personenstammdaten gemäß § 2 Z 21 lit. a aus dem Datenbestand des ZMR gemäß § 16a Abs. 4 MeldeG und
+- 2. deren besondere Personenstandsdaten zur Geburt aus dem Datenbestand des ZPR gemäß § 2 Abs. 3 Z 1, eingeschränkt auf Elterndaten gemäß § 2 Abs. 2 Z 1 bis 3, 5 bis 7 PStG 2013, sowie Hauptwohnsitz und weitere Wohnsitze der Eltern aus dem Datenbestand des ZMR.
+Weiters hat die Bundesministerin oder der Bundesminister für Inneres hinsichtlich der Schülerinnen und Schüler und deren Eltern das verschlüsselte bPKBF, das verschlüsselte bPK-AS sowie verschlüsselte bPK, für deren Verarbeitung eine gesetzliche Grundlage besteht, als Auftragsverarbeiterin bzw. Auftragsverarbeiter der Stammzahlenregisterbehörde an den Datenverbund der Schulen zu übermitteln. Es sind jene verschlüsselten bPK bereitzustellen, für die eine gesetzliche Verpflichtung im Sinne des § 5 Abs. 1 Z 5 oder eine andere gesetzliche Bestimmung als Grundlage zur Übermittlung aus dem Datenverbund Schule an den Register- und Systemverbund gemäß § 1 Abs. 3 Z 2 Unternehmensserviceportalgesetz, BGBl. I Nr. 52/2009, besteht. Die Festlegung der Stichtage der Übermittlung hat mit Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung zu erfolgen.
+(2) An der Schule, an der das Kind angemeldet ist, hat die Schulleitung die Daten gemäß § 2 Z 21 lit. a und b aus dem Datenverbund der Schulen in der Evidenz der Schülerinnen und Schüler zu übernehmen. Soweit eine Schülerin bzw. ein Schüler nach Prüfung durch die zuständige Bildungsdirektorin oder den zuständigen Bildungsdirektor weder im ZMR gemäß § 16 MeldeG, noch im Ergänzungsregister für natürliche Personen (ERnP) gemäß Ergänzungsregisterverordnung 2022 – ERegV 2022, BGBl. II Nr. 241/2022, eingetragen ist, hat die zuständige Bildungsdirektorin oder der zuständige Bildungsdirektor unverzüglich bei der Stammzahlenregisterbehörde gemäß § 4 ERegV 2022 um Eintragung in das ERnP anzusuchen. Für eine allenfalls nötige Überprüfung der korrekten Namensschreibweise hat die Schülerin oder der Schüler einen amtlichen Lichtbildausweis vorzulegen.
+(3) Zur automatisierten Erfassung der Personenstammdaten der Erziehungsberechtigten eines Kindes ist folgendermaßen vorzugehen:
+- 1. Die Bundesministerin oder der Bundesminister für Inneres hat die besonderen Personenstandsdaten zur Geburt gemäß § 2 Abs. 3 Z 1 PStG 2013 aus dem Datenbestand des ZPR der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zu übermitteln.
+- 2. Im Zuge der persönlichen Vorstellung des Kindes bei Aufnahme in die Schule ist durch die Schulleiterin bzw. den Schulleiter festzustellen, ob den gemäß § 2 Z 21 lit. c übermittelten Daten der Eltern zu entnehmen ist, dass diese auch die Erziehungsberechtigten sind. In diesem Fall sind die Personenstandsdaten der Eltern, die gemäß Z 1 übermittelt wurden, zu übernehmen.
+Bestehen Zweifel an der Obsorgeberechtigung gemäß § 177 des Allgemeinen bürgerlichen Gesetzbuches (ABGB), JGS Nr. 946/1811, ist im Zuge der persönlichen Vorstellung des Kindes zusätzlich zum Nachweis der Obsorgeberechtigung eine Meldebestätigung der Erziehungsberechtigten vorzulegen, aus der Namen, Geburtsdatum sowie der Hauptwohnsitz zum Zweck der Stammzahlenregisterabfrage erfasst werden können. Die Daten der Erziehungsberechtigten sind durch die aufnehmende Schule im Datenverbund der Schulen zu erfassen. Die Datensätze von Eltern, die nicht erziehungsberechtigt sind, sind unverzüglich zu löschen.
+- 3. Die zuständige Bildungsdirektorin bzw. der zuständige Bildungsdirektor hat zu jenen Erziehungsberechtigten, für die noch keine bPK gefunden wurde, unverzüglich gemäß § 4 ERegV 2022 bei der Stammzahlenregisterbehörde um Eintragung in das ERnP anzusuchen.
+(4) Zu den im ERnP aufgenommenen Personen (Kinder oder Erziehungsberechtigte) sind im Wege des Stammzahlenregisters unter Verwendung der Personenstammdaten das bPKBF sowie weitere benötigte verschlüsselte bPK anderer Bereiche zu ermitteln und im Datenverbund der Schulen zu verarbeiten.
+(5) Das in den Absätzen 1 bis 4 festgelegte Verfahren ist zudem auf jene Personen (inklusive jener gemäß § 5a) anzuwenden, die
+- 1. erstmalig in das ZMR eingetragen wurden,
+- 2. sich im 6. bis 20. Lebensjahr befinden und
+- 3. seit dem letzten Stichtag gemäß der Abfrage nach Abs. 1 aus dem Ausland nach Österreich zugezogen sind.
+(6) Die ermittelten Personenstammdaten der im ZMR gemeldeten Schülerinnen und Schüler sowie der Erziehungsberechtigten sind laufend durch die Verwendung des Änderungsdienstes gemäß § 16c MeldeG zu überprüfen und gegebenenfalls im Datenverbund der Schulen zu aktualisieren. Die Personenstandsdaten der Eltern, die aus dem Personenstandsregister übernommen wurden, sind laufend durch die Verwendung des Änderungsdienstes gemäß § 50 PStG 2013 zu überprüfen und gegebenenfalls im Datenverbund der Schulen zu aktualisieren.
+(7) Die Bundesministerin bzw. der Bundesminister für Bildung, Wissenschaft und Forschung ist ermächtigt, für alle im Datenverbund der Schulen gemäß § 6 Abs. 2 enthaltenen Personen die Daten gemäß § 2 Z 21 mittels verschlüsseltem bPK-ZP sowie dem Familiennamen im ZMR und im ZPR zum Zweck der Korrektur allfälliger falscher Schreibweisen abzufragen
+
+## § 6b
+<!-- {"label":"§ 6b","id":"NOR40264692","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+
+**Bereitstellung von Personenstammdaten und Bildungsdaten anlässlich der Beendigung des Besuchs und Aufnahme an einer anderen Schule**
+§ 6b. Anlässlich der Beendigung des Besuchs einer Schule bzw. im Zuge des Aufnahmeverfahrens an einer anderen Schule hat die Schulleiterin bzw. der Schulleiter der abgebenden Schule sowie jene der Schule, an der die Anmeldung erfolgt, die Personenstammdaten gemäß § 2 Z 21 lit. e um das Datum des Austritts bzw. Eintritts zu ergänzen. In Folge sind die aktuellen Personenstammdaten und die zum Zweck des Schulrechtvollzugs erforderlichen Bildungsdaten insbesondere gemäß der Aufnahmsverfahrensverordnung, BGBl. II Nr. 317/2006, sowie der Verordnung über Aufnahms- und Eignungsprüfungen, BGBl. Nr. 291/1975, aus dem Datenverbund der Schulen für die Verwendung in der lokalen Evidenz der nunmehr besuchten Schule zu übernehmen sowie bis zur Beendigung des Besuchs einer Schule allenfalls im Datenverbund der Schulen zu aktualisieren.
+
+## § 6c
+<!-- {"label":"§ 6c","id":"NOR40264693","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+
+**Durchführung vordefinierter statistischer Auswertungen zum Zweck der Steuerung und des Qualitätsmanagements**
+§ 6c. Im Datenverbund der Schulen dürfen die Zugriffsberechtigten gemäß § 6 Abs. 3 im Rahmen ihres Zuständigkeitsbereichs vordefinierte statistische Auswertungen für Zwecke der Steuerung und des Qualitätsmanagements im Wege des Bildungsinformationssystems des Bundes gemäß § 15 Abs. 2 durchführen. Dies hat so zu erfolgen, dass statistische Auswertungen unter Wahrung des Statistikgeheimnisses gemäß § 17 des Bundesstatistikgesetzes 2000, BGBl. I Nr. 163/1999, möglich sind. Dabei ist anstelle des Namens ausschließlich das bereichsspezifische Personenkennzeichen zu verarbeiten. Personenbezogene Daten dürfen nicht in der Weise ausgewertet werden, dass das Zutreffen von Merkmalen personenbezogen dargestellt wird.
+
+## § 6d
+<!-- {"label":"§ 6d","id":"NOR40264694","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+
+**Verarbeitung von Personenstammdaten zum Zweck des Identitäts- und Berechtigungsmanagements für die Nutzung von (IT) Systemen und Diensten**
+§ 6d. Für das Identitäts- und Berechtigungsmanagement von Schülerinnen und Schülern, Erziehungsberechtigten und Lehrpersonen und des Verwaltungspersonals für die Nutzung von ITSystemen und Diensten gemäß § 6 Abs. 1 Z 7 sind aus dem Datenverbund der Schulen an die Bildungsstammportale und das Bildungsportal zu übermitteln:
+- 1. folgende Daten der Schülerinnen und Schüler sowie deren Erziehungsberechtigten:
+  - a) die Personenstammdaten gemäß § 2 Z 21 lit. a und e mit Ausnahme der Sozialversicherungsnummer gemäß § 5 Abs. 1 Z 4 BilDokG 2020,
+  - b) das bPKBF, sowie weitere benötigte verschlüsselte bPK anderer Verwaltungsbereiche,
+  - c) die Zuordnung der Schülerinnen und Schüler zu Stundenplänen (Klasse bzw. Jahrgang, Rolle) sowie
+  - d) Telefonnummer, EMail-Adresse;
+- 2. folgende Daten der Bediensteten des Bundes an Schulen gemäß § 280 Abs. 1 Z 1 BDG und der Landeslehrpersonen gemäß § 119a des Landeslehrer-Dienstrechtsgesetzes – LDG, BGBl. Nr. 302/1984, in Verbindung mit § 280 Abs. 1 Z 7 BDG:
+  - a) die Schulkennzahl(en),
+  - b) das bPKBF, sowie weitere benötigte verschlüsselte bPK anderer Verwaltungsbereiche,
+  - c) die Namen (Vor- und Familienname(n) einschließlich allfälliger akademischer Grade),
+  - d) das Geschlecht,
+  - e) die SAPPersonalnummer,
+  - f) die Zuordnung zu Stundenplänen (Klasse bzw. Jahrgang, Rolle) sowie
+  - g) die Kontaktdaten (Anschrift, Telefonnummer, EMail-Adresse);
+- 3. die Daten gemäß Z 2 lit. a bis e und g des Verwaltungspersonals an Schulen.
+
+## § 6e
+<!-- {"label":"§ 6e","id":"NOR40264695","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+
+**Bildungsstammportale und Bildungsportalverbund, Bildungsportal – bildung.gv.at sowie angebundene ITSysteme und Dienste**
+§ 6e. (1) Zur Umsetzung des EGovernment-Gesetzes – EGovG, BGBl. I Nr. 10/2004, in der Schulverwaltung, zur Gewährleistung der ITSicherheit in Schulen, in der Schulverwaltung und zum Schutz der Rechte von Schülerinnen und Schülern, Lehrpersonen und Erziehungsberechtigten ist für alle öffentlichen und privaten Schulen gemäß § 2 Z 1 von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung als datenschutzrechtliche Verantwortliche oder als datenschutzrechtlicher Verantwortlicher gemäß Art. 4 Z 7 DSGVO ein Bildungsstammportal zu betreiben, sofern nicht von der Möglichkeit des Betriebs eines eigenen Bildungsstammportals gemäß Abs. 5 Gebrauch gemacht wird.
+(2) Das Bildungsstammportal ermöglicht den Zutritt in das Bildungsportal und die darin enthaltenen Anwendungen. Weiters verwaltet es die Zugriffsberechtigungen von Schülerinnen und Schülern, Lehr- und Verwaltungspersonal sowie von Erziehungsberechtigten auf schulbezogene ITSysteme und Dienste, wie insbesondere auf Lernplattformen oder auf Kommunikationstools. Die dafür benötigten Identitätsdaten (§ 6d) dieser Personengruppen werden im Bildungsportal mittels eines Identity- und Access-Managementsystems für Schülerinnen und Schüler, Erziehungsberechtigte sowie Lehrpersonen verwaltet und aus dem Datenverbund der Schulen bzw. hinsichtlich der Lehrpersonen aus den Personalverwaltungssystemen gespeist.
+(3) Im Datenverbund der Schulen sind über eine von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung betriebene Schnittstelle jene Personenstammdaten und Bildungsdaten aus den lokalen Evidenzen bereitzustellen, die vom Bildungsportal und den daran angebundenen ITSystemen und Diensten aufgrund der schulrechtlichen Anforderungen benötigt werden.
+(4) Die näheren Anforderungen an die ITSysteme und Dienste, an deren Betreiberinnen oder Betreiber als Auftragsverarbeiterin oder Auftragsverarbeiter gemäß Art. 4 Z 8 DSGVO, ihre jeweilige Zuordnung zu den konkreten schulrechtlichen Regelungen, die Art der Anbindung an das Bildungsportal sowie Schnittstellen gemäß Abs. 2 sind durch die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung durch Verordnung festzulegen. Werden diese ITSysteme und Dienste nicht von den Verantwortlichen gemäß § 4 unmittelbar selbst betrieben, sind die Betreiberinnen oder Betreiber dieser ITSysteme Auftragsverarbeiterin oder Auftragsverarbeiter gemäß Art. 4 Z 8 DSGVO nach Maßgabe eines Vertrages gemäß Art. 28 Abs. 3 DSGVO, den konkretisierenden Bestimmungen dieses Bundesgesetzes und der IKTSchulverordnung.
+(5) Jene öffentliche Stelle, die über den Einsatz von ITSystemen und Diensten gemäß § 2 Z 20 entscheidet oder eine Schulerhalterin oder ein Schulerhalter kann als datenschutzrechtlich Verantwortliche oder datenschutzrechtlich Verantwortlicher gemäß Art. 4 Z 7 DSGVO ein Bildungsstammportal für die Schülerinnen und Schüler, deren Erziehungsberechtigte sowie Lehr- und Verwaltungspersonal im eigenen Zuständigkeitsbereich betreiben.
+(6) Solche Bildungsstammportale haben für die Aufnahme in den Bildungsportalverbund die folgenden Anforderungen zu erfüllen:
+- 1. Sie haben die allgemeine Zugänglichkeit für Schülerinnen und Schüler, Lehr- und Verwaltungspersonal sowie Erziehungsberechtigte im jeweiligen Geltungsbereich eines Bildungsstammportals zu gewährleisten und
+- 2. sie haben für das Bildungsportal und daran angebundene ITSysteme und Dienste im Bildungsbereich auf eigene Kosten Schnittstellen zu den durch die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung betriebenen ITSystemen Bildungsportal und Identity- und Access-Managementsystem vorzusehen und die dafür benötigten Daten gemäß § 6d zur Verfügung zu stellen.
+(7) Die Betreiberinnen oder Betreiber eines Bildungsstammportals gemäß Abs. 5 haben dem Bildungsportalverbund beizutreten und eine unterzeichnete Bildungsportalverbundvereinbarung bei der Bundesministerin oder beim Bundesminister für Bildung, Wissenschaft und Forschung als Depositär zu hinterlegen. Diese Vereinbarung hat der Festlegung gemeinsamer Rechte, Pflichten und Nutzungsbedingungen der Betreiberinnen oder Betreiber von Bildungsstammportalen zu dienen und einen einheitlichen Rahmen für den Zugriff auf verschiedene ITSysteme und Dienste, wie sie insbesondere im Bildungsportal gemäß Abs. 1 beinhaltet sind, zu schaffen. Der Text der Bildungsportalverbundvereinbarung ist auf der Webseite des Bundesministeriums für Bildung, Wissenschaft und Forschung zu veröffentlichen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40230944","since":"2021-01-08"} -->
+<!-- {"label":"§ 7","id":"NOR40264683","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Gesamtevidenz der Schülerinnen und Schüler**
-§ 7. (1) Die zuständige Bundesministerin oder der zuständige Bundesminister hat als Verantwortliche oder Verantwortlicher gemäß Art. 4 Z 7 DSGVO zu den Zwecken gemäß § 1 Abs. 1 Z 2 automationsunterstützt die Gesamtevidenz der Schülerinnen und Schüler einzurichten. In der Gesamtevidenz der Schülerinnen und Schüler werden Daten aus den Evidenzen der Schülerinnen und Schüler gemäß § 5 Abs. 1 der Bildungseinrichtungen gemäß § 2 Z 1 sowie Daten gemäß § 5 Abs. 3 und 4 zusammengeführt. Die Bundesanstalt „Statistik Österreich“ fungiert als Auftragsverarbeiterin nach Maßgabe eines Vertrages gemäß Art. 28 Abs. 3 DSGVO.
+§ 7. (1) Die zuständige Bundesministerin oder der zuständige Bundesminister hat als Verantwortliche oder Verantwortlicher gemäß Art. 4 Z 7 DSGVO zu den Zwecken gemäß § 1 Abs. 1 Z 2 automationsunterstützt die Gesamtevidenz der Schülerinnen und Schüler einzurichten. In der Gesamtevidenz der Schülerinnen und Schüler werden Daten aus den Evidenzen der Schülerinnen und Schüler gemäß § 5 Abs. 1 und Abs. 2 der Bildungseinrichtungen gemäß § 2 Z 1 sowie Daten gemäß § 5 Abs. 3 und 4 zusammengeführt. Die Bundesanstalt „Statistik Österreich“ fungiert als Auftragsverarbeiterin nach Maßgabe eines Vertrages gemäß Art. 28 Abs. 3 DSGVO.
 (2) Es ist vorzusorgen, dass die Datensätze gemäß Abs. 6, unbeschadet der Übermittlung gemäß § 18 Abs. 2 von Leiterinnen und Leitern der Bildungseinrichtungen bzw. der Meldepflichtigen gemäß § 5 Abs. 3 und 4, an die Bundesanstalt „Statistik Österreich“ übermittelt werden. Vor Eingang eines derartigen Datensatzes bei der zuständigen Bundesministerin oder beim zuständigen Bundesminister sind jedenfalls hinsichtlich der Schulen gemäß § 2 Z 1 und hinsichtlich der Meldepflichtigen gemäß § 5 Abs. 3 und 4 durch die Bundesanstalt „Statistik Österreich“ die Datensätze auf Vollständigkeit und Schlüssigkeit zu überprüfen bzw. richtig zu stellen. Die Daten sind in Form von Datensätzen zu übermitteln, die zur Identifikation der betroffenen Schülerin oder des betroffenen Schülers keine Namen, sondern nur ihr oder sein bildungseinrichtungsspezifisches Personenkennzeichen und das jeweils im Bereich zu verwendende bPK in verschlüsselter Form enthalten dürfen.
 (3) Die näheren Bestimmungen über die bei Einbringung der Daten in die Gesamtevidenz der Schülerinnen und Schüler einzuhaltenden Vorgangsweisen (Stichtage, Meldefristen, Verfahrensabläufe, technische Verfahren und Formate der Datenverarbeitung), die Kennzeichnung der Bildungseinrichtungen, Schulformen, Fachrichtungen, Gegenstände und Prüfungen und die Verwendung dieser Kennzeichnungen auf den die Schülerin oder den Schüler betreffenden Anträgen, Zeugnissen, Bestätigungen sowie sonstigen Erledigungen sind durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers festzulegen.
 (4) Die Schulleiterin oder der Schulleiter hat zu bestimmten, mit Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers festgelegten, Stichtagen die Daten gemäß Anlage 5 im automationsunterstützten Datenverkehr der Bundesanstalt „Statistik Österreich“ zu übermitteln.
@@ -404,7 +480,7 @@ verarbeitet und zusammengeführt.
 (3) Berichtszeitraum ist jeweils der der Datenübermittlung vorangegangene Zeitraum ab Stichtag.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40230953","since":"2022-09-01"} -->
+<!-- {"label":"§ 15","id":"NOR40264685","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **5. Abschnitt**
 **Datenverarbeitungen hinsichtlich des Bildungscontrollings**
@@ -419,7 +495,7 @@ verarbeitet und zusammengeführt.
 - 7. für die Kontextualisierung von Kompetenzerhebungen mit sozioökonomischen Faktoren sowie
 - 8. für die Festlegung von Kriterien für die Bewirtschaftung der Lehrpersonalressourcen im Schulwesen, insbesondere für die Erstellung eines sozioökonomischen Index nach Maßgabe des § 5 Abs. 4 BD-EG,
 durchzuführen. Schulleiterinnen und Schulleiter, Lehrpersonen, Schülerinnen und Schüler sowie deren Erziehungsberechtigte sind zur Mitwirkung an diesen Erhebungen verpflichtet. Die gesetzlichen Vertretungen der Eltern sind vor Durchführung der Erhebung anzuhören.
-(2) Die zuständige Bundesministerin oder der zuständige Bundesminister ist ermächtigt, zum Zweck des Bildungscontrollings die Daten der Gesamtevidenzen der Schülerinnen und Schüler sowie jene der Studierenden miteinander sowie mit Daten gemäß den §§ 8 (in Verbindung mit Anlage 6), 16 (in Verbindung mit Anlage 10) und 17 und den Daten zu den Ergebnissen der Testungen gemäß § 4 Abs. 2a SchUG zu verknüpfen und um Daten gemäß Abs. 1 und 3 zu ergänzen.
+(2) Die zuständige Bundesministerin oder der zuständige Bundesminister ist ermächtigt, zum Zweck des Bildungscontrollings die Daten der Gesamtevidenzen der Schülerinnen und Schüler sowie jene der Studierenden miteinander sowie mit Daten gemäß den §§ 8 (in Verbindung mit Anlage 6), 16 (in Verbindung mit Anlage 10) und 17 und den Daten zu den Ergebnissen der Testungen gemäß § 4 Abs. 2a SchUG in der Datenverarbeitung „Bildungsinformationssystem (BILIS) zu verknüpfen und um Daten gemäß Abs. 1 und 3 zu ergänzen.
 (3) Die Bundesanstalt „Statistik Österreich“ hat zu den in Abs. 5 festgelegten Stichtagen zum Zweck des Bildungscontrollings Daten über Bildungs- und Erwerbskarrieren von Schülerinnen und Schülern gemäß Anlage 9 zu verarbeiten und im automationsunterstützten Datenverkehr in auf Schulstandort, Schulformen- und Schulstufenebene aggregierter Form der zuständigen Bundesministerin oder dem zuständigen Bundesminister zu übermitteln, sofern eine Re-Identifikation von Einzelpersonen ausgeschlossen ist.
 (4) Personenbezogene Daten auf Grundlage dieses Paragraphen dürfen nur verarbeitet werden, sofern zur Pseudonymisierung im automationsunterstützten Datenverkehr die Verwendung des jeweils im Bereich zu verwendenden bPK sichergestellt ist und zu den in unverschlüsselter Form verwendeten bPK keine Identitätsdaten der Betroffenen vorliegen. Zur Unkenntlichmachung von Einzelpersonen in den Ergebnissen haben neben den zuvor genannten Maßnahmen geeignete statistische Verfahren sicherzustellen, dass Datensätze mit seltenen Merkmalskombinationen nicht auf individuelle Personen rückführbar sind.
 (5) Die näheren Bestimmungen zu den Stichtagen, Verfahrensabläufen, technischen Verfahren und Formaten der Datenverarbeitung sind durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers festzulegen.
@@ -445,7 +521,7 @@ zu übermitteln. Die Daten werden grundsätzlich in kategorisierter Form übermi
 (3) Die näheren Bestimmungen zu den Stichtagen, zu den Verfahrensabläufen, zur Ausdifferenzierung der zu liefernden Daten, zu technischen Verfahren und Formaten der Datenübermittlung, zu den Datensicherheitsmaßnahmen sowie zur Kennzeichnung der Schulstandorte, Schulstufen und Klassen sind durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers festzulegen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40230957","since":"2021-09-01"} -->
+<!-- {"label":"§ 18","id":"NOR40264686","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **6. Abschnitt**
 **Bundesstatistik zum Bildungswesen und Bildungsstandregister**
@@ -463,7 +539,7 @@ Die Bundesanstalt „Statistik Österreich“ hat die Ergebnisse der Statistik e
   - a) die Schulkennzahl,
   - b) die Schulformkennzahl,
   - c) das bildungseinrichtungsspezifische Personenkennzeichen,
-  - d) die Sozialversicherungsnummer oder ein entsprechendes Ersatzkennzeichen in Bezug auf Schülerinnen und Schüler an Bildungseinrichtungen gemäß § 2 Z 2 und 3 bis zur Ausstattung mit bPK,
+  - d) die Sozialversicherungsnummer oder ein entsprechendes Ersatzkennzeichen in Bezug auf Schülerinnen und Schüler an Bildungseinrichtungen gemäß § 2 Z 2 und 3; hinsichtlich der Bildungseinrichtungen gemäß § 2 Z 2 bis zur Ausstattung mit bPK,
   - e) das bPK-BF in verschlüsselter Form in Bezug auf Schülerinnen und Schüler an Bildungseinrichtungen gemäß § 2 Z 1,
   - f) das bPK-AS in verschlüsselter Form in Bezug auf Schülerinnen und Schüler an Bildungseinrichtungen gemäß § 2 Z 1,
   - g) das Geburtsdatum,
@@ -514,13 +590,14 @@ durchzuführen.
 Bei Studien mit einem Eignungs- oder Aufnahmeverfahren kann festgelegt werden, dass die statistische Erhebung bereits im Zuge der erstmaligen verbindlichen Anmeldung zu einem Eignungs- oder Aufnahmeverfahren durchgeführt werden kann bzw. durchzuführen ist, wobei zusätzlich folgende Merkmale zu erheben sind: Art der Hochschulzugangsberechtigung sowie Studienkennung des angestrebten Studiums bzw. im Falle von Fachhochschulen weiters die Studiengangs-Kennzahl und die Organisationsform.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40230958","since":"2021-01-08"} -->
+<!-- {"label":"§ 19","id":"NOR40264687","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Errichtung und Führung des Bildungsstandregisters**
 § 19. (1) Die Bundesanstalt „Statistik Österreich“ hat ein regional gegliedertes Register über den Bildungsstand der österreichischen Wohnbevölkerung (Bildungsstandregister) unter Verwendung des bPK-AS zu führen. Dieses Register dient zur Erstellung von Verlaufsstatistiken über die Änderungen im Bildungsstand. Diese Statistik ist jährlich zu erstellen.
 (2) Für Zwecke gemäß Abs. 1 hat die Bundesanstalt „Statistik Österreich“ die im Rahmen der Bundesstatistik über das Bildungswesen gemäß § 18 Abs. 2 Z 1 lit. f, i und n sowie Z 2 lit. c, f und j und Z 3 erhobenen Daten heranzuziehen. Diese Daten haben weiters für Zwecke gemäß Abs. 1
-- 1. die Prüfungsstellen der Landeskammern der Wirtschaftskammer Österreich und die Prüfungsstellen der Landwirtschaftskammern betreffend Personen, die im Zeitraum vom 1. Oktober des Vorjahres bis 30. September des Übermittlungsjahres eine Lehrabschlussprüfung, Facharbeiterprüfung, Meisterprüfung oder Befähigungsprüfung und Module dieser Prüfungen erfolgreich absolviert haben, und
+- 1. die Prüfungsstellen der Landeskammern der Wirtschaftskammer Österreich und die Land- und Forstwirtschaftlichen Lehrlings- und Fachausbildungsstellen betreffend Personen, die im Zeitraum vom 1. Oktober des Vorjahres bis 30. September des Übermittlungsjahres eine Lehrabschlussprüfung, Facharbeiterprüfung, Meisterprüfung oder Befähigungsprüfung und Module dieser Prüfungen, „Lehre mit Matura“, eine verlängerte Lehre sowie Teilqualifikationen erfolgreich absolviert haben,
 - 2. die Bundesministerin oder der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz betreffend Personen, die im Zeitraum vom 1. Oktober des Vorjahres bis 30. September des Übermittlungsjahres eine Diplomprüfung im kardiotechnischen Dienst erfolgreich absolviert haben,
+- 3. die gemäß dem Bundesgesetz über die höhere berufliche Bildung – HBB-Gesetz, BGBl. I Nr. 7/2024, eingerichteten Validierungs- und Prüfungsstellen betreffend Personen, die im Zeitraum vom 1. Oktober des Vorjahres bis 30. September des Übermittlungsjahres eine Qualifikation gemäß dem HBB-Gesetz erworben haben,
 bis zum 1. Dezember jedes Kalenderjahres der Bundesanstalt „Statistik Österreich“ gemäß § 10 Abs. 2 des Bundesstatistikgesetzes 2000 zu übermitteln.
 (3) Zur Ergänzung des Bildungsstandregisters mit Ausbildungen, die nicht bei einer Bildungseinrichtung gemäß § 2 Z 1 bis 5 absolviert worden sind, sind der Bundesanstalt „Statistik Österreich“ bis zum 1. Dezember jedes Kalenderjahres gemäß § 10 Abs. 2 des Bundesstatistikgesetzes 2000 verknüpft mit dem bPK-AS in verschlüsselter Form zu übermitteln:
 - 1. vom Arbeitsmarktservice: das Geschlecht und die Ausbildung jener Personen, für die das Arbeitsmarktservice vom 1. Oktober des Vorjahres bis zum 30. September des Übermittlungsjahres Leistungen erbracht hat;
@@ -557,7 +634,7 @@ Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 7. Oktober 2025, G 26/
 vgl. BGBl. I Nr. 81/2025.)
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40250453","since":"2022-12-31","amended_by":"BGBl. I Nr. 227/2022"} -->
+<!-- {"label":"§ 22","id":"NOR40264688","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Inkrafttreten**
 § 22. (1) Dieses Bundesgesetz tritt wie folgt in Kraft:
@@ -569,6 +646,11 @@ vgl. BGBl. I Nr. 81/2025.)
 - 2. § 4 Abs. 3, 4 und 5, § 6, § 7, § 8, § 14 hinsichtlich der Bildungseinrichtungen gemäß § 2 Z 1, § 15 mit Ausnahme des Abs. 3, sowie die Anlagen 4, 5 und 6 bis zum Außerkrafttreten der Verordnungen aufgrund des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002, deren Weitergeltung als Bundesgesetze gemäß § 23 Abs. 3 festgelegt wurde, nicht anzuwenden.
 (3) Das Inhaltsverzeichnis sowie § 5a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2022 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (4) § 1 Abs. 1 Z 5, § 5 Abs. 1, § 16 Abs. 1 bis 3, die Anlage 1 Z 14 sowie die Anlage 10 Z 17 und 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2022 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt Anlage 2 Z 11 und 12 außer Kraft. Anlage 10 Z 18 in der Fassung des genannten Bundesgesetzes findet bis zum Beginn des Schuljahres 2025/26 keine Anwendung.
+(5) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 121/2024 geänderten oder eingefügten Bestimmungen und das Außerkrafttreten der gemäß dem genannten Bundesgesetz entfallenden Bestimmungen gilt Folgendes:
+- 1. Das Inhaltsverzeichnis, § 2 Z 14 bis 22, § 4 Abs. 1 und Abs. 3 Z 2 und 3, § 5 Abs. 3 Z 16, § 5a Abs. 3, §§ 6 bis 6e samt Überschriften, § 7 Abs. 1, § 15 Abs. 2, § 18 Abs. 2 Z 1 lit. d, § 19 Abs. 2 Z 1 und Z 3, § 25 Abs. 3, § 26, Anlage 1 Z 4 und 9, Anlage 2 Z 3 und 9 sowie Anlage 5 Z 26 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft; §§ 6 bis 6e sowie § 19 Abs. 2 Z 1 und Z 3 sind nach Maßgabe der technischen Möglichkeiten anzuwenden;
+- 2. § 5 Abs. 1 Z 19 hinsichtlich der Wendung „die Teilnahme an der Sommerschule“, der Schlussteil des § 18 Abs. 1, Anlage 1 Z 11a und Anlage 5 Z 28a treten mit 1. Jänner 2025 in Kraft;
+- 3. § 5 Abs. 1 Z 19 hinsichtlich der Wendung „Ergebnis des standardisierten Testverfahrens gemäß § 4 Abs. 2a SchUG“, § 14 Abs. 1 Z 1 lit. b, § 18 Abs. 4 Z 1 lit. a, Anlage 1 Z 10 und Anlage 5 Z 27 treten mit 1. September 2026 in Kraft;
+- 4. § 4 Abs. 2 sowie Anlage 4 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes außer Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40230962","since":"2021-01-08"} -->
@@ -600,28 +682,27 @@ berechtigt, die genannten Daten im Wege des Dachverbandes der österreichischen 
 (9) Die Bundesanstalt „Statistik Österreich“ hat die zum Zweck der Erzeugung der bPK gemäß Abs. 6 und 8 und § 25 Abs. 1 an den Dachverband der österreichischen Sozialversicherungsträger und die Stammzahlenregisterbehörde übermittelten Daten zu löschen; dies jedoch erst nach erfolgreicher Umstellung auf bPK durch die zuständige Bundesministerin oder den zuständigen Bundesminister.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40230964","since":"2021-01-08"} -->
+<!-- {"label":"§ 25","id":"NOR40264689","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Übergangsbestimmungen hinsichtlich des 6. Abschnittes**
 § 25. (1) Die gemäß § 10a Abs. 1 des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002, bis zu dessen Außerkrafttreten gemäß § 23, verschlüsselten Sozialversicherungsnummern sind zum Zweck der Ersetzung der Sozialversicherungsnummern durch bPK zu entschlüsseln und von der Bundesanstalt „Statistik Österreich“ im Wege des Dachverbands der Sozialversicherungsträger durch das bPK-AS und das verschlüsselte bPK-SV sowie für die Datensätze gemäß § 9 des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002, bis zu dessen Außerkrafttreten gemäß § 23 zusätzlich durch das verschlüsselte bPK-BF zu ersetzen.
 (2) Sind die technischen Voraussetzungen für die Ausstattung mit bPK bei den Bildungseinrichtungen gemäß § 2 Z 1 bis 4, den Bildungsdirektorinnen und Bildungsdirektoren gemäß § 5 Abs. 3 und 4 sowie den Einrichtungen gemäß § 19 Abs. 2 und 3 Z 2 noch nicht gegeben, haben diese an Stelle der bPK die Sozialversicherungsnummer, und, falls diese nicht vorliegt, Familiennamen und Vornamen, Geschlecht, Geburtsdatum und Anschrift am Heimatort der oder des Betroffenen an die Bundesanstalt „Statistik Österreich“ zwecks Ermittlung der bPK durch die Bundesanstalt „Statistik Österreich“ zu übermitteln. Wenn der Heimatort im Ausland liegt und ein Wohnsitz im Inland besteht, so ist letzterer zu übermitteln. Die Bundesanstalt „Statistik Österreich“ hat die zum Zweck der Erzeugung der bPK übermittelten Daten im Wege des Dachverbandes der österreichischen Sozialversicherungsträger, soweit eine Sozialversicherungsnummer vorliegt, ansonsten im Wege der Stammzahlenregisterbehörde, ehestens durch die bPK zu ersetzen und die zu diesem Zweck übermittelten Daten hierauf unverzüglich zu löschen. Können keine bPK zugeordnet werden, ist entsprechend § 3 Abs. 3 bis 7 vorzugehen.
-(3) Die zuständige Bundesministerin oder der zuständige Bundesminister kann durch Verordnung für den 6. Abschnitt einen bis zu zwei Jahre späteren Zeitpunkt für die Umstellung von Sozialversicherungsnummern bzw. Ersatzkennzeichen auf bPK festlegen. Sofern nicht eine Verordnung für den 6. Abschnitt einen bis zu zwei Jahre späteren Zeitpunkt bestimmt, ist ab dem Schuljahr 2023/24 bzw. dem Studienjahr 2023/24 das jeweils im Bereich zu verwendende bPK und die für die Erfüllung gesetzlicher Verpflichtungen erforderlichen bPK anderer Bereiche in verschlüsselter Form zu verarbeiten. Sind die technischen Voraussetzungen bereits zu früheren Zeitpunkten gegeben, ist das jeweils im Bereich zu verwendende bPK ab diesem Zeitpunkt zu verarbeiten.
+(3) Die zuständige Bundesministerin oder der zuständige Bundesminister kann vorbehaltlich der Bestimmung des § 18 Abs. 2 Z 1 lit. d für die Bildungseinrichtungen gemäß § 2 Z 3 durch Verordnung für den 6. Abschnitt einen bis zu zwei Jahre späteren Zeitpunkt für die Umstellung von Sozialversicherungsnummern bzw. Ersatzkennzeichen auf bPK festlegen. Sofern nicht eine Verordnung für den 6. Abschnitt einen bis zu zwei Jahre späteren Zeitpunkt bestimmt, ist ab dem Schuljahr 2023/24 bzw. dem Studienjahr 2023/24 das jeweils im Bereich zu verwendende bPK und die für die Erfüllung gesetzlicher Verpflichtungen erforderlichen bPK anderer Bereiche in verschlüsselter Form zu verarbeiten. Sind die technischen Voraussetzungen bereits zu früheren Zeitpunkten gegeben, ist das jeweils im Bereich zu verwendende bPK ab diesem Zeitpunkt zu verarbeiten.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40230965","since":"2021-01-08"} -->
+<!-- {"label":"§ 26","id":"NOR40264690","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Vollziehung**
 § 26. Mit der Vollziehung dieses Bundesgesetzes ist
 - 1. hinsichtlich der in § 2 Z 1 lit. a, c, e und f sowie Z 4 (mit Ausnahme der Hochschule für Agrar- und Umweltpädagogik Wien) genannten Bildungseinrichtungen die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung,
-- 2. hinsichtlich der in § 2 Z 1 lit. b und d sowie Z 2 genannten Bildungseinrichtungen sowie hinsichtlich der Hochschule für Agrar- und Umweltpädagogik Wien die Bundesministerin oder der Bundesminister für Landwirtschaft, Regionen und Tourismus,
+- 2. hinsichtlich der in § 2 Z 1 lit. b und d sowie Z 2 genannten Bildungseinrichtungen, der Hochschule für Agrar- und Umweltpädagogik Wien sowie der in § 19 Abs. 2 Z 1 genannten Land- und Forstwirtschaftlichen Lehrlings- und Fachausbildungsstellen die Bundesministerin oder der Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft,
 - 3. hinsichtlich der in § 2 Z 3 genannten Bildungseinrichtungen die Bundesministerin oder der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz,
-- 4. hinsichtlich der in § 19 Abs. 2 Z 1 genannten Prüfungsstellen der Landeskammern der Wirtschaftskammer Österreich die Bundesministerin oder der Bundesminister für Digitalisierung und Wirtschaftsstandort,
-- 5. hinsichtlich der in § 19 Abs. 2 Z 1 genannten Prüfungsstellen der Landwirtschaftskammern die Bundesministerin oder der Bundesminister für Arbeit, Familie und Jugend,
-- 6. im Übrigen die jeweils zuständige Bundesministerin oder der jeweils zuständige Bundesminister
+- 4. hinsichtlich der in § 19 Abs. 2 Z 1 genannten Prüfungsstellen der Landeskammern der Wirtschaftskammer Österreich und der in § 19 Abs. 2 Z 3 genannten Validierungs- und Prüfungsstellen die Bundesministerin oder der Bundesminister für Arbeit und Wirtschaft,
+- 5. im Übrigen die jeweils zuständige Bundesministerin oder der jeweils zuständige Bundesminister
 betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40250454","since":"2022-12-31","amended_by":"BGBl. I Nr. 227/2022"} -->
+<!-- {"label":"Anl. 1","id":"NOR40264700","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Anlage 1 zu § 5 Abs. 1 Z 19**
 **Verarbeitung von Daten im Zusammenhang mit dem Schulbesuch:**
@@ -629,14 +710,14 @@ Die Schulleiterin oder der Schulleiter hat insbesondere folgende Daten gemäß �
 - 1. Den Bildungsverlauf vor Beginn der allgemeinen Schulpflicht, insbesondere die Zahl der besuchten Kindergartenjahre und das Ausmaß des Besuches (Stundenanzahl pro Woche) ab der Schülerinnen- und Schülereinschreibung für das Schuljahr 2020/21;
 - 2. das Schuljahr bzw. Semester;
 - 3. die Schulstufe;
-- 4. die Klasse bzw. den Jahrgang;
+- 4. die Klasse bzw. den Jahrgang, Klassen- bzw. Jahrgangsvorstand und Fachlehrpersonen;
 - 5. die Unterrichtsorganisation (ganzjährig, semesterweise, lehrgangsmäßig, saisonmäßig, modular);
 - 6. die Verwendung einer Fremdsprache als Unterrichtssprache (mit Bezeichnung der Fremdsprache; § 16 Abs. 3 SchUG bzw. § 17 Abs. 3 SchUG-BKV);
 - 7. die Sprachen der Schülerin oder des Schülers in folgender Differenzierung:
   - a) bis zu drei Erstsprachen, in denen der Spracherwerb bis zur Vollendung des dritten Lebensjahres erfolgte,
   - b) bis zu drei im Alltag gebrauchte Sprachen;
 - 8. die Teilnahme am Unterricht in Latein, in Altgriechisch, in den Amtssprachen der Europäischen Union, in den Landessprachen der EU-Beitrittskandidatenländer, in Arabisch, Chinesisch, Japanisch, Russisch und in sonstigen lebenden Fremdsprachen im abgelaufenen Schuljahr unter Angabe, ob es sich um eine pflichtige bzw. nicht pflichtige Teilnahme handelt;
-- 9. die Teilnahme an Unterrichts- und Betreuungsangeboten, insbesondere am muttersprachlichen Unterricht;
+- 9. die Teilnahme an Unterrichts- und Betreuungsangeboten, insbesondere am Erstsprachenunterricht;
 - 10. Form der Sprachförderung in der Unterrichtssprache Deutsch;
 - 11. den Besuch des Betreuungsteiles ganztägiger Schulformen unter Angabe der Anzahl der angemeldeten Schultage (alle Schultage oder einzelne Tage einer Woche) und die Organisationsform der besuchten ganztägigen Schulform;
 - 12. Verfahren und Maßnahmen im Zusammenhang mit Schulpflichtverletzungen gemäß dem Schulpflichtgesetz 1985;
@@ -644,20 +725,20 @@ Die Schulleiterin oder der Schulleiter hat insbesondere folgende Daten gemäß �
 - 14. Leistungsdaten aus verpflichtenden und ergänzenden Kompetenzerhebungen.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40250455","since":"2022-12-31","amended_by":"BGBl. I Nr. 227/2022"} -->
+<!-- {"label":"Anl. 2","id":"NOR40264703","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Anlage 2 zu § 5 Abs. 1 Z 20**
 **Verarbeitung von an der jeweiligen Schule erforderlichen Daten:**
 Die Schulleiterin oder der Schulleiter hat insbesondere folgende Daten gemäß § 5 Abs. 1 Z 20 schülerinnen- und schülerbezogen zu verarbeiten:
 - 1. Daten in Zusammenhang mit der Aufnahme der Schülerinnen und Schüler sowie in Zusammenhang mit der Durchführung von Aufnahms- und Eignungsprüfungen;
 - 2. die Dokumentation des erfassten Sprachstandes vor Beginn der allgemeinen Schulpflicht durch Verwendung des „Übergabeblattes Sprachentwicklung DaE“ für Kinder mit Deutsch als Erstsprache bzw. des „Übergabeblattes Sprachentwicklung DaZ“ für Kinder mit Deutsch als Zweitsprache gemäß Anlage 11 sowie die Maßnahmen und Förderergebnisse der (Sprach-)Förderung ab der Schülerinnen- und Schülereinschreibung für das Schuljahr 2020/21;
-- 3. für die Ausgestaltung der Unterrichtsordnung (etwa Klassenbildung, Stundenplan, Befreiungen, Anmeldung zum Betreuungsteil) erforderliche Daten;
+- 3. für die Ausgestaltung der Unterrichtsordnung (etwa Klassenbildung, Stundenplan, Unterrichtsgruppen, Befreiungen, Anmeldung zum Betreuungsteil) erforderliche Daten;
 - 4. für die Anzeige von und Arbeit mit Unterrichtsmitteln und Lernplattformen erforderliche Daten;
 - 5. Daten für den IKT-gestützten Unterricht (insbesondere Verwaltung von Schülergeräten), einschließlich jener der Leistungsfeststellung und Leistungsbeurteilung mittels elektronischer Kommunikation;
 - 6. für die Ausstellung von Zeugnissen, Schulnachrichten und Schulbesuchsbestätigungen erforderliche Daten;
 - 7. Daten zur Beurteilung für Aufsteigen und Wiederholen von Schulstufen, Abschluss von Modulen sowie zur Feststellung der zulässigen Dauer des Schulbesuchs;
 - 8. zur Durchführung von abschließenden Prüfungen, Abschlussprüfungen, Diplomprüfungen und Externistenprüfungen erforderliche Daten;
-- 9. Kontaktdaten der Erziehungsberechtigten, einschließlich jener für die elektronische Kommunikation gemäß § 70a SchUG;
+- 9. Vorname(n), Familienname, Geburtsdatum, bPKBF sowie Kontaktdaten der Erziehungsberechtigten, einschließlich jener für die elektronische Kommunikation gemäß § 70a SchUG;
 - 10. Kontaktdaten der Vertreterinnen und Vertreter von Schülerinnen und Schülern sowie Eltern, einschließlich jener für die elektronische Kommunikation gemäß § 70a SchUG;
 (Anm.: Z 11 und 12 aufgehoben durch Art. 3 Z 8, BGBl. I Nr. 227/2022)
 - 13. die Inanspruchnahme der Schulbuchaktion sowie der Schülerfreifahrt.
@@ -688,40 +769,8 @@ Die Leiterin oder der Leiter einer Bildungseinrichtung, an der eine Externistenp
   - c) das Datum des Prüfungszeugnisses (§ 7 des Pflichtschulabschluss-Prüfungs-Gesetzes) und
   - d) die Anzahl der Wiederholungen von Teilprüfungen (§§ 5, 9 des Pflichtschulabschluss-Prüfungs-Gesetzes).
 
-## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40230969","since":"2021-01-08"} -->
-
-**Anlage 4 zu § 6 Abs. 1**
-**Verarbeitung von Daten im Datenverbund der Schulen:**
-Im Datenverbund der Schulen gemäß § 6 sind für all jene Schülerinnen und Schüler, die eine Schule verlassen, folgende relevanten Daten zu verarbeiten:
-- 1. Schülerinnen- und Schülerstammdaten, die im Zuge der Schülerinnen- und Schüleranmeldung zu verarbeiten sind:
-  - 1.1. die Namen (Vor- und Familiennamen, einschließlich allfälliger akademischer Grade);
-  - 1.2. das Geburtsdatum;
-  - 1.3. das Geschlecht;
-  - 1.4. die Anschrift am Heimatort;
-  - 1.5. die Sozialversicherungsnummer (§ 8 Abs. 1 Z 3 lit. h ASVG, § 24 Abs. 3)/ Ersatzkennzeichen, bPK-BF/ Ersatzkennzeichen und bPK-AS in verschlüsselter Form;
-- 2. Schülerinnen- und Schülerdaten, die im Zuge der Aufnahme zu verarbeiten sind:
-  - 2.1. die Schulkennzahl der meldenden Schule;
-  - 2.2. das Datum der Beendigung des Schulbesuchs an dieser Schule;
-  - 2.3. das erste Jahr der allgemeinen Schulpflicht;
-  - 2.4. die Eigenschaft als ordentliche oder außerordentliche Schülerin bzw. ordentlicher oder außerordentlicher Schüler, im Fall der Aufnahme als außerordentliche Schülerin oder außerordentlicher Schüler auch die Dauer der Aufnahme;
-  - 2.5. die Information, ob nach Widerruf der vorzeitigen Aufnahme in die 1. Schulstufe bzw. Abmeldung vom Besuch der 1. Schulstufe die Vorschulstufe besucht wurde (§ 7 Abs. 11 Schulpflichtgesetz 1985);
-  - 2.6. die Schulformkennzahl der zuletzt besuchten Ausbildung;
-  - 2.7. die Information, ob diese Ausbildung erfolgreich abgeschlossen und gegebenenfalls, ob damit die Voraussetzung für den Besuch bestimmter weiterer Ausbildungen erreicht wurde;
-  - 2.8. bei nicht erfolgreichem Abschluss:
-    - a) Bildungsverlauf vor Beginn der allgemeinen Schulpflicht,
-    - b) Schuljahr, in dem diese Ausbildung begonnen wurde,
-    - c) zuletzt besuchte Schulstufe,
-    - d) Berechtigung bzw. Nichtberechtigung zum Aufsteigen oder Wiederholen der Schulstufe,
-    - e) bereits in Anspruch genommene Wiederholungen von Schulstufen bzw. Modulen,
-    - f) bereits in Anspruch genommene Antritte zu Wiederholungsprüfungen, Semesterprüfungen, Modulprüfungen bzw. Kolloquien,
-    - g) noch offene Semesterprüfungen bzw. Module aus früheren Semestern,
-    - h) bereits in Anspruch genommene besondere Aufstiegsberechtigungen und
-    - i) bereits in Anspruch genommene Möglichkeit des Überspringens einer Schulstufe im betreffenden Schulstufenbereich sowie
-  - 2.9. die Information über Verfahren und Maßnahmen im Zusammenhang mit Schulpflichtverletzungen gemäß dem Schulpflichtgesetz 1985.
-
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40230970","since":"2021-01-08"} -->
+<!-- {"label":"Anl. 5","id":"NOR40264704","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Anlage 5 zu § 7 Abs. 4**
 **Verarbeitung von Daten der Gesamtevidenz der Schülerinnen und Schüler:**
@@ -765,9 +814,9 @@ Die Schulleiterin oder der Schulleiter hat folgende Daten gemäß § 7 Abs. 4 sc
   - a) bis zu drei Erstsprachen, in denen der Spracherwerb bis zur Vollendung des dritten Lebensjahres erfolgte,
   - b) bis zu drei im Alltag gebrauchte Sprachen;
 - 25. die Teilnahme am Unterricht in Latein, in Altgriechisch, in den Amtssprachen der Europäischen Union, in den Landessprachen der EU-Beitrittskandidatenländer, in Arabisch, Chinesisch, Japanisch, Russisch und in sonstigen lebenden Fremdsprachen im abgelaufenen Schuljahr unter Angabe, ob es sich um eine pflichtige bzw. nicht pflichtige Teilnahme handelt;
-- 26. die Teilnahme an Unterrichts- und Betreuungsangeboten, insbesondere am muttersprachlichen Unterricht;
+- 26. die Teilnahme an Unterrichts- und Betreuungsangeboten, insbesondere am Erstsprachenunterricht;
 - 27. die Form der Sprachförderung in der Unterrichtssprache Deutsch;
-- 28. den Besuch des Betreuungsteiles ganztägiger Schulformen unter Angabe der Anzahl der angemeldeten Schultage (alle Schultage oder einzelne Tage einer Woche) und die Organisationsform der besuchten ganztägigen Schulform sowie
+- 28. den Besuch des Betreuungsteiles ganztägiger Schulformen unter Angabe der Anzahl der angemeldeten Schultage (alle Schultage oder einzelne Tage einer Woche) und die Organisationsform der besuchten ganztägigen Schulform;
 - 29. Verfahren und Maßnahmen im Zusammenhang mit Schulpflichtverletzungen gemäß dem Schulpflichtgesetz 1985.
 
 ## Anl. 6
