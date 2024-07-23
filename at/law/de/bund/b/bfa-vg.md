@@ -738,7 +738,7 @@ Wenn das Asylverfahren beschleunigt geführt wird (§ 27a AsylG 2005) oder beabs
 § 55. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40249206","since":"2022-12-31","amended_by":"BGBl. I Nr. 221/2022"} -->
+<!-- {"label":"§ 56","id":"NOR40264676","since":"2024-07-23","amended_by":"BGBl. I Nr. 134/2024"} -->
 
 **Inkrafttreten**
 § 56. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2014 in Kraft.
@@ -758,8 +758,9 @@ Wenn das Asylverfahren beschleunigt geführt wird (§ 27a AsylG 2005) oder beabs
 (15) Die §§ 19 Abs. 4 sowie 52a Abs. 2 und 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2020 treten mit 1. Jänner 2021 in Kraft.
 (16) Die §§ 2 Abs. 2, 27 Abs. 1 Z 14 und der Schlussteil des Abs. 1 sowie 33 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2021 treten mit dem im Beschluss der Europäischen Kommission gemäß Art. 66 Abs. 2 der Verordnung SIS-Grenze festgelegten Tag in Kraft. Die §§ 23 Abs. 6 und 27 Abs. 1 Z 4a und 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2021 treten einen Monat nach dem Ablauf des Tages der Kundmachung in Kraft.
 (17) § 10 Abs. 3 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2020 tritt mit 1. Juli 2022 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft. Mit dem Außerkrafttreten des § 10 Abs. 3 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2020 tritt § 10 Abs. 3 und 6 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 29/2020 wieder in Kraft. § 29 Abs. 4 tritt mit Ablauf des Tages der Kundmachung in Kraft.(Anm. 1)
+(18) § 52 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2019 tritt mit 1. Juli 2025 wieder in Kraft. Zugleich tritt § 52 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2024 in Kraft.
 (___________
-Anm. 1: Als Zeitpunkt wurde der 7.3. 2023 festgelegt, vgl. Durchführungsbeschluss (EU) 2023/201 der Europäischen Kommission.)
+Anm. 1: Als Zeitpunkt wurde der 7.3.2023 festgelegt, vgl. Durchführungsbeschluss (EU) 2023/201 der Europäischen Kommission.)
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40198516","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
