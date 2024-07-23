@@ -130,9 +130,10 @@ Während des Konkursverfahrens kann auch der Masseverwalter eine Generalversamml
 Ein Sanierungsverfahren ist auch bei Erwerbs- und Wirtschaftsgenossenschaften zulässig. Die Bestimmung des § 16 findet sinngemäß Anwendung. Im Vermögensverzeichnisse (§ 169 IO) sind auch die Beträge, mit denen die einzelnen Genossenschafter für die Deckung eines Abganges haften, und die voraussichtlich aus der Haftung einbringlichen Beträge anzugeben.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40120716","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 18","id":"NOR40263716","since":"2024-07-23","amended_by":"BGBl. I Nr. 133/2024"} -->
 
 **§ 18.**
 (1) Diese Verordnung tritt am ersten Tage des auf ihre Kundmachung folgenden Monates in Wirksamkeit.
 (2) Sie findet auch auf bereits eröffnete, am Tage der Kundmachung der Verordnung aber noch nicht beendete Konkurse von Genossenschaften Anwendung; doch gelten die Bestimmungen des § 3, Absatz 3, für Genossenschafter nicht, deren Haftung an diesem Tage bereits erloschen war.
 (3) Die §§ 1, 2, 3 Abs. 2 und 4, §§ 6, 7 Abs. 2, § 8 Abs. 2 und 3, §§ 9, 15 und 17 in der durch das Bundesgesetz BGBl. I Nr. 58/2010 geänderten Fassung treten mit 1. August 2010 in Kraft.
+(4) § 1 Abs. 1 und 2 sowie § 3 Abs. 2 und 4 in der Fassung des Bundesgesetzes BGBl. Nr. 133/2024 treten mit 1. Jänner 2025 in Kraft.
