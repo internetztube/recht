@@ -13,12 +13,12 @@ language_status: "official"
 # Erneuerbaren-Ausbau-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40259279","since":"2024-01-01","amended_by":"BGBl. I Nr. 198/2023"} -->
+<!-- {"label":"§ 1","id":"NOR40263214","since":"2024-07-23","amended_by":"BGBl. I Nr. 123/2024"} -->
 
 **1. Teil**
 **Allgemeine Bestimmungen**
 **Kompetenzgrundlage und Vollziehung**
-§ 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich deren das B-VG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von den in diesem Bundesgesetz vorgesehenen Einrichtungen versehen werden.
+§ 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich deren das BVG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von den in diesem Bundesgesetz vorgesehenen Einrichtungen versehen werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40236653","since":"2021-07-28"} -->
@@ -139,16 +139,17 @@ für Anlagen auf Basis von flüssigen Biobrennstoffen, für Anlagen auf Basis vo
 (4) Nähere Bestimmungen zu den Anforderungen und Kriterien für die Herstellung von erneuerbarem Wasserstoff nicht biogenen Ursprungs sind durch Verordnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft, dem Bundesminister für Finanzen sowie dem Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft festzulegen. Die Verordnung kann Regelungen zur Überprüfung und Kontrolle der Einhaltung der Anforderungen und Kriterien vorsehen. Dabei ist insbesondere auf die Vorgaben der Richtlinie (EU) 2018/2001 und der darauf basierenden Durchführungsrechtsakte sowie delegierten Rechtsakte Bedacht zu nehmen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40247592","since":"2022-11-01","amended_by":"BGBl. I Nr. 172/2022"} -->
+<!-- {"label":"§ 6a","id":"NOR40263213","since":"2024-07-23","amended_by":"BGBl. I Nr. 123/2024"} -->
 
 **Ökosoziale Kriterien**
-§ 6a. (1) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie legt im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft bis zum 30. Juni 2023 mit Verordnung Kriterien zur Förderung erhöhter sozialer und arbeitnehmerschutzrechtlicher Standards sowie zur Erhöhung regionaler Wertschöpfung fest, die Voraussetzungen für den Erhalt von Förderungen nach diesem Bundesgesetz darstellen.
+§ 6a. (1) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie legt im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft bis zum 30. Juni 2023 mit Verordnung Kriterien zur Förderung erhöhter sozialer und arbeitnehmerschutzrechtlicher Standards fest, die Voraussetzungen für den Erhalt von Förderungen nach diesem Bundesgesetz darstellen.
 (2) Zu den Kriterien gemäß Abs. 1 zählen beispielsweise:
 - 1. Umsetzung von Maßnahmen zur Förderung der Chancengleichheit, Gleichstellung und Gleichbehandlung unter der Belegschaft;
 - 2. Bereitstellung von besonderen arbeitsplatzbezogenen Qualitätssicherungsmaßnahmen hinsichtlich Sicherheit oder Gesundheit;
-- 3. arbeitsrechtliche Bedingungen einschließlich kollektivvertraglicher Einstufungen;
-- 4. regionale (europäische) Wertschöpfung bei Komponenten.
+- 3. arbeitsrechtliche Bedingungen einschließlich kollektivvertraglicher Einstufungen.
+(Anm.: Z 4 aufgehoben durch BGBl. I Nr. 123/2024)
 (3) Nachweise über die Einhaltung der gemäß Abs. 1 bestimmten Kriterien sind dem Gebot gemäß § 20 sowie den Anträgen gemäß den §§ 45, 54, 55 und 59 anzuschließen.
+(4) Sofern eine durch Investitionszuschuss nach dem 2. Teil dieses Bundesgesetzes geförderte Photovoltaikanlage mit technischen Komponenten mit europäischer (EWR) Wertschöpfung oder ein durch Investitionszuschuss geförderter Stromspeicher aus europäischer (EWR) Wertschöpfung errichtet wird, kann mit Verordnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft ein Zuschlag auf den Investitionszuschuss von bis zu 20% vorgesehen werden. Eine Differenzierung nach den relevanten technischen Komponenten bei Photovoltaikanlagen (zB Module, Wechselrichter) ist vorzusehen. Die in Art. 41 der Verordnung (EU) Nr. 651/2014 zur Feststellung der Vereinbarkeit bestimmter Gruppen von Beihilfen mit dem Binnenmarkt in Anwendung der Artikel 107 und 108 des Vertrages über die Arbeitsweise der Europäischen Union, ABl. Nr. L 187 vom 26.06.2014 S. 1, in der Fassung der Verordnung (EU) 2023/1315, ABl. Nr. L 167 vom 30.06.2023 S. 1, festgelegten Höchstgrenzen dürfen nicht überschritten werden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40249495","since":"2022-12-31","amended_by":"BGBl. I Nr. 233/2022"} -->
@@ -1481,20 +1482,20 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 10 000 Euro zu
 (8) Die gemäß § 27 ÖSG 2012 nicht ausgeschöpften Mittel sind den Fördermitteln für Investitionszuschüsse für Wasserkraftanlagen gemäß § 56a Abs. 1a zuzuschlagen.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40259299","since":"2024-01-01","amended_by":"BGBl. I Nr. 198/2023"} -->
+<!-- {"label":"§ 102","id":"NOR40263215","since":"2024-07-23","amended_by":"BGBl. I Nr. 123/2024"} -->
 
 **Vollziehung**
 § 102. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. (Verfassungsbestimmung) Hinsichtlich § 1 und § 103 die Bundesregierung;
 - 2. hinsichtlich § 6 Abs. 3, § 33 Abs. 2 und 4, § 35 Abs. 2, § 36 Abs. 2, § 43, § 46 Abs. 4, § 50 Abs. 1 und 2, § 51 Abs. 2, § 54 Abs. 4, § 58 Abs. 1 und § 63 Abs. 1 die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft;
 - 2a. hinsichtlich § 6 Abs. 4 die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft, dem Bundesminister für Finanzen sowie dem Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft;
-- 3. hinsichtlich § 6a Abs. 1, § 7 Abs. 3a, 4 und 6, § 31 Abs. 2, § 41 Abs. 2, § 43a Abs. 2, § 44a Abs. 2, § 44b Abs. 2, § 73 Abs. 1a und 7, § 75 Abs. 1a und 2, § 76 Abs. 2, § 78 Abs. 2 und § 81 Abs. 5 die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft;
+- 3. hinsichtlich § 6a Abs. 1 und 4, § 7 Abs. 3a, 4 und 6, § 31 Abs. 2, § 41 Abs. 2, § 43a Abs. 2, § 44a Abs. 2, § 44b Abs. 2, § 73 Abs. 1a und 7, § 75 Abs. 1a und 2, § 76 Abs. 2, § 78 Abs. 2 und § 81 Abs. 5 die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft;
 - 4. hinsichtlich § 18 Abs. 1, § 38, § 44d und § 47 Abs. 1 die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft, dem Bundesminister für Arbeit und Wirtschaft und dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz;
 - 4a. hinsichtlich § 49 Abs. 2 die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft und dem Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft;
 - 5. im Übrigen die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40261138","since":"2024-04-18","amended_by":"BGBl. I Nr. 27/2024"} -->
+<!-- {"label":"§ 103","id":"NOR40263216","since":"2024-07-23","amended_by":"BGBl. I Nr. 123/2024"} -->
 
 **Inkrafttreten**
 § 103. (1) (Verfassungsbestimmung) Die Bestimmungen dieses Bundesgesetzes treten, soweit nicht anderes bestimmt wird, mit dem der Kundmachung folgenden Tag in Kraft.
@@ -1512,6 +1513,9 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 10 000 Euro zu
 - 4. § 72 Abs. 3, 4 und 5 in der Fassung des Art. 1 Z 21 des Bundesgesetzes BGBl. I Nr. 198/2023 treten mit 1. Jänner 2024 in Kraft.
 - 5. § 72 Abs. 1, 2, 5 und 6 sowie § 72a Abs. 1 und 2 in der Fassung des Art. 1 Z 18, 20, 22, 24, 25 und 27 des Bundesgesetzes BGBl. I Nr. 198/2023 treten mit 1. Jänner 2026 in Kraft.
 (10) § 55 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(11) Für das Inkrafttreten des Bundesgesetzes BGBl. I Nr. 123/2024 gilt Folgendes:
+- 1. (Verfassungsbestimmung) § 1 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+- 2. § 6a Abs. 1, Abs. 2 Z 3 und 4 und Abs. 4 sowie § 102 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (_________________
 Anm. 1: gemäß BGBl. I Nr. 13/2022 ist der Zeitpunkt der 1.1.2022)
 
