@@ -1004,7 +1004,7 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 § 72. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40248339","since":"2022-12-07","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 73","id":"NOR40263242","since":"2024-07-23","amended_by":"BGBl. I Nr. 125/2024"} -->
 
 **Inkrafttreten, Übergangsbestimmungen**
 § 73. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2000 in Kraft.
@@ -1026,6 +1026,7 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 (11) § 32 Abs. 5 in der Fassung des Budgetbegleitgesetzes 2018/2019, BGBl. I Nr. 30/2018, tritt mit 1. Jänner 2019 in Kraft.
 (12) § 3 Z 3, Z 15 und Z 17a, § 6 Abs. 1 und 3, § 9 Z 3, § 10 Abs. 1 und 5, § 14 Abs. 1, § 16 Abs. 3, § 19 Abs. 2, § 23 Abs. 1 Z 7, 10 und 11, § 23 Abs. 2, § 24 Z 6 und 7, § 25, § 26 Abs. 1 samt Eintrag im Inhaltsverzeichnis, § 31, §§ 31a bis 31d samt Einträgen im Inhaltsverzeichnis, § 32 Abs. 4 Z 2 und Abs. 7, § 38 Abs. 1 und 2, § 39 Abs. 3 samt Eintrag im Inhaltsverzeichnis, § 42 Abs. 1 und 3, § 44 Abs. 2 Z 2 und Abs. 3, 9 und 10, § 47 Abs. 3 und 6, § 48 Abs. 2 Z 2 und Abs. 3, § 53 Abs. 4 Z 5 und Abs. 5, Anlage I Z 4 und 15, in der Fassung des Bundesgesetzes BGBl. I Nr. 205/2021 treten mit 1. Jänner 2022 in Kraft. Die Bundesanstalt hat das Austrian Micro Data Center spätestens mit 1. Juli 2022 operativ in Betrieb zu nehmen.
 (13) § 32 Abs. 5 in der Fassung des Budgetbegleitgesetzes 2023, BGBl. I Nr. 185/2022, tritt mit 1. Jänner 2023 in Kraft.
+(14) § 32 Abs. 5 in der Fassung, BGBl. I Nr. 125/2024, tritt rückwirkend mit 1. Jänner 2024 in Kraft.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40124817","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
