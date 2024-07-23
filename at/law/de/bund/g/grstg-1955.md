@@ -226,11 +226,11 @@ Die Steuermeßzahl beträgt:
   - c) bei den übrigen Grundstücken für die ersten angefangenen oder vollen 3 650 Euro des Einheitswertes auf 1 vom Tausend.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40243301","since":"2022-04-14","amended_by":"BGBl. I Nr. 45/2022"} -->
+<!-- {"label":"§ 20","id":"NOR40263133","since":"2024-07-23","amended_by":"BGBl. I Nr. 135/2024"} -->
 
-**§ 20. Hauptveranlagung.**
-(1) Die Steuermeßbeträge sind im Anschluß an die Hauptfeststellung der Einheitswerte (§ 20 des Bewertungsgesetzes 1955) allgemein festzusetzen (Hauptveranlagung).
-(2) Der Hauptveranlagung ist der Einheitswert zugrunde zu legen, der auf den Hauptfeststellungszeitpunkt (§ 20 Abs. 2 des Bewertungsgesetzes 1955) festgestellt worden ist. Entsprechendes gilt für die anderen im Einheitswertbescheid getroffenen Feststellungen.
+**§ 20. Haupt- oder Neuveranlagung**
+(1) Die Steuermeßbeträge sind im Anschluß an die Haupt- oder Neufeststellung der Einheitswerte (§ 20 des Bewertungsgesetzes 1955) allgemein festzusetzen (Haupt- oder Neuveranlagung).
+(2) Der Haupt- oder Neuveranlagung ist der Einheitswert zugrunde zu legen, der auf den Haupt- oder Neufeststellungszeitpunkt (§ 20 Abs. 2 und § 20e Abs. 4 des Bewertungsgesetzes 1955) festgestellt worden ist. Entsprechendes gilt für die anderen im Einheitswertbescheid getroffenen Feststellungen.
 (3) Die im Anschluß an die Hauptfeststellung der Einheitswerte festzusetzenden Grundsteuermeßbeträge werden erst mit den im § 20 Abs. 3 erster Satz des Bewertungsgesetzes 1955 genannten Zeitpunkten wirksam. Bis zu diesen Zeitpunkten gilt die bisherige Veranlagung, soweit nicht die Voraussetzungen für die Durchführung von Fortschreibungsveranlagungen oder Nachveranlagungen gemäß §§ 21 und 22 des Grundsteuergesetzes 1955 gegeben sind; beim Vorliegen der erwähnten Voraussetzungen sind Fortschreibungsveranlagungen und Nachveranlagungen der Grundsteuermeßbeträge auch zu den Hauptfeststellungszeitpunkten gemäß Abs. 1 Z 1 durchzuführen.
 (4) Bei der im Anschluss an die Hauptfeststellung gemäß § 20d des Bewertungsgesetzes 1955 durchzuführenden Hauptveranlagung werden die Grundsteuermessbeträge zum Hauptfeststellungszeitpunkt wirksam.
 
@@ -252,12 +252,12 @@ Die Steuermeßzahl beträgt:
 Die bisherige Veranlagung gilt bis zu diesem Zeitpunkt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12042555","since":"1956-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40263134","since":"2024-07-23","amended_by":"BGBl. I Nr. 135/2024"} -->
 
 **§ 22. Nachveranlagung.**
 (1) Im Falle einer Nachfeststellung des Einheitswertes (§ 22 des Bewertungsgesetzes 1955) ist der nachträglichen Veranlagung des Steuermeßbetrages (Nachveranlagung) der Einheitswert zugrunde zu legen, der auf den Nachfeststellungszeitpunkt festgestellt worden ist. Entsprechendes gilt für die anderen im Nachfeststellungsbescheid getroffenen Feststellungen.
 (2) Die Nachveranlagung gilt von dem Kalenderjahr an, das mit dem Nachfeststellungszeitpunkt beginnt.
-(3) Der Steuermeßbetrag ist auch dann nachträglich zu veranlagen, wenn der Grund für die Befreiung des Steuergegenstandes von der Grundsteuer wegfällt, eine Nachfeststellung des Einheitswertes aber deswegen nicht in Betracht kommt, weil ein Einheitswert auf den letzten Hauptfeststellungszeitpunkt oder einen späteren Feststellungszeitpunkt bereits festzustellen war.
+(3) Der Steuermeßbetrag ist auch dann nachträglich zu veranlagen, wenn der Grund für die Befreiung des Steuergegenstandes von der Grundsteuer wegfällt, eine Nachfeststellung des Einheitswertes aber deswegen nicht in Betracht kommt, weil ein Einheitswert auf den letzten Haupt- oder Neufeststellungszeitpunkt oder einen späteren Feststellungszeitpunkt bereits festzustellen war.
 (4) Die Nachveranlagung gilt in den Fällen des Abs. 3 vom Beginn des auf den Wegfall des Befreiungsgrundes folgenden Kalenderjahres.
 
 ## § 23
@@ -300,10 +300,10 @@ Der Steuermeßbetrag ist nach dem Verhältnis zu zerlegen, in dem die Teile des 
 (2) Der Hebesatz muß für alle in der Gemeinde gelegenen land- und forstwirtschaftlichen Betriebe (§ 1 Abs. 2 Z 1) einheitlich sein. Das gleiche gilt von dem Hebesatz für die in der Gemeinde gelegenen Grundstücke (§ 1 Abs. 2 Z 2). Der Hebesatz für die land- und forstwirtschaftlichen Betriebe kann jedoch von dem Hebesatz für die Grundstücke abweichen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12042561","since":"1956-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40263135","since":"2024-07-23","amended_by":"BGBl. I Nr. 135/2024"} -->
 
 **§ 28. Festsetzung des Jahresbetrages.**
-Der Jahresbetrag der Steuer ist mit Steuerbescheid festzusetzen. Diese Festsetzung gilt innerhalb des Hauptveranlagungszeitraumes der Grundsteuermeßbeträge auch für die folgenden Jahre, soweit nicht infolge einer Änderung der Voraussetzungen für die Festsetzung des Jahresbetrages ein neuer Steuerbescheid zu erlassen ist.
+Der Jahresbetrag der Steuer ist mit Steuerbescheid festzusetzen. Diese Festsetzung gilt bis zu dem Stichtag, zu dem eine Haupt- oder Neuveranlagung (§ 20 Abs. 1) durchzuführen wäre, auch für die folgenden Jahre, soweit nicht infolge einer Änderung der Voraussetzungen für die Festsetzung des Jahresbetrages ein neuer Steuerbescheid zu erlassen ist.
 
 ## § 28a
 <!-- {"label":"§ 28a","id":"NOR12042562","since":"1980-01-01","amended_by":"BGBl. Nr. 556/1979"} -->
@@ -342,10 +342,10 @@ Der Jahresbetrag der Steuer ist mit Steuerbescheid festzusetzen. Diese Festsetzu
 (3) Wird durch einen Bescheid auch der Jahresbetrag für abgelaufene Kalenderjahre geändert oder erstmalig festgesetzt, so ist eine sich daraus ergebende Nachzahlung innerhalb eines Monates ab Bekanntgabe des Steuerbescheides zu entrichten.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12048898","since":"1987-12-30","amended_by":"BGBl. Nr. 649/1987"} -->
+<!-- {"label":"§ 30","id":"NOR40263136","since":"2024-07-23","amended_by":"BGBl. I Nr. 135/2024"} -->
 
 **Vorauszahlungen**
-§ 30. (1) Der Steuerschuldner hat nach Ablauf des Wirksamkeitszeitraumes einer Hauptveranlagung der Grundsteuermeßbeträge (§ 20 Abs. 3) bis zur Bekanntgabe eines neuen Steuerbescheides zu den Fälligkeitszeitpunkten gemäß § 29 Vorauszahlungen unter Zugrundelegung des zuletzt festgesetzten Jahresbetrages zu entrichten.
+§ 30. (1) Der Steuerschuldner hat nach Ablauf des Wirksamkeitszeitraumes einer Haupt- oder Neuveranlagung der Grundsteuermessbeträge bis zur Bekanntgabe eines neuen Steuerbescheides zu den Fälligkeitszeitpunkten gemäß § 29 Vorauszahlungen unter Zugrundelegung des zuletzt festgesetzten Jahresbetrages zu entrichten.
 (2) Auf Unterschiedsbeträge für das laufende Jahr und Nachzahlungen für abgelaufene Jahre, die sich nach Bekanntgabe des Steuerbescheides durch Anrechnung der bis dahin zu entrichtenden Vorauszahlungen (Abs. 1) ergeben, ist § 29 Abs. 2 und 3 sinngemäß anzuwenden.
 (3) Wird der Hebesatz (§ 27) in jenem Kalenderjahr, in dem die im Anschluß an die Hauptfeststellung der Einheitswerte festzusetzenden Grundsteuermeßbeträge gemäß § 20 Abs. 3 wirksam werden, um mehr als 10 vH des zuletzt festgesetzten Hebesatzes geändert, so kann der Vorauszahlungsbetrag unter Zugrundelegung des zuletzt gültigen Grundsteuermeßbetrages und des geänderten Hebesatzes festgesetzt werden. Der festgesetzte Vorauszahlungsbetrag gilt auch für die folgenden Kalenderjahre bis zur Bekanntgabe des neuen Steuerbescheides.
 
