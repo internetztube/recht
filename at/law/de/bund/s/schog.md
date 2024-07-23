@@ -110,12 +110,12 @@ Die Lehrpläne der 10. bis einschließlich der vorletzten Schulstufe an zumindes
 (5) Bei der Erlassung der Lehrpläne für den Religionsunterricht ist auf das Religionsunterrichtsgesetz, BGBl. Nr. 190/1949, in seiner jeweils geltenden Fassung Bedacht zu nehmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40247626","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
+<!-- {"label":"§ 7","id":"NOR40264621","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Schulversuche**
 § 7. (1) Soweit dem Bund die Vollziehung auf dem Gebiet des Schulwesens zukommt, kann die zuständige Bundesministerin oder der zuständige Bundesminister zur Erprobung besonderer pädagogischer oder schulorganisatorischer Maßnahmen an bestimmten öffentlichen Schulen Schulversuche durchführen. In Angelegenheiten, die in den schulautonomen Entscheidungsbereich fallen, dürfen keine Schulversuche durchgeführt werden.
 (2) An Privatschulen mit Öffentlichkeitsrecht bedarf die Durchführung eines Schulversuches des Einvernehmens mit dem Schulerhalter, der die Genehmigung eines Schulversuches bei der zuständigen Bundesministerin oder dem zuständigen Bundesminister auch beantragen kann.
-(3) Jedem Schulversuch hat ein Schulversuchsplan zu Grunde zu liegen, der das Ziel des Schulversuches, die Einzelheiten der Durchführung und seine Dauer festlegt. Die Dauer eines Schulversuches darf die Zahl der Schulstufen der Schule, an der der Schulversuch durchgeführt wird, zuzüglich zwei Schuljahre nicht übersteigen. Eine einmalige Verlängerung um zwei weitere Schuljahre ist zulässig.
+(3) Jedem Schulversuch hat ein Schulversuchsplan zu Grunde zu liegen, der das Ziel des Schulversuches, die Einzelheiten der Durchführung und seine Dauer festlegt. Die Dauer eines Schulversuches darf das Doppelte der Zahl an Schulstufen der Schule, an der der Schulversuch durchgeführt wird, zuzüglich zwei Schuljahre nicht übersteigen. Eine einmalige Verlängerung um zwei weitere Schuljahre ist zulässig.
 (4) Nach Ablauf der im Schulversuchsplan festgelegten Dauer ist der Schulversuch nach Maßgabe der Zielerreichung in das Regelschulwesen überzuführen. Im Fall der Überführung in das Regelschulwesen mittels Gesetzesvorlage durch die Bundesregierung ist die Abschlussevaluierung (Abs. 9) der Regierungsvorlage beizulegen.
 (5) Soweit bei der Durchführung von Schulversuchen an öffentlichen Pflichtschulen deren in die Zuständigkeit der Länder fallende äußere Organisation berührt wird, bedarf es einer vorherigen Vereinbarung zwischen dem Bund und dem betreffenden Bundesland.
 (6) Vor der Durchführung eines Schulversuches an einer Schule ist das Schulforum bzw. der Schulgemeinschaftsausschuss bzw. der Schulclusterbeirat zu hören.
@@ -192,7 +192,7 @@ Es können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schul
 (4) Die Festlegungen gemäß Abs. 1 bis 3 sind vom Schulleiter oder von der Schulleiterin zu treffen. § 8a Abs. 2 ist anzuwenden.
 
 ## § 8c
-<!-- {"label":"§ 8c","id":"NOR40197610","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 8c","id":"NOR40264622","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Ersatz der Reifeprüfung als Aufnahmsvoraussetzung**
 § 8c. (1) Sofern im II. Hauptstück dieses Bundesgesetzes die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule als Aufnahmsvoraussetzung festgelegt wird, wird diese ersetzt durch
@@ -201,7 +201,7 @@ Es können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schul
 - 3. den erfolgreichen Abschluß eines anderen Schulbesuches, für den die Reifeprüfung Aufnahmsvoraussetzung ist,
 - 4. den Erwerb eines ausländischen Zeugnisses, wobei die Gleichwertigkeit dann gegeben ist, wenn mit diesem Zeugnis im Ausstellungsland die allgemeine Voraussetzung zu einem Hochschulbesuch oder zu einem Hochschulbesuch der dem beabsichtigten Schulbesuch entsprechenden Richtung ohne zusätzliche Voraussetzung verbunden ist,
 - 5. die erfolgreiche Ablegung einer einschlägigen Studienberechtigungsprüfung.
-(2) Zur Studienberechtigungsprüfung sind Aufnahmsbewerber zuzulassen, die das 22. Lebensjahr vollendet haben und eine eindeutig über die Erfüllung der allgemeinen Schulpflicht hinausgehende erfolgreiche berufliche oder außerberufliche Vorbildung für die angestrebte Schulart (Fachrichtung) nachweisen. Bewerber, die eine Lehrabschlußprüfung gemäß dem Berufsausbildungsgesetz, BGBl. Nr. 142/1969 in seiner jeweils geltenden Fassung, eine mittlere Schule oder eine nach Umfang und Anforderungen gleichwertige inländische Berufsausbildung erfolgreich abgeschlossen und eine insgesamt vierjährige Ausbildungsdauer (allenfalls durch Absolvierung eines weiteren Bildungsganges) erreicht haben, sind bereits nach Vollendung des 20. Lebensjahres zuzulassen.
+(2) Zur Studienberechtigungsprüfung sind Personen zuzulassen, die das 20. Lebensjahr vollendet haben und eine eindeutig über die Erfüllung der allgemeinen Schulpflicht hinausgehende erfolgreiche berufliche oder außerberufliche Vorbildung für die angestrebte Schulart (Fachrichtung) nachweisen.
 (3) Die Studienberechtigungsprüfung hat folgende Prüfungsgebiete zu umfassen:
 - 1. einen Aufsatz über ein allgemeines Thema,
 - 2. höchstens drei weitere Fächer, die im Hinblick auf Vorkenntnisse oder Fertigkeiten für die angestrebte Schulart (Form, Fachrichtung) erforderlich sind (Pflichtfächer) und
@@ -1279,14 +1279,8 @@ Private Bildungsanstalten können vom Höchstmaß der Schulveranstaltungen, die 
 § 130c. (1) An Neuen Mitteschulen können die §§ 8a, 21a sowie 21b dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018 bereits im Schuljahr 2019/20 angewendet werden. Dabei ist § 7 Abs. 1 erster Satz, 2, 3 erster Satz, 5 und 6 anzuwenden. Darüber hinaus darf eine Durchführung an einer Schule nur erfolgen, wenn die Erziehungsberechtigten von mindestens der Hälfte der Schülerinnen und Schüler und mindestens die Hälfte der Lehrerinnen und Lehrer der betreffenden Schule zustimmen. Die zuständige Schulbehörde hat die Durchführung zu betreuen und zu beaufsichtigen.
 (2) Für Aufnahmsbewerberinnen und Aufnahmsbewerber an allgemeinbildenden höheren und berufsbildenden mittleren und höheren Schulen, die die Hauptschule bis Ablauf des Schuljahres 2018/19 oder die Neue Mittelschule bis Ablauf des Schuljahres 2019/20 oder die Pflichtschulabschluss-Prüfung nach dem Pflichtschulabschluss-Prüfungs-Gesetz, BGBl. I Nr. 72/2012, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 oder einer früheren Fassung, bis Ablauf des Schuljahres 2022/23 abgeschlossen haben, gelten die §§ 40, 55 und 68 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 101/2018.
 
-## § 130d
-<!-- {"label":"§ 130d","id":"NOR40212178","since":"2019-09-01"} -->
-
-**Übergangsbestimmung zur Einführung der Mittelschule**
-§ 130d. Sofern in Bestimmungen gemäß dem Bundesgesetz BGBl. I Nr. 101/2018 auf die Mittelschule abgestellt wird, tritt bis zum Ablauf des 31. August 2020 die Neue Mittelschule an die Stelle der Mittelschule.
-
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40252103","since":"2023-04-21","amended_by":"BGBl. I Nr. 37/2023"} -->
+<!-- {"label":"§ 131","id":"NOR40264623","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1484,6 +1478,9 @@ Teil C des II. Hauptstückes (§§ 94 bis 109) tritt mit Ablauf des 31. August 2
 (50) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023 treten wie folgt in Kraft:
 - 1. § 10 Abs. 1 und Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023 tritt mit 1. September 2023 in Kraft.
 - 2. (Grundsatzbestimmung) § 50 Abs. 4 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen sechs Monaten zu erlassen und in Kraft zu setzen.
+(51) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2024 treten wie folgt in bzw. außer Kraft:
+- 1. § 7 Abs. 3 und § 8c Abs. 2 treten mit dem Ablauf des Tages der Kundmachung in Kraft,
+- 2. § 130d, § 132, § 132b und § 132c samt Überschriften treten mit dem Ablauf des Tages der Kundmachung außer Kraft.
 
 ## § 131a
 <!-- {"label":"§ 131a","id":"NOR40212199","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
@@ -1497,33 +1494,6 @@ Teil C des II. Hauptstückes (§§ 94 bis 109) tritt mit Ablauf des 31. August 2
 (6) Die Einrichtung erfolgt durch die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung auf Antrag der Bildungsdirektion und hat alle Klassen der 5. bis 8. Schulstufe der Schulen in der Modellregion zu umfassen. Die Einführung erfolgt in der jeweiligen Modellregion jahrgangsmäßig aufsteigend, beginnend mit der 5. Schulstufe.
 (7) Die Einbeziehung von Privatschulen mit gesetzlich geregelter Schulartbezeichnung in eine Modellregion ist auf Antrag des Schulerhalters möglich.
 (8) Eine Evaluierung der jeweiligen Modellregion hat laufend, jedenfalls aber im siebten des auf die Einrichtung der Modellregion folgenden Schuljahres durch eine vom zuständigen Regierungsmitglied einzurichtende Evaluierungskommission zu erfolgen. Die Evaluierungskommission ist in Ausübung ihrer Tätigkeit selbständig, unabhängig und an keine Weisungen gebunden. Als Mitglieder der Evaluierungskommission sind je zwei Expertinnen bzw. Experten aus den Verwaltungsbereichen „Bildung“ sowie „Wissenschaft und Forschung“ des Bundesministeriums für Bildung, Wissenschaft und Forschung durch die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung zu bestellen. Die Evaluierungskommission hat einen Evaluierungsbericht zu erstellen, der sodann vom zuständigen Regierungsmitglied als Bericht dem Nationalrat vorzulegen ist.
-
-## § 132
-<!-- {"label":"§ 132","id":"NOR40216785","since":"2019-08-01"} -->
-
-**Schulversuche zur neuen Oberstufe**
-§ 132. (1) An zumindest dreijährigen mittleren und höheren Schulen können die Bestimmungen zur neuen Oberstufe (§§ 8a, 43, 57, 71, 100, 108) dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2012 in den Schuljahren 2013/14 bis 2016/17 im Wege von Schulversuchen probeweise angewendet werden. Auf solche Schulversuche findet § 7 mit der Maßgabe Anwendung, dass keine zahlenmäßige Beschränkung besteht.
-(2) An Schulen, an denen gemäß Abs. 1 Schulversuche zur neuen Oberstufe durchgeführt wurden, gelangt § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2018, abweichend von § 131 Abs. 37 Z 4, für die 12. bzw. 13. Schulstufe mit 1. September 2018 zur Anwendung; gleiches gilt für die auf Grundlage des § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2012 oder einer späteren Fassung erlassenen kompetenzorientierten Lehrpläne.
-
-## § 132b
-<!-- {"label":"§ 132b","id":"NOR40197679","since":"2017-09-16"} -->
-
-**Übergangsrecht betreffend das Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017**
-§ 132b. Sofern in Bestimmungen gemäß dem Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, auf die Schulbehörde Bildungsdirektion abgestellt wird, tritt bis zum Ablauf des 31. Dezember 2018 der Landesschulrat bzw. der Stadtschulrat für Wien an die Stelle der Bildungsdirektion.
-
-## § 132c
-<!-- {"label":"§ 132c","id":"NOR40244973","since":"2022-07-01"} -->
-
-**Festlegung von Fristen und schuljahresübergreifenden Regelungen für die Schuljahre 2019/20 bis 2022/23 aufgrund von Maßnahmen zur Bekämpfung von COVID-19**
-§ 132c. (1) In Ausnahme zu den Bestimmungen dieses Bundesgesetzes kann der Bundesminister für Bildung, Wissenschaft und Forschung für die Schuljahre 2019/20 bis 2022/23 mit Verordnung
-- 1. bestehende Stichtage abweichend festsetzen und gesetzliche Fristen verkürzen, verlängern oder verlegen,
-- 2. die Schulleitung ermächtigen oder verpflichten, in Abstimmung mit den die einzelnen Unterrichtsgegenstände unterrichtenden Lehrerinnen und Lehrern von der Aufteilung der Bildungs- und Lehraufgaben und des Lehrstoffes in den Lehrplänen auf die einzelnen Schulstufen oder Semester abzuweichen, Förderunterricht verpflichtend anzuordnen, den Besuch der gegenstandsbezogenen Lernzeit verpflichtend anzuordnen oder Ergänzungsunterricht vorzusehen,
-- 3. den Einsatz von elektronischer Kommunikation für Unterricht, Leistungsfeststellung und beurteilung regeln,
-- 4. für Schularten, Schulformen, Schulen, Schulstandorte, einzelne Klassen oder Gruppen oder Teile von diesen einen ortsungebundenen Unterricht mit oder ohne angeleitetem Erarbeiten von Lehrstoffen anordnen und
-- 5. an Berufsschulen die Schulleitung ermächtigen, an Stelle von Pflichtgegenständen verbindliche Übungen vorzusehen, wenn keine sichere Beurteilung möglich wäre.
-Diese Verordnung muss unter Angabe der Geltungsdauer und einer neuen Regelung jene gesetzlichen Bestimmungen benennen, von welchen abgewichen werden soll und kann rückwirkend mit 16. März 2020 in Kraft gesetzt werden.
-(2) Unter Ergänzungsunterricht sind Unterrichtseinheiten zu verstehen, die zusätzlich zur lehrplanmäßig verordneten Stundentafel abgehalten werden, um im stundenplanmäßigen Unterricht nicht behandelten oder im ortsungebundenen Unterricht angeleitet erarbeiteten Lehrstoff zu behandeln. Ergänzungsunterricht und Förderunterricht können während des gesamten Schuljahres von Lehrkräften oder Lehramtsstudierenden durchgeführt werden. Die Teilnahme an diesem Unterricht kann als freiwillig oder für einzelne Schülerinnen oder Schüler verpflichtend geregelt werden.
-(3) Ortsungebundener Unterricht umfasst die Vermittlung von Lehrstoff und die Unterstützung von Schülerinnen und Schülern unter Einsatz elektronischer Kommunikationsmittel, deren Bereitstellung vom Bundesministerium für Bildung, Wissenschaft und Forschung unterstützt wird, (angeleitetes Erarbeiten) ohne physische Anwesenheit einer Mehrzahl von Schülerinnen und Schülern am gleichen Ort.
 
 ## § 133
 <!-- {"label":"§ 133","id":"NOR40203724","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
