@@ -138,6 +138,11 @@ language_status: "official"
 
 § 18. Mit dem Inkrafttreten dieses Bundesgesetzes tritt die Verordnung über die Verschmelzung von Genossenschaften vom 30. Juni 1939, dRGBl. I S 1066, in der Fassung der Dritten Verordnung über Maßnahmen auf dem Gebiet des Genossenschaftsrechts vom 13. April 1943, dRGBl. I S 251, außer Kraft.
 
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR40263720","since":"2024-07-23","amended_by":"BGBl. I Nr. 133/2024"} -->
+
+§ 18a. § 1 Abs. 1, § 8 Abs. 2 Z 2 und § 10 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2024 treten mit 1. Jänner 2025 in Kraft.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12032195","since":"1980-06-11"} -->
 
