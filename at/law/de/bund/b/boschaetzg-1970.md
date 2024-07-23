@@ -23,11 +23,12 @@ language_status: "official"
 (4) Für die Durchführung der Bodenschätzung ist das Finanzamt Österreich zuständig.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40243295","since":"2022-04-14","amended_by":"BGBl. I Nr. 45/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40263130","since":"2024-07-23","amended_by":"BGBl. I Nr. 135/2024"} -->
 
 § 2. (1) Die Musterstücke der Bodenschätzung (§ 5) sind in Zeitabschnitten von dreißig Jahren zu überprüfen. Die Überprüfung hat sich darauf zu erstrecken, ob und in welchem Umfang sich das Ertragsverhältnis der Bodenflächen innerhalb des Bundesgebietes zueinander verschoben hat.
 (2) Im Zusammenhang mit der Überprüfung nach Abs. 1 sind auch die Ergebnisse der Bodenschätzung zu überprüfen. Hiebei ist auch zu erheben, inwieweit die den Bodenschätzungsergebnissen zugrunde gelegten Gegebenheiten noch mit der Natur übereinstimmen.
 (3) Ergibt die Überprüfung nach Abs. 2, daß eine wesentliche und nachhaltige Änderung der Ertragsfähigkeit eingetreten ist, so sind die Bodenschätzungsergebnisse dementsprechend abzuändern. Die Ergebnisse der Abänderung sind in den Schätzungsbüchern und den Schätzungskarten (§ 1 Abs. 3) zu erfassen.
+(3a) Die den Musterstücken unterstellten klimatischen Verhältnisse sind in Zeitabschnitten von 15 Jahre zu evaluieren und bei Feststellung nachhaltiger Veränderungen zu aktualisieren. Dazu ist der Bundesschätzungsbeirat unter Beiziehung eines Klimaexperten zu hören. In dem der Aktualisierung folgenden Jahr sind in der Folge die Ergebnisse der Bodenschätzung im Wege einer Auflegung (§ 11) zu berichtigen. Dabei kann an die Stelle einer Präsentation gemäß § 11 Abs. 3 eine allgemein zugängige Kundmachung der den Bundesmusterstücken neu unterstellten klimatischen Verhältnisse treten.
 (4) Die Abänderung wirkt vom Beginn des der Überprüfung nachfolgenden Kalenderjahres.
 (5) Abweichend von Abs. 1 hat die nächste Überprüfung der Musterstücke der Bodenschätzung nur hinsichtlich der klimatischen Verhältnisse (§ 1 Abs. 2 Z 2) zu erfolgen. Die Musterstücke sind bis spätestens 31. Dezember 2027 neu kundzumachen. Anschließend sind sämtliche nicht als Musterstücke ausgewählte landwirtschaftlich genutzte Bodenflächen unter Zugrundelegung dieser Kundmachung zu ändern und die Ergebnisse der Bodenschätzung nach den Vorschriften des § 11 unter Außerachtlassung des § 11 Abs. 3 so aufzulegen, dass die Auflagefrist spätestens mit 31. Dezember 2028 endet.
 
@@ -42,13 +43,17 @@ language_status: "official"
 (4) Die Nachschätzung wirkt vom Beginn jenes Kalenderjahres, das dem Kalenderjahr nachfolgt, in welchem erstmalig die Voraussetzungen für eine Nachschätzung im Sinne des Abs. 1 gegeben sind. Spätestens wirkt die Nachschätzung vom Beginn jenes Kalenderjahres, das dem Kalenderjahr nachfolgt, in welchem das zuständige Finanzamt von der Änderung der Ertragsfähigkeit Kenntnis erlangt hat.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40224274","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
+<!-- {"label":"§ 4","id":"NOR40263131","since":"2024-07-23","amended_by":"BGBl. I Nr. 135/2024"} -->
 
 § 4. (1) Der Bundesminister für Finanzen hat zu seiner Unterstützung und Beratung bei der Bodenschätzung einen Bundesschätzungsbeirat zu bilden.
 Dem Bundesschätzungsbeirat gehören an:
-- 1. ein vom Bundesminister für Finanzen beauftragter rechtskundiger Bundesbeamter als Vorsitzender des Bundesschätzungsbeirates,
-- 2. der technische Leiter der Bodenschätzung im Bundesministerium für Finanzen,
-- 3. zwölf unter Bedachtnahme auf den Vorschlag der Präsidentenkonferenz der Landwirtschaftskammern Österreichs im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft berufene Mitglieder, die Landwirte sind oder, ohne die Landwirtschaft auszuüben, über eingehende Sachkenntnis auf dem Gebiet der Landwirtschaft oder der Bodenkunde verfügen.
+- 1. ein vom Bundesminister für Finanzen beauftragter rechtskundiger Bundesbeamter als Vorsitzender sowie ein Beamter des höheren Bodenschätzungsdienstes für die technischen Belange des Bundesschätzungsbeirates;
+- 2. zehn unter Bedachtnahme auf den Vorschlag der Präsidentenkonferenz der Landwirtschaftskammern Österreichs berufene Mitglieder, die über eingehende Sachkenntnis auf dem Gebiet der Landwirtschaft oder der Bodenkunde verfügen;
+- 3. jeweils ein berufenes Mitglied, unter Bedachtnahme auf den Vorschlag der Österreichischen Universitätenkonferenz, welches an einer anerkannten Universität oder höheren Bundeslehr- und Versuchsanstalt eine Lehrbefugnis auf dem Gebiet,
+  - – der Bodenforschung;
+  - – der Klimatologie
+ausübet oder als wissenschaftlicher Mitarbeiter tätig ist.
+Der Vorsitzende kann außerdem zu Beratungen weitere Experten beiziehen, soweit dies für die Beratungen zweckmäßig erscheint. Die Beiziehung ist jedenfalls vorzunehmen, solange dem Bewertungsbeirat eine in Z 3 letzter Satz genannte Person nicht angehört.
 (2) Das Bundesministerium für Finanzen hat zur Unterstützung und Beratung bei der Bodenschätzung für den Bereich jedes Bundeslandes einen Landesschätzungsbeirat zu bilden. Diesem gehören an:
 - 1. ein vom Bundesminister für Finanzen allgemein oder im einzelnen Fall beauftragter rechtskundiger Bundesbediensteter als Vorsitzender des jeweiligen Landesschätzungsbeirates,
 - 2. der technische Leiter der Bodenschätzung für das jeweilige Bundesland,
@@ -172,7 +177,7 @@ getroffen und in den Schätzungsbüchern und den Schätzungskarten (§ 1 Abs. 3)
 (4) Unbeglaubigte amtliche Abschriften und Auszüge gemäß Abs. 1 und 2 sind von den Stempelgebühren befreit.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40243297","since":"2022-04-14","amended_by":"BGBl. I Nr. 45/2022"} -->
+<!-- {"label":"§ 17","id":"NOR40263132","since":"2024-07-23","amended_by":"BGBl. I Nr. 135/2024"} -->
 
 § 17. (1) Die Vorschriften des Bodenschätzungsgesetzes vom 16. Oktober 1934, Deutsches RGBl. I S. 1050, sowie die hiezu ergangenen Durchführungsvorschriften, insbesondere die Durchführungsbestimmungen zum Bodenschätzungsgesetz vom 12. Februar 1935, Deutsches RGBl. I S. 198, samt Berichtigung hiezu vom 22. Februar 1935, Deutsches RGBl. I S. 276, und die Verordnung über die Offenlegung der Ergebnisse der Bodenschätzung vom 31. Jänner 1936, Deutsches RGBl. I S. 120, werden unbeschadet der Bestimmungen der Absätze 2 bis 4 aufgehoben.
 (2) Die Bestimmungen der §§ 13 bis 16 dieses Bundesgesetzes finden auch für die nach den im Abs. 1 angeführten Rechtsvorschriften ermittelten Bodenschätzungsergebnisse Anwendung.
@@ -190,6 +195,7 @@ getroffen und in den Schätzungsbüchern und den Schätzungskarten (§ 1 Abs. 3)
 (10) § 1 Abs. 4, § 4 Abs. 3 Z 1 und § 5 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten nicht in Kraft.
 (11) § 1 Abs. 4, § 4 Abs. 3 Z 1 und § 5 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020, treten mit 1. Jänner 2021 in Kraft.
 (12) § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2022 ist erstmals für Auflegungen anzuwenden, die nach dem 31. Dezember 2023 erfolgen.
+(13) § 2 und § 4 Abs. 1 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2024 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft. Die bei Inkrafttreten des Bundesgesetzes BGBl. I Nr. 135/2024 im Amt befindlichen Mitglieder des Bundesschätzungsbeirates bleiben bis zu deren Ausscheiden im Amt. Soweit aufgrund der in § 4 Abs. 1 Z 3 genannten Anzahl eine Nominierung nicht erfolgen kann und entsprechende Experten dem Beirat nicht angehören findet § 4 Abs. 1 letzter Satz Anwendung.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40143639","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
