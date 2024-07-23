@@ -74,6 +74,18 @@ language_status: "official"
 (3) Der Zuschuss wird vom Bund an die Länder im Juni 2023 überwiesen.
 (4) Die Bestimmungen des § 1 Abs. 3, § 2, § 3 Abs. 2 und 3, § 3a und § 4 sind anzuwenden.
 
+## § 4b
+<!-- {"label":"§ 4b","id":"NOR40263104","since":"2024-07-23","amended_by":"BGBl. I Nr. 127/2024"} -->
+
+**Verwendung nicht verbrauchter Mittel**
+§ 4b. Von einem Land nicht für die in den §§ 1 und 4a geregelten Zwecke verwendete Mittel können vom Land auch für sonstige zusätzliche Beihilfen an natürliche Personen im Aufgabenbereich der Länder und Gemeinden für Soziales, Behindertenhilfe, Pflege sowie Wohnbauförderung verwendet werden. § 3 Abs. 2 und 3 gilt auch für derartige Mittelverwendungen.
+
+## § 4c
+<!-- {"label":"§ 4c","id":"NOR40263105","since":"2024-07-23","amended_by":"BGBl. I Nr. 127/2024"} -->
+
+**Verweisungen**
+§ 4c. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40251232","since":"2023-02-25"} -->
 
@@ -81,9 +93,10 @@ language_status: "official"
 § 5. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40257943","since":"2023-12-31","amended_by":"BGBl. I Nr. 168/2023"} -->
+<!-- {"label":"§ 6","id":"NOR40263103","since":"2024-07-23","amended_by":"BGBl. I Nr. 127/2024"} -->
 
 **Inkrafttreten**
 § 6. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (2) § 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2023 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (3) § 1 Abs. 2 und § 3 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 168/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(4) § 4b und § 4c in der Fassung des Bundesgesetzes BGBl. I Nr. 127/2024 treten mit Ablauf des Tages der Kundmachung in Kraft.
