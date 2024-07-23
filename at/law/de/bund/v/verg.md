@@ -372,7 +372,7 @@ begeht – wenn die Tat nicht von den Strafgerichten zu verfolgen ist – eine V
 (2) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen ist, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40239116","since":"2021-12-14","amended_by":"BGBl. I Nr. 211/2021"} -->
+<!-- {"label":"§ 33","id":"NOR40263710","since":"2024-07-23","amended_by":"BGBl. I Nr. 133/2024"} -->
 
 **In-Kraft-Treten, Außer-Kraft-Treten und Übergangsbestimmungen**
 § 33. (1) Dieses Bundesgesetz tritt mit 1. Juli 2002 in Kraft, gleichzeitig tritt das Vereinsgesetz 1951, BGBl. Nr. 233/1951, außer Kraft.
@@ -391,6 +391,7 @@ begeht – wenn die Tat nicht von den Strafgerichten zu verfolgen ist – eine V
 (14) Die Überschrift zum 3. Abschnitt samt Eintrag im Inhaltsverzeichnis, § 15 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 16 Abs. 1 sowie 4 bis 6, die Überschrift zu § 17 samt Eintrag im Inhaltsverzeichnis, § 17 Abs. 1, 2, 4 und 8, § 18 samt Überschrift, § 19 samt Überschrift und Eintrag im Inhaltsverzeichnis sowie § 31 Z 4 lit. e in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (15) Das Inhaltsverzeichnis, § 11, § 15, § 17 Abs. 4, § 19a samt Überschrift und § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2021 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 (16) § 19 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2021 tritt mit Ablauf des Tages der Kundmachung in Kraft und findet erst ab dem Zeitpunkt Anwendung, den der Bundesminister für Inneres gemäß § 24 Abs. 6 letzter Satz E-GovG im Bundesgesetzblatt kundmacht (Anm. 2). § 25 Abs. 3 erster Satz E-GovG gilt.
+(17) § 30a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2024 tritt mit 1. Jänner 2025 in Kraft.
 (__________________
 Anm. 1: gemäß § 17 Vereinsgesetz-Durchführungsverordnung, BGBl. II Nr. 60/2005: Echtbetrieb ab 1.1.2006
 Anm. 2: gemäß BGBl. II Nr. 340/2023: 5.12.2023)
