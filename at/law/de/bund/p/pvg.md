@@ -102,7 +102,7 @@ Wer im Sinne dieses Bundesgesetzes als Leiterin oder Leiter der zusammengefasste
 (4) Bundesbedienstete (ausgenommen Lehrlinge des Bundes) gehören im Sinne dieses Bundesgesetzes jener Dienststelle an, der sie zur dauernden Dienstleistung zugewiesen sind. Vom Dienst befreite, enthobene, vorübergehend einer anderen Dienststelle zur Dienstleistung zugewiesene oder sonst abwesende Bundesbedienstete bleiben Angehörige dieser Dienststelle. Ein Lehrling gehört jener Dienststelle an, in der er überwiegend ausgebildet wird.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40249279","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 9","id":"NOR40263106","since":"2024-07-23","amended_by":"BGBl. I Nr. 118/2024"} -->
 
 § 9. (1) Der Dienststellenausschuss ist zur Erfüllung aller jener im § 2 umschriebenen Aufgaben berufen, die nicht ausdrücklich anderen Einrichtungen der Personalvertretung vorbehalten sind. Dabei sind beabsichtigte Maßnahmen vor ihrer Durchführung mit dem Ziel einer Verständigung gemäß § 10 rechtzeitig und eingehend mit dem Dienststellenausschuss zu verhandeln. In diesem Sinne obliegt dem Dienststellenausschuss insbesondere die Mitwirkung:
 - a) bei der Durchführung und Überwachung der Einhaltung von Vorschriften und Anordnungen über den Dienstnehmerschutz und die Sozialversicherung; in diesen Belangen kann erforderlichenfalls die zuständige Aufsichtsbehörde angerufen werden;
@@ -155,7 +155,7 @@ bei der Anordnung von mehr als zwölf Überstunden für eine Bedienstete oder ei
 - j) die Bediensteten, die sich zur Leistung von über die zulässige Wochendienstzeit hinausgehenden längeren Diensten bereit erklärt haben;
 - k) die Verständigung vom Angebot eines Ersatzarbeitsplatzes bei einer wegen Bedarfsmangels möglichen Kündigung;
 - l) die beabsichtigte Ausgliederung, Auflassung oder Zusammenlegung von Dienststellen oder die beabsichtigte Auflassung von Arbeitsplätzen;
-- m) die Absicht, einer oder einem Bediensteten Telearbeit anzuordnen;
+- m) die Absicht, einer oder einem Bediensteten Telearbeit anzuordnen bzw. mit dieser oder diesem zu vereinbaren, wobei im Falle der anlassbezogenen Telearbeit eine schriftliche Mitteilung über die Absicht der generellen Anordnung bzw. Vereinbarung ausreichend ist;
 - n) welche Arten von personenbezogenen Daten oder besonderen Kategorien personenbezogener Daten der Bediensteten mit Hilfe automatisierter Verfahren aufgezeichnet und welche Verarbeitungen oder Übermittlungen vorgesehen werden;
 - o) der Zeitpunkt der Information im Sinne des § 79g Abs. 3 Z 2 des Beamten-Dienstrechtsgesetzes 1979 – BDG 1979, BGBl. Nr. 333/1979, die namentliche Auswertung der IKT-Nutzungen nach § 79g Abs. 6 BDG 1979 und die Datenverarbeitung nach § 79g Abs. 7 BDG 1979 im Rahmen der Kontrolle bei begründetem Verdacht einer gröblichen Dienstpflichtverletzung.
 (4) Weiters obliegt es dem Dienststellenausschuss:
@@ -254,7 +254,7 @@ innehaben, mit Ausnahme der Bediensteten der Finanzprokuratur, der Bundesfinanza
 (Anm.: lit. e aufgehoben durch Art. 7 Z 8, BGBl. I Nr. 58/2019)(2) Im Falle des Abs. 1 lit. a ist § 10 anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40263108","since":"2022-07-18","amended_by":"BGBl. I Nr. 118/2024"} -->
+<!-- {"label":"§ 13","id":"NOR40263118","since":"2024-07-23","amended_by":"BGBl. I Nr. 118/2024"} -->
 
 **Zentralausschüsse**
 § 13. (1) Am Sitz der Zentralstellen sind folgende Zentralausschüsse einzurichten:
@@ -319,11 +319,11 @@ besitzen.
 - b) anlässlich der Wahl der Dienststellenausschüsse die Leiterinnen oder Leiter jener Dienststellen, bei denen der Dienststellenausschuss errichtet ist, anlässlich der Wahl der Fachausschüsse die Leiter jener Dienststellen, bei denen die Fachausschüsse errichtet sind, und anlässlich der Wahl der Zentralausschüsse die Leiter jener Dienststellen, bei denen die Zentralausschüsse errichtet sind, sowie die ständigen Vertreterinnen oder Vertreter dieser Dienststellenleiterinnen oder Dienststellenleiter, weiters Bedienstete, die als Repräsentantinnen oder Repräsentanten der Dienstbehörde (des Dienstgebers) gegenüber den Dienststellenangehörigen fungieren (Personalreferentinnen oder Personalreferenten), alle diese, soweit sie maßgebenden Einfluss auf Personalangelegenheiten haben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40230407","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 16","id":"NOR40263109","since":"2024-07-23","amended_by":"BGBl. I Nr. 118/2024"} -->
 
 **Wahlausschüsse**
 § 16. (1) Vor jeder Wahl eines Dienststellenausschusses ist bei der Dienststelle ein Dienststellenwahlausschuss zu bilden.
-(2) Der Dienststellenwahlausschuss besteht aus drei, fünf oder sieben Mitgliedern. Die Zahl der Mitglieder ist unter Berücksichtigung der Zahl der vom Dienststellenausschuss vertretenen Bediensteten durch Verordnung zu bestimmen. Für jedes Mitglied ist ein Ersatzmitglied zu bestellen, das das Mitglied im Verhinderungsfalle vertritt.
+(2) Der Dienststellenwahlausschuss besteht aus drei, fünf oder sieben Mitgliedern. Die Zahl der Mitglieder ist unter Berücksichtigung der Zahl der vom Dienststellenausschuss vertretenen Bediensteten durch Verordnung zu bestimmen. Für jede Wählergruppe ist eine den Mitgliedern entsprechende Anzahl an Ersatzmitgliedern zu bestellen. Im Verhinderungsfall eines Mitglieds ist dieses durch ein Ersatzmitglied zu vertreten, das der gleichen Wählergruppe angehört.
 (3) Die Mitglieder des Dienststellenwahlausschusses sind vom Dienststellenausschuss zu bestellen. Bei der Bestellung der Mitglieder des Dienststellenwahlausschusses ist das Stärkeverhältnis der im Dienststellenausschuss vertretenen Wählergruppen zu berücksichtigen. Die Auswahl der zu bestellenden Bediensteten obliegt jeweils jenen Mitgliedern des Dienststellenausschusses, deren Wählergruppe zu berücksichtigen ist.
 (4) Die Mitglieder des Dienststellenwahlausschusses müssen zum Dienststellenausschuss wählbar sein. Eine Bedienstete oder ein Bediensteter darf nur einem Wahlausschuss angehören. Der Dienststellenwahlausschuss hat aus seiner Mitte die Vorsitzende oder den Vorsitzenden, deren oder dessen Stellvertreterin oder Stellvertreter und die Schriftführerin (Schriftführerinnen) oder den (die) Schriftführer zu wählen; die Bestimmung des § 22 Abs. 1 letzte drei Sätze findet sinngemäß Anwendung. Die Tätigkeit des Dienststellenwahlausschusses endet im Zeitpunkte des ersten Zusammentrittes des an seine Stelle tretenden neu bestellten Dienststellenwahlausschusses.
 (5) Jede für die Wahl des Dienststellen(Fach-, Zentral)ausschusses kandidierende Wählergruppe hat das Recht auf Entsendung einer Vertrauensperson (Wahlzeugin oder Wahlzeuge) in den Dienststellenwahlausschuss. Die Wahlzeugen müssen zum Dienststellen(Fach-, Zentral)ausschuss wählbar sein. Sie sind berechtigt, an den Sitzungen des Dienststellenwahlausschusses ohne Stimmrecht teilzunehmen.
@@ -348,16 +348,16 @@ besitzen.
 § 19. § 21 ist auf den Dienststellen(Fach-, Zentral)wahlausschuss sinngemäß mit der Maßgabe anzuwenden, dass im Falle des Ruhens oder Erlöschens der Mitgliedschaft zum Wahlausschuss an die Stelle des ausscheidenden Mitgliedes das Ersatzmitglied und, wenn ein solches nicht vorhanden ist, die oder der von der Wählergruppe, die das ausscheidende Mitglied entsandt hat, namhaft zu machende Bedienstete tritt sowie dass das Ruhen oder Erlöschen der Mitgliedschaft zum Dienststellen(Fach-, Zentral)wahlausschuss vom Zentralwahlausschuss auch von Amts wegen festgestellt werden kann. § 26 Abs. 5 ist sinngemäß anzuwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40216072","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 20","id":"NOR40263110","since":"2024-07-23","amended_by":"BGBl. I Nr. 118/2024"} -->
 
 **Durchführung der Wahl der Personalvertreterinnen oder Personalvertreter**
 § 20. (1) Der Tag der Wahl für die vor Ablauf der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane durchzuführenden Wahlen zu den Dienststellen(Fach- und Zentral)ausschüssen ist von der Gewerkschaft Öffentlicher Dienst festzusetzen und spätestens neun Wochen vor dem in Aussicht genommenen Tag der Wahl im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Die Wahl der Dienststellen(Fach- und Zentral)ausschüsse ist vom Zentralwahlausschuss spätestens sieben Wochen vor dem Wahltermin im Falle von Neuwahlen gemäß den §§ 24 und 24a unter Bekanntgabe des vom Zentralwahlausschuss festzulegenden Tages der Wahl auszuschreiben. Die Ausschreibung ist öffentlich, jedenfalls aber durch Anschlag an der Amtstafel jener Dienststellen, deren Personalvertreterinnen oder Personalvertreter gewählt werden, kundzumachen.
-(2) Die Dienstellenleiterinnen oder Dienststellenleiter sind verpflichtet, den Dienststellenwahlausschüssen die zur Durchführung der Wahl erforderlichen Verzeichnisse über ihre Bediensteten spätestens sechs Wochen vor dem (ersten) Wahltag zur Verfügung zu stellen. Die Dienststellenwahlausschüsse haben die Wählerlisten zu verfassen und diese durch mindestens zehn Arbeitstage zur Einsichtnahme durch die Wahlberechtigten in den Dienststellen aufzulegen. Gegen die Wählerlisten können die Wahlberechtigten während der Auflagefrist Einwendungen erheben, über die die Dienststellenwahlausschüsse binnen dreier Arbeitstage zu entscheiden haben. Gegen die Entscheidungen der Dienststellenwahlausschüsse ist die binnen dreier Arbeitstage einzubringende Beschwerde beim zuständigen Verwaltungsgericht zulässig. Dieses hat binnen fünf Arbeitstagen nach Vorlage der Beschwerde zu entscheiden. Die Beschwerde hat keine aufschiebende Wirkung.
+(2) Die Dienstellenleiterinnen oder Dienststellenleiter sind verpflichtet, den Dienststellenwahlausschüssen die zur Durchführung der Wahl erforderlichen Verzeichnisse über ihre Bediensteten spätestens sechs Wochen vor dem (ersten) Wahltag zur Verfügung zu stellen. Die Dienststellenwahlausschüsse haben die Wählerlisten zu verfassen und diese durch mindestens zehn Arbeitstage zur Einsichtnahme durch die Wahlberechtigten in den Dienststellen aufzulegen. Bei zusammengefassten Dienststellen ist die Wählerliste an jeder Dienststelle gemäß § 1 Abs. 4 aufzulegen. Gegen die Wählerlisten können die Wahlberechtigten während der Auflagefrist Einwendungen erheben, über die die Dienststellenwahlausschüsse binnen dreier Arbeitstage zu entscheiden haben. Gegen die Entscheidungen der Dienststellenwahlausschüsse ist die binnen dreier Arbeitstage einzubringende Beschwerde beim zuständigen Verwaltungsgericht zulässig. Dieses hat binnen fünf Arbeitstagen nach Vorlage der Beschwerde zu entscheiden. Die Beschwerde hat keine aufschiebende Wirkung.
 (3) Die Vorschläge jener Bediensteten, die sich um die Wahl als Personalvertreterin oder Personalvertreter bewerben (Wahlvorschläge), müssen spätestens fünf Wochen vor dem Wahltage schriftlich beim zuständigen Wahlausschuss eingebracht werden und von mindestens 1% in diesem Falle aber von mindestens zwei der Wahlberechtigten oder von mindestens 100 der Wahlberechtigten der Dienststelle, anlässlich der Wahl eines Fachausschusses der im § 11 Abs. 2 genannten Dienststellen und anlässlich der Wahl des Zentralausschusses des Ressortbereiches, für den der Zentralausschuss errichtet ist, unterschrieben sein. Die Wahlvorschläge dürfen nicht mehr Bewerberinnen oder Bewerber (Kandidatinnen oder Kandidaten) als die vierfache Anzahl der bei der Wahl zu vergebenden Mandate enthalten. Enthält der Wahlvorschlag mehr Kandidatinnen oder Kandidaten, so gelten jene, die die vierfache Zahl der zu vergebenden Mandate überschreiten, als nicht angeführt. Der Dienststellen(Fach-, Zentral)wahlausschuss hat über die Zulassung der Wahlvorschläge zur Wahl des Dienststellen(Fach-, Zentral)ausschusses binnen dreier Arbeitstage zu entscheiden. Bei der Erstellung der Wahlvorschläge soll auf eine angemessene Vertretung der Dienstnehmerinnen und Dienstnehmer Bedacht genommen werden.
 (4) Die Dienststellenwahlausschüsse haben die zugelassenen Wahlvorschläge spätestens ab dem 14. Tage vor dem Wahltage öffentlich, jedenfalls aber durch Anschlag an der Amtstafel der Dienststelle, kundzumachen. Die Dienststellenwahlausschüsse haben ferner spätestens am 14. Tage vor dem (ersten) Wahltage Zeit und Ort der Wahl zu bestimmen und kundzumachen sowie die Wahlhandlungen zu leiten.
 (5) Die Bediensteten, deren Wahlvorschlag zugelassen wurde, bilden eine Wählergruppe.
 (6) Jede oder jeder Wahlberechtigte hat je eine Stimme für die Wahl des Dienststellen- und des Zentralausschusses. Soweit Fachausschüsse zu wählen sind, hat jede oder jeder Wahlberechtigte überdies eine Stimme für den Fachausschuss. Die Wahl hat mittels amtlich aufzulegender Stimmzettel zu erfolgen, wobei für die Wahl des Dienststellen-, Fach- und Zentralausschusses eigene Stimmzettel vorzusehen sind.
-(7) Das Wahlrecht ist grundsätzlich persönlich auszuüben. Die Stimmabgabe auf dem Wege durch die Post ist jedoch zulässig, wenn die oder der Wahlberechtigte am Wahltage nicht an dem Ort, an dem sie ihr oder er sein Stimmrecht auszuüben hat, anwesend sein kann. In diesem Falle sind die in das Wahlkuvert zu legenden Stimmzettel unter Verwendung eines für diesen Zweck aufzulegenden Briefumschlages so zeitgerecht an den Dienststellenwahlausschuss einzusenden, dass sie vor der Stimmenzählung bei diesem Ausschusse einlangen; später einlangende Stimmzettel sind bei der Stimmenauszählung nicht mehr zu berücksichtigen. Die Zustellung der Wahlbehelfe an zur Briefwahl Wahlberechtigte und deren Stimmabgabe ist auch auf dem Wege der Dienstpost oder Kurierpost zulässig.
+(7) Das Wahlrecht ist grundsätzlich persönlich auszuüben. Die Stimmabgabe auf dem Wege durch die Post ist jedoch zulässig, wenn die oder der Wahlberechtigte am Wahltage nicht an dem Ort, an dem sie ihr oder er sein Stimmrecht auszuüben hat, anwesend sein kann oder Telearbeit verrichtet. In diesem Falle sind die in das Wahlkuvert zu legenden Stimmzettel unter Verwendung eines für diesen Zweck aufzulegenden Briefumschlages so zeitgerecht an den Dienststellenwahlausschuss einzusenden, dass sie vor der Stimmenzählung bei diesem Ausschusse einlangen; später einlangende Stimmzettel sind bei der Stimmenauszählung nicht mehr zu berücksichtigen. Die Zustellung der Wahlbehelfe an zur Briefwahl Wahlberechtigte und deren Stimmabgabe ist auch auf dem Wege der Dienstpost oder Kurierpost zulässig.
 (8) Die Anzahl der auf die einzelnen Wählergruppen entfallenden Mandate ist mittels der Wahlzahl zu ermitteln. Die Wahlzahl ist wie folgt zu berechnen:
 - a) Die Zahlen der für jede Wählergruppe abgegebenen gültigen Stimmen werden, nach ihrer Größe geordnet, nebeneinander geschrieben; unter jede dieser Zahlen wird die Hälfte, unter diese ihr Drittel, Viertel und nach Bedarf auch ihr Fünftel, Sechstel usw. geschrieben. Als Wahlzahl gilt, wenn drei Mitglieder des Dienststellenausschusses zu wählen sind, die drittgrößte, bei vier Mitgliedern des Dienststellenausschusses die viertgrößte usw. der angeschriebenen Zahlen. Die Wahlzahl ist in Dezimalzahlen zu errechnen.
 - b) Jeder Wählergruppe werden so viele Mandate zugeschrieben, als die Wahlzahl in der Zahl der für sie gültig abgegebenen Stimmen enthalten ist.
@@ -461,17 +461,17 @@ besitzen.
 (5) Die Vorschriften des Abs. 4 finden auf die Mitglieder der Wahlausschüsse mit der Maßgabe sinngemäße Anwendung, dass dem Mitgliede des Zentralwahlausschusses, das beschuldigt ist, die ihm obliegende Verschwiegenheitspflicht verletzt zu haben, bei der Abstimmung dieses Ausschusses kein Stimmrecht zukommt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40109108","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
+<!-- {"label":"§ 27","id":"NOR40263111","since":"2024-07-23","amended_by":"BGBl. I Nr. 118/2024"} -->
 
 § 27. (1) Eine Personalvertreterin oder ein Personalvertreter und ein Mitglied eines Wahlausschusses dürfen während der Dauer ihrer Funktion nur mit ihrem Willen zu einer anderen Dienststelle versetzt oder einer anderen Dienststelle zugeteilt werden. Gesetzliche Vorschriften über die Versetzung auf Grund eines Disziplinarverfahrens bleiben unberührt.
-(2) Eine Personalvertreterin oder ein Personalvertreter (Mitglied eines Wahlausschusses), die oder der (das) in einem provisorischen öffentlich-rechtlichen oder in einem vertraglichen Dienstverhältnis steht oder Militärperson auf Zeit ist, darf ferner nur mit Zustimmung des Ausschusses, dem sie oder er (es) angehört, gekündigt oder entlassen werden, es sei denn, auf die Vertragsbedienstete oder den Vertragsbediensteten trifft der Kündigungsgrund des § 32 Abs. 2 Z 8 des Vertragsbedienstetengesetzes 1948 zu.
+(2) Eine Personalvertreterin oder ein Personalvertreter (Mitglied eines Wahlausschusses), die oder der (das) in einem provisorischen öffentlich-rechtlichen oder in einem vertraglichen Dienstverhältnis steht oder Militärperson auf Zeit ist, darf ferner nur mit Zustimmung des Ausschusses, dem sie oder er (es) angehört, gekündigt oder entlassen werden, es sei denn, auf die Vertragsbedienstete oder den Vertragsbediensteten trifft der Kündigungsgrund des § 32 Abs. 2 Z 8 VBG zu.
 (3) Die Abs. 1 und 2 sind
 - 1. für die Dauer der Vertretung eines Mitgliedes des Personalvertretungsorganes und
 - 2. bis zum Ablauf von drei Monaten nach Beendigung dieser Tätigkeit
 auf die Vertreterin oder den Vertreter sinngemäß anzuwenden, wenn die Vertretungstätigkeit mindestens zwei Wochen ununterbrochen gedauert hat und die Dienststellenleiterin oder der Dienststellenleiter von Beginn und Ende der Vertretung ohne unnötigen Aufschub in Kenntnis gesetzt wurde.
 (4) Spricht sich der Ausschuss gegen die Kündigung oder Entlassung aus (Abs. 2), so geht die Zuständigkeit, das Dienstverhältnis durch Kündigung oder Entlassung zu beenden, auf die Leiterin oder den Leiter der Zentralstelle über. Diese oder dieser hat sich vor dem Ausspruch der Kündigung oder Entlassung mit dem für den Bediensteten zuständigen Zentralausschuss (Zentralwahlausschuss) zu beraten.
 (5) Wird eine Universitäts(Hochschul)assistentin oder ein Universitäts(Hochschul)assistent im zeitlich befristeten Dienstverhältnis zur Personalvertreterin oder zum Personalvertreter gewählt und würde ihre oder seine Bestellungsdauer während der Funktionsdauer enden, so verlängert sich das Dienstverhältnis um die Zeit der Ausübung der Funktion als Personalvertreterin oder Personalvertreter, höchstens aber bis zu dem im § 175 Abs. 2 BDG 1979 oder im § 189 Abs. 1, Abs. 2 Z 2 oder Abs. 3 BDG 1979 angeführten Höchstausmaß der Gesamtverwendungsdauer.
-(6) Abs. 5 gilt für die Vertragsassistentinnen oder Vertragsassistenten mit der Maßgabe, dass die Gesamtverwendungsdauer das im § 51 Abs. 3 Z 2 und Abs. 6 des Vertragsbedienstetengesetzes 1948 sowie das im § 52 Abs. 4 des Vertragsbedienstetengesetzes 1948 angeführte Höchstausmaß nicht überschreiten darf.
+(6) Abs. 5 gilt für die Vertragsassistentinnen oder Vertragsassistenten mit der Maßgabe, dass die Gesamtverwendungsdauer das im § 51 Abs. 3 Z 2 und Abs. 6 VBG sowie das im § 52 Abs. 4 VBG angeführte Höchstausmaß nicht überschreiten darf.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40109109","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
@@ -552,10 +552,10 @@ Als Inlandsreisen im Sinne des ersten Satzes gelten auch Reisen vom Inland zu vo
 (2) Wahlberechtigte Bedienstete bei österreichischen Dienststellen im Ausland dürfen ihre Stimme entweder auf dem Weg durch die Post nach § 20 Abs. 7 oder unter Benützung der Dienst- oder Kurierpost abgeben.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"NOR40109115","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
+<!-- {"label":"§ 37a","id":"NOR40263112","since":"2024-07-23","amended_by":"BGBl. I Nr. 118/2024"} -->
 
 § 37a. (1) Bedienstete mit österreichischer Staatsbürgerschaft, die am Stichtag gemäß § 15 Abs. 2
-- 1. gemäß § 39a BDG 1979 oder gemäß § 6b des Vertragsbedienstetengesetzes 1948 zu einer im Rahmen der europäischen Integration oder der OECD bestehenden Einrichtung entsandt sind oder
+- 1. gemäß § 39a BDG 1979 oder gemäß § 6b VBG zu einer im Rahmen der europäischen Integration oder der OECD bestehenden Einrichtung entsandt sind oder
 - 2. gemäß § 1 des Bundesverfassungsgesetzes über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997, entsendet sind,
 sind für jene Organe der Personalvertretung wahlberechtigt, für die sie im Falle des Verbleibens an ihrer Dienststelle im Inland wahlberechtigt wären.
 (2) Diese Bediensteten dürfen ihre Stimme entweder auf dem Postweg oder wenn die Verwendung im Ausland erfolgt unter Benützung der Dienst- oder Kurierpost abgeben.
@@ -638,14 +638,14 @@ im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder
 (6) Die Aufsichtsbehörde kann im Fall einer Beschwerde an das Bundesverwaltungsgericht, einer Revision an den Verwaltungsgerichtshof oder einer Beschwerde an den Verfassungsgerichtshof in einer Personalvertretungsaufsichtssache durch Beschluss festlegen, wer die Aufsichtsbehörde im jeweiligen Gerichtsverfahren vertritt. Dies kann auch ein Ersatzmitglied eines der Mitglieder sein.
 
 ## § 41d
-<!-- {"label":"§ 41d","id":"NOR40230418","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 41d","id":"NOR40263113","since":"2024-07-23","amended_by":"BGBl. I Nr. 118/2024"} -->
 
 **Senatsentscheidungen beim Bundesverwaltungsgericht**
 § 41d. (1) Wird gegen einen Bescheid der Aufsichtsbehörde Beschwerde vor dem Bundesverwaltungsgericht erhoben, so hat die Entscheidung des Bundesverwaltungsgerichts durch einen Senat zu erfolgen.
 (2) Bei Senatsentscheidungen gemäß Abs. 1 haben je eine Vertreterin oder ein Vertreter des Dienstgebers und je eine Vertreterin oder ein Vertreter der Dienstnehmerinnen und Dienstnehmer als fachkundige Laienrichterinnen oder Laienrichter mitzuwirken.
 (3) Die Vertreterinnen oder Vertreter des Dienstgebers werden von der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport nominiert.
 (4) Die Vertreterinnen oder Vertreter der Dienstnehmerinnen und Dienstnehmer werden von der Gewerkschaft Öffentlicher Dienst nominiert. Erfolgt eine Nominierung durch die Gewerkschaft Öffentlicher Dienst nicht rechtzeitig, so obliegt die Nominierung der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport.
-(5) Als personalvertretungsrechtliche Laienrichterinnen und Laienrichter dürfen lediglich rechtskundige Bundesbedienstete mit einer mindestens fünfjährigen Berufserfahrung im Bundesdienst nominiert werden. Gegen sie darf kein Disziplinarverfahren oder Verfahren gemäß § 30 Abs. 1 Z 5 oder 9 des Vertragsbedienstetengesetzes 1948 anhängig sein. Beamtinnen und Beamte des Ruhestandes dürfen nicht als personalvertretungsrechtliche Laienrichterinnen oder Laienrichter nominiert werden.
+(5) Als personalvertretungsrechtliche Laienrichterinnen und Laienrichter dürfen lediglich rechtskundige Bundesbedienstete mit einer mindestens fünfjährigen Berufserfahrung im Bundesdienst nominiert werden. Gegen sie darf kein Disziplinarverfahren oder Verfahren gemäß § 30 Abs. 1 Z 5 oder 9 VBG anhängig sein. Beamtinnen und Beamte des Ruhestandes dürfen nicht als personalvertretungsrechtliche Laienrichterinnen oder Laienrichter nominiert werden.
 (6) Das Amt ruht vom Zeitpunkt der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluss, während der Zeit der (vorläufigen) Suspendierung, der Außerdienststellung und der Erteilung eines Urlaubs von mehr als einem Jahr. Das Amt endet mit der rechtskräftigen Verhängung einer Disziplinarstrafe, mit der Versetzung ins Ausland, mit dem Ausscheiden aus dem Bundesdienst und mit der Versetzung oder dem Übertritt in den Ruhestand.
 
 ## § 41e
@@ -678,11 +678,11 @@ zu erstatten. Dieser Bericht ist von der Bundesministerin oder dem Bundesministe
 (3) Beschwerden und Anträge einschließlich der Beilagen an den Verfassungsgerichtshof in Personalvertretungsangelegenheiten nach diesem Bundesgesetz sind von der Entrichtung der Eingabengebühr gemäß § 17a Verfassungsgerichtshofgesetz 1953 – VfGG, BGBl. Nr. 85/1953, in der jeweils geltenden Fassung, befreit.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40197198","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 42","id":"NOR40263114","since":"2024-07-23","amended_by":"BGBl. I Nr. 118/2024"} -->
 
 **ABSCHNITT V**
 **Sonderbestimmungen für Landeslehrerinnen oder Landeslehrer**
-§ 42. Die Vorschriften der Abschnitte I und IV und des § 36 finden für Dienststellen, an denen Lehrerinnen oder Lehrer für öffentliche Pflichtschulen und für land- und forstwirtschaftliche Berufs- und Fachschulen (§ 1 des Landeslehrer-Dienstrechtsgesetzes 1984, BGBl. Nr. 302, § 1 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296, § 1 des Landesvertragslehrergesetzes 1966, BGBl. Nr. 172, und § 1 des Land- und forstwirtschaftlichen Landesvertragslehrergesetzes, BGBl. Nr. 244/1969) beschäftigt sind, mit der Abweichung sinngemäß Anwendung, dass
+§ 42. Die Vorschriften der Abschnitte I und IV und des § 36 finden für Dienststellen, an denen Lehrerinnen oder Lehrer für öffentliche Pflichtschulen und für land- und forstwirtschaftliche Berufs- und Fachschulen (§ 1 des Landeslehrer-Dienstrechtsgesetzes – LDG 1984, BGBl. Nr. 302/1984, § 1 des Land- und forstwirtschaftlichen Landeslehrpersonen-Dienstrechtsgesetzes – LLDG 1985, BGBl. Nr. 296/1985, § 1 des Landesvertragslehrpersonengesetzes 1966 – LVG, BGBl. Nr. 172/1966, und § 1 des Land- und forstwirtschaftlichen Landesvertragslehrpersonengesetzes – LLVG, BGBl. Nr. 244/1969) beschäftigt sind, mit der Abweichung sinngemäß Anwendung, dass
 - 1. für die Landeslehrerinnen und Landeslehrer für
   - a) allgemein bildende Pflichtschulen und Schulcluster eines politischen Bezirkes der Dienststellenausschuss bei der Bezirksverwaltungsbehörde zu errichten ist,
   - b) die Fälle, in denen ein Schulcluster allgemein bildende Pflichtschulen verschiedener politischer Bezirke umfasst, der Dienststellenausschuss bei jener Bezirksverwaltungsbehörde zuständig ist, in deren Wirkungsbereich diejenige Pflichtschule liegt, der zum Stichtag der letzten Personalvertretungswahl die meisten wahlberechtigten Landeslehrerinnen und Landeslehrer angehört haben,
@@ -793,7 +793,7 @@ und die Bestimmung des § 4 bezüglich der Bildung mehrerer Personalvertretungen
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung, sofern aber Landeslehrerinnen oder Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, die Bundesministerin oder der Bundesminister für Landwirtschaft, Regionen und Tourismus betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40249283","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 45","id":"NOR40263115","since":"2024-07-23","amended_by":"BGBl. I Nr. 118/2024"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -888,6 +888,11 @@ Der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachaus
 - 4. § 9 Abs. 3 lit. i, § 14 Abs. 1 lit. d und g, § 15 Abs. 5a und 5b, § 16 Abs. 6, § 25 Abs. 4 und § 40 Abs. 3 mit dem der Kundmachung folgenden Tag.
 (48) § 9 Abs. 1 in der Fassung der 2. Dienstrechts-Novelle 2021, BGBl. I Nr. 224/2021, tritt mit 1. September 2020 in Kraft.
 (49) § 5 Abs. 2, § 9 Abs. 2 lit. m, § 9 Abs. 3 lit. i, § 15 Abs. 5b, § 22 Abs. 2a, 4 und 9 sowie § 40 Abs. 2 und 4 in der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, treten mit dem der Kundmachung folgenden Tag in Kraft.
+(50) In der Fassung BGBl. I Nr. 118/2024, treten in Kraft:
+- 1. § 11 Abs. 1 Z 10 und 11 sowie § 42j samt Überschrift sowie der Entfall des § 11 Abs. 1 Z 12 und 13 mit 1. Mai 2022;
+- 2. § 11 Abs. 1 Z 8 und § 13 Abs. 1 Z 4 sowie der Entfall des § 11 Abs. 1 Z 9 mit 18. Juli 2022;
+- 3. § 9 Abs. 3 lit. m, § 13 Abs. 1 Z 2 lit. c, § 16 Abs. 2, § 20 Abs. 2 und 7, § 27 Abs. 2 und 6, § 37a Abs. 1 Z 1, § 41d Abs. 5 sowie § 42 mit dem der Kundmachung folgenden Tag;
+- 4. § 13 Abs. 1 Z 5 und 6 mit Ablauf der gesetzlichen Tätigkeitsdauer der im Zeitpunkt der Kundmachung dieses Gesetzes bestehenden Organe der Personalvertretung; auf die Vorbereitung und Durchführung der Wahl für die nächste gesetzliche Tätigkeitsperiode sind diese Bestimmungen anzuwenden.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40053727","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
