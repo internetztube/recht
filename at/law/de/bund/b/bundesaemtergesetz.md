@@ -37,15 +37,15 @@ language_status: "official"
 (2) Für die in Abs. 1 Z 2, 3, 5 und 6 und § 1 Z 1 genannten Bundesanstalten gilt dieses Bundesgesetz nur insoweit, als bundesrechtliche Regelungen in Angelegenheiten des Schulwesens nicht entgegenstehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40209542","since":"2019-01-01","amended_by":"BGBl. I Nr. 90/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40263034","since":"2024-07-23","amended_by":"BGBl. I Nr. 131/2024"} -->
 
 **Rechtsstellung der Bundesämter für Landwirtschaft und der landwirtschaftlichen Bundesanstalten**
-§ 3. (1) Die Bundesämter und die landwirtschaftlichen Bundesanstalten unterstehen dem Bundesministerium für Nachhaltigkeit und Tourismus.
+§ 3. (1) Die Bundesämter und die landwirtschaftlichen Bundesanstalten unterstehen dem Bundesministerium für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft.
 (2) Die Bundesämter und die landwirtschaftlichen Bundesanstalten erbringen ihre Leistungen an Dritte, sofern gesetzlich nicht anderes bestimmt ist, für den Bund als Träger von Privatrechten.
 (3) Die Bundesämter sind darüber hinaus, sofern ihnen durch andere Gesetze hoheitliche Aufgaben zugewiesen werden, Behörden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40209543","since":"2019-01-01","amended_by":"BGBl. I Nr. 90/2018"} -->
+<!-- {"label":"§ 4","id":"NOR40263035","since":"2024-07-23","amended_by":"BGBl. I Nr. 131/2024"} -->
 
 **Aufgaben der Bundesämter für Landwirtschaft und der landwirtschaftlichen Bundesanstalten**
 § 4. (1) Die Aufgaben im fachlichen Wirkungsbereich der Bundesämter und der landwirtschaftlichen Bundesanstalten werden im II. und III. Teil umschrieben. Die allgemeinen Aufgaben sind insbesondere folgende:
@@ -56,10 +56,10 @@ language_status: "official"
 - 5. Mitarbeit in Fachbeiräten und ähnlichen Einrichtungen;
 - 6. die Pflege von Inlands- und Auslandskontakten zur fachlichen Zusammenarbeit und durch fachlichen Erfahrungs- und Schriftenaustausch.
 (2) Zeugnisse der Bundesämter und der landwirtschaftlichen Bundesanstalten im Rahmen ihres Wirkungsbereiches sind öffentliche Urkunden. Kursteilnehmern ist eine Bestätigung über die Art des besuchten Kurses und über einen allfälligen Kurserfolg auszustellen.
-(3) Sofern es die Erfüllung der fachlichen Aufgaben für den Wirkungsbereich der Bundesministerin für Nachhaltigkeit und Tourismus zulässt, können die Bundesämter und die landwirtschaftlichen Bundesanstalten auch anderen Organen von Gebietskörperschaften sowie sonstigen juristischen und natürlichen Personen im Rahmen ihres Aufgabenbereiches Leistungen unter Bedachtnahme auf § 11 erbringen. Leistungen für Gebietskörperschaften und sonstige Leistungen, die im öffentlichen Interesse gelegen sind, sind vorrangig zu behandeln.
+(3) Sofern es die Erfüllung der fachlichen Aufgaben für den Wirkungsbereich des Bundesministers für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft zulässt, können die Bundesämter und die landwirtschaftlichen Bundesanstalten auch anderen Organen von Gebietskörperschaften sowie sonstigen juristischen und natürlichen Personen im Rahmen ihres Aufgabenbereiches Leistungen unter Bedachtnahme auf § 11 erbringen. Leistungen für Gebietskörperschaften und sonstige Leistungen, die im öffentlichen Interesse gelegen sind, sind vorrangig zu behandeln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40209544","since":"2019-01-01","amended_by":"BGBl. I Nr. 90/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40263036","since":"2024-07-23","amended_by":"BGBl. I Nr. 131/2024"} -->
 
 **Organisation der Bundesämter und der landwirtschaftlichen Bundesanstalten**
 § 5. (1) Die Bundesämter gliedern sich in die Direktion, die Institute, gegebenenfalls mit Kompetenzbereichen, und in die erforderliche Anzahl von Abteilungen, die in Referate untergliedert werden können, wenn die selbständige Bearbeitung von Teilgebieten eines Fachgebietes zweckmäßig ist.
@@ -70,15 +70,41 @@ language_status: "official"
 (6) Organisationseinheiten können sich auch außerhalb des Sitzes eines Bundesamtes oder einer landwirtschaftlichen Bundesanstalt befinden.
 (7) Die Bundesämter und die landwirtschaftlichen Bundesanstalten sind mit wissenschaftlichem, technischem, Verwaltungs- und Hilfspersonal auszustatten.
 (8) Die wissenschaftliche und administrative Leitung eines Bundesamtes obliegt dessen Direktor. Die wissenschaftliche und administrative Leitung einer landwirtschaftlichen Bundesanstalt obliegt deren Leiter. Bei der Direktion der Höheren Bundeslehr- und Forschungsanstalt für Landwirtschaft Raumberg-Gumpenstein und der Höheren Bundeslehr- und Forschungsanstalt für Landwirtschaft, Landtechnik und Lebensmitteltechnologie Francisco Josephinum in Wieselburg ist zur Unterstützung des Leiters ein Leiter für Forschung und Innovation einzusetzen.
-(9) Für die Bestellung der Direktoren der Bundesämter und der Leiter der landwirtschaftlichen Bundesanstalten gilt das Ausschreibungsgesetz, BGBl. Nr. 85/1989, in der jeweils geltenden Fassung. Deren ständige Stellvertreter, die Leiter der Institute der Bundesämter und der landwirtschaftlichen Bundesanstalten und die Leiter für Forschung und Innovation sind von der Bundesministerin für Nachhaltigkeit und Tourismus zu bestellen. Die Leiter der Abteilungen und Referate werden vom Direktor eines Bundesamtes für Landwirtschaft oder vom Leiter einer landwirtschaftlichen Bundesanstalt nach Genehmigung durch die Bundesministerin für Nachhaltigkeit und Tourismus bestellt.
+(9) Für die Bestellung der Direktoren der Bundesämter und der Leiter der landwirtschaftlichen Bundesanstalten gilt das Ausschreibungsgesetz, BGBl. Nr. 85/1989, in der jeweils geltenden Fassung. Deren ständige Stellvertreter, die Leiter der Institute der Bundesämter und der landwirtschaftlichen Bundesanstalten und die Leiter für Forschung und Innovation sind von dem Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft zu bestellen. Die Leiter der Abteilungen und Referate werden vom Direktor eines Bundesamtes für Landwirtschaft oder vom Leiter einer landwirtschaftlichen Bundesanstalt nach Genehmigung durch den Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft bestellt.
 (10) Zur Vertretung des Bundes gegenüber Dritten sind der Direktor, der Leiter, dessen Stellvertreter sowie die gemäß den Bestimmungen der Geschäftsordnung ausdrücklich hiezu vom Direktor oder vom Leiter bevollmächtigten Bediensteten der Bundesämter für Landwirtschaft oder einer landwirtschaftlichen Bundesanstalt befugt.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40263045","since":"2024-07-23","amended_by":"BGBl. I Nr. 131/2024"} -->
+
+**Teilrechtsfähigkeit**
+§ 5a. (1) An den Dienststellen gemäß § 1 und § 2 Abs. 1 können im Rahmen der Teilrechtsfähigkeit Einrichtungen mit eigener Rechtspersönlichkeit geschaffen werden. Diese Einrichtungen haben eine Bezeichnung zu führen, der die eigene Rechtspersönlichkeit zu entnehmen ist und die einen Hinweis auf die Dienststelle zu enthalten hat, an der sie eingerichtet sind.
+(2) Die Einrichtung mit Rechtspersönlichkeit wird durch den Dienststellenleiter oder durch eine andere geeignete, vom Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft bestellte Person als Geschäftsführer nach außen vertreten.
+(3) Der Dienststellenleiter kann beim Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft die Gründung oder Auflassung einer Einrichtung mit Rechtspersönlichkeit an der betreffenden Dienststelle anregen.
+(4) Der Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft hat mit Verordnung
+- 1. die Errichtung und gegebenenfalls die Auflösung von Einrichtungen mit Rechtspersönlichkeit,
+- 2. die Dienststellen, an denen Einrichtungen mit Rechtspersönlichkeit bestehen, und
+- 3. den jeweiligen Zeitpunkt des Wirksamwerdens
+festzulegen. Zusätzlich sind die in den Z 1 bis 3 angeführten Inhalte sowie der Name des Geschäftsführers gemäß Abs. 2 auf der Homepage des Bundesministeriums für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft sowie auf der Homepage der jeweiligen Dienststelle kundzumachen.
+(5) Die Einrichtungen mit Rechtspersönlichkeit sind berechtigt, ausschließlich folgende Tätigkeiten im eigenen Namen durchzuführen:
+- 1. Erwerb von Vermögen und Rechten durch unentgeltliche Rechtsgeschäfte,
+- 2. Durchführung von Veranstaltungen, die mit den Aufgaben der betreffenden Dienststelle vereinbar sind, sowie auch deren Organisation und Abwicklung für Dritte,
+- 3. Abschluss von Verträgen über die Durchführung von Arbeiten, die mit den Aufgaben der betreffenden Dienststelle vereinbar sind,
+- 4. Entgegennahme von Förderungen – insbesondere solcher der Europäischen Union – samt Eingehen damit verbundener Verpflichtungen und
+- 5. Verwendung des durch Tätigkeiten gemäß Z 1 bis 4 erworbenen Vermögens und Ausübung erworbener Rechte für Zwecke gemäß Z 2 bis 4 oder für die Erfüllung der Aufgaben der betreffenden Dienststelle.
+Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadurch die Erfüllung der Aufgaben der Bundesämter oder der landwirtschaftlichen Bundesanstalten nicht beeinträchtigt wird. Wenn das zu vereinbarende Gesamtentgelt eines Vertrages gemäß Z 3 600 000 Euro übersteigt, ist der Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft über den Abschluss in Kenntnis zu setzen.
+(6) Auf Dienst- und Werkverträge, die im Rahmen der Teilrechtsfähigkeit abgeschlossen werden, findet das auf die Art der Tätigkeit jeweils zutreffende Gesetz Anwendung. Im Falle des Eingehens von Dienstverträgen finden die Bestimmungen des entsprechenden Kollektivvertrages, wie insbesondere des Kollektivvertrages für die Arbeitnehmer und Arbeitnehmerinnen in der außeruniversitären Forschung, Anwendung. Ein Dienstverhältnis zum Bund wird nicht begründet.
+(7) Für Verbindlichkeiten, die im Rahmen der Teilrechtsfähigkeit entstehen, trifft den Bund keine Haftung.
+(8) Im Rahmen der Tätigkeiten der Einrichtung mit Rechtspersönlichkeit ist nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie weiters nach den für Unternehmer geltenden Grundsätzen zu gebaren; die Bestimmungen des Dritten Buches des Unternehmensgesetzbuches, dRGBl. S 219/1897, in der jeweils geltenden Fassung, betreffend die für Unternehmer geltenden Vorschriften über die Rechnungslegung finden sinngemäß Anwendung. Dem Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft ist bis 30. März eines jeden Jahres ein Jahresabschluss sowie ein Tätigkeitsbericht über das vorangegangene Kalenderjahr vorzulegen und jederzeit Einsicht in die Gebarungsunterlagen zu gewähren sowie Auskunft zu erteilen.
+(9) Nützt die Einrichtung im Rahmen der Tätigkeiten gemäß Abs. 5 Leistungen des Bundes, so ist diesem hiefür ein Entgelt zu leisten, welches zweckgebunden für die Bedeckung der durch die Leistung des Bundes entstandenen Mehrausgaben zu verwenden ist. Die §§ 36 und 64 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, in der jeweils geltenden Fassung, finden Anwendung.
+(10) Im Falle der Auflösung einer Einrichtung mit Rechtspersönlichkeit geht ihr Vermögen auf den Bund über. Der Bund hat als Träger von Privatrechten Verpflichtungen aus noch offenen Verbindlichkeiten der Einrichtung mit Rechtspersönlichkeit bis zur Höhe des übernommenen Vermögens zu erfüllen.
+(11) Die Einrichtungen mit Rechtspersönlichkeit unterliegen der Aufsicht des Bundesministers für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft und der Kontrolle durch den Rechnungshof.
+
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40209545","since":"2019-01-01","amended_by":"BGBl. I Nr. 90/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40263037","since":"2024-07-23","amended_by":"BGBl. I Nr. 131/2024"} -->
 
 **Geschäfts- und Personaleinteilung**
 § 6. (1) In der Geschäfts- und Personaleinteilung sind die Organisationseinheiten anzuführen sowie deren Aufgaben und die Zuteilung der Bediensteten zu den Organisationseinheiten festzulegen.
-(2) Die Geschäfts- und Personaleinteilung wird vom Direktor eines Bundesamtes oder vom Leiter einer landwirtschaftlichen Bundesanstalt erlassen. Die Zahl der Institute und Abteilungen und ihre Wirkungsbereiche legt die Bundesministerin für Nachhaltigkeit und Tourismus fest.
+(2) Die Geschäfts- und Personaleinteilung wird vom Direktor eines Bundesamtes oder vom Leiter einer landwirtschaftlichen Bundesanstalt erlassen. Die Zahl der Institute und Abteilungen und ihre Wirkungsbereiche legt der Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft fest.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40192265","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
@@ -88,35 +114,35 @@ language_status: "official"
 (2) Die Geschäftsordnung ist vom Direktor eines Bundesamtes für Landwirtschaft oder vom Leiter einer landwirtschaftlichen Bundesanstalt zu erlassen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40209559","since":"2019-01-01","amended_by":"BGBl. I Nr. 90/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40263038","since":"2024-07-23","amended_by":"BGBl. I Nr. 131/2024"} -->
 
 **Zusammenführung von Dienststellen**
-§ 8. Die Bundesministerin für Nachhaltigkeit und Tourismus kann durch Verordnung ganz oder teilweise die Auflösung oder Zusammenlegung von Bundesämtern (Anm. 1) oder landwirtschaftlichen Bundesanstalten anordnen, wenn dies aus Gründen der Effizienzsteigerung, Erhöhung der Flexibilität oder Erzielung von Einsparungen geboten ist. Dies ist insbesondere dann der Fall, wenn die Erfüllung einer Aufgabe durch den Bund nicht mehr im öffentlichen Interesse liegt oder die Zusammenführung zweier oder mehrerer Dienststellen zu einer einzigen eine bessere und wirtschaftlichere Aufgabenerfüllung ermöglicht. In dieser Verordnung sind auch der Sitz und der Name einer zusammengelegten Organisationseinheit festzulegen.
+§ 8. Der Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft kann durch Verordnung ganz oder teilweise die Auflösung oder Zusammenlegung von Bundesämtern (Anm. 1) oder landwirtschaftlichen Bundesanstalten anordnen, wenn dies aus Gründen der Effizienzsteigerung, Erhöhung der Flexibilität oder Erzielung von Einsparungen geboten ist. Dies ist insbesondere dann der Fall, wenn die Erfüllung einer Aufgabe durch den Bund nicht mehr im öffentlichen Interesse liegt oder die Zusammenführung zweier oder mehrerer Dienststellen zu einer einzigen eine bessere und wirtschaftlichere Aufgabenerfüllung ermöglicht. In dieser Verordnung sind auch der Sitz und der Name einer zusammengelegten Organisationseinheit festzulegen.
 (__________________
 Anm. 1: Art. 16 Z 4 der Novelle BGBl. I Nr. 58/2017 lautet: „In ... § 8 ... wird jeweils die Wortfolge „Bundesämter für Landwirtschaft“ durch das Wort „Bundesämter“ ersetzt“. Die Einarbeitung erfolgte in der grammatikalisch richtigen Form.)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40209546","since":"2019-01-01","amended_by":"BGBl. I Nr. 90/2018"} -->
+<!-- {"label":"§ 9","id":"NOR40263039","since":"2024-07-23","amended_by":"BGBl. I Nr. 131/2024"} -->
 
 **Forschungs- und Ausbildungstätigkeit der Bundesämter für Landwirtschaft und der landwirtschaftlichen Bundesanstalten**
 § 9. (1) Bei der Auswahl der Aufgabenstellung im Bereich Forschung, Entwicklung und Ausbildung haben die Bundesämter und die landwirtschaftlichen Bundesanstalten auf die Erfordernisse der Landwirtschaft, der Wasserwirtschaft, des Schutzes vor Naturgefahren, der Entwicklung des ländlichen Raumes, des Naturschutzes, der Nachhaltigkeit und des Ernährungswesens besonders Bedacht zu nehmen.
-(2) Die Forschungsaktivitäten der Bundesämter und der landwirtschaftlichen Bundesanstalten sind vom Bundesministerium für Nachhaltigkeit und Tourismus zu koordinieren. Die Bundesämter und die landwirtschaftlichen Bundesanstalten haben jährlich einen Bericht über ihre Forschungstätigkeiten an die Bundesministerin für Nachhaltigkeit und Tourismus zu erstatten.
+(2) Die Forschungsaktivitäten der Bundesämter und der landwirtschaftlichen Bundesanstalten sind vom Bundesministerium für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft zu koordinieren. Die Bundesämter und die landwirtschaftlichen Bundesanstalten haben jährlich einen Bericht über ihre Forschungstätigkeiten an den Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft zu erstatten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40209547","since":"2019-01-01","amended_by":"BGBl. I Nr. 90/2018"} -->
+<!-- {"label":"§ 10","id":"NOR40263040","since":"2024-07-23","amended_by":"BGBl. I Nr. 131/2024"} -->
 
 **Veröffentlichung der Forschungsergebnisse**
 § 10. (1) Das Recht, die Forschungsergebnisse von Sachbearbeitern eines Bundesamtes oder einer landwirtschaftlichen Bundesanstalt erstmalig zu veröffentlichen, steht ausschließlich dem Bund zu. In der Veröffentlichung ist der Sachbearbeiter als Verfasser derselben zu bezeichnen.
-(2) Der Sachbearbeiter darf jedoch, wenn eine Veröffentlichung durch den Bund nicht beabsichtigt ist, das Ergebnis seiner Arbeiten mit Zustimmung des Bundes selbst veröffentlichen. Bei der Veröffentlichung ist darauf hinzuweisen, dass die den Ergebnissen zugrunde liegenden Arbeiten an dem Bundesamt oder an der landwirtschaftlichen Bundesanstalt geleistet wurden. Der Sachbearbeiter hat je ein Exemplar der Veröffentlichung der Bundesministerin für Nachhaltigkeit und Tourismus und dem Bundesamt oder der landwirtschaftlichen Bundesanstalt unentgeltlich zu überlassen.
+(2) Der Sachbearbeiter darf jedoch, wenn eine Veröffentlichung durch den Bund nicht beabsichtigt ist, das Ergebnis seiner Arbeiten mit Zustimmung des Bundes selbst veröffentlichen. Bei der Veröffentlichung ist darauf hinzuweisen, dass die den Ergebnissen zugrunde liegenden Arbeiten an dem Bundesamt oder an der landwirtschaftlichen Bundesanstalt geleistet wurden. Der Sachbearbeiter hat je ein Exemplar der Veröffentlichung dem Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft und dem Bundesamt oder der landwirtschaftlichen Bundesanstalt unentgeltlich zu überlassen.
 (3) Unbeschadet Abs. 1 und 2 ist eine Veröffentlichung in elektronischen Medien zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40209548","since":"2019-01-01","amended_by":"BGBl. I Nr. 90/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40263041","since":"2024-07-23","amended_by":"BGBl. I Nr. 131/2024"} -->
 
 **Tarife**
-§ 11. (1) Die Bundesministerin für Nachhaltigkeit und Tourismus hat die Höhe der Entgelte für Leistungen, die ein Bundesamt oder eine landwirtschaftliche Bundesanstalt an Dritte für den Bund als Träger von Privatrechten erbringt, in einem Tarif nach Maßgabe der haushaltsrechtlichen Bestimmungen festzusetzen. Bei der Festsetzung dieser Entgelte ist auf den Aufwand, der durch die Leistung des Bundesamtes für Landwirtschaft oder der landwirtschaftlichen Bundesanstalt entsteht, Bedacht zu nehmen. Die Entgelte sind Einnahmen des Bundes.
+§ 11. (1) Der Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft hat die Höhe der Entgelte für Leistungen, die ein Bundesamt oder eine landwirtschaftliche Bundesanstalt an Dritte für den Bund als Träger von Privatrechten erbringt, in einem Tarif nach Maßgabe der haushaltsrechtlichen Bestimmungen festzusetzen. Bei der Festsetzung dieser Entgelte ist auf den Aufwand, der durch die Leistung des Bundesamtes für Landwirtschaft oder der landwirtschaftlichen Bundesanstalt entsteht, Bedacht zu nehmen. Die Entgelte sind Einnahmen des Bundes.
 (2) Im Tarif kann vorgesehen werden, dass das Entgelt ermäßigt oder zur Gänze nachgesehen werden kann, wenn die Leistung eines Bundesamtes oder einer landwirtschaftlichen Bundesanstalt unter Bedachtnahme auf die Eigenart dieser Leistung und der damit verbundenen Aufgabenerfüllung des leistenden Bundesorgans überwiegend im öffentlichen Interesse liegt.
-(3) Auf die Erlassung und Änderung des Tarifes ist im „Amtsblatt zur Wiener Zeitung“ hinzuweisen. Ausfertigungen des Tarifes sind vom Bundesministerium für Nachhaltigkeit und Tourismus und von der betreffenden Einrichtung auf Verlangen gegen Kostenersatz abzugeben.
+(3) Auf die Erlassung und Änderung des Tarifes ist im „Amtsblatt zur Wiener Zeitung“ hinzuweisen. Ausfertigungen des Tarifes sind vom Bundesministerium für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft und von der betreffenden Einrichtung auf Verlangen gegen Kostenersatz abzugeben.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40192270","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
@@ -156,7 +182,7 @@ Anm. 1: Art. 16 Z 4 der Novelle BGBl. I Nr. 58/2017 lautet: „In ... § 8 ... w
 - 6. Expertentätigkeit in nationalen und internationalen Organisationen.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40209551","since":"2019-01-01","amended_by":"BGBl. I Nr. 90/2018"} -->
+<!-- {"label":"§ 14a","id":"NOR40263042","since":"2024-07-23","amended_by":"BGBl. I Nr. 131/2024"} -->
 
 **Bundesamt für Wasserwirtschaft**
 § 14a. (1) Der Sitz des Bundesamtes für Wasserwirtschaft ist Scharfling (Gemeinde St. Lorenz).
@@ -164,7 +190,7 @@ Anm. 1: Art. 16 Z 4 der Novelle BGBl. I Nr. 58/2017 lautet: „In ... § 8 ... w
 (3) Der Kompetenzbereich Wasserbau und hydrometrische Prüfung umfasst insbesondere die Bereiche Hochwasserschutz, Feststoffhaushalt und Gewässermorphologie an Hand physikalischer und mathematischer Modellierung sowie Grundlagenbeiträge für die Erhebung des Wasserkreislaufs und Feststofftransports an Fließgewässern.
 (4) Der Kompetenzbereich Kulturtechnik und Bodenwasserhaushalt umfasst insbesondere Konzepte zur Sanierung, Erhaltung und Erneuerung von Wasserreserven (Grundwasser) und Strategien für einen grund- und oberflächen wasserrelevanten Bodenschutz (Erosion, Filterfunktion) und Beiträge zur Erstellung und Umsetzung des Nationalen Gewässerbewirtschaftungsplanes.
 (5) Zum Wirkungsbereich gehören insbesondere:
-- 1. die fachliche Beratung des Bundesministeriums für Nachhaltigkeit und Tourismus in wasserwirtschaftlichen, fischereiwirtschaftlichen und fischökologischen Grundsatzfragen,
+- 1. die fachliche Beratung des Bundesministeriums für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft in wasserwirtschaftlichen, fischereiwirtschaftlichen und fischökologischen Grundsatzfragen,
 - 2. die Amtssachverständigentätigkeit im Sinne des § 52 Abs. 1 AVG,
 - 3. Grundlagenerhebungen und Mitarbeit auf Grund zwischenstaatlicher bilateraler und multilateraler Vertragsverpflichtungen,
 - 4. die Entwicklung, Prüfung und Verbesserung von Methoden, Verfahren, Untersuchungseinrichtungen, Geräten und Materialien,
@@ -263,11 +289,11 @@ Anm. 1: Art. 16 Z 4 der Novelle BGBl. I Nr. 58/2017 lautet: „In ... § 8 ... w
 - 8. Pflege der historischen Pflanzensammlungen, insbesondere im Hinblick auf Artenschutz und Erhaltung bedrohter Pflanzenarten, in Sammlungen, im Botanischen Garten Schönbrunn, im Alpengarten im Belvedere sowie Pflanzenschauhäusern und -gärten.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40209558","since":"2019-01-01","amended_by":"BGBl. I Nr. 90/2018"} -->
+<!-- {"label":"§ 22","id":"NOR40263043","since":"2024-07-23","amended_by":"BGBl. I Nr. 131/2024"} -->
 
 **IV. TEIL**
 **Schlussbestimmungen**
-**In-Kraft-Treten, Aufhebung von Rechtsvorschriften und Übergangsbestimmungen**
+**Inkrafttreten, Aufhebung von Rechtsvorschriften, Übergangs- und sonstige Bestimmungen**
 § 22. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2005 in Kraft.
 (2) Mit Ablauf des 31. Dezember 2004 tritt das Bundesgesetz über die Bundesämter für Land- und Forstwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. Nr. 515/1994, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 59/2002, außer Kraft.
 (2a) § 2 Abs. 1 Z 1 und 5, § 3 Abs. 1, § 4 Abs. 3, § 5 Abs. 9, § 6 Abs. 2, § 8, § 9 Abs. 2, § 10 Abs. 2, § 11 Abs. 1 und 3, § 13 Abs. 3, § 14 Abs. 3, § 14a Abs. 5 Z 1, § 16 samt Überschrift, § 18 Abs. 3, die Überschrift zu § 20, § 20 Abs. 2 und 3, § 21 Abs. 3 Z 7 und 8, § 22 Abs. 3a und 7 sowie § 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2018 treten mit 1. Jänner 2019 in Kraft; gleichzeitig treten § 2 Abs. 1 Z 4 und § 19 samt Überschrift außer Kraft.
@@ -277,9 +303,11 @@ Anm. 1: Art. 16 Z 4 der Novelle BGBl. I Nr. 58/2017 lautet: „In ... § 8 ... w
 (5) § 2 Abs. 1 Z 3, § 2 Abs. 2 und § 18 samt Überschrift in der Fassung BGBl. I Nr. 52/2016 treten mit 1. September 2016 in Kraft.
 (6) Der Titel, § 1 samt Überschrift, § 2 Abs. 1 Z 6, die §§ 3 bis 5 samt Überschriften, § 6 Abs. 2, §§ 7 und 8, § 9 samt Überschrift, § 10 Abs. 1 und 2, § 11 Abs. 1 und 2, die Überschrift des II. Teiles, die §§ 12 und 14a samt Überschriften, die Überschrift des § 21, § 21 Abs. 3 Z 6 bis 8 sowie § 23 in der Fassung des Verwaltungsreformgesetzes BMLFUW, BGBl. I Nr. 58/2017, treten mit Ablauf des Tages der Kundmachung in Kraft. Die zu diesem Zeitpunkt bestehenden Geschäfts- und Personaleinteilungen, Geschäftsordnungen und Tarife des Bundesamtes für Wasserwirtschaft gemäß den Bestimmungen des Bundesgesetzes über das Bundesamt für Wasserwirtschaft, BGBl. Nr. 516/1994, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 111/2010, bleiben bis zur Neuerlassung infolge der Neuorganisation dieses Bundesamtes weiter in Geltung.
 (7) Den am 31. Dezember 2018 bei den Bundesgärten gemäß § 40 Abs. 1 ArbVG bestehenden Betriebsräten an den Standorten Wien und Innsbruck obliegt ab dem 1. Jänner 2019 die Funktion von Dienststellenausschüssen für die den Bundesgärten an dem jeweiligen Standort angehörenden Bediensteten gemäß § 1 Abs. 2 Bundes-Personalvertretungsgesetz. Die Funktionsperiode dieser Dienststellenausschüsse endet mit Ablauf der gesetzlichen Tätigkeitsperiode der in der Höheren Bundeslehr- und Forschungsanstalt für Gartenbau eingericheten Personalvertretungsorgane.
+(8) Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für Personen jeden Geschlechts und jeder Geschlechtsidentität.
+(9) § 3 Abs. 1, § 4 Abs. 3, § 5 Abs. 9, § 5a samt Überschrift, § 6 Abs. 2, § 8, § 9 Abs. 2, § 10 Abs. 2, § 11 Abs. 1 und 3, § 14a Abs. 5, die Überschrift zu § 22, § 22 Abs. 8 sowie § 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40209557","since":"2019-01-01","amended_by":"BGBl. I Nr. 90/2018"} -->
+<!-- {"label":"§ 23","id":"NOR40263044","since":"2024-07-23","amended_by":"BGBl. I Nr. 131/2024"} -->
 
 **Vollziehung**
-§ 23. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Nachhaltigkeit und Tourismus betraut.
+§ 23. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft betraut.
