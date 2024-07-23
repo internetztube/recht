@@ -451,7 +451,7 @@ bei eingetragenen Personengesellschaften außerdem:
 (3) Bei Privatstiftungen haben die Benachrichtigungen und Zustellungen nach § 41 statt an die Gesellschafter an die zuletzt im Firmenbuch eingetragen gewesenen oder noch aktuell eingetragenen Mitglieder des Vorstands und gegebenenfalls des Aufsichtsrats sowie an den derzeitigen oder letzten Stiftungsprüfer zu erfolgen. Soweit Stifter vorhanden sind, sind diese ebenfalls zu verständigen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40258595","since":"2023-12-31","amended_by":"BGBl. I Nr. 179/2023"} -->
+<!-- {"label":"§ 43","id":"NOR40263709","since":"2024-07-23","amended_by":"BGBl. I Nr. 133/2024"} -->
 
 **In-Kraft-Treten**
 § 43. (1) §§ 5a, 6 Z 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2006 treten am 18. August 2006 in Kraft.“
@@ -474,6 +474,7 @@ bei eingetragenen Personengesellschaften außerdem:
 (18) § 5 Z 4 und § 37 Abs. 3 in der Fassung des Gesellschaftsrechtlichen Mobilitätsgesetzes, BGBl. I Nr. 78/2023, treten mit 1. August 2023 in Kraft.
 (19) § 3 Abs. 2a, § 19a samt Überschrift und § 38 samt Überschrift treten mit 1. Jänner 2024 in Kraft. § 3 Abs. 2a ist auf Anmeldungen zum Firmenbuch anzuwenden, die nach dem 31. Dezember 2023 vorgenommen werden.
 (20) § 2 Z 5a und § 5 in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2023, BGBl. I Nr. 179/2023, treten mit 1. Jänner 2024 in Kraft. § 5 Z 2a tritt mit Ablauf des 31. Dezember 2023 außer Kraft.
+(21) § 6 Abs. 1 Z 6 und Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2024 tritt mit 1. Jänner 2025 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40168754","since":"2015-02-21"} -->
