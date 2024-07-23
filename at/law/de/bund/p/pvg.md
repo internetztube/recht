@@ -264,7 +264,7 @@ innehaben, mit Ausnahme der Bediensteten der Finanzprokuratur, der Bundesfinanza
 - 2. beim Bundesministerium für Justiz vier, und zwar je einer für
   - a) die Staatsanwältinnen oder Staatsanwälte,
   - b) die Beamtinnen oder Beamten des Allgemeinen Verwaltungsdienstes und des Exekutivdienstes sowie die Vertragsbediensteten der Planstellenbereiche Justizbehörden in den Ländern und Zentralleitung,
-  - c) die Bediensteten des Exekutivdienstes der Justizanstalten,
+  - c) die Bediensteten des Exekutivdienstes in den Justizanstalten und Forensisch-therapeutischen Zentren,
   - d) die nicht dem Exekutivdienst zugeordneten Bediensteten des Planstellenbereiches Justizanstalten und die Beamtinnen oder Beamten der Bewährungshilfe,
 - 3. beim Bundesministerium für Bildung, Wissenschaft und Forschung sechs, und zwar je einer für
   - a) die Bundeslehrerinnen oder Bundeslehrer an allgemein bildenden Schulen und die Bundeserzieherinnen oder Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schülerinnen oder Schüler dieser Schulen bestimmt sind,
@@ -276,7 +276,10 @@ innehaben, mit Ausnahme der Bediensteten der Finanzprokuratur, der Bundesfinanza
 - 4. beim Bundesministerium für Finanzen zwei, und zwar je einer für
   - a) die Bediensteten mit Ausnahme der Fernmeldebehörden und
   - b) die Bediensteten der Fernmeldebehörden,
-- 5. bei den übrigen Bundesministerien je einer.
+- 5. beim Bundesministerium für Arbeit und Wirtschaft zwei, und zwar je einer für
+  - a) die Bediensteten im Bereich der Angelegenheiten der Arbeit und der zugehörigen nachgeordneten Dienststellen und Ämter,
+  - b) die Bediensteten im Bereich der Angelegenheiten der Wirtschaft und der zugehörigen beigeordneten und nachgeordneten Dienststellen sowie Ämter,
+- 6. bei den übrigen Bundesministerien je einer.
 (1a) Im Anwendungsbereich des Abs. 1 Z 3 ist jener Zentralausschuss zuständig, in dessen Wirkungsbereich die jeweilige Angelegenheit fällt. Sind unterschiedliche Schularten betroffen, die in den Zuständigkeitsbereich verschiedener Zentralausschüsse fallen, haben die betroffenen Zentralausschüsse einvernehmlich vorzugehen.
 (2) Bei der Präsidentschaftskanzlei, bei der Parlamentsdirektion, bei der Volksanwaltschaft, beim Rechnungshof, beim Verfassungsgerichtshof, beim Verwaltungsgerichtshof, beim Obersten Gerichtshof und bei der Datenschutzbehörde sind lediglich Dienststellenvertretungen mit der Maßgabe zu bilden, dass dem Dienststellenausschuss auch die Aufgaben des Zentralausschusses und dem Dienststellenwahlausschuss auch die Aufgaben des Zentralwahlausschusses zukommen.
 (3) Der Zentralausschuss wird von der Gesamtheit der wahlberechtigten Dienstnehmerinnen oder Dienstnehmer des Ressorts, für die der Zentralausschuss errichtet ist, jeweils gemeinsam mit den Vertrauenspersonen und den Dienststellenausschüssen gewählt.
