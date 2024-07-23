@@ -254,10 +254,11 @@ Das Kündigungsrecht nach Z 1 steht jedem Mitglied auch bei einer verhältniswah
 § 24. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40208752","since":"2019-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40263732","since":"2024-07-23","amended_by":"BGBl. I Nr. 133/2024"} -->
 
 **Inkrafttreten**
-§ 25. Dieses Bundesgesetz tritt mit 1. Jänner 2019 in Kraft.
+§ 25. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2019 in Kraft.
+(2) § 2 Abs. 2 Z 4 (Anm.: offensichtlich gemeint § 2 Abs. 1 Z 4), § 7 Abs. 1 zweiter Satz und § 8 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2024 treten mit 1. Jänner 2025 in Kraft. § 1 Abs. 3 erster Satz tritt mit Ablauf des 31. Dezember 2024 außer Kraft.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40208753","since":"2019-01-01"} -->
