@@ -677,6 +677,11 @@ Früher errichtete Vereine, welche eine Concession zu den im §. 93 bezeichneten
 
 § 94l. § 15 Abs. 2a, 2b und 2c tritt mit 1. Jänner 2024 in Kraft und ist auf Verurteilungen anzuwenden, deren Rechtskraft nach dem 31. Dezember 2023 eingetreten ist.
 
+## § 94n
+<!-- {"label":"§ 94n","id":"NOR40263656","since":"2024-07-23","amended_by":"BGBl. I Nr. 133/2024"} -->
+
+§ 94n. § 2, § 5 Z 12, § 6 Abs. 2 Z 6, § 33 Abs. 3, § 33a Abs. 1, § 40 Abs. 1, die Überschrift des III. Hauptstücks, § 76, § 78 Abs. 1 und 2, der Titel des V. Hauptstücks, § 91a sowie der Titel vor 94a in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2024 treten mit 1. Jänner 2025 in Kraft. Das II. Hauptstück (§§ 53 bis 60) samt Überschrift sowie § 86a samt Überschrift treten mit Ablauf des 31. Dezember 2024 außer Kraft.
+
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12019958","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
