@@ -412,7 +412,7 @@ language_status: "official"
 (2) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen ist, die mit dem Inkrafttreten dieses Bundesgesetzes aufgehoben oder geändert werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40227802","since":"2021-01-29","amended_by":"BGBl. I Nr. 26/2021"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40263713","since":"2024-07-23","amended_by":"BGBl. I Nr. 133/2024"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 32. (1) § 10 Abs. 2 und § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2000 treten mit 1. Jänner 2002 in Kraft.
@@ -429,6 +429,7 @@ language_status: "official"
 (12) § 2 Abs. 3, § 3 Abs. 3 und § 9 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 treten mit 17. Juni 2016 in Kraft.
 (13) § 19a und § 26 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2018 treten mit 1. Jänner 2019 in Kraft.
 (14) § 3 Abs. 1, § 10 Abs. 4, § 13 Abs. 2 und 3, § 14, § 14a samt Überschrift und § 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2021 treten mit 1. Jänner 2021 in Kraft. Eine vor Inkrafttreten dieser Novelle erfolgte Zulassung zur Fachprüfung gilt danach als Zulassung zur neu geregelten Fachprüfung. Teilprüfungen die vor Inkrafttreten dieser Novelle erfolgreich abgelegt wurden, sind als Teilprüfungen nach dem neuen Recht entsprechend anzurechnen, wobei insbesondere eine vor Inkrafttreten erfolgreich abgelegte schriftliche Klausurarbeit aus Rechnungslegung und Pflichtprüfung von Jahresabschlüssen nach Inkrafttreten sowohl als erfolgreich abgelegte Klausur aus Rechnungslegung als auch als erfolgreich abgelegte Klausur aus Pflichtprüfung von Jahresabschlüssen gilt. Vor Inkrafttreten dieses Bundesgesetzes bestandene Teilprüfungen verfallen zehn Jahre nach der Zulassung zum Prüfungsverfahren.
+(18) § 5 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2024 tritt mit 1. Jänner 2025 in Kraft.
 
 ## Art. 5 § 1
 <!-- {"label":"Art. 5 § 1","id":"NOR40065528","since":"2005-07-05","amended_by":"BGBl. I Nr. 59/2005"} -->
