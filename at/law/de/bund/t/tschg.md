@@ -85,7 +85,7 @@ in der jeweils geltenden Fassung nicht berührt.
 - 16. sonstige wirtschaftliche Tätigkeit: jede Tätigkeit, die darin besteht, Güter oder Dienstleistungen auf einem bestimmten Markt anzubieten und weder ein Gewerbe noch gewerblich ist, unabhängig davon, ob die Tätigkeit gewinnorientiert oder gemeinnützig ausgeübt wird.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40245980","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
+<!-- {"label":"§ 5","id":"NOR40263351","since":"2024-07-23","amended_by":"BGBl. I Nr. 124/2024"} -->
 
 **Verbot der Tierquälerei**
 § 5. (1) Es ist verboten, einem Tier ungerechtfertigt Schmerzen, Leiden oder Schäden zuzufügen oder es in schwere Angst zu versetzen.
@@ -103,8 +103,7 @@ in der jeweils geltenden Fassung nicht berührt.
   - j) Neurologische Symptome,
   - k) Fehlbildungen des Gebisses,
   - l) Missbildungen der Schädeldecke,
-  - m) Körperformen, bei denen mit großer Wahrscheinlichkeit angenommen werden muss, dass natürliche Geburten nicht möglich sind
-;
+  - m) Körperformen, bei denen mit großer Wahrscheinlichkeit angenommen werden muss, dass natürliche Geburten nicht möglich sind;
 - 2. die Aggressivität und Kampfbereitschaft von Tieren durch einseitige Zuchtauswahl oder durch andere Maßnahmen erhöht;
   - 3. a) Stachelhalsbänder, Korallenhalsbänder oder elektrisierende oder chemische Dressurgeräte verwendet oder
   - b) technische Geräte, Hilfsmittel oder Vorrichtungen verwendet, die darauf abzielen, das Verhalten eines Tieres durch Härte oder durch Strafreize zu beeinflussen oder
@@ -133,7 +132,7 @@ in der jeweils geltenden Fassung nicht berührt.
 (5) Die Bundesministerin/der Bundesminister für Gesundheit und Frauen hat durch Verordnung das Nähere in Bezug auf Maßnahmen der Ausbildung von Diensthunden – hinsichtlich der Sicherheitsexekutive im Einvernehmen mit der Bundesministerin/dem Bundesminister für Inneres und hinsichtlich des Bundesheeres im Einvernehmen mit der Bundesministerin/dem Bundesminister für Landesverteidigung und Sport – festzulegen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40245981","since":"2023-01-01","amended_by":"BGBl. I Nr. 130/2022"} -->
+<!-- {"label":"§ 6","id":"NOR40263303","since":"2024-07-23","amended_by":"BGBl. I Nr. 124/2024"} -->
 
 **Verbot der Tötung**
 § 6. (1) Es ist verboten, Tiere ohne vernünftigen Grund zu töten.
@@ -148,7 +147,7 @@ in der jeweils geltenden Fassung nicht berührt.
 - 3. für die fachgerechte Schädlingsbekämpfung,
 - 4. in Fällen, in denen die rasche Tötung unbedingt erforderlich ist, um dem Tier nicht behebbare Qualen zu ersparen,
 - 5. für die fachgerechte Tötung von Tieren zur Durchführung der Verordnung (EU) Nr. 1143/2014 oder aufgrund landesgesetzlicher Bestimmungen nach Anordnung der zuständigen Behörde durch besonders ausgebildete Personen. Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz kann durch Verordnung nähere Vorschriften über die Art und den Nachweis der Kenntnisse und Fähigkeiten der besonders ausgebildeten Personen erlassen.
-(5) Die rituelle Schlachtung von Tieren außerhalb von gemäß § 32 Abs. 4 zugelassenen Schlachtanlagen oder ohne rechtskräftige Bewilligung gemäß § 32 Abs. 5 ist verboten.“
+(5) Die rituelle Schlachtung von Tieren außerhalb von gemäß § 32 Abs. 4 zugelassenen Schlachtanlagen oder ohne rechtskräftige Bewilligung gemäß § 32 Abs. 5 ist verboten.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40256661","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
@@ -445,7 +444,7 @@ für die Registrierung und Verwaltung der in Abs. 2 angeführten Daten eine län
 Die verarbeiteten Daten sind 20 Jahre nach dem Geburtsjahr des Hundes zu löschen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40245991","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
+<!-- {"label":"§ 25","id":"NOR40263318","since":"2024-07-23","amended_by":"BGBl. I Nr. 124/2024"} -->
 
 **Wildtiere**
 § 25. (1) Wildtiere, die – etwa im Hinblick auf Klima, Ernährung, Bewegungsbedürfnis oder Sozialverhalten – besondere Ansprüche an die Haltung stellen, dürfen bei Erfüllung der vorgeschriebenen Voraussetzungen nur auf Grund einer binnen zwei Wochen vorzunehmenden Anzeige der Wildtierhaltung bei der Behörde gehalten werden. In Gehegen, in denen Schalenwild (§ 24 Abs. 1 Z 1) gehalten wird, darf dieses bei Erfüllung der vorgeschriebenen Voraussetzungen ebenfalls nur auf Grund einer Anzeige der Wildtierhaltung bei der Behörde gehalten werden. Die Anzeige hat den Namen und die Anschrift des Halters, die Art und Höchstzahl der gehaltenen Tiere, den Ort der Haltung und weitere Angaben zu enthalten, die zur Beurteilung durch die Behörde erforderlich sind. Weiters ist auch die Beendigung der Haltung binnen 14 Tagen anzuzeigen. Das Nähere ist durch Verordnung der Bundesministerin/des Bundesministers für Gesundheit und Frauen, in Bezug auf Gehege, in denen Schalenwild ausschließlich zur Fleischgewinnung gehalten wird, im Einvernehmen mit der Bundesministerin/dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, zu regeln.
@@ -453,8 +452,8 @@ Die verarbeiteten Daten sind 20 Jahre nach dem Geburtsjahr des Hundes zu lösche
 - 1. Einrichtungen, die dem Tierversuchsgesetz 2012, BGBl. I Nr. 114/2012, unterliegen,
 - 2. Zoos,
 - 3. Tierheime,
-- 4. die Haltung von Tieren im Rahmen gewerblicher Tätigkeiten.
-(3) Die Bundesministerin/der Bundesminister für Gesundheit und Frauen hat durch Verordnung unter Bedachtnahme auf die Zielsetzung und die sonstigen Bestimmungen dieses Bundesgesetzes sowie den anerkannten Stand der wissenschaftlichen Erkenntnisse
+- 4. die Haltung von Tieren im Rahmen gewerbsmäßiger Tätigkeiten.
+(3) Die Bundesministerin bzw. der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung unter Bedachtnahme auf die Zielsetzung und die sonstigen Bestimmungen dieses Bundesgesetzes sowie den anerkannten Stand der wissenschaftlichen Erkenntnisse
 - 1. jene Wildtiere zu bezeichnen, die besondere Anforderungen an die Haltung stellen und
 - 2. die Haltung bestimmter Wildtierarten aus Gründen des Tierschutzes zu verbieten. Ein solches Verbot gilt nicht für Zoos, die über eine Bewilligung gemäß § 26 verfügen, sowie für wissenschaftliche Einrichtungen, die ihre Wildtierhaltung gemäß Abs. 1 angezeigt haben.
 (4) Für die Haltung von Wildtieren, die keine besonderen Anforderungen an Haltung und Pflege stellen, in gewerbsmäßig betriebenen Einrichtungen gilt Abs. 1 entsprechend.
@@ -483,12 +482,12 @@ Die verarbeiteten Daten sind 20 Jahre nach dem Geburtsjahr des Hundes zu lösche
 (6) § 26 Abs. 3 gilt sinngemäß.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40192446","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
+<!-- {"label":"§ 28","id":"NOR40263321","since":"2024-07-23","amended_by":"BGBl. I Nr. 124/2024"} -->
 
 **Verwendung von Tieren bei sonstigen Veranstaltungen**
 § 28. (1) Die Verwendung von Tieren bei sonstigen Veranstaltungen sowie die Mitwirkung von Tieren bei Film- und Fernsehaufnahmen bedarf einer behördlichen Bewilligung nach § 23, ausgenommen es handelt sich um
 - 1. Veranstaltungen, für die eine Bewilligung nach veterinärrechtlichen Vorschriften erforderlich ist, oder
-- 2. Veranstaltungen, die unter veterinärbehördlicher Aufsicht stehen, oder
+- 2. Viehmärkte sowie landwirtschaftliche Tierauktionen und Nutztierschauen, die unter veterinärbehördlicher Aufsicht stehen, oder
 - 3. Präsentationen der Ausbildung von Diensthunden oder Dienstpferden des Bundesheeres oder von Diensthunden der Sicherheitsexekutive oder der Zollwache oder von Tieren von sozialen oder medizinischen Einrichtungen, die im öffentlichen Interesse liegen, oder
 - 4. Prüfungen von österreichischen Verbänden oder Vereinen.
 Eine Bewilligung der Verwendung oder Mitwirkung kann von der Behörde, in deren Sprengel die Tiere gewöhnlich gehalten werden, auch als Dauerbewilligung erteilt werden. In einem solchen Fall gilt die Bewilligung für das gesamte Bundesgebiet und ist die jeweilige Verwendung oder Mitwirkung der jeweils örtlich zuständigen Behörde rechtzeitig, spätestens jedoch zwei Wochen vor der Veranstaltung, anzuzeigen. Die Zuständigkeit für Maßnahmen nach § 23 Z 5 richtet sich nach dem jeweiligen Veranstaltungsort.
@@ -636,7 +635,7 @@ mitzuwirken.
 (2) Die Organe des öffentlichen Sicherheitsdienstes haben außerdem der nach diesem Bundesgesetz zuständigen Behörde über deren Ersuchen zur Sicherung der Ausübung der Befugnisse gemäß §§ 35 bis 39 im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40245994","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
+<!-- {"label":"§ 35","id":"NOR40263336","since":"2024-07-23","amended_by":"BGBl. I Nr. 124/2024"} -->
 
 **Behördliche Überwachung**
 § 35. (1) Die Überwachung der Einhaltung der Vorschriften dieses Bundesgesetzes und der darauf gegründeten Verwaltungsakte obliegt der Behörde.
@@ -645,6 +644,10 @@ mitzuwirken.
 (4) Die Behörde ist berechtigt, Tierhaltungen sowie die Einhaltung von Tierhaltungsverboten unter Wahrung der Verhältnismäßigkeit jederzeit zu kontrollieren. Unbeschadet der Abs. 2 und 3 hat die Behörde die Haltung von Tieren zu kontrollieren, wenn im Hinblick auf Verstöße gegen Tierschutzrechtsvorschriften, deretwegen eine gerichtliche oder verwaltungsbehördliche Strafe verhängt worden ist, die Besorgnis weiterer Verstöße gegen Tierschutzrechtsvorschriften besteht. Ebenso hat die Behörde eine Kontrolle durchzuführen, wenn der Verdacht eines solchen Verstoßes besteht.
 (5) Die Behörde hat sich bei der Kontrolle solcher Personen zu bedienen, die über eine ausreichende fachliche Qualifikation verfügen. Das Nähere ist durch Verordnung der Bundesministerin/des Bundesministers für Gesundheit und Frauen festzulegen.
 (6) Stellt die Behörde bei einer Überwachungshandlung fest, dass Tiere nicht den Bestimmungen dieses Bundesgesetzes oder den darauf gegründeten Verordnungen oder Bescheiden entsprechend gehalten werden, sind dem Tierhalter Änderungen der Haltungsform oder der Anlagen, in denen die Tiere gehalten werden, oder sonstige Maßnahmen vorzuschreiben, mit denen innerhalb einer angemessenen Frist eine den Zielen und sonstigen Bestimmungen dieses Bundesgesetzes entsprechende Haltung erreicht werden kann.
+(6a) Die Behörde ist berechtigt, zur Verhinderung von Qualzucht, in folgenden Fällen die Zucht mit Einzeltieren, die keine landwirtschaftlichen Nutztiere sind, durch Bescheid zu untersagen und erforderlichenfalls binnen angemessener Frist die Kastration anzuordnen, für:
+- 1. Tiere bestimmter Tierrassen oder mit besonderen Merkmalen, die durch Verordnung gemäß § 22b Abs. 1 von der Zucht ausgeschlossen wurden,
+- 2. Tiere, für die Zucht- bzw. Maßnahmenprogramme nach § 22b Abs. 3 bei der wissenschaftlichen Kommission nach § 22c zur Beurteilung der Tauglichkeit zur Umsetzung des Qualzuchtverbots vorgelegt, jedoch von dieser nach Prüfung gemäß § 22b Abs. 4 als nicht geeignet beurteilt wurden und somit den Anforderungen des § 22a Abs. 2 nicht entsprochen wird oder
+- 3. Tiere von Züchterinnen bzw. Züchtern, für die die Erstellung eines Gutachtens nach § 22c Abs. 4 Z 10 behördlich vorgeschrieben wurde oder freiwillig erfolgte, dieses jedoch die Eignung zur Zucht negativ beurteilt hat und somit den Anforderungen des § 22a Abs. 2 nicht entsprochen wird.
 (7) Das Bundes-Berichtspflichtengesetz, BGBl. I Nr. 65/2002, ist hinsichtlich der Kontrollen gemäß Abs. 2 bis 6 auch insoweit anzuwenden, als keine gemeinschaftsrechtlichen oder internationalen Aufzeichnungs-, Melde- oder Berichtspflichten zu erfüllen sind, und zwar mit der Maßgabe, dass an die Stelle des Landeshauptmannes die Landesregierung zu treten hat.
 
 ## § 36
@@ -656,13 +659,14 @@ mitzuwirken.
 (3) Die mit der Tierhaltung befassten Personen haben auf Verlangen die erforderlichen Auskünfte zu erteilen. Die Verpflichtung zur Erteilung von Auskünften besteht nicht, sofern die genannten Personen dadurch sich selbst oder eine der in § 38 des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52, genannten Personen der Gefahr der Strafverfolgung aussetzen würden; derartige Gründe sind glaubhaft zu machen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40245995","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
+<!-- {"label":"§ 37","id":"NOR40263337","since":"2024-07-23","amended_by":"BGBl. I Nr. 124/2024"} -->
 
 **Sofortiger Zwang**
 § 37. (1) Die Organe der Behörde sind verpflichtet, wahrgenommene Verstöße gegen §§ 5 bis 7 durch unmittelbare behördliche Befehls- und Zwangsgewalt zu beenden. Sie sind berechtigt, zu diesem Zweck erforderlichenfalls, insbesondere wenn das Weiterleben für das Tier mit nicht behebbaren Qualen verbunden wäre, für eine schmerzlose Tötung zu sorgen.
 (2) Die Organe der Behörde sind verpflichtet, ein Tier, das in einem Zustand vorgefunden wird, der erwarten lässt, dass das Tier ohne unverzügliche Abhilfe Schmerzen, Leiden, Schäden oder schwere Angst erleiden wird, dem Halter abzunehmen, wenn dieser nicht willens oder in der Lage ist, Abhilfe zu schaffen. Sie sind berechtigt, ein Tier Personen, die gegen §§ 5 bis 7 verstoßen, abzunehmen, wenn dies für das Wohlbefinden des Tieres erforderlich ist.
 (2a) Organe der Behörde sind berechtigt, Personen, die gegen § 8 Abs. 2 und 3 oder § 8a verstoßen, die Tiere abzunehmen.
 (3) Für abgenommene Tiere gilt § 30. Sind innerhalb von zwei Monaten nach Abnahme im Sinne des Abs. 2 die Voraussetzungen für eine ordnungsgemäße Haltung der Tiere aller Voraussicht nach geschaffen, so sind sie zurückzustellen. Andernfalls sind die Tiere als verfallen anzusehen. Nach Abs. 2a abgenommene Tiere unterliegen dem Verfall im Sinne des § 17 Verwaltungsstrafgesetz (VStG), BGBl. Nr. 52/1991.
+(4) Die Organe der Behörde sind berechtigt, die Kastration von Einzeltieren gemäß § 35 Abs. 6a, die trotz behördlich untersagter Zucht bzw. angeordneter Kastration weiterhin zur Zucht verwendet werden bzw. nicht kastriert wurden, auf Kosten des Halters vornehmen zu lassen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40245996","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
@@ -807,7 +811,7 @@ Die Mitglieder werden der Bundesministerin/dem Bundesminister für Gesundheit un
 (2) Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40256662","since":"2023-12-31","amended_by":"BGBl. I Nr. 186/2023"} -->
+<!-- {"label":"§ 44","id":"NOR40263347","since":"2024-07-23","amended_by":"BGBl. I Nr. 124/2024"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2005, jedoch nicht vor dem Ablauf des Tages seiner Kundmachung im Bundesgesetzblatt, in Kraft.
@@ -861,7 +865,7 @@ soweit diese Anlagen und Haltungseinrichtungen jedoch zum In-Kraft-Tretens-Zeitp
 (31) Anlagen zur Schweinehaltung, die zum Zeitpunkt des Inkrafttretens der Anpassung der Bestimmungen in der Verordnung gemäß § 24 Abs. 1 Z 1 gemäß Abs. 30 letzter Satz dem ab 1. Jänner 2023 geltenden Standard entsprechen, können abweichend von dem in Abs. 29 festgelegten Ende der Anpassungsfrist (1. Jänner 2040) bis zum Ende der Nutzungsdauer von 23 Jahren ab erstmaliger Inbetriebnahme der Haltungseinrichtung weiter betrieben werden.
 (32) Mit Inkrafttreten der Verordnung gemäß § 24 Abs.1 Z 1 entsprechend Abs. 30 haben alle ab diesem Datum in baulicher Hinsicht neu gebauten oder umgebauten Anlagen dem neuen Mindeststandard zu entsprechen.
 (33) Im Bericht gemäß § 9 Landwirtschaftsgesetz 1992 (Grüner Bericht), BGBl. Nr. 375/1992, ist in einem gesonderten Kapitel über den Fortschritt hinsichtlich der Weiterentwicklung der Stallbausysteme und der Fördermaßnahmen im Schweinebereich mit den Schwerpunkten Tierwohl, Wirtschaftlichkeit, Nationale Selbstversorgung sowie einem Vergleich zu anderen europäischen Standards alle zwei Jahre darzustellen. Mit diesem Kapitel soll die soziale, ökologische und wirtschaftliche Auswirkung des langfristigen Ausstiegs aus der Haltung von Mastschweinen in unstrukturierten Buchten mit Beton-Vollspaltenböden transparent gemacht werden.
-(34) Das Inhaltsverzeichnis, § 1a samt Überschrift, § 3a samt Überschrift, § 5 Abs. 2 Z 1, § 7 Abs. 1, § 8 samt Überschrift, § 8a Abs. 2, § 12 Abs. 1, § 13 Abs. 2 (Anm.: nicht von der Novelle betroffen), § 14 Abs. 1a, § 16 Abs. 5, § 18 Abs. 2b (Anm.: nicht von der Novelle betroffen), § 24a Abs. 1 Z 1 (Anm.: offensichtlich gemeint § 24 Abs. 1 Z 1), § 24 Abs. 8 (Anm.: offensichtlich gemeint § 24a Abs. 8), § 25 Abs. 1, § 27 Abs. 3, der 3. Abschnitt des 2. Hauptstückes samt Überschrift, § 32a samt Überschrift, § 32b samt Überschrift, § 32c samt Überschrift, § 32d samt Überschrift, § 35 Abs. 2 und 3, § 37 Abs. 2a, § 38 Abs. 1, 3 4, 5a und 6, § 39 Abs. 1 und 3, § 40 Abs. 1, § 41 Abs. 4 und 5, § 48 Z 3 (Anm.: offensichtlich gemeint § 48 Z 3a), die Anlage sowie der Entfall des § 38 Abs. 8 in der Fassung BGBl. I Nr. 130/2022 treten mit 1. September 2022 in Kraft. Gleichzeitig tritt das Bundesgesetz zur Durchführung unmittelbar anwendbarer unionsrechtlicher Bestimmungen auf dem Gebiet des Tierschutzes, BGBl. I Nr. 47/2013, idF BGBl. I Nr. 37/2018, außer Kraft. § 6 Abs. 2a bis 2c in der Fassung BGBl. I Nr. 130/2022 tritt mit 1. Jänner 2023 in Kraft.
+(34) Das Inhaltsverzeichnis, § 1a samt Überschrift, § 3a samt Überschrift, § 5 Abs. 2 Z 1, § 7 Abs. 1, § 8 samt Überschrift, § 8a Abs. 2, § 12 Abs. 1, § 14 Abs. 1a, § 16 Abs. 5, § 24 Abs. 1 Z 1, § 24a Abs. 8, § 25 Abs. 1, § 27 Abs. 3, der 3. Abschnitt des 2. Hauptstückes samt Überschrift, § 32a samt Überschrift, § 32b samt Überschrift, § 32c samt Überschrift, § 32d samt Überschrift, § 35 Abs. 2 und 3, § 37 Abs. 2a, § 38 Abs. 1, 3 4, 5a und 6, § 39 Abs. 1 und 3, § 40 Abs. 1, § 41 Abs. 4 und 5, § 48 Z 3a, die nlage sowie der Entfall des § 38 Abs. 8 in der Fassung BGBl. I Nr. 130/2022 treten mit 1. September 2022 in Kraft. Gleichzeitig tritt das Bundesgesetz zur Durchführung unmittelbar anwendbarer unionsrechtlicher Bestimmungen auf dem Gebiet des Tierschutzes, BGBl. I Nr. 47/2013, idF BGBl. I Nr. 37/2018, außer Kraft. § 6 Abs. 2a bis 2c in der Fassung BGBl. I Nr. 130/2022 tritt mit 1. Jänner 2023 in Kraft.
 (35) § 16 Abs. 4 in der Fassung BGBl. I Nr. 130/2022 und der Entfall von § 16 Abs. 4a treten mit 1. Jänner 2030 in Kraft.
 (36) § 7 Abs. 3 in der Fassung BGBl. I Nr. 186/2023 tritt mit 1. Jänner 2024 in Kraft.
 ____________________________________________________________________
@@ -894,13 +898,13 @@ S. 21, in der Fassung der Verordnung (EG) Nr. 806/2003, ABl. Nr. L 122 vom 16.05
 § 47. Dieses Bundesgesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, ABl. Nr. L 204 vom 21.07.1998 S. 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S. 18, notifiziert.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40246011","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
+<!-- {"label":"§ 48","id":"NOR40263346","since":"2024-07-23","amended_by":"BGBl. I Nr. 124/2024"} -->
 
 **Vollziehungsklausel**
 § 48. Mit der Vollziehung dieses Bundesgesetzes sind
 - 1. hinsichtlich des § 18 Abs. 3 Z 1 lit. b die Bundesregierung,
-- 2. hinsichtlich des § 34 die Bundesministerin/der Bundesminister für Inneres,
-- 3. hinsichtlich des § 39 Abs. 4 die Bundesministerin/der Bundesminister für Justiz,
+- 2. hinsichtlich des § 34 die Bundesministerin bzw. der Bundesminister für Inneres,
+- 3. hinsichtlich des § 39 Abs. 4 die Bundesministerin bzw. der Bundesminister für Justiz,
 - 3a. hinsichtlich des § 44 Abs. 30 der Bundesminister für Landwirtschaft, Regionen und Tourismus im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz,
 - 4. hinsichtlich der §§ 43 bis 45 der gemäß Z 2, 3 und 5 jeweils zuständige Bundesminister,
 - 5. im Übrigen die Bundesministerin/der Bundesminister für Gesundheit und Frauen, und zwar
