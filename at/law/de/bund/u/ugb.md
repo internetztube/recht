@@ -5702,8 +5702,10 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40258761","since":"2023-12-31","amended_by":"BGBl. I Nr. 187/2023"} -->
+<!-- {"label":"§ 906","id":"NOR40263727","since":"2024-07-23","amended_by":"BGBl. I Nr. 133/2024"} -->
 
+**6. Buch**
+**Schlussbestimmungen**
 **Inkrafttreten**
 § 906. (1) § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
 (2) Die durch das Bundesgesetz BGBl. I Nr. 61/2000 geänderten Schwellenwerte des § 221 Abs. 1 und 2 und des § 246 Abs. 1 sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1999 beginnen.
@@ -5759,6 +5761,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (52) § 31 Abs. 3, § 141 Abs. 2, § 145 Abs. 2, § 146 Abs. 2, 165 und § 184 Abs. 1 in der Fassung der Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021 treten mit 1. Juli 2021 in Kraft. § 135 tritt mit Ablauf des 30. Juni 2021 außer Kraft.
 (53) § 10 Abs. 1, 1a und 1b, § 11 Abs. 3, § 15 Abs. 1 und 2, § 243d Abs. 8, § 245 Abs. 3, die Überschrift zu § 267b, § 267c Abs. 2, § 277 Abs. 2a und 4, § 280 Abs. 1 sowie § 280a in der Fassung des Gesellschaftsrechtlichen Digitalisierungsgesetzes 2022, BGBl. I Nr. 186/2022, treten mit 1. Dezember 2022 in Kraft. § 277 Abs. 7 tritt mit Ablauf des 30. November 2022 außer Kraft. § 277, § 280 Abs. 1 und § 280a in der Fassung des Gesellschaftsrechtlichen Digitalisierungsgesetzes 2022 sind erstmalig auf Unterlagen der Rechnungslegung für Geschäftsjahre anzuwenden, die nach dem 30. November 2022 beginnen.
 (54) § 198 Abs. 10 Satz 3 Z 4 und § 238 Abs. 1 Z 3a treten mit 31. Dezember 2023 in Kraft und sind auf Geschäftsjahre anzuwenden, die am oder nach dem 30. November 2023 enden.
+(55) § 32 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2024 tritt mit 1. Jänner 2025 in Kraft. § 14 Abs. 1 vierter Satz tritt mit Ablauf des 31. Dezember 2024 außer Kraft.
 
 ## § 907
 <!-- {"label":"§ 907","id":"NOR40098026","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
