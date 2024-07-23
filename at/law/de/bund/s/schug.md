@@ -415,7 +415,7 @@ geben.
 (4) Die Beurteilung ist durch die Klassenkonferenz auf Antrag des Klassenvorstandes zu beschließen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40244996","since":"2022-07-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 22","id":"NOR40264624","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Jahreszeugnis, Abschlußzeugnis, Schulbesuchsbestätigung**
 § 22. (1) Am Ende des Unterrichtsjahres, bei lehrgangs- und saisonmäßigen Berufsschulen am Ende des Lehrganges, ist für jede Schülerin und jeden Schüler ein Jahreszeugnis über die betreffende Schulstufe auszustellen. Dies gilt nicht, wenn gemäß § 18a eine Information über die Lern- und Entwicklungssituation zu erfolgen hat und eine schriftliche Jahresinformation auszustellen ist, sofern nicht gemäß § 18a Abs. 6 die Ausstellung eines Jahreszeugnisses verlangt wird. Dies gilt weiters nicht für die 10. bis 13. Schulstufe von Schulen, an denen die semestrierte Oberstufe geführt wird und hinsichtlich derer am Ende der betreffenden Schulstufe nach Maßgabe der Bestimmungen des § 22a ein Semesterzeugnis über das betreffende Sommersemester auszustellen ist.
@@ -437,7 +437,7 @@ geben.
 - i) sofern für Schüler mit sonderpädagogischem Förderbedarf Lehrpläne verschiedener Schularten oder Schulstufen Anwendung finden, sind Abweichungen vom Lehrplan der Schulart und der Schulstufe, die der Schüler besucht, zu vermerken;
 (Anm.: lit. j aufgehoben durch BGBl. I Nr. 22/1998)
 - k) im Falle der Beendigung der allgemeinen Schulpflicht eine diesbezügliche Feststellung;
-- l) Ort und Datum der Ausstellung, Amtssignatur oder Unterschrift des Schulleiters und des Klassenvorstandes, Rundsiegel der Schule.
+- l) Ort und Datum der Ausstellung sowie Unterschrift der Schulleiterin oder des Schulleiters und des Klassenvorstandes mit Rundsiegel der Schule oder Amtssignatur (§ 19 Abs. 1 des EGovernment-Gesetzes – EGovG, BGBl. I Nr. 10/2004) anstelle von Unterschriften und Rundsiegel;
 (3) Für verbindliche und unverbindliche Übungen sowie für therapeutische und funktionelle Übungen sind anstelle der Beurteilung Teilnahmevermerke in das Jahreszeugnis aufzunehmen. Desgleichen ist im Jahreszeugnis zu vermerken, wenn ein Schüler von der Teilnahme an einem Pflichtgegenstand befreit ist (§ 11 Abs. 6, 6a, 7 oder 8).
 (4) In Sonderschulen für Kinder mit erhöhtem Förderbedarf und in Sonderschulen für mehrfachbehinderte Kinder sowie bei Schülern mit diesen Schularten entsprechendem sonderpädagogischen Förderbedarf in allgemeinen Schulen treten in den Fällen des § 20 Abs. 8 an die Stelle der im Abs. 2 lit. d bis g genannten Feststellungen eine Darstellung des erreichten Entwicklungsstandes des Schülers und die Entscheidung, ob er zum Aufsteigen in die nächsthöhere Lehrplanstufe geeignet ist.
 (5) Wenn einem Schüler gemäß § 20 Abs. 3 eine Prüfung gestundet worden ist, ist ihm auf sein Verlangen ein vorläufiges Jahreszeugnis auszustellen, auf das der Abs. 2 lit. a bis e mit der Maßgabe anzuwenden ist, daß an die Stelle der Beurteilung in dem betreffenden Unterrichtsgegenstand (den betreffenden Unterrichtsgegenständen) der Vermerk über die Stundung der Prüfung zu treten hat. Nach Ablegung der Prüfung ist ein vorläufiges Jahreszeugnis einzuziehen und ein Jahreszeugnis im Sinne des Abs. 2 auszustellen.
@@ -445,6 +445,7 @@ geben.
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 22/1998)
 (8) Im Zeitpunkt des erfolgreichen Abschlusses der letzten Schulstufe einer Schulart ohne abschließende Prüfung, hinsichtlich der Schulart Sonderschule darüber hinaus im Zeitpunkt des erfolgreichen Abschlusses der 8. Schulstufe und im Fall des Überspringens an einer „Nahtstelle“ gemäß § 26a Abs. 2 bereits im Zeitpunkt des erfolgreichen Abschlusses der vorletzten Schulstufe einer Schulart ist neben dem Jahreszeugnis oder im Zusammenhang mit diesem ein Abschlusszeugnis auszustellen; hinsichtlich der Schulart Sonderschule hat dieses gegebenenfalls einen Hinweis auf den erfolgreichen Abschluss der 1. bis 8. Schulstufe zu enthalten. Bei berufsbildenden Schulen können auch die damit verbundenen gewerblichen Berechtigungen angeführt werden.
 (9) Die Gestaltung des Zeugnisformulares ist durch Verordnung des zuständigen Bundesministers nach den Erfordernissen der einzelnen Schularten zu bestimmen.
+(9a) Soweit ein System zur automationsunterstützten Datenverarbeitung besteht, hat die Berufsschule unter Nutzung dieses Systems den Lehrlingsstellen der Wirtschaftskammer zur Feststellung der Voraussetzungen für den Entfall des theoretischen Teils der Lehrabschlussprüfung die Daten über die Erreichung des Lehrziels der letzten Klasse gemäß § 23 Abs. 8 des Berufsausbildungsgesetzes im Wege einer Schnittstelle zum Register- und Systemverbund gemäß § 1 Abs. 3 des Unternehmensserviceportalgesetzes – USPG, BGBl. I Nr. 52/2009, unverzüglich zu übermitteln.
 (10) Wenn ein Schüler aus einer Schule zu einem Zeitpunkt ausscheidet, in dem über das Ergebnis des Schulbesuches ein Jahreszeugnis noch nicht ausgestellt werden kann, ist auf sein Verlangen eine Schulbesuchsbestätigung auszustellen, die die Angaben nach Abs. 2 lit. a bis c und l sowie die Beurteilung der bis zu diesem Zeitpunkt vom Schüler erbrachten Leistungen zu enthalten hat.
 (11) Schulpflichtigen außerordentlichen Schülerinnen und Schülern ist am Ende des Unterrichtsjahres, wenn sie aber vor Ende des Unterrichtsjahres ausscheiden, im Zeitpunkt ihres Ausscheidens eine Schulbesuchsbestätigung über das Unterrichtsjahr bzw. über die Dauer ihres Schulbesuches sowie gegebenenfalls über den Besuch einer Deutschförderklasse auszustellen. Eine Schulbesuchsbestätigung über das Unterrichtsjahr oder über die Dauer des Schulbesuches hat
 - 1. die Beurteilung der Leistungen in den einzelnen Pflichtgegenständen oder,
@@ -452,7 +453,7 @@ geben.
 zu enthalten. Z 1 gilt nicht in den Fällen des § 4 Abs. 2 lit. a, wenn und insoweit die Schülerin oder der Schüler wegen mangelnder Kenntnis der Unterrichtssprache im Sinne des § 3 Abs. 1 lit. b die erforderlichen Leistungen nicht erbringt.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40245003","since":"2023-09-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 22a","id":"NOR40264625","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Semesterzeugnis**
 § 22a. (1) An zumindest dreijährigen mittleren und höheren Schulen kann die Schulleitung mit Zustimmung des Schulgemeinschaftsausschusses festlegen, dass ab der 10. Schulstufe für jede Schülerin und jeden Schüler einer Schulart, Schulform oder Fachrichtung am Ende jedes Semesters ein Semesterzeugnis auszustellen ist und die Bestimmungen über die semestrierte Oberstufe anzuwenden sind. Die Schulleitung kann diese Anordnung mit Zustimmung des Schulgemeinschaftsausschusses bis spätestens 1. Februar mit Wirkung frühestens ab dem folgenden Schuljahr erlassen oder aufheben. Die Anordnungen der Schulleitung können jeweils nur aufsteigend in Kraft treten.
@@ -476,7 +477,7 @@ zu enthalten. Z 1 gilt nicht in den Fällen des § 4 Abs. 2 lit. a, wenn und ins
 - 8. die Feststellung, dass der Schüler das Semester mit ausgezeichnetem Erfolg abgeschlossen hat, wenn alle vorangegangenen Semesterzeugnisse in allen Pflichtgegenständen positive Beurteilungen aufweisen und der Schüler in mindestens der Hälfte der Pflichtgegenstände des betreffenden Semesters mit „Sehr gut“ und in den übrigen Pflichtgegenständen mit „Gut“ beurteilt wurde, wobei Beurteilungen mit „Befriedigend“ diese Feststellung nicht hindern, wenn dafür gleich viele Beurteilungen mit „Sehr gut“ über die Hälfte der Pflichtgegenstände hinaus vorliegen,
 - 9. die Feststellung, dass der Schüler das Semester mit gutem Erfolg abgeschlossen hat, wenn alle vorangegangenen Semesterzeugnisse in allen Pflichtgegenständen positive Beurteilungen aufweisen und der Schüler in keinem Pflichtgegenstand schlechter als mit „Befriedigend“ beurteilt worden ist und mindestens gleich viele Beurteilungen mit „Sehr gut“ aufweist wie mit „Befriedigend“,
 - 10. im Falle der Beendigung der allgemeinen Schulpflicht eine diesbezügliche Feststellung,
-- 11. Ort und Datum der Ausstellung, Unterschrift des Schulleiters und des Klassen- bzw. des Jahrgangsvorstandes, Rundsiegel der Schule.
+- 11. Ort und Datum der Ausstellung, Unterschrift der Schulleitung und des Klassen- bzw. des Jahrgangsvorstandes mit Rundsiegel der Schule oder Amtssignatur (§ 19 Abs. 1 EGovG) anstelle von Unterschriften und Rundsiegel.
 (3) Für verbindliche und unverbindliche Übungen sind anstelle der Beurteilung Teilnahmevermerke in das Semesterzeugnis aufzunehmen. Desgleichen ist im Semesterzeugnis zu vermerken, wenn ein Schüler von der Teilnahme an einem Pflichtgegenstand befreit war (§ 11 Abs. 6, 6a, 6b oder 7).
 (4) Wenn einem Schüler gemäß § 20 Abs. 3 eine Prüfung gestundet worden ist, ist ihm auf sein Verlangen ein vorläufiges Semesterzeugnis auszustellen, welches anstelle der Beurteilung in dem betreffenden Unterrichtsgegenstand (den betreffenden Unterrichtsgegenständen) den Vermerk über die Stundung der Prüfung zu enthalten hat. Nach Ablegung der Prüfung ist das vorläufige Semesterzeugnis einzuziehen und ein Semesterzeugnis im Sinne des Abs. 2 auszustellen.
 (5) Auf einem Beiblatt zum Semesterzeugnis sind dann, wenn ein oder mehrere Unterrichtsgegenstände nicht oder mit „Nicht genügend“ beurteilt wurden, diejenigen Bildungs- und Lehraufgaben sowie Lehrstoffe des betreffenden Unterrichtsgegenstandes und Semesters zu benennen, die für die Nichtbeurteilung oder die Beurteilung mit „Nicht genügend“ maßgeblich waren. Im Beiblatt können zudem ergänzende pädagogische Ausführungen vermerkt werden. Weiters können in einem Beiblatt zum Semesterzeugnis des letzten Semesters von berufsbildenden Schulen die mit dem Abschluss der Schule verbundenen gewerblichen Berechtigungen angeführt werden.
@@ -485,7 +486,7 @@ zu enthalten. Z 1 gilt nicht in den Fällen des § 4 Abs. 2 lit. a, wenn und ins
 (Anm. Abs. 8 aufgehoben durch Art. 2 Z 3, BGBl. I Nr. 170/2021)
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"NOR40245001","since":"2023-09-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 22b","id":"NOR40264626","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Besuch von Unterrichtsgegenständen eines anderen Semesters oder einer anderen Schulstufe**
 § 22b. (1) Über den Besuch des Unterrichtsgegenstandes oder der Unterrichtsgegenstände in einem höheren Semester oder einer höheren Schulstufe ist der Schülerin oder dem Schüler ein Zeugnis auszustellen, welches insbesondere zu enthalten hat:
@@ -495,7 +496,7 @@ zu enthalten. Z 1 gilt nicht in den Fällen des § 4 Abs. 2 lit. a, wenn und ins
 - 4. die Bezeichnung des Lehrplanes,
 - 5. die Bezeichnung des Unterrichtsgegenstandes sowie des Semesters oder der Schulstufe,
 - 6. die Beurteilung der Leistungen sowie
-- 7. Ort und Datum der Ausstellung, Unterschrift der Lehrperson und der Schulleitung oder (bei Abteilungsgliederung) des Abteilungsvorstandes sowie Rundsiegel der Schule.
+- 7. Ort und Datum der Ausstellung, Unterschrift der Lehrperson und der Schulleitung oder (bei Abteilungsgliederung) des Abteilungsvorstandes sowie Rundsiegel der Schule oder Amtssignatur (§ 19 Abs. 1 EGovG) anstelle von Unterschriften und Rundsiegel.
 (2) Wird ein bereits besuchter Unterrichtsgegenstand, ausgenommen bei der Wiederholung einer Schulstufe, erneut besucht und werden die bei diesem Unterrichtsbesuch erbrachten Leistungen besser beurteilt, als beim vorangegangenen Besuch dieses Unterrichtsgegenstandes, verliert das betreffende Zeugnis oder Semesterzeugnis seine Gültigkeit; es ist einzuziehen und es ist ein neues Zeugnis oder Semesterzeugnis mit der besseren Beurteilung auszustellen.
 
 ## § 23
@@ -538,7 +539,7 @@ hiebei darf die Gesamtanzahl der Beurteilungen mit „Nicht genügend“ gemäß
 Die Ansuchen gemäß Z 2 und Z 3 sind bis zu einem von der Schulleitung festzulegenden Zeitpunkt zu stellen. Wird ein nicht oder mit „Nicht genügend“ beurteilter Wahlpflichtgegenstand gemäß Z 3 durch einen anderen Wahlpflichtgegenstand ersetzt und wird dieser Wahlpflichtgegenstand erfolgreich abgeschlossen, ist der ersetzende Wahlpflichtgegenstand dem betreffenden Semester zuzurechnen und hat die Beurteilung im ersetzten Wahlpflichtgegenstand keinen Einfluss auf die Berechtigung zum Aufsteigen (§ 25 Abs. 11) oder zur Ablegung der Hauptprüfung gemäß § 36a Abs. 1a.
 
 ## § 23b
-<!-- {"label":"§ 23b","id":"NOR40230621","since":"2021-09-01","amended_by":"BGBl. I Nr. 19/2021"} -->
+<!-- {"label":"§ 23b","id":"NOR40264627","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Semesterprüfung über noch nicht besuchte Unterrichtsgegenstände**
 § 23b. (1) Schüler ab der 10. Schulstufe von zumindest dreijährigen mittleren und höheren Schulen sind auf Antrag berechtigt, über einzelne Pflichtgegenstände (ausgenommen der Pflichtgegenstand „Bewegung und Sport“) der beiden folgenden Semester Semesterprüfungen zu absolvieren (Begabungsförderung).
@@ -554,7 +555,7 @@ Die Ansuchen gemäß Z 2 und Z 3 sind bis zu einem von der Schulleitung festzule
 - 5. die Bezeichnung des Lehrplanes,
 - 6. die Bezeichnung des Pflichtgegenstandes sowie des Semesters,
 - 7. die Beurteilung der Leistungen bei der Prüfung sowie
-- 8. Ort und Datum der Ausstellung, Unterschrift des Prüfers und des Schulleiters oder (bei Abteilungsgliederung) des Abteilungsvorstandes sowie Rundsiegel der Schule.
+- 8. Ort und Datum der Ausstellung, Unterschrift der Prüferin oder des Prüfers und der Schulleitung oder (bei Abteilungsgliederung) des Abteilungsvorstandes sowie Rundsiegel der Schule oder Amtssignatur (§ 19 Abs. 1 EGovG) anstelle von Unterschriften und Rundsiegel.
 (7) Wegen vorgetäuschter Leistungen nicht oder mit „Nicht genügend“ beurteilte Semesterprüfungen über noch nicht besuchte Unterrichtsgegenstände dürfen nicht wiederholt werden. Bei gerechtfertigter Verhinderung ist ein neuer Prüfungstermin möglichst zeitnah zum versäumten Termin anzuberaumen. Ungerechtfertigte Verhinderung führt zum Verlust des Rechts auf Ablegung der Semesterprüfung.
 (8) § 18 Abs. 2 bis 8, Abs. 10 sowie Abs. 12 mit der Maßgabe, dass an die Stelle des Jahreszeugnisses das Semesterzeugnis tritt, sowie § 23a Abs. 6 und 10 findet Anwendung.
 
@@ -780,7 +781,7 @@ Wird der betreffende Unterrichtsgegenstand nur von einer Lehrerin oder einem Leh
 (8) Für Privatschulen gelten die vorstehenden Bestimmungen mit der Maßgabe, daß der Privatschulerhalter darüber hinausgehende Gründe für die Beendigung des Schulbesuches anläßlich der Aufnahme vereinbaren kann, soweit dadurch nicht § 4 Abs. 3 des Schulorganisationsgesetzes berührt wird.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40196952","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 34","id":"NOR40264628","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **8. Abschnitt**
 **Abschließende Prüfungen, Externistenprüfungen**
@@ -790,10 +791,13 @@ Wird der betreffende Unterrichtsgegenstand nur von einer Lehrerin oder einem Leh
 - 2. einer Hauptprüfung.
 (2) Die Vorprüfung besteht aus schriftlichen, mündlichen, grafischen und/oder praktischen Prüfungen.
 (3) Die Hauptprüfung besteht aus
-- 1. einer abschließenden Arbeit (einschließlich deren Präsentation und Diskussion), die selbständig und außerhalb der Unterrichtszeit zu erstellen ist (in höheren Schulen auf vorwissenschaftlichem Niveau; mit Abschluss- oder Diplomcharakter),
+- 1. an höheren Schulen einer selbständig außerhalb der Unterrichtszeit zu erstellenden abschließenden Arbeit auf vorwissenschaftlichem Niveau (einschließlich deren Präsentation und Diskussion),
+  - a) an berufsbildenden höheren Schulen mit Diplomcharakter,
+  - b) an allgemein bildenden höheren Schulen mit Abschlusscharakter, insbesondere einer forschenden, gestalterischen oder künstlerischen Arbeit (einschließlich der Dokumentation des Entstehungsprozesses).
 - 2. einer Klausurprüfung, die schriftliche, grafische und/oder praktische Klausurarbeiten und allfällige mündliche Kompensationsprüfungen umfasst, und
 - 3. einer mündlichen Prüfung, die mündliche Teilprüfungen umfasst.
-(4) Der zuständige Bundesminister hat für die betreffenden Schularten (Schulformen, Fachrichtungen) nach deren Aufgaben und Lehrplänen sowie unter Bedachtnahme auf die Gleichwertigkeit der Prüfung durch Verordnung nähere Festlegungen über die Prüfungsform zu treffen. Im Fall von Übergangslehrplänen oder -lehrplanabweichungen gemäß § 6 Abs. 1a des Schulorganisationsgesetzes sind erforderlichenfalls entsprechend abgeänderte Prüfungsordnungen zu erlassen und gemäß § 79 an den betroffenen Schulen kundzumachen.
+(4) Der zuständige Bundesminister hat für die betreffenden Schularten (Schulformen, Fachrichtungen) nach deren Aufgaben und Lehrplänen sowie unter Bedachtnahme auf die Gleichwertigkeit der Prüfung durch Verordnung nähere Festlegungen über die Prüfungsform, einschließlich der Wahl gemäß Abs. 5 zu treffen. Im Fall von Übergangslehrplänen oder -lehrplanabweichungen gemäß § 6 Abs. 1a des Schulorganisationsgesetzes sind erforderlichenfalls entsprechend abgeänderte Prüfungsordnungen zu erlassen und gemäß § 79 an den betroffenen Schulen kundzumachen.
+(5) An allgemein bildenden höheren Schulen kann bis einschließlich des Schuljahres 2028/29 anstelle der abschließenden Arbeit gemäß Abs. 3 Z 1 lit. b eine weitere Klausurarbeit gemäß Abs. 3 Z 2 oder eine weitere mündliche Teilprüfung gemäß Abs. 3 Z 3 abgelegt werden. Die Anmeldezahlen sind an die Schulbehörden zu melden.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40247616","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
@@ -890,7 +894,7 @@ Die Bestimmungen des § 36 Abs. 2 Z 1 und 1a sowie Abs. 3 bleiben unberührt. Di
 - 4. „nicht bestanden“, wenn die Leistungen in einem oder mehreren Prüfungsgebieten nicht oder mit „Nicht genügend“ beurteilt werden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40235402","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
+<!-- {"label":"§ 39","id":"NOR40264630","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Prüfungszeugnisse**
 § 39. (1) Die Leistungen des Prüfungskandidaten bei der Vorprüfung und auf Antrag des Schülers auch bei vorgezogenen Teilprüfungen der Hauptprüfung sowie bei der abschließenden Arbeit sind in einem Zeugnis über die Vorprüfung bzw. über die vorgezogene Teilprüfung der Hauptprüfung bzw. über die abschließende Arbeit zu beurkunden. Die Gesamtbeurteilung der Leistungen des Prüfungskandidaten ist in einem Zeugnis über die abschließende Prüfung zu beurkunden.
@@ -903,7 +907,7 @@ Die Bestimmungen des § 36 Abs. 2 Z 1 und 1a sowie Abs. 3 bleiben unberührt. Di
 - 6. bei der Hauptprüfung die Gesamtbeurteilung der Leistungen gemäß § 38 Abs. 6;
 - 7. allenfalls die Entscheidung über die Zulässigkeit einer Wiederholung von Teilprüfungen (§ 40);
 - 8. allenfalls Vermerke über durch den Schulbesuch erworbene Berechtigungen (auch im Hinblick auf die EU-rechtliche Anerkennung von Diplomen und beruflichen Befähigungsnachweisen);
-- 9. Ort und Datum der Ausstellung, Unterschrift des Vorsitzenden der Prüfungskommission sowie des Klassenvorstandes bzw. des Jahrgangsvorstandes, Rundsiegel der Schule.
+- 9. Ort und Datum der Ausstellung, Unterschrift des Vorsitzenden der Prüfungskommission sowie des Klassenvorstandes bzw. des Jahrgangsvorstandes, Rundsiegel der Schule oder Amtssignatur (§ 19 Abs. 1 EGovG) anstelle von Unterschriften und Rundsiegel.
 (3) Der zuständige Bundesminister hat durch Verordnung die näheren Bestimmungen über die Gestaltung der Zeugnisformulare zu treffen.
 
 ## § 40
@@ -1155,12 +1159,14 @@ Die den Fachkoordinatoren im einzelnen obliegenden Pflichten sind durch Dienstan
 (BGBl. Nr. 211/1986, Art. I Z 32)
 
 ## § 57b
-<!-- {"label":"§ 57b","id":"NOR40230630","since":"2021-01-08","amended_by":"BGBl. I Nr. 19/2021"} -->
+<!-- {"label":"§ 57b","id":"NOR40264632","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Schülerinnen- bzw. Schülerkarte**
-§ 57b. (1) Auf Verlangen und Einwilligung sowie gegen Ersatz der Gestehungskosten ist der Schülerin oder dem Schüler eine Schülerinnen- bzw. Schülerkarte auszustellen. Die Schülerinnen- bzw. Schülerkarte dient dem Nachweis der Eigenschaft als Schülerin oder Schüler an der betreffenden Schule. Sie hat jedenfalls die Bezeichnung der Schule, den oder die Vor- sowie Familiennamen und ein Lichtbild der Schülerin oder des Schülers, deren bzw. dessen Geburtsdatum und das Ausstellungsdatum zu enthalten.
-(2) Die Schülerinnen- bzw. Schülerkarte kann mit Einwilligung der Schülerin oder des Schülers darüber hinaus mit weiteren Funktionalitäten ausgestattet sein und elektronische Verknüpfungen zu anderen Dienstleistern aufweisen. Die Einwilligung kann jederzeit widerrufen werden. Informationen über Verknüpfungen zu anderen Dienstleistern dürfen seitens der Schule nicht gespeichert werden.
-(Anm.: Abs. 3 aufgehoben durch Art. 51 Z 3, BGBl. I Nr. 32/2018)
+§ 57b. (1) Auf Verlangen und Einwilligung sowie gegen Ersatz der Gestehungskosten ist der Schülerin oder dem Schüler eine Schülerinnen- bzw. Schülerkarte auszustellen. Die Schülerinnen- bzw. Schülerkarte dient dem Nachweis der Eigenschaft als Schülerin oder Schüler an der betreffenden Schule. Sie hat die Bezeichnung der Schule, den oder die Vor- und Familiennamen, den Wohnort, von dem aus die Schule besucht wird, und ein Lichtbild der Schülerin oder des Schülers, deren bzw. dessen Geburtsdatum und das Ausstellungsdatum bzw. die Gültigkeitsdauer zu enthalten.
+(2) Die Schülerkarte im Scheckkartenformat („edu.card“) ist darüber hinaus mit einem SicherheitsHologrammstreifen mit Kippeffekt ausgestattet und kann mit Einwilligung der Schülerin oder des Schülers elektronische Verknüpfungen aufweisen. Die Einwilligung kann jederzeit widerrufen werden. Informationen über Verknüpfungen zu anderen Dienstleistern dürfen seitens der Schule nicht gespeichert werden.
+(3) Der Nachweis der Schülereigenschaft kann für Schülerinnen und Schüler für den maximalen Zeitraum eines Schuljahres auch mittels elektronischem Zertifikat erfolgen („edu.digicard“). Die edu.digicard ist auf Antrag der Schülerinnen und Schüler bzw. bei unter 14Jährigen durch deren Erziehungsberechtigte, bereitzustellen. Die Beantragung des Zertifikats erfolgt mittels elektronischem Identitätsnachweis (EID) gemäß § 2 Z 10 sowie § 4 EGovG im Wege des Bildungsportals gemäß § 6e Bildungsdokumentationsgesetz 2020 – BilDokG 2020, BGBl. I Nr. 20/2021, für das die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung als datenschutzrechtliche Verantwortliche oder als datenschutzrechtlicher Verantwortlicher (Art. 4 Z 7 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (DatenschutzGrundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, DSGVO) fungiert. Die Ausstellung der Zertifikate hat in Form eines QRCodes zu erfolgen, der die Überprüfung von Authentizität, Gültigkeit und Integrität des Zertifikats in einer Prüf-App nach dem jeweiligen Stand der Technik ermöglicht. Die edu.digicard hat die in § 57b Abs. 1 letzter Satz angeführten Daten zu enthalten. Die Ausstellung der Zertifikate und die Bereitstellung hat für die betreffenden Schülerinnen und Schüler kostenlos zu erfolgen.
+(4) Für den Nachweis in vereinfachter Form gemäß § 4 Abs. 6 EGovG können die Daten gemäß Abs. 1 für die Dauer von höchstens 14 Monaten zum EID dieser Person gespeichert werden. Es ist in der Applikation ersichtlich zu machen, wann die Daten zuletzt aktualisiert wurden.
+(5) Zum Zweck der Eintragung der in Abs. 1 genannten Daten in die Personenbindung gemäß § 4 Abs. 2 EGovG sowie zum Zweck des Nachweises deren Bestands in vereinfachter Form gemäß § 4 Abs. 6 EGovG sind diese aus dem Datenverbund der Schulen gemäß § 6 BilDokG 2020 der Stammzahlenregisterbehörde zugänglich zu machen.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40212107","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
@@ -1494,7 +1500,7 @@ Maßnahmen gemäß Z 1 und 3 bedürfen der Zustimmung der einsichts- und urteils
 § 69. Macht die minderjährige Schülerin oder der minderjährige Schüler von der ihr oder ihm eingeräumten Befugnis zum selbständigen Handeln in den im § 68 angeführten Angelegenheiten keinen Gebrauch, so sind die Erziehungsberechtigten zum Handeln befugt. In den Fällen des § 68, in denen Handlungen der minderjährigen Schülerin oder des minderjährigen Schülers an Fristen gebunden sind, erlischt die Befugnis der Erziehungsberechtigten zum Handeln nach Ablauf von drei Werktagen, gerechnet vom Zeitpunkt des Fristablaufes. Im Falle eines Tätigwerdens der Erziehungsberechtigten gemäß der ihnen im ersten Satz eingeräumten Befugnis sind deren Handlungen ausschlaggebend; dies gilt nicht für die Anmeldung zur Teilnahme am Freigegenstand Religion an Berufsschulen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40245012","since":"2023-09-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 70","id":"NOR40264633","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Verfahren**
 § 70. (1) Soweit zur Durchführung von Verfahren andere Organe als die Schulbehörden berufen sind, finden die allgemeinen Verfahrensbestimmungen des AVG keine Anwendung und sind in den nachstehend angeführten Angelegenheiten die Absätze 2 bis 4 anzuwenden:
@@ -1517,7 +1523,7 @@ Maßnahmen gemäß Z 1 und 3 bedürfen der Zustimmung der einsichts- und urteils
 - b) den Inhalt der Entscheidung unter Anführung der angewendeten Gesetzesstellen;
 - c) die Begründung, wenn dem Standpunkt des Schülers (Aufnahmsbewerbers, Prüfungskandidaten) nicht vollinhaltlich Rechnung getragen wird;
 - d) Datum der Entscheidung;
-- e) die Unterschrift des entscheidenden Organes, bei Kollegialorganen des Vorsitzenden;
+- e) die Unterschrift des entscheidenden Organes, bei Kollegialorganen des Vorsitzenden oder die Amtssignatur (§ 19 Abs. 1 EGovG) anstelle der Unterschrift;
 - f) die Belehrung über die Widerspruchsmöglichkeit, wenn dem Ansuchen nicht vollinhaltlich stattgegeben wird.
 
 ## § 70a
@@ -1570,6 +1576,14 @@ Wenn eine Einigung über die Beurteilung des Ergebnisses dieser Prüfung nicht z
 (2) Die Zustellung an die Erziehungsberechtigten kann auch in der Weise erfolgen, daß die Ausfertigungen dem Schüler (Aufnahmsbewerber, Prüfungskandidaten) zur Übergabe an die Erziehungsberechtigten ausgehändigt werden und diese die Empfangnahme schriftlich bestätigen.
 (3) Ist der Schüler (Prüfungskandidat) zum selbständigen Handeln befugt (§ 68), so hat die Zustellung durch Übergabe der Ausfertigungen an ihn zu erfolgen. Die Erziehungsberechtigten können jedoch jeweils innerhalb von zwei Wochen nach Beginn des Schuljahres verlangen, daß in diesen Fällen die Zustellung neben der Zustellung an den Schüler (Prüfungskandidaten) auch an sie zu erfolgen hat.
 (BGBl. Nr. 231/1977, Art. I Z 28)
+
+## § 72a
+<!-- {"label":"§ 72a","id":"NOR40264636","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+
+**Elektronische Zustellungen und Urkundenarchiv**
+§ 72a. (1) Nach Maßgabe der vorhandenen technischen und organisatorischen Voraussetzungen können nicht nachweisliche Zustellungen auch elektronisch an die Erziehungsberechtigten bzw. im Fall des § 72 Abs. 3 an die handlungsfähige Schülerin oder den handlungsfähigen Schüler (Prüfungskandidatin oder Prüfungskandidaten) erfolgen und zwar im Wege des von der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung betriebenen Kommunikationssystems „Bildungsportal“ gemäß § 6e BilDokG 2020. Voraussetzung dafür ist die Aktivierung eines Nutzerkontos am Bildungsportal durch die jeweilige Teilnehmerin oder den jeweiligen Teilnehmer. Über die so erfolgte Zustellung ist die Teilnehmerin oder der Teilnehmer im Wege der hinterlegten E-Mail-Adresse oder in einer anderen technisch geeigneten Weise zu informieren. Die Wirksamkeit der Zustellung wird durch die Hinterlegung einer unrichtigen oder ungültigen E-Mail-Adresse nicht gehindert.
+(2) Nachweisliche elektronische Zustellungen haben gemäß § 35 des Zustellgesetzes – ZustG, BGBl. Nr. 200/1982, im Wege eines zugelassenen Zustelldienstes zu erfolgen.
+(3) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung ist ermächtigt, vorzusehen, dass die Echtheit der über das Bildungsportal amtssignierten Urkunden mit Hilfe eines Codes in einem Urkundenarchiv des Bildungsportals gemäß § 6e BilDokG 2020 überprüft werden kann. Personen können aus diesem Urkundenarchiv ihnen zugeordnete Urkunden auch zu einem späteren Zeitpunkt im Wege des Bildungsportals erneut übermittelt bekommen. Die näheren technischen Verfahren sind durch die Bundesministerin oder durch den Bundesminister für Bildung, Wissenschaft und Forschung im Verordnungsweg festzulegen.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR40252106","since":"2023-04-21","amended_by":"BGBl. I Nr. 37/2023"} -->
@@ -1624,7 +1638,7 @@ Wenn eine Einigung über die Beurteilung des Ergebnisses dieser Prüfung nicht z
 (5) Eine Ersatzbestätigung für ein ausländisches Zeugnis kann bei Vorliegen der im § 75 Abs. 1 genannten Voraussetzungen auch einer Nostrifikation gemäß § 75 unterzogen werden, wobei die beiden Verfahren verbunden werden können.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40202556","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 77","id":"NOR40264634","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Klassenbücher**
 § 77. (1) An jeder Schule ist für jede Klasse ein Klassenbuch zu führen. Das Klassenbuch dient dazu, zur Sicherstellung und zum Nachweis der Ordnungsgemäßheit des Unterrichts Vorgänge zu dokumentieren, die im Zusammenhang mit der Organisation und der Durchführung von Unterricht stehen.
@@ -1636,7 +1650,7 @@ Wenn eine Einigung über die Beurteilung des Ergebnisses dieser Prüfung nicht z
 - 5. Termine für Schularbeiten und Tests,
 - 6. Anmerkungen zu den einzelnen Unterrichtsstunden: Beginn und Ende der Unterrichtsstunde, behandelter Lehrstoff, durchgeführte Prüfungen, besondere Vorkommnisse wie zB Abweichungen vom Stundenplan (Stundentausch, Supplierung, Entfall, Schulveranstaltungen ua.),
 - 7. Anmerkungen zu den einzelnen Schülerinnen oder Schülern: Fernbleiben, Aufgaben und Funktionen, besondere Vorkommnisse ua.
-Besondere Kategorien personenbezogener Daten im Sinne des Art. 9 Abs. 1 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, dürfen nur dann im Klassenbuch vermerkt werden, wenn deren Dokumentation für die Zweckerreichung gemäß Abs. 1 ein erhebliches öffentliches Interesse darstellt.
+Besondere Kategorien personenbezogener Daten im Sinne des Art. 9 Abs. 1 der Datenschutz-Grundverordnung dürfen nur dann im Klassenbuch vermerkt werden, wenn deren Dokumentation für die Zweckerreichung gemäß Abs. 1 ein erhebliches öffentliches Interesse darstellt.
 (3) Klassenbücher sind gesichert und vor dem Zugriff anderer Personen als dem an der Schule tätigen Lehr- und Verwaltungspersonal geschützt zu verwahren. Sie können statt in Schriftform auch elektronisch geführt werden, wobei das Einräumen von Abfrageberechtigungen und das Schaffen von Einsichts- oder Zugriffsmöglichkeiten für andere Personen als dem an der Schule tätigen Lehr- und Verwaltungspersonal, Schülerinnen und Schüler sowie Erziehungsberechtigte nicht zulässig sind. Für Schülerinnen und Schüler sowie für Erziehungsberechtigte darf ein Personenbezug nur hinsichtlich der eigenen Person bzw. des Kindes, auf das sich das Erziehungsrecht bezieht, hergestellt werden. Es sind Datensicherheitsmaßnahmen gemäß Art. 32 der Datenschutz-Grundverordnung zu treffen und es sind die Bestimmungen des § 6 des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, über das Datengeheimnis anzuwenden.
 (4) Klassenbücher sind unter Beachtung der Zugriffsbeschränkungen und Datensicherheitsmaßnahmen drei Jahre ab dem Ende des letzten Schuljahres der betreffenden Klasse oder des betreffenden Jahrganges an der Schule aufzubewahren.
 (5) Klassenbücher einer öffentlichen Pflichtschule, die aufgelassen wird, sind von jener öffentlichen Pflichtschule zur Aufbewahrung zu übernehmen, in deren Schulsprengel der Standort der aufzulassenden Schule liegt. Die Aufzeichnungen anderer Schulen, die aufgelassen werden, sind von der zuständigen Schulbehörde zur Aufbewahrung zu übernehmen.
@@ -1724,7 +1738,7 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40256600","since":"2023-11-16","amended_by":"BGBl. I Nr. 140/2023"} -->
+<!-- {"label":"§ 82","id":"NOR40264635","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1881,13 +1895,19 @@ Anwendung.
 (22) § 3 Abs. 4, § 11 Abs. 10, § 18 Abs. 13, § 20 Abs. 11, § 25 Abs. 8, § 33 Abs. 2 und § 35 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2022 treten mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (23) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2022 treten wie folgt in Kraft:
 - 1. § 17 Abs. 1a in der Fassung der Z 1 und § 77b treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
-- 2. § 17 Abs. 1a Z 3 2. Satz in der Fassung der Z 4 tritt mit 1. September 2025 in Kraft.
+- 2. § 17 Abs. 1a Z 3 2. Satz in der Fassung der Z 4 tritt mit 1. September 2028 in Kraft.
 (24) § 18 Abs. 14, § 42 Abs. 14 und § 73 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (25) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2023 treten wie folgt in bzw. außer Kraft:
 - 1. § 13b Abs. 1 tritt mit Ablauf des Tages der Kundmachung in Kraft,
 - 2. die Überschrift des § 44 und § 44 Abs. 1, 3 und 4 treten mit 1. September 2024 in Kraft wobei die Verordnung auf Grund der in § 44 Abs. 1 genannten Bestimmung bereits von dem der Kundmachung des Bundesgesetzesblattes BGBl. I Nr. 140/2023 folgenden Tag an erlassen werden kann,
 - 3. § 71 Abs. 2 lit. c tritt mit 1. Dezember 2023 in Kraft,
 - 4. die §§ 82i bis 82m samt Überschriften treten mit 1. Dezember 2023 außer Kraft.
+(26) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 121/2024 geänderten oder eingefügten Bestimmungen und das Außerkrafttreten der gemäß dem genannten Bundesgesetz entfallenden Bestimmungen gilt Folgendes:
+- 1. § 22 Abs. 2 lit. l, § 22 Abs. 9a, § 22a Abs. 2 Z 11, § 22b Abs. 1 Z 7, § 23b Abs. 6 Z 8, § 39 Abs. 2 Z 9, § 57b, § 70 Abs. 4 lit. e, § 72a samt Überschrift, § 77 Abs. 2 und § 82d Abs. 2 samt Überschrift treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und sind nach Maßgabe der technischen Möglichkeiten anzuwenden.
+- 2. § 34 Abs. 3 Z 1, Abs. 4 und Abs. 5 sowie § 82d Abs. 1 treten mit dem Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und finden auf abschließende Prüfungen ab dem Haupttermin 2026 Anwendung;
+- 3. § 77b samt Überschrift tritt mit Ablauf des 31. Dezember 2024 außer Kraft;
+- 4. § 35 Abs. 2 Z 2 tritt mit 1. März 2025 in Kraft;
+- 5. § 34 Abs. 5 tritt mit 1. Jänner 2030 außer Kraft.
 
 ## § 82a
 <!-- {"label":"§ 82a","id":"NOR40185164","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
@@ -1916,6 +1936,15 @@ Anwendung.
 - 3. die semestrierte Oberstufe geführt wird, in eine Schule (Schulart, Schulform oder Fachrichtung), in der die neue Oberstufe (§ 82 Abs. 5s) geführt wird, sind für diese oder diesen an der aufnehmenden Schule die Bestimmungen über die neue Oberstufe (§ 82 Abs. 5s) in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021 anzuwenden;
 - 4. die neue Oberstufe (§ 82 Abs. 5s) geführt wird, in eine Schule (Schulart, Schulform oder Fachrichtung), in der die semestrierte Oberstufe geführt wird, sind für diese oder diesen an der aufnehmenden Schule die Bestimmungen über die semestrierte Oberstufe anzuwenden und gilt § 30 Abs. 6 sinngemäß.
 (Anm.: Abs. 3 mit 31.8.2023 außer Kraft getreten)
+
+## § 82d
+<!-- {"label":"§ 82d","id":"NOR40264637","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+
+**Übergangsrecht betreffend die schülerautonome Entscheidung über die Erstellung einer vorwissenschaftlichen Arbeit an allgemein bildenden höheren Schulen**
+§ 82d. (1) Für Prüfungskandidatinnen und -kandidaten, die an einer allgemein bildenden höheren Schule bis zum Ende des Schuljahres 2024/25 zumindest erstmalig zur abschließenden Prüfung zugelassen wurden, gelten die Bestimmungen über die abschließenden Prüfungen in der Fassung vor dem Bundesgesetzblatt BGBl. I Nr. 121/2024.
+(2) Im Schuljahr 2024/25 können Schülerinnen und Schüler der letzten Schulstufe bis zum 30. September 2024 der Schulleitung schriftlich bekannt geben,
+- 1. anstelle der abschließenden Arbeit gemäß § 34 Abs. 3 Z 1 lit. b eine weitere schriftliche Klausurarbeit oder mündliche Teilprüfung ablegen zu wollen, wobei die Entscheidung gemeinsam mit den Festlegungen gemäß § 34 Abs. 4 zu treffen ist oder
+- 2. im Einvernehmen mit der betreuenden Lehrperson ein bereits festgelegtes und genehmigtes Thema für die abschließende Arbeit durch eine forschende, gestalterische oder künstlerische Arbeit gemäß § 34 Abs.3 Z 1 lit. b zu ersetzten.
 
 ## § 82e
 <!-- {"label":"§ 82e","id":"NOR40245016","since":"2022-09-01","amended_by":"BGBl. I Nr. 96/2022"} -->
