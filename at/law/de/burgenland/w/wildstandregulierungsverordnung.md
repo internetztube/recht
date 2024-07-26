@@ -13,23 +13,24 @@ language_status: "official"
 # Burgenländische Wildstandregulierungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40026045","since":"2024-01-01","amended_by":"LGBl. Nr. 89/2023"} -->
+<!-- {"label":"§ 1","id":"LBG40026782","since":"2024-07-26","amended_by":"LGBl. Nr. 48/2024"} -->
 
 **§ 1**
 **Schusszeiten und Klasseneinteilung**
 (1) Folgende jagdbare Tiere dürfen außerhalb der nachstehend angeführten Schusszeiten weder verfolgt noch gefangen noch erlegt werden:
 | 1. | Haarwild: |
 | a) | Rotwild: |
-| Hirsche der Klassen I, II, III | vom 1. August bis 31. Dezember |
-| Schmaltiere und Schmalspießer des Rotwildes | vom 1. Mai bis 31. Dezember |
-| Tiere und Nachwuchsstücke | vom 1. August bis 31. Dezember |
+| Hirsche der Klassen I, II, III | vom 15. August bis 31. Dezember |
+| Schmalspießer des Rotwildes | vom 1. Mai bis 31. Dezember |
+| Schmaltiere | vom 1. Mai bis 15. Jänner |
+| Tiere und Nachwuchsstücke | vom 1. August bis 15. Jänner |
 | b) | Rehwild: |
 | Rehböcke der Klasse I | vom 1. Mai bis 31. Oktober |
 | Rehböcke der Klasse II | vom 16. April bis 31. Oktober |
 | Schmalgeißen | vom 16. April bis 31. Dezember |
 | Rehgeißen und Nachwuchsstücke | vom 16. August bis 31. Dezember |
 | c) | Damwild: | vom 1. September bis 31. Dezember |
-| Schmaltiere des Damwildes | vom 1. Juni bis 31. Dezember |
+| Schmaltiere des Damwildes | vom 1. Mai bis 31. Dezember |
 | d) | Muffelwild | vom 1. Mai bis 31. Dezember |
 | e) | Sikawild | vom 1. September bis 31. Dezember |
 | f) | Gamswild | vom 1. August bis 31. Dezember |
@@ -78,7 +79,7 @@ language_status: "official"
 (6) Rehböcke der Klasse II und Schmalgeißen des Rehwildes können zur Verhinderung von Schäden an Weinbaukulturen in diesen bereits ab 1. April erlegt werden. Über die geplanten Abschüsse in den Weinbaukulturen ist in der Zeit von 1. April bis 15. April die Bezirksverwaltungsbehörde vorab vom zuständigen Jagdleiter in Kenntnis zu setzen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40026046","since":"2024-01-01","amended_by":"LGBl. Nr. 89/2023"} -->
+<!-- {"label":"§ 2","id":"LBG40026783","since":"2024-07-26","amended_by":"LGBl. Nr. 48/2024"} -->
 
 **§ 2**
 **Ganzjährig geschontes Wild; ganzjährig jagdbares Wild**
@@ -108,8 +109,8 @@ language_status: "official"
   - k) Tag- und Nachtgreifvögel
   - l) Kolkrabe
   - m) Eichelhäher
-  - n) Aaskrähe
-  - o) Elster
+  - n) (Anm.: entfallen mit LGBl. Nr. 48/2024)
+  - o) (Anm.: entfallen mit LGBl. Nr. 48/2024)
   - p) Doppelschnepfe
   - q) Turteltaube
 (2) Folgende Tiere dürfen während des ganzen Jahres bejagt werden:
@@ -226,7 +227,7 @@ Keinesfalls dürfen in der Klasse II mehr Hirsche als in der Klasse I zum Abschu
 Abschusspläne und Abschussverfügungen für das beim Inkrafttreten der Verordnung laufende Jagdjahr behalten ihre Gültigkeit.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40026047","since":"2024-01-01","amended_by":"LGBl. Nr. 89/2023"} -->
+<!-- {"label":"§ 12","id":"LBG40026784","since":"2024-07-26","amended_by":"LGBl. Nr. 48/2024"} -->
 
 **§ 12**
 **Inkrafttreten; Außerkrafttreten**
@@ -237,6 +238,7 @@ Abschusspläne und Abschussverfügungen für das beim Inkrafttreten der Verordnu
 (5) §§ 3 und 5 in der Fassung der Verordnung LGBl. Nr. 48/2021, treten mit dem der Kundmachung folgenden Tag in Kraft.
 (6) Die Überschrift des § 10 in der Fassung der Verordnung LGBl. Nr. 48/2021 tritt am 1. Jänner 2023 in Kraft, gleichzeitig entfallen § 10 Abs. 3 bis 5.
 (7) § 1 Abs. 1 und § 2 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 89/2023 treten am 1. Jänner 2024 in Kraft.
+(8) § 1 Abs. 1 und § 2 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 48/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40019074","since":"2017-05-18"} -->
