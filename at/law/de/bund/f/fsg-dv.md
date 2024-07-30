@@ -341,7 +341,7 @@ Die Aufsicht im Rahmen der Prüfung darf nur von geeignetem Personal der jeweili
 (6) Die in § 18 Abs. 1 Z 2 bis 4 FSG genannten Ausbildungsschritte sind vor der in Z 5 genannten Schulung zu absolvieren. Nach der in § 18 Abs. 1 Z 4 FSG genannten Ausbildung ist der in § 18 Abs. 1 Z 6 FSG genannte Nachweis der Fahrzeugbeherrschung dem Kandidaten schriftlich zu bestätigen, erst danach darf die in § 18 Abs. 1 Z 5 FSG genannte Ausbildung durchgeführt werden. Kann diese Bestätigung für den Kandidaten nicht ausgestellt werden, ist die in § 18 Abs.1 Z 4 FSG genannte Ausbildung erneut zu absolvieren. Jeder Kandidat muss während der gesamten Dauer der praktischen Ausbildung gemäß § 18 Abs. 1 Z 4 und 5 FSG über ein Fahrzeug der Fahrzeugkategorie verfügen, für das er die Berechtigung erwerben möchte.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40200877","since":"2018-03-31","amended_by":"BGBl. II Nr. 58/2018"} -->
+<!-- {"label":"§ 13a","id":"NOR40264491","since":"2024-07-30","amended_by":"BGBl. II Nr. 210/2024"} -->
 
 **5. Abschnitt**
 **Zweite Ausbildungsphase**
@@ -383,10 +383,8 @@ Die Fahrten gemäß Z 1 und 3 sind im Fall der Absolvierung der Perfektionsfahrt
 - 9. Dynomentraining und 3A-Training.
 Die Perfektionsfahrt und das Gespräch sind nach Möglichkeit in Gruppen durchzuführen, deren Größe höchstens zwei Teilnehmer betragen darf. Die Dauer der Perfektionsfahrt hat insgesamt zwei Unterrichtseinheiten zu betragen, wobei auf die Fahrt und auf das Gespräch je eine Unterrichtseinheit entfallen. Nach Wahl der Teilnehmer kann die Perfektionsfahrt auch in Gruppen von bis zu vier Teilnehmern durchgeführt werden. Diesfalls hat der Umfang der Perfektionsfahrt vier Unterrichtseinheiten zu umfassen, wobei auf die Fahrt drei Unterrichtseinheiten und auf das Gespräch eine Unterrichtseinheit zu entfallen haben. Unabhängig von der gewählten Variante ist das Gespräch nach Möglichkeit auf die Pausen zwischen der Fahrt aufzuteilen. Während der Perfektionsfahrt muss vom Ausbildner zu den Teilnehmern eine Funkverbindung bestehen, mittels derer Anweisungen und Hinweise gegeben werden können. Die Teilnehmer haben die Perfektionsfahrt auf einem Motorrad zu absolvieren, zu dessen Lenken sie unbeschadet des § 4a Abs. 5 letzter Satz FSG befugt sind. Dabei sollte nach Möglichkeit unter Berücksichtigung der Fähigkeiten des Teilnehmers ein Fahrzeug der jeweils höchsten Lenkberechtigungsklasse verwendet werden, die der Betreffende besitzt. Bei der Perfektionsfahrt hat der Fahrlehrer oder Instruktor die Kandidaten auf einem einspurigen Kraftfahrzeug zu begleiten.
 (4) Die Perfektionsfahrt darf auch mit anderen als Schulfahrzeugen durchgeführt werden und ist im Rahmen des Betriebes einer Fahrschule abzuhalten. Perfektionsfahrten für die Klassen A1, A2 und A dürfen auch von Vereinen von Kraftfahrzeugbesitzern, sofern sie im Kraftfahrbeirat vertreten sind, abgehalten werden. Die Perfektionsfahrt darf nur von folgenden Personen durchgeführt werden:
-- 1. Fahrlehrer oder Fahrschullehrer im Sinne des § 7 Abs. 1 der Verordnung über die vorgezogene Lenkberechtigung für die Klasse B (FSG-VBV, BGBl. II Nr. 54/1999 in der Fassung BGBl. II Nr. 496/2002)
-- 2. Fahrlehrer, die folgende Voraussetzungen erfüllen:
-  - a. eine mindestens einjährige praktische Tätigkeit als Fahrlehrer und
-  - b. die Absolvierung einer Schulung im Ausmaß von acht Stunden (wovon sechs Stunden auf die fachspezifischen Inhalte und gesetzlichen Grundlagen und zwei Stunden auf die psychologischen Grundlagen zur Gesprächsführung, die auch in Gruppen von bis zu drei Teilnehmern durchgeführt werden können, entfallen) absolviert haben
+- 1. Fahrlehrer oder Fahrschullehrer, die das Moderatorenseminar im Rahmen der theoretischen Abschlussausbildung gemäß § 64c Abs. 3 Z 6 (Anlage 10d Kapitel 1 Abschnitt 6) KDV 1967 absolviert haben,
+- 2. Fahrlehrer und Fahrschullehrer, die nach der bis zum Inkrafttreten des § 13a in der Fassung der Verordnung BGBl. II Nr. 210/2024 geltenden Rechtslage berechtigt waren, die Perfektionsfahrt durchzuführen, dürfen diese auch weiterhin durchführen. Fahrlehrer und Fahrschullehrer, die noch nicht berechtigt sind, die Perfektionsfahrt durchzuführen, dürfen diese durchführen, wenn sie das Moderatoren-Seminar im Ausmaß von 12 UE im Rahmen der theoretischen Abschlussausbildung gemäß § 64c Abs. 3 Z 6 KDV 1967 in einer ermächtigten Ausbildungsstätte absolviert haben,
 - 3. besonders geeignete Instruktoren für die Klasse A gemäß § 4a Abs. 6 FSG.
 (4a) Die Instruktoren haben während der Perfektionsfahrt eine Bestätigung der Feststellung ihrer Eignung gemäß § 4a Abs. 6 FSG der durchführenden Stelle mitzuführen und auf Verlangen den gemäß § 35 Abs. 2 FSG zuständigen Organen zur Überprüfung auszuhändigen. Diese hat zu enthalten:
 - 1. die Bezeichnung der durchführenden Stelle,
@@ -585,7 +583,7 @@ Die Kursbesuchsbestätigung hat Ort und Datum der Absolvierung des Verkehrscoach
 In diesen Preisen sind alle Zuschläge enthalten („Inklusivpreise“). Im Fall von fremdsprachigen Kursteilnehmern kann von der organisierenden Institution ein Dolmetscher beigezogen werden. Die Kosten dafür sind von dem oder den Kursteilnehmern zu tragen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40228845","since":"2020-12-18","amended_by":"BGBl. II Nr. 570/2020"} -->
+<!-- {"label":"§ 16","id":"NOR40264494","since":"2024-07-30","amended_by":"BGBl. II Nr. 210/2024"} -->
 
 **VIII. Abschnitt**
 **Inkrafttreten**
@@ -610,6 +608,7 @@ Führerscheine, die nicht dem § 1 und dem Muster der Anlage 1 in der Fassung BG
 (16) § 9 Abs. 1 in der Fassung BGBl. II Nr. 88/2019 tritt mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
 (17) § 4 und § 9 Abs. 1 in der Fassung BGBl. II Nr. 237/2020 treten am 1. Juli 2020 in Kraft.
 (18) § 6 Abs. 2, § 7 Abs. 1 und § 9 Abs. 1 in der Fassung BGBl. II Nr. 570/2020 treten am 1. Jänner 2021 in Kraft; zugleich tritt § 2 Abs. 4 Z 112 und 113 außer Kraft.
+(19) § 2 Abs. 4, § 4, § 9 Abs. 1, § 11 Abs. 3, § 13e Abs. 3, § 15 Abs. 6 und die Anlagen 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 210/2024, treten am 1. August 2024 in Kraft. § 13a Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 210/2024 tritt mit Ablauf des Tages der Kundmachung der genannten Verordnung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40156576","since":"2013-11-01","amended_by":"BGBl. II Nr. 290/2013"} -->
