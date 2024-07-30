@@ -174,10 +174,11 @@ Die Namen der Psychologen, die eine Aus- und Weiterbildung gemäß Z 2 absolvier
 § 12. Ermächtigte Einrichtungen, die bereits vor In-Kraft-Treten dieser Verordnung zur Durchführung von Nachschulungen ermächtigt waren, dürfen diese Tätigkeit bis zu sechs Monate nach In-Kraft-Treten dieser Verordnung weiterhin ausüben. Innerhalb dieser Frist haben sie beim Bundesministerium für Verkehr, Innovation und Technologie einen Antrag auf Ermächtigung gemäß § 6 einzubringen, widrigenfalls die weitere Ausübung der Tätigkeit unzulässig ist. Wurde der Antrag innerhalb der genannten Frist eingebracht, darf die Tätigkeit bis zu zwei Jahre nach In-Kraft-Treten der Verordnung weiterhin ausgeübt werden. Wurde bis zu diesem Zeitpunkt eine Ermächtigung gemäß § 6 nicht erteilt, ist die bisherige Ermächtigung erloschen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40238694","since":"2021-10-30","amended_by":"BGBl. II Nr. 452/2021"} -->
+<!-- {"label":"§ 13","id":"NOR40264486","since":"2024-07-30","amended_by":"BGBl. II Nr. 208/2024"} -->
 
 **In-Kraft-Treten und Aufhebung**
 § 13. (1) Diese Verordnung tritt mit 1. Oktober 2002 in Kraft.
 (2) § 5 Abs. 7 zweiter Satz tritt mit 1. Jänner 2003 in Kraft.
 (3) Mit In-Kraft-Treten dieser Verordnung treten die §§ 29a bis 29c der Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 399 idF BGBl. II Nr. 414/2001, außer Kraft.
 (4) § 5 Abs. 2 in der Fassung BGBl. II Nr. 452/2021 tritt am 1. Dezember 2021 in Kraft.
+(5) § 6 Abs. 1, § 7 Abs. 1, § 9 Abs. 2, § 10 Abs. 2 und 3, § 11 sowie und § 12 in der Fassung der Verordnung BGBl. II Nr. 208/2024 treten am 1. August 2024 in Kraft.
