@@ -254,27 +254,44 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 (5) Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der Präsident des Disziplinarrats. Ist hievon der Präsident des Disziplinarrats selbst betroffen, so entscheidet der Präsident des Obersten Gerichtshofs. Gegen diese Entscheidungen ist ein Rechtsmittel nicht zulässig. Nach Beginn der mündlichen Verhandlung entscheidet der erkennende Senat (§ 30) durch Beschluß, gegen den ein abgesondertes Rechtsmittel nicht zulässig ist.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40154436","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
+<!-- {"label":"§ 27","id":"NOR40263837","since":"2024-08-01","amended_by":"BGBl. I Nr. 93/2024"} -->
 
-§ 27. (1) Beantragt der Kammeranwalt die Bestellung eines Untersuchungskommissärs, so hat der Präsident, wenn nicht nach § 29 vorgegangen wird, ein Mitglied des Disziplinarrats als Untersuchungskommissär zu bestellen und hievon den Beschuldigten unter Bekanntgabe der wesentlichen Verdachtsgründe sowie den Kammeranwalt zu verständigen. Mit der Bestellung des Untersuchungskommissärs kann der Präsident anordnen, dass die gegen einen Rechtsanwalt und einen Rechtsanwaltsanwärter wegen der Beteiligung an demselben Disziplinarvergehen anhängigen Disziplinarverfahren gemeinsam geführt werden. Der Anzeiger ist von der Anordnung einer Untersuchung zu benachrichtigen.
+§ 27. (1) Beantragt der Kammeranwalt die Bestellung eines Untersuchungskommissärs, so hat der Präsident, wenn nicht nach § 27a oder § 29 vorgegangen wird, ein Mitglied des Disziplinarrats als Untersuchungskommissär zu bestellen und hievon den Beschuldigten unter Bekanntgabe der wesentlichen Verdachtsgründe sowie den Kammeranwalt zu verständigen. Mit der Bestellung des Untersuchungskommissärs kann der Präsident anordnen, dass die gegen einen Rechtsanwalt und einen Rechtsanwaltsanwärter wegen der Beteiligung an demselben Disziplinarvergehen anhängigen Disziplinarverfahren gemeinsam geführt werden. Der Anzeiger ist von der Anordnung einer Untersuchung zu benachrichtigen.
 (2) Der Untersuchungskommissär hat die erforderlichen Erhebungen zu pflegen und dem Beschuldigten Gelegenheit zur Stellungnahme zu geben. Er kann den Beschuldigten und Zeugen vernehmen, Sachverständige beiziehen und Augenscheine vornehmen.
 (3) Rechtsanwälte und Rechtsanwaltsanwärter sind zur Zeugenaussage vor dem Untersuchungskommissär verpflichtet; andere Personen können hiezu nicht verhalten werden. Die Beeidigung von Zeugen und Sachverständigen durch den Untersuchungskommissär ist unzulässig.
 (4) Der Untersuchungskommissär kann um die Vornahme von Vernehmungen oder anderen Erhebungen auch die jeweils zuständige Staatsanwaltschaft um Rechtshilfe ersuchen. Dieses hat hiebei nach den Bestimmungen der Strafprozeßordnung vorzugehen. Zu Vernehmungen, Befundaufnahmen und zur Vornahme eines Augenscheins sind der Untersuchungskommissär, der Kammeranwalt, der Beschuldigte und dessen Verteidiger zu laden. Diesen Personen steht das Fragerecht nach der Strafprozeßordnung zu.
 (5) Dem Beschuldigten, seinem Verteidiger sowie dem Kammeranwalt steht das Recht auf Akteneinsicht zu. Ausgenommen von der Akteneinsicht sind die Entwürfe des Untersuchungskommissärs und Beratungsprotokolle. Gegen die Verweigerung der Akteneinsicht ist ein abgesondertes Rechtsmittel nicht zulässig.
 
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR40263847","since":"2024-08-01","amended_by":"BGBl. I Nr. 93/2024"} -->
+
+§ 27a. (1) Auf Antrag des Kammeranwalts oder von Amts wegen kann der Präsident anstelle der Bestellung eines Untersuchungskommissärs eine Disziplinarstrafe (Abs. 3) ohne Durchführung eines weiteren Verfahrens durch disziplinarrechtliche Strafverfügung verhängen, wenn
+- 1. der Beschuldigte nachweislich Gelegenheit hatte, sich zu den erhobenen Vorwürfen und den dazu bekanntgewordenen Verdachtsgründen und Umständen zu äußern,
+- 2. die vorliegenden Informationen in Verbindung mit der Verantwortung des Beschuldigten zur Beurteilung aller für die Schuld- und Straffrage entscheidenden Umstände ausreichen und
+- 3. der Beschuldigte nach Kenntnis der erhobenen Vorwürfe und einer an ihn ergangenen Mitteilung, dass gegebenenfalls mit disziplinarrechtlicher Strafverfügung vorgegangen werden wird, nicht innerhalb von acht Tagen ab Zustellung der Mitteilung ausdrücklich die Durchführung eines weiteren Verfahrens verlangt hat.
+(2) Die disziplinarrechtliche Strafverfügung hat die als erwiesen angenommenen Tatsachen in gedrängter Darstellung, die Aussprüche nach § 38 Abs. 2 und die für die Strafbemessung maßgeblichen Umstände (§ 16 Abs. 6) in Schlagworten zu enthalten. Ferner hat mit der disziplinarrechtlichen Strafverfügung eine Information über das Recht, einen Einspruch zu erheben mit dem deutlichen Hinweis zu erfolgen, dass die Strafverfügung mit allen Wirkungen einer Verurteilung in Rechtskraft übergehen und im Fall der Verurteilung zu einer Geldbuße vollstreckt werden würde, falls ein solcher nicht oder nicht rechtzeitig erhoben wird.
+(3) Mit einer disziplinarrechtlichen Strafverfügung darf nur die Disziplinarstrafe des schriftlichen Verweises oder einer Geldbuße bis zum Betrag von 10 000 Euro verhängt werden; § 16 Abs. 2 zweiter Satz ist anwendbar. Mit der disziplinarrechtlichen Strafverfügung ist dem Beschuldigten gleichzeitig die Zahlung eines Pauschalkostenbeitrags von 300 Euro aufzutragen.
+(4) Die Verhängung einer Zusatzstrafe (§ 16 Abs. 5 zweiter Satz) durch disziplinarrechtliche Strafverfügung ist nicht zulässig. Gleiches gilt für die Verhängung einer Zusatzstrafe zu einer mit disziplinarrechtlicher Strafverfügung verhängten Disziplinarstrafe.
+(5) Die disziplinarrechtliche Strafverfügung ist dem Beschuldigten, dem Kammeranwalt und der Oberstaatsanwaltschaft zuzustellen. Für die Zustellung an den Beschuldigten gilt § 44.
+(6) Gegen die disziplinarrechtliche Strafverfügung kann der Beschuldigte, der Kammeranwalt und unter der Voraussetzung des § 47 Z 3 die Oberstaatsanwaltschaft binnen vier Wochen ab Zustellung schriftlich beim Disziplinarrat Einspruch erheben. Dieser Einspruch bedarf keiner Begründung und bewirkt im Fall seiner Zulässigkeit das Außerkrafttreten der disziplinarrechtlichen Strafverfügung samt Kostenausspruch.
+(7) Der Einspruch ist durch den Präsidenten als unzulässig zurückzuweisen, wenn er verspätet ist oder von einer Person eingebracht wurde, der der Einspruch nicht zukommt oder die auf ihn verzichtet hat. Gegen diesen Beschluss steht die Beschwerde (§ 46) an den Obersten Gerichtshof zu.
+(8) Im Fall eines zulässigen Einspruchs hat der Präsident einen Untersuchungskommissär zu bestellen (§ 27 Abs. 1).
+(9) Wird ein Einspruch nicht erhoben oder ein solcher als unzulässig zurückgewiesen, so steht die disziplinarrechtliche Strafverfügung einem verurteilenden Disziplinarerkenntnis gleich und ist im Fall der Verurteilung zu einer Geldbuße zu vollstrecken.
+
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40154437","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
+<!-- {"label":"§ 28","id":"NOR40263838","since":"2024-08-01","amended_by":"BGBl. I Nr. 93/2024"} -->
 
 § 28. (1) Nach Abschluß der Untersuchung hat der Präsident des Disziplinarrats einen Senat zu bestellen, dem der Untersuchungskommissär als Mitglied anzugehören hat. Der Untersuchungskommissär hat dem Senat einen Bericht über das Ergebnis der Erhebungen und einen Entwurf für den zu fassenden Beschluß vorzulegen. Der Senat hat nach Anhörung des Kammeranwalts durch Beschluß zu erkennen, ob Grund zu einer Disziplinarbehandlung des Beschuldigten in mündlicher Verhandlung vorliegt. Bei der Beratung und Abstimmung des Senats darf der Kammeranwalt nicht anwesend sein.
 (2) Der Beschluß, daß Grund zur Disziplinarbehandlung in mündlicher Verhandlung vorliegt (Einleitungsbeschluß), hat unter Angabe der näheren Umstände die Tathandlungen, deren der Beschuldigte verdächtigt wird, anzuführen. Mit dem Einleitungsbeschluss kann der zuständige Senat auch anordnen, dass die gegen einen Rechtsanwalt und einen Rechtsanwaltsanwärter wegen der Beteiligung an demselben Disziplinarvergehen anhängigen Disziplinarverfahren gemeinsam geführt werden. Der Beschluß ist dem Beschuldigten und dem Kammeranwalt zuzustellen. Gegen diesen Beschluß ist ein Rechtsmittel nicht zulässig.
+(2a) Anstelle der Erlassung eines Einleitungsbeschlusses kann der Senat bei Vorliegen der Voraussetzungen nach § 27a Abs. 1 und 3 ohne Durchführung eines weiteren Verfahrens eine Disziplinarstrafe durch disziplinarrechtliche Strafverfügung verhängen. § 27a Abs. 2 bis 5 ist anzuwenden, wobei sich die Höhe des dem Beschuldigten zum Ersatz aufzutragenden Pauschalkostenbeitrags diesfalls auf 500 Euro beläuft. Wird gegen eine solche disziplinarrechtliche Strafverfügung von einer der in § 27a Abs. 6 genannten Parteien binnen vier Wochen nach Zustellung schriftlich ein nicht weiter zu begründender Einspruch erhoben, so tritt die disziplinarrechtliche Strafverfügung samt Kostenausspruch außer Kraft, wobei der Spruch der außer Kraft getretenen disziplinarrechtlichen Strafverfügung als Einleitungsbeschluss gilt und als solcher weiter behandelt wird. Davon sind die Parteien mit der disziplinarrechtlichen Strafverfügung zu informieren. Wird gegen die disziplinarrechtliche Strafverfügung kein Einspruch erhoben oder wird ein solcher entsprechend § 27a Abs. 7 als unzulässig zurückgewiesen, so gilt § 27 Abs. 9.
 (3) Der Beschluß, daß kein Grund zur Disziplinarbehandlung vorliegt (Einstellungsbeschluß), ist dem Beschuldigten, dem Kammeranwalt und der Oberstaatsanwaltschaft zuzustellen. Eine Abschrift dieses Beschlusses ist dem Ausschuß der Rechtsanwaltskammer zu übermitteln. Der Anzeiger ist nach Rechtskraft von dem Ergebnis zu verständigen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40152992","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 29","id":"NOR40263839","since":"2024-08-01","amended_by":"BGBl. I Nr. 93/2024"} -->
 
 § 29. (1) Erachtet der Präsident, daß die Anzeige schon vom Kammeranwalt zurückzulegen gewesen wäre (§ 22 Abs. 2) oder das Disziplinarvergehen nach § 3 nicht zu verfolgen ist, so kann er die Anzeige sogleich einem von ihm zu bestellenden Senat vorlegen, der aus dem Präsidenten oder einem Vizepräsidenten als Vorsitzendem und zwei weiteren Mitgliedern des Disziplinarrats zu bestehen hat; die Bestellung eines Untersuchungskommissärs entfällt.
-(2) Findet der Senat nach Anhörung des Kammeranwalts, daß die Voraussetzungen des Abs. 1 vorliegen, so hat er die Anzeige zurückzulegen (Rücklegungsbeschluß). Dieser Beschluß ist dem Kammeranwalt zuzustellen, der dagegen innerhalb von vier Wochen Beschwerde an den Obersten Gerichtshof erheben kann. Wird keine Beschwerde erhoben, so ist in sinngemäßer Anwendung des § 28 Abs. 3 vorzugehen.
-(3) Findet der Senat, daß die Voraussetzungen des Abs. 1 nicht vorliegen oder erhebt der Kammeranwalt gegen den Rücklegungsbeschluß Beschwerde, so hat der Präsident gemäß § 27 Abs. 1 vorzugehen.
+(2) Kommt der Senat nach Anhörung des Kammeranwalts zum Ergebnis, dass die Voraussetzungen des Abs. 1 vorliegen, so hat er die Anzeige zurückzulegen (Rücklegungsbeschluss). Dieser Beschluss ist dem Beschuldigten, dem Kammeranwalt und der Oberstaatsanwaltschaft zuzustellen, eine Abschrift des Beschlusses ist dem Ausschuss der Rechtsanwaltskammer zuzustellen. Gegen den Rücklegungsbeschluss können der Kammeranwalt und unter der Voraussetzung des § 47 Z 3 die Oberstaatsanwaltschaft Beschwerde an den Obersten Gerichtshof erheben. Wird keine Beschwerde erhoben, so sind der Beschuldigte von der Rechtskraft des Rücklegungsbeschlusses sowie der Anzeiger von diesem Ergebnis zu verständigen.
+(3) Findet der Senat, daß die Voraussetzungen des Abs. 1 nicht vorliegen oder wird einer Beschwerde gegen den Rücklegungsbeschluss Folge gegeben, so hat der Präsident gemäß § 27 Abs. 1 vorzugehen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12035271","since":"1991-01-01"} -->
@@ -331,22 +348,31 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 (2) Wird der Beschuldigte eines Disziplinarvergehens schuldig erkannt, so ist im Erkenntnis ausdrücklich auszusprechen, welche Pflichten seines Berufes er verletzt oder welche Beeinträchtigung der Ehre oder des Ansehens des Standes er durch sein Verhalten begangen hat. Außerdem hat ein solches Erkenntnis auszusprechen, welche Disziplinarstrafe verhängt wird und daß der Beschuldigte die Kosten des Disziplinarverfahrens ganz oder zum Teil zu ersetzen hat.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12035281","since":"1991-01-01"} -->
+<!-- {"label":"§ 40","id":"NOR40263840","since":"2024-08-01","amended_by":"BGBl. I Nr. 93/2024"} -->
 
-§ 40. Das Erkenntnis ist samt dessen wesentlichen Gründen sogleich zu verkünden; je eine Ausfertigung samt Entscheidungsgründen sowie je eine Abschrift des Verhandlungsprotokolls sind ehestens dem Beschuldigten, dem Kammeranwalt und der Oberstaatsanwaltschaft zuzustellen. Eine Ausfertigung des Erkenntnisses ist dem Ausschuß der Rechtsanwaltskammer zu übermitteln. Der Anzeiger ist nach Rechtskraft des Erkenntnisses zu verständigen, hinsichtlich welcher der von ihm angezeigten Tathandlungen und aus welchen, in gedrängter Form darzulegenden Gründen der Rechtsanwalt freigesprochen oder schuldig erkannt wurde.
+§ 40. (1) Das Erkenntnis ist samt dessen wesentlichen Gründen sogleich zu verkünden. Eine Ausfertigung der Verhandlungsniederschrift (§ 42) ist ehestens dem Beschuldigten, dem Kammeranwalt, der Oberstaatsanwaltschaft und dem Ausschuss der Rechtsanwaltskammer zuzustellen.
+(2) Innerhalb von 14 Tagen nach der Zustellung der Verhandlungsniederschrift können der Beschuldigte, der Kammeranwalt oder unter der Voraussetzung des § 47 Z 3 die Oberstaatsanwaltschaft schriftlich Berufung gegen das Erkenntnis anmelden.
+(3) Das Erkenntnis einschließlich sämtlicher Entscheidungsgründe ist ehestens auszufertigen und den Beteiligten nach Abs. 2 zuzustellen. Unterbleibt eine Berufungsanmeldung oder wird eine solche zurückgezogen und wurde der Beschuldigte freigesprochen oder gegen diesen eine Disziplinarstrafe nach § 16 Abs. 1 Z 1 oder Z 2 erster Fall verhängt, so kann das Erkenntnis in gekürzter Form ausgefertigt werden. Die gekürzte Erkenntnisausfertigung hat
+- 1. die Bezeichnung des Disziplinarrats und die Namen der Senatsmitglieder und des Kammeranwalts,
+- 2. den Namen des Beschuldigten,
+- 3. den Spruch des Erkenntnisses,
+- 4. im Fall einer Verurteilung die als erwiesen angenommenen Tatsachen in gedrängter Darstellung und die für die Strafbemessung maßgeblichen Umstände (§ 16 Abs. 6) in Schlagworten und
+- 5. im Fall eines Freispruchs eine gedrängte Darstellung der dafür maßgeblichen Gründe
+zu enthalten.
+(4) Der Anzeiger ist nach Rechtskraft des Erkenntnisses zu verständigen, hinsichtlich welcher der von ihm angezeigten Tathandlungen und aus welchen, in gedrängter Form darzulegenden Gründen der Frei- oder Schuldspruch erfolgte.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40221858","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
+<!-- {"label":"§ 41","id":"NOR40263841","since":"2024-08-01","amended_by":"BGBl. I Nr. 93/2024"} -->
 
 § 41. (1) Nach Rechtskraft des Disziplinarerkenntnisses ist die Höhe der vom Beschuldigten zu ersetzenden Kosten (Pauschalkosten und Barauslagen) vom Vorsitzenden des Senats mit Beschluß festzusetzen.
-(2) Die Pauschalkosten sind nach Maßgabe des Umfangs und des Ausgangs des Verfahrens unter Vermeidung unbilliger Härten zu bemessen; sie dürfen 5 vH des im § 16 Abs. 1 Z 2 erster Fall genannten Betrags nicht übersteigen.
+(2) Die Pauschalkosten sind nach Maßgabe des Umfangs und des Ausgangs des Verfahrens unter Vermeidung unbilliger Härten zu bemessen; sie dürfen 10 vH des im § 16 Abs. 1 Z 2 erster Fall genannten Betrags nicht übersteigen.
 (3) Die Barauslagen des Disziplinarverfahrens erster und zweiter Instanz hat die Rechtsanwaltskammer am Sitz des Disziplinarrats vorläufig zu tragen.
 (4) Wird der Beschuldigte freigesprochen oder sind die Verfahrenskosten uneinbringlich, so hat die Rechtsanwaltskammer, die die Barauslagen vorläufig getragen hat, diese endgültig zu tragen, in den Fällen der §§ 6 und 25 jedoch diejenige, in deren Liste der Rechtsanwalt eingetragen ist.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12035283","since":"1991-01-01"} -->
+<!-- {"label":"§ 42","id":"NOR40263842","since":"2024-08-01","amended_by":"BGBl. I Nr. 93/2024"} -->
 
-§ 42. (1) Über die mündliche Verhandlung ist eine Niederschrift aufzunehmen, der die Namen der Senatsmitglieder, des Schriftführers, des Kammeranwalts, des Beschuldigten, seines Verteidigers und seiner Vertrauenspersonen sowie der wesentliche Verlauf der Verhandlung zu entnehmen sind. Die Verwendung von Schallträgern ist zulässig.
+§ 42. (1) Über die mündliche Verhandlung ist eine Niederschrift aufzunehmen, der die Namen der Senatsmitglieder, des Schriftführers, des Kammeranwalts, des Beschuldigten, seines Verteidigers und seiner Vertrauenspersonen sowie der wesentliche Verlauf der Verhandlung, der Spruch des Erkenntnisses und die für die Strafbemessung maßgeblichen Umstände zu entnehmen sein müssen. Die Verwendung von Schallträgern ist zulässig.
 (2) Die Niederschrift ist vom Vorsitzenden und vom Schriftführer zu unterzeichnen.
 
 ## § 43
@@ -367,11 +393,11 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 (2) Der bestellte Rechtsanwalt ist verpflichtet, das Interesse des Abwesenden in dieser Disziplinarsache mit allen dem Beschuldigten zustehenden Rechten zu wahren. Zustellungen im Verfahren sind solange an ihn mit Rechtswirksamkeit für den Beschuldigten vorzunehmen, bis dieser seinen Aufenthalt im Inland bekanntgibt oder einen Verteidiger bestellt.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40152994","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 46","id":"NOR40263843","since":"2024-08-01","amended_by":"BGBl. I Nr. 93/2024"} -->
 
 **Sechster Abschnitt**
 **Rechtsmittelverfahren**
-§ 46. Erkenntnisse des Disziplinarrats können mit dem Rechtsmittel der Berufung, Beschlüsse, auch solche über die Höhe der Kosten nach § 41, mit dem Rechtsmittel der Beschwerde angefochten werden. Zur Entscheidung über die Rechtsmittel ist der Oberste Gerichtshof berufen.
+§ 46. Erkenntnisse des Disziplinarrats können mit dem Rechtsmittel der Berufung, Beschlüsse, auch solche über die Höhe der Kosten nach § 41, mit dem Rechtsmittel der Beschwerde angefochten werden. Berufung kann nur erhoben werden, wenn der Berufungswerber eine solche zuvor angemeldet hat (§ 40 Abs. 2). Sofern nicht mit einer Zurückweisung nach § 48 Abs. 1a vorzugehen ist, ist der Oberste Gerichtshof zur Entscheidung über die Rechtsmittel berufen.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12035288","since":"1991-01-01"} -->
@@ -382,10 +408,11 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 - 3. der Oberstaatsanwaltschaft, in deren Sprengel der Disziplinarrat seinen Sitz hat, jedoch nur bei einem Disziplinarvergehen, durch das Berufspflichten verletzt wurden.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40152995","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 48","id":"NOR40263844","since":"2024-08-01","amended_by":"BGBl. I Nr. 93/2024"} -->
 
 § 48. (1) Die Berufung oder die Beschwerde ist binnen vier Wochen nach Zustellung der Entscheidung bei dem Disziplinarrat, der sie gefällt hat, schriftlich in dreifacher Ausfertigung einzubringen.
-(2) Je eine Ausfertigung des Rechtsmittels ist den anderen zur Erhebung eines Rechtsmittels Berechtigten zuzustellen, die hiezu binnen vier Wochen eine schriftliche Äußerung abgeben können. Nach Einlangen aller Äußerungen oder nach Fristablauf sind die Akten dem Obersten Gerichtshof vorzulegen.
+(1a) Das Rechtsmittel ist durch den Präsidenten des Disziplinarrats als unzulässig zurückzuweisen, wenn es verspätet ist oder von einer Person eingebracht wurde, der das Rechtsmittel nicht zukommt oder die auf dieses verzichtet hat. Gegen diesen Beschluss steht die Beschwerde an den Obersten Gerichtshof zu.
+(2) Sofern nicht nach Abs. 1a vorgegangen wird, ist je eine Ausfertigung des Rechtsmittels den anderen zur Erhebung eines Rechtsmittels Berechtigten zuzustellen, die hierzu binnen vier Wochen eine schriftliche Äußerung abgeben können. Nach Einlangen aller Äußerungen oder nach Fristablauf sind die Akten dem Obersten Gerichtshof vorzulegen.
 (3) Für die Akteneinsicht der im § 47 Genannten sowie der Generalprokuratur gilt § 31 Abs. 3 sinngemäß.
 
 ## § 49
@@ -546,6 +573,11 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 
 § 76. (1) Der Rechtsanwalt kann die Feststellung beantragen, daß seine Verurteilung getilgt ist. Dieser Antrag ist beim Disziplinarrat einzubringen, der darüber mit Beschluß zu entscheiden hat. Dieser Beschluß ist dem Antragsteller sowie dem Kammeranwalt zuzustellen und dem Ausschuß der Rechtsanwaltskammer mitzuteilen.
 (2) Gegen diesen Beschluß steht dem Antragsteller und dem Kammeranwalt das Rechtsmittel der Beschwerde nach Maßgabe der Bestimmungen des sechsten Abschnitts dieses Bundesgesetzes zu.
+
+## § 76a
+<!-- {"label":"§ 76a","id":"NOR40263848","since":"2024-08-01","amended_by":"BGBl. I Nr. 93/2024"} -->
+
+§ 76a. Disziplinarakten sind 30 Jahre nach Ablauf des Jahres, in dessen Verlauf in der Disziplinarsache die letzte Verfügung erging, auszuscheiden. Gewährung von Akteneinsicht, Aushebung und Übersendung zur Akteneinsicht gelten nicht als Verfügung in diesem Sinne. Im Fall des Ablebens der vom Verfahren betroffenen Person können Disziplinarakten früher ausgeschieden werden, wenn seit dem Tod der Person drei Jahre vergangen sind.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12040935","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
