@@ -315,7 +315,7 @@ aufzuheben.
 (2) Das Bezirksgericht entscheidet durch Einzelrichter.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40235963","since":"2021-09-01","amended_by":"BGBl. I Nr. 159/2021"} -->
+<!-- {"label":"§ 31","id":"NOR40263192","since":"2024-08-01","amended_by":"BGBl. I Nr. 96/2024"} -->
 
 **Landesgericht**
 § 31. (1) Dem Einzelrichter des Landesgerichts obliegt im Ermittlungsverfahren
@@ -324,7 +324,8 @@ aufzuheben.
 - 3. die Entscheidung über Einsprüche wegen behaupteter Verletzung eines subjektiven Rechts durch die Staatsanwaltschaft oder die Kriminalpolizei (§§ 106 und 107),
 - 4. die Entscheidung über Anträge auf Einstellung des Ermittlungsverfahrens (§ 108),
 - 5. die Überprüfung der Höchstdauer des Ermittlungsverfahrens (§ 108a),
-- 6. das Verfahren zur Entscheidung über Anträge auf Anordnungen zur Ausforschung des Beschuldigten (§ 71 Abs. 1 zweiter Satz).
+- 6. das Verfahren zur Entscheidung über Anträge auf Anordnungen zur Ausforschung des Beschuldigten (§ 71 Abs. 1 zweiter Satz),
+- 7. die Bestimmung des Beitrages zu den Kosten der Verteidigung im Ermittlungsverfahren (§ 196a).
 (2) Dem Landesgericht als Geschworenengericht obliegt das Hauptverfahren wegen
 - 1. Straftaten, die mit lebenslanger oder einer Freiheitsstrafe bedroht sind, deren Untergrenze mehr als fünf Jahre und deren Obergrenze mehr als zehn Jahre beträgt,
 - 2. des Verbrechens der Überlieferung an eine ausländische Macht (§ 103 StGB),
@@ -387,7 +388,7 @@ aufzuheben.
 (2) Nach den Bestimmungen der §§ 31 und 32 entscheidet das Landesgericht durch Einzelrichter oder als Geschworenen- und Schöffengericht. § 213 Abs. 6 zweiter und dritter Satz sind nicht anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40124596","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 33","id":"NOR40263194","since":"2024-08-01","amended_by":"BGBl. I Nr. 96/2024"} -->
 
 **Oberlandesgericht**
 § 33. (1) Dem Oberlandesgericht obliegt die Entscheidung
@@ -397,7 +398,7 @@ aufzuheben.
 - 4. über den Einspruch gegen die Anklageschrift (§ 212),
 - 5. über Kompetenzkonflikte und Delegierungen (§§ 38 und 39) und
 - 6. in Fällen, in denen es auf Grund besonderer Vorschriften zuständig ist.
-(2) Der Einzelrichter des Oberlandesgerichts entscheidet über Beschwerden gegen Entscheidungen über den Pauschalkostenbeitrag gemäß § 196 Abs. 2, über die Kosten des Strafverfahrens nach dem 18. Hauptstück und über die Bestimmung der Gebühren der Sachverständigen und Dolmetscher nach dem GebAG. In den übrigen Fällen entscheidet das Oberlandesgericht durch einen Senat von drei Richtern.
+(2) Der Einzelrichter des Oberlandesgerichts entscheidet über Beschwerden gegen Entscheidungen über den Pauschalkostenbeitrag gemäß § 196 Abs. 2, über den Betrag zu den Kosten der Verteidigung im Ermittlungsverfahren gemäß § 196a, über die Kosten des Strafverfahrens nach dem 18. Hauptstück und über die Bestimmung der Gebühren der Sachverständigen und Dolmetscher nach dem GebAG. In den übrigen Fällen entscheidet das Oberlandesgericht durch einen Senat von drei Richtern.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40050493","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -2291,6 +2292,17 @@ ist überdies der Rechtsschutzbeauftragte unter Anführung des Grundes der Einst
 (2) Anträge, die verspätet oder von einer nicht berechtigten Person eingebracht wurden, bereits rechtskräftig erledigt sind oder den Voraussetzungen des § 195 nicht entsprechen, hat das Gericht als unzulässig zurückzuweisen und im Übrigen in der Sache zu entscheiden. Wird ein Antrag zurück- oder abgewiesen, so ist die Zahlung eines Pauschalkostenbeitrags von 90 Euro aufzutragen. Haben mehrere Opfer wegen derselben Handlung erfolglos eine Fortführung beantragt, so haften sie für den Pauschalkostenbeitrag zur ungeteilten Hand. Minderjährigen Opfern und dem Rechtsschutzbeauftragten ist in keinem Fall ein Pauschalkostenbeitrag aufzuerlegen. § 391 gilt sinngemäß.
 (3) Gibt das Gericht dem Antrag statt, so hat die Staatsanwaltschaft das Verfahren fortzuführen.
 
+## § 196a
+<!-- {"label":"§ 196a","id":"NOR40263198","since":"2024-08-01","amended_by":"BGBl. I Nr. 96/2024"} -->
+
+**Beitrag zu den Kosten der Verteidigung im Ermittlungsverfahren**
+§ 196a. (1) Wird ein Ermittlungsverfahren gemäß § 108 oder § 190 eingestellt, so hat der Bund dem Beschuldigten auf Antrag einen Beitrag zu den Kosten der Verteidigung zu leisten. Der Beitrag umfasst die nötig gewesenen und vom Beschuldigten bestrittenen baren Auslagen und außer im Fall des § 61 Abs. 2 auch einen Beitrag zu den Kosten des Verteidigers, dessen sich der Beschuldigte bedient. Der Beitrag ist unter Bedachtnahme auf den Umfang der Ermittlungen, die Komplexität der zu lösenden Tat- und Rechtsfragen und das Ausmaß des notwendigen oder zweckmäßigen Einsatzes des Verteidigers festzusetzen. Er darf den Betrag von 6 000 Euro nicht übersteigen.
+(2) Das Höchstmaß des Beitrags kann bei Verfahren, die durch außergewöhnlichen Umfang oder besondere Komplexität gekennzeichnet sind, sowie im Falle der Überschreitung der Höchstdauer des Ermittlungsverfahrens (§ 108a Abs. 1) um die Hälfte überschritten und im Falle extremen Umfangs des Verfahrens auf das Doppelte erhöht werden.
+(3) Der Ersatzanspruch ist ausgeschlossen, soweit der Beschuldigte den das Verfahren begründenden Verdacht vorsätzlich herbeigeführt hat oder das Verfahren lediglich deshalb beendet worden ist, weil er die Tat im Zustand der Zurechnungsunfähigkeit begangen hat oder weil die Ermächtigung zur Strafverfolgung zurückgenommen worden ist. Der Ersatzanspruch steht auch dann nicht zu, wenn die Strafbarkeit aus Gründen entfällt, die erst nach Beginn des Strafverfahrens eingetreten sind.
+(4) Der Antrag ist bei sonstigem Ausschluss innerhalb von drei Jahren nach der Verständigung von der Einstellung des Ermittlungsverfahrens (§ 194) bei der Staatsanwaltschaft einzubringen. Die Staatsanwaltschaft hat den Antrag mit einer allfälligen Stellungnahme an das Gericht weiterzuleiten. Unzulässige oder verspätete Anträge hat das Gericht zurückzuweisen, im Übrigen jedoch in der Sache zu entscheiden.
+(5) Einer rechtzeitig eingebrachten Beschwerde gegen einen Beschluss, mit dem über den Antrag entschieden worden ist, kommt aufschiebende Wirkung zu.
+(6) Weitergehende Rechte des Beschuldigten nach diesem Bundesgesetz, dem Amtshaftungsgesetz, BGBl. Nr. 20/1949, und dem Strafrechtlichen Entschädigungsgesetz 2005, BGBl. I Nr. 125/2004, bleiben unberührt.
+
 ## § 197
 <!-- {"label":"§ 197","id":"NOR40181052","since":"2016-06-01","amended_by":"BGBl. I Nr. 26/2016"} -->
 
@@ -3885,18 +3897,18 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (5) Soweit jedoch der Privatbeteiligte mit seinen privatrechtlichen Ansprüchen auf den Zivilrechtsweg verwiesen worden ist, bilden die zur zweckentsprechenden Geltendmachung seiner Ansprüche im Strafverfahren aufgewendeten Kosten seines Vertreters einen Teil der Kosten des zivilgerichtlichen Verfahrens, in dem über den Anspruch erkannt wird.
 
 ## § 393a
-<!-- {"label":"§ 393a","id":"NOR40247664","since":"2023-01-01","amended_by":"BGBl. I Nr. 152/2022"} -->
+<!-- {"label":"§ 393a","id":"NOR40263195","since":"2024-08-01","amended_by":"BGBl. I Nr. 96/2024"} -->
 
-§ 393a. (1) Wird ein nicht lediglich auf Grund einer Privatanklage oder der Anklage eines Privatbeteiligten (§ 72) Angeklagter freigesprochen oder das Strafverfahren nach Durchführung einer Hauptverhandlung gemäß § 227 oder nach einer gemäß den §§ 353, 362 oder 363a erfolgten Wiederaufnahme oder Erneuerung des Strafverfahrens eingestellt, so hat ihm der Bund auf Antrag einen Beitrag zu den Kosten der Verteidigung zu leisten. Der Beitrag umfaßt die nötig gewesenen und vom Angeklagten wirklich bestrittenen baren Auslagen und außer im Fall des § 61 Abs. 2 auch einen Pauschalbeitrag zu den Kosten des Verteidigers, dessen sich der Angeklagte bedient. Der Pauschalbeitrag ist unter Bedachtnahme auf den Umfang und die Schwierigkeit der Verteidigung und das Ausmaß des notwendigen oder zweckmäßigen Einsatzes des Verteidigers festzusetzen. Er darf folgende Beträge nicht übersteigen:
-- 1. im Verfahren vor dem Landesgericht als Geschworenengericht 10 000 Euro,
-- 2. im Verfahren vor dem Landesgericht als Schöffengericht 5 000 Euro,
-- 3. im Verfahren vor dem Einzelrichter des Landesgerichts 3 000 Euro,
-- 4. im Verfahren vor dem Bezirksgericht 1 000 Euro.
-(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 152/2022, VfGH)
+**Beitrag zu den Kosten der Verteidigung**
+§ 393a. (1) Wird ein nicht lediglich auf Grund einer Privatanklage oder der Anklage eines Privatbeteiligten (§ 72) Angeklagter freigesprochen oder das Strafverfahren gemäß § 215 Abs. 2, § 227, § 451 Abs. 2 oder § 485 Abs. 1 Z 3 oder nach einer gemäß § 353, § 362 oder § 363a erfolgten Wiederaufnahme oder Erneuerung des Strafverfahrens eingestellt, so hat ihm der Bund auf Antrag einen Beitrag zu den Kosten der Verteidigung zu leisten. Der Beitrag umfasst die nötig gewesenen und vom Angeklagten bestrittenen baren Auslagen und außer im Fall des § 61 Abs. 2 auch einen Beitrag zu den Kosten des Verteidigers, dessen sich der Angeklagte bedient.
+(2) Der Beitrag zu den Kosten der Verteidigung ist unter Bedachtnahme auf den Umfang des Verfahrens, die Komplexität der zu lösenden Tat- und Rechtsfragen und das Ausmaß des notwendigen oder zweckmäßigen Einsatzes des Verteidigers festzusetzen. Er darf folgende Beträge nicht übersteigen:
+- 1. im Verfahren vor dem Landesgericht als Schöffen- und Geschworenengericht 30 000 Euro,
+- 2. im Verfahren vor dem Einzelrichter des Landesgerichts 13 000 Euro,
+- 3. im Verfahren vor dem Bezirksgericht 5 000 Euro.
+Im Fall längerer Dauer der Hauptverhandlung (§ 221 Abs. 4) kann das jeweilige Höchstmaß des Beitrags um die Hälfte überschritten und im Fall extremen Umfangs des Verfahrens (§ 285 Abs. 2) auf das Doppelte erhöht werden.
 (3) Der Ersatzanspruch ist ausgeschlossen, soweit der Angeklagte den das Verfahren begründenden Verdacht vorsätzlich herbeigeführt hat oder das Verfahren lediglich deshalb beendet worden ist, weil der Angeklagte die Tat im Zustand der Zurechnungsunfähigkeit begangen hat oder weil die Ermächtigung zur Strafverfolgung in der Hauptverhandlung zurückgenommen worden ist. Der Ersatzanspruch steht auch dann nicht zu, wenn die Strafbarkeit der Tat aus Gründen entfällt, die erst nach Einbringung der Anklageschrift oder des Antrages auf Bestrafung eingetreten sind.
-(4) Der Antrag ist bei sonstigem Ausschluß innerhalb von drei Jahren nach der Entscheidung oder Verfügung zu stellen.
-(5) Einer rechtzeitig eingebrachten Beschwerde gegen einen Beschluss, mit dem über den Antrag entschieden worden ist, kommt aufschiebende Wirkung zu.
-(6) Weitergehende Rechte des Angeklagten nach diesem Bundesgesetz und dem Strafrechtlichen Entschädigungsgesetz bleiben unberührt.
+(4) Der Antrag ist bei sonstigem Ausschluss innerhalb von drei Jahren nach Verständigung von der Entscheidung oder Verfügung zu stellen.
+(5) § 196a Abs. 5 und 6 gilt sinngemäß.
 
 ## § 394
 <!-- {"label":"§ 394","id":"NOR40093496","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
