@@ -31,7 +31,7 @@ language_status: "official"
 Führerscheine dürfen nur von einem von der Bundesministerin für Verkehr, Innovation und Technologie bestimmten Dienstleister hergestellt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40228841","since":"2021-01-01","amended_by":"BGBl. II Nr. 570/2020"} -->
+<!-- {"label":"§ 2","id":"NOR40264487","since":"2024-08-01","amended_by":"BGBl. II Nr. 210/2024"} -->
 
 **Eintragungen in den Führerschein**
 § 2. (1) Der Führerschein enthält:
@@ -190,7 +190,7 @@ Bei den Codes 01 und 44 sind Untercodes jedenfalls zu verwenden.
 - 114. Berechtigung zum Lenken von dreirädrigen Kraftfahrzeugen mit einer Lenkberechtigung für die Klasse B vor Vollendung des 21. Lebensjahres
 - 115. Berechtigung zum Lenken von (allen) Motorrädern mit einer Motorleistung von nicht mehr als 25 kW und einem Verhältnis von Leistung/Leergewicht von nicht mehr als 0,16 kW/kg mit einer Lenkberechtigung für die Klasse A2
 - 116. Berechtigung zum Lenken von vierrädrigen Kraftfahrzeugen mit einer Eigenmasse von nicht mehr als 400 kg mit einer Lenkberechtigung für die Klasse A
-- 120. Elektrofahrzeuge mit einer höchstzulässigen Gesamtmasse von nicht mehr als 4 250 kg gemäß § 2 Abs. 1a FSG
+(Anm.: Z 120 aufgehoben durch BGBl. II Nr. 210/2024)
 (5) Wird die Lenkberechtigung unter einer Auflage, Befristung oder Beschränkung erteilt, sind die Zahlencodes 01 bis 69 sowie 73 bis 79 zu verwenden.
 (6) Wird einer Person ein Führerschein ausgehändigt, in dem ein oder mehrere der in Abs. 3 oder 4 genannten Zahlencodes vermerkt sind, so ist ihr deren Bedeutung in einem Merkblatt zur Kenntnis zu bringen.
 
@@ -205,10 +205,10 @@ Bei den Codes 01 und 44 sind Untercodes jedenfalls zu verwenden.
 (5) Besitzern einer Lenkberechtigung der Klasse B ist auf Antrag ein neuer Führerschein, der den Zahlencode 111 beinhaltet, auszustellen, wenn die Voraussetzungen des § 2 Abs. 1 Z 5 lit. c FSG und des § 7 erfüllt sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40223502","since":"2020-07-01","amended_by":"BGBl. II Nr. 237/2020"} -->
+<!-- {"label":"§ 4","id":"NOR40264488","since":"2024-08-01","amended_by":"BGBl. II Nr. 210/2024"} -->
 
 **Kostenbeitrag**
-§ 4. Im Fall der Verlängerung der Lenkberechtigung für die Klassen C(C1), CE(C1E), D(D1) und DE (D1E) gemäß § 17a Abs. 2 FSG hat der Führerscheinbesitzer einen Kostenbeitrag in der Höhe von 12,40 Euro an die Behörde zu leisten.
+§ 4. Im Fall der Verlängerung der Lenkberechtigung hat der Führerscheinbesitzer einen Kostenbeitrag in der Höhe von 16 Euro an die Behörde zu leisten.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40146655","since":"2012-12-22","amended_by":"BGBl. II Nr. 472/2012"} -->
@@ -306,16 +306,16 @@ Es sind die Bescheinigungen von in EWR-Staaten niedergelassenen Einrichtungen de
 (4) Wurde einer Person mit Wohnsitz (§ 5 Abs. 1 Z 1 FSG) in Österreich vor In-Kraft-Treten des FSG auf Grund einer im EWR erteilten Lenkberechtigung ein österreichischer Führerschein ausgestellt, der jedoch nicht alle Klassen der ausländischen Lenkberechtigung umfasst, so kann diese Person beantragen, dass ihr ein neuer Führerschein ausgestellt wird, der auch diese im alten österreichischen Führerschein nicht eingetragenen Klassen des ausländischen Führerscheines umfasst, sofern die Gültigkeit dieser ausländischen Lenkberechtigung nicht bereits abgelaufen ist. Die Fristberechnung gemäß § 15 Abs. 3 zweiter Satz FSG ist zu beachten. Lenkberechtigungen der Klassen C(C1), CE(C1E), D(D1) und DE(D1E) sind jedoch auf fünf Jahre, ab dem vollendeten 60. Lebensjahr nur mehr auf zwei Jahre, gerechnet ab dem Datum der Erteilung, zu befristen. Für diese Neuausstellung eines Führerscheines sind sowohl der bisherige österreichische Führerschein als auch der nationale Führerschein, sofern er dem Antragsteller überlassen wurde, der Behörde abzuliefern.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40228844","since":"2021-01-01","amended_by":"BGBl. II Nr. 570/2020"} -->
+<!-- {"label":"§ 9","id":"NOR40264489","since":"2024-08-01","amended_by":"BGBl. II Nr. 210/2024"} -->
 
 **Gleichwertigkeit von Nicht-EWR-Führerscheinen**
 § 9. (1) Die Lenkberechtigung folgender Nicht-EWR-Staaten gilt gemäß § 23 Abs. 3 Z 5 FSG als unter den gleichen Voraussetzungen erteilt wie in Österreich:
 - 1. für alle Klassen: Andorra, Gibraltar, Guernsey, Insel Man, Japan, Jersey, Monaco, Montenegro, San Marino, Schweiz, Serbien; Vereinigtes Königreich Großbritannien und Nordirland,
-- 2. für die Klasse B: Australien, Bosnien-Herzegowina, Hong Kong, Israel, Kanada, Neuseeland, Nordmazedonien, Republik Südafrika, Republik Südkorea (wenn sie nach dem 1. Jänner 1997 erteilt wurde), Vereinigte Arabische Emirate, Vereinigte Staaten von Amerika.
+- 2. für die Klasse B: Australien, Bosnien-Herzegowina, Hong Kong, Israel, Kanada, Neuseeland, Nordmazedonien, Republik Südafrika, Republik Korea, Vereinigte Arabische Emirate, Vereinigte Staaten von Amerika.
 (2) Der umgeschriebene Führerschein ist von der Behörde einzubehalten und der Ausstellungsbehörde zu übermitteln. In besonders berücksichtigungswürdigen Fällen kann von der Übermittlung der Führerscheine abgesehen werden. Wird ein Führerschein nicht für alle darin eingetragenen Klassen umgeschrieben, so ist bei den umgeschriebenen Klassen der Vermerk „gilt nicht in Österreich“ anzubringen und der Führerschein dem Besitzer wieder auszuhändigen. Kann der Vermerk auf Grund der Beschaffenheit des Führerscheines nicht angebracht werden, so ist der Führerschein von der Behörde aufzubewahren und dem Besitzer bei einer etwaigen Wiederausreise oder Aufgabe des österreichischen Wohnsitzes (§ 5 Abs. 1 Z 1 FSG) diesem auf Antrag im Austausch gegen den österreichischen Führerschein wieder auszuhändigen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40216792","since":"2019-09-01","amended_by":"BGBl. II Nr. 227/2019"} -->
+<!-- {"label":"§ 11","id":"NOR40264490","since":"2024-08-01","amended_by":"BGBl. II Nr. 210/2024"} -->
 
 **4. Abschnitt**
 **Lenkberechtigung für die Klasse AM**
@@ -328,7 +328,7 @@ Es sind die Bescheinigungen von in EWR-Staaten niedergelassenen Einrichtungen de
 - 2. Grundkenntnisse über Verhalten in konkreten Situationen, Erkennen und Vermeiden von Gefahren, Partnerkunde, Risikokompetenz gemäß Anlage 10a Z 2 Abschnitt 1.15 der KDV 1967 sowie
 - 3. spezifische Problemkreise der Altersgruppe der 15- und 16jährigen, wie Alkohol, Drogen, Freizeitverhalten mit Fahrzeugen (Gruppenverhalten), technische Manipulation am Fahrzeug und rechtliche Folgen, Unfallrisiko und Unfallverhalten von Jugendlichen, Umweltverhalten.
 (2) Die Kenntnisse sind im Rahmen einer Prüfung nachzuweisen. Die Prüfung hat an Hand der vom Bundesministerium für Verkehr, Innovation und Technologie genehmigten Prüfungsunterlagen in IT-unterstützer Form zu erfolgen. Die in Abs. 4 zweiter Satz genannte Person hat sich im Prüfungssystem mittels elektronischer Signatur anzumelden. Die Prüfung ist unter Aufsicht der Fahrschule, des ausbildenden Vereines der Kraftfahrzeuglenker oder der Schule von einer der in Abs. 4 zweiter Satz genannten Personen abzuhalten. Die Kenntnisse gelten als ausreichend, wenn zumindest 80 vH der Fragen richtig beantwortet werden. Eine Wiederholung der Prüfung darf frühestens in zwei Wochen erfolgen. Bei nachgewiesenen Manipulationen und/oder unzulässigen Unterstützungen des Kandidaten durch die die Aufsicht führende Person hat die Behörde dieser Person für mindestens zwei Jahre die Durchführung der Aufsichtstätigkeit zu untersagen.
-(3) Die Prüfung ist in Räumlichkeiten abzunehmen, die einen ordnungsgemäßen und störungsfreien Prüfungsablauf gewährleisten.
+(3) Die Prüfung ist in Räumlichkeiten abzunehmen, die einen ordnungsgemäßen und störungsfreien Prüfungsablauf gewährleisten. § 3 Abs. 6 der Fahrprüfungsverordnung, BGBl. II Nr. 321/1997, in der Fassung der Verordnung BGBl. II Nr. 415/2020 ist sinngemäß anzuwenden.
 (4) Die theoretische Ausbildung gemäß § 18 Abs. 1 Z 2 FSG darf nur von folgenden Personen vorgenommen werden:
 - 1. Sachverständige gemäß § 34a FSG,
 - 2. Besitzer einer Fahrschullehrerberechtigung,
@@ -498,7 +498,7 @@ Für die Gruppengröße und die zur Durchführung berechtigten Personen gelten d
 | 2. | von der jeweiligen durchführenden Stelle für den jeweiligen Instruktor für die Überprüfung des Vorliegens der persönlichen Voraussetzungen bei einem Instruktor gemäß § 13b Abs. 4 ... | 80 €. |
 
 ## § 13e
-<!-- {"label":"§ 13e","id":"NOR40156574","since":"2013-10-03","amended_by":"BGBl. II Nr. 290/2013"} -->
+<!-- {"label":"§ 13e","id":"NOR40264492","since":"2024-08-01","amended_by":"BGBl. II Nr. 210/2024"} -->
 
 **6. Abschnitt**
 **Besondere Maßnahmen des Vormerksystems**
@@ -517,6 +517,7 @@ Der praktische Teil hat mindestens zwei Unterrichtseinheiten zu umfassen und hat
 - 1. Fahrschulen,
 - 2. der Fachverband der Fahrschulen,
 - 3. Vereine von Kraftfahrzeugbesitzern, sofern sie im Kraftfahrbeirat vertreten sind,
+- 3a. Ausbildungsstätten gemäß § 12 Abs. 2 der Grundqualifikations- und Weiterbildungsverordnung – Berufskraftfahrer – GWB, BGBl. II Nr. 139/2008, in der Fassung der Verordnung BGBl. II Nr. 531/2021,
 - 4. Institutionen, die für Verkehrssicherheitsfragen zuständig sind sowie
 - 5. sonstige Einrichtungen für berufliche Aus- und Weiterbildung, die für Kammern und Interessenvertretungen tätig werden, oder Unfallversicherungsträger.
 Diese Stellen haben über geeignete Vortragende, geeignete Kursräume und entsprechendes Lehrmaterial zu verfügen.
@@ -560,7 +561,7 @@ Diese Stellen haben über geeignete Vortragende, geeignete Kursräume und entspr
 (4) Die Dauer des Verkehrscoachings beträgt insgesamt mindestens vier Kurseinheiten, die in gleichen Teilen auf die beiden Teile gemäß Abs. 2 und 3 aufzuteilen sind. Eine Kurseinheit beträgt 50 Minuten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40169663","since":"2015-03-13","amended_by":"BGBl. II Nr. 54/2015"} -->
+<!-- {"label":"§ 15","id":"NOR40264493","since":"2024-08-01","amended_by":"BGBl. II Nr. 210/2024"} -->
 
 **Ablauf und Durchführung**
 § 15. (1) Das Verkehrscoaching ist in Gruppen von mindestens vier und höchstens zwölf Teilnehmern im Rahmen einer halbtägigen Veranstaltung abzuhalten. In begründeten Einzelfällen, insbesondere wenn die Gruppenfähigkeit nicht gegeben ist, bei individuellen Belastungen oder bei Sprach- und Kommunikationsschwierigkeiten kann das Verkehrscoaching in Form eines Einzelkurses absolviert werden. Die Dauer dieser Form des Verkehrscoachings hat mindestens zwei Unterrichtseinheiten zu betragen, die auf die zwei in § 14 Abs. 2 und 3 genannten Teile gleichmäßig aufzuteilen ist.
@@ -578,8 +579,8 @@ Diese Stellen haben über geeignete Vortragende, geeignete Kursräume und entspr
 - 3. die gesamte Kursgebühr entrichtet hat.
 Die Kursbesuchsbestätigung hat Ort und Datum der Absolvierung des Verkehrscoachings, die Bezeichnung der durchführenden Organisation sowie die Namen der Kursleiter und ihre Unterschrift oder die Unterschrift eines für die Unternehmensführung Verantwortlichen enthalten.
 (6) Die Gebühr für die Teilnahme an einem Verkehrscoaching beträgt
-- 1. für eine Gruppensitzung pro Kurseinheit und Teilnehmer 25 Euro,
-- 2. für einen Einzelkurs pro Kurseinheit 50 Euro.
+- 1. für eine Gruppensitzung pro Kurseinheit und Teilnehmer 33 Euro,
+- 2. für einen Einzelkurs pro Kurseinheit 66 Euro.
 In diesen Preisen sind alle Zuschläge enthalten („Inklusivpreise“). Im Fall von fremdsprachigen Kursteilnehmern kann von der organisierenden Institution ein Dolmetscher beigezogen werden. Die Kosten dafür sind von dem oder den Kursteilnehmern zu tragen.
 
 ## § 16
@@ -621,14 +622,14 @@ Darstellung nicht in Originalgröße
 /Dokumente/Bundesnormen/NOR40156576/image002.png
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40146672","since":"2013-01-19","amended_by":"BGBl. II Nr. 472/2012"} -->
+<!-- {"label":"Anl. 2","id":"NOR40264495","since":"2024-08-01","amended_by":"BGBl. II Nr. 210/2024"} -->
 
 **Anlage 2**
 (Anm.: Anlage 2 als PDF dokumentiert)
 **Führerscheinantrag**
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40146673","since":"2013-01-19","amended_by":"BGBl. II Nr. 472/2012"} -->
+<!-- {"label":"Anl. 3","id":"NOR40264496","since":"2024-08-01","amended_by":"BGBl. II Nr. 210/2024"} -->
 
 **Anlage 3**
 (Anm.: Anlage 3 als PDF dokumentiert)
