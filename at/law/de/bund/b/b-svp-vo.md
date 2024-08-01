@@ -33,11 +33,12 @@ language_status: "official"
 - 4. Eine Sicherheitsvertrauensperson, die für eine Arbeitsstätte mit mehr als 50 Bediensteten bestellt ist, kann zusätzlich noch die Betreuung von Arbeitsstätten übernehmen, in denen bis zu 50 Bedienstete beschäftigt werden, sofern sie nicht die einzige in der Dienststelle zu bestellende Sicherheitsvertrauensperson ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40003201","since":"2000-01-19"} -->
+<!-- {"label":"§ 3","id":"NOR40264578","since":"2024-08-01","amended_by":"BGBl. II Nr. 214/2024"} -->
 
 **Auswahl und Qualifikation**
 § 3. (1) Bei der Auswahl der Sicherheitsvertrauenspersonen ist nach Möglichkeit auf eine angemessene Vertretung der Verwendungsbereiche (zB handwerkliche Verwendung und Allgemeine Verwaltung) sowie auf eine dem Beschäftigtenstand entsprechende Vertretung von Frauen und Männern zu achten. Bei mehrschichtiger Arbeitsweise ist darauf zu achten, dass nach Möglichkeit alle Schichten entsprechend betreut werden können.
 (2) Als Sicherheitsvertrauenspersonen dürfen nur Bedienstete bestellt werden, die die für ihre Aufgaben notwendigen persönlichen und fachlichen Voraussetzungen erfüllen. Die notwendigen fachlichen Voraussetzungen sind erfüllt, wenn eine Sicherheitsvertrauensperson eine Ausbildung auf dem Gebiet des Bedienstetenschutzes (Arbeitnehmerschutzes) im Ausmaß von mindestens 24 Unterrichtseinheiten absolviert hat. Eine Unterrichtseinheit muss mindestens 50 Minuten umfassen.
+(2a) Die notwendigen fachlichen Voraussetzungen sind auch erfüllt, wenn eine Sicherheitsvertrauensperson eine Fachausbildung für Sicherheitsfachkräfte (§ 73 Abs. 2 B-BSG in Verbindung mit § 74 ArbeitnehmerInnenschutzgesetz – ASchG, BGBl. Nr. 450/1994) oder eine arbeitsmedizinische Ausbildung (§ 76 Abs. 3 B-BSG) erfolgreich absolviert hat.
 (3) Sicherheitsvertrauenspersonen, die vor ihrer Bestellung keine Ausbildung nach Abs. 2 absolviert haben, ist innerhalb des ersten Jahres der Funktionsperiode Gelegenheit zu geben, die für ihre Tätigkeit erforderlichen Fachkenntnisse durch eine solche Ausbildung zu erwerben.
 (4) Abs. 3 gilt auch für Personalvertreter, die gemäß § 10 Abs. 2 B-BSG die Aufgaben einer Sicherheitsvertrauensperson übernehmen.
 
@@ -84,6 +85,12 @@ language_status: "official"
 - 6. die Unterschrift des Vertreters des zuständigen Personalvertretungsorganes.
 (2) Außer im Fall einer Nachbesetzung (§ 6 Abs. 1) hat die Mitteilung auch Angaben über die Bedienstetenzahl zu enthalten.
 (3) Alle im Wirkungsberich der Sicherheitsvertrauensperson beschäftigten Bediensteten sind über die Bestellung der Sicherheitsvertrauensperson zu informieren. Die Information hat die in Abs. 1 vorgesehenen Angaben zu enthalten. Diese Information kann auch durch einen Aushang der Mitteilung an das Arbeitsinspektorat an einer für alle Bediensteten leicht zugänglichen Stelle erfolgen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40264579","since":"2024-08-01","amended_by":"BGBl. II Nr. 214/2024"} -->
+
+**Inkrafttreten**
+§ 9. Der Titel sowie § 3 Abs. 2a in der Fassung der Verordnung BGBl. II Nr. 214/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40003207","since":"2000-01-19"} -->
