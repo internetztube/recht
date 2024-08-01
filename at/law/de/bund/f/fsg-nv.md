@@ -82,12 +82,12 @@ Wird die Ausstellung einer Kursbesuchsbestätigung aus den in Z 1 bis 3 genannte
 (7) Wurde von der Behörde sowohl eine verkehrspsychologische Stellungnahme als auch eine Nachschulung angeordnet, ist vor Absolvierung der Nachschulung die verkehrspsychologische Untersuchung durchzuführen. Die verkehrspsychologische Stellungnahme und die Nachschulung dürfen in diesen Fällen nicht vom selben Verkehrspsychologen durchgeführt werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40035161","since":"2002-10-01"} -->
+<!-- {"label":"§ 6","id":"NOR40264480","since":"2024-08-01","amended_by":"BGBl. II Nr. 208/2024"} -->
 
 **3. Abschnitt**
 **Voraussetzungen zur Durchführung von Nachschulungen**
 **Ermächtigung**
-§ 6. (1) Eine Nachschulung darf nur von einer vom Bundesminister für Verkehr, Innovation und Technologie nach Befassung des verkehrspsychologischen Koordinationsausschusses ermächtigten Stelle durchgeführt werden.
+§ 6. (1) Eine Nachschulung darf nur von einer von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie ermächtigten Stelle durchgeführt werden.
 (2) Als Nachschulungsstelle ist gemäß § 36 Abs. 2 Z 1 FSG eine Einrichtung oder eine Vereinigung zu ermächtigen, wenn folgende Voraussetzungen erfüllt sind:
 - 1. Organisationsstruktur, die einen bundesweit einheitlichen Ablauf der Kurse ermöglicht,
 - 2. Niederlassungen in mindestens sechs Bundesländern, an denen eine angemessene Erreichbarkeit eines Kursleiters der ermächtigten Stelle sichergestellt ist,
@@ -106,11 +106,11 @@ Wird die Ausstellung einer Kursbesuchsbestätigung aus den in Z 1 bis 3 genannte
 - 4. den Meldepflichten gemäß § 10 nach wiederholter Aufforderung oder Setzung einer angemessenen Nachfrist nicht nachgekommen wird.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40035162","since":"2002-10-01"} -->
+<!-- {"label":"§ 7","id":"NOR40264481","since":"2024-08-01","amended_by":"BGBl. II Nr. 208/2024"} -->
 
 **Anforderungen an die Kursleiter**
 § 7. (1) Als Kursleiter tätig werden dürfen Personen, die
-- 1. Psychologe gemäß § 1 Psychologengesetz BGBl. Nr. 360/1990 sind,
+- 1. gemäß § 4 des Psychologengesetzes 2013, BGBl. I Nr. 182/2013 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2019, zur Führung der Berufsbezeichnung „Psychologin“ oder „Psychologe“ berechtigt sind,
 - 2. eine 1 600 Stunden umfassende Berufserfahrung in Verkehrspsychologie, die 160 Stunden theoretische Ausbildung und 120 Stunden praktische Erfahrung in Verkehrspsychologie beinhaltet, aufweisen,
 - 3. eine 160 Stunden umfassende Einführung in therapeutische Interventionstechniken absolviert haben,
 - 4. eine Einschulung in das Kursmodell, bestehend aus 20 Stunden Theorie, zwei Kursen als Co-Trainer und drei Kursen unter Supervision absolviert haben und
@@ -137,7 +137,7 @@ nachzuweisen.
 (4) Das Bundesministerium für Verkehr, Innovation und Technologie hat den verkehrspsychologischen Koordinationsausschuss mit den Ergebnissen der Überprüfung gemäß Abs. 3 zu befassen. Ergibt das Überprüfungsverfahren gemäß Abs. 3 eine Nichteignung des überprüften Kursmodells oder wurde das Überprüfungsverfahren nicht fristgerecht nach Setzung einer angemessenen Nachfrist durchgeführt, so hat der Bundesminister für Verkehr, Innovation und Technologie die Anwendung dieses Kursmodells bis zum Nachweis der Eignung zu untersagen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40035164","since":"2002-10-01"} -->
+<!-- {"label":"§ 9","id":"NOR40264482","since":"2024-08-01","amended_by":"BGBl. II Nr. 208/2024"} -->
 
 **4. Abschnitt**
 **Sonstige Einrichtungen, Meldepflichten, Kosten, Übergangs- und Schlussbestimmungen**
@@ -148,30 +148,29 @@ nachzuweisen.
 - 2. Sicherstellung der Aus- und Weiterbildungsveranstaltungen facheinschlägiger Art zur Erlangung und Aufrechterhaltung der verkehrspsychologischen Qualifikationen im Rahmen von Nachschulungen,
 - 3. Erarbeitung und Weiterentwicklung von Qualitätskriterien für fachliche, personelle, räumliche und organisatorische Voraussetzungen von ermächtigten Einrichtungen für Nachschulungen,
 - 4. Erarbeitung von Kriterien und Verfahren zur wissenschaftlichen Weiter- und Neuentwicklung verkehrspsychologischer Tätigkeiten.
-Die Namen der Psychologen, die eine Aus- und Weiterbildung gemäß Z 2 absolviert haben, sind dem Bundesministerium für Verkehr, Innovation und Technologie bekanntzugeben.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40035165","since":"2002-10-01"} -->
+<!-- {"label":"§ 10","id":"NOR40264483","since":"2024-08-01","amended_by":"BGBl. II Nr. 208/2024"} -->
 
 **Meldepflichten**
 § 10. (1) Jede erfolgreiche Kursteilnahme sowie jede Verweigerung der Ausstellung einer Kursbesuchsbestätigung sowie den dafür maßgeblichen Grund (§ 5 Abs. 6) ist der Behörde unverzüglich von der ermächtigten Einrichtung zu melden.
-(2) Die ermächtigte Einrichtung hat im Wege des verkehrspsychologischen Koordinationsausschusses dem Bundesministerium für Verkehr, Innovation und Technologie zu melden:
-- 1. alle Änderungen im Personalstand der Kursleiter,
-- 2. die Anzahl der pro Kalenderjahr durchgeführten Nachschulungen bis zum 1. April des folgenden Kalenderjahres. Aus dieser Meldung muss zu entnehmen sein, wie viele Nachschulungen pro Kurstyp abgehalten wurden sowie die Anzahl der pro Kurstyp gehaltenen Einzelkurse.
+(2) Die ermächtigte Einrichtung hat dem Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie alle Änderungen im Personalstand der Kursleiter zu melden, insbesondere jene Personen, die die Voraussetzungen gemäß § 7 Abs. 1 erfüllen und demnach als Kursleiter tätig werden dürfen.
+(3) Die ermächtigte Einrichtung hat im Wege des verkehrspsychologischen Koordinationsausschusses dem Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie die Anzahl der pro Kalenderjahr durchgeführten Nachschulungen bis zum 1. April des folgenden Kalenderjahres zu melden. Aus dieser Meldung muss zu entnehmen sein, wie viele Nachschulungen pro Kurstyp abgehalten wurden sowie die Anzahl der pro Kurstyp gehaltenen Einzelkurse.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40062219","since":"2005-02-09","amended_by":"BGBl. II Nr. 32/2005"} -->
+<!-- {"label":"§ 11","id":"NOR40264484","since":"2024-08-01","amended_by":"BGBl. II Nr. 208/2024"} -->
 
 **Kosten der Nachschulungen**
 § 11. Die Gebühr für die Teilnahme an einer Nachschulung beträgt pro Teilnehmer
-- 1. für eine Gruppensitzung pro Kurseinheit zwischen 33 und 37 Euro
-- 2. für ein Einzelgespräch pro Kurseinheit zwischen 103 und 115 Euro.
+- 1. für eine Gruppensitzung pro Kurseinheit zwischen 43 und 48 Euro
+- 2. für ein Einzelgespräch pro Kurseinheit zwischen 129 und 144 Euro.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40035167","since":"2002-10-01"} -->
+<!-- {"label":"§ 12","id":"NOR40264485","since":"2024-08-01","amended_by":"BGBl. II Nr. 208/2024"} -->
 
 **Übergangsbestimmungen**
-§ 12. Ermächtigte Einrichtungen, die bereits vor In-Kraft-Treten dieser Verordnung zur Durchführung von Nachschulungen ermächtigt waren, dürfen diese Tätigkeit bis zu sechs Monate nach In-Kraft-Treten dieser Verordnung weiterhin ausüben. Innerhalb dieser Frist haben sie beim Bundesministerium für Verkehr, Innovation und Technologie einen Antrag auf Ermächtigung gemäß § 6 einzubringen, widrigenfalls die weitere Ausübung der Tätigkeit unzulässig ist. Wurde der Antrag innerhalb der genannten Frist eingebracht, darf die Tätigkeit bis zu zwei Jahre nach In-Kraft-Treten der Verordnung weiterhin ausgeübt werden. Wurde bis zu diesem Zeitpunkt eine Ermächtigung gemäß § 6 nicht erteilt, ist die bisherige Ermächtigung erloschen.
+§ 12. (1) Ermächtigte Einrichtungen, die bereits vor In-Kraft-Treten dieser Verordnung zur Durchführung von Nachschulungen ermächtigt waren, dürfen diese Tätigkeit bis zu sechs Monate nach In-Kraft-Treten dieser Verordnung weiterhin ausüben. Innerhalb dieser Frist haben sie beim Bundesministerium für Verkehr, Innovation und Technologie einen Antrag auf Ermächtigung gemäß § 6 einzubringen, widrigenfalls die weitere Ausübung der Tätigkeit unzulässig ist. Wurde der Antrag innerhalb der genannten Frist eingebracht, darf die Tätigkeit bis zu zwei Jahre nach In-Kraft-Treten der Verordnung weiterhin ausgeübt werden. Wurde bis zu diesem Zeitpunkt eine Ermächtigung gemäß § 6 nicht erteilt, ist die bisherige Ermächtigung erloschen.
+(2) Für Nachschulungen, zu denen sich Personen vor dem 1. August 2024 angemeldet haben, sind die Beträge nach der vor diesem Zeitpunkt geltenden Rechtslage zu entrichten.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40264486","since":"2024-07-30","amended_by":"BGBl. II Nr. 208/2024"} -->
