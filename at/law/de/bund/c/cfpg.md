@@ -13,29 +13,27 @@ language_status: "official"
 # COVID-19-Förderungsprüfungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40245626","since":"2022-07-28","amended_by":"BGBl. I Nr. 118/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40263766","since":"2024-08-01","amended_by":"BGBl. I Nr. 86/2024"} -->
 
 **1. Abschnitt**
 **Allgemeines**
 **Prüfungsgegenstand**
 § 1. Gegenstand einer Prüfung nach diesem Bundesgesetz sind
-- 1. folgende finanzielle Maßnahmen auf der Grundlage von § 2 Abs. 2 Z 7 des ABBAG-Gesetzes, BGBl. I Nr. 51/2014:
-  - a) Zuschüsse
-  - b) Haftungen betreffend Finanzierungen, für die die Austria Wirtschaftsservice GmbH (AWS) oder die Österreichischen Hotel- und Tourismusbank GmbH (ÖHT) das Kreditrisiko vollständig übernommen haben, wofür der Bundesminister für Finanzen die Verpflichtung zur Schadloshaltung der AWS bzw. der ÖHT gemäß § 7 Abs. 1 in Verbindung mit § 7 Abs. 2a des KMU-Förderungsgesetzes, BGBl. Nr. 432/1996 eingegangen ist („Garantieübernahmen“);
+(Anm.: Z 1 aufgehoben durch Art. 3 Z 1, BGBl. I Nr. 86/2024)
 - 2. Zuschüsse aus dem Härtefallfonds gemäß Härtefallfondsgesetz, BGBl. I Nr. 16/2020;
-- 3. Kurzarbeitsbeihilfen gemäß § 37b Abs. 7 des Arbeitsmarktservicegesetzes – AMSG, BGBl. Nr. 313/1994;
+(Anm.: Z 3 aufgehoben durch Art. 3 Z 1, BGBl. I Nr. 86/2024)
 - 4. Förderungen nach dem Bundesgesetz über die Errichtung eines Non-Profit-Organisationen Unterstützungsfonds;
-- 5. Förderungen nach dem Bundesgesetz über die Errichtung einer „Überbrückungsfinanzierung für Künstlerinnen und Künstler“;
+(Anm.: Z 5 aufgehoben durch Art. 3 Z 1, BGBl. I Nr. 86/2024)
 - 6. Förderungen nach dem Bundesgesetz über eine COVID-19 Investitionsprämie für Unternehmen (Investitionsprämiengesetz – InvPrG), BGBl. I Nr. 88/2020;
 - 7. Förderungen nach dem Unternehmens-Energiekostenzuschussgesetz (UEZG).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40230800","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40263767","since":"2024-08-01","amended_by":"BGBl. I Nr. 86/2024"} -->
 
 **Rechtsrahmen der Prüfung**
 § 2. (1) Bei der Erfüllung der Aufgaben, die durch dieses Bundesgesetz übertragen werden, handeln die Finanzämter als Gutachter und nicht in ihrer Funktion als Abgabenbehörde des Bundes.
 (2) Auf die Prüfung von Förderungen gemäß § 1 sind § 143, § 144, § 146, § 146a, § 148 Abs. 1, 2, 4 und 5, § 149, § 150 sowie § 153f Abs. 1 und 3 der Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961, sinngemäß anzuwenden.
-(3) Soweit durch einen Bediensteten der Republik Österreich im Rahmen der in diesem Gesetz oder in einer auf § 3b Abs. 3 des ABBAG-Gesetzes gestützten Verordnung geregelten Tätigkeit ein Schaden verursacht wird, haftet dieser einem Dritten nicht unmittelbar. Der Bund kann den Bediensteten nach den Bestimmungen des Dienstnehmerhaftpflichtgesetzes (DHG), BGBl. Nr. 80/1965, wie ein Versicherer in Anspruch nehmen.
+(3) Soweit durch einen Bediensteten der Republik Österreich im Rahmen der in diesem Gesetz geregelten Tätigkeit ein Schaden verursacht wird, haftet dieser einem Dritten nicht unmittelbar. Der Bund kann den Bediensteten nach den Bestimmungen des Dienstnehmerhaftpflichtgesetzes (DHG), BGBl. Nr. 80/1965, wie ein Versicherer in Anspruch nehmen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40223303","since":"2020-05-15"} -->
@@ -54,34 +52,6 @@ language_status: "official"
 
 **Datenschutz**
 § 5. Auf die im Zuge einer Prüfung nach diesem Bundesgesetz verarbeiteten Daten sind §§ 48d bis 48i BAO sinngemäß anzuwenden.
-
-## § 6
-<!-- {"label":"§ 6","id":"NOR40223306","since":"2020-05-15"} -->
-
-**2. Abschnitt**
-**Prüfung von finanziellen Leistungen gemäß § 2 Abs. 2 Z 7 ABBAG-Gesetz**
-**Prüfung im Rahmen von abgabenbehördlichen Maßnahmen**
-§ 6. (1) Zuständig für die Prüfung des gemäß § 3b Abs. 1 ABBAG-Gesetz begünstigten Unternehmens (Empfänger von Zuschüssen im Sinn des § 1 Z 1 lit. a bzw. garantiewerbendes Unternehmen im Sinn des § 1 Z 1 lit. b) ist das für die Erhebung der Umsatzsteuer zuständige Finanzamt bzw. das Finanzamt, das für die Erhebung der Umsatzsteuer des begünstigten Unternehmens zuständig wäre, wenn dieses Unternehmer im Sinn des § 2 des Umsatzsteuergesetzes 1994, BGBl. Nr. 663/1994, wäre.
-(2) Das zuständige Finanzamt ist berechtigt, anlässlich der Durchführung
-- 1. einer Außenprüfung gemäß § 147 Abs. 1 BAO,
-- 2. einer Nachschau gemäß § 144 BAO oder
-- 3. einer begleitenden Kontrolle gemäß § 153a BAO,
-die Richtigkeit der vom begünstigten Unternehmen zum Zwecke der Erlangung eines Zuschusses (§ 1 Z 1 lit. a) oder der Garantieübernahme (§ 1 Z 1 lit. b) erteilten Auskünfte, vorgelegten Unterlagen oder Bestätigungen bzw. die Plausibilität der zur Ermittlung der Höhe des Zuschusses oder der Grantieübernahme angegebenen Daten zu überprüfen.
-
-## § 7
-<!-- {"label":"§ 7","id":"NOR40223307","since":"2020-05-15"} -->
-
-**Beauftragte Förderungsprüfung**
-§ 7. Auf Weisung des Bundesministers für Finanzen hat das zuständige Finanzamt die Prüfung des Zuschusses (§ 1 Z 1 lit. a) oder der Garantieübernahme (§ 1 Z 1 lit. b) auch dann vorzunehmen, wenn keine abgabenrechtliche Prüfung oder Nachschau durchgeführt werden soll.
-
-## § 8
-<!-- {"label":"§ 8","id":"NOR40223308","since":"2020-05-15"} -->
-
-**Übermittlung des Prüfungsergebnisses**
-§ 8. Bestehen Zweifel an der Richtigkeit der vom Unternehmen zum Zwecke der Erlangung eines Zuschusses (§ 1 Z 1 lit. a) oder einer Garantieübernahme (§ 1 Z 1 lit. b) erteilten Auskünfte, vorgelegten Unterlagen oder Bestätigungen bzw. an der Plausibilität der zur Ermittlung der Höhe des Zuschusses (§ 1 Z 1 lit. a) oder der Garantieübernahme (§ 1 Z 1 lit. b) angegebenen Daten, ist ein gesonderter Prüfungsbericht zu erstellen und
-- 1. im Fall des § 1 Z 1 lit. a der COFAG sowie dem Bundesminister für Finanzen
-- 2. im Fall des § 1 Z 1 lit. b der AWS bzw. der ÖHT und dem Bundesminister für Finanzen
-zu übermitteln.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40223309","since":"2020-05-15"} -->
@@ -108,34 +78,6 @@ die Richtigkeit der vom Zuschussempfänger zum Zwecke der Erlangung eines Zuschu
 **Übermittlung des Prüfungsergebnisses**
 § 11. Bestehen Zweifel an der Richtigkeit der vom Zuschussempfänger zum Zwecke der Erlangung eines Zuschusses erteilten Auskünfte, vorgelegten Unterlagen oder Bestätigungen bzw. an der Plausibilität der zur Ermittlung der Höhe des Zuschusses angegebenen Daten, ist ein gesonderter Prüfungsbericht zu erstellen und der jeweiligen Abwicklungsstelle (insbesondere Wirtschaftskammer Österreich oder Agrarmarkt Austria) sowie dem Bundesminister für Finanzen zu übermitteln.
 
-## § 12
-<!-- {"label":"§ 12","id":"NOR40223312","since":"2020-05-15"} -->
-
-**4. Abschnitt**
-**Prüfung von Kurzarbeitsbeihilfen gemäß § 37b Abs. 7 AMSG**
-**Prüfung im Rahmen der Lohnsteuerprüfung**
-§ 12. (1) Zuständig für die Prüfung von Kurzarbeitsbeihilfen gemäß § 37b Abs. 7 AMSG ist das für die Lohnsteuerprüfung (§ 86 des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400/1988) zuständige Finanzamt.
-(2) Das die Lohnsteuerprüfung durchführende Organ ist berechtigt, anlässlich der Durchführung einer Lohnsteuerprüfung die Richtigkeit der vom Kurzarbeitsbeihilfenempfänger zum Zwecke der Erlangung einer Kurzarbeitsbeihilfe gemäß § 37b Abs. 7 AMSG erteilten Auskünfte, vorgelegten Unterlagen oder Bestätigungen bzw. die Plausibilität der zur Ermittlung der Höhe der Auszahlung angegebenen Daten zu überprüfen.
-
-## § 12a
-<!-- {"label":"§ 12a","id":"NOR40235139","since":"2021-07-01"} -->
-
-**Überprüfung außerhalb der Lohnsteuerprüfung**
-§ 12a. (1) Das zuständige Finanzamt ist berechtigt, Kurzarbeitsbeihilfen gemäß § 37b Abs. 7 und 9 AMSG mittels Durchführung von allgemeinen Aufsichtsmaßnahmen (§ 143, § 144 BAO) auch außerhalb einer Lohnsteuerprüfung zu überprüfen. Das zuständige Finanzamt darf um deren Durchführung das Amt für Betrugsbekämpfung sowie den Prüfdienst für Lohnabgaben und Beiträge ersuchen. Organe des Amtes für Betrugsbekämpfung sowie des Prüfdienstes für Lohnabgaben und Beiträge werden dabei als Organe des zuständigen Finanzamtes tätig.
-(2) Das die Aufsichtsmaßnahme durchführende Organ ist berechtigt, die Richtigkeit der vom Kurzarbeitsbeihilfenempfänger zum Zwecke der Erlangung einer Kurzarbeitsbeihilfe gemäß § 37b Abs. 7 und 9 AMSG erteilten Auskünfte, vorgelegten Unterlagen oder Bestätigungen bzw. die Plausibilität der zur Ermittlung der Höhe der Auszahlung angegebenen Daten zu überprüfen.
-
-## § 13
-<!-- {"label":"§ 13","id":"NOR40230802","since":"2021-01-08"} -->
-
-**Beauftragte Kurzarbeitsbeihilfenprüfung**
-§ 13. Auf Weisung des Bundesministers für Finanzen hat das zuständige Finanzamt oder das Amt für Betrugsbekämpfung die Prüfung einer Kurzarbeitsbeihilfe gemäß § 37b Abs. 7 AMSG (§ 1 Z 3) auch dann vorzunehmen, wenn keine Lohnsteuerprüfung oder Nachschau durchgeführt werden soll. Organe des Amtes für Betrugsbekämpfung werden bei der Prüfung der Kurzarbeitsbeihilfe als Organ des zuständigen Finanzamtes tätig.
-
-## § 14
-<!-- {"label":"§ 14","id":"NOR40223314","since":"2020-05-15"} -->
-
-**Übermittlung des Prüfungsergebnisses**
-§ 14. Bestehen Zweifel an der Richtigkeit der vom Kurzarbeitsbeihilfenempfänger zum Zwecke der Erlangung einer Kurzarbeitsbeihilfe gemäß § 37b Abs. 7 AMSG erteilten Auskünfte, vorgelegten Unterlagen oder Bestätigungen bzw. an der Plausibilität der zur Ermittlung der Höhe der Beihilfe angegebenen Daten, ist ein gesonderter Prüfungsbericht zu erstellen und dem Arbeitsmarktservice sowie dem Bundesminister für Finanzen zu übermitteln.
-
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR40227484","since":"2020-12-16"} -->
 
@@ -159,30 +101,6 @@ die Richtigkeit der vom Förderungsempfänger zum Zwecke der Erlangung einer Fö
 
 **Übermittlung des Prüfungsergebnisses**
 § 14c. Bestehen Zweifel an der Richtigkeit der vom Förderungsempfänger zum Zwecke der Erlangung einer Förderung erteilten Auskünfte, vorgelegten Unterlagen oder Bestätigungen bzw. an der Plausibilität der zur Ermittlung der Höhe der Förderung angegebenen Daten, ist ein gesonderter Prüfungsbericht zu erstellen und der AWS, dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport sowie dem Bundesminister für Finanzen zu übermitteln.
-
-## § 14d
-<!-- {"label":"§ 14d","id":"NOR40224078","since":"2020-07-08"} -->
-
-**4b. Abschnitt**
-**Prüfung von Förderungen nach der Überbrückungsfinanzierung für Künstlerinnen und Künstler**
-**Prüfung im Rahmen von abgabenbehördlichen Maßnahmen**
-§ 14d. (1) Zuständig für die Prüfung von Förderungen aus der Überbrückungsfinanzierung für Künstlerinnen und Künstler ist das für die Erhebung der Umsatzsteuer des Förderungsempfängers zuständige Finanzamt bzw. das Finanzamt, das zuständig wäre, wenn der Förderungsempfänger Unternehmer wäre.
-(2) Das zuständige Finanzamt ist berechtigt, anlässlich der Durchführung
-- 1. einer Außenprüfung gemäß § 147 Abs. 1 BAO oder
-- 2. einer Nachschau gemäß § 144 BAO
-die Richtigkeit der vom Förderungsempfänger zum Zwecke der Erlangung einer Förderung aus dem Fonds für eine Überbrückungsfinanzierung für selbständige Künstlerinnen und Künstler (§ 1 Z 5) erteilten Auskünfte, vorgelegten Unterlagen oder Bestätigungen bzw. die Plausibilität der zur Ermittlung der Höhe der Förderung angegebenen Daten zu überprüfen.
-
-## § 14e
-<!-- {"label":"§ 14e","id":"NOR40224079","since":"2020-07-08"} -->
-
-**Beauftragte Förderungsprüfung**
-§ 14e. Auf Weisung des Bundesministers für Finanzen hat das zuständige Finanzamt die Prüfung einer Förderung aus dem Fonds für eine Überbrückungsfinanzierung für selbständige Künstlerinnen und Künstler (§ 1 Z 5) auch dann vorzunehmen, wenn keine abgabenrechtliche Prüfung oder Nachschau durchgeführt werden soll.
-
-## § 14f
-<!-- {"label":"§ 14f","id":"NOR40224080","since":"2020-07-08"} -->
-
-**Übermittlung des Prüfungsergebnisses**
-§ 14f. Bestehen Zweifel an der Richtigkeit der vom Förderungsempfänger zum Zwecke der Erlangung einer Förderung erteilten Auskünfte, vorgelegten Unterlagen oder Bestätigungen bzw. an der Plausibilität der zur Ermittlung der Höhe der Förderung angegebenen Daten, ist ein gesonderter Prüfungsbericht zu erstellen und der SVS, dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport sowie dem Bundesminister für Finanzen zu übermitteln.
 
 ## § 14g
 <!-- {"label":"§ 14g","id":"NOR40227486","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
