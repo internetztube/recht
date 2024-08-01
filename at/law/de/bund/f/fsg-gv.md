@@ -330,13 +330,13 @@ besteht, darf eine Lenkberechtigung nur dann erteilt oder belassen werden, wenn 
 (6) Wird durch das Ausscheiden von Verkehrspsychologen die Anzahl der in einer verkehrspsychologischen Untersuchungsstelle tätigen Verkehrspsychologen auf weniger als sechs herabgesetzt, so hat die verkehrspsychologische Untersuchungsstelle binnen zwölf Monaten die erforderliche Anzahl von Verkehrspsychologen wieder aufzuweisen. Beträgt die Anzahl der tätigen Verkehrspsychologen weniger als drei, ist die Ermächtigung jedenfalls zu entziehen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40186037","since":"2016-09-01","amended_by":"BGBl. II Nr. 206/2016"} -->
+<!-- {"label":"§ 20","id":"NOR40264475","since":"2024-08-01","amended_by":"BGBl. II Nr. 209/2024"} -->
 
 **Ausbildung zum Verkehrspsychologen**
 § 20. (1) Als Verkehrspsychologen tätig werden dürfen Personen, die
 - 1. gemäß § 4 Psychologengesetz 2013, BGBl. Nr. 182/2013, zur Führung der Berufsbezeichnung „Psychologin“ oder „Psychologe“ berechtigt sind und
 - 2. besondere Kenntnisse und Erfahrungen in Verkehrspsychologie und dem Bereich der Unfallforschung durch eine mindestens 1600 Stunden umfassende Tätigkeit im Rahmen der Ausbildung in einer verkehrspsychologischen Untersuchungsstelle nachweisen.
-(2) Die Ausbildung zum Verkehrspsychologen hat mindestens 160 Stunden Theorie der Verkehrspsychologie (wie insbesondere Gefahrenlehre, Verkehrserziehung, Verkehrsrecht, Verkehrskonflikttechnik und Interaktion im Straßenverkehr, Diagnostik) zu enthalten sowie die Durchführung von mindestens 100 Explorationsgesprächen im Beisein eines Verkehrspsychologen. Für den Abschluß der Ausbildung ist die Erstellung von insgesamt 150 verkehrspsychologischen Stellungnahmen unter der Verantwortung des ausbildenden Verkehrspsychologen gemäß Abs. 3 erforderlich. Dieser Ausbildung gleichgesetzt ist eine mindestens dreijährige Forschungstätigkeit im Fachgebiet der Verkehrspsychologie im universitären Bereich sowie die Erstellung von mindestens 150 verkehrspsychologischen Stellungnahmen im Rahmen dieser Tätigkeit.
+(2) Die Ausbildung zum Verkehrspsychologen hat mindestens 160 Stunden Theorie der Verkehrspsychologie (wie insbesondere Gefahrenlehre, Verkehrserziehung, Verkehrsrecht, Verkehrskonflikttechnik und Interaktion im Straßenverkehr, Diagnostik) zu enthalten sowie die Durchführung von mindestens 100 Explorationsgesprächen im Beisein eines Verkehrspsychologen. Für den Abschluß der Ausbildung ist die Erstellung von insgesamt 150 verkehrspsychologischen Stellungnahmen unter der Verantwortung des ausbildenden Verkehrspsychologen gemäß Abs. 3 erforderlich.
 (3) Zur praktischen Ausbildung von Verkehrspsychologen befugt sind Verkehrspsychologen, die im Rahmen einer verkehrspsychologischen Untersuchungsstelle seit mindestens vier Jahren selbständig verkehrspsychologische Stellungnahmen abgegeben haben. Die Namen der befugten Ausbildner sind dem Bundesministerium für Wissenschaft und Verkehr bekanntzugeben.
 (4) Verkehrspsychologen sind verpflichtet, jährlich
 - 1. mindestens 8 Stunden Weiterbildung auf dem Gebiet der Verkehrspsychologie nachzuweisen,
@@ -345,7 +345,7 @@ besteht, darf eine Lenkberechtigung nur dann erteilt oder belassen werden, wenn 
 (5) Die verkehrspsychologische Untersuchungsstelle hat dem Bundesminister für Verkehr, Innovation und Technologie alle Änderungen im Personalstand der Verkehrspsychologen zu melden, insbesondere jene Personen, die die Voraussetzungen gemäß Abs. 1 und 2 erfüllen und demnach als Verkehrspsychologen tätig werden dürfen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40186038","since":"2016-09-01","amended_by":"BGBl. II Nr. 206/2016"} -->
+<!-- {"label":"§ 21","id":"NOR40264476","since":"2024-08-01","amended_by":"BGBl. II Nr. 209/2024"} -->
 
 **Verfahren zur Genehmigung von Testverfahren und zur Ermächtigung von verkehrspsychologischen Untersuchungsstellen**
 § 21. (1) Bei einem Antrag auf Genehmigung von Testverfahren für die verkehrspsychologische Untersuchung ist eine wissenschaftliche Stellungnahme des Berufsverbandes Österreichischer Psychologen, Sektion Verkehrspsychologie oder nach Wahl des Bundesministers für Verkehr, Innovation und Technologie eines anderen geeigneten verkehrspsychologischen Verbandes, über die Eignung dieser Testverfahren vorzulegen. Diese hat besonders zu berücksichtigen:
@@ -354,7 +354,7 @@ besteht, darf eine Lenkberechtigung nur dann erteilt oder belassen werden, wenn 
 - 3. die Angemessenheit der Testbatterie für die Fragestellung.
 Vor Abgabe dieser Stellungnahme ist seitens des Verbandes ein Experte aus dem universitären Bereich zu konsultieren. Die dafür anfallenden Kosten sind vom Antragsteller zu tragen.
 (2) Bei einem Antrag auf Ermächtigung als verkehrspsychologische Untersuchungsstelle hat die inhaltliche Überprüfung der grundsätzlichen Eignung des Handbuches gemäß § 19 Abs. 4 vor Erteilung der Ermächtigung durch Vorlage eines aktuellen, wissenschaftlichen Gutachtens zu erfolgen, das von einem vom Bundesminister für Verkehr, Innovation und Technologie ausgewählten Gutachter erstellt wurde. Die Kosten für dieses Gutachten hat die antragstellende verkehrspsychologische Untersuchungsstelle zu tragen. Im Ermächtigungsbescheid können Maßnahmen zur Qualitätssicherung und –steigerung angeordnet werden.
-(3) Eine Änderung des Handbuches gemäß § 19 Abs. 4 wegen der Untersuchungsabläufe oder der verwendeten Testverfahren ist dem Bundesminister für Verkehr, Innovation und Technologie unter Anschluss eines befürwortenden Ergänzungsgutachtens anzuzeigen. Treten Missstände oder Unzulänglichkeiten bei der Durchführung der Aufgaben der verkehrspsychologischen Untersuchungsstelle auf und betreffen diese Missstände oder Unzulänglichkeiten einzelne Mitglieder der verkehrspsychologischen Untersuchungsstelle, hat die Behörde diesen Mitgliedern die Ausübung der verkehrspsychologischen Tätigkeit vorübergehend oder auf Dauer zu untersagen. Betreffen die Missstände oder Unzulänglichkeiten die gesamte verkehrspsychologische Untersuchungsstelle hat der Bundesminister für Verkehr, Innovation und Technologie der Untersuchungsstelle die Ermächtigung zu entziehen.
+(3) Eine Änderung des Handbuches gemäß § 19 Abs. 4 wegen der verwendeten Testverfahren ist der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie anzuzeigen. Treten Missstände oder Unzulänglichkeiten bei der Durchführung der Aufgaben der verkehrspsychologischen Untersuchungsstelle auf und betreffen diese Missstände oder Unzulänglichkeiten einzelne Mitglieder der verkehrspsychologischen Untersuchungsstelle, hat die Behörde diesen Mitgliedern die Ausübung der verkehrspsychologischen Tätigkeit vorübergehend oder auf Dauer zu untersagen. Betreffen die Missstände oder Unzulänglichkeiten die gesamte verkehrspsychologische Untersuchungsstelle hat der Bundesminister für Verkehr, Innovation und Technologie der Untersuchungsstelle die Ermächtigung zu entziehen.
 (Anm.: Abs. 4 bis 6 aufgehoben durch BGBl. II Nr. 206/2016)
 (7) Die Höhe des Kostenersatzes für die Überprüfung der Standorte der ermächtigten Stellen gemäß § 36 Abs. 2 FSG beträgt 60 Euro.
 
@@ -375,7 +375,7 @@ sind auf Antrag als sachverständige Ärzte gemäß § 34 FSG zu bestellen.
 (7) Die Behörde hat eine Liste der sachverständigen Ärzte für Allgemeinmedizin in ihrem örtlichen Wirkungsbereich zur Einsicht aufzulegen. Personen, die auf Grund der voranstehenden Bestimmungen jedenfalls eine fachärztliche oder verkehrspsychologische Stellungnahme beizubringen haben, können von der Behörde unmittelbar eine Zuweisung zum Amtsarzt verlangen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40235148","since":"2021-07-01","amended_by":"BGBl. II Nr. 267/2021"} -->
+<!-- {"label":"§ 23","id":"NOR40264477","since":"2024-08-01","amended_by":"BGBl. II Nr. 209/2024"} -->
 
 **Gebühren für ärztliche Gutachten und Kosten einer verkehrspsychologischen Untersuchung**
 § 23. (1) Für ein ärztliches Gutachten gemäß § 8 Abs. 1 FSG sind vom zu Untersuchenden dem sachverständigen Arzt zu zahlen:
@@ -392,13 +392,14 @@ Wird eine Person gemäß § 22 Abs. 4 dem Amtsarzt zugewiesen, so gebühren dem 
 (3) Für eine verkehrspsychologische Untersuchung sind vom zu Untersuchenden zu zahlen:
 - 1. Screening gemäß § 18 Abs. 4 130 Euro
 - 2. kraftfahrspezifische Leistungsfähigkeit 181 Euro
-- 3. volle verkehrspsychologische Untersuchung 363 Euro
-- 4. verkehrspsychologische Untersuchung gemäß § 18 Abs. 4a 181 Euro
+- 2a. Bereitschaft zur Verkehrsanpassung 300 Euro
+- 3. volle verkehrspsychologische Untersuchung 480 Euro
+(Anm.: Z 4 aufgehoben durch BGBl. II Nr. 209/2024)
 Diese Beträge verstehen sich exklusive Umsatzsteuer.
 (4) Für die Bestellung als sachverständiger Arzt gemäß § 34 Abs. 1 FSG ist eine Bundesverwaltungsabgabe in der Höhe von 145 Euro zu entrichten. Für die Ermächtigung als verkehrspsychologische Untersuchungsstelle gemäß § 36 Abs. 2 Z 2 FSG ist eine Bundesverwaltungsabgabe in der Höhe von 363 Euro zu entrichten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40200973","since":"2018-03-01","amended_by":"BGBl. II Nr. 64/2018"} -->
+<!-- {"label":"§ 24","id":"NOR40264478","since":"2024-08-01","amended_by":"BGBl. II Nr. 209/2024"} -->
 
 **Übergangsbestimmungen**
 § 24. (Anm.: Abs. 1 aufgehoben durch BGBl. II Nr. 64/2006)
@@ -410,6 +411,7 @@ darf entgegen den Bestimmungen des § 8 Abs. 4 die Lenkberechtigung für die Kla
 (4) Sachverständige Ärzte, die im letzten fünfjährigen Bestellungszeitraum einmal einen verkehrsmedizinischen Fortbildungskurs absolviert haben, müssen für die Wiederbestellung als sachverständiger Arzt nicht neuerlich einen solchen besuchen, auch wenn dieser Kurs abweichend von § 22 Abs. 3 letzter Satz nicht zwischen dem dritten und fünften Jahr nach der Bestellung absolviert wurde.
 (5) Die am 1. September 2016 anhängigen Verfahren auf Ermächtigung als verkehrspsychologische Untersuchungsstelle sind nach der bis dahin geltenden Rechtslage zu Ende zu führen.
 (6) Sachverständige Ärzte die bis zum 1. März 2018 ihre Sachverständigentätigkeit ausschließlich aufgrund der Benennung eines Wohnsitzes ausgeübt haben, dürfen diese Tätigkeit bis zum Ende des Bestellungszeitraumes weiterhin ausüben.
+(7) Für verkehrspsychologische Untersuchungen, zu denen sich Personen vor dem 1. August 2024 angemeldet haben, sind die Beträge nach der vor diesem Zeitpunkt geltenden Rechtslage zu entrichten.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40264479","since":"2024-07-30","amended_by":"BGBl. II Nr. 209/2024"} -->
