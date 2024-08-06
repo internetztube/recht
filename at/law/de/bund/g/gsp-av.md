@@ -64,7 +64,7 @@ zu enthalten.
 zu verstehen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40247861","since":"2022-11-01"} -->
+<!-- {"label":"§ 4","id":"NOR40265868","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Verfahren für die Antragstellung**
 § 4. (1) Die Anträge und Anzeigen sind über die Website „www.eama.at“ bei der AMA durch automationsunterstützte und strukturierte Datenübertragung und unter Verwendung der vorgesehenen Online-Formulare (Online-Antrag) einzureichen. Zur Sicherstellung der Datenintegrität bei Online-Anträgen hat entsprechend dem Stand der Technik jede Übertragung verschlüsselt zu erfolgen (Transportverschlüsselung) und ist auch eine Verschlüsselung der Inhalte durch asymmetrische Verschlüsselungsverfahren vorzusehen (Inhaltsverschlüsselung).
@@ -72,7 +72,7 @@ zu verstehen.
 (3) Die in Abs. 1 genannten Anträge sind unter Verwendung der vorgesehenen Online-Applikation nach qualifizierter elektronischer Signatur des Antragstellers gemäß § 4 des EGovernment-Gesetzes (E-GovG), BGBl. I Nr. 10/2004, einzureichen. Zur Vermeidung von Missbräuchen ist durch geeignete technische und organisatorische Maßnahmen zu gewährleisten, dass der Antrag oder die Anzeige nur von demjenigen eingebracht werden kann, der als Antragsteller bezeichnet wird.
 (4) Die AMA hat zu protokollieren, wann die Daten der Anträge bei ihr eingelangt sind (Tag und Uhrzeit bei Online-Anträgen bzw. Tag bei den Anträgen gemäß Abs. 2) und dies auf Anfrage dem Einreicher bekannt zu geben; für dieses Protokoll gelten die Aufbewahrungsfristen gemäß § 16 sinngemäß.
 (5) Sofern durch länger andauernde technische Probleme im eAMA-Bereich oder im Bereich der qualifizierten elektronischen Signatur eine fristgerechte Einreichung der Online-Anträge nicht sichergestellt werden kann, hat die AMA auf ihrer Internetseite unverzüglich die notwendigen (Ersatz-)Maßnahmen zur Ermöglichung einer fristgerechten Antragstellung bekanntzugeben.
-(6) Abweichend von den Abs. 1 bis 5 gelten für die Projektmaßnahmen 73-02, 73-07, 73-12, 73-13, 73-14, 73-17 und 75-02 sowie die Projektmaßnahmen 73-15, 77-02 und 78-03, soweit es sich um kofinanzierte Förderungen des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, des Klima- und Energiefonds oder des Bundesministeriums für Arbeit und Wirtschaft – ausgenommen die Themenbereiche Alpenkonvention und Tourismus – handelt, die Festlegungen der jeweils zuständigen Bewilligenden Stelle für die Verfahren zur Antragstellung.
+(6) Abweichend von den Abs. 1 bis 5 gelten für die Projektmaßnahmen 73-02, 73-07, 73-12, 73-13, 73-14 und 75-02 sowie die Projektmaßnahmen 73-15, 77-02 und 78-03, soweit es sich um kofinanzierte Förderungen des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, des Klima- und Energiefonds oder des Bundesministeriums für Arbeit und Wirtschaft – ausgenommen die Themenbereiche Alpenkonvention, KMU-Förderung und Tourismus – handelt, die Festlegungen der jeweils zuständigen Bewilligenden Stelle für die Verfahren zur Antragstellung.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40247862","since":"2023-01-01"} -->
@@ -186,21 +186,29 @@ anerkannt werden.
 - 11. sonstige Fördervoraussetzungen, Bedingungen oder Auflagen, insbesondere solche, die die Erreichung des Förderzweckes sichern sollen, vom Förderwerber nicht eingehalten wurden.
 (2) Abs. 1 Z 5 und Z 9 gelten nicht für Invekos-Maßnahmen, Abs. 1 Z 7, 8 und 10 gelten nicht für Invekos-Maßnahmen gemäß den Art. 21 bis 30 und 32 bis 35 der Verordnung (EU) 2021/2115 und für Sektormaßnahmen im Bereich Obst und Gemüse sowie im Bereich Wein.
 
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR40265879","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
+
+**Verbot der Umgehung rechtlicher Vorschriften**
+§ 13a. Wird zum Erlangen eines Vorteils eine Vorschrift des Unionsrechts gemäß § 1 Abs. 1 oder eine zu ihrer Durchführung erlassene nationale Vorschrift umgangen, insbesondere dadurch, dass die Fördervoraussetzungen künstlich, den Zielen der betroffenen Vorschrift zuwiderlaufend geschaffen wurden, darf der Vorteil nicht gewährt werden bzw. sind bereits ausgezahlte Förderungen zurückzuzahlen.
+
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40247871","since":"2023-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40265869","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Mitteilungspflichten**
 § 14. (1) Der Begünstigte hat jede Veränderung, die dazu führt, dass die tatsächlichen oder rechtlichen Verhältnisse nicht mehr mit seinen Angaben oder Erklärungen übereinstimmen, der AMA oder der Bewilligenden Stelle unverzüglich anzuzeigen, sofern nicht nach anderen Rechtsvorschriften für die Anzeige eine andere Frist vorgeschrieben ist.
 (2) Die Übertragung eines landwirtschaftlichen Betriebs ist von Übergeber und Übernehmer binnen vier Wochen ab Wirksamkeitsbeginn, jedoch rechtzeitig vor der nächsten Antragstellung anzuzeigen, außer die verzögerte Meldung ist auf Umstände zurückzuführen, die nicht in der Einflusssphäre von Übergeber und Übernehmer gelegen sind. Die Anzeige einer Betriebsübertragung (Bewirtschafterwechsel) ist eigenhändig zu unterschreiben.
+(3) Soweit für Meldungen, Korrekturen, Fotonachweise und sonstige Mitteilungen Funktionen der AMA MFA Fotos-APP verfügbar sind, kann die AMA MFA Fotos-APP als vollwertiges Kommunikationsmittel mit der AMA herangezogen werden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40247872","since":"2023-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40265870","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Wechsel des Bewirtschafters bzw. Projektträgers**
-§ 15. Für den Wechsel in der Person des Bewirtschafters oder des Projektträgers gelten folgende Vorgaben:
+§ 15. (1) Für den Wechsel in der Person des Bewirtschafters oder des Projektträgers gelten folgende Vorgaben:
 - 1. Kommt es bei Invekos-Maßnahmen zu einem Wechsel in der Person des Bewirtschafters und wird der landwirtschaftliche Betrieb nach Einreichung eines Mehrfachantrags und vor Erfüllung aller Bedingungen für die Fördergewährung vollständig mit Übernahme aller Verpflichtungen von einem Landwirt an einen anderen Landwirt übertragen, so wird die Beihilfe für den übertragenen Betrieb dem Antragsteller (Übergeber) gewährt, sofern alle Bedingungen für die Gewährung der Beihilfe auch im übertragenen Betrieb erfüllt werden.
 - 2. Kommt es bei Projektmaßnahmen und Sektormaßnahmen im Bereich Imkerei während der Umsetzung des Projekts oder während der Behalteverpflichtung zu einem Wechsel des Bewirtschafters bzw. Projektträgers, kann die Bewilligende Stelle der Fortführung des Projekts durch den Übernehmer im Rahmen eines Vertragsbeitritts zustimmen, vorausgesetzt der Übernehmer erfüllt zum Zeitpunkt des Vertragsbeitritts sämtliche persönliche Fördervoraussetzungen.
 - 3. Kommt es bei Sektormaßnahmen im Bereich Obst und Gemüse und im Bereich Wein während der Umsetzung des Projekts oder während der Behalteverpflichtung zu einem Wechsel des Bewirtschafters bzw. Projektträgers, ist die Fortführung des Projekts durch den Übernehmer im Rahmen einer Verpflichtungsübernahme zulässig, vorausgesetzt der Übernehmer erfüllt zum Zeitpunkt der Verpflichtungsübernahme sämtliche persönliche Fördervoraussetzungen.
+(2) Die AMA hat dem Übernehmer Einsicht in jene Daten zu gewähren, die in dem von der Agrarmarkt Austria vorgegebenen elektronischen System (Digitale Förderplattform) zum Projekt enthalten sind. Wird ein Vertragsbeitritt unter den Voraussetzungen gemäß Abs. 1 Z 2 durchgeführt ist dem Übergeber bis zum Abschluss des Projekts Zugriff auf die das Projekt betreffenden Förderdaten zu gewähren.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40247873","since":"2023-01-01"} -->
@@ -291,7 +299,7 @@ Als Zwergrinder gelten die Rassen Dahomey, Dexter, Kerry und Zwergzebu.
 - 5. eAMA: elektronisches System der AMA, in dem die verschiedenen Anwendungen einschließlich des Geografischen Informationssystems (Invekos-GIS) für die Begünstigten zur Verfügung gestellt werden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40255952","since":"2023-09-29","amended_by":"BGBl. II Nr. 289/2023"} -->
+<!-- {"label":"§ 23","id":"NOR40265871","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Referenzparzelle**
 § 23. (1) Referenzparzelle im Sinne des Art. 2 Abs. 2 der Verordnung (EU) 2022/1172 ist der physische Block, der als eindeutig nach außen abgrenzbar (zB durch Wald, Straßen, Gewässer) und durch in der Natur erkennbare, zusammenhängende Flächen gebildet wird, – bzw. bei Hutweiden und Almweideflächen der Schlag (das Segment) mit gleicher Oberflächenbeschaffenheit – und nach folgenden Arten unterschieden wird:
@@ -310,11 +318,12 @@ Als Zwergrinder gelten die Rassen Dahomey, Dexter, Kerry und Zwergzebu.
   - e) Flächen mit ihrer Hangneigung,
   - f) umweltsensibles Grünland gemäß GLÖZ 9,
   - g) Almen in Natura-2000-Gebieten gemäß GLÖZ 9,
-  - h) begrünte Abflusswege gemäß Fördermaßnahme 70-07 oder
-  - i) Grünland- und Ackerzahl gemäß Bodenschätzungsgesetz 1970 – BoSchätzG 1970, BGBl. Nr. 233/1970
+  - h) begrünte Abflusswege gemäß Fördermaßnahme 70-07,
+  - i) Grünland- und Ackerzahl gemäß Bodenschätzungsgesetz 1970 – BoSchätzG 1970, BGBl. Nr. 233/1970 oder
+  - j) schwere Böden gemäß GLÖZ 6
 vorzunehmen.
 (3) Die Festlegung der Hangneigung erfolgt durch ein digitales Geländehöhenmodell mit einer interpolierten Rasterweite von höchstens 5 m als Grundlage.
-(4) Landschaftselemente werden als Punkt oder Polygon gemäß den Definitionen laut GLÖZ 8 und der Sonderrichtlinie für das österreichische Programm zur Förderung einer umweltgerechten, extensiven und den natürlichen Lebensraum schützenden Landwirtschaft – SRL ÖPUL 2023 (inklusive Mehrnutzenhecken) digitalisiert. Sie müssen sich auf Referenzflächen – ausgenommen solche mit den Nutzungsarten gemäß § 24 Z 7, 9 und 10 und Hutweiden – befinden, an eine solche unmittelbar angrenzen oder in einem Abstand von höchstens 5 m zu einer Referenzfläche liegen.
+(4) Landschaftselemente werden als Punkt oder Polygon gemäß den Definitionen laut GLÖZ 8 und der Sonderrichtlinie für das österreichische Programm zur Förderung einer umweltgerechten, extensiven und den natürlichen Lebensraum schützenden Landwirtschaft – SRL ÖPUL 2023 (inklusive Agroforststreifen und Mehrnutzenhecken gemäß § 29 Z 4 und 5) digitalisiert. Sie müssen sich auf Referenzflächen – ausgenommen solche mit den Nutzungsarten gemäß § 24 Z 7, 9 und 10 und Hutweiden – befinden, an eine solche unmittelbar angrenzen oder – soweit es nicht Agroforststreifen und Mehrnutzenhecken betrifft – in einem Abstand von höchstens 5 m zu einer Referenzfläche liegen.
 (5) Der Antragsteller ist verpflichtet, erforderliche Ausweitungen der Referenzparzelle oder Änderungen der Art der Referenzparzelle umgehend, spätestens jedoch anlässlich der nächsten Antragstellung mittels dem von der AMA verfügbar gemachten Referenzänderungsantrag samt den erforderlichen Unterlagen bei der AMA zu veranlassen.
 (6) Einwände gegen die Festlegung der Referenzparzelle, soweit dies Auswirkungen auf die Fördergewährung hat, kann der Antragsteller im Verfahren zur Gewährung oder Rückforderung der jeweiligen Förderung erheben.
 
@@ -364,13 +373,13 @@ Weidenutzungen ab 15. September des Antragsjahres zählen nicht als Nutzung für
 (6) Sonstige Flächen sind Flächen, auf denen zwischenzeitlich (maximal drei Jahre) keine landwirtschaftliche Nutzung möglich ist, da diese vorübergehend anderweitig genutzt werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40255954","since":"2023-09-29","amended_by":"BGBl. II Nr. 289/2023"} -->
+<!-- {"label":"§ 26","id":"NOR40265872","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Grünlandwerdung**
 § 26. (1) Ackerflächen, die bereits fünf Jahre hindurch mit Gras oder anderen Grünfutterpflanzen (Ackerfutterkulturen) genutzt wurden, werden zu Grünland. Damit derartige Flächen nicht zu Grünland werden, muss auf den betreffenden Flächen spätestens im sechsten Jahr eine Fruchtfolgemaßnahme gesetzt werden oder eine Nachsaat mit mindestens zwei Arten von Gräsern und einer Aussaatmenge von mindestens 20 kg/ha erfolgen.
 (2) Von der Grünlandwerdung ausgenommen sind
 - 1. gemäß den Art. 22, 23 oder 24 der Verordnung (EG) Nr. 1257/1999, Art. 39 der Verordnung (EG) Nr. 1698/2005, Art. 28 der Verordnung (EU) Nr. 1305/2013 oder Art. 46 der Verordnung (EU) Nr. 1307/2013 stillgelegte Flächen,
-- 2. Grünbrachen im Rahmen von GLÖZ 8,
+- 2. Grünbrachen im Rahmen von GLÖZ 8 oder nichtproduktive Ackerflächen im Rahmen der Fördermaßnahme 31-05,
 - 3. Pufferstreifen unter GLÖZ 4,
 - 4. Biodiversitätsflächen im Rahmen der Fördermaßnahmen 70-01 und 70-02,
 - 5. Flächen im Rahmen der Fördermaßnahmen 70-16 und 70-17 sowie weitergeführte 20-jährige Verpflichtungen,
@@ -394,7 +403,7 @@ Weidenutzungen ab 15. September des Antragsjahres zählen nicht als Nutzung für
 (3) Flächen stehen dem Landwirt zur Verfügung, wenn der Landwirt, sei es durch Eigentum, Pacht oder sonstige Nutzungsüberlassung, zur Nutzung berechtigt ist und das Nutzungsrecht, sofern es im Rahmen von Stichprobenkontrollen nicht durch Datenabgleich nachvollziehbar ist, auf Verlangen nachweisen kann.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40247886","since":"2023-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR40265873","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Landwirtschaftliche Flächen mit Landschaftselementen und Bäumen**
 § 29. Zur förderfähigen Fläche bei Flächen, bei denen das Pro-rata-System nicht zur Anwendung kommt, zählen auch:
@@ -402,8 +411,10 @@ Weidenutzungen ab 15. September des Antragsjahres zählen nicht als Nutzung für
   - a) insbesondere Hecken, Raine, Gräben und Mauern, die Bestandteil guter landwirtschaftlicher Anbau- oder Nutzungspraktiken auf landwirtschaftlichen Flächen sind, oder
   - b) Pufferstreifen zwischen biologisch und konventionell bewirtschafteten Flächen,
 die eine durchschnittliche Breite von 2 m nicht überschreiten,
-- 2. Landschaftselemente gemäß GLÖZ 8, soweit nicht für bestimmte Fördermaßnahmen diese ausdrücklich ausgeschlossen sind, sowie
-- 3. Landschaftselemente und sonstige natürliche Merkmale mit einer Größe von weniger als 100 m², wenn deren Gesamtausmaß 6% der Gesamtfläche der landwirtschaftlichen Parzelle nicht überschreitet.
+- 2. Landschaftselemente gemäß GLÖZ 8, soweit nicht für bestimmte Fördermaßnahmen diese ausdrücklich ausgeschlossen sind,
+- 3. Landschaftselemente und sonstige natürliche Merkmale mit einer Größe von weniger als 100 m², wenn deren Gesamtausmaß 6% der Gesamtfläche der landwirtschaftlichen Parzelle nicht überschreitet,
+- 4. Agroforststreifen als direkt an Ackerflächen angrenzende, ab dem Jahr 2020 neu angelegte Elemente, die mit Gehölzen, jedoch ausgenommen Gehölze der Arten Fertile Paulownia (Paulownia tomentosa), Götterbaum (Ailanthus altissima), Essigbaum (Rhus typhina), Chinesischer Talgbaum (Triadica sebifera), Mesquitebaum (Prosopis juliflora), Seidiger Nadelbusch (Hakea sericea), Kreuzstrauch (Baccharis halimifolia), Sommerflieder (Buddleja davidii), Robinie (Robinia pseudoacacia), Eschenahorn (Acer negundo), Rotesche (Fraxinus pennsylvanica), Späte Traubenkirsche (Prunus serotina), Gew. Schneebeere (Symphoricarpos albus), Ölweiden (Elaeagnus), bestockt sind. Agroforststreifen müssen eine durchschnittliche Breite von mindestens 2 m bzw. maximal 10 m aufweisen und mit einer Dichte von mindestens 10 bis maximal 25 Bäumen pro 100 Laufmeter sowie einem maximalen Baumabstand von 15 m bepflanzt sein. Der Agroforststreifen darf keiner Spezialkultur gemäß § 25 Abs. 4 entsprechen. Die Pflanzung von Sträuchern zwischen den Bäumen ist zulässig, sowie
+- 5. Mehrnutzenhecken als direkt an Ackerflächen angrenzende, ab dem Jahr 2023 bis 15. Mai des jeweiligen Antragsjahres neu angelegte Hecken mit überwiegend Sträuchern und Obstbäumen, welche im Rahmen eines von der fachlich zuständigen Landesdienststelle erstellten Konzeptes angelegt und in einem entsprechenden Layer im Invekos-GIS der AMA schlagbezogen erfasst und bestätigt werden. Mehrnutzenhecken müssen eine durchschnittliche Breite von mindestens 5 m bzw. maximal 20 m aufweisen. Der krautige Bereich ist dauerhaft zu begrünen und hat zumindest 20% zu umfassen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40275087","since":"2023-01-01","amended_by":"BGBl. II Nr. 1/2026"} -->
@@ -444,7 +455,7 @@ angewendet wird.
 (5) Anträge und Anzeigen gemäß § 4 Abs. 2, die mithilfe der Landwirtschaftskammer abgegeben werden, sind im Original der AMA weiterzuleiten. Für die Rechtzeitigkeit der Antragstellung ist deren Einlangen in der AMA maßgeblich. Für das Verfahren bei der Ausfüllung der E-Anträge oder Papier-Anträge sind die Abs. 1 bis 3 sinngemäß anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40255955","since":"2023-09-29","amended_by":"BGBl. II Nr. 289/2023"} -->
+<!-- {"label":"§ 33","id":"NOR40265874","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Einreichfristen des Mehrfachantrags**
 § 33. (1) Der Mehrfachantrag umfasst den geodatenbasierten Antrag gemäß Art. 65 Abs. 4 lit. a der Verordnung (EU) 2021/2116 sowie allfällige tierbezogene Fördermaßnahmen.
@@ -467,12 +478,12 @@ angewendet wird.
 - 2. sofern der Begünstigte noch nicht auf einen Verstoß hingewiesen wurde oder von der Absicht unterrichtet wurde, eine Vor-Ort-Kontrolle durchzuführen oder bei einer Vor-Ort-Kontrolle ein Verstoß festgestellt wurde,
   - a) die Änderung der Schlagnutzungsart oder monitoringfähiger Förderbedingungen, sofern der Begünstigte noch nicht auf eine Abweichung gemäß § 38 Abs. 3 hingewiesen wurde, bis 15 Kalendertage vor der Auszahlung,
   - b) Änderungen der Antragsangaben, die nicht mit Prämienerhöhungen oder anderen förderrelevanten Vorteilen verbunden sind und zum Zeitpunkt der Korrektur noch prüfbar oder belegbar sind,
-  - c) die gänzliche oder teilweise Rücknahme des Förderantrags längstens bis 30. September,
+  - c) die gänzliche oder teilweise Rücknahme des Förderantrags längstens bis 15 Kalendertage vor der Auszahlung,
   - d) die Rücknahme einzelner Flächen oder Tiere nach dem 30. September und
   - e) die Korrektur der Durchschnittstierliste, sofern dafür geeignete Nachweise erbracht werden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40255956","since":"2024-01-01","amended_by":"BGBl. II Nr. 289/2023"} -->
+<!-- {"label":"§ 34","id":"NOR40265875","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Inhalt des Mehrfachantrags**
 § 34. (1) Der Antragsteller hat auf den im eAMA verfügbar gemachten Unterlagen
@@ -502,7 +513,7 @@ Die in lit. b und c genannte Almauftriebsliste der Tierhalter kann durch den Alm
   - a) bei Hanfflächen im Fall des Anbaus verschiedener Hanfsorten je Hanfsorte ein eigener Schlag zu bilden ist, einschließlich Sortenangabe und Angabe der Saatgutmenge pro ha,
   - b) bei seltenen landwirtschaftlichen Kulturpflanzen je Sorte ein eigener Schlag zu bilden ist, einschließlich Sortenangabe,
   - c) gegebenenfalls je Sorte und Pflanzjahr bei Weinflächen ein eigener Schlag zu bilden ist,
-  - d) die Landschaftselemente gemäß Anlage 2, die in der Verfügungsgewalt des Antragstellers stehen und im Rahmen von GLÖZ 8 oder für Fördermaßnahmen zu erhalten sind, anzugeben sind,
+  - d) die Landschaftselemente gemäß Anlage 2, Agroforststreifen sowie Mehrnutzenhecken, die in der Verfügungsgewalt des Antragstellers stehen und im Rahmen von GLÖZ 8 oder für Fördermaßnahmen zu erhalten sind, anzugeben sind,
   - e) sonstige punktförmige Landschaftselemente, die in der Verfügungsgewalt des Antragstellers stehen und für Fördermaßnahmen zu erhalten sind, anzugeben sind und
   - f) im Rahmen der Fördermaßnahme 70-02 bei allen Flächen, der Fördermaßnahme 70-03 bei Grünland- und Ackerfutterflächen, der Fördermaßnahmen 70-09 und 70-10 bei Obst-, Hopfen- und Weinflächen sowie der Fördermaßnahme 70-12 bei Almweideflächen und der Fördermaßnahme 70-14 bei Ackerflächen anzugeben ist, ob und welche Art von Pflanzenschutzmitteln auf der Fläche verwendet werden,
 - 13. im Falle der Bewässerung von Flächen die Angabe, ob eine Bewilligung der Wasserrechtsbehörde vorhanden ist.
@@ -595,7 +606,7 @@ Die in Z 2 genannten Überprüfungen können anhand einer Zufallsstichprobe vorg
 (5) Ergibt sich bei der ergänzenden Umverteilungseinkommensstützung für Nachhaltigkeit gemäß § 8b MOG 2021 oder bei der ergänzenden Einkommensstützung für Junglandwirte gemäß § 8c MOG 2021 eine Differenz zwischen der gemäß der § 8b Abs. 1 bzw. § 8c Abs. 1 MOG 2021 festgelegten förderfähigen Höchstfläche von 40 ha, so wird die angemeldete Fläche an den niedrigeren Wert der beiden Werte angeglichen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40255959","since":"2023-09-29","amended_by":"BGBl. II Nr. 289/2023"} -->
+<!-- {"label":"§ 43","id":"NOR40265876","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Berechnungsgrundlage in Bezug auf tierbezogene Fördermaßnahmen**
 § 43. (1) Die im Betrieb vorhandenen Tiere bei Rindern, Schafen und Ziegen gelten nur als ermittelt, wenn sie im Mehrfachantrag identifiziert sind oder im Fall von Rindern aus der Rinderdatenbank ermittelt werden.
@@ -609,14 +620,14 @@ Die in Z 2 genannten Überprüfungen können anhand einer Zufallsstichprobe vorg
 - 6. Bei alpungsrelevanten Meldungen, die nach der in § 8 der Rinderkennzeichnungs-Verordnung 2021 bzw. § 6 der Tierkennzeichnungs- und Registrierungsverordnung 2009, BGBl. II Nr. 291/2009, festgelegten Frist einlangen, gilt das betreffende Tier als ermittelt, wobei für die Erreichung der Mindestalpungsdauer
   - a) im Falle des Almauftriebs der Meldetag unter Einrechnung der Meldefrist (§ 34 Abs. 2 Z 11) als Beginn und
   - b) im Falle das Almabtriebs der Tag des tatsächlichen Abtriebs als Ende
-heranzuziehen ist.
+heranzuziehen ist. Dies gilt auch für eine Meldung des Zugangs nach § 7 der Rinderkennzeichnungs-Verordnung 2021 nach einem Almabtrieb des betreffenden Tieres.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40247901","since":"2023-01-01"} -->
+<!-- {"label":"§ 44","id":"NOR40265877","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Veranlassung nach Flächenmonitoring**
 § 44. (1) Wird innerhalb der in § 33 Abs. 3 Z 1 genannten Frist eine Korrektur des Mehrfachantrags vorgenommen oder kann die Einhaltung der Förderbedingungen belegt werden, ist die betroffene Fläche als ermittelt anzusehen.
-(2) Wird innerhalb der in § 33 Abs. 3 Z 1 genannten Frist keine Korrektur vorgenommen bzw. kann die Einhaltung der Förderbedingungen nicht belegt werden, ist die betroffene Fläche als nicht ermittelt anzusehen.
+(2) Wird innerhalb der in § 33 Abs. 3 Z 1 genannten Frist keine Korrektur vorgenommen bzw. kann die Einhaltung der Förderbedingungen nicht belegt werden, ist die betroffene Fläche als nicht ermittelt bzw. sind die Förderbedingungen als nicht eingehalten anzusehen.
 (3) Sofern erforderlich, kann alternativ eine Klärung durch die AMA mittels Besichtigung der betroffenen Fläche durchgeführt werden.
 
 ## § 45
@@ -773,12 +784,12 @@ Beträgt der nach Abs. 3 bestimmte Prozentsatz mehr als 30%, so wird im Rahmen d
 § 59. Der Durchführungszeitraum für ein Projekt der Fördermaßnahmen 55-01, 55-02, 55-04, 55-05 und 55-06 kann bis zu ein Jahr und für ein Projekt der Fördermaßnahmen 55-03, 55-07 und 55-08 bis zu drei Jahre betragen. Wenn durch eine vom Förderwerber nicht verschuldete Verzögerung das Projektziel nicht innerhalb des ursprünglichen Durchführungszeitraums erreicht werden kann, kann der Durchführungszeitraum entsprechend, gegebenenfalls über den Zeitraum von einem bzw. drei Jahren hinaus, verlängert werden. Die Verlängerung der Projektlaufzeit ist vor ihrem Ablauf zu beantragen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40247917","since":"2023-01-01"} -->
+<!-- {"label":"§ 60","id":"NOR40265878","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Durchführungszeitraum Sektormaßnahmen Wein**
 § 60. (1) Der Durchführungszeitraum für ein Projekt der Fördermaßnahme 58-01 beträgt bis zu zwei Jahre. Der Fristenlauf beginnt unbeschadet der Kostenanerkennung ab Antragstellung mit dem Datum der Genehmigung des Förderantrags. Eine Verlängerung der Projektlaufzeit ist nicht zulässig.
 (2) Der Durchführungszeitraum für ein Projekt der Fördermaßnahme 58-02 endet spätestens am 31. Mai des auf die Antragstellung folgenden Kalenderjahres, ausgenommen im Fall der Verlängerung der Frist für die Einreichung des Zahlungsantrags gemäß § 227 Abs. 1.
-(3) Der Durchführungszeitraum für ein Projekt der Fördermaßnahmen 58-03 und 58-04 kann bis zu drei Jahre betragen. Eine Verlängerung der Projektlaufzeit um bis zu zwei Jahre, maximal bis zum 30. Juni des letzten Jahres der Förderperiode, kann bis spätestens drei Monate vor dem Ende des Durchführungszeitraums beantragt werden. Ausgenommen sind Absatzförderungsmaßnahmen, die auf die Konsolidierung der Absatzmärkte ausgerichtet sind. Mit dem Antrag auf Verlängerung ist eine Bewertung der zum Berichtszeitpunkt feststellbaren Ergebnisse gemäß § 241 Abs. 2 vorzulegen.
+(3) Der Durchführungszeitraum für ein Projekt der Fördermaßnahmen 58-03 und 58-04 kann bis zu drei Jahre betragen. Eine Verlängerung der Projektlaufzeit um bis zu zwei Jahre, maximal bis zum 30. Juni des letzten Jahres der Förderperiode, sofern erforderlich in Verbindung mit einer Kostenerhöhung für im Rahmen der Verlängerung durchgeführte zusätzliche Aktivitäten, kann bis spätestens drei Monate vor dem Ende des Durchführungszeitraums beantragt werden. Ausgenommen sind Absatzförderungsmaßnahmen, die auf die Konsolidierung der Absatzmärkte ausgerichtet sind. Mit dem Antrag auf Verlängerung ist eine Bewertung der zum Berichtszeitpunkt feststellbaren Ergebnisse gemäß § 241 Abs. 2 vorzulegen.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40247918","since":"2023-01-01"} -->
@@ -800,7 +811,7 @@ Beträgt der nach Abs. 3 bestimmte Prozentsatz mehr als 30%, so wird im Rahmen d
 - 3. Personalkosten.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40255961","since":"2023-09-29","amended_by":"BGBl. II Nr. 289/2023"} -->
+<!-- {"label":"§ 63","id":"NOR40265880","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Investitionskosten**
 § 63. (1) Als Investitionskosten gelten:
@@ -815,6 +826,7 @@ Beträgt der nach Abs. 3 bestimmte Prozentsatz mehr als 30%, so wird im Rahmen d
 (5) Investitionen in Infrastrukturen mit Gesamtkosten über 5 Mio € (netto), die nicht in der Lokalen Entwicklungsstrategie der LEADER-Regionen enthalten sind, sind in den Fördermaßnahmen 73-09, 73-10, 73-11, 73-14 und 73-16 nicht förderfähig. Als Infrastrukturinvestition gelten Investitionen in die Bereitstellung öffentlicher Güter und Dienstleistungen.
 (6) Als nicht produktive Investitionen im Sinne des Art. 73 Abs. 4 der Verordnung (EU) 2021/2115 gelten Investitionen, die nicht zu einer erheblichen Steigerung des Wertes des Unternehmens oder seiner Rentabilität führen.
 (7) Investitionen in materielle und immaterielle Vermögenswerte, einschließlich im Rahmen von Leasingverträgen, können aus dem Betriebsfonds als ein Betrag oder in im operationellen Programm genehmigten Tranchen finanziert werden. Überschreitet der in Artikel 11 Abs. 1 Unterabs. 1 lit. b der Verordnung (EU) 2022/126 genannte Zeitraum für eine bestimmte Investition die Laufzeit des operationellen Programms, so kann diese auf ein nachfolgendes operationelles Programm übertragen werden.
+(8) Art. 73 der Verordnung (EU) 2021/2115 ist auf Projekte der Fördermaßnahmen 77-02 und 77-05 anzuwenden.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40247921","since":"2023-01-01"} -->
@@ -841,10 +853,10 @@ Beträgt der nach Abs. 3 bestimmte Prozentsatz mehr als 30%, so wird im Rahmen d
 (7) Im Falle der Förderfähigkeit von Gebietskörperschaften und deren Einrichtungen sind Kosten für Gehälter von öffentlich Bediensteten förderfähig, soweit diese Gehälter mit den Ausgaben für projektbezogene Tätigkeiten, die die betreffende Stelle ohne das betreffende Projekt nicht durchführen würde, in Zusammenhang stehen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40247923","since":"2023-01-01"} -->
+<!-- {"label":"§ 66","id":"NOR40265881","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Leistungserbringung durch Dritte**
-§ 66. (1) Werden in einem Projekt Leistungen von verbunden Unternehmen und Partnerunternehmen gemäß Art. 3 Abs. 2 und 3 des Anhangs zur Empfehlung 2003/361/EG betreffend die Definition von Kleinstunternehmen sowie der kleinen und mittleren Unternehmen, ABl. Nr. L 124 vom 20.5.2003 S.36, oder von Vereinen, Personengesellschaften und Unternehmen erbracht, deren Organe oder Gesellschafter sowohl beim Förderwerber als auch beim Auftragnehmer eine Funktion innehaben, sind ausschließlich Selbstkosten ohne Gewinnaufschläge förderfähig.
+§ 66. (1) Werden in einem Projekt Leistungen von verbunden Unternehmen und Partnerunternehmen gemäß Art. 3 Abs. 2 und 3 des Anhangs I der Verordnung (EU) Nr. 651/2014 zur Feststellung der Vereinbarkeit bestimmter Gruppen von Beihilfen mit dem Binnenmarkt in Anwendung der Artikel 107 und 108 des Vertrags über die Arbeitsweise der Europäischen Union, ABl. Nr. L 187 vom 26.6.2014, S. 1, oder von Vereinen, Personengesellschaften und Unternehmen erbracht, deren Organe, Geschäftsführer, Gesellschafter oder anderweitige Funktionsträger sowohl beim Förderwerber als auch beim Auftragnehmer eine Funktion innehaben, sind ausschließlich Selbstkosten ohne Gewinnaufschläge förderfähig.
 (2) Wenn die Selbstkosten nicht mit einem vertretbaren Aufwand ermittelt werden können oder Zweifel daran bestehen, dass die geschätzten Selbstkosten kostengünstiger sind als externe Beauftragungen, müssen mindestens drei schriftliche Angebote oder unverbindliche Preisauskünfte von unabhängigen Unternehmen vorgelegt werden.
 (3) Abweichungen von den Abs. 1 und Abs. 2 sind nur in begründeten Ausnahmefällen und unter der Voraussetzung einer entsprechenden anderweitigen Dokumentation betreffend die Plausibilität der Kosten zulässig.
 
@@ -855,7 +867,7 @@ Beträgt der nach Abs. 3 bestimmte Prozentsatz mehr als 30%, so wird im Rahmen d
 § 67. Unbare Eigenleistungen in Form der Erbringung bzw. Bereitstellung von Arbeitsleistungen, Waren, Maschinen, Dienstleistungen, Grundstücken und Immobilien, für die keine durch Rechnungen oder gleichwertige Belege nachgewiesene Zahlung erfolgt ist, sind im Rahmen von Projektmaßnahmen unter den Bedingungen des Art. 67 Abs. 1 der Verordnung (EU) 2021/1060 mit gemeinsamen Bestimmungen für den Europäischen Fonds für regionale Entwicklung, den Europäischen Sozialfonds Plus, den Kohäsionsfonds, den Fonds für einen gerechten Übergang und den Europäischen Meeres-, Fischerei- und Aquakulturfonds sowie mit Haushaltsvorschriften für diese Fonds und für den Asyl-, Migrations- und Integrationsfonds, den Fonds für die innere Sicherheit und das Instrument für finanzielle Hilfe im Bereich Grenzverwaltung und Visumpolitik, ABl. Nr. 231 vom 30.6.2021 S. 159, förderfähig. Einschränkungen auf Fördermaßnahmenebene hinsichtlich der Art der förderfähigen unbaren Eigenleistungen sind zulässig.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40247925","since":"2023-01-01"} -->
+<!-- {"label":"§ 68","id":"NOR40265882","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Nicht förderfähige Kosten**
 § 68. (1) Nicht förderfähige Kosten sind insbesondere:
@@ -863,7 +875,7 @@ Beträgt der nach Abs. 3 bestimmte Prozentsatz mehr als 30%, so wird im Rahmen d
 - 2. Kosten auf Basis von Rechnungsbelegen mit einem Betrag von weniger als 100 € (netto), ausgenommen Nächtigungskosten; diese Kleinbetragsgrenze kann maßnahmenspezifisch erhöht oder gesenkt werden; für Sektormaßnahmen im Bereich Obst und Gemüse – mit Ausnahme der Fördermaßnahme 47-08 – Kosten auf Basis von Rechnungsbelegen mit einem Betrag von weniger als 1 000 € (netto);
 - 3. Kosten für eine zusammengehörige Leistung mit einem Rechnungsbetrag von über 5 000 € (netto), die bar bezahlt wurden;
 - 4. Kosten, die von Dritten endgültig getragen werden;
-- 5. Umsatzsteuern auf förderfähige Güter und Dienstleistungen, außer diese sind nachweislich, tatsächlich und endgültig von vorsteuerabzugsberechtigten Förderwerbern zu tragen;
+- 5. Umsatzsteuern auf förderfähige Güter und Dienstleistungen, außer diese sind nachweislich, tatsächlich und endgültig von Förderwerbern zu tragen;
 - 6. Finanzierungs- und Versicherungskosten, ausgenommen Kosten für Ernteversicherungen, in der Fördermaßnahme 47-24;
 - 7. Kosten für leasingfinanzierte Investitionsgüter, ausgenommen die vom Förderwerber für die Sektormaßnahmen Obst und Gemüse im Durchführungszeitraum und für Projektmaßnahmen im für die Förderperiode geltenden Abrechnungszeitraum gezahlten Leasingraten, abzüglich der Finanzierungskosten;
 - 8. Nicht bezahlte Rechnungs-Teilbeträge (zB Schadenersatzforderungen, Garantieleistungen, Skonti, Rabatte, Haftrücklässe etc.);
@@ -885,11 +897,12 @@ Beträgt der nach Abs. 3 bestimmte Prozentsatz mehr als 30%, so wird im Rahmen d
 (3) Für Projekte zur Umsetzung der lokalen Entwicklungsstrategie im Rahmen der Fördermaßnahme 77-05 sind Kosten ab dem Datum des Vorliegens eines positiven Beschlusses des Projektauswahlgremiums anzuerkennen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40247927","since":"2023-01-01"} -->
+<!-- {"label":"§ 70","id":"NOR40265883","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Umgang mit Einnahmen**
 § 70. (1) Während der Umsetzung des Projekts und bei nicht wettbewerbsrelevanten Projekten im Zeitraum der Behalteverpflichtung erzielte Nettoeinnahmen führen nicht zu einer Kürzung der Förderung, solange die Summe aus Nettoeinnahmen und Förderung die Gesamtkosten des Projekts nicht übersteigt.
 (2) Abs. 1 gilt nicht für die Sektormaßnahmen im Bereich Obst und Gemüse.
+(3) Abs. 1 gilt nicht, wenn die Kosten pauschal im Wege eines Einheitskostensatzes abgerechnet werden.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40247928","since":"2023-01-01"} -->
@@ -902,13 +915,15 @@ Beträgt der nach Abs. 3 bestimmte Prozentsatz mehr als 30%, so wird im Rahmen d
 (3) Werden die erbrachten Leistungen im Projekt nicht auf Basis tatsächlich getätigter Ausgaben, sondern mittels vereinfachter Kostenoptionen abgerechnet, entfällt die Verpflichtung gemäß Abs. 1.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40247929","since":"2023-01-01"} -->
+<!-- {"label":"§ 72","id":"NOR40265884","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Behalteverpflichtung (Dauerhaftigkeit von Investitionen)**
 § 72. (1) Die geförderte Investition muss mindestens fünf Jahre nach der Abschlusszahlung an den Förderwerber von ihm innerhalb des Programmgebiets ordnungsgemäß und den Zielen oder Durchführungsbedingungen des jeweiligen Projekts entsprechend genutzt und instandgehalten werden. Die Behalteverpflichtung kann maßnahmenspezifisch auf bis zu zehn Jahre verlängert werden.
+(1a) Im Falle des Eintritts eines versicherbaren Elementarschadereignisses ist die geförderte Investition, die der Versicherungspflicht gemäß § 73 unterliegt, unter Heranziehung der Versicherungsleistung ehest möglich wieder zu errichten. Eine neuerliche Förderung bereits geförderter Teile der Investition ist dabei innerhalb der Behalteverpflichtung ausgeschlossen. Wird die Instandsetzungsverpflichtung erfüllt, liegt kein Verstoß gegen Abs. 1 vor. Der Eintritt des Elementarschadereignisses ist gemäß § 14 zu melden.
+(1b) Abweichend von Abs. 1 hat der Förderwerber den Betrieb einer im Rahmen der Fördermaßnahmen 73-10, 73-11, 73-16 oder 77-05 geförderten Infrastruktur, welche im allgemeinen Interesse genutzt wird, durch Abschluss oder Weiterführung eines Pachtvertrags oder einer sonstigen Nutzungsvereinbarung mit geeigneten Dritten sicherzustellen, sofern die Investition nicht von ihm selbst betrieben wird.
 (2) Abweichend von Abs. 1 beginnt die Behalteverpflichtung für Investitionen im Rahmen operationeller Programme ab Erlassung des Bescheides, mit dem über die Endzahlung für das Jahresarbeitsprogramm entschieden wird.
-(3) Kommt es innerhalb dieser Frist zu einem Unternehmer- bzw. Bewirtschafterwechsel und wird ein Vertragsbeitritt unter den Voraussetzungen des § 15 Z 2 durchgeführt, kann die restliche Behalteverpflichtung durch den Übernehmer erfüllt werden, sofern der Übernehmer die persönlichen Fördervoraussetzungen erfüllt.
-(4) Ändert sich ausschließlich der Besitz oder das Eigentum an der geförderten Investition, liegt hingegen eine Verletzung der Behalteverpflichtung vor.
+(3) Kommt es innerhalb dieser Frist zu einem Unternehmer- bzw. Bewirtschafterwechsel und wird ein Vertragsbeitritt unter den Voraussetzungen des § 15 Abs. 1 Z 2 oder eine Verpflichtungsübernahme gemäß § 15 Abs. 1 Z 3 durchgeführt, kann die restliche Behalteverpflichtung durch den Übernehmer erfüllt werden, sofern der Übernehmer die persönlichen Fördervoraussetzungen erfüllt.
+(4) Ändert sich ausschließlich der Besitz oder das Eigentum an der geförderten Investition, liegt hingegen eine Verletzung der Behalteverpflichtung vor; dies gilt nicht für Investitionen auf Waldflächen bei Projekten der Fördermaßnahme 73-04.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR40247930","since":"2023-01-01"} -->
@@ -950,7 +965,7 @@ Beträgt der nach Abs. 3 bestimmte Prozentsatz mehr als 30%, so wird im Rahmen d
 - 4. nicht buchführungspflichtige Förderwerber, die im öffentlich-rechtlichen Bereich tätig sind und eine Einnahmen/Ausgaben-Rechnung führen, in Abstimmung mit der Bewilligenden Stelle eine geeignete Projektkostenabgrenzung im Rahmen der geltenden Regelungen (zB Anlagenkonto, Zusatz zum Dienstvertrag, gesondertes Projekt zur Abgrenzung der förderfähigen Kosten im Rahmen der außerordentlichen Haushaltsführung/ Kameralistik) vornehmen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40255964","since":"2023-09-29","amended_by":"BGBl. II Nr. 289/2023"} -->
+<!-- {"label":"§ 77","id":"NOR40265885","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **2. Abschnitt**
 **Antragstellung**
@@ -959,6 +974,7 @@ Beträgt der nach Abs. 3 bestimmte Prozentsatz mehr als 30%, so wird im Rahmen d
 (2) Abweichend von Abs. 1 ist die Förderung im Sektor Obst und Gemüse durch Vorlage eines operationellen Programms samt Jahresarbeitsprogrammen sowie durch Vorlage zumindest eines Zahlungsantrags je Jahresarbeitsprogramm zu beantragen.
 (3) Die im Projekt geplanten Leistungen sind im Förderantrag den maßnahmenspezifischen Fördergegenständen zuzuordnen und in die Ebenen Arbeitspakete und Aktivitäten zu gliedern. Der Detailierungsgrad der Darstellung der geplanten Leistungen kann maßnahmenspezifisch vorgegeben werden. Für mehrjährige Projekte kann die Vorlage von Jahresarbeitsprogrammen vorgeschrieben werden.
 (4) Für die Fördermaßnahmen 55-01, 55-03, 55-05, 55-06, 55-07 und 55-08 können Förder- und Zahlungsanträge im Auftrag von im Bereich der Bienenzucht und Imkereiwirtschaft bundes- und landesweit tätigen Organisationen auch von einer bundesweit tätigen Organisation, die diese Organisationen repräsentiert, gestellt werden, auch wenn der bundesweit tätigen Organisation im Rahmen der betreffenden Sektormaßnahme selbst keine Kosten entstanden sind.
+(5) Land- und Forstwirte können die Landwirtschaftskammern im elektronischen Antragssystem der Agrarmarkt Austria für Projekt- und Sektormaßnahmen (Digitale Förderplattform) bevollmächtigen, für sie Anträge und Anzeigen gemäß § 4 Abs. 1 zu stellen, soweit die technischen Voraussetzungen dafür gegeben sind. Schreiben der Zahlstelle und der Bewilligenden Stelle sind weiterhin dem Antragsteller zur Kenntnis zu bringen.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR40247935","since":"2023-01-01"} -->
@@ -1063,7 +1079,7 @@ Beträgt der nach Abs. 3 bestimmte Prozentsatz mehr als 30%, so wird im Rahmen d
 § 85. Änderungen des Projekts können bis zum 30. Juni, bei mehrjährigen Projekten bis zum 30. Juni des Kalenderjahres, in dem der Durchführungszeitraum endet, beantragt werden, soweit nicht für die von der Änderung betroffenen Leistungen bereits ein Zahlungsantrag eingereicht wurde.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40247943","since":"2023-01-01"} -->
+<!-- {"label":"§ 86","id":"NOR40265886","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Projektänderungen bei Sektormaßnahmen Wein**
 § 86. (1) Wesentliche Änderungen des Projekts können bis zum Ende der jeweiligen Frist für die Einreichung des Förderantrages beantragt werden. Abweichend hiervon können Anträge auf wesentliche Änderungen
@@ -1075,8 +1091,8 @@ eingereicht werden.
 - 1. Aufnahme eines neuen Arbeitspakets mit Kostenerhöhung oder Kostenumschichtung,
 - 2. Ersetzen von Arbeitspaketen durch neue Arbeitspakete ohne Kostenerhöhung,
 - 3. Kostenerhöhungen oder Änderungen, die eine Erhöhung der Förderung in den ursprünglichen Arbeitspaketen zur Folge haben,
-- 4. Änderungen, die eine Reduktion der genehmigten Gesamtkosten von mehr als 20% zur Folge haben,
-- 5. Kostenverschiebungen zwischen den einzelnen genehmigten Arbeitspaketen der Fördermaßnahmen 58-03 und 58-04 in Höhe von mehr 20% der genehmigten Kosten oder eine Änderung der genehmigten Zielmärkte und
+- 4. Änderungen, die eine Reduktion der Gesamtkosten von mehr als 20% zur Folge haben,
+- 5. Kostenverschiebungen zwischen den einzelnen Arbeitspaketen der Fördermaßnahmen 58-03 und 58-04 in Höhe von mehr als 20% der Kosten oder eine Änderung der Zielmärkte und
 - 6. Änderung der von der Fördermaßnahme 58-01 betroffenen Schläge oder der genehmigten Wirtschaftsweise oder der genehmigten Rebsorte, soferne diese Änderung der Rebsorte Auswirkungen auf die vorgeschriebene Bewirtschaftungsweise hat.
 (4) Kosten betreffend wesentliche Änderungen des Projekts sind erst ab Beantragung der Änderung förderfähig.
 (5) Unwesentliche Änderungen, die sich nicht auf die Förderfähigkeit und die Ziele der jeweiligen Sektormaßnahmen auswirken, können vom Förderwerber bis zur Vorlage des Zahlungsantrages gemeldet werden.
@@ -1107,11 +1123,11 @@ eingereicht werden.
 (2) Die Verwaltungskontrolle ist von den Bewilligenden Stellen durchzuführen, die Vor-Ort-Kontrolle und Ex-Post-Kontrolle hat durch Bedienstete der AMA zu erfolgen, die nicht in der Verwaltungskontrolle tätig sind.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40247946","since":"2023-01-01"} -->
+<!-- {"label":"§ 89","id":"NOR40265887","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Verwaltungskontrolle Förderantrag**
 § 89. (1) Alle Förderanträge sind einer Verwaltungskontrolle zu unterziehen, die sich auf alle förderrelevanten Elemente bezieht; das sind insbesondere die Förderfähigkeit der Förderwerber, die Erfüllung der Fördervoraussetzungen, Verpflichtungen und Auflagen für das beantragte Projekt, die Förderfähigkeit und Plausibilität der beantragten Kosten sowie das Auswahlverfahren bei Projektmaßnahmen.
-(2) Im Rahmen der Fördermaßnahmen 73-02 bis 73-04, 73-07 bis 73-15, 73-17, 77-02, 77-03, 77-05, 77-06 und 78-03 kann die Plausibilität der Kosten auf Antrag des Förderwerbers auch erst zum Zeitpunkt der Verwaltungskontrolle des Zahlungsantrags überprüft werden. Der Förderwerber hat mit dem Förderantrag eine begründete Kostenschätzung für jene Kosten einzureichen, die erst mit dem Zahlungsantrag plausibilisiert werden sollen.
+(2) Im Rahmen der Fördermaßnahmen 73-02, 73-07 bis 73-15, 73-17, 77-02, 77-03, 77-05, 77-06 und 78-03 kann die Plausibilität der Kosten auf Antrag des Förderwerbers auch erst zum Zeitpunkt der Verwaltungskontrolle des Zahlungsantrags überprüft werden. Der Förderwerber hat mit dem Förderantrag eine begründete Kostenschätzung für jene Kosten einzureichen, die erst mit dem Zahlungsantrag plausibilisiert werden sollen.
 (3) Unbeschadet von Abs. 1 und Abs. 2 kann die Kostenplausibilisierung gemäß § 90 Abs. 1 Z 5 mit dem Zahlungsantrag erfolgen.
 
 ## § 90
@@ -1132,7 +1148,7 @@ eingereicht werden.
 (5) Legt der Förderwerber nicht die gemäß Abs. 3 erforderlichen Plausibilisierungsunterlagen vor, sind die beantragten Leistungen nicht förderfähig. Hat der Förderwerber beantragt, die Kostenplausibilisierung gemäß Abs. 1 Z 1 und Z 2 gemäß § 89 Abs. 2 erst mit dem Zahlungsantrag durchzuführen, ist bei einem Verstoß gegen die Verpflichtung, die gemäß Abs. 3 erforderlichen Plausibilisierungsunterlagen vorzulegen, eine Finanzkorrektur bei der betroffenen, nicht plausibilisierten Rechnung in Höhe von mindestens 25% vorzunehmen.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40255969","since":"2023-09-29","amended_by":"BGBl. II Nr. 289/2023"} -->
+<!-- {"label":"§ 91","id":"NOR40265888","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Auswahlverfahren für Projektmaßnahmen**
 § 91. (1) Für sämtliche Projektmaßnahmen, ausgenommen die Fördermaßnahme 77-01 und Teile der Fördermaßnahmen 73-04 und 77-05, sind maßnahmenspezifisch
@@ -1142,8 +1158,8 @@ eingereicht werden.
   - c) geblocktes Auswahlverfahren mit laufender Antragstellung und zusätzliche Aufrufe für einzelne Themen und
 - 2. ein Bewertungsschema anhand von objektiven, nichtdiskriminierenden und zum Zeitpunkt der Antragstellung überprüfbaren Auswahlkriterien
 festzulegen. Ein Stichtag für ein geblocktes Auswahlverfahren ist mindestens 14 Tage vor dem Datum des Stichtags anzukündigen.
-(2) Soweit für die zielgerichtete Vergabe von Förderungen erforderlich, dürfen bei Aufrufen zur Einreichung von Förderanträgen Einschränkungen zu Förderwerbern und Fördergegenständen vorgenommen und zusätzliche Fördervoraussetzungen und Auflagen sowie Kostenobergrenzen je Projekt festgelegt werden. Die Frist zur Einreichung muss mindestens acht Wochen betragen.
-(3) Förderanträge, die sämtliche Fördervoraussetzungen erfüllen bzw. bedingt erfüllen, sind gemäß den für die Projektmaßnahme zum Zeitpunkt der Veröffentlichung des Stichtags für ein geblocktes Verfahren bzw. des Beginns des Aufrufs geltenden Auswahlkriterien in transparenter und dokumentierter Form zu bewerten.
+(2) Soweit für die zielgerichtete Vergabe von Förderungen erforderlich, dürfen bei Aufrufen zur Einreichung von Förderanträgen Einschränkungen zu Förderwerbern, Fördergegenständen und Durchführungszeitraum vorgenommen und zusätzliche Fördervoraussetzungen und Auflagen sowie Kostenobergrenzen je Projekt festgelegt werden. Die Frist zur Einreichung muss mindestens acht Wochen betragen.
+(3) Förderanträge, die sämtliche Fördervoraussetzungen erfüllen bzw. bedingt erfüllen, sind gemäß den für die Projektmaßnahme zum Zeitpunkt der Veröffentlichung des Stichtags für ein geblocktes Verfahren bzw. des Beginns des Aufrufs geltenden Auswahlkriterien in transparenter und dokumentierter Form zu bewerten. In begründeten Fällen kann die Bewertung der Förderanträge vor der Prüfung der Fördervoraussetzungen erfolgen.
 (4) Förderanträge, die die Mindestpunkteanzahl nicht erreichen, sind abzulehnen.
 (5) Förderanträge, die die Mindestpunkteanzahl oder mehr Punkte erreichen, sind entsprechend der erreichten Punktezahl zu reihen und abhängig vom für das Auswahlverfahren festgelegten Budget für eine Förderung auszuwählen. Im Falle eines Punktegleichstandes sind Förderanträge mit derselben Punktezahl zusätzlich nach dem hiefür in der jeweiligen Projektmaßnahme festgelegten Prozedere zu reihen.
 (6) Förderanträge, die in einem geblockten Verfahren mangels ausreichenden Budgets nicht ausgewählt werden, sind einmalig in das nächste Auswahlverfahren aufzunehmen.
@@ -1162,7 +1178,7 @@ festzulegen. Ein Stichtag für ein geblocktes Auswahlverfahren ist mindestens 14
 (2) In begründeten Ausnahmen kann trotz Fehlens eines Nachweises über die Erfüllung einer Fördervoraussetzung eine Genehmigung des Förderantrags unter der Bedingung der späteren Vorlage des Nachweises erfolgen. Die Bedingung kann sich auf einzelne Projektteile beschränken.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40247950","since":"2023-01-01"} -->
+<!-- {"label":"§ 93","id":"NOR40265889","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Verwaltungskontrolle Zahlungsantrag**
 § 93. (1) Alle Zahlungsanträge sind einer Verwaltungskontrolle zu unterziehen, bei der insbesondere Folgendes zu prüfen ist:
@@ -1176,7 +1192,7 @@ festzulegen. Ein Stichtag für ein geblocktes Auswahlverfahren ist mindestens 14
 (5) Ein Fehler innerhalb der Geringfügigkeitsschwelle von 2% ist auf die Grundgesamtheit der Risiko-Belege bzw. der Nicht-Risiko-Belege hochzurechnen.
 (6) Abweichend von Abs. 2 bis 5 hat eine 100%ige Verwaltungskontrolle der nach tatsächlichen Kosten abgerechneten Leistungen zu erfolgen, solange die zuständige Bewilligende Stelle keine oder eine im Vergleich zur von der AMA eingesetzten nicht gleichwertige Belegerkennungssoftware einsetzt. Die Vermeidung unzulässiger Mehrfachförderungen ist durch andere geeignete Maßnahmen sicherzustellen.
 (7) Die Abrechnung nach vereinfachten Kosten ist – soweit nicht nachfolgend anderes geregelt ist – einer Vollkontrolle zu unterziehen. Dabei ist zu prüfen:
-- 1. bei nach Einheitskosten genehmigten Leistungen, ob die von den Einheitskosten abgedeckten Leistungen im Projekt tatsächlich erbracht worden sind;
+- 1. bei nach Einheitskosten genehmigten Leistungen, ob die von den Einheitskosten abgedeckten Leistungen im Projekt tatsächlich erbracht worden sind; im Falle von Einheitskosten mit sehr geringen Kosten/Einheit ist eine stichprobenartige Überprüfung der Leistungserbringung und damit zusammenhängender Auflagen zulässig;
 - 2. bei Anwendung von Pauschalbeträgen, ob die vereinbarten Schritte des Projekts vollständig abgeschlossen wurden und ob die Leistungen/Ergebnisse entsprechend erbracht worden sind;
 - 3. bei genehmigten Pauschalfinanzierungen (Pauschalsätzen) die korrekte Anwendung des Pauschalsatzes und die Basis, auf die sich der Pauschalsatz bezieht;
 - 4. bei vereinfacht abgerechneten Personalkosten stichprobenartig nach den Kriterien gemäß Abs. 3 die Zuordnung der erbrachten Arbeitsleistungen zum Projekt; die Berechnung des Stundensatzes und die Einhaltung des maximal förderfähigen Stundenausmaßes sind vollständig zu prüfen;
@@ -1230,7 +1246,7 @@ festzulegen. Ein Stichtag für ein geblocktes Auswahlverfahren ist mindestens 14
 (2) Dem Einspruch kommt keine aufschiebende Wirkung zu.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40247955","since":"2023-01-01"} -->
+<!-- {"label":"§ 98","id":"NOR40265890","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **4. Abschnitt**
 **Verwaltungssanktionen**
@@ -1243,7 +1259,7 @@ festzulegen. Ein Stichtag für ein geblocktes Auswahlverfahren ist mindestens 14
 - 3. 25% Kürzung der Kosten der vom Verstoß betroffenen Leistung,
 - 4. 50% Kürzung der Kosten der vom Verstoß betroffenen Leistung.
 (4) Verstößt der Förderwerber während der Laufzeit des GSP oder im Falle eines operationellen Programms, das über die Laufzeit des GSP hinausgeht, während dessen Durchführungszeitraums wiederholt gegen eine Verpflichtung oder Auflage, obwohl er bereits über das Vorliegen eines Verstoßes informiert wurde, kommt die nächsthöhere Sanktionsstufe gegenüber jener Sanktionsstufe, die sich ohne Berücksichtigung dieser Wiederholung ergeben würde, zur Anwendung. Die Kürzung beträgt im Falle einer Wiederholung maximal 100% der sanktionsrelevanten Kosten.
-(5) Bei Verstößen gegen Mitteilungspflichten gemäß § 14 und Informationspflichten betreffend Publizität gemäß § 75 darf die Sanktion 3% des Förderbetrages für das gesamte Projekt nicht überschreiten.
+(5) Bei Verstößen gegen Mitteilungspflichten gemäß § 14 und § 95 Abs. 5 sowie Informationspflichten betreffend Publizität gemäß § 75 darf die Sanktion 3% des Förderbetrages für das gesamte Projekt nicht überschreiten.
 (6) Werden Verstöße gegen die Bestimmungen des Vergaberechts festgestellt, hat die Sanktionierung nach Beurteilung der Verhältnismäßigkeit (Schwere, Ausmaß, Dauer und Häufigkeit) unter Berücksichtigung der Leitlinien der Kommission für die Festsetzung von Finanzkorrekturen, die bei Verstößen gegen die Vorschriften für die Vergabe öffentlicher Aufträge auf von der Union finanzierte Ausgaben anzuwenden sind, zu erfolgen.
 (7) Verstöße gegen die Behalteverpflichtung gemäß § 72 und vergleichbare Verpflichtungen in den ersten beiden Jahren der Behaltedauer sind im Rahmen von Projektmaßnahmen mit einer gänzlichen Rückforderung und danach anteilig im Verhältnis zum Zeitraum der Nichteinhaltung zu sanktionieren. Für Projekte der Sektormaßnahmen ist immer eine anteilige Rückforderung im Verhältnis zum Zeitraum der Nichteinhaltung auszusprechen bzw. sind die sonstigen Regelungen des Art. 11 Abs. 9 der Verordnung (EU) 2022/126 anzuwenden. Wechselt ein angeschlossener Erzeuger innerhalb der Behalteverpflichtung einer oder mehrerer von ihm genutzten Investitionen die Erzeugerorganisation und nutzt sie für Erzeugnisse, für welche die zweite Erzeugerorganisation anerkannt ist, weiter, muss die Investition oder ihr Restwert nicht wieder eingezogen werden. Je austretendem Erzeuger ist der AMA eine Übersicht über die sich weiterhin in der Behalteverpflichtung befindlichen Investitionen zu übermitteln. Wenn ein angeschlossener Erzeuger die Erzeugerorganisation verlässt, zieht die Erzeugerorganisation die Investition oder ihren Restwert wieder ein und führt letzteren dem Betriebsfonds zu.
 (8) Die vorsätzliche Vorlage falscher Nachweise oder das vorsätzliche Unterlassen einer notwendigen Information betreffend Fördervoraussetzungen oder beantragte Kosten ist zusätzlich zu den Auswirkungen auf das konkrete Projekt mit dem Ausschluss des Förderwerbers aus der Fördermaßnahme im laufenden und nachfolgenden Kalenderjahr zu sanktionieren.
@@ -1263,11 +1279,11 @@ festzulegen. Ein Stichtag für ein geblocktes Auswahlverfahren ist mindestens 14
 § 100. Die Förderung für nach Ablauf der Einreichfrist 15. Februar eingereichte Endzahlungsanträge ist für jeden Verzugstag um 1% zu kürzen.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40247958","since":"2023-01-01"} -->
+<!-- {"label":"§ 101","id":"NOR40265891","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Spezifische Verwaltungssanktionen für Sektormaßnahmen Wein**
 § 101. (1) Wird der Zahlungsantrag für ein Projekt der Fördermaßnahmen 58-01 oder 58-02 nicht fristgerecht eingereicht, ist der Förderwerber für das laufende und das folgende Kalenderjahr von der Teilnahme an der Fördermaßnahme 58-01 bzw. 58-02 auszuschließen.
-(2) Wird ein Projekt der Fördermaßnahme 58-01 innerhalb des Durchführungszeitraums nicht zur Gänze, jedoch in einem Flächenausmaß von mindestens 80% der genehmigten Fläche umgesetzt, so wird die Förderung ohne zusätzliche Sanktionierung um den entsprechenden Betrag gekürzt. Wird das Projekt zu weniger als 80%, aber mehr als 50% der genehmigten Fläche umgesetzt, so wird die Förderung um das Doppelte der Differenz gekürzt. Bei einer Umsetzung unter 50% der genehmigten Fläche erfolgt keine Auszahlung.
+(2) Wird ein Projekt der Fördermaßnahme 58-01 innerhalb des Durchführungszeitraums nicht zur Gänze, jedoch zu mindestens 80% des genehmigten Ausmaßes umgesetzt, so wird die Förderung ohne zusätzliche Sanktionierung um den entsprechenden Betrag gekürzt. Wird das Projekt zu weniger als 80%, aber mehr als 50% des genehmigten Ausmaßes umgesetzt, so wird die Förderung um das Doppelte der Differenz gekürzt. Bei einer Umsetzung unter 50% des genehmigten Ausmaßes erfolgt keine Auszahlung.
 (3) Beträgt bei einem Projekt der Fördermaßnahme 58-02 der für eine vollständig durchgeführte Teilleistung ermittelte Auszahlungsbetrag weniger als 80 %, aber mehr als 60% der für diese Teilleistung genehmigten Förderung, ist der ermittelte Auszahlungsbetrag um 20% zu kürzen. Beträgt der für eine Teilleistung ermittelte Auszahlungsbetrag weniger als 60% der für diese Teilleistung genehmigten Förderung, erfolgt keine Auszahlung und der Förderwerber ist für die folgenden beiden Antragszeiträume von der betroffenen Teilleistung auszuschließen.
 (4) Verstößt ein Förderwerber eines Projekts der Fördermaßnahme 58-02 gegen die Verpflichtung, die Ernte-, Erzeugungs- oder Bestandsmeldung innerhalb der in § 29 des Weingesetzes 2009, BGBl. I Nr. 111/2009, geregelten Fristen einzureichen, ist die Förderung um einen Betrag in Höhe von 5% zu kürzen. Bei wiederholten Verstößen oder im Fall einer Überschreitung der normierten Fristen um mehr als 15 Arbeitstage ist der Förderwerber für den folgenden Antragszeitraum von der Fördermaßnahme 58-02 auszuschließen.
 (5) Wenn bei einem Projekt der Fördermaßnahme 58-04 die Exportdaten nach Durchführung der Leistungen von der bei der Antragstellung geschätzten Entwicklung der Exportdaten abweichen und der Förderwerber dafür keine nachvollziehbare Begründung vorlegt, ist der Förderwerber von der Förderung und für den folgenden Antragszeitraum von der Teilnahme an der Fördermaßnahme 58-04 auszuschließen.
@@ -1316,10 +1332,10 @@ wobei sich der Landeshauptmann für diese Kontrollen auch anderer autorisierter 
 (4) Nach Durchführung der Kontrollen haben die in Abs. 1 Z 2 und 3 genannten Kontrollstellen der AMA die gemäß § 106 angefertigten Kontrollberichte innerhalb eines Monats nach Fertigstellung des Berichts zu übermitteln und eine Beurteilung der festgestellten Verstöße vorzunehmen.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40247962","since":"2023-01-01"} -->
+<!-- {"label":"§ 105","id":"NOR40265892","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Durchführung der Kontrollen**
-§ 105. (1) Die zuständige Kontrollbehörde hat die ausgewählten Begünstigten auf die Einhaltung der in die Zuständigkeit der Kontrollbehörde fallenden Anforderungen und Standards zu kontrollieren, wobei mindestens 1% der Begünstigten pro Jahr für die Vor-Ort-Kontrolle ausgewählt wird. Ist in den für die Konditionalität maßgeblichen Vorschriften eine höhere Kontrollquote vorgesehen, gilt abweichend vom ersten Satz die höhere Kontrollquote.
+§ 105. (1) Die zuständige Kontrollbehörde hat die ausgewählten Begünstigten auf die Einhaltung der in die Zuständigkeit der Kontrollbehörde fallenden Anforderungen und Standards zu kontrollieren, wobei mindestens 1% der von den Kontrollen grundsätzlich umfassten Begünstigten pro Jahr für die Vor-Ort-Kontrolle ausgewählt wird. Ist in den für die Konditionalität maßgeblichen Vorschriften eine höhere Kontrollquote vorgesehen, gilt abweichend vom ersten Satz die höhere Kontrollquote.
 (2) Zwischen 20 und 25% der Mindestzahl von Begünstigten, die einer Vor-Ort-Kontrolle zu unterziehen sind, werden nach dem Zufallsprinzip ausgewählt. Die noch fehlende Anzahl der einer Vor-Ort-Kontrolle zu unterziehenden Begünstigten wird auf der Grundlage einer Risikoanalyse ausgewählt.
 (3) In der Regel wird jeder für eine Vor-Ort-Kontrolle ausgewählte Begünstigte zu einem Zeitpunkt kontrolliert, zu dem die meisten Anforderungen und Standards, für die er ausgewählt wurde, überprüft werden können. Gleichzeitig ist sicherzustellen, dass im Jahresverlauf für sämtliche Anforderungen und Standards ein angemessenes Kontrollniveau erreicht wird.
 (4) Die Kontrollen werden in der Regel im Rahmen eines einzigen Kontrollbesuchs vorgenommen und bestehen in der Überprüfung aller Anforderungen und Standards, deren Einhaltung zum Zeitpunkt der Vor-Ort-Kontrolle überprüft werden kann. Ziel der Kontrollen ist es, eventuelle Verstöße gegen diese Anforderungen und Standards festzustellen und darüber hinaus die Fälle zu ermitteln, die weiteren Kontrollen unterzogen werden müssen.
@@ -1365,7 +1381,7 @@ wobei sich der Landeshauptmann für diese Kontrollen auch anderer autorisierter 
 (4) Bei der Berechnung des Rückgangs zum Referenzanteil gemäß Art. 48 der delegierten Verordnung (EU) 2022/126 wird die umweltgerechte Aufforstung als Dauergrünland berücksichtigt.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40247966","since":"2023-01-01"} -->
+<!-- {"label":"§ 109","id":"NOR40265893","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **5. Kapitel**
 **Soziale Konditionalität**
@@ -1375,7 +1391,7 @@ wobei sich der Landeshauptmann für diese Kontrollen auch anderer autorisierter 
 - 3. Dauer, Ausmaß und Schwere des Verstoßes,
 - 4. gegebenenfalls, ob der Verstoß schwerwiegende Folgen für die Erreichung des Ziels der betreffenden Anforderung hat, und
 - 5. gegebenenfalls, ob derselbe Verstoß innerhalb eines zusammenhängenden Zeitraums von drei Jahren weiterhin andauert oder einmal wiederholt auftritt,
-mitzuteilen.
+mitzuteilen. Die Meldung hat binnen einem Monat nach rechtskräftigem Ausgang des Strafverfahrens zu erfolgen.
 (2) Den von Art. 14 der Verordnung (EU) 2021/2115 erfassten und in Anhang IV der Verordnung (EU) 2021/2115 genannten Bestimmungen sind die entsprechenden nationalen Regelungen in Anlage 3 gegenübergestellt.
 
 ## § 110
@@ -1494,7 +1510,7 @@ der in Anhang V der Verordnung (EU) 2021/2115 festgelegten Obergrenze vorzusehen
 § 119. Förderfähig sind Erzeugnisse, die zur Verarbeitung bestimmt sind und die anhand des KN-Codes als Verarbeitungserzeugnis definiert werden.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40247977","since":"2023-01-01"} -->
+<!-- {"label":"§ 120","id":"NOR40265894","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Regeln zu förderfähigen Kosten**
 § 120. (1) Sofern Personalkosten förderfähig sind, zählen dazu Personalkosten, die im Zusammenhang mit der Vorbereitung, Durchführung oder Nachbereitung der förderfähigen Aktivitäten anfallen.
@@ -1511,6 +1527,7 @@ Bei Ankauf von Hardware ist auch vorinstallierte Software gemäß den Z 1 bis 4 
 - 2. die Anschaffungskosten für Hagelnetze und Bewässerungssysteme sowie deren Erneuerung
 förderfähig.
 (4) Investitionen in technische Anlagen oder Maschinen, die mit Energie aus fossilen Brennstoffen versorgt werden, sind nicht förderfähig. Davon ausgenommen sind technische Anlagen und Maschinen, für die es am Markt keine Angebote mit Versorgung aus erneuerbaren Energien gibt.
+(5) Für die Personal- und Verwaltungskosten im Zusammenhang mit der Verwaltung des Betriebsfonds oder der Vorbereitung, Durchführung und Nachbereitung des operationellen Programms gilt ein Standardpauschalsatz im Ausmaß von 2% des genehmigten Betriebsfonds, der sowohl die finanzielle Hilfe der Union als auch den Beitrag der Erzeugerorganisation, der Vereinigung von Erzeugerorganisationen, der länderübergreifenden Erzeugerorganisation, der länderübergreifenden Vereinigung von Erzeugerorganisationen oder der Erzeugergruppierung umfasst.
 
 ## § 121
 <!-- {"label":"§ 121","id":"NOR40247978","since":"2023-01-01"} -->
@@ -1753,10 +1770,10 @@ förderfähig.
 - 2. Zertifizierungskosten (Erstzertifizierung und jährliche Kontrollkosten).
 
 ## § 145a
-<!-- {"label":"§ 145a","id":"NOR40255991","since":"2023-09-29","amended_by":"BGBl. II Nr. 289/2023"} -->
+<!-- {"label":"§ 145a","id":"NOR40265895","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Spezifische Fördervoraussetzungen**
-§ 145a. Aktivitäten gemäß § 145 Z 1 werden nur gefördert, wenn diese zur Verbesserung der Umweltwirkung der biologischen Produktion im Rahmen der Fördermaßnahme „70-02 – Biologische Wirtschaftsweise“ beitragen.
+§ 145a. Aktivitäten gemäß § 145 Z 1 werden nur gefördert, wenn diese in Verbindung mit der Fördermaßnahme „70-02 – Biologische Wirtschaftsweise“ durchgeführt werden.
 
 ## § 146
 <!-- {"label":"§ 146","id":"NOR40248003","since":"2023-01-01"} -->
@@ -1802,7 +1819,7 @@ förderfähig.
 (4) Die förderfähigen Kosten für den Fördergegenstand gemäß § 148 Z 3 umfassen die Mehrkosten von nachhaltigen Substratmatten gegenüber Standardmatten sowie Kosten, die durch Ersatz von inerten Materialien (zB aus Steinwolle) entstehen (Differenz-Kosten Kulturmatten inertes Material zu organischem Material).
 
 ## § 151
-<!-- {"label":"§ 151","id":"NOR40255976","since":"2023-09-29","amended_by":"BGBl. II Nr. 289/2023"} -->
+<!-- {"label":"§ 151","id":"NOR40265896","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **12. Abschnitt**
 **Bodenerhaltung (47-11)**
@@ -1810,7 +1827,7 @@ förderfähig.
 § 151. Folgende Fördergegenstände kommen für die Förderung in Betracht:
 - 1. Einsatz von Geräten mit ressourcenschonender Sonderausstattung, zB Tunnelsprühgeräte für Raumkulturen oder sensorgesteuerte Geräte, die nachweislich einer amtlichen Prüfung unterzogen und positiv bewertet wurden sowie Geräte zum Precision Farming,
 - 2. Einsatz spezieller Techniken zum Erosionsschutz: Verwendung von spezifischen Materialien zur Bekämpfung von Erosion, weiters Bodenhygiene und Bodenverbesserung und
-- 3. Einsatz von Düngung mit landwirtschaftlichen Abfällen (Kompost, Gründüngung und Komposttee) zur Reduzierung des Einsatzes von chemisch-synthetischen Düngern.
+- 3. Einsatz von Düngung mit landwirtschaftlichen Abfällen (wie zB Kompost, Gründüngung und Komposttee) zur Reduzierung des Einsatzes von chemisch-synthetischen Düngern.
 
 ## § 152
 <!-- {"label":"§ 152","id":"NOR40248009","since":"2023-01-01"} -->
@@ -1877,7 +1894,7 @@ förderfähig.
 (5) Die förderfähigen Kosten für den Fördergegenstand gemäß § 155 Z 4 umfassen zusätzliche Kosten (dh. Differenz zwischen Kosten des konventionellen Verfahrens und Kosten des alternativen Verfahrens) sowie Einkommensverluste; gegebenenfalls zu erzielende Mehrerlöse durch die Besonderheit der Sorten sind zu berücksichtigen.
 
 ## § 159
-<!-- {"label":"§ 159","id":"NOR40248016","since":"2023-01-01"} -->
+<!-- {"label":"§ 159","id":"NOR40265897","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **14. Abschnitt**
 **Energieeinsparung (inklusive Abwärmenutzung, Steigerung der Energieeffizienz sowie Investitionen in alternative Energien und Energieeinsparung) (47-13)**
@@ -1888,28 +1905,28 @@ förderfähig.
 - 3. Erwerb und Umrüstung von Maschinen mit alternativem bzw. auf alternativen Antrieb,
 - 4. Alternative Energien- und Abwärmenutzung, zB Biogas-, Holzhackschnitzel-, Erdwärme-Heizsysteme, Photovoltaik- und Solaranlagen sowie Systeme zur Abwärmenutzung,
 - 5. Energieeffizienzberatung und
-- 6. Errichtung von Blockheizkraftwerken.
+- 6. Errichtung von Blockheizkraftwerken mit Antrieben aus alternativen/erneuerbaren Energien.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR40255979","since":"2023-09-29","amended_by":"BGBl. II Nr. 289/2023"} -->
+<!-- {"label":"§ 160","id":"NOR40265898","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Spezifische Fördervoraussetzungen**
 § 160. (1) Für Aktivitäten gemäß § 159 Z 1, 2 und 6 muss die Energieeinsparung oder die Einsparung von Kohlendioxid gegenüber der Ausgangssituation dargelegt werden. Das Einsparungspotenzial wird im Vorhinein aufgrund der technischen Spezifikationen durch einen Sachverständigen ermittelt.
 (2) Für Aktivitäten gemäß § 159 Z 2, 4 und 6 gelten folgende Voraussetzungen:
-- 1. Eine Einspeisung von Strom und Gas in das öffentliche Netz schließt eine Förderung der Aktivität aus.
+- 1. Eine Einspeisung von Strom und Gas in das öffentliche Netz schließt eine Förderung der Aktivität aus, es sei denn, es handelt sich um eine temporär auftretende Überproduktion von Energie.
 - 2. Photovoltaikanlagen dürfen nur auf Liegenschaften der Erzeugerorganisation, ihrer Tochtergesellschaften gemäß Art. 31 Abs. 7 der delegierten Verordnung (EU) 2022/126 oder ihrer Erzeuger installiert werden.
 - 3. Blockheizkraftwerke dürfen auf Erzeugerorganisations- und Erzeugerebene nur zur Eigennutzung der erzeugten Energie und Wärme errichtet werden.
-- 4. Die Dimensionierung der Anlagen gemäß den Z 4 und 6 auf Erzeugerebene darf maximal dem jeweiligen jährlichen Energiebedarf entsprechen, der für die Tätigkeiten bzw. Zwecke für die Erzeugerorganisation benötigt wird. Die Dimensionierung der Anlagen auf Ebene der Erzeugerorganisation entspricht maximal dem erwartbaren Bedarf an Energie.
+- 4. Die Dimensionierung der Anlagen gemäß § 159 Z 4 und 6 auf Erzeugerebene darf maximal dem jeweiligen jährlichen Energiebedarf entsprechen, der für die Tätigkeiten bzw. Zwecke für die Erzeugerorganisation benötigt wird. Die Dimensionierung der Anlagen auf Ebene der Erzeugerorganisation entspricht maximal dem erwartbaren Bedarf an Energie.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR40248018","since":"2023-01-01"} -->
+<!-- {"label":"§ 161","id":"NOR40265899","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Auflagen und Verpflichtungen**
 § 161. Für die Fördergegenstände gemäß § 159 sind folgende Dokumentationen erforderlich:
 - 1. Für Aktivitäten gemäß § 159 Z 1 Art und Kosten der Anlagenoptimierung sowie Einsparung durch die Alternativen gegenüber der herkömmlichen Situation,
 - 2. Für Aktivitäten gemäß § 159 Z 2 Art und Kosten der Anlage, die Einsparung durch die geplante Alternative gegenüber dem gesetzlichen Standard und die Kosten der Standardanlage,
 - 3. Für Aktivitäten gemäß § 159 Z 3 Art und Kosten der Investition und Angaben zum ersetzten oder umgerüsteten Altgerät,
-- 4. Für Aktivitäten gemäß § 159 Z 4 und Z 6 Art und Kosten der Anlage und die Einsparung durch die Alternativen gegenüber der herkömmlichen Situation samt Nachweis, dass die erzeugte Energie ausschließlich für Zwecke der Erzeugerorganisation verwendet wird,
+- 4. Für Aktivitäten gemäß § 159 Z 4 und Z 6 Art und Kosten der Anlage und die Einsparung durch die Alternativen gegenüber der herkömmlichen Situation samt Nachweis, dass die erzeugte Energie ausschließlich für Zwecke der Erzeugerorganisation verwendet wird. Ein allfälliger Nutzungsvertrag zwischen Erzeugerorganisation, Tochterunternehmen und/oder Mitgliedsbetrieb der Erzeugerorganisation ist vorzulegen.
 - 5. Für Aktivitäten gemäß § 159 Z 5 die Registrierung des Beraters als Experte im Register der qualifizierten Energiedienstleister samt Energieeinsparungskonzept.
 
 ## § 162
@@ -1942,10 +1959,14 @@ förderfähig.
 - 2. Nachweis über Resistenz oder Toleranz bzw. besondere Eignung.
 
 ## § 166
-<!-- {"label":"§ 166","id":"NOR40248023","since":"2023-01-01"} -->
+<!-- {"label":"§ 166","id":"NOR40265900","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Förderfähige Kosten**
-§ 166. Es werden nur die zusätzlichen Kosten (Sachkosten und Personalkosten) zur herkömmlichen Herstellungsweise sowie Einkommensverluste gefördert. Zusätzliche Gewinne und Kosteneinsparungen sind zu berücksichtigen.
+§ 166. (1) Es werden nur die zusätzlichen Kosten (Sachkosten und Personalkosten) zur herkömmlichen Herstellungsweise sowie Einkommensverluste gefördert. Zusätzliche Gewinne und Kosteneinsparungen sind zu berücksichtigen.
+(2) Für folgende Aktivitäten werden Einheitskosten angewendet:
+  - a) Resistentes Saatgut – Spinat
+  - b) Resistentes Saatgut – Basilikum.
+(3) Die Einheitskostensätze gemäß Abs. 2 werden von der AMA kundgemacht und sind regelmäßig zu valorisieren.
 
 ## § 167
 <!-- {"label":"§ 167","id":"NOR40248024","since":"2023-01-01"} -->
@@ -1968,19 +1989,20 @@ förderfähig.
 - 4. Bau von Rückhalte-/Speicherbecken für Bewässerung (zB Regenwasser).
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR40248025","since":"2023-01-01"} -->
+<!-- {"label":"§ 168","id":"NOR40265901","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Spezifische Fördervoraussetzungen**
 § 168. (1) Es gelten folgende Fördervoraussetzungen:
 - 1. Vorliegen der wasserrechtlichen Bewilligung gemäß WRG sowie von allenfalls weiteren erforderlichen Bewilligungen, insbesondere der naturschutzrechtlichen Bewilligung;
 - 2. Einhaltung aller Auflagen und Vorschreibungen der rechtlichen Bewilligungsbescheide;
 - 3. Bei Investitionen zur Verbesserung bestehender Bewässerungsanlagen muss mit der Investition ein Wassereinsparungspotenzial von mindestens 15% erreicht werden. Die Wassereinsparungsziele wurden unter Berücksichtigung des in den Bewirtschaftungsplänen für Einzugsgebiete gemäß der Richtlinie 2000/60/EG zur Schaffung eines Ordnungsrahmens für Maßnahmen der Gemeinschaft im Bereich der Wasserpolitik, ABl. Nr. L 327 vom 22.12.2000 S. 1, genannten Bedarfs festgelegt;
-- 4. Effektive Senkung des Wasserverbrauchs: Bei Entnahme aus Wasserkörpern, deren Zustand aus mit der Wassermenge zusammenhängenden Gründen schlechter als gut eingestuft wurde oder für die ein Risiko der Zielverfehlung aus mit der Wassermenge zusammenhängenden Gründen gemäß nationalem Gewässerbewirtschaftungsplan besteht, muss die Investition gewährleisten, dass auf Ebene der Investition eine nachweisliche Senkung des Wasserverbrauchs um mindestens 25% der bestehenden Anlage oder Infrastruktur erreicht werden.
+- 4. Effektive Senkung des Wasserverbrauchs: Bei Entnahme aus Wasserkörpern, deren Zustand aus mit der Wassermenge zusammenhängenden Gründen schlechter als gut eingestuft wurde oder für die ein Risiko der Zielverfehlung aus mit der Wassermenge zusammenhängenden Gründen gemäß nationalem Gewässerbewirtschaftungsplan besteht, muss die Investition gewährleisten, dass auf Ebene der Investition eine nachweisliche Senkung des Wasserverbrauchs um mindestens 25% der bestehenden Anlage oder Infrastruktur erreicht werden;
+- 5. Eine Förderung der überbetrieblichen Bewässerungsinfrastruktur, wie Wassergewinnung, Pumpstationen, Speicher und Zuleitungen, ist im Rahmen von Umweltmaßnahmen nicht möglich.
 (2) Führen Investitionen gemäß § 167 Z 1 zu einer Nettovergrößerungen der bewässerten Fläche, müssen die Bewässerungsanlagen die aktuell höchsten Wassereffizienzstandards erfüllen. Investitionen in Bewässerung, die zu einer Nettovergrößerung der bewässerten Fläche führen und Auswirkungen auf einen bestimmten Grund- oder Oberflächenwasserkörper haben, sind unter folgenden Voraussetzungen förderfähig:
 - 1. Der Zustand des Wasserkörpers wurde aus mit der Wassermenge zusammenhängenden Gründen im betreffenden Bewirtschaftungsplan für das Einzugsgebiet nicht niedriger als gut eingestuft;
 - 2. In Grundwasserkörpern, für die ein Risiko der Zielverfehlung aus mit der Wassermenge zusammenhängenden Gründen besteht, dürfen diese Investitionen keine erheblichen negativen Auswirkungen auf einen bestimmten Grund- oder Oberflächenwasserkörper haben;
-- 3. Ex ante ist eine Umweltanalyse durchzuführen. Durch die Analyse der Umweltauswirkungen wird nachgewiesen, dass die Investition zu keinen erheblichen negativen Umweltauswirkungen führt. Die Analyse der Umweltauswirkungen muss entweder von der zuständigen Behörde im Rahmen der wasserrechtlichen Bewilligungsverfahren durchgeführt oder von ihr genehmigt werden;
-- 4. Eine Förderung der überbetrieblichen Bewässerungsinfrastruktur, wie Wassergewinnung, Pumpstationen, Speicher und Zuleitungen, ist im Rahmen von Umweltmaßnahmen nicht möglich.
+- 3. Ex ante ist eine Umweltanalyse durchzuführen. Durch die Analyse der Umweltauswirkungen wird nachgewiesen, dass die Investition zu keinen erheblichen negativen Umweltauswirkungen führt. Die Analyse der Umweltauswirkungen muss entweder von der zuständigen Behörde im Rahmen der wasserrechtlichen Bewilligungsverfahren durchgeführt oder von ihr genehmigt werden.
+(Anm.: Z 4 aufgehoben durch BGBl. II Nr. 283/2024)
 (3) Aktivitäten gemäß § 167 Z 2 müssen folgende Voraussetzungen erfüllen:
 - 1. Eine ex ante vom Förderwerber durchgeführte Bewertung der Investitionen lässt auf ein Wassereinsparungspotenzial im Einklang mit den technischen Parametern der bestehenden Anlage oder Infrastruktur schließen. Ein Wassereinsparungspotenzial von mindestens 15% gegenüber der Ausgangssituation (bestehende Anlagen) im Einzelbetrieb muss dargelegt werden. Die Wassereinsparung wird im Vorhinein aufgrund der technischen Spezifikationen durch einen Sachverständigen ermittelt;
 - 2. wenn die Investitionen Grund- oder Oberflächenwasserkörper betreffen, deren Zustand aus mit der Wassermenge zusammenhängenden Gründen im betreffenden Bewirtschaftungsplan für das Einzugsgebiet gemäß der Richtlinie 2000/60/EG niedriger als gut eingestuft wurde oder für die ein Risiko der Zielverfehlung aus mit der Wassermenge zusammenhängenden Gründen gemäß nationalem Gewässerbewirtschaftungsplan besteht, muss eine effektive Senkung des Wasserverbrauchs von mindestens 25% erreicht werden;
@@ -2028,18 +2050,18 @@ förderfähig.
 - 5. Für Aktivitäten gemäß § 171 Z 5 Art und Kosten der eingesetzten Technologien, die Einsparung von Düngemitteln und die Kosten der konventionellen Methoden oder Verfahren.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40248030","since":"2023-01-01"} -->
+<!-- {"label":"§ 173","id":"NOR40265902","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Förderfähige Kosten**
 § 173. (1) Förderfähig sind Sachkosten, Investitionskosten und Personalkosten.
 (2) Bei nicht-investiven Aktivitäten sind nur die zusätzlichen Kosten, dh. die Differenz zwischen Kosten des konventionellen Verfahrens und Kosten des alternativen Verfahrens, sowie Einkommensverluste bei flächenbezogenen Aktivitäten förderfähig.
-(3) Für folgende Aktivitäten werden Einheitskosten/ha angewendet:
+(3) Für folgende Aktivitäten werden Einheitskosten angewendet:
   - a) Innovativer Pflanzenschutz – biologische Bekämpfung der Apfel- und Fruchtschalenwickler,
   - b) Verwirrung des Apfelwicklers durch Pheromone.
-(4) Die Einheitskostensätze/ha gemäß Abs. 3 werden von der AMA kundgemacht und sind regelmäßig zu valorisieren.
+(4) Die Einheitskostensätze gemäß Abs. 3 werden von der AMA kundgemacht und sind regelmäßig zu valorisieren.
 
 ## § 174
-<!-- {"label":"§ 174","id":"NOR40248031","since":"2023-01-01"} -->
+<!-- {"label":"§ 174","id":"NOR40265903","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **18. Abschnitt**
 **Verringerung des Abfallaufkommens sowie Verbesserung der Abfallbewirtschaftung (47-17)**
@@ -2049,8 +2071,9 @@ förderfähig.
 - 2. Abfallvermeidung bei der Kennzeichnung, zB „natural branding“ (Laserbeschriftung mittels CO2-Laser),
 - 3. Abfallverwertung von organischen Abfällen (ausgenommen ist der Verkauf von Kompost) mittels:
   - a) Verarbeitung von Pflanzenresten wie Kompostierungsanlagen, Biofermenter, Biomassekompostierungsanlage und Kompostwender,
-  - b) Ausrüstung für die Fragmentierung von Zweigen und Ernterückständen, zB Hackschnitzelmaschinen (kein Verkauf der Hackschnitzel, nur in Zusammenhang mit vorhandener /beantragter Hackschnitzelheizung förderbar) und
-  - c) Erwerb von Geräten zur Umwandlung von Abfallstoffen aus dem Obst- und Gemüseanbau in Rohstoffe zur Verbesserung der Kreislaufwirtschaft.
+  - b) Ausrüstung für die Fragmentierung von Zweigen und Ernterückständen, zB Hackschnitzelmaschinen (kein Verkauf der Hackschnitzel, nur in Zusammenhang mit vorhandener /beantragter Hackschnitzelheizung förderbar),
+  - c) Erwerb von Geräten zur Umwandlung von Abfallstoffen aus dem Obst- und Gemüseanbau in Rohstoffe zur Verbesserung der Kreislaufwirtschaft und
+- 4. Erwerb von Geräten/Anlagen zur Abfallvermeidung in der Lagerung/Aufbereitung oder Inanspruchnahme von entsprechenden Dienstleistungen (zB Heißwasserduschen zur Nacherntebehandlung).
 
 ## § 175
 <!-- {"label":"§ 175","id":"NOR40248032","since":"2023-01-01"} -->
@@ -2059,13 +2082,14 @@ förderfähig.
 § 175. Gefördert werden Anschaffungskosten alternativer Kennzeichnungsgeräte, bei deren Anwendung die Vermarktungsnormen eingehalten werden.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR40248033","since":"2023-01-01"} -->
+<!-- {"label":"§ 176","id":"NOR40265904","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Auflagen und Verpflichtungen**
 § 176. Für die Fördergegenstände gemäß § 174 sind folgende Dokumentationen erforderlich:
 - 1. Für Aktivitäten gemäß § 174 Z 1 Art, Menge und Kosten der verwendeten Materialien (Folien, Clipse, Haken, Schnüre, etc.) und Kosten der Standardmaterialien,
 - 2. Für Aktivitäten gemäß § 174 Z 2 Art und Kosten der Kennzeichnungsgeräte und die Materialeinsparung der Alternative gegenüber der Ausgangssituation,
-- 3. Für Aktivitäten gemäß § 174 Z 3 Art und Kosten der verwendeten Geräte und Ausrüstungen, die Einsparung/der Vorteil der Alternative gegenüber der Ausgangssituation (Einackerung).
+- 3. Für Aktivitäten gemäß § 174 Z 3 Art und Kosten der verwendeten Geräte und Ausrüstungen, die Einsparung/der Vorteil der Alternative gegenüber der Ausgangssituation (Einackerung),
+- 4. Für Aktivitäten gemäß § 174 Z 4 Art und Kosten der verwendeten Geräte und Ausrüstungen, die Einsparung bzw. der Vorteil der Alternative gegenüber der Ausgangssituation (Dokumentation: Vergleich von behandelter und nichtbehandelter Ware betreffend Schwundverringerung).
 
 ## § 177
 <!-- {"label":"§ 177","id":"NOR40248034","since":"2023-01-01"} -->
@@ -2137,7 +2161,7 @@ förderfähig.
 § 184. Förderfähig sind Sachkosten und Personalkosten.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR40248042","since":"2023-01-01"} -->
+<!-- {"label":"§ 185","id":"NOR40265905","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **22. Abschnitt**
 **Beratungen, Schulungen, und Austausch von bewährten Verfahren (47-21)**
@@ -2147,8 +2171,10 @@ förderfähig.
   - a) der Entsprechung von marktbasierter Nachfrage,
   - b) innovativer Produktportfolios,
   - c) der Evaluierung und Optimierung von Unternehmensstrategien,
-  - d) der Ablauf- oder Organisationsoptimierung und
+  - d) der Ablauf- oder Organisationsoptimierung,
   - e) Weiterbildung und Beratung zur Steigerung der Mitarbeiter- und Erzeugerkompetenz in Bezug auf: Produktionsplanung, Verbesserung und Erhaltung der Produktqualität, einschließlich der Minimierung von Pestizidrückständen, Erhöhung des kaufmännischen Ausbildungsniveaus, Qualitätsmanagement und genderrelevante Aspekte in der Landwirtschaft (zB Beratungen, Weiterbildung, Ausbildung der Mitarbeiter und Erzeuger zu diesen Themen),
+  - f) Weiterbildung und Beratung zum Aufbau von Kooperationen zu verschiedenen Themen (wie zB gemeinsames Marketing, gemeinsame Forschung Entwicklung, gemeinsames Qualitätsmanagement etc.) und
+  - g) Bereitstellung von Informationen zu Konsumentenrechten und allgemeinen Informationen durch fachlich geeignete Personen,
 - 2. Maßnahmen zur Verbesserung des Mitgliedermanagements und des Anreizes zur Mitgliedschaft, insbesondere Informationsbereitstellung für Mitglieder, einschließlich Informationsveranstaltung und Intranetanwendungen sowie Information und Werbung für potenzielle Mitglieder,
 - 3. Beratung zur Errichtung von Vereinigungen von Erzeugerorganisationen,
 - 4. Beratung zum Zusammenschluss zweier oder mehrerer Erzeugerorganisationen,
@@ -2330,16 +2356,16 @@ die eine im Weinbaukataster eingetragene mit Reben bepflanzte Fläche in eigenem
 (4) Das Mindestausmaß der neu errichteten oder rekultivierten Terrassenböschung beträgt 200 Laufmeter. Die auf die Gesamtfläche des betroffenen Feldstücks bezogene Förderobergrenze liegt einmalig bei 1 500 Laufmeter Terrassenböschung pro ha.
 
 ## § 208
-<!-- {"label":"§ 208","id":"NOR40248065","since":"2023-01-01"} -->
+<!-- {"label":"§ 208","id":"NOR40265906","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Fördergegenstand Mauerterrassen**
 § 208. (1) Im Rahmen des Fördergegenstandes „Mauerterrassen“ werden in bestehenden Weingärten oder zusätzlich zur Neuanlage eines Weingartens im Rahmen der Weingartenumstellung Terrassenmauern (Trockensteinmauern und Mörtelsteinmauern) einschließlich des erforderlichen Sockels insbesondere für den Erosionsschutz errichtet oder bestehende, stark beschädigte Terrassenmauern einschließlich des erforderlichen Sockels rekultiviert.
 (2) Eine Mauerterrasse im Sinne dieses Fördergegenstandes ist gegeben, wenn die Bewirtschaftung des Weingartens, insbesondere zum Schutz vor Erosion, nur durch das Vorhandensein einer Mauerterrasse ermöglicht wird.
 (3) Der Weingarten muss aus einer oder mehreren Rebsorten gemäß der Verordnung über Rebsorten für Qualitätswein, Landwein und Wein ohne geschützte Ursprungsbezeichnung oder geografische Angabe mit Rebsorten- oder Jahrgangsbezeichnung bestehen.
-(4) Das Mindestausmaß der neu errichteten oder rekultivierten Terrassenmauer beträgt 20 m2. Die auf das Feldstück bezogene einmalige Förderobergrenze für das Ausmaß der Terrassenmauer leitet sich aus einem Prozentsatz der Gesamtfläche des betroffenen Feldstücks ab. Dieser Prozentsatz errechnet sich für Flächen bis zu 1 ha durch die Formel „20 – Fläche in m2/1000“. Für Flächen von mehr als 1 ha beträgt der Prozentsatz 10%.
+(4) Das Mindestausmaß der neu errichteten oder rekultivierten Terrassenmauer beträgt 20 m2. Die auf das Feldstück bezogene und für die Förderperiode geltende einmalige Förderobergrenze für das Ausmaß der Terrassenmauer leitet sich aus einem Prozentsatz der Gesamtfläche des betroffenen Feldstücks ab. Dieser Prozentsatz errechnet sich für Flächen bis zu 1 ha durch die Formel „20 – Fläche in m2/1000“. Für Flächen von mehr als 1 ha beträgt der Prozentsatz 10%.
 
 ## § 209
-<!-- {"label":"§ 209","id":"NOR40248066","since":"2023-01-01"} -->
+<!-- {"label":"§ 209","id":"NOR40265907","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Fördervoraussetzungen**
 § 209. (1) Die von der Umstellung betroffenen Flächen müssen zum Zeitpunkt der Einreichung des Förderantrags und zum Zeitpunkt der Einreichung des Zahlungsantrags im Mehrfachantrag des Förderwerbers enthalten sein, wobei bei Einreichung des Förderantrags bzw. Zahlungsantrags
@@ -2349,7 +2375,7 @@ maßgeblich ist.
 (2) Hat der Förderwerber einen Fördergegenstand bereits in einem früheren Projekt beantragt, muss dieser Fördergegenstand vor einer neuerlichen Beantragung vollständig abgeschlossen worden sein.
 (3) Die Größe einer umgestellten förderfähigen Rebfläche darf 20 a nicht unterschreiten; die Summe der umgestellten Rebflächen pro Antrag darf 10 ha nicht überschreiten. Auf Terrassenlagen muss die umgestellte Fläche mindestens 250 Rebstöcke umfassen.
 (4) Projekte zur Umstellung müssen in den Weinbaugebieten Niederösterreich, Burgenland, Wien, Kärnten, Oberösterreich oder Steiermark erfolgen.
-(5) Der ausgepflanzte Weingarten muss auf der Rodung eines mindestens 20 Jahre alten Weingartens basieren. Ausgenommen davon sind:
+(5) Wird ein Weingarten auf einer gerodeten Weingartenfläche ausgepflanzt, müssen die gerodeten Rebstöcke zum Zeitpunkt der Rodung mindestens 15 Jahre alt gewesen sein. Ausgenommen davon sind:
 - 1. Flächen, welche durch einen gutachterlich nachgewiesenen Frostschaden soweit beeinträchtigt wurden, dass eine Rodung und Neuanlage erforderlich war bzw. ist;
 - 2. Flächen, welche durch eine behördliche Anordnung infolge einer Pflanzenkrankheit gerodet werden müssen;
 - 3. Flächen, welche durch eine Hangrutschung soweit beeinträchtigt wurden, dass eine Rodung und Neuanlage erforderlich war oder ist.
@@ -2367,10 +2393,10 @@ maßgeblich ist.
 - 5. Mauerterrassen 91 €/m².
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR40248068","since":"2023-01-01"} -->
+<!-- {"label":"§ 211","id":"NOR40265908","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Entscheidung über den Förderantrag**
-§ 211. Die AMA ist berechtigt, Sachverständige zur Bewertung vorgelegter Umstellungspläne, insbesondere in Hinblick auf die Eignung zur Anpassung der Erzeugung an die Marktnachfrage zuzuziehen. Wird durch diese Bewertung festgestellt, dass ein vorgelegter Umstellungsplan nicht zur Anpassung der Erzeugung an die Marktnachfrage geeignet ist, so hat die AMA den Förderantrag abzulehnen.
+§ 211. Die AMA ist berechtigt, Sachverständige zur Beurteilung der Projekte zuzuziehen.
 
 ## § 212
 <!-- {"label":"§ 212","id":"NOR40248069","since":"2023-01-01"} -->
@@ -2505,10 +2531,10 @@ die – ausgenommen in den Fällen des Abs. 3 Z 5 – laut aktueller Bestandsmel
 (3) Die maximal förderfähige Investitionssumme über die Förderperiode beträgt 150 000 € je Förderwerber.
 
 ## § 223
-<!-- {"label":"§ 223","id":"NOR40248080","since":"2023-01-01"} -->
+<!-- {"label":"§ 223","id":"NOR40265909","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Fördergegenstand Einrichtungen zur Mostkonzentration und zur Verringerung des Alkoholgehaltes**
-§ 223. (1) Gefördert wird die Neuanschaffung von Vakuumverdampfern und Umkehrosmoseanlagen.
+§ 223. (1) Gefördert wird die Neuanschaffung von Vakuumverdampfern und Umkehrosmoseanlagen sowie von CO2-Membramsystemen zur Reduzierung bzw. Anreicherung eines Weines mit CO2.
 (2) Aufbau- und Zusatzausrüstungen sowie alle Zuleitungen sind nicht förderfähig.
 (3) Die maximal förderfähige Investitionssumme über die Förderperiode beträgt 75 000 € je Förderwerber
 
@@ -2584,15 +2610,15 @@ die – ausgenommen in den Fällen des Abs. 3 Z 5 – laut aktueller Bestandsmel
 - 5. Erstellung von Studien über besondere Qualität, Ansehen und Eigenschaften, welche österreichische und europäische Weine aufgrund des geografischen Ursprungs aufweisen sowie Studien zur Bewertung der Ergebnisse von Absatzförderungsmaßnahmen.
 
 ## § 231
-<!-- {"label":"§ 231","id":"NOR40248088","since":"2023-01-01"} -->
+<!-- {"label":"§ 231","id":"NOR40265910","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Fördervoraussetzungen**
 § 231. (1) Die förderfähigen Aktivitäten können für österreichische Landweine, Qualitätsweine, Rebsortenweine und Schaumweine gesetzt werden.
 (2) Hat der Förderwerber bereits eine Förderung im Rahmen dieser Maßnahme beantragt, ist eine neuerliche Beantragung einer Förderung frühestens nach Durchführung aller genehmigten Aktivitäten des vorangegangenen Projekts zulässig.
-(3) Die Förderanträge sind hinsichtlich der Eignung zur Zielerreichung gemäß § 229 und zur Plausibilisierung der veranschlagten Kosten durch ein aus Experten der Österreich Wein Marketing GmbH, der Landwirtschaftskammer Österreich und der Wirtschaftskammer Österreich zusammengesetztes Bewertungsgremium gemäß § 90 Abs. 1 Z 4 zu begutachten. Für Förderanträge, die von der Österreich Wein Marketing GmbH vorgelegt werden, übernimmt ihre Funktion als Experte die Österreichische Weinakademie.
+(3) Die Förderanträge sind hinsichtlich der Eignung zur Zielerreichung gemäß § 229 und zur Plausibilisierung der veranschlagten Kosten durch ein aus Experten der Landwirtschaftskammer Österreich und der Wirtschaftskammer Österreich zusammengesetztes Bewertungsgremium gemäß § 90 Abs. 1 Z 4 zu begutachten.
 
 ## § 232
-<!-- {"label":"§ 232","id":"NOR40255983","since":"2023-09-29","amended_by":"BGBl. II Nr. 289/2023"} -->
+<!-- {"label":"§ 232","id":"NOR40265911","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Förderfähige Kosten**
 § 232. (1) Die förderfähigen Kosten für den Fördergegenstand gemäß § 230 Z 1 umfassen sowohl die Kreation, Produktion als auch die Schaltkosten der Informationskampagnen.
@@ -2603,7 +2629,7 @@ die – ausgenommen in den Fällen des Abs. 3 Z 5 – laut aktueller Bestandsmel
 - 4. Kosten für Agenturtätigkeiten.
 (3) Die förderfähigen Kosten für den Fördergegenstand gemäß § 230 Z 4 umfassen Teilnahmegebühren und Veranstaltungskosten für Messen, Ausstellungen und Schulungen, Kosten für Stand- und Personalmiete, Kosten für die Anmietung von Präsentationsräumlichkeiten, Gläsern und sonstiger Infrastruktur im Zusammenhang mit der Veranstaltung, Kosten für die PR, Abwicklung und Bewerbung sowie die Reise- und Unterkunftskosten des Förderwerbers. Förderfähig sind auch oben angeführte direkt verrechnete Leistungen der Außenhandelsstellen der österreichischen Wirtschaftskammer oder anderer im Ausland tätiger Repräsentanten.
 (4) Die förderfähigen Kosten für die Fördergegenstände gemäß § 230 Z 3 und Z 5 umfassen Sach- und Personalkosten.
-(5) Die Kosten für bei Veranstaltungen ausgeschenktem Wein (ausgenommen dessen Transportkosten zum Veranstaltungsort) und gereichten Speisen sind nicht förderfähig.
+(5) Die Kosten für bei Veranstaltungen ausgeschenktem Wein (ausgenommen dessen Transportkosten zum oder vom Veranstaltungsort) und gereichten Speisen sind nicht förderfähig.
 (6) Die Kostensätze für Reise- und Unterkunftskosten bemessen sich wie folgt:
 - 1. Bahn- und Flugkosten auf der Basis der tatsächlich angefallenen Kosten, jedoch ausschließlich in der Economy-Class sowie den amtlichen Kilometersatz für Fahrten mit dem PKW;
 - 2. Unterkunftskosten auf der Basis der tatsächlich angefallenen Kosten bis zu maximal 150 € pro Tag.
@@ -2664,16 +2690,16 @@ die – ausgenommen in den Fällen des Abs. 3 Z 5 – laut aktueller Bestandsmel
 - 5. Erstellung von Studien über neue Märkte zur Verbesserung der Absatzmöglichkeiten sowie Studien zur Bewertung der Ergebnisse von Absatzförderungsmaßnahmen.
 
 ## § 238
-<!-- {"label":"§ 238","id":"NOR40248095","since":"2023-01-01"} -->
+<!-- {"label":"§ 238","id":"NOR40265912","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Fördervoraussetzungen**
 § 238. (1) Die förderfähigen Aktivitäten können für österreichische Landweine, Qualitätsweine, Rebsortenweine und Schaumweine gesetzt werden.
 (2) Aktivitäten im Rahmen der Absatzförderung auf Drittlandsmärkten, welche nicht ausschließlich Drittlandsmärkten zugeordnet werden können, jedoch mit diesen in eindeutigem Zusammenhang stehen, sind in jenem Ausmaß förderfähig, das dem Anteil der mengenmäßigen Drittland-Verkäufe des Förderwerbers an seinen Gesamtverkäufen zum Zeitpunkt der Antragstellung entspricht.
 (3) Hat der Förderwerber bereits eine Förderung im Rahmen dieser Maßnahme beantragt, ist eine Genehmigung eines neuen Förderantrages frühestens nach Durchführung aller genehmigten Aktivitäten des vorangegangenen Projekts zulässig.
-(4) Die Förderanträge sind hinsichtlich der Eignung zur Zielerreichung gemäß § 236 und zur Plausibilisierung der veranschlagten Kosten durch ein aus Experten der Österreich Wein Marketing GmbH, der Landwirtschaftskammer Österreich und der Wirtschaftskammer Österreich zusammengesetztes Bewertungsgremium gemäß § 90 Abs. 1 Z 4 zu begutachten. Für Förderanträge, die von der Österreich Wein Marketing GmbH vorgelegt werden, übernimmt ihre Funktion als Experte die Österreichische Weinakademie.
+(4) Die Förderanträge sind hinsichtlich der Eignung zur Zielerreichung gemäß § 236 und zur Plausibilisierung der veranschlagten Kosten durch ein aus Experten der Landwirtschaftskammer Österreich und der Wirtschaftskammer Österreich zusammengesetztes Bewertungsgremium gemäß § 90 Abs. 1 Z 4 zu begutachten.
 
 ## § 239
-<!-- {"label":"§ 239","id":"NOR40255985","since":"2023-09-29","amended_by":"BGBl. II Nr. 289/2023"} -->
+<!-- {"label":"§ 239","id":"NOR40265913","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Förderfähige Kosten**
 § 239. (1) Die förderfähigen Kosten für den Fördergegenstand gemäß § 237 Z 1 umfassen sowohl die Kreation, Produktion als auch die Schaltkosten der Kampagnen.
@@ -2685,7 +2711,7 @@ die – ausgenommen in den Fällen des Abs. 3 Z 5 – laut aktueller Bestandsmel
 - 5. Kosten für Agenturtätigkeiten.
 (3) Die förderfähigen Kosten für den Fördergegenstand gemäß § 237 Z 4 umfassen Teilnahmegebühren für Messen, Kosten für Stand- und Personalmiete, Kosten für die Anmietung von Präsentationsräumlichkeiten, Gläsern und sonstiger Infrastruktur im Zusammenhang mit der Veranstaltung sowie Kosten für die PR, Abwicklung und Bewerbung einer Messe und die Reise- und Unterkunftskosten des Förderwerbers. Förderfähig sind auch direkt verrechnete oben angeführte Leistungen der Außenhandelsstellen der österreichischen Wirtschaftskammer oder anderer im Ausland tätiger Repräsentanten.
 (4) Die förderfähigen Kosten für die Fördergegenstände gemäß § 237 Z 3 und Z 5 umfassen Sach- und Personalkosten.
-(5) Die Kosten für bei Veranstaltungen ausgeschenktem Wein (ausgenommen dessen Transportkosten zum Veranstaltungsort) und gereichten Speisen sind nicht förderfähig.
+(5) Die Kosten für bei Veranstaltungen ausgeschenktem Wein (ausgenommen dessen Transportkosten zum oder vom Veranstaltungsort) und gereichten Speisen sind nicht förderfähig.
 (6) Die Kostensätze für Reise- und Unterkunftskosten bemessen sich wie folgt:
 - 1. Bahn- und Flugkosten auf der Basis der tatsächlich angefallenen Kosten, jedoch ausschließlich in der Economy-Class sowie den amtlichen Kilometersatz für Fahrten mit dem PKW;
 - 2. Unterkunftskosten auf der Basis der tatsächlich angefallenen Kosten bis zu maximal 150 € pro Tag innerhalb der Europäischen Union und bis zu maximal 220 € pro Tag außerhalb der Europäischen Union.
@@ -2746,7 +2772,7 @@ in Kraft und ist auf Sachverhalte anzuwenden, die sich auf die Antragsjahre begi
 - 3. zur praxisfreundlicheren Gestaltung der Auflage „Anbaudiversifizierung auf Ackerflächen“ im Rahmen der Fördermaßnahmen 70-01 und 70-02.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40255988","since":"2023-09-29","amended_by":"BGBl. II Nr. 289/2023"} -->
+<!-- {"label":"Anl. 1","id":"NOR40265915","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Anlage 1**
 Im GAP-Strategieplan sind folgende Fördermaßnahmen mit dem Interventionscode und dem Namen für die Intervention erfasst:
@@ -2758,6 +2784,7 @@ Im GAP-Strategieplan sind folgende Fördermaßnahmen mit dem Interventionscode u
 31-02 – Begrünung von Ackerflächen – System Immergrün
 31-03 – Erosionsschutz Wein, Obst und Hopfen
 31-04 – Tierwohl – Weide
+31-05 – Nichtproduktive Ackerflächen und Agroforststreifen
 32-01 – Gekoppelte Einkommensstützung für den Auftrieb von Rindern, Mutterschafen und -ziegen auf Almen (Almauftriebsprämie)
 47-01 – Verbesserung der Produktionsplanung und Anpassung der Erzeugung an die Nachfrage
 47-02 – Verbesserung und Erhaltung der Produktqualität
@@ -2816,6 +2843,7 @@ Im GAP-Strategieplan sind folgende Fördermaßnahmen mit dem Interventionscode u
 70-17 – Ergebnisorientierte Bewirtschaftung
 70-18 – Tierwohl – Stallhaltung Rinder
 70-19 – Tierwohl – Schweinehaltung
+70-20 – Erosionsschutz Obst, Wein und Hopfen
 71-01 – Zahlungen für aus naturbedingten oder anderen spezifischen Gründen benachteiligte Gebiete
 72-01 – Natura 2000 und andere Schutzgebiete – Landwirtschaft
 72-02 – Wasserrahmenrichtlinie – Landwirtschaft
@@ -2850,7 +2878,7 @@ Im GAP-Strategieplan sind folgende Fördermaßnahmen mit dem Interventionscode u
 78-03 – Wissenstransfer (Bewusstseins-, Weiterbildung, Beratung sowie Pläne und Studien) für außerland- und forstwirtschaftliche Themenfelder
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40260971","since":"2024-03-21","amended_by":"BGBl. II Nr. 81/2024"} -->
+<!-- {"label":"Anl. 2","id":"NOR40265916","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **Anlage 2**
 Für die in Anhang III der Verordnung (EU) 2021/2115 genannten GLÖZ-Standards gelten folgende Mindeststandards:
@@ -2919,6 +2947,9 @@ Von diesem Standard ausgenommen sind Landwirte,
 - 3. die gemäß der Verordnung (EU) 2018/848 wirtschaftende Betriebe sind.
 Für Zwecke des GLÖZ 7 ist „Kultur“ eine Pflanze, die einer botanischen Art angehört, wobei Winterung und Sommerung als eine Kultur gelten.
 Für das Antragsjahr 2023 ist das Erfordernis des jährlichen Wechsels der Hauptkultur auf mindestens 30% der Ackerfläche nicht einzuhalten.
+Ab dem Antragsjahr 2025 können Landwirte für die Erfüllung dieses Standards zwischen Anbaudiversifizierung und Fruchtwechsel wählen, wobei bei der Anbaudiversifizierung abweichend von Z 1 folgende Mindestanforderungen einzuhalten sind:
+- 1. Landwirte, die über 10 und maximal 30 ha Ackerfläche verfügen, haben mindestens 2 verschiedene Kulturen auf der Ackerfläche anzubauen, wobei die Hauptkultur nicht mehr als 75% der gesamten Ackerfläche des Betriebs einnehmen darf.
+- 2. Landwirte, die über 30 ha Ackerfläche verfügen, haben mindestens 3 verschiedene Kulturen auf der Ackerfläche anzubauen, wobei die Hauptkultur nicht mehr als 75% und die beiden größten Kulturen zusammen nicht mehr als 95% der gesamten Ackerfläche des Betriebs einnehmen dürfen.
 **GLÖZ 8:**
 - 1. Landwirte, die über mehr als 10 ha Ackerfläche verfügen, haben mindestens 4% der angemeldeten Ackerfläche des Betriebs als nichtproduktive Flächen und Landschaftselemente (Stilllegungsfläche) auszuweisen durch
   - a) brachliegende Flächen,
@@ -2944,6 +2975,7 @@ Von diesem Standard ausgenommen sind Landwirte, deren Dauergrünlandanteil an de
   - c) Zwischenfrüchte, die innerhalb der in § 33 Abs. 2 Z 4 und 5 genannten Fristen beantragt und unter Einhaltung der in den Punkten 2.6.4 und 2.6.5 Varianten 1 bis 6 der Sonderrichtlinie ÖPUL 2023 festgelegten Bedingungen angebaut werden, wobei diese Flächen nicht in den Fördermaßnahmen 31-01 und 31-02 gefördert werden können.
 Für den Anbau von Leguminosen und Zwischenfrüchten gemäß lit. b und c gilt ein Pflanzenschutzmittelverbot.
 Als Leguminosen gelten dabei folgende Schlagnutzungsarten: Ackerbohnen-Erbsengemenge, Ackerbohnen-Getreide Gemenge, Ackerbohnen/Feldgemüse, Bitterlupinen, Erbsen-Getreide Gemenge, Erbsen-Getreide Gemenge/Buchweizen, Erbsen-Getreide Gemenge/Feldgemüse, Esparsette, Kichererbsen, Klee, Kleegras, Körnererbsen/Feldgemüse, Luzerne, Peluschken, Platterbsen, Sojabohnen, Sommerackerbohnen, Sommerkörnererbsen, Sommerlinsen, Sommerwicken, Süßlupinen, Wicken-Getreide Gemenge, Winterackerbohnen, Winterkörnererbsen, Winterlinsen, Winterwicken.
+- 5. Ab dem Antragsjahr 2025 ist Z 1 nicht mehr anzuwenden.
 **GLÖZ 9:**
 Umweltsensibles Dauergrünland in Natura-2000-Gebieten darf weder umgewandelt noch umgebrochen werden. Als umweltsensibles Dauergrünland in Natura-2000-Gebieten gelten Almen sowie folgende Lebensraumtypen gemäß Anhang I der Richtlinie 92/43/EWG zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen, ABl. Nr. L 206 vom 22.7.1992 S. 7, welche von den zuständigen Landesdienststellen der AMA gemeldet wurden und somit gemäß § 23 Abs. 2 Z 2 lit. f und g im Invekos-GIS als solche eingezeichnet sind:
 - 1. 1530: pannonische Steppen und Salzwiesen
@@ -2973,7 +3005,7 @@ Umweltsensibles Dauergrünland in Natura-2000-Gebieten darf weder umgewandelt no
 - 25. 91M0: Pannonisch-balkanische Zerreichen- und Traubeneichenwälder
 **GLÖZ 10:**
 Bei der P-Düngung sind die Richtlinien für die sachgerechte Düngung, die auf der Internetseite des Bundesministeriums für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft veröffentlicht sind, einzuhalten.
-Erfolgt kein P-Mineraldüngereinsatz, wird bei Einhaltung der Vorgaben gemäß Nitrat-Aktionsprogramm-Verordnung für N-Düngung davon ausgegangen, dass die Richtlinien bezüglich P-Düngung eingehalten werden.
+Erfolgt kein P-Mineraldüngereinsatz, wird bei Einhaltung der Vorgaben gemäß Nitrat-Aktionsprogramm-Verordnung für N-Düngung aus Wirtschaftsdünger davon ausgegangen, dass die Richtlinien bezüglich P-Düngung eingehalten werden.
 Erfolgen zu Wirtschaftsdüngern zusätzliche P-Mineraldüngergaben über 100 kg P2O5/ha, ist der P-Bedarf durch Bodenuntersuchung nachzuweisen und die Anwendung zu dokumentieren. Die Bodenprobe darf nicht älter als fünf Jahre sein.
 
 ## Anl. 3
