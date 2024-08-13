@@ -44,53 +44,48 @@ language_status: "official"
 (6) In Anlage 4 erfolgt in einem Übersichtsplan (Blattschnitt) und 23 Detailplänen (01 - 23) im Maßstab 1 : 5 000 die deklarative planliche Darstellung der Waldflächen gemäß Abs. 1 Z 1 (in der Freistadt Eisenstadt) und gemäß Abs. 1 Z 3 (im Bezirk Eisenstadt Umgebung) entsprechend dem Koordinatenverzeichnis gemäß Abs. 3 (Anlage 1). Diese Waldflächen gehören nicht zum Sanierungsgebiet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40018663","since":"2017-01-21"} -->
+<!-- {"label":"§ 2","id":"LBG40026833","since":"2024-08-13","amended_by":"LGBl. Nr. 50/2024"} -->
 
 **§ 2**
 **Maßnahmen für Anlagen**
-(1) Ortsfeste Einrichtungen, die Luftschadstoffe emittieren (Anlagen im Sinn des § 2 Abs. 10 Z 1 IG-L), die in den in § 1 festgelegten Sanierungsgebieten liegen und die mit „Heizöl leicht“ gemäß ÖNORM C 1108 „Flüssige Brennstoffe - Rückstandsheizöle - Anforderungen“, Ausgabe 1. Mai 2003, betrieben werden, müssen anstelle dieses Brennstoffes mit einem emissionsärmeren Brennstoff, zB mit „Heizöl extra leicht“ gemäß ÖNORM C 1109 „Flüssige Brennstoffe - Heizöl extra leicht - Gasöl zu Heizzwecken - Anforderungen“, Ausgabe 1. Juli 2003, betrieben werden.
-(2) Abs. 1 ist nur anzuwenden, wenn die Versorgung mit emissionsärmeren Brennstoffen sichergestellt ist, die jeweilige Anlage zum Einsatz emissionsärmerer Brennstoffe geeignet ist.
+(1) Ortsfeste Einrichtungen, die Luftschadstoffe emittieren (Anlagen im Sinne des § 2 Abs. 10 Z 1 IG-L) , welche in den Sanierungsgebieten gemäß § 1 liegen und mit „Heizöl leicht“ gemäß ÖNORM C 1108 „Flüssige Brennstoffe - Rückstandsheizöle - Anforderungen“, Ausgabe 15. April 2018, betrieben werden, müssen anstelle dieses Brennstoffes mit einem emissionsärmeren Brennstoff, zB mit „Heizöl extra leicht“ gemäß ÖNORM C 1109 „Flüssige Brennstoffe - Heizöl extra leicht - Gasöl für Heizzwecke - Anforderungen und Prüfverfahren“, Ausgabe 15. Juli 2019, betrieben werden.
+(2) Abs. 1 ist nur anzuwenden, wenn die Versorgung mit emissionsärmeren Brennstoffen sichergestellt ist und die jeweilige Anlage zum Einsatz emissionsärmerer Brennstoffe geeignet ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40018664","since":"2017-01-21"} -->
+<!-- {"label":"§ 3","id":"LBG40026834","since":"2024-08-13","amended_by":"LGBl. Nr. 50/2024"} -->
 
 **§ 3**
 **Maßnahmen für die Landwirtschaft**
 (1) Bei der Abfüllung staubender Schüttgüter aus Silos in den Sanierungsgebieten gemäß § 1 sind geeignete Vorrichtungen zur möglichsten Verringerung der freien Fallhöhe zu verwenden.
-(2)
-- 1. Die Ausbringung rasch wirksamer stickstoffhältiger Düngemittel wie beispielsweise Gülle oder Jauche darf in den Sanierungsgebieten gemäß § 1 nur
-  - a) auf landwirtschaftlichen Nutzflächen mit Bodenbedeckung oder
-  - b) unmittelbar vor der Feldbestellung oder
-  - c) zur Förderung der Getreidestrohrotte mit höchstens 30 kg Stickstoff je Hektar
-gemäß Aktionsprogramm Nitrat 2012 zum Schutz der Gewässer vor Verunreinigungen durch Nitrat aus landwirtschaftlichen Quellen (Aktionsprogramm Nitrat 2012), Amtsblatt zur Wiener Zeitung Nr. 22 vom 31. Jänner 2008, in der Fassung Amtsblatt zur Wiener Zeitung Nr. 087 vom 4. Mai 2012, erfolgen.
-- 2. Bei der Ausbringung auf Ackerland ohne Bodenbedeckung in den Sanierungsgebieten gemäß § 1 hat die Einarbeitung von Gülle oder Jauche
-  - a) gemäß Aktionsprogramm Nitrat 2012 in der jeweils geltenden Fassung zu erfolgen und
-  - b) jedenfalls innerhalb von vier Stunden nach der Ausbringung zu beginnen, sofern die Witterungsverhältnisse eine Bodenbearbeitung zulassen, zumindest jedoch während des auf die Ausbringung folgenden Tages.
-- 3. Z 2 gilt nicht für Betriebe mit einer gesamten bewirtschafteten Fläche bis 10 ha.
+(2) Für die Ausbringung von Düngemitteln auf landwirtschaftlichen Flächen gilt Folgendes:
+- 1. Die Ausbringung rasch wirksamer stickstoffhältiger Düngemittel wie beispielsweise Gülle oder Jauche darf in den Sanierungsgebieten gemäß § 1 zur Förderung der Getreidestrohrotte mit höchstens 30 kg Stickstoff je Hektar pro Jahr gemäß den Bestimmungen der Nitrat-Aktionsprogramm-Verordnung (NAPV) erfolgen.
+- 2. Bei der Ausbringung auf Ackerland ohne Bodenbedeckung in den Sanierungsgebieten gemäß § 1 hat die Einarbeitung von Gülle und Jauche unverzüglich, jedoch spätestens innerhalb von vier Stunden nach dem Zeitpunkt der Ausbringung zu erfolgen. Ab dem 1. Jänner 2026 gilt die Verpflichtung zur unverzüglichen Einarbeitung für den gesamten ausgebrachten Festmist.
+- 3. Bei Nichtbefahrbarkeit des Bodens auf Grund von nicht vorhersehbaren Witterungsereignissen, die nach der Ausbringung eingetreten sind, ist die Einarbeitung unverzüglich durchzuführen, sobald die Befahrbarkeit des Bodens wieder gegeben ist.
+- 4. Abweichend von Z 2 gilt bis einschließlich 31. Dezember 2027 für Betriebe, die weniger als fünf ha Ackerland ohne Bodenabdeckung auf mindestens zwei Schlägen bewirtschaften, eine Einarbeitungsfrist von acht Stunden nach dem Zeitpunkt der Ausbringung.“
 (3) Endlager für Gärrückstände von Biogasanlagen müssen in den Sanierungsgebieten gemäß § 1 mit gasdichten Abdeckungen ausgestattet sein.
-(4) Gülleanlagen in den Sanierungsgebieten gemäß § 1 müssen wasserdicht sein und sind so auszubilden, dass davon ausgehende gasförmige Emissionen in die Umgebungsluft durch dauerhaft wirksame, vollflächige Abdeckungen vermindert werden. Die Abdeckungen sind ausreichend widerstandsfähig gegen Einwirkungen, die sich aus dem bestimmungsgemäßen Gebrauch ergeben (zB atmosphärische und mechanische Einwirkungen), auszubilden.
-(5) Durch betriebliche Vorrichtungen und Manipulationen darf die ständige Wirksamkeit der Abdeckung gemäß Abs. 4 nicht eingeschränkt werden. Ausgenommen sind Managementmaßnahmen, die aktuellen Empfehlungen nach dem Stand der Technik im Sinne des Abs. 6 zB des Österreichischen Kuratoriums für Landtechnik und Landentwicklung entsprechen (beispielsweise das Aufmixen vor der Ausbringung).
-(6) Ausgenommen von der Abdeckungsverpflichtung in Abs. 4 sind Gülleanlagen, wenn bei der Inbetriebnahme der Gülleanlage Maßnahmen gesetzt werden, welche die Emissionen von Luftschadstoffen zumindest im gleichen Ausmaß reduzieren, wie sie durch die Verwendung einer Abdeckung im Sinne des Abs. 4 erzielt würden. Unter emissionsmindernden Maßnahmen, die dasselbe oder ein höheres Potenzial zur Emissionsminderung wie Lagerabdeckungen aufweisen, sind jene Maßnahmen zu verstehen, die nach dem Stand der Technik dazu geeignet sind. Güllelager für die Rinderhaltung, bei welchen eine Schwimmschicht aus Stroh gebildet wird, sind von der Abdeckungsverpflichtung gemäß Abs. 4 ausgenommen.
+(4) Gülleanlagen in den Sanierungsgebieten gemäß § 1 ab einem gesamtbetrieblichen Fassungsvermögen von 240 m3 müssen wasserdicht sein und sind so auszubilden, dass davon ausgehende gasförmige Emissionen in die Umgebungsluft durch dauerhaft wirksame, vollflächige Abdeckungen vermindert werden. Die Abdeckungen müssen ausreichend widerstandsfähig gegen äußere Einwirkungen sein, die sich aus dem bestimmungsgemäßen Gebrauch ergeben (insbesondere atmosphärische und mechanische Einwirkungen). Durch Vorrichtungen und Manipulation, ausgenommen das Aufmixen vor der Ausbringung, darf die ständige Wirksamkeit der Abdeckung nicht eingeschränkt werden.
+(5) Bestehende Güllelager, die vor dem 1. Jänner 2025 errichtet wurden und bei denen eine Schwimmschicht aus Stroh oder vergleichbaren pflanzlichen Materialien mit einer Mindeststärke von 20 cm gebildet wird, sind von der Abdeckungsverpflichtung gemäß Abs. 4 ausgenommen.
+(6) Soweit in dieser Verordnung nichts anderes bestimmt ist, finden die Regelungen der Ammoniakreduktionsverordnung und der Nitrat-Aktionsprogramm-Verordnung (NAPV) Anwendung.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40018665","since":"2017-01-21"} -->
+<!-- {"label":"§ 4","id":"LBG40026835","since":"2024-08-13","amended_by":"LGBl. Nr. 50/2024"} -->
 
 **§ 4**
 **Maßnahmen für den Verkehr**
-(1) Für Lastkraftwagen, Sattelkraftfahrzeuge und Sattelzugfahrzeuge gilt in den Sanierungsgebieten gemäß § 1 ein Fahrverbot (Abgaswerte schlechter Euro I gemäß AbgKlassV).
-(2) Ab 1. Oktober 2017 gilt in den Sanierungsgebieten gemäß § 1 ein Fahrverbot für Lastkraftwagen, Sattelkraftfahrzeuge und Sattelzugfahrzeuge, die zur Abgasklasse „Euro I“ im Sinne des § 3 Abs. 3 AbgKlassV, gehören.
-(3) Ab 1. Oktober 2018 gilt in den Sanierungsgebieten gemäß § 1 zusätzlich zu den in den Abs. 1 und 2 genannten Fahrverboten ein Fahrverbot für Lastkraftwagen, Sattelkraftfahrzeuge und Sattelzugfahrzeuge, die gemäß § 3 Abs. 3 AbgKlassV zur Abgasklasse „Euro II“ gehören.
-(4) Abs. 1 bis 3 gelten nicht für
+(1) Für Lastkraftwagen, Sattelkraftfahrzeuge und Sattelzugfahrzeuge, die in die Abgasklasse Euro I, Euro II oder schlechter gemäß AbgKlassV fallen, gilt in den Sanierungsgebieten gemäß § 1 ein Fahrverbot.
+(2) (Anm.: entfallen mit LGBl. Nr. 50/2024)
+(3) (Anm.: entfallen mit LGBl. Nr. 50/2024)
+(4) Abs. 1 gilt nicht für
 - 1. Lastkraftwagen, Sattelkraftfahrzeuge und Sattelzugfahrzeuge, auf die gemäß § 14 Abs. 2 Z 1bis 5 sowie Z 7 und 8 IG-L, zeitliche und räumliche Beschränkungen nicht anzuwenden sind;
 - 2. Lastkraftwagen mit sehr kostenintensiven Spezialaufbauten, geeignete schriftliche Nachweise aus anderen Bundesländern, die diese Ausnahme belegen, werden im Burgenland anerkannt;
 - 3. Kraftfahrzeuge, die zur Verwendung im Rahmen des Schaustellergewerbes bestimmt sind;
 - 4. Kraftfahrzeuge, die zur Verwendung im Rahmen des Marktfahrergewerbes bestimmt sind;
-- 5. Lastkraftwagen, die zur Verwendung als Fahrschulfahrzeuge bestimmt sind und die gemäß § 3 Abs. 3 AbgKlassV zur Abgasklasse „Euro I oder Euro II“ gehören;
+- 5. Lastkraftwagen, die zur Verwendung als Fahrschulfahrzeuge bestimmt sind und die gemäß § 3 Abs. 2 oder 3 AbgKlassV zur Abgasklasse „Euro I oder Euro II“ gehören;
 - 6. Lastkraftwagen, Sattelkraftfahrzeuge und Sattelzugfahrzeuge bei Fahrten zu und von Vertragswerkstätten zum Zwecke von Reparaturen oder Wartungsarbeiten sowie zu Landesprüfstellen;
-- 7. Lastkraftwagen, Sattelkraftfahrzeuge und Sattelzugfahrzeuge, die in den Abs. 1 bis 3 jeweils vorgesehenen Zeitpunkten über einen Nachweis verfügen, dass die angegebenen Abgasgrenzwerte für PM10 nicht überschritten werden, zB auf Grund einer entsprechenden Filtervorrichtung;
-- 8. historische Kraftfahrzeuge gemäß § 2 Abs. 1 Z 43 KFG 1967;
-- 9. Heeresfahrzeuge und zivile Fahrzeuge, die Zwecken des Bundesheeres dienen und bei der unmittelbaren Erfüllung von Aufgaben des Bundesheeres gemäß § 2 des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146/2001, zum Einsatz kommen, sowie Fahrzeuge ausländischer Truppen, für deren Aufenthalt eine Gestattung nach dem Truppenaufenthaltsgesetz (TrAufG), BGBl. I Nr. 57/2001, vorliegt.
-(5) Lastkraftwagen, Sattelkraftfahrzeuge und Sattelzugfahrzeuge, welche vom Fahrverbot gemäß Abs. 1 bis 3 ausgenommen sind, sind gemäß AbgKlassV, ab 1. Oktober 2017 mit einer Abgasklassen-Kennzeichnungsplakette zu kennzeichnen.
+- 7. Lastkraftwagen, Sattelkraftfahrzeuge und Sattelzugfahrzeuge, die über einen Nachweis verfügen, dass die angegebenen Abgasgrenzwerte für PM10 nicht überschritten werden, zB auf Grund einer entsprechenden Filtervorrichtung;
+- 8. historische Kraftfahrzeuge gemäß § 2 Z 43 KFG 1967;
+- 9. Heeresfahrzeuge und zivile Fahrzeuge, die Zwecken des Bundesheeres dienen und bei der unmittelbaren Erfüllung von Aufgaben des Bundesheeres gemäß § 2 des Wehrgesetzes 2001 (WG 2001) zum Einsatz kommen, sowie Fahrzeuge ausländischer Truppen, für deren Aufenthalt eine Gestattung nach dem Truppenaufenthaltsgesetz (TrAufG) vorliegt.
+(5) Lastkraftwagen, Sattelkraftfahrzeuge und Sattelzugfahrzeuge, welche vom Fahrverbot gemäß Abs. 1 ausgenommen sind, sind gemäß AbgKlassV, ab 1. Oktober 2017 mit einer Abgasklassen-Kennzeichnungsplakette zu kennzeichnen.
 (6) Lenkerinnen und Lenker von Kraftfahrzeugen, für die Ausnahmetatbestände in Anspruch genommen werden, haben entsprechende Nachweise mitzuführen und diese auf Verlangen der Organe der Straßenaufsicht und der Bundespolizei vorzulegen.
 
 ## § 5
@@ -109,23 +104,19 @@ gemäß Aktionsprogramm Nitrat 2012 zum Schutz der Gewässer vor Verunreinigunge
 Die in den §§ 2 bis 5 angeordneten Maßnahmen wirken direkt und bedürfen keiner gesonderten bescheidmäßigen Anordnung.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40018668","since":"2017-01-21"} -->
+<!-- {"label":"§ 7","id":"LBG40026836","since":"2024-08-13","amended_by":"LGBl. Nr. 50/2024"} -->
 
 **§ 7**
-**Verweisungen**
+**Verweise**
 Soweit in dieser Verordnung auf Bestimmungen von Bundesgesetzen und Bundesverordnungen verwiesen wird, sind diese in den folgenden Fassungen anzuwenden:
-- 1. Immissionsschutzgesetz - Luft, IG-L, BGBl. I Nr. 115/1997, in der Fassung des Gesetzes BGBl. I Nr. 77/2010;
-- 2. IG-L-Abgasklassen-Kennzeichnungsverordnung - AbgKlassV, BGBl. II Nr. 120/2012, in der Fassung der Verordnung BGBl. II Nr. 272/2014;
-- 3. IG-L Kennzeichnungsverordnung, BGBl. II Nr. 397/2002 in der Fassung der Verordnung BGBl. II Nr. 212/2013;
-- 4. IG-L Maßnahmenkatalog 2007, LGBl. Nr. 31/2006 in der Fassung der Verordnung LGBl. Nr. 38/2007;
-- 5. Verordnung über das Aktionsprogramm 2012 zum Schutz der Gewässer vor Verunreinigung durch Nitrat aus landwirtschaftlichen Quellen (Aktionsprogramm Nitrat 2012), Amtsblatt zur Wiener Zeitung Nr. 22 vom 31. Jänner 2008, in der Fassung Amtsblatt zur Wiener Zeitung Nr. 087 vom 4. Mai 2012;
-- 6. Straßenverkehrsordnung 1960 - StVO 1960, BGBl. Nr. 159/1960 in der Fassung des Gesetzes BGBl. I Nr. 123/215;
-- 7. Kraftfahrgesetz 1967 (KFG 1967), BGBl. Nr. 267/1967, in der Fassung des Gesetzes BGBl. I Nr. 40/2016;
-- 8. Wehrgesetz 2001 (WG 2001), BGBl. I Nr. 146/2001;
-- 9. Truppenaufenthaltsgesetz (TrAufG), BGBl. I Nr. 57/2001;
-- 10. Bgld. Verlautbarungsgesetz 2015 - Bgld. VerlautG 2015, LGBl. Nr. 65/2014;
-- 11. Feuerungsanlagen-Verordnung-FAV, BGBl. II Nr. 331/1997 in der Fassung der Verordnung BGBl. II Nr. 312/2011;
-- 12. Forstgesetz 1975, BGBl. Nr. 440/1975, in der Fassung des Gesetzes BGBl. I Nr. 56/2016.
+- 1. Immissionsschutzgesetz - Luft, IG-L, BGBl. I Nr. 115/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2018;
+- 2. IG-L - Abgasklassen-Kennzeichnungsverordnung - AbgKlassV, BGBl. II Nr. 120/2012, in der Fassung der Verordnung BGBl. II Nr. 272/2014;
+- 3. Nitrat-Aktionsprogramm-Verordnung - NAPV, BGBl. II Nr. 495/2022, in der Fassung der Verordnung BGBl. II Nr. 198/2024;
+- 4. Kraftfahrgesetz 1967 - KFG. 1967, BGBl. Nr. 267/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2023;
+- 5. Wehrgesetz 2001 - WG 2001, BGBl. I Nr. 146/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2024;
+- 6. Truppenaufenthaltsgesetz - TrAufG, BGBl. I Nr. 57/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2019;
+- 7. Ammoniakreduktionsverordnung, BGBl. II Nr. 395/2022, in der Fassung der Verordnung BGBl. II Nr. 172/2024;
+- 8. Forstgesetz 1975, BGBl. Nr. 440/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2023.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG40018669","since":"2017-01-21"} -->
@@ -141,25 +132,19 @@ Durch diese Verordnung werden
 umgesetzt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40018670","since":"2017-01-21"} -->
+<!-- {"label":"§ 9","id":"LBG40026837","since":"2024-08-13","amended_by":"LGBl. Nr. 50/2024"} -->
 
 **§ 9**
-**Übergangsbestimmungen**
-(1) Anlagen gemäß § 3 Abs. 3 bis 6, die bereits vor dem Inkrafttreten dieser Verordnung errichtet waren, sind innerhalb von drei Jahren nach dem Inkrafttreten dieser Verordnung an die neue Regelung anzupassen.
-(2) Das Fahrverbot für Kraftfahrzeuge gemäß
-- 1. § 4 Abs. 1 (Abgasklasse schlechter Euro I) gilt nicht für die Dauer von einem Jahr nach Inkrafttreten dieser Verordnung, sofern für diese nicht bereits ein Fahrverbot gemäß IG-L Maßnahmenkatalog 2007 bestand,
-- 2. § 4 Abs. 2 (Abgasklasse Euro I) gilt nicht für die Dauer von 3 Jahren nach Inkrafttreten des Fahrverbotes gemäß § 4 Abs. 2,
-- 3. § 4 Abs. 3 (Abgasklasse Euro II) gilt nicht für die Dauer von 3 Jahren nach Inkrafttreten des Fahrverbotes gemäß § 4 Abs. 3,
-sofern jeweils die Kraftfahrzeuge vor dem 1. November 2016 für dieselbe Unternehmerin oder für denselben Unternehmer zum Verkehr zugelassen waren.
+(Anm.: entfallen mit LGBl. Nr. 50/2024)
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40018671","since":"2017-01-21"} -->
+<!-- {"label":"§ 10","id":"LBG40026838","since":"2024-08-13","amended_by":"LGBl. Nr. 50/2024"} -->
 
 **§ 10**
-**In-Kraft-Treten**
+**Inkrafttreten, Außerkrafttreten**
 (1) Diese Verordnung tritt an dem der Kundmachung im Landesgesetzblatt für Burgenland folgenden Tag in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Verordnung, mit der Maßnahmen zur Verringerung der Immission des Luftschadstoffes PM10 nach dem Immissionsschutzgesetz - Luft getroffen werden (IG-L-Maßnahmenkatalog 2007), LGBl. Nr. 31/2006, in der Fassung der Verordnung, LGBl. Nr. 38/2007, außer Kraft.
-(3) Die Anlage 4 gemäß § 1 Abs. 6 wird gemäß § 10 Bgld. Verlautbarungsgesetz 2015 kundgemacht und ist für die Dauer der Wirksamkeit der Verordnung bei der für die Vollziehung des IG-L Maßnahmenkatalogs 2016 zuständigen Abteilung des Amtes der Burgenländischen Landesregierung während der Amtsstunden zur öffentlichen Einsicht aufzulegen. Ohne Auswirkungen auf die Kundmachung ist sie auch im Internet unter http://e-government.bgld.gv.at/landesrecht abrufbar.
+(3) § 2 Abs. 1 und 2, § 3 Abs. 2 und 4 bis 6, § 4 Abs. 1, 4 und 5 sowie § 7, die Überschrift des § 10 und die Anlage 4 in der Fassung der Verordnung LGBl. Nr. 50/2024 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 4 Abs. 2 und 3 sowie § 9.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40018673","since":"2017-01-21"} -->
@@ -175,3 +160,8 @@ sofern jeweils die Kraftfahrzeuge vor dem 1. November 2016 für dieselbe Unterne
 <!-- {"label":"Anl. 3","id":"LBG40018675","since":"2017-01-21"} -->
 
 **Anlage 3**
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"LBG40026839","since":"2024-08-13","amended_by":"LGBl. Nr. 50/2024"} -->
+
+**Anlage 4**
