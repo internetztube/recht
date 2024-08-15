@@ -652,10 +652,10 @@ Nach Ablauf der Aufbewahrungsfrist sind die Unterlagen zu löschen.
 (2) Kosten, die der E-Control bei der Durchführung von Verfahren erwachsen, wie Gebühren oder Honorare für Sachverständige, sind von der Antragstellerin bzw. dem Antragsteller zu tragen. Die EControl kann der Antragstellerin bzw. dem Antragsteller mit Bescheid auftragen, diese Kosten nach Prüfung der sachlichen und rechnerischen Richtigkeit durch die E-Control, direkt zu bezahlen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40253277","since":"2023-06-15","amended_by":"BGBl. I Nr. 59/2023"} -->
+<!-- {"label":"§ 59","id":"NOR40253301","since":"2024-08-15","amended_by":"BGBl. I Nr. 59/2023"} -->
 
 **Elektronische Meldeplattform**
-§ 59. (Anm.: Abs. 1 tritt mit 15.8.2024 in Kraft)
+§ 59. (1) Anbringen sind der E-Control, soweit in diesem Bundesgesetz nichts anderes normiert wird, über die elektronische Meldeplattform zu übermitteln; sofern dies aus technischen Gründen nicht möglich ist, kann die Übermittlung von Anbringen auf postalischem Weg erfolgen. Ein Anbringen, das im Wege der elektronischen Meldeplattform an die E-Control übermittelt wird, gilt mit Einlangen der Daten im elektronischen Verfügungsbereich der E-Control als eingebracht.
 (2) Die E-Control hat dafür Sorge zu tragen, dass die angemessene elektronische Verfügbarkeit der Daten gewährleistet bleibt. Sie hat geeignete Vorkehrungen dafür zu treffen, dass sich die meldepflichtigen Personen oder ihre Einbringungsverantwortlichen während eines angemessenen Zeitraums im System über die Richtigkeit und Vollständigkeit der von ihnen oder ihren Einbringungsverantwortlichen erstatteten Meldedaten vergewissern können.
 (3) Die E-Control ist datenschutzrechtlicher Verantwortlicher gemäß DSGVO und hat die elektronische Meldeplattform in ihrer rechtlichen und finanziellen Verantwortung zu betreiben.
 (4) Die E-Control ist zur Verarbeitung nachstehender Daten ermächtigt, soweit deren Verwendung für die Erfüllung ihrer Aufgaben eine wesentliche Voraussetzung ist:
