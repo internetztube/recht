@@ -13,11 +13,11 @@ language_status: "official"
 # Forstassistenten-Ausbildungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40091339","since":"2007-10-10"} -->
+<!-- {"label":"§ 1","id":"NOR40264877","since":"2024-08-27","amended_by":"BGBl. II Nr. 228/2024"} -->
 
 **Ausbildungsvoraussetzungen**
-§ 1. (1) Zur Tätigkeit als Forstassistent ist befähigt, wer neben den in § 105 Abs. 1 Z 1 Forstgesetz 1975 genannten Ausbildungen die in § 2 oder § 3 genannten Voraussetzungen erfüllt.
-(2) Als Lehrveranstaltung nach § 2 oder § 3 Abs. 3 gelten auch Lehrveranstaltungen, die diesen nach Umbenennungen oder Äquivalenzbestimmungen der Universität für Bodenkultur Wien entsprechen oder inhaltlich gleichwertig sind.
+§ 1. (1) Zur Tätigkeit als Forstassistent ist befähigt, wer neben den in § 105 Abs. 1 Z 1 Forstgesetz 1975 genannten Ausbildungen die in den §§ 2, 3 oder 4 genannten Voraussetzungen erfüllt.
+(2) Als Lehrveranstaltung nach § 2, § 3 Abs. 3 oder § 4 Abs. 2 gelten auch Lehrveranstaltungen, die diesen nach Umbenennungen oder Äquivalenzbestimmungen der Universität für Bodenkultur Wien entsprechen oder inhaltlich gleichwertig sind.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40091340","since":"2007-10-10"} -->
@@ -58,7 +58,25 @@ language_status: "official"
 - 8. Controlling im Forstbetrieb.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40091342","since":"2007-10-10"} -->
+<!-- {"label":"§ 4","id":"NOR40264879","since":"2024-08-27","amended_by":"BGBl. II Nr. 228/2024"} -->
+
+**Masterstudium „Alpine Naturgefahren/Wildbach- und Lawinenverbauung“ und Zusatzausbildung**
+§ 4. (1) Im Fall der erfolgreichen Absolvierung eines anderen Bachelorstudiums als „Forstwirtschaft“ und des Masterstudiums „Alpine Naturgefahren/Wildbach- und Lawinenverbauung“ ist die in Abs. 2 genannte Zusatzausbildung erfolgreich zu absolvieren.
+(2) Die Zusatzausbildung umfasst den Inhalt folgender Lehrveranstaltungen:
+- 1. Holzernte,
+- 2. Erschließung,
+- 3. Waldbau und Forsttechnik,
+- 4. Waldpolitik,
+- 5. Waldbewertung,
+- 6. Zustandserhebung und Ertragsprognose,
+- 7. Strategische Unternehmensführung und Diversifikationsmanagement,
+- 8. Controlling im Forstbetrieb,
+- 9. Praxisrelevante Rechtsmaterien für forstliche Geschäftsbereiche und
+- 10. Verwaltungsrecht für Forstwirte – ausgewählte Bereiche.
+(3) Die Zusatzausbildung kann durch den Nachweis der erfolgreichen Absolvierung der in Abs. 2 genannten Lehrveranstaltungen oder von dem Inhalt und Umfang nach vergleichbaren Ausbildungen nachgewiesen werden.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40264878","since":"2024-08-27","amended_by":"BGBl. II Nr. 228/2024"} -->
 
 **Aufhebung von Rechtsvorschriften**
-§ 4. Mit In-Kraft-Treten dieser Verordnung tritt die Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Ausbildung zum Forstassistenten (Forstassistenten-Ausbildungsverordnung), BGBl. II Nr. 448/2006, außer Kraft.
+§ 5. Mit In-Kraft-Treten dieser Verordnung tritt die Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Ausbildung zum Forstassistenten (Forstassistenten-Ausbildungsverordnung), BGBl. II Nr. 448/2006, außer Kraft.
