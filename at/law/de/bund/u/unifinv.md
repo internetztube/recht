@@ -47,7 +47,7 @@ verteilt.
 (2) Die Aufteilung der Budgetsäule Infrastruktur und strategische Entwicklung gemäß § 12a Abs. 2 Z 3 UG auf die Universitäten erfolgt gemäß § 12 Abs. 4 Z 3 UG nach Maßgabe des sachlich gerechtfertigten Bedarfs.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40216558","since":"2019-07-20","amended_by":"BGBl. II Nr. 216/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40264887","since":"2024-08-29","amended_by":"BGBl. II Nr. 231/2024"} -->
 
 **Definition, Datengrundlage, Gewichtung der Basisindikatoren 1 und 2 und Berechnung der Finanzierungssätze**
 § 3. (1) Für die Festlegung des Basisindikators 1 „Ordentliche Bachelor-, Master- und Diplomstudien, die mit mindestens 16 ECTS-Anrechnungspunkten oder 8 positiv beurteilten Semesterstunden pro Studienjahr prüfungsaktiv betrieben werden“ wird der Datensatz gemäß Z 2.1 (Datensatz zur Prüfungsaktivität) der Anlage 4 der Universitäts- und Hochschulstatistik- und Bildungsdokumentationsverordnung – UHSBV, BGBl. II Nr. 216/2019, mit der Maßgabe herangezogen, dass nur jene Studien berücksichtigt werden, in denen im betreffenden Studienjahr im betreffenden Studium mindestens 16 ECTS-Anrechnungspunkte oder positiv beurteilte Studienleistungen im Umfang von wenigstens 8 Semesterstunden erbracht wurden. Prüfungsaktivitäten im Rahmen freiwilliger Mitbelegung (§ 59 Abs. 1 Z 3 UG und § 63 Abs. 9 UG) werden jenem Studium zugeordnet, zu welchem mitbelegt wurde. Bei gemeinsam zwischen Universitäten eingerichteten Studien, bei einem Lehramtsstudium, dessen beide Unterrichtsfächer bzw. dessen Unterrichtsfach und die gewählte Spezialisierung an verschiedenen Universitäten absolviert werden, sowie bei gemeinsam mit Pädagogischen Hochschulen eingerichteten Lehramtsstudien, die in Summe prüfungsaktiv sind, erfolgt die Zuordnung zu jeder der beteiligten Universitäten anteilig auf Basis der tatsächlich erworbenen ECTS-Anrechnungspunkte oder der positiv beurteilten Studienleistungen.
@@ -60,8 +60,9 @@ verteilt.
   - d) Darstellende Geometrie zu „Mathematik“ (ISCED 0541),
   - e) Mediengestaltung zu „Audiovisuelle Techniken und Medienproduktion“ (ISCED 0211),
   - f) Psychologie und Philosophie zu „Psychologie“ (ISCED 0313),
-  - g) Biologie und Umweltkunde zu „Biologie“ (ISCED 0511) und
-  - h) Informatik zu „Informatik und Kommunikationstechnologie nicht näher definiert“ (ISCED 0610).
+  - g) Biologie und Umweltkunde zu „Biologie“ (ISCED 0511),
+  - h) Informatik zu „Informatik und Kommunikationstechnologie nicht näher definiert“ (ISCED 0610) und
+  - i) Ethik zu „Philosophie und Ethik“ (ISCED 0233).
 Spezialisierungen anstelle eines Unterrichtfachs sind der „Erziehungswissenschaft“ (ISCED 0111) zuzuordnen.
 - 3. Die bildnerischen Unterrichtsfächer der „Bildenden Kunst“ (ISCED 0213) und die Unterrichtsfächer Musikerziehung sowie Instrumentalmusikerziehung der „Musik und darstellenden Kunst“ (ISCED 0215) zugeordnet.
 - 4. Die weiteren ISCED 0114 zugeordneten Studien, die keine Lehramtsstudien sind, werden wie folgt zugerechnet:
@@ -140,13 +141,14 @@ Nicht zugeordnete individuelle Studien werden mit dem Faktor 1 gewichtet.
 (2) Fehlende Daten sind in Absprache mit der jeweiligen Universität von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung mit geeigneten statistischen Methoden zu ermitteln.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40237987","since":"2021-09-16","amended_by":"BGBl. II Nr. 397/2021"} -->
+<!-- {"label":"§ 8","id":"NOR40264889","since":"2024-08-29","amended_by":"BGBl. II Nr. 231/2024"} -->
 
 **Inkrafttreten**
 § 8. (1) Diese Verordnung tritt mit 1. August 2018 in Kraft.
 (2) Die Hochschulraum-Strukturmittelverordnung – HRSMV, BGBl. II Nr. 292/2012, zuletzt geändert durch die Verordnung BGBl. II Nr. 97/2016, tritt mit Ablauf des 31. Dezember 2018 außer Kraft.
 (3) Die HRSMV ist bis zum Ablauf des 31. Dezember 2018 für die Abrechnung der Hochschulraum-Strukturmittel für das Jahr 2018 anzuwenden.
 (4) § 2 Abs. 1 Z 1 lit. a und b, Z 2 lit. a bis d, § 5 Abs. 1 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 397/2021 treten mit 1. Jänner 2022 in Kraft.
+(5) § 2 Abs. 1 Z 1 lit. c, § 3 Abs. 1, Abs. 5 und Abs. 6 Z 3, § 5 Abs. 1 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 231/2024 treten mit 1. Jänner 2025 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40237988","since":"2022-01-01","amended_by":"BGBl. II Nr. 397/2021"} -->
