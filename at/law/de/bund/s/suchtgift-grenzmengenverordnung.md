@@ -23,15 +23,16 @@ language_status: "official"
 § 2. Sofern hinsichtlich der im Anhang angeführten Suchtgifte das Bestehen von Salzen möglich ist, beziehen sich die Grenzmengen auf die Base des jeweiligen Suchtgiftes.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40259424","since":"2024-01-10","amended_by":"BGBl. II Nr. 6/2024"} -->
+<!-- {"label":"§ 3","id":"NOR40264892","since":"2024-08-31","amended_by":"BGBl. II Nr. 233/2024"} -->
 
 § 3. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 371/2014 tritt mit 1. Jänner 2015 in Kraft.
 (3) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 211/2019 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (4) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 6/2024 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(5) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 233/2024 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40259425","since":"2024-01-10","amended_by":"BGBl. II Nr. 6/2024"} -->
+<!-- {"label":"Anl. 1","id":"NOR40264893","since":"2024-08-31","amended_by":"BGBl. II Nr. 233/2024"} -->
 
 **Anhang**
 | 1. Suchtgifte gemäß Anhang I der Suchtgiftverordnung, BGBl. II Nr. 374/1997: |
@@ -83,8 +84,10 @@ language_status: "official"
 | Dipipanon | 1,5 |
 | Drotebanol | 20,0 |
 | Ecgonin, seine Ester und Derivate, die in Ecgonin und Cocain umgewandelt werden können | 20,0 |
+| Etazen | 3,0 |
 | Ethylmethylthiambuten | 10,0 |
 | Etonitazen | 3,0 |
+| Etonitazepyn | 3,0 |
 | Etorphin | 20,0 |
 | Etoxeridin | 3,0 |
 | Fentanyl | 0,5 |
@@ -109,6 +112,7 @@ language_status: "official"
 | Methadon | 10,0 |
 | Methadon-Zwischenprodukt | 20,0 |
 | Methoxyacetylfentanyl | 0,5 |
+| 2-Methyl-AP-237 | 1,0 |
 | Methyldesorphin | 20,0 |
 | Methyldihydromorphin | 20,0 |
 | 3-Methylfentanyl | 0,1 |
@@ -151,6 +155,7 @@ language_status: "official"
 | Piritramid | 15,0 |
 | Proheptazin | 20,0 |
 | Properidin | 3,0 |
+| Protonitazen | 3,0 |
 | Racemethorphan | 1,2 |
 | Racemoramid | 10,0 |
 | Racemorphan | 1,2 |
@@ -183,6 +188,7 @@ language_status: "official"
 | AB-CHMINACA | 1,0 |
 | AB-FUBINACA | 0,5 |
 | AB-PINACA | 1,5 |
+| ADB-BUTINACA | 0,5 |
 | ADB-FUBINACA | 1,0 |
 | AM-2201 | 1,0 |
 | Amphetamin | 10,0 |
@@ -229,6 +235,7 @@ language_status: "official"
 | Phencyclidin | 1,0 |
 | Phenmetrazin | 30,0 |
 | α-Pyrrolidinohexanophenon, α-PHP | 4,0 |
+| α-Pyrrolidinoisohexanophenon, α-PiHP | 4,0 |
 | α-Pyrrolidinovalerophenon, α-PVP | 5,0 |
 | Secobarbital | 10,0 |
 | Tramadol | 40,0 |
