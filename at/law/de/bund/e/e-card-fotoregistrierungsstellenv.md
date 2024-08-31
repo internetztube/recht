@@ -1,0 +1,277 @@
+---
+title: "e-card FotoregistrierungsstellenV"
+short: "e-card FotoregistrierungsstellenV"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 227/2024"
+source_id: "20012672"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# e-card FotoregistrierungsstellenV
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40264873","since":"2024-08-31"} -->
+
+**Fotoregistrierungsstellen für Staatsbürger**
+§ 1. Die Bürgermeister folgender Gemeinden sind ermächtigt, das Verfahren nach § 31a Abs. 9 Z 2 erster Fall ASVG neben den Dienststellen der Sozialversicherungsträger zu führen:
+- 1. 2020 Hollabrunn
+- 2. 2073 Schrattenthal
+- 3. 2120 Wolkersdorf im Weinviertel
+- 4. 2130 Mistelbach
+- 5. 2151 Asparn an der Zaya
+- 6. 2325 Himberg
+- 7. 2431 Klein-Neusiedl
+- 8. 2491 Neufeld an der Leitha
+- 9. 2522 Oberwaltersdorf
+- 10. 2603 Felixdorf
+- 11. 2812 Hollenthon
+- 12. 2852 Hochneukirchen-Gschaidt
+- 13. 3133 Traismauer
+- 14. 3172 Ramsau
+- 15. 3232 Bischofstetten
+- 16. 3243 St. Leonhard am Forst
+- 17. 3244 Ruprechtshofen
+- 18. 3292 Gaming
+- 19. 3321 Ardagger
+- 20. 3322 Viehdorf
+- 21. 3334 Gaflenz
+- 22. 3335 Weyer
+- 23. 3435 Zwentendorf an der Donau
+- 24. 3914 Waldhausen
+- 25. 3925 Altmelon
+- 26. 4060 Leonding
+- 27. 4061 Pasching
+- 28. 4172 St. Johann am Wimberg
+- 29. 4180 Sonnberg im Mühlkreis
+- 30. 4193 Reichenthal
+- 31. 4210 Gallneukirchen
+- 32. 4212 Neumarkt im Mühlkreis
+- 33. 4252 Liebenau
+- 34. 4273 Unterweißenbach
+- 35. 4274 Schönau im Mühlkreis
+- 36. 4280 Königswiesen
+- 37. 4294 St. Leonhard bei Freistadt
+- 38. 4312 Ried in der Riedmark
+- 39. 4372 St. Georgen am Walde
+- 40. 4481 Asten
+- 41. 4483 Hargelsberg
+- 42. 4575 Roßleithen
+- 43. 4596 Steinbach an der Steyr
+- 44. 4682 Geboltskirchen
+- 45. 4722 Peuerbach
+- 46. 4801 Traunkirchen
+- 47. 4820 Bad Ischl
+- 48. 5163 Mattsee
+- 49. 5224 Auerbach
+- 50. 5505 Mühlbach am Hochkönig
+- 51. 5542 Flachau
+- 52. 5611 Großarl
+- 53. 5620 Schwarzach im Pongau
+- 54. 5661 Rauris
+- 55. 5760 Saalfelden am Steinernen Meer
+- 56. 6063 Rum
+- 57. 6068 Mils
+- 58. 6142 Mieders
+- 59. 6165 Telfes im Stubai
+- 60. 6166 Fulpmes
+- 61. 6167 Neustift im Stubaital
+- 62. 6175 Kematen in Tirol
+- 63. 6250 Kundl
+- 64. 6275 Stumm
+- 65. 6395 Hochfilzen
+- 66. 6406 Oberhofen im Inntal
+- 67. 6410 Telfs
+- 68. 6450 Sölden
+- 69. 6473 Wenns
+- 70. 6553 See
+- 71. 6563 Galtür
+- 72. 6631 Lermoos
+- 73. 6654 Holzgau
+- 74. 6675 Tannheim
+- 75. 6767 Warth
+- 76. 6793 Gaschurn
+- 77. 6822 Röns
+- 78. 6835 Zwischenwasser
+- 79. 6845 Hohenems
+- 80. 6888 Schröcken
+- 81. 6942 Krumbach
+- 82. 7023 Zemendorf-Stöttera
+- 83. 7122 Gols
+- 84. 7323 Ritzing
+- 85. 7501 Oberdorf im Burgenland
+- 86. 8010 Graz
+- 87. 8010 Kainbach bei Graz
+- 88. 8044 Weinitzen
+- 89. 8075 Hart bei Graz
+- 90. 8082 Kirchbach-Zerlach
+- 91. 8083 Sankt Stefan im Rosental
+- 92. 8113 Stiwoll
+- 93. 8160 Weiz
+- 94. 8163 Fladnitz an der Teichalm
+- 95. 8232 Grafendorf bei Hartberg
+- 96. 8265 Großsteinbach
+- 97. 8283 Bad Blumau
+- 98. 8332 Edelsbach bei Feldbach
+- 99. 8333 Riegersburg
+- 100. 8352 Unterlamm
+- 101. 8353 Kapfenstein
+- 102. 8354 Sankt Anna am Aigen
+- 103. 8403 Lebring-Sankt Margarethen
+- 104. 8411 Hengsberg
+- 105. 8451 Heimschuh
+- 106. 8453 Sankt Johann im Saggautal
+- 107. 8461 Ehrenhausen an der Weinstraße
+- 108. 8502 Lannach
+- 109. 8504 Preding
+- 110. 8510 Stainz
+- 111. 8561 Söding-St. Johann
+- 112. 8562 Mooskirchen
+- 113. 8570 Voitsberg
+- 114. 8580 Köflach
+- 115. 8583 Edelschrott
+- 116. 8614 Breitenau am Hochlantsch
+- 117. 8641 Sankt Marein im Mürztal
+- 118. 8650 Kindberg
+- 119. 8662 Sankt Barbara im Mürztal
+- 120. 8670 Krieglach
+- 121. 8672 Sankt Kathrein am Hauenstein
+- 122. 8673 Ratten
+- 123. 8775 Kalwang
+- 124. 8793 Trofaiach
+- 125. 8794 Vordernberg
+- 126. 8850 Murau
+- 127. 8933 Sankt Gallen
+- 128. 9132 Gallizien
+- 129. 9184 St. Jakob im Rosental
+- 130. 9341 Straßburg
+- 131. 9623 St. Stefan im Gailtal
+- 132. 9919 Heinfels
+- 133. 9931 Außervillgraten
+- 134. 9932 Innervillgraten
+- 135. 9963 St. Jakob in Defereggen
+- 136. 9971 Matrei in Osttirol
+- 137. 9974 Prägraten am Großvenediger
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40264874","since":"2024-08-31"} -->
+
+**Fotoregistrierungsstellen für nicht-österreichische Staatsbürger**
+§ 2. Die Bürgermeister folgender Gemeinden sind ermächtigt, das Verfahren nach § 31a Abs. 9 Z 2 zweiter Fall ASVG neben den Landespolizeidirektionen zu führen:
+- 1. 2020 Hollabrunn
+- 2. 2073 Schrattenthal
+- 3. 2120 Wolkersdorf im Weinviertel
+- 4. 2130 Mistelbach
+- 5. 2151 Asparn an der Zaya
+- 6. 2431 Klein-Neusiedl
+- 7. 2603 Felixdorf
+- 8. 2812 Hollenthon
+- 9. 2852 Hochneukirchen-Gschaidt
+- 10. 3133 Traismauer
+- 11. 3172 Ramsau
+- 12. 3232 Bischofstetten
+- 13. 3292 Gaming
+- 14. 3322 Viehdorf
+- 15. 3334 Gaflenz
+- 16. 3335 Weyer
+- 17. 3435 Zwentendorf an der Donau
+- 18. 3925 Altmelon
+- 19. 4061 Pasching
+- 20. 4172 St. Johann am Wimberg
+- 21. 4180 Sonnberg im Mühlkreis
+- 22. 4193 Reichenthal
+- 23. 4210 Gallneukirchen
+- 24. 4212 Neumarkt im Mühlkreis
+- 25. 4252 Liebenau
+- 26. 4274 Schönau im Mühlkreis
+- 27. 4280 Königswiesen
+- 28. 4294 St. Leonhard bei Freistadt
+- 29. 4312 Ried in der Riedmark
+- 30. 4372 St. Georgen am Walde
+- 31. 4481 Asten
+- 32. 4483 Hargelsberg
+- 33. 4575 Roßleithen
+- 34. 4596 Steinbach an der Steyr
+- 35. 4820 Bad Ischl
+- 36. 5163 Mattsee
+- 37. 5224 Auerbach
+- 38. 5505 Mühlbach am Hochkönig
+- 39. 5542 Flachau
+- 40. 5620 Schwarzach im Pongau
+- 41. 5661 Rauris
+- 42. 5760 Saalfelden am Steinernen Meer
+- 43. 6063 Rum
+- 44. 6068 Mils
+- 45. 6142 Mieders
+- 46. 6165 Telfes im Stubai
+- 47. 6166 Fulpmes
+- 48. 6167 Neustift im Stubaital
+- 49. 6175 Kematen in Tirol
+- 50. 6250 Kundl
+- 51. 6395 Hochfilzen
+- 52. 6410 Telfs
+- 53. 6473 Wenns
+- 54. 6553 See
+- 55. 6563 Galtür
+- 56. 6631 Lermoos
+- 57. 6654 Holzgau
+- 58. 6675 Tannheim
+- 59. 6767 Warth
+- 60. 6793 Gaschurn
+- 61. 6822 Röns
+- 62. 6845 Hohenems
+- 63. 6888 Schröcken
+- 64. 6942 Krumbach
+- 65. 7122 Gols
+- 66. 7323 Ritzing
+- 67. 7501 Oberdorf im Burgenland
+- 68. 8010 Graz
+- 69. 8010 Kainbach bei Graz
+- 70. 8075 Hart bei Graz
+- 71. 8082 Kirchbach-Zerlach
+- 72. 8083 Sankt Stefan im Rosental
+- 73. 8160 Weiz
+- 74. 8163 Fladnitz an der Teichalm
+- 75. 8265 Großsteinbach
+- 76. 8283 Bad Blumau
+- 77. 8352 Unterlamm
+- 78. 8353 Kapfenstein
+- 79. 8354 Sankt Anna am Aigen
+- 80. 8403 Lebring-Sankt Margarethen
+- 81. 8411 Hengsberg
+- 82. 8451 Heimschuh
+- 83. 8453 Sankt Johann im Saggautal
+- 84. 8461 Ehrenhausen an der Weinstraße
+- 85. 8502 Lannach
+- 86. 8504 Preding
+- 87. 8510 Stainz
+- 88. 8561 Söding-St. Johann
+- 89. 8562 Mooskirchen
+- 90. 8570 Voitsberg
+- 91. 8580 Köflach
+- 92. 8583 Edelschrott
+- 93. 8614 Breitenau am Hochlantsch
+- 94. 8641 Sankt Marein im Mürztal
+- 95. 8650 Kindberg
+- 96. 8662 Sankt Barbara im Mürztal
+- 97. 8670 Krieglach
+- 98. 8672 Sankt Kathrein am Hauenstein
+- 99. 8775 Kalwang
+- 100. 8793 Trofaiach
+- 101. 8794 Vordernberg
+- 102. 8850 Murau
+- 103. 9132 Gallizien
+- 104. 9341 Straßburg
+- 105. 9919 Heinfels
+- 106. 9931 Außervillgraten
+- 107. 9932 Innervillgraten
+- 108. 9963 St. Jakob in Defereggen
+- 109. 9974 Prägraten am Großvenediger
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40264875","since":"2024-08-31"} -->
+
+**Inkrafttreten**
+§ 3. Diese Verordnung tritt nach Ablauf einer Woche nach dem auf die Kundmachung folgenden Tag in Kraft.
