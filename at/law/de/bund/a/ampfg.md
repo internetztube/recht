@@ -120,10 +120,11 @@ language_status: "official"
 § 6a. Der Bund hat dem Sozial- und Weiterbildungsfonds gemäß § 22a des Arbeitskräfteüberlassungsgesetzes (AÜG) ab dem Jahr 2027 jährlich eineinhalb Mio. € für Zwecke der Weiterbildung der (ehemaligen) überlassenen Arbeitnehmer/innen zu überweisen.
 
 ## § 6b
-<!-- {"label":"§ 6b","id":"NOR40248360","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 6b","id":"NOR40264538","since":"2024-09-01","amended_by":"BGBl. I Nr. 109/2024"} -->
 
 **Überweisungsbetrag für Pflegestipendien**
-§ 6b. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat der Gebarung Arbeitsmarktpolitik ab dem Jahr 2023 jährlich 30 Millionen Euro für Zwecke der Förderung der Pflegeausbildung durch das Arbeitsmarktservice zu überweisen.
+§ 6b. (1) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat der Gebarung Arbeitsmarktpolitik ab dem Jahr 2023 jährlich 30 Millionen Euro für Zwecke der Förderung der Pflegeausbildung durch das Arbeitsmarktservice zu überweisen.
+(2) Zusätzlich hat der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz der Gebarung Arbeitsmarktpolitik im Jahr 2024 sieben Millionen Euro und ab dem Jahr 2025 jährlich zwanzig Millionen Euro zum Zweck der Förderung der Ausbildung der Diplomierten Gesundheits- und Krankenpflege (DGKP) durch das Arbeitsmarktservice zu überweisen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40059368","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
