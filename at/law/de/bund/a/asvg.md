@@ -2764,7 +2764,7 @@ sofern die Tat weder den Tatbestand einer in die Zuständigkeit der Gerichte fal
 (5) Die Verwaltungsübertretung gilt als in dem Sprengel der Bezirksverwaltungsbehörde begangen, in dem der Sitz des Betriebes des Dienstgebers liegt.
 
 ## § 111a
-<!-- {"label":"§ 111a","id":"NOR40218980","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 111a","id":"NOR40264385","since":"2024-09-01","amended_by":"BGBl. I Nr. 107/2024"} -->
 
 **Parteistellung im Verwaltungsstrafverfahren**
 § 111a. (1) Die Abgabenbehörden des Bundes oder das Amt für Betrugsbekämpfung, deren Organe Personen betreten haben, die entgegen § 33 Abs. 1 nicht vor Arbeitsantritt zur Sozialversicherung angemeldet wurden, haben in den Verwaltungsstrafverfahren nach § 111 Parteistellung und sind berechtigt, gegen Entscheidungen Beschwerde an das Landesverwaltungsgericht und Revision an den Verwaltungsgerichtshof zu erheben. Verzichten sie auf die Parteistellung, so tritt der Versicherungsträger in diese Parteistellung ein. Der Verzicht ist gegenüber der Bezirksverwaltungsbehörde ausdrücklich zu erklären; diese hat den Versicherungsträger davon unverzüglich in Kenntnis zu setzen. Der Verzicht bewirkt die Unterbrechung aller in Betracht kommenden Verfahrensfristen.
@@ -3582,7 +3582,7 @@ für 2026: 26,87 €)
 § 157. Der Versicherungsfall der Mutterschaft umfaßt den nach seinem Eintritt (§ 120 Z 3) liegenden Zeitraum der Schwangerschaft, die Entbindung und die sich daraus ergebenden Folgen, soweit diese Folgen nicht als Versicherungsfall der Krankheit oder Arbeitsunfähigkeit infolge Krankheit anzusehen sind.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR40262582","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
+<!-- {"label":"§ 158","id":"NOR40263013","since":"2024-09-01","amended_by":"BGBl. I Nr. 65/2024"} -->
 
 **Anspruchsberechtigung**
 § 158. (1) Aus dem Versicherungsfall der Mutterschaft einer Versicherten sowie für die als Angehörige geltenden Personen (§ 123) sind die im § 117 Z. 4 für diesen Versicherungsfall vorgesehenen Leistungen beim Zutreffen der Voraussetzungen nach Maßgabe der folgenden Bestimmungen zu gewähren.
@@ -3590,6 +3590,7 @@ für 2026: 26,87 €)
 (3) Die Leistungen im Falle der Mutterschaft für die Ehegattin eines Versicherten werden auch nach Auflösung der Ehe durch Tod des Versicherten, Aufhebung oder Scheidung sowie nach Nichtigerklärung der Ehe gewährt, wenn die Entbindung vor dem Ablauf des 302. Tages nach der Auflösung oder Nichtigerklärung der Ehe stattfindet.
 (4) Ergibt sich bei der Anwendung des Abs. 3, daß ein Anspruch auf die Leistungen im Falle der Mutterschaft für Angehörige gegen mehrere Versicherungsträger oder gegen einen Versicherungsträger mehrfach begründet ist, so sind diese Leistungen nur einmal zu gewähren. Leistungspflichtig ist der Versicherungsträger, der zuerst in Anspruch genommen wird.
 (5) Die Leistungen nach §§ 159 bis 161 sind den nach § 8 Abs. 1 Z 1 lit. h teilversicherten Personen auch zu gewähren, wenn der im § 120 Z 3 festgelegte Zeitpunkt bereits vor Beginn der Teilversicherung eingetreten ist.
+(6) Hebammenbeistand nach § 159 ist über die Bestimmungen des § 157 hinaus zu gewähren, wenn eine Fehlgeburt nach Vollendung der 18. Schwangerschaftswoche eintritt.
 
 ## § 159
 <!-- {"label":"§ 159","id":"NOR40264348","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
