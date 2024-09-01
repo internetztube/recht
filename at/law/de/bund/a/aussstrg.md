@@ -874,7 +874,7 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 § 91d. Die §§ 91a bis 91c sind nicht anzuwenden, soweit nach Völkerrecht Anderes bestimmt ist.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40046721","since":"2005-01-01"} -->
+<!-- {"label":"§ 93","id":"NOR40263293","since":"2024-09-01","amended_by":"BGBl. I Nr. 91/2024"} -->
 
 **4. Abschnitt**
 **Eheangelegenheiten**
@@ -882,6 +882,7 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 § 93. (1) In Verfahren über die Scheidung im Einvernehmen, über die Abgeltung der Mitwirkung eines Ehegatten im Erwerb des anderen sowie über die Aufteilung des ehelichen Gebrauchsvermögens und der ehelichen Ersparnisse (Eheangelegenheiten) können sich die Parteien nur durch einen Rechtsanwalt vertreten lassen. Die Vertretung beider Parteien durch denselben Rechtsanwalt ist unzulässig.
 (2) Im Verfahren über die Scheidung im Einvernehmen sind nur die Ehegatten Parteien.
 (3) In das Verfahren nach § 98 EheG ist der Kreditgeber tunlichst erst durch die Zustellung der Entscheidung erster Instanz einzubeziehen.
+(4) Ist ein Recht an einer bücherlich zu übertragenden Sache Gegenstand einer Vereinbarung über die Scheidungsfolgen oder einer Entscheidung in Eheangelegenheiten, so ist für die Eintragung im Grundbuch von Amts wegen eine gesonderte Ausfertigung über diese Vereinbarung über die Scheidungsfolgen oder über diese Entscheidung in Eheangelegenheiten herzustellen.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR40046722","since":"2005-01-01"} -->
@@ -1780,7 +1781,7 @@ Das ersuchte Gericht und die ersuchende Stelle haben das Geheimhaltungsinteresse
 § 177. Stehen die Erben und ihre Quoten fest und ist die Erfüllung der übrigen Voraussetzungen nachgewiesen, so hat das Gericht den Erben die Verlassenschaft einzuantworten (§ 797 ABGB).
 
 ## § 178
-<!-- {"label":"§ 178","id":"NOR40204950","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
+<!-- {"label":"§ 178","id":"NOR40263294","since":"2024-09-01","amended_by":"BGBl. I Nr. 91/2024"} -->
 
 § 178. (1) Der Beschluss über die Einantwortung hat zu enthalten:
 - 1. die Bezeichnung der Verlassenschaft durch Vor- und Familiennamen des Verstorbenen, den Tag seiner Geburt und seines Todes und seinen letzten Wohnsitz;
@@ -1791,7 +1792,7 @@ Das ersuchte Gericht und die ersuchende Stelle haben das Geheimhaltungsinteresse
 - 1. jede Beschränkung der Rechte der Erben durch Nacherbschaften oder gleichgestellte Anordnungen (§§ 707 bis 709 ABGB);
 - 2. jeder Grundbuchskörper, auf dem auf Grund der Einantwortung die Grundbuchsordnung herzustellen sein wird; dabei ist anzugeben, ob diejenigen, denen eingeantwortet wird, zum Kreis der gesetzlichen Erben zählen.
 (3) Gleichzeitig mit der Einantwortung sollen auch alle übrigen noch offenen Verfahrenshandlungen, insbesondere die Aufhebung von Sperren, Sicherstellungen (§ 176 Abs. 2) und die Bestimmung von Gebühren, vorgenommen werden.
-(4) Wer glaubhaft macht, dass es sonst zu einer Beeinträchtigung der Privatsphäre des Verstorbenen oder der Parteien käme, kann die gesonderte Ausfertigung der Anordnungen verlangen.
+(4) Wer glaubhaft macht, dass es sonst zu einer Beeinträchtigung der Privatsphäre des Verstorbenen oder der Parteien käme, kann die gesonderte Ausfertigung der Anordnungen verlangen. Über eine Anordnung nach Abs. 2 Z 2 ist von Amts wegen eine gesonderte Ausfertigung herzustellen.
 (5) Der Einantwortungsbeschluss ist den Parteien, bei schutzberechtigten Erben, Pflichtteilsberechtigten oder Vermächtnisnehmern auch dem Pflegschaftsgericht und auf Antrag auch anderen Personen, die ein rechtliches Interesse daran dartun, insbesondere Gläubigern, zuzustellen.
 (6) Enthält der Einantwortungsbeschluss eine Begründung zur Erbrechtsfeststellung, so hat die für Personen, die nicht Partei des Feststellungsverfahrens waren, bestimmte Ausfertigung insoweit keine Begründung zu enthalten.
 (7) Auf Antrag ist den Parteien auch eine Amtsbestätigung (§ 186 Abs. 1) mit den Angaben nach Abs. 1 auszustellen.
