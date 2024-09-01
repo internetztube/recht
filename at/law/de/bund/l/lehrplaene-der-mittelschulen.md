@@ -13,7 +13,7 @@ language_status: "official"
 # Lehrpläne der Mittelschulen
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40255182","since":"2023-09-01","amended_by":"BGBl. II Nr. 239/2023"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40263953","since":"2024-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Artikel 1**
 **Verordnung der Bundesministerin für Unterricht, Kunst und Kultur über die Lehrpläne der Mittelschulen**
@@ -26,7 +26,9 @@ language_status: "official"
 - 5a. Lehrplan der Abteilungen für den Unterricht in slowenischer Sprache, die in der Mittelschule unter besonderer Berücksichtigung der musischen Ausbildung (Sonderform Musikmittelschule) mit deutscher Unterrichtssprache eingerichtet sind (Anlage 5a),
 - 5b. Lehrplan der Abteilungen für den Unterricht in slowenischer Sprache, die in der Mittelschule unter besonderer Berücksichtigung der sportlichen Ausbildung (Sonderform Sportmittelschule) mit deutscher Unterrichtssprache eingerichtet sind (Anlage 5b),
 - 6. Lehrplan der Abteilungen für den Unterricht in kroatischer Sprache, die in Mittelschulen mit deutscher Unterrichtssprache eingerichtet sind sowie für die zweisprachige Mittelschule Großwarasdorf (Anlage 6),
-- 7. Lehrplan der Abteilungen für den Unterricht in ungarischer Sprache, die in Mittelschulen mit deutscher Unterrichtssprache eingerichtet sind (Anlage 7).
+- 6a. Lehrplan der Abteilungen für den Unterricht in kroatischer Sprache, die in der Mittelschule unter besonderer Berücksichtigung der musischen Ausbildung (Sonderform Musikmittelschule) mit deutscher Unterrichtssprache eingerichtet sind (Anlage 6a),
+- 7. Lehrplan der Abteilungen für den Unterricht in ungarischer Sprache, die in Mittelschulen mit deutscher Unterrichtssprache eingerichtet sind (Anlage 7),
+- 8. Lehrplan der Mittelschule unter besonderer Berücksichtigung der englischsprachigen Ausbildung (Sonderform Bilinguale Mittelschule) (Anlage 8).
 
 ## Art. 1 § 2
 <!-- {"label":"Art. 1 § 2","id":"NOR40263954","since":"2024-07-18","amended_by":"BGBl. II Nr. 204/2024"} -->
@@ -69,7 +71,7 @@ language_status: "official"
 Die im Fünften Teil der Anlage 1 enthaltenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 36/2012, bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40255185","since":"2023-09-01","amended_by":"BGBl. II Nr. 239/2023"} -->
+<!-- {"label":"Anl. 1","id":"NOR40263955","since":"2024-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage 1**
 **LEHRPLAN DER MITTELSCHULE**
@@ -379,9 +381,7 @@ Die Unterrichtsorganisation ist die Umsetzung von rechtlichen Regelungen (zB § 
       - – verbindlicher Übungen,
       - – Freigegenstände oder unverbindlicher Übungen.
 Zum Zeitpunkt des Inkrafttretens dieser Verordnung bestehende schulautonome Regelungen bleiben unberührt.
-**Content and Language Integrated Learning (CLIL)**
-Im Sinne der Verbesserung der fremdsprachlichen Kompetenz kann „Content and Language Integrated Learning – CLIL“ eingesetzt werden. Unter „Content and Language Integrated Learning“ versteht man die Verwendung einer Fremdsprache zur integrativen Vermittlung von Lerninhalten und Sprachkompetenz außerhalb des Fremdsprachenunterrichts. Dabei muss sichergestellt sein, dass die Fachsprache des jeweiligen Unterrichtsgegenstandes auch in der Unterrichtssprache korrekt erworben wird. Ausgenommen von dieser Regelung sind Unterrichtssprache und Fremdsprachen. Wird „Content and Language Integrated Learning – CLIL“ eingesetzt, so sind Sprache und Ausmaß der Wochenstunden festzulegen.
-b. Gestaltungsspielräume der Schülerinnen und Schüler:
+**b. Gestaltungsspielräume der Schülerinnen und Schüler:**
 Im Bereich der individuellen Wahl kann jede Schülerin oder jeder Schüler folgende Entscheidungen treffen:
 - 1) Wahl des Schwerpunktbereiches aus den in der Schule bestehenden,
 - 2) Wahl hinsichtlich
@@ -482,6 +482,13 @@ Wenn es in Ermangelung des erforderlichen Personals nicht möglich ist, individu
 **Freizeit**
 Im Freizeitteil ist verstärkt auf individuelle Interessen und Begabungen der Schülerinnen und Schüler einzugehen. Das Angebot unterschiedlicher Aktivitäten ist unter Einbeziehung und Mitgestaltung der Schülerinnen und Schüler zu erstellen. Es sollten, sofern es die Rahmenbedingungen zulassen, Wahlmöglichkeiten geboten werden, um bedürfnisorientierte Entscheidungen zu ermöglichen.
 Erholungsphasen sowie Freiräume zur selbstbestimmten Planung durch Schülerinnen und Schüler sind zu berücksichtigen. Bewegung im Freien und individuelle Rückzugsmöglichkeiten sind ausreichend vorzusehen. Projekte können unter Wahrung der Zeiteinheiten übergreifend in Lern- und Freizeit organisiert werden. Teil der Freizeit ist das Mittagessen mit einem altersgerechten, gesunden Speisenangebot. Aspekte der Ernährungspädagogik sind in dieser Betreuungsphase zu berücksichtigen.
+**12. Förderung mehr- und fremdsprachlicher Kompetenz**
+Zur Förderung mehr- und fremdsprachlicher Kompetenzen stehen unterschiedliche schulautonome Möglichkeiten zur Verfügung:
+- – Führung schulautonomer zusätzlicher Fremdsprachen als Pflichtgegenstände, alternative Pflichtgegenstände, Freigegenstände, verbindliche oder unverbindliche Übungen.
+- – Einsatz von „Content and Language Integrated Learning“ (CLIL), dh. Fremdsprache als Arbeitssprache in einzelnen Unterrichtsgegenständen: Unter CLIL ist die Verwendung einer Fremdsprache zur integrativen Vermittlung von Lerninhalten und Sprachkompetenz außerhalb des Fremdsprachenunterrichts zu verstehen. Dabei muss sichergestellt sein, dass die Fachsprache jedenfalls auf Deutsch erworben wird. Ausgenommen von dieser Regelung sind Unterrichtssprache und Fremdsprachen. Wird CLIL eingesetzt, so sind Sprache und Ausmaß der Wochenstunden festzulegen.
+- – Führung des Erstsprachenunterrichts: Für Schülerinnen und Schüler, die lebensweltlich mehrsprachig aufwachsen, besteht die Möglichkeit am Erstsprachenunterricht teilzunehmen. Der Erstsprachenunterricht kann grundsätzlich in jeder Sprache angeboten werden, sofern Bedarf angemeldet wird und die personellen und stellenplanmäßigen Ressourcen gegeben sind.
+Darüber hinaus kann die zuständige Schulbehörde auf Antrag der Schulleitung, bei Privatschulen auf Antrag des Schulerhalters, gemäß § 16 Abs. 3 SchUG die Führung einer lebenden Fremdsprache als Unterrichtssprache anordnen. Diese Anordnung kann sich auch auf einzelne Klassen oder einzelne Unterrichtsgegenstände beziehen. Der Lehrplan der jeweiligen Schulform bleibt davon unberührt.
+Bei Einrichtung einer Sonderform unter besonderer Berücksichtigung der englischsprachigen Ausbildung gemäß § 21f des Schulorganisationsgesetzes (Sonderform Bilinguale Mittelschule), in der Englisch zumindest teilweise als Unterrichtssprache geführt wird, ersetzt der Unterrichtsgegenstand Englisch den Unterrichtsgegenstand (Erste) Lebende Fremdsprache (siehe Anlage 8). An Schulen unter besonderer Berücksichtigung der englischsprachigen Ausbildung sind die Schülerinnen und Schüler mündlich wie auch schriftlich auf ein ausgewogenes Niveau in den Unterrichtssprachen Deutsch und Englisch hinzuführen. Dies hat sich im Unterricht sowie in der Leistungsfeststellung abzubilden. Das Fachvokabular soll in beiden Sprachen beherrscht werden. In allen Unterrichtsgegenständen, mit Ausnahme von Religion und den Sprachen, sind zweisprachige Aufgabenstellungen im Zuge von Leistungsfeststellungen zulässig. Die unterschiedlichen Ausgangs-Sprachniveaus der Schülerinnen und Schüler sind anfänglich zu berücksichtigen. In jenen Unterrichtsgegenständen, die bilingual unterrichtet werden, soll die weniger dominante Sprache zunehmend in mündlichen und schriftlichen Leistungsfeststellungen abgebildet werden.
 **SECHSTER TEIL**
 **STUNDENTAFELN**
 **1. Ermächtigung für schulautonome Lehrplanbestimmungen:**
@@ -1530,12 +1537,12 @@ Die Schülerinnen und Schüler können natürliche Zahlen sowie nichtnegative De
   - – Erweitern und Kürzen von Brüchen, insbesondere mithilfe von Visualisierungen;
   - – Deuten von Brüchen als Quotienten;
   - – Wechseln zwischen Bruch- und Dezimaldarstellung in einfachen Fällen (zB 0,6
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img1is.png
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img2is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img2is.png
     ; 1,25
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img3is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img3is.png
     ;
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img4is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img4is.png
     ;
   - – Vergleichen und Ordnen natürlicher Zahlen sowie nichtnegativer Dezimal- und Bruchzahlen;
   - – Lesen und allenfalls Schreiben römischer Zahldarstellungen; Erkennen der Vorteile des dezimalen Stellenwertsystems im Vergleich zur römischen Zahldarstellung.
@@ -1543,11 +1550,11 @@ Die Schülerinnen und Schüler können Rechenoperationen mit natürlichen Zahlen
   - – schriftliches Durchführen der vier Grundrechenoperationen mit natürlichen Zahlen und nichtnegativen Dezimalzahlen, in einfachen Fällen auch im Kopf;
   - – Beschreiben der Algorithmen für die Grundrechenoperationen10 anhand konkreter Beispiele; allenfalls Begründen der Algorithmen anhand konkreter Beispiele mithilfe von Rechenregeln und Eigenschaften des dezimalen Stellenwertsystems;
   - – Runden von Zahlen, Abschätzen von Rechenergebnissen, Ermitteln von Schranken (zB
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img5is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img5is.png
     ist größer als
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img6is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img6is.png
     und kleiner als
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img7is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img7is.png
     );
   - – Erkennen, wie sich Änderungen eines Operanden (Summand, Faktor, ...) auf das Ergebnis auswirken; Nutzen dieser Einsichten;
   - – Veranschaulichen der Rechenoperationen, zB mittels Zahlenstrahl, Strecken, Rechtecken, Punktmuster;
@@ -1624,10 +1631,10 @@ Die Schülerinnen und Schüler können mit Vielfachen und Teilern natürlicher Z
 Die Schülerinnen und Schüler können nichtnegative Dezimal- und Bruchzahlen sowie ganze Zahlen interpretieren, darstellen und vergleichen.
   - – Wiederholen und Festigen: Deuten, Erweitern und Kürzen von Brüchen; Darstellen am Zahlenstrahl, Vergleichen und Ordnen nichtnegativer Dezimal- und Bruchzahlen;
   - – Wechseln zwischen Bruch- und Dezimaldarstellung auch bei Zahlen mit einfacher periodischer Dezimaldarstellung (zB
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img8is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img8is.png
     ;
   - – Wechseln zwischen Bruch- und Dezimaldarstellung und Prozentdarstellung (zB
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img9is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img9is.png
     );
   - – Deuten von Brüchen als relative Anteile und relative Häufigkeiten;
   - – Darstellen ganzer Zahlen als Punkte auf der Zahlengeraden; Interpretieren ganzer Zahlen auch in außermathematischen Situationen;
@@ -1636,39 +1643,39 @@ Die Schülerinnen und Schüler können nichtnegative Dezimal- und Bruchzahlen so
 Die Schülerinnen und Schüler können Rechenoperationen mit nichtnegativen Bruchzahlen durchführen und interpretieren; die Addition bzw. Subtraktion einer natürlichen Zahl zu bzw. von einer ganzen Zahl als Bewegung auf der Zahlengeraden deuten.
   - – Wiederholen und Festigen: Grundvorstellungen zu den Grundrechenoperationen; Durchführen von Rechenverfahren mit nichtnegativen Dezimalzahlen; Abschätzen von Rechenergebnissen, Ermitteln von Schranken;
   - – Deuten des Multiplizierens mit Bruchzahlen, zB als Teilen und nachfolgendes Vervielfachen bzw. als Vervielfachen und nachfolgendes Teilen, oder als Ermitteln eines relativen Anteils („Von-Deutung“ der Multiplikation: zB
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img10is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img10is.png
     von
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img11is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img11is.png
     von
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img12is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img12is.png
     );
   - – Deuten des Dividierens durch eine Bruchzahl zB als Messen, als Umkehren des Multiplizierens;
   - – schriftliches Durchführen der vier Grundrechenoperationen mit Bruchzahlen, in einfachen Fällen auch im Kopf;
   - – Beschreiben und Anwenden der Rechenregeln für Bruchzahlen; Interpretieren dieser Rechenregeln durch geometrische Deutungen und in Sachsituationen;
   - – Erkennen, wie sich Änderungen eines Operanden (Summand, Faktor, ...) auf das Ergebnis auswirken, allenfalls im Zusammenhang mit Variablen (zB
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img13is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img13is.png
     wird doppelt so groß, wenn
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img14is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img14is.png
     gleich bleibt und
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img15is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img15is.png
     halbiert wird);
   - – Wissen, dass für Bruchzahlen die gleichen Rechengesetze sowie Klammer- und Vorrangregeln wie für natürliche Zahlen und nichtnegative Dezimalzahlen gelten; Anwenden dieser Gesetze und Regeln auf Rechnungen mit Bruchzahlen;
   - – Erkennen von Vorteilen und Nachteilen der Bruch- bzw. Dezimaldarstellung beim Durchführen von Rechenoperationen;
   - – Deuten und Darstellen von Additionen und Subtraktionen der Form
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img16is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img16is.png
     und
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img17is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img17is.png
     mit
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img18is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img18is.png
     und
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img19is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img19is.png
     als Bewegungen auf der Zahlengeraden; Verwenden dieser Deutung, um entsprechende Rechenaufgaben zu lösen.
 Die Schülerinnen und Schüler können mit Proportionalitäten und Prozenten arbeiten.
   - – Erkennen direkter und indirekter Proportionalitäten in Sachsituationen, die in Texten, durch Daten in Tabellen oder grafisch gegeben sein können; Begründen bzw. Widerlegen von Proportionalitäten;
   - – Rechnen mit Prozenten in vielfältigen Situationen; Verwenden additiver und multiplikativer Berechnungen und Begründen der entsprechenden Zusammenhänge (zB Erhöhung um 20 %:
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img20is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img20is.png
     , oder Verringerung um 10 %:
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img21is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img21is.png
     );
   - – Anwenden von Proportionalitäten und Prozenten in Sachsituationen; Beschreiben, Vergleichen und Begründen von Lösungswegen; kritisches Betrachten von Ergebnissen und ihrer Genauigkeit.
 Kompetenzbereich 2: Variablen und Funktionen
@@ -1738,54 +1745,54 @@ Die Schülerinnen und Schüler können Terme, Gleichungen und Formeln auch im Zu
   - – Wiederholen und Festigen: Lösen von Aufgaben mit direkten und indirekten Proportionalitäten;
   - – Aufstellen von Termen, Gleichungen und Formeln in unterschiedlichen Kontexten;
   - – kontextbezogenes Deuten von Termen und Formeln (zB
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img22is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img22is.png
     deuten als Weg = Geschwindigkeit
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img23is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img23is.png
     Zeit, oder als Flächeninhalt eines Rechtecks = Länge
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img24is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img24is.png
     Breite);
   - – Beschreiben, wie sich die Änderung von Größen auf eine andere Größe in einer Formel auswirkt (zB Wie ändert sich A in
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img25is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img25is.png
     , wenn c verdoppelt und h verdreifacht wird? Wie ändert sich
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img26is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img26is.png
     in s = v ⋅ t, wenn
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img27is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img27is.png
     verdreifacht wird und
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img28is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img28is.png
     konstant bleibt?);
   - – Erkennen und Beschreiben von Termstrukturen, insbesondere im Hinblick auf die Anwendbarkeit von Rechenregeln;
   - – Darstellen direkter und indirekter Proportionalitäten mithilfe von Tabellen und Diagrammen;
   - – Beschreiben von Proportionalitäten mit Gleichungen und mithilfe von Verhältnissen (zB Beschreiben des direkt proportionalen Zusammenhangs zwischen einem Preis
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img29is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img29is.png
     und einer Warenmenge
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img30is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img30is.png
     durch
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img31is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img31is.png
     bzw.
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img32is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img32is.png
     bzw.
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img33is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img33is.png
     );
   - – Umformen von Proportionen, insbesondere durch Anwenden von
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img34is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img34is.png
     (für
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img35is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img35is.png
     ).
 Die Schülerinnen und Schüler können Terme umformen, auch unter Anwendung der Potenzdarstellung mit positiven ganzzahligen Exponenten.
   - – Kennen und Anwenden der Potenzdarstellung mit positiven ganzzahligen Exponenten;
   - – Kennen und Anwenden der elementaren Rechenregeln für Potenzen; allenfalls Begründen dieser Regeln;
   - – Umformen von Termen zB durch Ausmultiplizieren, Zusammenfassen, Herausheben, Kürzen (zB
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img36is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img36is.png
     ;
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img37is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img37is.png
     ;
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img38is.png
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img39is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img38is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img39is.png
     ;
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img40is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img40is.png
     );
   - – Herleiten, grafisches Veranschaulichen und Anwenden der drei binomischen Formeln; allenfalls Herleiten weiterer Rechenregeln (zB
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img41is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img41is.png
     …).
 Die Schülerinnen und Schüler können Gleichungen und Formeln umformen; Gleichungen durch Äquivalenzumformungen lösen.
   - – Wiederholen und Festigen: Lösen von Gleichungen;
@@ -1793,15 +1800,15 @@ Die Schülerinnen und Schüler können Gleichungen und Formeln umformen; Gleichu
   - – Lösen von Gleichungen, die sich durch einfache Umformungen auf lineare Gleichungen zurückführen lassen;
   - – Anwenden von Gleichungen in Sachsituationen; kritisches Betrachten7 der Angemessenheit der mathematischen Beschreibung, der Ergebnisse und ihrer Genauigkeit;
   - – Umformen einfacher Formeln (zB
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img42is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img42is.png
     ), insbesondere auch bei Flächeninhaltsformeln von Dreiecken und besonderen Vierecken.
 Die Schülerinnen und Schüler können Wachstums- und Abnahmeprozesse modellieren und mit den zugehörigen Modellen arbeiten.
   - – Wiederholen und Festigen: Bearbeiten von Fragestellungen im Zusammenhang mit der Prozentrechnung;
   - – Erkennen, Bearbeiten und Darstellen linearer Wachstums- und Abnahmeprozesse in Sachsituationen; Überprüfen der Anwendbarkeit linearer Modelle (zB absolute Änderung pro Zeiteinheit ist konstant);
   - – vertiefendes Bearbeiten von Aufgaben zur Prozentrechnung in ein- und mehrstufigen Situationen, insbesondere unter Verwendung von Änderungsfaktoren (zB Erhöhen von
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img43is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img43is.png
     um 20 % und Verringern des neuen Wertes um 5 % ergibt
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img44is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img44is.png
     );
   - – Aufstellen von Formeln im Zusammenhang mit Zinsen bzw. Zinseszinsen;13
   - – Bearbeiten von Aufgaben im Kontext von Wachstums- und Abnahmeprozessen mit einem Tabellenkalkulationsprogramm4, insbesondere bei konstanter prozentueller Änderung pro Zeiteinheit.
@@ -1813,11 +1820,11 @@ Die Schülerinnen und Schüler können mit Vielecken und ihren Flächeninhalten 
   - – Lösen von Umkehraufgaben zu Flächeninhalten, insbesondere durch Umformen von Formeln;
 Die Schülerinnen und Schüler können Figuren zentrisch vergrößern bzw. verkleinern; ähnliche Figuren erkennen und nutzen.
   - – zentrisches Vergrößern bzw. Verkleinern von Figuren mit einem positiven Faktor
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img45is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img45is.png
     ; Erkennen, dass einander entsprechende Winkel gleich groß sind, dass alle neuen Strecken
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img46is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img46is.png
     -mal so lang wie die ursprünglichen Strecken sind und dass der neue Flächeninhalt
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img47is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img47is.png
     -mal so groß wie der ursprüngliche Flächeninhalt ist;
   - – Beschreiben von Eigenschaften ähnlicher Figuren10; Kennen und Anwenden des Ähnlichkeitsfaktors; Anwenden und allenfalls Begründen, dass Dreiecke mit paarweise gleich großen Winkeln zueinander ähnlich sind;
   - – allenfalls Teilen von Strecken in einem gegebenen Verhältnis durch Konstruktion.
@@ -1856,21 +1863,21 @@ Kompetenzbereich 1: Zahlen und Maße
 Die Schülerinnen und Schüler können den Unterschied zwischen rationalen und nichtrationalen Zahlen verstehen und beschreiben; Rechenoperationen mit reellen Zahlen durchführen; mit Wurzeln und Näherungswerten arbeiten.
   - – Wiederholen und Festigen: Darstellen rationaler Zahlen auf der Zahlengeraden, Vergleichen und Ordnen rationaler Zahlen, Durchführen von Rechenoperationen;
   - – Wissen und allenfalls Begründen, dass es Zahlen gibt, die nicht rational sind, zB
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img48is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img48is.png
     ;
   - – Wissen, dass durch die Erweiterung der rationalen Zahlen zu den reellen Zahlen die Zahlengerade lückenlos ausgefüllt wird;
   - – näherungsweises Berechnen bzw. Schätzen von Quadratwurzeln durch systematisches Probieren; Berechnen von Quadrat- und Kubikwurzeln nur mittels Technologieeinsatz;4
   - – Kennen und Anwenden der Regeln
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img49is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img49is.png
     und
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img50is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img50is.png
     ; Begründen, dass im Allgemeinen
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img51is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img51is.png
     ist;
   - – Durchführen von Rechenoperationen mit reellen Zahlen; Kennen der Problematik des Rechnens mit Näherungswerten (zB
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img52is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img52is.png
     , aber
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img53is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img53is.png
     ).
 Kompetenzbereich 2: Variablen und Funktionen
 Die Schülerinnen und Schüler können mit Termen, Gleichungen mit einer Variablen und Formeln in vielfältigen Situationen arbeiten.
@@ -1882,26 +1889,26 @@ Die Schülerinnen und Schüler können unterschiedliche Darstellungsformen funkt
   - – Interpretieren grafischer Darstellungen in Sachsituationen (zB Temperaturkurve, Zeit-Weg Diagramm), insbesondere Ablesen von Werten und Beschreiben von Änderungen;
   - – Wissen, dass eine Funktion eine eindeutige Zuordnung ist;
   - – Kennen verschiedener Darstellungsformen einfacher reeller Funktionen: verbale Beschreibung, Funktionsterm bzw. Funktionsgleichung (zB
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img54is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img54is.png
     ,
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img55is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img55is.png
     ), Wertetabelle, Funktionsgraph; Wechseln der Darstellungsform in einfachen Fällen;
   - – Erkennen und Begründen, ob durch eine gegebene grafische Darstellung bzw. Tabelle ein funktionaler Zusammenhang beschrieben wird.
 Die Schülerinnen und Schüler können mit linearen Funktionen arbeiten.
   - – Kennen der Eigenschaften einer linearen Funktion
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img56is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img56is.png
     mit
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img57is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img57is.png
     ;
   - – Wechseln zwischen Funktionsgleichung und Funktionsgraph, auch mithilfe von Steigungsdreiecken unter Verwendung der Parameter
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img58is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img58is.png
     und
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img59is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img59is.png
     ;
   - – Deuten der Parameter
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img60is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img60is.png
     und
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img61is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img61is.png
     , auch in Sachsituationen;
   - – Anwenden von linearen Funktionen in Sachsituationen; kritisches Betrachten13 der Angemessenheit der Modellierung mit linearen Funktionen;
   - – allenfalls Begründen, dass der Graph einer linearen Funktion eine Gerade ist.
@@ -1918,9 +1925,9 @@ Die Schülerinnen und Schüler können mit dem pythagoräischen Lehrsatz arbeite
   - – Anwenden des pythagoräischen Lehrsatzes für Berechnungen in Körpern (zB Längen von Raumdiagonalen, Oberflächeninhalte von Pyramiden); allenfalls Aufstellen von Formeln.
 Die Schülerinnen und Schüler können Umfang und Flächeninhalt von Kreisen und Kreisteilen ermitteln.
   - – Wissen, dass bei jedem Kreis das Verhältnis von Umfang zu Durchmesser die gleiche Zahl
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img62is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img62is.png
     ergibt; experimentelles Ermitteln von Näherungswerten für
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img63is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img63is.png
     ;
   - – allenfalls näherungsweises Ermitteln des Flächeninhalts von Kreisen;
   - – Kennen und Anwenden der Formeln für die Berechnung des Umfangs und des Flächeninhalts eines Kreises; Anwenden dieser Formeln auf den Halbkreis, Viertelkreis und Achtelkreis;
@@ -2411,7 +2418,7 @@ Die Schülerinnen und Schüler können
 Anwendungsbereiche
   - – Beschreibung von (auch zweidimensionalen) Bewegungen, Tempo und Geschwindigkeit;
   - – Je-desto-Zusammenhang zwischen der Änderung einer Geschwindigkeit und einer Einwirkung von außen (qualitativer Zugang zur newtonschen Bewegungsgleichung in der Form
-/Dokumente/Bundesnormen/NOR40255185/hauptdokument.img64is.png
+/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img64is.png
     ;
   - – Phänomenologische Behandlung von Kraftarten;
   - – Wechselwirkungsgesetz;
@@ -2689,7 +2696,7 @@ Der Unterricht gibt Einblicke vom Ende des Ersten Weltkriegs bis zur Gegenwart, 
   - – Aspekte von Globalisierung im 20. und 21. Jahrhundert (Friedenssicherung nach 1945 und welt- und wirtschaftspolitische Machtblöcke in globaler Perspektive, „Kalter Krieg“; Befreiungsbewegungen im Globalen Süden (Afrika, Südamerika etc.), politische, ökonomische und gesellschaftliche Phänomene der Globalisierung – ua. Urbanisierung, ökologische Herausforderungen; weltweit sich vernetzende Phänomene – ua. Konsum13, Popkultur, Internet/digitale Medien, Seuchen);11
   - – Europäisierung (unterschiedliche historische und gegenwärtige Konzeptionen von Europa; die EU als Wirtschafts- und Friedensprojekt13; Ende des geteilten Europas 1989 und die Auswirkungen; Beitritt Österreichs zur EU und die nachfolgenden Veränderungen in Außen-, Sicherheits- und Neutralitätspolitik, in Gesellschaft und Alltag; Einfluss der EU auf die Lebenswelt der Schülerinnen und Schüler);
   - – Gesellschaftlicher Wandel im 20. und 21. Jahrhundert in Österreich (unterschiedliche Jugendkulturen; soziale Bewegungen, ua. Frauenbewegungen, Friedensbewegungen, Umweltbewegungen, antirassistische Bewegungen, und deren öffentlichkeitswirksame Strategien als Beispiele von politischer Partizipation; Formen von Extremismus und Populismus; Erscheinungsformen und Funktionen von Antisemitismus in der Gegenwart; Auswirkungen der Globalisierung auf verschiedene soziale Klassen und Schichten – ua. prekäre Arbeitsverhältnisse, „working poor“);1, 8, 11
-  - – Politische Mitbestimmung in Gegenwart und Zukunft (demokratische Werte und Grundrechte; Menschenrechte; Minderheitenrechte; Räume, Möglichkeiten und Strategien: politische Institutionen, außerparlamentarische Formen der Mitbestimmung – ua. Aktionen von Bürgerinnen und Bürgern im öffentlichen Raum; Machtungleichheiten in politischen Prozessen, Opposition und Regierung, NGOs); Aufgaben und Kompetenzverteilung von Gemeinden, Ländern und Bund – bundesstaatliches Prinzip/Föderalismus – Zuständigkeiten von Bürgermeister und Bürgermeisterinnen und Gemeinderat bzw. Landeshauptleuten, Landesregierung und Landtag, Bundesregierung, Parlament und Bundespräsident;
+  - – Politische Mitbestimmung in Gegenwart und Zukunft (demokratische Werte und Grundrechte; Menschenrechte; Minderheitenrechte; Räume, Möglichkeiten und Strategien: politische Institutionen, außerparlamentarische Formen der Mitbestimmung – ua. Aktionen von Bürgerinnen und Bürgern im öffentlichen Raum; Machtungleichheiten in politischen Prozessen, Opposition und Regierung, NGOs); Aufgaben und Kompetenzverteilung von Gemeinden, Ländern und Bund – bundesstaatliches Prinzip/Föderalismus – Zuständigkeiten von Bürgermeistern und Bürgermeisterinnen und Gemeinderat bzw. Landeshauptleuten, Landesregierung und Landtag, Bundesregierung, Parlament und Bundespräsident;
   - – Medien und politische Kommunikation in Gegenwart und Zukunft – Öffentlichkeit und Mediendemokratie (Einfluss der Medien auf Politik und Gesellschaft, politische Nutzung/Instrumentalisierung von Medien, Medien als „vierte Macht“); Umgang mit Fake News und digitaler Kommunikation).6
 | 1Bildungs-, Berufs- und Lebensorientierung | 2Entrepreneurship Education | 3Gesundheitsförderung |
 | 4Informatische Bildung | 5Interkulturelle Bildung | 6Medienbildung |
@@ -3986,7 +3993,7 @@ Für die weiteren Pflichtgegenstände und verbindlichen Übungen sind die jeweil
 Für die Freigegenstände und unverbindlichen Übungen sind die jeweiligen „Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff“ wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40255186","since":"2023-09-01","amended_by":"BGBl. II Nr. 239/2023"} -->
+<!-- {"label":"Anl. 2","id":"NOR40263956","since":"2024-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage 2**
 **LEHRPLAN DER MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG (SONDERFORM MUSIKMITTELSCHULE)**
@@ -4014,11 +4021,11 @@ Pflichtgegenstände und verbindliche Übungen:
 | Religion | 2 | 2 | 2 | 2 | 8 |
 | Sprachen |
 | Deutsch | mind. 15 |
-| Lebende Fremdsprache | mind. 12 |
-| Zweite lebende Fremdsprache | -2 |
+| Lebende Fremdsprache | mind. 122 |
+| Zweite lebende Fremdsprache | -3 |
 | Mathematik und Naturwissenschaften |
 | Mathematik | mind. 14 |
-| Geometrisches Zeichnen | -3 |
+| Geometrisches Zeichnen | -4 |
 | Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | mind. 4 |
 | Chemie | mind. 2 |
 | Physik | mind. 4 |
@@ -4027,27 +4034,27 @@ Pflichtgegenstände und verbindliche Übungen:
 | Geschichte und Politische Bildung | mind. 5 |
 | Geografie und wirtschaftliche Bildung | mind. 6 |
 | Musik, Kunst und Kreativität |
-| Musik | mind. 204 |
+| Musik | mind. 205 |
 | Kunst und Gestaltung | mind. 6 |
 | Technik und Design | mind. 6 |
 | Gesundheit und Bewegung |
 | Bewegung und Sport | mind. 11 |
 | Ernährung und Haushalt | mind. 1 |
 | Verbindliche Übungen |
-| Bildungs- und Berufsorientierung | mind. 25 |
-| Sonstige verbindliche Übungen | -6 |
-| Schulautonome Schwerpunktsetzung7 |
+| Bildungs- und Berufsorientierung | mind. 26 |
+| Sonstige verbindliche Übungen | -7 |
+| Schulautonome Schwerpunktsetzung8 |
 | Gesamtwochenstundenzahl | 131-135 |
 Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu den Stundentafeln:
 Wie Anlage 1.
-______________________
 1 In höchstens fünf Pflichtgegenständen (mit Ausnahme des Pflichtgegenstandes Religion) ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig: a) Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Kompetenzbereiche der einzelnen Unterrichtsgegenstände erfüllt werden, und b) Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabung und Lernmotivation der Schülerinnen und Schüler ermöglicht; der Pflichtgegenstand Digitale Grundbildung ist mit mindestens einer Wochenstunde pro Klasse vorzusehen.
-2 Bei Führung eines Schwerpunktes im Bereich Sprachen sind mindestens 6 Wochenstunden im Pflichtgegenstand Zweite lebende Fremdsprache über zwei Jahre vorzusehen und der Pflichtgegenstand Lebende Fremdsprache ist als Erste lebende Fremdsprache zu bezeichnen. Als zweite lebende Fremdsprache kann auch eine Volksgruppensprache gewählt werden. Anstelle der zweiten lebenden Fremdsprache kann auch Latein angeboten werden.
-3 Falls Geometrisches Zeichnen nicht als schulautonomer Pflichtgegenstand geführt wird, sind die Kompetenzbeschreibungen von Geometrisches Zeichnen im Pflichtgegenstand Mathematik (mindestens 15 Wochenstunden) zu integrieren. Bei Führung eines MINT- (Mathematik-Informatik-Naturwissenschaft-Technik) bzw. NAWI- (naturwissenschaftlichmathematischen) Schwerpunktes ist der Pflichtgegenstand Geometrisches Zeichnen mit mindestens 2 Wochenstunden zu dotieren.
-4 Pro Schulstufe einschließlich einer Wochenstunde Instrumentalmusik und Gesang sowie einer Wochenstunde instrumentales oder vokales Musizieren im Ensemble.
-5 In der 3. bzw. 4. Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
-6 Weitere verbindliche Übungen können eingerichtet werden; ihr Ausmaß ist schulautonom festzulegen und mit der Dotation der übrigen Pflichtgegenstände sowie der schulautonomen Schwerpunktsetzung abzustimmen.
-7 Zur Vertiefung im Bereich der allgemeinbildenden Pflichtgegenstände oder in der schulautonomen Schwerpunktsetzung in Form von schulautonomen Pflichtgegenständen.
+2 Bei gleichzeitiger Führung einer Sonderform unter besonderer Berücksichtigung der englischsprachigen Ausbildung kommt Anlage 8 zur Anwendung; der Unterrichtsgegenstand Lebende Fremdsprache ist durch den Unterrichtsgegenstand Englisch zu ersetzen und der entsprechende Lehrplan umzusetzen. Der Unterrichtsgegenstand Zweite lebende Fremdsprache ist als Lebende Fremdsprache zu bezeichnen.
+3 Bei Führung eines Schwerpunktes im Bereich Sprachen sind mindestens sechs Wochenstunden im Pflichtgegenstand Zweite lebende Fremdsprache über zwei Jahre vorzusehen und der Pflichtgegenstand Lebende Fremdsprache ist als Erste lebende Fremdsprache zu bezeichnen. Als zweite lebende Fremdsprache kann auch eine Volksgruppensprache gewählt werden. Anstelle der zweiten lebenden Fremdsprache kann auch Latein angeboten werden. Bei gleichzeitiger Führung einer Sonderform unter besonderer Berücksichtigung der englischsprachigen Ausbildung ist der Unterrichtsgegenstand Lebende Fremdsprache durch den Unterrichtsgegenstand Englisch zu ersetzen und der Unterrichtsgegenstand Zweite lebende Fremdsprache ist als Lebende Fremdsprache zu bezeichnen.
+4 Falls Geometrisches Zeichnen nicht als schulautonomer Pflichtgegenstand geführt wird, sind die Kompetenzbeschreibungen von Geometrisches Zeichnen im Pflichtgegenstand Mathematik (mindestens 15 Wochenstunden) zu integrieren. Bei Führung eines MINT- (Mathematik-Informatik-Naturwissenschaft-Technik) bzw. NAWI- (naturwissenschaftlichmathematischen) Schwerpunktes ist der Pflichtgegenstand Geometrisches Zeichnen mit mindestens zwei Wochenstunden zu dotieren.
+5 Pro Schulstufe einschließlich einer Wochenstunde Instrumentalmusik und Gesang sowie einer Wochenstunde instrumentales oder vokales Musizieren im Ensemble.
+6 In der 3. bzw. 4. Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
+7 Weitere verbindliche Übungen können eingerichtet werden; ihr Ausmaß ist schulautonom festzulegen und mit der Dotation der übrigen Pflichtgegenstände sowie der schulautonomen Schwerpunktsetzung abzustimmen.
+8 Zur Vertiefung im Bereich der allgemeinbildenden Pflichtgegenstände oder in der schulautonomen Schwerpunktsetzung in Form von schulautonomen Pflichtgegenständen.
 **2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:**
 Pflichtgegenstände und verbindliche Übungen:
 | Pflichtgegenstände | Klassen und Wochenstunden1 | Summe |
@@ -4055,9 +4062,9 @@ Pflichtgegenstände und verbindliche Übungen:
 | Religion | 2 | 2 | 2 | 2 | 8 |
 | Sprachen |
 | Deutsch | 4 | 4 | 4 | 4 | 16 |
-| Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 |
+| Lebende Fremdsprache | 4 | 4 | 3 | 3 | 142 |
 | Mathematik und Naturwissenschaften |
-| Mathematik | 4 | 4 | 4 | 3 | 154 |
+| Mathematik | 4 | 4 | 4 | 3 | 153 |
 | Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
 | Chemie | – | – | – | 2 | 2 |
 | Physik | – | 1 | 2 | 2 | 5 |
@@ -4066,22 +4073,22 @@ Pflichtgegenstände und verbindliche Übungen:
 | Geschichte und Politische Bildung | – | 2 | 2 | 2 | 6 |
 | Geografie und wirtschaftliche Bildung | 2 | 1 | 2 | 2 | 7 |
 | Musik, Kunst und Kreativität |
-| Musik | 7 | 6 | 5 | 5 | 232 |
+| Musik | 7 | 6 | 5 | 5 | 234 |
 | Kunst und Gestaltung | 2 | 1 | 2 | 2 | 7 |
 | Technik und Design | 2 | 2 | 2 | 2 | 8 |
 | Gesundheit und Bewegung |
 | Bewegung und Sport | 3 | 3 | 3 | 2 | 11 |
 | Ernährung und Haushalt | – | 1 | – | – | 1 |
 | Verbindliche Übung |
-| Bildungs- und Berufsorientierung | – | – | 0-1x | 0-1x | 1x3 |
+| Bildungs- und Berufsorientierung | – | – | 0-1x | 0-1x | 1x5 |
 | Gesamtwochenstundenzahl | 33 | 34 | 33-34 | 34-35 | 135 |
 Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu den Stundentafeln:
 Wie Anlage 1.
-___________________________
-1 In den Pflichtgegenständen Biologie und Umweltbildung, Kunst und Gestaltung sowie Bewegung und Sport weicht die Summe der Wochenstunden von Anlage 1, sechster Teil, Z 2, lit. e, ab. Die Lehrerinnen und Lehrer haben dies bei der Planung und Gestaltung des Unterrichtes durch eine Anpassung der Ziele und Vorgaben zu berücksichtigen.
-2 Pro Schulstufe einschließlich einer Wochenstunde Instrumentalmusik und Gesang sowie einer Wochenstunde instrumentales oder vokales Musizieren im Ensemble.
-3 In der 3. bzw. 4. Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4. Klasse integriert in den Unterricht von Pflichtgegenständen.
-4 Geometrisches Zeichnen ist im Pflichtgegenstand Mathematik zu integrieren. Die integrativ zu vermittelnden Kompetenzbeschreibungen von Geometrisches Zeichnen werden im Lehrplan des Unterrichtsgegenstandes Mathematik angeführt.
+1 In den Pflichtgegenständen Biologie und Umweltbildung, Kunst und Gestaltung sowie Bewegung und Sport weicht die Summe der Wochenstunden von Anlage 1, Sechster Teil, Z 2, lit. e, ab. Die Lehrerinnen und Lehrer haben dies bei der Planung und Gestaltung des Unterrichtes durch eine Anpassung der Ziele und Vorgaben zu berücksichtigen.
+2 Bei gleichzeitiger Führung einer Sonderform unter besonderer Berücksichtigung der englischsprachigen Ausbildung kommt Anlage 8 zur Anwendung; der Unterrichtsgegenstand Lebende Fremdsprache ist durch den Unterrichtsgegenstand Englisch zu ersetzen und der entsprechende Lehrplan umzusetzen.
+3 Geometrisches Zeichnen ist im Pflichtgegenstand Mathematik zu integrieren. Die integrativ zu vermittelnden Kompetenzbeschreibungen von Geometrisches Zeichnen werden im Lehrplan des Unterrichtsgegenstandes Mathematik angeführt.
+4 Pro Schulstufe einschließlich einer Wochenstunde Instrumentalmusik und Gesang sowie einer Wochenstunde instrumentales oder vokales Musizieren im Ensemble.
+5 In der 3. bzw. 4. Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4. Klasse integriert in den Unterricht von Pflichtgegenständen.“
 **3. Stundentafel der Deutschförderklassen**
 Pflichtgegenstände und verbindliche Übungen:
 | Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester |
@@ -4101,7 +4108,7 @@ Siehe Anlage 1.
 **ACHTER TEIL**
 **LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE**
 **A. PFLICHTGEGENSTÄNDE**
-Siehe Anlage 1 (ausgenommen den Pflichtgegenstand Musik).
+Siehe Anlage 1 (ausgenommen den Pflichtgegenstand Musik). Bei gleichzeitiger Führung der Sonderform unter besonderer Berücksichtigung der englischsprachigen Ausbildung ist anstatt Lebender Fremdsprache der Pflichtgegenstand Englisch zu führen (siehe Anlage 8).
 Der Lehrplan für den Pflichtgegenstand Musik lautet:
 **MUSIK**
 **Bildungs- und Lehraufgabe (1. bis 4. Klasse):**
@@ -4299,7 +4306,7 @@ Für die weiteren Pflichtgegenstände und verbindlichen Übungen sind die jeweil
 Für die Freigegenstände und unverbindlichen Übungen sind die jeweiligen „Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff“ wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40255187","since":"2023-09-01","amended_by":"BGBl. II Nr. 239/2023"} -->
+<!-- {"label":"Anl. 3","id":"NOR40263957","since":"2024-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage 3**
 **LEHRPLAN DER MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER SPORTLICHEN AUSBILDUNG (SONDERFORM SPORTMITTELSCHULE)**
@@ -4327,11 +4334,11 @@ Pflichtgegenstände und verbindliche Übungen:
 | Religion | 2 | 2 | 2 | 2 | 8 |
 | Sprachen |
 | Deutsch | mind. 15 |
-| Lebende Fremdsprache | mind. 12 |
-| Zweite lebende Fremdsprache | -2 |
+| Lebende Fremdsprache | mind. 122 |
+| Zweite lebende Fremdsprache | -3 |
 | Mathematik und Naturwissenschaften |
 | Mathematik | mind. 14 |
-| Geometrisches Zeichnen | -3 |
+| Geometrisches Zeichnen | -4 |
 | Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | mind. 4 |
 | Chemie | mind. 2 |
 | Physik | mind. 4 |
@@ -4347,19 +4354,19 @@ Pflichtgegenstände und verbindliche Übungen:
 | Bewegung und Sport | mind. 28 |
 | Ernährung und Haushalt | mind. 1 |
 | Verbindliche Übungen |
-| Bildungs- und Berufsorientierung | mind. 24 |
-| Sonstige verbindliche Übungen | -5 |
-| Schulautonome Schwerpunktsetzung6 |
+| Bildungs- und Berufsorientierung | mind. 25 |
+| Sonstige verbindliche Übungen | -6 |
+| Schulautonome Schwerpunktsetzung7 |
 | Gesamtwochenstundenzahl | 131-135 |
 Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu den Stundentafeln:
 Wie Anlage 1.
-____________________________
 1 In höchstens fünf Pflichtgegenständen (mit Ausnahme des Pflichtgegenstandes Religion) ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig: a) Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Kompetenzbereiche der einzelnen Unterrichtsgegenstände erfüllt werden, und b) Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabung und Lernmotivation der Schülerinnen und Schüler ermöglicht; der Pflichtgegenstand Digitale Grundbildung ist mit mindestens einer Wochenstunde pro Klasse vorzusehen.
-2 Bei Führung eines Schwerpunktes im Bereich Sprachen sind mindestens 6 Wochenstunden im Pflichtgegenstand Zweite lebende Fremdsprache über zwei Jahre vorzusehen und der Pflichtgegenstand Lebende Fremdsprache ist als Erste lebende Fremdsprache zu bezeichnen. Als zweite lebende Fremdsprache kann auch eine Volksgruppensprache gewählt werden. Anstelle der zweiten lebenden Fremdsprache kann auch Latein angeboten werden.
-3 Falls Geometrisches Zeichnen nicht als schulautonomer Pflichtgegenstand geführt wird, sind die Kompetenzbeschreibungen von Geometrisches Zeichnen im Pflichtgegenstand Mathematik (mindestens 15 Wochenstunden) zu integrieren. Bei Führung eines MINT- (Mathematik-Informatik-Naturwissenschaft-Technik) bzw. NAWI- (naturwissenschaftlichmathematischen) Schwerpunktes ist der Pflichtgegenstand Geometrisches Zeichnen mit mindestens 2 Wochenstunden zu dotieren.
-4 In der 3. bzw. 4. Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
-5 Weitere verbindliche Übungen können eingerichtet werden; ihr Ausmaß ist schulautonom festzulegen und mit der Dotation der übrigen Pflichtgegenstände sowie der schulautonomen Schwerpunktsetzung abzustimmen.
-6 Zur Vertiefung im Bereich der allgemeinbildenden Pflichtgegenstände oder in der schulautonomen Schwerpunktsetzung in Form von schulautonomen Pflichtgegenständen.
+2 Bei gleichzeitiger Führung einer Sonderform unter besonderer Berücksichtigung der englischsprachigen Ausbildung kommt Anlage 8 zur Anwendung; der Unterrichtsgegenstand Lebende Fremdsprache ist durch den Unterrichtsgegenstand Englisch zu ersetzen und der entsprechende Lehrplan umzusetzen. Der Unterrichtsgegenstand Zweite lebende Fremdsprache ist als Lebende Fremdsprache zu bezeichnen.
+3 Bei Führung eines Schwerpunktes im Bereich Sprachen sind mindestens sechs Wochenstunden im Pflichtgegenstand Zweite lebende Fremdsprache über zwei Jahre vorzusehen und der Pflichtgegenstand Lebende Fremdsprache ist als Erste lebende Fremdsprache zu bezeichnen. Als zweite lebende Fremdsprache kann auch eine Volksgruppensprache gewählt werden. Anstelle der zweiten lebenden Fremdsprache kann auch Latein angeboten werden. Bei gleichzeitiger Führung einer Sonderform unter besonderer Berücksichtigung der englischsprachigen Ausbildung ist der Unterrichtsgegenstand Lebende Fremdsprache durch den Unterrichtsgegenstand Englisch zu ersetzen und der Unterrichtsgegenstand Zweite lebende Fremdsprache ist als Lebende Fremdsprache zu bezeichnen.
+4 Falls Geometrisches Zeichnen nicht als schulautonomer Pflichtgegenstand geführt wird, sind die Kompetenzbeschreibungen von Geometrisches Zeichnen im Pflichtgegenstand Mathematik (mindestens 15 Wochenstunden) zu integrieren. Bei Führung eines MINT- (Mathematik-Informatik-Naturwissenschaft-Technik) bzw. NAWI- (naturwissenschaftlichmathematischen) Schwerpunktes ist der Pflichtgegenstand Geometrisches Zeichnen mit mindestens zwei Wochenstunden zu dotieren.
+5 In der 3. bzw. 4. Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
+6 Weitere verbindliche Übungen können eingerichtet werden; ihr Ausmaß ist schulautonom festzulegen und mit der Dotation der übrigen Pflichtgegenstände sowie der schulautonomen Schwerpunktsetzung abzustimmen.
+7 Zur Vertiefung im Bereich der allgemeinbildenden Pflichtgegenstände oder in der schulautonomen Schwerpunktsetzung in Form von schulautonomen Pflichtgegenständen.
 **2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:**
 Pflichtgegenstände und verbindliche Übungen:
 | Pflichtgegenstände | Klassen und Wochenstunden1 | Summe |
@@ -4367,7 +4374,7 @@ Pflichtgegenstände und verbindliche Übungen:
 | Religion | 2 | 2 | 2 | 2 | 8 |
 | Sprachen |
 | Deutsch | 4 | 4 | 4 | 4 | 16 |
-| Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 |
+| Lebende Fremdsprache | 4 | 4 | 3 | 3 | 142 |
 | Mathematik und Naturwissenschaften |
 | Mathematik | 4 | 4 | 4 | 3 | 153 |
 | Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
@@ -4385,14 +4392,14 @@ Pflichtgegenstände und verbindliche Übungen:
 | Bewegung und Sport | 8 | 7 | 7 | 7 | 29 |
 | Ernährung und Haushalt | – | 1 | – | – | 1 |
 | Verbindliche Übung |
-| Bildungs- und Berufsorientierung | – | – | 0-1x | 0-1x | 1x2 |
+| Bildungs- und Berufsorientierung | – | – | 0-1x | 0-1x | 1x4 |
 | Gesamtwochenstundenzahl | 33 | 34 | 33-34 | 34-35 | 135 |
 Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu den Stundentafeln:
 Wie Anlage 1.
-______________________________
-1 In den Pflichtgegenständen Geografie und wirtschaftliche Bildung, Musik sowie Kunst und Gestaltung weicht die Summe der Wochenstunden von Anlage 1, sechster Teil, Z 2, lit. e, ab. Die Lehrerinnen und Lehrer haben dies bei der Planung und Gestaltung des Unterrichtes durch eine Anpassung der Ziele und Vorgaben zu berücksichtigen.
-2 In der 3. bzw. 4. Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4. Klasse integriert in den Unterricht von Pflichtgegenständen.
+1 In den Pflichtgegenständen Geografie und wirtschaftliche Bildung, Musik sowie Kunst und Gestaltung weicht die Summe der Wochenstunden von Anlage 1, Sechster Teil, Z 2, lit. e, ab. Die Lehrerinnen und Lehrer haben dies bei der Planung und Gestaltung des Unterrichtes durch eine Anpassung der Ziele und Vorgaben zu berücksichtigen.
+2 Bei gleichzeitiger Führung einer Sonderform unter besonderer Berücksichtigung der englischsprachigen Ausbildung kommt Anlage 8 zur Anwendung; der Unterrichtsgegenstand Lebende Fremdsprache ist durch den Unterrichtsgegenstand Englisch zu ersetzen und der entsprechende Lehrplan umzusetzen.
 3 Geometrisches Zeichnen ist im Pflichtgegenstand Mathematik zu integrieren. Die integrativ zu vermittelnden Kompetenzbeschreibungen von Geometrisches Zeichnen werden im Lehrplan des Unterrichtsgegenstandes Mathematik angeführt.
+4 In der 3. bzw. 4. Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4. Klasse integriert in den Unterricht von Pflichtgegenständen.
 **3. Stundentafel der Deutschförderklassen**
 Pflichtgegenstände und verbindliche Übungen:
 | Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester |
@@ -4412,7 +4419,7 @@ Siehe Anlage 1.
 **ACHTER TEIL**
 **LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE**
 **A. PFLICHTGEGENSTÄNDE**
-Siehe Anlage 1 (ausgenommen Pflichtgegenstand Bewegung und Sport).
+Siehe Anlage 1 (ausgenommen Pflichtgegenstand Bewegung und Sport). Bei gleichzeitiger Führung der Sonderform unter besonderer Berücksichtigung der englischsprachigen Ausbildung ist anstatt Lebender Fremdsprache der Pflichtgegenstand Englisch zu führen (siehe Anlage 8).
 Der Lehrplan für den Pflichtgegenstand Bewegung und Sport lautet:
 **BEWEGUNG UND SPORT FÜR SCHULEN UNTER BESONDERER BERÜCKSICHTIGUNG DER SPORTLICHEN AUSBILDUNG**
 **Bildungs- und Lehraufgabe (1. bis 4. Klasse):**
@@ -4665,7 +4672,7 @@ Für die weiteren Pflichtgegenstände und verbindlichen Übungen sind die jeweil
 Für die Freigegenstände und unverbindlichen Übungen sind die jeweiligen „Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff“ wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40255188","since":"2023-09-01","amended_by":"BGBl. II Nr. 239/2023"} -->
+<!-- {"label":"Anl. 4","id":"NOR40263958","since":"2024-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage 4**
 **LEHRPLAN DER MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER SKISPORTLICHEN AUSBILDUNG (SONDERFORM SKIMITTELSCHULE)**
@@ -4693,11 +4700,11 @@ Pflichtgegenstände und verbindliche Übungen:
 | Religion | 2 | 2 | 2 | 2 | 8 |
 | Sprachen |
 | Deutsch | mind. 15 |
-| Lebende Fremdsprache | mind. 12 |
-| Zweite lebende Fremdsprache | -2 |
+| Lebende Fremdsprache | mind. 122 |
+| Zweite lebende Fremdsprache | -3 |
 | Mathematik und Naturwissenschaften |
 | Mathematik | mind. 14 |
-| Geometrisches Zeichnen | -3 |
+| Geometrisches Zeichnen | -4 |
 | Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | mind. 4 |
 | Chemie | mind. 2 |
 | Physik | mind. 4 |
@@ -4710,21 +4717,21 @@ Pflichtgegenstände und verbindliche Übungen:
 | Kunst und Gestaltung | mind. 3 |
 | Technik und Design | mind. 5 |
 | Gesundheit und Bewegung |
-| Bewegung und Sport | mind. 404 |
+| Bewegung und Sport | mind. 405 |
 | Ernährung und Haushalt | mind. 1 |
 | Verbindliche Übungen |
-| Bildungs- und Berufsorientierung | mind. 25 |
-| Sonstige verbindliche Übungen | -6 |
-| Schulautonome Schwerpunktsetzung7 |
+| Bildungs- und Berufsorientierung | mind. 26 |
+| Sonstige verbindliche Übungen | -7 |
+| Schulautonome Schwerpunktsetzung8 |
 | Gesamtwochenstundenzahl | 134-141 |
-________________________
-1 In höchstens fünf Pflichtgegenständen (mit Ausnahme des Pflichtgegenstandes Religion) ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig: a) Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Kompetenzbereiche der einzelnen Unterrichtsgegenstände erfüllt werden, und b) Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabung und Lernmotivation der Schülerinnen und Schüler ermöglicht; der Pflichtgegenstand Digitale Grundbildung ist mit mindestens einer Wochenstunde pro Klasse vorzusehen. Mit dieser Möglichkeit der Unterschreitung der Mindestwochenstundenzahl ergibt sich für die Skimittelschulen ein schulautonomer Bereich von insgesamt 10 Wochenstunden, der für schulautonome Schwerpunktsetzungen genützt werden kann.
-2 Bei Führung eines Schwerpunktes im Bereich Sprachen sind mindestens 6 Wochenstunden im Pflichtgegenstand Zweite lebende Fremdsprache über zwei Jahre vorzusehen und der Pflichtgegenstand Lebende Fremdsprache ist als Erste lebende Fremdsprache zu bezeichnen. Als zweite lebende Fremdsprache kann auch eine Volksgruppensprache gewählt werden. Anstelle der zweiten lebenden Fremdsprache kann auch Latein angeboten werden.
-3 Falls Geometrisches Zeichnen nicht als schulautonomer Pflichtgegenstand geführt wird, sind die Kompetenzbeschreibungen von Geometrisches Zeichnen im Pflichtgegenstand Mathematik (mindestens 15 Wochenstunden) zu integrieren. Bei Führung eines MINT- (Mathematik-Informatik-Naturwissenschaft-Technik) bzw. NAWI- (naturwissenschaftlichmathematischen) Schwerpunktes ist der Pflichtgegenstand Geometrisches Zeichnen mit mindestens 2 Wochenstunden zu dotieren.
-4 Dem unterschiedlichen Stundenerfordernis in der Vorbereitungs- (September bis November), Wettkampf- (Dezember bis März) und Übergangsperiode (April bis Juni) kann durch eine Anpassung der Wochenstundenanzahl in diesen Abschnitten nachgekommen werden. Übers ganze Jahr betrachtet ist die vorgegebene Wochenstundenanzahl jedoch einzuhalten. Die Jahresplanung hat darauf Bedacht zu nehmen und ist der Bildungsdirektion verbindlich vorzulegen.
-5 In der 3. bzw. 4. Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
-6 Weitere verbindliche Übungen können eingerichtet werden; ihr Ausmaß ist schulautonom festzulegen und mit der Dotation der übrigen Pflichtgegenstände sowie der schulautonomen Schwerpunktsetzung abzustimmen.
-7 Zur Vertiefung im Bereich der allgemeinbildenden Pflichtgegenstände oder in der schulautonomen Schwerpunktsetzung in Form von schulautonomen Pflichtgegenständen.
+1 In höchstens fünf Pflichtgegenständen (mit Ausnahme des Pflichtgegenstandes Religion) ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig: a) Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Kompetenzbereiche der einzelnen Unterrichtsgegenstände erfüllt werden, und b) Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabung und Lernmotivation der Schülerinnen und Schüler ermöglicht; der Pflichtgegenstand Digitale Grundbildung ist mit mindestens einer Wochenstunde pro Klasse vorzusehen. Mit dieser Möglichkeit der Unterschreitung der Mindestwochenstundenzahl ergibt sich für die Skimittelschulen ein schulautonomer Bereich von insgesamt zehn Wochenstunden, der für schulautonome Schwerpunktsetzungen genützt werden kann.
+2 Bei gleichzeitiger Führung einer Sonderform unter besonderer Berücksichtigung der englischsprachigen Ausbildung kommt Anlage 8 zur Anwendung; der Unterrichtsgegenstand Lebende Fremdsprache ist durch den Unterrichtsgegenstand Englisch zu ersetzen und der entsprechende Lehrplan umzusetzen. Der Unterrichtsgegenstand Zweite lebende Fremdsprache ist als Lebende Fremdsprache zu bezeichnen.
+3 Bei Führung eines Schwerpunktes im Bereich Sprachen sind mindestens sechs Wochenstunden im Pflichtgegenstand Zweite lebende Fremdsprache über zwei Jahre vorzusehen und der Pflichtgegenstand Lebende Fremdsprache ist als Erste lebende Fremdsprache zu bezeichnen. Als zweite lebende Fremdsprache kann auch eine Volksgruppensprache gewählt werden. Anstelle der zweiten lebenden Fremdsprache kann auch Latein angeboten werden. Bei gleichzeitiger Führung einer Sonderform unter besonderer Berücksichtigung der englischsprachigen Ausbildung ist der Unterrichtsgegenstand Lebende Fremdsprache durch den Unterrichtsgegenstand Englisch zu ersetzen und der Unterrichtsgegenstand Zweite lebende Fremdsprache ist als Lebende Fremdsprache zu bezeichnen.
+4 Falls Geometrisches Zeichnen nicht als schulautonomer Pflichtgegenstand geführt wird, sind die Kompetenzbeschreibungen von Geometrisches Zeichnen im Pflichtgegenstand Mathematik (mindestens 15 Wochenstunden) zu integrieren. Bei Führung eines MINT- (Mathematik-Informatik-Naturwissenschaft-Technik) bzw. NAWI- (naturwissenschaftlichmathematischen) Schwerpunktes ist der Pflichtgegenstand Geometrisches Zeichnen mit mindestens zwei Wochenstunden zu dotieren.
+5 Dem unterschiedlichen Stundenerfordernis in der Vorbereitungs- (September bis November), Wettkampf- (Dezember bis März) und Übergangsperiode (April bis Juni) kann durch eine Anpassung der Wochenstundenanzahl in diesen Abschnitten nachgekommen werden. Über das gesamte Schuljahr betrachtet ist die vorgegebene Wochenstundenanzahl jedoch einzuhalten. Die Jahresplanung hat darauf Bedacht zu nehmen und ist der Bildungsdirektion verbindlich vorzulegen.
+6 In der 3. bzw. 4. Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
+7 Weitere verbindliche Übungen können eingerichtet werden; ihr Ausmaß ist schulautonom festzulegen und mit der Dotation der übrigen Pflichtgegenstände sowie der schulautonomen Schwerpunktsetzung abzustimmen.
+8 Zur Vertiefung im Bereich der allgemeinbildenden Pflichtgegenstände oder in der schulautonomen Schwerpunktsetzung in Form von schulautonomen Pflichtgegenständen.
 Freigegenstände und unverbindliche Übungen:
 Wie Anlage 1.
 Förderunterricht und Bemerkungen zu den Stundentafeln:
@@ -4736,7 +4743,7 @@ Pflichtgegenstände und verbindliche Übungen:
 | Religion | 2 | 2 | 2 | 2 | 8 |
 | Sprachen |
 | Deutsch | 4 | 4 | 4 | 4 | 16 |
-| Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 |
+| Lebende Fremdsprache | 4 | 4 | 3 | 3 | 142 |
 | Mathematik und Naturwissenschaften |
 | Mathematik | 4 | 4 | 4 | 3 | 153 |
 | Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
@@ -4754,12 +4761,12 @@ Pflichtgegenstände und verbindliche Übungen:
 | Bewegung und Sport | 12 | 12 | 11 | 12 | 47 |
 | Ernährung und Haushalt | – | 1 | – | – | 1 |
 | Verbindliche Übung |
-| Bildungs- und Berufsorientierung | – | – | 0-1x | 0-1x | 1x2 |
+| Bildungs- und Berufsorientierung | – | – | 0-1x | 0-1x | 1x4 |
 | Gesamtwochenstundenzahl | 33 | 35 | 35-36 | 37-38 | 141 |
-_________________________
-1 In den Pflichtgegenständen Geschichte und Politische Bildung, Geografie und wirtschaftliche Bildung, Musik, Kunst und Gestaltung sowie Technik und Design weicht die Summe der Wochenstunden von jener der Anlage 1, sechster Teil, Z 2, lit. e, ab. Die Lehrerinnen und Lehrer haben dies bei der Planung und Gestaltung des Unterrichtes durch eine Anpassung der Ziele und Vorgaben zu berücksichtigen.
-2 In der 3. bzw. 4. Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4. Klasse integriert in den Unterricht von Pflichtgegenständen.
+1 In den Pflichtgegenständen Geschichte und Politische Bildung, Geografie und wirtschaftliche Bildung, Musik, Kunst und Gestaltung sowie Technik und Design weicht die Summe der Wochenstunden von jener der Anlage 1, Sechster Teil, Z 2, lit. e, ab. Die Lehrerinnen und Lehrer haben dies bei der Planung und Gestaltung des Unterrichtes durch eine Anpassung der Ziele und Vorgaben zu berücksichtigen.
+2 Bei gleichzeitiger Führung einer Sonderform unter besonderer Berücksichtigung der englischsprachigen Ausbildung kommt Anlage 8 zur Anwendung; der Unterrichtsgegenstand Lebende Fremdsprache ist durch den Unterrichtsgegenstand Englisch zu ersetzen und der entsprechende Lehrplan umzusetzen.
 3 Geometrisches Zeichnen ist im Pflichtgegenstand Mathematik zu integrieren. Die integrativ zu vermittelnden Kompetenzbeschreibungen von Geometrisches Zeichnen werden im Lehrplan des Unterrichtsgegenstandes Mathematik angeführt.
+4 In der 3. bzw. 4. Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4. Klasse integriert in den Unterricht von Pflichtgegenständen.
 **Freigegenstände und unverbindliche Übungen:**
 Wie Anlage 1.
 **Förderunterricht:**
@@ -4786,6 +4793,7 @@ Siehe Anlage 1.
 **LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE**
 **A. PFLICHTGEGENSTÄNDE**
 Siehe Anlage 1 (ausgenommen Pflichtgegenstand Bewegung und Sport). Im Hinblick auf die gegenüber der Mittelschule mit regulärer Stundentafel stark reduzierte Stundenanzahl der Unterrichtsgegenstände Musik, Kunst und Gestaltung sowie Technik und Design sind die Lehrpläne dieser Unterrichtsgegenstände sinngemäß anzuwenden. Darüber hinaus sind im Schwerpunktgegenstand Bewegung und Sport Querverbindungen vor allem zu den genannten Unterrichtsgegenständen zu nützen, um das geringere Stundenausmaß auszugleichen.
+Bei gleichzeitiger Führung der Sonderform unter besonderer Berücksichtigung der englischsprachigen Ausbildung ist anstatt Lebender Fremdsprache der Pflichtgegenstand Englisch zu führen (siehe Anlage 8).
 Der Lehrplan für den Pflichtgegenstand Bewegung und Sport lautet:
 **BEWEGUNG UND SPORT**
 **Bildungs- und Lehraufgabe (1. bis 4. Klasse):**
@@ -6726,6 +6734,118 @@ Siehe Anlage 1.
 **D. UNVERBINDLICHE ÜBUNGEN**
 Siehe Anlage 1.
 
+## Anl. 6a
+<!-- {"label":"Anl. 6a","id":"NOR40263959","since":"2024-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
+
+**Anlage 6a**
+**LEHRPLAN DER ABTEILUNGEN FÜR DEN UNTERRICHT IN KROATISCHER SPRACHE, DIE IN DER MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG (SONDERFORM MUSIKMITTELSCHULE) MIT DEUTSCHER UNTERRICHTSSPRACHE EINGERICHTET SIND**
+(im Sinne des § 8 Abs. 1 Z 2 des Minderheiten-Schulgesetzes für das Burgenland)
+**ERSTER TEIL**
+**ALLGEMEINES BILDUNGSZIEL**
+Siehe Anlage 1.
+**ZWEITER TEIL**
+**KOMPETENZORIENTIERUNG**
+Siehe Anlage 1.
+**DRITTER TEIL**
+**ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE**
+Siehe Anlage 1.
+**VIERTER TEIL**
+**ÜBERGREIFENDE THEMEN**
+Siehe Anlage 6.
+**FÜNFTER TEIL**
+**ORGANISATORISCHER RAHMEN**
+Siehe Anlage 1.
+An Schulen im Geltungsbereich des Minderheiten-Schulgesetzes für das Burgenland kann in anderen Pflichtgegenständen Kroatisch zum Erwerb der jeweiligen Fachsprache eingesetzt werden.
+Beim Erlernen einer Volksgruppensprache können – anders als beim Erlernen einer Fremdsprache – besonders die lokalen Ressourcen genützt werden. Dies gelingt insbesondere im Rahmen von Projekten und Kooperationen mit außerschulischen Bereichen (zB Großeltern, Eltern, Vereine, Dorf, Stadtviertel, Wirtschaft, ...). Die dafür notwendigen Voraussetzungen schafft eine moderne, als „Community Education“ bezeichnete Pädagogik.
+Die Bestimmungen zum Förderunterricht im fünften Teil der Anlage 1 gelten auch für den Pflichtgegenstand Kroatisch.
+**SECHSTER TEIL**
+**STUNDENTAFELN**
+**1. Ermächtigung für schulautonome Lehrplanbestimmungen:**
+Pflichtgegenstände und verbindliche Übungen:
+| Pflichtgegenstände1 | Klassen und Wochenstunden | Summe |
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
+| Religion | 2 | 2 | 2 | 2 | 8 |
+| Sprachen |
+| Deutsch | mind. 15 |
+| Kroatisch | mind. 15 |
+| Lebende Fremdsprache | mind. 12 |
+| Mathematik und Naturwissenschaften |
+| Mathematik | mind. 13 |
+| Geometrisches Zeichnen | -2 |
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind.1 | mind. 4 |
+| Chemie | mind. 2 |
+| Physik | mind. 4 |
+| Biologie und Umweltbildung | mind. 5 |
+| Wirtschaft und Gesellschaft |
+| Geschichte und Politische Bildung | mind. 5 |
+| Geographie und wirtschaftliche Bildung | mind. 6 |
+| Musik, Kunst und Kreativität |
+| Musik | mind. 203 |
+| Kunst und Gestaltung | mind. 6 |
+| Technik und Design | mind. 5 |
+| Gesundheit und Bewegung |
+| Bewegung und Sport | mind. 12 |
+| Ernährung und Haushalt | mind. 1 |
+| Verbindliche Übungen |
+| Bildungs- und Berufsorientierung | mind. 24 |
+| Sonstige verbindliche Übungen | -5 |
+| Schulautonome Schwerpunktsetzung6 |
+| Gesamtwochenstundenzahl | 135 |
+1 In höchstens fünf Pflichtgegenständen (mit Ausnahme des Pflichtgegenstandes Religion) ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig: a) Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Kompetenzbereiche der einzelnen Unterrichtsgegenstände erfüllt werden, und b) Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabung und Lernmotivation der Schülerinnen und Schüler ermöglicht; der Pflichtgegenstand Digitale Grundbildung ist mit mindestens einer Wochenstunde pro Klasse vorzusehen.
+2 Bei Führung eines MINT- (Mathematik-Informatik-Naturwissenschaft-Technik) bzw. NAWI- (naturwissenschaftlich-mathematischen) Schwerpunktes ist der Pflichtgegenstand Geometrisches Zeichnen mit mindestens zwei Wochenstunden zu dotieren. Die Verbindung der Pflichtgegenstände Mathematik und Geometrisches Zeichnen ist zulässig, wobei als Summe der Wochenstunden 15 nicht unterschritten werden darf. Sofern Geometrisches Zeichnen im Unterricht von Mathematik integriert wird, sind die Kompetenzbeschreibungen und Anwendungsbereiche zu Geometrisches Zeichnen zu vermitteln.
+3 Pro Schulstufe einschließlich einer Wochenstunde Instrumentalmusik und Gesang sowie einer Wochenstunde instrumentales oder vokales Musizieren im Ensemble.
+4 In der 3 bzw. 4. Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
+5 Weitere verbindliche Übungen können eingerichtet werden; ihr Ausmaß ist schulautonom festzulegen und mit der Dotation der übrigen Pflichtgegenstände sowie der schulautonomen Schwerpunktsetzung abzustimmen.
+6 Zur Vertiefung im Bereich der allgemeinbildenden Pflichtgegenstände oder in der schulautonomen Schwerpunktsetzung in Form von schulautonomen Pflichtgegenständen
+Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu den Stundentafeln:
+Wie Anlage 1.
+**2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:**
+Pflichtgegenstände und verbindliche Übungen:
+| Pflichtgegenstände | Klassen und Wochenstunden1 | Summe |
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
+| Religion | 2 | 2 | 2 | 2 | 8 |
+| Sprachen |
+| Deutsch | 4 | 4 | 3 | 4 | 15 |
+| Kroatisch | 4 | 4 | 3 | 4 | 15 |
+| Lebende Fremdsprache | 3 | 3 | 3 | 3 | 12 |
+| Mathematik und Naturwissenschaften |
+| Mathematik | 4 | 3 | 3 | 3 | 132 |
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
+| Chemie | – | – | – | 2 | 2 |
+| Physik | – | 1 | 2 | 1 | 4 |
+| Biologie und Umweltbildung | 1 | 1 | 2 | 1 | 5 |
+| Wirtschaft und Gesellschaft |
+| Geschichte und Politische Bildung | – | 1 | 2 | 2 | 5 |
+| Geographie und wirtschaftliche Bildung | 2 | 1 | 2 | 1 | 6 |
+| Musik, Kunst und Kreativität |
+| Musik | 5 | 6 | 5 | 5 | 213 |
+| Kunst und Gestaltung | 2 | 1 | 2 | 1 | 6 |
+| Technik und Design | 2 | 1 | 1 | 1 | 5 |
+| Gesundheit und Bewegung |
+| Bewegung und Sport | 3 | 3 | 3 | 3 | 12 |
+| Ernährung und Haushalt | – | 1 | – | – | 1 |
+| Verbindliche Übung |
+| Bildungs- und Berufsorientierung | – | – | 0-1x | 0-1x | 1x4 |
+| Gesamtwochenstundenzahl | 33 | 33 | 34-35 | 34-35 | 135 |
+1 Die Lehrerinnen und Lehrer haben die Abweichungen der Summe der Wochenstunden der Pflichtgegenstände dieser Stundentafel von jener der Anlage 1, sechster Teil, Z 2, lit. e, bei der Planung und Gestaltung des Unterrichtes durch eine Anpassung der Ziele und Vorgaben zu berücksichtigen.
+2 Geometrisches Zeichnen ist im Pflichtgegenstand Mathematik zu integrieren. Die integrativ zu vermittelnden Kompetenzbeschreibungen von Geometrischem Zeichnen werden im Lehrplan des Unterrichtsgegenstandes Mathematik angeführt.
+3 Pro Schulstufe einschließlich einer Wochenstunde Instrumentalmusik und Gesang sowie einer Wochenstunde instrumentales oder vokales Musizieren im Ensemble.
+4 In der 3. bzw. 4. Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4. Klasse integriert in den Unterricht von Pflichtgegenständen.
+Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu den Stundentafeln:
+Wie Anlage 1.
+**SIEBENTER TEIL**
+**LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
+Siehe Anlage 1.
+**ACHTER TEIL**
+**LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE**
+Siehe Anlage 1 mit folgender Abweichung:
+**A. PFLICHTGEGENSTÄNDE**
+Siehe Anlage 1 (ausgenommen die Pflichtgegenstände Kroatisch und Musik).
+**KROATISCH**
+Siehe Anlage 6.
+**MUSIK**
+Siehe Anlage 2.
+
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"NOR40255204","since":"2023-09-01","amended_by":"BGBl. II Nr. 239/2023"} -->
 
@@ -7337,6 +7457,668 @@ Anwendungsbereiche
 - – Arbeiten an und mit literarischen Texten (intertextuelles kreatives Schreiben) und pragmatischen Texten – auch im Kontext von Vorstellung und Bewerbung2
 - – Vertieftes Verständnis von sprachlichen Strukturen und Regeln (Variation und Vergleich)
 - – Unterscheidung und bewusstes Anwenden von Sprachvarietäten (Alltags-, Standard-, Bildungs- und Fachsprache) – auch im Kontext von Zwei- und Mehrsprachigkeit10
+| 1Bildungs-, Berufs- und Lebensorientierung | 2Entrepreneurship Education | 3Gesundheitsförderung |
+| 4Informatische Bildung | 5Interkulturelle Bildung | 6Medienbildung |
+| 7Politische Bildung | 8Reflexive Geschlechterpädagogik und Gleichstellung | 9Sexualpädagogik |
+| 10Sprachliche Bildung und Lesen | 11Umweltbildung für nachhaltige Entwicklung | 12Verkehrs- und Mobilitätsbildung |
+| 13Wirtschafts-, Finanz- und Verbraucher/innenbildung |
+**B. VERBINDLICHE ÜBUNGEN**
+Siehe Anlage 1.
+**C. FREIGEGENSTÄNDE**
+Siehe Anlage 1.
+**D. UNVERBINDLICHE ÜBUNGEN**
+Siehe Anlage 1.
+
+## Anl. 8
+<!-- {"label":"Anl. 8","id":"NOR40263960","since":"2024-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
+
+**Anlage 8**
+**LEHRPLAN DER MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER ENGLISCHSPRACHIGEN AUSBILDUNG (SONDERFORM BILINGUALE MITTELSCHULE)**
+**ERSTER TEIL**
+**ALLGEMEINES BILDUNGSZIEL**
+Siehe Anlage 1.
+**ZWEITER TEIL**
+**KOMPETENZORIENTIERUNG**
+Siehe Anlage 1.
+**DRITTER TEIL**
+**ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE**
+Siehe Anlage 1.
+**VIERTER TEIL**
+**ÜBERGREIFENDE THEMEN**
+Mit der Verankerung der übergreifenden Themen in den Fachlehrplänen werden die fächerübergreifende Kompetenzentwicklung sowie das vernetzte Lernen der Schülerinnen und Schüler über die fachspezifischen Grenzen hinaus unterstützt und mit gesellschaftlich relevanten aktuellen Themen verbunden. Die Auswahl der nachfolgend dargestellten dreizehn übergreifenden Themen erfolgte aufgrund ihrer Aktualität und der zu erwartenden Bedeutsamkeit für die künftige Lebenswelt von Schülerinnen und Schülern. Kompetenzen in gesellschaftlich relevanten Themen können wirksam entwickelt werden, wenn im Unterricht ein fächerverbindendes und fachliche Grenzen überschreitendes Vorgehen forciert wird. Erst dadurch können Zusammenhänge und Wechselwirkungen gesellschaftlicher Phänomene für die Schülerinnen und Schüler begreifbar werden.
+Bildung für eine nachhaltige Entwicklung muss als allgemeines Anliegen und Leitidee an der ganzen Schule gesehen werden. Für das als Standard geforderte integrative Denken der ökologischen, ökonomischen und sozialen Dimension sind sowohl fachspezifische als auch cross-curriculare Bezüge von großer Bedeutung. Bildung für nachhaltige Entwicklung, Politische Bildung mit ihren globalen Perspektiven, Global Citizenship Education, Friedenserziehung und Menschenrechtsbildung sowie weitere ausgeführte übergreifende Themen sind Bildungskonzepte, die einander ergänzend und unterstützend nachhaltige Entwicklung in all ihren Dimensionen pädagogisch aufbereiten. Im Lernprozess sollen Wissen, Kompetenzen und Fähigkeiten, Werte und Einstellungen erarbeitet werden, die junge Menschen befähigen, bei der Bewältigung der gesellschaftlichen, ökonomischen und ökologischen Herausforderungen auf lokaler bis hin zur globalen Ebene eine aktive Rolle einzunehmen.
+Folgende übergreifende Themen unterstützen maßgeblich und gleichermaßen den Erwerb wesentlicher Kompetenzen der Schülerinnen und Schüler und stellen sicher, dass diese in der heutigen und zukünftigen Lebens- und Arbeitswelt bestehen können: Bildungs-, Berufs- und Lebensorientierung, Entrepreneurship Education, Gesundheitsförderung, Informatische Bildung, Interkulturelle Bildung, Medienbildung, Politische Bildung, Reflexive Geschlechterpädagogik und Gleichstellung, Sexualpädagogik, Sprachliche Bildung und Lesen, Umweltbildung für nachhaltige Entwicklung, Verkehrs- und Mobilitätsbildung, Wirtschafts-, Finanz- und Verbraucher/innenbildung.
+In den Fachlehrplänen werden an verschiedenen Stellen Bezüge zu den übergreifenden Themen hergestellt. Die didaktischen Grundsätze der jeweiligen Fachlehrpläne listen jene übergreifenden Themen auf, die sich besonders eignen, im Unterricht aufgegriffen zu werden und sich vor allem in den Kompetenzbeschreibungen oder Anwendungsbereichen wiederfinden. Die Gestaltung der Fachlehrpläne bietet zudem die Möglichkeit, jedes der übergreifenden Themen schulautonom in der Umsetzung der jeweiligen Kompetenzbeschreibungen und Anwendungsbereiche an geeigneter Stelle im Unterricht aufzugreifen. Alle Bezüge zu übergreifenden Themen in den Fachlehrplänen werden durch Hochzahlen (1 bis 13) hervorgehoben, die auf das jeweilige übergreifende Thema hinweisen. Von einem Verweis in Fachlehrplänen wurde dort abgesehen, wo sich das Fachgebiet mit dem Kompetenzerwerb im selben Thema beschäftigt. So erfolgt zB im Fachlehrplan „Deutsch“ kein Verweis auf das übergreifende Thema „Sprachliche Bildung und Lesen“.
+| 1. Bildungs-, Berufs- und Lebensorientierung | 2. Entrepreneurship Education | 3. Gesundheitsförderung | 4. Informatische Bildung | 5. Interkulturelle Bildung | 6. Medienbildung | 7. Politische Bildung | 8. Reflexive Geschlechterpädagogik und Gleichstellung | 9. Sexualpädagogik | 10. Sprachliche Bildung und Lesen | 11. Umweltbildung für nachhaltige Entwicklung | 12. Verkehrs- und Mobilitätsbildung | 13. Wirtschafts-, Finanz- und Verbraucher/innenbildung |
+| Pflichtgegenstände |
+| Religion1 |
+| Sprachen |
+| Deutsch | x | x | x | x | x | x | x | x | x | x | x |
+| Deutsch als Zweitsprache für ordentliche Schülerinnen und Schüler | x | x |
+| Deutsch als Zweitsprache für außerordentliche Schülerinnen und Schüler im Deutschförderkurs | x | x |
+| Englisch | x | x | x | x | x | x | x | x | x | x | x |
+| Lebende Fremdsprache | x | x | x | x | x | x | x |
+| Latein | x | x | x | x | x | x | x |
+| Mathematik und Naturwissenschaften |
+| Mathematik | x | x | x | x | x | x | x | x | x | x |
+| Geometrisches Zeichnen | x | x | x |
+| Digitale Grundbildung | x | x | x | x | x | x | x | x | x |
+| Chemie | x | x | x | x | x | x | x | x | x | x |
+| Physik | x | x | x | x | x | x | x | x |
+| Biologie und Umweltbildung | x | x | x | x | x | x | x |
+| Wirtschaft und Gesellschaft |
+| Geschichte und Politische Bildung | x | x | x | x | x | x | x | x |
+| Geografie und wirtschaftliche Bildung | x | x | x | x | x | x | x | x | x | x | x |
+| Musik, Kunst und Kreativität |
+| Musik | x | x | x | x | x | x | x | x | x |
+| Kunst und Gestaltung | x | x | x | x | x | x | x | x | x | x | x | x |
+| Technik und Design | x | x | x | x | x | x | x | x | x |
+| Gesundheit und Bewegung |
+| Bewegung und Sport | x | x | x | x | x | x | x | x |
+| Ernährung und Haushalt | x | x | x | x | x | x | x | x | x |
+| Verbindliche Übungen |
+| Bildungs- und Berufsorientierung | x | x | x | x | x | x | x | x |
+| Erstsprachenunterricht | x |
+_______________________
+1 Keine Angaben bezüglich der Übergreifenden Themen, da die Lehrpläne der Kirchen und Religionsgesellschaften inhaltlich voneinander abweichen.
+Die Vorbereitung und Durchführung von Unterricht zu den übergreifenden Themen erfordert eine zielgerichtete Abstimmung der Lehrerinnen und Lehrer einer Klasse, einer Schule und (im Idealfall) eine vorausschauende Planung in Bezug auf sinnvolle Schwerpunktsetzungen in den vier Schulstufen. Die nachfolgende, alphabetisch geordnete, Darstellung der übergreifenden Themen folgt einer einheitlichen Struktur: Zunächst wird die gesellschaftliche Bedeutung des übergreifenden Themas erläutert. Anschließend werden die Kompetenzziele genannt, die bis zum Ende der Sekundarstufe I von den Schülerinnen und Schülern erreicht werden sollen. Im dritten Schritt werden jene Unterrichtsgegenstände angeführt, in deren Fachlehrplänen auf die jeweiligen übergreifenden Themen verwiesen wird.
+**1. Bildungs-, Berufs- und Lebensorientierung**
+- 1.1 Bedeutung des übergreifenden Themas
+Die Schule unterstützt Schülerinnen und Schüler dabei, ihren individuellen Bildungs- und in weiterer Folge Berufsweg unter Berücksichtigung ihrer Stärken und mit der nötigen Eigenverantwortung zu beschreiten und bestärkt sie in ihrem gewählten Weg. Ziel ist es, dass Schülerinnen und Schüler ihre Interessen, Begabungen und Talente erkennen sowie wichtige Lebenskompetenzen (wie Entscheidungs- und Reflexionsfähigkeit) erwerben. Dieses Kompetenzlernen soll über die gesamte Schullaufbahn hinweg und speziell vor schulischen Übergängen oder Abschlüssen erfolgen.
+Eine der zentralen Herausforderungen ist, Schülerinnen und Schüler dabei zu unterstützen, aus den zahlreichen zur Verfügung stehenden Möglichkeiten diejenigen auszuwählen, die ihnen aufgrund ihrer Leistungsfähigkeit, ihrer Persönlichkeit und ihrer Lebenssituation die bestmöglichen Chancen bieten und diese möglichst auch praktisch ausprobieren zu können. Lehrerinnen und Lehrer tragen als wichtige Bezugspersonen in hohem Maße dazu bei, dass sich Schülerinnen und Schüler zu eigenverantwortlichen Menschen entwickeln können – unabhängig von Herkunft, Geschlecht, Sprache, Religionszugehörigkeit oder etwaiger Behinderung. Dabei sind Bezüge zu Themen wie zB Arbeitsabläufe, Tätigkeitsbereiche, Arbeitsbedingungen, untypische sowie nicht traditionelle Frauen- und Männerberufe, die Wichtigkeit von überfachlichen Kompetenzen (Selbst- und Sozialkompetenz; Stärken, Interessen und Talente; Erwartungen und Ziele im Hinblick auf das Leben), ehrenamtliches Engagement, aber auch der Zusammenhang von Bildung und Beruf, Lieblingsbeschäftigungen und „Traumberufe“, die sinnstiftende Funktion von Arbeit, Work-Life-Balance, Arbeitsteilung in der Familie, bezahlte und unbezahlte Arbeit und die Notwendigkeit vielfältige (außer)schulische Erfahrungen zu sammeln, herzustellen.
+- 1.2 Kompetenzziele am Ende der Sekundarstufe I
+Die Schülerinnen und Schüler können
+- – bei sich selbst Stärken und Interessen erkennen, die für eine selbstgesteuerte, reflektierte Berufslaufbahn- und Lebensgestaltung wichtig sind und diesbezüglich Feedback einholen;
+- – in Ansätzen Stärken und Interessen bei anderen erkennen und diesbezüglich anderen Feedback geben;
+- – gesellschaftliche und wirtschaftliche Rahmenbedingungen und Trends der Ausbildungs- und Berufswelt in Bezug auf die Bedeutung für sich selbst reflektieren;
+- – Unterstützung in Fragen der Bildungs- und Berufslaufbahn einholen und wichtige Informationen bei Entscheidungsprozessen einbeziehen;
+- – reflektierte Bildungs- und Berufsentscheidungen treffen und deren Auswirkungen auf die eigene Lebensgestaltung einschätzen.
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Chemie, Deutsch, Digitale Grundbildung, Englisch, Ernährung und Haushalt, Geografie und wirtschaftliche Bildung, Geschichte und Politische Bildung, Kunst und Gestaltung, Latein, Lebende Fremdsprache, Musik, Physik, Technik und Design
+**2. Entrepreneurship Education**
+- 2.1 Bedeutung des übergreifenden Themas
+Entrepreneurship ist im Europäischen Referenzrahmen für das lebenslange Lernen als Schlüsselkompetenz definiert (Brüssel KOM(05)548). Entrepreneurship Education umfasst – nach der ganzheitlichen Definition des TRIO-Modells (Aff/Lindner 2005) – drei Bereiche: Entwicklung innovativer Ideen und deren strukturierte Umsetzung, Persönlichkeitsentwicklung und die Befähigung dazu, eigeninitiativ zu sein, an sich zu glauben, empathisch und teamfähig zu agieren sowie sich selbst und anderen Mut zu machen, Verantwortung für sich, andere und die Umwelt zu übernehmen.
+Mit der Befähigung in den genannten drei Bereichen sollen Schülerinnen und Schüler spielerisch lernen, (unternehmerische und gesellschaftliche) Ideen zu entwickeln und umzusetzen (mit Design Thinking, Lernen mit kleinen und größeren Herausforderungen, Perma.teach, Projekte wie eine Marktwoche oder eine Changemaker-Woche), Werte zu schaffen, die Wertschöpfungskette zu analysieren, sich als Teil von Wirtschaft und Gesellschaft zu begreifen und ihre Rolle im Wirtschaftskreislauf – als Arbeitnehmerinnen und Arbeitnehmer, Unternehmerinnen und Unternehmer, Verbraucherinnen und Verbraucher, aktive Staatsbürgerinnen und Staatsbürger – zu erkennen. Sie erkennen und entwickeln dabei persönliche Stärken, Engagement, Selbstmotivation, empathische Kommunikation, Teamfähigkeit und bewussten Umgang mit Risiken.
+- 2.2 Kompetenzziele am Ende der Sekundarstufe I
+Die Schülerinnen und Schüler können
+- – Ideen mit einem positiven Wert für Dritte und Gesellschaft entwickeln und umsetzen;
+- – Risiken erkennen und lernen damit vorausschauend umzugehen;
+- – Verantwortung für Projekte übernehmen und diese im Team arbeitsteilig nach vereinbarten Regeln zu Ende führen, auch wenn Probleme auftauchen;
+- – aus Fehlern in der Verfolgung von Projekt- und Lernzielen die richtigen Schlüsse ziehen, um ihre Ziele zuversichtlich und konsequent weiterzuverfolgen;
+- – Ursachen einer Problemlage in Projekt- und Lernsituationen erkennen sowie kreativ nachhaltige Ideen zur Problemlösung entwickeln;
+- – empathisch kommunizieren, wertschätzendes Feedback geben und Argumente für die eigene Meinung in eine Debatte einbringen.
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Bildungs- und Berufsorientierung, Chemie, Deutsch, Digitale Grundbildung, Englisch, Ernährung und Haushalt, Geografie und wirtschaftliche Bildung, Geschichte und Politische Bildung, Kunst und Gestaltung, Lebende Fremdsprache, Mathematik, Musik, Physik, Technik und Design
+**3. Gesundheitsförderung**
+- 3.1 Bedeutung des übergreifenden Themas
+Schulische Gesundheitsförderung zielt auf einen Prozess ab, Schülerinnen und Schülern ein höheres Ausmaß an Wissen und Selbstbestimmung über ihre Gesundheit zu ermöglichen (Gesundheitskompetenz) und sie damit zur selbstbewussten Stärkung ihrer Gesundheit zu befähigen. Gesundheit steht für ein positives Konzept, das in gleicher Weise die physische, psychische und soziale Gesundheit umfasst (vgl. Ottawa Charta, WHO 1986).
+Diese Kompetenzen können nur erworben werden, wenn Schule als ein sicherer und gesundheitsfördernder Ort wahrgenommen wird, was zB durch ein lernförderliches und angstfreies Klassen- und Schulklima, durch ein Stärken des sozialen Miteinanders, durch Maßnahmen zum Schutz vor (sexualisierter) Gewalt, Mobbing und Diskriminierung, durch eine rauchfreie und ansprechende Schulumgebung (Raumklima, Licht, Lärmschutz, etc.), durch Förderung von Bewegung und Sport, durch Veranstaltungen wie zB „ein Tag der psychischen Gesundheit“, Workshops sowie durch das Angebot eines gesunden und nachhaltigen Essens in der Schule erreicht werden kann. Diese Maßnahmen beeinflussen das individuelle Gesundheitsverhalten und den individuellen Bildungserfolg und haben damit auch einen direkten Einfluss auf die Gesundheit von Schülerinnen und Schülern sowie Lehrerinnen und Lehrer.
+- 3.2 Kompetenzziele am Ende der Sekundarstufe I
+Die Schülerinnen und Schüler können
+- – die Zusammenhänge zwischen Gesundheitsverhalten, Ernährung, Wohlbefinden und Leistungsfähigkeit beschreiben;
+- – Schutz- und Risikofaktoren für Gesundheit erklären und sich altersgemäß vorbeugend verhalten;
+- – Belastungssituationen erkennen und sich für das eigene Wohlbefinden (Mental Health/Psychische Gesundheit) aktiv einsetzen;
+- – altersgemäße Maßnahmen zur konstruktiven Bearbeitung von Belastungssituationen und Konflikten setzen und in kritischen Situationen sowie bei Diskriminierung Hilfe in Anspruch nehmen;
+- – altersgemäße Erste-Hilfe-Maßnahmen anwenden und Gesundheitsversorgungsangebote nennen.
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Biologie und Umweltbildung, Chemie, Deutsch, Digitale Grundbildung, Englisch, Ernährung und Haushalt, Kunst und Gestaltung
+**4. Informatische Bildung**
+- 4.1 Bedeutung des übergreifenden Themas
+Die Digitalisierung beeinflusst und verändert das private und berufliche Leben. Geräte der Informations- und Kommunikationstechnologie halten Einzug in den Alltag der Gesellschaft und verändern das Kommunikationsverhalten und die Wahrnehmung von Realitäten.
+Funktionsweise und Auswirkungen der Informations- und Kommunikationstechnologien beruhen auf Prinzipien, Konzepten und Methoden, die zu erklären, zu hinterfragen und deren gesellschaftliche Auswirkungen sowohl kritisch als auch im Lichte ihrer Chancen zu reflektieren sind. Im Bewusstsein über Folgen und Auswirkungen des Einsatzes bestimmter Technologien sollen Schülerinnen und Schüler eine sinnvolle Nutzung von Informations- und Kommunikationstechnologien in der Schule und im Alltag vornehmen können.
+Die Vermittlung der Informatischen Bildung soll dabei unter Verwendung der Alltagsprache, aber auch durch die Verwendung der formalisierten Fachsprache erfolgen. Die kurzen Halbwertszeiten technischer Entwicklung bedingen, dass nicht das Bedienen aktueller Hard- und Software Informatische Bildung ausmacht, sondern das Verstehen der Prinzipien und der grundsätzlichen Technologien. Dadurch können auch künftige technische Entwicklungen besser beurteilt und Vorkenntnisse und Fähigkeiten selbstständig weiterentwickelt werden.
+- 4.2 Kompetenzziele am Ende der Sekundarstufe I
+Die Schülerinnen und Schüler können
+- – Daten, Informationen und digitale Inhalte sowohl im passenden Format als auch in einer sinnvollen Struktur speichern;
+- – mit einer Tabellenkalkulation einfache Berechnungen altersgemäßer Aufgabenstellungen (wie Textgleichungen) durchführen;
+- – Informationen automatisiert verarbeiten, übermitteln, auswerten und darstellen;
+- – eindeutige Handlungsanleitungen (Algorithmen) nachvollziehen, diese ausführen und eigene Algorithmen formulieren;
+- – die Auswirkungen der zunehmenden Digitalisierung auf das eigene Leben und die Gesellschaft beschreiben und in Bezug auf Chancen und Risiken kritisch bewerten.
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bildungs- und Berufsorientierung, Biologie und Umweltbildung, Chemie, Deutsch, Englisch, Ernährung und Haushalt, Geografie und wirtschaftliche Bildung, Geometrisches Zeichnen, Kunst und Gestaltung, Latein, Lehrplanzusatz Deutsch als Zweitsprache für ordentliche Schülerinnen und Schüler, Mathematik, Physik, Technik und Design
+**5. Interkulturelle Bildung**
+- 5.1 Bedeutung des übergreifenden Themas
+Interkulturelle Bildung befähigt Schülerinnen und Schüler mit Vielfalt in einer diversen Gesellschaft umzugehen. Sie ermöglicht die Auseinandersetzung mit und die Teilhabe an aktuellen gesellschaftlichen und kulturellen Entwicklungen. Die Einhaltung der Menschenrechte, welche in den unterschiedlichen Menschenrechtskonventionen (zB Frauenrechts-Konvention, Kinderrechts-Konvention, Konvention über die Rechte von Menschen mit Behinderung) festgeschrieben sind, sowie demokratischer Prinzipien ist dabei zentraler Bezugspunkt.
+Interkulturelle Bildung schafft eine Voraussetzung für ein von Zusammenhalt, Toleranz und Solidarität getragenes Schulklima und trägt zu einer wertschätzenden und respektvollen Lernatmosphäre bei. Darüber hinaus ist sie für die Persönlichkeitsentwicklung essenziell und baut interkulturelle Handlungskompetenzen der Schülerinnen und Schüler auf. Interkulturelle Bildung ist den Menschenrechten sowie den Prinzipien der Menschenwürde und der Gleichheit aller Menschen verpflichtet und fördert das Verständnis von und den Umgang mit Vielfalt, macht Potenziale sicht- und nutzbar und leistet einen Beitrag zur Dialogkompetenz innerhalb der Klassen- und Schulgemeinschaft. Sie setzt an den Vorerfahrungen und Sichtweisen von Schülerinnen und Schülern an und nützt biographische, linguistische und weitere geeignete Ansätze, um die Vielfalt von Kulturen, Biographien und Lebensentwürfen zu bearbeiten.
+- 5.2 Kompetenzziele am Ende der Sekundarstufe I
+Die Schülerinnen und Schüler können
+- – vielfältige Lebensentwürfe und Biographien als gesellschaftliche und schulische Normalität wahrnehmen und respektvoll damit umgehen;
+- – die eigene Biographie als Grundlage des Erlebens, Denkens und Handelns einbringen;
+- – eine kritische und wertschätzende Grundhaltung einnehmen – als Grundlage für Zivilcourage und konstruktive Konfliktkultur ohne kulturelle Zuschreibungen;
+- – Stereotype, (Fremd-)Zuschreibungen und Klischees identifizieren sowie ausgrenzende, rassistische, sexistische Aussagen und Handlungsweisen erkennen, hinterfragen und dagegen auftreten;
+- – Entwicklungen in der migrationsgeprägten und individualisierten Gesellschaft aus unterschiedlichen Blickwinkeln betrachten, sich daraus eine Meinung bilden und eigene Standpunkte vertreten.
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Deutsch, Englisch, Erstsprachenunterricht, Geografie und wirtschaftliche Bildung, Kunst und Gestaltung, Latein, Lehrplanzusatz Deutsch als Zweitsprache für außerordentliche Schülerinnen und Schüler im Deutschförderkurs, Lehrplanzusatz Deutsch als Zweitsprache für ordentliche Schülerinnen und Schüler, Mathematik, Musik
+**6. Medienbildung**
+- 6.1 Bedeutung des übergreifenden Themas
+Analoge und digitale Medien dienen der Verbreitung von Informationen, unterstützen Kommunikations- und Verständigungsprozesse und erweitern die Ausdrucksmöglichkeiten des Menschen. Zugleich werden durch Medien auch Werte, Orientierungen und Weltanschauungen vermittelt. Digitale Medien ermöglichen schnelle, orts- und zeitunabhängige Kommunikation. Das bietet Chancen zur Entwicklung von Weltoffenheit und zur Weiterentwicklung der Demokratie, birgt aber auch die Gefahr der Manipulation. Medienbildung soll dazu beitragen, diese Chancen und Risiken in Relation setzen zu können. Medienbildung reflektiert die verschiedenen Interessen, die die Auswahl und den Inhalt von Informationen und die Form der Vermittlung bestimmen, und trägt damit wesentlich zur Urteilsbildung der Schülerinnen und Schüler bei.
+Medienbildung ermutigt Schülerinnen und Schüler zu einem kritischen und kreativen Umgang mit Medientechnologien und zur Gestaltung von eigenen Medieninhalten. Indem die Wirkungsmöglichkeiten der einzelnen Medienarten erkannt und genutzt werden, erweitern Schülerinnen und Schüler ihre Selbstwirksamkeit und können verstärkt an der Gesellschaft und ihrer Weiterentwicklung teilhaben.
+- 6.2 Kompetenzziele am Ende der Sekundarstufe I
+Die Schülerinnen und Schüler können
+- – eigene Medienbeiträge planen, Kreativität in der Umsetzung und Gestaltung zeigen und sich als selbstwirksam erleben;
+- – Medienangebote kritisch und bewusst auswählen sowie entnommene Informationen kreativ und interaktiv nutzen, präsentieren und sich darüber austauschen;
+- – Glaubwürdigkeit und Wertvorstellungen von Medien einschätzen sowie Werbung und Fake News erkennen;
+- – Medieninhalte kritisch hinterfragen und die damit verbundenen Interessen erkennen;
+- – mithilfe von Medien und aktuellen Technologien weltoffen und zielgerichtet mit Personen kooperieren und interagieren.
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bildungs- und Berufsorientierung, Biologie und Umweltbildung, Chemie, Deutsch, Englisch, Ernährung und Haushalt, Geografie und wirtschaftliche Bildung, Geometrisches Zeichnen, Geschichte und Politische Bildung, Kunst und Gestaltung, Latein, Lebende Fremdsprache, Mathematik, Musik, Technik und Design
+**7. Politische Bildung**
+- 7.1 Bedeutung des übergreifenden Themas
+Politische Bildung trägt maßgeblich zu einer partizipativen und inklusiven Gestaltung der Gesellschaft sowie zur Verwirklichung und Weiterentwicklung von Demokratie und Menschenrechten bei. Politische Bildung stützt sich insbesondere auf Empfehlungen und Richtlinien der Kinderechtskonvention und den Referenzrahmen für Demokratiekompetenz des Europarats, die den hohen Stellenwert der Politischen Bildung und das Recht junger Menschen darauf betonen.
+Ein grundlegendes Ziel der Politischen Bildung besteht darin, „die Lernenden nicht nur mit Wissen, Verständnis und Kompetenzen auszustatten, sondern sie auch dazu zu befähigen, im Dienste der Menschenrechte, der Demokratie und der Rechtsstaatlichkeit in der Gesellschaft aktiv werden zu wollen“ (Europarats-Charta zur Politischen Bildung und Menschenrechtsbildung 2010: 4). Politische Bildung stellt kontroverse Themen in der Gesellschaft auch als kontrovers im Unterricht dar, vermeidet jede Form der Indoktrination und hat die politisch selbstbestimmte Bürgerin und den politisch selbstbestimmten Bürger als Ziel vor Augen.
+Politische Bildung orientiert sich an den Lebensbezügen, Interessen und Vorerfahrungen der Schülerinnen und Schüler, greift aktuelle politische Fragestellungen (zB Klimagerechtigkeit, Nachhaltiges Leben und Wirtschaften, Umweltschutz, Migration) auf und setzt sich mit den vielen Facetten politischer Kommunikation im Rahmen des Unterrichts (zB Debattierclub, Rollen- und Planspiele, Kinder- und Jugendparlament) auseinander. Sie vermittelt ein Verständnis für lokale und globale Zusammenhänge und Probleme der Menschheit und legt dar, dass eine faire Verteilung und Nutzung von Ressourcen, eine gerechte Friedens- und Sicherheitsordnung und die Einhaltung von Menschenrechten Voraussetzungen für ein friedliches Zusammenleben auf dieser Welt sind.
+- 7.2 Kompetenzziele am Ende der Sekundarstufe I
+Die Schülerinnen und Schüler können
+- – verschiedene politische Ideen und Konzepte wie zB Macht, Autorität und Gerechtigkeit sowie Prinzipien der österreichischen Verfassung verstehen und bewerten;
+- – wesentliche politische Fragestellungen wie zB Gerechtigkeit, Toleranz, Rechtsstaatlichkeit, Gewaltenteilung und demokratische Willensbildung aufgreifen, deren globale Aspekte erkennen und ihre Bedeutung verstehen;
+- – Überzeugungen von politisch Andersdenkenden kritisch reflektieren und sich mit kontroversen Ansichten auseinandersetzen;
+- – unterschiedliche gesellschaftliche Strukturen, Machtverhältnisse, Interessen und Wertvorstellungen beschreiben sowie im Hinblick auf eigene Auffassungen bewerten;
+- – verantwortlich an Meinungsbildungs- und Entscheidungsprozessen im eigenen Lebens- und Erfahrungsbereich teilnehmen, demokratische Lösungen finden und sich damit selbst als aktiv Handelnde in der Gestaltung von Demokratie vertreten und erleben (zB im Klassenverband, in der Schülerinnen- und Schüler- oder Jugendvertretung).
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Bildungs- und Berufsorientierung, Deutsch, Digitale Grundbildung, Englisch, Ernährung und Haushalt, Geografie und wirtschaftliche Bildung, Geschichte und Politische Bildung, Kunst und Gestaltung, Latein, Lebende Fremdsprache, Mathematik, Musik
+**8. Reflexive Geschlechterpädagogik und Gleichstellung**
+- 8.1 Bedeutung des übergreifenden Themas
+Die Gleichstellung der Geschlechter ist als universelles Menschenrecht in mehreren internationalen Übereinkommen verankert, sowohl als eigenes Ziel als auch als Querschnittsthema (zB UN-Agenda 2030 /Nachhaltigkeitsziele: Ziele für nachhaltige Entwicklung (Sustainable Development Goals, SDGs) 4 Inklusive Bildung und SDG 5 Geschlechtergleichstellung; Istanbul-Konvention des Europarates zum Abbau von geschlechterbezogener Gewalt; UN-Frauenrechtskonvention). Geschlechtergleichstellung wurde damit als wichtiger Hebel für die Weiterentwicklung von Gesellschaften in Richtung Nachhaltigkeit, Demokratie und Gewaltfreiheit identifiziert. Durch die Verankerung in der österreichischen Bundesverfassung ist die Förderung der Gleichstellung auch als staatliche Aufgabe definiert. Bildung kommt dabei eine zentrale Rolle zu.
+Im Schulbereich schafft eine reflexive Geschlechterpädagogik unter dem Aspekt der Geschlechtergleichstellung geeignete Lernräume, in denen sich alle Jugendlichen unter professioneller Begleitung mit Geschlechterthemen unter verschiedenen Blickwinkeln auseinandersetzen können. Dies kann sowohl auf Fachebene erfolgen als auch auf persönlicher Ebene (zB Auseinandersetzung mit Sexismus und Identitätsfragen). Derartige Lernprozesse erzeugen Wissen und Bewusstsein für Bedingungsfaktoren von Geschlechterungleichheiten und deren Veränderbarkeit, wodurch auch die Bereitschaft gestärkt werden kann, sich im Alltag für mehr Gleichstellung einzusetzen. Durch die Auseinandersetzung mit Rollenklischees können geschlechterstereotype Zuschreibungen erkannt und überwunden werden, sowie eigene Lebens- und Berufsperspektiven erweitert werden.
+Eine geschlechterreflexive Methodik und Didaktik soll Jugendliche dabei unterstützen, ihre Potentiale und Interessen (zB im MINT-, Kreativ- oder CARE-Bereich) unabhängig von geschlechterspezifischen Rollenzuschreibungen zu entwickeln bzw. zu entfalten und dadurch reflektierte Entscheidungen für die eigene Berufs- und Lebensplanung zu treffen (zB gleichberechtigte Aufteilung von bezahlter und unbezahlter Arbeit in der Partnerschaft, gleichberechtigte Elternschaft, Stärkung des Interesses von Schülerinnen und Schülern an bislang geschlechtsuntypischen Berufen/Studien).
+- 8.2 Kompetenzziele am Ende der Sekundarstufe I
+Die Schülerinnen und Schüler können
+- – Begriffe wie „Geschlechterstereotypen“, „Diskriminierung“, „Chancengleichheit“ und „Sexismus“ anhand von Beispielen auch aus der eigenen Lebens- und Erfahrungswelt erklären (zB Fähigkeitszuschreibungen, Verhaltensnormen, Einkommensunterschiede, sexuelle Gewalt, Geschlechtervielfalt) sowie eigene Positionen zu diesen Themen entwickeln;
+- – die Begriffe „Frauenbewegung“ und „Gleichstellungspolitik“ mit einfachen Worten erklären und einen Zusammenhang herstellen zu bestimmten Errungenschaften in der Gleichstellungspolitik (zB Wahlrecht, Zugang zu gleicher Bildung, Gesetze gegen sexuelle Gewalt);
+- – Vertrauen in die eigenen Fähigkeiten und Interessen entwickeln und diese konsequent weiterverfolgen, ohne sich dabei von Geschlechterstereotypen entmutigen zu lassen;
+- – vorurteilsfrei miteinander kommunizieren und in von Sexismus und Diskriminierung geprägten Situationen Zivilcourage zeigen;
+- – argumentieren, mit welchen Zielsetzungen in den österreichischen Gesetzen der Grundsatz der Gleichberechtigung verankert ist.
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Bildungs- und Berufsorientierung, Biologie und Umweltbildung, Chemie, Deutsch, Digitale Grundbildung, Englisch, Geografie und wirtschaftliche Bildung, Geschichte und Politische Bildung, Kunst und Gestaltung, Latein, Mathematik, Physik, Technik und Design
+**9. Sexualpädagogik**
+- 9.1 Bedeutung des übergreifenden Themas
+Eine ganzheitliche Sexualpädagogik orientiert sich inhaltlich an den „Standards zur Sexualaufklärung“ der WHO (WHO 2011). Sexualpädagogik umfasst den Erwerb von evidenzbasiertem Wissen und von Kompetenzen, die zu einem positiven Zugang zur Sexualität, einer positiven Grundhaltung sich selbst gegenüber sowie eigenem Wohlbefinden führen. Der positive Körperbezug ist sowohl Voraussetzung für einen wertschätzenden und schützenden Umgang mit dem eigenen Körper, aber auch für den positiven Kontakt mit anderen Menschen. Sexualinformationen sollen daher nach individuellen, sozialen, medizinischen und ethischen Gesichtspunkten bewertet werden.
+Große Bedeutung haben Informationen über Sexualität in digitalen Medien, die kritisch zu reflektieren sind, um etwaige Mythen identifizieren zu können. Es ist darauf zu achten, dass das Pluralitätsgebot und Indoktrinationsverbot eingehalten werden und die Auseinandersetzung mit anderen Haltungen respektvoll geführt wird. Das sind wichtige Voraussetzungen für die Entwicklung einer respektvollen Haltung bei Schülerinnen und Schülern.
+- 9.2 Kompetenzziele am Ende der Sekundarstufe I
+Die Schülerinnen und Schüler können
+- – selbstbestimmt und verantwortungsvoll mit dem eigenen Körper umgehen und nutzen ihr Wissen über Fruchtbarkeit, Zyklus und die Wirkungsweise von Verhütungsmitteln, um eigene Einstellungen und Werthaltungen zu Körper und Sexualität kritisch zu reflektieren;
+- – die Vielfalt von Menschen in Hinblick auf sexuelle Orientierung, Körper inklusive Geschlechtsmerkmalen und Geschlechtsidentitäten respektieren und stereotype Erwartungshaltungen und Normen kritisch reflektieren;
+- – mit Gefühlen (wie Verliebtheit, Enttäuschung, Wut, Angst und Unsicherheit) umgehen, darüber sprechen und Selbstsicherheit in Bezug auf die eigenen Wünsche und Grenzen aufbauen;
+- – diskriminierendes und übergriffiges Verhalten ansprechen und Hilfe in Anspruch nehmen;
+- – ihre sexuellen und reproduktiven Rechte sowie die gesetzlichen Bestimmungen in Österreich erklären.
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Biologie und Umweltbildung, Deutsch, Englisch, Geschichte und Politische Bildung, Kunst und Gestaltung, Musik
+**10. Sprachliche Bildung und Lesen**
+- 10.1 Bedeutung des übergreifenden Themas
+Sprachliche Bildung und Lesefertigkeiten nehmen im Bildungsprozess eine Schlüsselfunktion ein, da sie wesentliche Voraussetzungen für erfolgreiches fachliches Lernen in allen Unterrichtsgegenständen darstellen: Je besser sie entwickelt sind, desto leichter können Schülerinnen und Schüler dem Unterricht folgen, aus Texten zielgerichtet Informationen entnehmen, sich eigenständig Wissen aneignen und dieses mit anderen teilen. Neben Hören und Schreiben sind damit Sprechen und Lesefertigkeiten zentral für die selbstständige Erschließung von Wissens- und Erfahrungswelten. Die angeführten Kompetenzen dieses übergreifenden Themas tragen damit besonders zu einer Steigerung der Chancen- und Bildungsgerechtigkeit sowie zur individuellen Identitätsbildung bei.
+Eine sprachbewusste Haltung der Lehrerinnen und Lehrer sowie ein Unterricht, der sprachsensible Lernangebote setzt, sind Voraussetzungen, um Schülerinnen und Schülern in ihrer Sprach- und Leseentwicklung gut begleiten und unterstützen zu können. Ziel der Leseförderung ist, dass alle Schülerinnen und Schüler die Kulturtechnik Lesen als Zugang zur Welt der Schrift und zu anderen interpretierbaren Zeichensysteme (wie zB Grafiken, Bilder, Symbole, Filme, Hörtexte etc.) einsetzen können.
+Durch das Einbeziehen der Erst-, Zweit- und Herkunftssprachen in den Unterricht kann das Sprachenrepertoire der Schülerinnen und Schüler erweitert sowie die Sensibilisierung und die Bewusstseinsbildung für sprachliche Vielfalt gefördert werden. Eine besondere Bedeutung kommt dabei den Minderheitensprachen der in Österreich ansässigen Volksgruppen zu.
+- 10.2 Kompetenzziele am Ende der Sekundarstufe I
+Die Schülerinnen und Schüler können
+- – Lesestrategien zur Erschließung eines Textes erfolgreich anwenden, Informationen zielgerichtet entnehmen und entsprechend der jeweiligen Zielsetzung von Aufgabenstellungen verarbeiten;
+- – ihre Meinung kundtun und miteinander angemessen kommunizieren – auch in Diskussionen;
+- – Sachverhalte, Vorgänge, Phänomene, Prozesse und Argumente unter Anwendung von fachspezifischem Wortschatz erklären, begründen und beurteilen;
+- – die eigenen sprachlichen Fertigkeiten in der Unterrichtssprache Deutsch, in der Fremdsprache und ggf. in der Erstsprache einschätzen.
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Bildungs- und Berufsorientierung, Biologie und Umweltbildung, Chemie, Digitale Grundbildung, Ernährung und Haushalt, Geografie und wirtschaftliche Bildung, Geometrisches Zeichnen, Kunst und Gestaltung, Latein, Lebende Fremdsprache, Lehrplanzusatz Deutsch als Zweitsprache für außerordentliche Schülerinnen und Schüler im Deutschförderkurs, Mathematik, Musik, Physik, Technik und Design
+**11. Umweltbildung für nachhaltige Entwicklung**
+- 11.1 Bedeutung des übergreifenden Themas
+Die Verschwendung natürlicher Ressourcen, der Verlust der Biodiversität und die Folgen des Klimawandels gefährden die Lebensgrundlagen der gegenwärtigen und der künftigen Generationen und verlangen verantwortungsbewusstes Handeln. Umweltbildung will Kompetenzen und Haltungen zur demokratischen Gestaltung einer zukunftsfähigen Gesellschaft fördern, in der Ressourcenschonung und Verteilungsgerechtigkeit wichtige Anliegen sind. Ziel ist es, Schülerinnen und Schüler zu befähigen, im Spannungsfeld von individuellen und gesellschaftlichen sowie ökologischen und ökonomischen Interessen verantwortungsvoll urteilen und handeln zu können.
+Der Unterricht soll für die Anliegen und Erfordernisse des Natur-, Tier- und Umweltschutzes und für die Gestaltung eines umweltbewussten Alltags sensibilisieren. Geeignete Methoden sind vor allem Naturbegegnung, Projektunterricht, forschendes und entdeckendes Lernen und die Durchführung von Rollen-, Plan- sowie Simulationsspielen. Neben dem Verständnis für Ökosysteme sind verstärkt Fragestellungen einzubeziehen, die sich an den Interessen der Schülerinnen und Schüler und dem aktuellen Tages- und Weltgeschehen orientieren. Als Kernthemen werden ua. Artenvielfalt und -schutz; Klimawandel und -schutz; Lebensräume und deren Vernetzung und Schutz von Boden, Wasser, Luft, Wäldern und Meeren; nachhaltige und sozial gerechte Ressourcen- und Energienutzung; Vermeidung von Lebensmittelabfällen, Abfall und Emissionen; Recycling; Ernährung und verantwortungsvoller Konsum gesehen.
+- 11.2 Kompetenzziele am Ende der Sekundarstufe I
+Die Schülerinnen und Schüler können
+- – das Zusammenwirken von ökologischen, ökonomischen und sozialen Faktoren bei Umweltproblemen verstehen und mögliche Lösungsvorschläge ableiten;
+- – die Bedeutung des Einsatzes ressourcen- und umweltschonender sowie sozial verantwortlicher Verfahren, Produkte und Dienstleistungen in Beruf und Wirtschaft erkennen und sich mit gegensätzlichen Interessen und deren Auswirkungen auseinandersetzen;
+- – sich als Teil der Natur und Gesellschaft erfahren und Bereitschaft zeigen, an der Erhaltung der Biodiversität (Arten, Boden, Landschaft) und an der nachhaltigen Entwicklung der Lebensgrundlagen mitzuwirken;
+- – die eigenen Lebensgewohnheiten auf Prinzipien der Nachhaltigkeit überprüfen und daraus Konsequenzen für das eigene verantwortliche Handeln ableiten;
+- – Visionen für eine umweltverträgliche und nachhaltige Zukunft entwickeln und Handlungen, die einen nachhaltigen Beitrag dazu darstellen, planen und umsetzen.
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Bildungs- und Berufsorientierung, Biologie und Umweltbildung, Chemie, Deutsch, Digitale Grundbildung, Englisch, Ernährung und Haushalt, Geografie und wirtschaftliche Bildung, Geschichte und Politische Bildung, Mathematik, Musik, Physik, Technik und Design
+**12. Verkehrs- und Mobilitätsbildung**
+- 12.1 Bedeutung des übergreifenden Themas
+Verkehrs- und Mobilitätsbildung ermöglicht Schülerinnen und Schülern, sich selbstständig und nachhaltig im Verkehr fortzubewegen, seinen Auswirkungen auf die Gesundheit und die Umwelt sowie mit der Entwicklung einer zukunftsfähigen klimafreundlichen Mobilität auseinanderzusetzen. Schülerinnen und Schüler lernen beim Zufußgehen, beim Radfahren oder beim Mitfahren sicher, gesund, eigenständig sowie sozial- und umweltverträglich mobil zu sein. Einsichten und Erkenntnisse über gesetzliche Vorschriften und Regeln sollen ein gutes soziales Miteinander und die eigene Sicherheit bei der Teilnahme am Verkehr gewährleisten.
+Die schulische Verkehrs- und Mobilitätsbildung hat darüber hinaus die Aufgabe, das komplexe, vernetzte System Verkehr aus unterschiedlichen Blickwinkeln hinsichtlich des Raum- und Ressourcenverbrauchs, des Klimaschutzes, der Verkehrssicherheit, der ökologischen und gesellschaftlichen Auswirkungen zu beleuchten und zu hinterfragen und für die Erfordernisse einer umweltverträglichen Mobilität zu sensibilisieren. An Verkehrssicherheits- und Mobilitätstagen können entsprechende Unterrichtsanlässe hergestellt werden.
+- 12.2 Kompetenzziele am Ende der Sekundarstufe I
+Die Schülerinnen und Schüler können
+- – Verkehrsvorschriften erklären und einhalten;
+- – Kriterien für ein unfallfreies Miteinander im Verkehr beschreiben und bei der Teilnahme am Verkehr vorausschauend und verkehrsgerecht, aufmerksam, rücksichts- und verantwortungsvoll handeln;
+- – die Risikofaktoren Ablenkung, überhöhte Geschwindigkeit, Alkohol, Drogen, gruppendynamische Prozesse und Selbstüberschätzung reflektieren und Konsequenzen für das eigene Verhalten ziehen;
+- – Auswirkungen der Mobilität auf die Umwelt beschreiben, das eigene Mobilitätsverhalten reflektieren und eine umweltbewusste Werthaltung einnehmen;
+- – Kriterien für ein zukunftsfähiges, nachhaltiges Verkehrssystem benennen und für das eigene Umfeld reflektieren.
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bewegung und Sport, Chemie, Digitale Grundbildung, Geografie und wirtschaftliche Bildung, Kunst und Gestaltung, Lebende Fremdsprache, Mathematik, Physik, Technik und Design
+**13. Wirtschafts-, Finanz- und Verbraucher/innenbildung**
+- 13.1 Bedeutung des übergreifenden Themas
+Die Produktion von Gütern, die Bereitstellung von Dienstleistungen, der Handel und der Konsum sowie deren Auswirkung auf Betriebe, Preisbildung, Märkte (zB Arbeits-, Handels- und Finanzmärkte), Marktplätze und Börsen, Inflation, Gewinne und Wertschöpfung sind beispielhafte (globale) wirtschaftliche Aspekte, die auch die Lebensrealität der Schülerinnen und Schüler beeinflussen und gesellschaftliche sowie ökologische Fragestellungen aufwerfen. Im Rahmen der Wirtschafts-, Finanz und Verbraucher/innenbildung sollen junge Menschen befähigt werden, an wirtschaftlichen Prozessen kompetent, verantwortungsbewusst und mündig mitzuwirken, sich zu orientieren und sich eine begründete Meinung zu bilden.
+Die erworbenen Kompetenzen sollen Schülerinnen und Schüler dabei unterstützen, in den Handlungsbereichen privater Haushalt (zB bezahlte und unbezahlte Arbeit, Einkommen, Konsum, Geld, Sparen, Veranlagung, Verbraucherrechte und -pflichten, Werbung), Arbeitswelt und Interessensvertretungen (zB Arbeitnehmer/in, Unternehmer/in) sowie Gesellschaft (zB Staat und Gemeinwesen, Steuern und Ausgaben der öffentlichen Hand, Selbstbestimmung und Mitbestimmung, Wohlstand und nachhaltige Entwicklung) eigenbestimmt und altersadäquat agieren zu können.
+- 13.2 Kompetenzziele am Ende der Sekundarstufe I
+Die Schülerinnen und Schüler können
+- – verantwortungsvoll mit Geld umgehen (zB beim Sparen und Veranlagen, beim Konsum, Übersicht über Einnahmen/Ausgaben bewahren, Risiko von Verschuldung abwägen), Bankmodalitäten recherchieren, vergleichen und bewerten, die Funktion von Geld einschätzen;
+- – sich über Geschäftsfähigkeit und das Wesen von Verträgen informieren;
+- – ökonomische Phänomene und Zusammenhänge (Einkommens- bzw. Vermögensunterschiede, Wohlstand, Verteilungsgerechtigkeit, alternative Konsumformen, Sozialversicherung) beschreiben und analysieren;
+- – ihre Rechte und Pflichten als Verbraucherinnen und Verbraucher in konkreten Lebenssituationen beschreiben und nutzen, zur Funktion von Werbung sowie zum Datenschutz recherchieren und sich im Bedarfsfall an die zuständige Verbraucherschutzinstitution wenden;
+- – die Aufgabe von Wirtschaft und Staat sowie den Sinn für die Einzelne, den Einzelnen und die Gesellschaft in Zusammenhang mit dem Wirtschaftskreislauf beschreiben sowie ihren Lebensstil und ihr ökologisches, politisches, soziales, wirtschaftliches Handeln anhand von nachhaltigen, umweltfreundlichen und sozial verträglichen Kriterien reflektieren und ausrichten;
+- – das Wesen von selbstständiger und unselbstständiger Erwerbstätigkeit sowie bezahlter und unbezahlter Arbeit beschreiben und voneinander unterscheiden sowie gesellschaftliche und ökonomische Aufgaben von Unternehmen anhand von Beispielen illustrieren.
+Fachlehrpläne zum Erwerb von Kompetenzen des übergreifenden Themas: Bildungs- und Berufsorientierung, Chemie, Deutsch, Digitale Grundbildung, Englisch, Ernährung und Haushalt, Geografie und wirtschaftliche Bildung, Geschichte und Politische Bildung, Kunst und Gestaltung, Lebende Fremdsprache, Mathematik, Musik, Physik, Technik und Design
+**FÜNFTER TEIL**
+**ORGANISATORISCHER RAHMEN**
+Siehe Anlage 1 mit folgender Abweichung:
+**5. Schularbeiten**
+In jenen Unterrichtsgegenständen, für welche im achten Teil des Lehrplans Schularbeiten vorgesehen sind und keine näheren Festlegungen über Zahl und Dauer getroffen werden, beträgt der Zeitrahmen für deren Durchführung pro Schuljahr insgesamt je vier bis sechs Unterrichtseinheiten und die Anzahl der Schularbeiten vier bis sechs. Davon abweichend stehen in der Lebenden Fremdsprache bzw. in Englisch in Sonderformen unter besonderer Berücksichtigung der englischsprachigen Ausbildung für drei bis vier Schularbeiten drei bis vier Unterrichtseinheiten zur Verfügung.
+**SECHSTER TEIL**
+**STUNDENTAFELN**
+**1. Ermächtigung für schulautonome Lehrplanbestimmungen:**
+Pflichtgegenstände und verbindliche Übungen:
+(Gesamtwochenstundenanzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände)
+| Pflichtgegenstände1 | Klassen und Wochenstunden | Summe Wochen-stunden |
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
+| Religion | 2 | 2 | 2 | 2 | 8 |
+| Sprachen |
+| Deutsch | mind. 15 |
+| Englisch | mind. 12 |
+| Lebende Fremdsprache | -2 |
+| Mathematik und Naturwissenschaften |
+| Mathematik | mind. 14 |
+| Geometrisches Zeichnen | -3 |
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | mind. 4 |
+| Chemie | mind. 2 |
+| Physik | mind. 4 |
+| Biologie und Umweltbildung | mind. 6 |
+| Wirtschaft und Gesellschaft |
+| Geschichte und Politische Bildung | mind. 5 |
+| Geografie und wirtschaftliche Bildung | mind. 6 |
+| Musik, Kunst und Kreativität |
+| Musik | mind. 54 |
+| Kunst und Gestaltung | mind. 6 |
+| Technik und Design | mind. 6 |
+| Gesundheit und Bewegung |
+| Bewegung und Sport | mind. 13 |
+| Ernährung und Haushalt | mind. 1 |
+| Verbindliche Übungen |
+| Bildungs- und Berufsorientierung | mind. 25 |
+| Sonstige verbindliche Übungen | -6 |
+| Schulautonome Schwerpunktsetzung7 |
+| Gesamtwochenstundenzahl | 124 |
+________________________
+1 In höchstens fünf Pflichtgegenständen (mit Ausnahme des Pflichtgegenstandes Religion) ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig: a) Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Kompetenzbereiche der einzelnen Unterrichtsgegenstände erfüllt werden, und b) Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabung und Lernmotivation der Schülerinnen und Schüler ermöglicht; der Pflichtgegenstand Digitale Grundbildung ist mit mindestens einer Wochenstunde pro Klasse vorzusehen.
+2 Wird im Rahmen der Schulautonomie ein Pflichtgegenstand Lebende Fremdsprache angeboten, so sind mindestens sechs Wochenstunden über zwei Jahre vorzusehen. Als lebende Fremdsprache kann auch eine Volksgruppensprache gewählt werden. Anstelle der lebenden Fremdsprache kann auch Latein angeboten werden.
+3 Falls Geometrisches Zeichnen nicht als schulautonomer Pflichtgegenstand geführt wird, sind die Kompetenzbeschreibungen von Geometrisches Zeichnen im Pflichtgegenstand Mathematik (mindestens 15 Wochenstunden) zu integrieren. Bei Führung eines MINT- (Mathematik-Informatik-Naturwissenschaft-Technik) bzw. NAWI- (naturwissenschaftlich-mathematischen) Schwerpunktes ist der Pflichtgegenstand Geometrisches Zeichnen mit mindestens zwei Wochenstunden zu dotieren.
+4 An Privatschulen, deren religionsgesellschaftliche Oberbehörde eine Israelitische Kultusgemeinde ist, mindestens eine Wochenstunde, wenn als zweite lebende Fremdsprache „Hebräisch“ im Ausmaß von insgesamt mindestens zehn Wochenstunden geführt wird.
+5 In der 3. bzw. 4. Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
+6 Weitere verbindliche Übungen können eingerichtet werden; ihr Ausmaß ist schulautonom festzulegen und mit der Dotation der übrigen Pflichtgegenstände sowie der schulautonomen Schwerpunktsetzung abzustimmen.
+7 Zur Vertiefung im Bereich der allgemeinbildenden Pflichtgegenstände oder in der schulautonomen Schwerpunktsetzung in Form von schulautonomen Pflichtgegenständen.
+Freigegenstände und unverbindliche Übungen:
+Siehe Z 2 lit. f)
+Förderunterricht:
+Siehe Z 2 lit. g)
+**2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:**
+a) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes „Sprachen“, der dem sprachlichen, humanistischen und geisteswissenschaftlichen Schwerpunktbereich zuzuordnen ist:
+| Pflichtgegenstände | Klassen und Wochenstunden*1) | Summe Wochen-stunden |
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
+| Religion | 2 | 2 | 2 | 2 | 8 |
+| Sprachen |
+| Deutsch | 4 | 4 | 4 | 4 | 16 |
+| Englisch | 4 | 4 | 3 | 3 | 14 |
+| Lebende Fremdsprache oder Latein | – | – | 3 | 3 | 6 |
+| Mathematik und Naturwissenschaften |
+| Mathematik | 4 | 4 | 4 | 3 | 15*3) |
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
+| Chemie | – | – | – | 2 | 2 |
+| Physik | – | 1 | 2 | 1 | 4 |
+| Biologie und Umweltbildung | 2 | 2 | 2 | 1 | 7 |
+| Wirtschaft und Gesellschaft |
+| Geschichte und Politische Bildung | – | 2 | 2 | 2 | 6 |
+| Geografie und wirtschaftliche Bildung | 2 | 1 | 2 | 2 | 7 |
+| Musik, Kunst und Kreativität |
+| Musik | 2 | 2 | 1 | 1 | 6 |
+| Kunst und Gestaltung | 2 | 2 | 1 | 2 | 7 |
+| Technik und Design | 2 | 2 | 1 | 2 | 7 |
+| Gesundheit und Bewegung |
+| Bewegung und Sport | 4 | 3 | 3 | 3 | 13 |
+| Ernährung und Haushalt | – | 1 | – | – | 1 |
+| Verbindliche Übung |
+| Bildungs- und Berufsorientierung | – | – | 0-1x | 0-1x | 1x*2) |
+| Gesamtwochenstundenzahl | 29 | 31 | 31-32 | 32-33 | 124 |
+b) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes „Mathematik und Naturwissenschaften“, der dem naturwissenschaftlichen und mathematischen Schwerpunktbereich zuzuordnen ist:
+| Pflichtgegenstände | Klassen und Wochenstunden*1) | Summe Wochen-stunden |
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
+| Religion | 2 | 2 | 2 | 2 | 8 |
+| Sprachen |
+| Deutsch | 4 | 4 | 4 | 4 | 16 |
+| Englisch | 4 | 4 | 3 | 3 | 14 |
+| Mathematik und Naturwissenschaften |
+| Mathematik | 4 | 4 | 4 | 3 | 15 |
+| Geometrisches Zeichnen | – | – | – | 2 | 2 |
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
+| Chemie | – | – | 1 | 2 | 3 |
+| Physik | – | 1 | 2 | 2 | 5 |
+| Biologie und Umweltbildung | 2 | 2 | 2 | 2 | 8 |
+| Wirtschaft und Gesellschaft |
+| Geschichte Politische Bildung | – | 2 | 2 | 2 | 6 |
+| Geografie und wirtschaftliche Bildung | 2 | 1 | 2 | 2 | 7 |
+| Musik, Kunst und Kreativität |
+| Musik | 2 | 2 | 1 | 1 | 6 |
+| Kunst und Gestaltung | 2 | 2 | 2 | 1 | 7 |
+| Technik und Design | 2 | 2 | 2 | 2 | 8 |
+| Gesundheit und Bewegung |
+| Bewegung und Sport | 4 | 3 | 3 | 3 | 13 |
+| Ernährung und Haushalt | – | 1 | – | – | 1 |
+| Verbindliche Übung |
+| Bildungs- und Berufsorientierung | – | – | 0-1x | 0-1x | 1x*2) |
+| Gesamtwochenstundenzahl | 29 | 31 | 31-32 | 32-33 | 124 |
+c) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes „Wirtschaft und Gesellschaft“, der dem ökonomischen und lebenskundlichen (einschließlich praxisbezogenen) Schwerpunktbereich zuzuordnen ist:
+| Pflichtgegenstände | Klassen und Wochenstunden*1) | Summe Wochen-stunden |
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
+| Religion | 2 | 2 | 2 | 2 | 8 |
+| Sprachen |
+| Deutsch | 4 | 4 | 4 | 4 | 16 |
+| Englisch | 4 | 4 | 3 | 3 | 14 |
+| Mathematik und Naturwissenschaften |
+| Mathematik | 4 | 4 | 4 | 3 | 15*3) |
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
+| Chemie | – | – | – | 2 | 2 |
+| Physik | – | 1 | 2 | 2 | 5 |
+| Biologie und Umweltbildung | 2 | 2 | 1 | 2 | 7 |
+| Wirtschaft und Gesellschaft |
+| Geschichte und Politische Bildung | – | 2 | 2 | 2 | 6 |
+| Geografie und wirtschaftliche Bildung | 2 | 1 | 2 | 3 | 8 |
+| Musik, Kunst und Kreativität |
+| Musik | 2 | 2 | 1 | 1 | 6 |
+| Kunst und Gestaltung | 2 | 2 | 2 | 1 | 7 |
+| Technik und Design | 2 | 2 | 2 | 2 | 8 |
+| Gesundheit und Bewegung |
+| Bewegung und Sport | 4 | 3 | 3 | 4 | 14 |
+| Ernährung und Haushalt | – | 1 | 2 | – | 3 |
+| Verbindliche Übung |
+| Bildungs- und Berufsorientierung | – | – | 0-1x | 0-1x | 1x*2) |
+| Gesamtwochenstundenzahl | 29 | 31 | 31-32 | 32-33 | 124 |
+d) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes „Musik, Kunst und Kreativität“, der dem musisch-kreativen Schwerpunktbereich zuzuordnen ist:
+| Pflichtgegenstände | Klassen und Wochenstunden*1) | Summe Wochen-stunden |
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
+| Religion | 2 | 2 | 2 | 2 | 8 |
+| Sprachen |
+| Deutsch | 4 | 4 | 4 | 4 | 16 |
+| Englisch | 4 | 4 | 3 | 3 | 14 |
+| Mathematik und Naturwissenschaften |
+| Mathematik | 4 | 4 | 4 | 3 | 15*3) |
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
+| Chemie | – | – | – | 2 | 2 |
+| Physik | – | 1 | 2 | 2 | 5 |
+| Biologie und Umweltbildung | 2 | 2 | 1 | 1 | 6 |
+| Wirtschaft und Gesellschaft |
+| Geschichte und Politische Bildung | – | 2 | 2 | 2 | 6 |
+| Geografie und wirtschaftliche Bildung | 2 | 1 | 2 | 2 | 7 |
+| Musik, Kunst und Kreativität |
+| Musik | 2 | 2 | 2 | 2 | 8 |
+| Kunst und Gestaltung | 2 | 2 | 3 | 3 | 10 |
+| Technik und Design | 2 | 2 | 2 | 2 | 8 |
+| Gesundheit und Bewegung |
+| Bewegung und Sport | 4 | 3 | 3 | 3 | 13 |
+| Ernährung und Haushalt | – | 1 | – | – | 1 |
+| Verbindliche Übung |
+| Bildungs- und Berufsorientierung | – | – | 0-1x | 0-1x | 1x*2) |
+| Gesamtwochenstundenzahl | 29 | 31 | 31-32 | 32-33 | 124 |
+e) Pflichtgegenstände und verbindliche Übungen ohne Führung eines Schwerpunktes:
+| Pflichtgegenstände | Klassen und Wochenstunden | Summe Wochen-stunden |
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
+| Religion | 2 | 2 | 2 | 2 | 8 |
+| Sprachen |
+| Deutsch | 4 | 4 | 4 | 4 | 16 |
+| Englisch | 4 | 4 | 3 | 3 | 14 |
+| Mathematik und Naturwissenschaften |
+| Mathematik | 4 | 4 | 4 | 3 | 15*3) |
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
+| Chemie | – | – | – | 2 | 2 |
+| Physik | – | 1 | 2 | 2 | 5 |
+| Biologie und Umweltbildung | 2 | 2 | 2 | 2 | 8 |
+| Wirtschaft und Gesellschaft |
+| Geschichte und Politische Bildung | – | 2 | 2 | 2 | 6 |
+| Geografie und wirtschaftliche Bildung | 2 | 1 | 2 | 2 | 7 |
+| Musik, Kunst und Kreativität |
+| Musik | 2 | 2 | 2 | 1 | 7 |
+| Kunst und Gestaltung | 2 | 2 | 2 | 2 | 8 |
+| Technik und Design | 2 | 2 | 2 | 2 | 8 |
+| Gesundheit und Bewegung |
+| Bewegung und Sport | 4 | 3 | 3 | 4 | 14 |
+| Ernährung und Haushalt | – | 1 | – | – | 1 |
+| Verbindliche Übung |
+| Bildungs- und Berufsorientierung | – | – | 0-1x | 0-1x | 1x*2) |
+| Gesamtwochenstundenzahl | 29 | 31 | 31-32 | 32-33 | 124 |
+f) Freigegenstände und unverbindliche Übungen:
+Das Angebot hat ausgewogen und so breit zu sein, dass die Schülerinnen und Schüler eine Auswahl insbesondere aus dem naturwissenschaftlich-technischen, musisch-kreativen, sprachlichen, sportlichen und spielerisch-forschenden Bereich vorfinden. Auf die Schwerpunktsetzung ist jedenfalls Bedacht zu nehmen. Wird ein Unterrichtsgegenstand mit entsprechenden Anforderungen für besonders begabte, interessierte bzw. vorgebildete Schülerinnen und Schüler geführt, kann dies in einem entsprechenden Zusatz zur Gegenstandsbezeichnung ausgewiesen werden.
+Es ist sowohl die ganzjährige als auch eine kürzere, auf aktuelle Anlässe reagierende, kursmäßige, allenfalls geblockte Führung möglich.
+Erstsprachenunterricht: Für Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch.
+| Freigegenstände und unverbindliche Übungen | Klassen und Wochenstunden | Summe Wochen-stunden |
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
+| Vertiefung bzw. Ergänzung eines Pflichtgegenstandes |
+| siehe Pflichtgegenstände | 2-8 |
+| Allgemeine Interessen- und Begabungsförderung |
+| Spezielle Interessen- und Begabungsförderung | 2-8 |
+| Schwerpunkt Sprachen |
+| Freigegenstand Fremdsprache | 6-12 |
+| Englisch |
+| Französisch |
+| Italienisch |
+| Russisch |
+| Spanisch |
+| Tschechisch |
+| Slowenisch |
+| Bosnisch/Kroatisch/Serbisch |
+| Ungarisch |
+| Kroatisch |
+| Slowakisch |
+| Polnisch |
+| Türkisch |
+| Romanes |
+| Erstsprachenunterricht | 2-6 | 2-6 | 2-6 | 2-6 | 8-24 |
+| Schwerpunkt Mathematik und Naturwissenschaften |
+| Informatik | 2-8 |
+| Geometrisches Zeichnen | 2-8 |
+| Schwerpunkt Musik, Kunst und Kreativität |
+| Chor | 2-8 |
+| Darstellendes Spiel | 2-8 |
+| Instrumentalmusik und Gesang | 2-8 |
+| Technik und Design | 2-8 |
+| Weitere Freigegenstände und unverbindliche Übungen |
+| Ernährung und Haushalt | 2-8 |
+| Bildungs- und Berufsorientierung | 2-8 |
+| Verkehrs- und Mobilitätsbildung | 2-8 |
+| Schach | 2-8 |
+| Textverarbeitung | 2-8 |
+| Soziales Lernen | 2-8 |
+g) Förderunterricht
+Kann in allen Pflichtgegenständen angeboten werden. Siehe den Abschnitt Förderunterricht im fünften Teil.
+h) Fußnoten
+*1) In einzelnen Unterrichtsgegenständen der Stundentafeln gem. lit. a bis d weicht die Summe der Wochenstunden von jener der subsidiären Stundentafel gem. lit. e, ab, auf die jedoch die Ziele und Vorgaben der Lehrpläne ausgerichtet wurden. Bei der Umsetzung der Lehrpläne in den betroffenen Unterrichtsgegenständen sind daher am Standort Anpassungen vorzunehmen. Die entsprechende Vorgangsweise ist im fünften Teil, Z 2 (Schulische Gestaltungsfreiräume) beschrieben.
+*2) In der 3. bzw. 4. Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4. Klasse integriert in den Unterricht von Pflichtgegenständen.
+*3) Geometrisches Zeichnen ist im Pflichtgegenstand Mathematik zu integrieren. Die integrativ zu vermittelnden Kompetenzbeschreibungen von Geometrisches Zeichnen werden im Lehrplan des Unterrichtsgegenstandes Mathematik angeführt.
+i) Bemerkungen zu den Stundentafeln:
+- 1) Unterrichtsgegenstände mit weniger als zwei Wochenstunden können in größeren Einheiten geblockt geführt werden.
+- 2) Für Schülerinnen und Schüler, die die allgemeine Schulpflicht in der 2. oder 3. Klasse vollenden, kann in der 1. und 2. Klasse bzw. in der 2. Klasse ein bestimmtes Angebot an zusätzlichen Freigegenständen vorgesehen werden (zB Ernährung und Haushalt, Bildungs- und Berufsorientierung).
+- 3) Für ordentliche Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch kann zusätzlich zum Förderunterrichtsangebot ein besonderer Förderunterricht im Ausmaß von bis zu sechs Wochenstunden angeboten werden. Dieser Förderunterricht hat sich am Lehrplanzusatz Deutsch als Zweitsprache für ordentliche Schülerinnen und Schüler zu orientieren und kann sowohl parallel zum Unterricht in den Pflichtgegenständen als auch mit diesem gemeinsam geführt werden. Bei Bedarf ist eine ganzjährige Führung dieses Förderunterrichts zulässig. Sofern dieser Unterricht mehr als zwei Wochenstunden umfasst, kann für die teilnehmenden Schülerinnen und Schüler die Gesamtwochenstundenanzahl der Pflichtgegenstände um bis zu drei Wochenstunden gekürzt werden.
+**3. Stundentafel der Deutschförderklassen**
+Pflichtgegenstände und verbindliche Übungen
+| Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester |
+| Deutsch der Deutschförderklasse | 20 |
+| Religion | 2 |
+| Weitere Pflichtgegenstände und verbindliche Übungen1 | x2 |
+| Gesamtwochenstundenzahl | x3 |
+Freigegenstände und unverbindliche Übungen:
+Wie Stundentafel der Mittelschule (Z 2 lit. f)
+_____________________________
+1 Wie Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen der Stundentafeln der Mittelschule entsprechend dem jeweiligen Schwerpunkt; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe des jeweiligen Schwerpunkts gemäß der Stundentafel der Mittelschule.
+**SIEBENTER TEIL**
+**LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
+Siehe Anlage 1.
+**ACHTER TEIL**
+**LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE**
+**A. PFLICHTGEGENSTÄNDE**
+Siehe Anlage 1.
+Der Lehrplan für den Pflichtgegenstand Englisch lautet:
+**ENGLISCH**
+**Bildungs- und Lehraufgabe (1. bis 4. Klasse):**
+Sprache ist im Englischunterricht der Schulformen unter besonderer Berücksichtigung der englischsprachigen Ausbildung (bilinguale Schulformen) sowohl Medium als auch Gegenstand. Englisch kann für die einzelne Schülerin/den einzelnen Schüler Erst-, Zweit- oder Fremdsprache sein. Der Umgang mit Sprache findet über die Auseinandersetzung mit mündlichen, auditiven, schriftlichen und visuellen Ausdrucksformen statt. Der Unterricht begleitet Schülerinnen und Schüler auf ihrem Weg zu sprachkompetenten, sprachsensiblen und sprachbewusst handelnden Individuen. Sie sollen die Vielfalt individueller und kultureller Identitäten und sozialer Realitäten7 reflektieren lernen.
+Zentrales Ziel ist es, Schülerinnen und Schülern sprachliche Grundkompetenzen zu vermitteln und dadurch ihre Sprachhandlungsfähigkeit unter Berücksichtigung der individuellen Lernvoraussetzungen (weiter) aufzubauen. Dadurch werden sie befähigt, sich in einer heterogenen und mehrsprachig geprägten Gesellschaft und deren multimodaler Zeichenwelt zurechtzufinden. Dies soll reflektiertes und wertbezogenes Handeln, die Fähigkeit zur Teilhabe an der Gemeinschaft im privaten und beruflichen Umfeld1, 13 sowie eigenständiges Weiterlernen ermöglichen.
+Die Beschäftigung mit fiktionalen und pragmatischen Texten und Medienformaten erlaubt es ihnen, unterschiedliche Weltsichten kennenzulernen, einzunehmen und zu hinterfragen. Sprache befähigt dazu, Haltungen kritisch zu reflektieren und einen offenen, toleranten und respektvollen Umgang mit anderen Kulturen zu entwickeln. Der Aufbau alltags- und bildungssprachlicher Kompetenzen ist in Verbindung mit anderen Unterrichtsgegenständen zu sehen.
+**Didaktische Grundsätze (1. bis 4. Klasse):**
+Die Bereitstellung einer förderlichen Lernumgebung und gezielte, reflektierte sprachbezogene Diagnostik ermöglichen den Schülerinnen und Schülern eine erfolgreiche Teilnahme am Unterricht. Der Fokus der Unterrichtsgestaltung liegt auf Lernprozessen, die dem Kompetenzaufbau dienen. Lehrerinnen und Lehrer, Personen mit Englisch als Erstsprache und internationale Sprecherinnen und Sprecher unterstützen die Schülerinnen und Schüler dabei.
+Abwechslungsreiche Arbeits- und Sozialformen sowie eine vernetzte und handlungsorientierte Vermittlung der Kompetenzbereiche Hören/Sprechen, Lesen und Schreiben sind Voraussetzung für gelingenden Unterricht. Die Lernenden knüpfen an ihre Sprachbiografien an und werden bei der kontinuierlichen Erweiterung ihres Sprachrepertoires unterstützt. Zudem werden sie befähigt, Sprache sowohl zu produzieren als auch über sie zu reflektieren sowie sich des eigenen Lernverhaltens bewusst zu werden. Es ist auch zu beachten, dass der Spracherwerb über lernersprachliche Zwischenschritte erfolgt und Fehler ein natürliches Merkmal des Sprachenlernens sind.
+Besonderes Augenmerk liegt auf der Sensibilisierung und Akzeptanz gegenüber Sprachvarietäten, auch im Kontext der Leistungsfeststellung. Die Schülerinnen und Schüler sollen auch das Bewusstsein für angemessene Sprachregister entwickeln. Mechanismen von Diskriminierung und Verstöße gegen die Gleichberechtigung und Gleichbehandlung, die sich auch in sprachlichen Formulierungen in Texten und Medien finden, werden analysiert und hinterfragt7.
+Schülerinnen und Schüler sollen befähigt werden, sich Wissen nicht nur anzueignen, sondern auch zu hinterfragen, um sich altersadäquat und ihrem Sprachstand entsprechend in gesellschaftliche Diskurse 1, 8, 11, 13 einzubringen.
+Für den schrittweisen Ausbau der sprachlichen Kompetenzen werden die individuellen Ausgangslagen, Interessen und medialen Gewohnheiten der Schülerinnen und Schüler bei der Textauswahl und der Lernaktivitäten berücksichtigt. Die Auseinandersetzung mit vielfältigen multimedialen und multimodalen Texten6, 4 (ua. Kinder- und Jugendliteratur, Filme, Kurzvideos) soll den Spracherwerb und die Freude am Lesen fördern.
+Die Beschäftigung mit vielfältigen Textformen führt zu einer Auseinandersetzung mit unterschiedlichen Weltsichten. Auch das Selbstkonzept der Schülerinnen und Schüler in ihrer Zwei- und Mehrsprachigkeit sowie Inter- und Transkulturalität soll berücksichtigt und als besondere Ressource genutzt werden.5
+Dieser Lehrplan greift folgende übergreifende Themen auf: Bildungs-, Berufs- und Lebensorientierung1, Entrepreneurship Education2, Gesundheitsförderung3, Informatische Bildung4, Interkulturelle Bildung5, Medienbildung6, Politische Bildung7, Reflexive Geschlechterpädagogik und Gleichstellung8, Sexualpädagogik9, Umweltbildung für nachhaltige Entwicklung11, Wirtschafts-, Finanz- und Verbraucher/innenbildung13.
+Der Zeitrahmen für Schularbeiten ist dem Abschnitt „Schularbeiten“ des fünften Teils zu entnehmen. Die Verwendung von Wörterbüchern bei Schularbeiten ist – nach Maßgabe der Aufgabenstellung – zu ermöglichen.
+**Zentrale fachliche Konzepte (1. bis 4. Klasse):**
+Dem Unterricht in Englisch liegen die drei zentralen fachlichen Konzepte „Kommunikation und Wirkung“, „Inhalt und Form“ sowie „Kultur und Gesellschaft“ zugrunde. Sie sind miteinander vernetzt und altersadäquat zu vermitteln und bei der Auswahl von Inhalten zu berücksichtigen. Die zentralen fachlichen Konzepte sind in allen Jahrgangsstufen gleich, da sie progressiv anhand verschiedener Anwendungsbereiche aufgebaut werden.
+Kommunikation und Wirkung
+Kommunikation und Wirkung betrachtet das Interagieren in unterschiedlichen Kommunikationssituationen.
+Sprache dient als Mittel der Kommunikation. Äußerungen sind immer in einen bestimmten situativen Kontext eingebettet und erzielen eine bestimmte Wirkung. Es geht immer um sprachlich angemessenes Handeln.
+Inhalt und Form
+Sprachliche Bedeutungen werden durch bestimmte sprachliche Formen ausgedrückt. Inhalt und Kontext bedingen dabei die Form. Sprachliche Strukturen werden als Instrumente entdeckt und verstanden, um bestimmte Inhalte auszudrücken.
+Kultur und Gesellschaft
+Die Auseinandersetzung mit der Vielfalt der sprachlichen Ausdrucks- und Darstellungsformen in kulturellen Kontexten erlaubt Einblicke in unterschiedliche Weltsichten und Wertvorstellungen.7 Sprache als beziehungsgestaltendes Element ermöglicht es, das eigene Lebensumfeld eingebettet in Kultur bzw. Gesellschaft darzustellen und andere kulturelle Zugänge auf Basis der inter- und transkulturellen Kommunikation zu entwickeln. Sprache befähigt dazu, Haltungen kritisch zu reflektieren und einen offenen, toleranten und respektvollen Umgang mit anderen Kulturen zu entwickeln.
+**Kompetenzmodell und Kompetenzbereiche (1. bis 4. Klasse):**
+Das vorliegende Kompetenzmodell orientiert sich am Lehrplan für Deutsch sowie am Gemeinsamen europäischen Referenzrahmen für Sprachen des Europarates und umfasst die Kompetenzbereiche Zuhören und Sprechen, Lesen, Schreiben. Diese Bereiche sind eng miteinander verknüpft, bedingen einander und ergeben gemeinsam mit den zentralen fachlichen Konzepten den Kern des Unterrichtsfaches. Die Kompetenzbereiche sind nicht hierarchisch, sondern miteinander vernetzt zu vermitteln, um eine altersgemäße kompetente Sprachhandlungsfähigkeit in der Unterrichtssprache in vielfältigen pragmatischen und fiktionalen Ausdrucksformen zu entwickeln.
+Linguistische Kompetenzen (Sprachliche Mittel, Wortschatz) bilden eine Grundlage für die drei genannten Kompetenzbereiche, sind deren integrierte Bestandteile und daher nicht als eigener Kompetenzbereich ausgewiesen. Linguistische Kompetenzen sichern das Gelingen mündlicher und schriftlicher Sprachhandlungen und damit eine erfolgreiche Kommunikation, bei der sprachliche Angemessenheit und Korrektheit angestrebt wird. Mehrsprachige Sprachreflexion kann den Aufbau von Sprachbewusstheit unterstützen.
+Zuhören und Sprechen
+Vielfältige Inhalte von (multimedialen) Sprechbeiträgen werden erschlossen, verstanden und reflektiert. Monologische und dialogische Sprechbeiträge dienen zur Wiedergabe von Sachverhalten sowie zur Darstellung von Emotionen, Meinungen und Reflexionen7. Sie werden sowohl sprachlich als auch durch nonverbale Signale gestaltet. Ziel ist eine wertschätzende Gesprächskultur des Sich-Artikulierens und Einander-Zuhörens.
+Lesen
+Dieser Kompetenzbereich fokussiert auf das Erschließen, Verstehen und Reflektieren von Inhalten aus altersadäquaten fiktionalen, pragmatischen, linearen und nichtlinearen Texten in unterschiedlichen medialen Formaten mit steigendem Umfang und zunehmender Komplexität unter Einsatz von Lesetechniken und -strategien. Die Texte werden dem individuellen Sprachniveau entsprechend analysiert, interpretiert und mit vorhandenem Wissen verknüpft. Dabei finden soziale und kulturelle Aspekte Beachtung.7, 8, 13
+Schreiben
+Ideen, Sachverhalte, Erlebnisse, Wünsche, Emotionen, Meinungen und Reflexionen2, 8 werden altersadäquat durch unterschiedliche Textmuster eigenständig, zusammenhängend und sprachlich angemessen ausgedrückt. Dies erfolgt entsprechend dem individuellen Sprachniveau in unterschiedlicher medialer Form und im Zuge von individuellen und kollektiven Prozessen. Beim Schreiben von pragmatischen und kreativen Texten kommen Strategien zum Planen, Verfassen und Überarbeiten zum Einsatz.7
+**Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff (1. bis 4. Klasse):**
+Anwendungsbereiche haben repräsentativen Charakter und bezeichnen handlungsorientierte Themenfelder. Sie konkretisieren und präzisieren die Kompetenzbereiche, unterstützen den Kompetenzerwerb und sind verbindlich zu behandeln. Anwendungsbereiche orientieren sich an der aktuellen tatsächlichen Lebenswelt und den Interessen der Schülerinnen und Schüler und an den Möglichkeiten innerhalb des Sprachniveaus. Es obliegt der Lehrperson zu entscheiden, mit welchen Themen sie die Anwendungsbereiche erarbeitet.
+1. Klasse:
+**Kompetenzbereich Zuhören und Sprechen**
+Die Schülerinnen und Schüler können
+- – mündliche Texte im direkten Kontakt oder über Medien vermittelt verstehen, Wesentliches erschließen, situationsbezogen adäquat reagieren.
+- – in vielfältigen Sprech- bzw. Gesprächssituationen unter Einsatz verschiedener Sprechhandlungen und sprachlicher Gestaltungsmittel erfolgreich kommunizieren.
+- – in monologischen und dialogischen Sprechsituationen Sprache adressaten- und situationsgerecht anwenden.
+Anwendungsbereiche
+- – Strategien des Zuhörens und der Gesprächsführung
+- – Eine dem sprachlichen Niveau entsprechende Auseinandersetzung mit altersadäquaten analogen und digitalen, multimedialen Texten (ua. fiktionale und pragmatische Texte sowie Filme, in Ganzfassung oder Ausschnitten)
+- – Angeleitete und spontane Partner- und Gruppengespräche
+- – Einfache Formen der Argumentation2, 7
+- – Unterschiedliche Präsentationsformen
+**Kompetenzbereich Lesen**
+Die Schülerinnen und Schüler können
+- – sinnerfassend, mit zunehmender Leseflüssigkeit und unter Anwendung geeigneter Lesestrategien lesen, Inhalte entnehmen und darüber kommunizieren.
+- – subjektive und kreative Zugänge zu altersadäquaten fiktionalen Texten finden und über deren Inhalte kommunizieren.
+Anwendungsbereiche
+- – Übungen zur Förderung von analogen und digitalen Lesefertigkeiten und Leseverständnis
+- – Eine dem sprachlichen Niveau entsprechende Auseinandersetzung mit altersadäquaten analogen und digitalen, multimedialen Texten (ua. fiktionale und pragmatische Texte in Ganzfassung oder Ausschnitten), auch zu übergreifenden Themen.
+- – Einsatz von angemessenen Lesestrategien
+**Kompetenzbereich Schreiben**
+Die Schülerinnen und Schüler können
+- – Erlebnisse, Erfahrungen und Gedanken verschriftlichen sowie persönliche Beziehungen und Absichten ausdrücken2.
+- – schriftlich informieren und darstellen, auch auf materialgestützter Basis.
+- – auch Textverarbeitungsprogramme zur digitalen Textproduktion einsetzen.4, 6
+Anwendungsbereiche
+- – Übungen zur Verbesserung der Schreibfertigkeit
+- – Eine dem sprachlichen Niveau entsprechende Verwendung unterschiedlicher Textmuster und Schreibhandlungen zur Produktion analoger und digitaler Texte
+- – Freies (auch kreatives) bzw. materialgestütztes Schreiben
+- – Berücksichtigung der Phasen eines Schreibprozesses (Planen, Verfassen, Überarbeiten)
+2. Klasse:
+**Kompetenzbereich Zuhören und Sprechen**
+Die Schülerinnen und Schüler können
+- – Inhalte aus unterschiedlichen medialen Beiträgen erschließen, Absichten und Emotionen wahrnehmen, Wissen sichern, wiedergeben und der Situation angemessen reagieren.
+- – bereits bekannte verbale und nonverbale Mittel variieren sowie monologische und dialogische Sprechbeiträge planen und ausführen, um adressaten- und situationsgerecht zu kommunizieren.
+- – aus unterschiedlichen Quellen Informationen einholen, aufbereiten3, 6, 7, 9 und mündlich präsentieren.
+Anwendungsbereiche
+- – Strategien des Zuhörens und der Gesprächsführung
+- – Eine dem sprachlichen Niveau entsprechende Auseinandersetzung mit altersadäquaten analogen und digitalen, multimedialen Texten (ua. fiktionale und pragmatische Texte sowie Filme, in Ganzfassung oder Ausschnitten)
+- – Angeleitete und spontane Partner- und Gruppengespräche
+- – Einfache und zunehmend komplexer werdende Formen der Argumentation2, 7
+- – Unterschiedliche Präsentationsformen
+**Kompetenzbereich Lesen**
+Die Schülerinnen und Schüler können
+- – sinnerfassend und mit gesteigerter Leseflüssigkeit unterschiedliche Texte und Textformate lesen und dabei mittels Lesestrategien Informationen erschließen und aufbereiten.
+- – die gestalterischen und inhaltlichen Besonderheiten fiktionaler Texte und Medienformate erkennen, erschließen und über ihre subjektiven Lesarten mit anderen sprechen.
+- – Beiträge aus unterschiedlichen medialen Quellen angeleitet recherchieren.4, 6
+Anwendungsbereiche
+- – Übungen zur Förderung von analogen und digitalen Lesefertigkeiten sowie Leseverständnis
+- – Eine dem sprachlichen Niveau entsprechende Auseinandersetzung mit altersadäquaten analogen und digitalen, multimedialen Texten (ua. fiktionale und pragmatische Texte in Ganzfassung oder Ausschnitten), auch zu übergreifenden Themen.
+- – Einsatz von angemessenen Lesestrategien
+- – Reflexion fiktionaler und pragmatischer, linearer und nichtlinearer Texte (auch zu übergreifenden Themen)
+- – Analyse der Kennzeichen, Gestaltung und Wirkung multimedialer und multimodaler Texte
+- – Vergleich von Informations- und Kommunikationssystemen (Quellenkritik).7
+- – Recherchekompetenz
+**Kompetenzbereich Schreiben**
+Die Schülerinnen und Schüler können
+- – Schreiben zur Gestaltung von persönlichen Beziehungen, als Mittel der Strukturierung von Gedanken und Inhalten sowie als kreative Ausdrucksform nutzen.
+- – schriftlich informieren und darstellen, auch auf materialgestützter Basis.7
+- – einfache Argumente schriftlich formulieren und auf Aussagen anderer sprachlich und inhaltlich angemessen reagieren.2
+- – mit Hilfe von Textverarbeitungsprogrammen Texte gestalten und optimieren.4, 6
+Anwendungsbereiche Schreiben
+- – Übungen zur Verbesserung der Schreibfertigkeit
+- – Eine dem sprachlichen Niveau entsprechende Verwendung unterschiedlicher Textmuster und Schreibhandlungen zur Produktion analoger und digitaler Texte
+- – Freies (auch kreatives) bzw. materialgestütztes Schreiben
+- – Berücksichtigung der Phasen eines Schreibprozesses (Planen, Verfassen, Überarbeiten)
+- – Einsatz unterschiedlicher Methoden zur Überarbeitung eigener und fremder Texte (Feedback geben und annehmen)
+- – Argumentierendes Schreiben als Ausdruck persönlicher Meinungen und Haltungen5, 7
+- – Argumentierendes und analytisches Schreiben, auch auf materialgestützter Basis7
+3. Klasse:
+**Kompetenzbereich Zuhören und Sprechen**
+Die Schülerinnen und Schüler können
+- – Inhalte aus multimedialen Beiträgen erschließen und analysieren, dabei Absichten und Emotionen reflektieren und Schlüsse daraus ziehen.
+- – ihr Repertoire verbaler und nonverbaler Mittel erweitern und unter Berücksichtigung unterschiedlicher sprachlicher Register (Standard- und Bildungssprache) adäquat einsetzen.7
+- – aus verschiedenen Quellen6 gezielt Informationen einholen, thematisch aufbereiten und medial unterstützt4, 6 mündlich präsentieren sowie diskutieren.
+Anwendungsbereiche
+- – Strategien des Zuhörens und der Gesprächsführung
+- – Eine dem sprachlichen Niveau entsprechende Auseinandersetzung mit altersadäquaten analogen und digitalen, multimedialen Texten (ua. fiktionale und pragmatische Texte sowie Filme in Ganzfassung oder Ausschnitten)9
+- – Angeleitete und spontane Partner- und Gruppengespräche
+- – Einfache und zunehmend komplexer werdende Formen der Argumentation.2, 7
+- – Unterschiedliche Präsentationsformen
+**Kompetenzbereich Lesen**
+Die Schülerinnen und Schüler können
+- – wesentliche Informationen durch bewussten Einsatz geeigneter Strategien aus unterschiedlichen Texten und Textformaten entnehmen, strukturieren und mit eigenem Wissen verknüpfen.
+- – eigene Leseinteressen vertiefen, literarische Gattungen unterscheiden, fiktionale Texte verstehen und im Hinblick auf die eigene Lebens- und Erfahrungswelt3, 7, 9 reflektieren.
+- – Absichten und Ziele in der Gestaltung von medialen Beiträgen6 erkennen und einschätzen, Informationssysteme gezielt nutzen und mit digitalen Kommunikationsmedien und Gemeinschaftsforen kritisch umgehen.4, 6
+Anwendungsbereiche
+- – Übungen zur Förderung von analogen und digitalen Lesefertigkeiten sowie Leseverständnis
+- – Eine dem sprachlichen Niveau entsprechende Auseinandersetzung mit altersadäquaten analogen und digitalen, multimedialen Texten (ua. fiktionale und pragmatische Texte in Ganzfassung oder Ausschnitten), auch zu übergreifenden Themen.
+- – Einsatz von angemessenen Lesestrategien
+- – Reflexion fiktionaler und pragmatischer, linearer und nichtlinearer Texte (auch zu übergreifenden Themen)
+- – Analyse der Kennzeichen, Gestaltung und Wirkung multimedialer und multimodaler Texte
+- – Vergleich von Informations- und Kommunikationssystemen (Quellenkritik).7
+- – Recherchekompetenz
+**Kompetenzbereich Schreiben**
+Die Schülerinnen und Schüler können
+- – Erlebnisse, Erfahrungen und Gedanken unter Vorgabe textgestaltender Elemente und sprachlicher Register verschriftlichen, auch in Form von kreativen Texten und aus unterschiedlichen Perspektiven.
+- – schriftlich informieren und argumentieren, auch auf materialgestützter Basis.2
+- – mit Hilfe von Textverarbeitungsprogrammen und Formatvorgaben unter Berücksichtigung des Urheberrechts multimediale Texte gestalten und optimieren.4, 6
+Anwendungsbereiche Schreiben
+- – Übungen zur Verbesserung der Schreibfertigkeit
+- – Eine dem sprachlichen Niveau entsprechende Verwendung unterschiedlicher Textmuster und Schreibhandlungen zur Produktion analoger und digitaler Texte
+- – Freies (auch kreatives) bzw. materialgestütztes Schreiben
+- – Berücksichtigung der Phasen eines Schreibprozesses (Planen, Verfassen, Überarbeiten)
+- – Einsatz unterschiedlicher Methoden zur Überarbeitung eigener und fremder Texte (Feedback geben und annehmen)
+- – Argumentierendes Schreiben als Ausdruck persönlicher Meinungen und Haltungen5, 7
+- – Argumentierendes und analytisches Schreiben, auch auf materialgestützter Basis7
+4. Klasse:
+**Kompetenzbereich Zuhören und Sprechen**
+Die Schülerinnen und Schüler können
+- – in unterschiedlichen Beiträgen, im direkten Kontakt oder über Medien vermittelt6, Mehrdeutigkeiten und nicht explizit genannte Inhalte erschließen und interpretieren, dabei Absichten und Emotionen reflektieren und situationsbezogen Schlüsse daraus ziehen.2, 7
+- – ihr Repertoire verbaler und nonverbaler Mittel erweitern und unter Berücksichtigung unterschiedlicher sprachlicher Register (Standard- und Bildungssprache) adäquat einsetzen, auch in Hinblick auf eine berufliche Zukunft.
+- – aus bewusst gewählten Quellen Informationen6, 7 gezielt herausfiltern, thematisch aufbereiten und unter Anwendung entsprechender Visualisierungsmethoden4, 6 mündlich präsentieren.
+Anwendungsbereiche
+- – Strategien des Zuhörens und der Gesprächsführung
+- – Eine dem sprachlichen Niveau entsprechende Auseinandersetzung mit altersadäquaten analogen und digitalen, multimedialen Texten (ua. fiktionale und pragmatische Texte sowie Filme in Ganzfassung oder Ausschnitten)
+- – Angeleitete und spontane Partner- und Gruppengespräche
+- – Einfache und zunehmend komplexer werdende Formen der Argumentation.2, 7
+- – Unterschiedliche Präsentationsformen
+**Kompetenzbereich Lesen**
+Die Schülerinnen und Schüler können
+- – Inhalt, Form und Sprache pragmatischer und fiktionaler multimodaler Texte und Medien erschließen und relevante Entstehungszusammenhänge erfassen
+- – die Aufbereitung und Gestaltung von Themen und Inhalten medialer Beiträge erkennen und vergleichen und dabei Informationssysteme4, 6, 7 differenziert und kritisch nutzen.
+Anwendungsbereiche
+- – Übungen zur Förderung von analogen und digitalen Lesefertigkeiten sowie Leseverständnis
+- – Eine dem sprachlichen Niveau entsprechende Auseinandersetzung mit altersadäquaten analogen und digitalen, multimedialen Texten (ua. fiktionale und pragmatische Texte in Ganzfassung oder Ausschnitten), auch zu übergreifenden Themen.
+- – Einsatz von angemessenen Lesestrategien
+- – Reflexion fiktionaler und pragmatischer, linearer und nichtlinearer Texte (auch zu übergreifenden Themen)
+- – Analyse der Kennzeichen, Gestaltung und Wirkung multimedialer und multimodaler Texte
+- – Vergleich von Informations- und Kommunikationssystemen (Quellenkritik).7
+- – Recherchekompetenz
+**Kompetenzbereich Schreiben**
+Die Schülerinnen und Schüler können
+- – unterschiedliche Impulse und Vorlagen für eigene pragmatische und kreative Schreibprozesse nutzen.
+- – Argumente formulieren und gemäß den englischen Schreibkonventionen strukturieren.
+- – zu strittigen Sachverhalten, unter Einbeziehung differenzierter Quellen, argumentierend schreiben.2, 7
+- – Textverarbeitungsprogramme zur Gestaltung umfangreicherer multimedialer Texte, auch im Team, nutzen.4, 7
+Anwendungsbereiche Schreiben
+- – Übungen zur Verbesserung der Schreibfertigkeit
+- – Eine dem sprachlichen Niveau entsprechende Verwendung unterschiedlicher Textmuster und Schreibhandlungen zur Produktion analoger und digitaler Texte
+- – Freies (auch kreatives) bzw. materialgestütztes Schreiben
+- – Berücksichtigung der Phasen eines Schreibprozesses (Planen, Verfassen, Überarbeiten)
+- – Einsatz unterschiedlicher Methoden zur Überarbeitung eigener und fremder Texte (Feedback geben und annehmen)
+- – Argumentierendes Schreiben als Ausdruck persönlicher Meinungen und Haltungen5, 7
+- – Argumentierendes und analytisches Schreiben, auch auf materialgestützter Basis7
 | 1Bildungs-, Berufs- und Lebensorientierung | 2Entrepreneurship Education | 3Gesundheitsförderung |
 | 4Informatische Bildung | 5Interkulturelle Bildung | 6Medienbildung |
 | 7Politische Bildung | 8Reflexive Geschlechterpädagogik und Gleichstellung | 9Sexualpädagogik |
