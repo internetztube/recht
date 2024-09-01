@@ -734,3 +734,4 @@ Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland
 - 2. Wahrnehmung der Aufgaben des Qualitätsmanagements auf Schulebene (Qualitätsinitiative Berufsbildung- QIBB, Schulqualität Allgemeinbildung – SQA) im Sinne des § 6 des Bundesgesetzes über die Einrichtung von Bildungsdirektionen in den Ländern (Bildungsdirektionen-Einrichtungsgesetz – BD-EG), BGBl. I Nr. 138/2017
 - 3. Fachkoordination im Sinne des § 54a Abs. 1 lit. b SchUG
 - 4. Koordination an Mittelschulen (§ 59b Abs. 1a Z 2 GehG)
+- 5. organisatorische Koordinierung der Deutschförderklassen an Schulen der Primarstufe für jeweils eine Deutschförderklasse
