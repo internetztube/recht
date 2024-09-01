@@ -13,13 +13,13 @@ language_status: "official"
 # Namensänderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40192582","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 1","id":"NOR40257127","since":"2024-09-01","amended_by":"BGBl. I Nr. 160/2023"} -->
 
 **Antrag auf Namensänderung**
 § 1. (1) Eine Änderung des Namens (§ 38 Abs. 2 PStG 2013) ist auf Antrag zu bewilligen, wenn ein Grund im Sinn des § 2 vorliegt, § 3 der Bewilligung nicht entgegensteht und die Namensänderung betrifft
 - 1. einen österreichischen Staatsbürger;
 - 2. einen Staatenlosen oder eine Person ungeklärter Staatsangehörigkeit, wenn sie ihren gewöhnlichen Aufenthalt im Inland haben;
-- 3. einen Flüchtling im Sinn der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955 und des Protokolls über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 78/1974, wenn er seinen Wohnsitz, mangels eines solchen seinen gewöhnlichen Aufenthalt im Inland hat.
+- 3. eine Person, die Flüchtling im Sinne der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955, und des Protokolls über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 78/1974, ist oder deren Beziehungen zu ihrem Heimatstaat aus vergleichbar schwerwiegenden Gründen abgebrochen sind, wenn sie ihren Wohnsitz, mangels eines solchen ihren gewöhnlichen Aufenthalt im Inland hat.
 (2) Der Antragsteller muss – außer in den Fällen der Abs. 3 und 4 – entscheidungsfähig sein. Die Entscheidungsfähigkeit wird bei mündigen Minderjährigen vermutet.
 (3) Den Antrag einer nicht entscheidungsfähigen minderjährigen Person hat die mit der Pflege und Erziehung betraute Person (der Erziehungsberechtigte) einzubringen.
 (4) Der Antrag einer volljährigen nicht entscheidungsfähigen Person ist durch ihren gesetzlichen Vertreter einzubringen und zu bewilligen, wenn dies zur Wahrung ihres Wohles erforderlich ist. Gibt die vertretene Person zu erkennen, dass sie die vom gesetzlichen Vertreter angestrebte Namensänderung ablehnt, so hat sie zu unterbleiben, es sei denn, ihr Wohl wäre sonst erheblich gefährdet.
