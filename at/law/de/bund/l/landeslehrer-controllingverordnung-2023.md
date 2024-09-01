@@ -83,13 +83,13 @@ Abweichend davon ist die Zahl der Stunden jener Datensätze, in denen im Datenfe
 - 5. Die Summe der Planstellenbereiche des allgemein bildenden Schulwesens bzw. des berufsbildenden Schulwesens ist um jene Zahl an Vollbeschäftigungsäquivalenten zu vermindern, deren Kostenersatz nicht auf Grund des § 4 FAG 2017 erfolgt, ausgenommen die Subvention zum Personalaufwand von Privatschulen, deren Kosten gemäß § 19 Abs. 2 Privatschulgesetz, BGBl. Nr. 244/1962, vom Bund getragen werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40253464","since":"2023-06-17"} -->
+<!-- {"label":"§ 7","id":"NOR40253465","since":"2024-09-01"} -->
 
 **Abrechnung der Stellenpläne eines Schuljahres**
 § 7. (1) Die Abrechnung der Stellenpläne eines Schuljahres erfolgt getrennt für allgemein bildende und berufsbildende Pflichtschulen. Abweichungen vom definitiven Stellenplan (§ 5) werden durch Gegenüberstellung der Zahl der im definitiven Stellenplan bewilligten Planstellen aller Planstellenbereiche der allgemein bildenden Pflichtschulen sowie der berufsbildenden Pflichtschulen von der Zahl der gemäß § 6 ermittelten besetzten Planstellen festgestellt.
 (2) Wurden im abgelaufenen Schuljahr über die bewilligten Planstellen hinaus Lehrkräfte beschäftigt, so ist der dem finanziellen Ausgleich unterliegende Betrag wie folgt zu ermitteln:
-- 1. Für jedes den bewilligten Stellenplan übersteigende Vollbeschäftigungsäquivalent sind die Ausgaben einer Jahreswochenstunde der Entlohnungsgruppe l2a2 gemäß § 44 VBG multipliziert mit 23 zuzüglich der mit zwölf multiplizierten monatlichen Bildungszulage, der durch zwei geteilten Zulage gemäß § 44b Abs. 1 Z 3 VBG, der Sonderzahlungen und der Dienstgeberbeiträge anzusetzen.
-(Anm.: Z 1a tritt mit 1. September 2024 in Kraft)
+(Anm.: Z 1 mit Ablauf des 31. August 2024 außer Kraft getreten)
+- 1a. Für jedes den bewilligten Stellenplan übersteigende Vollbeschäftigungsäquivalent ist das Jahresentgelt einer vollbeschäftigten Vertragslehrperson im Pädagogischen Dienst der Entlohnungsstufe 1 gemäß § 18 Abs. 1 LVG zuzüglich der mit 66 multiplizierten Fächervergütung gemäß § 22 Abs. 2 Z 1 LVG, der Sonderzahlungen und der Dienstgeberbeiträge anzusetzen.
 - 2. Die Zahl der Planstellen, um welche der gemäß § 6 ermittelte Wert die gemäß § 5 bewilligte Zahl überschreitet, wird mit dem gemäß Z 1 ermittelten Betrag multipliziert.
 (3) Stellt der Bund eine Überschreitung des Stellenplanes durch ein Bundesland fest, so hat er dies dem betreffenden Bundesland mitzuteilen und es aufzufordern, binnen zwei Wochen Stellung zu beziehen. Der Bund ist verpflichtet, sich binnen weiterer zwei Wochen zu der Stellungnahme des Landes zu äußern.
 
