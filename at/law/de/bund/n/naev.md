@@ -24,13 +24,13 @@ language_status: "official"
 (2) Soweit der Antragsteller dazu in der Lage ist, soll der Antrag auch die Familiennamen, die Vornamen und die Wohnanschrift von Parteien im Sinne des § 8 Abs. 1 Z 2 NÄG enthalten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40157567","since":"2013-11-01","amended_by":"BGBl. II Nr. 322/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40258477","since":"2024-09-01","amended_by":"BGBl. II Nr. 417/2023"} -->
 
 **Beilagen zum Antrag**
 § 2. (1) Dem Antrag sind beizulegen
 - 1. die Geburtsurkunde des Antragstellers;
 - 2. die Heiratsurkunde oder Partnerschaftsurkunde des Antragstellers, wenn er zur Zeit der Antragstellung verheiratet ist oder in einer eingetragenen Partnerschaft lebt;
-- 3. der Nachweis, daß der Antragsteller die österreichische Staatsbürgerschaft besitzt oder daß ihm die Rechtsstellung eines Flüchtlings im Sinn der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955, und des Protokolls über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 78/1974, zukommt, oder die Glaubhaftmachung seiner Staatenlosigkeit oder ungeklärten Staatsangehörigkeit;
+- 3. der Nachweis, daß der Antragsteller die österreichische Staatsbürgerschaft besitzt oder daß ihm die Rechtsstellung eines Flüchtlings im Sinn der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955, und des Protokolls über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 78/1974, zukommt oder dass dessen Beziehungen zu seinem Heimatstaat aus vergleichbar schwerwiegenden Gründen abgebrochen sind, oder die Glaubhaftmachung seiner Staatenlosigkeit oder ungeklärten Staatsangehörigkeit;
 - 4. der Nachweis des Hauptwohnsitzes bei Wohnsitz im Ausland;
 - 5. der Nachweis der Vertretungsbefugnis, wenn der Antrag durch den gesetzlichen Vertreter eingebracht wird.
 (2) Die Behörde hat die Vorlage weiterer Nachweise zu verlangen, wenn dies zur Feststellung des maßgebenden Sachverhaltes erforderlich ist. Von der Vorlage von Nachweisen ist abzusehen, wenn diese durch Einschau in der Behörde zur Verfügung stehende Register erzielt werden können.
