@@ -958,11 +958,26 @@ Die Bestimmungen des § 36 Abs. 2 Z 1 und 1a sowie Abs. 3 bleiben unberührt. Di
 (2) Der Schüler ist über Auftrag des Schulleiters, eines Abteilungsvorstandes, eines Fachvorstandes oder eines Lehrers verpflichtet, vorsätzlich durch ihn herbeigeführte Beschädigungen oder Beschmutzungen der Schulliegenschaft und schulischer Einrichtungen zu beseitigen, sofern dies zumutbar ist.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40150912","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 44","id":"NOR40256598","since":"2024-09-01","amended_by":"BGBl. I Nr. 140/2023"} -->
 
-**Gestaltung des Schullebens und Qualitätssicherung**
-§ 44. (1) Der zuständige Bundesminister hat durch Verordnung die näheren Vorschriften über das Verhalten der Schüler in der Schule, bei Schulveranstaltungen (§ 13) und bei schulbezogenen Veranstaltungen (§ 13a), über Maßnahmen zur Sicherheit der Schüler in der Schule, bei Schulveranstaltungen und bei schulbezogenen Veranstaltungen sowie zur Ermöglichung eines ordnungsgemäßen Schulbetriebes auf Grund dieses Abschnittes und unter Bedachtnahme auf das Alter der Schüler, die Schulart sowie die der Schule obliegenden Aufgaben zu erlassen. Das Schulforum (§ 63a) bzw. der Schulgemeinschaftsausschuß (§ 64) kann darüber hinaus, soweit es die besonderen Verhältnisse erfordern, eine Hausordnung erlassen; sie ist der zuständigen Schulbehörde zur Kenntnis zu bringen und durch Anschlag in der Schule kundzumachen. In der Hausordnung können je nach der Aufgabe der Schule (Schulart, Schulform), dem Alter der Schüler sowie nach den sonstigen Voraussetzungen am Standort (zB Zusammensetzung der Klasse, schulautonome Profilbildung, Beteiligung an Projekten bzw. Schulpartnerschaften, regionale Gegebenheiten) schuleigene Verhaltensvereinbarungen für Schüler, Lehrer und Erziehungsberechtigte als Schulgemeinschaft und Maßnahmen zur Förderung der Schulqualität festgelegt werden, wobei das Einvernehmen aller Schulpartner anzustreben ist. Die Hausordnung einer Privatschule darf deren besondere Zielsetzung nicht beeinträchtigen.
+**Gestaltung des Schullebens, Sicherheit in der Schule einschließlich Kinderschutz und Qualitätssicherung**
+§ 44. (1) Der zuständige Bundesminister hat durch Verordnung die näheren Vorschriften über das Verhalten, über Maßnahmen zur Sicherheit einschließlich Kinderschutz und zur Ermöglichung eines ordnungsgemäßen Schul- und Unterrichtsbetriebes in der Schule, bei Unterricht außerhalb einer für schulische Zwecke gewidmeten Liegenschaft (dislozierter Unterricht), bei Schulveranstaltungen (§ 13) und bei schulbezogenen Veranstaltungen (§ 13a), zu erlassen. Das Schulforum (§ 63a) bzw. der Schulgemeinschaftsausschuß (§ 64) kann darüber hinaus, soweit es die besonderen Verhältnisse erfordern, eine Hausordnung erlassen; sie ist der zuständigen Schulbehörde zur Kenntnis zu bringen und durch Anschlag in der Schule kundzumachen. In der Hausordnung können je nach der Aufgabe der Schule (Schulart, Schulform), dem Alter der Schüler sowie nach den sonstigen Voraussetzungen am Standort (zB Zusammensetzung der Klasse, schulautonome Profilbildung, Beteiligung an Projekten bzw. Schulpartnerschaften, regionale Gegebenheiten) schuleigene Verhaltensvereinbarungen für Schüler, Lehrer und Erziehungsberechtigte als Schulgemeinschaft und Maßnahmen zur Förderung der Schulqualität festgelegt werden, wobei das Einvernehmen aller Schulpartner anzustreben ist. Die Hausordnung einer Privatschule darf deren besondere Zielsetzung nicht beeinträchtigen.
 (2) Der Vertrag über die Aufnahme in die Privatschule (§ 5 Abs. 6) kann über das Verhalten der Schüler in der Schule und bei Schulveranstaltungen, über Maßnahmen zur Sicherheit der Schüler in der Schule und bei Schulveranstaltungen sowie zur Ermöglichung eines ordnungsgemäßen Schulbetriebes Vorschriften enthalten, die von der gemäß Abs. 1 zu erlassenden Verordnung des zuständigen Bundesministers abweichen oder sie ergänzen. Solche Ergänzungen oder Abweichungen sind der zuständigen Schulbehörde zur Kenntnis zu bringen.
+(3) Die Verordnung des Bundesministers gemäß Abs. 1 hat jedenfalls
+- 1. eine allgemeine Verhaltensrichtlinie für alle sich in der Schule, bei Schulveranstaltungen und schulbezogenen Veranstaltungen aufhaltenden Personen und Folgen bei Verstößen gegen diese festzulegen,
+- 2. ein verpflichtendes, in einem partnerschaftlichen Prozess zu erarbeitendes, Kinderschutzkonzept vorzusehen,
+- 3. die Berechtigung von Personen zum Aufenthalt in der Schule festzulegen,
+- 4. die Pflichten der Schülerinnen und Schüler während des Aufenthalts in der Schule, bei der Teilnahme an Schulveranstaltungen und schulbezogenen Veranstaltungen festzulegen,
+- 5. auf die Bestimmungen dieses Abschnittes Bedacht zu nehmen,
+- 6. die Schulart und
+- 7. das Alter der Schülerinnen und Schüler zu beachten.
+(4) Das Kinderschutzkonzept gemäß Abs. 3 Z 2 muss jedenfalls
+- 1. Maßnahmen zum Schutz der Schülerinnen und Schüler vor physischer, psychischer und sexualisierter Gewalt,
+- 2. Regelungen über ein Kinderschutzteam,
+- 3. eine Risikoanalyse über mögliche Beeinträchtigungen des Schutzes im Sinne der Z 1 unter besonderer Berücksichtigung des örtlichen Umfeldes der Schule und der Informations- und Kommunikationstechnologie,
+- 4. Regelungen über den Umgang mit möglichen Beeinträchtigungen des Schutzes im Sinne der Z 1, insbesondere zur Anbringung von Sachverhalten, und
+- 5. für die regelmäßig durchzuführende Evaluierung eine Frist, die höchstens drei Schuljahre betragen darf
+enthalten.
 
 ## § 44a
 <!-- {"label":"§ 44a","id":"NOR40196956","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
