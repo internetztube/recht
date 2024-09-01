@@ -1957,11 +1957,11 @@ vorzunehmen. Die Beauftragung darf im Bedarfsfall bis zu 320 weitere Lehrveranst
 (9) Die zuständige Bundesministerin oder der zuständige Bundesminister kann die Aufgaben der Hochschullehrpersonen, die unter Berücksichtigung der wissenschaftlich-berufsfeldbezogenen Lehre und Forschung an der Schulentwicklung mitwirken und gemäß § 48g Abs. 2 Z 6 im Rahmen der Begleitung von Schulentwicklungsprozessen tätig sind sowie zur Qualitätsentwicklung von Schulen beitragen, durch Verordnung festlegen. Weiters kann die zuständige Bundesministerin oder der zuständige Bundesminister für die an der Schulentwicklung mitwirkenden Hochschullehrpersonen spezifische Qualifikationsanforderungen durch Verordnung festlegen.
 
 ## § 48i
-<!-- {"label":"§ 48i","id":"NOR40139730","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+<!-- {"label":"§ 48i","id":"NOR40265681","since":"2024-09-01","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Institutsleitung**
 § 48i. (1) Für die Vertragshochschullehrperson, die mit der Leitung eines Institutes einer Pädagogischen Hochschule betraut ist, ist eine Festlegung gemäß § 48h Abs. 1 bis 5 nicht vorzunehmen. Diese Vertragshochschullehrperson hat neben der Leitung des Instituts im gemäß Organisationsplan festgelegten Wirkungsbereich des Instituts nach Festlegungen des Rektorates Aufgaben im Sinne des § 48g Abs. 2 Z 3 bis 6 wahrzunehmen.
-(2) Einer Vertragshochschullehrperson gemäß Abs. 1 dürfen mit ihrer Zustimmung bis zu 192 Lehrveranstaltungsstunden, allenfalls unter Anwendung des § 48h Abs. 4, übertragen werden.
+(2) Einer Vertragshochschullehrperson gemäß Abs. 1 dürfen mit ihrer Zustimmung Aufgaben in der wissenschaftlich-berufsfeldbezogenen Forschung im Sinne des § 48g Abs. 2 Z 2 und bis zu 192 Lehrveranstaltungsstunden, allenfalls unter Anwendung des § 48h Abs. 4, übertragen werden.
 
 ## § 48j
 <!-- {"label":"§ 48j","id":"NOR40139731","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
@@ -3657,7 +3657,7 @@ aufweisen.
 - 5. Berufspraxis gemäß Anlage 1 Z 24.1 Abs. 3 BDG 1979.
 
 ## § 90e
-<!-- {"label":"§ 90e","id":"NOR40257864","since":"2024-01-01","amended_by":"BGBl. I Nr. 166/2023"} -->
+<!-- {"label":"§ 90e","id":"NOR40265691","since":"2024-09-01","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für Schul- und Unterrichtspraktika im Entlohnungsschema I L**
 § 90e. (1) Das Monatsentgelt der Vertragslehrer des Entlohnungsschemas I L beträgt:
@@ -3690,8 +3690,9 @@ aufweisen.
 - 2. die Vergütung für Kustodiate und Nebenleistungen nach den §§ 61b, 61d und 61e Abs. 1 Z 2 und 3 und Abs. 2 Z 2 bis 4,
 - 3. die Vergütung für die schulpraktische Ausbildung nach § 62 und die Vergütung für Mentorinnen und Mentoren gemäß § 63,
 - 4. die Abgeltung für mehrtägige Schulveranstaltungen nach § 63a,
-- 5. die Abgeltungen im Zusammenhang mit abschließenden Prüfungen nach § 63b und
-- 6. die Abgeltung für die individuelle Lernbegleitung nach § 63c
+- 5. die Abgeltungen im Zusammenhang mit abschließenden Prüfungen nach § 63b,
+- 6. die Abgeltung für die individuelle Lernbegleitung nach § 63c und
+- 7. die Abgeltung für organisatorische Koordinierung in Deutschförderklassen nach § 63e GehG
 des Gehaltsgesetzes 1956.
 (5) Kindergärtnerinnen und Horterzieherinnen der Entlohnungsgruppe l 2b 1 sowie Erzieher der Entlohnungsgruppe l 2b 1, die
   - 1. a) eine Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) oder eine Befähigungsprüfung für Erzieher oder
@@ -4285,7 +4286,7 @@ ist mit Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kul
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40265700","since":"2023-12-29","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 100","id":"NOR40265701","since":"2024-09-01","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
@@ -4857,10 +4858,11 @@ Der Nachweis der Kenntnisse ist durch positiv abgelegte Prüfungen und/oder posi
 (9) Die Zuordnungsvoraussetzungen für die Verwendung an den den Pädagogischen Hochschulen eingegliederten Praxisschulen werden weiters durch den Erwerb eines auf einem Lehramts-Bachelorgrad aufbauenden und der Verwendung entsprechenden Erweiterungsstudiums im Ausmaß von mindestens 60 ECTSAnrechnungspunkten gemäß § 65 HG bzw. § 38d HG oder § 87 Abs. 1 UG bzw. § 54c UG erfüllt.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40197780","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"Anl. 3","id":"NOR40265698","since":"2024-09-01","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Anlage 3 zu § 40a**
 - 1. Verwaltung von Lehrmittelsammlungen im Sinne des § 52 SchUG
 - 2. Wahrnehmung der Aufgaben des Qualitätsmanagements auf Schulebene (Qualitätsinitiative Berufsbildung- QIBB, Schulqualität Allgemeinbildung – SQA) im Sinne des § 6 des Bundesgesetzes über die Einrichtung von Bildungsdirektionen in den Ländern (Bildungsdirektionen-Einrichtungsgesetz – BD-EG), BGBl. I Nr. 138/2017
 - 3. Fachkoordination im Sinne des § 54a Abs. 1 lit. b SchUG
-- 4. Studienkoordination im Sinne des § 52 Schulunterrichtsgesetz für Berufstätige, Kollegs und Vorbereitungslehrgänge – SchUG-BVK, BGBl. I Nr. 33/1997, für jeweils 18 zu betreuende Studierende.
+- 4. Studienkoordination im Sinne des § 52 Schulunterrichtsgesetz für Berufstätige, Kollegs und Vorbereitungslehrgänge – SchUG-BVK, BGBl. I Nr. 33/1997, für jeweils 18 zu betreuende Studierende
+- 5. organisatorische Koordinierung der Deutschförderklassen an Schulen der Primarstufe für jeweils eine Deutschförderklasse
