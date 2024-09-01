@@ -1268,12 +1268,13 @@ für 2026: 26,87 €)
 § 73. Der Versicherungsfall der Mutterschaft umfaßt die Schwangerschaft, die Entbindung und die sich daraus ergebenden Folgen, soweit diese Folgen nicht als Versicherungsfall der Krankheit anzusehen sind.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40211595","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 74","id":"NOR40262642","since":"2024-09-01","amended_by":"BGBl. I Nr. 65/2024"} -->
 
 **Anspruchsberechtigte auf Leistungen aus dem Versicherungsfall der Mutterschaft**
 § 74. (1) Anspruch auf die Leistungen aus dem Versicherungsfall der Mutterschaft (§ 52 Z 3) haben die Versicherten sowie bei Zutreffen der Voraussetzungen für die Anspruchsberechtigung nach § 56 die dort genannten weiblichen Angehörigen.
 (2) Die Leistungen aus dem Versicherungsfall der Mutterschaft sind der Ehegattin eines Versicherten auch nach der Auflösung der Ehe durch Tod des Versicherten, Aufhebung, Scheidung oder Nichtigerklärung zu gewähren, wenn die Entbindung vor dem Ablauf des 302. Tages nach der Auflösung der Ehe stattfindet.
 (3) Ergibt sich bei der Anwendung des Abs. 2, daß ein Anspruch auf die Leistungen im Falle der Mutterschaft gegen die Versicherungsanstalt und einen anderen Versicherungsträger begründet ist, so werden diese Leistungen nur einmal gewährt. Leistungspflichtig ist der Versicherungsträger, der zuerst in Anspruch genommen wird. Das gleiche gilt, wenn bei der Anwendung des Abs. 2 ein Anspruch gegen die Versicherungsanstalt mehrfach begründet ist, mit der Maßgabe, daß bei Geldleistungen die höhere Leistung gebührt.
+(4) Hebammenbeistand nach § 76 ist über die Bestimmungen des § 73 hinaus zu gewähren, wenn eine Fehlgeburt nach Vollendung der 18. Schwangerschaftswoche eintritt.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40264451","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
