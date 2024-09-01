@@ -231,13 +231,14 @@ language_status: "official"
 (2) Der Wirkungskreis in Angelegenheiten der Einziehung gerichtlicher Verwahrnisse nach dem Verwahrungs- und Einziehungsgesetz (VerwEinzG), BGBl. I Nr. 111/2010 Art. 36, umfasst die Einziehung von Verwahrnissen, deren Wert 10 000 Euro nicht übersteigt, und die damit zusammenhängenden Verfügungen nach dem genannten Bundesgesetz.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12033914","since":"1986-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40263291","since":"2024-09-01","amended_by":"BGBl. I Nr. 91/2024"} -->
 
 **Wirkungskreis in Grundbuchs- und Schiffsregistersachen**
 § 21. (1) Der Wirkungskreis in Grundbuchssachen umfaßt:
 - 1. die Geschäfte des Grundbuchsverfahrens sowie der gerichtlichen Hinterlegung und Einreihung von Urkunden über Rechte an nichtverbücherten Liegenschaften und an Bauwerken;
 - 2. im Verfahren zur Anlegung und zur Ergänzung des Grundbuches die Verfassung der Verzeichnisse über die Grundstücke und Personen, die Anfertigung des Entwurfes der Grundbuchseinlagen, die Verfassung der Grundbuchseinlagen auf Grund der Entwürfe, die Entgegennahme und die Erledigung von Einwendungen gegen die Entwürfe der Grundbuchseinlagen und von Anmeldungen und Widersprüchen im Richtigstellungsverfahren, sofern die Berichtigung von Schreibfehlern oder anderen offenbaren Unrichtigkeiten begehrt wird.
 (2) Der Wirkungskreis in Schiffsregistersachen umfaßt die Geschäfte des Seeschiffahrts-, Binnenschiffahrts- und Schiffbauregisters.
+(3) Dem Richter bleibt die Erledigung von Anträgen nach § 6b GUG vorbehalten.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40258424","since":"2024-01-01","amended_by":"BGBl. I Nr. 179/2023"} -->
