@@ -1590,12 +1590,13 @@ für 2026: 26,87 €)
 (3) Der Versicherungsträger als Krankenversicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 ist anzuwenden.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40264419","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 97","id":"NOR40264418","since":"2024-09-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Leistungen aus dem Versicherungsfall der Mutterschaft**
 § 97. (1) Der Versicherungsfall der Mutterschaft umfasst den nach seinem Eintritt (§ 76 Z 2) liegenden Zeitraum der Schwangerschaft, die Entbindung und die sich daraus ergebenden Folgen, soweit diese Folgen nicht als Versicherungsfall der Krankheit anzusehen sind.
 (2) Die Leistungen aus dem Versicherungsfall der Mutterschaft gemäß Abs. 4 bis 7 gebühren auch für die im § 78 Abs. 2 genannten Angehörigen und für die gemäß § 78 Abs. 7 in der Satzung den Angehörigen gleichgestellten Personen.
 (3) Die Leistungen im Falle der Mutterschaft für die Ehegattin eines Versicherten werden auch nach der Auflösung der Ehe durch Tod des Versicherten, Aufhebung oder Scheidung gewährt, wenn die Entbindung vor dem Ablauf des 302. Tages nach der Auflösung der Ehe stattfindet.
+(3a) Hebammenbeistand nach Abs. 4 ist über die Bestimmungen des Abs. 1 hinaus zu gewähren, wenn eine Fehlgeburt nach Vollendung der 18. Schwangerschaftswoche eintritt.
 (4) Ärztlicher Beistand, Hebammenbeistand und Beistand durch Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die eine Spezialisierung in Kinder- und Jugendlichenpflege nach § 17 Abs. 2 Z 1 GuKG haben, werden in entsprechender Anwendung der §§ 84, 85 und 88 gewährt.
 (5) Heilmittel und Heilbehelfe werden in entsprechender Anwendung der §§ 86 bis 88 gewährt.
 (6) Als freiwillige Leistungen können vom Versicherungsträger auch Behelfe zur Mutter- und Säuglingspflege (Windeln, Einschlagtücher, wasserundurchlässige Einlagen, Hautpuder und dergleichen) beigestellt werden.
