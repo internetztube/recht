@@ -46,7 +46,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (14) § 20c VBG ist auf Landesvertragslehrpersonen mit der Maßgabe anzuwenden, dass während der Wiedereingliederungsteilzeit die regelmäßige Wochendienstzeit 30vH der Lehrverpflichtung nicht unterschreiten darf, wobei eine Werteinheit 1,2 Wochenstunden entspricht. Im Anwendungsbereich des § 8 Abs. 8 steht hinsichtlich der Heranziehung einer Landesvertragslehrperson zur anteiligen Supplierverpflichtung (gemäß § 23 Abs. 4) § 20c Abs. 3 VBG nicht entgegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40249804","since":"2023-09-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40265397","since":"2024-09-01","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Zuordnung**
 § 3. (1) Für Vertragsbedienstete im Pädagogischen Dienst (Landesvertragslehrpersonen) ist die Entlohnungsgruppe pd vorgesehen.
@@ -67,6 +67,9 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 - 3. die Absolvierung einer ergänzenden pädagogisch-didaktischen Ausbildung im Ausmaß von
   - a) 60 ECTS-Anrechnungspunkten bei Abschluss eines Hochschulstudiums gemäß Z 1.12 bzw. § 235 BDG 1979 oder
   - b) 90 ECTS-Anrechnungspunkten bei Abschluss eines Hochschulstudiums gemäß Z 1.12a BDG 1979.
+(3b) Für die Verwendung im Bereich der Volksschulen werden die Zuordnungserfordernisse überdies erfüllt:
+- 1. Für den Bereich der Musikerziehung durch eine für die unterrichtliche Verwendung fachlich geeignete abgeschlossene Hochschulbildung gemäß Z 1.12 der Anlage 1 bzw. § 235 BDG 1979 gemeinsam mit einem Erweiterungsstudium für den Bereich der Volksschulpädagogik über mindestens 60 ECTS-Anrechnungspunkte gemäß § 38b Hochschulgesetz 2005 oder § 54a Universitätsgesetz.
+- 2. Für den Unterrichtsgegenstand Religion durch eine abgeschlossene Hochschulbildung gemäß Z 1.12 oder Z 1.12a der Anlage 1 bzw. § 235 BDG 1979 gemeinsam mit der Absolvierung einer ergänzenden pädagogisch-didaktischen Ausbildung im Umfang von mindestens 90 ECTS-Anrechnungspunkten.
 (4) Die Nichterfüllung des Bachelorstudiums gemäß Abs. 2b Z 1 oder der ergänzenden pädagogisch-didaktischen Ausbildung gemäß Abs. 3 Z 3 und Abs. 3a Z 3 steht einer Einreihung in die Entlohnungsgruppe pd nicht entgegen, wenn die Landesvertragslehrperson sich verpflichtet, diese ergänzende Lehramtsausbildung bzw. diese pädagogisch-didaktische Ausbildung innerhalb von acht Jahren berufsbegleitend zu absolvieren.
 (5) Vom Bundesministerium für Bildung, Wissenschaft und Forschung ist gemeinsam mit den Bildungsdirektionen eine Zertifizierungskommission zur Überprüfung der pädagogischen Eignung von Bewerberinnen und Bewerbern gemäß Abs. 3 und 3a einzurichten. Der Zertifizierungskommission, die in Senate untergliedert werden kann, haben vier Mitglieder anzugehören. Bei Bedarf kann die Mitgliederanzahl auf sechs Mitglieder erhöht werden. In beiden Fällen haben der Kommission jeweils 50% weibliche Mitglieder anzugehören. Bei einer angestrebten Verwendung in einem allgemeinbildenden Unterrichtsgegenstand hat die sich um eine Anstellung gemäß Abs. 3 oder 3a bewerbende Landesvertragslehrperson als zusätzliches Anstellungserfordernis spätestens bis zum Auswahlverfahren den von der Zertifizierungskommission ausgestellten Nachweis über die pädagogische Eignung für den Lehrberuf vorzulegen. Hat die Bewerberin oder der Bewerber diesen Nachweis noch nicht erhalten, dann nimmt sie oder er am Auswahlverfahren vorläufig weiter teil.
 (6) Das Erfordernis der Berufspraxis gemäß Abs. 2b Z 2, Abs. 3 Z 2 und Abs. 3a Z 2 wird durch eine berufliche Tätigkeit erfüllt, für die die abgeschlossene Hochschulbildung eine geeignete Qualifikation dargestellt hat. Kann das Hochschulstudium berufsbegleitend absolviert werden, wird das Erfordernis der Berufspraxis durch eine berufliche Tätigkeit erfüllt, für die die Berufsausbildung eine geeignete Qualifikation dargestellt hat. Bei Verwendungen in der Allgemeinbildung können bis zu zwei Jahre der geforderten Berufspraxis auch durch eine lehramtliche Verwendung erfüllt werden.
@@ -521,7 +524,7 @@ Auf die Achtjahresfrist ist § 32 Abs. 3 VBG sinngemäß anzuwenden.
 (4) Die Kündigungsfirst beträgt für beide Teile einen Monat und hat mit dem Ablauf eines Kalendermonates zu enden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40249809","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 26","id":"NOR40265410","since":"2024-09-01","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **3. Abschnitt**
 **Übergangsbestimmungen**
@@ -555,7 +558,7 @@ sowie § 22 Abs. 2 bis 4 des Landeslehrer-Dienstrechtsgesetzes anzuwenden sind,
 - n) bezüglich
   - aa) der Bestellung von ständigen Stellvertreterinnen oder Stellvertretern der Leiterinnen oder Leiter von Berufsschulen § 52 Abs. 11 und 12,
   - bb) der Betrauung mit der Leitung von Pflichtschulen § 27 Abs. 2 oder mit der ständigen Stellvertretung der Leiterinnen oder Leiter von Berufsschulen § 27 Abs. 4 zweiter Satz und
-  - cc) der Vertretung einer oder eines an der Ausübung seiner Dienstpflichten verhinderten Schulleiterin oder Schulleiters bzw. Direktorin-Stellvertreterin oder Direktorin-Stellvertreters oder Direktor-Stellvertreterin oder Direktor-Stellvertreters an Berufsschulen für einen längstens zweimonatigen Zeitraum § 27 Abs. 1, 1a, 3 und 4
+  - cc) der Vertretung einer oder eines an der Ausübung seiner Dienstpflichten verhinderten Schulleiterin oder Schulleiters bzw. Direktorin-Stellvertreterin oder Direktorin-Stellvertreters oder Direktor-Stellvertreterin oder Direktor-Stellvertreters an Berufsschulen für einen längstens zweimonatigen Zeitraum § 27 Abs. 1, 3 und 4
 des Landeslehrer-Dienstrechtsgesetzes anzuwenden sind,
 - o) bezüglich der Dienstzulage der betrauten Schulleiterin oder des betrauten Schulleiters § 59 des Gehaltsgesetzes 1956 und bezüglich der Dienstzulage der Direktorin-Stellvertreterin oder des Direktorin-Stellvertreters oder der Direktor-Stellvertreterin oder des Direktor-Stellvertreters an Berufsschulen § 58 Abs. 1 Z 2 des Gehaltsgesetzes 1956 auch auf Landesvertragslehrpersonen des Entlohnungsschemas II L anzuwenden ist; für die Ermittlung der Dienstzulage ist dabei die für die Gehaltsstufen 1 bis 8 jeweils vorgesehene Dienstzulage zu Grunde zu legen,
 - p) Landesvertragslehrpersonen der Entlohnungsgruppe l 2a 2, die mit der Leitung von Pflichtschulen betraut sind (lit. n sublit. bb), abweichend von § 90e Abs. 2 VBG die Dienstzulage gemäß § 106 Abs. 2 Z 10 des Landeslehrer-Dienstrechtsgesetzes mit der Maßgabe, dass an die Stelle der jeweiligen Gehaltsstufe die entsprechende Entlohnungsstufe tritt, gebührt. Für die Ermittlung der Dienstzulage von Landesvertragslehrpersonen des Entlohnungsschemas II L ist dabei lit. o zweiter Halbsatz sinngemäß anzuwenden,
@@ -724,7 +727,7 @@ Anm. 1: In Art. 7 der Novelle BGBl. I Nr. 205/2022 findet sich keine spezielle A
 Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV, so hat der Bundeskanzler den Zeitpunkt des Wirksamwerdens des Austritts im Bundesgesetzblatt kundzumachen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40230381","since":"2020-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"Anl. 1","id":"NOR40267086","since":"2024-09-01","amended_by":"BGBl. I Nr. 155/2024"} -->
 
 **Anlage zu § 8**
 - 1. Verwaltung von Lehrmittelsammlungen im Sinne des § 52 SchUG
