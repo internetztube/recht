@@ -1608,10 +1608,11 @@ für 2026: 26,87 €)
 (3) Der Versicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 gilt entsprechend.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40264399","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 102","id":"NOR40264398","since":"2024-09-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Leistungen aus dem Versicherungsfall der Mutterschaft**
 § 102. (1) Der Versicherungsfall der Mutterschaft umfaßt den nach seinem Eintritt (§ 80 Z 3) liegenden Zeitraum der Schwangerschaft, die Entbindung und die sich daraus ergebenden Folgen, soweit diese Folgen nicht als Versicherungsfall der Krankheit anzusehen sind.
+(1a) Hebammenbeistand nach Abs. 2 ist über die Bestimmungen des Abs. 1 hinaus zu gewähren, wenn eine Fehlgeburt nach Vollendung der 18. Schwangerschaftswoche eintritt.
 (2) Ärztlicher Beistand, Hebammenbeistand und Beistand durch Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die eine Spezialisierung in Kinder- und Jugendlichenpflege nach § 17 Abs. 2 Z 1 GuKG haben, sind als Pflichtleistungen in sinngemäßer Anwendung des § 91 zu gewähren.
 (3) Heilmittel und Heilbehelfe sind in sinngemäßer Anwendung der Bestimmungen der §§ 92 und 93 zu gewähren.
 (4) Für die Entbindung ist Pflege in einer Krankenanstalt für längstens zehn Tage in sinngemäßer Anwendung der Bestimmungen der §§ 95 bis 98 zu gewähren.
