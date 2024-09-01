@@ -621,7 +621,7 @@ ab 1.9.2026: 1151 Euro)
 **Nachweise**
 § 48. (1) Studierende, die in den ersten beiden Semestern, in denen sie zu einem Studium zugelassen waren, in den ersten beiden Semestern eines Masterstudiums oder in den ersten beiden Semestern eines Doktoratsstudiums Studienbeihilfe bezogen haben, sind verpflichtet, spätestens in der auf das zweite Semester folgenden Antragsfrist (§ 39 Abs. 2) Nachweise über ihren Studienerfolg vorzulegen. Dies gilt auch für Studierende, die erstmals im zweiten Semester Studienbeihilfe bezogen haben.
 (2) Die Nachweise gemäß Abs. 1 müssen zum Ausschluss der Rückzahlungsverpflichtung wenigstens das halbe Stundenausmaß jener Nachweise umfassen, die für den weiteren Bezug von Studienbeihilfe gefordert werden.
-(3) Studierende, die im ersten Semester Studienbeihilfe bezogen haben und danach nicht weiter inskribieren oder das Studium nicht unmittelbar fortsetzen, haben zum Ausschluss der Rückzahlungsverpflichtung in der auf das erste Semester folgenden Antragsfrist (§ 39 Abs. 2) Studiennachweise über Prüfungen und Lehrveranstaltungen aus Pflicht- und Wahlfächern ihres Studiums im Umfang von sieben ECTS-Punkten oder vier Semesterstunden vorzulegen.
+(3) Studierende, die im ersten Semester Studienbeihilfe bezogen haben und danach nicht unmittelbar weiter studieren, haben zum Ausschluss der Rückzahlungsverpflichtung in der auf das erste Semester folgenden Antragsfrist (§ 39 Abs. 2) Studiennachweise über Prüfungen und Lehrveranstaltungen aus Pflicht- und Wahlfächern ihres Studiums im Umfang von sieben ECTS-Punkten vorzulegen.
 (4) Bezieher von Studienbeihilfe haben der Studienbeihilfenbehörde binnen zwei Wochen nach Kenntnis jeden Sachverhalt zu melden, der ein Ruhen, eine Verminderung oder ein Erlöschen ihres Anspruches auf Studienbeihilfe zur Folge hat.
 
 ## § 49
@@ -644,7 +644,7 @@ ab 1.9.2026: 1151 Euro)
 - 4. die letzte in den Studienvorschriften vorgesehene Prüfung seines Studiums, für das er Studienbeihilfe bezieht, abgelegt hat.
 (2) Der Anspruch auf Studienbeihilfe erlischt mit dem Ende des letzten Monats jenes Semesters (halben Ausbildungsjahres),
 - 1. mit dem die Anspruchsdauer für den Studienabschnitt endet, sofern nicht innerhalb der Antragsfrist des folgenden Semesters der Studienabschnitt abgeschlossen wird;
-- 2. für das der Studierende keinen Studiennachweis gemäß § 20 Abs. 1 Z 2 vorgelegt hat oder
+- 2. für das der Studierende keinen Studiennachweis gemäß § 20 Abs. 1 Z 2, 4, 4a, 5 und 6 vorgelegt hat oder
 - 3. nach dem der Studierende ein anderes Studium aufnimmt; dies gilt auch für den Wechsel der in § 3 genannten Einrichtungen; das Erlöschen tritt nicht ein, wenn die Voraussetzungen für den Anspruch auf Studienbeihilfe zum Zeitpunkt des Studienwechsels vorliegen.
 (3) Bei Studierenden eines Bachelorstudiums erlischt der Anspruch gemäß Abs. 1 Z 4 nicht, wenn
 - 1. für ein unmittelbar anschließendes Masterstudium Studienbeihilfe bezogen wird und
@@ -796,7 +796,7 @@ Studierende haben
 (2) Mobilitätsstipendien werden von der Studienbeihilfenbehörde nach Richtlinien der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung zuerkannt.
 (3) Voraussetzung für die Gewährung ist, dass die Studierenden, die ein Mobilitätsstipendium beantragen, für diesen Zeitraum noch keine andere Förderung nach diesem Bundesgesetz beantragt haben.
 (4) Die sonstigen Voraussetzungen entsprechen jenen für die Studienbeihilfe (§§ 6 bis 24).
-(5) Die Berechnung und die Zuerkennung der Mobilitätsstipendien erfolgen nach den Bestimmungen der §§ 26 bis 51 mit der Maßgabe, dass generell von einem erhöhten Grundbetrag der Studienbeihilfe gemäß § 26 Abs. 2 auszugehen ist und andere Ausbildungsförderungen anzurechnen sind. Die Zuerkennung erfolgt im Wege der Privatwirtschaftsverwaltung.
+(5) Die Berechnung und die Zuerkennung der Mobilitätsstipendien erfolgen nach den Bestimmungen der §§ 26 bis 51 mit der Maßgabe, dass generell von einem erhöhten Grundbetrag der Studienbeihilfe gemäß § 26 Abs. 2 auszugehen ist und andere Ausbildungsförderungen anzurechnen sind. Die Zuerkennung erfolgt im Wege der Privatwirtschaftsverwaltung. § 39 Abs. 7 ist sinngemäß anzuwenden, wobei für den Zeitpunkt der Wirksamkeit der Abänderung die Antragsfrist des Wintersemesters gemäß § 39 Abs. 2 maßgeblich ist.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40244293","since":"2022-09-01","amended_by":"BGBl. I Nr. 75/2022"} -->
@@ -1008,7 +1008,7 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (42) Wurde aufgrund einer zumutbaren Eigenleistung die errechnete Studienbeihilfe für die Studienjahre 2019/20 und 2020/21 gekürzt, ist nach der abschließenden Berechnung gemäß § 49 Abs. 3 der Differenzbetrag der ausbezahlten Studienbeihilfe zu einer sich nunmehr ergebenden höheren Studienbeihilfe von der Studienbeihilfenbehörde an den Studierenden auszubezahlen.
 (43) Studierende, denen eine Studienbeihilfe für das Sommersemester 2022 und das Wintersemester 2022/23 bewilligt wurde, erhalten ab 1. September 2022 eine Studienbeihilfe in der nach den §§ 26 bis 32 in der Fassung BGBl. I Nr. 75/2022 zu berechnenden Höhe, ohne dass es eines eigenen Antrags bedarf.
 (44) In den Studienjahren 2022/23 und 2023/24 gelten für den Nachweis des Selbsterhalts die Voraussetzungen gemäß § 27 in der am 31. August 2022 geltenden Fassung.
-(Anm.: Abs. 45 tritt mit 1.9.2024 in Kraft)
+(45) Für den Nachweis des Studienerfolges bei Studien, denen keine ECTS-Punkte zugeordnet sind, entsprechen einer Semesterstunde zwei ECTS-Punkte.
 (46) Der Faktor, um den gemäß § 27 Abs. 3 der errechnete Jahresbetrag der Studienbeihilfe zu erhöhen ist, reduziert sich jährlich mit 1. September, erstmals am 1. September 2023, um zwei Prozentpunkte. Bis zu seinem vollständigen Auslaufen ist die durch die jährliche Reduktion bewirkte Verminderung der Höchstbeihilfensätze durch eine entsprechende Erhöhung der Beträge gemäß § 26 Abs. 1, 2, 5, 6 und 7 im Zuge der jährlichen Betragsfestsetzung gemäß § 32a auszugleichen.
 
 ## § 76
