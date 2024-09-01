@@ -48,7 +48,7 @@ als nach Abs. 2 vorzeitig entlassen, so wird der entsprechende Wehrdienst unmitt
 (6) Soldaten, die Auslandseinsatzpräsenzdienst leisten, haben Anspruch auf Dienstfreistellung nach § 45 WG 2001.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40218214","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
+<!-- {"label":"§ 4","id":"NOR40262490","since":"2024-09-01","amended_by":"BGBl. I Nr. 77/2024"} -->
 
 **Besoldung**
 § 4. (1) Auf Soldaten, die Auslandseinsatzpräsenzdienst leisten, sind ausschließlich folgende Bestimmungen des Heeresgebührengesetzes 2001 (HGG 2001), BGBl. I Nr. 31/2001, anzuwenden:
@@ -63,7 +63,7 @@ als nach Abs. 2 vorzeitig entlassen, so wird der entsprechende Wehrdienst unmitt
 (2) Soldaten, die Auslandseinsatzpräsenzdienst leisten, gebührt für die Dauer dieses Präsenzdienstes eine Geldleistung, die gebildet wird aus
 - 1. dem Grundbetrag und
 - 2. der Auslandseinsatzzulage.
-(3) Der Bundesminister für Landesverteidigung hat die Höhe des für einen Kalendermonat gebührenden Grundbetrages für die einzelnen Dienstgrade in Hundertsätzen des Gehaltes vergleichbarer Militärpersonen nach dem Gehaltsgesetz 1956 (GehG), BGBl. Nr. 54, nach den jeweiligen militärischen Erfordernissen durch Verordnung festzusetzen.
+(3) Der Bundesminister für Landesverteidigung hat die Höhe des für einen Kalendermonat gebührenden Grundbetrages für die einzelnen Dienstgrade den militärischen Erfordernissen entsprechend durch Verordnung festzusetzen. Die Höhe dieser Geldleistung ist in Hundertsätzen des Referenzbetrages nach § 3 Abs. 4 des Gehaltsgesetzes 1956 (GehG), BGBl. Nr. 54/1956, zu bemessen. Dabei sind für den niedrigsten Dienstgrad mindestens 68 und für den höchsten Dienstgrad höchstens 270 Hundertsätze des Referenzbetrages vorzusehen.
 (4) Die Auslandseinsatzzulage gebührt unter Anwendung des Auslandszulagen- und hilfeleistungsesetzes (AZHG), BGBl. I Nr. 66/1999, mit der Maßgabe, dass Anspruchsberechtigte mit dem Dienstgrad Rekrut in die Zulagengruppe 1 nach § 3 Abs. 2 AZHG einzureihen sind.
 
 ## § 5
@@ -110,11 +110,11 @@ als nach Abs. 2 vorzeitig entlassen, so wird der entsprechende Wehrdienst unmitt
 (4) Bei der Ausübung und Durchsetzung der Befugnisse nach Abs. 2 sind jedenfalls die §§ 3 bis 5 und 16 bis 19 des Militärbefugnisgesetzes (MBG), BGBl. I Nr. 86/2000, betreffend allgemeine Grundsätze und Maßnahmen zur Befugnisausübung einschließlich des Verhältnismäßigkeitsgrundsatzes anzuwenden. Dabei dürfen die §§ 18 Abs. 5 und 19 Abs. 5 MBG betreffend Sonderregelungen im Einsatz nur dann angewendet werden, wenn dies nach den völkerrechtlichen Regelungen für den jeweiligen Auslandseinsatz zulässig ist. Jegliche Befugnisausübung in einem Auslandseinsatz hat nach Maßgabe der Europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten (EMRK), BGBl. Nr. 210/1958, sowie sonstiger völkerrechtlicher Regelungen zu erfolgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40218218","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
+<!-- {"label":"§ 7","id":"NOR40262491","since":"2024-09-01","amended_by":"BGBl. I Nr. 77/2024"} -->
 
 **Zuständigkeiten und verfahrensrechtliche Sonderbestimmungen**
 § 7. (1) Die Zuständigkeit zur Erlassung von Bescheiden nach diesem Bundesgesetz sowie nach dem Wehrgesetz 2001 und dem Heeresgebührengesetz 2001, jeweils im Zusammenhang mit dem Auslandseinsatzpräsenzdienst, obliegt dem Heerespersonalamt.
-(2) Der Bundesminister für Landesverteidigung und die sonstigen mit der Vollziehung dieses Bundesgesetzes betrauten Behörden dürfen zur Wahrnehmung der ihnen jeweils nach diesem Bundesgesetz übertragenen Aufgaben personenbezogene Daten nach § 55a Abs. 1 Z 1 bis 3 und 5 WG 2001 von Personen nach § 1 verarbeiten, sofern die jeweiligen Daten zur Aufgabenerfüllung erforderlich sind.
+(2) Der Bundesminister für Landesverteidigung und die sonstigen mit der Vollziehung dieses Bundesgesetzes betrauten Behörden dürfen zur Wahrnehmung der ihnen jeweils nach diesem Bundesgesetz übertragenen Aufgaben personenbezogene Daten nach § 55a Abs. 1 Z 1 bis 3 und 5 WG 2001 von Personen nach § 1 verarbeiten, sofern die jeweiligen Daten zur Aufgabenerfüllung erforderlich sind. Dies umfasst auch die Übermittlung personenbezogener Daten von Personen, die im Zuständigkeitsbereich des Bundesministers für Landesverteidigung zu einem Auslandseinsatz nach § 1 Z 1 lit. a bis c KSEBVG entsendet werden, an ausländische öffentliche Dienststellen oder internationale Organisationen oder sonstige zwischenstaatliche Einrichtungen, sofern die jeweilige Übermittlung zur Planung oder Vorbereitung oder Durchführung eines Auslandseinsatzes erforderlich ist.
 (3) In Verfahren vor dem Bundesverwaltungsgericht gegen Bescheide nach diesem Bundesgesetz kann der Bundesminister für Landesverteidigung jederzeit an Stelle der belangten Behörde eintreten.
 (4) Gegen Erkenntnisse und Beschlüsse des Bundesverwaltungsgerichtes über Beschwerden gegen Bescheide nach diesem Bundesgesetz steht auch dem Bundesminister für Landesverteidigung das Recht zu, beim Verwaltungsgerichtshof Revision zu erheben.
 
