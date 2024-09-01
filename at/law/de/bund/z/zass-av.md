@@ -287,14 +287,15 @@ Eine positive Beurteilung ist bei den Beurteilungsstufen gemäß Z 1 bis 4 gegeb
 (3) Die Lehrkräfte der Teilprüfungen der kommissionellen Abschlussprüfung haben nach Abschluss der kommissionellen Abschlussprüfung der Prüfungskommission eine Beurteilung für die jeweilige Teilprüfung vorzuschlagen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40156462","since":"2013-10-01"} -->
+<!-- {"label":"§ 23","id":"NOR40262725","since":"2024-09-01","amended_by":"BGBl. II Nr. 164/2024"} -->
 
 **Leistungsbeurteilung im Rahmen der kommissionellen Abschlussprüfung**
-§ 23. (1) Die Prüfungskommission hat den Kompetenzerwerb der/des Kandidaten/-in im Sinne des Qualifikationsprofils gemäß Anlage 2 festzustellen und zu beurteilen. Folgende Beurteilungsstufen sind anzuwenden:
+§ 23. (1) Die Prüfungskommission hat den Kompetenzerwerb des/der Kandidaten/-in im Sinne des Qualifikationsprofils gemäß Anlage 2 festzustellen und zu beurteilen. Folgende Beurteilungsstufen sind anzuwenden:
 - 1. „mit ausgezeichnetem Erfolg bestanden“
-- 2. „bestanden“
-- 3. „nicht bestanden“
-Eine positive Beurteilung ist bei den Beurteilungsstufen gemäß Z 1 und 2 gegeben.
+- 2. „mit gutem Erfolg bestanden“
+- 3. „bestanden“
+- 4. „nicht bestanden“
+Eine positive Beurteilung ist bei den Beurteilungsstufen gemäß Z 1 bis 3 gegeben.
 (2) Voraussetzung für die Beurteilung „mit ausgezeichnetem Erfolg bestanden“ ist, dass von allen Lehrkräften eine positive Beurteilung und von mindestens zwei Lehrkräften für die Beurteilung der jeweiligen Teilprüfung „mit ausgezeichnetem Erfolg bestanden“ vorgeschlagen worden ist. Zusätzliche Teilprüfungen gemäß § 18 Abs. 3 schließen die Beurteilung „mit ausgezeichnetem Erfolg bestanden“ aus.
 
 ## § 24
