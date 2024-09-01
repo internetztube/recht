@@ -269,16 +269,17 @@ wenn das überwiegende Ausmaß der Studienzeitüberschreitung auf die genannten 
 (Anm.: Abs. 10 aufgehoben durch BGBl. I Nr. 47/2008)
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40181987","since":"2016-09-01","amended_by":"BGBl. I Nr. 54/2016"} -->
+<!-- {"label":"§ 20","id":"NOR40244266","since":"2024-09-01","amended_by":"BGBl. I Nr. 75/2022"} -->
 
 **Studienerfolg an Universitäten, Theologischen Lehranstalten und Fachhochschulen**
 § 20. (1) Studierende an Universitäten, Theologischen Lehranstalten und Fachhochschulen erbringen den Nachweis eines günstigen Studienerfolges
 - 1. in den ersten beiden Semestern durch die Zulassung als ordentliche Studierende;
-- 2. nach den ersten beiden Semestern insgesamt und nach den ersten beiden Semestern jeder Studienrichtung durch Zeugnisse über erfolgreich absolvierte Lehrveranstaltungen und Prüfungen aus Pflicht- und Wahlfächern im Ausmaß von 30 ECTS-Punkten oder 14 Semesterstunden; der Nachweis des günstigen Studienerfolges ist auch schon nach Abschluss des ersten Semesters einer Studienrichtung möglich; bei einem Studienwechsel nach dem ersten Semester kann der Studienerfolg auch je zur Hälfte aus den beiden Studienrichtungen nachgewiesen werden;
+- 2. nach den ersten beiden Semestern insgesamt und nach den ersten beiden Semestern jeder Studienrichtung durch Zeugnisse über erfolgreich absolvierte Lehrveranstaltungen und Prüfungen aus Pflicht- und Wahlfächern im Ausmaß von 30 ECTS-Punkten; der Nachweis des günstigen Studienerfolges ist auch schon nach Abschluss des ersten Semesters einer Studienrichtung möglich; bei einem Studienwechsel nach dem ersten Semester kann der Studienerfolg auch je zur Hälfte aus den beiden Studienrichtungen nachgewiesen werden;
 - 3. nach jedem Studienabschnitt durch die Ablegung der Diplomprüfung;
-- 4. nach dem sechsten Semester jeder Studienrichtung, die nicht in Studienabschnitte gegliedert ist oder deren vorgesehene Studienzeit im ersten Studienabschnitt mindestens sechs Semester umfasst, durch Zeugnisse über erfolgreich absolvierte Lehrveranstaltungen und Prüfungen aus Pflicht- und Wahlfächern im Ausmaß von 90 ECTS-Punkten oder 42 Semesterstunden;
-- 5. abweichend von Z 2 nach dem zweiten Semester eines Masterstudiums im Ausmaß von 20 ECTS-Punkten oder zehn Semesterstunden, nach dem zweiten Semester eines Doktoratsstudiums im Ausmaß von zwölf ECTS-Punkten oder sechs Semesterstunden;
-- 6. abweichend von Z 4 nach dem sechsten Semester eines Doktoratsstudiums durch eine Bestätigung des Dissertationsbetreuers über den erfolgreichen Fortgang der Dissertation.
+- 4. nach dem sechsten Semester jeder Studienrichtung, die nicht in Studienabschnitte gegliedert ist oder deren vorgesehene Studienzeit im ersten Studienabschnitt mindestens sechs Semester umfasst, durch Zeugnisse über erfolgreich absolvierte Lehrveranstaltungen und Prüfungen aus Pflicht- und Wahlfächern im Ausmaß von 90 ECTS-Punkten;
+- 4a. nach dem achten Semester jeder Studienrichtung, die nicht in Studienabschnitte gegliedert ist, durch Zeugnisse über erfolgreich absolvierte Lehrveranstaltungen und Prüfungen aus Pflicht- und Wahlfächern im Ausmaß von 120 ECTS-Punkten;
+- 5. abweichend von Z 2 nach dem zweiten Semester eines Masterstudiums oder eines kombinierten Master- und Doktoratsstudiums im Ausmaß von 20 ECTS-Punkten, nach dem zweiten Semester eines Doktoratsstudiums im Ausmaß von zwölf ECTS-Punkten;
+- 6. abweichend von Z 4 und Z 4a nach dem sechsten und achten Semester eines Doktoratsstudiums und nach dem achten und zehnten Semester eines kombinierten Master- und Doktoratsstudiums durch eine Bestätigung des Dissertationsbetreuers über den erfolgreichen Fortgang der Dissertation.
 (2) Ein günstiger Studienerfolg liegt nicht vor, wenn ein Studierender die erste Diplomprüfung des Studiums, für das Studienbeihilfe beantragt wird, oder eines Vorstudiums nicht innerhalb der zweifachen vorgesehenen Studienzeit zuzüglich eines weiteren Semesters absolviert hat.
 (Anm.: Abs. 3 bis 7 aufgehoben durch BGBl. I Nr. 47/2008)
 
@@ -615,7 +616,7 @@ ab 1.9.2026: 1151 Euro)
 (3) Die Anweisung oder Rückzahlung sämtlicher Leistungen nach dem Studienförderungsgesetz hat im bargeldlosen Zahlungsverkehr zu erfolgen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40244280","since":"2022-09-01","amended_by":"BGBl. I Nr. 75/2022"} -->
+<!-- {"label":"§ 48","id":"NOR40244308","since":"2024-09-01","amended_by":"BGBl. I Nr. 75/2022"} -->
 
 **Nachweise**
 § 48. (1) Studierende, die in den ersten beiden Semestern, in denen sie zu einem Studium zugelassen waren, in den ersten beiden Semestern eines Masterstudiums oder in den ersten beiden Semestern eines Doktoratsstudiums Studienbeihilfe bezogen haben, sind verpflichtet, spätestens in der auf das zweite Semester folgenden Antragsfrist (§ 39 Abs. 2) Nachweise über ihren Studienerfolg vorzulegen. Dies gilt auch für Studierende, die erstmals im zweiten Semester Studienbeihilfe bezogen haben.
@@ -633,7 +634,7 @@ ab 1.9.2026: 1151 Euro)
 (Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 23/1999)
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40244282","since":"2022-09-01","amended_by":"BGBl. I Nr. 75/2022"} -->
+<!-- {"label":"§ 50","id":"NOR40244309","since":"2024-09-01","amended_by":"BGBl. I Nr. 75/2022"} -->
 
 **Erlöschen des Anspruches**
 § 50. (1) Der Anspruch auf Studienbeihilfe erlischt mit Ende des Monats, in dem der Studierende
@@ -789,7 +790,7 @@ Studierende haben
 (2) Sprachstipendien werden von der zuständigen Bundesministerin oder vom zuständigen Bundesminister im Rahmen der Privatwirtschaftsverwaltung in pauschalierter Form zuerkannt.
 
 ## § 56d
-<!-- {"label":"§ 56d","id":"NOR40244292","since":"2022-09-01","amended_by":"BGBl. I Nr. 75/2022"} -->
+<!-- {"label":"§ 56d","id":"NOR40244310","since":"2024-09-01","amended_by":"BGBl. I Nr. 75/2022"} -->
 
 § 56d. (1) Mobilitätsstipendien dienen der Unterstützung von Studien, die zur Gänze an anerkannten postsekundären Bildungseinrichtungen außerhalb Österreichs in Ländern des Europäischen Wirtschaftsraumes, im Vereinigten Königreich Großbritannien und Nordirland oder in der Schweiz betrieben werden.
 (2) Mobilitätsstipendien werden von der Studienbeihilfenbehörde nach Richtlinien der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung zuerkannt.
@@ -957,7 +958,7 @@ Studienunterstützungen (Kostenzuschüsse, Sachzuwendungen) gewähren. Für zwei
 (2) Die durch die Verwaltungsübertretung oder eine gerichtlich strafbare Handlung erlangten Studienbeihilfen oder sonstigen Förderungsmaßnahmen nach diesem Bundesgesetz sind zur Gänze zurückzuzahlen. Allfällige weitere Ansprüche auf Leistungen nach diesem Bundesgesetz gehen für immer verloren.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40247566","since":"2022-11-01","amended_by":"BGBl. I Nr. 174/2022"} -->
+<!-- {"label":"§ 75","id":"NOR40247565","since":"2024-09-01","amended_by":"BGBl. I Nr. 174/2022"} -->
 
 **Übergangsbestimmungen**
 § 75. (1) Für die Beurteilung der sozialen Bedürftigkeit auf Grund von Einkommen in den Kalenderjahren vor 1994 gelten die §§ 9, 10 und 11 Abs. 1 in der bis zum 31. August 1994 geltenden Fassung weiterhin.
