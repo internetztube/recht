@@ -56,12 +56,12 @@ und Antragsteller bevollmächtigten Person unter Angabe des Familien- und Vornam
 (5) Die Begründung des Volksbegehrens samt etwaigen Unterlagen ist dem Antrag anzuschließen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40024248","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
+<!-- {"label":"§ 4","id":"LBG40026857","since":"2024-09-03","amended_by":"LGBl. Nr. 53/2024"} -->
 
 **§ 4**
 **Antragslisten**
 (1) Die Bürgerinnen und Bürger haben sich bei Unterzeichnung des Antrages (§ 3 Abs. 2) eigenhändig unter Angabe ihres Familien- und Vornamens, des Geburtsdatums und ihrer Wohnadresse in Antragslisten (Muster Anlage 1) einzutragen. Die Antragslisten sind laufend zu nummerieren.
-(2) Den Antragslisten ist für jede Antragstellerin und jeden Antragsteller eine Bestätigung der Gemeinde anzuschließen, dass die Antragstellerin oder der Antragsteller in der Landes-Wählerevidenz eingetragen und zur Wahl des Landtages wahlberechtigt ist (Muster Anlage 2). Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Bestätigung genannte Person vor der zur Führung der Landes-Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zB Reisepass, Personalausweis, Führerschein, Postausweis und dgl.) nachgewiesen hat, der Antragstext der Bestätigung die Bezeichnung des Volksbegehrens enthält und die eigenhändige Unterschrift der in der Bestätigung genannten Person entweder vor der Gemeindebehörde geleistet wurde oder gerichtlich oder notariell beglaubigt ist. Liegen die genannten Voraussetzungen vor, so haben die Gemeinden solche Bestätigungen auf Verlangen unverzüglich auszustellen. Die Bestätigung ist nur gültig, wenn sie nicht vor dem 1. Jänner des der Antragstellung vorangegangenen Jahres erteilt worden ist.
+(2) Den Antragslisten ist für jede Antragstellerin und jeden Antragsteller eine Bestätigung der Gemeinde anzuschließen, dass die Antragstellerin oder der Antragsteller in der Landes-Wählerevidenz eingetragen und zur Wahl des Landtages wahlberechtigt ist (Muster Anlage 2). Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Bestätigung genannte Person vor der zur Führung der Landes-Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zB Reisepass, Personalausweis, Führerschein udgl.) nachgewiesen hat, der Antragstext der Bestätigung die Bezeichnung des Volksbegehrens enthält und die eigenhändige Unterschrift der in der Bestätigung genannten Person vor der Gemeindebehörde geleistet wurde. Liegen die genannten Voraussetzungen vor, so haben die Gemeinden solche Bestätigungen auf Verlangen unverzüglich auszustellen. Die Bestätigung ist nur gültig, wenn sie nicht vor dem 1. Jänner des der Antragstellung vorangegangenen Jahres erteilt worden ist.
 (3) Jede Antragstellerin oder jeder Antragsteller darf sich nur einmal in den Antragslisten eintragen.
 
 ## § 5
@@ -251,8 +251,15 @@ Die Bestimmungen der §§ 88 bis 91 LTWO 1995 über Fristen, Notmaßnahmen, Wahl
 **Verweisungen auf Landesgesetze**
 Sofern in diesem Gesetz auf andere Landesgesetze verwiesen wird, so sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
+## § 24b
+<!-- {"label":"§ 24b","id":"LBG40026869","since":"2024-09-03","amended_by":"LGBl. Nr. 53/2024"} -->
+
+**§ 24b**
+**Sprachliche Gleichbehandlung**
+Geschlechtsspezifische Bezeichnungen und Formulierungen in diesem Gesetz beziehen sich immer auf alle Geschlechter. Wenn Funktionen nach diesem Gesetz von Personen anderen Geschlechts ausgeübt werden, so kann die jeweilige Form der Bezeichnung, die für die entsprechende Funktion vorgesehen ist, verwendet werden.
+
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40024253","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
+<!-- {"label":"§ 25","id":"LBG40026858","since":"2024-09-03","amended_by":"LGBl. Nr. 53/2024"} -->
 
 **§ 25**
 **Inkrafttreten**
@@ -260,6 +267,7 @@ Sofern in diesem Gesetz auf andere Landesgesetze verwiesen wird, so sind diese i
 (2) § 1 Abs. 3 und 4 in der Fassung des Gesetzes LGBl. Nr. 64/2014 treten mit Beginn der XXI. Gesetzgebungsperiode des Landtages in Kraft.
 (3) § 2a in der Fassung des Gesetzes LGBl. Nr. 40/2018 tritt mit 25. Mai 2018 in Kraft.
 (4) §§ 2, 4 Abs. 2, § 10 Abs. 3, § 13 Abs. 2, §§ 23 und 24 sowie die Anlagen 1 und 4 in der Fassung des Gesetzes LGBl. Nr. 90/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(5) § 4 Abs. 2 und § 24b sowie die Anlage 4 in der Fassung des Gesetzes LGBl. Nr. 53/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40024254","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
@@ -277,6 +285,6 @@ Sofern in diesem Gesetz auf andere Landesgesetze verwiesen wird, so sind diese i
 **Anlage 3**
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"LBG40024256","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
+<!-- {"label":"Anl. 4","id":"LBG40026859","since":"2024-09-03","amended_by":"LGBl. Nr. 53/2024"} -->
 
 **Anlage 4**

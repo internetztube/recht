@@ -59,12 +59,12 @@ Der Beschluß der Landesregierung auf Durchführung einer Volksbefragung ist unv
 (3) Bevollmächtigte oder Bevollmächtigter kann jede Person sein, die in der Landes-Wählerevidenz einer Gemeinde des Landes eingetragen und zum Landtag wahlberechtigt ist, auch wenn sie den Antrag nicht unterzeichnet hat. Hat die oder der Bevollmächtigte den Antrag nicht unterzeichnet, so ist dem Antrag eine Bestätigung der zur Führung der Landes-Wählerevidenz berufenen Gemeinde anzuschließen, dass sie oder er in der Landes-Wählerevidenz eingetragen und zum Landtag wahlberechtigt ist. Ist die oder der Bevollmächtigte an der Ausübung seiner Funktion verhindert, so geht diese für die Dauer der Verhinderung auf eine Stellvertreterin oder einen Stellvertreter über. Die Reihenfolge der Stellvertretung entspricht der Reihenfolge der Eintragung in den Antragslisten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40024232","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
+<!-- {"label":"§ 5","id":"LBG40026860","since":"2024-09-03","amended_by":"LGBl. Nr. 53/2024"} -->
 
 **§ 5**
 **Antragslisten**
 (1) Bürgerinnen und Bürger haben sich bei Unterzeichnung des Antrages (§ 4 Absatz 1) eigenhändig unter Angabe ihres Familien- und Vornamens, des Geburtsdatums und ihrer Wohnadresse in Antragslisten (Muster Anlage 1) einzutragen. Die Antragslisten sind fortlaufend zu numerieren.
-(2) Den Antragslisten ist für jede Antragstellerin und jeden Antragsteller eine Bestätigung der Gemeinde anzuschließen, dass die Antragstellerin oder der Antragsteller in der Landes-Wählerevidenz eingetragen und zur Wahl des Landtages wahlberechtigt ist (Muster Anlage 2). Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Bestätigung genannte Person vor der zur Führung der Landes-Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zB Reisepass, Personalausweis, Führerschein, Postausweis und dgl.) nachgewiesen hat, der Antragstext der Bestätigung die Angaben über den Antrag auf Volksbefragung (die Nummer der Antragsliste und die fortlaufende Zahl der Antragsliste) enthält und die eigenhändige Unterschrift der in der Bestätigung genannten Person entweder vor der Gemeindebehörde geleistet wurde oder gerichtlich oder notariell beglaubigt ist. Liegen die genannten Voraussetzungen vor, so haben die Gemeinden solche Bestätigungen auf Verlangen unverzüglich auszustellen.
+(2) Den Antragslisten ist für jede Antragstellerin und jeden Antragsteller eine Bestätigung der Gemeinde anzuschließen, dass die Antragstellerin oder der Antragsteller in der Landes-Wählerevidenz eingetragen und zur Wahl des Landtages wahlberechtigt ist (Muster Anlage 2). Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Bestätigung genannte Person vor der zur Führung der Landes-Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zB Reisepass, Personalausweis, Führerschein udgl.) nachgewiesen hat, der Antragstext der Bestätigung die Angaben über den Antrag auf Volksbefragung (die Nummer der Antragsliste und die fortlaufende Zahl der Antragsliste) enthält und die eigenhändige Unterschrift der in der Bestätigung genannten Person vor der Gemeindebehörde geleistet wurde. Liegen die genannten Voraussetzungen vor, so haben die Gemeinden solche Bestätigungen auf Verlangen unverzüglich auszustellen.
 (3) Jede Antragstellerin oder jeder Antragsteller darf sich nur einmal in den Antragslisten eintragen.
 
 ## § 6
@@ -254,8 +254,15 @@ Die Bestimmungen der §§ 88 bis 91 LTWO 1995 über Fristen, Notmaßnahmen, Wahl
 **Verweisungen auf Landesgesetze**
 Sofern in diesem Gesetz auf andere Landesgesetze verwiesen wird, so sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
+## § 22b
+<!-- {"label":"§ 22b","id":"LBG40026870","since":"2024-09-03","amended_by":"LGBl. Nr. 53/2024"} -->
+
+**§ 22b**
+**Sprachliche Gleichbehandlung**
+Geschlechtsspezifische Bezeichnungen und Formulierungen in diesem Gesetz beziehen sich immer auf alle Geschlechter. Wenn Funktionen nach diesem Gesetz von Personen anderen Geschlechts ausgeübt werden, so kann die jeweilige Form der Bezeichnung, die für die entsprechende Funktion vorgesehen ist, verwendet werden.
+
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40024241","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
+<!-- {"label":"§ 23","id":"LBG40026861","since":"2024-09-03","amended_by":"LGBl. Nr. 53/2024"} -->
 
 **§ 23**
 **Inkrafttreten**
@@ -264,6 +271,7 @@ Sofern in diesem Gesetz auf andere Landesgesetze verwiesen wird, so sind diese i
 (3) § 19 in der Fassung des Gesetzes LGBl. Nr. 83/2016 tritt mit 1. Jänner 2017 in Kraft.
 (4) § 2a in der Fassung des Gesetzes LGBl. Nr. 40/2018 tritt mit 25. Mai 2018 in Kraft.
 (5) §§ 2, 5 Abs. 2, § 7 Abs. 1, § 8 Abs. 4, §§ 11, 12a, 13 Abs. 3 Z 1, § 14 Abs. 1, § 15 Abs. 1, §§ 21 und 22 sowie die Anlagen 1, 3, 4 und 5 in der Fassung des Gesetzes LGBl. Nr. 90/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(6) § 5 Abs. 2 und § 22b sowie die Anlagen 3 und 4 in der Fassung des Gesetzes LGBl. Nr. 53/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40024242","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
@@ -276,12 +284,12 @@ Sofern in diesem Gesetz auf andere Landesgesetze verwiesen wird, so sind diese i
 **Anlage 2**
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"LBG40024243","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
+<!-- {"label":"Anl. 3","id":"LBG40026862","since":"2024-09-03","amended_by":"LGBl. Nr. 53/2024"} -->
 
 **Anlage 3**
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"LBG40024245","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
+<!-- {"label":"Anl. 4","id":"LBG40026863","since":"2024-09-03","amended_by":"LGBl. Nr. 53/2024"} -->
 
 **Anlage 4**
 

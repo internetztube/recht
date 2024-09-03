@@ -59,12 +59,12 @@ Der Beschluß des Landtages auf Durchführung einer Volksabstimmung ist von der 
 (4) Wenn Anträge auf Durchführung einer Volksabstimmung über denselben Gesetzesbeschluß unabhängig voneinander von verschiedenen Bürgerinnen und Bürgern eingebracht werden, sind die Unterschriften sämtlicher Anträge zusammenzuzählen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40024218","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
+<!-- {"label":"§ 5","id":"LBG40026865","since":"2024-09-03","amended_by":"LGBl. Nr. 53/2024"} -->
 
 **§ 5**
 **Antragslisten**
 (1) Die Bürgerinnen und Bürger haben sich bei Unterzeichnung des Antrages (§ 4 Abs. 1) eigenhändig unter Angabe ihres Familien- und Vornamens, des Geburtsdatums und ihrer Wohnadresse in Antragslisten (Muster Anlage 1) einzutragen. Die Antragslisten sind fortlaufend zu numerieren.
-(2) Den Antragslisten ist für jede Antragstellerin und jeden Antragsteller eine Bestätigung der Gemeinde anzuschließen, dass die Antragstellerin oder der Antragsteller in der Landes-Wählerevidenz eingetragen und zur Wahl des Landtages wahlberechtigt ist (Muster Anlage 2). Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Bestätigung genannte Person vor der zur Führung der Landes-Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zB Reisepass, Personalausweis, Führerschein, Postausweis und dgl.) nachgewiesen hat, der Antragstext der Bestätigung die Angaben über den Antrag auf Volksabstimmung (die Nummer der Antragsliste und die fortlaufende Zahl der Antragsliste) enthält und die eigenhändige Unterschrift der in der Bestätigung genannten Person entweder vor der Gemeindebehörde geleistet wurde oder gerichtlich oder notariell beglaubigt ist. Liegen die genannten Voraussetzungen vor, so haben die Gemeinden solche Bestätigungen auf Verlangen unverzüglich auszustellen.
+(2) Den Antragslisten ist für jede Antragstellerin und jeden Antragsteller eine Bestätigung der Gemeinde anzuschließen, dass die Antragstellerin oder der Antragsteller in der Landes-Wählerevidenz eingetragen und zur Wahl des Landtages wahlberechtigt ist (Muster Anlage 2). Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Bestätigung genannte Person vor der zur Führung der Landes-Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zB Reisepass, Personalausweis, Führerschein udgl.) nachgewiesen hat, der Antragstext der Bestätigung die Angaben über den Antrag auf Volksabstimmung (die Nummer der Antragsliste und die fortlaufende Zahl der Antragsliste) enthält und die eigenhändige Unterschrift der in der Bestätigung genannten Person vor der Gemeindebehörde geleistet wurde. Liegen die genannten Voraussetzungen vor, so haben die Gemeinden solche Bestätigungen auf Verlangen unverzüglich auszustellen.
 (3) Jede Antragstellerin oder jeder Antragsteller darf sich nur einmal in den Antragslisten eintragen.
 
 ## § 6
@@ -261,8 +261,15 @@ Die Bestimmungen der §§ 88 bis 91 LTWO 1995 über Fristen, Notmaßnahmen, Wahl
 **Verweisungen auf Landesgesetze**
 Sofern in diesem Gesetz auf andere Landesgesetze verwiesen wird, so sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
+## § 24b
+<!-- {"label":"§ 24b","id":"LBG40026864","since":"2024-09-03","amended_by":"LGBl. Nr. 53/2024"} -->
+
+**§ 24b**
+**Sprachliche Gleichbehandlung**
+Geschlechtsspezifische Bezeichnungen und Formulierungen in diesem Gesetz beziehen sich immer auf alle Geschlechter. Wenn Funktionen nach diesem Gesetz von Personen anderen Geschlechts ausgeübt werden, so kann die jeweilige Form der Bezeichnung, die für die entsprechende Funktion vorgesehen ist, verwendet werden.
+
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40024225","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
+<!-- {"label":"§ 25","id":"LBG40026866","since":"2024-09-03","amended_by":"LGBl. Nr. 53/2024"} -->
 
 **§ 25**
 **Inkrafttreten**
@@ -270,6 +277,7 @@ Sofern in diesem Gesetz auf andere Landesgesetze verwiesen wird, so sind diese i
 (2) § 11 Abs. 3 und § 23 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (3) § 2a in der Fassung des Gesetzes LGBl. Nr. 40/2018 tritt mit 25. Mai 2018 in Kraft.
 (4) §§ 2, 5 Abs. 2, § 7 Abs. 1, § 10 Abs. 4, §§ 13, 14a, 17 Abs. 1, §§ 23 und 24 sowie die Anlagen 1, 3, 6 und 7 in der Fassung des Gesetzes LGBl. Nr. 90/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(5) § 5 Abs. 2 und § 24b sowie die Anlagen 3 und 6 in der Fassung des Gesetzes LGBl. Nr. 53/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40024226","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
@@ -282,7 +290,7 @@ Sofern in diesem Gesetz auf andere Landesgesetze verwiesen wird, so sind diese i
 **Anlage 2**
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"LBG40024227","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
+<!-- {"label":"Anl. 3","id":"LBG40026867","since":"2024-09-03","amended_by":"LGBl. Nr. 53/2024"} -->
 
 **Anlage 3**
 
@@ -295,6 +303,11 @@ Sofern in diesem Gesetz auf andere Landesgesetze verwiesen wird, so sind diese i
 <!-- {"label":"Anl. 5","id":"LBG40011942","since":"1982-10-04"} -->
 
 **Anlage 5**
+
+## Anl. 6
+<!-- {"label":"Anl. 6","id":"LBG40026868","since":"2024-09-03","amended_by":"LGBl. Nr. 53/2024"} -->
+
+**Anlage 6**
 
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"LBG40024230","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
