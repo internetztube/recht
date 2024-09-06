@@ -373,12 +373,16 @@ Die Zahl der Schülerinnen und Schüler in einer Klasse einer Polytechnischen Sc
 (2) Die Bestimmungen des § 10 Abs. 4 sind anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40020164","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
+<!-- {"label":"§ 27","id":"LBG40026914","since":"2024-09-06","amended_by":"LGBl. Nr. 55/2024"} -->
 
 **§ 27**
 **Organisationsformen**
 (1) Die Berufsschulen sind als Berufsschulen für einen oder mehrere Lehrberufe zu führen.
-(2) Die Berufsschulen sind - bei gleichem Unterrichtsausmaß - als lehrgangsmäßige Berufsschulen mit einem in jeder Schulstufe mindestens acht - in Schulstufen, die einem halben Jahr des Lehrverhältnisses entsprechen, mindestens vier - Wochen dauernden Unterricht zu führen; die dem halben Jahr des Lehrverhältnisses entsprechende Unterrichtszeit kann auch auf die vorhergehenden Schulstufen aufgeteilt werden.
+(2) Die Berufsschulen sind - bei gleichem Unterrichtsausmaß - zu führen:
+- 1. als ganzjährige Berufsschulen mit mindestens einem vollen Schultag oder mindestens zwei halben Schultagen in der Woche, oder
+- 2. als lehrgangsmäßige Berufsschulen mit einem in jeder Schulstufe mindestens acht - in Schulstufen, die einem halben Jahr des Lehrverhältnisses entsprechen, mindestens vier - Wochen dauernden Unterricht; die dem halben Jahr des Lehrverhältnisses entsprechende Unterrichtszeit kann auch auf die vorhergehenden Schulstufen aufgeteilt werden, oder
+- 3. als saisonmäßige Berufsschulen mit einem auf eine bestimmte Jahreszeit zusammengezogenen Unterricht.
+(2a) Sofern der Unterricht an ganzjährigen Berufsschulen einen Tag in der Woche überschreitet, kann der den einen Tag in der Woche überschreitende Unterricht zur Gänze oder teilweise blockartig geführt werden.
 (3) Eine Unterbrechung des Lehrganges aus Anlaß von Ferien ist zulässig. Durch Verlängerung des Lehrganges ist die volle Gesamtdauer des lehrplanmäßig vorgesehenen Unterrichts anzustreben; keinesfalls darf die im Lehrplan vorgesehene Zahl der Unterrichtsstunden für die jeweilige Schulstufe um mehr als ein Zehntel unterschritten werden.
 (4) Über die Organisationsform gemäß Abs. 1 und 2 entscheidet die Bildungsdirektion nach Anhörung des Schulerhalters.
 
@@ -464,12 +468,12 @@ Es können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schul
 (5) Neben den in Abs. 4 genannten Schulen kommen jene Schulen als für die kroatische oder ungarische Volksgruppe in Betracht, bei denen ein nachhaltiger Bedarf zum Gebrauch der kroatischen oder ungarischen Sprache als Unterrichtssprache oder zu deren Erlernen als Pflichtgegenstand besteht. Hiebei genügt ein Bedarf an einer Klasse für Schulen gemäß § 23 Abs. 2 Z 1 und der Bedarf einer Abteilung für Schulen gemäß § 23 Abs. 2 Z 2. Ab neun Anmeldungen darf eine Klasse und ab fünf Anmeldungen eine Abteilung geführt werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40022926","since":"2020-10-23","amended_by":"LGBl. Nr. 60/2020"} -->
+<!-- {"label":"§ 36","id":"LBG40026915","since":"2024-09-06","amended_by":"LGBl. Nr. 55/2024"} -->
 
 **§ 36**
 **Errichtung öffentlicher Berufsschulen**
 (1) Öffentliche Berufsschulen haben in solcher Zahl und an solchen Orten zu bestehen, daß alle der Berufsschulpflicht unterliegenden Personen eine ihrem Lehrberuf entsprechende Berufsschule bei einem ihnen zumutbaren Schulweg besuchen können.
-(2) Nach Maßgabe des Bedarfes sind öffentliche Berufsschulen (Abs. 1) lehrgangsmäßig, erforderlichenfalls unter Angliederung eines Schülerheimes (§ 37), zu führen als
+(2) Nach Maßgabe des Bedarfes haben öffentliche Berufsschulen entweder als ganzjährige Berufsschulen oder, erforderlichenfalls unter Angliederung eines Schülerheimes (§ 37), als lehrgangsmäßige Berufsschulen oder saisonmäßige Berufsschulen zu bestehen. Sie sind zu führen als
 - 1. selbständige Berufsschulen oder
 - 2. Expositurklassen einer selbständigen Berufsschule.
 (3) Wenn die Voraussetzungen für das Bestehen einer öffentlichen Berufsschule für einen Lehrberuf (eine Lehrberufsgruppe) nicht gegeben sind, können Berufsschulklassen für bestimmte Lehrberufe oder Lehrberufsgruppen einer anderen öffentlichen Berufsschule angeschlossen werden.
@@ -725,35 +729,53 @@ zu treffen.
 (Anm.: entfallen mit LGBl. Nr. 44/2018)
 
 ## § 51
-<!-- {"label":"§ 51","id":"LBG40024840","since":"2022-07-09","amended_by":"LGBl. Nr. 51/2022"} -->
+<!-- {"label":"§ 51","id":"LBG40026916","since":"2024-09-06","amended_by":"LGBl. Nr. 55/2024"} -->
 
 **B. Unterrichtszeit für Berufsschulen**
 **§ 51**
 **Schuljahr**
-(1) Das Schuljahr beginnt grundsätzlich am ersten Montag im September und dauert bis zum Beginn des nächsten Schuljahres. Es besteht aus dem Unterrichtsjahr und den Hauptferien. Das Unterrichtsjahr beginnt mit dem Schuljahr und endet mit dem Beginn der Hauptferien. Die Semesterferien dauern eine Woche und beginnen grundsätzlich am zweiten Montag im Februar.
-(2) Die Bestimmung der Schultage an ganzjährigen Berufsschulen hat darüber hinaus so zu erfolgen, dass unter Berücksichtigung der nach § 48 Abs. 3 bis 5 sowie § 10 Abs. 6 erster Satz Schulzeitgesetz 1985 schulfreien oder schulfrei erklärten Tage sowie der nach § 10 Abs. 8 letzter Satz Schulzeitgesetz 1985 festgelegten Höchstzahl der Unterrichtsstunden an einem Tag, die nach dem Lehrplan vorgesehene Zahl an Unterrichtsstunden für die jeweilige Schulstufe nicht um mehr als ein Zehntel unterschritten wird.
-(3) Ferner kann die Bildungsdirektion in besonderen Fällen zwei weitere Tage durch Verordnung schulfrei erklären.
-(4) Die Bildungsdirektion hat nach Anhörung des Schulerhalters die Dauer der Lehrgänge zu bestimmen. Bei einer Unterbrechung des Lehrganges aus Anlass von Ferien oder aus sonstigen organisatorischen Gründen ist die volle Gesamtdauer des lehrplanmäßig vorgesehenen Unterrichts anzustreben. Wenn die im Lehrplan vorgesehene Zahl an Unterrichtsstunden für die jeweilige Schulstufe um mehr als ein Zehntel durch Ferien, allenfalls im Zusammenhang mit anderen schulfreien Tagen, oder aus sonstigen organisatorischen Gründen unterschritten würde, hat die Bildungsdirektion
-- a) die Einbringung der fehlenden Unterrichtsstunden, abweichend von § 48 Abs. 3 und 5, durch
-  - aa) die Vorverlegung des Beginns des Schuljahres auf den ersten Werktag im September für alle oder einzelne Lehrberufe,
-  - bb) die Erklärung des Dienstags nach Ostern sowie nach Pfingsten zu Schultagen,
-  - cc) die Verlegung der Semesterferien sowie des Endes des Unterrichtsjahres um höchstens fünf Schultage sowie
-  - dd) die Erhöhung der Zahl der Unterrichtsstunden an einzelnen Schultagen bis zur Höchstzahl der Unterrichtsstunden gemäß § 10 Abs. 8 Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018, oder
-- b) die Verlängerung der Lehrgänge
-anzuordnen.
-(5) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen oder aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen kann für die unumgänglich notwendige Zeit von der Bildungsdirektion durch Verordnung ein IKT-gestützter Unterricht ohne physische Anwesenheit in der Schule angeordnet werden. Wenn die Verordnung dieser Unterrichtsform nicht möglich oder aufgrund der Unterrichts- und Erziehungssituation der Schüler nicht zweckmäßig ist, kann die unumgänglich notwendige Zeit für schulfrei erklärt werden. Beträgt die Zahl der schulfrei erklärten Tage mehr als vier, so hat die Bildungsdirektion die Einbringung der hiedurch entfallenden Schulzeit durch Verringerung der in § 48 Abs. 3 und 5 vorgesehenen schulfreien Tage - mit Ausnahme der in § 48 Abs. 5 lit. a genannten Tage, des 24. und 31. Dezembers und der letzten drei Tage der Karwoche - anzuordnen. Ist die Zahl der schulfrei erklärten Tage geringer, so kann die Bildungsdirektion eine derartige Verordnung erlassen. Die Einbringung ist von der Bildungsdirektion jedenfalls zu verordnen, wenn die im Lehrplan vorgesehene Zahl der Unterrichtsstunden für eine Schulstufe um mehr als ein Zehntel unterschritten werden würde. Durch die Anordnung der Einbringung von Schulzeit dürfen die Hauptferien um nicht mehr als zwei Wochen verkürzt werden.
+(1) Das Schuljahr besteht aus dem Unterrichtsjahr und den Hauptferien.
+(2) Das Schuljahr beginnt grundsätzlich am ersten Montag im September und dauert bis zum Beginn des nächsten Schuljahres.
 
 ## § 52
-<!-- {"label":"§ 52","id":"LBG40020180","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
+<!-- {"label":"§ 52","id":"LBG40026917","since":"2024-09-06","amended_by":"LGBl. Nr. 55/2024"} -->
 
 **§ 52**
-(Anm.: entfallen mit LGBl. Nr. 44/2018)
+**Unterrichtsjahr, Hauptferien**
+(1) Das Unterrichtsjahr beginnt mit dem Schuljahr und endet mit dem Beginn der Hauptferien.
+(2) Das Unterrichtsjahr besteht an ganzjährigen Berufsschulen aus zwei Semestern und den Semesterferien. Die Semesterferien dauern eine Woche und beginnen grundsätzlich am zweiten Montag im Februar.
+(3) Die Hauptferien beginnen
+- 1. für ganzjährige Berufsschulen an dem Samstag, der frühestens auf den 28. Juni und spätestens auf den 4. Juli fällt, und
+- 2. für lehrgangsmäßige und saisonmäßige Berufsschulen frühestens neun und spätestens sieben Wochen vor dem Beginn des nächsten Schuljahres.
+(4) Die Hauptferien dauern bis zum Beginn des nächsten Schuljahres.
+(5) Bei lehrgangsmäßigen und saisonmäßigen Berufsschulen hat die Bildungsdirektion nach Anhörung des Schulerhalters den Beginn und das Ende der einzelnen Lehrgänge innerhalb jedes Unterrichtsjahres und die Dauer der Hauptferien zu bestimmen. Bei einer Unterbrechung des Lehrganges aus Anlass von Ferien oder aus sonstigen organisatorischen Gründen ist die volle Gesamtdauer des lehrplanmäßig vorgesehenen Unterrichts anzustreben.
 
 ## § 53
-<!-- {"label":"§ 53","id":"LBG40020181","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
+<!-- {"label":"§ 53","id":"LBG40026918","since":"2024-09-06","amended_by":"LGBl. Nr. 55/2024"} -->
 
 **§ 53**
-(Anm.: entfallen mit LGBl. Nr. 44/2018)
+**Schultage, schulfreie Tage**
+(1) Schultage sind
+- 1. an ganzjährigen Berufsschulen mindestens ein ganzer Tag oder mindestens zwei halbe Tage in jeder Woche des Unterrichtsjahres,
+- 2. an lehrgangsmäßigen Berufsschulen die innerhalb der Lehrgangsdauer liegenden Tage, und
+- 3. an saisonmäßigen Berufsschulen die erforderlichen Tage, mindestens jedoch zwei ganze Tage in jeder Woche innerhalb des Teiles des Jahres, auf den der Unterricht zusammengezogen wird,
+soweit diese Tage nicht gemäß Abs. 2 schulfrei sind.
+(2) Schulfrei sind folgende Tage:
+- 1. die Sonntage und die gesetzlichen Feiertage, der 2. November (Allerseelentag), der 11. November;
+- 2. die Tage vom 24. Dezember bis einschließlich 6. Jänner (Weihnachtsferien); der 23. Dezember, sofern er auf einen Montag fällt;
+- 3. der einem gemäß Z 1 oder 2 schulfreien Freitag unmittelbar folgende Samstag;
+- 4. die Tage von Montag bis einschließlich Samstag der Semesterferien (§ 52 Abs. 2);
+- 5. die Tage vom Samstag vor dem Palmsonntag bis einschließlich Dienstag nach Ostern (Osterferien);
+- 6. die Tage vom Samstag vor dem Pfingstsonntag bis einschließlich Dienstag nach Pfingsten (Pfingstferien).
+(3) Ferner kann die Bildungsdirektion in besonderen Fällen des schulischen oder sonstigen öffentlichen Lebens zwei weitere Tage durch Verordnung schulfrei erklären, insbesondere zwei zwischen unterrichtsfreie Tage fallende Schultage.
+(4) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen oder aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen kann für die unumgänglich notwendige Zeit von der Bildungsdirektion durch Verordnung ein IKT-gestützter Unterricht ohne physische Anwesenheit in der Schule angeordnet werden. Wenn die Verordnung dieser Unterrichtsform nicht möglich oder aufgrund der Unterrichts- und Erziehungssituation der Schüler nicht zweckmäßig ist, kann die unumgänglich notwendige Zeit für schulfrei erklärt werden.
+(5) Wenn die im Lehrplan für eine Schulstufe vorgesehene Zahl an Unterrichtsstunden durch schulfreie Tage gemäß § 52 Abs. 5 sowie § 53 Abs. 2 bis 4 um mehr als ein Zehntel unterschritten werden würde, hat die Bildungsdirektion
+- 1. die Einbringung der fehlenden Unterrichtsstunden durch
+  - a) die Vorverlegung des Beginns des Schuljahres auf den ersten Werktag im September für alle oder einzelne Lehrberufe,
+  - b) die Erklärung des Dienstags nach Ostern und nach Pfingsten zu Schultagen sowie
+  - c) die Verlegung der Semesterferien sowie des Endes des Unterrichtsjahres um höchstens fünf Schultage, oder
+- 2. die Verlängerung der Lehrgänge
+anzuordnen.
 
 ## § 54
 <!-- {"label":"§ 54","id":"LBG12005281","since":"1995-06-23"} -->
@@ -800,7 +822,7 @@ Die Bildungsdirektion kann zur Erprobung von Schulzeitregelungen Schulversuche d
 Die bestehenden Hauptschulen werden beginnend mit dem Schuljahr 2012/2013 nach Maßgabe des § 130a Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Gesetzes BGBl. I Nr. 129/2017, zu Neuen Mittelschulen weiterentwickelt. Dabei ist vom Fortbestand der bestehenden Schulen (Schulstandorte) auszugehen; jeweils bestehende Bewilligungen erstrecken sich fortan auf die Neue Mittelschule. Gleiches gilt für die Überleitung einer Neuen Mittelschule in eine Mittelschule mit 1. September 2020.
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40025972","since":"2023-11-23","amended_by":"LGBl. Nr. 81/2023"} -->
+<!-- {"label":"§ 58","id":"LBG40026919","since":"2024-09-06","amended_by":"LGBl. Nr. 55/2024"} -->
 
 **§ 58**
 **Wirksamkeitsbeginn, Außerkrafttreten früherer Rechtsvorschriften**
@@ -845,19 +867,20 @@ hinsichtlich der 4. und 8. Schulstufe mit 1. September 1997,
 - 1. § 7a Abs. 2 und § 59 mit dem der Kundmachung folgenden Tag;
 - 2. § 17b Abs. 2 und § 38 Abs. 3a mit 1. September 2023.
 (20) § 28 Abs. 2b, § 40 Abs. 1 und § 59 in der Fassung des Gesetzes LGBl. Nr. 81/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(21) § 27 Abs. 2 und 2a, § 36 Abs. 2, §§ 51, 52, 53 und 59 in der Fassung des Gesetzes LGBl. Nr. 55/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 59
-<!-- {"label":"§ 59","id":"LBG40025973","since":"2023-11-23","amended_by":"LGBl. Nr. 81/2023"} -->
+<!-- {"label":"§ 59","id":"LBG40026920","since":"2024-09-06","amended_by":"LGBl. Nr. 55/2024"} -->
 
 **§ 59**
 **Verweisungen**
 Soweit in diesem Landesgesetz auf Bundesgesetze verwiesen wird, sind diese, wenn nicht eine bestimmte Fassung angeführt ist, in folgender Fassung anzuwenden:
 - 1. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023;
 - 2. Pflichtschulerhaltungs-Grundsatzgesetz, BGBl. Nr. 163/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023;
-- 3. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2023;
+- 3. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 166/2023;
 - 4. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023;
 - 5. Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022;
-- 6. Schulunterrichtsgesetz - SchUG, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023;
+- 6. Schulunterrichtsgesetz - SchUG, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2023;
 - 7. Minderheiten-Schulgesetz für das Burgenland, BGBl. Nr. 641/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018.
 
 ## Art. 2
