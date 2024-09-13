@@ -1,0 +1,74 @@
+---
+title: "Umgründungsmeldeverordnung"
+short: "UmgrMV"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 247/2024"
+source_id: "20012686"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Umgründungsmeldeverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40265154","since":"2024-09-13"} -->
+
+**Anwendungsbereich**
+§ 1. Diese Verordnung regelt die Form (§ 2) sowie die Struktur und den Inhalt (§ 3) einer Meldung von Einbringungen, Zusammenschlüssen und Realteilungen im Sinne des Umgründungssteuergesetzes, BGBl. Nr. 699/1991, nach Maßgabe von § 13 Abs. 1 UmgrStG an das Finanzamt sowie das Verhältnis zur Anzeige einer Umgründung (§ 4).
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40265155","since":"2024-09-13"} -->
+
+**Form der Meldung**
+§ 2. (1) Die Meldung einer von dieser Verordnung erfassten Umgründung hat durch einen der an der Umgründung beteiligten Steuerpflichtigen zu erfolgen (meldender Steuerpflichtiger). An der Umgründung beteiligte Steuerpflichtige sind der das Vermögen übertragende Steuerpflichtige und der das Vermögen übernehmende Steuerpflichtige; wird Vermögen von einer Gesellschaft übertragen oder übernommen, bei der die Gesellschafter als Mitunternehmer anzusehen sind, gilt für Zwecke dieser Verordnung die Gesellschaft als an der Umgründung beteiligter Steuerpflichtiger.
+(2) Verfügt der gemäß Abs. 1 festgelegte meldende Steuerpflichtige zum Zeitpunkt der Meldung über eine inländische Steuernummer, hat die Meldung durch Übermittlung des amtlichen elektronischen Formulars im Verfahren FinanzOnline zu erfolgen (elektronische Meldung). Von einer elektronischen Meldung kann nur abgesehen werden, wenn der meldende Steuerpflichtige zum Zeitpunkt der Meldung über keine inländische Steuernummer verfügt; diesfalls hat die Meldung schriftlich unter Verwendung des dafür vorgesehenen amtlichen Vordruckes zu erfolgen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40265156","since":"2024-09-13"} -->
+
+**Struktur und Inhalt der Meldung**
+§ 3. (1) Die Meldung sämtlicher von dieser Verordnung erfassten Umgründungen hat die folgenden Inhalte zu umfassen:
+- 1. Angabe des Umgründungsstichtages (§ 13 Abs. 1 UmgrStG);
+- 2. Angaben zu den an der Umgründung beteiligten Steuerpflichtigen, wie insbesondere Name und Anschrift;
+- 3. Angaben zum übertragenen bzw. übernommenen Vermögen;
+- 4. Angaben zu einem zur Umgründung ergangenen Auskunftsbescheid gemäß § 118 der Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961;
+- 5. Angaben zum Bestehen eines Umgründungsplans gemäß § 39 UmgrStG;
+- 6. Angaben in Zusammenhang mit der Mitgliedschaft in einer Unternehmensgruppe gemäß § 9 des Körperschaftsteuergesetzes 1988 – KStG 1988, BGBl. Nr. 401/1988, hinsichtlich der an der Umgründung beteiligten Steuerpflichtigen;
+- 7. im Falle der Übertragung von Kapitalanteilen gemäß § 12 Abs. 2 Z 3 UmgrStG Angaben in Zusammenhang mit der Mitgliedschaft in einer Unternehmensgruppe gemäß § 9 KStG 1988 hinsichtlich jener Gesellschaft, an der der übertragene Kapitalanteil besteht.
+Die der Umgründung zu Grunde liegenden Verträge und Bilanzen sowie ein etwaiger Umgründungsplan sind im Rahmen der Meldung zu übermitteln. Im Falle der elektronischen Meldung (§ 2 Abs. 2) ist die im Verfahren FinanzOnline integrierte Übermittlungsmöglichkeit zu verwenden.
+(2) Zusätzlich zu den in Abs. 1 genannten Inhalten hat die Meldung zu umfassen:
+- 1. Bei Einbringungen gemäß Art. III UmgrStG:
+  - a) Angaben zur Art der Einbringung;
+  - b) Angaben zur Gewinnermittlungsart des Einbringenden hinsichtlich des eingebrachten Vermögens;
+  - c) Angaben zur Gewährung von neuen Anteilen und der Rechtsgrundlage, aufgrund der die Gewährung von neuen Anteilen unterbleibt (§ 19 UmgrStG);
+  - d) Angaben zu im Rahmen der Einbringung übertragenen Grundstücken im Sinne des § 30 Abs.1 des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400/1988;
+  - e) Angaben zum Vorliegen einer (teilweisen) Einschränkung des Besteuerungsrechtes der Republik Österreich anlässlich der Einbringung;
+  - f) Angaben zum Bestehen von Verlustabzügen der an der Umgründung beteiligten Steuerpflichtigen zum Einbringungsstichtag;
+  - g) Angaben zum Bestehen eines Zins- oder EBITDA-Vortrages (§ 12a Abs. 6 KStG 1988) des Einbringenden zum Einbringungsstichtag;
+  - h) Angaben zur Vornahme von rückwirkenden Maßnahmen (§ 16 Abs. 5 UmgrStG).
+- 2. Bei Zusammenschlüssen gemäß Art. IV UmgrStG:
+  - a) Angaben zur Vorsorge gegen die endgültige Verschiebung der Steuerbelastung (§ 24 Abs. 2 UmgrStG);
+  - b) Angaben zur Gewinnermittlungsart der Übertragenden sowie der übernehmenden Personengesellschaft hinsichtlich des übertragenen und übernommenen Vermögens;
+  - c) Angaben zu im Rahmen des Zusammenschlusses übertragenen Grundstücken im Sinne des § 30 Abs. 1 EStG 1988;
+  - d) Angaben zu (anteilig) nicht zu Buchwerten übertragenem Vermögen;
+  - e) Angaben zur Vornahme von rückwirkenden Maßnahmen (§ 16 Abs. 5 UmgrStG).
+- 3. Bei Realteilungen gemäß Art. V UmgrStG:
+  - a) Angaben zur Vorsorge gegen eine endgültige Verschiebung der Steuerbelastung (§ 29 Abs. 1 UmgrStG);
+  - b) Angaben zu Ausgleichszahlungen (§ 29 Abs. 2 UmgrStG);
+  - c) Angaben zur Gewinnermittlungsart der übertragenden Personengesellschaft sowie der Nachfolgeunternehmer hinsichtlich des übertragenen und übernommenen Vermögens;
+  - d) Angaben zu im Rahmen der Realteilung übertragenen Grundstücken im Sinne des § 30 Abs. 1 EStG 1988;
+  - e) Angaben zur Vornahme von rückwirkenden Maßnahmen (§ 16 Abs. 5 UmgrStG).
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40265157","since":"2024-09-13"} -->
+
+**Verhältnis zur Anzeige einer Umgründung**
+§ 4. Mit der Meldung nach den Vorgaben dieser Verordnung hat der meldende Steuerpflichtige (§ 2 Abs. 1) auch seine Verpflichtung zur Anzeige dieser Umgründung nach § 43 Abs. 1 UmgrStG erfüllt; die Anzeigeverpflichtung der anderen an der Umgründung beteiligten Steuerpflichtigen kann ebenso im Rahmen der Meldung erfüllt werden.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40265158","since":"2024-09-13"} -->
+
+**Inkrafttreten**
+§ 5. Diese Verordnung ist erstmalig auf Umgründungen anzuwenden, die nach dem 30. Juni 2025 beschlossen oder vertraglich unterfertigt werden.
