@@ -13,7 +13,7 @@ language_status: "official"
 # Obstweinverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40205560","since":"2018-07-24","amended_by":"BGBl. II Nr. 184/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40265215","since":"2024-09-17","amended_by":"BGBl. II Nr. 250/2024"} -->
 
 **1. Abschnitt**
 **Begriffsbestimmungen und Behandlungen**
@@ -27,6 +27,11 @@ language_status: "official"
 - 6. „Obstschaumwein“ ist schäumender Obstwein, der durch alkoholische Gärung aus Fruchtsaft oder zweite alkoholische Gärung von Obstwein oder durch Zusatz von Kohlensäure gewonnen wurde und beim Öffnen des Behältnisses durch Entweichen von Kohlendioxid gekennzeichnet ist. Der Kohlensäureüberdruck muss in geschlossenen Behältnissen bei 20° C mindestens 3,0 bar betragen.
 - 7. Ein „obstweinhaltiges Getränk“ ist ein Getränk, das aus Obstwein und allenfalls mit Zusatz von Kohlensäure, Zucker, Fruchtsaft, Fruchtsaftkonzentrat oder Wasser (Mineralwasser oder Trinkwasser), hergestellt wurde, welches einen Gehalt an vorhandenem Alkohol von mindestens 1,2 % vol. und einen Grundobstweinanteil von mindestens 50 % aufweist.
 - 8. „Obsteismost“ ist ein Getränk, das aus in der Natur und am Betrieb des Herstellers gefrorenem Kernobst, Kernobstmus, Kernobstmaische oder in der Natur und am Betrieb des Herstellers gefrorenem direkt gepressten Kernobstsaft (kein Konzentrat) hergestellt wurde. Der vorhandene Alkoholgehalt hat mindestens 7 % vol. und höchstens 13 % vol. zu betragen. Das Mindes tmostgewicht nach dem Gefrierprozess hat mindestens 35° Brix zu betragen. Der Gehalt an flüchtiger Säure darf höchstens 1,5 g/l betragen. Bei Vorliegen der allgemeinen Voraussetzungen für Qualitätsobstwein darf Obsteismost mit staatlicher Prüfnummer in Verkehr gesetzt werden. Jeder Erzeuger von Obsteismost hat am Tage der Erzeugung bis 9 Uhr die Absicht unter Angabe der Menge an die Bundeskellereiinspektion zu melden.
+- 9. „Entalkoholisierter Obstwein“ ist ein Getränk,
+  - a) das aus Qualitätsobstwein oder Obstwein, der mit einem Bundesland als verpflichtende geografische Angabe bezeichnet ist, hergestellt wird,
+  - b) dessen Alkoholgehalt durch Entalkoholisierung auf maximal 0,5% vol. reduziert wird und
+  - c) dem Saccharose, Fruchtsaft oder Fruchtsaftkonzentrat aus Kernobst in einem Ausmaß von max. 40 g Zucker je Liter und Kohlendioxid bis zu einem Kohlendioxidgehalt von maximal 2 g je Liter zugesetzt werden kann.
+- 10. „Entalkoholisierter Obstperlwein“ und „entalkoholisierter Obstschaumwein“ sind Getränke, die aus entalkoholisiertem Obstwein hergestellt werden und denen Kohlendioxid zugesetzt werden kann.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40205561","since":"2018-07-24","amended_by":"BGBl. II Nr. 184/2018"} -->
@@ -43,7 +48,7 @@ language_status: "official"
 (3) Zur Herstellung von Obstdessertwein, aromatisiertem Obstwein, Obstperlwein und Obstschaumwein dürfen Obstweine mit Zucker oder Fruchtsaftkonzentrat in höherem als in den Abs. 1 und 2 bezeichnetem Ausmaß versetzt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40241666","since":"2022-01-27","amended_by":"BGBl. II Nr. 30/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40265216","since":"2024-09-17","amended_by":"BGBl. II Nr. 250/2024"} -->
 
 **2. Abschnitt**
 **Bezeichnung von Obstwein**
@@ -53,6 +58,7 @@ language_status: "official"
 (3) Zider ist als „Zider“ oder „Cider“ zu bezeichnen; der Bezeichnung „Fruchtzider“ oder „Fruchtcider“ kann der Name des verwendeten Beeren- oder Steinobstes vorangestellt werden; in Zusammenhang mit der Bezeichnung „aromatisierter Zider“ kann das zur Aromatisierung verwendete Mittel angegeben werden. Obstperlwein muss als „Obstperlwein“, Kernobst-Schaumwein als „Obstschaumwein“, Steinobstschaumwein als „Steinobst-Schaumwein“ und Beerenschaumwein als „Beeren-Schaumwein“ oder nach der zur Erzeugung verwendeten Obstart in Verbindung mit dem Wort „Perlwein“ oder „Schaumwein“ bezeichnet werden. Für alle Arten der Obstschaumweine ist auch die Bezeichnung „Fruchtschaumwein“, für Obstperlwein die Bezeichnung „Fruchtperlwein“, zulässig. Die Bezeichnung „Sekt“ darf nicht verwendet werden. Bei Zusatz von Kohlensäure ist die Bezeichnung „mit Kohlensäure versetzt“ anzubringen. Ein obstweinhaltiges Getränk ist als „obstweinhaltiges Getränk“ zu bezeichnen. Diese Verkehrsbezeichnung kann durch eine der Verkehrsbezeichnungen „Obstmost (Obstwein, Most) gespritzt“ oder „g´spritzter Obstmost (Obstwein, Most)“ ersetzt werden, wenn das Getränk zu mindestens 50 % aus Obstwein sowie Wasser und Kohlensäure besteht. Die Bezeichnung „mit Kohlensäure versetzt“ ist anzugeben.
 (4) An Stelle der Bezeichnungen „Obsteismost“ oder „Eismost“ kann, unbeschadet der Definition in § 1 Z 1, die Bezeichnung „Obstdessertwein“ verwendet werden; zusätzlich kann die Angabe des verwendeten Kernobstes unter Voranstellung des Wortes „Eis“ (z. B. „Eisapfel“ oder „Eisbirne“) erfolgen.
 (5) Bei Steinobstwein, Beerenwein und Zider sowie bei Obstperlwein, Kernobst-Schaumwein, Steinobstschaumwein, Beerenschaumwein und Glühmost ist die Angabe eines Bundeslandes oder einer näheren Herkunft unter den Bedingungen des § 15 Abs. 2 zulässig.
+(6) Die Verkehrsbezeichnungen der in § 1 Z 9 und 10 definierten Getränke lauten „entalkoholisierter Obstwein“, „entalkoholisierter Obstmost“ oder „entalkoholisierter Most“ sowie „entalkoholisierter Obstperlwein“ und „entalkoholisierter Obstschaumwein“. Anstelle der Bezeichnung der Obstartgruppe kann eine Zusammensetzung des Wortes „Wein“, bei Kernobst auch „Most“, mit der Bezeichnung der zur Erzeugung verwendeten Obstart verwendet werden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40205563","since":"2018-07-24","amended_by":"BGBl. II Nr. 184/2018"} -->
@@ -193,10 +199,10 @@ pektolytische Enzyme sowie Pflanzenproteine,
 - 4. Alle übrigen Obstarten zählen zum sonstigen Obst.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40205568","since":"2018-07-24","amended_by":"BGBl. II Nr. 184/2018"} -->
+<!-- {"label":"§ 13","id":"NOR40265217","since":"2024-09-17","amended_by":"BGBl. II Nr. 250/2024"} -->
 
 **Herstellungsmeldung**
-§ 13. Wer Obstwein in einem Ausmaß herstellt, das über die Deckung des Eigenbedarfes (höchstens 600 Liter) hinausgeht, hat dies der Bundeskellereiinspektion unter Angabe von Name, Adresse, Betriebsnummer und die im Jahr der Meldung hergestellte Menge an Obstwein mitzuteilen.
+§ 13. Wer Obstwein in einem Ausmaß, das über die Deckung des Eigenbedarfes (höchstens 600 Liter) hinausgeht, sowie entalkoholisierten Obstwein, entalkoholisierten Obstperlwein oder entalkoholisierten Obstschaumwein herstellt, hat der Bundeskellereiinspektion unter Angabe von Name, Adresse und Betriebsnummer die im Jahr der Meldung hergestellte Menge an Obstwein mitzuteilen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40205569","since":"2018-07-24","amended_by":"BGBl. II Nr. 184/2018"} -->
@@ -230,7 +236,7 @@ pektolytische Enzyme sowie Pflanzenproteine,
 (2) Das Obst hat ausschließlich aus dem angegebenen Bundesland oder daran angrenzenden politischen Bezirken zu stammen. Die Angabe eines kleineren geografischen Gebietes ist zulässig, wenn die Äpfel oder Birnen ausschließlich aus dem angegebenen Gebiet stammen. Die Herstellung hat im angegebenen Bundesland oder einem daran angrenzenden politischen Bezirken, im Fall von Obstschaumwein oder Obstperlwein im angegebenen oder einem daran angrenzenden Bundesland, zu erfolgen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40205571","since":"2018-07-24","amended_by":"BGBl. II Nr. 184/2018"} -->
+<!-- {"label":"§ 16","id":"NOR40265218","since":"2024-09-17","amended_by":"BGBl. II Nr. 250/2024"} -->
 
 **Produktspezifikation von Qualitätsobstwein**
 § 16. (1) Qualitätsobstwein ist mit einer kleineren geografischen Angabe als das Bundesland zu bezeichnen und darf nur mit einer staatlichen Prüfnummer in Verkehr gesetzt werden. Er hat den Bedingungen für Obstwein mit der Angabe eines Bundeslandes zu entsprechen; abweichend davon darf der Gehalt an flüchtiger Säure, berechnet als Essigsäure, höchstens 0,6 g je Liter betragen. Zur Erlangung der staatlichen Prüfnummer muss eine Probe des Obstweines vom Bundesamt für Weinbau in Eisenstadt oder der Höheren Bundeslehranstalt und Bundesamt für Wein- und Obstbau in Klosterneuburg folgenden Untersuchungen unterzogen werden:
@@ -247,7 +253,7 @@ pektolytische Enzyme sowie Pflanzenproteine,
 | Gesamtalkohol | 1 |
 | Sinnenprobe | 9 |
 | Summe | 60 |
-Kosten der Untersuchung: 60 Punkte = € 72 (Punktewert: € 1,20). Vom Zeitpunkt der Antragstellung an bis zum Ende des Verfahrens und ab dem Zeitpunkt der Erteilung und Verwendung der staatlichen Prüfnummer dürfen am Obstwein keinerlei Veränderungen vorgenommen werden. Von diesem Verbot bleiben Vorkehrungen, wie sie die übliche Pflege des Obstweines erfordert, unberührt.
+Kosten der Untersuchung: 60 Punkte = € 85,20 (Punktewert: € 1,42). Vom Zeitpunkt der Antragstellung an bis zum Ende des Verfahrens und ab dem Zeitpunkt der Erteilung und Verwendung der staatlichen Prüfnummer dürfen am Obstwein keinerlei Veränderungen vorgenommen werden. Von diesem Verbot bleiben Vorkehrungen, wie sie die übliche Pflege des Obstweines erfordert, unberührt.
 (2) Das Obst hat ausschließlich aus dem angegebenen kleineren geografischen Gebiet zu stammen. Die Herstellung hat im angegebenen Bundesland zu erfolgen.
 
 ## § 17
