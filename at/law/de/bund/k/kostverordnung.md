@@ -23,10 +23,10 @@ language_status: "official"
 - 4. Koster: auf dem Gebiet der Weinkost erfahrene und geschulte Personen aus den Bereichen Weinbau, Weinhandel, einschlägige Forschung und Lehre sowie Konsumenten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40040986","since":"2004-01-27"} -->
+<!-- {"label":"§ 2","id":"NOR40265225","since":"2024-09-17","amended_by":"BGBl. II Nr. 250/2024"} -->
 
 **Weinkostkommissionen**
-§ 2. (1) Zur Verkostung sind beim BAWB und dessen Außenstellen in Krems, Poysdorf, Retz, Silberberg und Traiskirchen und bei der HBLA Weinkostkommissionen zu errichten.
+§ 2. (1) Zur Verkostung sind beim BAWB und dessen Außenstellen in Krems, Poysdorf, Retz, Silberberg und bei der HBLA Weinkostkommissionen zu errichten.
 (2) Mitglieder einer Weinkostkommission sind:
 - 1. der Direktor des BAWB und der Direktor der HBLA als Vorsitzende und von diesen bestellte Stellvertreter;
 - 2. Koster, die folgende Voraussetzungen zu erfüllen haben:
@@ -97,7 +97,7 @@ language_status: "official"
 (2) Die Proben sind nach ihrer Einreichung derart aufzubewahren, dass Veränderungen möglichst ausgeschlossen werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40040993","since":"2004-01-27"} -->
+<!-- {"label":"§ 9","id":"NOR40265226","since":"2024-09-17","amended_by":"BGBl. II Nr. 250/2024"} -->
 
 **Verkostung**
 § 9. (1) Eine Verkostung setzt die Anwesenheit des Vorsitzenden und von sechs Kostern voraus. Die Verkostung ist in nicht öffentlicher Sitzung durchzuführen; der Vorsitzende ist jedoch berechtigt, anderen Personen die Anwesenheit im Verkostungsraum zu gestatten.
@@ -111,7 +111,7 @@ language_status: "official"
 (9) Der Vorsitzende gibt keine Beurteilung ab. Er hat
 - 1. auf Grund der gemäß Abs. 8 vorliegenden Einzelergebnisse das Kosturteil für jede Probe zu ermitteln,
 - 2. über jede Sitzung ein Protokoll zu führen, in das Beginn und Ende der Sitzung, die Namen der Anwesenden und die Abstimmungsverhältnisse der Kosturteile einzutragen sowie die Einzelergebnisse der Koster als Beilage anzuschließen sind, und
-- 3. den Kostern die Kosturteile nach Beendigung der Verkostung mündlich mitzuteilen.
+- 3. den Kostern die Kosturteile nach Beendigung der Verkostung in geeigneter Form mitzuteilen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40040994","since":"2004-01-27"} -->
@@ -127,10 +127,10 @@ language_status: "official"
 (3) Im Gutachten ist anzugeben, ob das Erzeugnis in sensorischer Hinsicht entspricht oder nicht, und das Abstimmungsverhältnis festzuhalten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40040995","since":"2004-01-27"} -->
+<!-- {"label":"§ 11","id":"NOR40265227","since":"2024-09-17","amended_by":"BGBl. II Nr. 250/2024"} -->
 
 **Aufwandersatz**
-§ 11. (1) Die Tätigkeit der Koster ist ein unbesoldetes Ehrenamt. Für die Teilnahme an den Verkostungen ist vom BAWB oder von der HBLA eine Aufwandsentschädigung von 40 € je Koster und Verkostung zu entrichten.
+§ 11. (1) Die Tätigkeit in der Weinkostkommission ist ein unbesoldetes Ehrenamt. Für die Teilnahme an den Verkostungen ist vom BAWB oder von der HBLA, je nach Standort der Verkostung, eine Aufwandsentschädigung von 40 € je Mitglied der Weinkostkommission und Verkostung, zu leisten.
 (2) Zur Deckung der Reisekosten gebührt den Kostern eine Reisekostenvergütung im Ausmaß der Gebührenstufe 3 der Reisegebührenvorschrift für Bundesbedienstete.
 (3) Soweit gemäß Abs. 2 eine Reisekostenvergütung zu gewähren ist, hat der Koster hierüber spätestens vier Wochen nach Beendigung der Reise dem Vorsitzenden Rechnung zu legen.
 
