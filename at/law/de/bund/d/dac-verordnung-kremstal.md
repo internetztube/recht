@@ -13,7 +13,7 @@ language_status: "official"
 # DAC-Verordnung „Kremstal“
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40253627","since":"2023-06-24","amended_by":"BGBl. II Nr. 191/2023"} -->
+<!-- {"label":"§ 1","id":"NOR40265212","since":"2024-09-17","amended_by":"BGBl. II Nr. 250/2024"} -->
 
 § 1. Wein kann unter der Bezeichnung „DAC“ oder „Districtus Austriae Controllatus“ in Verbindung mit der Angabe des Weinbaugebietes Kremstal in Verkehr gebracht werden, wenn er den Anforderungen für Qualitätswein sowie folgenden Anforderungen entspricht:
 - 1. Der Wein muss aus Trauben bereitet worden sein, die im Weinbaugebiet Kremstal geerntet wurden.
@@ -21,7 +21,7 @@ language_status: "official"
 - 3. Der Gehalt an unvergorenem Zucker hat der Bezeichnung „trocken“ zu entsprechen.
 - 4. Weine mit der Verkehrsbezeichnung „Kremstal DAC“ haben folgende Gebietscharakteristik aufzuweisen: keine Botrytisdominanz, ausgewogen, und in der Dichte der Typizität des angegebenen Jahrgangs entsprechend.
 - 5. Weine mit der Verkehrsbezeichnung „Kremstal DAC Reserve“ haben folgende Gebietscharakteristik aufzuweisen: kräftige Stilistik, ausgeprägten Gebietscharakter, dicht und lang im Abgang; ein zarter Botrytis- und Holzton ist zulässig.
-- 6. Anträge zur Erlangung der staatlichen Prüfnummer für Weine mit der Verkehrsbezeichnung „Kremstal DAC“, „Kremstal DAC“ mit Ortsangabe gem. Anhang sowie „Kremstal DAC“ mit Ortsangabe gem. Anhang und Riedenbezeichnung dürfen erst ab 1. Jänner des auf die Ernte folgenden Jahres gestellt werden.
+- 6. Anträge zur Erlangung der staatlichen Prüfnummer für Wein mit der Bezeichnung „Kremstal DAC“ mit und ohne Ortsangabe gem. Anhang dürfen erst ab 1. Jänner des auf die Ernte folgenden Jahres gestellt werden. Anträge zur Erlangung der staatlichen Prüfnummer für „Kremstal DAC“ mit einer Riedenbezeichnung dürfen erst ab 1. März des auf die Ernte folgenden Jahres gestellt werden.
 - 7. Anträge zur Erlangung der staatlichen Prüfnummer für Wein mit der Verkehrsbezeichnung „Kremstal DAC Reserve“ dürfen erst ab 1. Juli des auf die Ernte folgenden Jahres gestellt werden.
 - 8. Die kommissionelle Verkostung im Rahmen des Verfahrens zur Vergabe der staatlichen Prüfnummer für Wein mit der Verkehrsbezeichnung „Kremstal DAC“ hat in der Außenstelle des Bundesamtes für Weinbau in Krems zu erfolgen. Die Anforderungen an Kremstal DAC sämtlicher Kategorien müssen von mindestens vier Verkostern bestätigt werden. Bei einem Kostergebnis von 3:3 ist eine Wiederholung durchzuführen.
 - 9. Die für Wein mit der Verkehrsbezeichnung „Kremstal DAC“ erteilte staatliche Prüfnummer darf ausschließlich für das Inverkehrbringen des geprüften Weines unter der Bezeichnung „Kremstal DAC“ verwendet werden.

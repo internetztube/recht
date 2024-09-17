@@ -78,7 +78,7 @@ language_status: "official"
 § 8a. Der Begriff „Reserve“ darf verwendet werden, wenn der früheste Verkaufstermin um 18 Monate später als in § 2 Z 9, § 8 Z 4 oder § 9 Z 3 festgelegt ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40230109","since":"2020-12-22","amended_by":"BGBl. II Nr. 587/2020"} -->
+<!-- {"label":"§ 9","id":"NOR40265207","since":"2024-09-17","amended_by":"BGBl. II Nr. 250/2024"} -->
 
 § 9. Wein darf unter der Bezeichnung „DAC“ in Verbindung mit der Angabe des Weinbaugebietes Südsteiermark und der Angabe einer Ried („Riedenwein“) in Verkehr gebracht werden, wenn er den Anforderungen für Südsteiermark DAC sowie folgenden Anforderungen entspricht:
 - 1. Der Wein hat aus einer im Weinbaukataster eingetragenen Ried (mit Angabe der dazugehörigen Flächenbasis für die jeweilige Rebsorte) zu stammen. Ein bezeichnungsunschädlicher Verschnitt (15 %) mit Südsteiermark DAC aus angrenzenden Gemeinden ist zulässig.
@@ -87,6 +87,8 @@ language_status: "official"
 - 4. Der Gehalt an unvergorenem Zucker hat höchstens 4 g/l zu betragen, sowie für Weine der Rebsorten Riesling, und Traminer der Bezeichnung „trocken“ zu entsprechen.
 - 5. Das Schriftgrößenverhältnis der Angabe der Ried zur Rebsorte hat mindestens 1,5 : 1 zu betragen.
 - 6. Die Bezeichnung „Südsteiermark DAC“ und die Ried sind auf dem Hauptetikett (Etikett mit sämtlichen verpflichteten Angaben) und dem Vorderetikett verpflichtend anzugeben;wobei die Bezeichnung „Südsteiermark DAC“ am Vorderetikett keiner Größenbeschränkung unterliegt, und die Rebsorte in größeren Schriftzeichen angegeben werden darf.
+(7) Riedenweine, die nicht aus den abgegrenzten DAC-Ortsweingebieten stammen, dürfen ebenfalls Riedbezeichnungen tragen. Bei derartigen Riedenweinen ist die Angabe der politischen Gemeinde am Vorderetikett unzulässig. Der Riedenname darf unter Einhaltung der entsprechenden Vorschriften am Vorderetikett angegeben werden. Am Rückenetikett (Hauptetikett) ist die Gemeinde lediglich in Zusammenhang mit der Abfüllerangabe, oder, wenn rechtlich erforderlich, in Zusammenhang mit der Riedenangabe anzuführen.
+(8) Bei Riedenweinen, die aus den abgegrenzten DAC-Ortsweingebieten stammen, ist die Ried ausschließlich in Verbindung mit dem Namen einer im Anhang angeführten ortsübergreifenden Weinbaugemeinde, in der die Ried gelegen ist, anzugeben.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40209748","since":"2018-11-30"} -->
