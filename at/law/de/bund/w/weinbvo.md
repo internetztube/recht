@@ -13,12 +13,12 @@ language_status: "official"
 # Weinbezeichnungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40253694","since":"2023-06-24","amended_by":"BGBl. II Nr. 191/2023"} -->
+<!-- {"label":"§ 1","id":"NOR40265233","since":"2024-09-17","amended_by":"BGBl. II Nr. 250/2024"} -->
 
 **Bezeichnungen für Qualitätswein und Landwein**
 § 1. (1) Folgend Bezeichnungen dürfen auf den Etiketten von Qualitätswein angegeben werden:
 (Anm.: Z 1 aufgehoben durch Art. 1 Z 1, BGBl. II Nr. 184/2018)
-- 2. Begriffe wie „Selection“ („Selektion“), „Tradition“, „Auswahl“, „Ausstich“, „Classic“ („Klassik“) oder „Jubiläumswein“; diese Bezeichnungen dürfen nur für Jahrgangsweine mit besten erkennbaren Eigenschaften hinsichtlich ihrer sortentypischen Eigenart und Herkunft verwendet werden; bei Prädikatsweinen sind diese Begriffe sowie die Begriffe (große) Reserve und Premium unzulässig. Begriffe wie „Classic“ oder „Klassik“ sind ausschließlich bei Weinen mit der Bezeichnung „Weststeiermark DAC“ der Kategorie Gebietswein mit der traditionellen Bezeichnung Schilcher zulässig.
+- 2. Begriffe wie „Selection“ („Selektion“), „Tradition“, „Auswahl“, „Ausstich“, „Classic“ („Klassik“) oder „Jubiläumswein“; diese Bezeichnungen dürfen nur für Weine mit besten erkennbaren Eigenschaften hinsichtlich ihrer Eigenart und Herkunft verwendet werden.
 - 3. Begriffe wie „Jungfernwein“ oder „Erste Lese“: für Qualitätswein, der aus Trauben erstmals ertragsfähiger Weingärten gewonnen wurde;
 - 4. Begriffe wie „Martiniwein“, „Leopoldiwein“, „Nikolowein“, „Weihnachtswein“, „Stefaniwein“ oder „Dreikönigswein“ oder „...lese“: für Qualitätswein, der aus Trauben gewonnen wurde, die an den betreffenden Tagen gelesen wurden, soweit das Etikett Informationen über das Lesedatum enthält;
 - 5. die Angabe einer Weinbauregion als Zusatzbezeichnung für Qualitätswein, wobei die Schriftzeichen höchstens so hoch sein dürfen wie die für die Bezeichnung des Weinbaugebiets verwendeten; zulässig sind die Angaben „steirischer Qualitätswein“ sowie „steirischer Landwein“ zusätzlich zur Angabe des Weinbaugebietes Steiermark bzw. der Weinbauregion Steirerland;
@@ -34,7 +34,7 @@ language_status: "official"
 - 8. „Messwein“: nicht angereicherter österreichischer Qualitätswein;
 (Anm.: Z 9 und 10 aufgehoben durch Art. 1 Z 5 und 6, BGBl. II Nr. 184/2018)
 (2) Folgend Bezeichnungen dürfen auf den Etiketten von Landwein oder Qualitätswein angegeben werden:
-- 1. „Cuvée“ oder „Verschnitt“: für Landwein oder Qualitätswein, der durch Verschneiden verschiedener Weine und/oder Moste desselben Weinbaugebiets (bei Qualitätswein) oder derselben Weinbauregion (bei Landwein) hergestellt wurde;
+(Anm.: Z 1 aufgehoben durch Art. 13 Z 3, BGBl. II Nr. 250/2024)
 - 2. „Gemischter Satz“: für Landwein oder Qualitätswein (außer für Qualitätswein mit der Angabe des Weinbaugebietes Wien), der durch Vermischung von Weißweintrauben, auch gemaischt, jeweils verschiedener Rebsorten desselben Weinbaugebiets (bei Qualitätswein) oder derselben Weinbauregion (bei Landwein) hergestellt wurde, wobei ein bezeichnungsunschädlicher Verschnitt bis zu 15% zulässig ist;
 - 3. Begriffe wie „Primus“, „Erster“, „Der Erste“, „Der Junge“, „Der junge …“, „... Junker“, „Der Neue“ oder „Primaner“: für Landwein oder Qualitätswein, der bis längstens 30. April des auf die Ernte folgenden Jahres erstmalig in Verkehr gebracht wird;
 - 4. Begriffe wie „Gelesen …“ oder „Geerntet ...“ mit Angabe des Lesedatums: für Landwein oder Qualitätswein, der aus Trauben, die am angegebenen Tag geerntet wurden, gewonnen wurde; Begriffe wie „Handgelesen“ oder „Handgeerntet“: für Qualitätswein und Landwein aus Trauben, die nicht maschinell geerntet wurden;
@@ -49,8 +49,8 @@ language_status: "official"
 (6) Bei der Angabe von Rieden gemäß 21 Abs. 1 Z 5 des Weingesetzes 2009 ist Folgendes zu beachten:
 - 1. Der Angabe einer Riedbezeichnung ist jeweils das Wort „Ried“ sowohl am Hauptetikett (Etikett, das zwingend sämtliche verpflichtenden Angaben enthält) als auch am Vorderetikett (Etikett, das nicht zwingend sämtliche verpflichtenden Angaben enthält) voranzustellen. Dies gilt auch dann, wenn der Name einer Ried mehrmals auf einem Etikett angegeben wird. Zu verwenden ist das Wort „Ried“; nicht „Riede“ oder „Lage“.
 - 2. Die Angabe „Ried“ muss leicht lesbar sein; einzuhalten ist die x-Höhe von 1,2mm gemäß Artikel 13 Absatz 2 der Verordnung (EU) Nr. 1169/2011 betreffend die Information der Verbraucher über Lebensmittel und zur Änderung der Verordnungen (EG) Nr. 1924/2006 und (EG) Nr. 1925/2006 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 87/250/EWG der Kommission, der Richtlinie 90/496/EWG des Rates, der Richtlinie 1999/10/EG der Kommission, der Richtlinie 2000/13/EG des Europäischen Parlaments und des Rates, der Richtlinien 2002/67/EG und 2008/5/EG der Kommission und der Verordnung (EG) Nr. 608/2004 der Kommission, ABl. Nr. L 304 vom 22.11.2011, S. 18, zuletzt geändert durch die Verordnung (EU) 2015/2283, ABl. Nr. L 327 vom 11.12.2015 S. 1.
-- 3. Die Angabe der Gemeinde bzw. des Gemeindeteils in Verbindung mit Rieden muss lediglich auf dem Hauptetikett angegeben werden. „Gemeindeteil“ sind die Katastralgemeinde oder ein anderer von der Gemeinde festgelegter Ortsteil; erfolgt lediglich die Angabe einer Katastralgemeinde in Verbindung mit der Abfüllerangabe, und liegt die Ried in einer anderen Katastralgemeinde, ist auch diese anzugeben. Erfolgt die Angabe der Gemeinde in Verbindung mit der Abfüllerangabe (allenfalls auch zusätzlich zur Katastralgemeinde), ist eine Gemeindeangabe in Verbindung mit der Riedangabe nicht erforderlich. Wird der Gemeindename als geographische Angabe (Ortswein) angeführt, ist eine zusätzliche Angabe der Gemeinde in Zusammenhang mit der Ried nicht erforderlich, und zwar unabhängig davon, in welcher Gemeinde der Abfüller seinen Sitz hat. Diese Ortsangabe kann an jeder Stelle am Etikett (Vorder- oder Rückenetikett) und in beliebiger Schriftgröße erfolgen.
-- 4. Die Angabe der Gemeinde (des Gemeindeteils) in Verbindung mit Rieden hat entweder als Adjektiv zwischen dem Wort „Ried“ und dem Riednamen zu erfolgen (Ried ….er Riedname), oder diesen getrennt angefügt zu werden (Ried, Riedname, Gemeindename). Erstreckt sich eine Ried über zwei Gemeinden, genügt die Angabe der Gemeinde (des Gemeindeteils) in Zusammenhang mit der Abfüllerangabe. Eine zusätzliche allfällige Angabe der zweiten Gemeinde in Verbindung mit der Ried ist diesenfalls lediglich erforderlich, wenn der Wein ausschließlich aus dieser zweiten Gemeinde stammt, in der der Abfüllbetrieb nicht seinen Sitz hat.
+- 3. Wenn die Ried am Hauptetikett in Verbindung mit der Gemeinde, des Gemeindeteils oder der ortsübergreifenden Weinbaugemeinde angegeben ist, so kann bei zusätzlicher Angabe der Ried am Vorderetikett dort die Angabe der Gemeinde, des Gemeindeteils oder der ortsübergreifenden Weinbaugemeinde entfallen.
+- 4. Die Gemeinde, der Gemeindeteil oder die ortsübergreifende Weinbaugemeinde in Verbindung mit der Bezeichnung der verordneten Ried ist entweder vor dem Wort „Ried“ und dem Riednamen oder nach dem Wort „Ried“ und dem Riednamen anzuführen. Erstreckt sich eine Ried über zwei Gemeinden, Gemeindeteile oder ortsübergreifende Weinbaugemeinden, so ist diejenige Gemeinde oder derjenige Gemeindeteil oder diejenige ortsübergreifende Weinbaugemeinde anzugeben, aus der der überwiegende Teil der Trauben stammt.
 - 5. Ab der Ernte des Jahrganges 2019 dürfen ausschließlich Namen von Rieden verwendet werden, die durch Verordnungen der entsprechenden Bezirkshauptmannschaften, Magistrate oder Bundesländer festgelegt wurden.
 (7) Marken, die im Sinn von §21 Abs. 1 Z 5 des Weingesetzes 2009 durch Worte oder Wortteile den unzutreffenden Eindruck einer existierenden oder nicht existierenden Herkunftsangabe erwecken (Pseudoherkunftsbezeichnungen), dürfen lediglich verwendet werden, wenn sie nachweislich schon vor dem Jahr 2007 verwendet, und bis zum Ende des Weinwirtschaftsjahres 2014/2015 (31. Juli 2015) zur Eintragung als Marke beim Patentamt angemeldet wurden, und am Etikett entsprechend als Marke (®) gekennzeichnet sind.
 (8) Die Bezeichnung „Staubiger“ ist bei einem Wein zulässig, bei dem die Klärung noch nicht abgeschlossen ist. Hinweise wie „hefetrüb – bildet Bodensatz – vorsichtig aufschütteln“ sind zulässig. Dieses Erzeugnis darf nicht als Land- oder Qualitätswein, sondern lediglich als Wein mit oder ohne Angabe von Sorte und Jahrgang in Verkehr gesetzt werden.
@@ -111,7 +111,7 @@ language_status: "official"
 (13) Die Angaben „Nachhaltig Austria“ und „Sustainable Austria“ einschließlich des zugehörigen Zeichens sind Abfüllern vorbehalten, welche Weine von Erzeugern abfüllen, die gemäß dem Online-Tool „nachhaltigaustria.at“ geprüft und anerkannt sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40127839","since":"2011-04-02"} -->
+<!-- {"label":"§ 3","id":"NOR40265234","since":"2024-09-17","amended_by":"BGBl. II Nr. 250/2024"} -->
 
 **Weinhaltige Getränke, „G'spritzter“**
 § 3. (1) Weinhaltige Getränke sind Erzeugnisse, die
@@ -129,6 +129,7 @@ language_status: "official"
 - 3. das Getränk allenfalls mit Zusatz von Kohlensäure hergestellt wurde und
 - 4. der vorhandene Alkoholgehalt mindestens 4,5% vol. beträgt.
 (5) Die Bezeichnung „...spritzer“ kann auch in Verbindung mit dem Namen einer Frucht als zusammengesetzter Ausdruck für aromatisierte Getränke verwendet werden.
+(6) Die Angabe „Spritz“ oder „Sprizz“ darf für aromatisierte Weinerzeugnisse gemäß Verordnung (EU) Nr. 251/2014 über die Begriffsbestimmung, Beschreibung, Aufmachung und Etikettierung von aromatisierten Weinerzeugnissen sowie den Schutz geografischer Angaben für aromatisierte Weinerzeugnisse und zur Aufhebung der Verordnung (EWG) Nr. 1601/91, ABl. Nr. L 84 vom 20.3.2014 S 14, in der Fassung der Verordnung (EU) 2021/2117, ABl. Nr. L 435 vom 6.12.2021 S. 262 verwendet werden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40205517","since":"2018-07-24","amended_by":"BGBl. II Nr. 184/2018"} -->
@@ -166,13 +167,13 @@ language_status: "official"
 (4) Die Angabe der Herkunft im Sinn von Artikel 55 der Verordnung (EG) 607/2009 (Österreich) kann mit der Verkehrsbezeichnung verbunden werden. Zulässig sind Angaben wie „österreichischer Wein“, „österreichischer Landwein“, „österreichischer Qualitätswein“, „österreichischer Schaumwein“ oder „österreichischer Sekt“ (auch z. B. „Wein aus Österreich“). Beinhaltet die Verkehrsbezeichnung nicht die Wortbestandteile „Wein“ oder „Sekt“, so ist diese Verbindung nicht zulässig.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40253657","since":"2023-06-24","amended_by":"BGBl. II Nr. 191/2023"} -->
+<!-- {"label":"§ 6a","id":"NOR40265235","since":"2024-09-17","amended_by":"BGBl. II Nr. 250/2024"} -->
 
 **Angabe der Rebsorten am Etikett**
-§ 6a. (1) Bei der Angabe von Rebsorten (Keltertraubensorten) gemäß Art. 120 Abs. 1 lit. b der Verordnung (EU) Nr. 1308/2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007, ABl. Nr. L 347 vom 20.12.2013 S. 671, in Verbindung mit Art. 50 der Delegierten Verordnung (EU) 2019/33 zur Ergänzung der Verordnung (EU) Nr. 1308/2013 in Bezug auf Anträge auf Schutz von Ursprungsbezeichnungen, geografischen Angaben und traditionellen Begriffen im Weinsektor, das Einspruchsverfahren, Einschränkung der Verwendung, Änderungen der Produktspezifikationen, die Löschung des Schutzes sowie die Kennzeichnung und Aufmachung, ABl. Nr. L 9 vom 11.1.2019 S. 2, am Etikett muss der Name der Rebsorte oder dessen Synonym den Vorgaben der Rebsortenverordnung 2018, BGBl. II Nr.184/2018 in der jeweils geltenden Fassung, entsprechen.
+§ 6a. (1) Bei der Angabe von Rebsorten (Keltertraubensorten) gemäß Art. 120 Abs. 1 lit. b der Verordnung (EU) Nr. 1308/2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007, ABl. Nr. L 347 vom 20.12.2013 S. 671, in Verbindung mit Art. 50 der Delegierten Verordnung (EU) 2019/33 zur Ergänzung der Verordnung (EU) Nr. 1308/2013 in Bezug auf Anträge auf Schutz von Ursprungsbezeichnungen, geografischen Angaben und traditionellen Begriffen im Weinsektor, das Einspruchsverfahren, Einschränkung der Verwendung, Änderungen der Produktspezifikationen, die Löschung des Schutzes sowie die Kennzeichnung und Aufmachung, ABl. Nr. L 9 vom 11.1.2019 S. 2, am Etikett muss der Name der Rebsorte oder dessen Synonym den Vorgaben der Rebsortenverordnung 2018, BGBl. II Nr.184/2018 in der jeweils geltenden Fassung, entsprechen. Die Verwendung der Rebsortennamen „Donauriesling“ und „Donauveltliner“ am Etikett von Weinen mit geschützter Ursprungsbezeichnung und mit geschützter geografischer Angabe ist nicht zulässig.
 (2) Die Angabe der Rebsorte hat in einheitlicher Schriftart und Schriftgröße zu erfolgen, insbesondere wenn der Name der Rebsorte aus mehr als einem Wort besteht. Dies gilt auch für die Angabe mehrerer Rebsorten am Etikett. Das Hervorheben einzelner Rebsorten oder Wortbestandteile ist nicht zulässig.
-(3) Marken oder Phantasiebezeichnungen, welche geeignet sind, die unzulässige Angabe einer Rebsorte vorzutäuschen oder den Verbraucher hinsichtlich der für die Weinherstellung verwendeten Sorten irrezuführen, dürfen nicht verwendet werden. Bei allen anderen Marken oder Phantasiebezeichnungen, welche den Namen einer Rebsorte oder Wortbestandteile des Namens einer Rebsorte enthalten, muss im unmittelbaren Sichtbereich die tatsächliche Rebsorte in Schriftzeichen, welche mindestens halb so groß sind wie die der Marke oder Phantasiebezeichnung, angeführt sein.
-(4) Eine Kombination von Rebsortennamen mit denselben Wortbestandteilen zur verkürzten Angabe auf dem Etikett (zB „Weißer und Grauer Burgunder“, „Burgundercuvée“, etc.) ist nur zulässig, wenn im unmittelbaren Sichtbereich der verkürzten Angabe die tatsächliche(n) Rebsorte(n) in Schriftzeichen, welche mindestens halb so groß sind wie die in der verkürzten Angabe verwendeten, angeführt sind.
+(3) Marken oder Phantasiebezeichnungen, welche geeignet sind, die unzulässige Angabe einer Rebsorte vorzutäuschen oder den Verbraucher hinsichtlich der für die Weinherstellung verwendeten Sorten irrezuführen, dürfen nicht verwendet werden. Bei allen anderen Marken oder Phantasiebezeichnungen, welche den Namen einer Rebsorte oder Wortbestandteile des Namens einer Rebsorte enthalten, muss im unmittelbaren Sichtbereich die tatsächliche Rebsorte angeführt sein.
+(4) Eine Kombination von Rebsortennamen mit denselben Wortbestandteilen zur verkürzten Angabe auf dem Etikett (zB „Weißer und Grauer Burgunder“, „Burgundercuvée“, etc.) ist nur zulässig, wenn im unmittelbaren Sichtbereich der verkürzten Angabe die tatsächliche(n) Rebsorte(n) angeführt sind.
 (5) Die alleinige Angabe von Sortenkürzeln ohne Angabe des vollständigen Namens der Rebsorte im unmittelbaren Sichtbereich der Sortenkürzel ist nicht zulässig.
 (6) Die Bestimmungen der Abs. 1 bis 5 gelten für Weine ab dem Jahrgang 2023. Vor Inkrafttreten dieser Bestimmungen mit BGBl. II Nr. 191/2023 gedruckte Etiketten, die den bis dahin geltenden Bestimmungen entsprechen, dürfen bis zur Erschöpfung der Bestände verwendet werden.
 
@@ -227,10 +228,15 @@ hoch sein müssen.
 § 11 Prädikatswein, Qualitätswein und Landwein dürfen im Sinn von Artikel 6 Abs. 4 der Verordnung (EG) Nr. 607/2009 in der Weinbauregion des betreffenden Weinbaugebiets und in daran angrenzenden Weinbauregionen hergestellt werden. Der Gehalt an flüchtiger Säure darf bei aromatisierten Weinen, aromatisierten weinhaltigen Getränken und aromatisierten weinhaltigen Cocktails gemäß Verordnung (EG) Nr 251/2014, weinhaltigen Getränken alkoholarmem Wein und entalkoholisiertem Wein 1,2 mg/l nicht überschreiten. Bei Wein aus eingetrockneten Trauben darf der Gehalt an flüchtiger Säure 2,4/mg/l nicht überschreiten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40127848","since":"2011-04-02"} -->
+<!-- {"label":"§ 12","id":"NOR40265236","since":"2024-09-17","amended_by":"BGBl. II Nr. 250/2024"} -->
 
 **Schutz der Schaumweinflasche**
-§ 12. Die Anforderungen von Artikel 69 Abs. 1 der Verordnung (EG) Nr. 607/2009 gelten auch für Erzeugnisse gemäß Artikel 69 Abs. 2 der Verordnung (EG) Nr. 607/2009.
+§ 12. Die gemäß Art. 57 Abs. 1 der Delegierten Verordnung (EU) 2019/33 zur Ergänzung der Verordnung (EU) Nr. 1308/2013 in Bezug auf Anträge auf Schutz von Ursprungsbezeichnungen, geografischen Angaben und traditionellen Begriffen im Weinsektor, das Einspruchsverfahren, Einschränkungen der Verwendung, Änderungen der Produktspezifikationen, die Löschung des Schutzes sowie die Kennzeichnung und Aufmachung, ABl. Nr.L 9 vom 11.1.2019 S. 2, Schaumweinen vorbehaltene Aufmachung kann auch für folgende Erzeugnisse verwendet werden:
+- 1. Aromatisierte Weinerzeugnisse gemäß Verordnung (EU) Nr. 251/2014, denen Kohlendioxid zugesetzt wurde.
+- 2. Erzeugnisse gemäß § 1 der Obstweinverordnung (BGBl. II Nr. 18/2014), denen Kohlendioxid zugesetzt wurde oder die einen Kohlensäureüberdruck durch erste oder zweite alkoholische Gärung aufweisen.
+- 3. Schaumwein mit zugesetzter Kohlensäure.
+- 4. Perlwein und Perlwein mit zugesetzter Kohlensäure.
+- 5. Getränke mit einem tatsächlichen Alkoholgehalt von nicht mehr als 1,2 %vol., denen Kohlendioxid zugesetzt wurde.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40127849","since":"2011-04-02"} -->

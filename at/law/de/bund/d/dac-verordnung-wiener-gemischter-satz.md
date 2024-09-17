@@ -13,16 +13,16 @@ language_status: "official"
 # DAC-Verordnung „Wiener Gemischter Satz“
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40241628","since":"2022-01-27","amended_by":"BGBl. II Nr. 30/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40265199","since":"2024-09-17","amended_by":"BGBl. II Nr. 250/2024"} -->
 
 § 1. Wein darf unter der Bezeichnung „Wiener Gemischter Satz DAC“ oder „Wiener Gemischter Satz Districtus Austriae Controllatus“ ohne kleinere geographische Angabe als „Wien“ in Verkehr gebracht werden, wenn er den Anforderungen für Qualitätswein sowie folgenden Anforderungen entspricht:
-- 1. Er hat aus einem Wiener Weingarten zu stammen, der den Bedingungen des Anhangs entspricht, und mit zumindest drei Rebsorten bepflanzt ist, die gemeinsam gelesen und verarbeitet werden, wobei ein bezeichnungsunschädlicher Verschnitt bis 15% mit änderem Wiener Qualitätswein zulässig ist.
+- 1. Er hat aus einem Wiener Weingarten zu stammen, der den Bedingungen des Anhangs entspricht, und mit zumindest drei Rebsorten bepflanzt ist, die gemeinsam gelesen und verarbeitet werden, wobei ein bezeichnungsunschädlicher Verschnitt bis 15% mit anderem Wiener Qualitätswein zulässig ist.
 - 2. Die Trauben haben aus Weingärten zu stammen, die sich zu 100 % innerhalb des Weinbaugebietes Wien befinden.
 - 3. Der größte Sortenanteil hat nicht höher als 50 % zu sein, der drittgrößte Sortenanteil hat zumindest 10 % zu umfassen.
 - 4. Die Weingärten müssen im Kataster des Wiener Rebflächenverzeichnisses als Wiener gemischter Satz eingetragen sein.
 - 5. Er hat ein Weißwein mit Angabe des Erntejahres zu sein. Der vorhandene Alkoholgehalt ist mit höchstens 12,5 % vol. am Etikett anzugeben; das Regionale Weinkomitee Wien kann diesen Wert in Jahren mit besonderen Witterungsbedingungen erhöhen. Der Wein hat der Geschmacksangabe „trocken“ zu entsprechen.
 - 6. Er darf nur in Glasflaschen an den Endverbraucher abgegeben werden, es sei denn, dass er am Ort der Verabreichung sofort genossen werden soll. Bei der Abgabe in Glasflaschen sind Nennvolumina von 1,0 l und 2,0 l sowie ein Verschluss mit Kronenkork nicht zulässig. Ausnahmegenehmigungen dazu können auf Antrag an das Regionale Weinkomitee Wien durch dieses bewilligt werden.
-- 7. Er darf keinen stark wahrnehmbaren Holzeinsatz aufweisen.
+- 7. Er darf keinen stark wahrnehmbaren Holzton aufweisen, außer es handelt sich um Weine mit einer kleineren geografischen Angabe als „Wien“.
 (Anm.: Z 8 aufgehoben durch BGBl. II Nr. 30/2022)
 - 9. Er darf nicht vor dem 1. Dezember des Erntejahres an den Endverbraucher abgegeben werden.
 
@@ -34,9 +34,9 @@ language_status: "official"
 - 2. „Hauptetikett“ das Etikett, das sämtliche verpflichtende Angaben gemäß Art. 119 der Verordnung (EU) Nr. 1308/2013 enthält.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40253622","since":"2023-06-24","amended_by":"BGBl. II Nr. 191/2023"} -->
+<!-- {"label":"§ 2","id":"NOR40265200","since":"2024-09-17","amended_by":"BGBl. II Nr. 250/2024"} -->
 
-§ 2.
+§ 2. (1) Wird Wein mit der Bezeichnung „Wiener Gemischter Satz DAC“ oder „Wiener Gemischter Satz Districtus Austriae Controllatus“ in Verbindung mit einer kleineren geografischen Angabe als „Wien“ in Verkehr gebracht, so dürfen nur die Namen der im Abs. 2 genannten Gemeindeteile oder eine für die Gemeinde Wien verordnete Riedbezeichnung oder deren Kombination verwendet werden.
 „(2) Die Namen der Gemeindeteile lauten:
 - 1. Nußberg: Für Weine, welche aus Trauben von Weingärten, die in den Katastralgemeinden Nußdorf und Heiligenstadt gelegen sind, gewonnen wurden.
 - 2. Grinzing: Für Weine, welche aus Trauben von Weingärten, die in der Katastralgemeinde Grinzing gelegen sind, gewonnen wurden.
@@ -46,6 +46,7 @@ language_status: "official"
 - 6. Oberlaa: Für Weine, welche aus Trauben von Weingärten, die in der Katastralgemeinde Oberlaa Stadt gelegen sind, gewonnen wurden.
 - 7. Bisamberg: Für Weine, welche aus Trauben von Weingärten, die in den Katastralgemeinden Strebersdorf, Stammersdorf und Groß-Jedlersdorf gelegen sind, gewonnen wurden. Wahlweise ist auch die Angabe „Bisamberg-Stammersdorf“ möglich, wenn die Trauben von Weingärten stammen, die in der Katastralgemeinde Stammersdorf gelegen sind.
 „(3) Abweichend von § 1 Z 5 ist der vorhandene Alkoholgehalt bei diesen Weinen mit mindestens 12,5 % vol. am Etikett anzugeben und muss der Wein bei Verwendung einer Riedbezeichnung der Geschmacksangabe „trocken“ oder der Geschmacksangabe „halbtrocken“ entsprechen. Abweichend von § 1 Z 9 darf der Wein bei der Verwendung des Namens eines Gemeindeteils gemäß Abs. 2 nicht vor dem 1. März des auf die Ernte folgenden Jahres und bei der Verwendung einer Riedbezeichnung nicht vor dem 1. Mai des auf die Ernte folgenden Jahres an den Endverbraucher abgegeben werden.
+(4) Bei Verwendung einer Riedbezeichnung ist ein bezeichnungsunschädlicher Verschnitt bis 15% ausschließlich mit Wiener Gemischter Satz DAC zulässig.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40198116","since":"2017-10-12","amended_by":"BGBl. II Nr. 273/2017"} -->
