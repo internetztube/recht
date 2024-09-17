@@ -53,10 +53,23 @@ language_status: "official"
 § 6. Für Weine, die nicht als Eisenberg DAC vermarktet werden, ist die Verwendung des Eisenberg-Logos auf der Flasche untersagt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40253641","since":"2023-06-24"} -->
+<!-- {"label":"§ 7","id":"NOR40265213","since":"2024-09-17","amended_by":"BGBl. II Nr. 250/2024"} -->
 
-§ 7. (1) „Eisenberg DAC“ ohne die Angabe einer kleineren geographischen Einheit als das Weinbaugebiet Eisenberg muss zur Gänze aus der Rebsorte Blaufränkisch gewonnen werden; jeglicher Verschnitt mit anderen Rebsorten ist unzulässig. Der Antrag zur Erlangung der staatlichen Prüfnummer darf nicht vor dem 1. Juni des auf die Ernte folgenden Jahres gestellt werden. Der Wein darf nicht vor dem 1. September des auf die Ernte folgenden Jahres an den Verbraucher abgegeben werden.
-(2) „Eisenberg DAC“ mit Angabe einer Ried muss zur Gänze aus der Rebsorte Blaufränkisch oder der Rebsorte Welschriesling bereitet worden sein. Der Antrag zur Erlangung der staatlichen Prüfnummer darf nicht vor dem 1. Juni des zweiten auf die Ernte folgenden Jahres erfolgen. Der Wein darf nicht vor dem 1. September des zweiten auf die Ernte folgenden Jahres an den Verbraucher abgegeben werden.
+§ 7 (1) „Eisenberg DAC“ ohne die Angabe einer kleineren geographischen Einheit als das Weinbaugebiet Eisenberg (Gebietswein) muss zur Gänze aus der Rebsorte Blaufränkisch gewonnen werden; jeglicher Verschnitt mit anderen Rebsorten ist unzulässig. Der Antrag zur Erlangung der staatlichen Prüfnummer darf nicht vor dem 1. Juni des auf die Ernte folgenden Jahres gestellt werden. Der Wein darf nicht vor dem 1. September des auf die Ernte folgenden Jahres an den Verbraucher abgegeben werden.
+(2) „Eisenberg DAC“ mit Ortsangabe (Ortswein) muss zu Gänze aus der Rebsorte Blaufränkisch oder Welschriesling gewonnen werde, jeglicher Verschnitt mit anderen Rebsorten ist unzulässig.
+- 1. Es dürfen lediglich folgende Ortsangaben verwendet werden:
+  - a) Deutsch Schützen: Für Weine, welche aus Trauben von Weingärten, die in den Katastralgemeinden der Gemeinde Deutsch Schützen – Eisenberg, ausgenommen die Katastralgemeinde Eisenberg an der Pinka, gelegen sind, gewonnen wurden;
+  - b) Eisenberg a. d. P.: Für Weine, welche aus Trauben von Weingärten, die in der Katastralgemeinde Eisenberg an der Pinka gelegen sind, gewonnen wurden;
+  - c) Hannersdorf: Für Weine, welche aus Trauben von Weingärten, die in den Katastralgemeinden der Gemeinde Hannersdorf gelegen sind, gewonnen wurden;
+  - d) Kohfidisch: Für Weine, welche aus Trauben von Weingärten, die in den Katastralgemeinden der Gemeinde Kohfidisch gelegen sind, gewonnen wurden;
+  - e) Rechnitz: Für Weine, welche aus Trauben von Weingärten, die in den Katastralgemeinden der Gemeinden Rechnitz und Markt Neuhodis gelegen sind, gewonnen wurden;
+  - f) Gaas: Für Weine, welche aus Trauben von Weingärten, die in den Katastralgemeinden der Gemeinden Eberau und Moschendorf gelegen sind, gewonnen wurden;
+Diese Ortsangaben dürfen ausschließlich in Verbindung mit der Herkunftsbezeichnung „Eisenberg“ verwendet werden
+- 2. Ortswein aus der Rebsorte Blaufränkisch darf nicht vor dem 1. März des zweiten auf die Ernte folgenden Jahres an den Verbraucher abgegeben werden; ein Antrag zur Erlangung der staatlichen Prüfnummer darf ab 1. Dezember des auf die Ernte folgenden Jahres gestellt werden.
+- 3. Ortswein aus der Rebsorte Welschriesling darf nicht vor dem 1. September des auf die Ernte folgenden Jahres an den Verbraucher abgegeben werden; ein Antrag zur Erlangung der staatlichen Prüfnummer darf ab 1. Juni des auf die Ernte folgenden Jahres gestellt werden.
+(3) „Eisenberg DAC“ mit Angabe einer Ried (Riedenwein) muss zur Gänze aus der Rebsorte Blaufränkisch oder der Rebsorte Welschriesling bereitet worden sein. Riedenangaben dürfen ausschließlich in Verbindung mit der Herkunftsbezeichnung „Eisenberg“ und den in Abs. 2 lit. a) genannten Ortsangaben verwendet werden.
+- 1. Riedenwein aus der Rebsorte Blaufränkisch darf nicht vor dem 1. September des zweiten auf die Ernte folgenden Jahres an den Verbraucher abgegeben werden; ein Antrag zur Erlangung der staatlichen Prüfnummer darf ab 1. Juni des zweiten auf die Ernte folgenden Jahres gestellt werden.
+- 2. Riedenwein aus der Rebsorte Welschriesling darf nicht vor dem 1. März des zweiten auf die Ernte folgenden Jahres an den Verbraucher abgegeben werden; ein Antrag zur Erlangung der staatlichen Prüfnummer darf ab 1. Dezember des auf die Ernte folgenden Jahres gestellt werden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40253642","since":"2023-06-24"} -->
