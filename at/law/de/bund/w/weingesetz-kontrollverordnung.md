@@ -13,33 +13,38 @@ language_status: "official"
 # Weingesetz – Kontrollverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40117417","since":"2010-04-30"} -->
+<!-- {"label":"§ 1","id":"NOR40265223","since":"2024-09-17","amended_by":"BGBl. II Nr. 250/2024"} -->
 
 **Österreichischer Qualitätswein**
 § 1. (1) Die von den gemäß § 10 Abs. 10 Weingesetz 2009 zuständigen Kontrollbehörden durchgeführte jährliche Kontrolle von Qualitätswein hat im Sinn von Art. 25 Abs. 1 lit. a der Verordnung (EG) Nr. 607/2009 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 des Rates hinsichtlich der geschützten Ursprungsbezeichnungen und geografischen Angaben, der traditionellen Begriffe sowie der Kennzeichnung und Aufmachung bestimmter Weinbauerzeugnisse, ABl. Nr. L 193 vom 24.07.2009, S.60, in einer organoleptischen und analytischen Untersuchung, sowie im Sinn von Art. 25 Abs. 1 lit. c dieser Verordnung in einer Kontrolle der Einhaltung der Bedingungen der Produktspezifikation zu erfolgen.
 (2) Diese Kontrolle hat im Sinn von Art. 25 Abs. 1 Unterabsatz 2 lit. b der Verordnung (EG) Nr. 607/2009 anhand von Stichproben, die von Qualitätsweinen sämtlicher Wirtschaftsbeteiligter gezogen werden, oder im Sinn von Art. 25 Abs. 1 Unterabsatz 2 lit. c der Verordnung (EG) Nr. 607/2009 systematisch im Rahmen der Vergabe der staatlichen Prüfnummer für Qualitätsweine zu erfolgen.
 (3) Die Bundeskellereiinspektion hat einen Kontrollplan gemäß Art. 25 Abs. 3 lit. b der Verordnung (EG) Nr. 607/2009 zur Kontrolle der Einhaltung der Produktspezifikationen von Qualitätsweinen auszuarbeiten und diesen jährlich der Landwirtschaftskammer Österreich und der Wirtschaftskammer Österreich zur Kenntnis zu bringen.
-(4) Die analytische Untersuchung im Rahmen der systematischen Kontrolle von Qualitätsweinen (Vergabe der staatlichen Prüfnummer) hat im Sinn von Art. 26 lit. a Punkt ii der Verordnung (EG) Nr. 607/2009 folgende Untersuchungsparameter zu umfassen:
-- a) bei weißen Qualitätsweinen:
-- - relative Dichte,
-- - vorhandener Alkoholgehalt,
-- - Gesamttrockenextrakt,
-- - reduzierter Zucker,
-- - zuckerfreier Extrakt,
-- - titrierbare Säure,
-- - freie schwefelige Säure,
-- - gesamte schwefelige Säure,
-- - rückgerechnetes ursprüngliches Mostgewicht;
-- b) bei roten Qualitäts- und Prädikatsweinen zusätzlich:
-- - künstlicher Fremdfarbstoff,
-- - Malvidindiglucosid;
-- c) bei sämtlichen Prädikatsweinen zusätzlich:
-- - Gesamtphosphor,
-- - optisches Drehvermögen;
-- d) bei Beerenauslese, Ausbruch, Trockenbeerenauslese, Eiswein und Strohwein zusätzlich:
-- - flüchtige Säure;
-- e) bei Mittelburgenland DAC zusätzlich:
-- - Äpfelsäure.
+(4) Die analytische Untersuchung im Rahmen der systematischen Kontrolle von Qualitätsweinen (Vergabe der staatlichen Prüfnummer) umfasst folgende Untersuchungsparameter:
+- 1. bei weißen Weinen mit der Bezeichnung „DAC“, „Qualitätswein“, „Kabinettswein“ oder „Prädikatswein“:
+  - a) relative Dichte,
+  - b) vorhandener Alkohol,
+  - c) Gesamtalkohol
+  - d) Gesamttrockenextrakt,
+  - e) Gesamtzucker (Glucose und Fructose),
+  - f) zuckerfreier Extrakt,
+  - g) titrierbaren Säuren,
+  - h) freie schweflige Säure,
+  - i) gesamte schweflige Säure,
+  - j) rückgerechnetes ursprüngliches Mostgewicht,
+  - k) flüchtige Säuren,
+  - l) Brennwert;
+- 2. bei roten Weinen mit der Bezeichnung „DAC“, „Qualitätswein“, „Kabinettswein“ oder „Prädikatswein“ zusätzlich:
+  - a) künstlicher Fremdfarbstoff,
+  - b) Malvidindiglucosid;
+- 3. bei Weinen mit der Bezeichnung „Prädikatswein“ oder „DAC-Prädikatswein“ zusätzlich:
+  - a) Glycerin;
+- 4. bei Wein mit der Bezeichnung „Mittelburgenland DAC“ zusätzlich:
+  - a) Äpfelsäure.
+(5) Bei Weinen mit der Bezeichnung „DAC“ oder „Qualitätswein“ oder Kabinettswein ist der Untersuchungsparameter „Brennwert“ gemäß Abs. 4 Z1 als Näherungswert mithilfe folgender Formel zu bestimmen und auszuweisen:
+Vorhandener Alkohol [g/l] mal 29 [kJ] plus Gesamtzucker [g/l] mal 17 [kJ] plus titrierbare Gesamtsäure [g/l] mal 13 [kJ] plus zuckersäurefreier Extrakt [g/L] mal 4,2 [kJ] = Brennwert in kJ, berechnet für 1l.
+Zur Berechnung des Brennwertes auf 100 ml, muss dieser durch 10 geteilt werden.
+Der Umrechnungsfaktor von kJ in kcal ist mit 0,239 anzunehmen.
+(6) Bei Weinen mit der Bezeichnung „Prädikatswein“ oder „DAC-Prädikatswein“ ist der Untersuchungsparameter “Brennwert“ auf der Basis des gemäß Abs. 4 Z 3 analytisch ermittelten Glyceringehalts zu bestimmen und auszuweisen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40117418","since":"2010-04-30"} -->
@@ -59,48 +64,48 @@ language_status: "official"
 (4) Die Bundeskellereiinspektion hat im Sinn von Art.63 Abs.5 der Verordnung (EG) Nr.607/2009 durch interne Verwaltungsvorschriften zur Kontrolle von Wein ohne geschützte Ursprungsbezeichnung oder geografische Angabe mit Rebsorten- oder Jahrgangsbezeichnung die Anwendung von TitelV der Verordnung (EG) Nr.555/2008 mit Durchführungsbestimmungen zur Verordnung (EG) Nr.479/2008 des Rates über die gemeinsame Marktorganisation für Wein hinsichtlich der Stützungsprogramme, des Handelns mit Drittländern, des Produktionspotenziales und der Kontrollen im Weinsektor, ABl. Nr.L170 vom 30.06.2008,S.1, sowie die Anwendung der Verordnung (EG) Nr.606/2009 mit Durchführungsbestimmungen zur Verordnung (EG) Nr.479/2008 des Rates hinsichtlich der Weinbauerzeugniskategorien, der önologischen Verfahren und der diesbezüglichen Einschränkungen, ABl. Nr. L193 vom 24.07.2009,S.1, sicherzustellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40117420","since":"2010-04-30"} -->
+<!-- {"label":"§ 4","id":"NOR40265224","since":"2024-09-17","amended_by":"BGBl. II Nr. 250/2024"} -->
 
 **Analyse**
 § 4. (1) Die Analyse von österreichischem Wein, Landwein, Qualitätswein und Prädikatswein sowie sämtlichen ausländischen Weinen kann im Rahmen der Beurteilung der Verkehrsfähigkeit insbesondere folgende Untersuchungsparameter umfassen:
-- - Mostgewicht,
-- - relative Dichte,
-- - vorhandener Alkohol,
-- - Gesamtalkohol,
-- - Trockenextrakt,
-- - Restzucker,
-- - optisches Drehvermögen,
-- - zuckerfreier Extrakt,
-- - titrierbare Säure,
-- - freie schwefelige Säure,
-- - gesamte schwefelige Säure,
-- - flüchtige Säure,
-- - Weinsäure,
-- - Zitronensäure,
-- - Äpfelsäure,
-- - Milchsäure,
-- - Glycerin,
-- - Glycerinverhältnis,
-- - Kupfer,
-- - Sorbinsäure;
+- – Mostgewicht,
+- – relative Dichte,
+- – vorhandener Alkohol,
+- – Gesamtalkohol,
+- – Trockenextrakt,
+- – Gesamtzucker (Glucose und Fructose),
+- – optisches Drehvermögen,
+- – zuckerfreier Extrakt,
+- – titrierbare Säure,
+- – freie schwefelige Säure,
+- – gesamte schwefelige Säure,
+- – flüchtige Säure,
+- – Weinsäure,
+- – Zitronensäure,
+- – Äpfelsäure,
+- – Milchsäure,
+- – Glycerin,
+- – Glycerinverhältnis,
+- – Kupfer,
+- – Sorbinsäure;
 (2) bei Rotweinen zusätzlich:
-- - Fremdfarbstoff,
-- - Malvidindiglucosid;
+- – Fremdfarbstoff,
+- – Malvidindiglucosid;
 (3) bei Obstweinen und aromatisierten weinhaltigen Getränken zusätzlich:
-- - Saccharose;
+- – Saccharose;
 (4) bei Schaumweinen und Perlweinen zusätzlich:
-- - Saccharose,
-- - Kohlensäureüberdruck;
+- – Saccharose,
+- – Kohlensäureüberdruck;
 (5) Bei Sturm:
-- - Mostgewicht,
-- - relative Dichte,
-- - vorhandener Alkohol,
-- - Gesamtalkohol,
-- - Trockenextrakt,
-- - Restzucker (Glucose und Fructose),
-- - Saccharose,
-- - titrierbare Säure,
-- - gesamte schwefelige Säure.
+- – Mostgewicht,
+- – relative Dichte,
+- – vorhandener Alkohol,
+- – Gesamtalkohol,
+- – Trockenextrakt,
+- – Gesamtzucker (Glucose und Fructose),
+- – Saccharose,
+- – titrierbare Säure,
+- – gesamte schwefelige Säure.
 (6) Bei sämtlichen Erzeugnissen kann zusätzlich eine Sinnenprüfung durchgeführt werden.
 
 ## § 5
