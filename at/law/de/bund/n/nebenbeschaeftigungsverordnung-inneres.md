@@ -25,14 +25,11 @@ language_status: "official"
 § 2. Für Bedienstete, die im Rahmen ihrer dienstlichen Aufgaben maßgeblichen Einfluss auf die Gewährung von Förderungen und auf die dazu notwendigen Vorbereitungsmaßnahmen haben, sind Nebenbeschäftigungen als Organe von juristischen Personen, Personengesellschaften sowie sonstiger Rechtsträger, die für solche Förderungen aus dem jeweiligen Einflussbereich des Bediensteten in Betracht kommen, jedenfalls unzulässig.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40259643","since":"2024-07-19","amended_by":"BGBl. II Nr. 16/2024"} -->
+<!-- {"label":"§ 3","id":"NOR40265248","since":"2024-09-18","amended_by":"BGBl. II Nr. 251/2024"} -->
 
 **Vergabeverfahren**
-§ 3. (1) Für Bedienstete, die im Rahmen ihrer dienstlichen Aufgaben maßgeblichen (Anm. 1) Einfluss auf Vergabeverfahren nach dem Bundesvergabegesetz 2018 – BVergG 2018, BGBl. I Nr. 65/2018, und auf die dazu notwendigen Vorbereitungsmaßnahmen haben, (Anm. 2) sind Nebenbeschäftigungen im Geschäftsbereich von Bewerbern, Bietern und Auftragnehmern nach diesem Bundesgesetz sowie sonstigen Unternehmen, die jeweils mit dem Bereich des Bundesministeriums für Inneres in einer Geschäftsbeziehung stehen, jedenfalls unzulässig, wenn diese Geschäftsbeziehungen im jeweils in Betracht kommenden Einflussbereich des Bediensteten liegen.
+§ 3. (1) Für Bedienstete, die im Rahmen ihrer dienstlichen Aufgaben Einfluss auf Vergabeverfahren nach dem Bundesvergabegesetz 2018 – BVergG 2018, BGBl. I Nr. 65/2018, und auf die dazu notwendigen Vorbereitungsmaßnahmen haben, insbesondere durch Beteiligung an der Durchführung eines Vergabeverfahrens oder durch Einfluss auf den Ausgang des Verfahrens oder eines Abschnittes desselben,sind Nebenbeschäftigungen im Geschäftsbereich von Bewerbern, Bietern und Auftragnehmern nach diesem Bundesgesetz sowie sonstigen Unternehmen, die jeweils mit dem Bereich des Bundesministeriums für Inneres in einer Geschäftsbeziehung stehen, jedenfalls unzulässig, wenn diese Geschäftsbeziehungen im jeweils in Betracht kommenden Einflussbereich des Bediensteten liegen.
 (2) Abs. 1 ist auch auf Vergabeverfahren anzuwenden, die nicht dem BVergG 2018 unterliegen.
-(________
-Anm. 1: Z 1 der Novelle BGBl. II Nr. 16/2024 lautet: „In § 3 Abs. 1 entfällt das Wort „maßgeblich“,…“ Diese Anweisungen konnte nicht durchgeführt werden.
-Anm 2: Z 1 der Novelle BGBl. II Nr. 16/2024 lautet: „In § 3 Abs. 1 … wird … nach der Wortfolge „notwendige Vorbereitungsmaßnahmen haben,“ die Wortfolge „insbesondere durch Beteiligung an der Durchführung eines Vergabeverfahrens oder durch Einfluss auf den Ausgang des Verfahrens oder eines Abschnittes desselben,“ eingefügt. Diese Anweisung konnte nicht durchgeführt werden.)
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40259644","since":"2024-07-19","amended_by":"BGBl. II Nr. 16/2024"} -->
