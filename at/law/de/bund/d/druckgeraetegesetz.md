@@ -64,7 +64,7 @@ zu erzeugen. Zum Dampfkessel zählen auch im Rauchgasstrom liegende Überhitzer,
 (2) Zusätzlich zu Abs. 1 gelten die Definitionen der gemäß den §§ 3 Abs. 4, 8, 17, 25, 34 Abs. 3, 38, 39 Abs. 8, 45, 52, 55 Abs. 1, 56 Abs. 1, 57 Abs. 2, 58 bis 62, 66 und 67 Abs. 3 erlassenen Verordnungen und in europäischen Übereinkommen gemäß Abs. 1 Z 11 bis 14 im Zusammenhang mit druckführenden Geräten angeführten Definitionen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40177569","since":"2016-04-20"} -->
+<!-- {"label":"§ 3","id":"NOR40264735","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Geltungsbereich**
 § 3. (1) Dieses Bundesgesetz gilt für nachstehende druckführende Geräte:
@@ -72,7 +72,7 @@ zu erzeugen. Zum Dampfkessel zählen auch im Rauchgasstrom liegende Überhitzer,
 - 2. Ortsbewegliche Druckgeräte gemäß § 2 Abs. 1 Z 6;
 - 3. Aerosolpackungen gemäß § 2 Abs. 1 Z 7;
 - 4. Kraftgastanks einschließlich deren Ausrüstung gemäß den UNECERegelungen hinsichtlich der Befüllung, der periodischen Kontrollen, der Reparaturen und Änderungen, der Benennung technischer Dienste und der Marktüberwachung;
-- 5. Gehäuse für elektrische Schaltgeräte mit einem maximal zulässigen Druck von über 0,5 bar einschließlich deren Ausrüstung, hinsichtlich der Aufstellung, der Inbetriebnahme, der wiederkehrenden Untersuchungen und der Marktüberwachung;
+- 5. Gehäuse für elektrische Schaltgeräte mit einem maximal zulässigen Druck von über 0,5 bar einschließlich deren Ausrüstung, hinsichtlich der Aufstellung, der Inbetriebnahme und der wiederkehrenden Untersuchungen;
 - 6. Dampfkessel, Druckgeräte und Baugruppen, einfache Druckbehälter und Kraftgastanks, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes rechtmäßig betrieben werden dürfen und nicht unter Z 1 oder 4 fallen;
 - 7. Gefäße und Tanks für die Beförderung von Gasen, welche von den ADR, RID oder ADN erfasst sind, nicht unter Z 2 fallen und zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes rechtmäßig betrieben werden dürfen.
 (2) Dieses Gesetz findet im Zusammenhang mit den in Abs. 1 Z 1 bis 3 genannten druckführenden Geräten Anwendung hinsichtlich folgender Sachgebiete:
@@ -97,14 +97,15 @@ zu erzeugen. Zum Dampfkessel zählen auch im Rauchgasstrom liegende Überhitzer,
 - 6. Marktüberwachung,
 - 7. Bewertung und Überwachung von Füllstellen,
 - 8. Befugung von Konformitätsbewertungsstellen gemäß den §§ 19 und 20 und Zulassung betriebseigener Prüfdienste gemäß § 21.
-(4) Ist auf Grund einer besonderen Bauart die Qualifikation eines Gerätes als druckführendes Gerät gemäß Abs. 1 zweifelhaft, so entscheidet darüber auf Antrag der Bundesminister für Wissenschaft, Forschung und Wirtschaft unter Berücksichtigung der jeweils vorliegenden Funktions- und Betriebsweise. Qualifikationen und Zuordnungen von über den Einzelfall hinausgehender Bedeutung können vom Bundesminister für Wissenschaft, Forschung und Wirtschaft mit Verordnung vorgenommen werden.
+(4) Ist auf Grund einer besonderen Bauart die Qualifikation eines Gerätes als druckführendes Gerät gemäß Abs. 1 zweifelhaft, so entscheidet darüber auf Antrag die Bundesministerin bzw. der Bundesminister für Arbeit und Wirtschaft unter Berücksichtigung der jeweils vorliegenden Funktions- und Betriebsweise. Qualifikationen und Zuordnungen von über den Einzelfall hinausgehender Bedeutung können von der Bundesministerin bzw. vom Bundesminister für Arbeit und Wirtschaft mit Verordnung vorgenommen werden.
 (5) Die Bestimmungen dieses Bundesgesetzes gelten nicht für
 - 1. druckführende Geräte, die als Teile von militärischen Waffensystemen der Aufsicht militärischer Stellen unterstehen;
 - 2. Erdgasleitungsanlagen gemäß Gaswirtschaftsgesetz 2011 – GWG 2011, BGBl. I Nr. 107/2011, als Fernleitungen im Sinne des Art. 1 Abs. 2 lit. a der Richtlinie 2014/68/EU, ausgenommen Standarddruckgeräte;
-- 3. Rohrleitungen gemäß Rohrleitungsgesetz, BGBl. Nr. 411/1975, als Fernleitungen im Sinne des Art. 1 Abs. 2 lit. a der Richtlinie 2014/68/EU, ausgenommen Standarddruckgeräte.
+- 3. Rohrleitungen gemäß Rohrleitungsgesetz, BGBl. Nr. 411/1975, als Fernleitungen im Sinne des Art. 1 Abs. 2 lit. a der Richtlinie 2014/68/EU, ausgenommen Standarddruckgeräte;
+- 4. Schiffe sowie Druckgeräte, Baugruppen und einfache Druckbehälter, die speziell für den Einbau in bzw. speziell zur Ausstattung von Schiffen oder zu deren Antrieb bestimmt sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40177570","since":"2016-04-20"} -->
+<!-- {"label":"§ 4","id":"NOR40264736","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **2. Abschnitt**
 **Beschaffenheit und Inverkehrbringen**
@@ -116,9 +117,10 @@ zu erzeugen. Zum Dampfkessel zählen auch im Rauchgasstrom liegende Überhitzer,
 - 2. Anwendung von geeigneten Schutzmaßnahmen gegen nicht zu beseitigende Gefahren;
 - 3. gegebenenfalls Unterrichtung der Benutzer über die Restgefahren und Hinweise auf geeignete besondere Maßnahmen zur Verringerung der Risiken bei der Installation und der Benutzung.
 (4) Wenn die Möglichkeit einer unsachgemäßen Verwendung bekannt oder vorhersehbar ist, sind die druckführenden Geräte so auszulegen, dass dem Risiko aus einer derartigen Benutzung vorgebeugt wird oder, falls dies nicht möglich ist, vor einer unsachgemäßen Benutzung des druckführenden Gerätes in angemessener Weise gewarnt wird.
-(5) Die Übereinstimmung druckführender Geräte mit den Harmonisierungsrechtsvorschriften der Europäischen Union ist mittels der dort angeführten Konformitätsbewertungsverfahren nachzuweisen.
+(5) Die Übereinstimmung druckführender Geräte mit den Harmonisierungsrechtsvorschriften der Europäischen Union sowie mit den internationalen Übereinkommen ist mittels der dort angeführten Konformitätsbewertungsverfahren nachzuweisen.
 (6) Sind in Verordnungen gemäß § 8 wesentliche Sicherheitsanforderungen angegeben, sind diese so zu interpretieren und anzuwenden, dass dem Stand der Technik und der Praxis zum Zeitpunkt der Konzeption und der Fertigung sowie den technischen und wirtschaftlichen Erwägungen Rechnung getragen wird, die mit einem hohen Maß des Schutzes von Gesundheit und Sicherheit zu vereinbaren sind.
-(7) Bei druckführenden Geräten gemäß § 3 Abs. 1 Z 1, die mit harmonisierten Normen oder Teilen davon übereinstimmen, deren Fundstellen im Amtsblatt der Europäischen Union veröffentlicht sind, wird eine Konformität mit den wesentlichen Sicherheitsanforderungen vermutet, die von den betreffenden Normen abgedeckt sind. Für druckführende Geräte gemäß § 3 Abs. 1 Z 2 gelten anstelle der Abs. 2, 3 und 6 die jeweiligen Sicherheitsanforderungen des ADR, RID oder ADN.
+(7) Bei druckführenden Geräten gemäß § 3 Abs. 1 Z 1, die mit harmonisierten Normen oder Teilen davon übereinstimmen, deren Fundstellen im Amtsblatt der Europäischen Union veröffentlicht sind, wird eine Konformität mit den wesentlichen Sicherheitsanforderungen vermutet, die von den betreffenden Normen abgedeckt sind.
+(8) Für druckführende Geräte gemäß § 3 Abs. 1 Z 2, 4 und 7 gelten anstelle der Abs. 2, 3 und 6 die jeweiligen Sicherheitsanforderungen des ADR, RID oder ADN bzw. der einschlägigen UNECERegelungen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40177571","since":"2016-04-20"} -->
@@ -127,13 +129,13 @@ zu erzeugen. Zum Dampfkessel zählen auch im Rauchgasstrom liegende Überhitzer,
 § 5. Vor dem Inverkehrbringen sind druckführende Geräte gemäß § 3 Abs. 1 Z 1, 2 und 3 einem Konformitätsbewertungsverfahren zu unterziehen. Mit den Konformitätsbewertungsverfahren werden die Prüf-, Inspektions- und Zertifizierungsaufgaben von Hersteller und Konformitätsbewertungsstelle festgelegt. Höhere Gefahrenpotentiale erfordern aufwendigere Qualitätssicherungsmaßnahmen oder umfangreichere Einbeziehung von Konformitätsbewertungsstellen in das Konformitätsbewertungsverfahren.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40177572","since":"2016-04-20"} -->
+<!-- {"label":"§ 6","id":"NOR40264737","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Konformitätserklärung und Konformitätskennzeichnung**
 § 6. (1) Druckführende Geräte gemäß § 3 Abs. 1 Z 1 sind mit einer EU-Konformitätserklärung zu versehen, mit der die Einhaltung der zutreffenden Rechtsvorschriften der Europäischen Union bestätigt wird, sofern eine EU-Konformitätserklärung für das Gerät vorgeschrieben ist. Sie ist in deutscher Sprache auszuführen, sofern das druckführende Gerät in Österreich auf dem Markt bereitgestellt wird.
 (2) Unterliegen druckführende Geräte mehreren Rechtsvorschriften der Europäischen Union, in denen jeweils eine EU-Konformitätserklärung vorgeschrieben ist, ist nur eine einzige EU-Konformitätserklärung für sämtliche EU-Rechtsvorschriften auszustellen. In dieser Erklärung sind die betroffenen Rechtsvorschriften der Europäischen Union samt ihrer Fundstelle im Amtsblatt anzugeben.
 (3) Mit der Ausstellung der EU-Konformitätserklärung übernimmt der Hersteller die Verantwortung für die Konformität des druckführenden Gerätes mit den zutreffenden Rechtsvorschriften der Europäischen Union, sofern eine EU-Konformitätserklärung für das Gerät vorgeschrieben ist.
-(4) Druckführende Geräte gemäß § 3 Abs. 1 Z 1, 2 und 3 sind mit einer Konformitätskennzeichnung zu versehen, die der Bestätigung der Konformität des Gerätes mit den geltenden Harmonisierungsvorschriften der Europäischen Union dient.
+(4) Druckführende Geräte gemäß § 3 Abs. 1 Z 1, 2 und 3 sind mit einer Konformitätskennzeichnung zu versehen, die der Bestätigung der Konformität des Gerätes mit den geltenden Harmonisierungsrechtsvorschriften der Europäischen Union dient.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40177573","since":"2016-04-20"} -->
@@ -142,13 +144,13 @@ zu erzeugen. Zum Dampfkessel zählen auch im Rauchgasstrom liegende Überhitzer,
 § 7. Druckführende Geräte, welche in Österreich auf dem Markt bereitgestellt oder in Verkehr gebracht werden und für den Betrieb in Österreich bestimmt sind, haben den Bestimmungen dieses Gesetzes und den hierzu erlassenen Verordnungen zu entsprechen. Bei Geräten im Geltungsbereich von Harmonisierungsrechtsvorschriften, welche von österreichischen Wirtschaftsakteuren im Europäischen Wirtschaftsraum auf dem Markt bereitgestellt oder in Verkehr gebracht werden und für den Betrieb im Europäischen Wirtschaftsraum bestimmt sind, sind spezifische, unionsrechtlich konforme Sonderbestimmungen des Bestimmungsmitgliedstaates zu berücksichtigen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40177574","since":"2016-04-20"} -->
+<!-- {"label":"§ 8","id":"NOR40264738","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Verordnungsermächtigung**
-§ 8. Nähere Bestimmungen für die Beschaffenheit, Herstellung, Überprüfung, Konformitätsbewertung, Qualitätssicherungsmaßnahmen, Konformitätsvermutung, Konformitätserklärung, Konformitätskennzeichnung, Bereitstellung auf dem Markt und Inverkehrbringen von druckführenden Geräten können vom Bundesminister für Wissenschaft, Forschung und Wirtschaft mit Verordnung erlassen werden. Diese Bestimmungen sind für druckführende Geräte im Geltungsbereich von Harmonisierungsrechtsvorschriften oder europäischen Übereinkommen in Einklang mit diesen festzulegen.
+§ 8. Nähere Bestimmungen für die Beschaffenheit, Herstellung, Überprüfung, Konformitätsbewertung, Qualitätssicherungsmaßnahmen, Konformitätsvermutung, Konformitätserklärung, Konformitätskennzeichnung, Bereitstellung auf dem Markt und Inverkehrbringen von druckführenden Geräten können von der Bundesministerin bzw. vom Bundesminister für Arbeit und Wirtschaft mit Verordnung erlassen werden. Diese Bestimmungen sind für druckführende Geräte im Geltungsbereich von Harmonisierungsrechtsvorschriften oder europäischen Übereinkommen in Einklang mit diesen festzulegen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40177575","since":"2016-04-20"} -->
+<!-- {"label":"§ 9","id":"NOR40264739","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **3. Abschnitt**
 **Wirtschaftsakteure**
@@ -161,7 +163,7 @@ zu erzeugen. Zum Dampfkessel zählen auch im Rauchgasstrom liegende Überhitzer,
 (6) Die Hersteller haben zu gewährleisten, dass ihre druckführenden Geräte eine Typen-, Chargen- oder Seriennummer oder ein anderes Kennzeichen zu ihrer Identifikation tragen oder, falls dies aufgrund der Größe oder Art des druckführenden Geräts nicht möglich ist, dass die erforderlichen Informationen auf der Verpackung oder in den dem druckführenden Gerät beigefügten Unterlagen angegeben werden.
 (7) Die Hersteller haben ihren Namen, ihren eingetragenen Handelsnamen oder ihre eingetragene Handelsmarke sowie für druckführende Geräte gemäß § 3 Abs. 1 Z 1 die Postanschrift, unter der sie erreichbar sind, entweder auf dem druckführenden Gerät selbst oder, wenn dies nicht möglich ist, auf der Verpackung oder in den dem druckführenden Gerät beigefügten Unterlagen anzugeben. In der Postanschrift muss eine zentrale Stelle angegeben sein, unter der der Hersteller kontaktiert werden kann. Die Kontaktdaten sind in einer Sprache zu verfassen, die von Verbrauchern, anderen Nutzern und Marktüberwachungsbehörden leicht verstanden werden kann.
 (8) Die Hersteller haben zu gewährleisten, dass den druckführenden Geräten die Betriebsanleitung, ausgenommen bei druckführenden Geräten gemäß § 3 Abs. 1 Z 3, und die Sicherheitsinformationen beigefügt sind. Solche Betriebsanleitungen und Sicherheitsinformationen müssen klar, verständlich und deutlich sein. Die erforderlichen Angaben sind in deutscher Sprache auszuführen, sofern die druckführenden Geräte für die Inbetriebnahme in Österreich vorgesehen sind.
-(9) Hersteller, die der Auffassung sind oder Grund zur Annahme haben, dass ein von ihnen in Verkehr gebrachtes druckführendes Gerät nicht den geltenden Harmonisierungsvorschriften der Europäischen Union entspricht, haben unverzüglich die erforderlichen Korrekturmaßnahmen zu ergreifen, um die Konformität dieses druckführenden Geräts herzustellen oder es gegebenenfalls zurückzunehmen oder zurückzurufen. Außerdem haben die Hersteller, wenn mit dem druckführenden Gerät Risiken verbunden sind, unverzüglich die zuständigen nationalen Behörden der Mitgliedstaaten, in denen sie das druckführende Gerät auf dem Markt bereitgestellt haben, darüber zu unterrichten und dabei ausführliche Angaben, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmaßnahmen, zu machen.
+(9) Hersteller, die der Auffassung sind oder Grund zur Annahme haben, dass ein von ihnen in Verkehr gebrachtes druckführendes Gerät nicht den geltenden Harmonisierungsrechtsvorschriften der Europäischen Union entspricht, haben unverzüglich die erforderlichen Korrekturmaßnahmen zu ergreifen, um die Konformität dieses druckführenden Geräts herzustellen oder es gegebenenfalls zurückzunehmen oder zurückzurufen. Außerdem haben die Hersteller, wenn mit dem druckführenden Gerät Risiken verbunden sind, unverzüglich die zuständigen nationalen Behörden der Mitgliedstaaten, in denen sie das druckführende Gerät auf dem Markt bereitgestellt haben, darüber zu unterrichten und dabei ausführliche Angaben, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmaßnahmen, zu machen.
 (10) Die Hersteller haben der zuständigen Behörde oder zur Erfüllung der Pflichten gemäß § 12 den Händlern, die ihr Produkt vertreiben, auf deren begründetes Verlangen alle Informationen und Unterlagen, die für den Nachweis der Konformität des druckführenden Geräts mit diesem Gesetz erforderlich sind, in einer Sprache auszuhändigen, die von dieser Behörde oder den Händlern leicht verstanden werden kann. Diese Informationen und Unterlagen können auf Papier oder in elektronischer Form geliefert werden. Sie haben mit dieser Behörde auf deren Verlangen bei allen Maßnahmen zur Beherrschung von Risiken, die mit druckführenden Geräten, die sie in Verkehr gebracht haben, verbunden sind, zu kooperieren.
 
 ## § 10
@@ -175,7 +177,7 @@ zu erzeugen. Zum Dampfkessel zählen auch im Rauchgasstrom liegende Überhitzer,
 - 3. Kooperation mit der zuständigen Behörde bei allen Maßnahmen, die zum Aufgabenbereich des Bevollmächtigten gehören, zur Beherrschung der Risiken, die mit druckführenden Geräten verbunden sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40177577","since":"2016-04-20"} -->
+<!-- {"label":"§ 11","id":"NOR40264740","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Verpflichtungen der Einführer**
 § 11. (1) Die Einführer dürfen nur konforme druckführende Geräte in Verkehr bringen.
@@ -185,19 +187,19 @@ zu erzeugen. Zum Dampfkessel zählen auch im Rauchgasstrom liegende Überhitzer,
 (5) Die Einführer haben zu gewährleisten, dass den druckführenden Geräten die Betriebsanleitung, ausgenommen bei druckführenden Geräten gemäß § 3 Abs. 1 Z 3, und die Sicherheitsinformationen beigefügt sind. Solche Betriebsanleitungen und Sicherheitsinformationen müssen klar, verständlich und deutlich sein. Die erforderlichen Angaben sind in deutscher Sprache auszuführen, sofern die druckführenden Geräte für die Inbetriebnahme in Österreich vorgesehen sind.
 (6) Solange sich ein druckführendes Gerät in ihrer Verantwortung befindet, haben die Einführer zu gewährleisten, dass die Lagerungs- oder Transportbedingungen die Übereinstimmung des druckführenden Geräts mit den entsprechenden Anforderungen nicht beeinträchtigen.
 (7) Die Einführer haben, falls dies angesichts der mit einem druckführenden Gerät verbundenen Risiken aus Sicht der Einführer als zweckmäßig betrachtet wird oder auf begründetes Verlangen der zuständigen Behörden hin zum Schutz der Gesundheit und Sicherheit der Verbraucher und anderer Nutzer Stichproben von auf dem Markt bereitgestellten druckführenden Geräten zu nehmen, Prüfungen vorzunehmen, erforderlichenfalls ein Verzeichnis der Beschwerden, der nichtkonformen druckführenden Geräte und der Rückrufe solcher druckführenden Geräte zu führen und die Händler über sämtliche derartigen Überwachungsmaßnahmen auf dem Laufenden zu halten.
-(8) Einführer, die der Auffassung sind oder Grund zu der Annahme haben, dass ein von ihnen in Verkehr gebrachtes druckführendes Gerät nicht den geltenden Harmonisierungsvorschriften der Europäischen Union entspricht, haben unverzüglich die erforderlichen Korrekturmaßnahmen zu ergreifen, um die Konformität dieses druckführenden Geräts herzustellen oder es gegebenenfalls zurückzunehmen oder zurückzurufen. Außerdem haben die Einführer, wenn mit dem druckführenden Gerät Risiken verbunden sind, unverzüglich die zuständigen nationalen Behörden der Mitgliedstaaten, in denen sie das druckführende Gerät auf dem Markt bereitgestellt haben, darüber zu unterrichten und dabei ausführliche Angaben, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmaßnahmen, zu machen.
+(8) Einführer, die der Auffassung sind oder Grund zu der Annahme haben, dass ein von ihnen in Verkehr gebrachtes druckführendes Gerät nicht den geltenden Harmonisierungsrechtsvorschriften der Europäischen Union entspricht, haben unverzüglich die erforderlichen Korrekturmaßnahmen zu ergreifen, um die Konformität dieses druckführenden Geräts herzustellen oder es gegebenenfalls zurückzunehmen oder zurückzurufen. Außerdem haben die Einführer, wenn mit dem druckführenden Gerät Risiken verbunden sind, unverzüglich die zuständigen nationalen Behörden der Mitgliedstaaten, in denen sie das druckführende Gerät auf dem Markt bereitgestellt haben, darüber zu unterrichten und dabei ausführliche Angaben, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmaßnahmen, zu machen.
 (9) Die Einführer haben für einen dem Produktlebenszyklus und der Schwere der Gefährdung angemessenen Zeitraum nach dem Inverkehrbringen des druckführenden Geräts eine Abschrift der gegebenenfalls gemäß § 6 erforderlichen EU-Konformitätserklärung für die Marktüberwachungsbehörden bereitzuhalten und dafür zu sorgen, dass sie diesen die technischen Unterlagen auf Verlangen vorlegen können.
 (10) Die Einführer haben der zuständigen Behörde oder zur Erfüllung der Pflichten gemäß § 12 den Händlern, die ihr Produkt vertreiben, auf deren begründetes Verlangen alle Informationen und Unterlagen, die für den Nachweis der Konformität des druckführenden Gerätes erforderlich sind, in einer Sprache auszuhändigen, die von dieser Behörde oder den Händlern leicht verstanden werden kann. Diese Informationen und Unterlagen können auf Papier oder in elektronischer Form geliefert werden. Sie haben mit dieser Behörde auf deren Verlangen bei allen Maßnahmen zur Beherrschung der Risiken, die mit den druckführenden Geräten, die sie in Verkehr gebracht haben, verbunden sind, zu kooperieren.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40177578","since":"2016-04-20"} -->
+<!-- {"label":"§ 12","id":"NOR40264741","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Verpflichtungen der Händler**
 § 12. (1) Die Händler haben die geltenden Anforderungen mit der gebührenden Sorgfalt zu berücksichtigen, wenn sie ein druckführendes Gerät auf dem Markt bereitstellen.
 (2) Bevor sie ein druckführendes Gerät auf dem Markt bereitstellen, haben die Händler zu überprüfen, ob das druckführende Gerät mit der Konformitätskennzeichnung gemäß § 6 versehen ist, ob ihm die erforderlichen Unterlagen sowie die Betriebsanleitung, ausgenommen bei druckführenden Geräten gemäß § 3 Abs. 1 Z 3, und die Sicherheitsinformationen beigefügt sind. Die erforderlichen Angaben sind in deutscher Sprache auszuführen, sofern die druckführenden Geräte für die Inbetriebnahme in Österreich vorgesehen sind. Weiters hat er zu überprüfen, ob der Hersteller und der Einführer die Anforderungen von § 9 Abs. 6 und 7 sowie § 11 Abs. 4 erfüllt haben.
 (3) Ist ein Händler der Auffassung oder hat er Grund zu der Annahme, dass ein druckführendes Gerät nicht mit den gesetzlichen Anforderungen übereinstimmt, darf er dieses nicht auf dem Markt bereitstellen bevor dessen Konformität hergestellt ist. Wenn mit dem druckführenden Gerät ein Risiko verbunden ist, hat der Händler außerdem den Hersteller oder den Einführer sowie die Marktüberwachungsbehörden darüber zu unterrichten.
 (4) Solange sich ein druckführendes Gerät in ihrer Verantwortung befindet, haben die Händler zu gewährleisten, dass die Lagerungs- oder Transportbedingungen die Übereinstimmung des druckführenden Geräts mit den wesentlichen Sicherheitsanforderungen nicht beeinträchtigen.
-(5) Händler, die der Auffassung sind oder Grund zu der Annahme haben, dass ein von ihnen auf dem Markt bereitgestelltes druckführendes Gerät nicht den geltenden Harmonisierungsvorschriften der Europäischen Union entspricht, haben unverzüglich die erforderlichen Korrekturmaßnahmen zu ergreifen, um die Konformität dieses druckführenden Geräts herzustellen oder es gegebenenfalls zurückzunehmen oder zurückzurufen. Außerdem haben die Händler, wenn mit dem druckführenden Gerät Risiken verbunden sind, unverzüglich die zuständigen nationalen Behörden der Mitgliedstaaten, in denen sie das druckführende Gerät auf dem Markt bereitgestellt haben, darüber zu unterrichten und dabei ausführliche Angaben, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmaßnahmen, zu machen.
+(5) Händler, die der Auffassung sind oder Grund zu der Annahme haben, dass ein von ihnen auf dem Markt bereitgestelltes druckführendes Gerät nicht den geltenden Harmonisierungsrechtsvorschriften der Europäischen Union entspricht, haben unverzüglich die erforderlichen Korrekturmaßnahmen zu ergreifen, um die Konformität dieses druckführenden Geräts herzustellen oder es gegebenenfalls zurückzunehmen oder zurückzurufen. Außerdem haben die Händler, wenn mit dem druckführenden Gerät Risiken verbunden sind, unverzüglich die zuständigen nationalen Behörden der Mitgliedstaaten, in denen sie das druckführende Gerät auf dem Markt bereitgestellt haben, darüber zu unterrichten und dabei ausführliche Angaben, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmaßnahmen, zu machen.
 (6) Die Händler haben der zuständigen Behörde auf deren begründetes Verlangen alle Informationen und Unterlagen, die für den Nachweis der Konformität eines druckführenden Geräts erforderlich sind, in einer Sprache auszuhändigen, die von dieser Behörde leicht verstanden werden kann. Diese Informationen können auf Papier oder in elektronischer Form geliefert werden. Sie haben mit dieser Behörde auf deren Verlangen bei allen Maßnahmen zur Beherrschung der Risiken, die mit druckführenden Geräten, die sie auf dem Markt bereitgestellt haben, verbunden sind, zu kooperieren.
 
 ## § 13
@@ -238,10 +240,10 @@ zu erzeugen. Zum Dampfkessel zählen auch im Rauchgasstrom liegende Überhitzer,
 - 2. an die sie ein druckführendes Gerät abgegeben haben.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40177583","since":"2016-04-20"} -->
+<!-- {"label":"§ 17","id":"NOR40264742","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Verordnungsermächtigung**
-§ 17. Der Bundesminister für Wissenschaft, Forschung und Wirtschaft kann durch Verordnung hinsichtlich der Verpflichtungen der Wirtschaftsakteure gemäß den §§ 9 bis 16 produktspezifische Bestimmungen erlassen.
+§ 17. Die Bundesministerin bzw. der Bundesminister für Arbeit und Wirtschaft kann durch Verordnung hinsichtlich der Verpflichtungen der Wirtschaftsakteure gemäß den §§ 9 bis 16 produktspezifische Bestimmungen erlassen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40177584","since":"2015-12-29"} -->
@@ -269,11 +271,11 @@ zu erzeugen. Zum Dampfkessel zählen auch im Rauchgasstrom liegende Überhitzer,
 (2) Betreiberprüfstellen für Inspektionen in der Betriebsphase arbeiten ausschließlich für die Unternehmensgruppe, der sie angehören. Diese Unternehmensgruppe hat eine gemeinsame Sicherheitspolitik in Bezug auf die Überwachungs-, Wartungs- und Benutzungsbedingungen für druckführende Geräte und Baugruppen anzuwenden. Sie führen Inspektionen und für die Inspektionsaussage erforderliche Prüfungen an druckführenden Geräten gemäß § 3 Abs. 1 Z 2 und 7 durch. Sie dürfen ihre Tätigkeit im Geltungsbereich von Harmonisierungsrechtsvorschriften nur auf Basis einer Notifizierung aufnehmen. Sie haben entsprechend ihrem Befugnisumfang die Anforderungen der in § 2 Abs. 1 Z 11 bis 13 angeführten europäischen Übereinkommen an Stellen sowie die Anlage II zu erfüllen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40177587","since":"2015-12-29"} -->
+<!-- {"label":"§ 21","id":"NOR40264743","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Betriebseigene Prüfdienste**
 § 21. (1) Betriebseigene Prüfdienste für druckführende Geräte gemäß § 3 Abs. 1 Z 2 und 7 werden je nach Befugnisumfang durch Inspektionsstellen für das Inverkehrbringen gemäß § 18 Abs. 3 oder durch Inspektionsstellen für die Betriebsphase gemäß § 19 Abs. 2 für Inspektions- und Überwachungstätigkeiten (Inverkehrbringen und Betriebsphase) zugelassen. Sie werden durch die Stelle, die sie zugelassen hat, überwacht und führen ihre Tätigkeiten, die nicht die gesamten Aufgaben der Inspektions- und Überwachungstätigkeiten umfassen dürfen, in deren Verantwortung aus. Sie haben entsprechend ihrem Befugnisumfang die Anforderungen der in § 2 Abs. 1 Z 11 bis 13 angeführten europäischen Übereinkommen an betriebseigene Prüfdienste sowie die Anlage II zu erfüllen. Inspektionsstellen für das Inverkehrbringen oder Inspektionsstellen für die Betriebsphase, die betriebseigene Prüfdienste zulassen, haben die notifizierende Behörde gemäß § 26 darüber zu informieren.
-(2) Betriebseigene Prüfdienste, die Inspektionen in der Betriebsphase an druckführenden Geräten gemäß § 3 Abs. 1 Z 1, 5 und 6 durchführen, werden von Inspektionsstellen gemäß § 19 Abs. 1 zugelassen. Voraussetzung für die Zulassung ist eine mindestens fünfjährige Kooperation bei der Überwachung von druckführenden Geräten zwischen der Inspektionsstelle, die den Prüfdienst zulässt und dem Betrieb, der den Prüfdienst gründen will. Betriebseigene Prüfdienste werden durch die Stelle, die sie zugelassen hat, überwacht und führen ihre Tätigkeiten, die nicht die gesamten Aufgaben der Inspektionstätigkeiten umfassen dürfen, in deren Verantwortung aus. Sie haben entsprechend ihrem Befugnisumfang Anforderungen zu erfüllen, welche sinngemäß jenen für betriebseigene Prüfdienste gemäß Abs. 1 entsprechen, sowie die Anlage II einzuhalten. Inspektionsstellen für die Betriebsphase, die betriebseigene Prüfdienste zulassen, haben den Bundesminister für Wissenschaft, Forschung und Wirtschaft darüber zu informieren.
+(2) Betriebseigene Prüfdienste, die Inspektionen in der Betriebsphase an druckführenden Geräten gemäß § 3 Abs. 1 Z 1, 5 und 6 durchführen, werden von Inspektionsstellen gemäß § 19 Abs. 1 zugelassen. Voraussetzung für die Zulassung ist eine mindestens fünfjährige Kooperation bei der Überwachung von druckführenden Geräten zwischen der Inspektionsstelle, die den Prüfdienst zulässt und dem Betrieb, der den Prüfdienst gründen will. Betriebseigene Prüfdienste werden durch die Stelle, die sie zugelassen hat, überwacht und führen ihre Tätigkeiten, die nicht die gesamten Aufgaben der Inspektionstätigkeiten umfassen dürfen, in deren Verantwortung aus. Sie haben entsprechend ihrem Befugnisumfang Anforderungen zu erfüllen, welche sinngemäß jenen für betriebseigene Prüfdienste gemäß Abs. 1 entsprechen, sowie die Anlage II einzuhalten. Inspektionsstellen für die Betriebsphase, die betriebseigene Prüfdienste zulassen, haben die Bundesministerin bzw. den Bundesminister für Arbeit und Wirtschaft darüber zu informieren.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40177588","since":"2015-12-29"} -->
@@ -288,25 +290,25 @@ zu erzeugen. Zum Dampfkessel zählen auch im Rauchgasstrom liegende Überhitzer,
 § 23. Weist eine Konformitätsbewertungsstelle nach, dass sie die Kriterien der einschlägigen harmonisierten Normen oder Teile davon erfüllt, deren Fundstellen im Amtsblatt der Europäischen Union veröffentlicht worden sind, wird vermutet, dass sie die Anforderungen gemäß Anlage I erfüllt, soweit als die anwendbaren harmonisierten Normen diese Anforderungen abdecken.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40177590","since":"2015-12-29"} -->
+<!-- {"label":"§ 24","id":"NOR40264744","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Befugung**
-§ 24. (1) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat unbeschadet Abs. 2 einem Antragsteller gemäß den §§ 18 bis 20, der die jeweils zutreffenden Anforderungen durch einen dem beantragten Befugnisumfang entsprechenden Akkreditierungsbescheid nachweisen kann, die Befugnis, die Tätigkeiten der entsprechenden Stelle auszuüben, zu erteilen.
-(2) Der Bundesminister für Verkehr, Innovation und Technologie hat einem Antragsteller gemäß den §§ 19 Abs. 2 und 20 Abs. 2 für Inspektionstätigkeiten für die Betriebsphase an druckführenden Geräten, die eisenbahnrechtlichen Bestimmungen unterliegen, die Befugnis zu erteilen, die Tätigkeiten der entsprechenden Stelle auszuüben, vorausgesetzt der Antragsteller hat die entsprechenden Anforderungen durch einen dem beantragten Befugnisumfang entsprechenden Akkreditierungsbescheid nachgewiesen.
+§ 24. (1) Die Bundesministerin bzw. der Bundesminister für Arbeit und Wirtschaft hat unbeschadet Abs. 2 einem Antragsteller gemäß den §§ 18 bis 20, der die jeweils zutreffenden Anforderungen durch einen dem beantragten Befugnisumfang entsprechenden Akkreditierungsbescheid nachweisen kann, die Befugnis, die Tätigkeiten der entsprechenden Stelle auszuüben, zu erteilen.
+(2) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat einem Antragsteller gemäß den §§ 19 Abs. 2 und 20 Abs. 2 für Inspektionstätigkeiten für die Betriebsphase an druckführenden Geräten, die eisenbahnrechtlichen Bestimmungen unterliegen, die Befugnis zu erteilen, die Tätigkeiten der entsprechenden Stelle auszuüben, vorausgesetzt der Antragsteller hat die entsprechenden Anforderungen durch einen dem beantragten Befugnisumfang entsprechenden Akkreditierungsbescheid nachgewiesen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40177591","since":"2015-12-29"} -->
+<!-- {"label":"§ 25","id":"NOR40264745","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Verordnungsermächtigung**
-§ 25. Nähere Bestimmungen über die Anforderungen an Stellen gemäß den §§ 18 bis 24 sowie über das Ausmaß der Berechtigung dieser Stellen können vom jeweils zuständigen Bundesminister gemäß § 24 mit Verordnung festgelegt werden.
+§ 25. Nähere Bestimmungen über die Anforderungen an Stellen gemäß den §§ 18 bis 24 sowie über das Ausmaß der Berechtigung dieser Stellen können von der jeweils zuständigen Bundesministerin bzw. vom jeweils zuständigen Bundesminister gemäß § 24 mit Verordnung festgelegt werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40177592","since":"2015-12-29"} -->
+<!-- {"label":"§ 26","id":"NOR40264746","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **5. Abschnitt**
 **Notifizierung von Konformitätsbewertungsstellen**
 **Notifizierende Behörde**
-§ 26. (1) Notifizierende Behörde für die nach diesem Gesetz zu notifizierenden Stellen ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft, ausgenommen bei zu notifizierenden Stellen, die für Inspektionen in der Betriebsphase von druckführenden Geräten, die eisenbahnrechtlichen Bestimmungen unterliegen, befugt sind. Notifizierende Behörde für Stellen, die für druckführende Geräte zuständig sind, die eisenbahnrechtlichen Bestimmungen unterliegen, ist der Bundesminister für Verkehr, Innovation und Technologie.
+§ 26. (1) Notifizierende Behörde für die nach diesem Gesetz zu notifizierenden Stellen ist die Bundesministerin bzw. der Bundesminister für Arbeit und Wirtschaft, ausgenommen bei zu notifizierenden Stellen, die für Inspektionen in der Betriebsphase von druckführenden Geräten, die eisenbahnrechtlichen Bestimmungen unterliegen, befugt sind. Notifizierende Behörde für Stellen, die für druckführende Geräte zuständig sind, die eisenbahnrechtlichen Bestimmungen unterliegen, ist die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie.
 (2) Konformitätsbewertungsstellen haben ihre Notifizierung bei der notifizierenden Behörde zu beantragen. Dem Antrag auf Notifizierung ist eine Beschreibung der Konformitätsbewertungstätigkeiten, der Konformitätsbewertungsmodule, der druckführenden Geräte, der Arbeitsverfahren oder der Personalzertifizierungen, für die diese Stelle Kompetenz beansprucht, beizufügen. Hinsichtlich der beanspruchten Kompetenzen sind die zugrundeliegenden Harmonisierungsrechtsvorschriften anzugeben. Zusätzlich haben Anträge von Betreiberprüfstellen genaue Angaben darüber zu enthalten, für welche Unternehmensgruppe und für welche Betriebe dieser Unternehmensgruppe sie tätig sein werden.
 (3) Die notifizierenden Behörden gemäß Abs. 1 informieren sich gegenseitig über beantragte Notifizierungen, stimmen die Bearbeitung von gleichzeitig gestellten Anträgen eines Antragstellers miteinander ab und teilen sich gegenseitig die Ergebnisse der Notifizierungsverfahren oder die Notifizierungsmeldungen an die Europäische Kommission mit.
 
@@ -342,11 +344,11 @@ zu erzeugen. Zum Dampfkessel zählen auch im Rauchgasstrom liegende Überhitzer,
 (7) Über die Erteilung, die Ablehnung, den Widerruf, die Aussetzung, die Einschränkung der beantragten Notifizierung, sowie deren Erweiterung entscheidet die notifizierende Behörde gemäß § 26 mit Bescheid.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40177597","since":"2015-12-29"} -->
+<!-- {"label":"§ 31","id":"NOR40264747","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Änderung der Notifizierung**
 § 31. (1) Falls die notifizierende Behörde gemäß § 26 feststellt oder darüber unterrichtet wird, dass eine notifizierte Stelle die in den §§ 18 bis 20 sowie 22 bis 24 genannten Anforderungen nicht mehr erfüllt oder dass sie ihren Verpflichtungen nicht nachkommt, schränkt sie gegebenenfalls die Notifizierung ein, setzt sie aus oder widerruft sie, wobei sie das Ausmaß berücksichtigt, inwiefern diese Anforderungen nicht erfüllt werden oder diesen Verpflichtungen nicht nachgekommen wird. Sie unterrichtet unverzüglich die Europäische Kommission und die übrigen Mitgliedstaaten der Europäischen Union darüber.
-(2) Bei Widerruf, Einschränkung oder Aussetzung der Notifizierung oder wenn die notifizierte Stelle ihre Tätigkeit einstellt, ergreift die notifizierende Behörde gemäß § 26 die geeigneten Maßnahmen, um zu gewährleisten, dass die Unterlagen dieser Stelle von einer anderen notifizierten Stelle weiterbearbeitet und für die zuständigen notifizierenden Behörden und Marktüberwachungsbehörden auf deren Verlangen bereitgehalten werden.
+(2) Im Falle des Widerrufs oder wenn die notifizierte Stelle ihre Tätigkeit einstellt, ist die notifizierende Behörde befugt, geeignete Maßnahmen vorzuschreiben, um zu gewährleisten, dass die Akten dieser Stelle von einer anderen notifizierten Stelle weiterbearbeitet und die Akten für die Marktüberwachungsbehörde und für die notifizierende Behörde auf Verlangen bereitgehalten werden. Die notifizierte Stelle hat die beabsichtigte Einstellung ihrer Tätigkeit nachweislich und zeitgerecht, zumindest jedoch vor der tatsächlichen Einstellung, der notifizierenden Behörde mitzuteilen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40177598","since":"2015-12-29"} -->
@@ -370,12 +372,12 @@ zu erzeugen. Zum Dampfkessel zählen auch im Rauchgasstrom liegende Überhitzer,
 (5) Die notifizierten Stellen haben den übrigen notifizierten Stellen in der Europäischen Union, die ähnlichen Tätigkeiten im Zusammenhang mit der Konformitätsbewertung und Inspektion nachgehen und dieselben druckführenden Geräte abdecken, die negativen und auf Verlangen auch die positiven Ergebnisse von Konformitätsbewertungen mitzuteilen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40177600","since":"2015-12-29"} -->
+<!-- {"label":"§ 34","id":"NOR40264748","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Beschwerden gegen notifizierte Stellen**
 § 34. (1) Bei der notifizierenden Behörde gemäß § 26 können Beschwerden gegen notifizierte Stellen eingebracht werden.
 (2) Die notifizierende Behörde gemäß § 26 hat eine Beschwerde im Sinne des Abs. 1 zu prüfen und kann gegebenenfalls ein Verfahren gemäß § 30 Abs. 7 dieses Bundesgesetzes einleiten.
-(3) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft kann durch Verordnung nähere Bestimmungen zum Beschwerdeverfahren gemäß Abs. 1 festlegen.
+(3) Die Bundesministerin bzw. der Bundesminister für Arbeit und Wirtschaft kann durch Verordnung nähere Bestimmungen zum Beschwerdeverfahren gemäß Abs. 1 festlegen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40177601","since":"2015-12-29"} -->
@@ -391,107 +393,112 @@ zu erzeugen. Zum Dampfkessel zählen auch im Rauchgasstrom liegende Überhitzer,
 (2) Bei Durchführung der Konformitätsbewertungs- und Inspektionstätigkeiten in Österreich unterliegen die von anderen Mitgliedstaaten notifizierten Stellen der Überwachung durch die österreichischen Marktüberwachungsbehörden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40177603","since":"2015-12-29"} -->
+<!-- {"label":"§ 37","id":"NOR40264749","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Notifizierung von technischen Diensten**
-§ 37. Als technische Dienste gemäß den UNECERegelungen können vom Bundesminister für Verkehr, Innovation und Technologie auf Vorschlag des Bundesministers für Wissenschaft, Forschung und Wirtschaft für ortsbewegliche Druckgeräte notifizierte Stellen gegenüber dem Sekretariat der Vereinten Nationen notifiziert werden.
+§ 37. Als technische Dienste gemäß den UNECERegelungen können von der Bundesministerin bzw. vom Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie auf Vorschlag der Bundesministerin bzw. des Bundesministers für Arbeit und Wirtschaft für ortsbewegliche Druckgeräte notifizierte Stellen gegenüber dem Sekretariat der Vereinten Nationen notifiziert werden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40177604","since":"2015-12-29"} -->
+<!-- {"label":"§ 38","id":"NOR40264750","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Verordnungsermächtigung**
-§ 38. Der jeweils zuständige Bundesminister gemäß § 26 Abs. 1 kann zur Notifizierung von Stellen gemäß den §§ 29 bis 34 produktspezifische und akteursspezifische Bestimmungen durch Verordnung erlassen.
+§ 38. Die jeweils zuständige Bundesministerin bzw. der jeweils zuständige Bundesminister gemäß § 26 Abs. 1 kann zur Notifizierung von Stellen gemäß den §§ 29 bis 34 produktspezifische und akteursspezifische Bestimmungen durch Verordnung erlassen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40177605","since":"2016-04-20"} -->
+<!-- {"label":"§ 39","id":"NOR40264751","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **6. Abschnitt**
 **Marktüberwachung und Schutzklauselverfahren**
-**Marktüberwachung**
-§ 39. (1) Die Zuständigkeiten und Verfahren für die Marktüberwachung von druckführenden Geräten betreffen die Bereitstellung auf dem Markt und die Betriebsphase.
-(2) Marktüberwachungsbehörde im Sinne der Verordnung (EG) Nr. 765/2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93, ABl. Nr. L 218 vom 13.08.2008 S. 30 (im Folgenden: EUMarktüberwachungsverordnung) ist der Landeshauptmann. Der Landeshauptmann kann sich für die Zwecke der Marktüberwachung neben den Bezirksverwaltungsbehörden und nur für das Auffinden konkretisierter Konsumentenprodukte auch der hiefür besonders geschulten Produktsicherheits-Aufsichtsorgane gemäß § 13 Abs. 1 des Produktsicherheitsgesetzes 2004, BGBl. I Nr. 16/2005, bedienen. Eine allenfalls erforderliche fachspezifische Einweisung der Produktsicherheits-Aufsichtsorgane erfolgt durch das Bundesministerium für Wissenschaft, Forschung und Wirtschaft. Bei druckführenden Geräten, die eisenbahnrechtlichen Bestimmungen unterliegen, ist die Marktüberwachungsbehörde im Sinne dieses Bundesgesetzes die nach den eisenbahnrechtlichen Bestimmungen zuständige Behörde.
-(3) Beschränkende Maßnahmen gemäß der EUMarktüberwachungsverordnung sind von der Marktüberwachungsbehörde mittels Bescheid unbeschadet des Abs. 6 Z 4 zu treffen. Wenn es zur Abwendung einer drohenden unmittelbaren Gefahr für das Leben oder die Gesundheit von Personen geboten oder zur Aufrechterhaltung der öffentlichen Sicherheit erforderlich ist, darf die Marktüberwachungsbehörde die beschränkenden Maßnahmen auch ohne vorausgegangenes Verfahren und vor Erlassung eines förmlichen Bescheides an Ort und Stelle treffen. Hierüber ist jedoch binnen zwei Wochen ein schriftlicher, begründeter Bescheid zu erlassen, widrigenfalls die behördlichen Maßnahmen als aufgehoben gelten. Gegen die Bescheide des Landeshauptmannes nach diesem Bundesgesetz kann Beschwerde an das Verwaltungsgericht des Landes erhoben werden.
-(4) Meldungen von Konformitätsbewertungs- oder Inspektionsstellen einschließlich betriebseigener Prüfdienste betreffend Mängel gemäß Anlage II sind von der Marktüberwachungsbehörde zu bewerten. Gegebenenfalls ist von der Marktüberwachungsbehörde durch bescheidmäßige Vorschreibung geeigneter Maßnahmen für die Herstellung des von diesem Bundesgesetz geforderten Zustandes zu sorgen.
-(5) Aus rechtskräftigen Maßnahmen gemäß Abs. 3 oder 4 erwächst für den Eigentümer oder Betreiber kein Anspruch auf Kostenersatz gegenüber der Marktüberwachungsbehörde. Wird von der Marktüberwachungsbehörde beim betroffenen Wirtschaftsakteur gemäß EUMarktüberwachungsverordnung eine Produktprobe entnommen, hat der Bund auf Verlangen dem Wirtschaftsakteur für die entnommene Probe eine von der Marktüberwachungsbehörde zu bestimmende Entschädigung in der Höhe des Einstandspreises zu leisten, falls dieser mehr als 150 Euro beträgt. Diese Entschädigung entfällt, wenn aufgrund dieser Probe eine Maßnahme gemäß Abs. 3 oder Abs. 4 getroffen wird.
-(6) Für nachstehende Maßnahmen im Zusammenhang mit der Marktüberwachung ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft, bei druckführenden Geräten, die eisenbahnrechtlichen Bestimmungen unterliegen der Bundesminister für Verkehr, Innovation und Technologie als koordinierende Stelle zuständig:
-- 1. Erfüllung von Informationspflichten gegenüber anderen Mitgliedstaaten und der Europäischen Kommission;
-- 2. Durchführung von Schutzklauselverfahren nach unionsrechtlichen Regelungen;
-- 3. Koordinierung der Marktüberwachungsbehörden;
-- 4. Verordnungen oder Bescheide zu Maßnahmen hinsichtlich des Inverkehrbringens, des auf den Markt Bereitstellens oder des Betriebs von Geräten, welche nicht den Bestimmungen dieses Gesetzes und den hierzu erlassenen Verordnungen entsprechen oder mit denen im Sinne des § 43 ein Risiko verbunden ist, sofern die von der zuständigen Marktüberwachungsbehörde verfügten Maßnahmen nicht ausreichend zur Behebung der Nichtkonformität oder zur Wahrung der Einheitlichkeit der Verwaltungsmaßnahmen sind oder Schutzklauselverfahren erforderlich machen würden;
-- 5. Führen einer Statistik über Unfallereignisse und aufgetretene Schäden an druckführenden Geräten.
-(7) Die Marktüberwachungsbehörde hat dem jeweils zuständigen Bundesminister gemäß Abs. 6 die durchgeführten Maßnahmen und die hiefür relevanten Informationen mitzuteilen.
-(8) Der jeweils zuständige Bundesminister gemäß Abs. 6 kann mit Verordnung nähere Bestimmungen für die Durchführung der Marktüberwachung und das Führen einer Statistik festlegen.
+**Marktüberwachungsbehörde und Zuständigkeit**
+§ 39. (1) Die Zuständigkeiten und Verfahren für die Marktüberwachung von druckführenden Geräten betreffen die Bereitstellung auf dem Markt für die unter § 3 Abs. 1 Z 1 bis 4 sowie 6 und 7 fallenden druckführenden Geräte und die Betriebsphase für die unter § 3 Abs. 1 Z 2 und 7 fallenden druckführenden Geräte. Die Bestimmungen in den §§ 39 bis 40a gelten nur soweit in den §§ 41 bis 44 keine speziellen Bestimmungen vorgesehen sind, mit denen im Sinne des Art. 2 Abs. 1 der Verordnung (EU) 2019/1020 über Marktüberwachung und die Konformität von Produkten sowie zur Änderung der Richtlinie 2004/42/EG und der Verordnungen (EG) Nr. 765/2008 und (EU) Nr. 305/2011 (im Folgenden: EUMarktüberwachungsverordnung), ABl. Nr. L 169 vom 25.06.2019 S. 1, dasselbe Ziel verfolgt wird und Aspekte der Marktüberwachung und der Durchsetzung konkreter geregelt werden.
+(2) Marktüberwachungsbehörde im Sinne der EUMarktüberwachungsverordnung ist das Bundesamt für Eich- und Vermessungswesen. Bei druckführenden Geräten, die eisenbahnrechtlichen Bestimmungen unterliegen, ist die Marktüberwachungsbehörde im Sinne dieses Bundesgesetzes die nach den eisenbahnrechtlichen Bestimmungen zuständige Behörde.
+(3) Das Zollamt Österreich hat − im Rahmen seines Wirkungsbereiches − nach Maßgabe des Kapitels VII der EUMarktüberwachungsverordnung an der Marktüberwachung mitzuarbeiten. Im Rahmen dieser Zusammenarbeit hat das Zollamt Österreich die im Rahmen seiner zollamtlichen Tätigkeiten gewonnenen, auch personenbezogenen Daten, die für die Aufgabenerfüllung der Marktüberwachungsbehörden sowie für die Vollziehung dieses Bundesgesetzes erforderlich sind, der Marktüberwachungsbehörde zu übermitteln.
+(4) Die Marktüberwachungsbehörden und das Zollamt Österreich sind zur Wahrnehmung der ihnen in diesem Bundesgesetz übertragenen Aufgaben und ihrer aufgrund der EUMarktüberwachungsverordnung zukommenden Informations- und Meldeverpflichtungen berechtigt, Daten zu ermitteln, automationsunterstützt zu verarbeiten und an zuständige Stellen der Europäischen Union und anderer Mitgliedstaaten weiterzuleiten. Diese Daten können personenbezogen sein, sofern dies beispielsweise für die Identifizierung eines druckführenden Gerätes oder für seine Rückverfolgung in der Lieferkette oder die Risikobewertung erforderlich ist.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40177606","since":"2016-04-20"} -->
+<!-- {"label":"§ 40","id":"NOR40264752","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
-**Überwachung des Marktes und internationaler Datenaustausch**
-§ 40. (1) Für unter Harmonisierungsrechtsvorschriften fallende druckführende Geräte gelten die Bestimmungen für eine gemeinschaftliche Marktüberwachung und Kontrolle von in den Unionsmarkt eingeführten Produkten der EUMarktüberwachungsverordnung sowie die §§ 41 bis 44.
-(2) Für nicht unter Harmonisierungsrechtsvorschriften fallende druckführende Geräte gelten von den §§ 41 bis 44 nur die §§ 41 Abs. 1 und 43 Abs. 1.
-(3) Die Marktüberwachungsbehörden und die koordinierende Stelle gemäß § 39 Abs. 6 sind ermächtigt, Daten, die bei der Vollziehung dieses Gesetzes erhoben werden, insbesondere Daten zu Produkten und zur Marktüberwachung, an ausländische und internationale Behörden zu übermitteln. Dies umfasst auch die Übermittlung von Daten zur Verwendung in ausländischen oder internationalen Datenbanken, sofern diese durch eine Behörde unterhalten werden oder unter Aufsicht einer Behörde stehen.
-(4) Daten zu Inverkehrbringern, die gemäß Abs. 3 übermittelt werden, können auch personenbezogen sein, sofern dies für die Identifizierung eines Produktes, seine Rückverfolgung in der Vertriebskette und die Risikobewertung erforderlich ist.
+**Marktüberwachungsbefugnisse und -maßnahmen**
+§ 40. (1) Die Marktüberwachungsbehörde hat gemäß Art. 11 Abs. 3 der EUMarktüberwachungsverordnung anhand angemessener Stichproben auf geeignete Art und Weise und in angemessenem Umfang zu kontrollieren, ob druckführende Geräte die in diesem Bundesgesetz samt den zugehörigen Verordnungen gemäß § 8 festgelegten Anforderungen erfüllen. Dazu überprüft sie Unterlagen oder führt, wo dies angezeigt ist, physische Kontrollen und Laborprüfungen durch.
+(2) Zur Durchführung ihrer Aufgaben im Rahmen der Marktüberwachung verfügt die Marktüberwachungsbehörde über die in Art. 14 Abs. 4 lit. a bis h, lit. j sowie k sublit. i der EUMarktüberwachungsverordnung genannten Befugnisse.
+(3) Wenn ein druckführendes Gerät bei einem bestimmungsgemäßen Gebrauch oder beim Gebrauch unter Bedingungen, die nach vernünftigem Ermessen vorhersehbar sind, und bei ordnungsgemäßer Installation und Wartung nicht den in diesem Bundesgesetz samt den zugehörigen Verordnungen gemäß § 8 festgelegten Anforderungen entspricht oder wahrscheinlich die Gesundheit oder Sicherheit der Nutzer gefährdet, hat die Marktüberwachungsbehörde geeignete Maßnahmen zu ergreifen und dem Wirtschaftsakteur mit Bescheid Korrekturmaßnahmen nach Maßgabe des Art. 16 Abs. 2 bis 5 der EUMarktüberwachungsverordnung oder, wenn von dem druckführenden Gerät ein ernstes Risiko ausgeht, Maßnahmen nach Maßgabe des Art. 19 der EUMarktüberwachungsverordnung anzuordnen.
+(4) Wenn es zur Abwendung einer drohenden unmittelbaren Gefahr für das Leben oder die Gesundheit von Personen geboten ist oder zur Aufrechterhaltung der öffentlichen Sicherheit erforderlich ist, hat die Marktüberwachungsbehörde die in Abs. 3 vorgesehenen Maßnahmen, nach vorhergegangener Verständigung des die Gewahrsame über das druckführende Gerät habenden Wirtschaftsakteurs, auch ohne vorausgegangenes Verfahren und vor Erlassung eines Bescheides an Ort und Stelle zu treffen; hierüber ist jedoch binnen zwei Wochen ein Bescheid zu erlassen, widrigenfalls die gesetzte behördliche Maßnahme als aufgehoben gilt.
+(5) Meldungen von Konformitätsbewertungs- oder Inspektionsstellen einschließlich betriebseigener Prüfdienste sowie Betreiberprüfstellen betreffend Mängel gemäß Anlage II sind von der Marktüberwachungsbehörde zu bewerten und es sind gegebenenfalls Maßnahmen nach Abs. 3 und 4 von ihr zu setzen.
+(6) Die Marktüberwachungsbehörde hat zur Ausübung ihrer Befugnis nach Art. 14 Abs. 4 lit. i der EUMarktüberwachungsverordnung die zuständige Bezirksverwaltungsbehörde als andere Behörde im Sinne des Art. 14 Abs. 3 lit. b der EUMarktüberwachungsverordnung zu verständigen, wenn sie im Rahmen ihrer Tätigkeit zu dem begründeten Verdacht gelangt, dass eine Verwaltungsübertretung nach § 68 Abs. 1 begangen wurde. § 33a des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2023, ist von der Marktüberwachungsbehörde sinngemäß mit der Maßgabe anzuwenden, dass bei Erfüllung der schriftlichen Aufforderung innerhalb der gesetzten Frist von der Verständigung der Bezirksverwaltungsbehörde Abstand genommen werden kann und, sofern eine Verständigung erfolgt, diese einen Hinweis auf den Umstand der Erfüllung zu enthalten hat. § 33a des Verwaltungsstrafgesetzes 1991 ist von der Bezirksverwaltungsbehörde nicht anzuwenden, wenn die Verständigung durch die Marktüberwachungsbehörde erfolgt.
+(7) Zur Anordnung von Maßnahmen nach Maßgabe des Art. 14 Abs. 4 lit. k sublit. ii der EUMarktüberwachungsverordnung ist die Telekom-Control-Kommission berufen. Hierzu kann die Marktüberwachungsbehörde einen Antrag an die Telekom-Control-Kommission als andere Behörde gemäß Art. 14 Abs. 3 lit. b der EUMarktüberwachungsverordnung stellen. Voraussetzung für die Ausübung der Befugnis nach Art. 14 Abs. 4 lit. k sublit. ii der EUMarktüberwachungsverordnung gemäß diesem Absatz ist, dass der Wirtschaftsakteur oder falls die Identität des Wirtschaftsakteurs oder sein Aufenthalt unbekannt ist und nicht mit vertretbaren Mitteln festgestellt werden kann, der Anbieter des Dienstes der Informationsgesellschaft einer Anordnung der Marktüberwachungsbehörde gemäß Art. 14 Abs. 4 lit. k sublit. i der EUMarktüberwachungsverordnung nicht binnen einer angemessenen Frist Folge geleistet hat.
+(8) Die Organe des öffentlichen Sicherheitsdienstes haben der Marktüberwachungsbehörde über deren Ersuchen zur Sicherung der Ausübung ihrer Befugnisse nach Art. 14 Abs. 4 der EUMarktüberwachungsverordnung im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
+(9) Stellt sich bei der Überprüfung eines druckführenden Gerätes durch die Marktüberwachungsbehörde dessen Nichtkonformität mit diesem Bundesgesetz samt den zugehörigen Verordnungen gemäß § 8 heraus, ist der Wirtschaftsakteur von der Marktüberwachungsbehörde mit Bescheid zur Tragung der aufgrund der Überprüfung entstehenden Kosten zu verpflichten. Wird die Telekom-Control-Kommission im Rahmen des Abs. 7 tätig, so hat die Telekom-Control-Kommission den Wirtschaftsakteur mit Bescheid zur Tragung von Verfahrenskosten in Höhe von 2 000 Euro für das Verfahren vor der Telekom-Control-Kommission zu verpflichten. Die Höhe der Verfahrenskosten vermindert oder erhöht sich ab dem Jahr 2025 in jenem Ausmaß, in dem sich der von der Bundesanstalt „Statistik Österreich“ verlautbarte Verbraucherpreisindex 2020 oder der an seine Stelle tretende Index des Vorjahres verändert hat. Die Einnahmen fließen der Telekom Regulierungs-GmbH zu und werden auf die von Beitragspflichtigen nach § 34 Abs. 2 des KommAustria-Gesetzes (KOG), BGBl. I Nr. 32/2001, zu leistenden Finanzierungsbeiträge angerechnet. Ist die Identität des Wirtschaftsakteurs oder sein Aufenthalt unbekannt im Sinne des Abs. 6 und kann die Telekom-Control-Kommission diesen Verfahrensaufwand daher nicht einbringlich machen, ist er aus dem Bundeshaushalt zu begleichen.
+(10) Aus rechtskräftigen Maßnahmen im Rahmen der Marktüberwachung erwächst für den Wirtschaftsakteur kein Anspruch auf Kostenersatz gegenüber der Marktüberwachungsbehörde. Werden im Rahmen der Marktüberwachung Proben entnommen, ist von der Marktüberwachungsbehörde oder von einer von ihr hierzu befugten Person dem Wirtschaftsakteur eine schriftliche Bestätigung über die Probenentnahme sowie auf Verlangen eine Gegenprobe auszufolgen. Auf Verlangen des Wirtschaftsakteurs hat der Bund für die entnommene Probe eine von der Marktüberwachungsbehörde zu bestimmende Entschädigung in der Höhe des Einstandspreises zu leisten, falls dieser mehr als 150 Euro beträgt. Diese Entschädigung entfällt, wenn aufgrund dieser Probe eine Nichtkonformität festgestellt wird.
+(11) Die Marktüberwachungsbehörde ist befugt, von den befugten und notifizierten Stellen die zur Erfüllung ihrer Aufgaben erforderlichen Auskünfte und Unterlagen zu verlangen.
+(12) Die Marktüberwachungsbehörde ist befugt, von den Wirtschaftsakteuren die Übermittlung aller zum Nachweis der Konformität des Produktes erforderlichen Informationen und Unterlagen zu verlangen. Diese Unterlagen und Informationen sind vom Wirtschaftsakteur in deutscher Sprache beizubringen.
+(13) Die Marktüberwachungsbehörde ist für die Abwicklung von Schutzklauselverfahren, wie sie in diesem Bundesgesetz samt den zugehörigen Verordnungen gemäß § 8 vorgesehen sind, zuständig. Bei druckführenden Geräten, die eisenbahnrechtlichen Bestimmungen unterliegen, ist hier die Bundesministerin bzw. der Bundesminister, die oder der gemäß § 69 Z 1 betraut ist, zuständig.
+(14) Über die durchgeführten und geplanten Aktivitäten, insbesondere im Hinblick auf die Erfüllung der Aufgaben nach diesem Paragraphen, hat das Bundesamt für Eich- und Vermessungswesen jährlich einen Tätigkeitsbericht an die Bundesministerin bzw. den Bundesminister für Arbeit und Wirtschaft zu übermitteln.
+
+## § 40a
+<!-- {"label":"§ 40a","id":"NOR40264776","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
+
+**Informationsaustausch-Schnellinformationssystem RAPEX**
+§ 40a. (1) Der nationale Kontaktpunkt für RAPEX (Rapid Information Exchange System) ist die Bundesministerin bzw. der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz.
+(2) Sofern Maßnahmen gemäß Art. 19 der EUMarktüberwachungsverordnung bei einem druckführenden Gerät, von dem ein ernstes Risiko ausgeht, getroffen oder beabsichtigt werden, hat die Marktüberwachungsbehörde unverzüglich im Wege von RAPEX die notwendigen Informationen dem nationalen Kontaktpunkt weiterzuleiten und die jeweils zuständige Bundesministerin bzw. den jeweils zuständigen Bundesminister gemäß § 69 Z 1 zu informieren.
+(3) Bei Vorliegen der Voraussetzungen des Art. 20 der EUMarktüberwachungsverordnung ist die Europäische Kommission über den nationalen Kontaktpunkt mittels RAPEX zu informieren.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40177607","since":"2016-04-20"} -->
+<!-- {"label":"§ 41","id":"NOR40264753","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Verfahren zur Behandlung von druckführenden Geräten, mit denen ein Risiko verbunden ist**
 § 41. (1) Die Marktüberwachungsbehörden haben bei druckführenden Geräten, mit denen ein Risiko verbunden ist, nachstehende Maßnahmen zu ergreifen:
 - 1. Ist die zuständige Marktüberwachungsbehörde gemäß EUMarktüberwachungsverordnung tätig geworden oder hat sie Grund zu der Annahme, dass druckführende Geräte die Gesundheit oder Sicherheit von Menschen sowie Sachgütern gefährden, hat sie zu beurteilen, ob die betreffenden druckführenden Geräte alle gesetzlich festgelegten Anforderungen erfüllen.
 - 2. Die betroffenen Wirtschaftsakteure haben im erforderlichen Umfang mit der Marktüberwachungsbehörde zusammenzuarbeiten, indem sie auch Zugang zu ihren Räumlichkeiten gewähren, die Marktüberwachungsbehörde gegebenenfalls Proben entnehmen lassen oder ihr Muster zur Verfügung stellen und die erforderlichen Unterlagen und Informationen über das betroffene druckführende Gerät, insbesondere auch über Stückzahlen, Herkunft und Abnehmer, zur Verfügung stellen.
-- 3. Gelangt die Marktüberwachungsbehörde im Verlauf dieser Beurteilung zu dem Ergebnis, dass die druckführenden Geräte die gesetzlichen Anforderungen nicht erfüllen, hat sie unverzüglich den betroffenen Wirtschaftsakteur dazu aufzufordern, innerhalb einer von der Marktüberwachungsbehörde vorgeschriebenen, der Art des Risikos angemessenen Frist, alle geeigneten Korrekturmaßnahmen zu ergreifen, um die Übereinstimmung der druckführenden Geräte mit den gesetzlichen Anforderungen herzustellen, sie vom Markt zu nehmen oder zurückzurufen. Für druckführende Geräte gemäß § 40 Abs. 1 sind beim Setzen derartiger Maßnahmen die Bestimmungen der EUMarktüberwachungsverordnung zu berücksichtigen.
+- 3. Gelangt die Marktüberwachungsbehörde im Verlauf dieser Beurteilung zu dem Ergebnis, dass die druckführenden Geräte die gesetzlichen Anforderungen nicht erfüllen, hat sie unverzüglich den betroffenen Wirtschaftsakteur dazu aufzufordern, innerhalb einer von der Marktüberwachungsbehörde vorgeschriebenen, der Art des Risikos angemessenen Frist, alle geeigneten Korrekturmaßnahmen zu ergreifen, um die Übereinstimmung der druckführenden Geräte mit den gesetzlichen Anforderungen herzustellen, sie vom Markt zu nehmen oder zurückzurufen.
 - 4. Die Marktüberwachungsbehörde hat die gegebenenfalls im Konformitätsbewertungsverfahren involvierte notifizierte Stelle zu unterrichten.
-(2) Bei Nichtkonformität von druckführenden Geräten, die nicht auf das Hoheitsgebiet der Republik Österreich beschränkt sind, werden nachstehende Verfahren angewandt:
-- 1. Die zuständige Marktüberwachungsbehörde hat der koordinierenden Stelle gemäß § 39 Abs. 6 die Ergebnisse der Beurteilung, die durchgeführten Maßnahmen und die hiefür relevanten Informationen mitzuteilen.
-- 2. Gelangt die koordinierende Stelle gemäß § 39 Abs. 6 zur Auffassung, dass sich die Nichtkonformität nicht auf das Hoheitsgebiet der Republik Österreich beschränkt, unterrichtet sie die Europäische Kommission und die übrigen Mitgliedstaaten der Europäischen Union über die Ergebnisse der Beurteilung und die Maßnahmen, zu denen der Wirtschaftsakteur aufgefordert wurde.
+(2) Gelangt die Marktüberwachungsbehörde zur Auffassung, dass sich die Nichtkonformität eines druckführenden Gerätes nicht auf das Hoheitsgebiet der Republik Österreich beschränkt, hat sie die Europäische Kommission und die übrigen Mitgliedstaaten der Europäischen Union über die Ergebnisse der Beurteilung und die Maßnahmen, zu denen der Wirtschaftsakteur aufgefordert wurde, zu unterrichten.
 (3) Der Wirtschaftsakteur hat sicherzustellen, dass alle geeigneten Korrekturmaßnahmen, die er ergreift, sich auf sämtliche betroffenen druckführenden Geräte erstrecken, die er in der Europäischen Union auf dem Markt bereitgestellt hat.
 (4) Bei Fortbestehen der Nichtkonformität von druckführenden Geräten werden nachstehende Verfahren angewandt:
-- 1. Ergreift der betreffende Wirtschaftsakteur innerhalb der gemäß Abs. 1 Z 3 festgesetzten Frist keine angemessenen Korrekturmaßnahmen, hat die zuständige Marktüberwachungsbehörde alle geeigneten vorläufigen Maßnahmen zu veranlassen, um die Bereitstellung der druckführenden Geräte zu untersagen oder einzuschränken, die Geräte vom Markt zu nehmen oder zurückzurufen und die koordinierende Stelle gemäß § 39 Abs. 6 zu unterrichten.
-- 2. Die koordinierende Stelle gemäß § 39 Abs. 6 bewertet die Maßnahmen und Informationen. Gelangt sie zur Auffassung, dass die Nichtkonformität mit den verfügten Maßnahmen der meldenden Marktüberwachungsbehörde alleine nicht behoben werden kann, trifft sie weitere verwaltungsrechtliche Maßnahmen hinsichtlich des Inverkehrbringens und der Inbetriebnahme der betroffenen druckführenden Geräte.
-- 3. Die koordinierende Stelle gemäß § 39 Abs. 6 informiert die Europäische Kommission und die übrigen Mitgliedstaaten der Europäischen Union unverzüglich über die insgesamt getroffenen Maßnahmen.
-(5) Die in Abs. 2 Z 1 und Abs. 4 Z 3 genannten Informationen haben alle verfügbaren Angaben zu enthalten, insbesondere die Daten für die Identifizierung der nichtkonformen druckführenden Geräte, die Herkunft der Geräte, die Art der behaupteten Nichtkonformität und des Risikos sowie die Art und Dauer der ergriffenen nationalen Maßnahmen und die von dem relevanten Wirtschaftsakteur vorgebrachten Argumente. Die Informationen haben insbesondere zu enthalten, ob die Nichtkonformität darauf zurückzuführen ist, dass
+- 1. Ergreift der betreffende Wirtschaftsakteur innerhalb der gemäß Abs. 1 Z 3 festgesetzten Frist keine angemessenen Korrekturmaßnahmen, hat die zuständige Marktüberwachungsbehörde alle geeigneten vorläufigen Maßnahmen zu veranlassen, um die Bereitstellung der druckführenden Geräte zu untersagen oder einzuschränken, die Geräte vom Markt zu nehmen oder zurückzurufen.
+- 2. Die Marktüberwachungsbehörde informiert die Europäische Kommission und die übrigen Mitgliedstaaten der Europäischen Union unverzüglich über die insgesamt getroffenen Maßnahmen.
+(5) Die in Abs. 2 und Abs. 4 Z 2 genannten Informationen haben alle verfügbaren Angaben zu enthalten, insbesondere die Daten für die Identifizierung der nichtkonformen druckführenden Geräte, die Herkunft der Geräte, die Art der behaupteten Nichtkonformität und des Risikos sowie die Art und Dauer der ergriffenen nationalen Maßnahmen und die von dem relevanten Wirtschaftsakteur vorgebrachten Argumente. Die Informationen haben insbesondere zu enthalten, ob die Nichtkonformität darauf zurückzuführen ist, dass
 - 1. die druckführenden Geräte die festgelegten Anforderungen hinsichtlich der Gesundheit oder Sicherheit von Menschen oder anderer im öffentlichen Interesse schützenswerter Aspekte nicht erfüllen, oder
 - 2. die im Zusammenhang mit druckführenden Geräten genannten Normen oder technischen Regelwerke unzureichend sind.
-(6) Haben weder ein anderer Mitgliedstaat der Europäischen Union noch die Europäische Kommission innerhalb von zwei Monaten nach Erhalt der in Abs. 4 Z 3 genannten Informationen einen Einwand gegen die gemäß Abs. 4 Z 1 oder 2 getroffenen Maßnahmen erhoben, so gelten die Maßnahmen als gerechtfertigt, anderenfalls gilt ein Schutzklauselverfahren gegen die österreichischen Maßnahmen als eingeleitet.
-(7) Von anderen Mitgliedstaaten der Europäischen Union entsprechend einem Schutzklauselverfahren erlassene Maßnahmen und weitere Informationen über die Nichtkonformität von druckführenden Geräten werden von der koordinierenden Stelle gemäß § 39 Abs. 6 bewertet und erforderlichenfalls die Marktüberwachungsbehörden angewiesen, unverzüglich geeignete restriktive Maßnahmen hinsichtlich der betreffenden druckführenden Geräte zu treffen, wie etwa die Rücknahme der Geräte vom Markt. Falls die koordinierende Stelle gemäß § 39 Abs. 6 den von anderen Mitgliedstaaten der Europäischen Union getroffenen Maßnahmen nicht zustimmt, unterrichtet sie die Europäische Kommission über ihre Einwände.
+(6) Haben weder ein anderer Mitgliedstaat der Europäischen Union noch die Europäische Kommission bei druckführenden Geräten gemäß § 3 Abs. 1 Z 1 innerhalb von drei Monaten und bei druckführenden Geräten gemäß § 3 Abs. 1 Z 2 innerhalb von zwei Monaten nach Erhalt der in Abs. 4 Z 2 genannten Informationen einen Einwand gegen die gemäß Abs. 4 Z 1 getroffenen Maßnahmen erhoben, so gelten die Maßnahmen als gerechtfertigt, anderenfalls gilt ein Schutzklauselverfahren gegen die österreichischen Maßnahmen als eingeleitet..
+(7) Von anderen Mitgliedstaaten der Europäischen Union entsprechend einem Schutzklauselverfahren erlassene Maßnahmen sind von der Marktüberwachungsbehörde zu bewerten und es sind erforderlichenfalls unverzüglich geeignete restriktive Maßnahmen hinsichtlich der betreffenden druckführenden Geräte, wie etwa die Rücknahme der Geräte vom Markt, zu treffen. Die Marktüberwachungsbehörde unterrichtet die Europäische Kommission und die übrigen Mitgliedstaaten unverzüglich über alle erlassenen Maßnahmen und jede weitere ihr vorliegende Information über die Nichtkonformität des druckführenden Geräts, sowie, falls die Marktüberwachungsbehörde den von anderen Mitgliedstaaten der Europäischen Union getroffenen Maßnahmen nicht zustimmt, über ihre Einwände.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40177608","since":"2016-04-20"} -->
+<!-- {"label":"§ 42","id":"NOR40264754","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Schutzklauselverfahren der Europäischen Union**
-§ 42. (1) Sind Maßnahmen österreichischer Behörden durch ein Schutzklauselverfahren der Europäischen Kommission betroffen, hat die koordinierende Stelle gemäß § 39 Abs. 6 den österreichischen Standpunkt zu vertreten.
-(2) Hält die Europäische Kommission die getroffene Maßnahme für gerechtfertigt, sind von der koordinierenden Stelle gemäß § 39 Abs. 6 im Falle österreichischer Betroffenheit die erforderlichen Maßnahmen zu veranlassen oder fortzusetzen, um sicherzustellen, dass die nichtkonformen druckführenden Geräte vom Markt genommen werden. Die koordinierende Stelle gemäß § 39 Abs. 6 unterrichtet die Europäische Kommission darüber. Hält die Europäische Kommission eine von österreichischen Behörden getroffene Maßnahme für nicht gerechtfertigt, so ist diese Maßnahme zurückzuziehen.
-(3) Gilt eine von einem Mitgliedstaat der Europäischen Union getroffene Maßnahme als gerechtfertigt und wird die Nichtkonformität der druckführenden Geräte mit Mängeln einer einschlägigen harmonisierten Norm gemäß § 41 Abs. 5 Z 2 begründet und leitet die Europäische Kommission das Verfahren nach Art. 11 der Verordnung (EU) Nr. 1025/2012 ein, so wird der österreichische Standpunkt entsprechend dem Notifikationsgesetz 1999 – NotifG 1999, BGBl. I Nr. 183/1999, vom Bundesminister für Wissenschaft, Forschung und Wirtschaft vertreten.
+§ 42. (1) Sind Maßnahmen der österreichischen Marktüberwachungsbehörde durch ein Schutzklauselverfahren der Europäischen Kommission betroffen, hat die Marktüberwachungsbehörde den österreichischen Standpunkt zu vertreten.
+(2) Hält die Europäische Kommission die getroffene Maßnahme für gerechtfertigt, sind von der Marktüberwachungsbehörde im Falle österreichischer Betroffenheit die erforderlichen Maßnahmen zu veranlassen oder fortzusetzen, um sicherzustellen, dass die nichtkonformen druckführenden Geräte vom Markt genommen werden. Die Marktüberwachungsbehörde unterrichtet die Europäische Kommission darüber. Hält die Europäische Kommission eine von der österreichischen Marktüberwachungsbehörde getroffene Maßnahme für nicht gerechtfertigt, so ist diese Maßnahme zurückzuziehen.
+(3) Gilt eine von einem Mitgliedstaat der Europäischen Union getroffene Maßnahme als gerechtfertigt und wird die Nichtkonformität der druckführenden Geräte mit Mängeln einer einschlägigen harmonisierten Norm gemäß § 41 Abs. 5 Z 2 begründet und leitet die Europäische Kommission das Verfahren nach Art. 11 der Verordnung (EU) Nr. 1025/2012 ein, so wird der österreichische Standpunkt entsprechend dem Notifikationsgesetz 1999 – NotifG 1999, BGBl. I Nr. 183/1999, von der Bundesministerin bzw. vom Bundesminister für Arbeit und Wirtschaft vertreten.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40177609","since":"2016-04-20"} -->
+<!-- {"label":"§ 43","id":"NOR40264755","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Konforme druckführende Geräte, die ein Risiko darstellen**
-§ 43. (1) Die Marktüberwachungsbehörden haben bei druckführenden Geräten, mit denen ein Risiko verbunden ist, nachstehende Maßnahmen zu ergreifen:
-- 1. Stellt die zuständige Marktüberwachungsbehörde nach Beurteilung gemäß § 41 Abs. 1 fest, dass druckführende Geräte ein Risiko für die Gesundheit oder Sicherheit von Menschen sowie Sachgütern darstellen, obwohl sie mit den produktspezifisch geltenden gesetzlichen Anforderungen übereinstimmen, hat die Marktüberwachungsbehörde den betroffenen Wirtschaftsakteur dazu aufzufordern, alle geeigneten Maßnahmen zu ergreifen, um dafür zu sorgen, dass die betreffenden druckführenden Geräte bei ihrem Inverkehrbringen dieses Risiko nicht mehr aufweisen oder dass sie innerhalb einer der Art des Risikos angemessenen, vertretbaren Frist, die die Behörde vorschreiben kann, vom Markt genommen oder zurückgerufen werden.
-- 2. Die Marktüberwachungsbehörde hat der koordinierenden Stelle gemäß § 39 Abs. 6 die getroffenen Maßnahmen und die hiefür relevanten Informationen mitzuteilen.
-- 3. Die koordinierende Stelle gemäß § 39 Abs. 6 hat die Maßnahmen und Informationen zu bewerten. Gelangt sie zur Auffassung, dass die Nichtkonformität mit den verfügten Maßnahmen der meldenden Behörde alleine nicht behoben werden kann, trifft sie weitere verwaltungsrechtliche Maßnahmen hinsichtlich des Inverkehrbringens und der Inbetriebnahme der betroffenen druckführenden Geräte.
+§ 43. (1) Stellt die Marktüberwachungsbehörde nach Beurteilung gemäß § 41 Abs. 1 fest, dass druckführende Geräte ein Risiko für die Gesundheit oder Sicherheit von Menschen sowie Sachgütern darstellen, obwohl sie mit den produktspezifisch geltenden gesetzlichen Anforderungen übereinstimmen, hat die Marktüberwachungsbehörde den betroffenen Wirtschaftsakteur dazu aufzufordern, alle geeigneten Maßnahmen zu ergreifen, um dafür zu sorgen, dass die betreffenden druckführenden Geräte bei ihrem Inverkehrbringen dieses Risiko nicht mehr aufweisen oder dass sie innerhalb einer der Art des Risikos angemessenen, vertretbaren Frist, die die Marktüberwachungsbehörde vorschreiben kann, vom Markt genommen oder zurückgerufen werden.
 (2) Der Wirtschaftsakteur hat sicherzustellen, dass die ergriffenen Korrekturmaßnahmen sich auf sämtliche betroffene druckführende Geräte, die er in der Europäischen Union auf dem Markt bereitgestellt hat oder verwendet, erstrecken.
-(3) Die koordinierende Stelle gemäß § 39 Abs. 6 hat die Europäische Kommission und die übrigen Mitgliedstaaten der Europäischen Union unverzüglich über die gemäß Abs. 1 getroffenen Maßnahmen zu unterrichten. Aus diesen Informationen gehen alle verfügbaren Angaben hervor, insbesondere die Daten für die Identifizierung der betreffenden druckführenden Geräte, ihre Herkunft, ihre Lieferkette, die Art des Risikos sowie die Art und Dauer der ergriffenen nationalen Maßnahmen.
-(4) Die koordinierende Stelle gemäß § 39 Abs. 6 vertritt den österreichischen Standpunkt im auf die Meldung an die Europäische Kommission folgenden Prüfverfahren durch die Europäische Kommission und setzt gegebenenfalls die Entscheidung der Europäischen Kommission um.
+(3) Die Marktüberwachungsbehörde hat die Europäische Kommission und die übrigen Mitgliedstaaten der Europäischen Union unverzüglich über die gemäß Abs. 1 getroffenen Maßnahmen zu unterrichten. Aus diesen Informationen gehen alle verfügbaren Angaben hervor, insbesondere die Daten für die Identifizierung der betreffenden druckführenden Geräte, ihre Herkunft, ihre Lieferkette, die Art des Risikos sowie die Art und Dauer der ergriffenen nationalen Maßnahmen.
+(4) Die Marktüberwachungsbehörde vertritt den österreichischen Standpunkt im auf die Meldung an die Europäische Kommission folgenden Prüfverfahren durch die Europäische Kommission und setzt gegebenenfalls die Entscheidung der Europäischen Kommission um.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40177610","since":"2016-04-20"} -->
+<!-- {"label":"§ 44","id":"NOR40264756","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Formale Nichtkonformität**
-§ 44. (1) Unbeschadet des Verfahrens gemäß § 43 zur Behandlung von druckführenden Geräten, mit denen ein Risiko verbunden ist, hat die Marktüberwachungsbehörde den betroffenen Wirtschaftsakteur aufzufordern, die betreffende Nichtkonformität zu korrigieren, falls sie einen der folgenden Fälle feststellt:
+§ 44. (1) Unbeschadet des Verfahrens gemäß § 41 zur Behandlung von druckführenden Geräten, mit denen ein Risiko verbunden ist, hat die Marktüberwachungsbehörde den betroffenen Wirtschaftsakteur aufzufordern, die betreffende Nichtkonformität zu korrigieren, falls sie einen der folgenden Fälle feststellt:
 - 1. die Konformitätskennzeichnung wurde unter Nichteinhaltung der allgemeinen Grundsätze der für die betroffenen druckführenden Geräte jeweils relevanten Vorschriften gemäß § 6 erstellt;
 - 2. die Konformitätskennzeichnung wurde nicht angebracht;
 - 3. die EUKonformitätserklärung für druckführende Geräte gemäß § 3 Abs. 1 Z 1 wurde nicht ausgestellt;
 - 4. die EUKonformitätserklärung für druckführende Geräte gemäß § 3 Abs. 1 Z 1 wurde nicht ordnungsgemäß ausgestellt;
 - 5. die technischen Unterlagen sind entweder nicht verfügbar oder unvollständig;
-- 6. die Verpflichtungen der Hersteller gemäß § 9 oder die Verpflichtungen der Einführer gemäß § 11 sind nicht erfüllt.
-(2) Besteht die Nichtkonformität gemäß Abs. 1 weiter, hat die betroffene Marktüberwachungsbehörde alle geeigneten Maßnahmen zu treffen, um die Bereitstellung der druckführenden Geräte auf dem Markt zu beschränken oder zu untersagen oder um sicherzustellen, dass sie zurückgerufen oder vom Markt genommen werden.
+- 6. die in § 9 Abs. 7 oder § 11 Abs. 4 genannten Angaben fehlen, sind falsch oder unvollständig;
+- 7. eine andere Verwaltungsanforderung nach § 9 oder § 11 ist nicht erfüllt;
+- 8. hinsichtlich unter § 3 Abs. 1 Z 2 fallende druckführende Geräte wurden die formalen Anforderungen in diesem Bundesgesetz samt den zugehörigen Verordnungen nach § 8 nicht erfüllt.
+(2) Besteht die Nichtkonformität gemäß Abs. 1 weiter, hat die Marktüberwachungsbehörde alle geeigneten Maßnahmen zu treffen, um die Bereitstellung der druckführenden Geräte auf dem Markt zu beschränken oder zu untersagen oder um sicherzustellen, dass sie zurückgerufen oder vom Markt genommen werden.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40177611","since":"2016-04-20"} -->
+<!-- {"label":"§ 45","id":"NOR40264757","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Verordnungsermächtigung**
-§ 45. Der jeweils zuständige Bundesminister gemäß § 39 Abs. 6 kann zum Schutzklauselverfahren und zur Konformitätskennzeichnung gemäß den §§ 40 bis 44 nähere produktspezifische oder akteursspezifische Bestimmungen mittels Verordnung erlassen.
+§ 45. Die zuständige Bundesministerin bzw. der zuständige Bundesminister gemäß § 69 Z 1 kann mit Verordnung nähere Bestimmungen für die Durchführung der Marktüberwachung und das Schutzklauselverfahren erlassen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40177612","since":"2016-04-20"} -->
@@ -548,7 +555,7 @@ zu erzeugen. Zum Dampfkessel zählen auch im Rauchgasstrom liegende Überhitzer,
 (5) Vor der Inbetriebnahme eines gemäß Abs. 3 reparierten oder geänderten druckführenden Gerätes mit niedrigem Gefahrenpotential hat der Betreiber oder dessen bevollmächtigte sachkundige Person den ordnungsgemäßen Zustand einschließlich der Eignung und Funktion der Ausrüstung des druckführenden Gerätes zu kontrollieren.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40177618","since":"2016-04-20"} -->
+<!-- {"label":"§ 52","id":"NOR40264758","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Verordnungsermächtigung**
 § 52. Nähere Bestimmungen über
@@ -561,7 +568,7 @@ zu erzeugen. Zum Dampfkessel zählen auch im Rauchgasstrom liegende Überhitzer,
 - 7. die Grenzen zwischen niedrigem und hohem Gefahrenpotential von druckführenden Geräten in Abhängigkeit ihrer Inhaltsstoffe und Betriebsbedingungen,
 - 8. die Erleichterungen von Vorschriften betreffend die Inbetriebnahme, die Füllung und die erste Betriebsprüfung auf Grund von Auslegung und vorgesehenem Betrieb der druckführenden Geräte,
 - 9. das Verfahren für und die Prüfungen nach Reparaturen und Änderungen
-können vom Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Verordnung erlassen werden.
+können von der Bundesministerin bzw. vom Bundesminister für Arbeit und Wirtschaft durch Verordnung erlassen werden.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40177619","since":"2016-04-20"} -->
@@ -589,21 +596,21 @@ können vom Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Ver
 (4) Die Sicherheit eines druckführenden Gerätes muss durch die Überwachung gemäß Abs. 1 gewährleistet sein. Dies ist von der zuständigen Prüfstelle für den Betrieb zu bescheinigen. Wechselt der Betreiber innerhalb der Prüffrist die Prüfstelle für den Betrieb, hat die nun zuständige Prüfstelle für den Betrieb die Sicherheit des druckführenden Gerätes für die restliche Prüffrist zu bescheinigen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40177621","since":"2016-04-20"} -->
+<!-- {"label":"§ 55","id":"NOR40264759","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Überwachung gemäß Sonderbestimmungen**
-§ 55. (1) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft kann für bestimmte Arten von druckführenden Geräten, die von gleichen Schädigungs- und Versagensmechanismen betroffen sind, unter Berücksichtigung der Grundsätze des § 53, mit Verordnung Sonderbestimmungen für wiederkehrende Untersuchungen dieser Geräte hinsichtlich Art und Umfang, Aufgaben des Betreibers und der Prüfstelle für den Betrieb sowie der Prüffristen festlegen.
+§ 55. (1) Die Bundesministerin bzw. der Bundesminister für Arbeit und Wirtschaft kann für bestimmte Arten von druckführenden Geräten, die von gleichen Schädigungs- und Versagensmechanismen betroffen sind, unter Berücksichtigung der Grundsätze des § 53, mit Verordnung Sonderbestimmungen für wiederkehrende Untersuchungen dieser Geräte hinsichtlich Art und Umfang, Aufgaben des Betreibers und der Prüfstelle für den Betrieb sowie der Prüffristen festlegen.
 (2) Druckführende Geräte, die von einer der Sonderbestimmungen gemäß Abs. 1 erfasst sind, sind der zutreffenden Sonderbestimmung zuzuteilen und unbeschadet des § 54 Abs. 3 gemäß dieser zu überprüfen. Ausgenommen sind jene druckführenden Geräte, die Teil einer Installation sind, welche einer risikoorientierten Inspektion gemäß § 57 zugeteilt ist.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40177622","since":"2016-04-20"} -->
+<!-- {"label":"§ 56","id":"NOR40264760","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Überwachung gemäß Prüfstufen**
-§ 56. (1) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft kann mit Verordnung Prüfstufen festlegen, die durch gleiche technische Kriterien des Betriebes sowie die daraus ableitbaren vorhersehbaren und zu erwartenden Schädigungs- und Versagensmechanismen definiert sind. Mit den Prüfstufen sind im Sinne des § 53 Art, Umfang und Aufgaben des Betreibers oder Eigentümers und der Prüfstelle für den Betrieb sowie Fristen der wiederkehrenden Untersuchungen festzulegen.
+§ 56. (1) Die Bundesministerin bzw. der Bundesminister für Arbeit und Wirtschaft kann mit Verordnung Prüfstufen festlegen, die durch gleiche technische Kriterien des Betriebes sowie die daraus ableitbaren vorhersehbaren und zu erwartenden Schädigungs- und Versagensmechanismen definiert sind. Mit den Prüfstufen sind im Sinne des § 53 Art, Umfang und Aufgaben des Betreibers oder Eigentümers und der Prüfstelle für den Betrieb sowie Fristen der wiederkehrenden Untersuchungen festzulegen.
 (2) Für druckführende Geräte, die nicht von einer Sonderbestimmung gemäß § 55 erfasst oder einer risikoorientierten Inspektion gemäß § 57 zugeteilt sind, sind die technischen Kriterien des Betriebes sowie die dabei möglicherweise auftretenden Schädigungsmechanismen und erforderlichen Maßnahmen im Sinne des § 53 zu ermitteln. Solche druckführenden Geräte sind nach den ermittelten technischen Kriterien der für sie zutreffenden Prüfstufe zuzuteilen und die Überwachung entsprechend dieser Prüfstufe durchzuführen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40177623","since":"2016-04-20"} -->
+<!-- {"label":"§ 57","id":"NOR40264761","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Überwachung gemäß risikoorientierter Inspektion**
 § 57. (1) Mit der risikoorientierten Inspektion (ROI) werden die Methoden und Intervalle der wiederkehrenden Untersuchungen für druckführende Geräte und Baugruppen in Abhängigkeit von den Schadensauswirkungen und der Schadenseintrittswahrscheinlichkeit festgelegt. Unter Anwendung des § 53 darf eine ROI unter folgenden Voraussetzungen angewandt werden:
@@ -616,52 +623,52 @@ können vom Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Ver
 - 7. Die aufgrund des Prüf- und Inspektionsplanes erforderlichen zerstörungsfreien Prüfungen sind von dafür akkreditierten Stellen durchzuführen und zu dokumentieren und von der Inspektionsstelle für die Betriebsphase zu bewerten.
 - 8. Von der Inspektionsstelle für die Betriebsphase sind wiederkehrende Untersuchungen gemäß dem Prüf- und Inspektionsplan, der jedenfalls wiederkehrende Druckprüfungen im Sinne der gemäß § 52 erlassenen Verordnungen enthalten muss, durchzuführen.
 - 9. Risikoorientierte Instandhaltungsplanungen und Wartungen sind in Abstimmung mit dem von der Inspektionsstelle für die Betriebsphase festgelegten Prüf- und Inspektionsplan vorzunehmen.
-- 10. Die Inspektionsstelle für die Betriebsphase gemäß § 19 hat einen Prüfbericht zu Z 6 zu erstellen und dem Bundesminister für Wissenschaft, Forschung und Wirtschaft vorzulegen, der dazu innerhalb von zwölf Wochen eine technische Beurteilung abgeben kann. Die technische Beurteilung ist für die Zuteilung und die endgültige Ausführung der ROI bindend. Wird keine technische Beurteilung abgegeben, dürfen die Überwachungsmaßnahmen und -intervalle nach der vorgelegten ROI angewandt werden. Darüber ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft zu informieren.
-(2) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft kann durch Verordnung nähere Bestimmungen zu den bei risikoorientierter Inspektion anzuwendenden Verfahren, Voraussetzungen, Aufgaben und Anforderungen an Betreiber und Inspektionsstellen erlassen.
+- 10. Die Inspektionsstelle für die Betriebsphase gemäß § 19 hat einen Prüfbericht zu Z 6 zu erstellen und der Bundesministerin bzw. dem Bundesminister für Arbeit und Wirtschaft vorzulegen, der dazu innerhalb von zwölf Wochen eine technische Beurteilung abgeben kann. Die technische Beurteilung ist für die Zuteilung und die endgültige Ausführung der ROI bindend. Wird keine technische Beurteilung abgegeben, dürfen die Überwachungsmaßnahmen und -intervalle nach der vorgelegten ROI angewandt werden. Darüber ist die Bundesministerin bzw. der Bundesminister für Arbeit und Wirtschaft zu informieren.
+(2) Die Bundesministerin bzw. der Bundesminister für Arbeit und Wirtschaft kann durch Verordnung nähere Bestimmungen zu den bei risikoorientierter Inspektion anzuwendenden Verfahren, Voraussetzungen, Aufgaben und Anforderungen an Betreiber und Inspektionsstellen erlassen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40177624","since":"2016-04-20"} -->
+<!-- {"label":"§ 58","id":"NOR40264762","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Überwachung gemäß speziellem Prüfprogramm**
-§ 58. Für druckführende Geräte, die nicht von einer Sonderbestimmung gemäß § 55 oder einer risikoorientierten Inspektion gemäß § 57 erfasst sind und für die aus technischen Gründen unter Beachtung der Verhältnismäßigkeit des Aufwandes eine Zuteilung zu einer Prüfstufe nicht zweckmäßig ist, kann der Bundesminister für Wissenschaft, Forschung und Wirtschaft mit Verordnung Verfahren festlegen, mit denen die für die Betriebsphase zuständigen Inspektionsstellen unter Anwendung der Bestimmungen des § 53 spezielle Prüfprogramme für die wiederkehrenden Untersuchungen erstellen.
+§ 58. Für druckführende Geräte, die nicht von einer Sonderbestimmung gemäß § 55 oder einer risikoorientierten Inspektion gemäß § 57 erfasst sind und für die aus technischen Gründen unter Beachtung der Verhältnismäßigkeit des Aufwandes eine Zuteilung zu einer Prüfstufe nicht zweckmäßig ist, kann die Bundesministerin bzw. der Bundesminister für Arbeit und Wirtschaft mit Verordnung Verfahren festlegen, mit denen die für die Betriebsphase zuständigen Inspektionsstellen unter Anwendung der Bestimmungen des § 53 spezielle Prüfprogramme für die wiederkehrenden Untersuchungen erstellen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40177625","since":"2016-04-20"} -->
+<!-- {"label":"§ 59","id":"NOR40264763","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Ortsbewegliche Druckgeräte**
-§ 59. Nähere Bestimmungen für die Inspektionen in der Betriebsphase sowie nach Reparaturen oder Änderungen von druckführenden Geräten gemäß § 3 Abs. 1 Z 2 und 7, ausgenommen ortsbewegliche Druckgeräte, die gemäß Art. 1 der Richtlinie 2010/35/EU ausschließlich zur Beförderung gefährlicher Güter zwischen Mitgliedstaaten und Drittländern verwendet werden, können vom Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Verordnung festgelegt werden.
+§ 59. Nähere Bestimmungen für die Inspektionen in der Betriebsphase sowie nach Reparaturen oder Änderungen von druckführenden Geräten gemäß § 3 Abs. 1 Z 2 und 7, ausgenommen ortsbewegliche Druckgeräte, die gemäß Art. 1 der Richtlinie 2010/35/EU ausschließlich zur Beförderung gefährlicher Güter zwischen Mitgliedstaaten und Drittländern verwendet werden, können von der Bundesministerin bzw. vom Bundesminister für Arbeit und Wirtschaft durch Verordnung festgelegt werden.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40177626","since":"2016-04-20"} -->
+<!-- {"label":"§ 60","id":"NOR40264764","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Kraftgastanks**
-§ 60. Nähere Bestimmungen hinsichtlich der Befüllung, der periodischen Kontrollen, der Reparaturen und Änderungen von druckführenden Geräten gemäß § 3 Abs. 1 Z 4 einschließlich der sie durchführenden technischen Dienste können vom Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Verordnung festgelegt werden.
+§ 60. Nähere Bestimmungen hinsichtlich der Befüllung, der periodischen Kontrollen, der Reparaturen und Änderungen von druckführenden Geräten gemäß § 3 Abs. 1 Z 4 einschließlich der sie durchführenden technischen Dienste können von der Bundesministerin bzw. vom Bundesminister für Arbeit und Wirtschaft durch Verordnung festgelegt werden.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40177627","since":"2016-04-20"} -->
+<!-- {"label":"§ 61","id":"NOR40264765","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Geräte mit geringem Risiko**
-§ 61. Der Bundesminister für Wissenschaft, Forschung und Wirtschaft kann mit Verordnung für druckführende Geräte gemäß § 3 Abs. 1 Z 1, 5 und 6 mit niedrigem Gefahrenpotential oder geringen vorhersehbaren und zu erwartenden Schädigungs- und Versagensmechanismen nähere Bestimmungen über Art, Umfang und Häufigkeit von periodischen Kontrollen festlegen.
+§ 61. Die Bundesministerin bzw. der Bundesminister für Arbeit und Wirtschaft kann mit Verordnung für druckführende Geräte gemäß § 3 Abs. 1 Z 1, 5 und 6 mit niedrigem Gefahrenpotential oder geringen vorhersehbaren und zu erwartenden Schädigungs- und Versagensmechanismen nähere Bestimmungen über Art, Umfang und Häufigkeit von periodischen Kontrollen festlegen.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40177628","since":"2016-04-20"} -->
+<!-- {"label":"§ 62","id":"NOR40264766","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Wiederinbetriebnahme**
-§ 62. Werden bereits in Betrieb gestandene druckführende Geräte gemäß § 3 Abs. 1 Z 1, 5 und 6 an einen anderen Aufstellungsort gebracht oder waren solche länger als ein Jahr durchgehend nicht in Betrieb, so sind vor Wiederaufnahme des Betriebes die durch die Betriebsunterbrechung oder Ortsveränderung nach vernünftigem Ermessen vorhersehbaren und zu erwartenden Schädigungen, welche die Integrität der druckführenden Geräte gefährden könnten, zu identifizieren und Überprüfungen festzulegen, die eine sicherheitstechnische Beurteilung für den weiteren Betrieb ermöglichen (Vornahme einer Betriebsprüfung). Analyse und Überprüfungen sind für druckführende Geräte mit hohem Gefahrenpotential von einer Inspektionsstelle für die Betriebsphase gemäß § 19 oder einem betriebseigenen Prüfdienst für solche mit niedrigem Gefahrenpotential von sachkundigen Personen durchzuführen. Der Bundesminister für Wissenschaft, Forschung und Wirtschaft kann durch Verordnung nähere Bestimmungen zu den bei der Betriebsprüfung anzuwendenden Verfahren, Voraussetzungen, Bescheinigungen, Aufgaben und Anforderungen an Betreiber und Prüfstellen festlegen.
+§ 62. Werden bereits in Betrieb gestandene druckführende Geräte gemäß § 3 Abs. 1 Z 1, 5 und 6 an einen anderen Aufstellungsort gebracht oder waren solche länger als ein Jahr durchgehend nicht in Betrieb, so sind vor Wiederaufnahme des Betriebes die durch die Betriebsunterbrechung oder Ortsveränderung nach vernünftigem Ermessen vorhersehbaren und zu erwartenden Schädigungen, welche die Integrität der druckführenden Geräte gefährden könnten, zu identifizieren und Überprüfungen festzulegen, die eine sicherheitstechnische Beurteilung für den weiteren Betrieb ermöglichen (Vornahme einer Betriebsprüfung). Analyse und Überprüfungen sind für druckführende Geräte mit hohem Gefahrenpotential von einer Inspektionsstelle für die Betriebsphase gemäß § 19 oder einem betriebseigenen Prüfdienst für solche mit niedrigem Gefahrenpotential von sachkundigen Personen durchzuführen. Die Bundesministerin bzw. der Bundesminister für Arbeit und Wirtschaft kann durch Verordnung nähere Bestimmungen zu den bei der Betriebsprüfung anzuwendenden Verfahren, Voraussetzungen, Bescheinigungen, Aufgaben und Anforderungen an Betreiber und Prüfstellen festlegen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40177629","since":"2016-04-20"} -->
+<!-- {"label":"§ 63","id":"NOR40264767","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Wiederkehrende Untersuchungen in einem anderen Mitgliedstaat**
-§ 63. Bezüglich der Anerkennung von wiederkehrenden Untersuchungen an druckführenden Geräten, ausgenommen Geräte gemäß § 3 Abs. 1 Z 2, die in einem anderen Mitgliedstaat durchgeführt wurden, wird unbeschadet der Bestimmungen zur Wiederinbetriebnahme gemäß § 62 auf die Bestimmungen der Verordnung (EG) Nr. 764/2008 zur Festlegung von Verfahren im Zusammenhang mit der Anwendung bestimmter nationaler technischer Vorschriften für Produkte, die in einem anderen Mitgliedstaat rechtmäßig in den Verkehr gebracht worden sind, und zur Aufhebung der Entscheidung Nr. 3052/95/EG, ABl. Nr. L 218 vom 13.08.2008 S. 21, verwiesen.
+§ 63. Bezüglich der Anerkennung von wiederkehrenden Untersuchungen an druckführenden Geräten, ausgenommen Geräte gemäß § 3 Abs. 1 Z 2, die in einem anderen Mitgliedstaat durchgeführt wurden, wird unbeschadet der Bestimmungen zur Wiederinbetriebnahme gemäß § 62 auf die Bestimmungen der Verordnung (EU) 2019/515 über die gegenseitige Anerkennung von Waren, die in einem anderen Mitgliedstaat rechtmäßig in Verkehr gebracht worden sind und zur Aufhebung der Verordnung (EG) Nr. 764/2008, ABl. Nr. L 91 vom 29.03.2019 S. 1, verwiesen.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40177630","since":"2016-04-20"} -->
+<!-- {"label":"§ 64","id":"NOR40264768","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **9. Abschnitt**
 **Allgemeine Bestimmungen der Vollziehung**
 **Ausnahmefälle**
-§ 64. Der Bundesminister für Wissenschaft, Forschung und Wirtschaft kann in begründeten Einzelfällen Individualgenehmigungen für das Inverkehrbringen, die Installation und die Betriebsphase von druckführenden Geräten mit Bescheid erteilen, sofern
+§ 64. Die Bundesministerin bzw. der Bundesminister für Arbeit und Wirtschaft kann in begründeten Einzelfällen Individualgenehmigungen für das Inverkehrbringen, die Installation und die Betriebsphase von druckführenden Geräten mit Bescheid erteilen, sofern
 - 1. die jeweils zutreffenden wesentlichen Sicherheitsanforderungen oder die Grundsätze für einen sicheren Betrieb gemäß den §§ 4, 46 und 53 gewahrt bleiben,
 - 2. ein zumindest gleichwertiges Sicherheitsniveau gegeben ist,
 - 3. die Verhältnismäßigkeit von Aufwand zu dessen Nutzen verbessert wird und
@@ -674,55 +681,68 @@ können vom Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Ver
 § 65. Hinsichtlich der Haftung für fehlerhafte, vom Geltungsbereich dieses Bundesgesetzes betroffene Produkte gelten unbeschadet des § 66 die Bestimmungen des Produkthaftungsgesetzes, BGBl. Nr. 99/1988.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40177632","since":"2016-04-20"} -->
+<!-- {"label":"§ 66","id":"NOR40264769","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Deckungsvorsorge**
-§ 66. Die Mindesthöhe der Deckungssummen für Personenschäden, Sachschäden und Vermögensschäden gemäß Anlage I Teile 1 und 4 können vom Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Bescheid oder Verordnung festgelegt werden.
+§ 66. Die Mindesthöhe der Deckungssummen für Personenschäden, Sachschäden und Vermögensschäden gemäß Anlage I Teile 1 und 4 können von der Bundesministerin bzw. vom Bundesminister für Arbeit und Wirtschaft durch Bescheid oder Verordnung festgelegt werden.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40177633","since":"2016-04-20"} -->
+<!-- {"label":"§ 67","id":"NOR40264770","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Statistik**
-§ 67. (1) Konformitätsbewertungsstellen, die vom Bundesminister für Wissenschaft, Forschung und Wirtschaft befugt worden sind, haben diesem jährlich einen Tätigkeitsbericht vorzulegen.
-(2) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat anhand der Berichte gemäß Abs. 1 eine Statistik unter den Gesichtspunkten der Sicherheitstechnik, der Information der Wirtschaft und der Kontrolle der Überwachung zu erstellen.
-(3) Nähere Bestimmungen über die Vorlage der Berichte sowie über den Umfang der Statistik und deren Veröffentlichung können vom Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Verordnung festgelegt werden.
+§ 67. (1) Konformitätsbewertungsstellen, die von der Bundesministerin bzw. vom Bundesminister für Arbeit und Wirtschaft befugt worden sind, haben diesem jährlich einen Tätigkeitsbericht vorzulegen.
+(2) Die Bundesministerin bzw. der Bundesminister für Arbeit und Wirtschaft hat anhand der Berichte gemäß Abs. 1 eine Statistik unter den Gesichtspunkten der Sicherheitstechnik, der Information der Wirtschaft und der Kontrolle der Überwachung zu erstellen.
+(3) Nähere Bestimmungen über die Vorlage der Berichte sowie über den Umfang der Statistik und deren Veröffentlichung können von der Bundesministerin bzw. vom Bundesminister für Arbeit und Wirtschaft durch Verordnung festgelegt werden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40177634","since":"2016-04-20"} -->
+<!-- {"label":"§ 68","id":"NOR40264771","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Strafbestimmungen**
-§ 68. Eine Verwaltungsübertretung begeht und ist dafür von der Marktüberwachungsbehörde mit einer Geldstrafe
+§ 68. (1) Eine Verwaltungsübertretung begeht und ist dafür mit einer Geldstrafe
 - 1. bis zu 10 000 Euro zu bestrafen, wer
   - a) druckführende Geräte nach Reparaturen oder Änderungen entgegen den Bestimmungen des § 51 wieder in Betrieb nimmt;
   - b) beim Füllen von druckführenden Geräten den § 49 samt den zugehörigen Verordnungen gemäß § 52 missachtet;
   - c) Druckprüfungen nicht gemäß § 47 durchführt;
-  - d) als Hersteller der Forderung nach periodischer Bewertung und Überwachung seiner Qualitätssicherungsmaßnahmen gemäß § 5 samt den zugehörigen Verordnungen gemäß § 8 nicht oder nicht fristgerecht nachkommt;
-  - e) als Eigentümer oder Betreiber von druckführende Geräten den Pflichten gemäß § 13 oder § 14 nicht nachkommt;
-  - f) Bestimmungen gemäß § 46 und die hierzu erlassenen Verordnungsbestimmungen gemäß § 52 über die Aufstellung von druckführenden Geräten nicht einhält;
+  - d) als Eigentümer oder Betreiber von druckführende Geräten den Pflichten gemäß § 13 oder § 14 nicht nachkommt;
+  - e) Bestimmungen gemäß § 46 und die hierzu erlassenen Verordnungsbestimmungen gemäß § 52 über die Aufstellung von druckführenden Geräten nicht einhält;
+  - f) druckführende Geräte auf dem Markt bereitstellt, die nicht den Bestimmungen dieses Bundesgesetzes samt den zugehörigen Verordnungen gemäß § 8 hinsichtlich des Inverkehrbringens entsprechen;
+  - g) seinen Verpflichtungen gemäß Art. 4 Abs. 1, 3 oder 4, Art. 5 oder 7 der EUMarktüberwachungsverordnung, soweit sie druckführende Geräte betreffen, zuwiderhandelt;
 - 2. bis zu 25 000 Euro zu bestrafen, wer
-  - a) druckführende Geräte auf dem Markt bereitstellt, die mit dem Mangel der formalen Nichtkonformität gemäß § 44 behaftet sind;
-  - b) druckführende Geräte entgegen den Bestimmungen des § 50 oder § 62 in Betrieb nimmt;
-  - c) als Eigentümer oder Betreiber von druckführende Geräten Auflagen der Behörde gemäß § 39 missachtet;
-  - d) als Eigentümer oder Betreiber von druckführenden Geräten deren wiederkehrende Untersuchung gemäß den §§ 53 bis 60 nicht oder nicht zeitgerecht veranlasst.
+  - a) druckführende Geräte entgegen den Bestimmungen des § 50 oder § 62 in Betrieb nimmt;
+  - b) als Wirtschaftsakteur einer Anordnung gemäß § 40 zuwiderhandelt;
+  - c) als Eigentümer oder Betreiber von druckführenden Geräten deren wiederkehrende Untersuchung gemäß den §§ 53 bis 60 nicht oder nicht zeitgerecht veranlasst.
+(2) Verwaltungsstrafbehörde erster Instanz zur Ahndung der Verwaltungsübertretungen gemäß Abs. 1 ist die Bezirksverwaltungsbehörde. Gegen Straferkenntnisse oder die Verfügung der Einstellung eines Strafverfahrens der Bezirksverwaltungsbehörde wegen einer Verwaltungsübertretung nach Abs. 1 Z 1 lit. a, c, d, f und g sowie Z 2 lit. b und c steht der jeweiligen Marktüberwachungsbehörde nach § 39 Abs. 2 die Beschwerde an das Verwaltungsgericht des Landes zu. Gegen im Strafverfahren ergangene Erkenntnisse und Beschlüsse des Verwaltungsgerichtes des Landes ist die jeweils zuständige Bundesministerin bzw. der jeweils zuständige Bundesminister gemäß § 69 Z 1 befugt, zur Wahrung einer einheitlichen Rechtsprechung, Revision an den Verwaltungsgerichtshof zu erheben.
+
+## § 68a
+<!-- {"label":"§ 68a","id":"NOR40264777","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
+
+**Evaluierung**
+§ 68a. Die Bundesministerin bzw. der Bundesminister für Arbeit und Wirtschaft hat die Auswirkungen der Ausübung von Befugnissen durch Befassung der Telekom-Control-Kommission gemäß § 40 Abs. 7 und 9 auf die darin genannten Anbieter von Diensten der Informationsgesellschaft sowie die Telekom-Control-Kommission gemeinsam mit der Bundesministerin bzw. dem Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft nach Ablauf von drei Jahren nach Inkrafttreten dieses Bundesgesetzes zu evaluieren.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40177635","since":"2016-04-20"} -->
+<!-- {"label":"§ 69","id":"NOR40264772","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Vollziehung**
 § 69. Mit der Vollziehung dieses Bundesgesetzes sind
-- 1. hinsichtlich der §§ 21, 24 bis 27, 30 bis 34, 37 bis 39, 41 bis 43 und 45 der Bundesminister für Wissenschaft, Forschung und Wirtschaft und der Bundesminister für Verkehr, Innovation und Technologie, jeder innerhalb seines Wirkungsbereiches,
-- 2. hinsichtlich des § 65 der Bundesminister für Justiz,
-- 3. im Übrigen der Bundesminister für Wissenschaft, Forschung und Wirtschaft
+- 1. hinsichtlich der §§ 21, 24 bis 27, 30 bis 34, 37 bis 43 und 45, unbeschadet der Z 2 bis 5, die Bundesministerin bzw. der Bundesminister für Arbeit und Wirtschaft und die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, jede bzw. jeder innerhalb ihres bzw. seines Wirkungsbereiches,
+- 2. hinsichtlich des § 39 Abs. 3 und 4, soweit es die Mitwirkung von Organen des Zollamts Österreich betrifft, die Bundesministerin bzw. der Bundesminister für Finanzen im Einvernehmen mit der jeweils zuständigen Bundesministerin bzw. dem jeweils zuständigen Bundesminister gemäß Z 1,
+- 3. hinsichtlich des § 40 Abs. 7 und 9, soweit es die Telekom-Control-Kommission betrifft, die Bundesministerin bzw. der Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft im Einvernehmen mit der jeweils zuständigen Bundesministerin bzw. dem jeweils zuständigen Bundesminister gemäß Z 1,
+- 4. hinsichtlich des § 40 Abs. 8, soweit es die Mitwirkung der Organe des öffentlichen Sicherheitsdienstes betrifft, die Bundesministerin bzw. der Bundesminister für Inneres im Einvernehmen mit der jeweils zuständigen Bundesministerin bzw. dem jeweils zuständigen Bundesminister gemäß Z 1,
+- 5. hinsichtlich des § 40a Abs. 1 die Bundesministerin bzw. der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz,
+- 6. hinsichtlich des § 65 die Bundesministerin bzw. der Bundesminister für Justiz,
+- 7. im Übrigen die Bundesministerin bzw. der Bundesminister für Arbeit und Wirtschaft
 betraut.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40178126","since":"2016-04-20"} -->
+<!-- {"label":"§ 70","id":"NOR40264773","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **10. Abschnitt**
 **Schlussbestimmungen**
 **Inkrafttreten**
 § 70. (1) Die §§ 18 bis 38, 70 Abs. 1 und Anlage I dieses Bundesgesetzes treten mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Die §§ 1 bis 17, 39 bis 69, 70 Abs. 2 bis 76 und Anlage II dieses Bundesgesetzes treten mit 20. April 2016 in Kraft.
+(3) Das Inhaltsverzeichnis, § 3 Abs. 1 Z 5, Abs. 4 und Abs. 5 Z 3 und 4, § 4 Abs. 5, 7 und 8, § 6 Abs. 4, § 8, § 9 Abs. 9, § 11 Abs. 8, § 12 Abs. 5, § 17, § 21 Abs. 2, § 24 Abs. 1 und 2, § 25, § 26 Abs. 1, § 31 Abs. 2, § 34 Abs. 3, § 37, § 38, § 39 samt Überschrift, § 40 samt Überschrift, § 40a samt Überschrift, § 41 Abs. 1 Z 3, Abs. 2 sowie Abs. 4 bis 7, § 42 Abs. 1 bis 3, § 43 Abs. 1, 3 und 4, § 44 Abs. 1 Einleitungsteil und Z 6 bis 8 sowie Abs. 2, § 45, § 52, § 55 Abs. 1, § 56 Abs. 1, § 57 Abs. 1 Z 10 sowie Abs. 2, § 58, § 59, § 60, § 61, § 62, § 63, § 64, § 66, § 67 Abs. 1 bis 3, § 68 samt Überschrift, § 68a samt Überschrift, § 69 samt Überschrift, § 70 Abs. 4, § 72 und Anlage I Teil 2 Z 2 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2024 treten am Tag nach der Kundmachung in Kraft.
+(4) § 39 Abs. 2, § 40 Abs. 6 und § 68 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2024 sind auf Verfahren anzuwenden, die ab dem Zeitpunkt des Inkrafttretens des genannten Bundesgesetzes anhängig werden. Verfahren, die zu diesem Zeitpunkt bereits anhängig sind, sind von der bisher zuständigen Marktüberwachungsbehörde fortzuführen.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40177637","since":"2016-04-20"} -->
@@ -731,21 +751,17 @@ betraut.
 § 71. Das Kesselgesetz, BGBl. Nr. 211/1992, zuletzt geändert durch BGBl. I Nr. 28/2012, tritt mit Ablauf des 19. April 2016 außer Kraft.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40177638","since":"2016-04-20"} -->
+<!-- {"label":"§ 72","id":"NOR40264774","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Weitergeltungen**
-§ 72. (1) Die Druckgeräteverordnung – DGVO, BGBl. II Nr. 426/1999, in der Fassung der Verordnung BGBl. II Nr. 336/2014, gilt bis zum Inkrafttreten einer sie ersetzenden Verordnung gemäß § 8 als Bundesgesetz weiter.
-(2) Die Einfache Druckbehälter-Verordnung, BGBl. Nr. 388/1994, gilt bis zum Inkrafttreten einer sie ersetzenden Verordnung gemäß § 8 als Bundesgesetz weiter.
-(3) Die Druckgeräteüberwachungsverordnung – DGÜWV, BGBl. II Nr. 420/2004, in der Fassung der Verordnung BGBl. II Nr. 165/2015, gilt bis zum Inkrafttreten einer sie ersetzenden Verordnung gemäß den §§ 52, 55, 56, 58, 61 und 62 als Bundesgesetz weiter.
-(4) Die Ortsbewegliche Druckgeräte Verordnung 2011 – ODGV 2011, BGBl. II Nr. 239/2011, in der Fassung der Verordnung BGBl. II Nr. 165/2015, gilt bis zum Inkrafttreten einer sie ersetzenden Verordnung gemäß den §§ 8, 52 und 59 als Bundesgesetz weiter.
-(5) Die Versandbehälterverordnung 2011 (VBV 2011), BGBl. II Nr. 458/2011, gilt mit Ausnahme der Bestimmungen der §§ 3 und 10 über die Bereitstellung von Kraftgastanks auf dem Markt bis zum Inkrafttreten einer sie ersetzenden Verordnung gemäß den §§ 8, 52, 59 und 60 als Bundesgesetz weiter. Hinsichtlich der Bestimmungen über die Bereitstellung von kleinen nicht nachfüllbaren Kapseln für verdichtete oder verflüssigte Gase auf dem Markt ist die Versandbehälterverordnung 2011 bis zum 30. Juni 2017 anzuwenden. Betankungsgeräte für die Befüllung von Kraftgastanks mit CNG (Erdgas oder Biomethan) mit einem höchst zulässigen Füllungs- und Betriebsdruck von 20 MPa bei 15 °C Gastemperatur, einem maximalen Volumenstrom von 15 Nm3/h und einem maximalen Eingangsdruck von 0,5 MPa, die als Druckgeräte in Verkehr gebracht wurden, unterliegen der zum Bundesgesetz erhobenen Versandbehälterverordnung 2011 nicht. Die Befüllung von Kraftgastanks mit CNG (Erdgas oder Biomethan) mit derartigen Betankungsgeräten ist demnach zulässig.
-(6) Die Aerosolpackungsverordnung 2009, BGBl. II Nr. 314/2009, in der Fassung der Verordnung BGBl. II Nr. 439/2013, gilt bis zum Inkrafttreten einer sie ersetzenden Verordnung gemäß § 8 als Bundesgesetz weiter.
-(7) Die Druckbehälter-Aufstellungs-Verordnung – DBAVO, BGBl. II Nr. 361/1998, gilt bis zum Inkrafttreten einer sie ersetzenden Verordnung gemäß § 52 als Bundesgesetz weiter.
-(8) Die Verordnung Aufstellung und Betrieb von Dampfkesseln – ABV, BGBl. Nr. 353/1995, in der Fassung der Verordnung BGBl. II Nr. 147/2012, gilt bis zum Inkrafttreten einer sie ersetzenden Verordnung gemäß § 52 als Bundesgesetz weiter.
-(9) Die Verordnung Automatisierter Betrieb von Dampfkesseln – ABDV, BGBl. II Nr. 147/2012, gilt soweit sie aufgrund von Bestimmungen des Kesselgesetzes erlassen wurde bis zum Inkrafttreten einer sie ersetzenden Verordnung gemäß § 52 als Bundesgesetz weiter.
-(10) Die Verordnung Statistik gemäß Kesselgesetz – STAVO, BGBl. II Nr. 200/1998, in der Fassung der Verordnung BGBl. II Nr. 183/2003, gilt bis zum Inkrafttreten einer sie ersetzenden Verordnung gemäß § 67 als Bundesgesetz weiter.
-(11) Die Verordnung Überwachung von Flüssiggas-Umbaubehältern, BGBl. II Nr. 136/2012, in der Fassung der Verordnung BGBl. II Nr. 172/2013, gilt bis zum Inkrafttreten einer sie ersetzenden Verordnung gemäß § 39 Abs. 6 als Bundesgesetz weiter.
-(12) Die 2. Druckgeräte-Verbotsverordnung, BGBl. II Nr. 96/2007, gilt bis zum Inkrafttreten einer sie ersetzenden Verordnung gemäß § 39 Abs. 6 als Bundesgesetz weiter.
+§ 72. (1) Die Druckgeräteüberwachungsverordnung – DGÜWV, BGBl. II Nr. 420/2004, in der Fassung der Verordnung BGBl. II Nr. 165/2015, gilt bis zum Inkrafttreten einer sie ersetzenden Verordnung gemäß den §§ 52, 55, 56, 58, 61 und 62 als Bundesgesetz weiter.
+(2) Die Ortsbewegliche Druckgeräte Verordnung 2011 – ODGV 2011, BGBl. II Nr. 239/2011, in der Fassung der Verordnung BGBl. II Nr. 165/2015, gilt bis zum Inkrafttreten einer sie ersetzenden Verordnung gemäß den §§ 8, 52 und 59 als Bundesgesetz weiter.
+(3) Die Versandbehälterverordnung 2011 (VBV 2011), BGBl. II Nr. 458/2011, gilt mit Ausnahme der Bestimmungen der §§ 3 und 10 über die Bereitstellung von Kraftgastanks auf dem Markt bis zum Inkrafttreten einer sie ersetzenden Verordnung gemäß den §§ 8, 52, 59 und 60 als Bundesgesetz weiter. Hinsichtlich der Bestimmungen über die Bereitstellung von kleinen nicht nachfüllbaren Kapseln für verdichtete oder verflüssigte Gase auf dem Markt ist die Versandbehälterverordnung 2011 bis zum 30. Juni 2017 anzuwenden. Betankungsgeräte für die Befüllung von Kraftgastanks mit CNG (Erdgas oder Biomethan) mit einem höchst zulässigen Füllungs- und Betriebsdruck von 20 MPa bei 15 °C Gastemperatur, einem maximalen Volumenstrom von 15 Nm3/h und einem maximalen Eingangsdruck von 0,5 MPa, die als Druckgeräte in Verkehr gebracht wurden, unterliegen der zum Bundesgesetz erhobenen Versandbehälterverordnung 2011 nicht. Die Befüllung von Kraftgastanks mit CNG (Erdgas oder Biomethan) mit derartigen Betankungsgeräten ist demnach zulässig.
+(4) Die Druckbehälter-Aufstellungs-Verordnung – DBAVO, BGBl. II Nr. 361/1998, gilt bis zum Inkrafttreten einer sie ersetzenden Verordnung gemäß § 52 als Bundesgesetz weiter.
+(5) Die Verordnung Aufstellung und Betrieb von Dampfkesseln – ABV, BGBl. Nr. 353/1995, in der Fassung der Verordnung BGBl. II Nr. 147/2012, gilt bis zum Inkrafttreten einer sie ersetzenden Verordnung gemäß § 52 als Bundesgesetz weiter.
+(6) Die Verordnung Automatisierter Betrieb von Dampfkesseln – ABDV, BGBl. II Nr. 147/2012, gilt soweit sie aufgrund von Bestimmungen des Kesselgesetzes erlassen wurde bis zum Inkrafttreten einer sie ersetzenden Verordnung gemäß § 52 als Bundesgesetz weiter.
+(7) Die Verordnung Überwachung von Flüssiggas-Umbaubehältern, BGBl. II Nr. 136/2012, in der Fassung der Verordnung BGBl. II Nr. 172/2013, gilt bis zum Inkrafttreten einer sie ersetzenden Verordnung gemäß § 8 und § 52 als Bundesgesetz weiter.
+(8) Die 2. Druckgeräte-Verbotsverordnung, BGBl. II Nr. 96/2007, gilt bis zum Inkrafttreten einer sie ersetzenden Verordnung gemäß § 45 als Bundesgesetz weiter.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR40177639","since":"2016-04-20"} -->
@@ -783,7 +799,7 @@ betraut.
 - 4. Richtlinie 75/324/EWG zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Aerosolpackungen, ABl. Nr. L 147 vom 09.06.1975 S. 40, zuletzt geändert durch die Richtlinie 2013/10/EU, ABl. Nr. L 77 vom 20.03.2013 S. 20.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40177643","since":"2015-12-29"} -->
+<!-- {"label":"Anl. 1","id":"NOR40264775","since":"2024-09-19","amended_by":"BGBl. I Nr. 140/2024"} -->
 
 **Anlage I**
 **Anforderungen an Konformitätsbewertungsstellen**
@@ -816,9 +832,9 @@ Für Konformitätsbewertungsstellen gemäß den §§ 18 Abs. 1 und 2 und 19 Abs.
 **Konformitätsbewertungsstellen für das Inverkehrbringen**
 Für Stellen gemäß den §§ 18 Abs. 1 und 20 Abs. 1 gelten ergänzend zu den Anforderungen gemäß Teil 1 nachstehende Anforderungen:
 - 1. Für die Überwachung von Qualitätsmanagementsystemen von Herstellerbetrieben und Füllstellen darf nur Prüfpersonal mit nachgewiesenen Kenntnissen zur Beurteilung der angewandten Fertigungs- und Füllmethoden und Qualitätssicherungssysteme eingesetzt werden.
-- 2. Konformitätsbewertungsstellen für das Inverkehrbringen haben dem Bundesminister für Wissenschaft, Forschung und Wirtschaft auf Verlangen Auskunft über ihre Tätigkeiten zu erteilen. Dies bezieht sich auch auf Auskünfte bezüglich bereits beauftragter jedoch erst zukünftig durchzuführender Prüftätigkeiten (Tätigkeitsplanung).
-- 3. Die Konformitätsbewertungsstellen haben den auf Basis dieses Gesetzes und der zugehörigen Verordnungen erfolgten Anordnungen des Bundesministers für Wissenschaft, Forschung und Wirtschaft unverzüglich oder innerhalb einer gegebenen Frist Folge zu leisten.
-- 4. Die Konformitätsbewertungsstellen haben dem Bundesminister für Wissenschaft, Forschung und Wirtschaft die aktuellen Kontaktdaten und die Zustelladresse ihres Sitzes mitzuteilen.
+- 2. Konformitätsbewertungsstellen für das Inverkehrbringen haben der Bundesministerin bzw. dem Bundesminister für Arbeit und Wirtschaft auf Verlangen Auskunft über ihre Tätigkeiten zu erteilen. Dies bezieht sich auch auf Auskünfte bezüglich bereits beauftragter jedoch erst zukünftig durchzuführender Prüftätigkeiten (Tätigkeitsplanung).
+- 3. Die Konformitätsbewertungsstellen haben den auf Basis dieses Gesetzes und der zugehörigen Verordnungen erfolgten Anordnungen der Bundesministerin bzw. des Bundesministers für Arbeit und Wirtschaft unverzüglich oder innerhalb einer gegebenen Frist Folge zu leisten.
+- 4. Die Konformitätsbewertungsstellen haben der Bundesministerin bzw. dem Bundesminister für Arbeit und Wirtschaft die aktuellen Kontaktdaten und die Zustelladresse ihres Sitzes mitzuteilen.
 **Teil 3**
 **Inspektionsstellen für die Betriebsphase**
 Für Stellen gemäß § 19 Abs. 1 gelten ergänzend zu den Anforderungen gemäß Teil 1 nachstehende Anforderungen:
