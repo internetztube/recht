@@ -154,7 +154,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (8) Zur Beratung und Sicherstellung der Funktionsfähigkeit des Büros sowie des Meinungsaustausches mit den involvierten Behörden, Bundesministerien, gesetzlichen Interessenvertretungen der Wirtschaftsbeteiligten und interessierten Wirtschaftsbeteiligten ist ein Beirat einzurichten. Den Vorsitz in diesem Beirat führt ein/eine von der Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz ernannter Bediensteter/ernannte Bedienstete des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz. Der Beirat hat in regelmäßigen Abständen, jedenfalls einmal pro Jahr, zu tagen. Das Büro hat für den Beirat eine Geschäftsordnung zu erstellen und diese auf der Internetseite des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz einschließlich des Datums der Veröffentlichung allgemein zugänglich kundzumachen.
 
 ## § 6c
-<!-- {"label":"§ 6c","id":"NOR40260638","since":"2024-07-01","amended_by":"BGBl. I Nr. 53/2024"} -->
+<!-- {"label":"§ 6c","id":"NOR40264783","since":"2024-09-19","amended_by":"BGBl. I Nr. 139/2024"} -->
 
 **Dritter Abschnitt**
 **Einrichtung des Bundesamtes für Verbrauchergesundheit**
@@ -166,8 +166,8 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 - 2b. Erfüllung bestimmter Aufgaben im Rahmen der Tierseuchenbekämpfung gemäß § 4 Abs. 4 des Tiergesundheitsgesetzes 2024;
 - 3. Ausstellung amtlicher Bescheinigungen und Beglaubigungen für Waren und Erzeugnisse nicht tierischen Ursprungs nach den geltenden lebensmittelrechtlichen Bestimmungen über die freie Handelbarkeit sowie zum Zwecke der Ausfuhr von solchen Warensendungen in Drittländer auf Antrag des Verfügungsbefugten, wenn für den jeweiligen Staat eine solche vorgesehen ist. Grundlage für die Ausstellung von Bescheinigungen sind Verkehrsfähigkeitsgutachten sowie Sicherheitsbewertungen, die von der Agentur gemäß § 65 LMSVG, einer Untersuchungsstelle der Länder gemäß § 72 LMSVG oder von einer gemäß § 73 LMSVG hierzu berechtigen Person, stammen;
 - 3a. Ausstellung amtlicher Bescheinigungen und Beglaubigungen für Waren und Erzeugnisse tierischen Ursprungs über die freie Handelbarkeit nach veterinärrechtlichen Vorschriften sowie zum Zwecke der Ausfuhr von solchen Sendungen in Drittländer auf Antrag des Verfügungsbefugten, wenn für den jeweiligen Staat eine solche vorgesehen ist und keine Zuständigkeit anderer Behörden für die Ausstellung dieser Bescheinigungen oder Beglaubigungen gegeben ist;
-- 4. Amtliche Kontrolle von Waren, die dem LMSVG unterliegen und über das Internet oder andere Fernabsatzkanäle aus Vertragsstaaten der EU, EWR-Staaten oder Drittstaaten in Österreich zum Verkauf angeboten werden, einschließlich „mystery shopping“ gemäß Art. 36 der Verordnung (EU) 2017/625 oder Schwerpunktaktionen der Europäischen Kommission und
-- 5. Festlegung und Einhebung sämtlicher mit der Aufgabenerfüllung des Bundesamts für Verbrauchergesundheit in Zusammenhang stehenden Gebühren.
+- 4. Amtliche Kontrolle von Waren, die dem LMSVG unterliegen und über das Internet oder andere Fernabsatzkanäle aus Vertragsstaaten der EU, EWR-Staaten oder Drittstaaten in Österreich zum Verkauf angeboten werden, einschließlich „mystery shopping“ gemäß Art. 36 der Verordnung (EU) 2017/625 oder Schwerpunktaktionen der Europäischen Kommission;
+- 5. Festlegung und Einhebung sämtlicher mit der Aufgabenerfüllung des Bundesamts für Verbrauchergesundheit in Zusammenhang stehenden Gebühren;
 (2) Das Bundesamt für Verbrauchergesundheit ist eine unmittelbar nachgeordnete Dienststelle des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz ist die weisungsberechtigte Oberbehörde.
 (3) Ein Mitglied der Geschäftsführung ist durch Ernennungsbescheid, der vom Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus zu erlassen ist, mit der Leitung des Bundesamtes für Verbrauchergesundheit zu betrauen. In dieser Funktion führt dieses Mitglied der Geschäftsführung den Amtstitel „Direktor des Bundesamtes für Verbrauchergesundheit“.
 (4) Das Bundesamt für Verbrauchergesundheit hat sich grundsätzlich, um die Vollziehung der in Abs. 1 angeführten hoheitlichen Aufgaben zu bewirken, aller der Agentur zu Gebote stehenden Mittel zu bedienen, fachlich befähigte Kontrollorgane einzusetzen und ihnen zu diesem Zweck eine entsprechende Ausweisurkunde sowie ein Dienstzeichen auszustellen. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz kann durch Verordnung nähere Vorschriften über die Ausbildung der Kontrollorgane erlassen, wobei jedenfalls die Anforderungen der Verordnung (EU) 2017/625 zu berücksichtigen sind.
@@ -602,7 +602,7 @@ bereits ab Inkrafttreten dieses Bundesgesetzes durchgeführt werden.
 (9) Mit der Vollziehung des § 19 Abs. 13a ist der jeweilige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40260642","since":"2024-05-22","amended_by":"BGBl. I Nr. 53/2024"} -->
+<!-- {"label":"§ 21","id":"NOR40264784","since":"2024-09-19","amended_by":"BGBl. I Nr. 139/2024"} -->
 
 **Inkrafttreten von Novellenvorschriften**
 § 21. (1) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 tritt am 1. Jänner 2014 in Kraft.
@@ -613,9 +613,10 @@ bereits ab Inkrafttreten dieses Bundesgesetzes durchgeführt werden.
 (6) § 6a Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2021 tritt mit 26. Mai 2021 in Kraft.
 (7) § 17b, § 17d Abs. 3 und § 19 Abs. 13a in der Fassung des Bundesgesetzes BGBl. I Nr. 256/2021 treten mit 1. Jänner 2022 in Kraft.
 (8) § 12 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
-(8) § 3a samt Überschrift, § 6a Abs. 1 Z 9 bis 11 und § 8 Abs. 2 Z 9, 12a, 13 und 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 186/2023 treten mit 1. Jänner 2024 in Kraft.
+(9) § 3a samt Überschrift, § 6a Abs. 1 Z 9 bis 11 und § 8 Abs. 2 Z 9, 12a, 13 und 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 186/2023 treten mit 1. Jänner 2024 in Kraft.
 (8) § 6c Abs. 1, die Überschrift des Dritten Hauptstückes, § 17c sowie § 17d Abs. 4 in der Fassung von BGBl. I Nr. 53/2024 treten mit 1. Juli 2024 in Kraft.
-(9) § 6a Abs. 1 Z 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 192/2023 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(10) § 6a Abs. 1 Z 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 192/2023 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(11) § 6c Abs. 1 Z 4 und 5 sowie die Absatzbezeichnungen des § 21 Abs. 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2024 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 6c Abs. 1 Z 6 und 7 treten mit 1. Jänner 2025 in Kraft.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40095653","since":"2007-12-29"} -->
