@@ -29,7 +29,7 @@ language_status: "official"
 - 3. ihre Aufgaben innerhalb ihres jeweiligen, aus Anlage 2 ersichtlichen örtlichen Zuständigkeitsbereichs (sogenannter Konsularbezirk gemäß Art. 1 Abs. 1 lit. b des Wiener Übereinkommens über konsularische Beziehungen) wahrzunehmen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40255911","since":"2023-09-28","amended_by":"BGBl. II Nr. 285/2023"} -->
+<!-- {"label":"§ 3","id":"NOR40265458","since":"2024-09-27","amended_by":"BGBl. II Nr. 262/2024"} -->
 
 **Inkrafttreten**
 § 3. (1) Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft.
@@ -37,16 +37,17 @@ language_status: "official"
 (3) Die Anlagen 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 266/2021 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (4) Die Anlagen 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 333/2022 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (5) § 1 sowie die Anlagen 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 285/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(6) Die Anlagen 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 262/2024 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40255912","since":"2023-09-28","amended_by":"BGBl. II Nr. 285/2023"} -->
+<!-- {"label":"Anl. 1","id":"NOR40265459","since":"2024-09-27","amended_by":"BGBl. II Nr. 262/2024"} -->
 
 **Anlage 1**
 **Örtliche Zuständigkeit von Berufsvertretungsbehörden**
 (Anm.: Anlage 1 als PDF dokumentiert)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40255913","since":"2023-09-28","amended_by":"BGBl. II Nr. 285/2023"} -->
+<!-- {"label":"Anl. 2","id":"NOR40265460","since":"2024-09-27","amended_by":"BGBl. II Nr. 262/2024"} -->
 
 **Anlage 2**
 **Zuständigkeit von Konsulaten, die von Honorarkonsulinnen oder Honorarkonsuln geleiteten werden**
