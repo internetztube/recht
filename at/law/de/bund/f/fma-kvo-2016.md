@@ -394,7 +394,7 @@ bis zum 30. Juni des Folgejahres zu übermitteln. Etwaige Fremdwährungsbeträge
 - 10. soweit auf Bestimmungen der Verordnung (EU) 2022/858, in dieser Verordnung DLT-Pilot-Verordnung genannt, verwiesen wird, so ist die Verordnung (EU) 2022/858 über eine Pilotregelung für auf Distributed-Ledger-Technologie basierende Marktinfrastrukturen und zur Änderung der Verordnungen (EU) Nr. 600/2014 und (EU) Nr. 909/2014 sowie der Richtlinie 2014/65/EU, ABl. Nr. L 151 vom 02.06.2022 S. 1, in ihrer Stammfassung anzuwenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40254027","since":"2023-07-11","amended_by":"BGBl. II Nr. 219/2023"} -->
+<!-- {"label":"§ 23","id":"NOR40265539","since":"2024-09-28","amended_by":"BGBl. II Nr. 264/2024"} -->
 
 **Inkrafttreten, Außerkrafttreten und Übergangsbestimmungen**
 § 23. (1) Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
@@ -415,3 +415,4 @@ bis zum 30. Juni des Folgejahres zu übermitteln. Etwaige Fremdwährungsbeträge
 (12) § 21a Abs. 3 und 5 und § 22 in der Fassung der Verordnung BGBl. II Nr. 408/2021 treten mit 30. September 2021 in Kraft.
 (13) § 1 Z 3, § 3 Abs. 1 Z 3 lit. h, § 3 Abs. 3, § 6 Abs. 1 Z 3 lit. e, § 7 Abs. 4, § 9 Abs. 1, § 13, § 14 Abs. 1, 3 und 4, § 14a samt Überschrift, § 15 Abs. 5, § 16 Abs. 1, § 17 Abs. 1, 2 und 3, § 19 Abs. 1, § 20 Abs. 1, 2 und 3, § 21 Abs. 1 und Abs. 2 zweiter Satz und § 22 in der Fassung der Verordnung BGBl. II Nr. 339/2022 treten mit 15. September 2022 in Kraft.
 (14) § 1 Z 3, § 3 Abs. 1 Z 1 lit. a sublit. aa Einleitungssatz sowie dritter und vierter Anstrich, lit. b, Z 3 lit. c und d sublit. aa und cc, lit. h und i, Abs. 3 und 4, § 6 Abs. 1 Z 1 lit. a und Z 3 lit. f, § 7 Abs. 4 Z 10 bis 12, Abs. 5 erster Satz, § 13 Abs. 1 Z 7 und 8, § 14 Abs. 3 Z 3, 3a, 7 und 8, § 17 Abs. 2 erster Satz, Abs. 3, 3a und 3b, § 17a samt Überschrift und § 22 in der Fassung der Verordnung BGBl. II Nr. 219/2023 treten mit 1. September 2023 in Kraft und sind auf FMA-Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2022 beginnen.
+(15) § 1 Z 3, § 3 Abs. 1 Z 3 lit. j, § 6 Abs. 1 Z 3 lit. g und § 6 Abs. 1 Z 5, § 7 Abs. 4 Z 11 bis 13, § 13 Abs. 1 Z 8 und 9, § 14 Abs. 3 Z 8 und 9 sowie der Schlussteil des § 14 Abs. 3, § 14a Abs. 1, Abs. 2 Z 1 und Abs. 3, § 17 Abs. 3 zweiter und dritter Satz, § 21a samt Überschrift, § 21b und § 22 in der Fassung der Verordnung BGBl. II Nr. 264/2024 treten mit 30. September 2024 in Kraft.
