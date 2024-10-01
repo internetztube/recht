@@ -645,10 +645,10 @@ language_status: "official"
 (4) Sind beide Elternteile mit der Obsorge betraut und leben sie nicht in häuslicher Gemeinschaft, so haben sie festzulegen, bei welchem Elternteil sich das Kind hauptsächlich aufhalten soll. Außerdem muss der Elternteil, in dessen Haushalt das Kind hauptsächlich betreut wird, vorbehaltlich des § 158 Abs. 2, mit der gesamten Obsorge betraut sein. Im Fall des Abs. 3 kann die Obsorge des Elternteils, in dessen Haushalt das Kind nicht hauptsächlich betreut wird, auf bestimmte Angelegenheiten beschränkt sein.
 
 ## § 178
-<!-- {"label":"§ 178","id":"NOR40146790","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 178","id":"NOR40251856","since":"2024-10-01","amended_by":"BGBl. I Nr. 30/2023"} -->
 
 **Obsorge bei Verhinderung eines Elternteils**
-§ 178. (1) Ist ein Elternteil, der mit der Obsorge für das Kind gemeinsam mit dem anderen Elternteil betraut war, gestorben, ist sein Aufenthalt seit mindestens sechs Monaten unbekannt, kann die Verbindung mit ihm nicht oder nur mit unverhältnismäßig großen Schwierigkeiten hergestellt werden oder ist ihm die Obsorge ganz oder teilweise entzogen, so ist der andere Elternteil insoweit allein mit der Obsorge betraut. Ist in dieser Weise der Elternteil, der mit der Obsorge allein betraut ist, betroffen, so hat das Gericht unter Beachtung des Wohles des Kindes zu entscheiden, ob der andere Elternteil oder ob und welches Großelternpaar (Großelternteil) oder Pflegeelternpaar (Pflegeelternteil) mit der Obsorge zu betrauen ist; Letzteres gilt auch, wenn beide Elternteile betroffen sind. Die Regelungen über die Obsorge gelten dann für dieses Großelternpaar (diesen Großelternteil).
+§ 178. (1) Ist ein Elternteil, der mit der Obsorge für das Kind gemeinsam mit dem anderen Elternteil betraut war, gestorben, ist sein Aufenthalt seit mindestens sechs Monaten unbekannt, kann die Verbindung mit ihm nicht oder nur mit unverhältnismäßig großen Schwierigkeiten hergestellt werden oder ist ihm die Obsorge ganz oder teilweise entzogen, so ist der andere Elternteil insoweit allein mit der Obsorge betraut.
 (2) Auf Antrag des Elternteiles, auf den die Obsorge nach Abs. 1 erster Satz übergegangen ist, hat das Gericht diesen Übergang festzustellen.
 (3) Geht die Obsorge auf den anderen Elternteil über oder überträgt das Gericht die Obsorge, so sind, sofern sich der Übergang oder die Übertragung der Obsorge darauf bezieht, das Vermögen sowie sämtliche die Person des Kindes betreffenden Urkunden und Nachweise zu übergeben.
 
@@ -859,11 +859,11 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 § 203. Ein Widerruf oder eine Aufhebung aus anderen als den in den §§ 200 und 201 angeführten Gründen ist unzulässig; ebenso eine vertragliche Einigung oder ein Rechtsstreit über die Anfechtung des Annahmevertrages.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR40146815","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 204","id":"NOR40251857","since":"2024-10-01","amended_by":"BGBl. I Nr. 30/2023"} -->
 
 **Viertes Hauptstück**
 **Von der Obsorge einer anderen Person**
-§ 204. Soweit nach dem dritten Hauptstück weder Eltern noch Großeltern oder Pflegeeltern mit der Obsorge betraut sind oder betraut werden können und kein Fall des § 207 vorliegt, hat das Gericht unter Beachtung des Wohles des Kindes eine andere geeignete Person mit der Obsorge zu betrauen.
+§ 204. Soweit nach dem dritten Hauptstück weder Eltern mit der Obsorge betraut sind und kein Fall des § 207 vorliegt, hat das Gericht unter Beachtung des Wohles des Kindes eine andere geeignete Person mit der Obsorge zu betrauen.
 
 ## § 205
 <!-- {"label":"§ 205","id":"NOR40193000","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
