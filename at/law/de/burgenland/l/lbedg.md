@@ -70,7 +70,7 @@ Ziel dieses Gesetzes ist es, das Dienst- und Besoldungsrecht für die vertraglic
 Wird eine Bedienstete oder ein Bediensteter aus einem Dienstverhältnis zum Land Burgenland, auf das die Bestimmungen dieses Gesetzes, des Bgld. LVBG 2013 und des Landesbeamten-Dienstrechtsgesetzes 1997 - LBDG 1997, LGBl. Nr. 17/1998, nicht anzuwenden waren, in ein Dienstverhältnis übernommen, das in den Anwendungsbereich dieses Gesetzes fällt, so ist sie oder er vom Zeitpunkt der Übernahme an so zu behandeln, als ob sie oder er schon während der Zeit des früheren Dienstverhältnisses Bedienstete oder Bediensteter nach diesem Gesetz gewesen wäre.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40025591","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+<!-- {"label":"§ 6","id":"LBG40026930","since":"2024-10-01","amended_by":"LGBl. Nr. 58/2024"} -->
 
 **§ 6**
 **Dienstvertrag**
@@ -87,7 +87,7 @@ Wird eine Bedienstete oder ein Bediensteter aus einem Dienstverhältnis zum Land
 - 9. Ausmaß des jährlichen Erholungsurlaubes,
 - 10. das bei einer Kündigung des Dienstverhältnisses einzuhaltende Verfahren einschließlich der formellen Anforderungen und einzuhaltenden Fristen,
 - 11. die Bezüge, gegebenenfalls Angaben zu sonstigen Vergütungen sowie die Modalitäten der Auszahlung,
-- 12. ob und welche Grundausbildung nach § 9 bis zum Ablauf der Frist gemäß § 107 Abs. 2 Z 4 lit. a erfolgreich zu absolvieren ist,
+- 12. ob und welche Grundausbildung nach § 12a bis zum Ablauf der Frist gemäß § 107 Abs. 2 Z 4 lit. a erfolgreich zu absolvieren ist,
 - 13. Identität des Sozialversicherungsträgers.
 (2a) Die Informationen nach Abs. 2 Z 4, 9 bis 11 und 13 können durch Hinweis auf landesgesetzliche Bestimmungen und die zu deren Durchführung erlassenen Verordnungen sowie die entsprechenden sozialversicherungsrechtlichen Vorschriften in der jeweils geltenden Fassung erteilt werden; hinsichtlich der Z 11 ist jedenfalls der aufgrund der Zuordnung nach Z 7 gebührende Mindestmonatsbezug anzugeben.
 (3) Das Dienstverhältnis gilt als auf bestimmte Zeit eingegangen, wenn es von vornherein auf die Besorgung einer bestimmten, zeitlich begrenzten Verwendung, als Vertretung für eine Person auf die Dauer deren Verhinderung oder auf eine kalendermäßig bestimmte Zeit abgestellt ist. Ein Dienstverhältnis auf Probe kann für die Höchstdauer eines Monats (Probezeit) eingegangen werden. Im Falle der Verlängerung des Dienstverhältnisses für dieselbe Verwendung ist die Vereinbarung einer weiteren Probezeit unzulässig.
@@ -127,22 +127,10 @@ Wird eine Bedienstete oder ein Bediensteter aus einem Dienstverhältnis zum Land
 (3) Übersteigt die gesamte Arbeitszeit eines oder mehrerer mit einer oder einem Bediensteten zu Vertretungszwecken eingegangenen befristeten Dienstverhältnisse fünf Jahre, gilt das zuletzt eingegangene Dienstverhältnis ab diesem Zeitpunkt als unbefristet.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40021756","since":"2020-01-01"} -->
+<!-- {"label":"§ 9","id":"LBG40026931","since":"2024-10-01","amended_by":"LGBl. Nr. 58/2024"} -->
 
 **§ 9**
-**Grundausbildung**
-(1) Der 4. Abschnitt des 1. Hauptstücks des LBDG 1997 ist nach Maßgabe der Abs. 2 bis 4 auf Bedienstete gemäß § 2 Abs. 1 anzuwenden.
-(2) Die Bediensteten sind verpflichtet, innerhalb von fünf Jahren nach Beginn des Dienstverhältnisses jene Grundausbildung zu absolvieren, die nach dem LBDG 1997 und den auf Grund des LBDG 1997 erlassenen Grundausbildungsverordnungen als Ernennungs- oder Definitivstellungserfordernis für Beamtinnen und Beamte in gleicher Verwendung vorgesehen ist. Aus berücksichtigungswürdigen Gründen kann diese Frist im Dienstvertrag erstreckt werden. Der Dienstgeber hat dafür zu sorgen, dass diesen Bediensteten die Grundausbildung so rechtzeitig vermittelt wird, dass sie die Dienstprüfung innerhalb der gesetzlichen oder vertraglichen Frist ablegen können.
-(3) Die Frist zur Absolvierung der Grundausbildung nach Abs. 2 verlängert sich um
-- 1. höchstens drei Jahre
-  - a) um Zeiten eines Beschäftigungsverbots nach den §§ 3 bis 5 des Mutterschutzgesetzes 1979 - MSchG, BGBl. Nr. 221/1979, oder nach den §§ 4 bis 7 des Burgenländischen Mutterschutz- und Väter-Karenzgesetzes - Bgld. MVKG, LGBl. Nr. 16/2005, und einer Karenz nach dem Bgld. MVKG,
-  - b) beim Zusammentreffen von Zeiten nach lit. a mit Zeiten nach Z 2, wobei Zeiten nach Z 2 im Ausmaß von bis zu zwei Jahren berücksichtigt werden dürfen;
-- 2. höchstens zwei Jahre
-  - a) um Zeiten der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes,
-  - b) um Zeiten eines Karenzurlaubes nach § 74, der zur Ausbildung der oder des Bediensteten für ihre oder seine dienstliche Verwendung gewährt worden ist.
-(4) Die Abs. 1 und 2 sind nicht anzuwenden auf
-- 1. Bedienstete, die im Wege eines Objektivierungsverfahrens mit einer Leitungsfunktion gemäß § 12 Abs. 1 Objektivierungsgesetz, LGBl. Nr. 56/1988, betraut sind, oder
-- 2. Bedienstete, die gemäß § 1 des Burgenländischen Personalzuweisungsgesetz-Krankenanstalten - Bgld. PG-K, LGBl. Nr. 1/1993, der Burgenländischen Krankenanstalten-Gesellschaft m.b.H. (KRAGES) zur Dienstleistung zugewiesen sind.
+(Anm.: entfallen mit LGBl. Nr. 58/2024)
 
 ## § 10
 <!-- {"label":"§ 10","id":"LBG40026570","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
@@ -181,6 +169,106 @@ Wird eine Bedienstete oder ein Bediensteter aus einem Dienstverhältnis zum Land
 - 3. Zuordnung zur Modellfunktion, Modellstelle und dem Gehaltsband, dem die oder der Bedienstete angehört,
 - 4. Gehaltsstufe und Tag der Vorrückung in die nächsthöhere Gehaltsstufe,
 - 5. Dienststelle der oder des Bediensteten.
+
+## § 12a
+<!-- {"label":"§ 12a","id":"LBG40026937","since":"2024-10-01","amended_by":"LGBl. Nr. 58/2024"} -->
+
+**1a. Abschnitt**
+**Dienstliche Ausbildung**
+**§ 12a**
+**Grundausbildung**
+(1) Bedienstete sind verpflichtet, innerhalb von fünf Jahren nach Beginn des Dienstverhältnisses oder nach Höherreihung, Rückreihung beziehungsweise Umreihung auf eine Modellfunktion, die Grundausbildung zu absolvieren, die für die jeweilige Modellfunktion vorgesehen ist. Aus berücksichtigungswürdigen Gründen kann diese Frist im Dienstvertrag erstreckt werden. Der Dienstgeber hat dafür zu sorgen, dass den Bediensteten die Grundausbildung so rechtzeitig zur Verfügung gestellt wird, dass sie die Dienstprüfung innerhalb der gesetzlichen oder vertraglichen Frist ablegen können.
+(2) Die Frist zur Absolvierung der Grundausbildung nach Abs. 1 verlängert sich um
+- 1. höchstens drei Jahre
+  - a) um Zeiten eines Beschäftigungsverbots nach den §§ 3 bis 5 des Mutterschutzgesetzes 1979 - MSchG, BGBl. Nr. 221/1979, oder nach den §§ 4 bis 7 des Burgenländischen Mutterschutz- und Väter-Karenzgesetzes - Bgld. MVKG, LGBl. Nr. 16/2005, und einer Karenz nach dem Bgld. MVKG,
+  - b) beim Zusammentreffen von Zeiten nach lit. a mit Zeiten nach Z 2, wobei Zeiten nach Z 2 im Ausmaß von bis zu zwei Jahren berücksichtigt werden dürfen;
+- 2. höchstens zwei Jahre
+  - a) um Zeiten der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes,
+  - b) um Zeiten eines Karenzurlaubes nach § 74, der zur Ausbildung der oder des Bediensteten für ihre oder seine dienstliche Verwendung gewährt worden ist.
+(3) Durch Verordnung der Landesregierung (§ 12b Abs. 4) können bestimmte Berufsfamilien, Modellfunktionen oder Verwendungsarten von der Absolvierung der Grundausbildung ausgenommen werden, wenn die Absolvierung der Grundausbildung für die Erfüllung der dienstlichen Aufgaben nicht erforderlich ist.
+
+## § 12b
+<!-- {"label":"§ 12b","id":"LBG40026938","since":"2024-10-01","amended_by":"LGBl. Nr. 58/2024"} -->
+
+**§ 12b**
+**Allgemeine Bestimmungen über die Grundausbildung**
+(1) Die Grundausbildung ist jene dienstliche Ausbildung, die zur Erfüllung der Kenntnis- und Fähigkeitsvoraussetzungen der jeweiligen Tätigkeit nach Berufsfamilie/Modellfunktion führen soll. Die Grundausbildung soll der oder dem Bediensteten die für die Erfüllung ihrer oder seiner dienstlichen Aufgaben erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten vermitteln, sie erweitern und vertiefen.
+(2) Die oder der Bedienstete ist ab dem Dienstantrittstag zum Ausbildungslehrgang zugelassen. Die verpflichtende Teilnahme an Veranstaltungen im Rahmen der Grundausbildung ist Dienstzeit und es dürfen von den Bediensteten keine Beiträge zu den Kosten eingehoben werden.
+(3) Die Grundausbildung ist je nach dem Erfordernis der Verwendung als
+- 1. Ausbildungslehrgang,
+- 2. praktische Verwendung (Schulung am Arbeitsplatz),
+- 3. Selbststudium,
+- 4. Blended Learning oder
+- 5. eine Verbindung dieser Ausbildungsarten
+zu gestalten.
+(4) Die Landesregierung hat durch Verordnung nähere Bestimmungen über die Grundausbildung zu erlassen, insbesondere über die Ausbildungsmodule, deren Inhalte und Ausmaß. Die für eine Berufsfamilie/Modellfunktion vorgeschriebene Grundausbildung kann je nach Tätigkeiten gesondert geregelt werden, soweit dies zur Erreichung des Ausbildungszweckes erforderlich ist.
+
+## § 12c
+<!-- {"label":"§ 12c","id":"LBG40026939","since":"2024-10-01","amended_by":"LGBl. Nr. 58/2024"} -->
+
+**§ 12c**
+**Dienstprüfung**
+(1) Der Ausbildungslehrgang gliedert sich in einzelne Module, welche wiederum in Modulblöcken zusammengefasst sind. Die erfolgreiche Absolvierung der Grundausbildung ist durch die erfolgreiche Ablegung aller vorgesehenen Modulblockprüfungen nachzuweisen.
+(2) Die Modulblockprüfungen werden computerunterstützt durchgeführt. Die einzelnen Modulblockprüfungen können zwei Mal wiederholt werden, wobei die zweite Wiederholung auf Antrag der oder des Bediensteten als mündliche kommissionelle Prüfung abgehalten werden kann.
+(3) Über die erfolgreiche Absolvierung der Grundausbildung ist der oder dem Bediensteten vom Dienstgeber ein Nachweis auszustellen.
+
+## § 12d
+<!-- {"label":"§ 12d","id":"LBG40026940","since":"2024-10-01","amended_by":"LGBl. Nr. 58/2024"} -->
+
+**§ 12d**
+**Prüfungskommission**
+(1) Für eine kommissionelle Modulblockprüfung gemäß § 12c ist vom Dienstgeber
+- 1. die Prüfungskommission einzurichten und
+- 2. die oder der Vorsitzende, ihre oder seine Stellvertreterinnen oder Stellvertreter und die übrigen Mitglieder der Prüfungskommission für die Dauer von fünf Jahren zu bestellen.
+(2) Die Voraussetzungen für die Bestellung zum Mitglied einer Prüfungskommission sind durch Verordnung der Landesregierung festzusetzen, wobei auf die Erfordernisse der Prüfungen Bedacht zu nehmen ist. Die oder der Vorsitzende der Prüfungskommission und die Stellvertreterinnen oder Stellvertreter müssen der Verwendungs- bzw. Entlohnungsgruppe A/a oder B/b oder einer gleichwertigen Verwendungs- bzw. Entlohnungsgruppe oder - wenn solche Bedienstete nicht zur Verfügung stehen - der höchsten verfügbaren Verwendungs- bzw. Entlohnungsgruppe bzw. mindestens dem Gehaltsband B1/11 angehören.
+(3) Die Mitgliedschaft zur Prüfungskommission ruht
+- 1. ab Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluss und
+- 2. während der Zeit
+  - a) der (vorläufigen) Suspendierung,
+  - b) der Außerdienststellung,
+  - c) eines Urlaubs von mehr als drei Monaten,
+  - d) der Leistung des Präsenz-, Ausbildungs- oder Zivildienstes.
+(4) Die Mitgliedschaft zur Prüfungskommission endet
+- 1. mit dem Ablauf der Funktionsdauer,
+- 2. mit der rechtskräftigen Verhängung einer Disziplinarstrafe,
+- 3. wenn die Voraussetzungen für die Bestellung nicht mehr vorliegen,
+- 4. mit dem Ausscheiden aus dem Dienststand,
+- 5. durch Verzicht,
+- 6. durch Enthebung aus wichtigem Grund.
+(5) Der Dienstgeber hat Mitglieder der Prüfungskommission aus wichtigem Grund von ihrer Funktion zu entheben (Abs. 4 Z 6). Ein wichtiger Grund liegt insbesondere vor, wenn die Mitglieder der Kommission
+- 1. aus gesundheitlichen Gründen ihr Amt nicht mehr ausüben können oder
+- 2. die ihnen obliegenden Amtspflichten grob verletzt oder dauernd vernachlässigt haben.
+(6) Scheidet ein Mitglied aus der Prüfungskommission aus oder ist es aus anderen Gründen notwendig, die Prüfungskommission zu ergänzen, so sind die neuen Mitglieder für den Rest der Funktionsdauer zu bestellen.
+(7) Die Mitglieder der Prüfungskommission sind in Ausübung dieses Amtes an keine Weisungen gebunden. Der Dienstgeber hat das Recht, sich über alle Gegenstände der Geschäftsführung einer Prüfungskommission zu unterrichten.
+
+## § 12e
+<!-- {"label":"§ 12e","id":"LBG40026941","since":"2024-10-01","amended_by":"LGBl. Nr. 58/2024"} -->
+
+**§ 12e**
+**Prüfungssenate**
+Für die Abhaltung der mündlichen kommissionellen Modulblockprüfungen hat die oder der Vorsitzende der Prüfungskommission Prüfungssenate zu bilden, wobei auf die Erfordernisse der Prüfungen Bedacht zu nehmen ist. Jeder Prüfungssenat hat aus der oder dem Vorsitzenden der Prüfungskommission oder ihrer oder seiner Stellvertreterin oder ihrem oder seinem Stellvertreter und aus mindestens zwei weiteren Mitgliedern der Prüfungskommission zu bestehen.
+
+## § 12f
+<!-- {"label":"§ 12f","id":"LBG40026942","since":"2024-10-01","amended_by":"LGBl. Nr. 58/2024"} -->
+
+**§ 12f**
+**Prüfungsmodalitäten**
+(1) Prüfungstermine sind mindestens zwei Monate vor der jeweiligen Modulblockprüfung in geeigneter Weise vom Dienstgeber bekanntzugeben. Die Bediensteten haben sich bis spätestens eine Woche vor dem Modulblockprüfungstermin über die digitale Plattform der Akademie Burgenland anzumelden.
+(2) Der Dienstgeber hat zumindest einmal pro Jahr einen Prüfungstermin für jeden Modulblock anzuberaumen, sodass die Bediensteten die Grundausbildung fristgerecht ablegen können.
+(3) Die Ablegung einer Modulblockprüfung ist bei Erfüllung aller Voraussetzungen nach Maßgabe der Verordnung der Landesregierung möglich. Bis zum Beginn einer Modulblockprüfung kann die oder der Bedienstete von der Modulblockprüfung zurücktreten. Einem Rücktritt ist das Nichterscheinen der oder des Bediensteten oder ein derart verspätetes Erscheinen, dass die Modulblockprüfung nicht mehr abgehalten werden kann, gleichzustellen. Ein Rücktritt, Nichterscheinen oder verspätetes Erscheinen ist als Erstantritt anzusehen. Der oder dem Bediensteten verbleiben nachgehend zwei weitere Antritte zu dieser Modulblockprüfung. Gleiches gilt im Falle einer nicht bestandenen Modulblockprüfung.
+(4) Ist die oder der Bedienstete ohne ihr oder sein Verschulden außerstande, am festgesetzten Tag zu einer Modulblockprüfung zu erscheinen, diese fortzusetzen oder zu beenden, so kann sie oder er den nächstmöglichen Prüfungstermin in Anspruch nehmen, wobei der erste Antritt nicht in die Bewertung fließt und der oder dem Bediensteten drei weitere Antritte zur Verfügung stehen. Im Falle einer Unterbrechung der Modulblockprüfung ist diese zur Gänze zu wiederholen.
+(5) Bei Durchführung der Modulblockprüfung ist auf Behinderungen der oder des Bediensteten soweit Rücksicht zu nehmen, als dies mit dem Ausbildungszweck vereinbar ist.
+(6) Mündliche Modulblockprüfungen sind vor dem Prüfungssenat abzulegen. Die oder der jeweilige Senatsvorsitzende hat mindestens ein Modul selbst zu prüfen und ist berechtigt, Fragen aus allen Modulen eines Modulblockes zu stellen. Bei der mündlichen Prüfung sind Landesbedienstete des Dienststandes als Zuhörer zugelassen.
+(7) Über das Ergebnis einer kommissionellen mündlichen Modulblockprüfung hat der Prüfungssenat in nicht öffentlicher Beratung zu beschließen. Die Prüfung ist bestanden, wenn die Mehrheit der Mitglieder des Prüfungssenates feststellt, dass die oder der Bedienstete die erforderlichen Kenntnisse beziehungsweise Fertigkeiten besitzt.
+
+## § 12g
+<!-- {"label":"§ 12g","id":"LBG40026943","since":"2024-10-01","amended_by":"LGBl. Nr. 58/2024"} -->
+
+**§ 12g**
+**Anrechnung auf die Grundausbildung**
+(1) Hat die oder der Bedienstete bereits eine Grundausbildung einer anderen Gebietskörperschaft erfolgreich abgeschlossen, die nicht für Bedienstete einer niedrigeren Modellfunktion einer Berufsfamilie vorgesehen ist, kann die oder der Vorsitzende der Prüfungskommission bestimmen, dass sich die Dienstprüfung nicht auf jene Module zu erstrecken hat, die für die bereits abgelegte Prüfung zumindest im gleichen Umfang vorgesehen sind wie in der nunmehrigen Modulblockprüfung. Durch Verordnung der Landesregierung können weitere Ausbildungen und Prüfungen in diese Regelung einbezogen werden, wenn damit eine gleichwertige Ausbildung der Bediensteten gewährleistet wird.
+(2) Die Verordnung kann außerdem Erfordernisse anführen, bei deren Erfüllung die Grundausbildung oder ein bestimmter Teil derselben als erfolgreich abgeschlossen gilt, wenn damit ein gleichwertiger Nachweis der für die Verwendung der oder des Bediensteten erforderlichen Kenntnisse und Fertigkeiten erbracht wird. Ebenso kann bestimmt werden, dass der Nachweis bestimmter Fähigkeiten, die der oder dem Bediensteten bei sonst voller Eignung für den Dienst infolge einer körperlichen Behinderung nicht zumutbar ist, durch den Nachweis von Kenntnissen oder Fähigkeiten anderer Art ersetzt werden kann.
+(3) Hat die oder der Bedienstete bereits alle Modulblockprüfungen erfolgreich absolviert, gilt bei einer Höherreihung, Umreihung oder Rückreihung die Grundausbildung als absolviert.
 
 ## § 13
 <!-- {"label":"§ 13","id":"LBG40021760","since":"2020-01-01"} -->
@@ -1462,7 +1550,7 @@ die §§ 19 und 19a des Bgld. L-GBG sinngemäß.
 (3) Haben Dienstverhinderungen wegen Unfall oder Krankheit oder aus den Gründen des § 88 Abs. 7 ein Jahr gedauert, so endet das Dienstverhältnis mit Ablauf dieser Frist, es sei denn, dass vorher seine Fortsetzung vereinbart wurde. Bei der Berechnung der einjährigen Frist gilt eine Dienstverhinderung, die innerhalb von sechs Monaten nach Wiederantritt des Dienstes eintritt, als Fortsetzung der früheren Dienstverhinderung. Der Dienstgeber hat die Bedienstete oder den Bediensteten spätestens drei Monate vor Ablauf der Frist nachweislich vom bevorstehenden Ende des Dienstverhältnisses zu verständigen. Erfolgt die nachweisliche Verständigung später, endet das Dienstverhältnis drei Monate nach dieser Verständigung, sofern die oder der Bedienstete bis dahin den Dienst nicht wieder angetreten hat und vor Ablauf dieser Frist auch keine Verlängerung des Dienstverhältnisses vereinbart worden ist. Die Verständigung gilt auch dann als nachweislich erfolgt, wenn sie auf eine Weise zugestellt oder hinterlegt wurde, die den Vorschriften des Zustellgesetzes über die Zustellung zu eigenen Handen oder über eine nachfolgende Hinterlegung entspricht. Abgabestelle ist jedenfalls auch eine von der oder dem Bediensteten dem Dienstgeber bekanntgegebene Wohnadresse.
 
 ## § 107
-<!-- {"label":"§ 107","id":"LBG40026576","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
+<!-- {"label":"§ 107","id":"LBG40026932","since":"2024-10-01","amended_by":"LGBl. Nr. 58/2024"} -->
 
 **§ 107**
 **Kündigung**
@@ -1472,7 +1560,7 @@ die §§ 19 und 19a des Bgld. L-GBG sinngemäß.
 - 2. sich für die Erfüllung der dienstlichen Aufgaben als gesundheitlich ungeeignet erweist,
 - 3. den im allgemeinen erzielbaren angemessenen Arbeitserfolg trotz mehrmaliger Ermahnungen nicht erreicht, sofern nicht die Entlassung in Frage kommt,
 - 4. aus Gründen, die sie oder er zu vertreten hat oder die in ihrer oder seiner Person gelegen sind,
-  - a) eine Grundausbildung nach § 9 Abs. 2 nicht innerhalb der in dieser Bestimmung festgelegten Frist erfolgreich absolviert oder
+  - a) eine Grundausbildung nach § 12a Abs. 1 nicht innerhalb der in dieser Bestimmung festgelegten Frist erfolgreich absolviert oder
   - b) eine im Dienstvertrag vereinbarte Fachprüfung nicht rechtzeitig und mit Erfolg ablegt oder
   - c) eine sonstige durch Ausbildungsvorschriften vorgesehene dienstliche Ausbildung nicht innerhalb einer gesetzten Frist absolviert,
 - 5. handlungsunfähig wird,
@@ -1554,7 +1642,7 @@ Maßgebend sind der Monatsbezug und die pauschalierten Vergütungen, die für de
 (7) Die Ersatzleistung nach den Abs. 1, 2, 3a, 5 und 6 gebührt den Erben, wenn das Dienstverhältnis durch Tod der oder des Bediensteten endet.
 
 ## § 111
-<!-- {"label":"§ 111","id":"LBG40021858","since":"2020-01-01"} -->
+<!-- {"label":"§ 111","id":"LBG40026933","since":"2024-10-01","amended_by":"LGBl. Nr. 58/2024"} -->
 
 **§ 111**
 **Ausbildungskostenrückersatz**
@@ -1564,7 +1652,7 @@ Maßgebend sind der Monatsbezug und die pauschalierten Vergütungen, die für de
 - 3. soweit die Ausbildungskosten den Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 am Tag des Endens des Dienstverhältnisses bzw. im Falle des Abs. 4 am Tag der Beendigung der Ausbildung entspricht, nicht übersteigen.
 (2) Ausbildungskosten sind die tatsächlichen Kosten für jene Ausbildung, die der oder dem Bediensteten Spezialkenntnisse theoretischer und praktischer Art vermittelt, die diese oder dieser im Rahmen einer anderen unselbständigen oder selbständigen Tätigkeit verwerten kann. Die oder der Bedienstete ist vor Beginn der Ausbildung schriftlich über die Kostenrückersatzpflicht sowie über die Höhe der Ausbildungskosten zu informieren.
 (3) Bei der Ermittlung der Ausbildungskosten sind nicht zu berücksichtigen:
-- 1. die Kosten einer Grundausbildung gemäß § 9,
+- 1. die Kosten einer Grundausbildung gemäß dem 1a. Abschnitt,
 - 2. die Kosten, die dem Land aus Anlass der Vertretung der oder des Bediensteten während der Ausbildung erwachsen sind, und
 - 3. die der oder dem Bediensteten während einer nicht länger als 30 Arbeitstagen dauernden Ausbildung zugeflossenen Bezüge, mit Ausnahme der durch die Teilnahme an der Ausbildung verursachten Reisegebühren.
 (4) Wird die Ausbildung vor Abschluss ohne wichtigen Grund beendet, sind die bis zum Abbruch der Ausbildung angefallenen Ausbildungskosten zu ersetzen.
@@ -1679,12 +1767,12 @@ Die §§ 4 bis 12 Bgld. MVKG gelten für Verwaltungspraktikantinnen sinngemäß.
 Die Bestimmungen dieses Abschnittes gelten für Bedienstete gemäß § 2 Abs. 1, die in einer Kinderbetreuungseinrichtung als pädagogische Fachkräfte im Sinne des § 2 Abs. 1 Z 12 des Burgenländischen Kinderbildungs- und -betreuungsgesetzes 2009 - Bgld. KBBG 2009, LGBl. Nr. 7/2009, verwendet werden.
 
 ## § 120
-<!-- {"label":"§ 120","id":"LBG40021867","since":"2020-01-01"} -->
+<!-- {"label":"§ 120","id":"LBG40026934","since":"2024-10-01","amended_by":"LGBl. Nr. 58/2024"} -->
 
 **§ 120**
 **Dienstrecht für Landesbedienstete in Kinderbetreuungseinrichtungen**
 (1) Auf Bedienstete gemäß § 119 finden der 1. bis 11. Abschnitt sowie der 13. und 18. Abschnitt dieses Gesetzes Anwendung, soweit im VIIa. Hauptstück des Burgenländischen Gemeindebedienstetengesetzes 2014 - Bgld. GemBG 2014, LGBl. Nr. 42/2014, mit Ausnahme von § 151e Abs. 3 bis 5, §§ 151f und 151g Abs. 1 letzter Satz Bgld. GemBG 2014, und in diesem Abschnitt nichts Abweichendes geregelt ist.
-(2) § 9 (Grundausbildung) ist auf Bedienstete gemäß § 119 nicht anzuwenden.
+(2) Der 1a. Abschnitt (Dienstliche Ausbildung) ist auf Bedienstete gemäß § 119 nicht anzuwenden.
 (3) Jede vom Land gemäß § 7 Abs. 4 Bgld. KBBG 2009 beigestellte pädagogische Fachkraft ist unmittelbar einer Kinderbetreuungseinrichtung oder mehreren Kinderbetreuungseinrichtungen eines öffentlichen oder privaten Rechtsträgers oder mehrerer öffentlicher oder privater Rechtsträger zuzuweisen. Bei Zuweisungen zu mehreren Kinderbetreuungseinrichtungen ist in der Zuweisungsverfügung festzulegen, welche von ihnen als Stammeinrichtung gilt. Die Stammeinrichtung gilt als Dienststelle im Sinne der dienst- und gebührenrechtlichen Bestimmungen. Auf die Änderung der Zuweisung (Versetzung) sind §§ 34 und 97 Abs. 1 anzuwenden.
 (4) Die Dienstgeberfunktion gegenüber den zugewiesenen pädagogischen Fachkräften wird von der Landesregierung ausgeübt.
 
@@ -1987,7 +2075,7 @@ Die Stundensätze erhöhen sich im selben Prozentsatz wie sich der Referenzbetra
 (5) Die Leitungszulage gemäß Abs. 2 gebührt in aliquotem Ausmaß und bei einem Beschäftigungsausmaß von mindestens 20 Wochenstunden. Abweichend davon gebührt die Leitungszulage aliquot, wenn ein Anspruch auf Teilzeitbeschäftigung nach dem Bgld. MVKG, Herabsetzung der regelmäßigen Wochenarbeitszeit zur Betreuung eines Kindes (§ 49), Pflegeteilzeit (§ 52) oder Wiedereingliederungsteilzeit (§ 53) besteht.
 
 ## § 137
-<!-- {"label":"§ 137","id":"LBG40026579","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
+<!-- {"label":"§ 137","id":"LBG40026935","since":"2024-10-01","amended_by":"LGBl. Nr. 58/2024"} -->
 
 **16. Abschnitt**
 **Optionsrecht**
@@ -1998,7 +2086,7 @@ Die Stundensätze erhöhen sich im selben Prozentsatz wie sich der Referenzbetra
 (3) Durch die Erklärung gemäß Abs. 1 erlangen die betreffenden Vertragsbediensteten die dienstrechtliche Stellung, die sich aus der Zuordnung des zum Zeitpunkt der Wirksamkeit der Erklärung zugewiesenen Arbeitsplatzes zur Modellstelle nach § 28 und in der Folge unter Anwendung des § 79 Abs. 1 bis 4 ergibt, als würde fiktiv das Dienstverhältnis mit dem Tag der Wirksamkeit der Erklärung neu begründet werden. Die Zuordnung begründet jedoch kein neues Dienstverhältnis.
 (4) Zeiten der befristeten Dienstverhältnisse gemäß § 8 Abs. 4 Bgld. LVBG 2013 gelten als Zeiten von befristeten Dienstverhältnissen gemäß § 8 Abs. 3. Befristete Sonderverträge oder sonderentgeltliche Regelungen im Sinne des § 83 Bgld. LVBG 2013 gelten als solche auf die Dauer der Befristung gemäß § 7 weiter. Wird nach Ende der Befristung der oder dem Bediensteten ein Arbeitsplatz gemäß § 28 zugewiesen, ist bei der Einstufung gemäß § 79 Abs. 1 bis 4 vorzugehen.
 (5) Bei der Berechnung
-- 1. der Fristen gemäß § 9 Abs. 2 und 3 für die Absolvierung der Grundausbildung sind die Zeiten gemäß § 9 Abs. 2 und 3 Bgld. LVBG 2013,
+- 1. der Fristen gemäß § 12a Abs. 1 und 2 für die Absolvierung der Grundausbildung sind die Zeiten gemäß § 12a Abs. 1 und 2 Bgld. LVBG 2013,
 - 2. der Dauer des Dienstverhältnisses für Rechte gemäß § 10 sind die entsprechenden Zeiten als Vertragsbedienstete oder Vertragsbediensteter,
 - 3. der Befristung der Betrauung mit Arbeitsplätzen gemäß § 28 Abs. 4 ist der abgelaufene Zeitraum einer befristeten Funktionsausübung gemäß § 34 Bgld. LVBG 2013,
 - 4. der Höchstdauer der Dienstzuteilung gemäß § 35 Abs. 2 sind die Zeiten der Dienstzuteilung als Vertragsbedienstete oder Vertragsbediensteter,
@@ -2131,7 +2219,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 17. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1.
 
 ## § 144
-<!-- {"label":"§ 144","id":"LBG40026581","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
+<!-- {"label":"§ 144","id":"LBG40026936","since":"2024-10-01","amended_by":"LGBl. Nr. 58/2024"} -->
 
 **§ 144**
 **Inkrafttreten, Außerkrafttreten**
@@ -2161,6 +2249,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 1. das Inhaltsverzeichnis, §§ 136b bis 136d und die Anlage 2 mit 1. Jänner 2024,
 - 2. § 10 Abs. 2, § 58 Abs. 4, §§ 69a, 78a Abs. 1, § 79 Abs. 5, § 87 Abs. 6 und 8, § 107 Abs. 8 und 10, § 110 Abs. 3, 3a und 7, § 116 Abs. 7 und 8, § 137 Abs. 8 und § 141 Abs. 1 sowie die Anlage 1 mit dem der Kundmachung folgenden Tag,
 - 3. § 81 Abs. 1 mit dem der Kundmachung folgenden Monatsersten.
+(16) Das Inhaltsverzeichnis, § 6 Abs. 2, der 1a. Abschnitt, § 107 Abs. 2, § 111 Abs. 3, § 120 Abs. 2 und § 137 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 58/2024 treten mit 1. Oktober 2024 in Kraft; gleichzeitig entfällt § 9.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40026582","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
