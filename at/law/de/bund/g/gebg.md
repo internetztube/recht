@@ -113,7 +113,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Ist die Anbringung des Vermerkes auf der Schrift selbst nicht möglich, muss die Gebührenentrichtung aus dem Verwaltungsakt nachvollziehbar sein. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40263537","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
+<!-- {"label":"§ 14","id":"NOR40263538","since":"2024-10-01","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -166,7 +166,8 @@ jedoch nicht mehr als 21,80 Euro je Beilage.
 - 1. Armutszeugnisse;
 - 2. die in- und ausländischen öffentlichen Kreditpapiere, deren Kupons und Talons und die geldvertretenden Papiere;
 - 3. Schriften und Druckwerke, die einem Ansuchen um Verleihung oder Erstreckung der Verleihung der österreichischen Staatsbürgerschaft oder einem Ansuchen um Erteilung oder Neuausstellung eines Aufenthaltstitels beigelegt werden;
-- 4. Schriften und Druckwerke, die einem Ansuchen um rückwirkende Anerkennung früherer Zeiträume als Teil des Umstellungszeitraumes gemäß der Verordnung (EU) 2018/848 über die ökologische/biologische Produktion und die Kennzeichnung von ökologischen/biologischen Erzeugnissen sowie zur Aufhebung der Verordnung (EG) 834/2007, ABl. Nr. L 150 vom 14.06.2018 S. 1, zuletzt geändert durch die Delegierte Verordnung (EU) 2022/474, ABl. Nr. L 98 S. 1, beigelegt werden.
+- 4. Schriften und Druckwerke, die einem Ansuchen um rückwirkende Anerkennung früherer Zeiträume als Teil des Umstellungszeitraumes gemäß der Verordnung (EU) 2018/848 über die ökologische/biologische Produktion und die Kennzeichnung von ökologischen/biologischen Erzeugnissen sowie zur Aufhebung der Verordnung (EG) 834/2007, ABl. Nr. L 150 vom 14.06.2018 S. 1, zuletzt geändert durch die Delegierte Verordnung (EU) 2022/474, ABl. Nr. L 98 S. 1, beigelegt werden;
+- 5. auf elektronischem Wege beigelegte Abschriften von Beilagen, die im selben Verfahren als Beilagen gemäß Abs. 1 gebührenpflichtiger Eingaben (Protokolle) beigelegt wurden.
 Tarifpost
 **6 Eingaben**
 (1) Eingaben von Privatpersonen (natürlichen und juristischen Personen) an Organe der Gebietskörperschaften in Angelegenheiten ihres öffentlich-rechtlichen Wirkungskreises, die die Privatinteressen der Einschreiter betreffen, feste Gebühr ........................................................... 14,30 Euro.
@@ -379,6 +380,7 @@ Beurkundung der Echtheit von Unterschriften oder von Handzeichen durch Notare od
 Tarifpost
 **14 Zeugnisse**
 (1) Amtliche Zeugnisse, das sind Schriften, die von Organen der Gebietskörperschaften oder von ausländischen Behörden oder Gerichten ausgestellt werden und durch die persönliche Eigenschaften oder Fähigkeiten oder tatsächliche Umstände bekundet werden, von jedem Bogen feste Gebühr …14,30 Euro.
+- (1a) Amtliche Zeugnisse (Abs. 1), die auf elektronischem Wege ausgestellt werden, je Zeugnis 14,30 Euro.
 (2) Der Gebühr unterliegen nicht
 - 1. Armutszeugnisse, auch als Beilagen stempelpflichtiger Eingaben und Protokolle;
 - 2. Zeugnisse, die im öffentlichen Fürsorgewesen beizubringen sind;
@@ -413,7 +415,7 @@ Tarifpost
 (3) Von den Verwaltungsabgaben des Bundes befreit sind
 - 1. Bestätigungen über die Antragstellung gemäß Artikel 18 Abs. 1 lit. b des Abkommens über den Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft (Austrittsabkommen);
 - 2. Strafregisterbescheinigungen, die aufgrund einer gebührenbefreiten Eingabe gemäß § 14 Tarifpost 6 Abs. 5 Z 28 ausgestellt werden.
-(Anm.: Tarifpost 15)
+(Anm.: Tarifpost)
 **15. Zulassungsscheine und Überstellungsfahrtscheine (§§ 41 und 46 KFG, BGBl. Nr. 267, in der jeweils geltenden Fassung)**
 (1) Bescheinigungen, die von einer gemäß § 40a KFG 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung, eingerichteten Zulassungsstelle
 | a) | aus Anlaß der Zulassung zum Verkehr über die erfolgte Zulassung ausgestellt werden (Zulassungsschein), feste Gebühr …….………………..…………....... | 119,80 Euro, |
