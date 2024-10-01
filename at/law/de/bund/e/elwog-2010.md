@@ -1337,6 +1337,15 @@ der Regulierungsbehörde zu melden und die dafür erforderlichen Daten in einer 
 **Versorgung über Direktleitungen**
 § 70. (Grundsatzbestimmung) Die Ausführungsgesetze haben die Möglichkeit zur Errichtung und zum Betrieb von Direktleitungen vorzusehen.
 
+## § 70a
+<!-- {"label":"§ 70a","id":"NOR40256765","since":"2024-10-01"} -->
+
+**Vorhaltung von Gasmengen für Erzeugungsanlagen**
+§ 70a. (1) Betreiber von Erzeugungsanlagen mit einer Engpassleistung von 50 MW oder mehr, die ans öffentliche Netz angeschlossen sind und überwiegend mit Erdgas betrieben werden, haben durch Vorhaltung von Gasmengen zu gewährleisten, dass ihre Erzeugungsanlagen vom 1. Oktober bis zum 1. März für einen Zeitraum von insgesamt 45 Tagen mit Erdgas versorgt werden können, soweit hierfür ausreichend Speicherkapazitäten verfügbar sind. Diese Verpflichtung reduziert sich auf einen Zeitraum von insgesamt 30 Tagen, sofern gegenüber der Regulierungsbehörde durch geeignete Unterlagen nachgewiesen werden kann, dass die der Erfüllung dieser Verpflichtung zugrunde liegenden Liefermengen ihren Ursprung gänzlich in Staaten haben, die nicht von einer aufrechten Maßnahme im Sinne der Verordnung (EU) Nr. 833/2014, ABl. Nr. L 229 vom 31.7.2014, S. 1, in der Fassung L 59I vom 25.2.2023, S. 6, betroffen sind.
+(2) Das Ausmaß der Verpflichtung gemäß Abs. 1 bemisst sich anhand jener Gasmengen, die im Durchschnitt der letzten drei Jahre jeweils im Zeitraum von 1. Oktober bis 1. März von einem Versorger im Sinne des § 7 Abs. 1 Z 68 GWG 2011 für die Zwecke der Stromerzeugung bezogen wurden; dabei sind nur ins öffentliche Stromnetz eingespeiste Mengen zu berücksichtigen. Gasmengen, die für die Zwecke der Wärmeauskopplung im Zuge der Stromerzeugung in der KWK-Anlage zur Erfüllung des Versorgungsstandards gemäß § 121 Abs. 5 und 5a GWG 2011 für Fernwärme benötigt werden, sind für die Bemessung der Verpflichtung nach Abs. 1 in Abzug zu bringen.
+(3) Die Vorhaltung der Gasmengen hat in Speicheranlagen, die für eine Ausspeisung in die Marktgebiete gemäß § 12 GWG 2011 genutzt werden können, zu erfolgen und ist durch Vorlage von Speichernutzungsverträgen sowie dem Nachweis der Befüllung der Speicher gegenüber der Regulierungsbehörde zu belegen. Der Nachweis kann auch durch den jeweiligen Versorger im Sinne des § 7 Abs. 1 Z 68 GWG 2011 erbracht werden; dessen Verpflichtung zur Gewährleistung des Versorgungsstandards gemäß § 121 Abs. 5 GWG 2011 bleibt jedenfalls unberührt.
+(4) Die Regulierungsbehörde kann durch Verordnung nähere Bestimmungen zur Durchführung der Überprüfung, zu den Erhebungsmodalitäten und zur Art der erforderlichen Nachweise erlassen.
+
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40236268","since":"2021-07-28"} -->
 
@@ -1829,7 +1838,7 @@ laufend zu beobachten.
 - 3. von allen übrigen Unternehmen gegen die Bestimmung des § 21 Abs. 1, § 23 Abs. 2 oder 5, § 37 Abs. 1, § 40, § 42 Abs. 1, 3, 5, 6 oder 7, § 45, § 66 Abs. 2, § 67 Abs. 2 § 77, § 80 Abs. 1, 3 oder 4, § 87 Abs. 1, 2 oder 3 oder § 88 Abs. 2 eine wirksame, verhältnismäßige und abschreckende Sanktion festzulegen ist.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40254004","since":"2023-07-21","amended_by":"BGBl. I Nr. 94/2023"} -->
+<!-- {"label":"§ 99","id":"NOR40256768","since":"2024-10-01"} -->
 
 **2. Hauptstück**
 **Verwaltungsübertretungen**
@@ -1868,7 +1877,7 @@ laufend zu beobachten.
 - 6f. als Regelzonenführer eine Systemanalyse entgegen den Bestimmungen in § 23a Abs. 2 und 3 vornimmt;
 - 7. seiner Verpflichtung als Erzeuger gemäß § 23 Abs. 9 nicht nachkommt;
 - 8. seiner Verpflichtung gemäß § 37 Abs. 7 nicht nachkommt;
-- 9. seinen Verpflichtungen gemäß § 69 nicht nachkommt;
+- 9. seinen Verpflichtungen gemäß § 69 oder § 70a nicht nachkommt;
 - 10. seinen Verpflichtungen als Lieferant oder Stromhändler gemäß § 65 oder § 78 Abs. 1 oder 2 nicht nachkommt;
 - 11. seiner Verpflichtung gemäß § 79 nicht entspricht;
 - 12. seinen Verpflichtungen gemäß § 81 bis § 81b nicht nachkommt;
