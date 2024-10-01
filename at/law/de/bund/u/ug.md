@@ -1002,7 +1002,7 @@ erhebt.
 § 50. Die Universität sowie Gesellschaften, deren Geschäftsanteile die Universität mittelbar oder unmittelbar zu mindestens 50 vH hält, sind berechtigt, sich von der Finanzprokuratur gemäß dem Prokuraturgesetz, StGBl. Nr. 172/1945, gegen Entgelt rechtlich beraten und vertreten zu lassen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40261558","since":"2024-07-01","amended_by":"BGBl. I Nr. 50/2024"} -->
+<!-- {"label":"§ 51","id":"NOR40261559","since":"2024-10-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **II. Teil**
 **Studienrecht**
@@ -1083,7 +1083,7 @@ erhebt.
 - 6. der Name und die Matrikelnummer der oder des Studierenden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40237375","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 54","id":"NOR40261555","since":"2024-10-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **2. Abschnitt**
 **Studien**
@@ -1101,10 +1101,10 @@ erhebt.
 - 10. Lehramtsstudien;
 - 11. Interdisziplinäre Studien.
 (2) Neu einzurichtende Studien dürfen nur als Bachelorstudien, Masterstudien, Doktoratsstudien, kombinierte Master- und Doktoratsstudien oder Erweiterungsstudien eingerichtet werden. Der Umfang der Studien mit Ausnahme der Doktoratsstudien ist im Sinne des Europäischen Systems zur Anrechnung von Studienleistungen (European Credit Transfer System – ECTS, 253/2000/EG, Amtsblatt Nr. L 28 vom 3. Februar 2000) in ECTS-Anrechnungspunkten anzugeben. Mit diesen Anrechnungspunkten ist der relative Anteil des mit den einzelnen Studienleistungen verbundenen Arbeitspensums zu bestimmen, wobei das Arbeitspensum eines Jahres 1 500 Echtstunden zu betragen hat und diesem Arbeitspensum 60 Anrechnungspunkte zugeteilt werden.
-(3) Der Arbeitsaufwand für Bachelorstudien hat 180 ECTS-Anrechnungspunkte und für Masterstudien mindestens 120 ECTS-Anrechnungspunkte zu betragen. Der Arbeitsaufwand für ein Bachelorstudium kann in Ausnahmefällen, wenn dies zur Erlangung der Beschäftigungsfähigkeit zwingend erforderlich ist und diese Studiendauer international vergleichbar ist, bis zu 240 ECTS-Anrechnungspunkte betragen. Zur Beschäftigungsfähigkeit ist die Vorlage eines nach international anerkannten wissenschaftlichen Kriterien erstellten Gutachtens erforderlich. In den Humanmedizinischen und Zahnmedizinischen Studien kann der Arbeitsaufwand für das Bachelor- und das Masterstudium insgesamt 360 ECTS-Anrechnungspunkte betragen. Die Berufsberechtigung für den Beruf der Ärztin oder des Arztes und der Zahnärztin oder des Zahnarztes, für sonstige Gesundheitsberufe sowie für den Beruf der Apothekerin oder des Apothekers richtet sich ausschließlich nach den jeweiligen berufsrechtlichen Regelungen, insbesondere nach der Richtlinie 2005/36/EG. Der Arbeitsaufwand für Masterstudien hat mindestens 60 ECTS-Anrechnungspunkte zu betragen, wenn das gemäß § 64 Abs. 3 zu Grunde liegende Bachelorstudium 240 ECTS-Anrechnungspunkte betragen hat. Für das Bachelorstudium für das Lehramt beträgt der Arbeitsaufwand 240 ECTS-Anrechnungspunkte und es ist kein Gutachten zur Beschäftigungsfähigkeit zu erstellen. Masterstudien für das Lehramt Sekundarstufe (Allgemeinbildung) und für das Lehramt Sekundarstufe (Allgemeinbildung) für Absolventinnen und Absolventen eines Lehramtsstudiums für das Lehramt Primarstufe haben mindestens 90 ECTS-Anrechnungspunkte zu umfassen. Die im Schulorganisationsgesetz, BGBl. Nr. 242/1962, genannten Aufgaben der Schularten sind entsprechend zu berücksichtigen.
+(3) Der Arbeitsaufwand für Bachelorstudien hat 180 ECTS-Anrechnungspunkte und für Masterstudien mindestens 120 ECTS-Anrechnungspunkte zu betragen. Der Arbeitsaufwand für ein Bachelorstudium kann in Ausnahmefällen, wenn dies zur Erlangung der Beschäftigungsfähigkeit zwingend erforderlich ist und diese Studiendauer international vergleichbar ist, bis zu 240 ECTS-Anrechnungspunkte betragen. Zur Beschäftigungsfähigkeit ist die Vorlage eines nach international anerkannten wissenschaftlichen Kriterien erstellten Gutachtens erforderlich. In den Humanmedizinischen und Zahnmedizinischen Studien kann der Arbeitsaufwand für das Bachelor- und das Masterstudium insgesamt 360 ECTS-Anrechnungspunkte betragen. Die Berufsberechtigung für den Beruf der Ärztin oder des Arztes und der Zahnärztin oder des Zahnarztes, für sonstige Gesundheitsberufe sowie für den Beruf der Apothekerin oder des Apothekers richtet sich ausschließlich nach den jeweiligen berufsrechtlichen Regelungen, insbesondere nach der Richtlinie 2005/36/EG. Der Arbeitsaufwand für Masterstudien hat mindestens 60 ECTS-Anrechnungspunkte zu betragen, wenn das gemäß § 64 Abs. 3 zu Grunde liegende Bachelorstudium 240 ECTS-Anrechnungspunkte betragen hat. Für das Bachelorstudium für das Lehramt beträgt der Arbeitsaufwand 180 ECTS-Anrechnungspunkte und es ist kein Gutachten zur Beschäftigungsfähigkeit zu erstellen. Masterstudien für das Lehramt Sekundarstufe (Allgemeinbildung) und für das Lehramt Sekundarstufe (Allgemeinbildung) für Absolventinnen und Absolventen eines Lehramtsstudiums für das Lehramt Primarstufe haben mindestens 90 ECTS-Anrechnungspunkte zu umfassen. Die im Schulorganisationsgesetz, BGBl. Nr. 242/1962, genannten Aufgaben der Schularten sind entsprechend zu berücksichtigen.
 (4) Die Dauer von Doktoratsstudien (einschließlich der Doctor of Philosophy-Doktoratsstudien) beträgt mindestens drei Jahre.
 (4a) Die Dauer von kombinierten Master- und Doktoratsstudien beträgt mindestens fünf Jahre. Der Arbeitsaufwand für einen (Zwischen-)Abschluss dieses Studiums mit einem Mastergrad hat mindestens 120 ECTS-Anrechnungspunkte zu betragen.
-(5) In Lehramtsstudien Sekundarstufe (Allgemeinbildung) kann anstelle eines Unterrichtsfachs eine Spezialisierung gewählt werden. Inklusive Pädagogik ist jedenfalls als Spezialisierung anzubieten.
+(5) In Lehramtsstudien Sekundarstufe (Allgemeinbildung) kann anstelle eines Unterrichtsfachs eine Spezialisierung gewählt werden. Inklusive Pädagogik und Deutsch als Zweitsprache und sprachliche Bildung sind jedenfalls als Spezialisierungen anzubieten. Der Umfang eines Bachelorstudiums für die Sekundarstufe (Allgemeinbildung), in welchem anstelle zweier Unterrichtsfächer oder einem Unterrichtsfach und einer Spezialisierung ein Fächerbündel (Allgemeinbildung) angeboten wird, hat 210 ECTS-Anrechnungspunkte zu betragen. Das Masterstudium für das Lehramt Sekundarstufe (Allgemeinbildung) kann auch als professionsbegleitendes Lehramtsstudium angeboten werden.
 (Anm.: Abs. 6 aufgehoben durch Art. 1 Z 15, BGBl. I Nr. 177/2021)
 (7) Studien dürfen auch als gemeinsam eingerichtete Studien (§ 54e) oder als gemeinsame Studienprogramme (§ 54d) angeboten werden.
 (8) Angebote von Bachelor- und Masterstudien zur Erlangung eines Lehramtes für Volksschulen, Sonderschulen, Polytechnische Schulen, Hauptschulen, Neue Mittelschulen oder für den Bereich der Berufsbildung können nur in Form eines mit einer (oder mehreren) Pädagogischen Hochschulen gemeinsam eingerichteten Studiums angeboten und geführt werden.
@@ -1118,21 +1118,13 @@ erhebt.
 (3) Die Einrichtung von Erweiterungsstudien zur Erweiterung eines Doktoratsstudiums sowie eines kombinierten Master- und Doktoratsstudiums ist nicht zulässig.
 
 ## § 54b
-<!-- {"label":"§ 54b","id":"NOR40196503","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 54b","id":"NOR40261557","since":"2024-10-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Erweiterungsstudien zur Erweiterung von Lehramtsstudien**
-§ 54b. (1) Erweiterungsstudien zur Erweiterung eines Lehramtsstudiums dienen dem Zweck, ein Lehramtsstudium um ein oder mehrere Unterrichtsfächer, Spezialisierungen oder kohärente Fächerbündel zu erweitern. Dabei hat sich der Arbeitsaufwand am Arbeitsaufwand für das Unterrichtsfach, die Spezialisierung oder das kohärente Fächerbündel zu orientieren.
-(2) Die Zulassung und die Meldung der Fortsetzung eines Erweiterungsstudiums zur Erweiterung eines Bachelorstudiums für das Lehramt setzt die Zulassung zu einem oder den bereits erfolgten Abschluss eines mindestens achtsemestrigen Lehramtsstudiums voraus.
+§ 54b. (1) Erweiterungsstudien zur Erweiterung eines Lehramtsstudiums dienen dem Zweck, ein Lehramtsstudium um ein oder mehrere Unterrichtsfächer, Spezialisierungen, Schwerpunkte oder Fächerbündel (Allgemeinbildung) zu erweitern. Dabei hat sich der Arbeitsaufwand am Arbeitsaufwand für das Unterrichtsfach, die Spezialisierung oder das Fächerbündel (Allgemeinbildung) zu orientieren.
+(2) Die Zulassung und die Meldung der Fortsetzung eines Erweiterungsstudiums zur Erweiterung eines Bachelorstudiums für das Lehramt setzt die Zulassung zu einem oder den bereits erfolgten Abschluss eines mindestens sechssemestrigen Lehramtsstudiums voraus.
 (3) Die Zulassung und die Meldung der Fortsetzung eines Erweiterungsstudiums zur Erweiterung eines Masterstudiums für das Lehramt setzt neben der Absolvierung eines Erweiterungsstudiums zur Erweiterung eines Bachelorstudiums für das Lehramt gemäß Abs. 2 die Zulassung oder den bereits erfolgten Abschluss eines Masterstudiums für das Lehramt oder den Abschluss eines Diplomstudiums für das Lehramt an einer Universität, dessen Erweiterung es dient, voraus. Es ist keine Masterarbeit zu verfassen.
-(4) Für Erweiterungsstudien zur Erweiterung eines Lehramtsstudiums sind abweichend von §§ 54a Abs. 1 und 58 Abs. 1 keine gesonderten Curricula zu erlassen, sofern die Inhalte und Anforderungen in dem dem Unterrichtsfach, der Spezialisierung oder dem kohärentem Fächerbündel zugrunde liegenden Curriculum gekennzeichnet sind.
-
-## § 54c
-<!-- {"label":"§ 54c","id":"NOR40196504","since":"2017-10-01"} -->
-
-**Erweiterungsstudien für Absolventinnen und Absolventen sechssemestriger Lehramtsstudien**
-§ 54c. (1) Absolventinnen und Absolventen sechssemestriger Bachelorstudien für das Lehramt an Pädagogischen Hochschulen haben vor der Zulassung zum Masterstudium für das Lehramt ein Erweiterungsstudium zu absolvieren. Dieses umfasst 60 bis 90 ECTS- Anrechnungspunkte, welche im Curriculum für das Bachelorstudium für das Lehramt oder in einem eigenen Curriculum auszuweisen sind. Im Bereich der Sekundarstufe (Allgemeinbildung) sind dieselben Unterrichtsfächer zu wählen wie im sechssemestrigen Bachelorstudium.
-(2) Für Erweiterungsstudien für Absolventinnen und Absolventen sechssemestriger Bachelorstudien an Pädagogischen Hochschulen sind abweichend von §§ 54a Abs. 1 und 58 Abs. 1 keine gesonderten Curricula zu erlassen, sofern die Inhalte und Anforderungen im zugrunde liegenden Curriculum des Bachelorstudiums für das Lehramt gekennzeichnet sind.
-(3) Absolventinnen und Absolventen eines sechssemestrigen Lehramtsstudiums können dieses Lehramtsstudium abweichend von Abs. 1 um ein oder mehrere Unterrichtsfächer, Spezialisierungen oder kohärente Fächerbündel gemäß § 54b Abs. 2 erweitern.
+(4) Für Erweiterungsstudien zur Erweiterung eines Lehramtsstudiums sind abweichend von §§ 54a Abs. 1 und 58 Abs. 1 keine gesonderten Curricula zu erlassen, sofern die Inhalte und Anforderungen in dem dem Unterrichtsfach, der Spezialisierung oder dem Fächerbündel (Allgemeinbildung) zugrunde liegenden Curriculum gekennzeichnet sind.
 
 ## § 54d
 <!-- {"label":"§ 54d","id":"NOR40232341","since":"2021-05-28","amended_by":"BGBl. I Nr. 93/2021"} -->
@@ -1362,13 +1354,13 @@ Eine Verlängerung der jeweiligen Befristung ist unzulässig.
 (11) In den künstlerischen Studien kann im Curriculum festgelegt werden, dass die Ablegung der Ergänzungsprüfung spätestens vor der Meldung der Fortsetzung des Studiums für das dritte Semester nachzuweisen ist.
 
 ## § 63a
-<!-- {"label":"§ 63a","id":"NOR40237377","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 63a","id":"NOR40261564","since":"2024-10-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Sonderbestimmung für die Zulassung zu Master- und Doktoratsstudien**
 § 63a. (1) In den Curricula für Masterstudien können qualitative Zulassungsbedingungen vorgeschrieben werden, die im Zusammenhang mit der erforderlichen Kenntnis jener Fächer, auf denen das jeweilige Masterstudium aufbaut, stehen müssen.
 (2) Es ist sicherzustellen, dass die Absolvierung eines Bachelorstudiums an der jeweiligen Universität jedenfalls ohne weitere Voraussetzungen zur Zulassung zu mindestens einem fachlich in Frage kommenden Masterstudium an der Universität oder bei gemeinsam eingerichteten Studien an einer der beteiligten Bildungseinrichtungen berechtigt. Dies gilt auch für Masterstudien gemäß Abs. 8, nicht jedoch für Masterstudien an den Universitäten gemäß § 6 Abs. 1 Z 16 bis 21, für die jedenfalls auch die künstlerische Eignung gemäß § 63 Abs. 1 Z 4 nachzuweisen ist.
-(3) Die Zulassung zu einem Masterstudium für das Lehramt Sekundarstufe (Allgemeinbildung) setzt zusätzlich zu § 63 Abs. 1a den Abschluss eines Bachelorstudiums für das Lehramt Sekundarstufe (Allgemeinbildung) gemäß Punkt 2.1 der Anlage zum HS-QSG oder eines facheinschlägigen ausländischen Studiums voraus. Bei einer Zulassung zu einem Masterstudium für das Lehramt Sekundarstufe (Allgemeinbildung) können auch Unterrichtsfächer oder Spezialisierungen gewählt werden, die in Form von Erweiterungsstudien ergänzend zum Bachelorstudium Lehramt absolviert worden sind. Zum Ausgleich wesentlicher fachlicher Unterschiede können Ergänzungsprüfungen vorgeschrieben werden, die während des Masterstudiums abzulegen sind. Das Rektorat kann festlegen, welche dieser Ergänzungsprüfungen Voraussetzung für die Ablegung von im Curriculum des Masterstudiums vorgesehenen Prüfungen sind.
-(4) Die Zulassung zu einem Masterstudium für das Lehramt Sekundarstufe (Allgemeinbildung) für Absolventinnen und Absolventen sechssemestriger Lehramtsstudien setzt abweichend von § 63 Abs. 1a die Absolvierung eines Erweiterungsstudiums gemäß § 54c voraus.
+(3) Die Zulassung zu einem Masterstudium für das Lehramt Sekundarstufe (Allgemeinbildung) setzt zusätzlich zu § 63 Abs. 1a den Abschluss eines Bachelorstudiums für das Lehramt Sekundarstufe (Allgemeinbildung) gemäß Punkt 2.1 der Anlage zum HS-QSG oder eines facheinschlägigen ausländischen Studiums voraus. Bei einer Zulassung zu einem Masterstudium für das Lehramt Sekundarstufe (Allgemeinbildung) können auch Unterrichtsfächer oder Spezialisierungen gewählt werden, die in Form von Erweiterungsstudien ergänzend zum Bachelorstudium Lehramt absolviert worden sind. Zum Ausgleich wesentlicher fachlicher Unterschiede können Ergänzungsprüfungen vorgeschrieben werden, die während des Masterstudiums abzulegen sind. Das Rektorat kann festlegen, welche dieser Ergänzungsprüfungen Voraussetzung für die Ablegung von im Curriculum des Masterstudiums vorgesehenen Prüfungen sind. Dies gilt auch für den Abschluss eines facheinschlägigen sechssemestrigen Lehramtsstudiums an Pädagogischen Hochschulen, das gemäß den Regelungen dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 124/2013 absolviert wurde.
+(Anm.: Abs. 4 aufgehoben durch Art. 1 Z 49, BGBl. I Nr. 50/2024)
 (5) Die Zulassung zu einem Masterstudium für das Lehramt Sekundarstufe (Allgemeinbildung) für Absolventinnen und Absolventen eines Lehramtsstudiums für das Lehramt Primarstufe setzt abweichend von § 63 Abs. 1a die Absolvierung des Bachelor- und Masterstudiums für das Lehramt Primarstufe gemäß Punkt 1. der Anlage zum HS-QSG voraus.
 (Anm.: Abs. 6 aufgehoben durch Art. 1 Z 17, BGBl. I Nr. 177/2021)
 (7) Für die Zulassung zu einem Doktoratsstudium können im Curriculum qualitative Zulassungsbedingungen vorgeschrieben werden.
@@ -1621,7 +1613,7 @@ Auf die Durchführung der Aufnahme- oder Auswahlverfahren ist § 41 B-GlBG anzuw
 (5) Es ist sicherzustellen, dass die Absolvierung eines Bachelorstudiums an der jeweiligen Universität jedenfalls ohne weitere Voraussetzungen zur Zulassung zu mindestens einem fachlich in Frage kommenden Masterstudium an der Universität oder bei gemeinsam eingerichteten Studien an einer der beteiligten Bildungseinrichtungen im Sinne von § 63a Abs. 2 berechtigt.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40232364","since":"2021-05-28","amended_by":"BGBl. I Nr. 93/2021"} -->
+<!-- {"label":"§ 72","id":"NOR40261572","since":"2024-10-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **4. Abschnitt**
 **Beurteilung des Studienerfolgs und Zeugnisse**
@@ -1629,7 +1621,7 @@ Auf die Durchführung der Aufnahme- oder Auswahlverfahren ist § 41 B-GlBG anzuw
 § 72. (1) Der Studienerfolg ist durch die Prüfungen und die Beurteilung der wissenschaftlichen (Diplomarbeit, Masterarbeit oder Dissertation) oder der künstlerischen Arbeit (künstlerische Diplom-, Masterarbeit oder Dissertation) festzustellen.
 (2) Der positive Erfolg von Prüfungen und wissenschaftlichen sowie künstlerischen Arbeiten ist mit „sehr gut“ (1), „gut“ (2), „befriedigend“ (3) oder „genügend“ (4), der negative Erfolg ist mit „nicht genügend“ (5) zu beurteilen. Zwischenbeurteilungen sind unzulässig. Wenn diese Form der Beurteilung unmöglich oder unzweckmäßig ist, hat die positive Beurteilung „mit Erfolg teilgenommen“, die negative Beurteilung „ohne Erfolg teilgenommen“ zu lauten.
 (3) Prüfungen, die aus mehreren Fächern oder Teilen bestehen, sind nur dann positiv zu beurteilen, wenn jedes Fach oder jeder Teil positiv beurteilt wurde.
-(4) Die Beurteilung der Praktika im Rahmen der pädagogisch-praktischen Studien erfolgt durch die Lehrveranstaltungsleiterin oder den Lehrveranstaltungsleiter auf der Grundlage der schriftlichen Leistungsbeschreibung der Praxislehrerin oder des Praxislehrers. Führt die schriftliche Leistungsbeschreibung voraussichtlich zu einer negativen Beurteilung, hat die oder der Studierende das Recht, eine schriftliche Stellungnahme abzugeben. § 46 Abs. 1 bis 4 sowie § 214 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333/1979, gilt für Studierende hinsichtlich im Curriculum verankerter Praktika an Schulen sinngemäß, wobei an die Stelle der Beamtin oder des Beamten bzw. der Lehrerin oder des Lehrers die oder der Studierende tritt und an die Stelle der Dienstbehörde die zuständige Schulbehörde.
+(4) Die Beurteilung der Praktika im Rahmen der pädagogisch-praktischen Studien erfolgt durch die Lehrveranstaltungsleiterin oder den Lehrveranstaltungsleiter auf der Grundlage der schriftlichen Leistungsbeschreibung der Praxislehrerin oder des Praxislehrers oder der Mentorin oder des Mentors. Führt die schriftliche Leistungsbeschreibung voraussichtlich zu einer negativen Beurteilung, hat die oder der Studierende das Recht, eine schriftliche Stellungnahme abzugeben. § 46 Abs. 1 bis 4 sowie § 214 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333/1979, gilt für Studierende hinsichtlich im Curriculum verankerter Praktika an Schulen sinngemäß, wobei an die Stelle der Beamtin oder des Beamten bzw. der Lehrerin oder des Lehrers die oder der Studierende tritt und an die Stelle der Dienstbehörde die zuständige Schulbehörde.
 
 ## § 72a
 <!-- {"label":"§ 72a","id":"NOR40232371","since":"2021-05-28","amended_by":"BGBl. I Nr. 93/2021"} -->
@@ -1876,7 +1868,7 @@ erschlichen worden ist.
 (6) Die Taxe für die Nostrifizierung eines ausländischen Studienabschlusses beträgt 150 Euro. Die Taxe ist im Voraus zu entrichten. Sie verfällt, wenn der Antrag auf Nostrifizierung abgewiesen oder zurückgezogen wird.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40232378","since":"2021-05-28","amended_by":"BGBl. I Nr. 93/2021"} -->
+<!-- {"label":"§ 91","id":"NOR40261579","since":"2024-10-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **8. Abschnitt**
 **Studienbeitragsbestimmungen**
@@ -1884,9 +1876,9 @@ erschlichen worden ist.
 § 91. (1) Ordentliche Studierende mit der Staatsangehörigkeit eines EU- oder EWR-Staates und ordentliche Studierende, denen Österreich auf Grund eines völkerrechtlichen Vertrages dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsangehörigen, und ordentliche Studierende, die unter die Personengruppen gemäß der Personengruppenverordnung, fallen, sowie ordentliche Studierende aus Drittstaaten, die über eine andere Aufenthaltsberechtigung als jene für Studierende gemäß § 64 NAG verfügen, haben, wenn sie die vorgesehene Studienzeit
 - 1. eines Bachelor- oder Masterstudiums, wobei 30 ECTS-Anrechnungspunkte einem Semester entsprechen,
 - 2. eines Doktoratsstudiums, eines kombinierten Master- und Doktoratsstudiums oder eines Studienabschnittes eines Diplomstudiums,
-- 3. eines Erweiterungsstudiums gemäß § 54a, wobei 30 ECTS-Anrechnungspunkte einem Semester entsprechen und gegebenenfalls auf ganze Semester aufzurunden ist,
-- 4. eines Erweiterungsstudiums gemäß § 54b, wobei die vorgesehene Studienzeit für das Erweiterungsstudium zur Erweiterung des Bachelorstudiums acht Semester und für das Erweiterungsstudium zur Erweiterung des Masterstudiums vier Semester beträgt, oder
-- 5. eines Erweiterungsstudiums gemäß § 54c, wobei die vorgesehene Studienzeit acht Semester beträgt,
+- 3. eines Erweiterungsstudiums gemäß § 54a, wobei 30 ECTS-Anrechnungspunkte einem Semester entsprechen und gegebenenfalls auf ganze Semester aufzurunden ist, oder
+- 4. eines Erweiterungsstudiums gemäß § 54b, wobei die vorgesehene Studienzeit für das Erweiterungsstudium zur Erweiterung des Bachelorstudiums acht Semester und für das Erweiterungsstudium zur Erweiterung des Masterstudiums vier Semester beträgt,
+(Anm.: Z 5 aufgehoben durch Art. 1 Z 78, BGBl. I Nr. 50/2024)
 um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro für jedes Semester zu entrichten.
 (2) Ordentliche Studierende aus Drittstaaten, die nicht unter Abs. 1 fallen und die über eine Aufenthaltsberechtigung für Studierende gemäß § 64 NAG verfügen, haben einen Studienbeitrag von 726,72 Euro für jedes Semester zu entrichten.
 (3) Außerordentliche Studierende, die ausschließlich zum Besuch einzelner Lehrveranstaltungen aus wissenschaftlichen Fächern zugelassen sind, haben unabhängig von ihrer Staatsangehörigkeit einen Studienbeitrag von 363,36 Euro für jedes Semester zu entrichten.
