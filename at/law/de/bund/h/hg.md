@@ -575,7 +575,7 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (3) Die Pädagogischen Hochschulen unterliegen der Kontrolle durch den Rechnungshof.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40261642","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
+<!-- {"label":"§ 35","id":"NOR40261666","since":"2024-10-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **2. Hauptstück**
 **Studienrecht**
@@ -637,15 +637,15 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 § 37. Der Umfang der Studien ist im Sinne des Europäischen Systems zur Anrechnung von Studienleistungen (European Credit Transfer System – ECTS, 253/2000/EG, Amtsblatt Nr. L 28 vom 3. Februar 2000) in ECTS-Anrechnungspunkten anzugeben. Mit diesen Anrechnungspunkten ist der relative Anteil des mit den einzelnen Studienleistungen verbundenen Arbeitspensums zu bestimmen, wobei das Arbeitspensum eines Jahres 1 500 Echtstunden zu betragen hat und diesem Arbeitspensum 60 Anrechnungspunkte zugeteilt werden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40237284","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 38","id":"NOR40261643","since":"2024-10-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **2. Abschnitt**
 **Studien**
 **Ordentliche Studien**
 § 38. (1) An den Pädagogischen Hochschulen sind nach Maßgabe des Bedarfs folgende Studien mit folgendem Arbeitsaufwand einzurichten:
-- 1. Bachelorstudium (im Umfang von 240 ECTS-Anrechnungspunkten) und Masterstudium (im Umfang von mindestens 60 ECTS-Anrechnungspunkten) für das Lehramt Primarstufe,
-- 2. Bachelorstudien (im Umfang von 240 ECTS-Anrechnungspunkten) und Masterstudien (im Umfang von mindestens 90 ECTS-Anrechnungspunkten) für das Lehramt Sekundarstufe (Allgemeinbildung),
-- 3. Bachelorstudien (im Umfang von 240 ECTS-Anrechnungspunkten) und Masterstudien (im Umfang von mindestens 60 ECTS-Anrechnungspunkten) für das Lehramt Sekundarstufe (Berufsbildung).
+- 1. Bachelorstudium (im Umfang von 180 ECTS-Anrechnungspunkten) und Masterstudium (im Umfang von 120 ECTS-Anrechnungspunkten) für das Lehramt Primarstufe,
+- 2. Bachelorstudien (im Umfang von 180 ECTS-Anrechnungspunkten) und Masterstudien (im Umfang von 120 ECTS-Anrechnungspunkten) für das Lehramt Sekundarstufe (Allgemeinbildung) sowie
+- 3. Bachelorstudien (im Umfang von 180 ECTS-Anrechnungspunkten) und Masterstudien (im Umfang von 120 ECTS-Anrechnungspunkten) für das Lehramt Sekundarstufe (Berufsbildung).
 Die im Schulorganisationsgesetz – SchOG, BGBl. Nr. 242/1962, genannten Aufgaben der Schularten sind entsprechend zu berücksichtigen.
 (1a) Die Pädagogischen Hochschulen sind nach Maßgabe des Bedarfs berechtigt, die folgenden Studien mit folgendem Arbeitsaufwand einzurichten:
 - 1. Bachelorstudien (im Umfang von 180 ECTS-Anrechnungspunkten) und Masterstudien (im Umfang von mindestens 120 ECTS-Anrechnungspunkten), die keine Lehramtsstudien sind, aber für den schulischen Einsatz nach Maßgabe der dienstrechtlichen Bestimmungen (ausgenommen das polyvalente Studium für Wirtschaftspädagogik, das für pädagogische und außerpädagogische wirtschaftliche Berufsfelder qualifiziert) befähigen,
@@ -654,11 +654,11 @@ Die im Schulorganisationsgesetz – SchOG, BGBl. Nr. 242/1962, genannten Aufgabe
 - 4. Facheinschlägige Studien ergänzende Bachelorstudien (im Umfang von mindestens 60 ECTS-Anrechnungspunkten) für das Lehramt Sekundarstufe (Berufsbildung),
 - 5. Masterstudien für das Lehramt Primarstufe für Absolventinnen und Absolventen eines Lehramtsstudiums für das Lehramt Sekundarstufe (Allgemeinbildung) (im Umfang von mindestens 90 ECTS-Anrechnungspunkten),
 - 6. Masterstudien für das Lehramt Sekundarstufe (Allgemeinbildung) für Absolventinnen und Absolventen eines Lehramtsstudiums für das Lehramt Primarstufe (im Umfang von mindestens 90 ECTS-Anrechnungspunkten),
-- 7. Erweiterungsstudien gemäß §§ 38b bis 38d.
+- 7. Erweiterungsstudien gemäß §§ 38b und 38c.
 Die im SchOG genannten Aufgaben der Schularten sind entsprechend zu berücksichtigen.
-(2) In Studien für das Lehramt Primarstufe muss ein Schwerpunkt und in Studien für das Lehramt Sekundarstufe (Berufsbildung) kann ein Schwerpunkt gewählt werden. Der Umfang eines Schwerpunkts im Studium für das Lehramt Primarstufe hat 60 ECTS-Anrechnungspunkte zu betragen. Inklusive Pädagogik ist jedenfalls als Schwerpunkt anzubieten.
-(2a) In Studien für das Lehramt Sekundarstufe (Allgemeinbildung) kann anstelle eines Unterrichtsfachs eine Spezialisierung gewählt werden. Inklusive Pädagogik ist jedenfalls als Spezialisierung anzubieten.
-(2b) Masterstudien für das Lehramt Primarstufe haben fachliche Vertiefungen in einem Förderbereich oder Erweiterungen auf den angrenzenden Altersbereich vorzusehen. Wird eine fachliche Vertiefung in einem Förderbereich oder eine Erweiterung auf den angrenzenden Altersbereich gewählt, hat der Umfang der Masterstudien anstelle von 60 ECTS-Anrechnungspunkten mindestens 90 ECTS-Anrechnungspunkte zu betragen.
+(2) In Studien für das Lehramt Primarstufe muss ein Schwerpunkt oder ein Schwerpunkt, dessen Absolvierung zur Ausübung des Lehrberufes in weiteren Unterrichtsgegenständen oder Schularten berechtigt (erweiterte Lehrbefähigung), oder Wahl- und Vertiefungsfächer im Umfang von 60 ECTS-Anrechnungspunkten, davon jeweils 30 ECTS-Anrechnungspunkte im Bachelorstudium und 30 ECTS-Anrechnungspunkte im Masterstudium, gewählt werden. Wahl- und Vertiefungsfächer sind in zeitlich und inhaltlich abgegrenzte Einheiten (Module) von jeweils 10 ECTS-Anrechnungspunkten zu gliedern. Das Masterstudium für das Lehramt Primarstufe kann auch als professionsbegleitendes Lehramtsstudium angeboten werden. Der Umfang eines Schwerpunkts im Studium für das Lehramt Primarstufe hat 60 ECTS-Anrechnungspunkte zu betragen. Inklusive Pädagogik und Deutsch als Zweitsprache und sprachliche Bildung sind jedenfalls als Schwerpunkte anzubieten, Deutsch als Zweitsprache und sprachliche Bildung allenfalls auch in Kooperation zweier oder mehrerer Pädagogischer Hochschulen.
+(2a) In Studien für das Lehramt Sekundarstufe (Allgemeinbildung) kann anstelle eines Unterrichtsfachs eine Spezialisierung gewählt werden. Inklusive Pädagogik und Deutsch als Zweitsprache und sprachliche Bildung sind jedenfalls als Spezialisierungen anzubieten. Der Umfang eines Bachelorstudiums für die Sekundarstufe (Allgemeinbildung), in welchem anstelle zweier Unterrichtsfächer oder einem Unterrichtsfach und einer Spezialisierung ein Fächerbündel (Allgemeinbildung) angeboten wird, hat abweichend von Abs. 1 Z 2 210 ECTS-Anrechnungspunkte zu betragen. Das Masterstudium für das Lehramt Sekundarstufe (Allgemeinbildung) kann auch als professionsbegleitendes Lehramtsstudium angeboten werden.
+(2b) In Masterstudien für das Lehramt Sekundarstufe (Berufsbildung) müssen berufsfachliche Vertiefungen oder pädagogische Schwerpunkte gewählt werden. Inklusive Pädagogik und Deutsch als Zweitsprache und sprachliche Bildung sind jedenfalls als pädagogische Schwerpunkte anzubieten. Masterstudien für das Lehramt Sekundarstufe (Berufsbildung) können auch als professionsbegleitende Lehramtsstudien angeboten werden.
 (2c) Die Zuständigkeit für das jeweilige Lehramt richtet sich nach der zum Zeitpunkt der Beschlussfassung des Bundesgesetzes BGBl. I Nr. 124/2013 schon bestandenen bisherigen Kompetenzverteilung. Neue Studien zur Erlangung eines Lehramtes im Bereich der Sekundarstufe (Allgemeinbildung), die darüber hinausgehen, können nur in Kooperation mit einer (oder mehreren) Universität(en) und bzw. oder Hochschulen angeboten werden. Angebote von Masterstudien zur Erlangung eines Lehramtes im Bereich der Sekundarstufe (Allgemeinbildung) können daher nur in Form eines mit einer (oder mehreren) Universität(en) bzw. Hochschulen – jeweils mit dem Recht zur Verleihung von Doktorgraden in facheinschlägigen Studien – gemeinsam eingerichteten Studiums im Sinn der § 35 Z 31 und § 39b angeboten und geführt werden.
 (3) Studien dürfen auch als gemeinsam eingerichtete Studien (§ 39b) oder als gemeinsame Studienprogramme (§ 39a) angeboten werden. Davon unberührt bleibt die Kooperationsverpflichtung gemäß Abs. 2c.
 (Anm.: Abs. 3a aufgehoben durch Art. 1 Z 47, BGBl. I Nr. 129/2017)
@@ -682,21 +682,15 @@ Die im SchOG genannten Aufgaben der Schularten sind entsprechend zu berücksicht
 (2) Der Arbeitsaufwand für ein Erweiterungsstudium hat mindestens 30 ECTS-Anrechnungspunkte zu betragen. Zur Dokumentation des Abschlusses eines Erweiterungsstudiums wird ein Zeugnis ausgestellt. Mit dem Abschluss eines Erweiterungsstudiums wird kein Recht auf Verleihung eines akademischen Grades erworben.
 
 ## § 38c
-<!-- {"label":"§ 38c","id":"NOR40196624","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 38c","id":"NOR40261644","since":"2024-10-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Erweiterungsstudien zur Erweiterung von Lehramtsstudien**
-§ 38c. (1) Erweiterungsstudien zur Erweiterung eines Lehramtsstudiums dienen dem Zweck, ein Lehramtsstudium um ein oder mehrere Unterrichtsfächer, Spezialisierungen, Schwerpunkte, kohärente Fächerbündel oder Fächerbündel (letzteres im Lehramtsstudium Sekundarstufe [Berufsbildung]) zu erweitern. Dabei hat sich der Arbeitsaufwand am Arbeitsaufwand für das Unterrichtsfach, die Spezialisierung, den Schwerpunkt, das kohärente Fächerbündel oder das Fächerbündel (letzteres im Lehramtsstudium Sekundarstufe [Berufsbildung]) zu orientieren.
-(2) Die Zulassung und die Meldung der Fortsetzung eines Erweiterungsstudiums zur Erweiterung eines Bachelorstudiums für das Lehramt setzt die Zulassung zu einem oder den bereits erfolgten Abschluss eines mindestens achtsemestrigen Lehramtsstudiums voraus.
+§ 38c. (1) Erweiterungsstudien zur Erweiterung eines Lehramtsstudiums dienen dem Zweck, ein Lehramtsstudium um ein oder mehrere Unterrichtsfächer, Spezialisierungen, Schwerpunkte oder Fächerbündel (Allgemeinbildung oder Berufsbildung) zu erweitern. Dabei hat sich der Arbeitsaufwand am Arbeitsaufwand für das Unterrichtsfach, die Spezialisierung, den Schwerpunkt oder das Fächerbündel (Allgemeinbildung oder Berufsbildung) zu orientieren.
+(2) Die Zulassung und die Meldung der Fortsetzung eines Erweiterungsstudiums zur Erweiterung eines Bachelorstudiums für das Lehramt setzt die Zulassung zu einem oder den bereits erfolgten Abschluss eines mindestens sechssemestrigen Lehramtsstudiums voraus.
 (3) Die Zulassung und die Meldung der Fortsetzung eines Erweiterungsstudiums zur Erweiterung eines Masterstudiums für das Lehramt setzt neben der Absolvierung eines Erweiterungsstudiums zur Erweiterung eines Bachelorstudiums für das Lehramt gemäß Abs. 2 die Zulassung oder den bereits erfolgten Abschluss eines Masterstudiums für das Lehramt oder den Abschluss eines Diplomstudiums für das Lehramt an einer Universität, dessen Erweiterung es dient, voraus. Es ist keine Masterarbeit zu verfassen.
-(4) Für Erweiterungsstudien zur Erweiterung eines Lehramtsstudiums sind abweichend von § 42 Abs. 1 keine gesonderten Curricula zu erlassen, sofern die Inhalte und Anforderungen in dem dem Unterrichtsfach, der Spezialisierung, dem Schwerpunkt, dem kohärenten Fächerbündel oder dem Fächerbündel (letzteres im Lehramtsstudium Sekundarstufe [Berufsbildung]) zugrunde liegenden Curriculum gekennzeichnet sind.
-
-## § 38d
-<!-- {"label":"§ 38d","id":"NOR40196625","since":"2017-10-01"} -->
-
-**Erweiterungsstudien für Absolventinnen und Absolventen sechssemestriger Lehramtsstudien**
-§ 38d. (1) Absolventinnen und Absolventen sechssemestriger Bachelorstudien für das Lehramt an Pädagogischen Hochschulen haben vor der Zulassung zum Masterstudium für das Lehramt ein Erweiterungsstudium zu absolvieren. Dieses umfasst 60 bis 90 ECTS-Anrechnungspunkte, welche im Curriculum für das Bachelorstudium für das Lehramt oder in einem eigenen Curriculum auszuweisen sind. Im Bereich der Sekundarstufe (Allgemeinbildung) sind dieselben Unterrichtsfächer zu wählen wie im sechssemestrigen Bachelorstudium.
-(2) Für Erweiterungsstudien für Absolventinnen und Absolventen sechssemestriger Bachelorstudien für das Lehramt an Pädagogischen Hochschulen sind abweichend von § 42 Abs. 1 keine gesonderten Curricula zu erlassen, sofern die Inhalte und Anforderungen im zugrunde liegenden Curriculum des Bachelorstudiums für das Lehramt gekennzeichnet sind.
-(3) Absolventinnen und Absolventen eines sechssemestrigen Lehramtsstudiums können dieses Lehramtsstudium abweichend von Abs. 1 um ein oder mehrere Unterrichtsfächer, Spezialisierungen, Schwerpunkte, kohärente Fächerbündel oder Fächerbündel (letzteres im Lehramtsstudium Sekundarstufe [Berufsbildung]) gemäß § 38c Abs. 2 erweitern.
+(4) Für Erweiterungsstudien zur Erweiterung eines Lehramtsstudiums sind abweichend von § 42 Abs. 1 keine gesonderten Curricula zu erlassen, sofern die Inhalte und Anforderungen in dem dem Unterrichtsfach, der Spezialisierung, dem Schwerpunkt oder dem Fächerbündel (Allgemeinbildung oder Berufsbildung) zugrunde liegenden Curriculum gekennzeichnet sind.
+(5) Für Absolventinnen und Absolventen des Bachelorstudiums für das Lehramt Primarstufe sind Erweiterungsstudien für Erweiterung der Lehrbefähigung auf den an die Primarstufe angrenzenden Altersbereich im Umfang von 30 ECTS-Anrechnungspunkten vorzusehen. Abweichend von den Abs. 1 bis 4 setzt die Zulassung die Absolvierung des entsprechenden Schwerpunkts im Umfang von 60 ECTS-Anrechnungspunkten voraus. Es sind Curricula gemäß § 42 Abs. 1 zu erlassen.
+(6) Für Absolventinnen und Absolventen des Bachelorstudiums für das Lehramt Primarstufe sind Erweiterungsstudien für fachliche Vertiefungen in einem Förderbereich der Primarstufe im Umfang von 30 ECTS-Anrechnungspunkten vorzusehen. Abweichend von den Abs. 1 bis 4 setzt die Zulassung zu diesem Erweiterungsstudium die Absolvierung eines Bachelorstudiums für das Lehramt Primarstufe voraus. Es sind Curricula gemäß § 42 Abs. 1 zu erlassen. In den Curricula kann als weitere Zulassungsvoraussetzung die Absolvierung des entsprechenden Schwerpunkts festgelegt werden.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40261645","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
@@ -754,7 +748,7 @@ nach den inhaltlichen Vorgaben der zuständigen Bundesministerin oder des zustä
 (5) Die Studieneingangs- und Orientierungsphase dient der Orientierung über die wesentlichen Studieninhalte und nicht als quantitative Zugangsbeschränkung.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40261647","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
+<!-- {"label":"§ 42","id":"NOR40261665","since":"2024-10-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Curricula**
 § 42. (1) An den Pädagogischen Hochschulen sind für die einzelnen Studien (ausgenommen Hochschullehrgänge mit weniger als 30 ECTS-Anrechnungspunkten) und nach Maßgabe der §§ 38c Abs. 4 und 38d Abs. 2 Curricula zu erlassen.
@@ -804,13 +798,13 @@ durch Verordnung Grundsätze für die nähere Gestaltung der Curricula (einschli
 Näheres ist in der Satzung zu regeln.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40196580","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 43","id":"NOR40261648","since":"2024-10-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Feststellung und Beurteilung des Studienerfolgs**
 § 43. (1) Der Studienerfolg ist durch die Prüfungen und die Beurteilung der wissenschaftlichen oder künstlerischen Arbeit (Masterarbeit oder künstlerische Masterarbeit) festzustellen.
 (2) Der positive Erfolg von Prüfungen und wissenschaftlichen sowie künstlerischen Arbeiten ist mit „sehr gut“ (1), „gut“ (2), „befriedigend“ (3) oder „genügend“ (4), der negative Erfolg ist mit „nicht genügend“ (5) zu beurteilen. Zwischenbeurteilungen sind unzulässig. Wenn diese Form der Beurteilung unmöglich oder unzweckmäßig ist, hat die positive Beurteilung „mit Erfolg teilgenommen“, die negative Beurteilung „ohne Erfolg teilgenommen“ zu lauten.
 (3) Prüfungen, die aus mehreren Fächern oder Teilen bestehen, sind nur dann positiv zu beurteilen, wenn jedes Fach oder jeder Teil positiv beurteilt wurde.
-(4) Die Beurteilung der Praktika im Rahmen der pädagogisch-praktischen Studien erfolgt durch die Lehrveranstaltungsleiterin oder den Lehrveranstaltungsleiter auf der Grundlage der schriftlichen Leistungsbeschreibung der Praxislehrerin oder des Praxislehrers. Führt die schriftliche Leistungsbeschreibung voraussichtlich zu einer negativen Beurteilung, hat die oder der Studierende das Recht, eine schriftliche Stellungnahme abzugeben.
+(4) Die Beurteilung der Praktika im Rahmen der pädagogisch-praktischen Studien erfolgt durch die Lehrveranstaltungsleiterin oder den Lehrveranstaltungsleiter auf der Grundlage der schriftlichen Leistungsbeschreibung der Praxislehrerin oder des Praxislehrers oder der Mentorin oder des Mentors. Führt die schriftliche Leistungsbeschreibung voraussichtlich zu einer negativen Beurteilung, hat die oder der Studierende das Recht, eine schriftliche Stellungnahme abzugeben.
 
 ## § 43a
 <!-- {"label":"§ 43a","id":"NOR40232425","since":"2021-10-01","amended_by":"BGBl. I Nr. 93/2021"} -->
@@ -983,15 +977,15 @@ Weitere Ausnahmefälle können vom Rektorat nach Anhörung des Hochschulkollegiu
 (9) Personen, deren Erstsprache nicht Deutsch ist, haben die Kenntnis der deutschen Sprache nachzuweisen. Die Kenntnis der deutschen Sprache wird insbesondere durch ein Reifeprüfungszeugnis auf Grund des Unterrichts in deutscher Sprache nachgewiesen. Kann der Nachweis der deutschen Sprache nicht erbracht werden, so hat das Rektorat die Ablegung einer Ergänzungsprüfung vorzuschreiben, die vor der Zulassung abzulegen ist. Die Ergänzungsprüfung ist im Rahmen des Besuches eines dafür eingerichteten Hochschullehrganges oder Universitätslehrganges abzulegen. Für die Ablegung einer solchen Ergänzungsprüfung gilt § 63 Abs. 10b zweiter bis fünfter Satz UG sinngemäß.
 
 ## § 52a
-<!-- {"label":"§ 52a","id":"NOR40237292","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 52a","id":"NOR40261667","since":"2024-10-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Besondere Zulassungsvoraussetzungen betreffend ordentliche Masterstudien**
 § 52a. (1) Die Zulassung zu einem ordentlichen Masterstudium setzt den Abschluss eines fachlich in Frage kommenden Bachelorstudiums, eines anderen fachlich in Frage kommenden Studiums mindestens desselben hochschulischen Bildungsniveaus an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung oder eines im Curriculum des Masterstudiums definierten Studiums voraus. Zum Ausgleich wesentlicher fachlicher Unterschiede können Ergänzungsprüfungen vorgeschrieben werden, die bis zum Ende des zweiten Semesters des Masterstudiums abzulegen sind. Das Rektorat kann festlegen, welche dieser Ergänzungsprüfungen Voraussetzung für die Ablegung von im Curriculum des Masterstudiums vorgesehenen Prüfungen ist.
-(2) Abweichend von Abs. 1 setzt die Zulassung zu einem Masterstudium für ein Lehramt gemäß § 38 Abs. 1 zusätzlich zu § 52 Abs. 2 den Abschluss eines facheinschlägigen Bachelorstudiums gemäß § 38 Abs. 1 oder eines facheinschlägigen ausländischen Studiums voraus. Bei einer Zulassung zu einem Masterstudium für das Lehramt Sekundarstufe (Allgemeinbildung) können auch Unterrichtsfächer oder Spezialisierungen gewählt werden, die in Form von Erweiterungsstudien ergänzend zum Bachelorstudium Lehramt absolviert worden sind. Abs. 1 zweiter und dritter Satz ist anwendbar.
-(2a) In der Satzung kann vorgesehen werden, dass Studierende eines Bachelorstudiums gemäß § 38 Abs. 1 unter den in der Satzung festgelegten Voraussetzungen bestimmte Lehrveranstaltungen aus dem Curriculum des facheinschlägigen Masterstudiums an derselben Pädagogischen Hochschule bereits vor der Zulassung zu diesem Masterstudium absolvieren dürfen.
+(2) Abweichend von Abs. 1 setzt die Zulassung zu einem Masterstudium für ein Lehramt zusätzlich zu § 52 Abs. 2 den Abschluss eines facheinschlägigen Bachelorstudiums oder eines facheinschlägigen ausländischen Studiums voraus. Bei einer Zulassung zu einem Masterstudium für das Lehramt Sekundarstufe (Allgemeinbildung) können auch Unterrichtsfächer oder Spezialisierungen gewählt werden, die in Form von Erweiterungsstudien ergänzend zum Bachelorstudium Lehramt absolviert worden sind. Abs. 1 zweiter und dritter Satz ist anwendbar. Dies gilt auch für den Abschluss eines facheinschlägigen sechssemestrigen Lehramtsstudiums an Pädagogischen Hochschulen, das gemäß den Regelungen dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 124/2013 absolviert wurde.
+(2a) In der Satzung kann vorgesehen werden, dass Studierende eines Bachelorstudiums gemäß § 38 Abs. 1 und 2a im Umfang von maximal 30 ECTS-Anrechnungspunkten unter den in der Satzung festgelegten Voraussetzungen bestimmte Lehrveranstaltungen aus dem Curriculum des facheinschlägigen Masterstudiums an derselben Pädagogischen Hochschule bereits vor der Zulassung zu diesem Masterstudium absolvieren dürfen.
 (Anm.: Abs. 3 aufgehoben durch Art. 5 Z 42, BGBl. I Nr. 177/2021)
 (4) Die Masterstudien für das Lehramt Primarstufe für Absolventinnen und Absolventen eines Lehramtsstudiums für das Lehramt Sekundarstufe (Allgemeinbildung) (§ 38 Abs. 2 Z 5) bzw. die Masterstudien für das Lehramt Sekundarstufe (Allgemeinbildung) für Absolventinnen und Absolventen des Lehramtsstudiums für das Lehramt Primarstufe (§ 38 Abs. 2 Z 6) setzen abweichend von Abs. 1 die Absolvierung der Lehramtsstudien gemäß § 38a Abs. 2 bzw. 3 voraus.
-(5) Die Zulassung von Absolventinnen und Absolventen sechssemestriger Bachelorstudien für das Lehramt an Pädagogischen Hochschulen zu einem Masterstudium für das Lehramt setzt abweichend von Abs. 1 die Absolvierung eines Erweiterungsstudiums gemäß § 38d Abs. 1 voraus.
+(Anm.: Abs. 5 aufgehoben durch Art. 2 Z 42, BGBl. I Nr. 50/2024)
 
 ## § 52b
 <!-- {"label":"§ 52b","id":"NOR40261653","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
@@ -1133,7 +1127,7 @@ und eine insgesamt vierjährige Ausbildungsdauer (allenfalls durch Absolvierung 
 (5) Die Meldung der Fortsetzung des Studiums ist im Studierendenausweis (§ 54) zu vermerken.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40261655","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
+<!-- {"label":"§ 56","id":"NOR40261668","since":"2024-10-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **3b. Abschnitt**
 **Anerkennungen**
@@ -1275,12 +1269,12 @@ bescheidmäßig zu beurlauben. Weitere Gründe können in der Satzung festgelegt
 (5) Diese Bestimmung gilt nicht für Studierende mit einer Behinderung gemäß § 3 BGStG.
 
 ## § 63b
-<!-- {"label":"§ 63b","id":"NOR40232455","since":"2021-10-01","amended_by":"BGBl. I Nr. 93/2021"} -->
+<!-- {"label":"§ 63b","id":"NOR40261657","since":"2024-10-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Unterstützungsleistungen seitens der Pädagogischen Hochschule**
 § 63b. (1) Die Pädagogische Hochschule hat Studierende, die in den ersten beiden Semestern nicht mindestens 12 ECTS-Anrechnungspunkte absolviert haben, darüber zu informieren, dass die Zulassung zum Studium erlischt, wenn sie nach Beenden des vierten Semesters die Mindeststudienleistung gemäß § 63a Abs. 1 nicht erbracht haben.
 (2) Die Pädagogische Hochschule hat jedenfalls im Zusammenhang mit der Information über das Erlöschen der Zulassung auf die bestehenden Möglichkeiten einer Studienberatung sowie von Unterstützungsleistungen hinzuweisen. Konkrete Unterstützungsleistungen können in der Satzung festgelegt werden.
-(3) Die Pädagogische Hochschule kann Studierenden, die in einem Bachelorstudium mindestens 120 ECTS-Anrechnungspunkte absolviert haben, bei Prüfungsinaktivität der Studierenden im vorangegangenen Studienjahr eine „Vereinbarung über die Studienleistung“ für dieses Studium anbieten. Näheres ist in der Satzung zu regeln. Die Vereinbarung ist zwischen der oder dem Studierenden und dem Rektorat abzuschließen und hat jedenfalls folgende Mindestinhalte zu umfassen:
+(3) Die Pädagogische Hochschule kann Studierenden, die in einem Bachelorstudium mindestens 90 ECTS-Anrechnungspunkte und in einem Masterstudium mindestens 60 ECTS-Anrechnungspunkte absolviert haben, bei Prüfungsinaktivität der Studierenden im vorangegangenen Studienjahr eine „Vereinbarung über die Studienleistung“ für dieses Studium anbieten. Näheres ist in der Satzung zu regeln. Die Vereinbarung ist zwischen der oder dem Studierenden und dem Rektorat abzuschließen und hat jedenfalls folgende Mindestinhalte zu umfassen:
 - a) Unterstützungsmaßnahmen für die Studierenden seitens der Pädagogischen Hochschule (insbesondere durch Anspruch auf Absolvierung bestimmter Lehrveranstaltungen und Prüfungen, Aufnahme in Lehrveranstaltungen mit einer beschränkten Zahl von Teilnehmerinnen und Teilnehmern, Rückerstattung des Studienbeitrages, etc.),
 - b) Verpflichtungen der Studierenden (insbesondere zur Absolvierung bestimmter Lehrveranstaltungen und Prüfungen, etc.),
 - c) Sanktionen bei Nichterfüllung der Vereinbarung (insbesondere keine Rückerstattung des Studienbeitrages, etc.).
@@ -1365,7 +1359,7 @@ erschlichen worden ist.
 (6) Die Taxe für die Nostrifizierung eines ausländischen Studienabschlusses beträgt 150 Euro. Die Taxe ist im Voraus zu entrichten. Sie verfällt, wenn der Antrag auf Nostrifizierung abgewiesen oder zurückgezogen wird.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40232449","since":"2021-10-01","amended_by":"BGBl. I Nr. 93/2021"} -->
+<!-- {"label":"§ 69","id":"NOR40261661","since":"2024-10-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **6. Abschnitt**
 **Studienbeiträge**
@@ -1374,7 +1368,7 @@ erschlichen worden ist.
 - 1. eines Bachelor- oder Masterstudiums im Sinne des § 38 Abs. 1 und 1a, wobei 30 ECTS-Anrechnungspunkte einem Semester entsprechen,
 - 2. eines Erweiterungsstudiums gemäß § 38b, wobei 30 ECTS-Anrechnungspunkte einem Semester entsprechen und gegebenenfalls auf ganze Semester aufzurunden ist,
 - 3. eines Erweiterungsstudiums gemäß § 38c, wobei die vorgesehene Studienzeit für das Erweiterungsstudium zur Erweiterung des Bachelorstudiums acht Semester und für das Erweiterungsstudium zur Erweiterung des Masterstudiums vier Semester beträgt,
-- 4. eines Erweiterungsstudiums gemäß § 38d Abs. 1, wobei die vorgesehene Studienzeit acht Semester beträgt,
+(Anm.: Z 4 aufgehoben durch Art. 2 Z 62, BGBl. I Nr. 50/2024)
 um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro für jedes Semester zu entrichten.
 (2) Ordentliche Studierende aus Drittstaaten, die nicht unter Abs. 1 fallen und die über eine Aufenthaltsberechtigung für Studierende gemäß § 64 NAG verfügen, haben einen Studienbeitrag von 726,72 Euro für jedes Semester zu entrichten.
 (3) Außerordentliche Studierende, die ausschließlich zum Besuch einzelner Lehrveranstaltungen aus wissenschaftlichen Fächern zugelassen sind, haben unabhängig von ihrer Staatsangehörigkeit einen Studienbeitrag von 363,36 Euro für jedes Semester zu entrichten.
@@ -1433,7 +1427,7 @@ um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro f
 § 74. Jede und jeder Angehörige der Pädagogischen Hochschule hat das Recht, eigene wissenschaftlich-berufsfeldbezogene oder künstlerische Arbeiten selbstständig zu veröffentlichen. Bei der Veröffentlichung der Ergebnisse der Forschung und der Entwicklung und Erschließung der Künste sind Angehörige der Pädagogischen Hochschule, die einen eigenen wissenschaftlichen oder künstlerischen Beitrag zu dieser Arbeit geleistet haben, als Mitautorinnen oder Mitautoren zu nennen.
 
 ## § 74a
-<!-- {"label":"§ 74a","id":"NOR40232451","since":"2021-10-01","amended_by":"BGBl. I Nr. 93/2021"} -->
+<!-- {"label":"§ 74a","id":"NOR40261662","since":"2024-10-01","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **3a. Hauptstück**
 **Externe Qualitätssicherung der Lehramtsstudien**
@@ -1442,7 +1436,7 @@ um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro f
 - 1. Beobachtung und Analyse der Entwicklung der Pädagoginnen- und Pädagogenbildung in Österreich unter Bedachtnahme auf europäische und internationale Entwicklungen sowie Erarbeitung von Vorschlägen zu deren Weiterentwicklung,
 - 2. Beratung der Bundesministerinnen und der Bundesminister sowie der hochschulischen Bildungseinrichtungen in Angelegenheiten der Qualitätssicherung und Bedarfsfragen,
 - 3. studienangebotsspezifische Prüfung der wissenschaftlichen und professionsorientierten Voraussetzungen für die Leistungserbringung von Pädagogischen Hochschulen allenfalls unter Hinzuziehung einer dafür international anerkannten unabhängigen Hochschul-Qualitätssicherungseinrichtung (zB Agentur für Qualitätssicherung und Akkreditierung Austria, oder eine im European Quality Assurance Register eingetragene Qualitätssicherungseinrichtung),
-- 4. Stellungnahme im Rahmen der Curricula-Begutachtungsverfahren zu den Curricula der Lehramtsstudien gemäß Anlage hinsichtlich der Umsetzung der berufsrechtlichen Vorgaben (insbesondere der für den Beruf der Pädagoginnen und Pädagogen notwendigen Kompetenzen, des Qualifikationsprofils, die entsprechende Berücksichtigung von im Schulorganisationsgesetz 1962 in der jeweils geltenden Fassung genannten Aufgaben der Schularten und der Anstellungserfordernisse) an die anbietende Bildungsinstitution, sowie
+- 4. Stellungnahme im Rahmen der Curricula-Begutachtungsverfahren zu den Curricula der Lehramtsstudien gemäß der Anlage zum HSQSG hinsichtlich der Umsetzung der berufsrechtlichen Vorgaben (insbesondere der für den Beruf der Pädagoginnen und Pädagogen notwendigen Kompetenzen, des Qualifikationsprofils, die entsprechende Berücksichtigung von im Schulorganisationsgesetz 1962 in der jeweils geltenden Fassung genannten Aufgaben der Schularten und der Anstellungserfordernisse) an die anbietende Bildungsinstitution, sowie
 - 5. jährliche Veröffentlichung eines Berichts über den aktuellen Stand der Pädagoginnen- und Pädagogenbildung in Österreich und Vorlage an den Nationalrat.
 (2) Der Qualitätssicherungsrat besteht aus sechs auf fünf Jahre bestellten Mitgliedern, die als Expertinnen und Experten aus dem Bereich des nationalen und internationalen Hochschulwesens über die für die Aufgaben des Qualitätssicherungsrates wesentlichen Kenntnisse, insbesondere auch des österreichischen Schulsystems, verfügen. Eine Wiederbestellung ist möglich. Der Rat soll je zur Hälfte aus Frauen und Männern bestehen. Mindestens zwei Mitglieder müssen über eine einschlägige internationale Berufserfahrung verfügen. Die Mitglieder sind von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zu bestellen.
 - (3) Die Mitgliedschaft im Qualitätssicherungsrat endet
@@ -1688,27 +1682,3 @@ Verordnungen auf Grund des Bundesgesetzes BGBl. I Nr. 129/2017 können bereits a
 | Pädagogische Akademie der Erzdiözese Wien Religionspädagogische Akademie der Erzdiözese Wien Evangelische Religionspädagogische Akademie Islamische Religionspädagogische Akademie Jüdische Religionspädagogische Akademie Pädagogisches Institut der Stadt Wien Pädagogisches Institut der Erzdiözese Wien | Pädagogische Hochschule Wien |
 (2) Bei den am 30. September 2007 einer Pädagogischen Akademie als lebende Subventionen als Übungsschullehrer zugewiesenen Bundeslehrern und Bundesvertragslehrern erfolgt die Zuweisung gemäß Abs. 1 zur dauernden Dienstleistung an der der jeweiligen privaten Pädagogischen Hochschule eingegliederten Praxisschule (§ 22 Abs. 1).
 (3) Durch Ernennung oder Betrauung übertragene Leitungsfunktionen an mit Öffentlichkeitsrecht ausgestatteten Religionspädagogischen Akademien und Religionspädagogischen Instituten im Sinne des § 14 Abs. 2 des Privatschulgesetzes, BGBl. Nr. 244/1962, sowie an privaten Pädagogischen Instituten im Sinne des § 14 Abs. 1 des Privatschulgesetzes enden mit Ablauf des 30. September 2007.
-
-## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40237328","since":"2021-10-01"} -->
-
-**Anlage**
-**zu § 74a Abs. 1 Z4**
-| Rahmenvorgaben für die Begutachtung der Curricula durch den Qualitätssicherungsrat für Pädagoginnen- und Pädagogenbildung |
-| Der Qualitätssicherungsrat für Pädagoginnen- und Pädagogenbildung orientiert sich in der Erstellung seiner Stellungnahmen im Rahmen der Curricula-Begutachtungsverfahren zu den Curricula der Lehramtsstudien an folgenden Rahmenvorgaben zur Studienarchitektur: Die Curricula von Bachelor- und Masterstudien für das Lehramt haben kompetenzorientiert gestaltet zu sein. Sie haben die Entwicklung professionsorientierter Kompetenzen wie allgemeiner und spezieller pädagogischer Kompetenzen, fachlicher und didaktischer, inklusiver, interkultureller, interreligiöser und sozialer Kompetenzen, Diversitäts- und Genderkompetenzen und Professionsverständnis zu berücksichtigen sowie ein umfassendes Verständnis für die Bildungsaufgabe zu fördern. |
-| Rahmenvorgaben für Lehramtsstudien: |
-| 1. Für Bachelor- und Masterstudien für das Lehramt Primarstufe |
-| 1.1. Bachelorstudium im Umfang von 240 ECTS-Anrechnungspunkten; davon: a) 40 bis 50 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen; b) 120 bis 130 ECTS-Anrechnungspunkte für Elementar- und Primarstufenpädagogik und didaktik mit Schwerpunkt im jeweiligen Altersbereich (Elementar- oder Primarstufe), wobei der Anteil der Fachdidaktik im Gesamtstudium zumindest 20 % zu umfassen hat; c) 60 ECTS-Anrechnungspunkte für den Schwerpunkt: im Rahmen der Inklusiven Pädagogik Sonder- und Heilpädagogik, Interkulturelle Pädagogik, Mehrsprachigkeit, gendersensible Pädagogik etc.; Inklusive Pädagogik ist jedenfalls als Schwerpunkt vorzusehen; für Altersbereiche: Elementarpädagogik; für Sozialpädagogik; fachspezifische Schwerpunkte. Im Curriculum ist im Qualifikationsprofil darzulegen, für welche Einsatzmöglichkeiten sich Absolventinnen und Absolventen des jeweiligen Schwerpunkts qualifizieren. d) pädagogisch-praktische Studien sind zu integrieren, wobei Praktika im Rahmen der pädagogisch-praktischen Studien zumindest im Umfang von 10 ECTS-Anrechnungspunkten vorgesehen werden müssen. |
-| 1.2. Masterstudium im Umfang von mindestens 60 ECTS-Anrechnungspunkten: a) Bezug zur pädagogischen Tätigkeit und zur Wissenschaft; b) der Anteil für allgemeine bildungswissenschaftliche Grundlagen muss so groß sein, dass zusammen mit dem Anteil im Bachelorstudium mindestens 60 ECTS- Anrechnungspunkte im Gesamtstudium enthalten sind; c) pädagogisch praktische Studien sind zu integrieren. Der Anteil an pädagogisch-praktischen Studien muss so groß sein, dass zusammen mit dem Anteil im Bachelorstudium mindestens 40 ECTS-Anrechnungspunkte im Gesamtstudium enthalten sind; d) falls nach Absolvierung eines Bachelorstudiums für die Primarstufe die Elementar- und die Primarstufe abgedeckt werden sollen, erhöht sich der Aufwand des Masterstudiums auf mindestens 90 ECTS-Anrechnungspunkte. Für Absolventinnen und Absolventen eines Lehramtsstudiums Sekundarstufe (Allgemeinbildung) kann ein Masterstudium für das Lehramt Primarstufe in Form eines weiteren Masterstudiums im Umfang von 60 ECTS- Anrechnungspunkten angeboten werden. |
-| 2. Für Bachelor- und Masterstudien für das Lehramt Sekundarstufe (Allgemeinbildung) |
-| 2.1. Bachelorstudium im Umfang von 240 ECTS-Anrechnungspunkten, davon: a) 40 bis 50 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen; b) pro Unterrichtsfach 95 bis 100 ECTS-Anrechnungspunkte für fachbezogene Fachdidaktik und Fachwissenschaften bzw. 190 bis 200 ECTS-Anrechnungspunkte für mehr als zwei einander inhaltlich überschneidende Fächer (kohärentes Fächerbündel); c) oder statt 2. Unterrichtsfach Spezialisierung im Umfang von 95 bis 100 ECTS-Anrechnungspunkten (im Rahmen der Inklusiven Pädagogik: Sonder- und Heilpädagogik, Interkulturelle Pädagogik, Mehrsprachigkeit, gendersensible Pädagogik etc., Medienpädagogik, Berufsorientierung etc.; für Altersbereiche: Primarstufenpädagogik). Inklusive Pädagogik ist jedenfalls als Spezialisierung vorzusehen; d) von den für die fachbezogene Fachdidaktik und Fachwissenschaft vorgesehenen ECTS-Anrechnungspunkten hat der Anteil der Fachdidaktik pro Unterrichtsfach oder Spezialisierung oder kohärentem Fächerbündel im Gesamtstudium zumindest 20 % zu umfassen; e) pädagogisch-praktische Studien sind zu integrieren, wobei Praktika im Rahmen der pädagogisch-praktischen Studien zumindest im Umfang von 10 ECTS-Anrechnungspunkten vorgesehen werden müssen. |
-| 2.2. Masterstudium im Umfang von mindestens 90 ECTS-Anrechnungspunkten: a) Bezug zur pädagogischen Tätigkeit und zur Wissenschaft; b) der Anteil für allgemeine bildungswissenschaftliche Grundlagen muss so groß sein, dass zusammen mit dem Anteil im Bachelorstudium mindestens 60 ECTS-Anrechnungspunkte im Gesamtstudium enthalten sind; c) im Gesamtstudium müssen mindestens 115 ECTS-Anrechnungspunkte fachbezogene Teile pro Unterrichtsfach oder Spezialisierung bzw. mindestens 230 ECTS-Anrechnungspunkte für mehr als zwei einander inhaltlich überschneidende Fächer (kohärentes Fächerbündel) enthalten sein. d) von den für die fachbezogene Fachdidaktik und Fachwissenschaft vorgesehenen ECTS-Anrechnungspunkten hat der Anteil der Fachdidaktik pro Unterrichtsfach oder Spezialisierung oder kohärentem Fächerbündel im Gesamtstudium zumindest 20 % zu umfassen; e) pädagogisch-praktische Studien sind zu integrieren. Der Anteil an pädagogisch-praktischen Studien muss so groß sein, dass zusammen mit dem Anteil im Bachelorstudium mindestens 40 ECTS-Anrechnungspunkte im Gesamtstudium enthalten sind. Für Absolventinnen und Absolventen eines Lehramtsstudiums Primarstufe mit Schwerpunkt in einem fachlichen Bildungsbereich kann ein Masterstudium für das Lehramt Sekundarstufe (Allgemeinbildung) in Form eines weiteren Masterstudiums im Umfang von mindestens 90 ECTS-Anrechnungspunkten angeboten werden. |
-| (Anm.: 3. Abschnitt aufgehoben durch Art. 5 Z 58, BGBl. I Nr. 177/2021) |
-| 4. Für Bachelor- und Masterstudien für das Lehramt Sekundarstufe (Berufsbildung): |
-| 4.1. Zulassungsvoraussetzungen: a) eine facheinschlägige Berufsabschlussprüfung oder gleichzuhaltende Eignung (zB Meisterprüfung, Konzessionsprüfung, Abschluss einer facheinschlägigen BHS); b) eine mindestens dreijährige facheinschlägige Berufspraxis; Ausnahmen sind durch Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung zu regeln. |
-| 4.2. Bachelorstudium im Umfang von 240 ECTS-Anrechnungspunkten, davon: a) 60 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen; davon können maximal 30 ECTS-Anrechnungspunkten für eine Berufspraxis mit pädagogischen Anteilen angerechnet werden; b) 120 ECTS-Anrechnungspunkte für berufsfachliche Grundlagen; davon können maximal 120 ECTS-Anrechnungspunkte für eine mindestens dreijährige facheinschlägige Berufspraxis angerechnet werden; falls keine mindestens dreijährige facheinschlägige Berufspraxis vorliegt, können maximal 60 ECTS-Anrechnungspunkte angerechnet werden; c) 60 ECTS-Anrechnungspunkte für Fachdidaktik; davon können maximal 30 ECTS-Anrechnungspunkte für eine Berufspraxis mit pädagogischen Anteilen angerechnet werden; d) pädagogisch-praktische Studien sind zu integrieren. |
-| 4.3. Masterstudium im Umfang von mindestens 60 ECTS-Anrechnungspunkten: a) Bezug zur pädagogischen Tätigkeit und zur Wissenschaft; b) pädagogische Schwerpunkte (zB Inklusive Pädagogik, Sonder- und Heilpädagogik, Sozialpädagogik; Berufsorientierung, Mehrsprachigkeit, Medienpädagogik). |
-| 5. Für facheinschlägige Studien ergänzende Studien zur Erlangung eines Lehramtes im Bereich der Sekundarstufe (Berufsbildung): |
-| 5.1. Zulassungsvoraussetzungen: a) Absolvierung eines facheinschlägigen Studiums an einer anerkannten postsekundären Bildungseinrichtung im Ausmaß von mindestens 240-300 ECTS-Anrechnungspunkten; b) eine mindestens dreijährige facheinschlägige Berufspraxis; Ausnahmen sind durch Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung zu regeln. |
-| 5.2. Bachelorstudium im Umfang von 240 ECTS-Anrechnungspunkten, davon: a) 180 ECTS-Anrechnungspunkte, die aus dem facheinschlägigen Studium angerechnet werden; b) 60 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen und Fachdidaktik; c) pädagogisch-praktische Studien sind zu integrieren. |
-| 5.3. Masterstudium im Umfang von mindestens 60 ECTS-Anrechnungspunkten: a) Bezug zur pädagogischen Tätigkeit und zur Wissenschaft; b) pädagogische Schwerpunkte (zB Inklusive Pädagogik, Sonder- und Heilpädagogik, Sozialpädagogik; Berufsorientierung, Mehrsprachigkeit, Medienpädagogik). |
