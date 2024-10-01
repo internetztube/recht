@@ -13,7 +13,7 @@ language_status: "official"
 # Festlegung der Nutzungsentgelte für die Nutzung des Registers der wirtschaftlichen Eigentümer
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40255513","since":"2023-09-01","amended_by":"BGBl. II Nr. 260/2023"} -->
+<!-- {"label":"§ 1","id":"NOR40264881","since":"2024-10-01","amended_by":"BGBl. II Nr. 229/2024"} -->
 
 **Einzelverrechnung des Nutzungsentgeltes**
 § 1. (1) Das Nutzungsentgelt für die Einsicht in das Register der wirtschaftlichen Eigentümer beträgt für jeden Auszug bei der Einsicht
@@ -23,6 +23,7 @@ language_status: "official"
 - 4. bei Auszügen gemäß § 10 WiEReG 4,00 Euro;
 - 5. bei Auszügen, die von Verpflichteten über das System zur Vernetzung der Register wirtschaftlicher Eigentümer (BORIS) abgerufen werden 5,00 Euro.
 (2) Das Nutzungsentgelt ist im Wege des elektronischen Zahlungsverkehrs im Voraus zu entrichten.
+(3) Erfolgt die Nutzung des Registers über einen Service Provider, kann das Nutzungsentgelt abweichend von Abs. 2 auch im Nachhinein entrichtet werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40255514","since":"2023-09-01","amended_by":"BGBl. II Nr. 260/2023"} -->
