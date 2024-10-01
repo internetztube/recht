@@ -304,7 +304,7 @@ es sei denn, es wurde eine kürzere Dauer des Aufenthaltstitels beantragt oder d
 er die beabsichtigte Aufgabe der Niederlassung (§ 2 Abs. 2) der Behörde vorher mitgeteilt hat. Das Vorliegen der Voraussetzungen gemäß Z 1 oder 2 hat der Fremde nachzuweisen. Der Aufenthaltstitel „Daueraufenthalt – EU“ ist auch nach Aufgabe der Niederlassung auf Antrag zu verlängern.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40247313","since":"2022-10-21","amended_by":"BGBl. I Nr. 153/2022"} -->
+<!-- {"label":"§ 21","id":"NOR40262626","since":"2024-10-01","amended_by":"BGBl. I Nr. 67/2024"} -->
 
 **Verfahren bei Erstanträgen**
 § 21. (1) Erstanträge sind vor der Einreise in das Bundesgebiet bei der örtlich zuständigen Berufsvertretungsbehörde im Ausland einzubringen. Die Entscheidung ist im Ausland abzuwarten.
@@ -316,6 +316,7 @@ er die beabsichtigte Aufgabe der Niederlassung (§ 2 Abs. 2) der Behörde vorher
 - 5. Fremde, die zur visumfreien Einreise berechtigt sind, nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts;
 - 6. Fremde, die eine „Niederlassungsbewilligung – Forscher“ (§ 43c) oder einen Aufenthaltstitel „Blaue Karte EU“ beantragen, und deren Familienangehörige sowie Fremde, die eine Aufenthaltsbewilligung „Student“, eine Aufenthaltsbewilligung „Freiwilliger“ oder eine „Niederlassungsbewilligung“ gemäß § 56 Abs. 1 beantragen, jeweils nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts;
 - 7. Drittstaatsangehörige, die einen Aufenthaltstitel „Rot-Weiß-Rot – Karte“ gemäß § 41 beantragen, nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts;
+- 7a. Drittstaatsangehörige, die eine „Rot-Weiß-Rot – Karte plus“ gemäß § 41a Abs. 7b oder als deren Familienangehörige eine „Rot-Weiß-Rot – Karte plus“ gemäß § 46 Abs. 1 Z 1 beantragen, jeweils während ihres rechtmäßigen Aufenthalts;
 - 8. Drittstaatsangehörige, die gemäß § 1 Abs. 2 lit. i oder j AuslBG oder § 1 Z 5, 7 oder 9 AuslBVO vom Anwendungsbereich des AuslBG ausgenommen sind oder die unter § 1 Z 4 Personengruppenverordnung 2018 – PersGV 2018, BGBl. II Nr. 63/2019, fallen und die eine „Niederlassungsbewilligung – Sonderfälle unselbständiger Erwerbstätigkeit“ oder eine Aufenthaltsbewilligung „Sonderfälle unselbständiger Erwerbstätigkeit“ beantragen, nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts;
 - 9. Drittstaatsangehörige, die über ein österreichisches Reife-, Reifeprüfungs- oder Diplomprüfungszeugnis einer in- oder ausländischen Schule verfügen, nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts und
 - 10. Drittstaatsangehörige, die über einen gültigen Aufenthaltstitel „ICT“ eines anderen Mitgliedstaates (§ 58a) oder einen gültigen Aufenthaltstitel „Forscher“ eines anderen Mitgliedstaates (§ 61) verfügen.
@@ -565,7 +566,7 @@ vorliegt.
 (5) Der Aufenthaltstitel „Rot-Weiß-Rot – Karte“ ist für die Dauer von zwei Jahren auszustellen. Weist der Arbeitsvertrag im Falle des Abs. 1 oder Abs. 2 Z 1 bis 3a eine kürzere Dauer auf, ist der Aufenthaltstitel für einen um drei Monate über die Dauer des Arbeitsvertrags hinausgehenden Zeitraum, längstens jedoch für zwei Jahre auszustellen.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40245637","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
+<!-- {"label":"§ 41a","id":"NOR40262627","since":"2024-10-01","amended_by":"BGBl. I Nr. 67/2024"} -->
 
 **Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“**
 § 41a. (1) Drittstaatsangehörigen kann in einem Verfahren gemäß § 24 Abs. 4 oder § 26 ein Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ erteilt werden, wenn
@@ -592,6 +593,10 @@ vorliegt.
 - 1. sie bereits zwei Jahre einen Aufenthaltstitel „Rot-Weiß-Rot – Karte“ gemäß § 41 Abs. 2 Z 5 besitzen,
 - 2. sie die Voraussetzungen des 1. Teiles erfüllen und
 - 3. eine schriftliche Mitteilung der Landesgeschäftsstelle des Arbeitsmarktservice gemäß § 24 Abs. 4 AuslBG vorliegt.
+(7b) Drittstaatsangehörigen kann ein Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ erteilt werden, wenn
+- 1. sie die Voraussetzungen des 1. Teiles erfüllen und
+- 2. eine schriftliche Mitteilung der regionalen Geschäftsstelle des Arbeitsmarktservice gemäß § 20e Abs. 1 Z 4 AuslBG vorliegt.
+Der Erteilung des Aufenthaltstitels unmittelbar vorangehende rechtmäßige Aufenthalte im Bundesgebiet aufgrund einer Verordnung gemäß § 62 Abs. 1 AsylG 2005 gelten als Niederlassung im Sinne des § 2 Abs. 2.
 (8) Im Bundesgebiet aufhältigen Drittstaatsangehörigen ist auf Antrag ohne weiteres ein Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ zu erteilen, wenn ein Fall des § 59 Abs. 2 StbG vorliegt und ein Aufenthaltstitel „Daueraufenthalt – EU“ (§ 45 Abs. 10) nicht zu erteilen ist.
 (9) Im Bundesgebiet aufhältigen Drittstaatsangehörigen ist ein Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ zu erteilen, wenn sie
 - 1. für einen Zeitraum von zwölf Monaten über eine „Aufenthaltsberechtigung plus“ gemäß §§ 55 Abs. 1 oder 56 Abs. 1 AsylG 2005,
@@ -599,7 +604,7 @@ vorliegt.
 - 3. über eine Niederlassungsbewilligung gemäß § 43 Abs. 3
 verfügen und das Modul 1 der Integrationsvereinbarung (§ 9 IntG) erfüllt haben oder zum Entscheidungszeitpunkt eine Erwerbstätigkeit ausüben, mit deren Einkommen die monatliche Geringfügigkeitsgrenze (§ 5 Abs. 2 Allgemeines Sozialversicherungsgesetz – ASVG BGBl. Nr. 189/1955 erreicht wird.
 (10) Im Bundesgebiet aufhältigen Drittstaatsangehörigen ist trotz Vorliegens eines Erteilungshindernisses gemäß § 11 Abs. 1 Z 4 bis 6 sowie trotz Ermangelung einer Voraussetzung gemäß § 11 Abs. 2 von Amts wegen oder auf begründeten Antrag, der bei der örtlich zuständigen Behörde im Inland einzubringen ist, ein Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ zu erteilen, wenn es sich um einen unbegleiteten minderjährigen Fremden handelt und sich der Minderjährige auf Grund eines Gerichtsbeschlusses, kraft Gesetzes oder einer Vereinbarung der leiblichen Eltern mit dem Kinder- und Jugendhilfeträger zum Schutz des Kindeswohles nicht bloß vorübergehend in Obhut von Pflegeeltern oder des Kinder- und Jugendhilfeträgers befindet. Die Pflegeeltern gelten diesfalls als gesetzliche Vertreter im Sinne des § 19. Dieser Aufenthaltstitel ist gebührenfrei zu erteilen.
-(11) In den Fällen der Abs. 1, 2, 7 und 7a ist von der Einholung einer schriftlichen Mitteilung der regionalen Geschäftsstelle oder eines Gutachtens der Landesgeschäftsstelle des Arbeitsmarktservice abzusehen, wenn der Antrag
+(11) In den Fällen der Abs. 1, 2, 7, 7a und 7b ist von der Einholung einer schriftlichen Mitteilung der regionalen Geschäftsstelle oder eines Gutachtens der Landesgeschäftsstelle des Arbeitsmarktservice abzusehen, wenn der Antrag
 - 1. wegen eines Formmangels oder Fehlens einer Voraussetzung gemäß §§ 19 bis 24 zurück- oder abzuweisen ist oder
 - 2. wegen zwingender Erteilungshindernisse gemäß § 11 Abs. 1 abzuweisen ist.
 Erwächst die negative Entscheidung der regionalen Geschäftsstelle des Arbeitsmarktservice über die Zulassung in den Fällen des § 20e Abs. 1 AuslBG in Rechtskraft, ist das Verfahren ohne weiteres einzustellen.
@@ -737,15 +742,15 @@ er die beabsichtigte Aufgabe der Niederlassung (§ 2 Abs. 2) der Behörde vorher
 Der Zeitraum zwischen Einbringung des Antrages auf internationalen Schutz (§ 17 Abs. 2 AsylG 2005) und Zuerkennung des Status des Asylberechtigten oder des subsidiär Schutzberechtigten ist zur Hälfte, sofern dieser Zeitraum 18 Monate übersteigt zur Gänze, auf die Fünfjahresfrist anzurechnen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40245641","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
+<!-- {"label":"§ 46","id":"NOR40262628","since":"2024-10-01","amended_by":"BGBl. I Nr. 67/2024"} -->
 
 **Bestimmungen über die Familienzusammenführung**
 § 46. (1) Familienangehörigen von Drittstaatsangehörigen ist ein Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ zu erteilen, wenn sie die Voraussetzungen des 1. Teiles erfüllen, und
-- 1. der Zusammenführende einen Aufenthaltstitel „Rot-Weiß-Rot – Karte“ gemäß § 41, einen Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ gemäß § 41a Abs. 1, 4 oder 7a, eine Niederlassungsbewilligung gemäß § 43 Abs. 1, eine „Niederlassungsbewilligung – Sonderfälle unselbständiger Erwerbstätigkeit“, sofern dieser Niederlassungsbewilligung eine Tätigkeit gemäß § 1 Abs. 2 lit. f und i AuslBG zu Grunde liegt, oder eine „Niederlassungsbewilligung – Forscher“ gemäß § 43c innehat,
+- 1. der Zusammenführende einen Aufenthaltstitel „Rot-Weiß-Rot – Karte“ gemäß § 41, einen Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ gemäß § 41a Abs. 1, 4, 7a oder 7b, eine Niederlassungsbewilligung gemäß § 43 Abs. 1, eine „Niederlassungsbewilligung – Sonderfälle unselbständiger Erwerbstätigkeit“, sofern dieser Niederlassungsbewilligung eine Tätigkeit gemäß § 1 Abs. 2 lit. f und i AuslBG zu Grunde liegt, oder eine „Niederlassungsbewilligung – Forscher“ gemäß § 43c innehat,
 - 1a. der Zusammenführende als nunmehriger Inhaber eines Aufenthaltstitels „Daueraufenthalt – EU“ ursprünglich einen Aufenthaltstitel nach Z 1 innehatte,
 - 2. ein Quotenplatz vorhanden ist und der Zusammenführende
   - a) einen Aufenthaltstitel „Daueraufenthalt – EU“ innehat,
-  - b) einen Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“, ausgenommen einen solchen gemäß § 41a Abs. 1, 4 oder 7a innehat,
+  - b) einen Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“, ausgenommen einen solchen gemäß § 41a Abs. 1, 4, 7a oder 7b innehat,
   - c) Asylberechtigter ist und § 34 Abs. 2 AsylG 2005 nicht gilt,
   - d) als unionsrechtlich aufenthaltsberechtigter Drittstaatsangehöriger über eine Aufenthaltskarte gemäß § 54 oder eine Daueraufenthaltskarte gemäß § 54a verfügt oder
   - e) einen Aufenthaltstitel „Artikel 50 EUV“ innehat.
