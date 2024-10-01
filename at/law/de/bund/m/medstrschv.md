@@ -359,10 +359,10 @@ wobei jedoch in allen Fällen der Strahlenschutz für Dritte durch geeignete Ma�
 (2) Bei Aufnahmen mit ortsveränderlichen Röntgeneinrichtungen muss, sofern der erforderliche Schutz nicht durch andere Maßnahmen sichergestellt ist, der Abstand des Bedienungspersonals sowohl von der durchstrahlten Person als auch vom Röntgenstrahler und dem Nutzstrahlenbündel mindestens zwei Meter betragen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40199610","since":"2018-02-06"} -->
+<!-- {"label":"§ 31","id":"NOR40265573","since":"2024-10-01","amended_by":"BGBl. II Nr. 265/2024"} -->
 
 **Schutz bei zahnmedizinischen Röntgenuntersuchungen**
-§ 31. (1) Ist bei Zahnröntgenaufnahmen das Halten des Bildempfängers durch eine andere Person als die Patientin/den Patienten selbst notwendig, ist auf § 13 Abs. 4 Bedacht zu nehmen. Die Patientinnen/Patienten sind durch Schutzschürzen oder Schutzschilde zu schützen, sofern nicht technische oder anatomische Gegebenheiten dagegen sprechen.
+§ 31. (1) Ist bei Zahnröntgenaufnahmen das Halten des Bildempfängers durch eine andere Person als die Patientin/den Patienten selbst notwendig, ist auf § 13 Abs. 4 Bedacht zu nehmen.
 (2) Bei Aufnahmen mit zahnmedizinischen Röntgeneinrichtungen muss, sofern der erforderliche Schutz nicht durch bautechnische oder andere Maßnahmen sichergestellt ist, der Abstand des Bedienungspersonals sowohl von der durchstrahlten Person als auch vom Röntgenstrahler und dem Nutzstrahlenbündel mindestens zwei Meter betragen.
 
 ## § 32
@@ -506,12 +506,13 @@ nicht überschreitet.
 (2) Zum Zeitpunkt des Inkrafttretens dieser Verordnung anhängige Bewilligungsverfahren sind nach den zum Zeitpunkt der Antragstellung geltenden Bestimmungen abzuhandeln.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40225763","since":"2020-08-01","amended_by":"BGBl. II Nr. 353/2020"} -->
+<!-- {"label":"§ 45","id":"NOR40265574","since":"2024-10-01","amended_by":"BGBl. II Nr. 265/2024"} -->
 
 **Inkrafttreten und Außerkrafttreten**
 § 45. (1) Diese Verordnung tritt mit 6. Februar 2018 in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Medizinische Strahlenschutzverordnung, BGBl. II Nr. 409/2004, zuletzt geändert durch die Verordnung BGBl. II Nr. 197/2010, außer Kraft.
 (3) Die §§ 2 Z 6, 27 und 28, 9 Abs. 2 und 3, der Entfall des § 10 samt Überschrift, die §§ 16 Abs. 4, 18 Abs. 4, 26 Abs. 1 Z 2 und 3 sowie Abs. 4, die §§ 36 Abs. 3, 39 Abs. 1, 2, 4 Z 1 und Abs. 5, die Überschrift zum 17. Abschnitt, der Entfall des § 43 samt Überschrift, Anlage 1, Anlage 2 und Anlage 3 in der Fassung der Verordnung BGBl. II Nr. 353/2020 treten mit 1. August 2020 in Kraft.
+(4) § 31 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 265/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40225764","since":"2020-08-01","amended_by":"BGBl. II Nr. 353/2020"} -->
