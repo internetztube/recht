@@ -13,7 +13,7 @@ language_status: "official"
 # Anstellungserfordernisse für Elementarpädagoginnen und Elementarpädagogen und Erzieherinnen und Erzieher
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40025775","since":"2023-07-25","amended_by":"LGBl. Nr. 55/2023"} -->
+<!-- {"label":"§ 1","id":"LBG40026995","since":"2024-10-01","amended_by":"LGBl. Nr. 60/2024"} -->
 
 **§ 1**
 **Anstellungserfordernisse**
@@ -23,7 +23,9 @@ language_status: "official"
   - b) Reife- und Diplomprüfung oder Diplomprüfung für Kindergärten oder
   - c) Befähigungsprüfung für Kindergärtnerinnen und Kindergärtner oder Reife- und Befähigungsprüfung für Kindergärten oder
   - d) Absolvierung des Hochschullehrgangs „Elementarpädagogik“ im Ausmaß von 60 ECTS an einer Pädagogischen Hochschule oder
-  - e) Absolvierung des Hochschullehrgangs „Quereinstieg Elementarpädagogik“ im Ausmaß von 120 ECTS an einer Pädagogischen Hochschule;
+  - e) Absolvierung des Hochschullehrgangs „Quereinstieg Elementarpädagogik“ im Ausmaß von 120 ECTS an einer Pädagogischen Hochschule oder
+  - f) Absolvierung eines Masterstudiums „Elementarpädagogik“ im Ausmaß von 120 ECTS an einer Universität oder Hochschule oder
+  - g) Absolvierung eines Universitätslehrgangs „Elementarpädagogik“ im Ausmaß von 120 ECTS;
 - 2. für Inklusive Elementarpädagoginnen und Elementarpädagogen die erfolgreiche Ablegung eines der folgenden Ausbildungsabschlüsse:
   - a) Diplomprüfung für Sonderkindergärten und Frühförderung oder
   - b) Befähigungsprüfung für Sonderkindergärtnerinnen oder Befähigungsprüfung für Sonderkindergärten und Frühförderung oder
@@ -69,11 +71,11 @@ die erfolgreiche Ablegung einer anderen als der in § 1 Abs. 1 Z 4 lit. b genann
 (2) Ausländische Zeugnisse sind als Nachweis gemäß Abs. 1 nur zuzulassen, wenn sie schulbehördlich österreichischen Zeugnissen der verlangten Art als gleichwertig anerkannt (nostrifiziert) worden sind. Von der Nostrifikationspflicht ausgenommen sind Zeugnisse im Anwendungsbereich der §§ 3a bis 3e.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"LBG40018103","since":"2016-07-22","amended_by":"LGBl. Nr. 53/2016"} -->
+<!-- {"label":"§ 3a","id":"LBG40026996","since":"2024-10-01","amended_by":"LGBl. Nr. 60/2024"} -->
 
 **§ 3a**
 **Anerkennung von Ausbildungsnachweisen nach dem Recht der Europäischen Union**
-(1) Die Landesregierung hat auf Antrag einer im Abs. 3 genannten Person eine im Ausland erfolgreich absolvierte Ausbildung nach diesem Gesetz anzuerkennen und die Ausübung des Berufes der Helferin oder des Helfers zu gestatten, wenn diese Ausbildung in einem EU-Mitgliedstaat, in einem anderen Vertragsstaat des EWR-Abkommens oder in der Schweiz, erworben wurde und
+(1) Die Landesregierung hat auf Antrag einer im Abs. 3 genannten Person eine im Ausland erfolgreich absolvierte Ausbildung nach diesem Gesetz anzuerkennen und die Ausübung des Berufes der Elementarpädagogin oder des Elementarpädagogen zu gestatten, wenn diese Ausbildung in einem EU-Mitgliedstaat, in einem anderen Vertragsstaat des EWR-Abkommens oder in der Schweiz, erworben wurde und
 - 1. diese Ausbildung in einem der oben genannten Staaten reglementiert im Sinne des Art. 3 Abs. 1 lit. e der Richtlinie 2005/36/EG ist oder
 - 2. es sich bei der Ausbildung um eine gleichgestellte Ausbildung im Sinne des Art. 12 der Richtlinie 2005/36/EG handelt.
 (2) Die Landesregierung hat auf Antrag einer Person, welche die Voraussetzungen nach Abs. 1 nicht erfüllt, die Ausübung des betreffenden Berufes im Sinne des Abs. 1 anzuerkennen, wenn sie
@@ -132,7 +134,7 @@ Den in § 3a genannten Ausbildungsnachweisen sind Nachweise über Ausbildungen o
 Eine in einem anderen Bundesland ausgesprochene Anerkennung von Ausbildungsnachweisen im Sinne des § 3a entspricht der Anerkennung nach diesem Gesetz.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40026306","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
+<!-- {"label":"§ 4","id":"LBG40026997","since":"2024-10-01","amended_by":"LGBl. Nr. 60/2024"} -->
 
 **§ 4**
 **Außerkrafttreten und Inkrafttreten**
@@ -143,6 +145,7 @@ Eine in einem anderen Bundesland ausgesprochene Anerkennung von Ausbildungsnachw
 (5) Der Titel, § 1 Abs. 1 und 2 sowie § 3 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 85/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (6) § 1 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 55/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (7) § 5 in der Fassung des Gesetzes LGBl. Nr. 16/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(7) § 1 Abs. 1 und § 3a Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 60/2024 treten mit 1. Oktober 2024 in Kraft.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG40026307","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->

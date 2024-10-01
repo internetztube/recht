@@ -1993,7 +1993,7 @@ Bestehen berechtigte Zweifel an der für die Erfüllung der dienstlichen Aufgabe
 - 2. Zeitguthaben aus der gleitenden Arbeitszeit, soweit sie die im Gleitzeitdienstplan festgelegte Obergrenze für jeweils in das folgende Kalendervierteljahr übertragbare Zeitguthaben nicht übersteigen. Diese Zeiten sind, soweit dies nicht bereits erfolgt ist, ausschließlich im Verhältnis 1 : 1 in Freizeit abzugelten.
 
 ## § 133f
-<!-- {"label":"§ 133f","id":"LBG40025066","since":"2021-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
+<!-- {"label":"§ 133f","id":"LBG40026999","since":"2024-10-01","amended_by":"LGBl. Nr. 60/2024"} -->
 
 **§ 133f**
 **Bezüge ab 1. Jänner 2021**
@@ -2012,6 +2012,7 @@ der Entlohnungsgruppe gh4 die Entlohnungsgruppe bh4,
 der Entlohnungsgruppe gh5 die Entlohnungsgruppe bh5.
 - 3. das Entlohnungsschema gb bzw. I L dem Entlohnungsschema kb. Hierbei entsprechen
 der Entlohnungsgruppe gb1 bzw. l2b1 die Entlohnungsgruppe kb1,
+der Entlohnungsgruppe gb1a die Entlohnungsgruppe kb1a,
 der Entlohnungsgruppe gb2 bzw. l3 die Entlohnungsgruppe kb2,
 der Entlohnungsgruppe gb3 die Entlohnungsgruppe kb3.
 (2) § 32 Abs. 2 Gemeindebedienstetengesetz 1971 ist sinngemäß anzuwenden.
@@ -2069,26 +2070,26 @@ In den Entlohnungsgruppen bv1 und bv2 gebührt das jeweilige Monatsentgelt (§ 5
 (2) Ergibt sich die Notwendigkeit, Gemeindebedienstete des Entlohnungsschemas IIa vorübergehend zu Arbeiten heranzuziehen, die von Gemeindebediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas IIa versehen werden, so gebührt ihnen für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das sie in der höheren Entlohnungsgruppe Anspruch hätten, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als ein Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
 
 ## § 133j
-<!-- {"label":"§ 133j","id":"LBG40026641","since":"2024-01-01","amended_by":"LGBl. Nr. 34/2024"} -->
+<!-- {"label":"§ 133j","id":"LBG40027000","since":"2024-10-01","amended_by":"LGBl. Nr. 60/2024"} -->
 
 **§ 133j**
 **Monatsentgelt des Entlohnungsschemas kb**
 (1) Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas kb beträgt:
 | Entlohnungs- stufe | Entlohnungsgruppe |
-| kb1 | kb2 | kb3 |
+| kb1 | kb1a | kb2 | kb3 |
 | Euro |
-| 1 | 3.640,31 | 3.344,97 | 3.200,34 |
-| 2 | 3.711,45 | 3.344,97 | 3.200,34 |
-| 3 | 3.778,96 | 3.363,02 | 3.200,34 |
-| 4 | 3.851,27 | 3.363,02 | 3.200,34 |
-| 5 | 3.918,78 | 3.363,02 | 3.200,34 |
-| 6 | 3.989,92 | 3.381,18 | 3.200,34 |
-| 7 | 4.058,60 | 3.381,18 | 3.200,34 |
-| 8 | 4.128,45 | 3.381,18 | 3.200,34 |
-| 9 | 4.197,25 | 3.399,23 | 3.200,34 |
-| 10 | 4.267,10 | 3.399,23 | 3.200,34 |
-| 11 | 4.338,24 | 3.399,23 | 3.200,34 |
-| 12 | 4.406,92 | 3.417,28 | 3.200,34 |
+| 1 | 3.640,31 | 3.420,33 | 3.344,97 | 3.200,34 |
+| 2 | 3.711,45 | 3.455,90 | 3.344,97 | 3.200,34 |
+| 3 | 3.778,96 | 3.489,65 | 3.363,02 | 3.200,34 |
+| 4 | 3.851,27 | 3.525,81 | 3.363,02 | 3.200,34 |
+| 5 | 3.918,78 | 3.559,56 | 3.363,02 | 3.200,34 |
+| 6 | 3.989,92 | 3.595,13 | 3.381,18 | 3.200,34 |
+| 7 | 4.058,60 | 3.629,47 | 3.381,18 | 3.200,34 |
+| 8 | 4.128,45 | 3.664,40 | 3.381,18 | 3.200,34 |
+| 9 | 4.197,25 | 3.698,80 | 3.399,23 | 3.200,34 |
+| 10 | 4.267,10 | 3.733,72 | 3.399,23 | 3.200,34 |
+| 11 | 4.338,24 | 3.769,29 | 3.399,23 | 3.200,34 |
+| 12 | 4.406,92 | 3.803,63 | 3.417,28 | 3.200,34 |
 (2) Die §§ 150e und 151o sind sinngemäß anzuwenden.
 
 ## § 133k
@@ -2351,11 +2352,11 @@ Hinsichtlich der Gemeindebediensteten-Eisenstadt, Rust richtet sich die Organzus
 Die Betreuungspersonen sind nach Maßgabe der §§ 150b bis 151 in das Entlohnungsschema IL oder in das Entlohnungsschema gb einzureihen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"LBG40020499","since":"2018-12-20","amended_by":"LGBl. Nr. 74/2018"} -->
+<!-- {"label":"§ 143","id":"LBG40027001","since":"2024-10-01","amended_by":"LGBl. Nr. 60/2024"} -->
 
 **§ 143**
 **Entlohnungsgruppen des Entlohnungsschemas IL und des Entlohnungsschemas gb**
-(1) Das Entlohnungsschema IL umfasst die Entlohnungsgruppen l2b1 und l3. Das Entlohnungsschema gb umfasst die Entlohnungsgruppen gb1, gb2 und gb3.
+(1) Das Entlohnungsschema IL umfasst die Entlohnungsgruppen l2b1 und l3. Das Entlohnungsschema gb umfasst die Entlohnungsgruppen gb1, gb1a, gb2 und gb3.
 (2) Voraussetzung für die Einreihung in die Entlohnungsgruppe l2b1 oder gb1 ist
 - 1. die Verwendung als Betreuungsperson im Betreuungsteil (individuelle Lernzeit oder Freizeit) ganztägiger Schulformen und
   - 2. a) die Erfüllung der Erfordernisse für die Verwendungsgruppen L2a2, L2a1 oder L2b1 (ArtikelI und II Z 2 bis 4 der Anlage zum LDG 1984) oder
@@ -2528,7 +2529,7 @@ Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas gb, Entlohnung
 | 12 | 4.821,99 | 3.862,51 |
 
 ## § 151a
-<!-- {"label":"§ 151a","id":"LBG40018069","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
+<!-- {"label":"§ 151a","id":"LBG40027002","since":"2024-10-01","amended_by":"LGBl. Nr. 60/2024"} -->
 
 **VIIa. Hauptstück**
 **Sonderbestimmungen für Gemeindebedienstete in Kinderbetreuungseinrichtungen**
@@ -2536,24 +2537,40 @@ Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas gb, Entlohnung
 **Gemeinsame Bestimmungen**
 **§ 151a**
 **Anwendungsbereich**
-(1) Soweit § 157g nicht anderes bestimmt, ist dieses Hauptstück auf Gemeindebedienstete anzuwenden, die in einer Kinderbetreuungseinrichtung als pädagogische Fachkräfte im Sinne des § 2 Abs. 1 Z 12 des Burgenländischen Kinderbildungs- und -betreuungsgesetzes 2009 - Bgld. KBBG 2009, LGBl. Nr. 7/2009 - im Folgenden als „pädagogische Fachkräfte“ bezeichnet - oder als Helferinnen oder Helfer im Sinne des § 14 Bgld. KBBG 2009 verwendet werden.
+(1) Soweit § 157g nicht anderes bestimmt, ist dieses Hauptstück auf Gemeindebedienstete anzuwenden, die in einer Kinderbetreuungseinrichtung als pädagogische Fachkräfte im Sinne des § 2 Abs. 1 Z 10 lit. a des Burgenländischen Kinderbildungs- und -betreuungsgesetzes 2009 - Bgld. KBBG 2009, LGBl. Nr. 7/2009 - im Folgenden als „pädagogische Fachkräfte“ bezeichnet - oder als pädagogische Assistenzkräfte im Sinne des § 2 Abs. 1 Z 10 lit. b Bgld. KBBG 2009 oder als pädagogische Hilfskräfte im Sinne des § 2 Abs. 1 Z 10 lit. c Bgld. KBBG 2009 verwendet werden.
 (2) Auf pädagogische Fachkräfte sind die Hauptstücke I. bis VI. und die Hauptstücke IX. und X. anzuwenden, soweit das VIIa. Hauptstück nicht anderes bestimmt. Nicht anzuwenden sind jedoch jene Bestimmungen, die sich ausdrücklich auf Gemeindebedienstete anderer Entlohnungsschemata beziehen.
 
 ## § 151b
-<!-- {"label":"§ 151b","id":"LBG40018070","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
+<!-- {"label":"§ 151b","id":"LBG40027003","since":"2024-10-01","amended_by":"LGBl. Nr. 60/2024"} -->
 
 **§ 151b**
 **Anstellungserfordernisse, Anerkennung von Ausbildungsnachweisen**
 (1) Auf pädagogische Fachkräfte sind die Aufnahmevoraussetzungen des § 6 Abs. 1 und 3 sowie das Gesetz über die fachlichen Anstellungserfordernisse für Kindergärtner(innen) und Erzieher(innen), LGBl. Nr. 1/1998, anzuwenden.
-(2) Auf Helferinnen und Helfer sind die Aufnahmevoraussetzungen des § 14 Abs. 2 Bgld. KBBG 2009 anzuwenden.
+(2) Auf pädagogische Assistenzkräfte sind die Aufnahmevoraussetzungen des § 14 Abs. 2 Bgld. KBBG 2009 anzuwenden.
+(3) Auf pädagogische Hilfskräfte sind die Aufnahmevoraussetzungen des § 14 Abs. 2 Bgld. KBBG 2009 anzuwenden.
 
 ## § 151c
-<!-- {"label":"§ 151c","id":"LBG40026644","since":"2024-01-01","amended_by":"LGBl. Nr. 34/2024"} -->
+<!-- {"label":"§ 151c","id":"LBG40027004","since":"2024-10-01","amended_by":"LGBl. Nr. 60/2024"} -->
 
 **§ 151c**
 **Einstufung**
 (1) Die pädagogischen Fachkräfte, die die Anstellungserfordernisse des § 1 Abs. 1 des Gesetzes über die fachlichen Anstellungserfordernisse für Kindergärtner(innen) und Erzieher(innen) erfüllen, sind in die Entlohnungsgruppe l2b1 (§ 150c Abs. 1) oder in die Entlohnungsgruppe gb1 (§ 151) einzustufen. Die pädagogischen Fachkräfte, die diese Anstellungserfordernisse nicht erfüllen, sind bis zur Erfüllung dieser Erfordernisse in die Entlohnungsgruppe l3 (§ 150c Abs. 1) oder in die Entlohnungsgruppe gb2 (§ 151) einzustufen.
-(1a) Helferinnen und Helfer sind in das Entlohnungsschema gb, Entlohnungsgruppe gb3, einzustufen. Das Monatsentgelt in der Entlohnungsgruppe gb3 beträgt:
+(1a) Die pädagogischen Assistenzkräfte sind in das Entlohnungsschema gb, Entlohnungsgruppe gb1a, einzustufen. Das Monatsentgelt in der Entlohnungsgruppe gb1a beträgt:
+| in der Entlohnungsstufe | in der Entlohnungsgruppe gb1a |
+| Euro |
+| 1 | 3.112,95 |
+| 2 | 3.200,06 |
+| 3 | 3.287,28 |
+| 4 | 3.374,33 |
+| 5 | 3.461,61 |
+| 6 | 3.548,66 |
+| 7 | 3.635,94 |
+| 8 | 3.723,27 |
+| 9 | 3.811,12 |
+| 10 | 3.898,68 |
+| 11 | 3.986,12 |
+| 12 | 4.043,69 |
+(1b) Pädagogische Hilfskräfte sind in das Entlohnungsschema gb, Entlohnungsgruppe gb3, einzustufen. Das Monatsentgelt in der Entlohnungsgruppe gb3 beträgt:
 | in der Entlohnungsstufe | in der Entlohnungsgruppe gb3 |
 | Euro |
 | 1 | 2.824,46 |
@@ -2572,11 +2589,11 @@ Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas gb, Entlohnung
 - 1. der gesicherten Verwendung und
 - 2. der nicht gesicherten Verwendung
 getrennt festzulegen.
-(3) § 145 Abs. 2 ist mit der Maßgabe anzuwenden, dass nur die Stunden der nicht gesicherten Verwendung ohne Zustimmung der pädagogischen Fachkraft oder der Helferin oder des Helfers in Wegfall gebracht werden können.
+(3) § 145 Abs. 2 ist mit der Maßgabe anzuwenden, dass nur die Stunden der nicht gesicherten Verwendung ohne Zustimmung der pädagogischen Fach-, Assistenz- oder Hilfskraft in Wegfall gebracht werden können.
 (4) Als nicht gesicherte Verwendung gilt
 - 1. eine Verwendung zur Vertretung einer konkret bestellten Person (konkret bestellter Personen) oder
 - 2. eine sonstige Verwendung, die als solche aus wichtigen organisatorischen Gründen nur für einen von vornherein begrenzten Zeitraum vorgesehen ist.
-(5) Auf pädagogische Fachkräfte, Helferinnen und Helfer, die ausschließlich in nicht gesicherter Verwendung stehen, sind § 145 Abs. 3 und § 146 anzuwenden. In diesen Fällen ist im Dienstvertrag anzugeben, für welche der in Abs. 4 angeführten Verwendungen das Dienstverhältnis eingegangen wird.
+(5) Auf pädagogische Fach-, Assistenz- oder Hilfskräfte, die ausschließlich in nicht gesicherter Verwendung stehen, sind § 145 Abs. 3 und § 146 anzuwenden. In diesen Fällen ist im Dienstvertrag anzugeben, für welche der in Abs. 4 angeführten Verwendungen das Dienstverhältnis eingegangen wird.
 
 ## § 151d
 <!-- {"label":"§ 151d","id":"LBG40017486","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
@@ -2636,11 +2653,11 @@ Die dienstvertraglich vereinbarte Verwendung als pädagogische Fachkraft umfasst
 (2) Die pädagogischen Fachkräfte gelten an Arbeitstagen (Montag bis Freitag), an denen die Kinderbetreuungseinrichtung geschlossen ist, insoweit als beurlaubt, als das in § 149 Abs. 1 angeführte Urlaubsausmaß nicht überschritten wird.
 
 ## § 151i
-<!-- {"label":"§ 151i","id":"LBG40018075","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
+<!-- {"label":"§ 151i","id":"LBG40027005","since":"2024-10-01","amended_by":"LGBl. Nr. 60/2024"} -->
 
 **§ 151i**
 **Aus- und Fortbildung, Ausbildungsphase**
-(1) Die §§ 15, 16 und 60 sind auf pädagogische Fachkräfte sowie auf Helferinnen und Helfer nicht anzuwenden.
+(1) Die §§ 15, 16 und 60 sind auf pädagogische Fach-, Assistenz- oder Hilfskräfte nicht anzuwenden.
 (2) Pädagogische Fachkräfte sind nach Maßgabe der angebotenen Fortbildungsveranstaltungen (§ 32 Bgld. KBBG 2009) im Ausmaß von drei Tagen pro Jahr zur Fortbildung verpflichtet.
 
 ## § 151j
@@ -2651,12 +2668,12 @@ Die dienstvertraglich vereinbarte Verwendung als pädagogische Fachkraft umfasst
 § 116 ist auf pädagogische Fachkräfte mit der Maßgabe anzuwenden, dass die Rahmenzeit und die Freistellung grundsätzlich volle Kindergartenjahre zu umfassen haben. Als Kindergartenjahr gilt dabei jeweils der Zeitraum vom 1. September bis zum 31. August.
 
 ## § 151k
-<!-- {"label":"§ 151k","id":"LBG40018076","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
+<!-- {"label":"§ 151k","id":"LBG40027006","since":"2024-10-01","amended_by":"LGBl. Nr. 60/2024"} -->
 
 **§ 151k**
 **Kündigung**
 (1) Bei pädagogischen Fachkräften mit einer Gesamtverwendungsdauer von weniger als fünf Jahren ist der Kündigungsgrund des § 127 Abs. 3 auch dann erfüllt, wenn die pädagogische Fachkraft wegen Wegfalls von Stunden (§ 151c Abs. 3) nicht mehr innerhalb der Gemeinde an einer Kinderbetreuungseinrichtung (§ 18 Abs. 2 Bgld. KBBG 2009) oder als Betreuungsperson an einer Schule (§ 151f) zumindest im Ausmaß ihrer gesicherten Stunden beschäftigt werden kann. Die im § 127 Abs. 3 enthaltene Kündigungsbeschränkung ist auch in diesem Fall anzuwenden.
-(2) Abs. 1 ist auf Helferinnen und Helfer sinngemäß anzuwenden.
+(2) Abs. 1 ist auf pädagogische Assistenz- oder Hilfskräfte sinngemäß anzuwenden.
 
 ## § 151l
 <!-- {"label":"§ 151l","id":"LBG40019194","since":"2016-09-01","amended_by":"LGBl. Nr. 32/2017"} -->
@@ -2865,13 +2882,13 @@ Auf die am 31. Oktober 2015 in einem Dienstverhältnis zur Gemeinde stehenden Ge
 (6) Mit Wirksamkeit der Optionserklärung findet § 4 GemBÜG 2014 auf pädagogische Fachkräfte und Betreuungspersonen Anwendung.
 
 ## § 157h
-<!-- {"label":"§ 157h","id":"LBG40018094","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
+<!-- {"label":"§ 157h","id":"LBG40027007","since":"2024-10-01","amended_by":"LGBl. Nr. 60/2024"} -->
 
 **§ 157h**
-**Übergangsbestimmungen zur Novelle LGBl. Nr. 52/2016 - Helferinnen und Helfer**
-(1) Soweit Abs. 3 nicht anderes bestimmt, ist das VIIa. Hauptstück mit Ausnahme des § 151c Abs. 2 bis 5 und des § 151k auch auf Helferinnen und Helfer anzuwenden, die bereits am 31. August 2016 als Helferin oder Helfer in einem Dienstverhältnis zur Gemeinde gestanden sind.
-(2) Die Einstufung und die nächste Vorrückung der in Abs. 1 angeführten Helferinnen und Helfer richtet sich nach ihrem Besoldungsdienstalter. Soweit in diesem Gesetz auf die Entlohnungsgruppe gv4 Bezug genommen wird, ist auch die Entlohnungsgruppe gb3 umfasst.
-(3) Abweichend von Abs. 1 und von § 32 Abs. 1 des Gemeindebedienstetengesetzes 1971 ist das VIIa. Hauptstück nicht auf jene Helferinnen und Helfer anzuwenden, für die gemäß § 10 GemBÜG 2014 weiterhin das Gemeindebedienstetengesetz 1971 gilt.
+**Übergangsbestimmungen zur Novelle LGBl. Nr. 52/2016 - Pädagogische Hilfskräfte**
+(1) Soweit Abs. 3 nicht anderes bestimmt, ist das VIIa. Hauptstück mit Ausnahme des § 151c Abs. 2 bis 5 und des § 151k auch auf pädagogische Hilfskräfte anzuwenden, die bereits am 31. August 2016 als Helferin oder Helfer in einem Dienstverhältnis zur Gemeinde gestanden sind.
+(2) Die Einstufung und die nächste Vorrückung der in Abs. 1 angeführten pädagogischen Hilfskräfte richtet sich nach ihrem Besoldungsdienstalter. Soweit in diesem Gesetz auf die Entlohnungsgruppe gv4 Bezug genommen wird, ist auch die Entlohnungsgruppe gb3 umfasst.
+(3) Abweichend von Abs. 1 und von § 32 Abs. 1 des Gemeindebedienstetengesetzes 1971 ist das VIIa. Hauptstück nicht auf jene pädagogischen Hilfskräfte anzuwenden, für die gemäß § 10 GemBÜG 2014 weiterhin das Gemeindebedienstetengesetz 1971 gilt.
 
 ## § 157i
 <!-- {"label":"§ 157i","id":"LBG40023860","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
@@ -3043,7 +3060,7 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 162
-<!-- {"label":"§ 162","id":"LBG40026647","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
+<!-- {"label":"§ 162","id":"LBG40027008","since":"2024-10-01","amended_by":"LGBl. Nr. 60/2024"} -->
 
 **§ 162**
 **Inkrafttreten, Außerkrafttreten**
@@ -3123,6 +3140,7 @@ zum Gegenstand haben.
 - 1. das Inhaltsverzeichnis, §§ 57, 58 Abs. 1, § 68 Abs. 7, § 69 Abs. 4, §§ 133g, 133i Abs. 1, § 133j Abs. 1, das IVb. Hauptstück samt §§ 133s bis 133v, 150c Abs. 1, §§ 151, 151c Abs. 1a, § 157q mit 1. Jänner 2024,
 - 2. § 92 Abs. 3, § 113a Abs. 1, §§ 113b, 127 Abs. 7 und 9, § 131 Abs. 3 und 7, § 158 Abs. 2 mit dem auf die Kundmachung folgenden Tag,
 - 3. § 61 Abs. 1 mit dem auf die Kundmachung folgenden Monatsersten.
+(30) Das Inhaltsverzeichnis, § 133f Abs. 1, § 133j Abs. 1, § 143 Abs. 1, § 151a Abs. 1, § 151b Abs. 2 und 3, § 151c Abs. 1a, 1b, 3 und 5, § 151i Abs. 1, § 151k Abs. 2 und § 157h in der Fassung des Gesetzes LGBl. Nr. 60/2024 treten mit 1. Oktober 2024 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40018083","since":"2015-11-01"} -->
