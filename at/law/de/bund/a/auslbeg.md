@@ -460,13 +460,14 @@ erfüllt sind. Die Frist von vier Wochen verkürzt sich in den Fällen des § 50
 (8) Ausländer, denen nach Maßgabe der Abs. 1 oder 2 eine „Blaue Karte EU“, eine „Rot-Weiß-Rot – Karte“ oder „Niederlassungsbewilligung – Künstler“ ausgestellt wurde, sind auch zur Ausübung einer selbständigen Erwerbstätigkeit berechtigt, wenn diese der Beschäftigung des Ausländers untergeordnet ist und alle gesetzlichen Erfordernisse für deren Ausübung erfüllt sind.
 
 ## § 20e
-<!-- {"label":"§ 20e","id":"NOR40193160","since":"2017-10-01","amended_by":"BGBl. I Nr. 66/2017"} -->
+<!-- {"label":"§ 20e","id":"NOR40262621","since":"2024-10-01","amended_by":"BGBl. I Nr. 67/2024"} -->
 
 **Rot-Weiß-Rot – Karte plus**
-§ 20e. (1) Vor Erteilung einer „Rot-Weiß-Rot – Karte plus“ (§ 41a Abs. 1, 2 und 7, § 47 Abs. 4, § 56 Abs. 3 NAG) hat im Falle der Z 1 die nach dem Wohnsitz des Ausländers oder der Ausländerin, im Falle der Z 2 oder 3 die nach dem Betriebssitz des Arbeitgebers oder der Arbeitgeberin zuständige regionale Geschäftsstelle des Arbeitsmarktservice der nach dem NAG zuständigen Behörde zu bestätigen, dass der Ausländer oder die Ausländerin
+§ 20e. (1) Vor Erteilung einer „Rot-Weiß-Rot – Karte plus“ (§ 41a Abs. 1, 2, 7 und 7b, § 47 Abs. 4 NAG) hat im Falle der Z 1 und Z 4 die nach dem Wohnsitz des Ausländers oder der Ausländerin, im Falle der Z 2 und 3 die nach dem Betriebssitz des Arbeitgebers oder der Arbeitgeberin zuständige regionale Geschäftsstelle des Arbeitsmarktservice der nach dem NAG zuständigen Behörde zu bestätigen, dass der Ausländer oder die Ausländerin
 - 1. die Voraussetzungen gemäß § 15 erfüllt oder
 - 2. als InhaberIn einer „Rot-Weiß-Rot – Karte“ innerhalb der letzten 24 Monate 21 Monate unter den für die Zulassung maßgeblichen Voraussetzungen beschäftigt war oder
-- 3. als InhaberIn einer „Blauen Karte – EU“ innerhalb der letzten 24 Monate 21 Monate unter den für die Zulassung maßgeblichen Voraussetzungen beschäftigt war.
+- 3. als InhaberIn einer „Blauen Karte – EU“ innerhalb der letzten 24 Monate 21 Monate unter den für die Zulassung maßgeblichen Voraussetzungen beschäftigt war oder
+- 4. als Vertriebener oder Vertriebene, der oder die aufgrund einer Verordnung gemäß § 62 Abs. 1 AsylG 2005 über ein vorübergehendes Aufenthaltsrecht verfügt, innerhalb der letzten 24 Monate mindestens zwölf Monate gemäß § 4 Abs. 1 ASVG vollversichert beschäftigt oder gemäß § 2 des Gewerblichen Sozialversicherungsgesetzes – GSVG, BGBl. Nr. 560/1978, versichert war.
 Im Falle der Z 1 ist vor der Bestätigung der Regionalbeirat anzuhören.
 (2) Als Beschäftigung im Sinne des Abs. 1 Z 2 und 3 gelten auch Zeiten
 - 1. eines Erholungsurlaubes,
@@ -475,7 +476,7 @@ Im Falle der Z 1 ist vor der Bestätigung der Regionalbeirat anzuhören.
 - 4. einer Bildungskarenz gemäß § 11 AVRAG,
 - 5. eines sonstigen, für eine verhältnismäßig kurze Dauer vereinbarten Karenzurlaubes und
 - 6. einer Krankheit, für deren Dauer das Entgeltfortzahlungsgesetz – EFZG, BGBl. Nr. 399/1974, das Angestelltengesetz, BGBl. Nr. 1921, oder § 1154b des Allgemeinen bürgerlichen Gesetzbuches (ABGB), JGS Nr. 946/1811, gilt.
-(3) Die zuständige regionale Geschäftsstelle hat bei Nichtvorliegen der Voraussetzungen gemäß Abs. 1 Z 1, 2 oder 3 die Bestätigung mit Bescheid zu versagen und diesen unverzüglich der nach dem NAG zuständigen Behörde zur Zustellung an den Ausländer oder die Ausländerin zu übermitteln.
+(3) Die zuständige regionale Geschäftsstelle hat bei Nichtvorliegen der Voraussetzungen gemäß Abs. 1 Z 1, 2, 3 oder 4 die Bestätigung mit Bescheid zu versagen und diesen unverzüglich der nach dem NAG zuständigen Behörde zur Zustellung an den Ausländer oder die Ausländerin zu übermitteln.
 
 ## § 20f
 <!-- {"label":"§ 20f","id":"NOR40193171","since":"2017-10-01","amended_by":"BGBl. I Nr. 66/2017"} -->
