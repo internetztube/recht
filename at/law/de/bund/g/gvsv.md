@@ -31,16 +31,19 @@ language_status: "official"
 (3) Personenbezogene Begriffe haben keine geschlechtsspezifische Bedeutung. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40253018","since":"2023-08-01"} -->
+<!-- {"label":"§ 3","id":"NOR40265623","since":"2024-10-02","amended_by":"BGBl. II Nr. 269/2024"} -->
 
 **Überprüfung der Einhaltung der Standards**
-§ 3. Zur Überprüfung der Einhaltung der gemäß § 121 Abs. 5 GWG 2011 normierten Standards sind von Versorgern geschützter Kunden jährlich zum 31. August für den folgenden Winter (Erhebungszeitraum 1. Oktober bis 31. März) an die Regulierungsbehörde folgende Daten zu übermitteln:
+§ 3. (1) Zur Überprüfung der Einhaltung der gemäß § 121 Abs. 5 GWG 2011 normierten Standards sind von Versorgern geschützter Kunden jährlich zum 31. August für den folgenden Winter (Erhebungszeitraum 1. Oktober bis 31. März) an die Regulierungsbehörde folgende Daten zu übermitteln:
 - 1. Bei geschützten Kunden gemäß § 7 Abs. 1 Z 20a lit. a GWG 2011: Anzahl der Zählpunkte;
 - 2. Bei geschützten Kunden gemäß § 7 Abs. 1 Z 20a lit. b GWG 2011: Anzahl der Zählpunkte;
 - 3. Bei geschützten Kunden gemäß § 7 Abs. 1 Z 20a lit. c GWG 2011: Anzahl der Zählpunkte und letztjähriger monatlicher Gasverbrauch im jeweiligen Monat je Fernwärmeanlage, in dem Ausmaß, in dem sie Wärme an geschützte Fernwärmekunden liefert, sowie das jeweilige kurzfristige Substitutionspotential.
+(2) Zur Überprüfung der Einhaltung der gemäß § 70a ElWOG 2010 normierten Standards sind von Betreibern von Erzeugungsanlagen mit einer Engpassleistung von 50 MW oder mehr jährlich zum 31. August für den folgenden Winter (Erhebungszeitraum von 1. Oktober, 6 Uhr, bis 1. März, 6 Uhr) an die Regulierungsbehörde folgende Daten zu übermitteln:
+- 1. der Gasbezug der letzten drei Jahre, jeweils im Zeitraum 1. Oktober, 6 Uhr, bis 1. März, 6 Uhr, aus dem öffentlichen Netz;
+- 2. die gesamte Brutto-Stromerzeugung der letzten drei Jahre, jeweils im Zeitraum 1. Oktober, 6 Uhr, bis 1. März, 6 Uhr, sowie bei Anlagen mit Kraft-Wärme-Kopplung darüber hinaus die Netto-Wärmeerzeugung und die Wärmeabgabe sowie der jeweils hierfür notwendige Gaseinsatz, jeweils getrennt nach Kraftwerksblöcken und Primärenergieträgern für die letzten drei Jahre, jeweils im Zeitraum 1. Oktober, 6 Uhr, bis 1. März, 6 Uhr.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40253019","since":"2023-08-01"} -->
+<!-- {"label":"§ 4","id":"NOR40265624","since":"2024-10-02","amended_by":"BGBl. II Nr. 269/2024"} -->
 
 § 4. (1) Für die Erfüllung des Versorgungsstandards nach Art. 6 Abs. 1 der Verordnung (EU) 2017/1938 über Maßnahmen zur Gewährleistung der sicheren Gasversorgung und zur Aufhebung der Verordnung (EU) Nr. 994/2010, ABl. Nr. L 280 vom 28.10.2017 S. 1, sind jeweils bis 31. August Nachweise von Versorgern geschützter Kunden durch Vorlage folgender Verträge zu erbringen, soweit dies zur Erfüllung des Versorgungsstandards notwendig ist:
 - 1. Für die Fälle des Art. 6 Abs. 1 lit. a und b der Verordnung (EU) 2017/1938:
@@ -52,6 +55,7 @@ language_status: "official"
 (2) Die vorgelegten Nachweise müssen die erforderlichen Mengen und Leistungen über den Erhebungszeitraum abdecken. Für den Nachweis des Fall gemäß Art. 6 Abs. 1 lit. c der Verordnung (EU) 2017/1938 haben Versorger von Fernwärmeanlagen den Monatsverbrauch geschützter Fernwärmekunden des Vorjahresmonats vorzuhalten.
 (3) Im Falle von Verträgen mit Erfüllungsort im Ausland und bei Nutzung ausländischer Speicher sind die Transportverträge anzugeben, über welche die entsprechende Menge und Leistung nach Österreich transportiert wird.
 (4) Nachweise gemäß § 4 Abs. 1 können auch durch den jeweiligen Vorlieferanten erbracht werden.
+(5) Die Erfüllung der Verpflichtung zur Vorhaltung von Speichernutzungsverträgen gemäß § 121 Abs. 5a GWG 2011 bzw. § 70a ElWOG 2010 ist gegenüber der Regulierungsbehörde nachzuweisen. Nachweise für die Reduktion der Verpflichtung von 45 auf 30 Tage gemäß § 121 Abs. 5a GWG 2011 bzw. § 70a ElWOG 2010 haben den Anforderungen der Energiebeschaffungsplattform gemäß Art. 9 der Verordnung (EU) 2022/2576 über mehr Solidarität durch eine bessere Koordinierung der Gasbeschaffung, zuverlässige Preis-Referenzwerte und den grenzüberschreitenden Austausch von Gas, ABl. Nr. L 335 vom 29.12.2022 S. 1, in der Fassung der Verordnung (EU) 2023/2919 zur Änderung der Verordnung (EU) 2022/2576 hinsichtlich der Verlängerung ihrer Geltungsdauer, ABl. Nr. L 2023/2919 vom 29.12.2023, zu entsprechen und sind bis 31. August als eidesstattliche Erklärung schriftlich und eindeutig nachvollziehbar vorzulegen. Sie sind für die Beschaffungsverträge der gesamten vorzuhaltenden Gasspeichermenge vorzulegen. Der Nachweis kann auch durch den jeweiligen Vorlieferanten erbracht werden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40253020","since":"2023-08-01"} -->
@@ -61,10 +65,11 @@ language_status: "official"
 (2) Sämtliche Daten, die zur Berechnung der in Abs. 1 in Verbindung mit § 3 aufgelisteten Kennzahlen notwendig sind, hat der Versorger für einen Zeitraum von sieben Jahren aufzubewahren und der Regulierungsbehörde auf Nachfrage zu übermitteln.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40253021","since":"2023-08-01"} -->
+<!-- {"label":"§ 6","id":"NOR40265625","since":"2024-10-02","amended_by":"BGBl. II Nr. 269/2024"} -->
 
 **Inkrafttreten**
-§ 6. Diese Verordnung tritt mit 1. August 2023 in Kraft.
+§ 6. (1) Diese Verordnung tritt mit 1. August 2023 in Kraft.
+(2) § 3 Abs. 2 und § 4 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 269/2024 treten mit dem der Kundmachung folgenden Tag in Kraft und am 30. September 2026 außer Kraft. Nachweise gemäß § 4 Abs. 5 haben für den Erhebungszeitraum 1. Oktober 2024, 6 Uhr, bis 1. März 2025, 6 Uhr, binnen fünf Arbeitstagen nach Inkrafttreten dieser Bestimmung zu erfolgen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40253022","since":"2023-08-01"} -->
