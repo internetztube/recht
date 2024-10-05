@@ -135,14 +135,14 @@ Voraussetzung für die Einreihung in die Modellfunktion „Ärztliche Expertinne
 (3) Die in Abs. 2 genannte Voraussetzung kann durch eine mindestens zehnjährige fachlich einschlägige Tätigkeit in der Modellfunktion „Infrastruktur Assistenzdienst“, Gehaltsband 1 bis Gehaltsband 3, oder gleichwertige fachlich einschlägige Berufserfahrungsjahre ersetzt werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40022153","since":"2020-01-01"} -->
+<!-- {"label":"§ 14","id":"LBG40027021","since":"2024-10-05","amended_by":"LGBl. Nr. 63/2024"} -->
 
 **§ 14**
 **Infrastruktur Facharbeiterinnen bzw. Facharbeiter**
 (1) Voraussetzung für die Einreihung in die Modellfunktion „Infrastruktur Facharbeiterinnen bzw. Facharbeiter“ ist eine fachlich einschlägige Lehrabschlussprüfung oder ein fachlich einschlägiger Fachschulabschluss.
 (2) Die in Abs. 1 genannten Voraussetzungen können ersetzt werden
-- 1. durch eine Lehrabschlussprüfung und eine mindestens zehnjährige fachlich einschlägige Tätigkeit in der Modellfunktion „Infrastruktur Assistenzdienst“, Gehaltsband 4 und Gehaltsband 5, oder gleichwertige fachlich einschlägige Berufserfahrungsjahre oder
-- 2. durch facheinschlägige Zusatzausbildungen und eine mindestens zehnjährige fachlich einschlägige Tätigkeit in der Modellfunktion „Infrastruktur Assistenzdienst“, Gehaltsband 1 bis Gehaltsband 3, oder gleichwertige fachlich einschlägige Berufserfahrungsjahre.
+- 1. durch eine Lehrabschlussprüfung und eine mindestens dreijährige fachlich einschlägige Tätigkeit in der Modellfunktion „Infrastruktur Assistenzdienst“, Gehaltsband 4 und Gehaltsband 5, oder gleichwertige fachlich einschlägige Berufserfahrungsjahre oder
+- 2. durch facheinschlägige Zusatzausbildungen und eine mindestens sechsjährige fachlich einschlägige Tätigkeit in der Modellfunktion „Infrastruktur Assistenzdienst“, Gehaltsband 1 bis Gehaltsband 3, oder gleichwertige fachlich einschlägige Berufserfahrungsjahre.
 
 ## § 15
 <!-- {"label":"§ 15","id":"LBG40022154","since":"2020-01-01"} -->
@@ -256,11 +256,11 @@ Voraussetzung für die Einreihung in die Modellfunktion „Pädagoginnen bzw. P�
 Voraussetzung für die Einreihung in die Modellfunktion „Calltaker“ ist ein Qualifikationsnachweis gemäß § 17 Z 1 oder 2 Sanitätergesetz - SanG, BGBl. I Nr. 30/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023.
 
 ## § 25b
-<!-- {"label":"§ 25b","id":"LBG40026150","since":"2024-01-01","amended_by":"LGBl. Nr. 5/2024"} -->
+<!-- {"label":"§ 25b","id":"LBG40027022","since":"2024-10-05","amended_by":"LGBl. Nr. 63/2024"} -->
 
 **§ 25b**
 **Disponentin bzw. Disponent**
-Voraussetzung für die Einreihung in die Modellfunktion „Disponentin bzw. Disponent“ ist ein Qualifikationsnachweis gemäß § 17 Z 1 oder 2 Sanitätergesetz - SanG, BGBl. I Nr. 30/2002, in der Fassung des Bundesgeetzes BGBl. I Nr. 69/2023, und eine mindestens einjährige Verwendung in der Modellfunktion „LSZ Calltaker“.
+Voraussetzung für die Einreihung in die Modellfunktion „Disponentin bzw. Disponent“ ist ein Qualifikationsnachweis gemäß § 17 Z 1 oder 2 Sanitätergesetz - SanG, BGBl. I Nr. 30/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023, und eine mindestens einjährige Verwendung in der Modellfunktion „LSZ Calltaker“.
 
 ## § 25c
 <!-- {"label":"§ 25c","id":"LBG40026151","since":"2024-01-01","amended_by":"LGBl. Nr. 5/2024"} -->
@@ -270,7 +270,7 @@ Voraussetzung für die Einreihung in die Modellfunktion „Disponentin bzw. Disp
 Voraussetzung für die Einreihung in die Modellfunktion „Emergency Communication Nurse“ ist ein Qualifikationsnachweis gem. §§ 28 bis 31 Gesundheits- und Krankenpflegegesetz - GuKG, BGBl. I Nr. 108/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2023.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40026148","since":"2024-01-01","amended_by":"LGBl. Nr. 5/2024"} -->
+<!-- {"label":"§ 26","id":"LBG40027023","since":"2024-10-05","amended_by":"LGBl. Nr. 63/2024"} -->
 
 **10. Abschnitt**
 **Schlussbestimmungen**
@@ -279,3 +279,4 @@ Voraussetzung für die Einreihung in die Modellfunktion „Emergency Communicati
 (1) Diese Verordnung tritt mit 1. Jänner 2020 in Kraft.
 (2) §§ 2, 4, 7 Abs. 1, § 12 Abs. 1, § 18 Abs. 2, § 19 Abs. 2, § 20 Abs. 2, §§ 21, 22 und 23 in der Fassung der Verordnung LGBl. Nr. 41/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (3) Der 9a. Abschnitt samt Abschnittsüberschrift sowie §§ 25a bis 25c in der Fassung der Verordnung LGBl. Nr. 5/2024 treten mit 1. Jänner 2024 in Kraft.
+(4) § 14 Abs. 2 und § 25b in der Fassung der Verordnung LGBl. Nr. 63/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
