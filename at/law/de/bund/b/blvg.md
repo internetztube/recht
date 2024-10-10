@@ -127,10 +127,10 @@ sind Unterrichtsstunden, die stundenplanmäßig um oder nach 18.45 Uhr beginnen,
 vorgesehen ist, hat der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport unter Bedachtnahme auf die Inanspruchnahme des Lehrers bei diesen Lehrveranstaltungen das Ausmaß der Anrechnung auf die Lehrverpflichtung allgemein durch Verordnung oder im Einzelfall zu bestimmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40197101","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 7","id":"NOR40265297","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 § 7. (1) Der zuständige Bundesminister hat für Unterrichtsgegenstände, die
-- 1. vom § 2 nicht erfaßt sind oder
+- 1. vom § 2 nicht erfasst sind oder
 - 2. neu eingeführt werden,
 das Ausmaß der Lehrverpflichtung durch Verordnung festzusetzen. Maßgebend hiefür ist die Belastung des Lehrers im Vergleich zur Belastung mit den im § 2 Abs. 1 genannten Unterrichtsgegenständen.
 (2) Bei Verordnungen gemäß Abs. 1 kann von einer Kundmachung im Bundesgesetzblatt abgesehen werden, wenn Unterrichtsgegenstände
@@ -280,7 +280,7 @@ erbracht werden, in die Lehrverpflichtung eingerechnet werden, hat der zuständi
 (3) Zeiten einer Ermäßigung der Lehrverpflichtung nach § 8 Abs. 8 in der bis zum 30. Juni 1997 geltenden Fassung sind auf die Höchstdauer der Herabsetzung der Wochendienstzeit nach § 50a Abs. 3 BDG 1979 nicht anzurechnen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40229438","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 15","id":"NOR40265298","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 § 15. (1) Dieses Bundesgesetz tritt mit 1. September 1964 in Kraft.
 (2) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
@@ -357,6 +357,9 @@ mit 1. September 1996.
 (34) In der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, treten in Kraft:
 - 1. § 6, § 9 Abs. 3 und § 10 Abs. 10 mit 29. Jänner 2020,
 - 2. § 2 Abs. 10 und § 3 Abs. 7 mit 1. September 2020.
+(35) In der Fassung der Dienstrechts-Novelle 2024, BGBl. I Nr. 143/2024, treten in Kraft:
+- 1. § 3 Abs. 6 mit 1. September 2024;
+- 2. § 7 Abs. 1 mit dem der Kundmachung folgenden Tag.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12108344","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
