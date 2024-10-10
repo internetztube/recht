@@ -80,7 +80,7 @@ Die Partieführer sind durch die Bundesministerin oder den Bundesminister für L
 (5) Die Zuständigkeit der Universitäten und der Universitäten für Künste zur weisungsfreien (autonomen) Besorgung der Dienstrechtsangelegenheiten ihrer Vertragsbediensteten bleibt durch die Abs. 1 bis 4 unberührt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40202231","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40265654","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Aufnahme**
 § 3. (1) Als Vertragsbedienstete dürfen nur Personen aufgenommen werden, bei denen nachstehende Voraussetzungen zutreffen:
@@ -96,6 +96,8 @@ Die Partieführer sind durch die Bundesministerin oder den Bundesminister für L
 (4) Die Personalstelle hat vor jeder Neuaufnahme unverzüglich eine Strafregisterauskunft gemäß § 9 des Strafregistergesetzes 1968, BGBl. Nr. 277, einzuholen und schriftlich dokumentiert zu verarbeiten. Soll die Verwendung an einer Einrichtung zur Betreuung, Erziehung oder Unterrichtung von Kindern und Jugendlichen erfolgen, hat die Personalstelle zusätzlich eine Auskunft gemäß § 9a Strafregistergesetz 1968 einzuholen und schriftlich dokumentiert zu verarbeiten sowie umgehend eine Abfrage und schriftlich dokumentierte Verarbeitung von Vorwarnungen nach Art. 56a der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt berichtigt durch ABl. Nr. L 305 vom 24.10.2014 S. 115, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, im Binnenmarkt-Informationssystem (IMI) vorzunehmen.
 (5) Strafregisterauskünfte gemäß Abs. 4 sind nach ihrer Überprüfung von der Personalstelle unverzüglich zu löschen.
 (6) Die Abs. 4 und 5 gelten abweichend von § 1 für alle Neuaufnahmen in den Bundesdienst.
+(7) Bei der Verwendung einer neu in den Dienst aufzunehmenden Person an einer Einrichtung zur Betreuung, Erziehung oder Unterrichtung von Kindern und Jugendlichen hat diese Person vor dem erstmaligen Dienstantritt eine Sicherheitserklärung hinsichtlich ihres einwandfreien Leumunds wahrheitsgemäß auszufüllen und zu unterfertigen. Durch diese Sicherheitserklärung soll neben den Maßnahmen gemäß Abs. 4 die Eignung der in den Dienst neu aufzunehmenden Person an einer Einrichtung zur Betreuung, Erziehung oder Unterrichtung von Kindern und Jugendlichen sichergestellt werden. Auf die Rechtsfolgen des § 34 Abs. 2 lit. a ist gesondert hinzuweisen.
+(8) Die für den Personalvollzug zuständige Bundesministerin oder der für den Personalvollzug zuständige Bundesminister hat Vorgaben hinsichtlich eines Musters zur Sicherheitserklärung mit Verordnung zu erlassen.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40033160","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
@@ -167,7 +169,7 @@ eingegangen wurde, gilt eine befristete Fortsetzung des Dienstverhältnisses nic
 (5) Die Abs. 1 bis 4 sind abweichend vom § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
 
 ## § 4b
-<!-- {"label":"§ 4b","id":"NOR40230186","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 4b","id":"NOR40265655","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Personalverzeichnis**
 § 4b. (1) Jede Personalstelle hat über alle ihr angehörenden Vertragsbediensteten ein aktuelles Personalverzeichnis zu führen, welches mit dem Personalverzeichnis für Beamtinnen und Beamte zusammengefasst und den der Personalstelle angehörenden Vertragsbediensteten in elektronischer Form zur Einsicht zur Verfügung zu stellen ist. Aus Gründen der Übersichtlichkeit können für Teilbereiche getrennte Personalverzeichnisse geführt werden.
@@ -179,15 +181,15 @@ eingegangen wurde, gilt eine befristete Fortsetzung des Dienstverhältnisses nic
 - 4. Tag der Wirksamkeit der Aufnahme in die Entlohnungsgruppe (oder, sofern dies in Betracht kommt, die Bewertungsgruppe), der die oder der Vertragsbedienstete angehört,
 - 5. Entlohnungsstufe und Tag der Vorrückung in die nächsthöhere Entlohnungsstufe,
 - 6. Dienststelle der oder des Vertragsbediensteten.
-Z 6 ist auf jene Dienststellen im Bereich des Bundesministeriums für Landesverteidigung nicht anzuwenden, durch deren Anführung im Personalverzeichnis militärische Geheimnisse verletzt werden könnten.
+(4) Abs. 1 bis 3 sind auf Vertragsbedienstete jener Dienststellen im Bereich des Bundesministeriums für Inneres und des Bundesministeriums für Landesverteidigung nicht anzuwenden, die mit Aufgaben des Staatsschutzes oder Nachrichtendienstes befasst sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40251039","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
+<!-- {"label":"§ 5","id":"NOR40265656","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Allgemeine Dienstpflichten und Pflichtenangelobung**
 § 5. (1) § 43, § 43a, § 45a, § 45b, § 46 Abs. 1 bis 4 und Abs. 6, § 47, § 53, § 53a, § 54 Abs. 1, 2 und 4 und die §§ 55 bis 59 BDG 1979, BGBl. Nr. 333, sind anzuwenden. Bei der Anwendung des § 56 Abs. 4 BDG 1979 tritt in Z 1 an die Stelle einer Herabsetzung nach § 50f BDG 1979 eine Wiedereingliederungsteilzeit nach § 20c und in Z 3 an die Stelle eines Karenzurlaubes nach § 75c BDG 1979 ein Karenzurlaub nach § 29e.
 (2) Die für bestimmte Verwaltungszweige erlassenen Sondervorschriften binden auch die dort verwendeten Vertragsbediensteten.
-(3) Der Vertragsbedienstete hat beim Dienstantritt durch Handschlag zu geloben, die Gesetze der Republik Österreich zu befolgen und alle mit seinem Dienst verbundenen Pflichten treu und gewissenhaft zu erfüllen.
+(3) Der Vertragsbedienstete hat beim Dienstantritt zu geloben, die Gesetze der Republik Österreich zu befolgen und alle mit seinem Dienst verbundenen Pflichten treu und gewissenhaft zu erfüllen.
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR12116805","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
@@ -669,7 +671,7 @@ worden ist.
 § 25a. Erleidet eine Vertragsbedienstete oder ein Vertragsbediensteter einen Dienstunfall gemäß § 90 Abs. 1 des Beamten-Kranken- und Unfallversicherungsgesetzes – B-KUVG, BGBl. Nr. 200/1967, oder einen Arbeitsunfall gemäß § 175 Abs. 1 ASVG in unmittelbarer Ausübung ihrer oder seiner dienstlichen Pflichten, bestehen Ansprüche auf besondere Hilfeleistungen nach Maßgabe der Bestimmungen der §§ 23a bis 23f GehG.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40230339","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 26","id":"NOR40265662","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Besoldungsdienstalter**
 § 26. (1) Das Besoldungsdienstalter umfasst die Dauer der im Dienstverhältnis verbrachten für die Vorrückung wirksamen Zeiten zuzüglich der Dauer der anrechenbaren Vordienstzeiten, soweit die Dauer all dieser Zeiten das Ausmaß eines allfälligen Vorbildungsausgleichs übersteigt.
@@ -702,7 +704,7 @@ Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll f�
 - 1. bis zum Ablauf von sechs Monaten nach dem Tag der Mitteilung über die Feststellung der anrechenbaren Vordienstzeiten beim Dienstgeber schriftlich geltend zu machen und
 - 2. bis zum Ablauf von sechs Monaten nach dem Tag der Geltendmachung nach Z 1 gerichtlich geltend zu machen,
 widrigenfalls diese Vordienstzeiten nicht zu berücksichtigen sind. Die Berichtigung einer unrichtigen Anrechnung durch den Dienstgeber ist nur bis zum Ablauf der Frist nach Z 1 zulässig und hat durch erneute Mitteilung und Hinweisung zu erfolgen. Offenkundige Schreib- und Rechenfehler sind stets berichtigbar.
-(7) Vordienstzeiten sind jedenfalls anzurechnen, wenn sie bereits im unmittelbar vorangegangenen Bundesdienstverhältnis angerechnet worden sind. Wurde beim unmittelbar vorangegangenen Bundesdienstverhältnis das Besoldungsdienstalter infolge einer Überleitung nach den Bestimmungen des § 94a pauschal bemessen, so unterbleibt eine Ermittlung und die Einstufung hat auf Grundlage des bisherigen pauschal bemessenen Besoldungsdienstalters zu erfolgen.
+(7) Vordienstzeiten sind jedenfalls gemäß Abs. 2 Z 1a oder gemäß Abs. 3 anzurechnen, wenn sie bereits im unmittelbar vorangegangenen Bundes- oder Landesdienstverhältnis gemäß Abs. 2 Z 1a oder gemäß Abs. 3 angerechnet worden sind. Wurde beim unmittelbar vorangegangenen Bundesdienstverhältnis das Besoldungsdienstalter infolge einer Überleitung nach den Bestimmungen des § 94a pauschal bemessen, so unterbleibt eine Ermittlung und die Einstufung hat auf Grundlage des bisherigen pauschal bemessenen Besoldungsdienstalters zu erfolgen.
 (8) Die mehrfache Anrechnung ein und desselben Zeitraumes ist nicht zulässig.
 
 ## § 27
@@ -736,7 +738,7 @@ widrigenfalls diese Vordienstzeiten nicht zu berücksichtigen sind. Die Berichti
 (3) Der blinde Vertragsbedienstete hat jedenfalls Anspruch auf Erhöhung des Urlaubsausmaßes um 40 Stunden.
 
 ## § 27c
-<!-- {"label":"§ 27c","id":"NOR40145412","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 27c","id":"NOR40265663","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Änderung des Urlaubsausmaßes**
 § 27c. (1) Das in den §§ 27a und 27b ausgedrückte Urlaubsausmaß ändert sich entsprechend, wenn die oder der Vertragsbedienstete
@@ -744,7 +746,7 @@ widrigenfalls diese Vordienstzeiten nicht zu berücksichtigen sind. Die Berichti
 - 2. eine Dienstfreistellung gemäß § 29g, § 29i in Verbindung mit § 17 Abs. 1 BDG 1979 oder § 29j Abs. 3 in Anspruch nimmt.
 (2) Anlässlich jeder Verfügung einer Änderung des Beschäftigungsausmaßes im Sinne des Abs. 1 und des § 27a Abs. 4 ist das gemäß §§ 27a und 27b ausgedrückte Urlaubsausmaß für das jeweilige Kalenderjahr entsprechend dem über das gesamte Kalenderjahr gemessenen durchschnittlichen Beschäftigungsausmaß neu zu berechnen. Nicht verfallene Ansprüche auf Erholungsurlaub aus vorangegangenen Kalenderjahren bleiben davon unberührt.
 (3) Fallen in ein Kalenderjahr Zeiten
-- 1. eines Karenzurlaubs, einer Außerdienststellung gemäß § 29h, § 29i in Verbindung mit § 17 Abs. 3 und 4 BDG 1979 oder § 29i in Verbindung mit § 19 BDG 1979, einer Dienstfreistellung gemäß § 20a, § 29j Abs. 1 oder 2 oder § 29k,
+- 1. eines Karenzurlaubs, einer Außerdienststellung gemäß § 29h, § 29i in Verbindung mit § 17 Abs. 3 und 4 BDG 1979 oder § 29i in Verbindung mit § 19 BDG 1979, einer Dienstfreistellung gemäß § 20a, § 29j Abs. 1 oder 2, § 29k oder § 29p,
 - 2. einer Karenz nach dem MSchG oder nach dem VKG oder
 - 3. einer ungerechtfertigten Abwesenheit vom Dienst,
 so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in dem Ausmaß, das dem um die Dauer dieser Zeiten verkürzten Kalenderjahr entspricht. In den Fällen der Z 1 tritt die Aliquotierung bereits ab dem Zeitpunkt der jeweiligen Verfügung und im Fall der Z 2 ab Antritt ein.
@@ -1021,11 +1023,11 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 (2) Sicherheitsvertrauenspersonen und Vertragsbedienstete, die als Sicherheitsfachkräfte, Arbeitsmedizinerinnen oder Arbeitsmediziner oder als deren Fach- oder Hilfspersonal oder als arbeitsmedizinischer Fachdienst beschäftigt sind, dürfen wegen der Ausübung dieser Tätigkeit im Zusammenhang mit ihrem Dienstverhältnis weder benachteiligt, insbesondere nicht bei der dienstlichen Verwendung und dem beruflichen Aufstieg, noch aus diesem Grunde gekündigt oder entlassen werden.
 
 ## § 29m
-<!-- {"label":"§ 29m","id":"NOR40249704","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 29m","id":"NOR40265664","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Sonstige Rechte**
 § 29m. (1) Die oder der Vertragsbedienstete, die oder der eine zulässige Nebenbeschäftigung gemäß § 56 BDG 1979 in Verbindung mit § 5 Abs. 1 ausübt oder eine Telearbeit nach § 5c, eine Herabsetzung der regelmäßigen Wochendienstzeit zur Betreuung eines Kindes nach § 50b BDG 1979 in Verbindung mit § 20, eine Pflegeteilzeit nach § 50e BDG 1979 in Verbindung mit § 20, einen Frühkarenzurlaub nach § 29o oder eine Pflegefreistellung nach § 29f beantragt oder in Anspruch nimmt, darf deswegen durch die Vertreterin oder den Vertreter des Dienstgebers nicht benachteiligt werden.
-(2) Die oder der Vertragsbedienstete, die oder der eines der in Abs. 1 aufgezählten Rechte geltend macht, darf als Reaktion darauf nicht benachteiligt werden. Dasselbe gilt für das Recht auf Zurverfügungstellung von Informationen zum Dienstverhältnis nach § 4 Abs. 2 oder 8.
+(2) Die oder der Vertragsbedienstete, die oder der eines der in Abs. 1 aufgezählten Rechte geltend macht, darf als Reaktion darauf nicht benachteiligt werden. Dasselbe gilt für das Recht auf Zurverfügungstellung von Informationen zum Dienstverhältnis nach § 4 Abs. 2 oder 8 und die gebührenden Bezüge.
 
 ## § 29n
 <!-- {"label":"§ 29n","id":"NOR40109009","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
@@ -1045,6 +1047,14 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 (6) Die Zeit des Frühkarenzurlaubs ist in dienst- und besoldungsrechtlicher Hinsicht wie eine Karenz nach dem VKG zu behandeln.
 (7) Die Inanspruchnahme eines Frühkarenzurlaubs durch eine Person für dasselbe Kind (dieselben Kinder) ist nur einmal zulässig.
 (8) Die Abs. 1 bis 7 sind abweichend von § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
+
+## § 29p
+<!-- {"label":"§ 29p","id":"NOR40265667","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+
+**Dienstfreistellung zur Begleitung von Kindern bei Rehabilitationsaufenthalt**
+§ 29p. (1) Die oder der Vertragsbedienstete, deren oder dessen Kind, Wahl- oder Pflegekind oder leibliches Kind der Ehegattin bzw. des Ehegatten oder der eingetragenen Partnerin bzw. des eingetragenen Partners oder der Lebensgefährtin bzw. des Lebensgefährten, welches das 14. Lebensjahr noch nicht vollendet hat und dem vom zuständigen Träger der Sozialversicherung oder vom Land im Rahmen der Behindertenhilfe ein stationärer Aufenthalt im Rahmen einer Rehabilitationseinrichtung bewilligt wurde, hat für höchstens vier Wochen pro Kalenderjahr zum Zweck der notwendigen Begleitung des Kindes Anspruch auf Dienstfreistellung gegen Entfall der Bezüge.
+(2) Eine gleichzeitige Inanspruchnahme der Dienstfreistellung durch beide Elternteile ist nicht zulässig, es sei denn, dass die Teilnahme beider Elternteile therapeutisch notwendig ist. Im Fall der gleichzeitigen Inanspruchnahme der Dienstfreistellung darf deren Dauer insgesamt höchstens vier Wochen betragen. Die Dienstfreistellung kann zwischen den Betreuungspersonen geteilt werden, wobei ein Teil mindestens eine Woche zu betragen hat. Die Inanspruchnahme einer Pflegefreistellung nach § 29f im Zusammenhang mit einer Dienstfreistellung nach Abs. 1 ist für diesen Anlassfall nicht zulässig.
+(3) Die oder der Vertragsbedienstete, die oder der eine Dienstfreistellung gemäß Abs. 1 in Anspruch nehmen will, hat die Bewilligung der Rehabilitation durch den Träger der Sozialversicherung oder das Land spätestens eine Woche nach deren Zugang der Personalstelle unter Bekanntgabe des Beginns und der Dauer der Rehabilitation vorzulegen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40212494","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
@@ -1077,7 +1087,7 @@ nicht zu berücksichtigen.
 (8) Beabsichtigt die oder der Vertragsbedienstete im Zusammenhang mit dem Enden des Dienstverhältnisses zeitnah die Inanspruchnahme einer Pensionsleistung aus der gesetzlichen Pensionsversicherung aus den Versicherungsfällen des Alters oder der geminderten Arbeitsfähigkeit oder bezieht die oder der Vertragsbedienstete bereits eine solche Pensionsleistung, hat sie oder er dem Dienstgeber anlässlich des Endens des Dienstverhältnisses die beabsichtigte Inanspruchnahme oder den Bezug und die Art der Pensionsleistung bekannt zu geben.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40185710","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 30a","id":"NOR40265665","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Folgebeschäftigungen**
 § 30a. (1) Der oder dem Vertragsbediensteten ist es nach Beendigung des Dienstverhältnisses für die Dauer von sechs Monaten untersagt, für einen Rechtsträger,
@@ -1090,6 +1100,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 - 3. der Dienstgeber oder einer seiner Vertreterinnen oder Vertreter durch schuldhaftes Verhalten der oder dem Vertragsbediensteten begründeten Anlass zur vorzeitigen Auflösung oder zur Kündigung des Dienstverhältnisses gegeben hat,
 - 4. der Dienstgeber das Dienstverhältnis löst, sofern keiner der in § 32 Abs. 2 Z 1, 3 und 4, sowie 6 bis 8 oder § 34 Abs. 2 aufgezählten Gründe vorliegt, oder
 - 5. das Dienstverhältnis gemäß § 30 Abs. 1 Z 8 endet.
+(3) Die oder der Vertragsbedienstete ist im Zuge der Beendigung des Dienstverhältnisses über die Inhalte der Abs. 1 und 2 schriftlich und nachweislich zu unterrichten.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12094513","since":"1961-07-01","amended_by":"BGBl. Nr. 165/1961"} -->
@@ -1208,7 +1219,7 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 (4) Auf Sonderverträge, die anläßlich der Betrauung mit einer Leitungsfunktion befristet abgeschlossen werden, ist § 4 Abs. 4 nicht anzuwenden.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR40249707","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 36a","id":"NOR40265666","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Abschnitt Ia**
 **Verwaltungspraktikum**
@@ -1223,7 +1234,7 @@ Durch das Eingehen dieses Ausbildungsverhältnisses wird kein Dienstverhältnis 
 - 3. Abschluss einer mittleren Schule oder Lehrabschluss nach dem BAG oder
 - 4. beendete Schulpflicht.
 (2) Das Verwaltungspraktikum umfasst eine Einführung in die einschlägige Verwaltungstätigkeit, nach Möglichkeit eine ergänzende kursmäßige Ausbildung sowie die praktische Erprobung auf mindestens einem Arbeitsplatz während eines Kurzpraktikums und nach Möglichkeit auf mindestens zwei Arbeitsplätzen während einer Vorbereitungsausbildung. Während einer Vorbereitungsausbildung kann die Verwaltungspraktikantin oder der Verwaltungspraktikant der Grundausbildung gemäß § 67 zugewiesen werden. Ein Kurzpraktikum endet spätestens nach einer durchgehenden Zeitspanne von höchstens drei Monaten und kann nach einer Wartefrist von mindestens neun Monaten erneut begründet werden. Eine Vorbereitungsausbildung endet hingegen nach einer Gesamtdauer von höchstens zwölf Monaten, wobei früher zurückgelegte Zeiten einer Vorbereitungsausbildung auf die Gesamtdauer anzurechnen sind.
-(3) Auf Verwaltungspraktikanten ist, soweit in diesem Abschnitt nicht anderes bestimmt ist, der Abschnitt I mit Ausnahme von § 4 Abs. 4, §§ 6 bis 6b, § 7a, §§ 8a bis 15a, § 17, § 19, § 20, soweit er sich auf die §§ 49 bis 50e BDG 1979 bezieht, §§ 20a bis 20c, § 21 Abs. 2, §§ 22 bis 23, § 24 Abs. 2, 3 und 9, § 24a, §§ 25 bis 27, § 27a Abs. 1 bis 4, § 27b, § 27c, § 27e Abs. 2 und 4, § 27f, § 28b Abs. 1 bis 3 und 5 bis 8, §§ 29 bis 29k, § 29o, § 30, §§ 32 bis 33a und § 36 anzuwenden. §§ 18 und 21 Abs. 1 sind mit der Maßgabe anzuwenden, dass an die Stelle des Monatsentgelts der Ausbildungsbeitrag tritt. § 5c Abs. 6 sowie § 20 sind mit der Maßgabe anzuwenden, dass an die Stelle der Wochendienstzeit das Wochenstundenausmaß tritt; in Abschnitt I tritt an die Stelle von Teil(zeit)beschäftigung das herabgesetzte Wochenstundenausmaß.
+(3) Auf Verwaltungspraktikanten ist, soweit in diesem Abschnitt nicht anderes bestimmt ist, der Abschnitt I mit Ausnahme von § 4 Abs. 4, §§ 6 bis 6b, § 7a, §§ 8a bis 15a, § 17, § 19, § 20, soweit er sich auf die §§ 49 bis 50e BDG 1979 bezieht, §§ 20a bis 20c, § 21 Abs. 2, §§ 22 bis 23, § 24 Abs. 2, 3 und 9, § 24a, §§ 25 bis 27, § 27a Abs. 1 bis 4, § 27b, § 27c, § 27e Abs. 2 und 4, § 27f, § 28b Abs. 1 bis 3 und 5 bis 8, §§ 29 bis 29k, § 29o, § 29p, § 30, §§ 32 bis 33a und § 36 anzuwenden. §§ 18 und 21 Abs. 1 sind mit der Maßgabe anzuwenden, dass an die Stelle des Monatsentgelts der Ausbildungsbeitrag tritt. § 5c Abs. 6 sowie § 20 sind mit der Maßgabe anzuwenden, dass an die Stelle der Wochendienstzeit das Wochenstundenausmaß tritt; in Abschnitt I tritt an die Stelle von Teil(zeit)beschäftigung das herabgesetzte Wochenstundenausmaß.
 (4) Mit einer Verwaltungspraktikantin oder einem Verwaltungspraktikanten kann ein herabgesetztes Wochenstundenausmaß vereinbart werden, das mindestens 20 Stunden zu betragen hat. Das Ausmaß und die Lage der Stundenanzahl sind zu Beginn des Verwaltungspraktikums zu vereinbaren. Durch ein herabgesetztes Wochenstundenausmaß wird die höchstzulässige Gesamtdauer eines Verwaltungspraktikums gemäß Abs. 2 nicht verlängert.
 
 ## § 36b
@@ -1316,7 +1327,7 @@ Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Ü
 (2) Ist eine Planstelle unvorhergesehen frei geworden und ist sie so rasch zu besetzen, dass zuvor ein Ausschreibungs- und Bewerbungsverfahren nicht mehr durchführbar ist, kann sie bis zum Ende des laufenden Unterrichtsjahres auch ohne Durchführung eines solchen Verfahrens besetzt werden. Solche Vertragslehrpersonen dürfen jedoch über das Ende des laufenden Unterrichtsjahres hinaus nur aufgrund des Ergebnisses eines Ausschreibungs- und Bewerbungsverfahrens gemäß Abs. 1 verwendet werden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40249762","since":"2023-09-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 38","id":"NOR40265670","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Zuordnung**
 § 38. (1) Für Vertragsbedienstete im Pädagogischen Dienst (Vertragslehrpersonen) ist die Entlohnungsgruppe pd vorgesehen.
@@ -1354,7 +1365,7 @@ Bei einer Verwendung in der Berufsbildung ist die ergänzende pädagogisch-didak
 (11) Solange geeignete Personen, die die für ihre Verwendung gemäß Abs. 2 vorgeschriebenen Zuordnungsvoraussetzungen erfüllen, trotz Ausschreibung der Planstelle nicht gefunden werden, dürfen auch Personen aufgenommen werden, die den Nachweis der Zuordnungsvoraussetzungen nicht zur Gänze erbringen, wenn zu erwarten ist, dass sie die Zuordnungsvoraussetzungen erfüllen werden.
 (11a) Solange trotz Ausschreibung der Planstelle geeignete Personen, die die für ihre Verwendung vorgeschriebenen Zuordnungsvoraussetzungen erfüllen, nicht gefunden werden, dürfen Personen mittels Sondervertrag gemäß § 36 aufgenommen werden, wobei das sondervertraglich festgelegte Monatsentgelt das bei einer Einstufung in die Entlohnungsgruppe pd vorgesehene Entgelt um bis zu 30% unterschreiten kann.
 (12) Zusätzlich zu den Erfordernissen gemäß Abs. 2 bis 3a, Abs. 7 sowie Abs. 10 bis 11a hat eine Bewerberin oder ein Bewerber, deren oder dessen Dienstverhältnis mit dem Schuljahr beginnen soll, als Voraussetzung für das Wirksamwerden des Dienstvertrages den Besuch der Lehrveranstaltungen der Pädagogischen Hochschulen zur Einführung in die Strukturen und Rechtsgrundlagen des Schulwesens und die Methoden zur Durchführung und Auswertung von Unterricht nachzuweisen. Diese Verpflichtung umfasst für
-- 1. Bewerberinnen und Bewerber mit einem abgeschlossenen Lehramtsstudium oder einem abgeschlossenen polyvalenten Studium mindestens mit Bachelor-Niveau den Besuch einer fünftägigen Lehrveranstaltung,
+- 1. Bewerberinnen und Bewerber mit einem abgeschlossenen Lehramtsstudium oder einem abgeschlossenen polyvalenten Studium mindestens mit Bachelor-Niveau oder die mindestens 120 ECTS-Anrechnungspunkte eines Lehramtsstudiums erworben haben den Besuch einer fünftägigen Lehrveranstaltung,
 - 2. für alle übrigen Bewerberinnen und Bewerber den Besuch einer zehntägigen Lehrveranstaltung.
 Hat eine Bewerberin oder ein Bewerber diese Lehrveranstaltungen noch nicht besucht, und werden diese unmittelbar vor dem Beginn des Unterrichtsjahres absolviert, beginnt das Dienstverhältnis anstatt mit Beginn des Schuljahres bereits mit dem ersten Tag der zu besuchenden Lehrveranstaltung. Beginnt das Dienstverhältnis einer Vertragslehrperson im laufenden Unterrichtsjahr, so sind die Lehrveranstaltungen nach Zuweisung durch den Dienstgeber ehestmöglich nachzuholen. Gleiches gilt, wenn die Teilnahme an den Lehrveranstaltungen aus durch die Vertragslehrperson unverschuldeten Gründen nicht möglich war. Für die Teilnahme an den Lehrveranstaltungen besteht kein Anspruch auf Leistungen nach der Reisegebührenvorschrift 1955.
 (13) Die Verpflichtung gemäß Abs. 12 gilt nicht für Bewerberinnen und Bewerber, die eine mindestens einjährige Lehrpraxis im Ausmaß einer Vollbeschäftigung oder einer Teilbeschäftigung von mindestens 25% an einer Schule oder mehreren Schulen, deren Schulart im Schulorganisationsgesetz – SchOG, BGBl. Nr. 242/1962, im Bundessportakademiengesetz, BGBl. Nr. 140/1974, oder im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, geregelt ist, oder einer vergleichbaren Schule in einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, der Türkischen Republik oder der Schweizerischen Eidgenossenschaft aufweisen.
@@ -1477,10 +1488,10 @@ auf die Unterrichtsverpflichtung anzurechnen.
 - 4. Die Aufsichtsführung an Tagesschulheimen, offenen Studiersälen und ähnlichen Einrichtungen ist für je zwei tatsächlich gehaltene Stunden als 1,26 Wochenstunden auf die Unterrichtsverpflichtung anzurechnen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40212497","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 41","id":"NOR40265675","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Verwendung, Dienstzuteilung und Mitverwendung**
-§ 41. (1) Voraussetzung für den Einsatz in allgemein bildenden Unterrichtsgegenständen in der Sekundarstufe 2 ist der Abschluss des Masterstudiums gemäß § 38 Abs. 2 Z 2 oder § 38 Abs. 3 Z 1 lit. b oder § 38 Abs. 3a Z 3.
+§ 41. (1) Voraussetzung für den Einsatz in allgemein bildenden Unterrichtsgegenständen in der Sekundarstufe 2 ist der Abschluss des Masterstudiums gemäß § 38 Abs. 2 Z 2 oder § 38 Abs. 3 Z 1 oder § 38 Abs. 3a Z 1.
 (2) Die Vertragslehrperson kann aus wichtigen dienstlichen Gründen vorübergehend auch zur Erteilung des Unterrichtes in Unterrichtsgegenständen verhalten werden, für die sie nicht lehrbefähigt ist, wobei dies bei einem ein Semester übersteigenden Zeitraum der Zustimmung der Vertragslehrperson bedarf.
 (3) Als andere Dienststelle im Sinne des § 6a Abs. 1 kommt auch eine Privatschule oder eine öffentliche oder private Pädagogische Hochschule, eine in der Verwaltung eines anderen gesetzlichen Schulerhalters stehende Schule oder eine Dienststelle der Bundes- oder Landesverwaltung in Betracht.
 (4) Die Vertragslehrperson kann aus wichtigen dienstlichen Gründen im Auftrag der Personalstelle auch an einer anderen Schule oder an einer Pädagogischen Hochschule verwendet werden (Mitverwendung), wobei dies bei einem ein Schuljahr übersteigenden Zeitraum der Zustimmung der Vertragslehrperson bedarf.
@@ -1491,10 +1502,10 @@ auf die Unterrichtsverpflichtung anzurechnen.
 (5) Die Vertragslehrperson unterliegt für die Dauer einer Verwendung gemäß Abs. 3, soweit sie nicht in der Ausübung des Lehramtes besteht, den für die Bediensteten dieser Dienststelle geltenden Bestimmungen über die dienstliche Tätigkeit, die Pflichten, die Feiertagsruhe und den Urlaub.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40251040","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
+<!-- {"label":"§ 41a","id":"NOR40265676","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Amtsverschwiegenheit, Meldepflichten, Nebenbeschäftigung**
-§ 41a. (1) Auf Lehrpersonen, die Privatschulen zur Dienstleistung zugewiesen sind, ist § 46 Abs. 1 bis 4 und 6 BDG 1979 mit der Maßgabe anzuwenden, dass sie auch über Tatsachen, deren Geheimhaltung im Interesse der Privatschule geboten ist, Stillschweigen zu bewahren haben. Eine Meldung gemäß § 5 des Gesetzes über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung – BAKG, BGBl. I Nr. 72/2009, oder eine Hinweisgebung gemäß § 6 des HinweisgeberInnenschutzgesetzes – HSchG, BGBl. I Nr. 6/2023, an die gemäß § 12 HSchG zuständige interne Stelle oder an die gemäß § 15 Abs. 1 und 3 HSchG zuständige externe Stelle oder gemäß § 14 Abs. 2 HSchG stellt keine Verletzung der Geheimhaltungsverpflichtung gemäß dem ersten Satz dar.
+§ 41a. (1) Auf Lehrpersonen, die Privatschulen zur Dienstleistung zugewiesen sind, ist § 46 Abs. 1 bis 4 und 6 BDG 1979 mit der Maßgabe anzuwenden, dass sie auch über Tatsachen, deren Geheimhaltung im Interesse der Privatschule geboten ist, Stillschweigen zu bewahren haben. Eine Meldung gemäß § 5 Abs. 3 des Gesetzes über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung – BAKG, BGBl. I Nr. 72/2009, oder eine Hinweisgebung gemäß § 6 des HinweisgeberInnenschutzgesetzes – HSchG, BGBl. I Nr. 6/2023, an die gemäß § 12 HSchG zuständige interne Stelle oder an die gemäß § 15 Abs. 1 und 3 HSchG zuständige externe Stelle oder gemäß § 14 Abs. 2 HSchG stellt keine Verletzung der Geheimhaltungsverpflichtung gemäß dem ersten Satz dar.
 (2) Die während der Hauptferien beurlaubte Vertragslehrperson hat für ihre Erreichbarkeit angemessene Vorsorge zu treffen. Eine Vertragslehrperson in der Funktion Schulleitung hat diese Vorsorge auch für die Zeit der Weihnachts-, Semester- und Osterferien zu treffen. Die gerechtfertigt vom Dienst abwesende Vertragslehrperson hat die Aufenthaltnahme außerhalb des Wohnsitzes der unmittelbar vorgesetzten Dienststelle zu melden.
 (3) § 56 BDG 1979 ist auf Vertragslehrpersonen mit der Maßgabe anzuwenden, dass der Betrieb einer Privatschule oder einer Privatlehr- und Erziehungsanstalt sowie die Erteilung des Privatunterrichtes an Schülerinnen oder Schüler der eigenen Schule und die Aufnahme solcher Schüler in Kost und Quartier der vorhergehenden Genehmigung der Personalstelle bedarf.
 
@@ -1543,7 +1554,7 @@ an Dienstleistung entfallen.
 § 43. Vertragslehrpersonen führen die Verwendungsbezeichnung Professorin oder Professor.
 
 ## § 43a
-<!-- {"label":"§ 43a","id":"NOR40249712","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 43a","id":"NOR40265677","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Leitende Funktionen**
 § 43a. (1) Leitende Funktionen sind die
@@ -1552,7 +1563,7 @@ an Dienstleistung entfallen.
 - 3. einer Abteilungsvorstehung und Fachvorstehung.
 (2) Wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte in Vollbeschäftigungsäquivalenten (§ 40a Abs. 17 vorletzter Satz) mindestens zehn beträgt, ist eine Schulleitung einzurichten. Mit der Ausübung der Schulleitung in den übrigen Fällen hat die Personalstelle eine geeignete Lehrkraft zu betrauen (§ 40a Abs. 17).
 (3) Auf die Ausschreibung, die Besetzung von Planstellen für leitende Funktionen sowie die Abberufung wegen Nichtbewährung sind die §§ 207 bis 207m BDG 1979 sinngemäß anzuwenden.
-(4) Wird eine Vertragslehrperson im Sinne dieses Abschnittes für die Schulleitung (Abs. 2 erster Satz) ausgewählt und bestellt, sind auf sie die §§ 44, 44a und 46b anzuwenden. Wird ein Lehrer im Sinne des § 2 Z 4 GehG für die Schulleitung (Abs. 2 erster Satz) ausgewählt und ernannt, sind auf ihn die Bestimmungen über die Besetzung von Planstellen für leitende Funktionen (7. Abschnitt 5. Unterabschnitt des Besonderen Teiles des BDG 1979) sowie § 3 BLVG und § 57 GehG anzuwenden. Wird eine Vertragslehrperson im Sinne des § 90 für die Schulleitung (Abs. 2 erster Satz) ausgewählt und bestellt, sind auf sie § 90a sowie § 3 BLVG und § 90e Abs. 2 anzuwenden.
+(4) Wird eine Vertragslehrperson im Sinne dieses Abschnittes für die Schulleitung (Abs. 2 erster Satz) ausgewählt und bestellt, sind auf sie die §§ 44a und 46b anzuwenden. Wird ein Lehrer im Sinne des § 2 Z 4 GehG für die Schulleitung (Abs. 2 erster Satz) ausgewählt und ernannt, sind auf ihn die Bestimmungen über die Besetzung von Planstellen für leitende Funktionen (7. Abschnitt 5. Unterabschnitt des Besonderen Teiles des BDG 1979) sowie § 3 BLVG und § 57 GehG anzuwenden. Wird eine Vertragslehrperson im Sinne des § 90 für die Schulleitung (Abs. 2 erster Satz) ausgewählt und bestellt, sind auf sie § 90a sowie § 3 BLVG und § 90e Abs. 2 anzuwenden.
 (5) Wird eine Vertragslehrperson im Sinne dieses Abschnittes mit der Schulleitung (Abs. 2 zweiter Satz) betraut, sind auf sie § 40a Abs. 17 und gegebenenfalls § 46a Abs. 10 anzuwenden. Wird ein Lehrer im Sinne des § 2 Z 4 GehG mit der Schulleitung (Abs. 2 zweiter Satz) betraut, ist auf ihn § 3 BLVG und § 59 GehG anzuwenden. Wird eine Vertragslehrperson im Sinne des § 90 mit der Schulleitung (Abs. 2 zweiter Satz) betraut, sind auf sie § 3 BLVG und § 90e Abs. 2 anzuwenden.
 
 ## § 43b
@@ -2000,13 +2011,13 @@ gewährt werden. Die Zeit der Freistellung nach Z 2 ist für Rechte, die von der
 (2) Jede Vertragshochschullehrperson hat das Recht, eigene wissenschaftlich-berufsfeldbezogene oder künstlerische Arbeiten selbstständig zu veröffentlichen. Bei der Veröffentlichung der Ergebnisse der Forschung sind Vertragshochschullehrpersonen, die einen eigenen wissenschaftlichen oder künstlerischen Beitrag zu dieser Arbeit geleistet haben, als Mitautorinnen oder Mitautoren zu nennen.
 
 ## § 48n
-<!-- {"label":"§ 48n","id":"NOR40251044","since":"2023-09-01","amended_by":"BGBl. I Nr. 6/2023"} -->
+<!-- {"label":"§ 48n","id":"NOR40265678","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Sonderbestimmungen**
 § 48n. (1) Auf Vertragshochschullehrpersonen ist § 27a Abs. 4 nicht anzuwenden.
 (2) Auf die Vertragshochschullehrperson sind mit folgenden Maßgaben anzuwenden:
 - 1. § 5 Abs. 1 in Verbindung mit den §§ 45a und 45b BDG 1979 (Mitarbeitergespräch, Teamarbeitsbesprechung) mit der Maßgabe, dass als Vorgesetzte oder Vorgesetzter je nach organisatorischer Zuordnung neben der Institutsleiterin oder dem Institutsleiter auch die Vizerektorin, der Vizerektor, die Rektorin oder der Rektor in Betracht kommt;
-- 2. § 5 Abs. 1 in Verbindung mit § 46 Abs. 1 bis 4 und 6 BDG 1979 (Amtsverschwiegenheit) mit der Maßgabe, dass auch über Tatsachen, deren Geheimhaltung im Interesse des privaten Trägers geboten ist, Stillschweigen zu bewahren ist; eine Meldung gemäß § 5 BAKG oder eine Hinweisgebung gemäß § 6 HSchG an die gemäß § 12 HSchG zuständige interne Stelle oder an die gemäß § 15 Abs. 1 und 3 HSchG zuständige externe Stelle oder gemäß § 14 Abs. 2 HSchG stellt keine Verletzung der Geheimhaltungsverpflichtung gemäß dem ersten Satz dar;
+- 2. § 5 Abs. 1 in Verbindung mit § 46 Abs. 1 bis 4 und 6 BDG 1979 (Amtsverschwiegenheit) mit der Maßgabe, dass auch über Tatsachen, deren Geheimhaltung im Interesse des privaten Trägers geboten ist, Stillschweigen zu bewahren ist; eine Meldung gemäß § 5 Abs. 3 BAKG oder eine Hinweisgebung gemäß § 6 HSchG an die gemäß § 12 HSchG zuständige interne Stelle oder an die gemäß § 15 Abs. 1 und 3 HSchG zuständige externe Stelle oder gemäß § 14 Abs. 2 HSchG stellt keine Verletzung der Geheimhaltungsverpflichtung gemäß dem ersten Satz dar;
 - 3. § 27e Abs. 1 (Erholungsurlaub) mit der Maßgabe, dass die Vereinbarung über den Verbrauch des Erholungsurlaubes nicht der Terminisierung der Lehrveranstaltungsstunden (§ 48h Abs. 2) widersprechen darf, im Übrigen aber nicht an die lehrveranstaltungsfreie Zeit gebunden ist; einem Urlaubstag entsprechen dabei acht Stunden;
 - 4. § 20 mit der Maßgabe, dass § 47a, § 48 Abs. 1, Abs. 2 dritter Satz, Abs. 2a erster und zweiter Satz und Abs. 3 bis 6, die §§ 48a bis 48e und § 49 BDG 1979 nicht anzuwenden sind;
 - 5. § 20a (Sabbatical) mit den Maßgaben und dem zeitlichen Anwendungsbereich, die für Vertragslehrpersonen im § 91d vorgesehen sind.
@@ -2090,11 +2101,11 @@ Die Begutachtungskommission kann die zuständige Personalstelle mit der Prüfung
 (9) Kann eine Vertragsbedienstete oder ein Vertragsbediensteter des Schulqualitätsmanagements ihre oder seine Funktion für die Dauer von mindestens drei Monaten vorübergehend nicht wahrnehmen, darf ohne Durchführung eines Ausschreibungsverfahrens eine Lehrperson vorläufig mit der Funktion Schulqualitätsmanagement betraut werden. Betrauungen für einen Gesamtzeitraum von bis zu einem Jahr obliegen der Bildungsdirektorin oder dem Bildungsdirektor; sie enden spätestens mit Ablauf dieses Zeitraumes; darüber hinausgehende Betrauungen obliegen der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung.
 
 ## § 48s
-<!-- {"label":"§ 48s","id":"NOR40212542","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 48s","id":"NOR40265682","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Leitung einer Bildungsregion**
 § 48s. (1) Einer Leiterin oder einem Leiter einer Bildungsregion obliegen die Entwicklung und Implementierung von regionalen Konzepten und Maßnahmen zur Verbesserung der Bildungsqualität und Erhöhung der Chancen- und Geschlechtergerechtigkeit, die Steuerung der Bildungsangebote in der Bildungsregion, die Abstimmung der Bildungsangebote aufeinander sowie deren Weiterentwicklung, die strategische Personalführung und -entwicklung der regionalen Teams, die Förderung der Zusammenarbeit aller Schulen (Schulcluster) sowie deren Zusammenarbeit mit den außerschulischen Einrichtungen einer Bildungsregion, die Steuerung des Qualitätsmanagements und der Agenden der Inklusion und Diversität, die Steuerung der Umsetzung regionaler Bildungskonzepte (z. B. Bildungsregionen, Cluster/Campus) und zentraler Reformen und Entwicklungsvorgaben, die Unterstützung der Leitung des Pädagogischen Bereiches in Planungs- und Steuerungsangelegenheiten der Bildungsdirektion sowie die Kommunikation und Zusammenarbeit mit Stakeholdern und externen Partnerinnen und Partnern in der Region.
-(2) Die Besetzung der Funktion Leitung einer Bildungsregion ist zunächst auf einen Zeitraum von fünf Jahren wirksam. § 44 Abs. 4 erster bis dritter Satz ist mit der Maßgabe, dass sich die Verpflichtung auf die Absolvierung der Weiterbildung anstelle von § 44 Abs. 3 auf § 48r Abs. 8 bezieht, sinngemäß anzuwenden.
+(2) Die Besetzung der Funktion Leitung einer Bildungsregion ist zunächst auf einen Zeitraum von fünf Jahren wirksam. § 207h Abs. 3 und 4 BDG 1979 ist mit der Maßgabe, dass sich die Verpflichtung auf die Absolvierung der Weiterbildung auf § 48r Abs. 8 bezieht, sinngemäß anzuwenden.
 (3) Kann die Leitung einer Bildungsregion ihre Funktion für die Dauer von mindestens einem Monat vorübergehend nicht wahrnehmen, darf ohne Durchführung eines Ausschreibungsverfahrens eine Person, die der Entlohnungsgruppe sqm angehört oder mit der Funktion Fachinspektion betraut ist, vorläufig mit der Funktion Leitung einer Bildungsregion betraut werden. Betrauungen für einen Gesamtzeitraum von bis zu einem Jahr obliegen der Bildungsdirektorin oder dem Bildungsdirektor; sie enden spätestens mit Ablauf dieses Zeitraumes; darüber hinausgehende Betrauungen obliegen der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung.
 
 ## § 48t
@@ -4095,7 +4106,7 @@ gilt nicht als Verlängerung des Dienstverhältnisses nach § 4 Abs. 4.
 (4) Bei erfolglosem Ablauf dieser Frist ist der Vertragsbedienstete wieder jener Verwendung zuzuweisen, die er vor der Betrauung innehatte. Ist er im Zusammenhang mit der Betrauung in eine höhere Entlohnungsgruppe überstellt worden, so ist er bei erfolglosem Ablauf der Frist in jene Entlohnungsgruppe zu überstellen, der er vor der seinerzeitigen Überstellung angehört hat. Die angeführten Maßnahmen bedürfen nicht der Zustimmung des Vertragsbediensteten. Der Vertragsbedienstete ist danach so zu behandeln, als wäre die seinerzeitige Betrauung (Überstellung) unterblieben.
 
 ## § 94a
-<!-- {"label":"§ 94a","id":"NOR40249757","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 94a","id":"NOR40265692","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **5. Unterabschnitt**
 **Bundesbesoldungsreform 2015**
@@ -4138,10 +4149,7 @@ und
 | v2 l 2b 1 k 3 und k 4 | keine | spätestens achtzehn Monate nach dem bisherigen Vorrückungstermin |
 | v3 bis v5 h1 bis h5 l 3 k 5 und k 6 | keine | spätestens zwölf Monate nach dem bisherigen Vorrückungstermin |
 treten.
-(2) § 169e Abs. 1 GehG ist mit den Maßgaben anzuwenden, dass an die Stelle
-- 1. des Verweises auf § 20c GehG ein Verweis auf § 22 Abs. 1 in Verbindung mit § 20c GehG und
-- 2. des Verweises auf § 169f GehG ein Verweis auf § 94b
-treten.
+(Abs. 2 aufgehoben durch Art. 3 Z 36, BGBl. I Nr. 143/2024)
 (3) Bei einer oder einem Vertragsbediensteten, die oder der auf Grund eines Sondervertrags bzw. einer sondervertraglichen Vereinbarung gemäß § 36 in eine von Abs. 1 Z 9 erfasste Entlohnungs- bzw. Bewertungsgruppe (mit Ausnahme jener mit fixem Monatsentgelt) eingestuft ist, ist der Überleitungsbetrag das volle Monatsentgelt gemäß § 8a Abs. 1 ohne allfällige Zulagen, das der Bemessung ihres oder seines sondervertraglichen Monatsentgelts im Überleitungsmonat zugrunde gelegt wurde. Die sich daraus nach Abs. 1 in Verbindung mit § 169c GehG ergebende besoldungsrechtliche Stellung ist der Bemessung der sondervertraglichen Entlohnung ab 1. März 2015 zugrunde zu legen.
 (4) War im Fall des Abs. 3 für das sondervertragliche Monatsentgelt ein von § 26 in der bis zum 11. Februar 2015 geltenden Fassung abweichend festgesetzter Vorrückungsstichtag oder eine abweichend von den gesetzlichen Bestimmungen vorgenommene besoldungsrechtliche Einstufung maßgebend und war vor Beginn der Wirksamkeit des Sondervertrags bzw. der sondervertraglichen Vereinbarung noch kein Vorrückungsstichtag nach § 26 in der bis zum 11. Februar 2015 geltenden Fassung festgesetzt und für die Entlohnung maßgebend, wird im Falle des Endens des Sondervertrags bzw. der sondervertraglichen Vereinbarung und Verbleiben im Dienststand das Besoldungsdienstalter nach den Bestimmungen des § 26 wie bei erstmaliger Begründung eines Dienstverhältnisses festgesetzt.
 (5) War im Fall des Abs. 3 für das sondervertragliche Monatsentgelt ein von § 26 in der bis zum 11. Februar 2015 geltenden Fassung abweichend festgesetzter Vorrückungsstichtag oder eine abweichend von den gesetzlichen Bestimmungen vorgenommene besoldungsrechtliche Einstufung maßgebend und bestand vor Beginn der Wirksamkeit des Sondervertrags bzw. der sondervertraglichen Vereinbarung eine Einstufung in eine Entlohnungsgruppe, für die ein gemäß § 26 in der bis zum 11. Februar 2015 geltenden Fassung festgesetzter Vorrückungsstichtag maßgebend war, ist für die Ermittlung des für die Einstufung nach Enden des Sondervertrags bzw. der sondervertraglichen Vereinbarung maßgebenden Besoldungsdienstalters jener Monat als Überleitungsmonat heranzuziehen, in dem zuletzt vor Wirksamwerden des Sondervertrags bzw. der sondervertraglichen Vereinbarung ein Monatsentgelt bezogen wurde, für das der Vorrückungsstichtag gemäß § 26 in der bis zum 11. Februar 2015 geltenden Fassung maßgebend war. Beim so ermittelten Besoldungsdienstalter sind die seit dem Ablauf des Überleitungsmonats vergangenen für die Vorrückung wirksamen Zeiten zu berücksichtigen.
@@ -4182,7 +4190,7 @@ hat die Personalstelle auf spätestens bis zum Ablauf des 31. Dezember 2021 einz
 Die ab dem Monat der Kundmachung des Bundesgesetzes BGBl. I Nr. 137/2023 zurückgelegte Dienstzeit ist in das in das Besoldungsdienstalter gemäß Z 1 oder 2 nicht einzurechnen.
 
 ## § 94c
-<!-- {"label":"§ 94c","id":"NOR40256464","since":"2023-11-16","amended_by":"BGBl. I Nr. 137/2023"} -->
+<!-- {"label":"§ 94c","id":"NOR40265693","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Vergleichsstichtag**
 § 94c. (1) Der Vergleichsstichtag wird dadurch ermittelt, dass die Zeiten, die bei der Ermittlung des Vorrückungsstichtags voranzustellen waren oder bei Außerachtlassung der Altersgrenze von 18 Jahren voranzustellen gewesen wären, nach Maßgabe der Abs. 2 bis 6 dem Tag der Anstellung vorangestellt werden.
@@ -4203,21 +4211,22 @@ zurückgelegt wurden. Wenn die für die Vertragsbedienstete oder den Vertragsbed
   - a) vor Vollendung des 18. Lebensjahres zurückgelegt wurden oder
   - b) nach Vollendung des 18. Lebensjahres zurückgelegt wurden, wenn für die Voranstellung von sonstigen Zeiten im öffentlichen Interesse nach § 26 Abs. 3 in der damals geltenden Fassung eine Höchstgrenze gesetzlich vorgesehen war.
 Bei der Bemessung eines allfälligen Überstellungsverlusts gelten diese Zeiten als Zeiten in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft;
-- 4. sind jene sonstige Zeiten, die nicht zur Gänze dem Tag der Anstellung voranzustellen sind, ausschließlich insoweit zu berücksichtigen, als diese nach dem 30. Juni jenes Kalenderjahres zurückgelegt wurden, in dem die allgemeine Schulpflicht von neun Schuljahren absolviert wurde, und das ausschließlich im Umfang von 42,86% des Gesamtausmaß dieser sonstigen Zeiten in Tagen; hat die oder der Vertragsbedienstete weniger als neun Schuljahre absolviert, so ist der 30. Juni jenes Kalenderjahres maßgebend, in dem sie oder er nach den inländischen Vorschriften über die allgemeine Schulpflicht neun Schuljahre absolviert hätte;
+- 4. sind jene sonstige Zeiten, die nicht zur Gänze dem Tag der Anstellung voranzustellen sind, ausschließlich insoweit zu berücksichtigen, als diese nach dem 30. Juni jenes Kalenderjahres zurückgelegt wurden, in dem die allgemeine Schulpflicht von neun Schuljahren absolviert wurde, und das ausschließlich im Umfang von 42,86% des Gesamtausmaßes dieser sonstigen Zeiten in Tagen; hat die oder der Vertragsbedienstete weniger als neun Schuljahre absolviert, so ist der 30. Juni jenes Kalenderjahres maßgebend, in dem sie oder er nach den inländischen Vorschriften über die allgemeine Schulpflicht neun Schuljahre absolviert hätte;
 - 5. sind Zeiten in einem Ausbildungsverhältnis zu einer inländischen Gebietskörperschaft als Lehrling nur dann voranzustellen, wenn die oder der Vertragsbedienstete nach dem 31. März 2000 ins Dienstverhältnis eingetreten ist;
 - 6. sind Zeiten einer Tätigkeit als Wissenschaftlicher (Künstlerischer) Mitarbeiter (in Ausbildung) gemäß § 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 463/1974, nur dann voranzustellen, wenn die oder der Vertragsbedienstete nach dem 30. September 2001 ins Dienstverhältnis eingetreten ist.
 (4) Waren nach den für den Vorrückungsstichtag gemäß § 94b Abs. 4 letzter Satz geltenden Vorschriften die sonstigen Zeiten, die nicht zur Gänze voranzustellen waren, nur bis zum Höchstausmaß von insgesamt drei Jahren zur Hälfte zu berücksichtigen, so sind die sonstigen Zeiten gemäß Abs. 3 Z 4 für den Vergleichsstichtag nur bis zum Höchstausmaß von insgesamt drei Jahren und sechs Monaten zu 42,86% zu berücksichtigen.
 (Anm.: Abs. 5 und 6 aufgehoben durch Art. 2 Z 1g, BGBl. I Nr. 137/2023)
 
 ## § 94d
-<!-- {"label":"§ 94d","id":"NOR40230549","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 94d","id":"NOR40265694","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Freizügigkeit der Arbeitnehmerinnen und Arbeitnehmer**
 § 94d. (1) Bei Vertragsbediensteten,
 - 1. deren erstmalige Festsetzung des Vorrückungsstichtags unter Berücksichtigung der Zeiten nach dem 30. Juni des Jahres, in dem nach der Aufnahme in die erste Schulstufe neun Schuljahre absolviert worden sind oder worden wären, erfolgt ist, oder
 - 2. deren auf das Besoldungsdienstalter anrechenbare Vordienstzeiten nach § 26 Abs. 5 in einer ab dem 12. Februar 2015 geltenden Fassung festgestellt wurden,
-ist mit Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport auf Antrag das Besoldungsdienstalter in jenem Ausmaß um die Zeiten einer gleichwertigen Berufstätigkeit nach § 26 Abs. 2 Z 1a zu erhöhen, in dem diese Zeiten bei der Festsetzung nach Z 1 oder der Feststellung nach Z 2 nicht zur Gänze berücksichtigt wurden.
-(Anm.: Abs. 2 und 3 aufgehoben durch Art. 3 Z 51, BGBl. I Nr. 153/2020)
+ist mit Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport auf Antrag das Besoldungsdienstalter in jenem Ausmaß um die Zeiten einer gleichwertigen Berufstätigkeit nach § 26 Abs. 2 Z 1a zu erhöhen, in dem diese Zeiten bei der Festsetzung nach Z 1 oder der Feststellung nach Z 2 nicht zur Gänze berücksichtigt wurden. § 26 Abs. 5 dritter Satz und Abs. 6a sind anzuwenden.
+(2) Für Vertragsbedienstete nach Abs. 1 Z 1 oder 2, die noch keinen Antrag gemäß Abs. 1 gestellt haben, ist ein Antrag gemäß Abs. 1 auch dann noch zulässig, wenn die Fristen gemäß § 26 Abs. 6 oder 6a bereits abgelaufen sind. Diesfalls ist eine Anrechnung zusätzlicher Zeiten über die in Abs. 1 genannten Zeiten hinaus ausgeschlossen.
+(Anm.: Abs. 3 aufgehoben durch Art. 3 Z 51, BGBl. I Nr. 153/2020)
 (4) Die Erhöhung des Besoldungsdienstalters um Zeiten nach Abs. 1 ist nicht zulässig, soweit diese Zeiten nach den Bestimmungen über den Vorrückungsstichtag von einem Verlust wie im Fall einer Überstellung oder nach den Bestimmungen über das Besoldungsdienstalter von einem Vorbildungsausgleich betroffen gewesen wären. Bei der Bemessung eines allfälligen Überstellungsverlusts gelten diese Zeiten als Zeiten in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft.
 (5) Bei allfälligen Nachzahlungen wird der Zeitraum vom 8. Mai 2019 bis zum Ablauf des Tages der Kundmachung der 2. Dienstrechts-Novelle 2019, BGBl. I Nr. 58/2019, nicht in die Verjährungsfrist nach § 18a Abs. 1 eingerechnet.
 
@@ -4286,7 +4295,7 @@ ist mit Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kul
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40265701","since":"2024-09-01","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 100","id":"NOR40265726","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
