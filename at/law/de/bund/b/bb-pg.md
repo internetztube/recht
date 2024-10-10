@@ -499,10 +499,10 @@ nicht übersteigen.
 § 28. Die Bestimmungen über die Bezüge der im Ausland verwendeten Beamten des Dienststandes gelten für einen Beamten des Ruhestandes und für die Hinterbliebenen sinngemäß, wenn sie für die Besoldung des Beamten unmittelbar vor dessen Ausscheiden aus dem Dienststand maßgebend gewesen sind und es dem Beamten oder seinem Hinterbliebenen aus wirtschaftlichen oder familiären Gründen nicht zumutbar ist, den Wohnsitz in dem Gebiet mit ausländischer Währung aufzugeben.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40020600","since":"2000-10-01"} -->
+<!-- {"label":"§ 29","id":"NOR40265378","since":"2024-10-10","amended_by":"BGBl. I Nr. 145/2024"} -->
 
 **Beschränkung der Wirksamkeit des Verzichtes und der Abtretung**
-§ 29. (1) Der Verzicht auf die Anwartschaft auf Pensionsversorgung oder auf den Anspruch auf Ruhe- oder Versorgungsgenuss ist nur wirksam, wenn er schriftlich erklärt worden ist. Sind Personen vorhanden, für die der Beamte Anwartschaft auf Pensionsversorgung erworben hat, so ist zur Wirksamkeit des Verzichtes ferner erforderlich, dass diese Personen über die Rechtsfolgen des Verzichtes schriftlich belehrt worden sind und nach der Belehrung schriftlich erklärt haben, dass sie mit dem Verzicht einverstanden sind. Die Echtheit der Unterschrift auf der Erklärung muss gerichtlich oder notariell beglaubigt sein. Die Wirksamkeit des Verzichtes ist in jedem Fall von der Annahme durch die Österreichischen Bundesbahnen abhängig.
+§ 29. (1) Der Verzicht auf die Anwartschaft auf Pensionsversorgung oder auf den Anspruch auf Ruhe- oder Versorgungsgenuss ist nur wirksam, wenn er schriftlich erklärt worden ist. Sind Personen vorhanden, für die die Beamtin oder der Beamte Anwartschaft auf Pensionsversorgung erworben hat, so ist zur Wirksamkeit des Verzichtes ferner erforderlich, dass diese Personen über die Rechtsfolgen des Verzichtes schriftlich belehrt worden sind und nach der Belehrung schriftlich erklärt haben, dass sie mit dem Verzicht einverstanden sind. Die Echtheit der Unterschrift auf der Erklärung muss gerichtlich oder notariell beglaubigt sein. Die Wirksamkeit des Verzichtes ist in jedem Fall von der Annahme durch die Österreichischen Bundesbahnen abhängig.
 (2) Die Abtretung von Geldleistungen nach diesem Bundesgesetz bedarf der Zustimmung der Österreichischen Bundesbahnen.
 
 ## § 30
@@ -560,7 +560,7 @@ nicht übersteigen.
 (4) Aus berücksichtigungswürdigen Gründen kann die Rückzahlung gestundet werden. Von der Hereinbringung rückforderbarer Leistungen kann Abstand genommen werden, wenn die Hereinbringung eine besondere Härte bedeuten würde oder mit Kosten und Weiterungen verbunden wäre, die in keinem Verhältnis zum Rückforderungsbetrag stehen würden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40256649","since":"2023-11-16","amended_by":"BGBl. I Nr. 134/2023"} -->
+<!-- {"label":"§ 37","id":"NOR40265379","since":"2024-10-10","amended_by":"BGBl. I Nr. 145/2024"} -->
 
 **Auswirkung künftiger Änderungen pensionsrechtlicher Bestimmungen, des Gehaltes und der ruhegenussfähigen Zulagen**
 § 37. (1) Änderungen dieses Bundesgesetzes, durch die weder die Höhe der Leistungen nach diesem Bundesgesetz geändert wird noch die Anspruchsvoraussetzungen auf diese Leistungen geändert werden, gelten auch für Personen, die zum Zeitpunkt ihres In-Kraft-Tretens Anspruch auf monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz haben. Änderungen von Bemessungsvorschriften oder von Anspruchsvoraussetzungen auf Leistungen gelten für Personen, die zum Zeitpunkt ihres In-Kraft-Tretens Anspruch auf Leistungen nach diesem Bundesgesetz haben, nur dann, wenn dies ausdrücklich bestimmt ist.
@@ -588,6 +588,7 @@ Bei Ruhebezügen, die ab 1. November oder ab 1. Dezember des vorangegangenen Kal
 (8) § 775 ASVG ist sinngemäß anzuwenden.
 (9) § 775 Abs. 6 ASVG ist bei der Pensionsanpassung für das Jahr 2023 bei der erstmaligen Anpassung nach Abs. 2 sinngemäß anzuwenden.
 (10) § 790 ASVG ist sinngemäß anzuwenden.
+(11) § 807 ASVG ist sinngemäß anzuwenden.
 
 ## § 37a
 <!-- {"label":"§ 37a","id":"NOR40089202","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
@@ -1004,7 +1005,7 @@ zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit au
 § 59. Die im § 56 Abs. 2 Z 3 angeführten Eurobeträge sind erstmals mit Wirkung ab 1. Jänner 2002 mit dem jeweiligen Anpassungsfaktor nach § 108f ASVG zu vervielfachen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40252099","since":"2023-04-21","amended_by":"BGBl. I Nr. 36/2023"} -->
+<!-- {"label":"§ 60","id":"NOR40265380","since":"2024-10-10","amended_by":"BGBl. I Nr. 145/2024"} -->
 
 **Übergangsbestimmungen**
 § 60. (1) Die §§ 55 bis 59 und die Abs. 2 und 3 sind nur auf Pensionen anzuwenden, die nach dem 31. Dezember 2000 erstmals gebühren.
@@ -1040,7 +1041,7 @@ der Vollpension nicht überschreiten.
 - 1. die Direktzahlung zusammen mit der für März 2023 gebührenden (höchsten) laufenden Pensionszahlung auszuzahlen ist;
 - 2. der Anspruch auf Direktzahlung nach diesem Bundesgesetz ausgeschlossen ist, wenn die Direktzahlung nach § 776 ASVG, § 402 GSVG oder § 396 BSVG gebührt.
 Nachzahlungen, die auf Grund der rückwirkenden Änderung des § 776 Abs. 2 ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2023 gebühren, haben zusammen mit der für Juli 2023 gebührenden Pensionszahlung von jener pensionsauszahlenden Stelle zu erfolgen, die die Direktzahlung mit der für März 2023 gebührenden Pensionszahlung ausgezahlt hat.
-(21) § 37 Abs. 2 ist – mit Ausnahme des ersten Satzes – bei den Pensionsanpassungen für die Kalenderjahre 2024 und 2025 nicht anzuwenden.
+(21) § 37 Abs. 2 ist – mit Ausnahme des ersten Satzes – bei den Pensionsanpassungen für die Kalenderjahre 2024, 2025 und 2026 nicht anzuwenden.
 
 ## § 60a
 <!-- {"label":"§ 60a","id":"NOR40256651","since":"2023-11-16","amended_by":"BGBl. I Nr. 134/2023"} -->
@@ -1099,6 +1100,65 @@ Nachzahlungen, die auf Grund der rückwirkenden Änderung des § 776 Abs. 2 ASVG
 | 2021 | 1,117 |
 | 2022 | 1,097 |
 | 2023 | 1,000 |
+
+## § 60b
+<!-- {"label":"§ 60b","id":"NOR40265381","since":"2024-10-10","amended_by":"BGBl. I Nr. 145/2024"} -->
+
+**Erhöhung der Aufwertungsfaktoren 2025**
+§ 60b. Bei der Bemessung von Ruhebezügen, die erstmals im Kalenderjahr 2025 gebühren - ausgenommen nach Versetzungen in den Ruhestand gemäß § 2b, bei denen die jeweiligen Anspruchsvoraussetzungen erst ab Jänner 2025 vorgelegen sind - sind die Beitragsgrundlagen anstelle der in § 4 Abs. 1 Z 2 genannten ASVG-Aufwertungsfaktoren mit folgenden Aufwertungsfaktoren aufzuwerten:
+| Jahr | Faktor |
+| 1973 | 4,472 |
+| 1974 | 4,030 |
+| 1975 | 3,787 |
+| 1976 | 3,561 |
+| 1977 | 3,357 |
+| 1978 | 3,193 |
+| 1979 | 3,054 |
+| 1980 | 2,918 |
+| 1981 | 2,780 |
+| 1982 | 2,687 |
+| 1983 | 2,613 |
+| 1984 | 2,526 |
+| 1985 | 2,430 |
+| 1986 | 2,379 |
+| 1987 | 2,325 |
+| 1988 | 2,280 |
+| 1989 | 2,230 |
+| 1990 | 2,135 |
+| 1991 | 2,041 |
+| 1992 | 1,960 |
+| 1993 | 1,881 |
+| 1994 | 1,841 |
+| 1995 | 1,787 |
+| 1996 | 1,745 |
+| 1997 | 1,745 |
+| 1998 | 1,723 |
+| 1999 | 1,700 |
+| 2000 | 1,693 |
+| 2001 | 1,674 |
+| 2002 | 1,656 |
+| 2003 | 1,650 |
+| 2004 | 1,634 |
+| 2005 | 1,608 |
+| 2006 | 1,571 |
+| 2007 | 1,547 |
+| 2008 | 1,518 |
+| 2009 | 1,471 |
+| 2010 | 1,450 |
+| 2011 | 1,434 |
+| 2012 | 1,395 |
+| 2013 | 1,356 |
+| 2014 | 1,325 |
+| 2015 | 1,303 |
+| 2016 | 1,287 |
+| 2017 | 1,278 |
+| 2018 | 1,258 |
+| 2019 | 1,233 |
+| 2020 | 1,211 |
+| 2021 | 1,193 |
+| 2022 | 1,172 |
+| 2023 | 1,108 |
+| 2024 | 1,000 |
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40020664","since":"2000-10-01"} -->
@@ -1273,7 +1333,7 @@ Die Österreichischen Bundesbahnen haben bei der Bemessung und Auszahlung der na
 (6) Ein Frühstarterbonus in der Höhe von einem Euro gebührt der Beamtin oder dem Beamten für jeden im Pensionskonto enthaltenen Beitragsmonat auf Grund einer Erwerbstätigkeit, der vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurde. Der Frühstarterbonus gebührt nur dann, wenn mindestens 300 Beitragsmonate auf Grund einer Erwerbstätigkeit im Pensionskonto vorliegen, von denen mindestens zwölf vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurden, und ist mit dem Höchstausmaß von 60 Euro begrenzt. An die Stelle der in den ersten beiden Sätzen genannten Beträge treten bei Bemessungen ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2023, die unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachten Beträge.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40256650","since":"2023-11-16","amended_by":"BGBl. I Nr. 134/2023"} -->
+<!-- {"label":"§ 67","id":"NOR40265392","since":"2024-10-10","amended_by":"BGBl. I Nr. 145/2024"} -->
 
 **Anwendung des APG**
 § 67. (1) Zum Zweck der Bemessung der Pension nach dem APG wird für den Beamten ein Pensionskonto unter Anwendung des APG eingerichtet und geführt.
@@ -1287,6 +1347,7 @@ Die Österreichischen Bundesbahnen haben bei der Bemessung und Auszahlung der na
 - 2. eine Versetzung in den Ruhestand bei Vorliegen von Schwerarbeitszeiten nach § 2a einer Schwerarbeitspension nach § 4 Abs. 3 APG bzw. § 607 Abs. 14 ASVG und
 - 3. eine vorzeitige Versetzung in den Ruhestand auf Antrag nach § 2b einer Korridorpension nach § 4 Abs. 2 APG.
 (5) § 34 APG ist sinngemäß auf den nach dem APG bemessenen Teil der Pension anzuwenden.
+(6) § 37 APG ist sinngemäß auf den nach dem APG bemessenen Teil der Pension anzuwenden.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40202335","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
