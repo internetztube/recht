@@ -140,7 +140,7 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
 (5) Die Hemmung nach Abs. 1 Z 5 tritt nicht ein, wenn die Freiheitsstrafe durch Anhaltung im elektronisch überwachten Hausarrest nach dem Fünften Abschnitt des Strafvollzugsgesetzes (STVG), BGBl. Nr. 144/1969, vollzogen wird.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40230321","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 12","id":"NOR40265630","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Besoldungsdienstalter**
 § 12. (1) Das Besoldungsdienstalter umfasst die Dauer der im Dienstverhältnis verbrachten für die Vorrückung wirksamen Zeiten zuzüglich der Dauer der anrechenbaren Vordienstzeiten, soweit die Dauer all dieser Zeiten das Ausmaß eines allfälligen Vorbildungsausgleichs übersteigt.
@@ -169,7 +169,7 @@ Für den Vergleich ist der Arbeitsplatz maßgebend, mit dem die Beamtin oder der
 Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll für die Vorrückung in höhere Bezüge wirksam waren, weil sie in einem Beschäftigungsausmaß zurückgelegt wurden, das unter der Hälfte des für eine Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes lag. Waren solche Zeiten aus anderen Gründen für die Vorrückung nicht oder nicht voll wirksam (zB wegen eines Karenzurlaubes), ist die Z 2 hingegen anzuwenden.
 (5) Die Beamtin oder der Beamte ist bei Dienstantritt von der Dienstbehörde nachweislich über die Bestimmungen zur Anrechnung von Vordienstzeiten zu belehren. Sie oder er hat sodann alle vor Beginn des Dienstverhältnisses zurückgelegten Vordienstzeiten nach Abs. 2 oder 3 mitzuteilen. Die Dienstbehörde hat aufgrund dieser Mitteilung und bei Vorliegen entsprechender Nachweise die Dauer der anrechenbaren Vordienstzeiten festzustellen, um welche die für die Vorrückung wirksame Dienstzeit bei der Ermittlung der Einstufung zu verlängern ist.
 (6) Teilt die Beamtin oder der Beamte eine Vordienstzeit nicht innerhalb von drei Monaten nach der gemäß Abs. 5 erfolgten Belehrung mit, ist ein späterer Antrag auf Anrechnung dieser Vordienstzeit unzulässig. Der Nachweis über eine Vordienstzeit ist spätestens bis zum Ablauf eines Jahres nach dem Tag der Belehrung zu erbringen. Wird der Nachweis nicht fristgerecht erbracht, ist die Vordienstzeit nicht anrechenbar.
-(7) Vordienstzeiten sind jedenfalls anzurechnen, wenn sie bereits im unmittelbar vorangegangenen Bundesdienstverhältnis angerechnet worden sind. Wurde beim unmittelbar vorangegangenen Bundesdienstverhältnis das Besoldungsdienstalter infolge einer Überleitung nach den Bestimmungen des § 169c pauschal bemessen, so unterbleibt eine Ermittlung und die Einstufung hat auf Grundlage des bisherigen pauschal bemessenen Besoldungsdienstalters zu erfolgen.
+(7) Vordienstzeiten sind jedenfalls gemäß Abs. 2 Z 1a oder gemäß Abs. 3 anzurechnen, wenn sie bereits im unmittelbar vorangegangenen Bundes- oder Landesdienstverhältnis gemäß Abs. 2 Z 1a oder gemäß Abs. 3 angerechnet worden sind. Wurde beim unmittelbar vorangegangenen Bundesdienstverhältnis das Besoldungsdienstalter infolge einer Überleitung nach den Bestimmungen des § 169c pauschal bemessen, so unterbleibt eine Ermittlung und die Einstufung hat auf Grundlage des bisherigen pauschal bemessenen Besoldungsdienstalters zu erfolgen.
 (8) Die mehrfache Anrechnung ein und desselben Zeitraumes ist nicht zulässig.
 
 ## § 12a
@@ -240,7 +240,7 @@ Bei sonstigen Studien bestimmt sich die Regelstudiendauer nach den jeweils gelte
 (5) Nach einer Überstellung von Amts wegen ist die Beamtin oder der Beamte zumindest so zu stellen, als wäre eine von ihr oder ihm nicht selbst zu vertretende Verwendungsänderung innerhalb ihrer oder seiner Verwendungsgruppe erfolgt.
 
 ## § 12c
-<!-- {"label":"§ 12c","id":"NOR40220157","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 12c","id":"NOR40265632","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Entfall der Bezüge**
 § 12c. (1) Die Bezüge entfallen
@@ -250,7 +250,7 @@ Bei sonstigen Studien bestimmt sich die Regelstudiendauer nach den jeweils gelte
 - 4. auf die Dauer eines Tätigkeitsverbotes gemäß § 220b des Strafgesetzbuches, BGBl. Nr. 60/1974.
 (2) In den Fällen des Abs. 1 ist für jeden Kalendertag vom ersten Tag der ungerechtfertigten Abwesenheit bzw. des Karenzurlaubes bis zum Tag des Wiederantrittes des Dienstes der verhältnismäßige Teil des Monatsbezuges abzuziehen. Umfaßt ein solcher Fall einen ganzen Kalendermonat, entfällt für den betreffenden Monat der Anspruch auf Monatsbezug. Bereits ausbezahlte, nicht gebührende Bezüge sind hereinzubringen.
 (3) Ist jedoch im Fall des Abs. 1 Z 1 der Beamte nach Beendigung des Karenzurlaubs am Dienstantritt wegen Krankheit, Unfall oder anderer wichtiger seine Person betreffende Gründe, an denen ihn kein Verschulden trifft, verhindert, tritt an die Stelle des Tages des Wiederantritts des Dienstes der auf das Ende des Karenzurlaubs folgende Arbeitstag.
-(4) Die Dienstbezüge eines Beamten, der gemäß § 17 Abs. 3 oder 4 letzter Satz, § 19 oder § 78b BDG 1979 außer Dienst oder gemäß § 78d Abs. 1 Z 3 BDG 1979 gänzlich dienstfrei gestellt wurde, entfallen für die Dauer der Außerdienststellung oder Dienstfreistellung. Abs. 2 ist mit der Maßgabe anzuwenden, dass an die Stelle des Karenzurlaubes die Außerdienststellung oder Dienstfreistellung und an die Stelle des Monatsbezuges die Dienstbezüge im Sinne des § 12d Abs. 4 (einschließlich der Geldleistungen für zeit- oder mengenmäßige Mehrleistungen) treten.
+(4) Die Dienstbezüge eines Beamten, der gemäß § 17 Abs. 3 oder 4 letzter Satz, § 19 oder § 78b BDG 1979 außer Dienst oder gemäß § 78d Abs. 1 Z 3 BDG 1979 gänzlich dienstfrei gestellt wurde oder der eine Dienstfreistellung nach § 78f BDG 1979 in Anspruch nimmt, entfallen für die Dauer der Außerdienststellung oder Dienstfreistellung. Abs. 2 ist mit der Maßgabe anzuwenden, dass an die Stelle des Karenzurlaubes die Außerdienststellung oder Dienstfreistellung und an die Stelle des Monatsbezuges die Dienstbezüge im Sinne des § 12d Abs. 4 (einschließlich der Geldleistungen für zeit- oder mengenmäßige Mehrleistungen) treten.
 (5) Unbeschadet des Abs. 4 kann ein Universitätsprofessor oder ein Universitätsdozent, der Mitglied des Europäischen Parlaments oder der Kommission der Europäischen Gemeinschaften ist, für eine Tätigkeit in Forschung und Lehre und die Prüfungstätigkeit Ansprüche auf Dienstbezüge erwerben. Die Dienstbezüge für diese Tätigkeit gebühren entsprechend den tatsächlich erbrachten Leistungen, höchstens jedoch im Ausmaß von 25% jener Dienstbezüge, auf die der Beamte Anspruch hätte, wenn er nicht außer Dienst gestellt wäre.
 (6) Für die Dauer des Entfalls der Bezüge nach Abs. 1 Z 3 gebühren den Angehörigen im Sinne des § 1 Abs. 7 des Pensionsgesetzes 1965 – PG 1965, BGBl. Nr. 340/1965, monatliche Geldleistungen in Höhe der Richtsätze gemäß § 293 Abs. 1 lit. b und c ASVG, wenn sie im Fall des Todes der Beamtin oder des Beamten Anspruch auf Hinterbliebenenversorgung hätten. Die Summe dieser Geldleistungen darf die Bezüge der inhaftierten Beamtin bzw. des inhaftierten Beamten nicht übersteigen; erforderlichenfalls sind die Geldleistungen gleichmäßig zu kürzen. Diese Geldleistung ruht während der Dauer einer Strafhaft der oder des Angehörigen.
 
@@ -642,7 +642,7 @@ ab 1.2.2023: 129,77 €
 ab 1.1.2024: 136,28 €)
 
 ## § 20c
-<!-- {"label":"§ 20c","id":"NOR40249891","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 20c","id":"NOR40265636","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Jubiläumszuwendung**
 § 20c. (1) Der Beamtin oder dem Beamten kann aus Anlass der Vollendung einer Dienstzeit von 25 Jahren sowie von 40 Jahren für treue Dienste eine Jubiläumszuwendung gewährt werden. Die Jubiläumszuwendung beträgt bei einer Dienstzeit von 25 Jahren 200% und bei einer Dienstzeit von 40 Jahren 400% des Monatsbezuges, welcher der besoldungsrechtlichen Stellung der Beamtin oder des Beamten entspricht, die sie oder er mit Vollendung dieser Dienstzeit erreicht.
@@ -660,7 +660,7 @@ Die in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft oder 
 - 1. durch Tod aus dem Dienststand ausscheidet oder
 - 2. mit Ablauf des Monats, in dem sie oder er ihr bzw. sein 65. Lebensjahr vollendet, oder später durch Erklärung in den Ruhestand übertritt oder versetzt wird.
 In diesen Fällen ist der Jubiläumszuwendung der Monatsbezug, welcher der vollen besoldungsrechtlichen Stellung im Zeitpunkt des Ausscheidens aus dem Dienststand entspricht, zugrunde zu legen.
-(4) Hat die Beamtin oder der Beamte die Voraussetzung für die Gewährung einer Jubiläumszuwendung erfüllt und ist sie oder er gestorben, ehe die Jubiläumszuwendung ausgezahlt worden ist, so kann die Jubiläumszuwendung ihren oder seinen versorgungsberechtigten Hinterbliebenen zur ungeteilten Hand ausgezahlt werden.
+(Anm.: Abs. 4 aufgehoben durch Art. 2 Z 8, BGBl. I Nr. 143/2024)
 (5) Die Jubiläumszuwendung ist im Monat Jänner oder Juli auszuzahlen, der dem Monat
 - 1. der Vollendung des betreffenden Dienstjubiläums (der nach Vollendung der Dienstzeit folgende Tag) oder
 - 2. des Ausscheidens gemäß Abs. 3
@@ -796,7 +796,7 @@ bleiben außer Betracht. Liegen die Voraussetzungen der Z 1 für einen länger a
 (3) Ist im Zuge der Anmietung einer Wohnung im Sinne des § 21c Abs. 1 eine Kaution zu hinterlegen, kann dem Beamten auf seinen Antrag ein Vorschuss bis zur Höhe der ortsüblichen Kaution gezahlt werden. Diesen Vorschuss hat der Beamte in allen Fällen längstens binnen 30 Tagen nach Enden der Verwendung am ausländischen Dienstort oder, wenn das Mietverhältnis früher endet, binnen 30 Tagen nach Enden des Mietverhältnisses zur Gänze zurück zu zahlen. Die Rückzahlung des ausgezahlten Vorschusses zuzüglich allenfalls erzielter Zinserträge hat entweder in jener Währung zu erfolgen, in der die Kaution entrichtet wurde, oder, wenn dies unzweckmäßig ist, in Euro zum Gegenwert dieser Währung zum Zeitpunkt der Rückzahlung oder deren Fälligkeit. Kommt der Beamte der Rückzahlungspflicht innerhalb der jeweiligen Frist nicht oder nur teilweise nach, ist der aushaftende Betrag binnen kürzestmöglicher Zeit durch Abzug von den Bezügen des Beamten hereinzubringen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40172396","since":"2014-01-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 22","id":"NOR40265647","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Pensionsbeitrag**
 § 22. (1) Der Beamte, der Anwartschaft auf Pensionsversorgung hat und auf den Abschnitt XIV des Pensionsgesetzes 1965 nicht anzuwenden ist, hat, soweit gesetzlich nicht anderes bestimmt ist, für jeden Kalendermonat seiner ruhegenussfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
@@ -848,7 +848,8 @@ umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 und 2 angeführten Geldleistun
 (10) Für jene Kalendermonate der ruhegenussfähigen Bundesdienstzeit, in denen der Beamte wegen
 - 1. Karenz nach dem MSchG oder dem VKG oder Karenzurlaub nach § 75c BDG 1979 oder
 - 2. gänzlicher Dienstfreistellung nach § 78d Abs. 1 Z 3 BDG 1979 oder
-- 3. Präsenz- oder Ausbildungsdienst nach dem Wehrgesetz 2001 oder Zivildienst nach dem Zivildienstgesetz 1986
+- 3. Präsenz- oder Ausbildungsdienst nach dem Wehrgesetz 2001 oder Zivildienst nach dem Zivildienstgesetz 1986 oder
+- 4. Dienstfreistellung zur Begleitung von Kindern bei Rehabilitationsaufenthalt nach § 78f BDG 1979
 keinen Anspruch auf Bezüge hat, entfällt die Verpflichtung zur Leistung des Pensionsbeitrages. Für die Zeit eines Karenzurlaubes zur Pflege eines behinderten Kindes nach § 75c Abs. 1 Z 1 BDG 1979 ist der Pensionsbeitrag vom Ausgleichsfonds für Familienbeihilfen zu tragen und an die Bundesministerin oder den Bundesminister für Finanzen zu überweisen.
 (11) Rechtmäßig entrichtete Pensionsbeiträge kann der Beamte nicht zurückfordern. Hat der Beamte für die Zeit eines Karenzurlaubes Pensionsbeiträge entrichtet und erhält der Bund für diese Zeit oder einen Teil dieser Zeit einen Überweisungsbetrag nach den sozialversicherungsrechtlichen Bestimmungen, so ist der Überweisungsbetrag auf die in Betracht kommenden Monate gleichmäßig aufzuteilen. Die entrichteten Pensionsbeiträge sind dem Beamten insoweit zu erstatten, als sie durch die Teile des Überweisungsbetrages gedeckt sind.
 (12) Während der Rahmenzeit nach § 213a oder § 213b BDG 1979 in der bis zum 31. August 2007 geltenden Fassung bzw. § 78e BDG 1979 umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 und 2 angeführten Geldleistungen in derjenigen Höhe, wie sie sich aus § 12g Abs. 1 und 2 ergibt.
@@ -928,20 +929,21 @@ in unmittelbarer Ausübung ihrer oder seiner dienstlichen Pflichten erleidet, un
 - 3. der Beamtin oder dem Beamten dadurch Heilungskosten erwachsen oder ihre oder seine Erwerbsfähigkeit voraussichtlich durch mindestens zehn Kalendertage gemindert ist.
 
 ## § 23b
-<!-- {"label":"§ 23b","id":"NOR40230215","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 23b","id":"NOR40265638","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Vorschuss zur besonderen Hilfeleistung**
 § 23b. (1) Der Bund leistet als besondere Hilfeleistung einen Vorschuss (vorläufige Übernahme von Ansprüchen), wenn
 - 1. sich die Beamtin oder der Beamte im Zusammenhang mit einem Dienst- oder Arbeitsunfall im Sinne des § 23a Z 1 an einem Strafverfahren beteiligt, das nach Prüfung des Bestandes der Ansprüche mit einer rechtskräftigen Entscheidung über Ersatzansprüche der Beamtin oder des Beamten oder der Hinterbliebenen gegen den Täter abgeschlossen wird, oder
 - 2. solche Ersatzansprüche der Beamtin oder des Beamten im Zivilrechtsweg nach Prüfung des Bestandes der Ansprüche rechtskräftig zugesprochen werden.
 (2) Ein Vorschuss nach Abs. 1 Z 1 und Z 2 ist höchstens bis zum 27-fachen Referenzbetrag gemäß § 3 Abs. 4 für Heilungskosten, Schmerzengeld sowie für jenes Einkommen, das der Beamtin oder dem Beamten wegen der erlittenen Körperverletzung oder Gesundheitsschädigung entgangen ist oder künftig entgeht, zu leisten.
+(2a) Abweichend von § 23a Z 3 gebührt der Vorschuss auf Schmerzengeld auch dann, wenn die Erwerbsfähigkeit der oder des Bediensteten nicht durch mindestens zehn Kalendertage gemindert ist.
 (3) Das Schmerzengeld und das Einkommen gemäß Abs. 2 umfassen auch die jeweils bis zur rechtskräftigen Entscheidung über Ersatzansprüche anfallenden Zinsen.
 (4) Ist eine gerichtliche Entscheidung über die Ansprüche gemäß Abs. 2 unzulässig, kann diese nicht erfolgen oder ist diese ohne Prüfung des Bestandes der Ansprüche erfolgt, hat die Dienstbehörde nach Prüfung des Bestandes der Ansprüche die Heilungskosten sowie jenes Einkommen, das der Beamtin oder dem Beamten wegen der erlittenen Körperverletzung oder Gesundheitsschädigung entgangen ist oder künftig entgeht, zu ersetzen. Die Zahlung von Schmerzengeld ist nach Prüfung des Bestandes der Ansprüche höchstens bis zum fünffachen Referenzbetrag gemäß § 3 Abs. 4 möglich. Die Gesamtkosten dürfen jedoch jene gemäß Abs. 2 nicht überschreiten.
 (5) Die vorläufige Leistungspflicht des Bundes besteht nur insoweit, als die Ansprüche der Beamtin oder des Beamten nicht durch die gesetzliche Unfallversicherung oder nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 288/1972, gedeckt sind.
 (6) Die Ansprüche der Beamtin oder des Beamten gegen die Täterin oder den Täter gehen, soweit sie vom Bund bezahlt werden, durch Legalzession auf den Bund über.
 
 ## § 23c
-<!-- {"label":"§ 23c","id":"NOR40230216","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 23c","id":"NOR40265639","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Besondere Hilfeleistungen an Hinterbliebene**
 § 23c. (1) Der Bund hat eine besondere Hilfeleistung auch an Hinterbliebene zu erbringen, wenn
@@ -950,7 +952,7 @@ in unmittelbarer Ausübung ihrer oder seiner dienstlichen Pflichten erleidet, un
 (2) Hinterbliebene im Sinne der §§ 23a bis 23f sind die Ehegattin, der Ehegatte, die eingetragene Partnerin, der eingetragene Partner und Kinder, für die die Beamtin oder der Beamte zu sorgen hatte, wenn ihnen durch den Tod der Beamtin oder des Beamten der Unterhalt entgangen ist.
 (3) Kommen mehrere Hinterbliebene der Beamtin oder des Beamten in Betracht, ist die einmalige Geldleistung zur ungeteilten Hand zu zahlen.
 (4) Der Bund erbringt eine einmalige Geldleistung an die Hinterbliebenen in der Höhe des 45-fachen Referenzbetrages gemäß § 3 Abs. 4. Bevorschusste Bestattungskosten sind von der Höhe der einmaligen Geldleistung in Abzug zu bringen.
-(5) Der Bund hat die besondere Hilfeleistung an Beamtinnen und Beamte oder Hinterbliebene auch zu erbringen, wenn die Beamtin oder der Beamte einen Dienst- oder Arbeitsunfall im Zuge einer Ausbildung erleidet, der sie oder er sich im Hinblick auf die Notwendigkeit unterzieht, im Rahmen seines Dienstes Gefahr aufzusuchen oder im Gefahrenbereich zu verbleiben.
+(5) Der Bund hat die besondere Hilfeleistung an Beamtinnen und Beamte oder Hinterbliebene auch zu erbringen, wenn die Beamtin oder der Beamte einen Dienst- oder Arbeitsunfall im Zuge einer Ausbildung erleidet, der sie oder er sich im Hinblick auf die Notwendigkeit unterzieht, im Rahmen seines Dienstes Gefahr aufzusuchen oder im Gefahrenbereich zu verbleiben. Sämtliche exekutivdienstliche Ausbildungsmaßnahmen nach Abschluss der für die jeweilige Verwendungsgruppe nach der Anlage 1 zum BDG 1979 erforderlichen Grundausbildung gelten als anspruchsbegründende Ausbildungen.
 
 ## § 23d
 <!-- {"label":"§ 23d","id":"NOR40206525","since":"2018-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
@@ -1057,7 +1059,7 @@ das im Zeitpunkt des Ausscheidens noch lebt,
 freiwillig aus dem Dienstverhältnis austritt. Aus dem Anlaß seiner Eheschließung kann nur einer der beiden Ehegatten und auch das nur einmal die Abfertigung in Anspruch nehmen. Die Abfertigung nach der Z 2 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Ehepartner bzw. beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hatten beide Anspruch auf Abfertigung aus Anlaß derselben Eheschließung oder wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht im Falle der Z 1 der Anspruch des älteren Ehegatten, in den Fällen der Z 2 der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor. Eine Abfertigung nach Z 1 und 2 gebührt nicht, wenn im Zeitpunkt des Austritts ein weiteres Dienstverhältnis zu einer inländischen Gebietskörperschaft besteht.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40168430","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
+<!-- {"label":"§ 27","id":"NOR40265640","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Bemessung der Abfertigung**
 § 27. (1) Die Abfertigung beträgt, abgesehen von den Fällen des § 26 Abs. 3,
@@ -1075,7 +1077,7 @@ freiwillig aus dem Dienstverhältnis austritt. Aus dem Anlaß seiner Eheschließ
 20 Jahren das Neunfache,
 25 Jahren das Zwölffache
 des Monatsbezuges.
-(2a) Für Beamte nach § 1 Abs. 14 PG 1965 ist Abs. 2 mit der Maßgabe anzuwenden, dass anstelle der ruhegenussfähigen Gesamtdienstzeit das Besoldungsdienstalter heranzuziehen ist. Dienstzeiten, die nicht im laufenden Dienstverhältnis zurückgelegt wurden, sind nicht heranzuziehen,
+(2a) Für Beamte nach § 1 Abs. 14 erster Satz PG 1965 ist Abs. 2 mit der Maßgabe anzuwenden, dass anstelle der ruhegenussfähigen Gesamtdienstzeit das Besoldungsdienstalter heranzuziehen ist. Dienstzeiten, die nicht im laufenden Dienstverhältnis zurückgelegt wurden, sind nicht heranzuziehen,
 - 1. soweit die Dienstzeit im anderen Dienstverhältnis für die Bemessung des Ruhegenusses angerechnet wurde, wenn aus diesem Dienstverhältnis eine Anwartschaft oder ein Anspruch auf einen Ruhegenuss besteht,
 - 2. wenn das andere Dienstverhältnis noch andauert oder in einer Weise beendet wurde, durch die ein Abfertigungsanspruch erloschen ist, oder im anderen Dienstverhältnis ein Beitrag zur betrieblichen Mitarbeiter- und Selbständigenvorsorge geleistet wurde,
 - 3. wenn der Beamte bei Beendigung des Dienstverhältnisses eine Abfertigung erhalten hat, soweit diese Abfertigung nicht rückerstattet wurde; bei teilweiser Rückerstattung ist die Dienstzeit in einem entsprechenden Teilausmaß heranzuziehen. Eine Rückerstattung gemäß Abs. 4 ist einer vollständigen Rückerstattung der Abfertigung gleichzuhalten.
@@ -1900,7 +1902,7 @@ bei der Anwendung des § 12a als Beamtinnen und Beamte, die eine Hochschulbildun
 Die §§ 8 und 10 sind sinngemäß anzuwenden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40257772","since":"2024-01-01","amended_by":"BGBl. I Nr. 166/2023"} -->
+<!-- {"label":"§ 57","id":"NOR40265641","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Dienstzulagen**
 § 57. (1) Den Leitern von Unterrichtsanstalten gebührt eine Dienstzulage, die durch die Verwendungsgruppe, die Dienstzulagengruppe und die Dienstzulagenstufe bestimmt wird. Die Dienstzulagengruppe richtet sich nach Bedeutung und Umfang der Anstalt. Die Einreihung der Anstalten in die Dienstzulagengruppen ist vom zuständigen Bundesminister durch Verordnung festzusetzen.
@@ -1959,8 +1961,8 @@ Es gebührt die jeweils höchste Dienstzulagenstufe, zumindest aber die Dienstzu
 Die im zweiten Satz angeführten Klassenzahlen erhöhen sich bei der Anwendung auf Leiter von Berufsschulen um jeweils 20. Soweit diese Erhöhung das Ausmaß von 15 vH übersteigt, ist sie bei der Bemessung von Dienstzulagenansprüchen für Inhaber der im § 58 Abs. 1 bis 3 (gegebenenfalls in Verbindung mit § 59 Abs. 1) und im § 59c angeführten Funktionen nicht zu berücksichtigen.
 (7) In ganztägigen Schulformen ist der Bemessung von Dienstzulagenansprüchen für Inhaber der im § 58 Abs. 1 bis 3 (gegebenenfalls in Verbindung mit § 59 Abs. 1) angeführten Funktionen jene Dienstzulagengruppe zugrunde zu legen, die sich ohne Einrechnung der Gruppen des Betreuungsteiles ergeben hätte.
 (8) Die Abs. 1 bis 7 sind auf die zu Direktoren ernannten fachlichen Leiter von Universitätsinstituten und auf die zu Direktoren ernannten Leiter von Bundeskonvikten sinngemäß anzuwenden.
-(9) Der Schulcluster-Leitung gemäß § 207o BDG 1979 gebührt eine Dienstzulage in der Höhe, wie sie gemäß Abs. 2 lit. b in Verbindung mit Abs. 2a in der Dienstzulagengruppe I in der jeweiligen Dienstzulagenstufe vorgesehen ist. Abs. 3 und 4 ist anzuwenden. Abs. 6 erster Satz ist mit der Maßgabe anzuwenden, dass bezüglich der Erhöhung der Dienstzulage um bis zu 15vH alle Merkmale heranzuziehen sind, die bei der Ermittlung der Dienstzulagen der Schulleitungen zu berücksichtigen wären. Abs. 6 ist mit folgender Maßgabe anzuwenden: An die Stelle der für die Erhöhung der Dienstzulage erforderlichen Zahl von Klassen tritt die Zahl der Gruppen von jeweils 25 Schülerinnen und Schülern der jeweiligen Schule; bei der Berechnung der Zahl der Gruppen ist das Ergebnis der Division auf die nächste ganze Zahl aufzurunden; diese für jede Schule ermittelten Zahlen sind zu summieren; § 207n Abs. 3 letzter Satz BDG 1979 ist für die Ermittlung der Anzahl der Schülerinnen und Schüler anzuwenden.
-(9a) Der Schulcluster-Leitung gemäß § 26d LDG 1984 gebührt eine Dienstzulage in der Höhe, wie sie gemäß § 106 Abs. 2 Z 9 LDG 1984 in Verbindung mit Abs. 2a vorgesehen ist, wobei Schulcluster mit mehr als 200 Schülerinnen und Schülern der Dienstzulagengruppe I sowie Schulcluster mit bis zu 200 Schülerinnen und Schülern der Dienstzulagengruppe IV zugeordnet werden. Abs. 3 und 4 ist anzuwenden. Abs. 6 zweiter Satz ist mit folgender Maßgabe anzuwenden:
+(9) Der Schulcluster-Leitung gemäß § 207o BDG 1979 gebührt eine Dienstzulage in der Höhe, wie sie gemäß Abs. 2 lit. b in Verbindung mit Abs. 2a in der Dienstzulagengruppe I in der jeweiligen Dienstzulagenstufe vorgesehen ist. Abs. 3 und 4 ist anzuwenden. Abs. 6 erster Satz ist mit der Maßgabe anzuwenden, dass bezüglich der Erhöhung der Dienstzulage um bis zu 15vH alle Merkmale heranzuziehen sind, die bei der Ermittlung der Dienstzulagen der Schulleitungen zu berücksichtigen wären. Abs. 6 ist mit folgender Maßgabe anzuwenden: An die Stelle der für die Erhöhung der Dienstzulage erforderlichen Zahl von Klassen tritt die Zahl der Gruppen von jeweils 20 Schülerinnen und Schülern der jeweiligen Schule; bei der Berechnung der Zahl der Gruppen ist das Ergebnis der Division auf die nächste ganze Zahl aufzurunden; diese für jede Schule ermittelten Zahlen sind zu summieren; § 207n Abs. 3 letzter Satz BDG 1979 ist für die Ermittlung der Anzahl der Schülerinnen und Schüler anzuwenden.
+(9a) Der Schulcluster-Leitung gemäß § 26d LDG 1984 gebührt eine Dienstzulage in der Höhe, wie sie gemäß § 106 Abs. 2 Z 10 LDG 1984 in Verbindung mit Abs. 2a vorgesehen ist, wobei Schulcluster mit mehr als 200 Schülerinnen und Schülern der Dienstzulagengruppe I sowie Schulcluster mit bis zu 200 Schülerinnen und Schülern der Dienstzulagengruppe IV zugeordnet werden. Abs. 3 und 4 ist anzuwenden. Abs. 6 zweiter Satz ist mit folgender Maßgabe anzuwenden:
 - 1. An die Stelle der für die Erhöhung der Dienstzulage erforderlichen Zahl von Klassen tritt die Zahl der Gruppen von jeweils 6,5 Schülerinnen und Schülern der Sonderschule und von je 20 Schülerinnen und Schülern der übrigen allgemein bildenden Pflichtschulen.
 - 2. Bei der Berechnung der Zahl der Gruppen ist das Ergebnis der Division auf die nächste ganze Zahl aufzurunden; diese für jede Schule ermittelten Zahlen sind zu summieren.
 - 3. § 207n Abs. 3 letzter Satz BDG 1979 gilt für die Ermittlung der Anzahl der Schülerinnen und Schüler.
@@ -3154,15 +3156,13 @@ des für den letzten Monat des Dienstverhältnisses gebührenden Monatsbezuges.
 (5) Die gemäß Abs. 4 zurückzuerstattende Abfertigung ist von jener Dienstbehörde mit Bescheid festzustellen, die im Zeitpunkt des Ablaufs des befristeten Dienstverhältnisses der Militärperson auf Zeit zuständig gewesen ist. Der Anspruch auf Rückerstattung der Abfertigung verjährt nach drei Jahren ab der Aufnahme in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft. Die §§ 13a Abs. 2 und 13b Abs. 4 sind anzuwenden.
 
 ## § 90a
-<!-- {"label":"§ 90a","id":"NOR40212357","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 90a","id":"NOR40265643","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **UNTERABSCHNITT C**
 **Gemeinsame Bestimmungen**
 **Fixgehalt**
 § 90a. (1) Militärpersonen während der Truppenoffiziersausbildung oder der Unteroffiziersausbildung gebührt anstelle des Gehaltes nach den §§ 85 oder 89 ein Gehalt (Fixgehalt) nach Abs. 2.
-(2) Das Fixgehalt beträgt für Militärpersonen
-- 1. in der Truppenoffiziersausbildung 118,97% des vollen Gehaltes einer Militärperson der Verwendungsgruppe M ZUO der Gehaltsstufe 1,
-- 2. in der Unteroffiziersausbildung 127,28% des vollen Gehaltes einer Militärperson der Verwendungsgruppe M ZCh der Gehaltsstufe 1.
+(2) Das Fixgehalt beträgt für Militärpersonen in der Truppenoffiziers- und der Unteroffiziersausbildung 127,28% des vollen Gehaltes einer Militärperson der Verwendungsgruppe M ZCh der Gehaltsstufe 1.
 (3) Durch das Fixgehalt gelten alle Mehrleistungen der Militärperson in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 21,38% des Fixgehaltes gelten als Abgeltung für zeitliche Mehrleistungen.
 (4) Auf Militärpersonen auf Zeit, die ein Fixgehalt erhalten, ist § 4 Abs. 2 der Regelungen für die Planstellenbewirtschaftung gem. § 44 BHG 2013 des Personalplanes anzuwenden.
 (5) Auf Militärpersonen nach Abs. 1 sind § 48 Abs. 3a und Abs. 3b BDG 1979 nicht anzuwenden.
@@ -5798,7 +5798,7 @@ hat die Dienstbehörde auf spätestens bis zum Ablauf des 31. Dezember 2021 einz
 Die ab dem Monat der Kundmachung des Bundesgesetzes BGBl. I Nr. 137/2023 zurückgelegte Dienstzeit ist in das Besoldungsdienstalter gemäß Z 1 oder 2 nicht einzurechnen.
 
 ## § 169g
-<!-- {"label":"§ 169g","id":"NOR40256456","since":"2023-11-16","amended_by":"BGBl. I Nr. 137/2023"} -->
+<!-- {"label":"§ 169g","id":"NOR40265644","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Vergleichsstichtag**
 § 169g. (1) Der Vergleichsstichtag wird dadurch ermittelt, dass die Zeiten, die bei der Ermittlung des Vorrückungsstichtags voranzustellen waren oder bei Außerachtlassung der Altersgrenze von 18 Jahren voranzustellen gewesen wären, nach Maßgabe der Abs. 2 bis 6 dem Tag der Anstellung vorangestellt werden.
@@ -5819,7 +5819,7 @@ zurückgelegt wurden. Wenn die für die Beamtin oder den Beamten geltenden schul
   - a) vor Vollendung des 18. Lebensjahres zurückgelegt wurden oder
   - b) nach Vollendung des 18. Lebensjahres zurückgelegt wurden, wenn für die Voranstellung von sonstigen Zeiten im öffentlichen Interesse nach § 12 Abs. 3 in der damals geltenden Fassung eine Höchstgrenze gesetzlich vorgesehen war.
 Bei der Bemessung eines allfälligen Überstellungsverlusts gelten diese Zeiten als Zeiten in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft;
-- 4. sind jene sonstige Zeiten, die nicht zur Gänze dem Tag der Anstellung voranzustellen sind, ausschließlich insoweit zu berücksichtigen, als diese nach dem 30. Juni jenes Kalenderjahres zurückgelegt wurden, in dem die allgemeine Schulpflicht von neun Schuljahren absolviert wurde, und das ausschließlich im Umfang von 42,86% des Gesamtausmaß dieser sonstigen Zeiten in Tagen; hat die Beamtin oder der Beamte weniger als neun Schuljahre absolviert, so ist der 30. Juni jenes Kalenderjahres maßgebend, in dem sie oder er nach den inländischen Vorschriften über die allgemeine Schulpflicht neun Schuljahre absolviert hätte;
+- 4. sind jene sonstige Zeiten, die nicht zur Gänze dem Tag der Anstellung voranzustellen sind, ausschließlich insoweit zu berücksichtigen, als diese nach dem 30. Juni jenes Kalenderjahres zurückgelegt wurden, in dem die allgemeine Schulpflicht von neun Schuljahren absolviert wurde, und das ausschließlich im Umfang von 42,86% des Gesamtausmaßes dieser sonstigen Zeiten in Tagen; hat die Beamtin oder der Beamte weniger als neun Schuljahre absolviert, so ist der 30. Juni jenes Kalenderjahres maßgebend, in dem sie oder er nach den inländischen Vorschriften über die allgemeine Schulpflicht neun Schuljahre absolviert hätte;
 - 5. sind Zeiten in einem Ausbildungsverhältnis zu einer inländischen Gebietskörperschaft als Lehrling nur dann voranzustellen, wenn die Beamtin oder der Beamte nach dem 31. März 2000 ins Dienstverhältnis eingetreten ist;
 - 6. sind Zeiten einer Tätigkeit als Wissenschaftlicher (Künstlerischer) Mitarbeiter (in Ausbildung) gemäß § 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 463/1974, nur dann voranzustellen, wenn die Beamtin oder der Beamte nach dem 30. September 2001 ins Dienstverhältnis eingetreten ist.
 (4) Waren nach den für den Vorrückungsstichtag gemäß § 169f Abs. 4 letzter Satz geltenden Vorschriften die sonstigen Zeiten, die nicht zur Gänze voranzustellen waren, nur bis zum Höchstausmaß von insgesamt drei Jahren zur Hälfte zu berücksichtigen, so sind die sonstigen Zeiten gemäß Abs. 3 Z 4 für den Vergleichsstichtag nur bis zum Höchstausmaß von insgesamt drei Jahren und sechs Monaten zu 42,86% zu berücksichtigen.
@@ -5889,7 +5889,7 @@ mit 1. Jänner 2024 um 9,15 v.H., mindestens jedoch um 192,0 €, und werden sod
 § 174a. Soweit dieses Bundesgesetz Mitwirkungsbefugnisse der Bundesregierung oder der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport bei Rechtsakten anderer Behörden vorsieht, beziehen sich diese nicht auf Rechtsakte der Bundespräsidentin oder des Bundespräsidenten, der Präsidentin oder des Präsidenten des Nationalrates, der Präsidentin oder des Präsidenten des Verfassungsgerichtshofes, der Präsidentin oder des Präsidenten des Verwaltungsgerichtshofes, der Präsidentin oder des Präsidenten des Rechnungshofes und der oder des Vorsitzenden der Volksanwaltschaft.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40257832","since":"2023-12-29","amended_by":"BGBl. I Nr. 166/2023"} -->
+<!-- {"label":"§ 175","id":"NOR40265645","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -6388,6 +6388,12 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 (111) In der Fassung der Dienstrechts-Novelle 2023, BGBl. I Nr. 166/2023, treten in Kraft:
 - 1. § 28 Abs. 1 und 3, § 29 Abs. 2, § 30 Abs. 1, § 31 Abs. 2, § 34 Abs. 1 und 1a, § 40a Abs. 1, § 40b Abs. 2, § 40c Abs. 1, § 48 Abs. 1, § 48a Abs. 1, § 49 Abs. 2 und 2a, § 50 Abs. 3 und 4, § 52 Abs. 1, § 53b Abs. 1, § 54c Abs. 1 und 3, § 54d Abs. 2, § 55 Abs. 1, § 56, § 57 Abs. 2, § 58 Abs. 4, 6 und 9, § 59 Abs. 2, § 59a Abs. 1 bis 3 und Abs. 5a Z 2, § 59b, § 60 Abs. 1a, 3 und 4, § 60a Abs. 2, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1 und 2, § 62 Abs. 2, § 63 Abs. 2, § 63b Abs. 4 und 8, § 63d Abs. 1 und 2, § 65 Abs. 1, § 66 Abs. 1, § 72, § 73 Abs. 2, § 74 Abs. 1, § 74a Abs. 1, § 75 Abs. 1 und 1a, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 86 Abs. 2, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 92 Abs. 1 und 1a, § 98 Abs. 2, § 101 Abs. 2 Z 2 bis 6, § 101a Abs. 5, § 109, § 110, § 111 Abs. 2, § 112 Abs. 1, § 115 Abs. 1, § 117a Abs. 2, § 117b Abs. 2, § 117c Abs. 1 und 3, § 117e Abs. 1 und 1a, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 138 Z 3, § 140 Abs. 1 und 3, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 164 Abs. 1, § 170a samt Überschrift mit 1. Jänner 2024;
 - 2. § 7 Abs. 4 mit dem der Kundmachung folgenden Tag.
+(112) In der Fassung der Dienstrechts-Novelle 2024, BGBl. I Nr. 143/2024, treten in Kraft:
+- 1. § 59c Abs. 1 und § 63e samt Überschrift mit 1. September 2024;
+- 2. § 13d Abs. 3 und 4, § 17 Abs. 3, § 20b Abs. 6 sowie § 23 Abs. 1 mit 1. Jänner 2025;
+- 3. § 12a Abs. 4a Z 3 und 4 mit 1. September 2025;
+- 4. § 12c Abs. 4, § 22 Abs. 10 Z 3 und 4, § 23b Abs. 2a, § 23c Abs. 5, § 27 Abs. 2a, § 57 Abs. 9 und 9a, und § 90a Abs. 2, § 169g Abs. 3 Z 4 sowie der Entfall des § 20c Abs. 4 mit dem der Kundmachung folgenden Tag;
+- 5. § 12 Abs. 7 mit dem der Kundmachung folgenden Tag; bereits im Dienststand befindliche Beamtinnen und Beamte können bis zum Ablauf des 31. Dezember 2026 die Anrechnung von Zeiten gemäß § 12 Abs. 7 erster Satz beantragen.
 (________________
 Anm. 1: Endtermin verlängert:
 gemäß BGBl. II Nr. 136/2021 bis zum Ablauf des 31.5.2021);
