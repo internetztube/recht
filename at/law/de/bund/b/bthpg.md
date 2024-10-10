@@ -252,14 +252,14 @@ der Nebengebührenzulage zum Ruhegenuß.
 § 9. Die für Bundesbeamte jeweils geltenden bundesgesetzlichen Vorschriften über den besonderen Sterbekostenbeitrag sind sinngemäß anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40137724","since":"2014-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40265386","since":"2024-10-10","amended_by":"BGBl. I Nr. 145/2024"} -->
 
 **Pensionsbeitrag**
 § 10. (1) Bundestheaterbedienstete des Dienststandes, auf die dieses Bundesgesetz anzuwenden ist, haben von ihren Dienstbezügen, von den Sonderzahlungen und vom Nebengebührendurchschnittssatz Pensionsbeiträge im Ausmaß der nachstehenden Prozentsätze zu entrichten.
 (2) Der Pensionsbeitrag beträgt für
 - 1. Ballettmitglieder und Solosänger 15,69%,
 - 2. die sonstigen Bundestheaterbediensteten 12,55%
-des Dienstbezuges, der Sonderzahlungen und – sofern § 6a anzuwenden ist – des Nebengebührendurchschnittssatzes. Der der Bemessung des Pensionsbeitrages zugrunde zu legende Dienstbezug darf 5 096,3 € nicht überschreiten. Der Betrag von 5 096,3 € ändert sich erstmals zum 1. Jänner 2003 jeweils um den gleichen Hundertsatz, um den das Gehalt eines Beamten der Allgemeinen Verwaltung der Dienstklasse VIII, Gehaltsstufe 7, zuzüglich allfälliger Teuerungszulagen geändert wird.
+des Dienstbezuges, der Sonderzahlungen und – sofern § 6a anzuwenden ist – des Nebengebührendurchschnittssatzes. Der der Bemessung des Pensionsbeitrages zugrunde zu legende Dienstbezug darf 5 096,3 € nicht überschreiten. Der Betrag von 5 096,3 € ändert sich erstmals zum 1. Jänner 2003 jeweils um den gleichen Hundertsatz, um den das Gehalt einer Beamtin oder eines Beamten der Allgemeinen Verwaltung der Dienstklasse VIII, Gehaltsstufe 7, zuzüglich allfälliger Teuerungszulagen geändert wird.
 (2a) Der Pensionsbeitrag beträgt für Bundestheaterbedienstete der in den folgenden Tabellen angeführten Geburtsjahrgänge abweichend von Abs. 2 und von § 18c Abs. 4 bis 7 den sich aus den folgenden Tabellen ergebenden Prozentsatz der Bemessungsgrundlage:
 | anstelle des für sie im Jahr 2004 maßgeblichen Beitragssatzes von 12,55% für Bezugsteile | anstelle des für sie im Jahr 2004 maßgeblichen Beitragssatzes von 11,05% für Bezugsteile | anstelle des für sie im Jahr 2004 maßgeblichen Beitragssatzes von 15,69% für Bezugsteile | anstelle des für sie im Jahr 2004 maßgeblichen Beitragssatzes von 13,82% für Bezugsteile |
 | Der Beitrags-satz beträgt für Bundes-theaterbe-dienstete der Geburts-jahrgänge | bis zur monatli-chen Höchst-beitrags-grundlage nach § 45 ASVG | über der monatli-chen Höchst-beitrags-grundlage nach § 45 ASVG | bis zur monatli-chen Höchst-beitrags-grundlage nach § 45 ASVG | über der monatli-chen Höchst-beitrags-grundlage nach § 45 ASVG | bis zur monatli-chen Höchst-beitrags-grundlage nach § 45 ASVG | über der monatli-chen Höchst-beitrags-grundlage nach § 45 ASVG | bis zur monatli-chen Höchst-beitrags-grundlage nach § 45 ASVG | über der monatli-chen Höchst-beitrags-grundlage nach § 45 ASVG |
@@ -301,7 +301,7 @@ des sich nach § 5a Abs. 2 ergebenden Betrages für je 5,7 Tage der gemäß § 7
 § 10a. Die Bestimmungen über den Beitrag gemäß § 13a und § 91 Abs. 5 und 6 des Pensionsgesetzes 1965, BGBl. Nr. 340, sind auf die nach diesem Bundesgesetz gebührenden monatlich wiederkehrenden Leistungen anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40256645","since":"2023-11-16","amended_by":"BGBl. I Nr. 134/2023"} -->
+<!-- {"label":"§ 11","id":"NOR40265387","since":"2024-10-10","amended_by":"BGBl. I Nr. 145/2024"} -->
 
 **Anpassung der Ruhe(Versorgungs)genüsse**
 § 11. (1) Die nach diesem Bundesgesetz gebührenden Ruhe- und Versorgungsbezüge sind zum selben Zeitpunkt und im selben Ausmaß wie die Pensionen in der gesetzlichen Pensionsversicherung anzupassen, wenn auf sie bereits
@@ -340,6 +340,7 @@ gebührenden und der Pensionsanpassung zum 1. Jänner 2021 unterliegenden Ruhe- 
 (9) § 775 ASVG ist sinngemäß anzuwenden.
 (10) § 775 Abs. 6 ASVG ist bei der Pensionsanpassung für das Jahr 2023 bei der erstmaligen Anpassung nach Abs. 1 sinngemäß anzuwenden.
 (11) § 790 ASVG ist sinngemäß anzuwenden.
+(12) § 807 ASVG ist sinngemäß anzuwenden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12094449","since":"1977-01-01","amended_by":"BGBl. Nr. 688/1976"} -->
@@ -658,8 +659,67 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 | 2022 | 1,097 |
 | 2023 | 1,000 |
 
+## § 18p
+<!-- {"label":"§ 18p","id":"NOR40265390","since":"2024-10-10","amended_by":"BGBl. I Nr. 145/2024"} -->
+
+**Erhöhung der Aufwertungsfaktoren 2025**
+§ 18p. Bei der Bemessung von Ruhebezügen, die erstmals im Kalenderjahr 2025 gebühren – ausgenommen nach Versetzungen in den Ruhestand gemäß § 2f, bei denen die jeweiligen Anspruchsvoraussetzungen erst ab Jänner 2025 vorgelegen sind – sind die Beitragsgrundlagen anstelle der in § 5a Abs. 1 Z 2 genannten ASVG-Aufwertungsfaktoren mit folgenden Aufwertungsfaktoren aufzuwerten:
+| Jahr | Faktor |
+| 1973 | 4,472 |
+| 1974 | 4,030 |
+| 1975 | 3,787 |
+| 1976 | 3,561 |
+| 1977 | 3,357 |
+| 1978 | 3,193 |
+| 1979 | 3,054 |
+| 1980 | 2,918 |
+| 1981 | 2,780 |
+| 1982 | 2,687 |
+| 1983 | 2,613 |
+| 1984 | 2,526 |
+| 1985 | 2,430 |
+| 1986 | 2,379 |
+| 1987 | 2,325 |
+| 1988 | 2,280 |
+| 1989 | 2,230 |
+| 1990 | 2,135 |
+| 1991 | 2,041 |
+| 1992 | 1,960 |
+| 1993 | 1,881 |
+| 1994 | 1,841 |
+| 1995 | 1,787 |
+| 1996 | 1,745 |
+| 1997 | 1,745 |
+| 1998 | 1,723 |
+| 1999 | 1,700 |
+| 2000 | 1,693 |
+| 2001 | 1,674 |
+| 2002 | 1,656 |
+| 2003 | 1,650 |
+| 2004 | 1,634 |
+| 2005 | 1,608 |
+| 2006 | 1,571 |
+| 2007 | 1,547 |
+| 2008 | 1,518 |
+| 2009 | 1,471 |
+| 2010 | 1,450 |
+| 2011 | 1,434 |
+| 2012 | 1,395 |
+| 2013 | 1,356 |
+| 2014 | 1,325 |
+| 2015 | 1,303 |
+| 2016 | 1,287 |
+| 2017 | 1,278 |
+| 2018 | 1,258 |
+| 2019 | 1,233 |
+| 2020 | 1,211 |
+| 2021 | 1,193 |
+| 2022 | 1,172 |
+| 2023 | 1,108 |
+| 2024 | 1,000 |
+
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40256646","since":"2023-11-16","amended_by":"BGBl. I Nr. 134/2023"} -->
+<!-- {"label":"§ 19","id":"NOR40265388","since":"2024-10-10","amended_by":"BGBl. I Nr. 145/2024"} -->
 
 **ABSCHNITT III**
 **Sonderbestimmungen für nach dem 31. Dezember 1954 geborene Bundestheaterbedienstete**
@@ -671,6 +731,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (5) Die Gesamtpension der oder des unter diesen Abschnitt fallenden Bundestheaterbediensteten setzt sich aus dem anteiligen Ruhebezug nach Abs. 2, der anteiligen Pension nach Abs. 3 und dem Frühstarterbonus nach Abs. 6 zusammen.
 (6) Ein Frühstarterbonus in der Höhe von einem Euro gebührt der oder dem Bundestheaterbediensteten für jeden im Pensionskonto enthaltenen Beitragsmonat auf Grund einer Erwerbstätigkeit, der vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurde. Der Frühstarterbonus gebührt nur dann, wenn mindestens 300 Beitragsmonate auf Grund einer Erwerbstätigkeit im Pensionskonto vorliegen, von denen mindestens zwölf vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurden, und ist mit dem Höchstausmaß von 60 Euro begrenzt. An die Stelle der in den ersten beiden Sätzen genannten Beträge treten bei Bemessungen ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2023, die unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachten Beträge.
 (7) § 34 APG ist sinngemäß auf den nach dem APG bemessenen Teil der Pension anzuwenden.
+(8) § 37 APG ist sinngemäß auf den nach dem APG bemessenen Teil der Pension anzuwenden.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40115939","since":"2005-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
@@ -733,8 +794,13 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 
 § 21e. § 34 APG ist sinngemäß anzuwenden.
 
+## § 21f
+<!-- {"label":"§ 21f","id":"NOR40265391","since":"2024-10-10","amended_by":"BGBl. I Nr. 145/2024"} -->
+
+§ 21f. § 37 APG ist sinngemäß anzuwenden.
+
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40252098","since":"2023-04-21","amended_by":"BGBl. I Nr. 36/2023"} -->
+<!-- {"label":"§ 22","id":"NOR40265389","since":"2024-10-10","amended_by":"BGBl. I Nr. 145/2024"} -->
 
 **ABSCHNITT IV**
 **SCHLUSSBESTIMMUNGEN**
@@ -851,7 +917,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 - 2. § 2e Abs. 3 mit 1. Jänner 2021.
 (50) § 11 Abs. 1 sowie § 19 Abs. 3, 5 und 6 treten mit 1. Jänner 2022 in Kraft.
 (51) Die §§ 2a und 22 Abs. 15 in der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, treten mit dem der Kundmachung folgenden Tag in Kraft.
-(52) § 11 Abs. 1 ist – mit Ausnahme des ersten Satzes – bei den Pensionsanpassungen für die Kalenderjahre 2024 und 2025 nicht anzuwenden.
+(52) § 11 Abs. 1 ist – mit Ausnahme des ersten Satzes – bei den Pensionsanpassungen für die Kalenderjahre 2024, 2025 und 2026 nicht anzuwenden.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40229509","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
