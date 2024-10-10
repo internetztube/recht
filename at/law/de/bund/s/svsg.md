@@ -649,3 +649,9 @@ Ein gemeinsamer Rechnungskreis ist von der Hauptversammlung der Sozialversicheru
 - 2. rückwirkend mit 14. Oktober 2023 § 24 Abs. 2a;
 - 3. rückwirkend mit 1. Jänner 2020 die §§ 35 und 53 Abs. 10 sowie die Überschriften zu § 3 und zu Abschnitt II des Dritten Teiles.
 (2) § 34 Abs. 5 tritt mit Ablauf des Tages der Kundmachung außer Kraft.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR40265295","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 143/2024**
+§ 58. § 29 Abs. 1 und 1a in der Fassung Dienstrechts-Novelle 2024, BGBl. I Nr. 143/2024, tritt mit 1. November 2024 in Kraft.
