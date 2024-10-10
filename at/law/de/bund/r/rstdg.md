@@ -543,26 +543,26 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 (2) Über die Anfechtung einer bei einem Gerichtshof erster Instanz abgehaltenen Wahl entscheidet der Personalsenat des Oberlandesgerichtes, über die Anfechtung einer bei einem Oberlandesgericht oder beim Obersten Gerichtshof abgehaltenen Wahl entscheidet der Personalsenat des Obersten Gerichtshofes. Die Wahl ist neu durchzuführen, wenn es rechnerisch möglich ist, daß ohne den geltend gemachten Wahlanfechtungsgrund ein anderer Richter als Mitglied oder Ersatzmitglied gewählt gewesen wäre.
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40230497","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 46a","id":"NOR40265498","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Sonderbestimmungen für die Außensenate bei den Oberlandesgerichten**
 § 46a. (1) Sobald die Wahlergebnisse bei allen Gerichtshöfen erster Instanz eines Oberlandesgerichtssprengels endgültig feststehen, hat die Präsidentin oder der Präsident des Oberlandesgerichtes die Wahlkommission des Oberlandesgerichtes und die Wahlmitglieder der Personalsenate der Gerichtshöfe erster Instanz dieses Oberlandesgerichtssprengels – unter Anschluss der Wahlergebnisse dieser Gerichtshöfe und je einer Ausfertigung der beim Oberlandesgericht und bei den unterstellten Gerichtshöfen erster Instanz verwendeten Listen der wählbaren Richterinnen und Richter – zu einer Sitzung beim Oberlandesgericht einzuberufen, die an einem Arbeitstag im Dezember abzuhalten ist und in der die drei Außensenatsmitglieder und die sechs Außensenatsersatzmitglieder des Außensenates des Oberlandesgerichtes zu wählen sind.
-(2) Wählbar sind alle Richter des Oberlandesgerichtssprengels, die in die bei den Personalsenatswahlen verwendeten Listen der wählbaren Richter eingetragen sind.
+(2) Wählbar sind alle Richterinnen und Richter des Oberlandesgerichtssprengels, die in die bei den Personalsenatswahlen verwendeten Listen der wählbaren Richterinnen und Richter eingetragen sind.
 (3) Das Wahlrecht ist durch Übergabe des in ein zur Verfügung gestelltes Wahlkuvert gesteckten amtlichen Stimmzettels an die Wahlkommission auszuüben. Es sind Stimmzettel nach dem Muster in der Anlage 3 zu verwenden.
-(4) Gewählt sind die Richter mit den drei höchsten Punktezahlen. Die sechs Richter mit den nächstniedrigeren Punktezahlen sind als Ersatzmitglieder gewählt.
+(4) Gewählt sind die Richterinnen und Richter mit den drei höchsten Punktezahlen. Die sechs Richterinnen und Richter mit den nächstniedrigeren Punktezahlen sind als Ersatzmitglieder gewählt.
 (5) Erreicht ein Wahlmitglied oder Ersatzmitglied eines Personalsenates eines Gerichtshofes erster Instanz so viele Wahlpunkte, daß es als Außensenatsmitglied oder Außensenatsersatzmitglied gewählt wäre, hat es gegenüber der Wahlkommission nach der vorläufigen Bekanntgabe des Wahlergebnisses unverzüglich zu erklären, ob es die Wahl annimmt. Diese Erklärung kann nicht widerrufen werden.
 (6) Nimmt ein Wahlmitglied die Wahl zum Außensenatsmitglied oder Außensenatsersatzmitglied an, so scheidet es als Wahlmitglied oder Ersatzmitglied des Personalsenates des Gerichtshofes erster Instanz aus.
-(7) Nimmt ein Wahlmitglied die Wahl zum Außensenatsmitglied (Außensenatsersatzmitglied) nicht an, gilt der Richter mit der nächstniedrigeren Punkteanzahl – vorbehaltlich des Abs. 5 – als gewählt.
-(8) Das Ergebnis der Wahl ist dem Präsidenten des Obersten Gerichtshofes und dem Bundesministerium für Justiz bekanntzugeben.
-(9) § 46 ist mit der Maßgabe anzuwenden, daß jeder wählbare Richter anfechtungsberechtigt ist. Über die Anfechtung der Wahl entscheidet der Personalsenat des Obersten Gerichtshofes.
+(7) Nimmt ein Wahlmitglied die Wahl zum Außensenatsmitglied (Außensenatsersatzmitglied) nicht an, gilt die Richterin oder der Richter mit der nächstniedrigeren Punkteanzahl – vorbehaltlich des Abs. 5 – als gewählt.
+(8) Das Ergebnis der Wahl ist der Präsidentin oder dem Präsidenten des Obersten Gerichtshofes und dem Bundesministerium für Justiz bekanntzugeben.
+(9) § 46 ist mit der Maßgabe anzuwenden, dass jede wählbare Richterin oder jeder wählbare Richter anfechtungsberechtigt ist. Über die Anfechtung der Wahl entscheidet der Personalsenat des Obersten Gerichtshofes.
 
 ## § 46b
-<!-- {"label":"§ 46b","id":"NOR40230453","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 46b","id":"NOR40265499","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Sonderbestimmungen für den Außensenat des Obersten Gerichtshofes**
 § 46b. (1) Sobald die Wahlergebnisse bei allen Oberlandesgerichten endgültig feststehen, hat die Präsidentin oder der Präsident des Obersten Gerichtshofes die Wahlkommission des Obersten Gerichtshofes und die Wahlmitglieder der Personalsenate der Oberlandesgerichte – unter Anschluss der Wahlergebnisse der Oberlandesgerichte und je einer Ausfertigung der bei den Oberlandesgerichten und beim Obersten Gerichtshof verwendeten Listen der wählbaren Richterinnen und Richter – zu einer Sitzung beim Obersten Gerichtshof einzuberufen, die an einem Arbeitstag im Dezember abzuhalten ist und in der die fünf Außensenatsmitglieder und die zehn Außensenatsersatzmitglieder des Personalsenates des Obersten Gerichtshofes (Außensenat) zu wählen sind.
-(2) Wählbar sind alle Richter des Obersten Gerichtshofes und der Oberlandesgerichte, die in die bei den Personalsenatswahlen verwendeten Listen der wählbaren Richter eingetragen sind.
-(3) Gewählt sind die Richter mit den fünf höchsten Punktezahlen. Die zehn Richter mit den nächstniedrigeren Punktezahlen sind als Ersatzmitglieder gewählt.
+(2) Wählbar sind alle Richterinnen und Richter des Obersten Gerichtshofes und der Oberlandesgerichte, die in die bei den Personalsenatswahlen verwendeten Listen der wählbaren Richterinnen und Richter eingetragen sind.
+(3) Gewählt sind die Richterinnen und Richter mit den fünf höchsten Punktezahlen. Die zehn Richterinnen und Richter mit den nächstniedrigeren Punktezahlen sind als Ersatzmitglieder gewählt.
 (4) § 46a Abs. 3, 8 und 9 ist anzuwenden, Abs. 3 mit der Maßgabe, daß Stimmzettel nach dem Muster in der Anlage 4 zu verwenden sind.
 (5) Erreicht ein Wahlmitglied oder Ersatzmitglied eines Personalsenates eines Oberlandesgerichtes soviele Wahlpunkte, daß es als Außensenatsmitglied oder Außensenatsersatzmitglied gewählt wäre, hat es gegenüber der Wahlkommission nach der vorläufigen Bekanntgabe des Wahlergebnisses unverzüglich zu erklären, ob es die Wahl annimmt. Diese Erklärung kann nicht widerrufen werden.
 (6) Nimmt ein Wahlmitglied die Wahl zum Außensenatsmitglied oder Außensenatsersatzmitglied an, so scheidet es als Wahlmitglied oder Ersatzmitglied des Personalsenates des Oberlandesgerichtes aus.
@@ -683,15 +683,16 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 § 56. Die Dienstbeschreibung der Richter, die bei einer anderen Behörde als einem Gericht verwendet werden, ist nach den für diese Behörde geltenden Qualifikationsvorschriften und nur für die Dauer der Verwendung bei dieser Behörde vorzunehmen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40185735","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 57","id":"NOR40265500","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **VI. ABSCHNITT**
 **Pflichten**
 **Allgemeine Pflichten**
-§ 57. (1) Richter und Staatsanwälte sind der Republik Österreich zur Treue verpflichtet und haben die in der Republik Österreich geltende Rechtsordnung unverbrüchlich zu beachten. Sie haben sich mit voller Kraft und allem Eifer dem Dienst zu widmen, sich fortzubilden, die Pflichten ihres Amtes gewissenhaft, unparteiisch und uneigennützig zu erfüllen und die ihnen übertragenen Amtsgeschäfte so rasch wie möglich zu erledigen.
-(2) Befinden sich Richter nicht in Ausübung ihres richterlichen Amtes oder sind Richter und Staatsanwälte nicht sonst in Besorgung der übertragenen Amtsgeschäfte weisungsfrei gestellt, haben sie den dienstlichen Anordnungen ihrer Vorgesetzten Folge zu leisten und dabei die ihnen anvertrauten Interessen des Dienstes nach bestem Wissen und Können wahrzunehmen.
-(3) Richter und Staatsanwälte haben sich im und außer Dienst so zu verhalten, dass das Vertrauen in die Rechtspflege sowie das Ansehen ihrer Berufsstände nicht gefährdet wird.
-(4) Auch im Ruhestand haben Richter und Staatsanwälte das Standesansehen angemessen zu wahren.
+§ 57. (1) Richterinnen und Richter und Staatsanwältinnen und Staatsanwälte sind der Republik Österreich zur Treue verpflichtet und haben die in der Republik Österreich geltende Rechtsordnung unverbrüchlich zu beachten. Sie haben sich mit voller Kraft und allem Eifer dem Dienst zu widmen, sich fortzubilden, die Pflichten ihres Amtes gewissenhaft, unparteiisch und uneigennützig zu erfüllen und die ihnen übertragenen Amtsgeschäfte so rasch wie möglich zu erledigen.
+(2) Befinden sich Richterinnen und Richter nicht in Ausübung ihres oder seines richterlichen Amtes oder sind Richterinnen und Richter und Staatsanwältinnen und Staatsanwälte nicht sonst in Besorgung der übertragenen Amtsgeschäfte weisungsfrei gestellt, haben sie den dienstlichen Anordnungen ihrer Vorgesetzten Folge zu leisten und dabei die ihnen anvertrauten Interessen des Dienstes nach bestem Wissen und Können wahrzunehmen.
+(2a) Richterinnen und Richtern und Staatsanwältinnen und Staatsanwälten ist es im Rahmen ihrer dienstlichen Tätigkeit verboten, andere aus Gründen des Geschlechts – insbesondere unter Bedachtnahme auf den Personenstand und die Elternschaft –, der ethnischen Zugehörigkeit, Religion, Weltanschauung, Behinderung, des Alters oder der sexuellen Orientierung zu diskriminieren.
+(3) Richterinnen und Richter und Staatsanwältinnen und Staatsanwälte haben sich im und außer Dienst so zu verhalten, dass das Vertrauen in die Rechtspflege sowie das Ansehen ihrer Berufsstände nicht gefährdet wird. Dabei haben die Bediensteten insbesondere tatsächliche und vermeintliche Interessenkonflikte zu vermeiden, soweit dies zumutbar ist. Ein solcher Interessenkonflikt liegt vor, wenn die oder der Bedienstete aufgrund von bestehenden persönlichen Interessen ihre oder seine Aufgaben nicht in voller Unvoreingenommenheit, Unparteilichkeit und Objektivität wahrnehmen kann (tatsächlicher Interessenkonflikt) oder ein solcher Anschein erweckt werden könnte (vermeintlicher Interessenkonflikt).
+(4) Auch im Ruhestand haben Richterinnen und Richter und Staatsanwältinnen und Staatsanwälte das Standesansehen angemessen zu wahren.
 (5) Der Richterin oder dem Richter und der Staatsanwältin oder dem Staatsanwalt des Ruhestandes ist es für die Dauer von sechs Monaten nach Übertritt oder Versetzung in den Ruhestand untersagt, für einen Rechtsträger,
 - 1. der nicht der Kontrolle des Rechnungshofes, eines Landesrechnungshofes oder einer vergleichbaren internationalen oder ausländischen Kontrolleinrichtung unterliegt, und
 - 2. auf dessen Rechtsposition ihre oder seine dienstlichen Entscheidungen im Zeitraum von zwölf Monaten vor dem Übertritt oder der Versetzung in den Ruhestand maßgeblichen Einfluss hatten,
@@ -721,10 +722,10 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 § 58a. Der Richter ist verpflichtet, ihm zugeteilte Richteramtsanwärter und Rechtspraktikanten vorschriftsmäßig auszubilden. Einem Richter dürfen nicht mehr als zwei Richteramtsanwärter oder Rechtspraktikanten gleichzeitig zur Ausbildung zugeteilt sein.
 
 ## § 58b
-<!-- {"label":"§ 58b","id":"NOR40251049","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
+<!-- {"label":"§ 58b","id":"NOR40265501","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Schutz vor Benachteiligung**
-§ 58b. Die Richterin oder der Richter sowie die Staatsanwältin oder der Staatsanwalt, die oder der im guten Glauben den begründeten Verdacht einer in § 4 Abs. 1 des Gesetzes über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung – BAKG, BGBl. I Nr. 72/2009, genannten strafbaren Handlung oder einen Hinweis gemäß dem HinweisgeberInnenschutzgesetz – HSchG, BGBl. I Nr. 6/2023, gibt, darf durch die Vertreterin oder den Vertreter des Dienstgebers als Reaktion auf eine solche Meldung oder Hinweisgebung nicht benachteiligt werden. Dasselbe gilt, wenn die Richterin oder der Richter sowie die Staatsanwältin oder der Staatsanwalt von ihrem oder seinem Melderecht gemäß § 5 BAKG oder von ihrem oder seinem Recht auf Hinweisgebung gemäß § 6 HSchG an die gemäß § 12 HSchG zuständige interne Stelle oder an die gemäß § 15 Abs. 1 und 3 HSchG zuständige externe Stelle oder gemäß § 14 Abs. 2 HSchG Gebrauch macht. Das 4. Hauptstück des HSchG ist sinngemäß auf Personen im Zusammenhang mit Meldungen oder Hinweisgebungen nach diesem Paragraphen anzuwenden.
+§ 58b. Die Richterin oder der Richter sowie die Staatsanwältin oder der Staatsanwalt, die oder der im guten Glauben den begründeten Verdacht einer in § 4 Abs. 1 des Gesetzes über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung – BAKG, BGBl. I Nr. 72/2009, genannten strafbaren Handlung oder einen Hinweis gemäß dem HinweisgeberInnenschutzgesetz – HSchG, BGBl. I Nr. 6/2023, gibt, darf durch die Vertreterin oder den Vertreter des Dienstgebers als Reaktion auf eine solche Meldung oder Hinweisgebung nicht benachteiligt werden. Dasselbe gilt, wenn die Richterin oder der Richter sowie die Staatsanwältin oder der Staatsanwalt von ihrem oder seinem Melderecht gemäß § 5 Abs. 3 BAKG oder von ihrem oder seinem Recht auf Hinweisgebung gemäß § 6 HSchG an die gemäß § 12 HSchG zuständige interne Stelle oder an die gemäß § 15 Abs. 1 und 3 HSchG zuständige externe Stelle oder gemäß § 14 Abs. 2 HSchG Gebrauch macht. Das 4. Hauptstück des HSchG ist sinngemäß auf Personen im Zusammenhang mit Meldungen oder Hinweisgebungen nach diesem Paragraphen anzuwenden.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40249643","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
@@ -802,16 +803,23 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 (4) Eine Vergütung nach § 25 Abs. 1 des Gehaltsgesetzes 1956 gebührt dem Richter nur insoweit, als die Nebentätigkeit für den Bund ausgeübt wird.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40072866","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 64","id":"NOR40265502","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Meldepflichten**
-§ 64. (1) Ist eine Dienstverhinderung des Richters ganz oder teilweise auf das Einwirken Dritter zurückzuführen, hat der Richter dies unverzüglich seiner Dienstbehörde zu melden. Auf Verlangen der Dienstbehörde hat er sämtliche für die Geltendmachung von Ersatzansprüchen erforderlichen Daten und Beweismittel bekannt zu geben.
-(2) Ungeachtet sonstiger bundesgesetzlich festgelegter Meldepflichten hat der Richter seiner Dienstbehörde zu melden:
+§ 64. (1) Wird der Richterin oder dem Richter in Ausübung ihres oder seines Dienstes der begründete Verdacht einer von Amts wegen zu verfolgenden gerichtlich strafbaren Handlung bekannt, die den Wirkungsbereich der Dienststelle betrifft, der sie oder er angehört, so hat sie oder er dies unverzüglich der Leiterin oder dem Leiter der Dienststelle zu melden, sofern nicht gemäß den jeweiligen verfahrensrechtlichen Vorschriften vorzugehen ist.
+(2) Keine Pflicht zur Meldung nach Abs. 1 besteht, wenn die Meldung eine amtliche Tätigkeit beeinträchtigen würde, deren Wirksamkeit eines persönlichen Vertrauensverhältnisses bedarf.
+(3) Die Leiterin oder der Leiter der Dienststelle kann aus
+- 1. in der Person, auf die sich die amtliche Tätigkeit bezieht, oder
+- 2. in der amtlichen Tätigkeit selbst
+gelegenen Gründen abweichend von Abs. 2 eine Meldepflicht verfügen, sofern dadurch nicht in die richterliche Unabhängigkeit eingegriffen wird.
+(4) Die Meldepflicht gemäß Abs. 1 gilt als erfüllt, wenn durch die Richterin oder den Richter eine Meldung oder Hinweisgebung gemäß § 58b erfolgt ist.
+(5) Ist eine Dienstverhinderung der Richterin oder des Richters ganz oder teilweise auf das Einwirken Dritter zurückzuführen, hat die Richterin oder der Richter dies unverzüglich ihrer oder seiner Dienstbehörde zu melden. Auf Verlangen der Dienstbehörde hat sie oder er sämtliche für die Geltendmachung von Ersatzansprüchen erforderlichen Daten und Beweismittel bekannt zu geben.
+(6) Ungeachtet sonstiger bundesgesetzlich festgelegter Meldepflichten hat die Richterin oder der Richter ihrer oder seiner Dienstbehörde zu melden:
 - 1. Namensänderung,
 - 2. Standesveränderung,
-- 3. jede Veränderung seiner Staatsbürgerschaft oder Staatsangehörigkeit(en),
-- 4. Verlust des Amtskleides, des Dienstausweises und sonstiger Sachbehelfe,
-- 5. Besitz eines Bescheides nach § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970.
+- 3. jede Veränderung ihrer oder seiner Staatsbürgerschaft oder Staatsangehörigkeit(en),
+- 4. Verlust des Amtskleids, des Dienstausweises und sonstiger Sachbehelfe,
+- 5. Besitz eines Bescheids nach § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970.
 
 ## § 64b
 <!-- {"label":"§ 64b","id":"NOR40251050","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
@@ -1008,16 +1016,16 @@ Ein festes Gehalt gebührt:
 (4) Abweichend von Abs. 3 kann die Richterin oder der Richter an einem Tag pro Kalenderjahr Erholungsurlaub einseitig in Anspruch nehmen, sofern sie oder er für diesen Tag für ihre oder seine Vertretung in geeigneter Weise Vorsorge getroffen hat („persönlicher Feiertag“). Die Richterin oder der Richter hat das Datum der Inanspruchnahme drei Monate im Vorhinein bekannt zu geben.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40230461","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 72","id":"NOR40265503","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Urlaubsausmaß**
 § 72. (1) In jedem Kalenderjahr gebührt ein Erholungsurlaub im Ausmaß von 200 Stunden. Das Urlaubsausmaß erhöht sich ab dem Kalenderjahr, in dem der 43. Geburtstag vor dem 1. Juli liegt, auf 240 Stunden. Liegt der 43. Geburtstag in diesem Kalenderjahr nach dem 30. Juni, erhöht sich das Urlaubsausmaß ab dem darauf folgenden Kalenderjahr.
 (2) In dem Kalenderjahr, in dem das öffentlich-rechtliche Dienstverhältnis begründet wird, beträgt das Urlaubsausmaß für jeden begonnenen Monat des Dienstverhältnisses ein Zwölftel des jährlichen Ausmaßes. Hat das Dienstverhältnis in diesem Kalenderjahr ununterbrochen sechs Monate gedauert, so gebührt der volle Erholungsurlaub. Ergeben sich bei der Ermittlung des Urlaubsanspruchs Teile von Stunden, so sind sie auf ganze Stunden aufzurunden.
 (2a) Ist dem Dienstverhältnis ein Dienst- oder Ausbildungsverhältnis zum Bund unmittelbar vorangegangen, ist bei der Anwendung des Abs. 2 so vorzugehen, als ob das Dienstverhältnis mit dem ersten Tag des früheren Dienst- oder Ausbildungsverhältnisses begonnen hätte. Der im vorangegangenen Dienst- oder Ausbildungsverhältnis zum Bund verbrauchte Erholungsurlaub oder vergleichbare Freistellungsanspruch ist vom gesamten Urlaubsanspruch abzuziehen.
-(3) Das in Abs. 1 und § 72a ausgedrückte Urlaubsausmaß ändert sich entsprechend, wenn die Auslastung einer Richterin oder eines Richters gemäß §§ 75d Abs. 3, 75e, 75g, 76a, 76b, 76e oder aufgrund einer Teilauslastung nach dem MSchG oder nach dem VKG ermäßigt ist.
+(3) Das in Abs. 1 und § 72a ausgedrückte Urlaubsausmaß ändert sich entsprechend, wenn die Auslastung einer Richterin oder eines Richters gemäß §§ 75d Abs. 3, 75e, 75g, 76a, 76b, 76e, 76f oder aufgrund einer Teilauslastung nach dem MSchG oder nach dem VKG ermäßigt ist.
 (4) Anlässlich jeder Verfügung einer Änderung im Sinne des Abs. 3 ist das gemäß Abs. 1 und § 72a ausgedrückte Urlaubsausmaß für das jeweilige Kalenderjahr entsprechend der über das gesamte Kalenderjahr gemessenen durchschnittlichen Auslastung neu zu berechnen. Nicht verfallene Ansprüche auf Erholungsurlaub aus vorangegangenen Kalenderjahren bleiben davon unberührt.
 (5) Fallen in ein Kalenderjahr Zeiten
-- 1. eines Karenzurlaubs, einer Außerdienststellung oder einer Dienstfreistellung gemäß § 75d Abs. 1 oder 2 oder § 75e Abs. 1 Z 2,
+- 1. eines Karenzurlaubs, einer Außerdienststellung oder einer Dienstfreistellung gemäß § 75d Abs. 1 oder 2, § 75e Abs. 1 Z 2 oder § 75h,
 - 2. einer Karenz nach dem MSchG oder nach dem VKG oder
 - 3. einer ungerechtfertigten Abwesenheit vom Dienst,
 so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in dem Ausmaß, das dem um die Dauer dieser Zeiten verkürzten Kalenderjahr entspricht. In den Fällen der Z 1 tritt die Aliquotierung bereits ab dem Zeitpunkt der jeweiligen Verfügung und im Fall der Z 2 ab Antritt ein.
@@ -1179,7 +1187,7 @@ zu gewähren. Auf die Ermäßigung des regelmäßigen Dienstes ist § 76c Abs. 1
 (7) Die Inanspruchnahme eines Frühkarenzurlaubs durch eine Person für dasselbe Kind (dieselben Kinder) ist nur einmal zulässig.
 
 ## § 75g
-<!-- {"label":"§ 75g","id":"NOR40185746","since":"2016-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 75g","id":"NOR40265504","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Herabsetzung der Auslastung aufgrund von Krankheit**
 § 75g. (1) Der regelmäßige Dienst der Richterin oder des Richters kann auf ihren oder seinen Antrag nach einem längeren Krankenstand bis auf die Hälfte herabgesetzt werden, wenn der Verwendung im beantragten Ausmaß keine wichtigen dienstlichen Interessen entgegenstehen. Ein längerer Krankenstand liegt vor, wenn die Dienstverhinderung durch Krankheit oder Unfall ununterbrochen länger als 91 Kalendertage dauert. Die Richterin oder der Richter hat eine ärztliche Bestätigung betreffend die Dienstfähigkeit sowie eine zeitliche Perspektive über die mögliche Dauer der eingeschränkten Dienstfähigkeit vorzulegen. Eine Herabsetzung ist längstens für die Dauer von zwei Jahren zulässig, wobei Verlängerungen um bis zu zwei weitere Jahre möglich sind, wenn die Richterin oder der Richter der Vertrauensärztin oder dem Vertrauensarzt der Dienstbehörde jeweils ein entsprechendes ärztliches Gutachten über die Dienstfähigkeit vorlegt. Auf eine neue Erkrankung oder eine neuerliche Verschlechterung des Gesundheitszustandes, der ein längerer Krankenstand vorausgegangen ist, sind Zeiten einer vorangegangenen Herabsetzung nicht anzurechnen. Eine neue Erkrankung oder eine neuerliche Verschlechterung des Gesundheitszustandes liegt vor, wenn seit dem Ende der letzten Herabsetzung ein Zeitraum von zumindest zwei Jahren vergangen ist.
@@ -1187,7 +1195,15 @@ zu gewähren. Auf die Ermäßigung des regelmäßigen Dienstes ist § 76c Abs. 1
 (3) Auf Anordnung der Dienstbehörde hat sich die Richterin oder der Richter weiteren ärztlichen Untersuchungen zu unterziehen.
 (4) Auf Antrag der Richterin oder des Richters ist die Herabsetzung vorzeitig zu beenden.
 (5) Tritt innerhalb von sechs Monaten nach Herabsetzung der regelmäßigen Wochendienstzeit abermals eine Dienstverhinderung durch Krankheit ein, gilt sie als Fortsetzung der früheren Dienstverhinderung.
-(6) Die Bemessungsbasis für die Ansprüche bei Dienstverhinderung gemäß § 13c Abs. 1 GehG wird durch eine Herabsetzung gemäß Abs. 1 nicht verändert.
+(6) Einer Richterin oder einem Richter, der oder dem eine Herabsetzung der Auslastung nach Abs. 1 gewährt wurde, gebührt der Monatsbezug in jenem Ausmaß, das der Richterin oder dem Richter bei Anwendung des § 13c GehG gebühren würde, mindestens jedoch im tatsächlichen Beschäftigungsausmaß.
+
+## § 75h
+<!-- {"label":"§ 75h","id":"NOR40265508","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+
+**Dienstfreistellung zur Begleitung von Kindern bei Rehabilitationsaufenthalt**
+§ 75h. (1) Die Richterin oder der Richter, deren oder dessen Kind, Wahl- oder Pflegekind oder leibliches Kind der Ehegattin bzw. des Ehegatten oder der eingetragenen Partnerin bzw. des eingetragenen Partners oder der Lebensgefährtin bzw. des Lebensgefährten, welches das 14. Lebensjahr noch nicht vollendet hat und dem vom zuständigen Träger der Sozialversicherung oder vom Land im Rahmen der Behindertenhilfe ein stationärer Aufenthalt im Rahmen einer Rehabilitationseinrichtung bewilligt wurde, hat für höchstens vier Wochen pro Kalenderjahr zum Zweck der notwendigen Begleitung des Kindes Anspruch auf Dienstfreistellung gegen Entfall der Bezüge.
+(2) Eine gleichzeitige Inanspruchnahme der Dienstfreistellung durch beide Elternteile ist nicht zulässig, es sei denn, dass die Teilnahme beider Elternteile therapeutisch notwendig ist. Im Fall der gleichzeitigen Inanspruchnahme der Dienstfreistellung darf deren Dauer insgesamt höchstens vier Wochen betragen. Die Dienstfreistellung kann zwischen den Betreuungspersonen geteilt werden, wobei ein Teil mindestens eine Woche zu betragen hat. Die Inanspruchnahme einer Pflegefreistellung nach § 75c im Zusammenhang mit einer Dienstfreistellung nach Abs. 1 ist für diesen Anlassfall nicht zulässig.
+(3) Die Richterin oder der Richter, die oder der eine Dienstfreistellung gemäß Abs. 1 in Anspruch nehmen will, hat die Bewilligung der Rehabilitation durch den Träger der Sozialversicherung oder das Land spätestens eine Woche nach deren Zugang der Dienstbehörde unter Bekanntgabe des Beginns und der Dauer der Rehabilitation vorzulegen.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12114076","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -1233,13 +1249,13 @@ bis auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
 (5) Soweit für eine neuerliche Herabsetzung der Auslastung nur mehr weniger als ein Jahr zur Verfügung steht, kann abweichend vom § 76a Abs. 2 die Auslastung für diesen kürzeren Zeitraum herabgesetzt werden.
 
 ## § 76d
-<!-- {"label":"§ 76d","id":"NOR40249651","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 76d","id":"NOR40265505","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 § 76d. (1) Der Monatsbezug und die Aufwandsentschädigung des Richters nach den §§ 68c oder 170a gebühren im aliquoten Ausmaß, wenn
-- 1. seine Auslastung nach den §§ 75e, 75g, 76a, 76b, 76e oder 76f herabgesetzt worden ist oder
+- 1. seine Auslastung nach den §§ 75e, 75g Abs. 2, 76a, 76b, 76e oder 76f herabgesetzt worden ist oder
 - 2. er eine Teilauslastung nach dem MSchG oder nach dem VKG in Anspruch nimmt.
 Diese Verminderung wird abweichend vom § 6 des Gehaltsgesetzes 1956 für den Zeitraum wirksam, für den die Maßnahme nach der Z 1 oder 2 gilt.
-(2) Für den Zeitraum der Herabsetzung der Auslastung oder der Teilauslastung umfaßt die Bemessungsgrundlage des Pensionsbeitrages nach § 22 des Gehaltsgesetzes 1956 die nach Abs. 1 aliquotierten Bezüge, für den Zeitraum der gänzlichen Dienstfreistellung nach § 75e Abs. 1 Z 2 ist kein Pensionsbeitrag zu leisten.
+(2) Für den Zeitraum der Herabsetzung der Auslastung oder der Teilauslastung umfaßt die Bemessungsgrundlage des Pensionsbeitrages nach § 22 des Gehaltsgesetzes 1956 die nach Abs. 1 aliquotierten Bezüge, für den Zeitraum der gänzlichen Dienstfreistellung nach § 75e Abs. 1 Z 2 oder einer Dienstfreistellung nach § 75h ist kein Pensionsbeitrag zu leisten.
 (3) § 15a des Gehaltsgesetzes 1956 und § 59 Abs. 2 des Pensionsgesetzes 1965 sind mit der Maßgabe anzuwenden, daß
 - 1. an die Stelle des Begriffes der Herabsetzung der regelmäßigen Wochendienstzeit der Begriff der Herabsetzung der Auslastung und
 - 2. an die Stelle des Begriffes der Teilzeitbeschäftigung der Begriff der Teilauslastung treten.
@@ -1288,11 +1304,11 @@ der oder des nahen Angehörigen.
 § 76i. Die Einführung und Verwendung von Kontrollmaßnahmen und technischen Systemen, welche die Menschenwürde berühren, ist unzulässig.
 
 ## § 76j
-<!-- {"label":"§ 76j","id":"NOR40249668","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 76j","id":"NOR40265506","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Sonstige Rechte**
 § 76j. (1) Die oder der Bedienstete, die oder der eine zulässige Nebenbeschäftigung gemäß § 63 ausübt, eine Herabsetzung der Auslastung zur Betreuung eines Kindes nach § 76a, eine Pflegeteilzeit nach § 76e, einen Frühkarenzurlaub nach § 75f oder eine Pflegefreistellung nach § 75c beantragt oder in Anspruch nimmt, darf deswegen durch die Vertreterin oder den Vertreter des Dienstgebers nicht benachteiligt werden.
-(2) Die oder der Bedienstete, darf als Reaktion auf eine angestrebte Durchsetzung eines der in Abs. 1 aufgezählten Rechte nicht benachteiligt werden. Dasselbe gilt für das Recht auf Zurverfügungstellung von Informationen zum Dienstverhältnis gemäß Art. VIII.
+(2) Die oder der Bedienstete, darf als Reaktion auf eine angestrebte Durchsetzung eines der in Abs. 1 aufgezählten Rechte nicht benachteiligt werden. Dasselbe gilt für das Recht auf Zurverfügungstellung von Informationen zum Dienstverhältnis gemäß Art. VIII und die gebührenden Bezüge.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40212323","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
@@ -2648,12 +2664,18 @@ Es beträgt:
 (5) Die für die Funktionsgruppen 2 bis 6 der Verwendungsgruppe A 1 in Betracht kommenden Bestimmungen der §§ 35 und 36 des GehG und der §§ 137 und 141a BDG 1979 sind auf die im Abs. 1 angeführten Staatsanwälte mit der Maßgabe anzuwenden, dass Bezugnahmen auf die Funktionsgruppen 2, 3, 4, 5 oder 6 der Verwendungsgruppe A 1 auch die gemäß Abs. 1 der entsprechenden Funktionsgruppe zugeordneten Verwendungen umfassen.
 (6) § 175 ist auf Staatsanwälte, die auf Planstellen im Bundesministerium für Justiz ernannt sind, nicht anzuwenden.
 
-## § 207
-<!-- {"label":"§ 207","id":"NOR40230493","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+## § 206
+<!-- {"label":"§ 206","id":"NOR40265509","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **5. Teil**
-**Sonderbestimmungen für Richterinnen und Richter des Bundesverwaltungsgerichts und des Bundesfinanzgerichts**
-**Ernennung der Richterinnen und Richter**
+**Sonderbestimmungen für Richterinnen und Richter des Bundesverwaltungsgerichts, des Bundesfinanzgerichts und des Verwaltungsgerichtshofs**
+**Bestimmungen für Richterinnen und Richter des Verwaltungsgerichtshofs**
+§ 206. Auf die Richterinnen und Richter des Verwaltungsgerichtshofes sind die in § 7 des Verwaltungsgerichtshofgesetzes 1985, BGBl. Nr. 10, angeführten Bestimmungen dieses Bundesgesetzes mit der Maßgabe anzuwenden, dass in den §§ 65, 66 und 168 die Worte „des Obersten Gerichtshofes“ durch die Worte „des Verwaltungsgerichtshofes“ ersetzt werden.
+
+## § 207
+<!-- {"label":"§ 207","id":"NOR40265511","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+
+**Ernennung der Richterinnen und Richter des Bundesverwaltungs- und Bundesfinanzgerichts**
 § 207. (1) Zur Richterin oder zum Richter des Bundesverwaltungsgerichts und des Bundesfinanzgerichts kann nur ernannt werden, wer
 - 1. die österreichische Staatsbürgerschaft besitzt,
 - 2. das Studium des österreichischen Rechts (§ 2a) abgeschlossen hat,
@@ -2662,7 +2684,7 @@ Es beträgt:
 - 5. Abweichend von Z 2 und 3 müssen die Richterinnen und Richter des Bundesfinanzgerichts ein einschlägiges Hochschulstudium, das dem Studium des österreichischen Rechts (§ 2a) in qualitativer und quantitativer Hinsicht entspricht, abgeschlossen haben und über eine fünfjährige einschlägige Berufserfahrung verfügen.
 (2) Vor der Ernennung der Präsidentin oder des Präsidenten oder der Vizepräsidentin oder des Vizepräsidenten ist die betreffende Planstelle von der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport, vor der Ernennung einer Richterin oder eines Richters von der Präsidentin oder vom Präsidenten zur allgemeinen Bewerbung auszuschreiben. Die Ausschreibung hat möglichst drei Monate vor, spätestens jedoch innerhalb eines Monats nach Freiwerden der Planstelle zu erfolgen.
 (3) Die Ausschreibung ist auf der beim Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport eingerichteten Website „Karriere Öffentlicher Dienst“ und zusätzlich im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen. Die Ausschreibung kann daneben auch auf andere geeignete Weise verlautbart werden.
-(4) Spätere Ernennungen gemäß § 25 Abs. 1 können bei Vorliegen der Voraussetzungen gemäß Abs. 1 Z 1 und Z 2 erfolgen, wenn die Richterin oder der Richter des Bundesverwaltungs- oder des Bundesfinanzgerichtes, eines Landesverwaltungsgerichtes oder des Verwaltungsgerichtshofes eine tatsächliche Dienstzeit von fünf Jahren als Richterin oder Richter zurückgelegt hat. Die in § 72 Abs. 5 angeführten Zeiten sind nicht einzurechnen.
+(4) Spätere Ernennungen gemäß § 25 Abs. 1 und § 174 Abs. 1 können bei Vorliegen der Voraussetzungen gemäß Abs. 1 Z 1 und Z 2 erfolgen, wenn die Richterin oder der Richter des Bundesverwaltungs- oder des Bundesfinanzgerichtes, eines Landesverwaltungsgerichtes oder des Verwaltungsgerichtshofes eine tatsächliche Dienstzeit von fünf Jahren als Richterin oder Richter zurückgelegt hat. Die in § 72 Abs. 5 angeführten Zeiten sind nicht einzurechnen.
 
 ## § 209
 <!-- {"label":"§ 209","id":"NOR40145684","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
@@ -2709,7 +2731,7 @@ Es beträgt:
 § 211b. Bei Bediensteten, bei denen das Besoldungsdienstalter nach § 12 GehG festgesetzt wird, sind Zeiten der Gerichtspraxis als Zeiten nach § 12 Abs. 3 GehG anrechenbar, soweit sie die Dauer nach § 5 Abs. 2 des Rechtspraktikantengesetzes (RPG), BGBl. Nr. 644/1987, überschreiten.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40263817","since":"2024-07-19","amended_by":"BGBl. I Nr. 93/2024"} -->
+<!-- {"label":"§ 212","id":"NOR40265510","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **7. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2918,6 +2940,7 @@ anzuwenden und
 - 1. § 66 Abs. 1 und 12, § 67, § 68, § 168 Abs. 2, § 169a, § 170 Abs. 1, § 190 Abs. 1 und 7, § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 mit 1. Jänner 2024;
 - 2. § 32 Abs. 7 und § 50 Abs. 4 mit dem der Kundmachung folgenden Tag.
 (80) § 111 Z 5 in der Fassung des Berufsrechts-Änderungsgesetzes 2024, BGBl. I Nr. 93/2024, tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(81) Art. I samt Überschrift, Art. II samt Überschrift, § 46a Abs. 2, 4, 7, 8 und 9, § 46b Abs. 2 und 3, § 57 Abs. 1 bis 4, § 58b, § 64 samt Überschrift, § 72 Abs. 3, § 72 Abs. 5 Z 1, § 75g Abs. 6, § 75h samt Überschrift, § 76d Abs. 1 Z 1, § 76d Abs. 2, § 76j Abs. 2, die Überschrift des 5. Teils, § 206 samt Überschrift, die Überschrift des § 207 und § 207 Abs. 4 in der Fassung der Dienstrechts-Novelle 2024, BGBl. I Nr. 143/2024, treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 212a
 <!-- {"label":"§ 212a","id":"NOR40168568","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
@@ -2936,19 +2959,18 @@ anzuwenden und
 (2) Mit der Vollziehung des 5. Teils dieses Bundesgesetzes ist in Angelegenheiten des Bundesverwaltungsgerichtes die Bundesministerin oder der Bundesminister für Justiz und in Angelegenheiten des Bundesfinanzgerichtes die Bundesministerin für Finanzen oder der Bundesminister für Finanzen betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40125862","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"Art. 1","id":"NOR40265461","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **ARTIKEL I**
 **Anwendungsbereich**
-(1) Dieses Bundesgesetz ist auf Richter, Staatsanwälte und Richteramtsanwärter anzuwenden.
-(2) Auf die Richter des Verwaltungsgerichtshofes sind die in § 7 des Verwaltungsgerichtshofgesetzes 1985, BGBl. Nr. 10, angeführten Bestimmungen dieses Bundesgesetzes mit der Maßgabe anzuwenden, daß in den §§ 65, 66 und 168 die Worte „des Obersten Gerichtshofes“ durch die Worte „des Verwaltungsgerichtshofes“ ersetzt werden.
+Dieses Bundesgesetz ist auf Richterinnen und Richter, Staatsanwältinnen und Staatsanwälte sowie Richteramtsanwärterinnen und Richteramtsanwärter anzuwenden.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR40048340","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"Art. 2","id":"NOR40265462","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **ARTIKEL II**
-**Richter**
-Richter im Sinne dieses Bundesgesetzes sind die gemäß Artikel 86 Abs. 1 des Bundes-Verfassungsgesetzes zur Ausübung der Gerichtsbarkeit ernannten Organe.
+**Richterinnen und Richter**
+Richterinnen und Richter im Sinne dieses Bundesgesetzes sind die gemäß Artikel 86 Abs. 1 und die für den Bereich des Bundes gemäß Artikel 134 Abs. 7 des Bundes-Verfassungsgesetzes zur Ausübung der Gerichtsbarkeit ernannten Organe.
 
 ## Art. 2a
 <!-- {"label":"Art. 2a","id":"NOR40251047","since":"2023-04-01","amended_by":"BGBl. I Nr. 6/2023"} -->
