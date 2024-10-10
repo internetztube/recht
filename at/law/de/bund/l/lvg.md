@@ -46,7 +46,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (14) § 20c VBG ist auf Landesvertragslehrpersonen mit der Maßgabe anzuwenden, dass während der Wiedereingliederungsteilzeit die regelmäßige Wochendienstzeit 30vH der Lehrverpflichtung nicht unterschreiten darf, wobei eine Werteinheit 1,2 Wochenstunden entspricht. Im Anwendungsbereich des § 8 Abs. 8 steht hinsichtlich der Heranziehung einer Landesvertragslehrperson zur anteiligen Supplierverpflichtung (gemäß § 23 Abs. 4) § 20c Abs. 3 VBG nicht entgegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40265397","since":"2024-09-01","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 3","id":"NOR40265398","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Zuordnung**
 § 3. (1) Für Vertragsbedienstete im Pädagogischen Dienst (Landesvertragslehrpersonen) ist die Entlohnungsgruppe pd vorgesehen.
@@ -237,10 +237,10 @@ Eine volle Lehrverpflichtung (§ 8 Abs. 3; § 43, §§ 52 und 53 LDG 1984) entsp
 (7) Die Landesvertragslehrperson unterliegt für die Dauer einer solchen Verwendung, soweit sie nicht in der Ausübung des Lehramtes besteht, den für die Bediensteten dieser Dienststelle geltenden Bestimmungen über die dienstliche Tätigkeit, die Pflichten, die Feiertagsruhe und den Urlaub.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40251067","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
+<!-- {"label":"§ 10","id":"NOR40265403","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Amtsverschwiegenheit, Meldepflichten, Nebenbeschäftigung**
-§ 10. (1) Auf Landesvertragslehrpersonen, die Privatschulen zur Dienstleistung zugewiesen sind, ist § 46 Abs. 1 bis 4 und 6 BDG 1979 mit der Maßgabe anzuwenden, dass sie auch über Tatsachen, deren Geheimhaltung im Interesse der Privatschule geboten ist, Stillschweigen zu bewahren haben. Eine Meldung gemäß § 5 des Gesetzes über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung– BAKG, BGBl. I Nr. 72/2009, oder eine Hinweisgebung gemäß § 6 des HinweisgeberInnenschutzgesetzes – HSchG, BGBl. I Nr. 6/2023, an eine landesgesetzlich vorgesehene zuständige Stelle oder gemäß § 14 Abs. 2 HSchG stellt keine Verletzung der Geheimhaltungsverpflichtung gemäß dem ersten Satz dar.
+§ 10. (1) Auf Landesvertragslehrpersonen, die Privatschulen zur Dienstleistung zugewiesen sind, ist § 46 Abs. 1 bis 4 und 6 BDG 1979 mit der Maßgabe anzuwenden, dass sie auch über Tatsachen, deren Geheimhaltung im Interesse der Privatschule geboten ist, Stillschweigen zu bewahren haben. Eine Meldung gemäß § 5 Abs. 3 des Gesetzes über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung– BAKG, BGBl. I Nr. 72/2009, oder eine Hinweisgebung gemäß § 6 des HinweisgeberInnenschutzgesetzes – HSchG, BGBl. I Nr. 6/2023, an eine landesgesetzlich vorgesehene zuständige Stelle oder gemäß § 14 Abs. 2 HSchG stellt keine Verletzung der Geheimhaltungsverpflichtung gemäß dem ersten Satz dar.
 (2) Die während der Hauptferien beurlaubte Landesvertragslehrperson hat für ihre Erreichbarkeit angemessene Vorsorge zu treffen. Eine Vertragslehrperson in der Funktion Schulleitung hat diese Vorsorge auch für die Zeit der Weihnachts-, Semester- und Osterferien zu treffen. Die gerechtfertigt vom Dienst abwesende Vertragslehrperson hat die Aufenthaltnahme außerhalb des Wohnsitzes der unmittelbar vorgesetzten Dienststelle zu melden.
 (3) § 56 BDG 1979 ist auf Landesvertragslehrpersonen mit der Maßgabe anzuwenden, dass der Betrieb einer Privatschule oder einer Privatlehr- und Erziehungsanstalt sowie die Erteilung des Privatunterrichtes an Schülerinnen oder Schüler der eigenen Schule und die Aufnahme solcher Schülerinnen oder Schüler in Kost und Quartier der vorhergehenden Genehmigung der Personalstelle bedarf.
 
@@ -289,16 +289,16 @@ an Dienstleistung entfallen.
 § 13. Landesvertragslehrpersonen führen die Verwendungsbezeichnung Professorin oder Professor.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40249786","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 14","id":"NOR40265404","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Schulleitung**
 § 14. (1) Wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte in Vollbeschäftigungsäquivalenten (§ 8 Abs. 17 vorletzter Satz) mindestens zehn beträgt, ist eine Schulleitung einzurichten. Mit der Ausübung der Schulleitung in den übrigen Fällen hat die Personalstelle eine geeignete Lehrkraft zu betrauen (§ 8 Abs. 17).
 (2) Auf die Ausschreibung, die Besetzung von Planstellen für leitende Funktionen sowie die Abberufung wegen Nichtbewährung sind die §§ 26 bis 26d LDG 1984 sinngemäß anzuwenden.
-(3) Wird eine Landesvertragslehrperson im Sinne dieses Abschnittes für die Schulleitung (Abs. 1 erster Satz) ausgewählt und bestellt, sind auf sie die §§ 15, 16 und 20 anzuwenden. Wird eine Lehrperson im Sinne des § 2 Z 4 Gehaltsgesetz 1956 – GehG, BGBl. Nr. 54, für die Schulleitung (Abs. 1 erster Satz) ausgewählt und ernannt, sind auf sie die Bestimmungen über die Besetzung von Planstellen für leitende Funktionen (§§ 26 und 26a LDG 1984) sowie die §§ 51 und 52 LDG 1984 und § 106 Abs. 2 Z 9 LDG 1984 anzuwenden. Wird eine Landesvertragslehrperson im Sinne des § 26 Abs. 1a für die Schulleitung (Abs. 1 erster Satz) ausgewählt und bestellt, sind auf sie § 26 Abs. 2 lit. j sowie die §§ 51 und 52 LDG 1984 und § 26 Abs. 2 lit. p anzuwenden.
+(3) Wird eine Landesvertragslehrperson im Sinne dieses Abschnittes für die Schulleitung (Abs. 1 erster Satz) ausgewählt und bestellt, sind auf sie die §§ 16 und 20 anzuwenden. Wird eine Lehrperson im Sinne des § 2 Z 4 Gehaltsgesetz 1956 – GehG, BGBl. Nr. 54, für die Schulleitung (Abs. 1 erster Satz) ausgewählt und ernannt, sind auf sie die Bestimmungen über die Besetzung von Planstellen für leitende Funktionen (§§ 26 und 26a LDG 1984) sowie die §§ 51 und 52 LDG 1984 und § 106 Abs. 2 Z 9 LDG 1984 anzuwenden. Wird eine Landesvertragslehrperson im Sinne des § 26 Abs. 1a für die Schulleitung (Abs. 1 erster Satz) ausgewählt und bestellt, sind auf sie § 26 Abs. 2 lit. j sowie die §§ 51 und 52 LDG 1984 und § 26 Abs. 2 lit. p anzuwenden.
 (4) Wird eine Landesvertragslehrperson im Sinne dieses Abschnittes mit der Schulleitung (Abs. 1 zweiter Satz) betraut, sind auf sie § 8 Abs. 17 und gegebenenfalls § 19 Abs. 10 anzuwenden. Wird eine Lehrperson im Sinne des § 2 Z 4 GehG mit der Schulleitung (Abs. 1 zweiter Satz) betraut, sind auf sie §§ 51 und 52 LDG 1984 sowie § 106 Abs. 2 Z 9 LDG 1984 anzuwenden. Wird eine Landesvertragslehrperson im Sinne des § 26 Abs. 1a mit der Schulleitung (Abs. 1 zweiter Satz) betraut, sind auf sie § 106 Abs. 1 Z 1 LDG 1984 in Verbindung mit § 59 GehG und § 26 Abs. 2 lit. p anzuwenden.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40249787","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 14a","id":"NOR40265405","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Schulcluster und Schulcluster-Leitung**
 § 14a. (1) Mit dem Zeitpunkt der Errichtung des Schulclusters (§ 26c LDG 1984) endet an den Schulen im Schulcluster die Funktionen Schulleitung und die Funktionen gemäß § 17; diese Funktionen sind nicht nachzubesetzen; § 26b Abs. 7 und 8 LDG 1984 ist sinngemäß anzuwenden. Weiters enden Betrauungen mit solchen Funktionen und Betrauungen gemäß § 14 Abs. 1 zweiter Satz. Für das erste Schuljahr ab dem Zeitpunkt der Errichtung des Schulclusters ist jeweils die bisherige Landesvertragslehrperson in der Funktion Schulleitung mit der Funktion Bereichsleitung betraut. Für die Schule, an welcher die Schulcluster-Leitung eingerichtet ist, ist keine Bereichsleitung vorzusehen.
@@ -309,7 +309,7 @@ an Dienstleistung entfallen.
 (6) Die Landesvertragslehrperson in der Funktion Schulcluster-Leitung führt die Verwendungsbezeichnung „Schulcluster-Leiterin“ oder „Schulcluster-Leiter“.
 (7) Die Bereichsleitung beinhaltet die im § 55d des Schulunterrichtsgesetzes – SchUG, BGBl. Nr. 476/1986, umschriebenen Aufgaben; bei den Aufgaben gemäß § 55d Z 3 SchUG kommt ihr Vorgesetztenfunktion gegenüber den Landesvertragslehrpersonen an der Schule zu. Die Schulcluster-Leitung hat im Rahmen der Lehrfächerverteilung die Zuweisungen gemäß § 26c Abs. 7 und 8 vorzunehmen.
 (8) Landesvertragslehrpersonen im Anwendungsbereich des § 8 Abs. 22 haben die Schulcluster-Leitung in ihrem gesamten Aufgabenbereich zu unterstützen, soweit die Einrechnung gemäß § 8 Abs. 22 das Ausmaß der Einrechnung aus anderen Funktionen übersteigt.
-(9) Die Unterrichtsverpflichtung der Schulcluster-Leitung vermindert sich nach Maßgabe der Zuweisung gemäß § 26c Abs. 8 Z 1 LDG 1984, wobei als Unterrichtsverpflichtung der Schulleitung eine zwanzigstündige Unterrichtsverpflichtung gilt.
+(9) Die Unterrichtsverpflichtung der Schulcluster-Leitung vermindert sich nach Maßgabe der Zuweisung gemäß § 26c Abs. 8 Z 1 LDG 1984, wobei als Unterrichtsverpflichtung der Schulleitung eine zwanzigstündige Unterrichtsverpflichtung gilt. Gleiches gilt bei der Verminderung der Unterrichtsverpflichtung der Leitungen von Schulclustern gemäß § 26c Abs. 3 Z 1 LDG 1984.
 (10) Dienststelle ist der Schulcluster. Im reisegebührenrechtlichen Sinn gilt jedoch jene Schule als Dienststelle, an der die Landesvertragslehrperson überwiegend verwendet wird. Bei gleicher Verwendung an zwei oder mehreren Standorten entscheidet die Schulcluster-Leitung.
 (11) Bei einem aus Pflicht- und Bundesschulen bestehenden Schulcluster ist § 26f LDG 1984 sinngemäß anzuwenden.
 
@@ -345,7 +345,7 @@ an Dienstleistung entfallen.
 (3) Soweit für den Bereich der Berufsschulen eine Stellvertretung für die Leiterin oder den Leiter bestellt ist, übt diese oder dieser die teilweise Vertretung gemäß Abs. 1 aus. Sofern durch die Maßnahme die Stellvertreterin oder der Stellvertreter mehr als eine volle Freistellung aufweisen würde, ist für die aus Anlass der Vertretung anfallenden zusätzlichen Abzugsstunden eine Landesvertragslehrperson mit der zusätzlichen Unterstützung zu betrauen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40257711","since":"2024-01-01","amended_by":"BGBl. I Nr. 166/2023"} -->
+<!-- {"label":"§ 18","id":"NOR40265406","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Entgelt**
 § 18. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
@@ -362,7 +362,7 @@ an Dienstleistung entfallen.
 - 1. Vertragsbedienstete im Pädagogischen Dienst, die einen Bachelor of Education im Ausmaß von 180 oder 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 erworben haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen,
 - 2. Vertragsbedienstete im Pädagogischen Dienst, die ein Masterstudium gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 abgeschlossen haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12 der Anlage 1 zum BDG 1979 aufweisen,
 - 3. Vertragsbedienstete im Pädagogischen Dienst, die ein Diplom einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Pädagogischen, Berufspädagogischen, Land- und forstwirtschaftlichen berufspädagogischen oder Religionspädagogischen Akademie gemäß dem Akademien-Studiengesetz 1999 – AStG, BGBl. I Nr. 94/1999, erworben sowie einen Lehrgang zur hochschulischen Nachqualifizierung im Gesamtausmaß von 39 ECTSAnrechnungspunkten gemäß § 65a HG absolviert haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen.
-(2a) Der Erwerb eines Bachelorgrades nach Abschluss eines Lehramtsstudiums im Ausmaß von 180 ECTSAnrechnungspunkten gemäß § 65 HG und die Absolvierung eines Erweiterungsstudiums für Absolventinnen und Absolventen sechssemestriger Lehramtsstudien gemäß § 38d HG oder § 82c HG in der bis 30. September 2019 geltenden Fassung gelten für die Anwendung des § 15 VBG in Verbindung mit § 38 VBG als Bachelorstudium mit zumindest 240 ECTSAnrechnungspunkten. Die Ermittlung der gemäß § 15 Abs. 4 VBG vom individuellen Vorbildungsausgleich umfassten angerechneten Vordienstzeiten erfolgt für das abgeschlossene Lehramt und für das abgeschlossene Erweiterungsstudium jeweils gesondert. Bei der Anwendung des § 15 Abs. 5 VBG sind die ersten 12 Monate (60 ECTSAnrechnungspunkte) des absolvierten Erweiterungsstudiums dem absolvierten Bachelorstudium zuzurechnen.
+(2a) Der Erwerb eines Bachelorgrades nach Abschluss eines Lehramtsstudiums im Ausmaß von 180 ECTSAnrechnungspunkten gemäß § 65 HG und die Absolvierung eines Erweiterungsstudiums für Absolventinnen und Absolventen sechssemestriger Lehramtsstudien gemäß § 38d HG oder § 82c HG in der bis 30. September 2019 geltenden Fassung gelten für die Anwendung des § 15 VBG in Verbindung mit § 3 als Bachelorstudium mit zumindest 240 ECTSAnrechnungspunkten. Die Ermittlung der gemäß § 15 Abs. 4 VBG vom individuellen Vorbildungsausgleich umfassten angerechneten Vordienstzeiten erfolgt für das abgeschlossene Lehramt und für das abgeschlossene Erweiterungsstudium jeweils gesondert. Bei der Anwendung des § 15 Abs. 5 VBG sind die ersten 12 Monate (60 ECTSAnrechnungspunkte) des absolvierten Erweiterungsstudiums dem absolvierten Bachelorstudium zuzurechnen.
 (3) § 26 Abs. 3 VBG ist mit der Maßgabe anzuwenden, dass mit Wirkung für die Dauer der Zugehörigkeit zur Entlohnungsgruppe pd nach dieser Bestimmung Zeiten bis zum Höchstausmaß von zwölf Jahren berücksichtigt werden können. Durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers können berufliche Tätigkeiten, die wegen ihrer Nützlichkeit die inhaltlichen Erfordernisse des § 26 Abs. 3 VBG erfüllen, festgelegt werden.
 (4) Abweichend von den allgemeinen Bestimmungen über die Vorrückung betragen die für die Vorrückung in weitere Entlohnungsstufen erforderlichen Zeiträume in der Entlohnungsgruppe pd
 - 1. in die Entlohnungsstufe 2 drei Jahre und sechs Monate,
@@ -510,7 +510,7 @@ Die Vergütung gebührt in voller Höhe bei zehntägiger Ausübung der Leitung d
 (5) Auf Personen gemäß Abs. 1 sind, soweit § 24b nicht anderes bestimmt, § 4 Abs. 4 und Abs. 7, § 5 Abs. 3, § 8a, § 15, § 19, § 22, § 26, § 28b, die §§ 29g bis 29j sowie § 30a VBG und die §§ 5 bis 7 nicht anzuwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40249800","since":"2023-09-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 25","id":"NOR40265409","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Kündigung**
 § 25. (1) Ein Grund, der den Dienstgeber zur Kündigung berechtigt, liegt auch vor, wenn die Landesvertragslehrperson aus Gründen, die sie zu vertreten hat oder die in ihrer Person gelegen sind,
@@ -521,7 +521,7 @@ Die Vergütung gebührt in voller Höhe bei zehntägiger Ausübung der Leitung d
 Auf die Achtjahresfrist ist § 32 Abs. 3 VBG sinngemäß anzuwenden.
 (2) Der Dienstgeber kann ein befristetes Dienstverhältnis im ersten Dienstjahr schriftlich kündigen, wenn die Landesvertragslehrperson den im allgemeinen erzielbaren angemessenen Arbeitserfolg trotz Ermahnungen nicht erreicht, sofern nicht die Entlassung in Frage kommt.
 (3) Die Vertragslehrperson kann das befristete Dienstverhältnis ohne Angabe von Gründen schriftlich kündigen.
-(4) Die Kündigungsfirst beträgt für beide Teile einen Monat und hat mit dem Ablauf eines Kalendermonates zu enden.
+(4) Die Kündigungsfrist beträgt für beide Teile einen Monat und hat mit dem Ablauf eines Kalendermonates zu enden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40265410","since":"2024-09-01","amended_by":"BGBl. I Nr. 143/2024"} -->
@@ -606,7 +606,7 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 § 31. Auf Berufsschullehrpersonen, welche im Studienjahr 2017/18 die Ausbildung für das Bachelor-Studium „Lehramt an Berufsschulen“ im Rahmen des 180 ECTS-Lehramtsstudiums absolvieren, ist § 30 in der bis 31. August 2017 geltenden Fassung weiterhin anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40265412","since":"2023-12-29","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 32","id":"NOR40265413","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 § 32. (1) Dieses Bundesgesetz tritt am 1. September 1966 in Kraft.
 (2) Der Titel sowie § 1, § 2 Abs. 2 lit. d bis i und § 4 in der Fassung des Bundesgesetzes BGBl. Nr. 644/1994 treten mit 1. September 1994 in Kraft.
