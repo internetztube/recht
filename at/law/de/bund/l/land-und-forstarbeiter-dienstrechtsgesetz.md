@@ -30,12 +30,12 @@ language_status: "official"
 (3) Als land- und forstwirtschaftlicher Betrieb im Sinne dieses Bundesgesetzes gilt auch die Heeres-Land- und Forstwirtschaftsverwaltung Allentsteig.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12099416","since":"1980-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR40265382","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **2. ABSCHNITT**
 **Dienstvertrag**
-**Abschluß des Dienstvertrages**
-§ 3. Der Abschluß des Dienstvertrages ist an keine bestimmte Form gebunden.
+**Abschluss des Dienstvertrages**
+§ 3. Der Abschluss des Dienstvertrages ist an keine bestimmte Form gebunden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40249440","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
@@ -219,6 +219,14 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 **Bezug von Rehabilitations- oder Umschulungsgeld**
 § 7i. (1) Bei einer vom Versicherungsträger gemäß § 367 Abs. 4 ASVG festgestellten Invalidität einer Dienstnehmerin oder eines Dienstnehmers ruhen für die Dauer des Bezuges von Rehabilitationsgeld nach § 143a ASVG oder Umschulungsgeld nach § 39b AlVG die wechselseitigen sich aus dem Dienstverhältnis ergebenden Hauptleistungspflichten der Dienstnehmerin oder des Dienstnehmers und des Dienstgebers sowie die Verpflichtung des Dienstgebers zur Fortzahlung des Entgelts, es sei denn, die Dienstnehmerin oder der Dienstnehmer wird im Sinne des § 20 Abs. 2 für arbeitsfähig erklärt.
 (2) § 15f Abs. 1 mit Ausnahme des letzten Satzes und Abs. 2 MSchG gilt für die Dauer des Bezuges von Rehabilitationsgeld nach § 143a ASVG oder Umschulungsgeld nach § 39b AlVG sinngemäß, es sei denn, die Dienstnehmerin oder der Dienstnehmer wird im Sinne des § 20 Abs. 2 für arbeitsfähig erklärt.
+
+## § 7j
+<!-- {"label":"§ 7j","id":"NOR40265385","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+
+**Dienstfreistellung zur Begleitung von Kindern bei Rehabilitationsaufenthalt**
+§ 7j. (1) Die Dienstnehmerin oder der Dienstnehmer, deren oder dessen Kind, Wahl- oder Pflegekind oder leibliches Kind der Ehegattin bzw. des Ehegatten oder der eingetragenen Partnerin bzw. des eingetragenen Partners oder der Lebensgefährtin bzw. des Lebensgefährten, welches das 14. Lebensjahr noch nicht vollendet hat und dem vom zuständigen Träger der Sozialversicherung oder vom Land im Rahmen der Behindertenhilfe ein stationärer Aufenthalt im Rahmen einer Rehabilitationseinrichtung bewilligt wurde, hat für höchstens vier Wochen pro Kalenderjahr zum Zweck der notwendigen Begleitung des Kindes Anspruch auf Dienstfreistellung gegen Entfall des Entgelts.
+(2) Eine gleichzeitige Inanspruchnahme der Dienstfreistellung durch beide Elternteile ist nicht zulässig, es sei denn, dass die Teilnahme beider Elternteile therapeutisch notwendig ist. Im Fall der gleichzeitigen Inanspruchnahme der Dienstfreistellung darf deren Dauer insgesamt höchstens vier Wochen betragen. Die Dienstfreistellung kann zwischen den Betreuungspersonen geteilt werden, wobei ein Teil mindestens eine Woche zu betragen hat. Die Inanspruchnahme einer Dienstverhinderung nach § 23 Abs. 2 Z 1 oder 1a im Zusammenhang mit einer Dienstfreistellung nach Abs. 1 ist für diesen Anlassfall nicht zulässig.
+(3) Die Dienstnehmerin oder der Dienstnehmer, die oder der eine Dienstfreistellung gemäß Abs. 1 in Anspruch nehmen will, hat die Bewilligung der Rehabilitation durch den Träger der Sozialversicherung oder das Land spätestens eine Woche nach deren Zugang dem Dienstgeber unter Bekanntgabe des Beginns und der Dauer der Rehabilitation vorzulegen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40249445","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
@@ -498,12 +506,13 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 § 35c. Die Einführung und Verwendung von Kontrollmaßnahmen und technischen Systemen, welche die Menschenwürde berühren, ist unzulässig.
 
 ## § 35d
-<!-- {"label":"§ 35d","id":"NOR40249487","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 35d","id":"NOR40265383","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Kündigungs-, Entlassungsschutz und Schutz vor Benachteiligung**
 § 35d. (1) Dienstnehmerinnen oder Dienstnehmer, die nach folgenden Bestimmungen Maßnahmen beantragen oder Rechte geltend machen bzw. in Anspruch nehmen oder deren Durchsetzung anstreben, dürfen als Reaktion darauf weder gekündigt noch entlassen noch benachteiligt werden: § 4 (Informationen zum Dienstverhältnis), § 7c (Pflegeteilzeit), § 10 Abs. 2 (verpflichtende Fortbildung), § 10b (zulässige Mehrfachbeschäftigung), § 23 Abs. 2 Z 1 oder Z 1a (Dienstverhinderung aus bestimmten wichtigen persönlichen Gründen), § 29o VBG (Frühkarenzurlaub).
 (2) Der Dienstgeber hat auf Verlangen der Dienstnehmerin oder des Dienstnehmers eine schriftliche Begründung der Kündigung oder Entlassung auszustellen, wenn sie oder er der Ansicht ist, wegen der Geltendmachung oder Inanspruchnahme einer der in Abs. 1 angeführten Maßnahmen oder Rechte gekündigt oder entlassen worden zu sein.
 (3) Ist die Dienstnehmerin oder der Dienstnehmer der Ansicht, wegen der Geltendmachung oder Inanspruchnahme einer der in Abs. 1 angeführten Maßnahmen oder Rechte gekündigt oder entlassen worden zu sein, kann die Kündigung oder Entlassung bei Gericht angefochten werden. § 105 ArbVG gilt sinngemäß.
+(4) Dienstnehmerinnen oder Dienstnehmer, die ihren Anspruch auf das nach Kollektivvertrag zustehende Entgelt geltend machen, dürfen als Reaktion darauf nicht benachteiligt werden.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12099449","since":"1980-07-01"} -->
@@ -1139,7 +1148,7 @@ das Dienstverhältnis auflösen. Die Abfertigung nach der Z 2 kann für ein und 
 (6) Die Abs. 1 bis 5 sind nur auf Dienstnehmer anwendbar, deren Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40249478","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 93","id":"NOR40265384","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **8. ABSCHNITT**
 **Inkrafttreten**
@@ -1168,6 +1177,7 @@ Nr. 94/2000 treten mit 1. April 2000 in Kraft.
 - 1. § 11a samt Überschrift mit 1. Jänner 2023 und gilt für nach dem Inkrafttreten neu abgeschlossene Pauschalentgeltvereinbarungen,
 - 2. § 4 Abs. 1, Abs. 2 Z 2, 5, 6, 8, 9, 11 bis 15, Abs. 3 bis Abs. 5, § 7 Abs. 3, § 7a Abs. 4b Z 2, Abs. 5 und Abs. 10, § 7b Abs. 3a, § 7c Abs. 2 und 3a, §§ 7d bis 7f samt Überschriften, §§ 7h und 7i samt Überschriften, § 8 Abs. 4, § 10 Abs. 1 und 2, §§ 10a und 10b samt Überschriften, § 11 Abs. 5 und 6, die Überschrift zu § 13, § 13 Abs. 3, § 15 Abs. 2 und 3, § 16 Abs. 3, die Überschrift zu § 21, § 22, die Überschrift zu § 23, § 23 Abs. 2 und 3, die Überschrift zu § 28, § 35b Abs. 1, § 35d samt Überschrift, die Überschrift zu § 37, § 38 Abs. 1, § 39 Abs. 4 und 5, die Überschrift zu § 40, §§ 42 und 42a samt Überschriften, die Änderung der Paragraphenbezeichnung des bisherigen § 42b samt Überschrift in § 7g, § 43 Abs. 3, §§ 44 bis 45a samt Überschriften, § 46 Abs. 1, 2, 2b und 3, § 47a samt Überschrift, § 49 Abs. 2 Z 1, 5 und 6, § 54 samt Überschrift, § 63 Abs. 3, § 65 Abs. 2 bis 5, § 67 Abs. 4, Abs. 6 Z 2 und 3, Abs. 7 und Abs. 9, § 69 Z 1, Z 3, Z 3a und Z 7 bis 9, die Überschrift zu § 70, § 70 Abs. 1 Z 1, § 71, § 71a samt Überschrift, § 85 Abs. 2, § 92b Abs. 1 und Abs. 4 Z 1, § 93 Abs. 10 und die Änderung der Absatzbezeichnung des bisherigen § 93 Abs. 20 sowie der Entfall des § 1 Abs. 4, § 18 Abs. 1a, § 92b Abs. 3a, 4c und 4d sowie § 93 Abs. 18 und 19 mit 1. Jänner 2023,
 - 3. § 55 Abs. 2 und 5 mit dem der Kundmachung folgenden Tag.
+(20) § 3 samt Überschrift, § 7j samt Überschrift und § 35d Abs. 4 in der Fassung der Dienstrechts-Novelle 2024, BGBl. I Nr. 143/2024, tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR40230366","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
