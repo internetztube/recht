@@ -198,10 +198,10 @@ auf die Unterrichtsverpflichtung anzurechnen.
 (6) Der Landesvertragslehrperson unterliegt für die Dauer einer solchen Verwendung, soweit sie nicht in der Ausübung des Lehramtes besteht, den für die Bediensteten dieser Dienststelle geltenden Bestimmungen über die dienstliche Tätigkeit, die Pflichten, die Feiertagsruhe und den Urlaub.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40251071","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
+<!-- {"label":"§ 10","id":"NOR40265393","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Amtsverschwiegenheit, Meldepflichten, Nebenbeschäftigung**
-§ 10. (1) Auf Landesvertragslehrpersonen, die Privatschulen zur Dienstleistung zugewiesen sind, ist § 46 Abs. 1 bis 4 und 6 BDG 1979 mit der Maßgabe anzuwenden, dass sie auch über Tatsachen, deren Geheimhaltung im Interesse der Privatschule geboten ist, Stillschweigen zu bewahren haben. Eine Meldung gemäß § 5 des Gesetzes über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung – BAKG, BGBl. I Nr. 72/2009, oder eine Hinweisgebung gemäß § 6 des HinweisgeberInnenschutzgesetzes – HSchG, BGBl. I Nr. 6/2023, an eine landesgesetzlich vorgesehene zuständige Stelle oder gemäß § 14 Abs. 2 HSchG stellt keine Verletzung der Geheimhaltungsverpflichtung gemäß dem ersten Satz dar.
+§ 10. (1) Auf Landesvertragslehrpersonen, die Privatschulen zur Dienstleistung zugewiesen sind, ist § 46 Abs. 1 bis 4 und 6 BDG 1979 mit der Maßgabe anzuwenden, dass sie auch über Tatsachen, deren Geheimhaltung im Interesse der Privatschule geboten ist, Stillschweigen zu bewahren haben. Eine Meldung gemäß § 5 Abs. 3 des Gesetzes über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung – BAKG, BGBl. I Nr. 72/2009, oder eine Hinweisgebung gemäß § 6 des HinweisgeberInnenschutzgesetzes – HSchG, BGBl. I Nr. 6/2023, an eine landesgesetzlich vorgesehene zuständige Stelle oder gemäß § 14 Abs. 2 HSchG stellt keine Verletzung der Geheimhaltungsverpflichtung gemäß dem ersten Satz dar.
 (2) Die während der Hauptferien beurlaubte Landesvertragslehrperson hat für ihre Erreichbarkeit angemessene Vorsorge zu treffen. Eine Landesvertragslehrperson in der Funktion Schulleitung hat diese Vorsorge auch für die Zeit der Weihnachts-, Semester- und Osterferien zu treffen. Die gerechtfertigt vom Dienst abwesende Landesvertragslehrperson hat die Aufenthaltnahme außerhalb des Wohnsitzes der unmittelbar vorgesetzten Dienststelle zu melden.
 (3) § 56 BDG 1979 ist auf Landesvertragslehrpersonen mit der Maßgabe anzuwenden, dass der Betrieb einer Privatschule oder einer Privatlehr- und Erziehungsanstalt sowie die Erteilung des Privatunterrichtes an Schülerinnen oder Schüler der eigenen Schule und die Aufnahme solcher Schülerinnen und Schüler in Kost und Quartier der vorhergehenden Genehmigung der Personalstelle bedarf.
 
@@ -309,7 +309,7 @@ an Dienstleistung entfallen.
 (2) Die Inhaberin oder der Inhaber der Leitungsfunktion hat für ihre oder seine Vertretung eine Diensteinteilung dahingehend zu treffen, dass während ihrer oder seiner Abwesenheit eine dauernde Vertretung sicher gestellt ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40257729","since":"2024-01-01","amended_by":"BGBl. I Nr. 166/2023"} -->
+<!-- {"label":"§ 19","id":"NOR40265394","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Entgelt**
 § 19. (1) Das Monatsentgelt für vollbeschäftigte Landesvertragslehrpersonen im Pädagogischen Dienst beträgt:
@@ -324,7 +324,7 @@ an Dienstleistung entfallen.
 (2) Bei der Anwendung des § 15 VBG gelten
 - 1. Vertragsbedienstete im Pädagogischen Dienst, die einen Bachelor of Education im Ausmaß von 180 oder 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 erworben haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen,
 - 2. Vertragsbedienstete im Pädagogischen Dienst, die ein Masterstudium gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 abgeschlossen haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12 der Anlage 1 zum BDG 1979 aufweisen,
-- 3. Vertragsbedienstete im Pädagogischen Dienst, die ein Diplom einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Pädagogischen, Berufspädagogischen, Land- und forstwirtschaftlichen berufspädagogischen oder Religionspädagogischen Akademie gemäß dem Akademien-Studiengesetz 1999 – AStG, BGBl. I Nr. 94/1999, erworben sowie einen Lehrgang zur hochschulischen Nachqualifizierung im Gesamtausmaß von 39 ECTSAnrechnungspunkten gemäß § 65a HG absolviert haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen,
+- 3. Vertragsbedienstete im Pädagogischen Dienst, die ein Diplom einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Pädagogischen, Berufspädagogischen, Land- und forstwirtschaftlichen berufspädagogischen oder Religionspädagogischen Akademie gemäß dem Akademien-Studiengesetz 1999 – AStG, BGBl. I Nr. 94/1999, erworben sowie einen Lehrgang zur hochschulischen Nachqualifizierung im Gesamtausmaß von 39 ECTSAnrechnungspunkten gemäß § 65a HG absolviert haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen.
 (2a) Der Erwerb eines Bachelorgrades nach Abschluss eines Lehramtsstudiums im Ausmaß von 180 ECTS-Anrechnungspunkten gemäß § 65 HG und die Absolvierung eines Erweiterungsstudiums für Absolventinnen und Absolventen sechssemestriger Lehramtsstudien gemäß § 38d HG oder § 82c HG in der bis 30. September 2019 geltenden Fassung gelten für die Anwendung des § 15 VBG in Verbindung mit § 38 VBG als Bachelorstudium mit zumindest 240 ECTSAnrechnungspunkten. Die Ermittlung der gemäß § 15 Abs. 4 VBG vom individuellen Vorbildungsausgleich umfassten angerechneten Vordienstzeiten erfolgt für das abgeschlossene Lehramt und für das abgeschlossene Erweiterungsstudium jeweils gesondert. Bei der Anwendung des § 15 Abs. 5 VBG sind die ersten zwölf Monate (60 ECTSAnrechnungspunkte) des absolvierten Erweiterungsstudiums dem absolvierten Bachelorstudium zuzurechnen.
 (3) § 26 Abs. 3 VBG ist mit der Maßgabe anzuwenden, dass mit Wirkung für die Dauer der Zugehörigkeit zur Entlohnungsgruppe pd nach dieser Bestimmung Zeiten bis zum Höchstausmaß von zwölf Jahren berücksichtigt werden können.
 (4) Abweichend von den allgemeinen Bestimmungen über die Vorrückung betragen die für die Vorrückung in weitere Entlohnungsstufen erforderlichen Zeiträume in der Entlohnungsgruppe pd
@@ -496,7 +496,7 @@ sowie § 22 Abs. 4 bis 6 des Land- und forstwirtschaftlichen Landeslehrpersonen-
 § 30. Mit dem Inkrafttreten dieses Bundesgesetzes wird das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, aufgehoben.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40257736","since":"2023-12-29","amended_by":"BGBl. I Nr. 166/2023"} -->
+<!-- {"label":"§ 31","id":"NOR40265395","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 § 31. (1) Dieses Bundesgesetz tritt am 1. September 1969 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
@@ -574,6 +574,7 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 (31) In der Fassung der Dienstrechts-Novelle 2023, BGBl. I Nr. 166/2023, treten in Kraft:
 - 1. § 19 Abs. 1, § 20 Abs. 4 bis 7, § 21 Abs. 2, § 22 Abs. 2, § 23 Abs. 2, § 24 Abs. 4 und § 25 mit 1. Jänner 2024;
 - 2. § 17 Abs. 5 mit dem der Kundmachung folgenden Tag.
+(32) § 10 Abs. 1 und § 19 Abs. 2 in der Fassung der Dienstrechts-Novelle 2024, BGBl. I Nr. 143/2024, treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40229594","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
