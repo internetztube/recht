@@ -33,7 +33,7 @@ erwächst.
 (5) Auszahlungsbeträge oder ihre einzelnen Bestandteile sind nötigenfalls auf ganze Cent kaufmännisch zu runden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40229439","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 2","id":"NOR40265517","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 § 2. (1) Eine Dienstreise im Sinne dieser Verordnung liegt vor, wenn sich ein Beamter zur Ausführung eines ihm erteilten Dienstauftrages oder auf Grund einer Dienstinstruktion an einen außerhalb des Dienstortes (außerhalb des Ortes der Dienstzuteilung) gelegenen Ort begibt und die Wegstrecke von der Dienststelle zu diesem Ort mehr als 2 Kilometer beträgt. Als Dienstreise gilt auch
 - a) die Reise zur Ablegung dienstrechtlich vorgesehener Fachprüfungen,
@@ -42,7 +42,7 @@ erwächst.
 (2) Eine Dienstverrichtung im Dienstort im Sinne dieser Verordnung liegt vor, wenn sich ein Beamter zur Ausführung eines ihm erteilten Dienstauftrages oder auf Grund seiner Dienstinstruktion im Dienstort zu einer Dienstverrichtungsstelle begibt und die Wegstrecke von der Dienststelle zur Dienstverrichtungsstelle mehr als 2 Kilometer beträgt.
 (3) Eine Dienstzuteilung im Sinne dieser Verordnung liegt vor, wenn ein Beamter an einem anderen Ort als dem Dienstort einer Dienststelle zur vorübergehenden Dienstleistung zugewiesen wird und für die Dauer dieser Verwendung entweder der Dienstaufsicht des Leiters dieser Dienststelle unterliegt oder mit der Leitung der zugewiesenen Dienststelle betraut wird.
 (4) Eine Versetzung im Sinne dieser Verordnung liegt vor, wenn der Beamte in einem neuen Dienstort einer Dienststelle zur dauernden Dienstleistung zugewiesen wird. Als Versetzung gilt auch der mit der Aufnahme eines Vertragsbediensteten des Bundes in das öffentlich-rechtliche Dienstverhältnis verbundene Wechsel des Dienstortes.
-(5) Dienstort im Sinne dieser Verordnung ist die Ortsgemeinde, in der die Dienststelle liegt, der der Beamte dauernd zur Dienstleistung zugewiesen ist. Bei Ortsgemeinden mit besonders großer räumlicher Ausdehnung kann die Bundesministerin oder der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport festsetzen, daß als Dienstort nur bestimmte Ortsteile der Ortsgemeinde gelten.
+(5) Dienstort im Sinne dieser Verordnung ist die Ortsgemeinde, in der die Dienststelle liegt, der der Beamte dauernd zur Dienstleistung zugewiesen ist. Bei Ortsgemeinden mit besonders großer räumlicher Ausdehnung kann die Bundesministerin oder der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport festsetzen, dass als Dienstort nur bestimmte Ortsteile der Ortsgemeinde gelten.
 (6) Haushaltsmitglieder im Sinne dieses Bundesgesetzes sind
 - 1. der Ehegatte der Beamtin oder die Ehegattin des Beamten,
 - 2. Kinder, Wahl-, Pflege- und Stiefkinder der Beamtin oder des Beamten, für die ein Kinderzuschuss nach § 4 GehG bezogen wird,
@@ -92,7 +92,7 @@ sie umfassen die zusätzlichen Kosten, die über die üblichen, mit der Durchfü
 (4) Der Fahrpreis wird nach den jeweils geltenden Tarifen vergütet. Von bestehenden allgemeinen Tarifermäßigungen ist Gebrauch zu machen. Für Strecken, auf denen der Beamte, aus welchem Titel immer, zur freien Fahrt mit dem benützten Massenbeförderungsmittel berechtigt ist, gebührt keine Vergütung.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40249290","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 7","id":"NOR40265524","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 § 7. (1) Die Beamtin oder der Beamte hat bei Eisenbahnfahrten Anspruch auf Ersatz der Kosten für
 - 1. die Benützung der zweiten Wagenklasse,
@@ -101,7 +101,7 @@ sie umfassen die zusätzlichen Kosten, die über die üblichen, mit der Durchfü
 (2) Der Beamtin oder dem Beamten gebührt gegen Nachweis der Ersatz der Kosten für die erste Wagenklasse, wenn die Reisedauer mit der Eisenbahn mehr als drei Stunden beträgt. Liegt die Reisedauer darunter, gebührt der Ersatz nur dann, wenn die vorgesetzte Dienststelle bestätigt, dass die Benützung der ersten Wagenklasse im dienstlichen Interesse liegt.
 (2a) Bei Eisenbahnfahrten mit Nachtzügen gebührt gegen Nachweis der Ersatz der Kosten für die Benützung eines Einzelabteils, wenn die vorgesetzte Dienststelle bestätigt, dass die Benützung des Einzelabteils im dienstlichen Interesse liegt.
 (3) Der Beamtin oder dem Beamten sind für Eisenbahnfahrten entweder die entsprechenden Fahrausweise oder, wenn dies zweckmäßiger und die Vollziehbarkeit sichergestellt ist, sonstige Tarifermäßigungen zur Verfügung zu stellen.
-(4) Auf Verlangen der Beamtin oder des Beamten ist anstelle der nachzuweisenden Auslagen für die Beförderung mit einem oder mehreren Massenbeförderungsmitteln ein Beförderungszuschuss auszuzahlen. Dieser beträgt je Wegstrecke für die ersten 50 Kilometer 0,20 Euro je Kilometer, für die weiteren 250 Kilometer 0,10 Euro je Kilometer und für jeden weiteren Kilometer 0,05 Euro. Insgesamt darf der Beförderungszuschuss 52,00 Euro nicht übersteigen. Bei Weglängen bis acht Kilometer beträgt der Beförderungszuschuss 1,64 Euro je Wegstrecke. Für die Ermittlung der Weglänge ist die kürzeste Wegstrecke maßgebend. Der Ersatz der Kosten für die Benützung der Massenbeförderungsmittel ist damit abgegolten. Allfällige Ansprüche auf Ersatz von Beförderungskosten für Reise- oder Dienstgepäck werden davon nicht berührt.
+(4) Auf Verlangen der Beamtin oder des Beamten ist anstelle der nachzuweisenden Auslagen für die Beförderung mit einem oder mehreren Massenbeförderungsmitteln ein Beförderungszuschuss auszuzahlen. Dieser beträgt je Wegstrecke für die ersten 50 Kilometer 0,20 Euro je Kilometer, für die weiteren 250 Kilometer 0,10 Euro je Kilometer und für jeden weiteren Kilometer 0,05 Euro. Insgesamt darf der Beförderungszuschuss 52,00 Euro nicht übersteigen. Bei Weglängen bis acht Kilometer beträgt der Beförderungszuschuss 1,64 Euro je Wegstrecke. Für die Ermittlung der Weglänge ist die kürzeste Wegstrecke maßgebend. Der Ersatz der Kosten für die Benützung der Massenbeförderungsmittel ist mit Ausnahme des Ersatzes der Kosten nach Abs. 2 und 2a damit abgegolten. Allfällige Ansprüche auf Ersatz von Beförderungskosten für Reise- oder Dienstgepäck werden davon nicht berührt.
 (5) Die Beträge nach Abs. 4 erhöhen sich für die ersten 50 Kilometer auf 0,30 Euro je Kilometer, für die weiteren 250 Kilometer auf 0,15 Euro je Kilometer und für jeden weiteren Kilometer auf 0,08 Euro, wenn die Beamtin oder der Beamte glaubhaft macht, dass für die Reisebewegung Massenbeförderungsmittel im Sinne des § 6 Abs. 1 benutzt wurden. Insgesamt darf der erhöhte Beförderungszuschuss 79,70 Euro nicht übersteigen.
 
 ## § 8
@@ -158,7 +158,7 @@ Richten sich die Beförderungskosten nach der Stückzahl, so gelten 30 kg als zw
 (5) Dienstgepäck im Umfang eines Handgepäcks ist kostenlos fortzubringen. Ist die Mitnahme eines Dienstgepäcks größeren Umfanges erforderlich, so werden ohne Rücksicht auf die Dauer der Reise und auf die Entfernung die für seine Fortbringung tatsächlich erwachsenen Auslagen vergütet. Das Gewicht oder die Stückzahl des Dienstgepäcks ist amtlich zu bestätigen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40125136","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 13","id":"NOR40265525","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **UNTERABSCHNITT B**
 **Reisezulage**
@@ -176,7 +176,7 @@ Richten sich die Beförderungskosten nach der Stückzahl, so gelten 30 kg als zw
 (4) Landeshauptstädte und Städte mit eigenem Statut gelten nicht als politischer Bezirk im Sinne dieser Verordnung, so daß Dienstreisen in die angrenzenden politischen Bezirke oder umgekehrt als Bezirksreisen gelten. Dagegen gilt das Gebiet der Bundeshauptstadt Wien als ein politischer Bezirk. Wenn eine in der Bundeshauptstadt Wien gelegene Dienststelle ausschließlich für einen an Wien angrenzenden politischen Bezirk zuständig ist, gelten Dienstreisen von der Dienststelle in diesen politischen Bezirk und Dienstreisen eines Beamten aus diesem politischen Bezirk zu der in Wien gelegenen Dienststelle als Bezirksreisen.
 (5) Führt eine Dienstreise innerhalb eines Zeitraumes von vierzehn Tagen seit Beendigung eines Aufenthaltes in einer Ortsgemeinde in dieselbe Ortsgemeinde, so gilt für die Feststellung, nach welchem Tarif die Tagesgebühr zu berechnen ist, der neuerliche Aufenthalt als Fortsetzung des früheren Aufenthaltes.
 (6) Bei Schiffs- und Flugreisen gebührt, wenn die Verpflegung im Fahrpreis enthalten ist, ein Drittel der Tagesgebühr.
-(7) Wenn der Beamte nachweist, daß die tatsächlichen unvermeidbaren Auslagen für die in Anspruch genommene Nachtunterkunft die ihm zustehende Nächtigungsgebühr übersteigen, kann ihm ein Zuschuß zur Nächtigungsgebühr bis zur Höhe der tatsächlich nachgewiesenen Auslagen, höchstens aber bis zu 600% der Nächtigungsgebühr, gewährt werden. Beheizungszuschläge dürfen hiebei, soweit sie in dem Zuschuß nicht Deckung finden, gesondert in Rechnung gestellt werden.
+(7) Wenn der Beamte nachweist, daß die tatsächlichen unvermeidbaren Auslagen für die in Anspruch genommene Nachtunterkunft die ihm zustehende Nächtigungsgebühr übersteigen, kann ihm ein Zuschuß zur Nächtigungsgebühr bis zur Höhe der tatsächlich nachgewiesenen Auslagen, höchstens aber bis zu 800% der Nächtigungsgebühr, gewährt werden. Beheizungszuschläge dürfen hiebei, soweit sie in dem Zuschuß nicht Deckung finden, gesondert in Rechnung gestellt werden.
 (8) Grundlage für die Bemessung des Zuschusses nach Abs. 7 ist der im Kostennachweis genannte Rechnungsbetrag abzüglich der Frühstückskosten. Ist die Höhe der Frühstückskosten aus dem Kostennachweis nicht ersichtlich, so ist der Rechnungsbetrag um 15% der dem Beamten gebührenden Tagesgebühr zu kürzen.
 
 ## § 14
@@ -813,7 +813,7 @@ verbunden sind, haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetz
 § 76. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40249292","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 77","id":"NOR40265725","since":"2024-10-10","amended_by":"BGBl. I Nr. 144/2024"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 77. (1) § 21 Abs. 1 und § 25c Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 treten mit 1. Juli 1993 in Kraft.
