@@ -13,7 +13,7 @@ language_status: "official"
 # Bundes-Gleichbehandlungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40205685","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40265339","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **I. Teil**
 **Gleichbehandlung**
@@ -27,10 +27,10 @@ language_status: "official"
 - 6. Personen, die sich um Aufnahme in ein Dienst- oder Ausbildungsverhältnis zum Bund bewerben oder sich in einem Ausbildungsverhältnis befinden.
 (2) Das 1. bis 3. Hauptstück des I. Teiles dieses Bundesgesetzes sind auf die Besetzung von Planstellen für Verwendungen nicht anzuwenden, für die ein bestimmtes Geschlecht oder ein bestimmtes Merkmal unverzichtbare Voraussetzung für die Ausübung der vorgesehenen Tätigkeit darstellt.
 (3) Der II. Teil dieses Bundesgesetzes gilt nur für die Dienststellen des Bundes, der 5. Abschnitt des II. Teiles nur für die im Inland gelegenen Dienststellen des Bundes.
-(4) § 5 Z 3 dieses Bundesgesetzes ist auf eingetragene Partnerinnen und Partner von Bewerberinnen oder Bewerbern nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009, sinngemäß anzuwenden.
+(Anm.: Abs. 4 aufgehoben durch Art. 11 Z 3, BGBl. I Nr. 143/2024)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40205686","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40265340","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Dienststellen im Sinne dieses Bundesgesetzes sind die Behörden, Ämter und anderen Verwaltungsstellen sowie die Anstalten und Betriebe des Bundes, die nach ihrem organisatorischen Aufbau eine verwaltungs- oder betriebstechnische Einheit darstellen.
@@ -38,14 +38,15 @@ language_status: "official"
 (3) Ressorts im Sinne dieses Bundesgesetzes sind die Zentralstellen mit den ihnen nachgeordneten Dienststellen und die Dienststellen, die keinem Bundesministerium nachgeordnet sind.
 (4) Vertreterin oder Vertreter des Dienstgebers im Sinne dieses Bundesgesetzes ist jede Bundesministerin, jeder Bundesminister, jede Dienststellenleiterin, jeder Dienststellenleiter, jede und jeder Vorgesetzte sowie jede und jeder Bedienstete, soweit die betreffende Person auf Seiten des Dienstgebers maßgebenden Einfluss auf Personalangelegenheiten oder Regelungen gegenüber den Bediensteten hat.
 (5) Dienstnehmerin oder Dienstnehmer im Sinne dieses Bundesgesetzes sind die in § 1 Abs. 1 genannten Personen.
+(6) Geschlecht im Sinne dieses Bundesgesetzes umfasst Geschlechtsmerkmale, Geschlechtsidentität, Geschlechtsausdruck und Geschlechterrolle.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40255748","since":"2023-11-01","amended_by":"BGBl. I Nr. 117/2023"} -->
+<!-- {"label":"§ 3","id":"NOR40265341","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **1. Hauptstück**
-**Gleichstellung und Gleichbehandlung von Frauen und Männern**
+**Gleichstellung und Gleichbehandlung aufgrund des Geschlechts**
 **Gleichstellung**
-§ 3. Ziel dieses Hauptstückes ist die Gleichstellung von Frauen und Männern und die Vereinbarkeit von Berufs- und Familienleben von Eltern, Adoptiv- und Pflegeeltern sowie pflegenden Angehörigen.
+§ 3. Ziel dieses Hauptstückes ist die Gleichstellung aufgrund des Geschlechts und die Vereinbarkeit von Berufs- und Familienleben von Eltern, Adoptiv- und Pflegeeltern sowie pflegenden Angehörigen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40146089","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
@@ -63,7 +64,7 @@ language_status: "official"
 - 7. bei der Beendigung des Dienst- oder Ausbildungsverhältnisses.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40255749","since":"2023-11-01","amended_by":"BGBl. I Nr. 117/2023"} -->
+<!-- {"label":"§ 4a","id":"NOR40265342","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Begriffsbestimmungen**
 § 4a. (1) Eine unmittelbare Diskriminierung liegt vor, wenn eine Person auf Grund ihres Geschlechtes in einer vergleichbaren Situation eine weniger günstige Behandlung erfährt, als eine andere Person erfährt, erfahren hat oder erfahren würde.
@@ -73,10 +74,10 @@ language_status: "official"
 - 3. der Beantragung oder Inanspruchnahme von
   - a) Frühkarenzurlaub gemäß § 75d Beamten-Dienstrechtsgesetz 1979 – BDG 1979, BGBl. Nr 133/1979, § 29o VBG, § 2 Abs. 4 Landesvertragslehrpersonengesetz 1966 – LVG, BGBl. Nr. 172/1966 iVm § 29o VBG, § 2 Abs. 4 Land- und forstwirtschaftliches Landesvertragslehrpersonengesetz – LLVG iVm § 29o VBG, § 75f Richter- und Staatsanwaltschaftsdienstgesetz – RStDG, BGBl. Nr. 305/1961, § 58e Landeslehrer-Dienstrechtsgesetz – LDG 1984, BGBl. Nr. 302/1984, § 65e Land- und forstwirtschaftliches Landeslehrpersonen-Dienstrechtsgesetz – LLDG 1985, BGBl. Nr. 296/1985,
   - b) Karenz gemäß Mutterschutzgesetz 1979 – MSchG, BGBl. Nr. 221/1979 oder Väter-Karenzgesetz – VKG, BGBl. Nr. 651/1989,
-  - c) Pflegefreistellung gemäß § 76 BDG, § 29f VBG, § 2 Abs. 4 LVG iVm § 29f VBG, § 2 Abs. 4 LLVG iVm § 29f VBG, § 75c RStDG, § 59 LDG 1984, § 66 LLDG 1985 sowie Familienhospizfreistellung gemäß § 75d BDG, § 29h VBG, § 75e RStDG, § 2 Abs. 4 LVG iVm § 29h VBG, § 2 Abs. 4 LLVG iVm § 29h VBG, § 59d LDG 1984, § 66d LLDG 1985
-  - d) Sonderurlaub aus wichtigen familiären Gründen gemäß § 74 BDG, § 29a VBG, § 74 RStDG, § 2 Abs. 4 LVG iVm § 29a VBG, § 2 Abs. 4 LLVG iVm § 29a VBG, § 57 LDG 1984, § 64 LLDG 1985, jeweils soweit dieser der Vereinbarkeit von Beruf und Familienleben für Eltern und pflegende Angehörige dient,
-  - e) flexiblen Arbeitsregelungen in Form von Elternteilzeit und Änderung der Lage der Arbeitszeit nach MSchG oder VKG; Herabsetzung der regelmäßigen Wochendienstzeit zur Betreuung eines Kindes gemäß § 50b BDG, § 20 VBG iVm § 50b BDG bzw. Herabsetzung der Jahresnorm bzw. Lehrverpflichtung zur Betreuung eines Kindes gemäß § 46 LDG 1984, § 46 LLDG 1985, § 2 Abs. 4 LVG iVm § 20 VBG iVm § 50b BDG, § 2 Abs. 4 LLVG iVm § 20 VBG iVm § 50b BDG; Karenzurlaub zur Pflege eines behinderten Kindes oder eines pflegebedürftigen Angehörigen gemäß § 75c BDG, § 29e VBG, § 75b RStDG, § 58c LDG 1984, § 65c LLDG 1985, § 2 Abs. 4 LVG iVm § 29e VBG, § 2Abs. 4 LLVG iVm § 29e VBG sowie Pflegeteilzeit gemäß § 50e BDG, § 20 VBG iVm § 50e BDG, § 76e RStDG, § 46a LDG 1984, § 46a LLDG 1985, § 2 Abs. 4 LVG iVm § 20 VBG iVm § 50e BDG, § 2 Abs. 4 LLVG iVm § 20 VBG iVm § 50e BDG
-  - f) Rechte betreffend die Rückkehr an den Arbeitsplatz nach einem Karenzurlaub gemäß § 75b Abs. 2 bis 4 BDG, § 29d Abs. 2 VBG, § 58 b Abs. 2 LDG 1984, § 65b Abs. 2 LLDG 1985,
+  - c) Pflegefreistellung gemäß § 76 BDG 1979, § 29f VBG, § 2 Abs. 4 LVG iVm § 29f VBG, § 2 Abs. 4 LLVG iVm § 29f VBG, § 75c RStDG, § 59 LDG 1984, § 66 LLDG 1985 sowie Familienhospizfreistellung gemäß § 78d BDG 1979, § 29k VBG, § 75e RStDG, § 2 Abs. 4 LVG iVm § 29k VBG, § 2 Abs. 4 LLVG iVm § 29k VBG, § 59d LDG 1984, § 66d LLDG 1985,
+  - d) Sonderurlaub aus wichtigen familiären Gründen gemäß § 74 BDG 1979, § 29a VBG, § 74 RStDG, § 2 Abs. 4 LVG iVm § 29a VBG, § 2 Abs. 4 LLVG iVm § 29a VBG, § 57 LDG 1984, § 64 LLDG 1985, jeweils soweit dieser der Vereinbarkeit von Beruf und Familienleben für Eltern und pflegende Angehörige dient,
+  - e) flexiblen Arbeitsregelungen in Form von Elternteilzeit und Änderung der Lage der Arbeitszeit nach MSchG oder VKG; Herabsetzung der regelmäßigen Wochendienstzeit zur Betreuung eines Kindes gemäß § 50b BDG 1979, § 20 VBG iVm § 50b BDG 1979 bzw. Herabsetzung der Jahresnorm bzw. Lehrverpflichtung zur Betreuung eines Kindes gemäß § 46 LDG 1984, § 46 LLDG 1985, § 2 Abs. 4 LVG iVm § 20 VBG iVm § 50b BDG 1979, § 2 Abs. 4 LLVG iVm § 20 VBG iVm § 50b BDG 1979; Karenzurlaub zur Pflege eines behinderten Kindes oder eines pflegebedürftigen Angehörigen gemäß § 75c BDG 1979, § 29e VBG, § 75b RStDG, § 58c LDG 1984, § 65c LLDG 1985, § 2 Abs. 4 LVG iVm § 29e VBG, § 2Abs. 4 LLVG iVm § 29e VBG sowie Pflegeteilzeit gemäß § 50e BDG 1979, § 20 VBG iVm § 50e BDG 1979, § 76e RStDG, § 46a LDG 1984, § 46a LLDG 1985, § 2 Abs. 4 LVG iVm § 20 VBG iVm § 50e BDG 1979, § 2 Abs. 4 LLVG iVm § 20 VBG iVm § 50e BDG 1979
+  - f) Rechte betreffend die Rückkehr an den Arbeitsplatz nach einem Karenzurlaub gemäß § 75b Abs. 2 bis 4 BDG 1979, § 29d Abs. 2 VBG, § 58 b Abs. 2 LDG 1984, § 65b Abs. 2 LLDG 1985,
 eine weniger günstige Behandlung erfährt.
 (3) Eine mittelbare Diskriminierung liegt vor, wenn dem Anschein nach neutrale Vorschriften, Kriterien oder Verfahren Personen, die einem Geschlecht angehören, in besonderer Weise gegenüber Personen des anderen Geschlechtes benachteiligen können, es sei denn, die betreffenden Vorschriften, Kriterien oder Verfahren sind durch ein rechtmäßiges Ziel sachlich gerechtfertigt und die Mittel sind zur Erreichung dieses Zieles angemessen und erforderlich.
 (4) Eine Diskriminierung liegt auch bei Anweisung einer Person zur Diskriminierung vor.
@@ -119,7 +120,7 @@ Das Einkommen von Teilzeitbeschäftigten ist auf Vollzeitbeschäftigung und jene
 - 4. der Bericht dem jeweils zuständigen Personalvertretungsorgan zu übermitteln ist, das den Dienstnehmerinnen und Dienstnehmern auf ihr Verlangen Einsicht in diesen zu gewähren hat.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40134205","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 7","id":"NOR40265343","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Ausschreibung von Arbeitsplätzen und Funktionen**
 § 7. (1) Die beabsichtigte Besetzung eines Arbeitsplatzes, der innerhalb einer Verwendungs- oder Entlohnungsgruppe einer Funktionsgruppe oder einer höheren Bewertungsgruppe zugeordnet ist und nicht bereits auf Grund von in anderen Bundesgesetzen enthaltenen Bestimmungen über die Ausschreibung von Funktionen oder Arbeitsplätzen auszuschreiben ist, ist in der Dienststelle, in der der Arbeitsplatz besetzt werden soll, auf geeignete Weise bekannt zu machen.
@@ -128,7 +129,7 @@ Das Einkommen von Teilzeitbeschäftigten ist auf Vollzeitbeschäftigung und jene
 - 1. den Hinweis, dass Bewerbungen von Frauen für Arbeitsplätze einer bestimmten Verwendung (Einstufung) oder für eine bestimmte Funktion besonders erwünscht sind, wenn der Anteil der Frauen im Wirkungsbereich der jeweiligen Dienstbehörde in einer solchen Verwendung oder Funktion unter 50% liegt und
 - 2. – wenn Fördermaßnahmen nach den §§ 11b und 11c geboten sind den Hinweis auf diesen Umstand.
 (4) Die Abs. 2 und 3 gelten nicht für Arbeitsplätze oder für Funktionen, für die ein bestimmtes Geschlecht unverzichtbare Voraussetzung für die Ausübung der vorgesehenen Tätigkeit ist.
-(5) In den Ausschreibungen von Arbeitsplätzen und Funktionen ist das für den ausgeschriebenen Arbeitplatz oder die ausgeschriebene Funktion gebührende monatliche Mindestgehalt bzw. Mindestentgelt bekannt zu geben und dass sich dieses eventuell auf Basis der gesetzlichen Vorschriften durch anrechenbare Vordienstzeiten sowie sonstige mit den Besonderheiten des Arbeitsplatzes verbundene Bezugs- bzw. Entlohnungsbestandteile erhöht. Die Ausschreibung hat auch den Hinweis zu enthalten, dass das Gehalt bzw. Entgelt während der Ausbildungsphase niedriger ist.
+(5) In den Ausschreibungen von Arbeitsplätzen und Funktionen ist das für den ausgeschriebenen Arbeitsplatz oder die ausgeschriebene Funktion gebührende monatliche Mindestgehalt bzw. Mindestentgelt bekannt zu geben und dass sich dieses eventuell auf Basis der gesetzlichen Vorschriften durch anrechenbare Vordienstzeiten sowie sonstige mit den Besonderheiten des Arbeitsplatzes verbundene Bezugs- bzw. Entlohnungsbestandteile erhöht.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40100108","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
@@ -415,7 +416,7 @@ zwischen dem Monatsbezug, den die Beamtin oder der Beamte bei erfolgter Betrauun
 § 19b. Die Höhe der Entschädigung für die erlittene persönliche Beeinträchtigung ist so zu bemessen, dass dadurch die Beeinträchtigung tatsächlich und wirksam ausgeglichen wird und die Entschädigung der erlittenen Beeinträchtigung angemessen ist sowie solche Diskriminierungen verhindert.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40205691","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 20","id":"NOR40265344","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **2. Abschnitt**
 **Geltendmachung von Ansprüchen**
@@ -427,7 +428,7 @@ zwischen dem Monatsbezug, den die Beamtin oder der Beamte bei erfolgter Betrauun
 (4) Der Antrag auf Erklärung der Rechtsunwirksamkeit der Kündigung und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung einer provisorischen Beamtin oder eines provisorischen Beamten gemäß § 18c Abs. 1 oder § 20b ist binnen 14 Tagen bei der für sie oder ihn zuständigen Dienstbehörde zu stellen. Der Antrag auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung einer provisorischen Beamtin oder eines provisorischen Beamten gemäß § 18c Abs. 3 ist binnen sechs Monaten bei der für sie oder ihn zuständigen Dienstbehörde zu stellen. Die Frist beginnt mit Ablauf des Tages, an dem die Beamtin oder der Beamte von der Kündigung Kenntnis erlangt hat.
 (5) Die Zuständigkeit der Dienstbehörden in Verfahren über die Geltendmachung von Ersatzansprüchen durch Beamtinnen oder Beamte richtet sich nach dem Dienstrechtsverfahrensgesetz 1984, BGBl. Nr. 29/1984, und den dazu ergangenen Verordnungen.
 (5a) In einem Verfahren wegen Verletzung des Gleichbehandlungsgebotes hat sich die Dienstbehörde oder das Gericht mit einem Gutachten der Bundes-Gleichbehandlungskommission im Einzelfall zu befassen und ein davon abweichendes Ergebnis zu begründen.
-(6) Die Einbringung des Antrages auf Prüfung der Verletzung des Gleichbehandlungsgebotes bei der Gleichbehandlungskommission bewirkt die Hemmung der Fristen nach Abs. 1 bis 4 bis zur Entscheidung der Bundes-Gleichbehandlungskommission. Die Zustellung des Gutachtens der Kommission oder einer schriftlichen Verständigung, wonach die Voraussetzungen für die Prüfung einer Verletzung des Gleichbehandlungsgebotes nicht oder nicht mehr vorliegen, beendet die Hemmung der Fristen.
+(6) Die Einbringung des Antrages auf Prüfung der Verletzung des Gleichbehandlungsgebotes bei der Gleichbehandlungskommission bewirkt die Hemmung der Fristen nach Abs. 1 bis 4 bis zur Entscheidung der Bundes-Gleichbehandlungskommission. Die Zustellung des Gutachtens der Kommission oder einer schriftlichen Verständigung, wonach die Voraussetzungen für die Prüfung einer Verletzung des Gleichbehandlungsgebotes nicht oder nicht mehr vorliegen, beendet die Hemmung der Fristen. Nach der Zustellung steht vertraglich Beschäftigten zur Erhebung der Klage und öffentlich-rechtlich Bediensteten zur Einbringung des Antrags zumindest noch eine Frist von drei Monaten offen. War die ursprüngliche Frist kürzer, so steht der betroffenen Person nur diese Frist offen.
 (7) Ansprüche nach den §§ 17 bis 19, die neben einem in diesem Bundesgesetz erfassten Diskriminierungsgrund auch auf den Diskriminierungsgrund der Behinderung gestützt werden, können bei den ordentlichen Gerichten oder bei Behörden nur nach vorheriger Durchführung eines Schlichtungsverfahrens beim Bundesamt für Soziales und Behindertenwesen geltend gemacht werden. Für die Geltendmachung dieser Ansprüche gelten die §§ 7k bis 7m und 7o des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970.
 
 ## § 20a
@@ -497,13 +498,13 @@ Wiederbestellungen sind zulässig.
 (7) Die oder der Vorsitzende des Senates I hat die Tätigkeit der Kommission zu koordinieren und insbesondere die Senate zu bilden.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40249276","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 22a","id":"NOR40265345","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Senate**
 § 22a. (1) Die Kommission hat in Senaten zu entscheiden. Die beiden einzurichtenden Senate sind für folgende Bereiche zuständig:
-- 1. Senat I für die Gleichbehandlung von Frauen und Männern (I. Teil, 1. Hauptstück),
+- 1. Senat I für die Gleichbehandlung aufgrund des Geschlechts (I. Teil, 1. Hauptstück),
 - 2. Senat II für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung (I. Teil, 2. Hauptstück).
-(2) Betrifft ein von der Kommission zu behandelnder Fall sowohl die Gleichbehandlung von Frauen und Männern als auch die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung, so ist Senat I zuständig. Er hat dabei auch die Bestimmungen über die Gleichbehandlung ohne Unterschied der ethnischen Herkunft, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung (I. Teil, 2. Hauptstück) anzuwenden.
+(2) Betrifft ein von der Kommission zu behandelnder Fall sowohl die Gleichbehandlung aufgrund des Geschlechts als auch die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung, so ist Senat I zuständig. Er hat dabei auch die Bestimmungen über die Gleichbehandlung ohne Unterschied der ethnischen Herkunft, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung (I. Teil, 2. Hauptstück) anzuwenden.
 
 ## § 22b
 <!-- {"label":"§ 22b","id":"NOR40229500","since":"2021-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
@@ -523,11 +524,11 @@ Wiederbestellungen sind zulässig.
 - 2. zu deren oder dessen Stellvertreterin oder Stellvertreter zu bestellen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40052854","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 23","id":"NOR40265346","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Aufgaben der Gleichbehandlungskommission**
-§ 23. (1) Die Senate der Kommission haben sich in ihrem Zuständigkeitsbereich (§ 22a) mit allen die Gleichbehandlung von Frauen und Männern, die Frauenförderung und die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung im Bundesdienst betreffenden Fragen im Sinne dieses Bundesgesetzes zu befassen.
-(2) Entwürfe von Gesetzen und Verordnungen einer Zentralstelle des Bundes, die Angelegenheiten der Gleichbehandlung von Frauen und Männern, der Frauenförderung und der Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung im Bundesdienst unmittelbar berühren, sind der Kommission im Begutachtungsverfahren zur Erstellung eines Gutachtens zuzuleiten.
+§ 23. (1) Die Senate der Kommission haben sich in ihrem Zuständigkeitsbereich (§ 22a) mit allen die Gleichbehandlung aufgrund des Geschlechts, die Frauenförderung und die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung im Bundesdienst betreffenden Fragen im Sinne dieses Bundesgesetzes zu befassen.
+(2) Entwürfe von Gesetzen und Verordnungen einer Zentralstelle des Bundes, die Angelegenheiten der Gleichbehandlung aufgrund des Geschlechts, der Frauenförderung und der Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung im Bundesdienst unmittelbar berühren, sind der Kommission im Begutachtungsverfahren zur Erstellung eines Gutachtens zuzuleiten.
 
 ## § 23a
 <!-- {"label":"§ 23a","id":"NOR40205696","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
@@ -611,10 +612,10 @@ behauptet,
 - 2. der Vertretung weiblicher Bediensteter in Personalvertretungsorganen oder in Gremien der Gewerkschaft.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40215568","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 27","id":"NOR40265347","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Aufgaben der Gleichbehandlungsbeauftragten**
-§ 27. (1) Die Gleichbehandlungsbeauftragten haben sich mit allen die Gleichbehandlung von Frauen und Männern, die Frauenförderung und die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in ihrem Vertretungsbereich betreffenden Fragen im Sinne dieses Bundesgesetzes zu befassen.
+§ 27. (1) Die Gleichbehandlungsbeauftragten haben sich mit allen die Gleichbehandlung aufgrund des Geschlechts, die Frauenförderung und die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in ihrem Vertretungsbereich betreffenden Fragen im Sinne dieses Bundesgesetzes zu befassen.
 (2) Die Gleichbehandlungsbeauftragten haben Anfragen, Wünsche, Beschwerden, Anzeigen oder Anregungen einzelner Bediensteter ihres Vertretungsbereiches zu Fragen der Gleichbehandlung entgegenzunehmen, zu beantworten oder der Arbeitsgruppe für Gleichbehandlungfragen, der sie angehören, weiterzugeben. Über Wünsche Beschwerden, Anzeigen und Anregungen zur Gleichbehandlung haben sie dieser jedenfalls zu berichten, sofern dies von einer oder einem Bediensteten verlangt wird.
 (3) Die Gleichbehandlungsbeauftragten sind verpflichtet, mindestens einmal jährlich eine Besprechung mit den Kontaktfrauen (Frauenbeauftragten) ihres Vertretungsbereiches und – im Bereich der Pädagogischen Hochschulen mit jeweils einem Mitglied des Arbeitskreises für Gleichbehandlungsfragen gemäß § 21 des Hochschulgesetzes 2005 abzuhalten.
 (4) Die Gleichbehandlungsbeauftragten sind berechtigt, bei jedem begründeten Verdacht einer Diskriminierung nach den §§ 4, 5, 6 und 7 bis 8a, 13 Abs. 1 und 14 bis 16 durch eine Beamtin oder einen Beamten mit schriftlicher Zustimmung jener oder jenes Bediensteten, die oder der eine ihr oder ihm zugefügte Diskriminierung behauptet, unverzüglich und unmittelbar der Dienstbehörde Disziplinaranzeige zu erstatten. Wurde eine Disziplinaranzeige auf Grund eines begründeten Verdachts einer sexuellen Belästigung erstattet, hat die Dienstbehörde in jedem Fall die Disziplinaranzeige an die Leiterin oder den Leiter der Bundesdisziplinarbehörde oder die Vorsitzende oder den Vorsitzenden der Disziplinarkommission gemäß Art. 30b B-VG und an die Disziplinaranwältin oder den Disziplinaranwalt weiterzuleiten.
@@ -632,10 +633,10 @@ behauptet,
 (3) Die Leiterin oder der Leiter jeder Zentralstelle hat aus dem Kreis der Mitglieder der Arbeitsgruppe eine Vorsitzende oder einen Vorsitzenden und deren oder dessen Stellvertreterin oder Stellvertreter zu bestellen. Die Bestellung bedarf der Zustimmung der oder des zu bestellenden Bediensteten.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40052861","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 29","id":"NOR40265348","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Aufgaben der Arbeitsgruppen**
-§ 29. (1) Die Arbeitsgruppen haben sich mit allen die Gleichbehandlung von Frauen und Männern, die Frauenförderung und die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung im Ressort betreffenden Fragen im Sinne dieses Bundesgesetzes zu befassen.
+§ 29. (1) Die Arbeitsgruppen haben sich mit allen die Gleichbehandlung aufgrund des Geschlechts, die Frauenförderung und die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung im Ressort betreffenden Fragen im Sinne dieses Bundesgesetzes zu befassen.
 (2) Den Arbeitsgruppen obliegt es insbesondere,
 - 1. die Leiterin oder den Leiter der Zentralstelle von einem ihnen zur Kenntnis gelangten begründeten Verdacht einer Diskriminierung oder einer Verletzung des Gebotes für Frauenförderung zu unterrichten und einen Vorschlag zur Verwirklichung der Gleichbehandlung zu übermitteln,
 - 2. Anträge an die Kommission auf Erstellung eines Gutachtens zu stellen,
@@ -690,12 +691,12 @@ behauptet,
 (2) Auf die Geschäftsführung der Interministeriellen Arbeitsgruppe ist § 24 Abs. 3, 4, 6 und 7 anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40089095","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 35","id":"NOR40265349","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **5. Abschnitt**
 **Kontaktfrauen (Frauenbeauftragten)**
 **Bestellung der Kontaktfrauen (Frauenbeauftragten)**
-§ 35. (1) In jeder Dienststelle, in der mindestens fünf Dienstnehmerinnen beschäftigt sind, kann die oder der Vorsitzende der Arbeitsgruppe eine Dienstnehmerin zur Kontaktfrau (Frauenbeauftragten) bestellen, solange an dieser Dienststelle eine Frauenförderung gemäß § 11 geboten ist. Für zwei oder mehrere Dienststellen kann eine gemeinsame Kontaktfrau (Frauenbeauftragte) bestellt werden, wenn dies unter Berücksichtigung der Personalstruktur der Dienststellen der Verwirklichung der Gleichbehandlung und Frauenförderung nach dem 1. Hauptstück des I. Teiles dieses Bundesgesetzes am besten entspricht.
+§ 35. (1) In jeder Dienststelle, in der mindestens fünf Dienstnehmerinnen beschäftigt sind, kann die oder der Vorsitzende der Arbeitsgruppe eine Dienstnehmerin zur Kontaktfrau (Frauenbeauftragten) bestellen. Für zwei oder mehrere Dienststellen kann eine gemeinsame Kontaktfrau (Frauenbeauftragte) bestellt werden, wenn dies unter Berücksichtigung der Personalstruktur der Dienststellen der Verwirklichung der Gleichbehandlung und Frauenförderung nach dem 1. Hauptstück des I. Teiles dieses Bundesgesetzes am besten entspricht.
 (2) In Dienststellen mit bis zu 300 Dienstnehmerinnen kann eine Kontaktfrau (Frauenbeauftragte), in Dienststellen mit mehr als 300 Dienstnehmerinnen eine weitere Kontaktfrau (Frauenbeauftragte) bestellt werden.
 (3) Die Kontaktfrauen (Frauenbeauftragten) sind auf die Dauer von fünf Jahren zu bestellen.
 
@@ -797,7 +798,7 @@ behauptet,
 (4) Hat die Universität die Absicht, ein in einem zeitlich befristeten Dienst-, Arbeits- oder anderen Rechtsverhältnis zum Bund oder zur Universität stehendes Mitglied eines Arbeitskreises nicht mehr weiter zu beschäftigen, obwohl eine Weiterverwendung rechtlich zulässig wäre, hat der Rektor diese Absicht dem Arbeitskreis spätestens zwei Wochen vor dem Zeitablauf des Dienst-, Arbeits- oder Rechtsverhältnisses unter Angabe der Gründe schriftlich mitzuteilen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40052874","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 42","id":"NOR40265350","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Diskriminierungsverbot im Zusammenhang mit einem Studium**
 § 42. (1) Für Studienwerberinnen, Studienwerber und Studierende an Universitäten gilt ferner, dass sie auch im Zusammenhang mit ihrem Studium, insbesondere bei
@@ -806,7 +807,7 @@ behauptet,
 - 3. der Anmeldung zu Prüfungen,
 - 4. der Durchführung von Lehrveranstaltungen oder Prüfungen,
 - 5. der Beurteilung des Studienerfolges,
-- 6. der Festlegung des Themas und der Betreuung der Bakkalaureats-, (künstlerischen) Magister- oder Diplomarbeit oder Dissertation und
+- 6. der Festlegung des Themas und der Betreuung von Seminar- und Prüfungsarbeiten, Bachelorarbeiten sowie wissenschaftlichen und künstlerischen Abschlussarbeiten und
 - 7. der Einräumung der Möglichkeit zur Benützung der facheinschlägigen Einrichtungen der Universität
 nicht unmittelbar oder mittelbar auf Grund des Geschlechtes, der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung diskriminiert werden dürfen.
 (2) Eine Diskriminierung auf Grund des Geschlechtes, der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung liegt auch vor, wenn Studienwerberinnen, Studienwerber oder Studierende im Zusammenhang mit ihrem Studium belästigt werden. Auf die Belästigung sind die Bestimmungen der §§ 8, 8a und 16 mit der Maßgabe anzuwenden, dass
@@ -858,14 +859,8 @@ tritt.
 **Verweisungen auf andere Bundesgesetze**
 § 46. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
-## § 46a
-<!-- {"label":"§ 46a","id":"NOR40222665","since":"2020-04-16"} -->
-
-**Bestimmungen in Zusammenhang mit COVID-19**
-§ 46a. Der Fortlauf einer am 16. März 2020 laufenden oder nach diesem Tag zu laufen beginnenden 14-tägigen Frist nach § 20 Abs. 1 oder 4 wird bis 30. April 2020 gehemmt.
-
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40255750","since":"2023-10-13"} -->
+<!-- {"label":"§ 47","id":"NOR40265351","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Inkrafttreten**
 § 47. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag, § 21 mit 1. März 1993 in Kraft.
@@ -917,7 +912,8 @@ tritt.
 - 2. § 47 Abs. 28 mit 16. März 2020,
 - 3. § 17 Abs. 2 mit dem der Kundmachung folgenden Tag.
 (30) § 22a Abs. 2 in der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, tritt mit dem der Kundmachung folgenden Tag in Kraft.
-(31) § 3 und § 4a Z 3 (Anm.: gemeint ist wohl § 4a Abs. 2 Z 3) in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2023 treten mit 1. November 2023 in Kraft.
+(31) § 3 und § 4a Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2023 treten mit 1. November 2023 in Kraft.
+(32) Die das 1. Hauptstück des I. Teils und den § 46a betreffenden Einträge des Inhaltsverzeichnisses, § 2 Abs. 6, die Überschrift des 1. Hauptstücks des I. Teils, § 3, § 4a Abs. 2 Z 3 lit. c bis f, § 7 Abs. 5, § 20 Abs. 6, § 22a Abs. 1 Z 1 und Abs. 2, § 23 Abs. 1 und 2, § 27 Abs. 1, § 29 Abs. 1, § 35 Abs. 1 und § 42 Abs. 1 Z 6 sowie der Entfall des § 1 Abs. 4 und § 46a samt Überschrift in der Fassung der Dienstrechts-Novelle 2024, BGBl. I Nr. 143/2024, treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40052880","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
