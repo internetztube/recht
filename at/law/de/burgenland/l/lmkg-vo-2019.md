@@ -39,21 +39,22 @@ Die Höhe der Entschädigung gemäß § 7 Burgenländisches Lebensmittelkontroll
 - 3. die Art des zu erbringenden Nachweises über die Zahlung des Vorschusses.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40021638","since":"2019-11-20","amended_by":"LGBl. Nr. 84/2019"} -->
+<!-- {"label":"§ 4","id":"LBG40027067","since":"2024-10-15","amended_by":"LGBl. Nr. 66/2024"} -->
 
 **§ 4**
 **Inkrafttreten und Außerkrafttreten**
 (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Gleichzeitig tritt die Burgenländische Lebensmittelkontrollgebührenverordnung - Bgld. LMKG-VO, LGBl. Nr. 84/2010, außer Kraft.
 (3) § 2 und die Anlage 2 in der Fassung der Verordnung LGBl. Nr. 84/2019 treten rückwirkend mit 1. Jänner 2019 in Kraft. Die Anlagen 1 und 3 in der Fassung der Verordnung LGBl. Nr. 84/2019 treten mit 1. Dezember 2019 in Kraft.
+(4) Die Anlagen 1 und 2 in der Fassung der Verordnung LGBl. Nr. 66/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40021639","since":"2019-12-01","amended_by":"LGBl. Nr. 84/2019"} -->
+<!-- {"label":"Anl. 1","id":"LBG40027068","since":"2024-10-15","amended_by":"LGBl. Nr. 66/2024"} -->
 
 **Anlage 1**
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"LBG40021640","since":"2019-01-09","amended_by":"LGBl. Nr. 84/2019"} -->
+<!-- {"label":"Anl. 2","id":"LBG40027069","since":"2024-10-15","amended_by":"LGBl. Nr. 66/2024"} -->
 
 **Anlage 2**
 
