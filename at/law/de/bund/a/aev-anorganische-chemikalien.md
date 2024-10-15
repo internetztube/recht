@@ -13,7 +13,7 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus der Herstellung von anorganischen Chemikalien
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40041359","since":"2004-05-27"} -->
+<!-- {"label":"§ 1","id":"NOR40265789","since":"2024-10-15","amended_by":"BGBl. II Nr. 276/2024"} -->
 
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben oder Anlagen gemäß Abs. 4 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anhang A festgelegten Emissionsbegrenzungen vorzuschreiben.
 (2) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben oder Anlagen gemäß Abs. 5 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anhang B festgelegten Emissionsbegrenzungen vorzuschreiben.
@@ -23,7 +23,7 @@ language_status: "official"
 - 2. Reinigen von Abluft und wässrigen Kondensaten aus Tätigkeiten der Z 1;
 - 3. Reinigen der für die Tätigkeiten der Z 1 und 2 erforderlichen Anlagen einschließlich des Innenreinigens der Transportbehälter für die Anlieferung der eingesetzten Roh-, Arbeits- und Hilfsstoffe.
 (5) Abs. 2 gilt für Abwasser aus Betrieben oder Anlagen mit folgenden Tätigkeiten:
-- 1. Herstellen von anorganischen Persauerstoffverbindungen (Wasserstoffperoxid, Peroxosäuren und Persalze) mit chemischen oder physikalisch-chemischen Verfahren;
+- 1. Herstellen von anorganischen Persauerstoffverbindungen (Peroxosäuren und Persalze) mit chemischen oder physikalisch-chemischen Verfahren;
 - 2. Reinigen von Abluft und wässrigen Kondensaten aus Tätigkeiten der Z 1;
 - 3. Reinigen der für die Tätigkeiten der Z 1 und 2 erforderlichen Anlagen einschließlich des Innenreinigens der Transportbehälter für die Anlieferung der eingesetzten Roh-, Arbeits- und Hilfsstoffe.
 (6) Abs. 3 gilt für Abwasser aus Betrieben oder Anlagen mit folgenden Tätigkeiten:
@@ -31,7 +31,7 @@ language_status: "official"
 - 2. Reinigen von Abluft und wässrigen Kondensaten aus Tätigkeiten der Z 1;
 - 3. Reinigen der für die Tätigkeiten der Z 1 und 2 erforderlichen Anlagen einschließlich des Innenreinigens der Transportbehälter für die Anlieferung der eingesetzten Roh-, Arbeits- und Hilfsstoffe.
 (7) Die Abs. 1 bis 3 gelten nicht für die Einleitung von
-- 1. Abwasser aus Kühlsystemen und Dampferzeugern (§ 4 Abs. 2 Z 4.1 AAEV);
+- 1. Abwasser aus Kühlsystemen und Dampferzeugern (§ 4 Abs. 2 Z 4.1 Allgemeine Abwasseremissionsverordnung (AAEV), BGBl. Nr. 186/1996);
 - 2. Abwasser aus der Wasseraufbereitung (§ 4 Abs. 2 Z 4.4 AAEV);
 - 3. Abwasser aus der Herstellung einer anorganischen Chemikalie der Abs. 4 bis 6, wenn die Emissionsbegrenzungen für diesen Herstellungsvorgang im Geltungsbereich einer sonstigen Verordnung nach § 4 Abs. 3 AAEV festgelegt sind;
 - 4. häuslichem Abwasser aus Betrieben gemäß Abs. 4 bis 6.
@@ -47,16 +47,16 @@ language_status: "official"
 - 3. bevorzugter Einsatz solcher Roh-, Arbeits- und Hilfsstoffe sowie Herstellungsverfahren, die eine stoffliche Verwertung der im Abwasser enthaltenen Roh-, Arbeits- und Hilfsstoffe oder der Herstellungsrückstände erlauben (zB Katalysatoren, Extraktions- oder Destillationshilfsmittel, Waschflüssigkeiten);
 - 4. Einsatz von Herstellungsverfahren und Katalysatoren mit optimierter Prozessausbeute, welche das Entstehen von Stoffgemischen verhindern, die nachfolgende abwasserintensive Trennoperationen erfordern;
 - 5. Auftrennung des Abwassers in stark und schwachbelastete Teilströme mit gesonderter Erfassung und Verwertung hochkonzentrierter Abwässer oder wässriger Rückstände;
-- 6. Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern der eingesetzten Roh-, Arbeits- und Hilfsstoffe; Auswahl und bevorzugter Einsatz solcher Stoffe, die selbst keine gefährlichen Eigenschaften gemäß § 33a WRG 1959 aufweisen und bei denen möglichst keine gefährlichen Reaktionsprodukte aus den Herstellungsprozessen zu erwarten sind;
+- 6. Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern der eingesetzten Roh-, Arbeits- und Hilfsstoffe; Auswahl und bevorzugter Einsatz solcher Stoffe, die selbst keine gefährlichen Eigenschaften gemäß § 30a Abs. 3 Z 7 WRG 1959 aufweisen und bei denen möglichst keine gefährlichen Reaktionsprodukte aus den Herstellungsprozessen zu erwarten sind;
 - 7. Einsatz von automationsunterstützten Maßnahmen zur reaktionstechnischen Überwachung der ablaufenden Herstellungsprozesse zwecks Optimierung der Stoffausbeuten, Minimierung des Anfalles an unerwünschten Nebenprodukten oder Reststoffen sowie zur frühzeitigen Erkennung und Behebung von Betriebsstörungen;
 - 8. Abpuffern von hydraulischen Belastungsstößen und Schmutzfrachtspitzen durch Mengenausgleich;
 - 9. Einsatz physikalischer, chemischer oder physikalisch – chemischer Abwasserreinigungsverfahren oder deren Kombinationen (zB Sedimentation, Neutralisation, Flotation, Fällung/Flockung, Strippung, Adsorption/Absorption, Extraktion, Oxidation/Reduktion, Membrantechnik) für Abwasserteilströme oder für das Gesamtabwasser bei Direkt- und Indirekteinleitern;
 - 10. vom Abwasser gesonderte Erfassung und Verwertung von Rückständen aus der Produktion oder Verarbeitung sowie aus der Abwasserreinigung oder deren externe Entsorgung (Abfallwirtschaftsgesetz 2002, BGBl. I Nr. 102/2002).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40214708","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40265790","since":"2024-10-15","amended_by":"BGBl. II Nr. 276/2024"} -->
 
-§ 2. Durch nachstehend genannte Parameter der Anhänge A bis C werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfasst:
+§ 2. Durch nachstehend genannte Parameter der Anhänge A bis C werden gefährliche Abwasserinhaltsstoffe gemäß § 33b Abs. 2 und 11 WRG 1959 erfasst:
 Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Barium (Nr. 8), Blei (Nr. 9), Cadmium (Nr. 10), Chrom – Gesamt (Nr. 11), Chrom-VI (Nr. 12), Cobalt (Nr. 13), Kupfer (Nr. 15), Molybdän (Nr. 16), Nickel (Nr. 17), Quecksilber (Nr. 18), Strontium (Nr. 19), Vanadium (Nr. 20), Wolfram (Nr. 21), Zink (Nr. 22), Zinn (Nr. 23), Freies Chlor (Nr. 24), Ammonium (Nr. 25), Cyanid leicht freisetzbar (Nr. 28), Cyanid-Gesamt (Nr. 29), Nitrit (Nr. 31), Sulfid (Nr. 34), AOX (Nr. 38), Kohlenwasserstoff-Index (Nr. 39) und BTXE (Nr. 40).
 
 ## § 3
@@ -68,25 +68,26 @@ Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Barium (Nr. 8), Blei (Nr. 9)
 (4) Bei einer Einleitung gemäß § 1 Abs. 2 aus der Herstellung borhaltiger Persauerstoffverbindungen ergibt sich die höchstzulässige Tagesfracht für Bor durch Multiplikation der produktionsspezifischen Emissionsbegrenzung gemäß Anhang B mit der im wasserrechtlichen Bewilligungsbescheid festzulegenden Größe der maximalen Tagesproduktionskapazität für borhaltige Persauerstoffverbindungen (ausgedrückt in Tonnen Natriumperborat-Tetrahydrat pro Tag).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40214709","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"§ 4","id":"NOR40265792","since":"2024-10-15","amended_by":"BGBl. II Nr. 276/2024"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Parameter der Anhänge A bis C ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
 - 1. Eine Emissionsbegrenzung für einen Parameter Nr. 2, 3 oder 5 bis 40 der Anhänge A bis C gilt als eingehalten, wenn bei fünf aufeinander folgenden Messungen vier Messwerte nicht größer sind als die Emissionsbegrenzung und lediglich ein Messwert die Emissionsbegrenzung um nicht mehr als 50% überschreitet („4 von 5“-Regel).
 - 2. Beim Parameter Temperatur ist die „4 von 5“-Regel auf die Stichproben eines Tages anzuwenden; der höchste Messwert darf das 1,2fache der Emissionsbegrenzung nicht überschreiten.
 - 3. Beim Parameter pH-Wert ist die „4 von 5“-Regel auf die Stichproben eines Tages anzuwenden; der Emissionsbereich darf um max. 0,5 pH-Einheiten über- oder unterschritten werden.
-- 4. Bei kontinuierlicher Messung der Parameter Temperatur und pH-Wert ist die „4 von 5“-Regel durch die 80%-Unterschreitung über die Abwasserablaufzeit eines Tages zu ersetzen.
+- 4. Bei kontinuierlicher Messung der Parameter Temperatur und pH-Wert gelten die Emissionsbegrenzungen als eingehalten, wenn sie in mindestens 80% der Abwasserablaufzeit eines Tages eingehalten werden und die Messwerte in der restlichen Abwasserablaufzeit eines Tages beim Parameter Temperatur maximal das 1,2fache der Emissionsbegrenzung erreichen und beim Parameter pH-Wert der Emissionsbereich um nicht mehr als 0,5 pH-Einheiten über- bzw. unterschritten wird. Bei kontinuierlicher Messung anderer Abwasserparameter gelten die Emissionsbegrenzungen als eingehalten, wenn sie in mindestens 80% der Abwasserablaufzeit eines Tages eingehalten werden und die Messwerte in der restlichen Abwasserablaufzeit eines Tages maximal das 1,5fache der Emissionsbegrenzung erreichen.
 (3) Für die Fremdüberwachung gilt:
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Messwert eines Parameters Nr. 2, 3 oder 5 bis 40 der Anhänge A bis C ermittelt, der zwischen der Emissionsbegrenzung und deren 1,5fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Messwert nicht größer als die Emissionsbegrenzung, so gilt diese als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
 (4) Probenahme und Analyse für einen Parameter der Anhänge A bis C sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40214710","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40265793","since":"2024-10-15","amended_by":"BGBl. II Nr. 276/2024"} -->
 
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 1 bis 3 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anhänge A bis C (für einen sonstigen Parameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung des Anhangs A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
 (3) § 2, § 4 Abs. 4, Anhang A Pkt. 2.2, Pkt. 39, Anhang A Fußnoten b) und Fußnote b) Z 1 und Z 2, Fußnote h), Anhang B Pkt. 2.2, Pkt. 39, Anhang B Fußnoten b) und d), Anhang C Pkt. 2.2, Pkt. 39, Anhang C Fußnote b) und e) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anhang D außer Kraft.
+(4) § 1 Abs. 5, 7 und 9, § 2, § 4 Abs. 2 Z 4 sowie die Anhänge B und C in der Fassung der Verordnung BGBl. II Nr. 276/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40214711","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
@@ -195,12 +196,12 @@ Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Barium (Nr. 8), Blei (Nr. 9)
 - i) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für den Parameter BSB5.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40214712","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"Anl. 2","id":"NOR40265794","since":"2024-10-15","amended_by":"BGBl. II Nr. 276/2024"} -->
 
 **Anhang B**
 **Emissionsbegrenzungen gemäß § 1 Abs. 2**
 **(Herstellung von anorganischen Persauerstoffverbindungen)**
-| I) Anforderungen An Einleitungen in ein Fließgewässer | II) Anforderungen an Einleitungen in eine öffentliche KanalKanalisation |
+| I) Anforderungen An Einleitungen in ein Fließgewässer | II) Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 | B 1 Allgemeine Parameter |
 | 1. | Temperatur | 30 °C | 35 °C |
 | 2. | Toxizität |
@@ -237,31 +238,23 @@ Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Barium (Nr. 8), Blei (Nr. 9)
 | ber. als SO4 | begrenzt |
 | B 3 Organische Parameter |
 | 36. | Gesamter org. geb. | 30 mg/l | - |
-| Kohlenstoff TOC | g) |
+| Kohlenstoff TOC |
 | ber. als C |
 | f) |
 | 37. | Chemischer Sauerstoffbedarf | 100 mg/l | - |
-| CSB | h) |
+| CSB |
 | ber. als O2 |
 | f) |
 | 39. | Kohlenwasserstoff-Index | 5,0 mg/l | 10 mg/l |
-| 40. | Summe der flüchtigen | 0,2 mg/l | 0,2 mg/l |
-| aromatischen Kohlenwasserstoffe |
-| Benzol, Toluol, Xylole und |
-| Ethylbenzol BTXE |
-| i) |
 - a) Eine Einleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
 - b) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - d) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - e) Die Emissionsbegrenzung für den Parameter Bor ist nur bei Abwasser aus der Herstellung von anorganischen borhaltigen Persauerstoffverbindungen vorzuschreiben; sie bezieht sich auf die Tonne installierte Produktionskapazität für anorganische borhaltige Persauerstoffverbindungen (ber. als Natriumperborat-Tetrahydrat).
 - f) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für den Parameter BSB5.
-- g) Bei biologischer Reinigung von Abwasser aus der Herstellung von Wasserstoffperoxid nach dem Antrachinonverfahren ist bei einer TOC-Zulaufkonzentration der Tagesmischprobe von größer als 100 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) eine Ablaufkonzentration entsprechend einer TOC-Mindesteliminationsleistung von 70% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
-- h) Bei biologischer Reinigung von Abwasser aus der Herstellung von Wasserstoffperoxid nach dem Antrachinonverfahren ist bei einer CSB – Zulaufkonzentration der Tagesmischprobe von größer als 330 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) eine Ablaufkonzentration entsprechend einer CSB-Mindesteliminationsleistung von 70% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
-- i) Vorschreibung nur erforderlich bei Herstellung von Wasserstoffperoxid nach dem Antrachinonverfahren.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40214713","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"Anl. 3","id":"NOR40265795","since":"2024-10-15","amended_by":"BGBl. II Nr. 276/2024"} -->
 
 **Anhang C**
 **Emissionsbegrenzungen gemäß § 1 Abs. 3**
@@ -332,4 +325,4 @@ Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Barium (Nr. 8), Blei (Nr. 9)
 - d) Die Festlegung für den Parameter Freies Chlor erübrigt eine Festlegung für den Parameter Gesamtchlor.
 - e) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - f) Die Festlegung für den Parameter Cyanid – Gesamt erübrigt eine Festlegung für den Parameter Cyanid leicht freisetzbar.
-- g) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für den Parameter BSB ief 5.
+- g) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für den Parameter BSB5.
