@@ -13,15 +13,15 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus der Herstellung von anorganischen Düngemitteln sowie von Phosphorsäure und deren Salzen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40252011","since":"2023-04-04","amended_by":"BGBl. II Nr. 89/2023"} -->
+<!-- {"label":"§ 1","id":"NOR40265796","since":"2024-10-15","amended_by":"BGBl. II Nr. 276/2024"} -->
 
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben oder Anlagen gemäß Abs. 4 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage A festgelegten Emissionswerte vorzuschreiben.
 (2) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben oder Anlagen gemäß Abs. 5 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage B festgelegten Emissionswerte vorzuschreiben.
 (3) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben oder Anlagen gemäß Abs. 6 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage C festgelegten Emissionswerte vorzuschreiben.
 (4) Abs. 1 gilt für Abwasser aus Betrieben oder Anlagen mit folgenden Tätigkeiten:
 - 1. Herstellen von anorganischen Stickstoffeinzeldüngern (Salpetersäure, Ammoniumnitrat, Calcium-Ammoniumnitrat, Ammoniumsulfat, Ammonium-Sulfat-Nitrat);
-- 2. Herstellen von Harnstoff sowie von Melamin im Naßverfahren;
-- 3. Granulieren und Abpacken von gemäß Z 1 hergestellten Stickstoffeinzeldüngern sowie Abpacken von gemäß Z 2 hergestelltem Harnstoff oder Melamin;
+- 2. Herstellen von Harnstoff;
+- 3. Granulieren und Abpacken von gemäß Z 1 hergestellten Stickstoffeinzeldüngern sowie Abpacken von gemäß Z 2 hergestelltem Harnstoff;
 - 4. Reinigen der Abluft und wäßrigen Kondensate aus Tätigkeiten gemäß Z 1 bis 3 mit wäßrigen Medien.
 (5) Abs. 2 gilt für Abwasser aus Betrieben oder Anlagen mit folgenden Tätigkeiten:
 - 1. Herstellen von Phosphorsäure durch naßchemischen Aufschluß von Rohphosphaten mit Schwefelsäure;
@@ -37,7 +37,7 @@ language_status: "official"
 - 3. Granulieren und Abpacken von Mehrnährstoffdüngern gemäß Z 2;
 - 4. Reinigen der Abluft und wäßrigen Kondensate aus Tätigkeiten gemäß Z 1 bis 3 mit wäßrigen Medien.
 (7) Die Absätze 1 bis 3 gelten nicht für die Einleitung von
-- 1. Abwasser aus Kühlsystemen und Dampferzeugern (§ 4 Abs. 2 Z 4.1 AAEV),
+- 1. Abwasser aus Kühlsystemen und Dampferzeugern (§ 4 Abs. 2 Z 4.1 Allgemeine Abwasseremissionsverordnung (AAEV), BGBl. Nr. 186/1996),
 - 2. Abwasser aus der Wasseraufbereitung (§ 4 Abs. 2 Z 4.4 AAEV),
 - 3. Abwasser aus der Herstellung von Ammoniak (§ 4 Abs. 2 Z 6.3.9 AAEV),
 - 4. Abwasser aus der Herstellung von Phosphorsäure aus Elementarphosphor,
@@ -80,9 +80,9 @@ sodaß ein spezifischer Gesamtabwasseranfall von nicht größer als 2,5 m3 pro T
   - c) weitestgehender Verzicht auf den Einsatz von Entschäumungsmitteln im Aufschlußprozeß, die Stoffe mit gefährlichen Eigenschaften enthalten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12140301","since":"1997-12-03"} -->
+<!-- {"label":"§ 2","id":"NOR40265797","since":"2024-10-15","amended_by":"BGBl. II Nr. 276/2024"} -->
 
-§ 2. Bei der wasserrechtlichen Bewilligung einer Abwassereinleitung gemäß § 1 Abs. 1 bis 3 ist die Bewilligungsfrist für die Parameter Cadmium (Nr. 5), Quecksilber (Nr. 6), Zink (Nr. 7), Ammonium (Nr. 8) und Nitrit (Nr. 11) der Anlagen A bis C mit fünf Jahren gesondert zu begrenzen.
+§ 2. Durch nachstehend genannte Parameter der Anlagen A bis C werden gefährliche Abwasserinhaltsstoffe gemäß § 33b Abs. 2 und 11 WRG 1959 erfasst: Fischeitoxizität GF,Ei (Nr. 2), Cadmium (Nr. 5), Quecksilber (Nr. 6), Zink (Nr. 7), Ammonium (Nr. 8) und Nitrit (Nr. 11)
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12140302","since":"1997-12-03"} -->
@@ -91,14 +91,14 @@ sodaß ein spezifischer Gesamtabwasseranfall von nicht größer als 2,5 m3 pro T
 (2) Für einen Abwasserinhaltsstoff der Anlagen A bis C, dessen Emissionswert als produktionsspezifische Fracht festgelegt ist, ergibt sich die höchstzulässige Tagesfracht durch Multiplikation dieses Emissionswertes mit der bei der wasserrechtlichen Bewilligung festzulegenden maximalen Tagesproduktionskapazität eines Betriebes oder einer Anlage gemäß § 1 Abs. 4 bis 6 (ausgedrückt in Tonnen Stickstoff und/oder Phosphor pro Tag in den Fertigprodukten).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40214714","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"§ 4","id":"NOR40265798","since":"2024-10-15","amended_by":"BGBl. II Nr. 276/2024"} -->
 
 § 4. (1) Ein Emissionswert für einen Abwasserparameter der Anlagen A bis C ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
 - 1. Ein Emissionswert für einen Abwasserparameter Nr. 2 oder 5 bis 14 der Anlagen A bis C oder Nr. 3 der Anlage A gilt als eingehalten, wenn bei fünf aufeinanderfolgenden Messungen vier Meßwerte nicht größer sind als der Emissionswert und lediglich ein Meßwert den Emissionswert um nicht mehr als 50% überschreitet („4 von 5“-Regel).
 - 2. Beim Parameter Temperatur ist die „4 von 5“-Regel auf die Stichproben eines Tages anzuwenden; der höchste Meßwert darf das 1,2fache des Emissionswertes nicht überschreiten.
 - 3. Beim Parameter pH-Wert ist die „4 von 5“-Regel auf die Stichproben eines Tages anzuwenden; der Emissionsbereich darf um nicht mehr als maximal 0,5 pH-Einheiten über- oder unterschritten werden.
-- 4. Bei kontinuierlicher Messung der Parameter Temperatur oder pH-Wert ist die „4 von 5“-Regel durch die 80%-Unterschreitung über die Abwasserablaufzeit eines Tages zu ersetzen.
+- 4. Bei kontinuierlicher Messung der Parameter Temperatur und pH-Wert gelten die Emissionsbegrenzungen als eingehalten, wenn sie in mindestens 80% der Abwasserablaufzeit eines Tages eingehalten werden und die Messwerte in der restlichen Abwasserablaufzeit eines Tages beim Parameter Temperatur maximal das 1,2fache der Emissionsbegrenzung erreichen und beim Parameter pH-Wert der Emissionsbereich um nicht mehr als 0,5 pH-Einheiten über- bzw. unterschritten wird. Bei kontinuierlicher Messung anderer Abwasserparameter gelten die Emissionsbegrenzungen als eingehalten, wenn sie in mindestens 80% der Abwasserablaufzeit eines Tages eingehalten werden und die Messwerte in der restlichen Abwasserablaufzeit eines Tages maximal das 1,5fache der Emissionsbegrenzung erreichen.
 - 5. Der Emissionswert für den Parameter Nr. 3 der Anlagen B und C gilt als eingehalten, wenn das arithmetische Mittel der Meßwerte von sieben zeitlich aufeinanderfolgenden Messungen nicht größer ist als der Emissionswert und kein Meßwert größer ist als das 2fache des Emissionswertes.
 (3) Für die Fremdüberwachung gilt:
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2 oder 5 bis 14 der Anlagen A bis C oder Nr. 3 der Anlage A ermittelt, der zwischen dem Emissionswert und dessen 1,5fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als der Emissionswert, gilt der Emissionswert als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
@@ -108,13 +108,14 @@ sodaß ein spezifischer Gesamtabwasseranfall von nicht größer als 2,5 m3 pro T
 (5) Probenahme und Analyse für einen Abwasserparameter der Anlagen A bis C sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40252012","since":"2023-04-04","amended_by":"BGBl. II Nr. 89/2023"} -->
+<!-- {"label":"§ 5","id":"NOR40265799","since":"2024-10-15","amended_by":"BGBl. II Nr. 276/2024"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von zehn Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 2 und 3 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlagen B oder C (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (3) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
 (4) § 4 Abs. 5, Anlage A Pkt. 2, Anlage B Pkt. 2, Anlage B Fußnote i) und Anlage C Pkt. 2 in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage D außer Kraft.
 (5) § 1 Abs. 7 Z 6 in der Fassung der Verordnung BGBl. II Nr. 89/2023 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(5) § 1 Abs. 4 und Abs. 7 Z 1, § 2 und § 4 Abs. 2 Z 4 in der Fassung der Verordnung BGBl. II Nr. 276/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40214716","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
