@@ -35,7 +35,7 @@ language_status: "official"
 - 15. Wirtschaftsdünger: tierische Ausscheidungen (Stallmist, Jauche, Gülle) oder eine Mischung aus Einstreu und tierischen Ausscheidungen, auch in verarbeiteter Form.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40263400","since":"2024-07-11","amended_by":"BGBl. II Nr. 198/2024"} -->
+<!-- {"label":"§ 2","id":"NOR40265800","since":"2024-10-16","amended_by":"BGBl. II Nr. 277/2024"} -->
 
 **Zeiträume, in denen stickstoffhältige Düngemittel nicht auf landwirtschaftlichen Nutzflächen ausgebracht werden dürfen**
 § 2. (1) Für das Ausbringen von stickstoffhältigen Düngemitteln auf Ackerflächen, ausgenommen Ackerfutterflächen, gilt:
@@ -46,6 +46,7 @@ language_status: "official"
   - d) auf Erdbeeren, sofern der Anbau bis 31. August erfolgt ist.
 - 2. Das Ausbringen von langsam löslichen, stickstoffhältigen Düngemitteln ist ab dem 30. November verboten.
 - 3. Der Zeitraum, in dem stickstoffhältige Düngemitteln nicht ausgebracht werden dürfen, endet am 15. Februar des Folgejahres. Abweichend davon ist das Ausbringen von stickstoffhältigen Düngemitteln auf Kulturen mit frühem Stickstoffbedarf wie Durum-Weizen, Raps und Gerste sowie für Kulturen unter Vlies oder Folie ab dem 1. Februar des Folgejahres wieder zulässig.
+(1a) Abweichend zu Abs. 1 Z 1 lit. a ist das Ausbringen von in den Bezirken St. Pölten, St. Pölten Land sowie Tulln angefallenen leichtlöslichen stickstoffhältigen Düngemitteln auf in diesen Bezirken gelegenen Ackerflächen für Raps, Gerste, Zwischenfrüchte, Winterweizen, Winterroggen sowie Wintertriticale – unter Einhaltung der übrigen Bestimmungen dieser Verordnung – bis 31. Oktober 2024 zulässig, sofern der Anbau bis zu diesem Zeitpunkt oder unmittelbar danach erfolgt. Diese Regelung gilt nicht für das Ausbringen auf Ackerflächen in Wasserschutz- und Schongebieten gemäß § 34 WRG 1959 und in Gebieten gemäß Anlage 5 der NAPV.
 (2) Auf Grünland und Ackerfutterflächen ist das Ausbringen von stickstoffhältigen Düngemitteln ab 30. November bis 15. Februar des Folgejahres verboten.
 (3) Auf in den Abs. 1 und 2 nicht angeführten landwirtschaftlichen Nutzflächen ist das Ausbringen von leichtlöslichen stickstoffhältigen Düngemitteln vom 15. Oktober bis 15. Februar des Folgejahres verboten. Das Ausbringen von langsam löslichen stickstoffhältigen Düngemitteln ist vom 30. November bis 15. Februar des Folgejahres verboten.
 (4) Weiterreichende Vorgaben gemäß § 4 (Verbot der Ausbringung von stickstoffhältigen Düngemitteln auf wassergesättigten, gefrorenen und schneebedeckten Böden) und gemäß § 7 (zeitliche und mengenmäßige bedarfsgerechte Düngung) sowie strengere Vorgaben in Schutz- und Schongebieten gemäß §§ 34 und 35 WRG 1959 bleiben unberührt.
@@ -187,11 +188,12 @@ jährlich vor Ort zu überprüfen.
 § 11. Durch dieses Programm wird die Richtlinie 91/676/EWG des Rates zum Schutz der Gewässer vor Nitratverunreinigungen vom 12. Dezember 1991 umgesetzt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40249614","since":"2023-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40265801","since":"2024-10-16","amended_by":"BGBl. II Nr. 277/2024"} -->
 
 **Inkrafttreten**
 § 12. (1) Die Verordnung BGBl. II Nr. 495/2022 tritt mit 1. Jänner 2023 in Kraft. Auf landwirtschaftlichen Nutzflächen, auf denen vor dem 1. Jänner 2023 eine Hauptkultur angebaut worden ist, sind spätestens innerhalb von vier Wochen nach Ernte dieser Hauptkultur alle Maßnahmen zu setzen, damit diese Flächen ehestmöglich einen Bewuchs oder eine Bepflanzung im Sinne des § 5 Abs. 2 erster Satz aufweisen. Auf allen anderen landwirtschaftlichen Nutzflächen, bei denen zum Zeitpunkt des Inkrafttretens der Verordnung ein Bewuchs oder eine Bepflanzung im Sinne des § 5 Abs. 2 erster Satz nicht vorhanden ist, müssen ehestmöglich, längstens aber bis zum 15. Mai 2023, alle Maßnahmen gesetzt werden, damit diese Flächen eine entsprechende Bepflanzung oder einen Bewuchs aufweisen.
 (2) Mit Inkrafttreten der Verordnung BGBl. II Nr. 495/2022 tritt die Verordnung BGBl. II Nr. 386/2022 außer Kraft.
+(3) § 2 Abs. 1a in der Fassung BGBl. II Nr. 277/2024, tritt mit Ablauf des 31. Dezember 2024 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40249615","since":"2023-01-01"} -->
