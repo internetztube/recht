@@ -13,7 +13,7 @@ language_status: "official"
 # Forschungsprämienverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40246690","since":"2022-08-10","amended_by":"BGBl. II Nr. 302/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40265828","since":"2024-10-18","amended_by":"BGBl. II Nr. 281/2024"} -->
 
 **1. Abschnitt**
 **Allgemeine Vorschriften**
@@ -23,7 +23,7 @@ language_status: "official"
 - 2. Unmittelbare Aufwendungen (Ausgaben) und unmittelbare Investitionen (einschließlich der Anschaffung von Grundstücken), soweit sie nachhaltig Forschung und experimenteller Entwicklung dienen.
 - 3. Finanzierungsaufwendungen (-ausgaben), soweit sie der Forschung und experimentellen Entwicklung zuzuordnen sind.
 - 4. Gemeinkosten, soweit sie der Forschung und experimentellen Entwicklung zuzuordnen sind.
-- 5. Für Einzelunternehmer, Mitunternehmer und unentgeltlich tätige Gesellschafter einer Kapitalgesellschaft ein Betrag von 45 Euro für jede im Wirtschaftsjahr geleistete Tätigkeitsstunde in begünstigter Forschung und experimenteller Entwicklung, maximal jedoch 77 400 Euro für jede Person pro Wirtschaftsjahr (fiktiver Unternehmerlohn). Voraussetzung dafür ist, dass die Tätigkeit auf Grundlage von Zeitaufzeichnungen mit aussagekräftiger Beschreibung nachgewiesen wird.
+- 5. Für Einzelunternehmer, Mitunternehmer und unentgeltlich tätige Gesellschafter einer Kapitalgesellschaft ein Betrag von 50 Euro für jede im Wirtschaftsjahr geleistete Tätigkeitsstunde in begünstigter Forschung und experimenteller Entwicklung, maximal jedoch 86 000 Euro für jede Person pro Wirtschaftsjahr (fiktiver Unternehmerlohn). Voraussetzung dafür ist, dass die Tätigkeit auf Grundlage von Zeitaufzeichnungen mit aussagekräftiger Beschreibung nachgewiesen wird.
 (3) Aufwendungen (Ausgaben) für Forschung und experimentelle Entwicklung im Sinne dieser Verordnung, die gemäß § 108c Abs. 2 Z 2 EStG 1988 an Dritte außer Haus vergeben werden (externe Aufwendungen und Ausgaben für Forschung und experimentelle Entwicklung, Auftragsforschung), sind keine Aufwendungen (Ausgaben) für Forschung und experimentelle Entwicklung im Sinne des § 108c Abs. 2 Z 1 EStG 1988.
 (4) Die Aufwendungen (Ausgaben) für Forschung und experimentelle Entwicklung eines Wirtschaftsjahres sind in einem nach Maßgabe des Anhanges II zu dieser Verordnung erstellten Verzeichnis darzustellen. Das Verzeichnis hat die Ermittlung der Bemessungsgrundlage und die daraus ermittelte Forschungsprämie zu enthalten. Das Verzeichnis ist auf Verlangen der Abgabenbehörde vorzulegen.
 
@@ -107,38 +107,43 @@ language_status: "official"
 § 10. Die Abwicklung des Prozesses betreffend die Gutachtenserstellung hat nach Maßgabe des Anhanges III, Teil B, zu erfolgen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40145986","since":"2012-12-29"} -->
+<!-- {"label":"§ 11","id":"NOR40265829","since":"2024-10-18","amended_by":"BGBl. II Nr. 281/2024"} -->
 
 **3. Abschnitt**
 **Datenschutz und Geheimhaltung**
-§ 11. (1) Die FFG ist bezüglich der Erstellung von Gutachten Dienstleister iSd § 4 Z 5 des Datenschutzgesetzes 2000 – DSG 2000, BGBl. I Nr. 165/1999, für das zuständige Finanzamt.
-(2) Die FFG ist befugt, zur Erfüllung ihres Auftrages als Gutachter treuhändig für das Finanzamt eine Datenanwendung zu führen, in der die für die Erstellung eines Gutachtens erforderlichen personenbezogenen Daten erfasst und verarbeitet werden. Das zuständige Finanzamt ist dafür Auftraggeber iSd § 4 Z 4 DSG 2000.
-(3) Im Zuge der Gutachtenserstellung hat die FFG treuhändig für das zuständige Finanzamt die personenbezogenen Daten im Zusammenhang mit der Erstellung von Gutachten zu speichern.
-(4) Die FFG hat auch nach Erstellung des Gutachtens treuhändig für das zuständige Finanzamt die für die Erstellung des Gutachtens erforderlichen personenbezogenen Daten einschließlich des Gutachtens selbst dauerhaft und vor unbefugter Einsicht Dritter geschützt aufzubewahren und nach einer Löschungsanordnung des zuständigen Finanzamtes zu vernichten.
+§ 11. (1) Die FFG ist bezüglich der Erstellung von Gutachten Auftragsverarbeiter iSd Art. 4 Z 8 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung, DSGVO), für das zuständige Finanzamt.
+(2) Die FFG ist befugt, zur Erfüllung ihres Auftrages als Gutachter treuhändig für das Finanzamt eine Datenanwendung zu führen, in der die für die Erstellung eines Gutachtens erforderlichen personenbezogenen Daten erfasst und verarbeitet werden. Das zuständige Finanzamt ist dafür Verantwortlicher iSd Art. 4 Z 7 DSGVO.
+(3) Im Zuge der Gutachtenserstellung hat die FFG treuhändig für das zuständige Finanzamt die personenbezogenen Daten im Zusammenhang mit der Erstellung von Gutachten zu verarbeiten.
+(4) Die FFG hat auch nach Erstellung des Gutachtens treuhändig für das zuständige Finanzamt die für die Erstellung des Gutachtens erforderlichen personenbezogenen Daten einschließlich des Gutachtens selbst dauerhaft und vor unbefugter Einsicht Dritter geschützt aufzubewahren und nach einer Löschungsanordnung des zuständigen Finanzamtes unwiederbringlich zu löschen.
 (5) Dem zuständigen Finanzamt ist in Bezug auf Daten, die mit der Erstellung von Gutachten in Zusammenhang stehen, die jederzeitige Einsichtnahme und Kontrolle der Datenverarbeitungseinrichtungen, zu gewähren.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40145987","since":"2012-12-29"} -->
+<!-- {"label":"§ 12","id":"NOR40265830","since":"2024-10-18","amended_by":"BGBl. II Nr. 281/2024"} -->
 
-§ 12. (1) Die FFG hat die ermittelten Daten und Verarbeitungsergebnisse ausschließlich im Rahmen der Erfüllung ihrer Verpflichtung zur Erstellung von Gutachten nach Maßgabe des § 108c EStG 1988 und § 118a BAO zu verwenden. Hierbei treffen die FFG die Dienstleisterpflichten nach § 11 Abs. 1 DSG 2000.
+§ 12. (1) Die FFG hat die ermittelten Daten und Verarbeitungsergebnisse ausschließlich im Rahmen der Erfüllung ihrer Verpflichtung zur Erstellung von Gutachten nach Maßgabe des § 108c EStG 1988 und § 118a BAO zu verwenden. Hierbei treffen die FFG die Pflichten eines Auftragsverarbeiters gemäß Art. 28 DSGVO.
 (2) Die FFG hat im Rahmen der Gutachtensanforderung auf die Zulässigkeit der Verarbeitung von Daten nach § 108c Abs. 8 Z 4 oder 5 EStG 1988 hinzuweisen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40145988","since":"2012-12-29"} -->
+<!-- {"label":"§ 13","id":"NOR40265831","since":"2024-10-18","amended_by":"BGBl. II Nr. 281/2024"} -->
 
 § 13. (1) Die Organe, Mitarbeiter und Auftragnehmer der FFG sind über Tatsachen, die ihnen in Wahrnehmung ihrer Tätigkeit für die Gutachtenserstellung zur Kenntnis gelangen, im Rahmen des § 48a BAO zur Geheimhaltung verpflichtet.
-(2) Die FFG ist verpflichtet, im Zuge der Datenverarbeitung im Zusammenhang mit der Erstellung von Gutachten das Datengeheimnis zu wahren und sämtliche Mitarbeiter und Auftragnehmer vor Aufnahme ihrer Tätigkeit zur Wahrung dieses Datengeheimnisses gemäß § 15 DSG 2000 zu verpflichten.
+(2) Die FFG ist verpflichtet, im Zuge der Datenverarbeitung im Zusammenhang mit der Erstellung von Gutachten das Datengeheimnis zu wahren und sämtliche Mitarbeiter und Auftragnehmer vor Aufnahme ihrer Tätigkeit zur Wahrung dieses Datengeheimnisses gemäß § 6 Datenschutzgesetz (DSG), BGBl. I Nr. 165/1999, zu verpflichten.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40246692","since":"2022-08-10","amended_by":"BGBl. II Nr. 302/2022"} -->
+<!-- {"label":"§ 14","id":"NOR40265832","since":"2024-10-18","amended_by":"BGBl. II Nr. 281/2024"} -->
 
 **4. Abschnitt**
 **Inkrafttreten**
 § 14. (1) Diese Verordnung ist mit Ausnahme des § 2 erstmalig auf Forschungsprämien anzuwenden, die Wirtschaftsjahre betreffen, die nach dem 31. Dezember 2011 beginnen. § 2 dieser Verordnung tritt mit 1. Jänner 2013 in Kraft. Die Verordnung des Bundesministers für Finanzen über die Kriterien zur Festlegung förderbarer Forschungs- und Entwicklungsaufwendungen (-ausgaben) gemäß § 4 Abs. 4 Z 4a bzw. § 108c Abs. 2 Z 1 EStG 1988, BGBl. II Nr. 506/2002, ist letztmalig auf Forschungsprämien anzuwenden, die Wirtschaftsjahre betreffen, die vor dem 1. Jänner 2012 beginnen.
 (2) § 1 Abs. 2, § 7, Anhang II und Anhang III in der Fassung der Verordnung BGBl. II Nr. 302/2022 sind erstmalig auf Prämien anzuwenden, die das Kalenderjahr 2022 betreffen und nach dem 30. Juni 2022 erstmalig beantragt werden.
+(3) § 1 Abs. 2 Z 5 in der Fassung der Verordnung BGBl. II Nr. 281/2024 ist erstmalig für Prämien anzuwenden, deren Bemessungsgrundlage sich aus einem Wirtschaftsjahr ableitet, das nach dem 31. Dezember 2023 beginnt. Für Prämien des Jahres 2024, die sich aus einem abweichenden Wirtschaftsjahr 2023/2024 ableiten, gilt Folgendes:
+- 1. Pro Person ist für jede im Kalenderjahr 2023 geleistete Tätigkeitsstunde ein Betrag von 45 Euro und für jede im Kalenderjahr 2024 geleistete Tätigkeitsstunde ein Betrag von 50 Euro anzusetzen.
+- 2. Pro Person dürfen im gesamten abweichenden Wirtschaftsjahr 2023/2024 insgesamt höchstens 1.720 Tätigkeitsstunden berücksichtigt werden.
+- 3. Werden im gesamten abweichenden Wirtschaftsjahr 2023/2024 insgesamt höchstens 1.720 Tätigkeitsstunden geleistet, ergibt sich der pro Person zustehende Betrag als Summe der mit dem jeweiligen Jahreswert multiplizierten Tätigkeitsstunden der Kalenderjahre 2023 und 2024.
+- 4. Werden im gesamten abweichenden Wirtschaftsjahr 2023/2024 insgesamt mehr als 1.720 Tätigkeitsstunden geleistet, sind für die Ermittlung des zustehenden Betrages vorrangig die im Kalenderjahr 2024 geleisteten Tätigkeitsstunden zu berücksichtigen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40145990","since":"2012-12-29"} -->
+<!-- {"label":"Anl. 1","id":"NOR40265833","since":"2024-10-18","amended_by":"BGBl. II Nr. 281/2024"} -->
 
 **Anhang I**
 **Begriffsbestimmungen und Abgrenzungen**
@@ -149,7 +154,7 @@ language_status: "official"
 - 4. Experimentelle Entwicklung umfasst den systematischen Einsatz von Wissen mit dem Ziel, neue oder wesentlich verbesserte Materialien, Vorrichtungen, Produkte, Verfahren, Methoden oder Systeme hervorzubringen.
 - 5. Forschungsprojekte sind auf ein definiertes wissenschaftliches oder spezifisch praktisches Ziel gerichtete inhaltlich und zeitlich abgrenzbare Arbeiten im Bereich der Forschung und experimentellen Entwicklung unter Einsatz von personellen und sachlichen Ressourcen.
 - 6. Ein Forschungsschwerpunkt ist eine Zusammenfassung von Forschungsprojekten oder laufenden Arbeiten im Bereich der Forschung und experimentellen Entwicklung, die inhaltlich einem übergeordneten Thema zugeordnet werden können.
-Als Grundsatz gilt, dass Forschung und experimentelle Entwicklung (Z 1) aus Tätigkeiten besteht, deren primäres Ziel die weitere technische Verbesserung des Produktes oder des Verfahrens ist. Dies gilt insbesondere für die Abgrenzung der experimentellen Entwicklung von Produktionstätigkeiten. Sind hingegen das Produkt oder das Verfahren im Wesentlichen festgelegt und ist das primäre Ziel der weiteren Arbeiten die Marktentwicklung oder soll durch diese Arbeiten das Produktionssystem zum reibungslosen Funktionieren gebracht werden, können diese Tätigkeiten nicht mehr der Forschung und experimentellen Entwicklung (Z 1) zugerechnet werden. Grundlage dieser Begriffsbestimmungen und Abgrenzungen ist das Frascati Manual (2002) der OECD in der jeweils gültigen Fassung, das ergänzend zu diesen Begriffsbestimmungen und Abgrenzungen herangezogen wird.
+Als Grundsatz gilt, dass Forschung und experimentelle Entwicklung (Z 1) aus Tätigkeiten besteht, deren primäres Ziel die weitere technische Verbesserung des Produktes oder des Verfahrens ist. Dies gilt insbesondere für die Abgrenzung der experimentellen Entwicklung von Produktionstätigkeiten. Sind hingegen das Produkt oder das Verfahren im Wesentlichen festgelegt und ist das primäre Ziel der weiteren Arbeiten die Marktentwicklung oder soll durch diese Arbeiten das Produktionssystem zum reibungslosen Funktionieren gebracht werden, können diese Tätigkeiten nicht mehr der Forschung und experimentellen Entwicklung (Z 1) zugerechnet werden. Grundlage dieser Begriffsbestimmungen und Abgrenzungen ist das Frascati Manual der OECD in der jeweils gültigen Fassung, das ergänzend zu diesen Begriffsbestimmungen und Abgrenzungen herangezogen wird.
 **B. Weitere Abgrenzungen (in alphabetischer Reihenfolge)**
 - 1. Datensammlung: Datensammlungen fallen nicht unter Forschung und experimentelle Entwicklung (Teil A, Z 1), es sei denn, sie werden unmittelbar für ein bestimmtes Forschungs- und Entwicklungsprojekt (Teil A, Z 1) durchgeführt.
 - 2. Dokumentation: Dokumentationen fallen nicht unter Forschung und experimentelle Entwicklung (Teil A, Z 1), es sei denn, sie werden unmittelbar für ein bestimmtes Forschungs- und Entwicklungsprojekt (Teil A, Z 1) durchgeführt.
