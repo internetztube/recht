@@ -2733,7 +2733,7 @@ die – ausgenommen in den Fällen des Abs. 3 Z 5 – laut aktueller Bestandsmel
 (2) Dem Zahlungsantrag ist zusätzlich zu den Angaben und Unterlagen gemäß § 82 eine Bewertung der zum Berichtszeitpunkt feststellbaren Ergebnisse des Projekts beizulegen. Diese Bewertung hat zum Nachweis der Steigerung der Wettbewerbsfähigkeit der Erzeugnisse gemäß § 238 Abs. 1 auch eine Gegenüberstellung der zum Zeitpunkt vor Durchführung des Projekts geschätzten künftigen Exportdaten mit den zum Zeitpunkt nach Durchführung des Projekts festgestellten tatsächlichen Exportdaten zu enthalten.
 
 ## § 242
-<!-- {"label":"§ 242","id":"NOR40260970","since":"2024-03-21","amended_by":"BGBl. II Nr. 81/2024"} -->
+<!-- {"label":"§ 242","id":"NOR40265914","since":"2024-10-22","amended_by":"BGBl. II Nr. 283/2024"} -->
 
 **10. Kapitel**
 **Schlussbestimmungen**
@@ -2746,6 +2746,13 @@ in Kraft und ist auf Sachverhalte anzuwenden, die sich auf die Antragsjahre begi
 (3) Die §§ 21 Abs. 3, 25 Abs. 3 Z 9, 34 Abs. 2 Z 4a, 10 und 11, 45 Abs. 2, 244, Anlage 2 GLÖZ 2, GLÖZ 7 und GLÖZ 8 Z 1 und Z 2 in der Fassung der Verordnung BGBl. II Nr. 289/2023 treten mit 1. Jänner 2024 in Kraft.
 (4) § 102 Abs. 2a in der Fassung der Verordnung BGBl. II Nr. 3/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (5) Anlage 2 GLÖZ 8 Z 4 in der Fassung der Verordnung BGBl. II Nr. 81/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft und ist auf Sachverhalte anzuwenden, die sich auf das Antragsjahr 2024 beziehen.
+(6) Die §§ 4, 13a, 14, 15, 23, 26, 29, 33, 34, 43, 44, 60, 63, 66, 68, 70, 72, 77, 86, 89, 91, 93, 98, 101, 105, 109, 120, 145a, 151, 159, 160, 161, 166, 168, 173, 174, 176, 185, 208, 209, 211, 223, 231, 232, 238, 239, Anlage 1 sowie Anlage 2 GLÖZ 7 letzter Absatz, GLÖZ 8 Z 5 und GLÖZ 10 in der Fassung der Verordnung BGBl. II Nr. 283/2024 treten am Tag nach Notifizierung der Entscheidung der Europäischen Kommission über die Genehmigung der Änderung des GAP-Strategieplans in Kraft, wobei
+- 1. die §§ 14, 23, 26, 29, 33, 34, 43, 105, 109 sowie Anlage 2 GLÖZ 7 letzter Absatz, GLÖZ 8 Z 5 und GLÖZ 10 in der Fassung der Verordnung BGBl. II Nr. 283/2024 auf Sachverhalte anzuwenden sind, die sich auf die Antragsjahre beginnend mit 2025 beziehen,
+- 2. die §§ 120, 145a, 151, 159, 160, 161, 166, 168, 173, 174, 176 und 185 in der Fassung der Verordnung BGBl. II Nr. 283/2024 ab dem 1.1.2025 auf bestehende und neu eingereichte operationelle Programme im Sektor Obst und Gemüse anzuwenden sind und
+- 3. die §§ 223, 231, 232, 238 und 239 in der Fassung der Verordnung BGBl. II Nr. 283/2024 auf Förderanträge, die ab 2025 eingereicht werden, anzuwenden sind.
+Die Notifizierung der Entscheidung der Europäischen Kommission ist auf der Homepage des Bundesministeriums für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft zu veröffentlichen (Anm. 1).
+(_______________
+Anm. 1: Die Genehmigung der Änderung des GAP-Strategieplans erfolgte lt. Information des BML am 5.8.2024.)
 
 ## § 243
 <!-- {"label":"§ 243","id":"NOR40248100","since":"2023-01-01"} -->
