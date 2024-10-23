@@ -21,7 +21,7 @@ language_status: "official"
 Unter einer Kanalisationsanlage ist die Gesamtheit aller Einrichtungen einer Gemeinde zu verstehen, durch welche die in der Gemeinde anfallenden Abwässer (Schmutzwässerung und Niederschlagswässer) gesammelt, abgeleitet und gereinigt werden. Diesem Zweck dienende Einrichtungen eines anderen Rechtsträgers, an denen die Gemeinde beteiligt ist, sind wie Teile der Kanalisationsanlage zu behandeln.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40015017","since":"2014-01-02","amended_by":"LGBl. Nr. 72/2013"} -->
+<!-- {"label":"§ 2","id":"LBG40027116","since":"2024-10-23","amended_by":"LGBl. Nr. 67/2024"} -->
 
 **2. Abschnitt**
 **Kanalisationsbeiträge**
@@ -34,7 +34,7 @@ Unter einer Kanalisationsanlage ist die Gesamtheit aller Einrichtungen einer Gem
 (5) Für die Kanalisationsbeiträge haftet neben dem bisherigen Eigentümer der neue Eigentümer zur ungeteilten Hand.
 (6) Das Beitragsausmaß ergibt sich aus dem mit der Berechnungsfläche vervielfachten Beitragssatz.
 (7) Das Recht, die Kanalisationsbeiträge festzusetzen, verjährt binnen fünf Jahren.
-(8) § 212 Bundesabgabenordnung, BGBl. Nr. 194/1961, in der Fassung des Gesetzes BGBl. I Nr. 70/2013, ist hinsichtlich der Kanalisationsbeiträge mit der Maßgabe anzuwenden, daß Zahlungserleichterungen bei Zutreffen der dort genannten Voraussetzungen zu gewähren sind. Für die Dauer des Bestehens von Zahlungserleichterungen ist die Verjährung des Rechtes, fällige Kanalisationsbeiträge einzuheben und zwangsweise einzubringen, gehemmt.
+(8) Für die Dauer des Bestehens von Zahlungserleichterungen im Sinne des § 212 der Bundesabgabenordnung, BGBl. Nr. 194/1961, in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2024, ist die Verjährung des Rechtes, fällige Kanalisationsbeiträge einzuheben und zwangsweise einzubringen, gehemmt.
 (9) Anschlußgrundflächen sind Flächen im Sinne des § 1 Abs. 4 Bgld. Kanalanschlußgesetz 1989.
 (10) Für die Kanalisationsbeiträge samt Nebengebühren sowie für die Kanalbenützungsgebühren haftet auf dem Grundstück (Baurecht) ein gesetzliches Pfandrecht.
 (11) Die nach diesem Gesetz an Eigentümer von Anschlussgrundflächen oder Bauwerken erlassenen Bescheide wirken auch gegen alle späteren Eigentümer.
@@ -48,14 +48,14 @@ Unter einer Kanalisationsanlage ist die Gesamtheit aller Einrichtungen einer Gem
 (2) Der Beitragssatz kann neu festgesetzt werden, wenn sich auf Grund einer Änderung der Kanalisationsanlage die der letzten Festsetzung des Beitragssatzes zugrundeliegenden Baukosten um mindestens 2 v.H. erhöht haben.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40015019","since":"2014-01-02","amended_by":"LGBl. Nr. 72/2013"} -->
+<!-- {"label":"§ 4","id":"LBG40027117","since":"2024-10-23","amended_by":"LGBl. Nr. 67/2024"} -->
 
 **§ 4**
 **Erschließungsbeitrag**
 (1) Für die Erschließung unbebauter Anschlußgrundflächen, die im Flächenwidmungsplan als Bauland gewidmet sind und deren nächstgelegene Grenze nicht mehr als 30 m von der Achse des nächstgelegenen Sammelkanals entfernt ist, ist ein Erschließungsbeitrag zu erheben. Einfriedungen gelten nicht als Bebauung.
 (2) Die Berechnungsfläche hat 10 v.H. der als Bauland gewidmeten Anschlußgrundfläche zu betragen.
 (3) Der Abgabenanspruch entsteht mit dem Zeitpunkt der Betriebsfertigstellung des Sammelkanals. Erfolgt die Betriebsfertigstellung jedoch vor der Widmung der betreffenden Anschlußgrundfläche als Bauland, so entsteht der Abgabenanspruch mit der Rechtswirksamkeit der Widmung.
-(4) Zum Bauland gemäß Abs. 1 bis 3 zählt nicht das Aufschließungsgebiet (§ 14 Abs. 2 des Burgenländischen Raumplanungsgesetzes, LGBl. Nr. 18/1969, in der Fassung des Gesetzes LGBl. Nr. 1/2010).
+(4) Zum Bauland gemäß Abs. 1 bis 3 zählt nicht das Aufschließungsgebiet (§ 33 Abs. 2 des Burgenländischen Raumplanungsgesetzes 2019, LGBl. Nr. 49/2019, in der jeweils geltenden Fassung).
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG40016962","since":"2015-01-02","amended_by":"LGBl. Nr. 11/2015"} -->
@@ -113,13 +113,13 @@ Unter einer Kanalisationsanlage ist die Gesamtheit aller Einrichtungen einer Gem
 (5) Sofern ein vorläufiger Anschlußbeitrag erhoben wurde, hat die Gemeinde nach Vorliegen der Endabrechnung über die Kosten der Errichtung oder Änderung der Kanalisationsanlage unverzüglich den endgültigen Anschlußbeitrag (§ 5) zu erheben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12002785","since":"1984-12-01"} -->
+<!-- {"label":"§ 7","id":"LBG40027118","since":"2024-10-23","amended_by":"LGBl. Nr. 67/2024"} -->
 
 **§ 7**
 **Ergänzungsbeitrag**
 (1) Wenn sich die Berechnungsfläche, die für die Bemessung des Anschlußbeitrages (§ 5) maßgeblich war oder im Falle eines verjährten Abgabenanspruches maßgeblich gewesen wäre, ändert, ist ein Ergänzungsbeitrag zum Anschlußbeitrag zu erheben.
 (2) Die Höhe des Ergänzungsbeitrages ist nach den Bestimmungen der §§ 3 und 5 unter Zugrundelegung des Ausmaßes der zusätzlichen Berechnungsfläche zu bemessen.
-(3) Der Abgabenanspruch entsteht mit Rechtskraft der baurechtlichen Benützungsbewilligung, wenn jedoch eine solche nicht erforderlich ist, mit der Vollendung des Vorhabens, das eine Änderung nach Abs. 1 bewirkt.
+(3) Der Abgabenanspruch entsteht mit Erstattung eines positiven Schlussüberprüfungsprotokolls gemäß § 27 Abs. 2 und 3 des Burgenländischen Baugesetzes 1997, LGBl. Nr. 10/1998, in der jeweils geltenden Fassung. Wenn jedoch eine Baubewilligung und somit ein Schlussüberprüfungsprotokoll nicht erforderlich ist, entsteht der Abgabenanspruch mit der Vollendung des Vorhabens, das eine Änderung nach Abs. 1 bewirkt.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG40015021","since":"2014-01-02","amended_by":"LGBl. Nr. 72/2013"} -->
@@ -142,7 +142,7 @@ Unter einer Kanalisationsanlage ist die Gesamtheit aller Einrichtungen einer Gem
 (4) Soferne ein vorläufiger Nachtragsbeitrag erhoben wurde, hat die Gemeinde nach Vorliegen der Endabrechnung über die Kosten der Änderung der Kanalisationsanlage unverzüglich den endgültigen Nachtragsbeitrag (§ 8) zu erheben.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40009588","since":"1990-03-31","amended_by":"LGBl. Nr. 37/1990"} -->
+<!-- {"label":"§ 10","id":"LBG40027119","since":"2024-10-23","amended_by":"LGBl. Nr. 67/2024"} -->
 
 **3. Abschnitt**
 **Kanalbenützungsgebühren**
@@ -150,6 +150,7 @@ Unter einer Kanalisationsanlage ist die Gesamtheit aller Einrichtungen einer Gem
 **Allgemeines**
 (1) Soferne Gemeinden auf Grund bundesgesetzlicher Ermächtigung durch Verordnung des Gemeinderates Gebühren für die Benützung der Kanalisationsanlage vorschreiben, gelten hiefür die Bestimmungen dieses Abschnittes.
 (2) Dem Gemeinderat steht es frei, innerhalb der bundesgesetzlichen Ermächtigung hinsichtlich des Abgabengegenstandes, der Entstehung der Abgabenschuld, des Abgabenschuldners und der Fälligkeit von diesem Gesetz abweichende Bestimmungen zu treffen.
+(3) Für die Berechnung von Kanalbenützungsgebühren ist die Übermittlung von Wasserverbrauchsdaten seitens der Wasserversorger an die zuständige Abgabenbehörde zulässig.
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG40015022","since":"2014-01-02","amended_by":"LGBl. Nr. 72/2013"} -->
@@ -188,9 +189,10 @@ Die Gemeinden werden ermächtigt, für Ortsverwaltungsteile (Stadtbezirke) sowie
 Die in diesem Gesetz den Gemeinden übertragenen Aufgaben sind solche des eigenen Wirkungsbereiches.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"LBG40015027","since":"2014-01-02","amended_by":"LGBl. Nr. 72/2013"} -->
+<!-- {"label":"§ 14a","id":"LBG40027120","since":"2024-10-23","amended_by":"LGBl. Nr. 67/2024"} -->
 
-(Anm: Laut LGBl. Nr. 72/2013 wird folgender § 14a eingefügt.)
+**§ 14a**
+**Verordnungsermächtigung zur Anzeigepflicht**
 Die Gemeinden werden ermächtigt, durch Verordnung eine Anzeigepflicht des Abgabenschuldners für jede Änderung des Abgabengegenstandes zu normieren.
 
 ## § 15
@@ -207,7 +209,7 @@ Die Gemeinden werden ermächtigt, durch Verordnung eine Anzeigepflicht des Abgab
 (7) Das gesetzliche Pfandrecht und die dingliche Wirkung gelten erst für jene Kanalisationsbeiträge und Kanalbenützungsgebühren, bei denen der Abgabenanspruch nach dem Inkrafttreten dieses Gesetzes entsteht.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40016963","since":"2015-01-02","amended_by":"LGBl. Nr. 11/2015"} -->
+<!-- {"label":"§ 16","id":"LBG40027121","since":"2024-10-23","amended_by":"LGBl. Nr. 67/2024"} -->
 
 **§ 16**
 **Inkrafttreten**
@@ -217,6 +219,7 @@ Die Gemeinden werden ermächtigt, durch Verordnung eine Anzeigepflicht des Abgab
 (4) Die Änderungen durch das Landesgesetzblatt Nr. 72/2013 treten wie folgt in Kraft:
 § 2 Abs. 8, 10 und 11, § 3 Abs. 1, § 4 Abs. 1, 3 und 4, § 5 Abs. 2 und 4, § 8 Abs. 1, § 11 Abs. 1, § 13, § 14a und § 15 Abs. 7 mit 2. Jänner 2014.
 (5) § 5 Abs. 2 Z 1 und Z 2 in der Fassung des Gesetzes LGBl. Nr. 11/2015 tritt rückwirkend mit 2. Jänner 2014 in Kraft.
+(6) § 2 Abs. 8, § 4 Abs. 4, § 7 Abs. 3, § 10 Abs. 3 sowie die Paragraphenbezeichnung samt Überschrift zu § 14a in der Fassung des Gesetzes LGBl. Nr. 67/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 17
 <!-- {"label":"§ 17","id":"LBG12002795","since":"1984-12-01"} -->
