@@ -13,7 +13,7 @@ language_status: "official"
 # Automatisiertes Fahren Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40243516","since":"2022-04-02","amended_by":"BGBl. II Nr. 143/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40265926","since":"2024-10-24","amended_by":"BGBl. II Nr. 287/2024"} -->
 
 **1. Abschnitt**
 **Allgemeines**
@@ -41,6 +41,7 @@ language_status: "official"
 (6) Nach Ende des Testzeitraumes ist dem Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie ein Bericht über die gewonnenen Erkenntnisse zu übermitteln. Insbesondere ist der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie unverzüglich über kritische Situationen bzw. Unfälle und deren Ursachen zu informieren, die während der Testfahrten vorgefallen sind.
 (7) Werden Testfahrten auf Autobahnen oder Schnellstraßen durchgeführt, muss der Antragsteller vor den Testfahrten den für das hochrangige Straßennetz zuständigen Straßenerhalter informieren und in die Planung miteinbeziehen. Der örtlich zuständige Landeshauptmann ist schriftlich darüber zu informieren, welche Anwendungsfälle für Testzwecke auf welchen Straßen, in welchen Zeiträumen und mit welchen Fahrzeugen getestet werden sollen.
 (8) Werden Testfahrten auf dem niederrangigen Straßennetz durchgeführt, muss der Antragsteller den örtlich zuständigen Landeshauptmann bis spätestens einen Monat vor Beginn der Testfahrt schriftlich darüber informieren, welche Anwendungsfälle für Testzwecke auf welchen Straßen, in welchen Zeiträumen und mit welchen Fahrzeugen getestet werden sollen. Der jeweils zuständige Landeshauptmann hat die Möglichkeit, binnen eines Monats ab Einlangen der Information, allfällige Bedenken zu äußern. Diesen Bedenken ist entsprechend Rechnung zu tragen.
+(9) Die Unterstützung der automatisierten Fahrfunktionen durch externe straßenseitige Sensoren und C-ITS Kommunikation ist für sämtliche Anwendungsfälle erlaubt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40188702","since":"2016-12-20"} -->
@@ -77,46 +78,33 @@ language_status: "official"
 § 6. Werden neben den in § 5 erfassten Daten auch Videodaten aufgezeichnet, so ist dafür eine Bewilligung der Datenschutzbehörde im Sinne des § 7 Abs. 3 DSG erforderlich. In diesen Fällen sind die Kennzeichen der erfassten Fahrzeuge und Personen unkenntlich zu machen, außer die Unkenntlichmachung würde dem Testzweck zuwiderlaufen. Aufzeichnungen dürfen nur intern von der Testorganisation verwendet werden. Eine Weitergabe der Daten ist nur im Rahmen des § 1 Abs. 6 und § 5 Abs. 3 zulässig.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40243519","since":"2022-04-02","amended_by":"BGBl. II Nr. 143/2022"} -->
+<!-- {"label":"§ 7","id":"NOR40265927","since":"2024-10-24","amended_by":"BGBl. II Nr. 287/2024"} -->
 
 **2. Abschnitt**
 **Anwendungsfälle für Testzwecke**
-**Automatisierter Kleinbus**
-§ 7. (1) Im Sinne dieser Verordnung gilt als automatisierter Kleinbus ein Fahrzeug zur Beförderung von maximal 15 Personen der Klassen M, das mit einem System ausgerüstet ist, das in der Lage ist, bei einer Geschwindigkeit bis zu 20 km/h alle Fahraufgaben zu übernehmen.
-(2) Dieses System darf von Fahrzeugherstellern, Entwicklern von Systemen, Forschungseinrichtungen, Verkehrsunternehmen und Betreibern von Kraftfahrlinien getestet werden.
-(Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 143/2022)
-(4) Der automatisierte Kleinbus darf auf einer vordefinierten Teststrecke oder in einem vordefinierten Testgebiet getestet werden.
-(5) Sobald der Lenker das System aktiviert, werden sämtliche Fahraufgaben auf das System übertragen. Das System muss daher in der Lage sein, alle Fahrsituationen automatisch zu bewältigen.
-(6) Es muss eine Notfallvorrichtung vorhanden sein, mit der das System deaktiviert werden kann. Wenn es zu einer kritischen Situation kommt, muss der Lenker die Notfallvorrichtung unverzüglich betätigen.
-(7) Das System darf bis zu einer maximalen Geschwindigkeit von 20 km/h getestet werden. Die tatsächlich zulässige Geschwindigkeit beim Testen basiert jedenfalls auf den Ergebnissen der Streckenanalyse und Risikobewertung.
-(8) Während des Testzeitraumes dürfen Personen ausschließlich auf den vorgesehenen Sitzplätzen und nicht gewerblich befördert werden. Personen in einem Rollstuhl sowie Personen mit einem Kinderwagen dürfen transportiert werden, wenn durch entsprechende Sicherungsmaßnahmen sichergestellt ist, dass dadurch für alle Fahrzeuginsassen keine höhere Gefährdung entsteht.
-
-## § 7a
-<!-- {"label":"§ 7a","id":"NOR40243523","since":"2022-04-02"} -->
-
 **Automatisiertes Fahrzeug zur Personenbeförderung**
-§ 7a. (1) Im Sinne dieser Verordnung gilt als automatisiertes Fahrzeug zur Personenbeförderung ein typengenehmigtes Fahrzeug der Klassen M1, M2 und L7e, das mit einem System ausgerüstet ist, das in der Lage ist, bei einer Geschwindigkeit bis zu 50 km/h alle Fahraufgaben zu übernehmen.
+§ 7. (1) Im Sinne dieser Verordnung gilt als automatisiertes Fahrzeug zur Personenbeförderung ein Fahrzeug der Klassen M und L7e, das mit einem System ausgerüstet ist, das in der Lage ist, bei einer Geschwindigkeit bis zu 30 km/h, im Falle von genehmigten Fahrzeugen bis zu 50 km/h, alle Fahraufgaben zu übernehmen.
 (2) Dieses System darf von Fahrzeugherstellern, Entwicklern von Systemen, Forschungseinrichtungen, Verkehrsunternehmen und Betreibern von Kraftfahrlinien getestet werden.
 (3) Das automatisierte Fahrzeug zur Personenbeförderung darf auf einer vordefinierten Teststrecke oder in einem vordefinierten Testgebiet getestet werden. Das System darf nicht auf Autobahnen und Schnellstraßen aktiviert werden.
 (4) Sobald der Lenker das System aktiviert, werden sämtliche Fahraufgaben auf das System übertragen. Das System muss daher in der Lage sein, alle Fahrsituationen automatisch zu bewältigen.
 (5) Es muss eine Notfallvorrichtung vorhanden sein, mit der das System deaktiviert werden kann. Wenn es zu einer kritischen Situation kommt, muss der Lenker die Notfallvorrichtung unverzüglich betätigen.
-(6) Das System darf bis zu einer maximalen Geschwindigkeit von 50 km/h getestet werden. Die tatsächlich zulässige Geschwindigkeit beim Testen basiert jedenfalls auf den Ergebnissen der Streckenanalyse und Risikobewertung.
-(7) Während des Testzeitraumes dürfen Personen ausschließlich auf den vorgesehenen Sitzplätzen und nicht gewerblich befördert werden. Personen in einem Rollstuhl sowie Personen mit einem Kinderwagen dürfen transportiert werden, wenn durch entsprechende Sicherungsmaßnahmen sichergestellt ist, dass dadurch für alle Fahrzeuginsassen keine höhere Gefährdung entsteht.
+(6) Das System darf bis zu einer maximalen Geschwindigkeit von 30 km/h, im Falle von genehmigten Fahrzeugen bis 50 km/h, getestet werden. Die tatsächlich zulässige Geschwindigkeit beim Testen basiert jedenfalls auf den Ergebnissen der Streckenanalyse und Risikobewertung.
+(7) Während des Testzeitraumes dürfen Personen sowohl auf den vorgesehenen Sitzplätzen als auch auf Stehplätzen, jedoch nicht gewerblich, befördert werden. Personen in einem Rollstuhl sowie Personen mit einem Kinderwagen dürfen transportiert werden, wenn durch entsprechende Sicherungsmaßnahmen sichergestellt ist, dass dadurch für alle Fahrzeuginsassen keine höhere Gefährdung entsteht.
 
 ## § 7b
-<!-- {"label":"§ 7b","id":"NOR40243524","since":"2022-04-02","amended_by":"BGBl. II Nr. 143/2022"} -->
+<!-- {"label":"§ 7b","id":"NOR40265928","since":"2024-10-24","amended_by":"BGBl. II Nr. 287/2024"} -->
 
 **Automatisiertes Fahrzeug zur Güterbeförderung**
-§ 7b. (1) Im Sinne dieser Verordnung gilt als automatisiertes Fahrzeug zur Güterbeförderung ein Fahrzeug der Klassen L7e, N1, N2 und N3, das mit einem System ausgerüstet ist, das in der Lage ist, bei einer Geschwindigkeit bis zu 30 km/h, im Falle von typengenehmigten Fahrzeugen bis 50 km/h, alle Fahraufgaben zu übernehmen und vorrangig für den Güterverkehr genutzt wird.
+§ 7b. (1) Im Sinne dieser Verordnung gilt als automatisiertes Fahrzeug zur Güterbeförderung ein Fahrzeug der Klassen L7e, N1, N2 und N3, das mit einem System ausgerüstet ist, das in der Lage ist, bei einer Geschwindigkeit bis zu 30 km/h, im Falle von genehmigten Fahrzeugen bis 50 km/h, alle Fahraufgaben zu übernehmen und vorrangig für den Güterverkehr genutzt wird.
 (2) Dieses System darf von Fahrzeugherstellern, Entwicklern von Systemen, Forschungseinrichtungen und Güterbeförderungsunternehmen getestet werden.
 (3) Das automatisierte Fahrzeug zur Güterbeförderung darf auf einer vordefinierten Teststrecke oder in einem vordefinierten Testgebiet getestet werden. Das System darf nicht auf Autobahnen und Schnellstraßen aktiviert werden.
 (4) Sobald der Lenker das System aktiviert, werden sämtliche Fahraufgaben auf das System übertragen. Das System muss daher in der Lage sein, alle Fahrsituationen automatisch zu bewältigen.
 (5) Es muss eine Notfallvorrichtung vorhanden sein, mit der das System deaktiviert werden kann. Wenn es zu einer kritischen Situation kommt, muss der Lenker die Notfallvorrichtung unverzüglich betätigen.
-(6) Das System darf bis zu einer maximalen Geschwindigkeit von 30 km/h, im Falle von typengenehmigten Fahrzeugen bis 50 km/h, getestet werden. Die tatsächlich zulässige Geschwindigkeit beim Testen basiert jedenfalls auf den Ergebnissen der Streckenanalyse und Risikobewertung.
+(6) Das System darf bis zu einer maximalen Geschwindigkeit von 30 km/h, im Falle von genehmigten Fahrzeugen bis 50 km/h, getestet werden. Die tatsächlich zulässige Geschwindigkeit beim Testen basiert jedenfalls auf den Ergebnissen der Streckenanalyse und Risikobewertung.
 (7) Die Vorschriften über die Ladungssicherung sind zu beachten. Der Transport von Gefahrgut ist nicht zulässig.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40243520","since":"2022-04-02","amended_by":"BGBl. II Nr. 143/2022"} -->
+<!-- {"label":"§ 8","id":"NOR40265929","since":"2024-10-24","amended_by":"BGBl. II Nr. 287/2024"} -->
 
 **Autobahnpilot mit automatischem Spurwechsel**
 § 8. (1) Im Sinne dieser Verordnung gilt als Autobahnpilot mit automatischem Spurwechsel, ein System, das die Längsführung und Querführung des Fahrzeuges auf Autobahnen und Schnellstraßen übernehmen kann.
@@ -125,7 +113,7 @@ language_status: "official"
 (4) Sobald der Lenker auf die Autobahn oder Schnellstraße aufgefahren ist und sich in den fließenden Verkehr eingereiht hat, darf er das System aktivieren. Mit der Aktivierung des Systems können folgende Fahraufgaben auf das System übertragen werden:
 - 1. Längsführung des Fahrzeuges, wie beschleunigen, bremsen, anhalten, Abstandskontrolle
 - 2. Querführung des Fahrzeuges, wie Spur halten, Spur wechseln, überholen
-(4a) Die Unterstützung der automatisierten Fahrfunktionen durch externe straßenseitige Sensoren und C-ITS Kommunikation ist erlaubt.
+(Anm.: Abs. 4a aufgehoben durch BGBl. II Nr. 287/2024)
 (5) Rechtzeitig vor Erreichen der Ausfahrt sind die Fahraufgaben wieder vom Lenker zu übernehmen.
 (6) Wenn es zu einer kritischen Situation kommt, muss der Lenker die übertragenen Fahraufgaben unverzüglich wieder übernehmen.
 (7) Es muss eine Notfallvorrichtung vorhanden sein, mit der das System deaktiviert werden kann. Wenn es zu einer kritischen Situation kommt, muss der Lenker die Notfallvorrichtung unverzüglich betätigen.
@@ -133,7 +121,7 @@ language_status: "official"
 (9) Das System darf in Fahrzeugen der Klassen M1, M2, M3, N1, N2 und N3 getestet werden.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40243525","since":"2022-04-02","amended_by":"BGBl. II Nr. 143/2022"} -->
+<!-- {"label":"§ 8a","id":"NOR40265930","since":"2024-10-24","amended_by":"BGBl. II Nr. 287/2024"} -->
 
 **Autobahnpilot mit automatisiertem Auf- und Abfahren**
 § 8a. (1) Im Sinne dieser Verordnung gilt als Autobahnpilot mit automatisiertem Auf- und Abfahren, ein System, das die Längsführung und Querführung des Fahrzeuges auf Auf- und Abfahrten von Autobahnen und Schnellstraßen übernehmen kann.
@@ -141,7 +129,7 @@ language_status: "official"
 (3) Mit der Aktivierung des Systems können folgende Fahraufgaben auf das System übertragen werden:
 - 1. Längsführung des Fahrzeuges, wie beschleunigen, bremsen, anhalten, Abstandskontrolle,
 - 2. Querführung des Fahrzeuges, wie Spur halten, Spur wechseln, überholen.
-(4) Die Unterstützung der automatisierten Fahrfunktionen durch externe straßenseitige Sensoren und C-ITS Kommunikation ist erlaubt.
+(Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 287/2024)
 (5) Wenn es zu einer kritischen Situation kommt, muss der Lenker die übertragenen Fahraufgaben unverzüglich wieder übernehmen.
 (6) Es muss eine Notfallvorrichtung vorhanden sein, mit der das System deaktiviert werden kann. Wenn es zu einer kritischen Situation kommt, muss der Lenker die Notfallvorrichtung unverzüglich betätigen.
 (7) Das System darf ausschließlich auf Autobahnen und Schnellstraßen und auf solchen auf Auf- und Abfahrten getestet werden, für die eine Freigabe des für das hochrangige Straßennetz zuständigen Straßenerhalters vorliegt.
@@ -190,6 +178,18 @@ In allen Fällen der Z 1 bis 4 muss ein Lenker in jedem Testfahrzeug anwesend se
 (6) Das System darf bis zu einer maximalen Geschwindigkeit von 20 km/h getestet werden. Die tatsächlich zulässige Geschwindigkeit beim Testen basiert jedenfalls auf den Ergebnissen der Stre-ckenanalyse und Risikobewertung.
 (7) Solange das System aktiviert ist und bei einer maximalen Geschwindigkeit von 10 km/h darf der Lenker sich auch außerhalb des Fahrzeuges befinden, sofern der Überblick über die Verkehrssituation gegeben ist und er jederzeit in die Fahrzeugsteuerung eingreifen kann. Der Lenker muss sich in unmittelbarer Nähe zum Fahrzeug befinden und sämtliche Fahrbewegungen überwachen.
 
+## § 9c
+<!-- {"label":"§ 9c","id":"NOR40265933","since":"2024-10-24","amended_by":"BGBl. II Nr. 287/2024"} -->
+
+**Automatisiertes Absicherungsfahrzeug**
+§ 9c. (1) Im Sinne dieser Verordnung gilt als automatisiertes Absicherungsfahrzeug ein genehmigtes Fahrzeug der Klasse N, das mit einem System ausgerüstet ist, das in der Lage ist, bei einer Geschwindigkeit bis zu 20 km/h alle Fahraufgaben zu übernehmen, und ausschließlich zu Absicherungszwecken verwendet wird.
+(2) Dieses System darf von Fahrzeugherstellern, Straßenerhaltern, Entwicklern von Systemen und Forschungseinrichtungen getestet werden.
+(3) Das automatisierte Absicherungsfahrzeug darf auf einer vordefinierten Teststrecke oder in einem vordefinierten Testgebiet getestet werden. Das System darf ausschließlich auf Autobahnen und Schnellstraßen getestet werden.
+(4) Sobald der Lenker das System aktiviert, werden sämtliche Fahraufgaben auf das System übertragen. Das System muss daher in der Lage sein, alle Fahrsituationen automatisch zu bewältigen.
+(5) Es muss eine Notfallvorrichtung vorhanden sein, mit der das System deaktiviert werden kann. Wenn es zu einer kritischen Situation kommt, muss der Lenker die Notfallvorrichtung unverzüglich betätigen.
+(6) Das System darf bis zu einer maximalen Geschwindigkeit von 20 km/h getestet werden. Die tatsächlich zulässige Geschwindigkeit beim Testen basiert jedenfalls auf den Ergebnissen der Streckenanalyse und Risikobewertung.
+(7) Solange das System aktiviert ist und bei einer maximalen Geschwindigkeit von 10 km/h darf der Lenker sich auch außerhalb des Fahrzeuges befinden, sofern der Überblick über die Verkehrssituation gegeben ist und er jederzeit in die Fahrzeugsteuerung eingreifen kann. Der Lenker muss sich in unmittelbarer Nähe zum Fahrzeug befinden und sämtliche Fahrbewegungen überwachen.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40213518","since":"2019-03-11","amended_by":"BGBl. II Nr. 66/2019"} -->
 
@@ -218,17 +218,19 @@ In allen Fällen der Z 1 bis 4 muss ein Lenker in jedem Testfahrzeug anwesend se
 (7) Das System darf in Fahrzeugen der Klassen M1, M2, M3, N1, N2 und N3 verwendet werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40243522","since":"2022-04-02","amended_by":"BGBl. II Nr. 143/2022"} -->
+<!-- {"label":"§ 12","id":"NOR40265931","since":"2024-10-24","amended_by":"BGBl. II Nr. 287/2024"} -->
 
 **4. Abschnitt**
 **Schlussbestimmungen**
 **Inkrafttreten**
 § 12. (1) § 1 Abs. 1, Abs. 7 und Abs. 8, § 6, die Überschrift des 2. Abschnitts, § 7 Abs. 2, § 9 Abs. 4 und der 3. Abschnitt samt Überschrift jeweils in der Fassung der Verordnung BGBl. II Nr. 66/2019 treten am 11. März 2019 in Kraft.
 (2) § 1 Abs. 3 Z 2 lit. i und k, Abs. 4 und 6, § 3 Abs. 3, § 5 Abs. 3, die Überschrift des § 7, § 7 Abs. 1, 4, 7 und 8, § 7a und § 7b jeweils samt Überschrift, § 8 Abs. 4a, § 8a samt Überschrift, § 9 Abs. 1 und 2, § 9a und § 9b jeweils samt Überschrift, die Absatzbezeichnung des § 12 Abs. 1 sowie § 13 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 143/2022 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung in Kraft; zugleich treten § 7 Abs. 3, § 8 Abs. 3 und § 9 Abs. 3 außer Kraft.
+(3) § 1 Abs. 9, § 7 samt Überschrift, § 7b Abs. 1 und 6 sowie § 9c samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 287/2024 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung in Kraft; zugleich treten § 7a samt Überschrift, § 8 Abs. 4a und § 8a Abs. 4 außer Kraft.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40243528","since":"2022-04-02","amended_by":"BGBl. II Nr. 143/2022"} -->
+<!-- {"label":"§ 13","id":"NOR40265932","since":"2024-10-24","amended_by":"BGBl. II Nr. 287/2024"} -->
 
 **Übergangsbestimmungen**
 § 13. (1) § 1 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 143/2022 gilt nur für Testfälle, für die nach Inkrafttreten dieser Bestimmung eine Testbescheinigung ausgestellt wird.
 (2) Die Bestimmung des § 3 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 143/2022 gilt nicht für Personen, die bereits vor Inkrafttreten dieser Bestimmung als Testfahrer eingesetzt worden sind.
+(3) § 7 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 287/2024 gilt nur für Testfälle, für die nach Inkrafttreten dieser Bestimmung eine Testbescheinigung ausgestellt wird. Ausgestellte Testbescheinigungen nach den §§ 7 und 7a in der vor dem Inkrafttreten der Verordnung BGBl. II Nr. 287/2024 geltenden Fassung behalten ihre Gültigkeit bis zum Ablauf des in der Testbescheinigung genannten Zeitraumes, sind jedoch nicht verlänger- oder abänderbar.
