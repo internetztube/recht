@@ -31,7 +31,7 @@ language_status: "official"
 (3) Werden im Zusammenhang mit der Gewährung der vollen freien Station Kostenersätze durch den Arbeitnehmer geleistet, vermindert sich der Betrag von 196,20 Euro um den entsprechenden Anteilswert im Sinne des Abs. 1.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40207402","since":"2018-09-07","amended_by":"BGBl. II Nr. 237/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40265945","since":"2024-10-25","amended_by":"BGBl. II Nr. 290/2024"} -->
 
 § 2. (1) Stellt der Arbeitgeber seinem Arbeitnehmer Wohnraum kostenlos oder verbilligt zur Verfügung, ist als monatlicher Quadratmeterwert der jeweils am 31. Oktober des Vorjahres geltende Richtwert gemäß § 5 des Richtwertgesetzes, BGBl. Nr. 800/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2008, bezogen auf das Wohnflächenausmaß gemäß Abs. 5 anzusetzen. Kostenbeiträge des Arbeitnehmers vermindern den Sachbezugswert.
 (2) Der Quadratmeterwert gemäß Abs. 1 ist auf einen Wohnraum anzuwenden, der hinsichtlich der Ausstattung – unabhängig vom Ausmaß der Nutzfläche – der mietrechtlichen Normwohnung gemäß § 2 des Richtwertgesetzes entspricht.
@@ -43,8 +43,9 @@ language_status: "official"
 (6) Die Quadratmeterwerte beinhalten auch die Betriebskosten im Sinne des § 21 des Mietrechtsgesetzes. Werden die Betriebskosten vom Arbeitnehmer getragen, ist von den Quadratmeterwerten ein Abschlag von 25% vorzunehmen.
 (7) Bei einer vom Arbeitgeber gemieteten Wohnung sind die Quadratmeterwerte gemäß Abs. 1 und 3 der um 25% gekürzten tatsächlichen Miete (samt Betriebskosten, exklusive Heizkosten) einschließlich der vom Arbeitgeber getragenen Betriebskosten gegenüberzustellen; der höhere Wert bildet den maßgeblichen Sachbezug.
 (7a) Überlässt der Arbeitgeber dem Arbeitnehmer kostenlos oder verbilligt eine arbeitsplatznahe Unterkunft (Wohnung, Appartement, Zimmer), die nicht den Mittelpunkt der Lebensinteressen bildet, gilt Folgendes:
-- 1. Bis zu einer Größe von 30 m2 ist kein Sachbezug anzusetzen.
-- 2. Bei einer Größe von mehr als 30 m2 aber nicht mehr als 40 m2 ist der Wert gemäß Abs. 1 oder der Wert gemäß Abs. 7 um 35% zu vermindern, wenn die arbeitsplatznahe Unterkunft durchgehend höchstens zwölf Monate vom selben Arbeitgeber zur Verfügung gestellt wird.
+- 1. Bis zu einer Größe von 35 m2 ist kein Sachbezug anzusetzen.
+- 2. Bei einer Größe von mehr als 35 m2 aber nicht mehr als 45 m2 ist der Wert gemäß Abs. 1 oder der Wert gemäß Abs. 7 um 35% zu vermindern, wenn die arbeitsplatznahe Unterkunft durchgehend höchstens zwölf Monate vom selben Arbeitgeber zur Verfügung gestellt wird.
+- 3. Soweit Wohnraum mehreren Arbeitnehmern zur gemeinsamen Nutzung zur Verfügung gestellt wird, sind diese Wohnflächen zur Beurteilung der Quadratmetergrenzen nach Z 1 und 2 auf die zur Nutzung berechtigten Arbeitnehmer aufzuteilen. Die anteilige Wohnfläche ist aufgrund der im Lohnzahlungszeitraum überwiegend nutzungsberechtigten Arbeitnehmer zu ermitteln und gilt für alle nutzungsberechtigten Arbeitnehmer.
 (8) Trägt die Heizkosten der Arbeitgeber, ist ganzjährig ein Heizkostenzuschlag von 0,58 Euro pro m² anzusetzen. Kostenbeiträge des Arbeitnehmers kürzen diesen Zuschlag.
 (9) Trägt der Arbeitgeber bei einer von ihm gemieteten Wohnung die Heizkosten, ist der Sachbezugswert um die auf die Wohnung entfallenden tatsächlichen Heizkosten des Arbeitgebers zu erhöhen. Können die tatsächlichen Kosten nicht ermitteln werden, ist ganzjährig ein Heizkostenzuschlag von 0,58 Euro pro m² anzusetzen. Kostenbeiträge des Arbeitnehmers kürzen diesen Zuschlag.
 
@@ -183,7 +184,7 @@ Unentgeltlich oder verbilligt bereitgestellte landwirtschaftliche Maschinen und 
 § 7. Der Wert von an Mitarbeiter kostenlos oder verbilligt abgegebenen Optionen, die Wirtschaftsgüter darstellen, zum Erwerb von Beteiligungen (zB Aktien) ist mit dem gemeinen Wert der Option anzusetzen. Bei Optionen, die an einer Börse notieren, entspricht der gemeine Wert dem Börsenkurs am Tag des Überganges der Verfügungsmacht (der Einräumung der Option). Notiert die Option nicht an der Börse, ist der Wert der Option unter Berücksichtigung des inneren Wertes und des Zeitwertes zu ermitteln. Der innere Wert der Option ergibt sich aus der Differenz des gemeinen Wertes der Beteiligung (bei börsenotierten Wertpapieren der Börsenkurs) zum Zeitpunkt der Einräumung der Option und des (niedrigeren) Ausübungspreises. Bei einem über dem Tageskurs liegenden Ausübungspreis ergibt sich ein negativer innerer Wert. Der Zeitwert der Option ist in Höhe eines Prozentsatzes pro Kalendermonat der Laufzeit der Option vom gemeinen Wert der Beteiligung (bei börsenotierten Wertpapieren der Börsenkurs) zum Zeitpunkt der Einräumung der Option anzusetzen. Dieser Prozentsatz berücksichtigt den nicht erforderlichen Kapitaleinsatz für das Halten der Beteiligung sowie den Ausschluss eines Kursrisikos unter Abzug einer allfälligen Dividendenzahlung während der Laufzeit der Option. Für die ersten zwölf Monate der Laufzeit beträgt der Prozentsatz 1,4% pro Kalendermonat, für die restliche Laufzeit 1% pro Kalendermonat. Der gemeine Wert ergibt sich aus der Summe des inneren Wertes und des Zeitwertes, wobei durch einen negativen inneren Wert der Zeitwert maximal auf ein Drittel reduziert werden kann.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40258413","since":"2023-12-21","amended_by":"BGBl. II Nr. 404/2023"} -->
+<!-- {"label":"§ 8","id":"NOR40265946","since":"2024-10-25","amended_by":"BGBl. II Nr. 290/2024"} -->
 
 § 8. (1) Die Verordnung ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2001 enden. § 5 Abs. 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 582/2003 ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2003 enden. § 4 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 467/2004 sowie § 4 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 467/2004 ist anzuwenden, wenn
 - – die Einkommensteuer veranlagt wird, erstmals bei der Veranlagung für das Kalenderjahr 2005,
@@ -222,3 +223,4 @@ Unentgeltlich oder verbilligt bereitgestellte landwirtschaftliche Maschinen und 
 - 1. nach dem 31. Dezember 2023 vereinbart wurde oder
 - 2. nach dem 31. Dezember 2002 und vor dem 1. Jänner 2024 vereinbart wurde, sofern der Arbeitnehmer der Anwendung nicht bis 30. Juni 2024 widerspricht.
 Im Fall eines Widerspruchs gemäß Z 2 ist § 5 Abs. 3 nicht anzuwenden und ist auch für Zeiträume mit einem unveränderlichen Sollzinssatz der Zinssatz gemäß § 5 Abs. 2 Z 2 maßgeblich.
+(12) § 2 Abs. 7a in der Fassung der Verordnung BGBl. II Nr. 290/2024 ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2024 enden.
