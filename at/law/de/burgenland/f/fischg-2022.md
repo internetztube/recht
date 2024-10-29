@@ -394,7 +394,7 @@ Falls erforderlich hat die Landesregierung die Verordnung aufzuheben oder entspr
 (5) Die Landesregierung hat mit Verordnung Muster für die Jahresfischereikarte und die Fischereigastkarte festzulegen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40024448","since":"2022-01-01"} -->
+<!-- {"label":"§ 32","id":"LBG40027124","since":"2024-10-29","amended_by":"LGBl. Nr. 69/2024"} -->
 
 **§ 32**
 **Schonzeiten**
@@ -403,7 +403,7 @@ Falls erforderlich hat die Landesregierung die Verordnung aufzuheben oder entspr
 (3) Die Landesregierung hat mit Verordnung Schonzeiten und Brittelmaße festzulegen. Die Schonzeiten haben dabei die Laichperioden zu berücksichtigen.
 (4) Die Bezirksverwaltungsbehörde kann von Amts wegen oder auf Antrag der Fischereiausübungsberechtigen, bei Gerinnen auch jenen, die an das Revier angrenzen, bestimmte Wasserstrecken oder Wasserflächen von Fischwassern, welche zum Laichen der Wassertiere oder zur Entwicklung der jungen Brut besonders geeignet sind, als Laichschonstätten und die zum Überwintern der Wassertiere besonders geeigneten Wasserstrecken und Wasserflächen als Winterlage der Wassertiere erklären. In diesen Wasserstrecken oder Wasserflächen ist jede Beunruhigung der Wassertiere und jede Art des Fangens von Wassertieren verboten. Im Bescheid hat die Bezirksverwaltungsbehörde die betroffene Wasserstrecke oder die Wasserfläche genau zu bezeichnen und über die Kennzeichnung dieser Wasserstrecke oder Wasserfläche abzusprechen. Werden Fischereirechte dadurch beeinträchtigt und entsteht der oder dem Fischereiausübungsberechtigten dieser Wasserstrecke oder Wasserfläche ein Schaden, sind für die Leistung von Entschädigungen auch jene Fischereiausübungsberechtigten heranzuziehen, die aus dem Winterlager oder den Laichschonstätten einen Vorteil ziehen.
 (5) Die Bezirksverwaltungsbehörde kann Ausnahmen von den Brittelmaßen und Schonzeiten bescheidmäßig erteilen, wenn wissenschaftliche oder fischereiwirtschaftliche Zwecke (zB Abfischen, Weitergabe zur Zucht, Krankheiten) dies erforderlich machen. Die Bewilligung kann zeitlich befristet auf maximal ein Jahr erfolgen.
-(6) Ausnahmen gemäß Abs. 5 dürfen für Tierarten des Anhang IV der Richtlinie 92/43/EWG zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen, ABl. Nr. L 206 vom 22.07.1992 S. 7 ff, in der Fassung der Richtlinie 2013/17/EU, ABl. Nr. L 158 vom 10.06.2013 S. 193 ff überdies nur bewilligt werden, sofern es keine andere zufriedenstellende Lösung gibt und der günstige Erhaltungszustand der betroffenen Tierarten aufrechterhalten wird.
+(6) Ausnahmen gemäß Abs. 5 dürfen für Tierarten des Anhang IV und V der Richtlinie 92/43/EWG zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen, ABl. Nr. L 206 vom 22.07.1992 S. 7 ff, in der Fassung der Richtlinie 2013/17/EU, ABl. Nr. L 158 vom 10.06.2013 S. 193 ff überdies nur bewilligt werden, sofern es keine andere zufriedenstellende Lösung gibt und der günstige Erhaltungszustand der betroffenen Tierarten aufrechterhalten wird.
 
 ## § 33
 <!-- {"label":"§ 33","id":"LBG40024449","since":"2022-01-01"} -->
@@ -434,12 +434,12 @@ Falls erforderlich hat die Landesregierung die Verordnung aufzuheben oder entspr
 - 5. und eine Zustimmungserklärung der oder des Fischereiberechtigten vorgelegt wird.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40024450","since":"2022-01-01"} -->
+<!-- {"label":"§ 34","id":"LBG40027125","since":"2024-10-29","amended_by":"LGBl. Nr. 69/2024"} -->
 
 **§ 34**
 **Behörden und Verfahren**
 (1) Zuständige Behörde im Sinne des Gesetzes ist die Bezirksverwaltungsbehörde, sofern nichts anderes bestimmt ist.
-(2) Bei Verfahren, die erhebliche Auswirkungen auf die Umwelt haben können und Verfahren gemäß § 32 Abs. 5, sind Informationen dazu in einem für Umweltorganisationen gemäß § 19 Abs. 7 Umweltverträglichkeitsprüfungsgesetz 2000 - UVP-G 2000, BGBl. I Nr. 697/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2018, sowie der Umweltanwaltschaft Burgenland zugänglichen elektronischen Informationssystem kundzumachen. Innerhalb von vier Wochen ab Kundmachung können Umweltorganisationen gemäß § 19 Abs. 7 UVP-G 2000 und die Umweltanwaltschaft Burgenland Stellungnahmen zum Verfahren einbringen. Beginnend mit der Kundmachung ist den Umweltorganisationen gemäß § 19 Abs. 7 UVP-G 2000 und der Umweltanwaltschaft Burgenland Zugang zu den verfahrensrelevanten Informationen zu gewähren.
+(2) Bei Verfahren, die erhebliche Auswirkungen auf die Umwelt haben können und Verfahren gemäß § 32 Abs. 5 sowie gemäß § 33 Abs. 1 Z 1 und 9, sind Informationen dazu in einem für Umweltorganisationen gemäß § 19 Abs. 7 Umweltverträglichkeitsprüfungsgesetz 2000 - UVP-G 2000, BGBl. I Nr. 697/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2018, sowie der Umweltanwaltschaft Burgenland zugänglichen elektronischen Informationssystem kundzumachen. Innerhalb von vier Wochen ab Kundmachung können Umweltorganisationen gemäß § 19 Abs. 7 UVP-G 2000 und die Umweltanwaltschaft Burgenland Stellungnahmen zum Verfahren einbringen. Beginnend mit der Kundmachung ist den Umweltorganisationen gemäß § 19 Abs. 7 UVP-G 2000 und der Umweltanwaltschaft Burgenland Zugang zu den verfahrensrelevanten Informationen zu gewähren.
 (3) Bescheide in Verfahren gemäß Abs. 2 sind in einem für Umweltorganisationen gemäß § 19 Abs. 7 UVP-G 2000 sowie der Umweltanwaltschaft Burgenland zugänglichen elektronischen Informationssystem für sechs Wochen bereit zu stellen. Mit dem Ablauf von zwei Wochen ab dem Tag der Bereitstellung gilt der Bescheid den berechtigten Umweltorganisationen als zugestellt.
 (4) Die Umweltanwaltschaft Burgenland sowie die Umweltorganisationen, die gemäß § 19 Abs. 7 UVP-G 2000 anerkannt sind, sind befugt Rechtsmittel gegen Bescheide gemäß Abs. 2 an das Landesverwaltungsgericht zu erheben.
 
@@ -532,10 +532,11 @@ Die Organe des öffentlichen Sicherheitsdienstes der Bundespolizei haben den nac
 - 2. Richtlinie 2009/147/EG über die Erhaltung der wildlebenden Vogelarten, ABl. Nr. L 20 vom 26.01.2010 S. 7, in der Fassung der Richtlinie 2013/17/EU, ABl. Nr. L 158 vom 10.06.2013 S. 193.
 
 ## § 40
-<!-- {"label":"§ 40","id":"LBG40025838","since":"2023-10-03","amended_by":"LGBl. Nr. 62/2023"} -->
+<!-- {"label":"§ 40","id":"LBG40027126","since":"2024-10-29","amended_by":"LGBl. Nr. 69/2024"} -->
 
 **§ 40**
 **Inkrafttreten, Außerkrafttreten**
 (1) Dieses Gesetz tritt am 1. Jänner 2022 in Kraft. § 26 Abs. 2 und § 29 treten am 1. Jänner 2023, § 31 Abs. 1 und 2 tritt am 1. Jänner 2025 und § 37 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) §§ 1 bis 13, 15 und 16 sowie die §§ 20 bis 75 des Fischereigesetzes 1949, LGBl. Nr. 1/1949, in der Fassung des Gesetzes LGBl. Nr. 89/2019, treten mit 31. Dezember 2021 und §§ 14 und 17 bis 19 des Fischereigesetzes 1949, LGBl. Nr. 1/1949, in der Fassung des Gesetzes LGBl. Nr. 89/2019, treten mit 31. Dezember 2022 außer Kraft.
 (3) § 8 Abs. 7, § 10 Abs. 5 bis 7 und § 25 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 62/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(4) § 32 Abs. 6 und § 34 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 69/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
