@@ -1459,6 +1459,16 @@ Den Bediensteten, die in der Zeit zwischen 22:00 Uhr und 6:00 Uhr Dienst versehe
 (10) Die Abs. 2 bis 9 gelten sinngemäß auch für Grundstücke, Hausgärten, Garagen und Abstellplätze, es sei denn, dass für die Benützung eine privatrechtliche Vereinbarung maßgebend ist.
 (11) Der Dienstgeber kann der oder dem Bediensteten, die oder der an einen anderen Dienstort versetzt wurde oder aufgrund des Anspruches auf Pensionsleistungen nach dem ASVG aus dem Dienstverhältnis ausgeschieden ist, oder den Hinterbliebenen der oder des Bediensteten, die mit dieser oder diesem bis zu deren oder dessen Tod im gemeinsamen Haushalt gelebt haben, so lange die tatsächliche Benützung der Naturalwohnung gestatten, als diese nicht für eine Beamtin oder einen Beamten des Dienststandes oder einer oder einen Vertragsbediensteten des Landes oder einer oder einen Bediensteten gemäß § 2 benötigt wird. Die Abs. 3 bis 9 gelten sinngemäß.
 
+## § 102a
+<!-- {"label":"§ 102a","id":"LBG40027142","since":"2024-10-29","amended_by":"LGBl. Nr. 71/2024"} -->
+
+**§ 102a**
+**Dienstrad**
+(1) Auf Antrag kann der oder dem Bediensteten ein Fahrrad oder ein Kraftrad mit einem CO2-Emissionswert von 0 Gramm zur dienstlichen und persönlichen Nutzung zur Verfügung gestellt werden, sofern die budgetären Mittel vorhanden sind und keine dienstlichen Interessen entgegenstehen (Dienstrad). Die Ausstattung des Dienstrades hat den Anforderungen der Fahrradverordnung, BGBl. II Nr. 146/2001, zu entsprechen.
+(2) Die Zurverfügungstellung des Dienstrades erfolgt für die Dauer von fünf Jahren. Nach deren Ablauf kann die oder der Bedienstete das Dienstrad zum Restwert (Abschreibung auf den Erinnerungseuro) erwerben.
+(3) Die oder der Bedienstete hat für die persönliche Nutzung des Dienstrades einen Aufwandsbeitrag zu entrichten, der jedenfalls die Anschaffungskosten für das Dienstrad umfasst, abzüglich eines allfälligen Beitrages des Dienstgebers. Bei der Bemessung des Aufwandsbeitrages kann der Dienstgeber auch die voraussichtlichen Kosten für die Erhaltung des Dienstrades sowie sonstige Aufwendungen ganz oder teilweise berücksichtigen. Der Aufwandsbeitrag ist gleichmäßig auf die Monate der Zurverfügungstellung des Dienstrades zu verteilen und der monatliche Aufwandsbeitrag durch Verminderung der Bruttomonatsbezüge für die Dauer der tatsächlichen Zurverfügungstellung hereinzubringen (Gehaltsumwandlung). Die Verminderung gilt als Umwandlung überkollektivvertraglich gewährter Bruttobezüge. Der Abzug darf nicht mehr als 10% der gebührenden Bezüge betragen.
+(4) Die oder der Bedienstete hat das Dienstrad auch außerhalb der dienstlichen Nutzung sachgemäß und rechtstreu handzuhaben sowie angemessen vor dem Zugriff Unberechtigter zu schützen.
+
 ## § 103
 <!-- {"label":"§ 103","id":"LBG40021850","since":"2020-01-01"} -->
 
@@ -2141,7 +2151,7 @@ Abweichend von § 64 tritt der Verfall von Erholungsurlaub, dessen Verbrauch aus
 (2) Soweit in diesem Gesetz auf das Burgenländische Mutterschutz- und Väter-Karenzgesetz - Bgld. MVKG verwiesen wird und nicht ausdrücklich anderes bestimmt ist, gilt dieser Verweis auch als Verweis auf gleichartige österreichische Rechtsvorschriften.
 
 ## § 141
-<!-- {"label":"§ 141","id":"LBG40026580","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
+<!-- {"label":"§ 141","id":"LBG40027140","since":"2024-10-29","amended_by":"LGBl. Nr. 71/2024"} -->
 
 **§ 141**
 **Verweisung auf Bundesgesetze und -verordnungen**
@@ -2185,7 +2195,8 @@ Abweichend von § 64 tritt der Verfall von Erholungsurlaub, dessen Verbrauch aus
 - 37. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 205/2022.
 (2) Soweit in diesem Gesetz auf Verordnungen des Bundes verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung anzuwenden:
 - 1. Ärztinnen-/Ärzte-Ausbildungsordnung 2006 - ÄAO 2006, BGBl. II Nr. 286/2006, in der Fassung der Verordnung BGBl. II Nr. 147/2015,
-- 2. Ärztinnen-/Ärzte-Ausbildungsordnung 2015 - ÄAO 2015, BGBl. II Nr. 147/2015, in der Fassung der Verordnung BGBl. II Nr. 49/2022.
+- 2. Ärztinnen-/Ärzte-Ausbildungsordnung 2015 - ÄAO 2015, BGBl. II Nr. 147/2015, in der Fassung der Verordnung BGBl. II Nr. 49/2022,
+- 3. Fahrradverordnung, BGBl. II Nr. 146/2001, in der Fassung der Verordnung BGBl. II Nr. 297/2013.
 
 ## § 142
 <!-- {"label":"§ 142","id":"LBG40021889","since":"2020-01-01"} -->
@@ -2219,7 +2230,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 17. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1.
 
 ## § 144
-<!-- {"label":"§ 144","id":"LBG40026936","since":"2024-10-01","amended_by":"LGBl. Nr. 58/2024"} -->
+<!-- {"label":"§ 144","id":"LBG40027141","since":"2024-10-29","amended_by":"LGBl. Nr. 71/2024"} -->
 
 **§ 144**
 **Inkrafttreten, Außerkrafttreten**
@@ -2250,6 +2261,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 2. § 10 Abs. 2, § 58 Abs. 4, §§ 69a, 78a Abs. 1, § 79 Abs. 5, § 87 Abs. 6 und 8, § 107 Abs. 8 und 10, § 110 Abs. 3, 3a und 7, § 116 Abs. 7 und 8, § 137 Abs. 8 und § 141 Abs. 1 sowie die Anlage 1 mit dem der Kundmachung folgenden Tag,
 - 3. § 81 Abs. 1 mit dem der Kundmachung folgenden Monatsersten.
 (16) Das Inhaltsverzeichnis, § 6 Abs. 2, der 1a. Abschnitt, § 107 Abs. 2, § 111 Abs. 3, § 120 Abs. 2 und § 137 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 58/2024 treten mit 1. Oktober 2024 in Kraft; gleichzeitig entfällt § 9.
+(17) Das Inhaltsverzeichnis, § 102a und § 141 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 71/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40026582","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
