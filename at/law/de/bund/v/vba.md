@@ -196,7 +196,7 @@ language_status: "official"
 - 5. mit „spp.“: wenn andere Arten als humanpathogen bekannt sind.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40232496","since":"2021-04-10","amended_by":"BGBl. II Nr. 156/2021"} -->
+<!-- {"label":"§ 14","id":"NOR40266068","since":"2024-10-29","amended_by":"BGBl. II Nr. 294/2024"} -->
 
 **Schlußbestimmungen**
 § 14. (1) Gemäß § 95 Abs. 1 ASchG wird festgestellt, daß die Behörde von den Bestimmungen dieser Verordnung, mit Ausnahme jener des § 9 Abs. 1, keine Ausnahme zulassen darf.
@@ -213,6 +213,7 @@ language_status: "official"
 (6) Diese Verordnung tritt am 1. November 1998 in Kraft.
 (7) § 1 Abs. 1 und Abs. 2, § 2 Abs. 1 und Abs. 3 sowie § 3 Z 5 in der Fassung BGBl. II Nr. 186/2015 treten mit dem ihrer Kundmachung folgenden Tag in Kraft.
 (8) In Anhang 1 treten RG2.11 bis RG2.14, RG3.1, RG3.11 bis RG3.12 und RG4.12 bis RG4.13 in der Fassung der Verordnung BGBl. II Nr. 156/2021 mit dem der Kundmachung folgenden Tag in Kraft. Soweit nicht der biologische Arbeitsstoff SARS-CoV-2 verwendet wird, sind sie jedoch erst ab dem 20. November 2021 anzuwenden. § 13 Abs. 4, 7 und 8 Z 3 und 5 sowie Anhang 2 in der Fassung der Verordnung BGBl. II Nr. 156/2021 treten am 20. November 2021 in Kraft.
+(9) § 4 Abs. 3, § 12a samt Überschrift, § 13 Abs. 8, in Anhang 1 RG3.2, RG3.13, RG4.2, RG4.3 und RG4.14 sowie in Anhang 2 die Einträge zu „Escherichia coli, verotoxinbildende Stämme (zB O157:H7 oder O103)“, „Humanes Gammaherpesvirus 8“, „Papillomaviridae“, „Humanes Polyomavirus 1 (BK-Virus)“, „Humanes Polyomavirus 2 (JC-Virus)“ und „Hepatitis-Deltavirus (g)“ in der Fassung der Verordnung BGB. II Nr. 294/2024 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40232497","since":"2021-04-10","amended_by":"BGBl. II Nr. 156/2021"} -->
