@@ -822,7 +822,7 @@ Die Bildungsdirektion kann zur Erprobung von Schulzeitregelungen Schulversuche d
 Die bestehenden Hauptschulen werden beginnend mit dem Schuljahr 2012/2013 nach Maßgabe des § 130a Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Gesetzes BGBl. I Nr. 129/2017, zu Neuen Mittelschulen weiterentwickelt. Dabei ist vom Fortbestand der bestehenden Schulen (Schulstandorte) auszugehen; jeweils bestehende Bewilligungen erstrecken sich fortan auf die Neue Mittelschule. Gleiches gilt für die Überleitung einer Neuen Mittelschule in eine Mittelschule mit 1. September 2020.
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40026919","since":"2024-09-06","amended_by":"LGBl. Nr. 55/2024"} -->
+<!-- {"label":"§ 58","id":"LBG40027123","since":"2024-10-29","amended_by":"LGBl. Nr. 74/2024"} -->
 
 **§ 58**
 **Wirksamkeitsbeginn, Außerkrafttreten früherer Rechtsvorschriften**
@@ -868,6 +868,7 @@ hinsichtlich der 4. und 8. Schulstufe mit 1. September 1997,
 - 2. § 17b Abs. 2 und § 38 Abs. 3a mit 1. September 2023.
 (20) § 28 Abs. 2b, § 40 Abs. 1 und § 59 in der Fassung des Gesetzes LGBl. Nr. 81/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (21) § 27 Abs. 2 und 2a, § 36 Abs. 2, §§ 51, 52, 53 und 59 in der Fassung des Gesetzes LGBl. Nr. 55/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(22) § 3a in der Fassung des Gesetzes LGBl. Nr. 74/2024 tritt mit 31. Dezember 2024 in Kraft.
 
 ## § 59
 <!-- {"label":"§ 59","id":"LBG40026920","since":"2024-09-06","amended_by":"LGBl. Nr. 55/2024"} -->
