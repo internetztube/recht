@@ -192,7 +192,7 @@ language_status: "official"
 - 5. mit „spp.“: wenn andere Arten als humanpathogen bekannt sind.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40252688","since":"2023-06-01"} -->
+<!-- {"label":"§ 14","id":"NOR40266075","since":"2024-10-29","amended_by":"BGBl. II Nr. 294/2024"} -->
 
 **Schlussbestimmungen**
 § 14. (1) Gemäß § 431 Abs. 3 LAG wird festgestellt, dass die Behörde von den Bestimmungen dieser Verordnung, mit Ausnahme jener des § 9 Abs. 1, keine Ausnahme zulassen darf.
@@ -208,3 +208,4 @@ language_status: "official"
 - 7. Tirol: § 1 lit. i der Land- und forstwirtschaftliche Sicherheits- und Gesundheitsschutz-Verordnung, LGBl. Nr. 96/2001;
 - 8. Vorarlberg: Verordnung über den Schutz der land- und forstwirtschaftlichen Dienstnehmer gegen die Gefährdung durch biologische Arbeitsstoffe, ABl. Nr. 37/2000;
 - 9. Wien: Verordnung über den Schutz der Dienstnehmer in land- und forstwirtschaftlichen Betrieben gegen Gefährdung durch biologische Arbeitsstoffe, LGBl. Nr. 3/2001.
+(5) Das Inhaltsverzeichnis sowie § 4 Abs. 3, § 12a samt Überschrift und § 13 Abs. 8 in der Fassung der Verordnung BGBl. II Nr. 294/2024 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
