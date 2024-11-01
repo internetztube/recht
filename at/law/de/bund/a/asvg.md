@@ -7431,10 +7431,14 @@ nur dann fassen, wenn ein Bedarf für das jeweilige Bauvorhaben besteht. Die Bed
 (5) Die Landesstellenausschüsse sind bei ihrer Geschäftsführung an die Weisungen des Verwaltungsrates gebunden; der Verwaltungsrat kann Beschlüsse der Landesstellenausschüsse aufheben oder ändern.
 
 ## § 435
-<!-- {"label":"§ 435","id":"NOR40211160","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 435","id":"NOR40265290","since":"2024-11-01","amended_by":"BGBl. I Nr. 145/2024"} -->
 
 **Sitzungen**
-§ 435. (1) Die Sitzungen der Verwaltungskörper sind nichtöffentlich. Der/Die leitende Angestellte und seine/ihre Stellvertreter/innen sind berechtigt, an den Sitzungen der Verwaltungskörper mit beratender Stimme teilzunehmen. Der Obmann/Die Obfrau kann die Teilnahme von Bediensteten des Versicherungsträgers verfügen.
+§ 435. (1) Die Sitzungen der Verwaltungskörper sind nichtöffentlich und grundsätzlich in physischer Anwesenheit der Sitzungsteilnehmer/innen abzuhalten. Der/Die leitende Angestellte und seine/ihre Stellvertreter/innen sind berechtigt, an den Sitzungen der Verwaltungskörper mit beratender Stimme teilzunehmen. Der Obmann/Die Obfrau kann die Teilnahme von Bediensteten des Versicherungsträgers verfügen.
+(1a) Die Teilnahme an Sitzungen der Verwaltungskörper kann mittels einer akustischen und optischen Zweiweg-Verbindung in Echtzeit (Videoteilnahme) erfolgen. Für stimmberechtigte Sitzungsteilnehmer/innen ist die Videoteilnahme zulässig, sofern sie an Sitzungen der Verwaltungskörper
+- 1. der Versicherungsträger in den Räumlichkeiten des jeweiligen Versicherungsträgers,
+- 2. des Dachverbandes in den Räumlichkeiten eines Versicherungsträgers
+über eine dort eingerichtete Schnittstelle erfolgt.
 (2) Der ordnungsmäßig einberufene Verwaltungskörper ist bei Anwesenheit des/der Vorsitzenden und von mindestens der Hälfte der Versicherungsvertreter/innen beschlussfähig. Der/Die Vorsitzende ist auf die erforderliche Mindestzahl von anwesenden Versicherungsvertreter/inne/n anzurechnen. Ein gültiger Beschluss bedarf – wenn gesetzlich nichts anderes bestimmt ist – der Zustimmung der Mehrheit der gültig abgegebenen Stimmen.
 (3) In den Sitzungen der Verwaltungskörper hat auch der/die Vorsitzende Stimmrecht. Bei Stimmengleichheit gibt seine/ihre Stimme den Ausschlag; dies gilt nicht für die im § 430 Abs. 2, 3a und 4 genannten Vorsitzenden.
 (4) Die im § 426 Abs. 2 Z 3 und 4 genannten Mitglieder nehmen an den Sitzungen der Hauptversammlung mit beratender Stimme teil.
