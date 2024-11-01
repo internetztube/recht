@@ -34,7 +34,7 @@ language_status: "official"
 Soweit in diesem Gesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40026158","since":"2024-04-01"} -->
+<!-- {"label":"§ 3","id":"LBG40027149","since":"2024-11-01","amended_by":"LGBl. Nr. 72/2024"} -->
 
 **§ 3**
 **Grundsätze**
@@ -45,15 +45,15 @@ Soweit in diesem Gesetz auf natürliche Personen bezogene Bezeichnungen nur in m
 (5) Auf Leistungen der Sozialunterstützung besteht ein Rechtsanspruch, sofern in diesem Gesetz nicht anderes bestimmt ist. Im Übrigen sind die Leistungen der Sozialunterstützung in der Form zu erbringen, welche die zu erzielende Wirkung auf die kostengünstigste, wirtschaftlichste und zweckmäßigste Weise erreichen lässt. Auf eine bestimmte Form der Leistungsgewährung besteht kein Rechtsanspruch.
 (6) Die Leistungen der Sozialunterstützung sind subsidiär. Soweit im Folgenden nicht anderes bestimmt ist, sind die Leistungen vom Fehlen einer ausreichenden Deckung des jeweiligen Bedarfs durch eigenes Einkommen oder Vermögen sowie durch Leistungen Dritter einschließlich des Bundes oder anderer Staaten sowie von der Bereitschaft zum Einsatz der eigenen Arbeitskraft abhängig.
 (7) Die Erbringung von Leistungen der Sozialunterstützung nach diesem Gesetz umschließt auch die jeweils erforderliche Beratung und Betreuung zur Vermeidung und Überwindung von sozialen Notlagen sowie zur nachhaltigen sozialen Stabilisierung. Bei arbeitsfähigen Personen gehören dazu auch die jeweils erforderlichen Maßnahmen, die zu einer weitestmöglichen und dauerhaften Eingliederung oder Wiedereingliederung in das Erwerbsleben führen.
-(8) Ein gleichzeitiger Bezug von Leistungen gemäß § 5 Abs. 1 dieses Gesetzes und Leistungen gemäß §§ 15 bis 17 Burgenländisches Sozialhilfegesetz - Bgld. SHG 2000, LGBl. Nr. 5/2000, ist ausgeschlossen.
+(8) Ein gleichzeitiger Bezug von Leistungen gemäß § 5 Abs. 1 dieses Gesetzes und Leistungen gemäß § 13 Burgenländisches Sozialhilfegesetz 2024 - Bgld. SHG 2024, LGBl. Nr. 30/2024, ist ausgeschlossen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40026159","since":"2024-04-01"} -->
+<!-- {"label":"§ 4","id":"LBG40027150","since":"2024-11-01","amended_by":"LGBl. Nr. 72/2024"} -->
 
 **§ 4**
 **Begriffsbestimmungen**
 Im Sinne dieses Gesetzes gilt als:
-- 1. Haushaltsgemeinschaft: zwei oder mehrere Personen, die in einer Wohneinheit oder Wohngemeinschaft leben und ihren Haushalt in wirtschaftlicher Hinsicht gänzlich oder teilweise gemeinsam führen. Keine Haushaltsgemeinschaft liegt vor, wenn volljährige Personen in zielgruppenspezifischen betreuten Wohnformen, die im Wesentlichen aus öffentlichen Mitteln finanziert werden, leben; dies gilt insbesondere für Einrichtungen gemäß § 36a Bgld. SHG 2000 und §§ 13 und 17 Z 2 Bgld. SEG 2023. Abweichend davon bilden Personen, die zueinander in einer unterhaltsrechtlichen Beziehung stehen oder Lebensgefährten sind, untereinander jedenfalls eine Haushaltsgemeinschaft. Das Nichtvorliegen einer Haushaltsgemeinschaft ist von den Bezugsberechtigten nachzuweisen;
+- 1. Haushaltsgemeinschaft: zwei oder mehrere Personen, die in einer Wohneinheit oder Wohngemeinschaft leben und ihren Haushalt in wirtschaftlicher Hinsicht gänzlich oder teilweise gemeinsam führen. Keine Haushaltsgemeinschaft liegt vor, wenn volljährige Personen in zielgruppenspezifischen betreuten Wohnformen, die im Wesentlichen aus öffentlichen Mitteln finanziert werden, leben; dies gilt insbesondere für Einrichtungen gemäß § 19 Bgld. SHG 2024 und §§ 13 und 17 Z 2 Bgld. SEG 2023. Abweichend davon bilden Personen, die zueinander in einer unterhaltsrechtlichen Beziehung stehen oder Lebensgefährten sind, untereinander jedenfalls eine Haushaltsgemeinschaft. Das Nichtvorliegen einer Haushaltsgemeinschaft ist von den Bezugsberechtigten nachzuweisen;
 - 2. Bezugsberechtigte: Personen, die Leistungen nach diesem Gesetz beantragen und denen solche Leistungen gewährt werden;
 - 3. Anspruchsberechtigte: Personen, welche einen Anspruch nach diesem Gesetz haben, jedoch nicht Antragsteller sind;
 - 4. Hilfe suchende Person: Gesamtbezeichnung für Bezugs- und Anspruchsberechtigte;
@@ -76,7 +76,7 @@ Im Sinne dieses Gesetzes gilt als:
 (4) Der Schutz bei Krankheit, Schwangerschaft und Entbindung umfasst alle Sachleistungen und Vergünstigungen wie sie Beziehern einer Ausgleichszulage aus der Pensionsversicherung bei der Österreichischen Gesundheitskasse zukommen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40026161","since":"2024-04-01"} -->
+<!-- {"label":"§ 6","id":"LBG40027151","since":"2024-11-01","amended_by":"LGBl. Nr. 72/2024"} -->
 
 **2. Abschnitt**
 **Voraussetzungen**
@@ -87,9 +87,9 @@ Im Sinne dieses Gesetzes gilt als:
 - 2. Asylberechtigte sowie
 - 3. dauerhaft niedergelassene Fremde, die sich seit mindestens fünf Jahren dauerhaft, tatsächlich und rechtmäßig im Bundesgebiet aufhalten.
 (2) Leistungen der Sozialunterstützung können, sofern dieses Gesetz nicht anderes bestimmt, nur Personen gewährt werden, die ihren Hauptwohnsitz und ihren tatsächlichen Aufenthalt im Burgenland haben.
-(3) Obdachlose Personen, die ihren tatsächlichen dauernden Aufenthalt im Burgenland durch Vorlage einer Hauptwohnsitzbestätigung gemäß § 19a Meldegesetz 1991 - MeldeG, BGBl. Nr. 9/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2023, nachweisen können, sind Personen gemäß Abs. 2 gleichgestellt.
+(3) Obdachlose Personen, die ihren tatsächlichen dauernden Aufenthalt im Burgenland durch Vorlage einer Hauptwohnsitzbestätigung gemäß § 19a Meldegesetz 1991 - MeldeG, BGBl. Nr. 9/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 160/2023, nachweisen können, sind Personen gemäß Abs. 2 gleichgestellt.
 (4) Bei medizinisch indizierten Aufenthalten in Krankenanstalten, Einrichtungen für Suchterkrankte, Einrichtungen zur Rehabilitation oder vergleichbaren Einrichtungen des Gesundheitswesens sind Änderungen des tatsächlichen Aufenthalts gemäß Abs. 2 für die Dauer der bewilligten oder notwendigen Leistung in dieser Einrichtung außer Acht zu lassen.
-(5) Vor Ablauf der in Abs. 1 Z 3 genannten Frist sind aufenthaltsberechtigte EU-/EWR-Bürger, Schweizer Bürger und Drittstaatsangehörige, österreichischen Staatsbürgern nur insoweit gleichgestellt, als eine Gewährung von Leistungen der Sozialunterstützung auf Grund völkerrechtlicher oder unionsrechtlicher Vorschriften zwingend geboten ist und dies im Einzelfall nach Anhörung der zuständigen Fremdenbehörde (§ 3 Niederlassungs- und Aufenthaltsgesetz - NAG, BGBl. I Nr. 100/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 221/2022) festgestellt wurde.
+(5) Vor Ablauf der in Abs. 1 Z 3 genannten Frist sind aufenthaltsberechtigte EU-/EWR-Bürger, Schweizer Bürger und Drittstaatsangehörige, österreichischen Staatsbürgern nur insoweit gleichgestellt, als eine Gewährung von Leistungen der Sozialunterstützung auf Grund völkerrechtlicher oder unionsrechtlicher Vorschriften zwingend geboten ist und dies im Einzelfall nach Anhörung der zuständigen Fremdenbehörde (§ 3 Niederlassungs- und Aufenthaltsgesetz - NAG, BGBl. I Nr. 100/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2024) festgestellt wurde.
 (6) Keinen Anspruch auf Leistungen der Sozialunterstützung des Landes haben insbesondere:
 - 1. nicht erwerbstätige Bürger einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizer Eidgenossenschaft und deren Familienangehörige, jeweils in den ersten drei Monaten ihres Aufenthalts;
 - 2. ausreisepflichtige Fremde;
@@ -109,26 +109,29 @@ Im Sinne dieses Gesetzes gilt als:
 (4) Bei Personen, die das 25. Lebensjahr vollendet haben, gilt die widerlegliche Vermutung der Selbsterhaltungsfähigkeit und darf eine Rechtsverfolgung gemäß Abs. 3 im Hinblick auf Unterhaltsansprüche nicht verlangt werden, wenn nicht die fehlende Selbsterhaltungsfähigkeit festgestellt ist. Die Verfolgung von Unterhaltsansprüchen gegenüber (geschiedenen) Ehegatten und eingetragenen Partnern nach Auflösung der eingetragenen Partnerschaft oder von titulierten Unterhaltsansprüchen ist grundsätzlich zumutbar.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40026163","since":"2024-04-01"} -->
+<!-- {"label":"§ 8","id":"LBG40027152","since":"2024-11-01","amended_by":"LGBl. Nr. 72/2024"} -->
 
 **§ 8**
 **Einsatz des Einkommens**
 (1) Bei der Bemessung von Leistungen der Sozialunterstützung des Landes ist das Einkommen der Hilfe suchenden Person nach Maßgabe der folgenden Bestimmungen zu berücksichtigen. Zum Einkommen zählen alle Einkünfte, die der Hilfe suchenden Person in einem Kalendermonat tatsächlich zufließen. Die Landesregierung kann durch Verordnung nähere Vorschriften über den Einsatz des Einkommens aus selbstständiger Erwerbstätigkeit erlassen.
 (2) Nicht zum Einkommen zählen:
-- 1. Familienbeihilfen (§ 8 Familienlastenausgleichsgesetz 1967 - FLAG, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2023);
-- 2. Kinderabsetzbeträge (§ 33 Abs. 3 Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2023);
+- 1. Familienbeihilfen (§ 8 Familienlastenausgleichsgesetz 1967 - FLAG, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2024);
+- 2. Kinderabsetzbeträge (§ 33 Abs. 3 Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2024);
 - 3. Absetzbeträge für Alleinerziehende, Alleinverdienende und bestimmte Gruppen von Unterhalt leistenden Personen (§ 33 Abs. 4 EStG 1988);
 - 4. Pflegegelder nach bundesrechtlichen Vorschriften und andere pflegebezogene Geldleistungen;
 - 5. Förderungen nach dem Bgld. Familienförderungsgesetz, LGBl. Nr. 20/1992;
 - 6. finanzielle Abgeltungen durch das Arbeitsmarktservice (AMS) für einen tatsächlichen Mehraufwand, der aus der Teilnahme an einer Qualifizierungsmaßnahme resultiert;
+- 6a. Schulungszuschläge, die vom AMS während einer Maßnahme der Nach- und Umschulung sowie zur Wiedereingliederung in den Arbeitsmarkt geleistet werden;
 - 7. freiwillige Geldleistungen der freien Wohlfahrtspflege;
 - 8. Leistungen Dritter, die ohne rechtliche Verpflichtung erbracht werden, es sei denn, diese Leistungen werden bereits für einen ununterbrochenen Zeitraum von vier Monaten gewährt oder erreichen ein Ausmaß, sodass keine Leistungen der Sozialunterstützung mehr erforderlich wären;
 - 9. Heizkostenzuschüsse, die aus öffentlichen Mitteln gewährt werden;
-- 10. Zuschüsse zur Unterstützung der 24-Stunden-Betreuung (§ 21b Bundespflegegeldgesetz - BPGG, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2023);
+- 10. Zuschüsse zur Unterstützung der 24-Stunden-Betreuung (§ 21b Bundespflegegeldgesetz - BPGG, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2024);
 - 11. Leistungen des Sozialentschädigungsrechts nach bundesrechtlichen Vorschriften, soweit es sich dabei nicht um einkommensabhängige Leistungen mit Sozialunterstützungscharakter handelt;
-- 12. Geldleistungen aus Landesmitteln, die im Rahmen der Privatwirtschaftsverwaltung gewährt werden und in den jeweiligen landesrechtlichen Vorschriften ausdrücklich als nicht dem Einkommen anrechenbar bezeichnet werden;
-- 13. Sonderzahlungen, die Arbeitnehmer als 13. und 14. Monatsbezug, gegebenenfalls in Teilzahlungen davon, neben dem laufenden Arbeitslohn erhalten;
-- 14. Sonderzahlungen, die Pensionsbezieher als 13. und 14. Monatsbezug, gegebenenfalls in Teilzahlungen davon, neben dem laufenden Pensionsbezug erhalten.
+- 12. Leistungen, die der Bund zur Deckung krisenbedingter Sonder- und Mehrbedarfe gewährt, soweit an ihrem gänzlichen Verbleib bei der Hilfe suchenden Person ein übergeordnetes gesamtstaatliches Interesse besteht und die Leistung bundesgesetzlich ausdrücklich als nicht anrechenbar bezeichnet wird;
+- 13. Geldleistungen aus Landesmitteln, die im Rahmen der Privatwirtschaftsverwaltung gewährt werden und in den jeweiligen landesrechtlichen Vorschriften ausdrücklich als nicht dem Einkommen anrechenbar bezeichnet werden;
+- 14. Sonderzahlungen, die Arbeitnehmer als 13. und 14. Monatsbezug, gegebenenfalls in Teilzahlungen davon, neben dem laufenden Arbeitslohn erhalten;
+- 15. Sonderzahlungen, die Pensionsbezieher als 13. und 14. Monatsbezug, gegebenenfalls in Teilzahlungen davon, neben dem laufenden Pensionsbezug erhalten;
+- 16. Schmerzengelder, Versehrtenrenten (§§ 203, 205a, 209 und 210 ASVG sowie §§ 101, 104, 107 und 108 Beamten-Kranken- und Unfallversicherungsgesetz - B-KUVG, BGBl. Nr. 200/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2024), diese auch bei Abfindung (§ 184 ASVG sowie § 95 B-KUVG), samt Sonderzahlungen gemäß § 105 ASVG und § 46 B-KUVG, Kinderzuschüsse (§ 207 ASVG sowie § 105 B-KUVG), Betriebsrente (§§ 149d bis 149f, 149k und 149l Bauern-Sozialversicherungsgesetz - BSVG, BGBl. Nr. 559/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2024), diese auch bei Abfindung oder Abfertigung (§ 148j BSVG), Versehrtengelder (§ 212 ASVG, § 149g BSVG sowie § 109 B-KUVG) sowie Integritätsabgeltungen (§ 213a ASVG sowie § 149m BSVG), Zahlungen aus diesen Leistungen sind auch nicht als Vermögen gemäß § 9 Abs. 1 zu berücksichtigen.
 (3) Bei der Ermittlung des zu berücksichtigenden Einkommens sind Zahlungen Hilfe suchender Personen in dem Ausmaß abzuziehen, das erforderlich ist, um eine drohende soziale Notlage der Hilfe suchenden Person oder einer ihr gegenüber gesetzlich unterhaltsberechtigten Person zu verhindern, eine soziale Notlage leichter zu bewältigen oder deren dauerhafte Überwindung zu erleichtern. Das gilt insbesondere für:
 - 1. Zahlungen auf Grund einer gesetzlichen Unterhaltsverpflichtung; Zahlungen für minderjährige Personen sind bis maximal zum Höchstsatz gemäß § 13 Abs. 2 Z 3 zu berücksichtigen;
 - 2. Zahlungen oder die Übernahme von Zahlungsverpflichtungen in Form von Sachleistungen gemäß § 3 Abs. 4 im Rahmen der gesetzlichen Krankenversicherung (insbesondere medizinisch indizierte Selbstbehalte);
@@ -150,7 +153,7 @@ Im Sinne dieses Gesetzes gilt als:
 (3) Bei der Bemessung der Frist nach Abs. 1 Z 5 und Abs. 2 sind auch Zeiten eines früheren ununterbrochenen Bezugs von Leistungen nach §§ 13 oder 16 von jeweils mindestens zwei Monaten zu berücksichtigen, wenn sie nicht länger als zwei Jahre vor dem neuerlichen Bezugsbeginn liegen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40026165","since":"2024-04-01"} -->
+<!-- {"label":"§ 10","id":"LBG40027153","since":"2024-11-01","amended_by":"LGBl. Nr. 72/2024"} -->
 
 **§ 10**
 **Einsatz der Arbeitskraft**
@@ -159,7 +162,7 @@ Im Sinne dieses Gesetzes gilt als:
 (3) Bestehen Zweifel an der Arbeitsfähigkeit, hat sich die Hilfe suchende Person auf Anordnung der Behörde einer diesbezüglichen Begutachtung zu unterziehen. Die Begutachtung kann erforderlichenfalls auch eine ganzheitliche Beurteilung des Status der betreffenden Person durch die Erhebung von Potenzialen und Perspektiven umfassen, um abzuklären, durch welche Maßnahmen die Arbeitsfähigkeit und Vermittelbarkeit bestmöglich gesteigert werden können.
 (4) Der Einsatz der Arbeitskraft darf jedenfalls nicht verlangt werden von Personen, die
 - 1. arbeitsunfähig sind,
-- 2. das Regelpensionsalter nach dem Allgemeinen Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023 und der Kundmachung BGBl. I Nr. 124/2023, erreicht haben,
+- 2. das Regelpensionsalter nach dem Allgemeinen Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2024, erreicht haben,
 - 3. eine Invaliditäts-, Berufsunfähigkeits- oder Erwerbsunfähigkeitspension nach sozialversicherungsrechtlichen Vorschriften beziehen,
 - 4. Betreuungspflichten gegenüber Kindern haben, welche das dritte Lebensjahr noch nicht vollendet haben und keiner Beschäftigung nachgehen können, weil keine geeigneten Betreuungsmöglichkeiten zur Verfügung stehen,
 - 5. pflegebedürftige Angehörige (§ 123 ASVG), welche ein Pflegegeld mindestens der Stufe 3 beziehen, überwiegend betreuen,
@@ -170,7 +173,7 @@ Im Sinne dieses Gesetzes gilt als:
 - 8. aus vergleichbar gewichtigen, besonders berücksichtigungswürdigen Gründen am Einsatz ihrer Arbeitskraft gehindert sind.
 (5) Als nicht bereit ihre Arbeitskraft im Rahmen ihrer Möglichkeiten einzusetzen im Sinne des Abs. 1 gelten jedenfalls Personen,
 - 1. deren Dienstverhältnis in Folge eigenen Verschuldens beendet worden ist oder die ihr Dienstverhältnis freiwillig gelöst haben, jeweils für die ersten vier Wochen nach Beendigung des Dienstverhältnisses,
-- 2. deren Anspruch auf Leistungen des AMS insbesondere nach §§ 9, 10 Arbeitslosenversicherungsgesetz 1977 - AlVG, BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2023, gekürzt oder (vorübergehend) eingestellt wurde, für die Dauer der durch das AMS verfügten Kürzung oder Einstellung,
+- 2. deren Anspruch auf Leistungen des AMS insbesondere nach §§ 9, 10 Arbeitslosenversicherungsgesetz 1977 - AlVG, BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023, gekürzt oder (vorübergehend) eingestellt wurde, für die Dauer der durch das AMS verfügten Kürzung oder Einstellung,
 - 3. denen die Bereitschaft für die Überwindung einer eingeschränkten Vermittelbarkeit am österreichischen Arbeitsmarkt, insbesondere zum Erwerb der dafür erforderlichen Sprachkenntnisse, fehlt.
 
 ## § 11
@@ -187,13 +190,13 @@ Im Sinne dieses Gesetzes gilt als:
 (4) Unabhängig von einer Kürzung nach Abs. 1 sind die Leistungen der Sozialunterstützung bei einer schuldhaften Verletzung der Pflichten nach § 16c Abs. 1 Integrationsgesetz - IntG, BGBl. I Nr. 68/2017, in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2022, um 25% von der Berechnungsgrundlage nach § 13 Abs. 6 zu kürzen. Die Kürzung erfolgt für die Dauer der Pflichtverletzung, mindestens jedoch für drei Monate. Sie ist mit dem auf den Nachweis der Erfüllung der Auflage folgenden Monat aufzuheben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40026167","since":"2024-04-01"} -->
+<!-- {"label":"§ 12","id":"LBG40027154","since":"2024-11-01","amended_by":"LGBl. Nr. 72/2024"} -->
 
 **3. Abschnitt**
 **Leistungen**
 **§ 12**
 **Leistungsarten und allgemeine Richtlinien**
-(1) Leistungen der Sozialunterstützung zur Sicherung des Lebensunterhalts und des Wohnbedarfs werden auf Antrag oder von Amts wegen als Sachleistungen oder als pauschalierte Geldleistungen erbracht.
+(1) Leistungen der Sozialunterstützung zur Sicherung des Lebensunterhalts und des Wohnbedarfs werden auf Antrag oder von Amts wegen als Sachleistungen oder als pauschalierte Geldleistungen erbracht. Ein Anspruch auf Leistungen der Sozialunterstützung nach diesem Gesetz besteht ab einem errechneten monatlichen Mindestbetrag von fünf Euro pro Hilfe suchender Person.
 (2) Leistungen sind mit längstens zwölf Monaten zu befristen; sofern die Anspruchsvoraussetzungen nach Ablauf der zwölf Monate weiterhin vorliegen, sind die Leistungen der Sozialunterstützung auf Antrag oder von Amts wegen weiter zu gewähren. Bei dauernder Erwerbsunfähigkeit und dem Erreichen des Regelpensionsalters nach dem ASVG kann die Befristung entfallen.
 (3) Geldleistungen gemäß § 13 sollen vorzugsweise im Nachhinein (am Monatsende) an den Bezugsberechtigten überwiesen werden. Sie können an Dritte ausbezahlt werden, wenn dadurch eine dem Ziel oder den Grundsätzen dieses Gesetzes dienende Bedarfsdeckung besser erreicht werden kann. Die Kosten für eine Zustellung oder Überweisung von Geldleistungen trägt das Land.
 (4) Ansprüche auf Leistungen der Sozialunterstützung dürfen weder gepfändet noch verpfändet werden. Die rechtswirksame Übertragung von Ansprüchen nach diesem Gesetz ist nur mit Zustimmung der zuständigen Behörde möglich; die Zustimmung darf nur erteilt werden, wenn die Übertragung im Interesse der Hilfe suchenden Person liegt.
@@ -203,7 +206,7 @@ Im Sinne dieses Gesetzes gilt als:
 (8) Die Leistung der Sozialunterstützung gemäß § 13 ist für jene Personen einzustellen, die wegen einer oder mehrerer mit Vorsatz begangener gerichtlich strafbarer Handlungen zu einer unbedingten Freiheitsstrafe oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme von mehr als sechs Monaten verurteilt wurden. Die Leistung ist nicht einzustellen, wenn die Freiheitsstrafe durch Anhaltung im elektronisch überwachten Hausarrest vollzogen wird.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40026168","since":"2024-04-01"} -->
+<!-- {"label":"§ 13","id":"LBG40027155","since":"2024-11-01","amended_by":"LGBl. Nr. 72/2024"} -->
 
 **§ 13**
 **Höchstsätze für den Lebensunterhalt und den Wohnbedarf**
@@ -218,6 +221,10 @@ Im Sinne dieses Gesetzes gilt als:
   - pro Person 23%
 - 4. Zuschlag, für eine volljährige oder minderjährige Person mit Behinderungen zur weiteren Unterstützung des Lebensunterhalts 18%
 (3) Die Höchstsätze nach Abs. 2 Z 1 und 2 enthalten einen Grundbetrag zur Deckung des Wohnbedarfs im Ausmaß von 40%. Besteht kein oder ein geringerer Wohnbedarf oder ist dieser anderweitig gedeckt, so sind die jeweiligen Höchstsätze, die einen Grundbetrag zur Deckung des Wohnbedarfs enthalten, um diesen Anteil und somit höchstens um 40% zu kürzen. Das Land kann auf Antrag des Bezugsberechtigten oder von Amts wegen Leistungen zur Befriedigung des gesamten Wohnbedarfs bis zu 70% vom zustehenden Höchstsatz, welcher sich aus Abs. 2 ergibt, auch an Dritte erbringen.
+(3a) Bei Bezugsberechtigten, die im Auftrag des AMS eine Maßnahme der Nach- und Umschulung sowie zur Wiedereingliederung in den Arbeitsmarkt absolvieren und eine Beihilfe zur Deckung des Lebensunterhaltes beziehen, erhöhen sich die Höchstsätze gemäß Abs. 2 zur weiteren Unterstützung des Lebensunterhalts um einen monatlichen Zuschlag
+- 1. in Höhe von 149,4 Euro ab einer Maßnahmendauer von mindestens vier Monaten,
+- 2. in Höhe des zweifachen Betrages gemäß Z 1 ab einer Maßnahmendauer von mindestens zwölf Monaten,
+wenn kein Anspruch auf Leistungen nach dem Arbeitslosenversicherungsgesetz 1977 - AlVG besteht. Der Zuschlag ist jährlich mit dem Anpassungsfaktor gemäß § 108f ASVG zu vervielfachen und fließt nicht in die Bemessungsgrundlage für die Ermittlung der Begrenzung der Haushaltsleistung gemäß § 14 Abs. 1 ein.
 (4) Für volljährige Personen, die in stationären Einrichtungen gemäß §§ 13 und 17 Z 1 Bgld. SEG 2023, untergebracht sind, erfolgt die Leistung der Sozialunterstützung in Form einer pauschalen monatlichen Geld- oder Sachleistung zur Deckung der persönlichen Bedürfnisse in Höhe von 16% des Netto-Ausgleichzulagenrichtsatzes für Alleinstehende und Alleinerziehende gemäß Abs. 2 Z 1.
 (5) Bei Personen, die in einem gemeinsamen Haushalt leben, ohne dass zwischen ihnen Unterhaltsansprüche bestehen, wird das Vorliegen einer Bedarfsgemeinschaft gemäß § 4 Z 5 vermutet. Die Vermutung kann von der Hilfe suchenden Person im Ermittlungsverfahren widerlegt werden.
 (6) Die Höchstsätze nach Abs. 2 gebühren zwölfmal pro Jahr, wobei alle Monate mit 30 Tagen berechnet werden.
@@ -387,15 +394,15 @@ zu Unrecht zugekommen sind, haben diese rückzuerstatten. Gleiches gilt, wenn di
 Träger der Sozialunterstützung ist das Land.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG40026183","since":"2024-04-01"} -->
+<!-- {"label":"§ 28","id":"LBG40027156","since":"2024-11-01","amended_by":"LGBl. Nr. 72/2024"} -->
 
 **§ 28**
 **Kostentragung durch Land und Gemeinden**
 (1) Die Kosten der Sozialunterstützung sind nach Maßgabe der folgenden Bestimmungen vom Land und von den Gemeinden zu tragen.
 (2) Zu den Kosten der Sozialunterstützung gehört der gesamte sich aus der Besorgung der in diesem Gesetz geregelten Aufgaben ergebende Aufwand.
 (3) Das Land hat die Kosten der Sozialunterstützung, soweit diese nicht durch Ersatzleistungen nach diesem Gesetz gedeckt sind, zu tragen.
-(4) Die Gemeinden haben dem Land einen Beitrag von 50% der vom Land gemäß Abs. 1 zu tragenden Kosten zu leisten. Die von den Gemeinden zu tragenden Kosten sind durch Vorabzüge von den Ertragsanteilen der Gemeinden an den gemeinschaftlichen Bundesabgaben gemäß § 12 Abs. 3 Finanzausgleichsgesetz 2017 - FAG 2017, BGBl. I Nr. 116/2016, in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2023, vom Land einzubehalten.
-(5) Der Beitrag der Gemeinden gemäß Abs. 4 ist auf die einzelnen Gemeinden nach Maßgabe ihrer Steuerkraft aufzuteilen. Die Steuerkraft wird aus dem Gesamtaufkommen an Ertragsanteilen an den gemeinschaftlichen Bundesabgaben, der Grundsteuer, der Kommunalsteuer, der Lustbarkeitsabgabe und der Abgabe für das Halten von Tieren des dem Beitragsjahr zweitvorangegangenen Jahres ermittelt.
+(4) Die Gemeinden haben dem Land einen Beitrag von 50% der vom Land gemäß Abs. 1 zu tragenden Kosten zu leisten. Die von den Gemeinden zu tragenden Kosten sind durch Vorabzüge von den Ertragsanteilen der Gemeinden an den gemeinschaftlichen Bundesabgaben gemäß § 13 Abs. 3 Finanzausgleichsgesetz 2024 - FAG 2024, BGBl. I Nr. 168/2023, in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2024, vom Land einzubehalten.
+(5) Der Beitrag der Gemeinden gemäß Abs. 4 ist auf die einzelnen Gemeinden nach Maßgabe ihrer Steuerkraft aufzuteilen. Die Steuerkraft wird aus dem Gesamtaufkommen an Ertragsanteilen an den gemeinschaftlichen Bundesabgaben, der Grundsteuer, der Kommunalsteuer, der Lustbarkeitsabgabe, der Abgabe für das Halten von Tieren und an Gemeindeanteilen aus der Baulandmobilisierungsabgabe, der Windkraftabgabe und der Photovoltaikabgabe des dem Beitragsjahr zweitvorangegangenen Jahres ermittelt.
 (6) Die Gemeinden haben dem Land auf Verlangen vierteljährlich Vorschüsse in der Höhe von je einem Sechstel des zu erwartenden Beitragsanteils gegen Verrechnung im folgenden Kalenderjahr zu leisten. Die Vorschüsse sind unter Zugrundelegung der im Landesvoranschlag für Sozialunterstützung vorgesehenen Einnahmen und Ausgaben zu ermitteln.
 
 ## § 29
@@ -413,12 +420,12 @@ Die Besorgung der Angelegenheiten der Gemeinden nach diesem Gesetz fällt in der
 Alle Amtshandlungen, Eingaben, Vollmachten und sonstigen Urkunden über Rechtsgeschäfte sowie Zeugnisse in Angelegenheiten dieses Gesetzes sind von den durch Landesgesetz vorgesehenen Verwaltungsabgaben befreit.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40026186","since":"2024-04-01"} -->
+<!-- {"label":"§ 31","id":"LBG40027157","since":"2024-11-01","amended_by":"LGBl. Nr. 72/2024"} -->
 
 **7. Abschnitt**
 **Amtshilfe, Datenschutz und Strafbestimmungen**
 **§ 31**
-**Amtshilfe und Auskunftspflichten**
+**Amtshilfe und Auskunftspflicht**
 (1) Die Gerichte, die Organe des Bundes, der Länder, der Gemeinden und Gemeindeverbände, Standesamts- und Staatsbürgerschaftsverbände, die Finanzbehörden, die Träger der Sozialversicherung, der Dachverband der Sozialversicherungsträger, das Sozialministeriumservice, die Geschäftsstellen des Arbeitsmarktservice (AMS) und der Österreichische Integrationsfonds (ÖIF) haben auf Ersuchen einer Bezirksverwaltungsbehörde, der Landesregierung oder des Landesverwaltungsgerichtes zur Feststellung der Voraussetzungen und der Höhe einer Leistung der Sozialunterstützung sowie für Kostenerstattungs- und Rückersatzverfahren, sofern eine derartige Datenhaltung im Rahmen ihres gesetzlichen Wirkungsbereiches erfolgt, Amtshilfe zu leisten und die erforderlichen Auskünfte zu erteilen.
 (2) Die Auskunftserteilung hat, soweit möglich, auf elektronischem Weg zu erfolgen.
 (3) Die Landesregierung, die Bezirksverwaltungsbehörden sowie das Landesverwaltungsgericht sind zum Zweck des Abs. 1 berechtigt, eine Verknüpfungsanfrage im Sinne des § 16a Abs. 3 MeldeG nach dem Kriterium Wohnsitz durchzuführen.
@@ -441,7 +448,7 @@ Alle Amtshandlungen, Eingaben, Vollmachten und sonstigen Urkunden über Rechtsge
 - 5. Beginn und Ende des Mietverhältnisses.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40026187","since":"2024-04-01"} -->
+<!-- {"label":"§ 32","id":"LBG40027158","since":"2024-11-01","amended_by":"LGBl. Nr. 72/2024"} -->
 
 **§ 32**
 **Datenschutz**
@@ -470,14 +477,16 @@ Alle Amtshandlungen, Eingaben, Vollmachten und sonstigen Urkunden über Rechtsge
   - t) Ärztliche Zeugnisse über aktuelle oder andauernde Arbeitsunfähigkeit, wenn das gesetzliche Pensionsalter bei Antragstellung nicht erreicht ist, ärztliche Zeugnisse über Krankheit und Pflegebedürftigkeit einer zu betreuenden Person, Daten betreffend Vorliegen einer Behinderung;
   - u) anhängiges Pensionsverfahren, Art und Höhe der vom Pensionsversicherungsträger erbrachten Leistungen, Beginn und Ende des Leistungsbezuges; Grund und Höhe von einbehaltenen Leistungen;
   - v) gegebenenfalls Sprachniveau sowie die Teilnahme an angebotenen und zumutbaren Integrationsmaßnahmen, deren erfolgreichen Abschluss und gegebenenfalls Pflichtverletzungen nach § 6 Abs. 1 IntG;
-  - w) gegebenenfalls Angaben über die Aufenthaltsberechtigung, Asyl und betreffend den Grundversorgungsanspruch.
+  - w) gegebenenfalls Angaben über die Aufenthaltsberechtigung, Asyl und betreffend den Grundversorgungsanspruch;
+  - x) das bereichsspezifische Personenkennzeichen Gesellschaft und Soziales (bPK-GS), die verschlüsselten bereichsspezifischen Personenkennzeichen Zustellung (vbPK-ZU), Verwendung in der Transparenzdatenbank (vbPK-ZP-TD), Personenidentität und Bürgerrechte (vbPK-ZP), Amtliche Statistik (vbPK-AS) gemäß der Anlage zu § 3 Abs. 1 EGovernment-Bereichsabgrenzungsverordnung - E-Gov-BerAbgrV, BGBl. II Nr. 289/2004, in der Fassung der Verordnung BGBl. II Nr. 213/2013.
 - 2. von Dienstgebern der Hilfe suchenden Personen: Namen oder Firma und Adressdaten;
 - 3. von Unterkunftsgebern oder den Hausverwaltungen der Hilfe suchenden Personen: Namen oder Firma, Adressdaten, Unterkunftsdaten, Erreichbarkeitsdaten und Bankverbindungen;
 - 4. von gesetzlichen Vertretern, Bevollmächtigten und Erwachsenenvertretern: Namen, Adresse sowie Grundlage, Beginn, Ende und Umfang der Vertretungsbefugnis;
 - 5. von ersatzpflichtigen Personen: Namen, Adresse, Sozialversicherungsnummer, Bankverbindungen und Daten über Einkommens- und Vermögensverhältnisse.
 (3) Im Falle einer Datenverarbeitung nach Abs. 1 obliegt die Erfüllung von Informations-, Auskunfts-, Berichtigungs-, Löschungs- und sonstigen Pflichten nach der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021 S. 35, jedem Verantwortlichen hinsichtlich jener personenbezogenen Daten, die im Zusammenhang mit den von ihm wahrgenommenen Aufgaben verarbeitet werden. Nimmt eine betroffene Person ein Recht nach der Datenschutz-Grundverordnung gegenüber einem gemäß dem zweiten Satz unzuständigen Verantwortlichen wahr, ist sie an den zuständigen Verantwortlichen zu verweisen.
-(4) Die Verantwortlichen haben organisatorische Vorkehrungen zu treffen, die den Schutz der Geheimhaltungsinteressen der betroffenen Personen garantieren.
+(4) Die Verantwortlichen haben technische und organisatorische Vorkehrungen zu treffen, die den Schutz der Geheimhaltungsinteressen der betroffenen Personen garantieren. Als solche sind insbesondere der Schutz der Daten vor unbefugtem Zugriff vorzusehen.
 (5) Eine Übermittlung von personenbezogenen Daten an Organe des Bundes, der Länder, der Gemeinden und Gemeindeverbände sowie an die Träger der Sozialversicherung, den Dachverband der Sozialversicherungsträger die Geschäftsstellen des AMS und dem ÖIF ist, wenn nicht weitergehende Übermittlungsmöglichkeiten gesetzlich vorgesehen sind, nur zulässig, soweit diese zur Wahrnehmung der den Empfängern gesetzlich übertragenen Aufgaben benötigt werden.
+(6) Zum Zweck der Zurverfügungstellung von Daten für die Erstellung einer bundesweiten Gesamtstatistik über Leistungen der Sozialhilfe dürfen von der Landesregierung und den Bezirksverwaltungsbehörden die in der Anlage zum Sozialhilfe-Statistikgesetz, BGBl. I Nr. 41/2019, in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2022, angeführten Daten verarbeitet und an die Bundesanstalt Statistik Österreich übermittelt werden.
 
 ## § 33
 <!-- {"label":"§ 33","id":"LBG40026188","since":"2024-04-01"} -->
@@ -511,22 +520,25 @@ Die Behörde hat die tatsächlichen Einkommens- und Vermögensverhältnisse von 
 Soweit dieses Gesetz keine abweichenden Bestimmungen enthält, finden auf das Verfahren über die Gewährung von Leistungen der Sozialunterstützung die Bestimmungen des AVG Anwendung.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40026191","since":"2024-04-01"} -->
+<!-- {"label":"§ 36","id":"LBG40027159","since":"2024-11-01","amended_by":"LGBl. Nr. 72/2024"} -->
 
 **§ 36**
 **Verweise**
 (1) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in nachstehender Fassung zu verstehen:
-- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023 und der Kundmachung BGBl. I Nr. 124/2023;
-- 2. Arbeitslosenversicherungsgesetz 1977 - AlVG, BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2023;
-- 3. Bundespflegegeldgesetz - BPGG, BGBl. Nr. 110/1993 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2023;
+- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2024;
+- 2. Arbeitslosenversicherungsgesetz 1977 - AlVG, BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2024;
+- 3. Bundespflegegeldgesetz - BPGG, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2024;
 - 4. Bundesbehindertengesetz - BBG, BGBl. Nr. 283/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 185/2022;
-- 5. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2023;
-- 6. Familienlastenausgleichsgesetz 1967 - FLAG, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2023;
-- 7. Meldegesetz 1991 - MeldeG, BGBl. Nr. 9/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2023;
+- 5. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2024;
+- 6. Familienlastenausgleichsgesetz 1967 - FLAG, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2024;
+- 7. Meldegesetz 1991 - MeldeG, BGBl. Nr. 9/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 160/2023;
 - 8. Integrationsgesetz - IntG, BGBl. I Nr. 68/2017, in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2022;
-- 9. Niederlassungs- und Aufenthaltsgesetz - NAG, BGBl. I Nr. 100/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 221/2022;
+- 9. Niederlassungs- und Aufenthaltsgesetz - NAG, BGBl. I Nr. 100/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2024;
 - 10. Strafvollzugsgesetz - StVG, BGBl. Nr. 144/1969, in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022;
-- 11. Finanzausgleichsgesetz 2017 - FAG 2017, BGBl. I Nr. 116/2016, in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2023.
+- 11. Finanzausgleichsgesetz 2024 - FAG 2024, BGBl. I Nr. 168/2023, in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2024;
+- 12. Sozialhilfe-Statistikgesetz, BGBl. I Nr. 41/2019, in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2022;
+- 13. Bauern-Sozialversicherungsgesetz - BSVG, BGBl. Nr. 559/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2024;
+- 14. Beamten-Kranken- und Unfallversicherungsgesetz - B-KUVG, BGBl. Nr. 200/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2024.
 (2) Verweise in diesem Gesetz auf landesrechtliche Regelungen sind - sofern keine besonderen Anordnungen getroffen wurden - als Verweise auf die jeweils geltende Fassung zu verstehen.
 
 ## § 37
@@ -554,10 +566,11 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Union umgesetzt
 (6) Privatrechtliche Vereinbarungen über die Zuerkennung von Leistungen der bedarfsorientierten Mindestsicherung, die auf Grund des Bgld. MSG, LGBl. Nr. 76/2010, in der jeweils geltenden Fassung des Gesetzes, getroffen wurden, treten mit Inkrafttreten dieses Gesetzes außer Kraft.
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40026194","since":"2024-04-01"} -->
+<!-- {"label":"§ 39","id":"LBG40027160","since":"2024-11-01","amended_by":"LGBl. Nr. 72/2024"} -->
 
 **§ 39**
 **Inkrafttreten, Außerkrafttreten**
 (1) Dieses Gesetz tritt mit 1. April 2024 in Kraft.
 (2) Mit Inkrafttreten dieses Gesetzes tritt das Burgenländische Mindestsicherungsgesetz - Bgld. MSG, LGBl. Nr. 76/2010, in der Fassung des Gesetzes LGBl. Nr. 40/2018 und der Kundmachung LGBl. Nr. 82/2018, außer Kraft.
 (3) Verordnungen auf Grund dieses Gesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen auch rückwirkend, frühestens jedoch mit 1. April 2024 in Kraft gesetzt werden.
+(4) § 3 Abs. 8, §§ 4, 6 Abs. 3 und 5, § 8 Abs. 2, § 10 Abs. 4 und 5, § 12 Abs. 1, § 13 Abs. 3a, § 28 Abs. 4 und 5, die Überschrift zu § 31, § 32 Abs. 2, 4 und 6 sowie § 36 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 72/2024 treten mit 1. November 2024 in Kraft.
