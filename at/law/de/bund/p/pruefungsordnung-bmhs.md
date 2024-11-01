@@ -321,6 +321,8 @@ und regelt die Durchführung der abschließenden Prüfung.
 ## § 32b
 <!-- {"label":"§ 32b","id":"NOR40266145","since":"2024-11-01","amended_by":"BGBl. II Nr. 465/2020"} -->
 
+**3a. Unterabschnitt**
+**Abschlussprüfung an den Meisterschulen für Damenkleidermacher/innen und Herrenkleidermacher/innen**
 **Klausurprüfung**
 § 32b. Die Klausurprüfung umfasst eine Klausurarbeit im Prüfungsgebiet „Projekt – Werkstätte und Fertigungstechnik“ (1500 Minuten, praktisch).
 
@@ -480,6 +482,8 @@ und regelt die Durchführung der abschließenden Prüfung.
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40266146","since":"2024-11-01","amended_by":"BGBl. II Nr. 160/2015"} -->
 
+**5. Unterabschnitt**
+**Abschlussprüfung an der Fachschule für Mode**
 **Klausurprüfung**
 § 37. (1) Die Klausurprüfung umfasst
 - 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ (180 Minuten, schriftlich) und
@@ -624,6 +628,8 @@ Die Wahl des Pflichtgegenstandes gemäß Z 1 bis 3 obliegt der Prüfungskandidat
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40266147","since":"2024-11-01","amended_by":"BGBl. II Nr. 160/2015"} -->
 
+**8. Unterabschnitt**
+**Abschlussprüfung an der Tourismusfachschule**
 **Klausurprüfung**
 § 47. Die Klausurprüfung umfasst
 - 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ (180 Minuten, schriftlich) und
@@ -651,6 +657,8 @@ Die Wahl des Pflichtgegenstandes gemäß Z 1 bis 3 obliegt der Prüfungskandidat
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40266148","since":"2024-11-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
+**9. Unterabschnitt**
+**Abschlussprüfung an der Hotelfachschule**
 **Klausurprüfung**
 § 50. (1) Die Klausurprüfung umfasst
 - 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ (180 Minuten, schriftlich) und
@@ -1106,6 +1114,8 @@ wobei die zur Klausurarbeit gemäß § 57 Abs. 1 Z 2 lit. a oder zur mündlichen
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40266149","since":"2024-11-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
+**13. Unterabschnitt Abschlussprüfung an der dreijährigen Fachschule für wirtschaftliche Berufe**
+**(einschließlich der dreijährigen Fachschule für Hörbeeinträchtigte)**
 **Klausurprüfung**
 § 63. (1) Die Klausurprüfung umfasst
 - 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ (180 Minuten, schriftlich),
@@ -1135,6 +1145,8 @@ wobei die zur Klausurarbeit gemäß § 57 Abs. 1 Z 2 lit. a oder zur mündlichen
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40266150","since":"2024-11-01","amended_by":"BGBl. II Nr. 160/2015"} -->
 
+**14. Unterabschnitt**
+**Abschlussprüfung an der Fachschule für Sozialberufe**
 **Klausurprüfung**
 § 66. Die Klausurprüfung umfasst
 - 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ (180 Minuten, schriftlich) und
@@ -1214,6 +1226,8 @@ wobei die zur Klausurarbeit gemäß § 57 Abs. 1 Z 2 lit. a oder zur mündlichen
 ## § 67f
 <!-- {"label":"§ 67f","id":"NOR40266151","since":"2024-11-01","amended_by":"BGBl. II Nr. 150/2023"} -->
 
+**14b. Unterabschnitt**
+**Abschlussprüfung an der Fachschule für Sozialberufe mit Pflegevorbereitung**
 **Klausurprüfung**
 § 67f. Die Klausurprüfung umfasst
 - 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ (180 Minuten, schriftlich) und
@@ -1591,6 +1605,8 @@ An der Zweisprachigen Bundeshandelsakademie umfasst die Klausurprüfung abweiche
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40266152","since":"2024-11-01","amended_by":"BGBl. II Nr. 160/2015"} -->
 
+**16. Unterabschnitt**
+**Abschlussprüfung an der Handelsschule**
 **Klausurprüfung**
 § 72. (1) Die Klausurprüfung umfasst
 - 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ (180 Minuten, schriftlich) und
@@ -1913,6 +1929,8 @@ An der Zweisprachigen Bundeshandelsakademie umfasst die Klausurprüfung abweiche
 ## § 88b
 <!-- {"label":"§ 88b","id":"NOR40266153","since":"2024-11-01","amended_by":"BGBl. II Nr. 465/2020"} -->
 
+**21a. Unterabschnitt**
+**Abschlussprüfung an der Fachschule für pädagogische Assistenzberufe**
 **Klausurprüfung**
 § 88b. Die Klausurprüfung umfasst
 - 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch (einschließlich Kinder- und Jugendliteratur, Bildungssprache)“ (180 Minuten, schriftlich) und
