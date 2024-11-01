@@ -274,6 +274,8 @@ und regelt die Durchführung der abschließenden Prüfung.
 ## § 24b
 <!-- {"label":"§ 24b","id":"NOR40266155","since":"2024-11-01","amended_by":"BGBl. II Nr. 465/2020"} -->
 
+**1a. Unterabschnitt**
+**Abschlussprüfung an den Meisterschulen für Berufstätige für Damenkleidermacher/innen und Herrenkleidermacher/innen**
 **Klausurprüfung**
 § 24b. Die Klausurprüfung umfasst eine Klausurarbeit im Prüfungsgebiet „Projekt – Werkstätte und Fertigungstechnik“ (1500 Minuten, praktisch).
 
@@ -813,6 +815,8 @@ Wurde schulautonom kein Ausbildungsschwerpunkt gewählt, umfasst die Diplomarbei
 ## § 45h
 <!-- {"label":"§ 45h","id":"NOR40266156","since":"2024-11-01","amended_by":"BGBl. II Nr. 1/2022"} -->
 
+**8c. Unterabschnitt**
+**Abschlussprüfung an der Handelsschule für Berufstätige**
 **Klausurprüfung**
 § 45h. (1) Die Klausurprüfung umfasst
 - 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ (180 Minuten, schriftlich) und
