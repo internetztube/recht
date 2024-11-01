@@ -21,39 +21,40 @@ language_status: "official"
 § 1. Diese Verordnung gilt für die öffentlichen und mit Öffentlichkeitsrecht ausgestatteten allgemein bildenden höheren Schulen (einschließlich der Sonderformen, ausgenommen die als Sonderformen für Berufstätige geführten Schulen) und regelt die Durchführung der Reifeprüfung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40243963","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40266113","since":"2024-11-01","amended_by":"BGBl. II Nr. 297/2024"} -->
 
 **Formen und Umfang der Reifeprüfung**
 § 2. (1) Die Reifeprüfung besteht am Realgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung, am Oberstufenrealgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung sowie am Werkschulheim aus einer Vorprüfung und einer Hauptprüfung, an den übrigen Formen aus einer Hauptprüfung.
 (2) Die Vorprüfung besteht aus mündlichen, praktischen oder mündlichen und praktischen Prüfungen.
 (3) Die Hauptprüfung besteht aus
-- 1. einer vorwissenschaftlichen Arbeit (einschließlich deren Präsentation und Diskussion),
+- 1. einer abschließenden Arbeit auf vorwissenschaftlichem Niveau (einschließlich deren Präsentation und Diskussion) mit Abschlusscharakter insbesondere in Form einer forschenden, gestalterischen oder künstlerischen Arbeit,
 - 2. einer Klausurprüfung, bestehend aus Klausurarbeiten sowie allenfalls mündlichen Kompensationsprüfungen, und
 - 3. einer mündlichen Prüfung, bestehend aus mündlichen Teilprüfungen.
 Nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten sind drei Klausurarbeiten und drei mündliche Teilprüfungen oder vier Klausurarbeiten und zwei mündliche Teilprüfungen abzulegen.
+(3a) Anstelle der abschließenden Arbeit gemäß Abs. 3 Z 1 kann die Schülerin oder der Schüler eine weitere Klausurarbeit aus den in § 12 Abs. 2 genannten Prüfungsgebieten oder eine weitere mündliche Teilprüfung aus den in § 27 Abs. 1 genannten Prüfungsgebieten ablegen. Eine Schülerin oder ein Schüler, die oder der anstelle der abschließenden Arbeit eine weitere Klausurarbeit oder eine weitere mündliche Teilprüfung ablegen möchte, hat dies in der vorletzten Schulstufe bis spätestens 15. Jänner der Schulleitung schriftlich bekannt zu geben. Schülerinnen und Schüler, denen zum Zeitpunkt für die Bekanntgabe keine Schülereigenschaft zukam, haben anstelle der abschließenden Arbeit jedenfalls eine weitere Klausurarbeit oder eine weitere mündliche Teilprüfung abzulegen.
 (4) Auf Zusatzprüfungen gemäß § 41 des Schulunterrichtsgesetzes (SchUG) sind die Bestimmungen des 3. Abschnittes über die Klausurprüfung und die mündliche Prüfung anzuwenden.
 (5) Die Schulleiterin oder der Schulleiter hat bei der Wahl der Themen und der Prüfungsgebiete sicherzustellen, dass zumindest entweder
-- 1. das für die vorwissenschaftliche Arbeit gewählte Thema oder
+- 1. das für die abschließende Arbeit gewählte Thema oder
 - 2. das Prüfungsgebiet einer allenfalls gewählten vierten schriftlichen Klausurarbeit gemäß § 12 Abs. 2 oder
 - 3. ein Prüfungsgebiet der mündlichen Prüfung
-an Sonderformen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung und am Werkschulheim dem Schwerpunkt der betreffenden Sonderform und an den übrigen Formen dem lehrplanmäßigen schulautonomen Schwerpunkt zuzuordnen ist.
+an Sonderformen unter besonderer Berücksichtigung der musischen, der sportlichen oder der englischsprachigen Ausbildung und am Werkschulheim dem Schwerpunkt der betreffenden Sonderform und an den übrigen Formen dem lehrplanmäßigen schulautonomen Schwerpunkt zuzuordnen ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40180964","since":"2016-05-12","amended_by":"BGBl. II Nr. 107/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40266114","since":"2024-11-01","amended_by":"BGBl. II Nr. 297/2024"} -->
 
 **Prüfungsgebiete**
-§ 3. (1) Die vorwissenschaftliche Arbeit umfasst ein dem Bildungsziel der allgemein bildenden höheren Schule entsprechendes Thema. Im Übrigen umfasst ein Prüfungsgebiet den gesamten Lehrstoff der Oberstufe des gleichnamigen (schulautonomen) Unterrichtsgegenstandes, soweit in den folgenden Bestimmungen nicht anderes bestimmt wird.
+§ 3. (1) Die abschließende Arbeit umfasst ein dem Bildungsziel der allgemein bildenden höheren Schule entsprechendes Thema. Im Übrigen umfasst ein Prüfungsgebiet den gesamten Lehrstoff der Oberstufe des gleichnamigen (schulautonomen) Unterrichtsgegenstandes, soweit in den folgenden Bestimmungen nicht anderes bestimmt wird.
 (1a) Sofern bei Prüfungsgebieten auf lehrplanmäßig besuchte Schuljahre abgestellt wird, ist eine von diesen schulautonom abweichende Aufteilung der Gesamtwochenstunden mitumfasst.
 (1b) Wenn bei Wahlpflichtgegenständen zwischen eigenständigen Wahlpflichtgegenständen und solchen zur Vertiefung und Erweiterung besuchter Pflichtgegenstände unterschieden wird, dann sind
-- 1. unter eigenständigen Wahlpflichtgegenständen die unter sublit. aa der Anlage A vierter Teil Z 2 lit. a der Verordnung über die Lehrpläne der allgemeinbildenden höheren Schulen, BGBl. Nr. 88/1985 in der jeweils geltenden Fassung, genannten Wahlpflichtgegenstände und
-- 2. unter denen zur Vertiefung und Erweiterung besuchter Pflichtgegenstände die unter sublit. bb der Anlage A vierter Teil Z 2 lit. a der Verordnung über die Lehrpläne der allgemeinbildenden höheren Schulen genannten Wahlpflichtgegenstände
+- 1. unter eigenständigen Wahlpflichtgegenständen die unter sublit. aa im das Gymnasium, Realgymnasium und Wirtschaftskundliche Realgymnasium betreffenden Abschnitt der Anlage A sechster Teil Z 2 lit. a der Verordnung über die Lehrpläne der allgemeinbildenden höheren Schulen, BGBl. Nr. 88/1985 in der jeweils geltenden Fassung, genannten Wahlpflichtgegenstände und
+- 2. unter denen zur Vertiefung und Erweiterung besuchter Pflichtgegenstände die unter sublit. bb im das Gymnasium, Realgymnasium und Wirtschaftskundliche Realgymnasium betreffenden Abschnitt der Anlage A sechster Teil Z 2 lit. a der Verordnung über die Lehrpläne der allgemeinbildenden höheren Schulen genannten Wahlpflichtgegenstände
 zu verstehen.
-(2) Wenn in allen Schulstufen der Oberstufe eine andere als die deutsche Sprache statt oder neben dieser als Unterrichtssprache vorgesehen war, so ist die Reifeprüfung – ausgenommen in den sprachlichen Prüfungsgebieten und im Prüfungsgebiet „Mathematik“ (standardisiert) – in dieser Sprache statt der deutschen Sprache bzw. in beiden Unterrichtssprachen im annähernd gleichen Umfang abzuhalten. In diesen Fällen sind die Aufgabenstellungen in beiden Sprachen abzufassen. Am Bundesgymnasium und Bundesrealgymnasium für Slowenen sind im Prüfungsgebiet „Mathematik“ (standardisiert) die Aufgabenstellungen in slowenischer und in deutscher Sprache abzufassen.
+(2) Wenn in allen Schulstufen der Oberstufe eine andere als die deutsche Sprache statt oder neben dieser als Unterrichtssprache vorgesehen war, so ist die Reifeprüfung – ausgenommen in den sprachlichen Prüfungsgebieten und im Prüfungsgebiet „Mathematik“ (standardisiert) – in dieser Sprache statt der deutschen Sprache bzw. in beiden Unterrichtssprachen im annähernd gleichen Umfang abzuhalten. In diesen Fällen sind die Aufgabenstellungen in beiden Sprachen abzufassen. Am Bundesgymnasium und Bundesrealgymnasium für Slowenen sind im Prüfungsgebiet „Mathematik“ (standardisiert) die Aufgabenstellungen in slowenischer und in deutscher Sprache abzufassen. An allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der englischsprachigen Ausbildung sind im Prüfungsgebiet „Mathematik“ (standardisiert) die Aufgabenstellungen in deutscher und englischer Sprache abzufassen.
 (3) Auf Antrag der Prüfungskandidatin oder des Prüfungskandidaten entfällt die Ablegung der Reifeprüfung in einzelnen Prüfungsgebieten, wenn diese im Rahmen der Berufsreifeprüfung erfolgreich absolviert worden sind und die Schulleiterin oder der Schulleiter die Gleichwertigkeit der Prüfung feststellt.
 (4) Im Falle einer Beeinträchtigung durch eine Körper- oder Sinnesbehinderung, die geeignet ist, das Prüfungsergebnis zu beeinflussen, sind durch die Vorsitzende oder den Vorsitzenden Vorkehrungen im organisatorischen Ablauf und in der Durchführung der Reifeprüfung festzulegen, die ohne Änderung des Anforderungsniveaus eine nach Möglichkeit barrierefreie Ablegung der Prüfung durch die betreffende Prüfungskandidatin oder den betreffenden Prüfungskandidaten ermöglichen. Die Schulleiterin oder der Schulleiter hat die erforderlichen Veranlassungen zu treffen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40243964","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
+<!-- {"label":"§ 4","id":"NOR40266115","since":"2024-11-01","amended_by":"BGBl. II Nr. 297/2024"} -->
 
 **2. Abschnitt**
 **Vorprüfung**
@@ -61,12 +62,12 @@ zu verstehen.
 § 4. (1) Am Realgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung und am Oberstufenrealgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung haben die Vorprüfungen beim erstmaligen Antreten je nach dem sportlichen Schwerpunkt innerhalb der letzten zehn Wochen der vorletzten Schulstufe oder innerhalb des ersten Semesters der letzten Schulstufe stattzufinden. Wiederholungen haben je nach dem sportlichen Schwerpunkt innerhalb des Wintersemesters und innerhalb der letzten 15 Wochen des Unterrichtsjahres stattzufinden. Die konkreten Prüfungstermine, einschließlich jener für Wiederholungen, sind durch die zuständige Schulbehörde unter Bedachtnahme auf die inhaltliche Ausrichtung festzulegen und vier Wochen vor der Prüfung kundzumachen. Im Falle der Zulassung auf Antrag ist dieser bis spätestens zwei Wochen vor dem Prüfungstermin bei der Schulleiterin oder beim Schulleiter einzubringen.
 (2) Am Werkschulheim hat die Vorprüfung beim erstmaligen Antreten
 - 1. hinsichtlich der praktischen Prüfungen gemäß § 5 Abs. 2 Z 1 bis 3 innerhalb der letzten fünf Wochen der 8. Klasse und
-- 2. hinsichtlich der mündlichen (Teil)Prüfungen gemäß § 5 Abs. 2 Z 1 bis 3 innerhalb der ersten beiden Unterrichtswochen der 9. Klasse
+- 2. hinsichtlich der mündlichen (Teil)Prüfungen gemäß § 5 Abs. 2 Z 1 bis 3 innerhalb der letzten fünf Wochen der 8. Klasse oder innerhalb der ersten beiden Unterrichtswochen der 9. Klasse
 stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Wintersemesters und innerhalb der letzten fünf Wochen des Unterrichtsjahres stattzufinden. Abs. 1 vorletzter und letzter Satz ist anzuwenden.
 (3) Im Falle der Verhinderung an der Ablegung einer Teilprüfung darf die betreffende Teilprüfung nach Möglichkeit im selben Prüfungstermin, sonst in dem auf den Wegfall des Verhinderungsgrundes nächstfolgenden Prüfungstermin mit neuer Aufgabenstellung abgelegt werden. Im Falle einer dauerhaften körperlichen Beeinträchtigung, die einer erfolgreichen Ablegung einer Teilprüfung der Vorprüfung gemäß Abs. 1 auch unter Bedachtnahme auf § 3 Abs. 4 entgegensteht, entfällt die betreffende Teilprüfung ersatzlos.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40243965","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
+<!-- {"label":"§ 5","id":"NOR40266116","since":"2024-11-01","amended_by":"BGBl. II Nr. 297/2024"} -->
 
 **Prüfungsgebiete der Vorprüfung**
 § 5. (1) Die Vorprüfung umfasst am Realgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung und am Oberstufenrealgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung je nach den an der betreffenden Schule eingerichteten lehrplanmäßigen Bewegungsbereichen vier praktische Teilprüfungen im Prüfungsgebiet „Bewegung und Sport, Bewegungsbereiche …“ (mit einem auf die gewählten Bewegungsbereiche hinweisenden Zusatz).
@@ -85,52 +86,79 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
   - a) eine praktische Prüfung im Prüfungsgebiet „Werkstätte und Produktionstechnik“ und
   - b) eine mündliche Prüfung im Prüfungsgebiet „Fachkunde (Werkzeug-, Material- und Stilkunde)“ und
   - c) eine praktische Prüfung und eine mündliche Teilprüfung im Prüfungsgebiet „Fachzeichnen und Konstruktionslehre“ und
-  - d) eine mündliche Prüfung im Prüfungsgebiet „Betriebswirtschaftslehre“.
+  - d) eine mündliche Prüfung im Prüfungsgebiet „Betriebswirtschaftslehre“,
+- 4. in der Handwerksausbildung „Tischlerei“
+  - a) eine praktische Prüfung im Prüfungsgebiet „Fachpraxis“ und
+  - b) eine mündliche Prüfung im Prüfungsgebiet „Fachkunde“ und
+  - c) eine praktische Prüfung und eine mündliche Teilprüfung im Prüfungsgebiet „Fachzeichnen“ und
+  - d) eine mündliche Prüfung im Prüfungsgebiet „Betriebswirtschaftslehre“,
+- 5. in der Handwerksausbildung „Gold- und Silberschmied/in und Juwelier/in“
+  - a) eine praktische Prüfung im Prüfungsgebiet „Werkstätte“ und
+  - b) eine mündliche Prüfung im Prüfungsgebiet „Fachkunde“ und
+  - c) eine praktische Prüfung und eine mündliche Teilprüfung im Prüfungsgebiet „Fachzeichnen“ und
+  - d) eine mündliche Prüfung im Prüfungsgebiet „Betriebswirtschaftslehre“,
+- 6. in der Handwerksausbildung „Metalltechnik mit Spezialmodul“
+  - a) eine praktische Prüfung im Prüfungsgebiet „Werkstätte“ und
+  - b) eine mündliche Prüfung im Prüfungsgebiet „Technologie“ und
+  - c) eine praktische Prüfung und eine mündliche Teilprüfung im Prüfungsgebiet „Laboratoriumsübungen“ und
+  - d) eine mündliche Prüfung im Prüfungsgebiet „Technische Dokumentation“,
+- 7. in der Handwerksausbildung „Mechatronik mit Spezialmodul“
+  - a) eine praktische Prüfung im Prüfungsgebiet „Werkstätte“ und
+  - b) eine mündliche Prüfung im Prüfungsgebiet „Technologie“ und
+  - c) eine praktische Prüfung und eine mündliche Teilprüfung im Prüfungsgebiet „Laboratoriumsübungen“ und
+  - d) eine mündliche Prüfung im Prüfungsgebiet „Technische Dokumentation“.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40243966","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
+<!-- {"label":"§ 6","id":"NOR40266117","since":"2024-11-01","amended_by":"BGBl. II Nr. 297/2024"} -->
 
 **Durchführung der Vorprüfung**
 § 6. (1) Die Schulleiterin oder der Schulleiter hat die für die ordnungsgemäße Durchführung der Vorprüfung notwendigen Vorkehrungen zu treffen. Über den Verlauf der Vorprüfung ist ein Prüfungsprotokoll zu führen.
 (2) Am Realgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung und am Oberstufenrealgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung haben die Prüfungskandidatinnen und Prüfungskandidaten spätestens zwei Wochen vor der Prüfung bekannt zu geben, welche Bewegungsbereiche sie für das Prüfungsgebiet gemäß § 5 Abs. 1 gewählt haben.
-(3) Am Werkschulheim hat die praktische Prüfung gemäß § 5 Abs. 2 Z 1 bis 3 jeweils lit. c von einer im betreffenden Pflichtgegenstand im Rahmen des Unterrichts der 8. Klasse sowie als Hausarbeit angefertigten Arbeit auszugehen. Die Arbeitszeit hat 60 bis 80 Stunden zu betragen.
-(4) Die mündlichen (Teil)Prüfungen gemäß § 5 Abs. 2 Z 1 bis 3 haben jeweils mindestens fünf und höchstens 15 Minuten zu dauern.
+(3) Am Werkschulheim hat die praktische Prüfung gemäß § 5 Abs. 2 Z 1 bis 7 jeweils lit. c von einer im betreffenden Pflichtgegenstand im Rahmen des Unterrichts der 8. Klasse sowie als Hausarbeit angefertigten Arbeit auszugehen. Die Arbeitszeit hat 60 bis 80 Stunden zu betragen.
+(4) Die mündlichen (Teil)Prüfungen gemäß § 5 Abs. 2 Z 1 bis 7 haben jeweils mindestens fünf und höchstens 15 Minuten zu dauern.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40139963","since":"2012-09-01"} -->
+<!-- {"label":"§ 7","id":"NOR40266118","since":"2024-11-01","amended_by":"BGBl. II Nr. 297/2024"} -->
 
 **3. Abschnitt**
 **Hauptprüfung**
 **1. Unterabschnitt**
-**Vorwissenschaftliche Arbeit**
+**abschließende Arbeit (Anm. 1)**
 **Prüfungsgebiet**
-§ 7. Die vorwissenschaftliche Arbeit besteht aus einer auf vorwissenschaftlichem Niveau zu erstellenden schriftlichen Arbeit über ein Thema gemäß § 3 einschließlich deren Präsentation und Diskussion.
+§ 7. (1) Die abschließende Arbeit besteht entweder aus
+- 1. einer schriftlichen Arbeit, bei der Arbeitstechniken und Methoden zur Anwendung kommen, die über eine bloße Reproduktion hinausgehen, einschließlich der Präsentation und Diskussion der schriftlichen Arbeit vor der Prüfungskommission oder
+- 2. dem Ergebnis eines Prozesses und der schriftlichen Dokumentation dieses Prozesses einschließlich deren Präsentation und Diskussion vor der Prüfungskommission.
+(2) Dem Ergebnis gemäß Abs. 1 Z 2 hat ein forschender, gestalterischer oder künstlerischer Prozess zugrunde zu liegen. Die Prozesse können miteinander kombiniert werden.
+(___________________
+Anm. 1: Die Novellierungsanordnung Art. 1 Z 1 der Novelle BGBl. II Nr. 297/2024 lautet: „Im Inhaltsverzeichnis ... und in der Überschrift des 1. Unterabschnittes des 3. Abschnittes wird das Wort „vorwissenschaftliche“ jeweils durch das Wort „abschließende“ ersetzt.“. Das zu ersetzende Wort lautet jedoch „Vorwissenschaftliche“. Die Anordnung wurde sinngemäß durchgeführt.)
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40214167","since":"2019-09-01","amended_by":"BGBl. II Nr. 107/2019"} -->
+<!-- {"label":"§ 8","id":"NOR40266119","since":"2024-11-01","amended_by":"BGBl. II Nr. 297/2024"} -->
 
-**Themenfestlegung, Inhalt und Umfang der vorwissenschaftlichen Arbeit**
-§ 8. (1) Die Themenfestlegung hat im Einvernehmen zwischen der Betreuerin oder dem Betreuer der vorwissenschaftlichen Arbeit und der Prüfungskandidatin oder dem Prüfungskandidaten im ersten Semester der vorletzten Schulstufe zu erfolgen. Eine Lehrerin oder ein Lehrer hat grundsätzlich bis zu drei, höchstens jedoch fünf vorwissenschaftliche Arbeiten pro Reifeprüfungsjahrgang und nur solche vorwissenschaftliche Arbeiten zu betreuen, hinsichtlich derer sie oder er über die erforderliche berufliche oder außerberufliche (informelle) Sach- und Fachkompetenz verfügt. Bei der Themenfestlegung ist zu beachten, dass neben umfangreichen Fachkenntnissen auch vorwissenschaftliche Arbeitsweisen unter Beweis gestellt werden sollen. Dafür ist erforderlich, dass unterschiedliche Informationsquellen unter sachgerechter Nutzung sowie der Einsatz neuer Medien und geeigneter Lern- und Arbeitstechniken zielführende Aufschlüsse über den Themenbereich zulassen. Zusammenhängende Sachverhalte sollen selbstständig mit geeigneten Methoden erfasst und unter Zugrundelegung logischer Denkweisen sinnvoll hinterfragt und kritisch problematisiert werden können. Sowohl die schriftliche Arbeit als auch die Präsentation und Diskussion sollen Gelegenheit geben, neben klarer Begriffsbildung auf hohem Niveau differenziertes Ausdrucksvermögen, umfangreiche Kenntnisse, Methodik, Selbstständigkeit sowie Kommunikations- und Diskursfähigkeit unter Beweis zu stellen.
+**Themenfestlegung, Inhalt und Umfang der abschließenden Arbeit**
+§ 8. (1) Die Themenfestlegung hat im Einvernehmen zwischen der Betreuerin oder dem Betreuer der vorwissenschaftlichen Arbeit und der Prüfungskandidatin oder dem Prüfungskandidaten im ersten Semester der vorletzten Schulstufe zu erfolgen. Eine Lehrperson hat grundsätzlich bis zu drei, höchstens jedoch fünf abschließende Arbeiten pro Reifeprüfungsjahrgang und nur solche abschließenden Arbeiten zu betreuen, hinsichtlich derer sie über die erforderliche berufliche oder außerberufliche (informelle) Sach- und Fachkompetenz verfügt. Bei der Themenfestlegung ist zu beachten, dass neben umfangreichen Fachkompetenzen auch eine sichere Anwendung von Arbeitstechniken und Methoden unter Beweis gestellt werden sollen. Dafür ist erforderlich, dass unterschiedliche Informationsquellen unter sachgerechter Nutzung sowie der Einsatz neuer Medien und geeigneter Lern- und Arbeitstechniken zielführende Aufschlüsse über den Themenbereich zulassen. Zusammenhängende Sachverhalte sollen selbstständig mit geeigneten Methoden erfasst und unter Zugrundelegung logischer Denkweisen sinnvoll hinterfragt und kritisch problematisiert werden können. Sowohl die abschließende Arbeit als auch die Präsentation und Diskussion sollen Gelegenheit geben, neben klarer Begriffsbildung auf hohem Niveau differenziertes Ausdrucksvermögen, umfangreiche Kenntnisse, Fähigkeiten, Methodik, Selbstständigkeit sowie Kommunikations- und Diskursfähigkeit unter Beweis zu stellen.
+(1a) Eine forschende Arbeit kann eine schriftliche Arbeit unter Beschreibung der angewandten Methoden und Reflexion der Ergebnisse oder das Ergebnis eines forschenden Prozesses unter Nutzung von medialen Formaten sein. Bei gestalterischen oder künstlerischen Arbeiten sollen erworbene Fertigkeiten, Gestaltungsmittel und Techniken angewendet sowie Kreativität gezeigt werden.
 (2) Das festgelegte Thema sowie der im Zuge der Themenfindung vereinbarte Erwartungshorizont ist der Schulleiterin oder dem Schulleiter bis Ende März der vorletzten Schulstufe zur Zustimmung vorzulegen. Die Schulleiterin oder der Schulleiter hat bis Ende April der vorletzten Schulstufe die Zustimmung zu erteilen oder unter gleichzeitiger Setzung einer Nachfrist die Vorlage eines neuen Themas zu verlangen.
-(3) Im Falle der Nichtbeurteilung oder der negativen Beurteilung des Prüfungsgebietes „vorwissenschaftliche Arbeit“ durch die Prüfungskommission ist innerhalb von längstens vier Wochen ein neues Thema im Sinne des Abs. 1 festzulegen. Die Schulleiterin oder der Schulleiter hat dem Thema innerhalb von zwei Wochen zuzustimmen oder unter Setzung einer Nachfrist die Vorlage eines neuen Themas zu verlangen.
-(4) Die schriftliche Arbeit hat einen Umfang von höchstens zirka 60 000 Zeichen (inklusive Leerzeichen, Quellenbelegen im Text und Fußnoten), ausgenommen Vorwort, Inhalts-, Literatur- und Abkürzungsverzeichnis, zu umfassen. Sie kann im Einvernehmen mit der Betreuerin oder dem Betreuer auch in einer von der Prüfungskandidatin oder vom Prüfungskandidaten besuchten lebenden Fremdsprache abgefasst werden.
-(5) Im Rahmen der schriftlichen Arbeit ist ein Abstract im Umfang von zirka 1 000 bis 1 500 Zeichen, inklusive Leerzeichen, zu erstellen, in welchem das Thema, die Problemformulierung und die wesentlichen Ergebnisse schlüssig darzulegen sind. Der Abstract ist in deutscher oder englischer Sprache abzufassen.
-(6) Wurde die schriftliche Arbeit in einer lebenden Fremdsprache abgefasst (Abs. 4 letzter Satz), so kann die Präsentation und Diskussion auf Wunsch des Prüfungskandidaten oder der Prüfungskandidatin und mit Zustimmung aller Kommissionsmitglieder in dieser Fremdsprache abgehalten werden.
+(3) Im Falle der Nichtbeurteilung oder der negativen Beurteilung des Prüfungsgebietes „abschließende Arbeit“ durch die Prüfungskommission hat eine neue Themenfestlegung gemäß Abs. 1 zu erfolgen. Die Schulleitung hat dem Thema innerhalb von zwei Wochen ab Vorlage zuzustimmen oder unter Setzung einer Nachfrist die Vorlage eines neuen Themas zu verlangen.
+(4) Die schriftliche Arbeit bzw. die Dokumentation gemäß § 7 Abs. 1 Z 2 hat jedenfalls ein Titelblatt, ein Abstract, ein Inhaltsverzeichnis, eine Einleitung, einen Hauptteil, ein Schlusskapitel und ein Literatur- und Quellenverzeichnis zu enthalten.
+(5) Im Rahmen der abschließenden Arbeit ist ein Abstract im Umfang von zirka 1 000 bis 1 500 Zeichen, inklusive Leerzeichen, zu erstellen, in welchem das Thema, die Problemformulierung und die wesentlichen Ergebnisse schlüssig darzulegen sind. Der Abstract ist in deutscher oder englischer Sprache abzufassen. Findet Abs. 6 Anwendung, ist der Abstract zusätzlich in dieser Sprache abzufassen.
+(6) Die abschließende Arbeit kann im Einvernehmen mit der Betreuerin oder dem Betreuer auch in einer von der Prüfungskandidatin oder vom Prüfungskandidaten besuchten lebenden Fremdsprache abgefasst werden. Wurde die abschließende Arbeit in einer lebenden Fremdsprache abgefasst, so kann die Präsentation und Diskussion auf Wunsch des Prüfungskandidaten oder der Prüfungskandidatin und mit Zustimmung aller Kommissionsmitglieder in dieser Fremdsprache abgehalten werden.
+(7) An allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der englischsprachigen Ausbildung kann die abschließende Arbeit im Einvernehmen mit der Betreuerin oder dem Betreuer auch in der Unterrichtssprache Englisch abgefasst werden. Wurde die abschließende Arbeit in englischer Sprache abgefasst, so ist die Präsentation und Diskussion in englischer Sprache abzuhalten. Wurde die abschließende Arbeit in einer anderen als der englischen Sprache abgefasst oder wurde keine abschließende Arbeit erstellt, so hat die Klausurprüfung eine schriftliche Klausurarbeit aus dem Prüfungsgebiet „Englisch“ im Sinne des § 12 Abs. 1a zu umfassen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40180968","since":"2016-05-12","amended_by":"BGBl. II Nr. 107/2016"} -->
+<!-- {"label":"§ 9","id":"NOR40266120","since":"2024-11-01","amended_by":"BGBl. II Nr. 297/2024"} -->
 
-**Durchführung der vorwissenschaftlichen Arbeit**
-§ 9. (1) Die schriftliche Arbeit (einschließlich allfälliger praktischer und/oder grafischer Arbeiten) ist als selbstständige Arbeit außerhalb der Unterrichtszeit zu bearbeiten und anzufertigen, wobei Ergebnisse des Unterrichts mit einbezogen werden dürfen. In der letzten Schulstufe hat eine kontinuierliche Betreuung zu erfolgen, die unter Beobachtung des Arbeitsfortschrittes vorzunehmen ist. Die Betreuung umfasst die Bereiche Aufbau der Arbeit, Arbeitsmethodik, Selbstorganisation, Zeitplan, Struktur und Schwerpunktsetzung der Arbeit, organisatorische Belange sowie die Anforderungen im Hinblick auf die Präsentation und Diskussion, wobei die Selbstständigkeit der Leistungen nicht beeinträchtigt werden darf.
-(2) Die Erstellung der Arbeit ist in einem von der Prüfungskandidatin oder vom Prüfungskandidaten zu erstellenden Begleitprotokoll zu dokumentieren, welches jedenfalls den Arbeitsablauf sowie die verwendeten Hilfsmittel und Hilfestellungen anzuführen hat. Das Begleitprotokoll ist der schriftlichen Arbeit beizulegen.
-(3) Zur Dokumentation der Arbeit sind Aufzeichnungen, insbesondere Vermerke über die Durchführung von Gesprächen im Rahmen der Themenfindung und der Festlegung des Erwartungshorizontes sowie im Zuge der Betreuung und nach Fertigstellung der Arbeit im Hinblick auf die Präsentation und Diskussion, zu führen und dem Prüfungsprotokoll anzuschließen.
-(4) Die Dauer der Präsentation und der Diskussion hat zehn bis 15 Minuten pro Prüfungskandidatin und Prüfungskandidat zu betragen.
+**Durchführung der abschließenden Arbeit**
+§ 9. (1) Die abschließende Arbeit ist als selbstständige Arbeit außerhalb der Unterrichtszeit zu bearbeiten und anzufertigen, wobei Ergebnisse des Unterrichts mit einbezogen werden dürfen. In der letzten Schulstufe hat eine kontinuierliche Betreuung zu erfolgen, die unter Beobachtung des Arbeitsfortschrittes vorzunehmen ist. Die Betreuung umfasst die Bereiche Aufbau der Arbeit, Arbeitsmethodik, Selbstorganisation, Zeitplan, Struktur und Schwerpunktsetzung der Arbeit, organisatorische Belange sowie die Anforderungen im Hinblick auf die Präsentation und Diskussion, wobei die Selbstständigkeit der Leistungen nicht beeinträchtigt werden darf.
+(2) Die Erstellung der Arbeit ist in einem von der Prüfungskandidatin oder vom Prüfungskandidaten zu erstellenden Begleitprotokoll zu dokumentieren, welches jedenfalls den Arbeitsablauf sowie die verwendeten Hilfsmittel und Hilfestellungen anzuführen hat. Sofern KI-Anwendungen genutzt werden, muss dies kenntlich gemacht werden. Das Begleitprotokoll ist der abschließenden Arbeit beizulegen.
+(3) Zur Dokumentation des Betreuungsprozesses sind von der Betreuerin oder dem Betreuer in einem Betreuungsprotokoll Aufzeichnungen, insbesondere Vermerke über die Durchführung von Gesprächen im Rahmen der Themenfindung und der Festlegung des Erwartungshorizontes sowie im Zuge der Betreuung und nach Fertigstellung der abschließenden Arbeit im Hinblick auf die Präsentation und Diskussion, zu führen und dem Prüfungsprotokoll anzuschließen.
+(4) Die Dauer der Präsentation und der Diskussion hat höchstens 25 Minuten pro Prüfungskandidatin und Prüfungskandidat zu betragen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40180969","since":"2016-05-12","amended_by":"BGBl. II Nr. 107/2016"} -->
+<!-- {"label":"§ 10","id":"NOR40266121","since":"2024-11-01","amended_by":"BGBl. II Nr. 297/2024"} -->
 
-**Prüfungstermine der vorwissenschaftlichen Arbeit**
-§ 10. Die erstmalige Abgabe der schriftlichen Arbeit hat bis zum Ende der ersten Woche des zweiten Semesters der letzten Schulstufe zu erfolgen. Die Zeiträume für die Abgabe der schriftlichen Arbeit im Falle der Wiederholung der vorwissenschaftlichen Arbeit sind die erste Unterrichtswoche, die ersten fünf Unterrichtstage im Dezember und die erste Woche des zweiten Semesters. In allen Fällen hat die Abgabe sowohl in digitaler Form (in jeder technisch möglichen Form, nicht jedoch mit E-Mail) als auch in zweifach ausgedruckter Form (bei Einbeziehung praktischer und/oder grafischer Arbeitsformen auch unter physischer Beigabe der praktischen und/oder grafischen Arbeiten) zu erfolgen.
+**Prüfungstermine der abschließenden Arbeit**
+§ 10. Die erstmalige Abgabe der abschließenden Arbeit hat bis zum Ende der ersten Woche des zweiten Semesters der letzten Schulstufe zu erfolgen. Im Falle der Wiederholung oder der nicht erfolgten Abgabe der abschließenden Arbeit ist diese bis zum Ende der ersten Unterrichtswoche oder bis zum fünften Unterrichtstag im Dezember oder bis zum Ende der ersten Woche des zweiten Semesters abzugeben. Die Abgabe der schriftlichen Teile der abschließenden Arbeit hat sowohl in digitaler Form (in jeder technisch möglichen Form, nicht jedoch mit E-Mail) als auch in zweifach ausgedruckter Form zu erfolgen. Ergebnisse, denen ein forschender, gestalterischer oder künstlerischer Prozess zugrunde liegt, sind in entsprechender Form beizugeben.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40139967","since":"2012-09-01"} -->
@@ -141,7 +169,7 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 § 11. Die Prüfungstermine für die standardisierten Prüfungsgebiete (Klausurarbeiten und mündliche Kompensationsprüfungen) werden gemäß § 36 Abs. 4 Z 2 und 3 des Schulunterrichtsgesetzes gesondert verordnet.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40257431","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
+<!-- {"label":"§ 12","id":"NOR40266122","since":"2024-11-01","amended_by":"BGBl. II Nr. 297/2024"} -->
 
 **Prüfungsgebiete der Klausurprüfung**
 § 12. (1) Die Klausurprüfung umfasst, vorbehaltlich der Sonderbestimmungen des 4. Abschnittes, bei drei Klausurarbeiten je eine schriftliche Klausurarbeit aus folgenden Prüfungsgebieten:
@@ -152,19 +180,20 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
   - c) „Lebende Fremdsprache (vierjährig)“ oder
   - d) „Lebende Fremdsprache (dreijährig)“ und
 - 3. „Mathematik“ (standardisiert).
+(1a) An allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der englischsprachigen Ausbildung tritt an die Stelle des Abs. 1 Z 2 lit. a „Lebende Fremdsprache Englisch (achtjährig)“ (standardisiert) das Prüfungsgebiet „Englisch“.
 (2) Die Klausurprüfung umfasst bei vier Klausurarbeiten neben den in Abs. 1 genannten Prüfungsgebieten eine weitere schriftliche Klausurarbeit nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten aus folgenden Prüfungsgebieten (in den Sprachen Latein und Griechisch standardisiert), wenn lehrplanmäßig Schularbeiten vorgesehen sind:
 - 1. Prüfungsgebiet gemäß Abs. 1 Z 2, sofern noch nicht gewählt,
 - 2. „Latein (sechsjährig)“, sofern in der Oberstufe mit insgesamt mindestens zehn Wochenstunden besucht,
 - 2a. „Latein (vierjährig)“, sofern in der Oberstufe mit insgesamt mindestens zehn Wochenstunden besucht,
 - 3. „Griechisch“, sofern in der Oberstufe mit insgesamt mindestens zehn Wochenstunden besucht,
 - 4. „Darstellende Geometrie“,
-- 5. „Physik“ (am Realgymnasium und am Oberstufenrealgymnasium, wenn lehrplanmäßig Schularbeiten vorgesehen sind),
-- 6. „Biologie und Umweltbildung“ (am Realgymnasium und am Oberstufenrealgymnasium, wenn lehrplanmäßig Schularbeiten vorgesehen sind),
+- 5. „Physik“ (am Realgymnasium und am Oberstufenrealgymnasium),
+- 6. „Biologie und Umweltbildung“ (am Realgymnasium und am Oberstufenrealgymnasium),
 - 7. „Musikkunde“, nur wählbar am Realgymnasium und Oberstufenrealgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik,
 - 8. „Musik“, nur wählbar am Gymnasium, Realgymnasium und Oberstufenrealgymnasium unter besonderer Berücksichtigung der musischen Ausbildung,
 - 9. „Kunst und Gestaltung“, nur wählbar am Gymnasium, Realgymnasium und Oberstufenrealgymnasium unter besonderer Berücksichtigung der musischen Ausbildung,
-- 10. „Sportkunde“, nur wählbar am Realgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung und am Oberstufenrealgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung,
-- 11. Prüfungsgebiet gemäß einem besuchten (schulautonomen) Unterrichtsgegenstand (in den in Abs. 1 Z 2 genannten Fremdsprachen standardisiert), sofern dieser in der Oberstufe mit zumindest zehn Gesamtwochenstunden geführt wurde und im Lehrplan zumindest in den letzten beiden Schulstufen Schularbeiten vorgesehen sind.
+- 10. „Sportkunde“, nur wählbar am Realgymnasium und am Oberstufenrealgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung sowie am Oberstufenrealgymnasium mit schulautonomer Schwerpunktsetzung,
+- 11. Prüfungsgebiet gemäß einem besuchten (schulautonomen) Unterrichtsgegenstand (in den in Abs. 1 Z 2 genannten Fremdsprachen standardisiert), sofern dieser in der Oberstufe mit insgesamt zumindest zehn Wochenstunden besucht wurde und im Lehrplan zumindest in den letzten beiden Schulstufen Schularbeiten vorgesehen sind.
 (3) Die Wahl der Prüfungsgebiete gemäß Abs. 1 Z 2 und Abs. 2 sowie deren Bekanntgabe durch die Prüfungskandidatin oder den Prüfungskandidat hat bis 15. Jänner der letzten Schulstufe zu erfolgen.
 (4) Im Fall der negativen Beurteilung einer Klausurarbeit umfasst die Klausurprüfung auch die allenfalls von der Prüfungskandidatin oder vom Prüfungskandidaten beantragte mündliche Kompensationsprüfung im betreffenden Prüfungsgebiet.
 
@@ -184,11 +213,11 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 (3) Bei mangelnder Eignung der vorgeschlagenen Aufgabenstellung oder der vorgesehenen Hilfen oder Hilfsmittel hat die zuständige Schulbehörde die Vorlage eines neuen Vorschlages oder einer Ergänzung des Vorschlages einzuholen. Die festgesetzte Aufgabenstellung ist der Schulleiterin oder dem Schulleiter unter Gewährleistung der Geheimhaltung bekannt zu geben. Nach Einlangen sind sie von der Schulleiterin oder vom Schulleiter bis zur Prüfung auf eine die Geheimhaltung gewährleistende Weise aufzubewahren.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40139971","since":"2012-09-01"} -->
+<!-- {"label":"§ 15","id":"NOR40266123","since":"2024-11-01","amended_by":"BGBl. II Nr. 297/2024"} -->
 
-**Inhalt und Umfang der Klausurarbeit in den Prüfungsgebieten „Deutsch“, „Slowenisch“, „Kroatisch“ und „Ungarisch“ (als Unterrichtssprache)**
-§ 15. (1) Im Rahmen der Klausurarbeit in den Prüfungsgebieten „Deutsch“, „Slowenisch“, „Kroatisch“ und „Ungarisch“ ist den Prüfungskandidatinnen und Prüfungskandidaten eine Aufgabenstellung mit drei Aufgaben, von denen eine Aufgabe eine literarische Themenstellung zu beinhalten hat, in der betreffenden Sprache schriftlich vorzulegen. Eine der Aufgaben ist zu wählen und vollständig zu bearbeiten. Jede der drei Aufgaben ist in zwei voneinander unabhängige schriftlich zu bearbeitende Teilaufgaben zu unterteilen. Beide Teilaufgaben haben die Kompetenzbereiche „Inhaltsdimension“, „Textstruktur“, „Stil und Ausdruck“ sowie „normative Sprachrichtigkeit“ zu betreffen.
-(2) Der Arbeitsumfang der beiden Teilaufgaben hat zirka 900 Wörter (im Prüfungsgebiet „Deutsch“) bzw. zirka 800 Wörter (in den Prüfungsgebieten „Slowenisch“, „Kroatisch“ und „Ungarisch“) und die Arbeitszeit hat 300 Minuten zu betragen.
+**Inhalt und Umfang der Klausurarbeit in den Prüfungsgebieten „Deutsch“, „Slowenisch“, „Kroatisch“, „Ungarisch“ und „Englisch“ (als Unterrichtssprache)**
+§ 15. (1) Im Rahmen der Klausurarbeit in den Prüfungsgebieten „Deutsch“, „Slowenisch“, „Kroatisch“, „Ungarisch“ und „Englisch“ ist den Prüfungskandidatinnen und Prüfungskandidaten eine Aufgabenstellung mit drei Aufgaben, von denen eine Aufgabe eine literarische Themenstellung zu beinhalten hat, in der betreffenden Sprache schriftlich vorzulegen. Eine der Aufgaben ist zu wählen und vollständig zu bearbeiten. Jede der drei Aufgaben ist in zwei voneinander unabhängige schriftlich zu bearbeitende Teilaufgaben zu unterteilen. Beide Teilaufgaben haben die Kompetenzbereiche „Inhaltsdimension“, „Textstruktur“, „Stil und Ausdruck“ sowie „normative Sprachrichtigkeit“ zu betreffen.
+(2) Der Arbeitsumfang der beiden Teilaufgaben hat zirka 900 Wörter (in den Prüfungsgebieten „Deutsch“ und „Englisch“) bzw. zirka 800 Wörter (in den Prüfungsgebieten „Slowenisch“, „Kroatisch“ und „Ungarisch“) und die Arbeitszeit hat 300 Minuten zu betragen.
 (3) Die Verwendung eines (elektronischen) Wörterbuches ist zulässig. Der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
 
 ## § 16
@@ -260,13 +289,21 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 § 24. (1) Im Rahmen der Klausurarbeit im Prüfungsgebiet „Sportkunde“ ist den Prüfungskandidatinnen und Prüfungskandidaten eine Aufgabenstellung mit drei verschiedenen Aufgaben, die in Teilaufgaben gegliedert sein können, schriftlich vorzulegen.
 (2) Die Arbeitszeit hat 270 Minuten zu betragen.
 
+## § 24a
+<!-- {"label":"§ 24a","id":"NOR40266132","since":"2024-11-01","amended_by":"BGBl. II Nr. 297/2024"} -->
+
+**Inhalt und Umfang der Klausurarbeit in einem Prüfungsgebiet gemäß einem schulautonomen Unterrichtsgegenstand**
+§ 24a. (1) Im Rahmen der Klausurarbeit in einem Prüfungsgebiet gemäß einem schulautonomen Unterrichtsgegenstand ist den Prüfungskandidatinnen und Prüfungskandidaten eine Aufgabenstellung mit mehreren voneinander unabhängigen Aufgaben, die in Teilaufgaben gegliedert sein können, schriftlich vorzulegen. Die Aufgabenstellung hat mehrere Kompetenzbereiche zu umfassen und kann (abhängig von der Ausgestaltung der schulautonomen Lehrplanbestimmungen) theoretische und praktische Teile beinhalten.
+(2) Die Arbeitszeit hat 270 Minuten zu betragen. Wenn die Klausurarbeit theoretische und praktische Teile enthält, hat die Arbeitszeit 420 Minuten zu betragen, die für eine Pause in angemessener Dauer zu unterbrechen ist.
+
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40214170","since":"2019-04-30","amended_by":"BGBl. II Nr. 107/2019"} -->
+<!-- {"label":"§ 25","id":"NOR40266124","since":"2024-11-01","amended_by":"BGBl. II Nr. 297/2024"} -->
 
 **Durchführung der Klausurprüfung**
 § 25. (1) Die Schulleiterin oder der Schulleiter hat die für die ordnungsgemäße Durchführung der Klausurarbeiten notwendigen Vorkehrungen zu treffen. Im Rahmen der Aufsichtsführung sind insbesondere auch Maßnahmen gegen die Verwendung unerlaubter Hilfsmittel zu setzen. Prüfungskandidatinnen und Prüfungskandidaten, die den ordnungsgemäßen Ablauf der Prüfung stören und Anordnungen der aufsichtsführenden Person nicht Folge leisten, sind von der (weiteren) Ablegung der Prüfung auszuschließen.
 (2) Der genaue Zeitpunkt von Klausurarbeiten ist den Prüfungskandidatinnen und Prüfungskandidaten spätestens eine Woche vor deren Beginn bekannt zu geben.
 (3) Klausurarbeiten in den Prüfungsgebieten gemäß § 12 Abs. 1 Z 2 sind in der betreffenden Fremdsprache abzulegen. Darüber hinaus können im Einvernehmen zwischen der Prüferin oder dem Prüfer sowie der Prüfungskandidatin oder dem Prüfungskandidaten Klausurarbeiten in anderen, nicht standardisierten Prüfungsgebieten zur Gänze oder in wesentlichen Teilen in einer besuchten lebenden Fremdsprache abgelegt werden; in diesem Fall haben mangelnde Kenntnisse in der lebenden Fremdsprache bei der Beurteilung der Leistungen außer Betracht zu bleiben und ist die Verwendung der lebenden Fremdsprache (ohne Beurteilungsrelevanz) im Zeugnis über die Reifeprüfung beim betreffenden Prüfungsgebiet zu vermerken.
+(3a) An allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der englischsprachigen Ausbildung sind Klausurarbeiten in nicht standardisierten Prüfungsgebieten zur Gänze oder in wesentlichen Teilen in der Unterrichtssprache Englisch abzulegen.
 (4) Sofern eine Teilbeurteilung der Klausurprüfung mit „Nicht genügend“ festgesetzt wird, ist diese Entscheidung der Prüfungskandidatin und dem Prüfungskandidaten frühestmöglich, spätestens jedoch eine Woche vor dem festgesetzten Termin für die mündliche Kompensationsprüfung nachweislich bekannt zu geben.
 (5) Über den Verlauf der Prüfung ist von der aufsichtsführenden Person ein Protokoll zu führen, in welchem jedenfalls der Beginn und das Ende der Prüfung, Abwesenheiten vom Prüfungsraum, die Zeitpunkte der Abgabe der Arbeiten und allfällige besondere Vorkommnisse zu verzeichnen sind.
 
@@ -279,7 +316,7 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 (3) Für die Durchführung gilt § 30 Abs. 2 bis 4 mit der Maßgabe, dass zur Vorbereitung eine angemessene, mindestens 30 Minuten umfassende Frist einzuräumen ist und die Prüfungsdauer 25 Minuten nicht überschreiten darf.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40257435","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
+<!-- {"label":"§ 27","id":"NOR40266125","since":"2024-11-01","amended_by":"BGBl. II Nr. 297/2024"} -->
 
 **3. Unterabschnitt**
 **Mündliche Prüfung**
@@ -288,6 +325,7 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 - 1. „Religion“,
 - 1a. „Ethik“,
 - 2. „Deutsch“,
+- 2a. „Englisch“ an allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der englischsprachigen Ausbildung,
 - 3. „Slowenisch“,
 - 4. „Kroatisch“,
 - 5. „Ungarisch“,
@@ -310,54 +348,60 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 - 21. „Musik“ (vierjährig in der Oberstufe, auch in Verbindung mit dem eigenständigen Wahlpflichtgegenstand),
 - 22. „Kunst und Gestaltung“ (vierjährig in der Oberstufe, auch in Verbindung mit dem eigenständigen Wahlpflichtgegenstand),
 - 23. „Sportkunde“,
-- 24. Prüfungsgebiet entsprechend einem (schulautonomen) Pflicht-, Frei- oder Wahlpflichtgegenstand, welcher in der Oberstufe im Ausmaß von mindestens vier Stunden bis mindestens zur vorletzten Schulstufe besucht wurde,
+- 24. Prüfungsgebiet entsprechend einem schulautonomen Pflichtgegenstand, welcher in der Oberstufe im Ausmaß von insgesamt mindestens vier Wochenstunden bis mindestens zur vorletzten Schulstufe besucht wurde,
+- 24a. Prüfungsgebiet entsprechend einem (schulautonomen) Frei- oder Wahlpflichtgegenstand oder einer Kombination aus (schulautonomen) Frei- und Wahlpflichtgegenständen, welche dem gleichen Gegenstand zuzuordnen sind und welcher bzw. welche in der Oberstufe im Ausmaß von insgesamt mindestens vier Wochenstunden bis mindestens zur vorletzten Schulstufe besucht wurde bzw. wurden,
+- 24b. Prüfungsgebiet entsprechend einer von der Schulleitung festzulegenden Zusammenfassung von Wahlmodulen, welche in der Oberstufe im Ausmaß von insgesamt mindestens vier Wochenstunden bis mindestens zur vorletzten Schulstufe besucht wurden,
 - 25. „Musikkunde“,
 - 26. „Instrumentalmusik und Gesang“,
+- 26a. „Chor“,
+- 26b. „Orchester“,
 - 27. „Bildnerisches Gestalten und Werkerziehung“.
-(2) Die mündliche Prüfung hat je nach gewählter Prüfungsform gemäß § 2 Abs. 3 letzter Satz nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten drei oder zwei mündliche Teilprüfungen aus inhaltlich und fachlich unterschiedlichen Prüfungsgebieten gemäß Abs. 1 Z 1 bis 27 zu umfassen. Es können nur solche Prüfungsgebiete gewählt werden, deren entsprechende Unterrichtsgegenstände bei drei mündlichen Teilprüfungen in der Oberstufe im Ausmaß von insgesamt mindestens 15 Wochenstunden und bei zwei mündlichen Teilprüfungen in der Oberstufe im Ausmaß von insgesamt mindestens zehn Wochenstunden besucht wurden. Dabei kann der einem Prüfungsgebiet entsprechende Unterrichtsgegenstand um einen von der Prüfungskandidatin oder vom Prüfungskandidaten besuchten „Wahlpflichtgegenstand zur Vertiefung und Erweiterung vom Schüler besuchter Pflichtgegenstände“ ergänzt werden.
+(2) Die mündliche Prüfung hat je nach gewählter Prüfungsform gemäß § 2 Abs. 3 letzter Satz nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten drei oder zwei mündliche Teilprüfungen aus inhaltlich und fachlich unterschiedlichen Prüfungsgebieten gemäß Abs. 1 Z 1 bis 27 zu umfassen. Es können nur solche Prüfungsgebiete gewählt werden, deren entsprechende Unterrichtsgegenstände bei vier mündlichen Teilprüfungen (gemäß § 2 Abs. 3a) in der Oberstufe im Ausmaß von insgesamt mindestens 20 Wochenstunden, bei drei mündlichen Teilprüfungen in der Oberstufe im Ausmaß von insgesamt mindestens 15 Wochenstunden und bei zwei mündlichen Teilprüfungen in der Oberstufe im Ausmaß von insgesamt mindestens zehn Wochenstunden besucht wurden. Dabei kann der einem Prüfungsgebiet entsprechende Unterrichtsgegenstand um einen von der Prüfungskandidatin oder vom Prüfungskandidaten besuchten „Wahlpflichtgegenstand zur Vertiefung und Erweiterung vom Schüler besuchter Pflichtgegenstände“ ergänzt werden.
 (3) Das Prüfungsgebiet „Religion“ oder „Ethik“ oder ein einem Freigegenstand entsprechendes Prüfungsgebiet darf nur dann gewählt werden, wenn der dem Prüfungsgebiet entsprechende Unterrichtsgegenstand zumindest in der letzten lehrplanmäßig vorgesehenen Schulstufe besucht wurde und über allenfalls nicht besuchte Schulstufen die erfolgreiche Ablegung einer Externistenprüfung nachgewiesen wird.
 (4) Die Wahl der Prüfungsgebiete gemäß Abs. 1 bis 3 sowie deren Bekanntgabe durch die Prüfungskandidatin oder den Prüfungskandidat hat bis 15. Jänner der letzten Schulstufe zu erfolgen.
-(5) Die Festlegung einer alternativen Prüfungsform der mündlichen Prüfung für einzelne Klassen oder Sprachgruppen in einem Prüfungsgebiet gemäß Abs. 1 Z 6 bis 10 und 24 erfolgt auf Antrag einer Lehrperson durch die Schulleitung nach Anhörung des Schulgemeinschaftsausschusses. Die Verordnung ist von der Schulleitung innerhalb der ersten acht Wochen der letzten Schulstufe zu erlassen und gemäß § 79 SchUG kundzumachen. Bei einer ungeraden Anzahl der Prüfungskandidatinnen und Prüfungskandidaten kann eine Prüfungskandidatin oder ein Prüfungskandidat freiwillig ein weiteres Mal als Gesprächspartnerin oder Gesprächspartner am dialogischen Prüfungsteil teilnehmen. Die Leistungen dieser freiwilligen Gesprächsteilnahme sind nicht zu beurteilen. Andernfalls tritt im dialogischen Prüfungsteil eine von der Schulleitung zu bestimmende fachkundige Lehrperson an die Stelle der Gesprächspartnerin bzw. des Gesprächspartners.
+(5) Die Festlegung einer alternativen Prüfungsform der mündlichen Prüfung für einzelne Klassen oder Sprachgruppen in einem Prüfungsgebiet gemäß Abs. 1 Z 6 bis 10, 24, 24a und 24b erfolgt auf Antrag einer Lehrperson durch die Schulleitung nach Anhörung des Schulgemeinschaftsausschusses. Die Verordnung ist von der Schulleitung innerhalb der ersten acht Wochen der letzten Schulstufe zu erlassen und gemäß § 79 SchUG kundzumachen. Bei einer ungeraden Anzahl der Prüfungskandidatinnen und Prüfungskandidaten kann eine Prüfungskandidatin oder ein Prüfungskandidat freiwillig ein weiteres Mal als Gesprächspartnerin oder Gesprächspartner am dialogischen Prüfungsteil teilnehmen. Die Leistungen dieser freiwilligen Gesprächsteilnahme sind nicht zu beurteilen. Andernfalls tritt im dialogischen Prüfungsteil eine von der Schulleitung zu bestimmende fachkundige Lehrperson an die Stelle der Gesprächspartnerin bzw. des Gesprächspartners.
+(6) Der Begriff „Lebende Fremdsprache“ umfasst auch die Österreichische Gebärdensprache. Die Bestimmungen über die Prüfungsgebiete „Lebende Fremdsprache“ sind dem jeweiligen Lehrplan der Österreichischen Gebärdensprache entsprechend sinngemäß anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40253166","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
+<!-- {"label":"§ 28","id":"NOR40266126","since":"2024-11-01","amended_by":"BGBl. II Nr. 297/2024"} -->
 
 **Themenbereiche der mündlichen Teilprüfungen**
 § 28. (1) Die Schulleiterin oder der Schulleiter hat für jedes Prüfungsgebiet der mündlichen Prüfung die jeweiligen Fachlehrerinnen und -lehrer und erforderlichenfalls weitere fachkundige Lehrerinnen und Lehrer zu einer Konferenz einzuberufen. Diese Lehrerinnen- und Lehrerkonferenz hat für jede Abschlussklasse oder -gruppe für jedes Prüfungsgebiet gemäß § 27 Abs. 1 pro Wochenstunde in der Oberstufe mindestens zwei und höchstens drei, jedoch insgesamt höchstens 18 Themenbereiche festzulegen und bis spätestens Ende November der letzten Schulstufe gemäß § 79 des Schulunterrichtsgesetzes kundzumachen..
 (2) Abweichend von Abs. 1 ist durch die Lehrerinnen- und Lehrerkonferenz für die angeführten Prüfungsgebiete folgende Anzahl an Themenbereichen festzulegen:
-- 1. für „Instrumentalmusik und Gesang“ (Pflicht-, (schulautonomen) Frei- oder Wahlpflichtgegenstand) sowie „Bildnerisches Gestalten und Werkerziehung“ sechs Themenbereiche,
+- 1. für „Instrumentalmusik und Gesang“, „Chor“ sowie „Orchester“ (Pflicht-, (schulautonomen) Frei- oder Wahlpflichtgegenstand) sowie „Bildnerisches Gestalten und Werkerziehung“ sechs Themenbereiche,
 (Anm.: Z 2 aufgehoben durch Art. I Z 4, BGBl. I Nr. 264/2017)
 - 3. für „Lebende Fremdsprache (dreijährig)“ und den (schulautonomen) Pflicht-, Frei- oder Wahlpflichtgegenstand Lebende Fremdsprache im Ausmaß von sechs bis neun Wochenstunden je acht bis zwölf Themenbereiche,
 - 3a. für „Religion“ oder „Ethik“ je nach Lehrplan acht bis 18 Themenbereiche und
 - 4. für „Lebende Fremdsprache (vierjährig)“, „Latein (vierjährig)“ sowie „Griechisch“ je 14 Themenbereiche.
 (Anm.: Z 5 aufgehoben durch Art. I Z 4, BGBl. I Nr. 264/2017)
-Wird ein einem Prüfungsgebiet entsprechender Unterrichtsgegenstand um einen von der Prüfungskandidatin oder vom Prüfungskandidaten besuchten „Wahlpflichtgegenstand zur Vertiefung und Erweiterung vom Schüler besuchter Pflichtgegenstände“ ergänzt, so ist die Anzahl der Themenbereiche aliquot zu den Stunden des Unterrichtsgegenstandes und des Wahlpflichtgegenstandes festzulegen.
+Wird ein einem Prüfungsgebiet entsprechender Unterrichtsgegenstand um einen von der Prüfungskandidatin oder vom Prüfungskandidaten besuchten „Wahlpflichtgegenstand zur Vertiefung und Erweiterung vom Schüler besuchter Pflichtgegenstände“ ergänzt, so ist die Anzahl der Themenbereiche aliquot zu den Wochenstunden des Unterrichtsgegenstandes und des Wahlpflichtgegenstandes festzulegen.
 (3) Die Vorlage aller Themenbereiche zur Ziehung von zwei Themenbereichen durch die Prüfungskandidatin oder den Prüfungskandidaten hat durch die Vorsitzende oder den Vorsitzenden der Prüfungskommission so zu erfolgen, dass der Prüfungskandidatin oder dem Prüfungskandidaten bei der Ziehung nicht bekannt ist, welche beiden Themenbereiche sie oder er zieht. Einer der beiden gezogenen Themenbereiche ist von der Prüfungskandidatin oder vom Prüfungskandidaten für die mündliche Teilprüfung zu wählen.
 (4) Im Falle der Festlegung einer alternativen Prüfungsform der mündlichen Prüfung gemäß § 27 Abs. 5 findet auf den monologischen Prüfungsteil Abs. 3 sinngemäß Anwendung. Im dialogischen Prüfungsteil hat die Vorlage der verbliebenen Themenbereiche zur gemeinsamen Ziehung von drei Themenbereichen durch die Prüfungskandidatinnen oder Prüfungskandidaten durch die Vorsitzende oder den Vorsitzenden der Prüfungskommission so zu erfolgen, dass den Prüfungskandidatinnen oder Prüfungskandidaten bei der Ziehung nicht bekannt ist, welche drei Themenbereiche sie gemeinsam ziehen. Aus den drei gemeinsam gezogenen Themenbereichen hat jeder der beiden Prüfungskandidatinnen und Prüfungskandidaten jeweils einen Themenbereich abzuwählen; der dialogische Prüfungsteil hat über den verbleibenden Themenbereich zu erfolgen. Wird von den Prüfungskandidatinnen und Prüfungskandidaten derselbe Themenbereich abgewählt, hat die Auswahl des Themenbereichs für den dialogischen Prüfungsteil durch die Prüferin oder den Prüfer zu erfolgen. Die Prüferin oder der Prüfer hat den Prüfungskandidatinnen und Prüfungskandidaten aus dem gewählten Themenbereich eine dialogische Aufgabenstellung vorzulegen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40197895","since":"2017-09-30","amended_by":"BGBl. II Nr. 264/2017"} -->
+<!-- {"label":"§ 29","id":"NOR40266127","since":"2024-11-01","amended_by":"BGBl. II Nr. 297/2024"} -->
 
 **Kompetenzorientierte Aufgabenstellungen der mündlichen Teilprüfungen**
 § 29. (1) Im Rahmen der mündlichen Teilprüfung ist jeder Prüfungskandidatin und jedem Prüfungskandidaten im gewählten Themenbereich eine kompetenzorientierte Aufgabenstellung, welche in voneinander unabhängige Aufgaben mit Anforderungen in den Bereichen der Reproduktions- und Transferleistungen sowie der Reflexion und Problemlösung gegliedert sein kann, schriftlich vorzulegen. Gleichzeitig mit der Aufgabenstellung sind die allenfalls zur Bearbeitung der Aufgaben erforderlichen Hilfsmittel vorzulegen.
 (2) Jede Prüferin und jeder Prüfer hat zu jedem Themenbereich bei mehr als einer Prüfungskandidatin oder einem Prüfungskandidaten mindestens zwei kompetenzorientierte Aufgabenstellungen auszuarbeiten.
-(3) In den Prüfungsgebieten „Deutsch“, „Slowenisch“, „Ungarisch“, „Kroatisch“, „Latein (sechsjährig)“, „Latein (vierjährig)“ und „Griechisch“ haben die Aufgabenstellungen von einem Text auszugehen.
+(3) In den Prüfungsgebieten „Deutsch“, „Englisch“ gemäß § 27 Abs. 1 Z 2a, „Slowenisch“, „Ungarisch“, „Kroatisch“, „Latein (sechsjährig)“, „Latein (vierjährig)“ und „Griechisch“ haben die Aufgabenstellungen von einem Text auszugehen.
 (4) In den Prüfungsgebieten „Lebende Fremdsprache (achtjährig)“, „Lebende Fremdsprache (sechsjährig)“, „Lebende Fremdsprache (vierjährig)“, „Lebende Fremdsprache (dreijährig)“ und „Wahlpflichtgegenstand Lebende Fremdsprache“ haben die Aufgabenstellungen je eine monologische und eine dialogische Aufgabe zu enthalten.
-(5) In den Prüfungsgebieten „Instrumentalmusik und Gesang“ und „Bildnerisches Gestalten und Werkerziehung“ ist im Zusammenhang mit der Aufgabenstellung eine Probe des praktischen Könnens abzulegen.
+(5) In den Prüfungsgebieten „Instrumentalmusik und Gesang“, „Chor“, „Orchester“ und „Bildnerisches Gestalten und Werkerziehung“ ist im Zusammenhang mit der Aufgabenstellung eine Probe des praktischen Könnens abzulegen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40243970","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
+<!-- {"label":"§ 30","id":"NOR40266128","since":"2024-11-01","amended_by":"BGBl. II Nr. 297/2024"} -->
 
 **Durchführung der mündlichen Prüfung**
 § 30. (1) In der unterrichtsfreien Zeit vor dem Prüfungstermin der mündlichen Prüfung gemäß § 36 Abs. 2 Z 2 des Schulunterrichtsgesetzes sowie außerhalb des lehrplanmäßigen Unterrichts vor dem Prüfungstermin der mündlichen Prüfung gemäß § 36 Abs. 2 Z 3 lit. a in Verbindung mit § 36 Abs. 3 des Schulunterrichtsgesetzes können für erstmalig zur Hauptprüfung antretende Prüfungskandidatinnen und Prüfungskandidaten Arbeitsgruppen zur Vorbereitung auf die mündliche Prüfung eingerichtet werden. Dies gilt nicht für vorgezogene Teilprüfungen auf der Grundlage des § 23b des Schulunterrichtsgesetzes. Die Vorbereitung in den Arbeitsgruppen hat bis zu vier Unterrichtseinheiten pro Prüfungsgebiet zu umfassen. In den Arbeitsgruppen sind die prüfungsrelevanten Kompetenzanforderungen im jeweiligen Prüfungsgebiet zu behandeln, Prüfungssituationen zu analysieren und lerntechnische Hinweise zur Bewältigung der Lerninhalte zu geben.
 (2) Die Schulleiterin oder der Schulleiter hat die für die ordnungsgemäße Durchführung der mündlichen Prüfung notwendigen Vorkehrungen zu treffen. Über den Verlauf der mündlichen Prüfung ist ein Prüfungsprotokoll zu führen.
 (3) Die oder der Vorsitzende hat für einen rechtskonformen Ablauf der Prüfung zu sorgen.
 (4) Zur Vorbereitung auf jede mündliche Teilprüfung ist eine im Hinblick auf das Prüfungsgebiet und die Aufgabenstellung angemessene Frist von mindestens 20 Minuten, in den Prüfungsgebieten „Lebende Fremdsprache (achtjährig)“, „Lebende Fremdsprache (sechsjährig)“, „Lebende Fremdsprache (vierjährig)“, „Lebende Fremdsprache (dreijährig)“ und „Wahlpflichtgegenstand Lebende Fremdsprache“ jedoch mindestens 15 Minuten, einzuräumen. Für jede mündliche Teilprüfung ist nicht mehr Zeit zu verwenden, als für die Gewinnung einer sicheren Beurteilung erforderlich ist. Die Prüfungsdauer darf dabei zehn Minuten nicht unterschreiten und 20 Minuten nicht überschreiten.
-(4a) Im Falle der Festlegung einer alternativen Prüfungsform der mündlichen Prüfung gemäß § 27 Abs. 5 ist jeder Prüfungskandidatin und jedem Prüfungskandidaten zur Vorbereitung eine angemessene Frist von mindestens 15 Minuten einzuräumen. Diese beträgt für die Vorbereitung auf den monologischen Teil mindestens 10 Minuten, für die Vorbereitung auf den dialogischen Teil mindestens 5 Minuten. Die Vorlage der Aufgabenstellungen erfolgt unmittelbar vor den jeweiligen Prüfungsteilen. Für jede mündliche Teilprüfung ist je Prüfungskandidatin oder je Prüfungskandidat nicht mehr Zeit zu verwenden, als für die Gewinnung einer sicheren Beurteilung erforderlich ist. Die Prüfungsdauer darf dabei je Prüfungskandidatin oder je Prüfungskandidat zehn Minuten nicht unterschreiten und 20 Minuten nicht überschreiten. Der monologische Prüfungsteil ist von den Prüfungskandidatinnen und Prüfungskandidaten nacheinander abzulegen, danach erfolgt die gemeinsame Ablegung des dialogischen Prüfungsteils. Die Leistungen der Prüfungskandidatinnen und Prüfungskandidaten sind getrennt voneinander zu beurteilen.
-(5) Mündliche Teilprüfungen in den Prüfungsgebieten gemäß § 27 Abs. 1 Z 3 bis 10 sind in der betreffenden Fremdsprache abzulegen. Darüber hinaus können im Einvernehmen zwischen der Prüferin oder dem Prüfer sowie der Prüfungskandidatin oder dem Prüfungskandidaten mündliche Teilprüfungen in den Prüfungsgebieten gemäß § 27 Abs. 1 Z 13 bis 27 zur Gänze oder in wesentlichen Teilen in einer besuchten lebenden Fremdsprache abgelegt werden; in diesem Fall haben mangelnde Kenntnisse in der lebenden Fremdsprache bei der Beurteilung der Leistungen außer Betracht zu bleiben und ist die Verwendung der lebenden Fremdsprache (ohne Beurteilungsrelevanz) im Zeugnis über die Reifeprüfung beim betreffenden Prüfungsgebiet zu vermerken.
+(4a) Im Falle der Festlegung einer alternativen Prüfungsform der mündlichen Prüfung gemäß § 27 Abs. 5 ist jeder Prüfungskandidatin und jedem Prüfungskandidaten zur Vorbereitung des monologischen Teils eine Frist von mindestens zehn Minuten einzuräumen. Die Vorlage der Aufgabenstellungen erfolgt unmittelbar vor den jeweiligen Prüfungsteilen. Für jede mündliche Teilprüfung ist je Prüfungskandidatin oder je Prüfungskandidat nicht mehr Zeit zu verwenden, als für die Gewinnung einer sicheren Beurteilung erforderlich ist. Die Prüfungsdauer darf dabei je Prüfungskandidatin oder je Prüfungskandidat zehn Minuten nicht unterschreiten und 20 Minuten nicht überschreiten. Der monologische Prüfungsteil ist von den Prüfungskandidatinnen und Prüfungskandidaten nacheinander abzulegen, danach erfolgt die gemeinsame Ablegung des dialogischen Prüfungsteils. Die Leistungen der Prüfungskandidatinnen und Prüfungskandidaten sind getrennt voneinander zu beurteilen.
+(5) Mündliche Teilprüfungen in den Prüfungsgebieten gemäß § 27 Abs. 1 Z 2a bis 10 sind in der betreffenden Fremdsprache abzulegen. Darüber hinaus können im Einvernehmen zwischen der Prüferin oder dem Prüfer sowie der Prüfungskandidatin oder dem Prüfungskandidaten mündliche Teilprüfungen, ausgenommen in sprachlichen Prüfungsgebieten, zur Gänze oder in wesentlichen Teilen in einer besuchten lebenden Fremdsprache abgelegt werden; in diesem Fall haben mangelnde Kenntnisse in der lebenden Fremdsprache bei der Beurteilung der Leistungen außer Betracht zu bleiben und ist die Verwendung der lebenden Fremdsprache (ohne Beurteilungsrelevanz) im Zeugnis über die Reifeprüfung beim betreffenden Prüfungsgebiet zu vermerken.
+(6) An allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der englischsprachigen Ausbildung sind mündliche Teilprüfungen in den Prüfungsgebieten gemäß § 27 Abs. 1 Z 1a sowie 13 bis 27 zur Gänze oder in wesentlichen Teilen in der Unterrichtssprache Englisch abzulegen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40257436","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
+<!-- {"label":"§ 31","id":"NOR40266129","since":"2024-11-01","amended_by":"BGBl. II Nr. 297/2024"} -->
 
 **4. Abschnitt**
 **Sonderbestimmungen**
@@ -371,18 +415,19 @@ Wird ein einem Prüfungsgebiet entsprechender Unterrichtsgegenstand um einen von
   - a) „Slowenisch“ (standardisiert),
   - b) „Deutsch“ (standardisiert),
   - c) „Mathematik“ (standardisiert) und
-  - d) nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
-    - aa) „Lebende Fremdsprache (achtjährig)“ (in den Sprachen Englisch, Französisch, Italienisch, Spanisch standardisiert) oder
-    - bb) „Latein (vierjährig)“ (am Gymnasium, standardisiert) oder
-    - cc) „Darstellende Geometrie“ (am Realgymnasium) oder
-    - dd) „Biologie und Umweltbildung“ (am Realgymnasium, wenn lehrplanmäßig Schularbeiten vorgesehen sind) oder
-    - ee) „Physik“ (am Realgymnasium, wenn lehrplanmäßig Schularbeiten vorgesehen sind).
+  - d) nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten, sofern in der Oberstufe mit insgesamt mindestens zehn Wochenstunden besucht (in den Sprachen Englisch, Französisch, Italienisch, Spanisch und Latein standardisiert)
+    - aa) „Lebende Fremdsprache (achtjährig)“ oder
+    - bb) „Lebende Fremdsprache (sechsjährig)“ oder
+    - cc) „Latein (vierjährig)“, nur wählbar am Gymnasium oder
+    - dd) „Darstellende Geometrie“, nur wählbar am Realgymnasium, wenn lehrplanmäßig Schularbeiten vorgesehen sind oder
+    - ee) „Biologie und Umweltbildung“, nur wählbar am Realgymnasium, wenn lehrplanmäßig Schularbeiten vorgesehen sind oder
+    - ff) „Physik“, nur wählbar am Realgymnasium, wenn lehrplanmäßig Schularbeiten vorgesehen sind.
 (2) Als zuständige Landesschulinspektorin oder zuständiger Landesschulinspektor gilt die oder der für das Bundesgymnasium und Bundesrealgymnasium für Slowenen zuständige Fachinspektorin oder zuständige Fachinspektor. Wird eine andere Expertin oder ein anderer Experte mit der Vorsitzführung betraut, so muss diese oder dieser die slowenische Sprache beherrschen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40180980","since":"2016-05-12","amended_by":"BGBl. II Nr. 107/2016"} -->
+<!-- {"label":"§ 32","id":"NOR40266130","since":"2024-11-01","amended_by":"BGBl. II Nr. 297/2024"} -->
 
-**Sonderbestimmungen für das Zweisprachige Bundesgymnasium in Oberwart**
+**Sonderbestimmungen für das Zweisprachige Bundesgymnasium und Bundesrealgymnasium in Oberwart**
 § 32. (1) Abweichend von § 12 hat die Klausurprüfung folgende Prüfungsgebiete zu umfassen:
 - 1. Bei drei Klausurarbeiten:
   - a) „Kroatisch“ bzw. „Ungarisch“ (jeweils standardisiert),
@@ -392,7 +437,10 @@ Wird ein einem Prüfungsgebiet entsprechender Unterrichtsgegenstand um einen von
   - a) „Kroatisch“ bzw. „Ungarisch“ (jeweils standardisiert),
   - b) „Deutsch“ (standardisiert),
   - c) „Mathematik“ (standardisiert) und
-  - d) nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten „Lebende Fremdsprache (achtjährig)“ (in den Sprachen Englisch, Französisch, Italienisch, Spanisch standardisiert) oder „Latein (vierjährig)“ (standardisiert).
+  - d) nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten, sofern in der Oberstufe mit insgesamt mindestens zehn Wochenstunden besucht (in den Sprachen Englisch, Französisch, Italienisch, Spanisch und Latein standardisiert)
+    - aa) „Lebende Fremdsprache (achtjährig)“ oder
+    - bb) „Lebende Fremdsprache (vierjährig)“ oder
+    - cc) „Latein (vierjährig)“.
 (2) Als zuständige Landesschulinspektorin oder zuständiger Landesschulinspektor gilt die oder der für Kroatisch bzw. Ungarisch zuständige Fachinspektorin oder zuständige Fachinspektor. Wird eine andere Expertin oder ein anderer Experte mit der Vorsitzführung betraut, so muss diese oder dieser die kroatische bzw. die ungarische Sprache beherrschen.
 
 ## § 33
@@ -426,7 +474,7 @@ zu erfolgen.
 (4) § 27 Abs. 1 Z 26, § 28 Abs. 2 Z 1 und § 29 Abs. 5 in der Fassung vor der Verordnung BGBl. II Nr. 264/2017 sind auf Reifeprüfungen bis zum Wirksamwerden des § 35 Abs. 5 Z 2 sowie auf die Wiederholung von solchen Prüfungen auch über den Zeitpunkt dieses Wirksamwerdens hinaus weiterhin anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40257437","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
+<!-- {"label":"§ 35","id":"NOR40266131","since":"2024-11-01","amended_by":"BGBl. II Nr. 297/2024"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 35. (1) Diese Verordnung, die §§ 17 Abs. 1, 27 Abs. 1 Z 11, 28 Abs. 2 Z 3 und 4 sowie 34 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 264/2012, tritt mit 1. September 2012 in Kraft und ist abweichend von diesem Zeitpunkt
@@ -455,3 +503,7 @@ anzuwenden.
 - 3. § 27 Abs. 5, § 28 Abs. 4 und § 30 Abs. 4a treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Reifeprüfungen mit Haupttermin ab dem Schuljahr 2022/23 Anwendung.
 (11) § 27 Abs. 1 Z 1a und Abs. 3 sowie § 28 Abs. 2 lit. 3a in der Fassung der Verordnung BGBl. II Nr. 160/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (12) Das Inhaltsverzeichnis, § 12 Abs. 2 Z 6, 8 und 9, die Überschriften der §§ 21 bis 23, § 21 Abs. 1, § 22 Abs. 1, § 23 Abs. 1, § 27 Abs. 1 Z 13, 14, 17, 21 und 22 sowie § 31 Abs. 1 Z 2 lit. d sublit. dd in der Fassung der Verordnung BGBl. II Nr. 362/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(13) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 297/2024 treten wie folgt in und außer Kraft:
+- 1. Das Inhaltsverzeichnis, § 2 Abs. 3 Z 1 und Abs. 5, § 3 Abs. 1 und Abs. 1b Z 1 und 2 sowie Abs. 2, § 4 Abs. 2 Z 2, die Überschrift des 1. Unterabschnittes des 3. Abschnittes, § 7, die Überschrift des § 8, § 8 Abs. 1, 1a, 3 bis 7, die Überschrift des § 9, § 9 Abs. 1 bis 4, die Überschrift des § 10, § 10, § 12 Abs. 1a und 2 Z 5, 6, 10 und 11, die Überschrift des § 15, § 15 Abs. 1 und 2, § 24a samt Überschrift, § 25 Abs. 3a, § 27 Abs. 1 Z 2a, 24, 24a, 24b, 26a und 26b sowie Abs. 5 und 6, § 28 Abs. 2, § 29 Abs. 3 und 5, § 30 Abs. 4a, 5 und 6, § 31 Abs. 1 Z 2 lit. d, die Überschrift des § 32 sowie § 32 Abs. 1 Z 2 lit. d treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 2 Abs. 3a und die Wendung „bei vier mündlichen Teilprüfungen (gemäß § 2 Abs. 3a) in der Oberstufe im Ausmaß von insgesamt mindestens 20 Wochenstunden,“ in § 27 Abs. 2 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und mit Ablauf des Schuljahres 2028/29 außer Kraft;
+- 3. § 5 Abs. 2 Z 3 bis 7 und § 6 Abs. 3 und 4 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend davon auf Reifeprüfungen mit Haupttermin ab 2028 Anwendung.
