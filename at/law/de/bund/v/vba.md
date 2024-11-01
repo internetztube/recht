@@ -48,12 +48,20 @@ language_status: "official"
 - 6. die Ungewißheit hinsichtlich des Vorhandenseins von sowie die Gefährdung durch biologische Arbeitsstoffe, die im Organismus menschlicher Patienten oder von Tieren oder in den von Menschen oder Tieren stammenden Proben, Ausscheidungen oder Abfällen vorhanden sind oder sein könnten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12115743","since":"1998-11-01"} -->
+<!-- {"label":"§ 4","id":"NOR40266066","since":"2024-11-01","amended_by":"BGBl. II Nr. 294/2024"} -->
 
 **Ermittlung und Beurteilung der Gefahren bei unbeabsichtigter**
 **Verwendung**
 § 4. (1) Bei unbeabsichtigter Verwendung ist die Ermittlung und Beurteilung der Gefahren anhand von Informationen über Erfahrungen mit vergleichbaren Arbeitsplätzen vorzunehmen. Dabei ist § 3 anzuwenden, soweit dies ohne Kenntnis der Identität des biologischen Arbeitsstoffes möglich ist.
 (2) Sofern bei unbeabsichtigter Verwendung die Identität eines biologischen Arbeitsstoffes bekannt ist, muß überdies eine Zuordnung zu einer Risikogruppe gemäß § 2 vorgenommen werden.
+(3) Zu einer Exposition von Arbeitnehmerinnen und Arbeitnehmern gegenüber einem oder mehreren biologischen Arbeitsstoffen im Sinne einer unbeabsichtigten Verwendung kann es insbesondere während folgender Tätigkeiten kommen:
+- 1. Arbeiten in Nahrungsmittelproduktionsanlagen,
+- 2. Arbeiten in der Landwirtschaft,
+- 3. Tätigkeiten, bei denen Kontakt mit Tieren oder Erzeugnissen tierischen Ursprungs besteht,
+- 4. Arbeiten im Bereich der Gesundheitsfürsorge, einschließlich Isolier- und Post-mortem-Stationen,
+- 5. Arbeiten in klinischen, veterinärmedizinischen und allgemein diagnostischen Labors, außer in diagnostischen mikrobiologischen Labors,
+- 6. Arbeiten in Müllbeseitigungsanlagen,
+- 7. Arbeiten in Abwasserkläranlagen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12115744","since":"1998-11-01"} -->
@@ -175,8 +183,15 @@ language_status: "official"
 - 2. die zu beachtenden Schutzmaßnahmen, sofern biologische Arbeitsstoffe der Risikogruppe 3 oder 4 verwendet werden.
 (3) Arbeitgeber/innen haben sicherzustellen, daß Arbeitnehmer/innen, denen gemäß § 43 Abs. 4 ASchG in Verbindung mit § 5 Abs. 4 dieser Verordnung Impfstoffe zur Verfügung gestellt werden, über Vor- und Nachteile der Impfung und der Nicht-Impfung informiert werden.
 
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40266071","since":"2024-11-01","amended_by":"BGBl. II Nr. 294/2024"} -->
+
+**Verzeichnis der Arbeitnehmerinnen und Arbeitnehmer**
+§ 12a. (1) Das Verzeichnis gemäß § 47 ASchG ist auch für Arbeitnehmerinnen und Arbeitnehmer zu führen, die der Einwirkung von bestimmten biologischen Arbeitsstoffen der Gruppe 2 ausgesetzt sind, die in den Organismenlisten (Anhang 2) mit dem Hinweis „D“ versehen sind.
+(2) Das Verzeichnis gemäß § 47 ASchG ist auch für Arbeitnehmerinnen und Arbeitnehmer zu führen, die Arbeiten durchführen, bei denen ein direkter Kontakt mit bestimmten biologischen Arbeitsstoffen der Gruppe 2 gegeben ist, die in den Organismenlisten (Anhang 2) mit dem Hinweis „D*“ versehen sind.
+
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40232495","since":"2021-11-20","amended_by":"BGBl. II Nr. 156/2021"} -->
+<!-- {"label":"§ 13","id":"NOR40266067","since":"2024-11-01","amended_by":"BGBl. II Nr. 294/2024"} -->
 
 **Handhabung der Organismenlisten (Anhang 2)**
 § 13. (1) Den Risikogruppen zugeordnet sind nur biologische Arbeitsstoffe, die bekanntermaßen Infektionskrankheiten beim Menschen hervorrufen. Nicht berücksichtigt sind:
@@ -193,7 +208,9 @@ language_status: "official"
 - 2. mit „T“: wenn sie Toxine produzieren,
 - 3. mit „V“: wenn ein wirksamer Impfstoff zur Verfügung steht und in der EU registriert ist,
 - 4. mit „(**)“ wenn bei einem biologischen Arbeitsstoff der Risikogruppe 3 eine Infizierung über den Luftweg normalerweise nicht erfolgen kann und daher das diesbezügliche Infektionsrisiko für Arbeitnehmer/innen begrenzt ist,
-- 5. mit „spp.“: wenn andere Arten als humanpathogen bekannt sind.
+- 5. mit „spp.“: wenn andere Arten als humanpathogen bekannt sind,
+- 6. mit „D“: wenn gemäß § 12a Abs. 1 für Arbeitnehmerinnen und Arbeitnehmer ein Verzeichnis gemäß § 47 ASchG zu führen ist,
+- 7. mit „D*“: wenn gemäß § 12a Abs. 2 für Arbeitnehmerinnen und Arbeitnehmer ein Verzeichnis gemäß § 47 ASchG zu führen ist.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40266068","since":"2024-10-29","amended_by":"BGBl. II Nr. 294/2024"} -->
@@ -216,7 +233,7 @@ language_status: "official"
 (9) § 4 Abs. 3, § 12a samt Überschrift, § 13 Abs. 8, in Anhang 1 RG3.2, RG3.13, RG4.2, RG4.3 und RG4.14 sowie in Anhang 2 die Einträge zu „Escherichia coli, verotoxinbildende Stämme (zB O157:H7 oder O103)“, „Humanes Gammaherpesvirus 8“, „Papillomaviridae“, „Humanes Polyomavirus 1 (BK-Virus)“, „Humanes Polyomavirus 2 (JC-Virus)“ und „Hepatitis-Deltavirus (g)“ in der Fassung der Verordnung BGB. II Nr. 294/2024 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40232497","since":"2021-04-10","amended_by":"BGBl. II Nr. 156/2021"} -->
+<!-- {"label":"Anl. 1","id":"NOR40266069","since":"2024-11-01","amended_by":"BGBl. II Nr. 294/2024"} -->
 
 **Anhang 1**
 **ZUSÄTZLICHE SCHUTZMASSNAHMEN**
@@ -261,7 +278,8 @@ language_status: "official"
 | dürfen nur im Notfall entriegelt werden. In der Schleuse muß vorhanden sein |
 | a) | Waschbecken mit Armhebel-, Fuß- oder Sensorbetätigung, |
 | b) | getrennte Aufbewahrungsmöglichkeiten für Schutzausrüstung einerseits und für Arbeits- |
-| und Privatkleidung andererseits. |
+| und Privatkleidung andererseits, |
+| c) | Dusche; es ist dafür zu sorgen, dass Arbeitnehmerinnen und Arbeitnehmer vor dem Verlassen des Arbeitsbereichs duschen. Die Verpflichtung zur Bereitstellung einer Duschmöglichkeit in der Schleuse und zum Duschen entfällt, wenn die Ermittlung und Beurteilung der Gefahren ergibt, dass dies zum Schutz von Sicherheit und Gesundheit der Arbeitnehmerinnen und Arbeitnehmer nicht erforderlich ist. |
 | RG3.3 | Arbeitgeber/innen haben dafür zu sorgen, daß |
 | a) | in der Schleuse geeignete Schutzkleidung angezogen wird, |
 | b) | im Arbeitsbereich geeignete Schutzkleidung getragen wird, |
@@ -298,11 +316,12 @@ language_status: "official"
 | gewährleistet werden. |
 | RG3.11 | Die Oberflächen von Werkbänken und Böden müssen wasserundurchlässig und leicht zu reinigen sein. Bei der Ermittlung und Beurteilung der Gefahren ist zu berücksichtigen, ob das auch für andere Flächen erforderlich ist. |
 | RG3.12 | Sofern die Ermittlung und Beurteilung der Gefahren nichts anderes ergibt, muss jedes Labor über eine eigene Ausrüstung verfügen. |
+| RG3.13 | Bei industriellen Verfahren (inklusive Technikumsmaßstab) sind Abwässer aus Waschbecken und Duschen zu sammeln und vor der Ableitung zu inaktivieren, sofern die Ermittlung und Beurteilung der Gefahren nicht ergibt, dass dies zum Schutz von Sicherheit und Gesundheit der Arbeitnehmerinnen und Arbeitnehmer nicht erforderlich ist. |
 | RG4: Zusätzliche Schutzmaßnahmen für Risikogruppe 4 |
 | RG4.1 | Aus dem Anhang 1.RG2 gelten die Punkte RG2.4 bis RG2.7, RG2.9 und RG2.10 auch für |
 | Risikogruppe 4. |
 | RG4.2 | Aus dem Anhang 1.RG.3 gelten die Punkte RG3.3, RG3.6 und RG3.10 auch für |
-| Risikogruppe 4. |
+| Risikogruppe 4; RG3.6 mit der Maßgabe, dass auch Zuluftleitungen durch geeignete Filter (zB HEPA-Filter) gesichert sein müssen. |
 | RG4.3 | Biologische Arbeitsstoffe der Risikogruppe 4 dürfen nur in Arbeitsräumen verwendet werden, |
 | die nur über eine dreikammerige Schleuse betreten und verlassen werden können. Die Türen |
 | der Schleuse müssen jeweils gegeneinander verriegelt sein und dürfen nur im Notfall |
@@ -311,7 +330,7 @@ language_status: "official"
 | a) | in der ersten Kammer: getrennte Aufbewahrungsmöglichkeiten für Schutzausrüstung |
 | einerseits und für Arbeits- und Privatkleidung andererseits; |
 | b) | in der zweiten Kammer: Waschraum: Dusche, Waschbecken mit Armhebel-, Fuß- oder |
-| Sensorbetätigung; |
+| Sensorbetätigung; es ist dafür zu sorgen, dass Arbeitnehmerinnen und Arbeitnehmer vor dem Verlassen des kontrollierten Bereichs duschen; |
 | c) | in der dritten Kammer: sterilisierbare Behälter für benutzte Schutzausrüstung. |
 | RG4.4 | Biologische Arbeitsstoffe der Risikogruppe 4 dürfen nur in Arbeitsräumen verwendet werden, |
 | die weiters folgende Anforderungen erfüllen: |
@@ -350,9 +369,10 @@ language_status: "official"
 | vorhanden sein. |
 | RG4.12 | Die Oberflächen von Werkbänken, Wänden, Böden und Decken müssen wasserundurchlässig und leicht zu reinigen sein. |
 | RG4.13 | Jedes Labor muss über eine eigene Ausrüstung verfügen. |
+| RG4.14 | Bei industriellen Verfahren (inklusive Technikumsmaßstab) sind Abwässer aus Waschbecken und Duschen zu sammeln und vor der Ableitung zu inaktivieren. |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40232498","since":"2021-11-20","amended_by":"BGBl. II Nr. 156/2021"} -->
+<!-- {"label":"Anl. 2","id":"NOR40266070","since":"2024-11-01","amended_by":"BGBl. II Nr. 294/2024"} -->
 
 **Anhang 2**
 **Anhang 2**
@@ -426,7 +446,7 @@ A: Bakterien
 | Enterococcus spp. | 2 |
 | Erysipelothrix rhusiopathiae | 2 |
 | Escherichia coli (außer nichtpathogene Stämme) | 2 |
-| Escherichia coli, verotoxinbildende Stämme (zB 0157: H7 oder 0103) | 3 (**) | T |
+| Escherichia coli, verotoxinbildende Stämme (zB O157:H7 oder O103) | 3 (**) | T |
 | Fluoribacter bozemanae (Legionella) | 2 |
 | Francisella hispaniensis | 2 |
 | Francisella tularensis subsp. holarctica | 2 |
@@ -606,7 +626,7 @@ B: Viren
 | Lymphocryptovirus |
 | Humanes Gammaherpesvirus 4 (Epstein-Barr-Virus) | 2 |
 | Rhadinovirus |
-| Humanes Gammaherpesvirus 8 | 2 |
+| Humanes Gammaherpesvirus 8 | 2 | D |
 | Roseolovirus |
 | Humanes Betaherpesvirus 6A (Humanes B-lymphotropes Virus) | 2 |
 | Humanes Betaherpesvirus 6B | 2 |
@@ -756,14 +776,14 @@ B: Viren
 | Thogotovirus |
 | Dhori-Virus (von Zecken übertragene Orthomyxoviridae: Dhori) | 2 |
 | Thogoto-Virus (von Zecken übertragene Orthomyxoviridae: Thogoto) | 2 |
-| Papillomaviridae | 2 |
+| Papillomaviridae | 2 | D* |
 | Parvoviridae |
 | Erythroparvovirus |
 | Erythroparvovirus der Primaten 1 (Humanes Parvovirus, Parvovirus B 19) | 2 |
 | Polyomaviridae |
 | Betapolyomavirus |
-| Humanes Polyomavirus 1 (BK-Virus) | 2 |
-| Humanes Polyomavirus 2 (JC-Virus) | 2 |
+| Humanes Polyomavirus 1 (BK-Virus) | 2 | D* |
+| Humanes Polyomavirus 2 (JC-Virus) | 2 | D* |
 | Poxviridae |
 | Molluscipoxvirus |
 | Molluscum-contagiosum-Virus | 2 |
@@ -814,7 +834,7 @@ B: Viren
 | Rubellavirus | 2 | V |
 | Nicht zugewiesen |
 | Deltavirus |
-| Hepatitis-Deltavirus (g) | 2 | V |
+| Hepatitis-Deltavirus (g) | 2 | V, D |
 - (a) Nichtproliferative diagnostische Laborarbeiten an SARS-CoV-2 sind in einer Einrichtung unter Anwendung von Verfahren durchzuführen, bei denen mindestens die Schutzmaßnahmen nach Anhang 1.RG2 getroffen werden. Proliferative Arbeiten an SARS-CoV-2 sind in einem Hochsicherheitslabor, in dem mindestens die Schutzmaßnahmen nach Anhang 1.RG3 getroffen werden, mit Unterdruck zur Atmosphäre durchzuführen.
 - (b) Zeckenenzephalitis.
 - (c) Unter dieser Bezeichnung können zwei Viren identifiziert werden: ein Typ des Büffelpockenvirus und eine Variante des Vacciniavirus.
