@@ -2061,10 +2061,14 @@ nur dann fassen, wenn ein Bedarf für das jeweilige Bauvorhaben besteht. Die Bed
 (4) Die Landesstellenausschüsse sind bei ihrer Geschäftsführung an die Weisungen des Verwaltungsrates gebunden; der Verwaltungsrat kann auch Beschlüsse der Landesstellenausschüsse aufheben oder abändern.
 
 ## § 144
-<!-- {"label":"§ 144","id":"NOR40211613","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 144","id":"NOR40269488","since":"2024-11-01","amended_by":"BGBl. I Nr. 20/2025"} -->
 
 **Sitzungen**
-§ 144. (1) Die Sitzungen der Verwaltungskörper sind nichtöffentlich. Der/Die leitende Angestellte und sein/ihr Stellvertreter bzw. seine/ihre Stellvertreterin sind berechtigt, an den Sitzungen der Verwaltungskörper mit beratender Stimme teilzunehmen. Der Obmann/Die Obfrau kann die Teilnahme von Bediensteten der Versicherungsanstalt verfügen.
+§ 144. (1) Die Sitzungen der Verwaltungskörper sind nichtöffentlich und grundsätzlich in physischer Anwesenheit der Sitzungsteilnehmer/innen abzuhalten. Der/Die leitende Angestellte und sein/ihr Stellvertreter bzw. seine/ihre Stellvertreterin sind berechtigt, an den Sitzungen der Verwaltungskörper mit beratender Stimme teilzunehmen. Der Obmann/Die Obfrau kann die Teilnahme von Bediensteten der Versicherungsanstalt verfügen.
+(1a) Die Teilnahme an Sitzungen der Verwaltungskörper kann mittels einer akustischen und optischen Zweiweg-Verbindung in Echtzeit (Videoteilnahme) erfolgen. Für stimmberechtigte Sitzungsteilnehmer/innen ist die Videoteilnahme zulässig, sofern sie an Sitzungen der Verwaltungskörper
+- 1. der Versicherungsträger in den Räumlichkeiten des jeweiligen Versicherungsträgers,
+- 2. des Dachverbandes in den Räumlichkeiten eines Versicherungsträgers
+über eine dort eingerichtete Schnittstelle erfolgt.
 (2) Der ordnungsmäßig einberufene Verwaltungskörper ist bei Anwesenheit des/der Vorsitzenden und von mindestens der Hälfte der Versicherungsvertreter/innen beschlussfähig. Der/Die Vorsitzende ist auf die erforderliche Mindestzahl von anwesenden Versicherungsvertreter/inne/n anzurechnen. Ein gültiger Beschluss bedarf – wenn gesetzlich nichts anderes bestimmt ist – der Zustimmung der Mehrheit der gültig abgegebenen Stimmen.
 (3) In den Sitzungen der Verwaltungskörper hat auch der/die Vorsitzende Stimmrecht, bei Stimmengleichheit gibt seine/ihre Stimme den Ausschlag, wenn dieses Bundesgesetz nichts anderes bestimmt.
 (4) Die im § 138 Abs. 2 Z 3 und 4 genannten Mitglieder nehmen an den Sitzungen der Hauptversammlung mit beratender Stimme teil.
