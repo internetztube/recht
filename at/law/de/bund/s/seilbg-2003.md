@@ -307,11 +307,11 @@ Das sind
 - 3. sich der Konzessionär trotz Ermahnung so verhält, dass die Voraussetzungen für eine sichere Betriebsführung auf Grund der Beurteilung durch die zuständige Behörde nicht mehr gegeben sind.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40209222","since":"2018-12-01","amended_by":"BGBl. I Nr. 79/2018"} -->
+<!-- {"label":"§ 28","id":"NOR40209291","since":"2024-11-01","amended_by":"BGBl. I Nr. 79/2018"} -->
 
 § 28. (1) Eine Verlängerung der Konzession ist zulässig. Ein Antrag hiefür ist spätestens ein Jahr vor Ablauf der Konzession bei der Behörde einzubringen, andernfalls ist der Antrag zulässig, gilt aber als verspätet eingebracht.
-(2) Voraussetzung für die Verlängerung der Konzession ist, dass das öffentliche Interesse am Betrieb der Seilbahn weiterhin gegeben ist und der technische Zustand der Seilbahn auch für den Verlängerungszeitraum einen sicheren und ordnungsgemäßen Betrieb erwarten lässt. Dabei können bei jenen öffentlichen Seilbahnen, welche vor dem 3.5.2004 genehmigt bzw. errichtet wurden, als Grundlage jene Regelwerke und Nachweisverfahren herangezogen werden, welche unmittelbar vor dem In-Kraft-Treten dieses Bundesgesetzes für die betreffende Seilbahn angewendet worden sind.
-(3) Der Verlängerungszeitraum ist im Einzelfall unter Berücksichtigung der Voraussetzungen gemäß Abs. 2 festzulegen. Wird über einen rechtzeitig eingebrachten Antrag nicht spätestens sechs Monate vor Ablauf der Konzessionsdauer entschieden, so gilt, sofern die Fristüberschreitung nicht auf das Verhalten des Antragstellers zurückzuführen ist, diese als auf ein Jahr verlängert. Wird der Antrag verspätet eingebracht und kann die Behörde nicht vor Konzessionsablauf über den Antrag entscheiden, so gilt die Konzession bis zur Entscheidung durch die Behörde als verlängert.
+(2) Voraussetzung für die Verlängerung der Konzession ist, dass das öffentliche Interesse am Betrieb der Seilbahn weiterhin gegeben ist.
+(3) Der Verlängerungszeitraum ist im Einzelfall unter Berücksichtigung der öffentlichen Interessen festzulegen. Wird über einen rechtzeitig eingebrachten Antrag nicht spätestens sechs Monate vor Ablauf der Konzessionsdauer entschieden, so gilt, sofern die Fristüberschreitung nicht auf das Verhalten des Antragstellers zurückzuführen ist, diese als auf ein Jahr verlängert. Wird der Antrag verspätet eingebracht und kann die Behörde nicht vor Konzessionsablauf über den Antrag entscheiden, so gilt die Konzession bis zur Entscheidung durch die Behörde als verlängert.
 (4) Ein Antrag auf Verlängerung der Konzession kann frühestens drei Jahre vor Ablauf der Konzession gestellt werden.
 
 ## § 29
@@ -442,10 +442,18 @@ Das sind
 (4) Nähere Bestimmungen über Art, Umfang und Zeitabstände der wiederkehrenden und ergänzenden Überprüfungen gemäß Abs. 1 und 2 sowie über die Qualifikation der Seilbahnüberprüfungsstellen, der fachkundigen Personen und des Prüfpersonals für die ergänzenden Überprüfungen werden durch den Bundesminister für Verkehr, Innovation und Technologie mit Verordnung festgelegt.
 
 ## § 49a
-<!-- {"label":"§ 49a","id":"NOR40209294","since":"2018-12-01","amended_by":"BGBl. I Nr. 79/2018"} -->
+<!-- {"label":"§ 49a","id":"NOR40209295","since":"2024-11-01","amended_by":"BGBl. I Nr. 79/2018"} -->
 
 **Generalrevision von Seilbahnen**
-§ 49a. (Anm.: Abs. 1 bis 7 treten gleichzeitig mit der gemäß § 49a Abs. 8 erlassenen Verordnung in Kraft)
+§ 49a. (1) Das Seilbahnunternehmen hat seine Seilbahnen mit Ausnahme von Schleppliften auf eigene Kosten in den Zeitabständen gemäß Abs. 2 einer Generalrevision unterziehen zu lassen. Bei dieser sind jene Maßnahmen festzustellen, die für das Heranführen an das zeitgemäße Sicherheitsniveau gegenüber bekannten Gefährdungsbildern für die weitere Verwendbarkeit der Bau- und Anlageteile und für den weiteren Betrieb notwendig sind.
+(2) Die Generalrevision hat spätestens 40 Jahre nach Erteilung der erstmaligen Betriebsbewilligung für die Seilbahn, sodann wiederkehrend alle 30 Jahre zu erfolgen.
+(3) Eine Änderung des Zeitpunktes, von dem die Fristen für die nächsten Generalrevisionen an zu rechnen sind, ist nach einer grundlegenden Erneuerung der Seilbahn zulässig. Die Änderung dieses Zeitpunktes ist bei der Behörde zu beantragen. In dem Antrag ist darzulegen, dass
+- 1. zumindest die spezifisch seilbahn- und elektrotechnischen Anlageteile der Seilbahn erneuert wor-den sind und
+- 2. die gesamte Seilbahn entsprechend aktueller Beurteilungen aus den betroffenen Fachbereichen weiterverwendbar ist.
+(4) Die Generalrevision hat für die Bereiche Seilbahntechnik, Elektro- und Sicherungstechnik, Brandschutz, Arbeitnehmerschutz, Hochbau, Geologie und Geotechnik und Lawinensicherheit sowie für sonstige den örtlichen Gegebenheiten entsprechende Gefährdungsbilder zu erfolgen.
+(5) Für die Generalrevision sind ausschließlich die im Verzeichnis gemäß § 14 Abs. 3 Z 11 eingetragenen qualifizierten Personen oder Stellen heranzuziehen.
+(6) Die Betriebsbewilligung für die Seilbahn ist zu entziehen, wenn das Seilbahnunternehmen seinen Verpflichtungen gemäß Abs. 1 bis 3 nicht fristgerecht nachkommt oder die bei einer Generalrevision festgestellten Mängel nicht innerhalb der dafür festgelegten Fristen beseitigt.
+(7) Die Bestimmungen der Betriebsvorschrift über die Vornahme von Hauptuntersuchungen und die Bestimmungen über die Überprüfungen gemäß § 49 bleiben davon unberührt.
 (8) Nähere Bestimmungen über die Fälligkeit, den Umfang und die Durchführung der Generalrevision sowie über die Anforderungen an die qualifizierten Prüfer oder Stellen für diese Überprüfung werden durch den Bundesminister für Verkehr, Innovation und Technologie mit Verordnung festgelegt. In dieser Verordnung können für Seilbahnen, die vor dem 3. Mai 2004 in Betrieb genommen wurden, abweichende Bestimmungen über den Zeitpunkt der erstmaligen Generalrevision gemäß Abs. 2 festgelegt werden.
 
 ## § 50
