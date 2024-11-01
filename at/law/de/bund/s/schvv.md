@@ -75,7 +75,7 @@ Bedacht zu nehmen ist. Weiters sind die Grundsätze der Sparsamkeit, der Wirtsch
 - 2. mehrtägige Veranstaltungen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12125990","since":"1995-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR40266106","since":"2024-11-01","amended_by":"BGBl. II Nr. 298/2024"} -->
 
 **2. Abschnitt**
 **Veranstaltungen bis zu einem Tag**
@@ -85,9 +85,9 @@ Bedacht zu nehmen ist. Weiters sind die Grundsätze der Sparsamkeit, der Wirtsch
 | Vorschulstufe, 1. und 2. Schulstufe | in dem unter Bedachtnahme auf die Anforderungen des Lehrplanes erforderlichen Ausmaß | – |
 | 3. und 4. Schulstufe | je Schulstufe 13 | – |
 | 5. bis 8. Schulstufe | je Schulstufe 9 | je Schulstufe 2 |
-| Polytechnischer Lehrgang | 10 | 4 |
+| Polytechnische Schule und Berufsvorbereitungsjahr | 10 | 4 |
 | Berufsschule | je Schulstufe 6 | je Schulstufe 2 |
-| ab der 9. Schulstufe (außer Polytechnischer Lehrgang und Berufsschule) | je Schulstufe 9 | je Schulstufe 4 |
+| ab der 9. Schulstufe (außer Polytechnische Schule, Berufsvorbereitungsjahr und Berufsschule) | je Schulstufe 9 | je Schulstufe 4 |
 (2) Abweichend von Abs. 1 darf in der 3. und in der 4. Schulstufe sowie in der Berufsschule jeweils höchstens eine bis zu fünf Stunden dauernde Veranstaltung länger als fünf Stunden dauern, wenn aus regionalen Gründen und im Hinblick auf die Aufgabenstellung der Veranstaltung sowie in bezug auf den Lehrplan mit der Dauer von fünf Stunden das Auslangen nicht gefunden werden kann.
 (3) Wenn mit dem gemäß Abs. 1 zur Verfügung stehenden Ausmaß nicht das Auslangen gefunden wird, können solche Veranstaltungen im Rahmen des gemäß § 8 für mehrtägige Schulveranstaltungen zur Verfügung stehenden und noch nicht konsumierten Ausmaßes durchgeführt werden.
 
@@ -106,7 +106,7 @@ Bedacht zu nehmen ist. Weiters sind die Grundsätze der Sparsamkeit, der Wirtsch
 (3) Die Schüler sind auf relevante Rechtsvorschriften wie zB Schulunterrichtsrecht, Jugendschutz, Straßenverkehrsordnung, Bestimmungen des Arbeitnehmerschutzes und arbeitshygienische Vorschriften hinzuweisen. Auf die Einhaltung dieser relevanten Rechtsvorschriften ist zu achten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40262085","since":"2024-05-22","amended_by":"BGBl. II Nr. 127/2024"} -->
+<!-- {"label":"§ 8","id":"NOR40266107","since":"2024-11-01","amended_by":"BGBl. II Nr. 298/2024"} -->
 
 **3. Abschnitt**
 **Mehrtägige Veranstaltungen**
@@ -116,11 +116,12 @@ Bedacht zu nehmen ist. Weiters sind die Grundsätze der Sparsamkeit, der Wirtsch
 | Vorschulstufe, 1. und 2. Schulstufe | – |
 | 3. und 4. Schulstufe | insgesamt 7 |
 | 5. bis 8. Schulstufe | insgesamt 28 (an Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung insgesamt 35, davon mindestens 7 Tage mit Schwerpunktbezug) |
-| Polytechnischer Lehrgang | 12 |
+| Polytechnische Schule und Berufsvorbereitungsjahr | 15 |
 | Berufsschule | insgesamt 3 |
-| ab der 9. Schulstufe (außer Polytechnischer Lehrgang und Berufsschule) | je Schulstufe 6 (an Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung zusätzlich 6 mit Schwerpunktbezug), wobei eine Zusammenfassung unter Anrechnung auf das Gesamtausmaß zulässig ist |
-Von den mehrtägigen Schulveranstaltungen ist im Zeitraum der 5. bis 8. Schulstufe sowie im Zeitraum ab der 9. Schulstufe jeweils mindestens eine Veranstaltung bewegungsorientiert durchzuführen. Wenn bei gemeinsamem Angebot (Unterricht) von Schulstufen oder zumindest zeitweise schulstufenübergreifendem Unterricht Schülerinnen oder Schüler der 3. oder 4. Schulstufe einer Klasse oder Gruppe angehören, so dürfen alle Schülerinnen und Schüler dieser Klasse oder Gruppe an mehrtägigen Schulveranstaltungen der Schülerinnen und Schüler der 3. bzw. 4. Schulstufe teilnehmen.
-(2) Sofern für die Durchführung von Auslandsveranstaltungen mit dem auf Grund des Abs. 1 zur Verfügung stehendem Ausmaß nicht das Auslangen gefunden wird, kann die zuständige Schulbehörde im Rahmen der zur Verfügung stehenden finanziellen und personellen Möglichkeiten ab der 9. Schulstufe (außer Polytechnischer Lehrgang) insgesamt bis zu 15 Kalendertage zusätzlich bewilligen.
+| Einjährige und zweijährige Fachschule für wirtschaftliche Berufe | je Schulstufe 15, wobei eine Zusammenfassung unter Anrechnung auf das Gesamtausmaß zulässig ist |
+| ab der 9. Schulstufe (außer Polytechnische Schule, Berufsvorbereitungsjahr, einjährige und zweijährige Fachschule für wirtschaftliche Berufe und Berufsschule) | je Schulstufe 6 (an Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung zusätzlich 6 mit Schwerpunktbezug), wobei eine Zusammenfassung unter Anrechnung auf das Gesamtausmaß zulässig ist |
+Von den mehrtägigen Schulveranstaltungen ist im Zeitraum der 5. bis 8. Schulstufe sowie im Zeitraum ab der 9. Schulstufe jeweils mindestens eine Veranstaltung bewegungsorientiert durchzuführen. Wenn bei gemeinsamem Angebot (Unterricht) von Schulstufen oder zumindest zeitweise schulstufenübergreifendem Unterricht Schülerinnen und Schüler der 3. oder 4. Schulstufe einer Klasse oder Gruppe angehören, so dürfen alle Schülerinnen und Schüler dieser Klasse oder Gruppe an mehrtägigen Schulveranstaltungen der Schülerinnen und Schüler der 3. bzw. 4. Schulstufe teilnehmen. An Polytechnischen Schulen und im Berufsvorbereitungsjahr können insgesamt bis zu 10 Kalendertage für Berufspraktische Tage bzw. Berufspraktische Wochen verwendet werden.
+(2) Sofern für die Durchführung von Auslandsveranstaltungen mit dem auf Grund des Abs. 1 zur Verfügung stehendem Ausmaß nicht das Auslangen gefunden wird, kann die zuständige Schulbehörde im Rahmen der zur Verfügung stehenden finanziellen und personellen Möglichkeiten ab der 9. Schulstufe (außer Polytechnische Schule und Berufsvorbereitungsjahr) insgesamt bis zu 15 Kalendertage zusätzlich bewilligen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40191954","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
@@ -154,12 +155,13 @@ Von den mehrtägigen Schulveranstaltungen ist im Zeitraum der 5. bis 8. Schulstu
 § 11a. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40262086","since":"2024-05-22","amended_by":"BGBl. II Nr. 127/2024"} -->
+<!-- {"label":"§ 12","id":"NOR40266108","since":"2024-11-01","amended_by":"BGBl. II Nr. 298/2024"} -->
 
 **Inkrafttreten**
 § 12. (1) Diese Verordnung tritt mit 1. September 1995 in Kraft.
 (2) § 1 Abs. 1, § 2 Abs. 4, § 8 Abs. 2, § 9 Abs. 2, § 11a samt Überschrift und § 12 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 90/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (3) § 8 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 127/2024 tritt mit dem Ablauf des Tages der Kundmachung in Kraft.
+(4) § 5 Abs. 1 sowie § 8 Abs. 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 298/2024 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12125998","since":"1995-09-01"} -->
