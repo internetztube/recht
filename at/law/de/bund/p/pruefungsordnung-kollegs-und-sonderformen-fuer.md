@@ -30,7 +30,7 @@ language_status: "official"
 und regelt die Durchführung der abschließenden Prüfung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40253888","since":"2023-07-01","amended_by":"BGBl. II Nr. 207/2023"} -->
+<!-- {"label":"§ 2","id":"NOR40266157","since":"2024-11-01","amended_by":"BGBl. II Nr. 296/2024"} -->
 
 **Formen und Umfang der abschließenden Prüfung**
 § 2. (1) Die abschließende Prüfung erfolgt
@@ -40,12 +40,9 @@ und regelt die Durchführung der abschließenden Prüfung.
 (2) Die abschließende Prüfung besteht nach Maßgabe des 3. Abschnittes aus einer Vorprüfung und einer Hauptprüfung oder aus einer Hauptprüfung.
 (2a) Die Vorprüfung besteht aus praktischen Teilprüfungen.
 (3) Die Hauptprüfung besteht aus
-- 1. einer abschließenden Arbeit (einschließlich deren Präsentation und Diskussion) in Form
-  - a) einer Diplomarbeit an den in § 1 Z 2 bis 6 genannten höheren Schulen oder
-  - b) einer Abschlussarbeit an den in § 1 Z 1 genannten mittleren Schulen,
-- 2. einer Klausurprüfung bestehend aus Klausurarbeiten sowie allenfalls mündlichen Kompensationsprüfungen und
-- 3. einer mündlichen Prüfung bestehend aus mündlichen Teilprüfungen.
-An den höheren Schulen gemäß § 1 Z 2 und 5 sind nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten drei Klausurarbeiten und drei mündliche Teilprüfungen oder vier Klausurarbeiten und zwei mündliche Teilprüfungen abzulegen.
+- 1. einer Klausurprüfung bestehend aus Klausurarbeiten sowie allenfalls mündlichen Kompensationsprüfungen und
+- 2. einer mündlichen Prüfung bestehend aus mündlichen Teilprüfungen und
+- 3. an den in § 1 Z 2 bis 6 genannten höheren Schulen zusätzlich aus einer abschließenden Arbeit in Form einer Diplomarbeit einschließlich deren Präsentation und Diskussion.
 (4) Auf Zusatzprüfungen zur Reifeprüfung gemäß § 41 des Schulunterrichtsgesetzes für Berufstätige, Kollegs und Vorbereitungslehrgänge (SchUG-BKV) sind die Bestimmungen der Unterabschnitte 2 und 3 des 3. Abschnittes der Prüfungsordnung AHS, BGBl. II Nr. 174/2012 in der jeweils geltenden Fassung, anzuwenden.
 
 ## § 3
@@ -79,41 +76,40 @@ An den höheren Schulen gemäß § 1 Z 2 und 5 sind nach Wahl der Prüfungskandi
 § 3c. Die Schulleiterin oder der Schulleiter hat die für die ordnungsgemäße Durchführung der Vorprüfung notwendigen Vorkehrungen zu treffen. Über den Verlauf der Vorprüfung ist ein Prüfungsprotokoll zu führen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40191016","since":"2016-09-01"} -->
+<!-- {"label":"§ 4","id":"NOR40266158","since":"2024-11-01","amended_by":"BGBl. II Nr. 296/2024"} -->
 
 **2. Abschnitt**
 **Hauptprüfung**
 **1. Unterabschnitt**
 **Abschließende Arbeit**
-**Prüfungsgebiet der abschließenden Arbeit (Diplomarbeit, Abschlussarbeit)**
-§ 4. (1) Die Diplomarbeit an höheren Schulen (§ 2 Abs. 3 Z 1 lit. a) besteht nach Maßgabe des 3. Abschnittes aus einer auf vorwissenschaftlichem Niveau zu erstellenden schriftlichen Arbeit (bei entsprechender Aufgabenstellung auch unter Einbeziehung praktischer und/oder grafischer Arbeitsformen) mit Diplomcharakter über ein Thema gemäß § 3 sowie deren Präsentation und Diskussion.
-(2) Die Abschlussarbeit an mittleren Schulen (§ 2 Abs. 3 Z 1 lit. b) besteht nach Maßgabe des 3. Abschnittes aus einer schriftlichen Arbeit (bei entsprechender Aufgabenstellung auch unter Einbeziehung praktischer und/oder grafischer Arbeitsformen) mit Abschlusscharakter über ein Thema gemäß § 3 sowie deren Präsentation und Diskussion.
+**Prüfungsgebiet der abschließenden Arbeit (Diplomarbeit)**
+§ 4. Die Diplomarbeit an höheren Schulen (§ 2 Abs. 3 Z 3) besteht nach Maßgabe des 3. Abschnittes aus einer auf vorwissenschaftlichem Niveau zu erstellenden schriftlichen Arbeit (bei entsprechender Aufgabenstellung auch unter Einbeziehung praktischer und/oder grafischer Arbeitsformen) mit Diplomcharakter über ein Thema gemäß § 3 sowie deren Präsentation und Diskussion.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40213776","since":"2019-09-01","amended_by":"BGBl. II Nr. 86/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40266159","since":"2024-11-01","amended_by":"BGBl. II Nr. 296/2024"} -->
 
 **Themenfestlegung, Inhalt und Umfang der abschließenden Arbeit**
 § 5. (1) Die im Einvernehmen zwischen der Betreuerin oder dem Betreuer der abschließenden Arbeit, die oder der über die erforderliche berufliche oder außerberufliche (informelle) Sach- und Fachkompetenz zu verfügen hat, und der Prüfungskandidatin oder dem Prüfungskandidaten zu erfolgende Themenfestlegung und die Vorlage an die Schulleiterin oder den Schulleiter zur Zustimmung hat so rechtzeitig zu erfolgen, dass für die Entscheidung der Schulleiterin oder des Schulleiters gemäß Abs. 2 ein Zeitraum von drei Wochen ab der Vorlage sowie ausreichend Zeit für die Bearbeitung und die kontinuierliche Betreuung der abschließenden Arbeit gewährleistet sind. Nach Möglichkeit sollen Themen für bis zu fünf Prüfungskandidatinnen und Prüfungskandidaten einem übergeordneten komplexen Aufgabenbereich oder Projekt zuordenbar sein, wobei die Eigenständigkeit der Bearbeitung der einzelnen Themen dadurch nicht beeinträchtigt werden darf.
 (2) Das festgelegte Thema ist der Schulleiterin oder dem Schulleiter zur Zustimmung vorzulegen. Die Schulleiterin oder der Schulleiter hat bis spätestens drei Wochen nach Vorlage die Zustimmung zu erteilen oder unter gleichzeitiger Setzung einer Nachfrist die Vorlage eines neuen Themas zu verlangen.
-(3) Im Falle der Nichtbeurteilung oder der negativen Beurteilung des Prüfungsgebietes „Diplomarbeit“ oder des Prüfungsgebietes „Abschlussarbeit“ durch die Prüfungskommission ist innerhalb von längstens vier Wochen ein neues Thema im Sinne des Abs. 1 festzulegen. Die Schulleiterin oder der Schulleiter hat dem Thema innerhalb einer Woche zuzustimmen oder unter Setzung einer Nachfrist die Vorlage eines neuen Themas zu verlangen.
+(3) Im Falle der Nichtbeurteilung oder der negativen Beurteilung des Prüfungsgebietes „Diplomarbeit“ durch die Prüfungskommission ist innerhalb von längstens vier Wochen ein neues Thema im Sinne des Abs. 1 festzulegen. Die Schulleiterin oder der Schulleiter hat dem Thema innerhalb einer Woche zuzustimmen oder unter Setzung einer Nachfrist die Vorlage eines neuen Themas zu verlangen.
 (4) Die schriftliche Arbeit kann im Einvernehmen mit der Prüferin oder dem Prüfer auch in einer von der Prüfungskandidatin oder vom Prüfungskandidaten besuchten lebenden Fremdsprache abgefasst werden.
 (5) Im Rahmen der schriftlichen Arbeit ist ein Abstract zu erstellen, in welchem das Thema, die Problemformulierung und die wesentlichen Ergebnisse schlüssig darzulegen sind. Der Abstract ist in deutscher Sprache sowie in einer besuchten lebenden Fremdsprache abzufassen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40191018","since":"2016-09-01"} -->
+<!-- {"label":"§ 6","id":"NOR40266160","since":"2024-11-01","amended_by":"BGBl. II Nr. 296/2024"} -->
 
 **Durchführung der abschließenden Arbeit**
 § 6. (1) Die schriftliche Arbeit (einschließlich allfälliger praktischer und/oder grafischer Arbeiten) ist als selbstständige Arbeit außerhalb der Unterrichtszeit zu bearbeiten und anzufertigen, wobei Ergebnisse des Unterrichts mit einbezogen werden dürfen. Während der erstmaligen Erstellung hat eine kontinuierliche Betreuung zu erfolgen, die unter Beobachtung des Arbeitsfortschrittes vorzunehmen ist. Die Betreuung umfasst die Bereiche Aufbau der Arbeit, Arbeitsmethodik, Selbstorganisation, Zeitplan, Struktur und Schwerpunktsetzung der Arbeit, organisatorische Belange sowie die Anforderungen im Hinblick auf die Präsentation und Diskussion, wobei die Selbstständigkeit der Leistungen nicht beeinträchtigt werden darf.
-(2) Die Erstellung der Arbeit ist in einem von der Prüfungskandidatin oder vom Prüfungskandidaten zu erstellenden Begleitprotokoll zu dokumentieren, welches jedenfalls den Arbeitsablauf sowie die verwendeten Hilfsmittel und Hilfestellungen anzuführen hat. Das Begleitprotokoll ist der schriftlichen Arbeit beizulegen.
+(2) Die Erstellung der Arbeit ist in einem von der Prüfungskandidatin oder vom Prüfungskandidaten zu erstellenden Begleitprotokoll zu dokumentieren, welches jedenfalls den Arbeitsablauf sowie die verwendeten Hilfsmittel und Hilfestellungen anzuführen hat. Das Begleitprotokoll ist der schriftlichen Arbeit beizulegen. Sofern eine KI-Anwendung genutzt wird, muss diese kenntlich gemacht werden.
 (3) Im Rahmen der Betreuung sind von der Prüferin oder vom Prüfer die für die Dokumentation der Arbeit erforderlichen Aufzeichnungen, insbesondere Vermerke über die Durchführung von Gesprächen im Zuge der Betreuung der Arbeit, zu führen. Die Aufzeichnungen sind dem Prüfungsprotokoll anzuschließen.
-(4) Die Dauer der Präsentation und der Diskussion hat höchstens 15 Minuten pro Prüfungskandidatin und Prüfungskandidat zu betragen.
+(4) Die Dauer der Präsentation und der Diskussion hat höchstens 25 Minuten pro Prüfungskandidatin und Prüfungskandidat zu betragen, wobei der überwiegende Teil für die Diskussion verwendet werden muss.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40250514","since":"2023-01-03","amended_by":"BGBl. II Nr. 2/2023"} -->
+<!-- {"label":"§ 7","id":"NOR40266161","since":"2024-11-01","amended_by":"BGBl. II Nr. 296/2024"} -->
 
 **Prüfungstermine der abschließenden Arbeit**
 § 7. (1) Die erstmalige Abgabe des schriftlichen Teils der abschließenden Arbeit hat bis spätestens vier Wochen vor Beginn der Klausurprüfung zu erfolgen. Die Zeiträume für die Abgabe im Falle der Wiederholung der abschließenden Arbeit sind die erste Unterrichtswoche, die ersten fünf Unterrichtstage im Dezember und die letzten fünf Unterrichtstage im März. In allen Fällen hat die Abgabe sowohl in digitaler Form (in jeder technisch möglichen Form, nicht jedoch mit E-Mail) als auch in zweifach ausgedruckter Form (bei Einbeziehung praktischer und/oder grafischer Arbeitsformen auch unter physischer Beigabe der praktischen und/oder grafischen Arbeiten) zu erfolgen.
-(2) Abweichend von Abs. 1 hat die erstmalige Abgabe der Diplomarbeit an Höheren technischen und gewerblichen (einschließlich kunstgewerblichen) Lehranstalten für Berufstätige gemäß dem 1. Unterabschnitt des 3. Abschnittes, an technischen und gewerblichen (einschließlich kunstgewerblichen) Kollegs (einschließlich der Kollegs für Berufstätige) gemäß dem 3. Unterabschnitt des 3. Abschnittes sowie die erstmalige Abgabe der Abschlussarbeit an gewerblichen, technischen und kunstgewerblichen Fachschulen für Berufstätige gemäß dem 1b. Unterabschnitt des 3. Abschnittes spätestens zwei Wochen vor Beginn der Klausurprüfung und hat die erstmalige Abgabe der Abschlussarbeit an Werkmeister- und Bauhandwerkerschulen für Berufstätige spätestens zwei Wochen vor Beginn der mündlichen Prüfung zu erfolgen.
+(2) Abweichend von Abs. 1 hat die erstmalige Abgabe der Diplomarbeit an Höheren technischen und gewerblichen (einschließlich kunstgewerblichen) Lehranstalten für Berufstätige gemäß dem 1. Unterabschnitt des 3. Abschnittes, an technischen und gewerblichen (einschließlich kunstgewerblichen) Kollegs (einschließlich der Kollegs für Berufstätige) gemäß dem 3. Unterabschnitt des 3. Abschnittes zu erfolgen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40250515","since":"2023-01-03","amended_by":"BGBl. II Nr. 2/2023"} -->
@@ -275,16 +271,8 @@ An den höheren Schulen gemäß § 1 Z 2 und 5 sind nach Wahl der Prüfungskandi
 - 4. „Betriebswirtschaft und Projektmanagement“ oder
 - 5. ein fachtheoretischer Unterrichtsgegenstand oder höchstens zwei fachtheoretische Unterrichtsgegenstände, der bzw. die im Gesamtausmaß von mindestens acht Semesterwochenstunden in den letzten vier Semestern vorgesehen ist bzw. sind (ausgenommen Zuteilungsgegenstände gemäß Abs. 2 und § 23 Abs. 2).
 
-## § 24a
-<!-- {"label":"§ 24a","id":"NOR40227225","since":"2020-11-05"} -->
-
-**1a. Unterabschnitt**
-**Abschlussprüfung an den Meisterschulen für Berufstätige für Damenkleidermacher/innen und Herrenkleidermacher/innen**
-**Abschlussarbeit**
-§ 24a. Das Prüfungsgebiet „Abschlussarbeit“ umfasst den Lehrstoff der fachtheoretischen und fachpraktischen Pflichtgegenstände.
-
 ## § 24b
-<!-- {"label":"§ 24b","id":"NOR40227226","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
+<!-- {"label":"§ 24b","id":"NOR40266155","since":"2024-11-01","amended_by":"BGBl. II Nr. 465/2020"} -->
 
 **Klausurprüfung**
 § 24b. Die Klausurprüfung umfasst eine Klausurarbeit im Prüfungsgebiet „Projekt – Werkstätte und Fertigungstechnik“ (1500 Minuten, praktisch).
@@ -296,21 +284,15 @@ An den höheren Schulen gemäß § 1 Z 2 und 5 sind nach Wahl der Prüfungskandi
 § 24c. (1) Die mündliche Prüfung umfasst eine mündliche Teilprüfung im Prüfungsgebiet „Angewandte Mode- und Fachtheorie“.
 (2) Das Prüfungsgebiet „Angewandte Mode- und Fachtheorie“ gemäß Abs. 1 umfasst die Pflichtgegenstände „Textiltechnologie“, „Kund/innenberatung“, „Schnittkonstruktion, Modellgestaltung und Schnittoptimierung“ sowie „Werkstätte und Fertigungstechnik“.
 
-## § 24d
-<!-- {"label":"§ 24d","id":"NOR40250520","since":"2023-01-03"} -->
+## § 24e
+<!-- {"label":"§ 24e","id":"NOR40266164","since":"2024-11-01","amended_by":"BGBl. II Nr. 296/2024"} -->
 
 **1b. Unterabschnitt**
 **Abschlussprüfung an den gewerblichen, technischen und kunstgewerblichen Fachschulen für Berufstätige (ausgenommen die Meister-, Werkmeister- und Bauhandwerkerschulen für Berufstätige)**
-**Abschlussarbeit**
-§ 24d. Das Prüfungsgebiet „Abschlussarbeit“ umfasst den Lehrstoff der fachtheoretischen und fachpraktischen Pflichtgegenstände.
-
-## § 24e
-<!-- {"label":"§ 24e","id":"NOR40250521","since":"2023-01-03","amended_by":"BGBl. II Nr. 2/2023"} -->
-
 **Klausurprüfung**
 § 24e. (1) Die Klausurprüfung umfasst
 - 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ (180 Minuten, schriftlich) und
-- 2. eine Klausurarbeit im Prüfungsgebiet „Fachklausur“ (480 Minuten, graphisch und/oder praktisch).
+- 2. eine Klausurarbeit im Prüfungsgebiet „Fachklausur“ (480 Minuten, schriftlich oder graphisch und praktisch).
 (2) Das Prüfungsgebiet „Fachklausur“ umfasst den Lehrstoff von höchstens zwei Pflichtgegenständen, die im Gesamtausmaß von mindestens vier Semesterwochenstunden in den letzten vier Semestern unterrichtet wurden (Zuteilungsgegenstände, bei denen es sich in zumindest einem Fall um einen fachpraktischen Pflichtgegenstand handeln muss). Die zugeteilten Pflichtgegenstände sind von der Schulleiterin oder vom Schulleiter innerhalb der ersten drei Wochen nach Beginn jedes Halbjahres für die Prüfungen im folgenden Halbjahr durch Anschlag in der Schule bekanntzumachen.
 
 ## § 24f
@@ -325,20 +307,14 @@ An den höheren Schulen gemäß § 1 Z 2 und 5 sind nach Wahl der Prüfungskandi
 (2) Das Prüfungsgebiet „Schwerpunktkolloquium“ gemäß Abs. 1 Z 1 umfasst den Lehrstoff von höchstens zwei Pflichtgegenständen aus dem Fachbereich (Zuteilungsgegenstände), die in den letzten vier Semestern in einem Gesamtausmaß von mindestens vier Semesterwochenstunden unterrichtet wurden und nicht Gegenstand des Prüfungsgebietes gemäß § 24e Abs. 1 Z 2 sind. Die zugeteilten Pflichtgegenstände sind von der Schulleiterin oder vom Schulleiter innerhalb der ersten drei Wochen nach Beginn jedes Halbjahres für die Prüfungen im folgenden Halbjahr durch Anschlag in der Schule bekanntzumachen.
 (3) Die Prüfungsgebiete „Fachkolloquium“ und „Wirtschaftsrechtlich-betriebstechnisches Kolloquium“ gemäß Abs. 1 Z 2 lit. a und b umfassen jeweils nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten den Lehrstoff von höchstens zwei Pflichtgegenständen aus dem Fachbereich, die in den letzten vier Semestern in einem Gesamtausmaß von mindestens drei Semesterwochenstunden unterrichtet wurden und nicht Gegenstand des Prüfungsgebietes gemäß Abs. 1 Z 1 sind.
 
-## § 25
-<!-- {"label":"§ 25","id":"NOR40250517","since":"2023-01-03"} -->
+## § 26
+<!-- {"label":"§ 26","id":"NOR40266165","since":"2024-11-01","amended_by":"BGBl. II Nr. 296/2024"} -->
 
 **2. Unterabschnitt**
 **Abschlussprüfung an den Werkmeister- und Bauhandwerkerschulen für Berufstätige**
-**Abschlussarbeit**
-§ 25. Das Prüfungsgebiet „Abschlussarbeit“ umfasst den Lehrstoff der fachtheoretischen und fachpraktischen Pflichtgegenstände, wobei zumindest ein fachtheoretischer Pflichtgegenstand den Zuteilungsgegenständen des Prüfungsgebiets „Schwerpunktkolloquium“ (§ 27 Abs. 1 Z 1) zuzuordnen ist. Die Präsentation und Diskussion kann im Rahmen der Ablegung der mündlichen Teilprüfung im Prüfungsgebiet „Schwerpunktkolloquium“ erfolgen. In diesem Fall hat die Dauer der Präsentation und der Diskussion abweichend von § 6 Abs. 4 höchstens 10 Minuten pro Prüfungskandidatin und Prüfungskandidat zu betragen.
-
-## § 26
-<!-- {"label":"§ 26","id":"NOR40250518","since":"2023-01-03","amended_by":"BGBl. II Nr. 2/2023"} -->
-
 **Klausurprüfung**
 § 26. (1) Die Klausurprüfung umfasst eine Klausurarbeit im Prüfungsgebiet „Fachklausur“ (120 Minuten, schriftlich und/oder grafisch und/oder praktisch).
-(2) Das Prüfungsgebiet „Fachklausur“ umfasst den Lehrstoff der Pflichtgegenstände aus dem Fachbereich.
+(2) Das Prüfungsgebiet „Fachklausur“ umfasst den Lehrstoff der Pflichtgegenstände aus dem Fachbereich und hat eine projektorientierte Aufgabenstellung zu enthalten.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40191039","since":"2016-09-01"} -->
@@ -834,16 +810,8 @@ Wurde schulautonom kein Ausbildungsschwerpunkt gewählt, umfasst die Diplomarbei
 (4) Das Prüfungsgebiet „Freigegenstand (mit Bezeichnung des Freigegenstandes)“ gemäß Abs. 1 Z 2 lit. f umfasst nach Wahl der Prüfungskandidatin bzw. des Prüfungskandidaten einen mindestens vier Wochenstunden, im Freigegenstand „Lebende Fremdsprache“ jedoch einen mindestens sechs Wochenstunden unterrichteten Freigegenstand.
 (5) Das Prüfungsgebiet „Seminar (mit Bezeichnung des Seminars)“ gemäß Abs. 1 Z 2 lit. g umfasst nach Wahl der Prüfungskandidatin bzw. des Prüfungskandidaten ein mindestens vier Wochenstunden unterrichtetes Seminar.
 
-## § 45g
-<!-- {"label":"§ 45g","id":"NOR40241528","since":"2022-01-04"} -->
-
-**8c. Unterabschnitt**
-**Abschlussprüfung an der Handelsschule für Berufstätige**
-**Abschlussarbeit**
-§ 45g. Das Prüfungsgebiet „Abschlussarbeit“ umfasst einen Pflichtgegenstand oder mehrere Pflichtgegenstände des Clusters „Entrepreneurship – Wirtschaft und Management“.
-
 ## § 45h
-<!-- {"label":"§ 45h","id":"NOR40241529","since":"2022-01-04","amended_by":"BGBl. II Nr. 1/2022"} -->
+<!-- {"label":"§ 45h","id":"NOR40266156","since":"2024-11-01","amended_by":"BGBl. II Nr. 1/2022"} -->
 
 **Klausurprüfung**
 § 45h. (1) Die Klausurprüfung umfasst
@@ -1085,10 +1053,10 @@ Wurde schulautonom kein Ausbildungsschwerpunkt gewählt, umfasst die Diplomarbei
   - c) „Physiologische Grundlagen“.
 
 ## § 57d
-<!-- {"label":"§ 57d","id":"NOR40257450","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
+<!-- {"label":"§ 57d","id":"NOR40266162","since":"2024-11-01","amended_by":"BGBl. II Nr. 296/2024"} -->
 
 **12b. Unterabschnitt**
-**Diplomprüfung für den Aufbaulehrgang an der Bildungsanstalt für Elementarpädagogik**
+**Reife- und Diplomprüfung für den Aufbaulehrgang an der Bildungsanstalt für Elementarpädagogik**
 **Diplomarbeit**
 § 57d. Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten einen oder zwei Pflichtgegenstände oder den Freigegenstand „Volksgruppensprache“.
 
@@ -1235,7 +1203,7 @@ finden auf abschließende Prüfungen bis zum Wirksamwerden dieser Verordnung gem
 (2) Wenn gemäß § 69 Abs. 9 Z 2 lit. b SchUG-BKV durch Verordnung des Bundesministers oder der Bundesministerin für Bildung das Wirksamwerden der §§ 33 bis 41 SchUG-BKV für einzelne Schulen für abschließende Prüfungen mit späterem Haupttermin als 2017 festgelegt wurde, ist die in Abs. 1 genannte Verordnung an den betreffenden Standorten bis zum festgelegten Zeitpunkt des Wirksamwerdens weiterhin anzuwenden.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40257449","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
+<!-- {"label":"§ 65","id":"NOR40266163","since":"2024-11-01","amended_by":"BGBl. II Nr. 296/2024"} -->
 
 **Inkrafttreten**
 § 65. (1) Diese Verordnung tritt
@@ -1258,6 +1226,9 @@ finden auf abschließende Prüfungen bis zum Wirksamwerden dieser Verordnung gem
 (8) § 18 Abs. 2, § 24 Abs. 3 Z 1, § 42 Abs. 1 Z 3 lit. a und § 42c Abs. 1 Z 3 lit. a in der Fassung der Verordnung BGBl. II Nr. 160/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (9) Das Inhaltsverzeichnis, § 2 Abs. 2 und 2a, der 1a. Abschnitt sowie der 5a. Unterabschnitt des 3. Abschnittes in der Fassung der Verordnung BGBl. II Nr. 207/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab dem Schuljahr 2025/26 Anwendung.
 (10) Das Inhaltsverzeichnis sowie der 12b. Unterabschnitt und der 12c. Unterabschnitt des 3. Abschnitts in der Fassung der Verordnung BGBl. II Nr. 362/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(11) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 296/2024 treten wie folgt in bzw. außer Kraft:
+- 1. Das Inhaltsverzeichnis betreffend die Überschrift des 12b. Unterabschnitts des 3. Abschnitts, das Inhaltsverzeichnis betreffend § 4, § 2 Abs. 3, § 4 samt Überschrift, § 5 Abs. 3, § 6 Abs. 2 und 4, § 7 Abs. 2, § 24e Abs. 1 Z 2, § 26 Abs. 2 sowie die Überschrift des 12b. Unterabschnitts des 3. Abschnitts treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. das Inhaltsverzeichnis betreffend § 24a, § 24d, § 25 sowie § 45g, §§ 24a, 24d, 25 sowie 45g jeweils samt Überschrift treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40191078","since":"2016-09-01"} -->
