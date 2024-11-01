@@ -78,11 +78,11 @@ language_status: "official"
 (2) Soweit der OeNB bereits Meldeinhalte gemäß Abs. 1 vorliegen und diese Daten in den Meldesystemen der OeNB als vorliegend gekennzeichnet sind, kann von der Übermittlung dieser Daten abgesehen werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40238236","since":"2021-12-31","amended_by":"BGBl. II Nr. 433/2021"} -->
+<!-- {"label":"§ 9","id":"NOR40266080","since":"2024-11-01","amended_by":"BGBl. II Nr. 295/2024"} -->
 
 **Risikoansätze**
 § 9. (1) Kreditinstitute haben die Meldungen betreffend die zur Berechnung des Eigenmittelerfordernisses gemäß Art. 92 CRR verwendeten Risikoansätze gemäß der Anlage 2 zu übermitteln. Übergeordnete Kreditinstitute gemäß § 30 Abs. 5 BWG haben dabei die auf konsolidierter Ebene verwendeten Risikoansätze anzugeben, sofern diese von jenen abweichen, welche auf der Einzelinstitutsebene verwendet werden.
-(2) Die Meldungen gemäß Abs. 1 sind sowohl für das Kreditinstitut als auch seine ausländischen Tochterinstitute zu übermitteln.
+(2) Teil A.3 der Anlage 2 ist nur bis 31. Dezember 2029 zu melden.
 (3) Hat das Kreditinstitut keine Erlaubnis zur Verwendung des auf internen Einstufungen basierenden Ansatzes (IRB-Ansatz gemäß Art. 143 CRR, dann sind nur die Meldeinhalte A.1. und B. bis G. der Anlage 2 zu übermitteln.
 
 ## § 10
@@ -104,7 +104,7 @@ language_status: "official"
 - 4. soweit auf Bestimmungen der Delegierten Verordnung (EU) Nr. 153/2013 verwiesen wird, bezieht sich dies auf die Delegierte Verordnung (EU) Nr. 153/2013 zur Ergänzung der Verordnung (EU) Nr. 648/2012 in Bezug auf technische Regulierungsstandards für Anforderungen an zentrale Gegenparteien, ABl. Nr. L 52 vom 23.02.2013 S. 41, in der Fassung der Delegierten Verordnung (EU) 2016/822, ABl. Nr. L 137 vom 26.05.2016 S. 1.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40238237","since":"2021-10-15","amended_by":"BGBl. II Nr. 433/2021"} -->
+<!-- {"label":"§ 11","id":"NOR40266082","since":"2024-11-01","amended_by":"BGBl. II Nr. 295/2024"} -->
 
 **3. Abschnitt**
 **Übergangs- und Schlussbestimmungen**
@@ -113,6 +113,7 @@ language_status: "official"
 (2) Die Verordnung der Finanzmarktaufsichtsbehörde (FMA) zur Stammdatenmeldung (Stammdatenmeldungs-Verordnung – STDM-V), BGBl. II Nr. 474/2006, in der Fassung der Verordnung BGBl. II Nr. 342/2015, tritt mit Ablauf des 31. Dezember 2016 außer Kraft.
 (3) Anlage 1 und Anlage 3 in der Fassung der Verordnung BGBl. II Nr. 39/2020 treten mit 30. März 2020 in Kraft.
 (4) § 3 Z 2, 3, 4 und 5, § 9 Abs. 1 samt Überschrift, § 9 Abs. 3, § 10a samt Überschrift sowie die Anlagen 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 433/2021 treten mit 31. Dezember 2021 in Kraft.
+(5) § 9 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 295/2024 tritt mit dem auf die Kundmachung folgenden Tag in Kraft. § 3 Z 4 und 5, § 9 Abs. 3, § 10a samt Überschrift sowie die Anlagen 1, 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 295/2024 treten mit 1. Jänner 2025 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40238238","since":"2021-12-31","amended_by":"BGBl. II Nr. 433/2021"} -->
