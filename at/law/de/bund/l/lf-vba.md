@@ -46,11 +46,19 @@ language_status: "official"
 - 6. die Ungewissheit hinsichtlich des Vorhandenseins von sowie die Gefährdung durch biologische Arbeitsstoffe, die im Organismus menschlicher Patienten oder von Tieren oder in den von Menschen oder Tieren stammenden Proben, Ausscheidungen oder Abfällen vorhanden sind oder sein könnten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40252678","since":"2023-06-01"} -->
+<!-- {"label":"§ 4","id":"NOR40266073","since":"2024-11-01","amended_by":"BGBl. II Nr. 294/2024"} -->
 
 **Ermittlung und Beurteilung der Gefahren bei unbeabsichtigter Verwendung**
 § 4. (1) Bei unbeabsichtigter Verwendung ist die Ermittlung und Beurteilung der Gefahren anhand von Informationen über Erfahrungen mit vergleichbaren Arbeitsplätzen vorzunehmen. Dabei ist § 3 anzuwenden, soweit dies ohne Kenntnis der Identität des biologischen Arbeitsstoffes möglich ist.
 (2) Sofern bei unbeabsichtigter Verwendung die Identität eines biologischen Arbeitsstoffes bekannt ist, muss überdies eine Zuordnung zu einer Risikogruppe gemäß § 2 vorgenommen werden.
+(3) Zu einer Exposition von Arbeitnehmerinnen und Arbeitnehmern gegenüber einem oder mehreren biologischen Arbeitsstoffen im Sinne einer unbeabsichtigten Verwendung kann es insbesondere während folgender Tätigkeiten kommen:
+- 1. Arbeiten in Nahrungsmittelproduktionsanlagen,
+- 2. Arbeiten in der Landwirtschaft,
+- 3. Tätigkeiten, bei denen Kontakt mit Tieren oder Erzeugnissen tierischen Ursprungs besteht,
+- 4. Arbeiten im Bereich der Gesundheitsfürsorge, einschließlich Isolier- und Post-mortem-Stationen,
+- 5. Arbeiten in klinischen, veterinärmedizinischen und allgemein diagnostischen Labors, außer in diagnostischen mikrobiologischen Labors,
+- 6. Arbeiten in Müllbeseitigungsanlagen,
+- 7. Arbeiten in Abwasserkläranlagen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40252679","since":"2023-06-01"} -->
@@ -171,8 +179,15 @@ language_status: "official"
 - 2. die zu beachtenden Schutzmaßnahmen, sofern biologische Arbeitsstoffe der Risikogruppe 3 oder 4 verwendet werden.
 (3) Arbeitgeberinnen und Arbeitgeber haben sicherzustellen, dass Arbeitnehmerinnen und Arbeitnehmern, denen gemäß § 226 Abs. 4 LAG in Verbindung mit § 5 Abs. 4 dieser Verordnung Impfstoffe zur Verfügung gestellt werden, über Vor- und Nachteile der Impfung und der Nicht-Impfung informiert werden.
 
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40266076","since":"2024-11-01","amended_by":"BGBl. II Nr. 294/2024"} -->
+
+**Verzeichnis der Arbeitnehmerinnen und Arbeitnehmer**
+§ 12a. (1) Das Verzeichnis gemäß § 230 LAG ist auch für Arbeitnehmerinnen und Arbeitnehmer zu führen, die der Einwirkung von bestimmten biologischen Arbeitsstoffen der Gruppe 2 ausgesetzt sind, die in den Organismenlisten (Anhang 2 der VbA) mit dem Hinweis „D“ versehen sind.
+(2) Das Verzeichnis gemäß § 230 LAG ist auch für Arbeitnehmerinnen und Arbeitnehmer zu führen, die Arbeiten durchführen, bei denen ein direkter Kontakt mit bestimmten biologischen Arbeitsstoffen der Gruppe 2 gegeben ist, die in den Organismenlisten (Anhang 2 der VbA) mit dem Hinweis „D*“ versehen sind.
+
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40252687","since":"2023-06-01"} -->
+<!-- {"label":"§ 13","id":"NOR40266074","since":"2024-11-01","amended_by":"BGBl. II Nr. 294/2024"} -->
 
 **Handhabung der Organismenlisten (Anhang 2 der VbA)**
 § 13. (1) Den Risikogruppen zugeordnet sind nur biologische Arbeitsstoffe, die bekanntermaßen Infektionskrankheiten beim Menschen hervorrufen. Nicht berücksichtigt sind:
@@ -189,7 +204,9 @@ language_status: "official"
 - 2. mit „T“: wenn sie Toxine produzieren,
 - 3. mit „V“: wenn ein wirksamer Impfstoff zur Verfügung steht und in der EU registriert ist,
 - 4. mit „(**)“: wenn bei einem biologischen Arbeitsstoff der Risikogruppe 3 eine Infizierung über den Luftweg normalerweise nicht erfolgen kann und daher das diesbezügliche Infektionsrisiko für Arbeitnehmerinnen und Arbeitnehmer begrenzt ist,
-- 5. mit „spp.“: wenn andere Arten als humanpathogen bekannt sind.
+- 5. mit „spp.“: wenn andere Arten als humanpathogen bekannt sind,
+- 6. mit „D“: wenn gemäß § 12a Abs. 1 für Arbeitnehmerinnen und Arbeitnehmer ein Verzeichnis gemäß § 230 LAG zu führen ist,
+- 7. mit „D*“: wenn gemäß § 12a Abs. 2 für Arbeitnehmerinnen und Arbeitnehmer ein Verzeichnis gemäß § 230 LAG zu führen ist.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40266075","since":"2024-10-29","amended_by":"BGBl. II Nr. 294/2024"} -->
