@@ -13,18 +13,14 @@ language_status: "official"
 # Geflügelpest-Verordnung 2007
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40265861","since":"2024-10-22","amended_by":"BGBl. II Nr. 284/2024"} -->
+<!-- {"label":"§ 1","id":"NOR40266220","since":"2024-11-08","amended_by":"BGBl. II Nr. 303/2024"} -->
 
 **1. Teil**
 **Allgemeines, Überwachung und Biosicherheitsmaßnahmen**
 **1. Abschnitt**
 **Allgemeines**
 **Anwendungsbereich**
-§ 1. (1) Diese Verordnung ist anzuwenden auf
-- 1. die Überwachung von Geflügel, von anderen in Gefangenschaft gehaltenen Vögeln und von Wildvögeln auf mögliche Anzeichen des Vorhandenseins des Erregers der Geflügelpest,
-- 2. Biosicherheitsmaßnahmen zum Schutz vor Ausbruch oder Verbreitung der Geflügelpest und
-(Anm.: Z 3 aufgehoben durch Art. 2 Z 2, BGBl. II Nr. 284/2024)
-(Anm.: Abs. 2 aufgehoben durch Art. 2 Z 2, BGBl. II Nr. 284/2024)
+§ 1. Diese Verordnung ist anzuwenden auf die Bekämpfung der Infektion mit den niedrigpathogenen Viren der Aviären Influenza.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40091961","since":"2007-11-10"} -->
@@ -105,94 +101,6 @@ S. 26;
 - 54. VO (EG) 853/2004: Verordnung (EG) Nr. 853/2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs, ABl. Nr. L 139 vom 30.04.2004 S. 55, in der Fassung der Berichtigung ABl. Nr. L 204 vom 04.08.2007 S. 26;
 - 55. Wiederbelegung: neuerliches Besetzen eines geräumten Bestandes mit Geflügel oder anderen in Gefangenschaft gehaltenen Vögeln;
 - 56. Wildvögel: frei lebende Vögel, die nicht in einem Betrieb im Sinne von Z 13 gehalten werden.
-
-## § 3
-<!-- {"label":"§ 3","id":"NOR40091962","since":"2007-11-10"} -->
-
-**2. Abschnitt**
-**Überwachung**
-**Geflügel und Wildvögel**
-§ 3. (1) Geflügel und Wildvögel sind im Rahmen eines Überwachungsprogrammes zur Überprüfung der Prävalenz von Aviären Influenza-Viren in verschiedenen Geflügelspezies stichprobenartig einer Untersuchung zu unterziehen. Hiefür gilt Folgendes:
-- 1. Unter Berücksichtigung der epidemiologischen Gegebenheiten wird von der Bundesministerin für Gesundheit, Familie und Jugend ein Stichprobenplan für alle Bundesländer erstellt und in den „Amtlichen Veterinärnachrichten“ kundgemacht.
-- 2. Bei der Erstellung des Überwachungsprogrammes ist die Risikobewertung der AGES, die laufend aktualisiert wird, zu berücksichtigen.
-- 3. Die Koordination der Probennahmen und die Wahl der Untersuchungsmethode haben durch das nationale Referenzlabor zu erfolgen. Die Maßnahmen gemäß dem Stichprobenplan obliegen dem Landeshauptmann. Die Probennahmen sind von den amtlichen Tierärzten durchzuführen.
-- 4. Die Untersuchungen sind durch das nationale Referenzlabor durchzuführen.
-(2) Bei fraglichen oder positiven Untersuchungsergebnissen bei Geflügel oder anderen in Gefangenschaft gehaltenen Vögeln ist gemäß Teil 2 (Maßnahmen bei Verdacht auf Geflügelpest) vorzugehen.
-(3) Bei fraglichen oder positiven Untersuchungsergebnissen bei Wildvögeln in Bezug auf HPAI ist gemäß der HPAI-Wildvogel-Geflügelpestverordnung 2006 vorzugehen.
-
-## § 4
-<!-- {"label":"§ 4","id":"NOR40091963","since":"2007-11-10"} -->
-
-**Allgemeine Meldepflicht bei Auffinden toter Wasser- oder Greifvögel**
-§ 4. (1) Jede Person, die tote Wasservögel oder tote Greifvögel auffindet, hat dies unverzüglich der Bezirksverwaltungsbehörde zu melden. Der zuständige amtliche Tierarzt hat gegebenenfalls die Bergung verendeter Wasser- oder Greifvögel zu veranlassen und diese an das nationale Referenzlabor einzusenden. Dabei sind entsprechende Biosicherheitsmaßnahmen zu beachten.
-(2) Jeder bestätigte Fall ist von der Behörde unverzüglich dem Landeshauptmann mitzuteilen. Der Landeshauptmann hat der Bundesministerin für Gesundheit, Familie und Jugend darüber zu berichten.
-
-## § 5
-<!-- {"label":"§ 5","id":"NOR40091964","since":"2007-11-10"} -->
-
-**Nationales Referenzlabor; Berichte**
-§ 5. (1) Das nationale Referenzlabor hat der Bundesministerin für Gesundheit, Familie und Jugend vierteljährlich bis zum 15. des Folgemonats einen Bericht nach deren Vorgaben über die Ergebnisse der Untersuchungen nach § 3 Abs. 1 und § 4 Abs. 1 zu übermitteln.
-(2) Fragliche oder positive Untersuchungsergebnisse sind der Bundesministerin für Gesundheit, Familie und Jugend unverzüglich zu melden.
-
-## § 6
-<!-- {"label":"§ 6","id":"NOR40091965","since":"2007-11-10"} -->
-
-**Allgemeine Meldepflicht für Halter von Geflügel und anderen Vögeln**
-§ 6. (1) Die Haltung von Geflügel oder anderen in Gefangenschaft gehaltenen Vögeln ist der Behörde binnen einer Woche ab Aufnahme der Haltung zu melden. Diese Meldepflicht gilt auch für Zoos, Tierheime, Hobbyhaltungen und Kleinhaltungen sowie für Haltungen zu jagdlichen Zwecken (zB Jagdgatter). Ausgenommen von der Meldepflicht ist die Haltung von Heimvögeln, die dauerhaft in geschlossenen Räumen und ohne direkten oder indirekten Kontakt zu anderen Vögeln gehalten werden.
-(2) Die Meldung gemäß Abs. 1 hat schriftlich an die Behörde zu erfolgen und folgende Meldedaten zu enthalten:
-- 1. Name, Anschrift und Geburtsdatum des Tierhalters,
-- 2. eine allfällig vorhandene LFBIS-Nummer,
-- 3. Art der gehaltenen Vögel und deren jeweilige Anzahl sowie
-- 4. gegebenenfalls die Meldung einer Freilandhaltung.
-(3) Die Meldung gemäß Abs. 1 und 2 entfällt für Tierhalter, die
-- 1. bereits eine Meldung auf Grund der jeweils geltenden Bestimmungen
-  - a) der Verordnung zur Verhinderung der Einschleppung der Geflügelpest, BGBl. II Nr. 348/2005, oder
-  - b) der Verordnung zur Festlegung von Maßnahmen zur Verhinderung der Einschleppung der Geflügelpest durch Wildvögel, BGBl. II Nr. 427/2005, oder
-  - c) der Geflügelpest-Risikogebietsverordnung 2006, BGBl. II Nr. 75/2006 idF BGBl. II Nr. 173/2006, oder
-  - d) der Geflügelpest-Biosicherheitsverordnung 2006 abgegeben haben, oder
-- 2. die Haltung von in Abs. 1 genannten Vögeln in einem „Mehrfachantrag Flächen“ (Tierliste) gemäß § 5 der Tierkennzeichnungs- und Registrierungsverordnung 2005 oder 2007 gegenüber der Agrarmarkt Austria (AMA) angegeben haben, oder
-- 3. die Geflügelhaltung in der VIS-Jahreserhebung gemäß Tierkennzeichnungs- und Registrierungsverordnung 2005 oder 2007 gegenüber der Statistik Österreich angegeben haben, sofern keine Enten und Gänse gehalten werden, oder
-- 4. einen Betrieb haben, der gemäß § 3 Abs. 6 der Geflügelhygieneverordnung 2007, registriert ist, oder
-- 5. einen Betrieb haben, der als Erzeugungsbetrieb gemäß der Verordnung über Vermarktungsnormen für Eier, BGBl. II Nr. 347/2004, registriert ist (Amtliches Legehennenregister), oder
-- 6. Mitglieder des anerkannten Geflügelgesundheitsdienstes (Österreichische Qualitätsgeflügelvereinigung, QGV) sind.
-(4) Ebenso ist der Behörde binnen einer Woche ab Beendigung einer Haltung von Geflügel oder anderen in Gefangenschaft gehaltenen Vögeln diese Beendigung schriftlich unter Angabe von
-- 1. Name, Anschrift und Geburtsdatum des Tierhalters, sowie
-- 2. einer allfällig vorhandenen LFBIS-Nummer,
-zu melden.
-
-## § 7
-<!-- {"label":"§ 7","id":"NOR40091966","since":"2007-11-10"} -->
-
-**3. Abschnitt**
-**Biosicherheitsmaßnahmen**
-**Meldepflicht für Veranstaltungen mit Geflügel oder anderen Vögeln**
-§ 7. (1) Die Abhaltung von Tierausstellungen, Tierschauen, Tiermärkten, Tierbörsen und sonstiger Veranstaltungen, bei denen Geflügel oder andere Vögel (alle Arten) ausgestellt, getauscht, gehandelt oder vorgeführt werden, sowie von Vogelflugwettbewerben unterliegt der amtstierärztlichen Überwachung. Derartige Veranstaltungen sind bei der Behörde mindestens eine Woche vor ihrer Abhaltung unter Angabe von Zeit und Ort der Veranstaltung sowie Zahl und Art der verwendeten Vögel anzuzeigen.
-(2) Die Behörde kann in den in Anlage 1 (Gebiete mit erhöhtem Geflügelpest-Risiko) genannten Gebieten unter Berücksichtigung der epidemiologischen Situation Veranstaltungen gemäß Abs. 1 durch Bescheid untersagen oder nur unter Vorschreibung bestimmter Auflagen und Bedingungen zulassen.
-(3) Brieftaubenwettbewerbe dürfen dabei außerhalb der in Anlage 1 genannten Gebiete auch grenzüberschreitend innerhalb des Gemeinschaftsgebietes der Europäischen Union gestattet werden, wenn gesichert ist, dass derartige Wettbewerbe nur außerhalb von Hochrisikogebieten gestartet und beendet werden und die Tiere auch keine solchen Gebiete sowie in Anlage 1 genannte Gebiete überqueren.
-
-## § 8
-<!-- {"label":"§ 8","id":"NOR40250481","since":"2023-01-10"} -->
-
-**Pflichten des Tierhalters in Gebieten mit erhöhtem Geflügelpest-Risiko**
-§ 8. (1) In den in Anlage 1 Teil A genannten Gebieten sind Geflügel und andere in Gefangenschaft gehaltene Vögel dauerhaft in Stallungen oder jedenfalls in geschlossenen Haltungsvorrichtungen, die zumindest oben abgedeckt sind, so zu halten, dass der Kontakt zu Wildvögeln und deren Kot bestmöglich hintangehalten wird und zu wildlebenden Wasservögeln jedenfalls ausgeschlossen ist.
-(2) Ausgenommen von den Anforderungen von Abs. 1 sind Betriebe mit weniger als 50 Tieren, wenn sich diese in Haltungen befinden, bei denen sichergestellt ist, dass in allen gemischten Haltungen von Geflügel und anderen in Gefangenschaft gehaltenen Vögeln eine Trennung der Enten und Gänse von anderem Geflügel derart erfolgt, dass ein direkter und indirekter Kontakt ausgeschlossen ist und
-- 1. das Geflügel durch Netze, Dächer, horizontal angebrachte Gewebe oder andere geeignete Mittel vor dem Kontakt mit Wildvögeln geschützt ist oder
-- 2. die Fütterung und Tränkung der Tiere nur im Stall oder unter einem Unterstand erfolgt, der das Zufliegen von Wildvögeln erschwert und verhindert, dass Wildvögel mit Futter oder Wasser, das für Geflügel und andere in Gefangenschaft gehaltene Vögel bestimmt ist, in Berührung kommt und die Ausläufe gegenüber Oberflächengewässern, an denen sich wildlebende Wasservögel aufhalten können, ausbruchssicher abgezäunt sind.
-(2a) In den in Anlage 1 Teil B genannten Gebieten sind Geflügel und andere in Gefangenschaft gehaltene Vögel in Haltungen zu halten, bei denen sichergestellt ist, dass in allen gemischten Haltungen von Geflügel und anderen in Gefangenschaft gehaltenen Vögeln eine Trennung der Enten und Gänse von anderem Geflügel derart erfolgt, dass ein direkter und indirekter Kontakt ausgeschlossen ist und
-- 1. das Geflügel durch Netze, Dächer, horizontal angebrachte Gewebe oder andere geeignete Mittel vor dem Kontakt mit Wildvögeln geschützt ist oder
-- 2. die Fütterung und Tränkung der Tiere nur im Stall oder unter einem Unterstand erfolgt, der das Zufliegen von Wildvögeln erschwert und verhindert, dass Wildvögel mit Futter oder Wasser, das für Geflügel und andere in Gefangenschaft gehaltene Vögel bestimmt ist, in Berührung kommt und die Ausläufe gegenüber Oberflächengewässern, an denen sich wildlebende Wasservögel aufhalten können, ausbruchssicher abgezäunt sind.
-(3) Die Tränkung der Tiere in Betrieben gemäß den Abs. 1 – 2a darf nicht mit Wasser aus Sammelbecken für Oberflächenwasser, zu dem Wildvögel Zugang haben, erfolgen. Brieftauben dürfen jedenfalls in der Umgebung der Schläge zu Übungs- und Trainingszwecken aufgelassen werden, vorausgesetzt, die Tiere werden im Schlag gefüttert und getränkt.
-(4) Die Reinigung und Desinfektion der Beförderungsmittel, Ladeplätze und Gerätschaften hat mit besonderer Sorgfalt zu erfolgen.
-(5) Über die Anzeigepflicht gemäß 17 TSG hinausgehend, sind in allen Haltungen von Geflügel oder anderen in Gefangenschaft gehaltenen Vögeln in den in Anlage 1 (Gebiete mit erhöhtem Geflügelpest-Risiko) genannten Gebieten jedenfalls folgende Anzeichen der Behörde zu melden:
-- 1. Abfall der Futter- und Wasseraufnahme von mehr als 20% oder
-- 2. Abfall der Eierproduktion um mehr als 5% für mehr als zwei Tage oder
-- 3. Mortalitätsrate höher als 3% in einer Woche.
-
-## § 9
-<!-- {"label":"§ 9","id":"NOR40091968","since":"2007-11-10"} -->
-
-**Kundmachung von Gebieten mit erhöhtem Geflügelpest-Risiko**
-§ 9. Die in Anlage 1 (Gebiete mit erhöhtem Geflügelpest-Risiko) genannten Gebiete sind von der Behörde durch Anschlag an der Amtstafel der betroffenen Gemeinden bekanntzumachen. Hierbei ist eine ergänzende Definition der betroffenen Gebiete durch Nennung von Grundstücksnummern, begrenzenden Straßenzügen oder eine kartographische Darstellung zulässig.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40092001","since":"2007-11-10"} -->
@@ -338,106 +246,8 @@ Wärmebehandlung) zu bearbeiten und zu behandeln, oder
 **Aufhebung der Maßnahmen in NPAI-Restriktionsgebieten**
 § 52. Die in NPAI-Restriktionsgebieten getroffenen Maßnahmen sind mindestens 21 Tage nach Abschluss der Grobreinigung und Erstdesinfektion des Seuchenbetriebes und mindestens 42 Tage nach dem Zeitpunkt der Bestätigung des NPAI-Ausbruches aufrechtzuerhalten und so lange fortzusetzen, bis die Behörde auf der Grundlage von Untersuchungen nach dem Diagnosehandbuch und einer Risikobewertung das Risiko einer NPAI-Verschleppung für geringfügig hält.
 
-## § 53
-<!-- {"label":"§ 53","id":"NOR40092012","since":"2007-11-10"} -->
-
-**5. Teil**
-**Sonstiges und Schlussbestimmungen**
-**1. Abschnitt**
-**Andere Tierarten**
-**Maßnahmen betreffend Schweine und andere Tiere**
-§ 53. (1) Die Behörde hat nach Bestätigung der Präsenz von Geflügelpest in einem Betrieb auch die Schweine im Betrieb nach dem Diagnosehandbuch zu untersuchen, um zu bestätigen oder auszuschließen, dass diese Schweine mit dem Erreger der Geflügelpest infiziert sind oder früher damit infiziert waren. Bis die Laborbefunde vorliegen, dürfen keine Schweine aus dem Betrieb entfernt werden.
-(2) Bestätigen die Laborbefunde nach Abs. 1 das Vorhandensein von Erregern der Geflügelpest in Schweinen, so kann die Behörde genehmigen, dass diese Schweine zu anderen Schweinehaltungsbetrieben oder von der Behörde bestimmten Schlachthöfen verbracht werden, sofern durch Folgeuntersuchungen nachgewiesen wurde, dass das Risiko der Verschleppung von Geflügelpest geringfügig ist.
-(3) Bestätigen die Laborbefunde nach Abs. 1 eine ernsthafte Gefahr für die Gesundheit von Mensch oder Tieren, so hat die Behörde anzuordnen, dass die Schweine so bald wie möglich getötet werden unter Aufsicht des amtlichen Tierarztes, um die Verschleppung des Erregers der Geflügelpest, insbesondere während des Transports, zu vermeiden.
-(4) Bei Bestätigung der Präsenz der Geflügelpest in einem Betrieb kann die Behörde auf Grundlage einer Risikobewertung gemäß AI-Krisenplan die in den Absätzen 1 bis 3 vorgesehenen Maßnahmen auch auf andere Säugetiere innerhalb dieses Betriebs und auf Kontaktbetriebe anwenden.
-(5) Die zuständige Behörde kann nach Bestätigung der Präsenz des Erregers der Geflügelpest in Schweinen oder anderen Säugetieren in einem Betrieb eine Überwachung nach dem Diagnosehandbuchs einleiten, um festzustellen, ob das Virus der Geflügelpest weiterverbreitet wurde.
-
-## § 54
-<!-- {"label":"§ 54","id":"NOR40092013","since":"2007-11-10"} -->
-
-**2. Abschnitt**
-**Reinigung, Desinfektion und Wiederbelegung**
-**Reinigung, Desinfektion und Verfahren für die Inaktivierung des Erregers der Geflügelpest**
-§ 54. (1) Die Reinigung, die Desinfektion und die Behandlung von Betrieben und darin befindlichen Materialien oder Stoffen, die mit Erregern der Geflügelpest kontaminiert sind oder sein könnten, haben unter amtlicher Aufsicht nach
-- 1. den Anweisungen des amtlichen Tierarztes und
-- 2. den Bestimmungen
-  - a) von Anlage 2 (Grundsätze und Verfahrensvorschriften für die Reinigung, Desinfektion und Behandlung von Betrieben),
-  - b) des AI-Krisenplans und
-  - c) des Desinfektionserlasses
-zu erfolgen.
-(2) Gelände oder Weideland, auf dem Geflügel oder andere in Gefangenschaft gehaltene Vögel gehalten wurden und das zu einem Betrieb gehört, in dem Geflügelpest bestätigt wurde, darf nicht zur Haltung von Geflügel oder anderen in Gefangenschaft gehaltenen Vögeln genutzt werden, bis die zuständige Behörde sich davon überzeugt hat, dass alle Erreger der Geflügelpest inaktiviert wurden.
-(3) Die Reinigung, die Desinfektion und die Behandlung von Schlachthöfen, Fahrzeugen, Anhängern oder anderen Beförderungsmitteln, Grenzkontrollstellen und darin befindlichen Materialien oder Stoffen, die mit Erregern der Geflügelpest kontaminiert sind oder sein könnten, hat unter amtlicher Aufsicht nach den Anweisungen des amtlichen Tierarztes zu erfolgen.
-(4) In Betrieben, Schlachthöfen, Fahrzeugen, Anhängern oder anderen Beförderungsmitteln und Grenzkontrollstellen befindliche Ausrüstungen, Materialien oder Stoffe, die mit Erregern der Geflügelpest kontaminiert sind oder sein könnten, und die nicht wirksam gereinigt und desinfiziert oder behandelt werden können, sind unter amtlicher Aufsicht nach den Anweisungen des amtlichen Tierarztes zu vernichten.
-(5) Die zu verwendenden Desinfektionsmittel und ihre jeweilige Konzentration müssen von der zuständigen Behörde zugelassen sein.
-
-## § 55
-<!-- {"label":"§ 55","id":"NOR40092014","since":"2007-11-10"} -->
-
-**Wiederbelegung**
-§ 55. (1) Nach Durchführung der Maßnahmen gemäß § 13 (Maßnahmen in Betrieben bei HPAI-Ausbruch) und § 42 (Maßnahmen in Betrieben bei NPAI-Ausbruch) hat die Behörde sicherzustellen, dass gewerbliche Geflügelhaltungen frühestens 21 Tage nach Abschluss der Feinreinigung und Schlussdesinfektion wiederbelegt werden.
-(2) Nach dem Tag der Wiederbelegung sind in gewerblichen Geflügelhaltungen während eines Beobachtungszeitraums von 21 Tagen folgende Maßnahmen durchzuführen:
-- 1. Das Geflügel ist mindestens einer klinischen Untersuchung durch den amtlichen Tierarzt zu unterziehen. Diese klinische Untersuchung oder, falls mehr als eine klinische Untersuchung durchgeführt wird, die abschließende klinische Untersuchung, ist möglichst nahe am Ende des vorgenannten Zeitraums von 21 Tagen vorzunehmen.
-- 2. Laboruntersuchungen nach dem Diagnosehandbuch;
-- 3. Untersuchung des Geflügels, das während der Wiederbelegungsphase verendet ist, nach dem Diagnosehandbuch;
-- 4. Personen, die gewerbliche Geflügelhaltungen betreten oder verlassen, haben angemessene Biosicherheitsmaßnahmen gemäß § 10 Abs. 2 Z 8 und 9 (Maßnahmen bei Geflügelpest-Verdacht in Betrieben; Biosicherheitsmaßnahmen) gewissenhaft zu beachten und einzuhalten, um zu verhindern, dass Erreger der Geflügelpest verschleppt werden;
-- 5. Geflügel darf während der Beobachtungszeit nur mit Genehmigung der Behörde aus gewerblichen Geflügelhaltungen entfernt werden;
-- 6. der Tierhalter hat über Produktionsdaten einschließlich der Morbiditäts- und Mortalitätsdaten Buch zu führen und diese Aufzeichnungen täglich zu aktualisieren;
-- 7. nennenswerte Änderungen der Produktionsdaten im Sinne von Z 6 sowie andere Unregelmäßigkeiten hat der Tierhalter unverzüglich der Behörde mitzuteilen.
-(3) Auf der Grundlage einer Risikobewertung und nach Erhebungen vor Ort kann der Landeshauptmann die Maßnahmen gemäß Abs. 1 auch in anderen Betrieben als gewerblichen Geflügelhaltungen oder deren Anwendung auf andere Spezies in einer gewerblichen Geflügelhaltung anordnen.
-(4) Die Wiederbelegung von Kontaktbetrieben mit Geflügel darf nur nach den Anweisungen der Behörde auf Grundlage einer Risikobewertung und nach behördlichen Erhebungen vor Ort erfolgen.
-
-## § 56
-<!-- {"label":"§ 56","id":"NOR40092015","since":"2007-11-10"} -->
-
-**3. Abschnitt**
-**Diagnosemethoden und Impfungen**
-**Diagnosemethoden und Diagnosehandbuch**
-§ 56. (1) Die Diagnosestellung, Probenahme und Laboranalyse zum Nachweis der Geflügelpest in Geflügel und andere in Gefangenschaft gehaltene Vögel oder des Erregers der Geflügelpest in Säugetieren haben nach dem Diagnosehandbuch zu erfolgen, damit gewährleistet ist, dass die Geflügelpest nach einheitlichen Methoden diagnostiziert wird.
-(2) Viren der Geflügelpest, ihr Genom und ihre Antigene sowie Impfstoffe dürfen ausschließlich an behördlich zugelassenen Orten, in behördlich zugelassenen Einrichtungen oder Laboratorien, die angemessene Biosicherheitsnormen einhalten, für Forschungs- und Diagnosezwecke oder zur Herstellung von Impfstoffen aufbewahrt, manipuliert oder verwendet werden.
-
-## § 57
-<!-- {"label":"§ 57","id":"NOR40092016","since":"2007-11-10"} -->
-
-**Impfungen**
-§ 57. (1) Impfungen gegen Geflügelpest sind, vorbehaltlich der Ausnahmebestimmung gemäß Abs. 2 und der diesbezüglichen Bestimmungen in § 45a TSG, verboten.
-(2) Mit Bewilligung der Bundesministerin für Gesundheit, Familie und Jugend dürfen auf Antrag und unter Beachtung der in der Bewilligung angeführten Auflagen und Bedingungen Notimpfungen oder präventive Impfungen gegen Geflügelpest durchgeführt werden.
-
-## § 58
-<!-- {"label":"§ 58","id":"NOR40092017","since":"2007-11-10"} -->
-
-**4. Abschnitt**
-**Schlussbestimmungen**
-**Kosten**
-§ 58. (1) Die Kosten für die gemäß § 3 (Überwachung; Geflügel und Wildvögel) durchzuführenden Untersuchungen sind nach § 7 Abs. 2 TGG (Untersuchungskosten) vom Bund zu tragen.
-(2) Für die Kostentragung für die Untersuchungs- und Bekämpfungsmaßnahmen nach den übrigen Bestimmungen dieser Verordnung gilt Abschnitt VII TSG (Bestreitung der durch Vorkehrungen gegen Tierseuchen erwachsenden Kosten).
-
-## § 59
-<!-- {"label":"§ 59","id":"NOR40092018","since":"2007-11-10"} -->
-
-**Sanktionen**
-§ 59. Für den Fall des Verstoßes gegen diese Verordnung sind folgende Bestimmungen anzuwenden:
-- 1. bei Verstößen gegen die §§ 3 und 5 der § 15 TGG (Strafbestimmungen);
-- 2. bei Verstößen gegen die übrigen Bestimmungen dieser Verordnung Abschnitt VIII TSG (Bestimmungen in Betreff der Strafen und Berufungen).
-
-## § 60
-<!-- {"label":"§ 60","id":"NOR40092019","since":"2007-11-10"} -->
-
-**Verweisungen und personenbezogene Bezeichnungen; Überschriften**
-§ 60. (1) Soweit in dieser Verordnung auf andere Verordnungen der Bundesministerin für Gesundheit, Familie und Jugend verwiesen wird, sind diese grundsätzlich in ihrer jeweils geltenden Fassung anzuwenden.
-(2) Bei allen in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
-(3) Die Gliederungs- und Paragraphenüberschriften dieser Verordnung sind kein Bestandteil der Bestimmungen dieser Verordnung selbst, können aber zu ihrer Auslegung unterstützend herangezogen werden.
-
-## § 61
-<!-- {"label":"§ 61","id":"NOR40092020","since":"2007-11-10"} -->
-
-**Umsetzung von EU-Bestimmungen**
-§ 61. Mit dieser Verordnung werden folgende Rechtsvorschriften der Europäischen Gemeinschaft in österreichisches Recht umgesetzt:
-- 1. die Richtlinie 2005/94/EG mit Gemeinschaftsmaßnahmen zur Bekämpfung der Aviären Influenza und zur Aufhebung der Richtlinie 92/40/EG, ABl. Nr. L 10 vom 14.01.2006 S. 16,
-- 2. die Entscheidung 2006/415/EG mit Maßnahmen zum Schutz gegen die hoch pathogene Aviäre Influenza des Subtyps H5N1 bei Geflügel in der Gemeinschaft und zur Aufhebung der Entscheidung 2006/135/EG, ABl. Nr. L 164 vom 16.06.2006 S. 51, in der Fassung der Entscheidung 2006/506/EG, ABl. Nr. L 199 vom 21.07.2006 S. 36, und
-- 3. die Entscheidung 2006/437/EG über die Genehmigung eines Handbuchs zur Diagnose der Aviären Influenza gemäß der Richtlinie 2005/94/EG, ABl. Nr. L 237 vom 31.08.2006 S. 1.
-
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40265860","since":"2024-10-22","amended_by":"BGBl. II Nr. 284/2024"} -->
+<!-- {"label":"§ 62","id":"NOR40266221","since":"2024-11-08","amended_by":"BGBl. II Nr. 303/2024"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Diese Verordnung tritt mit 1. November 2007, nicht aber vor Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
@@ -458,20 +268,7 @@ zu erfolgen.
 (14) Die Anlage 1 in der Fassung von BGBl. II Nr. 103/2024 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (15) Die Anlage 1 in der Fassung von BGBl. II Nr. 140/2024 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (16) Das Inhaltsverzeichnis in der Fassung von BGBl. II Nr. 284/2024 tritt mit dem der Veröffentlichung im Bundesgesetzblatt folgenden Tag in Kraft. § 1 Abs. 1 Z 3 und Abs. 2 sowie die §§ 10 bis 41 samt Überschriften treten mit dem der Veröffentlichung im Bundesgesetzblatt folgenden Tag außer Kraft.
-
-## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40262349","since":"2024-06-04"} -->
-
-**Anlage 1**
-**(zu § 8)**
-**Teil A**
-**Gebiete mit stark erhöhtem Geflügelpest-Risiko**
-Als Gebiete mit stark erhöhtem Risiko gelten folgende Verwaltungseinheiten:
-Derzeit keine Gebiete
-**Teil B**
-**Gebiete mit erhöhtem Geflügelpest-Risiko**
-Als Gebiete mit erhöhtem Risiko gelten folgende Verwaltungseinheiten:
-Derzeit keine Gebiete
+(17) Das Inhaltsverzeichnis sowie der § 1 samt Überschrift in der Fassung von BGBl. II Nr. 303/2024 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Die §§ 3 bis 9, die §§ 53 bis 61 sowie die Anlage 1 samt Überschriften treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40092023","since":"2007-11-10"} -->
