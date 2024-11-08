@@ -108,11 +108,12 @@ Für Verweise auf Rechtsakte in dieser Verordnung gilt Folgendes:
 - 6. soweit auf Bestimmungen der EZB-FINREP-Verordnung verwiesen wird, bezieht sich dies auf die Verordnung (EU) 2015/534 über die Meldung aufsichtlicher Finanzinformationen (EZB/2015/13), ABl. Nr. L 86 vom 31.03.2015 S. 13, in der jeweils geltenden Fassung.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40261091","since":"2024-09-01"} -->
+<!-- {"label":"§ 13","id":"NOR40266241","since":"2024-11-08","amended_by":"BGBl. II Nr. 305/2024"} -->
 
 **§ 13 Inkrafttreten**
 Die gegenständliche Verordnung tritt am 1. September 2024 in Kraft.
 Die Meldeverordnung FinStab 1/2018, BGBl. II Nr. 183/2018, tritt mit Ablauf des 31. August 2024 außer Kraft.
+(3) Der Titel, die Bezeichnungen der Abs. 1 und 2 sowie die Beilagen A2 und C in der Fassung der Verordnung BGBl. II Nr. 305/2024 treten mit 1. Jänner 2025 in Kraft.
 
 ## Anl. 1/1
 <!-- {"label":"Anl. 1/1","id":"NOR40261092","since":"2024-09-01"} -->
