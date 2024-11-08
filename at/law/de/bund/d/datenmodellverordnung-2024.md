@@ -254,12 +254,13 @@ Für Verweise auf Rechtsakte in dieser Verordnung gilt Folgendes:
 - 11. soweit auf Bestimmungen des BWG verwiesen wird, bezieht sich dies auf das Bankwesengesetz, BGBl. Nr. 532/1993 in der jeweils geltenden Fassung;
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40261126","since":"2024-09-01"} -->
+<!-- {"label":"§ 25","id":"NOR40266238","since":"2024-11-08","amended_by":"BGBl. II Nr. 304/2024"} -->
 
 **§ 25 Inkrafttreten**
 - a) Die gegenständliche Verordnung tritt am 1. September 2024 in Kraft.
 Meldungen gemäß § 4 lit. d, e, g und h sind erstmals zum Meldestichtag 30. September 2024 zu erstatten.
-  - b) Die Verordnung der Oesterreichische Nationalbank betreffend die Übermittlung von Meldedaten an die Oesterreichische Nationalbank unter Anwendung eines Datenmodells (Datenmodellverordnung 2018), BGBl. II Nr. 182/2018, tritt mit Ablauf des 31. August 2024 außer Kraft.
+- b) Die Verordnung der Oesterreichische Nationalbank betreffend die Übermittlung von Meldedaten an die Oesterreichische Nationalbank unter Anwendung eines Datenmodells (Datenmodellverordnung 2018), BGBl. II Nr. 182/2018, tritt mit Ablauf des 31. August 2024 außer Kraft.
+- c) § 5 dritter Spiegelstrich, § 11 zweiter und dritter Spiegelstrich, § 12 lit. b, c und d, § 13 lit. a sowie die Beilagen Aa7, Ad, B5 und C5 in der Fassung der Verordnung BGBl. II Nr. 304/2024 treten mit 1. Jänner 2025 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40261127","since":"2024-09-01"} -->
