@@ -13,11 +13,11 @@ language_status: "official"
 # Burgenländische Eignungszonenverordnung für Photovoltaik- und Solar-Freiflächenanlagen
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40025851","since":"2023-10-18","amended_by":"LGBl. Nr. 67/2023"} -->
+<!-- {"label":"§ 1","id":"LBG40027161","since":"2024-11-08","amended_by":"LGBl. Nr. 76/2024"} -->
 
-§ 1
-Örtlicher Geltungsbereich
-Der örtliche Geltungsbereich dieser Verordnung bezieht sich auf die Gebiete der Gemeinden Deutschkreutz, Donnerskirchen, Güssing, Halbturn, Jabing, Kittsee, Mönchhof, Nickelsdorf, Pama, Rotenturm an der Pinka, Schattendorf, Tadten, Tobaj, Trausdorf an der Wulka, Wallern im Burgenland, Andau, Gattendorf, Neudörfl, Neusiedl am See, Weiden am See, Parndorf, Zemendorf-Stöttera, Neutal, Deutsch Kaltenbrunn, Edelstal, Heiligenkreuz im Lafnitztal, Horitschon, Jennersdorf, Neckenmarkt, Draßmarkt, Eisenstadt, Großhöflein, Großpetersdorf, Großwarasdorf, Hornstein, Lutzmannsburg, Markt Allhau, Markt Sankt Martin, Müllendorf, Nikitsch, Pöttsching, Potzneusiedl, Rechnitz, Sankt Andrä am Zicksee, Schachendorf, Schützen am Gebirge, Sigleß, Strem, Wulkaprodersdorf und Zagersdorf.
+**§ 1**
+**Örtlicher Geltungsbereich**
+Der örtliche Geltungsbereich dieser Verordnung bezieht sich auf die Gebiete der Gemeinden Andau, Deutsch Kaltenbrunn, Deutsch Schützen - Eisenberg, Deutschkreutz, Donnerskirchen, Draßmarkt, Edelstal, Eisenstadt, Gattendorf, Großhöflein, Großpetersdorf, Großwarasdorf, Güssing, Halbturn, Heiligenkreuz im Lafnitztal, Horitschon, Hornstein, Jabing, Jennersdorf, Kaisersdorf, Kittsee, Kohfidisch, Lutzmannsburg, Markt Allhau, Markt Sankt Martin, Mönchhof, Müllendorf, Neckenmarkt, Neudörfl, Neusiedl am See, Neutal, Nickelsdorf, Nikitsch, Pama, Parndorf, Pöttsching, Potzneusiedl, Rechnitz, Riedlingsdorf, Rotenturm an der Pinka, Sankt Andrä am Zicksee, Schachendorf, Schattendorf, Schützen am Gebirge, Sigleß, Strem, Tadten, Tobaj, Trausdorf an der Wulka, Unterkohlstätten, Wallern im Burgenland, Weiden am See, Wulkaprodersdorf, Zagersdorf und Zemendorf-Stöttera.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40025300","since":"2023-02-01","amended_by":"LGBl. Nr. 6/2023"} -->
@@ -35,7 +35,7 @@ Der örtliche Geltungsbereich dieser Verordnung bezieht sich auf die Gebiete der
 Es werden die in der Anlage 1 dargestellten Zonen als Eignungszonen gemäß § 53a Abs. 2 Burgenländisches Raumplanungsgesetz 2019 festgelegt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40026053","since":"2023-12-16","amended_by":"LGBl. Nr. 90/2023"} -->
+<!-- {"label":"§ 4","id":"LBG40027162","since":"2024-11-08","amended_by":"LGBl. Nr. 76/2024"} -->
 
 **§ 4**
 **Inkrafttreten**
@@ -44,8 +44,9 @@ Es werden die in der Anlage 1 dargestellten Zonen als Eignungszonen gemäß § 5
 (3) § 1 sowie die Anlage 1 in der Fassung LGBl. Nr. 39/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (4) § 1 sowie die Anlage 1 in der Fassung LGBl. Nr. 67/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (5) Die Anlage 1 in der Fassung der Verordnung LGBl. Nr. 90/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(6) § 1 sowie die Anlage 1 in der Fassung LGBl. Nr. 76/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40026054","since":"2023-12-16","amended_by":"LGBl. Nr. 90/2023"} -->
+<!-- {"label":"Anl. 1","id":"LBG40027163","since":"2024-11-08","amended_by":"LGBl. Nr. 76/2024"} -->
 
 **Anlage 1**
