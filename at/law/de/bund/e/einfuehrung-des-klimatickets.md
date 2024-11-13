@@ -152,7 +152,7 @@ schriftlich (postalisch oder E-Mail) mit.
 (4) Das Verkehrsunternehmen kann nach gemäß Abs. 3 erfolgter Mitteilung des Bundes für den Fall, dass der Rückmeldung gemäß Abs. 2 nicht entsprochen wurde, innerhalb von 4 Wochen (einlangend) beim Bund (Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie) bei sonstiger Präklusion einen schriftlichen Antrag (postalisch oder E-Mail) auf Erlassung eines Bescheides über die Berechnungsergebnisse stellen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40262288","since":"2024-05-30","amended_by":"BGBl. II Nr. 136/2024"} -->
+<!-- {"label":"§ 12","id":"NOR40266261","since":"2024-11-13","amended_by":"BGBl. II Nr. 310/2024"} -->
 
 **Inkrafttreten**
 § 12. (1) Diese Verordnung tritt mit dem ihrer Kundmachung folgenden Tag in Kraft.
@@ -164,6 +164,7 @@ schriftlich (postalisch oder E-Mail) mit.
 (7) Die Beilagen 1 und 4 in der Fassung der Verordnung BGBl. II Nr. 293/2023 treten mit 1. Oktober 2023 in Kraft
 (8) Die Beilagen 1 und 4 in der Fassung der Verordnung BGBl. II Nr. 136/2024 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung im Bundesgesetzblatt in Kraft.
 (9) Die Beilage 5 in der Fassung der Verordnung BGBl. II Nr. 136/2024 tritt mit 1. Juli 2024 in Kraft.
+(10) Die Beilage 1 in der Fassung der Verordnung BGBl. II Nr. 310/2024 tritt mit 1. Jänner 2025 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40262289","since":"2024-05-30","amended_by":"BGBl. II Nr. 136/2024"} -->
