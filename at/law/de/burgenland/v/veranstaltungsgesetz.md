@@ -284,7 +284,7 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
 (4) Die Landesregierung hat jede Änderung oder jedes Erlöschen der Bewilligung von Glückspielautomaten der örtlich zuständigen Bezirksverwaltungsbehörde, im Gebiet der Landeshauptstadt Eisenstadt und der Freistadt Rust der Landespolizeidirektion, sowie der Bundesministerin oder dem Bundesminister für Finanzen unverzüglich nach der Bekanntgabe bekanntzugeben.
 
 ## § 8j
-<!-- {"label":"§ 8j","id":"LBG40021657","since":"2019-11-22","amended_by":"LGBl. Nr. 86/2019"} -->
+<!-- {"label":"§ 8j","id":"LBG40027168","since":"2024-11-15","amended_by":"LGBl. Nr. 78/2024"} -->
 
 **§ 8j**
 **Besuch eines Automatensalons**
@@ -293,15 +293,13 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
 (3) Die Geschäftsleitung eines Automatensalons kann Personen ohne Angabe von Gründen vom Besuch des Automatensalons ausschließen. Die Geschäftsleitung hat ihre Mitarbeiter in Zusammenarbeit mit zumindest einer Spielerschutzeinrichtung im Umgang mit Spielsucht wiederkehrend alle drei Jahre zu schulen.
 (4) Entsteht bei einer Spielerin oder einem Spieler die begründete Annahme, dass Häufigkeit und Intensität ihrer oder seiner Teilnahme am Spiel für den Zeitraum, in welchem sie oder er mit dieser Intensität und Häufigkeit spielt, das Existenzminimum gefährden, hat die Geschäftsleitung wie folgt vorzugehen:
 - 1. Es sind Auskünfte bei einer unabhängigen Einrichtung einzuholen, die Bonitätsauskünfte erteilt.
-  - a) Wird durch diese Auskünfte die begründete Annahme, dass die fortgesetzte und veränderte Teilnahme am Spiel das konkrete Existenzminimum dieser Spielerin oder dieses Spielers gefährdet, bestätigt, hat die Bewilligungsinhaberin durch besonders geschulte Mitarbeiterinnen oder Mitarbeiter mit der Spielerin oder dem Spieler ein Beratungsgespräch zu führen, in welchem die Spielerin oder der Spieler auf die Gefahren der Spielteilnahme und der möglichen Gefährdung des Existenzminimums hingewiesen wird und sind der Spielerin oder dem Spieler Informationen über Beratungseinrichtungen anzubieten.
-  - b) Nimmt die Spielerin oder der Spieler trotz dieses Beratungsgesprächs unverändert häufig und intensiv am Spiel teil oder verweigert sie oder er dieses Beratungsgespräch, ist die Geschäftsleitung verpflichtet, ihr oder ihm den Besuch dieses sowie sämtlicher von der Bewilligungsinhaberin betriebenen Automatensalons oder Betriebsräumlichkeiten mit Einzelaufstellung dauernd oder auf eine bestimmte Zeit zu untersagen oder die Anzahl der Besuche einzuschränken.
-- 2. Ist die Einholung unabhängiger Bonitätsauskünfte nicht möglich oder sind diese nicht aussagekräftig, so hat die Geschäftsleitung
+- 2. Die Geschäftsleitung hat zusätzlich
   - a) durch besonders geschulte Mitarbeiterinnen oder Mitarbeiter mit der Spielerin oder dem Spieler ein Beratungsgespräch zu führen, in welchem die Spielerin oder der Spieler auf die Gefahren der Spielteilnahme und der möglichen Gefährdung des Existenzminimums hingewiesen wird und sind der Spielerin oder dem Spieler Informationen über Beratungseinrichtungen anzubieten.
   - b) Im Anschluss daran ist die Spielerin oder der Spieler zu befragen, ob ihre oder seine Einkommens- und Vermögenssituation derart ist, dass durch ihre oder seine Teilnahme am Spiel ihr oder sein konkretes Existenzminimum gefährdet ist.
   - c) Wird durch das Beratungsgespräch und die Befragung der Spielerin oder des Spielers über eine allfällige Gefährdung ihres oder seines Existenzminimums die begründete Annahme bestätigt, dass die fortgesetzte und nach Häufigkeit und Intensität unveränderte Teilnahme am Spiel ihr oder sein konkretes Existenzminimum gefährden würde, oder verweigert die Spielerin oder der Spieler das Beratungsgespräch oder die Auskunft, ob eine Gefährdung ihres oder seines Existenzminimums vorliegt, ist die Geschäftsleitung verpflichtet, ihr oder ihm den Besuch des Automatensalons oder der Betriebsräumlichkeiten mit Einzelaufstellung dauernd oder auf eine bestimmte Zeit zu untersagen oder die Anzahl der Besuche einzuschränken.
-(5) Eine über die Einholung der unabhängigen Bonitätsauskünfte, das Beratungsgespräch oder die Befragung der Spielerin oder des Spielers hinausgehende Überprüfungs- und Nachforschungspflicht der Geschäftsleitung besteht nicht.
+(5) (Anm.: entfallen mit LGBl. Nr. 78/2024)
 (6) Verletzt die Geschäftsleitung ihre vorgeschriebenen Pflichten und beeinträchtigt die Spielerin oder der Spieler durch die deshalb unveränderte Teilnahme am Spiel ihr oder sein konkretes Existenzminimum, haftet die Bewilligungsinhaberin für die dadurch während der unveränderten Teilnahme am Spiel eintretenden Verluste.
-(7) Die Haftung ist innerhalb von drei Jahren nach dem jeweiligen Verlust bei den ordentlichen Gerichten geltend zu machen. Die Haftung der Bewilligungsinhaberin besteht nicht, sofern die Spielerin oder der Spieler bei ihrer oder seiner Befragung nicht offensichtlich unrichtige oder unvollständige Angaben macht oder wenn ihr bei der Erfüllung ihrer Pflichten nur leichte Fahrlässigkeit vorwerfbar ist.
+(7) Die Haftung ist innerhalb von drei Jahren nach dem jeweiligen Verlust bei den ordentlichen Gerichten geltend zu machen. Die Haftung der Bewilligungsinhaberin besteht nicht, sofern die Spielerin oder der Spieler bei ihrer oder seiner Befragung nicht offensichtlich unrichtige oder unvollständige Angaben macht.
 (8) Den Besucherinnen oder den Besuchern eines Automatensalons ist das Mitführen technischer Hilfsmittel, die geeignet sind, sich oder anderen einen Spielvorteil zu verschaffen, nicht gestattet.
 (9) Ergeben sich begründete Anhaltspunkte dafür, dass eine Person technische Hilfsmittel im Sinne des Abs. 8 mit sich führt, so hat die Geschäftsleitung diese vom Besuch des Automatensalons auszuschließen.
 
@@ -829,7 +827,7 @@ Juristische Personen sind wegen Übertretungen nach Abs. 1 Z 24 auch dann verant
 - 3. Veranstaltungen mit historischem oder traditionellem Charakter.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40023154","since":"2020-12-19","amended_by":"LGBl. Nr. 84/2020"} -->
+<!-- {"label":"§ 26","id":"LBG40027169","since":"2024-11-15","amended_by":"LGBl. Nr. 78/2024"} -->
 
 **XI. Abschnitt**
 **§ 26**
@@ -853,8 +851,8 @@ Juristische Personen sind wegen Übertretungen nach Abs. 1 Z 24 auch dann verant
 (7) § 8j Abs. 7 und § 25 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 8q Abs. 2.
 (8) § 1 Abs. 4 Z 10 und 13a, § 10 Abs. 2 Z 5, § 10 Abs. 2a, § 11 Z 3, § 12 Abs. 2 Z 5 und Z 6 und § 12 Abs. 2a in der Fassung des Gesetzes LGBl. Nr. 18/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (9) § 8d Abs. 3 zweiter Satz gilt rückwirkend auch für jene Fälle, in denen der Bescheid vor dem Inkrafttreten des Gesetzes LGBl. Nr. 38/2017 aufgehoben wurde.
-(10) § 8b Abs. 5, § 8d Abs. 3 erster und dritter Satz, § 8e Abs. 3, § 8g Abs. 1 und 2, § 8h Abs. 2 Z 7, § 12 Abs. 2 Z 4 und 6 und § 17 Abs. 1 treten mit dem der Kundmachung folgenden Tag in Kraft.
-(11) § 12 Abs. 1 zweiter, dritter und vierter Satz, § 25 Abs. 1 Z 30 und 31 und § 25 Abs. 2 Z 2 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(10) § 8b Abs. 5, § 8d Abs. 3 erster und dritter Satz, § 8e Abs. 3, § 8g Abs. 1 und 2, § 8h Abs. 2 Z 7, § 12 Abs. 2 Z 4 und 6 und § 17 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 38/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(11) § 12 Abs. 1 zweiter, dritter und vierter Satz, § 25 Abs. 1 Z 30 und 31 und § 25 Abs. 2 Z 2 in der Fassung des Gesetzes LGBl. Nr. 27/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (12) §§ 8m bis 8y, § 25 Abs. 1 Z 9 und 24, § 27 und § 29 in der Fassung des Gesetzes LGBl. Nr. 56/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (13) § 1 Abs. 1, § 1 Abs. 4 Z 15 und 16, § 3 Z 7, § 14 Abs. 2, § 23 Abs. 1 und § 25 Abs. 1 Z 1 in der Fassung des Gesetzes LGBl. Nr. 86/2019 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt § 8j Abs. 6 zweiter Satz außer Kraft.
 (14) Die im Zeitpunkt des Inkrafttretens dieses Gesetzes LGBl. Nr. 86/2019 bestehenden Lichtspielbetriebe können auf Grund der bis dahin erteilten Bewilligungen weitergeführt werden.
@@ -862,6 +860,7 @@ Juristische Personen sind wegen Übertretungen nach Abs. 1 Z 24 auch dann verant
 (16) Die Überschrift zu § 8c, § 8c Abs. 1 Z 3, § 8r Abs. 6, § 8s Abs. 5 und 8 bis 10, § 25 Abs. 1 Z 9, 24 und 25, § 25 Abs. 2 Z 5, § 25 Abs. 6 bis 11 und § 29 Abs. 1 Z 1 und 2 in der Fassung des Gesetzes LGBl. Nr. 35/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (17) § 8o Abs. 2 Z 1, Abs. 4a und 6, § 8q Abs. 3, § 8r Abs. 1a und 11, § 8s Abs. 3, 6a, 11 und 12, § 29 Abs. 1 Z 1 und Abs. 2 Z 4 und 5 in der Fassung des Gesetzes LGBl. Nr. 84/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (18) § 8b Abs. 6 in der Fassung der Z 1 des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft; § 8b Abs. 6 in der Fassung der Z 2 des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2022 in Kraft.
+(19) § 8j Abs. 4 und 7 sowie § 26 Abs. 10 und 11 in der Fassung des Gesetzes LGBl. Nr. 78/2024 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 8j Abs. 5.
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG40021197","since":"2019-08-03","amended_by":"LGBl. Nr. 56/2019"} -->
