@@ -31,7 +31,13 @@ In den Verkaufsstellen dürfen Lebensmittel und Fleischprodukte, Erfrischungen s
 Die Beschäftigung von Arbeitnehmerinnen/Arbeitnehmern mit Verkaufstätigkeiten und alle damit im Zusammenhang stehenden Tätigkeiten ist nicht erlaubt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40026678","since":"2024-06-28"} -->
+<!-- {"label":"§ 4","id":"LBG40027170","since":"2024-11-15","amended_by":"LGBl. Nr. 79/2024"} -->
 
 **§ 4**
-Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2) Die Anlage in der Fassung der Verordnung LGBl. Nr. 79/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"LBG40027171","since":"2024-11-15","amended_by":"LGBl. Nr. 79/2024"} -->
+
+**Anlage**
