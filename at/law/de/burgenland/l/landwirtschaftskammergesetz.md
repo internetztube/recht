@@ -369,15 +369,14 @@ ist der für Zwecke der Grundsteuer ermittelte Messbetrag bzw. jener besondere M
 (4) Die Höhe der Kammerbeiträge ist jedem Beitragspflichtigen von der Landwirtschaftskammer mit Bescheid vorzuschreiben. Der Kammerbeitrag ist jeweils zur Hälfte bis spätestens 15. Juni und 15. Dezember fällig, wobei bei den im § 3 Abs. 1 Z 3 genannten Kammermitgliedern das Einkommen des vorhergegangenen Kalenderjahres, bei den im § 3 Abs. 1 Z 4 genannten Kammermitgliedern der jeweils letzte gültige Einheitswert, zugrunde zu legen ist.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40005402","since":"2002-07-16"} -->
+<!-- {"label":"§ 27","id":"LBG40027179","since":"2024-11-19","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 27**
 **Beitrag des Landes**
-(1) Das Land hat die durch die Kammer zu besorgenden Aufgaben (§ 6) durch einen Beitrag nach Maßgabe des Abs. 2 zu fördern.
-(2) Das nicht anderweitig gedeckte und von der Landesregierung im Rahmen eines Fördervertrages anerkannte Regieerfordernis sowie das anerkannte Erfordernis für die sachlichen Ausgaben zur Durchführung des im § 6 festgelegten Aufgabenkreises der Landwirtschaftskammer wird aus Landesmitteln bestritten, sofern dafür nicht ausreichend Bundesmittel zufließen.
+Das Land hat die Landwirtschaftskammer entsprechend dem Aufwand, der für die in § 6 zu besorgenden Aufgaben erbracht wird und im Einvernehmen mit der Landesregierung festgelegt wird, zu fördern.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG40022302","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 28","id":"LBG40022436","since":"2021-01-01","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **§ 28**
 **Jahresvoranschlag, Rechnungsabschluss**
@@ -1283,7 +1282,7 @@ Der Befragungstag kann mit dem Tag der Wahl der Mitglieder der Vollversammlung z
 (6) § 21 Abs. 7 und § 23 Abs. 6 gelten sinngemäß auch für solche Personen, die im Zeitpunkt des Inkrafttretens dieser Bestimmung bereits einen Anspruch auf Leistungen, etwa auch aufgrund einer Vereinbarung gemäß § 23 Abs. 5 oder § 110 Abs. 5, erworben oder solche Leistungen bereits bezogen haben oder daraus eine entsprechende Anwartschaft auf eine künftige Ruhegenussleistung erworben haben.
 
 ## § 111
-<!-- {"label":"§ 111","id":"LBG40023132","since":"2020-12-17","amended_by":"LGBl. Nr. 83/2020"} -->
+<!-- {"label":"§ 111","id":"LBG40027180","since":"2024-11-19","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 111**
 **Inkrafttreten, Außerkrafttreten**
@@ -1296,6 +1295,9 @@ Der Befragungstag kann mit dem Tag der Wahl der Mitglieder der Vollversammlung z
 (7) Die Änderung des Inhaltsverzeichnisses, die Überschrift des § 10 sowie § 10 Abs. 1 und 3 in der Fassung des Gesetzes LGBl. Nr. 63/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (8) § 28 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 25/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (9) § 28 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2021 in Kraft.
+(10) In der Fassung des Gesetzes LGBl. Nr. 81/2024 treten in Kraft:
+- 1. § 27 mit dem der Kundmachung folgenden Tag;
+- 2. das Inhaltsverzeichnis, § 3 Abs. 3, § 5 Abs. 1, §§ 10, 12 Abs. 1, § 17 Abs. 4 und § 22 Abs. 2, 3 und 4 mit 1. Jänner 2025; gleichzeitig treten das 2. und 3. Hauptstück samt Überschriften sowie die §§ 29 bis 108 und die Anlagen 1 bis 4 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40005486","since":"2002-07-16"} -->
