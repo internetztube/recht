@@ -159,7 +159,7 @@ language_status: "official"
 - 4. Investmentfondsgesetz 2011 – InvFG 2011, BGBl. I Nr. 77/2011, in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40238232","since":"2021-10-15","amended_by":"BGBl. II Nr. 431/2021"} -->
+<!-- {"label":"§ 15","id":"NOR40266327","since":"2024-11-21","amended_by":"BGBl. II Nr. 316/2024"} -->
 
 **3. Abschnitt**
 **Schlussbestimmungen**
@@ -167,3 +167,4 @@ language_status: "official"
 § 15. (1) Diese Verordnung tritt mit 1. Jänner 2014 in Kraft.
 (2) § 2 Abs. 1, § 3 Abs. 1, § 5 Abs. 1 und 2, § 6, § 10, § 12 Abs. 1 und § 14 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 235/2014 treten mit 1. Oktober 2014 in Kraft.
 (3) § 1, § 2 Abs. 1, § 4 Z 2, § 11 Abs. 1 erster Satz und § 14 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 431/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 2 Abs. 4, § 4 Z 9 und § 10 samt Überschrift treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 431/2021 außer Kraft.
+(4) § 2 Abs. 1, § 11 Abs. 2 und § 14 in der Fassung der Verordnung BGBl. II Nr. 316/2024 treten mit 17. Jänner 2025 in Kraft.
