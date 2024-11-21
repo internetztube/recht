@@ -83,8 +83,9 @@ language_status: "official"
 § 9. Garantien gemäß § 2 Abs. 1 Z 5 Bausparkassengesetz sind in die Grenzen für die in § 2 Abs. 1 Z 1 und 2 Bausparkassengesetz genannten Bankgeschäfte einzurechnen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40111272","since":"2010-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40266322","since":"2024-11-21","amended_by":"BGBl. II Nr. 317/2024"} -->
 
 **Inkrafttreten**
 § 10. (1) Diese Verordnung tritt mit 1. Jänner 2010 in Kraft.
 (2) Die Verordnung des Bundesministers für Finanzen zur Durchführung des Bausparkassengesetzes, BGBl. 1993/880 in der Fassung BGBl. II 2001/412 tritt mit Ablauf des 31. Dezember 2009 außer Kraft.
+(3) § 1 Abs. 1, § 2 Abs. 1, § 3 Abs. 1, § 5 bis § 9 sowie die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 317/2024 treten mit 30. November 2024 in Kraft.
