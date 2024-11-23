@@ -382,7 +382,7 @@ als abgeschlossen.
 §30. Verweisungen in dieser Verordnung auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40119024","since":"2010-07-01"} -->
+<!-- {"label":"§ 31","id":"NOR40266382","since":"2024-11-23","amended_by":"BGBl. II Nr. 320/2024"} -->
 
 **6. Abschnitt**
 **Schluss- und Übergangsbestimmungen**
@@ -407,6 +407,7 @@ als abgeschlossen.
 - 4. die erfolgreich abgeschlossene Grundausbildung nach der Verordnung der Bundesministerin für Justiz über die Grundausbildung für den Gerichtsvollzieherfachdienst in der Entlohnungsgruppe v3 (Gerichtsvollzieher-Ausbildungsverordnung-v3), BGBl. II Nr. 94/2007;
 - 5. die erfolgreich abgeschlossene Grundausbildung nach der Verordnung des Bundesministers für Justiz, mit der die Ausbildung für die Gerichtsvollzieherfachprüfung und die Gerichtsvollzieherfachprüfung geregelt werden, BGBl. Nr. 507/1973;
 - 6. die erfolgreich abgeschlossene Grundausbildung nach der Verordnung des Bundesministers für Justiz vom 28. Dezember 1979 über die Grundausbildung für die Verwendungsgruppe C — Bezirksanwalt, BGBl. Nr. 27/1980.
+(10) § 7 Abs. 1 Z 1 in der Fassung der Verordnung BGBl. II Nr. 320/2024 tritt mit 1. Jänner 2025 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40119025","since":"2010-07-01"} -->
