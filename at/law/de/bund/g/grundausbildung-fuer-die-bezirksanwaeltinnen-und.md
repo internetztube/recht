@@ -230,7 +230,7 @@ teilweise oder zur Gänze an der Teilnahme an diesem gehindert, so ist der Bedie
 § 20. Verweisungen in dieser Verordnung auf andere Rechtsvorschriften des Bundes sind, soweit nicht anderes bestimmt ist, als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40132730","since":"2011-11-01"} -->
+<!-- {"label":"§ 21","id":"NOR40266384","since":"2024-11-23","amended_by":"BGBl. II Nr. 320/2024"} -->
 
 **Schluss- und Übergangsbestimmungen**
 § 21. (1) Diese Verordnung tritt mit 1. November 2011 in Kraft.
@@ -243,3 +243,4 @@ teilweise oder zur Gänze an der Teilnahme an diesem gehindert, so ist der Bedie
   - b) die in § 8 Abs. 2 Z 5, 6 und 7 aufgezählten Module bis spätestens 30. Juni 2014
 zu absolvieren sind. Über die in lit. a angeführten Module sind entsprechend den Festlegungen der vorstehenden Verordnung und des Bundesministeriums für Justiz Prüfungen abzulegen. Im Übrigen gelten für die Organisation und Durchführung der Lehrgänge im Rahmen dieser Übergangsvorschrift die Bestimmungen der vorliegenden Verordnung sinngemäß; erforderlichenfalls sind vom Bundesministerium für Justiz ergänzende Festlegungen zu treffen.
 (5) Soweit einzelne der in Abs. 4 genannten Module bereits im Rahmen von Fortbildungsveranstaltungen absolviert wurden, können diese teilweise oder zur Gänze angerechnet werden (§ 30 BDG 1979). Im Fall einer Anrechnung ist der Inhalt des angerechneten Moduls nicht zum Gegenstand einer Prüfung nach Abs. 4 Z 2 letzter Satz zu machen.
+(6) § 5 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 320/2024 tritt mit 1. Jänner 2025 in Kraft.
