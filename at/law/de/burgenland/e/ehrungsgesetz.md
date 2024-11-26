@@ -47,3 +47,10 @@ Das Land Burgenland und die Gemeinden sind berechtigt, Ehrungen selbst zu verlau
 
 **§ 6**
 Aufgaben, die gemäß §§ 4 und 5 von den Gemeinden wahrgenommen werden, sind solche des eigenen Wirkungsbereichs.
+
+## § 7
+<!-- {"label":"§ 7","id":"LBG40027387","since":"2024-11-26","amended_by":"LGBl. Nr. 85/2024"} -->
+
+**§ 7**
+**Inkrafttreten**
+§ 1 in der Fassung des Gesetzes LGBl. Nr. 85/2024 tritt mit 1. Jänner 2025 in Kraft.
