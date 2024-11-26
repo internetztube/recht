@@ -899,7 +899,7 @@ Eine aus zwei oder mehreren neuen mittelgroßen Feuerungsanlagen oder Blockheizk
 (5) Eine Registrierung nach Abs. 1 ist nicht erforderlich, wenn die Anlage bereits aufgrund einer bundesrechtlichen Verpflichtung registriert worden ist.
 
 ## § 46
-<!-- {"label":"§ 46","id":"LBG40020935","since":"2019-07-01"} -->
+<!-- {"label":"§ 46","id":"LBG40027379","since":"2024-11-26","amended_by":"LGBl. Nr. 83/2024"} -->
 
 **§ 46**
 **Pflichten von Betreiberinnen oder Betreibern mittelgroßer Feuerungsanlagen**
@@ -917,16 +917,17 @@ Die in Z 2 bis 5 genannten Daten und Informationen sind mindestens sechs Jahre l
 - 1. Informationen und Unterlagen, aus denen sich die Überschreitung der Emissionsgrenzwerte ergibt, und
 - 2. Informationen und Unterlagen, aus denen sich die neuerliche Einhaltung der Emissionsgrenzwerte ergibt.
 (6) Die Betreiberin oder der Betreiber hat die An- und Abfahrzeiten mittelgroßer Feuerungsanlagen möglichst kurz zu halten.
+(7) Verursacht die Nichteinhaltung der Anforderungen dieses Gesetzes oder der mit Verordnung gemäß § 4 Abs. 1 festgelegten Emissionsgrenzwerte eine erhebliche Verschlechterung der Luftqualität vor Ort, ist der Betrieb der mittelgroßen Feuerungsanlage auszusetzen, bis die Emissionsgrenzwerte wieder eingehalten werden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40024978","since":"2022-09-29","amended_by":"LGBl. Nr. 71/2022"} -->
+<!-- {"label":"§ 47","id":"LBG40027380","since":"2024-11-26","amended_by":"LGBl. Nr. 83/2024"} -->
 
 **§ 47**
 **Behebung von Mängeln**
 (1) Werden bei einer mittelgroßen Feuerungsanlage andere Mängel als die Überschreitung der mit Verordnung festgelegten Emissionsgrenzwerte festgestellt, ist die Feuerungsanlage ohne vermeidbare Verzögerungen innerhalb einer festgesetzten angemessenen Frist zu sanieren.
 (2) Sämtliche Mängel, die bei einer mittelgroßen Feuerungsanlage im Rahmen einer wiederkehrenden Überprüfung festgestellt werden, sind im Prüfbericht festzuhalten. Die Bestimmungen des § 32 Abs. 3, 4, 6 bis 9 gelten sinngemäß.
 (3) Erlangt die Behörde aufgrund einer Verständigung gemäß § 32 Abs. 4 oder auf sonstige Weise von einem Mangel Kenntnis, so hat sie der Betreiberin oder dem Betreiber einer Anlage nach Durchführung einer außerordentlichen Überprüfung im Sinne des § 30 dessen Behebung ohne vermeidbare Verzögerungen innerhalb einer festgesetzten angemessenen Frist aufzutragen. Ergibt sich bei der außerordentlichen Überprüfung, dass die Voraussetzungen des § 32 Abs. 1 erfüllt sind, ist die Vorgehensweise nach § 32 Abs. 1 einzuhalten.
-(4) Verursachen die festgestellten Mängel eine erhebliche Verschlechterung der Luftqualität vor Ort, so hat die Behörde die Möglichkeit zur sofortigen Aussetzung des Betriebs zu prüfen und nach § 32 Abs. 8 vorzugehen.
+(4) Erlangt die Behörde Kenntnis vom Vorliegen eines Verstoßes gegen § 46 Abs. 7, hat die Behörde die Betreiberin oder den Betreiber aufzufordern, den Betrieb der mittelgroßen Feuerungsanlage auszusetzen. Kommt die Betreiberin oder der Betreiber dieser Aufforderung binnen einer angemessenen Frist nicht nach und liegt der Verstoß gegen § 46 Abs. 7 weiterhin vor, ist von Gefahr in Verzug wegen einer erheblichen Verschlechterung der Luftqualität auszugehen und hat die Behörde gemäß § 32 Abs. 8 Z 2 ein Benützungsverbot der Anlage auszusprechen.
 
 ## § 48
 <!-- {"label":"§ 48","id":"LBG40023968","since":"2021-09-29","amended_by":"LGBl. Nr. 70/2021"} -->
@@ -1098,7 +1099,7 @@ Als Erreichbarkeitsdaten gelten Telefonnummern und E-Mail-Adressen. Grundstücks
 (2) Das Gesetz in der Fassung LGBl. Nr. 70/2021 wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer 2021/115/A).
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40024980","since":"2022-09-29","amended_by":"LGBl. Nr. 71/2022"} -->
+<!-- {"label":"§ 56","id":"LBG40027381","since":"2024-11-26","amended_by":"LGBl. Nr. 83/2024"} -->
 
 **§ 56**
 **Inkrafttreten und Außerkrafttreten**
@@ -1109,3 +1110,6 @@ Als Erreichbarkeitsdaten gelten Telefonnummern und E-Mail-Adressen. Grundstücks
 (5) § 43 in der Fassung des Gesetzes LGBl. Nr. 31/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (6) Das Inhaltsverzeichnis, die Überschriften des 2., 5., 7. und 9. Abschnittes, § 1 Abs. 1, § 2 Abs. 1 und 2, §§ 3, 4 Abs. 1 bis 3, §§ 7, 8 Abs. 1 bis 3 und 5, § 9 Abs. 1 bis 5, §§ 11, 12 Abs. 1 und 3 bis 5, § 13 Abs. 1, § 14 Abs. 1 und 6, § 16 Abs. 4, §§ 17, 19 Abs. 1, § 20 Abs. 1, 2 und 5 bis 7, § 21 Abs. 1 und 3, § 22 Abs. 9, § 23 Abs. 1 und 2, § 24 Abs. 1 und 4, § 25 Abs. 2 bis 6, §§ 26 und 27, 28 Abs. 1 und 4, § 29 Abs. 3, § 30 Abs. 1 und 3, § 32 Abs. 1, 3, 4, 5, 5a, 5b und 6, § 33 Abs. 3 und 5, § 34, 6. und 6a. Abschnitt samt Überschriften, §§ 37, 38 Abs. 1 bis 3, § 40 Abs. 1, 2, 4 bis 6, § 41 Abs. 1 und 2, § 42 Abs. 2, §§ 43, 48 Abs. 2, § 49 Abs. 1, 2, 4 und 7, § 50 Abs. 3 und 4, § 51 Abs. 1, § 52 Abs. 2 und 3, §§ 53, 54 Abs. 4 und § 55 in der Fassung des Gesetzes LGBl. Nr. 70/2021 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 3 Z 31 und 55, § 51 Abs. 1 Z 12 und 13 und § 54 Abs. 5 bis 7.
 (7) § 2 Abs. 3, §§ 3, 4 Abs. 3a, § 45 Abs. 1, § 47 Abs. 4 sowie § 52 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 71/2022 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 29 Abs. 2.
+(8) In der Fassung des Gesetzes LGBl. Nr. 83/2024 treten in Kraft:
+- 1. § 46 Abs. 7 und § 47 Abs. 4 mit dem der Kundmachung folgenden Tag;
+- 2. § 6 Abs. 1a mit 1. Jänner 2025.
