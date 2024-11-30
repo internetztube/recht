@@ -13,23 +13,25 @@ language_status: "official"
 # Burgenländisches Landeslehrerinnen und -lehrer Diensthoheitsgesetz 1995
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40020202","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
+<!-- {"label":"§ 1","id":"LBG40027389","since":"2024-11-30","amended_by":"LGBl. Nr. 86/2024"} -->
 
 **§ 1**
 **Allgemeines**
-(1) Die Ausübung der Diensthoheit über die in einem öffentlich-rechtlichen Dienstverhältnis zum Land stehenden Lehrerinnen oder Lehrer (Landeslehrerinnen oder -lehrer) für Volks- und Hauptschulen, Neue Mittelschulen, Sonderschulen und Polytechnische Schulen sowie für Berufsschulen und über die Personen, die einen Anspruch auf Ruhe- und Versorgungsbezug aus einem solchen Dienstverhältnis einer Landeslehrerin oder eines Landeslehrers haben, sowie über Landesvertragslehrerinnen und Landesvertragslehrer obliegt den im folgenden genannten Dienstbehörden.
+(1) Die Ausübung der Diensthoheit über die in einem öffentlich-rechtlichen Dienstverhältnis zum Land stehenden Lehrerinnen oder Lehrer (Landeslehrerinnen oder -lehrer) für Volksschulen, Mittelschulen, Sonderschulen und Polytechnische Schulen sowie für Berufsschulen und öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen und über die Personen, die einen Anspruch auf Ruhe- und Versorgungsbezug aus einem solchen Dienstverhältnis einer Landeslehrerin oder eines Landeslehrers haben, sowie über Landesvertragslehrerinnen und Landesvertragslehrer obliegt den im folgenden genannten Dienstbehörden.
 (2) Bei der Besetzung der Schulcluster-Leitung von Schulclustern, an denen Bundes- und Pflichtschulen beteiligt sind, sind § 14a Abs. 11 Landesvertragslehrpersonengesetz 1966 - LVG, BGBl. Nr. 172/1966, in der Fassung des Bundesgesetzes BGBl. I Nr. 167/2017, iVm. § 26f Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 167/2017, § 2 Abs. 1 lit. e und f auf Landesvertragslehrpersonen sinngemäß anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40022501","since":"2020-02-19","amended_by":"LGBl. Nr. 33/2020"} -->
+<!-- {"label":"§ 2","id":"LBG40027390","since":"2024-11-30","amended_by":"LGBl. Nr. 86/2024"} -->
 
 **§ 2**
 **Zuständigkeit der Landesregierung**
 Der Landesregierung obliegt unbeschadet der ihr als oberstem Vollzugsorgan des Landes zustehenden Befugnisse
-- a) die Festsetzung des Dienstpostenplanes (Stellenplanes) gemäß Art. VI Abs. 2 Bundesverfassungsgesetz, BGBl. Nr. 215/1962;
+- a) die Festsetzung des Dienstpostenplanes (Stellenplanes) gemäß Art. IV Abs. 2 Bundesverfassungsgesetz, BGBl. Nr. 215/1962, auf Vorschlag der Bildungsdirektion;
 - b) die Entsendung eines Mitglieds in die Begutachtungskommission für die Besetzung der an einer Pflichtschule errichteten Schulcluster-Leitung gemäß § 26f Abs. 2 Z 1 lit. b LDG 1984;
 - c) die Mitwirkung bei der Auswahl bezüglich der Schulcluster-Leitung gemäß § 26f Abs. 2 Z 3 LDG 1984;
-- d) die Auswahl bezüglich der Leitungsfunktionen an Pflichtschulen (Pflichtschulclustern) gemäß § 26a Abs. 11 LDG 1984.
+- d) die Auswahl bezüglich der Leitungsfunktionen an Pflichtschulen (Pflichtschulclustern) gemäß § 26a Abs. 11 LDG 1984;
+- e) die Festsetzung des Dienstpostenplanes (Stellenplanes) für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen gemäß Art. IV Abs. 2 des Bundesverfassungsgesetzes, BGBl. Nr. 316/1975, auf Vorschlag der Bildungsdirektion;
+- f) die Auswahl von Leiterinnen und Leitern öffentlicher land- und forstwirtschaftlicher Berufs- und Fachschulen (Schulleiterinnen bzw. Schulleitern) nach den bundesgesetzlichen Vorschriften.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40020206","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
@@ -50,12 +52,12 @@ Der Landesregierung obliegt unbeschadet der ihr als oberstem Vollzugsorgan des L
 (Anm.: entfallen mit LGBl. Nr. 32/2014)
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40020207","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
+<!-- {"label":"§ 6","id":"LBG40027391","since":"2024-11-30","amended_by":"LGBl. Nr. 86/2024"} -->
 
 **§ 6**
 **Zuständigkeit der Bildungsdirektion**
 (1) Die Durchführung der nicht in § 2 angeführten Maßnahmen zur Ausübung der Diensthoheit obliegt der Bildungsdirektion.
-(2) Die Bildungsdirektion hat die Landesregierung regelmäßig über den Stellenplanvollzug zu unterrichten. Zeichnet sich die Gefahr der Überschreitung des vom Bund genehmigten Stellenplans ab, so hat die Bildungsdirektion die Landesregierung ohne Verzug davon in Kenntnis zu setzen.
+(2) Die Bildungsdirektion hat die Landesregierung regelmäßig über den Stellenplanvollzug an Volksschulen, Mittelschulen, Sonderschulen und Polytechnischen Schulen sowie an Berufsschulen und öffentlichen land- und forstwirtschaftlichen Berufs- und Fachschulen zu unterrichten. Zeichnet sich die Gefahr der Überschreitung des vom Bund genehmigten Stellenplans ab, so hat die Bildungsdirektion die Landesregierung ohne Verzug davon in Kenntnis zu setzen.
 
 ## § 6a
 <!-- {"label":"§ 6a","id":"LBG40016245","since":"2014-08-01","amended_by":"LGBl. Nr. 32/2014"} -->
@@ -69,18 +71,18 @@ Der Schulleiterin oder dem Schulleiter obliegt hinsichtlich der an der Schule al
 - d) die Führung der personenbezogenen Daten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40020208","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
+<!-- {"label":"§ 7","id":"LBG40027392","since":"2024-11-30","amended_by":"LGBl. Nr. 86/2024"} -->
 
 **§ 7**
-**Sachlich in Betracht kommene Oberbehörde**
+**Sachlich in Betracht kommende Oberbehörde**
 In Angelegenheiten dieses Gesetzes ist gegenüber der Bildungsdirektion die Landesregierung die sachlich in Betracht kommende Oberbehörde.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40020209","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
+<!-- {"label":"§ 8","id":"LBG40027393","since":"2024-11-30","amended_by":"LGBl. Nr. 86/2024"} -->
 
 **§ 8**
 **Leistungsfeststellungskommission für Landeslehrer für allgemeinbildende Pflichtschulen**
-(1) Zur Vornahme der Leistungsfeststellung gemäß §§ 61 ff Landeslehrer-Dienstrechtsgesetz 1984 der Landeslehrer für Volks- und Hauptschulen, Neue Mittelschulen, Sonderschulen sowie für Polytechnische Schulen ist bei der Bildungsdirektion eine Leistungsfeststellungskommission einzurichten.
+(1) Zur Vornahme der Leistungsfeststellung gemäß §§ 61 ff Landeslehrer-Dienstrechtsgesetz 1984 der Landeslehrer für Volksschulen, Mittelschulen, Sonderschulen sowie für Polytechnische Schulen ist bei der Bildungsdirektion eine Leistungsfeststellungskommission einzurichten.
 (2) Der Leistungsfeststellungskommission gehören an:
 - a) eine rechtskundige Bedienstete/ein rechtskundiger Bediensteter der Bildungsdirektion als Vorsitzende/Vorsitzender,
 - b) eine Bedienstete/ein Bediensteter der Schulaufsicht für allgemein bildende Pflichtschulen der Bildungsdirektion,
@@ -115,11 +117,11 @@ Bei Stimmengleichheit entscheidet die/der Vorsitzende.
 (Anm.: entfallen mit LGBl. Nr. 79/2013)
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40020211","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
+<!-- {"label":"§ 12","id":"LBG40027394","since":"2024-11-30","amended_by":"LGBl. Nr. 86/2024"} -->
 
 **§ 12**
 **Disziplinarkommission für Landeslehrer für allgemeinbildende Pflichtschulen**
-(1) Zur Ahndung von Dienstpflichtverletzungen gemäß § 69 Landeslehrer-Dienstrechtsgesetz 1984 der Landeslehrer für Volks- und Hauptschulen, Neue Mittelschulen, Sonderschulen sowie für Polytechnische Schulen - mit Ausnahme der Verhängung der vorläufigen Suspendierung gemäß § 80 Abs. 1 Landeslehrer- Dienstrechtsgesetz 1984 und der Erlassung einer Disziplinarverfügung gemäß § 100 Landeslehrer-Dienstrechtsgesetz 1984 - ist bei der Bildungsdirektion eine Disziplinarkommission einzurichten.
+(1) Zur Ahndung von Dienstpflichtverletzungen gemäß § 69 Landeslehrer-Dienstrechtsgesetz 1984 der Landeslehrer für Volksschulen, Mittelschulen, Sonderschulen sowie für Polytechnische Schulen - mit Ausnahme der Verhängung der vorläufigen Suspendierung gemäß § 80 Abs. 1 Landeslehrer- Dienstrechtsgesetz 1984 und der Erlassung einer Disziplinarverfügung gemäß § 100 Landeslehrer-Dienstrechtsgesetz 1984 - ist bei der Bildungsdirektion eine Disziplinarkommission einzurichten.
 (2) Der Disziplinarkommission gehören an:
 - a) eine rechtskundige Bedienstete/ein rechtskundiger Bediensteter der Bildungsdirektion als Vorsitzende/Vorsitzender,
 - b) eine oder ein vom Landeshauptmann bestellte rechtskundige Bedienstete /bestellter rechtskundiger Bediensteter der Bildungsdirektion oder des Amtes der Burgenländischen Landesregierung,
@@ -166,7 +168,7 @@ Bei Stimmengleichheit entscheidet die/der Vorsitzende.
 (9) Wenn es sich um die Leistungsfeststellung oder ein Disziplinarverfahren eines als Landeslehrer angestellten Religionslehrers handelt, steht der betreffenden gesetzlich anerkannten Kirche oder Religionsgesellschaft das Recht zu, anstelle eines durch das Los auszuscheidenden Vertreters der Landeslehrer einen eigenen Vertreter als Mitglied zu entsenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40022502","since":"2020-02-19","amended_by":"LGBl. Nr. 33/2020"} -->
+<!-- {"label":"§ 17","id":"LBG40027395","since":"2024-11-30","amended_by":"LGBl. Nr. 86/2024"} -->
 
 **§ 17**
 **Inkrafttreten, Verweise, Außerkrafttreten**
@@ -181,3 +183,4 @@ Bei Stimmengleichheit entscheidet die/der Vorsitzende.
 (6) §§ 1, 2, 6, 7, 8 Abs. 1, 2 und 5, § 9 Abs. 1 und 2, § 12 Abs. 1, 2, 3 und § 13 Abs. 1, 2, 3 in der Fassung des Gesetzes LGBl. Nr. 44/2018 treten mit 1. Jänner 2019 in Kraft; gleichzeitig tritt § 3 außer Kraft.
 (7) § 13 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 25/2019 tritt mit 1. Jänner 2019 in Kraft. Verfahren, die vor dem Zeitpunkt des Inkrafttretens dieses Gesetzes bei den nach dem Burgenländischen Landeslehrerinnen und -lehrer Diensthoheitsgesetz 1995 - Bgld. LDHG, LGBl. Nr. 62/1995, in der Fassung des Gesetzes LGBl. Nr. 44/2018, beim Landesschulrat eingerichteten Disziplinarkommissionen anhängig geworden sind, sind nach den vor dem Zeitpunkt des Inkrafttretens dieses Gesetzes in Geltung gestandenen Bestimmungen weiter zu führen.
 (8) § 2 lit. d und § 17 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 33/2020 treten mit 19. Februar 2020 in Kraft.
+(9) Der Titel, § 1 Abs. 1, § 2 lit. a, d, e und f, § 6 Abs. 2, die Überschrift zu § 7, § 8 Abs. 1 sowie § 12 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 86/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
