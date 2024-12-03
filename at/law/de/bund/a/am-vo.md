@@ -282,7 +282,7 @@ language_status: "official"
 (5) Soweit eine Erprobung von maschinellen und elektrischen Arbeitsmitteln und Anlagen in mineralgewinnenden Betrieben notwendig ist, ist für die systematische Erprobung ein Plan zu erstellen. Über die Erprobungen sind Aufzeichnungen zu führen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40008131","since":"2000-07-01"} -->
+<!-- {"label":"§ 15","id":"NOR40266656","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
 
 **Verwendung**
 § 15. (1) Durch geeignete Schutzeinrichtungen und Schutzmaßnahmen ist für das sichere Zuführen und Abführen von Werkstücken und Werkstoffen zu sorgen. Soweit sich aus § 35 Abs. 1 Z 2 ASchG in Verbindung mit der Bedienungsanleitung und aus dem 2. Abschnitt dieser Verordnung nicht etwas anderes ergibt, gilt Folgendes:
@@ -304,6 +304,7 @@ language_status: "official"
 - 4. Diese ArbeitnehmerInnen sind vor Beginn der Arbeiten besonders zu unterweisen.
 - 5. Nach Beendigung solcher Arbeitsvorgänge darf erst weiter gearbeitet werden, wenn die Schutzeinrichtungen wieder angebracht und wirksam sind.
 (5) Arbeiten unter beweglichen oder an gehobenen Arbeitsmitteln oder unter Teilen derselben dürfen nur durchgeführt werden, wenn diese Arbeitsmittel oder Teile in geeigneter Weise gegen unbeabsichtigtes Bewegen gesichert sind.
+(6) Geschlossene Behälter dürfen nur dann erhitzt werden, wenn das Entstehen einer gefahrbringenden Druckerhöhung durch entsprechende Schutzmaßnahmen verhindert ist.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40008132","since":"2000-07-01"} -->
@@ -463,6 +464,47 @@ language_status: "official"
 - 2. Sie sind gegen Abrutschen, unzulässiges Durchbiegen, unbeabsichtigtes Verschieben und Umkanten zu sichern.
 - 3. Es dürfen nur Ladebrücken verwendet werden, von denen Flüssigkeiten leicht abfließen können.
 - 4. Bereiche unter Ladevorrichtungen sowie Bereiche zwischen Gleitschienen und Gleitpfosten dürfen während des Transportes von Lasten nicht betreten werden.
+
+## § 23a
+<!-- {"label":"§ 23a","id":"NOR40266659","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
+
+**Maßnahmen bei Arbeiten in kleinen, engen oder schlechtbelüfteten Räumen und Behältern**
+§ 23a. (1) Für Arbeiten in kleinen, engen oder schlechtbelüfteten Räumen und Behältern wie beispielsweise Schächte, Gruben, Kanäle oder Rohrleitungen, bei denen eine der folgenden Gefahren nicht ausgeschlossen werden kann, sind schriftliche Betriebsanweisungen zu erstellen:
+- 1. Gefahren durch gesundheitsgefährdende Arbeitsstoffe,
+- 2. Gefahren durch brand- und explosionsgefährliche Arbeitsstoffe,
+- 3. Gefahren durch Sauerstoffmangel,
+- 4. mechanische Gefahren durch Einbauten in den kleinen, engen oder schlechtbelüfteten Räumen und Behältern wie z. B. durch Rührwerke und Zuführungseinrichtungen,
+- 5. Gefahren durch unter Druck stehenden Behältern und Rohrleitungen,
+- 6. Gefahren durch Schüttgüter,
+- 7. Gefahren durch besonders belastende Temperatur und Luftfeuchte,
+- 8. Gefahr durch Absturz oder Versinken.
+(2) Die schriftlichen Betriebsanweisungen haben, soweit zutreffend, folgende sowie erforderlichenfalls weitere Inhalte zu umfassen:
+- 1. Art und Ausmaß der Gefahren durch Arbeitsstoffe oder Sauerstoffmangel und die dagegen festgelegten Schutzmaßnahmen sowie die Form der Aufsicht,
+- 2. Erforderliche Messungen vor Beginn und während der Arbeiten,
+- 3. Gefahren durch die Temperatur in kleinen, engen oder schlechtbelüfteten Räumen und Behältern und die dagegen festgelegten Schutzmaßnahmen,
+- 4. Be- und Entlüftung der kleinen, engen oder schlechtbelüfteten Räume und Behälter während der Arbeiten,
+- 5. Trennen von in die kleinen, engen oder schlechtbelüfteten Räume und Behälter führenden Leitungen und Zuführungseinrichtungen und von sonstiger Energiezufuhr sowie Sicherungsmaßnahmen gegen Wiedereinschalten (zB durch zwei Abschaltvorrichtungen, Entfernen von Zwischenstücken und Setzen von Blindflanschen, Abtrennen mittels Steckscheibe oder durch Blindflansche),
+- 6. Drucklosmachen von Behältern und Rohrleitungen,
+- 7. Stillsetzung von mechanischen Einbauten (zB Rührwerke) sowie Sicherungsmaßnahmen gegen Wiedereinschalten oder Bewegung,
+- 8. Stillsetzung von bewegten Behältern sowie Sicherungsmaßnahmen gegen Wiedereinschalten,
+- 9. Sicherung gegen Absturz bzw. Versinken beim Einstieg in kleine, enge oder schlechtbelüftete Räume und Behälter sowie für Arbeiten in und an diesen Arbeitsmitteln,
+- 10. Schutzmaßnahmen gegen Gefahren von Schüttgütern,
+- 11. Rettungsmaßnahmen einschließlich der dafür vorgesehenen Einrichtungen,
+- 12. Kennzeichnung und Abgrenzung der Arbeitsbereiche insbesondere von Einstiegsöffnungen.
+(3) Für die in Abs. 1 genannten Arbeiten ist im Rahmen der Ermittlung und Beurteilung der Gefahren gemäß § 4 ASchG ein schriftliches Arbeitsfreigabesystem samt den notwendigen Schutz- und Rettungsmaßnahmen festzulegen und eine geeignete fachkundige Person zu benennen, die die erforderlichen fachlichen Kenntnisse und Berufserfahrungen besitzt und mit den möglichen Gefahren und den erforderlichen Schutz- und Rettungsmaßnahmen vertraut ist.
+(4) Die Arbeiten dürfen erst aufgenommen werden, wenn eine Arbeitsfreigabe erteilt wurde. Die Arbeitsfreigabe darf erteilt werden, wenn
+- 1. eine auf das betreffende Arbeitsmittel und die Arbeitsabläufe abgestimmte besondere Unterweisung der Arbeitnehmerinnen bzw. Arbeitnehmer über die Inhalte der schriftlichen Betriebsanweisung nach Abs. 1 erteilt wurde und
+- 2. nachdem die benannte, fachkundige Person (Abs. 3) sich überzeugt hat, dass die laut Arbeitsfreigabesystem festgelegten Schutz- und Rettungsmaßnahmen durchgeführt sind und für eine geeignete Aufsicht gesorgt ist.
+(5) Für Arbeiten in kleinen, engen oder schlechtbelüfteten Räumen und Behältern wie beispielsweise Schächte, Gruben, Kanäle oder Rohrleitungen, bei denen die Gefahren gemäß Abs. 1 ausgeschlossen werden können, sind zumindest Maßnahmen für die Überwachung der Arbeitnehmerinnen bzw. Arbeitnehmer und die Rettung der Arbeitnehmerinnen bzw. Arbeitnehmer festzulegen. Die Arbeitnehmerinnen bzw. Arbeitnehmer, die für diese Arbeiten herangezogen werden, sind vor Beginn der Arbeiten entsprechend zu unterweisen.
+(6) § 23a gilt nicht für Baustellen im Sinn des ASchG.
+
+## § 23b
+<!-- {"label":"§ 23b","id":"NOR40266660","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
+
+**Arbeiten an Einrichtungen für die Lagerung von Schüttgütern**
+§ 23b. (1) In Einrichtungen für die Lagerung von Schüttgütern, wie Silos oder Bunker, denen diese Güter seitlich oder von unten entnommen werden, darf, solange sie nicht entleert sind, nur eingestiegen werden, wenn dies unumgänglich notwendig ist. Für das Einsteigen in diese Behälter, Silos oder Bunker ist § 23a anzuwenden. Während in solche Einrichtungen eingestiegen wird und während sich Arbeitnehmerinnen bzw. Arbeitnehmer darin aufhalten, darf aus ihnen kein Schüttgut entnommen werden. Entleerungsöffnungen müssen, soweit dies möglich ist, geschlossen gehalten sein.
+(2) Sofern Schüttgut zur Bildung von Stauungen, Brücken oder Ansätzen neigt, müssen zum Beseitigen der Stauungen oder zum Lockern des Schüttgutes entsprechende Vorrichtungen vorhanden oder geeignete Geräte beigestellt sein. Diese Vorrichtungen oder Geräte müssen ein Beseitigen von Störungen von außen ermöglichen. Arbeitnehmerinnen bzw. Arbeitnehmer dürfen sich im Inneren von solchen Einrichtungen nicht unterhalb von anstehendem oder haftendem Schüttgut aufhalten.
+(3) § 23b gilt nicht für Baustellen im Sinn des ASchG.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40008140","since":"2000-07-01"} -->
@@ -997,11 +1039,11 @@ language_status: "official"
 § 60. Jedes Bolzensetzgerät muss entweder mit einem Beschuss- bzw. Typenprüfzeichen nach der Beschussverordnung 1999, BGBl. II Nr. 386/1999, gekennzeichnet sein oder, wenn es vor dem 24. Juni 1989 erstmalig zur Verfügung gestellt wurde, mit dem ÖNORM-Zeichen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40008177","since":"2000-07-01"} -->
+<!-- {"label":"§ 61","id":"NOR40266657","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
 
 **5. Abschnitt**
 **Schlussbestimmungen**
-§ 61. Gemäß § 125 Abs. 8 ASchG wird festgestellt, dass gleichzeitig mit Inkrafttreten dieser Verordnung nachstehende gemäß § 106 Abs. 3 Z 3, § 109, § 121 sowie § 123 Abs. 1 und 2 ASchG als Bundesgesetz geltende Bestimmungen außer Kraft treten:
+§ 61. (1) Gemäß § 125 Abs. 8 ASchG wird festgestellt, dass gleichzeitig mit Inkrafttreten dieser Verordnung nachstehende gemäß § 106 Abs. 3 Z 3, § 109, § 121 sowie § 123 Abs. 1 und 2 ASchG als Bundesgesetz geltende Bestimmungen außer Kraft treten:
 - 1. § 22 Abs. 8 bis 10, § 27 Abs. 2 bis 4, § 28 Abs. 2 bis 5, § 29 Abs. 2 bis 8, § 30, § 31, § 32 samt Anhang 1 bis 4, § 33 Abs. 1 bis 8 und Abs. 10, §§ 34 bis 36, §§ 39 und 40, § 41 Abs. 1 bis 7, 9 und 10, §§ 42 bis 47, § 58, § 62 Abs. 4 bis 10 der Allgemeinen Arbeitnehmerschutzverordnung (AAV), BGBl. Nr. 218/1983,
 - 2. § 4 Abs. 5 bis 9 und Abs. 11 bis 13, § 6 Abs. 1 und 2, § 9 Abs. 5, 6, 13 und 14, § 10 Abs. 2, 4, 5 und 6, § 12 und § 13 Abs. 1 der Allgemeinen Maschinen- und Geräte-Sicherheitsverordnung (AMGSV), BGBl. Nr. 219/1983,
 - 3. §§ 8 bis 61 der Maschinen-Schutzvorrichtungsverordnung, BGBl. Nr. 43/1961,
@@ -1013,6 +1055,7 @@ language_status: "official"
 - 9. § 4 Abs. 2, § 5 Abs. 1, § 9 Abs. 1 erster bis vierter sowie siebter und achter Satz, § 9 Abs. 5, § 13 Abs. 1 bis 3, § 16 Abs. 5, § 18, § 26, § 30, § 31, § 32 Abs. 1, 2, 4 und 5, § 33 Abs. 1, § 34, §§ 37 bis 39, § 40 Abs. 1 bis 4, §§ 41 bis 46 sowie §§ 52 bis 59 der Verordnung über den Schutz des Lebens und der Gesundheit von Dienstnehmern in Eisen- und Stahlhüttenbetrieben, BGBl. Nr. 122/1955,
 - 10. § 1, § 3, § 4, § 6, § 14, §§ 39 bis 56, §§ 62 bis 66 sowie der Anhang der Azetylenverordnung, BGBl. Nr. 75/1951,
 - 11. § 9, § 11 Abs. 1 und Abs. 4, § 45 Abs. 3 sowie §§ 47 bis 51 der Verordnung über den Schutz der Dienstnehmer und der Nachbarschaft beim Betrieb von Steinbrüchen, Lehm-, Ton-, Sand- und Kiesgruben sowie bei Haldenabtragungen, BGBl. Nr. 253/1955.
+(2) Gemäß § 125 Abs. 7 ASchG wird festgestellt, dass mit Inkrafttreten dieser Verordnung, BGBl. II Nr. 330/2024, folgende gemäß § 109 Abs. 2 ASchG als Bundesgesetz geltende Bestimmungen der Allgemeinen Arbeitnehmerschutzverordnung (AAV) außer Kraft treten: § 59 Abs. 1 bis 12, 14 und 15, § 60 Abs. 1 bis 3 und Abs. 10 bis 12.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40008178","since":"2000-07-01"} -->
@@ -1049,7 +1092,7 @@ language_status: "official"
 § 64. Änderungen der Anhänge A und B erfolgen durch Kundmachung des Bundesministers für Arbeit, Soziales und Konsumentenschutz im Bundesgesetzblatt.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40116571","since":"2010-01-20","amended_by":"BGBl. II Nr. 21/2010"} -->
+<!-- {"label":"§ 65","id":"NOR40266658","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
 
 **Inkrafttreten**
 § 65. (1) Diese Verordnung tritt mit 1. Juli 2000 in Kraft.
@@ -1058,6 +1101,7 @@ language_status: "official"
 - 2. Einrichtungen zum Schutz der ArbeitnehmerInnen bei mobilen Arbeitsmitteln gemäß § 53 Abs. 1, 3, 5, 6, 11, 12 und 13.
 (3) Gemäß § 109 ASchG wird festgestellt, dass gleichzeitig mit Inkrafttreten dieser Verordnung § 36 und § 37 Abs. 1 bis 5 ASchG in Kraft treten.
 (4) Das Inhaltsverzeichnis, § 5 Abs. 6, § 6 Abs. 1 Z 4, § 7 Abs. 1 Z 1, 7, 11, 13 und 16, Abs. 3 Z 3 und 4, Abs. 4, § 8 Abs. 1 Z 4, 9, 11, 21 und 22, Abs. 3, Abs. 5, § 11 Abs. 1 Z 5, § 26 Abs. 4, § 29 Abs. 1, § 33 Abs. 1 und 2, § 35 Abs. 1 Z 4 und 5, § 36 Abs. 1 Z 2 und 3, § 36 Abs. 7 und 8, §§ 41 bis 47, § 48 Abs. 2 und 3, § 49 Abs. 2 und 3, § 50 Abs. 1 bis 9, § 51 Abs. 1, 2 und 7, §§ 53, 53a und 53b, § 54 Abs. 2, § 55 Abs. 1, Anhang A sowie Anhang C in der Fassung BGBl. II Nr. 21/2010 treten mit dem ihrer Kundmachung folgenden Monatsersten in Kraft. Mit diesem Zeitpunkt treten § 7 Abs. 1 Z 10 und 17, § 8 Abs. 1 Z 8, § 23 Abs. 4 sowie die Anhänge 1 bis 4 außer Kraft.
+(5) § 15 Abs. 6, das Inhaltsverzeichnis zu §§ 23a und 23b, die §§ 23a und 23b samt Überschrift und § 61 in der Fassung der Verordnung BGBl. II Nr. 330/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40116572","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
