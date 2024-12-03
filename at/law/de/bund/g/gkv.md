@@ -104,13 +104,13 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (5) Bei Kontrollmessungen kann anstatt der Erfassung aller Stoffe eines Stoffgemisches entsprechend Abs. 2 Z 1 eine auf Leitkomponenten reduzierte Erfassung vorgenommen werden, wenn die Konzentrationsverhältnisse der Komponenten in der Luft untereinander gleich bleibend sind. Voraussetzung ist ausreichendes Vorwissen auf der Grundlage von Arbeitsbereichsanalysen, das sich auf Messungen der Konzentration der Komponenten gefährlicher Stoffe in der Luft am Arbeitsplatz stützt. Die Festlegung der Leitkomponenten hat unter Mitwirkung aller im Betrieb für den Arbeitnehmerschutz verantwortlichen Stellen zu erfolgen. Kriterien für die Auswahl einer oder mehrerer Leitkomponenten sind die Toxizität der bei der Arbeitsbereichsanalyse ermittelten Einzelstoffe, ihre Konzentrationsanteile in der Luft sowie ihre analytische Erfassbarkeit. Der Grenzwert für den aus einer bzw. mehreren Leitkomponenten ermittelten Bewertungsindex berechnet sich aus den Ergebnissen der bei der Arbeitsbereichsanalyse gewonnenen Erkenntnisse entsprechend den Anteilen der Leitkomponenten des Stoffgemisches in der Luft.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40226244","since":"2020-09-03","amended_by":"BGBl. II Nr. 382/2020"} -->
+<!-- {"label":"§ 8","id":"NOR40266620","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
 
 **Information der ArbeitnehmerInnen**
 § 8. (1) ArbeitnehmerInnen, die einen Arbeitstoff verwenden, für den ein Grenzwert besteht, sind über diese Tatsache zu informieren.
 (2) ArbeitnehmerInnen, die einen Arbeitstoff verwenden, der in Anhang I (Spalte 12) mit dem Hinweis „S“ versehen ist, sind darüber zu informieren, dass der Arbeitsstoff in weit überdurchschnittlichem Maß Überempfindlichkeitsreaktionen allergischer Art auslöst.
 (3) ArbeitnehmerInnen, die einen Arbeitstoff verwenden, der in Anhang I (Spalte 12) mit dem Hinweis „H“ versehen ist, sind darüber zu informieren, dass hinsichtlich des Arbeitsstoffes eine besondere Gefahr der Aufnahme durch die Haut besteht.
-(4) Arbeitnehmerinnen und Arbeitnehmer, die einen krebserzeugenden Arbeitsstoff verwenden, können darauf hingewiesen werden, dass sie sich nach Beendigung der Exposition fachärztlichen Gesundheitsuntersuchungen so lange unterziehen sollen, wie dies zur Sicherung ihrer Gesundheit nach Ansicht der untersuchenden Fachärztinnen oder Fachärzte jeweils erforderlich ist.
+(4) Arbeitnehmerinnen und Arbeitnehmer, die einen krebserzeugenden oder reproduktionstoxischen Arbeitsstoff verwenden, können darauf hingewiesen werden, dass sie sich nach Beendigung der Exposition fachärztlichen Gesundheitsuntersuchungen so lange unterziehen sollen, wie dies zur Sicherung ihrer Gesundheit nach Ansicht der untersuchenden Fachärztinnen oder Fachärzte jeweils erforderlich ist.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40135097","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
@@ -173,6 +173,12 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 - 1. § 42 Abs. 3 ASchG an Stelle von § 42 Abs. 1 und 2 ASchG anzuwenden ist und
 - 2. § 42 Abs. 5 und 7, § 43 Abs. 1 und § 44 Abs. 4 ASchG nicht anzuwenden sind.
 
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR40266629","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
+
+**Verringerung der Einwirkung durch reproduktionstoxische Arbeitsstoffe**
+§ 11a. Steht ein reproduktionstoxischer Arbeitsstoff gemäß § 45 Abs. 7 ASchG in Verwendung, haben Arbeitgeberinnen bzw. Arbeitgeber durch geeignete Maßnahmen dafür zu sorgen, dass die Exposition auf ein Mindestmaß verringert wird.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40020038","since":"2001-10-01"} -->
 
@@ -185,9 +191,9 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (2) Abs. 1 gilt nicht, wenn die Konzentration des Stoffes in einer Zubereitung unter 0,1 Gewichtsprozent beträgt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40020039","since":"2001-10-01"} -->
+<!-- {"label":"§ 13","id":"NOR40266621","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
 
-**Meldung eindeutig krebserzeugender Arbeitsstoffe**
+**Meldung eindeutig krebserzeugender und reproduktionstoxischer (Kategorie 1A und 1B) Arbeitsstoffe**
 § 13. Die Meldung der beabsichtigten erstmaligen Verwendung gemäß § 42 Abs. 5 ASchG hat mindestens folgende Angaben zu enthalten:
 - 1. Name des Arbeitgebers/der Arbeitgeberin und Anschrift der Arbeitsstätte,
 - 2. voraussichtlich jährlich verwendete Mengen der betreffenden Stoffe und der Zubereitungen, in denen die betreffenden Stoffe enthalten sind,
@@ -197,14 +203,22 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 - 6. beabsichtigte Maßnahmen zur Gefahrenverhütung gemäß §§ 43 und 45 Abs. 5 ASchG.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40135099","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
+<!-- {"label":"§ 14","id":"NOR40266622","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
 
 **Schutz- oder Arbeitskleidung**
-§ 14. (1) ArbeitgeberInnen müssen den ArbeitnehmerInnen, für die die Gefahr einer Einwirkung von eindeutig krebserzeugenden Arbeitsstoffen besteht, zur Verfügung stellen:
+§ 14. (1) ArbeitgeberInnen müssen den ArbeitnehmerInnen, für die die Gefahr einer Einwirkung von eindeutig krebserzeugenden oder reproduktionstoxischen (Kategorie 1A und 1B) Arbeitsstoffen besteht, zur Verfügung stellen:
 - 1. geeignete Schutzkleidung im Sinne der §§ 69 und 70 ASchG oder
 - 2. geeignete Arbeitskleidung im Sinne des § 71 Abs. 2 ASchG, sofern für die spezifischen chemischen Einwirkungen der verwendeten Arbeitsstoffe eine geeignete Schutzkleidung nicht erhältlich ist, und
 - 3. getrennte Aufbewahrungsmöglichkeiten für die Straßenkleidung einerseits und Arbeitskleidung oder persönliche Schutzausrüstung andererseits.
 (2) ArbeitgeberInnen müssen dafür sorgen, dass persönliche Schutzausrüstung nach jedem Gebrauch, erforderlichenfalls auch vor jedem Gebrauch, überprüft und gereinigt wird.
+
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40266630","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
+
+**Unterweisung**
+§ 14a. (1) Arbeitnehmerinnen und Arbeitnehmer sind über die Eigenschaften von krebserzeugenden und reproduktionstoxischen Arbeitsstoffen und deren Auswirkungen auf die Gesundheit einschließlich der zusätzlichen Risiken durch Tabakkonsum zu informieren.
+(2) Die Unterweisung gemäß § 14 ASchG muss insbesondere neue oder veränderte Gefährdungen berücksichtigen, wenn Arbeitnehmerinnen und Arbeitnehmer neuen krebserzeugenden oder reproduktionstoxischen Arbeitsstoffen oder mehreren verschiedenen krebserzeugenden oder reproduktionstoxischen Arbeitsstoffen, auch solchen, die in gefährlichen Arzneimitteln enthalten sind, ausgesetzt sein können oder wenn sich die Umstände im Zusammenhang mit der Arbeit ändern.
+(3) Arbeitnehmerinnen und Arbeitnehmer im Gesundheitswesen (wie Kranken- und Kuranstalten, Ambulatorien, Arzt- und Zahnarztpraxen, Pflegeeinrichtungen, Einrichtungen zur psychosozialen Betreuung oder Suchtbekämpfung, Arbeitsplätze der mobilen Krankenbetreuung oder mobilen Pflege) sowie im Veterinärwesen, Apotheken und Labors, bei denen eine Exposition gegenüber krebserzeugenden oder reproduktionstoxischen Arbeitsstoffen besteht, sind regelmäßig zu unterweisen, jedenfalls wenn am jeweiligen Arbeitsplatz neuartige gefährliche Arzneimittel, die diese Arbeitsstoffe enthalten, verwendet werden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40226245","since":"2020-09-03","amended_by":"BGBl. II Nr. 382/2020"} -->
@@ -405,6 +419,98 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 - 4. Die mit diesen Arbeiten beschäftigten Arbeitnehmer/innen sind mit Frischluftgeräten oder mit motorunterstützten Filtergeräten mit geeigneten Partikelfiltern unter Verwendung von Vollmasken oder mit gleichwertigen Kopfteilen auszurüsten.
 - 5. Nach Beendigung der Arbeiten ist noch im Arbeits- oder Schleusenbereich der den Schutzanzügen anhaftende Staub abzuwaschen oder abzusaugen. In der Schleuse ist für je höchstens fünf Arbeitnehmer/innen, die gleichzeitig ihre Arbeit beenden, eine Dusche vorzusehen.
 
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR40266631","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
+
+**4a. Abschnitt**
+**Allgemeine Bestimmungen zu gefährlichen Arbeitsstoffen**
+**Geltungsbereich des 4a. Abschnitts**
+§ 27a. Der 4a. Abschnitt gilt nicht für Baustellen im Sinn des ASchG.
+
+## § 27b
+<!-- {"label":"§ 27b","id":"NOR40266632","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
+
+**Schutzmaßnahmen gegen Gase, Dämpfe und Schwebstoffe**
+§ 27b. (1) Arbeitsvorgänge und Arbeitsverfahren, mit denen eine erhebliche Beeinträchtigung der Arbeitnehmerinnen bzw. Arbeitnehmer durch Gase, Dämpfe, Schwebstoffe, Wärme, üblen Geruch oder ähnliche Einwirkungen verbunden ist, sind in geschlossenen Systemen oder nach Möglichkeit in eigenen Räumen durchzuführen. Sofern dies nicht möglich ist, sind Arbeitnehmerinnen bzw. Arbeitnehmer, die nicht unmittelbar mit solchen Arbeiten beschäftigt sind, durch geeignete Maßnahmen vor solchen Einwirkungen zu schützen.
+(2) Abgesaugte Gase, Dämpfe oder Schwebstoffe sind so abzuleiten, abzuscheiden oder zu sammeln, dass Arbeitnehmerinnen bzw. Arbeitnehmer nicht gefährdet und die Luftverhältnisse im Betrieb nicht beeinträchtigt sind. Absaugung und Raumlüftung dürfen einander nicht ungünstig beeinflussen.
+(3) Den Arbeitsräumen und sonstigen Betriebsräumen ist die der abgesaugten Luftmenge entsprechende Frischluftmenge, wenn notwendig vorgewärmt, unter Vermeidung schädlicher Zugluft zuzuführen. Sofern Absauganlagen oder Absauggeräte für den jeweiligen Arbeitsplatz vorhanden sind, müssen diese bei Verwendung von gefährlichen Arbeitsstoffen betrieben werden.
+(4) Wenn Störungen oder Gebrechen an Absauganlagen auftreten können, die zu einer akuten Gefährdung der Arbeitnehmerinnen bzw. Arbeitnehmer führen können, ist eine selbsttätig wirkende Warn- und Alarmeinrichtung zu installieren. Diese hat rechtzeitig die betroffenen Arbeitnehmerinnen bzw. Arbeitnehmer optisch oder akustisch vor den Störungen und Gebrechen zu warnen. An Alleinarbeitsplätzen sind die Auslösewerte für Warn- und Alarmeinrichtungen entsprechend anzupassen.
+(5) Absauganlagen einschließlich der Rohrleitungen sind nach Bedarf zu reinigen. Abscheideanlagen sind nach Bedarf zu entleeren und Filter rechtzeitig zu regenerieren oder auszutauschen. Wartungsanleitungen von Herstellerinnen und Herstellern sind zu beachten.
+(6) Abgase von Arbeitsmitteln sind direkt ins Freie abzuleiten, sodass Arbeitnehmerinnen bzw. Arbeitnehmer nicht gefährdet werden. Sofern der Austritt von Abgasen aus Gasverbrauchseinrichtungen in den Raum nach dem Stand der Technik zulässig ist, müssen die Abgase nicht abgeleitet werden. Abgase offener Feuerstellen sind möglichst nahe der Entstehungsstelle zu erfassen und gefahrlos ins Freie abzuführen.
+(7) Die Verwendung von mit Verbrennungsmotoren betriebenen selbstfahrenden Arbeitsmitteln und nicht ortsfesten Arbeitsmitteln ist in geschlossenen Räumen verboten. Davon kann abgewichen werden, wenn
+- 1. die Abgase keine eindeutig krebserzeugenden oder reproduktionstoxischen (Kategorie 1A und 1B) Abgasbestandteile enthalten und der Nachweis über Grenzwerte gemäß § 45 ASchG geführt wird, oder
+- 2. die Abgase von selbstfahrenden Arbeitsmitteln eindeutig krebserzeugende oder reproduktionstoxische (Kategorie 1A und 1B) Abgasbestandteile beinhalten, aber kein gleichwertiges Arbeitsergebnis mit selbstfahrenden Arbeitsmitteln ohne eindeutig krebserzeugende oder reproduktionstoxische Abgasbestandteile erreicht werden kann und die Konzentration so gering, wie es nach dem Stand der Technik möglich ist, gehalten wird. Dies gilt auch für dieselbetriebene Fahrzeuge.
+Bei Prüf- und Wartungsarbeiten an Verbrennungsmotoren in geschlossenen Arbeits- und Betriebsräumen sind entstehende Abgase zu erfassen und gefahrlos ins Freie abzuleiten.
+(8) In Arbeitsräumen sind geeignete Vorkehrungen zu treffen, durch die eine die Sicherheit der Arbeitnehmerinnen bzw. Arbeitnehmer gefährdende oder die Gesundheit nachteilig beeinflussende Dampfbildung verhindert wird.
+
+## § 27c
+<!-- {"label":"§ 27c","id":"NOR40266633","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
+
+**Arbeiten mit gesundheitsgefährdenden und explosionsgefährlichen Arbeitsstoffen**
+§ 27c. (1) Gesundheitsgefährdende und explosionsgefährliche Arbeitsstoffe dürfen an Arbeitsplätzen nur in der für den Fortgang der Arbeiten erforderlichen Menge, höchstens jedoch jener eines Tagesbedarfes, vorhanden sein. Verschüttete Arbeitsstoffe sind unverzüglich unter Berücksichtigung der jeweiligen gefährlichen Eigenschaften zu beseitigen. Abfälle und Rückstände sind in geeigneten, erforderlichenfalls verschließbaren Behältern zu sammeln und gefahrlos zu entfernen.
+(2) Werden gesundheitsgefährdende oder ekelerregende Arbeitsstoffe verwendet, haben Arbeitgeberinnen und Arbeitgeber für die Einhaltung folgender Hygienemaßnahmen sorgen:
+- 1. Von den Arbeitnehmerinnen bzw. Arbeitnehmern mitgebrachte Lebensmittel, Getränke, Kosmetika, Medikamente und Tabakerzeugnisse
+  - a) sind so aufzubewahren, dass eine Einwirkung durch diese Arbeitsstoffe vermieden wird, und
+  - b) dürfen an Arbeitsplätzen und in Räumen, an bzw. in denen die Gefahr einer Exposition gegenüber diesen Arbeitsstoffen besteht, nicht konsumiert oder angewendet werden.
+- 2. Auf die Verbote nach Z 1 lit. b ist durch deutlich sichtbare Anschläge hinzuweisen.
+- 3. Arbeitnehmerinnen bzw. Arbeitnehmer haben vor dem Essen, Trinken oder Rauchen sowie nach Ende der Arbeit die Hände zu waschen.
+- 4. Arbeitnehmerinnen bzw. Arbeitnehmer mit Erkrankungen oder Verletzungen der Haut, die eine Aufnahme von gesundheitsgefährdenden Arbeitsstoffen durch die Haut begünstigen, dürfen zu Arbeiten mit solchen Arbeitsstoffen nicht herangezogen werden.
+- 5. Arbeitsplätze und Arbeitsmittel sind in einem dem Arbeitsablauf entsprechenden sauberen Zustand zu halten, insbesondere sind Böden, Wände und andere Oberflächen regelmäßig zu reinigen.
+(3) Zum gefahrlosen Umfüllen und Entnehmen von gesundheitsgefährdenden oder heißen Flüssigkeiten aus Behältern müssen außer der erforderlichen Schutzausrüstung geeignete Einrichtungen beigestellt sein.
+(4) Sofern die Arbeits- oder Schutzkleidung bei der Arbeit stark verschmutzt wird oder mit gesundheitsgefährdenden, leicht zersetzlichen oder ekelerregenden Arbeitsstoffen in Berührung kommt, ist diese getrennt von der Straßenkleidung aufzubewahren.
+
+## § 27d
+<!-- {"label":"§ 27d","id":"NOR40266634","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
+
+**Ersatz von Arbeitsstoffen und Verwendungsbeschränkungen für bestimmte Arbeitsstoffe**
+§ 27d. (1) Sofern 1,1,2,2-Tetrachlorethan und Pentachlorethan sowie Arbeitsstoffe, die einen Volumenanteil von mehr als ein Prozent der genannten Stoffe enthalten, durch nicht oder weniger gesundheitsgefährdende Arbeitsstoffe ersetzt werden können, sind diese zu verwenden. Dies gilt nicht für die Erzeugung dieser Arbeitsstoffe, für ihre Verwendung für chemische Synthesen oder für analytische Zwecke und Forschungszwecke in Labors. Zum Antrieb von zweitaktmotorbetriebenen handgeführten Arbeitsmitteln sind nur Treibstoffe zu verwenden, die maximal 0,1 Gewichtsprozent Benzol enthalten.
+(2) Tetrachlorkohlenstoff, 1,1,2,2-Tetrachlorethan und Pentachlorethan sowie Arbeitsstoffe, die einen Volumenanteil von mehr als ein Prozent der genannten Stoffe enthalten, dürfen als Löse-, Verdünnungs-, Reinigungs- und Entfettungsmittel nicht verwendet werden.
+(3) Schwefelkohlenstoff darf als Lösemittel nicht verwendet werden. Dies gilt nicht für die Verwendung von Schwefelkohlenstoff zur Erzeugung von Chemiefasern nach dem Viskoseverfahren. Abs. 1 zweiter Satz ist sinngemäß anzuwenden.
+(4) Arsen sowie arsenhaltige Arbeitsstoffe dürfen zum Reinigen und Beizen nicht verwendet werden.
+(5) Das Auftragen von Farben und Lacken, die einen Masseanteil von mehr als zwei Prozent Blei enthalten, ist im Spritzverfahren, ausgenommen in geschlossenen Apparaten, nicht zulässig.
+(6) Das Auftragen von Holzschutzmitteln, die chlorierte Phenole enthalten, ist im Spritzverfahren, ausgenommen in geschlossenen Apparaten, nicht zulässig.
+(7) Strahlmittel, die einen Masseanteil von mehr als zwei Prozent Quarz enthalten, dürfen, ausgenommen in geschlossenen Apparaten, zum Strahlen nicht verwendet werden.
+(8) Leichtmetalle dürfen mit chlorierten Kohlenwasserstoffen nur entfettet werden, wenn diese stabilisiert sind. Dies gilt nicht für Perchlorethylen.
+
+## § 27e
+<!-- {"label":"§ 27e","id":"NOR40266635","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
+
+**Lagerung von gefährlichen Arbeitsstoffen**
+§ 27e. (1) Bei der Lagerung von gefährlichen Arbeitsstoffen gemäß § 40 ASchG sind die durch deren Eigenschaften bedingten Schutzmaßnahmen zu treffen. Dies gilt insbesondere bei der Lagerung von leicht entzündlichen oder selbstentzündlichen Abfällen, Rückständen oder Putzmaterialien sowie von leeren Behältern, die Reste von diesen Arbeitsstoffen enthalten.
+(2) Gefährliche Arbeitsstoffe dürfen über Arbeitsplätzen und Verkehrswegen, in Ausfahrten, Durchgängen, Durchfahrten, Schleusen und Pufferräumen sowie auf oder unter Stiegen, Laufstegen, Podesten, Plattformen, Rampen und ähnlichen Verkehrswegen nicht gelagert werden. Behälter, die solche Arbeitsstoffe enthalten, dürfen nur aufeinandergestellt werden, wenn keine Gefahr besteht, dass die Behälter dadurch beschädigt oder undicht werden.
+(3) Behälter für Lebensmittel oder solche, die damit verwechselt werden können, dürfen für die Aufbewahrung von gesundheitsgefährdenden, brandgefährlichen oder explosionsgefährlichen Arbeitsstoffen nicht verwendet werden.
+(4) Räume, in denen Behälter gelagert werden, die gefährliche Arbeitsstoffe, verdichtete, verflüssigte oder unter Druck gelöste Gase oder nicht atembare Gase enthalten, müssen so angelegt sein, dass im Gefahrenfall Fluchtwege oder sonstige Verkehrswege nicht unbenutzbar werden. Erforderlichenfalls müssen ins Freie gut lüftbare Pufferräume vorhanden sein. Die im ersten Satz genannten Räume müssen so angelegt sein, dass eine gefährliche Ansammlung von Arbeitsstoffen nicht möglich ist. Insbesondere wenn Gase und Dämpfe schwerer als Luft sind, ist dies durch eine ausreichende natürliche oder mechanische Lüftung unmittelbar ins Freie sicherzustellen und Vorsorge zu treffen, dass sich solche Gase und Dämpfe in tiefer gelegenen Räumen in nicht gefährlicher Menge ansammeln können. Erforderlichenfalls ist zusätzlich ein Warn- und Alarmsystem zu installieren. Die Räume müssen gegen Zutritt Unbefugter gesichert sein. § 27c Abs. 2 ist sinngemäß anzuwenden.
+(5) In Räumen, in denen größere Mengen von Flüssigkeiten der folgenden Gefahrenklassen erzeugt, verwendet oder gelagert werden, muss der Fußboden flüssigkeitsundurchlässig und gegen die Einwirkung solcher Flüssigkeiten widerstandsfähig sein:
+- 1. akute Toxizität (Gefahrenklasse 3.1) Kategorie 1 bis 3,
+- 2. Ätz-/Reizwirkung auf die Haut (Gefahrenklasse 3.2) Kategorien 1A, 1B und 1C,
+- 3. schwere Augenschädigung/Augenreizung (Gefahrenklasse 3.3) Kategorie 1, spezifische Zielorgan-Toxizität bei einmaliger oder wiederholter Exposition (Gefahrenklasse 3.8 oder 3.9) jeweils Kategorie 1,
+- 4. Aspirationsgefahr (Gefahrenklasse 3.10),
+- 5. entzündbare Flüssigkeiten (Gefahrenklasse 2.6.) Kategorie 1 bis 3,
+- 6. organische Peroxide (Gefahrenklasse 2.15) Typ E und F,
+- 7. selbstzersetzliche Stoffe oder Gemische (Gefahrenklasse 2.8) Typ C, D, E und F,
+- 8. pyrophore Flüssigkeiten (Gefahrenklasse 2.9),
+- 9. selbsterhitzungsfähige Stoffe oder Gemische (Gefahrenklasse 2.11),
+- 10. Stoffe oder Gemische, die in Berührung mit Wasser entzündbare Gase entwickeln (Gefahrenklasse 2.12) Kategorie 2 und 3,
+- 11. organische Peroxide (Gefahrenklasse 2.15) Typ C und D,
+- 12. Stoffe oder Gemische, die in Berührung mit Wasser entzündbare Gase entwickeln (Gefahrenklasse 2.12) Kategorie 1.
+Durch Maßnahmen, wie Gefälle des Fußbodens zu Sammelgruben oder entsprechend hohe, flüssigkeitsundurchlässige Wandumfassungen und Türschwellen, muss verhindert sein, dass solche Flüssigkeiten in andere Räume oder ins Freie fließen können.
+(6) Lagerungen von brandgefährlichen oder explosionsgefährlichen Arbeitsstoffen müssen auch gegen Brandeinwirkung von außen gesichert sowie so eingerichtet und angelegt sein, dass ein Brand rasch und ungehindert bekämpft werden kann.
+(7) Behälter für Gase unter Druck (Gefahrenklasse 2.5) dürfen nicht geworfen oder gestürzt werden. Sie müssen, auch im entleerten Zustand, gegen Umfallen gesichert sein. Gefüllte Behälter müssen vor gefahrbringender Erwärmung oder starkem Frost geschützt sein.
+(8) Arbeitsstoffe mit unterschiedlichen Gefahreneigenschaften oder solche, die unter starker Erwärmung, Flammenbildung oder unter Entwicklung von gefährlichen Gasen oder Dämpfen miteinander reagieren oder reagieren können, müssen sicher getrennt oder genügend weit voneinander entfernt gelagert werden. Sofern solche Arbeitsstoffe zusammen gelagert werden, sind die Behälter in getrennte Auffangwannen zu stellen.
+(9) Lagerungen von ekelerregenden Arbeitsstoffen dürfen nur in ausschließlich diesen Zwecken dienenden, von anderen Arbeitsräumen und sonstigen Betriebsräumen abgetrennten Räumen vorgenommen werden. Diese Räume müssen gegen Zutritt Unbefugter gesichert sein.
+
+## § 27f
+<!-- {"label":"§ 27f","id":"NOR40266636","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
+
+**Vorsorge für Erste-Hilfe-Leistung**
+§ 27f. In Räumen, in denen Arbeitsstoffe der folgenden Gefahrenklassen verwendet werden, ist zur raschen Beseitigung von Verunreinigungen der Haut oder Schleimhaut eine entsprechende Waschgelegenheit mit Kalt- und nach Möglichkeit Warmwasser bereitzustellen:
+- 1. akute Toxizität (Gefahrenklasse 3.1) Kategorie 1 bis 3,
+- 2. Ätz-/Reizwirkung auf die Haut (Gefahrenklasse 3.2) Kategorien 1A, 1B und 1C,
+- 3. schwere Augenschädigung/Augenreizung (Gefahrenklasse 3.3) Kategorie 1,
+- 4. spezifische Zielorgan-Toxizität bei einmaliger oder wiederholter Exposition (Gefahrenklasse 3.8 oder 3.9) jeweils Kategorie 1,
+- 5. Aspirationsgefahr (Gefahrenklasse 3.10).
+Werden Arbeitsstoffe der Gefahrenklasse Ätz-/Reizwirkung auf die Haut (Gefahrenklasse 3.2) Kategorien 1A, 1B und 1C oder schwere Augenschädigung/Augenreizung (Gefahrenklasse 3.3) Kategorie 1 verwendet, sind außerdem einsatzbereite, geeignete Augenduschen oder – wenn dies nicht möglich ist – Augenspülflaschen in der Nähe des Arbeitsplatzes bereitzustellen. Wenn es auf Grund der Ermittlung und Beurteilung der Gefahren erforderlich ist, sind außerdem einsatzbereite Notduschen bereitzustellen.
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40135104","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
 
@@ -462,61 +568,31 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (6) Abs. 1 bis Abs. 5 gilt nicht für Industriestaubsauger, die nur für die Abreinigung verwendet werden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40232499","since":"2021-04-10","amended_by":"BGBl. II Nr. 156/2021"} -->
+<!-- {"label":"§ 33","id":"NOR40266637","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
+
+**Umsetzung von Rechtsakten der Europäischen Union**
+§ 33. Durch diese Verordnung wird die Richtlinie (EU) 2022/431 des Europäischen Parlaments und des Rates vom 9. März 2022 zur Änderung der Richtlinie 2004/37/EG über den Schutz der Arbeitnehmer gegen Gefährdung durch Exposition gegenüber Karzinogenen, Mutagenen oder reproduktionstoxischen Stoffen bei der Arbeit, ABl. L 88 vom 16.03.2022 S. 1, umgesetzt.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR40266623","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
 
 **6. Abschnitt**
 **Übergangs- und Schlussbestimmungen**
 **Übergangsbestimmungen**
-§ 33. (1) Bescheidmäßige Vorschreibungen über Messungen bleiben unberührt.
+§ 34. (1) Bescheidmäßige Vorschreibungen über Messungen bleiben unberührt.
 (2) Vor dem 1. Januar 2012 bereits genehmigte Absauganlagen, Entstauber und Arbeitsmittel mit integrierter Absaugung dürfen bis 1. Januar 2020 weiterverwendet werden, auch wenn sie die Bedingungen des § 15 Abs. 3 erster Satz iVm § 15 Abs. 2 Z 1 nicht erfüllen. Soweit es sich dabei jedoch um Reinluftanlagen (Unterdruckanlagen), Entstauber und Arbeitsmittel mit integrierter Absaugung handelt, darf die Konzentration des Holzstaubes in der rückgeführten Luft ein Zehntel des TRK-Wertes nicht überschreiten.
 (3) Vor dem 1. Januar 2012 bereits genehmigte Absauganlagen dürfen bis 1. Januar 2020 weiterverwendet werden, auch wenn sie die Bedingungen des § 17 Abs. 1 Z 2, 3 und 5 nicht erfüllen.
-(4) Abweichend von Anhang I/2018 (Stoffliste) gelten bis zum 21. August 2023 in Arbeitsstätten im Untertagebau und im Tunnelbau für die folgenden Arbeitsstoffe folgende MAK-Werte:
-- 1. Stickstoffmonoxid: als Tagesmittelwert 25 ppm (30mg/m³).
-- 2. Stickstoffdioxid:
-  - a) als Tagesmittelwert 3 ppm (6mg/m³),
-  - b) als Kurzzeitwert 6 ppm (12 mg/m³), 5 Min (Mow) und 8x pro Schicht
-- 3. Kohlenstoffmonoxid:
-  - a) als Tagesmittelwert 30 ppm (33mg/m³),
-  - b) als Kurzzeitwert 60 ppm (66mg/m³), 15 Min (Miw) und 4x pro Schicht.
-(5) Abweichend von Anhang I (Stoffliste) beträgt der TRK-Wert für Chrom (VI)-Verbindungen bis zum 17. Jänner 2025
+(4) Abweichend von Anhang I (Stoffliste) beträgt der TRK-Wert für Chrom (VI)-Verbindungen bis zum 17. Jänner 2025
 - 1. für alle Arbeiten als Tagesmittelwert 0,02 mg/m³ einatembare Fraktion,
 - 2. für Schweiß- oder Plasmaschneidearbeiten oder ähnliche raucherzeugende Arbeitsverfahren als Tagesmittelwert 0,05 mg/m³ einatembare Fraktion.
-(6) Für die nachstehenden Arbeitsstoffe gelten bis 10. Juli 2021 abweichend von Anhang I/2021 in der Fassung BGBl. II Nr. 156/2021 folgende Grenzwerte:
-- 1. Cadmium und seine anorganischen Verbindungen:
-  - a) Batterieherstellung, thermische Zink-, Blei- und Kupfergewinnung, Schweißen cadmiumhaltiger Legierungen: als Tagesmittelwert 0,03 E mg/m³, als Kurzzeitwert 0,12 E mg/m³, 15(Miw), 4x pro Schicht.
-  - b) im übrigen: als Tagesmittelwert 0,015 E mg/m³, als Kurzzeitwert 0,06 E mg/m³, 15(Miw), 4x pro Schicht.
-- 2. Beryllium und anorganische Berylliumverbindungen:
-  - a) Schleifen von Be-Metall und -Legierungen: als Tagesmittelwert 0,005 E mg/m³, als Kurzzeitwert 0,02 E mg/m³, 15(Miw), 4x pro Schicht.
-  - b) im übrigen: als Tagesmittelwert 0,002 E mg/m³, als Kurzzeitwert 0,008 E mg/m³, 15(Miw), 4x pro Schicht.
-- 3. Arsensäure und ihre Salze sowie anorganische Arsenverbindungen: als Tagesmittelwert 0,1 E mg/m³, als Kurzzeitwert 0,4 E mg/m³, 15(Miw), 4x pro Schicht.
-- 4. 4,4‘-Methylen-bis(2-chloranilin): als Tagesmittelwert 0,02 mg/m³, als Kurzzeitwert 0,08 mg/m³, 15(Miw), 4x pro Schicht.
-(7) Für die nachstehenden Arbeitsstoffe gelten bis 19. Mai 2021 abweichend von Anhang I/2021 in der Fassung BGBl. II Nr. 156/2021 folgende Grenzwerte:
-- 1. Anilin und seine Salze:
-  - a) als Tagesmittelwert 2 ppm (8 mg/m³),
-  - b) als Kurzzeitwert 10 ppm (40 mg/m³), 30(Miw), 2x pro Schicht.
-- 2. Chlormethan (R 40):
-  - a) als Tagesmittelwert 50 ppm (105 mg/m³),
-  - b) als Kurzzeitwert 200 ppm (420 mg/m³), 15(Miw), 4x pro Schicht.
-- 3. Isopropylbenzol:
-  - a) als Tagesmittelwert 20 ppm (100 mg/m³),
-  - b) als Kurzzeitwert 50 ppm (250 mg/m³), 15(Miw), 4x pro Schicht.
-- 4. Butylacetat alle Isomere (außer tert-Butylacetat): Isobutylacetat, n-Butylacetat, sec-Butylacetat:
-  - a) als Tagesmittelwert 100 ppm (480 mg/m³),
-  - b) als Kurzzeitwert 100 ppm (480 mg/m³), Mow.
-- 5. 3-Methyl-1-Butanol (Isoamylalkohol):
-  - a) als Tagesmittelwert 100 ppm (360 mg/m³),
-  - b) als Kurzzeitwert 200 ppm (720 mg/m³), 15(Miw), 4x pro Schicht.
-- 6. Phosphoroxidchlorid:
-  - a) als Tagesmittelwert 0,2 ppm (1,3 mg/m³),
-  - b) als Kurzzeitwert 0,8 ppm (5,1 mg/m³), 15(Miw), 4x pro Schicht.
-(8) Der Grenzwert für Trimethylamin in der Fassung BGBl. II Nr. 156/2021 tritt mit 20. Mai 2021 in Kraft.
-(9) Vor Inkrafttreten dieser Verordnung in der Fassung BGBl. II Nr. 156/2021 aufgrund des ASchG oder aufgrund des Arbeitnehmerschutzgesetzes, BGBl. Nr. 234/1972, erlassene Bescheide über dieselbetriebene Flurförderfahrzeuge in geschlossenen Räumen gelten bis zum 20. Februar 2023, im Untertage- und Tunnelbau bis 20. Februar 2026, unberührt weiter.
+(5) Der Grenzwert für Trimethylamin in der Fassung BGBl. II Nr. 156/2021 tritt mit 20. Mai 2021 in Kraft.
+(6) Vor Inkrafttreten dieser Verordnung in der Fassung BGBl. II Nr. 156/2021 aufgrund des ASchG oder aufgrund des Arbeitnehmerschutzgesetzes, BGBl. Nr. 234/1972, erlassene Bescheide über dieselbetriebene Flurförderfahrzeuge in geschlossenen Räumen gelten bis zum 20. Februar 2023, im Untertage- und Tunnelbau bis 20. Februar 2026, unberührt weiter.
 
-## § 34
-<!-- {"label":"§ 34","id":"NOR40232500","since":"2021-04-10","amended_by":"BGBl. II Nr. 156/2021"} -->
+## § 35
+<!-- {"label":"§ 35","id":"NOR40266624","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
 
 **Schlussbestimmungen**
-§ 34. (1) Gemäß § 125 Abs. 8 ASchG wird festgestellt, dass mit In-Kraft-Treten dieser Verordnung außer Kraft treten:
+§ 35. (1) Gemäß § 125 Abs. 8 ASchG wird festgestellt, dass mit In-Kraft-Treten dieser Verordnung außer Kraft treten:
 - 1. die in § 110 Abs. 5 ASchG genannte Verlautbarung von Grenzwerten,
 - 2. der gemäß § 110 Abs. 8 ASchG als Bundesgesetz geltende letzte Satz des § 16 Abs. 5 der Allgemeinen Arbeitnehmerschutzverordnung, BGBl. Nr. 218/1983, idF 450/1994.
 (2) Gemäß § 114 Abs. 3 ASchG wird festgestellt, dass § 71 Abs. 2 ASchG hinsichtlich der Verwendung eindeutig krebserzeugender Arbeitsstoffe gleichzeitig mit dieser Verordnung in Kraft tritt.
@@ -535,27 +611,30 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (15) Die Verordnung der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz, mit der die Grenzwerteverordnung 2011 (GKV 2011) und die Verordnung über die Gesundheitsüberwachung am Arbeitsplatz 2017 (VGÜ 2017) geändert werden, BGBl. II Nr. 238/2018, ist nicht in Kraft getreten.
 (16) Der Titel der Verordnung, das Inhaltsverzeichnis, § 8 Abs. 4, § 15 Abs. 4, § 16 Abs. 2 Z 3, § 33 Abs. 5, die Anhänge I, III, V, VI, in der Fassung der Verordnung BGBl. II Nr. 382/2020, treten mit dem der Kundmachung folgenden Tag in Kraft. Mit Ablauf des 17. Jänner 2023 tritt § 16 Abs. 2 Z 3 letzter Satz außer Kraft.
 (17) Der Titel der Verordnung, das Inhaltsverzeichnis, § 33 Abs. 6 bis 9, Anhang I/2021 (Stoffliste), in Anhang III Abschnitt C die Ziffern 7 und 14 bis 15 sowie die Titel zu den Anhängen III, V und VI in der Fassung der Verordnung BGBl. II Nr. 156/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(18) Gemäß § 125 Abs. 7 ASchG wird festgestellt, dass § 6 Abs. 4 und § 14 Abs. 2 der gemäß § 106 Abs. 3 Z 1 ASchG als Bundesgesetz geltenden Bestimmung der Allgemeinen Arbeitnehmerschutzverordnung (AAV) mit Inkrafttreten dieser Verordnung, BGBl. II Nr. 330/2024, außer Kraft treten.
+(19) Gemäß § 125 Abs. 7 ASchG wird festgestellt, dass mit Inkrafttreten dieser Verordnung, BGBl. II Nr. 330/2024, folgende gemäß § 110 Abs. 8 ASchG als Bundesgesetz geltende Bestimmungen der Allgemeinen Arbeitnehmerschutzverordnung (AAV) außer Kraft treten: § 16 Abs. 4 bis 7 und Abs. 9 bis 11, § 52 Abs. 4 bis 7, § 54 Abs. 6, § 55 Abs. 2 bis 5 und Abs.7 bis 10 und § 65.
+(20) Gemäß § 125 Abs. 7 ASchG wird festgestellt, dass § 81 Abs. 8 der gemäß § 107 Abs. 1 ASchG als Bundesgesetz geltenden Bestimmung der Allgemeinen Arbeitnehmerschutzverordnung (AAV) mit Inkrafttreten dieser Verordnung, BGBl. II Nr. 330/2024, außer Kraft tritt.
+(21) Gemäß § 125 Abs. 7 ASchG wird festgestellt, dass § 83 Abs. 2 und § 86 Abs. 6 der gemäß § 108 Abs. 2 ASchG als Bundesgesetz geltenden Bestimmungen der Allgemeinen Arbeitnehmerschutzverordnung (AAV) mit Inkrafttreten dieser Verordnung, BGBl. II Nr. 330/2024, außer Kraft treten.
+(22) Der Titel, das Inhaltsverzeichnis, § 8 Abs. 4, § 11a samt Überschrift, die Überschrift zu § 13, § 14 Abs. 1, § 14a samt Überschrift, der 4a. Abschnitt, §§ 33, 34 und 35, Anhang I/2024, Anhang III/2024 und Anhang VI/2024, die Bezeichnung des Anhangs V, in der Fassung der Verordnung BGBl. II Nr. 330/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40232501","since":"2021-04-10","amended_by":"BGBl. II Nr. 156/2021"} -->
+<!-- {"label":"Anl. 1","id":"NOR40266625","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
 
-**Anhang I/2021**
+**Anhang I/2024**
 **STOFFLISTE**
 **(MAK-Werte und TRK-Werte)**
-(Anm.: Anhang I/2021 als PDF dokumentiert)
+(Anm.: Anhang I/2024 als PDF dokumentiert)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40232502","since":"2021-04-10","amended_by":"BGBl. II Nr. 156/2021"} -->
+<!-- {"label":"Anl. 3","id":"NOR40266626","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
 
-**Anhang III/2021**
+**Anhang III/2024**
 **(LISTE KREBSERZEUGENDER ARBEITSSTOFFE)**
 **A Eindeutig als krebserzeugend ausgewiesene Arbeitsstoffe**
 **A1 Stoffe, die beim Menschen erfahrungsgemäß bösartige Geschwülste zu verursachen vermögen:**
 4-Aminobiphenyl und seine Salze
-Arsentrioxid und Arsenpentoxid, arsenige Säure, Arsensäure und ihre
-Salze, zB Bleiarsenat, Calciumarsenat
-Asbest (Chrysotil; Aktinolith, Amosit, Anthophyllit, Krokydolith,
-Tremolit) als Feinstaub und asbesthaltiger Feinstaub
+Arsentrioxid und Arsenpentoxid, arsenige Säure, Arsensäure und ihre Salze, zB Bleiarsenat, Calciumarsenat
+Asbest (Chrysotil; Aktinolith, Amosit, Anthophyllit, Krokydolith, Tremolit) als Feinstaub und asbesthaltiger Feinstaub
 Benzidin und seine Salze
 Benzol
 Bis(chlormethyl)ether
@@ -569,8 +648,7 @@ Erionit
 N-Methyl-bis(2-chlorethyl)amin
 Monochlordimethylether
 2-Naphthylamin und seine Salze
-Nickel (Stäube, Rauch oder Nebel von Nickelmetall, Nickelsulfid und sulfidischen Erzen, Nickeloxide, Nickelchromat und Nickelcarbonat) und Stäube, Rauch oder Nebel von Nickelverbindungen und Nickellegierungen
-Nickelsulfat (Schleime und Schlämme, elektrolytische Kupferraffination, entkupfert)
+Nickel (Stäube, Rauch oder Nebel von Nickelmetall, Nickellegierungen und Nickelverbindungen)
 Vinylchlorid
 Zinkchromat
 **A2 Stoffe, die sich bislang nur im Tierversuch als krebserzeugend erwiesen haben, und zwar unter Bedingungen, die der möglichen Exponierung des Menschen am Arbeitsplatz vergleichbar sind bzw. aus denen Vergleichbarkeit abgeleitet werden kann:**
@@ -601,6 +679,7 @@ Bleichromatmolybdatsulfatrot
 Bleisulfochromatgelb
 Bromethan
 Bromethen
+2-Butanonoxim
 2,4-Butansulton
 C.I. Basic Red 9
 C.I. Direct Black 38
@@ -622,8 +701,7 @@ p-Chlorbenzotrichlorid
 Chlorfluormethan
 N-Chlorformyl-morpholin
 Chlorierte Dibenzodioxine und -furane α-Chlortoluol; siehe auch auch α-Chlortoluole in Anhang III C Ziffer 5
-Chrom(VI)-Verbindungen (in Form von Stäuben, Rauch oder Nebel); als Beispiele seien genannt: Alkalichromate, Bleichromat, Calciumchromat, Chrom-III-chromat, Chromdioxidichlorid (Chromdioxychlorid, Chromoxychlorid, Chromylchlorid), Chromsäure, Chromsäureanhydrid, Strontiumchromat.
-Ausgenommen die in Wasser praktisch unlöslichen, wie zB Bariumchromat [aber zBZinkchromat in A 1].
+Chrom(VI)-Verbindungen (in Form von Stäuben, Rauch oder Nebel); als Beispiele seien genannt: Alkalichromate, Bleichromat, Calciumchromat, Chrom-III-chromat, Chromdioxidichlorid (Chromdioxychlorid, Chromoxychlorid, Chromylchlorid), Chromsäure, Chromsäureanhydrid, Strontiumchromat. Ausgenommen die in Wasser praktisch unlöslichen, wie zB Bariumchromat [aber zBZinkchromat in A 1].
 Chrysen
 Cobalt und seine Verbindungen
 Cobalt(II)-acetat
@@ -658,6 +736,7 @@ E- und Z-1,3-Dichlorpropen (cis- und trans-)
 Diethylsulfat
 Diglycidylresorcinether
 N-[6,9-Dihydro-9-[[2-hydroxy-1-(hydroxy-methyl)ethoxy]methyl]-6-oxo-1H-purin-2-yl]acetamid
+1,2-Dihydroxybenzol
 3,3’-Dimethoxybenzidin (o-Dianisidin) und seine Salze
 3,3’-Dimethylbenzidin (o-Tolidin) und seine Salze
 Dimethylcarbamidsäurechlorid
@@ -667,6 +746,7 @@ Dimethylcarbamidsäurechlorid
 Dimethylsulfamoylchlorid
 Dimethylsulfat
 Dinitrotoluole (Isomerengemische)
+1,4-Dioxan
 1,2-Epoxybutan
 1,2-Epoxypropan
 2,3-Epoxy-1-propanol
@@ -692,6 +772,7 @@ Iodmethan (Methyliodid)
 O-Isobutyl-N-ethoxy-carbonylthiocarbamat
 Isobutylnitrit
 Isopren
+Isopropylbenzol
 Kaliumbromat
 p-Kresidin (2-Methoxy-5-methylanilin)
 2-Methoxyanilin
@@ -777,7 +858,6 @@ Bleichromatoxid
 5-Brom-1,2,3-trifluorobenzol
 Brommethan
 1-Brom-2-methylpropylpropionat
-2-Butanonoxim
 1,4-Butansulton
 2-Butenal
 1-n-Butoxy-2,3-epoxypropan
@@ -830,7 +910,6 @@ Dimethylhydrogenphosphit
 Dimoxystrobin (ISO)
 Dinitrobenzol (alle Isomeren)
 Dinitronaphthaline (alle Isomeren)
-1,4-Dioxan
 Diphenylmethan-4,4’-diisocyanat
 Diuron (ISO)
 Droloxifen
@@ -855,9 +934,11 @@ Kaliumtitanoxid
 Kresoxim-methyl (ISO)
 Lindan (ISO)
 Linuron (ISO)
+Mancozeb (ISO)
 Mepanipyrim
 (Z)-2-Methoxyimino-2-[2-(tritylamino)thiazol-4-yl]essigsäure
 4,4’-Methylenbis(2-ethylanilin)
+4-Methylpentanon-2
 Mirex
 Molinat (ISO)
 Molybdäntrioxid
@@ -891,10 +972,12 @@ Tepraloxydim (ISO)
 1,1,2,2-Tetrachlorethan
 Tetrachlorethen
 Tetrachlormethan (R 10)
+Tetrahydrofurfuryl (R)-2-[4-(6- chlorchinoxalin-2-yloxy)- phenyloxy]propionat
 2,2’-((3,3’',5,5’'-Tetramethyl-(1,1’-biphenyl)-4,4’-diyl)-bis(oxymethylen))-bis-oxiran
 Tetrahydrofuran
 Thiacloprid (ISO)
 Thioharnstoff
+Titandioxid
 p-Toluidin
 p-Toluidin, Salze (z. B. p-Toluidiniumchlorid, p-Toluidinsulfat)
 m-Tolylidendiisocyanat
@@ -935,9 +1018,9 @@ Vinylacetat
 - 15) Arbeiten mit Mineralölen, die zuvor in Verbrennungsmotoren zur Schmierung oder Kühlung der beweglichen Teile des Motors verwendet wurden, gelten als eindeutig krebserzeugend.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40232503","since":"2021-04-10","amended_by":"BGBl. II Nr. 156/2021"} -->
+<!-- {"label":"Anl. 5","id":"NOR40266627","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
 
-**Anhang V/2021**
+**Anhang V/2024**
 **(LISTE VON HÖLZERN, DEREN STÄUBE ALS EINDEUTIG KREBSERZEUGEND GELTEN)**
 **(Hölzer gemäß IARC-Monographie, Vol 62, Wood Dust and Formaldehyd, Lyon 1995), eindeutig krebserzeugend sind insbesondere:**
 Afrikanisches Mahagony (Khaya)
@@ -973,9 +1056,9 @@ Weide (Salix)
 Weißbuche (Carpinus)
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40232504","since":"2021-04-10","amended_by":"BGBl. II Nr. 156/2021"} -->
+<!-- {"label":"Anl. 6","id":"NOR40266628","since":"2024-12-03"} -->
 
-**Anhang VI/2021**
+**Anhang VI/2024**
 **(LISTE FORTPFLANZUNGSGEFÄHRDENDER (REPRODUKTIONSTOXISCHER) ARBEITSSTOFFE)**
 **Eindeutig als fortpflanzungsgefährdend ausgewiesene Arbeitsstoffe**
 **Liste F: Kann die Fruchtbarkeit beeinträchtigen**
@@ -995,6 +1078,7 @@ Cadmiumfluorid
 Cadmiumsulfat
 Carbendazim (ISO)
 Chlorierte Biphenyle
+Cobalt und seine Verbindungen
 Cobalt(II)-acetat
 Cobalt(II)-chlorid
 Cobalt(II)-carbonat
@@ -1014,6 +1098,7 @@ Droloxifen
 2-Ethoxyethanol
 2-Ethoxyethylacetat
 4-Ethoxyphenyl(3-(4-fluor-3-phenoxyphenyl)-propyl)dimethylsilan, Silafluofen
+Ethylenoxid
 3-Ethyl-2-methyl-2-(3-methylbutyl)-1,3-oxazolidin
 Galliumarsenid
 4,4-Isobutylethyliden-diphenol
@@ -1033,10 +1118,12 @@ Di-n-pentylphthalat
 Di-sec-octylphthalat
 Thiacloprid (ISO)
 Triadimenol
+1,2,4-Triazol
 Tri-n-butylzinnverbindungen Bis(tributylzinn)oxid, Tributylzinnbenzoat, Tributylzinnchlorid, Tributylzinnfluorid, Tributylzinnlinoleat, Tributylzinnmethacrylat, Tributylzinnnaphthenat
 1,2,3-Trichlorpropan
 Tris(2-chlorethyl)phosphat
 Vinclozolin (ISO)
+4-Vinyl-1,2-cyclohexendiepoxid
 **Liste D: Kann das Kind im Mutterleib schädigen**
 2-(2-Aminoethylamino)-ethanol, AEEA
 Ammoniumdichromat
@@ -1084,10 +1171,12 @@ Dinatriumtetraborate
 Dinocap (ISO)
 Dinoseb (ISO), seine Salze und Ester
 Dinoterb (ISO), seine Salze und Ester
+Di-n-octylzinnverbindungen
 Epoxiconazol (ISO)
 Etacelasil (ISO)
 2-Ethoxyethanol
 2-Ethoxyethylacetat
+2-Ethylhexansäure
 Ethylenthioharnstoff
 2-Ethylhexyl-3,5-bis(1,1-dimethylethyl)-4-hydroxy-phenyl methylthioacetat
 Fluazifop-butyl (ISO)
@@ -1100,8 +1189,10 @@ Kaliumdichromat
 Kalium-1-methyl-3-morpholinocarbonyl-4-[3-(1-methyl-3-morpholino-carbonyl-5-oxo-2-pyrazolin-4-yliden)-1-propenyl]¬pyrazol-5-olat
 Kohlenstoffmonoxid
 Linuron (ISO)
+Mancozeb (ISO)
 Methoxyessigsäure
 2-Methoxyethanol
+2-(2-Methoxyethoxy)-ethanol
 2-Methoxyethylacetat
 7-Methoxy-6-(3-morpholin-4-yl-propoxy)-3H-quinazolin-4-on
 2-Methoxypropanol-1
@@ -1116,13 +1207,13 @@ Natriumdichromat
 Natriumnonadecafluordecanoat
 Natriumperborat
 Nickelverbindungen (z. B. Nickeldichlorid, Nickeldifluorid)
+Nickelsulfat (Schleime und Schlämme, elektrolytische Kupferraffination, entkupfert)
 Nitrofen (ISO)
 Nonadecafluordecansäure
 Octabromdiphenylether
 Pentachlorphenol und seine Salze
 Perfluornonansäure
-Perfluornonansäure und ihre Natriumsalze
-Perfluornonansäure und ihre Ammoniumsalze
+Perfluornonansäure und ihre Natriumsalze und Ammoniumsalze
 Perfluoroctansäure und ihre Salze
 1,2-Benzoldicarbonsäure, Di-C6–8-verzweigte Alkylester, C7-reich
 1,2-Benzoldicarbonsäure Di-C7–11, verzweigte und lineare Alkylester
@@ -1135,11 +1226,12 @@ Diisopentylphthalat
 Di-n-pentylphthalat
 Di-sec-octylphthalat
 Quecksilber und anorganische Quecksilberverbindungen
-Nickelsulfat (Schleime und Schlämme, elektrolytische Kupferraffination, entkupfert)
+Tellur und Tellurdioxid
 Tetrahydrofurfuryl (R)-2-[4-(6-chlorchinoxalin-2-yloxy)phenyloxy]propionat
 Tetrahydrothiopyran-3-carboxaldehyd
 Thiacloprid (ISO)
 Triadimenol
+1,2,4-Triazol
 Tridemorph (ISO)
 Triethylenglykol-Dimethylether, TEGDME
 Tri-n-butylzinnverbindungen Bis(tributylzinn)oxid, Tributylzinnbenzoat, Tributylzinnchlorid, Tributylzinnfluorid, Tributylzinnlinoleat, Tributylzinnmethacrylat, Tributylzinnnaphthenat
@@ -1224,8 +1316,7 @@ Octamethylcyclotetrasiloxan
 3-Oxoandrost-4-en-17-β-carbonsäure
 4,4’-Oxydianilin
 Perfluornonansäure
-Perfluornonansäure und ihre Natriumsalze
-Perfluornonansäure und ihre Ammoniumsalze
+Perfluornonansäure und ihre Natriumsalze und Ammoniumsalze
 Phenolphthalein
 4,4’-(1,3-Phenylen-bis(1-methylethyliden))bis-phenol
 (R)-α-Phenylethyl-ammonium-(–)-(1R,2S)-(1,2-epoxypropyl) phosphonatmonohydrat
@@ -1236,7 +1327,9 @@ Bis(2-methoxyethyl)-phthalat
 Diisobutylphthalat
 Piperazin und seine Salze
 3-(Piperazin-1-yl)-benzo-[d]isothiazolhydrochlorid
+Pymetrozine (ISO)
 Quecksilber(II)-chlorid
+Tellur und Tellurdioxid
 Tepraloxydim (ISO)
 5,6,12,13-Tetrachlor-anthra(2,1,9-def:6,5,10-d’e’f’)diisochinolin-1,3,8,10(2H,9H)-tetron
 Tetrahydrofurfuryl (R)-2-[4-(6-chlorchinoxalin-2-yloxy)phenyloxy]propionat
@@ -1259,7 +1352,7 @@ cis-1-(3-Chlorallyl)-3,5,7-triaza-1-azonia-adamantanchlorid
 Chlortoluron (ISO)
 Cyanamid
 Dimoxystrobin (ISO)
-2-Ethylhexansäure
+Ethylenoxid
 2-Ethylhexyl-2-ethylhexanoat
 Fenarimol (ISO)
 Fenpropimorph (ISO)
@@ -1271,10 +1364,8 @@ Ioxynil Octanoat (ISO)
 Isoxaflutol (ISO)
 Kohlenstoffdisulfid
 Malachitgrün und seine Salze
-Mancozeb (ISO)
 Maneb (ISO)
 Metconazol (ISO)
-2-(2-Methoxyethoxy)-ethanol
 2-Methyl-5-tert-butyl-thiophenol
 Methylisocyanat
 Mirex
@@ -1285,6 +1376,7 @@ Oxadiargyl (ISO)
 Piperazin und seine Salze
 Profoxydim (ISO)
 Propylenthioharnstoff
+Pymetrozine (ISO)
 Silber-Zink-Zeolith (Zeolith, Linde Typ A, Oberfläche mit Silber- und Zinkionen modifiziert) [Dieser Eintrag betrifft Zeolith vom Typ LTA (Linde Typ A), dessen Oberfläche mit Silber- und Zinkionen mit einem Gehalt von Ag+ 0,5 %-6 %, Zn2 + 5 %-16 % und möglicherweise Phospor, NH4 +, Mg2 + und/oder Ca2 + jeweils 3 % modifiziert wurde.]
 Spiroxamin (ISO)
 Styrol
@@ -1293,7 +1385,6 @@ Tepraloxydim (ISO)
 Tetrachlorethen
 Thioharnstoff
 Toluol
-1,2,4-Triazol
 Trichlormethan (R 20)
 1,3,5-Trioxan
 Vanadiumpentoxid
@@ -1308,5 +1399,6 @@ Mirex
 Natriumnonadecafluordecanoat
 Nonadecafluordecansäure
 Pentabromdiphenylether
+Perfluornonansäure und ihre Natriumsalze und Ammoniumsalze
 Perfluoroctansäure und ihre Salze
 Triadimenol (ISO)
