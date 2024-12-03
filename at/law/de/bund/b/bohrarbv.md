@@ -196,14 +196,8 @@ language_status: "official"
 (3) Die Anbringung von Absturzsicherungen kann entfallen, wenn der hiefür erforderliche Aufwand unverhältnismäßig hoch gegenüber dem Aufwand für die durchzuführende Arbeit ist. In diesen Fällen müssen die Arbeitnehmer/innen mit entsprechender persönlicher Schutzausrüstung gesichert sein.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40064915","since":"2005-05-25"} -->
-
-**Lagerung brennbarer Flüssigkeiten**
-§ 18. Bei der Lagerung brennbarer Flüssigkeiten sind die Bestimmungen der Verordnung über brennbare Flüssigkeiten – VbF, BGBl. Nr. 240/1991, in der jeweils geltenden Fassung, anzuwenden.
-
-## § 19
-<!-- {"label":"§ 19","id":"NOR40064916","since":"2005-05-25"} -->
+<!-- {"label":"§ 18","id":"NOR40266686","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
 
 **Außer- und In-Kraft-Treten, Richtlinienumsetzung**
-§ 19. (1) Gemäß § 195 Abs. 2 des Mineralrohstoffgesetzes – MinroG, BGBl. I Nr. 38/1999, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 21/2002 und die Kundmachung BGBl. I Nr. 83/2003, wird festgestellt, dass die Arbeitnehmerschutzbestimmungen der Allgemeinen Bergpolizeiverordnung, BGBl. Nr. 114/1959, zuletzt geändert durch die Verordnung BGBl. II Nr. 358/2004, im Anwendungsbereich dieser Verordnung außer Kraft treten.
+§ 18. (1) Gemäß § 195 Abs. 2 des Mineralrohstoffgesetzes – MinroG, BGBl. I Nr. 38/1999, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 21/2002 und die Kundmachung BGBl. I Nr. 83/2003, wird festgestellt, dass die Arbeitnehmerschutzbestimmungen der Allgemeinen Bergpolizeiverordnung, BGBl. Nr. 114/1959, zuletzt geändert durch die Verordnung BGBl. II Nr. 358/2004, im Anwendungsbereich dieser Verordnung außer Kraft treten.
 (2) Diese Verordnung dient der Umsetzung von Bestimmungen der Richtlinie 92/91/EWG, ABl. Nr. L 348 vom 28.11.1992.
