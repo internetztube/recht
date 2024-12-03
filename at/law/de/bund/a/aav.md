@@ -34,37 +34,16 @@ alle Stellen in Räumen, die keine Betriebsräume sind, und alle Stellen im Frei
 Geschosse eines Gebäudes, die über dem Erdgeschoß liegen,
 (Anm.: Z 7 bis 16 aufgehoben durch BGBl. Nr. 450/1994)
 
-## § 6
-<!-- {"label":"§ 6","id":"NOR40054669","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
-
-**II. HAUPTSTÜCK**
-**ALLGEMEINE ANFORDERUNGEN UND MASSNAHMEN ZUM SCHUTZ DER ARBEITNEHMER**
-**I. ABSCHNITT**
-**Arbeitsräume, sonstige Betriebsräume, Arbeitstellen**
-**Fußböden in Betriebsräumen**
-§ 6. (Anm.: Abs. 1 bis 3 aufgehoben durch BGBl. II Nr. 368/1998)
-(4) In Betriebsräumen, in denen größere Mengen giftiger, ätzender, leicht entzündlicher, entzündlicher oder schwer entzündlicher Flüssigkeiten erzeugt, verwendet oder gelagert werden, muß der Fußboden flüssigkeitsundurchlässig und gegen die Einwirkung solcher Flüssigkeiten widerstandsfähig sein. Durch Maßnahmen, wie Gefälle des Fußbodens zu Sammelgruben oder entsprechend hohe, flüssigkeitsundurchlässige Wandumfassungen und Türschwellen, muß verhindert sein, daß solche Flüssigkeiten in andere Räume oder ins Freie fließen können.
-(Anm.: Abs. 5 aufgehoben durch BGBl. II Nr. 309/2004)
-(Anm.: Abs. 6 bis 8 aufgehoben durch BGBl. II Nr. 368/1998)
-
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40054670","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
+<!-- {"label":"§ 7","id":"NOR40266719","since":"2024-12-03","amended_by":"BGBl. II Nr. 309/2004"} -->
 
 **Wände und Decken in Betriebsräumen**
 § 7. (Anm.: Abs. 1 bis 3 aufgehoben durch BGBl. II Nr. 368/1998)
 (4) Wände und Decken von brandgefährdeten Räumen müssen zumindest brandhemmend sein.
 (Anm.: Abs. 5 aufgehoben durch BGBl. II Nr. 368/1998)
 
-## § 14
-<!-- {"label":"§ 14","id":"NOR40054671","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
-
-**Beheizung von Arbeitsräumen und von brand- oder explosionsgefährdeten Räumen**
-§ 14. (Anm.: Abs. 1 aufgehoben durch BGBl. II Nr. 368/1998)
-(2) Brandgefährdete Räume dürfen nur mit geeigneten, entsprechend gesicherten Heizeinrichtungen beheizt werden, die so gestaltet sein müssen, daß Gegenstände auf ihnen nicht abgestellt werden können und sich Staub in gefahrdrohender Menge auf ihnen nicht absetzen kann.
-(Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 309/2004)
-
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40131499","since":"2011-09-02","amended_by":"BGBl. II Nr. 291/2011"} -->
+<!-- {"label":"§ 16","id":"NOR40266722","since":"2024-12-03","amended_by":"BGBl. II Nr. 291/2011"} -->
 
 **Schutzmaßnahmen gegen Gase, Dämpfe, Schwebstoffe und sonstige Beeinträchtigungen in Betriebsräumen**
 § 16. (1) Betriebseinrichtungen, Arbeitsvorgänge und Arbeitsverfahren, mit denen eine erhebliche Beeinträchtigung der Arbeitnehmer durch Gase, Dämpfe, Schwebstoffe, Wärme, üblen Geruch oder ähnliche Einwirkungen verbunden ist, sind nach Möglichkeit in eigenen Räumen unterzubringen oder durchzuführen; anderenfalls müssen solche Betriebseinrichtungen, Arbeitsvorgänge und Arbeitsverfahren von den übrigen Arbeitsplätzen soweit als möglich getrennt sein oder die Arbeiten sind so auszuführen, daß die nicht unmittelbar mit solchen Arbeiten Beschäftigten Einwirkungen der angeführten Art nicht ausgesetzt sind. Sofern durch diese Einwirkungen die Gesundheit von Arbeitnehmern gefährdet werden kann, die wohl im selben Raum, jedoch nicht an Betriebseinrichtungen oder bei Arbeitsvorgängen und Arbeitsverfahren im Sinne des ersten Satzes beschäftigt sind, hat die Behörde die Beistellung eigener Räume oder andere Schutzmaßnahmen, wie Durchführung der Arbeitsvorgänge in geschlossenen Apparaten, vorzuschreiben.
@@ -146,74 +125,6 @@ Geschosse eines Gebäudes, die über dem Erdgeschoß liegen,
 (6) Arbeitssitze müssen so aufgestellt oder angeordnet sein, daß den Arbeitsvorgängen und Arbeitsverfahren entsprechend Betriebseinrichtungen und Betriebsmittel leicht zu bedienen sind und mit Arbeitsstoffen leicht umgegangen werden kann sowie die Arbeitsplätze im Gefahrenfall möglichst unbehindert verlassen werden können.
 (7) Arbeitstische und Werkbänke müssen eine nach Art der durchzuführenden Arbeit entsprechende Höhe, Form und Oberfläche aufweisen und nötigenfalls verstellbar sein; bei Arbeiten mit giftigen, ätzenden, infektiösen oder leicht zersetzlichen Arbeitsstoffen muß die Oberfläche glatt, dicht und leicht zu reinigen sein.
 
-## § 52
-<!-- {"label":"§ 52","id":"NOR40086991","since":"2007-03-31","amended_by":"BGBl. Nr. 450/1994"} -->
-
-**Arbeiten mit gesundheitsgefährdenden Arbeitsstoffen**
-§ 52. (Anm.: Abs. 1 und 2 aufgehoben durch BGBl. Nr. 450/1994)
-(Anm.: Abs. 3: zum Außerkrafttreten vgl. § 35 Abs. 8 Grenzwerteverordnung 2024, BGBl. II Nr. 253/2001 idF BGBl. II Nr. 242/2006 und § 2 Abs. 8 Bundes-Grenzwerteverordnung, BGBl. II Nr. 393/2002 idF BGBl. II Nr. 77/2007)
-(4) Gesundheitsgefährdende Arbeitsstoffe dürfen an Arbeitsplätzen nur in der für den Fortgang der Arbeiten erforderlichen Menge, höchstens jedoch jener eines Tagesbedarfes, vorhanden sein. Verschüttete Arbeitsstoffe sind unverzüglich unter Beachtung der nötigen Vorsichtsmaßnahmen zu beseitigen. Abfälle und Rückstände sind gefahrlos zu entfernen.
-(5) Bei Arbeiten mit gesundheitsgefährdenden Arbeitsstoffen ist das Essen, Trinken und Rauchen, die Einnahme von Medikamenten und die Verwendung von kosmetischen Mitteln verboten. In Arbeitsräume, in denen Arbeiten mit solchen Arbeitsstoffen vorgenommen werden, dürfen Getränke, Eß- und Rauchwaren nicht mitgebracht werden. Auf diese Verbote muß durch deutlich sichtbare Anschläge hingewiesen sein. Arbeitnehmer, die Arbeiten mit gesundheitsgefährdenden Arbeitsstoffen durchführen, sind zu verhalten, sich insbesondere vor dem Essen, Trinken oder Rauchen und nach Arbeitsschluß gründlich zu reinigen. Arbeitnehmer mit Erkrankungen oder Verletzungen der Haut, die eine Aufnahme von gesundheitsgefährdenden Arbeitsstoffen durch die Haut begünstigen, dürfen zu Arbeiten mit solchen Arbeitsstoffen nicht herangezogen werden.
-(6) Zum Entnehmen von gesundheitsgefährdenden, heißen oder tiefgekühlten Flüssigkeiten aus Behältern, die keine Ablaßhähne besitzen, müssen außer der erforderlichen Schutzausrüstung geeignete Einrichtungen, wie Sicherheitsheber, Pumpen oder Kippeinrichtungen, beigestellt sein.
-(7) Die Abs. 1 bis 6 sind auch für Arbeitsplätze in Laboratorien aller Art, sofern sie mit den speziellen Aufgaben der Laboratorien in Einklang zu bringen sind, anzuwenden.
-
-## § 54
-<!-- {"label":"§ 54","id":"NOR40054911","since":"2005-07-01","amended_by":"BGBl. II Nr. 156/2005"} -->
-
-**Arbeiten mit brandgefährlichen und explosionsgefährlichen Arbeitsstoffen**
-§ 54. (Anm.: Abs. 1 aufgehoben durch BGBl. Nr. 450/1994)
-(Anm.: Abs. 2 bis 5 aufgehoben durch BGBl. II Nr. 309/2004 und BGBl. II Nr. 156/2005)
-(6) Für Arbeiten mit explosionsgefährlichen Arbeitsstoffen ist § 52 Abs. 4 sinngemäß anzuwenden.
-(Anm.: Abs. 7 bis 9 aufgehoben durch BGBl. II Nr. 309/2004 und BGBl. II Nr. 156/2005)
-
-## § 55
-<!-- {"label":"§ 55","id":"NOR40148864","since":"2014-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
-
-**Ersatz von Arbeitsstoffen und Arbeitsverfahren, Verwendungsbeschränkungen, Meldepflicht**
-§ 55. (Anm.: Abs. 1 aufgehoben durch BGBl. Nr. 450/1994)
-(2) Sofern Benzol, Tetrachlorkohlenstoff, 1,1,2,2-Tetrachloräthan und Pentachloräthan sowie Arbeitsstoffe, die einen Volumenanteil von mehr als ein Prozent der genannten Stoffe enthalten, durch nicht oder weniger gesundheitsgefährdende Arbeitsstoffe ersetzt werden können, sind diese Arbeitsstoffe zu verwenden. Dies gilt nicht für die Erzeugung der Arbeitsstoffe, für ihre Verwendung für chemische Synthesen oder für analytische Zwecke und Forschungszwecke in Laboratorien sowie für die Verwendung von Benzol in Motortreibstoffen. (Anm.: Gilt bis zum Inkrafttreten einer Verordnung nach dem ASchG gemäß § 110 Abs. 8 Z 4 ASchG ab 1.6.2015 mit der Maßgabe, dass im letzten Satz nach dem Wort „Laboratorien“ ein Punkt gesetzt und der letzte Halbsatz durch folgenden Satz ersetzt wird: „Dies gilt weiters nicht für die Verwendung von Benzol in Motortreibstoffen, außer zum Antrieb von zweitaktmotorbetriebenen handgeführten Arbeitsmitteln.“ als Bundesgesetz.)
-(3) Benzol, Tetrachlorkohlenstoff, 1,1,2,2- Tetrachloräthan und Pentachloräthan sowie Arbeitsstoffe, die einen Volumenanteil von mehr als ein Prozent der genannten Stoffe enthalten, dürfen als Löse-, Verdünnungs-, Reinigungs- und Entfettungsmittel nicht verwendet werden.
-(4) Schwefelkohlenstoff darf als Lösemittel nicht verwendet werden; dies gilt nicht für die Verwendung von Schwefelkohlenstoff zur Erzeugung von Chemiefasern nach dem Viskoseverfahren. Abs. 2 zweiter Satz ist sinngemäß anzuwenden.
-(5) Arsen sowie arsenhaltige Arbeitsstoffe dürfen zum Reinigen und Beizen nicht verwendet werden.
-(Anm.: Abs. 6: zum Außerkrafttreten vgl. § 35 Abs. 8 Grenzwerteverordnung 2024, BGBl. II Nr. 253/2001 idF BGBl. II Nr. 242/2006 und § 2 Abs. 8 Bundes-Grenzwerteverordnung, BGBl. II Nr. 393/2002 idF BGBl. II Nr. 77/2007)
-(7) Das Auftragen von Farben und Lacken, die einen Masseanteil von mehr als zwei Prozent Blei enthalten, ist im Spritzverfahren, ausgenommen in geschlossenen Apparaten, nicht zulässig.
-(8) Das Auftragen von Holzschutzmitteln, die chlorierte Phenole enthalten, ist im Spritzverfahren, ausgenommen in geschlossenen Apparaten, nicht zulässig.
-(9) Strahlmittel, die einen Masseanteil von mehr als zwei Prozent Quarz enthalten, dürfen, ausgenommen in geschlossenen Apparaten, zum Strahlen nicht verwendet werden.
-(10) Leichtmetalle dürfen mit chlorierten Kohlenwasserstoffen nur entfettet werden, wenn diese stabilisiert sind; dies gilt nicht für Perchloräthylen.
-(Anm.: Abs. 11 tritt mit Ablauf des 31.12.2013 außer Kraft).
-
-## § 59
-<!-- {"label":"§ 59","id":"NOR40086993","since":"2007-03-31","amended_by":"BGBl. II Nr. 156/2005"} -->
-
-**Befahren von Behältern, Silos, Schächten, Gruben, Rohrleitungen und ähnlichen Betriebseinrichtungen**
-§ 59. (1) Wenn Betriebseinrichtungen, wie Behälter, Silos, Schächte, Gruben, Kanäle oder Rohrleitungen, befahren werden, ist eine geeignete, fachkundige Person zu bestellen, welche die notwendigen Schutzmaßnahmen für das Befahren schriftlich anordnet; das Befahren solcher Einrichtungen ist nur mit Zustimmung dieser Person gestattet. Die Einhaltung der Schutzmaßnahmen muß durch eine ständig anwesende Aufsichtsperson sichergestellt sein.
-(2) Maßnahmen nach Abs. 1 sind nicht erforderlich, wenn sichergestellt ist, daß in den Betriebseinrichtungen weder Sauerstoffmangel auftreten kann noch gesundheitsgefährdende oder brandgefährliche Arbeitsstoffe vorhanden sind, die in diesen Einrichtungen enthalten waren, in diese Einrichtungen zur Durchführung von Arbeiten eingebracht wurden oder die sich sonst in diesen Einrichtungen ansammeln können.
-(3) § 41 Abs. 3 ist auf Einstiegs- und Befahröffnungen von Schächten, Gruben, Kanälen und ähnlichen Betriebseinrichtungen anzuwenden.
-(4) Betriebseinrichtungen, bei denen Maßnahmen nach Abs. 1 erforderlich sind, dürfen erst befahren werden, wenn die Aufsichtsperson eine schriftliche Befahrerlaubnis erteilt hat. Diese darf erst erteilt werden, wenn sich die Aufsichtsperson davon überzeugt hat, daß die angeordneten Schutzmaßnahmen durchgeführt sind.
-(5) Vor dem Befahren von Einrichtungen nach Abs. 1 müssen die in diese führenden Leitungen oder sonstigen Beschickungsvorrichtungen sowie die Verbindung mit anderen Betriebseinrichtungen dicht und zuverlässig abgeschlossen sein. Es ist sicherzustellen, daß der Abschluß dieser Leitungen, sonstigen Beschickungsvorrichtungen oder Verbindungen während des Befahrens nicht geöffnet wird. In besonderen Fällen, insbesondere bei automatischen oder ferngesteuerten Absperrvorrichtungen, dürfen zum Abschluß der Zuleitungen nur Blindflansche verwendet werden, sofern die Rohrleitung nicht durch zwei hintereinander angeordnete Vorrichtungen mit einer dazwischenliegenden Öffnung abgesperrt werden kann, durch die das Entstehen eines Überdruckes sicher verhindert wird. Die Verwendung von Steckscheiben in dem im § 43 Abs. 4 angeführten Umfang ist zulässig.
-(6) Vor dem Befahren von Einrichtungen nach Abs. 1, die sich bewegen lassen, wie rotierende Behälter, oder die im Inneren bewegliche Teile, wie Rühr-, Misch- oder Becherwerke, haben, müssen Maßnahmen gegen Ingangsetzen und Bewegen getroffen sein. Als solche Maßnahmen gelten insbesondere allpoliges Abschalten und Versperren des Schalters, erforderlichenfalls mit mehreren Schlössern, Ersatz der Sicherungen durch Sperrstöpsel, Verriegeln der beweglichen Teile oder Feststellen und Versperren vorhandener Bremseinrichtungen. An den Schalt-, Sperr- und Verriegelungsstellen müssen zusätzlich diesbezügliche Warntafeln angebracht sein, die nach Beendigung der Arbeiten zu entfernen sind. Schutzmaßnahmen dürfen nur von der Aufsichtsperson aufgehoben werden.
-(7) Vor dem Befahren von Einrichtungen nach Abs. 1 sind diese nach Bedarf genügend abzukühlen oder zu erwärmen.
-(8) Das Befahren von Einrichtungen, bei denen Maßnahmen nach Abs. 1 erforderlich sind, ist nur unter Anwendung entsprechender Schutzmaßnahmen zulässig. Als Schutzmaßnahmen sind insbesondere das Einblasen von Frischluft möglichst in die Nähe der Atmungsorgane, eine ausreichende, allenfalls mechanische Lüftung der Betriebseinrichtung und das Bereitstellen von geeigneten Atemschutzgeräten außerhalb der Betriebseinrichtung anzuwenden. Das Einblasen von Sauerstoff zur Belüftung ist verboten. Sofern nicht auszuschließen ist, daß in der Betriebseinrichtung ein Sauerstoffmangel oder eine Konzentration von Gasen, Dämpfen oder Schwebstoffen gesundheitsgefährdender Arbeitsstoffe im Sinne des § 16 Abs. 2 auftreten kann, darf das Befahren nur mit einem geeigneten Atemschutzgerät und erforderlichenfalls mit einer geeigneten Schutzkleidung erfolgen.
-(9) An der Einstiegstelle in Einrichtungen, bei denen Maßnahmen nach Abs. 1 erforderlich sind, muß außerhalb der Einrichtung während der Dauer des Befahrens eine mit den Arbeiten vertraute und über die in Betracht kommenden Schutz- und Rettungsmaßnahmen unterrichtete Person ständig anwesend sein; diese Person muß in der Lage sein, den Eingefahrenen, wenn er angeseilt ist, allein zu bergen. Wenn der Einfahrende nicht angeseilt werden kann, wie bei Behinderungen durch Einbauten in der Betriebseinrichtung, muß die im ersten Satz genannte Person Hilfe herbeiholen können, ohne sich entfernen zu müssen; in diesem Fall muß, sofern eine Sichtverbindung mit dem Eingefahrenen nicht besteht und eine Verständigung durch Zuruf nicht möglich ist, durch technische Maßnahmen, wie Funk- oder Fernsprechverbindung, eine verläßliche Überwachung des Eingefahrenen möglich sein. Die Aufgaben der im ersten Satz genannten Person können auch von der Aufsichtsperson nach Abs. 1 wahrgenommen werden.
-(10) Der Einfahrende ist, soweit nicht Befahreinrichtungen eingesetzt werden, unter Verwendung eines Sicherheitsgeschirres so anzuseilen, daß eine allenfalls erforderliche Bergung rasch erfolgen kann. Das Seilende ist außerhalb der Betriebseinrichtung derart zu befestigen, daß es nicht in diese hineinfallen kann; Schlaffseilbildung ist nach Möglichkeit zu vermeiden. Muß die Bergung nach oben erfolgen, so müssen hiezu erforderlichenfalls geeignete Bergeeinrichtungen, wie Seilwinden oder Hubzüge, beigestellt sein. Sofern die Betriebseinrichtung brandgefährliche Arbeitsstoffe enthält, enthalten hat oder sich solche Arbeitsstoffe in der Betriebseinrichtung ansammeln können, dürfen nur kunststoffumhüllte Stahlseile oder Seile mit zumindest gleichwertiger Hitzebeständigkeit verwendet werden. Befahr- und Bergeeinrichtungen müssen entsprechend § 44 Abs. 4 geprüft sein.
-(11) Falls der Einfahrende nicht durch Anseilen gesichert werden kann, müssen geeignete Ausstiegseinrichtungen vorhanden sein, die ein Verlassen der Betriebseinrichtung auch ohne fremde Hilfe ermöglichen.
-(12) Zur Bergung von Eingefahrenen dürfen weitere entsprechend gesicherte und ausgerüstete Personen in die Betriebseinrichtung erst dann einsteigen, wenn zur Sicherung dieser Eingefahrenen genügend Personen anwesend sind.
-(Anm.: Abs. 13: zum Außerkrafttreten vgl. § 35 Abs. 8 Grenzwerteverordnung 2024, BGBl. II Nr. 253/2001 und § 2 Abs. 8 Bundes-Grenzwerteverordnung, BGBl. II Nr. 393/2002 idF BGBl. II Nr. 77/2007)
-(14) Bei den Einstiegen zu Schächten, Gruben, Kanälen oder ähnlichen engen Betriebseinrichtungen nach Abs. 13 müssen Warntafeln angebracht sein, die auf die Möglichkeit einer Gefährdung hinweisen und den unnötigen Aufenthalt verbieten. In Anlagen mit größeren Ausdehnungen müssen Wege zu den nächstgelegenen Ausstiegen entsprechend gekennzeichnet sein.
-(15) Einrichtungen für die Lagerung von Schüttgütern, wie Silos oder Bunker, denen diese Güter seitlich oder von unten entnommen werden, dürfen, solange sie nicht entleert sind, nur befahren werden, wenn dies unumgänglich notwendig ist; für das Befahren dieser Behälter ist Abs. 1 anzuwenden. Während solche Einrichtungen befahren werden, darf aus ihnen kein Schüttgut entnommen werden; Entleerungsöffnungen müssen, soweit dies möglich ist, geschlossen gehalten sein.
-
-## § 60
-<!-- {"label":"§ 60","id":"NOR40054917","since":"2005-07-01","amended_by":"BGBl. II Nr. 156/2005"} -->
-
-**Arbeiten in oder an Behältern, Silos, Schächten, Gruben, Rohrleitungen und ähnlichen Betriebseinrichtungen**
-§ 60. (1) Wenn in Betriebseinrichtungen, wie Behältern, Silos, Schächten, Gruben, Kanälen oder Rohrleitungen, Arbeiten durchgeführt werden, ist eine geeignete, fachkundige Person zu bestellen, welche die notwendigen Schutzmaßnahmen für die Durchführung der Arbeiten schriftlich anordnet. Die Einhaltung dieser Schutzmaßnahmen muß durch eine ständig anwesende Aufsichtsperson sichergestellt sein.
-(2) Maßnahmen nach Abs. 1 sind in den im § 59 Abs. 2 angeführten Fällen nicht erforderlich.
-(3) Mit Arbeiten, bei denen Maßnahmen nach Abs. 1 erforderlich sind, darf erst begonnen werden, nachdem die Aufsichtsperson eine schriftliche Erlaubnis erteilt hat. Diese darf erst erteilt werden, wenn sich die Aufsichtsperson davon überzeugt hat, daß die angeordneten Schutzmaßnahmen durchgeführt sind.
-(Anm.: Abs. 4 bis 9 aufgehoben durch BGBl. II Nr. 309/2004 und BGBl. II Nr. 156/2005)
-(10) Geschlossene Einrichtungen nach Abs. 1 dürfen nur dann erhitzt werden, wenn das Entstehen eines unzulässigen Überdruckes durch entsprechende Schutzmaßnahmen verhindert ist.
-(11) Bei Arbeiten an unter Druck stehenden Behältern oder Leitungen hat die im Abs. 1 erster Satz angeführte Person jedenfalls auch festzulegen, unter Einhaltung welcher Bedingungen austretende Gase abgefackelt oder Schrauben nachgezogen oder ausgewechselt werden dürfen. Das Öffnen solcher Behälter ist nur in drucklosem Zustand zulässig.
-(12) Sofern Schüttgut in Einrichtungen, wie Silos oder Bunkern, zur Bildung von Stauungen, Brücken oder Ansätzen neigt, müssen zum Beseitigen der Stauungen oder zum Lockern des Schüttgutes entsprechende Vorrichtungen vorhanden oder geeignete Geräte beigestellt sein; diese Vorrichtungen oder Geräte müssen in der Regel ein Beseitigen von Störungen von außen ermöglichen. Arbeitnehmer dürfen sich im Inneren von solchen Einrichtungen nicht unterhalb von anstehendem oder haftendem Schüttgut aufhalten; solches Schüttgut darf nur von oben her beseitigt werden.
-
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40008101","since":"2002-11-01","amended_by":"BGBl. II Nr. 392/2002"} -->
 
@@ -236,20 +147,6 @@ Geschosse eines Gebäudes, die über dem Erdgeschoß liegen,
 (6) Das Stapeln von Säcken hat in Stufen von höchstens je fünf Säcken oder gleichmäßig ansteigend zu erfolgen; auch bei standfesten Sackstapeln müssen deren freiliegende Ecken im Verband gelegt sein. Stapel dürfen nur von oben herab in Stufen oder gleichmäßig fallend abgetragen werden.
 (Anm.: Abs. 7 aufgehoben durch BGBl. II Nr. 368/1998.)
 (8) Das Abtragen hat unter Einhaltung dieses Böschungswinkels zu erfolgen. Unterhöhlen von solchen Lagerungen ist verboten.
-
-## § 65
-<!-- {"label":"§ 65","id":"NOR40180634","since":"2016-04-27","amended_by":"BGBl. II Nr. 94/2016"} -->
-
-**Lagerung von besonderen Arbeitsstoffen**
-§ 65. (1) Bei der Lagerung von gesundheitsgefährdenden, brandgefährlichen oder explosionsgefährlichen Arbeitsstoffen müssen die durch deren Eigenschaften bedingten Schutzmaßnahmen getroffen sein. Dies gilt insbesondere bei der Lagerung von leicht entzündlichen oder selbstentzündlichen Abfällen, Rückständen, Putzmaterialien u. dgl. sowie von leeren Behältern, die Reste von leicht entzündlichen oder entzündlichen Arbeitsstoffen enthalten.
-(2) Giftige, gesundheitsschädliche, ätzende, brandgefährliche oder explosionsgefährliche Arbeitsstoffe dürfen über Arbeitsplätzen und Verkehrswegen, in Ausfahrten, Durchgängen, Durchfahrten, Schleusen und Pufferräumen sowie auf oder unter Stiegen, Laufstegen, Podesten, Plattformen, Rampen und ähnlichen Verkehrswegen nicht gelagert werden. Behälter, die solche Arbeitsstoffe enthalten, dürfen nicht aufeinandergestellt werden, wenn die Gefahr besteht, daß die Behälter dadurch beschädigt oder undicht werden.
-(3) Für die Aufbewahrung von gesundheitsgefährdenden, brandgefährlichen oder explosionsgefährlichen Arbeitsstoffen dürfen Trinkgefäße, Getränkeflaschen und Gefäße, die ihrer Art nach für die Aufbewahrung von Lebens- oder Genußmitteln bestimmt sind, nicht verwendet werden; dies gilt auch für Behälter, die mit solchen Gefäßen oder Flaschen verwechselt werden können.
-(4) Lagerräume für Behälter, die giftige oder ätzende Arbeitsstoffe, verdichtete, verflüssigte oder unter Druck gelöste Gase dieser Art oder nicht atembare Gase enthalten, müssen so angelegt sein, daß im Gefahrenfall Fluchtwege, wie Notausstiege, Ausgänge, Notausgänge, Stiegen, Gänge oder sonstige Verkehrswege, nicht unbenützbar werden; erforderlichenfalls müssen ins Freie gut lüftbare Pufferräume vorhanden sein. Solche Lagerräume müssen eine wirksame, erforderlichenfalls mechanische Lüftung besitzen. Sofern Gase oder Dämpfe dieser Arbeitsstoffe schwerer als Luft sind, darf der Fußboden solcher Lagerräume nicht tiefer als das angrenzende Gelände liegen; es muß Vorsorge getroffen sein, daß sich solche Gase und Dämpfe in tiefer gelegenen Räumen in gefahrdrohender Menge nicht ansammeln können. Die Lagerräume müssen gegen Zutritt Unbefugter gesichert sein. § 52 Abs. 5 ist sinngemäß anzuwenden.
-(5) Bei der Lagerung von brandgefährlichen oder explosionsgefährlichen Arbeitsstoffen müssen insbesondere Schutzmaßnahmen gegen Entzündung derselben getroffen sein; dies gilt insbesondere bei der Lagerung von leicht brennbaren, leicht entzündlichen oder selbstentzündlichen Abfällen, Rückständen, Putzmaterialien, losem Papier, Holzwolle u. dgl. Solche Lagerungen müssen auch gegen Brandeinwirkung von außen gesichert sowie so eingerichtet und angelegt sein, daß ein Brand rasch und ungehindert bekämpft werden kann. Lagerräume für Behälter, die brandgefährliche oder explosionsgefährliche Arbeitsstoffe sowie verdichtete, verflüssigte oder unter Druck gelöste Gase dieser Art enthalten, müssen Abs. 4 entsprechen, sofern in anderen Rechtsvorschriften nicht anderes bestimmt ist.
-(6) Für Lagerungen von Arbeitsstoffen nach den Abs. 4 und 5 außerhalb von Lagerräumen gelten die Bestimmungen dieser Absätze sinngemäß.
-(7) Behälter für verdichtete, verflüssigte oder unter Druck gelöste Gase dürfen nicht geworfen oder gestürzt werden; sie müssen, auch im entleerten Zustand, gegen Umfallen gesichert sein. Gefüllte Behälter müssen vor gefahrbringender Erwärmung oder starkem Frost geschützt sein.
-(8) Arbeitsstoffe, wie Chemikalien oder leicht brennbare, leicht entzündliche oder selbstentzündliche Abfälle, Rückstände, Putzmaterialien, Holzwolle u. dgl., die miteinander unter starker Erwärmung, Flammenbildung oder unter Entwicklung von gefährlichen Gasen oder Dämpfen reagieren können, müssen sicher getrennt oder genügend weit voneinander entfernt gelagert werden.
-(9) Lagerungen von ekelerregenden oder infektiösen Arbeitsstoffen dürfen nur in ausschließlich diesen Zwecken dienenden, von anderen Betriebsräumen abgetrennten Lagerräumen vorgenommen werden. Diese Lagerräume müssen bei den Zugängen als solche deutlich und dauerhaft gekennzeichnet und gegen Zutritt Unbefugter gesichert sein. § 52 Abs. 5 ist sinngemäß anzuwenden. (Anm.: Gilt bis zum Inkrafttreten einer Verordnung nach dem ASchG gemäß § 110 Abs. 8 Z 5 ASchG ab 1.6.2015 mit der Maßgabe, dass in Abs. 9 die Wortfolge „bei den Zugängen als solche deutlich und dauerhaft gekennzeichnet und“ entfällt und in Abs. 9 erster Satz die Wortfolge „oder infektiösen“ entfällt, als Bundesgesetz.)
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR40193212","since":"2017-05-10","amended_by":"BGBl. II Nr. 156/2005"} -->
@@ -289,7 +186,7 @@ Geschosse eines Gebäudes, die über dem Erdgeschoß liegen,
 (8) Bei Schweiß-, Schneide- und Lötarbeiten sowie bei Arbeiten mit Trennschleifmaschinen in der Nähe von brennbaren oder entzündlichen Materialien müssen geeignete Handfeuerlöscher bereitgestellt sein.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12115182","since":"1999-01-01","amended_by":"BGBl. II Nr. 368/1998"} -->
+<!-- {"label":"§ 81","id":"NOR40266723","since":"2024-12-03","amended_by":"BGBl. II Nr. 368/1998"} -->
 
 **VIII. ABSCHNITT**
 **Vorsorge für erste Hilfeleistung**
@@ -298,22 +195,3 @@ Geschosse eines Gebäudes, die über dem Erdgeschoß liegen,
 (2) Außerhalb des Standortes des Betriebes tätigen Arbeitnehmern sind die notwendigen Mittel mitzugeben, sofern diese auf der auswärtigen Arbeitsstelle nicht unmittelbar zur Verfügung stehen.
 (Anm.: Abs. 3 bis 7 aufgehoben durch BGBl. II Nr. 368/1998.)
 (8) In Räumen, in denen giftige, ätzende oder infektiöse Arbeitsstoffe verwendet werden, muß zur raschen Beseitigung von Verunreinigungen der Haut oder Schleimhaut eine Waschgelegenheit und überdies ein betriebsbereiter Wasseranschluß mit Schlauch und Handbrause vorhanden sein. Beim Verwenden ätzender Arbeitsstoffe müssen ferner auch sofort einsatzbereite Augenduschen oder Augenspülflaschen bereitstehen.
-
-## § 83
-<!-- {"label":"§ 83","id":"NOR12115183","since":"1999-01-01","amended_by":"BGBl. II Nr. 368/1998"} -->
-
-**IX. ABSCHNITT**
-**Sanitäre Vorkehrungen und sonstige Einrichtungen**
-**Trinkwasser**
-§ 83. (Anm.: Abs. 1 aufgehoben durch BGBl. II Nr. 368/1998)
-(2) Bei Arbeiten unter besonders erschwerenden Arbeitsbedingungen, wie größerer Hitze- oder Kälteeinwirkung, bei denen in verstärktem Maße die Notwendigkeit besteht, Getränke zu sich zu nehmen, hat die Behörde für die damit befaßten Arbeitnehmer die Bereitstellung alkoholfreier Getränke vorzuschreiben, wobei anzugeben ist, welchen Anforderungen diese genügen müssen.
-
-## § 86
-<!-- {"label":"§ 86","id":"NOR12115185","since":"1999-01-01","amended_by":"BGBl. II Nr. 368/1998"} -->
-
-**Umkleideräume**
-§ 86. (Anm.: Abs. 1 bis 3 aufgehoben durch BGBl. II Nr. 368/1998)
-(Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 450/1994)
-(Anm.: Abs. 5 aufgehoben durch BGBl. II Nr. 368/1998)
-(6) Sofern die Arbeitskleidung bei Arbeiten stark verschmutzt wird oder die Schutzkleidung mit giftigen, ätzenden, leicht zersetzlichen, ekelerregenden oder infektiösen Arbeitsstoffen in Berührung kommt, muß die Straßenkleidung von der Arbeits- und Schutzkleidung getrennt verwahrt werden.
-(Anm.: Abs. 7 bis 9 aufgehoben durch BGBl. II Nr. 368/1998)
