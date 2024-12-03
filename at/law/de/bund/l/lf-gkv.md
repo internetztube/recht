@@ -13,10 +13,10 @@ language_status: "official"
 # Land- und forstwirtschaftliche Grenzwerteverordnung 2024
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40260337","since":"2024-06-01","amended_by":"BGBl. II Nr. 45/2024"} -->
+<!-- {"label":"§ 1","id":"NOR40266729","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
 
 **Anwendung von Rechtsvorschriften**
-§ 1. Auf Arbeitsstätten und auswärtige Arbeitsstellen der Land- und Forstwirtschaft ist die Grenzwerteverordnung 2020, BGBl. II Nr. 253/2001, in der jeweils geltenden Fassung anzuwenden.
+§ 1. Auf Arbeitsstätten und auswärtige Arbeitsstellen der Land- und Forstwirtschaft ist die Grenzwerteverordnung 2024, BGBl. II Nr. 253/2001, in der jeweils geltenden Fassung anzuwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40226208","since":"2020-09-03"} -->
@@ -34,8 +34,9 @@ language_status: "official"
 - 9. Wiener Grenzwerteverordnung in der Land- und Forstwirtschaft, LGBl. Nr. 44/2003.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40260338","since":"2024-06-01","amended_by":"BGBl. II Nr. 45/2024"} -->
+<!-- {"label":"§ 3","id":"NOR40266730","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
 
 **Inkrafttreten**
 § 3. (1) Diese Verordnung tritt mit dem ihrer Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 (2) Die Änderung des Kurztitels und der Promulgationsklausel sowie die Änderungen des § 1 und des § 3 treten mit 1. Juni 2024 in Kraft.
+(3) Die Änderung des Titels sowie die Änderung des § 1 in der Fassung der Verordnung BGBl. II Nr. 330/2024 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.

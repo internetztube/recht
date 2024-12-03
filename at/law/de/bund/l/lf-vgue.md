@@ -20,7 +20,7 @@ language_status: "official"
 (2) Soweit in dieser Verordnung auf Bundesgesetze oder auf andere Verordnungen des Bundes verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40260510","since":"2024-06-01"} -->
+<!-- {"label":"§ 2","id":"NOR40266724","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
 
 **Eignungs- und Folgeuntersuchungen gemäß § 240 LAG**
 § 2. (1) Arbeitnehmerinnen und Arbeitnehmer dürfen mit Tätigkeiten, bei denen sie einer der nachstehenden Einwirkungen ausgesetzt sind, nur beschäftigt werden, wenn vor Aufnahme der Tätigkeit Eignungsuntersuchungen durchgeführt wurden und bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen Folgeuntersuchungen durchgeführt werden:
@@ -51,13 +51,13 @@ language_status: "official"
 (2) Ergibt die Ermittlung und Beurteilung der Gefahren gemäß §§ 187 und 224 LAG, dass diese Arbeitsstoffe in einer Apparatur so verwendet werden, dass während des normalen Arbeitsvorganges kein Entweichen in den Arbeitsraum möglich ist, so ist Abs. 1 nicht anzuwenden.
 (3) Abs. 1 ist nicht anzuwenden, wenn die Ermittlung und Beurteilung der Gefahren (§§ 187 und 224 LAG) hinsichtlich des Arbeitsbereiches/des Arbeitsplatzes oder des Arbeitsvorganges, für den die Eignungs- und Folgeuntersuchungen durchzuführen sind, ergibt, dass
 - 1. Arbeitnehmerinnen bzw. Arbeitnehmer mit Tätigkeiten, bei denen sie einer Einwirkung nach Abs. 1 ausgesetzt sind, im Durchschnitt einer Arbeitswoche nicht länger als eine Stunde pro Arbeitstag beschäftigt werden, ausgenommen die Einwirkung eindeutig krebserzeugender Arbeitsstoffe, oder
-- 2. das durchschnittliche tägliche Expositionsausmaß maximal der Hälfte des MAK-Werts (als Tagesmittelwert) entspricht, wobei dies durch eine repräsentative Messung im Sinne des 5. Abschnittes der Grenzwerteverordnung 2020 (GKV), BGBl. II Nr. 253/2002, in Verbindung mit § 1 Abs. 1 der Land- und forstwirtschaftlichen Grenzwerteverordnung (LF-GKV), BGBl. II Nr. 45/2024 zu belegen ist. Dies gilt nicht für Arbeitsstoffe, die gemäß Anhang I (Stoffliste) der GKV in Spalte 12 mit „H“ gekennzeichnet sind.
+- 2. das durchschnittliche tägliche Expositionsausmaß maximal der Hälfte des MAK-Werts (als Tagesmittelwert) entspricht, wobei dies durch eine repräsentative Messung im Sinne des 5. Abschnittes der Grenzwerteverordnung 2024 (GKV), BGBl. II Nr. 253/2002, in Verbindung mit § 1 der Land- und forstwirtschaftlichen Grenzwerteverordnung 2024 (LF-GKV), BGBl. II Nr. 45/2024 zu belegen ist. Dies gilt nicht für Arbeitsstoffe, die gemäß Anhang I (Stoffliste) der GKV in Spalte 12 mit „H“ gekennzeichnet sind.
 (4) Ungeachtet der Einstufung als eindeutig krebserzeugend gilt für Quarzfeinstaub Abs. 3 Z 1. Abs. 1 ist auf Quarzfeinstaub nicht anzuwenden, wenn
-- 1. die Einhaltung des MAK-Wertes durch eine repräsentative Messung im Sinne des 5. Abschnitts der GKV in Verbindung mit § 1 Abs. 1 LF-GKV oder durch Vergleichsdaten im Sinne des Abs. 5 nachgewiesen wird und
+- 1. die Einhaltung des MAK-Wertes durch eine repräsentative Messung im Sinne des 5. Abschnitts der GKV in Verbindung mit § 1 LF-GKV oder durch Vergleichsdaten im Sinne des Abs. 5 nachgewiesen wird und
 - 2. die Exposition der Arbeitnehmerinnen und Arbeitnehmer durch die zu setzenden Schutzmaßnahmen möglichst niedrig gehalten wird.
 (5) Abs. 1 ist für eindeutig krebserzeugende Arbeitsstoffe nicht anzuwenden, wenn die Ermittlung und Beurteilung der Gefahren (§§ 187 und 224 LAG) hinsichtlich des Arbeitsbereiches/des Arbeitsplatzes oder des Arbeitsvorganges, für den die Eignungs- und Folgeuntersuchungen durchzuführen sind, ergibt, dass
 - 1. die Arbeitsstoffbelastung im Organismus der untersuchten Arbeitnehmerinnen und Arbeitnehmer in drei aufeinander folgenden Untersuchungen die Referenzwerte der jeweiligen Arbeitsstoffe für Erwachsene (www.arbeitsinspektion.gv.at) nicht überschreitet oder
-- 2. das durchschnittliche tägliche Expositionsausmaß maximal 1/20 des TRK-Werts (als Tagesmittelwert) entspricht, wobei dies durch eine repräsentative Messung im Sinne des 5. Abschnittes der GKV in Verbindung mit § 1 Abs. 1 LF-GKV zu belegen ist. Dies gilt nicht für Arbeitsstoffe, die gemäß Anhang I (Stoffliste) der GKV in Spalte 12 mit „H“ gekennzeichnet sind.
+- 2. das durchschnittliche tägliche Expositionsausmaß maximal 1/20 des TRK-Werts (als Tagesmittelwert) entspricht, wobei dies durch eine repräsentative Messung im Sinne des 5. Abschnittes der GKV in Verbindung mit § 1 LF-GKV zu belegen ist. Dies gilt nicht für Arbeitsstoffe, die gemäß Anhang I (Stoffliste) der GKV in Spalte 12 mit „H“ gekennzeichnet sind.
 (6) Abs. 1 ist weiters nicht anzuwenden, wenn durch eine Bewertung nach dem Stand der Technik unter Berücksichtigung von Vergleichsdaten (insbesondere Angaben von Herstellerinnen bzw. Herstellern und Inverkehrbringerinnen bzw. Inverkehrbringer, Berechnungsverfahren sowie Messergebnisse vergleichbarer Arbeitsplätze) repräsentativ für den jeweiligen Arbeitsplatz nachgewiesen wird, dass das durchschnittliche tägliche Expositionsausmaß maximal die Hälfte des MAK-Werts bzw. 1/20 des TRK-Werts beträgt.
 
 ## § 3
@@ -90,15 +90,16 @@ language_status: "official"
 - 2. ppeak = 112 Pa (entspricht: LC,peak = 135 dB).
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40260514","since":"2024-06-01"} -->
+<!-- {"label":"§ 6","id":"NOR40266725","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
 
 **Sonstige besondere Untersuchungen gemäß § 240 Abs. 3 LAG**
 § 6. (1) Arbeitgeberinnen bzw. Arbeitgeber müssen dafür sorgen, dass Arbeitnehmerinnen und Arbeitnehmer, die eine Tätigkeit ausüben, bei der sie einer der nachstehenden Einwirkungen ausgesetzt sind, sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen einer ärztlichen Untersuchung unterziehen können:
-- 1. eindeutig krebserzeugende Arbeitsstoffe im Sinne der GKV in Verbindung mit § 1 Abs. 1 LF-GKV;
+- 1. eindeutig krebserzeugende Arbeitsstoffe im Sinne der GKV in Verbindung mit § 1 LF-GKV;
 - 2. biologische Arbeitsstoffe der Gruppe 2, 3 oder 4 gemäß § 223 Abs. 7 LAG;
 - 3. Vibrationen, die einen Auslösewert (Hand-Arm-Vibrationen: ahw,8h = 2,5 m/s2 und Ganzkörper-Vibrationen aw,8h = 0,5 m/s2) überschreiten;
 - 4. inkohärente künstliche optische Strahlung oder kohärente optische Strahlung (Laser), durch die Expositionsgrenzwerte nach § 3 der LF-VOPST, BGBl. II Nr. 52/2024, überschritten werden;
-- 5. elektromagnetische Felder, durch die Expositionsgrenzwerte nach § 3 LF-VEMF, BGBl. II Nr. 48/2024, überschritten werden, oder wenn die Arbeitnehmerin bzw. der Arbeitnehmer unerwünschte oder unerwartete gesundheitliche Auswirkungen meldet.
+- 5. elektromagnetische Felder, durch die Expositionsgrenzwerte nach § 3 LF-VEMF, BGBl. II Nr. 48/2024, überschritten werden, oder wenn die Arbeitnehmerin bzw. der Arbeitnehmer unerwünschte oder unerwartete gesundheitliche Auswirkungen meldet;
+- 6. fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe im Sinne der GKV in Verbindung mit § 1 der LF-GKV.
 (2) Im Falle des Abs. 1 Z 1 und 2 gilt § 2 Abs. 2 sinngemäß.
 (3) Arbeitgeberinnen und Arbeitgeber müssen dafür sorgen, dass Arbeitnehmerinnen und Arbeitnehmer
 - 1. die regelmäßige Nachtarbeit leisten oder
@@ -107,7 +108,7 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 (4) Sonstige besondere Untersuchungen gemäß Abs. 1 und 3 dürfen nur von Ärztinnen bzw. Ärzten vorgenommen werden, die den Anforderungen für Arbeitsmedizinerinnen bzw. -medizinern gemäß § 247 Abs. 2 LAG entsprechen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40260515","since":"2024-06-01"} -->
+<!-- {"label":"§ 7","id":"NOR40266726","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
 
 **Gemeinsame Bestimmungen**
 § 7. (1) Als Eignungsuntersuchung im Sinne dieser Verordnung gilt die für die erstmalige Aufnahme einer Tätigkeit durchgeführte Untersuchung betreffend eine bestimmte Einwirkung, unabhängig davon, in welchem Betrieb die Tätigkeit erfolgte. Bei Aufnahme der Tätigkeit dürfen Eignungsuntersuchungen höchstens zwei Monate zurückliegen.
@@ -115,7 +116,7 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 (3) Bei Eignungs- und Folgeuntersuchungen nach §§ 2 und 3, bei Untersuchungen der Hörfähigkeit nach § 5 und bei den sonstigen besonderen Untersuchungen nach § 6 gelten die in der Anlage 2 der VGÜ festgelegten Untersuchungsrichtlinien.
 (4) Bei Durchführung der Untersuchungen ist nach den anerkannten Regeln der Arbeitsmedizin vorzugehen.
 (5) Werden zu Teilbereichen der Untersuchungen andere Ärztinnen bzw. Ärzte oder Labors herangezogen, sind die Ergebnisse dieser Teiluntersuchungen bei der Beurteilung zu berücksichtigen.
-(6) Bei Eignungs- und Folgeuntersuchungen sind zur Vereinheitlichung der Anamnese, des Untersuchungsganges und der Befundermittlung sowie zur Dokumentation die auf der Website des Bundesministeriums für Arbeit und Wirtschaft (www.bmaw.gv.at) und der Arbeitsinspektion (www.arbeitsinspektion.gv.at) zum Download zur Verfügung stehenden Untersuchungsformulare zu verwenden.
+(6) Bei Eignungs- und Folgeuntersuchungen sind zur Vereinheitlichung der Anamnese, des Untersuchungsganges und der Befundermittlung sowie zur Dokumentation die auf der Website der Arbeitsinspektion (www.arbeitsinspektion.gv.at) zum Download zur Verfügung stehenden Untersuchungsformulare zu verwenden.
 (7) Untersuchungen im Sinne dieser Verordnung sind vorrangig von gemäß § 247 LAG bestellten Arbeitsmedizinerinnen bzw. Arbeitsmedizinern durchzuführen. Arbeitgeberinnen bzw. Arbeitgeber müssen den untersuchenden Ärztinnen und Ärzten Zugang zu den Arbeitsplätzen der zu untersuchenden Arbeitnehmerinnen und Arbeitnehmer gewähren und alle erforderlichen Informationen über die Arbeitsplätze zur Verfügung stellen. Die untersuchenden Ärztinnen und Ärzte haben sich jedenfalls Kenntnis von den konkreten Arbeitsbedingungen der zu untersuchenden Arbeitnehmerin bzw. des zu untersuchenden Arbeitnehmers zu verschaffen. Dies kann durch Besichtigung des jeweiligen Arbeitsplatzes und/oder durch Einholung der zur Beurteilung und Beratung erforderlichen Informationen über den Arbeitsplatz erfolgen.
 (8) Die Übermittlung von Befund und Beurteilung kann im Sinne des § 240 Abs. 20 LAG elektronisch über verschlüsselte Verbindungen übermittelt werden. Die untersuchende Ärztin bzw. der untersuchende Arzt hat Befund und Beurteilung mit einer qualifizierten elektronischen Signatur zu versehen.
 (9) Zur Gewährleistung der Datensicherheit ist für die Land- und Forstwirtschaftsinspektion sicherzustellen, dass der Zugriff auf Befund und Beurteilung nur ihr und beauftragten Ärztinnen bzw. Ärzten möglich ist. Es ist sicherzustellen, dass geeignete, dem jeweiligen Stand der Technik entsprechende Vorkehrungen getroffen werden, um eine Vernichtung, Veränderung oder Abfrage der Daten durch unberechtigte Benutzerinnen bzw. Benutzer oder Systeme zu verhindern. Alle durchgeführten Verarbeitungsvorgänge, wie insbesondere Eintragungen, Änderungen, Abfragen und Übermittlungen sind im notwendigen Ausmaß zu protokollieren. Diese Daten sind zehn Jahre lang aufzubewahren. Am Jahresende des zehnten Jahres sind diese zu löschen. Wurde die Aufbewahrungsfrist auf Grund einer arbeitsmedizinischen Begründung über die Zehnjahresfrist hinaus verlängert, so sind die Protokolldaten zu diesen Einzelfällen entsprechend der festgelegten Frist aufzubewahren.
@@ -152,7 +153,7 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 § 11. Gemäß § 431 Abs. 1 LAG wird folgende Ausnahme von § 240 Abs. 2 LAG hinsichtlich gesundheitsgefährdender Lärmeinwirkung festgelegt: Arbeitnehmerinnen und Arbeitnehmer dürfen mit Tätigkeiten, die mit gesundheitsgefährdender Lärmeinwirkung verbunden sind, auch beschäftigt werden, wenn Tonschwellenaudiogramme im Rahmen der Untersuchungen gemäß § 240 Abs. 1 von qualifizierten Bediensteten der Träger der Unfallversicherung unter der Verantwortung einer Ärztin bzw. eines Arztes durchgeführt werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40260520","since":"2024-06-01"} -->
+<!-- {"label":"§ 12","id":"NOR40266727","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
 
 **Schlussbestimmungen**
 § 12. (1) Diese Verordnung tritt am 1. Juni 2024 in Kraft.
@@ -167,3 +168,4 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 - 7. Tirol: § 1 lit. f und § 76 der Land- und forstwirtschaftliche Sicherheits- und Gesundheitsschutz-Verordnung, LGBl. Nr. 96/2001;
 - 8. Vorarlberg: § 4 der Verordnung der Agrarbezirksbehörde über die Sicherheits- und Gesundheitsschutzkennzeichnung, die Sicherheits- und Gesundheitsdokumente und die Gesundheitsüberwachung in der Land- und Forstwirtschaft, ABl. Nr. 37/2000;
 - 9. Wien: Verordnung der Wiener Landesregierung über die Gesundheitsüberwachung in land- und forstwirtschaftlichen Betrieben (Wiener Verordnung Gesundheitsüberwachung in der Land- und Forstwirtschaft – Wr. VGÜ Land- und Forstwirtschaft), LGBl. Nr. 16/2002.
+(4) § 2 Abs. 3 Z 2, Abs. 4 Z 1 und Abs. 5 Z 2, § 6 Abs. 1 Z 1, 5 und 6 sowie § 7 Abs. 6 in der Fassung der Verordnung BGBl. II Nr. 330/2024 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
