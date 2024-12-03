@@ -19,7 +19,7 @@ language_status: "official"
 § 1. Diese Verordnung gilt für die Beschäftigung von Arbeitnehmern/Arbeitnehmerinnen, für die Untersuchungen im Sinne des 5. Abschnitts des ArbeitnehmerInnenschutzgesetzes vorgesehen sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40228272","since":"2020-12-10","amended_by":"BGBl. II Nr. 550/2020"} -->
+<!-- {"label":"§ 2","id":"NOR40266596","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
 
 **Eignungs- und Folgeuntersuchungen gemäß § 49 Abs. 1 ASchG**
 § 2. (1) Arbeitnehmer/innen dürfen mit Tätigkeiten, bei denen sie einer der nachstehenden Einwirkungen ausgesetzt sind, nur beschäftigt werden, wenn vor Aufnahme der Tätigkeit Eignungsuntersuchungen durchgeführt wurden und bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen Folgeuntersuchungen durchgeführt werden:
@@ -50,7 +50,7 @@ language_status: "official"
 (2) Ergibt die Ermittlung und Beurteilung der Gefahren gemäß §§ 4 und 41 ASchG, daß diese Arbeitsstoffe in einer Apparatur so verwendet werden, daß während des normalen Arbeitsvorganges kein Entweichen in den Arbeitsraum möglich ist, so ist Abs. 1 nicht anzuwenden.
 (3) Abs. 1 ist nicht anzuwenden, wenn die Ermittlung und Beurteilung der Gefahren (§§ 4 und 41 ASchG) hinsichtlich des Arbeitsbereiches/des Arbeitsplatzes oder des Arbeitsvorganges, für den die Eignungs- und Folgeuntersuchungen durchzuführen sind, ergibt, dass
 - 1. Arbeitnehmer/innen mit Tätigkeiten, bei denen sie einer Einwirkung nach Abs. 1 ausgesetzt sind, im Durchschnitt einer Arbeitswoche nicht länger als eine Stunde pro Arbeitstag beschäftigt werden, ausgenommen die Einwirkung eindeutig krebserzeugender Arbeitsstoffe, oder
-- 2. das durchschnittliche tägliche Expositionsausmaß maximal der Hälfte des MAK-Werts (als Tagesmittelwert) entspricht, wobei dies durch eine repräsentative Messung im Sinne des 5. Abschnittes der Grenzwerteverordnung 2020 (GKV), BGBl. II 253/2001, in der jeweils geltenden Fassung, zu belegen ist. Dies gilt nicht für Arbeitsstoffe, die gemäß Anhang I (Stoffliste) der GKV in Spalte 12 mit „H“ gekennzeichnet sind.
+- 2. das durchschnittliche tägliche Expositionsausmaß maximal der Hälfte des MAK-Werts (als Tagesmittelwert) entspricht, wobei dies durch eine repräsentative Messung im Sinne des 5. Abschnittes der Grenzwerteverordnung 2024 (GKV), BGBl. II 253/2001, in der jeweils geltenden Fassung, zu belegen ist. Dies gilt nicht für Arbeitsstoffe, die gemäß Anhang I (Stoffliste) der GKV in Spalte 12 mit „H“ gekennzeichnet sind.
 (3a) Ungeachtet der Einstufung als eindeutig krebserzeugend gilt für Quarzfeinstaub Abs. 3 Z 1. Abs. 1 ist auf Quarzfeinstaub nicht anzuwenden, wenn
 - 1. die Einhaltung des MAK-Wertes durch eine repräsentative Messung im Sinne des 5. Abschnitts der GKV oder durch Vergleichsdaten im Sinne des Abs. 5 nachgewiesen wird und
 - 2. die Exposition der Arbeitnehmerinnen und Arbeitnehmer durch die zu setzenden Schutzmaßnahmen möglichst niedrig gehalten wird.
@@ -78,11 +78,11 @@ language_status: "official"
 (3) Eignungs- und Folgeuntersuchungen gemäß Abs. 1 sind von Arbeitsmediziner/innen durchzuführen und zu beurteilen. Abweichend von § 56 Abs. 1 ASchG bedarf es keiner Ermächtigung.
 
 ## § 3b
-<!-- {"label":"§ 3b","id":"NOR40228273","since":"2020-12-10","amended_by":"BGBl. II Nr. 550/2020"} -->
+<!-- {"label":"§ 3b","id":"NOR40266597","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
 
 **Eignungs- und Folgeuntersuchungen für Arbeitnehmer/innen, die in Räumen beschäftigt werden, in denen die Sauerstoffkonzentration zum Zweck der Brandvermeidung herabgesetzt ist**
 § 3b. (1) Arbeitnehmer/innen dürfen in Räumen, in denen die Sauerstoffkonzentration zum Zweck der Brandvermeidung unter 17 Volumsprozent, nicht jedoch unter 15 Volumsprozent, herabgesetzt ist, nur beschäftigt werden, wenn vor Aufnahme der Tätigkeit Eignungsuntersuchungen durchgeführt wurden und bei Fortdauer der Tätigkeit in Zeitabständen von zwei Jahren Folgeuntersuchungen durchgeführt werden.
-(2) Eignungs- und Folgeuntersuchungen gemäß Abs. 1 sind von hiezu vom Bundesministerin für Arbeit, Familie und Jugend ermächtigten Ärzten/Ärztinnen in dem in Anlage 2 (Untersuchungsrichtlinien) festgelegten Umfang durchzuführen.
+(2) Eignungs- und Folgeuntersuchungen gemäß Abs. 1 sind von hiezu von der bzw. von dem für Arbeit zuständigen Bundesministerin bzw. zuständigen Bundesminister ermächtigten Ärzten/Ärztinnen in dem in Anlage 2 (Untersuchungsrichtlinien) festgelegten Umfang durchzuführen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40161232","since":"2014-03-01","amended_by":"BGBl. II Nr. 26/2014"} -->
@@ -97,7 +97,7 @@ language_status: "official"
 - 2. ppeak = 112 Pa (entspricht: LC,peak = 135 dB).
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40228274","since":"2020-12-10","amended_by":"BGBl. II Nr. 550/2020"} -->
+<!-- {"label":"§ 5","id":"NOR40266598","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
 
 **Sonstige besondere Untersuchungen gemäß § 51 ASchG**
 § 5. (1) Arbeitgeber/innen müssen dafür sorgen, daß Arbeitnehmer/innen, die eine Tätigkeit ausüben, bei der sie einer der nachstehenden Einwirkungen ausgesetzt sind, sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen einer ärztlichen Untersuchung unterziehen können:
@@ -106,6 +106,7 @@ language_status: "official"
 - 3. Vibrationen, die einen Auslösewert (Hand-Arm-Vibrationen:ahw,8h = 2,5 m/s2 und Ganzkörper-Vibrationen) aw,8h = 0,5 m/s2) überschreiten,
 - 4. inkohärente künstliche optische Strahlung oder kohärente optische Strahlung (LASER), durch die Expositionsgrenzwerte nach § 3 der Verordnung optische Strahlung – VOPST, BGBl. II Nr. 221/2010 überschritten werden,
 - 5. elektromagnetische Felder, durch die Expositionsgrenzwerte nach § 3 der Verordnung elektromagnetische Felder – VEMF, BGBl. II Nr. 179/2016, überschritten werden, oder wenn der/die Arbeitnehmer/in unerwünschte oder unerwartete gesundheitliche Auswirkungen meldet.
+- 6. fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe im Sinne der GKV.
 (2) Im Falle des Abs. 1 Z 1 und 2 gilt § 2 Abs. 2 sinngemäß.
 (3) Arbeitgeber/innen müssen dafür sorgen, daß Arbeitnehmer/innen
 - 1. die regelmäßig Nachtarbeit leisten oder
@@ -114,22 +115,17 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 (4) Sonstige besondere Untersuchungen gemäß Abs. 1 und 3 dürfen nur von Ärzten/Ärztinnen vorgenommen werden, die den Anforderungen für Arbeitsmediziner/innen gemäß § 79 Abs. 2 ASchG entsprechen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40228279","since":"2020-12-10","amended_by":"BGBl. II Nr. 550/2020"} -->
+<!-- {"label":"§ 6","id":"NOR40266599","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
 
 **Gemeinsame Bestimmungen**
 § 6. (1) Als Eignungsuntersuchung im Sinne dieser Verordnung gilt die für die erstmalige Aufnahme einer Tätigkeit durchgeführte Untersuchung betreffend eine bestimmte Einwirkung, unabhängig davon, in welchem Betrieb die Tätigkeit erfolgte.
 (2) Die Zeitabstände der Folgeuntersuchungen sowie der wiederkehrenden Untersuchungen der Hörfähigkeit werden in der Anlage 1 dieser Verordnung festgelegt.
-(2a) Kann eine Folgeuntersuchung oder eine wiederkehrende Untersuchung der Hörfähigkeit, die seit 15. März 2020 im Zeitabstand gemäß Anlage 1 Teil I und II sowie Anlage 2 Teil II und III durchzuführen gewesen wäre, aufgrund von Maßnahmen zur Eindämmung der Covid-19-Pandemie im laufenden Kalenderjahr 2020 nicht zeitgerecht erfolgen, so ist sie bis spätestens 30. Juni 2021 nachzuholen. Die Folgeuntersuchung oder wiederkehrende Untersuchung der Hörfähigkeit ist innerhalb dieses Zeitraums ehestmöglich durchzuführen. Die Verlängerung des Zeitabstandes gilt auch bei einer Zusammenführung von Untersuchungszeitpunkten gemäß § 6 Abs. 3 zweiter Satz, die denselben/dieselbe Arbeitnehmer/Arbeitnehmerin betreffen.
-(2b) Abs. 2a gilt nicht für Folgeuntersuchungen
-- 1. bei Verkürzung des Zeitabstandes gem. § 54 Abs. 1 Z 1 ASchG;
-- 2. bei Einwirkung von Blei, seinen Legierungen oder Verbindungen bei Glasherstellung, Akkumulatorenfertigung und Rostschutzarbeiten (§ 2 Abs. 1 Z 1);
-- 3. bei Einwirkung von Quecksilber oder seinen anorganischen Verbindungen bei Leuchstoffröhrenrecycling und Amalgamentsorgung (§ 2 Abs. 1 Z 2);
-- 4. bei Einwirkung von Benzol bei Kokereiarbeiten (§ 2 Abs. 1 Z 14).
+(Anm.: Abs. 2a und 2b aufgehoben durch Art. 2 Z 5, BGBl. II Nr. 330/2024)
 (3) Untersuchungen, die denselben/dieselbe Arbeitnehmer/in betreffen, sind möglichst zu demselben Zeitpunkt durchzuführen. Zur Zusammenführung der Untersuchungszeitpunkte können die in Anlage 1 geltenden Zeitabstände auf maximal das 1,5fache erstreckt werden, bis ein einheitlicher Untersuchungszeitpunkt erreicht ist.
 (4) Eignungs- und Folgeuntersuchungen gemäß § 49 ASchG, Untersuchungen der Hörfähigkeit gemäß § 50 ASchG und sonstige besondere Untersuchungen gemäß § 51 ASchG sind in dem in Anlage 2 (Untersuchungsrichtlinien) festgelegten Umfang durchzuführen.
 (5) Bei Durchführung der Untersuchungen ist nach den anerkannten Regeln der Arbeitsmedizin vorzugehen. Der/die untersuchende Arzt/Ärztin hat allenfalls vorhandene Befunde vorangegangener Untersuchungen im Sinne dieser Verordnung zu berücksichtigen.
 (6) Werden zu Teilbereichen der Untersuchungen andere Ärzte/Ärztinnen oder Labors herangezogen, so hat der/die untersuchende Arzt/Ärztin die Ergebnisse dieser Teiluntersuchungen bei der Beurteilung zu berücksichtigen. Er/sie hat die Beurteilung eigenhändig zu unterzeichnen oder mit einer qualifizierten elektronischen Signatur zu versehen.
-(7) Bei Eignungs- und Folgeuntersuchungen sind zur Vereinheitlichung der Anamnese, des Untersuchungsganges und der Befundermittlung sowie zur Dokumentation die auf der Website des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz(Anm. 1) (www.bmafj.gv.at) und der Arbeitsinspektion (www.arbeitsinspektion.gv.at) zum Download zur Verfügung stehenden Untersuchungsformulare zu verwenden. Es können auch Untersuchungsformulare verwendet werden, die diesen inhaltlich entsprechen und gut lesbar sind.
+(7) Bei Eignungs- und Folgeuntersuchungen sind zur Vereinheitlichung der Anamnese, des Untersuchungsganges und der Befundermittlung sowie zur Dokumentation die auf der Website der Arbeitsinspektion (www.arbeitsinspektion.gv.at) zum Download zur Verfügung stehenden Untersuchungsformulare zu verwenden. Es können auch Untersuchungsformulare verwendet werden, die diesen inhaltlich entsprechen und gut lesbar sind.
 (7a) Die Übermittlung von Befund und Beurteilung kann gemäß § 52a ASchG elektronisch über verschlüsselte Verbindungen (zumindest TLS 1.2, AES mit mindestens 128 Bit Verschlüsselung sowie RSA mit mindestens 2048 Bit Austausch) erfolgen
 - 1. über die Webapplikation „Eignungs- und Folgeuntersuchung“ der Arbeitsinspektion oder
 - 2. durch Übermittlung der Daten in den Vorgaben der Arbeitsinspektion entsprechender strukturierter Form (XML-Datenformat).
@@ -144,8 +140,6 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 - 7. Es ist ein Datensicherheitskonzept zu erstellen, in dem sämtliche Datensicherheitsmaßnahmen für den Betrieb sowie für die Aufbewahrung der Daten anzuordnen sind. Das Datensicherheitskonzept ist für alle Benutzer/innen, die Zugriff auf die Daten haben, verbindlich.
 (8) Untersuchungen im Sinne dieser Verordnung sind vorrangig von gemäß § 79 ASchG bestellten Arbeitsmedizinern/Arbeitsmedizinerinnen durchzuführen. Arbeitgeber/innen müssen den untersuchenden Ärzten/Ärztinnen Zugang zu den Arbeitsplätzen der zu untersuchenden Arbeitnehmer/innen gewähren und alle erforderlichen Informationen über die Arbeitsplätze zur Verfügung stellen. Die untersuchenden Ärzte/Ärztinnen haben sich jedenfalls Kenntnis von den konkreten Arbeitsbedingungen des/der zu untersuchenden Arbeitnehmers/Arbeitnehmerin zu verschaffen. Dies kann durch Besichtigung des jeweiligen Arbeitsplatzes und/oder durch Einholung der zur Beurteilung und Beratung erforderlichen Informationen über den Arbeitsplatz erfolgen.
 (Anm.: Abs. 9 aufgehoben durch Z 3, BGBl. II Nr. 253/2017)
-(______________________
-Anm. 1: Z 4 der Novelle BGBl. II Nr. 550/2020 lautet: „In § 3b und § 6 Abs. 7 wird die Wortfolge „Bundesminister für Arbeit, Soziales und Konsumentenschutz“ jeweils ersetzt durch die Wortfolge „Bundesministerin für Arbeit, Familie und Jugend“ und ....“. Die Ersetzung konnte in § 6 Abs. 7 nicht durchgeführt werden.)
 
 ## § 6a
 <!-- {"label":"§ 6a","id":"NOR40161235","since":"2014-03-01","amended_by":"BGBl. II Nr. 26/2014"} -->
@@ -187,7 +181,7 @@ Anm. 1: Z 4 der Novelle BGBl. II Nr. 550/2020 lautet: „In § 3b und § 6 Abs. 
 Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher Lärmeinwirkung verbunden sind, auch beschäftigt werden, wenn Tonschwellenaudiogramme im Rahmen der Untersuchungen gemäß § 50 Abs. 2 ASchG von qualifizierten Bediensteten der Träger der Unfallversicherung unter der Verantwortung eines Arztes durchgeführt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40228276","since":"2020-12-10","amended_by":"BGBl. II Nr. 550/2020"} -->
+<!-- {"label":"§ 11","id":"NOR40266600","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
 
 **Schlußbestimmungen**
 § 11. (1) § 5 Abs. 3 dieser Verordnung tritt mit 1. Februar 1997 in Kraft.
@@ -213,9 +207,10 @@ Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher L�
 (17) § 2 Abs. 3 bis 4 und § 5 Abs. 1 Z 1 in der Fassung der Verordnung BGBl. II Nr. 382/2020 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (18) Der Titel der Verordnung, § 2 Abs. 3a Z 1, § 3b, § 5 Abs. 1 Z 1 und § 6 Abs. 7 in der Fassung der Verordnung BGBl. II Nr. 550/2020 treten mit Ablauf des Tages der Kundmachung in Kraft. § 6 Abs. 2a und 2b sowie Anlage 1 und Anlage 2 Teil I in der Fassung der Verordnung BGBl. II Nr. 550/2020 treten rückwirkend am 15. März 2020 in Kraft.
 (19) § 6 Abs. 2a und 2b sowie Anlage 1 und Anlage 2 Teil I in der Fassung der Verordnung BGBl. II Nr. 550/2020 gelten auch für Arbeitnehmerinnen und Arbeitnehmer in der Land- und Forstwirtschaft für Untersuchungen, die in den als Bundesverordnungen in Geltung stehenden Ausführungsverordnungen über die Gesundheitsüberwachung in der Land- und Forstwirtschaft zu den Landarbeitsordnungen, in Vorarlberg zum Land- und Forstarbeitsgesetz vorgesehen sind.
+(20) Der Titel, die § 2 Abs. 3 Z 2, § 3b Abs. 2, § 5 Abs. 1 Z 6, § 6 Abs. 7 und in Anlage 2 Teil IV die Ziffer 7 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 330/2024 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig treten § 6 Abs. 2a und 2b, in Anlage 1 der letzte Absatz und in Anlage 2 Teil I 1. Grundsätzliche Bestimmungen der letzte Absatz samt Überschrift außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40228277","since":"2020-03-15","amended_by":"BGBl. II Nr. 550/2020"} -->
+<!-- {"label":"Anl. 1","id":"NOR40266601","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
 
 **Anlage 1**
 **Zeitabstände der ärztlichen Untersuchungen**
@@ -262,14 +257,13 @@ Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher L�
 | 5. | Künstliche optische Strahlung | 2 Jahre |
 | 6. | Elektromagnetische Felder | 5 Jahre |
 Die in dieser Anlage enthaltenen Zeitabstände der Folgeuntersuchungen und wiederkehrenden Untersuchungen der Hörfähigkeit dürfen um 10 %, höchstens aber um 30 Tage überschritten werden. § 6 Abs. 3 erster Satz bleibt unberührt.
-Kann eine Folgeuntersuchung oder wiederkehrende Untersuchung der Hörfähigkeit aufgrund von Maßnahmen zur Eindämmung der Covid-19-Pandemie im Kalenderjahr 2020 nicht zeitgerecht durchgeführt werden, so gilt § 6 Abs. 2a und 2b.
 ____________________________
 1 Rostschutzarbeiten einschließlich Trennen und Schneiden von rostschutzbeschichteten Teilen.
 2 Ruß mit hohem Anteil an polyzyklischen aromatischen Kohlenwasserstoffen, wenn die Ermittlung und Beurteilung der Gefahren ergibt, dass eine Gesundheitsgefährdung bestehen könnte.
 3 Bei zeitlich begrenzten Saisonarbeiten, die kürzer als 1 Jahr dauern.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40228278","since":"2020-03-15","amended_by":"BGBl. II Nr. 550/2020"} -->
+<!-- {"label":"Anl. 2","id":"NOR40266602","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
 
 **Anlage 2**
 **Richtlinien zur Durchführung der ärztlichen Untersuchungen**
@@ -337,8 +331,6 @@ Bei anamnestischem und/oder klinischem Verdacht auf das Vorliegen einer Erkranku
 Ermächtigte Ärzte/Ärztinnen müssen bei Vorliegen einer Berufskrankheit oder bei Krankheitserscheinungen, die den begründeten Verdacht einer solchen rechtfertigen, eine BK-Meldung an die zuständige Unfallversicherungsanstalt durchführen (gemäß § 363 Abs. 2 ASVG).
 **1.5 Übermittlung von Befunden**
 Spirometrie-Kurven, Ergometrie- und/oder Röntgenbefunde müssen nicht routinemäßig den Arbeitsinspektionsärztinnen/-ärzten übermittelt werden. Sie sind dem/der zuständigen Arbeitsinspektionsarzt/-ärztin auf Anforderung zu übersenden.
-Verlängerung des Zeitabstandes aufgrund der Covid-19-Pandemie:
-Kann eine Folgeuntersuchung oder wiederkehrende Untersuchung der Hörfähigkeit aufgrund von Maßnahmen zur Eindämmung der Covid-19-Pandemie im Kalenderjahr 2020 nicht zeitgerecht durchgeführt werden, so gilt § 6 Abs. 2a und 2b.
 **2. Spirometrie**
 Spirometrien sind nach wissenschaftlich anerkannten Verfahren (siehe zB Leitlinie der deutschen Gesellschaft für Arbeitsmedizin) durchzuführen, wobei als Sollwerte die Werte nach Forche und Neuberger (siehe Teil V. Regressionsgleichungen) heranzuziehen sind.
 Pro Untersuchung ist die Lungenfunktionsüberprüfung mindestens dreimal vorzunehmen und der jeweils beste Messwert ist zu registrieren.
@@ -2029,6 +2021,31 @@ Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung sowie der 
 Bei entsprechenden anamnestischen Hinweisen sowie bei möglichen pathologischen Befunden können weiterführende ärztliche Untersuchungen angezeigt sein.
 **c. Zeitabstand:**
 Der empfohlene Zeitabstand zwischen den Untersuchungen beträgt fünf Jahre.
+**7. Einwirkung durch als REPRODUKTIONSTOXISCH EINGESTUFTE ARBEITSSTOFFE (§ 10a GKV)**
+Sowohl bei Erstuntersuchung vor Aufnahme der Tätigkeit mit als reproduktionstoxisch eingestuften Arbeitsstoffen als auch im Rahmen von Folgeuntersuchungen ist eine Beratung hinsichtlich der Reproduktionstoxizität betreffend Auswirkungen auf die Fruchtbarkeit, Gefährdungen des Kindes im Mutterleib oder vom Säugling über die Muttermilch durchzuführen.
+Von Tätigkeiten mit Einwirkung durch als reproduktionstoxisch eingestuften Arbeitsstoffen muss bei bestehendem aktivem Kinderwunsch – unabhängig vom Geschlecht – abgeraten werden. Bei Aktivwerden eines Kinderwunsches oder Eintreten einer Schwangerschaft soll dementsprechend Kontakt mit dem/der zuständigen Arbeitsmediziner/in aufgenommen werden.
+Bei Verdacht auf das Vorliegen einer Fertilitätsstörung soll eine fachärztliche Abklärung erfolgen.
+**a. Allgemeine Anamnese, Beschwerden:**
+Es ist besonders zu achten auf:
+Bestehenden sowie unerfüllten Kinderwunsch,
+Zyklusstörungen,
+die Sexualanamnese im Hinblick auf Störungen der Libido, Erektion etc.,
+die Schwangerschaftsanamnese inkl. Frage nach Fehlgeburten, kindlichen angeborenen Fehlbildungen etc.
+**b. Arbeitsanamnese:**
+Es ist gezielt zu fragen nach:
+den verwendeten chemisch-toxischen Arbeitsstoffen,
+der genauen Tätigkeitsbeschreibung,
+den Expositionsbedingungen inkl. Expositionshöhe (in mg/m3 bzw. ppm als Tagesmittelwert),
+der Expositionsdauer (Beginn der Exposition, Dauer der Exposition pro Arbeitstag bzw.-woche, Dauer der Exposition seit Beginn der Tätigkeit, Häufigkeit des Einsatzes pro Jahr),
+den technischen Schutzmaßnahmen (Beschreibung der installierten technischen Schutzmaßnahmen und der organisatorischen Maßnahmen z. B. Zeitbeschränkung),
+bisherigen Zwischenfällen,
+zusätzlichen, für die Beurteilung relevanten Belastungen oder Einflüssen wie Einwirkung von weiteren gesundheitsgefährdenden Arbeitsstoffen (zB Polyzyklische aromatische Kohlenwasserstoffe), mechanische Beanspruchung der Haut, etc.
+**c. Befunderhebung:**
+Der Arbeitsmediziner bzw. die Arbeitsmedizinerin soll ein an die Gefährdung angepasstes Untersuchungsregime durchführen, mit strenger Indikationsstellung und wissenschaftlich fundierter Begründung.
+Ein ärztlicher Status soll erhoben werden, dieser ist an die individuelle Risikokonstellation anzupassen.
+Ob weitere Untersuchungen (zB Laboruntersuchung des Blutes oder Harns) bzw. eine Zuweisung zur weiterführenden fachärztlichen Abklärung notwendig sind, ist von dem zuständigen Arbeitsmediziner bzw. der zuständigen Arbeitsmedizinerin zu entscheiden.
+**d. Zeitabstand:**
+Der empfohlene Zeitabstand zwischen den Untersuchungen beträgt ein Jahr.
 **Teil V Regressionsgleichungen und standardisierter Fragebogen**
 **Rohbaumwoll-, Rohhanf- oder Rohflachsstaub**
 **1. REGRESSIONSGLEICHUNGEN**
@@ -2038,10 +2055,10 @@ Männer: n = 4.928, 18 – 90 Jahre, 1,44 – 2,00 m
 | r2 | se |
 | FVC | = 11.606 + 8172H – 0.0339 A x H + 1.2869 In(A) | 0.594 | 0.628 |
 | FEV1 | = 8.125 + 6.212H – 0.0300 A x H + 0.9770 In(A) | 0.611 | 0.533 |
-| /Dokumente/Bundesnormen/NOR40228278/hauptdokument.img1is.png | = 1.798 + 2.311 In(H) + 0.0159A – 0,000248A2 | 0.312 | 0.269 |
-| /Dokumente/Bundesnormen/NOR40228278/hauptdokument.img2is.png | = 1.581 + 1.854 In(H) + 0.0213A – 0.000283A2 | 0.193 | 0.300 |
-| /Dokumente/Bundesnormen/NOR40228278/hauptdokument.img3is.png | = 1.490 + 1.290 In(H) + 0.0125A – 0.000218A2 | 0.206 | 0.314 |
-| /Dokumente/Bundesnormen/NOR40228278/hauptdokument.img4is.png | = 1.314 + 0.898In(H) – 0.0083A – 0.000026A2 | 0.396 | 0.231 |
+| /Dokumente/Bundesnormen/NOR40266602/hauptdokument.img1is.png | = 1.798 + 2.311 In(H) + 0.0159A – 0,000248A2 | 0.312 | 0.269 |
+| /Dokumente/Bundesnormen/NOR40266602/hauptdokument.img2is.png | = 1.581 + 1.854 In(H) + 0.0213A – 0.000283A2 | 0.193 | 0.300 |
+| /Dokumente/Bundesnormen/NOR40266602/hauptdokument.img3is.png | = 1.490 + 1.290 In(H) + 0.0125A – 0.000218A2 | 0.206 | 0.314 |
+| /Dokumente/Bundesnormen/NOR40266602/hauptdokument.img4is.png | = 1.314 + 0.898In(H) – 0.0083A – 0.000026A2 | 0.396 | 0.231 |
 | FEV1%FVC | = 101.99 – 1.191H2 – 3.962 In(A) | 0.257 | 5.45 |
 | TLC = (1.134 + 0.0053A)VC | se = 1.36se(VC) |
 **TABELLE 2**
@@ -2050,10 +2067,10 @@ Frauen: n= 6.633, 16 – 90 Jahre, 1,40 – 1,90 m
 | r2 | se |
 | FVC | = 10. 815 + 6.640H – 0.0408 A x H + 1.7293 In(A) | 0.658 | 0.450 |
 | FEV1 | = 6.995 +5.174H – 0.0314A x H + 1.0251 In (A) | 0.711 | 0.384 |
-| /Dokumente/Bundesnormen/NOR40228278/hauptdokument.img5is.png | = 1.832 + 1.838 In(H) + 0.0078A – 0.000172A2 | 0.391 | 0.236 |
-| /Dokumente/Bundesnormen/NOR40228278/hauptdokument.img6is.png | = 1.779 + 1.421 In(H) + 0.0096A – 0.000179A2 | 0.295 | 0.247 |
-| /Dokumente/Bundesnormen/NOR40228278/hauptdokument.img7is.png | = 1.561 + 1.177 In(H) + 0.0045A – 0.000140A2 | 0.304 | 0.268 |
-| /Dokumente/Bundesnormen/NOR40228278/hauptdokument.img8is.png | = 1.372 + 0.938 In(H) – 0.0152A – 0.000036A2 | 0.545 | 0.212 |
+| /Dokumente/Bundesnormen/NOR40266602/hauptdokument.img5is.png | = 1.832 + 1.838 In(H) + 0.0078A – 0.000172A2 | 0.391 | 0.236 |
+| /Dokumente/Bundesnormen/NOR40266602/hauptdokument.img6is.png | = 1.779 + 1.421 In(H) + 0.0096A – 0.000179A2 | 0.295 | 0.247 |
+| /Dokumente/Bundesnormen/NOR40266602/hauptdokument.img7is.png | = 1.561 + 1.177 In(H) + 0.0045A – 0.000140A2 | 0.304 | 0.268 |
+| /Dokumente/Bundesnormen/NOR40266602/hauptdokument.img8is.png | = 1.372 + 0.938 In(H) – 0.0152A – 0.000036A2 | 0.545 | 0.212 |
 | FEV1%FVC | = 118.993 – 3.0320H2 – 6.9053 In(A) | 0.249 | 5.318 |
 | TLC = (1.2413 + 0.0036A)VC | se 136se (VC) |
 | H = Größe [m], A = Alter[J] |
