@@ -246,12 +246,11 @@ Weiters ist dafür zu sorgen, dass auf selbstfahrenden Arbeitsmitteln von der Be
 § 18. Die nach § 93 Abs. 2 in Verbindung mit § 92 Abs. 3 ASchG vorzulegenden Unterlagen haben auch die für die Beurteilung erforderlichen tagbauspezifischen Angaben zu enthalten, insbesondere Angaben zu den tagbauspezifischen Gefahrenbereichen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40123484","since":"2011-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40266721","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
 
 **3. Abschnitt: Andere Vorschriften, Übergangs- und Schlussbestimmungen**
-**Andere Vorschriften, Ausnahmen**
-§ 19. (1) Die Verordnung über brennbare Flüssigkeiten – VbF, BGBl. Nr. 240/1991 in der geltenden Fassung, ist im Geltungsbereich dieser Verordnung als Arbeitnehmerschutzvorschrift anzuwenden.
-(2) Gemäß § 95 Abs. 1 ASchG wird festgestellt, dass die Behörde von folgenden Bestimmungen dieser Verordnung keine Ausnahmen zulassen darf: §§ 3 bis 5, § 6 Abs. 1 und 3, §§ 8, 10, § 16 Abs. 1, § 17.
+**Ausnahmen**
+§ 19. Gemäß § 95 Abs. 1 ASchG wird festgestellt, dass die Behörde von folgenden Bestimmungen dieser Verordnung keine Ausnahmen zulassen darf: §§ 3 bis 5, § 6 Abs. 1 und 3, §§ 8, 10, § 16 Abs. 1, § 17.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40123485","since":"2011-01-01"} -->
