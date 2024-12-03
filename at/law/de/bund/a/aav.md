@@ -37,6 +37,10 @@ Geschosse eines Gebäudes, die über dem Erdgeschoß liegen,
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40266719","since":"2024-12-03","amended_by":"BGBl. II Nr. 309/2004"} -->
 
+**II. HAUPTSTÜCK**
+**ALLGEMEINE ANFORDERUNGEN UND MASSNAHMEN ZUM SCHUTZ DER ARBEITNEHMER**
+**I. ABSCHNITT**
+**Arbeitsräume, sonstige Betriebsräume, Arbeitstellen**
 **Wände und Decken in Betriebsräumen**
 § 7. (Anm.: Abs. 1 bis 3 aufgehoben durch BGBl. II Nr. 368/1998)
 (4) Wände und Decken von brandgefährdeten Räumen müssen zumindest brandhemmend sein.
@@ -49,14 +53,9 @@ Geschosse eines Gebäudes, die über dem Erdgeschoß liegen,
 § 16. (1) Betriebseinrichtungen, Arbeitsvorgänge und Arbeitsverfahren, mit denen eine erhebliche Beeinträchtigung der Arbeitnehmer durch Gase, Dämpfe, Schwebstoffe, Wärme, üblen Geruch oder ähnliche Einwirkungen verbunden ist, sind nach Möglichkeit in eigenen Räumen unterzubringen oder durchzuführen; anderenfalls müssen solche Betriebseinrichtungen, Arbeitsvorgänge und Arbeitsverfahren von den übrigen Arbeitsplätzen soweit als möglich getrennt sein oder die Arbeiten sind so auszuführen, daß die nicht unmittelbar mit solchen Arbeiten Beschäftigten Einwirkungen der angeführten Art nicht ausgesetzt sind. Sofern durch diese Einwirkungen die Gesundheit von Arbeitnehmern gefährdet werden kann, die wohl im selben Raum, jedoch nicht an Betriebseinrichtungen oder bei Arbeitsvorgängen und Arbeitsverfahren im Sinne des ersten Satzes beschäftigt sind, hat die Behörde die Beistellung eigener Räume oder andere Schutzmaßnahmen, wie Durchführung der Arbeitsvorgänge in geschlossenen Apparaten, vorzuschreiben.
 (Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 450/1994)
 (Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 309/2004 und BGBl. II Nr. 156/2005)
-(4) Abgesaugte Gase, Dämpfe oder Schwebstoffe sind so abzuleiten, abzuscheiden oder zu sammeln, daß Arbeitnehmer nicht gefährdet und die Luftverhältnisse im Betrieb nicht beeinträchtigt sind. Absaugung und Raumlüftung dürfen einander nicht ungünstig beeinflussen.
-(5) Den Betriebsräumen ist die der abgesaugten Luftmenge entsprechende Frischluftmenge, wenn notwendig vorgewärmt, unter Vermeidung schädlicher Zugluft zuzuführen.
-(6) Wenn Störungen oder Gebrechen an Absaugeanlagen auftreten können, die nicht ohne weiteres erkennbar sind und die zu einer akuten Gefährdung der Arbeitnehmer führen können, hat die Behörde vorzuschreiben, daß diese Störungen und Gebrechen den betroffenen Arbeitnehmern durch eine selbsttätig wirkende Warneinrichtung rechtzeitig anzuzeigen sind.
-(7) Absaugeanlagen einschließlich der Rohrleitungen sind nach Bedarf zu reinigen. Abscheideanlagen sind nach Bedarf zu entleeren und Filter rechtzeitig zu regenerieren oder auszutauschen.
+(Anm.: Abs. 4 bis 7: zum Außerkrafttreten vgl. § 35 Abs. 19 Grenzwerteverordnung 2024, BGBl. II Nr. 253/2001 idF BGBl. II Nr. 330/2024)
 (Anm.: Abs. 8: zum Außerkrafttreten vgl. § 35 Abs. 8 Grenzwerteverordnung 2024, BGBl. II Nr. 253/2001 idF BGBl. II Nr. 242/2006 und § 2 Abs. 8 Bundes-Grenzwerteverordnung, BGBl. II 393/2002 idF BGBl. II Nr. 77/2007)
-(9) Abgase von Betriebseinrichtungen sind so ins Freie abzuleiten, daß Arbeitnehmer nicht gefährdet sind; Abgase von Gasverbrauchseinrichtungen müssen dann nicht abgeleitet werden, wenn der Austritt der Abgase in den Raum auf Grund von anderen Rechtsvorschriften oder anerkannten Regeln der Technik zulässig ist. Heizeinrichtungen im Sinne des § 14 für feste oder flüssige Brennstoffe dürfen ohne Anschluß an eine Abgasanlage in geschlossenen Betriebsräumen nicht betrieben werden. Abgase offener Feuerstellen sind durch möglichst tief herabreichende Schwadenfänger zu erfassen und gefahrlos ins Freie abzuleiten.
-(10) Durch Verbrennungsmotoren angetriebene Betriebsmittel, wie Flurförderzeuge, dürfen in geschlossenen Betriebsräumen nur dann betrieben werden, wenn Abgasbestandteile, wie Kohlenoxide, Stickoxide, Ruß oder Ölnebel, in einer Konzentration im Sinne des Abs. 2 in der Raumluft nicht auftreten. Bei Prüf- und Wartungsarbeiten an Verbrennungsmotoren in geschlossenen Betriebsräumen sind entstehende Abgase zu erfassen und gefahrlos ins Freie abzuleiten.
-(11) In Arbeitsräumen, in denen sich durch Arbeitsvorgänge oder Arbeitsverfahren größere Dampfmengen entwickeln, müssen geeignete Vorkehrungen getroffen sein, durch die eine die Sicherheit der Arbeitnehmer gefährdende oder die Gesundheit nachteilig beeinflussende Dampfbildung verhindert ist.
+(Anm.: Abs. 9 bis 11: zum Außerkrafttreten vgl. § 35 Abs. 19 Grenzwerteverordnung 2024, BGBl. II Nr. 253/2001 idF BGBl. II Nr. 330/2024)
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12115175","since":"1999-01-01","amended_by":"BGBl. II Nr. 368/1998"} -->
@@ -191,7 +190,7 @@ Geschosse eines Gebäudes, die über dem Erdgeschoß liegen,
 **VIII. ABSCHNITT**
 **Vorsorge für erste Hilfeleistung**
 **Erste Hilfeleistung**
-§ 81. (Anm.: Abs. 1 aufgehoben durch BGBl. II Nr. 368/1998.)
+§ 81. (Anm.: Abs. 1 aufgehoben durch BGBl. II Nr. 368/1998)
 (2) Außerhalb des Standortes des Betriebes tätigen Arbeitnehmern sind die notwendigen Mittel mitzugeben, sofern diese auf der auswärtigen Arbeitsstelle nicht unmittelbar zur Verfügung stehen.
-(Anm.: Abs. 3 bis 7 aufgehoben durch BGBl. II Nr. 368/1998.)
-(8) In Räumen, in denen giftige, ätzende oder infektiöse Arbeitsstoffe verwendet werden, muß zur raschen Beseitigung von Verunreinigungen der Haut oder Schleimhaut eine Waschgelegenheit und überdies ein betriebsbereiter Wasseranschluß mit Schlauch und Handbrause vorhanden sein. Beim Verwenden ätzender Arbeitsstoffe müssen ferner auch sofort einsatzbereite Augenduschen oder Augenspülflaschen bereitstehen.
+(Anm.: Abs. 3 bis 7 aufgehoben durch BGBl. II Nr. 368/1998)
+(Anm.: Abs. 8: zum Außerkrafttreten vgl. § 35 Abs. 20 Grenzwerteverordnung 2024, BGBl. II Nr. 253/2001 idF BGBl. II Nr. 330/2024)
