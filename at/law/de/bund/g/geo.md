@@ -3101,7 +3101,7 @@ als zehn Ordnungsnummern enthält, der höheren Instanz oder einer vorgesetzten 
 (3) Für die Aktenrücken und Aktendeckel ist Papier in folgenden Farben zu verwenden: für Akten des streitigen Verfahrens gelb, für Exekutionssachen blau, für Akten des außerstreitigen Verfahrens grau, für Konkurs- und Ausgleichsakten braun, für Grundbuch- und Registerakten grün, für Straf- und Dienststrafakten rot.
 
 ## § 382
-<!-- {"label":"§ 382","id":"NOR40159844","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
+<!-- {"label":"§ 382","id":"NOR40266661","since":"2024-12-04","amended_by":"BGBl. II Nr. 336/2024"} -->
 
 **Äußere Bezeichnung des Aktes**
 § 382. (1) Auf dem Aktenrücken, Aktendeckel oder Aktenumschlag sind das Gericht und das Aktenzeichen anzuführen.
@@ -3112,6 +3112,7 @@ als zehn Ordnungsnummern enthält, der höheren Instanz oder einer vorgesetzten 
 - 4. ein gerichtlicher Erlag (zum Beispiel Kostenvorschuß, Sicherheitsleistung). Bei gänzlicher Ausfolgung des Erlages ist der Vermerk zu streichen, bei teilweiser richtigzustellen;
 - 2. (Anm.: richtig wäre 5.) die Berechnung und Vorschreibung der Gebühren und Kosten, soweit sie nicht automationsunterstützt erfolgt (§ 210 Abs. 5) oder das Unterbleiben der Berechnung (§ 215 Abs. 1);
 - 6. wenn der Akt wegen seines Inhaltes oder wegen der beteiligten Personen von geschichtlicher oder kultureller Bedeutung für die Erforschung und das Verständnis der Geschichte und Gegenwart in politischer, wirtschaftlicher, sozialer oder kultureller Hinsicht sowie bezüglich Gesetzgebung, Rechtsprechung, Verwaltung und den Schutz allgemeiner oder besonderer bürgerlicher Rechte ist, auf Anordnung des Richters der Vermerk „Von historischer Bedeutung, nicht vernichten!“
+- 6a. wenn sich zu einem späteren Zeitpunkt herausstellt, dass die Voraussetzungen nach Z 6 vorliegen, der Vermerk „Von historischer Bedeutung, nicht vernichten!“. Eine Überprüfung eines Aktes mit dem Ziel des nachträglichen Anbringens eines derartigen Vermerks kann nur aufgrund einer begründeten Stellungnahme eines Leiters einer anerkannten wissenschaftlichen Einrichtung angeregt werden.
 - 7. die in den ADV-Handbüchern Justiz des Bundesministeriums für Justiz festgelegten Fallcodes.
 (Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 469/2013)
 (4) Solange der Vermerk nach Abs. 2 Z 4 nicht gestrichen oder nach Abs. 2 Z 5 nicht angebracht ist, dürfen Akten nicht an das Aktenlager abgegeben werden.
