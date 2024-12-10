@@ -47,7 +47,7 @@ Die Tatsache, dass sich der Settlor/Trustor bestimmte Rechte und Befugnisse vorb
 (4) Der Bundesminister für Finanzen hat mit Verordnung die Merkmale von trustähnlichen Vereinbarungen, soweit diese nach inländischem Recht eingerichtet werden können, zu beschreiben, damit festgestellt werden kann, welche Rechtsvereinbarungen in ihrer Struktur oder Funktion mit Trusts vergleichbar sind. Der Bundesminister für Finanzen hat die Kategorien, eine Beschreibung der Merkmale, die Namen und allenfalls die Rechtsgrundlage der in § 1 Abs. 2 Z 17 und 18 genannten Trusts und trustähnlichen Vereinbarungen, sofern diese nach inländischem Recht eingerichtet werden können, jährlich an die Europäische Kommission zu übermitteln.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40254691","since":"2023-08-01","amended_by":"BGBl. I Nr. 97/2023"} -->
+<!-- {"label":"§ 2","id":"NOR40254708","since":"2024-12-10"} -->
 
 **Definition des wirtschaftlichen Eigentümers**
 § 2. Wirtschaftlicher Eigentümer sind alle natürlichen Personen, in deren Eigentum oder unter deren Kontrolle ein Rechtsträger letztlich steht, hierzu gehört zumindest folgender Personenkreis:
@@ -64,6 +64,7 @@ Kontrolle liegt bei einem Aktienanteil von 50 vH zuzüglich einer Aktie oder ein
     - aa) bei offenen Gesellschaften und Kommanditgesellschaften mit ausschließlich natürlichen Personen als Gesellschaftern gelten die geschäftsführenden Gesellschafter als wirtschaftliche Eigentümer, sofern keine Anhaltspunkte vorliegen, dass die Gesellschaft direkt oder indirekt unter der Kontrolle einer oder mehrerer anderer natürlichen Personen steht.
     - bb) bei Erwerbs- und Wirtschaftsgenossenschaften gelten die Mitglieder der obersten Führungsebene (Vorstand) als wirtschaftlicher Eigentümer oder, sofern auch Geschäftsleiter eingetragen sind, nur die Geschäftsleiter als wirtschaftliche Eigentümer.
     - cc) bei eigentümerlosen Gesellschaften gelten die natürlichen Personen, die der obersten Führungsebene angehören als wirtschaftliche Eigentümer, sofern keine Anhaltspunkte vorliegen, dass die Gesellschaft direkt oder indirekt unter der Kontrolle einer oder mehrerer anderer natürlichen Personen steht.
+    - dd) bei Gesellschaften, über die ein Insolvenzverfahren eröffnet wurde und das Gericht einen Masseverwalter bestellt hat, gilt der Masseverwalter als wirtschaftlicher Eigentümer, sofern keine oberste Führungsebene vorhanden ist.
 - 2. bei Trusts, insbesondere bei Rechtsträgern gemäß § 1 Abs. 2 Z 17:
   - a) der/die Settlor/Trustor(en);
   - b) der/die Trustee(s);
@@ -185,7 +186,7 @@ Die Übermittlung von Aktenvermerken anstelle von Dokumenten ist nicht zulässig
 (9) Der berufsmäßige Parteienvertreter hat bei der Übermittlung der Dokumente im Rahmen des Compliance-Packages an das Register zu erklären, dass der Rechtsträger gegenüber ihm bestätigt hat, dass die erforderlichen Einwilligungserklärungen, die den Anforderungen des Art. 7 der Verordnung (EU) 2016/679 entsprechen, und die Freigabe zur Übermittlung des Compliance-Packages vorliegen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40258447","since":"2024-04-01","amended_by":"BGBl. I Nr. 179/2023"} -->
+<!-- {"label":"§ 6","id":"NOR40258448","since":"2024-12-10","amended_by":"BGBl. I Nr. 179/2023"} -->
 
 **Befreiung von der Meldepflicht**
 § 6. (1) Offene Gesellschaften gemäß § 1 Abs. 2 Z 1 und Kommanditgesellschaften gemäß § 1 Abs. 2 Z 2 sind von der Meldung gemäß § 5 befreit, wenn alle Gesellschafter natürliche Personen sind. Sind weniger als vier Gesellschafter im Firmenbuch eingetragen, dann sind diese als wirtschaftliche Eigentümer von der Bundesanstalt Statistik Österreich zu übernehmen. Wenn vier oder mehr Gesellschafter im Firmenbuch eingetragen sind, dann sind die im Firmenbuch eingetragenen geschäftsführenden Gesellschafter von der Bundesanstalt Statistik Österreich als wirtschaftliche Eigentümer zu übernehmen. Wenn eine andere natürliche Person wirtschaftlicher Eigentümer gemäß § 2 der offenen Gesellschaft oder der Kommanditgesellschaft ist, dann hat die offene Gesellschaft oder die Kommanditgesellschaft eine Meldung gemäß § 5 Abs. 1 vorzunehmen.
@@ -220,7 +221,7 @@ von den jeweils zuständigen Behörden in den Fällen gemäß Z 1 bis 3 unverzü
 § 8. Der Bundesminister für Finanzen hat die Bundesanstalt Statistik Österreich und die Bundesrechenzentrum GmbH mit der Errichtung, inklusive der Herstellung der erforderlichen Anbindungen, dem Betrieb und der Weiterentwicklung des Registers zu beauftragen. Die Kooperation zwischen Bundesanstalt Statistik Österreich und der Bundesrechenzentrum GmbH hat in Abstimmung mit dem Bundesminister für Finanzen zu erfolgen. Die Leistungen der Bundesanstalt Statistik Österreich sind gemäß § 32 des Bundesstatistikgesetzes 2000 und die Leistungen der Bundesrechenzentrum GmbH sind gemäß § 5 BRZ GmbH zu erbringen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40254717","since":"2024-07-01","amended_by":"BGBl. I Nr. 97/2023"} -->
+<!-- {"label":"§ 9","id":"NOR40254718","since":"2024-12-10","amended_by":"BGBl. I Nr. 97/2023"} -->
 
 **Einsicht der Verpflichteten in das Register**
 § 9. (1) Die nachfolgend Genannten gelten als Verpflichtete im Sinne dieses Bundesgesetzes und sind nach Maßgabe des Abs. 2 zur Einsicht in das Register berechtigt:
@@ -315,7 +316,7 @@ Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 7. Oktober 2025, G 62/
 vgl. BGBl. I Nr. 62/2025).
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40254699","since":"2023-08-01","amended_by":"BGBl. I Nr. 97/2023"} -->
+<!-- {"label":"§ 10a","id":"NOR40254713","since":"2024-12-10","amended_by":"BGBl. I Nr. 97/2023"} -->
 
 **Einschränkung der Einsicht bei Vorliegen von außergewöhnlichen Umständen**
 § 10a. (1) Auf schriftlichen Antrag eines wirtschaftlichen Eigentümers hat die Registerbehörde zu entscheiden, dass Daten über diesen wirtschaftlichen Eigentümer in Auszügen aus dem Register für Verpflichtete gemäß § 9 Abs. 1 Z 3 bis 6 und 8 bis 16 und in Auszügen gemäß § 10 nicht angezeigt werden, wenn dieser nachweist, dass der Einsichtnahme unter Berücksichtigung aller Umstände des Einzelfalls überwiegende, schutzwürdige Interessen des wirtschaftlichen Eigentümers entgegenstehen (Einschränkung der Einsicht). Im Antrag sind die Rechtsträger zu bezeichnen, bei denen die Einsicht eingeschränkt werden soll. Die Einschränkung der Einsicht bewirkt, dass in Auszügen aus dem Register für die beantragten Rechtsträger die Daten über den wirtschaftlichen Eigentümer nicht angezeigt werden und stattdessen auf die Einschränkung der Einsicht gemäß diesem Paragrafen hingewiesen wird.
