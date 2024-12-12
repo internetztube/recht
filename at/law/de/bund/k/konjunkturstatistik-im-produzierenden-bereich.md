@@ -144,7 +144,7 @@ hatten. Als repräsentativ gelten statistische Erhebungseinheiten, wenn sie bran
 § 12. Soweit in dieser Verordnung personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40249678","since":"2022-12-24","amended_by":"BGBl. II Nr. 493/2022"} -->
+<!-- {"label":"§ 13","id":"NOR40266935","since":"2024-12-12","amended_by":"BGBl. II Nr. 362/2024"} -->
 
 **Schluss- und Übergangsbestimmungen**
 § 13. (1) Diese Verordnung tritt mit 1. Jänner 2008 in Kraft.
@@ -154,6 +154,8 @@ hatten. Als repräsentativ gelten statistische Erhebungseinheiten, wenn sie bran
 (5) Die §§ 3 bis 8 und 11 in der Fassung BGBl. II Nr. 315/2007 finden auf Berichtsperioden bis einschließlich Dezember 2013 Anwendung.
 (6) Der Titel, § 1, § 3 Abs. 1, 5 und 6, § 4 Abs. 1 Z 2 bis 5 und Abs. 2 Z 2, § 5 Abs. 1 Z 1 b), § 6, § 8 Abs. 1, § 9, § 11 Abs. 1 Z 1 und Z 2 a) und d), § 14 und die Punkte 2. und 3. der Anlage in der Fassung der Verordnung BGBl. II Nr. 493/2022 treten mit 1. Jänner 2023 in Kraft.
 (7) Die §§ 3 bis 8 und 11 in der Fassung der Verordnung BGBl. II Nr. 327/2013 finden auf die Berichtsperioden bis einschließlich Dezember 2022 Anwendung.
+(8) § 1, § 3 Abs. 1, Abs. 3 und Abs. 5, § 4, § 6 Abs. 2, § 11 Abs. 1 und Abs. 2 sowie § 14 in der Fassung der Verordnung BGBl. II Nr. 362/2024 treten mit 1. Jänner 2025 in Kraft.
+(9) § 3 Abs. 1, Abs. 3 und Abs. 5, § 4, § 6 Abs. 2 sowie § 11 Abs. 1 und Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 493/2022 finden auf die Berichtsperioden bis einschließlich Dezember 2024 Anwendung.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40249679","since":"2023-01-01","amended_by":"BGBl. II Nr. 493/2022"} -->
