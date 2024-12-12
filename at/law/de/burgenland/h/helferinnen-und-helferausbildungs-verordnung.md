@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländische Helferinnen- und Helferausbildungs-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40019846","since":"2018-04-07"} -->
+<!-- {"label":"§ 1","id":"LBG40027402","since":"2024-12-12","amended_by":"LGBl. Nr. 89/2024"} -->
 
 **§ 1**
 **Allgemeines**
@@ -21,7 +21,7 @@ language_status: "official"
 (2) Die Ausbildung hat mindestens 140 Stunden in Theorie und 60 Stunden Praktikum zu umfassen. Die Dauer einer Stunde im Sinne dieser Verordnung beträgt 50 Minuten. Die regelmäßige Teilnahme an der theoretischen und praktischen Ausbildung ist Pflicht (100% Anwesenheit im Praktikum und im Unterrichtsgegenstand Erste Hilfe).
 (3) Einrichtungen zur Ausbildung von Helferinnen und Helfern dürfen diese Ausbildung nach fachlichen Kriterien, unterteilt in Blöcken/Modulen, anbieten. Dabei ist sicherzustellen, dass diese Ausbildung möglichst in einem Zug erfolgt. Eine Unterbrechung ist aus besonders berücksichtigungswürdigen Gründen bis zu einer Höchstdauer von zwei Jahren möglich. Bei kürzerer Unterbrechung oder Wechsel der Ausbildungseinrichtung sind bereits absolvierte Ausbildungsteile anzurechnen.
 (4) Die Ausbildungseinrichtung hat vor Aufnahme zur Ausbildung zu prüfen, ob die Bewerberin oder der Bewerber die physische und psychische Eignung aufweist, die deutsche Sprache im für die Verwendung als Helferin oder Helfer erforderlichen Ausmaß beherrscht und dem Unterricht folgen kann.
-(5) Die erfolgreich absolvierte Ausbildung zur Tagesmutter oder zum Tagesvater gemäß § 26 Abs. 4 Z 1 Burgenländisches Kinder- und Jugendhilfegesetz - Bgld. KJHG, LGBl. Nr. 62/2013, in der Fassung des Gesetzes LBGl. Nr. 23/2016, ist einer Ausbildung nach dieser Verordnung gleichzuhalten. Gleiches gilt für die erfolgreich absolvierte Ausbildung eines Hochschullehrganges für Freizeitpädagogik gemäß § 39 Abs. 2 Hochschulgesetz 2005, BGBl. I Nr. 30/2006, in der Fassung des Gesetzes BGBl. I Nr. 138/2017, mit der Maßgabe, dass diese Ausbildung nur zum Einsatz in Horten berechtigt.
+(5) Die erfolgreich absolvierte Ausbildung zur Tagesmutter oder zum Tagesvater gemäß § 26 Abs. 4 Z 1 Burgenländisches Kinder- und Jugendhilfegesetz - Bgld. KJHG, LGBl. Nr. 62/2013, in der Fassung des Gesetzes LGBl. Nr. 16/2024, ist einer Ausbildung nach dieser Verordnung gleichzuhalten. Gleiches gilt für die erfolgreich absolvierte Ausbildung eines Hochschullehrganges für Freizeitpädagogik gemäß § 39 Abs. 2 Hochschulgesetz 2005, BGBl. I Nr. 30/2006, in der Fassung des Gesetzes BGBl. I Nr. 50/2024.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40019847","since":"2018-04-07"} -->
@@ -98,27 +98,43 @@ Erste Hilfe bei Kindern von 0 bis 16 Jahren
 - 5. Reflexion.
 (3) Die Praktikumsstelle hat der Praktikantin oder dem Praktikanten eine Bescheinigung auszustellen, die die Anzahl der tatsächlich geleisteten Praxisstunden beinhaltet.
 
+## § 3a
+<!-- {"label":"§ 3a","id":"LBG40027407","since":"2024-12-12","amended_by":"LGBl. Nr. 89/2024"} -->
+
+**§ 3a**
+**Sonderregelungen in den Ferienzeiten**
+Abweichend von den §§ 1 bis 3 ist in den Ferienzeiten gemäß § 2 Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Gesetzes BGBl. I Nr. 96/2022, eine Ausbildung im Umfang folgender Unterrichtsgegenstände für den Einsatz als Helferin oder Helfer ausreichend:
+- 1. Rechtliche Grundlagen im Ausmaß von mindestens 4 Stunden;
+- 2. Medizinische Grundlagen im Ausmaß von mindestens 8 Stunden;
+- 3. Pädagogische Grundlagen im Ausmaß von mindestens 14 Stunden;
+- 4. Psychologische Grundlagen im Ausmaß von mindestens 8 Stunden;
+- 5. Grundlagen der Selbstfürsorge im Ausmaß von mindestens 6 Stunden;
+- 6. Kommunikation und Gesprächsführung im Ausmaß von mindestens 8 Stunden;
+- 7. Formen von Gewalt und Gewaltprävention im Ausmaß von mindestens 8 Stunden;
+- 8. Inklusion und Diversität im Ausmaß von mindestens 8 Stunden;
+- 9. Pflegerische Grundlagen im Ausmaß von mindestens 16 Stunden;
+- 10. Erste Hilfe im Ausmaß von mindestens 20 Stunden.
+
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40019849","since":"2018-04-07"} -->
+<!-- {"label":"§ 4","id":"LBG40027403","since":"2024-12-12","amended_by":"LGBl. Nr. 89/2024"} -->
 
 **§ 4**
 **Zertifizierung von Ausbildungseinrichtungen**
-(1) Ausbildungseinrichtungen für Helferinnen und Helfer gemäß dieser Verordnung bedürfen einer Zertifizierung durch die Landesregierung.
-(2) Die Landesregierung hat aufgrund eines schriftlichen Antrags und auf Basis der erforderlichen Unterlagen, insbesondere einem Lehrplan gemäß § 2 und der Namhaftmachung von Lehrpersonal, welches die beruflichen sowie die berufs- und arbeitspädagogischen Fertigkeiten, Kenntnisse und Fähigkeiten besitzt, die für die Vermittlung der im § 2 Abs. 1 genannten Ausbildungsinhalte erforderlich ist, die Übereinstimmung der Ausbildung mit den Bestimmungen dieser Verordnung zu prüfen.
-(3) Ergibt die Prüfung nach Abs. 2 die Übereinstimmung mit den Bestimmungen dieser Verordnung oder eine nur unwesentliche Abweichung, so hat die Landesregierung eine Zertifizierungsbescheinigung auszustellen (Zertifizierung).
+(1) Die Landesregierung kann Ausbildungseinrichtungen für Helferinnen und Helfer nach Maßgabe der Abs. 2 bis 5 zertifizieren.
+(2) Die Landesregierung hat aufgrund eines schriftlichen Antrags und auf Basis der erforderlichen Unterlagen, insbesondere einem Lehrplan gemäß § 2 und der Namhaftmachung von Lehrpersonal, welches die beruflichen sowie die berufs- und arbeitspädagogischen Fertigkeiten, Kenntnisse und Fähigkeiten besitzt, die für die Vermittlung der im § 2 Abs. 1 genannten Ausbildungsinhalte erforderlich sind, die Übereinstimmung der Ausbildung mit den Bestimmungen dieser Verordnung zu prüfen.
+(3) Ergibt die Prüfung nach Abs. 2 die Übereinstimmung mit den Bestimmungen dieser Verordnung oder eine nur unwesentliche Abweichung, so kann die Landesregierung eine Zertifizierungsbescheinigung ausstellen (Zertifizierung).
 (4) Falls eine Zertifizierung nach Abs. 3 nicht erfolgen kann, ist dies der antragstellenden Ausbildungseinrichtung schriftlich mitzuteilen. Auf Verlangen der antragstellenden Ausbildungseinrichtung ist mit Bescheid zu entscheiden.
 (5) Die zertifizierten Ausbildungseinrichtungen sind regelmäßig, mindestens jedoch alle fünf Jahre, vom Land einer Überprüfung dahingehend zu unterziehen, ob die Zertifizierungsvoraussetzungen weiterhin erfüllt werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40019850","since":"2018-04-07"} -->
+<!-- {"label":"§ 5","id":"LBG40027404","since":"2024-12-12","amended_by":"LGBl. Nr. 89/2024"} -->
 
 **§ 5**
 **Anrechenbarkeit von Ausbildungen**
-(1) Über die Anrechenbarkeit von absolvierten Ausbildungen auf die Ausbildung zur Helferin oder zum Helfer entscheidet jene gemäß § 4 zertifizierte Ausbildungseinrichtung, bei der eine Bewerberin oder ein Bewerber die Ausbildung nach dieser Verordnung zu absolvieren beabsichtigt. Die Entscheidung hat in schriftlicher Form zu erfolgen.
-(2) Die erfolgreich absolvierte Ausbildung eines Hochschullehrganges für Freizeitpädagogik gemäß § 39 Abs. 2 Hochschulgesetz 2005, BGBl. I Nr. 30/2006, in der Fassung des Gesetzes BGBl. I Nr. 138/2017, ist auf die Ausbildungsdauer nach dieser Verordnung anzurechnen und ersetzt den Unterrichtsgegenstand „Kommunikation und Konfliktregelung“ (§ 2 Abs. 1 Z 3).
+Über die Anrechenbarkeit von absolvierten Ausbildungen auf die Ausbildung zur Helferin oder zum Helfer entscheidet jene gemäß § 4 zertifizierte Ausbildungseinrichtung, bei der eine Bewerberin oder ein Bewerber die Ausbildung nach dieser Verordnung zu absolvieren beabsichtigt. Die Entscheidung hat in schriftlicher Form zu erfolgen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40019851","since":"2018-04-07"} -->
+<!-- {"label":"§ 6","id":"LBG40027405","since":"2024-12-12","amended_by":"LGBl. Nr. 89/2024"} -->
 
 **§ 6**
 **Abschlussprüfung**
@@ -128,6 +144,7 @@ Erste Hilfe bei Kindern von 0 bis 16 Jahren
 (4) Die Beurteilung der Prüfung hat mit „bestanden“ oder „nicht bestanden“ zu erfolgen. Im Fall der Beurteilung mit „nicht bestanden“, kann sie nach frühestens vier Wochen wiederholt werden. Wird sie dann erneut nicht bestanden, ist ein letztmaliges Antreten nach frühestens weiteren vier Wochen möglich.
 (5) Die Abschlussprüfung darf höchstens zweimal wiederholt werden, wenn sie nicht bestanden wurde.
 (6) Die Ausbildungseinrichtung hat über jede erfolgreiche Abschlussprüfung ein Zeugnis gemäß Anlage 1 auszustellen. Diese Zeugnisse sind öffentliche Urkunden. Anlage 1 bildet einen Bestandteil dieser Verordnung.
+(7) Abweichend von Abs. 1 bis 6 ist nach Absolvierung der Ausbildung gemäß § 3a Abs. 1 ein Abschlussgespräch zu führen. Die Ausbildungseinrichtung hat nach Absolvierung der Ausbildung gemäß § 3a Abs. 1 eine Kursbestätigung auszustellen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"LBG40019852","since":"2018-04-07"} -->
@@ -144,11 +161,12 @@ Von der Erfüllung der Ausbildungsvoraussetzungen nach dieser Verordnung ist abz
 Die Anerkennung von Berufsqualifikationen erfolgt durch die Landesregierung (§ 14a Bgld. KBBG 2009).
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40019854","since":"2018-04-07"} -->
+<!-- {"label":"§ 9","id":"LBG40027406","since":"2024-12-12","amended_by":"LGBl. Nr. 89/2024"} -->
 
 **§ 9**
 **Inkrafttreten**
-Die Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(1) Die Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2) § 1 Abs. 5, § 3a, § 4 Abs. 1 bis 3, § 5, § 6 Abs. 7 in der Fassung der Verordnung LGBl. Nr. 89/2024 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40019856","since":"2018-04-07"} -->
