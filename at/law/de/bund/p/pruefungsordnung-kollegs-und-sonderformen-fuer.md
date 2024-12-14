@@ -1128,6 +1128,37 @@ Wurde schulautonom kein Ausbildungsschwerpunkt gewählt, umfasst die Diplomarbei
 - 1. die Pflichtgegenstände „Bildnerische Erziehung“ und „Werkerziehung“ und „Textiles Gestalten“ oder
 - 2. den Pflichtgegenstand „Bewegungserziehung; Bewegung und Sport und Rhythmisch-musikalische Erziehung“.
 
+## § 57j
+<!-- {"label":"§ 57j","id":"NOR40267143","since":"2024-12-14","amended_by":"BGBl. II Nr. 368/2024"} -->
+
+**12d. Unterabschnitt**
+**Abschlussprüfung an der Fachschule für pädagogische Assistenzberufe**
+**Klausurprüfung**
+§ 57j. Die Klausurprüfung umfasst
+- 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch (einschließlich Kinder- und Jugendliteratur, Bildungssprache)“ (180 Minuten, schriftlich) und
+- 2. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten eine Klausurarbeit im Prüfungsgebiet
+  - a) „Englisch“ (180 Minuten, schriftlich) oder
+  - b) „Mathematik und Grundlagen der Mathematik“ (180 Minuten, schriftlich) oder
+  - c) „Pädagogik (einschl. Entwicklungspsychologie, Inklusive Pädagogik)“ (180 Minuten, schriftlich).
+
+## § 57k
+<!-- {"label":"§ 57k","id":"NOR40267144","since":"2024-12-14","amended_by":"BGBl. II Nr. 368/2024"} -->
+
+**Mündliche Prüfung**
+§ 57k. (1) Die mündliche Prüfung umfasst
+- 1. eine mündliche Teilprüfung im Prüfungsgebiet
+  - a) „Englisch“ oder
+  - b) „Mathematik und Grundlagen der Mathematik“ oder
+  - c) „Fachkolloquium…“ (mit Bezeichnung der Pflichtgegenstände gemäß Abs. 2), wenn die Prüfungskandidatin oder der Prüfungskandidat für die Klausurprüfung das Prüfungsgebiet „Englisch“ gemäß § 57j Z 2 lit. a oder das Prüfungsgebiet „Mathematik und Grundlagen der Mathematik“ gemäß § 57j Z 2 lit. b gewählt hat, und
+- 2. eine mündliche Teilprüfung aus dem Prüfungsgebiet „Ausdruck, Gestaltung und Bewegung“.
+(2) Das Prüfungsgebiet „Fachkolloquium…“ gemäß Abs. 1 Z 1 lit. c umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten die Pflichtgegenstände
+- 1. „Didaktik“ und „Haushalts- und Sicherheitsmanagement“ oder
+- 2. „Pädagogik (einschließlich Entwicklungspsychologie, Inklusive Pädagogik)“ und „Didaktik“.
+(3) Das Prüfungsgebiet „Ausdruck, Gestaltung und Bewegung“ gemäß Abs. 1 Z 2 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. einen mindestens vier Wochenstunden unterrichteten Pflichtgegenstand ausgenommen den Pflichtgegenstand „Instrumentalunterricht“ oder
+- 2. zwei insgesamt mindestens vier Wochenstunden unterrichtete Pflichtgegenstände.
+(4) Für die Kombination der Pflichtgegenstände gemäß Abs. 3 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu geben.
+
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40213783","since":"2019-04-03","amended_by":"BGBl. II Nr. 86/2019"} -->
 
@@ -1207,7 +1238,7 @@ finden auf abschließende Prüfungen bis zum Wirksamwerden dieser Verordnung gem
 (2) Wenn gemäß § 69 Abs. 9 Z 2 lit. b SchUG-BKV durch Verordnung des Bundesministers oder der Bundesministerin für Bildung das Wirksamwerden der §§ 33 bis 41 SchUG-BKV für einzelne Schulen für abschließende Prüfungen mit späterem Haupttermin als 2017 festgelegt wurde, ist die in Abs. 1 genannte Verordnung an den betreffenden Standorten bis zum festgelegten Zeitpunkt des Wirksamwerdens weiterhin anzuwenden.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40266163","since":"2024-11-01","amended_by":"BGBl. II Nr. 296/2024"} -->
+<!-- {"label":"§ 65","id":"NOR40267142","since":"2024-12-14","amended_by":"BGBl. II Nr. 368/2024"} -->
 
 **Inkrafttreten**
 § 65. (1) Diese Verordnung tritt
@@ -1233,6 +1264,7 @@ finden auf abschließende Prüfungen bis zum Wirksamwerden dieser Verordnung gem
 (11) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 296/2024 treten wie folgt in bzw. außer Kraft:
 - 1. Das Inhaltsverzeichnis betreffend die Überschrift des 12b. Unterabschnitts des 3. Abschnitts, das Inhaltsverzeichnis betreffend § 4, § 2 Abs. 3, § 4 samt Überschrift, § 5 Abs. 3, § 6 Abs. 2 und 4, § 7 Abs. 2, § 24e Abs. 1 Z 2, § 26 Abs. 2 sowie die Überschrift des 12b. Unterabschnitts des 3. Abschnitts treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. das Inhaltsverzeichnis betreffend § 24a, § 24d, § 25 sowie § 45g, §§ 24a, 24d, 25 sowie 45g jeweils samt Überschrift treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
+(12) Das Inhaltsverzeichnis sowie der 12d. Unterabschnitt des 3. Abschnitts in der Fassung der Verordnung BGBl. II Nr. 368/2024 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40191078","since":"2016-09-01"} -->
