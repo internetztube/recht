@@ -512,7 +512,7 @@ language_status: "official"
 § 42. Berufsberechtigte sind verpflichtet, der Behörde binnen einem Monat schriftlich sämtliche Änderungen, welche die Voraussetzungen für die öffentliche Bestellung oder die Anerkennung betreffen, zu melden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40224611","since":"2020-07-22","amended_by":"BGBl. I Nr. 66/2020"} -->
+<!-- {"label":"§ 43","id":"NOR40266343","since":"2024-12-14","amended_by":"BGBl. I Nr. 150/2024"} -->
 
 **2. Abschnitt**
 **Maßnahmen zur Verhinderung der Geldwäsche und der Terrorismusfinanzierung**
@@ -570,8 +570,12 @@ language_status: "official"
     - aa) auf börsennotierte Gesellschaften, deren Wertpapiere zum Handel auf einem geregelten Markt in einem oder mehreren Mitgliedstaaten zugelassen sind, sowie
     - bb) auf börsennotierte Gesellschaften aus Drittländern, die Offenlegungsanforderungen unterliegen, die dem Unionsrecht entsprechen oder mit diesem vergleichbar sind,
 nicht anzuwenden ist, und
-  - b) eine natürliche Person, in deren Auftrag eine Transaktion oder Tätigkeit ausgeführt wird, und
-- 19. „virtuelle Währungen“ eine digitale Darstellung eines Werts, die von keiner Zentralbank oder öffentlichen Stelle emittiert wurde oder garantiert wird und nicht zwangsläufig an eine gesetzlich festgelegte Währung angebunden ist und die nicht den gesetzlichen Status einer Währung oder von Geld besitzt, aber von natürlichen oder juristischen Personen als Tauschmittel akzeptiert wird und die auf elektronischem Wege übertragen, gespeichert und gehandelt werden kann.
+  - b) eine natürliche Person, in deren Auftrag eine Transaktion oder Tätigkeit ausgeführt wird,
+- 19. „virtuelle Währungen“ eine digitale Darstellung eines Werts, die von keiner Zentralbank oder öffentlichen Stelle emittiert wurde oder garantiert wird und nicht zwangsläufig an eine gesetzlich festgelegte Währung angebunden ist und die nicht den gesetzlichen Status einer Währung oder von Geld besitzt, aber von natürlichen oder juristischen Personen als Tauschmittel akzeptiert wird und die auf elektronischem Wege übertragen, gespeichert und gehandelt werden kann und
+- 20. „Proliferationsfinanzierung“ die Bereitstellung oder Sammlung finanzieller Mittel, gleichviel auf welche Weise, unmittelbar oder mittelbar, mit dem Vorsatz, dass sie ganz oder teilweise einer Person zugutekommen, die im Zusammenhang mit der völkerrechtswidrigen Verbreitung von Massenvernichtungswaffen einer finanziellen Sanktion des Sicherheitsrates der Vereinten Nationen unterliegt,
+- 21. „gezielte finanzielle Sanktionen“: sowohl das Einfrieren von Vermögenswerten als auch das Verbot, Gelder oder andere Vermögenswerte unmittelbar oder mittelbar zugunsten der Personen und Organisationen bereitzustellen, die in Beschlüssen des Rates auf der Grundlage von Art. 29 EUV auf der Grundlage von Art. 215 AEUV benannt wurden, und
+- 22. „gezielte finanzielle Sanktionen im Zusammenhang mit Proliferationsfinanzierung“: die unter Z 21 genannten gezielten finanziellen Sanktionen, die gemäß dem Beschluss (GASP) Nr. 849/2016 über restriktive Maßnahmen gegen die Demokratische Volksrepublik Korea und zur Aufhebung des Beschlusses 2013/183/GASP, ABl. Nr. L 141 vom 28.05.2016 S. 79, und dem Beschluss (GASP) Nr. 413/2010 über restriktive Maßnahmen gegen die Demokratische Volksrepublik Korea und zur Aufhebung des Beschlusses 2013/183/GASP, ABl. Nr. L 141 vom 28.05.2016 S. 79, sowie gemäß der Verordnung (EU) Nr. 1509/2017 über restriktive Maßnahmen gegen die Demokratische Volksrepublik Korea und zur Aufhebung der Verordnung (EG) Nr. 329/2007, ABl. Nr. L 224 vom 31.08.2017 S. 1, und der Verordnung (EU) Nr. 267/2012 über restriktive Maßnahmen gegen Iran und zur Aufhebung der Verordnung (EU) Nr. 961/2010, ABl. Nr. L 88 vom 24.03.2012 S. 1, verhängt werden.
+(3) Soweit die Bestimmungen der §§ 43 bis 52k und davon abgeleiteter Rechtsakte auf Terrorismusfinanzierung Bezug nehmen, erstreckt sich diese Bezugnahme sinngemäß auch auf die Nichtumsetzung und Umgehung gezielter finanzieller Sanktionen im Zusammenhang mit Proliferationsfinanzierung.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40224612","since":"2020-07-22","amended_by":"BGBl. I Nr. 66/2020"} -->
@@ -1032,6 +1036,11 @@ Anm. 1: Z 30 der Novelle BGBl. I Nr. 66/2020 lautet: „§ 63 Abs. 5 2. Satz wir
 <!-- {"label":"§ 67i","id":"NOR40245378","since":"2022-07-20","amended_by":"BGBl. I Nr. 113/2022"} -->
 
 § 67i. § 75 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2022 tritt mit 1. Juli 2022 in Kraft.
+
+## § 67j
+<!-- {"label":"§ 67j","id":"NOR40266344","since":"2024-12-14","amended_by":"BGBl. I Nr. 150/2024"} -->
+
+§ 67j. § 43 in der Fassung des Bundesgesetzes BGBl I Nr. 150/2024 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40245376","since":"2022-07-20","amended_by":"BGBl. I Nr. 113/2022"} -->
