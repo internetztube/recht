@@ -148,7 +148,7 @@ Die Rechtsträger haben die Daten binnen vier Wochen nach der erstmaligen Eintra
 (7) Gegen berufsmäßige Parteienvertreter oder deren Beschäftigte, die wirtschaftliche Eigentümer gemäß § 9 Abs. 4 Z 7a festgestellt, überprüft und gemeldet oder ein Compliance-Package gemäß § 9 Abs. 5a übermittelt haben, können Dritte daraus Schadenersatzansprüche nur dann erheben, wenn die berufsmäßigen Parteienvertreter oder deren Beschäftigte vorsätzlich oder krass grob fahrlässig gegen ihre Sorgfaltspflichten nach diesem Bundesgesetz verstoßen haben.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40258441","since":"2024-04-01","amended_by":"BGBl. I Nr. 179/2023"} -->
+<!-- {"label":"§ 5a","id":"NOR40266554","since":"2024-12-14","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **Übermittlung der Dokumentation über die Anwendung der Sorgfaltspflichten zur Feststellung und Überprüfung der Identität von wirtschaftlichen Eigentümern (Compliance-Package)**
 § 5a. (1) Ein berufsmäßiger Parteienvertreter kann, wenn er die wirtschaftlichen Eigentümer eines Rechtsträgers gemäß den Anforderungen dieses Bundesgesetzes festgestellt und überprüft hat, alle für die Feststellung und Überprüfung der Identität der wirtschaftlichen Eigentümer erforderlichen Informationen, Daten und Dokumente im elektronischen Wege über das Unternehmensserviceportal an die Registerbehörde übermitteln (Compliance-Package). Hiebei sind jedenfalls die folgenden Informationen, Daten und Dokumente im elektronischen Wege über das Unternehmensserviceportal an die Registerbehörde zu übermitteln:
@@ -162,7 +162,7 @@ Die Rechtsträger haben die Daten binnen vier Wochen nach der erstmaligen Eintra
   - f) bei Stiftungen und Fonds gemäß § 1 BStFG 2015 und bei aufgrund eines Landesgesetzes eingerichteten Stiftungen und Fonds die Stiftungsurkunde, Gründungserklärung oder ein vergleichbarer Nachweis;
   - g) bei Trusts und trustähnlichen Vereinbarungen die Trusturkunde, sonstige Dokumente, aus denen sich Begünstigte des Trusts ergeben, und alle weiteren Nachweise, die für die Feststellung und Überprüfung aller Begünstigten des Trusts oder der trustähnlichen Vereinbarung gemäß diesem Bundesgesetz notwendig sind;
   - h) Nachweise und Erklärungen, aufgrund derer sich allfällige, für die Stellung als wirtschaftlicher Eigentümer gemäß diesem Bundesgesetz relevante Treuhandschaften ergeben;
-  - i) sonstige Nachweise und Dokumente, die für die Feststellung und Überprüfung der wirtschaftlichen Eigentümer des Rechtsträgers erforderlich sind; solche sind insbesondere dann erforderlich, wenn relevante Stimmrechte vorliegen, die von der jeweiligen Beteiligung oder dem Anteil von Aktien abweichen oder wenn andere Kontrollverhältnisse vorliegen, die für die Feststellung und Überprüfung der wirtschaftlichen Eigentümer relevant sind und diese nicht bereits von lit. a bis g erfasst sind.
+  - i) sonstige Nachweise und Dokumente, die für die Feststellung und Überprüfung der wirtschaftlichen Eigentümer des Rechtsträgers erforderlich sind; solche sind insbesondere dann erforderlich, wenn relevante Stimmrechte vorliegen, die von der jeweiligen Beteiligung oder dem Anteil von Aktien abweichen oder wenn andere Kontrollverhältnisse vorliegen, die für die Feststellung und Überprüfung der wirtschaftlichen Eigentümer relevant sind und diese nicht bereits von lit. a bis g erfasst sind;
 - 3. für relevante inländische übergeordnete Rechtsträger sind die in Z 2 lit. a bis h genannten Dokumente zu übermitteln. Sofern Dokumente zu übermitteln sind, ist die Stammzahl des übergeordneten inländischen Rechtsträgers anzugeben. Wenn für einen übergeordneten Rechtsträger mit Sitz im Inland ein gültiges Compliance-Package im Register im Zeitpunkt der Meldung gespeichert ist, entfällt die Verpflichtung zur Übermittlung der Dokumente für diesen übergeordneten Rechtsträger gemäß dieser Ziffer, wenn die Stammzahl dieses übergeordneten Rechtsträgers und der Umstand gemeldet wird, dass auf dieses Compliance-Package verwiesen wird. In diesem Fall ist nur der Umstand, dass auf dieses Compliance-Package verwiesen wird, Bestandteil der Meldung.
 - 4. für ausländische übergeordnete Rechtsträger, die für das wirtschaftliche Eigentum am Rechtsträger relevant sind, die Angabe des Namens, der Stammzahl, der Rechtsform und des Sitzlandes sowie jene am Sitz des übergeordneten Rechtsträgers gemäß dem landesüblichen Rechtsstandard verfügbaren
   - a) Nachweise, die für die Überprüfung der Existenz einer juristischen Person im Sitzland vorgesehen sind;
@@ -400,7 +400,7 @@ vgl. BGBl. I Nr. 62/2025).
 (4) Die Bundesanstalt Statistik Österreich als Auftragsverarbeiterin der Registerbehörde hat das Unternehmensserviceportal im elektronischen Wege von dem Umstand, dass ein Vermerk gesetzt wurde und über die standardisierten Gründe sowie bei Vermerken der Registerbehörde auch über die Gründe in Schriftform zu verständigen. Der Rechtsträger ist von der Registerbehörde über das Unternehmensserviceportal über den Umstand, dass ein Vermerk gesetzt wurde unter Angabe der standardisierten Gründe und der Gründe in Schriftform zu informieren. Wenn der Rechtsträger eine neuerliche Meldung gemäß § 5 vornimmt, dann ist der Vermerk von der Bundesanstalt Statistik Österreich zu beenden. Wenn die Setzung eines Vermerkes rechtswidrig war, dann ist dieser auf Antrag von der Registerbehörde zu löschen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40254702","since":"2023-08-01","amended_by":"BGBl. I Nr. 97/2023"} -->
+<!-- {"label":"§ 14","id":"NOR40266501","since":"2024-12-14","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **Behördliche Aufsicht**
 § 14. (1) Die Registerbehörde ist der Bundesminister für Finanzen.
@@ -411,7 +411,7 @@ vgl. BGBl. I Nr. 62/2025).
 - 3. laufendes Monitoring der eingehenden Vermerke und stichprobenartige Überprüfung von jenen Rechtsträgern, die einen Vermerk nicht binnen sechs Wochen durch eine neue Meldung ersetzen,
 - 4. anlassfallbezogene Überprüfung von Meldungen und Durchführung von Analysen gemäß Abs. 2.
 (4) Die Registerbehörde kann von Rechtsträgern, und deren rechtlichen und wirtschaftlichen Eigentümern jederzeit Auskünfte über die für die Beurteilung des wirtschaftlichen Eigentums an dem betreffenden Rechtsträger und für die Einhaltung der Aufbewahrungsfrist gemäß § 3 Abs. 2 erforderlichen Sachverhalte und die Vorlage entsprechender Urkunden und anderer schriftlicher Unterlagen verlangen.
-(5) Für die Vollstreckung eines Bescheides der Registerbehörde tritt an die Stelle des in § 5 Abs. 3 VVG angeführten Betrages bei juristischen Personen der Betrag von 30 000 Euro und bei natürlichen Personen der Betrag von 15 000 Euro.
+(5) Die Registerbehörde ist zur Vollstreckung von Bescheiden gemäß Abs. 4 zuständig. Das VVG ist anzuwenden. Für die Vollstreckung tritt an die Stelle des in § 5 Abs. 3 VVG angeführten Betrages bei juristischen Personen der Betrag von 30 000 Euro und bei natürlichen Personen der Betrag von 15 000 Euro. Über Beschwerden gegen Entscheidungen der Registerbehörde gemäß dieser Bestimmung erkennt das Bundesverwaltungsgericht.
 (6) Die Verhängung von Zwangsstrafen gemäß § 16 sowie deren Einhebung, Sicherung und Einbringung obliegt dem Finanzamt Österreich.
 (7) Wenn eine betroffene Person gemäß Art. 16 oder 17 Verordnung (EU) 2016/679 eine Berichtigung oder Löschung von personenbezogenen Daten verlangt, dann hat die Registerbehörde die personenbezogenen Daten bei Vorliegen der Voraussetzungen des Art. 16 zu berichtigen und bei Vorliegen der Voraussetzungen des Art. 17 zu löschen. Es ist ein Hinweis aufzunehmen, wenn Daten gemäß Art. 16 Verordnung (EU) 2016/679 berichtigt oder gemäß Art. 17 Verordnung (EU) 2016/679 gelöscht wurden. Wenn eine betroffene Person zusätzlich eine Einschränkung der Verarbeitung gemäß Art. 18 Verordnung (EU) 2016/679 verlangt, dann hat die Registerbehörde die Einschränkung der Verarbeitung im Register anzumerken, wenn die Voraussetzungen des Art. 18 Abs. 1 Verordnung (EU) 2016/679 vorliegen. Die Einschränkung der Verarbeitung bewirkt, dass in Auszügen aus dem Register die betroffenen personenbezogenen Daten nicht angezeigt werden und auf die Einschränkung der Verarbeitung gemäß Art. 18 Verordnung (EU) 2016/679 hingewiesen wird. Die Registerbehörde hat den betroffenen Rechtsträger über eine Berichtigung, Löschung und Einschränkung der Verarbeitung zu informieren.
 (8) Die Registerbehörde hat Meldungen, Vermerke und Logdateien, die Zugriffe auf das Register aufzeichnen für zehn Jahre in elektronischer Form aufzubewahren. Logdateien, die aus technischen Gründen geführt werden, sind für die Dauer von einem Jahr aufzubewahren.
@@ -493,7 +493,7 @@ Der Bundesminister für Finanzen hat jährlich zu prüfen, ob die Summe der vere
 (Anm.: Abs. 3 und 4 mit Ablauf des 31.12.2020 außer Kraft getreten)
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40258442","since":"2023-12-31","amended_by":"BGBl. I Nr. 179/2023"} -->
+<!-- {"label":"§ 19","id":"NOR40266507","since":"2024-12-14","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **Inkrafttreten**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme der § 1 und § 2 am 15. Jänner 2018 in Kraft. § 1 und § 2 treten mit dem der Kundmachung folgenden Tag in Kraft.
@@ -515,9 +515,14 @@ Der Bundesminister für Finanzen hat jährlich zu prüfen, ob die Summe der vere
 - 8. § 2 Z 1 lit. b sublit. dd, § 6 Abs. 6a, § 9 Abs. 4 Z 7d, 7f und 7g, Abs. 9 Z 4 bis 8, § 10a Abs. 3 und 3a mit 10. Dezember 2024.
 Die Änderungen in § 5 Abs. 1 Z 2, Z 3 lit. c und d und Z 3a sind auf Meldungen anzuwenden, die nach dem 30. Juni 2024 übermittelt werden.
 (10) Die §§ 1 Abs. 2 Z 4a, 5 Abs. 5, 5a Abs. 1 Z 1 und 2 sowie 6 Abs. 2a in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2023, BGBl. I Nr. 179/2023, treten mit 1. April 2024 in Kraft.
+(11) In der Fassung des Bundesgesetzes BGBl. I Nr. 151/2024 treten in Kraft:
+- 1. Das Inhaltsverzeichnis zu den §§ 2a und 4a, § 2a samt Überschrift, § 3 Abs. 4, § 4a samt Überschrift, § 7 Abs. 1, § 9 Abs. 1 Z 16 und Abs. 2c, § 12 Abs. 1 Z 8, 12 und 13, § 14a Abs. 4 und § 17 Abs. 2a mit 1. Jänner 2025;
+- 2. § 5 Abs. 1 Z 1 Schlussteil und § 7 Abs. 2 mit 3. Juni 2025;
+- 3. § 3 Abs. 1, § 5 Abs. 1, Abs. 1 Z 3 lit. a und c, Z 3a und 3b, Abs. 3, § 5a Abs. 1 Z 2 lit. j, § 6 Abs. 1 bis 5, § 7 Abs. 3, § 9Abs. 4 Z 6a, § 10 Abs. 1 Z 1 bis 3, § 12 Abs. 3, 4 und 9, § 14 Abs. 3 Z 3, Abs. 4 und 4a, § 14a Abs. 1, § 15 Abs. 1 Z 1 und 1a, 4, 4a und 5 bis 7, Abs. 2a und 4 mit 1. Oktober 2025; § 5 Abs. 1 Z 3b ist auf Meldungen anzuwenden, die nach dem 30. September 2025 übermittelt werden;
+- 4. § 5 Abs. 1 Z 3c und § 9 Abs. 4 Z 6b und § 10 Abs. 1 Z 4 mit 1. Dezember 2025. § 5 Abs. 1 Z 3c ist auf Meldungen anzuwenden, die nach dem 30. November 2025 übermittelt werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40258443","since":"2023-12-31","amended_by":"BGBl. I Nr. 179/2023"} -->
+<!-- {"label":"§ 20","id":"NOR40266508","since":"2024-12-14","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **Verweisungen**
 § 20. (1) Soweit in diesem Bundesgesetz auf folgende Gesetze verwiesen wird, sind diese, wenn nicht Anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden:
@@ -550,7 +555,8 @@ Die Änderungen in § 5 Abs. 1 Z 2, Z 3 lit. c und d und Z 3a sind auf Meldungen
 - 27. Bundesgesetz zur Verbesserung der Sozialbetrugsbekämpfung (Sozialbetrugsbekämpfungsgesetz – SBBG), BGBl. I Nr. 113/2015,
 - 28. Bundesgesetz über Regelungen zur Erleichterung des elektronischen Verkehrs mit öffentlichen Stellen (EGovernment-Gesetz – E-GovG), BGBl. I Nr. 10/2004;
 - 29. Gesetz vom 6. März 1906 über Gesellschaften mit beschränkter Haftung (GmbH-Gesetz – GmbHG), RGBl. Nr. 58/1906,
-- 30. Bundesgesetz über die Flexible Kapitalgesellschaft (Flexible-Kapitalgesellschafts-Gesetz – FlexKapGG), BGBl. I Nr. 179/2023.
+- 30. Bundesgesetz über die Flexible Kapitalgesellschaft (Flexible-Kapitalgesellschafts-Gesetz – FlexKapGG), BGBl. I Nr. 179/2023;
+- 31. Verwaltungsvollstreckungsgesetz 1991 (VVG), BGBl. Nr. 53/1991.
 (1a) Soweit in diesem Bundesgesetz auf folgende Verordnungen verwiesen wird, sind diese, wenn nicht Anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden:
 - 1. WFA-Finanzielle-Auswirkungen-Verordnung (WFA-FinAV), BGBl. II Nr. 490/2012.
 (2) Soweit in diesem Bundesgesetz auf Richtlinien der Europäischen Union verwiesen wird, sind diese, wenn nicht Anderes angeordnet ist, in der nachfolgend genannten Fassung anzuwenden:
