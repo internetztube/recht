@@ -13,19 +13,20 @@ language_status: "official"
 # Lehrplan der Fachschule für pädagogische Assistenzberufe (einschließlich der Fachschule für Berufstätige)
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40214541","since":"2019-09-01"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40267145","since":"2024-12-14","amended_by":"BGBl. II Nr. 368/2024"} -->
 
 **Artikel 1**
-**Verordnung über den Lehrplan der Fachschule für pädagogische Assistenzberufe**
+**Verordnung über den Lehrplan der Fachschule für pädagogische Assistenzberufe (einschließlich der Fachschule für Berufstätige)**
 **Lehrplan**
-§ 1. Für die Fachschule für pädagogische Assistenzberufe wird der in der Anlage enthaltene Lehrplan erlassen.
+§ 1. Für die Fachschule für pädagogische Assistenzberufe (einschließlich der Fachschule für Berufstätige) wird der in der Anlage enthaltene Lehrplan erlassen.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40247431","since":"2022-10-05","amended_by":"BGBl. II Nr. 368/2022"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40267146","since":"2024-12-14","amended_by":"BGBl. II Nr. 368/2024"} -->
 
 **Inkrafttreten**
 § 2. (1) Diese Verordnung sowie die Anlage treten hinsichtlich der 1. Klassen mit 1. September 2019, hinsichtlich der 2. Klassen mit 1. September 2020 und hinsichtlich der 3. Klassen mit 1. September 2021 aufsteigend in Kraft.
 (2) Die Abschnitte I und VII der Anlage in der Fassung der Verordnung BGBl. II Nr. 368/2022 treten hinsichtlich der 1. und 2. Klasse mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt und hinsichtlich der 3. Klasse mit 1. September 2023 in Kraft.
+(3) Die Überschrift zu Art. 1, Art. 1 § 1, der Titel der Anlage sowie Abschnitt I., III. und VII. der Anlage in der Fassung der Verordnung BGBl. II Nr. 368/2024 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40214542","since":"2019-05-22"} -->
@@ -35,10 +36,10 @@ language_status: "official"
 Die in der Anlage in Abschnitt VI enthaltenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 138/2017, bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40247435","since":"2022-10-05","amended_by":"BGBl. II Nr. 368/2022"} -->
+<!-- {"label":"Anl. 1","id":"NOR40267147","since":"2024-12-14","amended_by":"BGBl. II Nr. 368/2024"} -->
 
 **Anlage**
-**FACHSCHULE FÜR PÄDAGOGISCHE ASSISTENZBERUFE**
+**FACHSCHULE FÜR PÄDAGOGISCHE ASSISTENZBERUFE (einschließlich der Fachschule für Berufstätige)**
 **I. STUNDENTAFEL1**
 (Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände)
 **1. Stundentafel der Fachschule für pädagogische Assistenzberufe**
@@ -75,7 +76,7 @@ Die in der Anlage in Abschnitt VI enthaltenen Lehrpläne für den Religionsunter
 | 1. | Kommunikationspraxis und Gruppendynamik | 1 | 1 | 1 | 3 | III |
 | 2. | SE Interkulturelles Projekt | 1 | 1 | 2 | III |
 | Gesamtwochenstundenzahl | 34 | 37 | 33 | 104 |
-| B. | Pflichtpraktikum 2 Wochen in den Ferien bis vor Beginn der 3. Klasse |
+| B. | Pflichtpraktikum 2 Wochen in den Ferien bis vor Beginn der Abschlussklasse |
 | C. | Freigegenstände und Unverbindliche Übungen5 |
 | C.1 | Freigegenstände |
 | Schulautonome Freigegenstände |
@@ -143,6 +144,11 @@ Die Stundentafel ist im Stammbereich der Pflichtgegenstände in fünf Cluster ge
 - 5. Soweit im Rahmen schulautonomer Lehrplanbestimmungen zusätzliche Pflichtgegenstände, Verbindliche Übungen, Freigegenstände und Unverbindliche Übungen eingeführt werden, haben die schulautonomen Lehrplanbestimmungen auch die Bildungs- und Lehraufgaben, die didaktischen Grundsätze und den Lehrstoff zu enthalten.
 - 6. Wird das Wochenstundenausmaß von Pflichtgegenständen und der Verbindlichen Übung abgeändert, sind adaptierte Bildungs- und Lehraufgaben, didaktische Grundsätze sowie der Lehrstoff schulautonom festzulegen.
 Die Summe der Wochenstunden der Pflichtgegenstände und der Verbindlichen Übung pro Jahrgang darf 37 Wochenstunden nicht überschreiten. Die Gesamtwochenstundenzahl aller Pflichtgegenstände und der Verbindlichen Übung von 104 darf nicht über- oder unterschritten werden.
+**Fachschule für pädagogische Assistenzberufe geführt als Schule für Berufstätige:**
+Gemäß § 63c des Schulorganisationsgesetzes, BGBl. Nr. 242/1962 können Fachschulen für pädagogische Assistenzberufe auch als Schulen für Berufstätige geführt werden. Fachschulen für Berufstätige sind in Semester zu gliedern und in Modulen zu organisieren. Sie haben die Aufgabe, Personen, welche die 8. Schulstufe erfolgreich abgeschlossen haben und das 17. Lebensjahr spätestens im Kalenderjahr der Aufnahme vollenden sowie eine Berufsausbildung abgeschlossen haben oder in das Berufsleben eingetreten sind, zum Bildungsziel der Fachschule für pädagogische Assistenzberufe zu führen.
+Im Falle der Führung der Fachschule als Schule für Berufstätige finden die Bestimmungen des Schulunterrichtsgesetzes für Berufstätige, Kollegs und Vorbereitungslehrgänge – SchUG-BKV, BGBl. I Nr. 33/1997, Anwendung. In diesem Fall finden die in diesem Lehrplan auf Schülerinnen und Schüler abstellenden Bestimmungen sinngemäß auch auf Studierende Anwendung. Die Gliederung der Stundentafel erfolgt in Semestern statt in Klassen.
+Wenn die Fachschule mit dem Sommersemester beginnt, kann das unbegleitete Pflichtpraktikum auch bis vor Beginn des letzten Semesters absolviert werden.
+Die Ausbildung kann unter Einbeziehung von Formen des Fernunterrichtes erfolgen, wobei das Ausmaß des Fernunterrichtes entsprechend den regionalen Gegebenheiten und fachlichen Erfordernissen festzulegen ist. Die Ausbildung mit Fernunterricht ist in einer Sozial- und in einer Individualphase so durchzuführen, dass die für den Bildungsgang erforderlichen Kenntnisse und Fertigkeiten erworben werden können und die Anzahl der Unterrichtseinheiten der Individualphase jene der Sozialphase nicht übertrifft. Die Individualphase hat grundsätzlich der selbstständigen Erarbeitung und Vertiefung des Lehrstoffes anhand der während der Sozialphase vorgestellten Materialien und Unterlagen in Form des Selbststudiums zu dienen, wobei die Studierenden fachlich und andragogisch zu betreuen sind. In hiefür geeigneten Fällen kann die Individualphase auch zur Vorbereitung der Sozialphase dienen.
 **IV. DIDAKTISCHE GRUNDSÄTZE**
 **Lehr- und Lernziele:**
 Die Bildungs- und Lehraufgaben sind die Lehr- und Lernziele, die in Beziehung zur aktuellen Bildungsstufe und zum Lehrstoff zu setzen sind. Der Lehrplan ist als Rahmen zu sehen, der es ermöglicht, Neuerungen und Veränderungen im Berufsfeld der Elementarpädagogik zu berücksichtigen und die einzelnen Lehrplaninhalte den schulspezifischen Zielsetzungen gemäß zu gewichten sowie auf regionale Besonderheiten und auf aktuelle Gegebenheiten einzugehen.
@@ -1780,7 +1786,7 @@ Reinigungs- und hauswirtschaftliche Tätigkeiten im Innen- und Außenbereich
 Für die Blockung der Praxisstunden zu einer Praxiswoche sind ausschließlich die in der Stundentafel ausgewiesenen Wochenstunden heranzuziehen.
 1. Klasse: 1 Praxiswoche
 2. Klasse: 1 Praxiswoche pro Semester
-3. Klasse: 2 Praxiswochen (entweder einzeln oder geblockt)
+Abschlussklasse: 2 Praxiswochen (entweder einzeln oder geblockt)
 Zusätzlich sind 2 Wochen Pflichtpraktikum in der unterrichtsfreien Zeit nach der 1. bis vor Beginn der 3. Klasse zu absolvieren.
 **4.4 Haushalts- und Sicherheitsmanagement**
 1. Klasse:
@@ -2787,7 +2793,7 @@ Die Schülerinnen und Schüler
 - – gewinnen aus der Zusammenschau der Unterrichts- und Praxiserfahrung eine positive Grundhaltung zum Arbeitsleben insgesamt und zum konkreten beruflichen Umfeld im Besonderen,
 - – erlangen Einsicht in soziale Beziehungen sowie in betrieblich-organisatorische Zusammenhänge.
 **Zeitlicher und sachlicher Rahmen:**
-Nach der 1. Klasse bis vor Beginn der 3. Klasse im Ausmaß von mindestens 2 Wochen, im selben zeitlichen Umfang wie eine Praxiswoche, in einer elementaren Bildungseinrichtung. Bei Besuch des schulautonomen Erweiterungsbereiches „Betreuung im Hort“ kann davon eine Woche auch in einer einschlägigen Einrichtung absolviert werden.
+Nach der 1. Klasse bis vor Beginn der Abschlussklasse im Ausmaß von mindestens 2 Wochen, im selben zeitlichen Umfang wie eine Praxiswoche, in einer elementaren Bildungseinrichtung. Bei Besuch des schulautonomen Erweiterungsbereiches „Betreuung im Hort“ kann davon eine Woche auch in einer einschlägigen Einrichtung absolviert werden.
 Es sind auch Praktika in den Semesterferien oder in anderen Ferienzeiten zulässig.
 **C. Freigegenstände und Unverbindliche Übungen**
 **Bildungs- und Lehraufgabe, didaktische Grundsätze:**
