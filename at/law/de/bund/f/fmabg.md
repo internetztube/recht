@@ -683,7 +683,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 § 27. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40264184","since":"2024-07-20","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 28","id":"NOR40267050","since":"2024-12-14","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 28. (1) Die Bestimmungen der § 2, § 12, § 13, § 15 Abs. 1 Z 1 und Abs. 2 bis 9, § 18, § 19, § 20, § 21, § 22 und § 23 dieses Bundesgesetzes samt Überschriften treten mit 1. April 2002 in Kraft.
@@ -737,6 +737,8 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (50) § 2 Abs. 3 Z 24, § 22b Abs. 1, § 22c Abs. 1 und § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2023 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (51) § 2 Abs. 1 Z 23 und Abs. 3 Z 21, § 18 Abs. 1, § 19 Abs. 1, 5 und 5f, § 22b Abs. 1, § 22c Abs. 1, § 22d Abs. 1 sowie § 26b Z 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2024 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (52) § 2 Abs. 1 bis 4, § 18 Abs. 1 sowie § 19 Abs. 1 und Abs. 5g in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 treten mit 17. Jänner 2025 in Kraft.
+(Anm.: Abs. 53 wurde nicht vergeben)
+(54) § 19 Abs. 4 erster Satz tritt mit 1. Jänner 2026 in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40020515","since":"2001-08-08"} -->
