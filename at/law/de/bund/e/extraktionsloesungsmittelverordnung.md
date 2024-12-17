@@ -54,6 +54,12 @@ zur allgemeinen Verwendung unter Einhaltung der nach redlichem Herstellerbrauch 
 - – Richtlinie 2010/59/EG vom 26. August 2010 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Extraktionslösungsmittel, die bei der Herstellung von Lebensmitteln und Lebensmittelzutaten verwendet werden, ABl. Nr. L 225 vom 27. 8. 2010, S. 10,
 - – Richtlinie (EU) 2016/1855 zur Änderung der Richtlinie 2009/32/EG zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Extraktionslösungsmittel, die bei der Herstellung von Lebensmitteln und Lebensmittelzutaten verwendet werden, ABl. Nr. L 284 vom 20.10.2016, S.19.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR40267286","since":"2024-12-17","amended_by":"BGBl. II Nr. 374/2024"} -->
+
+**Inkrafttreten**
+§ 6. § 3 Abs. 3 und § 5 sowie die Anlagen 2 bis 4 in der Fassung der Verordnung BGBl. II Nr. 374/2024 treten mit 16. Februar 2025 in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12142990","since":"1998-12-31","amended_by":"BGBl. II Nr. 465/1998"} -->
 
