@@ -49,7 +49,7 @@ Die Fischwässer des Landes werden in folgende Gebiete eingeteilt:
 (5) Die Bestätigung als Fischereischutzorgan ist auf der Jahresfischereikarte gemäß Abs. 2 Z 1 digital zu vermerken.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40024475","since":"2022-02-02"} -->
+<!-- {"label":"§ 4","id":"LBG40027445","since":"2024-12-18","amended_by":"LGBl. Nr. 94/2024"} -->
 
 **§ 4**
 **Schonvorschriften, Brittelmaße**
@@ -74,7 +74,7 @@ Die Fischwässer des Landes werden in folgende Gebiete eingeteilt:
 | 17. | Güster | 1.5. - 31.5. | - |
 | 18. | Hasel | 16.3. - 31.5. | - |
 | 19. | Hecht | 1.2. - 30.4. | 50 |
-| 20. | Huchen | 1.3. - 30.6. | 75 |
+| 20. | Huchen | ganzjährig | - |
 | 21. | Hundsfisch | ganzjährig | - |
 | 22. | Karausche | 1.5. - 31.5. | - |
 | 23. | Karpfen | 15.5. - 30.6. | 35 |
@@ -92,7 +92,7 @@ Die Fischwässer des Landes werden in folgende Gebiete eingeteilt:
 | 35. | Rotauge | 1.4. - 31.5. | - |
 | 36. | Rotfeder | 1.4. - 31.5. | - |
 | 37. | Rußnase, Zährte | 16.4. - 30.6. | 30 |
-| 38. | Schied, Rapfen | 1.3. - 31.5. | 40 |
+| 38. | Schied, Rapfen | ganzjährig | - |
 | 39. | Schlammpeitzger | ganzjährig | - |
 | 40. | Schleie | 1.5. - 30.6. | 25 |
 | 41. | Schmerle | 1.3. - 31.5. | - |
@@ -109,7 +109,7 @@ Die Fischwässer des Landes werden in folgende Gebiete eingeteilt:
 | 52. | Wels | 15.5. – 15.6. | 60 |
 | 53. | Wolgazander | 1.4. - 31.5. | 35 |
 | 54. | Zander | 1.4. - 31.5. | 35 |
-| 55. | Zingel | 1.3. - 30.6. | 25 |
+| 55. | Zingel | ganzjährig | - |
 | 56. | Zobel | ganzjährig | - |
 | 57. | Zope | ganzjährig | - |
 | Flusskrebse | Schonzeit | Brittelmaß [cm] |
@@ -131,12 +131,13 @@ Die Fischwässer des Landes werden in folgende Gebiete eingeteilt:
 (2) Im Neusiedlersee ist jeder Fischfang mit Stell- und Zugnetzen vom 16. Februar bis 31. Mai untersagt. In diesem Gewässer wird die Schonzeit für Hechte für die Zeit vom 1. Februar bis 31. März und für Karpfen für die Zeit vom 1. bis 31. Mai festgesetzt. Ablaichende Fische dürfen auch außerhalb der Schonzeit nur für Zwecke der Laichentnahme und für wissenschaftliche Untersuchungen gefangen werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40025358","since":"2023-02-15","amended_by":"LGBl. Nr. 13/2023"} -->
+<!-- {"label":"§ 5","id":"LBG40027446","since":"2024-12-18","amended_by":"LGBl. Nr. 94/2024"} -->
 
 **§ 5**
 **Inkrafttreten, Außerkrafttreten**
 (1) Diese Verordnung sowie die Anlagen 1 bis 6 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt die 2. Fischereiverordnung, LGBl. Nr. 9/1953, in der Fassung der Verordnung LGBl. Nr. 26/1973, außer Kraft.
 (2) § 3 sowie die Anlagen 5 und 5a in der Fassung der Verordnung LGBl. Nr. 13/2023 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt Anlage 3.
+(3) § 4 Abs. 1 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40024478","since":"2022-02-02"} -->
