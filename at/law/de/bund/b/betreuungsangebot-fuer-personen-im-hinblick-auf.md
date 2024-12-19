@@ -13,7 +13,7 @@ language_status: "official"
 # Betreuungsangebot für Personen im Hinblick auf Suchtgiftmissbrauch
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40255642","since":"2023-09-14","amended_by":"BGBl. II Nr. 267/2023"} -->
+<!-- {"label":"Art. 1","id":"NOR40267327","since":"2024-12-19","amended_by":"BGBl. II Nr. 380/2024"} -->
 
 - 1. im Burgenland:
 | Ambulantes Betreuungsangebot |
@@ -56,6 +56,10 @@ language_status: "official"
 | Jakob-Ghon-Allee 4 |
 | 9500 Villach |
 | AVS – Arbeitsvereinigung der Sozialhilfe Kärntens |
+| Drogenberatungsstelle St. Veit an der Glan |
+| Villacher Straße 8 |
+| 9300 St. Veit an der Glan |
+| AVS – Arbeitsvereinigung der Sozialhilfe Kärntens |
 | Drogenberatungsstelle Völkermarkt |
 | Herzog-Bernhard-Platz 6 |
 | 9100 Völkermarkt |
@@ -63,14 +67,6 @@ language_status: "official"
 | Drogenberatungsstelle Wolfsberg |
 | Hermann-Fischer-Straße 1 |
 | 9400 Wolfsberg |
-| AVS – Arbeitsvereinigung der Sozialhilfe Kärntens |
-| Psychosozialer Dienst |
-| Personalstraße 2 |
-| 9300 St. Veit/Glan |
-| AVS – Arbeitsvereinigung der Sozialhilfe Kärntens |
-| Psychosoziales Beratungszentrum |
-| Fischlstraße 40 |
-| 9024 Klagenfurt am Wörthersee |
 | AVS – Arbeitsvereinigung der Sozialhilfe Kärntens |
 | Roots Drogenberatungsstelle Feldkirchen |
 | 10.-Oktoberstraße 17/3/3, 4 |
@@ -178,7 +174,7 @@ language_status: "official"
 | Landstraße 29 |
 | 3910 Zwettl |
 | Stationäres Betreuungsangebot |
-| Anton-Proksch-Institut Therapiestation Mödling |
+| Anton-Proksch-Institut Rehabilitation am Husarentempel |
 | Husarentempelgasse 3 |
 | 2340 Mödling |
 | Landesklinikum Mauer |
@@ -305,15 +301,15 @@ language_status: "official"
 | 8071 Hausmannstätten |
 | Hilfswerk Steiermark GmbH |
 | Drogenberatungsstelle |
-| Psychosoziale Dienste Radkersburg |
-| Hauptplatz 22 |
-| 8490 Bad Radkersburg |
+| Psychosoziale Dienste Mureck |
+| Griesplatz 1 |
+| 8480 Mureck |
 | I.K.A. „Papiermühlgasse“ |
 | Interdisziplinäre Kontakt- und Anlaufstelle |
 | Medizinische und psychosoziale Suchtkrankenversorgung |
 | Papiermühlgasse 28 |
 | 8020 Graz |
-| LKH Graz Süd-West, Standort Süd |
+| LKH Graz II, Standort Süd |
 | Zentrum für Suchtmedizin |
 | Substitutionsambulanz |
 | Wagner Jauregg – Platz 13 |
@@ -342,8 +338,8 @@ language_status: "official"
 | Krottendorfergasse 1 |
 | 8700 Leoben |
 | Verein Grüner Kreis – Ambulantes Beratungs- und Betreuungszentrum Graz |
-| Sterngasse 12 |
-| 8020 Graz |
+| Herrengasse 28 (Zugang Frauengasse 7) |
+| 8010 Graz |
 | Stationäres Betreuungsangebot |
 | Therapiestation für Drogenkranke „Walkabout“ |
 | des Krankenhauses der Barmherzigen Brüder Graz |
@@ -410,14 +406,14 @@ language_status: "official"
 | Färbergasse 17 |
 | 6850 Dornbirn |
 | Stationäres Betreuungsangebot |
+| Krankenhaus Maria Ebene |
+| Langzeitstation für multiplen Substanzgebrauch |
+| Maria Ebene 17 |
+| 6820 Frastanz |
 | Therapiestation Carina |
 | der Stiftung Maria Ebene |
 | Pater-Grimm-Weg 12 |
 | 6807 Feldkirch-Tisis |
-| Therapiestation Lukasfeld |
-| der Stiftung Maria Ebene |
-| Herrengasse 41 |
-| 6812 Meiningen |
 - 9. in Wien:
 | Ambulantes Betreuungsangebot |
 | Allgemeines Krankenhaus der Stadt Wien - |
@@ -429,19 +425,19 @@ language_status: "official"
 | Ambulatorium der Sucht- und Drogenkoordination Wien |
 | Modecenterstraße 14/Block A/3. OG |
 | 1030 Wien |
-| Dialog |
+| Dialog gGmbH |
 | Individuelle Suchthilfe Gudrunstraße |
 | Gudrunstraße 184/3 |
 | 1100 Wien |
-| Dialog |
+| Dialog gGmbH |
 | Individuelle Suchthilfe Modecenterstraße |
 | Modecenterstraße 14/Block A/4. Stock |
 | 1030 Wien |
-| Dialog |
+| Dialog gGmbH |
 | Individuelle Suchthilfe Nord |
 | Puchgasse 1 |
 | 1220 Wien |
-| Dialog |
+| Dialog gGmbH |
 | Sucht und Beschäftigung |
 | Modecenterstraße 14/Block A/4. Stock |
 | 1030 Wien |
@@ -475,13 +471,14 @@ language_status: "official"
 | Simmeringer Hauptstraße 101 – 103 |
 | 1110 Wien |
 | Stationäres Betreuungsangebot |
-| Anton-Proksch-Institut Klinikum |
-| Abteilung D – Behandlungsabteilung für Konsument:innen illegaler Substanzen |
+| Anton-Proksch-Institut |
+| Abteilung 3 – Station 32 – Drogenstation |
 | Gräfin Zichy-Straße 6 |
 | 1230 Wien |
-| Drogeninstitut des Sozialmedizinischen Zentrums |
-| Baumgartner Höhe – Otto Wagner Spital mit Pflegezentrum |
-| Baumgartner Höhe 1 |
+| Standort Penzing der Klinik Ottakring |
+| Zentrum für Suchtkranke |
+| Entzugsstation, Pavillon Wienerwald, 1. OG |
+| Sanatoriumstraße 2 |
 | 1140 Wien |
 | SHH Schweizer Haus Hadersdorf |
 | Evangelisches Haus Hadersdorf – WOBES |
