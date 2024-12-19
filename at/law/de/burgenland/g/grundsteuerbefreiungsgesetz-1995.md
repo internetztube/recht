@@ -13,29 +13,29 @@ language_status: "official"
 # Grundsteuerbefreiungsgesetz 1995
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40021060","since":"2019-07-05","amended_by":"LGBl. Nr. 46/2019"} -->
+<!-- {"label":"§ 1","id":"LBG40027468","since":"2024-12-19","amended_by":"LGBl. Nr. 99/2024"} -->
 
 **§ 1**
 **Gegenstand der Befreiung**
 (1) Für Neubauten von Eigenheimen, Wohnungen und Wohnheimen sowie für Aufbauten bestehender Bauten, wenn hiedurch eine neue Wohnung geschaffen wird, für die eine Zusicherung der Förderung nach den Bestimmungen des Wohnbauförderungsgesetzes 1968, BGBl. Nr. 280/1967, in der Fassung des Bundesgesetzes BGBl. Nr. 800/1993, des Wohnbauförderungsgesetzes 1984 - WFG 1984, BGBl. Nr. 482/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001, des Bgld. Wohnbauförderungsgesetzes 1991 - BWFG 1991, LGBl. Nr. 53/1991, in der Fassung des Gesetzes LGBl. Nr. 55/2004, des Burgenländischen Wohnbauförderungsgesetzes 2005 - Bgld. WFG 2005, LGBl. Nr. 1/2005, in der Fassung des Gesetzes LGBl. Nr. 38/2015, oder des Burgenländischen Wohnbauförderungsgesetzes 2018 - Bgld. WFG 2018, LGBl. Nr. 60/2018, erteilt wurde, wird eine zeitliche Befreiung von der Grundsteuer gewährt.
-(2) Für Neubauten von Eigenheimen, Wohnungen und Wohnheimen sowie für Aufbauten bestehender Bauten, wenn hiedurch eine neue Wohnung geschaffen wird, die ohne Inanspruchnahme von Fördermitteln errichtet wurden, wird die zeitliche Befreiung von der Grundsteuer gewährt, wenn die Voraussetzungen für die Förderung nach den im Abs. 1 angeführten Gesetzen gegeben sind. Das Vorliegen der Voraussetzungen der Förderbarkeit hat die Landesregierung über Antrag festzustellen.
+(2) Für Neubauten von Eigenheimen, Wohnungen und Wohnheimen sowie für Aufbauten bestehender Bauten, wenn hiedurch eine neue Wohnung geschaffen wird, die ohne Inanspruchnahme von Fördermitteln errichtet wurden, wird die zeitliche Befreiung von der Grundsteuer gewährt, wenn bei Beantragung der Förderung eine Zusicherung der Förderung nach dem Burgenländischen Wohnbauförderungsgesetz 2018 - Bgld. WFG 2018, LGBl. Nr. 60/2018, zu erteilen gewesen wäre. Das Vorliegen der Voraussetzungen der Förderbarkeit hat die Landesregierung über Antrag festzustellen, wobei ein solcher Antrag binnen 24 Monaten ab Erteilung der Baufreigabe bzw. Baubewilligung einzubringen ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40021061","since":"2019-07-05","amended_by":"LGBl. Nr. 46/2019"} -->
+<!-- {"label":"§ 2","id":"LBG40027469","since":"2024-12-19","amended_by":"LGBl. Nr. 99/2024"} -->
 
 **§ 2**
 **Befreiungszeitraum**
 (1) Die Grundsteuerbefreiung wird auf die Dauer von 15 Jahren gewährt.
-(2) Der Befreiungszeitraum beginnt mit dem Kalenderjahr, mit dem der Einheitswert- und Grundsteuermeßbescheid für die gemäß § 53 Bewertungsgesetz 1955 - BewG 1955, BGBl. Nr. 148/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2016, abgeschlossene begünstigte Bauführung wirksam wird.
+(2) Der Befreiungszeitraum beginnt mit dem Kalenderjahr, mit dem der Einheitswert- und Grundsteuermessbescheid für die gemäß § 53 Bewertungsgesetz 1955 - BewG 1955, BGBl. Nr. 148/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2024, abgeschlossene begünstigte Bauführung wirksam wird.
 (3) Wird der Antrag auf Grundsteuerbefreiung nicht fristgerecht eingebracht (§ 3 Abs. 2), so kann die Steuerbefreiung nur mit Wirksamkeit von dem auf die Einbringung des Antrages nächstfolgenden 1. Jänner für die restliche Dauer des Befreiungszeitraumes gemäß Abs.1 und 2 gewährt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40009951","since":"2010-01-01","amended_by":"LGBl. Nr. 10/2010"} -->
+<!-- {"label":"§ 3","id":"LBG40027470","since":"2024-12-19","amended_by":"LGBl. Nr. 99/2024"} -->
 
 **§ 3**
 **Verfahren**
 (1) Die Grundsteuerbefreiung wird auf schriftlichen Antrag gewährt.
-(2) Der Antrag auf Grundsteuerbefreiung ist innerhalb von sechs Monaten ab Datum der Ausstellung des Einheitswert- und Grundsteuermeßbescheides (§ 2 Abs. 2) bei der Gemeinde einzubringen.
+(2) Der Antrag auf Grundsteuerbefreiung ist innerhalb von sechs Monaten ab Datum der Ausstellung des Einheitswert- und Grundsteuermessbescheides (§ 2 Abs. 2) bei der Gemeinde einzubringen.
 (3) Dem Antrag gemäß Abs. 1 sind anzuschließen:
 - 1. im Falle der Zusicherung der Förderung gemäß § 1 Abs. 1 die Zweitschrift der Erklärung zur Feststellung des Einheitswertes (§ 80 Bewertungsgesetz 1955) und die Zusicherung der Wohnbauförderung;
 - 2. im Falle der beantragten Feststellung des Vorliegens der Voraussetzungen der Förderbarkeit nach § 1 Abs. 2 die Zweitschrift der Erklärung zur Feststellung des Einheitswerts (§ 80 Bewertungsgesetz 1955) und die Feststellung der Landesregierung über das Vorliegen der Voraussetzung der Förderbarkeit.
@@ -66,17 +66,17 @@ language_status: "official"
 Die Entscheidung über die Grundsteuerbefreiung fällt in den eigenen Wirkungsbereich der Gemeinde. Die örtliche Zuständigkeit richtet sich nach der Lage des Steuergegenstandes.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12005314","since":"1996-01-01"} -->
+<!-- {"label":"§ 7","id":"LBG40027471","since":"2024-12-19","amended_by":"LGBl. Nr. 99/2024"} -->
 
 **§ 7**
 **Übergangsbestimmungen**
-(1) Für Neubauten und Aufbauten gemäß § 1, für die der Einheitswert- und Grundsteuermeßbescheid vor dem 1. Jänner 1996 wirksam wurde, kann die Grundsteuerbefreiung nur mit Wirksamkeit von dem auf die Einbringung des Antrages nächstfolgenden 1. Jänner für die restliche Dauer des Befreiungszeitraumes gemäß § 2 Abs. 1 und 2 gewährt werden.
+(1) Für Neubauten und Aufbauten gemäß § 1, für die der Einheitswert- und Grundsteuermessbescheid vor dem 1. Jänner 1996 wirksam wurde, kann die Grundsteuerbefreiung nur mit Wirksamkeit von dem auf die Einbringung des Antrages nächstfolgenden 1. Jänner für die restliche Dauer des Befreiungszeitraumes gemäß § 2 Abs. 1 und 2 gewährt werden.
 (2) Die im Zeitpunkt des Inkrafttretens dieses Gesetzes anhängigen Grundsteuerbefreiungsverfahren sind nach den bisher geltenden Bestimmungen zu Ende zu führen, sofern dieses Gesetz hinsichtlich des Gegenstandes der Befreiung für den Steuerschuldner nicht günstigere Regelungen enthält.
 (3) Die nach den bisher geltenden Bestimmungen erteilten rechtskräftigen Grundsteuerbefreiungen bleiben unberührt, sofern nicht das Ausmaß der Befreiung gemäß § 4 Abs. 3 neu festzusetzen ist.
 (4) Werden Baulichkeiten, die nach dem Grundsteuerbefreiungsgesetz 1952, LBGl. Nr. 6/1953 in der Fassung der Gesetze LGBl. Nr. 8/1955, 12/1967, 19/1969, 4/1980 und der Kundmachung LGBl Nr. 48/1969, befreit sind, ihrer Zweckbestimmung als Wohnraum entzogen, so erlischt die Grundsteuerbefreiung mit Ablauf des Kalenderjahres der Entziehung.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40021062","since":"2019-07-05","amended_by":"LGBl. Nr. 46/2019"} -->
+<!-- {"label":"§ 8","id":"LBG40027472","since":"2024-12-19","amended_by":"LGBl. Nr. 99/2024"} -->
 
 **§ 8**
 **Inkrafttreten**
@@ -87,3 +87,4 @@ Die Entscheidung über die Grundsteuerbefreiung fällt in den eigenen Wirkungsbe
 (3) Die Bestimmungen des Gesetzes LGBl. Nr. 21/2007 treten mit 1. Jänner 2007 in Kraft.
 (4) Die Änderung des § 3 Abs. 4, in der Fassung des Gesetzes LGBl. Nr. 10/2010, tritt mit 1. Jänner 2010 in Kraft.
 (5) § 1 Abs. 1 und § 2 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 46/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(6) § 1 Abs. 2, § 2 Abs. 2, § 3 Abs. 2 und § 7 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 99/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
