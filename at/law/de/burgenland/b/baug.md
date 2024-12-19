@@ -304,7 +304,7 @@ Im Bauverfahren werden folgende Arten von Bauvorhaben unterschieden:
 - 14. Vorhaben, die in Entsprechung eines behördlichen Auftrages ausgeführt werden und die Immissionen bei den Nachbarn nicht nachteilig beeinflussen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40020735","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
+<!-- {"label":"§ 17","id":"LBG40027450","since":"2024-12-19","amended_by":"LGBl. Nr. 97/2024"} -->
 
 **§ 17**
 **Bewilligungsverfahren**
@@ -322,6 +322,22 @@ Ein Energieausweis ist in folgenden Fällen nicht erforderlich:
 Die Aussteller von Energieausweisen haben die Energieausweise gemäß den Bestimmungen des Bundesgesetzes über das Gebäude- und Wohnungsregister (GWR-Gesetz), BGBl. I Nr. 9/2004, in der Fassung BGBl. I Nr. 125/2009, in der Energieausweisdatenbank zu registrieren.
 (2a) Diese Dokumente können, soweit technisch möglich, zusätzlich auch elektronisch eingebracht werden. Die Vorlage von Urkunden entfällt, wenn die zu beweisenden Tatsachen und Rechtsverhältnisse durch Einsicht in die der Baubehörde zur Verfügung stehenden Register festgestellt werden können.
 (3) Die Baupläne und Baubeschreibungen sind von einem befugten Planverfasser zu erstellen und vom Bauwerber und vom Planverfasser zu unterfertigen. Letzterer bestätigt mit seiner Unterschrift auch, daß durch das Bauvorhaben baupolizeiliche Interessen (§ 3) nicht verletzt werden.
+(3a) Die Bauwerberin oder der Bauwerber kann den Einreichunterlagen gemäß § 17 Abs. 2 die allgemeine Bestätigung einer Ziviltechnikerin oder eines Ziviltechnikers anschließen, dass sie unter Einhaltung der öffentlich-rechtlichen Bauvorschriften verfasst sind. Die Ziviltechnikerin oder der Ziviltechniker müssen von der Bauwerberin oder dem Bauwerber und von der Planverfasserin oder vom Planverfasser verschieden sein und dürfen zu diesen Personen in keinem Dienst- oder Organschaftsverhältnis stehen. Die Bestätigung muss im Rahmen der Befugnis der Ziviltechnikerin oder des Ziviltechnikers abgegeben und nach den für die Berufsausübung maßgeblichen Vorschriften gefertigt werden.
+Für folgende Gesichtspunkte können von der Bauwerberin oder dem Bauwerber jeweils auch besondere Bestätigungen durch andere Ziviltechnikerinnen und Ziviltechniker angeschlossen werden, wobei sich die allgemeine Bestätigung auf all jene bautechnischen Anforderungen erstreckt, die von der besonderen Bestätigung nicht erfasst sind:
+- – Mechanische Festigkeit und Standsicherheit,
+- – Brandschutz,
+- – Hygiene, Gesundheit und Umweltschutz,
+- – Nutzungssicherheit und Barrierefreiheit,
+- – Schallschutz,
+- – Energieeinsparung und Wärmeschutz.
+Für die Erstellung der besonderen Bestätigung gelten die selben Vorschriften wie für die Erstellung der allgemeinen Bestätigung.
+Ausgenommen sind Vorhaben, die in den Anwendungsbereich der Richtlinie 2012/18/EU zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG, ABl. Nr. L 197 vom 24.07.2012 S. 1, fallen.
+(3b) Für vollständig vorgelegte und schlüssige Unterlagen im Sinne der Abs. 2, 3 und 3a gilt die widerlegbare Vermutung der inhaltlichen Richtigkeit. Die Baubehörde hat auf deren Grundlage zu überprüfen, ob die durch dieses Gesetz eingeräumten öffentlichrechtlichen Nachbarrechte (§ 21 Abs. 4) gewahrt werden und das Bauvorhaben nach § 3 zulässig ist. Die Baubehörde ist berechtigt, die vorgelegten Unterlagen in jeder Hinsicht zu überprüfen.
+(3c) Auf Grund der vollständig vorgelegten Unterlagen im Sinne des Abs. 3a hat die Behörde insbesondere zu prüfen:
+- 1. die Übereinstimmung des Bauvorhabens mit dem Flächenwidmungsplan, dem Bebauungsplan/Teilbebauungsplan und den Bebauungsrichtlinien,
+- 2. die Einhaltung der Bebauungsweisen;
+- 3. die Einhaltung des Ort- und Landschaftsbildes und
+- 4. die Einhaltung der notwendigen Infrastruktur.
 (4) Ergibt die Prüfung des Bauvorhabens, dass
 - 1. die Baupläne und Baubeschreibungen von einem Ziviltechniker oder befugten Planverfasser erstellt und unterfertigt sind,
 - 2. die Zustimmungserklärungen der Eigentümer jener Grundstücke, die von den Fronten des Baues weniger als 15 m entfernt sind, vorliegen,
@@ -548,7 +564,7 @@ Eine Nichtigerklärung ist nur zulässig:
 (6) Die Strafgelder fließen der Gemeinde zu, in der die Übertretung begangen wurde.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40026710","since":"2024-07-04","amended_by":"LGBl. Nr. 42/2024"} -->
+<!-- {"label":"§ 35","id":"LBG40027451","since":"2024-12-19","amended_by":"LGBl. Nr. 97/2024"} -->
 
 **§ 35**
 **Inkrafttreten und Übergangsbestimmungen**
@@ -570,6 +586,7 @@ Eine Nichtigerklärung ist nur zulässig:
 (13) § 1 Abs. 2 in der Fassung des Gesetzes, LGBl. Nr. 42/2022, treten mit dem der Kundmachung folgenden Tag in Kraft.
 (14) Das Inhaltsverzeichnis, § 2 Abs. 11 Z 1, § 18a und § 36 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 11/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (15) § 1 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 42/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(15) § 17 Abs. 3a bis c in der Fassung des Gesetzes LGBl. Nr. 97/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 36
 <!-- {"label":"§ 36","id":"LBG40026225","since":"2024-03-01","amended_by":"LGBl. Nr. 11/2024"} -->
