@@ -51,17 +51,19 @@ Es wird festgestellt, dass Abweichungen gemäß § 95 Abs. 2 Bgld. BSchG 2001 vo
 Soweit nach anderen Bedienstetenschutz-Vorschriften eine Sicherheits- und Gesundheitsschutzkennzeichnung erforderlich ist, muss der Dienstgeber dafür sorgen, dass diese Kennzeichnung nach den in § 2 bezeichneten Bestimmungen entsprechend gestaltet ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40018146","since":"2016-08-04"} -->
+<!-- {"label":"§ 5","id":"LBG40027513","since":"2024-12-20","amended_by":"LGBl. Nr. 106/2024"} -->
 
 **§ 5**
 **Umsetzungshinweise**
 Durch diese Verordnung werden folgende Rechtsakte der Europäischen Union umgesetzt:
 - 1. Richtlinie 92/58/EWG über Mindestvorschriften für die Sicherheits- und/oder Gesundheitsschutzkennzeichnung am Arbeitsplatz (Neunte Einzelrichtlinie im Sinne von Artikel 16 Absatz 1 der Richtlinie 89/391/EWG), ABl. Nr. L 245 vom 26.08.1992 S. 23, in der Fassung der Richtlinie 2014/27/EU, ABl. Nr. L 65 vom 05.03.2014 S. 1,
-- 2. Richtlinie 2014/27/EU zur Änderung der Richtlinien 92/58/EWG, 92/85/EWG, 94/33/EG und 98/24/EG des Rates sowie der Richtlinie 2004/37/EG des Europäischen Parlaments und des Rates zwecks ihrer Anpassung an die Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 65 vom 05.03.2014 S. 1.
+- 2. Richtlinie 2014/27/EU zur Änderung der Richtlinien 92/58/EWG, 92/85/EWG, 94/33/EG und 98/24/EG des Rates sowie der Richtlinie 2004/37/EG des Europäischen Parlaments und des Rates zwecks ihrer Anpassung an die Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 65 vom 05.03.2014 S. 1,
+- 3. Richtlinie 2022/431/EU zur Änderung der Richtlinie 2004/37/EG über den Schutz der Arbeitnehmer gegen Gefährdung durch Karzinogene oder Mutagene bei der Arbeit, ABl. Nr. L 88 vom 16.03.2022 S. 1.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40018147","since":"2016-08-04"} -->
+<!-- {"label":"§ 6","id":"LBG40027514","since":"2024-12-20","amended_by":"LGBl. Nr. 106/2024"} -->
 
 **§ 6**
 **Inkrafttreten**
-Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(2) § 5 in der Fassung der Verordnung LGBl. Nr. 106/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.

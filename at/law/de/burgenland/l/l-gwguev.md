@@ -19,12 +19,23 @@ language_status: "official"
 **Anwendungsbereich**
 Diese Verordnung gilt für den Anwendungsbereich des Burgenländischen Bedienstetenschutzgesetzes 2001 (Bgld. BSchG 2001).
 
+## § 1a
+<!-- {"label":"§ 1a","id":"LBG40027515","since":"2024-12-20","amended_by":"LGBl. Nr. 106/2024"} -->
+
+**§ 1a**
+**Anwendung von Bestimmungen der Verordnung über die Gesundheitsüberwachung am Arbeitsplatz**
+(1) Auf die Durchführung von Eignungs- und Folgeuntersuchungen, bei Untersuchungen der Hörfähigkeit und bei sonstigen besonderen Untersuchungen finden die §§ 2 und 3 und die darauf Bezug habenden Teile der Anlagen 1 und 2 der Verordnung über die Gesundheitsüberwachung am Arbeitsplatz 2024 (VGÜ), BGBl. II Nr. 27/1997, in der Fassung der Verordnung BGBl. II Nr. 330/2024, festgelegten Untersuchungsrichtlinien Anwendung, mit der Maßgabe, dass
+- 1. an die Stelle des Wortes „Arbeitnehmer/innen“ und der Wortfolge „Arbeitnehmerinnen und Arbeitnehmer“ jeweils das Wort „Bedienstete“ in der jeweils grammatikalisch richtigen Form und an die Stelle der Worte „am Schichtende“ jeweils die Wortfolge „am Ende der Regeldienstzeit“ treten,
+- 2. in den §§ 2, 3 und 5 VGÜ die Überschriften entfallen,
+- 3. in § 2 Abs. 1 Z 13, § 2 Abs. 2 bis 4 VGÜ an die Stelle der Verweisung auf die §§ 4 und 41 ArbeitnehmerInnenschutzgesetz - ASchG jeweils die Verweisung auf die sinngemäß entsprechenden Bestimmungen der §§ 11 und 39 Abs. 1 und 2 Bgld. BSchG 2001 tritt.
+- (2) § 6 Abs. 7a und 7c VGÜ sind von der Anwendung ausgenommen.
+
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40023912","since":"2021-09-15","amended_by":"LGBl. Nr. 64/2021"} -->
+<!-- {"label":"§ 2","id":"LBG40027510","since":"2024-12-20","amended_by":"LGBl. Nr. 106/2024"} -->
 
 **§ 2**
 **Anwendung von Bestimmungen der GKV**
-(1) Die Bestimmungen des § 1 Abs. 2 bis 6, der Abschnitte 1 bis 5, des § 33 Abs. 1 bis 3, des § 34 Abs. 12 sowie der Anhänge I, III, V und VI der Verordnung über Grenzwerte für Arbeitsstoffe sowie über krebserzeugende und fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe (Grenzwerteverordnung 2021 - GKV), BGBl. II Nr. 253/2001, in der Fassung der Verordnung BGBl. II Nr. 156/2021, sind in den Dienststellen des Landes, der Gemeinden und der Gemeindeverbände mit der Maßgabe anzuwenden, dass
+(1) Die Bestimmungen des § 1 Abs. 2 bis 6, der Abschnitte 1 bis 5a, des § 40 Abs. 1 bis 3, des § 41 Abs. 12 sowie der Anhänge I, III, V und VI der Verordnung über Grenzwerte für Arbeitsstoffe sowie über gefährliche Arbeitsstoffe (Grenzwerteverordnung 2024 - GKV), BGBl. II Nr. 253/2001, in der Fassung der Verordnung BGBl. II Nr. 330/2024, sind in den Dienststellen des Landes, der Gemeinden und der Gemeindeverbände mit der Maßgabe anzuwenden, dass
 - 1. an die Stelle der Begriffe „Arbeitnehmerin“ oder „Arbeitnehmer/innen“ der Begriff „Bedienstete“ sowie an die Stelle der Begriffe „Arbeitnehmer“ der Begriff „Bediensteter“,
 - 2. an die Stelle der Begriffe „Arbeitgeber“, „Arbeitgeberin“, „ArbeitgeberInnen“ oder „Arbeitgeber/innen“ der Begriff „Dienstgeber“, und
 - 3. an die Stelle des in der jeweils angebrachten grammatikalischen Form verwendeten Begriffs „zuständiges Arbeitsinspektorat“ hinsichtlich der Dienststellen des Landes der Begriff „Bedienstetenschutzkommission“ und hinsichtlich der Dienststellen der Gemeinden und Gemeindeverbände der Begriff „Gemeinderat im Wege des Bürgermeisters (der Verbandsversammlung, dem Gemeindeverbandsausschuss im Wege des Obmannes des Gemeindeverbandes)“
@@ -43,6 +54,7 @@ in der jeweils grammatikalisch entsprechenden Form tritt.
 | § 11 Z 2 | § 42 Abs. 5 und 7 | § 40 Abs. 5 und 7 |
 | § 43 Abs. 1 | § 41 Abs. 1 |
 | § 44 Abs. 4 | § 42 Abs. 4 |
+| § 11a | § 45 Abs. 7 | § 41 Abs. 2 Z 1 |
 | § 13 | § 42 Abs. 5 | § 40 Abs. 5 |
 | § 43 | § 41 |
 | § 45 Abs. 5 | § 43 Abs. 5 |
@@ -69,7 +81,7 @@ in der jeweils grammatikalisch entsprechenden Form tritt.
 (6) Verweise auf die GKV beziehen sich auf die in Abs. 1 angeführte Fassung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40023913","since":"2021-09-15","amended_by":"LGBl. Nr. 64/2021"} -->
+<!-- {"label":"§ 3","id":"LBG40027511","since":"2024-12-20","amended_by":"LGBl. Nr. 106/2024"} -->
 
 **§ 3**
 **Umsetzungshinweise**
@@ -86,10 +98,11 @@ Durch diese Verordnung werden folgende Rechtsakte der Europäischen Union umgese
 - 10. Richtlinie 2017/2398/EU zur Änderung der Richtlinie 2004/37/EG über den Schutz der Arbeitnehmer gegen Gefährdung durch Karzinogene oder Mutagene bei der Arbeit, ABl. Nr. L 345 vom 27.12.2017 S. 87;
 - 11. Richtlinie 2019/130/EU zur Änderung der Richtlinie 2004/37/EG über den Schutz der Arbeitnehmer gegen Gefährdung durch Karzinogene oder Mutagene bei der Arbeit, ABl. Nr. L 30 vom 31.01.2019 S. 112;
 - 12. Richtlinie 2019/983/EU zur Änderung der Richtlinie 2004/37/EG über den Schutz der Arbeitnehmer gegen Gefährdung durch Karzinogene oder Mutagene bei der Arbeit, ABl. Nr. L 164 vom 20.06.2019 S. 123;
-- 13. Richtlinie 2019/1831/EU zur Festlegung einer fünften Liste von Arbeitsplatz-Richtgrenzwerten in Durchführung der Richtlinie 98/24/EG des Rates und zur Änderung der Richtlinie 2000/39/EG der Kommission, ABl. Nr. L 279 vom 31.10.2019 S. 31.
+- 13. Richtlinie 2019/1831/EU zur Festlegung einer fünften Liste von Arbeitsplatz-Richtgrenzwerten in Durchführung der Richtlinie 98/24/EG des Rates und zur Änderung der Richtlinie 2000/39/EG der Kommission, ABl. Nr. L 279 vom 31.10.2019 S. 31;
+- 14. Richtlinie 2022/431/EU zur Änderung der Richtlinie 2004/37/EG über den Schutz der Arbeitnehmer gegen Gefährdung durch Karzinogene oder Mutagene bei der Arbeit, ABl. Nr. L 88 vom 16.03.2022 S. 1.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40023914","since":"2021-09-15","amended_by":"LGBl. Nr. 64/2021"} -->
+<!-- {"label":"§ 4","id":"LBG40027512","since":"2024-12-20","amended_by":"LGBl. Nr. 106/2024"} -->
 
 **§ 4**
 **Inkrafttreten, Außerkrafttreten**
@@ -97,3 +110,4 @@ Durch diese Verordnung werden folgende Rechtsakte der Europäischen Union umgese
 (2) Die Änderungen der §§ 2 und 3 in der Fassung der Verordnung LGBl. Nr. 56/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (3) Die Änderungen der §§ 2 und 3 in der Fassung der Verordnung LGBl. Nr. 57/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (4) Die Änderungen der §§ 2 und 3 in der Fassung der Verordnung LGBl. Nr. 64/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(5) Der Titel, §§ 1a und 2 Abs. 1 und 3 und § 3 in der Fassung der Verordnung LGBl. Nr. 106/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
