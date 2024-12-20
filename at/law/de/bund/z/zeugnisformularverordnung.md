@@ -41,7 +41,7 @@ language_status: "official"
 (11) Anstelle von Zeugnisformularen können dieser Verordnung entsprechende automationsunterstützte Ausfertigungen, unter Verwendung von Papier mit hellgrünem Unterdruck gemäß Anlage 1, hergestellt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40260383","since":"2024-06-01","amended_by":"BGBl. II Nr. 56/2024"} -->
+<!-- {"label":"§ 3","id":"NOR40267447","since":"2024-12-20","amended_by":"BGBl. II Nr. 393/2024"} -->
 
 **2. Abschnitt**
 **Zeugnisse, Schulbesuchsbestätigungen**
@@ -148,7 +148,7 @@ Die Beurteilung in den Pflichtgegenständen ....................................
 „Er/Sie ist gemäß § 31b des Schulunterrichtsgesetzes im nächsten Unterrichtsjahr im Pflichtgegenstand Deutsch nach dem Leistungsniveau ……………, im Pflichtgegenstand Mathematik nach dem Leistungsniveau …………… und im Pflichtgegenstand Lebende Fremdsprache nach dem Leistungsniveau …………… zu unterrichten.“;
 - 24. an berufsbildenden mittleren und höheren Schulen die Angabe des Lehrplans, nach dem im abgelaufenen Schuljahr unterrichtet worden ist, unter Zitierung der Bundesgesetzblattnummer(n):
 „Er/Sie ist im Schuljahr ........ nach dem Lehrplan .................................... BGBl. II Nr. .../.............. unterrichtet worden.“.
-(2) Beim Religionsbekenntnis ist von Amts wegen die Zugehörigkeit zu einer gesetzlich anerkannten Kirche oder Religionsgesellschaft bzw. die Zugehörigkeit zu einer staatlich eingetragenen religiösen Bekenntnisgemeinschaft zu vermerken. Beim Unterrichtsgegenstand Religion ist nach der Bezeichnung „Religion“ die Bezeichnung der gesetzlich anerkannten Kirche oder Religionsgesellschaft zu vermerken, an dessen Religionsunterricht eine Schülerin oder ein Schüler ohne Bekenntnis oder eine Schülerin oder ein Schüler, die oder der einer staatlich eingetragenen religiösen Bekenntnisgemeinschaft angehört, teilgenommen hat.
+(2) Beim Religionsbekenntnis ist von Amts wegen die Zugehörigkeit zu einer gesetzlich anerkannten Kirche oder Religionsgesellschaft bzw. die Zugehörigkeit zu einer staatlich eingetragenen religiösen Bekenntnisgemeinschaft zu vermerken. Beim Unterrichtsgegenstand Religion (außer an Berufsschulen) ist nach der Bezeichnung „Religion“ die Bezeichnung der gesetzlich anerkannten Kirche oder Religionsgesellschaft zu vermerken, an dessen Religionsunterricht eine Schülerin oder ein Schüler ohne Bekenntnis oder eine Schülerin oder ein Schüler, die oder der einer staatlich eingetragenen religiösen Bekenntnisgemeinschaft angehört, teilgenommen hat.
 (3) Für das vorläufige Jahreszeugnis gemäß § 22 Abs. 5 des Schulunterrichtsgesetzes gelten die Bestimmungen für das Jahreszeugnis, doch ist im Zeugnisformular vor dem Wort „Jahreszeugnis“ das Wort „Vorläufiges“ zu setzen. Ferner ist folgender Vermerk aufzunehmen, wobei alle Pflichtgegenstände, in denen die Nachtragsprüfung abzulegen ist, anzuführen sind:
 „Er/Sie wurde zur Ablegung einer Nachtragsprüfung aus ........................................... bis spätestens .............. zugelassen.“
 (3a) Für das vorläufige Semesterzeugnis der semestrierten Oberstufe gemäß § 22a Abs. 4 des Schulunterrichtsgesetzes gelten die Bestimmungen für das Semesterzeugnis, doch ist im Zeugnisformular vor dem Wort „Semesterzeugnis“ das Wort „Vorläufiges“ zu setzen. Ferner ist folgender Vermerk aufzunehmen, wobei alle Pflichtgegenstände, in denen die Nachtragsprüfung abzulegen ist, anzuführen sind:
@@ -343,7 +343,7 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 (6) Über den Besuch eines Unterrichtsgegenstandes oder mehrerer Unterrichtsgegenstände in einem höheren Semester gemäß § 26b des Schulunterrichtsgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021, ist ein gemäß der Anlage 3n zu gestaltendes Zeugnis auszustellen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40260381","since":"2024-02-16","amended_by":"BGBl. II Nr. 56/2024"} -->
+<!-- {"label":"§ 12","id":"NOR40267448","since":"2024-12-20","amended_by":"BGBl. II Nr. 393/2024"} -->
 
 **In- und Außerkrafttreten**
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
@@ -392,6 +392,7 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 (27) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 56/2024 treten wie folgt in Kraft:
 - 1. § 2 Abs. 3c, § 2 Abs. 4, § 3 Abs. 1 Z 1, 1a, 2b, 6a, 10, 10a, 17 und 18, § 6c und § 6d jeweils samt Überschrift, § 11c Abs. 2 Z 4 sowie die Anlagen 14 und 18 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 3 Abs. 8 und 9 tritt mit 1. Juni 2024 in Kraft.
+(28) § 3 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 393/2024 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12122678","since":"1989-08-19"} -->
