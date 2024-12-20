@@ -13,15 +13,15 @@ language_status: "official"
 # Bemessungsgrundlage für die Berechnung der Windkraft- und Photovoltaikabgabe
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40025742","since":"2023-06-30"} -->
+<!-- {"label":"§ 1","id":"LBG40028607","since":"2024-12-20","amended_by":"LGBl. Nr. 76/2025"} -->
 
 **§ 1**
 **Allgemeines**
-(1) Gemäß § 53b Abs. 4 Burgenländisches Raumplanungsgesetz 2019 - Bgld. RPG 2019, LGBl. Nr. 49/2019, in der Fassung des Gesetzes LGBl. Nr. 34/2023, erhebt das Land eine Abgabe auf Windkraft- und Photovoltaikanlagen als Ausgleich für die durch Photovoltaikanlagen gemäß § 53a Abs. 3 und durch Windkraftanlagen bewirkte Belastung des Landschaftsbildes.
-(2) Ziel dieser Verordnung ist die Festsetzung der Höhe der Abgaben unter Bedachtnahme auf die Flächengröße der Photovoltaikanlagen und die Höhe und Leistung der Windkraftanlagen.
+(1) Gemäß § 22e Burgenländisches Raumplanungsgesetz 2019 - Bgld. RPG 2019, LGBl. Nr. 49/2019, in der Fassung des Gesetzes LGBl. Nr. 60/2025, erhebt das Land eine Abgabe auf Windkraft- und Photovoltaikanlagen als Ausgleich für die durch Windkraft- und Photovoltaikanlagen gemäß § 22e Abs. 1 Bgld. RPG 2019 bewirkte Belastung des Landschaftsbildes.
+(2) Ziel dieser Verordnung ist die Festsetzung der Höhe der Abgaben unter Berücksichtigung der marktpreisabhängigen Erhöhung gemäß § 22e Abs. 6 Bgld. RPG 2019 und unter Bedachtnahme auf die Leistung der Photovoltaik- und der Windkraftanlagen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40028610","since":"2024-01-01","amended_by":"LGBl. Nr. 76/2025"} -->
+<!-- {"label":"§ 2","id":"LBG40028608","since":"2024-12-20","amended_by":"LGBl. Nr. 76/2025"} -->
 
 **§ 2**
 **Bemessungsgrundlage**
