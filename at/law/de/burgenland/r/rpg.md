@@ -12,6 +12,39 @@ language_status: "official"
 
 # Burgenländisches Raumplanungsgesetz 2019
 
+## § 1
+<!-- {"label":"§ 1","id":"LBG40027572","since":"2024-12-20","amended_by":"LGBl. Nr. 108/2024"} -->
+
+**I. Abschnitt**
+**Überörtliche Raumplanung**
+**§ 1**
+**Grundsätze und Ziele**
+(1) Überörtliche Raumplanung (Landesplanung) im Sinne dieses Gesetzes ist die zusammenfassende Vorsorge für eine den Gegebenheiten der Natur, den abschätzbaren wirtschaftlichen, sozialen und kulturellen Erfordernissen im Interesse des Gemeinwohles und des Umweltschutzes entsprechende Ordnung des Landesgebietes oder einzelner Landesteile.
+(2) Die überörtliche Raumplanung hat sich nach folgenden Grundsätzen und Zielen zu richten:
+- 1. Die Ordnung von Planungsregionen und Planungszonen hat sich in die Ordnung des Gesamtraumes einzufügen. Bei der Ordnung des Gesamtraumes sind die Gegebenheiten und die Erfordernisse seiner Planungsregionen und Planungszonen zu berücksichtigen. Die Ordnung von benachbarten Planungsregionen und Planungszonen ist aufeinander abzustimmen.
+- 2. Für die Bevölkerung in allen Teilen des Landes ist die Herstellung möglichst gleichwertiger Lebensbedingungen sowie deren Verbesserung durch die Schaffung einer ausgeglichenen Wirtschafts-, Sozial- und Verkehrsstruktur anzustreben.
+- 3. Die natürlichen Lebensgrundlagen sind zu schützen und pfleglich zu nutzen, um sie für die Zukunft in ausreichender Güte und Menge zu erhalten. Insbesondere ist anzustreben:
+  - a) der Schutz des Bodens, der Pflanzen- und der Tierwelt;
+  - b) die Erhaltung der Reinheit der Luft und der Gewässer sowie des natürlichen Klimas;
+  - c) der Schutz und die Pflege erhaltenswerter Naturgegebenheiten und Kulturgüter sowie des Landschafts- und Ortsbildes;
+  - d) die Förderung der Nutzung von Energie aus erneuerbaren Quellen.
+- 4. Ziele, Aufgaben und Maßnahmen des Natur- und Landschaftsschutzes sind zu berücksichtigen.
+- 5. Die Bevölkerung ist vor Gefährdung durch Naturgewalten und Unglücksfälle außergewöhnlichen Umfanges sowie vor Umweltschäden, -gefährdungen und -belastungen durch richtige Standortwahl dauergenutzter Einrichtungen, insbesondere unter Berücksichtigung der Siedlungsstruktur, bestmöglich zu schützen.
+- 6. Die Versorgung der Bevölkerung in ihren Grundbedürfnissen ist in ausreichendem Umfang und angemessener Qualität sicherzustellen, insbesondere bezieht sich diese Vorsorge auf Wohnungen, Erwerbsmöglichkeiten, die Versorgung mit Gütern und Dienstleistungen, Kultur-, Sozial-, Bildungs-, Sport-, Informations-, Kommunikations- und Verkehrseinrichtungen.
+- 7. Die Grundlagen für die nachhaltige Entwicklung der Wirtschaft, der Infrastruktur und des Wohnungswesens sowie für die erforderlichen Strukturanpassungen sind zu sichern und zu verbessern. Insbesondere das Preisniveau für Bauland ist auf einem für die Bevölkerung leistbaren Niveau zu halten. Das Unterbinden von spekulativem Horten von Bauland ist dafür ein wesentlicher Ansatz.
+- 8. Die Erhaltung einer lebensfähigen Land- und Forstwirtschaft ist sicherzustellen. Hierbei ist diese so zu entwickeln, dass sie in der Lage ist, die nachhaltige Versorgung der Bevölkerung mit Nahrungsmitteln und Rohstoffen von bester Qualität zu gewährleisten und eine ökologisch intakte Natur zu erhalten. Dafür sind ausreichende bewirtschaftbare Flächen für eine dauerhafte land- und forstwirtschaftliche Nutzung zu sichern, die Verbesserung der Agrarstruktur unter Berücksichtigung ökologischer Gesichtspunkte anzustreben sowie biologische Landbewirtschaftungsformen zu forcieren.
+- 9. Gewerbe und Industrie sind in ihrer wirtschaftlichen Leistungsfähigkeit zu sichern und zu verbessern, wobei auf die Standorterfordernisse, die Infrastruktur und die besondere Umweltsituation Rücksicht zu nehmen ist.
+- 10. Gebiete mit nutzbaren Wasser- und Rohstoffvorkommen sollen von Nutzungen frei gehalten werden, welche diese Vorkommen beeinträchtigen und ihre Gewinnung verhindern können. Die Nutzung von Wasserkräften hat unter möglichster Schonung der Landschaft und des Haushaltes der Natur zu erfolgen.
+- 11. Öffentliche und private Dienstleistungseinrichtungen sind so zu entwickeln, dass sie in der Lage sind, ihre Versorgungsaufgaben zu erfüllen und einen wesentlichen Beitrag zur Entfaltung der Wirtschaft zu leisten.
+- 12. Der Tourismus ist unter Berücksichtigung der ökologischen Belastbarkeit und der wirtschaftlichen Tragfähigkeit des Raumes sowie der Erfordernisse des Natur- und Landschaftsschutzes zu entwickeln.
+- 13. Das Siedlungssystem soll derart entwickelt werden, dass die Bevölkerungsdichte eines Raumes mit seiner ökologischen und wirtschaftlichen Tragfähigkeit im Einklang steht und dass eine bestmögliche Abstimmung der Standorte für Wohnen, wirtschaftliche Unternehmen, öffentliche Dienstleistungseinrichtungen und Erholungsgebiete erreicht wird. Die Erhaltung und Belebung von Stadt- und Ortskernen ist zu gewährleisten.
+- 14. Als Raumordnungsgrundsatz für die Raumordnungsstruktur im Burgenland ist insbesondere die Entwicklung der Siedlungsstruktur durch die Überwachung der Ansiedlung von Betrieben, die in den Anwendungsbereich der Richtlinie 2012/18/EU zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG, ABl. Nr. L 197 vom 24.07.2012 S. 1, fallen (Seveso-Betriebe), der Änderung solcher bestehender Seveso-Betriebe und von neuen Entwicklungen in der Nachbarschaft derartiger Seveso-Betriebe, einschließlich der Verkehrswege, der öffentlich genutzten Örtlichkeiten und der Siedlungsgebiete, wenn diese Ansiedlungen oder Entwicklungen Ursache schwerer Unfälle sind oder das Risiko solcher Unfälle vergrößern oder deren Folgen verschlimmern können, maßgeblich.
+- 15. Anzustreben ist die Sicherung der Energieversorgung, insbesondere durch
+  - a) den effizienten Einsatz von Energie,
+  - b) das Streben nach einer möglichst eigenständigen, den Erfordernissen des Umwelt- und des Klimaschutzes entsprechenden Energieversorgung, einschließlich der Wärme- und Kälteversorgung, unter vermehrter Ausnützung erneuerbarer Energieträger, insbesondere auch im Rahmen der Eigenversorgung mit Elektrizität aus erneuerbaren Quellen und in Form Erneuerbarer-Energie-Gemeinschaften, und
+  - c) die Nutzung von Abwärme und -kälte.
+Bis zur Erreichung der Klimaneutralität kommt dem Ziel der Sicherung der Energieversorgung unter vermehrter Ausnützung erneuerbarer Energieträger überwiegendes öffentliches Interesse und insbesondere der Vorrang gegenüber der Erhaltung des Landschaftsbildes zu, sofern sich hierdurch kein Widerspruch zu einem Entwicklungsprogramm nach § 13 oder zu rechtsverbindlichen raumbedeutsamen Planungsmaßnahmen des Bundes ergibt.
+
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40021111","since":"2019-08-01"} -->
 
@@ -547,6 +580,7 @@ Zur Erreichung der Ziele der örtlichen Raumordnung kann die Gemeinde bei Vorhab
 - 9. die verkehrliche Erschließung, Mobilitätsgrundsätze und -ziele und
 - 10. mögliche interkommunale Kooperationsmöglichkeiten.
 (3) In Gemeinden, in welchen die Errichtung von Einkaufszentren (§ 37) zulässig ist, sind außerdem Aussagen über Bereiche zu treffen, in denen Einkaufszentren errichtet werden können. Es können Bereiche definiert werden, in denen die Errichtung von Einkaufszentren nicht möglich sein soll.
+(4) Bei der Erstellung des Örtlichen Entwicklungskonzeptes sind die bestehenden für die räumliche Entwicklung bedeutsamen technischen Infrastrukturen einschließlich solcher, für die rechtsverbindliche Planungen bestehen, die Rahmenbedingungen für die weitere Entwicklung dieser Infrastrukturen einschließlich allfälliger Defizite in der Entwicklung zu berücksichtigen. Dabei hat insbesondere eine Abstimmung mit Netzbetreibern zu erfolgen, damit berücksichtigt wird, wie sich Energieeffizienz- und Laststeuerungsprogramme sowie bestimmte Vorschriften auf die Eigenversorgung mit Elektrizität aus erneuerbaren Quellen und Erneuerbare-Energie-Gemeinschaften sowie auf die Pläne der Netzbetreiber für den Ausbau der Infrastruktur auswirken.
 
 ## § 29
 <!-- {"label":"§ 29","id":"LBG40023584","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
@@ -615,7 +649,7 @@ notwendig wird.
 - 2. jene Flächen, für die auf Grund von Bundes- oder Landesgesetzen Nutzungsbeschränkungen öffentlich-rechtlicher Natur bestehen (zB Naturschutzgebiete, Naturdenkmale, Landschaftsschutzgebiete, Objekte unter Denkmalschutz, Schutz- und Bannwälder, Schutzgebiete nach dem Wasserrechtsgesetz, Überschwemmungsgebiete, Sicherheitszonen der Flugplätze, Gefährdungs- und Feuerbereiche von Eisenbahnen, Gefährdungsbereiche von Schieß- und Sprengmittelanlagen, Schutzstreifen für ober- oder unterirdische Leitungen).
 (4) Fällt der Grund der Kenntlichmachung weg, ist eine Löschung im Flächenwidmungsplan durchzuführen und erforderlichenfalls eine Widmungsart festzulegen.
 (5) Bei der Erstellung des Flächenwidmungsplanes ist der festgelegte Auswirkungsbereich von Seveso-Betrieben gemäß § 22a Abs. 8 im Flächenwidmungsplan zu kennzeichnen.
-(6) (Anm.: entfallen mit LGBl. Nr. 11/2024)
+(5a) Bei der Erstellung des Flächenwidmungsplanes sind die bestehenden für die räumliche Entwicklung bedeutsamen technischen Infrastrukturen einschließlich solcher, für die rechtsverbindliche Planungen bestehen, die Rahmenbedingungen für die weitere Entwicklung dieser Infrastrukturen einschließlich allfälliger Defizite in der Entwicklung zu berücksichtigen. Dabei hat insbesondere eine Abstimmung mit Netzbetreibern zu erfolgen, damit berücksichtigt wird, wie sich Energieeffizienz- und Laststeuerungsprogramme sowie bestimmte Vorschriften auf die Eigenversorgung mit Elektrizität aus erneuerbaren Quellen und Erneuerbare-Energie-Gemeinschaften sowie auf die Pläne der Netzbetreiber für den Ausbau der Infrastruktur auswirken.
 
 ## § 33
 <!-- {"label":"§ 33","id":"LBG40027598","since":"2024-12-20","amended_by":"LGBl. Nr. 108/2024"} -->
@@ -650,7 +684,6 @@ zulässig, sofern diese keine das örtlich zumutbare Maß übersteigende Gefähr
 (4) (Anm.: entfallen mit LGBl. Nr. 34/2023)
 (5) Unbebaute Flächen, die gemäß § 33 Abs. 3 Z 1 bis 9 als Bauland gewidmet sind, sich jedoch innerhalb der 30-jährlichen Hochwasseranschlagslinie befinden, sind von der Gemeinde in eine geeignete Grünfläche umzuwidmen.
 (6) Sofern bereits Projekte zur Herstellung der Hochwasserfreiheit eingeleitet wurden, kann alternativ zur Vorgangsweise gemäß Abs. 5 für den Zeitraum von maximal fünf Jahren eine befristete Bausperre in sinngemäßer Anwendung von § 52 erlassen werden.
-(7) Sofern eine dem Abs. 5 entsprechende Umwidmung nicht binnen drei Jahren nach Inkrafttreten der Novelle des Burgenländischen Raumplanungsgesetzes 2019, LGBl. Nr. 27/2021, erfolgt, kann die Landesregierung anstelle und im Namen sowie auf Kosten der Gemeinde den Flächenwidmungsplan durch Verordnung ändern. Dasselbe gilt, wenn die Umwidmung nicht nach Ablauf der Bausperre gemäß Abs. 6 erfolgt ist.
 
 ## § 33a
 <!-- {"label":"§ 33a","id":"LBG40025549","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
@@ -1054,7 +1087,7 @@ Durch das vorliegende Gesetz werden folgende Richtlinien der Europäischen Gemei
 - 1. Richtlinie 2001/42/EG über die Prüfung der Umweltauswirkung bestimmter Pläne und Programme, ABl. Nr. L 197 vom 21.07.2001 S. 30;
 - 2. Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18.07.2002 S. 12, in der Fassung der Richtlinie (EU) 2020/367 zur Änderung des Anhangs III der Richtlinie 2002/49/EG im Hinblick auf die Festlegung von Methoden zur Bewertung der gesundheitsschädlichen Auswirkungen von Umgebungslärm, ABl. Nr. L 67 vom 05.03.2020 S. 132;
 - 3. Richtlinie 2012/18/EU zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG, ABl. Nr. L 197 vom 24.07.2012 S. 1.
-- 4. Richtlinie (EU) 2018/2001 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, ABl. Nr. L 328 vom 21.12.2018 S. 82.
+- 4. Richtlinie (EU) 2018/2001 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, ABl. Nr. L 328 vom 21.12.2018 S. 82, in der Fassung der Richtlinie (EU) 2023/2413, ABl. Nr. L 77 vom 31.10.2023 S. 1.
 
 ## § 58
 <!-- {"label":"§ 58","id":"LBG40021167","since":"2019-08-01"} -->
