@@ -256,6 +256,147 @@ Die Landesregierung hat zu überwachen, ob die Durchführung des Landesraumordnu
 (7) Die Raumverträglichkeit im Sinne des Abs. 6 ist auch nach der Ansiedlung von Seveso-Betrieben sicherzustellen. Es ist die neuerliche Raumverträglichkeit gemäß Abs. 1 zu prüfen, wenn dies auf Grund von Änderungen von Seveso-Betrieben im Sinne des Art. 11 der Richtlinie 2012/18/EU, die erhebliche Auswirkungen auf die Gefahren bei schweren Unfällen haben könnten oder die dazu führen könnten, dass ein Seveso-Betrieb der unteren Klasse im Sinne des Art. 3 Z 2 der Richtlinie 2012/18/EU zu einem Seveso-Betrieb der oberen Klasse im Sinne des Art. 3 Z 3 der Richtlinie 2012/18/EU wird oder umgekehrt, erforderlich wird.
 (8) Im Bescheid über die Raumverträglichkeit ist der Auswirkungsbereich des Seveso-Betriebs festzulegen. Die Gemeinde hat den festgelegten Auswirkungsbereich im Flächenwidmungsplan zu kennzeichnen. Innerhalb des so gekennzeichneten Auswirkungsbereichs dürfen keine Widmungen erfolgen sowie auf Grund landesgesetzlicher Vorschriften keine Bewilligungen, Genehmigungen und dgl. erteilt werden, wenn deren Verwirklichung zu einer erheblichen Vermehrung des Risikos oder der Folgen eines schweren Unfalls, insbesondere hinsichtlich der Anzahl der betroffenen Personen, führen kann.
 
+## § 22b
+<!-- {"label":"§ 22b","id":"LBG40027526","since":"2024-12-20","amended_by":"LGBl. Nr. 107/2024"} -->
+
+**§ 22b**
+**Einkaufszentren und Supermärkte**
+(1) Bei der Errichtung, wesentlichen Erweiterung oder wesentlichen Änderung von Einkaufszentren und Supermärkten sind folgende Ziele zu beachten:
+- 1. eine flächendeckende Nahversorgung der Bevölkerung ist sicherzustellen. Die Verteilung der Standorte für Einkaufszentren und Supermärkte soll für die Bevölkerung eine möglichst einfache und rasche Erreichbarkeit der Versorgungseinrichtungen, insbesondere auch mit öffentlichen Verkehrsmitteln, zu Fuß und/oder mit dem Fahrrad gewährleisten;
+- 2. gewachsene Ortskerne sollen in ihrer Zentrumsfunktion gestärkt werden, insbesondere in ihrer Funktion als Standorte für den Einzelhandel mit Waren des täglichen Bedarfs. Lokale und regionale Arbeitsplätze sollen gesichert werden;
+- 3. bei der Errichtung, wesentlichen Erweiterung oder wesentlichen Änderung von Einkaufszentren und Supermärkten ist die Flächeninanspruchnahme so gering wie möglich zu halten;
+- 4. Einkaufszentren und Supermärkte sind so zu gestalten, dass sie den Erfordernissen des Klimaschutzes und der Klimawandelanpassung entsprechen.
+(2) Supermärkte sind Handelsbetriebe für Lebensmittel und andere Waren des täglichen Bedarfs mit einer Verkaufsfläche von 80 m² bis zu 500 m². Einkaufszentren im Sinne dieses Gesetzes sind für den überörtlichen Bedarf bestimmte Handelsbetriebe samt den damit im Zusammenhang stehenden Dienstleistungseinrichtungen, in denen auf einer wirtschaftlich, baulich oder funktionell zusammenhängenden Verkaufsfläche,
+- 1. ab 500 m², Güter verschiedener Warengruppen oder
+- 2. ab 500 m², Lebensmittel und andere Waren des täglichen Bedarfes
+angeboten werden.
+(3) Zur Verkaufsfläche gehören alle Flächen, die für die Kunden bestimmt und zugänglich sind und der Präsentation von Waren dienen, ausgenommen sind beispielsweise Stiegenhäuser, Gänge, Hausflure, Sanitär-, Sozial- und Lagerräume und Technikräume. Mehrere Gebäude oder Gebäudeteile, einschließlich damit im Zusammenhang stehender sonstiger Anlagen, gelten als ein Einkaufszentrum nach Abs. 2, wenn sie in einem räumlichen Naheverhältnis stehen und
+- 1. eine bauliche, funktionale oder organisatorische Einheit bilden oder
+- 2. in wirtschaftlicher oder organisatorischer Hinsicht die Wirkung eines nach einem Gesamtkonzept betriebenen Einkaufszentrums haben.
+(4) Die Errichtung, wesentliche Erweiterung oder wesentliche Änderung von Einkaufszentren gemäß Abs. 2 Z 1 ist nach Maßgabe der folgenden Absätze nur zulässig
+- 1. in Orten, die Zentren mit einem Schwerpunktangebot an öffentlichen und privaten Dienst- und Versorgungsleistungen sowie Bildungs- und Kulturangeboten mit überörtlicher Reichweite bilden, wobei zwischen überregionalen, regionalen und kleinregionalen Zentren zu unterscheiden ist,
+- 2. in Orten, die über überdurchschnittlich gute Standortvoraussetzungen und -potentiale für zukunftsorientierte und qualifizierte Betriebsansiedlungen, Betriebserweiterungen und Betriebsverlagerungen mit überregionaler Bedeutung verfügen oder
+- 3. in Orten, die insbesondere unter Berücksichtigung der besonderen Wirtschafts-, Versorgungs- und Tourismusfunktion durch Verordnung der Landesregierung als Einkaufsorte festgelegt werden.
+Orte im Sinne der Z 1 und 2 sind mit Verordnung der Landesregierung gemäß § 13 festzulegen.
+(5) Die Errichtung, wesentliche Erweiterung oder wesentliche Änderung von Supermärkten und Einkaufszentren gemäß Abs. 2 Z 2 ist nur zulässig, wenn sich diese in Ortskernlage einer Gemeinde befinden. Eine Ortskernlage besteht, wenn in einem verordneten Örtlichen Entwicklungskonzept gemäß § 26 ein Ortskern nach dem Stand der Technik abgegrenzt worden ist. Verfügt eine Gemeinde nicht über eine Ortskernabgrenzung in ihrem örtlichen Entwicklungskonzept gemäß § 26, so ist eine Ortskernlage gegeben, wenn der Standort alle folgenden Kriterien erfüllt:
+- 1. der Standort ist an vier Seiten von ortskernrelevanten Baulandwidmungen (BW, BD, BG, BM, BfW) umgeben,
+- 2. an mindestens drei Seiten der umgebenden ortskernrelevanten Baulandwidmungen besteht ein Hauptgebäude,
+- 3. in max. 500 m Entfernung (Abstand von Grundgrenze zu Grundgrenze) befinden sich mindestens drei der folgenden zentrumsbildenden Einrichtungen: Gemeindeamt, Kirche, Schule, Kindergarten, Gastronomiebetrieb, Arzt,
+- 4. die bestehenden Raumstrukturen im Nahbereich des Standortes bilden hinsichtlich Bebauungsform, Dichte und Nutzungsmischung ein charakteristisches Ortszentrum aus.
+Der Nachweis, dass die Kriterien erfüllt sind, ist vom Projektwerber im Zuge des Bewilligungsverfahrens vorzulegen.
+(6) Eine wesentliche Erweiterung oder wesentliche Änderung eines bestehenden Supermarkts außerhalb der Ortskernlage gemäß Abs. 5 ist ausnahmsweise zulässig, wenn gleichzeitig ein Supermarkt in Ortskernlage in derselben oder einer anderen Gemeinde errichtet oder ein bestehendes Gebäude der Verwendung als Supermarkt zugeführt wird. Die Verkaufsfläche des bestehenden Supermarkts kann um die Fläche des zusätzlich betriebenen Supermarkts, jedoch maximal um 300 m², erweitert werden. Der Betrieb des zusätzlich betriebenen Supermarktes ist langfristig sicherzustellen.
+(7) Die Errichtung, wesentliche Erweiterung oder wesentliche Änderung von Einkaufszentren und Supermärkten ist nur unter Einhaltung der folgenden Kriterien zulässig:
+- 1. Bei Neubauten oder Umbauten mit einer Vergrößerung der Verkaufsfläche, sind mindestens zwei oberirdische Geschoße zu errichten.
+- 2. Bei der Verkehrsorganisation und der Parkplatzgestaltung ist auf Klimaschutz und Klimawandelanpassung Rücksicht zu nehmen. Dies umfasst:
+  - a) die Oberflächengestaltung (insbesondere der Parkplätze) ist mit einer maximal möglichen Versickerungsleistung auszuführen. Nicht befahr- oder begehbare Flächen sind zu begrünen;
+  - b) je fünf Parkplätze ist mindestens ein Baum zu pflanzen und dauerhaft zu erhalten;
+  - c) die Zahl der oberirdischen Stellplätze ist mit maximal einem Stellplatz je 30 m² Verkaufsfläche zu begrenzen;
+  - d) zehn Prozent der Stellplätze für PKW und Fahrräder, jedoch jeweils mindestens zwei, sind als E-Ladestellen auszuführen;
+  - e) Parkplätze sind so auszugestalten, dass Fußgeher und Radfahrer gegenüber dem Pkw-Verkehr Vorrang haben;
+  - f) der Standort ist an das bestehende Fuß- und Radwegenetz anzubinden;
+  - g) in Eingangsnähe sind für je 50 m² Verkaufsfläche mindestens zwei überdachte diebstahlsichere Stellplätze für Fahrräder zu errichten.
+- 3. Dachflächen sind mit PV-Anlagen auszustatten. Dachflächen sowie Teile von Dachflächen, auf denen dies nicht möglich ist, sind zu begrünen. Ausgenommen sind jene Flächen, bei denen dies technisch bedingt nicht möglich ist.
+- 4. Die Gebäude und Parkplatzflächen sind so auszugestalten, dass sie sich in das bestehende Ortsbild einfügen.
+- 5. Im Sinne einer Mehrfachnutzung sind in Abstimmung mit der Standortgemeinde Parkplätze auch außerhalb der Geschäftszeiten nutzbar zu machen.
+- 6. Neu errichtete Gebäude sind zumindest als Niedrigstenergiegebäude auszuführen.
+(8) Für neu errichtete Einkaufszentren ist im Falle der Aufgabe der Nutzung als Einkaufszentrum sicherzustellen, dass eine widmungsgemäße Nachnutzung erfolgt und im Falle fehlender Nachnutzung sämtliche Gebäude und versiegelte Freiflächen rückgebaut werden. Dazu ist bei der Bewilligung gemäß Abs. 10 ein Nachnutzungskonzept vorzulegen. Zur Sicherung des Rückbaus ist eine Bankgarantie zu hinterlegen. Der Standortgemeinde ist die Option eines Ankaufs zu marktüblichen Preisen der dann ungenutzten Grundstücke anzubieten.
+(9) Für Supermärkte gemäß Abs. 2 mit einer Verkaufsfläche von 80 bis 300 m2 kann von den Erfordernissen des Abs. 5 Z 3 hinsichtlich des Abstands von max. 500 m und des Vorliegens der drei Einrichtungen in berücksichtigungswürdigen Einzelfällen abgesehen werden und sind die Regelungen des Abs. 7 Z 1 bis 4 nicht anzuwenden.
+(10) Die Errichtung, wesentliche Erweiterung oder wesentliche Änderung von Supermärkten und Einkaufszentren sowie die Verwendung eines bestehenden Gebäudes als Supermarkt oder Einkaufszentrum im Sinne des Abs. 2 bedarf - unbeschadet der nach anderen gesetzlichen Vorschriften erforderlichen Bewilligungen - einer Bewilligung der Bezirksverwaltungsbehörde. Dem Ansuchen sind folgende Unterlagen in dreifacher Ausfertigung anzuschließen:
+- 1. Einreichpläne (Lageplan mit Parkplatzgestaltung, Grundriss, Ansichten),
+- 2. eine Projektbeschreibung samt Branchenmix,
+- 3. ein Gestaltungskonzept betreffend die Außenanlagen,
+- 4. eine Darstellung, wie die Gestaltungskriterien für Supermärkte und Einkaufszentren erfüllt werden und
+- 5. der Nachweis der Ortskernlage gemäß Abs. 5.
+Für Einkaufszentren ist zudem ein Nachnutzungskonzept gemäß Abs. 8 vorzulegen.
+(11) Die Bewilligung gemäß Abs. 10 ist - erforderlichenfalls unter Vorschreibung von Auflagen oder Bedingungen - mit Bescheid zu erteilen, wenn
+- 1. die für die Errichtung vorgesehenen Flächen für Einkaufszentren gemäß Abs. 2 Z 1 als Bauland-Geschäftsgebiet oder Bauland-Betriebsgebiet ausgewiesen sind und es sich um einen Standort im Sinne des Abs. 4 handelt,
+- 2. die für die Errichtung vorgesehenen Flächen für Einkaufszentren gemäß Abs. 2 Z 2 als Bauland-Geschäftsgebiet, Bauland-Betriebsgebiet, Bauland-Dorfgebiet oder Bauland-gemischtes Baugebiet ausgewiesen sind und es sich um einen Standort in Ortskernlage im Sinne des Abs. 5 handelt,
+- 3. eine geeignete Verkehrserschließung vorhanden ist und eine Überlastung der Verkehrsinfrastruktur vermieden wird,
+- 4. im Hinblick auf das vorgelegte Gestaltungskonzept eine grobe Störung des Orts- und Landschaftsbildes, sowie im Hinblick auf die Eingliederung in die Umgebung generell eine grobe Störung des Orts- und Landschaftsbildes nicht zu befürchten ist und die Kriterien gemäß Abs. 7 erfüllt werden,
+- 5. überörtliche Interessen der Energieversorgung nicht beeinträchtigt werden,
+- 6. sonstige Interessen der überörtlichen Raumplanung nicht beeinträchtigt werden,
+- 7. das beantragte Einkaufszentrum gemäß Abs. 2 Z 2
+  - a) in einem Ort liegt, der ein überregionales Zentrum mit einem Schwerpunktangebot an öffentlichen und privaten Dienst- und Versorgungsleistungen sowie Bildungs- und Kulturangeboten mit überörtlicher Reichweite bildet und die Verkaufsfläche für Lebensmittel und andere Waren des täglichen Bedarfes nicht mehr als 1 300 m² beträgt,
+  - b) in einem Ort liegt, der ein regionales Zentrum mit einem Schwerpunktangebot an öffentlichen und privaten Dienst- und Versorgungsleistungen sowie Bildungs- und Kulturangeboten mit überörtlicher Reichweite bildet oder, der über überdurchschnittlich gute Standortvoraussetzungen und -potentiale für zukunftsorientierte und qualifizierte Betriebsansiedlungen, Betriebserweiterungen und Betriebsverlagerungen mit überregionaler Bedeutung verfügt und die Verkaufsfläche für Lebensmittel und andere Waren des täglichen Bedarfes nicht mehr als 1 100 m² beträgt,
+  - c) in einem Ort liegt, der ein kleinregionales Zentrum mit einem Schwerpunktangebot an öffentlichen und privaten Dienst- und Versorgungsleistungen sowie Bildungs- und Kulturangeboten mit überörtlicher Reichweite bildet oder Orten gemäß Abs. 4 Z 3 und die Verkaufsfläche für Lebensmittel und andere Waren des täglichen Bedarfes nicht mehr als 800 m² beträgt.
+- 8. beim beantragten Einkaufszentrum die Nachnutzung gemäß Abs. 8 sichergestellt ist,
+- 9. keine Widersprüche zu den Festlegungen der Gemeinde gemäß § 28 Abs. 3 bestehen.
+(12) Parteistellung im Bewilligungsverfahren haben die Burgenländische Landesumweltanwaltschaft gemäß § 3 des Gesetzes über die Burgenländische Landesumweltanwaltschaft - Bgld. L-UAG, LGBl. Nr. 78/2002, in der jeweils geltenden Fassung, und die Landesregierung. Die Landesregierung ist berechtigt, die Interessen der überörtlichen Raumordnung als subjektives Recht im Verfahren geltend zu machen, Rechtsmittel zu ergreifen und Revision an den Verwaltungsgerichtshof zu erheben. Davon wird eine allfällige Parteistellung der Landesregierung als Träger von Privatrechten nicht beeinträchtigt.
+(13) Im Bewilligungsverfahren ist der Standortgemeinde durch Übermittlung der Einreichunterlagen gemäß Abs. 9 Gelegenheit zu geben, binnen sechs Wochen Stellung zu nehmen. Die Wirtschaftskammer Burgenland und die Kammer für Arbeiter und Angestellte für das Burgenland sind gleichzeitig von der jeweiligen Einleitung eines Bewilligungsverfahrens in Kenntnis zu setzen.
+(14) Die Bewilligung erlischt, wenn
+- 1. das Bauvorhaben nicht binnen zwei Jahren nach Rechtskraft der Bewilligung begonnen wird oder
+- 2. das Vorhaben nicht innerhalb von fünf Jahren nach Beginn der Durchführung fertiggestellt wird.
+Eine Fristverlängerung kann in begründeten Fällen gewährt werden. Wird gegen die Bewilligung Beschwerde an den Verwaltungsgerichtshof oder den Verfassungsgerichtshof erhoben, ist der Fristenlauf bis zur Entscheidung darüber unterbrochen.
+
+## § 22c
+<!-- {"label":"§ 22c","id":"LBG40027527","since":"2024-12-20","amended_by":"LGBl. Nr. 107/2024"} -->
+
+**§ 22c**
+**Strafbestimmung**
+Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 7 300 Euro zu bestrafen, wer
+- 1. entgegen § 22b Abs. 10 ein Einkaufszentrum ohne Bewilligung errichtet, wesentlich erweitert, wesentlich ändert oder ein bestehendes Gebäude als Einkaufszentrum verwendet und diesen rechtswidrigen Zustand aufrechterhält,
+- 2. die in der Bewilligung gemäß § 22b Abs. 11 vorgeschriebenen Auflagen nicht erfüllt oder sonst von der Bewilligung abweicht und diesen rechtswidrigen Zustand aufrechterhält;
+- 3. als Inhaberin oder Inhaber eines Betriebes, der in den Anwendungsbereich der Richtlinie 2012/18/EU zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG, ABl. Nr. L 197 vom 24.07.2012 S. 1, fällt, der zuständigen Behörde Informationen zu den vom Betrieb ausgehenden Risiken, die die Behörde gemäß § 33 Abs. 3 Z 4 verlangt, nicht innerhalb der gesetzten Frist vorlegt.
+
+## § 22d
+<!-- {"label":"§ 22d","id":"LBG40027528","since":"2024-12-20","amended_by":"LGBl. Nr. 107/2024"} -->
+
+**§ 22d**
+**Photovoltaikanlagen und Solaranlagen**
+(1) Photovoltaikanlagen sind Anlagen zur Gewinnung von Elektrizität durch Sonnenenergie. Solaranlagen sind Anlagen zur Gewinnung von Wärme oder Warmwasser durch Sonnenenergie.
+(2) Photovoltaik- und Solaranlagen sind vorrangig auf Dächern oder gebäudeintegriert zu errichten. Wenn dies nicht möglich ist, ist bei Erfüllung aller sonstigen gesetzlichen Vorgaben die Errichtung einer Photovoltaik- oder Solaranlage auf einer geeigneten Freifläche zulässig, wenn folgende Voraussetzungen erfüllt sind:
+- 1. Die Anlage dient vorrangig der Deckung des Eigenbedarfs des zugehörigen Gebäudes.
+- 2. Die Anlage wird auf der Widmungsfläche des zugehörigen Gebäudes oder auf der dem Gebäude zuordenbaren Widmungsfläche „Grünfläche-Hausgärten“ errichtet, wobei die zulässigen Widmungsflächen für die zugehörigen Gebäude auf die Widmungskategorien gemäß § 33 Abs. 3 Z 1 bis 6 und 9 eingeschränkt sind.
+- 3. Die Modulfläche der Anlage beträgt höchstens 35 m². Auf Betriebs- und Industriegebietsflächen ist die Modulfläche auf 200 m² beschränkt.
+(3) Die Errichtung von Photovoltaik- und Solaranlagen, welche die Flächenbegrenzungen des Abs. 2 Z 3 übersteigen, ist nur in Eignungszonen zulässig, die von der Landesregierung durch Verordnung festzulegen sind. Dabei ist auf aus raumplanungsfachlicher Sicht zu bestimmende Ausschluss- und Konfliktkriterien, meteorologische Gegebenheiten und die Möglichkeiten aktueller sowie künftiger Netzeinspeisung Bedacht zu nehmen. Wichtige energiewirtschaftliche Interessen können das Ziel der Vermeidung nachteiliger Beeinflussungen des Landschaftsbildes (§ 1 Abs. 2 Z 4) überwiegen. Vorliegende Konzepte für eine qualifizierte Nutzung der betroffenen Flächen sind besonders zu berücksichtigen. Eine qualifizierte Nutzung besteht für Anlagen, die
+- 1. von einer Bürgerenergiegemeinschaft oder einer Erneuerbare-Energie-Gemeinschaft betrieben werden,
+- 2. eine Beteiligung von Bürgerinnen und Bürgern an der Energieproduktion oder der Finanzierung einer Photovoltaikanlage vorsehen,
+- 3. eine landwirtschaftliche Nutzung weiterhin ermöglichen,
+- 4. eine kombinierte Netznutzung mit Windkraftanlagen vorsehen,
+- 5. die Netzeinspeisung mit Energiespeicherung kombinieren oder
+- 6. die Eigenversorgung von Betriebsstätten im Burgenland (Direktleitung) sicherstellen.
+Die Verordnung besteht aus dem Wortlaut und der planlichen Darstellung. Ist vor Erlassung einer Verordnung eine Strategische Umweltprüfung durchzuführen (§ 16 Abs. 1 bis 3), ist der Entwurf für die Dauer von vier Wochen zur Stellungnahme aufzulegen.
+(3a) Die Errichtung von Solaranlagen, welche die Flächenbegrenzungen des Abs. 2 Z 3 übersteigen, ist ebenfalls nur in den Abs. 3 erwähnten Eignungszonen zulässig.
+(4) Die Eignungszone ist als Maßnahme der überörtlichen Raumplanung im Flächenwidmungsplan ersichtlich zu machen. Bewilligungen von Photovoltaik- oder Solaranlagen mit einer Flächeninanspruchnahme von über 10 ha auf Grund landesgesetzlicher Vorschriften sind nur zulässig, wenn sie der Verordnung nicht widersprechen. Photovoltaikanlagen, welche die Flächenbegrenzungen des Abs. 2 Z 3 übersteigen und weniger als 10 ha Fläche in Anspruch nehmen, sind überdies nur auf Flächen mit einer entsprechenden Widmung (Ausweisung von Grünflächen mit gesonderter Ausweisung gemäß § 40 Abs. 2 für Photovoltaik) zulässig. Solaranlagen, welche die Flächenbegrenzungen des Abs. 2 Z 3 übersteigen und weniger als 10 ha Fläche in Anspruch nehmen, sind überdies nur auf Flächen mit einer entsprechenden Widmung (Ausweisung von Grünflächen mit gesonderter Ausweisung gemäß § 40 Abs. 2 für Anlagen zur Erzeugung von Erneuerbarer Energie) zulässig.
+(5) Photovoltaikanlagen, die mittels Direktleitung
+- 1. an Betriebsstätten angebunden sind, oder
+- 2. an kommunale Einrichtungen der Daseinsvorsorge angebunden sind,
+und deren Energieproduktion zu mindestens 70% zur Versorgung der zugehörigen Betriebsstätte oder kommunalen Einrichtung vorgesehen ist (Eigenversorgungsanlagen), können im Fall der Z 1 auf sich in einer Eignungszone gemäß Abs. 4 befindlichen Betriebs- oder Industriegebietsflächen und im Fall der Z 2 auf sich in einer Eignungszone gemäß Abs. 4 befindlichen Grünflächen mit gesonderter Ausweisung gemäß § 40 Abs. 2 errichtet werden, wenn die betreffende Fläche in einem räumlichen und funktionellen Zusammenhang mit der Betriebsstätte oder der kommunalen Einrichtung steht. Genehmigungen für Eigenversorgungsanlagen auf Betriebs- oder Industriegebietsflächen sowie Grünflächen mit gesonderter Ausweisung gemäß § 40 Abs. 2 nach den Bestimmungen des Burgenländischen Elektrizitätswesengesetzes 2006 - Bgld. ElWG 2006, LGBl. Nr. 59/2006 in der jeweils geltenden Fassung, sowie des Burgenländischen Baugesetzes 1997 - Bgld. BauG, LGBl. Nr. 10/1998 in der jeweils geltenden Fassung, erlöschen, wenn der Betrieb der zugehörigen Betriebsstätte oder kommunalen Einrichtung dauernd eingestellt wird.
+(6) Die Errichtung und der Betrieb von Photovoltaikanlagen im Sinne der Abs. 3, 4 und 5 stellen ein überwiegendes öffentliches Interesse dar.
+
+## § 22e
+<!-- {"label":"§ 22e","id":"LBG40027529","since":"2024-12-20","amended_by":"LGBl. Nr. 107/2024"} -->
+
+**§ 22e**
+**Windkraft- und Photovoltaikabgabe**
+(1) Insbesondere als Ausgleich für die durch
+- 1. Photovoltaikanlagen gemäß § 22d Abs. 3,
+- 2. Photovoltaikanlagen im Sinne des § 56 Abs. 12 auf Grünflächen mit gesonderter Ausweisung gemäß § 40 Abs. 2 für Photovoltaik und für Anlagen zur Erzeugung erneuerbarer Energie,
+- 3. Windkraftanlagen gemäß § 22f,
+- 4. Windkraftanlagen im Sinne des § 56 Abs. 12 auf Grünflächen mit gesonderter Ausweisung gemäß § 40 Abs. 2 für Windkraftanlagen,
+bewirkte Belastung des Landschaftsbildes erhebt das Land eine Abgabe auf alle Windkraft- und Photovoltaikanlagen gemäß Z 1 bis 4.
+(2) Die Windkraft- und die Photovoltaikabgabe sind gemeinschaftliche Landesabgaben gemäß § 6 Abs. 1 Z 4 lit. a Finanz-Verfassungsgesetz 1948 - F-VG 1948, BGBl. Nr. 45/1948, in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2012. Sie fallen nach Maßgabe einer Verordnung gemäß Abs. 5 für Photovoltaikanlagen in Höhe von jährlich 700 Euro pro Megawatt und für Windkraftanlagen in Höhe von jährlich 1 500 Euro pro Megawatt jener Gemeinde zu, in deren Gemeindegebiet die Anlage errichtet wurde, im Übrigen fallen sie dem Land zu. Für Anlagen, die bereits vor Inkrafttreten des Gesetzes LGBl. Nr. 42/2022 rechtskräftig genehmigt und fertiggestellt wurden, fallen die Abgaben schrittweise nach Maßgabe einer Verordnung gemäß Abs. 5 wie folgt den Gemeinden zu, in deren Gemeindegebiet die Anlage errichtet wurde: Für Photovoltaikanlagen erfolgt ein linearer Anstieg von einem Betrag in Höhe von 350 Euro pro Megawatt bis zu 700 Euro pro Megawatt über eine Laufzeit von vier Jahren, für Windkraftanlagen erfolgt ein linearer Anstieg von einem Betrag in Höhe von 400 Euro pro Megawatt bis zu 1 500 Euro pro Megawatt über eine Laufzeit von vier Jahren. Das Land hat den Gemeinden die Ertragsanteile bis 15. April des Folgejahres zu überweisen. Die Landesabgabe fließt zur Gänze dem Klima- und Sozialfonds des Land Burgenland zu und ist zweckgewidmet für Klima- und Sozialprojekte.
+(3) Zur Entrichtung der Abgabe ist die Inhaberin oder der Inhaber der Genehmigung zur Errichtung und zum Betrieb der Anlage gemäß dem Burgenländischen Elektrizitätswesengesetz 2006 - Bgld. ElWG 2006, LGBl. Nr. 59/2006, und in Fällen, in denen eine solche Genehmigung nicht erforderlich ist, die Inhaberin oder der Inhaber der Baubewilligung verpflichtet. Ein Inhaberwechsel ist der Abgabenbehörde anzuzeigen. Bis zum Einlangen dieser Anzeige bleibt die frühere Inhaberin oder der frühere Inhaber Abgabenschuldnerin oder Abgabenschuldner.
+(4) Der Abgabenanspruch entsteht mit der Fertigstellung der Anlage und endet mit deren Abbruch. Die erstmalige Abgabe wird drei Monate nach Ablauf des Monats der Fertigstellung, jede weitere zum 30. Juni eines jeden Jahres fällig. Die Inhaberin oder der Inhaber der Bewilligung hat die Abgabe spätestens am Fälligkeitstag an das Land zu entrichten. Die Abgabenbehörde kann die Genehmigungsbehörde gemäß § 22e Abs. 3 im Rahmen des Verfahrens zur Abgabenfestsetzung auffordern, der Abgabenbehörde den Namen der Inhaberin oder des Inhabers der Genehmigung bzw. Bewilligung gemäß § 22e Abs. 3, ihre oder seine Kontaktdaten wie insbesondere die Adresse sowie Standort, Leistung, Fläche und Genehmigungsdauer der Anlage zu übermitteln. Die Abgabenbehörde ist berechtigt, diese Daten zu verarbeiten, soweit dies für die Einhebung, die zwangsweise Einbringung und die übrigen Aufgaben der Abgabenbehörde im Zusammenhang mit dieser Abgabe erforderlich ist. Die Einhebung und zwangsweise Einbringung und die übrigen Aufgaben der Abgabenbehörde obliegen dem Amt der Landesregierung als Abgabenbehörde.
+(5) Die Landesregierung hat die Höhe der Abgaben unter Bedachtnahme auf die Leistung der Photovoltaikanlagen und der Windkraftanlagen durch Verordnung festzusetzen. Die Verordnung kann auch rückwirkend in Kraft gesetzt werden. In dieser Verordnung kann für Photovoltaikanlagen maximal eine jährliche Abgabe in Höhe von 1 400 Euro pro Megawatt und für Windkraftanlagen maximal eine jährliche Abgabe in Höhe von 3 000 Euro pro Megawatt vorgesehen werden. Für Anlagen, die bereits vor Inkrafttreten des Gesetzes LGBl. Nr. 42/2022 rechtskräftig genehmigt und fertiggestellt wurden, sind Abgaben schrittweise bis zur maximal jährlichen Abgabe wie folgt vorgesehen: Für Photovoltaikanlagen erfolgt ein linearer Anstieg von einer minimalen Abgabe in Höhe von 700 Euro pro Megawatt bis zur maximalen Abgabe über eine Laufzeit von vier Jahren, für Windkraftanlagen erfolgt ein linearer Anstieg von einer minimalen Abgabe in Höhe von 800 Euro pro Megawatt bis zur maximalen Abgabe über eine Laufzeit von vier Jahren.
+(6) Die Landesregierung hat die Beträge nach der Verordnung gemäß Abs. 5 zweiter Satz in Bezug auf Windkraftanlagen beginnend mit 1. Jänner 2023 sowie in Bezug auf Photovoltaikanlagen beginnend mit 1. Jänner 2024 jährlich marktpreisabhängig zu erhöhen. Ausgangsbasis für die marktpreisabhängige Erhöhung ist in Bezug auf die Windkraftabgabe für das Jahr 2023 der 10-jährige Preisdurchschnitt des EPEX Österreich Spot Base Monthly für die Jahre 2012 bis 2022, in Bezug auf die Photovoltaikabgabe für das Jahr 2024 der 10-jährige Preisdurchschnitt des EPEX Österreich Spot Base Monthly für die Jahre 2013 bis 2023. Die jeweilige Ausgangsbasis für die weiteren Erhöhungen sind für die jeweiligen Folgejahre der Preisdurchschnitt des EPEX Österreich Spot Base Monthly für die vorangegangenen zehn Jahre. Dabei sind Beträge auf zwei Kommastellen abzurunden.
+(7) Die Windkraft- und Photovoltaikabgabe ist vom Amt der Landesregierung als Abgabenbehörde einzuheben. Die Abgabenbehörde hat die Abgabe durch Bescheid festzusetzen. Die Festsetzung gilt auch für die folgenden Jahre, soweit nicht infolge einer Änderung der Voraussetzungen für die Festsetzung des Jahresbetrages ein neuer Abgabenbescheid zu erlassen ist.
+
+## § 22f
+<!-- {"label":"§ 22f","id":"LBG40027530","since":"2024-12-20","amended_by":"LGBl. Nr. 107/2024"} -->
+
+**§ 22f**
+**Windkraftanlagen**
+(1) Die Errichtung und der Betrieb von Windkraftanlagen sind nur in Eignungszonen zulässig. In Ausschlusszonen ist die Errichtung von Windkraftanlagen keinesfalls zulässig.
+(2) Eignungszonen sowie Ausschlusszonen sind von der Landesregierung durch Verordnung festzulegen. Ist vor Erlassung einer Verordnung eine Strategische Umweltprüfung durchzuführen (§ 16 Abs. 1 bis 3), ist der Entwurf für die Dauer von vier Wochen zur Stellungnahme aufzulegen.
+(3) Eignungszonen und Ausschlusszonen sind überörtliche Widmungsfestlegungen und als Maßnahmen der überörtlichen Raumordnung im Flächenwidmungsplan nach § 32 Abs. 3 Z 1 kenntlich zu machen. Bewilligungen auf Grund landesgesetzlicher Vorschriften sind nur zulässig, wenn sie der Verordnung nicht widersprechen.
+(4) In Eignungszonen sind die Errichtung und der Betrieb von Windkraftvorhaben mit einer Gesamtleistung von über 15 MW sowie deren Erweiterung und Änderung unabhängig von der damit verbundenen Kapazitätserhöhung zulässig.
+(5) Unter Berücksichtigung der tatsächlichen Nutzung sowie der Ziele nach § 1 Abs. 2 hat die Verordnung nach Abs. 2 jedenfalls folgende Vorgaben festzulegen:
+- 1. Mindestabstände zu geschlossenen Siedlungsgebieten, wobei zum geschlossenen Wohnbauland (§ 33 Abs. 3) ein Mindestabstand von 1 200 m einzuhalten ist;
+- 2. maximal zulässige Gesamthöhen.
+(6) Die Errichtung und der Betrieb von Windkraftanlagen in Vorrangzonen stellen ein überwiegendes öffentliches Interesse dar.
+(7) Die Errichtung und der Betrieb von Klein- und Kleinstwindkraftanlagen ist nur auf Flächen außerhalb des Ortsgebietes zulässig, die als Bauland-Betriebsgebiet oder Bauland-Industriegebiet gewidmet sind.
+
 ## § 23
 <!-- {"label":"§ 23","id":"LBG40025544","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
 
@@ -352,11 +493,11 @@ Bei Miteigentum beziehen sich die Ausnahmen gemäß lit. a und b jeweils nur auf
 (5) Die Landesregierung hat mit Verordnung einen maximalen Quadratmeterpreis für jede Gemeinde festzulegen. Die Landesregierung hat dabei von einem durchschnittlichen Kaufpreis für Grünflächen auszugehen, die aus raumplanungsfachlicher Sicht Umwidmungspotential aufweisen. Dieser Kaufpreis ist jedenfalls im Rahmen der erstmaligen Festlegung durch Gutachten von Sachverständigen für Immobilienbewertung zu ermitteln. Der Bewertungsstichtag darf nicht mehr als sechs Monate vor dem Inkrafttreten der Verordnung liegen. Zum ermittelten Kaufpreis ist ein Aufschlag für durchschnittliche Aufschließungskosten zu berücksichtigen. Im Fall erheblicher Unterschiede innerhalb des Gemeindegebietes können für Teilbereiche unterschiedliche Werte festgelegt werden. Anpassungen können anhand von fachlich geeigneten Indexwerten erfolgen. Die entsprechende Verordnung kann auch rückwirkend in Kraft gesetzt werden.
 
 ## § 24c
-<!-- {"label":"§ 24c","id":"LBG40024324","since":"2021-12-29","amended_by":"LGBl. Nr. 95/2021"} -->
+<!-- {"label":"§ 24c","id":"LBG40027517","since":"2024-12-20","amended_by":"LGBl. Nr. 107/2024"} -->
 
 **§ 24c**
 **Nachteilsausgleich durch Maßnahmen der Vertragsraumordnung**
-Zur Erreichung der Ziele der örtlichen Raumordnung kann die Gemeinde bei Vorhaben, die aufgrund erheblicher Auswirkungen auf das Orts- und Landschaftsbild oder in sonstiger Weise den Charakter der Gemeinde oder eines Teiles des Gemeindegebietes erheblich beeinflussen können, insbesondere bei Windkraftanlagen und Photovoltaikanlagen, mit den Inhabern dieser Anlagen Verträge zur Abgeltung der materiellen und immateriellen Nachteile abschließen, die der Gemeinde durch deren Bau und Betrieb erwachsen. Dies gilt nicht für Anlagen, die der Abgabenpflicht nach § 53b unterliegen.
+Zur Erreichung der Ziele der örtlichen Raumordnung kann die Gemeinde bei Vorhaben, die aufgrund erheblicher Auswirkungen auf das Orts- und Landschaftsbild oder in sonstiger Weise den Charakter der Gemeinde oder eines Teiles des Gemeindegebietes erheblich beeinflussen können, insbesondere bei Windkraftanlagen und Photovoltaikanlagen, mit den Inhabern dieser Anlagen Verträge zur Abgeltung der materiellen und immateriellen Nachteile abschließen, die der Gemeinde durch deren Bau und Betrieb erwachsen. Dies gilt nicht für Anlagen, die der Abgabenpflicht nach § 22e unterliegen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"LBG40021134","since":"2019-08-01"} -->
@@ -389,7 +530,7 @@ Zur Erreichung der Ziele der örtlichen Raumordnung kann die Gemeinde bei Vorhab
 (3) Für die Aufstellung, Anpassung oder Änderung des Interkommunalen Örtlichen Entwicklungskonzeptes sind die Bestimmungen der §§ 29 und 30 anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG40021137","since":"2019-08-01"} -->
+<!-- {"label":"§ 28","id":"LBG40027599","since":"2024-12-20","amended_by":"LGBl. Nr. 108/2024"} -->
 
 **§ 28**
 **Inhalt des Örtlichen Entwicklungskonzeptes**
@@ -463,7 +604,7 @@ notwendig wird.
 (4) Die Landesregierung hat die Form der Flächenwidmungspläne und die Verwendung bestimmter Planzeichen durch Verordnung zu regeln.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40026215","since":"2024-03-01","amended_by":"LGBl. Nr. 11/2024"} -->
+<!-- {"label":"§ 32","id":"LBG40027597","since":"2024-12-20","amended_by":"LGBl. Nr. 108/2024"} -->
 
 **§ 32**
 **Inhalt des Flächenwidmungsplanes**
@@ -477,7 +618,7 @@ notwendig wird.
 (6) (Anm.: entfallen mit LGBl. Nr. 11/2024)
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40026216","since":"2024-03-01","amended_by":"LGBl. Nr. 11/2024"} -->
+<!-- {"label":"§ 33","id":"LBG40027598","since":"2024-12-20","amended_by":"LGBl. Nr. 108/2024"} -->
 
 **§ 33**
 **Bauland**
@@ -563,85 +704,16 @@ Als Baugebiete für Ferienwohnhäuser, Feriensiedlungen (Feriendörfer) und Feri
 - 3. deren widmungsgemäße Verwendung keine übermäßige Belastung des Naturhaushaltes sowie keine grobe Störung des Landschafts- und Ortsbildes nach sich zieht.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40025550","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
+<!-- {"label":"§ 37","id":"LBG40027518","since":"2024-12-20","amended_by":"LGBl. Nr. 107/2024"} -->
 
 **§ 37**
-**Einkaufszentren und Supermärkte**
-(1) Bei der Errichtung, wesentlichen Erweiterung oder wesentlichen Änderung von Einkaufszentren und Supermärkten sind folgende Ziele zu beachten:
-- 1. eine flächendeckende Nahversorgung der Bevölkerung ist sicherzustellen. Die Verteilung der Standorte für Einkaufszentren und Supermärkte soll für die Bevölkerung eine möglichst einfache und rasche Erreichbarkeit der Versorgungseinrichtungen, insbesondere auch mit öffentlichen Verkehrsmitteln, zu Fuß und/oder mit dem Fahrrad gewährleisten;
-- 2. gewachsene Ortskerne sollen in ihrer Zentrumsfunktion gestärkt werden, insbesondere in ihrer Funktion als Standorte für den Einzelhandel mit Waren des täglichen Bedarfs. Lokale und regionale Arbeitsplätze sollen gesichert werden;
-- 3. bei der Errichtung, wesentlichen Erweiterung oder wesentlichen Änderung von Einkaufszentren und Supermärkten ist die Flächeninanspruchnahme so gering wie möglich zu halten;
-- 4. Einkaufszentren und Supermärkte sind so zu gestalten, dass sie den Erfordernissen des Klimaschutzes und der Klimawandelanpassung entsprechen.
-(2) Supermärkte sind Handelsbetriebe für Lebensmittel und andere Waren des täglichen Bedarfs mit einer Verkaufsfläche von 80 m² bis zu 500 m². Einkaufszentren im Sinne dieses Gesetzes sind für den überörtlichen Bedarf bestimmte Handelsbetriebe samt den damit im Zusammenhang stehenden Dienstleistungseinrichtungen, in denen auf einer wirtschaftlich, baulich oder funktionell zusammenhängenden Verkaufsfläche,
-- 1. ab 500 m², Güter verschiedener Warengruppen oder
-- 2. ab 500 m², Lebensmittel und andere Waren des täglichen Bedarfes
-angeboten werden.
-(3) Zur Verkaufsfläche gehören alle Flächen, die für die Kunden bestimmt und zugänglich sind und der Präsentation von Waren dienen, ausgenommen sind beispielsweise Stiegenhäuser, Gänge, Hausflure, Sanitär-, Sozial- und Lagerräume und Technikräume. Mehrere Gebäude oder Gebäudeteile, einschließlich damit im Zusammenhang stehender sonstiger Anlagen, gelten als ein Einkaufszentrum nach Abs. 2, wenn sie in einem räumlichen Naheverhältnis stehen und
-- 1. eine bauliche, funktionale oder organisatorische Einheit bilden oder
-- 2. in wirtschaftlicher oder organisatorischer Hinsicht die Wirkung eines nach einem Gesamtkonzept betriebenen Einkaufszentrums haben.
-(4) Die Errichtung, wesentliche Erweiterung oder wesentliche Änderung von Einkaufszentren gemäß Abs. 2 Z 1 ist nach Maßgabe der folgenden Absätze nur zulässig
-- 1. in Orten, die Zentren mit einem Schwerpunktangebot an öffentlichen und privaten Dienst- und Versorgungsleistungen sowie Bildungs- und Kulturangeboten mit überörtlicher Reichweite bilden, wobei zwischen überregionalen, regionalen und kleinregionalen Zentren zu unterscheiden ist,
-- 2. in Orten, die über überdurchschnittlich gute Standortvoraussetzungen und -potentiale für zukunftsorientierte und qualifizierte Betriebsansiedlungen, Betriebserweiterungen und Betriebsverlagerungen mit überregionaler Bedeutung verfügen oder
-- 3. in Orten, die insbesondere unter Berücksichtigung der besonderen Wirtschafts-, Versorgungs- und Tourismusfunktion durch Verordnung der Landesregierung als Einkaufsorte festgelegt werden.
-Orte im Sinne der Z 1 und 2 sind mit Verordnung der Landesregierung gemäß § 13 festzulegen.
-(5) Die Errichtung, wesentliche Erweiterung oder wesentliche Änderung von Supermärkten und Einkaufszentren gemäß Abs. 2 Z 2 ist nur zulässig, wenn sich diese in Ortskernlage einer Gemeinde befinden. Eine Ortskernlage besteht, wenn in einem verordneten Örtlichen Entwicklungskonzept gemäß § 26 ein Ortskern nach dem Stand der Technik abgegrenzt worden ist. Verfügt eine Gemeinde nicht über eine Ortskernabgrenzung in ihrem örtlichen Entwicklungskonzept gemäß § 26, so ist eine Ortskernlage gegeben, wenn der Standort alle folgenden Kriterien erfüllt:
-- 1. der Standort ist an vier Seiten von ortskernrelevanten Baulandwidmungen (BW, BD, BG, BM, BfW) umgeben,
-- 2. an mindestens drei Seiten der umgebenden ortskernrelevanten Baulandwidmungen besteht ein Hauptgebäude,
-- 3. in max. 500 m Entfernung (Abstand von Grundgrenze zu Grundgrenze) befinden sich mindestens drei der folgenden zentrumsbildenden Einrichtungen: Gemeindeamt, Kirche, Schule, Kindergarten, Gastronomiebetrieb, Arzt,
-- 4. die bestehenden Raumstrukturen im Nahbereich des Standortes bilden hinsichtlich Bebauungsform, Dichte und Nutzungsmischung ein charakteristisches Ortszentrum aus.
-Der Nachweis, dass die Kriterien erfüllt sind, ist vom Projektwerber im Zuge des Bewilligungsverfahrens vorzulegen.
-(6) Eine wesentliche Erweiterung oder wesentliche Änderung eines bestehenden Supermarkts außerhalb der Ortskernlage gemäß Abs. 5 ist ausnahmsweise zulässig, wenn gleichzeitig ein Supermarkt in Ortskernlage in derselben oder einer anderen Gemeinde errichtet oder ein bestehendes Gebäude der Verwendung als Supermarkt zugeführt wird. Die Verkaufsfläche des bestehenden Supermarkts kann um die Fläche des zusätzlich betriebenen Supermarkts, jedoch maximal um 300 m², erweitert werden. Der Betrieb des zusätzlich betriebenen Supermarktes ist langfristig sicherzustellen.
-(7) Die Errichtung, wesentliche Erweiterung oder wesentliche Änderung von Einkaufszentren und Supermärkten ist nur unter Einhaltung der folgenden Kriterien zulässig:
-- 1. Bei Neubauten oder Umbauten mit einer Vergrößerung der Verkaufsfläche, sind mindestens zwei oberirdische Geschoße zu errichten.
-- 2. Bei der Verkehrsorganisation und der Parkplatzgestaltung ist auf Klimaschutz und Klimawandelanpassung Rücksicht zu nehmen. Dies umfasst:
-  - a) die Oberflächengestaltung (insbesondere der Parkplätze) ist mit einer maximal möglichen Versickerungsleistung auszuführen. Nicht befahr- oder begehbare Flächen sind zu begrünen;
-  - b) je fünf Parkplätze ist mindestens ein Baum zu pflanzen und dauerhaft zu erhalten;
-  - c) die Zahl der oberirdischen Stellplätze ist mit maximal einem Stellplatz je 30 m² Verkaufsfläche zu begrenzen;
-  - d) zehn Prozent der Stellplätze für PKW und Fahrräder, jedoch jeweils mindestens zwei, sind als E-Ladestellen auszuführen;
-  - e) Parkplätze sind so auszugestalten, dass Fußgeher und Radfahrer gegenüber dem Pkw-Verkehr Vorrang haben;
-  - f) der Standort ist an das bestehende Fuß- und Radwegenetz anzubinden;
-  - g) in Eingangsnähe sind für je 50 m² Verkaufsfläche mindestens zwei überdachte diebstahlsichere Stellplätze für Fahrräder zu errichten.
-- 3. Dachflächen sind mit PV-Anlagen auszustatten. Dachflächen sowie Teile von Dachflächen, auf denen dies nicht möglich ist, sind zu begrünen. Ausgenommen sind jene Flächen, bei denen dies technisch bedingt nicht möglich ist.
-- 4. Die Gebäude und Parkplatzflächen sind so auszugestalten, dass sie sich in das bestehende Ortsbild einfügen.
-- 5. Im Sinne einer Mehrfachnutzung sind in Abstimmung mit der Standortgemeinde Parkplätze auch außerhalb der Geschäftszeiten nutzbar zu machen.
-- 6. Neu errichtete Gebäude sind zumindest als Niedrigstenergiegebäude auszuführen.
-(8) Für neu errichtete Einkaufszentren ist im Falle der Aufgabe der Nutzung als Einkaufszentrum sicherzustellen, dass eine widmungsgemäße Nachnutzung erfolgt und im Falle fehlender Nachnutzung sämtliche Gebäude und versiegelte Freiflächen rückgebaut werden. Dazu ist bei der Bewilligung gemäß Abs. 10 ein Nachnutzungskonzept vorzulegen. Zur Sicherung des Rückbaus ist eine Bankgarantie zu hinterlegen. Der Standortgemeinde ist die Option eines Ankaufs zu marktüblichen Preisen der dann ungenutzten Grundstücke anzubieten.
-(9) Für Supermärkte gemäß Abs. 2 mit einer Verkaufsfläche von 80 bis 300 m2 kann von den Erfordernissen des Abs. 5 Z 3 hinsichtlich des Abstands von max. 500 m und des Vorliegens der drei Einrichtungen in berücksichtigungswürdigen Einzelfällen abgesehen werden und sind die Regelungen des Abs. 7 Z 1 bis 4 nicht anzuwenden.
-(10) Die Errichtung, wesentliche Erweiterung oder wesentliche Änderung von Supermärkten und Einkaufszentren sowie die Verwendung eines bestehenden Gebäudes als Supermarkt oder Einkaufszentrum im Sinne des Abs. 2 bedarf - unbeschadet der nach anderen gesetzlichen Vorschriften erforderlichen Bewilligungen - einer Bewilligung der Bezirksverwaltungsbehörde. Dem Ansuchen sind folgende Unterlagen in dreifacher Ausfertigung anzuschließen:
-- 1. Einreichpläne (Lageplan mit Parkplatzgestaltung, Grundriss, Ansichten),
-- 2. eine Projektbeschreibung samt Branchenmix,
-- 3. ein Gestaltungskonzept betreffend die Außenanlagen,
-- 4. eine Darstellung, wie die Gestaltungskriterien für Supermärkte und Einkaufszentren erfüllt werden und
-- 5. der Nachweis der Ortskernlage gemäß Abs. 5.
-Für Einkaufszentren ist zudem ein Nachnutzungskonzept gemäß Abs. 8 vorzulegen.
-(11) Die Bewilligung gemäß Abs. 10 ist - erforderlichenfalls unter Vorschreibung von Auflagen oder Bedingungen - mit Bescheid zu erteilen, wenn
-- 1. die für die Errichtung vorgesehenen Flächen für Einkaufszentren gemäß Abs. 2 Z 1 als Bauland-Geschäftsgebiet oder Bauland-Betriebsgebiet ausgewiesen sind und es sich um einen Standort im Sinne des Abs. 4 handelt,
-- 2. die für die Errichtung vorgesehenen Flächen für Einkaufszentren gemäß Abs. 2 Z 2 als Bauland-Geschäftsgebiet, Bauland-Betriebsgebiet, Bauland-Dorfgebiet oder Bauland-gemischtes Baugebiet ausgewiesen sind und es sich um einen Standort in Ortskernlage im Sinne des Abs. 5 handelt,
-- 3. eine geeignete Verkehrserschließung vorhanden ist und eine Überlastung der Verkehrsinfrastruktur vermieden wird,
-- 4. im Hinblick auf das vorgelegte Gestaltungskonzept eine grobe Störung des Orts- und Landschaftsbildes, sowie im Hinblick auf die Eingliederung in die Umgebung generell eine grobe Störung des Orts- und Landschaftsbildes nicht zu befürchten ist und die Kriterien gemäß Abs. 7 erfüllt werden,
-- 5. überörtliche Interessen der Energieversorgung nicht beeinträchtigt werden,
-- 6. sonstige Interessen der überörtlichen Raumplanung nicht beeinträchtigt werden,
-- 7. das beantragte Einkaufszentrum gemäß Abs. 2 Z 2
-  - a) in einem Ort liegt, der ein überregionales Zentrum mit einem Schwerpunktangebot an öffentlichen und privaten Dienst- und Versorgungsleistungen sowie Bildungs- und Kulturangeboten mit überörtlicher Reichweite bildet und die Verkaufsfläche für Lebensmittel und andere Waren des täglichen Bedarfes nicht mehr als 1 300 m² beträgt,
-  - b) in einem Ort liegt, der ein regionales Zentrum mit einem Schwerpunktangebot an öffentlichen und privaten Dienst- und Versorgungsleistungen sowie Bildungs- und Kulturangeboten mit überörtlicher Reichweite bildet oder, der über überdurchschnittlich gute Standortvoraussetzungen und -potentiale für zukunftsorientierte und qualifizierte Betriebsansiedlungen, Betriebserweiterungen und Betriebsverlagerungen mit überregionaler Bedeutung verfügt und die Verkaufsfläche für Lebensmittel und andere Waren des täglichen Bedarfes nicht mehr als 1 100 m² beträgt,
-  - c) in einem Ort liegt, der ein kleinregionales Zentrum mit einem Schwerpunktangebot an öffentlichen und privaten Dienst- und Versorgungsleistungen sowie Bildungs- und Kulturangeboten mit überörtlicher Reichweite bildet oder Orten gemäß Abs. 4 Z 3 und die Verkaufsfläche für Lebensmittel und andere Waren des täglichen Bedarfes nicht mehr als 800 m² beträgt.
-- 8. beim beantragten Einkaufszentrum die Nachnutzung gemäß Abs. 8 sichergestellt ist.
-(12) Parteistellung im Bewilligungsverfahren haben die Burgenländische Landesumweltanwaltschaft gemäß § 3 des Gesetzes über die Burgenländische Landesumweltanwaltschaft - Bgld. L-UAG, LGBl. Nr. 78/2002, in der jeweils geltenden Fassung, und die Landesregierung. Die Landesregierung ist berechtigt, die Interessen der überörtlichen Raumordnung als subjektives Recht im Verfahren geltend zu machen, Rechtsmittel zu ergreifen und Revision an den Verwaltungsgerichtshof zu erheben. Davon wird eine allfällige Parteistellung der Landesregierung als Träger von Privatrechten nicht beeinträchtigt.
-(13) Im Bewilligungsverfahren ist der Standortgemeinde durch Übermittlung der Einreichunterlagen gemäß Abs. 9 Gelegenheit zu geben, binnen sechs Wochen Stellung zu nehmen. Die Wirtschaftskammer Burgenland und die Kammer für Arbeiter und Angestellte für das Burgenland sind gleichzeitig von der jeweiligen Einleitung eines Bewilligungsverfahrens in Kenntnis zu setzen.
-(14) Die Bewilligung erlischt, wenn
-- 1. das Bauvorhaben nicht binnen zwei Jahren nach Rechtskraft der Bewilligung begonnen wird oder
-- 2. das Vorhaben nicht innerhalb von fünf Jahren nach Beginn der Durchführung fertiggestellt wird.
-Eine Fristverlängerung kann in begründeten Fällen gewährt werden. Wird gegen die Bewilligung Beschwerde an den Verwaltungsgerichtshof oder den Verfassungsgerichtshof erhoben, ist der Fristenlauf bis zur Entscheidung darüber unterbrochen.
+(Anm.: entfallen mit LGBl. Nr. 107/2024)
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40025551","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
+<!-- {"label":"§ 38","id":"LBG40027519","since":"2024-12-20","amended_by":"LGBl. Nr. 107/2024"} -->
 
 **§ 38**
-**Strafbestimmung**
-Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 7 300 Euro zu bestrafen, wer
-- 1. entgegen § 37 Abs. 10 ein Einkaufszentrum ohne Bewilligung errichtet, wesentlich erweitert, wesentlich ändert oder ein bestehendes Gebäude als Einkaufszentrum verwendet und diesen rechtswidrigen Zustand aufrecht erhält,
-- 2. die in der Bewilligung gemäß § 37 Abs. 11 vorgeschriebenen Auflagen nicht erfüllt oder sonst von der Bewilligung abweicht und diesen rechtswidrigen Zustand aufrecht erhält;
-- 3. als Inhaberin oder Inhaber eines Betriebes, der in den Anwendungsbereich der Richtlinie 2012/18/EU zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG, ABl. Nr. L 197 vom 24.07.2012 S. 1, fällt, der zuständigen Behörde Informationen zu den vom Betrieb ausgehenden Risiken, die die Behörde gemäß § 33 Abs. 3 Z 4 verlangt, nicht innerhalb der gesetzten Frist vorlegt.
+(Anm.: entfallen mit LGBl. Nr. 107/2024)
 
 ## § 39
 <!-- {"label":"§ 39","id":"LBG40021148","since":"2019-08-01"} -->
@@ -916,62 +988,22 @@ Vorbehaltsflächen ausgewiesen werden.
 (4) Für das Verfahren vor dem Landesverwaltungsgericht zur Ermittlung der Entschädigung, für deren Feststellung im Wege des Übereinkommens sowie für die Wahrnehmung der Ansprüche, welche dritten Personen auf die Befriedigung aus der Entschädigung auf Grund ihrer dinglichen Rechte zustehen, ist das Eisenbahn-Enteignungsentschädigungsgesetz - EisbEG, BGBl. Nr. 71/1954, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010, anzuwenden.
 
 ## § 53a
-<!-- {"label":"§ 53a","id":"LBG40026056","since":"2023-12-23","amended_by":"LGBl. Nr. 100/2023"} -->
+<!-- {"label":"§ 53a","id":"LBG40027520","since":"2024-12-20","amended_by":"LGBl. Nr. 107/2024"} -->
 
 **§ 53a**
-**Photovoltaikanlagen**
-(1) Anlagen zur Gewinnung von Elektrizität durch Sonnenenergie (Photovoltaikanlagen) sind vorrangig auf Dächern oder gebäudeintegriert zu errichten.
-(2) Wenn die Errichtung einer Photovoltaikanlage gemäß Abs. 1 nicht möglich ist, ist bei Erfüllung aller sonstigen gesetzlichen Vorgaben die Errichtung einer Photovoltaikanlage auf einer geeigneten Freifläche zulässig, wenn folgende Voraussetzungen erfüllt sind:
-- 1. Die Photovoltaikanlage dient vorrangig der Deckung des Eigenbedarfs des zugehörigen Gebäudes.
-- 2. Die Photovoltaikanlage wird auf der Widmungsfläche des zugehörigen Gebäudes oder auf der dem Gebäude zuordenbaren Widmungsfläche „Grünfläche-Hausgärten“ errichtet, wobei die zulässigen Widmungsflächen für die zugehörigen Gebäude auf die Widmungskategorien gemäß § 33 Abs. 3 Z 1 bis 6 und 9 eingeschränkt sind.
-- 3. Die Modulfläche der Photovoltaikanlage beträgt höchstens 35 m². Auf Betriebs- und Industriegebietsflächen ist die Modulfläche auf 200 m² beschränkt.
-(3) Die Errichtung von Photovoltaikanlagen, welche die Flächenbegrenzungen des Abs. 2 Z 3 übersteigen, ist nur in Eignungszonen zulässig, die von der Landesregierung durch Verordnung festzulegen sind. Dabei ist auf aus raumplanungsfachlicher Sicht zu bestimmende Ausschluss- und Konfliktkriterien, meteorologische Gegebenheiten und die Möglichkeiten aktueller sowie künftiger Netzeinspeisung Bedacht zu nehmen. Wichtige energiewirtschaftliche Interessen können das Ziel der Vermeidung nachteiliger Beeinflussungen des Landschaftsbildes (§ 1 Abs. 2 Z 4) überwiegen. Vorliegende Konzepte für eine qualifizierte Nutzung der betroffenen Flächen sind besonders zu berücksichtigen. Eine qualifizierte Nutzung besteht für Anlagen, die
-- 1. von einer Bürgerenergiegemeinschaft oder einer Erneuerbare-Energie-Gemeinschaft betrieben werden,
-- 2. eine Beteiligung von Bürgerinnen und Bürgern an der Energieproduktion oder der Finanzierung einer Photovoltaikanlage vorsehen,
-- 3. eine landwirtschaftliche Nutzung weiterhin ermöglichen,
-- 4. eine kombinierte Netznutzung mit Windkraftanlagen vorsehen,
-- 5. die Netzeinspeisung mit Energiespeicherung kombinieren oder
-- 6. die Eigenversorgung von Betriebsstätten im Burgenland (Direktleitung) sicherstellen.
-Die Verordnung besteht aus dem Wortlaut und der planlichen Darstellung. Ist vor Erlassung einer Verordnung eine Strategische Umweltprüfung durchzuführen (§ 16 Abs. 1 bis 3), ist der Entwurf für die Dauer von vier Wochen zur Stellungnahme aufzulegen.
-(4) Die Eignungszone ist als Maßnahme der überörtlichen Raumplanung im Flächenwidmungsplan ersichtlich zu machen. Bewilligungen von Photovoltaikanlagen mit einer Flächeninanspruchnahme von über 10 ha auf Grund landesgesetzlicher Vorschriften sind nur zulässig, wenn sie der Verordnung nicht widersprechen. Photovoltaikanlagen, welche die Flächenbegrenzungen des Abs. 2 Z 3 übersteigen und weniger als 10 ha Fläche in Anspruch nehmen, sind überdies nur auf Flächen mit einer entsprechenden Widmung (Ausweisung von Grünflächen mit gesonderter Ausweisung gemäß § 40 Abs. 2 für Photovoltaik) zulässig.
-(5) Photovoltaikanlagen, die mittels Direktleitung
-- 1. an Betriebsstätten angebunden sind, oder
-- 2. an kommunale Einrichtungen der Daseinsvorsorge angebunden sind,
-und deren Energieproduktion zu mindestens 70% zur Versorgung der zugehörigen Betriebsstätte oder kommunalen Einrichtung vorgesehen ist (Eigenversorgungsanlagen), können im Fall der Z 1 auf sich in einer Eignungszone gemäß Abs. 4 befindlichen Betriebs- oder Industriegebietsflächen und im Fall der Z 2 auf sich in einer Eignungszone gemäß Abs. 4 befindlichen Grünflächen mit gesonderter Ausweisung gemäß § 40 Abs. 2 errichtet werden, wenn die betreffende Fläche in einem räumlichen und funktionellen Zusammenhang mit der Betriebsstätte oder der kommunalen Einrichtung steht. Genehmigungen für Eigenversorgungsanlagen auf Betriebs- oder Industriegebietsflächen sowie Grünflächen mit gesonderter Ausweisung gemäß § 40 Abs. 2 nach den Bestimmungen des Burgenländischen Elektrizitätswesengesetzes 2006 - Bgld. ElWG 2006, LGBl. Nr. 59/2006 in der jeweils geltenden Fassung, sowie des Burgenländischen Baugesetzes 1997 - Bgld. BauG, LGBl. Nr. 10/1998 in der jeweils geltenden Fassung, erlöschen, wenn der Betrieb der zugehörigen Betriebsstätte oder kommunalen Einrichtung dauernd eingestellt wird.
-(6) Die Errichtung und der Betrieb von Photovoltaikanlagen im Sinne der Abs. 3, 4 und 5 stellen ein vorrangiges öffentliches Interesse dar.
+(Anm.: entfallen mit LGBl. Nr. 107/2024)
 
 ## § 53b
-<!-- {"label":"§ 53b","id":"LBG40026057","since":"2023-12-23","amended_by":"LGBl. Nr. 100/2023"} -->
+<!-- {"label":"§ 53b","id":"LBG40027521","since":"2024-12-20","amended_by":"LGBl. Nr. 107/2024"} -->
 
 **§ 53b**
-**Windkraft- und Photovoltaikabgabe**
-(1) Als Ausgleich für die durch
-- 1. Photovoltaikanlagen gemäß § 53a Abs. 3,
-- 2. Photovoltaikanlagen im Sinne des § 56 Abs. 12 auf Grünflächen mit gesonderter Ausweisung gemäß § 40 Abs. 2 für Photovoltaik und für Anlagen zur Erzeugung erneuerbarer Energie,
-- 3. Windkraftanlagen gemäß § 53c,
-- 4. Windkraftanlagen im Sinne des § 56 Abs. 12 auf Grünflächen mit gesonderter Ausweisung gemäß § 40 Abs. 2 für Windkraftanlagen,
-bewirkte Belastung des Landschaftsbildes erhebt das Land eine Abgabe auf alle Windkraft- und Photovoltaikanlagen gemäß Z 1 bis 4.
-(2) Die Windkraft- und die Photovoltaikabgabe sind gemeinschaftliche Landesabgaben gemäß § 6 Abs. 1 Z 4 lit. a Finanz-Verfassungsgesetz 1948 - F-VG 1948, BGBl. Nr. 45/1948, in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2012. Sie fallen zu 50% dem Land und zu 50% jener Gemeinde zu, in deren Gemeindegebiet die Anlage errichtet wurde. Das Land hat den Gemeinden die Ertragsanteile bis 15. April des Folgejahres zu überweisen. Die Landesabgabe fließt zur Gänze sozialen Zwecken zu.
-(3) Zur Entrichtung der Abgabe ist die Inhaberin oder der Inhaber der Genehmigung zur Errichtung und zum Betrieb der Anlage gemäß dem Burgenländischen Elektrizitätswesengesetz 2006 - Bgld. ElWG 2006, LGBl. Nr. 59/2006, und in Fällen, in denen eine solche Genehmigung nicht erforderlich ist, die Inhaberin oder der Inhaber der Baubewilligung verpflichtet. Ein Inhaberwechsel ist der Abgabenbehörde anzuzeigen. Bis zum Einlangen dieser Anzeige bleibt die frühere Inhaberin oder der frühere Inhaber Abgabenschuldnerin oder Abgabenschuldner.
-(4) Der Abgabenanspruch entsteht mit der Fertigstellung der Anlage und endet mit deren Abbruch. Die erstmalige Abgabe wird drei Monate nach Ablauf des Monats der Fertigstellung, jede weitere zum 30. Juni eines jeden Jahres fällig. Die Inhaberin oder der Inhaber der Bewilligung hat die Abgabe spätestens am Fälligkeitstag an das Land zu entrichten. Die Abgabenbehörde kann die Genehmigungsbehörde gemäß § 53b Abs. 3 im Rahmen des Verfahrens zur Abgabenfestsetzung auffordern, der Abgabenbehörde den Namen der Inhaberin oder des Inhabers der Genehmigung bzw. Bewilligung gemäß § 53b Abs. 3, ihre oder seine Kontaktdaten wie insbesondere die Adresse sowie Standort, Leistung, Fläche und Genehmigungsdauer der Anlage zu übermitteln. Die Abgabenbehörde ist berechtigt, diese Daten zu verarbeiten, soweit dies für die Einhebung, die zwangsweise Einbringung und die übrigen Aufgaben der Abgabenbehörde im Zusammenhang mit dieser Abgabe erforderlich ist. Die Einhebung und zwangsweise Einbringung und die übrigen Aufgaben der Abgabenbehörde obliegen dem Amt der Landesregierung als Abgabenbehörde.
-(5) Die Landesregierung hat die Höhe der Abgaben unter Bedachtnahme auf die Flächengröße der Photovoltaikanlagen und die Höhe und Leistung der Windkraftanlagen durch Verordnung festzusetzen. Die Verordnung kann auch rückwirkend in Kraft gesetzt werden. In dieser Verordnung kann für Photovoltaikanlagen maximal eine jährliche Abgabe in Höhe von 1 400 Euro pro Hektar beanspruchter Fläche und für Windkraftanlagen maximal eine jährliche Abgabe in Höhe von 3 000 Euro pro Megawatt vorgesehen werden. Für Anlagen, die bereits vor Inkrafttreten des Gesetzes LGBl. Nr. 42/2022 rechtskräftig genehmigt und fertiggestellt wurden, sind Abgaben schrittweise bis zur maximal jährlichen Abgabe wie folgt vorgesehen: Für Photovoltaikanlagen erfolgt ein linearer Anstieg von einer minimalen Abgabe in Höhe von 700 Euro pro Hektar bis zur maximalen Abgabe über eine Laufzeit von 4 Jahren, für Windkraftanlagen erfolgt ein linearer Anstieg von einer minimalen Abgabe in Höhe von 800 Euro pro Megawatt bis zur maximalen Abgabe über eine Laufzeit von 4 Jahren.
-(6) Die Landesregierung hat den Betrag gemäß Abs. 5 entsprechend den Änderungen des von der Statistik Austria verlautbarten Verbraucherpreisindex 2020 oder eines an dessen Stelle tretenden Index neu festzusetzen, wenn die Änderung des Index seit der letzten Festsetzung mindestens 5% beträgt. Dabei sind Beträge ab einschließlich 0,5 Cent auf den nächsten vollen Centbetrag aufzurunden und Beträge unter 0,5 Cent abzurunden.
-(7) Die Windkraft- und Photovoltaikabgabe ist vom Amt der Landesregierung als Abgabenbehörde einzuheben. Die Abgabenbehörde hat die Abgabe durch Bescheid festzusetzen. Die Festsetzung gilt auch für die folgenden Jahre, soweit nicht infolge einer Änderung der Voraussetzungen für die Festsetzung des Jahresbetrages ein neuer Abgabenbescheid zu erlassen ist.
+(Anm.: entfallen mit LGBl. Nr. 107/2024)
 
 ## § 53c
-<!-- {"label":"§ 53c","id":"LBG40025560","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
+<!-- {"label":"§ 53c","id":"LBG40027522","since":"2024-12-20","amended_by":"LGBl. Nr. 107/2024"} -->
 
 **§ 53c**
-**Windkraftanlagen**
-(1) Die Errichtung und der Betrieb von Windkraftanlagen sind nur in Eignungszonen zulässig. In Ausschlusszonen ist die Errichtung von Windkraftanlagen keinesfalls zulässig.
-(2) Eignungszonen sowie Ausschlusszonen sind von der Landesregierung durch Verordnung festzulegen. Ist vor Erlassung einer Verordnung eine Strategische Umweltprüfung durchzuführen (§ 16 Abs. 1 bis 3), ist der Entwurf für die Dauer von vier Wochen zur Stellungnahme aufzulegen.
-(3) Eignungszonen und Ausschlusszonen sind überörtliche Widmungsfestlegungen und als Maßnahmen der überörtlichen Raumordnung im Flächenwidmungsplan nach § 32 Abs. 3 Z 1 kenntlich zu machen. Bewilligungen auf Grund landesgesetzlicher Vorschriften sind nur zulässig, wenn sie der Verordnung nicht widersprechen.
-(4) In Eignungszonen sind die Errichtung und der Betrieb von Windkraftvorhaben mit einer Gesamtleistung von über 15 MW sowie deren Erweiterung und Änderung unabhängig von der damit verbundenen Kapazitätserhöhung zulässig.
-(5) Unter Berücksichtigung der tatsächlichen Nutzung sowie der Ziele nach § 1 Abs. 2 hat die Verordnung nach Abs. 2 jedenfalls folgende Vorgaben festzulegen:
-- 1. Mindestabstände zu geschlossenen Siedlungsgebieten, wobei zum geschlossenen Wohnbauland (§ 33 Abs. 3) ein Mindestabstand von 1 200 m einzuhalten ist;
-- 2. maximal zulässige Gesamthöhen.
-(6) Die Errichtung und der Betrieb von Windkraftanlagen in Vorrangzonen stellen ein vorrangiges öffentliches Interesse dar.
-(7) Die Errichtung und der Betrieb von Klein- und Kleinstwindkraftanlagen ist nur auf Flächen außerhalb des Ortsgebietes zulässig, die als Bauland-Betriebsgebiet oder Bauland-Industriegebiet gewidmet sind.
+(Anm.: entfallen mit LGBl. Nr. 107/2024)
 
 ## § 54
 <!-- {"label":"§ 54","id":"LBG40021163","since":"2019-08-01"} -->
@@ -984,15 +1016,15 @@ bewirkte Belastung des Landschaftsbildes erhebt das Land eine Abgabe auf alle Wi
 (2) Aufsichtsbehörde im Sinne der §§ 86 ff der Bgld. GemO 2003, der §§ 84 ff des EisStR 2003 und der §§ 83 ff des Ruster StR 2003 ist die Landesregierung.
 
 ## § 55
-<!-- {"label":"§ 55","id":"LBG40021164","since":"2019-08-01"} -->
+<!-- {"label":"§ 55","id":"LBG40027523","since":"2024-12-20","amended_by":"LGBl. Nr. 107/2024"} -->
 
 **§ 55**
 **Behörden für Einkaufszentren**
-(1) Für die Besorgung der Angelegenheiten der §§ 37 und 38 ist die Bezirksverwaltungsbehörde in erster Instanz zuständig.
+(1) Für die Besorgung der Angelegenheiten der §§ 22b und 22c ist die Bezirksverwaltungsbehörde in erster Instanz zuständig.
 (2) Soweit Maßnahmen, die in die Zuständigkeit der Bezirksverwaltungsbehörden fallen, sich auf Sprengel mehrerer Bezirksverwaltungsbehörden beziehen, geht die Zuständigkeit auf die Landesregierung über.
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40026217","since":"2024-03-01","amended_by":"LGBl. Nr. 11/2024"} -->
+<!-- {"label":"§ 56","id":"LBG40027524","since":"2024-12-20","amended_by":"LGBl. Nr. 107/2024"} -->
 
 **§ 56**
 **Übergangsbestimmungen**
@@ -1009,11 +1041,12 @@ bewirkte Belastung des Landschaftsbildes erhebt das Land eine Abgabe auf alle Wi
 (11) Flächenidente Änderungen von Photovoltaikanlagen im Sinne des § 53a Abs. 4 sind auch dann zulässig, wenn sie sich nicht in einer verordneten Eignungszone befinden.
 (12) Auf zum Zeitpunkt des Inkrafttretens von überörtlichen Entwicklungsprogrammen oder Eignungszonen bereits gewidmeten Flächen dürfen der Widmung entsprechende Anlagen auch dann errichtet, betrieben und abgeändert werden, wenn sie nicht vom räumlichen Geltungsbereich des überörtlichen Entwicklungsprogrammes oder der Eignungszone umfasst sind.
 (13) Abweichend von § 53b Abs. 4 entsteht der Abgabeanspruch für bereits errichtete Windkraftanlagen (§ 53b Abs. 5 Satz 3) mit dem Inkrafttreten der Novelle LGBl. Nr. 42/2022 und wird erstmals drei Monate nach Ablauf des Monates von dessen Inkrafttreten fällig. Die Höhe dieser Abgabe ist für das Jahr 2022 anteilsmäßig in Bezug zum Jahresbetrag gemäß § 53b Abs. 5 nur für den nach dem Inkrafttreten des Gesetzes verbleibenden Zeitraum festzusetzen.
+(13a) Eine rückwirkende marktpreisabhängige Erhöhung der Abgaben gemäß § 22e Abs. 6 in der Fassung der Novelle LGBl. Nr. 107/2024 ist zulässig, soweit diese angemessen ist.
 (14) Für Verfahren über Einkaufszentren im Sinne des § 37 Abs. 2 des Burgenländischen Raumplanungsgesetzes 2019 - Bgld. RPG 2019, die bis 30. Juni 2023 anhängig gemacht werden und für die bereits erhebliche Investitionen für die Errichtung der Infrastruktur getätigt wurden, sind die Bestimmungen des § 37 Burgenländischen Raumplanungsgesetz 2019, in der Fassung des Gesetzes LGBl. Nr. 90/2022, anzuwenden.
 (15) Für Verfahren zur Erlassung oder Änderung von Bebauungsplänen (Teilbebauungsplänen) die vor Inkrafttreten der Novelle LGBl. Nr. 34/2023 anhängig gemacht wurden, sind die Bestimmungen des § 47 Burgenländisches Raumplanungsgesetz 2019, in der Fassung des Gesetzes LGBl. Nr. 90/2022, anzuwenden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"LBG40024323","since":"2021-12-29","amended_by":"LGBl. Nr. 95/2021"} -->
+<!-- {"label":"§ 57","id":"LBG40027591","since":"2024-12-20","amended_by":"LGBl. Nr. 108/2024"} -->
 
 **§ 57**
 **Umsetzungshinweise**
@@ -1031,7 +1064,7 @@ Durch das vorliegende Gesetz werden folgende Richtlinien der Europäischen Gemei
 Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission und der Bestimmungen der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36 des Europäischen Parlaments und des Rates notifiziert (Notifikationsnummer 2019/116/A).
 
 ## § 59
-<!-- {"label":"§ 59","id":"LBG40026218","since":"2024-03-01","amended_by":"LGBl. Nr. 11/2024"} -->
+<!-- {"label":"§ 59","id":"LBG40027525","since":"2024-12-20","amended_by":"LGBl. Nr. 107/2024"} -->
 
 **§ 59**
 **Inkrafttreten, Außerkrafttreten**
@@ -1049,3 +1082,4 @@ Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/E
 - 1. § 24a Abs. 2 Z 9 mit 1. Jänner 2022,
 - 2. § 24a Abs. 7 mit dem der Kundmachung folgenden Tag.
 (12) Das Inhaltsverzeichnis, §§ 22a, 32 Abs. 5, § 33 Abs. 3 Z 4, § 50 Abs. 3 Z 2 und § 56 Abs. 15 in der Fassung des Gesetzes LGBl. Nr. 11/2024 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 32 Abs. 6.
+(14) Das Inhaltsverzeichnis, §§ 22b bis 22f, § 24c, § 55 Abs. 1 und § 56 Abs. 13a in der Fassung des Gesetzes LGBl. Nr. 107/2024 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen die §§ 37, 38 und 53a bis 53c.
