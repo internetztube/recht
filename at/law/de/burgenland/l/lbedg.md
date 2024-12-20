@@ -1507,10 +1507,11 @@ Die Gewährung eines Vorschusses kann von Sicherstellungen abhängig gemacht wer
 worden ist.
 
 ## § 105a
-<!-- {"label":"§ 105a","id":"LBG40025671","since":"2024-01-01","amended_by":"LGBl. Nr. 16/2023"} -->
+<!-- {"label":"§ 105a","id":"LBG40027478","since":"2024-12-20","amended_by":"LGBl. Nr. 104/2024"} -->
 
 **§ 105a**
-(Anm.: außer Kraft mit LGBl. Nr. 16/2023)
+**Benachteiligungsschutz**
+Die oder der Bedienstete darf als Reaktion auf die Einleitung eines Verfahrens zur Durchsetzung ihrer oder seines Rechtes auf die gebührenden Bezüge weder gekündigt, entlassen oder auf andere Weise benachteiligt werden. Hinsichtlich der Rechtsfolgen einer Verletzung dieses Benachteiligungsverbotes gelten die §§ 10, 12 bis 14, 16 und 17, hinsichtlich der Fristen für die Geltendmachung von Ansprüchen § 19 und hinsichtlich der Beweislastumkehr § 19a des Burgenländischen Landes-Gleichbehandlungsgesetzes - Bgld. L-GBG, sinngemäß.
 
 ## § 105b
 <!-- {"label":"§ 105b","id":"LBG40025608","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
@@ -2206,7 +2207,7 @@ Abweichend von § 64 tritt der Verfall von Erholungsurlaub, dessen Verbrauch aus
 Auf Bedienstete gemäß § 2 Abs. 1, die zum Ausbildungs- oder Präsenzdienst einberufen oder zum Zivildienst zugewiesen werden, ist das Arbeitsplatz-Sicherungsgesetz 1991 sinngemäß anzuwenden.
 
 ## § 143
-<!-- {"label":"§ 143","id":"LBG40026296","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
+<!-- {"label":"§ 143","id":"LBG40027479","since":"2024-12-20","amended_by":"LGBlTir. Nr. 104/2024"} -->
 
 **§ 143**
 **Umsetzungshinweise**
@@ -2230,7 +2231,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 17. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1.
 
 ## § 144
-<!-- {"label":"§ 144","id":"LBG40027141","since":"2024-10-29","amended_by":"LGBl. Nr. 71/2024"} -->
+<!-- {"label":"§ 144","id":"LBG40027480","since":"2024-12-20","amended_by":"LGBl. Nr. 104/2024"} -->
 
 **§ 144**
 **Inkrafttreten, Außerkrafttreten**
@@ -2262,6 +2263,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 3. § 81 Abs. 1 mit dem der Kundmachung folgenden Monatsersten.
 (16) Das Inhaltsverzeichnis, § 6 Abs. 2, der 1a. Abschnitt, § 107 Abs. 2, § 111 Abs. 3, § 120 Abs. 2 und § 137 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 58/2024 treten mit 1. Oktober 2024 in Kraft; gleichzeitig entfällt § 9.
 (17) Das Inhaltsverzeichnis, § 102a und § 141 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 71/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(18) Das Inhaltsverzeichnis, § 105a und § 143 in der Fassung des Gesetzes LGBl. Nr. 104/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40026582","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->

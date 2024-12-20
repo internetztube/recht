@@ -578,8 +578,15 @@ Für die Mitglieder des Landesverwaltungsgerichtes sind folgende Verwendungsbeze
 (1) Soweit in diesem Gesetz auf andere Landesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 (2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der in § 197 Abs. 3 LBDG 1997 zitierten Fassung anzuwenden.
 
+## § 38a
+<!-- {"label":"§ 38a","id":"LBG40027491","since":"2024-12-20","amended_by":"LGBl. Nr. 104/2024"} -->
+
+**§ 38a**
+**Umsetzungshinweis**
+Mit diesem Gesetz wird die Richtlinie 2022/2041/EU über angemessene Mindestlöhne in der Europäischen Union, ABl. Nr. L 275 vom 25.10.2022 S. 33, umgesetzt.
+
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40026620","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
+<!-- {"label":"§ 39","id":"LBG40027490","since":"2024-12-20","amended_by":"LGBl. Nr. 104/2024"} -->
 
 **§ 39**
 **Inkrafttreten, Außerkrafttreten**
@@ -610,3 +617,4 @@ Für die Mitglieder des Landesverwaltungsgerichtes sind folgende Verwendungsbeze
 (19) In der Fassung des Gesetzes LGBl. Nr. 34/2024 treten in Kraft:
 - 1. § 24 Abs. 4 mit 1. Jänner 2024,
 - 2. § 22 Abs. 2 Z 4, § 37 Abs. 1a und 7 mit dem der Kundmachung folgenden Tag; gleichzeitig entfällt § 34 Abs. 4.
+(20) Das Inhaltsverzeichnis und § 38a in der Fassung des Gesetzes LGBl. Nr. 104/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.

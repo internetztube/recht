@@ -1695,6 +1695,15 @@ die §§ 19 und 19a des Bgld. L-GBG sinngemäß.
 - 2. hinsichtlich der Fristen für die Geltendmachung von Ansprüchen § 19 und
 - 3. hinsichtlich der Beweislastumkehr § 19a Abs. 1.
 
+## § 121c
+<!-- {"label":"§ 121c","id":"LBG40027495","since":"2024-12-20","amended_by":"LGBl. Nr. 104/2024"} -->
+
+**8b. Abschnitt**
+**Schutz vor Benachteiligungen (Entgelt)**
+**§ 121c**
+**Benachteiligungsschutz**
+Die oder der Gemeindebedienstete darf als Reaktion auf die Einleitung eines Verfahrens zur Durchsetzung ihres oder seines Rechtes auf die gebührenden Bezüge (Entgelt) weder gekündigt, entlassen oder auf andere Weise benachteiligt werden. Hinsichtlich der Rechtsfolgen einer Verletzung dieses Benachteiligungsverbotes gelten die §§ 10, 12 bis 14, 16 und 17, hinsichtlich der Fristen für die Geltendmachung von Ansprüchen § 19 und hinsichtlich der Beweislastumkehr § 19a des Burgenländischen Landes-Gleichbehandlungsgesetzes - Bgld. L-GBG, sinngemäß.
+
 ## § 122
 <!-- {"label":"§ 122","id":"LBG40016481","since":"2015-01-01"} -->
 
@@ -3024,7 +3033,7 @@ anzuwenden ist und deren privatrechtliches Dienstverhältnis zu einer Gemeinde, 
 Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 Bezug genommen oder verwiesen oder dieses Gesetz für anwendbar erklärt wird, treten an die Stelle der oder zusätzlich zu den bezogenen oder verwiesenen Bestimmungen die Bestimmungen dieses Gesetzes.
 
 ## § 160
-<!-- {"label":"§ 160","id":"LBG40026299","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
+<!-- {"label":"§ 160","id":"LBG40027493","since":"2024-12-20","amended_by":"LGBl. Nr. 104/2024"} -->
 
 **§ 160**
 **Umsetzungshinweise**
@@ -3049,7 +3058,8 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 - 18. Richtlinie 2019/1937/EU zum Schutz von Personen, die Verstöße gegen das Unionsrecht melden, ABl. Nr. L 305 vom 26.11.2019 S. 17,
 - 19. Richtlinie 2019/1152/EU über transparente und vorhersehbare Arbeitsbedingungen in der Europäischen Union, ABl. Nr. L 186 vom 11.07.2019 S. 105,
 - 20. Richtlinie 2019/1158/EU zur Vereinbarkeit von Beruf und Privatleben für Eltern und pflegende Angehörige und zur Aufhebung der Richtlinie 2010/18/EU, ABl. Nr. L 188 vom 12.07.2019 S. 79,
-- 21. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1.
+- 21. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1,
+- 22. Richtlinie 2022/2041/EU über angemessene Mindestlöhne in der Europäischen Union, ABl. Nr. L 275 vom 25.10.2022 S. 33.
 (2) Durch § 162 Abs. 7 zweiter und dritter Halbsatz und Abs. 7a wird Art. 16 lit. a der Richtlinie 2000/78/EG zur Festlegung eines allgemeinen Rahmens für die Verwirklichung der Gleichbehandlung in Beschäftigung und Beruf, ABl. Nr. L 303 vom 02.12.2000 S. 16, für den Bereich des Dienstrechts des Landesbediensteten im österreichischen Recht umgesetzt.
 
 ## § 161
@@ -3060,7 +3070,7 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 162
-<!-- {"label":"§ 162","id":"LBG40027008","since":"2024-10-01","amended_by":"LGBl. Nr. 60/2024"} -->
+<!-- {"label":"§ 162","id":"LBG40027494","since":"2024-12-20","amended_by":"LGBl. Nr. 104/2024"} -->
 
 **§ 162**
 **Inkrafttreten, Außerkrafttreten**
@@ -3141,6 +3151,7 @@ zum Gegenstand haben.
 - 2. § 92 Abs. 3, § 113a Abs. 1, §§ 113b, 127 Abs. 7 und 9, § 131 Abs. 3 und 7, § 158 Abs. 2 mit dem auf die Kundmachung folgenden Tag,
 - 3. § 61 Abs. 1 mit dem auf die Kundmachung folgenden Monatsersten.
 (30) Das Inhaltsverzeichnis, § 133f Abs. 1, § 133j Abs. 1, § 143 Abs. 1, § 151a Abs. 1, § 151b Abs. 2 und 3, § 151c Abs. 1a, 1b, 3 und 5, § 151i Abs. 1, § 151k Abs. 2 und § 157h in der Fassung des Gesetzes LGBl. Nr. 60/2024 treten mit 1. Oktober 2024 in Kraft.
+(31) Das Inhaltsverzeichnis, der 8b. Abschnitt und § 160 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 104/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40018083","since":"2015-11-01"} -->
