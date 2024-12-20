@@ -2229,6 +2229,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 15. Richtlinie 2019/1152/EU über transparente und vorhersehbare Arbeitsbedingungen in der Europäischen Union, ABl. Nr. L 186 vom 11.07.2019 S. 105,
 - 16. Richtlinie 2019/1158/EU zur Vereinbarkeit von Beruf und Privatleben für Eltern und pflegende Angehörige und zur Aufhebung der Richtlinie 2010/18/EU, ABl. Nr. L 188 vom 12.07.2019 S. 79,
 - 17. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1.
+- 18. Richtlinie 2022/2041/EU über angemessene Mindestlöhne in der Europäischen Union, ABl. Nr. L 275 vom 25.10.2022 S. 33.
 
 ## § 144
 <!-- {"label":"§ 144","id":"LBG40027480","since":"2024-12-20","amended_by":"LGBl. Nr. 104/2024"} -->
