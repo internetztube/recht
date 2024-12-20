@@ -270,7 +270,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 § 20. Für das Jahr 1998 sind Anträge auf Erteilung einer Bewilligung gemäß § 2 Abs. 2 oder 3 beim Bundesministerium für Arbeit, Gesundheit und Soziales mit dem hiefür aufgelegten Formblatt bis längstens 31. März 1998 zu stellen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40259381","since":"2024-01-01","amended_by":"BGBl. II Nr. 441/2023"} -->
+<!-- {"label":"§ 21","id":"NOR40267456","since":"2024-12-20","amended_by":"BGBl. II Nr. 394/2024"} -->
 
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) § 10 Abs. 3 und 4 in der Fassung der Verordnung BGBl. II Nr. 358/2012 tritt mit 15. Dezember 2012 in Kraft und ist auf alle Verschreibungen anzuwenden, die nach dem 14. Dezember 2012 ausgestellt werden.
@@ -279,9 +279,10 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (5) Die §§ 5 Abs. 1 und 7 Abs. 1, 2, 2a, 2b, 2c, 2d und 3, sowie die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 8/2021 treten mit 1. Jänner 2021 in Kraft.
 (6) Die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 279/2021 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (7) § 7 Abs. 1, 2e und 3 sowie § 8 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 441/2023 treten mit 1. Jänner 2024 in Kraft.
+(8) Die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 394/2024 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40235510","since":"2021-06-30","amended_by":"BGBl. II Nr. 279/2021"} -->
+<!-- {"label":"Anl. 1","id":"NOR40267457","since":"2024-12-20","amended_by":"BGBl. II Nr. 394/2024"} -->
 
 **Anlage 1**
 **1. Stoffe und Zubereitungen des Anhanges III des Übereinkommens der Vereinten Nationen über Psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):**
@@ -302,6 +303,7 @@ Aminorex
 Barbital,ausgenommen in Zubereitungen, wenn sie kein weiteres Suchtmittel enthalten und, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen, und je Packungseinheit nicht mehr als 20g Barbital, berechnet als Säure, enthalten.
 Benzfetamin
 Bromazepam
+Bromazolam
 Brotizolam
 Butobarbital
 Camazepam
