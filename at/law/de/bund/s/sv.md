@@ -605,7 +605,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (2) Erzeuger und Arzneimittelgroßhändler, denen für das Jahr 1997 eine Bewilligung gemäß § 2 der Suchtgiftverordnung, BGBl. Nr. 390/1979, erteilt worden ist, haben dem Bundesministerium für Arbeit, Gesundheit und Soziales bis 31. Jänner 1998 in dreifacher Ausfertigung Nachweisungen über den Verkehr mit Suchtgift sowie die Erzeugung, Verarbeitung oder Umwandlung von Suchtgift im Jahr 1997 gemäß § 6 der Verordnung BGBl. Nr. 390/1979 vorzulegen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40261152","since":"2024-03-29","amended_by":"BGBl. II Nr. 90/2024"} -->
+<!-- {"label":"§ 35","id":"NOR40267453","since":"2024-12-20","amended_by":"BGBl. II Nr. 394/2024"} -->
 
 § 35. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung BGBl. Nr. 390/1979, zuletzt geändert durch die Verordnung BGBl. II Nr. 177/1997, außer Kraft.
@@ -627,13 +627,14 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (18) § 35 Abs. 14 in der Fassung der Verordnung BGBl. II Nr. 596/2021 tritt mit 1. Jänner 2022 in Kraft.
 (19) § 35 Abs. 14 in der Fassung der Verordnung BGBl. II Nr. 261/2022 tritt mit 1. Juli 2022 in Kraft.
 (20) § 18 Abs. 1 dritter Satz, Abs. 1a und Abs. 3 sowie § 19 Abs. 1 Z 7 erster Teilsatz in der Fassung der Verordnung BGBl. II Nr. 23/2023 treten mit 1. Juli 2023 in Kraft. Die Anhänge I.1.b., IV.1. und V.2. in der Fassung der Verordnung BGBl. II Nr. 23/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
-(21) § 21 Abs. 2a und § 23e Abs. 7 in der Fassung der Verordnung BGBl. II Nr. 209/2023 treten mit 1. Juli 2023 in Kraft. § 21 Abs. 2a und § 23e Abs. 7 zweiter und dritter Satz treten mit Ablauf des 31. Dezember 2024 außer Kraft.
+(21) § 21 Abs. 2a und § 23e Abs. 7 in der Fassung der Verordnung BGBl. II Nr. 209/2023 treten mit 1. Juli 2023 in Kraft. § 21 Abs. 2a und § 23e Abs. 7 zweiter und dritter Satz treten mit Ablauf des 31. Dezember 2026 außer Kraft.
 (22) § 7 Abs. 2e, § 8 Abs. 5, § 9 Abs. 1, § 17 Abs. 1 und § 19 Abs. 1 Z 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 440/2023 treten mit 1. Jänner 2024 in Kraft.
 (23) Die §§ 8 Abs. 4, 10a Abs. 1 Z 5, 12, 17 Abs. 1 und 2 sowie 19 Abs. 1 Z 2 in der Fassung der Verordnung BGBl. II Nr. 30/2024 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (24) Die Anhänge I.1.b. und IV.1. in der Fassung der Verordnung BGBl. II Nr. 90/2024 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(25) § 35 Abs. 21 sowie die Anhänge I.1.b. und IV.1. in der Fassung der Verordnung BGBl. II Nr. 394/2024 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40261153","since":"2024-03-29","amended_by":"BGBl. II Nr. 90/2024"} -->
+<!-- {"label":"Anl. 1","id":"NOR40267454","since":"2024-12-20","amended_by":"BGBl. II Nr. 394/2024"} -->
 
 **Anhang I**
 **I.1. Stoffe und Zubereitungen gemäß § 2 Abs. 1 Suchtmittelgesetz:**
@@ -681,6 +682,7 @@ Betamethadol
 Betaprodin
 Bezitramid
 Brorphin
+Butonitazen
 Butyrfentanyl
 Carfentanil
 Clonitazen
@@ -844,7 +846,7 @@ Zubereitungen von Difenoxin, wenn diese je Einzeldosis nicht mehr als 0,5 mg Dif
 Zubereitungen von Diphenoxylat, wenn diese je Einzeldosis nicht mehr als 2,5 mg Diphenoxylat (berechnet als Base) und mindestens 1 Prozent dieser Menge Atropinsulfat enthalten
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40261154","since":"2024-03-29","amended_by":"BGBl. II Nr. 90/2024"} -->
+<!-- {"label":"Anl. 4","id":"NOR40267455","since":"2024-12-20","amended_by":"BGBl. II Nr. 394/2024"} -->
 
 **Anhang IV**
 **IV.1. Stoffe und Zubereitungen des Anhangs II des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 2 Abs. 2 Suchtmittelgesetz):**
@@ -859,6 +861,7 @@ Amphetamin
 CUMYL-PeGACLONE
 Dexamphetamin
 Delta-9-Tetrahydrocannabinol und dessen stereochemischen Varianten
+Dipentylon
 Diphenidin
 Ethylon
 Ethylphenidat
@@ -867,6 +870,7 @@ Eutylon
 5F-APINACA, 5F-AKB-48
 Fenetyllin
 4-Fluoroamphetamin, 4-FA
+2-Fluorodeschloroketamin, 2-FDCK
 4F-MDMB-BINACA
 5F-MDMB-PICA, 5F-MDMB-2201
 5F-MDMB-PINACA, 5F-ADB
