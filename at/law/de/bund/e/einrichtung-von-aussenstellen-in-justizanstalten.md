@@ -13,9 +13,9 @@ language_status: "official"
 # Einrichtung von Außenstellen in Justizanstalten
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40219714","since":"2020-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40267465","since":"2024-12-21","amended_by":"BGBl. II Nr. 396/2024"} -->
 
-§ 1. In der Justizanstalt Wien-Josefstadt ist eine Außenstelle der Justizanstalt Krems eingerichtet.
+§ 1. In der Sonderanstalt für den Jugendvollzug Wien-Münnichplatz ist eine Außenstelle der Justizanstalt Wien-Josefstadt eingerichtet.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40219715","since":"2020-01-01"} -->
@@ -28,7 +28,8 @@ language_status: "official"
 § 3. In der Justizanstalt Wien-Josefstadt ist eine Außenstelle des forensisch-therapeutischen Zentrums Göllersdorf eingerichtet.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40258271","since":"2023-12-20","amended_by":"BGBl. II Nr. 399/2023"} -->
+<!-- {"label":"§ 4","id":"NOR40267466","since":"2024-12-21","amended_by":"BGBl. II Nr. 396/2024"} -->
 
 § 4. (1) Diese Verordnung tritt mit 1. Jänner 2020 in Kraft.
 (2) § 3 in der Fassung der Verordnung BGBl. II Nr. 607/2020 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2027 außer Kraft.
+(3) § 1 in der Fassung der Verordnung BGBl. II. Nr. 396/2024 tritt am auf die Kundmachung folgenden Tag in Kraft.
