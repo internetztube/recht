@@ -20,7 +20,7 @@ language_status: "official"
 Ziel dieses Gesetzes ist die Gewährleistung der vorübergehenden Grundversorgung für hilfs- und schutzbedürftige Fremde (§ 2) im Burgenland, soweit diese nicht einen Rechtsanspruch auf derartige Hilfeleistungen nach bundesrechtlichen Vorschriften haben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40025827","since":"2022-03-01","amended_by":"LGBl. Nr. 61/2023"} -->
+<!-- {"label":"§ 2","id":"LBG40027540","since":"2024-12-21","amended_by":"LGBl. Nr. 110/2024"} -->
 
 **§ 2**
 **Zielgruppe**
@@ -28,7 +28,7 @@ Ziel dieses Gesetzes ist die Gewährleistung der vorübergehenden Grundversorgun
 Hilfsbedürftig ist, wer den Lebensbedarf für sich und die mit ihm im gemeinsamen Haushalt lebenden unterhaltsberechtigten Angehörigen nicht oder nicht ausreichend aus eigenen Kräften und Mitteln beschaffen kann und ihn auch nicht oder nicht ausreichend von anderen Personen oder Einrichtungen erhält.
 Schutzbedürftig sind:
 - 1. Fremde, die einen Asylantrag gestellt haben (Asylwerberinnen und Asylwerber), über den noch nicht rechtskräftig und unanfechtbar abgesprochen ist;
-- 2. Fremde mit Aufenthaltsrecht gemäß §§ 8 Asylgesetz 2005 oder 57 Abs. 1 Z 1 und 2 Asylgesetz 2005 oder aufgrund einer Verordnung nach § 62 Asylgesetz 2005;
+- 2. Fremde mit Aufenthaltsrecht gemäß §§ 8 oder 57 Abs. 1 Z 1 und 2 Asylgesetz 2005 oder aufgrund einer Verordnung nach § 62 Asylgesetz 2005;
 - 3. Fremde ohne Aufenthaltsrecht, die aus rechtlichen oder tatsächlichen Gründen nicht abschiebbar sind;
 - 4. Fremde, die aufgrund der § 4 Abs. 1 bis 4, § 4a Abs. 1 sowie § 5 Abs. 1 und 2 Asylgesetz 2005 nach einer - wenn auch nicht rechtskräftigen - Entscheidung der Asylbehörde entweder in Schubhaft sind oder auf die die Bestimmungen des § 77 Fremdenpolizeigesetz 2005 anzuwenden sind oder deren vorübergehende Grundversorgung bis zur Effektuierung der Außerlandesbringung nach der Entscheidung der Asylbehörde von den Ländern sichergestellt ist;
 - 5. Fremde, denen Asyl in Österreich gewährt wird (Asylberechtigte), während der ersten vier Monate nach Asylgewährung;
@@ -37,19 +37,23 @@ Schutzbedürftig sind:
 (2) Die Unterstützung für Fremde, die angehalten werden, ruht für die Dauer der behördlichen oder gerichtlichen Anhaltung.
 (3) Die Unterstützung wird für die Dauer des Verlassens des Bundesgebietes ausgesetzt. Soweit Österreich zur Rücknahme verpflichtet ist, ist im Falle der Rückkehr die Anspruchsberechtigung neu zu prüfen.
 (4) Staatsangehörige von Mitgliedstaaten der Europäischen Union zählen nicht zur Zielgruppe und sind jedenfalls von der Grundversorgung gemäß § 4 ausgeschlossen.
-(5) Trotz Hilfs- und Schutzbedürftigkeit besteht kein Anspruch auf Grundversorgung für Fremde, die
-- 1. in einer Betreuungseinrichtung des Bundes oder eines anderen Bundeslandes untergebracht sind;
-- 2. nach Maßgabe der Grundversorgungsvereinbarung von der zuständigen Bundesstelle einem anderen Bundesland als dem Burgenland zur Betreuung zugewiesen wurden;
-- 3. eine Grundversorgungsleistung im Burgenland beantragen, ohne dass die in der Grundversorgungsvereinbarung durch die zuständige Bundesstelle vorgesehene Zuweisung vorgenommen oder abgewartet wurde; ausgenommen davon sind Personen, die unter die VertriebenenVO fallen.
+(5) Trotz Hilfs- und Schutzbedürftigkeit besteht kein Anspruch auf Grundversorgung für Fremde,
+- 1. die in einer Betreuungseinrichtung des Bundes oder eines anderen Bundeslandes untergebracht sind;
+- 2. die nach Maßgabe der Grundversorgungsvereinbarung von der zuständigen Bundesstelle einem anderen Bundesland als dem Burgenland zur Betreuung zugewiesen wurden;
+- 3. die eine Grundversorgungsleistung im Burgenland beantragen, ohne dass die in der Grundversorgungsvereinbarung durch die zuständige Bundesstelle vorgesehene Zuweisung vorgenommen oder abgewartet wurde; ausgenommen davon sind Personen, die unter die VertriebenenVO fallen;
+- 4. nach Abs. 1 Z 3, wenn
+  - a) von der Fremdenpolizeibehörde über die Nichtabschiebbarkeit eine entsprechende Feststellung oder Mitteilung getroffen wurde, dass
+  - b) die Nichtabschiebbarkeit von den Fremden schuldhaft herbeigeführt wurde, wobei
+    - aa) neben dem Verhalten bei der Abschiebung insbesondere die erforderliche Mitwirkung zur Erlangung eines Ersatzreisedokumentes und
+    - bb) die entsprechende unverzügliche Ausreise- und Rückkehrbereitschaft nach Ablauf von vier Wochen nach der rechtskräftig abweisenden, durchsetzbaren Entscheidung im fremdenrechtlichen und asylrechtlichen Verfahren sowie dem Verlust der Aufenthaltsberechtigung zu beurteilen ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40025828","since":"2023-10-03","amended_by":"LGBl. Nr. 61/2023"} -->
+<!-- {"label":"§ 3","id":"LBG40027541","since":"2024-12-21","amended_by":"LGBl. Nr. 110/2024"} -->
 
 **§ 3**
 **Anspruch**
 (1) Die Antragsteller haben im Rahmen ihrer Mitwirkungspflicht die Hilfsbedürftigkeit der Behörde glaubhaft zu machen.
 Krankenhilfe ist zu gewähren, wenn keine Pflichtversicherung besteht und keine Mitversicherung möglich ist.
-Bestehendes verwertbares Vermögen und Leistungen des Staates aus anderen Titeln, wie beispielsweise Arbeitslosenunterstützung, Kinderbetreuungsgeld, Pflegegeld und Mietzinszuschüsse sind auf die Leistungen der Grundversorgung anzurechnen.
 (2) Leistungen der Grundversorgung nach diesem Gesetz sind hilfs- und schutzbedürftigen Fremden zu gewähren, die ihren Hauptwohnsitz oder mangels eines solchen ihren Aufenthalt im Burgenland haben.
 (3) Die Grundversorgung ist nur Personen zu gewähren, deren regelmäßige Anwesenheit an der bekannten Aufenthaltsadresse glaubhaft gegeben ist oder welche die Änderung der Aufenthaltsadresse bekannt geben.
 (4) Bei der Versorgung der in die Betreuung nach diesem Gesetz aufgenommenen Fremden und der Schaffung und Erhaltung der nötigen Infrastruktur kann das Land Burgenland humanitäre, kirchliche oder private Einrichtungen oder Institutionen der freien Wohlfahrtspflege zur Mitarbeit heranziehen.
@@ -82,24 +86,33 @@ Diese werden für das Land tätig und haben diesem über Aufforderung oder bei N
 (3) Fremde gemäß § 2 Abs. 1 haben ihre Einkommens- und Vermögensverhältnisse vor Gewährung von Leistungen gemäß Abs. 1 bekannt zu geben oder jede Änderung der Einkommens- und Vermögensverhältnisse, auf Grund welcher Art und Ausmaß der Hilfe neu zu bestimmen oder die Hilfe einzustellen wäre, unverzüglich anzuzeigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40025830","since":"2023-10-03","amended_by":"LGBl. Nr. 61/2023"} -->
+<!-- {"label":"§ 5","id":"LBG40027542","since":"2024-12-21","amended_by":"LGBl. Nr. 110/2024"} -->
 
 **§ 5**
-**Kostenersatz, Mitwirkungspflicht**
+**Kostenersatz, Einsatz eigener Mittel**
 (1) Die durch Verletzung der im § 4 Abs. 3 bestimmten Anzeigepflicht zu Unrecht empfangenen Leistungen sind von der oder dem Hilfeempfangenden rückzuerstatten. Für die Rückerstattung können Teilzahlungen bewilligt werden. Sie kann aber auch in der Form erfolgen, dass das Taschengeld und Bekleidungsgeld bis zur Höhe der zu Unrecht empfangenen Leistungen einbehalten werden können. Besteht kein Anspruch auf Taschengeld können die laufenden Leistungen im Ausmaß von bis zu 20% und das Bekleidungsgeld einbehalten werden.
 (2) Die Hilfeempfangenden oder deren Vertretung sind anlässlich der Hilfegewährung über die Bestimmungen des § 4 Abs. 3 und § 5 Abs. 1 zu informieren.
-(3) Die Leistungen für Fremde oder deren Angehörige können nach Wahrung des Parteiengehöres eingeschränkt oder eingestellt werden, wenn diese
+(3) Sämtliche Einkünfte, wie auch der Bezug von Kinderbetreuungsgeld sind entsprechend zu berücksichtigen; davon ausgenommen ist der Bezug von Familienbeihilfe.
+(4) Bestehendes verwertbares Vermögen und Leistungen des Staates aus anderen Titeln, wie beispielsweise Arbeitslosenunterstützung, Kinderbetreuungsgeld, Pflegegeld und Mietzinszuschüsse sind auf die Leistungen der Grundversorgung anzurechnen.
+(5) Fremden, die zu Einkünften oder Vermögen gelangen, können Kostenersätze vorgeschrieben werden.
+
+## § 5a
+<!-- {"label":"§ 5a","id":"LBG40027548","since":"2024-12-21","amended_by":"LGBl. Nr. 110/2024"} -->
+
+**§ 5a**
+**Einschränkung und Einstellung von Grundversorgungsleistungen**
+(1) Die Leistungen für Fremde oder deren Angehörige können nach Wahrung des Parteiengehörs eingeschränkt oder eingestellt werden, wenn diese
 - 1. die Aufrechterhaltung der Ruhe, Ordnung oder Sicherheit in einer Unterkunft durch ihr Verhalten wiederholt nachhaltig gefährden oder sich wiederholt ungebührlich verhalten. Das gleiche gilt im Anwendungsfall des § 38a SPG;
-- 2. wegen einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung verurteilt worden sind, die einen Ausschließungsgrund gemäß § 6 Abs. 1 Z 4 AsylG 2005 darstellen kann;
-- 3. trotz Aufforderung nicht an der Feststellung ihrer Identität oder ihrer Hilfsbedürftigkeit mitwirken bzw. die Mitwirkung im Asylverfahren verweigern oder erheblich erschweren;
+- 2. wegen einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung verurteilt worden sind, die einen Ausschließungsgrund gemäß § 6 Abs. 1 Z 4 Asylgesetz 2005 darstellen kann;
+- 3. trotz Aufforderung nicht an der Feststellung ihrer Identität oder ihrer Hilfsbedürftigkeit mitwirken oder die Mitwirkung im Asylverfahren verweigern oder erheblich erschweren;
 - 4. einen weiteren Asylantrag innerhalb von sechs Monaten nach rechtskräftigem Abschluss ihres früheren Asylverfahrens eingebracht haben;
-- 5. mehr als drei Tage nicht in dem von der Grundversorgungsstelle zugewiesenen Quartier aufhältig sind oder sich dort nicht regelmäßig aufhalten.
-(4) Fremde, die das im Rahmen der Grundversorgung von der Grundversorgungsstelle zugewiesene Quartier ohne Angabe von Gründen verlassen und danach bei einer anderen Grundversorgung um Wiederaufnahme in die Grundversorgung ansuchen, sind an die ursprüngliche Grundversorgungsstelle zu verweisen. Diese hat die angegebenen Gründe für das Verlassen der Unterkunft und die angebliche neuerliche Hilfsbedürftigkeit zu prüfen. Ein Anspruch auf Wiederaufnahme in ein bestimmtes Quartier besteht nicht. Bei der Beurteilung der Hilfsbedürftigkeit ist die Dauer der Abwesenheit besonders zu berücksichtigen, wobei bei einer Abwesenheitsdauer von mehr als einer Woche grundsätzlich von nicht gegebener Hilfsbedürftigkeit auszugehen ist. Die Abmeldung aus der Grundversorgung erfolgt spätestens nach drei Tagen.
-(4a) Diese Regelung ist sinngemäß auch bei einem Ansuchen um Wiederaufnahme in die Grundversorgung bei der ursprünglich zuständigen Grundversorgungsstelle anzuwenden.
-(4b) Wird ein angebotenes Quartier trotz Belehrung über die Folgen und einmaliger Wiederholung des Anbotes dasselbe Quartier betreffend abgelehnt, ist grundsätzlich von keinem Quartierbedarf - auch nicht in einem anderen Bundesland - auszugehen. Ein diesbezüglicher Vermerk ist im Betreuungsinformationssystem anzubringen.
-(5) Durch die Einschränkung oder Einstellung der Leistungen darf die medizinische Notversorgung der Fremden nicht gefährdet werden.
-(6) Sämtliche Einkünfte, wie auch der Bezug von Kinderbetreuungsgeld sind entsprechend zu berücksichtigen; davon ausgenommen ist der Bezug von Familienbeihilfe.
-(7) Fremden, die zu Einkünften oder Vermögen gelangen, können Kostenersätze vorgeschrieben werden.
+- 5. mehr als drei Tage nicht in dem von der Grundversorgungsstelle zugewiesenen Quartier aufhältig sind oder sich dort nicht regelmäßig aufhalten;
+- 6. Angebote zur Erbringung von gemeinnützigen Hilfstätigkeiten gemäß Abs. 6 verweigern.
+(2) Fremde, die das im Rahmen der Grundversorgung von der Grundversorgungsstelle zugewiesene Quartier ohne Angabe von Gründen verlassen und danach bei einer anderen Grundversorgung um Wiederaufnahme in die Grundversorgung ansuchen, sind an die ursprüngliche Grundversorgungsstelle zu verweisen. Diese hat die angegebenen Gründe für das Verlassen der Unterkunft und die angebliche neuerliche Hilfsbedürftigkeit zu prüfen. Ein Anspruch auf Wiederaufnahme in ein bestimmtes Quartier besteht nicht. Bei der Beurteilung der Hilfsbedürftigkeit ist die Dauer der Abwesenheit besonders zu berücksichtigen, wobei bei einer Abwesenheitsdauer von mehr als einer Woche grundsätzlich von nicht gegebener Hilfsbedürftigkeit auszugehen ist. Die Abmeldung aus der Grundversorgung erfolgt spätestens nach drei Tagen.
+(3) Diese Regelung ist sinngemäß auch bei einem Ansuchen um Wiederaufnahme in die Grundversorgung bei der ursprünglich zuständigen Grundversorgungsstelle anzuwenden.
+(4) Wird ein angebotenes Quartier trotz Belehrung über die Folgen und einmaliger Wiederholung des Angebotes dasselbe Quartier betreffend abgelehnt, ist grundsätzlich von keinem Quartierbedarf - auch nicht in einem anderen Bundesland - auszugehen. Ein diesbezüglicher Vermerk ist im Betreuungsinformationssystem anzubringen.
+(5) Die Einschränkung und Einstellung von Grundversorgungsleistungen hat unter Berücksichtigung der besonderen Situation der Fremden verhältnismäßig zu erfolgen. Durch die Einschränkung oder Einstellung der Leistungen darf die medizinische Notversorgung der Fremden nicht gefährdet werden und ist trotzdem ein würdiger Lebensstandard zu gewährleisten.
+(6) Fremden im Sinne des § 2 Abs. 1 Z 1, die Angebote des Landes oder der Gemeinden zur Erbringung von gemeinnützigen Hilfstätigkeiten gemäß § 6 Abs. 1 Z 2 zweimal verweigert haben, sind Leistungen der Grundversorgung einzustellen. Abs. 5 gilt sinngemäß.
 
 ## § 6
 <!-- {"label":"§ 6","id":"LBG40007097","since":"2006-09-01"} -->
@@ -113,10 +126,10 @@ Diese werden für das Land tätig und haben diesem über Aufforderung oder bei N
 (3) Für solche Hilfstätigkeiten, mit Ausnahme des persönlichen Wohnbereiches, ist eine angemessene Entschädigung unter Berücksichtigung der Leistungen der Grundversorgung zu gewähren.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40025831","since":"2023-10-03","amended_by":"LGBl. Nr. 61/2023"} -->
+<!-- {"label":"§ 7","id":"LBG40027543","since":"2024-12-21","amended_by":"LGBl. Nr. 110/2024"} -->
 
 **§ 7**
-**Sonderbestimmungen für unbegleitete minderjährige Fremde**
+**Sonderbestimmungen für besonders schutzbedürftige Personen**
 (1) Unbegleitete minderjährige Fremde werden zur Erstabklärung und Stabilisierung durch Maßnahmen, die der psychischen Festigung und dem Schaffen einer Vertrauensbasis dienen sollen, unterstützt. Im Bedarfsfall ist darüber hinaus sozialpädagogische und psychologische Unterstützung zu gewähren. Die Unterbringung hat in einer Wohngruppe, einem Wohnheim, in einer sonstigen geeigneten organisierten Unterkunft, in betreutem Wohnen oder in individueller Unterbringung zu erfolgen.
 (2) Für unbegleitete minderjährige Fremde mit besonders hohem Betreuungsbedarf sind erforderlichenfalls Wohngruppen, für nicht selbstversorgungsfähige unbegleitete minderjährige Fremde Wohnheime einzurichten. Betreutes Wohnen kann für Betreute, die in der Lage sind, sich unter Anleitung selbst zu versorgen, eingerichtet werden. Für die Errichtung und den Betrieb derartiger Einrichtungen gilt der 5. Abschnitt des Burgenländischen Kinder- und Jugendhilfegesetz sinngemäß.
 (3) Darüber hinaus umfasst die Betreuung unbegleiteter minderjähriger Fremder
@@ -145,14 +158,14 @@ Diese werden für das Land tätig und haben diesem über Aufforderung oder bei N
 (3) Hilfs- und schutzbedürftigen Fremden, die ein Einkommen aus einer Erwerbstätigkeit erzielen, ist für die damit verbundenen Aufwendungen ein Freibetrag einzuräumen, dessen Höhe durch Verordnung der Landesregierung festgelegt werden kann.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40020065","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
+<!-- {"label":"§ 10","id":"LBG40027544","since":"2024-12-21","amended_by":"LGBl. Nr. 110/2024"} -->
 
 **§ 10**
 **Verarbeitung personenbezogener Daten**
 (1) Die Landesregierung ist ermächtigt, sich für Zwecke der Gewährleistung der Grundversorgung nach diesem Landesgesetz der automationsunterstützten Datenverarbeitung zu bedienen. Zu diesem Zweck dürfen auch personenbezogene Daten über zu versorgende Menschen gemeinsam verarbeitet werden, die sich auf die für die Versorgung relevanten Umstände beziehen, wie insbesondere Namen, Geburtsdatum, persönliche Kennzeichen, Herkunftsland, Dokumentendaten, Berufsausbildung, Religionsbekenntnis, Volksgruppe und Gesundheitszustand. In diesem Fall obliegt die Erfüllung von Informations-, Auskunfts-, Berichtigungs-, Löschungs- und sonstigen Pflichten nach der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, jedem Verantwortlichen hinsichtlich jener personenbezogenen Daten, die im Zusammenhang mit den von ihm wahrgenommenen Aufgaben verarbeitet werden. Nimmt eine betroffene Person ein Recht nach der Datenschutz-Grundverordnung gegenüber einem gemäß dem zweiten Satz unzuständigen Verantwortlichen wahr, ist sie an den zuständigen Verantwortlichen zu verweisen.
 (2) Darüber hinaus ist die Landesregierung für Zwecke der Abrechnung gemäß Art. 10 bis 12 der Grundversorgungsvereinbarung ermächtigt, personenbezogene Daten von Fremden gemäß Art. 2 Abs. 1 der Grundversorgungsvereinbarung automationsunterstützt zu verarbeiten.
-(3) Die Landesregierung darf personenbezogene Daten nach Abs. 1 an die mit der Versorgung von Fremden gemäß Art. 2 Abs. 1 der Grundversorgungsvereinbarung betrauten Dienststellen und Beauftragte der Länder, an beauftragte Rechtsträger, an das Arbeitsmarktservice, an die Sozialversicherungsträger, an die Sicherheitsbehörden, an die Jugendwohlfahrtsbehörden, an den Fonds zur Integration von Flüchtlingen, an den Vertreter des Hochkommissärs der Vereinten Nationen für die Flüchtlinge und an ausländische Asylbehörden übermitteln.
-(4) Der Hauptverband und der jeweils zuständige österreichische Sozialversicherungsträger haben der Landesregierung und dem Landesverwaltungsgericht Auskünfte über Versicherungsverhältnisse von versorgten Menschen zu erteilen.
+(3) Die Landesregierung darf personenbezogene Daten nach Abs. 1 an die mit der Versorgung von Fremden gemäß Art. 2 Abs. 1 der Grundversorgungsvereinbarung betrauten Dienststellen und Beauftragten der Länder und des Bundes, an die Verwaltungsgerichte, an die Träger der Sozialversicherung, den Dachverband der Sozialversicherungsträger, an die Sicherheitsbehörden, an die Behörden der Kinder- und Jugendhilfe, an den Österreichischen Integrationsfonds, an den Vertreter des Hochkommissärs der Vereinten Nationen für Flüchtlinge und an Asylbehörden in Mitgliedstaaten der Europäischen Union übermitteln, sofern diese Daten jeweils wesentliche Voraussetzungen für die Erfüllung der diesen obliegenden Aufgaben sind.
+(4) Die Träger der Sozialversicherung und der Dachverband der österreichischen Sozialversicherungsträger sind ermächtigt und auf Anfrage verpflichtet der Landesregierung als grundversorgungsgewährende Behörde und dem Landesverwaltungsgericht, Auskünfte über Versicherungsverhältnisse zu übermitteln, sofern diese personenbezogenen Daten zur Wahrnehmung der gesetzlich übertragenen Aufgaben benötigt werden.
 (5) Daten nach Abs.1 und 2 sind zwei Jahre nach Ende der Betreuung zu löschen, soweit sie nicht in anhängigen Verfahren benötigt werden.
 
 ## § 11
@@ -166,28 +179,28 @@ Diese werden für das Land tätig und haben diesem über Aufforderung oder bei N
 (4) Beantragen Betroffene eine über die Grundversorgung hinausgehende Maßnahme und wird diese nicht gewährt, ist darüber jedenfalls bescheidmäßig abzusprechen. Gleiches gilt für eine Einschränkung oder einen Entzug von Grundversorgungsleistungen.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"LBG40017536","since":"2015-12-05","amended_by":"LGBl. Nr. 56/2015"} -->
+<!-- {"label":"§ 11a","id":"LBG40027545","since":"2024-12-21","amended_by":"LGBl. Nr. 110/2024"} -->
 
 **§ 11a**
 **Unentgeltliche Rechtsvertretung**
-(1) Im Falle eines Rechtmittels gegen Bescheide nach diesem Gesetz kann von Fremden gemäß § 2 Abs. 1 Z 1, eine unentgeltliche Rechtsberatung und Rechtsvertretung in Anspruch genommen werden, wenn
+(1) Im Falle eines Rechtmittels gegen Bescheide nach diesem Gesetz kann von Fremden gemäß § 2 Abs. 1 Z 1, eine unentgeltliche Rechtsberatung und Rechtsvertretung zur Vorbereitung der erforderlichen Verfahrensdokumente und der Vertretung im Rechtsmittelverfahren in Anspruch genommen werden, wenn
 - 1. der hilfs- und schutzbedürftige Fremde nicht über ausreichende finanzielle Mittel verfügt, um selbst für eine Rechtsberatung und Rechtsvertretung zu sorgen,
 - 2. ein Rechtsmittel nicht offenkundig aussichtlos ist und
 - 3. eine Rechtsvertretung im Rechtsmittelweg zur zweckentsprechenden Rechtsverfolgung vorgesehen ist.
-(2) Eine unentgeltliche Rechtsberatung und Rechtsvertretung kann, soweit sie gesetzlich vorgesehen ist, von Fremden bei Organisationen in Anspruch genommen werden, die einen Betreuungsvertrag mit dem Land Burgenland abgeschlossen haben.“
+(2) Eine unentgeltliche Rechtsberatung und Rechtsvertretung kann, soweit sie gesetzlich vorgesehen ist, von Fremden bei Organisationen in Anspruch genommen werden, die einen Betreuungsvertrag mit dem Land Burgenland abgeschlossen haben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40025833","since":"2023-10-03","amended_by":"LGBl. Nr. 61/2023"} -->
+<!-- {"label":"§ 12","id":"LBG40027546","since":"2024-12-21","amended_by":"LGBl. Nr. 110/2024"} -->
 
 **§ 12**
 **Verweise und Umsetzungshinweise**
 (1) Verweise in diesem Gesetz auf bundesrechtliche Vorschriften beziehen sich auf folgende Fassungen:
 - 1. Grundversorgungsgesetz - Bund 2005 - GVG-B 2005, BGBl. Nr. 405/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2019;
-- 2. Asylgesetz 2005 - AsylG 2005, BGBl. I Nr. 100/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 221/2022;
+- 2. Asylgesetz 2005 - AsylG 2005, BGBl. I Nr. 100/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2024;
 - 3. Fremdenpolizeigesetz 2005 - FPG, BGBl. I Nr. 100/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2022 und der Kundmachung BGBl. I Nr. 202/2022;
-- 4. Sicherheitspolizeigesetz - SPG, BGBl. Nr. 566/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2022;
-- 5. Niederlassungs- und Aufenthaltsgesetz - NAG, BGBl. I Nr. 100/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 221/2022;
-- 6. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2023;
+- 4. Sicherheitspolizeigesetz - SPG, BGBl. Nr. 566/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2024;
+- 5. Niederlassungs- und Aufenthaltsgesetz - NAG, BGBl. I Nr. 100/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2024;
+- 6. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2024;
 - 7. Vertriebenen-Verordnung - VertriebenenVO, BGBl. II Nr. 92/2022, in der Fassung der Verordnung BGBl. II Nr. 27/2023.
 (2) Verweise in diesem Gesetz auf die Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, sind als Verweis auf die Fassung des Staatsvertrages BGBl. III Nr. 68/2021 - EMRK zu verstehen.
 (3) Durch dieses Gesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
@@ -198,7 +211,7 @@ Diese werden für das Land tätig und haben diesem über Aufforderung oder bei N
 - 5. Richtlinie 2013/33/EU zur Festlegung von Normen für die Aufnahme von Personen, die internationalen Schutz beantragen, ABl. Nr. L 180 vom 29.06.2013, S. 96.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40025834","since":"2023-10-03","amended_by":"LGBl. Nr. 61/2023"} -->
+<!-- {"label":"§ 13","id":"LBG40027547","since":"2024-12-21","amended_by":"LGBl. Nr. 110/2024"} -->
 
 **§ 13**
 **Inkrafttreten**
@@ -211,3 +224,4 @@ Diese werden für das Land tätig und haben diesem über Aufforderung oder bei N
 (5) In der Fassung des Gesetzes LGBl. Nr. 61/2023 treten in Kraft:
 - 1. § 2 Abs. 1 und 5 mit 1. März 2022;
 - 2. § 3 Abs. 1, § 4 Abs. 1, § 5 Abs. 4, 4a, 4b, 6 und 7, § 7 Abs. 2, § 9 sowie § 12 Abs. 1 und 2 mit dem der Kundmachung folgenden Tag.
+(6) § 2 Abs. 1 und 5, § 3 Abs. 1, die Überschrift zu § 5, § 5 Abs. 3 bis 5, § 5a, die Überschrift zu § 7, § 10 Abs. 3 und 4, § 11a Abs. 1 und § 12 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 110/2024 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt der bisherige § 5 Abs. 3, 4a, 4b und 5.
