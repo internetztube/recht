@@ -75,9 +75,10 @@ Dies gilt sinngemäß für sonstige Leistungen, wobei der maßgebliche Gesamtbet
 - 2. die Informationen zur Feststellung des Ortes der sonstigen Leistung gemäß § 4 Z 5 lit. c haben jedenfalls die Postadresse des Grundstückes zu enthalten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40230775","since":"2021-01-08","amended_by":"BGBl. II Nr. 6/2021"} -->
+<!-- {"label":"§ 6","id":"NOR40267486","since":"2024-12-24","amended_by":"BGBl. II Nr. 402/2024"} -->
 
 **Übergangsvorschriften**
 § 6.
 - 1. Die Verordnung ist auf Umsätze anzuwenden, die nach dem 30. Juni 2021 ausgeführt werden.
 - 2. Abweichend von Z 1 sind § 1, § 2 und § 3 Z 1 lit. c und Z 2 auf Umsätze anzuwenden, die nach dem 31. Dezember 2020 ausgeführt werden.
+- 3. § 3 Z 1 lit. b und Z 2 letzter Satz, jeweils in der Fassung der Verordnung BGBl. II Nr. 402/2024, treten mit 1. Jänner 2025 in Kraft und sind auf Umsätze anzuwenden, die nach dem 31. Dezember 2024 ausgeführt werden.
