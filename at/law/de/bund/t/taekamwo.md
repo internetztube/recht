@@ -82,12 +82,12 @@ sind, sofern nicht anderes bestimmt ist, der Empfängerin bzw. dem Empfänger en
 (3) Die Delegiertenversammlung besteht aus 27 Delegierten (§ 15 Abs. 1 TÄKamG), wobei die Zahl der den Abteilungen jeweils zustehenden Vertreterinnen bzw. Vertretern nach § 19 Abs. 3 TÄKamG festzulegen ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40144287","since":"2012-12-08"} -->
+<!-- {"label":"§ 8","id":"NOR40267550","since":"2024-12-24","amended_by":"BGBl. II Nr. 408/2024"} -->
 
 **Wahlkörper**
 § 8. (1) Jede Abteilung gemäß § 9 Abs. 5 TÄKamG bildet für die Wahl der jeweiligen Abteilungsdelegierten sowie deren Stellvertreterinnen bzw. Stellvertreter einen Wahlkörper.
 (2) Jedes Bundesland bildet für die Wahl der bzw. des jeweiligen Landesdelegierten und deren bzw. dessen Stellvertreterin bzw. Stellvertreters einen Wahlkörper.
-(3) Die Wahlkörperzugehörigkeit eines Kammermitglieds richtet sich nach seiner Eintragung in die Tierärzteliste der Österreichischen Tierärztekammer zum Zeitpunkt des Stichtages (§ 20 Abs. 2 TÄKamG).
+(3) Die Wahlkörperzugehörigkeit eines Kammermitglieds richtet sich nach seiner Eintragung in die Tierärzteliste der Österreichischen Tierärztekammer zum Zeitpunkt des Stichtages (§ 20 Abs. 2 TÄKamG). Sofern mehrere Berufssitze in verschiedenen Bundesländern bestehen, so ist für die Eintragung in die Wählerevidenz der Hauptwohnsitz maßgebend.
 (4) Für jeden Wahlkörper ist gemäß § 20 Abs. 2 TÄKamG eine Wählerevidenz anzulegen. Dies kann in elektronischer Form erfolgen.
 
 ## § 9
