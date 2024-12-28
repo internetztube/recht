@@ -1273,7 +1273,7 @@ Im Fall des Todes der zum Einspruch berechtigten Person kommt dieses Recht den i
 - 4. „Auskunft über Bankkonten und Bankgeschäfte“ die Herausgabe aller Unterlagen über die Identität des Inhabers einer Geschäftsverbindung und über seine Verfügungsberechtigung, die Einsicht in Urkunden und andere Unterlagen eines Kredit- oder Finanzinstituts über Art und Umfang einer Geschäftsverbindung und damit im Zusammenhang stehende Geschäftsvorgänge und sonstige Geschäftsvorfälle für einen bestimmten vergangenen oder zukünftigen Zeitraum.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR40164022","since":"2015-01-01","amended_by":"BGBl. I Nr. 71/2014"} -->
+<!-- {"label":"§ 110","id":"NOR40267175","since":"2024-12-28","amended_by":"BGBl. I Nr. 157/2024"} -->
 
 **Sicherstellung**
 § 110. (1) Sicherstellung ist zulässig, wenn sie
@@ -1291,6 +1291,7 @@ erforderlich scheint.
 - 2. wenn ihr Besitz allgemein verboten ist (§ 445a Abs. 1),
 - 3. die im Rahmen einer Durchsuchung nach § 120 Abs. 2 aufgefunden werden oder mit denen eine Person, die aus dem Grunde des § 170 Abs. 1 Z 1 festgenommen wird, betreten wurde oder die im Rahmen ihrer Durchsuchung gemäß § 120 Abs. 1 zweiter Satz aufgefunden werden, oder
 - 4. in den Fällen des Artikels 18 der Verordnung (EU) Nr. 608/2013 zur Durchsetzung der Rechte geistigen Eigentums durch die Zollbehörden und zur Aufhebung der Verordnung (EG) Nr. 1383/2003 des Rates, ABl. Nr. L 181 vom 29.06.2013 S. 15.
+(3a) Die Kriminalpolizei ist berechtigt, punktuelle Daten (§111 Abs. 2) von sich aus sicherzustellen.
 (4) Die Sicherstellung von Gegenständen aus Beweisgründen (Abs. 1 Z 1) ist nicht zulässig und jedenfalls auf Verlangen der betroffenen Person aufzuheben, soweit und sobald der Beweiszweck durch Bild-, Ton- oder sonstige Aufnahmen oder durch Kopien schriftlicher Aufzeichnungen oder automationsunterstützt verarbeiteter Daten erfüllt werden kann und nicht anzunehmen ist, dass die sichergestellten Gegenstände selbst oder die Originale der sichergestellten Informationen in der Hauptverhandlung in Augenschein zu nehmen sein werden.
 
 ## § 111
@@ -4671,7 +4672,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40263196","since":"2024-07-19","amended_by":"BGBl. I Nr. 96/2024"} -->
+<!-- {"label":"§ 514","id":"NOR40267208","since":"2024-12-28","amended_by":"BGBl. I Nr. 157/2024"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4746,6 +4747,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (53) Die Einträge im Inhaltsverzeichnis zum 5. Abschnitt des 8. Hauptstücks und zu § 135, § 20a Abs. 1 Z 1, § 71 Abs. 1 und 2, die Überschrift des 5. Abschnittes des 8. Hauptstücks, § 134 Z 1a, 1b, 2, 2a, 5 und 6, die Überschrift zu § 135, § 135 Abs. 1a und 2b, § 137 Abs. 1 und 3, § 138 Abs. 1, 2, 3 und 5, § 170 Abs. 1 Z 2 und § 252 Abs. 1 und 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 182/2023, treten mit 17. Februar 2024 in Kraft; gleichzeitig treten der Eintrag im Inhaltsverzeichnis zu § 76a und § 76a samt Überschrift außer Kraft. § 514 Abs. 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 182/2023, tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (54) § 59 Abs. 1, § 164 Abs. 2 und § 171 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (55) Der Eintrag im Inhaltsverzeichnis zu § 196a, § 31 Abs. 1 Z 6 und 7, § 33 Abs. 2, § 196a samt Überschrift und § 393a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2024 treten mit 1. August 2024 in Kraft.
+(56) Die Einträge im Inhaltsverzeichnis zum 1. Abschnitt des 8. Hauptstücks, zu den §§ 115a bis 115l, zur Überschrift des 3. Teils, zu einem 10a. Hauptstück samt Überschrift, zu § 197a, § 197b und § 197c, § 1 Abs. 2, § 27, § 28 Abs. 2, § 31 Abs. 3 Z 6a und Abs. 6 Z 3, § 36 Abs. 2a, § 37 Abs. 4, § 47a Abs. 4a und 7, § 49 Abs. 1 Z 12 und 13, § 52 Abs. 1, Abs. 2 Z 4 und Abs. 3, § 53 Abs. 1, § 61 Abs. 2 Z 2 lit. a, § 66 Abs. 1 Z 1c, § 66b Abs. 1 lit. e, § 69 Abs. 3, § 71 Abs. 1, § 76 Abs. 6, § 77 Abs. 2, § 91 Abs. 2 und 3, § 100 Abs. 3a, § 102 Abs. 3, § 105 Abs. 3, § 108, die Überschrift des 1. Abschnitts des 8. Hauptstücks, § 109 Z 1 lit. a und b, Z 1a und Z 2a bis 2e, § 110 Abs. 1 Z 1, Abs. 3 und 4, § 111 Abs. 2 und 3, § 112 Abs. 1 und 2, § 112a Abs. 1, § 113 Abs. 2 und 4, § 114 Abs. 1, 1a und 2, § 115 Abs. 1, § 115a Abs. 1, § 115e Abs. 1 und 2, §§ 115f bis 115l samt Überschriften, § 116 Abs. 5, 6 und 7, § 126 Abs. 2a, 3a, 3b und 4, § 157 Abs. 1 Z 2 und Abs. 2, § 174 Abs. 1, die Überschrift des 3. Teils, § 190, § 195 Abs. 2,§ 196a Abs. 2, das 10a. Hauptstück, § 281 Abs. 1 Z 3, § 284 Abs. 2, § 286 Abs. 1 und 2, § 294 Abs. 5, § 296 Abs. 3, § 345 Abs. 1 Z 4, §§ 367 bis 369, § 373b, § 377, § 379, § 408 Abs. 2, § 444 Abs. 2, § 466 Abs. 3, § 468 Abs. 1 Z 3 und § 471 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 treten mit 1. Jänner 2025 in Kraft; gleichzeitig treten § 31 Abs. 1 Z 5, § 108a samt Überschrift und § 286 Abs. 1a außer Kraft.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -4755,7 +4757,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (2) Soweit in diesem Gesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 516
-<!-- {"label":"§ 516","id":"NOR40263197","since":"2024-07-19","amended_by":"BGBl. I Nr. 96/2024"} -->
+<!-- {"label":"§ 516","id":"NOR40267209","since":"2024-12-28","amended_by":"BGBl. I Nr. 157/2024"} -->
 
 **Übergangsbestimmungen**
 § 516. (1) Die durch das Strafprozessreformgesetz und das Bundesgesetz, BGBl. I Nr. 93/2007, geänderten Verfahrensbestimmungen dieses Bundesgesetzes sind in Strafverfahren nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines solchen Urteils ist jedoch im Sinne der neuen Verfahrensbestimmungen vorzugehen.
@@ -4772,9 +4774,10 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (10) Die Bestimmungen der § 32 Abs. 1 und Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 sind in Strafverfahren nicht anzuwenden, in denen vor ihrem Inkrafttreten Anklage eingebracht wurde. Die Bestimmung des § 108a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 ist in jenen Strafverfahren anzuwenden, die nach ihrem Inkrafttreten beginnen (§ 1 Abs. 2).
 (11) § 438 in der Fassung BGBl. I Nr. 71/2014 ist auf Betroffene nach § 21 Abs. 2 StGB bis zum 28. Februar 2027 anzuwenden.
 (12) § 196a und § 393a in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2024 sind auf Verfahren anzuwenden, in denen die in § 196a Abs. 1 und in § 393a Abs. 1 genannten verfahrensbeendenden Entscheidungen ab dem 1. Jänner 2024 rechtskräftig geworden sind. Ist in diesen Verfahren bereits über einen Beitrag zu den Kosten der Verteidigung nach § 393a StPO in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2022 entschieden worden, so kann ein neuerlicher Antrag auf Zuerkennung eines Beitrags zu den Kosten für die Verteidigung gestellt werden. Für die Entscheidung über diesen Antrag ist § 393a in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2024 anzuwenden, wobei bei der Festsetzung der Höhe des Beitrags zu den Kosten der Verteidigung der bereits zugesprochene Beitrag zu berücksichtigen ist. Für vor dem 1. Jänner 2024 rechtskräftig gewordene verfahrensbeendende Entscheidungen gilt weiterhin § 393a in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2022.
+(13) § 111 Abs. 2 und §§ 115f bis 115l in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 sind in jenen Strafverfahren anzuwenden, die ab dem 1. Jänner 2025 beginnen (§ 1 Abs. 2) sowie für alle Sicherstellungen gemäß § 111 Abs. 2 und Beschlagnahmen von Datenträgern und Daten (§ 109 Z 2a), die ab dem 1. Jänner 2025 angeordnet werden. In allen anderen Fällen gelten § 115i, § 115k und § 115l sinngemäß. § 126 Abs. 3a und § 127 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 sind auf Gutachtensaufträge anzuwenden, die nach dem 1. Jänner 2025 erteilt werden.
 
 ## § 516a
-<!-- {"label":"§ 516a","id":"NOR40261198","since":"2024-04-18","amended_by":"BGBl. I Nr. 34/2024"} -->
+<!-- {"label":"§ 516a","id":"NOR40267210","since":"2024-12-28","amended_by":"BGBl. I Nr. 157/2024"} -->
 
 **Umsetzung von Richtlinien der Europäischen Union**
 § 516a. (1) §§ 50, 171 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2013 dienen der Umsetzung der Richtlinie 2012/13/EU über das Recht auf Belehrung und Unterrichtung in Strafverfahren ABl. Nr. L 142 vom 01. 06. 2012 S 1.
@@ -4793,6 +4796,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (13) § 209b in der Fassung des Bundesgesetzes BGBl. I Nr. 243/2021 dient der Umsetzung der Richtlinie 2019/1/EU zur Stärkung der Wettbewerbsbehörden der Mitgliedstaaten im Hinblick auf eine wirksamere Durchsetzung der Wettbewerbsvorschriften und zur Gewährleistung des reibungslosen Funktionierens des Binnenmarkts, ABl. Nr. L 11 vom 14.01.2019 S. 3.
 (14) § 66a Abs. 2 Z 5, § 431 Abs. 4 und § 434g Abs. 7 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 223/2022 dienen der Umsetzung der Richtlinie 2012/29/EU über Mindeststandards für die Rechte, die Unterstützung und den Schutz von Opfern von Straftaten sowie zur Ersetzung des Rahmenbeschlusses 2001/220/JI, ABl. Nr. L 315 vom 14.11.2012 S. 57.
 (15) § 59 Abs. 1, § 164 Abs. 2 und § 171 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2024 dienen der Umsetzung der Richtlinie 2013/48/EU über das Recht auf Zugang zu einem Rechtsbeistand in Strafverfahren und in Verfahren zur Vollstreckung des Europäischen Haftbefehls sowie über das Recht auf Benachrichtigung eines Dritten bei Freiheitsentzug und das Recht auf Kommunikation mit Dritten und mit Konsularbehörden während des Freiheitsentzugs, ABl. Nr. L 294 vom 06.11.2013 S. 1.
+(16) § 69 Abs. 3, § 109 Z 1 lit. a, Z 1a, § 110 Abs. 3, § 113 Abs. 2, § 114 Abs. 1, Abs. 1a und Abs. 2, § 115 Abs. 1, § 115e Abs. 2, § 367, § 379, § 408 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 dienen der Umsetzung der Richtlinie 2024/1260/EU über die Abschöpfung und Einziehung von Vermögenswerten, ABl. Nr. L 1260 vom 24.04.2024 S 1. § 115i in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 dient der Umsetzung der Richtlinie 2016/680/EU zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die zuständigen Behörden zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung sowie zum freien Datenverkehr und zur Aufhebung des Rahmenbeschlusses 2008/977/JI des Rates, ABl. Nr. L 119 vom 27.4.2016 S. 1. § 195 Abs. 2, § 197a, § 197b und § 197c in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 dienen der Umsetzung der Richtlinie 2012/29/EU über Mindeststandards für die Rechte, die Unterstützung und den Schutz von Opfern von Straftaten sowie zur Ersetzung des Rahmenbeschlusses 2001/220/JI, ABl. Nr. L 315 vom 14.11.2012 S. 57. § 286 Abs. 1 und 2, § 294 Abs. 5, § 296 Abs. 3 und § 471 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 dienen der Umsetzung der Richtlinie 2016/343/EU über die Stärkung bestimmter Aspekte der Unschuldsvermutung und des Rechts auf Anwesenheit in der Verhandlung im Strafverfahren, ABl. Nr. L 65 vom 11.03.2016 S. 1.
 
 ## § 517
 <!-- {"label":"§ 517","id":"NOR40050678","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->

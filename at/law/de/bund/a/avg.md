@@ -531,6 +531,12 @@ language_status: "official"
 § 55. (1) Die Behörde kann Beweisaufnahmen auch durch ersuchte oder beauftragte Verwaltungsbehörden oder einzelne dazu bestimmte amtliche Organe vornehmen lassen oder durch sonstige Erhebungen ersetzen oder ergänzen. Insbesondere können Amtssachverständige außer dem Fall einer mündlichen Verhandlung mit der selbständigen Vornahme eines Augenscheines betraut werden.
 (2) Die Gerichte dürfen um die Aufnahme von Beweisen nur in den gesetzlich besonders bestimmten Fällen ersucht werden.
 
+## § 55a
+<!-- {"label":"§ 55a","id":"NOR40267269","since":"2024-12-28","amended_by":"BGBl. I Nr. 157/2024"} -->
+
+**Amtshilfe**
+§ 55a. Soweit dies für die Durchführung des Ermittlungsverfahrens erforderlich und nicht unverhältnismäßig ist, kann die Behörde die Kriminalpolizei, die Staatsanwaltschaften und die Gerichte um die Übermittlung von nach der Strafprozessordnung 1975 – StPO, BGBl. Nr. 631/1975, ermittelten personenbezogenen Daten ersuchen und die ihr übermittelten personenbezogenen Daten verarbeiten. Ein solches Ersuchen hat alle erforderlichen Angaben, einschließlich des Zwecks der Datenverarbeitung, zu enthalten und ist zu begründen. Dem Ersuchen ist ehestmöglich zu entsprechen oder es sind entgegenstehende Hindernisse unverzüglich bekannt zu geben.
+
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12066813","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
@@ -772,7 +778,7 @@ language_status: "official"
 § 81. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40254636","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
+<!-- {"label":"§ 82","id":"NOR40267268","since":"2024-12-28","amended_by":"BGBl. I Nr. 157/2024"} -->
 
 **Inkrafttreten**
 § 82. (1) § 78 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 866/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -810,6 +816,7 @@ language_status: "official"
 (22) § 13 Abs. 8, § 36a Abs. 2 und 3, § 39 Abs. 2a bis 5, § 40 Abs. 1, § 41 Abs. 2, § 51a samt Überschrift, § 58a und § 73 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2018 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (23) § 7 Abs. 1 Z 1, § 10 Abs. 1, § 11 und § 49 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018 treten mit 1. August 2018 in Kraft.
 (24) § 21, § 33 Abs. 3, § 41 Abs. 2, § 43a, § 44, § 71 Abs. 1 Z 1 und Abs. 2 und § 78a Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2023 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
+(25) § 55a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40095853","since":"2008-01-05"} -->
