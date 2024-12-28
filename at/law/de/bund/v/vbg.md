@@ -4156,7 +4156,7 @@ treten.
 (6) Wurde das Monatsentgelt einer übergeleiteten oder eines übergeleiteten Vertragsbediensteten des Entlohnungsschemas v oder des Entlohnungsschemas h im Überleitungsmonat nach § 72 in der bis zum Ablauf des 31. Dezember 2022 geltenden Fassung bemessen, so ist sie oder er ab Abschluss der Ausbildungsphase so zu stellen, als wäre bei der Überleitung der entsprechende Entgeltansatz in § 71 als Überleitungsbetrag zugrunde gelegt worden. Wurde das Monatsentgelt jedoch für Teile des Monats nach § 72 in der bis zum Ablauf des 31. Dezember 2022 geltenden Fassung und in Folge des Abschlusses der Ausbildungsphase für spätere Teile des Monats nach § 71 bemessen, ist als Überleitungsmonat jener Monat heranzuziehen, der nach § 169c Abs. 2 GehG im Falle einer Überstellung während des Februar 2015 maßgebend wäre.
 
 ## § 94b
-<!-- {"label":"§ 94b","id":"NOR40256463","since":"2023-11-16","amended_by":"BGBl. I Nr. 137/2023"} -->
+<!-- {"label":"§ 94b","id":"NOR40267137","since":"2024-12-28","amended_by":"BGBl. I Nr. 155/2024"} -->
 
 **Umsetzung der Richtlinie 2000/78/EG**
 § 94b. (1) Bei Vertragsbediensteten,
@@ -4168,7 +4168,7 @@ ist die besoldungsrechtliche Stellung neu festzusetzen.
 (2) Bei Vertragsbediensteten nach Abs. 1 Z 2 und 3, auf welche nur Abs. 1 Z 1 nicht zutrifft, erfolgt eine Neufestsetzung auf Antrag. Zuständig ist jene Personalstelle, die im Zeitpunkt des Ausscheidens aus dem Dienstverhältnis zuständig war. Wurde die Personalstelle nach dem Ausscheiden aus dem Dienstverhältnis aufgelassen, so ist jene Personalstelle zuständig, auf welche die Zuständigkeit für die Vertragsbedienstete oder den Vertragsbediensteten bei Verbleib im Dienstverhältnis übergegangen wäre.
 (3) Bei den am Tag der Kundmachung der 2. Dienstrechts-Novelle 2019, BGBl. I Nr. 58/2019, anhängigen Verfahren, welche die Frage der Anrechnung zusätzlicher Vordienstzeiten, der Neufestsetzung des Vorrückungsstichtags, insbesondere nach § 82 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2010, der Neufestsetzung des Besoldungsdienstalters oder der Festsetzung der besoldungsrechtlichen Stellung für eine Vertragsbedienstete oder einen Vertragsbediensteten nach Abs. 1 Z 3 als Hauptfrage zum Gegenstand haben, erfolgt eine Neufestsetzung im Rahmen dieser Verfahren. Bei den am Tag der Kundmachung der 2. Dienstrechts-Novelle 2019, BGBl. I Nr. 58/2019, anhängigen Verfahren, in denen eine solche Frage als Vorfrage zu beurteilen ist, erfolgt die Beurteilung nach Maßgabe des Abs. 6.
 (4) Die Neufestsetzung nach den Abs. 1 bis 3 erfolgt nach Ermittlung des Vergleichsstichtags (§ 94c) durch Feststellung des Besoldungsdienstalters zum Ablauf des 28. Februar 2015. Das Besoldungsdienstalter nach § 94a Abs. 1 in Verbindung mit § 169c GehG erhöht sich um den zwischen dem Vergleichsstichtag und dem Vorrückungsstichtag liegenden Zeitraum, wenn der Vergleichsstichtag vor dem Vorrückungsstichtag liegt, andernfalls vermindert es sich um diesen Zeitraum. Für den Vergleich ist der letzte Vorrückungsstichtag maßgebend, der unter Ausschluss der vor Vollendung des 18. Lebensjahres zurückgelegten Zeiten festgesetzt wurde.
-(4a) Auf die Vertragsbedienstete oder den Vertragsbediensteten, deren oder dessen besoldungsrechtliche Stellung durch unmittelbare Anwendung des Unionsrechts neu festgesetzt wurde, ist Abs. 4 mit der Maßgabe anzuwenden, dass als Besoldungsdienstalter nach § 94a Abs. 1 in Verbindung mit § 169c GehG jenes Besoldungsdienstalter gilt, dass sich bei einer Überleitung nach § 94a Abs. 1 in Verbindung mit § 169c GehG nach Maßgabe des letzten Vorrückungsstichtags ergeben hätte, der unter Ausschluss der vor Vollendung des 18. Lebensjahres zurückgelegten Zeiten festgesetzt wurde.
+(4a) Auf die Vertragsbedienstete oder den Vertragsbediensteten, deren oder dessen besoldungsrechtliche Stellung durch unmittelbare Anwendung des Unionsrechts neu festgesetzt wurde, ist Abs. 4 mit der Maßgabe anzuwenden, dass als Besoldungsdienstalter nach § 94a Abs. 1 in Verbindung mit § 169c GehG jenes Besoldungsdienstalter gilt, das sich bei einer Überleitung nach § 94a Abs. 1 in Verbindung mit § 169c GehG nach Maßgabe des letzten Vorrückungsstichtags ergeben hätte, der unter Ausschluss der vor Vollendung des 18. Lebensjahres zurückgelegten Zeiten festgesetzt wurde.
 (5) Die Neufestsetzung in bereits anhängigen Verfahren nach Abs. 3 erfolgt bei Vertragsbediensteten, die nicht nach § 94a Abs. 1 in Verbindung mit § 169c Abs. 1 GehG (allenfalls in Verbindung mit § 169d Abs. 3, 4 oder 6 GehG oder § 94a Abs. 5) übergeleitet wurden, abweichend von Abs. 4 durch Feststellung
 - 1. der Einstufung zum Tag der Klagseinbringung oder, wenn die oder der Vertragsbedienstete vor diesem Tag aus dem Dienstverhältnis ausgeschieden ist, zum Ablauf des letzten Tages des Dienstverhältnisses und
 - 2. des Vorrückungstermins, mit dem die Einstufung nach Z 1 erreicht wurde.
@@ -4295,7 +4295,7 @@ ist mit Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kul
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40265726","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 100","id":"NOR40267139","since":"2024-12-28","amended_by":"BGBl. I Nr. 155/2024"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
@@ -4704,6 +4704,10 @@ Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 
 - 7. § 15 Abs. 4a Z 3 und 4, § 37 Abs. 10, § 38 Abs. 2 Z 1 und Abs. 2b Z 1 lit. a, §§ 39b und 39c samt Überschriften, § 40a Abs. 3 Z 2, § 46 Abs. 8, § 46a Abs. 1 Z 1 und Anlage 2 zu § 38 mit 1. September 2025;
 - 8. der den § 29p betreffende Eintrag des Inhaltsverzeichnisses, § 3 Abs. 7 und 8, § 4b Abs. 3 und 4, § 5 Abs. 3, § 27c Abs. 3 Z 1, § 29m Abs. 2, § 29p samt Überschrift, § 30a Abs. 3, § 36a Abs. 3, § 38 Abs. 12 Z 1, § 41 Abs. 1, § 41a Abs. 1, § 43a Abs. 4, § 48n Abs. 2 Z 2, § 48s Abs. 2 zweiter Satz, § 94c Abs. 3 Z 4 und § 94d Abs. 1 und 2 sowie der Entfall des § 94a Abs. 2 mit dem der Kundmachung folgenden Tag;
 - 9. § 26 Abs. 7 mit dem der Kundmachung folgenden Tag; bereits im Dienstverhältnis befindliche Vertragsbedienstete können bis zum Ablauf des 31. Dezember 2026 die Anrechnung von Zeiten gemäß § 26 Abs. 7 erster Satz beantragen; § 26 Abs. 5 letzter Satz und Abs. 6a sind anzuwenden.
+(116) In der Fassung der 2. Dienstrechts-Novelle 2024, BGBl. I Nr. 155/2024, treten in Kraft:
+- 1. § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 46 Abs. 1, § 46a Abs. 8 bis 11a, § 46b Abs. 3, § 46c Abs. 2, § 46e Abs. 2, § 46f, § 47 Abs. 4, § 47a, § 47b Abs. 2, § 47c Abs. 4 und 6, § 47d Abs. 4, § 48o Abs. 3 und 5, § 48p Abs. 2, § 48v Abs. 1, § 48w Abs. 1, § 49q Abs. 1 und 1a, § 49v Abs. 1, § 54a Abs. 4 und 4a, § 54e Abs. 1, § 56, § 56e Abs. 1, § 61, § 63d Abs. 1, § 63e, § 67 Abs. 4, § 71 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2, § 84c Abs. 2, § 90e Abs. 1, § 90o Abs. 2, § 90p Abs. 2 bis 9, § 90q, § 90r Abs. 1 sowie § 95 Abs. 1 und 2 mit 1. Jänner 2025;
+- 2. § 39c Abs. 1 mit 1. September 2025;
+- 3. § 94b Abs. 4a mit dem der Kundmachung folgenden Tag.
 (________________
 Anm. 1: Endtermin verlängert:
 gemäß BGBl. II Nr. 136/2021 bis zum Ablauf des 31.5.2021);
