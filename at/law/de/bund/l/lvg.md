@@ -20,7 +20,7 @@ language_status: "official"
 § 1. Dieses Bundesgesetz ist auf Landesvertragslehrpersonen an öffentlichen Volksschulen, Mittelschulen, Sonderschulen, Polytechnischen Schulen sowie Berufsschulen mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen, sofern diese Schulen nicht vom Bund erhalten werden, anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40246370","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40267069","since":"2024-12-28","amended_by":"BGBl. I Nr. 155/2024"} -->
 
 **2. Abschnitt**
 **Pädagogischer Dienst**
@@ -35,7 +35,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (3) Personen, die vor dem Beginn des Schuljahres 2014/2015 schon einmal in einem öffentlich-rechtlichen oder in einem vertraglichen Dienstverhältnis zum Bund oder zu einem Land als Lehrperson gestanden sind, unterliegen den Bestimmungen des 3. Abschnittes.
 (4) Auf Landesvertragslehrpersonen ist der Abschnitt I des VBG in der jeweils geltenden Fassung (einschließlich der in Novellen enthaltenen Bestimmungen), insoweit mit den in Abs. 5 vorgesehenen Maßgaben anzuwenden, als dieser Abschnitt nicht anderes bestimmt. Nicht anzuwenden sind jedoch jene Bestimmungen des Abschnittes I des VBG, die sich ausschließlich auf Vertragsbedienstete anderer Entlohnungsschemata beziehen.
 (5) An die Stelle des Dienstverhältnisses zum Bund tritt das Dienstverhältnis zu dem betreffenden Bundesland. Sofern auf ein früheres oder gleichzeitiges Dienstverhältnis zu einem Bundesland Bezug genommen wird, ist an dessen Stelle ein früheres oder gleichzeitiges Dienstverhältnis zu einem anderen Bundesland oder zum Bund zu verstehen. Die Zuständigkeit als Dienstgeber richtet sich nach § 29. Die Zuständigkeit für die Auswahl der Mitarbeitervorsorgekasse richtet sich abweichend von § 35 Abs. 1 Z 2 VBG nach § 29. Bezüglich der Erlassung von Verordnungen (Art. 14 Abs. 2 dritter Satz des Bundes-Verfassungsgesetzes in der Fassung von 1929) richtet sich die Zuständigkeit nach § 33 Abs. 2.
-(6) Die §§ 47a bis 50 des Beamten-Dienstrechtsgesetzes 1979-BDG 1979, BGBl. Nr. 333, sind auf Landesvertragslehrpersonen nicht anzuwenden.
+(6) Die §§ 47a bis 50 des Beamten-Dienstrechtsgesetzes 1979 – BDG 1979, BGBl. Nr. 333/1979, sind auf Landesvertragslehrpersonen nicht anzuwenden.
 (7) Soweit die Bestimmungen der §§ 50a bis 50e BDG 1979 über die Herabsetzung der regelmäßigen Wochendienstzeit gemäß § 20 VBG für Vertragsbedienstete gelten, sind sie auf Landesvertragslehrpersonen mit den Abweichungen anzuwenden, die sich aus § 213 BDG 1979 ergeben, wobei eine Werteinheit 1,2 Wochenstunden entspricht.
 (8) Auf den Schutz der Sicherheit, des Lebens und der Gesundheit der Landesvertragslehrpersonen ist der 10. Abschnitt des Landeslehrer-Dienstrechtsgesetzes – LDG 1984, BGBl. Nr. 302, mit Ausnahme von § 113d Abs. 5 und § 113e Abs. 6, anzuwenden. Hinsichtlich der Weisungsfreiheit der Sicherheitsvertrauenspersonen bei der Ausübung ihrer Aufgaben ist § 113d Abs. 5 LDG 1984 und hinsichtlich der Weisungsfreiheit der Sicherheitsfachkräfte bei der Anwendung ihrer Fachkunde ist § 113e Abs. 6 LDG 1984 anzuwenden.
 (9) Auf Landesvertragslehrpersonen sind die §§ 109 und 110 LDG 1984 mit der Maßgabe anzuwenden, dass an die Stelle des Ausdrucks „Landeslehrer des Aktiv- und Ruhestandes“ der Ausdruck „Landesvertragslehrpersonen sowie Personen, die aufgrund eines Dienstverhältnisses nach dem LVG eine Pension nach dem Allgemeinen Sozialversicherungsgesetz – ASVG, BGBl. Nr. 189/1955, oder nach dem Allgemeinen Pensionsgesetz – APG, BGBl. I Nr. 142/2004, oder, wenn eine Pension gemäß § 86 Abs. 3 Z 2 letzter Satz ASVG nicht angefallen ist und sie nicht gemäß § 4 Abs. 1 Z 8 ASVG versichert sind, Übergangsgeld gemäß § 306 ASVG beziehen,“ tritt.
@@ -608,7 +608,7 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 § 31. Auf Berufsschullehrpersonen, welche im Studienjahr 2017/18 die Ausbildung für das Bachelor-Studium „Lehramt an Berufsschulen“ im Rahmen des 180 ECTS-Lehramtsstudiums absolvieren, ist § 30 in der bis 31. August 2017 geltenden Fassung weiterhin anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40265413","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 32","id":"NOR40267085","since":"2024-12-28","amended_by":"BGBl. I Nr. 155/2024"} -->
 
 § 32. (1) Dieses Bundesgesetz tritt am 1. September 1966 in Kraft.
 (2) Der Titel sowie § 1, § 2 Abs. 2 lit. d bis i und § 4 in der Fassung des Bundesgesetzes BGBl. Nr. 644/1994 treten mit 1. September 1994 in Kraft.
@@ -716,6 +716,10 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 2. § 3 Abs. 3b und § 26 Abs. 2 lit. n sub. lit. cc mit 1. September 2024;
 - 3. § 2 Abs. 13, § 3 Abs. 2 Z 1 und Abs. 2b Z 1, §§ 7a und 7b samt Überschriften, § 8 Abs. 3 Z 2, § 8 Abs. 17a, § 18 Abs. 7 und § 19 Abs. 1 Z 1 mit 1. September 2025;
 - 4. § 3 Abs. 3, 3a und 12 Z 1, § 10 Abs. 1, § 14 Abs. 3, § 14a Abs. 9, § 18 Abs. 2a und § 25 Abs. 4 mit dem der Kundmachung folgenden Tag.
+(43) In der Fassung der 2. Dienstrechts-Novelle 2024, BGBl. I Nr. 155/2024, treten in Kraft:
+- 1. die Anlage zu § 8 mit 1. September 2024;
+- 2. § 18 Abs. 1, § 19 Abs. 8 bis 10, § 20 Abs. 2, § 21 Abs. 2, § 21b, § 22 Abs. 2, § 23 Abs. 4, § 24, § 24a Abs. 4 und 6 und § 24b Abs. 4 mit 1. Jänner 2025;
+- 3. § 2 Abs. 6 mit dem der Kundmachung folgenden Tag.
 (______________
 Anm. 1: In Art. 7 der Novelle BGBl. I Nr. 205/2022 findet sich keine spezielle Anweisung zu § 15 Abs. 2 und 3, sondern nur der Entfall des gesamten § 15 (siehe Art. 7 Z 10). Diese Außerkrafttretensanordnung scheint ein redaktionelles Versehen zu sein.)
 
