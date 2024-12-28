@@ -281,7 +281,7 @@ in die vom Organ ausgewählte Pensionskasse oder an ein von ihm ausgewähltes Ve
 - 2. hinsichtlich der übrigen Organe mit Ausnahme des Bundeskanzlers und deren Hinterbliebenen der Bundeskanzler, hinsichtlich des Bundeskanzlers und dessen Hinterbliebenen der Vizekanzler.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40259142","since":"2023-12-31","amended_by":"BGBl. I Nr. 185/2023"} -->
+<!-- {"label":"§ 21","id":"NOR40267036","since":"2024-12-28","amended_by":"BGBl. I Nr. 156/2024"} -->
 
 **Inkrafttreten**
 § 21. (1) Dieses Bundesgesetz tritt mit 1. August 1997 in Kraft.
@@ -308,6 +308,7 @@ in die vom Organ ausgewählte Pensionskasse oder an ein von ihm ausgewähltes Ve
 (19) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrages gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997 entfällt bis 31. Dezember 2019 für Bezüge der in § 3 Abs. 1 Z 1 bis 11 genannten Organe.
 (20) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrages gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997 entfällt bis 31. Dezember 2021 für Bezüge der in § 3 Abs. 1 Z 1 bis 11 genannten Organe.
 (21) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrages gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, entfällt bis 31. Dezember 2024 für Bezüge der in § 3 Abs. 1 Z 1 bis 11 genannten Organe. Für Bezüge der in § 3 Abs. 1 Z 12 bis 17 genannten Organe wird bis 31. Dezember 2024 die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrags um die Hälfte reduziert.
+(22) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrages gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, entfällt bis 31. Dezember 2025.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40060214","since":"2004-12-01","amended_by":"BGBl. I Nr. 142/2004"} -->
