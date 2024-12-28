@@ -2277,10 +2277,11 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 § 228. Die Finanzstrafbehörde kann als Privatbeteiligter oder Ankläger an Stelle der Staatsanwaltschaft nicht zum Ersatz der Strafverfahrenskosten verurteilt werden.
 
 ## Art. 1 § 228a
-<!-- {"label":"Art. 1 § 228a","id":"NOR12043261","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 228a","id":"NOR40267252","since":"2024-12-28","amended_by":"BGBl. I Nr. 157/2024"} -->
 
-**Zu § 393a**
-§ 228a. Wird der Angeklagte lediglich wegen Unzuständigkeit der Gerichte zur Ahndung eines Finanzvergehens freigesprochen, so gilt für den Ersatzanspruch § 393a Abs. 2 StPO dem Sinne nach.
+**Zu § 196a und § 393a**
+§ 228a. (1) Hat die Staatsanwaltschaft von der Verfolgung eines Finanzvergehens abgesehen und das Ermittlungsverfahren eingestellt, gilt für den Ersatzanspruch § 196a StPO.
+(2) Wird ein wegen eines Finanzvergehens Angeklagter freigesprochen (§ 214) oder das wegen eines Finanzvergehens geführte Strafverfahren gemäß § 212 oder § 221 beendet, gilt für den Ersatzanspruch § 393a StPO.
 
 ## Art. 1 § 229
 <!-- {"label":"Art. 1 § 229","id":"NOR40144966","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -2496,7 +2497,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 - 6. § 34 Abs. 3 des Gebührengesetzes 1957, BGBl. Nr. 267.
 
 ## Art. 4 § 265
-<!-- {"label":"Art. 4 § 265","id":"NOR40264220","since":"2024-07-20","amended_by":"BGBl. I Nr. 107/2024"} -->
+<!-- {"label":"Art. 4 § 265","id":"NOR40267253","since":"2024-12-28","amended_by":"BGBl. I Nr. 157/2024"} -->
 
 § 265. (1) Dieses Bundesgesetz tritt am 1. Jänner 1959, die Regelung der Abs. 3 und 6 jedoch am 30. Juni 1958 in Kraft.
 (1a) § 176 Abs. 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -2547,7 +2548,8 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (3) § 49c in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2019 tritt mit 1. Juli 2020 in Kraft. § 49d in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2019 tritt mit 1. Jänner 2020 in Kraft.
 (4) § 49e in der Fassung des Bundesgesetzes BGBI. I Nr. 106/2023 (Anm.: BGBl. I Nr. 106/2023) tritt mit 1. Jänner 2024 in Kraft.
 (5) § 77 Abs. 1, § 84 Abs. 2, § 85 Abs. 4 und § 182 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
-(Anm.: Abs. 6 wurde nicht vergeben)
+(6) § 228a in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft. Dabei gilt: § 228a ist auf Verfahren anzuwenden, in denen die in § 228a genannten verfahrensbeendenden Entscheidungen ab dem 1. Jänner 2024 rechtskräftig geworden sind. Ist in diesen Verfahren bereits über einen Beitrag zu den Kosten der Verteidigung nach § 228a in der Fassung des Bundesgesetzes BGBl. Nr. 571/1985 entschieden worden, so kann ein neuerlicher Antrag auf Zuerkennung eines Beitrags zu den Kosten für die Verteidigung gestellt werden. Für die Entscheidung über diesen Antrag ist § 228a in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 anzuwenden, wobei bei der Festsetzung der Höhe des Beitrags zu den Kosten der Verteidigung der bereits zugesprochene Beitrag zu berücksichtigen ist. Für vor dem 1. Jänner 2024 rechtskräftig gewordene verfahrensbeendende Entscheidungen gilt weiterhin § 228a in der Fassung des Bundesgesetzes BGBl. Nr. 571/1985.
+(6a) § 57 Abs. 4, § 84 Abs. 5, § 127 Abs. 1, § 201 und § 205 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 treten mit 1. Jänner 2025 in Kraft.
 (7) § 22 Abs. 3, § 30a Abs. 1 und 5, § 31 Abs. 2, § 35 Abs. 5, § 43 Abs. 1 § 51b, § 146 Abs. 1 und § 200b in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 4 § 265a
