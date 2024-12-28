@@ -133,7 +133,7 @@ zu absolvieren.
 (6) Die Zeit der Freistellungen ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40249840","since":"2023-09-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 8","id":"NOR40267087","since":"2024-12-28","amended_by":"BGBl. I Nr. 155/2024"} -->
 
 **Dienstpflichten**
 § 8. (1) Die Landesvertragslehrperson ist zur gewissenhaften und engagierten Wahrnehmung der pädagogischen Kernaufgaben und zur sorgfältigen Erfüllung der sonstigen sich aus der lehramtlichen Stellung ergebenden Aufgaben verpflichtet.
@@ -147,7 +147,7 @@ zu absolvieren.
 - 2. Funktion einer Mentorin oder eines Mentors (§ 6),
 - 3. Aufgaben im Sinne der Anlage,
 - 4. qualifizierte Beratungstätigkeit im Sinne des Abs. 4.
-Bei der Ausübung der Funktion des Klassenvorstandes an Berufsschulen sind die Klassenvorstandsgeschäfte für bis zu drei Klassen einer halben Wochenstunde gleichzuhalten, die Klassenvorstandsgeschäfte für mehr als drei Klassen einer Wochenstunde gleichzuhalten. Eine Aufgabe im Sinne der Anlage darf nicht übertragen werden, wenn an der Schule eine andere Bedienstete oder ein anderer Bediensteter mit derselben Aufgabe betraut ist, ausgenommen die Aufgaben gemäß Anlage Z 2.
+Bei der Ausübung der Funktion der Klassenvorständin oder des Klassenvorstandes an Berufsschulen sind die Klassenvorstandsgeschäfte für bis zu drei Klassen einer halben Wochenstunde gleichzuhalten, die Klassenvorstandsgeschäfte für mehr als drei Klassen einer Wochenstunde gleichzuhalten. Eine Aufgabe im Sinne der Anlage darf nicht übertragen werden, wenn an der Schule eine andere Bedienstete oder ein anderer Bediensteter mit derselben Aufgabe betraut ist, ausgenommen die Aufgaben gemäß Anlage Z 2.
 (4) Wenn keine Beauftragung aus den Tätigkeitsbereichen des Abs. 3 Z 1 bis 3 vorliegt, sind im Rahmen der qualifizierten Beratungstätigkeit 72 Stunden pro Schuljahr zu erbringen. Wenn eine Beauftragung aus den Tätigkeitsbereichen des Abs. 3 Z 1 bis 3 im Umfang von einer Wochenstunde vorliegt, sind im Rahmen der qualifizierten Beratungstätigkeit 36 Stunden pro Schuljahr zu erbringen. Die Beratungsstunden sind in der Lehrfächerverteilung auszuweisen und die entsprechenden Angebote in geeigneter Weise bekannt zu machen. Sie dienen insbesondere der Beratung von Schülerinnen und Schülern (etwa im Hinblick auf Lernprobleme und die Entwicklung von Begabungen), der Lernbegleitung, der vertiefenden Beratung der Eltern (außerhalb der regelmäßigen Sprechstunden und der Sprechtage) oder der Koordination der Beratung zwischen Lehrkräften und Erziehungsberechtigten. Die Beratungsstunden sind je nach Anordnung in regelmäßiger oder geblockter Form zu erbringen.
 (5) Soweit es Blockungen und andere autonome Gestaltungsmöglichkeiten erfordern, darf bei Wahrung des Durchschnittswertes das Wochenstundenmaß gemäß Abs. 3 zweiter Satz in einzelnen Wochen unabhängig vom Beschäftigungsausmaß um bis zu vier Wochenstunden über- oder unterschritten werden.
 (6) Auf Vertragslehrpersonen
@@ -496,7 +496,7 @@ sowie § 22 Abs. 4 bis 6 des Land- und forstwirtschaftlichen Landeslehrpersonen-
 § 30. Mit dem Inkrafttreten dieses Bundesgesetzes wird das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, aufgehoben.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40265395","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 31","id":"NOR40267095","since":"2024-12-28","amended_by":"BGBl. I Nr. 155/2024"} -->
 
 § 31. (1) Dieses Bundesgesetz tritt am 1. September 1969 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
@@ -575,6 +575,9 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 1. § 19 Abs. 1, § 20 Abs. 4 bis 7, § 21 Abs. 2, § 22 Abs. 2, § 23 Abs. 2, § 24 Abs. 4 und § 25 mit 1. Jänner 2024;
 - 2. § 17 Abs. 5 mit dem der Kundmachung folgenden Tag.
 (32) § 10 Abs. 1 und § 19 Abs. 2 in der Fassung der Dienstrechts-Novelle 2024, BGBl. I Nr. 143/2024, treten mit dem der Kundmachung folgenden Tag in Kraft.
+(33) In der Fassung der 2. Dienstrechts-Novelle 2024, BGBl. I Nr. 155/2024, treten in Kraft:
+- 1. § 19 Abs. 1, § 20 Abs. 4 bis 7, § 21 Abs. 2, § 22 Abs. 2, § 23 Abs. 2, § 24 Abs. 4 und § 25 mit 1. Jänner 2025;
+- 2. § 8 Abs. 3 mit dem der Kundmachung folgenden Tag.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40229594","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
