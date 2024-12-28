@@ -566,7 +566,7 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 (8) Im Strafregister sind Verurteilungen nach den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen bis zum 31. Dezember 1989 unter den Bezeichnungen der §§ 12 und 13 des Jugendgerichtsgesetzes 1961 ersichtlich zu machen. Mit 1. Jänner 1990 sind alle Verurteilungen nach den §§ 12 und 13 des Jugendgerichtsgesetzes 1961 und den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen unter den neuen Bezeichnungen der §§ 12 und 13 dieses Bundesgesetzes ersichtlich zu machen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40261202","since":"2024-04-18","amended_by":"BGBl. I Nr. 34/2024"} -->
+<!-- {"label":"§ 63","id":"NOR40267271","since":"2024-12-28","amended_by":"BGBl. I Nr. 157/2024"} -->
 
 **Inkrafttretens- und Übergangsbestimmungen zu Novellen ab dem Jahr 2004**
 § 63. (1) § 24 und seine Überschrift treten mit Ablauf des 31. Dezember 2004 außer Kraft.
@@ -587,6 +587,7 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 (16) Für im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 98/2023 strafrechtlich Untergebrachte, bei denen nach § 5 Z 6b keine Anlasstat vorliegen würde, hat der Anstaltsleiter, im Fall der Unterbringung in einer öffentlichen Krankenanstalt (§ 158 Abs. 4, § 167a Abs. 1 StVG) deren Leiter – sofern die bedingte Entlassung nicht ohnehin schon zuvor erfolgt – bis zum 31. Dezember 2023 eine Fallkonferenz einzuberufen, für die im Übrigen § 17c sinngemäß gilt. Sofern in der Folge die Voraussetzungen hierfür vorliegen, sind die betroffenen Untergebrachten bedingt zu entlassen.
 (17) Beschlüsse, die bis Ablauf des 31. August 2023 gefasst wurden und mit denen – gestützt auf § 5 Z 6b oder § 17b in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022 – eine Entlassung ausgesprochen wurde, sind ohne Wirkung.
 (18) § 19 Abs. 2, § 35 Abs. 4 und § 38 Abs. 1a und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(19) § 44 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 tritt mit 1. Jänner 2025 in Kraft.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40177424","since":"2015-12-29","amended_by":"BGBl. I Nr. 154/2015"} -->
