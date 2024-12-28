@@ -2731,7 +2731,7 @@ Es beträgt:
 § 211b. Bei Bediensteten, bei denen das Besoldungsdienstalter nach § 12 GehG festgesetzt wird, sind Zeiten der Gerichtspraxis als Zeiten nach § 12 Abs. 3 GehG anrechenbar, soweit sie die Dauer nach § 5 Abs. 2 des Rechtspraktikantengesetzes (RPG), BGBl. Nr. 644/1987, überschreiten.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40265510","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 212","id":"NOR40267048","since":"2024-12-28","amended_by":"BGBl. I Nr. 155/2024"} -->
 
 **7. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2941,6 +2941,9 @@ anzuwenden und
 - 2. § 32 Abs. 7 und § 50 Abs. 4 mit dem der Kundmachung folgenden Tag.
 (80) § 111 Z 5 in der Fassung des Berufsrechts-Änderungsgesetzes 2024, BGBl. I Nr. 93/2024, tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (81) Art. I samt Überschrift, Art. II samt Überschrift, § 46a Abs. 2, 4, 7, 8 und 9, § 46b Abs. 2 und 3, § 57 Abs. 1 bis 4, § 58b, § 64 samt Überschrift, § 72 Abs. 3, § 72 Abs. 5 Z 1, § 75g Abs. 6, § 75h samt Überschrift, § 76d Abs. 1 Z 1, § 76d Abs. 2, § 76j Abs. 2, die Überschrift des 5. Teils, § 206 samt Überschrift, die Überschrift des § 207 und § 207 Abs. 4 in der Fassung der Dienstrechts-Novelle 2024, BGBl. I Nr. 143/2024, treten mit dem der Kundmachung folgenden Tag in Kraft.
+(82) In der Fassung der 2. Dienstrechts-Novelle 2024, BGBl. I Nr. 155/2024, treten in Kraft:
+- 1. § 66 Abs. 1 und 12, § 67, § 68, § 168 Abs. 2, § 169a, § 170 Abs. 1, § 190 Abs. 1 und 7, § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 mit 1. Jänner 2025;
+- 2. Art. III samt Überschrift mit dem der Kundmachung folgenden Tag.
 
 ## § 212a
 <!-- {"label":"§ 212a","id":"NOR40168568","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
@@ -2987,13 +2990,12 @@ Richterinnen und Richter im Sinne dieses Bundesgesetzes sind die gemäß Artikel
 (3) Im Sinne des § 1 Abs. 3 Beamten-Dienstrechtsgesetzes 1979 – BDG 1979, BGBl. Nr. 333/1979, gelten für Staatsanwältinnen und Staatsanwälte der Allgemeine Teil des BDG 1979 mit Ausnahme der §§ 4, 5a, 17 bis 19, 22, 43, 43a, 46, 53a, 65 und 78e, des 5. Unterabschnitts und 5a. Unterabschnitts des 6. Abschnitts, des 7. und des 8. Abschnitts.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40230439","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"Art. 3","id":"NOR40267049","since":"2024-12-28","amended_by":"BGBl. I Nr. 155/2024"} -->
 
 **ARTIKEL III**
-**Richteramtsanwärter**
-(1) Richteramtsanwärter sind die Bundesbeamten im richterlichen Vorbereitungsdienst.
-(2) Soweit dieses Bundesgesetz nicht besondere Vorschriften für die Richteramtsanwärter enthält, sind die für die Richter geltenden Vorschriften auf die Richteramtsanwärter anzuwenden; ausgenommen von einer sinngemäßen Anwendung sind jedoch insbesondere die §§ 25 Abs. 3 und 4, 29, 31 Abs. 2 und 3, 32, 33, 36 bis 49, 51 bis 56, 60, 70, 76b, 76e, 76f, 77 und 82 bis 99.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 120/2012)
+**Richteramtsanwärterinnen und Richteramtsanwärter**
+(1) Richteramtsanwärterinnen und Richteramtsanwärter sind die Bundesbeamtinnen und Bundesbeamten im richterlichen Vorbereitungsdienst.
+(2) Soweit dieses Bundesgesetz nicht besondere Vorschriften für die Richteramtsanwärterinnen und Richteramtsanwärter enthält, sind die für die Richterinnen und Richter geltenden Vorschriften auf die Richteramtsanwärterinnen und Richteramtswärter anzuwenden; ausgenommen von einer sinngemäßen Anwendung sind jedoch insbesondere die §§ 25 Abs. 3 und 4, 29, 31 Abs. 2 und 3, 32, 33, 36 bis 49, 51 bis 56, 60, 70, 76b, 76e, 76f, 77 und 82 bis 99.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR40159735","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
