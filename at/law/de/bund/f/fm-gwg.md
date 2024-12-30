@@ -13,16 +13,16 @@ language_status: "official"
 # Finanzmarkt-Geldwäschegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40216646","since":"2019-08-01","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 1","id":"NOR40266442","since":"2024-12-30","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **1. Abschnitt**
 **Anwendungsbereich und Begriffsbestimmungen**
 **Anwendungsbereich**
-§ 1. (1) Dieses Bundesgesetz ist auf Kredit- und Finanzinstitute sowie auf Dienstleister in Bezug auf virtuelle Währungen (Verpflichtete) anzuwenden. Davon ausgenommen sind die in anderen Mitgliedstaaten gelegenen Zweigstellen bzw. Zweigniederlassungen von Kredit- und Finanzinstituten mit Sitz im Inland.
+§ 1. (1) Dieses Bundesgesetz ist auf Kredit- und Finanzinstitute sowie auf Anbieter von Kryptowerte-Dienstleistungen (Verpflichtete) anzuwenden. Davon ausgenommen sind die in anderen Mitgliedstaaten gelegenen Zweigstellen bzw. Zweigniederlassungen von Kredit- und Finanzinstituten mit Sitz im Inland.
 (2) Dieses Bundesgesetz dient ferner der Regelung des Koordinierungsgremiums zur Entwicklung von Maßnahmen und Strategien zur Verhinderung der Geldwäscherei und Terrorismusfinanzierung, der von diesem Gremium zu erstellenden nationalen Risikoanalyse und der Besorgung der damit im Zusammenhang erforderlichen Statistik- und Analyseaufgaben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40266443","since":"2024-12-14","amended_by":"BGBl. I Nr. 151/2024"} -->
+<!-- {"label":"§ 2","id":"NOR40266445","since":"2024-12-30","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **Begriffsbestimmungen**
 § 2. Für die Zwecke dieses Bundesgesetzes bezeichnet der Ausdruck:
@@ -127,7 +127,7 @@ Die Bundesminister für Finanzen, für Verfassung, Reformen, Deregulierung und J
 (2) Die Verpflichteten haben die gemäß Abs. 1 durchgeführten Ermittlungs- und Bewertungsschritte und deren Ergebnis nachvollziehbar aufzuzeichnen, die Aufzeichnung auf aktuellem Stand zu halten und der FMA auf Anfrage in einem allgemein gebräuchlichen elektronischen Format zur Verfügung zu stellen. Die FMA kann mit Verordnung festlegen, dass die Aufzeichnung einer Risikoanalyse gemäß Abs. 1 für bestimmte Arten von Verpflichteten eines Sektors nicht erforderlich ist, wenn die in dem Sektor bestehenden konkreten Risiken klar erkennbar sind und von den Verpflichteten dieses Sektors verstanden werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40189666","since":"2017-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40266448","since":"2024-12-30","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **3. Abschnitt**
 **Sorgfaltspflichten gegenüber Kunden**
@@ -137,19 +137,19 @@ Die Bundesminister für Finanzen, für Verfassung, Reformen, Deregulierung und J
 Spareinlagengeschäfte nach § 31 Abs. 1 BWG und Geschäfte nach § 12 Depotgesetz gelten stets als Geschäftsbeziehung;
 - 2. bei Durchführung von allen nicht in den Rahmen einer Geschäftsbeziehung fallenden Transaktionen (gelegentliche Transaktionen),
   - a) deren Betrag sich auf mindestens 15 000 Euro oder Euro-Gegenwert beläuft, und zwar unabhängig davon, ob die Transaktion in einem einzigen Vorgang oder in mehreren Vorgängen, zwischen denen eine Verbindung offenkundig gegeben ist, getätigt wird, oder
-  - b) bei denen es sich um Geldtransfers im Sinne des Art. 3 Z 9 der Verordnung (EU) 2015/847 von mehr als 1 000 Euro handelt;
+  - b) bei denen es sich um Geldtransfers im Sinne des Art. 3 Z 9 der Verordnung (EU) 2023/1113 von mehr als 1 000 Euro handelt;
 ist der Betrag in den Fällen der lit. a vor Beginn der Transaktion nicht bekannt, so sind die Sorgfaltspflichten dann anzuwenden, sobald der Betrag bekannt ist und festgestellt wird, dass er mindestens 15 000 Euro oder Euro-Gegenwert beträgt;
 - 3. bei jeder Einzahlung auf Spareinlagen und bei jeder Auszahlung von Spareinlagen, wenn der ein- oder auszuzahlende Betrag mindestens 15 000 Euro oder Euro-Gegenwert beträgt;
 - 4. wenn der Verdacht oder der berechtigte Grund zu der Annahme besteht, dass der Kunde einer terroristischen Vereinigung (§ 278b StGB) angehört oder dass der Kunde objektiv an Transaktionen mitwirkt, die der Geldwäscherei (§ 165 StGB – unter Einbeziehung von Vermögensbestandteilen, die aus einer strafbaren Handlung des Täters selbst herrühren) oder der Terrorismusfinanzierung (§ 278d StGB) dienen;
 - 5. bei Zweifeln an der Echtheit oder der Angemessenheit zuvor erhaltener Kundenidentifikationsdaten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40216649","since":"2020-01-10","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 6","id":"NOR40266456","since":"2024-12-30","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **Umfang der Sorgfaltspflichten**
 § 6. (1) Die Sorgfaltspflichten gegenüber Kunden umfassen:
 - 1. Feststellung der Identität des Kunden und Überprüfung der Identität auf der Grundlage von Dokumenten, Daten oder Informationen, die von einer glaubwürdigen und unabhängigen Quelle stammen, einschließlich elektronischer Mittel für die Identitätsfeststellung und einschlägiger Vertrauensdienste gemäß der Verordnung (EU) Nr. 910/2014 und anderer sicherer Verfahren zur Identifizierung aus der Ferne oder auf elektronischem Weg nach Maßgabe des Abs. 4;
-- 2. Feststellung der Identität des wirtschaftlichen Eigentümers und Ergreifung angemessener Maßnahmen zur Überprüfung seiner Identität, so dass die Verpflichteten davon überzeugt sind zu wissen, wer der wirtschaftliche Eigentümer ist; im Falle von juristischen Personen, Trusts, Gesellschaften, Stiftungen und ähnlichen Rechtsvereinbarungen schließt dies ein, dass angemessene Maßnahmen ergriffen werden, um die Eigentums- und Kontrollstruktur des Kunden zu verstehen. Wenn der ermittelte wirtschaftliche Eigentümer ein Angehöriger der obersten Führungsebene gemäß § 2 Z 1 lit. b WiEReG ist, haben die Verpflichteten die erforderlichen angemessenen Maßnahmen zu ergreifen, um die Identität der natürlichen Personen, die der obersten Führungsebene angehören, zu überprüfen, und haben Aufzeichnungen über die ergriffenen Maßnahmen sowie über etwaige während des Überprüfungsvorgangs aufgetretene Schwierigkeiten zu führen. Eine angemessene Maßnahme ist die Einsicht in das Register der wirtschaftlichen Eigentümer nach Maßgabe des § 11 WiEReG;
+- 2. Feststellung der Identität des wirtschaftlichen Eigentümers und Ergreifung angemessener Maßnahmen zur Überprüfung seiner Identität, so dass die Verpflichteten davon überzeugt sind zu wissen, wer der wirtschaftliche Eigentümer ist; im Falle von juristischen Personen, Trusts, Gesellschaften, Stiftungen und ähnlichen Rechtsvereinbarungen schließt dies ein, dass angemessene Maßnahmen ergriffen werden, um die Eigentums- und Kontrollstruktur des Kunden zu verstehen; im Falle von Privatstiftungen, welche eine Stiftungszusatzurkunde gemäß § 10 PSG errichtet haben, schließt dies die Einsicht in die Stiftungszusatzurkunde ein. Wenn der ermittelte wirtschaftliche Eigentümer ein Angehöriger der obersten Führungsebene gemäß § 2 Z 1 lit. b WiEReG ist, haben die Verpflichteten die erforderlichen angemessenen Maßnahmen zu ergreifen, um die Identität der natürlichen Personen, die der obersten Führungsebene angehören, zu überprüfen, und haben Aufzeichnungen über die ergriffenen Maßnahmen sowie über etwaige während des Überprüfungsvorgangs aufgetretene Schwierigkeiten zu führen. Eine angemessene Maßnahme ist die Einsicht in das Register der wirtschaftlichen Eigentümer nach Maßgabe des § 11 WiEReG;
 - 3. Bewertung und Einholung von Informationen über den Zweck und die angestrebte Art der Geschäftsbeziehung;
 - 4. Einholung und Überprüfung von Informationen über die Herkunft der eingesetzten Mittel; solche Informationen können unter anderem die Berufs- bzw. Geschäftstätigkeit, das Einkommen bzw. das Geschäftsergebnis oder die allgemeinen Vermögensverhältnisse des Kunden und seiner wirtschaftlichen Eigentümer umfassen;
 - 5. Feststellung und Überprüfung der Identität des Treugebers und des Treuhänders gemäß Abs. 3;
@@ -209,7 +209,7 @@ die vor dem 1. August 1996 eröffnet oder eingegangen worden sind, sind nur dann
 (3) Bei der Entwicklung und Durchführung des Transaktionsmonitorings dürfen von Verpflichteten für die Zwecke dieses Bundesgesetzes verarbeitete Daten und Daten aus öffentlich verfügbaren Datenquellen automationsunterstützt verarbeitet werden, soweit dies für die Verhinderung der Geldwäscherei und der Terrorismusfinanzierung angemessen und erforderlich ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40189669","since":"2017-06-26"} -->
+<!-- {"label":"§ 8","id":"NOR40266449","since":"2024-12-30","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **Vereinfachte Sorgfaltspflichten**
 § 8. (1) Wenn ein Verpflichteter aufgrund seiner Risikoanalyse (§ 4) feststellt, dass in bestimmten Bereichen nur ein geringes Risiko der Geldwäscherei oder Terrorismusfinanzierung besteht, so kann er vereinfachte Sorgfaltspflichten gegenüber Kunden anwenden. Hierbei sind die Risiken von Geldwäscherei und Terrorismusfinanzierung für bestimmte Arten von Kunden, geografische Gebiete und für bestimmte Produkte, Dienstleistungen, Transaktionen oder Vertriebskanäle zu bewerten und zumindest die in Anlage II dargelegten Faktoren für ein potenziell geringes Risiko zu berücksichtigen.
@@ -217,7 +217,7 @@ die vor dem 1. August 1996 eröffnet oder eingegangen worden sind, sind nur dann
 (3) Auch in jenen Bereichen, in denen die Verpflichteten vereinfachte Sorgfaltspflichten anwenden, haben sie die Transaktionen und die Geschäftsbeziehungen in ausreichendem Umfang zu überwachen, um die Aufdeckung ungewöhnlicher oder verdächtiger Transaktionen zu ermöglichen.
 (4) Die Verpflichteten haben ausreichende Informationen aufzubewahren, um nachweisen zu können, dass die Voraussetzungen für die Anwendung der vereinfachten Sorgfaltspflichten vorliegen.
 (5) Die FMA kann mit Zustimmung des Bundesministers für Finanzen mit Verordnung festlegen, in welchen Bereichen ein geringes Risiko der Geldwäscherei oder Terrorismusfinanzierung besteht, wenn dies in der nationalen Risikoanalyse (§ 3) festgestellt wurde oder die FMA selbst das Vorliegen eines geringen Risikos unter Berücksichtigung von Abs. 1 zweiter Satz festgestellt hat. In einer Verordnung gemäß diesem Absatz hat die FMA soweit erforderlich den konkreten Umfang der vereinfachten Sorgfaltspflichten gegenüber Kunden festzulegen.
-(6) Die Verordnung (EU) 2015/847 findet keine Anwendung auf Inlandsgeldtransfers auf ein Konto eines Begünstigten, auf das Zahlungen für die Lieferung von Gütern oder Dienstleistungen vorgenommen werden können, wenn
+(6) Die Verordnung (EU) 2023/1113 findet keine Anwendung auf Inlandsgeldtransfers auf ein Konto eines Begünstigten, auf das Zahlungen für die Lieferung von Gütern oder Dienstleistungen vorgenommen werden können, wenn
 - 1. der Zahlungsverkehrsdienstleister des Begünstigten den Verpflichtungen der Richtlinie (EU) 2015/849 unterliegt,
 - 2. der Zahlungsverkehrsdienstleister des Begünstigten in der Lage ist, anhand einer kundenbezogenen Referenznummer über den Begünstigten den Geldtransfer bis zu der natürlichen oder juristischen Person zurückzuverfolgen, die mit dem Begünstigten eine Vereinbarung über die Lieferung von Gütern und Dienstleistungen getroffen hat, und
 - 3. der überwiesene Betrag 1 000 Euro oder weniger beträgt.
@@ -261,15 +261,25 @@ Um zu bestimmen, ob diese Transaktionen oder Tätigkeiten verdächtig sind, habe
 (5) Der Bundesminister für Finanzen unterrichtet die Europäische Kommission vor dem Erlass einer Verordnung gemäß Abs. 2 oder 3.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40216652","since":"2020-01-10","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 10","id":"NOR40266457","since":"2024-12-30","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **Korrespondenzbankbeziehungen**
-§ 10. Bei grenzüberschreitenden Korrespondenzbankbeziehungen die die Ausführung von Zahlungen mit einem Respondenzinstitut mit Sitz in einem Drittland umfassen, haben Kredit- und Finanzinstitute zusätzlich zu den in § 6 festgelegten Sorgfaltspflichten gegenüber Kunden bei Aufnahme einer Geschäftsbeziehung
+§ 10. (1) Bei grenzüberschreitenden Korrespondenzbankbeziehungen die die Ausführung von Zahlungen mit einem Respondenzinstitut mit Sitz in einem Drittland umfassen, haben Kredit- und Finanzinstitute zusätzlich zu den in § 6 festgelegten Sorgfaltspflichten gegenüber Kunden bei Aufnahme einer Geschäftsbeziehung
 - 1. ausreichende Informationen über ein Respondenzinstitut zu sammeln, um die Art seiner Geschäftstätigkeit in vollem Umfang zu verstehen und sich auf der Grundlage öffentlich verfügbarer Informationen von seinem Ruf und der Qualität der Beaufsichtigung überzeugen zu können,
 - 2. sich von der Angemessenheit der Kontrollen zur Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung zu überzeugen, die das Respondenzinstitut vornimmt,
 - 3. die Zustimmung der Führungsebene einzuholen, bevor sie neue Korrespondenzbankbeziehungen eingehen,
 - 4. die jeweiligen Verantwortlichkeiten eines jeden Instituts zu dokumentieren und
 - 5. sich im Falle von Durchlaufkonten („payable-through accounts“) zu vergewissern, dass das Respondenzinstitut die Identität der Kunden, die direkten Zugang zu den Konten des Respondenzinstituts haben, überprüft hat und diese Kunden ferner einer kontinuierlichen Überwachung unterzogen sind; sowie dass das Respondenzinstitut in der Lage ist, dem Verpflichteten auf dessen Ersuchen entsprechende Daten in Bezug auf diese Sorgfaltspflichten gegenüber Kunden vorzulegen.
+(2) Bei grenzüberschreitenden Korrespondenzbankbeziehungen, in deren Rahmen Krypto-Dienstleistungen im Sinne von Art. 3 Abs. 1 Z 16 der Verordnung (EU) 2023/1114, mit Ausnahme der Beratung zu Kryptowerten gemäß Art. 3 Abs. 1 Z 16 Buchstabe h der Verordnung (EU) 2023/1114, mit einer Respondenzeinrichtung ausgeführt werden, die nicht in der Union ansässig ist und vergleichbare Dienstleistungen, einschließlich Kryptowertetransfers, erbringt, sind Anbieter von Kryptowerte-Dienstleistungen – abweichend von § 10 Abs. 1 und über die in § 6 festgelegten Sorgfaltspflichten gegenüber Kunden hinaus – bei Aufnahme einer Geschäftsbeziehung mit einer solchen Einrichtung dazu verpflichtet,
+- 1. festzustellen, ob die Respondenzeinrichtung zugelassen oder eingetragen ist;
+- 2. ausreichende Informationen über die Respondenzeinrichtung zu sammeln, um die Art ihrer Geschäftstätigkeit in vollem Umfang verstehen und auf der Grundlage öffentlich verfügbarer Informationen ihren Ruf und die Qualität der Beaufsichtigung bewerten zu können;
+- 3. die Kontrollen zur Bekämpfung der Geldwäsche und der Terrorismusfinanzierung sowie der Nichtumsetzung und Umgehung gezielter finanzieller Sanktionen im Zusammenhang mit Proliferationsfinanzierung zu bewerten, die die Respondenzeinrichtung vornimmt;
+- 4. die Zustimmung ihrer Führungsebene einzuholen, bevor sie neue Korrespondenzbankbeziehungen eingehen;
+- 5. die jeweiligen Verantwortlichkeiten einer jeden Partei der Korrespondenzbankbeziehung zu dokumentieren;
+- 6. sich im Falle von Durchlaufkonten für Kryptowerte („payable-through crypto-asset accounts“) zu vergewissern, dass die Respondenzeinrichtung die Identität der Kunden, die direkten Zugang zu Konten der Korrespondenzeinrichtung haben, überprüft hat und ihre Sorgfaltspflichten gegenüber diesen Kunden kontinuierlich erfüllt hat und dass sie in der Lage ist, der Korrespondenzeinrichtung auf deren Ersuchen entsprechende Daten in Bezug auf diese Sorgfaltspflichten vorzulegen.
+(3) Wenn Anbieter von Kryptowerte-Dienstleistungen beschließen, Korrespondenzbankbeziehungen mit Rücksicht auf ihre Strategien für die Bekämpfung von Geldwäsche und Terrorismusfinanzierung sowie der Nichtumsetzung und Umgehung gezielter finanzieller Sanktionen im Zusammenhang mit Proliferationsfinanzierung zu beenden, dokumentieren und protokollieren sie diese Entscheidung.
+(4) Anbieter von Kryptowerte-Dienstleistungen aktualisieren die Informationen zu Sorgfaltspflichten in Bezug auf die Korrespondenzbankbeziehung regelmäßig sowie bei Auftreten neuer Risiken in Bezug auf die Respondenzeinrichtung.
+(5) Anbieter von Kryptowerte-Dienstleistungen berücksichtigen die in Abs. 2 bis 4 genannten Informationen, wenn sie auf risikoorientierter Grundlage die geeigneten Maßnahmen festlegen, die zur Minderung der in Verbindung mit der Respondenzeinrichtung bestehenden Risiken zu ergreifen sind.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40196795","since":"2017-09-16","amended_by":"BGBl. I Nr. 136/2017"} -->
@@ -287,6 +297,17 @@ Wenn die wirtschaftlichen Eigentümer des Kunden gemäß § 2 Z 1 lit. b sublit.
 - 2. die gesamte Geschäftsbeziehung zu dem Versicherungsnehmer einer verstärkten Überprüfung zu unterziehen.
 (3) Wenn eine politisch exponierte Person nicht mehr mit einem wichtigen öffentlichen Amt in einem Mitgliedstaat oder Drittland oder mit einem wichtigen öffentlichen Amt bei einer internationalen Organisation betraut ist, so haben die Verpflichteten für mindestens zwölf Monate das von dieser Person weiterhin ausgehende Risiko zu berücksichtigen und so lange angemessene und risikoorientierte Maßnahmen zu treffen, bis davon auszugehen ist, dass diese Person kein Risiko mehr darstellt, das spezifisch für politisch exponierte Personen ist.
 (4) Die in diesem Paragraphen genannten Maßnahmen gelten auch für Familienmitglieder oder Personen, die politisch exponierten Personen bekanntermaßen nahestehen.
+
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR40266458","since":"2024-12-30","amended_by":"BGBl. I Nr. 151/2024"} -->
+
+**Transaktionen in Verbindung mit selbst gehosteten Adressen**
+§ 11a. (1) Anbieter von Kryptowerte-Dienstleistungen haben das Risiko von Geldwäscherei und Terrorismusfinanzierung sowie der Nichtumsetzung und Umgehung gezielter finanzieller Sanktionen im Zusammenhang mit Proliferationsfinanzierung zu ermitteln und zu bewerten, das mit an eine selbst gehostete Adresse gerichteten oder von dort stammenden Kryptowertetransfers verbunden ist. Die Anbieter von Kryptowerte-Dienstleistungen verfügen diesbezüglich über interne Strategien, Verfahren und Kontrollen. Anbieter von Kryptowerte-Dienstleistungen sind zur Anwendung von Risikominderungsmaßnahmen, die den ermittelten Risiken entsprechen, verpflichtet.
+(2) Die Risikominderungsmaßnahmen gemäß Abs. 1 umfassen mindestens eine der folgenden Maßnahmen:
+- 1. das Ergreifen risikobasierter Maßnahmen zur Ermittlung und Überprüfung der Identität des Originators oder des Begünstigten eines an eine selbst gehostete Adresse gerichteten oder von dort stammenden Transfers, oder des wirtschaftlichen Eigentümers des betreffenden Originators oder Begünstigten, auch durch Heranziehung Dritter;
+- 2. die Anforderung zusätzlicher Angaben zu Ursprung und Ziel der transferierten Kryptowerte;
+- 3. eine verstärkte dauerhafte Überwachung der betreffenden Transaktionen;
+- 4. andere Maßnahmen zur Minderung und Beherrschung der Risiken von Geldwäscherei und Terrorismusfinanzierung sowie des Risikos der Nichtumsetzung und Umgehung gezielter finanzieller Sanktionen und gezielter finanzieller Sanktionen im Zusammenhang mit Proliferationsfinanzierung.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40216653","since":"2020-01-10","amended_by":"BGBl. I Nr. 62/2019"} -->
@@ -385,12 +406,12 @@ eng zusammenzuarbeiten und diesen Informationen zur Verfügung zu stellen, die f
 (2) Die FMA hat, wenn sie Informationen von der Geldwäschemeldestelle im Wege der Amtshilfe oder des Informationsaustausches erhält, der Geldwäschemeldestelle eine Rückmeldung über die Verwendung dieser Informationen und die Ergebnisse der auf Grundlage der bereitgestellten Informationen durchgeführten Ermittlungen oder Prüfungen zu geben.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40216657","since":"2020-01-10","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 19","id":"NOR40266450","since":"2024-12-30","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **Ausschluss von Schadenersatzansprüchen und Schutz vor Bedrohungen**
 § 19. (1) Schadenersatzansprüche können aus dem Umstand, dass Verpflichtete bzw. deren Beschäftigte in fahrlässiger Unkenntnis, dass der Verdacht auf Geldwäscherei oder der Terrorismusfinanzierung oder der Verdacht auf ein Zuwiderhandeln im Sinne des § 6 Abs. 3 falsch war, eine Transaktion verspätet oder nicht durchgeführt haben, nicht erhoben werden.
 (2) Die Verpflichteten haben sicherzustellen, dass Einzelpersonen, einschließlich Beschäftigte und Vertreter der Verpflichteten, die intern oder der Geldwäschemeldestelle einen Verdacht auf Geldwäscherei oder Terrorismusfinanzierung melden, vor Bedrohungen, Vergeltungsmaßnahmen oder Anfeindungen und insbesondere vor nachteiligen oder diskriminierenden Maßnahmen im Beschäftigungsverhältnis geschützt werden.
-(3) Die FMA hat zu gewährleisten, dass Einzelpersonen, die Bedrohungen, Vergeltungsmaßnahmen oder Anfeindungen oder nachteiligen oder diskriminierenden Maßnahmen im Beschäftigungsverhältnis ausgesetzt sind, weil sie intern oder der Geldwäschemeldestelle einen Verdacht auf Geldwäscherei oder Terrorismusfinanzierung gemeldet haben, bei der FMA auf sichere Weise den gemeldeten Verdacht sowie weitere Hinweise auf die Nichteinhaltung der Vorschriften dieses Bundesgesetzes oder der Verordnung (EU) 2015/847 gemäß § 40 Abs. 2 bis 4 melden können.
+(3) Die FMA hat zu gewährleisten, dass Einzelpersonen, die Bedrohungen, Vergeltungsmaßnahmen oder Anfeindungen oder nachteiligen oder diskriminierenden Maßnahmen im Beschäftigungsverhältnis ausgesetzt sind, weil sie intern oder der Geldwäschemeldestelle einen Verdacht auf Geldwäscherei oder Terrorismusfinanzierung gemeldet haben, bei der FMA auf sichere Weise den gemeldeten Verdacht sowie weitere Hinweise auf die Nichteinhaltung der Vorschriften dieses Bundesgesetzes oder der Verordnung (EU) 2023/1113 gemäß § 40 Abs. 2 bis 4 melden können.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40230838","since":"2021-03-01","amended_by":"BGBl. I Nr. 25/2021"} -->
@@ -431,11 +452,12 @@ eng zusammenzuarbeiten und diesen Informationen zur Verfügung zu stellen, die f
 Die ausgetauschten Informationen dürfen ausschließlich für die Zwecke der Verhinderung der Geldwäscherei und der Terrorismusfinanzierung verwendet werden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40196796","since":"2017-09-16","amended_by":"BGBl. I Nr. 136/2017"} -->
+<!-- {"label":"§ 23","id":"NOR40266459","since":"2024-12-30","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **Anforderungen an die interne Organisation und Schulungen**
 § 23. (1) Die Verpflichteten haben Strategien, Kontrollen und Verfahren zur wirksamen Minderung und Steuerung der auf Unionsebene, auf nationaler Ebene und auf Unternehmensebene ermittelten Risiken von Geldwäscherei und Terrorismusfinanzierung einzurichten, die in einem angemessenen Verhältnis zu Art und Größe des Verpflichteten zu stehen haben. Dabei haben sie den Bericht der Europäischen Kommission gemäß Art. 6 Abs. 1 der Richtlinie (EU) 2015/849, die nationale Risikoanalyse (§ 3) und die Risikoanalyse auf Unternehmensebene (§ 4) zu berücksichtigen. Die Strategien, Kontrollen und Verfahren haben insbesondere Folgendes zu umfassen:
 - 1. die Risikoklassifizierung auf Kundenebene (§ 6 Abs. 5),
+- 1a. die Risikoermittlung- und bewertung bei Kryptowertetransfers an eine oder von einer selbst gehosteten Adresse (§ 11a Abs. 1),
 - 2. die Risikomanagementsysteme (§ 11 Abs. 1 Z 1),
 - 3. die Sorgfaltspflichten gegenüber Kunden; dies beinhaltet auch Maßnahmen in Bezug auf neue Produkte, Praktiken und Technologien zum Ausgleich der damit in Zusammenhang stehenden Risiken,
 - 4. die Verdachtsmeldungen,
@@ -474,7 +496,7 @@ Die ausgetauschten Informationen dürfen ausschließlich für die Zwecke der Ver
 (6) Ein Informationsaustausch, einschließlich personenbezogener Daten von Kunden, innerhalb der Gruppe für die Zwecke der Bekämpfung von Geldwäscherei und Terrorismusfinanzierung ist zulässig; insbesondere können die Dokumente und Informationen, die für die Erfüllung der Sorgfaltspflichten gegenüber Kunden erforderlich sind innerhalb der Gruppe weitergegeben werden, um die gruppenweit anzuwendenden Strategien und Verfahren gemäß Abs. 1 zu erfüllen. Die mit einer Verdachtsmeldung übermittelten Informationen sind innerhalb der Gruppe weiterzugeben, es sei denn die Geldwäschemeldestelle oder die zentrale Meldestelle eines anderen Mitgliedstaates oder eines Drittlandes erteilt andere Anweisungen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40266447","since":"2024-12-14","amended_by":"BGBl. I Nr. 151/2024"} -->
+<!-- {"label":"§ 25","id":"NOR40266451","since":"2024-12-30","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **7. Abschnitt**
 **Aufsicht**
@@ -511,13 +533,13 @@ mit dem Ziel zu überwachen, die Nutzung des Finanzsystems zum Zwecke der Geldw�
 § 26. Die FMA ist zur Verarbeitung von personenbezogenen Daten im Sinne der Verordnung (EU) 2016/679 ermächtigt, soweit dies für die Wahrnehmung ihrer Aufgaben nach diesem Bundesgesetz erforderlich ist.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40189688","since":"2017-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR40266452","since":"2024-12-30","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **Mitwirkung der Bundesrechnungszentrum GmbH**
-§ 27. Die Bundesrechenzentrum GmbH hat bei der Besorgung der Geschäfte, die der FMA nach diesem Bundesgesetz und der Verordnung (EU) 2015/847 obliegen, mitzuwirken, soweit eine solche Mitwirkung im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis gelegen ist.
+§ 27. Die Bundesrechenzentrum GmbH hat bei der Besorgung der Geschäfte, die der FMA nach diesem Bundesgesetz und der Verordnung (EU) 2023/1113 obliegen, mitzuwirken, soweit eine solche Mitwirkung im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis gelegen ist.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40216662","since":"2020-01-10","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 28","id":"NOR40266461","since":"2024-12-30","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **Kosten der Aufsicht**
 § 28. (1) Die Kosten der FMA für die Beaufsichtigung der Verpflichteten nach diesem Bundesgesetz sind Kosten der Rechnungskreise Bankenaufsicht, Versicherungsaufsicht, Wertpapieraufsicht und Pensionskassenaufsicht gemäß § 19 Abs. 1 Z 1 bis 4 FMABG und sind nach Maßgabe der in Abs. 2 bis 6 festgelegten Zuordnung zu den Rechnungskreisen oder, soweit innerhalb der Rechnungskreise gemäß Bundesgesetz Subrechnungskreise einzurichten sind, zu den Subrechnungskreisen, zu erstatten.
@@ -529,12 +551,13 @@ mit dem Ziel zu überwachen, die Nutzung des Finanzsystems zum Zwecke der Geldw�
 - 1. Die Bemessungsgrundlagen der einzelnen Arten von Kostenvorschreibungen, wobei die Festsetzung von Pauschalbeträgen zulässig ist;
 - 2. die Termine für die Kostenbescheide und die Fristen für die Zahlungen der Kostenpflichtigen.
 Die kostenpflichtigen Dienstleister haben der FMA alle erforderlichen Auskünfte über die Grundlagen der Kostenbemessung zu erteilen.
+(7) Die Kosten für die Beaufsichtigung der Anbieter von Kryptowerte-Dienstleistungen sind dem gemäß § 22 MiCAVOVollzugsgesetz BGBl. I Nr. 111/2024 einzurichtenden Subrechnungskreis innerhalb des Rechnungskreises Wertpapieraufsicht gemäß § 19 Abs. 1 Z 3 FMABG zuzuordnen, sofern diese nicht bereits gemäß Abs. 2 bis 5 zuzuordnen sind.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40189690","since":"2017-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR40266453","since":"2024-12-30","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **Auskunfts- und Vorlagepflichten**
-§ 29. (1) Die FMA kann von den Verpflichteten jederzeit Auskünfte über alle Angelegenheiten verlangen, die von diesem Bundesgesetz und der Verordnung (EU) 2015/847 umfasst sind und die Vorlage entsprechender Unterlagen verlangen und festlegen, auf welche Art und Weise die Unterlagen vorzulegen sind.
+§ 29. (1) Die FMA kann von den Verpflichteten jederzeit Auskünfte über alle Angelegenheiten verlangen, die von diesem Bundesgesetz und der Verordnung (EU) 2023/1113 umfasst sind und die Vorlage entsprechender Unterlagen verlangen und festlegen, auf welche Art und Weise die Unterlagen vorzulegen sind.
 (2) Die FMA kann, um die Rechtmäßigkeit des Versicherungsvertriebes sicher zu stellen, auch von Versicherungsvermittlern gemäß § 365m Abs. 3 Z 4 GewO 1994 jederzeit Auskunft und die Vorlage von Unterlagen, insbesondere Informationen über von diesen gehaltene Verträge oder Verträge mit Dritten, verlangen und sie vor Ort prüfen; § 30 Abs. 1 bis 3 gilt sinngemäß.
 (3) Die FMA kann im Rahmen der ihr nach diesem Bundesgesetz auferlegten Überwachungspflichten von jedermann Auskunft über Angelegenheiten verlangen, die von diesem Bundesgesetz umfasst sind. Eine nach anderen gesetzlichen Bestimmungen bestehende Verschwiegenheitspflicht wird dadurch nicht berührt. Der Abschlussprüfer des Verpflichteten kann sich jedoch nicht auf seine Verschwiegenheitspflicht berufen.
 (4) Die Verpflichtung zur Auskunftserteilung schließt die Verbindlichkeit in sich, Urkunden und andere schriftliche Unterlagen vorzulegen oder die Einsichtnahme in diese zu gestatten.
@@ -556,24 +579,24 @@ Die kostenpflichtigen Dienstleister haben der FMA alle erforderlichen Auskünfte
 (11) Inländische Zweigstellen bzw. Zweigniederlassungen und Tochterunternehmen von Kredit- und Finanzinstituten gemäß Art. 3 Z 1 und 2 lit. a bis d der Richtlinie (EU) 2015/849 mit Sitz in einem anderen Mitgliedstaat oder diesen vergleichbare Unternehmen aus Drittländern können von den zuständigen Behörden des Herkunftsstaates oder von ihnen beauftragten Personen auf die wirksame Umsetzung der Strategien und Verfahren im Sinne des Art. 45 Abs. 1 Richtlinie (EU) 2015/849 mit Zustimmung der FMA geprüft werden. Die FMA kann sich an einer solchen Prüfung selbst oder durch von ihr gemäß Abs. 3 bestellte Prüfungsorgane beteiligen. Abs. 4 bis 8 sind sinngemäß anzuwenden. Die FMA kann auf Ersuchen der Behörden des Herkunftsstaates die Prüfung vornehmen, wenn dies das Verfahren vereinfacht oder beschleunigt oder wenn dies im Interesse der Zweckmäßigkeit, Einfachheit, Raschheit oder Kostenersparnis gelegen ist.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40216679","since":"2020-01-10","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 31","id":"NOR40266463","since":"2024-12-30","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **Aufsichtsmaßnahmen der FMA**
-§ 31. (1) Die FMA hat alle Anordnungen zu treffen, die erforderlich und geeignet sind, um den Geschäftsbetrieb von Verpflichteten mit diesem Bundesgesetz und der Verordnung (EU) 2015/847 in Einklang zu halten. Insbesondere hat die FMA anzuordnen, dass der Verpflichtete oder die betreffende natürliche Person ihre Verhaltensweise einzustellen und von einer Wiederholung abzusehen hat.
-(2) Anordnungen nach Abs. 1 können, wenn ihr Zweck es verlangt, außer an den Verpflichteten selbst, auch an
+§ 31. (1) Die FMA hat alle Anordnungen zu treffen, die erforderlich und geeignet sind, um den Geschäftsbetrieb von Verpflichteten mit diesem Bundesgesetz und der Verordnung (EU) 2023/1113 in Einklang zu halten. Dies umfasst insbesondere auch die Befugnis
+- 1. anzuordnen, dass der Verpflichtete oder die betreffende natürliche Person ihre Verhaltensweise einzustellen und von einer Wiederholung abzusehen hat;
+- 2. zu untersagen, dass eine für die Verletzung der Bestimmungen verantwortlich gemachte Person, unabhängig davon ob diese Leitungsaufgaben bei dem Verpflichteten bereits wahrgenommen hat, vorübergehend oder dauerhaft bei Verpflichteten Leitungsaufgaben wahrnimmt,
+- 3. die von der FMA gemäß den in § 9 Abs. 1 Z 4 AIFMG, § 6 Abs. 2 Z 3 iVm § 70 Abs. 4 BWG, § 26 Abs. 7 EGeldG, § 148 Abs. 5 InvFG 2011, § 285 VAG 2016, § 90 Abs. 3 Z 5 iVm § 92 Abs. 8 WAG 2018, § 94 Abs. 7 ZaDiG 2018 oder Art. 64 der Verordnung (EU) 2023/1114 festgelegten Verfahren erteilte Konzession zu widerrufen und
+- 4. die von der FMA vorgenommene Registrierung gemäß § 43a Abs. 2 zu widerrufen.
+(2) Aufsichtsmaßnahmen nach Abs. 1 können, wenn ihr Zweck es verlangt, außer an den Verpflichteten selbst, auch an
 - 1. die Mitglieder des Leitungsorgans des Verpflichteten, sowie an die den Verpflichteten kontrollierenden Personen oder
-- 2. Dienstleister, auf die Funktionen oder Geschäftstätigkeiten ausgelagert wurden, und zwar unabhängig davon, ob die Auslagerung der Genehmigung bedarf,
+- 2. Dienstleister, an die Funktionen oder Geschäftstätigkeiten ausgelagert wurden, und zwar unabhängig davon, ob die Auslagerung der Genehmigung bedarf,
 gerichtet werden.
-(3) Bei Pflichtverletzungen gemäß § 34 Abs. 2 und 3 kann die FMA:
-- 1. jeder für die Verletzung der Bestimmungen verantwortlich gemachten Person, unabhängig davon ob diese Leitungsaufgaben bei dem Verpflichteten bereits wahrgenommen hat, durch eine Anordnung vorübergehend untersagen, bei Verpflichteten Leitungsaufgaben wahrzunehmen,
-- 2. die von der FMA erteilte Konzession gemäß den in § 9 Abs. 1 Z 4 AIFMG, § 6 Abs. 2 Z 3 iVm § 70 Abs. 4 BWG, § 26 Abs. 7 E-GeldG, § 148 Abs. 5 InvFG 2011, § 285 VAG 2016, § 90 Abs. 3 Z 5 iVm § 92 Abs. 8 WAG 2018 oder § 94 Abs. 7 ZaDiG 2018 festgelegten Verfahren widerrufen und
-- 3. die von der FMA vorgenommene Registrierung gemäß § 32a widerrufen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40203521","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 32","id":"NOR40266454","since":"2024-12-30","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **Beaufsichtigung im Rahmen der Niederlassungs- und Dienstleistungsfreiheit**
-§ 32. (1) Verletzt ein Kredit- oder Finanzinstitut gemäß Art. 3 Z 1 und 2 der Richtlinie (EU) 2015/849 mit Sitz in einem anderen Mitgliedstaat, das im Inland einen Geschäftsbetrieb ausübt, die Bestimmungen dieses Bundesgesetzes oder der Verordnung (EU) 2015/847, so hat die FMA dieses Unternehmen aufzufordern, diese Mängel zu beheben. Diese Aufforderung ergeht nicht in Form eines Bescheides. Gleichzeitig hat die FMA der zuständigen Behörde des Herkunftsmitgliedstaats ihre Erkenntnisse mitzuteilen.
+§ 32. (1) Verletzt ein Kredit- oder Finanzinstitut gemäß Art. 3 Z 1 und 2 der Richtlinie (EU) 2015/849 mit Sitz in einem anderen Mitgliedstaat, das im Inland einen Geschäftsbetrieb ausübt, die Bestimmungen dieses Bundesgesetzes oder der Verordnung (EU) 2023/1113, so hat die FMA dieses Unternehmen aufzufordern, diese Mängel zu beheben. Diese Aufforderung ergeht nicht in Form eines Bescheides. Gleichzeitig hat die FMA der zuständigen Behörde des Herkunftsmitgliedstaats ihre Erkenntnisse mitzuteilen.
 (2) Kommt das Kredit- oder Finanzinstitut gemäß Art. 3 Z 1 und 2 der Richtlinie (EU) 2015/849 mit Sitz in einem anderen Mitgliedstaat der Aufforderung gemäß Abs. 1 nicht nach, so hat die FMA dies der zuständigen Behörde des Herkunftsmitgliedstaats mitzuteilen und diese zu ersuchen, die geeigneten Maßnahmen zur Behebung der Mängel zu ergreifen.
 (3) Ergreift die zuständige Behörde des Herkunftsmitgliedstaats keine Maßnahmen oder erweisen sich ihre Maßnahmen als unzureichend oder unwirksam, so hat die FMA unter Anwendung des § 31 die erforderlichen und geeigneten Anordnungen gegen das Kredit- oder Finanzinstitut gemäß Art. 3 Z 1 und 2 der Richtlinie (EU) 2015/849 mit Sitz in einem anderen Mitgliedstaat zu treffen. Vor Anordnung einer Maßnahme nach diesem Absatz ist die zuständige Behörde des Herkunftsmitgliedstaats zu verständigen.
 (4) Ist eine Maßnahme zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäscherei und Terrorismusfinanzierung dringend erforderlich, so hat die FMA ohne Verfahren gemäß Abs. 1 bis 3 unter Anwendung des § 31 die erforderlichen und geeigneten Anordnungen gegen das Kredit- oder Finanzinstitut gemäß Art. 3 Z 1 und 2 der Richtlinie (EU) 2015/849 mit Sitz in einem anderen Mitgliedstaat zu treffen. Nach Anordnung einer Maßnahme nach diesem Absatz ist die zuständige Behörde des Herkunftsmitgliedstaats zu verständigen.
@@ -710,18 +733,18 @@ Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 § 39. Die von der FMA gemäß diesem Bundesgesetz verhängten Geldstrafen fließen dem Bund zu.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40216666","since":"2020-01-10","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 40","id":"NOR40266455","since":"2024-12-30","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **Schutz von Hinweisgebern**
-§ 40. (1) Die Verpflichteten haben über angemessene Verfahren zu verfügen, die es ihren Beschäftigten unter Wahrung der Vertraulichkeit ihrer Identität ermöglichen, betriebsinterne Verstöße gegen dieses Bundesgesetz, gegen auf Grund dieses Bundesgesetzes erlassene Verordnungen oder Bescheide, gegen die Bestimmungen der Verordnung (EU) 2015/847 oder eines auf Basis dieser Verordnung erlassenen Bescheides an eine geeignete Stelle zu melden. Die Verfahren nach diesem Absatz müssen den Anforderungen des Abs. 3 Z 2 bis 5 entsprechen.
-(2) Die FMA hat über wirksame Mechanismen zu verfügen, die dazu ermutigen, Verstöße oder den Verdacht eines Verstoßes gegen die Bestimmungen dieses Bundesgesetzes, gegen auf Grund dieses Bundesgesetzes erlassene Verordnungen oder Bescheide, gegen die Bestimmungen der Verordnung (EU) 2015/847 oder eines auf Basis dieser Verordnung erlassenen Bescheides anzuzeigen.
+§ 40. (1) Die Verpflichteten haben über angemessene Verfahren zu verfügen, die es ihren Beschäftigten unter Wahrung der Vertraulichkeit ihrer Identität ermöglichen, betriebsinterne Verstöße gegen dieses Bundesgesetz, gegen auf Grund dieses Bundesgesetzes erlassene Verordnungen oder Bescheide, gegen die Bestimmungen der Verordnung (EU) 2023/1113 oder eines auf Basis dieser Verordnung erlassenen Bescheides an eine geeignete Stelle zu melden. Die Verfahren nach diesem Absatz müssen den Anforderungen des Abs. 3 Z 2 bis 5 entsprechen.
+(2) Die FMA hat über wirksame Mechanismen zu verfügen, die dazu ermutigen, Verstöße oder den Verdacht eines Verstoßes gegen die Bestimmungen dieses Bundesgesetzes, gegen auf Grund dieses Bundesgesetzes erlassene Verordnungen oder Bescheide, gegen die Bestimmungen der Verordnung (EU) 2023/1113 oder eines auf Basis dieser Verordnung erlassenen Bescheides anzuzeigen.
 (3) Die in Abs. 2 genannten Mechanismen umfassen zumindest Folgendes:
 - 1. spezielle Verfahren für die Entgegennahme der Meldung von Verstößen und diesbezüglicher Folgemaßnahmen;
 - 2. einen angemessenen Schutz für Beschäftigte der Verpflichteten, die Verstöße innerhalb des Verpflichteten melden;
 - 3. einen angemessenen Schutz für die beschuldigte Person;
 - 4. den Schutz personenbezogener Daten gemäß den Grundsätzen der Verordnung (EU) 2016/679 sowohl für die Person, die die Verstöße meldet, als auch für die natürliche Person, die mutmaßlich für einen Verstoß verantwortlich ist;
 - 5. klare Regeln, welche die Geheimhaltung der Identität der Person, die die Verstöße anzeigt, gewährleisten, soweit nicht die Offenlegung der Identität im Rahmen eines staatsanwaltschaftlichen, gerichtlichen oder verwaltungsrechtlichen Verfahrens zwingend zu erfolgen hat.
-(4) Die FMA hat ein Verfahren zum Informationsaustausch und zur Zusammenarbeit gegen Bedrohungen, Vergeltungsmaßnahmen oder Anfeindungen oder nachteilige oder diskriminierende Maßnahmen im Beschäftigungsverhältnis, wie sie aufgrund der Meldung eines Verstoßes gegen Vorschriften dieses Bundesgesetzes oder der Verordnung (EU) 2015/847 entstehen können, mit anderen relevanten Behörden, denen eine Rolle beim Schutz von Einzelpersonen zukommt, die der FMA entsprechende Verdachtsfälle melden, einzurichten. Das Verfahren zum Informationsaustausch und zur Zusammenarbeit hat mindestens Folgendes zu gewährleisten:
+(4) Die FMA hat ein Verfahren zum Informationsaustausch und zur Zusammenarbeit gegen Bedrohungen, Vergeltungsmaßnahmen oder Anfeindungen oder nachteilige oder diskriminierende Maßnahmen im Beschäftigungsverhältnis, wie sie aufgrund der Meldung eines Verstoßes gegen Vorschriften dieses Bundesgesetzes oder der Verordnung (EU) 2023/1113 entstehen können, mit anderen relevanten Behörden, denen eine Rolle beim Schutz von Einzelpersonen zukommt, die der FMA entsprechende Verdachtsfälle melden, einzurichten. Das Verfahren zum Informationsaustausch und zur Zusammenarbeit hat mindestens Folgendes zu gewährleisten:
 - 1. meldenden Personen haben umfassende Informationen und Beratungen zu den nach nationalem Recht verfügbaren Rechtsbehelfen und Verfahren zum Schutz vor Bedrohungen, Vergeltungsmaßnahmen oder Anfeindungen oder nachteiligen oder diskriminierenden Maßnahmen im Beschäftigungsverhältnis zur Verfügung zu stehen, einschließlich der Verfahren zur Einforderung einer finanziellen Entschädigung;
 - 2. meldende Personen haben von den zuständigen Behörden wirksame Unterstützung gegenüber anderen relevanten Behörden zu erhalten, die an ihrem Schutz vor Benachteiligung beteiligt sind, einschließlich der Bestätigung bei arbeitsrechtlichen Streitigkeiten, dass die Einzelperson als Informant auftritt.
 
@@ -754,8 +777,22 @@ Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 (6) Das Inhaltsverzeichnis hinsichtlich § 23a samt Überschrift, § 2 Z 24 und 25, § 3 Abs. 1, § 3 Abs. 3 Z 1 bis 8, § 4 Abs. 1, § 23a samt Überschrift, § 25 Abs. 1, Abs. 2 Z 1 bis 3, Abs. 8, Abs. 8a, § 34, § 35 Abs. 1, Abs. 2, § 36 und § 37 Abs. 1 und 2 treten, jeweils in der Fassung des Art. 1 des FMGwG Anpassungsgesetzes BGBl. I Nr. 151/2024, mit Ablauf des Tages der Kundmachung in Kraft. Das Inhaltsverzeichnis hinsichtlich den §§ 11a samt Überschrift, § 1 Abs. 1, § 2 Z 5 lit. b, § 2 Z 21, 22, 23, § 5 Z 2 lit. b, § 6 Abs. 1 Z 2, § 8 Abs. 6, § 10, § 11a, § 19 Abs. 3, § 23 Abs. 1 Z 1a, § 25 Abs. 3, § 27, § 28 Abs. 7, § 29 Abs. 1, § 31, § 32 Abs. 1, § 40 Abs. 1, 2 und 4, § 43a samt Überschrift, § 44 Abs. 2 Z 4, § 44 Abs. 3 Z 5, § 44 Abs. 3 Z 7 bis 9 treten, jeweils in der Fassung des Art. 1 des FMGwG Anpassungsgesetzes BGBl. I Nr. 151/2024, mit 30. Dezember 2024 in Kraft. Die §§ 28 Abs. 6, 32a und 34 Abs. 5 treten mit Ablauf des 31. Dezember 2024 außer Kraft. § 34 Abs. 5 ist letztmalig auf Sachverhalte anzuwenden, die vor dem 1. Jänner 2025 liegen. § 28 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021 ist letztmalig auf die Kostenverteilung von FMAGeschäftsjahren, die vor dem 31. Dezember 2024 beginnen, anwendbar.
 (7) Das Inhaltsverzeichnis hinsichtlich § 23a samt Überschrift, § 3 Abs. 1, § 3 Abs. 3 Z 1, 2, 3, 4, 5, 6, 7 und 8, § 4 Abs. 1, § 10 Abs. 2 Z 3, § 10 Abs. 3, § 11a Abs. 1, § 11a Abs. 2 Z 4, die Überschrift in § 23a, § 23a Abs. 1, § 23a Abs. 3, § 23a Abs. 5, § 25 Abs. 1, § 25 Abs. 2 Z 1, 2 und 3, § 25 Abs. 8 und 8a und § 34 Abs. 1 Z 12 in der Fassung des Art. 2 des FMGwGAnpassungsgesetzes, BGBl. I Nr. 151/2024, treten mit 1. Jänner 2026 in Kraft.
 
+## § 43a
+<!-- {"label":"§ 43a","id":"NOR40266469","since":"2024-12-30","amended_by":"BGBl. I Nr. 151/2024"} -->
+
+**Übergangsbestimmungen**
+§ 43a. (1) Dienstleister, welche vor dem 30. Dezember 2024 als Dienstleister in Bezug auf virtuelle Währungen gemäß § 32a in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021 registriert wurden, gelten ab dem 30. Dezember 2024 bis zum 31. Dezember 2025 oder bis zu dem Zeitpunkt, zu dem sie eine Zulassung oder Verweigerung nach Art. 63 der Verordnung (EU) 2023/1114 erhalten, je nachdem, welcher Zeitpunkt zuerst eintritt, bei der Erbringung von Dienstleistungen gemäß § 2 Z 22 lit. a bis e in Verbindung mit Z 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021 für die Zwecke dieses Bundesgesetzes als Anbieter von Kryptowerte-Dienstleistungen gemäß § 2 Z 22 und für Zwecke der Kostenabrechnung gemäß § 22 MiCAVVG als Anbieter von Kryptowerte-Dienstleistungen gemäß Art. 3 Abs. 1 Z 15 der Verordnung (EU) 2023/1114. Unbeschadet dieser Regelung ist auf Dienstleister, welche vor dem 30. Dezember 2024 als Dienstleister in Bezug auf virtuelle Währungen gemäß § 32a in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021 registriert wurden, die Kostenverteilung gemäß § 28 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021 für FMAGeschäftsjahre, die vor dem 31. Dezember 2024 beginnen, anwendbar.
+(2) Verfügt die FMA über konkrete Anhaltspunkte, dass die Anforderungen dieses Bundesgesetzes durch Dienstleister, welche vor dem 30. Dezember 2024 als Dienstleister in Bezug auf virtuelle Währungen gemäß § 32a in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021 registriert wurden und Dienstleistungen gemäß § 2 Z 22 lit. a bis e in Verbindung mit Z 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021 bis zum 31. Dezember 2025 erbringen, nicht erfüllt werden können oder hat die FMA Zweifel an der persönlichen Zuverlässigkeit des oder der Geschäftsleiter oder der natürlichen Person, die eine qualifizierte Beteiligung hält oder hat der Dienstleister seine Tätigkeit nach Ablauf von einem Jahr nach Registrierung nicht aufgenommen, kann die FMA die Registrierung widerrufen. Durch den Widerruf der Registrierung erlischt das Recht des Dienstleisters im Rahmen der Übergangsmaßnahmen gemäß Artikel 143 Abs. 3 der Verordnung (EU) 2023/1114 Dienstleistungen zu erbringen.
+(3) Dienstleister, welche vor dem 30. Dezember 2024 als Dienstleister in Bezug auf virtuelle Währungen gemäß § 32a in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021 registriert wurden und Dienstleistungen gemäß § 2 Z 22 lit. a bis e in Verbindung mit Z 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021 bis zum 31. Dezember 2025 erbringen, sind verpflichtet, jede Änderung betreffend
+- 1. Name oder Firma des Dienstleisters und sofern vorhanden der oder die Geschäftsleiter,
+- 2. Sitz des Unternehmens und der für die Zustellungen maßgebliche Geschäftsanschrift,
+- 3. das Geschäftsmodell,
+- 4. interner Kontrollsysteme sowie der geplanten Strategien und Verfahren, um die Anforderungen dieses Bundesgesetzes und der Verordnung (EU) 2015/847 zu erfüllen, und
+- 5. Identität und Höhe des Beteiligungsbetrages der Eigentümer, die direkt oder indirekt eine qualifizierte Beteiligung gemäß Artikel 4 Abs. 1 Nr. 36 der Verordnung (EU) Nr. 575/2013 am Dienstleister halten,
+der FMA unverzüglich anzuzeigen. Die FMA veröffentlicht auf ihrer offiziellen Website die Angaben gemäß Abs. 2 und 3 und hat diese bis zum 31. Dezember 2025 laufend aktuell zu halten.
+
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40230846","since":"2021-03-01","amended_by":"BGBl. I Nr. 25/2021"} -->
+<!-- {"label":"§ 44","id":"NOR40266470","since":"2024-12-30","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **Verweisungen**
 § 44. (1) Soweit in diesem Bundesgesetz auf folgende Gesetze verwiesen wird, sind diese, wenn nicht Anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden:
@@ -787,7 +824,7 @@ Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 - 1. Richtlinie 2007/64/EG über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 97/7/EG, 2002/65/EG, 2005/60/EG und 2006/48/EG sowie zur Aufhebung der Richtlinie 97/5/EG, ABl. Nr. L 319 vom 5.12.2007, S. 1, zuletzt geändert durch die Richtlinie 2009/111/EG ABl. Nr. L 302 vom 17.11.2009, S. 97;
 - 2. Richtlinie 2009/110/EG über die Aufnahme, Ausübung und Beaufsichtigung der Tätigkeit von E-Geld-Instituten, zur Änderung der Richtlinien 2005/60/EG und 2006/48/EG sowie zur Aufhebung der Richtlinie 2000/46/EG, ABl. Nr. L 267 vom 10.10.2009, S. 7;
 - 3. Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182, 29.06.2013, S.19, zuletzt geändert durch die Richtlinie 2014/102/EU, ABl. Nr. L 334 vom 21.11.2014, S. 86;
-- 4. Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission, ABl. Nr. L 141 vom 05.06.2015, S. 73;
+- 4. Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission, ABl. Nr. L 141 vom 05.06.2015, S. 73; (Anm. 1)
 - 5. Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116;
 - 6. Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.06.2013 S. 338, zuletzt geändert durch die Richtlinie (EU) 2018/843, ABl. Nr. L 156 vom 19.06.2018, S. 43 und
 - 7. Richtlinie 2011/16/EU über die Zusammenarbeit der Verwaltungsbehörden im Bereich der Besteuerung und zur Aufhebung der Richtlinie 77/799/EWG, ABl. Nr. L 64 vom 11.03.2011 S. 1, zuletzt geändert durch die Richtlinie (EU) 2018/822, ABl. Nr. L 139 vom 05.06.2018 S. 1.
@@ -796,10 +833,13 @@ Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 - 2. Verordnung (EU) Nr. 1092/2010 über die Finanzaufsicht der Europäischen Union auf Makroebene und zur Errichtung eines Europäischen Ausschusses für Systemrisiken, ABl. L 331 vom 15.12.2010 S. 1;
 - 3. Verordnung (EU) Nr. 1093/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/78/EG, ABl. Nr. L 331 vom 15.12.2010 S. 12, zuletzt geändert durch die Verordnung (EU) Nr. 2019/2175, ABl. Nr. L 334 vom 27.12.2019 S. 1;
 - 4. Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 646/2012, ABl. Nr. L 176 vom 27.06.2013, S. 1, zuletzt geändert durch die Delegierte Verordnung (EU) 2018/405 ABl. Nr. L 74 vom 16.03.2018.
-- 5. Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) Nr. 1781/2006, ABl. Nr. L 141 vom 05.06.2015 S. 1;
+- 5. Verordnung (EU) 2023/1113 vom 31. Mai 2023 über die Übermittlung von Angaben bei Geldtransfers und Transfers bestimmter Kryptowerte und zur Änderung der Richtlinie (EU) 2015/849, ABl. Nr. 150 vom 9.6.2023 S. 1;
 - 6. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1;
-- 7. Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28.8.2014 S. 73 und
-- 8. Verordnung (EU) Nr. 1024/2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank, ABl. Nr. L 287 vom 29.10.2013 S. 63, in der Fassung der Berichtigung ABl. Nr. L 218 vom 19.08.2015 S. 82.
+- 7. Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt Z 1 bis 8 und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28.8.2014 S. 73
+- 8. Verordnung (EU) Nr. 1024/2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank, ABl. Nr. L 287 vom 29.10.2013 S. 63, in der Fassung der Berichtigung ABl. Nr. L 218 vom 19.08.2015 S. 82 und;
+- 9. Verordnung (EU) 2023/1114 des Europäischen Parlaments und des Rates vom 31. Mai 2023 über Märkte für Kryptowerte und zur Änderung der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 1095/2010 sowie der Richtlinien 2013/36/EU und (EU) 2019/1937, ABl. Nr. 150 vom 9.6.2023 S. 40.
+(_________
+Anm. 1: Art. 1 Z 39 der Novelle BGBl. I Nr. 151/2024 lautet: „In § 44 Abs. 2 Z 4 wird der Verweis „Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015, S. 73;“ durch den Verweis „Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015, S. 73, zuletzt geändert durch die Verordnung (EU) 2023/1113, ABl. Nr. L 150 vom 9.6.2023 S. 1;“ ersetzt.“ Diese Anweisung konnte nicht durchgeführt werden.)
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40189706","since":"2017-01-01"} -->
