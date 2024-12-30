@@ -36,7 +36,7 @@ language_status: "official"
 - 4. Vorauszahlungspflichtige: Jene natürlichen oder juristischen Personen, die die Voraussetzungen des § 9 Abs. 1 erfüllen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40265527","since":"2024-09-30","amended_by":"BGBl. II Nr. 264/2024"} -->
+<!-- {"label":"§ 3","id":"NOR40267423","since":"2024-12-30","amended_by":"BGBl. II Nr. 387/2024"} -->
 
 **2. Abschnitt**
 **Ist-Kostenverrechnung**
@@ -88,8 +88,8 @@ verfügen; ferner die
   - h) die über eine Zulassung als Schwarmfinanzierungsdienstleister gemäß Art. 12 ECSPR verfügen (Schwarmfinanzierungsdienstleister);
   - i) die Wertpapierfirmen gemäß § 2 Z 3 BaSAG sind oder über eine EU-Zweigstelle gemäß § 2 Z 88 BaSAG tätige Drittlandsinstitute, die im Inland Wertpapierdienstleistungen und wertpapierbezogene Nebendienstleistungen erbringen (abwicklungsrelevante Wertpapierfirmen);
   - j) die Emittenten vermögenswertereferenzierter Token gemäß Art. 16 oder 17 MiCAR (Asset-referenced Token – ART), die Emittenten von E-Geld-Token gemäß Art. 48 MiCAR (E-Money Token – EMT), die Anbieter von Kryptowerte-Dienstleistungen gemäß Art. 59 und 60 MiCAR (Crypto-Asset Service Provider – CASP) oder mehreres davon nach Maßgabe von § 22 Abs. 2 MiCa-VVG sind (ART- und EMT-Emittenten sowie CASP);
-- 4. Kostenpflichtige gemäß § 35 PKG, die über eine Konzession zum Betrieb einer Pensionskasse gemäß § 8 PKG verfügen;
-- 5. Kostenpflichtige gemäß § 28 Abs. 6 FM-GwG, die als Dienstleister in Bezug auf virtuelle Währungen gemäß § 32a Abs. 1 FM-GwG registriert sind.
+- 4. Kostenpflichtige gemäß § 35 PKG, die über eine Konzession zum Betrieb einer Pensionskasse gemäß § 8 PKG verfügen.
+(Anm.: Z 5 aufgehoben durch Z 2, BGBl. II Nr. 387/2024)
 (2) Die Erstattungspflicht besteht auch dann, wenn die Voraussetzungen nach Abs. 1 nicht während des ganzen FMA-Geschäftsjahres vorlagen.
 (3) Fehlbeträge und Forderungen aus der Ist-Kostenverrechnung vorangegangener FMA-Geschäftsjahre, die auf Grund teilweiser oder vollständiger Uneinbringlichkeit im Jahresabschluss der FMA abgeschrieben werden müssen, sind den Kosten des jeweiligen Rechnungskreises (§ 19 Abs. 1 Z 1 bis 4 FMABG) bzw. des jeweiligen Subrechnungskreises (§ 10 Z 1 bis 3, § 13 Abs. 1 Z 1 bis 7) für das Folgejahr hinzuzurechnen.
 (4) Kosten in neu eingerichteten Rechnungskreisen und Subrechnungskreisen, die in Quartalen verbucht werden, in denen es zu Beginn des Quartals noch keine Kostenpflichtigen gibt, sind als Kosten zu behandeln, die nicht direkt zugeordnet werden können (§ 19 Abs. 1 dritter Satz FMABG).
@@ -108,7 +108,7 @@ verfügen; ferner die
 § 5. Die vorzuschreibenden Kostenbeträge sind auf einen vollen Eurobetrag ab- oder aufzurunden. Hierbei werden Beträge bis einschließlich 49 Cent abgerundet und Beträge ab 50 Cent aufgerundet.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40265528","since":"2024-09-30","amended_by":"BGBl. II Nr. 264/2024"} -->
+<!-- {"label":"§ 6","id":"NOR40267424","since":"2024-12-30","amended_by":"BGBl. II Nr. 387/2024"} -->
 
 **Datenmeldungen**
 § 6. (1) Grundlage der Kostenberechnung sind die an die FMA nach den anzuwendenden Aufsichtsgesetzen zu erstattenden Datenmeldungen; das sind:
@@ -129,14 +129,14 @@ verfügen; ferner die
   - e) § 15 Abs. 3 Schwarmfinanzierung-VG in Verbindung mit § 14a Abs. 1,
   - f) § 160 Abs. 1a BaSAG in Verbindung mit § 89 WAG 2018, § 17a und Art. 54 IFR,
   - g) § 22 Abs. 4 MiCA-VVG in Verbindung mit § 21a Abs. 1,
-- 4. für den Rechnungskreis 4: § 35 Abs. 1 in Verbindung mit § 30a Abs. 1 PKG sowie
-- 5. für die in Bezug auf die Rechnungskreise 1 bis 4 relevante Kostenbemessung bei den Kostenpflichtigen gemäß § 3 Abs. 1 Z 5: § 28 Abs. 6 FM-GwG in Verbindung mit § 21b Abs. 1 und 2.
-(2) Die von den Kostenpflichtigen gemäß § 3 Abs. 1 Z 1 bis 5 zu erstattenden Datenmeldungen gemäß Abs. 1 oder den entsprechenden Vorgängerbestimmungen für das vorangegangene Geschäftsjahr zur Berechnung der Kosten gemäß § 4 und der Vorauszahlungsbeträge gemäß § 9 sind der FMA spätestens bis zum 30. Juni des Folgejahres zu übermitteln. Im Übrigen gelten die Fristen für die in Abs. 1 aufgeführten Meldungen.
+- 4. für den Rechnungskreis 4: § 35 Abs. 1 in Verbindung mit § 30a Abs. 1 PKG.
+(Anm.: Z 5 aufgehoben durch Z 3, BGBl. II Nr. 387/2024)
+(2) Die von den Kostenpflichtigen gemäß § 3 Abs. 1 Z 1 bis 4 zu erstattenden Datenmeldungen gemäß Abs. 1 oder den entsprechenden Vorgängerbestimmungen für das vorangegangene Geschäftsjahr zur Berechnung der Kosten gemäß § 4 und der Vorauszahlungsbeträge gemäß § 9 sind der FMA spätestens bis zum 30. Juni des Folgejahres zu übermitteln. Im Übrigen gelten die Fristen für die in Abs. 1 aufgeführten Meldungen.
 (3) Weicht das Geschäftsjahr des Kostenpflichtigen vom Kalenderjahr ab, so ist jenes Geschäftsjahr des Kostenpflichtigen das vorangegangene Geschäftsjahr, das bis zum 31. Dezember jenes FMA-Geschäftsjahres, für das die Ist-Kostenverrechnung durchgeführt wird, endet; enden mehrere Geschäftsjahre des Kostenpflichtigen bis zum 31. Dezember jenes FMA-Geschäftsjahres, für das die Ist-Kostenverrechnung durchgeführt wird, so gelten diese als vorangegangenes Geschäftsjahr im Sinne des Abs. 2.
 (4) Korrekturmeldungen von meldepflichtigen Instituten betreffend Daten des vorangegangenen Geschäftsjahres hat die FMA zu berücksichtigen, sofern sie bis längstens 10. Juni des Folgejahres bei der FMA einlangen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40265529","since":"2024-09-30","amended_by":"BGBl. II Nr. 264/2024"} -->
+<!-- {"label":"§ 7","id":"NOR40267425","since":"2024-12-30","amended_by":"BGBl. II Nr. 387/2024"} -->
 
 **Behördliche Festsetzung der Datenbasis**
 § 7. (1) Die FMA hat die Basis der Berechnung der Kosten festzusetzen, wenn die für die Kostenbemessung erforderlichen Datenmeldungen gemäß § 6
@@ -146,7 +146,7 @@ verfügen; ferner die
 - 1. eine Berechnung des Kostenanteils auf Basis der letztvorliegenden Datenmeldung gemäß § 6 oder den entsprechenden Vorgängerbestimmungen zuzüglich eines Zuschlages vorzunehmen oder
 - 2. hilfsweise den Kostenanteil in Höhe der Beträge gemäß Abs. 4 oder § 14 Abs. 3 Z 3 festzusetzen.
 (3) Der Zuschlag gemäß Abs. 2 Z 1 berechnet sich wie folgt:
-/Dokumente/Bundesnormen/NOR40265529/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40267425/hauptdokument.img1is.png
 wobei Folgendes gilt:
 - 1. n ist die Anzahl der lückenlos aufeinander folgenden Jahre, für die die FMA die Basis der Berechnung der Kosten auf Basis der letztvorliegenden Datenmeldung festzusetzen hat;
 - 2. b ist die für die letzte Vorperiode für den jeweiligen Kostenpflichtigen errechenbare Bemessungsgrundlage.
@@ -161,7 +161,7 @@ wobei Folgendes gilt:
 - 8. eines Clearingmitgliedes mit der Mindestpauschale gemäß § 14 Abs. 3 Z 4,
 - 9. eines der in § 3 Abs. 1 Z 3 lit. f genannten Kostenpflichtigen mit der Mindestpauschale gemäß § 14 Abs. 3 Z 5, soweit es sich aber um einen registrierten AIFM gemäß § 3 Abs. 1 Z 3 lit. f handelt, mit der Mindestpauschale gemäß § 14 Abs. 3 Z 6,
 - 10. eines Administrators mit der Mindestpauschale gemäß § 14 Abs. 3 Z 7,
-- 11. eines registrierten Dienstleisters in Bezug auf virtuelle Währungen mit der Mindestpauschale gemäß § 21b Abs. 4,
+(Anm.: Z 11 aufgehoben durch Z 5, BGBl. II Nr. 387/2024)
 - 12. einer abwicklungsrelevanten Wertpapierfirma (§ 3 Abs. 1 Z 3 lit. i) mit der Mindestpauschale gemäß § 14 Abs. 3 Z 8 und
 - 13. eines ART- oder EMT-Emittenten oder CASP gemäß § 3 Abs. 1 Z 3 lit. j mit der Mindestpauschale gemäß § 14 Abs. 3 Z 9
 festzusetzen.
@@ -356,18 +356,6 @@ bis zum 30. Juni des Folgejahres zu übermitteln. Etwaige Fremdwährungsbeträge
 § 21a. (1) Die Kostenpflichtigen gemäß § 13 Abs. 1 Z 9 haben der FMA die von Wirtschaftsprüfern oder gesetzmäßigen Prüfverbänden geprüfte Referenzdatengrundlage des vorangegangenen Geschäftsjahres bis zum 30. Juni des Folgejahres zu übermitteln.
 (2) Als Referenzdatengrundlage gemäß Abs. 1 gilt für Kostenpflichtige gemäß § 13 Abs. 1 Z 9 die Bilanzsumme. Davon abweichend gilt als Referenzdatengrundlage bei den Kostenpflichtigen, die zu mehr als einem Fünftel Geschäfte betreiben, die nicht unter die MiCAR fallen, der dem Verhältnis der unter die MiCAR fallenden Geschäfte zum Gesamtgeschäft entsprechende Bruchteil der Bilanzsumme, wenn der Kostenpflichtige dies bis zum 30. Juni des Folgejahres der FMA anzeigt und das Vorliegen der Voraussetzungen durch Vorlage geeigneter Unterlagen nachgewiesen hat. Zum Nachweis kann auf aufsichtliche Finanzdatenmeldungen verwiesen werden. Tatsachen, die verspätet vorgetragen oder nachgewiesen werden, bleiben unberücksichtigt.
 (3) Die FMA hat die auf die Kostenpflichtigen gemäß § 13 Abs. 1 Z 9 im Einzelnen entfallenden Beträge gerechnet nach ihrem Anteil am Gesamtbetrag aller gemäß Abs. 2 zu berücksichtigenden Bilanzsummen zu ermitteln. Der Anteil bemisst sich nach dem Verhältnis der gemäß Abs. 2 zu berücksichtigenden Bilanzsumme des jeweiligen Kostenpflichtigen zum Gesamtbetrag aller gemäß Abs. 2 zu berücksichtigenden Bilanzsummen der Kostenpflichtigen gemäß § 13 Abs. 1 Z 9.
-
-## § 21b
-<!-- {"label":"§ 21b","id":"NOR40265534","since":"2024-09-30"} -->
-
-**4. Abschnitt**
-**Rechnungskreise 1 bis 4**
-**Kostenpflicht der Dienstleister in Bezug auf virtuelle Währungen**
-§ 21b. (1) Die Kostenpflichtigen gemäß § 3 Abs. 1 Z 5 haben der FMA die von Abschlussprüfern geprüften Referenzdaten bis zum 10. August des betreffenden FMA-Geschäftsjahres zu übermitteln. Bei Kostenpflichtigen gemäß § 3 Abs. 1 Z 5, die keine juristische Person sind, entfällt das Erfordernis der Prüfung der Referenzdaten, sofern sie stattdessen bestätigt haben, über die Referenzdaten wahrheitsgemäß Auskunft gegeben zu haben.
-(2) Als Referenzdaten gemäß Abs. 1 gelten die Bruttoentgelte aus Dienstleistungen in Bezug auf virtuelle Währungen gemäß § 2 Z 22 lit. a bis e FM-GwG für das Halbjahr, das dem betreffenden FMA-Geschäftsjahr vorausgeht, zuzüglich dem ersten Halbjahr des betreffenden FMA-Geschäftsjahres. Etwaige Fremdwährungsbeträge sind zum Wechselkurs, der im Zeitpunkt der Einhebung der Bruttoentgelte gültig gewesen ist, in Euro umzurechnen.
-(3) Als pauschalierten Kostenbeitrag haben Kostenpflichtige gemäß § 3 Abs. 1 Z 5 einen Betrag in Höhe von 0,4 vH der gemeldeten Bruttoentgelte aus Dienstleistungen in Bezug auf virtuelle Währungen gemäß § 2 Z 22 lit. a bis e FM-GwG zu leisten.
-(4) Der von jedem Kostenpflichtigen gemäß § 3 Abs. 1 Z 5 zumindest zu leistende pauschalierte Kostenbetrag beträgt 500 Euro.
-(5) Die FMA hat in Abweichung von § 4 Abs. 1 die Ist-Kostenbeiträge nebst den Vorauszahlungen den Kostenpflichtigen gemäß § 3 Abs. 1 Z 5 so rechtzeitig vorzuschreiben, dass sie bis zum 31. Dezember des betreffenden FMA-Geschäftsjahres die pauschalierten Ist-Kostenbeiträge einheben und verrechnen kann. Ist-Kostenbeiträge von Kostenpflichtigen gemäß § 3 Abs. 1 Z 5 einschließlich der hierauf gezahlten Vorauszahlungen sind von den Kosten gemäß § 19 Abs. 2 zweiter Satz FMABG abzuziehen, bevor diese Kosten auf die Rechnungskreise 1 bis 4 aufgeteilt werden. § 3 Abs. 2 ist auf Kostenpflichtige gemäß § 3 Abs. 1 Z 5 mit der Maßgabe anzuwenden, dass die Voraussetzung gemäß § 3 Abs. 1 Z 5 innerhalb eines FMA-Geschäftsjahres zumindest für einen Zeitraum vorliegen muss, der nicht erst nach dem in § 9 Abs. 1 genannten Stichtag beginnt.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40265538","since":"2024-09-30","amended_by":"BGBl. II Nr. 264/2024"} -->
