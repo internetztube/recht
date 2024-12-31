@@ -140,11 +140,11 @@ an ein gemäß dieser Ziffer meldendes Kreditinstitut richtet.
 § 10a. Verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG haben den Risikoausweis für die Kreditinstitutsgruppe gemäß § 30 BWG entsprechend den Anlagen REMBM und REMHE zu gliedern, wobei hievon abweichend verantwortliche Unternehmen von Kreditinstitutsgruppen, in denen alle Institute kleine und nicht komplexe Institute gemäß Art. 4 Abs. 1 Nr. 145 der Verordnung (EU) Nr. 575/2013 sind, von der Anlage REMBM nur die Tabellen R01.00, R03.00 und R12.00 melden.
 
 ## § 10b
-<!-- {"label":"§ 10b","id":"NOR40238251","since":"2021-10-15","amended_by":"BGBl. II Nr. 432/2021"} -->
+<!-- {"label":"§ 10b","id":"NOR40262373","since":"2024-12-31","amended_by":"BGBl. II Nr. 144/2024"} -->
 
 § 10b. (1) Verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG haben den Risikoausweis zu Finanzierungsplänen für die Kreditinstitutsgruppe entsprechend der Abschnitte 1 bis 5 der Anlage G1 zu gliedern, sofern
 - 1. das übergeordnete Kreditinstitut der Kreditinstitutsgruppe gemäß § 30 Abs. 5 BWG ein CRR-Kreditinstitut gemäß § 1a Abs. 1 Z 1 BWG ist,
-- 2. die konsolidierte Bilanzsumme zum 31. Dezember 2019 5 Milliarden Euro überstieg und
+- 2. die konsolidierte Bilanzsumme zum 31. Dezember 2023 5 Milliarden Euro überstieg und
 - 3. § 59a BWG auf die Erstellung des Konzernabschlusses anzuwenden ist.
 (2) Abschnitt 2D der Anlage G1 ist nur zu übermitteln, wenn eine substanzielle Bilanzrestrukturierung geplant ist.
 (3) Abschnitt 1B der Anlage G1 ist nur zu übermitteln, wenn Teil 6 der Verordnung (EU) Nr. 575/2013 auf den Meldepflichtigen gemäß Abs. 1 anzuwenden ist.
@@ -202,11 +202,11 @@ Die Meldungen gemäß dieser Ziffer sind mit Stand an den Meldestichtagen gemä�
 (3) Auf Kreditinstitute, die zur Erbringung von Bankgeschäften gemäß § 1 Abs. 1 Z 13, Z 13a oder Z 21 BWG berechtigt sind, ist diese Verordnung nicht anzuwenden.
 
 ## § 14b
-<!-- {"label":"§ 14b","id":"NOR40238261","since":"2021-12-30","amended_by":"BGBl. II Nr. 432/2021"} -->
+<!-- {"label":"§ 14b","id":"NOR40262377","since":"2024-12-31","amended_by":"BGBl. II Nr. 144/2024"} -->
 
 **Meldungen gemäß der Verordnung (EU) 2015/534**
 § 14b. (1) Kreditinstitute, die gemäß Art. 6, 7, 13 oder 14 der Verordnung (EU) 2015/534 zur Meldung aufsichtlicher Finanzinformationen verpflichtet sind, haben diese Meldungen nach den Meldestichtagen gemäß der Verordnung (EU) 2015/534 zu den in Art. 3 der Durchführungsverordnung (EU) 2021/451 festgelegten Einreichungsterminen an die Oesterreichische Nationalbank zu übermitteln.
-(2) Verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG die gemäß Art. 11 Abs. 4 oder 6 der Verordnung (EU) 2015/534 zur Meldung aufsichtlicher Finanzinformationen verpflichtet sind, haben diese Meldungen unverzüglich, spätestens aber zwei Monate nach dem Meldestichtag gemäß der Verordnung (EU) 2015/534 an die Oesterreichische Nationalbank zu übermitteln.
+(2) Verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG, die gemäß Art. 11 Abs. 4 oder 6 der Verordnung (EU) 2015/534 zur Meldung aufsichtlicher Finanzinformationen verpflichtet sind, haben diese Meldungen nach den Meldestichtagen gemäß der Verordnung (EU) 2015/534 zu den in Art. 3 der Durchführungsverordnung (EU) 2021/451 festgelegten Einreichungsterminen an die Oesterreichische Nationalbank zu übermitteln.
 
 ## § 14c
 <!-- {"label":"§ 14c","id":"NOR40262381","since":"2024-07-01","amended_by":"BGBl. II Nr. 144/2024"} -->
@@ -534,7 +534,7 @@ Anm. 1: richtig wäre „§ 14a Abs. 2 vorletzter und letzter Satz“)
 (Anm.: Anlage I2a als PDF dokumentiert)
 
 ## Anl. 9/2b
-<!-- {"label":"Anl. 9/2b","id":"NOR40238265","since":"2021-12-30","amended_by":"BGBl. II Nr. 432/2021"} -->
+<!-- {"label":"Anl. 9/2b","id":"NOR40262382","since":"2024-12-31","amended_by":"BGBl. II Nr. 144/2024"} -->
 
 **Anlage I2b**
 **zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
