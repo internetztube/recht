@@ -39,7 +39,7 @@ language_status: "official"
 (4) Zur Land- und Forstwirtschaft zählen auch die Erwerbs- und Wirtschaftsgenossenschaften, sofern sie nach den gewerberechtlichen Vorschriften von der Gewerbeordnung 1994 ausgenommen sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40015705","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 3","id":"LBG40027173","since":"2024-12-31","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 3**
 **Mitgliedschaft**
@@ -49,7 +49,7 @@ language_status: "official"
 - 3. Familienangehörige von in Z 1 und 2 genannten, die Land- und Forstwirtschaft im Hauptberuf ausübenden Personen, wenn sie in deren Betrieb ohne Rücksicht auf ein Entgelt hauptberuflich tätig (ausgenommen Bezieher einer Pension) sind oder in einem land- und forstwirtschaftlichen Lehrverhältnis stehen. Als Familienangehörige gelten die Ehegatten, die eingetragenen Partner, die Eltern, die Kinder und die Schwiegerkinder;
 - 4. land- und forstwirtschaftliche Erwerbs- und Wirtschaftsgenossenschaften und ihre Verbände, die ihren Sitz im Burgenland haben und nach gewerberechtlichen Vorschriften von den Bestimmungen der Gewerbeordnung ausgenommen sind.
 (2) Ein Betrieb wird im Hauptberuf geführt, wenn der Inhaber seine Arbeitskraft auf eigene Rechnung und Gefahr überwiegend dem Betrieb widmet und der Ertrag des Betriebes sein Haupteinkommen darstellt.
-(3) Ist die Mitgliedschaft zur Landwirtschaftskammer strittig, entscheiden hierüber im Zuge der Wahlvorbereitungen die Wahlbehörden nach den Bestimmungen des 2. und 3. Hauptstückes, sonst die Landesregierung auf Antrag der Landwirtschaftskammer oder eines Betroffenen.
+(3) Ist die Mitgliedschaft zur Landwirtschaftskammer strittig, entscheiden hierüber im Zuge der Wahlvorbereitungen die Wahlbehörden nach den Bestimmungen der Burgenländischen Landwirtschaftskammerwahlordnung, LGBl. Nr. 80/2024, sonst die Landesregierung auf Antrag der Landwirtschaftskammer oder eines Betroffenen.
 (4) Für das Flächenausmaß gemäß Abs. 1 Z 1 sind die der Ermittlung des geltenden Grundsteuermessbetrages zugrunde liegende Einheitswertbescheide maßgeblich.
 (5) Jedes Kammermitglied ist in ein von der Landwirtschaftskammer zu führendes Mitgliederverzeichnis einzutragen. Das Mitgliederverzeichnis dient zur Überprüfung der Kammermitgliedschaft bei der Einhebung der Kammerumlage und des Kammerbeitrages sowie als Grundlage für die Erfassung der Wahlberechtigten.
 (6) Die mit der Vollziehung der gesetzlichen Kranken-, Pensions- und Unfallversicherung betrauten Träger der Sozialversicherung haben auf Verlangen der Landwirtschaftskammer die für die Erfassung ihrer Mitglieder erforderlichen Unterlagen zu übermitteln und Auskünfte darüber zu erteilen. Zum Zwecke des automationsunterstützten Datenverkehrs dürfen auch personenbezogene Daten ermittelt und verarbeitet werden.
@@ -70,11 +70,11 @@ language_status: "official"
 (5) Weist die Vollversammlung den Antrag zuständigkeitshalber einem anderen Organ zur weiteren Behandlung zu, so ist dieses verpflichtet, den Erstunterzeichner und den Sprecher zu der Sitzung, in der der Antrag behandelt wird, einzuladen. Der Erstunterzeichner und der Sprecher können den Antrag in dieser Sitzung mündlich begründen. Wird der Antrag dem Präsidenten zugewiesen, hat dieser die Pflicht zur Information über die Behandlung des Antrages gegenüber dem Erstunterzeichner und dem Sprecher.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40005380","since":"2002-07-16"} -->
+<!-- {"label":"§ 5","id":"LBG40027174","since":"2024-12-31","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 5**
 **Eigener und übertragener Wirkungsbereich**
-(1) Der eigene Wirkungsbereich umfasst die in § 6 angeführten Angelegenheiten und die Angelegenheiten, die der Landwirtschaftskammer durch Gesetz oder Verordnung des Landes oder des Bundes zur Besorgung im eigenen Wirkungsbereich übertragen werden. Die Angelegenheiten des eigenen Wirkungsbereiches sind aufgrund der Gesetze und Verordnungen des Landes unter Aufsicht der Landesregierung, jedoch frei von Weisungen staatlicher Organe, zu besorgen.
+(1) Der eigene Wirkungsbereich umfasst neben der Durchführung der Wahl der Mitglieder der Vollversammlung die in § 6 angeführten Angelegenheiten und die Angelegenheiten, die der Landwirtschaftskammer durch Gesetz oder Verordnung des Landes oder des Bundes zur Besorgung im eigenen Wirkungsbereich übertragen werden. Die Angelegenheiten des eigenen Wirkungsbereiches sind aufgrund der Gesetze und Verordnungen des Landes unter Aufsicht der Landesregierung, jedoch frei von Weisungen staatlicher Organe, zu besorgen.
 (2) Der übertragene Wirkungsbereich umfasst die Angelegenheiten, die die Landwirtschaftskammer aufgrund der Gesetze und Verordnungen des Landes oder des Bundes oder im Auftrag und nach Weisungen des Landes oder des Bundes zu besorgen hat.
 
 ## § 6
@@ -138,14 +138,29 @@ Die Landesregierung hat Entwürfe zu Landesgesetzen zeitgerecht zur Begutachtung
 (7) Die Geschäftsordnung, die Dienst- und Besoldungsordnung sowie die Vorschriften über den Pensionsfonds bedürfen zu ihrer Gültigkeit der Genehmigung der Landesregierung. Wird die Genehmigung erteilt, so wird der Beschluss mit dem Zeitpunkt der Beschlussfassung wirksam.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40020358","since":"2018-11-30","amended_by":"LGBl. Nr. 63/2018"} -->
+<!-- {"label":"§ 10","id":"LBG40027175","since":"2024-12-31","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 10**
 **Personenbezogene Daten**
-(1) Die Landwirtschaftskammer ist ermächtigt, personenbezogene, auf die Ausübung der Tätigkeit, insbesondere auch auf das Dienst- oder Beschäftigungsverhältnis bezogene Daten der Mitglieder, soweit sie eine wesentliche Voraussetzung zur Wahrnehmung der der Landwirtschaftskammer gesetzlich übertragenen Aufgaben bilden, automationsunterstützt zu ermitteln und zu verarbeiten. Dazu zählen auch die für die Durchführung von Wahlen und Befragungen erforderlichen personenbezogenen Daten nach Abs. 4.
-(2) Die Übermittlung von Daten nach Abs. 1 an die land- und forstwirtschaftlichen Interessenvertretungen anderer Länder sowie an Dachorganisationen gesetzlicher Interessenvertretungen (§ 6 Abs. 3) ist zulässig.
-(3) Die Landwirtschaftskammer darf den kollektivvertragsfähigen freiwilligen Berufsvereinigungen zur eigenen Verwendung bei der Vertretung ihrer Mitglieder personenbezogene Daten über Name, Anschrift, Art der Tätigkeit, Geburtsdatum, Beschäftigungsart und Sozialversicherungsnummer und weitere Daten nach Abs. 1 mitteilen. Wenn Gesamtinteressen der Mitglieder vertreten werden sollen, sind die personenbezogenen Daten in einer Form, bei der eine Zuordnung zu bestimmten Personen nicht möglich ist, mitzuteilen.
-(4) Die Landwirtschaftskammer ist ermächtigt, bei Anlegung des Mitgliederverzeichnisses jene personenbezogenen Daten, die eine wesentliche Voraussetzung zur Wahrnehmung der den Wahlbehörden gesetzlich übertragenen Aufgaben bilden, wie Name, Anschrift, Art der Tätigkeit, Geburtsdatum, Beschäftigungsart, Sozialversicherungsnummer, Name des Ehegatten oder des eingetragenen Partners sowie der Eltern und der Kinder, Aktenzeichen des Einheitswertbescheides, Höhe des Einheitswertes und landwirtschaftlich genutzte Fläche automationsunterstützt zu ermitteln und zu verarbeiten. Diese Daten sind auch zur Anlage des Wählerverzeichnisses (§ 49) heranzuziehen.
+(1) Die Landwirtschaftskammer ist ermächtigt, als Verantwortlicher gemäß Art. 4 Z 7 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021 S. 35, personenbezogene Daten gemäß Abs. 2 zu den Zwecken gemäß Abs. 2 zu verarbeiten, sofern diese für die Erfüllung der nach diesem Gesetz obliegenden Aufgaben im Rahmen ihrer Zuständigkeit nach diesem Gesetz erforderlich sind.
+(2) Die Landwirtschaftskammer ist ermächtigt, gemäß Abs. 1 zu verarbeiten:
+- 1. zum Zweck der Feststellung der Mitgliedschaft und zur Führung von Mitglieder- und Wählerverzeichnissen von den Mitgliedern: Identifikationsdaten, Erreichbarkeitsdaten, Sozialversicherungsdaten, Bankverbindungsdaten, Familienstand, Daten über Verwandtschaftsverhältnisse, Daten über Wohnverhältnisse, Betriebsdaten, Grundflächengrößen, Daten über Dienst- und Beschäftigungsverhältnisse sowie Daten über Eigentums-, Pacht-, Dienstbarkeits- und Fruchtgenussverhältnisse;
+- 2. zum Zweck der Funktionärsverwaltung sowie Erfassung und Verwaltung von Daten für Zwecke der Entsendung nach landes- oder bundesgesetzlichen Vorschriften sowie für Entsendung in Vereine: Daten nach Z 1, Daten über die Art und Dauer der ausgeübten Funktion;
+- 3. zur Gewährung von Beratungs- und Unterstützungsleistungen im Sinne des § 6 einschließlich der damit in Verbindung stehenden Leistungserfassung und Qualitätssicherung,
+  - a) von Mitgliedern: Daten nach Z 1, Daten zu wirtschaftlichen, steuerrechtlichen, sozialen und gesundheitlichen Verhältnissen, Bankverbindungsdaten sowie Daten über Art und Ausmaß der Beratungs- und Unterstützungsleistung,
+  - b) von den Dachorganisationen und Interessensvertretungen auf land- und forstwirtschaftlichem Gebiet in anderen Ländern im Sinne des § 6 Abs. 3: Identifikationsdaten, Erreichbarkeitsdaten und Funktionsdaten, Leistungs- und Vertragsdaten,
+  - c) von den Ansprechpersonen der Einrichtungen nach lit. b, anderen Einrichtungen und Personen, die an der Gewährung der Beratungs- und Unterstützungsleistung beteiligt sind, und von den Dienstgebern der betroffenen Mitglieder: Identifikationsdaten, Erreichbarkeitsdaten,
+  - d) zur Evidenz, Erhebung und Einhebung von Kostenbeiträgen: Daten nach Z 1 und Z 2, die Bemessungsgrundlagen der wirtschaftlichen Einheiten.
+(3) Als Identifikationsdaten gelten:
+- 1. bei natürlichen Personen der Familien- und der Vorname, das Geschlecht, das Geburtsdatum, allfällige akademische Grade, Standesbezeichnungen und Titel;
+- 2. bei juristischen Personen und Personengesellschaften die gesetzliche, satzungsmäßige oder firmenmäßige Bezeichnung und hinsichtlich der vertretungsbefugten Organe die Daten nach Z 1 sowie die Firmenbuchnummer, die Vereinsregisterzahl, die Umsatzsteuer-Identifikationsnummer und die Ordnungsnummer im Ergänzungsregister;
+- 3. bei juristischen Personen und Personengesellschaften die gesetzliche, satzungsmäßige oder firmenmäßige Bezeichnung und hinsichtlich der vertretungsbefugten Organe die Daten nach Z 1, sowie die Firmenbuchnummer, die Vereinsregisterzahl, die Umsatzsteuer-Identifikationsnummer und die Ordnungsnummer im Ergänzungsregister.
+(4) Als Erreichbarkeitsdaten gelten Wohnsitzdaten und sonstige Adressdaten, die Telefonnummer, elektronische Kontaktdaten, wie insbesondere die E-Mail-Adresse und Telefax-Nummer, und Verfügbarkeitsdaten.
+(5) Die Übermittlung von Daten gemäß Abs. 2 an die land- und forstwirtschaftlichen Interessensvertretungen anderer Länder sowie an Dachorganisationen gesetzlicher Interessensvertretungen gemäß § 6 Abs. 3 zu Zwecken gemäß § 6 Abs. 3 ist zulässig. Die Organe der Landwirtschaftskammer sind verpflichtet, den Organen der Landesregierung sowie deren Beauftragten auf Verlangen Einsicht in die Geschäftsunterlagen zu gewähren, Schriftstücke vorzulegen und die erforderlichen Auskünfte zu erteilen, soweit dies zur Ausübung der Aufsicht nach § 9 erforderlich ist.
+(6) Die Landwirtschaftskammer darf den kollektivvertragsfähigen freiwilligen Berufsvereinigungen zur eigenen Verwendung bei der Vertretung ihrer Mitglieder Name, Anschrift, Art der Tätigkeit, Geburtsdatum, Beschäftigungsart und Sozialversicherungsnummer übermitteln. Wenn Gesamtinteressen der Mitglieder vertreten werden sollen, sind die personenbezogenen Daten in einer Form, bei der eine Zuordnung zu bestimmten Personen nicht möglich ist, zu übermitteln.
+(7) Die mit der Vollziehung der gesetzlichen Kranken-, Pensions- und Unfallversicherung betrauten Träger der Sozialversicherung und die Finanzämter haben auf Verlangen der Landwirtschaftskammer die für die Erfassung ihrer Mitglieder und Vorschreibung der Kammerbeiträge und Kammerumlagen erforderlichen Unterlagen (Namen und Anschrift der Kammerumlage- und Kammerbeitragspflichtigen, Einheitswerte, steuerpflichtige Jahreseinkommen) zu übermitteln und Auskünfte darüber zu erteilen.
+(8) Die Landwirtschaftskammer hat den mit der Vollziehung der gesetzlichen Kranken-, Pensions- und Unfallversicherung betrauten Organen der Sozialversicherungsträger und den Finanzämtern auf deren Verlangen die ihnen nachweislich durch die Verpflichtung gemäß Abs. 7 entstandenen Kosten zu ersetzen.
+(9) Die Landwirtschaftskammer verarbeitet personenbezogene Daten so lange, als dies für die Zwecke, für die sie verarbeitet werden, unbedingt erforderlich ist. Eine darüber hinausgehende Verarbeitung kann sich aus gesetzlichen Verpflichtungen oder gegebenenfalls anhängigen verwaltungsbehördlichen oder gerichtlichen Verfahren ergeben. Die Landwirtschaftskammer hat organisatorische Vorkehrungen zu treffen, die den Schutz der Geheimhaltungsinteressen der betroffenen Personen garantieren. Als Vorkehrungen sind insbesondere der Schutz der Daten vor unbefugtem Zugriff und das Protokollieren der Zugriffe vorzusehen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG40005386","since":"2002-07-16"} -->
@@ -161,11 +176,11 @@ Die Organe der Landwirtschaftskammer sind:
 - 4. der Präsident (Vizepräsident)
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40005387","since":"2002-07-16"} -->
+<!-- {"label":"§ 12","id":"LBG40027176","since":"2024-12-31","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 12**
 **Die Vollversammlung**
-(1) Die Vollversammlung der Landwirtschaftskammer besteht aus 32 Mitgliedern. Diese werden von den Wahlberechtigten aufgrund des gleichen, unmittelbaren, geheimen und persönlichen Verhältniswahlrechtes auf die Dauer von fünf Jahren (Wahlperiode) gewählt. Die Mitglieder der Vollversammlung sind berechtigt, während ihrer Amtsdauer den Titel „Kammerrat“ zu führen.
+(1) Die Vollversammlung der Landwirtschaftskammer besteht aus 32 Mitgliedern. Diese werden von den Wahlberechtigten aufgrund des gleichen, unmittelbaren, geheimen und persönlichen Verhältniswahlrechtes auf die Dauer von fünf Jahren (Wahlperiode) nach den Bestimmungen der Burgenländischen Landwirtschaftskammerwahlordnung, LGBl. Nr. 80/2024 gewählt. Die Mitglieder der Vollversammlung sind berechtigt, während ihrer Amtsdauer den Titel „Kammerrat“ zu führen.
 (2) Die Tätigkeit der Mitglieder der Vollversammlung ist mit Ausnahme der der Präsidenten eine ehrenamtliche; sie haben jedoch Anspruch auf den Ersatz ihrer Reiseauslagen und auf Reisegebühren nach Maßgabe einer von der Vollversammlung zu beschließenden Reisegebührenvorschrift. Die Mitglieder der Vollversammlung sind verpflichtet, an den Sitzungen teilzunehmen, Wahlen in die Ausschüsse anzunehmen und Berichte zu erstatten.
 (3) Die Funktionsdauer beginnt mit der Eröffnungssitzung der Vollversammlung und endet - außer bei Auflösung der Vollversammlung gemäß § 17 - mit der Eröffnungssitzung der neuen Vollversammlung.
 (4) Die gewählten Mitglieder derselben wahlwerbenden Gruppe können sich für die Dauer der Funktionsperiode der Vollversammlung zu einem Klub (einer Fraktion) zusammenschließen. Für die Anerkennung eines solchen Zusammenschlusses ist die Zahl von mindestens zwei Mitgliedern erforderlich.
@@ -222,7 +237,7 @@ Die Organe der Landwirtschaftskammer sind:
 (2) Die Vornahme von Ton- und Bildaufnahmen bedarf der Bewilligung des Vorsitzenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40005392","since":"2002-07-16"} -->
+<!-- {"label":"§ 17","id":"LBG40027177","since":"2024-12-31","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 17**
 **Auflösung der Vollversammlung; Beschlusserfordernisse für die Abberufung des Präsidenten (Vizepräsidenten)**
@@ -232,7 +247,7 @@ Die Organe der Landwirtschaftskammer sind:
 - 2. sie wiederholt gegen Gesetze verstößt oder
 - 3. mehr als ein Drittel ihrer gewählten Mitglieder ausgeschieden ist und Ersatzmitglieder nicht mehr vorhanden sind.
 (3) Mit der Auflösung erlöschen die Mandate der Mitglieder der Vollversammlung; ausgenommen hievon sind die Fälle gemäß §§ 19 Abs. 7 und 20 Abs. 8.
-(4) Die Landesregierung hat innerhalb von vier Wochen nach Auflösung gemäß Abs. 1 oder 2 eine Neuwahl auszuschreiben.
+(4) Die Landeswahlkommission hat innerhalb von vier Wochen nach Auflösung gemäß Abs. 1 oder 2 eine Neuwahl auszuschreiben.
 (5) Ein Antrag auf Abberufung des Präsidenten oder des Vizepräsidenten kann von mindestens einem Drittel der Mitglieder schriftlich gestellt werden. Für einen solchen Beschluss ist die Anwesenheit von mindestens zwei Dritteln der Mitglieder und die Zweidrittelmehrheit der abgegebenen Stimmen erforderlich. Während der Beratung und Abstimmung über den Antrag auf Abberufung des Präsidenten hat der Vizepräsident den Vorsitz zu führen. Sollen der Präsident und der Vizepräsident abberufen werden, hat ein Vertreter der Landesregierung den Vorsitz zu führen.
 
 ## § 18
@@ -302,14 +317,14 @@ Die Organe der Landwirtschaftskammer sind:
 - 3. Für den von Sonderzahlungen zu entrichtenden Beitrag gilt der aliquote Teil des Prozentsatzes der Höchstbeitragsgrundlage in Abs. 2.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40005397","since":"2002-07-16"} -->
+<!-- {"label":"§ 22","id":"LBG40027178","since":"2024-12-31","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 22**
 **Mandatsverlust**
 (1) Die Mitglieder der Organe der Landwirtschaftskammer sowie der Präsident und der Vizepräsident, gegen die wegen einer die Ausschließung vom Wahlrecht in den Burgenländischen Landtag begründenden strafbaren Handlung ein Strafverfahren eingeleitet wurde, dürfen bis zum rechtskräftigen Abschluss des Strafverfahrens ihre Funktion nicht ausüben.
-(2) Wenn bei einer in Abs. 1 genannten Person nachträglich Umstände eintreten oder bekannt werden, die ihre Wählbarkeit ausschließen, ist sie vom Vorsitzenden der Landeswahlbehörde mit Bescheid ihrer Funktion für verlustig zu erklären.
-(3) Die Funktion einer der in Abs. 1 genannten Personen endet vor Ablauf der Funktionsperiode weiters durch den gegenüber dem Vorsitzenden der Landeswahlbehörde erklärten Verzicht.
-(4) Scheidet ein Mitglied der Vollversammlung während der Funktionsperiode aus, so ist das Ersatzmitglied aus der Liste jener Wählergruppe zu berufen, der das ausgeschiedene Mitglied angehört hat. Für die Berufung ist § 100 maßgebend.
+(2) Wenn bei einer in Abs. 1 genannten Person nachträglich Umstände eintreten oder bekannt werden, die ihre Wählbarkeit ausschließen, ist sie vom Vorsitzenden der Landeswahlkommission mit Bescheid ihrer Funktion für verlustig zu erklären.
+(3) Die Funktion einer der in Abs. 1 genannten Personen endet vor Ablauf der Funktionsperiode weiters durch den gegenüber dem Vorsitzenden der Landeswahlkommission erklärten Verzicht.
+(4) Scheidet ein Mitglied der Vollversammlung während der Funktionsperiode aus, so ist das Ersatzmitglied aus der Liste jener Wählergruppe zu berufen, der das ausgeschiedene Mitglied angehört hat. Für die Berufung ist § 65 Burgenländische Landwirtschaftskammerwahlordnung, LGBl. Nr. 80/2024, maßgebend.
 
 ## § 23
 <!-- {"label":"§ 23","id":"LBG40016795","since":"2015-01-01","amended_by":"LGBl. Nr. 68/2014"} -->
