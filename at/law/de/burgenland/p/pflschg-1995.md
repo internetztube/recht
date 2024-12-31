@@ -51,11 +51,15 @@ language_status: "official"
 (3) Über die Geschlechtertrennung nach Abs. 1 entscheidet die Bildungsdirektion. Sie hat vor Festlegung der Geschlechtertrennung den Schulerhalter und das Schulforum bzw. den Schulgemeinschaftsausschuss zu hören.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"LBG40022936","since":"2020-10-23","amended_by":"LGBl. Nr. 60/2020"} -->
+<!-- {"label":"§ 3a","id":"LBG40027122","since":"2024-12-31","amended_by":"LGBl. Nr. 74/2024"} -->
 
 **§ 3a**
 **Versorgungsauftrag**
-Die gesetzlichen Schulerhalter und die gesetzlichen Heimerhalter haben dafür Sorge zu tragen, dass sämtliche angebotenen Lebensmittel aus biologisch hergestellten Lebensmitteln im Sinne der Verordnung (EG) Nr. 834/2007 und der Verordnung (EG) Nr. 889/2008 stammen. Die Bio-Quote der angebotenen Lebensmittel hat bis 2021 zumindest 50% und bis Ende 2024 100% zu betragen. Von den Eltern ist für das Mittagessen ein höchstens kostendeckender Beitrag einzuheben.
+(1) Die gesetzlichen Schulerhalter und die gesetzlichen Heimerhalter haben dafür Sorge zu tragen, dass die durch die jeweiligen öffentlichen Pflichtschulen und öffentlichen Schülerheime angebotenen Lebensmittel vorwiegend aus biologisch hergestellten Lebensmitteln im Sinne der Verordnung (EU) 2018/848, ABl. Nr. L 150 vom 14.6.2018 S. 1, samt zugehöriger Durchführungs- und delegierter Verordnungen stammen.
+(2) Die Bio-Quote der angebotenen Lebensmittel hat bis zum 31. Dezember 2024 zumindest 50% zu betragen. Spätestens mit Ablauf des 31. Dezember 2024 müssen insgesamt 100% der angebotenen Lebensmittel den Kriterien des Zertifikats „besser essen“ entsprechen.
+(3) Die Landesregierung hat durch Richtlinien nähere Bestimmungen hinsichtlich der Ausgestaltung und der Kriterien des Zertifikats „besser essen“ zu erlassen. Diese Richtlinien sind im Landesamtsblatt für das Burgenland zu veröffentlichen.
+(4) Von dieser Bestimmung ausgenommen sind jedenfalls durch die jeweiligen öffentlichen Pflichtschulen und öffentlichen Schülerheime selbst angebaute oder unentgeltlich bezogene Lebensmittel sowie durch Erziehungsberechtigte der betreffenden Kinder organisierte Verpflegung.
+(5) Für durch die jeweiligen öffentlichen Pflichtschulen und öffentlichen Schülerheime angebotene Mittagessen ist von den Erziehungsberechtigten ein höchstens kostendeckender Beitrag einzuheben.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG40007430","since":"2006-09-01","amended_by":"LGBl. Nr. 65/2006"} -->
