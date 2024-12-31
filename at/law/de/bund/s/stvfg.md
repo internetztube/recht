@@ -154,10 +154,10 @@ In das Dokument ist auch die Dosierungsanordnung (§ 7 Abs. 2 Z 2) aufzunehmen. 
 (7) Die Österreichische Apothekerkammer hat auf Anfrage den dokumentierenden Personen diejenigen Apotheken in der Nähe der sterbewilligen Person bekannt zu geben, bei denen diese das Präparat beziehen kann. Zusätzlich hat die Österreichische Apothekerkammer dem für das Gesundheitswesen zuständigen Bundesminister zum 30. Juni des jeweiligen Jahres die zur Abgabe bereiten Apotheken zu nennen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40240930","since":"2022-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40267601","since":"2024-12-31","amended_by":"BGBl. I Nr. 160/2024"} -->
 
 **Werbeverbot und Verbot wirtschaftlicher Vorteile**
-§ 12. (1) Es ist verboten, mit der Hilfeleistung zu werben. Das Werbeverbot umfasst Werbung, die eigene oder fremde Hilfeleistung oder Mittel, Gegenstände oder Verfahren, die zur Selbsttötung geeignet sind, unter Hinweis auf diese Eignung anbietet, ankündigt oder anpreist.
+§ 12. (1) Es ist verboten, mit der Hilfeleistung zu werben. Das Werbeverbot umfasst Werbung, die eigene oder fremde Hilfeleistung oder Mittel, Gegenstände oder Verfahren, die zur Selbsttötung geeignet sind, unter Hinweis auf diese Eignung anpreist.
 (2) Es ist zulässig, eine sterbewillige Person auf die Möglichkeit der Errichtung einer Sterbeverfügung nach diesem Bundesgesetz hinzuweisen. Jedenfalls zulässig ist der Hinweis
 - 1. von ärztlichen Personen und der Österreichischen Ärztekammer darauf, dass sie eine Aufklärung nach § 7 anbieten bzw. wo eine Aufklärung angeboten wird;
 - 2. von dokumentierenden Personen, der Österreichischen Notariatskammer und den Patientenvertretungen darauf, dass sie eine Dokumentation von Sterbeverfügungen vornehmen bzw. wo eine Sterbeverfügung errichtet werden kann, oder
