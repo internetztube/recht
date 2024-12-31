@@ -412,7 +412,7 @@ begründet ist.
 § 18a. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen noch nicht geschlechtsneutral formuliert sind, gilt die gewählte Form für beide Geschlechter.
 
 ## § 18b
-<!-- {"label":"§ 18b","id":"NOR40254010","since":"2023-01-01","amended_by":"BGBl. I Nr. 85/2023"} -->
+<!-- {"label":"§ 18b","id":"NOR40254009","since":"2024-12-31","amended_by":"BGBl. I Nr. 85/2023"} -->
 
 **Bestimmungen in Zusammenhang mit COVID-19**
 § 18b. (1) Im Zeitraum zwischen dem 1. Jänner 2023 und dem 7. Juli 2023 hat der Arbeitnehmer Anspruch auf eine Sonderbetreuungszeit gegen Fortzahlung des Entgelts für die notwendige Betreuung von
@@ -425,7 +425,7 @@ Der Arbeitnehmer hat den Arbeitgeber unverzüglich über die Verkehrsbeschränku
 (1c) Abs. 1 bis 1b gelten sinngemäß auch für Arbeitnehmer, die dem Land- und Forstarbeiter-Dienstrechtsgesetz oder dem Landarbeitsgesetz 2021 unterliegen.
 (1d) Abs. 1 bis 1c gelten sinngemäß auch für Arbeitnehmer, die dem Land- und Forstarbeiter-Dienstrechtsgesetz oder dem Landarbeitsgesetz 2021 unterliegen.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 230/2022)
-(3) Abweichend von § 11 Abs. 1 und Abs. 1a und § 11a Abs. 1 verlängern sich Rahmenfrist und höchstmögliche Dauer der Bildungskarenz oder Bildungsteilzeit um jenen Zeitraum, um den sich die Dauer einer zu einem konkreten Ausbildungsziel führenden Ausbildung auf Grund der durch die Corona-Krise bedingten Einschränkungen verlängert. Dies gilt auch für Arbeitnehmer, die den Landarbeitsordnungen der Bundesländer und in Vorarlberg dem Land- und Forstarbeitsgesetz unterliegen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes in Kraft sind.
+(Anm.: Abs. 3 mit 31.12.2024 außer Kraft getreten, vgl. BGBl. I Nr. 72/2020)
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40264614","since":"2024-07-20","amended_by":"BGBl. I Nr. 110/2024"} -->
