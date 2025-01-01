@@ -92,7 +92,7 @@ sie umfassen die zusätzlichen Kosten, die über die üblichen, mit der Durchfü
 (4) Der Fahrpreis wird nach den jeweils geltenden Tarifen vergütet. Von bestehenden allgemeinen Tarifermäßigungen ist Gebrauch zu machen. Für Strecken, auf denen der Beamte, aus welchem Titel immer, zur freien Fahrt mit dem benützten Massenbeförderungsmittel berechtigt ist, gebührt keine Vergütung.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40265524","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 7","id":"NOR40265536","since":"2025-01-01","amended_by":"BGBl. I Nr. 144/2024"} -->
 
 § 7. (1) Die Beamtin oder der Beamte hat bei Eisenbahnfahrten Anspruch auf Ersatz der Kosten für
 - 1. die Benützung der zweiten Wagenklasse,
@@ -115,7 +115,7 @@ sie umfassen die zusätzlichen Kosten, die über die üblichen, mit der Durchfü
 § 9. Bei Benützung eines Flugzeuges wird der Flugpreis für das zur Benützung vorgeschriebene Flugzeug vergütet.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40249291","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 10","id":"NOR40265515","since":"2025-01-01","amended_by":"BGBl. I Nr. 144/2024"} -->
 
 § 10. (1) Die Benützung von Beförderungsmitteln, die nicht Massenbeförderungsmittel im Sinne des § 6 Abs. 1 sind, ist zulässig, wenn die Benützung dieses Beförderungsmittels im dienstlichen Interesse liegt. Hiebei gebührt dem Beamten, soweit nicht in den folgenden Absätzen etwas anderes bestimmt ist, der Ersatz der tatsächlich aufgelaufenen Kosten. Reisen in einem solchen Falle mehrere Beamte gemeinsam, so haben sie das Beförderungsmittel nach Maßgabe der vorhandenen Sitzplätze gemeinsam zu benützen.
 (2) Der Beamte erhält für die Benützung eines eigenen Kraftfahrzeuges eine besondere Entschädigung an Stelle der sonst in Betracht kommenden Reisekostenvergütung nur dann, wenn die vorgesetzte Dienststelle bestätigt, daß die Benützung des eigenen Kraftfahrzeuges im dienstlichen Interesse liegt. Sind die Voraussetzungen des ersten Satzes nicht gegeben, so steht dem Beamten der Reisekostenersatz in der aus § 7 sich ergebenden Höhe oder der Ersatz des Fahrpreises eines sonstigen Massenbeförderungsmittels zu.
@@ -135,7 +135,7 @@ erreicht werden kann und ein Dienstkraftfahrzeug nicht zur Verfügung steht oder
 (8) Patrouillengänge und Dienstgänge der Beamten des Exekutivdienstes und der Wache- und sonstigen Aufsichts- und Schutzorgane sowie Zustellgänge aller Art begründen keinen Anspruch auf eine Entschädigung nach Abs. 2 bis 7.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40134050","since":"2011-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 11","id":"NOR40265516","since":"2025-01-01","amended_by":"BGBl. I Nr. 144/2024"} -->
 
 § 11. (1) Wenn bei einer Dienstreise mangels eines Massenbeförderungsmittels oder anderer Beförderungsmittel Wegstrecken von mehr als zwei Kilometern zu Fuß zurückgelegt werden müssen, gebührt dem Beamten ein Kilometergeld. Das Kilometergeld beträgt für die auf solche Art zurückgelegten Wegstrecken 0,38 € je Kilometer. Für die Ermittlung der Länge der Wegstrecken, für die das Kilometergeld gebührt, ist die kürzeste gangbare Verbindung maßgebend. Ist die Länge der zurückgelegten Wegstrecken, für die das Kilometergeld gebührt, nicht feststellbar, so ist für jede Viertelstunde der Bewegung eine Vergütung in der Höhe des Kilometergeldes für einen Kilometer zu leisten.
 (2) Das Kilometergeld gebührt auch dann, wenn ein Massenbeförderungsmittel zwar vorhanden ist, aber nach Lage der Verhältnisse nicht benützt werden kann oder durch die Zurücklegung der betreffenden Wegstrecke ohne Benützung eines Massenbeförderungsmittels die Dauer der Dienstreise wesentlich abgekürzt wird.
@@ -158,7 +158,7 @@ Richten sich die Beförderungskosten nach der Stückzahl, so gelten 30 kg als zw
 (5) Dienstgepäck im Umfang eines Handgepäcks ist kostenlos fortzubringen. Ist die Mitnahme eines Dienstgepäcks größeren Umfanges erforderlich, so werden ohne Rücksicht auf die Dauer der Reise und auf die Entfernung die für seine Fortbringung tatsächlich erwachsenen Auslagen vergütet. Das Gewicht oder die Stückzahl des Dienstgepäcks ist amtlich zu bestätigen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40265525","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 13","id":"NOR40265537","since":"2025-01-01","amended_by":"BGBl. I Nr. 144/2024"} -->
 
 **UNTERABSCHNITT B**
 **Reisezulage**
@@ -327,9 +327,9 @@ anzuwenden.
 (4) Liegt die Teilnahme eines der in § 2 Abs. 6 Z 1 oder 3 angeführten Haushaltsmitglieder an einer Dienstreise nach § 25 Abs. 1 lit. a oder b im Dienstinteresse, gebührt der Beamtin oder dem Beamten die Reisekostenvergütung auch für diese mitreisende Person.
 
 ## § 25c
-<!-- {"label":"§ 25c","id":"NOR40229442","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 25c","id":"NOR40265518","since":"2025-01-01","amended_by":"BGBl. I Nr. 143/2024"} -->
 
-§ 25c. (1) Das Ausmaß der Reisezulage (§ 4 Z 2) ist unter Bedachtnahme auf die Gebührenstufe, in die die Beamtin oder der Beamte nach § 3 Abs. 1 in der bis zum 31. Dezember 2010 geltenden Fassung einzureihen gewesen wäre, sowie auf die durchschnittlichen Kosten für Verpflegung und Unterkunft im ausländischen Aufenthaltsort durch Verordnung der Bundesregierung festzusetzen.
+§ 25c. (1) Das Ausmaß der Reisezulage (§ 4 Z 2) ist unter Bedachtnahme auf die durchschnittlichen Kosten für Verpflegung und Unterkunft im ausländischen Aufenthaltsort durch Verordnung der Bundesregierung festzusetzen.
 (2) Der zuständige Bundesminister hat die Nächtigungsgebühr im Einzelfall abweichend von den nach Abs. 1 bestimmten Ansätzen festzusetzen, wenn der Beamte mit Rücksicht auf die Verhältnisse des Landes, in das die Dienstreise führt oder das bei der Dienstreise durchfahren wird, oder wegen der Besonderheit des Dienstauftrages mit der nach Abs. 1 festgesetzten Nächtigungsgebühr nicht das Auslangen zu finden vermag.
 (3) Wird dem Beamten volle Verpflegung und Unterkunft unentgeltlich beigestellt, so gebühren die nach Abs. 1 festgesetzten Ansätze der Reisezulage nur zu einem Drittel. Wird nicht die volle Verpflegung beigestellt, so gebührt die Tagesgebühr im vollen Ausmaß.
 (4) Ist für ein Land keine Reisezulage festgesetzt, so hat der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport die Reisezulage unter Bedachtnahme auf Abs. 1 im Einzelfall festzusetzen.
@@ -770,11 +770,6 @@ verbunden sind, haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetz
 (3) In den Fällen der Abs. 1 und 2 gebührt kein Kilometergeld.
 (4) Im Falle der Versetzung in einen anderen Garnisonsort entfallen bei einer in § 69 angeführten Person, die keinen eigenen Haushalt führt, die Leistungen nach Abschnitt VII des I. Hauptstücks mit Ausnahme des Reisekostenersatzes nach § 29 Abs. 1 Z 1.
 
-## § 72a
-<!-- {"label":"§ 72a","id":"NOR40179114","since":"2016-01-01"} -->
-
-§ 72a. Beamtinnen und Beamte der Verwendungsgruppe M ZO 3 sind bei Dienstreisen in die Gebührenstufe 2a gemäß § 3 in der bis zum 31. Dezember 2010 geltenden Fassung einzureihen.
-
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12110634","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
 
@@ -782,13 +777,11 @@ verbunden sind, haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetz
 § 73. Die Teilnahme an Lehrveranstaltungen (Kursen) zum Zwecke der eigenen Aus- und Fortbildung begründet nur dann einen Anspruch auf Leistungen nach diesem Bundesgesetz, wenn diese Teilnahme auf Grund eines Dienstauftrages und darüber hinaus außerhalb des Dienst- oder Wohnortes erfolgt. Wird dem Teilnehmer die Verpflegung unentgeltlich beigestellt, ist § 17 Abs. 3 anzuwenden. Wird dem Teilnehmer eine unentgeltliche Nächtigungsmöglichkeit zur Verfügung gestellt, entfällt der Anspruch auf Nächtigungsgebühr.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40172139","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 74","id":"NOR40265519","since":"2025-01-01","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **III. HAUPTSTÜCK**
 **Vertragsbedienstete**
-§ 74. (1) Dieses Bundesgesetz ist – mit Ausnahme des § 27 Abs. 2 – auch auf die Vertragsbediensteten nach § 1 des Vertragsbedienstetengesetzes 1948 anzuwenden.
-(2) § 25c Abs. 1 ist mit der Maßgabe anzuwenden, dass an die Stelle des § 3 Abs. 1 in der bis zum 31. Dezember 2010 geltenden Fassung § 74 in der bis zum 31. Dezember 2010 geltenden Fassung tritt.
-(3) Vertragslehrpersonen der Entlohnungsgruppe pd sind bei Dienstreisen in das Ausland in die Gebührenstufe 2a gemäß § 74 in der bis zum 31. Dezember 2010 geltenden Fassung einzureihen.
+§ 74. Dieses Bundesgesetz ist – mit Ausnahme des § 27 Abs. 2 – auch auf die Vertragsbediensteten nach § 1 des Vertragsbedienstetengesetzes 1948 anzuwenden.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12104837","since":"1990-01-01","amended_by":"BGBl. Nr. 447/1990"} -->
@@ -800,12 +793,10 @@ verbunden sind, haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetz
 (3) Die Abs. 1 und 2 sind auf Bedienstete der Bundesbauverwaltung sinngemäß anzuwenden.
 
 ## § 75a
-<!-- {"label":"§ 75a","id":"NOR40185813","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 75a","id":"NOR40265520","since":"2025-01-01","amended_by":"BGBl. I Nr. 143/2024"} -->
 
-§ 75a. (1) Der Beamtin oder dem Beamten bzw. der oder dem Vertragsbediensteten stehen Reisekostenvergütungen und Reisezulagen in der bis zum 31. Dezember 2010 geltenden Fassung dieses Bundesgesetzes zu, wenn die Dienstreise vor dem 1. Jänner 2011 angetreten wurde.
-(2) Die § 3, § 13, § 22 Abs. 1 und § 74, jeweils in der Fassung vor Inkrafttreten des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, sind auf Dienstzuteilungen weiterhin anzuwenden, bei denen die Ankunft im Zuteilungsort vor dem 1. Jänner 2011 lag.
-(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 64/2016)
-(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 164/2015)
+§ 75a. (1) Die Verordnung der Bundesregierung über die Festsetzung der Reisezulagen für Dienstverrichtungen im Ausland, BGBl. II Nr. 434/2001, gilt mit den in Abs. 2 vorgenommenen Änderungen so lange als Bundesgesetz weiter, bis eine gemäß § 25c Abs. 1 ergangene Verordnung der Bundesregierung in Kraft tritt.
+(2) In § 1 der gemäß Abs. 1 auf Gesetzesstufe erhobenen Verordnung entfallen die für die Gebührenstufen 1, 2a und 2b vorgesehenen Spalten mit allen Ansätzen sowie die Überschrift „Gebührenstufe 3“ zu den verbleibenden zwei Spalten. Die Spaltenüberschrift „TG“ wird durch das Wort „Tagesgebühr“, die Spaltenüberschrift „NG“ durch das Wort „Nächtigungsgebühr“ ersetzt.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12103450","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
