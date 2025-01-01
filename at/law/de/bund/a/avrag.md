@@ -125,13 +125,13 @@ endet.
 § 2g. Enthält der Arbeitsvertrag oder der Dienstzettel das Entgelt als Gesamtsumme, die Grundgehalt oder -lohn und andere Entgeltbestandteile einschließt, ohne den Grundgehalt oder -lohn im Sinne des § 2 Abs. 2 Z 9 betragsmäßig anzuführen, hat dieser/diese Arbeitnehmer/in zwingend Anspruch auf den Grundgehalt oder -lohn einschließlich der branchen- und ortsüblichen Überzahlungen, der am Arbeitsort vergleichbaren Arbeitnehmer/innen von vergleichbaren Arbeitgeber/innen gebührt (Ist-Grundgehalt, Ist-Grundlohn). Der Ist-Grundgehalt oder Ist-Grundlohn ist der Berechnung der abzugeltenden Entgeltbestandteile zugrunde zu legen, soweit der Kollektivvertrag in Bezug auf die Berechnung von Entgeltbestandteilen nicht Abweichendes vorsieht, das zwingenden gesetzlichen Bestimmungen nicht entgegenstehen darf.
 
 ## § 2h
-<!-- {"label":"§ 2h","id":"NOR40232052","since":"2021-04-01","amended_by":"BGBl. I Nr. 61/2021"} -->
+<!-- {"label":"§ 2h","id":"NOR40264612","since":"2025-01-01","amended_by":"BGBl. I Nr. 110/2024"} -->
 
-**Homeoffice**
-§ 2h. (1) Arbeit im Homeoffice liegt vor, wenn eine Arbeitnehmerin oder ein Arbeitnehmer regelmäßig Arbeitsleistungen in der Wohnung erbringt.
-(2) Arbeit im Homeoffice ist zwischen der Arbeitnehmerin oder dem Arbeitnehmer und der Arbeitgeberin oder dem Arbeitgeber aus Beweisgründen schriftlich zu vereinbaren.
-(3) Die Arbeitgeberin oder der Arbeitgeber hat die für das regelmäßige Arbeiten im Homeoffice erforderlichen digitalen Arbeitsmittel bereitzustellen. Davon kann durch Vereinbarung abgewichen werden, wenn die Arbeitgeberin oder der Arbeitgeber die angemessenen und erforderlichen Kosten für die von der Arbeitnehmerin oder dem Arbeitnehmer für die Erbringung der Arbeitsleistung zur Verfügung gestellten digitalen Arbeitsmittel trägt. Die Kosten können auch pauschaliert abgegolten werden.
-(4) Die Vereinbarung nach Abs. 2 kann von einer Arbeitsvertragspartei bei Vorliegen eines wichtigen Grundes unter Einhaltung einer Frist von einem Monat zum Letzten eines Kalendermonats gelöst werden. Die Vereinbarung kann eine Befristung sowie Kündigungsregelungen beinhalten.
+**Telearbeit**
+§ 2h. (1) Telearbeit liegt vor, wenn eine Arbeitnehmerin oder ein Arbeitnehmer regelmäßig Arbeitsleistungen insbesondere unter Einsatz der dafür erforderlichen Informations- und Kommunikationstechnologie in ihrer oder seiner Wohnung oder in einer sonstigen nicht zum Unternehmen gehörenden Örtlichkeit erbringt.
+(2) Telearbeit samt Örtlichkeiten der Erbringung der Arbeitsleistung ist zwischen der Arbeitnehmerin oder dem Arbeitnehmer und der Arbeitgeberin oder dem Arbeitgeber aus Beweisgründen schriftlich zu vereinbaren.
+(3) Die Arbeitgeberin oder der Arbeitgeber hat die für die regelmäßige Telearbeit erforderlichen digitalen Arbeitsmittel bereitzustellen. Davon kann durch Vereinbarung abgewichen werden, wenn die Arbeitgeberin oder der Arbeitgeber die angemessenen und erforderlichen Kosten für die von der Arbeitnehmerin oder dem Arbeitnehmer für die Erbringung der Arbeitsleistung zur Verfügung gestellten digitalen Arbeitsmittel trägt. Die Kosten können auch pauschaliert abgegolten werden.
+(4) Die Vereinbarung nach Abs. 2 kann von einer Arbeitsvertragspartei bei Vorliegen eines wichtigen Grundes unter Einhaltung einer Frist von einem Monat zum Letzten eines Kalendermonats gekündigt werden. Die Vereinbarung kann eine Befristung sowie Kündigungsregelungen beinhalten.
 
 ## § 2i
 <!-- {"label":"§ 2i","id":"NOR40260838","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
