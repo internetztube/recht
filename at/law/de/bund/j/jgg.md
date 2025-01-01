@@ -391,11 +391,11 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 (3) Kommt es zu wesentlichen Änderungen der Umstände, die den Jugenderhebungen zugrunde liegen, so sind diese von Amts wegen zu ergänzen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40177408","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
+<!-- {"label":"§ 44","id":"NOR40267270","since":"2025-01-01","amended_by":"BGBl. I Nr. 157/2024"} -->
 
 **Unzulässigkeit einer Privat- oder Subsidiaranklage**
 § 44. (1) Privatanklagen wegen Jugendstraftaten sind unzulässig. Straftaten, die sonst nur auf Verlangen des Opfers verfolgt werden können, hat mit dessen Ermächtigung die Staatsanwaltschaft zu verfolgen, jedoch nur, wenn dies aus pädagogischen Gründen oder um berechtigter, über das Vergeltungsbedürfnis hinausgehender Interessen des Opfers willen geboten ist.
-(2) Die Rechte gemäß §§ 72, 195 und 282 Abs. 2 StPO stehen Privatbeteiligten in Verfahren wegen einer Jugendstraftat nicht zu.
+(2) Die Rechte gemäß §§ 72, 195, 197c und 282 Abs. 2 StPO stehen Privatbeteiligten in Verfahren wegen einer Jugendstraftat nicht zu.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40093038","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
