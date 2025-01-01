@@ -6429,21 +6429,21 @@ gemäß BGBl. II Nr. 238/2021 bis zum Ablauf des 30.6.2021)
 (3) Der Berechnung der Ergänzungszulage ist folgender Gehalt zugrunde zu legen:
 | Gehaltsstufe | Gehalt |
 | Euro |
-| 2 | 3 044,6 |
-| 3 | 3 291,2 |
-| 4 | 3 635,9 |
-| 5 | 3 833,0 |
-| 6 | 4 028,8 |
-| 7 | 4 225,7 |
-| 8 | 4 422,9 |
-| 9 | 4 621,2 |
-| 10 | 4 820,9 |
-| 11 | 5 018,2 |
-| 12 | 5 188,6 |
-| 13 | 5 276,9 |
-| 14 | 5 363,0 |
-| 15 (1. und 2. Jahr) | 5 448,5 |
-| 15 (ab 3. Jahr) | 5 512,7 |
+| 2 | 3 151,2 |
+| 3 | 3 406,4 |
+| 4 | 3 763,2 |
+| 5 | 3 967,2 |
+| 6 | 4 169,8 |
+| 7 | 4 373,6 |
+| 8 | 4 577,7 |
+| 9 | 4 782,9 |
+| 10 | 4 989,6 |
+| 11 | 5 193,8 |
+| 12 | 5 370,2 |
+| 13 | 5 461,6 |
+| 14 | 5 550,7 |
+| 15 (1. und 2. Jahr) | 5 639,2 |
+| 15 (ab 3. Jahr) | 5 705,6 |
 (4) Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 tritt mit 1. Jänner 1993 in Kraft.
 (5) Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 tritt mit 1. Jänner 1994 in Kraft.
 (6) Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 tritt mit 1. Jänner 1995 in Kraft.
