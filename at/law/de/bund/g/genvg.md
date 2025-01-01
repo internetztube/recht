@@ -13,12 +13,12 @@ language_status: "official"
 # Genossenschaftsverschmelzungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12032177","since":"1980-06-11"} -->
+<!-- {"label":"§ 1","id":"NOR40263717","since":"2025-01-01","amended_by":"BGBl. I Nr. 133/2024"} -->
 
 **I. ABSCHNITT**
 **Verschmelzung von Genossenschaften**
 **Wesen der Verschmelzung**
-§ 1. (1) Genossenschaften gleicher Haftungsart können unter Ausschluß der Abwicklung vereinigt (verschmolzen) werden. Die Verschmelzung kann erfolgen:
+§ 1. (1) Genossenschaften können unter Ausschluß der Abwicklung vereinigt (verschmolzen) werden. Die Verschmelzung kann erfolgen:
 - 1. durch Übertragung des Vermögens der Genossenschaft (Übertragende Genossenschaft) als Ganzes an eine andere (übernehmende) Genossenschaft (Verschmelzung durch Aufnahme);
 - 2. durch Bildung einer neuen Genossenschaft, auf die das Vermögen jeder der sich vereinigenden Genossenschaften als Ganzes übergeht (Verschmelzung durch Neubildung).
 (2) Die Verschmelzung ist auch zulässig, wenn eine übertragende Genossenschaft aufgelöst ist, die Verteilung des Vermögens unter die Genossenschafter aber noch nicht begonnen hat.
@@ -62,12 +62,12 @@ language_status: "official"
 (4) Für die Feststellung der Geschäftsanteile die der Genossenschafter bei der übertragenden Genossenschaft gehabt hat, ist die nach den Grundsätzen ordnungsgemäßer Buchführung aufgestellte Schlußbilanz maßgebend.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12035614","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 8","id":"NOR40263718","since":"2025-01-01","amended_by":"BGBl. I Nr. 133/2024"} -->
 
 § 8. (1) Der Vorstand der übernehmenden Genossenschaft hat die Genossenschafter der übertragenden Genossenschaft nach der Eintragung der Verschmelzung in das Firmenbuch des Sitzes der übertragenden Genossenschaft unverzüglich in das Register der Mitglieder der übernehmenden Genossenschaft einzutragen.
 (2) Der Vorstand der übernehmenden Genossenschaft hat jeden Genossenschafter der übertragenden Genossenschaft unverzüglich, spätestens binnen drei Monaten seit der Eintragung der Verschmelzung in das Firmenbuch des Sitzes der übertragenden Genossenschaft von der Eintragung in das Register der Mitglieder schriftlich zu benachrichtigen und ihm mitzuteilen:
 - 1. den Betrag des Geschäftsanteiles bei der übernehmenden Genossenschaft;
-- 2. bei Genossenschaften mit beschränkter Haftung den Haftungsbetrag der übernehmenden Genossenschaft;
+- 2. den Haftungsbetrag der übernehmenden Genossenschaft;
 - 3. den Betrag, mit dem der Geschäftsanteil, den der Genossenschafter bei der übertragenden Genossenschaft hatte, bei der übernehmenden Genossenschaft angerechnet wird;
 - 4. die Zahl der Geschäftsanteile, mit denen der Genossenschafter nach § 7 Abs. 2 an der übernehmenden Genossenschaft beteiligt ist;
 - 5. den Betrag der von dem Genossenschafter nach Anrechnung seines Geschäftsanteiles noch zu leistenden Einzahlung oder den Betrag, der nach § 7 Abs. 3 an den Genossenschafter auszuzahlen ist.
@@ -82,11 +82,11 @@ language_status: "official"
 (3) Die Kündigung kann nur innerhalb eines Monats seit Zugang der Mitteilung des Vorstandes (§ 8 Abs. 2), längstens aber innerhalb sechs Monaten seit Eintragung der Verschmelzung in das Firmenbuch des Sitzes der übertragenden Genossenschaft erklärt werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12032186","since":"1980-06-11"} -->
+<!-- {"label":"§ 10","id":"NOR40263719","since":"2025-01-01","amended_by":"BGBl. I Nr. 133/2024"} -->
 
 § 10. (1) Kündigt ein Genossenschafter der übertragenden Genossenschaft gemäß § 9 seine Mitgliedschaft, so gilt die Mitgliedschaft bei der übernehmenden Genossenschaft als nicht erworben. Dies ist bei der Eintragung des Ausscheidens in das Register der Mitglieder der übernehmenden Genossenschaft zu vermerken.
 (2) Mit dem kündigenden Genossenschafter hat sich die übernehmende Genossenschaft auseinanderzusetzen. Maßgebend ist die nach den Grundsätzen ordnungsgemäßer Buchführung aufgestellte Schlußbilanz der übertragenden Genossenschaft. Der kündigende Genossenschafter ist nur berechtigt seinen Geschäftsanteil zu verlangen, an den Reservefonds und an das sonst vorhandene Vermögen der übertragenden Genossenschaft hat er, wenn der Genossenschaftsvertrag nichts anderes bestimmt, keinen Anspruch. Die Ansprüche des kündigenden Genossenschafters sind binnen sechs Monaten seit der Kündigung zu befriedigen; die Auszahlung darf jedoch nicht geschehen, bevor die Gläubiger, die sich nach § 6 gemeldet haben, befriedigt oder sichergestellt sind, und nicht vor Ablauf von sechs Monaten seit der Veröffentlichung nach § 6.
-(3) Reichen die Geschäftsanteile und die in der Schlußbilanz ausgewiesenem Rücklagen zur Deckung eines in dieser Bilanz ausgewiesenen Verlustes nicht aus, so hat der kündigende Genossenschafter den anteiligen Fehlbetrag an die übernehmende Genossenschaft zu zahlen, bei der Genossenschaft mit beschränkter Haftung jedoch höchstens bis zur Höhe des Haftungsbetrages; der anteilige Fehlbetrag wird, falls der Genossenschaftsvertrag der übertragenden Genossenschaft nichts anderes bestimmt, nach der Kopfzahl der Genossenschafter der übertragenden Genossenschaft, bei der Genossenschaft mit beschränkter Haftung, falls der Genossenschaftsvertrag die Beteiligung mit mehreren Geschäftsanteilen zuläßt, nach der Zahl der Geschäftsanteile errechnet.
+(3) Reichen die Geschäftsanteile und die in der Schlussbilanz ausgewiesenen Rücklagen zur Deckung eines in dieser Bilanz ausgewiesenen Verlustes nicht aus, so hat der kündigende Genossenschafter den anteiligen Fehlbetrag an die übernehmende Genossenschaft zu zahlen, jedoch höchstens bis zur Höhe des Haftungsbetrages; der anteilige Fehlbetrag wird, falls der Genossenschaftsvertrag der übertragenden Genossenschaft nichts anderes bestimmt, nach der Kopfzahl der Genossenschafter der übertragenden Genossenschaft, falls der Genossenschaftsvertrag die Beteiligung mit mehreren Geschäftsanteilen zulässt, nach der Zahl der Geschäftsanteile errechnet.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12032187","since":"1980-06-11"} -->
