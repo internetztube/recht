@@ -167,7 +167,7 @@ schriftlich (postalisch oder E-Mail) mit.
 (10) Die Beilage 1 in der Fassung der Verordnung BGBl. II Nr. 310/2024 tritt mit 1. Jänner 2025 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40262289","since":"2024-05-30","amended_by":"BGBl. II Nr. 136/2024"} -->
+<!-- {"label":"Anl. 1","id":"NOR40266262","since":"2025-01-01","amended_by":"BGBl. II Nr. 310/2024"} -->
 
 **Beilage 1: Allgemeine Geschäftsbedingungen für den Kauf des KlimaTicket Ö**
 **AGB Geltungsbereich und Änderungen**
@@ -207,7 +207,7 @@ Bei Vorweis des Berechtigungsdokuments werden eine Begleitperson und/oder ein As
 Für alle Kundengruppen gibt es die Möglichkeit, die Ticketkategorie KlimaTicket Ö (Classic, Jugend, Senior, Spezial) Familie hinzuzufügen (siehe Anhang 3).
 **Erwerb**
 § 6 (1) Das Ticket kann online unter www.klimaticket.at oder persönlich bei den Servicestellen der zum Vertrieb des Tickets berechtigten Verkehrsverbundorganisationsgesellschaften und Verkehrsunternehmen erworben werden.
-(2) Das Ticket kann maximal einen Monat vor dem gewünschten Gültigkeitsbeginn erworben werden.
+(2) Das Ticket kann maximal zwei Monate vor dem gewünschten Gültigkeitsbeginn erworben werden.
 (3) Beim Online-Erwerb kann der gewählte Gültigkeitsbeginn des Tickets frühestens 15 Tage nach Bestellung und Abschluss des Kaufvertrags liegen.
 (4) Beim Erwerb bei einer Servicestelle kann auch ein früherer Gültigkeitsbeginn des Tickets gewählt werden.
 (5) Der Erwerb des Tickets erfolgt über ein durch den Bund und die weiteren Gesellschafter der One Mobility GmbH gemeinsam genutztes Vertriebssystem. Durch das gemeinsam genutzte Vertriebssystem erfolgt eine Datenverarbeitung in gemeinsamer Verantwortung zur Gewährleistung einer umfassenden Servicierung des Tickets bei sämtlichen Partnern.
@@ -306,7 +306,7 @@ Bei der außerordentlichen Kündigung entfällt das Kündigungsentgelt.
 **Wechsel der Ticketkategorie**
 § 19 (1) Während der Gültigkeitsdauer kann das Ticket unter der Voraussetzung, dass gleichzeitig ein Vertrag über eine höherpreisige Ticketkategorie abgeschlossen wird (z. B. Wechsel von Classic auf Classic Familie), jederzeit gebührenfrei gekündigt werden. Die Kosten der Nutzung des Basisproduktes werden in diesem Fall tagesgenau vom Gültigkeitsbeginn bis zur Kündigung berechnet und ein allfällig bereits gezahlter Betrag für die nicht in Anspruch genommene Gültigkeitsdauer per Überweisung erstattet. Die Gültigkeitsdauer des neuen Produktes beginnt mit dem Wechseltag, neu für zwölf Monate zu laufen.
 (2) Während der Gültigkeitsdauer kann ab dem siebenten Gültigkeitsmonat das Ticket unter der Voraussetzung, dass ein Vertrag über ein regionales KlimaTicket abgeschlossen wird, jederzeit gebührenfrei gekündigt werden. Bei einem Wechsel von einem regionalen KlimaTicket auf das KlimaTicket Ö ist ein neuerlicher Wechsel auf ein regionales KlimaTicket wiederum erst ab dem siebenten Gültigkeitsmonat möglich. Die Berechnung der Kosten der Nutzung des KlimaTicket Ö entspricht § 19 Abs.1.
-(3) Während der Gültigkeitsdauer kann das Ticket unter der Voraussetzung, dass gleichzeitig ein Vertrag über ein KlimaTicket Ö Bundesheer/Zivildienst abgeschlossen wird, jederzeit gebührenfrei gekündigt werden. Die Berechnung der Kosten der Nutzung des ursprünglichen Tickets entspricht § 19 Abs. 1.
+(3) Während der Gültigkeitsdauer kann das Ticket unter der Voraussetzung, dass gleichzeitig ein Vertrag über ein KlimaTicket Ö Bundesheer/Zivildienst/Freiwilligendienst abgeschlossen wird, jederzeit gebührenfrei gekündigt werden. Die Berechnung der Kosten der Nutzung des ursprünglichen Tickets entspricht § 19 Abs. 1.
 (4) Während der Gültigkeitsdauer kann das Ticket unter der Voraussetzung, dass gleichzeitig ein Vertrag über ein KlimaTicket Ö, welches der Arbeitgeber als „Jobticket“ bereitstellt, abgeschlossen wird, jederzeit gebührenfrei gekündigt werden. Die Berechnung der Kosten der Nutzung des ursprünglichen Tickets entspricht § 19 Abs. 1. Die Gültigkeitsdauer des neuen Produktes beginnt mit dem Wechseltag, neu für zwölf Monate zu laufen.
 **Vertragserneuerung**
 § 20 (1) Zwei Monate vor Ablauf der Gültigkeitsdauer wird der Inhaberin bzw. dem Inhaber des Tickets eine schriftliche Einladung per Brief oder E-Mail zur Vertragserneuerung übermittelt. Die Modalität der Vertragserneuerung richtet sich nach der vereinbarten Zahlungsart:
@@ -362,15 +362,15 @@ Anm. 3: Z 17 der Novelle BGBl. II Nr. 136/2023 lautet: „In der Beilage 1 wird 
 - • auf dem deutschen Abschnitt zwischen Salzburg Hauptbahnhof und Kufstein, bei Fahrtantritt und Fahrtziel in Österreich
 - • auf dem liechtensteinischen Abschnitt zwischen Tisis und Buchs (SG)
 **Anhang 3: Ticketpreise**
-| Ticketkategorie | Preis (inkl. 10 % USt) |
-| KlimaTicket Ö Classic | € 1.095 |
-| KlimaTicket Ö Jugend | € 821 |
-| KlimaTicket Ö Senior | € 821 |
-| KlimaTicket Ö Spezial | € 821 |
-| KlimaTicket Ö (Classic, Jugend, Senior, Spezial) Familie | € 1.205/€ 931 (Classic Familie/Jugend, Senior, Spezial Familie) |
+| Ticketkategorie | Preis (inkl. 10 % Ust) |
+| KlimaTicket Ö Classic | € 1.179,30 |
+| KlimaTicket Ö Jugend | € 884,20 |
+| KlimaTicket Ö Senior | € 884,20 |
+| KlimaTicket Ö Spezial | € 884,20 |
+| KlimaTicket Ö (Classic, Jugend, Senior, Spezial) Familie | € 1.297,80/€ 1.002,70 (Classic Familie/Jugend, Senior, Spezial Familie) |
 **Anhang 4: Entgelte**
 | Art des Entgelts | Höhe |
-| Kündigungsentgelt (ausgenommen außerordentliche Kündigung) | € 91,30/€ 68, 40/€ 100,40/€ 77,60 (= ein monatlicher Teilbetrag für Classic/Jugend, Senior, Spezial/Classic Familie/ Jugend, Senior, Spezial Familie) |
+| Kündigungsentgelt (ausgenommen außerordentliche Kündigung) | € 98,30/€ 73,70/€ 108,20/€ 83,60 (= ein monatlicher Teilbetrag für Classic/Jugend, Senior, Spezial/Classic Familie/ Jugend, Senior, Spezial Familie) |
 | Ersatzleistungsentgelt für die Ersatzausstellung bzw. Änderungsausstellung | € 10 |
 | Mahnentgelt (ab zweitem Mahnschreiben) | € 10 |
 
