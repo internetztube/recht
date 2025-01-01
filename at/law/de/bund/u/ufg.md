@@ -13,7 +13,7 @@ language_status: "official"
 # Umweltförderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40257503","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 1","id":"NOR40261218","since":"2025-01-01","amended_by":"BGBl. I Nr. 30/2024"} -->
 
 **1. Abschnitt**
 **ZIELE**
@@ -21,7 +21,7 @@ language_status: "official"
 - 1. der Schutz der Umwelt durch geordnete Abwasserentsorgung einschließlich betrieblicher Abwässer und Gewährleistung einer ausreichenden Wasserversorgung sowie durch Verbesserung des ökologischen Zustandes der Gewässer (Wasserwirtschaft),
 - 2. der Schutz der Umwelt und der menschlichen Gesundheit durch einen effizienten Einsatz von Energie und Ressourcen, durch Steigerung des Anteils von erneuerbaren Energieträgern oder biogenen Rohstoffen sowie durch andere Maßnahmen zur Reduktion von Belastungen in Form von sonstigen Treibhausgasemissionen oder umweltbelastenden Emissionen (Umweltförderung im Inland),
 - 3. der Schutz der Umwelt durch Maßnahmen im Ausland, die der Umsetzung nationaler, unionsrechtlicher oder internationaler Umwelt- und Klimaschutzziele gemäß den §§ 35 ff und dem 5a. Abschnitt dienen,
-- 4. der Schutz der Umwelt durch Sicherung und Sanierung von Altlasten (Altlastensanierung),
+- 4. der Schutz der Umwelt durch Sanierung oder Beobachtung von Altlasten (Altlastenmaßnahmen) und Maßnahmen bei Altablagerungen und Altstandorten,
 - 5. der Schutz der Umwelt durch Maßnahmen zum Schutz, Wiederherstellung und Erhalt der Biodiversität in Umsetzung der österreichischen Biodiversitäts-Strategie in Ergänzung zu den Maßnahmen der Gemeinsamen Agrarpolitik der Europäischen Union und des Waldfondsgesetzes, BGBl. I Nr. 91/2020, (Biodiversitätsfonds) und
 - 6. der Schutz der Umwelt und der menschlichen Gesundheit durch Reduktion des Ressourcenverbrauchs, durch Maßnahmen zur Vermeidung, Vorbereitung zu Wiederverwendung und Recycling, Sammlung und sonstige Verwertung von Abfällen, durch Maßnahmen zur Vermeidung des Einsatzes besorgniserregender Chemikalien sowie durch Maßnahmen zur Nachnutzung von Standorten in Ortsgebieten (Kreislaufwirtschaft und Flächenrecycling).
 
@@ -47,13 +47,13 @@ language_status: "official"
 § 4. Ein Rechtsanspruch auf Förderung besteht nicht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40257504","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 5","id":"NOR40261219","since":"2025-01-01","amended_by":"BGBl. I Nr. 30/2024"} -->
 
 **Mitteleinsatz**
 § 5. Zur Erreichung der Ziele dieses Bundesgesetzes können
 - 1. Förderungen in Form von
   - a) Finanzierungs- oder Investitionszuschüssen und
-  - b) sonstigen Zuschüssen für laufende Kosten im Rahmen der Umweltförderung im Inland gemäß § 24 Abs. 1 Z 8, für laufende Altlastensanierungs- oder sicherungsmaßnahmen gemäß § 30 Z 1 und 3, für Maßnahmen im Rahmen des Biodiversitätsfonds sowie für Maßnahmen im Bereich der Kreislaufwirtschaft
+  - b) sonstigen Zuschüssen für laufende Kosten im Rahmen der Umweltförderung im Inland gemäß § 24 Abs. 1 Z 8, für laufende Altlastenmaßnahmen und Maßnahmen bei Altablagerungen und Altstandorten gemäß § 30 Z 1, für Sofortmaßnahmen gemäß § 30 Z 3, für Maßnahmen im Rahmen des Biodiversitätsfonds sowie für Maßnahmen im Bereich der Kreislaufwirtschaft
 gewährt,
 - 2. Haftungen für Energie-Contracting-Projekte gemäß § 6 Abs. 4 eingegangen sowie
 - 3. Ansprüche auf Emissionsreduktionseinheiten gemäß §§ 35 bis 47 angekauft
@@ -491,60 +491,57 @@ nicht übersteigen.
 - 5. je einem Vertreter der im Hauptausschuß des Nationalrates vertretenen parlamentarischen Klubs.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40257511","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 29","id":"NOR40261220","since":"2025-01-01","amended_by":"BGBl. I Nr. 30/2024"} -->
 
 **4. Abschnitt**
 **ALTLASTENSANIERUNG**
 **Ziele der Altlastensanierung**
 § 29. Förderungsziele der Altlastensanierung sind
-- 1. Sanierung von Altlasten mit dem größtmöglichen ökologischen Nutzen unter gesamtwirtschaftlich vertretbarem Kostenaufwand;
-- 2. Sicherung von Altlasten, wenn diese unter Bedachtnahme auf die Gefährdung vertretbar ist und eine Sanierung derzeit nicht oder nur mit unverhältnismäßig hohem Aufwand durchführbar ist;
-- 3. Entwicklung und Anwendung fortschrittlicher Technologien, die sowohl die entstehenden Emissionen als auch die am Altlaststandort verbleibenden Restkontaminationen minimieren.
+- 1. Dekontamination von Altlasten mit dem größtmöglichen ökologischen Nutzen unter gesamtwirtschaftlich vertretbarem Kostenaufwand;
+- 2. Sicherung von Altlasten, wenn diese unter Bedachtnahme auf das Risiko für Mensch oder Umwelt vertretbar ist und eine Dekontamination derzeit nicht oder nur mit unverhältnismäßig hohem Aufwand durchführbar ist;
+- 3. Beobachtung von Altlasten, wenn diese unter Bedachtnahme auf das Risiko für Mensch oder Umwelt vertretbar ist;
+- 4. Untersuchungen von Altstandorten und Altablagerungen, die eine Beurteilung ermöglichen, ob eine Altlast vorliegt;
+- 5. die dauerhafte Verbesserung des Umweltzustandes bei Altlablagerungen und Altstandorten, die nach einer Beurteilung nicht als Altlast ausgewiesen wurden, und dadurch Minimierung oder Beseitigung von etwaigen kontaminationsbedingten Nutzungseinschränkungen;
+- 6. Entwicklung und Anwendung fortschrittlicher Technologien, die sowohl die entstehenden Emissionen als auch die verbleibenden Restkontaminationen minimieren.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40242584","since":"2022-03-19","amended_by":"BGBl. I Nr. 26/2022"} -->
+<!-- {"label":"§ 30","id":"NOR40261221","since":"2025-01-01","amended_by":"BGBl. I Nr. 30/2024"} -->
 
 **Gegenstand der Förderung im Rahmen der Altlastensanierung**
 § 30. Im Rahmen der Altlastensanierung können gefördert werden
-- 1. Maßnahmen, die unmittelbar mit der Sanierung oder Sicherung einer Altlast zusammenhängen und zumindest dem Stand der Technik entsprechen;
+- 1. Altlastenmaßnahmen sowie Maßnahmen bei Altablagerungen und Altstandorten, die nach einer Beurteilung nicht als Altlast ausgewiesen wurden;
 - 2. Maßnahmen zur Errichtung, Erweiterung oder Verbesserung von Abfallbehandlungsanlagen, soweit diese zur Sanierung von Altlasten erforderlich sind und zumindest dem Stand der Technik entsprechen;
-- 3. Sofortmaßnahmen, die dringend erforderlich sind, um von Altlasten ausgehende Gefahren für das Leben oder die Gesundheit von Menschen abzuwehren, soweit diese Maßnahmen nicht zeitgerecht dem diese Gefahren Verursachenden aufgetragen oder von diesem insbesondere aus wirtschaftlichen Gründen nicht zeitgerecht durchgeführt werden können;
-- 4. Studien, Projekte, und deren Publikation, die im Zusammenhang mit der Altlastsanierung oder Altlastensicherung notwendig sind, einschließlich solcher zur Entwicklung von Sicherungs- und Sanierungstechnologien.
+- 3. Sofortmaßnahmen, die dringend erforderlich sind, um von Altlasten ausgehende Risiken für das Leben oder die Gesundheit von Menschen abzuwehren, soweit diese Maßnahmen nicht zeitgerecht dem diese Risiken Verursachenden aufgetragen oder von diesem insbesondere aus wirtschaftlichen Gründen nicht zeitgerecht durchgeführt werden können;
+- 4. Studien, Projekte, und deren Publikation, die im Zusammenhang mit Altlastenmaßnahmen notwendig sind, einschließlich solcher zur Entwicklung von Erkundungs- und Sanierungstechnologien;
+- 5. Untersuchungen von Altstandorten und Altablagerungen, die eine Beurteilung ermöglichen, ob eine Altlast vorliegt.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40242585","since":"2022-03-19","amended_by":"BGBl. I Nr. 26/2022"} -->
+<!-- {"label":"§ 31","id":"NOR40261222","since":"2025-01-01","amended_by":"BGBl. I Nr. 30/2024"} -->
 
 **Besondere Förderungsvoraussetzungen**
 § 31. Eine Förderung setzt voraus, daß
-- 1. die zu sichernde oder zu sanierende Altlast vor dem 1. Juli 1989 durch Ablagerungen oder durch das Betreiben von Anlagen entstanden ist;
+(Anm.: Z 1 aufgehoben durch Art. 2 Z 8, BGBl. I Nr. 30/2024)
 - 2. Maßnahmen erst nach Einbringung des Ansuchens durchgeführt werden. Dies gilt nicht für Vorleistungen und Sofortmaßnahmen zur unmittelbaren Gefahrenabwehr;
-- 3. Variantenuntersuchungen, Konzepte, Gutachten, generelle Projekte und Detailprojekte von hiezu befugten Personen erstellt wurden;
+- 3. Variantenuntersuchungen, Konzepte, Untersuchungen, Gutachten, generelle Projekte und Detailprojekte von hiezu befugten Personen erstellt wurden;
 - 4. bei der Förderung der Altlastensanierung auf die Prioritätenklassifizierung Bedacht genommen wird;
 - 5. bei der Förderung der Altlastensanierung das Verursacherprinzip berücksichtigt wird.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40043865","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 32","id":"NOR40261223","since":"2025-01-01","amended_by":"BGBl. I Nr. 30/2024"} -->
 
 **Förderungswerber**
-§ 32. Ein Ansuchen auf Förderung kann gestellt werden von
-- 1. einer Gemeinde oder einem Gemeindeverband;
-- 2. einem Abfallverband;
-- 3. einem Land;
-- 4. dem Eigentümer oder Verfügungsberechtigten
-einer Liegenschaft, auf der sich eine Altlast befindet;
-- 6. dem Verpflichteten gemäß §§ 79, 83 Gewerbeordnung GewO, BGBl. Nr. 194/1994, in der geltenden Fassung, §§ 21a, 31 und 138 Wasserrechtsgesetz 1959 WRG 1959, BGBl. Nr. 215/1959, in der geltenden Fassung oder § 32 Abfallwirtschaftsgesetz AWG, BGBl. Nr. 325/1990, in der geltenden Fassung;
-- 7. Institutionen oder Personen, die zur Durchführung von Studien, Projekten und deren Publikation, die im Zusammenhang mit der Altlastensanierung oder Altlastensicherung notwendig sind, einschließlich solcher zur Entwicklung von Sicherungs- und Sanierungstechnologien, befähigt sind.
+§ 32. Ansuchen im Bereich der Altlastensanierungsförderung können von natürlichen oder juristischen Personen gestellt werden, die Maßnahmen, Studien, Projekte oder Untersuchungen gemäß § 30 durchführen und im Fall des § 30 Z 4 über die entsprechende Befähigung verfügen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12136503","since":"1993-04-01"} -->
+<!-- {"label":"§ 33","id":"NOR40261224","since":"2025-01-01","amended_by":"BGBl. I Nr. 30/2024"} -->
 
 **Kostenersatz**
-§ 33. Die zur Durchführung von Sofortmaßnahmen erforderlichen Kosten sind dem Bund von dem vom Förderungswerber verschiedenen Dritten zu ersetzen. § 18 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989 in der jeweils geltenden Fassung, ist sinngemäß anzuwenden.
+§ 33. Die zur Durchführung von Sofortmaßnahmen erforderlichen Kosten sind dem Bund von dem vom Förderungswerber verschiedenen Dritten zu ersetzen.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"NOR40028837","since":"2002-03-27","amended_by":"BGBl. I Nr. 47/2002"} -->
+<!-- {"label":"§ 33a","id":"NOR40261225","since":"2025-01-01","amended_by":"BGBl. I Nr. 30/2024"} -->
 
-§ 33a. Bei Forschungsvorhaben, die den Zwecken der Altlastensanierung und sicherung dienen, sind §§ 10 bis 13 des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981 in der jeweils geltenden Fassung, anzuwenden.
+§ 33a. Bei Forschungsvorhaben im Zusammenhang mit Altlastenmaßnahmen und Maßnahmen bei Altablagerungen und Altstandorten sind §§ 10 bis 13 des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981 in der jeweils geltenden Fassung, anzuwenden.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40257512","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
