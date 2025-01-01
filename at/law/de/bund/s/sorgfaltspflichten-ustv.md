@@ -26,13 +26,13 @@ language_status: "official"
 - 1. Unternehmer, die über eine elektronische Schnittstelle potentielle Kunden in den Webshop oder auf die Website des Leistungserbringers leiten, wenn die Höhe des Entgelts, das sie dafür vom Leistungserbringer erhalten zumindest teilweise vom Zustandekommen und der Höhe des Umsatzes des Leistungserbringers abhängt und diese Umsätze der Leistungserbringer insgesamt 1.000.000 Euro im Kalenderjahr übersteigen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40219058","since":"2019-11-01"} -->
+<!-- {"label":"§ 3","id":"NOR40267485","since":"2025-01-01","amended_by":"BGBl. II Nr. 402/2024"} -->
 
 **Ausreichende Sorgfalt**
 § 3. Folgende Unternehmer können nicht mit ausreichender Sorgfalt gemäß § 27 Abs. 1 UStG 1994 davon ausgehen, dass der Steuerpflichtige seinen abgabenrechtlichen Pflichten nachkommt:
 - 1. Unternehmer gemäß § 27 Abs. 1 Z 1 UStG 1994, bei denen der Gesamtwert der Umsätze, für die eine Aufzeichnungspflicht besteht und der Umsätze nach § 3 Abs. 3a UStG 1994 insgesamt 1.000.000 Euro im Kalenderjahr übersteigt:
   - a) wenn der Unternehmer seinen Aufzeichnungsverpflichtungen nach § 18 Abs. 11 UStG 1994 nicht nachkommt oder die Aufzeichnungen nicht rechtzeitig gemäß § 18 Abs. 12 UStG 1994 dem zuständigen Finanzamt zur Verfügung stellt;
-  - b) wenn eine Person sonstige Leistungen im Inland erbringt, für die der Unternehmer eine Aufzeichnungspflicht gemäß § 18 Abs. 11 UStG 1994 hat, der Gesamtbetrag der Entgelte für diese sonstigen Leistungen 35.000 Euro im Kalenderjahr übersteigt und diese Person dem Unternehmer
+  - b) wenn eine Person sonstige Leistungen im Inland erbringt, für die der Unternehmer eine Aufzeichnungspflicht gemäß § 18 Abs. 11 UStG 1994 hat, der Gesamtbetrag der Entgelte für diese sonstigen Leistungen 55.000 Euro im Kalenderjahr übersteigt und diese Person dem Unternehmer
     - – weder eine inländische Umsatzsteuer-Identifikationsnummer mitgeteilt hat,
     - – noch Informationen über den Mitgliedstaat, in dem die Sonderregelung gemäß Art. 369a bis 369k der Richtlinie 2006/112/EG in Anspruch genommen wird samt Umsatzsteuer-Identifikationsnummer aus diesem Mitgliedstaat, mitgeteilt hat,
     - – noch andere Nachweise erbringt, dass er seinen steuerlichen Verpflichtungen nachkommt.
@@ -44,7 +44,7 @@ language_status: "official"
     - – weder eine inländische Umsatzsteuer-Identifikationsnummer mitgeteilt hat,
     - – noch Informationen über den Mitgliedstaat, in dem die Sonderregelung gemäß Art. 369a bis 369k oder Art. 369l bis 369x der Richtlinie 2006/112/EG in Anspruch genommen wird samt Umsatzsteuer-Identifikationsnummer oder Identifikationsnummer gemäß Art. 369q der Richtlinie 2006/112/EG aus diesem Mitgliedstaat, mitgeteilt hat,
     - – noch andere Nachweise erbringt, dass er seinen steuerlichen Verpflichtungen nachkommt.
-Dies gilt sinngemäß für sonstige Leistungen, wobei der maßgebliche Gesamtbetrag 35.000 Euro im Kalenderjahr ist.
+Dies gilt sinngemäß für sonstige Leistungen, wobei der maßgebliche Gesamtbetrag 55.000 Euro im Kalenderjahr ist.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40219059","since":"2019-11-01"} -->
