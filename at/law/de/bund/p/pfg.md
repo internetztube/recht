@@ -136,10 +136,11 @@ Multiprofessionelle Teams können eingesetzt werden.
 (3) Ab dem Berichtsjahr 2018 haben die Länder jährlich in dem gemäß Art. 12 der Vereinbarung zwischen dem Bund und den Ländern gemäß Art. 15a BVG über gemeinsame Maßnahmen des Bundes und der Länder für pflegebedürftige Personen zu erstellenden Jahresbericht des Arbeitskreises für Pflegevorsorge über die Ergebnisse der in Abs. 2 genannten Planungen, erstmalig im Österreichischen Pflegevorsorgebericht 2018, entsprechend den Vorgaben der Anlage 2 zu berichten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40259086","since":"2024-01-01","amended_by":"BGBl. I Nr. 170/2023"} -->
+<!-- {"label":"§ 5","id":"NOR40259093","since":"2025-01-01","amended_by":"BGBl. I Nr. 170/2023"} -->
 
 **Pflegedienstleistungsdatenbank und -statistiken**
 § 5. (1) Die Bundesanstalt Statistik Österreich hat im Auftrag des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz eine Pflegedienstleistungsdatenbank zum Zweck der Erstellung von Pflegedienstleistungsstatistiken und von weiterführenden statistischen Auswertungen einzurichten und ab 1. Juli 2012 zu führen. Die Erstellung der Pflegedienstleistungsstatistiken erfolgt durch die Bundesanstalt Statistik Österreich nach den Bestimmungen des Bundesstatistikgesetzes 2000, BGBl. I Nr. 163/1999. Die Pflegedienstleistungsstatistiken sind in Form von Vergleichsstatistiken den jährlichen Abrechnungen gemäß § 7 zu Grunde zu legen.
+(1a) Integrierender Bestandteil der Pflegedienstleistungsdatenbank sind ab dem Jahr 2025 eine Pflegeausbildungsdatenbank sowie eine Entgelterhöhungsstatistik.
 (2) Die Länder haben die ihr Bundesland betreffenden und für die Erstellung der Pflegedienstleistungsstatistiken erforderlichen Daten des Landes, der Gemeinden, ausgegliederter Rechtsträger und sonstiger Institutionen und Unternehmen sowie Vereine, die Pflegedienstleistungen erbringen (Leistungserbringer), jährlich bis spätestens 30. September des Folgejahres der Pflegedienstleistungsdatenbank über eine von der Bundesanstalt Statistik Österreich hiefür eingerichtete Online-Applikation auf elektronischem Wege unentgeltlich zu übermitteln.
 (3) Die Länder haben für jeden einzelnen Leistungserbringer aufgeschlüsselt nach den in § 3 Abs. 1 festgelegten Pflegedienstleistungsangeboten Daten, die die folgenden Sachverhalte betreffen, zu übermitteln:
 - 1. Anzahl der betreuten Personen
