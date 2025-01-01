@@ -1702,12 +1702,6 @@ Prüfungsprotokolle sind unter Beachtung der Zugriffsbeschränkungen und Datensi
 Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen und Datensicherheitsmaßnahmen gemäß § 77 Abs. 3 drei Jahre ab dem Jahr, in dem das Protokoll geführt oder die Aufzeichnung stattgefunden hat, aufzubewahren. Protokolle über Beschlüsse mit Wirksamkeit für die Zukunft sind drei Jahre über das Enden der Wirksamkeit des Beschlusses aufzubewahren.
 (4) § 77 Abs. 3, 5 und 6 ist auf Prüfungsprotokolle gemäß Abs. 2 sowie auf Besprechungsprotokolle und Aufzeichnungen gemäß Abs. 3 anzuwenden.
 
-## § 77b
-<!-- {"label":"§ 77b","id":"NOR40250438","since":"2022-12-31"} -->
-
-**Verarbeitung von Informationen zur Sommerschule**
-§ 77b. Die Schulleitung und die Lehrperson, Lehramtsstudierende sowie die Schulbehörden sind berechtigt, personenbezogene Daten von zum Förderunterricht gemäß § 8 lit. g sublit. dd des Schulorganisationsgesetzes (Sommerschule) angemeldeten Schülerinnen und Schülern zu verarbeiten, wenn diese für die Organisation oder Durchführung des Unterrichts notwendig sind. Diese Daten der jeweiligen Schülerin oder des jeweiligen Schülers dürfen ausschließlich den Namen der Person, Informationen zur besuchten Schule (insbesondere die Schulkennzahl), zum Wohnort, zur Anreise zur Sommerschule und zu den schulischen Leistungen umfassen. Zum Zweck des Austausches der Daten über die Teilnahme an der Sommerschule zwischen der Schulbehörde, der Sommerschule und der Schule, an der gemäß § 12 Abs. 10 die Anmeldung zur Sommerschule erfolgte, sind Daten aus den Evidenzen der Schülerinnen und Schüler an das von der Bundesrechenzentrum GmbH (BRZ GmbH) zu führende zentrale IT-System zu übermitteln. Gespeicherte Daten sind spätestens bis zum 31. Dezember jeden Jahres zu löschen.
-
 ## § 78
 <!-- {"label":"§ 78","id":"NOR40196970","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
