@@ -23,10 +23,10 @@ language_status: "official"
 (3) Die §§ 10 und 11, der 7. Abschnitt sowie die §§ 89 bis 91 dieses Bundesgesetzes sind auf die Beschäftigung von Bediensteten in im Ausland gelegenen Dienststellen des Bundes nicht anzuwenden. Der Dienstgeber hat durch geeignete Maßnahmen dafür Sorge zu tragen, daß unter Berücksichtigung des mit diesen Bestimmungen verbundenen Schutzzweckes dennoch eine größtmögliche Sicherheit und ein größtmöglicher Gesundheitsschutz der an diesen Dienststellen verwendeten Bediensteten gewährleistet ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40168609","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40265299","since":"2025-01-01","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Begriffsbestimmungen**
-§ 2. (1) Bedienstete im Sinne dieses Bundesgesetzes sind alle Personen, die in einem öffentlich-rechtlichen oder privatrechtlichen Dienstverhältnis oder in einem in § 12 Abs. 2 Z 4 lit. a bis f des Gehaltsgesetzes 1956, BGBl. Nr. 54, in der am 1. Jänner 2015 geltenden Fassung angeführten Ausbildungsverhältnis zum Bund stehen, sowie Lehrlinge des Bundes.
+§ 2. (1) Bedienstete im Sinne dieses Bundesgesetzes sind alle Personen, die in einem öffentlich-rechtlichen oder privatrechtlichen Dienstverhältnis oder in einem in § 12 Abs. 2 Z 4 lit. a bis f des Gehaltsgesetzes 1956 – GehG, BGBl. Nr. 54/1956, in der am 1. Jänner 2015 geltenden Fassung angeführten Ausbildungsverhältnis zum Bund stehen, sowie Lehrlinge des Bundes.
 (2) Dienstgeber ist der Bund, wobei die Wahrnehmung der dem Dienstgeber in diesem Bundesgesetz übertragenen Aufgaben im Rahmen ihrer Befugnisse und ihres Wirkungsbereiches den Dienststellenleitern, den für die Aufgaben des staatlichen Hochbaues in den Dienststellen zuständigen Gebäudeverwaltern und im übrigen den zuständigen Vertretern der nach den organisationsrechtlichen Vorschriften des Bundes für Maßnahmen nach diesem Bundesgesetz in Betracht kommenden Dienststellen obliegt.
 (3) Dienststellen im Sinne dieses Bundesgesetzes sind die Behörden, Ämter und anderen Verwaltungsstellen sowie die Anstalten des Bundes, die nach ihrem organisatorischen Aufbau eine verwaltungs- oder betriebstechnische Einheit darstellen.
 (4) Betriebe des Bundes im Sinne des § 1 Abs. 1 sind jene Dienststellen des Bundes, die
@@ -336,14 +336,14 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 (3) Verkehrswege und sonstige Stellen oder Einrichtungen im Freien, die von den Bediensteten im Rahmen ihrer Tätigkeit benutzt oder betreten werden müssen, sind so zu gestalten und zu erhalten, daß sie je nach ihrem Bestimmungszweck sicher begangen oder befahren werden können und daß in der Nähe beschäftigte Bedienstete nicht gefährdet werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40089106","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 25","id":"NOR40265300","since":"2025-01-01","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Brandschutz und Explosionsschutz**
 § 25. (1) Der Dienstgeber hat geeignete Vorkehrungen zu treffen, um das Entstehen eines Brandes und im Falle eines Brandes eine Gefährdung des Lebens und der Gesundheit der Bediensteten zu vermeiden.
 (2) Der Dienstgeber hat geeignete Maßnahmen zu treffen, die zur Brandbekämpfung und Evakuierung der Bediensteten erforderlich sind.
 (3) Es müssen ausreichende und geeignete Feuerlöscheinrichtungen und erforderlichenfalls Brandmelder und Alarmanlagen vorhanden sein. Die Feuerlöscheinrichtungen müssen gut sichtbar und dauerhaft gekennzeichnet sein.
 (4) Der Dienstgeber hat Personen zu bestellen, die für die Brandbekämpfung und Evakuierung der Bediensteten zuständig sind. Eine ausreichende Anzahl von Bediensteten muß mit der Handhabung der Feuerlöscheinrichtungen vertraut sein.
-(5) Wenn es wegen der besonderen Verhältnisse für einen wirksamen Schutz der Bediensteten erforderlich ist, hat der Leiter der Zentralstelle die Aufstellung einer besonders ausgebildeten und entsprechend ausgerüsteten Brandschutzgruppe vorzuschreiben.
+(Anm.: Abs. 5 aufgehoben durch Art. 13 Z 2, BGBl. I Nr. 143/2024)
 (6) Der Dienstgeber hat geeignete Vorkehrungen zu treffen, um Explosionen zu verhindern und die Folgen einer Explosion zu begrenzen.
 (7) Arbeitsstätten müssen erforderlichenfalls mit Blitzschutzanlagen versehen sein.
 (8) Bei Vorkehrungen und Maßnahmen gemäß den Abs. 1 bis 7 sind die Art der Arbeitsvorgänge und Arbeitsverfahren, die Art und Menge der vorhandenen Arbeitsstoffe, die vorhandenen Einrichtungen und Arbeitsmittel, die Lage, Abmessungen und Nutzung der Arbeitsstätte sowie die höchstmögliche Anzahl der anwesenden Personen zu berücksichtigen.
@@ -417,12 +417,12 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 (5) Einrichtungen nach den Abs. 1 und 2 sind gegebenenfalls behindertengerecht zu gestalten, soweit die Art und Zweckbestimmung der Einrichtung dem nicht entgegenstehen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12117066","since":"1999-06-01"} -->
+<!-- {"label":"§ 32","id":"NOR40265301","since":"2025-01-01","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Verordnungen über Arbeitsstätten**
 § 32. Die Bundesregierung hat in Durchführung des 2. Abschnittes durch Verordnung näher zu regeln:
 - 1. die behindertengerechte Gestaltung von Arbeitsstätten in Gebäuden,
-- 2. die Bestellung von für Brandbekämpfung und Evakuierung zuständigen Personen sowie die Brandschutzgruppe und
+- 2. die Bestellung von für Brandbekämpfung und Evakuierung zuständigen Personen und
 - 3. die Bereitschaftsräume.
 
 ## § 33
