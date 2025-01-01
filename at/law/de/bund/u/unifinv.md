@@ -19,24 +19,23 @@ language_status: "official"
 § 1. Diese Verordnung gilt für die Universitäten gemäß § 6 Abs. 1 Universitätsgesetz 2002 – UG, BGBl. I Nr. 120/2002, und regelt die bei der Aufteilung der Budgetsäulen für die universitären Leistungsbereiche Lehre, Forschung bzw. Entwicklung und Erschließung der Künste sowie Infrastruktur und strategische Entwicklung gemäß § 12 Abs. 2 UG auf die Universitäten anzuwendenden Indikatoren und Fächergewichtungen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40237985","since":"2022-01-01","amended_by":"BGBl. II Nr. 397/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40264886","since":"2025-01-01","amended_by":"BGBl. II Nr. 231/2024"} -->
 
 **Aufteilung der Budgetsäulen auf die Teilbeträge**
 § 2. (1) Für die Aufteilung der Budgetsäulen für die universitären Leistungsbereiche Lehre, Forschung bzw. Entwicklung und Erschließung der Künste gemäß § 12 Abs. 2 UG auf die Teilbeträge gemäß § 12a Abs. 2 UG werden folgende Indikatoren gemäß § 12 Abs. 4 UG festgelegt:
 - 1. Budgetsäule Lehre: Diese wird
   - a) mit einem Anteil von 94 vH über den Basisindikator 1 „Ordentliche Bachelor-, Master- und Diplomstudien, die mit mindestens 16 ECTS-Anrechnungspunkten oder 8 positiv beurteilten Semesterstunden pro Studienjahr prüfungsaktiv betrieben werden“,
   - b) mit einem Anteil von 3 vH über den Wettbewerbsindikator 1a „Anzahl der Studienabschlüsse in ordentlichen Bachelor-, Master- und Diplomstudien pro Studienjahr mit Gewichtung nach Fächergruppen“ und
-  - c) mit einem Anteil von 3 vH über den Wettbewerbsindikator 1b „Anzahl der mit mindestens 40 ECTS-Anrechnungspunkten oder 20 Semesterstunden prüfungsaktiv betriebenen ordentlichen Bachelor-, Master- und Diplomstudien pro Studienjahr mit Gewichtung nach Fächergruppen“
-verteilt.
+  - c) mit einem Anteil von 3 vH über den Wettbewerbsindikator 1b „Anzahl der mit mindestens 40 ECTS-Anrechnungspunkten oder 20 Semesterstunden prüfungsaktiv betriebenen ordentlichen Bachelor-, Master- und Diplomstudien pro Studienjahr mit Gewichtung nach Fächergruppen“ verteilt.
 Zur Sicherstellung der Umsetzung von Qualitätsmaßnahmen in der Lehre kann eine Universität die Beträge gemäß lit. b und c erst dann in voller Höhe in Anspruch nehmen, wenn sie mindestens fünf der folgenden qualitätssichernden Maßnahmen in der Lehre nachweist:
-– Beurteilung der Lehre durch Studierende als Teil des Qualitätskreislaufs, unter Berücksichtigung der Pflichtlehrveranstaltungen längstens alle vier Semester;
-– Monitoring von Absolventinnen und Absolventen (zB Karriereverläufe, Erstellung von Beschäftigungsstatistiken etc.);
-– Befragung von Absolventinnen und Absolventen zur Zufriedenheit mit ihrem Studium;
-– kontinuierliches Monitoring der Studierbarkeit in allen Studiengängen zumindest stichprobenweise (zB unter Nutzung von Studienerfolgsstatistiken etc.);
-– Externe Evaluierung der Studierbarkeit und universitätsübergreifender Austausch zu den Ergebnissen;
-– Sicherung der Prozessqualität in der Curriculumserstellung;
-– Erfassung des Prüfungswesens durch das interne Qualitätssicherungssystem und Reflexion der Prüfungskultur (ua. stichprobenweise zur Notengebung).
-Wenn die Universität mindestens drei dieser Maßnahmen nachweist, erhält sie 50 vH der ihr aus dem entsprechenden Betrag zustehenden Mittel. Nähere Bestimmungen über die Umsetzung der qualitätssichernden Maßnahmen in der Lehre sowie deren Nachweis sind in die Leistungsvereinbarung aufzunehmen.
+– Beurteilung der Lehre durch Studierende, Weiterentwicklung der Evaluierungs- bzw. Feedbackmethode(n) in der Lehre und Umsetzung von daraus gezogenen Ableitungen;
+– Implementierung von Grundsätzen und Richtlinien für Integrität im wissenschaftlichen und künstlerischen Studien-, Lehr- und Forschungsbetrieb und Dissemination (z. B. curriculare Schwerpunktsetzungen im Studienverlauf, Schulungsangebote für das wissenschaftliche und künstlerische Personal);
+– Monitoring des ersten Studienjahrs, insbesondere hinsichtlich der Prüfungsaktivität;
+– Monitoring und Evaluierung der Studierbarkeit in allen Studien als Bestandteil des Qualitätsmanagements, einschließlich Behandlung im Quality Audit; gegebenenfalls ergänzt durch Erkenntnisse aus Absolventinnen- bzw. Absolventenbefragungen und -trackings;
+– Strategieentwicklung und Maßnahmensetzung im Bereich der Hochschuldidaktik (Wissenschaftsdidaktik) zur kontinuierlichen und qualitätsgeleiteten Personalentwicklung der Lehrenden und des Nachwuchses in der Lehre;
+– Sicherung der Prozessqualität in der Curriculumserstellung einschließlich Etablierung von Instrumenten und Verfahren zur Evaluierung einer angemessenen Verteilung der ECTS-Anrechnungspunkte in den Curricula;
+– Erfassung des Prüfungswesens durch das interne Qualitätssicherungssystem und Reflexion der Prüfungskultur (u. a. stichprobenweise zur Notengebung).
+Wenn die Universität mindestens vier dieser Maßnahmen nachweist, erhält sie 50 vH der ihr aus dem entsprechenden Betrag zustehenden Mittel. Nähere Bestimmungen über die Umsetzung der qualitätssichernden Maßnahmen in der Lehre sowie deren Nachweis sind in die Leistungsvereinbarung aufzunehmen.
 - 2. Budgetsäule Forschung bzw. Entwicklung und Erschließung der Künste: Diese wird
   - a) mit einem Anteil von 89 vH über den Basisindikator 2 „Personal in ausgewählten Verwendungen nach Fächergruppen in Vollzeitäquivalenten pro Kalenderjahr“,
   - b) mit einem Anteil von 9,85 vH für die Universitäten gemäß § 6 Abs. 1 Z 1 bis 15 („wissenschaftliche Universitäten“) über den Wettbewerbsindikator 2a „Erlöse aus FE-Projekten/Projekten der Entwicklung und Erschließung der Künste in Euro pro Kalenderjahr“,
@@ -47,7 +46,7 @@ verteilt.
 (2) Die Aufteilung der Budgetsäule Infrastruktur und strategische Entwicklung gemäß § 12a Abs. 2 Z 3 UG auf die Universitäten erfolgt gemäß § 12 Abs. 4 Z 3 UG nach Maßgabe des sachlich gerechtfertigten Bedarfs.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40264887","since":"2024-08-29","amended_by":"BGBl. II Nr. 231/2024"} -->
+<!-- {"label":"§ 3","id":"NOR40264890","since":"2025-01-01","amended_by":"BGBl. II Nr. 231/2024"} -->
 
 **Definition, Datengrundlage, Gewichtung der Basisindikatoren 1 und 2 und Berechnung der Finanzierungssätze**
 § 3. (1) Für die Festlegung des Basisindikators 1 „Ordentliche Bachelor-, Master- und Diplomstudien, die mit mindestens 16 ECTS-Anrechnungspunkten oder 8 positiv beurteilten Semesterstunden pro Studienjahr prüfungsaktiv betrieben werden“ wird der Datensatz gemäß Z 2.1 (Datensatz zur Prüfungsaktivität) der Anlage 4 der Universitäts- und Hochschulstatistik- und Bildungsdokumentationsverordnung – UHSBV, BGBl. II Nr. 216/2019, mit der Maßgabe herangezogen, dass nur jene Studien berücksichtigt werden, in denen im betreffenden Studienjahr im betreffenden Studium mindestens 16 ECTS-Anrechnungspunkte oder positiv beurteilte Studienleistungen im Umfang von wenigstens 8 Semesterstunden erbracht wurden. Prüfungsaktivitäten im Rahmen freiwilliger Mitbelegung (§ 59 Abs. 1 Z 3 UG und § 63 Abs. 9 UG) werden jenem Studium zugeordnet, zu welchem mitbelegt wurde. Bei gemeinsam zwischen Universitäten eingerichteten Studien, bei einem Lehramtsstudium, dessen beide Unterrichtsfächer bzw. dessen Unterrichtsfach und die gewählte Spezialisierung an verschiedenen Universitäten absolviert werden, sowie bei gemeinsam mit Pädagogischen Hochschulen eingerichteten Lehramtsstudien, die in Summe prüfungsaktiv sind, erfolgt die Zuordnung zu jeder der beteiligten Universitäten anteilig auf Basis der tatsächlich erworbenen ECTS-Anrechnungspunkte oder der positiv beurteilten Studienleistungen.
@@ -119,10 +118,10 @@ Nicht zugeordnete individuelle Studien werden mit dem Faktor 1 gewichtet.
 (4) Für die Berechnung der Wettbewerbsindikatoren 1a und 1b werden die Indikatorenwerte jenes Studienjahres herangezogen, das dem Zuweisungsjahr vorangeht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40237986","since":"2022-01-01","amended_by":"BGBl. II Nr. 397/2021"} -->
+<!-- {"label":"§ 5","id":"NOR40264888","since":"2025-01-01","amended_by":"BGBl. II Nr. 231/2024"} -->
 
 **Definition, Datengrundlage, Gewichtung und Berechnung der Wettbewerbsindikatoren 2a und 2b**
-§ 5. (1) Für die Berechnung des Wettbewerbsindikators 2a „Erlöse aus FE-Projekten/Projekten der Entwicklung und Erschließung der Künste in Euro pro Kalenderjahr“ wird die Kennzahl 1.C.1 „Erlöse aus FE-Projekten/Projekten der Entwicklung und Erschließung der Künste in Euro“ gemäß der WBV 2016 mit der Maßgabe herangezogen, dass ausschließlich Erlöse berücksichtigt werden, die von der EU, vom FWF, der FFG und vom Jubiläumsfonds der ÖNB lukriert werden, wobei Erlöse, die von der EU lukriert werden, mit dem Faktor 2 und Erlöse, die vom FWF lukriert werden, mit dem Faktor 3 gewichtet werden.
+§ 5. (1) Für die Berechnung des Wettbewerbsindikators 2a „Erlöse aus FE-Projekten/Projekten der Entwicklung und Erschließung der Künste in Euro pro Kalenderjahr“ wird die Kennzahl 1.C.1 „Erlöse aus FE-Projekten/Projekten der Entwicklung und Erschließung der Künste in Euro“ gemäß der WBV 2016 mit der Maßgabe herangezogen, dass ausschließlich Erlöse berücksichtigt werden, die von der EU, vom Fonds zur Förderung der wissenschaftlichen Forschung (FWF), der Österreichischen Forschungsförderungsgesellschaft mbH (FFG), der Christian Doppler Forschungsgesellschaft (CDG) und vom Jubiläumsfonds der Österreichischen Nationalbank (ÖNB) lukriert werden, wobei Erlöse, die von der EU lukriert werden, mit dem Faktor 2 und Erlöse, die vom FWF lukriert werden, mit dem Faktor 3 gewichtet werden.
 (2) Für die Berechnung des Wettbewerbsindikators 2b „Anzahl der Doktoratsstudierenden mit Beschäftigungsverhältnis zur Universität pro Kalenderjahr“ wird die Kennzahl 2.B.1 „Doktoratsstudierende mit Beschäftigungsverhältnis zur Universität“ gemäß der WBV 2016 mit der Maßgabe herangezogen, dass ausschließlich Doktoratsstudierende berücksichtigt werden, die sich in einer strukturierten Doktoratsausbildung mit mindestens 30 Wochenstunden Beschäftigungsausmaß befinden.
 (3) Für die Berechnung der Wettbewerbsindikatoren 2a und 2b werden die Indikatorenwerte jenes Berichtsjahrs herangezogen, das dem Zuweisungsjahr vorangeht.
 
@@ -151,7 +150,7 @@ Nicht zugeordnete individuelle Studien werden mit dem Faktor 1 gewichtet.
 (5) § 2 Abs. 1 Z 1 lit. c, § 3 Abs. 1, Abs. 5 und Abs. 6 Z 3, § 5 Abs. 1 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 231/2024 treten mit 1. Jänner 2025 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40237988","since":"2022-01-01","amended_by":"BGBl. II Nr. 397/2021"} -->
+<!-- {"label":"Anl. 1","id":"NOR40264891","since":"2025-01-01","amended_by":"BGBl. II Nr. 231/2024"} -->
 
 **Anlage**
 **zu § 3 Abs. 3**
@@ -251,6 +250,7 @@ Nicht zugeordnete individuelle Studien werden mit dem Faktor 1 gewichtet.
 | 0411 | Steuer- und Rechnungswesen | 1 |
 | 0412 | Finanz-, Bank- und Versicherungswesen | 1 |
 | 0413 | Management und Verwaltung | 1 |
+| 0414 | Marketing und Werbung | 1 |
 | 0421 | Recht | 1 |
 | 0488 | Interdisziplinäre Programme mit Schwerpunkt Wirtschaft, Verwaltung und Recht | 1 |
 | 0511 | Biologie | 3 |
@@ -276,6 +276,7 @@ Nicht zugeordnete individuelle Studien werden mit dem Faktor 1 gewichtet.
 | 1015 | Reisebüros, Tourismus und Freizeitindustrie | 1 |
 | 1088 | Interdisziplinäre Programme mit Schwerpunkt Dienstleistungen | 1 |
 | Medizinische Universität Wien |
+| 0511 | Biologie | 3 |
 | 0612 | Datenbanken, Netzwerkdesign und -administration | 2 |
 | 0911 | Zahnmedizin | 4 |
 | 0912 | Humanmedizin | 4 |
@@ -288,9 +289,11 @@ Nicht zugeordnete individuelle Studien werden mit dem Faktor 1 gewichtet.
 | Medizinische Universität Innsbruck |
 | 0911 | Zahnmedizin | 4 |
 | 0912 | Humanmedizin | 4 |
+| 0916 | Pharmazie | 3 |
 | Universität Salzburg |
 | 0111 | Erziehungswissenschaft | 1 |
 | 0200 | Geisteswissenschaften und Künste nicht näher definiert | 1 |
+| 0211 | Audiovisuelle Techniken und Medienproduktion | 1 |
 | 0213 | Bildende Kunst | 1 |
 | 0215 | Musik und darstellende Kunst | 1 |
 | 0221 | Religion und Theologie | 1 |
@@ -316,6 +319,7 @@ Nicht zugeordnete individuelle Studien werden mit dem Faktor 1 gewichtet.
 | 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 2 |
 | 0610 | Informatik und Kommunikationstechnologie nicht näher definiert | 2 |
 | 0612 | Datenbanken, Netzwerkdesign und -administration | 2 |
+| 0619 | Informatik und Kommunikationstechnologie nicht näher definiert | 2 |
 | 0688 | Interdisziplinäre Programme mit Schwerpunkt Informatik und Kommunikationstechnologie | 2 |
 | 0711 | Chemie und Verfahrenstechnik | 3 |
 | 0788 | Interdisziplinäre Programme mit Schwerpunkt Ingenieurwesen, Produktion und Baugewerbe | 3 |
@@ -327,7 +331,7 @@ Nicht zugeordnete individuelle Studien werden mit dem Faktor 1 gewichtet.
 | 0533 | Physik | 3 |
 | 0541 | Mathematik | 2 |
 | 0542 | Statistik | 2 |
-| 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 2 |
+| 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 3 |
 | 0610 | Informatik und Kommunikationstechnologie nicht näher definiert | 2 |
 | 0612 | Datenbanken, Netzwerkdesign und -administration | 2 |
 | 0613 | Software- und Applikationsentwicklung und -analyse | 2 |
@@ -342,7 +346,9 @@ Nicht zugeordnete individuelle Studien werden mit dem Faktor 1 gewichtet.
 | 0788 | Interdisziplinäre Programme mit Schwerpunkt Ingenieurwesen, Produktion und Baugewerbe | 3 |
 | Technische Universität Graz |
 | 0213 | Bildende Kunst | 1 |
+| 0222 | Geschichte und Archäologie | 1 |
 | 0231 | Spracherwerb | 2 |
+| 0232 | Literatur und Linguistik | 1 |
 | 0511 | Biologie | 3 |
 | 0512 | Biochemie | 3 |
 | 0521 | Umweltwissenschaften | 3 |
@@ -373,7 +379,9 @@ Nicht zugeordnete individuelle Studien werden mit dem Faktor 1 gewichtet.
 | Universität für Bodenkultur Wien |
 | 0488 | Interdisziplinäre Programme mit Schwerpunkt Wirtschaft, Verwaltung und Recht | 1 |
 | 0511 | Biologie | 3 |
+| 0512 | Biochemie | 3 |
 | 0522 | Natürliche Lebensräume und Wildtiere | 3 |
+| 0531 | Chemie | 3 |
 | 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 3 |
 | 0711 | Chemie und Verfahrenstechnik | 3 |
 | 0712 | Umweltschutztechnologien | 3 |
@@ -393,6 +401,7 @@ Nicht zugeordnete individuelle Studien werden mit dem Faktor 1 gewichtet.
 | 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 3 |
 | 0811 | Pflanzenbau und Tierzucht | 3 |
 | 0841 | Tiermedizin | 5 |
+| 0888 | Interdisziplinäre Programme mit Schwerpunkt Landwirtschaft, Forstwirtschaft, Fischerei und Tiermedizin | 3 |
 | Wirtschaftsuniversität Wien |
 | 0311 | Volkswirtschaftslehre | 1 |
 | 0314 | Soziologie und Kulturwissenschaften | 1 |
@@ -413,6 +422,7 @@ Nicht zugeordnete individuelle Studien werden mit dem Faktor 1 gewichtet.
 | 0215 | Musik und darstellende Kunst | 1 |
 | 0221 | Religion und Theologie | 1 |
 | 0222 | Geschichte und Archäologie | 1 |
+| 0223 | Philosophie und Ethik | 1 |
 | 0231 | Spracherwerb | 2 |
 | 0232 | Literatur und Linguistik | 1 |
 | 0288 | Interdisziplinäre Programme mit Schwerpunkt Geisteswissenschaften und Künste | 1 |
@@ -420,6 +430,7 @@ Nicht zugeordnete individuelle Studien werden mit dem Faktor 1 gewichtet.
 | 0312 | Politikwissenschaft und politische Bildung | 1 |
 | 0313 | Psychologie | 2 |
 | 0314 | Soziologie und Kulturwissenschaften | 1 |
+| 0388 | Interdisziplinäre Programme mit Schwerpunkt Sozialwissenschaften, Journalismus und Informationswesen | 1 |
 | 0410 | Wirtschaft und Verwaltung nicht näher definiert | 1 |
 | 0411 | Steuer- und Rechnungswesen | 1 |
 | 0413 | Management und Verwaltung | 1 |
@@ -447,6 +458,7 @@ Nicht zugeordnete individuelle Studien werden mit dem Faktor 1 gewichtet.
 | Universität Klagenfurt |
 | 0111 | Erziehungswissenschaft | 1 |
 | 0215 | Musik und darstellende Kunst | 1 |
+| 0221 | Religion und Theologie | 1 |
 | 0222 | Geschichte und Archäologie | 1 |
 | 0223 | Philosophie und Ethik | 1 |
 | 0231 | Spracherwerb | 2 |
@@ -461,6 +473,8 @@ Nicht zugeordnete individuelle Studien werden mit dem Faktor 1 gewichtet.
 | 0413 | Management und Verwaltung | 1 |
 | 0421 | Recht | 1 |
 | 0488 | Interdisziplinäre Programme mit Schwerpunkt Wirtschaft, Verwaltung und Recht | 1 |
+| 0511 | Biologie | 3 |
+| 0531 | Chemie | 3 |
 | 0532 | Geowissenschaften | 3 |
 | 0541 | Mathematik | 2 |
 | 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 3 |
@@ -469,6 +483,7 @@ Nicht zugeordnete individuelle Studien werden mit dem Faktor 1 gewichtet.
 | 0613 | Software- und Applikationsentwicklung und -analyse | 2 |
 | 0688 | Interdisziplinäre Programme mit Schwerpunkt Informatik und Kommunikationstechnologie | 2 |
 | 0714 | Elektronik und Automation | 3 |
+| 0788 | Interdisziplinäre Programme mit Schwerpunkt Ingenieurwesen, Produktion und Baugewerbe | 3 |
 | 1014 | Sport | 2 |
 | Universität für angewandte Kunst Wien |
 | 0211 | Audiovisuelle Techniken und Medienproduktion | 6 |
@@ -480,7 +495,7 @@ Nicht zugeordnete individuelle Studien werden mit dem Faktor 1 gewichtet.
 | Universität für Musik und darstellende Kunst Wien |
 | 0211 | Audiovisuelle Techniken und Medienproduktion | 7 |
 | 0215 | Musik und darstellende Kunst | 7 |
-| 0917 | Traditionelle und alternative Heilmethoden und Therapien | 7 |
+| 0313 | Psychologie | 7 |
 | Universität Mozarteum Salzburg |
 | 0111 | Erziehungswissenschaft | 6 |
 | 0212 | Mode, Innenarchitektur und industrielles Design | 6 |
@@ -490,6 +505,7 @@ Nicht zugeordnete individuelle Studien werden mit dem Faktor 1 gewichtet.
 | 0212 | Mode, Innenarchitektur und industrielles Design | 6 |
 | 0213 | Bildende Kunst | 6 |
 | 0215 | Musik und darstellende Kunst | 7 |
+| 0313 | Psychologie | 7 |
 | 0714 | Elektronik und Automation | 3 |
 | Universität für künstlerische und industrielle Gestaltung Linz |
 | 0111 | Erziehungswissenschaft | 6 |
