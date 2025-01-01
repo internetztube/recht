@@ -130,7 +130,7 @@ Diese Konfigurationen haben in den Räumlichkeiten der beim Dachverband eingeric
 (2) Die in diesem Hauptstück genannten Institutionen haben dem Stand der Technik und der jeweils geltenden Rechtslage entsprechende Datensicherheitsmaßnahmen zu gewährleisten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40258947","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
+<!-- {"label":"§ 6","id":"NOR40258957","since":"2025-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Hauptstück B**
 **Diagnosen- und Leistungsdokumentation im ambulanten Bereich**
@@ -263,6 +263,14 @@ zu erlassen.
 § 9. (1) Zur Beobachtung, Analyse und Weiterentwicklung des Gesundheitssystems und zur Weiterentwicklung der leistungsorientierten Vergütungssysteme unter Einbeziehung der Gesundheitsbereiche außerhalb der Krankenanstalten können unter Bedachtnahme auf Realisierbarkeit, Zweckmäßigkeit und Wirtschaftlichkeit weitere erforderliche Daten im extramuralen Bereich erfaßt und angefordert werden.
 (2) Diese Daten sind primär von jenen Institutionen (Sozialversicherungs-, Bundes- und Landesstellen), die bereits über die für diese Aufgabenstellung erforderlichen Daten verfügen, in anonymisierter Form bereitzustellen.
 (3) Die Bundesministerin/der Bundesminister für Gesundheit und Frauen kann durch Verordnung nähere Bestimmungen über die zu erfassenden Daten, die zur Datenerfassung und -übermittlung Verpflichteten, die Form und die Termine für die Datenübermittlung erlassen sowie festlegen, an wen die Datenübermittlung zu erfolgen hat.
+
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40258954","since":"2025-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
+
+§ 9a. (1) Die Bundesanstalt „Statistik Österreich“ hat der/dem für das Gesundheitswesen zuständigen Bundesministerin/Bundesminister Folgendes zu übermitteln:
+- 1. Informationen zur Todesursache zu einer verstorbenen Person aus der von der Bundesanstalt „Statistik Österreich“ geführten Todesursachenstatistik,
+- 2. verschlüsseltes bPK GH der verstorbenen Person, das einem Bereich zugeordnet ist, in dem die Bundesanstalt „Statistik Österreich“ nicht zur Vollziehung berufen ist.
+(2) Die Bundesanstalt „Statistik Österreich“ hat der/dem für das Gesundheitswesen zuständigen Bundesministerin/Bundesminister die Daten gemäß Abs. 1 für das erste Quartal bis 30. Juni des laufenden Jahres, für das erste Halbjahr bis 30. September des laufenden Jahres, für die ersten drei Quartale bis 31. Dezember des laufenden Jahres sowie für das vorangegangene Kalenderjahr bis 31. März des laufenden Jahres zu übermitteln. Für die Zuordnung der Datensätze ist jeweils das Datum des Todes maßgeblich.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40190686","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
