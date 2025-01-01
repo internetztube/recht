@@ -154,7 +154,7 @@ Diese Konfigurationen haben in den Räumlichkeiten der beim Dachverband eingeric
   - f) Objektidentifikator (OID) des Leistungserbringers/der Leistungserbringerin im eHealth-Verzeichnisdienst (eHVD),
 - 3. zum ambulanten Kontakt,
 - 4. zu den Leistungen und
-(Anm.: Z 5 tritt mit 1.1.2025 in Kraft)
+- 5. zu den Diagnosen.
 (4) Für die Verarbeitung der Daten gemäß Abs. 4 gilt § 1.
 
 ## § 6a
