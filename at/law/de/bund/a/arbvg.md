@@ -1048,7 +1048,7 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 (3) Durch die Abs. 1 und 2 werden die sich aus § 96 ergebenden Zustimmungsrechte des Betriebsrates nicht berührt.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40232053","since":"2021-04-01","amended_by":"BGBl. I Nr. 61/2021"} -->
+<!-- {"label":"§ 97","id":"NOR40264545","since":"2025-01-01","amended_by":"BGBl. I Nr. 110/2024"} -->
 
 **Betriebsvereinbarungen**
 § 97. (1) Betriebsvereinbarungen im Sinne des § 29 können in folgenden Angelegenheiten abgeschlossen werden:
@@ -1084,7 +1084,7 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 - 24. Maßnahmen im Sinne der §§ 96 Abs. 1 und 96a Abs. 1;
 - 25. Maßnahmen der betrieblichen Frauenförderung (Frauenförderpläne) sowie Maßnahmen zur besseren Vereinbarkeit von Betreuungspflichten und Beruf;
 - 26. Festlegung von Rahmenbedingungen für die in § 47 Abs. 3 BMVG vorgesehene Übertrittsmöglichkeit in das Abfertigungsrecht nach dem BMVG;
-- 27. Festlegung von Rahmenbedingungen für Arbeit im Homeoffice.
+- 27. Festlegung von Rahmenbedingungen für Arbeit in Telearbeit.
 (2) Kommt in den in Abs. 1 Z 1 bis 6 und 6a bezeichneten Angelegenheiten zwischen Betriebsinhaber und Betriebsrat über den Abschluß, die Abänderung oder Aufhebung einer solchen Betriebsvereinbarung eine Einigung nicht zustande, so entscheidet – insoweit eine Regelung durch Kollektivvertrag oder Satzung nicht vorliegt – auf Antrag eines der Streitteile die Schlichtungsstelle.
 (3) In Betrieben, in denen dauernd nicht mehr als 50 Arbeitnehmer beschäftigt werden, ist die Bestimmung des Abs. 1 Z 7, in Betrieben, in denen dauernd weniger als 20 Arbeitnehmer beschäftigt werden, auch die Bestimmung des Abs. 1 Z 4 nicht anzuwenden.
 (4) Die Kündigung von Betriebsvereinbarungen gemäß Abs. 1 Z 18a oder 18b ist nur hinsichtlich jener Arbeitsverhältnisse wirksam, die nach dem Kündigungstermin begründet werden.

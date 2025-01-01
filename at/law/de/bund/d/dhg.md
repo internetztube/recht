@@ -20,7 +20,7 @@ language_status: "official"
 (2) Ausgenommen vom Geltungsbereich dieses Bundesgesetzes sind Dienstnehmer, soweit sie als Organe der im Artikel 23 Abs. 1 des Bundes-Verfassungsgesetzes in der Fassung von 1929 genannten Rechtsträger in Vollziehung der Gesetze dem Rechtsträger oder einem Dritten einen Schaden zugefügt haben.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40232055","since":"2021-04-01","amended_by":"BGBl. I Nr. 61/2021"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40264543","since":"2025-01-01","amended_by":"BGBl. I Nr. 110/2024"} -->
 
 § 2. (1) Hat ein Dienstnehmer bei Erbringung seiner Dienstleistungen dem Dienstgeber durch ein Versehen einen Schaden zugefügt, so kann das Gericht aus Gründen der Billigkeit den Ersatz mäßigen oder, sofern der Schaden durch einen minderen Grad des Versehens zugefügt worden ist, auch ganz erlassen.
 (2) Bei der Entscheidung über die Ersatzpflicht im Sinn des Abs. 1 hat das Gericht vor allem auf das Ausmaß des Verschuldens des Dienstnehmers und außerdem insbesondere auf folgende Umstände Bedacht zu nehmen:
@@ -30,7 +30,7 @@ language_status: "official"
 - 4. auf die Bedingungen, unter denen die Dienstleistung zu erbringen war und
 - 5. ob mit der vom Dienstnehmer erbrachten Dienstleistung erfahrungsgemäß die nur schwer vermeidbare Möglichkeit oder Wahrscheinlichkeit des Eintritts eines Schadens verbunden ist.
 (3) Für eine entschuldbare Fehlleistung haftet der Dienstnehmer nicht.
-(4) Wird der Dienstgeberin oder dem Dienstgeber durch im gemeinsamen Haushalt mit der Dienstnehmerin oder dem Dienstnehmer lebende Personen im Zusammenhang mit Arbeiten im Homeoffice ein Schaden zugefügt, so sind die Bestimmungen dieses Gesetzes sinngemäß anzuwenden.
+(4) Wird der Dienstgeberin oder dem Dienstgeber durch im gemeinsamen Haushalt mit der Dienstnehmerin oder dem Dienstnehmer lebende Personen im Zusammenhang mit Arbeiten in Telearbeit ein Schaden zugefügt, so sind die Bestimmungen dieses Gesetzes sinngemäß anzuwenden.
 
 ## Art. 1 § 3
 <!-- {"label":"Art. 1 § 3","id":"NOR12095206","since":"1983-03-23","amended_by":"BGBl. Nr. 169/1983"} -->
