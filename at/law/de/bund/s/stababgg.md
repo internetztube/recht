@@ -39,36 +39,34 @@ language_status: "official"
 (6) Für Kreditinstitute gemäß § 1 mit Sitz in einem anderen Mitgliedstaat (§ 2 Z 5 BWG), die in Österreich im Wege einer Zweigstelle tätig sind, ist eine fiktive Bilanzsumme des dieser Zweigstelle zuzurechnenden Geschäftsvolumens nach den Bestimmungen des Abs. 1 bis 5 zu errechnen und bildet diese die Bemessungsgrundlage. Dabei treten anstelle der Einlagen gemäß Abs. 2 Z 1 gedeckte Einlagen, die einem vergleichbaren Sicherungssystem eines Mitgliedstaates unterliegen und bei der Zweigstelle entgegengenommen werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40190065","since":"2017-01-01","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40268870","since":"2025-01-01","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Höhe der Stabilitätsabgabe**
 § 3. Die Stabilitätsabgabe beträgt für jene Teile der Bemessungsgrundlage gemäß § 2,
-- 1. die einen Betrag von 300 Millionen Euro überschreiten und 20 Milliarden Euro nicht überschreiten, 0,024%,
-- 2. die einen Betrag von 20 Milliarden Euro überschreiten, 0,029%.
+- 1. die einen Betrag von 300 Millionen Euro überschreiten und 20 Milliarden Euro nicht überschreiten, 0,033%,
+- 2. die einen Betrag von 20 Milliarden Euro überschreiten, 0,041%.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40190068","since":"2017-01-01","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 4","id":"NOR40268871","since":"2025-01-01","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Begrenzung der Stabilitätsabgabe**
 § 4. Die gemäß § 2 und § 3 errechnete Stabilitätsabgabe wird nach Maßgabe der folgenden Bestimmungen begrenzt:
-- 1. Die Stabilitätsabgabe darf höchstens 20% des Jahresüberschusses/Jahresfehlbetrages gemäß Anlage 2 zu Artikel I § 43 BWG zuzüglich des im Jahresüberschuss/Jahresfehlbetrag enthaltenen Aufwands für die Stabilitätsabgabe und die Sonderzahlung sowie unter Außerachtlassung des außerordentlichen Ergebnisses aus der Dotierung/Auflösung des Fonds für allgemeine Bankrisiken gemäß § 57 Abs. 3 BWG betragen (Zumutbarkeitsgrenze). Dabei ist der Jahresüberschuss/Jahresfehlbetrag jenes Geschäftsjahres heranzuziehen, das vor dem Kalenderjahr endet, für das die Stabilitätsabgabe zu entrichten ist.
-- 2. Die Stabilitätsabgabe darf 50% des arithmetischen Mittels der letzten drei nach Z 1 ermittelten Jahresergebnisse nicht übersteigen (Belastungsobergrenze). Für die Berechnung des arithmetischen Mittels sind negative Jahresergebnisse mit Null anzusetzen.
+- 1. Die Stabilitätsabgabe darf höchstens 35% des Jahresüberschusses/Jahresfehlbetrages gemäß Anlage 2 zu Artikel I § 43 BWG zuzüglich des im Jahresüberschuss/Jahresfehlbetrag enthaltenen Aufwands für die Stabilitätsabgabe und die Sonderzahlung sowie unter Außerachtlassung des außerordentlichen Ergebnisses aus der Dotierung/Auflösung des Fonds für allgemeine Bankrisiken gemäß § 57 Abs. 3 BWG betragen (Zumutbarkeitsgrenze). Dabei ist der Jahresüberschuss/Jahresfehlbetrag jenes Geschäftsjahres heranzuziehen, das vor dem Kalenderjahr endet, für das die Stabilitätsabgabe zu entrichten ist.
+- 2. Die Stabilitätsabgabe darf 65% des arithmetischen Mittels der letzten drei nach Z 1 ermittelten Jahresergebnisse nicht übersteigen (Belastungsobergrenze). Für die Berechnung des arithmetischen Mittels sind negative Jahresergebnisse mit Null anzusetzen.
 - 3. Die zu entrichtende Stabilitätsabgabe beträgt mindestens 5% der nach den Bestimmungen der §§ 2 und 3 errechneten Stabilitätsabgabe, auch wenn damit die Zumutbarkeitsgrenze der Z 1 oder die Belastungsobergrenze der Z 2 überschritten werden (Mindestbeitrag).
 - 4. Für die Ermittlung der Zumutbarkeitsgrenze und der Belastungsobergrenze sind im Fall eines Rumpfwirtschaftsjahres die nach Z 1 ermittelten Jahresüberschüsse/Jahresfehlbeträge auf ein volles Wirtschaftsjahr hochzurechnen.
 - 5. Wird ein Kreditinstitut neu gegründet und ist § 2 Abs. 5 nicht anzuwenden, sind die Z 1 bis 3 für die Berechnung der Stabilitätsabgabe für das Jahr der Neugründung nicht anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40217976","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40268872","since":"2025-01-01","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Sonderzahlung**
-§ 5. (1) Zusätzlich zur Abgabenschuld der Stabilitätsabgabe hat das Kreditinstitut (§ 1) eine Sonderzahlung zu entrichten. Die Sonderzahlung wird nach Maßgabe folgender Bestimmungen errechnet:
-- 1. Die Bemessungsgrundlage bemisst sich nach § 2. Der Sonderzahlung ist die durchschnittliche unkonsolidierte Bilanzsumme (§ 2) jenes Geschäftsjahres zugrunde zu legen, das im Jahr 2015 endet.
-- 2. Die Sonderzahlung beträgt für jene Teile der Bemessungsgrundlage gemäß Abs. 1,
-  - a) die einen Betrag von 300 Millionen Euro überschreiten und 20 Milliarden Euro nicht überschreiten 0,211%,
-  - b) die einen Betrag von 20 Milliarden Euro überschreiten 0,258%.
-§ 4 ist für die Berechnung der Sonderzahlung nicht anzuwenden. § 2 Abs. 5 ist sinngemäß anzuwenden.
-- 3. Die Abgabenschuld für die Sonderzahlung entsteht jeweils zu einem Viertel am 1. Jänner der Jahre 2017 bis 2020 und ist jeweils bis zum 31. März in den Jahren 2017 bis 2020 selbst zu berechnen und zu entrichten. Bis zum 31. März der Jahre 2017 bis 2020 hat das Kreditinstitut jeweils eine Voranmeldung beim Finanzamt für Großbetriebe einzureichen, in der die Bemessungsgrundlage und die Abgabenschuld für den Voranmeldungszeitraum selbst berechnet werden. Die Voranmeldung gilt als Steuererklärung.
-- 4. Die Abgabenschuld für die Sonderzahlung entsteht mit Beginn des letzten Kalendervierteljahres 2016, wenn ein Kreditinstitut die Sonderzahlung bis zum 31. Jänner 2017 selbst berechnet, mit einer Verrechnungsweisung (§ 214 Abs. 4 der Bundesabgabenordnung, BGBl. Nr. 194/1961) „Sonderzahlung Stabilitätsabgabe 2016“ auf das Abgabenkonto entrichtet und dies dem Finanzamt für Großbetriebe unter Bekanntgabe der Bemessungsgrundlage und der Abgabenschuld mitteilt. Diese Mitteilung gilt als Steuererklärung.
+§ 5. (1) Zusätzlich zur Abgabenschuld der Stabilitätsabgabe hat das Kreditinstitut (§ 1) für die Kalenderjahre 2025 und 2026 jeweils eine Sonderzahlung zu entrichten. Die Sonderzahlung wird nach Maßgabe folgender Bestimmungen errechnet:
+- 1. Die Sonderzahlung beträgt für jene Teile der Bemessungsgrundlage gemäß § 2,
+  - a) die einen Betrag von 300 Millionen Euro überschreiten und 20 Milliarden Euro nicht überschreiten 0,050%,
+  - b) die einen Betrag von 20 Milliarden Euro überschreiten 0,061%.
+- 2. § 4 ist für die Berechnung der Sonderzahlung nicht anzuwenden.
+- 3. Auf die Sonderzahlung sind § 2 Abs. 5 sowie §§ 6, 7 und 8 sinngemäß anzuwenden. Abweichend von § 7 Abs. 2 ist die Sonderzahlung für das Kalenderjahr 2025 zur Gänze bis zum 31. Oktober 2025 zu entrichten (Fälligkeitstag).
 (2) Die Sonderzahlung ist eine ausschließliche Bundesabgabe.
 
 ## § 6
@@ -87,27 +85,6 @@ language_status: "official"
 § 7. (1) Jedes Kreditinstitut im Sinne des § 1 hat bis zum 31. Oktober des Kalenderjahres, für das die Stabilitätsabgabe zu berechnen ist, eine Abgabenerklärung über die Stabilitätsabgabe abzugeben. Dies hat elektronisch zu erfolgen. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren der elektronischen Übermittlung mit Verordnung festzulegen. In der Verordnung kann vorgesehen werden, dass sich der Abgabenschuldner einer bestimmten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle zu bedienen hat.
 (2) Die Stabilitätsabgabe ist vom Kreditinstitut selbst zu berechnen und vierteljährlich jeweils bis zum 31. Jänner, 30. April, 31. Juli und 31. Oktober zu gleichen Teilen zu entrichten (Fälligkeitstage). Soweit sich aus der Abgabenerklärung und dem Betrag, der den vierteljährlichen Zahlungen zu Grunde gelegt wird, ein Unterschiedsbetrag ergibt, mindert oder erhöht dieser die Zahlung am 31. Oktober entsprechend.
 (3) Bei Neugründung eines Kreditinstitutes nach dem 31. Oktober eines Kalenderjahres ist die Stabilitätsabgabe dieses Kalenderjahres erstmals zum 31. Jänner des Folgejahres zu entrichten. Die Abgabenerklärung für dieses Kalenderjahr ist bis zum 31. Jänner des Folgejahres abzugeben.
-
-## § 7a
-<!-- {"label":"§ 7a","id":"NOR40161364","since":"2014-04-01"} -->
-
-§ 7a. (1) Zusätzlich zur Abgabenschuld der Stabilitätsabgabe wird für die Kalenderjahre 2012 bis 2017 ein Sonderbeitrag zur Stabilitätsabgabe erhoben. Der Sonderbeitrag zur Stabilitätsabgabe beträgt
-  - a) 50% des jeweils am 31. Juli 2012 bzw. am 31. Oktober 2012 zu entrichtenden Betrages im Sinne des § 7 Abs. 2;
-  - b) 25% der im Kalenderjahr 2013 zu entrichtenden Beträge im Sinne des § 7 Abs. 2.
-  - c) 25% des am 31. Jänner 2014, 55% des jeweils am 30. April 2014 und am 31. Juli 2014, sowie 60% des am 31. Oktober 2014 zu entrichtenden Betrages im Sinne des § 7 Abs. 2.
-  - d) 45% der in den Kalenderjahren 2015 bis 2017 zu entrichtenden Beträge im Sinne des § 7 Abs. 2.
-Auf den Sonderbeitrag zur Stabilitätsabgabe sind die §§ 6, 7 und 8 sinngemäß anzuwenden.
-(2) Der Sonderbeitrag zur Stabilitätsabgabe ist eine ausschließliche Bundesabgabe.
-(3) Beim Bundesministerium für Finanzen wird für den Zeitraum 2012 bis 2017 ein Verwaltungsfonds „Fonds für Maßnahmen gemäß FinStaG“ eingerichtet. Dieser wird vom Bundesminister für Finanzen verwaltet. Das Aufkommen aus dem Sonderbeitrag zur Stabilitätsabgabe fließt in den „Fonds für Maßnahmen gemäß FinStaG“ und ist im Rahmen dieses Fonds zweckgebunden für Maßnahmen, die im Bundesgesetz über Maßnahmen zur Sicherung der Stabilität des Finanzmarktes, BGBl. I Nr. 136/2008, vorgesehen sind, zu verwenden.
-
-## § 7b
-<!-- {"label":"§ 7b","id":"NOR40161366","since":"2014-04-01"} -->
-
-§ 7b. (1) Abweichend von § 6 Abs. 2 erster Satz entsteht die Abgabenschuld für das Kalenderjahr 2014 mit 1. April 2014. Der zum 31. Jänner 2014 zu entrichtende Betrag gemäß § 7 Abs. 2 stellt eine Vorauszahlung auf die Stabilitätsabgabe dar.
-(2) Für das Kalenderjahr 2014 berechnet sich die Stabilitätsabgabe wie folgt:
-- 1. Für das erste Kalendervierteljahr ist das Stabilitätsabgabegesetz in der Fassung vor dem Bundesgesetz BGBl. I Nr. 13/2014 anzuwenden mit der Maßgabe, dass ein Viertel der durchschnittlichen unkonsolidierten Bilanzsumme gemäß § 2 Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 184/2013 für das Geschäftsjahr 2013 die Bemessungsgrundlage für den Steuersatz gemäß § 3 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 13/2014 bildet. Für die Berechnung der Stabilitätsabgabe für das erste Kalendervierteljahr ist § 3 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 13/2014 mit der Maßgabe anzuwenden, dass an die Stelle des Betrages von einer Milliarde ein Betrag von 250 Millionen und an die Stelle des Betrages von 20 Milliarden ein Betrag von fünf Milliarden tritt. Ein Viertel des durchschnittlichen Geschäftsvolumens der Derivate gemäß § 4 Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 13/2014 des Kalenderjahres 2013 bildet die Bemessungsgrundlage für den Steuersatz gemäß § 4 Abs. 1 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 13/2014.
-- 2. Für das zweite bis vierte Kalendervierteljahr ist die Stabilitätsabgabe gemäß §§ 2 und 3 zu berechnen mit der Maßgabe, dass drei Viertel der durchschnittlichen unkonsolidierten Bilanzsumme gemäß § 2 Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 184/2013 für das Geschäftsjahr 2013 die Bemessungsgrundlage für den Steuersatz gemäß § 3 bilden. Für die Berechnung der Stabilitätsabgabe für das zweite bis vierte Kalendervierteljahr ist § 3 mit der Maßgabe anzuwenden, dass an die Stelle des Betrages von einer Milliarde ein Betrag von 750 Millionen und an die Stelle des Betrages von 20 Milliarden ein Betrag von 15 Milliarden tritt.
-- 3. Die errechnete Steuer gemäß Z 1 ist mit der errechneten Steuer gemäß Z 2 zu addieren und bildet die Abgabenschuld für das Jahr 2014.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40217977","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -131,11 +108,11 @@ Auf den Sonderbeitrag zur Stabilitätsabgabe sind die §§ 6, 7 und 8 sinngemä�
 (10) § 5 Abs. 1 Z 3 und Z 4 und § 8, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 treten mit 1. Juli 2020 in Kraft.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40190067","since":"2017-01-01","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 10","id":"NOR40268874","since":"2025-01-01","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Schlussbestimmungen**
-§ 10. (1) Die Stabilitätsabgabe stellt eine nicht abzugsfähige Betriebsausgabe dar (§ 12 Abs. 1 Z 6 Körperschaftsteuergesetz 1988, BGBl. Nr. 401/1988).
-(2) Abweichend von Abs. 1 ist die Sonderzahlung (§ 5) als Betriebsausgabe abzugsfähig.
+§ 10. (1) Die Stabilitätsabgabe und die Sonderzahlung (§ 5) stellen nicht abzugsfähige Betriebsausgaben dar (§ 12 Abs. 1 Z 6 Körperschaftsteuergesetz 1988, BGBl. Nr. 401/1988).
+(Anm.: Abs. 2 mit 1.1.2025 außer Kraft getreten)
 (3) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Finanzen betraut.
 (4) Der Bundesminister für Finanzen hat im Hinblick auf die Entwicklungen in der Europäischen Union die Stabilitätsabgabe unter Einbeziehung der Oesterreichischen Nationalbank spätestens bis 30. September 2012 und im Hinblick auf die Wirkungsweise des Fonds gemäß § 7a Abs. 3 spätestens bis 30. September 2013 zu evaluieren.
 (5) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
