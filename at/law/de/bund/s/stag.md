@@ -96,7 +96,7 @@ language_status: "official"
 § 7. Bei den Staatsanwaltschaften wird eine Geschäftsstelle eingerichtet, die mit der erforderlichen Anzahl von Beamten oder Vertragsbediensteten zu besetzen ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40173110","since":"2016-01-01","amended_by":"BGBl. I Nr. 96/2015"} -->
+<!-- {"label":"§ 8","id":"NOR40267221","since":"2025-01-01","amended_by":"BGBl. I Nr. 157/2024"} -->
 
 **Berichte der Staatsanwaltschaften**
 § 8. (1) Die Staatsanwaltschaften haben über Strafsachen, an denen wegen der Bedeutung der aufzuklärenden Straftat oder der Funktion des Verdächtigen im öffentlichen Leben ein besonderes öffentliches Interesse besteht, oder in denen noch nicht hinreichend geklärte Rechtsfragen von grundsätzlicher Bedeutung zu beurteilen sind, von sich aus der jeweils übergeordneten Oberstaatsanwaltschaft zu berichten.
@@ -105,7 +105,7 @@ language_status: "official"
 - 2. die aufgenommenen Beweise und deren Würdigung;
 - 3. die rechtliche Beurteilung des Sachverhalts.
 (2) Die Oberstaatsanwaltschaften können in Wahrnehmung ihrer Aufsichts- und Weisungsbefugnisse, insbesondere auch zur Förderung einer einheitlichen Rechtsanwendung, schriftlich anordnen, dass ihnen über bestimmte Gruppen von Strafsachen Bericht erstattet werde; sie können auch in Einzelfällen Berichte anfordern, wobei sich Zeitpunkt und Art der Berichterstattung nach den besonderen Anordnungen der Oberstaatsanwaltschaften richten.
-(3) Berichte nach Abs. 1 sind grundsätzlich vor einem Absehen von der Einleitung des Ermittlungsverfahrens (§ 35c), einer Beendigung des Ermittlungsverfahrens nach den Bestimmungen des 10. und 11. Hauptstückes der StPO, dem Einbringen (§ 210 StPO) oder dem Rücktritt von einer Anklage (§ 227), oder vor der Entscheidung über einen Rechtsmittelverzicht oder die Ausführung eines Rechtsmittels im Hauptverfahren zu erstatten, es sei denn, dass zuvor eine Anordnung oder ein Antrag von der Beurteilung einer noch nicht hinreichend geklärten Rechtsfrage von grundsätzlicher Bedeutung abhängt. Im Übrigen haben die Staatsanwaltschaften in Strafverfahren, die einer Berichtspflicht nach Abs. 1 unterliegen, über bedeutende Verfahrensschritte, insbesondere Zwangsmaßnahmen (§§ 102 Abs. 1 zweiter Satz, 105 Abs. 1 StPO), zu informieren, nachdem diese angeordnet wurden.
+(3) Berichte nach Abs. 1 sind grundsätzlich vor einer Beendigung des Ermittlungsverfahrens oder dem Absehen von der Einleitung eines Ermittlungsverfahrens nach den Bestimmungen des 10., 10a. und 11. Hauptstückes der StPO, dem Einbringen (§ 210 StPO) oder dem Rücktritt von einer Anklage (§ 227) oder vor der Entscheidung über einen Rechtsmittelverzicht oder die Ausführung eines Rechtsmittels im Hauptverfahren zu erstatten, es sei denn, dass zuvor eine Anordnung oder ein Antrag von der Beurteilung einer noch nicht hinreichend geklärten Rechtsfrage von grundsätzlicher Bedeutung abhängt. Im Übrigen haben die Staatsanwaltschaften in Strafverfahren, die einer Berichtspflicht nach Abs. 1 unterliegen, über bedeutende Verfahrensschritte, insbesondere Zwangsmaßnahmen (§§ 102 Abs. 1 zweiter Satz, 105 Abs. 1 StPO), zu informieren, nachdem diese angeordnet wurden.
 (4) Der Pflicht zur Berichterstattung über eine beabsichtige Verfügung oder Erledigung stehen Anordnungen und Anträge, die wegen Gefahr im Verzug sofort gestellt werden müssen, nicht entgegen.
 
 ## § 8a
@@ -224,11 +224,11 @@ language_status: "official"
 § 33. Alle staatsanwaltschaftlichen Behörden sind berechtigt, zur Wahrnehmung ihrer Aufgaben in die gerichtlichen Akten Einsicht zu nehmen und Auskünfte über deren Inhalt einzuholen. In Beratungsprotokolle darf jedoch nur dann Einsicht genommen werden, wenn dies zur Prüfung einer behaupteten Gesetzesverletzung erforderlich ist.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40173115","since":"2015-08-04","amended_by":"BGBl. I Nr. 96/2015"} -->
+<!-- {"label":"§ 34","id":"NOR40267222","since":"2025-01-01","amended_by":"BGBl. I Nr. 157/2024"} -->
 
 **Tagebuch**
 § 34. (1) Für jede Strafsache soll bei den Staatsanwaltschaften ab Einbringen der Anklage nach Maßgabe des § 34a ein Tagebuch geführt werden. Der Leiter kann jedoch für bestimmte Fälle anordnen, dass Tagebücher auch für das Ermittlungsverfahren zu führen sind.
-(2) Die Gründe für das Absehen von der Einleitung eines Ermittlungsverfahrens (§ 35c), die Einstellung, Abbrechung und Fortführung des Ermittlungsverfahrens, für eine diversionelle Erledigung, die Zurückziehung eines Strafantrags, einer Anklage sowie eines Antrags auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher sind in das Tagebuch einzutragen.
+(2) Die Gründe für die Einstellung, Abbrechung und Fortführung des Ermittlungsverfahrens, für das Absehen von der Einleitung eines Ermittlungsverfahrens, für eine diversionelle Erledigung, die Zurückziehung eines Strafantrags, einer Anklage sowie eines Antrags auf strafrechtliche Unterbringung in einem forensisch-therapeutischen Zentrum sind in das Tagebuch einzutragen.
 (3) Von Strafanträgen, Anklageschriften, Anträgen auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher und Rechtsmittelschriften ist die Urschrift, von Berichten und Anordnungen von Zwangsmaßnahmen eine Ausfertigung dem Tagebuch anzuschließen. Die Ergebnisse der Hauptverhandlung sowie allfällige Rechtsmittelerklärungen sind im Tagebuch festzuhalten.
 (4) Bei Einbringung eines Strafantrages sind Umstände, die für die Anklageerhebung, die Beweisführung und die Strafzumessung wichtig sind, stichwortartig zu vermerken.
 
@@ -290,20 +290,22 @@ Das Verfahren richtet sich nach den Bestimmungen der StPO, sofern im Gerichtsorg
 (3) Auskünfte sind nicht zu erteilen, soweit schutzwürdige Geheimhaltungsinteressen, insbesondere die Interessen und Rechte der Opfer von Straftaten und ihr Anspruch auf staatlichen Schutz vor weiterer Beeinträchtigung sowie der Schutz vor Bekanntgabe der Identität nach Maßgabe der Bestimmungen der §§ 7 bis 7b MedienG und des Verbots der Veröffentlichung nach § 54 StPO entgegenstehen oder ihr Inhalt als verbotene Veröffentlichung im Sinne des § 301 StGB zu würdigen wäre. Gleiches gilt, wenn durch die Auskunft der Zweck des Ermittlungsverfahrens gefährdet wäre.
 (4) Die Bestimmungen der vorstehenden Absätze sind auch auf Auskünfte über das Verhalten oder Anträge der Staatsanwaltschaften im Haupt- und Rechtsmittelverfahren anzuwenden.
 
-## § 35c
-<!-- {"label":"§ 35c","id":"NOR40164064","since":"2015-01-01"} -->
-
-**Absehen von der Einleitung eines Ermittlungsverfahrens**
-§ 35c. Die Staatsanwaltschaft hat von der Einleitung eines Ermittlungsverfahrens abzusehen, sofern kein Anfangsverdacht (§ 1 Abs. 3 StPO) besteht. Davon ist der Anzeiger zu verständigen, wobei er darauf hinzuweisen ist, dass ein Antrag auf Fortführung gemäß § 195 StPO nicht zusteht. Die Bestimmungen des § 5 Abs. 4 und 5 sowie §§ 8 f und §§ 25 bis 27 StPO gelten sinngemäß.
-
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12011492","since":"1986-07-01"} -->
+<!-- {"label":"§ 36","id":"NOR40267223","since":"2025-01-01","amended_by":"BGBl. I Nr. 157/2024"} -->
 
 **Abschnitt VII**
 **AUFSICHTSRECHT**
-**Dienstaufsicht**
-§ 36. (1) Die Oberstaatsanwaltschaften haben in Ausübung ihres Aufsichtsrechtes den Geschäftsgang der ihnen unterstellten Staatsanwaltschaften regelmäßig durch geeignete Maßnahmen und wenigstens alle vier Jahre durch unmittelbare Einschau zu überprüfen.
-(2) Die Dienstaufsicht des Bundesministeriums für Justiz gegenüber staatsanwaltschaftlichen Behörden richtet sich nach § 4 Abs. 1 und 2 des Bundesministeriengesetzes 1986.
+**Aufsicht durch die Oberstaatsanwaltschaften und das Bundesministerium für Justiz**
+§ 36. (1) Die Oberstaatsanwaltschaften haben in Ausübung ihres Aufsichtsrechtes den Geschäftsgang der ihnen unterstellten Staatsanwaltschaften regelmäßig durch geeignete Maßnahmen und zumindest einmal im Jahr durch eine Nachschau zu prüfen.
+(2) In den Jahren der Durchführung einer Regelrevision kann die Nachschau entfallen.
+(3) Die Dienstaufsicht des Bundesministeriums für Justiz gegenüber den staatsanwaltschaftlichen Behörden richtet sich nach § 4 Abs. 1 und 2 des Bundesministeriengesetzes 1986.
+
+## § 36a
+<!-- {"label":"§ 36a","id":"NOR40267225","since":"2025-01-01","amended_by":"BGBl. I Nr. 157/2024"} -->
+
+**Innenrevision**
+§ 36a. (1) Die für den Sprengel der Oberstaatsanwaltschaft eingerichtete Innenrevision hat in regelmäßigen Abständen Regelrevisionen durchzuführen, wobei jede unterstellte Staatsanwaltschaft zumindest einmal in zehn Jahren einer Vollprüfung zu unterziehen ist. Die Innenrevision ist bei der Wahrnehmung ihrer Aufgaben von der Leitung der Oberstaatsanwaltschaft unabhängig. Alle Mitglieder eines Revisionsteams unterstehen in dieser Funktion ausschließlich der Aufsicht der Leitung der Innenrevision.
+(2) Zusätzlich kann die Bundesministerin für Justiz Sonderrevisionen bei einer bestimmten Staatsanwaltschaft oder für bestimmte Bereiche einer oder mehrerer Staatsanwaltschaften anordnen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12011493","since":"1986-07-01"} -->
