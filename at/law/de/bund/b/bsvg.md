@@ -1382,7 +1382,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026:13,36 € )
 (3) Wird im Falle des Abs. 2 während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit der Träger einer nach einem anderen Bundesgesetz geregelten Krankenversicherung versicherungszuständig, so geht die Zuständigkeit zur Erbringung von Leistungen aus dem betreffenden Versicherungsfall auf den versicherungszuständig gewordenen Träger der Krankenversicherung mit der Maßgabe über, daß dieser die Leistungen nach den für ihn geltenden Vorschriften weiterzugewähren hat.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40257478","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 85","id":"NOR40265306","since":"2025-01-01","amended_by":"BGBl. I Nr. 145/2024"} -->
 
 **Ärztliche Hilfe**
 § 85. (1) Die ärztliche Hilfe wird durch Vertragsärzte und Vertrags-Gruppenpraxen, durch Wahlärzte und Wahl-Gruppenpraxen (§ 88 Abs. 1) sowie durch Ärzte in eigenen Einrichtungen des Versicherungsträgers und in Vertragseinrichtungen (§ 80) gewährt. Die Satzung kann unter Bedachtnahme auf die finanzielle Leistungsfähigkeit des Versicherungsträgers und das wirtschaftliche Bedürfnis der Versicherten für alle oder bestimmte Gruppen von Versicherten an Stelle der Sachleistungen eine Kostenerstattung vorsehen. Im Rahmen der Krankenbehandlung (§ 83 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
@@ -2287,17 +2287,15 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (2) Der Kinderzuschuß beträgt 29,07 € monatlich.
 
 ## § 135a
-<!-- {"label":"§ 135a","id":"NOR40228047","since":"2022-01-01","amended_by":"BGBl. I Nr. 28/2021"} -->
+<!-- {"label":"§ 135a","id":"NOR40264423","since":"2025-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Frühstarterbonus**
-§ 135a. (1) Zu den Leistungen aus den Versicherungsfällen des Alters und zur Erwerbsunfähigkeitspension gebührt für jeden Beitragsmonat auf Grund einer Erwerbstätigkeit, der vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurde, ein Frühstarterbonus in der Höhe von 1,00 € (Anm. 1). Der Frühstarterbonus ist ab Zuerkennung der Pension ein Bestandteil der Pensionsleistung und mit dem Höchstausmaß von 60,00 € (Anm. 2) begrenzt.
+§ 135a. (1) Zu den Leistungen aus den Versicherungsfällen des Alters und zur Erwerbsunfähigkeitspension gebührt für jeden Beitragsmonat auf Grund einer Erwerbstätigkeit, der vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurde, ein Frühstarterbonus in der Höhe von 1,00 € (Anm. 1). Der Frühstarterbonus ist ab Zuerkennung der Pension ein Bestandteil der Pensionsleistung und mit dem 60fachen des im ersten Satz genannten Betrages begrenzt.
 (2) Der Frühstarterbonus gebührt nur dann, wenn der Pensionsleistung insgesamt mindestens 300 Beitragsmonate auf Grund einer Erwerbstätigkeit zugrunde liegen, von denen mindestens 12 vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurden.
-(3) An die Stelle der Beträge nach Abs. 1 treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2023, die unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachten Beträge.
+(3) An die Stelle des Betrages nach Abs. 1 tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2025, der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag.
 (___________________
-Anm. 1: gemäß BGBl. II Nr. 459/2022 für 2023: 1,03 €
-gemäß BGBl. II Nr. 407/2023 für 2024: 1,07 €
-Anm. 2: für 2023: 61,86 €
-für 2024: 64,03 €)
+Anm. 1: gemäß BGBl. II Nr. 417/2024 für 2025: 1,14 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 1,22 €)
 
 ## § 136
 <!-- {"label":"§ 136","id":"NOR40154189","since":"2013-08-01","amended_by":"BGBl. I Nr. 139/2013"} -->
@@ -2397,7 +2395,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 616,70 €)
 (3) Die Witwe (Der Witwer) oder der/die hinterbliebene eingetragene PartnerIn hat keinen Anspruch auf Abfindung, wenn für sie (ihn) ein Witwen(Witwer)pensionsanspruch aus früherer Ehe oder früherer eingetragener Partnerschaft nach § 137 Abs. 2 wieder auflebt.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40241916","since":"2022-01-01","amended_by":"BGBl. I Nr. 12/2022"} -->
+<!-- {"label":"§ 140","id":"NOR40264432","since":"2025-01-01","amended_by":"BGBl. I Nr. 109/2024"} -->
 
 **3. Unterabschnitt**
 **Ausgleichszulage**
