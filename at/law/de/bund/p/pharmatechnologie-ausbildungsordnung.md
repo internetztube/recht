@@ -230,6 +230,102 @@ language_status: "official"
 | 6.2.4 die Vorgehensweise bei geplanten Änderungen an Prozessen, Verfahren oder Ausrüstung (Change) beschreiben, insbesondere die Risikoabschätzung (Durchführung, Begründung, Planung, Genehmigung durch die Qualitätssicherung, Umsetzung und Dokumentation). | x |
 (7) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen- Beschäftigungsgesetzes 1987 (KJBG), BGBl. Nr. 599/1987, in der jeweils geltenden Fassung, und der Verordnung über Beschäftigungsverbote und -beschränkungen für Jugendliche (KJBG-VO), BGBl. II Nr. 436/1998, in der jeweils geltenden Fassung, zu entsprechen.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR40252429","since":"2025-01-01"} -->
+
+**Lehrabschlussprüfung**
+**Allgemeine Bestimmungen**
+§ 4. (1) Die Lehrabschlussprüfung gliedert sich in eine theoretische und praktische Prüfung.
+(2) Die theoretische Prüfung entfällt, wenn die zur Lehrabschlussprüfung antretende Person die letzte Klasse der fachlichen Berufsschule positiv absolviert oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
+(3) Die Aufgaben der Lehrabschlussprüfung haben nach Umfang und Niveau deren Zweck und den Anforderungen der Berufspraxis zu entsprechen.
+(4) Die Verwendung von Rechenbehelfen, Formeln und Tabellen ist zulässig.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40252430","since":"2025-01-01"} -->
+
+**Theoretische Prüfung**
+**Allgemeine Bestimmungen**
+§ 5. Die Prüfung besteht aus den Gegenständen Pharmatechnik und Angewandte Mathematik und hat schriftlich zu erfolgen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40252431","since":"2025-01-01"} -->
+
+**Pharmatechnik**
+§ 6. (1) Die zur Lehrabschlussprüfung antretende Person hat kompetenzorientierte Aufgaben aus sämtlichen nachfolgenden Bereichen zu bearbeiten.
+- 1. Pharmazeutische Verfahrenstechnik zur Herstellung von festen, flüssigen, halbfesten und sterilen Arzneimitteln,
+- 2. Reinraumtechnik,
+- 3. Verpackungstechnologie,
+- 4. pharmazeutische Dokumentation,
+- 5. Abweichungs- und Änderungswesen,
+- 6. Qualitätsmanagement und Good Manufacturing Practice GMP.
+(2) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. fachliche Richtigkeit,
+- 2. Vollständigkeit der Aufgabenlösung.
+(3) Die Aufgaben sind so zu konzipieren, dass sie im Regelfall in 60 Minuten bearbeitet werden können. Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40252432","since":"2025-01-01"} -->
+
+**Angewandte Mathematik**
+§ 7. (1) Die zur Lehrabschlussprüfung antretende Person hat kompetenzorientierte Aufgaben aus sämtlichen nachfolgenden Bereichen zu bearbeiten:
+- 1. Pharmaspezifische Berechnungen,
+- 2. Stoffkonstanten und deren Anwendungen,
+- 3. Pharmazeutische Verfahrenstechnik,
+- 4. Messtechnik,
+- 5. Verpacken von Arzneimitteln.
+(2) Das Verwenden von Rechenbehelfen, Tabellen und Formelsammlungen ist zulässig.
+(3) Die Aufgaben sind so zu konzipieren, dass sie in der Regel in 60 Minuten bearbeitet werden können. Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40252433","since":"2025-01-01"} -->
+
+**Praktische Prüfung**
+§ 8. Die praktische Prüfung gliedert sich in die Gegenstände Prüfarbeit und Fachgespräch.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40252434","since":"2025-01-01"} -->
+
+**Prüfarbeit**
+§ 9. (1) Die zur Prüfung antretende Person hat nach Angabe der Prüfungskommission auf der Basis von betrieblichen Arbeitsaufträgen einzelne oder mehrere Arbeitsschritte bei der Herstellung von festen, halbfesten oder flüssigen Arzneimitteln unter Einschluss von Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit und allenfalls erforderliche Maßnahmen zum Umweltschutz auszuführen.
+(2) Dabei sind folgende Kompetenzen nachzuweisen: Die zur Prüfung antretende Person hat
+- 1. Herstellanweisungen anzuwenden,
+- 2. fachbezogene Berechnungen auszuführen,
+- 3. Verfahrensschritte wie zB Granulieren, Tablettieren, Trocknen, Sieben, Mischen, Abfüllen, Verpacken durchzuführen,
+- 4. Inprozesskontrollen durchzuführen,
+- 5. Protokolle GMP-gerecht zu führen.
+(3) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. fachgerechtes Verwenden der richtigen Apparate, Maschinen und Anlagen,
+- 2. fachlich richtiger Umgang mit den Roh-, Hilfs- und Wirkstoffen,
+- 3. GMP-gerechtes Verhalten,
+- 4. fachgerechtes Führen der Protokolle,
+- 5. Ordnung, Hygiene und Sauberkeit.
+(4) Die Prüfungskommission hat unter Bedachtnahme auf den Zweck der Lehrabschlussprüfung und die Anforderungen der Berufspraxis der zur Prüfung antretenden Person eine Aufgabe zu stellen, die in der Regel in sieben Stunden ausgeführt werden kann.
+(5) Die Prüfung ist nach acht Stunden zu beenden.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40252435","since":"2025-01-01"} -->
+
+**Fachgespräch**
+§ 10. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
+(2) Im Fachgespräch ist im Rahmen eines Gesprächs, das sich auf konkrete Situationen aus dem beruflichen Alltag bezieht, die berufliche Kompetenz der zur Lehrabschlussprüfung antretenden Person festzustellen. Dabei sind die Besonderheiten des Lehrbetriebs der zur Lehrabschlussprüfung antretenden Person zu berücksichtigen. Inhalte aus den Bereichen Sicherheit, Qualitätssicherung und Umweltschutz sind miteinzubeziehen.
+(3) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. fachliche Richtigkeit und Praxistauglichkeit,
+- 2. professionelle Gesprächsführung.
+(4) Das Fachgespräch soll für jede zur Lehrabschlussprüfung antretenden Person zumindest 20 Minuten dauern. Es ist nach 30 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung der zur Lehrabschlussprüfung antretenden Person nicht möglich ist.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40252436","since":"2025-01-01"} -->
+
+**Wiederholungsprüfung**
+§ 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
+(2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40252437","since":"2025-01-01"} -->
+
+**Eingeschränkte Zusatzprüfung**
+§ 12. Nach erfolgreich abgelegter Lehrabschlussprüfung im Lehrberuf Chemieverfahrenstechnik kann gemäß § 27 Abs. 2 des Berufsausbildungsgesetz – BAG, BGBl. Nr. 142/1969 in der Fassung BGBl. I Nr. 185/2022, eine eingeschränkte Zusatzprüfung im Lehrberuf Pharmatechnologie abgelegt werden. Diese erstreckt sich auf den Gegenstand Fachgespräch. Die §§ 10 und 11 sind anzuwenden.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40252438","since":"2023-05-01"} -->
 
