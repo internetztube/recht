@@ -112,12 +112,12 @@ language_status: "official"
 (5) Fremde gemäß Art. 2 Abs. 1 können mit ihrem Einverständnis zu Hilfstätigkeiten, die in unmittelbarem Zusammenhang mit der Unterbringung und Betreuung stehen, herangezogen werden.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"LBG40004601","since":"2004-05-01"} -->
+<!-- {"label":"Art. 7","id":"LBG40027721","since":"2025-01-01","amended_by":"LGBl. Nr. 5/2025"} -->
 
 **Artikel 7**
 **Sonderbestimmungen für unbegleitete minderjährige Fremde**
 (1) Die Vertragspartner kommen überein, dass unbegleitete minderjährige Fremde einer über Art. 6 hinausgehenden Grundversorgung bedürfen. Diese werden durch Maßnahmen zur Erstabklärung und Stabilisierung unterstützt, die der psychischen Festigung und dem Schaffen einer Vertrauensbasis dienen sollen. Im Bedarfsfall ist darüber hinaus sozialpädagogische und psychologische Unterstützung zu gewähren. Die Unterbringung hat in einer Wohngruppe, einem Wohnheim, in einer sonstigen geeigneten organisierten Unterkunft, in betreutem Wohnen oder in individueller Unterbringung zu erfolgen.
-(2) Wohngruppen sind für unbegleitete minderjährige Fremde mit besonders hohem Betreuungsbedarf einzurichten. Wohnheime sind für nicht selbstversorgungsfähige unbegleitete minderjährige Fremde einzurichten. Betreutes Wohnen ist für Betreute einzurichten, die in der Lage sind, sich unter Anleitung selbst zu versorgen.
+(2) Wohngruppen sind für unbegleitete minderjährige Fremde mit besonders hohem Betreuungsbedarf einzurichten. Wohnheime sind für nicht selbstversorgungsfähige unbegleitete minderjährige Fremde einzurichten. Betreutes Wohnen ist für Betreute einzurichten, die in der Lage sind, sich unter Anleitung selbst zu versorgen. Im Bedarfsfall kann eine Unterbringung, Verpflegung und Betreuung von unbegleiteten minderjährigen Fremden auch in Einrichtungen im Auftrag der Kinder- und Jugendhilfe erfolgen.
 (3) Darüber hinaus umfasst die Betreuung unbegleiteter minderjähriger Fremder
 - 1. eine an deren Bedürfnisse angepasste Tagesstrukturierung (Bildung, Freizeit, Sport, Gruppen- und Einzelaktivitäten, Arbeit im Haushalt) und
 - 2. die Bearbeitung von Fragen zu Alter, Identität, Herkunft und Aufenthalt der Familienangehörigen,
@@ -138,35 +138,34 @@ language_status: "official"
 (4) Im Falle einer Massenfluchtbewegung kann die Grundversorgung dieser Fremden beschränkt werden. Die Befriedigung der Grundbedürfnisse darf nicht gefährdet sein, auf Art. 8 EMRK ist Bedacht zu nehmen.
 
 ## Art. 9
-<!-- {"label":"Art. 9","id":"LBG40004603","since":"2004-05-01"} -->
+<!-- {"label":"Art. 9","id":"LBG40027722","since":"2025-01-01","amended_by":"LGBl. Nr. 5/2025"} -->
 
 **Artikel 9**
 **Kostenhöchstsätze**
 Die Kostenhöchstsätze für die Erfüllung der Aufgaben nach den Art. 6, 7 und 8 betragen inklusive aller Steuern und Abgaben:
-| 1. | für die Unterbringung und Verpflegung in einer organisierten Unterkunft pro Person und Tag | € | 17,-- |
+| 1. | für die Unterbringung und Verpflegung in einer organisierten Unterkunft pro Person und Tag | € 25,-- |
 | 2. | für die Verpflegung bei individueller Unterbringung pro Person und Monat |
-| für Erwachsene | € | 180,-- |
-| für Minderjährige | € | 80,-- |
-| für unbegleitete Minderjährige | € | 180,-- |
+| für Erwachsene | € 260,-- |
+| für Minderjährige | € 145,-- |
+| für unbegleitete Minderjährige | € 260,-- |
 | 3. | für die Miete bei individueller Unterbringung pro Monat |
-| für eine Einzelperson | € | 110,-- |
-| für Familien (ab zwei Personen) gesamt | € | 220,-- |
-| 4. | für Taschengeld pro Person und Monat | € | 40,-- |
-| 5. | für Überbrückungshilfe bei Rückkehr, einmalig pro Person | € | 370,-- |
-| 6. | für die Sonderunterbringung für pflegebedürftige Personen, pro Person und Monat | € | 2480,-- |
-| 7. | für die Unterbringung, Verpflegung und Betreuung unbegleiteter minderjähriger Fremder pro Person und Tag |
-| in Wohngruppen (mit Betreuungsschlüssel 1:10) | € | 75,-- |
-| in Wohnheimen (mit Betreuungsschlüssel 1:15) | € | 60,-- |
-| in betreutem Wohnen (mit Betreuungsschlüssel 1:20), oder in sonstigen geeigneten Unterkünften | € | 37,-- |
+| für eine Einzelperson | € 165,-- |
+| für Familien (ab zwei Personen) gesamt | € 330,-- |
+| 4. | für Taschengeld pro Person und Monat | € 40,-- |
+| 5. | für Überbrückungshilfe bei Rückkehr, einmalig pro Person | € 370,-- |
+| 6. | für die Sonderunterbringung für pflegebedürftige Personen, pro Person und Tag | € 112,-- |
+| 6a. | für die Sonderbetreuung in organisierten Unterkünften zusätzlich zu Z 1 pro Person und Tag | € 35,-- |
+| 7. | für die Unterbringung, Verpflegung und Betreuung unbegleiteter minderjähriger Fremder pro Person und Tag | € 112,-- |
+| 7a. | für die Unterbringung, Verpflegung und Betreuung von unbegleiteten minderjährigen Fremden in Einrichtungen im Auftrag der Kinder- und Jugendhilfe gemäß Art. 7 Abs. 2 letzter Satz pro Person und Tag | € 130,-- |
 | 8. | für die Krankenversicherung maximal in Höhe des gemäß §§ 9 und 51 ASVG jeweils festgesetzten Beitragssatzes (derzeit 7,3 % inklusive Zusatzbetrag). |
-| 9. | für Information, Beratung und soziale Betreuung (exkl. Dolmetscherkosten) nach einem maximalen Betreuerschlüssel von 1:170 |
-| 10. | für die zum Schulbesuch erforderlichen Fahrtkosten - bis zu einer Kostentragung nach dem Familienlastenausgleichsgesetz (FLAG) - die Tarifsätze der jeweiligen Verkehrsunternehmen |
-| 11. | für Schulbedarf pro Kind und Jahr | € | 200,-- |
-| 12. | für Freizeitaktivitäten in organisierten Quartieren pro Person/Monat | € | 10,-- |
-| 13. | für Deutschkurse für unbegleitete minderjährige Fremde mit maximal 200 Unterrichtseinheiten und pro Einheit pro Person | € | 3,63 |
-| 14. | für notwendige Bekleidungshilfe jährlich pro Person | € | 150,-- |
+| 9. | für Information, Beratung und soziale Betreuung (exkl. Dolmetscherkosten) nach einem maximalen Betreuerschlüssel von | 1:140 |
+| 10. | für die zum Schulbesuch erforderlichen Fahrtkosten - bis zu einer Kostentragung nach dem Familienlastenausgleichsgesetz (FLAG) - die Tarifsätze der jeweiligen Verkehrsunternehmen. |
+| 11. | für Schulbedarf pro Kind und Jahr | € 200,-- |
+| 12. | für Freizeitaktivitäten in organisierten Quartieren pro Person/Monat | € 10,-- |
+| 13. | für Deutschkurse für unbegleitete minderjährige Fremde mit maximal 200 Unterrichtseinheiten und pro Einheit pro Person | € 3,63 |
+| 14. | für notwendige Bekleidungshilfe jährlich pro Person | € 150,-- |
 | 15. | für Rückreise nach den Kostenhöchstsätzen der Internationalen Organisation für Migration (IOM) und |
-| 16. | für Kosten gemäß Art. 2 Abs. 1 Z 5 pro Person und Tag maximal der gemäß § 10 Abs. 2 FrG-DV jeweils festgelegte Betrag. |
+| 16. | für Kosten gemäß Art. 2 Abs. 1 Z 5 pro Person und Tag maximal der gemäß § 19 Abs. 2 FPG-DV jeweils festgelegte Betrag. |
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"LBG40004604","since":"2004-05-01"} -->
@@ -232,3 +231,23 @@ Soweit in dieser Vereinbarung auf natürliche Personen bezogene Bezeichnungen nu
 (2) Die Vertragspartner übernehmen mit In-Kraft-Treten dieser Vereinbarung die von ihnen jeweils betreuten und zur Zielgruppe gehörenden Personen in diese Grundversorgung.
 (3) Diese Vereinbarung tritt am 1. Mai 2004 in Kraft.
 Der Burgenländische Landtag hat die Vereinbarung zwischen dem Bund und den Ländern gemäß Art. 15a B-VG über gemeinsame Maßnahmen zur vorübergehenden Grundversorgung für hilfs- und schutzbedürftige Fremde (Asylwerber, Asylberechtigte, Vertriebene und andere aus rechtlichen oder faktischen Gründen nicht abschiebbare Menschen) in Österreich (Grundversorgungsvereinbarung - Art. 15a B-VG) am 29. April 2004 gemäß Art. 81 Abs. 3 L-VG zur Kenntnis genommen.
+
+## Art. 17
+<!-- {"label":"Art. 17","id":"LBG40027723","since":"2025-01-01","amended_by":"LGBl. Nr. 5/2025"} -->
+
+**Artikel 17**
+**Übergangsbestimmungen zur Grundversorgungsänderungsvereinbarung**
+Die Kostenhöchstsätze gemäß Art. 9 in der Fassung der Grundversorgungsänderungsvereinbarung können rückwirkend ab dem 1. Jänner 2024 verrechnet werden.
+
+## Art. 18
+<!-- {"label":"Art. 18","id":"LBG40027724","since":"2025-01-01","amended_by":"LGBl. Nr. 5/2025"} -->
+
+**Artikel 18**
+**Schlussbestimmungen zur Grundversorgungsänderungsvereinbarung**
+(1) Die Art. 7, 9 und 17 in der Fassung der Grundversorgungsänderungsvereinbarung treten mit dem Ersten des Folgemonats in Kraft, sobald
+- 1. die nach der Bundesverfassung erforderlichen Voraussetzungen für das Inkrafttreten erfüllt sind und
+- 2. die Mitteilungen aller Länder über das Vorliegen der nach der jeweiligen Landesverfassung erforderlichen Voraussetzungen beim Bundeskanzleramt eingelangt sind.
+Nach dem 30. September 2025 können die Voraussetzungen für das Inkrafttreten der Vereinbarung nicht mehr erfüllt werden.
+(2) Das Bundeskanzleramt hat dem Bundesministerium für Inneres und den Ländern die Erfüllung der Voraussetzungen gemäß Abs. 1 sowie den Zeitpunkt des Inkrafttretens mitzuteilen.
+(3) Mit Inkrafttreten der Grundversorgungsänderungsvereinbarung tritt die Vereinbarung zwischen dem Bund und den Ländern gemäß Artikel 15a B-VG über eine Erhöhung ausgewählter Kostenhöchstsätze des Art. 9 der Grundversorgungsvereinbarung, BGBl. I Nr. 48/2016, außer Kraft. Die Vereinbarung zwischen dem Bund und den Ländern gemäß Artikel 15a B-VG, mit der insbesondere eine Erhöhung ausgewählter Kostenhöchstsätze des Art. 9 der Grundversorgungsvereinbarung sowie eine Erstversorgungspauschale festgelegt wird, BGBl. I Nr. 197/2022, bleibt - soweit sie vom Umfang der gegenständlichen Vereinbarung nicht erfasst ist - unverändert in Kraft.
+(4) Die Grundversorgungsänderungsvereinbarung wird in einer Urschrift ausgefertigt. Die Urschrift wird beim Bundeskanzleramt hinterlegt. Das Bundeskanzleramt hat dem Bundesministerium für Inneres und den Ländern beglaubigte Abschriften der Vereinbarung zu übermitteln.
