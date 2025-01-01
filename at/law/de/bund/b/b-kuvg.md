@@ -1411,12 +1411,18 @@ Anm. 1: Art. 4 Z 70 der Novelle BGBl. I Nr. 100/2018 lautet: „In der Überschr
 - 2. bei Berufskrankheiten mit dem Beginn der Krankheit (§ 53 Abs. 1 Z. 1) oder, wenn dies für den Versicherten günstiger ist, mit dem Beginn der Minderung der Erwerbsfähigkeit (§ 101).
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40232066","since":"2021-04-01","amended_by":"BGBl. I Nr. 61/2021"} -->
+<!-- {"label":"§ 90","id":"NOR40264459","since":"2025-01-01","amended_by":"BGBl. I Nr. 110/2024"} -->
 
 **Dienstunfall**
 § 90. (1) Dienstunfälle sind Unfälle, die sich im örtlichen, zeitlichen und ursächlichen Zusammenhang mit dem die Versicherung begründenden Dienstverhältnis oder mit der die Versicherung begründenden Funktion ereignen.
-(1a) Dienstunfälle sind auch Unfälle, die sich im zeitlichen und ursächlichen Zusammenhang mit dem die Versicherung begründenden Dienstverhältnis oder mit der die Versicherung begründenden Funktion in der Wohnung (Homeoffice) ereignen.
-(1b) Die Wohnung nach Abs. 1a gilt für den Anwendungsbereich dieses Bundesgesetzes als Dienststätte im Sinne des Abs. 2 Z 1 bis 3 sowie 5 bis 7 und 9.
+(1a) Dienstunfälle sind auch Unfälle, die sich im zeitlichen und ursächlichen Zusammenhang mit dem die Versicherung begründenden Dienstverhältnis oder mit der die Versicherung begründenden Funktion bei Telearbeit im engeren Sinn oder bei Telearbeit im weiteren Sinn ereignen.
+- 1. Als Örtlichkeiten von Telearbeit im engeren Sinn gelten:
+  - a) eine Wohnung, an der ein Haupt- oder Nebenwohnsitz des/der Versicherten besteht (Homeoffice),
+  - b) eine Wohnung eines/einer nahen Angehörigen des/der Versicherten; nahe Angehörige sind Verwandte der ersten, zweiten und dritten Parentel sowie der/die Ehegatte/Ehegattin oder der/die eingetragene Partner/Partnerin, Schwieger-, Wahl- und Stiefeltern, Lebensgefährten/Lebensgefährtinnen sowie deren Eltern und Kinder, Schwieger-, Wahl- und Stiefkinder,
+  - c) Räumlichkeiten eines Coworking-Spaces; das sind organisatorisch eingerichtete, vom/von der Versicherten angemietete Büroräumlichkeiten.
+Wohnungen und Räumlichkeiten nach lit. b und c gelten nur als Örtlichkeiten von Telearbeit im engeren Sinn, sofern sich diese in der Nähe zur Wohnung nach lit. a oder Dienststätte befinden oder die Entfernung von der Wohnung nach lit. a zu Wohnungen und Räumlichkeiten nach lit. b und c dem sonst üblichen Arbeitsweg entspricht.
+- 2. Als Örtlichkeiten von Telearbeit im weiteren Sinn gelten alle von der Z 1 verschiedenen Örtlichkeiten, an denen Telearbeit ausgeübt wird und die vom/von der Versicherten selbst gewählt werden.
+(1b) Örtlichkeiten im Sinne des Abs. 1a Z 1 gelten für den Anwendungsbereich dieses Bundesgesetzes als Dienststätte im Sinne des Abs. 2 Z 1 bis 3 sowie 5 bis 9. Für Örtlichkeiten im Sinne des Abs. 1a Z 2 ist Abs. 2 nicht anzuwenden.
 (2) Dienstunfälle sind auch Unfälle, die sich ereignen:
 - 1. auf einem mit dem Dienstverhältnis (mit der die Versicherung begründenden Funktion) zusammenhängenden Weg zur oder von der Dienststätte; hat der Versicherte wegen der Entfernung seines ständigen Aufenthaltsortes von der Dienststätte auf dieser oder in ihrer Nähe eine Unterkunft, so wird die Versicherung des Weges von oder nach dem ständigen Aufenthaltsort nicht ausgeschlossen;
 - 2. auf einem Weg von der Dienststätte oder der Wohnung zu einer Untersuchungs- oder Behandlungsstelle (wie freiberuflich tätiger Arzt, Ambulatorium, Krankenanstalt) zur Inanspruchnahme ärztlicher Hilfe (§ 63), Zahnbehandlung (§ 69) oder der Durchführung einer Vorsorge(Gesunden)untersuchung (§ 61a) und anschließend auf dem Weg zurück zur Dienststätte oder zur Wohnung, sofern dem Dienstgeber oder einer sonst zur Entgegennahme von solchen Mitteilungen befugten Person der Arztbesuch vor Antritt des Weges bekanntgegeben wurde, ferner auf dem Weg von der Dienststätte oder von der Wohnung zu einer Untersuchungsstelle, wenn sich der Versicherte der Untersuchung auf Grund einer gesetzlichen Vorschrift oder einer Anordnung der Versicherungsanstalt oder des Dienstgebers unterziehen muß, und anschließend auf dem Weg zurück zur Dienststätte oder zur Wohnung;
