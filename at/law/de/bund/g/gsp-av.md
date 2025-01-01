@@ -403,7 +403,7 @@ Weidenutzungen ab 15. September des Antragsjahres zählen nicht als Nutzung für
 (3) Flächen stehen dem Landwirt zur Verfügung, wenn der Landwirt, sei es durch Eigentum, Pacht oder sonstige Nutzungsüberlassung, zur Nutzung berechtigt ist und das Nutzungsrecht, sofern es im Rahmen von Stichprobenkontrollen nicht durch Datenabgleich nachvollziehbar ist, auf Verlangen nachweisen kann.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40265873","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
+<!-- {"label":"§ 29","id":"NOR40275086","since":"2025-01-01","amended_by":"BGBl. II Nr. 1/2026"} -->
 
 **Landwirtschaftliche Flächen mit Landschaftselementen und Bäumen**
 § 29. Zur förderfähigen Fläche bei Flächen, bei denen das Pro-rata-System nicht zur Anwendung kommt, zählen auch:
@@ -413,8 +413,8 @@ Weidenutzungen ab 15. September des Antragsjahres zählen nicht als Nutzung für
 die eine durchschnittliche Breite von 2 m nicht überschreiten,
 - 2. Landschaftselemente gemäß GLÖZ 8, soweit nicht für bestimmte Fördermaßnahmen diese ausdrücklich ausgeschlossen sind,
 - 3. Landschaftselemente und sonstige natürliche Merkmale mit einer Größe von weniger als 100 m², wenn deren Gesamtausmaß 6% der Gesamtfläche der landwirtschaftlichen Parzelle nicht überschreitet,
-- 4. Agroforststreifen als direkt an Ackerflächen angrenzende, ab dem Jahr 2020 neu angelegte Elemente, die mit Gehölzen, jedoch ausgenommen Gehölze der Arten Fertile Paulownia (Paulownia tomentosa), Götterbaum (Ailanthus altissima), Essigbaum (Rhus typhina), Chinesischer Talgbaum (Triadica sebifera), Mesquitebaum (Prosopis juliflora), Seidiger Nadelbusch (Hakea sericea), Kreuzstrauch (Baccharis halimifolia), Sommerflieder (Buddleja davidii), Robinie (Robinia pseudoacacia), Eschenahorn (Acer negundo), Rotesche (Fraxinus pennsylvanica), Späte Traubenkirsche (Prunus serotina), Gew. Schneebeere (Symphoricarpos albus), Ölweiden (Elaeagnus), bestockt sind. Agroforststreifen müssen eine durchschnittliche Breite von mindestens 2 m bzw. maximal 10 m aufweisen und mit einer Dichte von mindestens 10 bis maximal 25 Bäumen pro 100 Laufmeter sowie einem maximalen Baumabstand von 15 m bepflanzt sein. Der Agroforststreifen darf keiner Spezialkultur gemäß § 25 Abs. 4 entsprechen. Die Pflanzung von Sträuchern zwischen den Bäumen ist zulässig, sowie
-- 5. Mehrnutzenhecken als direkt an Ackerflächen angrenzende, ab dem Jahr 2023 bis 15. Mai des jeweiligen Antragsjahres neu angelegte Hecken mit überwiegend Sträuchern und Obstbäumen, welche im Rahmen eines von der fachlich zuständigen Landesdienststelle erstellten Konzeptes angelegt und in einem entsprechenden Layer im Invekos-GIS der AMA schlagbezogen erfasst und bestätigt werden. Mehrnutzenhecken müssen eine durchschnittliche Breite von mindestens 5 m bzw. maximal 20 m aufweisen. Der krautige Bereich ist dauerhaft zu begrünen und hat zumindest 20% zu umfassen.
+- 4. Agroforststreifen als direkt an Ackerflächen angrenzende, ab dem Jahr 2020 bis 15. Mai des jeweiligen Antragsjahres neu angelegte Elemente, die mit Gehölzen, jedoch ausgenommen Gehölze der Arten Fertile Paulownia (Paulownia tomentosa), Götterbaum (Ailanthus altissima), Essigbaum (Rhus typhina), Chinesischer Talgbaum (Triadica sebifera), Mesquitebaum (Prosopis juliflora), Seidiger Nadelbusch (Hakea sericea), Kreuzstrauch (Baccharis halimifolia), Sommerflieder (Buddleja davidii), Robinie (Robinia pseudoacacia), Eschenahorn (Acer negundo), Rotesche (Fraxinus pennsylvanica), Späte Traubenkirsche (Prunus serotina), Gew. Schneebeere (Symphoricarpos albus), Ölweiden (Elaeagnus), bestockt sind. Agroforststreifen müssen eine durchschnittliche Breite von mindestens 2 m bzw. maximal 10 m aufweisen und mit einer Dichte von mindestens 10 bis maximal 25 Bäumen pro 100 Laufmeter sowie einem maximalen Baumabstand von 15 m bepflanzt sein. Der Agroforststreifen darf keiner Spezialkultur gemäß § 25 Abs. 4 entsprechen. Die Pflanzung von Sträuchern zwischen den Bäumen ist zulässig, sowie
+- 5. Mehrnutzenhecken als direkt an Ackerflächen angrenzende, ab dem Jahr 2023 bis 15. Mai des jeweiligen Antragsjahres neu angelegte Hecken mit überwiegend Sträuchern und Obstbäumen, welche im Rahmen eines von der fachlich zuständigen Landesdienststelle erstellten Konzeptes angelegt und in einem entsprechenden Layer im Invekos-GIS der AMA schlagbezogen erfasst und bestätigt werden. Mehrnutzenhecken müssen eine durchschnittliche Breite von mindestens 5 m bzw. maximal 20 m aufweisen. Der krautige Bereich hat zumindest 20% zu umfassen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40275087","since":"2023-01-01","amended_by":"BGBl. II Nr. 1/2026"} -->
@@ -989,13 +989,13 @@ Beträgt der nach Abs. 3 bestimmte Prozentsatz mehr als 30%, so wird im Rahmen d
 (4) Abweichend von Abs. 3 ist für Förderanträge, die auf Basis von Aufrufen eingereicht werden, nur einmalig eine Nachreichfrist zur Vervollständigung des Förderantrags zu setzen.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40255965","since":"2023-09-29","amended_by":"BGBl. II Nr. 289/2023"} -->
+<!-- {"label":"§ 79","id":"NOR40275114","since":"2025-01-01","amended_by":"BGBl. II Nr. 1/2026"} -->
 
 **Einreichung Sektormaßnahmen Obst und Gemüse**
 § 79. (1) Das operationelle Programm ist bis zum 15. September des dem Kalenderjahr, mit dem das operationelle Programm beginnt, vorangegangenen Jahres einzureichen; davon abweichend ist ein im Jahr 2023 beginnendes operationelles Programm einschließlich des Jahresarbeitsprogramms 2023 bis 15. November 2022 sowie ein im Jahr 2024 beginnendes operationelles Programm einschließlich des Jahresarbeitsprogramms 2024 bis 30. September 2023 einzureichen.
 (2) Das Jahresarbeitsprogramm für das Folgejahr ist bis zum 15. September einzureichen.
 (3) Der Zahlungsantrag für die Endzahlung eines Jahresarbeitsprogramms ist bis zum 15. Februar des Folgejahres einzureichen.
-(4) Teilzahlungsanträge für den dem Monat der Vorlage jeweils vorangegangenen Dreimonatszeitraum sind bis 30. April bzw. 31. Juli und 31. Oktober einzureichen. Anträge auf Teilzahlungen unter 1 000 € sind nicht zulässig. Überschreitet die Höhe der Förderung für das Jahresarbeitsprogramm 100 000 €, sind jedenfalls Teilzahlungen zu beantragen.
+(4) Teilzahlungsanträge für den dem Monat der Vorlage jeweils vorangegangenen Dreimonatszeitraum sind bis 30. April bzw. 31. Juli und 31. Oktober einzureichen. Personalkosten des ersten Quartals dürfen mit dem zweiten Teilzahlungsantrag eingereicht werden. Anträge auf Teilzahlungen unter 1 000 € sind nicht zulässig. Überschreitet die Höhe der Förderung für das Jahresarbeitsprogramm 100 000 €, sind jedenfalls Teilzahlungen zu beantragen.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40255966","since":"2023-09-29","amended_by":"BGBl. II Nr. 289/2023"} -->
@@ -2885,7 +2885,7 @@ Im GAP-Strategieplan sind folgende Fördermaßnahmen mit dem Interventionscode u
 78-03 – Wissenstransfer (Bewusstseins-, Weiterbildung, Beratung sowie Pläne und Studien) für außerland- und forstwirtschaftliche Themenfelder
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40265916","since":"2024-08-06","amended_by":"BGBl. II Nr. 283/2024"} -->
+<!-- {"label":"Anl. 2","id":"NOR40275159","since":"2025-01-01","amended_by":"BGBl. II Nr. 1/2026"} -->
 
 **Anlage 2**
 Für die in Anhang III der Verordnung (EU) 2021/2115 genannten GLÖZ-Standards gelten folgende Mindeststandards:
@@ -2940,23 +2940,19 @@ Auf Dauer- und Spezialkulturflächen ist die Mindestbodenbedeckung erfüllt durc
   - b) mulchende, nicht wendende Bodenbearbeitung oder
   - c) Ausbringen von Häckselrückständen bzw. Belassen von Mulch.
 **GLÖZ 7:**
-- 1. Anbaudiversifizierung:
-Bei Landwirten, die über mehr als 10 ha Ackerfläche verfügen, darf die Hauptkultur maximal 75% der gesamten Ackerfläche des Betriebs einnehmen.
-- 2. Fruchtwechsel:
-Landwirte, die über mehr als 10 ha Ackerfläche verfügen, haben
-  - a) auf einem Ackerflächenanteil von mindestens 30% einen jährlichen Wechsel der Hauptkultur sowie
-  - b) auf allen Ackerflächen spätestens nach drei Jahren einen Wechsel der Hauptkultur
-sicherzustellen.
+Ab dem Antragsjahr 2025 können Landwirte für die Erfüllung dieses Standards zwischen Anbaudiversifizierung und Fruchtwechsel wählen.
+Anbaudiversifizierung:
+- 1. Landwirte, die über 10 und maximal 30 ha Ackerfläche verfügen, haben mindestens zwei verschiedene Kulturen auf der Ackerfläche anzubauen, wobei die Hauptkultur nicht mehr als 75% der gesamten Ackerfläche des Betriebs einnehmen darf.
+- 2. Landwirte, die über 30 ha Ackerfläche verfügen, haben mindestens drei verschiedene Kulturen auf der Ackerfläche anzubauen, wobei die Hauptkultur nicht mehr als 75% und die beiden größten Kulturen zusammen nicht mehr als 95% der gesamten Ackerfläche des Betriebs einnehmen dürfen.
+Fruchtwechsel:
+- 1. Landwirte, die über mehr als 10 ha Ackerfläche verfügen, haben auf einem Ackerflächenanteil von mindestens 30% einen jährlichen Wechsel der Hauptkultur sowie auf allen Ackerflächen spätestens nach drei Jahren einen Wechsel der Hauptkultur sicherzustellen und
+- 2. die Hauptkultur darf nicht mehr als 75% der gesamten Ackerfläche des Betriebs einnehmen.
 Davon ausgenommen sind folgende Kulturen: Brachefläche, Ackerflächen, die für die Erzeugung von Gras oder anderen Grünfutterpflanzen genutzt werden, Saatmais, mehrjährige Kulturen, mehrjährige Leguminosen sowie Flächen mit Gräsersaatgutvermehrung.
 Von diesem Standard ausgenommen sind Landwirte,
 - 1. bei denen mehr als 75% des Ackerlandes für die Erzeugung von Gras oder anderen Grünfutterpflanzen genutzt wird, brachliegendes Land ist, dem Anbau von Leguminosen oder einer Kombination dieser Nutzungen dient,
 - 2. deren Dauergrünlandanteil an den gesamten landwirtschaftlich genutzten Flächen mehr als 75% beträgt oder
 - 3. die gemäß der Verordnung (EU) 2018/848 wirtschaftende Betriebe sind.
 Für Zwecke des GLÖZ 7 ist „Kultur“ eine Pflanze, die einer botanischen Art angehört, wobei Winterung und Sommerung als eine Kultur gelten.
-Für das Antragsjahr 2023 ist das Erfordernis des jährlichen Wechsels der Hauptkultur auf mindestens 30% der Ackerfläche nicht einzuhalten.
-Ab dem Antragsjahr 2025 können Landwirte für die Erfüllung dieses Standards zwischen Anbaudiversifizierung und Fruchtwechsel wählen, wobei bei der Anbaudiversifizierung abweichend von Z 1 folgende Mindestanforderungen einzuhalten sind:
-- 1. Landwirte, die über 10 und maximal 30 ha Ackerfläche verfügen, haben mindestens 2 verschiedene Kulturen auf der Ackerfläche anzubauen, wobei die Hauptkultur nicht mehr als 75% der gesamten Ackerfläche des Betriebs einnehmen darf.
-- 2. Landwirte, die über 30 ha Ackerfläche verfügen, haben mindestens 3 verschiedene Kulturen auf der Ackerfläche anzubauen, wobei die Hauptkultur nicht mehr als 75% und die beiden größten Kulturen zusammen nicht mehr als 95% der gesamten Ackerfläche des Betriebs einnehmen dürfen.
 **GLÖZ 8:**
 - 1. Landwirte, die über mehr als 10 ha Ackerfläche verfügen, haben mindestens 4% der angemeldeten Ackerfläche des Betriebs als nichtproduktive Flächen und Landschaftselemente (Stilllegungsfläche) auszuweisen durch
   - a) brachliegende Flächen,
