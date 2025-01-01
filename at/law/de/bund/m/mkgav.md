@@ -25,19 +25,19 @@ language_status: "official"
 (3) Verweisungen in dieser Verordnung auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40209083","since":"2019-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40266362","since":"2025-01-01","amended_by":"BGBl. II Nr. 320/2024"} -->
 
 **Ziele der Grundausbildung**
 § 2. (1) Ziel der Grundausbildung ist es, durch eine möglichst enge Verknüpfung von Theorie und Praxis den Auszubildenden diejenigen berufsspezifischen und praxisrelevanten Kenntnisse, Fähigkeiten und Fertigkeiten sowie sozialen Kompetenzen zu vermitteln, die zu einer qualitativ hochwertigen Erfüllung der in § 1 Abs. 1 genannten Aufgaben erforderlich sind. Besonderes Augenmerk ist dabei auf die sich aus der besonderen Stellung der Justiz im Staatsgefüge ergebenden hohen fachlichen und ethischen Anforderungen sowie die für die Bediensteten daraus resultierenden besonderen Pflichten und Verhaltensanforderungen zu legen.
 (2) Dabei haben – jeweils in enger Verschränkung mit der durch Schulung am Arbeitsplatz erfolgenden praktischen Ausbildung –
-- 1. die verpflichtend zu absolvierenden Grundlagenmodule das für eine Tätigkeit im Justizdienst absolut unabdingbare Grundwissen, insbesondere über die Organisation und Funktionsweise der Justiz, das sich durch die besondere Stellung der Justiz im Staatsgefüge gebietende Verhalten im Dienst und die justizspezifischen IT-Anwendungen,
-- 2. die verpflichtend zu absolvierenden Pflichtmodule die für die tägliche Arbeit erforderlichen rechtlichen Kenntnisse und deren praktische Anwendung sowie
-- 3. die fakultativen Wahlmodule darüber hinausgehende spezielle Kenntnisse, die für eine Tätigkeit in ausgewählten Bereichen (Grundbuch, Firmenbuch, Beglaubigung und Rechnungsführung) erforderlich sind,
+| 1. | die verpflichtend zu absolvierenden Grundlagenmodule das für eine Tätigkeit im Justizdienst absolut unabdingbare Grundwissen, insbesondere über die Organisation und Funktionsweise der Justiz, das sich durch die besondere Stellung der Justiz im Staatsgefüge gebietende Verhalten im Dienst und die justizspezifischen IT-Anwendungen, |
+| 2. | die verpflichtend zu absolvierenden Pflichtmodule die für die tägliche Arbeit erforderlichen rechtlichen Kenntnisse und deren praktische Anwendung sowie |
+| (Anm.: 3.) | die fakultativen Wahlmodule darüber hinausgehende Kenntnisse, die einer erweiterten bzw. vertiefenden Ausbildung dienen sollen, |
 zu vermitteln.
 (3) Die an den Grundausbildungslehrgängen Teilnehmenden sind zur Selbständigkeit und Mitarbeit anzuleiten; zielführendes persönliches Lernmanagement und Selbständigkeit im Wissenserwerb sind zu fördern.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40209084","since":"2019-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40266363","since":"2025-01-01","amended_by":"BGBl. II Nr. 320/2024"} -->
 
 **2. Abschnitt**
 **Gestaltung und Organisation**
@@ -45,15 +45,15 @@ zu vermitteln.
 § 3. (1) Die Grundausbildungen nach der vorliegenden Verordnung werden in modularer Form abgehalten. Dabei haben sich die theoretischen Module mit den Zeiten praktischer Verwendung abzuwechseln, sodass zwischen den theoretischen Ausbildungsteilen in den Modulen jeweils Zeiten praktischer Verwendung liegen.
 (2) In begründeten Ausnahmefällen können einzelne Module ausnahmsweise auch zu einem Block zusammengezogen werden, wobei dies pro Grundausbildung maximal drei Module betreffen darf. Der modulare Charakter der Grundausbildung und die möglichst enge Verschränkung zwischen theoretischer und praktischer Wissensvermittlung dürfen durch die Abhaltung eines Modulblocks nicht verloren gehen.
 (3) Die Grundausbildung ist jeweils innerhalb der nach den Bestimmungen der §§ 66 und 67 VBG vorgesehenen Zeiträume abzulegen.
-(4) Die Grundlagenmodule (§§ 11 und 14) stellen für die Vertragsbediensteten die für den Abschluss der v 4-Ausbildungsphase erforderliche Grundausbildung dar und vermitteln Beamtinnen und Beamten die gemäß Z 4.5. der Anlage 1 zum BDG 1979 für die Verwendungsgruppe A 4 erforderlichen Kenntnisse und Fähigkeiten beziehungsweise Fertigkeiten.
+(4) Die Grundlagenmodule (§§ 11 und 14) stellen die für die Vertragsbediensteten der Entlohnungsgruppe v4 erforderliche Grundausbildung dar und vermitteln Beamtinnen und Beamten die gemäß Z 4.5. der Anlage 1 zum BDG 1979 für die Verwendungsgruppe A 4 erforderlichen Kenntnisse und Fähigkeiten beziehungsweise Fertigkeiten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40209085","since":"2019-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40266364","since":"2025-01-01","amended_by":"BGBl. II Nr. 320/2024"} -->
 
 **Kursabwicklung und Zulassung**
 § 4. (1) Die Grundausbildungslehrgänge sind von der Präsidentin oder dem Präsidenten des jeweiligen Oberlandesgerichts (im Kanzleibereich erforderlichenfalls auch von der jeweiligen Oberstaatsanwaltschaft) einzurichten.
-(2) Im Interesse der Verwaltungsvereinfachung kann das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz sowohl für Ausbildungslehrgänge als auch für einzelne Ausbildungsmodule die Durchführung gemeinsamer Kurse für Ausbildungsteilnehmerinnen und Ausbildungsteilnehmer aus mehreren Oberlandesgerichts- oder Oberstaatsanwaltschaftssprengeln anordnen, mit deren Durchführung jeweils eine Präsidentin oder ein Präsident eines Oberlandesgerichts oder eine Oberstaatsanwaltschaft beauftragt wird.
-(3) Auch außerhalb gemeinsamer Lehrgänge nach Abs. 2 kann mit Zustimmung des Bundesministeriums für Verfassung, Reformen, Deregulierung und Justiz erforderlichenfalls die Zuweisung zu einem von der Präsidentin oder dem Präsidenten eines anderen Oberlandesgerichts oder von einer anderen Oberstaatsanwaltschaft veranstalteten Ausbildungslehrgang erfolgen.
+(2) Im Interesse der Verwaltungsvereinfachung kann das Bundesministerium für Justiz sowohl für Ausbildungslehrgänge als auch für einzelne Ausbildungsmodule die Durchführung gemeinsamer Kurse für Ausbildungsteilnehmerinnen und Ausbildungsteilnehmer aus mehreren Oberlandesgerichts- oder Oberstaatsanwaltschaftssprengeln anordnen, mit deren Durchführung jeweils eine Präsidentin oder ein Präsident eines Oberlandesgerichts oder eine Oberstaatsanwaltschaft beauftragt wird.
+(3) Auch außerhalb gemeinsamer Lehrgänge nach Abs. 2 kann mit Zustimmung des Bundesministeriums für Justiz erforderlichenfalls die Zuweisung zu einem von der Präsidentin oder dem Präsidenten eines anderen Oberlandesgerichts oder von einer anderen Oberstaatsanwaltschaft veranstalteten Ausbildungslehrgang erfolgen.
 (4) Zulassungserfordernisse zu einem Ausbildungslehrgang sind jeweils das Vorliegen
 - 1. der planstellen-, bedarfs- und eignungsmäßigen sowie
 - 2. der in den folgenden Bestimmungen definierten prüfungs- und praxismäßigen
@@ -89,26 +89,29 @@ an der Teilnahme gehindert, so sind sie zu dem der Beendigung der in Z 1 bis 5 a
 - 3. zählt die Zeit einer Teilzeitbeschäftigung für die Berechnung der Dauer der praktischen Verwendung im Umfang des jeweiligen Beschäftigungsausmaßes.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40209088","since":"2019-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40266365","since":"2025-01-01","amended_by":"BGBl. II Nr. 320/2024"} -->
 
 **Vortragende und didaktische Grundsätze**
 § 7. (1) Als Vortragende oder Trainerinnen und Trainer in den einzelnen Modulen sind fachlich und didaktisch qualifizierte Bedienstete des Justizressorts heranzuziehen, die auch über die erforderliche persönliche und soziale Kompetenz verfügen und die sich in ihrem Fachgebiet gemäß den Anforderungen der modernen Erwachsenenbildung regelmäßig weiterbilden.
 (2) Die Vortragenden haben über die Leistungen der Auszubildenden und ihre Mitarbeit während der Grundausbildung schriftliche Aufzeichnungen zu führen, die für das Ergebnis der jeweiligen Teilprüfung zu berücksichtigen (§ 8 Abs. 5) und auf Aufforderung der Präsidentin oder dem Präsidenten des Oberlandesgerichts oder der Oberstaatsanwaltschaft vorzulegen sind.
 (3) Gegenstände mit Informationstechnik-Bezügen sind – unter besonderer Berücksichtigung der für die Verfahrensautomation Justiz bestehenden Verfahrensvorschriften sowie der justizspezifischen Layoutvorgaben – unter Verwendung von Bildschirmarbeitsplätzen zu unterrichten. Zur Grundausbildung sind daher nicht mehr Auszubildende zuzulassen, als in der vorgesehenen Schulungseinrichtung Bildschirmarbeitsplätze zu Ausbildungszwecken zur Verfügung stehen.
-(4) Soweit dies zweckmäßig ist, können bei der Gestaltung des Unterrichts auch interaktive Lehr- und Lernmethoden (e-Learning-Systeme) unterstützend eingesetzt werden. Werden vom Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz in Schriftform oder auf elektronischem Weg Schulungsunterlagen zur Verfügung gestellt, sind diese zu verwenden.
+(4) Soweit dies zweckmäßig ist, können bei der Gestaltung des Unterrichts auch interaktive Lehr- und Lernmethoden (e-Learning-Systeme) unterstützend eingesetzt werden. Werden vom Bundesministerium für Justiz in Schriftform oder auf elektronischem Weg Schulungsunterlagen zur Verfügung gestellt, sind diese zu verwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40209089","since":"2019-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40266366","since":"2025-01-01","amended_by":"BGBl. II Nr. 320/2024"} -->
 
 **Prüfungsordnung**
 § 8. (1) Die in der jeweiligen Grundausbildung erworbenen Kenntnisse und Fähigkeiten sind im Rahmen der Dienstprüfung (§ 28 BDG 1979) nachzuweisen.
-(2) Die Dienstprüfung setzt sich aus zwei Teilprüfungen zusammen, die am Ende des Grundmoduls und im Rahmen des als Pflichtmodul ausgestalteten Prüfungsmoduls zu absolvieren sind. Die Zuweisung zur Dienstprüfung und zu den Prüfungsmodulen erfolgt von Amts wegen durch die Präsidentin oder den Präsidenten des Oberlandesgerichts oder durch die Oberstaatsanwaltschaft. Die nähere Ausgestaltung dieser Prüfungen ergibt sich aus den §§ 11 Abs. 9 und 10, 12 Abs. 3 bis 5, 15 und 16 Abs. 5 bis 7.
+(2) Die Dienstprüfung setzt sich aus zwei Teilprüfungen zusammen, die
+- 1. am Ende des Grundmoduls und
+- 2. am Ende des Ausbildungslehrgangs (§ 12 Abs. 2) oder im Rahmen des als Pflichtmodul ausgestalteten Prüfungsmoduls (§ 16 Abs. 1 Z 4) zu absolvieren sind.
+Die Zuweisung zur Dienstprüfung bzw. zum Prüfungsmodul erfolgt von Amts wegen durch die Präsidentin oder den Präsidenten des Oberlandesgerichts oder durch die Oberstaatsanwaltschaft. Die nähere Ausgestaltung dieser Prüfungen ergibt sich aus den §§ 11 Abs. 9 und 10, 12 Abs. 4, 15 und 16 Abs. 5 bis 7.
 (3) Die Prüferinnen und Prüfer, die die einzelnen Teilprüfungen abhalten, sowie die- oder derjenige unter ihnen, die oder der den Vorsitz führt, werden aus dem Kreis der Mitglieder der Prüfungskommission (§ 9) von der Präsidentin oder dem Präsidenten des Oberlandesgerichts oder der Oberstaatsanwaltschaft bestellt, wobei tunlichst darauf zu achten ist, dass die Prüferinnen und Prüfer auch den Fachvortrag in einzelnen Modulen übernehmen.
-(4) Soweit vom Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz Fragenkataloge für die Teilprüfungen veröffentlicht wurden, sind diese Kataloge in ihrer aktuellsten Fassung zur Abhaltung der Teilprüfungen heranzuziehen.
+(4) Soweit vom Bundesministerium für Justiz Fragenkataloge für die Teilprüfungen veröffentlicht wurden, sind diese Kataloge in ihrer aktuellsten Fassung zur Abhaltung der Teilprüfungen heranzuziehen.
 (5) Das Ergebnis einer Teilprüfung ist von den die Prüfung abhaltenden Prüferinnen und Prüfern unter Beachtung der sich aus den Berichten der Vortragenden oder aus Eigenem ergebenden Wahrnehmungen über die Mitarbeit und das Engagement während der Modultage sowie die in praktischen Übungen, insbesondere aus dem Bereich der IT, erwiesenen Kenntnisse und Fähigkeiten nach den Grundsätzen des § 31 Abs. 5 BDG 1979 festzulegen.
 (6) Nicht bestandene Teilprüfungen können jeweils zweimal wiederholt werden. Die Reprobationsfrist soll dabei jeweils zumindest vier Wochen betragen. Die zweite Wiederholung einer Teilprüfung hat vor einem Prüfungssenat stattzufinden, der sich aus drei Prüferinnen und Prüfern zusammensetzt, die von der Präsidentin oder dem Präsidenten des Oberlandesgerichts oder der Oberstaatsanwaltschaft aus der Prüfungskommission (§ 9) ausgewählt werden, wobei jene Prüferinnen und Prüfer, die bereits an der Teilprüfung oder der ersten Wiederholungsprüfung mitgewirkt haben, von der Zugehörigkeit zum Prüfungssenat der zweiten Wiederholungsprüfung ausgeschlossen sind.
 (7) Die Beurteilung und Benotung der Dienstprüfung erfolgt unter Einschluss der Ergebnisse aller Teilprüfungen. Das Gesamtergebnis ist mit „Bestanden“ (gegebenenfalls mit Auszeichnung aus einer oder beiden Teilprüfungen) zu beurteilen, sofern alle Teilprüfungen positiv absolviert wurden, andernfalls mit „Nicht bestanden“.
-(8) Über die bestandene Dienstprüfung ist von der oder dem Vorsitzenden gemäß Abs. 3 ein Zeugnis (Anlage 5) auszustellen, in dem die Ergebnisse der Teilprüfungen und die absolvierten Wahlmodule anzuführen sind. Gegebenenfalls sind bei einer oder beiden Teilprüfungen die Worte „mit Auszeichnung bestanden“ anzufügen (§ 31 Abs. 5 BDG 1979). Allfällige Anrechnungen (§ 30 BDG 1979) sind festzuhalten.
+(8) Über die bestandene Dienstprüfung ist von der oder dem Vorsitzenden gemäß Abs. 3 ein Zeugnis (Anlage 4) auszustellen, in dem die Ergebnisse der Teilprüfungen und die absolvierten Wahlmodule anzuführen sind. Gegebenenfalls sind bei einer oder beiden Teilprüfungen die Worte „mit Auszeichnung bestanden“ anzufügen (§ 31 Abs. 5 BDG 1979). Allfällige Anrechnungen (§ 30 BDG 1979) sind festzuhalten.
 (9) Das Original des Zeugnisses ist der oder dem Auszubildenden auszuhändigen. Eine Zweitschrift des Zeugnisses ist gemeinsam mit allfälligen Teilprüfungsprotokollen und den Ergebnissen schriftlicher Prüfungsarbeiten im Personalakt abzulegen.
 
 ## § 9
@@ -120,29 +123,28 @@ an der Teilnahme gehindert, so sind sie zu dem der Beendigung der in Z 1 bis 5 a
 (3) Personen, die zum Mitglied der Prüfungskommission bestellt werden, haben unabhängig von der Bedienstetengruppe, der sie angehören, neben den in § 29 Abs. 1 BDG 1979 angeführten Qualifikationen über besondere Praxis- und Vortragserfahrung und über besondere, das durchschnittliche Maß übersteigende theoretische und praktische Kenntnisse und Fähigkeiten zu verfügen. Sie müssen überdies bereit sein, als Vortragende in den Modulen der Grundausbildung aufzutreten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40257702","since":"2023-12-15","amended_by":"BGBl. II Nr. 381/2023"} -->
+<!-- {"label":"§ 10","id":"NOR40266367","since":"2025-01-01","amended_by":"BGBl. II Nr. 320/2024"} -->
 
 **3. Abschnitt**
 **Modulare Grundausbildung für Kanzleibedienstete**
 § 10. (1) Die modulare Grundausbildung für Kanzleibedienstete setzt sich zusammen aus
 - 1. verpflichtend zu absolvierenden Grundlagenmodulen (§ 11),
 - 2. verpflichtend zu absolvierenden Pflichtmodulen (§ 12),
-- 3. fakultativen Wahlmodulen (§ 13),
+- 3. fakultativen Wahlmodulen und praktischen Übungen (§ 13),
 - 4. Zeiten der praktischen Verwendung (Schulung am Arbeitsplatz) und
 - 5. Verhandlungsbesuchen.
-(2) Die Abfolge der in Abs. 1 Z 1 bis 3 genannten Module ist nach Maßgabe der dienstlichen Interessen und der praktischen Erfordernisse festzulegen, wobei die Absolvierung der Grundlagenmodule Voraussetzung für die Teilnahme an den Pflicht- und Wahlmodulen und das Prüfungsmodul jedenfalls als letztes der Pflichtmodule zu absolvieren ist.
-(3) Bei der Festlegung der Modulabfolge ist auf die jeweils zu absolvierende praktische Verwendung (Abs. 4) Bedacht zu nehmen. Sie ist zwischen dem Abschluss der Grundlagenmodule und dem Beginn des Prüfungsmoduls zu absolvieren. Bei der Einteilung ist nach Maßgabe der dienstlichen Erfordernisse ein möglichst enger zeitlicher Zusammenhang zwischen der praktischen Verwendung in einer Sparte und der Teilnahme an dem damit korrespondierenden Pflichtmodul (Strafrecht, Zivilrecht, Außerstreitrecht oder Exekutions- und Insolvenzrecht) herzustellen.
-(4) Die praktische Verwendung hat über einen Zeitraum von grundsätzlich 180 Arbeitstagen auf dem Stammarbeitsplatz primär in jener Sparte oder in jenen Sparten zu erfolgen, in der oder denen die oder der Bedienstete zukünftig Verwendung finden soll. Die Ausbildungsdauer hat in jeder dieser Sparten zumindest 25 Tage zu umfassen. Überdies ist der oder dem Bediensteten Einblick in die anderen Sparten zu gewähren, wobei die Verwendung zumindest 15 Arbeitstage pro Sparte zu dauern hat und dabei sicherzustellen ist, dass das für die erfolgreiche Absolvierung der theoretischen Grundausbildung erforderliche Basiswissen (in Zivil-, Exekutions- Außerstreit- und Strafabteilungen) nicht bloß vermittelt, sondern darüber hinaus auch verfestigt wird. Dabei gilt:
-- 1. Der Verwendung in einer Strafabteilung ist die Verwendung bei einer Staatsanwaltschaft und der Verwendung in einer Zivilabteilung die Verwendung in einer Grundbuchsabteilung gleichzuhalten.
-- 2. Nicht länger als drei Jahre vor Prüfungsantritt bei einem Gericht oder einer Staatsanwaltschaft zurückgelegte
+(2) Die Abfolge der in Abs. 1 Z 1 bis 3 genannten Module ist nach Maßgabe der dienstlichen Interessen und der praktischen Erfordernisse festzulegen, wobei die Absolvierung der Grundlagenmodule Voraussetzung für die Teilnahme an den Pflicht- und Wahlmodulen ist.
+(3) Bei der Festlegung der Modulabfolge ist auf die praktische Verwendung (Abs. 4) Bedacht zu nehmen.
+(4) Die praktische Verwendung hat über einen Zeitraum von zumindest sechs Monaten auf dem Stammarbeitsplatz zu erfolgen, wobei abhängig von den Anforderungen an den Arbeitsplatz und nach Maßgabe der organisatorischen Möglichkeiten die Bediensteten innerhalb dieser sechs Monate für die Dauer von mindestens vier und höchstens acht Wochen einem Rotationsarbeitsplatz zugeteilt werden können. Im Übrigen gilt:
+- 1. Nicht länger als drei Jahre vor Prüfungsantritt bei einem Gericht oder einer Staatsanwaltschaft zurückgelegte
   - a) Dienstzeiten und
   - b) Ausbildungszeiten als Verwaltungsassistentin oder Verwaltungsassistent sowie als Verwaltungspraktikantin oder Verwaltungspraktikant
-in einer Kanzlei oder Teamassistenz können von der nachgeordneten Dienstbehörde bis zum Höchstausmaß von 120 Arbeitstagen in die praktische Verwendung eingerechnet werden, wobei dadurch die Gesamtdauer der praktischen Verwendung 60 Arbeitstage nicht unterschreiten darf.
-- 3. Bei einem Wechsel in eine andere Sparte ist sicherzustellen, dass die oder der Bedienstete mit Beginn der neuen Verwendung die erforderliche praktische Einschulung im Ausmaß von zumindest 25 Arbeitstagen erhält, wenn sie oder er in dieser Sparte in den letzten drei Jahren nicht tätig war.
+in einer Kanzlei oder Teamassistenz können von der nachgeordneten Dienstbehörde in die praktische Verwendung eingerechnet werden.
+- 2. Bei einem Wechsel in eine andere Sparte ist sicherzustellen, dass die oder der Bedienstete mit Beginn der neuen Verwendung die erforderliche praktische Einschulung im Ausmaß von zumindest 25 Arbeitstagen erhält, wenn sie oder er in dieser Sparte in den letzten drei Jahren nicht tätig war.
 (5) Zur Förderung eines besseren Verständnisses der inhaltlichen Zusammenhänge sind im Rahmen der modularen Grundausbildung Verhandlungsbesuche in Zivil- und Strafsachen im Ausmaß von zumindest jeweils einem Halbtag vorzusehen. Die Auswahl der Verhandlungen und die Festlegung des Zeitpunkts innerhalb der Ausbildung haben nach didaktischen und praktischen Gesichtspunkten zu erfolgen, wobei insbesondere auch auf eine begleitende Betreuung durch Modulvortragende Wert zu legen ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40209092","since":"2019-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40266368","since":"2025-01-01","amended_by":"BGBl. II Nr. 320/2024"} -->
 
 **Grundlagenmodule**
 § 11. (1) Grundlagenmodule sind
@@ -151,45 +153,48 @@ in einer Kanzlei oder Teamassistenz können von der nachgeordneten Dienstbehörd
 (2) Das Einführungsmodul dient der Vermittlung jener Basiskenntnisse, die am Beginn der Tätigkeit für die Justiz benötigt werden, um die damit verbundenen Aufgaben überhaupt wahrnehmen zu können. Es ist von allen neu aufgenommenen v 4- und v 3-Bediensteten tunlichst im Rahmen eines einmonatigen Dienstverhältnisses auf Probe (§ 4 Abs. 3 zweiter Satz VBG) zu absolvieren. Die Zuweisung zum Einführungsmodul erfolgt in diesen Fällen mit Beginn des Dienstverhältnisses auf Probe. Dienstort im Sinne der Reisegebührenvorschrift 1955, BGBl. Nr. 133, ist der jeweilige Ausbildungsort.
 (3) Soweit das Einführungsmodul von Auszubildenden bereits im Rahmen einer vorangegangenen Lehre oder eines Verwaltungspraktikums bei der Justiz absolviert wurde, muss es – ungeachtet der Bestimmungen des § 30 BDG 1979 – nicht erneut absolviert werden.
 (4) Das Einführungsmodul ist tunlichst an fünf aufeinanderfolgenden Tagen abzuhalten. Die in der Anlage 1 angeführten Lehrinhalte sind im Umfang der dort ausgewiesenen Stundenzahlen mit den jeweils angeführten Lernzielen zu unterrichten. Die Reihenfolge der Lehrinhalte ist nach den praktischen und didaktischen Erfordernissen festzulegen.
-(5) Das Grundmodul dient der Vermittlung allgemeiner Kenntnisse über die Justiz, ihrer Organisation und Funktionsweise, der sich aus der besonderen Stellung der Justiz ergebenden besonderen Verhaltensanforderungen und der justizspezifischen IT-Anwendungen in einer gegenüber dem Einführungsmodul vertiefenden Weise. Die Absolvierung des Einführungsmoduls ist daher Voraussetzung für die Teilnahme am Grundmodul.
+(5) Das Grundmodul dient der Vermittlung allgemeiner Kenntnisse über die Justiz, ihre Organisation und Funktionsweise, die sich aus der besonderen Stellung der Justiz ergebenden besonderen Verhaltensanforderungen und die justizspezifischen IT-Anwendungen in einer gegenüber dem Einführungsmodul vertiefenden Weise. Die Absolvierung des Einführungsmoduls ist daher Voraussetzung für die Teilnahme am Grundmodul.
 (6) Zu Beginn des Grundmoduls sind an einem Tag (acht Stunden) die wesentlichen Inhalte des Einführungsmoduls zu wiederholen. Dieser Wiederholungstag kann entfallen, wenn das Grundmodul in unmittelbarem zeitlichem Zusammenhang mit dem Einführungsmodul, längstens innerhalb eines Jahres, absolviert wird.
 (7) Die Lehrinhalte des Grundmoduls, wie dargestellt in Anlage 1, sind an sieben aufeinanderfolgenden Tagen im Umfang der in der Anlage ausgewiesenen Stundenzahlen mit den jeweils angeführten Lernzielen zu unterrichten. Die Reihenfolge der Lehrinhalte ist nach den praktischen und didaktischen Erfordernissen festzulegen, wobei die unter dem Titel „Kommunikation“ zusammengefassten Inhalte tunlichst an den Beginn zu stellen sind.
 (8) Das Ende des Grundmoduls bildet – vor der am zehnten Tag abzuhaltenden Prüfung (Abs. 9) – ein Wiederholungstag, an dem die prüfungsrelevanten Inhalte zu wiederholen sind und auf offene Fragen der Auszubildenden einzugehen ist.
 (9) Das Grundmodul endet mit einer mündlichen Prüfung, in der das Erreichen der Lernziele der Grundlagenmodule, wie dargestellt in Anlage 1, zu überprüfen ist.
-(10) Das Prüfungsgespräch ist von zwei Mitgliedern der Prüfungskommission abzuhalten, die jedenfalls dem Kreis der Vortragenden der Grundlagenmodule anzugehören und tunlichst im Grundmodul vorgetragen haben, wobei eine Prüferin oder ein Prüfer die IT-Inhalte und eine Prüferin oder ein Prüfer alle anderen Inhalte des Grundmoduls zu prüfen hat. Die mündliche Prüfung kann mit mehreren Kandidatinnen und Kandidaten gleichzeitig abgehalten werden, wobei die Dauer des auf eine Kandidatin oder einen Kandidaten entfallenden Prüfungsgesprächs insgesamt eine Stunde nicht überschreiten soll.
+(10) Das Prüfungsgespräch ist von zwei Mitgliedern der Prüfungskommission abzuhalten, die jedenfalls dem Kreis der Vortragenden der Grundlagenmodule anzugehören und tunlichst im Grundmodul vorgetragen haben, wobei eine Prüferin oder ein Prüfer die IT-Inhalte und eine Prüferin oder ein Prüfer alle anderen Inhalte des Grundmoduls zu prüfen hat. Die mündliche Prüfung kann mit mehreren Kandidatinnen und Kandidaten gleichzeitig abgehalten werden, wobei die Dauer des auf eine Kandidatin oder einen Kandidaten entfallenden Prüfungsgesprächs insgesamt eine halbe Stunde nicht überschreiten soll.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40209093","since":"2019-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40266369","since":"2025-01-01","amended_by":"BGBl. II Nr. 320/2024"} -->
 
 **Pflichtmodule**
-§ 12. (1) Pflichtmodule sind
+§ 12. (1) Pflichtmodule dienen der Vermittlung des spartenspezifischen theoretischen Fachwissens und sind
+- 1. das dreitägige Modul Strafrecht,
+- 2. das dreitägige Modul Zivilrecht,
+- 3. das dreitägige Modul Außerstreitrecht,
+- 4. das zweitägige Modul Exekutions- und Insolvenzrecht sowie
+- 5. das eintägige Modul Gebühren und Kosten.
+(2) Die in Abs. 1 Z 1 bis 5 genannten Pflichtmodule sind in Form eines fünfzehntägigen Ausbildungslehrgangs abzuhalten, in dem die Inhalte laut Anlage 2 vermittelt werden. Der 13. Tag des Lehrgangs dient der Wiederholung, der 14. Tag der Vorbereitung auf die Abschlussprüfung und der letzte Tag der Abhaltung der Abschlussprüfung. Die Reihenfolge der Lehrinhalte ist nach den praktischen und didaktischen Erfordernissen festzulegen.
+(3) Absolvierte Wahlmodule nach § 13 Abs. 1 Z 1 bis 5 können auf den Lehrgang angerechnet werden, die Lehrinhalte bleiben aber im Umfang der Pflichtmodule dennoch Gegenstand der Abschlussprüfung (Abs. 4).
+(4) Die Abschlussprüfung besteht aus einem kommissionellen Fachgespräch. Sie ist von drei Mitgliedern der Prüfungskommission abzunehmen, die tunlichst auch in den Pflichtmodulen vorgetragen haben, und kann mit mehreren Kandidatinnen und Kandidaten gleichzeitig abgehalten werden, wobei die Dauer des auf eine Kandidatin oder einen Kandidaten entfallenden Prüfungsteils insgesamt eine halbe Stunde nicht überschreiten soll.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40266370","since":"2025-01-01","amended_by":"BGBl. II Nr. 320/2024"} -->
+
+**Wahlmodule und praktische Übungen**
+§ 13. (1) Wahlmodule sind
 - 1. das fünftägige Modul Strafrecht,
 - 2. das sechstägige Modul Zivilrecht,
 - 3. das sechstägige Modul Außerstreitrecht,
 - 4. das viertägige Modul Exekutions- und Insolvenzrecht,
-- 5. das viertägige Modul Gebühren und Kosten sowie
-- 6. das elftägige Prüfungsmodul.
-(2) Die in Abs. 1 Z 1 bis 5 genannten Pflichtmodule sind jeweils an aufeinanderfolgenden Tagen abzuhalten. Die in der Anlage 2 angeführten Lehrinhalte sind im Umfang der dort ausgewiesenen Stundenzahlen mit den jeweils angeführten Lernzielen zu unterrichten. Die Reihenfolge der Lehrinhalte ist nach den praktischen und didaktischen Erfordernissen festzulegen.
-(3) Voraussetzung für die Teilnahme am Prüfungsmodul ist die Absolvierung aller übrigen Pflichtmodule sowie der vorgesehenen Praxiszeiten (§ 10 Abs. 4). Das Prüfungsmodul dient der Wiederholung und abschließenden Überprüfung des Erreichens der Lernziele wie dargestellt in Anlage 2.
-(4) In den ersten drei Tagen des Prüfungsmoduls haben die Auszubildenden die Inhalte der Pflichtmodule selbständig zu wiederholen. Hierauf folgt ein fünftägiger Wiederholungskurs, in dem die prüfungsrelevanten Inhalte zu wiederholen sind. Der Wiederholungskurs ist dabei tunlichst so auszugestalten, dass zumindest Teile des Kursvortrags von jenen Vortragenden gehalten werden, die in der Folge auch die Prüfung abnehmen. Anschließend an zwei weitere Tage, die der selbständigen Prüfungsvorbereitung dienen, findet die Abschlussprüfung über die Pflichtmodule statt.
-(5) Die Abschlussprüfung setzt sich aus einem kommissionellen Fachgespräch und einer praktischen Überprüfung der IT-Kenntnisse am PC mit besonderem Schwerpunkt auf der Verfahrensautomation Justiz zusammen. Sie ist von drei Mitgliedern der Prüfungskommission abzunehmen, die tunlichst auch in den Pflichtmodulen vorgetragen haben, und kann mit mehreren Kandidatinnen und Kandidaten gleichzeitig abgehalten werden, wobei die Dauer des auf eine Kandidatin oder einen Kandidaten entfallenden Prüfungsteils insgesamt eine Stunde nicht überschreiten soll.
-
-## § 13
-<!-- {"label":"§ 13","id":"NOR40209094","since":"2019-01-01"} -->
-
-**Wahlmodule**
-§ 13. (1) Wahlmodule sind
-- 1. das fünftägige Modul Grundbuch,
-- 2. das viertägige Modul Firmenbuch sowie
-- 3. das zweitägige Modul Beglaubigung und Rechnungsführung.
-(2) Die Wahlmodule vermitteln Kenntnisse und Fertigkeiten in Bereichen, die nicht alle Kanzleibedienstete gleichermaßen benötigen, und sind daher nur von einem Teil der Auszubildenden zu absolvieren.
-(3) Ob und welche Wahlmodule von einer oder einem Auszubildenden zu absolvieren sind, ist im Einvernehmen zwischen der oder dem Auszubildenden und der Dienstbehörde festzulegen, wobei auf besondere Interessen und Fortentwicklungswünsche der oder des Auszubildenden sowie auf einen bereits bestehenden oder zukünftig zu erwartenden Bedarf nach in bestimmten Bereichen ausgebildeten Bediensteten abzustellen ist.
-(4) Soweit die Teilnahme einer oder eines Bediensteten an einem oder mehreren Wahlmodulen erst nach der Absolvierung des Prüfungsmoduls erfolgt, ist mit der Verleihung des Prüfungszeugnisses bis zur Absolvierung des- oder derselben zuzuwarten. Das Wahlmodul muss aber jedenfalls in einem engen zeitlichen Zusammenhang mit den übrigen Modulen stehen.
-(5) Die Wahlmodule sind jeweils an aufeinanderfolgenden Tagen abzuhalten. Die in der Anlage 3 angeführten Lehrinhalte sind im Umfang der dort ausgewiesenen Stundenzahlen mit den jeweils angeführten Lernzielen zu unterrichten. Die Reihenfolge der Lehrinhalte ist nach den praktischen und didaktischen Erfordernissen festzulegen.
-(6) Eine Prüfung über die Inhalte der Wahlmodule findet nicht statt, im Prüfungszeugnis ist lediglich die Teilnahme zu vermerken. Soweit eine Auszubildende oder ein Auszubildender die Lernziele in einer für die oder den Vortragende/n erkennbaren Art und Weise deutlich verfehlt, kann der Teilnahmevermerk im Prüfungszeugnis nach Erörterung mit der oder dem Auszubildenden und der oder dem für die Ausbildung zuständigen Präsidentin des Oberlandesgerichts oder Präsidenten des Oberlandesgerichts oder Oberstaatsanwaltschaft auch entfallen.
+- 5. das zweitägige Modul Gebühren und Kosten
+- 6. das fünftägige Modul Grundbuch,
+- 7. das viertägige Modul Firmenbuch sowie
+- 8. das zweitägige Modul Beglaubigung und Rechnungsführung.
+(2) Die Wahlmodule dienen der Vermittlung von vertiefenden, vor allem praktischen Kenntnissen und Fertigkeiten in Bereichen, die nicht alle Kanzleibedienstete gleichermaßen benötigen, und sind daher in erster Linie von jenen Bediensteten zu absolvieren, die in der jeweils korrespondierenden Sparte bereits jetzt oder aufgrund eines Spartenwechsels zukünftig Verwendung finden sollen. Im Übrigen besteht die Möglichkeit, jene Inhalte der Wahlmodule, die nicht Gegenstand der Pflichtmodule sind, ergänzend zu dem Ausbildungslehrgang (§ 12 Abs. 2) in Form von praktischen Übungen zu vermitteln.
+(3) Ob und welche Wahlmodule oder praktischen Übungen von einer oder einem Auszubildenden zu absolvieren sind, ist im Einvernehmen zwischen der oder dem Auszubildenden und der Dienstbehörde festzulegen, wobei auf besondere Interessen und Fortentwicklungswünsche der oder des Auszubildenden sowie auf einen bereits bestehenden oder zukünftig zu erwartenden Bedarf nach in bestimmten Bereichen ausgebildeten Bediensteten abzustellen ist.
+(4) Jene Wahlmodule, die auch prüfungsrelevant sind (Z 1 bis 5), sind tunlichst vor dem Ausbildungslehrgang (§ 12 Abs. 2) zu absolvieren, damit eine Anrechnung möglich ist (§ 12 Abs. 3). Soweit die Teilnahme einer oder eines Bediensteten an einem oder mehreren Wahlmodulen erst nach der Absolvierung der Abschlussprüfung erfolgt, ist mit der Verleihung des Prüfungszeugnisses bis zur Absolvierung des- oder derselben zuzuwarten. Das Wahlmodul muss aber jedenfalls in einem engen zeitlichen Zusammenhang mit den übrigen Modulen stehen.
+(5) Die Wahlmodule sind jeweils an aufeinanderfolgenden Tagen abzuhalten. Die in der Anlage 2 angeführten Lehrinhalte sind im Umfang der dort ausgewiesenen Stundenzahlen mit den jeweils angeführten Lernzielen zu unterrichten. Die Reihenfolge der Lehrinhalte ist nach den praktischen und didaktischen Erfordernissen festzulegen.
+(6) Eine Prüfung über die Inhalte der Wahlmodule findet nicht statt, im Prüfungszeugnis ist lediglich die Teilnahme zu vermerken. Soweit eine Auszubildende oder ein Auszubildender die Lernziele in einer für die oder den Vortragende/n erkennbaren Art und Weise deutlich verfehlt, kann der Teilnahmevermerk im Prüfungszeugnis nach Erörterung mit der oder dem Auszubildenden und der oder dem für die Ausbildung zuständigen Präsidentin des Oberlandesgerichts oder Präsidenten des Oberlandesgerichts oder Oberstaatsanwaltschaft auch entfallen. Für den erfolgreichen Abschluss der Grundausbildung ist dies aber ohne Relevanz.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40209095","since":"2019-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40266371","since":"2025-01-01","amended_by":"BGBl. II Nr. 320/2024"} -->
 
 **4. Abschnitt**
 **Modulare Grundausbildung für Gerichtsvollzieherinnen und Gerichtsvollzieher**
@@ -197,10 +202,10 @@ in einer Kanzlei oder Teamassistenz können von der nachgeordneten Dienstbehörd
 1. verpflichtend zu absolvierenden Grundlagenmodulen (§ 15),
 2. verpflichtend zu absolvierenden Pflichtmodulen (§ 16) und
 3. Zeiten der praktischen Verwendung (Schulung am Arbeitsplatz).
-(2) Von der in dieser Verordnung festgelegten Abfolge der in Abs. 1 Z 1 und 2 genannten Module kann nur im Einzelfall aus besonderen Gründen nach Genehmigung durch das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz abgewichen werden. Die Grundlagenmodule bilden aber jedenfalls die Voraussetzung für die Teilnahme an den Pflichtmodulen.
-(3) Die praktische Verwendung (Schulung am Arbeitsplatz) dauert 140 Arbeitstage und umfasst
-- 1. eine vierzigtägige praktische Verwendung in der Gerichtskanzlei einer Exekutionsabteilung
-- 2. eine hunderttägige praktische Verwendung im Gerichtsvollzug, wobei jeweils ein Teil dieser Zeit in einem ländlichen und ein anderer Teil in einem städtischen Vollzugsgebiet verbracht werden muss.
+(2) Von der in dieser Verordnung festgelegten Abfolge der in Abs. 1 Z 1 und 2 genannten Module kann nur im Einzelfall aus besonderen Gründen nach Genehmigung durch das Bundesministerium für Justiz abgewichen werden. Die Grundlagenmodule bilden aber jedenfalls die Voraussetzung für die Teilnahme an den Pflichtmodulen.
+(4) (Anm.: gemeint (3)) Die praktische Verwendung (Schulung am Arbeitsplatz) dauert zumindest sechs Monate und umfasst
+- 1. fünfundzwanzig Arbeitstage in der Gerichtskanzlei einer Exekutionsabteilung sowie
+- 2. die restliche Zeit im Gerichtsvollzug, wobei jeweils ein Teil dieser Zeit in einem ländlichen und ein anderer Teil in einem städtischen Vollzugsgebiet absolviert werden muss.
 (4) Die praktische Verwendung in der Gerichtskanzlei (Abs. 3 Z 1) ist vor dem Beginn der Pflichtmodule zu absolvieren und setzt die Absolvierung des Einführungsmoduls voraus. Die praktische Verwendung im Gerichtsvollzug (Abs. 3 Z 2) findet in enger Verzahnung mit den Pflichtmodulen statt. Sie beginnt frühestens nach Absolvierung des Pflichtmoduls Exekutions- und Insolvenzrecht und ist vor dem Beginn des Prüfungsmoduls abzuschließen.
 
 ## § 15
@@ -210,19 +215,20 @@ in einer Kanzlei oder Teamassistenz können von der nachgeordneten Dienstbehörd
 § 15. Die Grundlagenmodule werden für Bedienstete nach dem dritten Abschnitt und solche nach dem vierten Abschnitt dieser Verordnung gemeinsam abgehalten. § 11 kommt zur Anwendung.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40209097","since":"2019-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40266372","since":"2025-01-01","amended_by":"BGBl. II Nr. 320/2024"} -->
 
 **Pflichtmodule**
 § 16. (1) Pflichtmodule sind
-- 1. das zwanzigtägige Modul Rechtsgrundlagen,
-- 2. das elftägige Modul Vertiefung,
-- 3. das zehntägige Modul Verhalten im Dienst und
-- 4. das achttägige Prüfungsmodul.
+- 1. das fünfzehntägige Modul Rechtsgrundlagen I,
+- 2. das zehntägige Modul Rechtsgrundlagen II,
+- 3. das zehntägige Modul Verhalten im Dienst,
+- 4. das zehntägige Modul Vertiefung und
+- 5. das siebentägige Prüfungsmodul.
 (2) Die Pflichtmodule sind in der Reihenfolge ihrer Aufzählung in Abs. 1 zu absolvieren.
-(3) Die in Abs. 1 Z 1 bis 3 genannten Pflichtmodule sind jeweils an aufeinanderfolgenden Tagen abzuhalten. Die in der Anlage 4 angeführten Lehrinhalte sind im Umfang der dort ausgewiesenen Stundenzahlen mit den jeweils angeführten Lernzielen zu unterrichten. Die Reihenfolge der Lehrinhalte ist nach den praktischen und didaktischen Erfordernissen festzulegen.
-(4) Voraussetzung für die Teilnahme am Prüfungsmodul ist die Absolvierung aller übrigen Pflichtmodule sowie der vorgesehenen Praxiszeiten (§ 14 Abs. 3). Das Prüfungsmodul dient der Wiederholung und abschließenden Überprüfung des Erreichens der Lernziele wie dargestellt in Anlage 4.
+(3) Die in Abs. 1 Z 1 bis 3 genannten Pflichtmodule sind jeweils an aufeinanderfolgenden Tagen abzuhalten. Die in der Anlage 3 angeführten Lehrinhalte sind im Umfang der dort ausgewiesenen Stundenzahlen mit den jeweils angeführten Lernzielen zu unterrichten. Die Reihenfolge der Lehrinhalte ist nach den praktischen und didaktischen Erfordernissen festzulegen.
+(4) Voraussetzung für die Teilnahme am Prüfungsmodul ist die Absolvierung aller übrigen Pflichtmodule sowie eines zumindest überwiegenden Teils der vorgesehenen Praxiszeiten (§ 14 Abs. 3). Das Prüfungsmodul dient der Wiederholung und abschließenden Überprüfung des Erreichens der Lernziele wie dargestellt in Anlage 3.
 (5) Am Beginn des Prüfungsmoduls findet ein dreitägiger Wiederholungskurs statt. Dieser ist tunlichst so auszugestalten, dass zumindest Teile des Kursvortrags von jenen Vortragenden gehalten werden, die in der Folge auch die Prüfung abnehmen. Nach dem Wiederholungskurs findet der schriftliche Teil der Prüfung statt. Anschließend an zwei weitere Tage, die der selbständigen Prüfungsvorbereitung dienen, erfolgt die Abschlussprüfung über die Pflichtmodule.
-(6) Die Abschlussprüfung setzt sich aus einer Klausurarbeit und einem kommissionellen Fachgespräch zusammen. Die Klausurarbeit wird in schriftlicher Form an einem PC abgehalten und dauert unter ständiger Aufsicht eines Mitglieds der Prüfungskommission längstens vier Stunden. Die kommissionelle mündliche Fachprüfung ist von drei Mitgliedern der Prüfungskommission abzunehmen und kann mit mehreren Kandidatinnen und Kandidaten gleichzeitig abgehalten werden, wobei die Dauer des auf eine Kandidatin oder einen Kandidaten entfallenden Prüfungsteils insgesamt eine Stunde nicht überschreiten soll. Als Prüferinnen und Prüfer sind tunlichst nur Mitglieder der Prüfungskommission heranzuziehen, die auch in den Pflichtmodulen vorgetragen haben.
+(6) Die Abschlussprüfung setzt sich aus einer Klausurarbeit und einem kommissionellen Fachgespräch zusammen. Die Klausurarbeit wird in schriftlicher Form an einem PC abgehalten und dauert unter ständiger Aufsicht eines Mitglieds der Prüfungskommission längstens vier Stunden. Die kommissionelle mündliche Fachprüfung ist von drei Mitgliedern der Prüfungskommission abzunehmen und kann mit mehreren Kandidatinnen und Kandidaten gleichzeitig abgehalten werden, wobei die Dauer des auf eine Kandidatin oder einen Kandidaten entfallenden Prüfungsteils insgesamt eine halbe Stunde nicht überschreiten soll. Als Prüferinnen und Prüfer sind tunlichst nur Mitglieder der Prüfungskommission heranzuziehen, die auch in den Pflichtmodulen vorgetragen haben.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40209098","since":"2019-01-01"} -->
@@ -234,37 +240,26 @@ in einer Kanzlei oder Teamassistenz können von der nachgeordneten Dienstbehörd
 (2) Das Ausbildungscontrolling umfasst auch die Evaluierung der Tätigkeit der Vortragenden. Als geeignete Maßnahmen hiefür kommen neben der Evaluierung mittels Fragebogens beispielsweise die Hospitation und die Dokumentation der Ausbildungsschritte in Betracht.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40209099","since":"2019-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40266373","since":"2025-01-01","amended_by":"BGBl. II Nr. 320/2024"} -->
 
 **Anrechnungen**
-§ 18. (1) Aus Gründen der Zweckmäßigkeit können mit Zustimmung des Bundesministeriums für Verfassung, Reformen, Deregulierung und Justiz auch von anderen Bundesdienststellen oder von Einrichtungen außerhalb des Bundes organisierte Ausbildungsmodule in Anspruch genommen werden.
-(2) Der erfolgreiche Besuch solcher Ausbildungsmodule kann auf die Grundausbildung nach den Grundsätzen des § 30 BDG 1979 angerechnet werden. Die Anrechnung bedarf der Zustimmung durch das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz. Vor einer allfälligen Anrechnung hat die jeweilige Dienstbehörde eine Gleichwertigkeits- und Zweckmäßigkeitsprüfung durchzuführen.
+§ 18. (1) Aus Gründen der Zweckmäßigkeit können mit Zustimmung des Bundesministeriums für Justiz auch von anderen Bundesdienststellen oder von Einrichtungen außerhalb des Bundes organisierte Ausbildungsmodule in Anspruch genommen werden.
+(2) Der erfolgreiche Besuch solcher Ausbildungsmodule kann auf die Grundausbildung nach den Grundsätzen des § 30 BDG 1979 angerechnet werden. Die Anrechnung bedarf der Zustimmung durch das Bundesministerium für Justiz. Vor einer allfälligen Anrechnung hat die jeweilige Dienstbehörde eine Gleichwertigkeits- und Zweckmäßigkeitsprüfung durchzuführen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40209100","since":"2019-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40266374","since":"2025-01-01","amended_by":"BGBl. II Nr. 320/2024"} -->
 
 **Sonderregelungen für Bedienstete aus anderen Planstellenbereichen**
-§ 19. Bedienstete des Obersten Gerichtshofs und der Generalprokuratur sowie gegebenenfalls der Planstellenbereiche BMVRDJ-Zentralleitung und Justizanstalten sind einem von der Präsidentin oder dem Präsidenten eines Oberlandesgerichts oder von einer Oberstaatsanwaltschaft veranstalteten Ausbildungslehrgang zuzuweisen.
+§ 19. Bedienstete des Obersten Gerichtshofs und der Generalprokuratur sowie gegebenenfalls der Planstellenbereiche BMJ-Zentralleitung und Justizanstalten sind einem von der Präsidentin oder dem Präsidenten eines Oberlandesgerichts oder von einer Oberstaatsanwaltschaft veranstalteten Ausbildungslehrgang zuzuweisen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40209101","since":"2019-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40266375","since":"2025-01-01","amended_by":"BGBl. II Nr. 320/2024"} -->
 
 **Spartenspezifische Grundausbildung für Bedienstete aus anderen Bereichen der Verwaltung**
-§ 20. Für Bedienstete aus anderen Bereichen der Verwaltung, die im Zusammenhang mit ihrer bisherigen Verwendung eine Grundausbildung absolviert haben, kann im Einvernehmen mit dem Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz eine den Bedürfnissen der in Aussicht genommenen Verwendung entsprechende spartenspezifische Grundausbildung angeboten werden. Sonstige Anrechnungsmöglichkeiten (§ 30 BDG 1979) in Abstimmung mit dem Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz bleiben davon unberührt.
-
-## § 20a
-<!-- {"label":"§ 20a","id":"NOR40247856","since":"2022-10-29"} -->
-
-**Vorausbildung für den gehobenen Justizdienst**
-§ 20a. Auf Bedienstete, die zu einer Grundausbildung für den gehobenen Justizdienst zugelassen werden sollen und für die die Absolvierung einer fachdienstwertigen Grundausbildung im Bereich der Gerichte und Staatsanwaltschaften lediglich eine Zulassungsvoraussetzung darstellt, sind die Bestimmungen dieser Verordnung mit der Maßgabe anzuwenden, dass
-- 1. an die Stelle der Pflichtmodule (§ 12) ein fünfzehntägiger Ausbildungslehrgang tritt, in dem die Inhalte der in § 12 Abs. 1 Z 1 bis 5 angeführten Pflichtmodule in komprimierter Form vermittelt werden und die praktischen Übungen entfallen, wobei der vorvorletzte Tag des Lehrgangs der Wiederholung, der vorletzte Tag der Vorbereitung auf die Abschlussprüfung und der letzte Tag der Abhaltung der Abschlussprüfung dient;
-- 2. die Anlage 2 mit der Maßgabe zur Anwendung kommt, dass die Ausbildungsinhalte im Straf-, Zivil- und Außerstreitrecht jeweils drei Tage, im Exekutions- und Insolvenzrecht zwei Tage und im Bereich Gebühren und Kosten einen Tag umfassen;
-- 3. die praktische Verwendung gemäß § 10 Abs. 4 zumindest 80 Arbeitstage zu dauern hat, wobei ein möglichst großer Teil vor Beginn des Ausbildungslehrgangs zu absolvieren ist und die jeweiligen praktischen Ausbildungsstationen vom Bundesministerium für Justiz mit Rücksicht auf die in Aussicht genommene Verwendung festzulegen sind;
-- 4. die Abschlussprüfung (§ 12 Abs. 5) an einem Tag stattfindet und sich auf das kommissionelle Fachgespräch beschränkt.
-Die Anrechnungsbestimmungen (§ 18) bleiben unberührt.
+§ 20. Für Bedienstete aus anderen Bereichen der Verwaltung, die im Zusammenhang mit ihrer bisherigen Verwendung eine Grundausbildung absolviert haben, kann im Einvernehmen mit dem Bundesministerium für Justiz eine den Bedürfnissen der in Aussicht genommenen Verwendung entsprechende spartenspezifische Grundausbildung angeboten werden. Sonstige Anrechnungsmöglichkeiten (§ 30 BDG 1979) in Abstimmung mit dem Bundesministerium für Justiz bleiben davon unberührt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40266376","since":"2024-11-23","amended_by":"BGBl. II Nr. 320/2024"} -->
+<!-- {"label":"§ 21","id":"NOR40266425","since":"2025-01-01","amended_by":"BGBl. II Nr. 320/2024"} -->
 
 **6. Abschnitt**
 **Schluss- und Übergangsbestimmungen**
@@ -297,122 +292,168 @@ Die Anrechnungsbestimmungen (§ 18) bleiben unberührt.
 (8) In der Fassung der Verordnung, BGBl. II Nr. 320/2024 treten § 2 Abs. 2 Z 3, § 3 Abs. 4, § 4 Abs. 2 und 3, § 7 Abs. 4, § 8 Abs. 2, 4 und 8, § 10, § 11 Abs. 5 und 10, § 12 samt Überschrift, § 13 samt Überschrift, § 14 Abs. 2 und 3, § 16 Abs. 1, 3, 4, und 6, § 18 Abs. 1 und 2, § 19, § 20 und § 21 Abs. 4, die Anlagen 1, 2, 3 und 4 sowie der Entfall des § 20a und der Anlage 5 mit 1. Jänner 2025 in Kraft. Bedienstete, die bereits zum Zeitpunkt des Inkrafttretens der Bestimmungen mit der Grundausbildung nach dem dritten Abschnitt dieser Verordnung begonnen haben, können die begonnene Grundausbildung fortsetzen oder unter Anrechnung der bislang absolvierten Module und Praxiszeiten in die Grundausbildung nach den §§ 10, 12 und 13 beziehungsweise nach den §§ 14 und 16 in der Fassung der Verordnung BGBl. II Nr. 320/2024 wechseln.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40209103","since":"2019-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40266377","since":"2025-01-01","amended_by":"BGBl. II Nr. 320/2024"} -->
 
-**Anlage 1 (Grundlagenmodule Kanzlei)**
+**Anlage 1**
+**(Grundlagenmodule Kanzlei)**
 **Lehrplan und Lernziele**
 | Einführungsmodul |
-| Fächergruppe | Lernziele | Lehrinhalte | Dauer |
-| Behördenordnung und -aufbau in Grundzügen | Überblickswissen über Gerichtsorganisation, Gerichtspersonen und relevante Grundbegriffe | Was ist ein Gericht? Was ist eine Staatsanwaltschaft? Welche Gerichtspersonen gibt es? Unterscheidung Straf- und Zivilrecht Grundbegriffe (Gattungen, Geschäftsverteilung, Aktenzeichen, etc.) Personalvertretung Kontaktfrau Gleichbehandlung Gleichbehandlungsbeauftragte | zusammen gefasst zwei Tage |
-| Kommunikation und Berufsethos | Wie verhalte ich mich im Dienst? Welche besonderen Anforderungen stellt eine Tätigkeit bei der Justiz an mich? | Grundmodelle der Kommunikation Verhaltensregeln Grundregeln der Sicherheit im Amtsgebäude Umgang mit dem Amtsgeheimnis Grundhaltungen und Einstellungen Berufsbild besondere Stellung der Justiz Büroknigge |
-| Informationstechnologie (IT) | Beherrschen jener justizspezifischen IT-Anwendungen, die für die tägliche Arbeit erforderlich sind | Einführung in das Netzwerk Justiz Betriebssystem Internet, Intranet, E-Mail Corporate Design IT-Sicherheit und Datenschutz Ansprechstellen Eingangsprozess Einstieg VJ Fall bearbeiten Fall ansehen Grundlegendes zu den Verfahrensbeteiligten Verfahrensbeteiligte verwalten Abfragen Zustellnachweis Abfertigungen LibreWriter Onlinehilfe | drei Tage |
-| Summe: fünf Tage |
+| Inhalte | Dauer |
+| Behördenordnung und -aufbau in Grundzügen | ein Tag |
+| Kommunikation und Berufsethos |
+| Grundlagen der Informationstechnologie in der Justiz, Basiskenntnisse in der digitalen Akten- und Verfahrensführung | vier Tage |
+| Gesamt | fünf Tage |
+| Ziel: Überblick über relevantes Grundwissen und Kommunikation in der Justiz; Erlernen der für die tägliche Arbeit erforderlichen Anwendungen im Bereich der IT und der digitalen Aktenführung |
 | Grundmodul |
-| Fächergruppe | Lernziele | Lehrinhalte | Dauer |
-| Wiederholung | Auffrischung des im Einführungsmodul Erlernten | Wiederholung der Inhalte aus dem Einführungsmodul (soweit erforderlich) | ein Tag |
-| Kommunikation | professioneller und effektiver Umgang mit anderen Bediensteten und im Parteienverkehr | Gesprächsregeln Parteienverkehr Ergebnis- und kundenorientiertes Telefonieren | zwei Tage |
-| Behördenordnung und -aufbau vertiefend | Aufbau der gerichtlichen und staatsanwaltlichen Organisationsstruktur Aktenlauf und Aktenaufbearbeitung | Gerichtsorganisation (BG, LG, OLG, OGH – StA, OStA, GenProk) Aufbau eines Gerichts/einer StA Gattungszeichen Aktenaufbau Geschäftsverteilung- und -einteilung Eingangsprozess (Einlauf) Überblick über die besonderen Dienste | ein Tag |
-| Grundlagen des Dienstrechts und Compliance | Welche Rechte und Pflichten habe ich als Justizbedienstete oder Justizbediensteter? Wie verhalte ich mich richtig und den besonderen Anforderungen des Justizdienstes entsprechend? | Beginn und Ende des Dienstverhältnisses die wichtigsten Rechte und Pflichten Konsequenzen von Pflichtverletzungen, Antidiskriminierung, Mobbingverbot Geschenkannahme Amtsgeheimnis Leitlinien für Justizbedienstete (Compliance) Umgang mit social media Gleitzeit ESS ELAN-Modul „Ich in Arbeit“ vorgelagert im Selbststudium zu absolvieren | eineinhalb Tage |
-| Verfahren | Grundlagenwissen über die Verfahrensarten bei den ordentlichen Gerichten | Welche Verfahrensarten gibt es? grundsätzliche Begrifflichkeiten (Verfahrensbeteiligte, Erledigungsarten, Fristen, Zustellungen etc.) Instanzenzug | ein Tag |
-| IT-Allgemein | Weiterführendes und Sonderwissen betreffend die justizspezifischen IT-Anwendungen | Weiterführende Erklärung des Registers Textbausteineditor und Textverarbeitung Fall abtreten/übernehmen Verkettungen Prüflisten und Statistiken Grundbuch Firmenbuch | eineinhalb Tage |
-| Wiederholung | Wiederholung der prüfungsrelevanten Teile | ein Tag |
-| Prüfung | Kommissionelle Prüfung | ein Tag |
-| Summe: zehn Tage |
+| Inhalte | Dauer |
+| Wiederholung der Inhalte aus dem Einführungsmodul und Vertiefung | ein Tag |
+| Kommunikation | zwei Tage |
+| Behördenordnung und -aufbau vertiefend | ein Tag |
+| Grundlagen des Dienstrechts und Compliance | ein Tag |
+| Grundlagenwissen über die Verfahrensarten bei den ordentlichen Gerichten | ein Tag |
+| Grundkenntnisse in der digitalen Akten- und Verfahrensführung | zwei Tage |
+| Wiederholung | ein Tag |
+| Prüfung | ein Tag |
+| Gesamt | zehn Tage |
+| Ziel: Erwerb der grundlegenden Kenntnisse und Fähigkeiten, die Voraussetzung für alle Bediensteten im Kanzleibereich und bei den Gerichtsvollzieherinnen und Gerichtsvollziehern sind |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40209104","since":"2019-01-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40266378","since":"2025-01-01","amended_by":"BGBl. II Nr. 320/2024"} -->
 
-**Anlage 2 (Pflichtmodule Kanzlei)**
+**Anlage 2**
+**(Pflicht- und Wahlmodule Kanzlei)**
+Die Pflichtmodule umfassen nur die theoretischen Inhalte, die Wahlmodule darüber hinaus auch die Praktischen Übungen samt digitaler Akten- und Verfahrensführung. Die Module Grundbuch, Firmenbuch sowie Beglaubigung und Rechnungsführung sind als reine Wahlmodule ausgestaltet.
 **Lehrplan und Lernziele**
-| Fächergruppe | Lernziele | Lehrinhalte | Dauer |
 | Modul Strafrecht |
-| Allgemeines zum Strafverfahren | Erlangung von allen Kenntnissen, welche zur Erfüllung aller Tätigkeiten im Kanzleifachdienst für eine Verwendung in Strafsachen bei einer Staatsanwaltschaft oder bei einem Gericht, beginnend mit dem Anfall einer Straf-/Ermittlungssache bei der Staatsanwaltschaft bis zur Aktenablage im Archiv der Staatsanwaltschaft bzw. des Bezirks- oder Landesgerichts; erforderlich sind insbesondere – Aktenführung – Registerführung – Parteienverkehr/ Auskunftserteilung – Selbständiger Wirkungskreis der Geschäftsstelle (Geschäftsabteilung) nach den Bestimmungen der §§ 29, 33, 34 Geo. | Grundsätze des Strafverfahrens Verfahrensbeteiligte Zuständigkeiten Rechtsquellen im Strafrecht (samt Amtsdelikten iwS) | fünf Tage (davon zwei Tage IT-Inhalte) |
-| Aktenführung | Tagebuch, Ermittlungsakt, Verschlussakt, Handakt im Ermittlungsverfahren, Strafakt – Erörterung eines einfach gehaltenen Musteraktes |
-| Ermittlungs- verfahren | VJ-Übungen: – Anlegung eines VJ-Falls (BAZ) Zusammenwirken Kriminalpolizei – Staatsanwaltschaft – Haft- und Rechtsschutzrichter Untersuchungshaft – Abbrechung des Verfahrens, Ausschreibung zur AE und zur Festnahme Entscheidungen der Staatsanwaltschaft (Einstellung, Anklageschrift bzw. Strafantrag) – Einstellung des Verfahrens (inkl. diversionelle Einstellung des Verfahrens) Rechtsmittel und -behelfe in diesem Stadium (Einspruch wegen Rechtsverletzung sowie gegen die Anklageschrift, Beschwerde, Fortführungsantrag) |
-| Hauptverfahren | VJ-Übungen: – Fallanlegung durch Fall kopieren (U) Anberaumung der Hauptverhandlung – Ladungen zur Hauptverhandlung Ablauf der Hauptverhandlung am Beispiel Einzelrichter Landesgericht mit Abweichungen Schöffen- und Geschworenengericht Urteil (inkl. vermögensrechtliche Anordnungen) Exkurs: Abwesenheitsverfahren Rechtsmittel und -behelfe (auch Wiedereinsetzung in den vorigen Stand), Zustellwesen, Instanzenzug, Vorlagebericht,Rechtsmittelverfahren – Vorlagebericht Rechtskraft, Verfahrenskosten Endverfügung – Urteilsdaten (und Vollzugsdaten bei unbedingten und teilbedingten Freiheitsstrafen) – Strafkarte, allenfalls weitere mit der Endverfügung zusammenhängende Erledigungen (Strafvollzugsanordnung, Aufforderung zum Strafantritt, Bestimmung der Kosten des Verfahrens) Wiederaufnahme |
-| Vollzugs-verfahren | Vollzugsverfahren zu Geld- und Freiheitsstrafen VJ-Übungen: Vollzugsschritte inkl. Prüfliste (Prüfanforderung „OHG“) |
-| JGG | Abweichungen im JGG-Strafverfahren |
-| Summe: fünf Tage |
+| Inhalte | Dauer |
+| Rechtliche Grundlagen des Straf- und Strafverfahrensrechts | drei Tage |
+| Allgemeines zum Strafverfahren einschließlich der Aktenführung |
+| Ermittlungs- Haupt- und Vollzugsverfahren |
+| Ziel: Erwerb eines theoretischen Fachwissens für die Tätigkeit im Kanzleibereich im Strafrecht |
+| Praktische Übungen in der digitalen Akten- und Verfahrensführung | zwei Tage |
+| Ziel: Erwerb eines arbeitsplatzspezifischen Wissens für die Tätigkeit im Kanzleibereich bei einer Staatsanwaltschaft oder einem Gericht im Strafrecht |
 | Modul Zivilrecht |
-| rechtliche Grundlagen | Kenntnis der Verfahrensabläufe und Begriffe des Zivilverfahrens Kompetenz zur Leitung einer Zivilabteilung, insbesondere Verständnis des Ablaufs des Zivilverfahrens, mit Schwerpunkt Mahnverfahren und bezirksgerichtliches Verfahren Fähigkeit zur protokollarischen Aufnahme von Anträgen und (Mahn-)Klagen Verbesserung der Zusammenarbeit von Kanzleileiter/in und Richter/in und Rechtspfleger/in Fähigkeit zur Auskunftserteilung in Standardfällen Fallersterfassung von Mahn- und Volltextklagen im Zivilverfahren Durchführung des Mahnverfahrens in der Verfahrensautomation Justiz Fallersterfassung von prätorischen Vergleichen den Vorgaben entsprechende Registerführung im Zivilverfahren (insbesondere Streitigsetzung und Urteilseintragungen) Durchführung zivilspezifischer Verfahrensschritte in der Verfahrensautomation Justiz (insbes. Ladungen im Zivilverfahren, Vorlagebericht) | Vorstellung der Personen bezirksgerichtliches Verfahren über eine Klage Besonderheiten des landesgerichtlichen Verfahrens Mahnverfahren, mit Schwerpunkt ERV Europäisches Mahnverfahren Europäisches Bagatellverfahren Verbesserungsverfahren Verfahrenshilfe Anwaltspflicht Anträge Protokollieren Auskunftserteilung – Akteneinsicht Wiedereinsetzung – Grundzüge Einstweilige Verfügung Fristen Zuständigkeit Instanzenzug/Rechtsmittel Rechtskraft und Vollstreckbarkeit Gerichtliche Aufkündigung Besitzstörung Beweissicherung Klagsanmerkung MSch-Verfahren – Grundzüge Besonderheiten des arbeits- u sozialgerichtlichen Verfahrens Fallcodes | drei Tage |
-| sparten-spezifische IT-Kenntnisse | Mahnverfahren Erfassung einer Mahnklage (automationsunterstützt, händisch, ERV-Eingabe) Erstentscheidungen (Zahlungsbefehl, Zurückweisungsbeschluss, usw) Überwachung der Zustellung des Zahlungsbefehls (Zustellanstand – Zustellantrag, neuerliche Zustellung) Einspruch (Erfassung und Entscheidungen über den Einspruch) Vollstreckbarkeit des Zahlungsbefehl Erfassung einer Volltextklage Erfassung eines prätorischen Vergleichs sonstige Erstentscheidungen im Zivilverfahren Ladungen im Zivilverfahren (zB Ladung zur Videokonferenz, Ersatzzustellung – Organschaftlicher Vertreter) Registerführung (Streitigkeitshinweis im Zivilverfahren, Schluss der Verhandlung – Urteilseintragung) Vorlagebericht Zivil | drei Tage |
-| Summe: sechs Tage |
+| Inhalte | Dauer |
+| Rechtliche Grundlagen des Zivil- und Zivilverfahrensrechts | drei Tage |
+| Ablauf des Zivilverfahrens mit Schwerpunkt Mahnverfahren |
+| Protokollarische Aufnahme von Anträgen und (Mahn-)Klagen sowie Auskunftserteilung in Standardfällen |
+| Ziel: Erwerb eines theoretischen Fachwissens für die Tätigkeit im Kanzleibereich im Zivilrecht |
+| Praktische Übungen in der digitalen Akten- und Verfahrensführung | drei Tage |
+| Ziel: Erwerb eines arbeitsplatzspezifischen Wissens für die Tätigkeit im Kanzleibereich im Zivilrecht |
 | Modul Außerstreitrecht |
-| Anzuwendendes Recht | Erwerb von Basiswissen zu den allgemeinen und besonderen gesetzlichen Bestimmungen in den wichtigsten Außerstreitverfahren Wissen darum, warum es die Verfahren gibt, und welche Aufgabe dem Gericht zukommt Kennenlernen und Verstehen des Verfahrensablaufes der behandelten verfahren, Umsetzung in der Praxis Umsetzung der entsprechenden Schritte in der VJ (Fallerfassung, Registerführung, Schrittsetzung, Abfertigungen, etc.) Nach Abschluss des Moduls sollte jede/r Auszubildende als Kanzleileiter/in einer Außerstreitabteilung einsetzbar sein. | Verfahrensrecht materielles Recht Spezialnormen | drei Tage |
-| Wichtige Angelegenheiten des Außerstreitverfahrens | Verlassenschaftsverfahren Angelegenheiten des Kindschaftsrechtes (Obsorge, Kontaktrecht, Unterhalt, Unterhaltsvorschuss und Vermögensangelegenheiten) Ehe- und Partnerschaftsangelegenheiten Unterhalt volljähriger Kinder Abstammungsverfahren Erwachsenenschutzverfahren (Sachwalterschaftssache) Unterbringung Annahme an Kindesstatt (Adoption) Gerichtliche Hinterlegung gem. § 1425 ABGB und Einziehungsverfahren Kraftloserklärung von Urkunden Todeserklärungsverfahren Gewaltschutzverfahren Führung öffentlicher Bücher (Grundbuch und Firmenbuch) |
-| Sachliche Zuständigkeit | Zuordnung von Verfahren nach ihrer sachlichen Zuständigkeit |
-| Wichtige allgemeine Bestimmungen des Außerstreit-verfahrens | Parteienbegriff Vertretung Einleitung des Verfahrens Form des Anbringens Vergleich Beschlüsse, Bindungswirkung und Beschlusswirkung Rechtsmittel Durchsetzung von Entscheidungen Zwangsmitteln (§ 79 AußStrG) und Exekution |
-| Wichtige Außerstreit-verfahren im Detail | Abstammung Adoption Inkognito-Adoption Einvernehmliche Ehescheidung und Partnerschaftsangelegenheiten Scheidungsfolgenvereinbarungen Aufteilung ehelichen Gebrauchsvermögen und ehelicher Ersparnisse Gewaltschutzverfahren und Einstweilige Verfügungen Kindesunterhalt und Unterhaltsvorschuss Vorläufiger Unterhalt (EV) Obsorge Kontaktrecht Vertretung mj. Kinder/Kuratoren Sachwalterschaftsverfahren/Erwachsenschutzgesetz Verlassenschaftsverfahren Erbrechtsprozess Erlagsverfahren/Einziehungsverfahren Unterbringung Sonstige Außerstreitverfahren |
-| Sparten-spezifische IT-Kenntnisse | Fallerfassung samt Abfrage Registerführung und Erfassung von Verfahrensschritten in allen Verfahrensarten; Edikte im Erlagsverfahren, Jv-Eintragung und -bearbeitung nach Einziehung des Erlages; Sonstige wichtige IT-Bestimmungen im Außerstreitverfahren; | drei Tage |
-| Summe: sechs Tage |
-| Modul Exekution- und Insolvenzverfahren |
-| Exekutions-verfahren | Basiswissen über die allgemeinen gesetzlichen Bestimmungen des Exekutions- und Insolvenzverfahrens Kenntnis der Verfahrensabläufe der verschiedenen Exekutionsmittel Fallerfassung im Exekutions- und Insolvenzverfahren samt Hauptverbandsabfragen und Erstentscheidung in der Verfahrensautomation Justiz Kenntnisse über VJ-Registereintragungen im Exekutions- und Insolvenzverfahren samt Einschaltungen in der Insolvenzdatei Fähigkeit, richtige Verfahrensschritte in der VJ zu setzen und die Aktenlage in der VJ zu dokumentieren Kenntnis der Abfragemöglichkeiten in der VJ und der Ediktsdatei betreffend das Exekutions- und Insolvenzverfahren | Definition und Rechtsgrundlage Parteien und sonstige Beteiligte Exekutionstitel Exekutionsantrag Zuständigkeiten Organe Entscheidungen (Bewilligungsverfahren) Rechtsmittel und Rechtsbehelfe Schadenersatz und Kostenersatz Schutz gegen die Exekution Wichtige Verfahrensvorschriften Aufschiebung/Innehaltung/Einstellung Vermögensverzeichnis Exekutionsmittel samt Verfahrensabläufen Fallerfassung mit Erstentscheidungen Sozialversicherungsanfragen Erfassen von Verfahrensschritten (Zuteilung zum Vollzug, Einspruch udgl) Exekutionsspezifische Abfragen |
-| Insolvenz-verfahren | Arten Insolvenzvoraussetzungen Antrag Zuständigkeiten Eröffnung Rechtsfolgen Grundsätze Besonderheiten des Schuldenregulierungsverfahrens Fallerfassung Erfassen von Verfahrensschritten, insb. Eintragungen in die Insolvenzdatei Abfrage Insolvenzverfahren Abfrage Ediktsdatei |
-| Summe: vier Tage |
+| Inhalte | Dauer |
+| Rechtliche Grundlagen des Außerstreitrechts und sachliche Zuständigkeit | drei Tage |
+| Angelegenheiten des Außerstreitverfahrens |
+| Wichtige Außerstreitverfahren im Detail |
+| Ziel: Erwerb eines theoretischen Fachwissens für die Tätigkeit im Kanzleibereich im Außerstreitrecht |
+| Praktische Übungen in der digitalen Akten- und Verfahrensführung | drei Tage |
+| Ziel: Erwerb eines arbeitsplatzspezifischen Wissens für die Tätigkeit im Kanzleibereich im Außerstreitrecht |
+| Modul Exekutions- und Insolvenzverfahren |
+| Inhalte | Dauer |
+| Exekutionsverfahren | ein Tag |
+| Insolvenzverfahren | ein Tag |
+| Ziel: Erwerb eines theoretischen Fachwissens für die Tätigkeit im Kanzleibereich im Exekutions- und Insolvenzrecht |
+| Praktische Übungen in der digitalen Akten- und Verfahrensführung | zwei Tage |
+| Ziel: Erwerb eines arbeitsplatzspezifischen Wissens für die Tätigkeit im Kanzleibereich im Exekutions- und Insolvenzrecht |
 | Modul Gebühren und Kosten |
-| Gebühren | Stärkung des Bewusstseins der Bediensteten hinsichtlich ihrer Verantwortung und ihrer Rolle in der Justiz. Schaffung eines Bewusstseins dafür, dass für eine ordnungsgemäße Finanzgebarung die rechtzeitige und richtige Vorschreibung von Gebühren und Kosten unabdingbare Voraussetzung ist. Befähigung zur umfassenden Tätigkeit im Gebührenwesen | Wofür ist eine Gebühr zu entrichten? Wofür ist keine Gebühr zu entrichten? Wie hoch ist die Gebühr? Wann ist die Gebühr fällig? Wer zahlt die Gebühr? Wie und durch wen erfolgt Vorschreibung? |
-| Zeugen, Schöffen, Geschworene, Laienrichter | Wer ist Zeuge? Wie hoch ist die Gebühr? Wie, wann und durch wen erfolgt diese Bestimmung? Wer ist Partei des Bestimmungsverfahrens? Wie und durch wen erfolgt die Auszahlung dieser Gebühren? |
-| Kosten | Was sind Kosten: Wer ist gegenüber dem Bund ersatzpflichtig: Wie und durch wen wird vorgeschrieben: Wann schreibe ich vor: |
-| Allgemeines | Wo finde ich was? – RIS – RDB – Fachliteratur – Formulare nach Registern Was ist was – wann geht was – wer macht was? – Ablauf des Vorschreibungsverfahrens – Gebühreneinzug – Lastschriftanzeige – Mandatsbescheid – Vollbescheid – Verjährung Wer kann sich wie in welcher Frist wehren? – Unterschiedlicher Instanzenzug Zeugengebühr, Gerichtsgebühren und Kosten – Arten der Rechtsbehelfe und Rechtsmittel (Einwendung, Vorstellung, Beschwerde, Rekurs) – Fristen für Rechtsbehelfe und Rechtsmittel – Vorlage von Rechtsbehelfen und Rechtsmitteln Wann zahlt wer zurück oder wann löscht wer eine Vorschreibung? – Voraussetzung für eine Rückzahlung (Zuständigkeit; Ermächtigung durch Vorschreibungsbehörde) – Betragsgrenzen (zusätzliche Unterschrift Leiterin/Leiter der Dienststelle) – Voraussetzungen für die Löschung einer Vorschreibung – Zahlungsanweisung – Löschungsverfügung Wer ist zuständig für: – Nachlass – Stundung – Forderungsanmeldung – Verlassenschaft – Forderungsanmeldung – Insolvenz – Vorlage |
-| sparten-spezifische IT-Kenntnisse | Gebühren und Kosten automatisiert über die Verfahrensautomation Justiz vorschreiben, verwalten und überwachen | – Unterscheidung: Automatischer bzw. händischer Gebührenvorgang – Gebührenvorgänge anlegen und Vorschreibungen verwalten – Gebührenübersicht – Lastschriftanzeige – Zahlungsauftrag (Mandatsbescheid) – Neuerliche Zustellung des Zahlungsauftrags – Vollstreckbarer Zahlungsauftrag – Gebühreneinzug – Saldoveränderung durch Zahlung, Verfahrenshilfe etc. – Überwachung der Vorschreibungen bzw. Rückzahlungen über die elektronische Kostenevidenz | ein halber Tag |
-| Summe: vier Tage |
+| Inhalte | Dauer |
+| Rechtliche Grundlagen im Bereich Gebühren und Kosten | ein Tag |
+| Ziel: Erwerb eines theoretischen Fachwissens für die Tätigkeit im Kanzleibereich im Gebührenwesen |
+| Praktische Übungen in der digitalen Akten- und Verfahrensführung | ein Tag |
+| Ziel: Erwerb eines arbeitsplatzspezifischen Wissens für die Tätigkeit im Kanzleibereich im Gebührenwesen |
+| Modul Grundbuch |
+| Inhalte | Dauer |
+| Rechtliche Grundlagen des Grundbuchsrechts | fünf Tage |
+| Register- und Aktenführung |
+| Gebührenbearbeitung und -verwaltung |
+| Parteienverkehr einschließlich der Aufnahme einfacher Protokollaranträge und der Erteilung einfacher Rechtsauskünfte |
+| Ziel: Erwerb eines theoretischen Fachwissens für die Tätigkeit im Kanzleibereich im Grundbuchsrecht |
+| Modul Firmenbuch |
+| Inhalte | Dauer |
+| Rechtliche Grundlagen des Firmenbuchsrechts | vier Tage |
+| Register- und Aktenführung |
+| Gebührenbearbeitung und -verwaltung |
+| Parteienverkehr einschließlich der Erteilung einfacher Rechtsauskünfte |
+| Ziel: Erwerb eines theoretischen Fachwissens für die Tätigkeit im Kanzleibereich im Firmenbuchrecht |
+| Modul Beglaubigung und Rechnungsführung |
+| Inhalte | Dauer |
+| Rechnungsführung | zwei Tage |
+| Kontrolle und Freigeben der erfassten Daten |
+| Beglaubigung |
+| Ziel: Erwerb eines theoretischen Fachwissens für die Tätigkeit im Bereich Beglaubigung und Rechnungsführung |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40209105","since":"2019-01-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40266379","since":"2025-01-01","amended_by":"BGBl. II Nr. 320/2024"} -->
 
-**Anlage 3 (Wahlmodule Kanzlei)**
+**Anlage 3**
+**(Pflichtmodule Gerichtsvollzug)**
 **Lehrplan und Lernziele**
-| Fächergruppe | Lernziele | Lehrinhalte | Dauer |
-| Wahlmodul Grundbuch |
-| Kompetente und selbständige Abwicklung des Parteienverkehrs inklusive einfacher Rechtsauskünfte und Protokollaufnahme einfacher Anträge Praktische Umsetzung im gesamten Grundbuch-programm, Register- und Aktenführung Gebührenbearbeitung und verwaltung Grundwissen im Grundbuchsrecht Kenntnisse der Onlinehilfe zur selbständigen Problemlösung | Abfrageprogramm insbesondere auch auf Parteienverkehr bezogen Übernahme ERV-Antrag, Erfassung Papierantrag, iERV, ERV für alle, jeweils bis „Weitergabe“ Besonderheiten Erfassung Trennstücktabelle, Pfandrecht Protokolle Abfertigung inkl. Kosten/Gebühren Selbstberechnung und Gebührenüberwachung Scannen Papierurkunden Neuerliche Abfertigungen, Zustellnachweise, Amtsberichte NGB-Register Uh-Sachen | fünf Tage |
-| Wahlmodul Firmenbuch |
-| Kompetente und selbständige Abwicklung des Parteienverkehrs inklusive einfacher Rechtsauskünfte Volle Vertrautheit mit den FB-Client Grundwissen hins. FB-Recht und entsprechende Anwendung Grundkenntnisse über Rechtsformen Selbständige Aktenanlegung und Registerführung im Kanzleibereich inklusive Gebührenbearbeitung | Grundzüge des FB-Verfahrens (z.B. Hauptbuch, Urkundensammlung, Form der Anmeldung, Prüfpflicht des FB-Gerichtes, Registerführung, Aktenbildung) Einzutragende Rechtsträger Firmenbildung Prokura und Handlungsvollmacht Scannen Papierurkunden Technische Handhabung des gesamten FB-Programmes inkl. Gebührenbearbeitung | vier Tage |
-| Wahlmodul Beglaubigung und Rechnungsführung |
-| Rechnungsführer | Erfassen von Daten im Programm Ausfüllen von teils streng verrechenbaren Drucksorten | Amtskassa (Bearbeiten und Transfer von Nebenkassa bzw. Hauptkassa) Sachkontobuchung (Bareinnahmen und -ausgaben) Geschäftspartner suchen/ändern/erfassen Überrechnungen (Bundesdienststellen) Rückzahlungen (Debitorengutschrift) Kontoauszug bearbeiten e-Rechnung bearbeiten SV-/Dolmetschbeschluss bearbeiten Kostenvorschuss bearbeiten Übernahme und Ausfolgung von Wertgegenständen und Bargeld | zwei Tage |
-| Freigeber | Kontrolle und Freigeben der erfassten Daten | Kontrolle der erfassten Daten und Freigeben |
-| Beglaubigung | Richtiges Eintragen in das Beglaubigungs-register Herstellung eines Beglaubigungs-vermerks samt Gebührenvorgang | Beglaubigung einer Ab- oder Unterschrift Vergebührung |
+| Modul Rechtsgrundlagen I |
+| Inhalte | Dauer |
+| Exekutionsrecht | sieben Tage |
+| Gerichtsorganisation (GOG, Geo.) | zwei Tage |
+| Zivilrecht | zwei Tage |
+| Insolvenzrecht | ein Tag |
+| Vollzugsgebühren | ein Tag |
+| Informationstechnologie (IT) | zwei Tage |
+| Gesamt | fünfzehn Tage |
+| Ziel: Erwerb eines Überblicks über die für die Gerichtsvollzieherinnen und Gerichtsvollzieher zentralen Rechtsgrundlagen |
+| Modul Rechtsgrundlagen II |
+| Inhalte | Dauer |
+| Strafrecht | zwei Tage |
+| Zivilrecht | ein Tag |
+| Exekutionsrecht | drei Tage |
+| Grund- und Firmenbuch | zwei Tage |
+| Exekutionsrechtliche Nebengesetze | ein Tag |
+| Informationstechnologie (IT) | ein Tag |
+| Gesamt | zehn Tage |
+| Ziel: Erwerb der Kenntnisse über die besonderen Exekutionsarten und über die für den Vollzug spezifischen IT-Kenntnisse; Grundlagenwissen über das Strafrecht sowie über das Grund- und Firmenbuchrecht |
+| Modul Verhalten im Dienst |
+| Inhalte | Dauer |
+| Rechtsgrundlagen und Compliance | ein Tag |
+| Verhalten und Sicherheit im Dienst | neun Tage |
+| Gesamt | zehn Tage |
+| Ziel: Erwerb der maßgeblichen Rechtsgrundlagen und des erforderlichen Basiswissens im Bereich Compliance; Erlangung der für den Gerichtsvollzug erforderlichen Fähigkeiten im Bereich Verhalten und Sicherheit im Dienst |
+| Modul Vertiefung |
+| Inhalte | Dauer |
+| Zivilrecht | ein Tag |
+| Exekutionsrecht | drei Tage |
+| Exekutionsrechtliche Nebengesetze | zwei Tage |
+| Insolvenzrecht | ein Tag |
+| Vollzugsgebühren | ein Tag |
+| Dienst- und Besoldungsrecht | ein Tag |
+| IT (Informationstechnologie) | ein Tag |
+| Gesamt | zehn Tage |
+| Ziel: Erwerb vertiefender Kenntnisse in den für den Gerichtsvollzug primär relevanten Rechtsbereichen; Erlangung des für den Gerichtsvollzug maßgeblichen dienst- und besoldungsrechtlichen Grundlagenwissens |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40209106","since":"2019-01-01"} -->
+<!-- {"label":"Anl. 4","id":"NOR40266380","since":"2025-01-01","amended_by":"BGBl. II Nr. 320/2024"} -->
 
-**Anlage 4 (Pflichtmodule Gerichtsvollzug)**
-**Lehrplan und Lernziele**
-| Fächergruppe | Lernziele | Lehrinhalte | Dauer |
-| Modul Rechtsgrundlagen |
-| Zivilrecht | Grundlagenwissen über die Kernbereiche des Zivilrechtes und des streitigen Zivilverfahrens | Grundzüge des ABGB, Sachen-, Personen-, Schuld- und Vertragsrecht, ZPO (Titelverfahren), Unternehmensrecht | vier Tage |
-| Strafrecht | Schaffung eines Bewusstseins für die Grenzen, die das Strafrecht sowohl den Verfahrensparteien als auch den Gerichtsvollzieherinnen und Gerichtsvollziehern setzt | strafbare Handlungen im Zusammenhang mit Exekutionen, strafbare Handlungen gegen die Staatsgewalt, Amtsdelikte und verwandte strafbare Handlungen | zwei Tage |
-| Exekutionsrecht | Vermittlung des rechtlichen Wissens, das erforderlich ist, um praktisch Exekutionen durchführen zu können | Allgemeine Teile der Exekutionsordnung, Alle Teile der Exekutionsordnung die auf den Bereich Fahrnisexekution anzuwenden sind inkl. praktischer Beispiele und Anwendungen (Fibel Gerichtsvollzug), andere Exekutionsmittel, rechtliche Grundlagen der Justiz-Auktion | zwölf Tage |
-| Insolvenzrecht | Kenntnisse jener Insolvenzrechtlichen Bestimmungen, die für den Gerichtsvollzug relevant sind und der sich daraus im Vollzugswesen ergebenden rechtlichen und praktischen Folgen | Grundzüge des Schuldenregulierungsverfahrens und der Unternehmerinsolvenz, den Gerichtsvollzug betreffende Teile der Insolvenzordnung | zwei Tage |
-| Summe: 20 Tage |
-| Modul Vertiefung |
-| Exekutionsrecht | Kenntnisse über die besonderen Exekutionsarten und deren praktische Anwendung | Räumungsexekution, Kindesübergaben, einstweilige Verfügungen, exekutionsrechtliche Nebengesetze und Verordnungen, Bestimmungen des ZustellG und der Geo., soweit sie für Gerichtsvollzug von Bedeutung sind (Protokolle, Erlagswesen etc.) | drei Tage |
-| IT | Erlangen der für den Bereich des Gerichtsvollzuges spezifischen IT-Kenntnisse, Vermittlung der bei Anwendung der Justiz-Auktion erforderlichen Kenntnisse | Informationstechnik und Anwendungen sowie Textverarbeitungen der Justiz im Exekutionsverfahren unter Berücksichtigung von Datensicherheit und Datenschutz, Justiz-Auktion im Internet | drei Tage |
-| Vollzugsgebühren | Grundlagenwissen über das Vollzugsgebührenwesen | Vollzugsgebühren und Vergütungen des Gerichtsvollzugs | drei Tage |
-| Grund- und Firmenbuch | Grundlagenwissen über Grund- und Firmenbuch | Grundzüge des Grundbuches, Grundzüge des Firmenbuches Abfragen | zwei Tage |
-| Summe: elf Tage |
-| Modul Verhalten im Dienst |
-| Dienst- und Besoldungsrecht | Grundlagenwissen über die für den Gerichtsvollzug spezifischen dienst- und besoldungsrechtlichen Vorschriften | Dienst- und Besoldungsrecht Personalvertretungsrecht, Reisegebührenvorschrift Disziplinarrecht | ein Tag |
-| Verhalten und Sicherheit im Dienst | Erlangen jener Fähigkeiten und Kenntnisse, die einen rechtsstaatlichen, qualitätsvollen, gegenüber den Verfahrensparteien respektvollen und gleichzeitig für die Gerichtsvollzieher/innen gefahrlosen Gerichtsvollzug ermöglichen | Arbeits- und Zeiteinteilung, Umgang mit Parteien, Konfliktmanagement, Deeskalation, Selbstverteidigung, Korruptionsprävention und Integritätsmanagement (Code of Conduct), Mobbingprävention, Gleichbehandlung und Antidiskriminierung, Gender Mainstreaming, Migrantinnen/Migranten und Migrationshintergründe, staatsfeindliche Verbindungen, Fahrsicherheit | neun Tage |
-| Summe: zehn Tage |
-
-## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40209107","since":"2019-01-01"} -->
-
-**Anlage 5 (Dienstprüfungszeugnis)**
+**Anlage 4**
+**(Dienstprüfungszeugnis)**
 **Muster-Formblatt „Zeugnis“**
 **DIENSTPRÜFUNGSZEUGNIS**
-Frau/Herr………………………..
+………………………..
 geboren am………..in…………..
-hat die Dienstprüfung über die A 3-/v3-Grundausbildung für den Kanzleidienst/Gerichtsvollzieher/innen-Dienst* nach der Verordnung des Bundesministers für Verfassung, Reformen, Deregulierung und Justiz über die modulare Grundausbildung für den Kanzleidienst der ordentlichen Gerichte und Staatsanwaltschaften sowie für den Gerichtsvollzieherinnen- und Gerichtsvollzieherdienst (modulare Kanzlei- und Gerichtsvollzieher/innen-Grundausbildungsverordnung – MKGAV), BGBl. II Nr. 276/2018, bestanden und die v3- Grundausbildung erfolgreich abgeschlossen.
+hat die Dienstprüfung über die A 3-/v3-Grundausbildung für den Kanzleidienst/Gerichtsvollzieher:innen-Dienst* nach der Verordnung des Bundesministers für Verfassung, Reformen, Deregulierung und Justiz über die modulare Grundausbildung für den Kanzleidienst der ordentlichen Gerichte und Staatsanwaltschaften sowie für den Gerichtsvollzieherinnen- und Gerichtsvollzieherdienst (modulare Kanzlei- und Gerichtsvollzieher:innen-Grundausbildungsverordnung – MKGAV), BGBl. II Nr. 276/2018, in der geltenden Fassung, bestanden und die v3- Grundausbildung erfolgreich abgeschlossen.
 Dabei wurden folgende Prüfungsergebnisse erzielt:
 | Teilprüfung 1 – Grundmodul | mit Auszeichnung bestanden/bestanden* |
 | Teilprüfung 2 – Pflichtmodule | mit Auszeichnung bestanden/bestanden* |
-Die/der Auszubildende hat nachstehende Wahlmodule absolviert:
+Die Verhandlungsbesuche (§10 Abs. 5) wurden an folgenden Tagen absolviert:
+| Verhandlungsbesuch in Zivilsachen | Datum: |
+| Verhandlungsbesuch in Strafsachen | Datum: |
+Die:der Auszubildende hat nachstehende Wahlmodule/Praktische Übungen absolviert:
+| Wahlmodul Strafrecht* |
+| Wahlmodul Zivilrecht* |
+| Wahlmodul Außerstreitrecht* |
+| Wahlmodul Exekutions- und Insolvenzrecht* |
+| Wahlmodul Gebühren und Kosten* |
 | Wahlmodul Grundbuch* |
 | Wahlmodul Firmenbuch* |
 | Wahlmodul Beglaubigung und Rechnungsführung* |
-Ergänzend festzuhalten ist:
-(insbesondere Anrechnungen gemäß § 30 BDG 1979 iVm § 20 Abs. 4 MKGAV)
+Ergänzend festzuhalten ist (insbesondere Anrechnungen):
 …………, am………..
 ………………………..
-(Vorsitzende/r der Prüfungskommission)
+(Vorsitzende:r der Prüfungskommission)1
+____________________________
+*Nichtzutreffendes bitte streichen
