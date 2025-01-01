@@ -401,878 +401,486 @@ Das Land hat die Landwirtschaftskammer entsprechend dem Aufwand, der für die in
 (4) Die Landesregierung kann bei Vorliegen eines wichtigen Grundes die Fristen des Abs. 2 und 3 auf begründetes Ersuchen der Landwirtschaftskammer in angemessener Weise verlängern. Ein wichtiger Grund liegt insbesondere dann vor, wenn die Ausbreitung einer Epidemie oder vergleichbare Ereignisse die Wahrnehmung der regulären Geschäfte der Kammerorgane maßgeblich erschweren und diese Ereignisse von ihnen weder vorsätzlich noch grob fahrlässig herbeigeführt worden sind. Wird dem Ersuchen nicht entsprochen, ist darüber bescheidmäßig zu entscheiden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40005404","since":"2002-07-16"} -->
+<!-- {"label":"§ 29","id":"LBG40027181","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **2. Hauptstück**
-**Wahl der Mitglieder der Vollversammlung der Landwirtschaftskammer**
-**1. Abschnitt**
-**Allgemeine Bestimmungen**
 **§ 29**
-**Grundsätze**
-Die Mitglieder der Vollversammlung (§ 12 Abs. 1) werden aufgrund des gleichen, unmittelbaren, geheimen und persönlichen Verhältniswahlrechts gewählt.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG40005405","since":"2002-07-16"} -->
+<!-- {"label":"§ 30","id":"LBG40027182","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 30**
-**Wahlkreise**
-(1) Für die Wahl der Mitglieder der Vollversammlung ist das Burgenland in sieben Wahlkreise eingeteilt.
-(2) Die Wahlkreise umfassen folgende Gebiete:
-Wahlkreis 1: den politischen Bezirk Neusiedl am See;
-Wahlkreis 2: die Städte mit eigenem Statut Eisenstadt und Rust sowie den politischen Bezirk Eisenstadt-Umgebung;
-Wahlkreis 3: den politischen Bezirk Mattersburg;
-Wahlkreis 4: den politischen Bezirk Oberpullendorf;
-Wahlkreis 5: den politischen Bezirk Oberwart;
-Wahlkreis 6: den politischen Bezirk Güssing;
-Wahlkreis 7: den politischen Bezirk Jennersdorf.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40005406","since":"2002-07-16"} -->
+<!-- {"label":"§ 31","id":"LBG40027183","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 31**
-**Zahl der Mandate in den Wahlkreisen**
-(1) In jedem Wahlkreis gelangen so viele Mandate zur Verteilung, wie die Berechnung gemäß den Abs. 2 bis 4 ergibt.
-(2) Die Zahl der Personen, die bei der letzten Wahl der Mitglieder der Vollversammlung wahlberechtigt waren, ist durch die Zahl 32 zu teilen, wobei der Quotient auf drei Dezimalstellen zu berechnen ist. Er bildet die Verhältniszahl.
-(3) Jedem Wahlkreis werden so viele Mandate zugewiesen, wie die Verhältniszahl (Abs. 2) in der Zahl der Wahlberechtigten, die bei der letzten Wahl im Wahlkreis wahlberechtigt waren, enthalten ist.
-(4) Können auf diese Weise nicht alle 32 Mandate aufgeteilt werden, so sind die gemäß Abs. 3 zu ermittelnden Quotienten auf je drei Dezimalstellen zu berechnen. Die restlichen Mandate erhalten zusätzlich die Wahlkreise, bei denen sich der Reihenfolge nach die größten Dezimalreste ergeben. Sind hiebei die Dezimalreste bei zwei oder mehreren Wahlkreisen gleich groß, so erhalten diese Wahlkreise je ein restliches Mandat, es sei denn, dass es sich um die Zuweisung des letzten der 32 Mandate handelt. Hätten auf die Zuweisung dieses letzten Mandates infolge gleich hoher Dezimalreste zwei oder mehrere Wahlkreise den gleichen Anspruch, so entscheidet über die Frage, welchem Wahlkreis dieses letzte restliche Mandat zufällt, das Los.
-(5) Die Zahl der auf jeden Wahlkreis entfallenden Mandate ist vom Landeswahlleiter unmittelbar nach der Wahlausschreibung im Landesamtsblatt für das Burgenland kundzumachen.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40005407","since":"2002-07-16"} -->
+<!-- {"label":"§ 32","id":"LBG40027184","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 32**
-**Wahlsprengel**
-(1) Jede Gemeinde bildet einen Wahlsprengel.
-(2) Größere Gemeinden, Gemeinden mit Ortsverwaltungsteilen (§ 1 Abs. 3 Burgenländische Gemeindeordnung, LGBl. Nr. 37/1965, in der jeweils geltenden Fassung) und Städte mit Stadtbezirken (§ 2 Abs. 2 Eisenstädter Stadtrecht, LGBl. Nr. 38/1965, in der jeweils geltenden Fassung, bzw. Ruster Stadtrecht, LGBl. Nr. 39/1965, in der jeweils geltenden Fassung) können nach Bedarf in mehrere Wahlsprengel eingeteilt werden.
-(3) Die Festsetzung und Abgrenzung ist von der Gemeindewahlbehörde anlässlich ihrer konstituierenden Sitzung (§ 45 Abs. 1) vorzunehmen.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40005408","since":"2002-07-16"} -->
+<!-- {"label":"§ 33","id":"LBG40027185","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 33**
-**Wahlausschreibung**
-(1) Die Wahl ist von der Landesregierung durch Verordnung auszuschreiben. Als Tag der Wahlausschreibung gilt der Tag der Herausgabe des betreffenden Stückes des Landesgesetzblattes.
-(2) Die Verordnung über die Wahlausschreibung hat zu enthalten:
-- 1. den Wahltag; dieser ist auf einen Sonntag oder anderen öffentlichen Ruhetag festzusetzen. Der Wahltag darf nicht mehr als vier Wochen vor oder nach dem Ablauf von fünf Jahren nach der letzten Wahl der Mitglieder der Vollversammlung liegen;
-- 2. den Stichtag; dieser muss mindestens zehn Wochen vor dem Wahltag liegen. Er darf aber nicht vor dem Tag der Wahlausschreibung liegen.
-(3) Die Verordnung der Landesregierung über die Wahlausschreibung ist in den Gemeinden durch Anschlag an der Amtstafel bekanntzumachen.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40005409","since":"2002-07-16"} -->
+<!-- {"label":"§ 34","id":"LBG40027186","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
-**2. Abschnitt**
-**Wahlbehörden**
 **§ 34**
-**Leitung und Durchführung der Wahl**
-(1) Zur Leitung und Durchführung der Wahl sind Wahlbehörden zu bilden. Diese bleiben bis zur Ausschreibung der nächsten Wahl im Amt.
-(2) Den Wahlbehörden obliegen:
-- 1. die Besorgung der ihnen durch dieses Gesetz ausdrücklich übertragenen Aufgaben und
-- 2. die Entscheidung in allen Fragen, die sich sonst bei der Durchführung der Wahl ergeben.
-(3) Die Wahlleiter haben neben den ihnen durch dieses Gesetz ausdrücklich übertragenen Aufgaben auch die Sitzungen der Wahlbehörden vorzubereiten und deren Beschlüsse durchzuführen.
-(4) Den Wahlbehörden werden durch den Wahlleiter die notwendigen Hilfskräfte und Hilfsmittel aus dem Stande des Amtes, dem er vorsteht oder von dessen Vorstand er bestellt wird, zugewiesen.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40005410","since":"2002-07-16"} -->
+<!-- {"label":"§ 35","id":"LBG40027187","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 35**
-**Mitglieder der Wahlbehörden**
-(1) Die Wahlbehörden bestehen aus einem Vorsitzenden als Wahlleiter und den Beisitzern. Für den Vorsitzenden ist für den Fall seiner Verhinderung ein Stellvertreter zu bestellen. Für jeden Beisitzer ist für den Fall seiner Verhinderung ein Ersatzmitglied zu berufen.
-(2) Das Amt des Mitgliedes einer Wahlbehörde ist ein öffentliches Ehrenamt, zu dessen Annahme jeder Wahlberechtigte verpflichtet ist, es sei denn, es liegt ein gerechtfertigter Entschuldigungsgrund vor.
-(3) Beisitzer und Ersatzmitglieder der Wahlbehörden können nur wahlberechtigte Personen sein. Sie müssen als Mitglieder der Gemeinde- und Sprengelwahlbehörden in der betreffenden Gemeinde, als Mitglieder der Bezirkswahlbehörden in einer Gemeinde des betreffenden Bezirkes ihren Hauptwohnsitz haben.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40005411","since":"2002-07-16"} -->
+<!-- {"label":"§ 36","id":"LBG40027188","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 36**
-**Gemeindewahlbehörden**
-(1) Für jede Gemeinde ist eine Gemeindewahlbehörde zu bilden. Sie besteht aus dem Bürgermeister oder einem von ihm zu bestellenden ständigen Vertreter als Vorsitzenden und drei Beisitzern. Für den Fall der vorübergehenden Verhinderung des Vorsitzenden hat der Bürgermeister einen Stellvertreter zu bestellen.
-(2) Die Mitglieder der Gemeindewahlbehörden dürfen keiner aufgrund dieses Gesetzes eingerichteten anderen Wahlbehörde angehören.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40005412","since":"2002-07-16"} -->
+<!-- {"label":"§ 37","id":"LBG40027189","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 37**
-**Sprengelwahlbehörden**
-(1) In Gemeinden, die in Wahlsprengel eingeteilt sind, ist für jeden Wahlsprengel eine Sprengelwahlbehörde zu bilden. Sie besteht aus dem vom Bürgermeister zu bestellenden Vorsitzenden als Sprengelwahlleiter sowie aus drei Beisitzern. Für den Fall der vorübergehenden Verhinderung des Sprengelwahlleiters hat der Bürgermeister einen Stellvertreter zu bestellen.
-(2) Die Gemeindewahlbehörde kann in einem der Wahlsprengel auch die Geschäfte der Sprengelwahlbehörde versehen.
-(3) Die Mitglieder der Sprengelwahlbehörden dürfen, außer im Falle des Abs. 2, keiner aufgrund dieses Gesetzes eingerichteten anderen Wahlbehörde angehören.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40005413","since":"2002-07-16"} -->
+<!-- {"label":"§ 38","id":"LBG40027190","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 38**
-**Bezirkswahlbehörden**
-(1) Für den politischen Bezirk Eisenstadt-Umgebung und die Freistädte Eisenstadt und Rust ist bei der Bezirkshauptmannschaft Eisenstadt-Umgebung, für die übrigen politischen Bezirke ist am Sitz der jeweiligen Bezirkshauptmannschaft eine Bezirkswahlbehörde zu bilden. Sie besteht aus dem Bezirkshauptmann oder einem von ihm zu bestellenden ständigen Vertreter als Vorsitzenden und Bezirkswahlleiter und fünf Beisitzern. Für den Fall der Verhinderung des Vorsitzenden hat der Bezirkshauptmann einen Stellvertreter zu bestellen.
-(2) Die Mitglieder der Bezirkswahlbehörden dürfen nicht gleichzeitig Mitglieder der Gemeinde- oder Sprengelwahlbehörden oder der Landeswahlbehörde sein.
-(3) Den Bezirkswahlbehörden obliegt die Aufsicht über die Gemeinde- und Sprengelwahlbehörden.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40005414","since":"2002-07-16"} -->
+<!-- {"label":"§ 39","id":"LBG40027191","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 39**
-**Kreiswahlbehörden**
-Die Bezirkswahlbehörden für den politischen Bezirk Neusiedl am See, Eisenstadt-Umgebung, Mattersburg, Oberpullendorf, Oberwart, Güssing und Jennersdorf sind zugleich Kreiswahlbehörden für ihre Wahlkreise. Die Bezirkswahlleiter in diesen Bezirken sind zugleich Kreiswahlleiter.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 40
-<!-- {"label":"§ 40","id":"LBG40005415","since":"2002-07-16"} -->
+<!-- {"label":"§ 40","id":"LBG40027192","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 40**
-**Landeswahlbehörde**
-(1) Für das Land ist am Sitz der Landesregierung die Landeswahlbehörde zu bilden. Sie besteht aus dem nach der Geschäftsverteilung der Landesregierung für die Angelegenheiten der Landwirtschaft zuständigen Mitglied der Landesregierung oder einem von ihm zu bestellenden ständigen Vertreter, der ein rechtskundiger Beamter des Amtes der Landesregierung sein muss, als Vorsitzenden und acht Beisitzern. Für den Fall der vorübergehenden Verhinderung des Vorsitzenden hat das für die Angelegenheiten der Landwirtschaft zuständige Mitglied der Landesregierung einen Stellvertreter, der dem Kreis der rechtskundigen Beamten des Amtes der Landesregierung angehören muss, zu bestellen.
-(2) Die Mitglieder der Landeswahlbehörde dürfen keiner aufgrund dieses Gesetzes eingerichteten anderen Wahlbehörde angehören.
-(3) Die Landeswahlbehörde führt die Oberaufsicht über alle Wahlbehörden.
+(Anm.: entfallen mit LGBl. Nr. 81/2024).
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40005416","since":"2002-07-16"} -->
+<!-- {"label":"§ 41","id":"LBG40027193","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 41**
-**Frist zur Bestellung der ständigen Vertreter und Stellvertreter, Angelobung, Wirkungskreis der Wahlleiter**
-(1) Die gemäß §§ 36 Abs. 1, 38 Abs. 1 und 40 Abs. 1 zu bestellenden ständigen Vertreter sowie alle für den Fall einer vorübergehenden Verhinderung zu berufenden Stellvertreter der Wahlleiter sind spätestens am achten Tag nach dem Stichtag zu ernennen. Die Ernennung der Organe gemäß § 37 Abs. 1 hat spätestens am 28. Tag nach dem Stichtag zu erfolgen.
-(2) Vor Antritt ihres Amtes haben die gemäß Abs. 1 ernannten Organe in die Hand desjenigen, der ihre Bestellung vorgenommen hat oder eines von diesem Beauftragten das Gelöbnis strenger Unparteilichkeit und gewissenhafter Erfüllung ihrer Pflichten abzulegen.
-(3) Bis zur Konstituierung der Wahlbehörden haben die Wahlleiter (Stellvertreter) alle unaufschiebbaren Geschäfte zu besorgen und insbesondere Eingaben entgegenzunehmen.
-(4) Nach der Konstituierung der Wahlbehörden haben deren Vorsitzende (Stellvertreter) ihre bisherigen Verfügungen ihren Wahlbehörden zur Kenntnis zu bringen und sodann alle Geschäfte zu führen, die nicht den Wahlbehörden selbst gemäß § 34 Abs. 2 zur Entscheidung vorbehalten sind.
-(5) Den Organen, welche ständige Vertreter oder für den Fall der Verhinderung bestimmte Stellvertreter in den Wahlbehörden bestellen können, steht es jederzeit frei, die Berufenen aus der Wahlbehörde zurückzuziehen und durch neue zu ersetzen.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40005417","since":"2002-07-16"} -->
+<!-- {"label":"§ 42","id":"LBG40027194","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 42**
-**Namhaftmachung und Bestellung der Beisitzer und Ersatzmitglieder**
-(1) Die Beisitzer und Ersatzmitglieder werden aufgrund von Vorschlägen der wahlwerbenden Gruppen nach ihrer im Bereich der jeweiligen Wahlbehörde bei der letzten Wahl der Mitglieder der Vollversammlung ermittelten Stärke berufen.
-(2) Ergeben sich infolge einer Änderung der Bezeichnung einer wahlwerbenden Gruppe Zweifel über ihre Wesensgleichheit mit der wahlwerbenden Gruppe bei der letzten Wahl, so entscheidet darüber die Landesregierung nach Anhören der wahlwerbenden Gruppe, die sich nach Aufforderung binnen drei Tagen zu äußern hat.
-(3) Spätestens am zehnten Tag nach dem Stichtag haben die in der Vollversammlung vertretenen wahlwerbenden Gruppen ihre Vorschläge über die gemäß Abs. 1 zu bestellenden Beisitzer und Ersatzmänner zu erstatten. Vorschläge für die Sprengelwahlbehörden sind spätestens am 28. Tag nach dem Stichtag zu erstatten. Die Vorschläge sind bei der gemäß Abs. 4 zuständigen Stelle einzubringen.
-(4) Die Beisitzer und Ersatzmitglieder der Landeswahlbehörde werden von der Landesregierung, die der Bezirkswahlbehörden vom Landeswahlleiter und die der Gemeinde- und Sprengelwahlbehörden vom Bezirkswahlleiter berufen.
-(5) Verspätet einlangende Eingaben bleiben unberücksichtigt. Innerhalb der gesetzlichen Frist können Anträge jederzeit ergänzt, geändert oder zurückgezogen werden.
-(6) Scheiden aus einer Wahlbehörde Beisitzer oder Ersatzmitglieder aus oder üben sie ihr Amt nicht aus, so sind die betreffenden wahlwerbenden Gruppen aufzufordern, neue Vorschläge einzubringen. Auch steht es den wahlwerbenden Gruppen, die Vorschläge für die Berufung von Beisitzern und Ersatzmitgliedern erstattet haben, jederzeit frei, die Berufenen aus der Wahlbehörde zurückzuziehen und durch neue ersetzen zu lassen.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 43
-<!-- {"label":"§ 43","id":"LBG40005418","since":"2002-07-16"} -->
+<!-- {"label":"§ 43","id":"LBG40027195","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 43**
-**Kundmachung der Zusammensetzung**
-Die Zusammensetzung der Landeswahlbehörde, der Kreiswahlbehörden bzw. der Bezirkswahlbehörden ist vom Landeswahlleiter unverzüglich nach ihrer Bildung im Landesamtsblatt für das Burgenland zu verlautbaren. Die Zusammensetzung der Gemeindewahlbehörde und der Sprengelbehörden ist vom Bürgermeister unverzüglich nach ihrer Bildung durch Anschlag an der Amtstafel kundzumachen.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 44
-<!-- {"label":"§ 44","id":"LBG40005419","since":"2002-07-16"} -->
+<!-- {"label":"§ 44","id":"LBG40027196","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 44**
-**Entsendung von Vertrauenspersonen**
-Hat eine wahlwerbende Gruppe gemäß § 42 Abs. 1 keinen Anspruch auf Berufung eines Beisitzers, so ist sie, falls sie in der zuletzt gewählten Vollversammlung vertreten ist, berechtigt, in jede Wahlbehörde höchstens zwei Personen als ihre Vertrauenspersonen zu entsenden. Das gleiche Recht steht hinsichtlich der Bezirkswahlbehörden und der Landeswahlbehörde auch solchen wahlwerbenden Gruppen zu, die in der zuletzt gewählten Vollversammlung nicht vertreten sind. Die Vertrauenspersonen sind zu den Sitzungen der Wahlbehörde einzuladen. Sie nehmen an den Verhandlungen ohne Stimmrecht teil. Im Übrigen finden die Bestimmungen der §§ 35 Abs. 3, 42 Abs. 3 bis 5 und 6 sowie § 45 Abs. 2 sinngemäß Anwendung.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 45
-<!-- {"label":"§ 45","id":"LBG40005420","since":"2002-07-16"} -->
+<!-- {"label":"§ 45","id":"LBG40027197","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 45**
-**Konstituierung der Wahlbehörden**
-(1) Spätestens am 21. Tag nach dem Stichtag haben die von ihren Vorsitzenden einzuberufenden Wahlbehörden ihre konstituierende Sitzung abzuhalten.
-(2) In dieser Sitzung haben die Beisitzer und Ersatzmitglieder vor Antritt ihres Amtes über Aufforderung des Vorsitzenden das Gelöbnis strenger Unparteilichkeit und gewissenhafter Erfüllung ihrer Pflichten abzulegen.
-(3) Die Sprengelwahlbehörden können auch zu einem späteren Zeitpunkt zur konstituierenden Sitzung einberufen werden.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 46
-<!-- {"label":"§ 46","id":"LBG40005421","since":"2002-07-16"} -->
+<!-- {"label":"§ 46","id":"LBG40027198","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 46**
-**Beschlussfähigkeit der Wahlbehörden**
-(1) Die Wahlbehörden sind beschlussfähig, wenn der Vorsitzende oder sein Stellvertreter und wenigstens die Hälfte der Beisitzer oder Ersatzmitglieder anwesend sind.
-(2) Die Wahlbehörden entscheiden mit Stimmenmehrheit. Der Vorsitzende stimmt nicht mit. Bei Stimmengleichheit gilt jedoch die Anschauung als zum Beschluss erhoben, der er beitritt.
-(3) Ersatzmitglieder werden bei der Beschlussfähigkeit und bei der Abstimmung nur dann berücksichtigt, wenn die Beisitzer, für die sie als Ersatzmitglieder bestellt sind, an der Ausübung ihres Amtes verhindert sind.
-(4) Wenn ungeachtet der ordnungsgemäßen Einberufung eine Wahlbehörde, insbesondere am Wahltag, nicht in beschlussfähiger Anzahl zusammentritt oder während einer Amtshandlung beschlussunfähig wird und deren Dringlichkeit einen Aufschub nicht zulässt, hat der Wahlleiter die Amtshandlung selbständig durchzuführen.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40013133","since":"2012-01-01","amended_by":"LGBl. Nr. 8/2012"} -->
+<!-- {"label":"§ 47","id":"LBG40027199","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
-**3. Abschnitt**
-**Wahlrecht, Wählbarkeit**
 **§ 47**
-**Wahlberechtigung**
-Zur Wahl der Mitglieder der Vollversammlung sind berechtigt:
-- 1. alle natürlichen Personen, die am Stichtag Mitglieder der Landwirtschaftskammer sind und am Wahltag das 16. Lebensjahr vollendet haben;
-- 2. alle juristischen Personen und rechtsfähigen Personenmehrheiten, die am Stichtag Mitglieder der Landwirtschaftskammer sind;
-- 3. alle Miteigentumsgemeinschaften, die am Stichtag Mitglieder der Landwirtschaftskammer sind;
-- 4. alle Miteigentümer, deren Gemeinschaft am Stichtag Mitglied der Landwirtschaftskammer gemäß § 3 Abs. 1 Z 1 ist, wenn ihr Miteigentumsanteil nach der Fläche gerechnet mindestens 5 700 m2 oder auf den Einheitswert berechnet 1.500 Euro übersteigt und die übrigen Voraussetzungen der Z 1 vorliegen, sofern sie nicht bereits aus einem anderen Rechtsgrund im Wählerverzeichnis aufscheinen; der Gemeinschaft selbst steht in diesem Falle das Wahlrecht nicht zu.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 48
-<!-- {"label":"§ 48","id":"LBG40013134","since":"2012-01-01","amended_by":"LGBl. Nr. 8/2012"} -->
+<!-- {"label":"§ 48","id":"LBG40027201","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 48**
-**Wählbarkeit**
-In die Vollversammlung wählbar sind alle Wahlberechtigten gemäß § 47 Z 1 und 4, die am Wahltag das 18. Lebensjahr vollendet haben und die österreichische Staatsbürgerschaft besitzen oder Staatsangehörige eines Mitgliedstaates der Europäischen Union oder einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR) sind.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 49
-<!-- {"label":"§ 49","id":"LBG40005424","since":"2002-07-16"} -->
+<!-- {"label":"§ 49","id":"LBG40027203","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
-**4. Abschnitt**
-**Erfassung der Wahlberechtigten**
 **§ 49**
-**Wählerverzeichnis**
-(1) Die Landwirtschaftskammer hat die zur Wahl der Mitglieder der Vollversammlung wahlberechtigten Mitglieder der Landwirtschaftskammer auf der Grundlage des Mitgliederverzeichnisses (§ 3 Abs. 5) unter Berücksichtigung der Wahlberechtigten gemäß § 47 Z 4 in gemeindeweise gegliederten Wählerverzeichnissen so rechtzeitig zu erfassen, dass diese den Gemeinden spätestens eine Woche vor dem Beginn der Auflage (§ 50 Abs. 1) zukommen.
-(2) Die Wählerverzeichnisse haben die aus dem Muster in Anlage 1 ersichtlichen Angaben zu enthalten und sind nach Gemeinden, Straßen und Hausnummern anzulegen.
-(3) Jeder Wahlberechtigte ist in das Wählerverzeichnis jener Gemeinde einzutragen, in der er am Stichtag seinen Hauptwohnsitz hat.
-(4) Juristische Personen und rechtsfähige Personenmehrheiten sind in das Wählerverzeichnis jener Gemeinde einzutragen, die nach der Lage des land- und forstwirtschaftlichen Betriebes oder Grundstückes zuständig ist. Käme danach die Eintragung in das Wählerverzeichnis mehrerer Gemeinden in Betracht, so hat die Eintragung in das Wählerverzeichnis jener Gemeinde zu erfolgen, in deren Gebiet die überwiegende Fläche der die Kammermitgliedschaft begründenden Grundstücke liegt. Käme auch in diesem Fall die Eintragung in das Wählerverzeichnis mehrerer Gemeinden in Betracht, so hat die Eintragung in das Wählerverzeichnis jener in Frage kommenden Gemeinde zu erfolgen, die nach Aufforderung vom Wahlberechtigten bezeichnet wird.
-(5) Hat der Wahlberechtigte seinen Hauptwohnsitz nicht im Burgenland, ist er in das Wählerverzeichnis jener Gemeinde einzutragen, in deren Gebiet die überwiegende Fläche seiner die Kammermitgliedschaft begründenden Grundstücke liegt. Käme danach die Eintragung in das Wählerverzeichnis mehrerer Gemeinden in Betracht, so hat die Eintragung in das Wählerverzeichnis jener in Frage kommenden Gemeinde zu erfolgen, die nach Aufforderung vom Wahlberechtigten bezeichnet wird.
-(6) Jeder Wahlberechtigte darf nur in einem Wählerverzeichnis eingetragen sein.
-(7) Die Landwirtschaftskammer hat auf Verlangen jeder Wählergruppe, die sich an der Wahlwerbung beteiligen will, eine Ausfertigung des Wählerverzeichnisses gegen Ersatz der Kosten unverzüglich auszufolgen.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 50
-<!-- {"label":"§ 50","id":"LBG40019551","since":"2017-10-26","amended_by":"LGBl. Nr. 58/2017"} -->
+<!-- {"label":"§ 50","id":"LBG40027204","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 50**
-**Auflegung der Wählerverzeichnisse**
-(1) Am 21. Tag nach dem Stichtag hat die Gemeinde das von der Landwirtschaftskammer übermittelte Wählerverzeichnis in einem allgemein zugänglichen Amtsraum durch acht Arbeitstage während der Amtsstunden zur allgemeinen Einsichtnahme aufzulegen.
-(2) Die Auflegung des Wählerverzeichnisses ist von der Gemeinde vor Beginn der Einsichtsfrist durch Anschlag an der Amtstafel kundzumachen. Die Kundmachung hat Beginn und Ende der Einsichtsfrist, die für die Einsichtnahme bestimmten Tage und Stunden, die Bezeichnung der Amtsräume, in denen das Wählerverzeichnis aufliegt und Einsprüche eingebracht werden können und die Bestimmungen des § 51 zu enthalten.
-(3) Vom ersten Tag der Auflage an dürfen im Wählerverzeichnis Änderungen nur mehr aufgrund des Einspruchsverfahrens oder einer Entscheidung des Landesverwaltungsgerichtes vorgenommen werden. Schreibfehler können jedoch jederzeit berichtigt werden.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 51
-<!-- {"label":"§ 51","id":"LBG40019552","since":"2017-10-26","amended_by":"LGBl. Nr. 58/2017"} -->
+<!-- {"label":"§ 51","id":"LBG40027206","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 51**
-**Einsprüche**
-(1) Innerhalb des Einsichtszeitraumes kann eine Person, die in einer Gemeinde als Wähler eingetragen ist oder für sich dort das Wahlrecht in Anspruch nimmt, gegen das Wählerverzeichnis dieser Gemeinde wegen Aufnahme vermeintlich Nichtwahlberechtigter bzw. Nichtaufnahme vermeintlich Wahlberechtigter mündlich oder schriftlich Einspruch erheben.
-(2) Einsprüche gegen das Wählerverzeichnis sind, falls sie schriftlich eingebracht werden, für jeden Einzelfall gesondert einzubringen. Über mündlich erhobene Einsprüche ist eine Niederschrift aufzunehmen. Einsprüche müssen beim Gemeindeamt (Magistrat) vor Ablauf des Einsichtszeitraumes einlangen.
-(3) Hat der Einspruch das Aufnahmebegehren eines vermeintlich Wahlberechtigten zum Gegenstand, sind auch die zur Begründung notwendigen Belege anzuschließen. Wird die Streichung eines vermeintlich Nichtwahlberechtigten begehrt, ist der Grund hiefür anzugeben. Alle Einsprüche, auch mangelhaft belegte, sind von der Gemeinde entgegenzunehmen und weiterzuleiten.
-(4) Die Gemeinde hat Personen, deren Streichung aus dem Wählerverzeichnis begehrt wurde, spätestens am Tag nach dem Einlangen des Einspruches unter gleichzeitiger Bekanntgabe der Gründe nachweislich zu verständigen.
-(5) Der Betroffene kann binnen drei Tagen nach Zustellung der Verständigung mündlich oder schriftlich Einwendungen beim Gemeindeamt (Magistrat) vorbringen.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 52
-<!-- {"label":"§ 52","id":"LBG40013135","since":"2012-01-01","amended_by":"LGBl. Nr. 8/2012"} -->
+<!-- {"label":"§ 52","id":"LBG40027208","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 52**
-**Entscheidung über Einsprüche**
-(1) Über Einsprüche hat die Gemeindewahlbehörde binnen sechs Tagen nach Ende des Einsichtszeitraumes (§ 50 Abs. 1) mit Bescheid zu entscheiden. § 7 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 - AVG, BGBl. Nr. 51, in der Fassung des Gesetzes BGBl. I Nr. 111/2010, findet Anwendung. Der Bescheid ist dem Einspruchswerber sowie dem durch die Entscheidung Betroffenen nachweislich zuzustellen.
-(2) Verspätet eingelangte Einsprüche sind von der Gemeindewahlbehörde zurückzuweisen.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 53
-<!-- {"label":"§ 53","id":"LBG40019553","since":"2017-10-26","amended_by":"LGBl. Nr. 58/2017"} -->
+<!-- {"label":"§ 53","id":"LBG40027210","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 53**
-**Beschwerden**
-(1) Gegen die Entscheidung der Gemeindewahlbehörde können Einspruchswerber sowie von der Entscheidung Betroffene binnen zwei Tagen nach Zustellung der Entscheidung schriftlich die Beschwerde beim Gemeindeamt (Magistrat) einbringen.
-(2) Die Gemeinde hat die Beschwerdegegnerin oder den Beschwerdegegner von der eingebrachten Beschwerde unverzüglich nachweislich mit dem Beifügen zu verständigen, dass es ihr oder ihm freisteht, innerhalb von zwei Tagen nach Zustellung der Verständigung in die Beschwerde Einsicht und zu den Beschwerdegründen Stellung zu nehmen.
-(3) Die Gemeinde hat die Beschwerde samt allen Unterlagen unverzüglich dem Landesverwaltungsgericht vorzulegen; dieses hat binnen elf Tagen nach Einlangen der Beschwerde zu entscheiden. Die Entscheidung ist der Gemeindewahlbehörde, der Beschwerdeführerin oder dem Beschwerdeführer und der oder dem von der Entscheidung Betroffenen unverzüglich schriftlich mitzuteilen.
-(4) Beschwerden gegen Entscheidungen der Gemeindewahlbehörden sind für jeden Einzelfall gesondert einzubringen. § 51 Abs. 3 ist sinngemäß anzuwenden.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 54
-<!-- {"label":"§ 54","id":"LBG40005429","since":"2002-07-16"} -->
+<!-- {"label":"§ 54","id":"LBG40027212","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 54**
-**Richtigstellung und Abschluss des Wählerverzeichnisses**
-(1) Erfordert eine Entscheidung über das Wahlrecht die Richtigstellung des Wählerverzeichnisses, so hat die Gemeinde nach Eintritt der Rechtskraft der Entscheidung sofort die Richtigstellung des Wählerverzeichnisses unter Anführung der Entscheidungsdaten durchzuführen. Handelt es sich um die Aufnahme eines vorher im Wählerverzeichnis nicht enthaltenen Wahlberechtigten, ist sein Name am Schluss des betreffenden Wählerverzeichnisses mit der dort folgenden fortlaufenden Zahl anzuführen. An der Stelle des Wählerverzeichnisses, an der er ursprünglich einzutragen gewesen wäre, ist auf die fortlaufende Zahl der neuen Eintragung hinzuweisen. Eine zu Unrecht in das Wählerverzeichnis aufgenommene Person ist aus diesem zu streichen.
-(2) Nach Beendigung des Einspruchs- und Berufungsverfahrens hat die Gemeinde das Wählerverzeichnis abzuschließen und der Gemeindewahlbehörde zu übergeben. Weiters hat die Gemeinde eine Ausfertigung des abgeschlossenen Wählerverzeichnisses, in dem die aufgrund des Einspruchs- und Berufungsverfahrens vorgenommenen Richtigstellungen besonders hervorgehoben sein müssen, der Landwirtschaftskammer zu übermitteln.
-(3) Das abgeschlossene Wählerverzeichnis ist der Wahl zu Grunde zu legen.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 55
-<!-- {"label":"§ 55","id":"LBG40005430","since":"2002-07-16"} -->
+<!-- {"label":"§ 55","id":"LBG40027213","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 55**
-**Anspruch auf Ausstellung einer Wahlkarte**
-Wähler, die sich am Wahltag voraussichtlich an einem anderen Ort (Gemeinde) als dem ihrer Eintragung in das Wählerverzeichnis aufhalten werden, haben Anspruch auf Ausstellung einer Wahlkarte.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40005431","since":"2002-07-16"} -->
+<!-- {"label":"§ 56","id":"LBG40027214","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 56**
-**Ausstellung einer Wahlkarte**
-(1) Die Ausstellung der Wahlkarte ist bei der Gemeinde, in deren Wählerverzeichnis der Wahlberechtigte eingetragen ist, spätestens am zehnten Tag vor dem Wahltag mündlich oder schriftlich zu beantragen. Beim mündlichen Antrag ist die Identität durch ein Dokument nachzuweisen, beim schriftlichen Antrag kann die Identität auch auf andere Art glaubhaft gemacht werden.
-(2) Die Wahlkarte ist als verschließbarer Briefumschlag herzustellen und hat auf der Vorderseite den in der Anlage 3 ersichtlichen Aufdruck zu tragen. Die Ausmaße der Wahlkarte sind so festzulegen, dass ein Wahlkuvert eingelegt werden kann.
-(3) Bei Stattgebung des Antrages ist von der Gemeinde die Wahlkarte auszustellen und dem Wahlberechtigten spätestens am sechsten Tag vor dem Wahltag nachweislich entweder persönlich auszufolgen oder im Postweg zuzusenden. Neben der Wahlkarte sind auch ein amtlicher Stimmzettel (§ 78) und ein Wahlkuvert (§ 77) auszufolgen. Der Wahlkarte ist weiters eine Information beizufügen, die Folgendes enthält:
-- 1. Erläuterung der Stimmabgabe im Postweg, wonach der Stimmzettel unbeobachtet und unbeeinflusst auszufüllen, in das Wahlkuvert einzulegen, dieses zu verschließen, anschließend das Wahlkuvert in die Wahlkarte einzulegen und an die Kreiswahlbehörde zu senden ist;
-- 2. datumsmäßig bezeichnete Fristen, bis zu der die Wahlkarte bei der Kreiswahlbehörde einlangen muss;
-- 3. Erläuterung der Gültigkeitsvoraussetzungen für die Stimmabgabe im Postweg sowie der Auszählungsmodalitäten;
-- 4. Erläuterung der Möglichkeit der persönlichen Stimmabgabe vor einer Gemeindewahlbehörde unter Hinweis auf die Notwendigkeit des Identitätsnachweises und der Vorlage der Wahlkarte.
-Amtlicher Stimmzettel, Wahlkuvert und Information sind in den im Abs. 2 genannten Briefumschlag zu legen.
-(4) Die Ausstellung der Wahlkarte ist im Wählerverzeichnis in der Spalte Anmerkung bei dem betreffenden Wahlberechtigten mit dem Wort „Wahlkarte“ in auffälliger Weise ersichtlich zu machen.
-(5) Für eine abhanden gekommene oder unbrauchbar gewordene Wahlkarte darf keine Ersatzwahlkarte ausgestellt werden.
-(6) Die Zahl der ausgestellten Wahlkarten ist nach Ablauf der im Abs. 3 vorgesehenen Frist telefonisch der Kreiswahlbehörde bekannt zu geben. Die Kreiswahlbehörde hat die Zahl der in ihrem Bereich ausgestellten Wahlkarten ebenfalls unverzüglich der Landeswahlbehörde bekannt zu geben.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 57
-<!-- {"label":"§ 57","id":"LBG40005432","since":"2002-07-16"} -->
+<!-- {"label":"§ 57","id":"LBG40027215","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
-**5. Abschnitt**
-**Wahlwerbung**
 **§ 57**
-**Wahlvorschläge**
-(1) Wahlwerbende Gruppen haben ihren Wahlvorschlag für das erste Ermittlungsverfahren (Kreiswahlvorschlag) für die Wahl der Mitglieder der Vollversammlung spätestens am 30. Tag vor dem Wahltag bis 13.00 Uhr bei der Kreiswahlbehörde einzubringen. Diese hat auf dem Wahlvorschlag den Tag und die Uhrzeit seines Einlangens zu vermerken.
-(2) Der Kreiswahlvorschlag muss von mindestens 40 Wahlberechtigten, die am Stichtag in einer Gemeinde des Wahlkreises im Mitgliederverzeichnis (§ 3 Abs. 5) eingetragen sind, unterzeichnet sein.
-(3) Der Kreiswahlvorschlag hat zu enthalten:
-- 1. die Bezeichnung der wahlwerbenden Gruppe in Worten und eine allfällige Kurzbezeichnung, bestehend aus nicht mehr als fünf Buchstaben, die ein Wort ergeben können;
-- 2. die Parteiliste, das ist ein Verzeichnis von höchstens doppelt so vielen Bewerbern, wie im Wahlkreis Mitglieder der Vollversammlung zu wählen sind, in der beantragten, mit arabischen Ziffern bezeichneten Reihenfolge unter Angabe des Familien- und Vornamens, Geburtsjahres, Berufes und der Adresse jedes Bewerbers;
-- 3. die Bezeichnung des Zustellungsbevollmächtigten der wahlwerbenden Gruppe (Familien- und Vorname, Beruf, Adresse).
-(4) In den Wahlvorschlag darf ein Bewerber nur aufgenommen werden, wenn er hiezu seine Zustimmung schriftlich erklärt hat. Die Erklärung ist dem Wahlvorschlag anzuschließen. Ein Bewerber darf nicht auf mehreren Kreiswahlvorschlägen gleichzeitig aufscheinen.
-(5) Die Kreiswahlbehörde hat Abschriften der bei ihr eingebrachten Kreiswahlvorschläge unverzüglich der Landeswahlbehörde vorzulegen. Desgleichen sind auch nachträgliche Änderungen, die in den gemäß § 62 Abs. 1 veröffentlichten Kreiswahlvorschlägen berücksichtigt wurden, der Landeswahlbehörde unverzüglich zu berichten.
-(6) Der Landeswahlleiter hat die Kreiswahlvorschläge dahin zu prüfen, ob ein Bewerber in mehreren Kreiswahlvorschlägen aufscheint. Ist dies der Fall, hat der Landeswahlleiter diesen Bewerber aufzufordern, spätestens am 22. Tag vor dem Wahltag zu erklären, für welchen Kreiswahlvorschlag er sich entscheidet. Auf allen anderen Kreiswahlvorschlägen wird er gestrichen. Wenn er sich in der vorgesehenen Frist nicht erklärt, wird er auf dem als ersten bei der Kreiswahlbehörde eingelangten Kreiswahlvorschlag, in dem sein Name aufscheint, belassen.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40005433","since":"2002-07-16"} -->
+<!-- {"label":"§ 58","id":"LBG40027216","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 58**
-**Unterscheidende Parteibezeichnung**
-(1) Wenn mehrere Kreiswahlvorschläge gleiche oder schwer unterscheidbare Bezeichnungen der wahlwerbenden Gruppe tragen, so hat der Kreiswahlleiter die Vertreter dieser Wahlvorschläge zu einer gemeinsamen Besprechung zu laden und ein Einvernehmen über die Unterscheidung der Bezeichnung der wahlwerbenden Gruppe anzubahnen. Gelingt ein Einvernehmen nicht, so hat die Kreiswahlbehörde Bezeichnungen der wahlwerbenden Gruppen, die schon auf veröffentlichten Wahlvorschlägen bei der letzten Wahl der Mitglieder der Vollversammlung enthalten waren, zu belassen, die übrigen Wahlvorschläge aber nach dem an erster Stelle vorgeschlagenen Bewerber zu benennen. Desgleichen sind auch Kreiswahlvorschläge ohne ausdrückliche Parteibezeichnung nach dem an erster Stelle vorgeschlagenen Bewerber zu benennen.
-(2) Wenn ein Kreiswahlvorschlag nach dem an erster Stelle vorgeschlagenen Bewerber zu benennen ist (Namensliste), der Name des Listenführers aber dem Namen des Listenführers einer anderen Parteiliste gleicht oder von diesem schwer unterscheidbar ist, hat der Kreiswahlleiter den Vertreter dieses Wahlvorschlages zu einer Besprechung zu laden und ihn aufzufordern, einen anderen Listenführer zu bezeichnen, dessen Name zu einer Verwechslung nicht Anlass gibt. Wird in einem solchen Fall kein anderer Listenführer namhaft gemacht, so gilt der Kreiswahlvorschlag als nicht eingebracht.
-(3) Im Übrigen gilt der Grundsatz, dass bei neu auftretenden wahlwerbenden Gruppen die Bezeichnung der wahlwerbenden Gruppe den Vorrang hat, die ihren Kreiswahlvorschlag früher eingebracht hat.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 59
-<!-- {"label":"§ 59","id":"LBG40005434","since":"2002-07-16"} -->
+<!-- {"label":"§ 59","id":"LBG40027217","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 59**
-**Kreiswahlvorschlag ohne zustellungsbevollmächtigten Vertreter**
-(1) Wenn ein Kreiswahlvorschlag keinen zustellungsbevollmächtigten Vertreter anführt, so gilt der jeweils an erster Stelle des Kreiswahlvorschlages stehende Bewerber als zustellungsbevollmächtigter Vertreter der wahlwerbenden Gruppe.
-(2) Die wahlwerbende Gruppe kann den zustellungsbevollmächtigten Vertreter jederzeit durch einen anderen Vertreter ersetzen. Solche an die Kreiswahlbehörde zu richtenden Erklärungen bedürfen nur der Unterschrift des letzten zustellungsbevollmächtigten Vertreters. Stimmt dieser nicht zu oder ist er nach Ansicht der Kreiswahlbehörde nicht mehr in der Lage, die wahlwerbende Gruppe zu vertreten, so muss die Erklärung von mindestens der Hälfte der auf dem Kreiswahlvorschlag angeführten Bewerber unterschrieben sein, die im Zeitpunkt der Erklärung die wahlwerbende Gruppe nach Ansicht der Kreiswahlbehörde noch vertreten können. Können diese Unterschriften nicht beigebracht werden, so genügt die Unterschrift auch eines Bewerbers des Kreiswahlvorschlages, der die wahlwerbende Gruppe nach Ansicht der Kreiswahlbehörde vertreten kann.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 60
-<!-- {"label":"§ 60","id":"LBG40005435","since":"2002-07-16"} -->
+<!-- {"label":"§ 60","id":"LBG40027218","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 60**
-**Überprüfung der Kreiswahlvorschläge**
-(1) Die Kreiswahlbehörde hat unverzüglich zu überprüfen, ob die eingelangten Kreiswahlvorschläge von mindestens 40 Wahlberechtigten unterschrieben und die in den Parteilisten vorgeschlagenen Wahlwerber wählbar sind. Die Kreiswahlbehörde hat, wenn ein Wahlberechtigter mehrere Kreiswahlvorschläge unterstützt hat, dessen Unterstützung für den als ersten eingelangten Wahlvorschlag als gültig anzuerkennen. Die Unterstützungen für die anderen Kreiswahlvorschläge gelten als nicht eingebracht.
-(2) Eine Zurückziehung einzelner Unterstützungserklärungen nach Einlangen des Kreiswahlvorschlages ist von der Kreiswahlbehörde nicht zur Kenntnis zu nehmen, es sei denn, dass der Unterstützer der Kreiswahlbehörde glaubhaft macht, dass er durch einen wesentlichen Irrtum oder durch arglistige Täuschung oder Drohung zur Unterstützung des Wahlvorschlages bestimmt worden ist und die Zurückziehung der Unterstützungserklärung spätestens am 27. Tag vor dem Wahltag bis 16.00 Uhr erfolgt ist.
-(3) Weist ein Kreiswahlvorschlag nicht die erforderliche Zahl von Unterschriften (§ 57 Abs. 2) auf oder entspricht er nicht den in § 57 Abs. 3 geforderten Voraussetzungen, so ist er spätestens am 24. Tag vor dem Wahltag von der Kreiswahlbehörde zurückzuweisen. Bewerber, die nicht wählbar sind, oder deren schriftliche Erklärungen (§ 57 Abs. 4) nicht vorliegen, werden im Wahlvorschlag gestrichen. Hievon ist der zustellungsbevollmächtigte Vertreter der wahlwerbenden Gruppe zu verständigen.
-(4) Weisen mehrere Wahlvorschläge im gleichen Wahlkreis den Namen desselben Bewerbers auf, so ist dieser vom Kreiswahlleiter aufzufordern, spätestens am 27. Tag vor dem Wahltag zu erklären, für welchen Wahlvorschlag er sich entscheidet. Auf allen anderen Kreiswahlvorschlägen wird er gestrichen. Wenn er sich in der vorgesehenen Frist nicht erklärt, ist er auf dem als ersten eingelangten Wahlvorschlag, in dem sein Name aufscheint, zu belassen.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 61
-<!-- {"label":"§ 61","id":"LBG40005436","since":"2002-07-16"} -->
+<!-- {"label":"§ 61","id":"LBG40027219","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 61**
-**Ergänzung der Kreiswahlvorschläge**
-Wenn ein Wahlwerber verzichtet, stirbt, die Wählbarkeit verliert, wegen Mangels der Wählbarkeit oder der schriftlichen Erklärung (§ 57 Abs. 4) gestrichen wird, so kann die wahlwerbende Gruppe ihre Parteiliste durch Nennung eines anderen Bewerbers ergänzen oder die fehlende Erklärung nachbringen. Der neue Wahlwerber ist in der Parteiliste an die Stelle des ausgeschiedenen Wahlwerbers oder im Anschluss an den letzten Wahlwerber zu reihen. Die Reihung der übrigen Wahlwerber der Parteiliste ist dieser Änderung anzupassen. Die Ergänzungsvorschläge, die nur der Unterschrift des Zustellungsbevollmächtigten der wahlwerbenden Gruppe bedürfen, sowie die Erklärungen müssen spätestens am 23. Tag vor dem Wahltag bis 13.00 Uhr bei der Kreiswahlbehörde einlangen.
+(Anm.: entfallen mit LGBl. Nr. 81/2024).
 
 ## § 62
-<!-- {"label":"§ 62","id":"LBG40005437","since":"2002-07-16"} -->
+<!-- {"label":"§ 62","id":"LBG40027220","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 62**
-**Abschluss und Veröffentlichung der Kreiswahlvorschläge**
-(1) Am 20. Tag vor dem Wahltag hat die Kreiswahlbehörde die Wahlvorschläge abzuschließen; falls eine Parteiliste mehr als doppelt so viele Bewerber enthält, wie im Wahlkreis Mitglieder zu wählen sind, sind die überzähligen Bewerber zu streichen und die Wahlvorschläge zu veröffentlichen. Nach der Veröffentlichung an Wahlvorschlägen festgestellte Mängel berühren die Gültigkeit dieser Wahlvorschläge nicht.
-(2) In der Veröffentlichung nach Abs. 1 sind zunächst die wahlwerbenden Gruppen anzuführen, die in der zuletzt gewählten Vollversammlung vertreten sind. Für die Reihenfolge ist die Zahl der Mandate, mit der sie in der Vollversammlung vertreten sind, maßgebend. Ist die Zahl der Mandate gleich, so bestimmt sich die Reihenfolge nach der bei der letzten Wahl der Vollversammlung ermittelten Gesamtsumme der auf eine wahlwerbende Gruppe entfallenen Stimmen; sind auch diese gleich, so entscheidet die Landeswahlbehörde durch das Los.
-(3) Im Anschluss an die gemäß Abs. 2 gereihten wahlwerbenden Gruppen sind die übrigen wahlwerbenden Gruppen anzuführen, wobei sich ihre Reihenfolge nach dem Zeitpunkt des Einlangens des Wahlvorschlages zu richten hat. Bei gleichzeitig eingebrachten Wahlvorschlägen entscheidet über die Reihenfolge die Kreiswahlbehörde durch das Los.
-(4) Die Veröffentlichung hat durch Anschlag an der Amtstafel des Amtes, bei dem die Kreiswahlbehörde ihren Sitz hat und an den Amtstafeln der Gemeindeämter zu erfolgen. Aus ihr muss der Inhalt der Wahlvorschläge (§ 57 Abs. 3) zur Gänze ersichtlich sein.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 63
-<!-- {"label":"§ 63","id":"LBG40005438","since":"2002-07-16"} -->
+<!-- {"label":"§ 63","id":"LBG40027221","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 63**
-**Zurückziehung der Kreiswahlvorschläge**
-(1) Eine wahlwerbende Gruppe kann ihre Kreiswahlvorschläge durch eine schriftliche Erklärung zurückziehen. Diese Erklärung muss jedoch spätestens am 20. Tag vor dem Wahltag bis 16.00 Uhr bei der Kreiswahlbehörde einlangen und von mehr als der Hälfte der Wahlberechtigten, die seinerzeit den Wahlvorschlag unterstützt haben, gefertigt sein.
-(2) Ein Kreiswahlvorschlag gilt weiters als zurückgezogen, wenn sämtliche Wahlwerber desselben im eigenen Namen schriftlich bis zum 20. Tag vor dem Wahltag bis 16.00 Uhr gegenüber der Kreiswahlbehörde auf ihre Wahlwerbung verzichtet haben.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 64
-<!-- {"label":"§ 64","id":"LBG40005439","since":"2002-07-16"} -->
+<!-- {"label":"§ 64","id":"LBG40027222","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 64**
-**Einbringung eines Landeswahlvorschlages**
-(1) Der Landeswahlvorschlag für das zweite Ermittlungsverfahren ist spätestens am zehnten Tag vor dem Wahltag bis 16.00 Uhr bei der Landeswahlbehörde einzubringen; er muss von wenigstens einer Person unterschrieben sein, die in einem Kreiswahlvorschlag eines Wahlkreises als zustellungsbevollmächtigter Vertreter einer wahlwerbenden Gruppe derselben Bezeichnung aufgenommen ist. In den Landeswahlvorschlag können auch Personen aufgenommen werden, die als Bewerber dieser wahlwerbenden Gruppe in einem Kreiswahlvorschlag angeführt sind.
-(2) Der Landeswahlvorschlag hat zu enthalten:
-- 1. die unterscheidende Bezeichnung der wahlwerbenden Gruppe in Worten und eine allfällige Kurzbezeichnung, bestehend aus nicht mehr als fünf Buchstaben, die ein Wort ergeben können;
-- 2. die Parteiliste, das ist ein Verzeichnis der Bewerber für die Zuweisung für Mandate im zweiten Ermittlungsverfahren. In der Parteiliste sind die Bewerber in der beantragten, mit arabischen Ziffern bezeichneten Reihenfolge unter Angabe des Familien- und Vornamens, Geburtsjahres, Berufes und der Adresse jedes Bewerbers zu verzeichnen. Bei jedem Bewerber ist auch anzugeben, in welchem Wahlkreis er als Bewerber eines Kreiswahlvorschlages aufscheint;
-- 3. die Bezeichnung des zustellungsbevollmächtigten Vertreters (Familien- und Vorname, Beruf, Adresse).
-(3) In den Landeswahlvorschlag darf ein Bewerber nur dann aufgenommen werden, wenn er hiezu seine Zustimmung schriftlich erklärt hat. Die Erklärung kann entfallen, wenn der Bewerber bereits in einem Kreiswahlvorschlag aufscheint.
-(4) Die Landeswahlbehörde hat unverzüglich zu überprüfen, ob die eingelangten Landeswahlvorschläge den Vorschriften der Abs. 1 und 2 entsprechen und ob Bewerber, die nicht in einem Kreiswahlvorschlag aufscheinen, wählbar sind. Bewerber, die nicht wählbar sind oder deren schriftliche Erklärungen (Abs. 3) nicht vorliegen, werden im Wahlvorschlag gestrichen. Wahlvorschläge, die den Vorschriften der Abs. 1 und 2 nicht entsprechen, gelten als nicht eingebracht. Hievon ist der zustellungsbevollmächtigte Vertreter der wahlwerbenden Gruppe zu verständigen.
-(5) Die Landeswahlbehörde hat spätestens am siebenten Tag vor dem Wahltag die Landeswahlvorschläge abzuschließen und durch Anschlag an der Amtstafel des Amtes der Landesregierung zu verlautbaren.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 65
-<!-- {"label":"§ 65","id":"LBG40005440","since":"2002-07-16"} -->
+<!-- {"label":"§ 65","id":"LBG40027223","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
-**6. Abschnitt**
-**Abstimmungsverfahren**
 **§ 65**
-**Verfügungen der Gemeindewahlbehörde**
-(1) Die Gemeindewahlbehörde hat spätestens am 13. Tag vor dem Wahltag die Wahllokale, die Verbotszonen (§ 67) und die Wahlzeit festzusetzen.
-(2) Die gemäß Abs. 1 getroffenen Verfügungen sind von der Gemeindewahlbehörde spätestens am 5. Tag vor dem Wahltag ortsüblich, jedenfalls durch Anschlag am Gebäude des Wahllokals kundzumachen. In der Kundmachung ist auf das im § 67 ausgesprochene Verbot der Wahlwerbung, der Ansammlung von Menschen und des Waffentragens mit dem Beifügen hinzuweisen, dass Übertretungen dieser Verbote bestraft werden.
-(3) Die von der Gemeindewahlbehörde gemäß Abs. 1 getroffenen Verfügungen betreffend die Festsetzung der Wahlzeit sind im Wege der Bezirkswahlbehörde unverzüglich der Landeswahlbehörde mitzuteilen.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 66
-<!-- {"label":"§ 66","id":"LBG40010112","since":"2002-07-16"} -->
+<!-- {"label":"§ 66","id":"LBG40027224","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 66**
-**Wahllokal**
-(1) Das Wahllokal muss für die Durchführung der Wahlhandlung geeignet und mit den erforderlichen Einrichtungsgegenständen ausgestattet sein.
-(2) In jedem Wahllokal müssen eine Wahlurne und mindestens eine Wahlzelle vorhanden sein. In der Wahlzelle muss ein Tisch oder Stehpult mit Schreibstift zur Verfügung stehen.
-(3) Die Wahlzelle ist derart herzustellen, dass der Wähler in der Zelle unbeobachtet von allen anderen im Wahllokal anwesenden Personen den Stimmzettel ausfüllen und in das Wahlkuvert geben kann.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 67
-<!-- {"label":"§ 67","id":"LBG40005441","since":"2002-07-16"} -->
+<!-- {"label":"§ 67","id":"LBG40027225","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 67**
-**Verbotszone**
-(1) Im Gebäude des Wahllokals und in einem von der Gemeindewahlbehörde zu bestimmenden Umkreis sind am Wahltag jede Art der Wahlwerbung, wie Ansprachen an die Wähler, Verteilung von Wahlaufrufen und dergleichen, ferner jede Ansammlung von Menschen sowie das Tragen von Waffen verboten.
-(2) Vom Waffenverbot gemäß Abs. 1 sind die im Dienst befindlichen Organe des öffentlichen Sicherheitsdienstes ausgenommen.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 68
-<!-- {"label":"§ 68","id":"LBG40005442","since":"2002-07-16"} -->
+<!-- {"label":"§ 68","id":"LBG40027226","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 68**
-**Wahlzeit**
-(1) Der Beginn und die Dauer der Stimmabgabe sind so festzusetzen, dass den Wählern die Ausübung des Wahlrechtes tunlichst gesichert ist. Das Ende der Wahlzeit darf nicht später als auf 16.00 Uhr festgelegt werden.
-(2) Die Wahlzeit darf nicht weniger als zwei Stunden betragen.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 69
-<!-- {"label":"§ 69","id":"LBG40005443","since":"2002-07-16"} -->
+<!-- {"label":"§ 69","id":"LBG40027227","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 69**
-**Wahlzeugen**
-(1) In jedes Wahllokal können von jeder wahlwerbenden Gruppe, deren Wahlvorschlag von der Kreiswahlbehörde veröffentlicht wurde, zur Abstimmungshandlung und zum Ermittlungsverfahren der Wahlbehörden zwei wahlberechtigte Vertrauenspersonen als Wahlzeugen entsendet werden. Zu Wahlzeugen können nur Personen bestellt werden, die in dem Wahlkreis, in dem das Wahllokal liegt, ihren Hauptwohnsitz haben.
-(2) Die Wahlzeugen sind der Bezirkswahlbehörde spätestens am zehnten Tag vor dem Wahltag durch den Zustellungsbevollmächtigten der wahlwerbenden Gruppe schriftlich namhaft zu machen. Jeder Wahlzeuge erhält von der Bezirkswahlbehörde einen Eintrittschein, der ihn zum Eintritt in das Wahllokal ermächtigt und der bei Betreten des Wahllokals der Wahlbehörde vorzuweisen ist.
-(3) Die Wahlzeugen sind berechtigt, während der Wahlzeit im Wahllokal sowie bei den Sitzungen der Wahlbehörden im Rahmen des Ermittlungsverfahrens anwesend zu sein. Ein Einfluss auf das Verfahren steht ihnen nicht zu. Den Wahlzeugen ist keine Verpflichtung zur Verschwiegenheit über ihnen aus ihrer Tätigkeit bekannt gewordene Tatsachen auferlegt.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 70
-<!-- {"label":"§ 70","id":"LBG40005444","since":"2002-07-16"} -->
+<!-- {"label":"§ 70","id":"LBG40027228","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 70**
-**Sicherung der Ordnung**
-(1) Der Wahlleiter hat für die Aufrechterhaltung der Ruhe und Ordnung bei der Wahlhandlung und für die Beobachtung dieses Gesetzes zu sorgen.
-(2) In das Wahllokal dürfen außer den Mitgliedern und Ersatzmitgliedern der Wahlbehörde, ihren Hilfsorganen, den Vertrauenspersonen und den Wahlzeugen nur Wähler zur Abgabe ihrer Stimme zugelassen werden. Die Wähler haben das Wahllokal nach Abgabe der Stimme sofort zu verlassen. Zur ungestörten Durchführung kann der Wahlleiter verfügen, dass die Wähler nur einzeln in das Wahllokal eingelassen werden.
-(3) Den Anordnungen des Wahlleiters hat jedermann unbedingt Folge zu leisten.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 71
-<!-- {"label":"§ 71","id":"LBG40005445","since":"2002-07-16"} -->
+<!-- {"label":"§ 71","id":"LBG40027229","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 71**
-**Teilnahme an der Wahl, Ausübung des Wahlrechtes**
-(1) An der Wahl dürfen nur Wahlberechtigte teilnehmen, deren Namen im abgeschlossenen Wählerverzeichnis enthalten sind.
-(2) Jeder Wahlberechtigte hat nur eine Stimme. Er kann Wahlwerbern jener wahlwerbenden Gruppe, die er wählt, bis zu drei Vorzugsstimmen geben.
-(3) Die Stimmabgabe findet grundsätzlich vor der Gemeinde- oder Sprengelwahlbehörde statt, in deren Wählerverzeichnis der Wahlberechtigte eingetragen ist.
-(4) Wahlberechtigte, die im Besitz einer Wahlkarte sind, können ihr Wahlrecht entweder im Postweg oder vor einer Gemeinde- oder Sprengelwahlbehörde ausüben.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 72
-<!-- {"label":"§ 72","id":"LBG40005446","since":"2002-07-16"} -->
+<!-- {"label":"§ 72","id":"LBG40027230","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 72**
-**Beginn der Wahlhandlung**
-(1) Der Wahlleiter eröffnet zur festgesetzten Stunde die Wahlhandlung und übergibt der Wahlbehörde das Wählerverzeichnis, das Abstimmungsverzeichnis (Muster Anlage 2), die Wahlkuverts und die amtlichen Stimmzettel.
-(2) Unmittelbar vor Beginn der Stimmabgabe hat sich die Wahlbehörde zu überzeugen, dass die Wahlurne leer ist.
-(3) Die Stimmabgabe beginnt damit, dass die wahlberechtigten Mitglieder der Wahlbehörde, die Wahlzeugen sowie die eingeteilten Hilfsorgane ihre Stimmen abgeben, sofern sie im Wählerverzeichnis der betreffenden Gemeinde eingetragen sind oder eine Wahlkarte besitzen.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 73
-<!-- {"label":"§ 73","id":"LBG40005447","since":"2002-07-16"} -->
+<!-- {"label":"§ 73","id":"LBG40027231","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 73**
-**Ausübung des Wahlrechtes**
-(1) Das Wahlrecht ist persönlich auszuüben. Körper- oder sinnesbehinderte Wähler dürfen sich von einer Person, die sie selbst auswählen können und gegenüber dem Wahlleiter bestätigen müssen, führen und sich bei der Wahlhandlung helfen lassen. Von diesen Fällen abgesehen, darf die Wahlzelle jeweils nur von einer Person betreten werden.
-(2) Als körper- oder sinnesbehindert gelten Personen, denen das Ausfüllen des amtlichen Stimmzettels ohne fremde Hilfe nicht zugemutet werden kann.
-(3) Über die Zulässigkeit der Inanspruchnahme einer Geleitperson entscheidet im Zweifelsfall die Wahlbehörde. Jede Stimmabgabe mit Hilfe einer Geleitperson ist in der Niederschrift zu vermerken.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 74
-<!-- {"label":"§ 74","id":"LBG40005448","since":"2002-07-16"} -->
+<!-- {"label":"§ 74","id":"LBG40027232","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 74**
-**Identitätsfeststellung**
-(1) Jeder Wähler tritt vor die Wahlbehörde, nennt seinen Namen, gibt seine Wohnadresse an und legt, sofern er der Mehrheit der Mitglieder der Wahlbehörde nicht persönlich bekannt ist, eine Urkunde oder sonstige amtliche Bescheinigung vor, aus der seine Identität ersichtlich ist.
-(2) Als Urkunden oder amtliche Bescheinigungen kommen mit einem Lichtbild ausgestattete Identitätsdokumente (zB Reisepass, Personalausweis, Führerschein) in Betracht.
-(3) Ergeben sich Zweifel über die Identität des Wählers, hat die Wahlbehörde über die Zulassung zur Stimmabgabe zu entscheiden. Gegen die Zulassung zur Stimmabgabe aus diesem Grunde kann von den Mitgliedern der Wahlbehörde, den Wahlzeugen sowie von den allenfalls im Wahllokal befindlichen Wahlberechtigten nur so lange Einspruch erhoben werden, als die Person, deren Wahlberechtigung in Zweifel gezogen wird, ihre Stimme nicht abgegeben hat. Die Wahlbehörde hat in jedem Einzelfall vor Fortsetzung der Wahlhandlung zu entscheiden. Gegen diese Entscheidung ist kein Rechtsmittel zulässig.
+(Anm.: entfallen mit LGBl. Nr. 81/2024).
 
 ## § 75
-<!-- {"label":"§ 75","id":"LBG40005449","since":"2002-07-16"} -->
+<!-- {"label":"§ 75","id":"LBG40027233","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 75**
-**Stimmabgabe**
-(1) Ist der Wähler der Mehrheit der Mitglieder der Wahlbehörde bekannt oder hat er sich entsprechend ausgewiesen und ist er im Wählerverzeichnis eingetragen, so hat ihm der Wahlleiter oder ein vom Wahlleiter bestimmtes Mitglied der Wahlbehörde ein leeres Wahlkuvert und einen amtlichen Stimmzettel für die Wahl zu übergeben. Der Wähler begibt sich hierauf in die Wahlzelle, füllt dort den amtlichen Stimmzettel aus und legt ihn in das Kuvert. Sodann übergibt er das Wahlkuvert dem Wahlleiter oder einem von diesem beauftragten Mitglied der Wahlbehörde, der es ungeöffnet in die Wahlurne gibt. Mit Zustimmung des Wahlleiters kann der Wähler das Wahlkuvert auch selbst in die Wahlurne geben.
-(2) Ist dem Wähler beim Ausfüllen eines amtlichen Stimmzettels ein Fehler unterlaufen, so ist ihm auf sein Verlangen ein weiterer Stimmzettel auszufolgen; hiebei findet Abs. 1 sinngemäß Anwendung. Der Wähler hat den fehlerhaft ausgefüllten amtlichen Stimmzettel zwecks Wahrung des Wahlgeheimnisses mit sich zu nehmen.
-(3) Die Aushändigung eines weiteren amtlichen Stimmzettels ist in jedem Fall im Abstimmungsverzeichnis festzuhalten.
-(4) Der Name des Wählers, der seine Stimme abgegeben hat, wird von einem Mitglied oder Hilfsorgan der Wahlbehörde in das Abstimmungsverzeichnis unter fortlaufender Zahl und unter Beisetzung der fortlaufenden Zahl des Wählerverzeichnisses eingetragen. Gleichzeitig wird sein Name von einem weiteren Mitglied oder Hilfsorgan der Wahlbehörde im Wählerverzeichnis abgestrichen und darin die fortlaufende Zahl des Abstimmungsverzeichnisses in der Rubrik „Abgegebene Stimme“ an entsprechender Stelle vermerkt.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 76
-<!-- {"label":"§ 76","id":"LBG40005450","since":"2002-07-16"} -->
+<!-- {"label":"§ 76","id":"LBG40027234","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 76**
-**Vorgang bei Wahlkartenwählern**
-(1) Wähler, denen eine Wahlkarte ausgestellt wurde und die ihr Wahlrecht vor einer Gemeinde- oder Sprengelwahlbehörde ausüben, haben der Wahlbehörde neben der Wahlkarte auch noch eine der im § 74 Abs. 2 angeführten Urkunden oder amtlichen Bescheinigungen vorzuweisen, aus denen sich ihre Identität mit der in der Wahlkarte bezeichneten Person ergibt. Der Wahlleiter oder das vom Wahlleiter bestimmte Mitglied der Wahlbehörde hat den vom Wahlkartenwähler zu übergebenden Briefumschlag (§ 56 Abs. 2) zu öffnen und den darin befindlichen amtlichen Stimmzettel und das Wahlkuvert zu entnehmen. Dieser Stimmzettel ist dem Wahlkartenwähler mit dem leeren Wahlkuvert, bei Wahlkartenwählern aus anderen Wahlkreisen mit dem nur für solche Wahlkartenwähler bestimmten verschließbaren Wahlkuvert auszufolgen. Auf dem verschließbaren Wahlkuvert ist vor Übergabe an den Wähler die Nummer des Wahlkreises einzusetzen, die auf der Wahlkarte eingetragen ist.
-(2) Die Namen der Wahlkartenwähler sind, sofern es sich nicht um Wahlkartenwähler nach Abs. 3 handelt, am Schluss des Wählerverzeichnisses unter fortlaufender Zahl einzutragen. Die Wahlkarte ist dem Wähler von der Wahlbehörde abzunehmen und der Niederschrift anzuschließen.
-(3) Erscheint ein Wahlkartenwähler vor der nach seiner ursprünglichen Eintragung ins Wählerverzeichnis zuständigen Wahlbehörde, so kann er auch bei dieser Wahlbehörde nach Abgabe der Wahlkarte seine Stimme abgeben. Dies ist in der Niederschrift zu vermerken.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 77
-<!-- {"label":"§ 77","id":"LBG40005451","since":"2002-07-16"} -->
+<!-- {"label":"§ 77","id":"LBG40027235","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
-**7. Abschnitt**
-**Wahlkuverts, Stimmzettel**
 **§ 77**
-**Wahlkuverts**
-(1) Für die Wahl sind undurchsichtige Wahlkuverts in einheitlicher Größe, Form und Farbe zu verwenden.
-(2) Wörter, Bemerkungen oder Zeichen dürfen auf den Wahlkuverts nicht angebracht werden.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 78
-<!-- {"label":"§ 78","id":"LBG40005452","since":"2002-07-16"} -->
+<!-- {"label":"§ 78","id":"LBG40027236","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 78**
-**Amtlicher Stimmzettel**
-(1) Der amtliche Stimmzettel des Wahlkreises hat die Bezeichnungen der wahlwerbenden Gruppen einschließlich allfälliger Kurzbezeichnungen, die Wahlwerber der wahlwerbenden Gruppen, im Übrigen aber die aus dem Muster Anlage 4 ersichtlichen Angaben zu enthalten. Die amtlichen Stimmzettel dürfen nur auf Anordnung der Kreiswahlbehörde hergestellt werden.
-(2) Die Größe des amtlichen Stimmzettels hat sich nach der Anzahl der zu berücksichtigenden Wahlvorschläge zu richten. Das Ausmaß hat zumindest dem Format DIN A4 zu entsprechen. Die Angaben auf dem Stimmzettel sind in schwarzer Farbe zu drucken und müssen für alle wahlwerbenden Gruppen die gleiche Form aufweisen. Bei mehr als dreizeiligen Bezeichnungen der wahlwerbenden Gruppen kann jedoch die Größe der Schriften dem zur Verfügung stehenden Raum angepasst werden. Die wahlwerbenden Gruppen und ihre Wahlwerber sind auf dem Stimmzettel von links nach rechts in der im § 62 Abs. 2 und 3 für die Kreiswahlvorschläge vorgeschriebenen Reihenfolge anzuführen. Die Wahlwerber sind mit Familien- und Vornamen sowie Geburtsjahr anzugeben. Die Reihenfolge der Wahlwerber hat jener auf den kundgemachten Kreiswahlvorschlägen zu entsprechen.
-(3) Die amtlichen Stimmzettel des Wahlkreises sind durch die Kreiswahlbehörde den Gemeindewahlbehörden entsprechend der endgültigen Zahl der Wahlberechtigten in der Gemeinde, zusätzlich einer Reserve von zehn Prozent, zur Verfügung zu stellen. Eine weitere Reserve von fünf Prozent ist den Bezirkswahlbehörden für einen allfälligen zusätzlichen Bedarf der Wahlbehörden am Wahltag zur Verfügung zu stellen. Die amtlichen Stimmzettel sind jeweils gegen eine Empfangsbestätigung in zweifacher Ausfertigung auszufolgen; hiebei ist eine Ausfertigung für den Übergeber, die zweite Ausfertigung für den Übernehmer bestimmt.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 79
-<!-- {"label":"§ 79","id":"LBG40005453","since":"2002-07-16"} -->
+<!-- {"label":"§ 79","id":"LBG40027237","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 79**
-**Ausfüllen des Stimmzettels**
-(1) Der Wähler hat auf dem Stimmzettel jene wahlwerbende Gruppe zu bezeichnen, die er wählen will.
-(2) Jeder Wähler ist berechtigt, auf dem Stimmzettel Wahlwerbern jener wahlwerbenden Gruppe, die er wählt, bis zu drei Vorzugsstimmen zu geben. Zwei davon kann er auf denselben Wahlwerber vereinen. Der Wähler gibt die Vorzugsstimmen, indem er in die auf dem Stimmzettel neben den Namen der Wahlwerber aufscheinenden Kästchen für jede Vorzugsstimme ein liegendes Kreuz oder ähnlich deutliches Zeichen einträgt.
-(3) Als Wahlwerber gemäß Abs. 2 gelten jeweils die von einer wahlwerbenden Gruppe in den Kreiswahlvorschlag aufgenommenen Wahlwerber.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 80
-<!-- {"label":"§ 80","id":"LBG40005454","since":"2002-07-16"} -->
+<!-- {"label":"§ 80","id":"LBG40027238","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
-**8. Abschnitt**
-**Gültigkeit und Ungültigkeit von Stimmzetteln**
 **§ 80**
-**Gültiger Stimmzettel**
-(1) Der amtliche Stimmzettel des Wahlkreises ist gültig ausgefüllt, wenn der Wähler durch Anbringen von Zeichen oder Worten auf dem Stimmzettel eindeutig zu erkennen gibt, welche wahlwerbende Gruppe er wählen will. Dies kann insbesondere dadurch geschehen, dass der Wähler ausschließlich entweder
-- 1. in einem einzigen der neben den wahlwerbenden Gruppen vorgedruckten Kreis ein liegendes Kreuz oder ein ähnlich deutliches Zeichen einträgt oder
-- 2. die Bezeichnung einer einzigen wahlwerbenden Gruppe auf andere Weise anzeichnet oder
-- 3. die Bezeichnung der übrigen wahlwerbenden Gruppen durchstreicht oder
-- 4. die Bezeichnung einer einzigen wahlwerbenden Gruppe auf dem Stimmzettel anbringt oder
-- 5. einem oder mehreren Wahlwerbern einer einzigen wahlwerbenden Gruppe Vorzugsstimmen gibt oder
-- 6. sämtliche Wahlwerber der übrigen wahlwerbenden Gruppen durchstreicht.
-(2) Mehrere Stimmzettel in einem Wahlkuvert zählen als ein Stimmzettel. Die Stimme ist gültig,
-- 1. wenn sich in dem Wahlkuvert nur ein einziger gültig ausgefüllter Stimmzettel befindet oder
-- 2. für den Fall, dass sich in dem Wahlkuvert mehrere gültig ausgefüllte Stimmzettel befinden, wenn alle diese gültig ausgefüllten Stimmzettel auf dieselbe wahlwerbende Gruppe lauten.
-(3) Auf einem Stimmzettel angebrachte Zeichen oder Worte, die nicht der Bezeichnung der gewählten wahlwerbenden Gruppe oder der Vergabe von Vorzugsstimmen dienen, haben auf die Gültigkeit des Stimmzettels keinen Einfluss. Dasselbe gilt für allfällige Beilagen im Wahlkuvert.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 81
-<!-- {"label":"§ 81","id":"LBG40005455","since":"2002-07-16"} -->
+<!-- {"label":"§ 81","id":"LBG40027239","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 81**
-**Ungültiger Stimmzettel**
-(1) Der Stimmzettel ist ungültig, wenn
-- 1. ein anderer als der amtliche Stimmzettel für die Wahl zur Stimmabgabe verwendet wurde oder
-- 2. zwei oder mehrere wahlwerbende Gruppen angezeichnet wurden oder
-- 3. ausschließlich Wahlwerbern verschiedener wahlwerbender Gruppen Vorzugsstimmen gegeben wurden oder
-- 4. weder eine wahlwerbende Gruppe angezeichnet noch einem Wahlwerber eine Vorzugsstimme gegeben wurde und auf dem Stimmzettel auch keine Bezeichnung im Sinne des § 80 Abs. 1 Z 4 aufscheint oder
-- 5. der Stimmzettel derart beeinträchtigt wurde, dass die Bezeichnung einer bestimmten wahlwerbenden Gruppe oder eines bestimmten Wahlwerbers nicht ersichtlich ist oder
-- 6. aus dem vom Wähler angebrachten Zeichen oder der sonstigen Kennzeichnung nicht eindeutig hervorgeht, welche wahlwerbende Gruppe er wählen wollte.
-(2) Wahlkuverts, die keinen Stimmzettel für die Wahl der Mitglieder der Vollversammlung enthalten, gelten als ungültige Stimmzettel.
-(3) Enthält ein Wahlkuvert mehrere Stimmzettel, die auf verschiedene wahlwerbende Gruppen lauten, so zählen sie, wenn sich ihre Ungültigkeit nicht schon aus anderen Gründen ergibt, als ein ungültiger Stimmzettel.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 82
-<!-- {"label":"§ 82","id":"LBG40005456","since":"2002-07-16"} -->
+<!-- {"label":"§ 82","id":"LBG40027240","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
-**9. Abschnitt**
-**Ermittlung des Wahlergebnisses**
 **§ 82**
-**Stimmzettelprüfung, Stimmenzählung**
-(1) Wenn die für die Wahlhandlung festgesetzte Wahlzeit abgelaufen ist und alle bis dahin im Wahllokal oder in dem von der Wahlbehörde bestimmten Warteraum erschienenen Wähler gestimmt haben, erklärt die Wahlbehörde die Stimmabgabe für geschlossen. Nach Abschluss der Stimmabgabe ist das Wahllokal, in dem nur die Mitglieder und Ersatzmitglieder der Wahlbehörde, deren Hilfsorgane, die Vertrauenspersonen und die Wahlzeugen verbleiben dürfen, zu schließen.
-(2) Nach Schließung des Wahllokals gemäß Abs. 1 hat die Wahlbehörde zunächst die nicht zur Ausgabe gelangten Stimmzettel zu verpacken und mit einer entsprechenden Aufschrift zu versehen.
-(3) Die Wahlbehörde hat sodann die in einem besonderen Behältnis befindlichen Wahlkuverts der Wahlkartenwähler aus anderen Wahlkreisen zu zählen und zu verpacken. Der Umschlag ist zu verschließen und mit einer Siegelmarke zu versehen. Auf dem Umschlag ist die Nummer des Wahlkreises und die Anzahl der im Umschlag enthaltenen ungeöffneten Wahlkuverts anzugeben.
-(4) Nach Abschluss des im Abs. 3 festgesetzten Vorganges hat die Wahlbehörde die in der Wahlurne befindlichen Wahlkuverts gründlich zu mischen, die Wahlurne zu entleeren und festzustellen:
-- 1. die Zahl der abgegebenen Wahlkuverts,
-- 2. die Zahl der im Abstimmungsverzeichnis eingetragenen Wähler,
-- 3. den mutmaßlichen Grund, wenn die Zahl zu Z 1 zuzüglich der Zahl der Wahlkuverts der Wahlkartenwähler aus anderen Wahlkreisen mit der Zahl zu Z 2 nicht übereinstimmt.
-(5) Die Wahlbehörde öffnet hierauf die von den Wählern des Wahlkreises abgegebenen Wahlkuverts, entnimmt die Stimmzettel, überprüft deren Gültigkeit, versieht die ungültigen Stimmzettel mit fortlaufenden Nummern und stellt fest:
-- 1. die Zahl der abgegebenen gültigen und ungültigen Stimmen,
-- 2. die Zahl der abgegebenen ungültigen Stimmen,
-- 3. die Zahl der abgegebenen gültigen Stimmen,
-- 4. die auf die einzelnen wahlwerbenden Gruppen entfallenden abgegebenen gültigen Stimmen (Parteisummen).
-(6) Nach Feststellung der Parteisummen hat die Wahlbehörde aufgrund der gültigen Stimmzettel die von jedem Wahlwerber erreichten Wahlpunkte zu ermitteln. Die Zahl der Wahlpunkte ist durch Zusammenzählen der Listenpunkte und der Vorzugspunkte zu ermitteln. Hiebei ist wie folgt vorzugehen:
-- 1. Der auf dem Stimmzettel an erster Stelle angeführte Wahlwerber erhält je Stimmzettel doppelt so viele Listenpunkte, wie Mandate im betreffenden Wahlkreis zu vergeben sind. Der auf dem Stimmzettel an zweiter Stelle angeführte Wahlwerber erhält einen Punkt weniger, der an dritter Stelle angeführte Wahlwerber erhält zwei Punkte weniger und so fort.
-- 2. Für jede Vorzugsstimme erhält der Wahlwerber 20 Vorzugspunkte.
-(7) Die Vergabe der Vorzugsstimmen ist gültig, wenn der Wähler eindeutig zu erkennen gibt, welchen Wahlwerbern der von ihm gewählten wahlwerbenden Gruppe er die zulässige Anzahl der Vorzugsstimmen geben will. Die Vergabe von Vorzugsstimmen ist insbesondere ungültig, wenn
-- 1. der Wähler den Wahlwerbern der von ihm gewählten wahlwerbenden Gruppe mehr als drei Vorzugsstimmen gibt;
-- 2. im Falle des § 80 Abs. 2 Z 2 auf den gültigen Stimmzetteln die Vorzugsstimmen den Wahlwerbern der gewählten wahlwerbenden Gruppe unterschiedlich gegeben werden.
-Die Vergabe von Vorzugsstimmen an Wahlwerber einer anderen als der gewählten wahlwerbenden Gruppe und die Vergabe jener Vorzugsstimmen für denselben Wahlwerber, die über die Anzahl von zwei hinausgehen, gelten als nicht erfolgt.
-(8) Die nach den Absätzen 3, 4, 5 und 6 getroffenen Feststellungen sind sofort in der Niederschrift (§ 83) zu beurkunden und in den Gemeinden, die in Wahlsprengel eingeteilt sind, der Gemeindewahlbehörde, in den übrigen Gemeinden der Kreiswahlbehörde auf die schnellste Art, wenn möglich telefonisch, bekanntzugeben. Wurden Stimmen durch Wahlkartenwähler aus anderen Wahlkreisen nicht abgegeben, so ist dies hiebei ausdrücklich bekanntzugeben.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 83
-<!-- {"label":"§ 83","id":"LBG40005457","since":"2002-07-16"} -->
+<!-- {"label":"§ 83","id":"LBG40027241","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 83**
-**Niederschrift über die Stimmenzählung**
-(1) Nach der Ermittlung der den einzelnen wahlwerbenden Gruppen zugefallenen Stimmen hat die Wahlbehörde den Wahlvorgang und das Ergebnis der Stimmenzählung sofort in einer Niederschrift zu beurkunden.
-(2) Die Niederschrift hat zu enthalten:
-- 1. die Bezeichnung der Wahlbehörde und des Wahlortes (Gemeinde, politischer Bezirk, Wahllokal) sowie den Wahltag,
-- 2. die Namen der anwesenden Mitglieder und Ersatzmitglieder der Wahlbehörde,
-- 3. die Namen der anwesenden Vertrauenspersonen,
-- 4. die Namen der anwesenden Wahlzeugen,
-- 5. Beginn und Ende der Wahlhandlung,
-- 6. die Anzahl der übernommenen amtlichen Stimmzettel,
-- 7. die Namen der Wahlkartenwähler unter besonderer Hervorhebung der Wahlkartenwähler aus anderen Wahlkreisen,
-- 8. die Beschlüsse der Wahlbehörde über die Zulassung oder Nichtzulassung von Personen zur Stimmabgabe,
-- 9. sonstige Beschlüsse der Wahlbehörde, die während der Wahlhandlung gefasst wurden (zB Unterbrechung der Wahlhandlung),
-- 10. die Feststellungen der Wahlbehörde gemäß § 82 Abs. 3, 4 und 5 sowie die von den einzelnen Wahlwerbern erreichte Zahl von Wahlpunkten und Vorzugsstimmen. Bei festgestellten ungültigen Stimmen ist auch der Grund der Ungültigkeit anzuführen,
-- 11. außergewöhnliche Vorkommnisse während der Wahlhandlung, insbesondere auch allfällige von einzelnen Wählern oder wahlwerbenden Gruppen abgegebene Erklärungen.
-(3) Der Niederschrift sind anzuschließen:
-- 1. das Wählerverzeichnis,
-- 2. das Abstimmungsverzeichnis,
-- 3. die Wahlkarten der Wahlkartenwähler,
-- 4. die Empfangsbestätigung über die Anzahl der übernommenen amtlichen Stimmzettel,
-- 5. die ungültigen Stimmzettel, die gesondert zu verpacken und mit einer entsprechenden Aufschrift zu versehen sind,
-- 6. die gültigen Stimmzettel, die nach wahlwerbenden Gruppen geordnet gesondert zu verpacken und mit einer entsprechenden Aufschrift zu versehen sind,
-- 7. die nicht zur Ausgabe gelangten amtlichen Stimmzettel,
-- 8. die von den Wahlkartenwählern aus anderen Wahlkreisen abgegebenen Wahlkuverts (§ 82 Abs. 3).
-(4) Die Niederschrift ist von den Mitgliedern der Wahlbehörde zu unterfertigen. Wird sie nicht von allen Mitgliedern unterschrieben, ist der Grund hiefür anzugeben.
-(5) Die Niederschrift samt ihren Beilagen bildet den Wahlakt der Wahlbehörde.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 84
-<!-- {"label":"§ 84","id":"LBG40005458","since":"2002-07-16"} -->
+<!-- {"label":"§ 84","id":"LBG40027242","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 84**
-**Zusammenrechnung der Sprengelergebnisse, Übermittlung der Wahlakten**
-(1) In den Gemeinden, die in Wahlsprengel eingeteilt sind, haben die Gemeindewahlbehörden die ihnen von den Sprengelwahlbehörden gemäß § 82 bekannt gegebenen Ergebnisse für den gesamten Bereich der Gemeinden zusammenzurechnen und die so ermittelten Ergebnisse der Kreiswahlbehörde auf die schnellste Art bekannt zu geben.
-(2) Die Sprengelwahlbehörden in den im Abs. 1 bezeichneten Gemeinden haben die Wahlakten verschlossen unverzüglich der Gemeindewahlbehörde zu übermitteln. Die Gemeindewahlbehörde hat die von den Sprengelwahlbehörden gemäß § 82 vorgenommenen Feststellungen aufgrund der Niederschriften zu überprüfen, für den gesamten Bereich der Gemeinde zusammenzurechnen und in einer Niederschrift zu beurkunden. Für die Niederschrift gelten die Bestimmungen des § 83 Abs. 2 Z 1 bis 4, 8 und 9 sinngemäß. Die Niederschrift hat insbesondere das Gesamtergebnis der Wahl für den Bereich der Gemeinde in der im § 82 Abs. 4, 5 und 6 gegliederten Form zu enthalten.
-(3) Den Niederschriften der im Abs. 1 bezeichneten Gemeindewahlbehörden sind die Wahlakten der Sprengelwahlbehörden als Beilagen anzuschließen. Sie bilden in diesen Gemeinden den Wahlakt der Gemeindewahlbehörde.
-(4) Die Niederschrift ist von den Mitgliedern der Gemeindewahlbehörde zu unterfertigen. Wird sie nicht von allen Mitgliedern unterschrieben, ist der Grund hierfür anzugeben.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 85
-<!-- {"label":"§ 85","id":"LBG40005459","since":"2002-07-16"} -->
+<!-- {"label":"§ 85","id":"LBG40027243","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 85**
-**Übermittlung der Wahlakten an die Kreiswahlbehörden**
-(1) Die Gemeindewahlbehörde hat die Wahlakten verschlossen so rasch wie möglich der Kreiswahlbehörde zu übermitteln.
-(2) Kann die Übermittlung gemäß Abs. 1 nicht mehr am Wahltag erfolgen, hat die Gemeindewahlbehörde die von den Wahlkartenwählern aus anderen Wahlkreisen abgegebenen Wahlkuverts so rasch wie möglich an die Kreiswahlbehörde weiterzuleiten.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 86
-<!-- {"label":"§ 86","id":"LBG40005460","since":"2002-07-16"} -->
+<!-- {"label":"§ 86","id":"LBG40027244","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 86**
-**Maßnahmen bei außergewöhnlichen Ereignissen**
-(1) Wenn Umstände eintreten, die den Anfang, die Fortsetzung oder die Beendigung der Wahlhandlung verhindern, kann jede Wahlbehörde in ihrem Bereich die Wahlhandlung verlängern oder auf den nächsten Tag verschieben.
-(2) Jede Verlängerung oder Verschiebung ist unverzüglich ortsüblich bekanntzumachen, aber auch durch Anschlag an dem Gebäude, in welchem sich das Wahllokal befindet, zu verlautbaren.
-(3) Wenn mit der Stimmabgabe bereits begonnen oder wenn das Ermittlungsverfahren unterbrochen wurde, sind die Wahlakten und die Wahlurne mit den darin enthaltenen Wahlkuverts und Stimmzetteln von der Wahlbehörde bis zur Fortsetzung der Wahlhandlung oder des Ermittlungsverfahrens unter Verschluss zu nehmen und sicher zu verwahren.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 87
-<!-- {"label":"§ 87","id":"LBG40005461","since":"2002-07-16"} -->
+<!-- {"label":"§ 87","id":"LBG40027245","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
-**10. Abschnitt**
-**Ermittlungsverfahren**
 **§ 87**
-**Vorläufiges Wahlergebnis, Feststellung der Zahl von Wahlkartenwählern aus anderen Wahlkreisen, Bericht an die Landeswahlbehörde**
-Jede Kreiswahlbehörde hat zunächst, sobald bei ihr alle gemäß §§ 82 Abs. 8 und 84 Abs. 1 zu erstattenden Berichte eingelangt sind, umgehend die Gesamtzahl der in ihrem Bereich von Wahlkartenwählern aus anderen Wahlkreisen abgegebenen Wahlkuverts festzustellen und diese Zahl unverzüglich der Landeswahlbehörde auf die schnellste Art bekannt zu geben.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 88
-<!-- {"label":"§ 88","id":"LBG40005462","since":"2002-07-16"} -->
+<!-- {"label":"§ 88","id":"LBG40027246","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 88**
-**Vorläufige Ermittlung im Wahlkreis, Bericht an die Landeswahlbehörde**
-(1) Die Kreiswahlbehörde hat hierauf aufgrund der ihr gemäß §§ 82 Abs. 8 und 84 Abs.1 erstatteten Berichte das vorläufige Stimmenergebnis im gesamten Wahlkreis zu ermitteln. Die von Wahlkartenwählern im Wahlkreis für andere Wahlkreise abgegebenen Stimmen sind hiebei nicht mitzuzählen.
-(2) Die Kreiswahlbehörde hat das von ihr nach Abs.1 ermittelte vorläufige Stimmenergebnis im Wahlkreis unverzüglich der Landeswahlbehörde auf die schnellste Art bekanntzugeben. Der Landeswahlbehörde sind zu berichten:
-- 1. die Zahl der abgegebenen gültigen und ungültigen Stimmen,
-- 2. die Zahl der abgegebenen ungültigen Stimmen,
-- 3. die Zahl der abgegebenen gültigen Stimmen,
-- 4. die auf die einzelnen wahlwerbenden Gruppen entfallenden gültigen Stimmen (Parteisummen).
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 89
-<!-- {"label":"§ 89","id":"LBG40005463","since":"2002-07-16"} -->
+<!-- {"label":"§ 89","id":"LBG40027247","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 89**
-**Behandlung übermittelter Wahlkuverts von Wahlkartenwählern aus anderen Wahlkreisen, Bericht an die Landeswahlbehörde**
-(1) Nachdem sämtliche von den Gemeindewahlbehörden gemäß § 85 übermittelten Wahlkuverts von Wahlkartenwählern aus anderen Wahlkreisen bei der Kreiswahlbehörde eingelangt sind, ist die Zahl der für jeden der sechs anderen Wahlkreise in ihrem Bereich abgegebenen Wahlkuverts festzustellen.
-(2) Die nach Abs.1 getroffenen Feststellungen sind von der Kreiswahlbehörde unverzüglich der Landeswahlbehörde bekanntzugeben. Wenn in einem Wahlkreis keine Stimmen durch Wahlkartenwähler abgegeben worden sind, ist auch dies mitzuteilen.
-(3) Jede Kreiswahlbehörde hat die von den Wahlkartenwählern aus anderen Wahlkreisen abgegebenen Wahlkuverts nach den sechs anderen Wahlkreisen zu ordnen und für jeden der Wahlkreise die Feststellungen nach Abs. 1 in einer gesonderten Niederschrift zu beurkunden. Die Niederschriften sind vom Kreiswahlleiter zu unterfertigen und mit den zugehörigen Wahlkuverts den zuständigen Kreiswahlbehörden in einem versiegelten Umschlag durch Boten zu übermitteln. Eine Durchschrift dieser Niederschrift verbleibt bei der Kreiswahlbehörde. Abs. 2 letzter Satz gilt sinngemäß.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 90
-<!-- {"label":"§ 90","id":"LBG40005464","since":"2002-07-16"} -->
+<!-- {"label":"§ 90","id":"LBG40027248","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 90**
-**Ermittlung des vorläufigen Wahlergebnisses durch die Landeswahlbehörde**
-(1) Die Landeswahlbehörde hat aufgrund der bei ihr von den Kreiswahlbehörden gemäß §§ 88 Abs. 2 und 89 Abs. 2 einlangenden Berichte zunächst für jeden der sieben Wahlkreise und das gesamte Landesgebiet vorläufig festzustellen:
-- 1. die Zahl der abgegebenen gültigen und ungültigen Stimmen,
-- 2. die Zahl der abgegebenen ungültigen Stimmen,
-- 3. die Zahl der abgegebenen gültigen Stimmen,
-- 4. die auf die einzelnen wahlwerbenden Gruppen entfallenden abgegebenen gültigen Stimmen (Parteisummen).
-(2) Hierauf hat die Landeswahlbehörde unter sinngemäßer Anwendung der §§ 92 und 93 die nach den vorläufigen Wahlergebnissen auf die einzelnen wahlwerbenden Gruppen vorläufig entfallenden Mandate zu ermitteln.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 91
-<!-- {"label":"§ 91","id":"LBG40005465","since":"2002-07-16"} -->
+<!-- {"label":"§ 91","id":"LBG40027249","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 91**
-**Erstes Ermittlungsverfahren, endgültiges Ergebnisim Wahlkreis, Ermittlung der Wahlzahlen durch die Landeswahlbehörde**
-(1) Die Kreiswahlbehörde hat aufgrund der ihr gemäß § 85 übermittelten Wahlakten die festgestellten Wahlergebnisse auf etwaige Irrtümer in den zahlenmäßigen Ergebnissen zu überprüfen, diese erforderlichenfalls richtigzustellen und die von der Landeswahlbehörde für die Wahlkreise gemäß § 90 nur vorläufig getroffenen Feststellungen nunmehr endgültig zu ermitteln. Die gemäß § 89 Abs. 3 von den anderen Kreiswahlbehörden übermittelten und die bis spätestens 16.00 Uhr des Tages nach der Wahl im Postweg bei der Kreiswahlbehörde eingelangten Wahlkuverts von Wahlkartenwählern sind unter Setzung entsprechender Vorkehrungen zur Wahrung des Wahlgeheimnisses miteinzubeziehen. Verspätet eingelangte Wahlkarten von im Postweg abgegebenen Stimmen sind ungeöffnet auszuscheiden. Das Stimmenergebnis im Wahlkreis ist im Stimmenprotokoll festzuhalten.
-(2) Nach Feststellung des endgültigen Ergebnisses gemäß Abs. 1 haben die Kreiswahlbehörden dieses Ergebnis unverzüglich der Landeswahlbehörde bekannt zu geben.
-(3) Nach Einlangen aller gemäß Abs. 2 übermittelten Berichte hat die Landeswahlbehörde die Wahlzahl zu ermitteln.
-(4) Für die Ermittlung der Wahlzahl sind die Parteisummen der wahlwerbenden Gruppen, die im gesamten Landesgebiet mindestens 5 % der abgegebenen gültigen Stimmen erzielt haben, heranzuziehen.
-(5) Die Wahlzahl wird gefunden, indem die Gesamtsumme der im Landesgebiet für die wahlwerbenden Gruppen (Abs. 4) abgegebenen gültigen Stimmen durch die Zahl 32 geteilt wird. Die so gewonnene und in jedem Fall auf die nächstfolgende ganze Zahl zu erhöhende Zahl ist die Wahlzahl.
-(6) Die ermittelte Wahlzahl ist unverzüglich allen Kreiswahlbehörden auf die schnellste Art bekanntzugeben.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 92
-<!-- {"label":"§ 92","id":"LBG40005466","since":"2002-07-16"} -->
+<!-- {"label":"§ 92","id":"LBG40027250","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 92**
-**Zuteilung der Mandate auf die wahlwerbenden Gruppen durch die Kreiswahlbehörde**
-(1) Die im Wahlkreis zu vergebenden Mandate sind von der Kreiswahlbehörde aufgrund der Wahlzahl (§ 91 Abs. 3) auf die wahlwerbenden Gruppen zu verteilen.
-(2) Jede wahlwerbende Gruppe erhält so viele Mandate, wie die Wahlzahl in ihrer Parteisumme im Wahlkreis enthalten ist.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 93
-<!-- {"label":"§ 93","id":"LBG40005467","since":"2002-07-16"} -->
+<!-- {"label":"§ 93","id":"LBG40027251","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 93**
-**Zuweisung der Mandate auf die Wahlwerber durch die Kreiswahlbehörde**
-(1) Die um eins verringerte Anzahl der Mandate, die gemäß § 92 auf die wahlwerbende Gruppe entfallen, sind den Wahlwerbern dieser wahlwerbenden Gruppe in der Reihenfolge der von ihnen erreichten Wahlpunktezahlen zuzuweisen.
-(2) Zu diesem Zweck ermittelt die Kreiswahlbehörde aufgrund der Feststellungen der Gemeinde- und Sprengelwahlbehörden (§ 82 Abs. 6) und der Stimmzettel aus den ihr gemäß § 89 Abs. 3 übermittelten sowie der im Postweg rechtzeitig eingelangten Wahlkuverts die Gesamtsumme der Vorzugsstimmen und Wahlpunkte, die auf jeden der auf dem Stimmzettel angeführten Wahlwerber entfallen sind. § 82 Abs. 6 und 7 gilt sinngemäß. Das Ergebnis dieser Ermittlung ist in einem Vorzugsstimmenprotokoll festzuhalten.
-(3) Das restliche der wahlwerbenden Gruppe zufallende Mandat ist das Vorzugsstimmenmandat. Es erhält der Wahlwerber, dem noch kein Mandat nach Abs. 1 zugewiesen wurde und dessen Vorzugsstimmenzahl
-- 1. größer ist als die der anderen Bewerber seiner wahlwerbenden Gruppe, denen kein Mandat nach Abs. 1 zugewiesen wurde, und
-- 2. mindestens so groß ist wie 15 % der für seine wahlwerbende Gruppe im Wahlkreis abgegebenen gültigen Stimmen.
-(4) Kann das Vorzugsstimmenmandat nach Abs. 3 nicht vergeben werden, so ist das restliche Mandat dem Wahlwerber der jeweiligen wahlwerbenden Gruppe mit der größten Wahlpunktezahl (Abs. 2) zuzuweisen, dem noch kein Mandat nach Abs. 1 zugewiesen wurde.
-(5) Bei gleicher Wahlpunktezahl im Falle des Abs. 1 und 4 entscheidet das Los. Dasselbe gilt, wenn zwei Wahlwerber einer wahlwerbenden Gruppe die gleiche Zahl von Vorzugsstimmen haben und im Übrigen nach der Regelung des Abs. 3 für ein Vorzugsstimmenmandat in Betracht kommen.
-(6) Wahlwerber, die für die Zuweisung eines Mandates nicht in Betracht kommen, gelten in der Reihenfolge der Größe der von ihnen erreichten Wahlpunkte (Abs. 2) als Ersatzmitglieder.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 94
-<!-- {"label":"§ 94","id":"LBG40005468","since":"2002-07-16"} -->
+<!-- {"label":"§ 94","id":"LBG40027252","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 94**
-**Niederschrift über das erste Ermittlungsverfahren**
-(1) Die Kreiswahlbehörde hat das Wahlergebnis in einer Niederschrift zu verzeichnen.
-(2) Die Niederschrift hat zu enthalten:
-- 1. die Bezeichnung des Wahlkreises, den Ort und die Zeit der Amtshandlung,
-- 2. die Namen der anwesenden Mitglieder und Ersatzmitglieder der Kreiswahlbehörde,
-- 3. die Namen der anwesenden Vertrauenspersonen,
-- 4. die allfälligen Feststellungen gemäß § 91,
-- 5. das endgültig ermittelte Wahlergebnis im Wahlkreis in der nach § 88 Abs. 2 gegliederten Form,
-- 6. die Wahlzahl,
-- 7. die Zahl der auf jede wahlwerbende Gruppe entfallenden Mandate,
-- 8. die Zahl der Restmandate,
-- 9. die Zahl der auf jede wahlwerbende Gruppe entfallenden Reststimmen,
-- 10. die Namen der im ersten Ermittlungsverfahren gewählten Mitglieder der Vollversammlung der einzelnen wahlwerbenden Gruppen in der Reihenfolge ihrer Berufung und der Anführung der von ihnen erreichten Zahl von Wahlpunkten und Vorzugsstimmen,
-- 11. die Namen der im ersten Ermittlungsverfahren gewählten Ersatzmitglieder der einzelnen wahlwerbenden Gruppen in der Reihenfolge ihrer Berufung unter Anführung der von ihnen erreichten Zahl von Wahlpunkten und Vorzugsstimmen.
-(3) Der Niederschrift der Kreiswahlbehörde sind die Niederschriften der Gemeindewahlbehörden sowie die gemäß § 62 veröffentlichten Kreiswahlvorschläge anzuschließen. Sie bilden samt ihren Beilagen den Wahlakt der Kreiswahlbehörde.
-(4) Die Niederschrift ist von den Mitgliedern der Kreiswahlbehörde zu unterfertigen. Wird sie nicht von allen Mitgliedern unterschrieben, ist der Grund hiefür anzugeben.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 95
-<!-- {"label":"§ 95","id":"LBG40005469","since":"2002-07-16"} -->
+<!-- {"label":"§ 95","id":"LBG40027253","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 95**
-**Verlautbarung der gewählten Bewerber, Übermittlung der Wahlakten**
-(1) Die Kreiswahlbehörde hat durch Anschlag an der Amtstafel des Amtes, dem der Vorsitzende der Kreiswahlbehörde angehört, zu verlautbaren:
-- 1. die Namen der im ersten Ermittlungsverfahren gewählten Mitglieder und Ersatzmitglieder der Vollversammlung unter Anführung des Geburtsjahres und der Adresse sowie unter Beifügung der von ihnen erzielten Zahl von Wahlpunkten und Vorzugsstimmen,
-- 2. die Zahl der verbliebenen Restmandate,
-- 3. die Zahl der auf die einzelnen wahlwerbenden Gruppen entfallenden Reststimmen.
-Die Verlautbarung hat auch den Zeitpunkt zu enthalten, an dem sie an der Amtstafel angeschlagen wurde.
-(2) Die Wahlakten der Kreiswahlbehörden sowie eine Abschrift der Verlautbarung nach Abs. 1 sind unverzüglich der Landeswahlbehörde zu übermitteln.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 96
-<!-- {"label":"§ 96","id":"LBG40005470","since":"2002-07-16"} -->
+<!-- {"label":"§ 96","id":"LBG40027254","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 96**
-**Zweites Ermittlungsverfahren; wahlwerbende Gruppen, die am Ermittlungsverfahren teilnehmen**
-Im zweiten Ermittlungsverfahren nehmen wahlwerbende Gruppen teil, die
-- 1. im ersten Ermittlungsverfahren zumindest in einem der Wahlkreise ein Mandat oder im gesamten Landesgebiet mindestens 5 % der abgegebenen gültigen Stimmen erzielt haben und
-- 2. einen Landeswahlvorschlag (§ 64) eingebracht haben.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 97
-<!-- {"label":"§ 97","id":"LBG40005471","since":"2002-07-16"} -->
+<!-- {"label":"§ 97","id":"LBG40027255","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 97**
-**Ermittlung und Zuteilung der Restmandate**
-(1) Die Landeswahlbehörde stellt zunächst aufgrund der ihr von den Kreiswahlbehörden gemäß § 95 Abs. 2 übermittelten Wahlakten die Anzahl der im zweiten Ermittlungsverfahren zu vergebenden Restmandate und die Summe der bei jeder gemäß § 96 in Betracht kommenden wahlwerbenden Gruppe verbliebenen Reststimmen fest.
-(2) Auf diese wahlwerbenden Gruppen werden die im zweiten Ermittlungsverfahren vergebenden Restmandate mittels der Wahlzahl, die nach den Bestimmungen der Abs. 3 und 4 zu berechnen ist, verteilt.
-(3) Die Summen der Reststimmen werden, nach ihrer Größe geordnet, nebeneinander geschrieben; unter jede Summe wird die Hälfte geschrieben, darunter das Drittel, das Viertel und nach Bedarf die weiterfolgenden Teilzahlen.
-(4) Als Wahlzahl gilt bei bloß einem zu vergebenden Restmandat die größte, bei zwei zu vergebenden die zweitgrößte, bei drei Restmandaten die drittgrößte, bei vier die viertgrößte usw. Zahl der so angeschriebenen Zahlen.
-(5) Jede wahlwerbende Gruppe erhält so viele Restmandate, wie die Wahlzahl in ihrer Reststimmensumme enthalten ist. Wenn nach dieser Berechnung zwei Parteien auf ein Restmandat den gleichen Anspruch haben, entscheidet das Los.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 98
-<!-- {"label":"§ 98","id":"LBG40005472","since":"2002-07-16"} -->
+<!-- {"label":"§ 98","id":"LBG40027256","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 98**
-**Gewählte Bewerber, Niederschrift, Verlautbarung**
-(1) Die im zweiten Ermittlungsverfahren zugeteilten Mandate (§ 96) werden den Wahlwerbern der wahlwerbenden Gruppen in der Reihenfolge des Landeswahlvorschlages zugewiesen. Ist ein Bewerber im zweiten Ermittlungsverfahren und in einem Wahlkreis als Mitglied der Vollversammlung gewählt, so ist ihm kein Mandat vom Landeswahlvorschlag zuzuweisen. Für die Berufung von Wahlwerbern für die so nicht vergebenen Mandate gilt § 101 Abs. 2 erster bis vierter Satz sinngemäß. Wahlwerber, die für die Zuweisung eines Mandates nicht in Betracht kommen, gelten als Ersatzmitglieder.
-(2) Die Landeswahlbehörde hat das Ergebnis ihrer Feststellungen im zweiten Ermittlungsverfahren wie folgt zusammenzufassen:
-- 1. die Zahl der auf die einzelnen wahlwerbenden Gruppen entfallenden Reststimmensummen,
-- 2. die Zahl der auf jede wahlwerbende Gruppe entfallenden Restmandate,
-- 3. die Namen der Bewerber, denen Restmandate gemäß § 96 zugewiesen wurden.
-(3) Das Ergebnis der Ermittlungen der Landeswahlbehörde ist in einer Niederschrift zu verzeichnen. Diese Niederschrift hat zu enthalten:
-- 1. die Namen der anwesenden Mitglieder und Ersatzmitglieder der Landeswahlbehörde,
-- 2. die Namen der anwesenden Vertrauenspersonen,
-- 3. die Feststellungen gemäß Abs. 2.
-(4) Das Ergebnis der Ermittlungen ist in der im Abs. 2 bezeichneten Form unverzüglich zu verlautbaren. Die Verlautbarung hat an der Amtstafel des Amtes der Landesregierung zu erfolgen. Die Verlautbarung hat auch den Zeitpunkt zu enthalten, an dem sie an der Amtstafel angeschlagen wurde.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 99
-<!-- {"label":"§ 99","id":"LBG40005473","since":"2002-07-16"} -->
+<!-- {"label":"§ 99","id":"LBG40027257","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 99**
-**Einspruch gegen ziffernmäßige Ermittlungen**
-(1) Dem zustellungsbevollmächtigten Vertreter einer wahlwerbenden Gruppe steht es frei, gegen die ziffernmäßigen Ermittlungen einer Kreiswahlbehörde innerhalb von acht Tagen nach der gemäß § 95 Abs. 1 erfolgten Verlautbarung bei der Landeswahlbehörde schriftlich Einspruch zu erheben.
-(2) Im Einspruch ist hinreichend glaubhaft zu machen, warum und inwiefern die ziffernmäßigen Ermittlungen der Kreiswahlbehörde nicht den Bestimmungen dieses Gesetzes entsprechen. Fehlt diese Begründung, kann der Einspruch ohne weitere Überprüfung abgewiesen werden.
-(3) Wird ein hinlänglich begründeter Einspruch erhoben, so überprüft die Landeswahlbehörde aufgrund der ihr vorliegenden Schriftstücke das Wahlergebnis. Ergibt sich aus diesen Schriftstücken die Unrichtigkeit der Ermittlung, so hat die Landeswahlbehörde sofort das Ergebnis der Ermittlung richtigzustellen, die Verlautbarung der Kreiswahlbehörde zu widerrufen und das richtige Ergebnis zu verlautbaren.
-(4) Gibt die Überprüfung keinen Anlass zur Richtigstellung der Ermittlung, so hat die Landeswahlbehörde den Einspruch abzuweisen.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 100
-<!-- {"label":"§ 100","id":"LBG40005474","since":"2002-07-16"} -->
+<!-- {"label":"§ 100","id":"LBG40027258","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 100**
-**Ersatzmitglieder; Berufung, Ablehnung, Verzicht, Streichung**
-(1) Wahlwerber, die für die Zuweisung eines Mandates nicht in Betracht gekommen sind oder ein Mandat nicht angenommen haben, sowie solche, die ihr Mandat angenommen, in der Folge aber hierauf verzichtet haben, bleiben Ersatzmitglieder, solange sie nicht ausdrücklich die Streichung aus der Liste der Ersatzmitglieder verlangt haben (Abs. 4).
-(2) Ersatzmitglieder werden von der Landeswahlbehörde auf frei gewordene Mandate berufen. Die Reihenfolge für die Berufung der Ersatzmitglieder, die im ersten Ermittlungsverfahren gewählt wurden, bestimmt sich nach § 93, die Reihenfolge für die Berufung der Ersatzmitglieder auf Landeswahlvorschlägen nach der Reihenfolge des Landeswahlvorschlages. Der zustellungsbevollmächtigte Vertreter der wahlwerbenden Gruppe, auf deren Landeswahlvorschlag das Ersatzmitglied aufscheint, kann der Landeswahlbehörde binnen vier Tagen auch ein anderes auf dem Landeswahlvorschlag enthaltenes Ersatzmitglied zur Berufung auf das freigewordene Mandat bekannt geben. Dabei dürfen Wahlwerber, denen bereits ein Mandat auf einem Kreiswahlvorschlag zugewiesen wurde, nicht auf den Landeswahlvorschlag berufen werden. Wurde einem auf einem Kreiswahlvorschlag zu berufenden Wahlwerber bereits ein Mandat auf dem Landeswahlvorschlag zugewiesen, so ist ihm das Mandat auf dem Kreiswahlvorschlag zuzuweisen. Für das Mandat auf dem Landeswahlvorschlag ist gemäß den vorstehenden Bestimmungen ein anderes Ersatzmitglied zu berufen. Der Name der berufenen Ersatzmitglieder ist durch Anschlag an der Amtstafel des Amtes der Landesregierung zu verlautbaren.
-(3) Lehnt ein Ersatzmitglied, das für ein frei gewordenes Mandat berufen wird, diese Berufung ab, so bleibt er dennoch in der Reihe auf der Liste der Ersatzmitglieder.
-(4) Ein Ersatzmitglied auf dem Kreiswahlvorschlag und ein Ersatzmitglied auf dem Landeswahlvorschlag kann jederzeit nach der Wahl von der Landeswahlbehörde seine Streichung verlangen. Die erfolgte Streichung ist durch Anschlag an der Amtstafel des Amtes der Landesregierung zu verlautbaren.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 101
-<!-- {"label":"§ 101","id":"LBG40005475","since":"2002-07-16"} -->
+<!-- {"label":"§ 101","id":"LBG40027259","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 101**
-**Erschöpfung der Wahlvorschläge**
-(1) Ist die gemäß § 93 erstellte Liste der Ersatzmitglieder erschöpft, so hat die Landeswahlbehörde dem zustellungsbevollmächtigten Vertreter jener wahlwerbenden Gruppe, deren Kreiswahlvorschlag diese Reihung zuzuordnen ist, aufzufordern, binnen 14 Tagen bekanntzugeben, welche von den für andere Wahlkreise aufscheinenden Ersatzmitgliedern im Fall der Erledigung von Mandaten von der Landeswahlbehörde auf frei werdende Mandate zu berufen sind.
-(2) Ist auf dem Landeswahlvorschlag die Liste der Ersatzmitglieder erschöpft, so hat die Landeswahlbehörde den zustellungsbevollmächtigten Vertreter der wahlwerbenden Gruppe, die den Landeswahlvorschlag eingebracht hat, aufzufordern, binnen 14 Tagen bekannt zu geben, welche bisher nicht auf dem Landeswahlvorschlag stehenden Bewerber aus Wahlkreisvorschlägen, die im Wahlkreis nicht gewählt wurden, auf frei werdende Mandate zu berufen sind.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 102
-<!-- {"label":"§ 102","id":"LBG40005476","since":"2002-07-16"} -->
+<!-- {"label":"§ 102","id":"LBG40027260","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 102**
-**Wahlscheine**
-Jedes Mitglied der Vollversammlung erhält nach seiner Wahl oder nach seiner gemäß § 100 erfolgten Berufung von der Landeswahlbehörde einen Wahlschein, der ihn zur Teilnahme an den Sitzungen der Vollversammlung berechtigt.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 103
-<!-- {"label":"§ 103","id":"LBG40013136","since":"2012-01-01","amended_by":"LGBl. Nr. 8/2012"} -->
+<!-- {"label":"§ 103","id":"LBG40027261","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 103**
-**Fristen**
-(1) Der Beginn und der Lauf einer im zweiten Hauptstück dieses Gesetzes vorgesehenen Frist wird durch Samstage, Sonntage, Feiertage oder den Karfreitag nicht behindert. Fällt das Ende der Frist auf einen solchen Tag, ist der nächste Werktag als letzter Tag der Frist anzusehen.
-(2) Für die Berechnung der Fristen gilt § 32 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 - AVG, BGBl. Nr. 51, in der Fassung des Gesetzes BGBl. I Nr. 111/2010.
-(3) Die Tage des Postlaufes werden in die Frist eingerechnet.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 104
-<!-- {"label":"§ 104","id":"LBG40005478","since":"2002-07-16"} -->
+<!-- {"label":"§ 104","id":"LBG40027263","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 104**
-**Wahlkosten**
-(1) Alle mit der Wahl zusammenhängenden Kosten sind von der Landwirtschaftskammer zu tragen.
-(2) Den Gemeinden ist für die Mitwirkung an der Auflage der Wählerverzeichnisse und für die Mitwirkung ihrer Organe bei den Gemeindewahlbehörden eine Entschädigung von 30 Cent je Wahlberechtigten zu leisten. Hiemit sind alle Kostenansprüche abgedeckt.
-(3) Ein Anspruch auf Ersatz der Wahlkosten ist binnen sechzig Tagen nach dem Wahltag bei der Landwirtschaftskammer geltend zu machen. Im Streitfalle entscheidet die Landesregierung.
+(Anm.: entfallen mit LGBl. Nr. 81/2024).
 
 ## § 105
-<!-- {"label":"§ 105","id":"LBG40005479","since":"2002-07-16"} -->
+<!-- {"label":"§ 105","id":"LBG40027264","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **3. Hauptstück**
-**Befragung der Kammermitglieder**
 **§ 105**
-**Anordnung und Durchführung der Befragung**
-(1) In grundsätzlichen Fragen der Agrarpolitik und der Organisation der Landwirtschaftskammer kann eine Befragung unter den Kammermitgliedern durchgeführt werden.
-(2) Bei der Durchführung der Befragung haben nach Maßgabe der Bestimmungen dieses Gesetzes die im Amt befindlichen Wahlbehörden (§ 34 Abs. 1) mitzuwirken.
-(3) Stimmberechtigt bei der Befragung sind alle am Stichtag wahlberechtigten Kammermitglieder. Die Landwirtschaftskammer verzeichnet die Stimmberechtigten auf Grundlage des Mitgliederverzeichnisses in nach Gemeinden gegliederten Stimmlisten.
-(4) Die Befragung ist durch die Vollversammlung zu beschließen und wird mit Verordnung der Landesregierung ausgeschrieben. Der Beschluss und die Ausschreibung haben Folgendes zu enthalten:
-- 1. den Tag, der als Stichtag für die Eintragung in die Stimmlisten zu gelten hat,
-- 2. die Frage, über die abzustimmen ist,
-- 3. den Befragungstag.
-Der Befragungstag kann mit dem Tag der Wahl der Mitglieder der Vollversammlung zusammenfallen. In diesem Fall sind die Wahl- bzw. Stimmberechtigten nur einmal zu erfassen.
-(5) Für die Befragung bildet das Land Burgenland einen einheitlichen Stimmbezirk.
-(6) Für das Abstimmungsverfahren sind amtliche Stimmzettel zu verwenden, welche auf Anordnung der Landeswahlbehörde herzustellen sind. Die Stimmzettel haben Folgendes zu enthalten:
-- 1. die Bezeichnung „Amtlicher Stimmzettel“ mit Beifügung des Tages der Befragung,
-- 2. die Bezeichnung „Befragung in der Burgenländischen Landwirtschaftskammer“.
-(7) Die gestellte(n) Frage(n) müssen mit „ja“ oder „nein“ beantwortet werden können.
-(8) Ein Stimmzettel ist gültig ausgefüllt, wenn in einem der Kreise ein Kreuz oder eine andere Kennzeichnung angebracht ist oder wenn sonst der Wille des Stimmberechtigten eindeutig erkennbar ist.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 106
-<!-- {"label":"§ 106","id":"LBG40005480","since":"2002-07-16"} -->
+<!-- {"label":"§ 106","id":"LBG40027265","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 106**
-**Ermittlung der Ergebnisse**
-(1) Die Gemeinde(Sprengel-)wahlbehörde überprüft nach Ablauf der Befragungszeit, im Falle der gleichzeitigen Durchführung der Wahlen der Mitglieder der Vollversammlung nach Ablauf der festgelegten Wahlzeit, die amtlichen Stimmzettel auf ihre Gültigkeit und ermittelt sodann:
-- 1. die Gesamtsumme der abgegebenen gültigen und ungültigen Stimmen,
-- 2. die Summe der ungültigen Stimmen,
-- 3. die Summe der gültigen Stimmen,
-- 4. die Summe der abgegebenen gültigen auf „ja“ lautenden Stimmen,
-- 5. die Summe der abgegebenen gültigen auf „nein“ lautenden Stimmen.
-(2) Das Ergebnis ist unverzüglich telefonisch oder mittels Telefax der Bezirkswahlbehörde mitzuteilen. Die Bezirkswahlbehörde meldet das Ergebnis wiederum unverzüglich telefonisch oder mittels Telefax der Landeswahlbehörde.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 107
-<!-- {"label":"§ 107","id":"LBG40005481","since":"2002-07-16"} -->
+<!-- {"label":"§ 107","id":"LBG40027266","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 107**
-**Verlautbarung der Ergebnisse**
-(1) Die Gemeinde(Sprengel-)wahlbehörde hat über das Ergebnis der Ermittlungen eine Niederschrift im Sinne des § 83 Abs. 1 anzulegen.
-(2) Das Ergebnis der Befragung ist von der Landeswahlbehörde unverzüglich festzustellen, niederschriftlich zu beurkunden und im Landesamtsblatt für das Burgenland zu verlautbaren sowie der Vollversammlung zur Beratung vorzulegen.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 108
-<!-- {"label":"§ 108","id":"LBG40005482","since":"2002-07-16"} -->
+<!-- {"label":"§ 108","id":"LBG40027267","since":"2025-01-01","amended_by":"LGBl. Nr. 81/2024"} -->
 
 **§ 108**
-**Anzuwendende Vorschriften**
-(1) Bei der Durchführung des Verfahrens über die Befragung der Kammermitglieder sind die Bestimmungen des zweiten Hauptstückes dieses Gesetzes sinngemäß anzuwenden.
-(2) Hinsichtlich der Anfechtung und der Kosten einer Befragung sowie der zu beachtenden Fristen finden die §§ 99, 103 und 104 sinngemäß Anwendung.
-(3) Fällt der Befragungstag mit dem Tag der Wahl zusammen, gebühren den Gemeinden für die Befragung keine zusätzliche Entschädigung.
+(Anm.: entfallen mit LGBl. Nr. 81/2024)
 
 ## § 109
 <!-- {"label":"§ 109","id":"LBG40013137","since":"2012-01-01","amended_by":"LGBl. Nr. 8/2012"} -->
@@ -1313,23 +921,3 @@ Der Befragungstag kann mit dem Tag der Wahl der Mitglieder der Vollversammlung z
 (10) In der Fassung des Gesetzes LGBl. Nr. 81/2024 treten in Kraft:
 - 1. § 27 mit dem der Kundmachung folgenden Tag;
 - 2. das Inhaltsverzeichnis, § 3 Abs. 3, § 5 Abs. 1, §§ 10, 12 Abs. 1, § 17 Abs. 4 und § 22 Abs. 2, 3 und 4 mit 1. Jänner 2025; gleichzeitig treten das 2. und 3. Hauptstück samt Überschriften sowie die §§ 29 bis 108 und die Anlagen 1 bis 4 außer Kraft.
-
-## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40005486","since":"2002-07-16"} -->
-
-**Anlage 1**
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"LBG40013213","since":"2002-07-16"} -->
-
-**Anlage 2**
-
-## Anl. 3
-<!-- {"label":"Anl. 3","id":"LBG40013214","since":"2002-07-16"} -->
-
-**Anlage 3**
-
-## Anl. 4
-<!-- {"label":"Anl. 4","id":"LBG40013215","since":"2002-07-16"} -->
-
-**Anlage 4**
