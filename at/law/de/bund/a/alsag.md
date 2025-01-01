@@ -413,12 +413,6 @@ Die Projektunterlagen sind in dreifacher Ausfertigung und, soweit technisch mög
 (3) Die für Sanierungsmaßnahmen erforderlichen Sanierungszielwerte sind entsprechend den Vorgaben einer Verordnung gemäß § 17 festzulegen. Abweichungen von diesen Vorgaben sind in begründeten Fällen möglich. Ist in einer Verordnung gemäß § 17 kein Richtwert für einen für die Sanierung relevanten Schadstoff festgelegt, ist dieser Richtwert im Einzelfall abzuleiten. Nach Abschluss der Sanierungsmaßnahmen darf kein erhebliches Risiko für Mensch oder Umwelt verbleiben.
 (4) Die für Beobachtungsmaßnahmen erforderlichen Kontrollwerte sind entsprechend den Vorgaben einer Verordnung gemäß § 17 festzulegen. Bei einer anhaltenden Überschreitung der Kontrollwerte ist die Risikoabschätzung gemäß § 16 einer neuerlichen Prüfung zu unterziehen. Ist in einer Verordnung gemäß § 17 kein Richtwert für einen für die Beobachtung relevanten Schadstoff festgelegt, ist dieser Richtwert im Einzelfall abzuleiten.
 
-## § 23a
-<!-- {"label":"§ 23a","id":"NOR12136061","since":"1992-12-05","amended_by":"BGBl. Nr. 760/1992"} -->
-
-**Verweisungen**
-§ 23a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40261246","since":"2025-01-01","amended_by":"BGBl. I Nr. 30/2024"} -->
 
@@ -445,20 +439,6 @@ Gleichzeitig kann dem Projektwerber die Verwirklichung des genehmigten Projekts 
 - 3. die Nachbarn,
 - 4. die betroffenen Wasserberechtigten und
 - 5. die betroffenen Gemeinden.
-
-## § 25a
-<!-- {"label":"§ 25a","id":"NOR40151780","since":"2014-01-01","amended_by":"BGBl. I Nr. 97/2013"} -->
-
-**Beschwerde und Revision**
-§ 25a. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann in den Angelegenheiten dieses Bundesgesetzes gegen Bescheide der ihm untergeordneten Verwaltungsbehörden wegen Rechtswidrigkeit Beschwerde an das Verwaltungsgericht erheben.
-(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann in den Angelegenheiten dieses Bundesgesetzes gegen Erkenntnisse und Beschlüsse der Verwaltungsgerichte wegen Rechtswidrigkeit Revision an den Verwaltungsgerichtshof erheben.
-(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann in den Angelegenheiten dieses Bundesgesetzes an Stelle eines anderen beschwerdeführenden staatlichen Organs oder einer anderen belangten Behörde jederzeit in das Verfahren eintreten.
-
-## § 25b
-<!-- {"label":"§ 25b","id":"NOR40151781","since":"2014-01-01","amended_by":"BGBl. I Nr. 97/2013"} -->
-
-**Übermittlungspflichten**
-§ 25b. In den Angelegenheiten dieses Bundesgesetzes hat die belangte Behörde dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unverzüglich eine Ausfertigung der Beschwerde zu übermitteln. Nach Erlassung eines Erkenntnisses oder Beschlusses durch das Verwaltungsgericht hat das Verwaltungsgericht dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unverzüglich eine schriftliche Ausfertigung des Erkenntnisses oder Beschlusses zu übermitteln.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40261247","since":"2025-01-01","amended_by":"BGBl. I Nr. 30/2024"} -->
