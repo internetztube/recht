@@ -1400,7 +1400,7 @@ festzusetzen, wobei der Kostenanteil 30% der dem Versicherungsträger erwachsend
 (4) Für Angehörige (§ 83), die sonst einen gesetzlichen Anspruch auf Krankenbehandlung haben, besteht kein Anspruch auf die Leistungen der Krankenbehandlung nach diesem Bundesgesetz.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40257489","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 91","id":"NOR40265303","since":"2025-01-01","amended_by":"BGBl. I Nr. 145/2024"} -->
 
 **Ärztliche Hilfe**
 § 91. (1) Ärztliche Hilfe wird durch niedergelassene Ärzte, durch Ärzte in Gruppenpraxen oder in Einrichtungen des Versicherungsträgers bzw. in Vertragseinrichtungen für die Dauer der Krankheit ohne zeitliche Begrenzung als Pflichtleistung gewährt. Im Rahmen der Krankenbehandlung (§ 90 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
@@ -2378,17 +2378,15 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (2) Der Kinderzuschuß beträgt 29,07 € monatlich.
 
 ## § 144a
-<!-- {"label":"§ 144a","id":"NOR40228039","since":"2022-01-01","amended_by":"BGBl. I Nr. 28/2021"} -->
+<!-- {"label":"§ 144a","id":"NOR40264402","since":"2025-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Frühstarterbonus**
-§ 144a. (1) Zu den Leistungen aus den Versicherungsfällen des Alters und zur Erwerbsunfähigkeitspension gebührt für jeden Beitragsmonat auf Grund einer Erwerbstätigkeit, der vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurde, ein Frühstarterbonus in der Höhe von 1,00 € (Anm. 1). Der Frühstarterbonus ist ab Zuerkennung der Pension Bestandteil der Pensionsleistung und mit dem Höchstausmaß von 60,00 € (Anm. 2) begrenzt.
+§ 144a. (1) Zu den Leistungen aus den Versicherungsfällen des Alters und zur Erwerbsunfähigkeitspension gebührt für jeden Beitragsmonat auf Grund einer Erwerbstätigkeit, der vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurde, ein Frühstarterbonus in der Höhe von 1,00 € (Anm. 1). Der Frühstarterbonus ist ab Zuerkennung der Pension Bestandteil der Pensionsleistung und mit dem 60fachen des im ersten Satz genannten Betrages begrenzt.
 (2) Der Frühstarterbonus gebührt nur dann, wenn der Pensionsleistung insgesamt mindestens 300 Beitragsmonate auf Grund einer Erwerbstätigkeit zugrunde liegen, von denen mindestens 12 vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurden.
-(3) An die Stelle der Beträge nach Abs. 1 treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2023, die unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachten Beträge.
+(3) An die Stelle des Betrages nach Abs. 1 tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2025, der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag.
 (_______________
-Anm. 1: gemäß BGBl. II Nr. 459/2022 für 2023: 1,03 €
-gemäß BGBl. II Nr. 407/2023 für 2024: 1,07 €
-Anm. 2: für 2023: 61,86 €
-für 2024: 64,03 €)
+Anm. 1: gemäß BGBl. II Nr. 417/2024 für 2025: 1,14 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 1,22 €)
 
 ## § 145
 <!-- {"label":"§ 145","id":"NOR40178470","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
@@ -2486,7 +2484,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 616,70 €)
 (3) Die Witwe (Der Witwer) oder der/die hinterbliebene eingetragene PartnerIn hat keinen Anspruch auf Abfindung, wenn für sie (ihn) ein Witwen(Witwer)pensionsanspruch aus früherer Ehe oder früherer eingetragener Partnerschaft nach § 146 Abs. 2 wieder auflebt.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40241912","since":"2022-01-01","amended_by":"BGBl. I Nr. 12/2022"} -->
+<!-- {"label":"§ 149","id":"NOR40264409","since":"2025-01-01","amended_by":"BGBl. I Nr. 109/2024"} -->
 
 **3. Unterabschnitt**
 **Ausgleichszulage**
