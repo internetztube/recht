@@ -13,7 +13,7 @@ language_status: "official"
 # Bildung des Standesamtsverbandes Bezirk Jennersdorf und Führung als zusammengeschlossenen Standesamts- und Staatsbürgerschaftsverband
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40021897","since":"2020-01-01"} -->
+<!-- {"label":"§ 1","id":"LBG40027601","since":"2025-01-01","amended_by":"LGBl. Nr. 112/2024"} -->
 
 **§ 1**
 (1) Die Gemeinden
@@ -24,6 +24,7 @@ Jennersdorf,
 Königsdorf,
 Minihof-Liebau,
 Mogersdorf,
+Mühlgraben,
 Neuhaus am Klausenbach,
 Rudersdorf,
 Sankt Martin an der Raab und
@@ -33,7 +34,8 @@ werden zur besseren Führung der Verwaltungsgeschäfte bei der Besorgung der den
 (3) Der Standesamts- und Staatsbürgerschaftsverband führt die Bezeichnung „Standesamts- und Staatsbürgerschaftsverband Bezirk Jennersdorf“ und hat seinen Sitz in Jennersdorf.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40021898","since":"2020-01-01"} -->
+<!-- {"label":"§ 2","id":"LBG40027602","since":"2025-01-01","amended_by":"LGBl. Nr. 112/2024"} -->
 
 **§ 2**
-Diese Verordnung tritt am 1. Jänner 2020 in Kraft.
+(1) Diese Verordnung tritt am 1. Jänner 2020 in Kraft.
+(2) § 1 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 112/2024 tritt mit 1. Jänner 2025 in Kraft.
