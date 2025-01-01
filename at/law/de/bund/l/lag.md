@@ -178,13 +178,13 @@ sowie die Privatzimmervermietung gemäß Art. III der BVGNovelle 1974, BGBl. Nr.
 (4) Die Verpflichtungen nach Abs. 3 stehen darüber hinausgehenden Vereinbarungen zugunsten der Arbeitnehmerin bzw. des Arbeitnehmers nicht entgegen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40232632","since":"2021-07-01"} -->
+<!-- {"label":"§ 13","id":"NOR40264617","since":"2025-01-01","amended_by":"BGBl. I Nr. 110/2024"} -->
 
-**Homeoffice**
-§ 13. (1) Arbeit im Homeoffice liegt vor, wenn eine Arbeitnehmerin oder ein Arbeitnehmer regelmäßig Arbeitsleistungen in der Wohnung erbringt.
-(2) Arbeit im Homeoffice ist zwischen der Arbeitnehmerin bzw. dem Arbeitnehmer und der Arbeitgeberin bzw. dem Arbeitgeber aus Beweisgründen schriftlich zu vereinbaren.
-(3) Die Arbeitgeberin bzw. der Arbeitgeber hat die für das regelmäßige Arbeiten im Homeoffice erforderlichen digitalen Arbeitsmittel bereitzustellen. Davon kann durch Vereinbarung abgewichen werden, wenn die Arbeitgeberin bzw. der Arbeitgeber die angemessenen und erforderlichen Kosten für die von der Arbeitnehmerin bzw. dem Arbeitnehmer für die Erbringung der Arbeitsleistung zur Verfügung gestellten digitalen Arbeitsmittel trägt. Die Kosten können auch pauschaliert abgegolten werden.
-(4) Die Vereinbarung nach Abs. 2 kann von einer Arbeitsvertragspartei bei Vorliegen eines wichtigen Grundes unter Einhaltung einer Frist von einem Monat zum Letzten eines Kalendermonats gelöst werden. Die Vereinbarung kann eine Befristung sowie Kündigungsregelungen beinhalten.
+**Telearbeit**
+§ 13. (1) Telearbeit liegt vor, wenn eine Arbeitnehmerin oder ein Arbeitnehmer regelmäßig Arbeitsleistungen insbesondere unter Einsatz der dafür erforderlichen Informations- und Kommunikationstechnologie in ihrer oder seiner Wohnung oder in einer sonstigen nicht zum Unternehmen (§ 282 Abs. 6) gehörenden Örtlichkeit erbringt.
+(2) Telearbeit samt Örtlichkeiten der Erbringung der Arbeitsleistung ist zwischen der Arbeitnehmerin oder dem Arbeitnehmer und der Arbeitgeberin oder dem Arbeitgeber aus Beweisgründen schriftlich zu vereinbaren.
+(3) Die Arbeitgeberin oder der Arbeitgeber hat die für die regelmäßige Telearbeit erforderlichen digitalen Arbeitsmittel bereitzustellen. Davon kann durch Vereinbarung abgewichen werden, wenn die Arbeitgeberin oder der Arbeitgeber die angemessenen und erforderlichen Kosten für die von der Arbeitnehmerin oder dem Arbeitnehmer für die Erbringung der Arbeitsleistung zur Verfügung gestellten digitalen Arbeitsmittel trägt. Die Kosten können auch pauschaliert abgegolten werden.
+(4) Die Vereinbarung nach Abs. 2 kann von einer Arbeitsvertragspartei bei Vorliegen eines wichtigen Grundes unter Einhaltung einer Frist von einem Monat zum Letzten eines Kalendermonats gekündigt werden. Die Vereinbarung kann eine Befristung sowie Kündigungsregelungen beinhalten.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40232633","since":"2021-07-01"} -->
@@ -3224,7 +3224,7 @@ Bei Berechnung der jährlichen Präventionszeiten für die jeweiligen Arbeitsst�
 (4) Die Arbeitgeberin bzw. der Arbeitgeber hat den Widerruf der Bestellung und das Ausscheiden von verantwortlichen Beauftragten nach Abs. 3 der Land- und Forstwirtschaftsinspektion unverzüglich schriftlich mitzuteilen.
 
 ## § 257
-<!-- {"label":"§ 257","id":"NOR40232876","since":"2021-07-01"} -->
+<!-- {"label":"§ 257","id":"NOR40264618","since":"2025-01-01","amended_by":"BGBl. I Nr. 110/2024"} -->
 
 **Aufgaben und Befugnisse der Land- und Forstwirtschaftsinspektion**
 § 257. (1) Zu den Aufgaben nach § 256 Abs. 1 gehören insbesondere fortlaufende Betriebskontrollen zur Überwachung der Einhaltung der zum Schutze der land- und forstwirtschaftlichen Arbeitnehmerinnen und Arbeitnehmer erlassenen Gesetze, Verordnungen und Verfügungen, insbesondere bezüglich des Lebens, der Gesundheit sowie Würde und Integrität, der Verwendung der Arbeitnehmerinnen und Arbeitnehmer, der Arbeitszeit, der Arbeitnehmerverzeichnisse, Betriebsvereinbarung, Lohnzahlung, Beschäftigung der Jugendlichen, Ausbildung der Lehrlinge und der Kinderarbeit. Insbesondere hat sie die in den Betrieben verwendeten landwirtschaftlichen Maschinen und alle baulichen Anlagen auf die vorgeschriebenen Schutzmaßnahmen bzw. auf den baulichen Zustand hin zu überprüfen.
@@ -3232,7 +3232,7 @@ Bei Berechnung der jährlichen Präventionszeiten für die jeweiligen Arbeitsst�
 (3) Die Arbeitgeberin bzw. der Arbeitgeber hat den Organen der Land- und Forstwirtschaftsinspektion zu ermöglichen, jederzeit die Aufenthaltsräume und Arbeitsstätten, die von der Arbeitgeberin bzw. vom Arbeitgeber bereitgestellten Wohnungen und Unterkünfte sowie die Wohlfahrtseinrichtungen und sanitären Anlagen usw. zu betreten und zu besichtigen. Der Arbeitgeberin bzw. dem Arbeitgeber steht es frei, der Besichtigung beizuwohnen. Auf Verlangen ist sie bzw. er verpflichtet, entweder selbst an der Besichtigung teilzunehmen oder eine ausreichend informierte Person mit der Vertretung zu beauftragen. In Betrieben, in welchen Betriebsräte bestellt sind, sind diese den Besichtigungen beizuziehen. In Betrieben, in denen keine Betriebsräte bestellt sind, ist den Arbeitnehmerinnen und Arbeitnehmern von der Gegenwart der Organe der Land- und Forstwirtschaftsinspektion Kenntnis zu geben.
 (4) Die Land- und Forstwirtschaftsinspektion hat der zuständigen gesetzlichen Interessenvertretung der Arbeitgeberinnen und Arbeitgeber Gelegenheit zu geben, an Besichtigungen teilzunehmen, sofern die Teilnahme der zuständigen gesetzlichen Interessenvertretung der Arbeitnehmerinnen und Arbeitnehmer an Besichtigungen zur Überwachung der Einhaltung von arbeitsrechtlichen, sozialversicherungsrechtlichen und arbeitnehmerschutzrechtlichen Vorschriften vorgesehen ist. Erfolgt auf Grund einer Besichtigung eine Anzeige gemäß § 260, hat die Land- und Forstwirtschaftsinspektion eine Kopie der Anzeige auch den zuständigen Interessenvertretungen, die an der Besichtigung teilgenommen haben, zu übermitteln.
 (5) Die Land- und Forstwirtschaftsinspektionen haben der Landesregierung alljährlich einen Bericht über ihre Tätigkeit und Wahrnehmungen zu erstatten, den diese zu verwerten und in einer zusammenfassenden Darstellung im Verlautbarungsorgan des jeweiligen Landes zu veröffentlichen hat. Der veröffentlichte Bericht ist nach Artikel 27 des Übereinkommens Nr. 129 der Internationalen Arbeitskonferenz zu gestalten.
-(6) Die Organe der Land- und Forstwirtschaftsinspektion sind zur Durchführung ihrer Aufgaben nicht berechtigt, Wohnungen von Arbeitnehmerinnen und Arbeitnehmern im Homeoffice zu betreten.
+(6) Die Organe der Land- und Forstwirtschaftsinspektion sind zur Durchführung ihrer Aufgaben nicht berechtigt, Wohnungen von Arbeitnehmerinnen und Arbeitnehmern in Telearbeit zu betreten.
 
 ## § 258
 <!-- {"label":"§ 258","id":"NOR40232877","since":"2021-07-01"} -->
