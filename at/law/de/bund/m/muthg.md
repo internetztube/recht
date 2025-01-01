@@ -622,7 +622,7 @@ nachkommen.
 - 2. Kinder oder Jugendliche misshandelt, gequält, vernachlässigt oder sexuell missbraucht werden oder worden sind oder
 - 3. nicht handlungs- oder entscheidungsfähige oder wegen Gebrechlichkeit, Krankheit oder einer geistigen Behinderung wehrlose Volljährige misshandelt, gequält, vernachlässigt oder sexuell missbraucht werden oder worden sind.
 (5) Eine Pflicht zur Anzeige nach Abs. 4 besteht nicht, wenn
-- 1. die Anzeige dem ausdrücklichen Willen der volljährigen handlungs- oder entscheidungsfähigen Patientin/des volljährigen handlungs- oder entscheidungsfähigen Patienten widersprechen würde, sofern keine unmittelbare Gefahr für diese/diesen oder eine andere Person besteht, oder
+- 1. die Anzeige dem ausdrücklichen Willen der entscheidungsfähigen Patientin/des entscheidungsfähigen Patienten widersprechen würde, sofern keine unmittelbare Gefahr für diese/diesen oder eine andere Person besteht, oder
 - 2. die Anzeige im konkreten Fall die berufliche Tätigkeit beeinträchtigen würde, deren Wirksamkeit eines persönlichen Vertrauensverhältnisses bedarf, oder
 - 3. Musiktherapeuten (Musiktherapeutinnen), die ihre berufliche Tätigkeit im Dienstverhältnis ausüben, eine entsprechende Meldung an den Dienstgeber erstattet haben und durch diesen eine Anzeige an die Kriminalpolizei oder die Staatsanwaltschaft erfolgt ist.
 (6) Weiters kann in Fällen des Abs. 4 Z 2 die Anzeige unterbleiben, wenn sich der Verdacht gegen einen Angehörigen (§ 72 StGB) richtet, sofern dies das Wohl des Kindes oder Jugendlichen erfordert und eine Mitteilung an die Kinder- und Jugendhilfeträger und gegebenenfalls eine Einbeziehung einer Kinderschutzeinrichtung an einer Krankenanstalt erfolgt.
