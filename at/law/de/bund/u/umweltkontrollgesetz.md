@@ -64,7 +64,7 @@ language_status: "official"
 (5) Das Stammkapital des Umweltbundesamtes beträgt Nominale eine Million Schilling. Es ist durch den Vermögensübergang gemäß § 8 aufgebracht und steht zur freien Verfügung der Geschäftsführung. Auf den Vermögensübergang sind die aktienrechtlichen Vorschriften über die Gründung mit Sacheinlagen sinngemäß anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40162501","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 6","id":"NOR40261215","since":"2025-01-01","amended_by":"BGBl. I Nr. 30/2024"} -->
 
 **Gesellschaftszweck und Aufgaben**
 § 6. (1) Das Umweltbundesamt ist die Umweltschutzfachstelle des Bundes. Als solche hat das Umweltbundesamt
@@ -94,8 +94,8 @@ language_status: "official"
 - 19. Mitwirkung an der Erfüllung der Berichtspflichten an die Europäische Kommission gemäß Richtlinien und Entscheidungen der EG und Vorbereitung bei der Erfüllung innerstaatlicher Berichtspflichten, insbesondere Erstellung der periodischen Umweltkontrollberichte gemäß § 3, Vorbereitung der Erfüllung der Berichtspflichten gemäß § 23 Abs. 1 Immissionsschutzgesetz-Luft (IG-L), BGBl. I Nr. 115/1997, Erstellung der Luftgüteberichte gemäß § 6 Abs. 2 Luftgüteberichtverordnung, BGBl. Nr. 678/1992, und der Tages-, Monats- und Jahresberichte gemäß Meßkonzept-Verordnung nach § 7 IG-L, Mitwirkung an der Erstellung der Ozonberichte gemäß § 12 Ozongesetz;
 - 20. Entwicklung und Führung von Inventuren, Bilanzen, Katastern und Umweltinformationssystemen zur Dokumentation des Zustandes und der Entwicklung der Umwelt, der Umweltbelastungen und ihrer Ursachen, Ableitung von Umwelt- und Nachhaltigkeitsindikatoren;
 - 21. Entwicklung und Führung von Metainformationssystemen über Umweltdaten, insbesondere Führung des Umweltdatenkataloges gemäß Umweltinformationsgesetz (UIG), BGBl. Nr. 495/1993, und Dokumentation karsthydrologischer Arbeiten;
-- 22. Erstellung von Analysen und Bestandsaufnahmen der Abfallwirtschaft im Zusammenhang mit der Vollziehung des Abfallwirtschaftsgesetzes (AWG), BGBl. Nr. 325/1990, insbesondere für den Bundesabfallwirtschaftsplan, Einrichtung und Führung abfallwirtschaftlicher Datenbanken, insbesondere des Abfalldatenverbundes gemäß AWG, des Verdachtsflächenkatasters und Altlastenatlasses gemäß Altlastensanierungsgesetz (ALSAG), BGBl. Nr. 299/1989, sowie Mitwirkung an den nationalen und internationalen Berichtspflichten in der Abfallwirtschaft;
-- 23. fachliche Bewertung und Mitwirkung an den Aufgaben zur Erfassung, Untersuchung und Sanierung von Verdachtsflächen und Altlasten gemäß ALSAG;
+- 22. Erstellung von Analysen und Bestandsaufnahmen der Abfallwirtschaft im Zusammenhang mit der Vollziehung des Abfallwirtschaftsgesetzes 2002 (AWG 2002), BGBl. I Nr. 102/2002, insbesondere für den Bundesabfallwirtschaftsplan, Einrichtung und Führung abfallwirtschaftlicher Datenbanken sowie Mitwirkung an den nationalen und internationalen Berichtspflichten in der Abfallwirtschaft;
+- 23. fachliche Bewertung und Mitwirkung an den Aufgaben zur Erfassung, Untersuchung und Beurteilung von Altablagerungen, Altstandorten und Altlasten gemäß Altlastensanierungsgesetz (ALSAG), einschließlich damit in Zusammenhang stehender Maßnahmen, sowie Einrichtung und Führung einer Datenbank gemäß § 18 ALSAG;
 - 24. Wahrnehmung der Aufgaben des Bundes hinsichtlich der Messung von Luftschadstoffen und deren Auswertung gemäß Smogalarmgesetz, BGBl. Nr. 38/1989, Ozongesetz, BGBl. Nr. 210/1992, und IG-L sowie deren Verordnungen, Führung des Emmissionsdatenverbundes gemäß § 5 Ozongesetz und § 6 IG-L, Erstellung der Statuserhebung gemäß § 8 IG-L, Mitwirkung an der Erstellung von Maßnahmenkatalogen gemäß § 10 IG-L, Erstellung der Emissionsbilanzen gemäß § 24 IG-L;
 - 25. Wahrnehmung der Aufgaben der zuständigen Stelle nach den Art. 8 und 9 der Verordnung (EWG) Nr. 1836/93 des Rates vom 29. Juni 1993 über die freiwillige Beteiligung gewerblicher Unternehmen an einem Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung gemäß §§ 15 und 17 des Umweltgutachter- und Standortverzeichnisgesetzes (UGStVG), BGBl. Nr. 622/1995, mit Ausnahme der Erlassung von Bescheiden in diesen Angelegenheiten;
 - 26. Mitwirkung an den Aufgaben der Anmeldebehörde im Sinne der §§ 5 bis 15 Chemikaliengesetz 1996 (ChemG 1996), BGBl. I Nr. 53/1997;
@@ -153,7 +153,7 @@ Richtlinie 90/220/EWG, Mitwirkung an fachlichen Angelegenheiten betreffend Arbei
 (6) Die Geschäftsführung hat jederzeit dem Nationalrat als Auskunftsperson zur Verfügung zu stehen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40257523","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 11","id":"NOR40261216","since":"2025-01-01","amended_by":"BGBl. I Nr. 30/2024"} -->
 
 **Finanzierung**
 § 11. (1) Die Finanzierung des Umweltbundesamtes erfolgt durch
@@ -164,7 +164,7 @@ Richtlinie 90/220/EWG, Mitwirkung an fachlichen Angelegenheiten betreffend Arbei
 - e) Einnahmen aus Tätigkeiten gemäß § 6 Abs. 1 lit. d.
 (2) Der Bund hat dem Umweltbundesamt für die Aufwendungen, die dem Umweltbundesamt im Zusammenhang mit der Erfüllung der in § 6 Abs. 1 lit. a bis c angeführten Aufgaben entstehen, eine Basiszuwendung in der Höhe von 25 Millionen Euro jährlich zu leisten. Für das Jahr 2002 beträgt jedoch die Basiszuwendung für die Monate Jänner bis Mai 6,7312 Millionen Euro, für die Monate Juni bis Dezember 8,9575 Millionen Euro.
 (3) Zusätzlich zu der Zuwendung gemäß Abs. 2 kann der Bund nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel die Erhöhung der Aufwendungen gemäß Abs. 2 unter der Voraussetzung vergüten, daß dies trotz wirtschaftlicher, sparsamer und zweckmäßiger Gebarung des Umweltbundesamtes und unter Bedachtnahme auf Rationalisierungsmaßnahmen erforderlich ist.
-(4) Sofern Aufwendungen, die dem Umweltbundesamt im Zusammenhang mit der Erfüllung der in § 6 Abs. 2 Z 23 angeführten Aufgaben im Rahmen des genehmigten jährlichen Arbeitsprogrammes entstehen, nicht durch die Basiszuwendung des Abs. 2 abgegolten sind, können solche zusätzlich erforderlichen Arbeiten aus Mitteln gemäß § 12 Abs. 2 ALSAG bedeckt werden.
+(4) Sofern Aufwendungen, die dem Umweltbundesamt im Zusammenhang mit der Erfüllung der in § 6 Abs. 2 Z 23 angeführten Aufgaben im Rahmen des genehmigten jährlichen Arbeitsprogrammes entstehen, nicht durch die Basiszuwendung des Abs. 2 abgegolten sind, können solche erforderlichen Arbeiten aus Mitteln gemäß § 12 Abs. 2 ALSAG bedeckt werden.
 (5) Die Zuwendungen gemäß dem Abs. 2 hat der Bund monatlich im voraus nach Maßgabe des nachgewiesenen Bedarfs dem Umweltbundesamt zu überweisen.
 
 ## § 12
