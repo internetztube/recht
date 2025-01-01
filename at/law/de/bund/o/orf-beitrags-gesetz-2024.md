@@ -39,11 +39,11 @@ language_status: "official"
 (6) Eine Beitragspflicht nach Abs. 1 besteht nicht für Insassen von Justizanstalten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40255570","since":"2024-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40271873","since":"2025-01-01","amended_by":"BGBl. I Nr. 59/2025"} -->
 
 **Beitragspflicht im betrieblichen Bereich**
-§ 4. (1) Jeder Unternehmer hat je Gemeinde, in der zumindest eine Betriebsstätte liegt, für die der Unternehmer nach dem KommStG 1993 im vorangegangenen Kalenderjahr Kommunalsteuer entrichten musste, den ORFBeitrag für jeden Kalendermonat nach Maßgabe der Staffelung nach Abs. 3 zu entrichten.
-(2) Bemessungsgrundlage für die Staffelung nach Abs. 3 ist die Summe der Arbeitslöhne im Sinne des § 5 KommStG 1993, die im vorangegangenen Kalenderjahr an Dienstnehmer im Sinne des § 2 KommStG 1993 der in der Gemeinde gelegenen Betriebsstätten gewährt worden sind.
+§ 4. (1) Jeder Unternehmer, der zumindest für eine Betriebsstätte nach dem KommStG 1993 im vorangegangenen Kalenderjahr Kommunalsteuer entrichten musste, hat den ORF-Beitrag für jeden Kalendermonat nach Maßgabe der Staffelung nach Abs. 3 zu entrichten.
+(2) Bemessungsgrundlage für die Staffelung nach Abs. 3 ist die Summe der Arbeitslöhne im Sinne des § 5 KommStG 1993, die im vorangegangenen Kalenderjahr an Dienstnehmer im Sinne des § 2 KommStG 1993 der Betriebsstätten gewährt worden sind.
 (3) Die Höhe des zu leistenden ORFBeitrags beträgt bei einer Bemessungsgrundlage
 - 1. bis 1,6 Millionen Euro einen ORFBeitrag;
 - 2. bis 3 Millionen Euro zwei ORFBeiträge;
@@ -66,19 +66,19 @@ language_status: "official"
 § 7. Die Höhe des ORFBeitrags wird nach dem in § 31 des ORFGesetzes (ORFG), BGBl. Nr. 379/1984, festgelegten Verfahren festgesetzt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40255575","since":"2024-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40271877","since":"2025-01-01","amended_by":"BGBl. I Nr. 59/2025"} -->
 
 **Beginn und Ende der Beitragspflicht**
 § 8. (1) Die Beitragspflicht im privaten Bereich beginnt am Ersten des Folgemonats, in dem der Hauptwohnsitz im Zentralen Melderegister angemeldet wurde und endet mit Ablauf des Monats, in dem der Hauptwohnsitz abgemeldet wurde.
-(2) Die Beitragspflicht im betrieblichen Bereich beginnt mit 1. Jänner des darauffolgenden Kalenderjahres, in dem in einer Gemeinde zum ersten Mal für eine Betriebsstätte Kommunalsteuer zu entrichten war, und endet mit Ablauf des darauffolgenden Jahres, in dem in einer Gemeinde zuletzt Kommunalsteuer zu entrichten war.
-(3) Für das Kalenderjahr der ersten Betriebsstättengründung je Gemeinde ist der ORFBeitrag rückwirkend für das gesamte Kalenderjahr zu entrichten und gemeinsam mit dem ORFBeitrag für das darauffolgende Jahr zu zahlen. Bemessungsgrundlage für die Höhe des ORFBeitrags für das Kalenderjahr der ersten Betriebsstättengründung je Gemeinde ist die Summe der Arbeitslöhne im Sinne des § 5 KommStG 1993, die in diesem Kalenderjahr an Dienstnehmer im Sinne des § 2 KommStG 1993 der in der Gemeinde gelegenen Betriebsstätten gewährt worden sind. Die Beitragspflicht besteht nicht, wenn für das Kalenderjahr der ersten Betriebsstättengründung je Gemeinde eine Befreiung nach § 8 Z 2 KommStG 1993 vorliegt.
-(4) Auf Anzeige des Beitragsschuldners endet die Beitragspflicht im betrieblichen Bereich abweichend von Abs. 2 mit Ablauf des Jahres, in dem in einer Gemeinde die letzte Betriebsstätte aufgegeben wurde. In der Anzeige sind ergänzend zu den in § 9 Abs. 2 lit. a) bis c) genannten Daten
-  - a) das Datum bekanntzugeben, zu dem die letzte Betriebsstätte in dieser Gemeinde aufgegeben wird bzw. wurde, sowie
-  - b) die Aufgabe der letzten Betriebsstätte in dieser Gemeinde nachzuweisen.
-Die Anzeige ist bis spätestens 15. April des darauffolgenden Kalenderjahres, in dem die letzte Betriebsstätte in einer Gemeinde aufgeben wurde, der Gesellschaft in der von dieser festgelegten Form zu übermitteln. Die Gesellschaft hat auf Antrag mit Bescheid über das vorzeitige Ende der Beitragspflicht zu entscheiden.
+(2) Die Beitragspflicht im betrieblichen Bereich beginnt mit 1. Jänner des darauffolgenden Kalenderjahres, in dem zum ersten Mal für eine Betriebsstätte Kommunalsteuer zu entrichten war, und endet mit Ablauf des darauffolgenden Jahres, in dem zuletzt Kommunalsteuer zu entrichten war.
+(3) Für das Kalenderjahr der ersten Betriebsstättengründung ist der ORF-Beitrag rückwirkend für das gesamte Kalenderjahr zu entrichten und gemeinsam mit dem ORF-Beitrag für das darauffolgende Jahr zu zahlen. Bemessungsgrundlage für die Höhe des ORF-Beitrags für das Kalenderjahr der ersten Betriebsstättengründung ist die Summe der Arbeitslöhne im Sinne des § 5 KommStG 1993, die in diesem Kalenderjahr an Dienstnehmer im Sinne des § 2 KommStG 1993 der Betriebsstätten gewährt worden sind. Die Beitragspflicht besteht nicht, wenn für das Kalenderjahr der ersten Betriebsstättengründung eine Befreiung nach § 8 Z 2 KommStG 1993 vorliegt.
+(4) Auf Anzeige des Beitragsschuldners endet die Beitragspflicht im betrieblichen Bereich abweichend von Abs. 2 mit Ablauf des Jahres, in dem die letzte Betriebsstätte aufgegeben wurde. In der Anzeige ist ergänzend zu den in § 9 Abs. 2 Z 2 genannten Daten
+- 1. das Datum bekanntzugeben, zu dem die letzte Betriebsstätte aufgegeben wird bzw. wurde, sowie
+- 2. die Aufgabe der letzten Betriebsstätte nachzuweisen.
+Die Anzeige ist bis spätestens 15. April des darauffolgenden Kalenderjahres, in dem die letzte Betriebsstätte aufgegeben wurde, der Gesellschaft in der von dieser festgelegten Form zu übermitteln. Die Gesellschaft hat auf Antrag mit Bescheid über das vorzeitige Ende der Beitragspflicht zu entscheiden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40255576","since":"2023-09-09"} -->
+<!-- {"label":"§ 9","id":"NOR40271878","since":"2025-01-01","amended_by":"BGBl. I Nr. 59/2025"} -->
 
 **Meldepflicht**
 § 9. (1) Der Beginn der Beitragspflicht (Anmeldung) und das Ende der Beitragspflicht (Abmeldung) sowie eine Änderung der persönlichen Daten nach Abs. 2 sind vom Beitragsschuldner dem mit der Einbringung der Beiträge betrauten Rechtsträger (§ 10 Abs. 1) in der von diesem festgelegten Form zu melden. Die Meldung durch einen Gesamtschuldner im Sinne des § 3 Abs. 2 befreit alle übrigen Beitragsschuldner von der Meldepflicht.
@@ -93,7 +93,7 @@ Die Anzeige ist bis spätestens 15. April des darauffolgenden Kalenderjahres, in
   - c) die Steuernummer.
 (3) Ist zumindest eine volljährige Person mit Hauptwohnsitz im Zentralen Melderegister an einer Adresse erfasst, an der eine Betriebsstätte eingerichtet ist, für welche die Beiträge im betrieblichen Bereich zu entrichten sind oder für welche eine Befreiung im betrieblichen Bereich besteht, so hat der Unternehmer ergänzend zu den Daten nach Abs. 2 Z 2 die Adresse dieser Betriebsstätte bzw. dieser Betriebsstätten der Gesellschaft zu melden.
 (4) Jene Adresse bzw. jene Adressen, an der bzw. an denen eine Körperschaft öffentlichen Rechts eine Einrichtung, die kein Betrieb gewerblicher Art gemäß § 3 Abs. 3 KommStG 1993 ist, betreibt, sind von der Körperschaft öffentlichen Rechts der Gesellschaft zu melden, sofern an dieser Adresse bzw. an diesen Adressen zumindest eine volljährige Person mit Hauptwohnsitz im Zentralen Melderegister erfasst ist.
-(5) Die An- und Abmeldung bzw. eine Änderung der persönlichen Daten nach Abs. 2 hat im privaten Bereich unverzüglich zu erfolgen. Im betrieblichen Bereich hat die An- und Abmeldung bzw. eine Änderung der Daten bis spätestens 15. April des jeweils darauffolgenden Kalenderjahres, in dem erstmals Kommunalsteuer zu entrichten war bzw. in dem die letzte Betriebsstätte in einer Gemeinde aufgegeben wurde, zu erfolgen. Meldungen nach Abs. 3 und 4 haben unverzüglich zu erfolgen.
+(5) Die An- und Abmeldung bzw. eine Änderung der persönlichen Daten nach Abs. 2 hat im privaten Bereich unverzüglich zu erfolgen. Im betrieblichen Bereich hat die An- und Abmeldung bzw. eine Änderung der Daten bis spätestens 15. April des jeweils darauffolgenden Kalenderjahres, in dem erstmals Kommunalsteuer zu entrichten war bzw. in dem die letzte Betriebsstätte aufgegeben wurde, zu erfolgen. Meldungen nach Abs. 3 und 4 haben unverzüglich zu erfolgen.
 (6) Die An- und Abmeldung nach Abs. 1 ist von dem mit der Einbringung betrauten Rechtsträger zu registrieren.
 
 ## § 10
