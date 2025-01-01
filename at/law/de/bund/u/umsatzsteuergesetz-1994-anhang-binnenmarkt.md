@@ -127,14 +127,14 @@ Ort des innergemeinschaftlichen Erwerbs
 (8) Der innergemeinschaftliche Erwerb wird in dem Gebiet des Mitgliedstaates bewirkt, in dem sich der Gegenstand am Ende der Beförderung oder Versendung befindet. Verwendet der Erwerber gegenüber dem Lieferer eine ihm von einem anderen Mitgliedstaat erteilte Umsatzsteuer-Identifikationsnummer, so gilt der Erwerb solange in dem Gebiet dieses Mitgliedstaates als bewirkt, bis der Erwerber nachweist, daß der Erwerb durch den im ersten Satz bezeichneten Mitgliedstaat besteuert worden ist. Im Falle des Nachweises gilt § 16 sinngemäß.
 
 ## Art. 3a
-<!-- {"label":"Art. 3a","id":"NOR40218726","since":"2021-07-01","amended_by":"BGBl. I Nr. 91/2019"} -->
+<!-- {"label":"Art. 3a","id":"NOR40263811","since":"2025-01-01","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 Sonstige Leistung
 Art. 3a. (1) Die Beförderung eines Gegenstandes, die in dem Gebiet eines Mitgliedstaates beginnt und in dem Gebiete eines anderen Mitgliedstaates endet (innergemeinschaftliche Beförderung eines Gegenstandes), für einen Nichtunternehmer im Sinne des § 3a Abs. 5 Z 3, wird an dem Ort ausgeführt, an dem die Beförderung des Gegenstandes beginnt.
 (2) Im Falle einer unfreien Versendung (§ 12 Abs. 2 Z 3) gilt die Beförderung als für das Unternehmen des Empfängers der Sendung ausgeführt, wenn diesem die Rechnung über die Beförderung erteilt wird.
 (3) Werden Restaurant- und Verpflegungsdienstleistungen an Bord eines Schiffes, in einem Luftfahrzeug oder in einer Eisenbahn während einer Beförderung innerhalb der Gemeinschaft erbracht, so gilt der Abgangsort des jeweiligen Personenbeförderungsmittels im Gemeinschaftsgebiet als Ort der sonstigen Leistung.
 (4) Als Beförderung innerhalb des Gemeinschaftsgebiets im Sinne des Abs. 3 gilt die Beförderung oder der Teil der Beförderung zwischen dem Abgangsort und dem Ankunftsort des Beförderungsmittels im Gemeinschaftsgebiet ohne Zwischenaufenthalt außerhalb des Gemeinschaftsgebiets. Abgangsort im Sinne des ersten Satzes ist der erste Ort innerhalb des Gemeinschaftsgebiets, an dem Reisende in das Beförderungsmittel einsteigen können. Ankunftsort im Sinne des ersten Satzes ist der letzte Ort innerhalb des Gemeinschaftsgebiets, an dem Reisende das Beförderungsmittel verlassen können. Hin- und Rückfahrt gelten als gesonderte Beförderungen.
-  - (5) 1. § 3a Abs. 13 ist nicht anzuwenden, wenn
+  - (5) 1. § 3a Abs. 13 lit. a ist nicht anzuwenden, wenn
     - a) der Unternehmer sein Unternehmen in einem Mitgliedstaat betreibt und außerhalb dieses Mitgliedstaates keine Betriebstätte hat,
     - b) die Leistung an einen Nichtunternehmer im Sinne des § 3a Abs. 5 Z 3 erbracht wird, der in einem anderen Mitgliedstaat seinen Wohnsitz, Sitz oder gewöhnlichen Aufenthalt hat, und
     - c) der Gesamtbetrag der Entgelte für diese Leistungen und die Lieferungen gemäß Art. 3 Abs. 5 den Betrag von 10 000 Euro im vorangegangen Kalenderjahr nicht und im laufenden Kalenderjahr noch nicht überstiegen hat.
@@ -149,7 +149,7 @@ Art. 4. (1) Bei dem innergemeinschaftlichen Erwerb sind Verbrauchsteuern, die vo
 (3) § 4 Abs. 9 gilt auch für den innergemeinschaftlichen Erwerb.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40219098","since":"2021-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"Art. 6","id":"NOR40263812","since":"2025-01-01","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 **Steuerbefreiungen**
 Art. 6. (1) Steuerfrei sind die innergemeinschaftlichen Lieferungen (Art. 7). Dies gilt nicht, wenn der Unternehmer wusste oder wissen musste, dass die betreffende Lieferung im Zusammenhang mit Umsatzsteuerhinterziehungen oder sonstigen, die Umsatzsteuer betreffenden Finanzvergehen steht.
@@ -157,7 +157,7 @@ Art. 6. (1) Steuerfrei sind die innergemeinschaftlichen Lieferungen (Art. 7). Di
 - 1. der in § 6 Abs. 1 Z 8 lit. f bis j, in Abs. 1 Z 20 und der in Abs. 1 Z 21 angeführten Gegenstände;
 - 2. der in § 6 Abs. 1 Z 4, Z 8 lit. b und d, in § 9 Abs. 1 Z 1, 2 und 3 sowie in § 9 Abs. 2 Z 1, 2 und 3 angeführten Gegenstände unter den in diesen Bestimmungen genannten Voraussetzungen;
 - 3. der Gegenstände, deren Einfuhr (§ 1 Abs. 1 Z 3) nach den für die Einfuhrumsatzsteuer geltenden Vorschriften steuerfrei wäre,
-- 4. der Gegenstände, die zur Ausführung von steuerfreien Umsätzen verwendet werden, für die der Ausschluß vom Vorsteuerabzug nach § 12 Abs. 3 nicht eintritt.
+- 4. der Gegenstände, die zur Ausführung von steuerfreien Umsätzen verwendet werden, für die der Ausschluß vom Vorsteuerabzug nach § 12 Abs. 3 oder Art. 12 Abs. 5 nicht eintritt.
 (3) Steuerfrei ist die Einfuhr der Gegenstände, die vom Anmelder im Anschluß an die Einfuhr unmittelbar zur Ausführung von innergemeinschaftlichen Lieferungen (Art. 7) verwendet werden; der Anmelder hat das Vorliegen der Voraussetzungen des Art. 7 buchmäßig nachzuweisen. Die Befreiung ist nur anzuwenden, wenn derjenige, für dessen Unternehmen der Gegenstand eingeführt worden ist, die anschließende innergemeinschaftliche Lieferung tätigt.
 Weiters ist Voraussetzung für die Anwendung der Steuerbefreiung, dass der Schuldner der Einfuhrumsatzsteuer zum Zeitpunkt der Einfuhr dem Zollamt Österreich die unter lit. a und b genannten Angaben zukommen lässt und den unter lit. c genannten Nachweis erbringt:
   - a) seine im Inland erteilte Umsatzsteuer-Identifikationsnummer oder die Umsatzsteuer-Identifikationsnummer seines Steuervertreters;
@@ -165,6 +165,35 @@ Weiters ist Voraussetzung für die Anwendung der Steuerbefreiung, dass der Schul
   - c) den Nachweis, aus dem hervorgeht, dass die eingeführten Gegenstände dazu bestimmt sind, vom Inland in einen anderen Mitgliedstaat befördert oder versendet zu werden.
 (4) Steuerfrei ist die Lieferung an den Unternehmer, der gemäß § 3 Abs. 3a Z 2 behandelt wird, als ob er die Gegenstände selbst erhalten und geliefert hätte.
 (5) § 6 Abs. 1 Z 27 gilt nicht für die innergemeinschaftliche Lieferung neuer Fahrzeuge.
+
+## Art. 6a
+<!-- {"label":"Art. 6a","id":"NOR40263815","since":"2025-01-01","amended_by":"BGBl. I Nr. 113/2024"} -->
+
+**Verfahren zur Sonderregelung für EUKleinunternehmer**
+**Voraussetzungen**
+Art. 6a. (1) Unternehmer, die im Inland ihr Unternehmen betreiben, können nach Einreichung einer Vorabmitteilung über das für diese Zwecke beim Bundesministerium für Finanzen eingerichtete Portal für das nachstehende Verfahren identifiziert werden, wenn der unionsweite Jahresumsatz des Unternehmers 100 000 Euro im vorangegangenen Kalenderjahr nicht und im laufenden Jahr noch nicht übersteigt und zumindest ein Mitgliedstaat die Anwendung einer Befreiung gemäß Art. 284 Abs. 2 der Richtlinie 2006/112/EG bestätigt.
+**Vorabmitteilung**
+(2) Die Vorabmitteilung hat folgende Angaben zu enthalten:
+- 1. Name, Tätigkeit, Rechtsform, EMail-Adresse und Anschrift des Unternehmers;
+- 2. Umsatzsteuer-Identifikationsnummern anderer Mitgliedstaaten sowie Identifikationsnummern zur aktuellen oder früheren Inanspruchnahme einer Sonderregelung im Sinne des § 25a, § 25b und Art. 25a bzw. eines Verfahrens im Sinne des Art. 6a;
+- 3. Mitgliedstaat oder Mitgliedstaaten, in dem bzw. in denen der Unternehmer die Steuerbefreiung in Anspruch zu nehmen beabsichtigt;
+- 4. den Jahresumsatz, der in jedem Mitgliedstaat im laufenden Kalenderjahr vor Einreichung der Vorabmitteilung bewirkt wurde;
+- 5. den Jahresumsatz, der in jedem Mitgliedstaat im vorangegangenen Kalenderjahr bewirkt wurde;
+- 6. den Jahresumsatz, der in einem Mitgliedstaat in dem Kalenderjahr vor dem vorangegangenen Kalenderjahr bewirkt wurde, wenn dies nach dem Recht dieses Mitgliedstaates Voraussetzung für die Anwendung der Befreiung ist.
+**Beginn der Inanspruchnahme**
+(3) Liegen die Voraussetzungen nach Abs. 1 vor, ist dem Unternehmer binnen 35 Werktagen ab Eingang der Vorabmitteilung eine Kleinunternehmer-Identifikationsnummer zu erteilen, sofern zur Verhinderung von Steuerhinterziehung oder Steuervermeidung kein längerer Zeitraum notwendig ist.
+**Berichtspflichten**
+(4) Der Unternehmer hat Änderungen der Angaben gemäß Abs. 2 über das für diese Zwecke beim Bundesministerium für Finanzen eingerichtete Portal zu melden. Darunter fallen auch Änderungen hinsichtlich des Mitgliedstaates, in dem der Unternehmer beabsichtigt, eine Steuerbefreiung in Anspruch zu nehmen oder nicht mehr in Anspruch zu nehmen.
+**Meldung**
+(5) Der Unternehmer hat über das für diese Zwecke beim Bundesministerium für Finanzen eingerichtete Portal für jedes Kalendervierteljahr den Umsatz zu melden, der in den einzelnen Mitgliedstaaten bewirkt wurde. Die Meldung hat binnen eines Monats ab Ende des Kalendervierteljahres zu erfolgen. Wird der Schwellenwert in Abs. 1 überschritten, ist der Unternehmer verpflichtet binnen 15 Werktagen das Überschreiten sowie den Betrag der Lieferungen und sonstigen Leistungen, die seit Beginn des laufenden Kalendervierteljahres bis zum Zeitpunkt des Überschreitens des Schwellenwertes bewirkt wurden, zu melden.
+**Beendigung und Ausschluss**
+(6) Der Unternehmer ist in folgenden Fällen vom Verfahren auszuschließen:
+- 1. Der Unternehmer hat mitgeteilt, dass er das Verfahren nicht länger in Anspruch nehmen möchte.
+- 2. Die Voraussetzungen des Abs. 1 liegen nicht mehr vor.
+- 3. Der Unternehmer hat seine Tätigkeit eingestellt.
+Im Falle der Z 1 ist die Beendigung ab dem ersten Tag des nächsten Kalendervierteljahres nach Eingang der Informationen des Unternehmers oder, wenn diese Informationen im letzten Monat eines Kalendervierteljahres eingehen, am ersten Tag des zweiten Monats des nächsten Kalendervierteljahres wirksam. Im Falle der Z 2 wird der Ausschluss ab dem Zeitpunkt wirksam, an dem die Voraussetzungen des Abs. 1 nicht mehr vorliegen bzw. im Falle der Z 3 ab dem Zeitpunkt, ab dem die Tätigkeit eingestellt wurde.
+**Festsetzung inländischer Umsätze**
+(7) Unterlässt ein Unternehmer, der zu einem Verfahren im Sinne dieses Artikels in einem anderen Mitgliedstaat registriert ist, die Einreichung der quartalsweisen Meldung pflichtwidrig oder erweist sich diese als unvollständig oder unrichtig, so hat das Finanzamt die Steuer festzusetzen, soweit es sich um im Inland ausgeführte Umsätze handelt.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40219087","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
@@ -200,7 +229,7 @@ In Fällen der Z 1 und 2 ist die Rechnung bis spätestens am fünfzehnten Tag de
 (5) § 11 Abs. 6 gilt nicht für Rechnungen über innergemeinschaftliche Lieferungen, Rechnungen gemäß Abs. 1 Z 4 und für Rechnungen gemäß Art. 25 Abs. 4.
 
 ## Art. 12
-<!-- {"label":"Art. 12","id":"NOR40218729","since":"2021-07-01","amended_by":"BGBl. I Nr. 91/2019"} -->
+<!-- {"label":"Art. 12","id":"NOR40263813","since":"2025-01-01","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 **Vorsteuerabzug**
 Art. 12. (1) Der Unternehmer kann neben den in § 12 Abs. 1 Z 1 und 2 genannten Vorsteuerbeträgen folgende Beträge abziehen:
@@ -213,6 +242,7 @@ Art. 12. (1) Der Unternehmer kann neben den in § 12 Abs. 1 Z 1 und 2 genannten 
 - 2. Die Steuer kann nur bis zu dem Betrag abgezogen werden, der für die Lieferung des neuen Fahrzeugs geschuldet würde, wenn die Lieferung nicht steuerfrei wäre.
 - 3. Die Steuer kann erst in dem Zeitpunkt abgezogen werden, in dem der Fahrzeuglieferer die innergemeinschaftliche Lieferung des neuen Fahrzeugs ausführt.
 (4) § 12 Abs. 2 Z 2 gilt nicht für den innergemeinschaftlichen Erwerb.
+(5) Vom Vorsteuerabzug ist die Steuer für Lieferungen und sonstige Leistungen sowie für die Einfuhr von Gegenständen ausgeschlossen, soweit sie mit Umsätzen im Zusammenhang steht, die in einem anderen Mitgliedstaat ausgeführt werden und die nach dem Recht dieses Mitgliedstaates aufgrund einer Sonderregelung für Kleinunternehmer steuerfrei sind. Weiters ist der Vorsteuerabzug ausgeschlossen, wenn der Unternehmer die Steuerbefreiung gemäß § 6 Abs. 1 Z 27 in Anspruch nimmt.
 
 ## Art. 18
 <!-- {"label":"Art. 18","id":"NOR40263814","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
