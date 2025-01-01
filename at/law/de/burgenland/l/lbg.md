@@ -23,14 +23,14 @@ language_status: "official"
 (3) Die die Mitglieder des Burgenländischen Landtages betreffenden Bestimmungen dieses Gesetzes gelten auch für einen Vertreter eines in Karenzurlaub befindlichen Mitgliedes des Burgenländischen Landtages (Artikel 22 Abs. 5 L-VG, § 17 Abs. 4 bis 6 Geschäftsordnung des Burgenländischen Landtages).
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40026621","since":"2024-01-01","amended_by":"LGBl. Nr. 34/2024"} -->
+<!-- {"label":"§ 2","id":"LBG40028140","since":"2025-01-01","amended_by":"LGBl. Nr. 35/2025"} -->
 
 **2. Abschnitt**
 **Bezüge und Sonderzahlungen**
 **§ 2**
 **Ausgangsbeträge**
 (1) Der Ausgangsbetrag für die Bezüge der Organe ist der monatliche Bezug eines Mitgliedes des Nationalrates und beträgt 9 872,57 Euro.
-(2) Der Ausgangsbetrag für den Benützungsbeitrag gemäß § 8 Abs. 2 sowie die Vergütung für Aufwendungen gemäß § 9 Abs. 1 und 2 beträgt 10 830,21 Euro.
+(2) Der Ausgangsbetrag für den Benützungsbeitrag gemäß § 8 Abs. 2 sowie die Vergütung für Aufwendungen gemäß § 9 Abs. 1 und 2 beträgt 11 328,40 Euro.
 (3) Die Anpassung des Ausgangsbetrages richtet sich nach § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
 
 ## § 3
@@ -232,19 +232,19 @@ Die Organe dürfen auf Geldleistungen nach diesem Gesetz nicht verzichten.
 Auf das Verfahren nach diesem Gesetz ist das Allgemeine Verwaltungsverfahrensgesetz 1991 anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40026625","since":"2024-01-01","amended_by":"LGBl. Nr. 34/2024"} -->
+<!-- {"label":"§ 17","id":"LBG40028141","since":"2025-01-01","amended_by":"LGBl. Nr. 35/2025"} -->
 
 **§ 17**
 **Verweisungen auf andere Gesetze**
 Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nachstehend angeführten Fassung und mit dem nachstehend angeführten Titel anzuwenden:
-- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2024,
-- 2. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2023,
+- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2024,
+- 2. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024,
 - 3. Bundesverfassungsgesetz über die Begrenzung von Bezügen öffentlicher Funktionäre (BezBegrBVG), BGBl. I Nr. 64/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 166/2017,
-- 4. Gewerbliches Sozialversicherungsgesetz - GSVG, BGBl. Nr. 560/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023,
+- 4. Gewerbliches Sozialversicherungsgesetz - GSVG, BGBl. Nr. 560/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2024,
 - 5. Unvereinbarkeits- und Transparenz-Gesetz (Unv-Transparenz-G), BGBl. Nr. 330/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2021.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40026626","since":"2024-01-01","amended_by":"LGBl. Nr. 34/2024"} -->
+<!-- {"label":"§ 18","id":"LBG40028142","since":"2025-01-01","amended_by":"LGBl. Nr. 35/2025"} -->
 
 **§ 18**
 **Inkrafttreten**
@@ -265,6 +265,8 @@ Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nach
 (13) § 2 Abs. 1, § 3 Abs. 1, § 8 Abs. 2 und § 9 Abs. 1 und 2 in der Fassung des Gesetzes LGBl. Nr. 17/2023 treten mit 1. Jänner 2023 in Kraft.
 (14) Die in § 2 Abs. 3 vorgesehene Anpassung des Ausgangsbetrages gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre entfällt bis 31. Dezember 2024.
 (15) Die Überschrift zu § 2, § 2 Abs. 2 und 3, § 3 Abs. 1, § 8 Abs. 2, § 9 Abs. 1 und 2 und § 17 in der Fassung des Gesetzes LGBl. Nr. 34/2024 treten mit 1. Jänner 2024 in Kraft.
+(16) Die in § 2 Abs. 3 vorgesehene Anpassung des Ausgangsbetrages gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre entfällt bis 31. Dezember 2025.
+(17) § 2 Abs. 2 und § 17 in der Fassung des Gesetzes LGBl. Nr. 35/2025 treten mit 1. Jänner 2025 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"LBG40015016","since":"2013-11-30","amended_by":"LGBl. Nr. 66/2013"} -->

@@ -1397,7 +1397,7 @@ erwächst.
 Bei Unterbrechung des Urlaubes durch eine Dienstreise oder durch Rückberufung an den Dienstort hat die oder der Bedienstete Anspruch auf Ersatz des Mehraufwandes nach den Bestimmungen des § 67 LBBG 2001.
 
 ## § 99
-<!-- {"label":"§ 99","id":"LBG40025114","since":"2022-01-01","amended_by":"LGBl. Nr. 80/2022"} -->
+<!-- {"label":"§ 99","id":"LBG40028100","since":"2025-01-01","amended_by":"LGBl. Nr. 35/2025"} -->
 
 **§ 99**
 **Fahrtkostenzuschuss**
@@ -1405,7 +1405,7 @@ Bei Unterbrechung des Urlaubes durch eine Dienstreise oder durch Rückberufung a
 - 1. die kürzeste einfache Wegstrecke zwischen der Dienststelle und der nächstgelegenen Wohnung mindestens elf Kilometer beträgt und
 - 2. sie oder er diese Wegstrecke an den Arbeitstagen regelmäßig zurücklegt.
 Wird die oder der Bedienstete an mehreren Dienststellen dauernd verwendet, so gilt als Dienststelle im Sinne der Z 1 jene Dienststelle, an der die oder der Bedienstete überwiegend verwendet wird.
-(2) Der Fahrtkostenzuschuss beträgt für jeden vollen Kalendermonat 1,45 Euro (Wert 2022) pro Kilometer der kürzesten einfachen Wegstrecke nach Abs. 1 Z 1 und darf jenen Betrag nicht übersteigen, der für eine Wegstrecke nach Abs. 1 Z 1 von 80 km gebührt.
+(2) Der Fahrtkostenzuschuss beträgt für jeden vollen Kalendermonat 1,50 Euro (Wert 2025) pro Kilometer der kürzesten einfachen Wegstrecke nach Abs. 1 Z 1 und darf jenen Betrag nicht übersteigen, der für eine Wegstrecke nach Abs. 1 Z 1 von 80 km gebührt.
 (3) Für die Ermittlung der Kilometerzahl ist die Wegstrecke im Sinne des Abs. 1 Z 1 - mit Ausnahme einer Wegstrecke von weniger als elf Kilometern - auf volle Kilometer kaufmännisch zu runden.
 (4) Der Betrag nach Abs. 2 ändert sich um den Prozentsatz, um den sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 ändert. Der geänderte Betrag ist nötigenfalls auf ganze Cent kaufmännisch zu runden.
 (5) Auf das Ruhen des Fahrtkostenzuschusses ist § 91 Abs. 6 sinngemäß anzuwenden. Der Fahrtkostenzuschuss ruht weiters während eines Zeitraums, für den die oder der Bedienstete Anspruch auf Zuteilungsgebühr oder Trennungsgebühr hat oder in dem die Bezüge entfallen.
@@ -1870,7 +1870,7 @@ In die im § 124 Abs. 3 und im § 131 angeführte Gesamtverwendungsdauer sind bi
 (4) Die Erteilung von Privatunterricht an Schülerinnen oder Schüler oder an Studierende des Joseph Haydn-Konservatoriums stellt eine unzulässige Nebenbeschäftigung im Sinne des § 22 Abs. 4 dar.
 
 ## § 127
-<!-- {"label":"§ 127","id":"LBG40025600","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+<!-- {"label":"§ 127","id":"LBG40028101","since":"2025-01-01","amended_by":"LGBl. Nr. 35/2025"} -->
 
 **§ 127**
 **Besondere Vergütung für zeitliche Mehrdienstleistungen**
@@ -1889,7 +1889,7 @@ In die im § 124 Abs. 3 und im § 131 angeführte Gesamtverwendungsdauer sind bi
 abwesend ist, zur Gänze unterbleibt.
 (5) Die Vergütung gemäß Abs. 2 ist abweichend von Abs. 4 Z 1 am Allerseelentag, am Festtag des Landespatrons und am Dienstag nach Pfingsten sowie in Ferialzeiten einzustellen, die mindestens eine Woche dauern.
 (6) In Fällen der Abs. 4 und 5 ist pro Tag ein Fünftel der Vergütung gemäß Abs. 2 einzustellen. Unterbleibt der Unterricht während einer gesamten Woche, ist die Vergütung gemäß Abs. 2 (mit Ausnahme des Abs. 4 Z 4) zur Gänze einzustellen.
-(7) Einer Vertragslehrerin oder einem Vertragslehrer, die oder der außerhalb ihrer oder seiner laut Diensteinteilung zu haltenden Unterrichtsstunden zur Vertretung einer vorübergehend an der Erfüllung ihrer lehramtlichen Pflichten gehinderten Vertragslehrerin oder eines solchen Vertragslehrers herangezogen wird, gebührt für jede Vertretungsstunde eine Vergütung. Diese Vergütung beträgt 40,50 Euro (Wert 2022). Dieser Betrag erhöht sich im selben Prozentsatz wie sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 erhöht.
+(7) Einer Vertragslehrerin oder einem Vertragslehrer, die oder der außerhalb ihrer oder seiner laut Diensteinteilung zu haltenden Unterrichtsstunden zur Vertretung einer vorübergehend an der Erfüllung ihrer lehramtlichen Pflichten gehinderten Vertragslehrerin oder eines solchen Vertragslehrers herangezogen wird, gebührt für jede Vertretungsstunde eine Vergütung. Diese Vergütung beträgt 41,90 Euro (Wert 2025). Dieser Betrag erhöht sich im selben Prozentsatz wie sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 erhöht.
 (8) Auf eine Vertragslehrerin oder einen Vertragslehrer, deren oder dessen Lehrverpflichtung nach § 122 in Verbindung mit §§ 48 bis 53 herabgesetzt worden ist oder die oder der eine Teilzeitbeschäftigung nach dem Bgld. MVKG in Anspruch nimmt, sind die Abs. 1 bis 7 mit der Abweichung anzuwenden, dass die herabgesetzte Lehrverpflichtung der Vertragslehrerin oder des Vertragslehrers als wöchentliche Lehrverpflichtung im Sinne des Abs. 1 gilt.
 (9) Teilbeschäftigte Vertragslehrerinnen und Vertragslehrer können, wenn der Unterricht sonst nicht sichergestellt ist, in einem ihre vertraglich bestimmte Lehrverpflichtung überschreitenden Ausmaß zur Vertretung einer oder eines vorübergehend an der Erfüllung ihrer oder seiner lehramtlichen Pflichten gehinderten Lehrerin oder Lehrers herangezogen werden.
 
@@ -1973,7 +1973,7 @@ wenn und insoweit dies der Dienstgeber schriftlich genehmigt.
 Auf Bedienstete gemäß § 132 sind anstelle von § 37 (Begriffsbestimmungen), § 38 (Dienstplan), § 39 (Höchstgrenze der Arbeitszeit), § 40 (Ruhepausen), § 41 (Tägliche Ruhezeiten), § 42 (Wochenruhezeit), § 43 (Nachtarbeit), § 44 (Ausnahmen von Arbeitszeitbeschränkungen) und § 46 (Zeitliche Mehrdienstleistungen) die Bestimmungen des Krankenanstalten-Arbeitszeitgesetzes (KA-AZG) anzuwenden.
 
 ## § 135
-<!-- {"label":"§ 135","id":"LBG40025469","since":"2023-01-01","amended_by":"LGBl. Nr. 18/2023"} -->
+<!-- {"label":"§ 135","id":"LBG40028102","since":"2025-01-01","amended_by":"LGBl. Nr. 35/2025"} -->
 
 **§ 135**
 **Zeitliche Mehrdienstleistungen, Sonn- und Feiertagszulage, Nachtdienstpauschale**
@@ -1981,45 +1981,45 @@ Auf Bedienstete gemäß § 132 sind anstelle von § 37 (Begriffsbestimmungen), �
 (2) Die Abgeltung der im Kalenderquartal gemäß Abs. 1 angefallenen zeitlichen Mehrdienstleistungen erfolgt nach § 92 Abs. 2 bis 4. Bei Bediensteten der Berufsfamilie „Ärztinnen bzw. Ärzte“ mit Ausnahme der Bediensteten der Modellfunktionen „Erste Führungsebene Ärztinnen bzw. Ärzte“ und „Ärztliche Leitung“ gelten folgende pauschale Grundvergütungen (§ 92 Abs. 2) für die Berechnung der Überstundenvergütungen:
 | in der Gehaltsstufe | Grundvergütung der Modellstellen | Grundvergütung der Modellstellen | Grundvergütung der Modellstellen |
 | Fachärztin/Facharzt, Oberärztin/Oberarzt mit Spezialgebiet, Erste/r Oberärztin/Oberarzt | Allgemeinmediziner/in | Ärztin/Arzt in Ausbildung zur/zum Fachärztin/Facharzt bzw. Allgemeinmediziner/in |
-| Euro (Werte 2022) | Euro (Werte 2022) | Euro (Werte 2022) |
-| 1 | 29,30 | 28,20 | 22,00 |
-| 2 | 30,30 | 29,30 | 22,00 |
-| 3 | 31,30 | 30,30 | 22,00 |
-| 4 | 32,40 | 31,30 | 22,00 |
-| 5 | 33,50 | 32,40 | 22,00 |
-| 6 | 34,50 | 33,50 | 22,00 |
-| 7 | 35,60 | 34,50 | - |
-| 8 | 36,60 | 35,60 | - |
-| 9 | 37,60 | 36,60 | - |
-| 10 | 38,70 | 37,60 | - |
-| 11 | 39,80 | 38,70 | - |
-Bei Ärztinnen und Ärzten in Basisausbildung beträgt die Grundvergütung 20,90 Euro (Wert 2022). Die Grundvergütungen erhöhen sich im selben Prozentsatz wie sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 erhöht.
+| Euro (Werte 2025) | Euro (Werte 2025) | Euro (Werte 2025) |
+| 1 | 30,30 | 29,20 | 22,80 |
+| 2 | 31,40 | 30,30 | 22,80 |
+| 3 | 32,40 | 31,40 | 22,80 |
+| 4 | 33,50 | 32,40 | 22,80 |
+| 5 | 34,70 | 33,50 | 22,80 |
+| 6 | 35,70 | 34,70 | 22,80 |
+| 7 | 36,80 | 35,70 | - |
+| 8 | 37,90 | 36,80 | - |
+| 9 | 38,90 | 37,90 | - |
+| 10 | 40,10 | 38,90 | - |
+| 11 | 41,20 | 40,10 | - |
+Bei Ärztinnen und Ärzten in Basisausbildung beträgt die Grundvergütung 21,60 Euro (Wert 2025). Die Grundvergütungen erhöhen sich im selben Prozentsatz wie sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 erhöht.
 (3) In einer Betriebsvereinbarung kann anstelle des Kalenderquartals für Bedienstetengruppen, für die kein Wechsel- oder Schichtdienstplan gilt, ein kürzerer Abrechnungszeitraum festgelegt werden.
 (4) Zeitliche Mehrleistungen, die im Zusammenhang mit der Teilnahme an Teambesprechungen, Supervisionen oder Fortbildungsveranstaltungen anfallen, sind stets in Freizeit 1 : 1 auszugleichen.
 (5) Bedienstete der Modellfunktionen „Erste Führungsebene Ärztinnen bzw. Ärzte“ und „Ärztliche Leitung“ erhalten folgende pauschale Abgeltungen für zeitliche Mehrdienstleistungen pro Dienst:
 | Zeitliche Mehrdienstleistungen | Fachschwerpunktleiterinnen bzw. Fachschwerpunktleiter | Abteilungsleiterinnen bzw. Abteilungsleiter |
-| Euro (Werte 2022) | Euro (Werte 2022) |
-| Für den durchgehenden Dienst von Montag bis Freitag jeweils von 22:00 bis 6:00 Uhr des folgendes Tages | 530,50 | 616,80 |
-| Für den durchgehenden Dienst an Samstagen von 15:00 Uhr bis Sonntag 6:00 Uhr | 851,10 | 986,70 |
-| Für den durchgehenden 24-stündigen Dienst an Sonn- und Feiertagen | 1.060,60 | 1.233,50 |
+| Euro (Werte 2025) | Euro (Werte 2025) |
+| Für den durchgehenden Dienst von Montag bis Freitag jeweils von 22:00 bis 6:00 Uhr des folgenden Tages | 549,10 | 638,40 |
+| Für den durchgehenden Dienst an Samstagen von 15:00 Uhr bis Sonntag 6:00 Uhr | 880,90 | 1.021,20 |
+| Für den durchgehenden 24-stündigen Dienst an Sonn- und Feiertagen | 1.097,70 | 1.276,70 |
 Die Pauschalbeträge erhöhen sich im selben Prozentsatz wie sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 erhöht.
 (6) Für Bedienstete gemäß § 132, die zu Sonn- und Feiertagsdiensten unter Gewährung einer entsprechenden Ersatzruhezeit eingeteilt werden, gilt der Dienst an einem Sonn- oder Feiertag als Werktagsdienst. Wird die oder der Bedienstete außerplanmäßig zur Dienstleistung herangezogen, so gilt dieser Dienst als jener gemäß § 93 Abs. 1. Den Werktagsdienst leistenden Bediensteten gebührt für jede Stunde einer solchen Dienstleistung folgende Sonn- und Feiertagszulage:
-| Bedienstetengruppe | Stundensatz Euro (Werte 2022) |
-| Bedienstete der Berufsfamilie „Ärztinnen bzw. Ärzte“ mit Ausnahme der Fachschwerpunktleiterinnen bzw. Fachschwerpunktleiter und Abteilungsleiterinnen bzw. Abteilungsleiter | 7,80 |
-| Sonstige Bedienstete gemäß § 132 Abs. 1 mit Ausnahme der Fachschwerpunktleiterinnen bzw. Fachschwerpunktleiter und Abteilungsleiterinnen bzw. Abteilungsleiter | 4,20 |
+| Bedienstetengruppe | Stundensatz Euro (Werte 2025) |
+| Bedienstete der Berufsfamilie „Ärztinnen bzw. Ärzte“ mit Ausnahme der Fachschwerpunktleiterinnen bzw. Fachschwerpunktleiter und Abteilungsleiterinnen bzw. Abteilungsleiter | 8,10 |
+| Sonstige Bedienstete gemäß § 132 Abs. 1 mit Ausnahme der Fachschwerpunktleiterinnen bzw. Fachschwerpunktleiter und Abteilungsleiterinnen bzw. Abteilungsleiter | 4,30 |
 Die Stundensätze erhöhen sich im selben Prozentsatz wie sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 erhöht.
-(7) Bediensteten gemäß § 132 Abs. 1 gebührt, mit Ausnahme der Bediensteten der Berufsfamilie „Ärztinnen bzw. Ärzte“, die zwischen 22:00 und 6:00 Uhr durchgehend mindestens 6 Stunden Dienst versehen, eine Nachtdienstpauschale in der Höhe von 61,40 Euro (Wert 2022) für jeden derartigen Dienst. Das Pauschale erhöht sich im selben Prozentsatz wie sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 erhöht.
+(7) Bediensteten gemäß § 132 Abs. 1 gebührt, mit Ausnahme der Bediensteten der Berufsfamilie „Ärztinnen bzw. Ärzte“, die zwischen 22:00 und 6:00 Uhr durchgehend mindestens 6 Stunden Dienst versehen, eine Nachtdienstpauschale in der Höhe von 63,50 Euro (Wert 2025) für jeden derartigen Dienst. Das Pauschale erhöht sich im selben Prozentsatz wie sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 erhöht.
 (8) Bediensteten, die einer Verlängerung der durchschnittlichen Wochenarbeitszeit im Rahmen des § 4 Abs. 4b und § 8 Abs. 1 letzter Satz KA-AZG, BGBl. I Nr. 8/1997 idF BGBl. I Nr. 15/2022 im jeweiligen Durchrechnungszeitraum fristgerecht zugestimmt haben und am Ende des definierten Durchrechnungszeitraums mehr als durchschnittlich 48 Stunden gearbeitet haben, gebührt ab der 49. bis zur 55. Stunde je Kalenderwoche in der festgelegten Wochenarbeitszeitbetrachtung ein Zuschlag in der Höhe von 44,- Euro pro Stunde.
 
 ## § 136
-<!-- {"label":"§ 136","id":"LBG40025119","since":"2022-01-01","amended_by":"LGBl. Nr. 80/2022"} -->
+<!-- {"label":"§ 136","id":"LBG40028103","since":"2025-01-01","amended_by":"LGBl. Nr. 35/2025"} -->
 
 **§ 136**
 **Erschwernisvergütung für bestimmte Tätigkeiten der Gesundheitsberufe**
 (1) Im Gehaltsschema B2 sind die Arbeitsplätze der Berufsfamilien „Pflege“, „Medizinisch-Technischer Dienst/Hebammen“ und „Ärztinnen bzw. Ärzte“ mit folgenden besonderen Erschwernissen verbunden:
 - 1. Umwelteinflüsse wie beispielsweise Umgebungseinflüsse (Geruch, Schmutz, Körperflüssigkeiten, chemische Einflüsse, radioaktive Strahlung, Ansteckungsgefahr, Infektionsgefahr) und/oder
 - 2. körperliche Beanspruchung wie beispielsweise Hand- und Armarbeit im Sitzen, Stehen oder Gehen, Einsatz des ganzen Körpers.
-(2) Den mit einem Arbeitsplatz gemäß Abs. 1 betrauten Bediensteten gebührt zur Abgeltung der mit der Tätigkeit verbundenen besonderen Erschwernisse eine Erschwernisvergütung von monatlich 156,90 Euro (Wert 2022) auf Basis eines Vollzeitbeschäftigungsverhältnisses, die sich im selben Prozentsatz wie der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 erhöht. Dieser Betrag ist im Hinblick auf § 79 im Gehalt der Gehaltsbänder der Berufsfamilien gemäß Abs. 1 enthalten.
+(2) Den mit einem Arbeitsplatz gemäß Abs. 1 betrauten Bediensteten gebührt zur Abgeltung der mit der Tätigkeit verbundenen besonderen Erschwernisse eine Erschwernisvergütung von monatlich 162,40 Euro (Wert 2025) auf Basis eines Vollzeitbeschäftigungsverhältnisses, die sich im selben Prozentsatz wie der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 erhöht. Dieser Betrag ist im Hinblick auf § 79 im Gehalt der Gehaltsbänder der Berufsfamilien gemäß Abs. 1 enthalten.
 (3) Bei Vorliegen der Voraussetzungen des § 68 Abs. 5 des Einkommensteuergesetzes 1988 erfolgt die steuerliche Behandlung der Vergütung gemäß Abs. 2 dementsprechend.
 
 ## § 136a
@@ -2232,7 +2232,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 18. Richtlinie 2022/2041/EU über angemessene Mindestlöhne in der Europäischen Union, ABl. Nr. L 275 vom 25.10.2022 S. 33.
 
 ## § 144
-<!-- {"label":"§ 144","id":"LBG40027480","since":"2024-12-20","amended_by":"LGBl. Nr. 104/2024"} -->
+<!-- {"label":"§ 144","id":"LBG40028105","since":"2025-01-01","amended_by":"LGBl. Nr. 35/2025"} -->
 
 **§ 144**
 **Inkrafttreten, Außerkrafttreten**
@@ -2265,6 +2265,9 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 (16) Das Inhaltsverzeichnis, § 6 Abs. 2, der 1a. Abschnitt, § 107 Abs. 2, § 111 Abs. 3, § 120 Abs. 2 und § 137 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 58/2024 treten mit 1. Oktober 2024 in Kraft; gleichzeitig entfällt § 9.
 (17) Das Inhaltsverzeichnis, § 102a und § 141 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 71/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (18) Das Inhaltsverzeichnis, § 105a und § 143 in der Fassung des Gesetzes LGBl. Nr. 104/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(19) In der Fassung des Gesetzes LGBl. Nr. 35/2025 treten in Kraft:
+- 1. § 99 Abs. 2, § 127 Abs. 7, § 135 Abs. 2, 5 bis 7, § 136 Abs. 2 und Anlage 2 mit 1. Jänner 2025;
+- 2. § 13 Abs. 2 und § 141 mit dem der Kundmachung folgenden Tag.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40026582","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
@@ -2272,6 +2275,6 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 **Anlage 1**
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"LBG40026583","since":"2024-01-01","amended_by":"LGBl. Nr. 34/2024"} -->
+<!-- {"label":"Anl. 2","id":"LBG40028106","since":"2025-01-01"} -->
 
 **Anlage 2**
