@@ -435,10 +435,11 @@ ab 1.9.2026: 1151 Euro)
 (2) Der so errechnete Jahresbetrag ist durch zwölf zu teilen und dann auf ganze Euro zu runden. Wenn die so errechnete monatliche Studienbeihilfe fünf Euro unterschreitet, besteht kein Anspruch auf Studienbeihilfe.
 
 ## § 32a
-<!-- {"label":"§ 32a","id":"NOR40247567","since":"2022-11-01","amended_by":"BGBl. I Nr. 174/2022"} -->
+<!-- {"label":"§ 32a","id":"NOR40264001","since":"2025-01-01","amended_by":"BGBl. I Nr. 97/2024"} -->
 
 **Jährliche Valorisierung der Studienbeihilfe**
 § 32a. (1) An die Stelle der Beträge gemäß § 26 Abs. 1, 2, 5, 6 und 7, § 31 Abs. 1 und 4 sowie § 52b Abs. 1 treten ab 1. September eines jeden Jahres, erstmals ab 1. September 2023, die mit dem für dieses Jahr geltenden Anpassungsfaktor des § 108f ASVG vervielfachten und auf Euro gerundeten Beträge. Der Vervielfachung sind die für das jeweils vorangegangene Jahr gemäß Abs. 2 festgestellten Beträge zugrunde zu legen.
+(1a) An die Stelle des Betrages gemäß § 29 tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2025, der mit dem für dieses Jahr geltenden Anpassungsfaktor des § 108f ASVG vervielfachte und auf Euro gerundete Betrag. Der Vervielfachung ist der für das jeweils vorangegangene Jahr gemäß Abs. 2 festgestellte Betrag zugrunde zu legen.
 (2) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat die vervielfachten Beträge unter Bedachtnahme auf § 75 Abs. 46 für jedes Studienjahr durch Verordnung festzustellen.
 (3) Studierende, denen eine Studienbeihilfe für das Sommersemester und das folgende Wintersemester bewilligt wurde, erhalten ab 1. September eine Studienbeihilfe in der aufgrund der Verordnung neu berechneten Höhe, ohne dass es eines eigenen Antrags bedarf.
 
@@ -958,7 +959,7 @@ Studienunterstützungen (Kostenzuschüsse, Sachzuwendungen) gewähren. Für zwei
 (2) Die durch die Verwaltungsübertretung oder eine gerichtlich strafbare Handlung erlangten Studienbeihilfen oder sonstigen Förderungsmaßnahmen nach diesem Bundesgesetz sind zur Gänze zurückzuzahlen. Allfällige weitere Ansprüche auf Leistungen nach diesem Bundesgesetz gehen für immer verloren.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40247565","since":"2024-09-01","amended_by":"BGBl. I Nr. 174/2022"} -->
+<!-- {"label":"§ 75","id":"NOR40264002","since":"2025-01-01","amended_by":"BGBl. I Nr. 97/2024"} -->
 
 **Übergangsbestimmungen**
 § 75. (1) Für die Beurteilung der sozialen Bedürftigkeit auf Grund von Einkommen in den Kalenderjahren vor 1994 gelten die §§ 9, 10 und 11 Abs. 1 in der bis zum 31. August 1994 geltenden Fassung weiterhin.
@@ -1010,6 +1011,10 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (44) In den Studienjahren 2022/23 und 2023/24 gelten für den Nachweis des Selbsterhalts die Voraussetzungen gemäß § 27 in der am 31. August 2022 geltenden Fassung.
 (45) Für den Nachweis des Studienerfolges bei Studien, denen keine ECTS-Punkte zugeordnet sind, entsprechen einer Semesterstunde zwei ECTS-Punkte.
 (46) Der Faktor, um den gemäß § 27 Abs. 3 der errechnete Jahresbetrag der Studienbeihilfe zu erhöhen ist, reduziert sich jährlich mit 1. September, erstmals am 1. September 2023, um zwei Prozentpunkte. Bis zu seinem vollständigen Auslaufen ist die durch die jährliche Reduktion bewirkte Verminderung der Höchstbeihilfensätze durch eine entsprechende Erhöhung der Beträge gemäß § 26 Abs. 1, 2, 5, 6 und 7 im Zuge der jährlichen Betragsfestsetzung gemäß § 32a auszugleichen.
+(47) Abweichend von § 29 beträgt die Zuverdienstgrenze für das Kalenderjahr 2024 16 455 Euro (Anm. 1). Dieser Betrag ist der Vervielfachung gemäß § 32a Abs. 1a im Jahr 2025 zugrunde zu legen.
+(________________________
+Anm. 1: gemäß BGBl. II Nr. 77/2025 für 2025: 17.212 Euro
+gemäß BGBl. II Nr. 221/2026 für 2026: 17 677 Euro)
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40244306","since":"2022-09-01","amended_by":"BGBl. I Nr. 75/2022"} -->
