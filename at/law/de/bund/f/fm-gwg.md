@@ -534,7 +534,7 @@ mit dem Ziel zu überwachen, die Nutzung des Finanzsystems zum Zwecke der Geldw�
 § 27. Die Bundesrechenzentrum GmbH hat bei der Besorgung der Geschäfte, die der FMA nach diesem Bundesgesetz und der Verordnung (EU) 2023/1113 obliegen, mitzuwirken, soweit eine solche Mitwirkung im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis gelegen ist.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40266461","since":"2024-12-30","amended_by":"BGBl. I Nr. 151/2024"} -->
+<!-- {"label":"§ 28","id":"NOR40266462","since":"2025-01-01","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **Kosten der Aufsicht**
 § 28. (1) Die Kosten der FMA für die Beaufsichtigung der Verpflichteten nach diesem Bundesgesetz sind Kosten der Rechnungskreise Bankenaufsicht, Versicherungsaufsicht, Wertpapieraufsicht und Pensionskassenaufsicht gemäß § 19 Abs. 1 Z 1 bis 4 FMABG und sind nach Maßgabe der in Abs. 2 bis 6 festgelegten Zuordnung zu den Rechnungskreisen oder, soweit innerhalb der Rechnungskreise gemäß Bundesgesetz Subrechnungskreise einzurichten sind, zu den Subrechnungskreisen, zu erstatten.
@@ -596,20 +596,6 @@ gerichtet werden.
 (3) Ergreift die zuständige Behörde des Herkunftsmitgliedstaats keine Maßnahmen oder erweisen sich ihre Maßnahmen als unzureichend oder unwirksam, so hat die FMA unter Anwendung des § 31 die erforderlichen und geeigneten Anordnungen gegen das Kredit- oder Finanzinstitut gemäß Art. 3 Z 1 und 2 der Richtlinie (EU) 2015/849 mit Sitz in einem anderen Mitgliedstaat zu treffen. Vor Anordnung einer Maßnahme nach diesem Absatz ist die zuständige Behörde des Herkunftsmitgliedstaats zu verständigen.
 (4) Ist eine Maßnahme zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäscherei und Terrorismusfinanzierung dringend erforderlich, so hat die FMA ohne Verfahren gemäß Abs. 1 bis 3 unter Anwendung des § 31 die erforderlichen und geeigneten Anordnungen gegen das Kredit- oder Finanzinstitut gemäß Art. 3 Z 1 und 2 der Richtlinie (EU) 2015/849 mit Sitz in einem anderen Mitgliedstaat zu treffen. Nach Anordnung einer Maßnahme nach diesem Absatz ist die zuständige Behörde des Herkunftsmitgliedstaats zu verständigen.
 
-## § 32a
-<!-- {"label":"§ 32a","id":"NOR40216670","since":"2019-10-01"} -->
-
-**Registrierung von Dienstleistern von virtuellen Währungen**
-§ 32a. (1) Beabsichtigt ein Dienstleister gemäß § 2 Z 22 im Inland seine Tätigkeit zu erbringen oder vom Inland aus seine Tätigkeiten anzubieten, so hat er zuvor bei der FMA eine Registrierung zu beantragen. Dem Antrag sind folgende Angaben und Unterlagen anzuschließen:
-- 1. Der Name oder die Firma des Dienstleisters und sofern vorhanden der oder die Geschäftsleiter;
-- 2. der Sitz des Unternehmens und die für Zustellungen maßgebliche Geschäftsanschrift;
-- 3. eine Beschreibung des Geschäftsmodells, aus dem insbesondere die Art der beabsichtigten Dienstleistungen hervorgeht;
-- 4. eine Beschreibung des internen Kontrollsystems, das der Antragsteller einzuführen beabsichtigt, sowie eine Beschreibung der geplanten Strategien und Verfahren, um die Anforderungen dieses Bundesgesetzes und der Verordnung (EU) 2015/847 zu erfüllen und
-- 5. bei juristischen Personen zusätzlich die Identität und die Höhe des Beteiligungsbetrages der Eigentümer, die direkt oder indirekt eine qualifizierte Beteiligung gemäß Art. 4 Abs. 1 Nr. 36 der Verordnung (EU) Nr. 575/2013 am Antragsteller halten.
-(2) Verfügt die FMA aufgrund der Angaben und Unterlagen gemäß Abs. 1 über konkrete Anhaltspunkte, dass die Anforderungen dieses Bundesgesetzes nicht erfüllt werden können oder hat die FMA Zweifel an der persönlichen Zuverlässigkeit des oder der Geschäftsleiter, der natürlichen Person, die eine qualifizierte Beteiligung hält (Abs. 1 Z 5) oder der natürlichen Person, die beabsichtigt als Dienstleister gemäß § 2 Z 22 tätig zu werden, hat die FMA die Registrierung nicht vorzunehmen.
-(3) Änderungen der in Abs. 1 genannten Angaben hat der Dienstleister der FMA unverzüglich anzuzeigen.
-(4) Die Angaben gemäß Abs. 1 Z 1, 2 und 3 hat die FMA auf ihrer offiziellen Website zu veröffentlichen und laufend aktuell zu halten
-
 ## § 32b
 <!-- {"label":"§ 32b","id":"NOR40216671","since":"2020-01-10"} -->
 
@@ -640,7 +626,7 @@ Ebenso ist ein Austausch von Informationen mit Behörden in anderen Mitgliedstaa
 (7) Ungeachtet des Abs. 1 und Abs. 3 kann die FMA Informationen mit Strafverfolgungsbehörden, den Staatsanwaltschaften und den Gerichten für strafrechtliche Zwecke und für die Zwecke der Verhinderung von Geldwäscherei und der Terrorismusfinanzierung austauschen. Gemäß diesem Absatz ausgetauschte vertrauliche Informationen dürfen aber nur der Erfüllung der gesetzlichen Aufgaben der betreffenden Behörden dienen. Personen, die Zugang zu diesen Informationen haben, müssen den Anforderungen an eine berufliche Geheimhaltungspflicht unterliegen, die den in Abs. 1 genannten Anforderungen mindestens gleichwertig sind.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40266464","since":"2024-12-14","amended_by":"BGBl. I Nr. 151/2024"} -->
+<!-- {"label":"§ 34","id":"NOR40266472","since":"2025-01-01","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **8. Abschnitt**
 **Strafbestimmungen und Veröffentlichungen**
