@@ -48,7 +48,7 @@ language_status: "official"
 § 3. Die Bestimmungen dieses Hauptstückes sind auf Beförderungen von Fahrgästen mit Jahreskarten oder anderen Zeitfahrkarten auf Hauptbahnen und vernetzten Nebenbahnen anzuwenden. Beförderungen im Stadtverkehr sind ausgenommen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40263469","since":"2024-07-20","amended_by":"BGBl. I Nr. 114/2024"} -->
+<!-- {"label":"§ 4","id":"NOR40263470","since":"2025-01-01","amended_by":"BGBl. I Nr. 114/2024"} -->
 
 **Fahrpreisentschädigungen Jahreskarten**
 § 4. (1) Fahrgäste, die über eine Jahreskarte verfügen, und denen während deren Geltungsdauer wiederholt Zugverspätungen oder Zugausfälle widerfahren, haben Anspruch auf eine Entschädigung. Für eine Jahreskarte kann nur einmal eine Entschädigung beansprucht werden, wobei bei übertragbaren Jahreskarten die Angaben der Person maßgeblich sind, welche die Jahreskarte erwarb.
@@ -63,10 +63,10 @@ Nachstehende Modalitäten sind dabei einzuhalten:
 (4) Die Eisenbahnunternehmen haben auf ihrer Internetseite und, sofern vorhanden, im automatisierten Entschädigungssystem des Eisenbahnunternehmens, unentgeltlich die monatliche Verspätung ihrer Züge im Personenverkehr auf Hauptbahnen und vernetzten Nebenbahnen der zumindest letzten 18 Monate in der Form auszuweisen, dass es allen am Verfahren für die Fahrpreisentschädigung teilnehmenden Fahrgästen mit Jahreskarten grundsätzlich möglich ist, festzustellen, ob ein Anspruch auf Fahrpreisentschädigung besteht. Alle Ansprüche auf Entschädigung sind erloschen, wenn sie beim Eisenbahnunternehmen nicht innerhalb einer Frist von einem Jahr geltend gemacht worden sind. Die Frist beginnt mit dem auf den Ablauf der Geltungsdauer der Jahreskarte folgenden Tag.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40148435","since":"2013-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR40263471","since":"2025-01-01","amended_by":"BGBl. I Nr. 114/2024"} -->
 
 **Fahrpreisentschädigungen andere Zeitfahrkarten**
-§ 5. Fahrgäste, die eine andere Zeitfahrkarte besitzen und denen während der Gültigkeitsdauer ihrer Fahrkarte wiederholt Verspätungen oder Zugausfälle widerfahren, ist in den Entschädigungsbedingungen der Eisenbahnunternehmen eine angemessene Entschädigung zu gewähren.
+§ 5. Für Zeitfahrkarten mit einer Geltungsdauer von ein bis fünf Monaten sind die Bestimmungen des § 4 sinngemäß, mit der Ausnahme der Streckenangabe gemäß § 4 Abs. 1 Z 1 und der unaufgeforderten Auszahlung gemäß § 4 Abs. 1 Z 3, anzuwenden. Die Entschädigung kann vom Fahrgast nach Ende der Geltungsdauer geltend gemacht werden. § 9 Abs. 3 zweiter Satz gilt sinngemäß.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40263472","since":"2024-07-20","amended_by":"BGBl. I Nr. 114/2024"} -->
@@ -93,7 +93,7 @@ Nachstehende Modalitäten sind dabei einzuhalten:
 (3) Das Eisenbahnunternehmen hat dem Fahrgast auf Verlangen den versäumten Anschluss, den Ausfall oder die Verspätung des Zuges zu bescheinigen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40263474","since":"2024-07-20","amended_by":"BGBl. I Nr. 114/2024"} -->
+<!-- {"label":"§ 9","id":"NOR40263482","since":"2025-01-01","amended_by":"BGBl. I Nr. 114/2024"} -->
 
 **Erstattung**
 § 9. (1) Das Eisenbahnunternehmen hat bei Fahrausweisen für Einzelfahrten bis vor dem ersten Geltungstag, bei Zeitfahrkarten und Gruppenfahrausweisen innerhalb deren Geltungsdauer den Fahrpreis ganz oder teilweise zu erstatten, wenn der Fahrausweis nicht oder nur teilweise oder bei Gruppenfahrausweisen von einer geringeren Teilnehmeranzahl ausgenützt worden ist.
