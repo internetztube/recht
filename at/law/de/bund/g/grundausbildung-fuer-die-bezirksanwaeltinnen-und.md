@@ -57,10 +57,10 @@ language_status: "official"
 (5) Soweit dies zweckmäßig ist, können die sich aus Abs. 1 erster und zweiter Satz sowie Abs. 4 ergebenden Organisationsformen auch miteinander kombiniert und dazu vom Bundesministerium für Justiz für die verschiedenen Module eines Lehrgangs jeweils unterschiedliche organisatorische Strukturen genehmigt und festgelegt werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40132714","since":"2011-11-01"} -->
+<!-- {"label":"§ 5","id":"NOR40266383","since":"2025-01-01","amended_by":"BGBl. II Nr. 320/2024"} -->
 
 **Zulassung zur Grundausbildung**
-§ 5. (1) Zum Ausbildungslehrgang sind nach Maßgabe des Bedarfs an Bezirksanwältinnen und Bezirksanwälten Bedienstete auf ihren Antrag zuzulassen, wenn sie den v4- und den v3-Kanzleikurs (oder eine gleichwertige Vorausbildung) sowie den Grundlehrgang für Rechtspfleger absolviert haben. Ist der Bedienstete nicht einer Staatsanwaltschaft (Oberstaatsanwaltschaft) zugeteilt, muss die Dienstbehörde bestätigen, dass dem Bediensteten die hiefür allenfalls erforderliche Freistellung gewährt wird; die Dienstbehörde darf diese Bestätigung nur aus zwingenden dienstlichen Gründen verweigern. Die Zuweisung erfolgt – unter Bedachtnahme auf Abstimmungserfordernisse (§ 4 Abs. 1 zweiter Satz und § 4 Abs. 4) – durch die Oberstaatsanwaltschaft. Ausbildungsmodule können nur während eines aktiven Dienstverhältnisses absolviert werden.
+§ 5. (1) Zum Ausbildungslehrgang sind nach Maßgabe des Bedarfs an Bezirksanwältinnen und Bezirksanwälten Bedienstete auf ihren Antrag zuzulassen, wenn sie den Grundlehrgang nach den Bestimmungen des III. Abschnitts des Rechtspflegergesetzes, BGBl. Nr. 560/1985, erfolgreich bgeschlossen haben. Ist die oder der Bedienstete nicht einer Staatsanwaltschaft (Oberstaatsanwaltschaft) zugeteilt, muss die Dienstbehörde bestätigen, dass der oder dem Bediensteten die dafür allenfalls erforderliche Freistellung gewährt wird; die Dienstbehörde darf diese Bestätigung nur aus zwingenden dienstlichen Gründen verweigern. Die Zuweisung erfolgt – unter Bedachtnahme auf Abstimmungserfordernisse (§ 4 Abs. 1 zweiter Satz und § 4 Abs. 4) – durch die Oberstaatsanwaltschaft. Ausbildungsmodule können nur während eines aktiven Dienstverhältnisses absolviert werden.
 (2) Die Grundausbildungen sind innerhalb der nach den Bestimmungen der §§ 66 und 67 VBG vorgesehenen Zeiträume abzulegen.
 (3) Wird ein zu einem Grundausbildungslehrgang zugelassener Bundesbediensteter durch
 - 1. ein Beschäftigungsverbot nach dem Mutterschutzgesetz 1979 (MSchG), BGBl. Nr. 221,
