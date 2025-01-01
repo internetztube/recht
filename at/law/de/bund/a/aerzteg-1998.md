@@ -3698,6 +3698,17 @@ mit 1. Jänner 2023 fortzuführen.
 **Beginn der Ausbildung zur Fachärztin/zum Facharzt für Allgemeinmedizin und Familienmedizin**
 § 256. Die Ausbildung zur Fachärztin/zum Facharzt für Allgemeinmedizin und Familienmedizin gemäß § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2024, darf, beginnend mit der Basisausbildung gemäß § 6a, erst ab 1. Juni 2026 begonnen werden.
 
+## § 262
+<!-- {"label":"§ 262","id":"NOR40260724","since":"2025-01-01","amended_by":"BGBl. I Nr. 21/2024"} -->
+
+**Übergangsbestimmung zum Erwerb der Bezeichnung Fachärztin/Facharzt für Allgemeinmedizin und Familienmedizin**
+§ 262. (1) Unter den Voraussetzungen des Abs. 2 oder 3 sind Personen, die über ein Diplom über die besondere Ausbildung in der Allgemeinmedizin gemäß § 15 Abs. 1 Z 1 oder eine entsprechende Qualifikation gemäß § 5 Z 2 oder § 5a verfügen, berechtigt, nach Eintragung in die Ärzteliste die Bezeichnung „Fachärztin für Allgemeinmedizin und Familienmedizin“ oder „Facharzt für Allgemeinmedizin und Familienmedizin“ zu führen. Die neue Bezeichnung tritt an die Stelle der bis dahin geführten Bezeichnung Ärztin/Arzt für Allgemeinmedizin.
+(2) Personen gemäß Abs. 1 müssen über eine ärztliche Berufserfahrung im Rahmen der selbständigen oder unselbständigen Berufsausübung in der Gesamtdauer von zumindest 24 Monaten in Vollzeitbeschäftigung (zumindest 30 Stunden pro Woche) – oder bei Teilzeitbeschäftigung entsprechend länger – im Bereich der Grundversorgung (Primärversorgung) im Rahmen des Aufgabengebietes des Sonderfaches Allgemeinmedizin und Familienmedizin gemäß der Verordnung gemäß § 24 Abs. 1, jedenfalls in der Krankheitserkennung und Krankenbehandlung, verfügen. Davon sind zumindest sechs Monate innerhalb der letzten zwei Jahre vor Antragstellung nachzuweisen.
+(Anm.: Abs. 3 tritt mit 1.6.2026 in Kraft)
+(4) Der für das Gesundheitswesen zuständige Bundesminister hat erforderlichenfalls Näheres zu den Voraussetzungen gemäß Abs. 2 in der Verordnung gemäß § 24 Abs. 1 zu bestimmen.
+(5) Die Österreichische Ärztekammer hat über eine Berechtigung gemäß Abs. 1 im Rahmen eines Verfahrens gemäß § 27 zu entscheiden.
+(6) Auf Personen, die die Berechtigung gemäß Abs. 1 erworben haben, sind bis 31. Mai 2026 die berufsrechtlichen Bestimmungen für Ärzte/Ärztinnen für Allgemeinmedizin anzuwenden.
+
 ## § 263
 <!-- {"label":"§ 263","id":"NOR40260725","since":"2024-03-29","amended_by":"BGBl. I Nr. 21/2024"} -->
 
