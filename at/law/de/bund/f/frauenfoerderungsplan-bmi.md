@@ -28,7 +28,7 @@ language_status: "official"
 § 2. Die Bestimmungen dieser Verordnung sind auf die Dienstnehmerinnen und Dienstnehmer des gesamten Ressortbereichs des BMI anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40260212","since":"2023-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40272175","since":"2025-01-01","amended_by":"BGBl. II Nr. 221/2025"} -->
 
 **Ziele**
 § 3. (1) Mit der Umsetzung des Frauenförderungsplanes werden insbesondere folgende Ziele verfolgt:
@@ -42,7 +42,7 @@ language_status: "official"
 - 8. die Anhebung des Frauenanteils in den Verwendungs-, Entlohnungs- oder Gehaltsgruppen oder Funktionsbereichen, in denen Frauen unterrepräsentiert sind, in allen Landespolizeidirektionen insbesondere ab den Verwendungs- und Entlohnungsgruppen E1/5 und E2a/5,
 - 9. die Berücksichtigung des Leitgedankens des Gender Mainstreaming – die Gleichstellung von Frauen und Männern in allen politischen und gesellschaftlichen Belangen – in sämtlichen Maßnahmen in der Organisation, in der Personalplanung und Personalentwicklung im Ressortbereich des BMI sowie
 - 10. die aktive Rolle des Bundesministeriums für Inneres die Gleichbehandlungsthematik in einer Vorbildfunktion nach außen zu vertreten und so als Organisation auf das gesellschaftliche Umfeld positiv zu wirken.
-(2) Der Frauenanteil an den im Ressortbereich des BMI dauernd Beschäftigten soll in all jenen Verwendungs- und Entlohnungsgruppen erhöht werden, in denen eine Unterrepräsentation gemäß § 11 Abs. 2 B-GlBG gegeben ist, um einen Frauenanteil von 50% zu erreichen. Das Erfordernis der beruflichen Förderung von Frauen bestimmt sich nach dem Ausmaß der im Ressortbereich des BMI festgestellten und in der Anlage wiedergegebenen Unterrepräsentation von Frauen. Gemäß § 11a B-GlBG ist bis zum Ablauf des 31. Dezember 2024 der Frauenanteil in der Verwendungs- oder Entlohnungsgruppe A1/v1 um 1%, im Exekutivdienst ebenfalls um 1% anzuheben.
+(2) Der Frauenanteil an den im Ressortbereich des BMI dauernd Beschäftigten soll in all jenen Verwendungs- und Entlohnungsgruppen erhöht werden, in denen eine Unterrepräsentation gemäß § 11 Abs. 2 B-GlBG gegeben ist, um einen Frauenanteil von 50% zu erreichen. Das Erfordernis der beruflichen Förderung von Frauen bestimmt sich nach dem Ausmaß der im Ressortbereich des BMI festgestellten und in der Anlage wiedergegebenen Unterrepräsentation von Frauen. Gemäß § 11a B-GlBG ist bis zum Ablauf des 31. Dezember 2026 der Frauenanteil in der Verwendungs- oder Entlohnungsgruppe A1/v1 um 2%, im Exekutivdienst ebenfalls um 2% anzuheben.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40260213","since":"2023-01-01"} -->
@@ -175,7 +175,7 @@ language_status: "official"
 (2) Frauen und Männern in Führungspositionen, Gleichbehandlungsbeauftragten, deren Stellvertreterinnen und Stellvertretern und Kontaktfrauen ist die Teilnahme an Supervisionen und Coachings zu ermöglichen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40260228","since":"2023-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40272176","since":"2025-01-01","amended_by":"BGBl. II Nr. 221/2025"} -->
 
 **4. Abschnitt**
 **Organisatorische Förderungsmaßnahmen**
@@ -203,7 +203,7 @@ Für die Abgabe der Stellungnahme sind der oder dem Gleichbehandlungsbeauftragte
   - d) der Zusammensetzung von Projekt- und Arbeitsgruppen im Hinblick auf die geschlechterspezifische Ausgewogenheit sowie
   - e) der Erhebung des Bildungsbedarfs.
 (2) Zu Aufnahmegesprächen, Bewerbungsgesprächen und Auswahlhearings sind die zuständigen Gleichbehandlungsbeauftragten mit beratender Stimme einzuladen.
-(3) Der Frauenanteil unter allen Dienstnehmerinnen und Dienstnehmern der jeweiligen Verwendungs- oder Entlohnungsgruppen und Funktionen ist im Abstand von jeweils zwei Jahren von den zuständigen Vertreterinnen und Vertreter des Dienstgebers zu erheben. Der nächste Erhebungsstichtag ist der 31. Dezember 2024.
+(3) Der Frauenanteil unter allen Dienstnehmerinnen und Dienstnehmern der jeweiligen Verwendungs- oder Entlohnungsgruppen und Funktionen ist im Abstand von jeweils zwei Jahren von den zuständigen Vertreterinnen und Vertreter des Dienstgebers zu erheben. Der nächste Erhebungsstichtag ist der 31. Dezember 2026.
 (4) Die oder der Vorsitzende der Arbeitsgruppe für Gleichbehandlungsfragen im BMI hat der Bundesministerin oder dem Bundesminister für Inneres unverzüglich nach dem jeweiligen Erhebungsstichtag einen Situationsbericht über den aktuellen Frauenanteil in der Organisation vorzulegen. Die Vertreterinnen und Vertreter des Dienstgebers haben dem oder der Vorsitzenden im Rahmen des § 31 B-GlBG Auskünfte, insbesondere über die in der Verordnung der Bundesministerin für Frauen und öffentlichen Dienst über die in die Gleichbehandlungsberichte aufzunehmenden statistischen Daten, BGBl. II Nr. 31/2010, angeführten statistischen Daten, in der von der oder dem Vorsitzenden bestimmten Form zu erteilen.
 (5) Die oder der Vorsitzende der Arbeitsgruppe für Gleichbehandlungsfragen im BMI und die oder der zuständige Gleichbehandlungsbeauftragte sind bei Vorliegen eines Verdachts einer Diskriminierung von Frauen oder Männern nach dem B-GlBG, insbesondere gemäß §§ 4 und 4a B-GlBG, unverzüglich zu informieren. Darüber hinaus sind ihnen auf Verlangen bei Vorliegen eines Verdachts einer Diskriminierung alle relevanten Unterlagen zur Verfügung zu stellen.
 
@@ -261,7 +261,7 @@ Für die Abgabe der Stellungnahme sind der oder dem Gleichbehandlungsbeauftragte
 § 26. (1) Diese Verordnung tritt mit 1. Jänner 2023 in Kraft. Gleichzeitig tritt die Verordnung des Bundesministers für Inneres betreffend Maßnahmen zur beruflichen Förderung von Frauen im Wirkungsbereich des Bundesministeriums für Inneres (Frauenförderungsplan – BMI), BGBl. II Nr. 65/2017, zuletzt geändert durch die Verordnung BGBl. II Nr. 565/2021, außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40260236","since":"2023-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40272178","since":"2025-01-01","amended_by":"BGBl. II Nr. 221/2025"} -->
 
 **Anlage**
 (Anm.: Anlage als PDF dokumentiert)
