@@ -426,12 +426,12 @@ Es können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schul
 (3) Wenn für die Errichtung einer öffentlichen Pflichtschule zwei oder mehrere Gemeinden in Betracht kommen und diese sich über die örtliche Lage der Schule nicht einigen können, so hat nach den örtlichen Erfordernissen die Bildungsdirektion zu entscheiden, welche Gemeinde die öffentliche Pflichtschule zu errichten hat.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40020168","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
+<!-- {"label":"§ 31","id":"LBG40027452","since":"2025-01-01","amended_by":"LGBl. Nr. 98/2024"} -->
 
 **§ 31**
 **Errichtungsbewilligung**
 (1) Die Errichtung, Erweiterung oder bauliche Umgestaltung einer öffentlichen Pflichtschule, die Verwendung von Gebäuden, einzelner Räume, Liegenschaften oder Liegenschaftsteile für schulische Zwecke sowie die Bestimmung einer öffentlichen Schule als ganztägige Schulform bedarf der Bewilligung der Bildungsdirektion. Im Verfahren zur Bestimmung einer öffentlichen Schule als ganztägige Schulform ist überdies das Schulforum (der Schulgemeinschaftsausschuss) zu hören.
-(2) Bei der Errichtung, Erweiterung oder baulichen Umgestaltung einer allgemeinbildenden öffentlichen Pflichtschule ist die Bewilligung nach Anhörung der dem Pflichtsprengel angehörigen Gemeinden zu erteilen, wenn die beabsichtigten baulichen Maßnahmen den Vorschriften über die Schulerhaltung entsprechen und auf die finanzielle Leistungsfähigkeit der Gemeinden des Pflichtsprengels Bedacht nehmen.
+(2) Bei der Errichtung, Erweiterung oder baulichen Umgestaltung einer allgemeinbildenden öffentlichen Pflichtschule ist die Bewilligung nach Anhörung der dem Pflichtsprengel angehörigen Gemeinden zu erteilen, wenn die beabsichtigten baulichen Maßnahmen den Vorschriften über die Schulerhaltung entsprechen und auf die finanzielle Leistungsfähigkeit der Gemeinden des Pflichtsprengels Bedacht nehmen. Sollte es während der Durchführung der baulichen Maßnahmen zu einem erheblichen finanziellen Mehraufwand kommen, sind die dem Pflichtsprengel angehörigen Gemeinden sowie die Bildungsdirektion für Burgenland vom gesetzlichen Schulerhalter umgehend darüber zu informieren.
 
 ## § 32
 <!-- {"label":"§ 32","id":"LBG40000018","since":"1999-09-01","amended_by":"LGBl. Nr. 54/1999"} -->
@@ -586,40 +586,45 @@ würde.
 (5) Die Widmung von Baulichkeiten und Liegenschaften für Schulzwecke kann vom gesetzlichen Schulerhalter nur mit Bewilligung der Bildungsdirektion aufgehoben werden. Die Bildungsdirektion kann die Aufhebung der Widmung von Amts wegen anordnen, wenn die Baulichkeiten oder Liegenschaften für Schulzwecke nicht mehr geeignet sind.
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40020173","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
+<!-- {"label":"§ 41","id":"LBG40027453","since":"2025-01-01","amended_by":"LGBl. Nr. 98/2024"} -->
 
 **§ 41**
 **Erhaltung**
-(1) Im Sinne dieses Gesetzes ist unter Erhaltung einer Schule die Bereitstellung und Instandhaltung des Schulgebäudes und der übrigen Schulliegenschaften, deren Reinigung, Beleuchtung und Beheizung, die Anschaffung und Instandhaltung der Einrichtung und Lehrmittel, die Deckung des sonstigen Sachaufwandes sowie die Beistellung des zur Betreuung des Schulgebäudes und der übrigen Schulliegenschaften allenfalls erforderlichen Hilfspersonals (zB Schulwart, Reinigungspersonal), bei ganztägigen Schulformen auch die Vorsorge für die Verpflegung und die Beistellung der für die Tagesbetreuung (ausgenommen die Lernzeiten) erforderlichen Betreuungspersonen (§ 2 Abs. 6) sowie die Beistellung von Schulärzten zu verstehen.
-(2) Die Kosten der Erhaltung einer öffentlichen Pflichtschule gliedern sich in den außerordentlichen und in den ordentlichen Schulsachaufwand.
-(3) Zum außerordentlichen Schulsachaufwand gehören die Kosten für
-- a) die Bereitstellung der Schulliegenschaften;
-- b) die Anschaffung der Schuleinrichtung und der notwendigen Lehrmittel (Erstausstattung);
-- c) den Annuitätendienst für Darlehen, die für Maßnahmen nach lit. a und b aufgenommen wurden;
-- d) sonstige Finanzierungen der Maßnahmen nach lit. a) und b) (zB Leasingraten).
-(4) Zum ordentlichen Schulsachaufwand gehören die Kosten des Schulsachaufwandes, soweit diese nicht unter Abs. 3 fallen, insbesondere die Kosten für
-- a) die Instandhaltung der Schulliegenschaften;
-- b) die Instandhaltung und Erneuerung der Schuleinrichtung;
-- c) die Instandhaltung der Lehrmittel und sonstigen Unterrichtsbehelfe;
-- d) die Reinigung, Beleuchtung und Beheizung und den sonstigen Betrieb der Schulliegenschaften mit Ausnahme der Wohnungen;
-- e) das zur Betreuung der Schulliegenschaften allenfalls erforderliche Hilfspersonal (zB Schulwart, Reinigungspersonal);
-- f) die Amts- und Kanzleierfordernisse der Schule, Post- und Rundfunkgebühren;
-- g) die Mieten, Steuern und sonstigen Abgaben für die Schulliegenschaften mit Ausnahme der Wohnungen;
-- h) den schulärztlichen Dienst nach § 2 Abs. 6;
-- i) die Beistellung des für den Betreuungsteil (ausgenommen die Lernzeiten) erforderlichen Betreuungspersonals nach § 2 Abs. 6 und für die Verpflegung an ganztätigen Schulformen;
-- k) den sonstigen mit der Verwaltung der Schulliegenschaften entstehenden Aufwand.
-(5) Zu den Schulliegenschaften im Sinne dieses Gesetzes zählen insbesondere der Schulgrund, die Schulgebäude und die zur Schule gehörenden Nebengebäude, einzelne Schulräume, Lehrwerkstätten, Schulbauplätze, Turn- und Spielplätze, Pausenhöfe, Schulgärten, die im Schulgebäude oder in einem zur Schule gehörenden Nebengebäude untergebrachten Wohnungen für den Schulleiter, für die Lehrer und für den Schulwart sowie die öffentlichen Schülerheime.
+Im Sinne dieses Gesetzes ist unter Erhaltung einer Schule die Bereitstellung und Instandhaltung des Schulgebäudes und der übrigen Schulliegenschaften, deren Reinigung, Beleuchtung und Beheizung, die Anschaffung und Instandhaltung der Einrichtung und Lehrmittel, die Deckung des sonstigen Sachaufwandes sowie die Beistellung des zur Betreuung des Schulgebäudes und der übrigen Schulliegenschaften allenfalls erforderlichen Hilfspersonals (zB Schulwart, Reinigungspersonal), bei ganztägigen Schulformen auch die Vorsorge für die Verpflegung und die Beistellung der für die Tagesbetreuung (ausgenommen die Lernzeiten) erforderlichen Betreuungspersonen (§ 2 Abs. 6) sowie die Beistellung von Schulärztinnen und Schulärzten zu verstehen.
+
+## § 41a
+<!-- {"label":"§ 41a","id":"LBG40027457","since":"2025-01-01","amended_by":"LGBl. Nr. 98/2024"} -->
+
+**§ 41a**
+**Schulsachaufwand**
+(1) Die Kosten der Errichtung (§ 30) und Erhaltung (§ 41) einer öffentlichen Pflichtschule stellen den Schulsachaufwand dar.
+(2) Zum Schulsachaufwand zählen insbesondere die Kosten für
+  - a) die Bereitstellung der Schulliegenschaften;
+  - b) die Anschaffung der Schuleinrichtung und der notwendigen Lehrmittel (Erstausstattung);
+  - c) den Annuitätendienst für Darlehen, die für Maßnahmen nach lit. a und b aufgenommen wurden;
+  - d) sonstige Finanzierungen der Maßnahmen nach lit. a und b (zB Leasingraten);
+  - e) die Instandhaltung der Schulliegenschaften;
+  - f) die Instandhaltung und Erneuerung der Schuleinrichtung;
+  - g) die Instandhaltung der Lehrmittel und sonstigen Unterrichtsbehelfe;
+  - h) die Reinigung, Beleuchtung und Beheizung und den sonstigen Betrieb der Schulliegenschaften mit Ausnahme der Wohnungen;
+  - i) das zur Betreuung der Schulliegenschaften allenfalls erforderliche Hilfspersonal (zB Schulwart, Reinigungspersonal);
+  - j) die Amts- und Kanzleierfordernisse der Schule, Post- und Rundfunkgebühren;
+  - k) die Mieten, Steuern und sonstigen Abgaben für die Schulliegenschaften mit Ausnahme der Wohnungen;
+  - l) den schulärztlichen Dienst nach § 2 Abs. 6;
+  - m) die Beistellung des für den Betreuungsteil (ausgenommen die Lernzeiten) erforderlichen Betreuungspersonals nach § 2 Abs. 6 und für die Verpflegung an ganztägigen Schulformen;
+  - n) den sonstigen mit der Verwaltung der Schulliegenschaften entstehenden Aufwand.
+(3) Zu den Schulliegenschaften im Sinne dieses Gesetzes zählen insbesondere der Schulgrund, die Schulgebäude und die zur Schule gehörenden Nebengebäude, einzelne Schulräume, Lehrwerkstätten, Schulbauplätze, Turn- und Spielplätze, Pausenhöfe, Schulgärten, die im Schulgebäude oder in einem zur Schule gehörenden Nebengebäude untergebrachten Wohnungen für die Schulleitung, für die Lehrerinnen und Lehrer, für den Schulwart sowie die öffentlichen Schülerheime.
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40022929","since":"2020-09-01","amended_by":"LGBl. Nr. 60/2020"} -->
+<!-- {"label":"§ 42","id":"LBG40027454","since":"2025-01-01","amended_by":"LGBl. Nr. 98/2024"} -->
 
 **§ 42**
 **Schulerhaltungsbeiträge**
 (1) Durch schriftliche Vereinbarung kann zwischen dem gesetzlichen Schulerhalter und den beitragspflichtigen Gebietskörperschaften aus Gründen der Verwaltungsvereinfachung über die Aufteilung des Schulsachaufwandes bestehender oder erst zu errichtender Schulen eine von den folgenden Absätzen abweichende Regelung getroffen werden.
-(2) Soferne schriftliche Vereinbarungen im Sinne des Abs. 1 nicht bestehen und mehrere Gebietskörperschaften zu einem Schulsprengel (§ 38) gehören, haben die beitragspflichtigen Gebietskörperschaften an den gesetzlichen Schulerhalter Schulerhaltungsbeiträge zum ordentlichen und außerordentlichen Schulsachaufwand zu leisten. Dieser Aufwand ist bei der Berechnung der Beiträge nur insoweit zu berücksichtigen, als er nicht durch allenfalls vorhandene Betriebseinnahmen oder Einnahmen auf Grund von Verpflichtungen oder freiwilliger Leistungen Dritter gedeckt erscheint.
+(2) Soferne schriftliche Vereinbarungen im Sinne des Abs. 1 nicht bestehen und mehrere Gebietskörperschaften zu einem Schulsprengel (§ 38) gehören, haben die beitragspflichtigen Gebietskörperschaften an den gesetzlichen Schulerhalter Schulerhaltungsbeiträge zum Schulsachaufwand zu leisten. Dieser Aufwand ist bei der Berechnung der Beiträge nur insoweit zu berücksichtigen, als er nicht durch allenfalls vorhandene Betriebseinnahmen oder Einnahmen auf Grund von Verpflichtungen oder freiwilliger Leistungen Dritter gedeckt erscheint.
 (3) Beitragspflichtige Gebietskörperschaften sind
 - 1. die sprengelangehörigen Gebietskörperschaften (Gemeinden, Gemeindeverbände - mit Ausnahme des gesetzlichen Schulerhalters - sowie allenfalls Länder, auf deren Gebiet sich der Schulsprengel einer Schule erstreckt) für die dem jeweiligen Sprengel angehörenden Schüler mit Ausnahme der in Ziffer 2 lit. a genannten Schüler und
-- 2. hinsichtlich der Beiträge zum ordentlichen Schulsachaufwand sonstige, an der betreffenden Schule nicht beteiligte Gebietskörperschaften für die Schüler,
+- 2. sonstige, an der betreffenden Schule nicht beteiligte Gebietskörperschaften für die Schüler,
   - a) die dort einen Hauptwohnsitz haben und im Sprengel der betreffenden Schule
     - aa) lediglich zum Schulbesuch oder
     - bb) auf Grund einer Maßnahme der Jugendwohlfahrt wohnen oder
@@ -631,14 +636,13 @@ dies gilt auch für Schüler, deren Hauptwohnsitz in einem anderen Bundesland li
 - a) ein Schulpflichtiger einer sprachlichen Minderheit eine außerhalb des eigenen Schulsprengels liegende zweisprachige Volksschule (§ 11 Abs. 4 Z 2) deshalb besucht, weil im eigenen Schulsprengel eine solche Schule nicht eingerichtet ist;
 - b) Kinder mit sonderpädagogischem Förderbedarf statt einer entsprechenden Sonderschule eine außerhalb des eigenen Schulsprengels liegende allgemeine Schule deshalb besuchen, weil an der allgemeinen Schule des eigenen Schulsprengels eine entsprechende Förderung nicht in gleicher Weise erfolgen kann;
 - c) ein der allgemeinen Schulpflicht unterliegender Schüler gemäß § 49 Abs. 1 des Schulunterrichtsgesetzes, BGBl. Nr 472/1986, vom Besuch einer Schule ausgeschlossen wurde und eine außerhalb des eigenen Schulsprengels liegende allgemeinbildende Pflichtschule besucht.
-(5) Für die Ermittlung der Schulerhaltungsbeiträge hat der ordentliche Schulsachaufwand zur Gänze und der außerordentliche Schulsachaufwand zur Hälfte als Grundlage zu dienen.
-(6) Die Aufteilung der Schulerhaltungsbeiträge nach Abs. 2 und 5 auf die beitragspflichtigen Gebietskörperschaften erfolgt im Verhältnis der Anzahl der am 1. Jänner eingeschriebenen Schülerinnen und Schüler zur Anzahl der in den beitragspflichtigen Gebietskörperschaften wohnhaften Schülerinnen und Schüler. Bei Berufsschulen ist für die Ermittlung der Schülerinnen- und Schülerzahl die Gesamtzahl der in den beitragspflichtigen Gebietskörperschaften beschäftigten Lehrlingen und wohnhaften berufsschulpflichtigen Personen in Ausbildungsverhältnissen und Personen, die zum Besuch der Berufsschule berechtigt sind, maßgeblich, die im Kalenderjahr die Berufsschule besucht haben.
-(7) Bei Mittelschulen und Klassen an Mittelschulen (§ 17b Abs. 1 bis 3) sowie bei Polytechnischen Schulen oder Klassen an Polytechnischen Schulen nach § 23 Abs. 2 mit eigenem Berechtigungssprengel sind die Beiträge zum außerordentlichen und ordentlichen Schulsachaufwand hinsichtlich der dem Berechtigungssprengel angehörenden Gebietskörperschaften ausgehend von einer um 50% verminderten Berechnungsquote (Abs. 6) zu ermitteln. Die gesetzlichen Schulerhalter der Schulen des Pflichtsprengels haben diesen Gebietskörperschaften gegenüber Anspruch auf zusätzliche Beiträge zum außerordentlichen und ordentlichen Schulsachaufwand. Diese Beiträge sind ausgehend von der Zahl der Schülerinnen und Schüler der betreffenden Schule für die die jeweilige Gebietskörperschaft beitragspflichtig ist, und der um 50% verminderten Berechnungsquote (Abs. 6) für die jeweilige Schule des Pflichtsprengels zu ermitteln. Die gesetzlichen Schulerhalter haben einander die für die Abrechnung des Schulsachaufwandes nach dieser Bestimmung erforderlichen Informationen und Daten bis spätestens 31. Jänner zur Verfügung zu stellen.
-(8) Bei ganztägigen Schulformen sind - ausgehend von der Zahl der Schülerinnen und Schüler, die am 1. Jänner für die Tagesbetreuung angemeldet waren - die Beiträge für den ordentlichen Schulsachaufwand, der sich im Freizeitbereich der Tagesbetreuung durch die Bereitstellung der erforderlichen Lehrerinnen oder Lehrer, Erzieherinnen oder Erzieher, Freizeitpädagoginnen oder Freizeitpädagogen und anderen auf Grund besonderer Qualifikation zur Erfüllung der Aufgaben im Freizeitteil geeigneten Personen (§ 8 lit. j sublit. cc Schulorganisationsgesetz, BGBl. Nr. 242/1962) sowie die Vorsorge für die Verpflegung abzüglich der hiefür eingehobenen Beiträge ergibt, gesondert zu ermitteln.
-(9) Die Beiträge zum ordentlichen Schulsachaufwand für Sonderschulen sind im Falle des Abs. 4 lit. a jeweils zur Hälfte in sinngemäßer Anwendung des Abs. 6 zu ermitteln.
+(5) Für die Ermittlung der Schulerhaltungsbeiträge hat der Schulsachaufwand zur Gänze als Grundlage zu dienen.
+(6) Die Aufteilung der Schulerhaltungsbeiträge nach Abs. 2 und 5 auf die beitragspflichtigen Gebietskörperschaften erfolgt im Verhältnis der Anzahl der am 1. Jänner eingeschriebenen Schülerinnen und Schüler zur Anzahl der in den beteiligten Gebietskörperschaften wohnhaften Schülerinnen und Schüler. Bei Berufsschulen ist für die Ermittlung der Schülerinnen- und Schülerzahl die Gesamtzahl der in den beteiligten Gebietskörperschaften beschäftigten Lehrlingen und wohnhaften berufsschulpflichtigen Personen in Ausbildungsverhältnissen und Personen, die zum Besuch der Berufsschule berechtigt sind, maßgeblich, die im Kalenderjahr die Berufsschule besucht haben.
+(7) Bei Mittelschulen und Klassen an Mittelschulen (§ 17b Abs. 1 bis 3) sowie bei Polytechnischen Schulen oder Klassen an Polytechnischen Schulen nach § 23 Abs. 2 mit eigenem Berechtigungssprengel sind die Beiträge zum Schulsachaufwand hinsichtlich der dem Berechtigungssprengel angehörenden Gebietskörperschaften ausgehend von einer um 50% verminderten Berechnungsquote (Abs. 6) zu ermitteln. Die gesetzlichen Schulerhalter der Schulen des Pflichtsprengels haben diesen Gebietskörperschaften gegenüber Anspruch auf zusätzliche Beiträge zum Schulsachaufwand. Diese Beiträge sind ausgehend von der Zahl der Schülerinnen und Schüler der betreffenden Schule für die die jeweilige Gebietskörperschaft beitragspflichtig ist, und der um 50% verminderten Berechnungsquote (Abs. 6) für die jeweilige Schule des Pflichtsprengels zu ermitteln. Die gesetzlichen Schulerhalter haben einander die für die Abrechnung des Schulsachaufwandes nach dieser Bestimmung erforderlichen Informationen und Daten bis spätestens 31. Jänner zur Verfügung zu stellen.
+(8) Bei ganztägigen Schulformen sind - ausgehend von der Zahl der Schülerinnen und Schüler, die am 1. Jänner für die Tagesbetreuung angemeldet waren - die Beiträge für den Schulsachaufwand, der sich im Freizeitbereich der Tagesbetreuung durch die Bereitstellung der erforderlichen Lehrerinnen oder Lehrer, Erzieherinnen oder Erzieher, Freizeitpädagoginnen oder Freizeitpädagogen und anderen auf Grund besonderer Qualifikation zur Erfüllung der Aufgaben im Freizeitteil geeigneten Personen (§ 8 lit. j sublit. cc Schulorganisationsgesetz, BGBl. Nr. 242/1962) sowie die Vorsorge für die Verpflegung abzüglich der hiefür eingehobenen Beiträge ergibt, gesondert zu ermitteln.
+(9) Die Beiträge zum Schulsachaufwand für Sonderschulen sind im Falle des Abs. 4 lit. a jeweils zur Hälfte in sinngemäßer Anwendung des Abs. 6 zu ermitteln.
 (10) Gehört das Land ganz oder teilweise zum Sprengel einer öffentlichen Pflichtschule außerhalb des Landes, an deren gesetzliche Schulerhalterin oder gesetzlichen Schulerhalter es auf Grund von Vereinbarungen vorschussweise für die verpflichteten Gemeinden Schulerhaltungsbeiträge zum Schulsachaufwand leistet, kann es sich die vorschussweise geleisteten Beiträge von diesen Gemeinden ersetzen lassen. Die verpflichteten Gemeinden haben diesfalls innerhalb eines Monats nach Zustellung der Vorschreibung die anteiligen Beiträge zu entrichten. Im Übrigen finden die Bestimmungen dieses Gesetzes auf eine allfällige Beitragsleistung zum Schulsachaufwand für öffentliche Pflichtschulen außerhalb des Landes keine Anwendung.
-(11) Wenn für Gebietskörperschaften, die Schulerhaltungsbeiträge zum außerordentlichen Schulsachaufwand geleistet haben, durch eine nachträgliche Änderung in der Errichtung oder Erhaltung öffentlicher Pflichtschulen eine Unbilligkeit entsteht, kann die Landesregierung zum Ausgleich solcher Härten im Einzelfall durch Bescheid in angemessener Weise eine Rückerstattung geleisteter Schulerhaltungsbeiträge verfügen.
-(12) Eine Beitragsleistung zum außerordentlichen Schulsachaufwand für die Pflichtschulen des Landes findet nicht statt.
+(11) Wenn für Gebietskörperschaften, die Schulerhaltungsbeiträge zum Schulsachaufwand geleistet haben, durch eine nachträgliche Änderung in der Errichtung oder Erhaltung öffentlicher Pflichtschulen eine Unbilligkeit entsteht, kann die Landesregierung zum Ausgleich solcher Härten im Einzelfall durch Bescheid in angemessener Weise eine Rückerstattung geleisteter Schulerhaltungsbeiträge verfügen.
 
 ## § 43
 <!-- {"label":"§ 43","id":"LBG40014525","since":"2014-01-01","amended_by":"LGBl. Nr. 35/2013"} -->
@@ -826,7 +830,7 @@ Die Bildungsdirektion kann zur Erprobung von Schulzeitregelungen Schulversuche d
 Die bestehenden Hauptschulen werden beginnend mit dem Schuljahr 2012/2013 nach Maßgabe des § 130a Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Gesetzes BGBl. I Nr. 129/2017, zu Neuen Mittelschulen weiterentwickelt. Dabei ist vom Fortbestand der bestehenden Schulen (Schulstandorte) auszugehen; jeweils bestehende Bewilligungen erstrecken sich fortan auf die Neue Mittelschule. Gleiches gilt für die Überleitung einer Neuen Mittelschule in eine Mittelschule mit 1. September 2020.
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40027123","since":"2024-10-29","amended_by":"LGBl. Nr. 74/2024"} -->
+<!-- {"label":"§ 58","id":"LBG40027455","since":"2025-01-01","amended_by":"LGBl. Nr. 98/2024"} -->
 
 **§ 58**
 **Wirksamkeitsbeginn, Außerkrafttreten früherer Rechtsvorschriften**
@@ -873,19 +877,20 @@ hinsichtlich der 4. und 8. Schulstufe mit 1. September 1997,
 (20) § 28 Abs. 2b, § 40 Abs. 1 und § 59 in der Fassung des Gesetzes LGBl. Nr. 81/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (21) § 27 Abs. 2 und 2a, § 36 Abs. 2, §§ 51, 52, 53 und 59 in der Fassung des Gesetzes LGBl. Nr. 55/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (22) § 3a in der Fassung des Gesetzes LGBl. Nr. 74/2024 tritt mit 31. Dezember 2024 in Kraft.
+(23) § 31 Abs. 2, §§ 41, 41a, 42 Abs. 2, 3, 5 bis 9 und 11 sowie § 59 in der Fassung des Gesetzes LGBl. Nr. 98/2024 treten mit 1. Jänner 2025 in Kraft; gleichzeitig entfällt § 42 Abs. 12. Auf im Zeitpunkt des Inkrafttretens dieses Gesetzes bereits bei der Bildungsdirektion für Burgenland anhängige oder abgeschlossene Verfahren nach Abschnitt III sind die Bestimmungen des Burgenländischen Pflichtschulgesetzes 1995 - Bgld. PflSchG 1995, LGBl. Nr. 36/1995, in der Fassung des Gesetzes LGBl. Nr. 74/2024, weiterhin anzuwenden. Vor Inkrafttreten des Gesetzes LGBl. Nr. 98/2024 geschlossene schriftliche Vereinbarungen gemäß § 42 Abs. 1 Bgld. PflSchG 1995 bleiben unberührt.
 
 ## § 59
-<!-- {"label":"§ 59","id":"LBG40026920","since":"2024-09-06","amended_by":"LGBl. Nr. 55/2024"} -->
+<!-- {"label":"§ 59","id":"LBG40027456","since":"2025-01-01","amended_by":"LGBl. Nr. 98/2024"} -->
 
 **§ 59**
 **Verweisungen**
 Soweit in diesem Landesgesetz auf Bundesgesetze verwiesen wird, sind diese, wenn nicht eine bestimmte Fassung angeführt ist, in folgender Fassung anzuwenden:
-- 1. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023;
+- 1. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2024;
 - 2. Pflichtschulerhaltungs-Grundsatzgesetz, BGBl. Nr. 163/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023;
-- 3. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 166/2023;
-- 4. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023;
+- 3. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2024;
+- 4. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2024;
 - 5. Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022;
-- 6. Schulunterrichtsgesetz - SchUG, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2023;
+- 6. Schulunterrichtsgesetz - SchUG, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2024;
 - 7. Minderheiten-Schulgesetz für das Burgenland, BGBl. Nr. 641/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018.
 
 ## Art. 2
