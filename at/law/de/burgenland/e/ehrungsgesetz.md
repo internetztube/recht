@@ -13,10 +13,10 @@ language_status: "official"
 # Burgenländisches Ehrungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40009278","since":"2009-05-06"} -->
+<!-- {"label":"§ 1","id":"LBG40027386","since":"2025-01-01","amended_by":"LGBl. Nr. 85/2024"} -->
 
 **§ 1**
-Das Land Burgenland kann Personen anlässlich von bestimmten Geburtstags- und Hochzeitsjubiläen sowie für besondere soziale Handlungen ehren.
+Das Land Burgenland kann Personen anlässlich von Geburten, bestimmten Geburtstags- und Hochzeitsjubiläen sowie für besondere soziale Handlungen ehren.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40009279","since":"2009-05-06"} -->
