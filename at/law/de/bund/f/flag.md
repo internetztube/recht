@@ -794,7 +794,7 @@ Diese Forderungen sind ausschließlich zur Aufrechnung gegen Abgänge des Ausgle
 Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40259144","since":"2024-01-01","amended_by":"BGBl. I Nr. 200/2023"} -->
+<!-- {"label":"§ 41","id":"NOR40259145","since":"2025-01-01","amended_by":"BGBl. I Nr. 200/2023"} -->
 
 § 41. (1) Den Dienstgeberbeitrag haben alle Dienstgeber zu leisten, die im Bundesgebiet Dienstnehmer beschäftigen; als im Bundesgebiet beschäftigt gilt ein Dienstnehmer auch dann, wenn er zur Dienstleistung ins Ausland entsendet ist.
 (2) Dienstnehmer sind Personen, die in einem Dienstverhältnis im Sinne des § 47 Abs. 2 des Einkommensteuergesetzes 1988 stehen, freie Dienstnehmer im Sinne des § 4 Abs. 4 ASVG, sowie an Kapitalgesellschaften beteiligte Personen im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
@@ -812,15 +812,7 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 - j) die in § 124b Z 447 lit. a des Einkommensteuergesetzes 1988 genannten Zulagen und Bonuszahlungen (Mitarbeiterprämie).
 Übersteigt die Beitragsgrundlage in einem Kalendermonat nicht den Betrag von 1 460 €, so verringert sie sich um 1 095 €.
 (5) Der Beitrag beträgt 4,5 v.H. der Beitragsgrundlage. Im Kalenderjahr 2017 beträgt der Beitrag 4,1 v.H. und ab dem Kalenderjahr 2018 3,9 v.H. der Beitragsgrundlage. Ab dem Kalenderjahr 2025 beträgt der Beitrag 3,7 v.H. der Beitragsgrundlage.
-(5a) In den Kalenderjahren 2023 und 2024 beträgt der Beitrag 3,7 v.H., soweit dies
-- 1. in einer anderen bundesgesetzlichen Vorschriften,
-- 2. in einer Dienstordnung der Gebietskörperschaften,
-- 3. in einer aufsichtsbehördlich genehmigten Dienst(Besoldungs)ordnung der Körperschaften des öffentlichen Rechts,
-- 4. in der vom Österreichischen Gewerkschaftsbund für seine Bediensteten festgelegten Arbeitsordnung,
-- 5. in einem Kollektivvertrag oder einer Betriebsvereinbarung, die auf Grund besonderer kollektivvertraglicher Ermächtigungen abgeschlossen worden ist,
-- 6. in einer Betriebsvereinbarung, die wegen Fehlens eines kollektivvertragsfähigen Vertragsteiles (§ 4 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974) auf der Arbeitgeberseite zwischen einem einzelnen Arbeitgeber und dem kollektivvertragsfähigen Vertragsteil auf der Arbeitnehmerseite abgeschlossen wurde, oder
-- 7. innerbetrieblich für alle Dienstnehmer oder bestimmte Gruppen von Dienstnehmern
-festgelegt ist.
+(Anm.: Abs. 5a aufgehoben durch Art. 2 Z 3, BGBl. I Nr. 163/2022)
 (6) Der Dienstgeberbeitrag wird nach Maßgabe des Bundesgesetzes, mit dem die Neugründung von Betrieben gefördert wird, BGBl. I Nr. 106/1999, nicht erhoben.
 (7) Die Steuerbefreiung nach § 50 Abs. 2 des Bundesbahngesetzes, BGBl. Nr. 825/1992, ist in Bezug auf den Dienstgeberbeitrag nicht anzuwenden.
 
