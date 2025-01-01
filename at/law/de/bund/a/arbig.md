@@ -52,7 +52,7 @@ language_status: "official"
 (6) Die Arbeitsinspektion darf für andere als die in diesem Bundesgesetz genannten Aufgaben nicht in Anspruch genommen werden, soweit nicht in anderen gesetzlichen Vorschriften für die Arbeitsinspektion ausdrücklich anderes angeordnet wird. Die Arbeitsinspektion darf insbesondere für Zwecke der Finanzverwaltung nicht in Anspruch genommen werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40232057","since":"2021-04-01","amended_by":"BGBl. I Nr. 61/2021"} -->
+<!-- {"label":"§ 4","id":"NOR40264547","since":"2025-01-01","amended_by":"BGBl. I Nr. 110/2024"} -->
 
 **Betreten und Besichtigen von Betriebsstätten und Arbeitsstellen**
 § 4. (1) Die Organe der Arbeitsinspektion sind zur Durchführung ihrer Aufgaben berechtigt, Betriebsstätten und Arbeitsstellen sowie die von Arbeitgebern/Arbeitgeberinnen den Arbeitnehmern/Arbeitnehmerinnen zur Verfügung gestellten Wohnräume und Unterkünfte sowie Wohlfahrtseinrichtungen jederzeit zu betreten und zu besichtigen. Dies gilt auch dann, wenn im Zeitpunkt der Besichtigung in der Betriebsstätte oder auf der Arbeitsstelle keine Arbeitnehmer/innen beschäftigt werden.
@@ -64,7 +64,7 @@ language_status: "official"
 (7) Dem Arbeitgeber/der Arbeitgeberin und der nach Abs. 5 beauftragten Person steht es frei, das Arbeitsinspektionsorgan bei der Besichtigung zu begleiten. Auf Verlangen des Arbeitsinspektionsorgans sind sie verpflichtet, entweder selbst an der Besichtigung teilzunehmen oder eine ausreichend informierte Person zu beauftragen, ihn/sie bei der Besichtigung zu vertreten. Der Arbeitgeber/die Arbeitgeberin hat dafür zu sorgen, daß diese Person den Arbeitsinspektionsorganen die erforderlichen Auskünfte (§ 7) erteilt sowie Einsicht in die Unterlagen (§ 8) gewährt.
 (8) Den Besichtigungen durch Arbeitsinspektionsorgane sind die Organe der Arbeitnehmerschaft beizuziehen. Außerdem sind den Besichtigungen die Sicherheitsvertrauenspersonen sowie nach Möglichkeit die Sicherheitsfachkräfte und Arbeitsmediziner/innen in dem durch deren Tätigkeit gebotenen Umfang beizuziehen. Auf deren Verlangen sind sie den Besichtigungen jedenfalls beizuziehen. Diese Personen und Organe sind vom Arbeitgeber/von der Arbeitgeberin oder von der nach Abs. 5 beauftragten Person von der Anwesenheit des Arbeitsinspektionsorgans unverzüglich zu verständigen.
 (9) Durch die Verständigung gemäß Abs. 6 und 8 sowie durch die Teilnahme der in Abs. 7 und 8 genannten Personen und Organe darf der Beginn der Besichtigung nicht unnötig verzögert werden. Die Arbeitsinspektionsorgane sind berechtigt, eine Besichtigung auch dann vorzunehmen, wenn diese Personen und Organe daran nicht teilnehmen.
-(10) Die Organe der Arbeitsinspektion sind zur Durchführung ihrer Aufgaben nicht berechtigt, Wohnungen von Arbeitnehmerinnen und Arbeitnehmern im Homeoffice zu betreten.
+(10) Die Organe der Arbeitsinspektion sind zur Durchführung ihrer Aufgaben nicht berechtigt, Wohnungen von Arbeitnehmerinnen und Arbeitnehmern in Telearbeit zu betreten.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40026102","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
