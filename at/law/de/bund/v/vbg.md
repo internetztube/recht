@@ -652,7 +652,7 @@ tritt.
 <!-- {"label":"§ 25","id":"NOR40265661","since":"2025-01-01","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Vorschuß und Geldaushilfe**
-§ 25. (1) Dem Vertragsbediensteten kann auf Ansuchen ein Vorschuss bis zur Höhe von höchstens 7 300 € gewährt werden, wenn er
+§ 25. (1) Dem Vertragsbediensteten kann auf Ansuchen ein Vorschuss bis zur Höhe von höchstens 12 000 € gewährt werden, wenn er
 - 1. unverschuldet in Notlage geraten ist oder
 - 2. sonst berücksichtigungswürdige Gründe vorliegen.
 Die Gewährung eines Vorschusses kann von Sicherstellungen abhängig gemacht werden.
@@ -2932,6 +2932,36 @@ der Verwendungsgruppe K 6 die Entlohnungsgruppe k 6.
 einschließlich unmittelbar daran anschließender dienstfreier Tage bleiben außer Betracht. Fallen Zeiträume nach Z 1 oder 2 in eine Abwesenheit im Sinne des ersten Satzes, verlängert sich die Monatsfrist oder verkürzt sich der Ruhenszeitraum im entsprechenden Ausmaß. Anspruch auf die Vergütung kann jedoch immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Monatsentgelt besteht.
 (3) Nicht vollbeschäftigte Vertragsbedienstete erhalten den ihrer Arbeitszeit entsprechenden Teil der Vergütung nach Abs. 1.
 
+## § 63a
+<!-- {"label":"§ 63a","id":"NOR40265684","since":"2025-01-01","amended_by":"BGBl. I Nr. 143/2024"} -->
+
+**Abschnitt Va**
+**Vertragsbedienstete des Gesundheits- und Krankenpflegedienstes**
+**Anwendungsbereich**
+§ 63a. (1) Dieser Abschnitt ist auf die Vertragsbediensteten des Gesundheits- und Krankenpflegedienstes anzuwenden (Entlohnungsschema gk).
+(2) Dem Entlohnungsschema der Vertragsbediensteten des Gesundheits- und Krankenpflegedienstes (Entlohnungsschema gk) kann nur angehören, wer
+- 1. die Voraussetzungen
+  - a) des Gesundheits- und Krankenpflegegesetzes (GuKG), BGBl. I Nr. 108/1997, oder
+  - b) des Hebammengesetzes, BGBl. Nr. 310/1994,
+für die Ausübung einer in diesen Bundesgesetzen geregelten Tätigkeit erfüllt,
+- 2. die betreffende Tätigkeit tatsächlich ausübt und
+- 3. nicht nach § 61 Abs. 15 WG 2001 zur Ausübung einer Unteroffiziersfunktion herangezogen ist.
+(3) Auf das Entlohnungsschema gk ist, soweit in diesem Abschnitt nicht anderes bestimmt ist, Abschnitt I anzuwenden. Nicht anzuwenden sind jedoch die Bestimmungen des Abschnittes I, die sich ausdrücklich auf die Entlohnungsschemata I oder II beziehen.
+
+## § 63b
+<!-- {"label":"§ 63b","id":"NOR40265685","since":"2025-01-01","amended_by":"BGBl. I Nr. 143/2024"} -->
+
+§ 63b. Die in § 231a Abs. 1 Z 1 lit. a und d BDG 1979 und in der Anlage 1 zum BDG 1979 geregelten Ernennungserfordernisse für die Beamtinnen und Beamten des Krankenpflegedienstes gelten als Voraussetzungen für die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas gk. Hierbei entsprechen
+der Verwendungsgruppe K 3 die Entlohnungsgruppe gk3,
+der Verwendungsgruppe K 4 die Entlohnungsgruppe gk4.
+
+## § 63c
+<!-- {"label":"§ 63c","id":"NOR40265686","since":"2025-01-01","amended_by":"BGBl. I Nr. 143/2024"} -->
+
+**Verwendungsbezeichnungen**
+§ 63c. (1) Für die Vertragsbediensteten des Gesundheits- und Krankenpflegedienstes sind die in § 231c Abs. 1 BDG 1979 festgelegten Amtstitel als Verwendungsbezeichnungen vorgesehen, wobei an die Stelle der Verwendungsgruppen K 3 und K 4 die Entlohnungsgruppen gk3 und gk4 treten.
+(2) Bei der Verwendung als Direktorin oder Direktor einer Schule für Gesundheits- und Krankenpflege nach dem GuKG ist die Verwendungsbezeichnung „Direktorin“ oder „Direktor“ vorgesehen.
+
 ## § 64
 <!-- {"label":"§ 64","id":"NOR12116829","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
@@ -4268,6 +4298,12 @@ ist mit Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kul
 
 **Ausgleichstaxe nach dem Behinderteneinstellungsgesetz**
 § 96b. Die dem Dienstgeber Republik Österreich zentral zu verrechnende Ausgleichstaxe nach § 9 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, ist von der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport nach dem Verursacherprinzip je Kalenderjahr im Nachhinein den einzelnen Bundesministerien weiterzuverrechnen. Diese Bestimmung ist abweichend von § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
+
+## § 96c
+<!-- {"label":"§ 96c","id":"NOR40265695","since":"2025-01-01","amended_by":"BGBl. I Nr. 143/2024"} -->
+
+**Übergangsbestimmungen für Vertragsbedienstete des Krankenpflegedienstes**
+§ 96c. Abschnitt V ist nur auf jene Vertragsbediensteten anwendbar, die am 31. Dezember 2024 den Entlohnungsgruppen k3 und k4 des Entlohnungsschemas des Krankenpflegedienstes (k) angehören.
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR12116851","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
