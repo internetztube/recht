@@ -79,11 +79,11 @@ angeboten und organisiert werden.
 (2) Derartige Schulungsteile können nach Maßgabe des §29 Abs.1 Z1 auf die Jv-Grundausbildung angerechnet werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40119000","since":"2010-07-01"} -->
+<!-- {"label":"§ 7","id":"NOR40266381","since":"2025-01-01","amended_by":"BGBl. II Nr. 320/2024"} -->
 
 **Zulassungsvoraussetzungen**
 § 7. Voraussetzungen für die Zulassung zum Jv-Ausbildungslehrgang sind:
-- 1. der erfolgreiche Abschluss von Vorausbildungen in Gestalt
+- 1. der erfolgreiche Abschluss des Grundlehrgangs nach den Bestimmungen des III. Abschnitts des Rechtspflegergesetzes, BGBl. Nr. 560/1985;
   - a) einer Grundausbildung für den (qualifizierten) mittleren Dienst (§ 31 Abs. 8),
   - b) einer Grundausbildung für den Fachdienst (§ 31 Abs. 9) und
   - c) eines Grundlehrgangs nach den Bestimmungen des III. Abschnitts des Rechtspflegergesetzes, BGBl. Nr. 560/1985;
