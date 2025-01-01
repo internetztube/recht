@@ -101,8 +101,9 @@ sie umfassen die zusätzlichen Kosten, die über die üblichen, mit der Durchfü
 (2) Der Beamtin oder dem Beamten gebührt gegen Nachweis der Ersatz der Kosten für die erste Wagenklasse, wenn die Reisedauer mit der Eisenbahn mehr als drei Stunden beträgt. Liegt die Reisedauer darunter, gebührt der Ersatz nur dann, wenn die vorgesetzte Dienststelle bestätigt, dass die Benützung der ersten Wagenklasse im dienstlichen Interesse liegt.
 (2a) Bei Eisenbahnfahrten mit Nachtzügen gebührt gegen Nachweis der Ersatz der Kosten für die Benützung eines Einzelabteils, wenn die vorgesetzte Dienststelle bestätigt, dass die Benützung des Einzelabteils im dienstlichen Interesse liegt.
 (3) Der Beamtin oder dem Beamten sind für Eisenbahnfahrten entweder die entsprechenden Fahrausweise oder, wenn dies zweckmäßiger und die Vollziehbarkeit sichergestellt ist, sonstige Tarifermäßigungen zur Verfügung zu stellen.
-(4) Auf Verlangen der Beamtin oder des Beamten ist anstelle der nachzuweisenden Auslagen für die Beförderung mit einem oder mehreren Massenbeförderungsmitteln ein Beförderungszuschuss auszuzahlen. Dieser beträgt je Wegstrecke für die ersten 50 Kilometer 0,20 Euro je Kilometer, für die weiteren 250 Kilometer 0,10 Euro je Kilometer und für jeden weiteren Kilometer 0,05 Euro. Insgesamt darf der Beförderungszuschuss 52,00 Euro nicht übersteigen. Bei Weglängen bis acht Kilometer beträgt der Beförderungszuschuss 1,64 Euro je Wegstrecke. Für die Ermittlung der Weglänge ist die kürzeste Wegstrecke maßgebend. Der Ersatz der Kosten für die Benützung der Massenbeförderungsmittel ist mit Ausnahme des Ersatzes der Kosten nach Abs. 2 und 2a damit abgegolten. Allfällige Ansprüche auf Ersatz von Beförderungskosten für Reise- oder Dienstgepäck werden davon nicht berührt.
-(5) Die Beträge nach Abs. 4 erhöhen sich für die ersten 50 Kilometer auf 0,30 Euro je Kilometer, für die weiteren 250 Kilometer auf 0,15 Euro je Kilometer und für jeden weiteren Kilometer auf 0,08 Euro, wenn die Beamtin oder der Beamte glaubhaft macht, dass für die Reisebewegung Massenbeförderungsmittel im Sinne des § 6 Abs. 1 benutzt wurden. Insgesamt darf der erhöhte Beförderungszuschuss 79,70 Euro nicht übersteigen.
+(4) Auf Verlangen der Beamtin oder des Beamten ist anstelle der nachzuweisenden Auslagen für die Beförderung mit einem oder mehreren Massenbeförderungsmitteln ein Beförderungszuschuss auszuzahlen. Dieser beträgt je Wegstrecke für die ersten 50 Kilometer 0,26 Euro je Kilometer, für die weiteren 250 Kilometer 0,13 Euro je Kilometer und für jeden weiteren Kilometer 0,07 Euro. Insgesamt darf der Beförderungszuschuss 69,30 Euro nicht übersteigen. Bei Weglängen bis acht Kilometer beträgt der Beförderungszuschuss 2 Euro je Wegstrecke. Für die Ermittlung der Weglänge ist die kürzeste Wegstrecke maßgebend. Der Ersatz der Kosten für die Benützung der Massenbeförderungsmittel ist mit Ausnahme des Ersatzes der Kosten nach Abs. 2 und 2a damit abgegolten. Allfällige Ansprüche auf Ersatz von Beförderungskosten für Reise- oder Dienstgepäck werden davon nicht berührt.
+(5) Die Beträge nach Abs. 4 erhöhen sich für die ersten 50 Kilometer auf 0,50 Euro je Kilometer, für die weiteren 250 Kilometer auf 0,20 Euro je Kilometer und für jeden weiteren Kilometer auf 0,10 Euro, wenn die Beamtin oder der Beamte glaubhaft macht, dass für die Reisebewegung Massenbeförderungsmittel im Sinne des § 6 Abs. 1 benutzt wurden. Insgesamt darf der erhöhte Beförderungszuschuss 109,00 Euro nicht übersteigen.
+(6) Die Summe der Beförderungszuschüsse darf pro Kalenderjahr höchstens 2.450,00 Euro betragen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40125132","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -125,11 +126,9 @@ sie umfassen die zusätzlichen Kosten, die über die üblichen, mit der Durchfü
   - b) der Ort der Dienstverrichtung nicht zeitgerecht
 erreicht werden kann und ein Dienstkraftfahrzeug nicht zur Verfügung steht oder
 - 2. der Beamtin oder dem Beamten die Benützung von Massenbeförderungsmitteln im Sinne des § 6 Abs. 1 nicht zumutbar ist.
-(3) Die besondere Entschädigung gemäß Abs. 2 beträgt:
-- 1. für Motorfahrräder und Motorräder je Fahrkilometer 0,24 €
-- 2. für Personen- und Kombinationskraftwagen je Fahrkilometer 0,42 €
-(4) Für jede Person, deren Mitbeförderung in einem Personen- oder Kombinationskraftwagen dienstlich notwendig ist, gebührt ein Zuschlag von 0,05 € je Fahrkilometer.
-(5) Bei Benützung eines eigenen Fahrrades gelten die Bestimmungen über das Kilometergeld (§ 11).
+(3) Die besondere Entschädigung gemäß Abs. 2 beträgt für Motorfahrräder und Motorräder sowie für Personen- und Kombinationsfahrzeuge 0,50 Euro je Fahrkilometer.
+(4) Für jede Person, deren Mitbeförderung in einem Personen- oder Kombinationskraftwagen dienstlich notwendig ist, gebührt ein Zuschlag von 0,15 € je Fahrkilometer.
+(5) Bei Benützung eines eigenen Fahrrads gelten die Bestimmungen über das Kilometergeld (§ 11) mit der Maßgabe, dass 0,50 € je Fahrkilometer gebühren.
 (6) Bei Benützung eines dem Beamten unentgeltlich zur Verfügung gestellten Kraftfahrzeuges gebührt keine Reisekostenvergütung.
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 111/2010)
 (8) Patrouillengänge und Dienstgänge der Beamten des Exekutivdienstes und der Wache- und sonstigen Aufsichts- und Schutzorgane sowie Zustellgänge aller Art begründen keinen Anspruch auf eine Entschädigung nach Abs. 2 bis 7.
@@ -137,7 +136,7 @@ erreicht werden kann und ein Dienstkraftfahrzeug nicht zur Verfügung steht oder
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40265516","since":"2025-01-01","amended_by":"BGBl. I Nr. 144/2024"} -->
 
-§ 11. (1) Wenn bei einer Dienstreise mangels eines Massenbeförderungsmittels oder anderer Beförderungsmittel Wegstrecken von mehr als zwei Kilometern zu Fuß zurückgelegt werden müssen, gebührt dem Beamten ein Kilometergeld. Das Kilometergeld beträgt für die auf solche Art zurückgelegten Wegstrecken 0,38 € je Kilometer. Für die Ermittlung der Länge der Wegstrecken, für die das Kilometergeld gebührt, ist die kürzeste gangbare Verbindung maßgebend. Ist die Länge der zurückgelegten Wegstrecken, für die das Kilometergeld gebührt, nicht feststellbar, so ist für jede Viertelstunde der Bewegung eine Vergütung in der Höhe des Kilometergeldes für einen Kilometer zu leisten.
+§ 11. (1) Wenn bei einer Dienstreise mangels eines Massenbeförderungsmittels oder anderer Beförderungsmittel Wegstrecken von mehr als einem Kilometer zu Fuß zurückgelegt werden müssen, gebührt dem Beamten ein Kilometergeld. Das Kilometergeld beträgt für die auf solche Art zurückgelegten Wegstrecken 0,38 € je Kilometer. Für die Ermittlung der Länge der Wegstrecken, für die das Kilometergeld gebührt, ist die kürzeste gangbare Verbindung maßgebend. Ist die Länge der zurückgelegten Wegstrecken, für die das Kilometergeld gebührt, nicht feststellbar, so ist für jede Viertelstunde der Bewegung eine Vergütung in der Höhe des Kilometergeldes für einen Kilometer zu leisten.
 (2) Das Kilometergeld gebührt auch dann, wenn ein Massenbeförderungsmittel zwar vorhanden ist, aber nach Lage der Verhältnisse nicht benützt werden kann oder durch die Zurücklegung der betreffenden Wegstrecke ohne Benützung eines Massenbeförderungsmittels die Dauer der Dienstreise wesentlich abgekürzt wird.
 (3) Die Bestimmungen des § 10 Abs. 8 finden auf das Kilometergeld sinngemäß Anwendung.
 (4) Bei Bergbesteigungen entspricht der Strecke von einem Kilometer ein Höhenunterschied von 75 Metern im An- oder Abstieg.
@@ -164,9 +163,9 @@ Richten sich die Beförderungskosten nach der Stückzahl, so gelten 30 kg als zw
 **Reisezulage**
 § 13. (1) Die Reisezulage umfasst
 - 1. die Tagesgebühr
-  - a) nach Tarif I in der Höhe von 26,4 € oder
-  - b) nach Tarif II in der Höhe von 19,8 € und
-- 2. die Nächtigungsgebühr in der Höhe von 15 €.
+  - a) nach Tarif I in der Höhe von 30 € oder
+  - b) nach Tarif II in der Höhe von 22 € und
+- 2. die Nächtigungsgebühr in der Höhe von 17 €.
 (2) Die Tagesgebühr wird nach Tarif I berechnet:
 - a) für die Dauer der Reisebewegung (Hinreise, Weiterreise, Rückreise), ausgenommen die Reisebewegung gemäß Abs. 3 lit. a;
 - b) für die ersten 30 Tage des Aufenthaltes in derselben Ortsgemeinde; bei Dienstreisen innerhalb des politischen Bezirkes, in dessen Gebiet der Dienstort oder der Ort der Dienstzuteilung des Beamten liegt (Bezirksreisen), jedoch nur dann, wenn hiebei ein Anspruch auf Nächtigungsgebühr erwächst.
