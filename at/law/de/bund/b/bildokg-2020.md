@@ -149,7 +149,7 @@ nach dem Abgang der Schülerin oder des Schülers von der Bildungseinrichtung au
 (8) Die Bundesanstalt „Statistik Österreich“ hat hinsichtlich der gemäß § 18 Abs. 2 für Zwecke der Bundesstatistik zum Bildungswesen übermittelten Daten in jedem Datensatz spätestens 60 Jahre nach der letzten Datenmeldung zu dieser Schülerin oder diesem Schüler bzw. dieser oder diesem Studierenden den Personenbezug zu löschen. Davon abweichend ist der Personenbezug zum Datum gemäß § 18 Abs. 2 Z 1 lit. o spätestens 20 Jahre nach der letzten Datenmeldung zu dieser Schülerin oder diesem Schüler zu löschen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40264680","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+<!-- {"label":"§ 5","id":"NOR40264696","since":"2025-01-01","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **2. Abschnitt**
 **Datenverarbeitungen hinsichtlich der Schülerinnen und Schüler**
@@ -178,7 +178,7 @@ automationsunterstützt im Rahmen einer Online-Abfrage unter Verwendung des bere
 - 16. das von den Erziehungsberechtigten bzw. von der Schülerin oder dem Schüler angegebene Religionsbekenntnis;
 - 17. einen festgestellten sonderpädagogischen Förderbedarf;
 - 18. die Inanspruchnahme einer Ausbildung gemäß § 8b Abs. 1 oder 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969;
-- 19. mit dem Schulbesuch zusammenhängende Daten über die Sprachen der Schülerinnen und Schüler (Erstsprachen, im Alltag gebrauchte Sprachen), die Form der Sprachförderung in der Unterrichtssprache Deutsch, die Verletzung der Schulpflicht, die Teilnahme an Unterrichts- und Betreuungsangeboten, insbesondere dem Erstsprachenunterricht,, die Schul- bzw. Unterrichtsorganisation sowie den Bildungsverlauf, den Schulerfolg, insbesondere den Erfolg bei abschließenden Prüfungen, Externistenprüfungen, die einer abschließenden Prüfung entsprechen, sowie bei der Berufsreifeprüfung, sowie Informationen aus den Kompetenzerhebungen, gemäß Anlage 1 und
+- 19. mit dem Schulbesuch zusammenhängende Daten über die Sprachen der Schülerinnen und Schüler (Erstsprachen, im Alltag gebrauchte Sprachen), die Form der Sprachförderung in der Unterrichtssprache Deutsch, die Verletzung der Schulpflicht, die Teilnahme an Unterrichts- und Betreuungsangeboten, insbesondere dem Erstsprachenunterricht, die Teilnahme an der Sommerschule, die Schul- bzw. Unterrichtsorganisation sowie den Bildungsverlauf, den Schulerfolg, insbesondere den Erfolg bei abschließenden Prüfungen, Externistenprüfungen, die einer abschließenden Prüfung entsprechen, sowie bei der Berufsreifeprüfung, sowie Informationen aus den Kompetenzerhebungen, gemäß Anlage 1 und
 - 20. andere für Vollzugsaufgaben an der Schule notwendige Daten gemäß Anlage 2.
 (2) Im Fall der Ablegung einer Externistenprüfung gemäß § 42 SchUG oder § 42 SchUG-BKV, einer Studienberechtigungsprüfung gemäß 8c des Schulorganisationsgesetzes, einer Berufsreifeprüfung als Externistenprüfung gemäß § 1 Abs. 3 BRPG (einschließlich der an anerkannten Lehrgängen gemäß § 8 BRPG durchgeführten Teilprüfungen), einer Pflichtschulabschluss-Prüfung als Externistenprüfung gemäß § 1 Abs. 2 des Pflichtschulabschluss-Prüfungs-Gesetzes, BGBl. I Nr. 72/2012, (einschließlich der an anerkannten Lehrgängen gemäß § 8 des Pflichtschulabschluss-Prüfungs-Gesetzes durchgeführten Teilprüfungen) sowie im Fall der Ablegung einer Prüfung gemäß den §§ 11 Abs. 4, 13 Abs. 3 und 22 Abs. 4 des Schulpflichtgesetzes 1985, BGBl. Nr. 76/1985, hat die Schulleiterin oder der Schulleiter sowie die Leiterin oder der Leiter eines Erwachsenenbildungsinstituts jener Bildungseinrichtung, an der die Externistenprüfung bzw. die Teilprüfung durchgeführt wird, die Prüfungskandidatinnen und -kandidaten evident zu halten. Die Schulleiterin oder der Schulleiter sowie die Leiterin oder der Leiter eines Erwachsenenbildungsinstituts hat zu Zwecken der Prüfungskommission sowie der Gesamtevidenz nach Maßgabe der technischen Möglichkeiten automationsunterstützt prüfungskandidatinnen- und prüfungskandidatenbezogene Daten gemäß Abs. 1 Z 1 bis 10, 12, 13 und 15, gemäß Anlage 3 – bei Erwachsenenbildungsinstituten die Erwachsenenbildungsinstitutskennzahl statt der Schulkennzahl – zu verarbeiten.
 (3) Die zuständige Bildungsdirektorin oder der zuständige Bildungsdirektor hat für Zwecke der Ermittlung der der allgemeinen Schulpflicht unterliegenden Schülerinnen und Schüler gemäß § 16 des Schulpflichtgesetzes 1985 nach Maßgabe der technischen Möglichkeiten automationsunterstützt folgende Daten hinsichtlich der Teilnahme an einem gleichwertigen Unterricht gemäß § 11 Abs. 1 und 2 sowie § 13 Abs. 1 und 2 des Schulpflichtgesetzes 1985 schülerinnen- und schülerbezogen zu verarbeiten:
@@ -521,7 +521,7 @@ zu übermitteln. Die Daten werden grundsätzlich in kategorisierter Form übermi
 (3) Die näheren Bestimmungen zu den Stichtagen, zu den Verfahrensabläufen, zur Ausdifferenzierung der zu liefernden Daten, zu technischen Verfahren und Formaten der Datenübermittlung, zu den Datensicherheitsmaßnahmen sowie zur Kennzeichnung der Schulstandorte, Schulstufen und Klassen sind durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers festzulegen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40264686","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+<!-- {"label":"§ 18","id":"NOR40264698","since":"2025-01-01","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **6. Abschnitt**
 **Bundesstatistik zum Bildungswesen und Bildungsstandregister**
@@ -533,7 +533,7 @@ zu übermitteln. Die Daten werden grundsätzlich in kategorisierter Form übermi
 - 4. die Anzahl der Abschlüsse, gegliedert nach Ausbildungsarten, -formen und -fachrichtungen;
 - 5. die Schülerströme zwischen den einzelnen Ausbildungsangeboten und innerhalb derselben (Verlaufsstatistik) und
 - 6. die Verweildauer im Bildungssystem.
-Die Bundesanstalt „Statistik Österreich“ hat die Ergebnisse der Statistik entsprechend den §§ 19 und 30 des Bundesstatistikgesetzes 2000 zu veröffentlichen, wobei die Veröffentlichung unter Angabe von Name oder Bezeichnung und Adresse der Bildungseinrichtung für Zwecke der Qualitätssicherung, der Bildungsplanung und der Raumordnung zulässig ist, ausgenommen Daten gemäß Abs. 1 Z 2 und 3 für Bildungseinrichtungen gemäß § 2 Z 1 bis 3 und 5.
+Die Bundesanstalt „Statistik Österreich“ hat die Ergebnisse der Statistik entsprechend den §§ 19 und 30 des Bundesstatistikgesetzes 2000 zu veröffentlichen, wobei die Veröffentlichung unter Angabe von Name oder Bezeichnung und Adresse der Bildungseinrichtung für Zwecke der Qualitätssicherung, der Bildungsplanung und der Raumordnung zulässig ist, ausgenommen Daten gemäß Abs. 1 Z 2 bis 4 für Bildungseinrichtungen gemäß § 2 Z 1 bis 3 und 5.
 (2) Zum Zweck der Erstellung der Statistik gemäß Abs. 1 haben die Leiterinnen und Leiter der Bildungseinrichtungen gemäß § 2 Z 1 bis 3 und 5, der postsekundären Bildungseinrichtungen gemäß § 2 Z 4 sowie die Bildungsdirektorinnen und Bildungsdirektoren gemäß § 5 Abs. 3 und 4 folgende Daten, soweit sie anfallen, zu den durch Verordnung gemäß Abs. 3 festgesetzten Stichtagen und Berichtsterminen der Bundesanstalt „Statistik Österreich“ zu übermitteln:
 - 1. in Bezug auf Schülerinnen und Schüler:
   - a) die Schulkennzahl,
@@ -702,7 +702,7 @@ berechtigt, die genannten Daten im Wege des Dachverbandes der österreichischen 
 betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40264700","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+<!-- {"label":"Anl. 1","id":"NOR40264701","since":"2025-01-01","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Anlage 1 zu § 5 Abs. 1 Z 19**
 **Verarbeitung von Daten im Zusammenhang mit dem Schulbesuch:**
@@ -720,6 +720,7 @@ Die Schulleiterin oder der Schulleiter hat insbesondere folgende Daten gemäß �
 - 9. die Teilnahme an Unterrichts- und Betreuungsangeboten, insbesondere am Erstsprachenunterricht;
 - 10. Form der Sprachförderung in der Unterrichtssprache Deutsch;
 - 11. den Besuch des Betreuungsteiles ganztägiger Schulformen unter Angabe der Anzahl der angemeldeten Schultage (alle Schultage oder einzelne Tage einer Woche) und die Organisationsform der besuchten ganztägigen Schulform;
+- 11a. die Teilnahme an der Sommerschule gemäß § 8i SchOG bzw. § 8a Abs. 5 Land- und forstwirtschaftliches Bundesschulgesetz;
 - 12. Verfahren und Maßnahmen im Zusammenhang mit Schulpflichtverletzungen gemäß dem Schulpflichtgesetz 1985;
 - 13. die Ergebnisse der abschließenden Prüfungen Abschlussprüfungen, Diplomprüfungen, Externistenprüfungen, die einer abschließenden Prüfung, einer Abschlussprüfung oder Diplomprüfung entsprechen, sowie der Berufsreifeprüfung, einschließlich der Ergebnisse der standardisierten Prüfungsgebiete auf Aufgabenebene;
 - 14. Leistungsdaten aus verpflichtenden und ergänzenden Kompetenzerhebungen.
@@ -770,7 +771,7 @@ Die Leiterin oder der Leiter einer Bildungseinrichtung, an der eine Externistenp
   - d) die Anzahl der Wiederholungen von Teilprüfungen (§§ 5, 9 des Pflichtschulabschluss-Prüfungs-Gesetzes).
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40264704","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+<!-- {"label":"Anl. 5","id":"NOR40264705","since":"2025-01-01","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Anlage 5 zu § 7 Abs. 4**
 **Verarbeitung von Daten der Gesamtevidenz der Schülerinnen und Schüler:**
@@ -817,6 +818,7 @@ Die Schulleiterin oder der Schulleiter hat folgende Daten gemäß § 7 Abs. 4 sc
 - 26. die Teilnahme an Unterrichts- und Betreuungsangeboten, insbesondere am Erstsprachenunterricht;
 - 27. die Form der Sprachförderung in der Unterrichtssprache Deutsch;
 - 28. den Besuch des Betreuungsteiles ganztägiger Schulformen unter Angabe der Anzahl der angemeldeten Schultage (alle Schultage oder einzelne Tage einer Woche) und die Organisationsform der besuchten ganztägigen Schulform;
+- 28a. die Teilnahme an der Sommerschule gemäß § 8i SchOG bzw. § 8a Abs. 5 Land- und forstwirtschaftliches Bundesschulgesetz;
 - 29. Verfahren und Maßnahmen im Zusammenhang mit Schulpflichtverletzungen gemäß dem Schulpflichtgesetz 1985.
 
 ## Anl. 6
