@@ -21,7 +21,7 @@ language_status: "official"
 (2) Ziel dieser Verordnung ist die Festsetzung der Höhe der Abgaben unter Berücksichtigung der marktpreisabhängigen Erhöhung gemäß § 22e Abs. 6 Bgld. RPG 2019 und unter Bedachtnahme auf die Leistung der Photovoltaik- und der Windkraftanlagen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40028608","since":"2024-12-20","amended_by":"LGBl. Nr. 76/2025"} -->
+<!-- {"label":"§ 2","id":"LBG40029567","since":"2025-01-01","amended_by":"LGBl. Nr. 58/2026"} -->
 
 **§ 2**
 **Bemessungsgrundlage**
@@ -42,6 +42,7 @@ language_status: "official"
 - 5. ab dem fünften Jahr der Abgabenpflicht: 1 400 Euro pro Megawatt
 (4) Die im Jahr 2023 zu entrichtende Abgabe für Windkraftanlagen wird gemäß § 22e Abs. 6 Bgld. RPG 2019 um 62,28% erhöht.
 (5) Die im Jahr 2024 zu entrichtende Abgabe für Windkraft- und Photovoltaikanlagen wird gemäß § 22e Abs. 6 Bgld. RPG 2019 um 19,41% erhöht.
+(6) Die im Jahr 2025 zu entrichtende Abgabe für Windkraft- und Photovoltaikanlagen wird gemäß § 22e Abs. 6 Bgld. RPG 2019 um 36,61% erhöht.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40025744","since":"2023-06-30"} -->
