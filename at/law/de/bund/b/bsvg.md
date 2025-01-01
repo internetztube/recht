@@ -2415,7 +2415,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 616,70 €)
 - i) nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, und dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, gewährte Grund- und Elternrenten, ein Drittel der nach dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964, gewährten Beschädigten- und Witwenrenten sowie die Elternrenten einschließlich einer allfälligen Zusatzrente (§§ 23 Abs. 3, 33 Abs. 1 bzw. 44 Abs. 1 und 45 Heeresversorgungsgesetz), ferner eine nach ausländischen Rechtsvorschriften gewährte Rentenleistung, die aus dem Anlaß des Kampfes oder des Einsatzes gegen den Nationalsozialismus gebührt;
 - k) Leistungen auf Grund der Bestimmungen des Teiles I des österreichisch-deutschen Finanz- und Ausgleichsvertrages, BGBl. Nr. 283/1962;
 - l) Leistungen auf Grund der Aufgabe, Übergabe, Verpachtung oder anderweitigen Überlassung eines land(forst)wirtschaftlichen Betriebes, wenn Abs. 7 bzw. Abs. 8 zur Anwendung gelangt;
-- m) Versehrtengeld nach § 149g Abs. 3;
+- m) Versehrtenrente (§§ 203 bis 205a, 209 und 210 ASVG sowie §§ 101 bis 104, 107 und 108 BKUVG), diese auch bei Abfindung (§§ 184 ASVG sowie 95 BKUVG), Betriebsrente (§§ 149d bis 149f, 149k und 149l dieses Bundesgesetzes), diese auch bei Abfindung oder Abfertigung (§ 148j dieses Bundesgesetzes), Versehrtengeld (§ 149g dieses Bundesgesetzes, § 212 ASVG sowie § 109 BKUVG) sowie Integritätsabgeltung (§ 149m dieses Bundesgesetzes sowie § 213a ASVG).
 - n) nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 288/1972, gewährte Geldleistungen;
 - o) das Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz;
 - p) Zins- und Kapitalerträge nach Abzug der Kapitalertragsteuer (§ 95 EStG 1988), wenn diese den Betrag von 50 € (Anm. 3) jährlich nicht übersteigen; an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2010, der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag, gerundet auf volle Euro;
@@ -2436,21 +2436,9 @@ gerundet auf Cent. Diese Beträge vermindern sich für Einheitswerte unter 5 600
 (12) In den Fällen des § 64 Abs. 2 erster Satz bleibt für die Anwendung der Abs. 7, 9 und 10 der Stichtag der erloschenen Pension weiterhin maßgebend. Das gleiche gilt für den Anfall einer Hinterbliebenenpension nach einem Pensionsempfänger, sofern der Anspruchsberechtigte auf Hinterbliebenenpension Eigentümer bzw. Miteigentümer des übergebenen (verpachteten, überlassenen) Betriebes bzw. der Fläche gewesen ist.
 (13) Bestehen begründete Zweifel am gewöhnlichen Aufenthalt im Inland nach Abs. 1, so ist ein Verfahren zur Entziehung der Ausgleichszulage einzuleiten. In diesem Verfahren ist der Beweis für den gewöhnlichen Aufenthalt im Inland von der pensionsbeziehenden Person zu erbringen.
 (________________
-Anm. 1: gemäß BGBl. II Nr. 348/2019 für 2020: 299,95 €
-gemäß BGBl. II Nr. 576/2020 für 2021: 304,45 €
-gemäß BGBl. II Nr. 590/2021 für 2022: 309,93 €
-gemäß BGBl. II Nr. 459/2022 für 2023: 327,91 €
-gemäß BGBl. II Nr. 407/2023 für 2024: 359,72 €
-Anm. 2: für 2020: 232,49 €
-für 2021: 240,16 €
-für 2022: 245,20 €
-für 2023: 252,80 €
-für 2024: 261,65 €
-Anm. 3: für 2020: 62,00 €
-für 2021: 64,00 €
-für 2022: 65,00 €
-für 2023: 67,00 €
-für 2024: 69,00 €)
+Anm. 1: gemäß BGBl. II Nr. 417/2024 für 2025: 376,27 €
+Anm. 2: für 2025: 278,13 €
+Anm. 3: für 2025: 73,00 €)
 
 ## § 141
 <!-- {"label":"§ 141","id":"NOR40247796","since":"2023-01-01","amended_by":"BGBl. I Nr. 175/2022"} -->
