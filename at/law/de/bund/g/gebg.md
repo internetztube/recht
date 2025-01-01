@@ -819,7 +819,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (Anm.: Abs. 3 aufgehoben durch § 264 Z 6 BG, BGBl. Nr. 129/1958)
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40240460","since":"2022-12-31","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 35","id":"NOR40263534","since":"2025-01-01","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 § 35. (1) Stempel- und Rechtsgebührenbefreiungen, die in österreichischen Gesetzen vorgesehen waren, die vor dem 13. März 1938 erlassen wurden, finden, sofern diese Gesetze in Kraft stehen oder wieder in Kraft gesetzt werden, sinngemäß Anwendung.
 (2) Bis zur Neuregelung der Arbeitsvermittlung sind alle Rechtsgeschäfte, Schriften und Amtshandlungen, die mittelbar oder unmittelbar zur Begründung und Abwicklung der Rechtsverhältnisse zwischen den Behörden der Arbeitsvermittlung einerseits und den Arbeit(Dienst)gebern und Versicherten anderseits erforderlich sind, von den Stempel- und Rechtsgebühren befreit.
@@ -834,8 +834,10 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
   - b) im Falle der Z 2 die Rechtsgeschäfte innerhalb von zwei Jahren ab Schadenseintritt abgeschlossen werden und der Eintritt sowie die Höhe des Schadens bei Selbstberechnung dem gemäß § 3 Abs. 4 und 4a zur Selbstberechnung Befugten, bei Selbstberechnung gemäß § 33 TP 5 Abs. 5 Z 1 und 5 dem zur Selbstberechnung Verpflichteten und im Übrigen dem Finanzamt Österreich nachgewiesen wird.
 - 4. Auf den Schriften und Urkunden über Rechtsgeschäfte, die nach Z 1 bis 3 befreit sind, ist der Vermerk „Gebührenfrei gemäß § 35 Abs. 5 GebG 1957“ anzubringen. Ist die Anbringung des Vermerkes nicht möglich, hat die die Schrift ausstellende Stelle die Gebührenfreiheit im bezughabenden Verwaltungsakt festzuhalten.
 (6) Schriften, die unmittelbar durch die Geburt eines Kindes veranlasst sind (insbesondere Geburtsurkunde, Staatsbürgerschaftsnachweis, Reisedokument), sofern sie innerhalb von zwei Jahren ab der Geburt ausgestellt werden, sind von den Stempelgebühren und den Verwaltungsabgaben des Bundes befreit; dies gilt auch für jene ausländischen Schriften, die in diesem Zusammenhang zum amtlichen Gebrauch vorgelegt werden. Die Befreiung ist auf Schriften gemäß § 14 Tarifpost 2 Abs. 1 Z 3 sowie auf Reisedokumente gemäß § 14 Tarifpost 9 Abs. 1 Z 4 und 4a nicht anzuwenden. Den Städten mit eigenem Statut (einschließlich Wien) sowie den Gemeinden Leoben und Schwechat steht für die Ausstellung von gebührenfreien Reisedokumenten und Aufenthaltstiteln ein Pauschalbetrag zu, der für die Städte mit eigenem Statut 0,12 Euro jährlich je Einwohner und für die Gemeinden Leoben und Schwechat 0,20 Euro jährlich je Einwohner (§ 9 Abs. 9 des Finanzausgleichsgesetzes 2008, BGBl. I Nr. 103/2007, in der jeweils geltenden Fassung) beträgt.
-(7) Rechtsgeschäfte, die die Grundlage für die Erzielung von Einkünften in Zusammenhang mit dem einem Infrastrukturbetreiber eingeräumten Recht, Grund und Boden zur Errichtung und zum Betrieb von ober- oder unterirdischen Leitungen im öffentlichen Interesse zu nutzen, darstellen (§ 107 des Einkommensteuergesetzes 1988 bzw. § 24 Abs. 7 des Körperschaftsteuergesetzes 1988), sind von den Gebühren gemäß § 33 TP 5 und 9 befreit.
-(Anm.: Abs. 8 und 9 mit 31.12.2022 außer Kraft getreten)
+(7) Entgelte in Zusammenhang mit
+- 1. dem einem Infrastrukturbetreiber (§ 107 Abs. 2 Z 1 EStG 1988) eingeräumten Recht, Grund und Boden zur Errichtung und zum Betrieb von ober- oder unterirdischen Leitungen im öffentlichen Interesse (§ 107 Abs. 3 Z 1 EStG 1988) zu nutzen, sowie
+- 2. dem einem Rechtsträger (§ 107 Abs. 2 Z 2 EStG 1988) eingeräumten Recht, Grund und Boden nach Maßgabe der Bestimmungen des Wasserrechtsgesetzes – WRG 1959, BGBl. Nr. 215/1959 zur Abwehr von Hochwasserschäden durch Retentionsflächen, Retentionsanlagen und Schutz- und Regulierungswasserbauten (Hochwasserschutzanlagen) im öffentlichen Interesse (§ 107 Abs. 3 Z 2 EStG 1988) zu nutzen,
+sind bei der Ermittlung der Bemessungsgrundlage für die Tarifposten 5 und 9 des § 33 nicht zu berücksichtigen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40263535","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
