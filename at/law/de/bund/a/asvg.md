@@ -5572,7 +5572,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 147,46 €)
 - l) Leistungen auf Grund der Aufgabe, Übergabe, Verpachtung oder anderweitigen Überlassung eines land(forst)wirtschaftlichen Betriebes, wenn Abs. 8 bzw. Abs. 9 zur Anwendung gelangt;
 - m) nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 288/1972, gewährte Geldleistungen;
 - n) das Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz;
-- o) Versehrtengeld nach § 149g Abs. 3 BSVG;
+- o) Versehrtenrente (§§ 203 bis 205a, 209 und 210 dieses Bundesgesetzes sowie §§ 101 bis 104, 107 und 108 BKUVG), diese auch bei Abfindung (§§ 184 dieses Bundesgesetzes sowie 95 BKUVG), Betriebsrente (§§ 149d bis 149f, 149k und 149l BSVG), diese auch bei Abfindung oder Abfertigung (§ 148j BSVG), Versehrtengeld (§ 212 dieses Bundesgesetzes, § 149g BSVG sowie § 109 BKUVG) sowie Integritätsabgeltung (§ 213a dieses Bundesgesetzes sowie § 149m BSVG).
 - p) Zins- und Kapitalerträge nach Abzug der Kapitalertragsteuer (§ 95 EStG 1988), wenn diese den Betrag von 50 € (Anm. 3) jährlich nicht übersteigen; an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2010, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag, gerundet auf volle Euro;
 (Anm.: lit. q wurde nicht vergeben)
 - r) das Taschengeld nach § 8 Abs. 4 Z 6 des Freiwilligengesetzes.
@@ -5592,15 +5592,9 @@ gerundet auf Cent. Diese Beträge vermindern sich für Einheitswerte unter 5 600
 (13) In den Fällen des § 100 Abs. 2 erster Satz bleibt für die Anwendung der Abs. 8, 10 und 11 der Stichtag der erloschenen Pension weiterhin maßgebend. Das gleiche gilt für den Anfall einer Hinterbliebenenpension nach einem Pensionsempfänger, sofern der Anspruchsberechtigte auf Hinterbliebenenpension Eigentümer bzw. Miteigentümer des übergebenen (verpachteten, überlassenen) Betriebes bzw. der Fläche gewesen ist.
 (14) Bestehen begründete Zweifel am gewöhnlichen Aufenthalt im Inland nach Abs. 1, so ist ein Verfahren zur Entziehung der Ausgleichszulage einzuleiten. In diesem Verfahren ist der Beweis für den gewöhnlichen Aufenthalt im Inland von der pensionsbeziehenden Person zu erbringen.
 (___________________
-Anm. 1: gemäß BGBl. II Nr. 590/2021 für 2022: 309,93 €
-gemäß BGBl. II Nr. 459/2022 für 2023: 327,91 €
-gemäß BGBl. II Nr. 407/2023 für 2024: 359,72 €
-Anm. 2: für 2022: 245,20 €
-für 2023: 252,80 €
-für 2024: 261,65 €
-Anm. 3: für 2022: 65,00 €
-für 2023: 67,00 €
-für 2024: 69,00 €)
+Anm. 1: gemäß BGBl. II Nr. 417/2024 für 2025: 376,27 €
+Anm. 2: für 2025: 278,12 €
+Anm. 3: für 2025: 73,00 €)
 
 ## § 293
 <!-- {"label":"§ 293","id":"NOR40248135","since":"2023-01-01","amended_by":"BGBl. I Nr. 175/2022"} -->
