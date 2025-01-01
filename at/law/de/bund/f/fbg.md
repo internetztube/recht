@@ -106,7 +106,7 @@ bei eingetragenen Personengesellschaften außerdem:
 - 3. bei der Eintragung der Mitglieder des Verwaltungsrats (§ 3 Z 8) auch eine allfällige Funktion als Vorsitzender, Stellvertreter des Vorsitzenden oder geschäftsführender Direktor.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40208427","since":"2018-10-26","amended_by":"BGBl. I Nr. 69/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40263708","since":"2025-01-01","amended_by":"BGBl. I Nr. 133/2024"} -->
 
 § 6. (1) Bei Erwerbs- und Wirtschaftsgenossenschaften sind ferner einzutragen:
 - 1. das Datum des Genossenschaftsvertrags;
@@ -115,8 +115,9 @@ bei eingetragenen Personengesellschaften außerdem:
 - 4. die Verschmelzung nach dem Genossenschaftsverschmelzungsgesetz und die Spaltung nach dem Genossenschaftsspaltungsgesetz;
 - 4a. die beabsichtigte Verschmelzung durch Übertragung des Vermögens der Genossenschaft auf eine Europäische Genossenschaft (SCE) mit Sitz im Ausland;
 - 5. die Zugehörigkeit zu einem bestimmten Revisionsverband oder die Befreiung von der Verbandspflicht;
-- 6. die Durchführung der Revision und die Zeit, während welcher sie vorgenommen wurde, sowie der Tag der Einreichung eines Mängelberichts;
+- 6. die Durchführung der Revision und die Zeit, während welcher sie vorgenommen wurde, sofern nicht eine Offenlegung nach den §§ 277 bis 281 UGB zu erfolgen hat oder es sich um eine einem Revisionsverband zugehörige Genossenschaft handelt, sowie der Tag der Einreichung eines Mängelberichts;
 - 7. der Abschlußstichtag sowie der Tag der Einreichung des Jahres- und Konzernabschlusses (§§ 277 bis 280 UGB), falls die Einreichung des Jahresabschlusses oder des Konzernabschlusses vorgeschrieben ist.
+(1a) Bei der Umwandlung eines Vereins in eine Genossenschaft gemäß § 91a GenG oder gemäß § 19a GenRevG sind die ehemalige ZVRZahl gemäß § 18 Abs. 2 VereinsG, das Datum der Entstehung des Vereins sowie an Stelle des Datums des Genossenschaftsvertrages gemäß Abs. 1 Z 1 das Datum des Umwandlungsbeschlusses einzutragen.
 (2) Eintragungen gemäß Abs. 1 Z 6 und 7 gelten als bekanntgemacht und müssen nicht veröffentlicht werden.
 
 ## § 7
