@@ -1336,7 +1336,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 2 300,10 €
 gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40261464","since":"2024-07-01","amended_by":"BGBl. I Nr. 46/2024"} -->
+<!-- {"label":"§ 49","id":"NOR40264389","since":"2025-01-01","amended_by":"BGBl. I Nr. 110/2024"} -->
 
 **Entgelt.**
 § 49. (1) Unter Entgelt sind die Geld- und Sachbezüge zu verstehen, auf die der pflichtversicherte Dienstnehmer (Lehrling) aus dem Dienst(Lehr)verhältnis Anspruch hat oder die er darüber hinaus auf Grund des Dienst(Lehr)verhältnisses vom Dienstgeber oder von einem Dritten erhält.
@@ -3155,7 +3155,7 @@ Anm. 1: Art. 1 Z 17 der Novelle BGBl. I Nr. 100/2018 lautet: „In der jeweils g
 (3) Für Versicherungsfälle, die nach dem Ende der Versicherung eintreten, sind die Leistungen der Krankenbehandlung sowie der chirurgischen und konservierenden Zahnbehandlung an die im § 122 Abs. 2 Z 2 bis 4 und Abs. 3a bezeichneten Personen, auch für deren Familienangehörige, längstens durch 26 Wochen zu gewähren.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR40259067","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
+<!-- {"label":"§ 135","id":"NOR40265288","since":"2025-01-01","amended_by":"BGBl. I Nr. 145/2024"} -->
 
 **Ärztliche Hilfe.**
 § 135. (1) Die ärztliche Hilfe wird durch Vertragsärztinnen/Vertragsärzte, durch Vertrags-Gruppenpraxen, Wahlärztinnen/Wahlärzte, Wahl-Gruppenpraxen sowie in eigenen Einrichtungen oder Vertragseinrichtungen der Versicherungsträger gewährt. Im Rahmen der Krankenbehandlung (§ 133 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
@@ -3734,7 +3734,7 @@ Zuschüsse zur teilweisen Vergütung des Aufwandes für die Entgeltfortzahlung n
 - 2. bei Berufskrankheiten mit dem Beginn der Krankheit (§ 120 Abs. 1 Z. 1) oder, wenn dies für den Versicherten günstiger ist, mit dem Beginn der Minderung der Erwerbsfähigkeit (§ 203).
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40232069","since":"2021-04-01","amended_by":"BGBl. I Nr. 61/2021"} -->
+<!-- {"label":"§ 175","id":"NOR40264390","since":"2025-01-01","amended_by":"BGBl. I Nr. 110/2024"} -->
 
 **Arbeitsunfall.**
 § 175. (1) Arbeitsunfälle sind Unfälle, die sich im örtlichen, zeitlichen und ursächlichen Zusammenhang mit der die Versicherung begründenden Beschäftigung ereignen.
@@ -5203,17 +5203,15 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (2) Der Kinderzuschuß beträgt 29,07 € monatlich.
 
 ## § 262a
-<!-- {"label":"§ 262a","id":"NOR40228021","since":"2022-01-01","amended_by":"BGBl. I Nr. 28/2021"} -->
+<!-- {"label":"§ 262a","id":"NOR40264356","since":"2025-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Frühstarterbonus**
-§ 262a. (1) Zu den Leistungen aus den Versicherungsfällen des Alters und zur Invaliditätspension gebührt für jeden Beitragsmonat auf Grund einer Erwerbstätigkeit, der vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurde, ein Frühstarterbonus in der Höhe von 1,00 € (Anm. 1). Der Frühstarterbonus ist ab Zuerkennung der Pension Bestandteil der Pensionsleistung und mit dem Höchstausmaß von 60,00 € (Anm. 2) begrenzt.
+§ 262a. (1) Zu den Leistungen aus den Versicherungsfällen des Alters und zur Invaliditätspension gebührt für jeden Beitragsmonat auf Grund einer Erwerbstätigkeit, der vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurde, ein Frühstarterbonus in der Höhe von 1,00 € (Anm. 1). Der Frühstarterbonus ist ab Zuerkennung der Pension Bestandteil der Pensionsleistung und mit dem 60fachen des im ersten Satz genannten Betrages begrenzt.
 (2) Der Frühstarterbonus gebührt nur dann, wenn der Pensionsleistung insgesamt mindestens 300 Beitragsmonate auf Grund einer Erwerbstätigkeit zugrunde liegen, von denen mindestens 12 vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurden.
-(3) An die Stelle der Beträge nach Abs. 1 treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2023, die unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
+(3) An die Stelle des Betrages nach Abs. 1 tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2025, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
 (__________________
-Anm. 1: gemäß BGBl. II Nr. 459/2022 für 2023: 1,03 €
-gemäß BGBl. II Nr. 407/2023 für 2024: 1,07 €
-Anm. 2: für 2023: 61,86 €
-für 2024: 64,03 €)
+Anm. 1: gemäß BGBl. II Nr. 417/2024 für 2025: 1,14 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 1,22 €)
 
 ## § 264
 <!-- {"label":"§ 264","id":"NOR40188794","since":"2017-01-01","amended_by":"BGBl. I Nr. 139/2013"} -->
@@ -5511,17 +5509,15 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 143,15 €)
 § 286. Zu den Leistungen aus den Versicherungsfällen des Alters, ausgenommen den Knappschaftssold, und zur Knappschaftsvollrente werden Kinderzuschüsse gewährt. Für sie gilt § 262 entsprechend.
 
 ## § 286a
-<!-- {"label":"§ 286a","id":"NOR40228022","since":"2022-01-01","amended_by":"BGBl. I Nr. 28/2021"} -->
+<!-- {"label":"§ 286a","id":"NOR40264357","since":"2025-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Frühstarterbonus**
-§ 286a. (1) Zu den Leistungen aus den Versicherungsfällen des Alters, ausgenommen zum Knappschaftssold, und zur Knappschaftsvollpension gebührt für jeden Beitragsmonat auf Grund einer Erwerbstätigkeit, der vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurde, ein Frühstarterbonus in der Höhe von 1,00 € (Anm. 1). Der Frühstarterbonus ist ab Zuerkennung der Pension Bestandteil der Pensionsleistung und mit dem Höchstausmaß von 60,00 € (Anm. 2) begrenzt.
+§ 286a. (1) Zu den Leistungen aus den Versicherungsfällen des Alters, ausgenommen zum Knappschaftssold, und zur Knappschaftsvollpension gebührt für jeden Beitragsmonat auf Grund einer Erwerbstätigkeit, der vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurde, ein Frühstarterbonus in der Höhe von 1,00 € (Anm. 1). Der Frühstarterbonus ist ab Zuerkennung der Pension Bestandteil der Pensionsleistung und mit dem 60-fachen des im ersten Satz genannten Betrages begrenzt.
 (2) Der Frühstarterbonus gebührt nur dann, wenn der Pensionsleistung insgesamt mindestens 300 Beitragsmonate auf Grund einer Erwerbstätigkeit zugrunde liegen, von denen mindestens 12 vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurden.
-(3) An die Stelle der Beträge nach Abs. 1 treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2023, die unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
+(3) An die Stelle des Betrages nach Abs. 1 tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2025, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
 (__________________
-Anm. 1: gemäß BGBl. II Nr. 459/2022 für 2023: 1,03 €
-gemäß BGBl. II Nr. 407/2023 für 2024: 1,07 €
-Anm. 2: für 2023: 61,86 €
-für 2024: 64,03 €)
+Anm. 1: gemäß BGBl. II Nr. 417/2024 für 2025: 1,14 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 1,22 €)
 
 ## § 288
 <!-- {"label":"§ 288","id":"NOR40188796","since":"2017-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
@@ -5554,7 +5550,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 147,46 €)
 § 291. § 269 ist entsprechend anzuwenden.
 
 ## § 292
-<!-- {"label":"§ 292","id":"NOR40242767","since":"2022-01-01","amended_by":"BGBl. I Nr. 31/2022"} -->
+<!-- {"label":"§ 292","id":"NOR40264387","since":"2025-01-01","amended_by":"BGBl. I Nr. 109/2024"} -->
 
 **ABSCHNITT V**
 **Ausgleichszulage zu Pensionen aus der Pensionsversicherung**
@@ -6642,7 +6638,7 @@ sind beendet, wenn der Dachverband innerhalb von sechs Monaten ab der Übernahme
 § 348g. Die Vertragspartner nach diesem Abschnitt sind verpflichtet, spätestens ab 1. Jänner 2004 die für die Versicherten (Angehörigen) erbrachten Leistungen mit den Versicherungsträgern nach einheitlichen Grundsätzen elektronisch abzurechnen. Der Dachverband hat diese Grundsätze im übertragenen Wirkungsbereich festzusetzen und im Internet kundzumachen. Bei der Festsetzung der Grundsätze unterliegt er den Weisungen des Bundesministers für Gesundheit.
 
 ## § 349
-<!-- {"label":"§ 349","id":"NOR40257527","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 349","id":"NOR40265289","since":"2025-01-01","amended_by":"BGBl. I Nr. 145/2024"} -->
 
 **ABSCHNITT IV**
 **Beziehungen der Träger der Sozialversicherung (des Dachverbandes) zu anderen Vertragspartnerinnen und Vertragspartnern**
