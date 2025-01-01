@@ -785,6 +785,11 @@ Insbesondere sollen sie
 **Verschwiegenheitspflicht**
 § 22g. Die Barrierefreiheitsbeauftragten (Stellvertretungen) haben über alle ihnen ausschließlich in Ausübung ihres Amtes bekannt gewordenen Dienst- und Betriebsgeheimnisse Verschwiegenheit zu bewahren.
 
+## Art. 2 § 22h
+<!-- {"label":"Art. 2 § 22h","id":"NOR40264118","since":"2025-01-01","amended_by":"BGBl. I Nr. 98/2024"} -->
+
+§ 22h. Die §§ 22c bis 22g, mit Ausnahme von § 22d Abs. 1 lit. d, gelten sinngemäß auch für Unternehmen, die mehr als 400 Arbeitnehmer und Arbeitnehmerinnen beschäftigen.
+
 ## Art. 2 § 23
 <!-- {"label":"Art. 2 § 23","id":"NOR40149381","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
