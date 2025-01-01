@@ -24,12 +24,9 @@ language_status: "official"
 (3) Genossenschaften können auch die in Art. 1 Abs. 3 der Verordnung 2003/1435/EG über das Statut der Europäischen Genossenschaft (SCE), ABl. Nr. L 207 S. 1, genannten Zwecke verfolgen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40014545","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2000"} -->
+<!-- {"label":"§ 2","id":"NOR40263645","since":"2025-01-01","amended_by":"BGBl. I Nr. 133/2024"} -->
 
-**§. 2.**
-(1) Erwerbs- und Wirthschaftsgenossenschaften können entweder mit unbeschränkter oder mit beschränkter Haftung ihrer Mitglieder errichtet werden.
-(2) Im ersten Falle haftet jeder Genossenschafter für die Verbindlichkeiten der Genossenschaft solidarisch mit seinem ganzen Vermögen, im zweiten Falle nur bis zu einem bestimmten, im Voraus festgesetzten Betrage.
-(3) Bei Erwerbs- und Wirtschaftsgenossenschaften, welche die gemeinschaftliche Beschaffung von Lebensmitteln und anderen Waren für den Haushalt im großen und deren Absatz im kleinen zum Zwecke haben (Konsumvereine), kann die Haftung auf den Geschäftsanteil beschränkt werden, wenn dieser mindestens einen Euro beträgt und wenn die Abgabe von Waren sowie, falls der Konsumverein Spareinlagen übernimmt, auch die Übernahme solcher statutenmäßig auf die Mitglieder beschränkt ist.
+§ 2. Erwerbs- und Wirtschaftsgenossenschaften werden mit beschränkter Haftung ihrer Mitglieder errichtet. Die Mitglieder einer Genossenschaft haften deren Gläubigern gegenüber nicht für die Verbindlichkeiten der Genossenschaft. Sie sind im Fall des Konkurses oder der Liquidation der Genossenschaft verpflichtet, ausstehende Einlagen einzuzahlen und nach Maßgabe des § 76 Nachschüsse zu leisten, sofern dies zur Befriedigung der Gläubiger erforderlich ist.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12019862","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -47,7 +44,7 @@ language_status: "official"
 § 4. Die Firma der Genossenschaft muss, auch wenn sie nach § 22 UGB oder nach anderen gesetzlichen Vorschriften fortgeführt wird, die Bezeichnung „eingetragene Genossenschaft“ enthalten; die Bezeichnung kann abgekürzt werden, insbesondere mit „e. Gen.“.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12019864","since":"1920-07-29","amended_by":"StGBl. Nr. 328/1920"} -->
+<!-- {"label":"§ 5","id":"NOR40263646","since":"2025-01-01","amended_by":"BGBl. I Nr. 133/2024"} -->
 
 **§. 5.**
 Der Genossenschaftsvertrag muß enthalten:
@@ -62,7 +59,7 @@ Der Genossenschaftsvertrag muß enthalten:
 - 9. die Bedingungen des Stimmrechtes der Genossenschafter und die Form, in welcher dasselbe ausgeübt wird;
 - 10. die Gegenstände, über welche nicht schon durch einfache Stimmenmehrheit der auf Zusammenberufung erschienenen Genossenschafter, sondern nur durch eine größere Stimmenmehrheit oder nach anderen Erfordernissen Beschluß gefaßt werden kann;
 - 11. die Art und Weise, in welcher die von der Genossenschaft ausgehenden Bekanntmachungen erfolgen;
-- 12. Die Angabe, ob die Haftung der Genossenschafter für die Verbindlichkeiten der Genossenschaft unbeschränkt, beschränkt oder auf den Geschäftsanteil eingeschränkt (§ 2, Absatz 3) ist, und im Falle der beschränkten Haftung, wenn die Haftung über das im § 76 bestimmte Maß ausgedehnt wird, die Angabe des Umfangs dieser Haftung.
+- 12. die Angabe des Umfangs der Haftung, wenn die Haftung über das im § 76 bestimmte Maß ausgedehnt, eingeschränkt oder ausgeschlossen wird;
 - 13. die Benennung der Mitglieder des ersten Vorstandes oder derjenigen Personen, welche die Registrirung der Genossenschaft zu erwirken haben.
 
 ## § 5a
@@ -81,7 +78,7 @@ Der Genossenschaftsvertrag muß enthalten:
 § 5b. Sofern bei Anmeldung der Genossenschaft ein Aufsichtsrat bestellt ist, ist der Anmeldung ein Verzeichnis seiner Mitglieder mit Angabe ihres Namens und Geburtsdatums beizuschließen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12019866","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 6","id":"NOR40263647","since":"2025-01-01","amended_by":"BGBl. I Nr. 133/2024"} -->
 
 **§. 6.**
 (1) Der in das Firmenbuch eingetragene (registrirte) Genossenschaftsvertrag muß im Auszuge veröffentlicht werden.
@@ -91,7 +88,7 @@ Der Genossenschaftsvertrag muß enthalten:
 - 3. die Zeitdauer der Genossenschaft, im Falle dieselbe auf eine bestimmte Zeit beschränkt sein soll;
 - 4. Namen und Geburtsdaten der Mitglieder des Vorstandes, falls ein solcher schon in dem Genossenschaftsvertrag bestellt ist;
 - 5. die Art und Weise, in welcher die von der Genossenschaft ausgehenden Bekanntmachungen erfolgen;
-- 6. Die Angabe, ob die Haftung der Genossenschafter für die Verbindlichkeiten der Genossenschaft unbeschränkt, beschränkt oder auf den Geschäftsanteil eingeschränkt (§ 2, Absatz 3) ist, und im Falle der beschränkten Haftung, wenn die Haftung über das im § 76 bestimmte Maß ausgedehnt wird, die Angabe des Umfanges dieser Haftung.
+- 6. die Angabe des Umfangs der Haftung, wenn die Haftung über das im § 76 bestimmte Maß ausgedehnt, eingeschränkt oder ausgeschlossen wird.
 (3) Ist in dem Genossenschaftsvertrage eine Form bestimmt, in welcher der Vorstand seine Willenserklärungen kund gibt und für die Genossenschaft zeichnet, so ist auch diese Bestimmung zu veröffentlichen.
 
 ## § 7
@@ -339,18 +336,18 @@ Zur Beschlußfähigkeit der Generalversammlung ist, insoferne der Genossenschaft
 § 32. Im Falle der Beschlußunfähigkeit der Generalversammlung kann, wenn der Genossenschaftsvertrag dies nicht ausschließt, über die in der Tagesordnung angekündigten Gegenstände nach Abwarten einer halben Stunde ohne Rücksicht auf die Anzahl der anwesenden oder vertretenen Mitglieder (§§ 31, 33 Abs. 3 zweiter Halbsatz) beschlossen werden, Hierauf muß in der Einladung hingewiesen worden sein. Die zur Beurteilung der Beschlußfähigkeit erforderlichen Tatsachen sind im Protokollbuch (§ 34 Abs. 2) festzuhalten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12019894","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 33","id":"NOR40263648","since":"2025-01-01","amended_by":"BGBl. I Nr. 133/2024"} -->
 
 **§. 33.**
 (1) Wenn der Genossenschaftsvertrag über die Art der Beschlußfassung nichts Anderes bestimmt, werden die Beschlüsse der Generalversammlung mit absoluter Stimmenmehrheit gefaßt; der Vorsitzende nimmt an der Abstimmung Theil und bei Stimmengleichheit gilt jene Meinung als Beschluß, welcher der Vorsitzende beigetreten ist.
 (2) Eine Abänderung des Genossenschaftsvertrages, sowie die Auflösung der Genossenschaft kann, vorbehaltlich einer abweichenden Bestimmung des Genossenschaftsvertrages, nur mit einer Mehrheit von wenigstens zwei Dritteln der abgegebenen Stimmen beschlossen werden.
-(3) Generalversammlungsbeschlüsse auf Umwandlung der Haftungsart (§ 2) oder Herabsetzung der Haftung oder der Geschäftsanteile können nur mit einer Mehrheit von wenigstens zwei Dritteln der abgegebenen Stimmen gefaßt werden; zur Beschlußfassung ist bei dem erstmaligen Zusammentritte der Generalversammlung (§ 31) erforderlich, daß wenigstens ein Drittel der Mitglieder anwesend oder vertreten ist. Der Genossenschaftsvertrag kann weitergehende Erfordernisse aufstellen.
+(3) Generalversammlungsbeschlüsse auf Erhöhung oder Herabsetzung der Haftung oder der Geschäftsanteile können nur mit einer Mehrheit von wenigstens zwei Dritteln der abgegebenen Stimmen gefaßt werden; zur Beschlußfassung ist erforderlich, daß wenigstens ein Drittel der Mitglieder anwesend oder vertreten ist. Der Genossenschaftsvertrag kann weitergehende Erfordernisse aufstellen.
 (4) Beschlüsse auf eine Erhöhung der Haftung oder der Geschäftsanteile haben gegen Mitglieder, die bei der Generalversammlung weder anwesend noch vertreten waren oder die gegen den Beschluß gestimmt und noch vor Schluß der Generalversammlung dagegen Widerspruch zu Protokoll erklärt haben, keine rechtliche Wirkung, wenn sie spätestens am vierzehnten Tage nach der Eintragung des Beschlusses in das Protokollbuch die Mitgliedschaft kündigen und gemäß dieser Kündigung ausscheiden.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"NOR40248536","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
+<!-- {"label":"§ 33a","id":"NOR40263649","since":"2025-01-01","amended_by":"BGBl. I Nr. 133/2024"} -->
 
-§ 33a. (1) Die Herabsetzung der Haftung oder der Geschäftsanteile ist nur innerhalb der gesetzlichen Grenzen (§ 2, Absatz 3, und § 76) und nur nach Durchführung eines Aufgebotsverfahrens zulässig. Der Generalversammlungsbeschluß ist vom Vorstande zur Anmerkung im Firmenbuch beim Handelsgericht anzumelden und von diesem mit dem Beifügen zu veröffentlichen, daß die Genossenschaft allen Gläubigern für Forderungen, die am Tage dieser Veröffentlichung bestehen, auf Verlangen Befriedigung oder Sicherstellung zu leisten bereit ist und daß Gläubiger, die sich nicht binnen drei Monaten nach dem bezeichneten Tage bei der Genossenschaft melden, als zustimmend erachtet würden. Bekannten Gläubigern hat die Genossenschaft diese Mitteilung unmittelbar zu machen.
+§ 33a. (1) Die Herabsetzung der Haftung oder der Geschäftsanteile ist nur nach Durchführung eines Aufgebotsverfahrens zulässig. Der Generalversammlungsbeschluß ist vom Vorstande zur Anmerkung im Firmenbuch beim Handelsgericht anzumelden und von diesem mit dem Beifügen zu veröffentlichen, daß die Genossenschaft allen Gläubigern für Forderungen, die am Tage dieser Veröffentlichung bestehen, auf Verlangen Befriedigung oder Sicherstellung zu leisten bereit ist und daß Gläubiger, die sich nicht binnen drei Monaten nach dem bezeichneten Tage bei der Genossenschaft melden, als zustimmend erachtet würden. Bekannten Gläubigern hat die Genossenschaft diese Mitteilung unmittelbar zu machen.
 (2) Die Statutenänderung ist nach Ablauf der Anmeldungsfrist von sämtlichen Vorstandsmitgliedern zur Eintragung im Firmenbuch anzumelden. Mit der Anmeldung ist der Nachweis, daß die Gläubiger, die sich gemeldet haben, befriedigt oder sichergestellt sind, und die Erklärung beizubringen, daß sämtlichen bekannten Gläubigern die Mitteilung nach Absatz 1 gemacht worden ist und daß andere Gläubiger sich innerhalb der Frist nicht gemeldet haben. Ist der Nachweis oder die Erklärung falsch, so haften die Vorstandsmitglieder, denen dabei eine Außerachtlassung ihrer Obliegenheiten zur Last fällt, den Gläubigern, bezüglich deren eine falsche Angabe gemacht wurde, für den verursachten Schaden zur ungeteilten Hand.
 
 ## § 34
@@ -380,10 +377,10 @@ Die Genossenschaft wird aufgelöst:
 (Anm.: Z 4 aufgehoben durch BGBl. I Nr. 104/2006)
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40248537","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
+<!-- {"label":"§ 40","id":"NOR40263650","since":"2025-01-01","amended_by":"BGBl. I Nr. 133/2024"} -->
 
 **§. 40.**
-(1) Die Auflösung der Genossenschaft muß, wenn sie nicht eine Folge des eröffneten Concurses oder nicht von der Verwaltungsbehörde verfügt ist, durch den Vorstand zur Eintragung in das Firmenbuch angemeldet werden.
+(1) Die Auflösung der Genossenschaft muß, wenn sie nicht eine Folge des eröffneten Concurses ist, durch den Vorstand zur Eintragung in das Firmenbuch angemeldet werden.
 (2) In der Veröffentlichung der Eintragung der Auflösung sind die Gläubiger zugleich aufzufordern, sich bei der Genossenschaft zu melden.
 
 ## § 41
@@ -459,66 +456,12 @@ Die bei Auflösung der Genossenschaft vorhandenen und die während der Liquidati
 (1) Nach Beendigung der Liquidation werden die Bücher und Schriften der aufgelösten Genossenschaft einem der gewesenen Genossenschafter oder einem Dritten in Verwahrung gegeben. Der Genossenschafter oder der Dritte wird in Ermangelung einer gütlichen Uebereinkunft durch das Handelsgericht bestimmt.
 (2) Die Genossenschafter und deren Rechtsnachfolger behalten das Recht auf Einsicht und Benützung der Bücher und Papiere.
 
-## § 53
-<!-- {"label":"§ 53","id":"NOR12019915","since":"1989-08-01"} -->
-
-**II. Hauptstück.**
-**Besondere Bestimmungen für Genossenschaften mit unbeschränkter Haftung.**
-**§. 53.**
-(1) Die Mitglieder einer mit unbeschränkter Haftung errichteten Genossenschaft haften für alle Verbindlichkeiten der Genossenschaft, insoferne zur Deckung derselben im Falle der Liquidation oder des Concurses die Activen der Genossenschaft nicht ausreichen, solidarisch mit ihrem ganzen Vermögen.
-(2) Wer in eine bestehende Genossenschaft eintritt, haftet gleich den anderen Genossenschaftern für alle von der Genossenschaft vor seinem Eintritte eingegangenen Verbindlichkeiten.
-(3) Ein entgegenstehender Vertrag ist gegen Dritte ohne rechtliche Wirkung.
-
-## § 54
-<!-- {"label":"§ 54","id":"NOR12019916","since":"1989-08-01"} -->
-
-**§. 54.**
-(1) Jeder Genossenschafter hat das Recht, aus der Genossenschaft auszutreten, auch wenn der Genossenschaftsvertrag auf bestimmte Zeit geschlossen ist.
-(2) Ist über die Kündigungsfrist und den Zeitpunct des Austrittes im Genossenschaftsvertrage nichts festgesetzt, so findet der Austritt nur mit dem Schlusse des Geschäftsjahres nach vorheriger mindestens vierwöchentlicher Kündigung statt. Ferner erlischt die Mitgliedschaft durch den Tod, sofern der Genossenschaftsvertrag keine entgegengesetzten Bestimmungen enthält.
-
-## § 55
-<!-- {"label":"§ 55","id":"NOR12019917","since":"1991-01-01"} -->
-
-**§. 55.**
-(1) Die Forderungen an einen Genossenschafter aus seiner Deckungspflicht verjähren in drei Jahren. Diese Frist beginnt im Fall der Auflösung der Genossenschaft mit der Eintragung der Auflösung in das Firmenbuch, im Fall des vorherigen Ausscheidens des Genossenschafters mit der Eintragung seines Ausscheidens in das bei der Genossenschaft zu führende Register der Mitglieder (§ 14). Wird die Forderung eines Gläubigers, zu deren Befriedigung die Deckungspflicht eines Genossenschafters in Anspruch genommen wird, erst nach diesen Zeitpunkten fällig, so beginnt die Verjährung mit dem Eintritt der Fälligkeit oder dem frühesten Zeitpunkt, zu dem der Gläubiger seine Forderung fälligstellen kann.
-(2) Die Deckungspflicht vor der Auflösung der Genossenschaft ausgeschiedener Genossenschafter erstreckt sich auf alle Verbindlichkeiten der Genossenschaft, die vor dem Zeitpunkt entstanden sind, in dem ihr Ausscheiden in das Register der Mitglieder eingetragen worden ist.
-(3) Wenn der Genossenschaftsvertrag nichts Anderes bestimmt, haben sie an den Reservefond und an das sonst vorhandene Vermögen der Genossenschaft keinen Anspruch, sie sind nur berechtigt zu verlangen, daß ihnen ihr Geschäftsantheil, wie er sich nach dem Rechnungsabschlusse für das Jahr, in welchem der Genossenschafter ausgeschieden ist, darstellt, einen Monat nach Feststellung dieses Rechnungsabschlusses ausgezahlt werde, insoferne nicht bis dahin die Auflösung der Genossenschaft beschlossen oder verfügt ist.
-
-## § 56
-<!-- {"label":"§ 56","id":"NOR12019918","since":"1873-07-01"} -->
-
-**§. 56.**
-Die Privatgläubiger eines Genossenschafters sind nicht befugt, die zum Genossenschaftsvermögen gehörigen Sachen, Forderungen oder Rechte, oder einen Antheil an denselben zum Behufe ihrer Befriedigung oder Sicherstellung in Anspruch zu nehmen. Gegenstand der Execution oder des Verbotes kann für sie nur Dasjenige sein, was der Genossenschafter selbst an Zinsen und an Gewinnantheilen zu fordern berechtigt ist, und was ihm im Falle der Auflösung der Genossenschaft oder des Ausscheidens aus derselben bei der Auseinandersetzung zukommt.
-
-## § 57
-<!-- {"label":"§ 57","id":"NOR12019919","since":"1989-08-01"} -->
-
-**§. 57.**
-(1) Die Bestimmung des vorigen Paragraphes gilt auch in Betreff der Privatgläubiger, zu deren Gunsten ein Pfandrecht an dem Vermögen eines Genossenschafters besteht. Ihr Pfandrecht erstreckt sich nicht auf die zum Genossenschaftsvermögen gehörigen Sachen, Forderungen und Rechte oder auf einen Antheil an denselben, sondern nur auf Dasjenige, was in dem letzten Satze des vorigen Paragraphes bezeichnet ist.
-(2) Jedoch werden die Rechte, welche an dem von einem Genossenschafter in das Vermögen der Genossenschaft eingebrachten Gegenstande bereits zur Zeit des Einbringens bestanden, durch die vorstehenden Bestimmungen nicht berührt.
-
-## § 58
-<!-- {"label":"§ 58","id":"NOR12019920","since":"1873-07-01"} -->
-
-**§. 58.**
-Eine Compensation zwischen Forderungen der Genossenschaft und Privatforderungen des Genossenschaftsschuldners gegen einen Genossenschafter findet während der Dauer der Genossenschaft weder ganz noch theilweise statt. Nach Auflösung der Genossenschaft ist sie zulässig, wenn und soweit die Genossenschaftsforderung dem Genossenschafter bei der Auseinandersetzung überwiesen ist.
-
-## § 60
-<!-- {"label":"§ 60","id":"NOR12019922","since":"1989-08-01"} -->
-
-**§. 60.**
-(1) Die Eröffnung des Concurses über das Genossenschaftsvermögen zieht den Concurs über das Privatvermögen der einzelnen Genossenschafter nicht nach sich.
-(2) Der Beschluß über die Eröffnung des Concurses hat die Namen der solidarisch haftenden Genossenschafter nicht zu enthalten.
-(3) Dem Vorstande, rücksichtlich den Liquidatoren kommt im Concursverfahren die rechtliche Stellung zu, welche die Concursordnung dem Gemeinschuldner einräumt.
-(Anm.: Abs. 4 und 5 aufgehoben durch Art. III Z 2, BGBl. Nr. 371/1982)
-
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12019938","since":"1873-07-01"} -->
+<!-- {"label":"§ 76","id":"NOR40263651","since":"2025-01-01","amended_by":"BGBl. I Nr. 133/2024"} -->
 
 **III. Hauptstück.**
-**Besondere Bestimmungen für Genossenschaften mit beschränkter Haftung.**
-**§. 76.**
-Jedes Mitglied einer mit beschränkter Haftung errichteten Genossenschaft haftet im Falle des Concurses oder der Liquidation für deren Verbindlichkeiten, in soferne der Gesellschaftsvertrag nicht einen höheren Haftungsbetrag festsetzt, nicht nur mit seinen Geschäftsantheilen, sondern auch noch mit einem weiteren Betrage in der Höhe derselben.
+**Bestimmungen für Genossenschaften mit beschränkter Haftung.**
+§ 76. Jedes Mitglied einer Genossenschaft ist im Fall des Konkurses oder der Liquidation verpflichtet, ausstehende Einlagen einzuzahlen, soweit dies zur Befriedigung der Gläubiger erforderlich ist. Darüber hinaus sind die Mitglieder nachschusspflichtig, sofern der Genossenschaftsvertrag dies nicht ausschließt. Die Nachschusspflicht beträgt mangels abweichender Regelung im Genossenschaftsvertrag für jeden Geschäftsanteil einen weiteren Betrag in der Höhe desselben. Im Genossenschaftsvertrag kann ein höherer Haftungsbetrag festgesetzt oder die Nachschusspflicht eingeschränkt oder ausgeschlossen werden.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12019939","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -529,10 +472,10 @@ Jedes Mitglied einer mit beschränkter Haftung errichteten Genossenschaft haftet
 (3) Jede Kündigung ist sogleich in das nach §. 14 zu führende Register der Mitglieder einzutragen.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40078742","since":"2006-08-18","amended_by":"BGBl. I Nr. 104/2006"} -->
+<!-- {"label":"§ 78","id":"NOR40263652","since":"2025-01-01","amended_by":"BGBl. I Nr. 133/2024"} -->
 
-§ 78. (1) Die Forderungen an einen Genossenschafter aus seiner Deckungspflicht verjähren in drei Jahren. Diese Frist beginnt im Fall der Auflösung der Genossenschaft mit deren Löschung im Firmenbuch, im Fall des vorherigen Ausscheidens des Genossenschafters mit der Eintragung seines Ausscheidens in das bei der Genossenschaft zu führende Register der Mitglieder (§ 14).
-(2) Die Deckungspflicht von Genossenschaftern, die vor der Auflösung der Genossenschaft ausgeschieden sind, ist durch die Gesamthöhe der Verbindlichkeiten nach Maßgabe der Bilanz des Jahres des Ausscheidens begrenzt.
+§ 78. (1) Die Forderungen an einen Genossenschafter aus seiner Nachschusspflicht verjähren in drei Jahren. Diese Frist beginnt im Fall der Auflösung der Genossenschaft mit deren Löschung im Firmenbuch, im Fall des vorherigen Ausscheidens des Genossenschafters mit der Eintragung seines Ausscheidens in das bei der Genossenschaft zu führende Register der Mitglieder (§ 14).
+(2) Die Nachschusspflicht von Genossenschaftern, die vor der Auflösung der Genossenschaft ausgeschieden sind, ist durch die Gesamthöhe der Verbindlichkeiten nach Maßgabe der Bilanz des Jahres des Ausscheidens begrenzt.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12019941","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -574,12 +517,6 @@ Mitglieder des Vorstandes und Liquidatoren, welche den Vorschriften der §§. 79
 (1) Ergibt sich aus der Bilanz, daß die Hälfte des auf die Geschäftsantheile eingezahlten Betrages verloren ist, so hat der Vorstand unverzüglich eine Generalversammlung zu berufen und ihr von der Lage der Genossenschaft die Anzeige zu machen.
 (2) (Anm.: Aufgehoben durch Art. III Z 2, BGBl. Nr. 371/1982).
 
-## § 86a
-<!-- {"label":"§ 86a","id":"NOR12019949","since":"1920-07-29"} -->
-
-**Besondere Bestimmungen für Genossenschaften mit Geschäftsanteilshaftung**
-§ 86a. Auf die Genossenschaften mit Geschäftsanteilshaftung finden die Bestimmungen über Genossenschaften mit beschränkter Haftung mit den Änderungen sinngemäß Anwendung, die sich aus der Beschränkung der Haftung auf den Geschäftsanteil ergeben.
-
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40014547","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2000"} -->
 
@@ -590,10 +527,10 @@ Mitglieder des Vorstandes und Liquidatoren, welche den Vorschriften der §§. 79
 (2) Die Nichtbefolgung der in den §§. 14, 22 (3. Absatz), 34 (2. Absatz), 35 (1. Absatz). 49, 61-69, 71 und 77 (3. Absatz) dieses Gesetzes enthaltenen Vorschriften, sowie Unrichtigkeiten in den durch dieses Gesetz angeordneten Nachweisungen und Mittheilungen sind von dem Handelsgerichte an den Mitgliedern des Vorstandes und Aufsichtsrathes, beziehungsweise den Liquidatoren mit Ordnungsstrafen bis zu 3 500 Euro zu ahnden. Auch diese Ordnungsstrafen gleichwie die im §. 29 und im §. 35 (2. Absatz) erwähnten Geldstrafen fließen in den Armenfond des Ortes, an welchem die Genossenschaft ihren Sitz hat und können nicht in Arreststrafen umgeändert werden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12019953","since":"1873-07-01"} -->
+<!-- {"label":"§ 90","id":"NOR40263653","since":"2025-01-01","amended_by":"BGBl. I Nr. 133/2024"} -->
 
 **V. Hauptstück.**
-**Schlußbestimmungen.**
+**Vereine und deren Umwandlung in Genossenschaften**
 **§. 90.**
 Auf die in Gemäßheit dieses Gesetzes errichteten Erwerbs- und Wirthschaftsgenossenschaften findet das Vereinsgesetz vom 26. November 1852 (R. G. Bl. Nr. 253) keine Anwendung.
 
@@ -603,6 +540,21 @@ Auf die in Gemäßheit dieses Gesetzes errichteten Erwerbs- und Wirthschaftsgeno
 **§. 91.**
 (1) Auch die vor Beginn der Wirksamkeit dieses Gesetzes errichteten Vereine, welche die im §. 1 bezeichneten Zwecke verfolgen, sind, wenn ihre Statuten dem gegenwärtigen Gesetze entsprechen, oder mit demselben auf statutenmäßigem Wege in Uebereinstimmung gesetzt worden sind, auf ihr Ansuchen in das Firmenbuch einzutragen und sohin als Genossenschaften nach diesem Gesetze zu behandeln.
 (2) Aenderungen der Statuten von solchen Vereinen sind nur zu dem Zwecke zulässig, um dieselben mit dem gegenwärtigen Gesetze in Uebereinstimmung zu setzen, und bedürfen keiner staatlichen Genehmigung.
+
+## § 91a
+<!-- {"label":"§ 91a","id":"NOR40263655","since":"2025-01-01","amended_by":"BGBl. I Nr. 133/2024"} -->
+
+**Umwandlung eines Vereins in eine Genossenschaft**
+§ 91a. (1) Ein Verein kann in eine Genossenschaft umgewandelt werden.
+(2) Voraussetzung einer Umwandlung ist ein Umwandlungsbeschluss der Mitgliederversammlung. Der Umwandlungsbeschluss bedarf, sofern die Statuten keine höheren Anforderungen stellen, der für eine freiwillige Auflösung des bisherigen Vereins erforderlichen Mehrheit. Im Umwandlungsbeschluss sind die Firma und die weiteren zur Durchführung der Umwandlung erforderlichen Änderungen der Statuten festzusetzen.
+(3) Der Betrag der den Vereinsmitgliedern pro Kopf zuzuschreibenden Geschäftsanteile darf weder das auf diese entfallende anteilige Eigenkapital des Vereins noch die Summe der von diesen in Form von Einmalzahlungen geleisteten Einlagen überschreiten. Überschreitet das Eigenkapital des Vereins die Summe der von den Vereinsmitgliedern geleisteten Einlagen, so ist der Mehrbetrag bei Genossenschaften im Sinn des § 22 Abs. 4 in eine gebundene Rücklage einzustellen, die nur zum Ausgleich eines ansonsten auszuweisenden Bilanzverlustes aufgelöst werden darf; bei anderen Genossenschaften gilt dies sinngemäß.
+(4) Die Satzung der Genossenschaft hat unabdingbar vorzusehen,
+- 1. dass im Falle eines gemäß §§ 34 ff der Bundesabgabenordnung – BAO, BGBl. 194/1961, begünstigten umzuwandelnden Vereins entsprechend den Vereinsstatuten aufgebrachtes Vermögen nach Maßgabe von § 39 Abs. 1 Z 5 BAO weiterhin zweckgebunden durch die Genossenschaft eingesetzt werden muss;
+- 2. dass ein ausscheidendes Mitglied keinen Anspruch an den Reservefonds und an das sonst vorhandene Vermögen der Gesellschaft hat (§ 79 Abs. 2), sowie
+- 3. dass bei Auflösung der Genossenschaft der nach Deckung ihrer Schulden sowie der Geschäftsanteile der Genossenschafter noch vorhandene Überschuss in sinngemäßer Anwendung des § 30 Abs. 2 dritter Satz VerG verwendet wird.
+(5) Die Umwandlung wird mit der Eintragung der Genossenschaft in das Firmenbuch wirksam. Bei der Anmeldung der Genossenschaft zur Eintragung ins Firmenbuch ist neben der Zusicherung der Aufnahme in einen Revisionsverband (§ 24 GenRevG) oder der Befreiung von der Verbandspflicht (§ 26 GenRevG) eine Bestätigung des Abschlussprüfers oder der Rechnungsprüfer des Vereins oder eines nach den Regeln über die Genossenschaftsrevision bestellten Revisors vorzulegen, wonach die Erfordernisse gemäß Abs. 3 erfüllt sind.
+(6) Der Eintragungsbeschluss ist auch der zuständigen Vereinsbehörde zuzustellen. Mit der Eintragung der Genossenschaft gilt der Verein als freiwillig aufgelöst. Einer entsprechenden Eintragung im Vereinsregister kommt deklarative Wirkung zu.
+(7) Der Vorstand der Genossenschaft hat die Mitglieder von der erfolgten Eintragung unverzüglich zu unterrichten. Vereinsmitglieder, die dem Umwandlungsbeschluss nicht zugestimmt haben, sind berechtigt, innerhalb von sechs Monaten ab Eintragung der Genossenschaft in das Firmenbuch ihren Austritt aus der Genossenschaft zu erklären. Ihre Mitgliedschaft zur Genossenschaft gilt mit dem Zeitpunkt der Eintragung der Genossenschaft in das Firmenbuch als beendet; dies ist bei der Eintragung des Ausscheidens in das Register der Mitglieder der Genossenschaft zu vermerken.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR12019955","since":"1873-07-01"} -->
@@ -617,8 +569,10 @@ Wenn eine Genossenschaft Unternehmungen betreiben will, zu welchen eine staatlic
 Früher errichtete Vereine, welche eine Concession zu den im §. 93 bezeichneten Geschäften besitzen, haben im Falle der Aenderung ihrer gegenwärtigen Statuten (§. 91, Absatz 2) die Ausstellung einer abgesonderten Urkunde über die Bedingungen für den Betrieb der concessionirten Unternehmung (Concessionsurkunde) bei sonstigem Erlöschen der Concession zu erwirken.
 
 ## § 94a
-<!-- {"label":"§ 94a","id":"NOR12160265","since":"1991-12-07","amended_by":"BGBl. Nr. 625/1991"} -->
+<!-- {"label":"§ 94a","id":"NOR40263654","since":"2025-01-01","amended_by":"BGBl. I Nr. 133/2024"} -->
 
+**VI. Hauptstück**
+**Schlussbestimmungen**
 § 94a. § 93 tritt am 31. Dezember 1991 außer Kraft.
 
 ## § 94b
