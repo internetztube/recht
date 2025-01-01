@@ -345,6 +345,14 @@ haben.
 (5) Der Abwickler hat die Beendigung der Abwicklung der Vereinsbehörde unverzüglich mitzuteilen. Die Funktion eines behördlich bestellten Abwicklers endet mit seiner Enthebung durch die Vereinsbehörde. Die Eintragung der Beendigung der Abwicklung im Vereinsregister und die anderen, zu diesem Zeitpunkt aktuell gewesenen Registerdaten müssen abweichend von § 17 Abs. 2 noch ein Jahr nach Eintragung der Auflösung allgemein abfragbar bleiben (§ 17 Abs. 1).
 (6) Stellt sich nach Beendigung des Vereins (§ 27) heraus, dass (noch weitere) Abwicklungsmaßnahmen erforderlich sind, so ist gemäß §§ 29 Abs. 3 und 4 sowie 30 Abs. 1 bis 5 vorzugehen. Für die Zeit der Nachabwicklung lebt der Verein vorübergehend wieder auf. Die entsprechenden Eintragungen im Vereinsregister sind vorzunehmen; für die Eintragung der Beendigung der Nachabwicklung gilt Abs. 5 letzter Satz sinngemäß.
 
+## § 30a
+<!-- {"label":"§ 30a","id":"NOR40263711","since":"2025-01-01","amended_by":"BGBl. I Nr. 133/2024"} -->
+
+**Umwandlung eines Vereins in eine Genossenschaft**
+§ 30a. (1) Ein Verein kann gemäß § 91a GenG in eine Genossenschaft umgewandelt werden. Handelt es sich bei dem Verein um einen anerkannten Revisionsverband, so hat eine allfällige Umwandlung gemäß § 19a GenRevG zu erfolgen.
+(2) Abweichend von § 7 beträgt die Frist für die Erhebung einer Klage gegen die Wirksamkeit des Umwandlungsbeschlusses einen Monat ab Beschlussfassung.
+(3) Die Umwandlung wird gemäß § 91a Abs. 5 GenG mit der Eintragung der Genossenschaft in das Firmenbuch wirksam. Der Eintragungsbeschluss ist danach auch der zuständigen Vereinsbehörde zuzustellen. Mit der Eintragung der Genossenschaft gilt der Verein als freiwillig aufgelöst. Einer entsprechenden Eintragung im Vereinsregister kommt deklarative Wirkung zu.
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40202722","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
