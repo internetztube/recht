@@ -28,15 +28,18 @@ Das Land Burgenland erhebt von Personen, die zur Entrichtung von ORF-Beiträgen 
 (2) Keine Beitragspflicht besteht für Personen, für die eine Beitragspflicht nach dem ORF-Beitrags-Gesetz 2024 nicht besteht, oder die gemäß §§ 4a bis 6 ORF-Beitrags-Gesetz 2024 von der Beitragspflicht befreit sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40026009","since":"2024-01-01"} -->
+<!-- {"label":"§ 3","id":"LBG40029592","since":"2025-01-01","amended_by":"LGBl. Nr. 61/2026"} -->
 
 **§ 3**
 **Bemessungsgrundlage und Höhe der Abgabe**
-(1) Bemessungsgrundlage für die Abgabe sind die aufgrund eines Wohnsitzes oder aufgrund von Betriebsstätten im Burgenland gemäß dem ORF-Beitrags-Gesetz 2024 zu entrichtenden ORF-Beiträge.
-(2) Die Abgabe beträgt 30% der Bemessungsgrundlage.
-(3) Für Unternehmer, deren Anzahl an zu entrichtenden ORF-Beiträgen gemäß § 4 Abs. 4 des ORF-Beitrags-Gesetzes 2024 auf 100 ORF-Beiträge monatlich verringert wurde, gilt Folgendes:
-- 1. Bemessungsgrundlage sind die gemäß dem ORF-Beitrags-Gesetz 2024 aufgrund von Betriebsstätten im Burgenland vor der Deckelung gemäß § 4 Abs. 4 des ORF-Beitrags-Gesetzes 2024 ermittelten ORF-Beiträge;
-- 2. die Abgabe verringert sich um den gleichen Prozentsatz, um den sich die Anzahl der zu entrichtenden ORF-Beiträge durch diese Deckelung bundesweit verringert hat.
+(1) Bemessungsgrundlage für die Berechnung der Abgabe im privaten Bereich gemäß § 3 des ORF-Beitrags-Gesetzes 2024 sind die monatlich aufgrund eines Hauptwohnsitzes im Burgenland zu entrichtenden ORF-Beiträge nach dem ORF-Beitrags-Gesetz 2024.
+(2) Bemessungsgrundlage für die Berechnung der Abgabe im betrieblichen Bereich gemäß § 4 des ORF-Beitrags-Gesetzes 2024 sind die monatlich aufgrund von Betriebsstätten im Burgenland zu entrichtenden ORF-Beiträge nach dem ORF-Beitrags-Gesetz 2024. Für Abgabenschuldner, die nicht nur für Betriebsstätten im Burgenland ORF-Beiträge entrichten müssen, gilt Folgendes:
+- 1. Für Jahre, in denen Unternehmer ORF-Beiträge je Gemeinde, in der zumindest eine Betriebsstätte liegt, entrichten müssen (§ 4 des ORF-Beitrags-Gesetzes 2024 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2023), sind für Abgabenschuldner, deren Anzahl an zu entrichtenden ORF-Beiträgen nach § 4 Abs. 4 des ORF-Beitrags-Gesetzes 2024 auf 100 ORF-Beiträge monatlich verringert wurde, die nach dem ORF-Beitrags-Gesetz 2024 aufgrund von Betriebsstätten im Burgenland vor der Deckelung nach § 4 Abs. 4 des ORF-Beitrags-Gesetzes 2024 ermittelten ORF-Beiträge Bemessungsgrundlage.
+- 2. Für Jahre, in denen Unternehmer ORF-Beiträge auf Basis einer bundesweit ermittelten Summe der Arbeitslöhne entrichten müssen (§ 4 des ORF-Beitrags-Gesetzes 2024 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2025), wird die bundesweite Anzahl an ORF-Beiträgen auf die Länder im Verhältnis der Arbeitslöhne für Betriebsstätten in den einzelnen Ländern aliquot aufgeteilt, wobei
+  - a) die sich daraus für jedes Land ergebende Anzahl an ORF-Beiträgen kaufmännisch auf ganze Zahlen gerundet wird,
+  - b) allfällige Rundungsdifferenzen zwischen der bundesweiten Anzahl an ORF-Beiträgen und der Summe der gemäß lit. a ermittelten Beiträge bei denjenigen Ländern ausgeglichen werden, bei denen sich dadurch die geringsten Änderungen gegenüber dem ungerundeten Wert ergeben,
+  - c) für den Fall, dass der Rundungsausgleich gemäß lit. b nicht zur bundesweiten Anzahl an ORF-Beiträgen führt, weil die ungerundeten Werte mehrerer Länder die gleichen Nachkommastellen haben, der letzte Rundungsausgleich beim Land mit der geringsten Einwohnerzahl von diesen Ländern vorgenommen wird.
+(3) Die Höhe der Abgabe beträgt monatlich 30% der Bemessungsgrundlage. Im Fall des Abs. 2 Z 1 verringert sich die Abgabe um den gleichen Prozentsatz, um den sich die Anzahl der zu entrichtenden ORF-Beiträge durch die Deckelung nach § 4 Abs. 4 des ORF-Beitrags-Gesetzes 2024 bundesweit verringert hat.
 (4) Die Abgabenbeträge sind auf volle zehn Cent auf- oder abzurunden; Beträge unter fünf Cent sind abzurunden, Beträge ab fünf Cent sind aufzurunden.
 
 ## § 4
@@ -66,17 +69,18 @@ Das Land Burgenland erhebt von Personen, die zur Entrichtung von ORF-Beiträgen 
 Der Ertrag des Kulturförderungsbeitrages ist, abgesehen von der Vergütung nach § 4 Abs. 5, für den vom Land Burgenland geförderten Musikschulaufwand sowie zur finanziellen Unterstützung von Unternehmungen, Einrichtungen und Betätigungen auf kulturellem Gebiet und für den Betrieb von Kultur- und Bildungszentren und von Festspielen zu verwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40026013","since":"2024-01-01"} -->
+<!-- {"label":"§ 7","id":"LBG40029593","since":"2025-01-01","amended_by":"LGBl. Nr. 61/2026"} -->
 
 **§ 7**
 **Verweisung auf bundesrechtliche Vorschriften**
-Die in diesem Gesetz enthaltenen Verweisungen auf das Bundesgesetz über die Erhebung eines ORF-Beitrags 2024 (ORF-Beitrags-Gesetz 2024) beziehen sich auf die Fassung BGBl. I Nr. 112/2023.
+Die in diesem Gesetz enthaltenen Verweisungen auf das Bundesgesetz über die Erhebung eines ORF-Beitrags 2024 (ORF-Beitrags-Gesetz 2024) beziehen sich auf die Fassung BGBl. I Nr. 59/2025.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40026014","since":"2024-01-01"} -->
+<!-- {"label":"§ 8","id":"LBG40029594","since":"2025-01-01","amended_by":"LGBl. Nr. 61/2026"} -->
 
 **§ 8**
 **Schlussbestimmungen**
 (1) Dieses Gesetz tritt am 1. Jänner 2024 in Kraft.
 (2) Mit dem Inkrafttreten dieses Gesetzes tritt das Burgenländische Kulturförderungsbeitragsgesetz, LGBl. Nr. 37/2002, in der Fassung des Gesetzes LGBl. Nr. 4/2021, außer Kraft. Für Abgabenzeiträume, die vor dem Inkrafttreten dieses Gesetzes liegen, ist dieses Gesetz jedoch weiterhin anwendbar.
 (3) Abweichend von § 4 Abs. 5 kann die Gesellschaft im Kalenderjahr 2024 eine Vergütung von 3% und im Kalenderjahr 2025 eine Vergütung von 2,5% einbehalten.
+(4) § 3 Abs. 1 bis 3 und § 7 in der Fassung des Gesetzes LGBl. Nr. 61/2026 treten rückwirkend mit 1. Jänner 2025 in Kraft, wobei die in § 7 in Verbindung mit § 4 Abs. 2 normierte Anpassung der Verweisung auf § 12 des ORF-Beitrags-Gesetzes 2024 erst mit dem auf die Kundmachung folgenden Tag anzuwenden ist.
