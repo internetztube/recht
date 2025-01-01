@@ -71,12 +71,12 @@ language_status: "official"
 (2) Die sekundären Kostenarten entstehen durch die Verrechnungen innerhalb der Kosten- und Leistungsrechnung. Es muss zumindest eine sekundäre Kostenart mit der Bezeichnung „Dienstleistungen, Universitätsmanagement und Bibliotheken“ verwendet werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40216554","since":"2019-07-20","amended_by":"BGBl. II Nr. 216/2019"} -->
+<!-- {"label":"§ 7","id":"NOR40271458","since":"2025-01-01","amended_by":"BGBl. II Nr. 176/2025"} -->
 
 § 7. (1) Die Personalkosten gemäß § 6 Abs. 1 Z 1 sind nach den folgenden Personalkategorien zu untergliedern, wobei den einzelnen Personalkategorien folgende Verwendungen gemäß Z 3.6 der Anlage 9 der Universitäts- und Hochschulstatistik- und Bildungsdokumentationsverordnung – UHSBV, BGBl. II Nr. 216/2019, in der jeweils geltenden Fassung zuzuordnen sind:
-| Personalkategorie | Verwendung gemäß gemäß Z 3.6 der Anlage 9 UHSBV |
+| Personalkategorie | Verwendung gemäß Z 3.6 der Anlage 9 UHSBV |
 | 1. Professoren/innen | – 11 [Universitätsprofessor/in (§ 98 UG)] – 12 [Universitätsprofessor/in, bis fünf Jahre befristet (§ 99 Abs. 1 UG)] – 81 [Universitätsprofessor/in (§ 99 Abs. 3 UG), bis sechs Jahre befristet und unbefristet] – 85 [Universitätsprofessor/in (§ 99 Abs. 4 UG via Universitätsdozent/in)] – 86 [Universitätsprofessor/in (§ 99 Abs. 4 UG via Assoziierte/r Professor/in (KV)] – 87 [Assoziierte/r Professor/in (§ 99 Abs. 6 UG/§ 27 KV) – Personengruppe der Universitätsprofessor/inn/en] |
-| 2. Assoziierte Professoren/innen und Universitätsdozenten/innen | – 82 [Assoziierte/r Professor/in (KV)] – 14 [habilitierte/r wissenschaftliche/r und künstlerische/r Mitarbeiter/in (Universitätsdozent/in)] |
+| 2. Assoziierte Professoren/innen, Universitätsdozenten/innen und Assistenzprofessoren/innen | – 82 [Assoziierte/r Professor/in (KV)] – 14 [habilitierte/r wissenschaftliche/r und künstlerische/r Mitarbeiter/in (Universitätsdozent/in)] – 88 [Assistenzprofessor/in (KV) (Karrierepfad gemäß § 99 Abs. 5 und 6 UG)] |
 | 3. Wissenschaftliche /künstlerische Mitarbeiter/innen | – 16 [wissenschaftliche/r und künstlerische/r Mitarbeiter/in mit selbständiger Lehre und Forschung oder Entwicklung und Erschließung der Künste] – 17 [ nebenberuflich tätige/r Lektor/in (§ 100 Abs. 4 UG)] – 18 [Lektor/in (§ 107 Abs. 2 Z 1 UG), ausgenommen Verwendung 17] – 21 [wissenschaftliche/r und künstlerische/r Mitarbeiter/in ohne selbständige Lehre] – 24 [wissenschaftliche/r und künstlerische/r Projektmitarbeiter/in an Vorhaben gemäß § 26 Abs. 6 UG] – 25 [wissenschaftliche/r und künstlerische/r Projektmitarbeiter/in an Vorhaben gemäß § 27 Abs. 1 Z 3 UG] – 26 [Senior Scientist/Artist (KV), ausgenommen Verwendungen 24 und 25] – 27 [Universitätsassistent/in (KV)] – 28 [Universitätsassistent/in (KV) auf Laufbahnstelle gemäß § 13b Abs. 3 UG] – 30 [Studentische/r Mitarbeiter/in] – 83 [Assistenzprofessor/in (KV)] – 84 [Senior Lecturer (KV)] |
 | 4. Ärztinnen und Ärzte (in Facharztausbildung bzw. zur ausschließlichen Erfüllung von Aufgaben einer öffentlichen Krankenanstalt) | – 23 [Ärztin/Arzt in Facharztausbildung] – 61 [Ärztin/Arzt zur ausschließlichen Erfüllung von Aufgaben im Rahmen einer öffentlichen Krankenanstalt] |
 | 5. Allgemeines Personal | – 40 [professionelle Unterstützung der Studierenden in Gesundheits- und Sozialbelangen] – 50 [Universitätsmanagement] – 60 [Verwaltung] – 62 [Krankenpflege im Rahmen einer öffentlichen Krankenanstalt und Tierpflege in medizinischen Einrichtungen] – 64 [Projektmitarbeiter/in an Vorhaben gemäß § 26 Abs. 6 oder § 27 Abs. 1 Z 3 UG, die/der keine wissenschaftlichen oder künstlerischen Tätigkeiten verrichtet] – 65 [Technisches Personal] – 66 [Bibliothekspersonal] – 70 [Wartung, Betrieb und Aufsicht] |
@@ -154,27 +154,27 @@ Entsprechen die Aufwendungen gemäß Z 1 bis 4 nicht dem Ressourcenverbrauch der
 - 11. Behandlung und Pflege von Tieren.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40214059","since":"2019-03-01","amended_by":"BGBl. II Nr. 104/2019"} -->
+<!-- {"label":"§ 17","id":"NOR40271459","since":"2025-01-01","amended_by":"BGBl. II Nr. 176/2025"} -->
 
 § 17. (1) Auf den Kostenträgern sind die Kostenarten zumindest getrennt nach den Kostenartengruppen gemäß § 6 Abs. 1 und 2 auszuweisen. Die Personalkosten sind darüber hinaus getrennt nach den Personalkategorien gemäß § 7 Abs. 1 darzustellen. Die Kosten des Klinischen Mehraufwands gemäß § 12 Abs. 1 Z 1 und 2 sind ebenfalls getrennt darzustellen.
 (2) Den Kostenträgern gemäß § 16 Abs. 2 Z 3 und 4 sind an Personalkosten nur die Einzelkosten zuzuordnen.
 (3) Die Kosten der Patientinnen- und Patientenversorgung und die Kosten gemäß § 12 sind dem Kostenträger gemäß § 16 Abs. 2 Z 10 zuzuordnen.
 (4) Sofern einer Personalkategorie gemäß § 7 Abs. 1 einer KLR-Disziplinengruppe gemäß Anlage 2 die Personalkosten von weniger als drei Mitarbeiterinnen und Mitarbeitern (Köpfe) zuzurechnen sind, können die Personalkategorien schrittweise jeweils von a) ausgehend bis c), solange bis die Anzahl von drei Köpfen erreicht oder überschritten wird, wie folgt zusammengefasst werden:
 - 1. § 7 Abs. 1 Z 1 (Professoren/innen) und
-  - a) § 7 Abs. 1 Z 2 (Assoziierte Professoren/innen und Universitätsdozenten/innen) und
+  - a) § 7 Abs. 1 Z 2 (Assoziierte Professoren/innen, Universitätsdozenten/innen und Assistenzprofessoren/innen) und
   - b) § 7 Abs. 1 Z 3 (Wissenschaftliche/künstlerische Mitarbeiter/innen) und
   - c) § 7 Abs. 1 Z 5 (Allgemeines Personal).
-- 2. § 7 Abs. 1 Z 2 (Assoziierte Professoren/innen und Universitätsdozenten/innen) und
+- 2. § 7 Abs. 1 Z 2 (Assoziierte Professoren/innen, Universitätsdozenten/innen und Assistenzprofessoren/innen) und
   - a) § 7 Abs. 1 Z 1 (Professoren/innen) und
   - b) § 7 Abs. 1 Z 3 (Wissenschaftliche/künstlerische Mitarbeiter/innen) und
   - c) § 7 Abs. 1 Z 5 (Allgemeines Personal).
 - 3. § 7 Abs. 1 Z 3 (Wissenschaftliche/künstlerische Mitarbeiter/innen) und
-  - a) § 7 Abs. 1 Z 2 (Assoziierte Professoren/innen und Universitätsdozenten/innen) und
+  - a) § 7 Abs. 1 Z 2 (Assoziierte Professoren/innen, Universitätsdozenten/innen und Assistenzprofessoren/innen) und
   - b) § 7 Abs. 1 Z 1 (Professoren/innen) und
   - c) § 7 Abs. 1 Z 5 (Allgemeines Personal).
 - 4. § 7 Abs. 1 Z 5 (Allgemeines Personal) und
   - a) § 7 Abs. 1 Z 3 (Wissenschaftliche/künstlerische Mitarbeiter/innen) und
-  - b) § 7 Abs. 1 Z 2 (Assoziierte Professoren/innen und Universitätsdozenten/innen) und
+  - b) § 7 Abs. 1 Z 2 (Assoziierte Professoren/innen, Universitätsdozenten/innen und Assistenzprofessoren/innen) und
   - c) § 7 Abs. 1 Z 1 (Professoren/innen).
 
 ## § 18
@@ -290,7 +290,7 @@ Die Indexanpassung erfolgt unter Heranziehung der jährlich im September durch d
 Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß § 6 Abs. 1 Z 3 der Universität für Weiterbildung Krems und der Medizinischen Universitäten sowie der an Universitäten eingerichteten Medizinischen Fakultäten außer Ansatz.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40237990","since":"2022-01-01","amended_by":"BGBl. II Nr. 397/2021"} -->
+<!-- {"label":"Anl. 2","id":"NOR40271461","since":"2025-01-01","amended_by":"BGBl. II Nr. 176/2025"} -->
 
 **Anlage 2**
 **zu § 16 Abs. 2**
@@ -391,6 +391,7 @@ Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß §
 | 0411 | Steuer- und Rechnungswesen | 8 – Wirtschaft und Verwaltung |
 | 0412 | Finanz-, Bank- und Versicherungswesen | 8 – Wirtschaft und Verwaltung |
 | 0413 | Management und Verwaltung | 8 – Wirtschaft und Verwaltung |
+| 0414 | Marketing und Werbung | 8 – Wirtschaft und Verwaltung |
 | 0421 | Recht | 9 – Recht |
 | 0488 | Interdisziplinäre Programme mit Schwerpunkt Wirtschaft, Verwaltung und Recht | 8 – Wirtschaft und Verwaltung |
 | 0511 | Biologie | 10 – Biowissenschaften und Umweltforschung |
@@ -416,6 +417,7 @@ Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß §
 | 1015 | Reisebüros, Tourismus und Freizeitindustrie | 21 – Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
 | 1088 | Interdisziplinäre Programme mit Schwerpunkt Dienstleistungen | 21 – Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
 | Medizinische Universität Wien |
+| 0511 | Biologie | 10 – Biowissenschaften und Umweltforschung |
 | 0612 | Datenbanken, Netzwerkdesign und –administration | 13 – Informations- und Kommunikationstechnologie |
 | 0911 | Zahnmedizin | 19 – Humanmedizin (mit Klinikbereich) |
 | 0912 | Humanmedizin | 19 – Humanmedizin (mit Klinikbereich) |
@@ -428,9 +430,11 @@ Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß §
 | Medizinische Universität Innsbruck |
 | 0911 | Zahnmedizin | 19 – Humanmedizin (mit Klinikbereich) |
 | 0912 | Humanmedizin | 19 – Humanmedizin (mit Klinikbereich) |
+| 0916 | Pharmazie | 20 – Pharmazie |
 | Universität Salzburg |
 | 0111 | Erziehungswissenschaft | 1 – Erziehungswissenschaften |
 | 0200 | Geisteswissenschaften und Künste nicht näher definiert | 2 – Bildende Kunst, Design |
+| 0211 | Audiovisuelle Techniken und Medienproduktion | 2 – Bildende Kunst, Design |
 | 0213 | Bildende Kunst | 2 – Bildende Kunst, Design |
 | 0215 | Musik und darstellende Kunst | 3 – Darstellende Kunst, Musik |
 | 0221 | Religion und Theologie | 4 – Geisteswissenschaften |
@@ -456,6 +460,7 @@ Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß §
 | 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 12 – Mathematik, Statistik |
 | 0610 | Informatik und Kommunikationstechnologie nicht näher definiert | 13 – Informations- und Kommunikationstechnologie |
 | 0612 | Datenbanken, Netzwerkdesign und -administration | 13 – Informations- und Kommunikationstechnologie |
+| 0619 | Informatik und Kommunikationstechnologie nicht näher definiert | 13 – Informations- und Kommunikationstechnologie |
 | 0688 | Interdisziplinäre Programme mit Schwerpunkt Informatik und Kommunikationstechnologie | 13 – Informations- und Kommunikationstechnologie |
 | 0711 | Chemie und Verfahrenstechnik | 14 – Ingenieurwesen, technische Berufe |
 | 0788 | Interdisziplinäre Programme mit Schwerpunkt Ingenieurwesen, Produktion und Baugewerbe | 14 – Ingenieurwesen, technische Berufe |
@@ -467,7 +472,7 @@ Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß §
 | 0533 | Physik | 11 – Exakte Naturwissenschaften |
 | 0541 | Mathematik | 12 – Mathematik, Statistik |
 | 0542 | Statistik | 12 – Mathematik, Statistik |
-| 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 12 – Mathematik, Statistik |
+| 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 11 – Exakte Naturwissenschaften |
 | 0610 | Informatik und Kommunikationstechnologie nicht näher definiert | 13 – Informations- und Kommunikationstechnologie |
 | 0612 | Datenbanken, Netzwerkdesign und -administration | 13 – Informations- und Kommunikationstechnologie |
 | 0613 | Software- und Applikationsentwicklung und -analyse | 13 – Informations- und Kommunikationstechnologie |
@@ -482,7 +487,6 @@ Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß §
 | 0788 | Interdisziplinäre Programme mit Schwerpunkt Ingenieurwesen, Produktion und Baugewerbe | 14 – Ingenieurwesen, technische Berufe |
 | Technische Universität Graz |
 | 0213 | Bildende Kunst | 2 – Bildende Kunst, Design |
-| 0231 | Spracherwerb | 5 – Sprachwissenschaften |
 | 0511 | Biologie | 10 – Biowissenschaften und Umweltforschung |
 | 0512 | Biochemie | 10 – Biowissenschaften und Umweltforschung |
 | 0521 | Umweltwissenschaften | 10 – Biowissenschaften und Umweltforschung |
@@ -513,7 +517,9 @@ Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß §
 | Universität für Bodenkultur Wien |
 | 0488 | Interdisziplinäre Programme mit Schwerpunkt Wirtschaft, Verwaltung und Recht | 8 – Wirtschaft und Verwaltung |
 | 0511 | Biologie | 10 – Biowissenschaften und Umweltforschung |
+| 0512 | Biochemie | 10 – Biowissenschaften und Umweltforschung |
 | 0522 | Natürliche Lebensräume und Wildtiere | 10 – Biowissenschaften und Umweltforschung |
+| 0531 | Chemie | 11 – Exakte Naturwissenschaften |
 | 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 11 – Exakte Naturwissenschaften |
 | 0711 | Chemie und Verfahrenstechnik | 14 – Ingenieurwesen, technische Berufe |
 | 0712 | Umweltschutztechnologien | 14 – Ingenieurwesen, technische Berufe |
@@ -533,6 +539,7 @@ Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß §
 | 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 11 – Exakte Naturwissenschaften |
 | 0811 | Pflanzenbau und Tierzucht | 17 – Land- und Forstwirtschaft, Fischerei |
 | 0841 | Tiermedizin | 18 – Veterinärmedizin |
+| 0888 | Interdisziplinäre Programme mit Schwerpunkt Landwirtschaft, Forstwirtschaft, Fischerei und Tiermedizin | 17 – Land- und Forstwirtschaft, Fischerei |
 | Wirtschaftsuniversität Wien |
 | 0311 | Volkswirtschaftslehre | 8 – Wirtschaft und Verwaltung |
 | 0314 | Soziologie und Kulturwissenschaften | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
@@ -553,6 +560,7 @@ Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß §
 | 0215 | Musik und darstellende Kunst | 3 – Darstellende Kunst, Musik |
 | 0221 | Religion und Theologie | 4 – Geisteswissenschaften |
 | 0222 | Geschichte und Archäologie | 4 – Geisteswissenschaften |
+| 0223 | Philosophie und Ethik | 4 – Geisteswissenschaften |
 | 0231 | Spracherwerb | 5 – Sprachwissenschaften |
 | 0232 | Literatur und Linguistik | 4 – Geisteswissenschaften |
 | 0288 | Interdisziplinäre Programme mit Schwerpunkt Geisteswissenschaften und Künste | 4 – Geisteswissenschaften |
@@ -560,6 +568,8 @@ Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß §
 | 0312 | Politikwissenschaft und politische Bildung | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
 | 0313 | Psychologie | 7 – Psychologie |
 | 0314 | Soziologie und Kulturwissenschaften | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
+| 0321 | Journalismus und Wissenschaftskommunikation | 6 – Sozial-, Verhaltenswissenschaften, Journalismus Informationswesen |
+| 0388 | Interdisziplinäre Programme mit Schwerpunkt Sozialwissenschaften, Journalismus und Informationswesen | 6 – Sozial-, Verhaltenswissenschaften, Journalismus Informationswesen |
 | 0410 | Wirtschaft und Verwaltung nicht näher definiert | 8 – Wirtschaft und Verwaltung |
 | 0411 | Steuer- und Rechnungswesen | 8 – Wirtschaft und Verwaltung |
 | 0413 | Management und Verwaltung | 8 – Wirtschaft und Verwaltung |
@@ -587,6 +597,7 @@ Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß §
 | Universität Klagenfurt |
 | 0111 | Erziehungswissenschaft | 1 – Erziehungswissenschaften |
 | 0215 | Musik und darstellende Kunst | 3 – Darstellende Kunst, Musik |
+| 0221 | Religion und Theologie | 4 – Geisteswissenschaften |
 | 0222 | Geschichte und Archäologie | 4 – Geisteswissenschaften |
 | 0223 | Philosophie und Ethik | 4 – Geisteswissenschaften |
 | 0231 | Spracherwerb | 5 – Sprachwissenschaften |
@@ -601,6 +612,8 @@ Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß §
 | 0413 | Management und Verwaltung | 8 – Wirtschaft und Verwaltung |
 | 0421 | Recht | 9 – Recht |
 | 0488 | Interdisziplinäre Programme mit Schwerpunkt Wirtschaft, Verwaltung und Recht | 8 – Wirtschaft und Verwaltung |
+| 0511 | Biologie | 10 – Biowissenschaften und Umweltforschung |
+| 0531 | Chemie | 11 – Exakte Naturwissenschaften |
 | 0532 | Geowissenschaften | 11 – Exakte Naturwissenschaften |
 | 0541 | Mathematik | 12 – Mathematik, Statistik |
 | 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 11 – Exakte Naturwissenschaften |
@@ -609,6 +622,7 @@ Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß §
 | 0613 | Software- und Applikationsentwicklung und –analyse | 13 – Informations- und Kommunikationstechnologie |
 | 0688 | Interdisziplinäre Programme mit Schwerpunkt Informatik und Kommunikationstechnologie | 13 – Informations- und Kommunikationstechnologie |
 | 0714 | Elektronik und Automation | 14 – Ingenieurwesen, technische Berufe |
+| 0788 | Interdisziplinäre Programme mit Schwerpunkt Ingenieurwesen, Produktion und Baugewerbe | 14 – Ingenieurwesen, technische Berufe |
 | 1014 | Sport | 22 – Sportwissenschaft |
 | Universität für angewandte Kunst Wien |
 | 0211 | Audiovisuelle Techniken und Medienproduktion | 2 – Bildende Kunst, Design |
@@ -620,16 +634,19 @@ Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß §
 | Universität für Musik und darstellende Kunst Wien |
 | 0211 | Audiovisuelle Techniken und Medienproduktion | 3 – Darstellende Kunst, Musik |
 | 0215 | Musik und darstellende Kunst | 3 – Darstellende Kunst, Musik |
-| 0917 | Traditionelle und alternative Heilmethoden und Therapien | 21 – Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
+| 0288 | Interdisziplinäre Programme mit Schwerpunkt Geisteswissenschaften und Künste | 4 – Geisteswissenschaften |
+| 0313 | Psychologie | 21 – Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
 | Universität Mozarteum Salzburg |
 | 0111 | Erziehungswissenschaft | 1 – Erziehungswissenschaften |
 | 0212 | Mode, Innenarchitektur und industrielles Design | 2 – Bildende Kunst, Design |
 | 0213 | Bildende Kunst | 2 – Bildende Kunst, Design |
 | 0215 | Musik und darstellende Kunst | 3 – Darstellende Kunst, Musik |
+| 0288 | Interdisziplinäre Programme mit Schwerpunkt Geisteswissenschaften und Künste | 4 – Geisteswissenschaften |
 | Universität für Musik und darstellende Kunst Graz |
 | 0212 | Mode, Innenarchitektur und industrielles Design | 2 – Bildende Kunst, Design |
 | 0213 | Bildende Kunst | 2 – Bildende Kunst, Design |
 | 0215 | Musik und darstellende Kunst | 3 – Darstellende Kunst, Musik |
+| 0313 | Psychologie | 21 – Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
 | 0714 | Elektronik und Automation | 14 – Ingenieurwesen, technische Berufe |
 | Universität für künstlerische und industrielle Gestaltung Linz |
 | 0111 | Erziehungswissenschaft | 1 – Erziehungswissenschaften |
