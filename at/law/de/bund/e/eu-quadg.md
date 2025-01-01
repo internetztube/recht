@@ -44,7 +44,7 @@ language_status: "official"
 (2) Im Übrigen gelten die in den unmittelbar anwendbaren, den Geltungsbereich dieses Gesetzes betreffenden, Rechtsakten der Europäischen Union angeführten Begriffsbestimmungen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40264787","since":"2024-09-19","amended_by":"BGBl. I Nr. 139/2024"} -->
+<!-- {"label":"§ 3","id":"NOR40264795","since":"2025-01-01","amended_by":"BGBl. I Nr. 139/2024"} -->
 
 **Kontrollsystem**
 § 3. (1) Der Landeshauptmann ist, sofern in den folgenden Absätzen nicht anderes geregelt ist, die für die amtlichen Kontrollen zuständige Behörde gemäß Art. 4 Abs. 1 der Verordnung (EU) 2017/625. Genehmigungs-, Zulassungs-, Untersagungs- oder Anmeldeverfahren sind, soweit im Folgenden nicht anderes bestimmt ist, vom Landeshauptmann durchzuführen. Anträge und Meldungen haben elektronisch im Wege des VIS zu erfolgen, sofern dies technisch möglich ist, worüber auf der KVGSeite veröffentlichte einheitliche Vorgaben gemäß § 5 Abs. 2 Z 1 informieren.
@@ -60,7 +60,8 @@ und der damit in Zusammenhang stehenden Bestimmungen dieses Bundesgesetzes sowie
 (5a) Lebensmittel und kosmetische Mittel, die mit einem Bezug auf die biologische Produktion gekennzeichnet oder im geschäftlichen Verkehr auf diese Weise beworben oder Dritten überlassen werden, haben jedenfalls den einschlägigen lebensmittelrechtlichen Vorschriften gemäß § 3 Z 13 LMSVG zu entsprechen.
 (6) Dem BAVG obliegen folgende Aufgaben:
 - 1. die amtliche Kontrolle von mit Bezug auf die biologische Produktion gekennzeichneten Sendungen beim Eingang in die Europäische Union über österreichisches Staatsgebiet gemäß den §§ 17a bis 17d GESG und entsprechend Kapitel VII, insbesondere Art. 45, der Verordnung (EU) 2018/848,
-(Anm.: Z 2 und 3 treten mit 1.1.2025 in Kraft)
+- 2. die Durchführung von Verwaltungsverfahren gemäß § 14 und
+- 3. die befristete Zulassung nichtbiologischer Zutaten landwirtschaftlichen Ursprungs für verarbeitete biologische Lebensmittel gemäß Art. 25 der Verordnung (EU) 2018/848. Das BAVG hat das Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz über Zulassungen zu informieren. Zugelassene nichtbiologische Zutaten samt Angabe der Befristung sind von diesem auf der KVG-Seite zu veröffentlichen und können entsprechend der Zulassung von allen Unternehmern in der biologischen Produktion verwendet werden.
 (7) Der Landeshauptmann hat die Einhaltung folgender Bedingungen der Verordnung (EU) 2018/848 bei Unternehmern zu überprüfen, sofern diese biologische Erzeugnisse nicht selbst erzeugen, aufbereiten, an einem anderen Ort als in Verbindung mit der Verkaufsstelle lagern oder aus einem Drittland einführen und die Ausübung solcher Tätigkeiten nicht als Unterauftrag an andere Unternehmer vergeben, und
 - 1. gemäß Art. 34 Abs. 2 vorverpackte biologische Lebensmittel direkt an Endverbraucher oder –nutzer verkaufen, oder
 - 2. gemäß Art. 35 Abs. 8 unverpackte biologische Lebensmittel direkt an Endverbraucher verkaufen, wenn deren Verkäufe
