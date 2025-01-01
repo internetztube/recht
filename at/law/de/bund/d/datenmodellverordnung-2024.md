@@ -55,7 +55,7 @@ Meldepflichtige gemäß § 3 haben entsprechend ihrer Zugehörigkeit zu einem od
 - h) Sofern Meldepflichtige gemäß §1, § 2 und § 3 der FinStab-VO 2024 meldepflichtig sind und nicht zum tatsächlichen Kreis der Berichtspflichtigen gemäß EZB-Zinssatzstatistik-VO gehören, haben sie die Meldungen von Kreditdaten entsprechend den in Beilage Aa8 (Kredit-Cube MONSTAT Finanzmarktstabilität (mit Länderrisiko mit Kreditrisiko)) angegebenen Attributen und Wertarten zu gliedern.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40261104","since":"2024-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR40266234","since":"2025-01-01","amended_by":"BGBl. II Nr. 304/2024"} -->
 
 **Abschnitt 3**
 **Meldung zu Einlagen und Sachkonten**
@@ -63,7 +63,7 @@ Meldepflichtige gemäß § 3 haben entsprechend ihrer Zugehörigkeit zu einem od
 Die Verpflichtung zur Meldungslegung von Daten zu Einlagen und Sachkonten nach dieser Verordnung besteht für Meldungen, die von den in § 6 angeführten Meldepflichtigen auf Basis der folgenden Rechtsvorschriften zu erstatten sind:
 - – EZB-Monetärstatistik-VO
 - – EZB-Zinssatzstatistik-VO
-- – ZABIL-VO hinsichtlich der gemäß Abschnitt 4.3 i.V.m. Anlage 14 und Anlage 15 jener Verordnung zu meldenden zusätzlichen Datenfelder
+- – ZABIL-VO hinsichtlich der gemäß § 17 in Verbindung mit Anlage B.1 und Anlage B.2 jener Verordnung zu meldenden zusätzlichen Datenfelder
 - – FinStab-VO 2024 hinsichtlich der Meldeverpflichtungen nach den §§ 1, 2 und 3 jener Verordnung.
 
 ## § 6
@@ -112,30 +112,32 @@ Meldepflichtige gemäß § 9 haben die Meldungen von Wertpapierdaten mittels des
 - c) Sofern Meldepflichtige gemäß § 1 und § 3 der FinStab-VO 2024 meldepflichtig sind, haben sie die Meldungen von Wertpapierdaten entsprechend den in Beilage Ac3 (Wertpapier-Cube MONSTAT Finanzmarktstabilität (mit Länderrisiko ohne Kreditrisiko)) angegebenen Attributen und Wertarten zu gliedern.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40261110","since":"2024-09-01"} -->
+<!-- {"label":"§ 11","id":"NOR40266235","since":"2025-01-01","amended_by":"BGBl. II Nr. 304/2024"} -->
 
 **Abschnitt 5**
 **Meldungen zur Zahlungsverkehrsstatistik**
 **§ 11 Meldepflichten**
 Die Verpflichtung zur Meldungslegung von Zahlungsverkehrsstatistikdaten nach dieser Verordnung besteht für Meldungen, die von den in § 12 angeführten Meldepflichtigen auf Basis der folgenden Rechtsvorschriften zu erstatten sind:
 - – Verordnung (EU) Nr. 1409/2013 der Europäischen Zentralbank vom 28. November 2013 zur Zahlungsverkehrsstatistik (EZB/2013/43), ABl. L 352 vom 24.12.2013, im Folgenden „EZB-Zahlungsverkehrsstatistik-VO“
-- – Meldeverordnung der Oesterreichischen Nationalbank ZABIL-DL 1/2022 betreffend die statistische Erfassung des grenzüberschreitenden Dienstleistungsverkehrs, BGBl. II Nr. 510/2021, im Folgenden „ZABIL-DL 1/2022“ – hinsichtlich des 4. Abschnitts des 2. Hauptstücks der ZABIL-DL 1/2022 zu meldenden Daten.
+- – Meldeverordnung der Oesterreichischen Nationalbank ZABIL-DL 1/2022 betreffend die statistische Erfassung des grenzüberschreitenden Dienstleistungsverkehrs, BGBl. II Nr. 510/2021, im Folgenden „ZABIL-DL 1/2022“ – hinsichtlich des 4. Abschnitts des 2. Hauptstücks der ZABIL-DL 1/2022 zu meldenden Daten
+- – § 44a Abs. 7 des Nationalbankgesetzes 1984 (NBG), BGBl. Nr. 50/1984 in der Fassung des Bundesgesetzes BGBl. I Nr. 612/1986.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40261111","since":"2024-09-01"} -->
+<!-- {"label":"§ 12","id":"NOR40266236","since":"2025-01-01","amended_by":"BGBl. II Nr. 304/2024"} -->
 
 **§ 12 Meldepflichtige**
 Daten zur Zahlungsverkehrsstatistik gemäß diesem Abschnitt sind von in Österreich gebietsansässigen
   - a) Zahlungsdienstleistern gemäß § 4 Z 11 Zahlungsdienstegesetz 2018, BGBl. I Nr. 17/2018, im Folgenden Zahlungsdienstegesetz 2018,
-  - b) Betreibern von Zahlungssystemen gemäß Artikel 1 lit. d der EZB-Zahlungsverkehrsstatistik-VO und
-  - c) Meldepflichtigen gemäß § 22 ZABIL-DL 1/2022
+  - b) Betreibern von Zahlungssystemen gemäß Artikel 1 lit. d der EZB-Zahlungsverkehrsstatistik-VO,
+  - c) Meldepflichtigen gemäß § 22 ZABIL-DL 1/2022 und
+  - d) Betreibern von Zahlungssystemen gemäß § 44a Abs. 1 NBG
 zu melden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40261121","since":"2024-09-01"} -->
+<!-- {"label":"§ 13","id":"NOR40266237","since":"2025-01-01","amended_by":"BGBl. II Nr. 304/2024"} -->
 
 **§ 13 Gliederung der Meldungen**
-- a) Meldepflichtige gemäß § 12 lit. a, sofern sie Issuer und/oder Acquirer sind, und Meldepflichtige gemäß § 12 lit. c haben die Meldungen von Zahlungsverkehrsstatistikdaten entsprechend der Beilage Da (Issuer und Acquirer quartalsweise) zu gliedern.
+- a) Meldepflichtige gemäß § 12 lit. a, sofern sie Issuer und/oder Acquirer sind, Meldepflichtige gemäß § 12 lit. c und Meldepflichtige gemäß § 12 lit. d haben die Meldungen von Zahlungsverkehrsstatistikdaten entsprechend der Beilage Da (Issuer und Acquirer quartalsweise) zu gliedern.
 - b) Meldepflichtige gemäß § 12 lit. b haben die Meldungen von Zahlungsverkehrsstatistikdaten entsprechend der Beilage Db (Zahlungssysteme halbjährlich) zu gliedern.
 - c) Meldepflichtige gemäß § 12 lit. a haben die Meldungen von Zahlungsverkehrsstatistikdaten entsprechend der Beilage Dc (Zahlungsverkehrsdaten halbjährlich) zu gliedern.
 - d) Meldepflichtige gemäß § 12 lit. a haben die Meldungen von Zahlungsverkehrsstatistikdaten entsprechend der Beilage Dd (Zahlungsverkehrsdaten/Betrug halbjährlich) zu gliedern.
@@ -263,7 +265,7 @@ Meldungen gemäß § 4 lit. d, e, g und h sind erstmals zum Meldestichtag 30. Se
 - c) § 5 dritter Spiegelstrich, § 11 zweiter und dritter Spiegelstrich, § 12 lit. b, c und d, § 13 lit. a sowie die Beilagen Aa7, Ad, B5 und C5 in der Fassung der Verordnung BGBl. II Nr. 304/2024 treten mit 1. Jänner 2025 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40261127","since":"2024-09-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40266239","since":"2025-01-01","amended_by":"BGBl. II Nr. 304/2024"} -->
 
 **Beilagen zur Datenmodellverordnung 2024**
-(Anm.: Beilagen als PDF dokumentiert)
+(Anm.: Beilagen und Änderung BGBl. II Nr. 304/2024 als PDF dokumentiert)
