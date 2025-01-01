@@ -13,7 +13,7 @@ language_status: "official"
 # Genossenschaftsspaltungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40208728","since":"2019-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40263728","since":"2025-01-01","amended_by":"BGBl. I Nr. 133/2024"} -->
 
 **1. Teil:**
 **Begriff der Spaltung**
@@ -22,11 +22,11 @@ language_status: "official"
 - 1. unter Beendigung ohne Abwicklung der übertragenden Genossenschaft durch gleichzeitige Übertragung aller ihrer Vermögensteile (Vermögensgegenstände, Schulden und Rechtsverhältnisse) im Weg der Gesamtrechtsnachfolge auf andere dadurch gegründete neue Genossenschaften (Aufspaltung zur Neugründung) oder auf übernehmende Genossenschaften (Aufspaltung zur Aufnahme) oder
 - 2. unter Fortbestand der übertragenden Genossenschaft durch Übertragung eines oder mehrerer Vermögensteile dieser Genossenschaft im Weg der Gesamtrechtsnachfolge auf eine oder mehrere dadurch gegründete neue Genossenschaften (Abspaltung zur Neugründung) oder auf übernehmende Genossenschaften (Abspaltung zur Aufnahme)
 gegen Gewährung von Geschäftsanteilen der neuen oder übernehmenden Genossenschaften an die Mitglieder der übertragenden Genossenschaft.
-(3) Die neue bzw. übernehmende Genossenschaft muss eine Genossenschaft gleicher Haftungsart wie die übertragende Genossenschaft sein. Liegen die Voraussetzungen des § 21 Abs. 1 vor, so kann die übertragende Genossenschaft Teile ihres Vermögens alternativ auch auf eine Kapitalgesellschaft abspalten.
+(3) Liegen die Voraussetzungen des § 21 Abs. 1 vor, so kann die übertragende Genossenschaft Teile ihres Vermögens alternativ auch auf eine Kapitalgesellschaft abspalten.
 (4) Die gleichzeitige Übertragung auf neue und übernehmende Genossenschaften ist zulässig.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40208729","since":"2019-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40263729","since":"2025-01-01","amended_by":"BGBl. I Nr. 133/2024"} -->
 
 **2. Teil:**
 **Spaltung zur Neugründung**
@@ -35,7 +35,7 @@ gegen Gewährung von Geschäftsanteilen der neuen oder übernehmenden Genossensc
 - 1. die Firma, den Sitz und die vorgesehenen Genossenschaftsverträge der an der Spaltung beteiligten Genossenschaften;
 - 2. die Erklärung über die Übertragung der Vermögensteile der übertragenden Genossenschaft jeweils im Wege der Gesamtrechtsnachfolge gegen Gewährung von Anteilen an den neuen Genossenschaften;
 - 3. das Umtauschverhältnis der Anteile (Abs. 2) und deren Aufteilung auf die Mitglieder;
-- 4. den Hinweis, dass bei einer Herabsetzung der Nennbeträge der Geschäftsanteile der übertragenden Genossenschaft das Aufgebotsverfahren gemäß § 33a Abs. 1 GenG unterbleiben kann;
+- 4. bei einer Herabsetzung der Nennbeträge der Geschäftsanteile der übertragenden Genossenschaft den Hinweis, dass das Aufgebotsverfahren gemäß § 33a Abs. 1 GenG unterbleiben kann;
 - 5. die Einzelheiten für die Gewährung von Geschäftsanteilen an den neuen Genossenschaften;
 - 6. den Zeitpunkt, von dem an die Anteile gegebenenfalls einen Anspruch auf Gewinnausschüttung gewähren, sowie alle Besonderheiten in Bezug auf diesen Anspruch;
 - 7. den Stichtag, von dem an die Handlungen der übertragenden Genossenschaft als für Rechnung der neuen Genossenschaft vorgenommen gelten (Spaltungsstichtag);
@@ -83,10 +83,10 @@ gegen Gewährung von Geschäftsanteilen der neuen oder übernehmenden Genossensc
 (2) Die Prüfung durch den Aufsichtsrat der übertragenden Genossenschaft ist nicht erforderlich, wenn alle Mitglieder der Genossenschaft schriftlich in einer gesonderten Erklärung darauf verzichten. In diesem Fall hat der Vorstand den Aufsichtsrat unverzüglich über die geplante Spaltung zu informieren. Gehören dem Aufsichtsrat gemäß § 110 ArbVG entsandte Mitglieder an, so hat der Vorstand gegebenenfalls auch darüber zu informieren, welche Auswirkungen für die Arbeitnehmer (betreffend Arbeitsplätze, Beschäftigungsbedingungen und Standorte) die Spaltung voraussichtlich haben wird.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40208734","since":"2019-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40263730","since":"2025-01-01","amended_by":"BGBl. I Nr. 133/2024"} -->
 
 **Vorbereitung der Beschlussfassung**
-§ 7. (1) Der Vorstand der übertragenden Genossenschaften hat mindestens einen Monat vor dem Tag der Beschlussfassung durch die Mitglieder den Spaltungsplan nach Prüfung durch den Aufsichtsrat beim zuständigen Gericht (§ 23) einzureichen und einen Hinweis auf diese Einreichung in sinngemäßer Anwendung des § 18 AktG zu veröffentlichen. In dieser Veröffentlichung sind die Mitglieder, die Gläubiger und der Betriebsrat auf ihre Rechte gemäß Abs. 2, 4 und 5 hinzuweisen. § 7 Abs. 1a SpaltG ist sinngemäß anzuwenden.
+§ 7. (1) Der Vorstand der übertragenden Genossenschaften hat mindestens einen Monat vor dem Tag der Beschlussfassung durch die Mitglieder den Spaltungsplan nach Prüfung durch den Aufsichtsrat beim zuständigen Gericht (§ 23) einzureichen und einen Hinweis auf diese Einreichung in sinngemäßer Anwendung des § 18 AktG zu veröffentlichen. In dieser Veröffentlichung sind die Mitglieder, die Gläubiger und der Betriebsrat auf ihre Rechte gemäß Abs. 2 und 4 hinzuweisen. § 7 Abs. 1a SpaltG ist sinngemäß anzuwenden.
 (2) Mindestens während eines Monats vor dem Tag der Generalversammlung, die über die Zustimmung zur Spaltung beschließen soll, sind in sinngemäßer Anwendung von § 108 Abs. 3 und 5 AktG bereit zu stellen:
 - 1. der Spaltungsplan;
 - 2. die Jahresabschlüsse oder sonstigen Rechnungsabschlüsse (§ 22 Abs. 2 GenG) und bei großen und mittelgroßen Genossenschaften (§ 22 Abs. 4 GenG) die Lageberichte der übertragenden Genossenschaft für die letzten drei Geschäftsjahre, weiters die Schlussbilanz, wenn der Spaltungsstichtag vom Stichtag des letzten Jahresabschlusses oder sonstigen Rechnungsabschlusses abweicht und die Schlussbilanz – gegebenenfalls in geprüfter Form – bereits vorliegt;
@@ -99,7 +99,7 @@ gegen Gewährung von Geschäftsanteilen der neuen oder übernehmenden Genossensc
 (5) In der Generalversammlung sind die in Abs. 2 bezeichneten Unterlagen aufzulegen. Der Vorstand hat den Spaltungsplan zu Beginn der Verhandlung mündlich zu erläutern. Der Vorstand hat die Mitglieder vor der Beschlussfassung über jede wesentliche Veränderung der Vermögens- oder Ertragslage der Genossenschaft, die zwischen der Aufstellung des Spaltungsplans und dem Zeitpunkt der Beschlussfassung eingetreten ist, zu unterrichten; dies gilt insbesondere, wenn die Veränderung ein anderes Umtauschverhältnis der Geschäftsanteile oder eine andere Aufteilung der Geschäftsanteile auf die Mitglieder rechtfertigen würde.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40208735","since":"2019-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40263731","since":"2025-01-01","amended_by":"BGBl. I Nr. 133/2024"} -->
 
 **Spaltungsbeschluss**
 § 8. (1) Die Spaltung zur Neugründung ist nur zulässig, wenn die Generalversammlung der übertragenden Genossenschaft sie beschließt. Der Beschluss bedarf einer Mehrheit, die mindestens zwei Drittel der abgegebenen Stimmen umfasst. Der Genossenschaftsvertrag kann eine größere Mehrheit und weitere Erfordernisse bestimmen.
@@ -108,7 +108,7 @@ gegen Gewährung von Geschäftsanteilen der neuen oder übernehmenden Genossensc
 - 1. einer Mehrheit von neun Zehnteln der insgesamt abgegebenen Stimmen;
 - 2. einer Mehrheit von zwei Dritteln der abgegebenen Stimmen jener Mitglieder, die laut Spaltungsplan der übertragenden Genossenschaft zugeordnet sind, sofern diese fortbesteht;
 - 3. in Bezug auf jede der neuen Genossenschaften einer Mehrheit von zwei Dritteln der abgegebenen Stimmen jener Mitglieder, die laut Spaltungsplan dieser Genossenschaft zugeordnet sind.
-(4) Der Spaltungsbeschluss ist zu protokollieren (§ 34 Abs. 2 GenG), die Zustimmungserklärungen müssen unterfertigt sein. Der beschlossene Spaltungsplan ist in die Niederschrift über den Beschluss und in die Zustimmungserklärungen aufzunehmen oder diesen als Anlage beizufügen.
+(4) Der Spaltungsbeschluss ist zu protokollieren (§ 34 Abs. 2 GenG). Der beschlossene Spaltungsplan ist in die Niederschrift über den Beschluss aufzunehmen oder dieser als Anlage beizufügen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40208736","since":"2019-01-01"} -->
