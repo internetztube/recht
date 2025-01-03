@@ -218,7 +218,7 @@ Im Falle der Beantragung einer Zulassungsbescheinigung Teil I im Chipkartenforma
 (2) Wird der Verlust des Fahrzeug-Genehmigungsdokumentes glaubhaft gemacht, so hat die Zulassungsstelle bei Fahrzeugen, deren Daten vollständig in der Genehmigungsdatenbank enthalten sind, auf Antrag des Zulassungsbesitzers oder bei nicht zugelassenen Fahrzeugen auf Antrag des letzten Zulassungsbesitzers des Fahrzeuges einen aktuellen Datenausdruck aus der Genehmigungsdatenbank herzustellen und mit einer neuerlich ausgedruckten Zulassungsbescheinigung Teil II zu einem Duplikat-Genehmigungsdokument zu verbinden. Einen derartigen Antrag auf Ausstellung eines Duplikates kann bei nicht zugelassenen Fahrzeugen auch der rechtmäßige, mit dem früheren Zulassungsbesitzer nicht idente Besitzer stellen, sofern er bei der Antragstellung seinen rechtmäßigen Besitz glaubhaft macht (§ 7a Abs. 2 Z 3). Ein aktueller Datenausdruck aus der Genehmigungsdatenbank darf nur dann hergestellt werden, wenn durch eine Abfrage bei einer dafür zur Verfügung stehenden Datenbank die Unbedenklichkeit der Duplikatausstellung bestätigt worden ist. Bei Ausfall oder technischer Unerreichbarkeit der Datenbank kann eine Duplikatausstellung des Fahrzeug-Genehmigungsdokumentes ohne diese Abfrage erfolgen, sofern alle sonstigen Voraussetzungen erfüllt sind. Bei Fahrzeugen, deren Daten nicht vollständig in der Genehmigungsdatenbank enthalten sind, ist vom jeweiligen Aussteller des bisherigen Genehmigungsnachweises ein Duplikat dieses Nachweises herzustellen und von der Zulassungsstelle mit einer neuerlich ausgedruckten Zulassungsbescheinigung Teil II zu einem Duplikat-Genehmigungsdokument zu verbinden. Das Duplikat-Genehmigungsdokument ist als solches zu bezeichnen und es ist jeweils anzugeben, um das wievielte Duplikat es sich handelt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40255766","since":"2023-09-23","amended_by":"BGBl. II Nr. 282/2023"} -->
+<!-- {"label":"§ 14","id":"NOR40267682","since":"2025-01-03","amended_by":"BGBl. II Nr. 1/2025"} -->
 
 **In-Kraft-Treten**
 § 14. (1) § 7a Abs. 2 Z 6, § 7a Abs. 2 Z 7 lit. c, § 8 Abs. 1 Z 6 und die Anlage 4, jeweils in der Fassung der Verordnung BGBl. II Nr. 33/2005, treten mit 1. März 2005 in Kraft.
@@ -232,6 +232,7 @@ Im Falle der Beantragung einer Zulassungsbescheinigung Teil I im Chipkartenforma
 (9) § 13 Abs. 1a in der Fassung der Verordnung BGBl. II Nr. 120/2022 tritt mit 1. Mai 2022 in Kraft.
 (10) § 13 Abs. 1a in der Fassung der Verordnung BGBl. II Nr. 387/2022 tritt mit 31. Oktober 2022 in Kraft.
 (11) § 13 Abs. 1a und die Anlage 7 in der Fassung der Verordnung BGBl. II Nr. 282/2023 treten mit 25. September 2023 in Kraft. § 13 Abs. 4 sowie die Anlagen 3, 5, 6 und 7a, jeweils in der Fassung der Verordnung BGBl. II Nr. 282/2023, treten mit 6. November 2023 in Kraft. Scheckkartenzulassungsscheine sind bis 5. November 2023 im Design der Anlage 7 in der Fassung BGBl. II Nr. 387/2022 herzustellen, soweit diese noch vorrätig sind. Ab 6. November 2023 sind Scheckkartenzulassungsscheine ausschließlich im Design der Anlage 7 in der Fassung BGBl. II Nr. 282/2023 herzustellen.
+(12) § 13 Abs. 1a in der Fassung der Verordnung BGBl. II Nr. 1/2025 tritt mit 7. Jänner 2025 in Kraft. Anlage 7 in der Fassung der Verordnung BGBl. II Nr. 1/2025 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12159186","since":"1998-12-31"} -->
@@ -308,12 +309,11 @@ Im Falle der Beantragung einer Zulassungsbescheinigung Teil I im Chipkartenforma
 (Anm.: Anlage 6 und die Änderungen, BGBl. II Nr. 282/2023, als PDF dokumentiert)
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40255771","since":"2023-09-25","amended_by":"BGBl. II Nr. 282/2023"} -->
+<!-- {"label":"Anl. 7","id":"NOR40267683","since":"2025-01-03","amended_by":"BGBl. II Nr. 1/2025"} -->
 
 **Anlage 7**
 **(§ 13 Abs. 1a)**
-/Dokumente/Bundesnormen/NOR40255771/hauptdokument.img1is.png
-/Dokumente/Bundesnormen/NOR40255771/hauptdokument.img2is.png
+/Dokumente/Bundesnormen/NOR40267683/hauptdokument.img1is.png
 
 ## Anl. 7a
 <!-- {"label":"Anl. 7a","id":"NOR40255772","since":"2023-11-06","amended_by":"BGBl. II Nr. 282/2023"} -->
