@@ -13,23 +13,23 @@ language_status: "official"
 # Gesundheits- und Krankenpflege-EWR-Qualifikationsnachweis-Verordnung 2008
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40259673","since":"2024-01-20","amended_by":"BGBl. II Nr. 18/2024"} -->
+<!-- {"label":"§ 1","id":"NOR40267707","since":"2025-01-04","amended_by":"BGBl. II Nr. 4/2025"} -->
 
 **1. Abschnitt**
 **Allgemeines**
 **Umsetzung von Unionsrecht**
 § 1. Durch diese Verordnung werden
-- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 95 vom 9.5.2016 S. 20,
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Delegierte Richtlinie (EU) 2024/782, ABl. Nr. L 782 vom 31.05.2024,
 - 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, zuletzt geändert durch den Beschluss Nr. 1/2015 des Gemischten Ausschusses, ABl. Nr. L 148 vom 13.06.2015 S. 38, und
-- 3. der Delegierte Beschluss (EU) 2023/2383 zur Änderung und Berichtigung der Richtlinie 2005/36/EG hinsichtlich von Ausbildungsnachweisen und den Titeln von Ausbildungsgängen, ABl. L vom 9.10.2023 S. 1,
+- 3. der Delegierte Beschluss (EU) 2024/1395 zur Änderung der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates hinsichtlich der Ausbildungsnachweise und Titel von Ausbildungsgängen, ABl. Nr. L 1395 vom 31.05.2024,
 in österreichisches Recht umgesetzt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40259674","since":"2024-01-20","amended_by":"BGBl. II Nr. 18/2024"} -->
+<!-- {"label":"§ 2","id":"NOR40267708","since":"2025-01-04","amended_by":"BGBl. II Nr. 4/2025"} -->
 
 **Verweisungen**
 § 2. (1) Soweit in dieser Verordnung auf Bestimmungen der Gesundheits- und Krankenpflege-Ausbildungsverordnung – GuK-AV, BGBl. II Nr. 179/1999, verwiesen wird, ist diese in ihrer jeweils geltenden Fassung anzuwenden.
-(2) Soweit in dieser Verordnung auf das Gesundheits- und Krankenpflegegesetz (GuKG), BGBl. I Nr. 108/1997, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2023, anzuwenden.
+(2) Soweit in dieser Verordnung auf das Gesundheits- und Krankenpflegegesetz (GuKG), BGBl. I Nr. 108/1997, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2024, anzuwenden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40181834","since":"2016-06-14","amended_by":"BGBl. II Nr. 143/2016"} -->
@@ -115,31 +115,36 @@ um zu überprüfen, ob die betreffende Person über einen Kenntnisstand und eine
 (Artikel 33 Abs. 3 Richtlinie 2005/36/EG).
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40181837","since":"2016-06-14","amended_by":"BGBl. II Nr. 143/2016"} -->
+<!-- {"label":"§ 10","id":"NOR40267709","since":"2025-01-04","amended_by":"BGBl. II Nr. 4/2025"} -->
 
 **Erworbene Rechte – Rumänien**
-§ 10. Als Qualifikationsnachweise in der allgemeinen Gesundheits- und Krankenpflege sind folgende von Rumänien ausgestellte Ausbildungsnachweise für Krankenschwestern und Krankenpfleger für allgemeine Pflege, die den Mindestanforderungen an die Ausbildung gemäß Artikel 31 der Richtlinie 2005/36/EG nicht entsprechen,
-- 1. ‚Certificat de competențe profesionale de asistent medical generalist‘ mit einer postsekundären Ausbildung an einer ‚școală postliceală‘, wobei zu bescheinigen ist, dass die Ausbildung vor dem 1. Jänner 2007 begonnen wurde;
-- 2. ‚Diplomă de absolvire de asistent medical generalist‘ mit einer Hochschulausbildung von kurzer Dauer, wobei zu bescheinigen ist, dass die Ausbildung vor dem 1. Oktober 2003 begonnen wurde,
-- 3. ‚Diplomă de licență de asistent medical generalist‘ mit einer Hochschulausbildung von langer Dauer, wobei zu bescheinigen ist, dass die Ausbildung vor dem 1. Oktober 2003 begonnen wurde,
-sofern eine Bescheinigung darüber beigefügt ist, dass die betreffende Person während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang tatsächlich und rechtmäßig Tätigkeiten der allgemeinen Gesundheits- und Krankenpflege, die sich auf die volle Verantwortung für die Planung, Organisation und Ausführung der Krankenpflege der Patienten/Patientinnen erstreckt haben, in Rumänien ausgeübt hat, (Artikel 33a Richtlinie 2005/36/EG).
+§ 10. (1) Als Qualifikationsnachweise in der allgemeinen Gesundheits- und Krankenpflege sind folgende von Rumänien ausgestellte Ausbildungsnachweise für Krankenschwestern und Krankenpfleger für allgemeine Pflege anzuerkennen, die den Mindestanforderungen an die Ausbildung gemäß Artikel 31 der Richtlinie 2005/36/EG nicht entsprechen,
+- 1. „Certificat de competențe profesionale de asistent medical generalist“ mit einer postsekundären Ausbildung an einer „școală postliceală“, wobei zu bescheinigen ist, dass die Ausbildung vor dem 1. Jänner 2007 begonnen wurde;
+- 2. „Diplomă de absolvire de asistent medical generalist“ mit einer Hochschulausbildung von kurzer Dauer, wobei zu bescheinigen ist, dass die Ausbildung vor dem 1. Oktober 2003 begonnen wurde,
+- 3. „Diplomă de licență de asistent medical generalist“ mit einer Hochschulausbildung von langer Dauer, wobei zu bescheinigen ist, dass die Ausbildung vor dem 1. Oktober 2003 begonnen wurde,
+sofern eine Bescheinigung darüber beigefügt ist, dass die betreffende Person während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang tatsächlich und rechtmäßig Tätigkeiten der allgemeinen Gesundheits- und Krankenpflege, die sich auf die volle Verantwortung für die Planung, Organisation und Ausführung der Krankenpflege der Patienten/Patientinnen erstreckt haben, in Rumänien ausgeübt hat, (Artikel 33a Abs. 2 lit. a Richtlinie 2005/36/EG).
+(2) Als Qualifikationsnachweise in der allgemeinen Gesundheits- und Krankenpflege sind von Rumänien ausgestellte Ausbildungsnachweise gemäß Abs. 1 Z 2 und 3 anzuerkennen, sofern ihnen
+- 1. ein auf der Grundlage eines speziellen Aufstiegsfortbildungsprogramms erworbener Ausbildungsnachweis „Diplomă de licență“ gemäß Artikel 3 Absatz 2 des gemeinsamen Erlasses Nr. 4317/943/2014 des Ministers für nationale Bildung und des Gesundheitsministers vom 11. August 2014 zur Genehmigung des speziellen Aufstiegsfortbildungsprogramms für die vor dem 1. Januar 2007 erworbene Erstausbildung von Krankenschwestern und Krankenpflegern für die allgemeine Pflege von Absolventen einer postsekundären Ausbildung und Hochschulausbildung (Amtsblatt Rumäniens Nr. 624 vom 26. August 2014), sowie
+- 2. ein Diplomzusatz, aus dem hervorgeht, dass die Person das spezielle Aufstiegsfortbildungsprogramm gemäß Z 1 abgeschlossen hat,
+beigefügt ist, (Artikel 33a Abs. 2 lit. b Richtlinie 2005/36/EG).
+(3) Als Qualifikationsnachweise in der allgemeinen Gesundheits- und Krankenpflege ist jeder von Rumänien ausgestellter Ausbildungsnachweis einer postsekundären Ausbildung in Artikel 4 des Erlasses Nr. 5114/2014 des Ministers für nationale Bildung über die Genehmigung der Verfahrensweise der Organisation, der Durchführung und des Abschlusses des speziellen Aufstiegsfortbildungsprogramms für die vor dem 1. Januar 2007 erworbene Erstausbildung von Krankenschwestern und Krankenpflegern für die allgemeine Pflege von Absolventen einer postsekundären Ausbildung (Amtsblatt Rumäniens Nr. 5 vom 6. Januar 2015), anzuerkennen, sofern ihnen ein auf der Grundlage eines speziellen Aufstiegsfortbildungsprogramms erworbener Ausbildungsnachweis „Certificat de revalorizare a competenţelor profesionale“ gemäß Artikel 3 Absatz 1 und Anhang 3 des gemeinsamen Erlasses Nr. 4317/943/2014 des Ministers für nationale Bildung und des Gesundheitsministers und Artikel 16 des Erlasses Nr. 5114/2014 des Ministers für nationale Bildung, beigefügt ist, (Artikel 33a Abs 2 lit. c Richtlinie 2005/36/EG).
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40181838","since":"2016-06-14","amended_by":"BGBl. II Nr. 143/2016"} -->
+<!-- {"label":"§ 10a","id":"NOR40267710","since":"2025-01-04","amended_by":"BGBl. II Nr. 4/2025"} -->
 
 **Erworbene Rechte – Weitermigration**
-§ 10a. Als Qualifikationsnachweise in der allgemeinen Gesundheits- und Krankenpflege sind von der ehemaligen Tschechoslowakei, von der ehemaligen Sowjetunion, vom ehemaligen Jugoslawien bzw. von Rumänien ausgestellte Ausbildungsnachweise in der allgemeinen Gesundheits- und Krankenpflege gemäß §§ 6, 7, 8bzw. 10 anzuerkennen, sofern
-- 1. sie in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft nach den entsprechenden Bestimmungen der Artikel 23 Abs. 3 bis 5, 33 Abs. 2 bzw. 33a der Richtlinie 2005/36/EG anerkannt wurden und
+§ 10a. Als Qualifikationsnachweise in der allgemeinen Gesundheits- und Krankenpflege sind von der ehemaligen Tschechoslowakei, von der ehemaligen Sowjetunion, vom ehemaligen Jugoslawien bzw. von Rumänien ausgestellte Ausbildungsnachweise in der allgemeinen Gesundheits- und Krankenpflege gemäß §§ 6, 7, 8 bzw. 10 anzuerkennen, sofern
+- 1. sie in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft nach den entsprechenden Bestimmungen der Artikel 23 Abs. 3 bis 5 oder 33a Abs. 2 lit. a der Richtlinie 2005/36/EG anerkannt wurden und
 - 2. eine Bescheinigung darüber beigefügt ist, dass die betreffende Person während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang im Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft tatsächlich und rechtmäßig Tätigkeiten der allgemeinen Gesundheits- und Krankenpflege, die sich auf die volle Verantwortung für die Planung, Organisation und Ausführung der Krankenpflege der Patienten/Patientinnen erstreckt haben, ausgeübt hat
-(Artikel 23 Abs. 1 in Verbindung mit Artikel 23 Abs. 3 bis 5 bzw. Artikel 33a sowie Artikel 33 Abs. 1 Richtlinie 2005/36/EG).
+(Artikel 23 Abs. 1 in Verbindung mit Artikel 23 Abs. 3 bis 5 bzw. Artikel 33a Abs. 2 lit. a sowie Artikel 33 Abs. 1 Richtlinie 2005/36/EG).
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40105768","since":"2009-06-04","amended_by":"BGBl. II Nr. 167/2009"} -->
+<!-- {"label":"§ 11","id":"NOR40267711","since":"2025-01-04","amended_by":"BGBl. II Nr. 4/2025"} -->
 
 **3. Abschnitt**
 **Allgemeines Anerkennungssystem**
 **Anerkennung bei Nichterfüllen der Berufspraxis**
-§ 11. Als Qualifikationsnachweise in der allgemeinen Gesundheits- und Krankenpflege sind Ausbildungsnachweise gemäß §§ 4 bis 10a, deren Inhaber/Inhaberinnen nicht die Anforderungen der tatsächlichen und rechtmäßigen Berufspraxis erfüllen, nach Maßgabe des § 14 anzuerkennen (Artikel 10 lit. b Richtlinie 2005/36/EG).
+§ 11. Als Qualifikationsnachweise in der allgemeinen Gesundheits- und Krankenpflege sind Ausbildungsnachweise gemäß §§ 4 bis 8, § 10 Abs. 1 bzw. § 10a, deren Inhaber/Inhaberinnen nicht die Anforderungen der tatsächlichen und rechtmäßigen Berufspraxis erfüllen, nach Maßgabe des § 14 anzuerkennen (Artikel 10 lit. b Richtlinie 2005/36/EG).
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40099035","since":"2007-10-20"} -->
@@ -227,13 +232,14 @@ zu beurteilen. Ein Anpassungslehrgang bzw. eine Eignungsprüfung, der bzw. die m
 § 16d. Die §§ 3, 4 und 10a sowie der 3. Abschnitt gelten auch für im Vereinigten Königreich Großbritanniens und Nordirlands vor dem 1. Jänner 2021 ausgestellte Ausbildungsnachweise.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40259678","since":"2024-01-20","amended_by":"BGBl. II Nr. 18/2024"} -->
+<!-- {"label":"§ 17","id":"NOR40267712","since":"2025-01-04","amended_by":"BGBl. II Nr. 4/2025"} -->
 
 **4. Abschnitt**
 **In- und Außerkrafttreten**
 **Inkrafttreten**
 § 17. (1) Diese Verordnung tritt mit 20. Oktober 2007 in Kraft.
 (2) Das Inhaltsverzeichnis, § 1 Z 3, § 2, § 14, die Überschriften zu § 15 und § 16, die §§ 16a bis 16c samt Überschriften, der 3a. Abschnitt sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 18/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(3) § 1 Z 1 und 3, § 2 Abs. 2, § 10, § 10a und § 11 in der Fassung der Verordnung BGBl. II Nr. 4/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40099041","since":"2007-10-20"} -->
