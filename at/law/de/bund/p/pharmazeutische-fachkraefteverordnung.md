@@ -235,10 +235,11 @@ anzurechnen.
 § 18. Durch diese Verordnung wird die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 95 vom 09.0004.2016 S. 20, umgesetzt.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40184835","since":"2016-07-08","amended_by":"BGBl. II Nr. 177/2016"} -->
+<!-- {"label":"§ 19","id":"NOR40267772","since":"2025-01-04","amended_by":"BGBl. II Nr. 2/2025"} -->
 
 **Inkrafttreten**
-§ 19. Die Änderungen im Titel, die Überschrift vor § 1, § 1 Abs. 2 Z 3 und 4, der Entfall des § 1a Abs. 4 und 5, die Überschrift vor § 2, § 2 Abs. 1 und 2, § 4 Abs. 2, 3, 3a bis 3e und 4, § 4a samt Überschrift, die Überschrift vor § 5, § 5 Abs. 2, 6, 8 und 9, die Überschrift vor § 6, § 6 Abs. 2, § 8 Abs. 2 Z 6, die Überschrift vor § 9, § 9 Abs. 1 bis 3, die Überschrift vor § 10, § 10 Abs. 3, § 14 Abs. 3, § 15a Abs. 1 und 2, § 16Abs. 1 und 2, die Überschrift vor § 18, § 18 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 177/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
+§ 19. (1) Die Änderungen im Titel, die Überschrift vor § 1, § 1 Abs. 2 Z 3 und 4, der Entfall des § 1a Abs. 4 und 5, die Überschrift vor § 2, § 2 Abs. 1 und 2, § 4 Abs. 2, 3, 3a bis 3e und 4, § 4a samt Überschrift, die Überschrift vor § 5, § 5 Abs. 2, 6, 8 und 9, die Überschrift vor § 6, § 6 Abs. 2, § 8 Abs. 2 Z 6, die Überschrift vor § 9, § 9 Abs. 1 bis 3, die Überschrift vor § 10, § 10 Abs. 3, § 14 Abs. 3, § 15a Abs. 1 und 2, § 16Abs. 1 und 2, die Überschrift vor § 18, § 18 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 177/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(2) § 1 Abs. 2, § 1a Abs. 1, § 2, § 4a Abs. 1 Z 1 und 3, § 5 Abs. 2 und 3, § 9 Abs. 1 und 2, § 10 Abs. 3, § 11 Abs. 2 bis 4, § 12 Abs. 1 lit. a, § 13 Abs. 1, § 14 Abs. 2 bis 4, § 15 Abs. 1, § 15a samt Überschrift, § 16, § 19 Abs. 1 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 2/2025 treten zwölf Wochen nach Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40184833","since":"2016-07-08","amended_by":"BGBl. II Nr. 177/2016"} -->
