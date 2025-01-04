@@ -13,7 +13,7 @@ language_status: "official"
 # Gesundheits- und Krankenpflege-Basisversorgungs-Ausbildungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40255482","since":"2023-09-01","amended_by":"BGBl. II Nr. 256/2023"} -->
+<!-- {"label":"§ 1","id":"NOR40267701","since":"2025-01-04","amended_by":"BGBl. II Nr. 3/2025"} -->
 
 **Zielgruppe**
 § 1. (1) Für
@@ -26,7 +26,7 @@ language_status: "official"
 - 7. Lehrlinge im Rahmen einer Lehrlingsausbildung in einem Pflegeassistenzberuf
 ist ein Ausbildungsmodul „Unterstützung bei der Basisversorgung“ einzurichten.
 (2) Zu einem Ausbildungsmodul „Unterstützung bei der Basisversorgung“ dürfen nur
-- 1. Personen gemäß Abs. 1 Z 1 bis 4 oder
+- 1. Personen gemäß Abs. 1 Z 1 bis 7 oder
 - 2. Personen, die in Ausbildung zu einem Sozialbetreuungsberuf gemäß Abs. 1 Z 1 bis 3 stehen,
 durch den Rechtsträger der Ausbildung zugelassen werden.
 
@@ -43,17 +43,17 @@ durch den Rechtsträger der Ausbildung zugelassen werden.
 (4) Gegen Bescheide des/der Landeshauptmannes/Landeshauptfrau gemäß Abs. 2 und 3 ist eine Berufung nicht zulässig. Ausbildungsdauer
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40080482","since":"2006-07-29"} -->
+<!-- {"label":"§ 3","id":"NOR40267702","since":"2025-01-04","amended_by":"BGBl. II Nr. 3/2025"} -->
 
 § 3. Das Ausbildungsmodul „Unterstützung bei der Basisversorgung“ umfasst
-- 1. 100 Unterrichtseinheiten (UE) theoretische Ausbildung, davon
-  - a) 80 UE im Unterrichtsfach „Gesundheits- und Krankenpflege“ und
-  - b) 20 UE im Unterrichtsfach „Einführung in die Arzneimittellehre“,
+- 1. 118 Unterrichtseinheiten (UE) theoretische Ausbildung, davon
+  - a) 93 UE im Unterrichtsfach „Gesundheits- und Krankenpflege“ und
+  - b) 25 UE im Unterrichtsfach „Einführung in die Arzneimittellehre“,
 sowie
-- 2. 40 Stunden praktische Ausbildung.
+- 2. 48 Stunden praktische Ausbildung.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40080483","since":"2006-07-29"} -->
+<!-- {"label":"§ 4","id":"NOR40267703","since":"2025-01-04","amended_by":"BGBl. II Nr. 3/2025"} -->
 
 **Theoretische Ausbildung**
 § 4. (1) Die theoretische Ausbildung im Unterrichtsfach „Gesundheits- und Krankenpflege“ beinhaltet folgende Teilbereiche in den Aktivitäten und existenziellen Erfahrungen des täglichen Lebens (Aktivitäten und existentielle Erfahrungen des Lebens – AEDL)
@@ -62,6 +62,7 @@ sowie
 - 3. Ausscheiden
 - 4. Sich kleiden
 - 5. Sich bewegen
+- 6. Vitale Funktionen des Lebens aufrechterhalten
 mit den in der in der Anlage 1 angeführten Lehrinhalten im jeweils festgelegten Ausmaß an Unterrichtseinheiten.
 (2) Die theoretische Ausbildung im Unterrichtsfach „Einführung in die Arzneimittellehre“ beinhaltet
 - 1. die Darreichungsformen und Wirkungsweisen von Arzneimitteln sowie
@@ -140,43 +141,45 @@ wurde, hat der/die Ausbildungsteilnehmer/Ausbildungsteilnehmerin das Ausbildungs
 (3) Das Ausbildungsmodul „Unterstützung bei der Basisversorgung“ darf höchstens einmal, im Fall des Abs. 2 Z 3 höchstens zweimal wiederholt werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40255483","since":"2023-09-01","amended_by":"BGBl. II Nr. 256/2023"} -->
+<!-- {"label":"§ 13","id":"NOR40267704","since":"2025-01-04","amended_by":"BGBl. II Nr. 3/2025"} -->
 
 **Zeugnis**
 § 13. (1) Personen, die das Ausbildungsmodul „Unterstützung bei der Basisversorgung“ positiv abgeschlossen haben, ist ein Zeugnis nach dem Muster der Anlage 2 auszustellen. Die nicht zutreffenden geschlechtsspezifischen Bezeichnungen sind zu streichen. Es ist zulässig, Zeugnisse nur mit den jeweils erforderlichen geschlechtsspezifischen Bezeichnungen auszustellen.
 (1a) Bei der Ausstellung des Zeugnisses für Personen gemäß § 1 Abs. 1 Z 4, 5 und 7 hat der Verweis auf die Berufsbezeichnung zu entfallen.
 (Anm.: Abs. 1b mit Ablauf des 31.12.2017 außer Kraft getreten)
 (1c) Personen gemäß § 1 Abs. 1 Z 6, die die theoretische Ausbildung gemäß § 10 erfolgreich absolviert haben, ist darüber eine Bestätigung auszustellen.
-(2) Die Ausstellung des Zeugnisses gemäß Abs. 1 bzw. der Bestätigung gemäß Abs. 1c mittels automationsunterstützter Datenverarbeitung ist zulässig. Die Datenverarbeitungsregisternummer (DVR-Nummer) ist nur im Fall einer automationsunterstützten Datenverarbeitung anzuführen.
+(2) Die Ausstellung des Zeugnisses gemäß Abs. 1 bzw. der Bestätigung gemäß Abs. 1c mittels automationsunterstützter Datenverarbeitung ist zulässig.
 (3) Das Zeugnis gemäß Abs. 1 bzw. die Bestätigung gemäß Abs. 1c ist von der Leitung des Ausbildungsmoduls zu unterzeichnen und mit dem Rundsiegel der Ausbildungseinrichtung zu versehen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40255484","since":"2023-09-01","amended_by":"BGBl. II Nr. 256/2023"} -->
+<!-- {"label":"§ 14","id":"NOR40267705","since":"2025-01-04","amended_by":"BGBl. II Nr. 3/2025"} -->
 
 **In- und Außerkrafttreten**
 § 14. (1) § 1 Abs. 1 Z 5 und Abs. 2 Z 1 sowie § 13 Abs. 1b in der Fassung der Verordnung BGBl. II Nr. 315/2013 treten mit 1. Oktober 2013 in Kraft und mit Ablauf des 31. Dezember 2017 außer Kraft.
 (2) Das Inhaltsverzeichnis, § 1 Abs. 1 Z 4, 5 und 7, § 13 Abs. 1a sowie die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 256/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(3) § 1 Abs. 2 Z 1, § 3, § 4 Abs. 1 Z 6, § 13 Abs. 2 sowie die Anlagen 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 3/2025 treten mit dem der Kundmachung folgenden Tag in Kraft. Ausbildungsmodule, die vor diesem Zeitpunkt begonnen worden sind, können nach den bis zu diesem Zeitpunkt geltenden Bestimmungen fortgesetzt und abgeschlossen werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40255487","since":"2023-09-01","amended_by":"BGBl. II Nr. 256/2023"} -->
+<!-- {"label":"Anl. 1","id":"NOR40267757","since":"2025-01-04","amended_by":"BGBl. II Nr. 3/2025"} -->
 
 **Anlage 1**
 **Theoretische Ausbildung**
 | Unterrichtsfach | Lehrinhalte | UE | Lehrkraft | Prüfung |
-| Gesundheits- und Krankenpflege | 80 | Lehrer/Lehrerin für Gesundheits- und Krankenpflege | Einzel-prüfung |
+| Gesundheits- und Krankenpflege | 93 | Lehrer/Lehrerin für Gesundheits- und Krankenpflege | Einzelprüfung |
 | AEDL Sich pflegen: – Körperpflege – Unterstützung bei der Körperpflege – Haarwäsche und -pflege – Zahnpflege – Pediküre und Maniküre – Beobachtung der Haut – Pflegeutensilien und Hilfsmittel | 20 |
-| AEDL Essen und Trinken: – Beobachtung – Ernährungszustand – Beobachtung – Verdauungsstörungen – Beobachtung – Schluckstörungen – Unterstützung bei der Nahrungsaufnahme – Flüssigkeitsbilanz – Verabreichung von Arzneimitteln | 15 |
+| AEDL Essen und Trinken: – Beobachtung – Ernährungszustand – Beobachtung – Verdauungsstörungen – Beobachtung – Schluckstörungen – Unterstützung bei der Nahrungsaufnahme – Flüssigkeitsbilanz | 15 |
 | AEDL Ausscheiden: – Bedeutung – Beobachtung der Urinausscheidung – Beobachtung der Stuhlausscheidung – Obstipation – Erbrechen – Anwendung von Inkontinenzhilfsmitteln | 20 |
-| AEDL Sich kleiden: – Umgang mit der Kleidung – Hilfestellung bei der Auswahl der Kleidung – Hilfsmittel zum Ankleiden – Methoden und Techniken zum An- und Auskleiden | 5 |
+| AEDL Sich kleiden: – Umgang mit der Kleidung – Hilfestellung bei der Auswahl der Kleidung – Hilfsmittel zum Ankleiden – Kompressionsstrümpfe – Methoden und Techniken zum An- und Auskleiden | 8 |
 | AEDL Sich bewegen: – Bedeutung der Bewegung – Beobachtung – Körperhaltung etc. – Risikofaktoren – Prophylaxen: Dekubitus, Thrombose, Kontraktur – Unterstützung bei der Bewegung | 20 |
-| Einführung in die Arznei-mittellehre | – Begriffserklärung – Darreichungsformen – therapeutische Bandbreite – Aufnahme und Ausscheidung – unerwünschte Arzneimittelwirkungen – Arzneimittelgruppen – Verabreichung von Arzneimitteln | 20 | Arzt/Ärztin, Pharmazeut/Pharmazeutin, Lehrer/Lehrerin für Gesundheits- und Krankenpflege | Einzel-prüfung |
+| AEDL Vitale Funktionen des Lebens aufrechterhalten: – Kontrolle von Puls, Blutdruck, Atmung und Temperatur sowie Blutzucker mittels digitalen Geräten – Beobachtung des Bewusstseinszustandes – Erkennen von Abweichungen von Normbereichen | 10 |
+| Einführung in die Arzneimittellehre | – Begriffserklärung – Darreichungsformen – therapeutische Bandbreite – Aufnahme und Ausscheidung – unerwünschte Arzneimittelwirkungen – Arzneimittelgruppen – Verabreichung von Arzneimitteln ● Orale Verabreichung ● Applikation von Salben, Cremen und Lotionen ● Applikation von Augen-, Nasen- und Ohrentropfen | 25 | Arzt/Ärztin, Pharmazeut/ Pharmazeutin, Lehrer/Lehrerin für Gesundheits- und Krankenpflege | Einzelprüfung |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40080494","since":"2006-07-29"} -->
+<!-- {"label":"Anl. 2","id":"NOR40267706","since":"2025-01-04","amended_by":"BGBl. II Nr. 3/2025"} -->
 
 **Anlage 2**
 Bezeichnung, Adresse und Rechtsträger der
-Ausbildungseinrichtung sowie DVR-Nummer
+Ausbildungseinrichtung
 **ZEUGNIS**
 Herr/Frau ........................................................................................................................................................
 geboren am ........................................................... in .....................................................................................
