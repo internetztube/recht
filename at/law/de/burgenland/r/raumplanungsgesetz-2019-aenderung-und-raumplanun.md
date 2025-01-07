@@ -19,3 +19,17 @@ language_status: "official"
 **Änderung des Burgenländischen Raumplanungsgesetzes 2019**
 Das Burgenländische Raumplanungsgesetz 2019 - Bgld. RPG 2019, LGBl. Nr. 49/2019, in der Fassung des Gesetzes LGBl. Nr. 107/2024, wird wie folgt geändert:
 (Anm.: Änderungen wurden in das Gesetz eingearbeitet)
+
+## Art. 2 § 1
+<!-- {"label":"Art. 2 § 1","id":"LBG40027567","since":"2025-01-07"} -->
+
+**Artikel 2**
+**Aufhebung des Burgenländischen Raumplanungseinführungsgesetzes**
+**§ 1**
+Das Burgenländische Raumplanungseinführungsgesetz - Bgld. RPEG, LGBl. Nr. 50/2019, in der Fassung des Gesetzes LGBl. Nr. 103/2024, wird aufgehoben.
+
+## Art. 2 § 2
+<!-- {"label":"Art. 2 § 2","id":"LBG40027568","since":"2025-01-07"} -->
+
+**§ 2**
+Das Gesetz LGBl. Nr. 108/2024 tritt mit 7. Jänner 2025 in Kraft.

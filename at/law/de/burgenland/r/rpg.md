@@ -144,7 +144,7 @@ Die Gemeinden und andere Planungsträger, insbesondere Elektrizitäts-, Verkehrs
 (3) Über die Sitzungen des Raumplanungsbeirates ist eine Verhandlungsschrift zu führen, in welche auch die Argumente der in der Minderheit gebliebenen Mitglieder des Raumplanungsbeirates aufzunehmen sind. Die Schriftführerin oder der Schriftführer ist vom Amt der Burgenländischen Landesregierung beizustellen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40021121","since":"2019-08-01"} -->
+<!-- {"label":"§ 12","id":"LBG40027573","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
 
 **§ 12**
 **Aufgaben**
@@ -152,7 +152,7 @@ Die Gemeinden und andere Planungsträger, insbesondere Elektrizitäts-, Verkehrs
 - 1. den Inhalt und die Zielsetzung der Entwürfe von Entwicklungsprogrammen und des Landesraumordnungsplanes,
 - 2. die Eignung von Örtlichen Entwicklungskonzepten und Flächenwidmungsplänen für die Genehmigung durch die Landesregierung,
 - 3. alle von der Landesregierung zur Vorberatung übermittelten und alle sonstigen wichtigen Angelegenheiten der Raumplanung.
-(2) Sofern in Angelegenheiten des Abs. 1 Z 2 die Änderung des Flächenwidmungsplanes vom Gemeinderat mit mindestens zwei Drittel der Stimmen beschlossen wurde und eine Erklärung im Sinne des § 42 Abs. 3 vorliegt, kann die Änderung des Flächenwidmungsplanes den Mitgliedern des Raumplanungsbeirates von der Vorsitzenden oder dem Vorsitzenden auch auf schriftlichem Weg zur Kenntnis gebracht werden. Binnen zwei Wochen ab Zustellung kann jedes Mitglied des Raumplanungsbeirates bei der Vorsitzenden oder dem Vorsitzenden die Behandlung des konkreten Verfahrens in einer Sitzung gemäß § 11 Abs. 1 verlangen. Wenn dies nicht verlangt wird, gilt die Änderung des Flächenwidmungsplanes vom Beirat als zur Genehmigung empfohlen.
+(2) Sofern in Angelegenheiten des Abs. 1 Z 2 die Erstellung und Änderung des Flächenwidmungsplanes vom Gemeinderat mit mindestens zwei Drittel der Stimmen beschlossen wurde und eine Erklärung im Sinne des § 42 Abs. 3 vorliegt oder die Erstellung und Änderung des Örtlichen Entwicklungskonzeptes vom Gemeinderat mit mindestens zwei Drittel der Stimmen beschlossen wurde und eine Erklärung im Sinne des § 29 Abs. 3 vorliegt, kann die Änderung des Flächenwidmungsplanes oder des Örtlichen Entwicklungskonzeptes den Mitgliedern des Raumplanungsbeirates von der Vorsitzenden oder dem Vorsitzenden auch auf schriftlichem Weg zur Kenntnis gebracht werden. Binnen einer Woche ab Zustellung kann jedes Mitglied des Raumplanungsbeirates bei der Vorsitzenden oder dem Vorsitzenden die Behandlung des konkreten Verfahrens in einer Sitzung gemäß § 11 Abs. 1 verlangen. Wenn dies nicht verlangt wird, gilt die Änderung des Flächenwidmungsplanes oder des Örtlichen Entwicklungskonzeptes vom Raumplanungsbeirat als zur Genehmigung empfohlen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"LBG40024713","since":"2022-06-11","amended_by":"LGBl. Nr. 42/2022"} -->
@@ -290,7 +290,7 @@ Die Landesregierung hat zu überwachen, ob die Durchführung des Landesraumordnu
 (8) Im Bescheid über die Raumverträglichkeit ist der Auswirkungsbereich des Seveso-Betriebs festzulegen. Die Gemeinde hat den festgelegten Auswirkungsbereich im Flächenwidmungsplan zu kennzeichnen. Innerhalb des so gekennzeichneten Auswirkungsbereichs dürfen keine Widmungen erfolgen sowie auf Grund landesgesetzlicher Vorschriften keine Bewilligungen, Genehmigungen und dgl. erteilt werden, wenn deren Verwirklichung zu einer erheblichen Vermehrung des Risikos oder der Folgen eines schweren Unfalls, insbesondere hinsichtlich der Anzahl der betroffenen Personen, führen kann.
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"LBG40027526","since":"2024-12-20","amended_by":"LGBl. Nr. 107/2024"} -->
+<!-- {"label":"§ 22b","id":"LBG40027600","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
 
 **§ 22b**
 **Einkaufszentren und Supermärkte**
@@ -318,6 +318,7 @@ Orte im Sinne der Z 1 und 2 sind mit Verordnung der Landesregierung gemäß § 1
 - 4. die bestehenden Raumstrukturen im Nahbereich des Standortes bilden hinsichtlich Bebauungsform, Dichte und Nutzungsmischung ein charakteristisches Ortszentrum aus.
 Der Nachweis, dass die Kriterien erfüllt sind, ist vom Projektwerber im Zuge des Bewilligungsverfahrens vorzulegen.
 (6) Eine wesentliche Erweiterung oder wesentliche Änderung eines bestehenden Supermarkts außerhalb der Ortskernlage gemäß Abs. 5 ist ausnahmsweise zulässig, wenn gleichzeitig ein Supermarkt in Ortskernlage in derselben oder einer anderen Gemeinde errichtet oder ein bestehendes Gebäude der Verwendung als Supermarkt zugeführt wird. Die Verkaufsfläche des bestehenden Supermarkts kann um die Fläche des zusätzlich betriebenen Supermarkts, jedoch maximal um 300 m², erweitert werden. Der Betrieb des zusätzlich betriebenen Supermarktes ist langfristig sicherzustellen.
+(6a) Sofern damit den Zielsetzungen des Abs. 1 Z 2 entsprochen wird, kann die Bewilligung gemäß Abs. 1 auch außerhalb einer Ortskernlage gemäß Abs. 5 erteilt werden, wenn dadurch ein bestehender Leerstand einer Flächennutzung zugeführt werden kann, kein zusätzlicher Bodenverbrauch und keine weitreichendere Versiegelung entsteht und die Erfordernisse des Klimaschutzes und der Klimawandelanpassung berücksichtigt werden.
 (7) Die Errichtung, wesentliche Erweiterung oder wesentliche Änderung von Einkaufszentren und Supermärkten ist nur unter Einhaltung der folgenden Kriterien zulässig:
 - 1. Bei Neubauten oder Umbauten mit einer Vergrößerung der Verkaufsfläche, sind mindestens zwei oberirdische Geschoße zu errichten.
 - 2. Bei der Verkehrsorganisation und der Parkplatzgestaltung ist auf Klimaschutz und Klimawandelanpassung Rücksicht zu nehmen. Dies umfasst:
@@ -442,17 +443,16 @@ bewirkte Belastung des Landschaftsbildes erhebt das Land eine Abgabe auf alle Wi
 (3) Gemeinden können die Landesregierung um operative Unterstützung bei der Erarbeitung von Maßnahmen der örtlichen Raumplanung - insbesondere bei der Erarbeitung von Örtlichen Entwicklungskonzepten - ersuchen (Amtshilfe). Der Umfang der Unterstützung ist vorab in einer gemeinsamen Niederschrift festzuhalten. Die Landesregierung kann die Kosten dieser operativen Unterstützung von den der betroffenen Gemeinde zustehenden Ertragsanteilen an den gemeinschaftlichen Bundesabgaben einbehalten. Details zu den einzubehaltenden Beträgen sind in der gemeinsamen Niederschrift festzuhalten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40025545","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
+<!-- {"label":"§ 24","id":"LBG40027574","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
 
 **§ 24**
 **Sparsamer Umgang mit Bauland und Maßnahmen zur Baulandmobilisierung**
 (1) Die Örtliche Raumplanung hat den sparsamen Umgang mit Bauland als besonders wichtiges Planungsziel zu berücksichtigen. Ein Baulandbestand, dessen Ausmaß den voraussichtlichen Bedarf in der Gemeinde in einem Zeitraum von fünf bis zehn Jahren übersteigt, ist zu vermeiden.
 (2) Bereits gewidmetes Bauland ist zu nutzen. Die Gemeinden haben im Rahmen der Örtlichen Raumplanung unter Berücksichtigung der vorhandenen Baulandreserven und des abschätzbaren Baulandbedarfes von fünf bis zehn Jahren Maßnahmen zur Mobilisierung des Baulandes, dies tunlichst zu leistbaren Preisen im Sinne des § 24b, zu treffen. Die Neuwidmung von Bauland ist nur zulässig, wenn geeignete Maßnahmen zur Mobilisierung, wie eine Befristung gemäß Abs. 3 oder privatwirtschaftliche Maßnahmen gemäß Abs. 4, getroffen werden.
-(3) Bei der Widmung von Bauland hat die Gemeinde eine Befristung von fünf bis zehn Jahren festzulegen, soweit nicht besondere raumplanerische Interessen für eine längere Frist oder für eine unbefristete Widmung sprechen. Diese Befristung ist im Flächenwidmungsplan ersichtlich zu machen. Sofern damit nicht den Zielsetzungen dieses Gesetzes widersprochen wird, hat die Gemeinde für Grundstücke, die bei Ablauf der Frist keine in Art und Umfang dem Zweck der Widmung entsprechende Bebauung oder eine mit einer Bebauung in funktionellem Zusammenhang stehenden Nutzung aufweisen, innerhalb eines Jahres die Widmung zu ändern, wobei ein allfälliger Entschädigungsanspruch gemäß § 53 nicht entsteht. Die Löschung von Befristungen ist erst zulässig, wenn eine in Art und Umfang dem Zweck der Widmung entsprechende Bebauung gegeben ist.
+(3) Bei der Widmung von Bauland kann die Gemeinde eine Befristung von fünf bis zehn Jahren festlegen. Diese Befristung ist im Flächenwidmungsplan ersichtlich zu machen. Sofern damit nicht den Zielsetzungen dieses Gesetzes oder eines Entwicklungsprogrammes widersprochen wird, hat die Gemeinde für Grundstücke, die bei Ablauf der Frist der Baulandwidmung keine in Art und Umfang dem Zweck der Widmung entsprechende Bebauung oder eine mit einer Bebauung in funktionellem Zusammenhang stehenden Nutzung aufweisen, innerhalb eines Jahres die Widmung zu ändern, wobei ein allfälliger Entschädigungsanspruch gemäß § 53 nicht entsteht. Die Löschung von Befristungen ist erst zulässig, wenn eine in Art und Umfang dem Zweck der Widmung entsprechende Bebauung gegeben ist.
 (4) Die Gemeinden können im Sinne des Abs. 2 auch privatwirtschaftliche Maßnahmen setzen. Dazu zählen insbesondere
 - 1. Vereinbarungen zwischen Gemeinde und Grundstückseigentümerinnen oder Grundstückseigentümern über den Erwerb von Grundstücken zur Deckung des örtlichen Baubedarfes durch die Gemeinde oder von ihr namhaft gemachte Interessenten,
-- 2. Vereinbarungen zwischen Gemeinde und Grundstückseigentümerinnen oder Grundstückseigentümern, in denen sich die Grundstückseigentümerinnen oder Grundstückseigentümer verpflichten, ihre Grundstücke innerhalb einer bestimmten Frist zu bebauen und welche Rechtsfolgen bei Nichteinhaltung eintreten,
-- 3. Vereinbarungen zwischen Gemeinde und Grundstückseigentümerinnen oder Grundstückseigentümern über die Tragung von Erschließungskosten.
+- 2. Vereinbarungen zwischen Gemeinde und Grundstückseigentümerinnen oder Grundstückseigentümern, in denen sich die Grundstückseigentümerinnen oder Grundstückseigentümer verpflichten, ihre Grundstücke innerhalb einer bestimmten Frist zu bebauen und welche Rechtsfolgen bei Nichteinhaltung eintreten.
 In den Vereinbarungen kann festgelegt werden, dass die übernommenen Verpflichtungen auch für allfällige Rechtsnachfolgerinnen und Rechtsnachfolger gelten.
 (5) Im Interesse der Baulandmobilisierung können auch Zusammenlegungsübereinkommen abgeschlossen werden. Zusammenlegungsübereinkommen sind Verträge zwischen Gemeinde und Grundstückseigentümerinnen oder Grundstückseigentümern mit dem Ziel einer Verbesserung der Grundstücksstruktur im Hinblick auf eine geordnete und flächensparende Bebauung sowie einer entsprechenden Erschließung. Das Zusammenlegungsübereinkommen hat insbesondere zu enthalten:
 - 1. das Zusammenlegungsgebiet und die Neueinteilung der Grundstücke (Zusammenlegungsplan)
@@ -460,6 +460,7 @@ In den Vereinbarungen kann festgelegt werden, dass die übernommenen Verpflichtu
 - 3. Tragung der Kosten der Zusammenlegungsmaßnahmen
 - 4. Tragung der Erschließungskosten
 (6) Maßnahmen zur Baulandmobilisierung gemäß Abs. 4 können nicht nur im Zeitpunkt der Widmung von Bauland, sondern auch zu einem späteren Zeitpunkt getroffen werden.
+(7) Eine Kombination der Mobilisierungsmaßnahmen ist nicht zulässig. Sofern jedoch bei Grundstücken mit bestehenden befristeten Baulandwidmungen eine Rückwidmung im Sinne des Abs. 3 aus rechtlichen und fachlichen Gründen - insbesondere zur Sicherstellung der Zielsetzungen des § 24b - nicht sinnvoll erscheint, kann stattdessen eine Baulandmobilisierungsvereinbarung im Sinne des Abs. 1 Z 2 mit einer Bebauungs- und Optionsfrist von maximal drei Jahren abschließen. Die Befristung ist in diesem Fall zu löschen. Gleiches gilt, wenn die Befristung bereits abgelaufen ist.
 
 ## § 24a
 <!-- {"label":"§ 24a","id":"LBG40026196","since":"2024-02-21","amended_by":"LGBl. Nr. 8/2024"} -->
@@ -543,12 +544,12 @@ Zur Erreichung der Ziele der örtlichen Raumordnung kann die Gemeinde bei Vorhab
 (4) Zur Erlassung einer Verordnung nach § 16 Abs. 6 ist die Landesregierung zuständig.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40021135","since":"2019-08-01"} -->
+<!-- {"label":"§ 26","id":"LBG40027575","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
 
 **§ 26**
 **Örtliches Entwicklungskonzept**
 (1) Jede Gemeinde hat zur Festlegung der langfristigen, aufeinander abgestimmten Entwicklungsziele und als Grundlage für weitere Planungen durch Verordnung ein Örtliches Entwicklungskonzept aufzustellen und fortzuführen.
-(2) Das Örtliche Entwicklungskonzept besteht aus dem Wortlaut der Verordnung, einem Textteil und einem Entwicklungsplan. Bei Bedarf kann die Verordnung durch planerische oder tabellarische Darstellungen ergänzt werden. Der Entwicklungsplan ist in digitaler Form vorzulegen und umfasst das gesamte Gemeindegebiet. Außerdem sind schriftliche Erläuterungen, denen keine Rechtsverbindlichkeit zukommt, beizufügen. Soweit ein Widerspruch zwischen dem Textteil und dem Entwicklungsplan besteht, gilt der Textteil.
+(2) Das Örtliche Entwicklungskonzept besteht aus dem Wortlaut der Verordnung, einem Textteil und einem Entwicklungsplan. Bei Bedarf kann die Verordnung durch planerische oder tabellarische Darstellungen ergänzt werden. Der Entwicklungsplan umfasst das gesamte Gemeindegebiet. Außerdem sind schriftliche Erläuterungen, denen keine Rechtsverbindlichkeit zukommt, beizufügen. Soweit ein Widerspruch zwischen dem Textteil und dem Entwicklungsplan besteht, gilt der Textteil.
 (3) Bei der Aufstellung oder Änderung des Örtlichen Entwicklungskonzeptes ist auf die für die örtliche Raumplanung bedeutsamen Planungen und Maßnahmen des Bundes, des Landes und benachbarter Gemeinden Bedacht zu nehmen.
 (4) Das Örtliche Entwicklungskonzept bindet die Gemeinde im Rahmen ihrer Planungen, begründet aber keine Rechte Dritter.
 (5) Die Landesregierung hat die Form der Örtlichen Entwicklungskonzepte und die Verwendung bestimmter Planzeichen durch Verordnung zu regeln.
@@ -563,7 +564,7 @@ Zur Erreichung der Ziele der örtlichen Raumordnung kann die Gemeinde bei Vorhab
 (3) Für die Aufstellung, Anpassung oder Änderung des Interkommunalen Örtlichen Entwicklungskonzeptes sind die Bestimmungen der §§ 29 und 30 anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG40027599","since":"2024-12-20","amended_by":"LGBl. Nr. 108/2024"} -->
+<!-- {"label":"§ 28","id":"LBG40027576","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
 
 **§ 28**
 **Inhalt des Örtlichen Entwicklungskonzeptes**
@@ -583,22 +584,22 @@ Zur Erreichung der Ziele der örtlichen Raumordnung kann die Gemeinde bei Vorhab
 (4) Bei der Erstellung des Örtlichen Entwicklungskonzeptes sind die bestehenden für die räumliche Entwicklung bedeutsamen technischen Infrastrukturen einschließlich solcher, für die rechtsverbindliche Planungen bestehen, die Rahmenbedingungen für die weitere Entwicklung dieser Infrastrukturen einschließlich allfälliger Defizite in der Entwicklung zu berücksichtigen. Dabei hat insbesondere eine Abstimmung mit Netzbetreibern zu erfolgen, damit berücksichtigt wird, wie sich Energieeffizienz- und Laststeuerungsprogramme sowie bestimmte Vorschriften auf die Eigenversorgung mit Elektrizität aus erneuerbaren Quellen und Erneuerbare-Energie-Gemeinschaften sowie auf die Pläne der Netzbetreiber für den Ausbau der Infrastruktur auswirken.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40023584","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+<!-- {"label":"§ 29","id":"LBG40027577","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
 
 **§ 29**
 **Verfahren**
-(1) Die Bürgermeisterin oder der Bürgermeister hat die Absicht der Aufstellung eines Örtlichen Entwicklungskonzeptes in der Gemeinde für mindestens einen Monat ortsüblich kundzumachen und darauf hinzuweisen, dass die Erstellung eines Örtlichen Entwicklungskonzeptes geplant ist. Sofern die Gemeinde über eine solche verfügt, ist die Absicht der Aufstellung eines Örtlichen Entwicklungskonzeptes auch auf der Homepage der Gemeinde bekannt zu geben. Gleichzeitig ist das Amt der Burgenländischen Landesregierung von der beabsichtigten Aufstellung eines Örtlichen Entwicklungskonzeptes in Kenntnis zu setzen.
-(2) Das Örtliche Entwicklungskonzept ist vom Gemeinderat zu beschließen. Nach erfolgtem Gemeinderatsbeschluss ist das Örtliche Entwicklungskonzept zur allgemeinen Einsicht im Gemeindeamt durch acht Wochen öffentlich aufzulegen. Die öffentliche Auflage ist durch ortsübliche Kundmachung und, sofern die Gemeinde über eine solche verfügt, auch auf der Homepage der Gemeinde bekannt zu geben. Dem Amt der Burgenländischen Landesregierung ist die öffentliche Auflage, unter Anschluss des Örtlichen Entwicklungskonzeptes samt den erforderlichen Erläuterungen, der Kundmachung und der Unterlagen betreffend den Gemeinderatsbeschluss unverzüglich mitzuteilen. Auch die angrenzenden Gemeinden sind von der Auflage zu informieren.
-(3) Die im Rahmen des Verfahrens befassten Amtssachverständigen haben ihre Stellungnahmen oder Gutachten binnen acht Wochen abzugeben. Sie haben ihre Stellungnahmen oder Gutachten jedoch spätestens bis zum Ende der Auflagefrist abzugeben, wenn
+(1) Der Gemeinderat hat über die Absicht zur Aufstellung eines Örtlichen Entwicklungskonzeptes einen Beschluss zu fassen. Die Absicht der Aufstellung eines Örtlichen Entwicklungskonzeptes ist in der Gemeinde für mindestens einen Monat ortsüblich kundzumachen und darauf hinzuweisen, dass die Erstellung eines Örtlichen Entwicklungskonzeptes geplant ist. Sofern die Gemeinde über eine solche verfügt, ist die Absicht der Aufstellung eines Örtlichen Entwicklungskonzeptes auch auf der Homepage der Gemeinde bekannt zu geben. Gleichzeitig ist das Amt der Burgenländischen Landesregierung von der beabsichtigten Aufstellung eines Örtlichen Entwicklungskonzeptes in digitaler Form in Kenntnis zu setzen.
+(2) Der Gemeinderat hat über die Absicht der öffentlichen Auflage des Entwurfs des Örtlichen Entwicklungskonzeptes einen Beschluss zu fassen. Der Entwurf des Örtlichen Entwicklungskonzeptes ist zur allgemeinen Einsicht im Gemeindeamt acht Wochen öffentlich aufzulegen. Die öffentliche Auflage ist durch ortsübliche Kundmachung und auf der Homepage der Gemeinde bekannt zu geben. Dem Amt der Burgenländischen Landesregierung ist die öffentliche Auflage, unter Anschluss des Entwurfs des Örtlichen Entwicklungskonzeptes samt den erforderlichen Erläuterungen und der Kundmachung unverzüglich mitzuteilen und digital zu übermitteln. Auch die angrenzenden Gemeinden sind von der Auflage zu informieren.
+(3) Die im Rahmen des Verfahrens befassten Sachverständigen haben ihre Stellungnahmen oder Gutachten binnen acht Wochen abzugeben. Sie haben ihre Stellungnahmen oder Gutachten jedoch spätestens bis zum Ende der Auflagefrist abzugeben, wenn
 - 1. die Kundmachung samt der in Abs. 2 genannten Unterlagen spätestens am ersten Tag der Auflage dem Amt der Burgenländischen Landesregierung übermittelt werden und
-- 2. eine Erklärung von einem gewerberechtlich oder nach dem Ziviltechnikergesetz 2019 - ZTG 2019, BGBl. I Nr. 29/2019, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2020, Befugten des einschlägigen Fachbereiches angeschlossen ist, in der dieser mit seiner Unterschrift bestätigt, dass folgende Kriterien, welche zu einer Versagung der Genehmigung des Örtlichen Entwicklungskonzeptes gemäß Abs. 9 führen können, sorgfältig und ordnungsgemäß überprüft wurden:
+- 2. eine Erklärung von einem gewerberechtlich oder nach dem Ziviltechnikergesetz 2019 - ZTG 2019, BGBl. I Nr. 29/2019, in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2022, Befugten des einschlägigen Fachbereiches angeschlossen ist, in der dieser mit seiner Unterschrift bestätigt, dass folgende Kriterien, welche zu einer Versagung der Genehmigung des Örtlichen Entwicklungskonzeptes gemäß Abs. 9 führen können, sorgfältig und ordnungsgemäß überprüft wurden:
   - a) Vorliegen von Widersprüchen zu den Bestimmungen dieses Gesetzes, dem Landesraumordnungsplan oder einem Entwicklungsprogramm,
   - b) Verletzung von überörtlichen Interessen, insbesondere solcher des Umweltschutzes und des Schutzes des Landschafts- und Ortsbildes,
   - c) Verhinderung oder Beeinträchtigung einer im überörtlichen Interesse liegenden Entwicklung der Gemeinde oder ihrer Nachbargemeinde.
 (4) Innerhalb der Auflagefrist sind alle Gemeindebewohnerinnern und Gemeindebewohner, sonstige Eigentümerinnen und Eigentümer von innerhalb der Gemeinde gelegenen Grundstücken, natürliche und juristische Personen, die ein berechtigtes wirtschaftliches oder soziales Interesse glaubhaft machen können, und Vertreterinnen und Vertreter von Nachbargemeinden berechtigt, begründete schriftliche Erinnerungen vorzubringen. Auf die Bestimmungen dieses Absatzes ist in der Kundmachung (Abs. 2) ausdrücklich hinzuweisen.
-(5) Sofern nach Ablauf der Frist zur Stellungnahme gemäß Abs. 3 Bedenken geäußert werden oder während der öffentlichen Auflage Erinnerungen gemäß Abs. 4 einlangen oder sonstige Änderungen vorgenommen werden sollen, hat die Bürgermeisterin oder der Bürgermeister nach Abschluss der öffentlichen Auflage das Örtliche Entwicklungskonzept mit den eingelangten Stellungnahmen gemäß Abs. 3 oder Erinnerungen gemäß Abs. 4 dem Gemeinderat zur nochmaligen Beschlussfassung vorzulegen. Die während der öffentlichen Auflage eingelangten Erinnerungen sind in die Beratungen einzubeziehen.
-(6) Wird das Örtliche Entwicklungskonzept nach Ablauf der öffentlichen Auflage auf Grund von Stellungnahmen gemäß Abs. 3 oder Erinnerungen gemäß Abs. 4 geändert, so ist dieses neuerlich entsprechend Abs. 2 und 4 durch zwei Wochen aufzulegen. Die Verständigung der Nachbargemeinden kann unterbleiben, wenn ihre örtlichen Raumordnungsinteressen durch die Änderungen nicht berührt werden.
-(7) Das vom Gemeinderat erlassene Örtliche Entwicklungskonzept und die erforderlichen Erläuterungen sind sodann in zweifacher Ausfertigung der Landesregierung zur Genehmigung vorzulegen. Diesen Unterlagen sind die eingelangten Erinnerungen und, im Falle einer nochmaligen Beschlussfassung des Gemeinderates, die Unterlagen betreffend diesen Gemeinderatsbeschluss anzuschließen.
+(5) Das Örtliche Entwicklungskonzept ist vom Gemeinderat zu erlassen, wobei der Gemeinderatsbeschluss frühestens nach Ablauf von zwei Wochen, gerechnet ab dem ersten Tag nach Ablauf der Kundmachungsfrist, gefasst werden darf. Die während der öffentlichen Auflage vorgebrachten Erinnerungen sind in die Beratungen einzubeziehen.
+(6) Wird das Örtliche Entwicklungskonzept nach Ablauf der öffentlichen Auflage auf Grund von Stellungnahmen gemäß Abs. 3 oder Erinnerungen gemäß Abs. 4 und ohne wesentliche Veränderung der Planungs- und Entwicklungsfestlegungen geändert, so ist dieses neuerlich entsprechend Abs. 2 und 4 durch zwei Wochen aufzulegen. Die Verständigung der Nachbargemeinden kann unterbleiben, wenn ihre örtlichen Raumordnungsinteressen durch die Änderungen nicht berührt werden.
+(7) Das vom Gemeinderat erlassene Örtliche Entwicklungskonzept und die erforderlichen Erläuterungen samt den vorgebrachten Erinnerungen und der Niederschrift über die Beschlussfassung des Gemeinderates sind sodann in digitaler Form der Landesregierung zur Genehmigung vorzulegen.
 (8) Die Landesregierung entscheidet nach Anhörung des Raumplanungsbeirates über die Genehmigung des Örtlichen Entwicklungskonzeptes.
 (9) Die Genehmigung ist mit Bescheid zu versagen, wenn das Örtliche Entwicklungskonzept
 - 1. den Bestimmungen dieses Gesetzes, dem Landesraumordnungsplan oder dem Entwicklungsprogramm widerspricht oder sonst rechtswidrig ist oder
@@ -628,17 +629,17 @@ notwendig wird.
 (7) Kommt die Gemeinde der fristgerechten Anpassung des Örtlichen Entwicklungskonzeptes, der Aufforderung zur Anpassung oder der Abänderung gemäß Abs. 4 nicht nach oder wurde der Anpassung oder Abänderung des Örtlichen Entwicklungskonzeptes die aufsichtsbehördliche Genehmigung versagt, dürfen weitere Änderungen des Flächenwidmungsplanes nicht vorgenommen werden. Ausgenommen davon sind Änderungen des Flächenwidmungsplanes, die zur Schaffung eines für ein konkretes Bauvorhaben ausreichend großen Bauplatzes erforderlich sind, sofern die betreffende Grundfläche bereits großteils als Bauland gewidmet war.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40023586","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+<!-- {"label":"§ 31","id":"LBG40027578","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
 
 **§ 31**
 **Flächenwidmungsplan**
 (1) Der Flächenwidmungsplan hat das Gemeindegebiet entsprechend den Gegebenheiten der Natur und unter Berücksichtigung der abschätzbaren wirtschaftlichen, sozialen und kulturellen Entwicklung der Gemeinde räumlich zu gliedern und Widmungsarten festzulegen.
 (2) Bei der Aufstellung eines Flächenwidmungsplanes ist auf für die örtliche Raumplanung bedeutsame Maßnahmen des Bundes, des Landes und benachbarter Gemeinden Bedacht zu nehmen. Bei Bedachtnahme auf Maßnahmen des Landes sind insbesondere die sich aus § 1 ergebenden überörtlichen Interessen zu berücksichtigen. Dabei kann in Gebieten, die von Abwanderung betroffen sind, in berücksichtigungswürdigen Einzelfällen von den Bestimmungen und Raumplanungsgrundsätzen zu geschlossener Bebauung sowie Landschaftsschutz abgegangen werden.
 (3) Der Flächenwidmungsplan besteht aus dem Wortlaut der Verordnung und der grafischen Darstellung. Die grafische Darstellung ist in digitaler Form vorzulegen. Außerdem sind schriftliche Erläuterungen, denen keine Rechtsverbindlichkeit zukommt, beizufügen.
-(4) Die Landesregierung hat die Form der Flächenwidmungspläne und die Verwendung bestimmter Planzeichen durch Verordnung zu regeln.
+(4) Die Landesregierung hat die Form der Flächenwidmungspläne und die Verwendung bestimmter Planzeichen durch Verordnung zu regeln. In dieser Verordnung kann die Landesregierung Ausnahmen von der Pflicht zur Kenntlichmachung gemäß § 32 Abs 3 vorsehen, wenn die Ersichtlichmachung bereits durch das Webservice des Geographischen Informationssystems des Landes Burgenland sichergestellt ist.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40027597","since":"2024-12-20","amended_by":"LGBl. Nr. 108/2024"} -->
+<!-- {"label":"§ 32","id":"LBG40027579","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
 
 **§ 32**
 **Inhalt des Flächenwidmungsplanes**
@@ -652,7 +653,7 @@ notwendig wird.
 (5a) Bei der Erstellung des Flächenwidmungsplanes sind die bestehenden für die räumliche Entwicklung bedeutsamen technischen Infrastrukturen einschließlich solcher, für die rechtsverbindliche Planungen bestehen, die Rahmenbedingungen für die weitere Entwicklung dieser Infrastrukturen einschließlich allfälliger Defizite in der Entwicklung zu berücksichtigen. Dabei hat insbesondere eine Abstimmung mit Netzbetreibern zu erfolgen, damit berücksichtigt wird, wie sich Energieeffizienz- und Laststeuerungsprogramme sowie bestimmte Vorschriften auf die Eigenversorgung mit Elektrizität aus erneuerbaren Quellen und Erneuerbare-Energie-Gemeinschaften sowie auf die Pläne der Netzbetreiber für den Ausbau der Infrastruktur auswirken.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40027598","since":"2024-12-20","amended_by":"LGBl. Nr. 108/2024"} -->
+<!-- {"label":"§ 33","id":"LBG40027580","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
 
 **§ 33**
 **Bauland**
@@ -737,7 +738,7 @@ Als Baugebiete für Ferienwohnhäuser, Feriensiedlungen (Feriendörfer) und Feri
 - 3. deren widmungsgemäße Verwendung keine übermäßige Belastung des Naturhaushaltes sowie keine grobe Störung des Landschafts- und Ortsbildes nach sich zieht.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40027518","since":"2024-12-20","amended_by":"LGBl. Nr. 107/2024"} -->
+<!-- {"label":"§ 37","id":"LBG40027581","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
 
 **§ 37**
 (Anm.: entfallen mit LGBl. Nr. 107/2024)
@@ -802,51 +803,87 @@ Vorbehaltsflächen ausgewiesen werden.
 (4) Für das weitere Verfahren ist § 4 Abs. 4 bis 9 anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40025553","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
+<!-- {"label":"§ 42","id":"LBG40027582","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
 
 **§ 42**
 **Auflageverfahren**
-(1) Die Bürgermeisterin oder der Bürgermeister hat die Absicht der Aufstellung eines Flächenwidmungsplanes in der Gemeinde ortsüblich kundzumachen und gleichzeitig die Aufforderung ergehen zu lassen, geplante Bauvorhaben binnen Monatsfrist bekannt zu geben, damit diese nach Möglichkeit bei der Planerstellung berücksichtigt werden können. Sofern die Gemeinde über eine solche verfügt, ist die Absicht der Aufstellung eines Flächenwidmungsplanes auch auf der Homepage der Gemeinde bekannt zu geben. Gleichzeitig ist das Amt der Burgenländischen Landesregierung von der beabsichtigten Aufstellung eines Flächenwidmungsplanes in Kenntnis zu setzen.
-(2) Der Flächenwidmungsplan ist vom Gemeinderat zu beschließen. Nach erfolgtem Gemeinderatsbeschluss ist der Flächenwidmungsplan zur allgemeinen Einsicht im Gemeindeamt durch sechs Wochen öffentlich aufzulegen. Die öffentliche Auflage ist durch ortsübliche Kundmachung und, sofern die Gemeinde über eine solche verfügt, auch auf der Homepage der Gemeinde bekannt zu geben. Dem Amt der Burgenländischen Landesregierung ist die öffentliche Auflage, unter Anschluss des Flächenwidmungsplanes samt den erforderlichen Erläuterungen, der Kundmachung und der Unterlagen betreffend den Gemeinderatsbeschluss unverzüglich mitzuteilen. Auch die angrenzenden Gemeinden sind von der Auflage zu informieren.
-(3) Die im Rahmen des Verfahrens befassten Amtssachverständigen haben ihre Stellungnahmen oder Gutachten binnen sechs Wochen abzugeben. Sie haben ihre Stellungnahmen oder Gutachten jedoch spätestens bis zum Ende der Auflagefrist abzugeben, wenn
-- 1. die Kundmachung samt der in Abs. 2 genannten Unterlagen spätestens am ersten Tag der Auflage dem Amt der Burgenländischen Landesregierung übermittelt werden und
-- 2. eine Erklärung von einem gewerberechtlich oder nach dem Ziviltechnikergesetz 2019 - ZTG 2019, BGBl. I Nr. 29/2019, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2020, Befugten des einschlägigen Fachbereiches angeschlossen ist, in der dieser mit seiner Unterschrift bestätigt, dass folgende Kriterien, welche zu einer Versagung der Genehmigung des Flächenwidmungsplanes gemäß Abs. 9 führen können, sorgfältig und ordnungsgemäß überprüft wurden:
-  - a) Vorliegen von Widersprüchen zu den Bestimmungen dieses Gesetzes, dem Landesraumordnungsplan, einem Entwicklungsprogramm oder dem Örtlichen Entwicklungskonzept,
-  - b) Verletzung von überörtlichen Interessen, insbesondere solche des Umweltschutzes und des Schutzes des Landschafts- und Ortsbildes,
+(1) Der Gemeinderat hat über die Absicht zur Aufstellung eines Flächenwidmungsplanes einen Beschluss zu fassen. Die Absicht der Aufstellung eines Flächenwidmungsplanes ist in der Gemeinde für mindestens einen Monat ortsüblich kundzumachen und ist darauf hinzuweisen, dass die Erstellung eines Flächenwidmungsplanes geplant ist. Sofern die Gemeinde über eine solche verfügt, ist die Absicht der Aufstellung eines Flächenwidmungsplanes auch auf der Homepage der Gemeinde bekannt zu geben. Gleichzeitig ist die Aufsichtsbehörde von der beabsichtigten Aufstellung eines Flächenwidmungsplanes in digitaler Form in Kenntnis zu setzen.
+(2) Der Entwurf des Flächenwidmungsplanes ist vor Beschlussfassung zur allgemeinen Einsicht im Gemeindeamt sechs Wochen öffentlich aufzulegen. Die öffentliche Auflage ist durch ortsübliche Kundmachung und auf der Homepage der Gemeinde bekannt zu geben. Der Aufsichtsbehörde ist die öffentliche Auflage unter Anschluss des Entwurfs des Flächenwidmungsplanes samt den erforderlichen Erläuterungen und der Kundmachung unverzüglich mitzuteilen und digital zu übermitteln. Auch die angrenzenden Gemeinden sind von der Auflage zu informieren.
+(3) Die im Rahmen des Verfahrens befassten Sachverständigen haben ihre Stellungnahmen oder Gutachten binnen sechs Wochen abzugeben. Sie haben ihre Stellungnahmen oder Gutachten jedoch spätestens bis zum Ende der Auflagefrist abzugeben, wenn
+- 1. die Kundmachung samt der in Abs. 2 genannten Unterlagen spätestens am ersten Tag der Auflage der Aufsichtsbehörde übermittelt werden und
+- 2. eine Erklärung von einem gewerberechtlich oder nach dem Ziviltechnikergesetz 2019 - ZTG 2019, BGBl. I Nr. 29/2019, in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2022, Befugten des einschlägigen Fachbereiches angeschlossen ist, in der dieser mit seiner Unterschrift bestätigt, dass folgende Kriterien, welche zu einer Versagung der Genehmigung des Flächenwidmungsplanes gemäß § 42a Abs. 3 führen können, sorgfältig und ordnungsgemäß überprüft wurden:
+  - a) Vorliegen von Widersprüchen zu den Bestimmungen dieses Gesetzes, dem Landesraumordnungsplan oder einem Entwicklungsprogramm,
+  - b) Verletzung von überörtlichen Interessen, insbesondere solcher des Umweltschutzes und des Schutzes des Landschafts- und Ortsbildes,
   - c) Verhinderung oder Beeinträchtigung einer im überörtlichen Interesse liegenden Entwicklung der Gemeinde oder ihrer Nachbargemeinde.
-(4) Jedermann ist berechtigt, innerhalb der Auflagefrist begründete schriftliche Erinnerungen vorzubringen. Auf die Bestimmungen dieses Absatzes ist in der Kundmachung (Abs. 2) ausdrücklich hinzuweisen.
-(5) Sofern nach Ablauf der Frist zur Stellungnahme gemäß Abs. 3 Bedenken geäußert werden oder während der öffentlichen Auflage Erinnerungen gemäß Abs. 4 einlangen oder sonstige Änderungen vorgenommen werden sollen, hat die Bürgermeisterin oder der Bürgermeister nach Abschluss der öffentlichen Auflage den Flächenwidmungsplan mit den eingelangten Stellungnahmen gemäß Abs. 3 oder Erinnerungen gemäß Abs. 4 dem Gemeinderat zur nochmaligen Beschlussfassung vorzulegen. Die während der öffentlichen Auflage eingelangten Erinnerungen sind in die Beratungen einzubeziehen.
-(6) Wird der Flächenwidmungsplan nach Ablauf der öffentlichen Auflage auf Grund von Stellungnahmen gemäß Abs. 3 oder Erinnerungen gemäß Abs. 4 geändert, so ist dieser neuerlich entsprechend Abs. 2 und 4 durch zwei Wochen aufzulegen. Die Verständigung der Nachbargemeinden kann unterbleiben, wenn ihre örtlichen Raumordnungsinteressen durch die Änderungen nicht berührt werden.
-(7) Der vom Gemeinderat erlassene Flächenwidmungsplan und die erforderlichen Erläuterungen sind sodann in zweifacher Ausfertigung der Landesregierung zur Genehmigung vorzulegen. Diesen Unterlagen sind die eingelangten Erinnerungen und, im Falle einer nochmaligen Beschlussfassung des Gemeinderates, die Unterlagen betreffend dieses Gemeinderatsbeschlusses anzuschließen.
-(8) Die Landesregierung entscheidet nach Anhörung des Raumplanungsbeirates über die Genehmigung des Flächenwidmungsplanes.
-(9) Die Genehmigung ist mit Bescheid zu versagen, wenn der Flächenwidmungsplan
+(4) Innerhalb der Auflagefrist ist jedermann berechtigt, begründete schriftliche Erinnerungen vorzubringen. Auf die Bestimmungen dieses Absatzes ist in der Kundmachung (Abs. 2) ausdrücklich hinzuweisen.
+(5) Der Flächenwidmungsplan ist vom Gemeinderat zu erlassen, wobei der Gemeinderatsbeschluss frühestens nach Ablauf von zwei Wochen, gerechnet ab dem ersten Tag nach Ablauf der Kundmachungsfrist, gefasst werden darf. Die während der öffentlichen Auflage vorgebrachten Erinnerungen sind in die Beratungen einzubeziehen.
+(6) Wird der Entwurf des Flächenwidmungsplanes nach Ablauf der öffentlichen Auflage auf Grund von Stellungnahmen gemäß Abs. 3 oder Erinnerungen gemäß Abs. 4 und ohne wesentliche Veränderung der Planungsabsichten im Vergleich zum aufgelegten Entwurf abgeändert, so ist dieser neuerlich entsprechend gemäß Abs. 2 und 4 durch zwei Wochen aufzulegen. Die Verständigung der Nachbargemeinden kann unterbleiben, wenn ihre örtlichen Raumordnungsinteressen durch die Änderungen nicht berührt werden.
+(7) Der vom Gemeinderat erlassene Flächenwidmungsplan und die erforderlichen Erläuterungen samt den vorgebrachten Erinnerungen und der Niederschrift über die Beschlussfassung des Gemeinderates sind sodann in digitaler Form der Landesregierung zur Genehmigung vorzulegen.
+
+## § 42a
+<!-- {"label":"§ 42a","id":"LBG40027593","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
+
+**§ 42a**
+**Aufsichtsbehördliches Genehmigungsverfahren**
+(1) Die Aufsichtsbehörde hat die Gemeinde unverzüglich, spätestens binnen zwei Wochen, nach Vorlage zur Genehmigung zu informieren, wenn die Unterlagen nicht ausreichend oder nicht vollständig sind. Es ist gegebenenfalls mitzuteilen, welche Unterlagen nachzureichen sind.
+(2) Wenn die Erstellung des Flächenwidmungsplanes nicht innerhalb von zwölf Wochen nach vollständiger Vorlage der ausreichenden Unterlagen von der Landesregierung mit Bescheid versagt wird, gilt die Genehmigung der Landesregierung mit Ablauf dieser Frist als erteilt.
+(3) Die Genehmigung ist mit Bescheid zu versagen, wenn der Flächenwidmungsplan
 - 1. den Bestimmungen dieses Gesetzes, dem Landesraumordnungsplan, einem Entwicklungsprogramm oder dem Örtlichen Entwicklungskonzept widerspricht oder sonst rechtswidrig ist oder
 - 2. überörtliche Interessen, insbesondere solche des Umweltschutzes und des Schutzes des Landschafts- oder Ortsbildes, verletzt oder
 - 3. eine im überörtlichen Interesse liegende Entwicklung der Gemeinde oder ihrer Nachbargemeinde verhindert oder beeinträchtigt oder
 - 4. einen von der Gemeinde zu bestreitenden finanziellen Aufwand erfordern würde, wodurch die Aufrechterhaltung oder Wiederherstellung des Haushaltsgleichgewichtes verhindert oder die ordnungsgemäße Erfüllung der der Gemeinde gesetzmäßig obliegenden Aufgaben oder ihrer privatrechtlichen Verpflichtungen gefährdet würden oder
 - 5. ausschließlich zu Zwecken erfolgt, die der nachträglichen Schaffung der raumplanungsrechtlichen Grundlagen nicht konsensgemäß errichteter Maßnahmen oder für Maßnahmen, deren Genehmigungen ohne Vorliegen der entsprechenden Flächenwidmung erteilt wurde, dient.
-(10) Im Falle der beabsichtigten Versagung der Genehmigung ist der Gemeinde dieser Umstand mitzuteilen und ihr Gelegenheit zur Stellungnahme innerhalb einer mit mindestens acht Wochen festzusetzenden Frist zu geben.
-(11) Die Genehmigung des Flächenwidmungsplanes erfolgt mit Bescheid der Landesregierung. Die erfolgte Genehmigung ist im Landesamtsblatt für das Burgenland kundzumachen.
-(12) Innerhalb von zwei Wochen nach Einlangen des genehmigten Flächenwidmungsplanes hat die Bürgermeisterin oder der Bürgermeister diesen nach den Bestimmungen des § 82 der Bgld. GemO 2003 bzw. des § 80 des EisStR 2003 bzw. des § 79 des Ruster StR 2003 kundzumachen. Der Flächenwidmungsplan tritt mit dem ersten Tag der Kundmachung in Kraft.
-(13) Der rechtswirksame Flächenwidmungsplan ist im Gemeindeamt (Magistrat) der allgemeinen Einsicht während der Amtsstunden zugänglich zu halten.
+Ein Versagungsgrund im Sinne der Z 2 liegt nicht vor, wenn der Erhalt der betroffenen Tierarten, Pflanzenarten oder Lebensräume auf Basis der bestehenden Rechtslage oder durch bereits bestehende Widmungen und Ausweisungen nicht gewährleistet ist.
+(4) Die Aufsichtsbehörde hat bei der Versagung gemäß Abs. 3 nur die innerhalb der in § 42 Abs. 3 angeführten Fristen eingelangten Stellungnahmen und Gutachten sowie die Informationen und Unterlagen, welche dem Gemeinderat als Entscheidungsgrundlage im Zeitpunkt der Beschlussfassung vorgelegen sind, zu berücksichtigen.
+(5) Sofern andere als in Abs. 4 angeführte Stellungnahmen oder Gutachten vorliegen, sind diese bei der Versagung gemäß Abs. 3 dennoch zu berücksichtigen, wenn ihnen eine Gefährdung von Leib, Leben und Gesundheit zu entnehmen ist.
+(6) Die Landesregierung entscheidet nach Anhörung des Raumplanungsbeirates über die Genehmigung oder Versagung des Flächenwidmungsplanes.
+(7) Die erfolgte Genehmigung ist im Landesamtsblatt für das Burgenland kundzumachen.
+(8) Innerhalb von zwei Wochen nach Genehmigung hat die Bürgermeisterin oder der Bürgermeister den Flächenwidmungsplan nach den Bestimmungen des § 82 der Bgld. GemO 2003, des § 80 des EisStR 2003 oder des § 79 des Ruster StR 2003 kundzumachen. Der Flächenwidmungsplan tritt mit dem ersten Tag der Kundmachung in Kraft.
+(9) Der rechtswirksame Flächenwidmungsplan ist im Gemeindeamt (Magistrat) zur allgemeinen Einsicht während der Amtsstunden zugänglich zu halten.
+(10) Wenn in der Folge eine Aufhebung des Flächenwidmungsplanes gemäß § 89 Bgld. GemO 2003 erfolgt, so ist dieser mit der Maßgabe anzuwenden, dass
+- 1. nur jene Änderungen des Flächenwidmungsplanes rückgängig zu machen sind, die mit dem betroffenen Änderungsverfahren vorgenommen wurden und
+- 2. Flächen, auf denen bereits Genehmigungen auf Basis der Umwidmung erteilt wurden, nicht in die Aufhebung einbezogen werden dürfen.
+Die Aufsichtsbehörde hat dem Aufhebungsbescheid einen Datensatz mit dem entsprechend abgeänderten Flächenwidmungsplan anzuschließen und der Gemeinde zur Kundmachung unter Anwendung der Bestimmungen des Abs. 8 zu übermitteln.
 
 ## § 43
-<!-- {"label":"§ 43","id":"LBG40021152","since":"2019-08-01"} -->
+<!-- {"label":"§ 43","id":"LBG40027583","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
 
 **§ 43**
 **Änderungsvoraussetzungen**
 (1) Der Flächenwidmungsplan ist abzuändern, wenn dies infolge der Aufstellung oder Abänderung eines Entwicklungsprogrammes oder der Vollziehung anderer Landesgesetze oder von Bundesgesetzen oder infolge der Aufstellung, Abänderung oder Anpassung des Örtlichen Entwicklungskonzeptes notwendig wird.
-(2) Der Flächenwidmungsplan kann im Übrigen zur Umsetzung der im Örtlichen Entwicklungskonzept festgelegten Planungsabsichten und Zielsetzungen abgeändert werden.
+(2) Der Flächenwidmungsplan darf im Übrigen nur abgeändert werden, wenn sich die Planungsgrundlagen infolge Auftretens neuer Tatsachen oder Planungsabsichten in der Gemeinde wesentlich geändert haben. Sofern die Gemeinde bereits über ein rechtskräftiges Örtliches Entwicklungskonzept verfügt, kann der Flächenwidmungsplan im Übrigen zur Umsetzung der im Örtlichen Entwicklungskonzept festgelegten Planungsabsichten und Zielsetzungen abgeändert werden.
 (3) Bei der Änderung des Flächenwidmungsplanes ist auf die bestehende widmungsgemäße Nutzung der Grundflächen tunlichst Bedacht zu nehmen.
-(4) Die Änderung des Flächenwidmungsplanes kann bei Vorliegen der Voraussetzungen des § 44 Abs. 1 im Vereinfachten Verfahren erfolgen. Liegen die Voraussetzungen nicht vor, gelten für das Verfahren § 42 Abs. 2 bis 10. Das Amt der Burgenländischen Landesregierung ist von der beabsichtigten Änderung des Flächenwidmungsplanes unverzüglich, jedenfalls aber vor dem der Auflage vorausgehenden Gemeinderatsbeschluss unter Bekanntgabe der Änderungsgründe, in Kenntnis zu setzen.
+(4) Die Änderung des Flächenwidmungsplanes kann bei Vorliegen der Voraussetzungen der § 44 Abs. 1 bis 3 oder § 44a Abs. 1 und 2 im vereinfachten Verfahren erfolgen. Liegen die Voraussetzungen nicht vor, gelten für das Verfahren die Bestimmungen der § 42 Abs. 2 bis 7 und § 42a. Die Aufsichtsbehörde ist von der beabsichtigten Änderung des Flächenwidmungsplanes unverzüglich, unter Bekanntgabe der Änderungsgründe, in Kenntnis zu setzen. Sofern die Änderung des Flächenwidmungsplanes gemäß § 42 Abs. 3 versagt wird, kann der Gemeinde von der Aufsichtsbehörde ein digitaler Datensatz zur Verfügung gestellt werden, welcher einen genehmigungsfähigen digitalen Flächenwidmungsplan enthält. Die Datenverarbeitung hat auf der Grundlage von Verträgen zwischen dem Land und der jeweiligen Gemeinde zu erfolgen. Die Flächenwidmungsplanänderung kann sodann mittels Gemeinderatsbeschlusses und durch Verordnung dieses digitalen Datensatzes erlassen werden. Die Verfahrensbestimmungen der §§ 42 und 42a Abs. 1 bis 6 sind in diesem Fall nicht anzuwenden. Die Aufsichtsbehörde ist von der durch Verordnung erlassenen Flächenwidmungsplanänderung unter Vorlage der erlassenen Änderung des Flächenwidmungsplanes samt Erläuterungen in Kenntnis zu setzen. Die Genehmigung der Änderung des Flächenwidmungsplanes gilt mit dem Tag des Einlangens der Unterlagen bei der Aufsichtsbehörde als erteilt.
 (5) Die Gemeinde kann die Tragung der Kosten, die im Rahmen eines Verfahrens zur Flächenwidmungsplanänderung entstehen, zum Gegenstand einer privatrechtlichen Vereinbarung mit den betroffenen Grundeigentümerinnen oder Grundeigentümern machen, wenn die angestrebte Umwidmung im privaten Interesse gelegen ist.
 
 ## § 44
-<!-- {"label":"§ 44","id":"LBG40021153","since":"2019-08-01"} -->
+<!-- {"label":"§ 44","id":"LBG40027584","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
 
 **§ 44**
-**Vereinfachtes Verfahren**
-(1) Der Gemeinderat kann im Vereinfachten Verfahren folgende Widmungsänderungen vornehmen, sofern diese den im Örtlichen Entwicklungskonzept festgelegten Zielsetzungen der Gemeinde nicht widersprechen:
+**Vereinfachtes Verfahren vor Erlassung eines Örtlichen Entwicklungskonzeptes**
+(1) In berücksichtigungswürdigen Einzelfällen kann der Gemeinderat Widmungsänderungen in einem vereinfachten Verfahren vornehmen, wenn
+- 1. der widmungsmäßigen Verwendung dieser Gebiete keine öffentlichen Interessen wirtschaftlicher, sozialer oder kultureller Natur entgegenstehen,
+- 2. die Erschließung durch Straßen und Versorgungsleitungen gesichert ist,
+- 3. keine wesentliche Veränderung der Ortsstruktur zu erwarten ist,
+- 4. Rechte der Nachbarinnen und Nachbarn nicht verletzt werden und
+- 5. unzumutbare Beeinträchtigungen der Nachbarinnen und Nachbarn nicht zu befürchten sind.
+(2) Ein berücksichtigungswürdiger Einzelfall liegt insbesondere dann vor:
+- 1. Bei Neuwidmungen und Erweiterungen von Baulandflächen der Widmungskategorien § 33 Abs. 3 Z 1, 2, 3, 5 und 6 zur Deckung eines dringenden Wohnbedarfs oder eines konkreten Baubedarfs, sofern dadurch eine das örtlich zumutbare Maß übersteigende Beeinträchtigung oder Belästigung der Nachbarn nicht zu erwarten ist, wobei die Widmungsfläche ein Größenausmaß von 1 500 m2 nicht überschreiten darf.
+- 2. Bei Erweiterungen von Grünflächensonderausweisungen gemäß § 40 Abs. 2 und 3 auf Grund eines konkreten Bedarfs und nach Nachweis der entsprechenden Notwendigkeit gemäß § 45 Abs. 4 und 5, wobei die Widmungsfläche ein Größenausmaß von 500 m2 nicht überschreiten darf.
+- 3. In besonderen Ausnahmefällen - beispielsweise bei unverschuldet drohendem Förderverlust auf Grund der Dauer eines Verfahrens gemäß §§ 42 bis 42a. Jeder einzelne Fall, in welchem von diesem Ausnahmetatbestand Gebrauch gemacht wird, ist im Nachhinein dem Raumplanungsbeirat zu berichten.
+(3) Pro Widmungsverfahren können maximal drei Änderungsfälle im vereinfachten Verfahren umgewidmet werden.
+(4) Der Entwurf des Flächenwidmungsplanes ist vor Beschlussfassung zur allgemeinen Einsicht im Gemeindeamt zwei Wochen öffentlich aufzulegen. Die öffentliche Auflage ist durch ortsübliche Kundmachung und auf der Homepage der Gemeinde bekannt zu geben. Dem Amt der Burgenländischen Landesregierung ist die öffentliche Auflage, unter Anschluss des Entwurfs des Flächenwidmungsplanes samt den erforderlichen Erläuterungen und der Kundmachung unverzüglich mitzuteilen und digital zu übermitteln. Bei einer Umwidmung, welche zu einer Ausweisung gemäß § 40 Abs. 3 führt, sind auch die angrenzenden Gemeinden von der beabsichtigten Widmungsänderung in Kenntnis zu setzen. Diesen ist innerhalb einer mit zwei Wochen festzusetzenden Frist Gelegenheit zur Stellungnahme zu geben. Innerhalb der Auflagefrist ist jedermann berechtigt, begründete schriftliche Erinnerungen einzubringen.
+(5) Das vereinfachte Verfahren ist nicht bei Änderungen des Flächenwidmungsplanes anzuwenden, die dem Verfahren einer Umweltprüfung unterliegen.
+(6) Der Flächenwidmungsplan ist vom Gemeinderat zu erlassen. Die während der öffentlichen Auflage vorgebrachten Erinnerungen und Stellungnahmen sind in die Beratungen einzubeziehen.
+(7) Der vom Gemeinderat erlassene Flächenwidmungsplan und die erforderlichen Erläuterungen samt den vorgebrachten Erinnerungen und der Niederschrift über die Beschlussfassung des Gemeinderates sind sodann in digitaler Form der Landesregierung zur Genehmigung vorzulegen.
+(8) Für das weitere Verfahren sind die Bestimmungen gemäß § 42a mit der Maßgabe anzuwenden, dass von der Befassung des Raumplanungsbeirates abgesehen werden kann und die Versagung innerhalb von sechs Wochen zu erfolgen hat.
+
+## § 44a
+<!-- {"label":"§ 44a","id":"LBG40027594","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
+
+**§ 44a**
+**Vereinfachtes Verfahren nach Erlassung eines Örtlichen Entwicklungskonzeptes**
+(1) Wenn die Gemeinde bereits über ein rechtskräftiges Örtliches Entwicklungskonzept gemäß § 26f verfügt kann der Gemeinderat im vereinfachten Verfahren folgende Widmungsänderungen vornehmen, sofern diese den im Örtlichen Entwicklungskonzept festgelegten Zielsetzungen der Gemeinde nicht widersprechen:
 - 1. Widmungen von Bauland gemäß § 33 Abs. 3 Z 1 und 9;
 - 2. Widmungen von Bauland gemäß § 33 Abs. 3 Z 2, 3, 6 und 7;
 - 3. Widmungen von Bauland gemäß § 33 Abs. 3 Z 5, sofern die zu widmenden Flächen einzeln oder in Summe keine wesentlichen Auswirkungen auf die Ortsstruktur haben;
@@ -859,26 +896,34 @@ Vorbehaltsflächen ausgewiesen werden.
   - b) Rechte der Nachbarinnen und Nachbarn nicht verletzt werden und
   - c) unzumutbare Beeinträchtigungen der Nachbarinnen und Nachbarn nicht zu befürchten sind;
 - 6. Widmungen von Grünflächen gemäß § 40 Abs. 1;
-- 7. Widmungen von Verkehrsflächen gem. § 39, sofern Beeinträchtigungen der Nachbarinnen und Nachbarn nicht zu befürchten sind;
-- 8. Widmungen von Verkehrsflächen gem. § 39, sofern unzumutbare Beeinträchtigungen der Nachbarinnen und Nachbarn nicht zu befürchten sind;
-(2) Im Zuge des Vereinfachten Verfahrens können auch erforderliche Anpassungen infolge der Änderung von Gemeindegrenzen, Anpassungen an die Digitale Katastralmappe (DKM), Eintragungen von Verordnungen gemäß § 45 Abs. 2 und Eintragungen oder Aktualisierungen von Kenntlichmachungen gemäß § 32 erfolgen.
-(3) Das Amt der Burgenländischen Landesregierung, die Eigentümerinnen und Eigentümer der von der Umwidmung erfassten Flächen sowie die Nachbarinnen und Nachbarn sind von der beabsichtigten Widmungsänderung in Kenntnis zu setzen. Den Eigentümerinnen und Eigentümern sowie den Nachbarinnen und Nachbarn ist innerhalb einer mit mindestens zwei Wochen festzusetzenden Frist Gelegenheit zur Stellungnahme zu geben. Die Verständigung der Eigentümerinnen und Eigentümer sowie der Nachbarinnen und Nachbarn samt Einräumung der Frist zur Stellungnahme kann im Falle von Änderungen gemäß Abs. 2 entfallen, sofern keine Änderung des Planungswillens der Gemeinde zu erwarten ist.
-(4) Bei einer Widmungsänderung, die zu einer Ausweisung gemäß § 40 Abs. 3 führt, sind zusätzlich die angrenzenden Gemeinden von der beabsichtigten Widmungsänderung in Kenntnis zu setzen. Diesen ist ebenfalls innerhalb einer mit zwei Wochen festzusetzenden Frist Gelegenheit zur Stellungnahme zu geben.
-(5) Die Stellungnahmen gemäß Abs. 3 und 4 sind bei der Beschlussfassung des Gemeinderates in die Beratungen einzubeziehen.
-(6) Der vom Gemeinderat beschlossene Flächenwidmungsplan und die erforderlichen Erläuterungen sind sodann in zweifacher Ausfertigung der Landesregierung zur Genehmigung vorzulegen. Diesen Unterlagen sind die eingelangten Erinnerungen anzuschließen.
-(7) Im Falle von Widmungsänderungen gemäß Abs. 1 Z 1, 2, 4, 6 und 7 ist die Gemeinde unverzüglich nach Vorlage zur Genehmigung zu informieren, falls die Unterlagen nicht ausreichend oder nicht vollständig sind. Es ist gegebenenfalls mitzuteilen, welche Unterlagen nachzureichen sind. Werden der Gemeinde nicht innerhalb von vier Wochen nach vollständiger Vorlage der Unterlagen zur Genehmigung beim Amt der Landesregierung Bedenken mitgeteilt, die einen Versagungsgrund gem. § 42 Abs. 9 Z 1 darstellen könnten, so gilt die Genehmigung der Landesregierung mit Ablauf dieser Frist als erteilt. Das Wirksamwerden der Widmungsänderungen ist unverzüglich im Landesamtsblatt für das Burgenland kundzumachen. Für die Kundmachung des Flächenwidmungsplanes ist § 42 Abs. 12 anzuwenden.
-(8) Im Falle von Widmungsänderungen gemäß Abs. 1 Z 2 ist Abs. 7 nur für Widmungsflächen mit einem Ausmaß bis jeweils maximal 1.500 m² anzuwenden. Im Falle von Widmungsänderungen gemäß Abs 1 Z 2, sofern die jeweilige Widmungsfläche mehr als 1.500 m² beträgt, ist für das weitere Verfahren mit Ausnahme der Anhörung des Raumplanungsbeirates § 42 Abs. 7 bis 13 anzuwenden.
-(9) Im Falle von Widmungsänderungen gemäß Abs. 1 Z 3, 5 und 8 ist für das weitere Verfahren mit Ausnahme der Anhörung des Raumplanungsbeirates § 42 Abs. 7 bis 13 anzuwenden.
-(10) Das Vereinfachte Verfahren nach den Abs. 1 bis 5 ist nicht bei Änderungen des Flächenwidmungsplanes anzuwenden, die dem Verfahren einer Umweltprüfung unterliegen.
+- 7. Widmungen von Verkehrsflächen gemäß § 39, sofern Beeinträchtigungen der Nachbarinnen und Nachbarn nicht zu befürchten sind;
+- 8. Widmungen von Verkehrsflächen gemäß § 39, sofern unzumutbare Beeinträchtigungen der Nachbarinnen und Nachbarn nicht zu befürchten sind.
+(2) Im Zuge des vereinfachten Verfahrens können auch erforderliche Anpassungen infolge der Änderung von Gemeindegrenzen, Anpassungen an die Digitale Katastralmappe (DKM), Eintragungen von Verordnungen gemäß § 45 Abs. 2, §§ 33a und 40a sowie Eintragungen oder Aktualisierungen von Kenntlichmachungen gemäß § 32 erfolgen.
+(3) Der Entwurf des Flächenwidmungsplanes ist vor Beschlussfassung zur allgemeinen Einsicht im Gemeindeamt zwei Wochen öffentlich aufzulegen. Die öffentliche Auflage ist durch ortsübliche Kundmachung und auf der Homepage der Gemeinde bekannt zu geben. Innerhalb der Auflagefrist ist jedermann berechtigt, Erinnerungen einzubringen. Dem Amt der Burgenländischen Landesregierung ist die öffentliche Auflage, unter Anschluss des Entwurfs des Flächenwidmungsplanes samt den erforderlichen Erläuterungen und der Kundmachung unverzüglich mitzuteilen und digital zu übermitteln. Weiters sind auch die angrenzenden Gemeinden von der beabsichtigten Widmungsänderung in Kenntnis zu setzen. Diesen ist innerhalb einer mit zwei Wochen festzusetzenden Frist Gelegenheit zur Stellungnahme zu geben.
+(4) Das vereinfachte Verfahren ist nicht bei Änderungen des Flächenwidmungsplanes anzuwenden, die dem Verfahren einer Umweltprüfung unterliegen.
+(5) Der Flächenwidmungsplan ist vom Gemeinderat zu erlassen. Die während der öffentlichen Auflage vorgebrachten Erinnerungen und Stellungnahmen sind in die Beratungen einzubeziehen.
+(6) Wird der Flächenwidmungsplan nach Ablauf der öffentlichen Auflage auf Grund von Stellungnahmen gemäß Abs. 3 oder Erinnerungen gemäß Abs. 4 und ohne wesentliche Veränderung der Planungs- und Entwicklungsfestlegungen geändert, so ist dieser neuerlich entsprechend Abs. 2 und 4 durch zwei Wochen aufzulegen. Die Verständigung der Nachbargemeinden kann unterbleiben, wenn ihre örtlichen Raumordnungsinteressen durch die Änderungen nicht berührt werden.
+(7) Der vom Gemeinderat erlassene Flächenwidmungsplan und die erforderlichen Erläuterungen samt den vorgebrachten Erinnerungen und der Niederschrift über die Beschlussfassung des Gemeinderates sind sodann in digitaler Form der Landesregierung zur Genehmigung vorzulegen.
+(8) Für das weitere Verfahren sind die Bestimmungen gemäß § 42a mit der Maßgabe anzuwenden, dass von der Befassung des Raumplanungsbeirates abgesehen werden kann und eine Versagung innerhalb von sechs Wochen zu erfolgen hat.
+
+## § 44b
+<!-- {"label":"§ 44b","id":"LBG40027595","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
+
+**§ 44b**
+**Besondere Verfahrensbestimmungen**
+(1) Während eines laufenden Verfahrens zur Änderung des Flächenwidmungsplanes - einschließlich des aufsichtsbehördlichen Genehmigungsverfahrens - können weitere Verfahren zur Änderung des Flächenwidmungsplanes eingeleitet werden, sofern dadurch keine kumulativen Auswirkungen entstehen, die zu einem wesentlichen zusätzlichen Konfliktpotential führen könnten.
+(2) Änderungen gegenüber der Auflage sind bei parallel laufenden Verfahren nur zulässig, sofern sich dadurch keine kumulativen Auswirkungen ergeben, die zu einem wesentlichen zusätzlichen Konfliktpotential führen würden.
+(3) Ergibt die aufsichtsbehördliche Prüfung, dass die beabsichtigte Änderung des Flächenwidmungsplanes den gesetzlichen Voraussetzungen entspricht, jedoch die Datenbasis auf Grund eines bereits abgeschlossenen Verfahrens eine Veränderte ist, so hat die Landesregierung auf Verlangen der Gemeinde die digitale Datenbasis mit den digitalen Daten der Änderung des Flächenwidmungsplanes abzugleichen. Die gesamten digitalen Daten sind anschließend der Gemeinde zur Verfügung zu stellen und das Ergebnis ist zu dokumentieren. Gleichzeitig sind die digitalen Daten elektronisch zu signieren.
+(4) Der Abgleich der digitalen Daten nach Abs. 4 hat auf der Grundlage von Verträgen zwischen dem Land und der jeweiligen Gemeinde zu erfolgen. Die Verträge haben einen angemessenen Ersatz der dem Land dafür entstehenden Kosten vorzusehen. Das Land hat alle Gemeinden gleich zu behandeln.
 
 ## § 45
-<!-- {"label":"§ 45","id":"LBG40025554","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
+<!-- {"label":"§ 45","id":"LBG40027585","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
 
 **§ 45**
 **Wirkung des Flächenwidmungsplanes**
 (1) Der genehmigte Flächenwidmungsplan hat neben der Wirkung auf den Bebauungsplan (Teilbebauungsplan) auch die Folge, dass Baubewilligungen nach dem Bgld. BauG sowie Bewilligungen von sonstigen sich auf das Gemeindegebiet auswirkenden Maßnahmen auf Grund landesgesetzlicher Vorschriften nur zulässig sind, wenn sie der nach § 32 Abs. 2 zu verordnenden Widmung oder der nach § 32 Abs. 3 zu verordnenden Kenntlichmachung nicht widersprechen. Das Fehlen von Kenntlichmachungen gemäß § 32 Abs. 3 steht Bewilligungen nicht entgegen.
 (2) In Aufschließungsgebieten (§ 33 Abs. 2 §§ 33a und 40a) sind Bewilligungen nach Abs. 1 erst zulässig, wenn der Gemeinderat durch Verordnung feststellt, dass die Erschließung durch Straßen und Versorgungsleitungen gesichert ist oder Mängel in der Grundstücksstruktur beseitigt wurden.
-(3) In Vorbehaltsflächen (§ 41) dürfen nur Maßnahmen bewilligt werden, die dem Zweck des Vorbehaltes entsprechen.
+(3) In Vorbehaltsflächen (§ 41) dürfen nur Maßnahmen bewilligt werden, die dem Zweck des Vorbehaltes entsprechen. Stützmauern und dafür notwendige bauliche Elemente sind auf Grünflächen auch zulässig, wenn sie für die widmungsgemäße Nutzung von angrenzenden Widmungsflächen erforderlich sind und deren Notwendigkeit nachgewiesen werden kann.
 (4) Baumaßnahmen in Verkehrsflächen, Grünflächen gemäß § 40 Abs. 3 und sonstigen Grünflächen sind zulässig, wenn sie für die der Flächenwidmung entsprechende Nutzung notwendig sind. Weiters ist in Grünflächen und in Verkehrsflächen die Errichtung von flächenmäßig nicht ins Gewicht fallenden im Zusammenhang mit der Wasser- und Energieversorgung, der Abwasserentsorgung, dem Fernmelde- und Sendewesen oder dem Sicherheitswesen erforderlichen Anlagen sowie von zeitlich befristet errichteten Bauten zulässig. Ebenso sind Maßnahmen zur Erhaltung oder Verbesserung des Naturhaushaltes (zB Biotope) zulässig.
 (5) Die Notwendigkeit im Sinne des Abs. 4 ist dann anzunehmen, wenn nachgewiesen ist, dass
 - 1. die Baumaßnahme in einem sachlichen oder funktionellen Zusammenhang mit der widmungsgemäßen Nutzung steht,
@@ -946,38 +991,47 @@ Vorbehaltsflächen ausgewiesen werden.
 (3) Bei der Festsetzung der Baulinien ist darauf zu achten, dass bei Straßenkreuzungen und Straßeneinmündungen die Sichtverhältnisse für Verkehrsteilnehmer durch Bauwerke möglichst wenig beeinträchtigt werden.
 
 ## § 48
-<!-- {"label":"§ 48","id":"LBG40025557","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
+<!-- {"label":"§ 48","id":"LBG40027586","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
 
 **§ 48**
 **Verfahren**
-(1) Die Bürgermeisterin oder der Bürgermeister hat die Absicht der Aufstellung eines Bebauungsplanes (Teilbebauungsplanes) in der Gemeinde ortsüblich kundzumachen und gleichzeitig die Aufforderung ergehen zu lassen, geplante Bauvorhaben binnen Monatsfrist bekannt zu geben, damit diese nach Möglichkeit bei der Planerstellung berücksichtigt werden können. Sofern die Gemeinde über eine solche verfügt, ist die Absicht der Aufstellung eines Bebauungsplanes (Teilbebauungsplanes) auch auf der Homepage der Gemeinde bekannt zu geben. Gleichzeitig ist das Amt der Burgenländischen Landesregierung von der beabsichtigten Aufstellung eines Bebauungsplanes (Teilbebauungsplanes) in Kenntnis zu setzen.
-(2) Der Entwurf des Bebauungsplanes (Teilbebauungsplanes) ist vor Beschlussfassung durch sechs Wochen im Gemeindeamt (Magistrat) zur allgemeinen Einsicht aufzulegen. Die Auflage ist durch ortsübliche Kundmachung bekannt zu geben und dem Amt der Burgenländischen Landesregierung unter Anschluss einer Plandarstellung samt den erforderlichen Erläuterungen unverzüglich mitzuteilen.
+(1) Die Bürgermeisterin oder der Bürgermeister hat die Absicht der Aufstellung eines Bebauungsplanes (Teilbebauungsplanes) in der Gemeinde ortsüblich kundzumachen und gleichzeitig die Aufforderung ergehen zu lassen, geplante Grundteilungen und Bauvorhaben binnen Monatsfrist bekannt zu geben, damit diese nach Möglichkeit bei der Planerstellung berücksichtigt werden können. Sofern die Gemeinde über eine solche verfügt, ist die Absicht der Aufstellung eines Bebauungsplanes (Teilbebauungsplanes) auch auf der Homepage der Gemeinde bekannt zu geben. Gleichzeitig ist das Amt der Burgenländischen Landesregierung von der beabsichtigten Aufstellung eines Bebauungsplanes (Teilbebauungsplanes) in digitaler Form in Kenntnis zu setzen.
+(2) Der Entwurf des Bebauungsplanes (Teilbebauungsplanes) ist vor Beschlussfassung durch vier Wochen im Gemeindeamt (Magistrat) zur allgemeinen Einsicht aufzulegen. Die Auflage ist durch ortsübliche Kundmachung bekannt zu geben und dem Amt der Burgenländischen Landesregierung unter Anschluss einer Plandarstellung samt den erforderlichen Erläuterungen unverzüglich mitzuteilen und auf digitalem Wege zu übermitteln.
 (3) Jedermann ist berechtigt, innerhalb der Auflagefrist begründete schriftliche Erinnerungen vorzubringen. Auf die Bestimmungen dieses Absatzes ist in der Kundmachung (Abs. 2) ausdrücklich hinzuweisen.
-(4) Der Bebauungsplan (Teilbebauungsplan) ist vom Gemeinderat zu beschließen, wobei die rechtzeitig vorgebrachten Erinnerungen in die Beratungen einzubeziehen sind.
-(5) Der vom Gemeinderat beschlossene Bebauungsplan (Teilbebauungsplan) ist sodann in dreifacher Ausfertigung samt den vorgebrachten Erinnerungen und der Niederschrift über die Beschlussfassung des Gemeinderates der Landesregierung zur Genehmigung vorzulegen. Den analog zu übermittelnden Unterlagen sind der beschlossene Bebauungsplan (Teilbebauungsplan) samt Erläuterungsbericht in digitaler Form anzuschließen.
-(6) Die Genehmigung ist zu versagen, wenn der Bebauungsplan (Teilbebauungsplan)
-- 1. dem Örtlichen Entwicklungskonzept, dem Flächenwidmungsplan oder einem Entwicklungsprogramm widerspricht oder sonst rechtswidrig ist,
-- 2. überörtliche Interessen, insbesondere solche des Umweltschutzes und des Schutzes des Landschafts- oder Ortsbildes, verletzt,
+(4) Der Bebauungsplan (Teilbebauungsplan) ist vom Gemeinderat zu beschließen, wobei der Gemeinderatsbeschluss frühestens nach Ablauf von zwei Wochen, gerechnet ab dem ersten Tag nach Ablauf der Kundmachungsfrist, gefasst werden darf und die rechtzeitig vorgebrachten Erinnerungen in die Beratungen einzubeziehen sind.
+(5) Der Bebauungsplan (Teilbebauungsplan) kann nach Ablauf der öffentlichen Auflage auf Grund von Stellungnahmen von Sachverständigen geändert werden, sofern dadurch keine wesentlichen Beeinträchtigungen des örtlichen Planungs- und Entwicklungsinteresses der Gemeinde erfolgt.
+(6) Der vom Gemeinderat beschlossene Bebauungsplan (Teilbebauungsplan) samt den vorgebrachten Erinnerungen und der Niederschrift über die Beschlussfassung des Gemeinderates ist der Landesregierung in digitaler Form zur Genehmigung vorzulegen.
+
+## § 48a
+<!-- {"label":"§ 48a","id":"LBG40027596","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
+
+**§ 48a**
+**Aufsichtsbehördliches Genehmigungsverfahren**
+(1) Die Aufsichtsbehörde hat die Gemeinde unverzüglich, spätestens innerhalb von zwei Wochen, nach Vorlage zur Genehmigung zu informieren, wenn die Unterlagen nicht ausreichend oder nicht vollständig sind. Es ist gegebenenfalls mitzuteilen, welche Unterlagen nachzureichen sind.
+(2) Wenn die Erstellung des Bebauungsplanes (Teilbebauungsplanes) nicht innerhalb von zwölf Wochen nach vollständiger Vorlage der Unterlagen von der Landesregierung mit Bescheid versagt wird, gilt die Genehmigung der Landesregierung mit Ablauf dieser Frist als erteilt.
+(3) Die Genehmigung ist mit Bescheid zu versagen, wenn der Bebauungsplan (Teilbebauungsplan)
+- 1. den Bestimmungen dieses Gesetzes, dem Örtlichen Entwicklungskonzept, dem Flächenwidmungsplan oder einem Entwicklungsprogramm widerspricht oder sonst rechtswidrig ist oder
+- 2. überörtliche Interessen, insbesondere solche des Umweltschutzes und des Schutzes des Landschafts- oder Ortsbildes, verletzt oder
 - 3. eine im überörtlichen Interesse liegende Entwicklung der Gemeinde oder ihrer Nachbargemeinde verhindert oder beeinträchtigt.
-(7) Im Falle der beabsichtigten Versagung der Genehmigung ist der Gemeinde dieser Umstand mitzuteilen und ihr Gelegenheit zur Stellungnahme innerhalb einer mit mindestens acht Wochen festzusetzenden Frist zu geben.
-(8) Die Genehmigung des Bebauungsplanes (Teilbebauungsplanes) erfolgt mit Bescheid der Landesregierung. Die erfolgte Genehmigung ist im Landesamtsblatt für das Burgenland kundzumachen.
-(9) Innerhalb von zwei Wochen nach Einlangen des genehmigten Bebauungsplanes (Teilbebauungsplanes) hat die Bürgermeisterin oder der Bürgermeister diesen nach den Bestimmungen des § 82 der Bgld. GemO 2003 bzw. des § 80 des EisStR 2003 bzw. des § 79 des Ruster StR 2003 kundzumachen. Der Bebauungsplan (Teilbebauungsplan) tritt mit dem ersten Tag der Kundmachung in Kraft.
-(10) Der rechtswirksame Bebauungsplan (Teilbebauungsplan) ist im Gemeindeamt (Magistrat) zur allgemeinen Einsicht während der Amtsstunden zugänglich zu halten.
-(11) Je eine Ausfertigung des genehmigten Bebauungsplanes (Teilbebauungsplanes) ist beim Amt der Burgenländischen Landesregierung und bei der Bezirksverwaltungsbehörde aufzubewahren.
+(4) Die Aufsichtsbehörde hat bei der Versagung gemäß Abs. 3 nur die innerhalb der in § 48 Abs. 2 angeführten Frist eingelangten Stellungnahmen und Gutachten sowie die Informationen und Unterlagen, welche dem Gemeinderat als Entscheidungsgrundlage im Zeitpunkt der Beschlussfassung vorgelegen sind, zu berücksichtigen.
+(5) Sofern andere als in Abs. 4 angeführte Stellungnahmen oder Gutachten vorliegen, sind diese bei der Versagung gemäß Abs. 3 dennoch zu berücksichtigen, wenn ihnen eine Gefährdung von Leib, Leben und Gesundheit zu entnehmen ist.
+(6) Die erfolgte Genehmigung ist im Landesamtsblatt für das Burgenland kundzumachen.
+(7) Innerhalb von zwei Wochen nach erteilter Genehmigung hat die Bürgermeisterin oder der Bürgermeister den Bebauungsplan (Teilbebauungsplan) nach den Bestimmungen des § 82 der Bgld. GemO 2003, des § 80 des EisStR 2003 oder des § 79 des Ruster StR 2003 kundzumachen. Der Bebauungsplan (Teilbebauungsplan) tritt mit dem ersten Tag der Kundmachung in Kraft.
+(8) Der rechtswirksame Bebauungsplan (Teilbebauungsplan) ist im Gemeindeamt (Magistrat) zur allgemeinen Einsicht während der Amtsstunden zugänglich zu halten.
 
 ## § 49
-<!-- {"label":"§ 49","id":"LBG40021158","since":"2019-08-01"} -->
+<!-- {"label":"§ 49","id":"LBG40027587","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
 
 **§ 49**
 **Änderung und Aufhebung des Bebauungsplanes (Teilbebauungsplanes)**
 (1) Der Bebauungsplan (Teilbebauungsplan) ist abzuändern, wenn dies infolge der Abänderung des Flächenwidmungsplanes notwendig wird.
 (2) Der Bebauungsplan (Teilbebauungsplan) darf im Übrigen nur abgeändert werden, wenn sich die Planungsgrundlagen infolge Auftretens neuer Tatsachen oder Planungsabsichten in der Gemeinde wesentlich geändert haben.
 (3) Bei der Änderung des Bebauungsplanes (Teilbebauungsplanes) ist auf die bestehende widmungsgemäße Nutzung der Grundflächen tunlichst Rücksicht zu nehmen.
-(4) Das Amt der Burgenländischen Landesregierung ist von der beabsichtigten Änderung des Bebauungsplanes (Teilbebauungsplanes) unverzüglich, jedenfalls aber vor der Auflage unter Bekanntgabe der Änderungsgründe, in Kenntnis zu setzen. Im Übrigen sind für das Verfahren die Bestimmungen des § 48 Abs. 2 bis 11 anzuwenden. Bei notwendigen geringfügigen Plankorrekturen kann die Auflage gegen Nachweis der Verständigung der von der Änderung Betroffenen und Einräumung der Möglichkeit zur Stellungnahme entfallen.
-(5) Der Gemeinderat kann den Bebauungsplan (Teilbebauungsplan) in begründeten Fällen (zB Widerspruch zum Baurecht, nicht mehr zeitgemäß, nicht bedarfsgerecht) mit Verordnung aufheben. Eine solche Verordnung ist der Landesregierung unverzüglich mitzuteilen.
+(4) Das Amt der Burgenländischen Landesregierung ist von der beabsichtigten Änderung des Bebauungsplanes (Teilbebauungsplanes) unverzüglich, jedenfalls aber vor der Auflage unter Bekanntgabe der Änderungsgründe, in Kenntnis zu setzen. Im Übrigen sind für das Verfahren die Bestimmungen der § 48 Abs. 2 bis 6 und § 48a anzuwenden.
+(5) Der Gemeinderat kann den Bebauungsplan (Teilbebauungsplan) in begründeten Fällen (zB Widerspruch zum Baurecht, nicht mehr zeitgemäß, nicht bedarfsgerecht) mit Verordnung aufheben. Eine solche Verordnung ist der Landesregierung unverzüglich mitzuteilen. Eine ersatzlose Aufhebung ist im Hinblick auf die Bestimmung des § 46 in Verbindung mit § 50 Abs. 1 nicht zulässig.
 
 ## § 50
-<!-- {"label":"§ 50","id":"LBG40026220","since":"2024-03-01","amended_by":"LGBl. Nr. 11/2024"} -->
+<!-- {"label":"§ 50","id":"LBG40027588","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
 
 **§ 50**
 **Bebauungsrichtlinien**
@@ -987,10 +1041,10 @@ Vorbehaltsflächen ausgewiesen werden.
 - 1. die Bebauungsweisen, das heißt die Anordnung der Gebäude zu den Grenzen des Bauplatzes,
 - 2. die Baulinien, das sind die für jeden Bauplatz festzulegenden Grenzlinien, innerhalb derer Gebäude errichtet werden dürfen,
 - 3. die maximalen Gebäudehöhen (Geschoßanzahl),
-- 4. allgemeine Bestimmungen über die äußere Gestaltung der Gebäude und
+- 4. allgemeine Bestimmungen über die äußere Gestaltung der Gebäude und im Hinblick auf Bebauungsrichtlinien für Grünflächen gemäß § 40 Abs. 2 und 3 ist hierbei die maximale verbaute Fläche festzulegen,
 - 5. die bauliche Ausnutzung der Bauplätze.
 (3a) Das Amt der Landesregierung ist von der beabsichtigten Erstellung einer Bebauungsrichtlinie unverzüglich in Kenntnis zu setzen.
-(4) Die vom Gemeinderat erlassenen Bebauungsrichtlinien sind der Landesregierung zur Genehmigung vorzulegen. Es sind die Bestimmungen des § 48 Abs. 6 bis 11 anzuwenden.
+(4) Die vom Gemeinderat erlassenen Bebauungsrichtlinien sind der Landesregierung zur Genehmigung vorzulegen. Es sind die Bestimmungen der § 48 Abs. 4 und 6 sowie § 48a anzuwenden.
 (5) Für die Änderung und Aufhebung von Bebauungsrichtlinien ist § 49 anzuwenden. Bei der Erstellung, Änderung und Aufhebung der Bebauungsrichtlinien ist eine öffentliche Auflage nicht erforderlich.
 
 ## § 51
@@ -1002,13 +1056,13 @@ Vorbehaltsflächen ausgewiesen werden.
 (2) Bescheide, die gegen Abs. 1 oder gegen § 35 verstoßen, leiden an einem mit Nichtigkeit bedrohten Fehler. Eine Nichtigerklärung ist nur innerhalb von zwei Jahren nach Rechtskraft der Baubewilligung möglich.
 
 ## § 52
-<!-- {"label":"§ 52","id":"LBG40025559","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
+<!-- {"label":"§ 52","id":"LBG40027589","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
 
 **§ 52**
 **Befristete Bausperre**
 (1) Wurde die Absicht der Aufstellung eines Flächenwidmungsplanes, eines Bebauungsplanes (Teilbebauungsplanes) oder einer Bebauungsrichtlinie ortsüblich kundgemacht oder die beabsichtigte Änderung eines Flächenwidmungsplanes, eines Bebauungsplanes (Teilbebauungsplanes) oder einer Bebauungsrichtlinie dem Amt der Burgenländischen Landesregierung zur Kenntnis gebracht, so hat der Gemeinderat, wenn dies zur Sicherung der späteren Durchführung des aufzustellenden Planes notwendig ist, für das Gemeindegebiet oder für Teile desselben durch Verordnung eine Bausperre zu erlassen. Diese Verordnung ist von der Bürgermeisterin oder vom Bürgermeister nach den Bestimmungen des § 82 der Bgld. GemO 2003 bzw. des § 80 des EisStR 2003 bzw. des § 79 des Ruster StR 2003 kundzumachen und tritt nach Ablauf des Tages ihrer Kundmachung in Kraft.
 (2) Die Bausperre verliert mit dem Inkrafttreten des Planes, spätestens aber zwei Jahre nach ihrer Erlassung die Wirksamkeit. Sie kann vor ihrem Ablauf zur Sicherung der Planungsvorhaben noch einmal um ein Jahr verlängert werden. Sie ist früher außer Kraft zu setzen, wenn die Voraussetzungen für ihre Erlassung weggefallen sind.
-(3) Während der Bausperre dürfen in dem betreffenden Gebiet Baubewilligungen grundsätzlich nicht erteilt werden. Ausnahmen von diesem Verbot sind nur zulässig, wenn der Gemeinderat nach Anhörung wenigstens einer oder eines Sachverständigen feststellt, dass das Bauvorhaben die beabsichtigte Gesamtgestaltung innerhalb der Gemeinde nicht beeinträchtigt und einem allenfalls bestehenden Flächenwidmungsplan nicht widerspricht.
+(3) Während der Bausperre dürfen in dem betreffenden Gebiet Baubewilligungen grundsätzlich nicht erteilt werden. Ausnahmen von diesem Verbot sind nur zulässig, wenn der Gemeinderat nach Anhörung wenigstens einer oder eines Sachverständigen feststellt, dass die beantragte Grundteilung oder das Bauvorhaben die beabsichtigte Gesamtgestaltung innerhalb der Gemeinde nicht beeinträchtigt und einem allenfalls bestehenden Flächenwidmungsplan nicht widerspricht.
 
 ## § 53
 <!-- {"label":"§ 53","id":"LBG40021162","since":"2019-08-01"} -->
@@ -1057,7 +1111,7 @@ Vorbehaltsflächen ausgewiesen werden.
 (2) Soweit Maßnahmen, die in die Zuständigkeit der Bezirksverwaltungsbehörden fallen, sich auf Sprengel mehrerer Bezirksverwaltungsbehörden beziehen, geht die Zuständigkeit auf die Landesregierung über.
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40027524","since":"2024-12-20","amended_by":"LGBl. Nr. 107/2024"} -->
+<!-- {"label":"§ 56","id":"LBG40027590","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
 
 **§ 56**
 **Übergangsbestimmungen**
@@ -1077,6 +1131,7 @@ Vorbehaltsflächen ausgewiesen werden.
 (13a) Eine rückwirkende marktpreisabhängige Erhöhung der Abgaben gemäß § 22e Abs. 6 in der Fassung der Novelle LGBl. Nr. 107/2024 ist zulässig, soweit diese angemessen ist.
 (14) Für Verfahren über Einkaufszentren im Sinne des § 37 Abs. 2 des Burgenländischen Raumplanungsgesetzes 2019 - Bgld. RPG 2019, die bis 30. Juni 2023 anhängig gemacht werden und für die bereits erhebliche Investitionen für die Errichtung der Infrastruktur getätigt wurden, sind die Bestimmungen des § 37 Burgenländischen Raumplanungsgesetz 2019, in der Fassung des Gesetzes LGBl. Nr. 90/2022, anzuwenden.
 (15) Für Verfahren zur Erlassung oder Änderung von Bebauungsplänen (Teilbebauungsplänen) die vor Inkrafttreten der Novelle LGBl. Nr. 34/2023 anhängig gemacht wurden, sind die Bestimmungen des § 47 Burgenländisches Raumplanungsgesetz 2019, in der Fassung des Gesetzes LGBl. Nr. 90/2022, anzuwenden.
+(16) Für zum Zeitpunkt des Inkrafttretens der Novelle des Bgld. RPG 2019, LGBl. Nr. 108/2024, anhängige Verfahren zur Erlassung oder Änderung von Örtlichen Entwicklungskonzepten, Flächenwidmungsplänen, Bebauungsplänen, Teilbebauungsplänen oder Bebauungsrichtlinien sind die Bestimmungen dieses Gesetzes anzuwenden. Die Fristen der § 42a Abs. 2, § 44 Abs. 8, § 44a Abs. 8 und § 48a Abs. 2 beginnen mit dem Zeitpunkt des Inkrafttretens der Novelle des Bgld. RPG 2019, LGBl. Nr. 108/2024, zu laufen.
 
 ## § 57
 <!-- {"label":"§ 57","id":"LBG40027591","since":"2024-12-20","amended_by":"LGBl. Nr. 108/2024"} -->
@@ -1097,7 +1152,7 @@ Durch das vorliegende Gesetz werden folgende Richtlinien der Europäischen Gemei
 Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission und der Bestimmungen der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36 des Europäischen Parlaments und des Rates notifiziert (Notifikationsnummer 2019/116/A).
 
 ## § 59
-<!-- {"label":"§ 59","id":"LBG40027525","since":"2024-12-20","amended_by":"LGBl. Nr. 107/2024"} -->
+<!-- {"label":"§ 59","id":"LBG40027592","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
 
 **§ 59**
 **Inkrafttreten, Außerkrafttreten**
@@ -1115,4 +1170,11 @@ Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/E
 - 1. § 24a Abs. 2 Z 9 mit 1. Jänner 2022,
 - 2. § 24a Abs. 7 mit dem der Kundmachung folgenden Tag.
 (12) Das Inhaltsverzeichnis, §§ 22a, 32 Abs. 5, § 33 Abs. 3 Z 4, § 50 Abs. 3 Z 2 und § 56 Abs. 15 in der Fassung des Gesetzes LGBl. Nr. 11/2024 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 32 Abs. 6.
+(13) In der Fassung des Gesetzes LGBl. Nr. 108/2024 treten
+- 1. in Kraft:
+  - a) § 1 Abs. 2, § 28 Abs. 4, § 32 Abs. 5a und § 57 mit dem der Kundmachung folgenden Tag;
+  - b) das Inhaltsverzeichnis, § 12 Abs. 2, § 24 Abs. 3, 4 und 7, § 26 Abs. 2, § 28 Abs. 3, § 29 Abs. 1 bis 3 und 5 bis 7, § 31 Abs. 4, § 32 Abs. 6, § 33 Abs. 3, 4 und 5, § 37 Abs. 6a (§ 22b Abs. 6a neu), §§ 42, 42a, 43 Abs. 2 und 4, §§ 44, 44a, 44b, 45 Abs. 3, §§ 48, 48a, 49 Abs. 4 und 5, § 50 Abs. 3 und 4, § 52 Abs. 3 und § 56 Abs. 16 mit 7. Jänner 2025;
+- 2. außer Kraft:
+  - a) § 33 Abs. 7 mit dem der Kundmachung folgenden Tag und
+  - b) § 44 mit 1. Jänner 2028.
 (14) Das Inhaltsverzeichnis, §§ 22b bis 22f, § 24c, § 55 Abs. 1 und § 56 Abs. 13a in der Fassung des Gesetzes LGBl. Nr. 107/2024 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen die §§ 37, 38 und 53a bis 53c.
