@@ -21,10 +21,10 @@ language_status: "official"
 § 1. Diese Verordnung dient der Umsetzung der Richtlinie 2013/36/EU in das österreichische Recht. Sie regelt die Mindestanforderungen zum Zwecke der ordnungsgemäßen Erfassung, Steuerung, Überwachung und Begrenzung der Risikoarten gemäß § 39 Abs. 2b BWG.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40238228","since":"2021-10-15","amended_by":"BGBl. II Nr. 431/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40266324","since":"2025-01-17","amended_by":"BGBl. II Nr. 316/2024"} -->
 
 **Anwendungsbereich**
-§ 2. (1) Diese Verordnung ist insoweit auf Kreditinstitute gemäß § 1 Abs. 1 BWG anzuwenden, als diese nicht gemäß § 3 BWG oder § 30a Abs. 6 BWG in Verbindung mit Art. 10 der Verordnung (EU) Nr. 575/2013 oder gemäß § 10 Abs. 6 InvFG 2011 von der Einhaltung des § 39 Abs. 4 BWG auf Einzelbasis befreit wurden.
+§ 2. (1) Diese Verordnung ist insoweit auf Kreditinstitute gemäß § 1 Abs. 1 BWG anzuwenden, als diese nicht gemäß § 3 BWG oder § 30a Abs. 6 BWG in Verbindung mit Art. 10 der Verordnung (EU) Nr. 575/2013 oder gemäß § 10 Abs. 6 InvFG 2011 von der Einhaltung des § 39 Abs. 4 BWG auf Einzelbasis befreit wurden oder diese nicht das betriebliche Vorsorgekassengeschäft gemäß § 1 Abs. 1 Z 21 BWG betreiben.
 (2) Kreditinstitutsgruppen gemäß § 30 BWG, institutsbezogene Sicherungssysteme gemäß Art. 113 Abs. 7 der Verordnung (EU) Nr. 575/2013 sowie die Zentralorganisation eines Kreditinstitute-Verbundes gemäß § 30a BWG haben die Anforderungen dieser Verordnung auf konsolidierter Basis zu erfüllen.
 (3) § 12 (Liquiditätsrisiko) gilt ebenso für das Zentralinstitut eines Liquiditätsverbundes gemäß § 27a BWG. Zentralinstitute haben dabei sämtliche Risiken, die sich aus dem System des gemeinsamen Liquiditätsausgleichs ergeben können, in das Liquiditätsrisikomanagement einzubeziehen.
 (Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 431/2021)
@@ -117,11 +117,11 @@ language_status: "official"
 (5) Kreditinstitute, die das Verfahren nach Art. 345 der Verordnung (EU) Nr. 575/2013 nutzen, haben sicherzustellen, dass sie über ausreichend internes Kapital zur Deckung des Verlustrisikos verfügen, das zwischen dem Zeitpunkt, zu dem die Verpflichtung eingegangen wird, und dem nächsten Arbeitstag besteht.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40238230","since":"2021-10-15","amended_by":"BGBl. II Nr. 431/2021"} -->
+<!-- {"label":"§ 11","id":"NOR40266325","since":"2025-01-17","amended_by":"BGBl. II Nr. 316/2024"} -->
 
 **Operationelles Risiko**
 § 11. (1) Kreditinstitute haben zur Beurteilung und Steuerung ihrer operationellen Risiken, einschließlich des Modellrisikos und des mit einer Auslagerung verbundenen Risikos, und zur Absicherung gegen selten eintretende Ereignisse mit gravierenden Folgen auf geeignete Grundsätze und Verfahren zurückzugreifen. Bedeutende Schadensfälle sind hinsichtlich ihrer Ursachen zu analysieren und die Ergebnisse zu dokumentieren.
-(2) Kreditinstitute haben über Notfall- und Betriebskontinuitätspläne zu verfügen, die bei einer schwerwiegenden Betriebsunterbrechung die Fortführung der Geschäftstätigkeit und die Begrenzung von Verlusten sicherstellen.
+(2) Kreditinstitute haben über angemessene Notfall- und Geschäftsfortführungsleitlinien und -pläne zu verfügen, einschließlich IKT-Geschäftsfortführungsleitlinien und -plänen sowie IKT-Reaktions- und Wiederherstellungsplänen gemäß Art. 11 der Verordnung (EU) 2022/2554 in Bezug auf die von ihnen genutzte Technologie zur Übermittlung von Informationen, und dafür zu sorgen, dass diese Pläne und Leitlinien gemäß Art. 11 der Verordnung (EU) 2022/2554 eingerichtet, verwaltet und getestet werden, damit Institute bei einer schwerwiegenden Betriebsunterbrechung geschäftlich tätig bleiben und Verluste in Folge einer solchen Unterbrechung begrenzen können.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40164850","since":"2014-10-01","amended_by":"BGBl. II Nr. 235/2014"} -->
@@ -149,14 +149,15 @@ language_status: "official"
 (3) Kreditinstitute haben das Risiko einer übermäßigen Verschuldung präventiv zu überwachen und zu diesem Zweck der potenziellen Erhöhung dieses Risikos, zu der es durch erwartete oder realisierte Verluste und der dadurch bedingten Verringerung der Eigenmittel je nach geltenden Rechnungslegungsvorschriften kommen kann, gebührend Rechnung zu tragen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40238231","since":"2021-10-15","amended_by":"BGBl. II Nr. 431/2021"} -->
+<!-- {"label":"§ 14","id":"NOR40266326","since":"2025-01-17","amended_by":"BGBl. II Nr. 316/2024"} -->
 
 **Verweise**
 § 14. Verweise in dieser Verordnung auf folgende Bundesgesetze oder Rechtsakte der Europäischen Union beziehen sich, sofern nichts anderes angeordnet ist, jeweils auf die folgenden Fassungen:
-- 1. Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.06.2013 S. 338, in der Fassung der Richtlinie (EU) 2021/338, ABl. Nr. L 68 vom 26.02.2021 S. 14;
-- 2. Bankwesengesetz – BWG, BGBl. Nr. 532/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021;
-- 3. Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Verordnung (EU) 2021/558, ABl. Nr. L 116 vom 06.04.2021 S. 25;
-- 4. Investmentfondsgesetz 2011 – InvFG 2011, BGBl. I Nr. 77/2011, in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019.
+- 1. Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.06.2013 S. 338, in der Fassung der Richtlinie (EU) 2024/1619, ABl. Nr. L 2024/1619 vom 19.06.2024
+- 2. Bankwesengesetz – BWG, BGBl. Nr. 532/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024;
+- 3. Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Verordnung (EU) 2024/1623, ABl. Nr. L 2024/1623 vom 19.06.2024;
+- 4. Investmentfondsgesetz 2011 – InvFG 2011, BGBl. I Nr. 77/2011, in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2024;
+- 5. Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011, ABl. Nr. L 333 vom 27.12.2022 S. 1, in der Stammfassung.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40266327","since":"2024-11-21","amended_by":"BGBl. II Nr. 316/2024"} -->
