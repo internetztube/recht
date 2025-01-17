@@ -171,10 +171,10 @@ Anm. 1: Art. 2 Z 4 der Novelle BGBl. I Nr. 98/2021 lautet: „In § 5 Abs. 2, 3 
 (3) Das Börseunternehmen hat entsprechend der Raschheit und Sicherheit und unter Bedachtnahme auf die internationale Entwicklung Regeln für die Abwicklung der Börsegeschäfte in Form der Allgemeinen Geschäftsbedingungen (§ 23) aufzustellen und Abwicklungsstellen einzurichten; bei allgemeinen Warenbörsen ist die Einrichtung von Abwicklungsstellen nicht verpflichtend. Das Börseunternehmen kann jedoch auch andere juristische Personen des Privatrechts zur Einrichtung von Abwicklungsstellen durch Vertrag verpflichten, wenn diese Gewähr für eine ordnungsmäßige Abwicklung der Börsegeschäfte bieten. Soweit Abwicklungsstellen für den börslichen Handel verpflichtet werden, sind diese berechtigt, in die in diesem Handel abgeschlossenen Börsegeschäfte einzutreten und die durch diesen Eintritt entstehenden Verpflichtungen, einschließlich der Lieferung und Abnahme von Wertpapieren, zu erfüllen; das Bankwesengesetz ist auf solche Abwicklungsstellen nicht anzuwenden, jedoch dürfen solche Abwicklungsstellen darüber hinaus keine Bankgeschäfte betreiben und nicht selbst am Börsehandel teilnehmen. Dasselbe gilt, soweit Abwicklungsstellen für den Handel eines von einem Börseunternehmen betriebenen MTF oder OTF verpflichtet werden, sowie für das Börseunternehmen, wenn es selbst eine Abwicklungsstelle einrichtet und als Abwicklungsstelle tätig ist. Die Abwicklungsstellen haben den Aufsichtsbehörden, dem Börseunternehmen und dem Börsekommissär alle für die Wahrnehmung ihrer Aufgaben erforderlichen Auskünfte über die Abwicklung und Erfüllung von Börsegeschäften zu erteilen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40195532","since":"2018-01-03"} -->
+<!-- {"label":"§ 10","id":"NOR40263596","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Belastbarkeit der Systeme und Notfallsicherungen**
-§ 10. (1) Das Börseunternehmen hat über wirksame Systeme, Verfahren und Vorkehrungen zu verfügen, um sicherzustellen, dass seine Handelssysteme belastbar sind und über ausreichende Kapazitäten für Spitzenvolumina an Aufträgen und Mitteilungen verfügen, sodass auch unter extremen Stressbedingungen auf den Märkten ein ordnungsgemäßer Handel gewährleistet ist. Die Systeme des Börseunternehmens müssen vollständig geprüft sein und wirksamen Notfallvorkehrungen unterliegen, um im Fall von Störungen in den Handelssystemen die Kontinuität des Geschäftsbetriebs zu gewährleisten.
+§ 10. (1) Das Börseunternehmen hat seine operationale Resilienz entsprechend den in Kapitel II der Verordnung (EU) 2022/2554 festgelegten Anforderungen herzustellen und zu erhalten, um sicherzustellen, dass seine Handelssysteme belastbar sind und über ausreichende Kapazitäten für Spitzenvolumina an Aufträgen und Mitteilungen verfügen, in der Lage sind, unter extremen Stressbedingungen auf den Märkten einen ordnungsgemäßen Handel zu gewährleisten, vollständig geprüft sind, um zu gewährleisten, dass diese Bedingungen erfüllt sind, und wirksamen Vorkehrungen zur Fortführung der Geschäftstätigkeiten unterliegen, die IKT-Geschäftsfortführungsleitlinie und -pläne sowie IKT- Reaktions- und Wiederherstellungspläne gemäß Artikel 11 der Verordnung (EU) 2022/2554 einschließen, um im Fall von Störungen in seinen Handelssystemen die Kontinuität seines Geschäftsbetriebs zu gewährleisten.
 (2) Das Börseunternehmen hat
 - 1. schriftliche Vereinbarungen mit allen Börsemitgliedern gemäß § 1 Z 19, die eine Market-Making-Strategie an dem vom Börseunternehmen betriebenen geregelten Markt verfolgen, abzuschließen und
 - 2. über Systeme zu verfügen, durch die sichergestellt wird, dass an den Vereinbarungen gemäß Z 1 eine ausreichende Zahl an Börsemitgliedern teilnimmt, die feste Kurse zu wettbewerbsfähigen Preisen abgeben, wodurch dem Markt regelmäßig und vorhersehbar Liquidität zugeführt wird, wenn eine solche Anforderung der Art und dem Umfang der Handelstätigkeit an diesem geregelten Markt angemessen ist.
@@ -189,10 +189,10 @@ Anm. 1: Art. 2 Z 4 der Novelle BGBl. I Nr. 98/2021 lautet: „In § 5 Abs. 2, 3 
 (9) Das Börseunternehmen hat der FMA auf Anfrage Daten in Bezug auf das Auftragsbuch zur Verfügung zu stellen und der FMA Zugang zum Auftragsbuch zu geben, so dass diese in der Lage ist, die Geschäfte zu überwachen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40195533","since":"2018-01-03"} -->
+<!-- {"label":"§ 11","id":"NOR40263597","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Algorithmischer Handel**
-§ 11. (1) Das Börseunternehmen hat über wirksame Systeme, Verfahren und Vorkehrungen zu verfügen, einschließlich der Anforderung, dass die Börsemitglieder und Börsebesucher angemessene Tests von Algorithmen durchführen und ein Umfeld schaffen, um solche Tests zu vereinfachen. Das Börseunternehmen hat sicherzustellen, dass algorithmische Handelssysteme keine marktstörenden Handelsbedingungen auf dem Markt schaffen, oder zu solchen beitragen und etwaige marktstörende Handelsbedingungen, die sich aus algorithmischen Handelssystemen ergeben, kontrollieren. Diese Systeme müssen insbesondere folgende Aufgaben erfüllen:
+§ 11. (1) Das Börseunternehmen hat über wirksame Systeme, Verfahren und Vorkehrungen zu verfügen, einschließlich der Anforderung, dass die Börsemitglieder und Börsebesucher gemäß den in den Kapiteln II und IV der Verordnung (EU) 2022/2554 festgelegten Anforderungen angemessene Tests von Algorithmen durchführen und ein Umfeld schaffen, um solche Tests zu vereinfachen. Das Börseunternehmen hat sicherzustellen, dass algorithmische Handelssysteme keine marktstörenden Handelsbedingungen auf dem Markt schaffen oder zu solchen beitragen, und etwaige marktstörende Handelsbedingungen, die sich aus algorithmischen Handelssystemen ergeben, zu kontrollieren. Diese Systeme müssen insbesondere folgende Aufgaben erfüllen:
 - 1. Sie begrenzen das Verhältnis nicht ausgeführter Handelsaufträge zu Geschäften, die von einem Börsemitglied oder Börsebesucher in das System eingegeben werden, mit dem Ziel das Auftragsaufkommen zu verlangsamen, wenn das Risiko besteht, dass die Systemkapazität erreicht wird.
 - 2. Sie dienen der Begrenzung und Durchsetzung der kleinstmöglichen Tick-Größe, die auf dem Markt ausgeführt werden kann.
 (2) Das Börseunternehmen hat mittels Kennzeichnung durch die Börsemitglieder oder Börsebesucher, die durch algorithmischen Handel erzeugten Aufträge, die verschiedenen für die Auftragserstellung verwendeten Algorithmen sowie die Personen, die diese Aufträge initiiert haben, kenntlich zu machen. Das Börseunternehmen hat der FMA diese Informationen auf Anfrage zugänglich zu machen.
@@ -307,15 +307,15 @@ mindestens einmal täglich eine vollständige Aufschlüsselung ihrer Positionen 
 (6) Die FMA kann durch Verordnung die ihr gegenüber bestehendenen Meldepflichten gemäß Abs. 1 und 2 für Positionen in bestimmten Warenderivaten, Emissionszertifikaten oder Derivaten davon aussetzen, wenn aufgrund des Emissionsvolumens ausgeschlossen ist, dass das Positionslimit überschritten wird.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40234463","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 21","id":"NOR40263598","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **2. Unterabschnitt**
 **Organisatorische Anforderungen**
 **Organisatorische Anforderungen für die Leitung und Verwaltung geregelter Märkte**
 § 21. (1) Das Börseunternehmen hat
 - 1. Vorkehrungen zu treffen, um nachteilige Auswirkungen von Interessenskonflikten zwischen dem Börseunternehmen, seinen Eigentümern und dem einwandfreien Funktionieren des geregelten Marktes auf den Betrieb des geregelten Marktes oder seine Börsemitglieder oder Börsebesucher klar erkennen und regeln zu können, insbesondere, wenn solche Interessenkonflikte die Erfüllung von Aufgaben, die dem Börseunternehmen auf Grund dieses Bundesgesetzes übertragen wurden, behindern könnten;
-- 2. über angemessene Vorkehrungen und Systeme zur Ermittlung aller für seinen Betrieb wesentlichen Risiken zu verfügen und wirksame Maßnahmen zur Begrenzung dieser Risiken zu treffen;
-- 3. Vorkehrungen für eine solide Verwaltung der technischen Abläufe des Systems, einschließlich wirksamer Notmaßnahmen bei einem Systemausfall zu treffen;
+- 2. über angemessene Vorkehrungen und Systeme zur Ermittlung aller für seinen Betrieb wesentlichen Risiken, einschließlich der IKT-Risiken gemäß Kapitel II der Verordnung (EU) 2022/2554, zu verfügen und wirksame Maßnahmen zur Begrenzung dieser Risiken zu treffen;
+(Anm: Z 3 aufgehoben durch Art. 4 Z 4, BGBl. I Nr. 112/2024)
 - 4. transparente und nichtdiskretionäre Regeln und Verfahren zu treffen, die einen fairen und ordnungsgemäßen Handel sowie eine effiziente Auftragsausführung nach objektiven Kriterien gewährleisten;
 - 5. wirksame Vorkehrungen zu treffen, die einen reibungslosen und rechtzeitigen Abschluss der innerhalb seiner Systeme ausgeführten Geschäfte gewährleisten;
 - 6. Maßnahmen zu treffen, um bei der Zulassung und fortlaufend über ausreichende Finanzmittel zu verfügen, um sein ordnungsgemäßes Funktionieren zu erleichtern, wobei der Art und dem Umfang dem an den geregelten Markt geschlossenen Geschäfte sowie dem Spektrum und der Höhe der Risiken, denen sie ausgesetzt sind, Rechnung zu tragen ist;
@@ -2361,7 +2361,7 @@ Die Informationen nach diesem Absatz haben auf den Websites der Stimmrechtsberat
 begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von bis zu 25 000 Euro zu bestrafen. Eine Bestrafung gemäß der Z 6 hat zu entfallen, sofern von der in § 185 Abs. 1 vorgesehenen Möglichkeit der öffentlichen Erklärung, warum die Entscheidung gefallen ist, eine oder mehrere Anforderungen gemäß den Z 1 oder 2 nicht zu erfüllen, Gebrauch gemacht wurde.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40244323","since":"2022-06-09","amended_by":"BGBl. I Nr. 69/2022"} -->
+<!-- {"label":"§ 190","id":"NOR40263599","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **6. Hauptstück**
 **Schlussbestimmungen**
@@ -2406,7 +2406,8 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 - 16. Delegierte Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90, in der Fassung der Berichtigung, ABl. Nr. L 251 vom 29.09.2017 S. 30;
 - 17. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1;
 - 18. die Verordnung (EU) 2017/1129 über den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist und zur Aufhebung der Richtlinie 2003/71/EG, ABl. Nr. L 168 vom 30.06.2017 S. 12;
-- 19. Verordnung (EU) 2018/1212 zur Festlegung von Mindestanforderungen zur Umsetzung der Bestimmungen der Richtlinie 2007/36/EG in Bezug auf die Identifizierung der Aktionäre, die Informationsübermittlung und die Erleichterung der Ausübung der Aktionärsrechte, ABl. Nr. L 223 vom 04.09.2018 S. 1.
+- 19. Verordnung (EU) 2018/1212 zur Festlegung von Mindestanforderungen zur Umsetzung der Bestimmungen der Richtlinie 2007/36/EG in Bezug auf die Identifizierung der Aktionäre, die Informationsübermittlung und die Erleichterung der Ausübung der Aktionärsrechte, ABl. Nr. L 223 vom 04.09.2018 S. 1;
+- 20. Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011, ABl. Nr. L 333 vom 27.12.2022 S. 1.
 (6) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 
 ## § 191
@@ -2420,7 +2421,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 § 192. Das Börseunternehmen hat auf Antrag eines Emittenten mit Bescheid die Umreihung von Wertpapieren vom Amtlichen Handel an jener Wertpapierbörse, an der nach seiner Satzung bestimmte Wertpapiere nicht (mehr) gehandelt werden dürfen, in den Amtlichen Handel einer anderen inländischen Wertpapierbörse, an der ein weiterer Handel nach der Satzung des die andere Börse leitenden und verwaltenden Börseunternehmens zulässig ist, auszusprechen. Der Umreihungsbescheid löst für sich allein keine Prospekt- oder sonstigen Publizitätspflichten des Emittenten aus.
 
 ## § 192a
-<!-- {"label":"§ 192a","id":"NOR40244324","since":"2022-06-09","amended_by":"BGBl. I Nr. 69/2022"} -->
+<!-- {"label":"§ 192a","id":"NOR40263600","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Umsetzungshinweis**
 § 192a. (1) Mit dem Bundesgesetz BGBl. I Nr. 107/2017 wird die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 vom 31.03.2017 S. 500 umgesetzt.
@@ -2430,6 +2431,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 (5) Das Bundesgesetz BGBl. I Nr. 36/2022 dient dem Wirksamwerden der Verordnung (EU) 2019/2175 zur Änderung der Verordnung (EU) Nr. 1093/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), der Verordnung (EU) Nr. 1094/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung), der Verordnung (EU) Nr. 1095/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde), der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente, der Verordnung (EU) 2016/1011 über Indizes, die bei Finanzinstrumenten und Finanzkontrakten als Referenzwert oder zur Messung der Wertentwicklung eines Investmentfonds verwendet werden, und der Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers, ABl. Nr. L 334 vom 27.12.2019 S. 1.
 (6) Mit dem Bundesgesetz BGBl. I Nr. 69/2022 wird die Richtlinie (EU) 2021/338 zur Änderung der Richtlinie 2014/65/EU im Hinblick auf die Informationspflichten, die Produktüberwachung und die Positionslimits sowie der Richtlinien 2013/36/EU und (EU) 2019/878 im Hinblick auf ihre Anwendung auf Wertpapierfirmen, zur Förderung der wirtschaftlichen Erholung von der COVID19-Krise, ABl. L 68 vom 26.2.2021, S. 14 umgesetzt.
 (7) Das Bundesgesetz BGBl. I Nr. 69/2022 dient dem Wirksamwerden der Verordnung (EU) 2021/337 zur Änderung der Verordnung (EU) 2017/1129 im Hinblick auf den EUWiederaufbauprospekt und gezielte Anpassungen für Finanzintermediäre und der Richtlinie 2004/109/EG im Hinblick auf das einheitliche elektronische Berichtsformat für Jahresfinanzberichte zur Unterstützung der wirtschaftlichen Erholung von der COVID19-Krise; ABl. L 68 vom 26.2.2021, S. 1.
+(8) Das Bundesgesetz BGBl. I Nr. 112/2024 dient der Umsetzung der Richtlinie (EU) 2022/2556 zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU, 2013/36/EU, 2014/59/EU, 2014/65/EU, (EU) 2015/2366 und (EU) 2016/2341 hinsichtlich der digitalen operationalen Resilienz im Finanzsektor, ABl. Nr. L 333 vom 27.12.2022 S. 153.
 
 ## § 193
 <!-- {"label":"§ 193","id":"NOR40216692","since":"2019-06-10","amended_by":"BGBl. I Nr. 64/2019"} -->
