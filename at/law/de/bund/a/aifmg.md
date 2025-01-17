@@ -333,13 +333,13 @@ auftreten. Der AIFM hat wirksame organisatorische und administrative Vorkehrunge
 § 15. Ist ein AIFM für einen von ihm verwalteten AIF eine Verbriefung eingegangen, die die Anforderungen der Verordnung (EU) 2017/2402 nicht mehr erfüllt, so hat er im besten Interesse der Anteilinhaber des betreffenden AIF zu handeln und gegebenenfalls Korrekturmaßnahmen zu ergreifen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40153861","since":"2013-07-22"} -->
+<!-- {"label":"§ 16","id":"NOR40263560","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **2. Abschnitt**
 **Organisatorische Anforderungen**
 **Allgemeine Grundsätze**
 § 16. (1) Ein AIFM hat für die ordnungsgemäße Verwaltung der AIF jederzeit angemessene und geeignete personelle und technische Ressourcen einzusetzen.
-(2) Ein AIFM hat unter Berücksichtigung der Art der von dem AIFM verwalteten AIF über eine ordnungsgemäße Verwaltung und Buchhaltung, Kontroll- und Sicherheitsvorkehrungen in Bezug auf die elektronische Datenverarbeitung sowie angemessene interne Kontrollverfahren, zu denen insbesondere Regeln für persönliche Geschäfte seiner Mitarbeiter und für das Halten oder Verwalten von Veranlagungen zum Zwecke der Anlage auf dem eigenen Konto gehören, zu verfügen, durch die zumindest gewährleistet wird, dass jedes die AIF betreffende Geschäft nach Herkunft, Vertragsparteien, Art, Abschlusszeitpunkt und ort rekonstruiert werden kann und dass die Vermögenswerte der vom AIFM verwalteten AIF gemäß den Vertragsbedingungen oder Satzungen der AIF und gemäß den geltenden rechtlichen Bestimmungen angelegt werden.
+(2) Ein AIFM hat unter Berücksichtigung der Art der von dem AIFM verwalteten AIF über eine ordnungsgemäße Verwaltung und Buchhaltung, Kontroll- und Sicherheitsvorkehrungen für die elektronische Datenverarbeitung, einschließlich in Bezug auf Netzwerk- und Informationssysteme, die im Einklang mit der Verordnung (EU) 2022/2554 eingerichtet und verwaltet werden, sowie angemessene interne Kontrollverfahren, zu denen insbesondere Regeln für persönliche Geschäfte seiner Mitarbeiter und für das Halten oder Verwalten von Veranlagungen zum Zwecke der Anlage auf eigene Rechnung gehören, zu verfügen, durch die zumindest gewährleistet wird, dass jedes die AIF betreffende Geschäft nach Herkunft, Vertragsparteien, Art, Abschlusszeitpunkt und ort rekonstruiert werden kann und dass die Vermögenswerte der vom AIFM verwalteten AIF gemäß den Vertragsbedingungen oder Satzungen der AIF sowie gemäß den geltenden rechtlichen Bestimmungen angelegt werden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40153862","since":"2013-07-22"} -->
@@ -1298,7 +1298,7 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 - 6. sonstige Informationen, die wichtig sind, um zu verstehen, wie die Verwaltung und der Vertrieb von AIF durch AIFM in der Union in der Praxis funktioniert.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40264188","since":"2024-07-20","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 71","id":"NOR40264189","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Verweise und Verordnungen**
 § 71. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich anderes angeordnet.
@@ -1336,7 +1336,7 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 (3) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 
 ## § 71a
-<!-- {"label":"§ 71a","id":"NOR40264185","since":"2024-07-20","amended_by":"BGBl. I Nr. 111/2024"} -->
+<!-- {"label":"§ 71a","id":"NOR40263562","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Umsetzungshinweis**
 § 71a. (1) Mit dem Bundesgesetz BGBl. I Nr. 135/2013 werden
@@ -1356,6 +1356,7 @@ geschaffen.
 - 2. der Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088, ABl. Nr. L 198 vom 22.06.2020 S. 13.
 (7) Das Bundesgesetz BGBl. I Nr. 112/2022 dient dem Wirksamwerden der Richtlinie (EU) 2021/2261 zur Änderung der Richtlinie 2009/65/EG im Hinblick auf die Verwendung von Basisinformationsblättern durch Verwaltungsgesellschaften von Organismen für gemeinsame Anlagen in Wertpapieren (OGAW), ABl. Nr. L 455 vom 20.12.2021 S. 15.
 (8) Das Bundesgesetz BGBl. I Nr. 111/2024 dient dem Wirksamwerden der Verordnung (EU) 2015/760 über europäische langfristige Investmentfonds, ABl. Nr. L 123 vom 19.05.2015, S. 98, in der Fassung der Verordnung (EU) 2023/606, ABl. Nr. L 80 vom 20.03.2023 S. 1.
+(9) Das Bundesgesetz BGBl. I Nr. 112/2024 dient der Umsetzung der Richtlinie (EU) 2022/2556 zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU, 2013/36/EU, 2014/59/EU, 2014/65/EU, (EU) 2015/2366 und (EU) 2016/2341 hinsichtlich der digitalen operationalen Resilienz im Finanzsektor, ABl. Nr. L 333 vom 27.12.2022 S. 153.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40153917","since":"2013-07-22"} -->
