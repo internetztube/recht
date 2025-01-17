@@ -55,7 +55,7 @@ language_status: "official"
 (4) Das 3. und 4. Hauptstück gelten für Zahlungsvorgänge in allen Währungen, bei denen lediglich einer der beiden Zahlungsdienstleister in der Union ansässig ist (für die Bestandteile der Zahlungsvorgänge, die in der Union getätigt werden). Davon ausgenommen sind im 3. Hauptstück § 41 Abs. 1 Z 1, § 48 Abs. 1 Z 2 lit. e, § 48 Abs. 1 Z 5 lit. g und § 52 Z 1 sowie im 4. Hauptstück § 56 Abs. 2, die §§70, 71 und 75, § 77 Abs. 1 und die §§ 80 und 83.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40201146","since":"2018-06-01"} -->
+<!-- {"label":"§ 3","id":"NOR40263619","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Ausnahmen**
 § 3. (1) Dieses Bundesgesetz ist nicht anzuwenden auf
@@ -85,7 +85,7 @@ language_status: "official"
   - g) eine Postanweisung in Papierform im Sinne der Definition des Weltpostvereins;
 - 8. Zahlungsvorgänge, die innerhalb eines Zahlungs- oder Wertpapierabwicklungssystems zwischen Zahlungsausgleichsagenten, zentralen Gegenparteien, Clearingstellen oder Zentralbanken und anderen Teilnehmern des Systems und Zahlungsdienstleistern abgewickelt werden; § 5 bleibt hiervon unberührt;
 - 9. Zahlungsvorgänge im Zusammenhang mit der Bedienung von Wertpapieranlagen, wie beispielsweise Dividenden, Erträge oder sonstige Ausschüttungen oder deren Einlösung oder Veräußerung, die von den unter Z 8 genannten Personen oder von Wertpapierdienstleistungen erbringenden Wertpapierfirmen, Kreditinstituten, Organismen für gemeinsame Anlagen oder Vermögensverwaltungsgesellschaften oder jeder anderen Einrichtung, die für die Verwahrung von Finanzinstrumenten zugelassen ist, durchgeführt werden;
-- 10. Dienste, die von technischen Dienstleistern erbracht werden, die zwar zur Erbringung der Zahlungsdienste beitragen, jedoch zu keiner Zeit in den Besitz der zu transferierenden Geldbeträge gelangen, wie die Verarbeitung und Speicherung von Daten, vertrauensbildende Maßnahmen und Dienste zum Schutz der Privatsphäre, Nachrichten- und Instanzenauthentisierung, Bereitstellung von Informationstechnologie-(IT-) und Kommunikationsnetzen sowie Bereitstellung und Wartung der für Zahlungsdienste genutzten Endgeräte und Einrichtungen mit Ausnahme von Zahlungsauslösediensten und Kontoinformationsdiensten;
+- 10. Dienste, die von technischen Dienstleistern erbracht werden, die zwar zur Erbringung der Zahlungsdienste beitragen, jedoch zu keiner Zeit in den Besitz der zu transferierenden Geldbeträge gelangen, wie die Verarbeitung und Speicherung von Daten, vertrauensbildende Maßnahmen und Dienste zum Schutz der Privatsphäre, Nachrichten- und Instanzenauthentisierung, Bereitstellung von Informations- und Kommunikationstechnologie (IKT) und Kommunikationsnetzen sowie Bereitstellung und Wartung der für Zahlungsdienste genutzten Endgeräte und Einrichtungen mit Ausnahme von Zahlungsauslösediensten und Kontoinformationsdiensten;
 - 11. Dienste, die auf bestimmten nur begrenzt verwendbaren Zahlungsinstrumenten beruhen (begrenzte Netze), die eine der folgenden Bedingungen erfüllen:
   - a) die Instrumente gestatten ihrem Inhaber, Waren oder Dienstleistungen lediglich in den Geschäftsräumen des Emittenten oder innerhalb eines begrenzten Netzes von Dienstleistern im Rahmen einer Geschäftsvereinbarung mit einem professionellen Emittenten zu erwerben oder
   - b) die Instrumente können nur zum Erwerb eines sehr begrenzten Waren- oder Dienstleistungsspektrums verwendet werden oder
@@ -220,7 +220,7 @@ Ein Teilnehmer eines benannten Systems gemäß Z 1, der einem konzessionierten o
 § 8. Ein Unternehmen, das eine Konzession für die Erbringung von Zahlungsauslösediensten (§ 1 Abs. 2 Z 7) beantragt, muss als Voraussetzung dafür über eine Berufshaftpflichtversicherung für die Gebiete, in denen es seine Dienste anbietet, oder über eine andere gleichwertige, die Haftung abdeckende Garantie verfügen, um sicherzustellen, dass es seine Haftungsverpflichtungen gemäß den §§ 67, 80, 81 und 83 erfüllen kann.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40201152","since":"2018-06-01"} -->
+<!-- {"label":"§ 9","id":"NOR40263620","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Konzessionsantrag**
 § 9. (1) Der Antragsteller hat dem Antrag auf Erteilung einer Konzession folgende Angaben und Unterlagen anzuschließen:
@@ -228,10 +228,10 @@ Ein Teilnehmer eines benannten Systems gemäß Z 1, der einem konzessionierten o
 - 2. den Geschäftsplan mit einer Budgetplanung für die ersten drei Geschäftsjahre, aus dem hervorgeht, dass der Antragsteller über geeignete und verhältnismäßige Systeme, Ressourcen und Verfahren verfügt, um seine Tätigkeit ordnungsgemäß auszuführen;
 - 3. den Nachweis, dass den Geschäftsleitern des Zahlungsinstitutes das Anfangskapital gemäß § 10 Abs. 1 Z 7 unbeschränkt und ohne Belastung im Inland zur freien Verfügung steht;
 - 4. eine Beschreibung der Maßnahmen zum Schutz der Geldbeträge der Zahlungsdienstnutzer gemäß § 18;
-- 5. eine Beschreibung der Unternehmenssteuerung und des internen Kontrollsystems des Antragstellers einschließlich der Verwaltungs-, Risikomanagement- und Rechnungslegungsverfahren, aus der hervorgeht, dass diese Unternehmenssteuerung, Kontrollmechanismen und Verfahren verhältnismäßig, angemessen, zuverlässig und ausreichend sind;
-- 6. eine Beschreibung der vorhandenen Verfahren für Überwachung, Handhabung und Folgemaßnahmen bei Sicherheitsvorfällen und sicherheitsbezogenen Kundenbeschwerden, einschließlich eines Mechanismus für die Meldung von Vorfällen, der die Meldepflichten des Zahlungsinstituts gemäß § 86 berücksichtigt;
+- 5. eine Beschreibung der Unternehmenssteuerung und der internen Kontrollmechanismen des Antragstellers einschließlich der Verwaltungs, Risikomanagement- und Rechnungslegungsverfahren sowie Vereinbarungen über die Nutzung von IKT-Diensten gemäß der Verordnung (EU) 2022/2554, aus der hervorgeht, dass diese Unternehmenssteuerung und interne Kontrollmechanismen verhältnismäßig, angemessen, zuverlässig und ausreichend sind;
+- 6. eine Beschreibung der vorhandenen Verfahren für Überwachung, Handhabung und Folgemaßnahmen bei Sicherheitsvorfällen und sicherheitsbezogenen Kundenbeschwerden, einschließlich eines Mechanismus für die Meldung von Vorfällen, der die Meldepflichten des Zahlungsinstituts nach Kapitel III der Verordnung (EU) 2022/2554 berücksichtigt;
 - 7. eine Beschreibung der vorhandenen Verfahren für die Erfassung, Überwachung, Rückverfolgung sowie Beschränkung des Zugangs zu sensiblen Zahlungsdaten;
-- 8. eine Beschreibung der Regelungen zur Geschäftsfortführung im Krisenfall, einschließlich klarer Angaben über entscheidende Operationen, der wirksamen Notfallpläne und eines Verfahrens für die regelmäßige Überprüfung der Angemessenheit und Wirksamkeit solcher Pläne;
+- 8. eine Beschreibung der Vorkehrungen zur Fortführung der Geschäftstätigkeiten, einschließlich klarer Angaben der kritischen Vorgänge, wirksamer IKT-Geschäftsfortführungsleitlinie und -plänen, IKT-Reaktions- und Wiederherstellungsplänen sowie eines Verfahrens für regelmäßige Tests der Angemessenheit und Wirksamkeit dieser Pläne gemäß der Verordnung (EU) 2022/2554;
 - 9. eine Beschreibung der Grundsätze und Definitionen für die Erfassung statistischer Daten über Leistungsfähigkeit, Geschäftsvorgänge und Betrugsfälle;
 - 10. ein Dokument zur Sicherheitsstrategie, einschließlich einer detaillierten Risikobewertung der erbrachten Zahlungsdienste und eine Beschreibung von Sicherheitskontroll- und Risikominderungsmaßnahmen zur Gewährleistung eines angemessenen Schutzes der Zahlungsdienstnutzer vor den festgestellten Risiken, einschließlich Betrug und illegaler Verwendung sensibler und personenbezogener Daten;
 - 11. eine Beschreibung des internen Kontrollsystems, das der Antragsteller einzuführen beabsichtigt, um die Anforderungen des Finanzmarkt-Geldwäschegesetzes – FM-GwG, BGBl. I Nr. 118/2016 und der Verordnung (EU) 2015/847 zu erfüllen;
@@ -242,7 +242,7 @@ Ein Teilnehmer eines benannten Systems gemäß Z 1, der einem konzessionierten o
 - 16. die Rechtsform und die Satzung des Antragstellers;
 - 17. den Sitz und die Anschrift der Hauptverwaltung des Antragstellers.
 (2) Für die Zwecke der in Abs. 1 Z 4 bis 6 und Z 12 vorzulegenden Angaben und Unterlagen hat der Antragsteller eine Beschreibung seiner Prüfmodalitäten und seiner organisatorischen Vorkehrungen vorzulegen, die es ihm ermöglichen, alle angemessenen Maßnahmen zu treffen, um die Interessen seiner Nutzer zu schützen und bei der Erbringung der Zahlungsdienste Kontinuität und Verlässlichkeit zu garantieren.
-(3) Bei den in Abs. 1 Z 10 genannten Sicherheitskontroll- und Risikominderungsmaßnahmen hat der Antragsteller anzugeben, auf welche Weise dadurch ein hohes Maß an technischer Sicherheit und Datenschutz gewährleistet wird. Das gilt auch für Software und IT-Systeme, die der Antragsteller oder die Unternehmen, an die er alle oder einen Teil seiner Tätigkeiten auslagert, verwenden. Zu diesen Maßnahmen gehören auch die Sicherheitsmaßnahmen gemäß § 85 Abs. 1.
+(3) Bei den in Abs. 1 Z 10 genannten Sicherheits- und Risikominderungsmaßnahmen hat der Antragsteller anzugeben, auf welche Weise dadurch ein hohes Maß an digitaler operationaler Resilienz entsprechend Kapitel II der Verordnung (EU) 2022/2554, insbesondere bezüglich technischer Sicherheit und Datenschutz, gewährleistet wird. Das gilt auch für Software und IKT-Systeme, die der Antragsteller oder die Unternehmen, an die er den Betrieb oder Teile des Betriebs dieser auslagert, verwenden. Zu diesen Maßnahmen gehören auch die Sicherheitsmaßnahmen gemäß § 85 Abs. 1.
 (4) Die FMA hat dem Antragsteller binnen drei Monaten nach Eingang des Antrags oder, wenn dieser unvollständig ist, binnen drei Monaten nach Übermittlung aller für den Bescheid erforderlichen Angaben entweder die Konzession zu erteilen oder die Ablehnung des Antrages mittels Bescheides mitzuteilen.
 
 ## § 10
@@ -464,10 +464,10 @@ Die Maßnahmen sind auch auf jene Personen anzuwenden, die der Verpflichtung zur
 (6) § 36 BWG ist auf Zahlungsinstitute anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40201164","since":"2018-06-01"} -->
+<!-- {"label":"§ 21","id":"NOR40263621","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Auslagerung von Aufgaben**
-§ 21. (1) Die Auslagerung wichtiger betrieblicher Aufgaben, einschließlich IT-Systeme, darf weder die Qualität der internen Kontrolle des Zahlungsinstituts noch die Beaufsichtigung des Zahlungsinstituts durch die FMA im Hinblick auf die Erfüllung der Anforderungen dieses Bundesgesetzes wesentlich beeinträchtigen. Eine betriebliche Aufgabe gilt als wichtig in diesem Zusammenhang, wenn deren unzureichende oder unterlassene Wahrnehmung die kontinuierliche Einhaltung der Konzessionsanforderungen oder der anderen Verpflichtungen des Zahlungsinstituts gemäß diesem Bundesgesetz, seine finanzielle Leistungsfähigkeit oder die Solidität oder Kontinuität seiner Zahlungsdienste wesentlich beeinträchtigen würde. Bei Abschluss, Durchführung oder Kündigung einer Vereinbarung über die Auslagerung von wichtigen betrieblichen Aufgaben ist mit der gebotenen Professionalität und Sorgfalt zu verfahren. Insbesondere ist eine klare Aufteilung der Rechte und Pflichten zwischen dem Zahlungsinstitut und dem Dienstleister in Form einer schriftlichen Vereinbarung vorzunehmen.
+§ 21. (1) Die Auslagerung wichtiger betrieblicher Aufgaben, einschließlich IKT-Systeme, darf weder die Qualität der internen Kontrolle des Zahlungsinstituts noch die Beaufsichtigung des Zahlungsinstituts durch die FMA im Hinblick auf die Erfüllung der Anforderungen dieses Bundesgesetzes wesentlich beeinträchtigen. Eine betriebliche Aufgabe gilt als wichtig in diesem Zusammenhang, wenn deren unzureichende oder unterlassene Wahrnehmung die kontinuierliche Einhaltung der Konzessionsanforderungen oder der anderen Verpflichtungen des Zahlungsinstituts gemäß diesem Bundesgesetz, seine finanzielle Leistungsfähigkeit oder die Solidität oder Kontinuität seiner Zahlungsdienste wesentlich beeinträchtigen würde. Bei Abschluss, Durchführung oder Kündigung einer Vereinbarung über die Auslagerung von wichtigen betrieblichen Aufgaben ist mit der gebotenen Professionalität und Sorgfalt zu verfahren. Insbesondere ist eine klare Aufteilung der Rechte und Pflichten zwischen dem Zahlungsinstitut und dem Dienstleister in Form einer schriftlichen Vereinbarung vorzunehmen.
 (2) Dabei darf die Auslagerung wichtiger betrieblicher Aufgaben
 - 1. nicht zu einer Delegation der Aufgaben der Geschäftsleitung führen,
 - 2. das Verhältnis und die Pflichten des Zahlungsinstituts gegenüber seinen Zahlungsdienstnutzern gemäß dieses Bundesgesetzes nicht verändern,
@@ -1208,16 +1208,21 @@ Diese Verpflichtung gilt auch für Zahlungen innerhalb eines Zahlungsdienstleist
 § 84. Die Haftung gemäß Abschnitt 2 bis 5 (§§ 58 bis 83) erstreckt sich nicht auf ungewöhnliche und unvorhersehbare Ereignisse, auf die diejenige Partei, die sich auf diese Ereignisse beruft, keinen Einfluss hat und deren Folgen trotz Anwendung der gebotenen Sorgfalt nicht hätten vermieden werden können, oder auf Fälle, in denen ein Zahlungsdienstleister durch gegenteilige unionsrechtliche, innerstaatliche, gerichtliche oder verwaltungsbehördliche Anordnungen gebunden ist.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40201228","since":"2018-06-01"} -->
+<!-- {"label":"§ 85","id":"NOR40263622","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **6. Abschnitt**
 **Operationelle und sicherheitsrelevante Risiken**
 **Umgang mit operationellen und sicherheitsrelevanten Risiken**
 § 85. (1) Ein Zahlungsdienstleister hat einen Rahmen angemessener Risikominderungsmaßnahmen und Kontrollmechanismen zur Beherrschung der operationellen und der sicherheitsrelevanten Risiken im Zusammenhang mit den erbrachten Zahlungsdiensten zu schaffen. Als Teil dieses Rahmens hat der Zahlungsdienstleister wirksame Verfahren für den Umgang mit Vorfällen festzulegen und anzuwenden. Davon muss auch die Aufdeckung und Klassifizierung schwerer Betriebs- und Sicherheitsvorfälle umfasst sein.
+(1a) Abs. 1 gilt unbeschadet der Anwendung von Kapitel II der Verordnung (EU) 2022/2554 für:
+- 1. Zahlungsdienstleister gemäß § 1 Abs. 3 Z 1 bis 3;
+- 2. Kontoinformationsdienstleister gemäß § 4 Z 19;
+- 3. Zahlungsinstitute, die gemäß Art. 32 Abs. 1 der Richtlinie (EU) 2015/2366 ausgenommen sind;
+- 4. E-Geld-Institute, für die eine Ausnahme gemäß Art. 9 Abs. 1 der Richtlinie 2009/110/EG gilt.
 (2) Der Zahlungsdienstleister hat der FMA jährlich eine aktualisierte und umfassende Bewertung der operationellen und sicherheitsrelevanten Risiken im Zusammenhang mit den erbrachten Zahlungsdiensten zu übermitteln. Die Bewertung hat insbesondere darzulegen, ob Risikominderungsmaßnahmen und Kontrollmechanismen, die zur Beherrschung von Risiken ergriffenen werden, angemessen sind. Die FMA kann festlegen, dass die Aktualisierung der Bewertung in kürzeren Abständen vorgenommen werden muss.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40243447","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
+<!-- {"label":"§ 86","id":"NOR40263623","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Meldung von Vorfällen**
 § 86. (1) Im Falle eines schwerwiegenden Betriebs- oder Sicherheitsvorfalls hat ein Zahlungsdienstleister dies der FMA unverzüglich mitzuteilen. Wenn sich der Vorfall auf die finanziellen Interessen seiner Zahlungsdienstnutzer auswirkt oder auswirken könnte, hat der Zahlungsdienstleister unverzüglich seine Zahlungsdienstnutzer über den Vorfall zu benachrichtigen. Die Benachrichtigung hat über alle Maßnahmen aufzuklären, die Zahlungsdienstnutzer ergreifen können, um die negativen Auswirkungen des Vorfalls zu begrenzen.
@@ -1228,6 +1233,11 @@ Diese Verpflichtung gilt auch für Zahlungen innerhalb eines Zahlungsdienstleist
 - 2. die Übermittlung der Meldungen gemäß diesem Absatz ausschließlich an die Oesterreichische Nationalbank, soweit die FMA dadurch in der Wahrnehmung ihrer Aufgaben nach diesem oder anderen Bundesgesetzen nicht beeinträchtigt wird.
 (5) Vor Erlassung der in Abs. 4 vorgesehenen Verordnungen ist die Oesterreichische Nationalbank anzuhören.
 (6) Die Meldungen gemäß Abs. 4 sind in standardisierter Form mittels elektronischer Übermittlung zu erstatten. Die Übermittlung hat bestimmten, von der FMA nach Anhörung der Oesterreichischen Nationalbank bekannt zu gebenden Mindestanforderungen zu entsprechen.
+(7) Abs. 1 und Abs. 3 sind nicht anzuwenden auf:
+- 1. Zahlungsdienstleister gemäß § 1 Abs. 3 Z 1 bis 3;
+- 2. Kontoinformationsdienstleister gemäß § 4 Z 19;
+- 3. Zahlungsinstitute, die gemäß Art. 32 Abs. 1 der Richtlinie (EU) 2015/2366 ausgenommen sind;
+- 4. E-Geld-Institute, für die eine Ausnahme gemäß Art. 9 Abs. 1 der Richtlinie 2009/110/EG gilt.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40201230","since":"2019-09-14"} -->
@@ -1630,7 +1640,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10
 § 116. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40252039","since":"2023-04-21","amended_by":"BGBl. I Nr. 33/2023"} -->
+<!-- {"label":"§ 117","id":"NOR40263624","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Verweise**
 § 117. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich anderes angeordnet.
@@ -1656,17 +1666,19 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10
 - 8. Delegierte Verordnung (EU) Nr. 241/2014 zur Ergänzung der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates im Hinblick auf technische Regulierungsstandards für die Eigenmittelanforderungen an Institute, ABl. Nr. L 74 vom 14.03.2014 S. 8;
 - 9. Verordnung (EU) 2015/751 über Interbankenentgelte für kartengebundene Zahlungsvorgänge, ABl. Nr. L 123 vom 19.05.2015 S. 1;
 - 10. Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) Nr. 1781/2006, ABl. Nr. L 141 vom 05.06.2015 S. 1;
-- 11. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1.
+- 11. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1;
+- 12. Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011, ABl. Nr. L 333 vom 27.12.2022 S. 1.
 (5) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 
 ## § 117a
-<!-- {"label":"§ 117a","id":"NOR40252040","since":"2023-04-21","amended_by":"BGBl. I Nr. 33/2023"} -->
+<!-- {"label":"§ 117a","id":"NOR40263625","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Umsetzungshinweis**
 § 117a. (1) Mit dem Bundesgesetz BGBl. I Nr. 17/2018 wird die Richtlinie (EU) 2015/2366 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 2002/65/EG, 2009/110/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 sowie zur Aufhebung der Richtlinie 2007/64/EG, ABl. Nr. L 337 vom 23.12.2015 S. 35, umgesetzt.
 (2) Das Bundesgesetz BGBl. I Nr. 39/2020 dient dem Wirksamwerden der Verordnung (EU) 2019/518 zur Änderung der Verordnung (EG) Nr. 924/2009 in Bezug auf Entgelte für grenzüberschreitende Zahlungen in der Union und Entgelte für Währungsumrechnungen, ABl. Nr. L 91 vom 29.03.2019 S. 36.
 (3) Das Bundesgesetz BGBl. I Nr. 201/2021 dient der Umsetzung der Richtlinie (EU) 2019/713 zur Bekämpfung von Betrug und Fälschung im Zusammenhang mit unbaren Zahlungsmitteln und zur Ersetzung des Rahmenbeschlusses 2001/413/JI des Rates, ABl. Nr. L 123 vom 10.05.2019 S. 18.
 (4) Das Bundesgesetz BGBl. I Nr. 33/2023 dient dem Wirksamwerden der Verordnung (EU) Nr. 2021/1230 über grenzüberschreitende Zahlungen in der Union, ABl. Nr. L 274 vom 30.07.2021 S. 20.
+(5) Das Bundesgesetz BGBl. I Nr. 112/2024 dient der Umsetzung der Richtlinie (EU) 2022/2556 zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU, 2013/36/EU, 2014/59/EU, 2014/65/EU, (EU) 2015/2366 und (EU) 2016/2341 hinsichtlich der digitalen operationalen Resilienz im Finanzsektor, ABl. Nr. L 333 vom 27.12.2022 S. 153.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR40201261","since":"2018-06-01"} -->
