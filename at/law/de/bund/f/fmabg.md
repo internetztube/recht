@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40264177","since":"2024-07-20","amended_by":"BGBl. I Nr. 111/2024"} -->
+<!-- {"label":"§ 2","id":"NOR40264181","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 § 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Bankwesengesetz – BWG, BGBl. Nr. 532/1993 Art. I,
@@ -45,6 +45,7 @@ language_status: "official"
 - 21. im STS-Verbriefungsvollzugsgesetz – STS-VVG, BGBl. I Nr. 76/2018,
 - 22. im PEPP-Vollzugsgesetz, BGBl. I Nr. 74/2022,
 - 23. im MiCA-Verordnung-Vollzugsgesetz – MiCA-VVG, BGBl. I Nr. 111/2024,
+- 24. in der Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011, ABl. Nr. L 333 vom 27.12.2022 S. 1, und im DORA-Vollzugsgesetz – DORA-VG, BGBl. I Nr. 112/2024,
 geregelt und der FMA zugewiesen sind.
 (2) Zur Versicherungsaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Versicherungsaufsichtsgesetz 2016 (VAG 2016), BGBl. I Nr. 34/2015,
@@ -58,6 +59,7 @@ geregelt und der FMA zugewiesen sind.
 - 9. im PRIIP-Vollzugsgesetz,
 - 10. im STS-VVG,
 - 11. im PEPP-Vollzugsgesetz,
+- 12. in der Verordnung (EU) 2022/2554 und im DORA-VG,
 geregelt und der FMA zugewiesen sind.
 (3) Zur Wertpapieraufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Wertpapieraufsichtsgesetz 2018 – WAG 2018, BGBl. I Nr. 107/2017,
@@ -81,6 +83,7 @@ geregelt und der FMA zugewiesen sind.
 - 19. im PEPP-Vollzugsgesetz,
 - 20. im DLTVerordnung-Vollzugsgesetz – DLTVVG, BGBl. I Nr. 63/2023,
 - 21. im MiCA-Verordnung-Vollzugsgesetz,
+- 22. in der Verordnung (EU) 2022/2554 und im DORA-VG,
 - 23. im Wertpapierfirmengesetz – WPFG, BGBl. I Nr. 237/2022,
 - 24. im Wagniskapitalfondsgesetz – WKFG, BGBl. I Nr. 111/2023,
 geregelt und der FMA zugewiesen sind.
@@ -89,6 +92,7 @@ geregelt und der FMA zugewiesen sind.
 - 2. im Betriebspensionsgesetz – BPG, BGBl. Nr. 282/1990,
 - 3. im SFT-Vollzugsgesetz, BGBl. I Nr. 73/2016,
 - 4. im STS-VVG,
+- 5. in der Verordnung (EU) 2022/2554 und im DORA-VG,
 geregelt und der FMA zugewiesen sind.
 (5) Wenn die FMA erkennt, dass im Bezug auf einen Rechtsträger gemäß § 1 Finanzmarktstabilitätsgesetz (FinStaG), BGBl. I Nr. 136/2008, die Voraussetzungen des § 1 FinStaG vorliegen könnten, hat sie dies dem Bundesminister für Finanzen umgehend mitzuteilen.
 (6) Unbeschadet § 70 Abs. 1b BWG hat die FMA für jeden der in den Abs. 1 bis 4 angeführten Aufsichtsbereiche jährliche Prüfungsschwerpunkte festzulegen und diese auf ihrer Internetseite zu veröffentlichen; ebenso hat die FMA die gemäß § 70 Abs. 1b Z 4 BWG gemeinsam mit der Oesterreichischen Nationalbank im Rahmen des jährlichen Prüfungsprogramms festgelegten themenmäßigen Prüfungsschwerpunkte auf ihrer Internetseite zu veröffentlichen.
@@ -328,10 +332,10 @@ In jenen Fällen, in denen der Vorstand der FMA von der Veranlassung einer Aussc
 (7) Der Vorstand hat den Mitgliedern des Aufsichtsrates und den kostenpflichtigen Institutionen im Wege von deren gesetzlicher Interessensvertretung aussagekräftige Informationen über die wesentlichen Positionen des Finanzplans und des Investitions- und Stellenplans ehestmöglich, in der Regel zwei Wochen vor der betreffenden Sitzung des Aufsichtsrates, zu übermitteln. Der Vorstand hat hierbei erforderlichenfalls jene Informationen zu bezeichnen, über die die Amtsverschwiegenheit zu wahren ist. Die kostenpflichtigen Institutionen sind berechtigt, zu den übermittelten Informationen im Wege ihrer gesetzlichen Interessensvertretung sowie durch innerhalb dieser Interessensvertretung bestehende Fachorganisationen Stellung zu nehmen. Der Vorstand ist verpflichtet, solche Stellungnahmen dem Aufsichtsrat unverzüglich zur Kenntnis zu bringen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40264178","since":"2024-07-20","amended_by":"BGBl. I Nr. 111/2024"} -->
+<!-- {"label":"§ 18","id":"NOR40264182","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Jahresabschluss**
-§ 18. (1) Die FMA hat für das vergangene Geschäftsjahr den Jahresabschluss in Form der Jahresbilanz und der Gewinn- und Verlustrechnung unter Beachtung der Fristen gemäß Abs. 3 aufzustellen. Im Übrigen sind die Bestimmungen des dritten Buches des Unternehmensgesetzbuches – UGB, DRGBl. 1897 S 219, auf den Jahresabschluss anzuwenden, sofern in diesem Bundesgesetz nichts anderes bestimmt ist. Die von der Oesterreichischen Nationalbank mitgeteilten Kosten der Bankenaufsicht gemäß § 79 Abs. 4b BWG, soweit sie acht Millionen Euro nicht übersteigen, sowie gemäß § 3 Abs. 5 BaSAG in Verbindung mit § 79 Abs. 4b BWG, soweit sie zwei Millionen Euro nicht übersteigen, sowie gemäß § 6 Abs. 6 ESAEG, soweit sie 500 000 Euro nicht übersteigen, und der Versicherungsaufsicht gemäß § 182 Abs. 7 VAG 2016, soweit sie 500 000 Euro nicht übersteigen, und der Wertpapieraufsicht gemäß § 26 Abs. 4 WPFG, soweit sie 500 000 Euro nicht übersteigen, und der Wertpapieraufsicht gemäß § 22 Abs. 5 MiCA-VVG, sind in der Gewinn- und Verlustrechnung der FMA unter den sonstigen betrieblichen Aufwendungen gesondert auszuweisen.
+§ 18. (1) Die FMA hat für das vergangene Geschäftsjahr den Jahresabschluss in Form der Jahresbilanz und der Gewinn- und Verlustrechnung unter Beachtung der Fristen gemäß Abs. 3 aufzustellen. Im Übrigen sind die Bestimmungen des dritten Buches des Unternehmensgesetzbuches – UGB, DRGBl. 1897 S 219, auf den Jahresabschluss anzuwenden, sofern in diesem Bundesgesetz nichts anderes bestimmt ist. Die von der Oesterreichischen Nationalbank mitgeteilten Kosten der Bankenaufsicht gemäß § 79 Abs. 4b BWG, soweit sie acht Millionen Euro nicht übersteigen, sowie gemäß § 3 Abs. 5 BaSAG in Verbindung mit § 79 Abs. 4b BWG, soweit sie zwei Millionen Euro nicht übersteigen, sowie gemäß § 6 Abs. 6 ESAEG, soweit sie 500 000 Euro nicht übersteigen, und der Versicherungsaufsicht gemäß § 182 Abs. 7 VAG 2016, soweit sie 500 000 Euro nicht übersteigen, und der gemäß § 5 Abs. 3 DORA-VG mitgeteilten Kosten, soweit sie 500 000 Euro nicht übersteigen, und der Wertpapieraufsicht gemäß § 26 Abs. 4 WPFG, soweit sie 500 000 Euro nicht übersteigen, und der Wertpapieraufsicht gemäß § 22 Abs. 5 MiCA-VVG, sind in der Gewinn- und Verlustrechnung der FMA unter den sonstigen betrieblichen Aufwendungen gesondert auszuweisen.
 (2) Der Jahresabschluss und die Kostenabrechnung gemäß § 19 Abs. 1 sind von einem Wirtschaftsprüfer oder einer Wirtschaftsprüfungsgesellschaft zu prüfen. § 273 UGB ist anzuwenden.
 (3) Der geprüfte Jahresabschluss samt Kostenabrechnung ist vom Vorstand dem Aufsichtsrat innerhalb von fünf Monaten nach Ablauf des vorangegangenen Geschäftsjahres zur Genehmigung vorzulegen. Die Beschlussfassung des Aufsichtsrates über die Genehmigung des Jahresabschlusses samt Kostenabrechnung hat so rechtzeitig zu erfolgen, dass der Vorstand den Jahresabschluss samt Kostenabrechnung dem Bundesminister für Finanzen innerhalb von sechs Monaten nach Ablauf des vorangegangenen Geschäftsjahres übermitteln und gemäß Abs. 6 veröffentlichen kann.
 (4) Der Aufsichtsrat hat die Mitglieder des Vorstandes zu entlasten, wenn der Jahresabschluss und die Kostenabrechnung genehmigt wurde, die Geschäftsführung im abgelaufenen Geschäftsjahr jeweils ordnungsgemäß erfolgt ist und der Entlastung keine im abgelaufenen Geschäftsjahr gesetzte Pflichtverletzung entgegensteht, die einen Abberufungsgrund gemäß § 7 Abs. 3 Z 3 oder 5 darstellt.
@@ -339,7 +343,7 @@ In jenen Fällen, in denen der Vorstand der FMA von der Veranlassung einer Aussc
 (6) Der Vorstand hat den geprüften und vom Aufsichtsrat genehmigten Jahresabschluss in der Internet-Homepage der FMA zu veröffentlichen und eine Hinweisbekanntmachung mit Angabe der Internet-Adresse der FMA in der Wiener Zeitung oder einem anderen im gesamten Bundesgebiet erhältlichen Bekanntmachungsblatt zu veranlassen. Der Jahresabschluss ist jeweils bis zur Veröffentlichung des nächstfolgenden Jahresabschlusses zur Einsicht im Internet bereit zu halten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40264179","since":"2024-07-20","amended_by":"BGBl. I Nr. 111/2024"} -->
+<!-- {"label":"§ 19","id":"NOR40264183","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Kosten der Aufsicht**
 § 19. (1) Die FMA hat für jeden der in § 2 Abs. 1 bis 4 genannten Aufsichtsbereiche einen eigenen Rechnungskreis zu bilden. Sie hat bei der internen Organisation für die weitestmögliche direkte Zuordnung der Aufsichtskosten (Personal- und Sachaufwand, Abschreibungen und sonstige Aufwendungen) zu diesen Rechnungskreisen Vorsorge zu treffen. Jene Kosten, die einem bestimmten Rechnungskreis nicht direkt zugeordnet werden können, sind gemäß Abs. 2 auf die einzelnen Rechnungskreise aufzuteilen. Diese Rechnungskreise sind:
@@ -347,7 +351,7 @@ In jenen Fällen, in denen der Vorstand der FMA von der Veranlassung einer Aussc
 - 2. Rechnungskreis 2 für die Kosten der Versicherungsaufsicht;
 - 3. Rechnungskreis 3 für die Kosten der Wertpapieraufsicht;
 - 4. Rechnungskreis 4 für die Kosten der Pensionskassenaufsicht.
-Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Kostenabrechnung zu erstellen. Die von der Oesterreichischen Nationalbank mitgeteilten Kosten der Bankenaufsicht gemäß § 79 Abs. 4b BWG, soweit sie acht Millionen Euro nicht übersteigen, und gemäß § 3 Abs. 5 BaSAG in Verbindung mit § 79 Abs. 4b BWG, soweit sie zwei Millionen Euro nicht übersteigen, und gemäß § 6 Abs. 6 ESAEG, soweit sie 500 000 Euro nicht übersteigen, sind dem Rechnungskreis 1 zuzuordnen. Die von der Oesterreichischen Nationalbank gemäß § 182 Abs. 7 VAG 2016 mitgeteilten Kosten der Versicherungsaufsicht sind dem Rechnungskreis 2 zuzuordnen, soweit sie 500 000 Euro nicht übersteigen. Die von der Oesterreichischen Nationalbank mitgeteilten Kosten der Wertpapieraufsicht gemäß § 26 Abs. 4 WPFG, soweit sie 500 000 Euro nicht übersteigen, und gemäß § 22 Abs. 5 MiCAVVG sind dem Rechnungskreis 3 zuzuordnen.
+Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Kostenabrechnung zu erstellen. Die von der Oesterreichischen Nationalbank mitgeteilten Kosten der Bankenaufsicht gemäß § 79 Abs. 4b BWG, soweit sie acht Millionen Euro nicht übersteigen, und gemäß § 3 Abs. 5 BaSAG in Verbindung mit § 79 Abs. 4b BWG, soweit sie zwei Millionen Euro nicht übersteigen, und gemäß § 6 Abs. 6 ESAEG, soweit sie 500 000 Euro nicht übersteigen, sind dem Rechnungskreis 1 zuzuordnen. Die von der Oesterreichischen Nationalbank gemäß § 182 Abs. 7 VAG 2016 mitgeteilten Kosten der Versicherungsaufsicht sind dem Rechnungskreis 2 zuzuordnen, soweit sie 500 000 Euro nicht übersteigen. Die von der Oesterreichischen Nationalbank mitgeteilten Kosten der Wertpapieraufsicht gemäß § 26 Abs. 4 WPFG, soweit sie 500 000 Euro nicht übersteigen, und gemäß § 22 Abs. 5 MiCAVVG sind dem Rechnungskreis 3 zuzuordnen. Die von der Oesterreichischen Nationalbank mitgeteilten Kosten gemäß § 6 Abs. 3 Z 2 DORA-VG sind, soweit sie 500 000 Euro nicht übersteigen, entsprechend der Aufschlüsselung nach Kategorien von Rechtsträgern gemäß § 6 Abs. 3 DORA-VG denjenigen Rechnungskreisen zuzuordnen, denen die Kosten für die Wahrnehmung von Aufsichtsaufgaben nach den in Art. 46 der Verordnung (EU) 2022/2554 für die jeweilige Kategorie von Rechtsträgern angeführten Unionsrechtsakten und entsprechenden nationalen Begleitmaßnahmen zuzuordnen sind.
 (2) Die FMA hat auf Grund der für die Rechnungskreise 1 bis 4 ermittelten direkt zurechenbaren Kosten die Verhältniszahlen der Kosten je Rechnungskreis zueinander zu ermitteln. Unter Anwendung dieser Verhältniszahlen sind die nicht gemäß Abs. 1 direkt einem Rechnungskreis zuordenbaren Kosten auf die einzelnen Rechnungskreise aufzuteilen. Zu den nicht direkt zuordenbaren Kosten zählt auch die gemäß § 20 erlaubte Rücklagendotierung.
 (3) Die Summe der gemäß Abs. 1 direkt und Abs. 2 verhältnismäßig einem Rechnungskreis zugeordneten Kosten bilden die Gesamtkosten des Rechnungskreises. Die Summe der Gesamtkosten der Rechnungskreise 1 bis 4 bilden die Gesamtkosten der FMA.
 (4) Der Bund leistet pro Geschäftsjahr der FMA einen Beitrag von 4 600 000 Euro. Dieser Beitrag sowie Erträge, die nicht auf Grund des Ersatzes von Aufsichtskosten oder diesbezüglichen Vorauszahlungen oder gemäß Abs. 10 der FMA zufließen, sind von den Gesamtkosten der FMA abzuziehen. Der verbleibende Differenzbetrag ist in Anwendung der Verhältniszahlen gemäß Abs. 2 auf die Rechnungskreise 1 bis 4 aufzuteilen. Die sich hieraus je Rechnungskreis ergebenden Beträge stellen nach Abzug der auf Grund von Abs. 10 erhaltenen Bewilligungsgebühren jene Kosten dar, die von den der Aufsicht der FMA unterliegenden natürlichen und juristischen Personen gemäß den jeweiligen Kostenbestimmungen in den in § 2 genannten Gesetzen nach Vorschreibung durch die FMA zu ersetzen sind.
@@ -364,6 +368,7 @@ erreicht haben, ist abweichend vom ersten Satzteil jeweils dieser Teilbetrag in 
 (5d) Die FMA hat der Oesterreichischen Nationalbank für die Kosten ihrer Tätigkeit für den Bereich der Beaufsichtigung der Sicherungseinrichtungen gemäß § 5 Abs. 2 Z 4 ESAEG und § 6 ESAEG Erstattungsbeiträge zu leisten. Die Erstattungsbeiträge sind auf Grund der für das jeweils vorausgegangene Geschäftsjahr gemäß § 6 Abs. 6 ESAEG mitgeteilten Kosten der Aufsicht nach dem ESAEG zu bemessen und betragen höchstens 500 000 Euro. Die Erstattung erfolgt bis spätestens Ende März des nächstfolgenden Geschäftsjahres.
 (5e) Die FMA hat der Oesterreichischen Nationalbank für die Kosten ihrer Tätigkeiten gemäß § 26 Abs. 2 WPFG Erstattungsbeiträge zu leisten. Die Erstattungsbeiträge sind auf Grund der für das jeweils vorausgegangene Geschäftsjahr mitgeteilten Kosten der Aufsicht nach dem WPFG zu bemessen und betragen höchstens 500 000 Euro. Die Erstattung erfolgt bis spätestens Ende März des nächstfolgenden Geschäftsjahres.
 (5f) Die FMA hat der Oesterreichischen Nationalbank für die Kosten ihrer Aufgaben und Tätigkeiten nach dem MiCAVVG Erstattungsbeträge zu leisten. Die Erstattungsbeträge sind auf Grund der für das jeweils vorangegangene Geschäftsjahr gemäß § 22 Abs. 5 MiCAVVG mitgeteilten und der Wertpapieraufsicht zuzuordnenden Kosten zu bemessen. Die Erstattung erfolgt bis spätestens Ende März des nächstfolgenden Geschäftsjahres.
+(5g) Die FMA hat der Oesterreichischen Nationalbank für die Kosten ihrer Aufgaben und Tätigkeiten in Zusammenhang mit den gutachtlichen Äußerungen gemäß § 6 DORA-VG Erstattungsbeiträge zu leisten. Die Erstattungsbeiträge sind auf Grund der für das jeweils vorausgegangene Geschäftsjahr mitgeteilten Kosten gemäß § 6 Abs. 3 DORA-VG zu bemessen und betragen höchstens 500 000 Euro. Die Erstattung erfolgt bis spätestens Ende März des nächstfolgenden Geschäftsjahres.
 (6) Die FMA hat in den Kostenbescheiden gemäß Abs. 5 abzusprechen über:
 - 1. die Höhe der auf den einzelnen Kostenpflichtigen im jeweiligen Rechnungskreis entfallenden Kosten aus der Jahresabrechnung für das vorangegangene Geschäftsjahr;
 - 2. die für das vorangegangene Geschäftsjahr von ihm geleisteten Vorauszahlungen;
