@@ -296,7 +296,7 @@ ausüben.
 (5) Das der Veranlagungs- und Risikogemeinschaft zugeordnete Vermögen der in der Veranlagungs- und Risikogemeinschaft verbleibenden Anwartschafts- und Leistungsberechtigten darf nicht mit Verwaltungskosten belastet werden, die mit der Übertragung gemäß Abs. 1 zusammenhängen.
 
 ## § 11e
-<!-- {"label":"§ 11e","id":"NOR40209160","since":"2019-01-01","amended_by":"BGBl. I Nr. 81/2018"} -->
+<!-- {"label":"§ 11e","id":"NOR40263602","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Anforderungen an die Unternehmensführung**
 § 11e. (1) Die Pensionskasse hat über ein wirksames Unternehmensführungssystem zu verfügen, das eine solide und vorsichtige Führung der Pensionskasse gewährleistet und der Größenordnung, der Art, dem Umfang und der Komplexität der Tätigkeiten der Pensionskasse angemessen ist.
@@ -308,7 +308,7 @@ ausüben.
 - 4. gegebenenfalls die Auslagerung an Dritte
 schriftliche Leitlinien zu erstellen und zu implementieren. Diese Leitlinien sind bei wesentlichen Änderungen anzupassen und mindestens alle drei Jahre zu überprüfen.
 (4) Die Pensionskasse hat über ein wirksames internes Kontrollsystem zu verfügen, das Verwaltungs- und Rechnungslegungsverfahren sowie einen internen Kontrollrahmen umfasst und eine angemessene Berichterstattung gewährleistet.
-(5) Die Pensionskasse hat angemessene Vorkehrungen zu treffen und Notfallpläne zu entwickeln, um die Kontinuität und die Ordnungsmäßigkeit ihrer Tätigkeit zu gewährleisten. Zu diesem Zweck sind geeignete und angemessene Systeme, Verfahren und Ressourcen zu verwenden.
+(5) Die Pensionskasse hat angemessene Vorkehrungen zu treffen und Notfallpläne zu entwickeln, um die Kontinuität und die Ordnungsmäßigkeit ihrer Tätigkeit zu gewährleisten. Zu diesem Zweck hat die Pensionskasse auf geeignete und angemessene Systeme, Verfahren und Ressourcen zurückzugreifen sowie Netzwerk- und Informationssysteme einzurichten und diese gemäß der Verordnung (EU) 2022/2554 zu verwalten.
 
 ## § 11f
 <!-- {"label":"§ 11f","id":"NOR40209161","since":"2019-01-01","amended_by":"BGBl. I Nr. 81/2018"} -->
@@ -1504,7 +1504,7 @@ Die Frist für die Übermittlung der Daten betreffend das Geschäftsjahr 2019 be
 § 49a. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 49b
-<!-- {"label":"§ 49b","id":"NOR40243414","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
+<!-- {"label":"§ 49b","id":"NOR40263603","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Verweise und Verordnungen**
 § 49b. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
@@ -1519,11 +1519,12 @@ Die Frist für die Übermittlung der Daten betreffend das Geschäftsjahr 2019 be
 - 8. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1;
 - 9. Verordnung (EU) 2018/231 über die statistischen Berichtspflichten der Altersvorsorgeeinrichtungen (EZB/2018/2), ABl. Nr. L 45 vom 17.2.2018 S. 3;
 - 10. Verordnung (EU) 2019/2088 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor, ABl. Nr. L 17 vom 09.12.2019 S. 1, in der Fassung der Verordnung (EU) 2020/852, ABl. Nr. L 198 vom 22.06.2020 S. 13;
-- 11. Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088, ABl. Nr. L 198 vom 22.06.2020 S. 13.
+- 11. Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088, ABl. Nr. L 198 vom 22.06.2020 S. 13;
+- 12. Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011, ABl. Nr. L 333 vom 27.12.2022 S. 1.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden.
 
 ## § 49c
-<!-- {"label":"§ 49c","id":"NOR40243416","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
+<!-- {"label":"§ 49c","id":"NOR40263604","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Umsetzungshinweis**
 § 49c. (1) Durch das Bundesgesetz BGBl. Nr. 8/2005 wird die Richtlinie 2003/41/EG über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersversorgung, ABl. Nr. L 235 vom 23.09.2003, S 10, umgesetzt.
@@ -1532,6 +1533,7 @@ Die Frist für die Übermittlung der Daten betreffend das Geschäftsjahr 2019 be
 (4) Das Bundesgesetz BGBl. I Nr. 36/2022 dient dem Wirksamwerden
 - 1. der Verordnung (EU) 2019/2088 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor, ABl. Nr. L 17 vom 09.12.2019 S. 1, in der Fassung der Verordnung (EU) 2020/852, ABl. Nr. L 198 vom 22.06.2020 S. 13, und
 - 2. der Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088, ABl. Nr. L 198 vom 22.06.2020 S. 13.
+(5) Das Bundesgesetz BGBl. I Nr. 112/2024 dient der Umsetzung der Richtlinie (EU) 2022/2556 zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU, 2013/36/EU, 2014/59/EU, 2014/65/EU, (EU) 2015/2366 und (EU) 2016/2341 hinsichtlich der digitalen operationalen Resilienz im Finanzsektor, ABl. Nr. L 333 vom 27.12.2022 S. 153.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40062643","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
