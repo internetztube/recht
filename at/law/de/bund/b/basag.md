@@ -443,7 +443,7 @@ Die FMA als konsolidierende Aufsichtsbehörde kann bei der EBA beantragen, sie n
 (4) Bei der Festlegung der Stichtage gemäß § 20 Abs. 5 Z 15 und 16 unter den gemäß § 19 Abs. 2 letzter Satz genannten Umständen berücksichtigt die Abwicklungsbehörde die Frist für die Erfüllung der Anforderung gemäß § 70c BWG.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40234658","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 20","id":"NOR40263607","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Inhalt des Abwicklungsplans**
 § 20. (1) Im Rahmen der Erstellung des Abwicklungsplans zeigt die Abwicklungsbehörde alle wesentlichen Abwicklungshindernisse auf und erläutert, sofern dies erforderlich und verhältnismäßig ist, die relevanten Maßnahmen, mit denen diese Hindernisse nach Maßgabe des zweiten Hauptstücks beseitigt werden können.
@@ -456,7 +456,7 @@ Die FMA als konsolidierende Aufsichtsbehörde kann bei der EBA beantragen, sie n
 (5) Der Abwicklungsplan hat jedenfalls, soweit möglich mitsamt quantifizierten Angaben, zu umfassen:
 - 1. Eine zusammenfassende Darstellung der Hauptbestandteile des Plans;
 - 2. eine zusammenfassende Darstellung der seit Vorlage des letzten Abwicklungsplans eingetretenen wesentlichen Veränderungen innerhalb des Instituts;
-- 3. Ausführungen dazu, wie kritische Funktionen und Kerngeschäftsbereiche im erforderlichen Umfang rechtlich und wirtschaftlich von anderen Funktionen getrennt werden könnten, um ihre Fortführung nach einem Ausfall des Instituts sicherzustellen;
+- 3. Ausführungen dazu, wie kritische Funktionen und Kerngeschäftsbereiche im erforderlichen Umfang rechtlich und wirtschaftlich von anderen Funktionen getrennt werden könnten, um ihre Fortführung und die digitale operationale Resilienz nach einem Ausfall des Instituts sicherzustellen;
 - 4. eine Schätzung des Zeitrahmens für die Durchführung jedes der wesentlichen Aspekte des Plans;
 - 5. eine detaillierte Darstellung der gemäß Abs. 1 und § 27 vorgenommenen Bewertung der Abwicklungsfähigkeit;
 - 6. eine Beschreibung etwaiger gemäß § 29 verlangter Maßnahmen zum Abbau oder zur Beseitigung von Hindernissen für die Abwicklungsfähigkeit, die im Rahmen der gemäß § 27 vorgenommenen Bewertung festgestellt wurden;
@@ -473,7 +473,7 @@ Die FMA als konsolidierende Aufsichtsbehörde kann bei der EBA beantragen, sie n
 - 14. einen Plan für die Kommunikation mit den Medien und der Öffentlichkeit;
 - 15. die Anforderungen gemäß § 104 und § 105 sowie einen Stichtag für das Erreichen dieses Niveaus gemäß § 161 Abs. 5 bis 14;
 - 16. sofern eine Abwicklungsbehörde § 101 Abs. 6 bis 10 und 12 anwendet, einen Zeitplan für die Einhaltung durch die Abwicklungseinheit gemäß § 161 Abs. 5 bis 14;
-- 17. eine Beschreibung der wesentlichen Prozesse und Systeme zur Fortführung des Geschäftsbetriebs des Instituts;
+- 17. eine Beschreibung der wesentlichen Prozesse und Systeme zur Fortführung des Geschäftsbetriebs des Instituts, einschließlich der Netzwerk- und Informationssysteme gemäß der Verordnung (EU) 2022/2554;
 - 18. gegebenenfalls Stellungnahmen des Instituts zum Abwicklungsplan.
 Die Informationen gemäß Z 1 sind dem betroffenen Institut offenzulegen.
 (6) Die Abwicklungsbehörde kann von einem Institut oder einem Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 die Führung detaillierter Aufzeichnungen über Finanzkontrakte zu verlangen, deren Partei es ist. Die Abwicklungsbehörde kann eine Frist setzen, innerhalb deren das Institut oder das Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 in der Lage sein muss, die Aufzeichnungen vorzulegen; dabei sind auf alle Institute und alle Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 dieselben Fristen anzuwenden. Die Abwicklungsbehörde kann beschließen, verschiedene Fristen für verschiedene Arten von Finanzkontrakten gemäß § 2 Z 99 festzulegen. Dieser Absatz gilt unbeschadet der sonstigen Informationsrechte der FMA.
@@ -3082,7 +3082,7 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 § 163. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR40263608","since":"2024-07-20","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 164","id":"NOR40263614","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Verweise**
 § 164. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
@@ -3131,11 +3131,12 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 (13) § 20 Abs. 5 Z 3 und 17, Anlage zu § 9 Z 16, Anlage zu § 21 Z 14, 14a, Anlage zu § 27 Z 4 und Z 4a, § 164 Abs. 2 Z 11 und § 168 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 treten mit 17. Jänner 2025 in Kraft.
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR40250093","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
+<!-- {"label":"§ 168","id":"NOR40263610","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Umsetzungshinweis**
 § 168. (1) Mit dem Bundesgesetz BGBl. I Nr. 98/2021 wird die Richtlinie (EU) 2019/879 zur Änderung der Richtlinie 2014/59/EU in Bezug auf die Verlustabsorptions- und Rekapitalisierungskapazität von Kreditinstituten und Wertpapierfirmen und der Richtlinie 98/26/EG, ABl. Nr. L 150 vom 07.06.2019 S. 296, umgesetzt.
 (2) Mit dem Bundesgesetz BGBl. I Nr. 237/2022 wird die Richtlinie (EU) 2019/2034 über die Beaufsichtigung von Wertpapierfirmen und zur Änderung der Richtlinien 2002/87/EG, 2009/65/EG, 2011/61/EG, 2013/36/EU, 2014/59/EU und 2014/65/EU, ABl. Nr. L 314 vom 05.12.2019 S. 64, in der Fassung der Berichtigung ABl. Nr. L 214 vom 17.06.2021 S. 74, umgesetzt.
+(3) Das Bundesgesetz BGBl. I Nr. 112/2024 dient der Umsetzung der Richtlinie (EU) 2022/2556 zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU, 2013/36/EU, 2014/59/EU, 2014/65/EU, (EU) 2015/2366 und (EU) 2016/2341 hinsichtlich der digitalen operationalen Resilienz im Finanzsektor, ABl. Nr. L 333 vom 27.12.2022 S. 153.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195726","since":"2017-07-27"} -->
@@ -3152,7 +3153,7 @@ Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der
 - 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40167116","since":"2015-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40263611","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Anlage zu § 9**
 **Informationen, die im Sanierungsplan enthalten sein müssen**
@@ -3172,14 +3173,14 @@ Der Sanierungsplan hat insbesondere zu enthalten:
 - 13. eine Aufstellung der Regelungen und Maßnahmen zur Restrukturierung der Verbindlichkeiten;
 - 14. eine Aufstellung der Regelungen und Maßnahmen zur Restrukturierung von Geschäftsbereichen;
 - 15. eine Aufstellung der Regelungen und Maßnahmen, die zur Aufrechterhaltung des Zugangs zu den Finanzmarktinfrastrukturen erforderlich sind;
-- 16. eine Aufstellung der Regelungen und Maßnahmen, die zur Fortführung des Geschäftsbetriebes des Instituts, einschließlich Infrastrukturen und IT-Diensten, erforderlich sind;
+- 16. eine Aufstellung der Regelungen und Maßnahmen, die zur Fortführung des Geschäftsbetriebs des Instituts, einschließlich der gemäß der Verordnung (EU) 2022/2554 eingerichteten und verwalteten Netzwerk- und Informationssysteme, erforderlich sind;
 - 17. eine Aufstellung der vorbereitenden Maßnahmen zur Erleichterung der Veräußerung von Vermögenswerten oder Geschäftsbereichen innerhalb eines für die Wiederherstellung der finanziellen Solidität angemessenen Zeitrahmens;
 - 18. eine Aufstellung sonstiger Managementmaßnahmen oder strategien zur Wiederherstellung der finanziellen Solidität und der voraussichtlichen finanziellen Auswirkungen dieser Maßnahmen und Strategien;
 - 19. eine Aufstellung der vorbereitenden Maßnahmen, die das Institut getroffen hat oder zu treffen beabsichtigt, um die Durchführung des Sanierungsplans zu erleichtern, einschließlich der für eine rechtzeitige Rekapitalisierung des Instituts erforderlichen Maßnahmen;
 - 20. eine Reihe von Indikatoren, mit deren Hilfe festgestellt wird, wann die im Plan genannten geeigneten Maßnahmen getroffen werden können.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40234706","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"Anl. 2","id":"NOR40263612","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Anlage zu § 21**
 **Informationen, die die Abwicklungsbehörde für die Erstellung und Fortschreibung von Abwicklungsplänen bei den Instituten anfordern kann**
@@ -3197,7 +3198,8 @@ Für die Erstellung und Fortschreibung von Abwicklungsplänen kann die Abwicklun
 - 11. Angaben zu allen Systemen, über die das Institut ein zahlen- oder wertmäßig wesentliches Geschäftsvolumen abwickelt, einschließlich Zuordnung zu den jeweiligen juristischen Personen, kritischen Operationen und Kerngeschäftsbereichen des Instituts;
 - 12. Angaben zu allen Zahlungs-, Clearing- oder Settlement-Systemen, bei denen das Institut direkt oder indirekt Mitglied ist, einschließlich Zuordnung zu den jeweiligen juristischen Personen, kritischen Operationen und Kerngeschäftsbereichen des Instituts;
 - 13. eine detaillierte Aufstellung und Beschreibung der wichtigsten vom betreffenden Institut – unter anderem für das Risikomanagement und für die Berichterstattung in den Bereichen Rechnungslegung, Finanzen und Regulierung – genutzten Management-Informationssysteme, einschließlich Zuordnung zu den jeweiligen juristischen Personen, kritischen Operationen und Kerngeschäftsbereichen des Instituts;
-- 14. Angaben zu den Eigentümern der in Z 13 genannten Systeme, zu entsprechenden Dienstgütevereinbarungen und zu Software, Systemen oder Lizenzen, einschließlich Zuordnung zu den jeweiligen juristischen Personen, kritischen Operationen und Kerngeschäftsbereichen des Instituts;
+- 14. Angaben zu den Eigentümern der in Z 13 genannten Systeme, zu entsprechenden Dienstgütevereinbarungen und zu Software, Systemen oder Lizenzen, einschließlich Zuordnung zu den jeweiligen juristischen Personen, kritischen Operationen und Kerngeschäftsbereichen des Instituts, sowie Angaben zu kritischen IKT-Drittdienstleistern im Sinne des Art. 3 Nr. 23 der Verordnung (EU) 2022/2554;
+- 14a. Ergebnisse der von Instituten im Einklang mit der Verordnung (EU) 2022/2554 durchgeführten Tests der digitalen operationalen Resilienz;
 - 15. eine Aufstellung und Zuordnung der verschiedenen juristischen Personen und ihrer Verbindungen und Abhängigkeiten untereinander, beispielsweise:
   - a) gemeinsame oder gemeinsam eingesetzte Mitarbeiter, Einrichtungen und Systeme;
   - b) Kapital-, Finanzierungs- oder Liquiditätsregelungen;
@@ -3212,7 +3214,7 @@ Für die Erstellung und Fortschreibung von Abwicklungsplänen kann die Abwicklun
 - 21. Angaben zur Belastung von Vermögenswerten, zu flüssigen Mitteln, außerbilanziellen Tätigkeiten, Absicherungsstrategien und Buchungspraktiken.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40234707","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"Anl. 3","id":"NOR40263613","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
 
 **Anlage zu § 27**
 **Aspekte, die die Abwicklungsbehörde bei der Bewertung der Abwicklungsfähigkeit eines Instituts mit einzubeziehen hat**
@@ -3221,7 +3223,8 @@ Im Zusammenhang mit der Bewertung der Abwicklungsfähigkeit einer Gruppe wird be
 - 1. Inwieweit das Institut in der Lage ist, Kerngeschäftsbereiche und kritische Operationen juristischen Personen zuzuordnen;
 - 2. inwieweit Rechts- und Unternehmensstrukturen auf Kerngeschäftsbereiche und kritische Operationen abgestimmt sind;
 - 3. inwieweit Regelungen bestehen, mit denen sichergestellt wird, dass Personal, Infrastrukturen, Finanzierung, Liquidität und Kapital im erforderlichen Maß vorhanden sind, um die Kerngeschäftsbereiche und kritischen Operationen zu stützen und aufrechtzuerhalten;
-- 4. inwieweit die vom Institut geschlossenen Dienstleistungsvereinbarungen im Fall einer Abwicklung des Instituts in vollem Umfang durchsetzbar sind;
+- 4. inwieweit die vom Institut geschlossenen Dienstleistungsvereinbarungen, einschließlich vertraglichen Vereinbarungen über die Nutzung von IKT-Dienstleistungen, solide und im Fall einer Abwicklung des Instituts in vollem Umfang durchsetzbar sind;
+- 4a. die digitale operationale Resilienz derjenigen Netzwerk- und Informationssysteme, die die kritischen Funktionen und Kerngeschäftsbereiche des Instituts unterstützen, wobei Berichte über schwerwiegende IKT-bezogene Vorfälle und die Ergebnisse der entsprechend der Verordnung (EU) 2022/2554 durchgeführten Tests der digitalen operationalen Resilienz zu berücksichtigen sind;
 - 5. inwieweit die Unternehmensverfassung des Instituts angemessen ist, um die internen Strategien des Instituts in Bezug auf getroffene Dienstgütevereinbarungen umzusetzen und deren Einhaltung sicherzustellen;
 - 6. inwieweit das Institut für den Fall einer Ausgliederung kritischer Funktionen oder Kerngeschäftsbereiche über ein Verfahren für die Übertragung der im Rahmen von Dienstgütevereinbarungen erbrachten Dienste auf Dritte verfügt;
 - 7. inwieweit Notfallpläne und maßnahmen bestehen, die einen dauerhaften Zugang zu Zahlungs- und Abrechnungssystemen sicherstellen;
