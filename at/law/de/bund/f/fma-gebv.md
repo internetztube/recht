@@ -74,7 +74,7 @@ language_status: "official"
 (23) Der 2. Teil 2. Hauptstück 3. Abschnitt TP III.A.16., TP III.B.7., TP III.B.8., TP III.C.20., TP III.C.24., TP III.M.2. und TP III.O.1. bis TP III.O.21. samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 388/2024 tritt mit 30. Dezember 2024 in Kraft. Der 2. Teil 2. Hauptstück 1. Abschnitt TP I.A.94. bis TP I.A.111. in der Fassung der Verordnung BGBl. II Nr. 388/2024 tritt mit 1. Jänner 2025 in Kraft. Der 2. Teil 2. Hauptstück 5. Abschnitt TP V.C.1. samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 388/2024 tritt mit 17. Jänner 2025 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40267431","since":"2025-01-01","amended_by":"BGBl. II Nr. 388/2024"} -->
+<!-- {"label":"Anl. 1","id":"NOR40267432","since":"2025-01-17","amended_by":"BGBl. II Nr. 388/2024"} -->
 
 **2. Teil**
 **Gebühren**
@@ -572,7 +572,7 @@ language_status: "official"
 | b) | Buchstabe a, c und e | 6 000 |
 | c) | Buchstabe b | 7 500 |
 | III.O.20. | Bearbeitung der Anzeige der Erbringung von Kryptowerte-Dienstleistungen durch eine OGAW-Verwaltungsgesellschaft oder einen Verwalter alternativer Investmentfonds (AIFM) gemäß Art. 59 Abs. 1 Buchstabe b in Verbindung mit Art. 60 Abs. 5 der Verordnung (EU) 2023/1114 | 2 000 |
-| III.O.21. | Bearbeitung der Anzeige der Erbringung von Kryptowerte-Dienstleistungen durch einen Marktbetreiber gemäß Art. 59 Abs. 1 Buchstabe b in Verbindung mit Art. 60 Abs. 6 der Verordnung (EU) 2023/1114 | 2 000“ |
+| III.O.21. | Bearbeitung der Anzeige der Erbringung von Kryptowerte-Dienstleistungen durch einen Marktbetreiber gemäß Art. 59 Abs. 1 Buchstabe b in Verbindung mit Art. 60 Abs. 6 der Verordnung (EU) 2023/1114 | 2 000 |
 **4. Abschnitt**
 **Rechnungskreis 4 (Pensionskassenaufsicht)**
 **Pensionskassengesetz**
@@ -591,6 +591,13 @@ language_status: "official"
 | V.B.1. | Entscheidung über Registrierung eines PEPP gemäß Art. 6 Abs. 4 der Verordnung (EU) 2019/1238 über ein Paneuropäisches Privates Pensionsprodukt (PEPP), ABl. Nr. L 198 vom 25.07.2019 S. 1 | 2 000 |
 | V.B.2. | Unterrichtung über den Eingang der Anzeigeunterlagen zur Dienstleistungserbringung bei der zuständigen Behörde des Aufnahmemitgliedstaates gemäß Art. 15 Abs. 3 der Verordnung (EU) 2019/1238 | 250 |
 | V.B.3. | Unterrichtung über den Eingang der Anzeigeunterlagen zu Unterkonten bei der zuständigen Behörde des Aufnahmemitgliedstaates gemäß Art. 21 Abs. 5 der Verordnung (EU) 2019/1238 | 200 |
+**DORA (Digital Operational Resilience Act) – Verordnung (EU) 2022/2554**
+| Tarifpost | Gegenstand | Euro |
+| V.C.1. | Ausstellung einer Bescheinigung gemäß Art. 26 Abs. 7 der Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011, ABl. Nr. L 333 vom 27.12.2022 S. 1, |
+| a) | wenn die Bescheinigung einem Kreditinstitut gemäß § 2 Z 1 des DORA-Vollzugsgesetzes (DORA-VG), BGBl. I Nr. 112/2024, ausgestellt wird | 30 000 |
+| b) | wenn die Bescheinigung einem Versicherungsunternehmen gemäß § 2 Z 12 DORA-VG ausgestellt wird | 25 000 |
+| c) | wenn die Bescheinigung einer Marktinfrastruktur gemäß § 2 Z 6 (Zentralverwahrer), 7 (zentrale Gegenparteien) oder 8 (Handelsplätze) DORA-VG ausgestellt wird | 20 000 |
+| d) | wenn die Bescheinigung einem nicht in lit. a bis c genannten Rechtsträger gemäß § 2 DORA-VG ausgestellt wird | 18 000 |
 **3. Teil**
 **Verwaltungskostenbeiträge**
 **Auskunftsbescheide**
