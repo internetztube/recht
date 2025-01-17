@@ -13,7 +13,7 @@ language_status: "official"
 # FMA-Incoming-Plattformverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40266740","since":"2024-12-05","amended_by":"BGBl. II Nr. 342/2024"} -->
+<!-- {"label":"§ 1","id":"NOR40266742","since":"2025-01-17","amended_by":"BGBl. II Nr. 342/2024"} -->
 
 **Ausschließliche elektronische Einbringung**
 § 1. (1) Die Anzeigen, Übermittlungen, Unterrichtungen, das Zur-Kenntnis-Bringen und das Vorlegen gemäß folgender Bestimmungen haben in elektronischer Form im Wege der Incoming-Plattform der FMA zu erfolgen:
@@ -38,7 +38,7 @@ language_status: "official"
 - 16. § 29 Abs. 1 Z 3, 4, 8 und 11 des Pfandbriefgesetzes – PfandBG, BGBl. I Nr. 199/2021;
 - 17. § 10 Abs. 3 des MiCA-Verordnung-Vollzugsgesetzes – MiCA-VVG, BGBl. I Nr. 111/2024;
 - 17a. Art. 4 Abs. 3 dritter Unterabsatz, Art. 8 Abs. 1 und 2, Art. 12 Abs. 2, Art. 16 Abs. 2 zweiter Unterabsatz, Art. 17 Abs. 1 Buchstabe a und b, Art. 18 Abs. 1, Art. 23 Abs. 4, Art. 24 Abs. 1 zweiter Unterabsatz, Art. 25 Abs. 1 und Abs. 2 zweiter Unterabsatz, Art. 29 Abs. 5, Art. 33, Art. 34 Abs. 2 und Abs. 7, Art. 36 Abs. 10, Art. 41 Abs. 1 und 2, Art. 44 Abs. 1, Art 46 Abs. 2, Art. 47 Abs. 3, Art. 48 Abs. 1, Abs. 6 und 7, Art. 51 Abs. 12, Art. 53 Abs. 5, Art. 55 zweiter und dritter Unterabsatz, Art. 57 Abs. 1, Art. 60 Abs. 1 bis 6, Art. 62, Art. 65 Abs. 1, Art. 69, Art. 83 Abs. 1 und 2 und Art. 85 Abs. 2 der Verordnung (EU) 2023/1114 über Märkte für Kryptowerte und zur Änderung der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 1095/2010 sowie der Richtlinien 2013/36/EU und (EU) 2019/1937, ABl. Nr. L 150 vom 09.06.2023 S. 40, in der Fassung der Verordnung (EU) 2023/2869, ABl. Nr. L 2023/2869 vom 20.12.2023;
-(Anm.: Z 18 tritt mit 17.1.2025 in Kraft)
+- 18. Art. 11 Abs. 9 und 10, Art. 19 Abs. 4, Art. 26 Abs. 6, Art. 28 Abs. 3 und Art. 45 Abs. 3 der Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011, ABl. Nr. L 333 vom 27.12.2022 S. 1.
 (1a) Die Anzeigen, Übermittlungen, Unterrichtungen, das Zur-Kenntnis-Bringen und das Vorlegen gemäß folgender Bestimmungen haben in elektronischer Form im Wege des IMAS Portals zu erfolgen:
 - 1. § 28a Abs. 4 und § 73 Abs. 1 Z 3, 8, 11, Abs. 1a und Abs. 1b Z 1 und 2 BWG, soweit es sich um Einbringungen anlässlich von Änderungen in der Person bei einem bedeutenden beaufsichtigten Unternehmen gemäß Art. 2 Nr. 16 der Verordnung (EU) Nr. 468/2014 zur Einrichtung eines Rahmenwerks für die Zusammenarbeit zwischen der Europäischen Zentralbank und den nationalen zuständigen Behörden und den nationalen benannten Behörden innerhalb des einheitlichen Aufsichtsmechanismus (SSM-Rahmenverordnung) (EZB/2014/17), ABl. Nr. L 141 vom 14.05.2014 S. 1, in der Fassung der Berichtigung ABl. Nr. L 65 vom 08.03.2018 S. 49, handelt;
 - 2. § 9 Abs. 5, § 10 Abs. 2, 5 und 6 sowie § 25 Abs. 5 BWG, soweit die Anzeigepflicht ein bedeutendes beaufsichtigtes Unternehmen gemäß Art. 2 Nr. 16 der Verordnung (EU) Nr. 468/2014 trifft.
