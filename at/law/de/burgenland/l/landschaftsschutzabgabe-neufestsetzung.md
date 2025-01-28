@@ -13,15 +13,16 @@ language_status: "official"
 # Landschaftsschutzabgabe, Neufestsetzung
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40025201","since":"2023-01-01"} -->
+<!-- {"label":"§ 1","id":"LBG40027629","since":"2025-01-28","amended_by":"LGBl. Nr. 8/2025"} -->
 
 **§ 1**
 **Höhe der Landschaftsschutzabgabe**
-Die Höhe der Landschaftsschutzabgabe beträgt 0,48 Euro pro m3 des verwerteten Materials.
+Die Höhe der Landschaftsschutzabgabe beträgt 0,52 Euro pro m3 des verwerteten Materials.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40025202","since":"2023-01-01"} -->
+<!-- {"label":"§ 2","id":"LBG40027630","since":"2025-01-28","amended_by":"LGBl. Nr. 8/2025"} -->
 
 **§ 2**
-**Inkrafttreten**
-Diese Verordnung tritt mit 1. Jänner 2023 in Kraft.
+**Inkrafttreten, Außerkrafttreten**
+(1) Diese Verordnung tritt mit 1. Jänner 2023 in Kraft.
+(2) § 1 in der Fassung der Verordnung LGBl. Nr. 8/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
