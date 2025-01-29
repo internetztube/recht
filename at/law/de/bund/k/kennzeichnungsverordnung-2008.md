@@ -13,12 +13,12 @@ language_status: "official"
 # Kennzeichnungsverordnung 2008
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40213027","since":"2019-02-02","amended_by":"BGBl. II Nr. 35/2019"} -->
+<!-- {"label":"§ 1","id":"NOR40268044","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Allgemeine Bestimmungen**
 § 1. (1) Arzneispezialitäten, die gemäß § 7 Arzneimittelgesetz, BGBl. Nr. 185/1983, in der geltenden Fassung, der Zulassung bzw. gemäß §§ 11 und 12 Arzneimittelgesetz der Registrierung unterliegen, dürfen nur in Verkehr gebracht werden, wenn sie auf den Primärverpackungen und Außenverpackungen gekennzeichnet sind.
 (2) Soweit die §§ 29 bis 50 nichts anderes bestimmen, hat die Kennzeichnung zumindest allen Angaben gemäß den §§ 3 bis 28 zu entsprechen.
-(3) Diese Verordnung gilt nicht für Arzneispezialitäten, die gemäß § 61 Abs. 1 Z 1 und 2 des Arzneimittelgesetzes nicht in den vorgesehenen Handelspackungen abgegeben werden. Für Arzneispezialitäten, die gemäß § 61 Abs. 1 Z 3 (Fütterungsarzneimittel) und Z 4 (medizinische Gase) Arzneimittelgesetz abgegeben werden, gilt diese Verordnung mit der Maßgabe, dass die Kennzeichnung auf einem Begleitpapier enthalten sein muss, das dem Verbraucher oder Anwender bei der Abgabe der Arzneispezialität zu übergeben ist.
+(3) Diese Verordnung gilt nicht für Arzneispezialitäten, die gemäß § 61 Abs. 1 Z 1 und 2 des Arzneimittelgesetzes nicht in den vorgesehenen Handelspackungen abgegeben werden. Für Arzneispezialitäten, die gemäß § 61 Abs. 1 Z 4 (medizinische Gase) Arzneimittelgesetz abgegeben werden, gilt diese Verordnung mit der Maßgabe, dass die Kennzeichnung auf einem Begleitpapier enthalten sein muss, das dem Verbraucher oder Anwender bei der Abgabe der Arzneispezialität zu übergeben ist.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40098605","since":"2008-05-29"} -->
@@ -104,10 +104,10 @@ Dieses Arzneimittel kann die Reaktionsfähigkeit und Verkehrstüchtigkeit beeint
 (2) Als Maschinen gemäß Abs. 1 gelten alle Geräte, deren Bedienen ein gewisses Ausmaß an Reaktions- bzw. Konzentrationsfähigkeit erfordert.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40098617","since":"2008-05-29"} -->
+<!-- {"label":"§ 14","id":"NOR40268045","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 § 14. (1) Arzneispezialitäten, die auf Grund ihrer besonderen Beschaffenheit Maßnahmen im Hinblick auf ihre zweckdienliche oder sichere Anwendung erfordern, sind durch entsprechende Anwendungs- oder Warnhinweise zu kennzeichnen.
-(2) Ist eine Arzneispezialität durch den Apotheker oder Arzt, Zahnarzt bzw. Tierarzt gebrauchsfertig zu machen, hat der Hinweis zu lauten: „Die Zubereitung hat durch den Apotheker oder Arzt zu erfolgen“. Diesem ist die Aufschrift: „Gebrauchsfertig gemacht am/um:“ und die Angabe „Nach Zubereitung innerhalb von ... Stunden/Tagen/Monaten zu verwenden“ anzufügen.
+(2) Ist eine Arzneispezialität durch den Apotheker, Arzt oder Zahnarzt gebrauchsfertig zu machen, hat der Hinweis zu lauten: „Die Zubereitung hat durch den Apotheker oder Arzt zu erfolgen“. Diesem ist die Aufschrift: „Gebrauchsfertig gemacht am/um:“ und die Angabe „Nach Zubereitung innerhalb von ... Stunden/Tagen/Monaten zu verwenden“ anzufügen.
 (3) Ist eine Arzneispezialität durch den Verbraucher nach dem ersten Öffnen gebrauchsfertig zu machen, hat der Hinweis gegebenenfalls zu lauten: „Gebrauchsfertig gemacht am/um:“. Diesem ist die Aufschrift: „Nach Zubereitung innerhalb von ... Stunden/Tagen/Monaten zu verwenden“ anzufügen.
 (4) Besondere Warnhinweise, die entsprechend Art. 65 lit. a der Richtlinie 2001/83/EG in der Fassung der Richtlinien 2004/24/EG und 2004/27/EG in die Gebrauchsinformation aufzunehmen sind, sind nach den Vorgaben des Bundesamtes für Sicherheit im Gesundheitswesen auch in der Kennzeichnung anzugeben.
 
@@ -183,11 +183,11 @@ voranzustellen. Weitere geeignete und allgemein verständliche Abkürzungen wie 
 § 24. Bei Arzneispezialitäten, die ohne ärztliche Verschreibung abgegeben werden dürfen, hat die Kennzeichnung Angaben über alle in der Gebrauchsinformation angeführten Anwendungsgebiete zu enthalten. Die Verwendung von Überbegriffen ist zulässig.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40098628","since":"2008-05-29"} -->
+<!-- {"label":"§ 25","id":"NOR40268046","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Information in Braille-Schrift**
-§ 25. (1) Bei Arzneispezialitäten, die zur Anwendung beim Menschen bestimmt sind, hat die Außenverpackung in Braille-Schrift den Namen der Arzneispezialität gefolgt von der Stärke zu enthalten.
-(2) Bei Arzneispezialitäten, die zur Anwendung beim Menschen bestimmt sind und die nur in einer Stärke erhältlich sind, kann die Außenverpackung in Braille-Schrift nur den Namen der Arzneispezialität ohne die Angabe der Stärke enthalten.
+§ 25. (1) Die Außenverpackung hat in Braille-Schrift den Namen der Arzneispezialität gefolgt von der Stärke zu enthalten.
+(2) Bei Arzneispezialitäten, die nur in einer Stärke erhältlich sind, kann die Außenverpackung in Braille-Schrift nur den Namen der Arzneispezialität ohne die Angabe der Stärke enthalten.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40098629","since":"2008-05-29"} -->
@@ -254,34 +254,6 @@ voranzustellen. Weitere geeignete und allgemein verständliche Abkürzungen wie 
 <!-- {"label":"§ 33","id":"NOR40098636","since":"2008-05-29"} -->
 
 § 33. Bei registrierten homöopathischen Arzneispezialitäten ist auf den Außenverpackungen und den Primärverpackungen der wissenschaftliche Name der Ursubstanz bzw. Ursubstanzen und deren Verdünnung anzugeben. Dabei sind die im Europäischen Arzneibuch oder in Ermangelung dessen in einem in den derzeit offiziell gebräuchlichen Pharmakopöen der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum enthaltenen Symbole zu verwenden. Setzt sich die Arzneispezialität aus zwei oder mehr Ursubstanzen zusammen, so kann der wissenschaftliche Name der Ursubstanzen durch einen Phantasienamen ersetzt werden.
-
-## § 34
-<!-- {"label":"§ 34","id":"NOR40213032","since":"2019-02-02"} -->
-
-**Arzneispezialitäten für Tiere, Wartezeit**
-§ 34. (1) Bei Arzneispezialitäten zur ausschließlichen Anwendung an Tieren hat die Kennzeichnung die Worte „für Tiere“ unter Angabe der Zieltierarten zu enthalten.
-(2) Bei Arzneispezialitäten zur Anwendung an Tieren, aus denen Lebensmittel oder Arzneimittel gewonnen werden können, hat die Kennzeichnung die Wartezeit oder den Hinweis „Wartezeit: nicht erforderlich“ zu enthalten.
-(3) Die Wartezeit ist in Tagen, berechnet nach dem Zeitpunkt der letzten Anwendung, anzugeben. Gesondert anzugeben sind
-- 1. unterschiedliche Wartezeiten für verschiedene Tierarten, und
-- 2. Wartezeiten für tierisches Gewebe und tierische Produkte wie Milch und Eier.
-Diesen Angaben ist die Bezeichnung „Wartezeit“ voranzustellen.
-(4) Arzneispezialitäten zur ausschließlichen Anwendung an Tieren, aus denen keine Lebensmittel oder Arzneimittel gewonnen werden, sind durch den Hinweis „Nicht bei Tieren anwenden, die der Gewinnung von Lebensmitteln oder Arzneimitteln dienen“ zu kennzeichnen.
-(5) Arzneispezialitäten, die Fütterungsarzneimittel sind, sind gemäß dem Futtermittelgesetz 1999, BGBl. I Nr. 139/1999, in der geltenden Fassung, und durch den Hinweis „Fütterungsarzneimittel“ zu kennzeichnen.
-(6) Arzneispezialitäten, die Fütterungsarzneimittel-Vormischungen sind, sind
-- 1. gemäß dem Futtermittelgesetz 1999,
-- 2. durch Angabe von Art und Menge der im Futtermittelanteil enthaltenen Bestandteile, und
-- 3. durch den Hinweis „Fütterungsarzneimittel-Vormischung“
-zu kennzeichnen.
-(7) Als kleinvolumige Abpackungen gelten bei Tierarzneispezialitäten Abpackungen, deren Rauminhalt 20 ml nicht übersteigt.
-(8) Kleinvolumige Abpackungen müssen, sofern es sich um Primärverpackungen handelt, zumindest durch Angaben gemäß § 3 (Bezeichnung), gegebenenfalls Angaben zu den Zieltierarten, § 4, § 5 (qualitative und quantitative Zusammensetzung), § 10 (Inhalt nach Gewicht, Volumen oder Einheit), § 11 (Hinweise zur und Art(en) der Anwendung), § 34 (Wartezeit), § 15 (Verfalldatum), § 20 (Chargenbezeichnung), und der Kurzbezeichnung des Zulassungsinhabers gekennzeichnet sein. Bei Arzneispezialitäten zur Injektion hat die Kennzeichnung zutreffendenfalls die Angabe des Lösungsmittels zu enthalten, sofern es sich nicht um Aqua ad injectionem handelt.
-(9) Primärverpackungen in Form von Blisterpackungen müssen, sofern es sich um Innenverpackungen handelt, zumindest durch Angaben gemäß § 3 (Bezeichnung), § 4, § 18 Abs. 1 Z 1 (Name des Zulassungsinhabers bzw. Registrierungsinhabers), § 15 (Verfalldatum) und § 20 (Chargenbezeichnung) gekennzeichnet sein.
-(10) Bei den Angaben gemäß § 3 muss die Darreichungsform nicht angegeben werden, wenn dadurch die Arzneimittelsicherheit nicht gefährdet ist.
-(11) Sofern aus der Bezeichnung gemäß Abs. 8 und 9 und gegebenenfalls aus den Angaben zu den Zieltierarten gemäß Abs. 8 nicht hervorgeht, dass es sich um eine Arzneispezialität zur ausschließlichen Anwendung an Tieren handelt, hat die Kennzeichnung die Worte „Für Tiere“ zu enthalten.
-
-## § 35
-<!-- {"label":"§ 35","id":"NOR40098638","since":"2008-05-29"} -->
-
-§ 35. Bei Tierarzneispezialitäten gilt die Verpflichtung gemäß § 4 nur für solche Arzneispezialitäten, die nicht mehr als einen Wirkstoff enthalten.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40098639","since":"2008-05-29"} -->
@@ -364,17 +336,17 @@ zu kennzeichnen.
 § 47. Dentalarzneimittel sind durch den Hinweis „Dentalarzneimittel“ zu kennzeichnen. Dieser Hinweis darf entfallen, wenn aus der Bezeichnung der Arzneispezialität eindeutig zu entnehmen ist, dass es sich um ein Dentalarzneimittel handelt.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40098651","since":"2008-05-29"} -->
+<!-- {"label":"§ 48","id":"NOR40268047","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Ärztemuster**
-§ 48. (1) Sofern Arzneispezialitäten dazu bestimmt sind, als Muster von zugelassenen Arzneispezialitäten gemäß § 58 Arzneimittelgesetz an Ärzte, Zahnärzte, Tierärzte und Dentisten abgegeben zu werden, hat die Kennzeichnung den deutlich lesbaren und nicht entfernbaren Hinweis „Unverkäufliches Ärztemuster“ zu enthalten.
+§ 48. (1) Sofern Arzneispezialitäten dazu bestimmt sind, als Muster von zugelassenen Arzneispezialitäten gemäß § 58 Arzneimittelgesetz an Ärzte, Zahnärzte und Dentisten abgegeben zu werden, hat die Kennzeichnung den deutlich lesbaren und nicht entfernbaren Hinweis „Unverkäufliches Ärztemuster“ zu enthalten.
 (2) Die Nichtentfernbarkeit ist dann sichergestellt, wenn bereits der Versuch des Entfernens zu einer irreversiblen Zerstörung der Handelspackung führt.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40098652","since":"2008-05-29"} -->
+<!-- {"label":"§ 49","id":"NOR40268048","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Europäische Union**
-§ 49. Arzneispezialitäten im Sinne der Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung von Gemeinschaftsverfahren für die Genehmigung und Überwachung von Human- und Tierarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur (ABl. EU Nr. L 136 S. 1) sind – mit Ausnahme länderspezifischer Angaben – vom Geltungsbereich dieser Verordnung ausgenommen.
+§ 49. Arzneispezialitäten im Sinne der Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung der Verfahren der Union für die Genehmigung und Überwachung von Humanarzneimittel und zur Errichtung einer Europäischen Arzneimittel-Agentur (ABl. EU Nr. L 136 S. 1) sind – mit Ausnahme länderspezifischer Angaben – vom Geltungsbereich dieser Verordnung ausgenommen.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40098653","since":"2008-05-29"} -->
@@ -406,12 +378,12 @@ Wenn Primärverpackung und Außenverpackung fest verbunden sind, ist die Kennzei
 (7) Sofern es sich bei Prüfpräparaten um zugelassene oder registrierte Arzneispezialitäten handelt, die ohne zusätzliche Herstellungsmaßnahmen zur Verwendung in der klinischen Prüfung bestimmt sind, kann auf besondere Kennzeichnungen auf der Primärverpackung und Außenverpackung nach den Abs. 2 bis 6 verzichtet werden, soweit es das Konzept der klinischen Prüfung erlaubt. Angaben nach Abs. 1 können auch in einem Begleitdokument aufgeführt werden.
 
 ## § 50a
-<!-- {"label":"§ 50a","id":"NOR40213034","since":"2019-02-02","amended_by":"BGBl. II Nr. 35/2019"} -->
+<!-- {"label":"§ 50a","id":"NOR40268049","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Identifizierungserfordernisse für bestimmte Arzneispezialitäten**
 § 50a. (1) Arzneispezialitäten gemäß § 26 Abs. 1 des Arzneimittelgesetzes,
 - 1. die unter Verwendung von menschlichem Blut oder Blutplasma als Ausgangsstoff hergestellt wurden, mit Ausnahme solcher Arzneispezialitäten, die diese Voraussetzung ausschließlich dadurch erfüllen, dass sie Humanalbumin als Hilfsstoff zur Stabilisierung enthalten, und
-- 2. Impfstoffe zur Anwendung am Menschen sowie Impfstoffe zur Anwendung an Hunden, Katzen und Pferden
+- 2. Impfstoffe
 dürfen gemäß § 57 Arzneimittelgesetz nur abgegeben werden, wenn den Anforderungen der §§ 50b und 50c entsprechende Selbstklebeetiketten der Handelspackung beigefügt sind.
 (2) Die Anzahl der gemäß Abs. 1 der Handelspackung beizufügenden Selbstklebeetiketten hat der in der Handelspackung enthaltenen Stückzahl oder der Zahl der möglichen Einzeldosierungen zu entsprechen.
 (3) Die Beifügung nach Abs. 1 hat durch Anbringung an die Innenverpackung zu erfolgen.
@@ -430,10 +402,11 @@ dürfen gemäß § 57 Arzneimittelgesetz nur abgegeben werden, wenn den Anforder
 § 50c. Die Selbstklebeetiketten gemäß § 50a haben – insbesondere im Hinblick auf Haftbarkeit sowie Abrieb- und Ausbleichfestigkeit – aus geeignetem Material, das die Dokumentationsfunktion gewährleistet, zu bestehen und in geeigneter Größe die Informationen gemäß § 50b in deutlich sicht- und lesbarer Form zu enthalten. Die Schriftgröße (Höhe der Großbuchstaben) hat zumindest 1,6 mm zu betragen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40098654","since":"2008-05-29"} -->
+<!-- {"label":"§ 51","id":"NOR40268050","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Übergangs- und Schlussbestimmungen**
 § 51. (1) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Gesundheit und Umweltschutz vom 15. Oktober 1984 über die Kennzeichnung von Arzneispezialitäten, BGBl. Nr. 402/1984, zuletzt geändert durch BGBl. Nr. 193/1995, außer Kraft.
+(2) § 1 Abs. 3, § 14 Abs. 2, § 25 Abs. 1 und 2, § 48 Abs. 1, § 49 und § 50a Abs. 1 Z 2 in der Fassung der Verordnung BGBl. II Nr. 10/2025 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten die §§ 34 samt Überschrift und 35 außer Kraft.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40098655","since":"2008-05-29"} -->
