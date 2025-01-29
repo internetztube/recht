@@ -13,7 +13,7 @@ language_status: "official"
 # Gentechnik-Kennzeichnungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40073869","since":"2006-02-01"} -->
+<!-- {"label":"§ 1","id":"NOR40268042","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Geltungsbereich**
 § 1. (1) Diese Verordnung gilt für die Kennzeichnung von Erzeugnissen, die aus gentechnisch veränderten Organismen (GVO) bestehen oder solche enthalten und deren Inverkehrbringen gemäß § 54 Abs. 1 und 4 GTG zulässig ist.
@@ -21,7 +21,8 @@ language_status: "official"
 - 1. gentechnisch veränderte Lebens- und Futtermittel im Sinne der Verordnung (EG) Nr. 1829/2003
 - 2. Saatgut im Sinne der Saatgut-Gentechnik-Verordnung, BGBl. II Nr. 478/2001
 - 3. Arzneimittel im Sinne des § 1 Abs. 1 und Abs. 2 Z 1 des Arzneimittelgesetzes, BGBl. Nr. 185/1983, in der geltenden Fassung
-- 4. Produkte, die Erzeugnisse gemäß Abs. 1 enthalten, sofern diese Produkte für eine unmittelbare Verarbeitung vorgesehen sind, der Anteil an GVO in diesen Produkten oder Produktmischungen einen Schwellenwert von 0,9% nicht übersteigt und dieser Anteil unbeabsichtigt oder technisch unvermeidbar ist.
+- 4. Produkte, die Erzeugnisse gemäß Abs. 1 enthalten, sofern diese Produkte für eine unmittelbare Verarbeitung vorgesehen sind, der Anteil an GVO in diesen Produkten oder Produktmischungen einen Schwellenwert von 0,9% nicht übersteigt und dieser Anteil unbeabsichtigt oder technisch unvermeidbar ist
+- 5. Tierarzneimittel im Sinne des § 2 Abs. 1 und 2 des Tierarzneimittelgesetzes, BGBl. I Nr. 186/2023.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40073870","since":"2006-02-01"} -->
@@ -45,7 +46,8 @@ language_status: "official"
 - 2. bei jeder sonstigen Abgabe an den Verbraucher durch dauerhafte, deutlich lesbare und gut sichtbare Anbringung des Hinweises gemäß § 2 Abs. 2 auf dem Behältnis, in dem das Erzeugnis dargeboten wird oder in sonstigen unmittelbarem Zusammenhang mit der Darbietung des Produktes sowie durch die Anführung der sonstigen Angaben gemäß § 62 Abs. 1 GTG in einem Begleitpapier.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40073873","since":"2006-02-01"} -->
+<!-- {"label":"§ 5","id":"NOR40268043","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 § 5. (1) Diese Verordnung tritt mit dem ihrer Kundmachung folgenden Monatsersten in Kraft.
 (2) Mit In-Kraft-Treten dieser Verordnung tritt die Gentechnik-Kennzeichnungsverordnung, BGBl. II Nr. 59/1998, zuletzt geändert durch die Verordnung BGBl. II Nr. 86/2002, außer Kraft.
+(3) § 1 Abs. 2 in der Fassung BGBl. II Nr. 10/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
