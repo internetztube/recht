@@ -231,19 +231,20 @@ Danach ist der Bestand wieder amtlich anerkannt tuberkulosefrei.
 (2) Soweit in dieser Verordnung auf andere Bundesgesetze oder Verordnungen der Bundesministerin für Gesundheit, Familie und Jugend oder unmittelbar anwendbare Rechtsvorschriften der Europäischen Gemeinschaft verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40165521","since":"2014-11-08","amended_by":"BGBl. II Nr. 279/2014"} -->
+<!-- {"label":"§ 16","id":"NOR40268040","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Inkrafttreten**
 § 16. (1) Diese Verordnung tritt mit 1. September 2008, nicht jedoch vor Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft.
 (2) § 1 Abs. 4 und 5, § 2 Z 13, § 3 Abs. 1 Z 3 und 5, § 4 Z 7, die Überschrift von § 5 sowie § 5 Abs. 4, § 8 Z 2, § 10, § 11 und § 12 Abs. 3 und 6 in der Fassung des BGBl. II Nr. 279/2014 treten mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft.
+(3) Anhang 3 in der Fassung BGBl. II Nr. 10/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40111896","since":"2009-11-26","amended_by":"BGBl. II Nr. 381/2009"} -->
+<!-- {"label":"Anl. 3","id":"NOR40268041","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Anhang 3**
 **Intrakutan-Simultantest (gleichzeitige Applikation von Rinder- und Geflügeltuberkulin) und Intracutan-Monotest**
 Durchführung des Simultantests:
-Es sind nur Tuberkuline, die aufgrund des Arzneimittelgesetzes (BGBl. Nr. 185/1983) zugelassen worden sind, zu verwenden.
+Es sind nur Tuberkuline, die aufgrund des Arzneimittelgesetzes, BGBl. Nr. 185/1983, oder des Tierarzneimittelgesetzes, BGBl. I Nr. 186/2023, zugelassen worden sind, zu verwenden.
 Tuberkulinproben werden durchgeführt durch Einspritzen von Tuberkulin in die Haut. Die Injektionsstellen liegen seitlich am Hals im Übergang zwischen dem ersten und mittleren Halsdrittel. 0,1 ml des Tuberkulins sind zu injizieren in einer Dosierung von mindestens 2000 I.E. für Rindertuberkulin, bzw. 2000 I.E. für Geflügeltuberkulin. Es wird gleichzeitig Rinder- und Geflügeltuberkulin injiziert, wobei die Injektionsstelle für Geflügeltuberkulin auf der anderen (gegenüberliegenden) Halsseite liegt. Bei Jungtieren wird das Tuberkulin beidseitig an identischen Stellen im Zentrum des mittleren Halsdrittels eingespritzt.
 Die Haare sind an den Injektionsstellen vor der Injektion zur Wiedererkennung der Injektionsstellen mittels Scherenschlag zu entfernen, die Injektionsstellen sind zu reinigen. Innerhalb des geschorenen Bereichs wird eine Hautfalte zwischen Zeigefinger und Daumen aufgezogen und mit einem Greifzirkel (Kutimeter) die Hautfaltendicke gemessen. Die Hautfaltendicke ist aufzuzeichnen. Die Haut wird dann tangential mit einer kurzen sterilen Kanüle (abgeschrägte Seite nach außen) angestochen und 0,1 ml Tuberkulin injiziert. Bei richtigem Sitz der Nadel ist während der Injektion ein starker Widerstand zu spüren, und an der Injektionsstelle muss sofort eine kleine, derbe, linsengroße Quaddel entstehen. Die Tuberkulindosis ist so einspritzen, dass gewährleistet ist, dass das Tuberkulin intrakutan deponiert wird. Die Hautfaltendicke ist an jeder Injektionsstelle 72 (+/- 4 Stunden) nach der Injektion zu messen und aufzuzeichnen.
 Auswertung der amtlichen Intrakutanprobe (Simultantest):
