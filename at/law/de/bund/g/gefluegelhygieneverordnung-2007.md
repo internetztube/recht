@@ -196,7 +196,7 @@ Nach der Reinigung ist eine Desinfektion durchzuführen.
 (2) Werden Tiere aus anderen Staaten bezogen, so haben diese den jeweils zutreffenden einschlägigen Bestimmungen der VEVO 2008 oder BVO 2008 zu entsprechen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40087326","since":"2007-05-01"} -->
+<!-- {"label":"§ 16","id":"NOR40268010","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Aufzeichnungspflichten**
 § 16. (1) Geflügel-Elterntierbetriebe und Aufzuchtbetriebe für Zuchtgeflügel haben für jede Herde ein Herdenbestandsblatt mit folgenden Mindestangaben zu führen:
@@ -208,10 +208,10 @@ Nach der Reinigung ist eine Desinfektion durchzuführen.
 - 6. Verluste und Abgänge; soweit sie das gewöhnliche Ausmaß überschreiten, sind deren Ursachen anzugeben,
 - 7. Zeitpunkte des Auftretens und Arten etwaiger Krankheiten,
 - 8. Ergebnisse der durchgeführten diagnostischen Untersuchungen,
-- 9. durchgeführte Impfungen und Behandlungen (Art, Arzneimittel, Zeitpunkt der Verabreichung und etwaige Wartezeiten im Sinne des § 4 Abs. 5 und 6 Tierarzneimittelkontrollgesetz (TAKG), BGBl. I Nr. 28/2002, zuletzt geändert durch BGBl. I Nr. 153/2005), und
+- 9. durchgeführte Impfungen und Behandlungen (Art, Tierarzneimittel bzw. Arzneimittel, Zeitpunkt der Verabreichung und etwaige Wartezeiten im Sinne des § 55 Tierarzneimittelgesetz – TAMG, BGBl. I Nr. 186/2023,), und
 - 10. Art, Anwendungszeitraum und Wartezeiten gemäß den futtermittelrechtlichen Vorschriften bei der Verabreichung von Futtermittelzusatzstoffen und
 - 11. Bestimmungsbetriebe der Bruteier beziehungsweise des Junggeflügels.
-(2) Die Aufzeichnungen nach Abs. 1 sowie je eine Kopie der gemäß § 15 vorgelegten Zeugnisse sind mindestens drei Jahre lang aufzubewahren, und auf Verlangen der Behörde zur Einsicht vorzulegen. Die Bestimmungen des TAKG (Aufzeichnungspflicht durch den Tierarzt) sowie der Rückstandskontrollverordnung, BGBl. II Nr. 110/2006 idgF bleiben unberührt.
+(2) Die Aufzeichnungen nach Abs. 1 sowie je eine Kopie der gemäß § 15 vorgelegten Zeugnisse sind mindestens drei Jahre lang aufzubewahren, und auf Verlangen der Behörde zur Einsicht vorzulegen. Die Bestimmungen des TAMG (Aufzeichnungspflicht durch den Tierarzt) sowie der Rückstandskontrollverordnung, BGBl. II Nr. 110/2006 idgF bleiben unberührt.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40087327","since":"2007-05-01"} -->
@@ -428,7 +428,7 @@ zu entnehmen und in einem zugelassenen Laboratorium untersuchen zu lassen. Die P
 § 35. Geflügelmastbetriebe dürfen nur solche Küken und Jungtiere einstallen, die von Elterntierherden stammen, deren Eignung zur Bruteierproduktion durch Vorlage eines Zeugnisses im Sinne des § 18 nachgewiesen wurde.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40101867","since":"2008-09-01","amended_by":"BGBl. II Nr. 355/2008"} -->
+<!-- {"label":"§ 36","id":"NOR40268011","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Aufzeichnungen**
 § 36. (1) Geflügelmastbetriebe haben für jede Herde ein Herdenbestandsblatt mit folgenden Mindestangaben zu führen:
@@ -440,11 +440,11 @@ zu entnehmen und in einem zugelassenen Laboratorium untersuchen zu lassen. Die P
 - 6. Verluste und Abgänge; soweit sie das gewöhnliche Ausmaß überschreiten, sind deren Ursachen anzugeben,
 - 7. Zeitpunkte des Auftretens und Arten etwaiger Krankheiten,
 - 8. Zeitpunkt(e) aller durchgeführten diagnostischen Untersuchungen sowie deren Ergebnisse,
-- 9. durchgeführte Impfungen und Behandlungen (Art, Arzneimittel, Zeitpunkt der Verabreichung und etwaige Wartezeiten im Sinne des § 4 Abs. 5 und 6 TAKG),
+- 9. durchgeführte Impfungen und Behandlungen (Art, Tierarzneimittel bzw. Arzneimittel, Zeitpunkt der Verabreichung und etwaige Wartezeiten im Sinne des § 55 TAMG),
 - 10. Art, Anwendungszeitraum und Wartezeiten gemäß den futtermittelrechtlichen Vorschriften von verabreichten Futtermittelzusatzstoffen,
 - 11. Ergebnisse aller durchgeführten amtlichen Untersuchungen im Betrieb und
 - 12. voraussichtliche(r) Schlachttermin(e) und Anzahl der jeweils zur Schlachtung vorgesehenen Tiere.
-(2) Die Aufzeichnungen nach Abs. 1 sowie je eine Kopie der gemäß § 35 vorgelegten Zeugnisse und der gemäß Anhang I Kapitel X der Verordnung (EG) Nr. 854/2004 ausgestellten Bestätigung (Gesundheitsbescheinigung) sind mindestens drei Jahre lang aufzubewahren, und auf Verlangen der Behörde zur Einsicht vorzulegen. Die Bestimmungen des TAKG (Aufzeichnungspflicht durch den Tierarzt) sowie der Rückstandskontrollverordnung, BGBl. II Nr. 110/2006 idgF bleiben unberührt.
+(2) Die Aufzeichnungen nach Abs. 1 sowie je eine Kopie der gemäß § 35 vorgelegten Zeugnisse und der gemäß Anhang I Kapitel X der Verordnung (EG) Nr. 854/2004 ausgestellten Bestätigung (Gesundheitsbescheinigung) sind mindestens drei Jahre lang aufzubewahren, und auf Verlangen der Behörde zur Einsicht vorzulegen. Die Bestimmungen des TAMG (Aufzeichnungspflicht durch den Tierarzt) sowie der Rückstandskontrollverordnung, BGBl. II Nr. 110/2006 idgF bleiben unberührt.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40154047","since":"2013-07-25","amended_by":"BGBl. II Nr. 219/2013"} -->
@@ -498,7 +498,7 @@ Bei dieser Untersuchung sind auch die Aufzeichnungen nach § 36 zu überprüfen 
 - 2. die Tiere gemäß § 10 gegen Salmonella enteritidis geimpft sind.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40154043","since":"2012-11-01","amended_by":"BGBl. II Nr. 219/2013"} -->
+<!-- {"label":"§ 40","id":"NOR40268012","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Aufzeichnungspflichten**
 § 40. (1) Legehennenbetriebe haben für jede Herde ein Herdenbestandsblatt mit folgenden Mindestangaben zu führen:
@@ -510,7 +510,7 @@ Bei dieser Untersuchung sind auch die Aufzeichnungen nach § 36 zu überprüfen 
 - 6. Verluste und Abgänge, soweit sie das gewöhnliche Ausmaß überschreiten, sind deren Ursachen anzugeben,
 - 7. Zeitpunkte des Auftretens und Arten etwaiger Krankheiten,
 - 8. Ergebnisse der durchgeführten diagnostischen betriebseigenen und amtlichen Untersuchungen,
-- 9. durchgeführte Impfungen und Behandlungen (Art, Arzneimittel, Zeitpunkt der Verabreichung und etwaige Wartezeiten im Sinne des § 4 Abs. 5 und 6 TAKG) und
+- 9. durchgeführte Impfungen und Behandlungen (Art, Tierarzneimittel bzw. Arzneimittel, Zeitpunkt der Verabreichung und etwaige Wartezeiten im Sinne des § 55 TAMG) und
 - 10. Art, Anwendungszeitraum und Wartezeiten gemäß den futtermittelrechtlichen Vorschriften bei der Verabreichung von Futtermittelzusatzstoffen.
 (2) Die Aufzeichnungen nach Abs. 1 sowie die Aufzeichnungen gemäß § 10 Abs. 3 sind mindestens drei Jahre lang aufzubewahren und auf Verlangen der Behörde zur Einsicht vorzulegen.
 
@@ -577,13 +577,14 @@ Für die Möglichkeit einer auf diesen Verdacht folgenden Aufhebung der Vermarkt
 § 63. Alle in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40154046","since":"2013-07-25","amended_by":"BGBl. II Nr. 219/2013"} -->
+<!-- {"label":"§ 64","id":"NOR40268013","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten**
 § 64. (1) Diese Verordnung tritt, mit 1. Mai 2007, § 39 dieser Verordnung tritt mit 1. September 2007 in Kraft.
 (2) Die Geflügelhygieneverordnung 2000, BGBl. II Nr. 243/2000, tritt mit Ablauf des 30. April 2007 außer Kraft.
 (3) § 1 Abs. 2 Z 2, § 2 Z 9, die Überschrift zu § 3, § 3 Abs. 3 § 4 Abs. 1, § 6 Abs. 1, § 9 Abs. 2, § 10 Abs. 3, § 14 Abs. 2, § 25 Abs. 1 Z 1, § 25 Abs. 2, § 27 Abs. 2, § 28, § 33Abs. 2, § 36 Abs. 1 Z 11, § 37, § 39 Abs. 1 Z 1, § 41 Abs. 1, 3 und 4, § 42, § 43, § 56 Z 4 und Anhang B Z 6 in der Fassung des BGBl. II Nr. 355/2008 treten am 1. September 2008 in Kraft.
 (4) § 1 Abs. 3, § 2, § 7 Abs. 1, § 9 Abs. 2, 5 und 6, § 15 Abs. 2, § 18, § 19 Abs. 1, § 22 Abs. 1, §§ 24 bis 28, § 30 Abs. 3, § 33 Abs. 2, § 34 Abs. 1, § 37 Abs. 1, 2, 6 und 7, § 38 Abs. 2 Z 4, § 39 Abs. 1 Z 1, § 40 Abs. 1, § 41 Abs. 1 bis 3, § 42 sowie Anhang A und Anhang B in der Fassung des BGBl. II Nr. 219/2013 treten am 1. November 2012 in Kraft.
+(5) § 16 Abs. 1 und 2, § 36 Abs. 1 und 2 sowie § 40 in der Fassung BGBl. II Nr. 10/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40087375","since":"2007-05-01"} -->

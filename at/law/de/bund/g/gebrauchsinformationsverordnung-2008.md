@@ -34,10 +34,10 @@ language_status: "official"
 (4) Der Zulassungsinhaber oder der Registrierungsinhaber muss dafür sorgen, dass die Gebrauchsinformation auf Ersuchen von Patientenorganisationen in Formaten verfügbar ist, die für blinde und sehbehinderte Personen geeignet sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40098797","since":"2008-05-29"} -->
+<!-- {"label":"§ 4","id":"NOR40268051","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
-§ 4. (1) Die Angaben in der Gebrauchsinformation müssen so ausführlich sein, wie es im Hinblick auf eine sichere, wirksame, zweckdienliche und unbedenkliche Anwendung der Arzneispezialität erforderlich ist. Der Verbraucher muss durch die Gebrauchsinformation im Bereich der Selbstmedikation in der Lage sein, zwischen dem zu erwartenden Behandlungserfolg und dem Risiko unerwünschter Nebenwirkungen abzuwägen und die Grenzen der Selbstbehandlung zu erkennen. Im Bereich der ärztlichen, zahnärztlichen oder tierärztlichen Behandlung muss die Gebrauchsinformation die Aufklärung durch den Arzt, Zahnarzt oder Tierarzt unterstützen.
-(2) Die Gebrauchsinformation hat Angaben darüber zu enthalten, in welchen Fällen zwecks fachlicher Beratung ein Arzt, Zahnarzt, Tierarzt oder Apotheker kontaktiert werden soll.
+§ 4. (1) Die Angaben in der Gebrauchsinformation müssen so ausführlich sein, wie es im Hinblick auf eine sichere, wirksame, zweckdienliche und unbedenkliche Anwendung der Arzneispezialität erforderlich ist. Der Verbraucher muss durch die Gebrauchsinformation im Bereich der Selbstmedikation in der Lage sein, zwischen dem zu erwartenden Behandlungserfolg und dem Risiko unerwünschter Nebenwirkungen abzuwägen und die Grenzen der Selbstbehandlung zu erkennen. Im Bereich der ärztlichen oder zahnärztlichen Behandlung muss die Gebrauchsinformation die Aufklärung durch den Arzt oder Zahnarzt unterstützen.
+(2) Die Gebrauchsinformation hat Angaben darüber zu enthalten, in welchen Fällen zwecks fachlicher Beratung ein Arzt, Zahnarzt oder Apotheker kontaktiert werden soll.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40098798","since":"2008-05-29"} -->
@@ -81,23 +81,23 @@ language_status: "official"
 (2) Bei den Angaben gemäß Abs. 1 sind insbesondere bestimmte Verbrauchergruppen, besondere Zustände oder Funktionsstörungen des Verbrauchers sowie andere therapeutische, diagnostische oder prophylaktische Maßnahmen zu berücksichtigen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40098804","since":"2008-05-29"} -->
+<!-- {"label":"§ 11","id":"NOR40268052","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Vorsichtsmaßnahmen und Warnhinweise für die Verwendung**
 § 11. (1) Bei Arzneispezialitäten, die auf Grund ihrer besonderen Beschaffenheit Maßnahmen im Hinblick auf ihre zweckdienliche oder sichere Anwendung erfordern, hat die Gebrauchsinformation entsprechende Warnhinweise oder Hinweise auf Applikationsmittel zu enthalten. Das sind insbesondere
-- 1. Warnungen, die auf mögliche Schädigungen oder Gefährdungen des Lebens oder der Gesundheit von Mensch oder Tier oder andere schwerwiegende Nebenwirkungen oder Folgen hinweisen, die
+- 1. Warnungen, die auf mögliche Schädigungen oder Gefährdungen des Lebens oder der Gesundheit oder andere schwerwiegende Nebenwirkungen oder Folgen hinweisen, die
   - a) bei bestimmungsgemäßer Anwendung der Arzneispezialität,
   - b) bei Nichtbeachtung der Angaben in der Gebrauchsinformation, oder
   - c) durch die Beeinflussung einer Diagnose als Folge der Anwendung der Arzneispezialität
 auftreten können, und
-- 2. Vorsichtsgebote und -maßnahmen zur Vermeidung von Schädigungen oder Gefährdungen des Lebens oder der Gesundheit von Mensch oder Tier.
-(2) Bei den Angaben gemäß Abs. 1 sind besondere Tätigkeiten des Verbrauchers, bestimmte Verbrauchergruppen oder Tierarten, besondere Zustände oder Funktionsstörungen des Verbrauchers oder Tieres zu berücksichtigen.
+- 2. Vorsichtsgebote und -maßnahmen zur Vermeidung von Schädigungen oder Gefährdungen des Lebens oder der Gesundheit .
+(2) Bei den Angaben gemäß Abs. 1 sind besondere Tätigkeiten des Verbrauchers, bestimmte Verbrauchergruppen, besondere Zustände oder Funktionsstörungen des Verbrauchers zu berücksichtigen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40098805","since":"2008-05-29"} -->
+<!-- {"label":"§ 12","id":"NOR40268053","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Wechselwirkungen**
-§ 12. Die Gebrauchsinformation hat zutreffendenfalls Wechselwirkungen mit anderen Arzneimitteln, Lebensmitteln, insbesondere Alkohol und Nahrungsergänzungsmitteln, Futtermitteln, kosmetischen Mitteln, Medizinprodukten oder Tabakerzeugnissen sowie anderen therapeutischen, diagnostischen oder prophylaktischen Maßnahmen anzugeben, wobei auf die Art und Bedeutung dieser Wechselwirkungen, wie insbesondere Verstärkung, Abschwächung, Verlängerung, Verkürzung, oder sonstiger Veränderungen erwünschter oder unerwünschter Wirkungen der Arzneispezialität, anderer Arzneimittel oder anderer medizinischer Maßnahmen, sowie auf Vorsichtsgebote und -maßnahmen zur Vermeidung von Schädigungen und Gefährdungen des Lebens oder der Gesundheit hinzuweisen ist.
+§ 12. Die Gebrauchsinformation hat zutreffendenfalls Wechselwirkungen mit anderen Arzneimitteln, Lebensmitteln, insbesondere Alkohol und Nahrungsergänzungsmitteln, kosmetischen Mitteln, Medizinprodukten oder Tabakerzeugnissen sowie anderen therapeutischen, diagnostischen oder prophylaktischen Maßnahmen anzugeben, wobei auf die Art und Bedeutung dieser Wechselwirkungen, wie insbesondere Verstärkung, Abschwächung, Verlängerung, Verkürzung, oder sonstiger Veränderungen erwünschter oder unerwünschter Wirkungen der Arzneispezialität, anderer Arzneimittel oder anderer medizinischer Maßnahmen, sowie auf Vorsichtsgebote und -maßnahmen zur Vermeidung von Schädigungen und Gefährdungen des Lebens oder der Gesundheit hinzuweisen ist.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40098806","since":"2008-05-29"} -->
@@ -122,12 +122,12 @@ Diesem Hinweis kann ein deutlich sicht- und erkennbares Gefahrenzeichen gemäß 
 § 15. Die Gebrauchsinformation hat Angaben zu den Hilfsstoffen mit bekannter Wirkungsweise zu enthalten. Dabei sind die gemäß Art. 65 der Richtlinie 2001/83/EG veröffentlichten wissenschaftlichen Grundsätze „Guideline for excipients in the label and package leaflet of medicinal products for human use“ zu beachten.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40098809","since":"2008-05-29"} -->
+<!-- {"label":"§ 16","id":"NOR40268054","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Hinweise zur Anwendung und Art(en) der Anwendung**
 § 16. (1) Die Gebrauchsinformation hat Angaben über die Art der Anwendung und gegebenenfalls den Weg der Verabreichung in einer für den Verbraucher allgemein verständlichen Form zu enthalten. Dabei sind die vom Europarat veröffentlichten Standardbezeichnungen zu verwenden.
-(2) Die Gebrauchsinformation hat einen geeigneten Hinweis zu enthalten, den Arzt, Zahnarzt, Tierarzt oder Apotheker bei Fragen zur Arzneispezialität zu konsultieren.
-(3) Die Gebrauchsinformation hat gegebenenfalls einen geeigneten Hinweis zu enthalten, die Arzneispezialität nach den Anweisungen des Arztes, Zahnarztes, Tierarztes oder Apothekers einzunehmen, verabzureichen oder anzuwenden.
+(2) Die Gebrauchsinformation hat einen geeigneten Hinweis zu enthalten, den Arzt, Zahnarzt oder Apotheker bei Fragen zur Arzneispezialität zu konsultieren.
+(3) Die Gebrauchsinformation hat gegebenenfalls einen geeigneten Hinweis zu enthalten, die Arzneispezialität nach den Anweisungen des Arztes, Zahnarztes oder Apothekers einzunehmen, verabzureichen oder anzuwenden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40098810","since":"2008-05-29"} -->
@@ -142,12 +142,12 @@ Diesem Hinweis kann ein deutlich sicht- und erkennbares Gefahrenzeichen gemäß 
 - 6. zutreffendenfalls den Hinweis auf die Gefahr, dass das Absetzen der Arzneispezialität Entzugserscheinungen oder andere unerwünschte Folgen auslösen kann.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40098811","since":"2008-05-29"} -->
+<!-- {"label":"§ 18","id":"NOR40268055","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Nebenwirkungen**
 § 18. (1) Die Gebrauchsinformation hat eine Beschreibung der Nebenwirkungen, die bei normaler Anwendung der Arzneispezialität beobachtet werden können, und der gegebenenfalls zu ergreifenden Gegenmaßnahmen zu enthalten.
 (2) Den Angaben gemäß Abs. 1 sind zutreffendenfalls Angaben über für den Laien erkennbare erste Anzeichen und gegebenenfalls zu ergreifende Gegenmaßnahmen, sofern diese nicht bereits gemäß Abs. 1 angeführt wurden, anzuschließen.
-(3) Die Gebrauchsinformation hat eine Aufforderung zu enthalten, den Arzt, Zahnarzt, Tierarzt oder Apotheker über jede erhebliche Beeinträchtigung durch eine in der Gebrauchsinformation genannte Nebenwirkung sowie über jede nicht in der Gebrauchsinformation genannte Nebenwirkungen zu informieren.
+(3) Die Gebrauchsinformation hat eine Aufforderung zu enthalten, den Arzt, Zahnarzt oder Apotheker über jede erhebliche Beeinträchtigung durch eine in der Gebrauchsinformation genannte Nebenwirkung sowie über jede nicht in der Gebrauchsinformation genannte Nebenwirkungen zu informieren.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40213022","since":"2019-02-02","amended_by":"BGBl. II Nr. 35/2019"} -->
@@ -243,68 +243,6 @@ entsprechen.
 § 30. Die Gebrauchsinformation hat die Zulassungsnummer bzw. Registrierungsnummer zu enthalten. Der Zulassungsnummer ist die Bezeichnung „Z. Nr.“ oder „Zul. Nr.“ voranzustellen. Der Registrierungsnummer ist die Bezeichnung „R. Nr.“ oder „Reg. Nr.“
 voranzustellen. Weitere geeignete und allgemein verständliche Abkürzungen wie „Z.-Nr.“ bzw. „R.-Nr. sind zulässig.
 
-## § 31
-<!-- {"label":"§ 31","id":"NOR40098824","since":"2008-05-29"} -->
-
-**Tierarzneispezialitäten**
-§ 31. (1) Die Gebrauchsinformation für Tierarzneispezialitäten hat folgende Angaben in folgender Reihenfolge zu enthalten:
-- 1. Name und Anschrift des Zulassungsinhabers und Herstellers gemäß § 27,
-- 2. Bezeichnung der Arzneispezialität gemäß § 6. Der gebräuchliche Name muss angeführt werden, wenn die Arzneispezialität nur einen Wirkstoff enthält und ihr Name ein Phantasiename ist,
-- 3. Angaben gemäß § 28, wenn die Arzneispezialität gemäß den Artikeln 31 bis 43 der Richtlinie 2001/82/EG, in der Fassung der Richtlinie 2004/28/EG, mit verschiedenen Namen in den betroffenen Mitgliedstaaten zugelassen wurde,
-- 4. die Anwendungsgebiete gemäß § 9,
-- 5. Gegenanzeigen und Warnhinweise gemäß §§ 10 und 11,
-- 6. Nebenwirkungen, soweit für die Anwendung erforderlich, gemäß § 18,
-- 7. Zieltierarten und die auf jede Zieltierart abgestimmte Dosierung,
-- 8. Art und Weg der Verabreichung, sowie – sofern erforderlich – Hinweise für die richtige Verabreichung gemäß § 16,
-- 9. bei Arzneispezialitäten für Tiere, die für die Gewinnung von Lebensmitteln oder Arzneimitteln verwendet werden, die Wartezeit gemäß § 32; ist die Einhaltung einer Wartezeit nicht erforderlich, so ist dies anzugeben,
-- 10. gegebenenfalls Hinweis auf besondere Vorsichtsmaßnahmen für die Aufbewahrung,
-- 11. gegebenenfalls Hinweis auf besondere Vorsichtsmaßnahmen für die Beseitigung von nicht verwendeten Tierarzneispezialitäten oder deren Abfall,
-- 12. Verweis auf das auf der Verpackung angegebene Verfalldatum gemäß § 19,
-- 13. das Datum der Erstellung der Gebrauchsinformation, im Falle einer Änderung das Datum der letzten Änderung gemäß § 29,
-- 14. Packungsgrößen der Arzneispezialität gemäß § 26, und
-- 15. Zulassungsnummer gemäß § 30.
-(2) Zutreffendenfalls hat die Gebrauchsinformation Angaben gemäß den §§ 38 und 39 zu enthalten.
-
-## § 32
-<!-- {"label":"§ 32","id":"NOR40098825","since":"2008-05-29"} -->
-
-**Wartezeit**
-§ 32. (1) Die Gebrauchsinformation hat bei Arzneispezialitäten zur Anwendung an Tieren, aus denen Lebensmittel oder Arzneimittel gewonnen werden können, die Wartezeit oder den Hinweis darauf zu enthalten, dass eine Wartezeit nicht erforderlich ist. Die Wartezeit ist in Tagen, berechnet nach dem Zeitpunkt der letzten Anwendung, anzugeben. Gesondert anzugeben sind:
-- 1. unterschiedliche Wartezeiten für verschiedene Tierarten und
-- 2. Wartezeiten für tierisches Gewebe und tierische Produkte wie Milch und Eier.
-(2) Bei Arzneispezialitäten zur ausschließlichen Anwendung an Tieren, aus denen keine Lebensmittel oder Arzneimittel gewonnen werden, hat die Gebrauchsinformation den Hinweis „Nicht bei Tieren anwenden, die der Gewinnung von Lebensmitteln oder Arzneimitteln dienen“ zu enthalten.
-
-## § 33
-<!-- {"label":"§ 33","id":"NOR40098826","since":"2008-05-29"} -->
-
-**Fütterungsarzneimittel**
-§ 33. (1) Bei Arzneispezialitäten, die Fütterungsarzneimittel sind, hat die Gebrauchsinformation den Hinweis „Fütterungsarzneimittel“ zu enthalten.
-(2) Bei Arzneispezialitäten, die Fütterungsarzneimittel-Vormischungen sind, hat die Gebrauchsinformation den Hinweis „Fütterungsarzneimittel-Vormischung“ zu enthalten.
-
-## § 34
-<!-- {"label":"§ 34","id":"NOR40098827","since":"2008-05-29"} -->
-
-§ 34. (1) Bei Arzneispezialitäten, die Fütterungsarzneimittel sind, hat die Gebrauchsinformation eine Fütterungsanweisung zu enthalten, der zumindest zu entnehmen ist:
-- 1. die Tierart, für die die Arzneispezialität bestimmt ist,
-- 2. die je Tier und Tag zu verfütternde Menge der Arzneispezialität unter Berücksichtigung des Körpergewichts des Tieres, falls dies für die Verabreichungsmenge von Bedeutung ist, und
-- 3. die Mindest- und Höchstdauer der Verabreichung in Tagen.
-(2) Bei Arzneispezialitäten, die Fütterungsarzneimittel-Vormischungen sind, hat die Gebrauchsinformation eine Fütterungsanweisung gemäß Abs. 1 für das aus der Vormischung hergestellte Fütterungsarzneimittel zu enthalten.
-
-## § 35
-<!-- {"label":"§ 35","id":"NOR40098828","since":"2008-05-29"} -->
-
-§ 35. Bei Arzneispezialitäten, die Fütterungsarzneimittel-Vormischungen sind, hat die Gebrauchsinformation eine Mischanweisung zu enthalten, der zumindest zu entnehmen ist:
-- 1. die Futtermittel, die zur Herstellung des Fütterungsarzneimittels zu verwenden sind,
-- 2. das Mischverhältnis zwischen der Vormischung und dem zu verwendenden Futtermittel,
-- 3. wie und mit welchen Hilfsmitteln die Mischung vorzunehmen ist, um eine gleichmäßige Verteilung der Vormischung in dem Fütterungsarzneimittel zu gewährleisten, und
-- 4. Angaben über Art und Menge der im Futtermittelanteil enthaltenen Bestandteile.
-
-## § 36
-<!-- {"label":"§ 36","id":"NOR40213025","since":"2019-02-02"} -->
-
-§ 36. (1) Bei Arzneispezialitäten, die Fütterungsarzneimittel oder Fütterungsarzneimittel-Vormischungen sind, hat die Gebrauchsinformation die Kennzeichnung gemäß dem Futtermittelgesetz 1999, BGBl. I Nr. 139/1999, in der geltenden Fassung, und der darauf basierenden Futtermittelverordnung 2010, BGBl. II Nr. 316/2010, in der geltenden Fassung, zu enthalten.
-(2) Für Arzneispezialitäten, die Fütterungsarzneimittel oder medizinische Gase sind, die gemäß § 61 Abs. 1 Z 3 oder Z 4 des Arzneimittelgesetzes in Losebelieferung abgegeben werden, gilt diese Verordnung mit der Maßgabe, dass die Gebrauchsinformation auf einem Begleitpapier enthalten sein muss, das dem Verbraucher oder Anwender bei Abgabe der Arzneispezialität zu übergeben ist.
-
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40098830","since":"2008-05-29"} -->
 
@@ -336,10 +274,10 @@ voranzustellen. Weitere geeignete und allgemein verständliche Abkürzungen wie 
 § 39. Bei Arzneispezialitäten gemäß § 50a der Verordnung der Bundesministerin für Gesundheit, Familie und Jugend über die Kennzeichnung von Arzneispezialitäten 2008 (Kennzeichnungsverordnung 2008), BGBl. II Nr. 174/2008, zuletzt geändert durch BGBl. II Nr. 35/2019, hat die Gebrauchsinformation den Hinweis „Jede Verabreichung soll mittels beigefügter Selbstklebeetikette in der Krankengeschichte/im Impfpass dokumentiert werden“ zu enthalten.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40098833","since":"2008-05-29"} -->
+<!-- {"label":"§ 40","id":"NOR40268056","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Europäische Union**
-§ 40. Arzneispezialitäten im Sinne der Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung von Gemeinschaftsverfahren für die Genehmigung und Überwachung von Human- und Tierarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur (ABl. EU Nr. L 136 S. 1) sind – mit Ausnahme länderspezifischer Angaben – vom Geltungsbereich dieser Verordnung ausgenommen.
+§ 40. Arzneispezialitäten im Sinne der Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung der Verfahren der Union für die Genehmigung und Überwachung von Humanarzneimittel und zur Errichtung einer Europäischen Arzneimittel-Agentur (ABl. EU Nr. L 136 S. 1) sind – mit Ausnahme länderspezifischer Angaben – vom Geltungsbereich dieser Verordnung ausgenommen.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40098834","since":"2008-05-29"} -->
@@ -356,3 +294,8 @@ voranzustellen. Weitere geeignete und allgemein verständliche Abkürzungen wie 
 <!-- {"label":"§ 43","id":"NOR40213026","since":"2019-02-02","amended_by":"BGBl. II Nr. 35/2019"} -->
 
 § 43. Mit dem Inkrafttreten dieser Verordnung in der Fassung BGBl. II Nr. 35/2019, tritt die Verordnung der Bundesministerin für Gesundheit und Frauen betreffend Angaben der Fach- und Gebrauchsinformation bei Arzneispezialitäten zur Hormonersatztherapie bei peri- und postmenopausalen Frauen, BGBl. II Nr. 48/2004, außer Kraft.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR40268057","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
+
+§ 44. § 4 Abs. 1 und 2, § 11 Abs. 1 Z 1 und 2, § 11 Abs. 2, § 12, § 16 Abs. 2 und 3, § 18 Abs. 3 und § 40 in der Fassung der Verordnung BGBl. II Nr. 10/2025 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten die §§ 31 bis 33 samt Überschriften sowie die §§ 34 bis 36 außer Kraft.
