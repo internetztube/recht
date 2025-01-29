@@ -13,7 +13,7 @@ language_status: "official"
 # Suchtgiftverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40231006","since":"2021-01-01","amended_by":"BGBl. II Nr. 9/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40268088","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Begriffsbestimmungen**
 § 1. (1) Suchtgifte im Sinne des § 2 Abs. 1 Suchtmittelgesetz sind die im Anhang I unter I.1. sowie die in den Anhängen II und III dieser Verordnung erfaßten Stoffe und Zubereitungen.
@@ -21,9 +21,12 @@ language_status: "official"
 (3) Die in den Anhängen I, IV und V dieser Verordnung unter I.2., IV.2. und V.2. erfaßten Stoffe und Zubereitungen sind im Sinne des § 2 Abs. 3 Suchtmittelgesetz den Suchtgiften gemäß Abs. 1 gleichgestellt.
 (4) Als Suchtgifte unterliegen dem Suchtmittelgesetz und dieser Verordnung sämtliche in den Anhängen I bis V angeführten Stoffe und Zubereitungen.
 (5) Als Isomere eines Suchtgifts im Sinne dieser Verordnung gelten alle möglichen Stereoisomere sowie jene Positionsisomere (Stellungsisomere), die aufgrund ihrer Strukturähnlichkeit eine vergleichbare pharmakologische Wirkung wie das betreffende Suchtgift aufweisen.
+(6) Arzneimittel im Sinne dieser Verordnung sind Arzneimittel im Sinne des Arzneimittelgesetzes (AMG), BGBl. Nr. 185/1983, und Tierarzneimittel im Sinne des Tierarzneimittelgesetzes (TAMG), BGBl. I Nr. 186/2023.
+(7) Als Arzneimittelgroßhändler im Sinne dieser Verordnung gelten auch Tierarzneimittel-Großhändler im Sinne des TAMG.
+(8) Als Arzneispezialitäten im Sinne dieser Verordnung gelten auch Veterinärarzneispezialitäten im Sinne des TAMG.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40113810","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40268089","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Erzeugung, Verarbeitung, Umwandlung, Erwerb, Besitz und Abgabe**
 § 2. (1) Die Erzeugung, Verarbeitung, Umwandlung, der Erwerb und Besitz von Suchtgift ist, sofern die §§ 6, 7 oder 10a nicht anderes bestimmen, und unbeschadet allfälliger nach anderen Rechtsvorschriften erforderlicher Bewilligungen, nur nach Maßgabe einer Bewilligung des Bundesministers für Gesundheit und nur in der von dieser bewilligten Höchstmenge gestattet.
@@ -32,7 +35,7 @@ language_status: "official"
 (4) Der Antrag auf Erteilung einer Bewilligung gemäß Abs. 2 oder 3 ist beim Bundesministerium für Gesundheit mit dem hiefür aufgelegten Formblatt bis 30. September jeden Jahres zu stellen. Der Antrag hat zumindest nachstehende Angaben und Nachweise zu enthalten:
 - 1. die Firma sowie die Anschrift des Antragstellers;
 - 2. den Nachweis der gewerberechtlichen Berechtigung, auf Grund derer der Antragsteller seine Tätigkeit ausübt;
-- 2a. bei Anträgen gemäß Abs. 2 den Nachweis einer gültigen Bewilligung gemäß § 63 Abs. 1 des Arzneimittelgesetzes (BGBl. Nr. 185/1983), sofern Arzneimittel hergestellt, kontrolliert oder in Verkehr gebracht werden;
+- 2a. bei Anträgen gemäß Abs. 2 den Nachweis einer gültigen Bewilligung gemäß § 63 Abs. 1 AMG, sofern Arzneimittel im Sinne des AMG hergestellt, kontrolliert oder in Verkehr gebracht werden, oder einer gültigen Bewilligung gemäß § 30 Abs. 1 TAMG, sofern Tierarzneimittel im Sinne des TAMG hergestellt, kontrolliert, bereitgestellt oder in Verkehr gebracht werden.
 - 2b. jenes Suchtgift bzw. eine Auflistung jener Suchtgifte, für das bzw. die um Bewilligung eingekommen wird, einschließlich der voraussichtlich im betreffenden Kalenderjahr jeweils benötigten Höchstmenge sowie des Zwecks (der Zwecke) gemäß Abs. 2 oder 3, für den (die) das Suchtgift benötigt wird;
 - 3. die Benennung eines Verantwortlichen im Sinne des § 9 Verwaltungsstrafgesetz 1991;
 - 4. die Art und den Verwendungszweck der Suchtgifte sowie eine schätzungsweise Zusammenstellung jener Suchtgifte, deren Einfuhr oder Erzeugung im folgenden Kalenderjahr beabsichtigt ist;
@@ -228,10 +231,11 @@ erteilt werden.
 (4) Erweisen sich in besonders schweren Fällen die im Abs. 1 angeführten Mengen für ein Tier als unzureichend, so ist die Verschreibung vom Tierarzt durch den Vermerk „praescriptio indicata“ zu kennzeichnen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40260178","since":"2024-02-01","amended_by":"BGBl. II Nr. 30/2024"} -->
+<!-- {"label":"§ 17","id":"NOR40268090","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 § 17. (1) Arzneimittel, die Suchtgift enthalten, dürfen nur für eine Patientin/einen Patienten, für ein krankes Tier, für den Bedarf in einer Praxis, in einer Krankenanstalt, in einer Einrichtung der Hospiz- und Palliativversorgung oder im Rahmen der mobilen Palliativversorgung im Sinne des Hospiz- und Palliativfondsgesetzes (HosPalFG), BGBl. I Nr. 29/2022, für die Arzneimittelbevorratung in einer Einrichtung stationärer Pflege und Betreuung gemäß den für Einrichtungen stationärer Pflege und Betreuung geltenden Bestimmungen sowie für den Bedarf einer ärztlichen oder tierärztlichen Hausapotheke verschrieben werden.
 (2) Jede ärztliche, zahnärztliche oder tierärztliche Verschreibung von Suchtgift unterliegt den besonderen Formvorschriften der §§ 18 bis 22. Bei Verschreibung von Suchtgift für den Bedarf einer Krankenanstalt, der durch eine Anstaltsapotheke desselben Rechtsträgers gedeckt wird, sowie bei Verschreibung von Suchtgift für den Bedarf von Stationen innerhalb einer Krankenanstalt kann anstelle des Formblattes gemäß § 18 Abs. 1 auch ein anderes geeignetes Formblatt verwendet werden; von der Kennzeichnung als Suchtgiftverschreibung durch Aufkleben der Suchtgiftvignette kann abgesehen werden.
+(3) Bei Entnahme von Suchtgift aus der tierärztlichen Hausapotheke für die unmittelbare Anwendung im Rahmen einer tierärztlichen Behandlung ist kein Suchtgiftrezept erforderlich. Die Abgabe von Suchtgift aus der tierärztlichen Hausapotheke ist nach Maßgabe des § 52 Abs. 2 TAMG gestattet.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40250732","since":"2023-07-01","amended_by":"BGBl. II Nr. 23/2023"} -->
@@ -605,7 +609,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (2) Erzeuger und Arzneimittelgroßhändler, denen für das Jahr 1997 eine Bewilligung gemäß § 2 der Suchtgiftverordnung, BGBl. Nr. 390/1979, erteilt worden ist, haben dem Bundesministerium für Arbeit, Gesundheit und Soziales bis 31. Jänner 1998 in dreifacher Ausfertigung Nachweisungen über den Verkehr mit Suchtgift sowie die Erzeugung, Verarbeitung oder Umwandlung von Suchtgift im Jahr 1997 gemäß § 6 der Verordnung BGBl. Nr. 390/1979 vorzulegen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40267453","since":"2024-12-20","amended_by":"BGBl. II Nr. 394/2024"} -->
+<!-- {"label":"§ 35","id":"NOR40268091","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 § 35. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung BGBl. Nr. 390/1979, zuletzt geändert durch die Verordnung BGBl. II Nr. 177/1997, außer Kraft.
@@ -632,6 +636,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (23) Die §§ 8 Abs. 4, 10a Abs. 1 Z 5, 12, 17 Abs. 1 und 2 sowie 19 Abs. 1 Z 2 in der Fassung der Verordnung BGBl. II Nr. 30/2024 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (24) Die Anhänge I.1.b. und IV.1. in der Fassung der Verordnung BGBl. II Nr. 90/2024 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (25) § 35 Abs. 21 sowie die Anhänge I.1.b. und IV.1. in der Fassung der Verordnung BGBl. II Nr. 394/2024 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(26) § 1 Abs. 6 bis 8, § 2 Abs. 4 Z 2a und § 17 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 10/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40267454","since":"2024-12-20","amended_by":"BGBl. II Nr. 394/2024"} -->
