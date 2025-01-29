@@ -13,14 +13,16 @@ language_status: "official"
 # Psychotropenverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12141457","since":"1998-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40268102","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Begriffsbestimmung**
 § 1. (1) Psychotrope Stoffe im Sinne des § 3 Abs. 1 Suchtmittelgesetz sind die im Anhang dieser Verordnung erfaßten Stoffe und Zubereitungen.
 (2) Dieser Verordnung unterliegen die im Anhang dieser Verordnung erfaßten Stoffe in Substanz sowie, soweit nicht auf psychotrope Stoffe in Substanz Bezug genommen wird, Zubereitungen, die psychotrope Stoffe enthalten.
+(3) Arzneimittel im Sinne dieser Verordnung sind Arzneimittel im Sinne des Arzneimittelgesetzes (AMG), BGBl. Nr. 185/1983, und Tierarzneimittel im Sinne des Tierarzneimittelgesetzes (TAMG), BGBl. I Nr. 186/2023.
+(4) Als Arzneimittelgroßhändler im Sinne dieser Verordnung gelten auch Tierarzneimittel-Großhändler im Sinne des TAMG.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40113836","since":"2009-12-24","amended_by":"BGBl. II Nr. 486/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40268103","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Erzeugung, Verarbeitung, Umwandlung, Erwerb, Besitz und Abgabe**
 § 2. (1) Die Erzeugung, Verarbeitung, Umwandlung, der Erwerb und Besitz von psychotropen Stoffen ist, außer in den im § 30 Abs. 3 Z 1 Suchtmittelgesetz angeführten Fällen des Erwerbes und Besitzes und, sofern die §§ 6 und 7 nicht anderes bestimmen, unbeschadet allfälliger nach anderen Rechtsvorschriften erforderlicher Bewilligungen nur nach Maßgabe einer Bewilligung des Bundesministers für Gesundheit gestattet.
@@ -29,7 +31,7 @@ language_status: "official"
 (4) Der Antrag auf Erteilung einer Bewilligung gemäß Abs. 2 oder 3 ist beim Bundesministerium für Gesundheit mit dem hiefür aufgelegten Formblatt bis 30. September jeden Jahres zu stellen. Der Antrag hat zumindest nachstehende Angaben und Nachweise zu enthalten:
 - 1. die Firma sowie die Anschrift des Antragstellers,
 - 2. den Nachweis der gewerberechtlichen Berechtigung, auf Grund derer der Antragsteller seine Tätigkeit ausübt,
-- 2a. bei Anträgen gemäß Abs. 2 den Nachweis einer gültigen Bewilligung gemäß § 63 Abs. 1 des Arzneimittelgesetzes (BGBl. Nr. 185/1983), sofern Arzneimittel hergestellt, kontrolliert oder in Verkehr gebracht werden;
+- 2a. bei Anträgen gemäß Abs. 2 den Nachweis einer gültigen Bewilligung gemäß § 63 Abs. 1 AMG, sofern Arzneimittel im Sinne des AMG hergestellt, kontrolliert oder in Verkehr gebracht werden, oder einer gültigen Bewilligung gemäß § 30 Abs. 1 TAMG, sofern Tierarzneimittel im Sinne des TAMG hergestellt, kontrolliert, bereitgestellt oder in Verkehr gebracht werden.
 - 2b. jener psychotrope Stoff bzw. eine Auflistung jener psychotropen Stoffe, für den bzw. die um Bewilligung eingekommen wird, einschließlich des Zwecks (der Zwecke) gemäß Abs. 2 oder 3, für den (die) der psychotrope Stoff benötigt wird;
 - 3. die Benennung eines Verantwortlichen im Sinne des § 9 Verwaltungsstrafgesetz 1991,
 - 4. die Art und den Verwendungszweck der psychotropen Stoffe sowie eine schätzungsweise Zusammenstellung jener psychotropen Stoffe, deren Einfuhr oder Erzeugung im folgenden Kalenderjahr beabsichtigt ist,
@@ -111,13 +113,14 @@ erteilt werden.
 (4) Das Bundesamt für Sicherheit im Gesundheitswesen hat dem Bundesminister für Gesundheit bis längstens 10. Juni jeden Jahres die zur Berichterstattung über psychotrope Stoffe an den Kontrollrat der Vereinten Nationen erforderlichen statistischen Daten vorzulegen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40143147","since":"2012-12-15","amended_by":"BGBl. II Nr. 358/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40268104","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Behandlung, Verschreibung und Abgabe**
 § 10. (1) Arzneimittel, die psychotrope Stoffe enthalten, dürfen nur nach den Erkenntnissen und Erfahrungen der medizinischen, zahnmedizinischen oder veterinärmedizinischen Wissenschaft verschrieben, abgegeben oder im Rahmen einer ärztlichen, zahnärztlichen oder tierärztlichen Behandlung am oder im menschlichen oder tierischen Körper unmittelbar zur Anwendung gebracht werden.
 (2) Der Arzt oder Zahnarzt darf pro Verschreibung höchstens den sich aus der Fachinformation ergebenden Bedarf für zwei Monate, den der Patient hinsichtlich eines Arzneimittels, das einen psychotropen Stoffe enthält, hat, in der hiefür in Betracht kommenden Packungsgröße verschreiben. Erweisen sich diese Mengen für einen Patienten als unzureichend, so ist die Verschreibung vom Arzt oder Zahnarzt durch den Vermerk „necesse est“ zu kennzeichnen.
 (3) Der Bundesminister für Gesundheit kann für einzelne psychotrope Stoffe mittels Vermerks in der Anlage 1 anordnen, dass sie nur auf Suchtgiftrezept (Suchtgift-Einzelverschreibung) verschrieben werden dürfen. In diesen Fällen gelten die §§ 17 Abs. 2, 18, 19, 20 Abs. 1 bis 3 sowie 23 Abs. 1 der Suchtgiftverordnung, BGBl. II Nr. 374/1997, in der jeweils geltenden Fassung, soweit sie sich nicht auf die Substitutionsbehandlung beziehen, mit der Maßgabe, dass die Verschreibung anstelle eines Suchtgiftes einen psychotropen Stoff, für den die Anordnung gilt, zum Gegenstand hat.
 (4) Bei Verschreibung von Arzneimitteln, die psychotrope Stoffe aus der Gruppe der Benzodiazepine enthalten, darf keine wiederholte Abgabe angeordnet werden.
+(5) Bei Entnahme von psychotropen Stoffen aus der tierärztlichen Hausapotheke für die unmittelbare Anwendung im Rahmen einer tierärztlichen Behandlung ist kein Suchtgiftrezept erforderlich. Die Abgabe von psychotropen Stoffen aus der tierärztlichen Hausapotheke ist nach Maßgabe des § 52 Abs. 2 TAMG gestattet.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40198757","since":"2017-10-31","amended_by":"BGBl. II Nr. 291/2017"} -->
@@ -270,7 +273,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 § 20. Für das Jahr 1998 sind Anträge auf Erteilung einer Bewilligung gemäß § 2 Abs. 2 oder 3 beim Bundesministerium für Arbeit, Gesundheit und Soziales mit dem hiefür aufgelegten Formblatt bis längstens 31. März 1998 zu stellen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40267456","since":"2024-12-20","amended_by":"BGBl. II Nr. 394/2024"} -->
+<!-- {"label":"§ 21","id":"NOR40268105","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) § 10 Abs. 3 und 4 in der Fassung der Verordnung BGBl. II Nr. 358/2012 tritt mit 15. Dezember 2012 in Kraft und ist auf alle Verschreibungen anzuwenden, die nach dem 14. Dezember 2012 ausgestellt werden.
@@ -280,6 +283,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (6) Die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 279/2021 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (7) § 7 Abs. 1, 2e und 3 sowie § 8 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 441/2023 treten mit 1. Jänner 2024 in Kraft.
 (8) Die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 394/2024 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(9) § 1 Abs. 3 und 4, § 2 Abs. 4 Z 2a und § 10 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 10/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40267457","since":"2024-12-20","amended_by":"BGBl. II Nr. 394/2024"} -->
