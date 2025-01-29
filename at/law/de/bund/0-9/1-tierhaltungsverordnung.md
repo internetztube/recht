@@ -40,10 +40,10 @@ und entsprechende Ausgleichsmaßnahmen getroffen werden. Das Ansuchen für die E
 (Anm.: aufgehoben durch Z 4, BGBl. II Nr. 296/2022)
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40193748","since":"2017-10-01","amended_by":"BGBl. II Nr. 151/2017"} -->
+<!-- {"label":"§ 2a","id":"NOR40268021","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Höhere Anforderungen im Rahmen eines Programmes**
-§ 2a. (1) Sind bestimmte Anforderungen an die Haltung oder Dokumentation nur im Rahmen eines Programmes im Sinne der Tiergesundheitsdienst-Verordnung 2009 (TGD-VO 2009), BGBl. II Nr. 434/2009, vorgesehen, so ist dieses Programm von einem Programmausschuss, der vom TGD-Beirat (Beirat „Tiergesundheitsdienst Österreich“ gemäß § 7 Abs. 3 Tierarzneimittelkontrollgesetz – TAKG, BGBl. I Nr. 28/2002) für das jeweilige Programm zu installieren ist, zu begleiten und im Hinblick auf die Optimierung der Tierschutzbestimmungen zu evaluieren. § 15 Abs. 2 erster Satz TGD-VO 2009 gilt mit der Maßgabe, dass Teilnehmer an solchen Programmen jedenfalls auch der zuständigen Bezirksverwaltungsbehörde bekannt zu geben sind.
+§ 2a. (1) Sind bestimmte Anforderungen an die Haltung oder Dokumentation nur im Rahmen eines Programmes im Sinne der Tiergesundheitsdienst-Verordnung 2009 (TGD-VO 2009), BGBl. II Nr. 434/2009, vorgesehen, so ist dieses Programm von einem Programmausschuss, der vom TGD-Beirat (Beirat „Tiergesundheitsdienst Österreich“ gemäß § 64 Abs. 5 Tierarzneimittelgesetz – TAMG, BGBl. I Nr. 186/2023) für das jeweilige Programm zu installieren ist, zu begleiten und im Hinblick auf die Optimierung der Tierschutzbestimmungen zu evaluieren. § 15 Abs. 2 erster Satz TGD-VO 2009 gilt mit der Maßgabe, dass Teilnehmer an solchen Programmen jedenfalls auch der zuständigen Bezirksverwaltungsbehörde bekannt zu geben sind.
 (2) In den Programmausschuss gemäß Abs. 1 müssen neben den Mitgliedern des TGD-Beirates Vertreterinnen bzw. Vertreter des Lebensmitteleinzelhandels, von Tierschutzorganisationen, Umweltschutzorganisationen sowie von Verbraucherschutzorganisationen eingebunden werden.
 (3) Die Tätigkeit der Mitglieder im Programmausschuss ist ehrenamtlich. Den Vorsitz im Programmausschuss führt der Vorsitzende des TGD-Beirates. Der Programmausschuss hat mindestens einmal pro Jahr zu tagen und kann sich bei Bedarf eine Geschäftsordnung geben.
 (4) Von jedem mit der Programmabwicklung betrauten Tiergesundheitsdienst ist dem Programmausschuss jährlich eine eingehende Darstellung der Entwicklungen vorzulegen. Alle drei Jahre hat der jeweils mit der Programmabwicklung betraute Tiergesundheitsdienst dem Ausschuss einen schriftlichen Evaluierungsbericht vorzulegen.
@@ -75,7 +75,7 @@ und entsprechende Ausgleichsmaßnahmen getroffen werden. Das Ansuchen für die E
 § 5. Alle in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40246545","since":"2022-07-28","amended_by":"BGBl. II Nr. 296/2022"} -->
+<!-- {"label":"§ 6","id":"NOR40268023","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 6. (1) Diese Verordnung tritt zugleich mit 1. Jänner 2005, jedoch nicht vor dem Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
@@ -84,6 +84,7 @@ und entsprechende Ausgleichsmaßnahmen getroffen werden. Das Ansuchen für die E
 (4) § 2, Anlage 1 Punkt 2.10. sowie Anlage 9 in der Fassung BGBl. II Nr. 219/2010 treten mit 1. August 2010 in Kraft.
 (5) § 2 Abs. 2a und 3a, § 2a sowie die Anlagen 1, 2, 3, 6 und 8, Punkt 2.11. der Anlage 4 und die Punkte 2.1., 2.2.2., 2.10. sowie Punkt 5.4. der Anlage 5 in der Fassung BGBl. II Nr. 151/2017 treten mit 1. Oktober 2017 in Kraft. Die Punkte 2.2. und 2.6. der Anlage 4 sowie der Punkt 2.7. der Anlage 5 in der Fassung BGBl. II Nr. 151/2017 treten mit 1. Jänner 2018 in Kraft.
 (6) § 1, § 2, § 3, Punkt 2.11.2. der Anlage 1, Punkt 2.2., Punkt 2.7. und Punkt 2.8.2. der Anlage 2, Punkt 2.1., Punkt 2.7, Punkt 2.10.1., Punkt 3.3.2., Punkt 8. Punkt 9. und Punkt 2.10. Z 4 und 5 der Anlage 5, Punkt 3.1., Punkt 4.1., Punkt 4.6.1., Punkt 4.6.2., Punkt 6.2., Punkt 7. und Punkt 8. der Anlage 6 sowie die Anlage 11 in der Fassung BGBl. II Nr. 296/2022 treten mit 1. September 2022 in Kraft. Punkt 2.9., 2.10.3., Punkt 2.11., Punkt 2.12., Punkt 5.2a., Punkt 5.4. sowie der Anhang A und Anhang B der Anlage 5 in der Fassung BGBl. II Nr. 296/2022 treten mit 1. Jänner 2023 in Kraft. Die Fußnote 2 des Punktes 4.1. der Anlage 6 in der Fassung BGBl. II Nr. 296/2022 tritt mit 1. Jänner 2024 in Kraft. Punkt 1. und Punkt 4.5.2. der Anlage 6 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(7) § 2a Abs. 1 in der Fassung BGBl. II Nr. 10/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40246546","since":"2022-09-01","amended_by":"BGBl. II Nr. 296/2022"} -->
