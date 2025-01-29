@@ -13,15 +13,14 @@ language_status: "official"
 # Fachinformationsverordnung 2008
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40098742","since":"2008-05-29"} -->
+<!-- {"label":"§ 1","id":"NOR40268058","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Allgemeine Bestimmungen**
 **Anwendungsbereich**
 § 1. (1) Über Arzneispezialitäten, die gemäß § 7 des Arzneimittelgesetzes, BGBl. Nr. 185/1983, zuletzt geändert durch BGBl. I Nr. 52/2008, der Zulassung bzw. gemäß § 11 oder § 12 des Arzneimittelgesetzes der Registrierung unterliegen, ist, soweit es sich nicht um apothekeneigene Arzneispezialitäten handelt, Ärzten, Zahnärzten, Tierärzten, Dentisten, Hebammen, Apothekern und den im § 59 Abs. 3 des Arzneimittelgesetzes genannten Gewerbetreibenden eine Fachinformation in deutscher Sprache zugänglich zu machen.
-(2) Die Fachinformation hat bei Arzneispezialitäten zur Anwendung am Menschen die Angaben gemäß den §§ 7 bis 39 mit Ausnahme des Textabschnitts gemäß §§ 20 und 21 in der Reihenfolge dieser Verordnung zu enthalten.
-(3) Die Fachinformation hat bei Arzneispezialitäten zur Anwendung am Tier die Angaben gemäß den §§ 7 bis 39 nach Maßgabe des § 20 mit Ausnahme des Textabschnitts gemäß §§ 12 und 17 zu enthalten.
-(4) Bei der Gestaltung der Fachinformation sind die Vorlagen zu verwenden, die im Internet auf der Homepage des Bundesamtes für Sicherheit im Gesundheitswesen zu veröffentlichen sind. Sofern dies aus Gründen der Arzneimittelsicherheit oder der Einhaltung des Standes der Wissenschaften notwendig ist, kann im Einzelfall auch von der Vorlage abgewichen werden. Eine derartige Abweichung ist stets zu begründen.
-(5) Die Fachinformation hat bei homöopathischen Arzneispezialitäten, die gemäß § 9b des Arzneimittelgesetzes zugelassen sind, an Stelle der Angaben gemäß den §§ 22 bis 24 die Angaben gemäß § 9b des Arzneimittelgesetzes zu enthalten.
+(2) Die Fachinformation hat die Angaben gemäß den §§ 7 bis 39 in der Reihenfolge dieser Verordnung zu enthalten.
+(3) Bei der Gestaltung der Fachinformation sind die Vorlagen zu verwenden, die im Internet auf der Homepage des Bundesamtes für Sicherheit im Gesundheitswesen zu veröffentlichen sind. Sofern dies aus Gründen der Arzneimittelsicherheit oder der Einhaltung des Standes der Wissenschaften notwendig ist, kann im Einzelfall auch von der Vorlage abgewichen werden. Eine derartige Abweichung ist stets zu begründen.
+(4) Die Fachinformation hat bei homöopathischen Arzneispezialitäten, die gemäß § 9b des Arzneimittelgesetzes zugelassen sind, an Stelle der Angaben gemäß den §§ 22 bis 24 die Angaben gemäß § 9b des Arzneimittelgesetzes zu enthalten.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40098743","since":"2008-05-29"} -->
@@ -58,7 +57,7 @@ language_status: "official"
 (2) Die Verfügbarkeit im Sinne des Abs. 1 ist durch eine entsprechende Auflagenhöhe zu gewährleisten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40098748","since":"2008-05-29"} -->
+<!-- {"label":"§ 7","id":"NOR40268059","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Bezeichnung**
 § 7. (1) Die Fachinformation hat die Bezeichnung der Arzneispezialität zu enthalten. Diese besteht aus dem Namen der Arzneispezialität, gefolgt von der Stärke und der Darreichungsform und gegebenenfalls dem Hinweis, ob sie zur Anwendung an Säuglingen, Kindern oder Erwachsenen bestimmt ist.
@@ -66,10 +65,10 @@ language_status: "official"
 (3) Die Bezeichnung der Arzneispezialität ist so zu wählen, dass sie einen für die Arzneimittelsicherheit ausreichenden Informationsgehalt aufweist und nicht zur Verwechslung oder Irreführung geeignet ist.
 (4) Die Stärke der Arzneispezialität ist je nach Darreichungsform der Wirkstoffanteil pro Dosierungs-, Volumens- oder Gewichtseinheit.
 (5) Die Darreichungsform stellt die Arzneiform dar, also jene Zubereitung, in welcher der oder die Wirkstoff(e) in Verkehr gebracht wird (werden).
-(6) Bei Arzneispezialitäten zur ausschließlichen Anwendung an Tieren hat die Bezeichnung die Worte „für Tiere“ zu enthalten, soweit nicht das Wort „Tier“ oder die Tierart auf andere Weise in der Bezeichnung enthalten ist.
+(Anm.: Abs. 6 aufgehoben durch Art. 18 Z 3, BGBl. II Nr. 10/2025)
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40098749","since":"2008-05-29"} -->
+<!-- {"label":"§ 8","id":"NOR40268060","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Qualitative und quantitative Zusammensetzung**
 § 8. (1) Die Fachinformation hat Angaben über die qualitative und quantitative Zusammensetzung an Wirkstoffen nach Dosierungseinheit oder je nach Form der Verabreichung für ein bestimmtes Volumen oder Gewicht unter Verwendung des internationalen Freinamens (INN) oder der Bezeichnung einer entsprechenden Monographie des Arzneibuchs gemäß § 1 des Arzneibuchgesetzes oder des Arzneibuchs einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum, oder, falls diese nicht existieren, unter der gebräuchlichen Bezeichnung zu enthalten. Sofern die Arzneispezialität Wirkstoffe in Form von Salzen enthält, sind diese in geeigneter Form anzugeben.
@@ -79,25 +78,19 @@ language_status: "official"
 (5) Bei Sera hat die Fachinformation die Angabe der Gattung und Art des Lebewesens zu enthalten, das als Spender diente.
 (6) Bei Impfstoffen hat die Fachinformation die Angabe des Mediums zu enthalten, das zur Vermehrung der Erreger diente. Handelt es sich um Tiere, sind die Tierart und das Organ anzugeben.
 (7) Bei homöopathischen Arzneispezialitäten sind die Bestandteile, die Einfluss auf die homöopathische Wirksamkeit haben, nach Art, Menge und Verdünnungsgrad anzugeben. Diese Angabe kann bei Arzneispezialitäten entfallen, die nur einen homöopathisch wirksamen Bestandteil enthalten, dessen Art und Verdünnungsgrad in der Bezeichnung der Arzneispezialität bereits enthalten ist.
-(8) Bei Arzneispezialitäten, die Fütterungsarzneimittel sind, hat die Fachinformation die Kennzeichnung gemäß dem Futtermittelgesetz 1999, BGBl. I Nr. 139, zuletzt geändert durch die Bundesgesetze BGBl. I Nr. 87/2005 und BGBl. I Nr. 6/2007, und der Futtermittelverordnung 2000, BGBl. II Nr. 93, zuletzt geändert durch BGBl. II Nr. 24/2006, zu enthalten.
-(9) Bei Arzneispezialitäten, die Fütterungsarzneimittel-Vormischungen sind, hat die Fachinformation
-- 1. die Kennzeichnung gemäß dem Futtermittelgesetz 1999 und der Futtermittelverordnung 2000 und
-- 2. Angaben über Art und Menge der im Futtermittelanteil enthaltenen Bestandteile zu enthalten.
-(10) Die Mengenangabe der Bestandteile im Sinne des Abs. 1 hat sich bei abgeteilten Darreichungsformen auf die Darreichungseinheit zu beziehen, es sei denn, es handelt sich um Arzneispezialitäten, die Flüssigkeiten zur Infusion sind.
-(11) Die Mengenangabe der Bestandteile im Sinne des Abs. 1 hat sich bei nicht abgeteilten Darreichungsformen und Flüssigkeiten zur Infusion auf eine Einheit zu beziehen, die für die Berechnung der Menge der Bestandteile je Einzeldosis zweckmäßig ist. Falls es für diese Berechnung erforderlich ist, ist auch das Verhältnis zwischen der Einheit und der Einzeldosis anzugeben.
-(12) Die Fachinformation hat Angaben über die qualitative und quantitative Zusammensetzung an Hilfsstoffen mit bekannter Wirkungsweise zu enthalten. Die Angabe der Hilfsstoffe mit bekannter Wirkungsweise hat unter Beachtung der gemäß Art. 65 der Richtlinie 2001/83/EG in der „Guideline for excipients in the label and package leaflet of medicinal products for human use“ veröffentlichten wissenschaftlichen Grundsätze zu erfolgen.
+(8) Die Mengenangabe der Bestandteile im Sinne des Abs. 1 hat sich bei abgeteilten Darreichungsformen auf die Darreichungseinheit zu beziehen, es sei denn, es handelt sich um Arzneispezialitäten, die Flüssigkeiten zur Infusion sind.
+(9) Die Mengenangabe der Bestandteile im Sinne des Abs. 1 hat sich bei nicht abgeteilten Darreichungsformen und Flüssigkeiten zur Infusion auf eine Einheit zu beziehen, die für die Berechnung der Menge der Bestandteile je Einzeldosis zweckmäßig ist. Falls es für diese Berechnung erforderlich ist, ist auch das Verhältnis zwischen der Einheit und der Einzeldosis anzugeben.
+(10) Die Fachinformation hat Angaben über die qualitative und quantitative Zusammensetzung an Hilfsstoffen mit bekannter Wirkungsweise zu enthalten. Die Angabe der Hilfsstoffe mit bekannter Wirkungsweise hat unter Beachtung der gemäß Art. 65 der Richtlinie 2001/83/EG in der „Guideline for excipients in the label and package leaflet of medicinal products for human use“ veröffentlichten wissenschaftlichen Grundsätze zu erfolgen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40098750","since":"2008-05-29"} -->
+<!-- {"label":"§ 9","id":"NOR40268061","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Darreichungsform und Inhalt**
 § 9. (1) Die Fachinformation hat unter Verwendung der wissenschaftlich üblichen Terminologie Angaben zur Darreichungsform, wenn die Darreichungsform keine Aussage zur Arzneiform enthält, auch Angaben zur Arzneiform zu enthalten. Dabei sind die vom Europarat veröffentlichten Standardbezeichnungen zu verwenden.
 (2) Die Fachinformation hat eine visuelle Beschreibung der Darreichungsform und gegebenenfalls Angaben zu Bruchkerben zu enthalten.
 (3) Sofern zutreffend hat die Fachinformation einen Hinweis bezüglich pH-Wert und Osmolarität zu enthalten.
 (4) Die Inhaltsmenge der Handelspackung, in der die Arzneispezialität in Verkehr gebracht wird, ist nach Stückzahl, Rauminhalt (Nennvolumen) oder Gewicht anzugeben. Hiebei ist jene Angabe zu wählen, die für die jeweilige Arzneispezialität den höchsten Aussagewert hat. Eine andere Art der Mengenangabe darf gewählt werden, wenn diese auf Grund der besonderen Art der Arzneispezialität einen höheren Aussagewert hat.
-(5) Bei Arzneispezialitäten, die Fütterungsarzneimittel sind, hat die Fachinformation den Hinweis „Fütterungsarzneimittel“ zu enthalten.
-(6) Bei Arzneispezialitäten, die Fütterungsarzneimittel-Vormischungen sind, hat die Fachinformation den Hinweis „Fütterungsarzneimittel-Vormischung“ zu enthalten.
-(7) Bei homöopathischen Arzneispezialitäten hat die Fachinformation den Hinweis „Homöopathische Arzneispezialität“ zu enthalten.
+(5) Bei homöopathischen Arzneispezialitäten hat die Fachinformation den Hinweis „Homöopathische Arzneispezialität“ zu enthalten.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40098751","since":"2008-05-29"} -->
@@ -154,29 +147,26 @@ zu enthalten.
 (3) Sofern sich Informationen nach Abs. 1 auf Hilfsstoffe mit bekannter Wirkungsweise beziehen, sind die gemäß Art. 65 der Richtlinie 2001/83/EG veröffentlichten wissenschaftlichen Grundsätze „Guideline for excipients in the label and package leaflet of medicinal products for human use“ zu beachten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40098755","since":"2008-05-29"} -->
+<!-- {"label":"§ 15","id":"NOR40268062","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Wechselwirkungen mit anderen Arzneimitteln oder sonstige**
 **Wechselwirkungen**
-§ 15. (1) Die Fachinformation hat zutreffendenfalls Wechselwirkungen mit anderen Arzneimitteln, Lebensmitteln, insbesondere Alkohol und Nahrungsergänzungsmitteln, Futtermitteln, kosmetischen Mitteln, Medizinprodukten oder Tabakerzeugnissen sowie anderen therapeutischen, diagnostischen oder prophylaktischen Maßnahmen anzugeben, wobei auf die Art und Bedeutung dieser Wechselwirkungen, wie insbesondere Verstärkung, Abschwächung, Verlängerung, Verkürzung, oder sonstiger Veränderungen erwünschter oder unerwünschter Wirkungen der Arzneispezialität, anderer Arzneimittel oder anderer medizinischer Maßnahmen, sowie auf Vorsichtsgebote und -maßnahmen zur Vermeidung von Schädigungen und Gefährdungen des Lebens oder der Gesundheit hinzuweisen ist.
+§ 15. (1) Die Fachinformation hat zutreffendenfalls Wechselwirkungen mit anderen Arzneimitteln, Lebensmitteln, insbesondere Alkohol und Nahrungsergänzungsmitteln, kosmetischen Mitteln, Medizinprodukten oder Tabakerzeugnissen sowie anderen therapeutischen, diagnostischen oder prophylaktischen Maßnahmen anzugeben, wobei auf die Art und Bedeutung dieser Wechselwirkungen, wie insbesondere Verstärkung, Abschwächung, Verlängerung, Verkürzung, oder sonstiger Veränderungen erwünschter oder unerwünschter Wirkungen der Arzneispezialität, anderer Arzneimittel oder anderer medizinischer Maßnahmen, sowie auf Vorsichtsgebote und -maßnahmen zur Vermeidung von Schädigungen und Gefährdungen des Lebens oder der Gesundheit hinzuweisen ist.
 (2) Für jede Wechselwirkung sind jedenfalls anzugeben
 - 1. der Wirkungsmechanismus, sofern dieser bekannt ist, und
 - 2. die Auswirkungen auf den Plasmaspiegel der Arzneimittel sowie Laborwerte und klinische Werte, sofern die Kenntnis darüber für die sichere Anwendung erforderlich ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40098756","since":"2008-05-29"} -->
+<!-- {"label":"§ 16","id":"NOR40268063","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Schwangerschaft und Stillzeit**
-§ 16. (1) Die Fachinformation hat Angaben über die Anwendung während der
-- 1. Schwangerschaft und Stillzeit, bzw.
-- 2. Trächtigkeit und Laktation bzw. Legeperiode
-zu enthalten.
+§ 16. (1) Die Fachinformation hat Angaben über die Anwendung während der Schwangerschaft und Stillzeit zu enthalten.
 (2) Angaben gemäß Abs. 1 sind insbesondere Aussagen über
 - 1. die Schlussfolgerungen aus nichtklinischen Reproduktions- und Fertilitätsstudien sowie entsprechende klinische Erfahrungen,
-- 2. das Risiko in bestimmten Zeiten der Schwangerschaft bzw. Trächtigkeit unter Bezugnahme auf eine Bewertung im Sinne der Z 1, und
-- 3. die Möglichkeit der Anwendung der Arzneispezialität an gebärfähigen, schwangeren und stillenden Frauen bzw. weiblichen reproduktionsfähigen und trächtigen Tieren und Tieren während der Laktation bzw. Legeperiode.
-(3) Die Angaben gemäß Abs. 1 haben insbesondere auch Aussagen darüber zu treffen, ob in dem Fall, dass der Wirkstoff oder seine Stoffwechselprodukte in die Milch ausgeschieden werden, das Stillen oder das Säugen abgebrochen werden soll, und eine Bewertung der Wahrscheinlichkeit und der Schwere unerwünschter Arzneimittelwirkungen am Kind oder Jungen zu enthalten.
-(4) Die Angaben gemäß Abs. 1 bis 3 können entfallen, wenn auf Grund des Anwendungsgebiets der Arzneispezialität eine Anwendung während der Schwangerschaft bzw. Trächtigkeit oder Still- bzw. Laktations- oder Legeperiode nach den Erfahrungen des täglichen Lebens ausgeschlossen werden kann.
+- 2. das Risiko in bestimmten Zeiten der Schwangerschaft unter Bezugnahme auf eine Bewertung im Sinne der Z 1, und
+- 3. die Möglichkeit der Anwendung der Arzneispezialität an gebärfähigen, schwangeren und stillenden Frauen.
+(3) Die Angaben gemäß Abs. 1 haben insbesondere auch Aussagen darüber zu treffen, ob in dem Fall, dass der Wirkstoff oder seine Stoffwechselprodukte in die Milch ausgeschieden werden, das Stillen abgebrochen werden soll, und eine Bewertung der Wahrscheinlichkeit und der Schwere unerwünschter Arzneimittelwirkungen am Kind zu enthalten.
+(4) Die Angaben gemäß Abs. 1 bis 3 können entfallen, wenn auf Grund des Anwendungsgebiets der Arzneispezialität eine Anwendung während der Schwangerschaft oder Stillperiode nach den Erfahrungen des täglichen Lebens ausgeschlossen werden kann.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40098757","since":"2008-05-29"} -->
@@ -201,40 +191,10 @@ zu enthalten.
 (2) Bei Arzneispezialitäten zur lokalen Anwendung sind zutreffendenfalls Angaben über mögliche systemische Wirkungen und über die lokale Verträglichkeit zu machen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40098759","since":"2008-05-29"} -->
+<!-- {"label":"§ 19","id":"NOR40268064","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Überdosierung**
-§ 19. Die Fachinformation hat zutreffendenfalls Angaben über mögliche Schädigungen oder Gefährdungen des Lebens oder der Gesundheit von Mensch oder Tier im Zusammenhang mit der Überdosierung sowie über entsprechende Vorsichtsgebote und Notfallmaßnahmen zu enthalten.
-
-## § 20
-<!-- {"label":"§ 20","id":"NOR40098760","since":"2008-05-29"} -->
-
-**Arzneispezialitäten zur Anwendung an Tieren**
-§ 20. (1) Die Fachinformation eines Tierarzneimittels hat die folgenden Angaben abweichend von den §§ 10 bis 19 in der nachstehenden Reihenfolge zu enthalten:
-- 1. Angabe jeder Zieltierart, bei der die Arzneispezialität angewendet werden soll,
-- 2. Angaben zur Anwendung mit besonderem Hinweis auf die Zieltierarten,
-- 3. Gegenanzeigen,
-- 4. besondere Warnhinweise bezüglich jeder Zieltierart,
-- 5. besondere Warn- und Vorsichtshinweise für die Anwendung und bei immunologischen Arzneispezialitäten alle besonderen Vorsichtsmaßnahmen, die von Personen, die mit immunologischen Arzneimitteln zu tun haben und von Personen, die diese Arzneispezialitäten an Tiere verabreichen, zu treffen sind,
-- 6. Nebenwirkungen,
-- 7. Verwendung bei Trächtigkeit, Eier- oder Milcherzeugung,
-- 8. Wechselwirkungen mit anderen Arzneimitteln und andere Wechselwirkungen,
-- 9. Dosierung und Art der Anwendung,
-- 10. Überdosierung (Symptome, Notfallmaßnahmen, Gegenmittel), und
-- 11. Wartezeit für sämtliche Lebensmittel, gegebenenfalls die Angabe, dass keine Wartezeit besteht.
-(2) Die Angabe von nicht klinischen Sicherheitsdaten kann entfallen.
-(3) Bei Arzneispezialitäten zur Anwendung an Tieren, aus denen Lebensmittel oder Arzneimittel gewonnen werden können, sind zutreffendenfalls Aussagen über unerwünschte Wirkungen auf die Qualität der Produkte tierischen Ursprungs zu machen.
-
-## § 21
-<!-- {"label":"§ 21","id":"NOR40098761","since":"2008-05-29"} -->
-
-**Wartezeit**
-§ 21. (1) Bei Arzneispezialitäten zur Anwendung an Tieren, aus denen Lebensmittel oder Arzneimittel gewonnen werden können, hat die Fachinformation die Wartezeit in Tagen unter Verwendung arabischer Ziffern zu enthalten.
-(2) Ist für Arzneispezialitäten im Sinne des Abs. 1 keine Wartezeit erforderlich, so ist dies mit „0“ auszudrücken.
-(3) Die Wartezeit ist nach dem Zeitpunkt der letzten Anwendung berechnet anzugeben. Gesondert anzugeben sind
-- 1. unterschiedliche Wartezeiten für verschiedene Tierarten, und
-- 2. Wartezeiten für tierisches Gewebe und tierische Produkte wie Milch und Eier.
-(4) Bei Arzneispezialitäten zur ausschließlichen Anwendung an Tieren, aus denen keine Lebensmittel oder Arzneimittel gewonnen werden, hat die Fachinformation den Hinweis darauf zu enthalten, dass die Arzneispezialität nicht bei Tieren angewendet werden darf, die der Gewinnung von Lebensmitteln oder Arzneimitteln dienen.
+§ 19. Die Fachinformation hat zutreffendenfalls Angaben über mögliche Schädigungen oder Gefährdungen des Lebens oder der Gesundheit im Zusammenhang mit der Überdosierung sowie über entsprechende Vorsichtsgebote und Notfallmaßnahmen zu enthalten.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40098762","since":"2008-05-29"} -->
@@ -247,7 +207,7 @@ zu enthalten.
 - 3. jene pharmakodynamischen Wirkungen, die im Hinblick auf eine sichere und zweckdienliche Anwendung von Bedeutung sind.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40098763","since":"2008-05-29"} -->
+<!-- {"label":"§ 23","id":"NOR40268065","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Pharmakokinetische Eigenschaften**
 § 23. Die Fachinformation hat Angaben über die nachgewiesenen pharmakokinetischen Eigenschaften der Arzneispezialität zu enthalten, das sind Aussagen über
@@ -256,7 +216,7 @@ zu enthalten.
   - b) Verteilung,
   - c) Metabolisierung und
   - d) Ausscheidung, sowie
-- 2. die Merkmale der Verbrauchergruppe oder der Tierart, für die die Arzneispezialität bestimmt ist, über Besonderheiten im Zusammenhang mit bestimmten Begleitumständen der Anwendung sowie über jeden bekannten Zusammenhang zwischen Plasma/Blutkonzentration und therapeutischer Wirkung und Nebenwirkung.
+- 2. die Merkmale der Verbrauchergruppe, für die die Arzneispezialität bestimmt ist, über Besonderheiten im Zusammenhang mit bestimmten Begleitumständen der Anwendung sowie über jeden bekannten Zusammenhang zwischen Plasma/Blutkonzentration und therapeutischer Wirkung und Nebenwirkung.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40098764","since":"2008-05-29"} -->
@@ -276,11 +236,10 @@ anzugeben.
 (2) Die Angabe der Hilfsstoffe gemäß Abs. 1 mit bekannter Wirkungsweise hat unter Beachtung der gemäß Art. 65 der Richtlinie 2001/83/EG in der „Guideline for excipients in the label and package leaflet of medicinal products for human use“ veröffentlichten wissenschaftlichen Grundsätze zu erfolgen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40098766","since":"2008-05-29"} -->
+<!-- {"label":"§ 26","id":"NOR40268066","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Inkompatibilitäten**
-§ 26. (1) Die Fachinformation hat zutreffendenfalls Angaben über physikalische und chemische Inkompatibilitäten zu enthalten, die bei Mischung oder gleichzeitiger Anwendung mit anderen Arzneimitteln auftreten können, sowie außergewöhnliche Erscheinungen, die durch Kontakt mit bestimmten Materialien auftreten, zu beschreiben.
-(2) Bei Arzneispezialitäten, die Fütterungsarzneimittel sind, haben die Angaben im Sinne des Abs. 1 Aussagen über das Mischverhältnis zwischen der Vormischung und dem zu verwendenden Futtermittel und darüber zu enthalten, wie und mit welchen Hilfsmitteln die Mischung vorzunehmen ist, um eine gleichmäßige Verteilung der Vormischung in dem Fütterungsarzneimittel zu gewährleisten.
+§ 26. Die Fachinformation hat zutreffendenfalls Angaben über physikalische und chemische Inkompatibilitäten zu enthalten, die bei Mischung oder gleichzeitiger Anwendung mit anderen Arzneimitteln auftreten können, sowie außergewöhnliche Erscheinungen, die durch Kontakt mit bestimmten Materialien auftreten, zu beschreiben.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40098767","since":"2008-05-29"} -->
@@ -379,10 +338,10 @@ anzugeben.
 zu enthalten.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40098781","since":"2008-05-29"} -->
+<!-- {"label":"§ 41","id":"NOR40268067","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Europäische Union**
-§ 41. Arzneispezialitäten im Sinne der Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung von Gemeinschaftsverfahren für die Genehmigung und Überwachung von Human- und Tierarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur (ABl. EU Nr. L 136 S. 1) sind – mit Ausnahme länderspezifischer Angaben – vom Geltungsbereich dieser Verordnung ausgenommen.
+§ 41. Arzneispezialitäten im Sinne der Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung der Verfahren der Union für die Genehmigung und Überwachung von Humanarzneimittel und zur Errichtung einer Europäischen Arzneimittel-Agentur (ABl. EU Nr. L 136 S. 1) sind – mit Ausnahme länderspezifischer Angaben – vom Geltungsbereich dieser Verordnung ausgenommen.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40098782","since":"2008-05-29"} -->
@@ -399,6 +358,7 @@ zu enthalten.
 § 43. Für Arzneispezialitäten, die vor dem Inkrafttreten dieser Verordnung zugelassen oder registriert wurden, muss die Fachinformation zum ehest möglichen Zeitpunkt, spätestens aber ab 1. Jänner 2011 an die Vorschriften dieser Verordnung angeglichen werden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40098784","since":"2008-05-29"} -->
+<!-- {"label":"§ 44","id":"NOR40268068","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
-§ 44. Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung der Bundesministerin für Arbeit, Gesundheit und Soziales über die Fachinformation (Zusammenfassung der Produkteigenschaften) für Arzneispezialitäten, BGBl. II Nr. 3/1998, außer Kraft.
+§ 44. (1) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung der Bundesministerin für Arbeit, Gesundheit und Soziales über die Fachinformation (Zusammenfassung der Produkteigenschaften) für Arzneispezialitäten, BGBl. II Nr. 3/1998, außer Kraft.
+(2) § 1 Abs. 2 bis 4, § 8 Abs. 8 bis 10, § 9 Abs. 5, § 15 Abs. 1, § 16 Abs. 1 und Abs. 2 Z 2 und 3, Abs. 3 und 4, § 19, § 23 Z 2, § 26 und § 41 in der Fassung der Verordnung BGBl. II Nr. 10/2025 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten § 7 Abs. 6, § 9 Abs. 6, die §§ 20 und 21 samt Überschriften sowie § 26 Abs. 2 außer Kraft.
