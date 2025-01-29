@@ -13,25 +13,21 @@ language_status: "official"
 # ELGA-Verordnung 2015
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40213309","since":"2019-02-27","amended_by":"BGBl. II Nr. 54/2019"} -->
+<!-- {"label":"§ 1","id":"NOR40268159","since":"2025-01-29","amended_by":"BGBl. II Nr. 11/2025"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Gegenstand**
-§ 1. Gegenstand dieser Verordnung ist die Implementierung und Weiterentwicklung der Elektronischen Gesundheitsakte (ELGA), wie insbesondere durch:
-- 1. die Einrichtung
-  - a) einer Widerspruchstelle und einer Serviceline (2. Abschnitt),
-  - b) einer ELGA-Ombudsstelle (3. Abschnitt),
-- 2. die Festlegung
-  - a) von Struktur, Format und Standards von ELGA-Gesundheitsdaten (§§ 14 und 16),
-  - b) der wechselwirkungsrelevanten, nicht verschreibungspflichtigen Arzneimittel (§ 15),
-  - c) der Mindestanforderungen für den Inhalt eines Aushanges bei ELGA-Gesundheitsdiensteanbietern (§ 18),
-  - d) der Zugriffsregeln auf ELGA für unmündige Minderjährige (§ 19),
-  - e) der Betreiber des Berechtigungs- und Protokollierungssystems (§ 20) sowie
-  - f) des Beginns der Speicherverpflichtung von ELGA-Gesundheitsdiensteanbietern (§§ 21 und 21a).
+§ 1. Gegenstand dieser Verordnung ist die Implementierung und Weiterentwicklung der Elektronischen Gesundheitsakte (ELGA), insbesondere durch die Festlegung
+- 1. des Beginns der Speicherverpflichtung für ELGA-Gesundheitsdiensteanbieter,
+- 2. der wechselwirkungsrelevanten, nicht verschreibungspflichtigen Arzneimittel,
+- 3. von Standards für Struktur und Format von ELGA-Gesundheitsdaten,
+- 4. der Mindestanforderungen für den Inhalt eines Aushanges bei ELGA-Gesundheitsdiensteanbietern,
+- 5. der Betreiber des Berechtigungs- und Protokollierungssystems sowie
+- 6. der Sicherheitsanforderungen für ELGA.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40241807","since":"2022-02-01","amended_by":"BGBl. II Nr. 35/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40268175","since":"2025-01-29","amended_by":"BGBl. II Nr. 11/2025"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung bedeuten:
@@ -79,6 +75,7 @@ sicherstellen, wobei die Identität der betroffenen Person mit rechtlich zuläss
   - a) schriftlich vor der Widerspruchstelle oder elektronisch im Wege des Zugangsportals eingebracht wurde und
   - b) sich auf den gesamten Widerspruch oder einen Teil des Widerspruchs (§ 2 Z 5) bezieht.
 - 7. „Kardinalität“: Anzahl der Elemente eines bestimmten Typs, die angegeben werden können oder müssen.
+- 10. „kontrolliertes Vokabular“: eine Sammlung klar definierter Begriffe ohne Synonyme oder Mehrdeutigkeiten.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40257107","since":"2023-11-29","amended_by":"BGBl. II Nr. 339/2023"} -->
