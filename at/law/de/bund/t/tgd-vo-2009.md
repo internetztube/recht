@@ -13,42 +13,43 @@ language_status: "official"
 # Tiergesundheitsdienst-Verordnung 2009
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40112911","since":"2010-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40267995","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **1. Abschnitt**
 **Allgemeines**
 **Anwendungsbereich**
-§ 1. (1) Diese Verordnung regelt die Anerkennung und den Betrieb von Tiergesundheitsdiensten im Anwendungsbereich des Tierarzneimittelkontrollgesetzes sowie die Rechte und Pflichten der teilnehmenden Tierärzte und Landwirte.
+§ 1. (1) Diese Verordnung regelt die Anerkennung und den Betrieb von Tiergesundheitsdiensten im Anwendungsbereich des Tierarzneimittelgesetzes (TAMG), BGBl. I Nr. 186/2023, sowie die Rechte und Pflichten der teilnehmenden Tierärzte und Landwirte.
 (2) Ein Tiergesundheitsdienst (TGD) im Sinne dieser Verordnung ist eine auf Dauer angelegte Einrichtung, mit dem Ziel der Beratung landwirtschaftlicher Tierhalter und der Betreuung von Tierbeständen zur Minimierung des Einsatzes von Tierarzneimitteln und der haltungsbedingten Beeinträchtigungen bei der tierischen Erzeugung, in der Tierärzte und tierhaltende Landwirte vertreten sind. Die Teilnehmer dieser Einrichtung sind vertraglich oder auf Grund bestehender landesgesetzlicher Vorschriften verpflichtet, die Bestimmungen dieser Organisation einzuhalten. Die Zusammenarbeit im Tiergesundheitsdienst hat nach einheitlichen Regeln zu erfolgen, um durch systematische, prophylaktische und therapeutische Maßnahmen die Gesundheit der für die Lebensmittelerzeugung bestimmten Tiere zu erhalten und dadurch die Sicherheit, die einwandfreie Beschaffenheit sowie eine hohe Qualität von Lebensmitteln tierischer Herkunft zur Erzielung eines bestmöglichen Verbraucherschutzes zu gewährleisten.
+(3) Sofern in dieser Verordnung auf Arzneimittel Bezug genommen wird, handelt es sich um Tierarzneimittel gemäß § 2 TAMG.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40112912","since":"2010-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40267996","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung bedeuten:
-- 1. Behandlungsregister: Teil des Bestandsregisters zur Dokumentation der Behandlung von Tieren gemäß § 12 der Rückstandskontrollverordnung 2006, BGBl. II Nr. 110/2006 in der geltenden Fassung;
+- 1. Behandlungsregister: Teil des Bestandsregisters zur Dokumentation der Behandlung von Tieren gemäß § 12 der Rückstandskontrollverordnung 2006, BGBl. II Nr. 110/2006;
 - 2. TGD-Betreuungsvertrag: Betreuungsvertrag zwischen TGD-Tierhalter und TGD-Betreuungstierarzt, der von der TGD Geschäftsstelle für gültig erklärt wurde;
 - 3. TGD-Teilnahmevertrag: Teilnahmevertrag zwischen Tierhalter bzw. Tierarzt und Tiergesundheitsdienst, der mit Eintragung des Teilnahmebeginns durch die TGD-Geschäftsstelle gültig wird;
 - 4. TGD-Arzneimittelanwender: Person, die die für die Arzneimittelanwendung erforderliche Ausbildung gemäß der gegenständlichen Verordnung besitzt und entweder
   - a) der TGD-Tierhalter (natürliche Person) ist oder
-  - b) eine von diesem für den gegenständlichen TGD-Betrieb schriftlich benannte Betreuungsperson im Sinne des § 14 des Tierschutzgesetzes, BGBl. I Nr. 118/2004, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 35/2008, ist, die
+  - b) eine von diesem für den gegenständlichen TGD-Betrieb schriftlich benannte Betreuungsperson im Sinne des § 14 des Tierschutzgesetzes, BGBl. I Nr. 118/2004, ist, die
     - ba) ein im gegenständlichen TGD-Betrieb lebender Familienangehöriger oder
     - bb) ein in einem aufrechten Dienstverhältnis oder Vertragsverhältnis zum TGD-Tierhalter stehender Betriebsangehöriger
 ist;
 - 5. TGD-Betreuungstierarzt: in Österreich freiberuflich tätiger TGD-Tierarzt mit Zugang zur Hausapotheke, der mit einem TGD-Tierhalter einen Betreuungsvertrag abgeschlossen hat;
-- 6. TGD-Betrieb: durch eine Betriebsnummer (Betriebsnummer gemäß dem Land- und Forstwirtschaftlichen Betriebsinformationssystems nach dem LFBIS-Gesetz, BGBl. Nr. 448/1980, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 505/1994) gekennzeichneter Tierhaltungsbetrieb, in dem Tiere gehalten werden, die zur Gewinnung von Lebensmitteln oder von anderen zur Anwendung im oder am Menschen dienenden Produkten vorgesehen sind und dessen TGD-Tierhalter einen Betreuungsvertrag für diesen Betrieb abgeschlossen hat;
+- 6. TGD-Betrieb: durch eine Betriebsnummer (Betriebsnummer gemäß dem Land- und Forstwirtschaftlichen Betriebsinformationssystems nach dem LFBIS-Gesetz, BGBl. Nr. 448/1980,) gekennzeichneter Tierhaltungsbetrieb, in dem Tiere gehalten werden, die zur Gewinnung von Lebensmitteln oder von anderen zur Anwendung im oder am Menschen dienenden Produkten vorgesehen sind und dessen TGD-Tierhalter einen Betreuungsvertrag für diesen Betrieb abgeschlossen hat;
 - 7. TGD-Teilnehmer: TGD-Tierhalter und TGD-Tierärzte;
 - 8. TGD-Tierarzt: in Österreich berufsberechtigter Tierarzt, der Teilnehmer im TGD ist;
 - 9. TGD-Tierhalter: Natürliche oder juristische Person, die Betriebsinhaber (=Bewirtschafter) eines TGD-Betriebes ist und Teilnehmer im TGD ist;
 - 10. Tierbestand: Gruppe von Tieren der gleichen Tierart, die im selben TGD-Betrieb in einer epidemiologischen Einheit gehalten werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40112913","since":"2010-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40267997","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **2. Abschnitt**
 **Organisation und Aufgaben von Tiergesundheitsdiensten**
 **Anerkennung von Tiergesundheitsdiensten**
-§ 3. (1) Der Landeshauptmann hat einem Antrag auf Anerkennung eines Tiergesundheitsdienstes gemäß § 7 Abs. 2 TAKG stattzugeben, wenn:
+§ 3. (1) Der Landeshauptmann hat einem Antrag auf Anerkennung eines Tiergesundheitsdienstes gemäß § 64 Abs. 2 des Tierarzneimittelgesetzes (TAMG), BGBl. I Nr. 186/2023, stattzugeben, wenn:
 - 1. der Antragsteller glaubhaft macht, dass die personellen und sachlichen Voraussetzungen für die Erreichung der Ziele im Sinne des § 1 Abs. 2 sowie die Erfüllung der Aufgaben gemäß Anhang 1 Z 9 und im Falle des Geflügelgesundheitsdienstes gemäß Anhang 2 Z 13 gegeben sind und
 - 2. die Organisation den Vorgaben des Anhangs 1 Z 1 bis 7 beziehungsweise des Anhangs 2 Z 1 bis 11 entspricht und
 - 3. sichergestellt ist, dass die Teilnahme am Tiergesundheitsdienst allen Tierärzten und Landwirten, die sich verpflichten die Anforderungen dieser Verordnung zu erfüllen, offen steht und
@@ -61,7 +62,7 @@ ist;
   - f) zentrale Verrechnung der Betriebserhebungen gemäß Anhang 3 Z 7, um die Erfüllung der Dokumentationspflicht sicherzustellen;
   - g) jährliche Übermittlung jener Daten an das Bundesministerium für Gesundheit, welche eine Aussage über die weitere Entwicklung und eine Evaluierung der Tiergesundheitsdienste ermöglichen.
 Vom Erfordernis der Z 2 ist der durch Landesgesetz eingerichtete Tiergesundheitsdienst Vorarlberg ausgenommen, die für diesen bestehenden landesgesetzlichen Regelungen gelten in diesen Punkten als gleichwertig.
-(2) Die Anerkennung eines Tiergesundheitsdienstes gemäß § 7 Abs. 2 TAKG ist dem Bundesminister für Gesundheit unter Übermittlung von Kopien des Anerkennungsbescheides und der Entscheidungsunterlagen zur Kenntnis zu bringen.
+(2) Die Anerkennung eines Tiergesundheitsdienstes gemäß § 64 Abs. 2 TAMG ist dem Bundesminister für Gesundheit unter Übermittlung von Kopien des Anerkennungsbescheides und der Entscheidungsunterlagen zur Kenntnis zu bringen.
 (3) Im Anerkennungsbescheid ist zumindest Folgendes festzulegen:
 - 1. der Tätigkeitsbereich des Tiergesundheitsdienstes, insbesondere die erfassten Tierarten sowie eine Umschreibung der in Aussicht genommenen Tätigkeiten;
 - 2. die Verpflichtung, die Anforderungen an die beteiligten Tierärzte und Tierhalter, entsprechend dieser Verordnung sicherzustellen und zu kontrollieren;
@@ -133,7 +134,7 @@ Der Geschäftsstelle des jeweiligen Tiergesundheitsdienstes ist eine Kopie des B
 (5) Die Lösung von Vertragsverhältnissen sowie Änderungen von Verträgen oder Vertragsbestandteilen sind von den Vertragspartnern der Geschäftsstelle des jeweiligen Tiergesundheitsdienstes unverzüglich, längstens jedoch binnen vier Wochen schriftlich mitzuteilen. Weiters sind alle Änderungen im Bereich des jeweiligen TGD-Teilnehmers, die Rückwirkungen auf Verträge haben, den jeweiligen Vertragspartnern und der Geschäftsstelle unverzüglich, längstens jedoch binnen vier Wochen schriftlich zur Kenntnis zu bringen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40112918","since":"2010-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40267998","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **3. Abschnitt**
 **Rechte und Pflichten der Teilnehmer**
@@ -151,31 +152,31 @@ Der Geschäftsstelle des jeweiligen Tiergesundheitsdienstes ist eine Kopie des B
 - 1. Sie sind verpflichtet, Betriebserhebungen gemäß Anhang 3 durchzuführen und zu dokumentieren; für die Terminfestlegung ist der TGD-Betreuungstierarzt verantwortlich, der den TGD-Tierhalter davon nachweislich rechtzeitig in Kenntnis zu setzen hat.
 - 2. Sie sind verpflichtet, den TGD-Tierhalter unter Setzung einer angemessenen Frist zur Beseitigung von bei der Betriebserhebung festgestellten Mängeln aufzufordern.
 - 3. Sie dürfen die TGD-Arzneimittelanwender des zugehörigen TGD-Betriebes in Hilfeleistungen, die über die für die übliche Tierhaltung und Tierpflege notwendigen Tätigkeiten hinausgehen, sowie in die Anwendung von Tierarzneimitteln bei jenen landwirtschaftlichen Nutztieren, die vom Betreuungsvertrag erfasst sind, einbinden, wobei dies nach genauer Anleitung, Aufsicht und schriftlicher Dokumentation gemäß dem 4. Abschnitt dieser Verordnung zu erfolgen hat.
-- 4. Sie dürfen auch Arzneimittel, deren Abgabe auf Grund der Verordnung gemäß § 7 Abs. 1 TAKG im Rahmen des TGD erlaubt ist, an TGD-Arzneimittelanwender abgeben.
+- 4. Sie dürfen auch Arzneimittel, deren Abgabe auf Grund der Verordnung gemäß § 64 Abs. 1 TAMG im Rahmen des TGD erlaubt ist, an TGD-Arzneimittelanwender abgeben.
 - 5. Sie sind verpflichtet, die Programmanweisungen bei Teilnahme an Tiergesundheitsprogrammen im Rahmen des TGD einzuhalten.
 - 6. Sie haben
   - a) die ihnen gemäß § 9 Abs. 3 Z 9 zurückgegebenen, nicht benötigten oder abgelaufenen Tierarzneimittel sowie Tierarzneimittelreste (das sind angebrochene Arzneimittel, deren Wirksamkeit nach Herstellerangaben nicht mehr gewährleistet ist) spätestens bei der nächsten Visite nach Abschluss der jeweiligen Behandlung zu übernehmen oder deren vorschriftsmäßige Entsorgung zu veranlassen, und
   - b) bei zur Instillation und Injektion bestimmten Tierarzneimitteln – mit Ausnahme von Tierarzneimitteln gemäß § 13 Abs. 1 – spätestens bei der nächsten Visite nach Abschluss der jeweiligen Behandlung die gemäß § 9 Abs. 3 Z 9 vorgelegten Leergebinde solcher Tierarzneimittel zu kontrollieren.
 - 7. Die von ihnen ausgestellten Arzneimittelabgabe-, Arzneimittelrückgabe- und Anwendungsbelege haben inhaltlich den Vorgaben, welche in den „Amtlichen Veterinärnachrichten“ kundgemacht werden, zu entsprechen.
-- 8. Sie haben die Dokumentation gemäß Z 1 sowie andere auf Grund dieser Verordnung zu führenden Aufzeichnungen und Verträge mindestens fünf Jahre lang auch nach Ausscheiden aus dem TGD aufzubewahren und den behördlichen Kontrollorganen auf Verlangen geordnet und leicht überprüfbar zur Einsicht vorzulegen.
-- 9. Sie haben Verstöße gegen die gemäß § 7 Abs. 1 und 2 TAKG erlassenen Vorschriften, welche eine Gefährdung der Gesundheit des Verbrauchers darstellen können, oder Tatbestände, die den Verdacht auf Tierquälerei gemäß § 222 des Strafgesetzbuches begründen, unverzüglich der Geschäftsstelle des TGD mitzuteilen. Diese hat unverzüglich die zuständige Behörde zu benachrichtigen.
+- 8. Sie haben die Dokumentation gemäß Z 1 sowie andere auf Grund dieser Verordnung zu führenden Aufzeichnungen und Verträge mindestens sieben Jahre lang auch nach Ausscheiden aus dem TGD aufzubewahren und den behördlichen Kontrollorganen auf Verlangen geordnet und leicht überprüfbar zur Einsicht vorzulegen.
+- 9. Sie haben Verstöße gegen die gemäß § 64 Abs. 1 und 2 TAMG erlassenen Vorschriften, welche eine Gefährdung der Gesundheit des Verbrauchers darstellen können, oder Tatbestände, die den Verdacht auf Tierquälerei gemäß § 222 des Strafgesetzbuches begründen, unverzüglich der Geschäftsstelle des TGD mitzuteilen. Diese hat unverzüglich die zuständige Behörde zu benachrichtigen.
 - 10. Sie haben augenscheinliche Verstöße gegen Tierschutzbestimmungen, die nicht unter Z 9 fallen und zu einer schweren Beeinträchtigung der Tiergesundheit führen, dem TGD-Betrieb nachweislich zur Kenntnis zu bringen und gemeinsam mit dem TGD-Tierhalter für die festgestellten Mängel ein Ziel mit angemessener Fristsetzung zur Behebung bzw. Beseitigung zu definieren. Wird das definierte Ziel in der angegebenen Frist nicht erreicht, sind die zuständigen Organe des TGD zu verständigen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40112919","since":"2010-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40267999","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **TGD-Tierhalter**
 § 9. (1) TGD-Tierhalter haben folgende Anforderungen zu erfüllen:
-- 1. Sie dürfen neben der Teilnahme am TGD keine weiteren ständigen Betreuungsverhältnisse im Sinne des § 24 Abs. 3 des Tierärztegesetzes, BGBl. Nr. 16/1975, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 135/2006, für Tiere der vom Tiergesundheitsdienst erfassten Arten eingehen.
+- 1. Sie dürfen neben der Teilnahme am TGD keine weiteren ständigen Betreuungsverhältnisse im Sinne des § 15 Abs. 3 des Tierärztegesetzes, BGBl. I Nr. 171/2021 für Tiere der vom Tiergesundheitsdienst erfassten Arten eingehen.
 - 2. Sie haben dafür Sorge zu tragen, dass die Weiterbildungserfordernisse gemäß § 10 erfüllt werden.
 - 3. Die Tierhaltung sowie die Herstellung und Lagerung von betriebseigenen Futtermitteln hat mit der Sorgfalt eines ordentlichen Landwirtes zu erfolgen.
-- 4. Das Bestandsregister einschließlich des Behandlungsregisters ist in geordneter und leicht überprüfbarer Form (Dokumentation der TAM-Abgabe, TAM-Anwendung und Rückgabe) zu führen und am Betrieb mindestens fünf Jahre lang – auch nach dem Ausscheiden aus dem TGD – aufzubewahren und den behördlichen Kontrollorganen auf Verlangen zur Einsicht vorzulegen.
+- 4. Das Bestandsregister einschließlich des Behandlungsregisters ist in geordneter und leicht überprüfbarer Form (Dokumentation der TAM-Abgabe, TAM-Anwendung und Rückgabe) zu führen und am Betrieb mindestens sieben Jahre lang – auch nach dem Ausscheiden aus dem TGD – aufzubewahren und den behördlichen Kontrollorganen auf Verlangen zur Einsicht vorzulegen.
 - 5. Alle im Betrieb beziehungsweise im Unternehmen gehaltenen Tiere sind entsprechend den gesetzlichen Vorschriften zu kennzeichnen. Im Krankheitsfall muss die organisatorische Möglichkeit gegeben sein, Tiere in Gruppen oder einzeln abgesondert zu halten. Eine Identifizierung der behandelten Einzeltiere muss möglich sein. Diese Identifizierung ist an Hand eines Aufstallungsplanes, in dem sämtliche Buchten beziehungsweise Boxen angeführt sind sowie durch eine Gruppenzuordnung der Einzeltiere zu ermöglichen. Diese Aufzeichnungen sind dem Bestandsregister beizulegen.
 - 6. Der Tierhalter hat in seinem Betrieb eine rückverfolgbare Dokumentation des Viehverkehrs zu gewährleisten.
 - 7. Der TGD-Tierhalter hat ordnungsgemäße Schutzkleidung für den Tierarzt und dessen Hilfspersonen zur Verfügung zu stellen.
 - 8. Der Tierhalter hat bei Untersuchungen und Behandlungen die nötige Hilfe, insbesondere die notwendige Fixierung der Tiere zu gewährleisten.
 - 9. Der TGD-Tierhalter hat die ihn treffenden Bestimmungen über den TGD-Betreuungstierarzt auch auf TGD-Tierärzte, die im Auftrag oder in Vertretung des TGD-Betreuungstierarztes tätig sind, anzuwenden.
-- 10. Sie haben neben den in Z 4 genannten Dokumentationen alle auf Grund dieser Verordnung zu führenden Aufzeichnungen und Verträge mindestens fünf Jahre lang auch nach Ausscheiden aus dem TGD aufzubewahren und den behördlichen Kontrollorganen auf Verlangen geordnet und leicht überprüfbar zur Einsicht vorzulegen.
+- 10. Sie haben neben den in Z 4 genannten Dokumentationen alle auf Grund dieser Verordnung zu führenden Aufzeichnungen und Verträge mindestens sieben Jahre lang auch nach Ausscheiden aus dem TGD aufzubewahren und den behördlichen Kontrollorganen auf Verlangen geordnet und leicht überprüfbar zur Einsicht vorzulegen.
 (2) Bei Zusammenarbeit mit dem TGD-Betreuungstierarzt hat der TGD-Tierhalter folgende Bestimmungen einzuhalten:
 - 1. TGD-Tierhalter, die für mehrere Tierarten Betreuungsverhältnisse eingehen, haben die Aufzeichnungen nach Tierarten getrennt im Bestandsregister einschließlich Behandlungsregister zu führen.
 - 2. Wird ein weiterer Tierarzt beigezogen, so hat der TGD-Tierhalter dies dem TGD-Betreuungstierarzt unaufgefordert mitzuteilen. Sämtliche gesetzte Maßnahmen sind im Behandlungregister zu dokumentieren.
@@ -187,17 +188,17 @@ Der Geschäftsstelle des jeweiligen Tiergesundheitsdienstes ist eine Kopie des B
 - 8. Anweisungen des TGD-Betreuungstierarztes zur Beseitigung von festgestellten Mängeln sind einzuhalten.
 (3) Bei Einbindung von TGD-Tierhaltern in die Anwendung von Arzneimitteln gemäß des 4. Abschnittes dieser Verordnung bestehen für diese, unbeschadet weiterer Regelungen dieser Verordnung oder anderer Rechtsvorschriften, folgende Pflichten:
 - 1. Sie haben vor Einbindung in die Arzneimittelanwendung die Ausbildung gemäß § 10 zu absolvieren oder dafür Sorge zu tragen, dass ein von ihnen benannter TGD-Arzneimittelanwender diese Ausbildung absolviert hat.
-- 2. Sie haben bei der Herstellung von Fütterungsarzneimitteln im Betrieb die zusätzlichen Ausbildungserfordernisse gemäß § 16 zu absolvieren oder dafür Sorge zu tragen, dass ein von ihnen benannter TGD-Arzneimittelanwender diese Ausbildung absolviert hat.
+- 2. Sie haben bei der Herstellung von Arzneifuttermitteln im Betrieb die zusätzlichen Ausbildungserfordernisse gemäß § 16 zu absolvieren oder dafür Sorge zu tragen, dass ein von ihnen benannter TGD-Arzneimittelanwender diese Ausbildung absolviert hat.
 - 3. Sie haben den TGD-Arzneimittelanwender in Abstimmung mit dem TGD-Betreuungstierarzt festzulegen und durch Angabe des Namens (Vor- und Zuname), Geburtsdatums und allenfalls Hinweis auf das Dienstverhältnis/Vertragsverhältnisses im Rahmen der Betriebserhebung am Betriebserhebungsdeckblatt oder bei kurzfristigen Änderungen mittels eines in den „Amtlichen Veterinärnachrichten“ kundgemachten Formulars an die TGD-Geschäftsstelle bekanntzugeben.
 - 4. Sie haben für die Tätigkeit der TGD-Arzneimittelanwender in ihrem Betrieb die Verantwortung zu übernehmen.
-- 5. Sie haben dafür Sorge zu tragen, dass der TGD-Arzneimittelanwender die zur Anwendung im Rahmen des TGD verschriebenen Arzneimittel nur vom TGD-Betreuungstierarzt oder auf dessen Verschreibung über eine öffentliche Apotheke und bei Fütterungsarzneimitteln gemäß § 6 Abs. 4 TAKG auch vom Hersteller bezieht. Der Arzneimittelabgabe-, Arzneimittelrückgabe- und Anwendungsbeleg ist vom TGD-Tierhalter gemäß Abs. 1 Z 4 aufzubewahren. Der TGD-Arzneimittelanwender hat bei Übernahme des Arzneimittels zu prüfen, ob der Arzneimittelabgabe-, Arzneimittelrückgabe- und Anwendungsbeleg leserlich ausgefüllt ist.
+- 5. Sie haben dafür Sorge zu tragen, dass der TGD-Arzneimittelanwender die zur Anwendung im Rahmen des TGD verschriebenen Arzneimittel nur vom TGD-Betreuungstierarzt oder auf dessen Verschreibung über eine öffentliche Apotheke und bei Arzneifuttermitteln gemäß § 72 TAMG auch vom Hersteller bezieht. Der Arzneimittelabgabe-, Arzneimittelrückgabe- und Anwendungsbeleg ist vom TGD-Tierhalter gemäß Abs. 1 Z 4 aufzubewahren. Der TGD-Arzneimittelanwender hat bei Übernahme des Arzneimittels zu prüfen, ob der Arzneimittelabgabe-, Arzneimittelrückgabe- und Anwendungsbeleg leserlich ausgefüllt ist.
 - 6. Sie haben dafür Sorge zu tragen, dass die dem TGD-Arzneimittelanwender vom TGD-Betreuungstierarzt überlassenen Tierarzneimittel nach Anweisung des Tierarztes getrennt von Lebens- und Futtermitteln sowie erforderlichenfalls ausreichend gekühlt, jedenfalls aber für Unbefugte unerreichbar gelagert werden.
 - 7. Sie haben dafür Sorge zu tragen, dass die dem TGD-Arzneimittelanwender vom TGD-Betreuungstierarzt überlassenen Tierarzneimittel nur gemäß den Anleitungen des Tierarztes am zugehörigen Betrieb angewendet und diese Anwendung schriftlich im Behandlungsregister dokumentiert wird.
 - 8. Sie haben die sonstigen Hilfeleistungen, in die sie im Sinne des § 8 Abs. 5 Z 3 eingebunden sind, nur gemäß den Anleitungen des TGD-Betreuungstierarztes zu erbringen.
 - 9. Sie haben dem TGD-Betreuungstierarzt
   - a) nicht benötigte oder abgelaufene Tierarzneimittel sowie Tierarzneimittelreste (das sind angebrochene Arzneimittel, deren Wirksamkeit nach Herstellerangaben nicht mehr gewährleistet ist) spätestens bei der nächsten Visite nach Abschluss der jeweiligen Behandlung zurückzugeben sowie
   - b) bei zur Instillation und Injektion bestimmten Tierarzneimitteln – mit Ausnahme von Tierarzneimitteln gemäß § 13 Abs. 1 – spätestens bei der nächsten Visite nach Abschluss der jeweiligen Behandlung die Leergebinde solcher Tierarzneimittel nachweislich vorzulegen.
-- 10. Sie haben vor Beginn der Herstellung von Fütterungsarzneimittel im Sinne des § 6 Abs. 6 zweiter Satz TAKG die geplante Tätigkeit der zuständigen Bezirksverwaltungsbehörde zu melden. Dieser Meldung ist die Bestätigung über die Absolvierung der Ausbildung zum TGD-Arzneimittelanwender für den gegenständlichen TGD-Betrieb gemäß Anhang 4 Art. 1 Z 1 anzuschließen. Der TGD-Beirat kann nähere Details zur Herstellung von Fütterungsarzneimitteln durch Kundmachung in den „Amtlichen Veterinärnachrichten“ festlegen.
+- 10. Sie haben vor Beginn der Herstellung von Arzneifuttermitteln im Sinne des § 76 TAMG die geplante Tätigkeit der zuständigen Bezirksverwaltungsbehörde zu melden. Dieser Meldung ist die Bestätigung über die Absolvierung der Ausbildung zum TGD-Arzneimittelanwender für den gegenständlichen TGD-Betrieb gemäß Anhang 4 Art. 1 Z 1 anzuschließen. Der TGD-Beirat kann nähere Details zur Herstellung von Arzneifuttermitteln durch Kundmachung in den „Amtlichen Veterinärnachrichten“ festlegen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40112920","since":"2010-01-01"} -->
@@ -211,11 +212,11 @@ Der Geschäftsstelle des jeweiligen Tiergesundheitsdienstes ist eine Kopie des B
 (6) Dem TGD-Betreuungstierarzt sowie den Kontrollorganen sind auf Verlangen die jeweils erforderlichen Dokumente zum Nachweis der Erfüllung des Anhang 4 Art. 1 angeführten Voraussetzungen vorzulegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40112921","since":"2010-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40268000","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Durchführung der Aus- und Weiterbildung**
 § 11. (1) Die Durchführung der Aus- und Weiterbildungsveranstaltungen kann durch die Veterinärmedizinische Universität Wien, die Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH (AGES), das Ländliche Fortbildungsinstitut (LFI), die ARGE Huhn Co, die VETAK Akademie der Österreichischen Tierärztekammer, eine vergleichbare Organisation der Erwachsenenbildung oder eine andere Organisation, die in Absprache mit den TGD-Geschäftsstellen Aus- und Weiterbildungsveranstaltungen anbietet, erfolgen. Der Tiergesundheitsdienst kann dabei auch eigene personelle und sachliche Möglichkeiten nützen und andere TGD heranziehen.
-(2) Für den Inhalt der Aus- und Weiterbildungsveranstaltungen sowie das Stundenausmaß gelten die Bestimmungen des Anhang 4. Bei der Festlegung des Inhalts von Aus- und Weiterbildungsveranstaltungen ist sicherzustellen, dass die Bestimmungen des TAKG, die Bestimmungen dieser Verordnung sowie andere, die Tierhaltung und Tiergesundheit betreffende Vorschriften berücksichtigt werden.
+(2) Für den Inhalt der Aus- und Weiterbildungsveranstaltungen sowie das Stundenausmaß gelten die Bestimmungen des Anhang 4. Bei der Festlegung des Inhalts von Aus- und Weiterbildungsveranstaltungen ist sicherzustellen, dass die Bestimmungen des TAMG, die Bestimmungen dieser Verordnung sowie andere, die Tierhaltung und Tiergesundheit betreffende Vorschriften berücksichtigt werden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40112922","since":"2010-01-01"} -->
@@ -256,20 +257,20 @@ Erscheint der Einsatz von Tierarzneimitteln notwendig, hat der TGD-Betreuungstie
 (5) Bei der Rücknahme von Tierarzneimitteln gemäß § 8 Abs. 5 Z 6 ist besonders darauf Bedacht zu nehmen, dass Tierarzneimittel, welche nicht zur Behandlung erforderlich waren, nachweislich vom TGD-Betreuungstierarzt zurückgenommen werden. Der Nachweis der Vollständigkeit der Rücknahme hat durch einen plausiblen Mengenabgleich (abgegebene Menge abzüglich Menge Tierarzneimittel, welche angewendet wurden) zu erfolgen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40112925","since":"2010-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40268001","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Arzneimittelanwendung im Rahmen von Tiergesundheitsprogrammen**
-§ 15. (1) Spezielle Tierarzneimittel, welche ausschließlich im Rahmen von Tiergesundheitsprogrammen dem TGD-Arzneimittelanwender überlassen werden dürfen, sind – einschließlich der näheren Bestimmungen für deren Anwendung – nach Anhörung des Beirates von dem Bundesminister für Gesundheit gemäß § 7 Abs. 1 TAKG in den „Amtlichen Veterinärnachrichten“ kundzumachen.
+§ 15. (1) Spezielle Tierarzneimittel, welche ausschließlich im Rahmen von Tiergesundheitsprogrammen dem TGD-Arzneimittelanwender überlassen werden dürfen, sind – einschließlich der näheren Bestimmungen für deren Anwendung – nach Anhörung des Beirates von dem Bundesminister für Gesundheit gemäß § 64 Abs. 1 TAMG in den „Amtlichen Veterinärnachrichten“ kundzumachen.
 (2) Tierhalter, welche an Tiergesundheitsprogrammen gemäß Abs. 1 teilnehmen, sind jedenfalls vom Tiergesundheitsdienst zu registrieren und von der Geschäftsstelle dem zuständigen Landeshauptmann bekannt zu geben. Ein allfälliger Entzug der Teilnahme an Tiergesundheitsprogrammen ist von der Geschäftsstelle des Tiergesundheitsdienstes der zuständigen Bezirksverwaltungsbehörde unverzüglich bekannt zu geben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40112926","since":"2010-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40268002","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
-**Herstellung von Fütterungsarzneimitteln**
-§ 16. Auf Grund des § 6 Abs. 6 zweiter Satz TAKG dürfen im Rahmen eines Tiergesundheitsdienstes, unter Anleitung des TGD-Betreuungstierarztes für die Tierproduktion im TGD-Betrieb, Fütterungsarzneimittel hergestellt werden, wenn der TGD-Arzneimittelanwender die Befähigung dazu durch erfolgreiche Absolvierung der Ausbildung gemäß Anhang 4 Art. 1 Z 1.1. nachweist und der TGD-Tierhalter die Meldepflicht gemäß § 6 Abs. 7 TAKG erfüllt hat.
+**Herstellung von Arzneifuttermitteln**
+§ 16. Auf Grund des § 72 Abs. 1 TAMG dürfen im Rahmen eines Tiergesundheitsdienstes, unter Anleitung des TGD-Betreuungstierarztes für die Tierproduktion im TGD-Betrieb, Arzneifuttermittel hergestellt werden, wenn der TGD-Arzneimittelanwender die Befähigung dazu durch erfolgreiche Absolvierung der Ausbildung gemäß Anhang 4 Art. 1 Z 1.1. nachweist und der TGD-Tierhalter die Meldepflicht gemäß § 72 Abs. 2 TAMG erfüllt hat.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40112927","since":"2010-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40268003","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **5. Abschnitt**
 **Kontrollen und Sanktionen im TGD**
@@ -277,7 +278,7 @@ Erscheint der Einsatz von Tierarzneimitteln notwendig, hat der TGD-Betreuungstie
 § 17. (1) Der Tiergesundheitsdienst hat ein System von regelmäßigen internen Kontrollen einzurichten und dadurch sicherzustellen, dass der Betrieb des Tiergesundheitsdienstes entsprechend den gesetzlichen Vorschriften und den Bedingungen im Anerkennungsbescheid erfolgt. Die internen Kontrollen sind gemäß Anhang 6 Art. 1 Z I durchzuführen.
 (2) Die Durchführung der externen Kontrollen der Geschäftsstellen sowie der Teilnehmer der Tiergesundheitsdienste durch eine entsprechend akkreditierte Stelle ist vom Bundesministerium für Gesundheit auf Grundlage eines risikobasierten Kontrollplans sicherzustellen, welcher statistisch abgesicherte Aussagen in Bezug auf die kontrollierten Bereiche gewährleistet. Das Bundesministerium für Gesundheit kann die Geschäftsstelle eines Tiergesundheitsdienstes mit der Vergabe und Organisation dieser Kontrollen beauftragen. Die Kosten für die Vergabe, Organisation und Durchführung dieser Kontrollen sind vom Bundesministerium für Gesundheit zu tragen. Die externen Kontrollen sind gemäß Anhang 6 Art. 1 Z II durchzuführen.
 (3) Kontrollorgane im Sinne des Abs. 1 haben
-- 1. Verstöße gegen die gemäß § 7 Abs. 1 und 2 TAKG erlassenen Vorschriften, welche eine Gefährdung der Gesundheit des Verbrauchers darstellen können, oder Tatbestände, die den Verdacht auf Tierquälerei gemäß § 222 des Strafgesetzbuches begründen, unverzüglich der Geschäftsstelle des TGD mitzuteilen. Diese hat unverzüglich die zuständige Behörde zu benachrichtigen und
+- 1. Verstöße gegen die gemäß § 64 Abs. 1 und 2 TAMG erlassenen Vorschriften, welche eine Gefährdung der Gesundheit des Verbrauchers darstellen können, oder Tatbestände, die den Verdacht auf Tierquälerei gemäß § 222 des Strafgesetzbuches begründen, unverzüglich der Geschäftsstelle des TGD mitzuteilen. Diese hat unverzüglich die zuständige Behörde zu benachrichtigen und
 - 2. augenscheinliche Verstöße gegen Tierschutzbestimmungen, die nicht unter Z 1 fallen und zu einer schweren Beeinträchtigung der Tiergesundheit führen, dem TGD-Betrieb nachweislich zur Kenntnis zu bringen. Der TGD-Betreuungstierarzt oder das Kontrollorgan hat gemeinsam mit dem TGD-Tierhalter für die festgestellten Mängel ein Ziel mit angemessener Fristsetzung zur Behebung bzw. Beseitigung zu definieren. Wird das definierte Ziel in der angegebenen Frist nicht erreicht, sind die zuständigen Organe des TGD zu verständigen. Diese haben die Bezirksverwaltungsbehörde zu benachrichtigen.
 
 ## § 18
@@ -311,7 +312,7 @@ Erscheint der Einsatz von Tierarzneimitteln notwendig, hat der TGD-Betreuungstie
 § 20. Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40112931","since":"2010-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40268004","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Inkrafttretens- und Übergangsbestimmungen**
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 2010 in Kraft.
@@ -321,9 +322,10 @@ Erscheint der Einsatz von Tierarzneimitteln notwendig, hat der TGD-Betreuungstie
 außer Kraft.
 (3) Bis zum Inkrafttreten dieser Verordnung geltende Rechtsakte auf Grund der Tiergesundheitsdienst-Verordnung 2005 gelten, unbeschadet Abs. 4 und 5, bis zur Erlassung entsprechender neuer Rechtsakte, weiter. Verweise auf die Tiergesundheitsdienst-Verordnung 2005 gelten als Verweise auf diese Verordnung.
 (4) Die Kundmachung GZ 74200/24-IV/B/5/07, AVN 11/2007 vom 18.12.2007 „Kundmachung einer Klarstellung bezüglich Abgabe von Tierarzneimittel zur weiteren Behandlung von Akutfällen sowie zur Metaphylaxe gem. § 8 der TGD-VO“ wird mit Veröffentlichung dieser Verordnung aufgehoben.
+(5) § 1 Abs. 1 und 3, § 2 Z 1, Z 4 lit. b und Z 6, § 3 Abs. 1 und 2, § 8 Abs. 5 Z 4, 8 und 9, § 9 Abs. 1 Z 1, 4 und 10 und Abs. 3 Z 2, 5 und 10, § 11 Abs. 2, § 15 Abs. 1, § 16 samt Überschrift, § 17 Abs. 3 Z 1 sowie die Änderungen in den Anhängen 1, 2, 3, 4 und 6 in der Fassung BGBl. II Nr. 10/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40112932","since":"2010-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40268005","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Anhang 1**
 **Organisation und Aufgaben von Tiergesundheitsdiensten**
@@ -371,7 +373,7 @@ Die Tiergesundheitsdienste haben insbesondere folgende Aufgaben:
 - a) Umsetzung bundeseinheitlicher Vorgaben für Tiergesundheitsprogramme entsprechend der vom Bundesminister für Gesundheit nach Anhörung des Beirates in den „Amtlichen Veterinärnachrichten“ erlassenen Vorgangsweise.
 - b) Registrierung der teilnehmenden Betriebe, der TGD-Tierhalter, der TGD-Arzneimittelanwender und der TGD-Tierärzte sowie der TGD-Betreuungsverträge in den jeweiligen Ländern entsprechend der vom Bundesminister für Gesundheit nach Anhörung des Beirates in den „Amtlichen Veterinärnachrichten“ erlassenen Vorgangsweise.
 - c) Übermittlung jener Daten an den Landeshauptmann, welche die Kontrolle der ordnungsgemäßen Einhaltung der Vorschriften dieser Verordnung betreffen, entsprechend der vom Bundesminister für Gesundheit nach Anhörung des Beirates in den „Amtlichen Veterinärnachrichten“ erlassenen Vorgangsweise.
-- d) Vorgabe von Korrekturmaßnahmen und erforderlichenfalls Sanktionsmaßnahmen bei Verstößen durch TGD-Tierhalter oder TGD-Tierärzte gemäß Anhang 6 Art. 6 entsprechend der vom Bundesminister für Gesundheit nach Anhörung des Beirates in den „Amtlichen Veterinärnachrichten“ erlassenen Vorgangsweise sowie gemäß den Vorschriften dieser Verordnung und nach dem TAKG.
+- d) Vorgabe von Korrekturmaßnahmen und erforderlichenfalls Sanktionsmaßnahmen bei Verstößen durch TGD-Tierhalter oder TGD-Tierärzte gemäß Anhang 6 Art. 6 entsprechend der vom Bundesminister für Gesundheit nach Anhörung des Beirates in den „Amtlichen Veterinärnachrichten“ erlassenen Vorgangsweise sowie gemäß den Vorschriften dieser Verordnung und nach dem TAMG.
 - e) Gemäß der Zielsetzung des § 1 Abs. 2 hat der Tiergesundheitsdienst die Betriebserhebungen gemäß der Tabelle in Anhang 3 Z 7 zentral zu verrechnen, um die Erfüllung der Dokumentationspflicht sicherzustellen. Ausgenommen von der zentralen Verrechnung je Kalenderjahr sind die zusätzlichen Betriebserhebungen in Rinderbetrieben 50 GVE sowie in Schaf- und Ziegenbetrieben mit mehr als 200 Stück über einjährige Schafe und Ziegen, sowie im spezialisierten Kälbermastbetrieb die zweite Betriebserhebung und allfällige weitere Betriebserhebungen. Die Tarife für die Durchführung der Betriebserhebungen sind in einer schriftlichen Vereinbarung zwischen Österreichischer Tierärztekammer und der Landwirtschaftskammer Österreich festzulegen und von diesen vertragsschließenden Parteien allen Landeshauptmännern und dem Bundesminister für Gesundheit bekannt zu geben.
 - f) Eine jährliche Übermittlung jener Daten an das Bundesministerium für Gesundheit welche eine Aussage über die weitere Entwicklung und eine Evaluierung der Tiergesundheitsdienste ermöglichen. Diese Daten der Tiergesundheitsdienste haben gegliedert nach Bundesland zumindest zu umfassen:
   - fa) Gesamtzahl der TGD-Tierärzte
@@ -387,7 +389,7 @@ Betriebsbezogene Daten und Produktionsdaten der TGD-Tierhalter und TGD-Tierärzt
 Die Teilnehmer am Tiergesundheitsdienst haben sich schriftlich zu verpflichten, sämtliche Daten, die für die Kontrolle der Tiergesundheitsdienste notwendig sind, in geordneter und leicht überprüfbarer Form an die zuständigen Kontrollorgane weiterzugeben bzw. diesen zur Verfügung zu stellen.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40112933","since":"2010-01-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40268006","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Anhang 2**
 **Besondere Bestimmungen für den Geflügelgesundheitsdienst**
@@ -452,13 +454,13 @@ Der Geflügelgesundheitsdienst hat insbesondere folgende Aufgaben:
 - a) Umsetzung bundeseinheitlicher Vorgaben für Geflügelgesundheitsprogramme entsprechend der vom Bundesminister für Gesundheit nach Anhörung des Beirates in den „Amtlichen Veterinärnachrichten“ erlassenen Vorgangsweise.
 - b) Registrierung der teilnehmenden Betriebe, der TGD-Tierhalter, der TGD-Arzneimittelanwender und der TGD-Tierärzte sowie der TGD-Betreuungsverträge in einem Datenverbund entsprechend der vom Bundesminister für Gesundheit nach Anhörung des Beirates in den „Amtlichen Veterinärnachrichten“ erlassenen Vorgangsweise.
 - c) Übermittlung jener Daten an den Landeshauptmann, welche die Kontrolle der ordnungsgemäßen Einhaltung der Vorschriften dieser Verordnung betreffen, entsprechend der vom Bundesminister für Gesundheit nach Anhörung des Beirates in den „Amtlichen Veterinärnachrichten“ erlassenen Vorgangsweise.
-- d) Vorgabe von Korrekturmaßnahmen und erforderlichenfalls Sanktionsmaßnahmen bei Verstößen durch TGD-Tierhalter oder TGD-Tierärzte gemäß Anhang 6 Art. 6 entsprechend der vom Bundesminister für Gesundheit nach Anhörung des Beirates in den „Amtlichen Veterinärnachrichten“ erlassenen Vorgangsweise sowie gemäß den Vorschriften nach dem TAKG.
+- d) Vorgabe von Korrekturmaßnahmen und erforderlichenfalls Sanktionsmaßnahmen bei Verstößen durch TGD-Tierhalter oder TGD-Tierärzte gemäß Anhang 6 Art. 6 entsprechend der vom Bundesminister für Gesundheit nach Anhörung des Beirates in den „Amtlichen Veterinärnachrichten“ erlassenen Vorgangsweise sowie gemäß den Vorschriften nach dem TAMG.
 - e) Den Ausschüssen obliegt die Beratung der TGD-Tierhalter und Behörden hinsichtlich Geflügelgesundheitsprogramme.
 - f) Gemäß der Zielsetzung des § 1 Abs. 2 hat der GGD die zu dokumentierenden Betriebserhebungen gemäß Anhang 3 Z 7 sowie die bundeseinheitlichen, geförderten Tiergesundheitsprogramme gemäß lit. a zentral (beispielsweise auch über Tierseuchenkasse oder Tiergesundheitsfond) zu verrechnen, um die Erfüllung der Dokumentationspflicht sicherzustellen.
 - g) Jährliche Übermittlung jener Daten an das Bundesministerium für Gesundheit, welche eine Aussage über die weitere Entwicklung und eine Evaluierung des Geflügelgesundheitsdienstes ermöglichen.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40112934","since":"2010-01-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40268007","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Anhang 3**
 **Betriebserhebungen und Dokumentation**
@@ -558,7 +560,7 @@ Zu dokumentierende Betriebsbesuche gemäß Z 7 haben gemäß den vom Bundesminis
 Bei Mast- und Aufzuchtbetrieben haben die zu dokumentierenden Betriebsbesuche nach Möglichkeit innerhalb von 14 Tagen nach Einbringung neuer Tiere in den Bestand (Einstelluntersuchung) zu erfolgen.
 Hinsichtlich der zu dokumentierenden Betriebsbesuche gelten nachfolgende Bestimmungen:
 Für Betriebe gilt:
-  - a) Als Grundlage für die Einstufung ist im Rinderbestand der GVE-Schlüssel (AMA-Tierliste/Datenbank), im Schweinebestand die Anzahl der gehaltenen Zuchtsauen/Mastschweine sowie im Schaf-/Ziegenbestand die Anzahl der gehaltenen über ein Jahr alten Schafe und Ziegen (Daten des VIS-Veterinärinformationssystem gemäß Tierkennzeichnungs- und Registrierungsverordnung 2009) – mit Stichtag 1. April des abgelaufenen Jahres heranzuziehen.
+  - a) Als Grundlage für die Einstufung ist im Rinderbestand der GVE-Schlüssel (AMA-Tierliste/Datenbank), im Schweinebestand die Anzahl der gehaltenen Zuchtsauen/Mastschweine sowie im Schaf-/Ziegenbestand die Anzahl der gehaltenen über ein Jahr alten Schafe und Ziegen (Daten des Veterinärregisters gemäß § 20 des Kontroll- und Digitalisierungs-Durchführungsgesetzes – KoDIG, BGBl. I Nr. 171/2023) – mit Stichtag 1. April des abgelaufenen Jahres heranzuziehen.
   - b) Die Festlegung der Anzahl der zu betreuenden Tiere erfolgt zwischen TGD-Tierhalter und TGD-Betreuungstierarzt. Diese Festlegung kann auch von der Geschäftsstelle vorgenommen werden, wenn die technischen Voraussetzungen gegeben sind. In diesem Fall ist die festgestellte Anzahl der zu betreuenden Tiere mit dem TGD-Betreuungstierarzt und dem TGD-Tierhalter abzugleichen.
   - c) Ergibt sich eine wesentliche Änderung des Jahrestierbestandes, die zu einer Umstufung führt, so ist diese vom TGD-Tierhalter dem TGD-Betreuungstierarzt und dem TGD zu melden.
   - d) Für die Anzahl der im Betrieb zu dokumentierenden Betriebsbesuche ist jene Tierart als Hauptkategorie maßgeblich, für welche die höhere Anzahl von Betriebserhebungen laut obiger Tabelle durchzuführen ist.
@@ -569,23 +571,23 @@ Für Betriebe gilt:
 - 9. Der TGD-Betreuungstierarzt ist verpflichtet, bei der nächsten Visite spätestens im Rahmen der nächsten Betriebserhebung, eine Evaluierung der gesetzten Maßnahmen durchzuführen und zu dokumentieren.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40112935","since":"2010-01-01"} -->
+<!-- {"label":"Anl. 4","id":"NOR40268008","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Anhang 4**
 **Aus- und Weiterbildung**
 **Artikel 1**
 **1. Ausbildung für den TGD-Arzneimittelanwender**
-- 1.1. TGD-Arzneimittelanwender haben folgende verpflichtende Ausbildungsinhalte im Mindestausmaß von acht Einheiten zu je mindestens 50 Minuten noch vor ihrer Einbindung in die Verabreichung von Tierarzneimitteln (einschließlich Impfstoffe) im zugehörigen TGD-Betrieb nachweislich zu absolvieren. Wird am Betrieb auch die Herstellung von Fütterungsarzneimitten beabsichtigt, ist zusätzlich zur oben genannten Ausbildung noch vor Herstellung der Fütterungsarzneimittel für diesen Bereich ein Mischkurs im Mindestausmaß von drei Einheiten zu je mindestens 50 Minuten zu absolvieren.
+- 1.1. TGD-Arzneimittelanwender haben folgende verpflichtende Ausbildungsinhalte im Mindestausmaß von acht Einheiten zu je mindestens 50 Minuten noch vor ihrer Einbindung in die Verabreichung von Tierarzneimitteln (einschließlich Impfstoffe) im zugehörigen TGD-Betrieb nachweislich zu absolvieren. Wird am Betrieb auch die Herstellung von Arzneifuttermitteln beabsichtigt, ist zusätzlich zur oben genannten Ausbildung noch vor Herstellung der Arzneifuttermittel für diesen Bereich ein Mischkurs im Mindestausmaß von drei Einheiten zu je mindestens 50 Minuten zu absolvieren.
   - A. Verpflichtende Ausbildungsinhalte im Rahmen der Ausbildung des TGD-Arzneimittelanwenders:
     - a) Gesetzliche Rahmenbedingungen:
-Tierarzneimittelkontrollgesetz und nach diesem Gesetz erlassenen Verordnungen (Tierarzneimittelliste und Tiergesundheitsdienste), gesetzliche Strafbestimmungen, tierseuchenrechtliche Bestimmungen, Tierschutzbestimmungen, spezielle Rechte und Pflichten der Tierhalter einschließlich Empfehlungen des Beirates „Tiergesundheitsdienst Österreich“, die in den „Amtlichen Veterinärnachrichten“ veröffentlicht werden.
+Tierarzneimittelgesetz und nach diesem Gesetz erlassenen Verordnungen (Tierarzneimittelliste und Tiergesundheitsdienste), gesetzliche Strafbestimmungen, tierseuchenrechtliche Bestimmungen, Tierschutzbestimmungen, spezielle Rechte und Pflichten der Tierhalter einschließlich Empfehlungen des Beirates „Tiergesundheitsdienst Österreich“, die in den „Amtlichen Veterinärnachrichten“ veröffentlicht werden.
     - b) Arzneimittelanwendung, -lagerung und -rückgabe:
 Lagerung von Arzneimitteln; Hygienemaßnahmen im Zusammenhang mit der fachgerechten Anwendung von Arzneimitteln, theoretische Einführung in folgende Anwendungsarten: oral, intramuskulär, subkutan, andere lokale Applikationsarten. Rückgabe von Arzneimittelresten, abgelaufenen Arzneimitteln und Umgang mit Leergut.
     - c) Hygienemaßnahmen:
 Grundbegriffe und Grundlagen der Epidemiologie, Reinigungs- und Desinfektionsmaßnahmen, Grundlagen betreffend die Verschleppung von Mikroorganismen, Individualhygiene beim Einzeltier, Stallhygiene und Hygiene bei der Intensiv- und Extensivtierhaltung, Wasser- und Lufthygiene, Hygiene der flüssigen und festen Abfallstoffe, Hygiene der Futtermittel.
     - d) Pharmakologie:
 Wechselwirkung Organismus-Arzneimittel, Wechselwirkung von Arzneimitteln und Futtermitteln, Ausscheidung von Arzneimitteln, Abbau und zeitlicher Konzentrationsverlauf, Rückstandsproblematik.
-  - B. Zusätzliche verpflichtende Ausbildungsinhalte für die Herstellung von Fütterungsarzneimittel in dafür zugelassenen TGD-Betrieben für TGD-Arzneimittelanwender:
+  - B. Zusätzliche verpflichtende Ausbildungsinhalte für die Herstellung von Arzneifuttermittel in dafür zugelassenen TGD-Betrieben für TGD-Arzneimittelanwender:
 Technik und Ausstattung von Mischanlagen, Mischtechnik, Anwendersicherheit bei der Herstellung von Fütterungsarzneimitteln, Hygiene und Dokumentation (Aufzeichnungen).
 - 1.2. Von der Verpflichtung zur Absolvierung des Ausbildungskurses gemäß Z 1.1. sind ausgenommen:
   - a) Absolventen des Studiums der Veterinärmedizin und
@@ -643,7 +645,7 @@ Unbeschadet sonstiger gesetzlicher Vorschriften über die Anwendung und Abgabe v
 - 4) Die Wartezeit ist zumindest in Tagen anzugeben. Empfehlenswert ist die Angabe des Datums des letzten Tages der Wartezeit oder des Datums ab wann keine Wartezeit mehr besteht.
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40112937","since":"2010-01-01"} -->
+<!-- {"label":"Anl. 6","id":"NOR40268009","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Anhang 6**
 **Kontrollen und Sanktionen im TGD**
@@ -652,16 +654,16 @@ Unbeschadet sonstiger gesetzlicher Vorschriften über die Anwendung und Abgabe v
 **Allgemeines betreffend Kontrollen**
 Für die Durchführung der Kontrollen gelten folgende, allgemeine Bestimmungen:
 **I. Interne Kontrolle**
-- 1. Die interne Kontrolle hat sich auf die Einhaltung der Arbeitsanweisungen betreffend TGD-Tierärzte und TGD-Tierhalter sowie auf die Einhaltung der Vorschriften gemäß § 7 Abs. 1 TAKG und der Vorschriften dieser Verordnung zu beziehen.
+- 1. Die interne Kontrolle hat sich auf die Einhaltung der Arbeitsanweisungen betreffend TGD-Tierärzte und TGD-Tierhalter sowie auf die Einhaltung der Vorschriften gemäß § 64 Abs. 1 TAMG und der Vorschriften dieser Verordnung zu beziehen.
 Insbesondere ist von der Geschäftsstelle des jeweiligen Tiergesundheitsdienstes zu kontrollieren: die Einhaltung der Betriebserhebungsfrequenz, wobei die Betriebserhebungsdeckblätter gemäß Anhang 3 Z 3 durch den TGD-Betreuungstierarzt in elektronischer Form oder in Papierform (von beiden Parteien unterschrieben) an den TGD zu übermitteln sind; der TGD hat sodann die Deckblätter zu überprüfen; dabei ist eine hundertprozentige Kontrolle anzustreben.
 - 2. Für die Organisation und Durchführung dieser Kontrollen sind die Organe der TGD verantwortlich und es ist auf mögliche Vereinfachungen in Verbindung mit anderen Kontrollen Rücksicht zu nehmen. Zur Erreichung dieses Zieles können die Tiergesundheitsdienste die Stichprobenlisten mit anderen Programmträgern abgleichen. Die Festlegung der Anzahl und die Auswahl der zu kontrollierenden Betriebe und Tierärzte hat nach Grundsätzen der Risikobewertung der vorliegenden Daten sowie nach Maßgabe der Geschäftsstelle, nach Möglichkeit gemäß den Vorgaben für die externe Kontrolle zu erfolgen.
 - 3. Die internen Kontrollen müssen jährlich durchgeführt werden. Die Kosten für diese Kontrollen sind vom jeweiligen Tiergesundheitsdienst zu tragen.
 - 4. Der Beirat kann weitere Schwerpunkte für die Durchführung der internen Kontrollen empfehlen.
 **II. Externe Kontrolle**
-- 1. Die Kontrollen dienen der Feststellung, ob der jeweilige Tiergesundheitsdienst sowie dessen Teilnehmer ihre Tätigkeiten gemäß den Vorgaben der gegenständlichen Verordnung sowie des Tierarzneimittelkontrollgesetzes ausüben.
-- 2. Die externe Kontrolle der Tiergesundheitsdienste muss in allen Ländern nach einheitlichen Prinzipien durch eine nach dem Akkreditierungsgesetz (AkkG), BGBl. Nr. 468/1992, in der jeweils geltenden Fassung, akkreditierte Stelle erfolgen. Bei diesen Kontrollen ist auf eine einheitliche Durchführung zu achten.
+- 1. Die Kontrollen dienen der Feststellung, ob der jeweilige Tiergesundheitsdienst sowie dessen Teilnehmer ihre Tätigkeiten gemäß den Vorgaben der gegenständlichen Verordnung sowie des Tierarzneimittelgesetzes ausüben.
+- 2. Die externe Kontrolle der Tiergesundheitsdienste muss in allen Ländern nach einheitlichen Prinzipien durch eine nach dem Akkreditierungsgesetz 2012 (AkkG 2012), BGBl. I Nr. 28/2012, akkreditierte Stelle erfolgen. Bei diesen Kontrollen ist auf eine einheitliche Durchführung zu achten.
 - 3. Die Festlegung der Anzahl und die Auswahl der zu kontrollierenden Betriebe und Tierärzte hat risikobasiert nach statistischen Grundsätzen zu erfolgen. Zu diesem Zweck können die Stammdaten der Teilnehmer an jene Stellen übermittelt werden, die mit der Stichprobenerstellung vom Bundesministerium für Gesundheit beauftragt werden.
-- 4. Die externe Kontrolle der Geschäftsstellen, der Teilnehmer der Tiergesundheitsdienste erfolgt im Auftrag und auf Kosten des Bundesministeriums für Gesundheit, jährlich durch eine nach dem Akkreditierungsgesetz, in der jeweils geltenden Fassung, akkreditierten Stelle, wobei auch die Geschäftsstelle eines Tiergesundheitsdienstes mit der Vergabe und Organisation dieser Kontrolle beauftragt werden kann.
+- 4. Die externe Kontrolle der Geschäftsstellen, der Teilnehmer der Tiergesundheitsdienste erfolgt im Auftrag und auf Kosten des Bundesministeriums für Gesundheit, jährlich durch eine nach dem Akkreditierungsgesetz 2012, akkreditierten Stelle, wobei auch die Geschäftsstelle eines Tiergesundheitsdienstes mit der Vergabe und Organisation dieser Kontrolle beauftragt werden kann.
 - 5. Die externe Kontrolle der Tiergesundheitsdienste ist auf Grund von Vorgaben, die nach Anhörung des Beirates vom Bundesminister für Gesundheit in den Amtlichen Veterinärnachrichten veröffentlicht werden, durchzuführen.
 - 6. Bei der Organisation und Durchführung der Kontrolle ist auf mögliche Vereinfachungen in Verbindung mit anderen Kontrollen Rücksicht zu nehmen.
 - 7. Die Kontrollbereiche haben zumindest den unter Art. 2, Art. 3, Art. 4 und Art. 6 angeführten Punkten zu entsprechen.
@@ -728,7 +730,7 @@ Die Verantwortung für die interne Kontrolle im TGD trägt die jeweilige Geschä
 **Artikel 5**
 **Behördliche Kontrolle**
 Für die Durchführung der behördlichen Kontrollen gilt Folgendes:
-Die amtlichen Kontrollen der TGD-Tierhalter und TGD-Arzneimittelanwender und TGD-Betreuungstierärzte oder die in seinem Auftrag oder in seiner Vertretung tätigen TGD-Tierärzte sind auf Grund der §§ 9 und 10 TAKG vom Landeshauptmann, in den Fällen des § 6 Abs. 7 TAKG von der Bezirksverwaltungsbehörde durchzuführen.
+Die amtlichen Kontrollen der TGD-Tierhalter und TGD-Arzneimittelanwender und TGD-Betreuungstierärzte oder die in seinem Auftrag oder in seiner Vertretung tätigen TGD-Tierärzte sind auf Grund der §§ 78 und 79 TAMG vom Landeshauptmann, in den Fällen des § 76 Abs. 2 TAMG von der Bezirksverwaltungsbehörde durchzuführen.
 **Artikel 6**
 **Sanktionsmaßnahmen betreffend TGD-Betreuungstierarzt oder in seinem Auftrag oder in seiner Vertretung tätigen TGD-Tierarzt sowie TGD-Tierhalter**
 - 1. Die Geschäftsstelle des TGD hat dafür zu sorgen, dass die erforderlichen Sanktionsmaßnahmen gegenüber TGD-Tierarzt und TGD-Tierhalter einheitlich und unparteilich angewendet werden. Hierfür kann der Bundesminister für Gesundheit auf Empfehlung des Beirates „Tiergesundheitsdienst Österreich“ bundeseinheitliche Vorgaben festlegen und in den „Amtlichen Veterinärnachrichten“ kundmachen.

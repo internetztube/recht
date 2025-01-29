@@ -13,16 +13,16 @@ language_status: "official"
 # Hormonverordnung 2009
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40108575","since":"2009-07-10"} -->
+<!-- {"label":"§ 1","id":"NOR40268014","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Begriffsbestimmungen**
 § 1. Im Sinne dieser Verordnung sind:
 - 1. Nutztiere: Rinder, Schweine, Schafe, Ziegen, Einhufer (Equiden), Geflügel und Kaninchen, welche als Haustiere gehalten werden, sowie wildlebende Tiere der genannten Arten und wildlebende Wiederkäuer, sofern sie in einem Betrieb aufgezogen worden sind oder gehalten werden und zur Gewinnung von Lebensmitteln oder anderen für die Anwendung an oder im Menschen bestimmten Produkten dienen.
 - 2. Nutztiere, die der Fleischgewinnung dienen: Nutztiere, die unmittelbar dazu bestimmt sind nach einer Mastphase zum Zwecke der Fleischgewinnung der Schlachtung zugeführt zu werden; hierzu zählen auch ausgediente Zuchttiere, die nach Ablauf der Zuchtphase gemästet werden.
 - 3. Tiere der Aquakultur: Fischereierzeugnisse, die in Anlagen erzeugt werden und bis zum Zeitpunkt ihrer Vermarktung zum späteren Genuss für Menschen in solchen Anlagen aufgezogen werden; als Aquakulturerzeugnisse gelten ferner Meeres- und Süßwasserfische sowie Krebstiere, die als Jungtiere in ihrer natürlichen Umgebung gefangen und anschließend gehalten werden, bis sie die für den Verzehr geforderte Vermarktungsgröße erreicht haben. Keine Aquakulturerzeugnisse sind dagegen in ihrer natürlichen Umgebung gefangene und bis zum späteren Verkauf gehaltene Fische und Krebstiere von entsprechender Vermarktungsgröße, wenn sie lediglich am Leben gehalten werden und nicht an Größe und Gewicht zunehmen sollen.
-- 4. Therapeutische Behandlung: individuelle Verabreichung einer zugelassenen Arzneispezialität an ein Nutztier zur Behandlung einer Fruchtbarkeitsstörung oder zum Abbruch einer unerwünschten Trächtigkeit nach Untersuchung dieses Tieres durch einen Tierarzt sowie, im Falle von Beta-Agonisten, zur Induktion der Tokolyse bei weiblichen Rindern zum Zeitpunkt des Abkalbens sowie zur Behandlung von Atemstörungen, Hufrollenerkrankung, Hufrehe (Laminitis) oder zur Induktion der Tokolyse bei Einhufern (Equiden).
-- 5. Tierzüchterische Behandlung: Verabreichung einer zugelassenen Arzneispezialität an ein einzelnes Nutztier zur Brunstsynchronisation oder zur Vorbereitung von Spender- und Empfängertieren auf die Implantation von Embryonen, nachdem das Tier von einer Tierärztin/einem Tierarzt untersucht worden ist, sowie die Verabreichung einer zugelassenen Arzneispezialität an Tiere der Aquakultur zur sexuellen Inversion auf Verschreibung einer Tierärztin/eines Tierarztes und unter deren/dessen Aufsicht.
-- 6. Zugelassene Arzneispezialitäten: Arzneimittel, die gemäß § 7 Arzneimittelgesetz, BGBl. Nr. 185/1983, zuletzt geändert durch BGBl. I Nr. 115/2008 und die Bundesministeriengesetz-Novelle 2009, BGBl. I Nr. 3/2009 zugelassen sind.
+- 4. Therapeutische Behandlung: individuelle Verabreichung einer zugelassenen Veterinärarzneispezialität an ein Nutztier zur Behandlung einer Fruchtbarkeitsstörung oder zum Abbruch einer unerwünschten Trächtigkeit nach Untersuchung dieses Tieres durch einen Tierarzt sowie, im Falle von Beta-Agonisten, zur Induktion der Tokolyse bei weiblichen Rindern zum Zeitpunkt des Abkalbens sowie zur Behandlung von Atemstörungen, Hufrollenerkrankung, Hufrehe (Laminitis) oder zur Induktion der Tokolyse bei Einhufern (Equiden).
+- 5. Tierzüchterische Behandlung: Verabreichung einer zugelassenen Veterinärarzneispezialität an ein einzelnes Nutztier zur Brunstsynchronisation oder zur Vorbereitung von Spender- und Empfängertieren auf die Implantation von Embryonen, nachdem das Tier von einer Tierärztin/einem Tierarzt untersucht worden ist, sowie die Verabreichung einer zugelassenen Veterinärarzneispezialität an Tiere der Aquakultur zur sexuellen Inversion auf Verschreibung einer Tierärztin/eines Tierarztes und unter deren/dessen Aufsicht.
+- 6. Zugelassene Veterinärarzneispezialitäten: Tierarzneimittel, die gemäß § 6 Tierarzneimittelgesetz (TAMG), BGBl. I Nr. 186/2023, zugelassen sind.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40108576","since":"2009-07-10"} -->
@@ -31,32 +31,34 @@ language_status: "official"
 § 2. Die Verabreichung der in Anhang I und II genannten Stoffe an Nutztiere und Tiere der Aquakultur ist verboten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40108577","since":"2009-07-10"} -->
+<!-- {"label":"§ 3","id":"NOR40268015","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Ausnahmen für therapeutische Behandlungen**
-§ 3. Ausgenommen vom Verbot gemäß § 2 ist die Anwendung zugelassener Arzneispezialitäten zur therapeutischen Behandlung unter den in Anhang III genannten Bedingungen bei Nutztieren. Es dürfen gemäß Anhang III nur die in Spalte 1 genannten Stoffe an die in Spalte 2 genannten Tiere zu den in Spalte 3 angegeben Anwendungsgebieten und unter den in Spalte 4 genannten Bedingungen angewendet werden.
+§ 3. Ausgenommen vom Verbot gemäß § 2 ist die Anwendung zugelassener Veterinärarzneispezialitäten zur therapeutischen Behandlung unter den in Anhang III genannten Bedingungen bei Nutztieren. Es dürfen gemäß Anhang III nur die in Spalte 1 genannten Stoffe an die in Spalte 2 genannten Tiere zu den in Spalte 3 angegeben Anwendungsgebieten und unter den in Spalte 4 genannten Bedingungen angewendet werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40108578","since":"2009-07-10"} -->
+<!-- {"label":"§ 4","id":"NOR40268016","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Ausnahmen für tierzüchterische Behandlungen**
-§ 4. Ausgenommen vom Verbot gemäß § 2 ist die Anwendung zugelassener Arzneispezialitäten zur tierzüchterischen Behandlung unter den in Anhang IV genannten Bedingungen bei Nutztieren oder Tieren der Aquakultur. Es dürfen gemäß Anhang IV nur die in Spalte 1 genannten Stoffe an die in Spalte 2 genannten Tiere zu den in Spalte 3 angegeben Anwendungsgebieten und unter den in Spalte 4 genannten Bedingungen angewendet werden.
+§ 4. Ausgenommen vom Verbot gemäß § 2 ist die Anwendung zugelassener Veterinärarzneispezialitäten zur tierzüchterischen Behandlung unter den in Anhang IV genannten Bedingungen bei Nutztieren oder Tieren der Aquakultur. Es dürfen gemäß Anhang IV nur die in Spalte 1 genannten Stoffe an die in Spalte 2 genannten Tiere zu den in Spalte 3 angegeben Anwendungsgebieten und unter den in Spalte 4 genannten Bedingungen angewendet werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40108579","since":"2009-07-10"} -->
+<!-- {"label":"§ 5","id":"NOR40268017","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Anwendungsbestimmungen**
 § 5. (1) Anwendungen gemäß §§ 3 und 4 dürfen nur von Tierärztinnen/Tierärzten durchgeführt werden.
-(2) In Abweichung von Abs. 1 kann eine Anwendung gemäß § 4 auch unter Aufsicht und Anleitung einer Tierärztin/eines Tierarztes unter Einhaltung der Bedingungen einer gemäß § 7 Abs. 1 TAKG erlassenen Verordnung erfolgen. Die behandelnde Tierärztin/der behandelnde Tierarzt darf für solche Arzneispezialitäten nur ein Rezept mit dem Vermerk des Verbotes der wiederholten Abgabe (Wiederholungsverbot) unter Angabe der durchzuführenden Behandlung und der dafür benötigten Menge gemäß Rezeptpflichtgesetz, BGBl. Nr. 413/1972 zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 183/2009 ausstellen.
+(2) In Abweichung von Abs. 1 kann eine Anwendung gemäß § 4 auch unter Aufsicht und Anleitung einer Tierärztin/eines Tierarztes unter Einhaltung der Bedingungen einer gemäß § 64 Abs. 1 TAMG erlassenen Verordnung erfolgen. Die behandelnde Tierärztin/der behandelnde Tierarzt darf für solche Veterinärarzneispezialitäten nur ein Rezept mit dem Vermerk des Verbotes der wiederholten Abgabe (Wiederholungsverbot) unter Angabe der durchzuführenden Behandlung und der dafür benötigten Menge gemäß Rezeptpflichtgesetz, BGBl. Nr. 413/1972 zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 183/2009 ausstellen.
 (3) Die Anwendungen gemäß §§ 3 und 4 dürfen nur an eindeutig identifizierten Nutztieren oder Tieren der Aquakultur erfolgen. Insbesondere ist auf die vorschriftsmäßige Kennzeichnung gemäß Tierkennzeichnungs- und Registrierungsverordnung 2007, BGBl. II Nr. 166/2007, die Rinderkennzeichnungs-Verordnung 2008, BGBl. II Nr. 201/2008 und die Verordnung (EG) Nr. 504/2008 zur Umsetzung der Richtlinien 90/426/EWG und 90/427/EWG des Rates in Bezug auf Methoden zur Identifizierung von Equiden (ABL. Nr. L 149 vom 7. Juni 2008 S. 3) zu achten.
-(4) Die behandelnde Tierärztin/der behandelnde Tierarzt ist unbeschadet sonstiger Dokumentationspflichten verpflichtet, Behandlungen gemäß §§ 3 und 4 unmittelbar in das Bestandsregister gemäß § 4a Abs. 2 TAKG in Verbindung mit § 12 Rückstandskontrollverordnung 2006, BGBl. II Nr. 110/2006, zuletzt geändert durch BGBl. II Nr. 24/2009, oder gegebenenfalls in den Equidenpass, unter Benennung der Arzneispezialität einzutragen. Bei Verschreibung gemäß Abs. 2 ist das Rezept dem Bestandsregister oder dem Equidenpass anzuschließen.
+(4) Die behandelnde Tierärztin/der behandelnde Tierarzt ist unbeschadet sonstiger Dokumentationspflichten verpflichtet, Behandlungen gemäß §§ 3 und 4 unmittelbar in das Bestandsregister gemäß § 49 Abs. 8 und 9 TAMG in Verbindung mit § 12 Rückstandskontrollverordnung 2006, BGBl. II Nr. 110/2006, zuletzt geändert durch BGBl. II Nr. 24/2009, oder gegebenenfalls in den Equidenpass, unter Benennung der Veterinärarzneispezialität einzutragen. Bei Verschreibung gemäß Abs. 2 ist das Rezept dem Bestandsregister oder dem Equidenpass anzuschließen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40108580","since":"2009-07-10"} -->
+<!-- {"label":"§ 6","id":"NOR40268018","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Sonderbestimmungen in der Wartezeit**
 § 6. (1) Die Vermarktung von Zuchttieren oder ausgedienten Zuchttieren, die während der Zuchtphase einer Behandlung gemäß §§ 3 oder 4 unterzogen worden sind, ist vor Ablauf der Wartezeit verboten. Weiters ist das In-Verkehr-bringen von Fleisch und tierischen Erzeugnissen dieser Tiere nur dann gestattet, wenn die vorgeschriebene Wartezeit nachweislich eingehalten worden ist.
-(2) Equiden, die einer Behandlung mit zugelassenen Arzneispezialitäten, die Allyltrenbolon und Beta-Agonisten enthalten, unter den in §§ 3 und 4 in Zusammenhang mit Anhang III oder IV angegebenen Bedingungen unterzogen worden sind, können auch vor Ablauf der Wartezeit in Verkehr, ausgenommen zur Schlachtung, gebracht werden. Hiebei sind Art und Zeitpunkt der Behandlung sowie die Arzneimittelspezialität jedenfalls in den Equidenpass einzutragen.
+(2) Equiden, die einer Behandlung mit zugelassenen Veterinärarzneispezialitäten (Anm. 1), die Allyltrenbolon und Beta-Agonisten enthalten, unter den in §§ 3 und 4 in Zusammenhang mit Anhang III oder IV angegebenen Bedingungen unterzogen worden sind, können auch vor Ablauf der Wartezeit in Verkehr, ausgenommen zur Schlachtung, gebracht werden. Hiebei sind Art und Zeitpunkt der Behandlung sowie die Arzneimittelspezialität jedenfalls in den Equidenpass einzutragen.
+(____________________
+Anm. 1: Art 9 Z 3 der Novelle BGBl. II Nr. 10/2025 lautet: „In den §§ 3, 4 und 6 Abs. 1 wird das Wort „Arzneispezialitäten“ durch das Wort „Veterinärarzneispezialitäten“ ersetzt.“. Offensichtlich gemeint ist die Ersetzung in den §§ 3, 4 und § 6 Abs. 2.)
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40108581","since":"2009-07-10"} -->
@@ -71,10 +73,11 @@ language_status: "official"
 § 8. Durch diese Verordnung wird die Richtlinie 96/22/EG über das Verbot der Verwendung bestimmter Stoffe mit hormonaler Wirkung bzw. thyreostatischer Wirkung und von ß-Agonisten in der tierischen Erzeugung und zur Aufhebung der Richtlinien 81/602/EWG, 88/146/EWG und 88/299/EWG, ABl. Nr. L125 vom 23. Mai 1996 S 3, in der Fassung der Richtlinie 2008/97/EG, ABl. Nr. L318 vom 28. November 2008 S. 9, in österreichisches Recht umgesetzt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40108583","since":"2009-07-10"} -->
+<!-- {"label":"§ 9","id":"NOR40268019","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
 
 **Inkrafttreten**
-§ 9. Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt die Hormonverordnung BGBl. II Nr. 352/2005 außer Kraft.
+§ 9. (1) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt die Hormonverordnung BGBl. II Nr. 352/2005 außer Kraft.
+(2) § 1, § 3, § 4, § 5 Abs. 2 und 4 sowie § 6 Abs. 2 in der Fassung BGBl. II Nr. 10/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40199517","since":"2009-07-10"} -->
