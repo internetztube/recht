@@ -54,8 +54,19 @@ Die technischen Spezifikationen für die im vorstehenden Unterabsatz vorgesehene
 (3) Anmeldungen, Mitteilungen und Anträge gemäß § 2, die unter Anwendung eines Notfallverfahrens abgegeben werden, gelten als im Informatikverfahren abgegeben.
 (4) Die im Notfallverfahren abgegebenen Anmeldungen und Mitteilungen, ausgenommen Zollanmeldungen zum Versandverfahren, sind nachträglich im Informatikverfahren zu übermitteln, sobald das System wieder verfügbar ist.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR40267978","since":"2025-01-29"} -->
+
+§ 6. (1) Die §§ 1 bis 5 dieser Verordnung treten mit 1. Dezember 2024 in Kraft.
+  - (a) Die Bestimmungen betreffend den Versand in Anhang 1, Titel II, Abschnitt A, sowie Titel III, Abschnitt A, treten mit 1. Dezember 2024 in Kraft.
+  - (b) Die Bestimmungen betreffend die Ausfuhr, Wiederausfuhr und die passive Veredelung in Anhang 1, Titel II, Abschnitt B, sowie Titel III, Abschnitt B, treten mit 26. Jänner 2025 in Kraft.
+(2) Die §§ 2 bis 6 der Zollanmeldungs-Verordnung 2016 vom 13. Mai 2016, BGBl. II Nr. 110/2016, in der geltenden Fassung, werden mit 1. Dezember 2024 außer Kraft gesetzt.
+(3) Die Bestimmungen von Anhang 1 der Zollanmeldungs-Verordnung 2016 werden außer Kraft gesetzt, soweit diese die Zollförmlichkeiten:
+  - (a) für den Versand betreffen, mit 1. Dezember 2024;
+  - (b) für die Ausfuhr und Wiederausfuhr sowie für die passive Veredelung betreffen, mit 31. Mai 2025.
+
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40267982","since":"2025-01-26"} -->
+<!-- {"label":"Anl. 1","id":"NOR40267979","since":"2025-01-29"} -->
 
 **Anhang I**
 **zu § 1 Absatz (5) ZollAnm-V 2024**
