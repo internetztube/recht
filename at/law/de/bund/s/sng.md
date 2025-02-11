@@ -86,7 +86,7 @@ language_status: "official"
 § 5. Soweit in diesem Bundesgesetz nicht Besonderes bestimmt ist, gilt das Sicherheitspolizeigesetz.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40236107","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
+<!-- {"label":"§ 6","id":"NOR40266426","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 **2. Hauptstück**
 **Aufgaben auf dem Gebiet des Verfassungsschutzes**
@@ -97,7 +97,7 @@ language_status: "official"
 - 1. durch die rechtswidrige Verwirklichung des Tatbestandes einer nach §§ 278b bis 278g oder, soweit es der Verfügungsmacht einer terroristischen Vereinigung unterliegende Vermögensbestandteile betrifft, nach § 165 Abs. 3 StGB strafbaren Handlung;
 - 2. durch die rechtswidrige Verwirklichung des Tatbestandes einer nach §§ 274 Abs. 2 erster Fall, 279, 280, 283 Abs. 3 oder in § 278c StGB genannten strafbaren Handlung, sofern diese ideologisch oder religiös motiviert ist;
 - 3. durch die rechtswidrige Verwirklichung des Tatbestandes einer nach §§ 242, 246 oder 247a StGB, dem fünfzehnten Abschnitt des StGB oder nach dem VerbotsG strafbaren Handlung;
-- 4. durch die rechtswidrige und vorsätzliche Verwirklichung des Tatbestandes einer nach §§ 175, 177a, 177b StGB, §§ 79 bis 82 Außenwirtschaftsgesetz 2011 – AußWG 2011, BGBl. I Nr. 26/2011, § 7 Kriegsmaterialgesetz – KMG, BGBl. Nr. 540/1977, § 11 Sanktionengesetz 2010 – SanktG, BGBl. I Nr. 36/2010, nach §§ 124, 316, 319 oder 320 StGB sowie nach dem sechzehnten Abschnitt des StGB strafbaren Handlung;
+- 4. durch die rechtswidrige und vorsätzliche Verwirklichung des Tatbestandes einer nach §§ 175, 177a, 177b StGB, §§ 79 bis 82 Außenwirtschaftsgesetz 2011 – AußWG 2011, BGBl. I Nr. 26/2011, § 7 Kriegsmaterialgesetz – KMG, BGBl. Nr. 540/1977, § 16 Sanktionengesetz 2024 – SanktG 2024, BGBl. I Nr. 5/2025, nach §§ 124, 316, 319 oder 320 StGB sowie nach dem sechzehnten Abschnitt des StGB strafbaren Handlung;
 - 5. durch die rechtswidrige Verwirklichung des Tatbestandes einer nach §§ 118a, 119, 119a, 126a, 126b oder 126c StGB strafbaren Handlung gegen verfassungsmäßige Einrichtungen und ihre Handlungsfähigkeit (§ 22 Abs. 1 Z 2 SPG) sowie kritische Infrastrukturen (§ 22 Abs. 1 Z 6 SPG).
 (4) Ergibt sich im Rahmen der Wahrnehmung einer Aufgabe nach Abs. 1 oder 2 der Anfangsverdacht (§ 1 Abs. 3 StPO) hinsichtlich eines Vergehens, das kein verfassungsgefährdender Angriff gemäß Abs. 3 ist, kann die Berichterstattung nach § 100 StPO für jenen Zeitraum, für den die Ermächtigung für die Aufgabenerfüllung nach Abs. 1 oder 2 erteilt wurde, längstens jedoch für sechs Monate, aufgeschoben werden, wenn andernfalls die Erfüllung dieser Aufgabe gefährdet wäre. Die Gründe für den Aufschub sind zu dokumentieren.
 
@@ -329,7 +329,7 @@ __________________
 begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 000 Euro, im Wiederholungsfall mit Geldstrafe bis zu 4 600 Euro, im Falle ihrer Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu vier Wochen zu bestrafen. § 86 SPG gilt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40250776","since":"2023-02-25","amended_by":"BGBl. I Nr. 8/2023"} -->
+<!-- {"label":"§ 18","id":"NOR40266427","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 **Inkrafttreten**
 § 18. (1) Dieses Bundesgesetz tritt mit 1. Juli 2016 in Kraft.
@@ -340,6 +340,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 000 Euro, im
 (6) (Verfassungsbestimmung) § 17a Abs. 2 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2021 tritt mit 1. Dezember 2021 in Kraft.
 (7) § 11 Abs. 1 Z 5 und 7 in der Fassung des Bundesgesetzes BGBl. I. Nr. 190/2021 (Anm.: richtig: BGBl. I Nr. 190/2021) tritt mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft.
 (8) § 17a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2023 tritt nach Ablauf des Tages der Kundmachung in Kraft.
+(9) § 6 Abs. 3 Z 4 in der Fassung des Art. 8 des FATFPrüfungsanpassungsgesetzes 2024, BGBl. I Nr. 5/2025, tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40180158","since":"2016-07-01"} -->
