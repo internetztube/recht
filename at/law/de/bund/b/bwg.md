@@ -1440,7 +1440,7 @@ Der Betrag ist unverzüglich nach Einlangen beim Empfängerinstitut am Verbrauch
 zu informieren, es sei denn, die FMA stimmt aus Gründen des Geschäftsgeheimnisses oder der Stabilität des Finanzsystems einer kürzeren Frist zu. Die Einleger erhalten die Möglichkeit, innerhalb einer Frist von drei Monaten nach Mitteilung der Verschmelzung oder der Umwandlung oder des ähnlichen Vorgangs ihre erstattungsfähigen Einlagen einschließlich aller aufgelaufenen Zinsen und Vorteile, soweit sie über die Deckungssumme gemäß § 7 Abs. 1 Z 5 ESAEG hinausgehen, höchstens jedoch den Betrag zum Zeitpunkt des Vorgangs, abzuheben oder auf ein anderes Kreditinstitut zu übertragen. Das CRR-Kreditinstitut darf für diese Abhebung oder Übertragung kein Entgelt einheben.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40254330","since":"2024-01-01","amended_by":"BGBl. I Nr. 106/2023"} -->
+<!-- {"label":"§ 38","id":"NOR40266405","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 **IX. Bankgeheimnis**
 § 38. (1) Kreditinstitute, ihre Gesellschafter, Organmitglieder, Beschäftigte sowie sonst für Kreditinstitute tätige Personen dürfen Geheimnisse, die ihnen ausschließlich auf Grund der Geschäftsverbindungen mit Kunden oder auf Grund des § 75 Abs. 3 anvertraut oder zugänglich gemacht worden sind, nicht offenbaren oder verwerten (Bankgeheimnis). Werden Organen von Behörden sowie der Oesterreichischen Nationalbank bei ihrer dienstlichen Tätigkeit Tatsachen bekannt, die dem Bankgeheimnis unterliegen, so haben sie das Bankgeheimnis als Amtsgeheimnis zu wahren, von dem sie nur in den Fällen des Abs. 2 entbunden werden dürfen. Die Geheimhaltungsverpflichtung gilt zeitlich unbegrenzt.
@@ -1449,7 +1449,7 @@ zu informieren, es sei denn, die FMA stimmt aus Gründen des Geschäftsgeheimnis
 - 2. im Falle der Verpflichtung zur Auskunftserteilung nach § 41 Abs. 1 und 2, § 61 Abs. 1, § 93 und § 93a;
 - 3. im Falle des Todes des Kunden gegenüber dem Abhandlungsgericht und Gerichtskommissär;
 - 4. wenn der Kunde minderjährig oder sonst pflegebefohlen ist, gegenüber dem Vormundschafts- oder Pflegschaftsgericht;
-- 5. wenn der Kunde der Offenbarung des Geheimnisses ausdrücklich und schriftlich zustimmt;
+- 5. wenn der Kunde der Offenbarung des Geheimnisses ausdrücklich zustimmt; die Zustimmung muss ihre Anwendungsfälle deutlich umschreiben und entweder schriftlich oder mittels einer eindeutig bestätigenden Handlung elektronisch erfolgen;
 - 6. für allgemein gehaltene bankübliche Auskünfte über die wirtschaftliche Lage eines Unternehmens, wenn dieses der Auskunftserteilung nicht ausdrücklich widerspricht;
 - 7. soweit die Offenbarung zur Klärung von Rechtsangelegenheiten aus dem Verhältnis zwischen Kreditinstitut und Kunden erforderlich ist;
 - 8. hinsichtlich der Meldepflicht des § 25 Abs. 1 des Erbschafts- und Schenkungssteuergesetzes;
@@ -1459,7 +1459,8 @@ zu informieren, es sei denn, die FMA stimmt aus Gründen des Geschäftsgeheimnis
 - 12. hinsichtlich der Übermittlungspflicht des § 3 KontRegG und der Auskunftserteilung nach § 4 KontRegG;
 - 13. Hinsichtlich der Meldepflicht der §§ 3 und 5 des Kapitalabfluss-Meldegesetzes, BGBl. I Nr. 116/2015;
 - 14. hinsichtlich der Informationsbereitstellung gemäß § 16 Abs. 6 FMGwG und des Informationsaustausches gemäß § 22 Abs. 2 und § 24 Abs. 6 FMGwG jeweils zur Verhinderung der Geldwäscherei oder Terrorismusfinanzierung;
-- 15. hinsichtlich der Übermittlungspflicht gemäß § 18a Abs. 8 des Umsatzsteuergesetzes 1994 – UStG 1994, BGBl. Nr. 663/1994, für die Zwecke von Art. 24b der Verordnung (EU) Nr. 904/2010.
+- 15. hinsichtlich der Übermittlungspflicht gemäß § 18a Abs. 8 des Umsatzsteuergesetzes 1994 – UStG 1994, BGBl. Nr. 663/1994, für die Zwecke von Art. 24b der Verordnung (EU) Nr. 904/2010;
+- 16. hinsichtlich der Informationsbereitstellung gemäß § 12 Abs. 2 und 3 des Sanktionengesetzes 2024 – SanktG 2024, BGBl. I Nr. 5/2025 und des Informationsaustausches gemäß § 12 Abs. 6, § 14 Abs. 2 und § 19 Abs. 4 SanktG 2024 jeweils zur Überwachung der Einhaltung von Sanktionsmaßnahmen.
 (3) Ein Kreditinstitut kann sich auf das Bankgeheimnis insoweit nicht berufen, als die Offenbarung des Geheimnisses zur Feststellung seiner eigenen Abgabepflicht erforderlich ist.
 (4) Die Bestimmungen der Abs. 1 bis 3 gelten auch für Finanzinstitute und Unternehmen der Vertragsversicherung bezüglich § 75 Abs. 3 und für Sicherungseinrichtungen, ausgenommen die gemäß den §§ 93 bis 93b erforderliche Zusammenarbeit mit anderen Sicherungssystemen sowie Einlagensicherungseinrichtungen und Anlegerentschädigungssystemen.
 (5) (Verfassungsbestimmung) Die Abs. 1 bis 4 können vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Abgeordneten und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen abgeändert werden.
@@ -2571,9 +2572,9 @@ in dem das Mutterunternehmen seinen Sitz hat, die Beaufsichtigung auf konsolidie
 (4) Die in diesem Bundesgesetz vorgesehenen Verpflichtungen von FMA und Oesterreichischer Nationalbank zur Einstellung von Daten in die gemäß § 79 Abs. 3 von der Oesterreichischen Nationalbank zu unterhaltende gemeinsame Datenbank für bankaufsichtliche Analysen entfallen, soweit diese Daten in eine im Rahmen des einheitlichen Aufsichtsmechanismus errichtete Datenbank der Europäischen Zentralbank einzustellen sind und diese Daten sowohl der FMA als auch der Oesterreichischen Nationalbank jederzeit zugänglich sind.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40189832","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 78","id":"NOR40266408","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
 
-**XV. Moratorium und internationale Sanktionen**
+**XV. Moratorium**
 § 78. (1) Geraten mehrere Kreditinstitute durch Ereignisse in Schwierigkeiten, die auf eine allgemeine politische oder eine allgemeine wirtschaftliche Entwicklung zurückzuführen sind, und entstehen dadurch Gefahren für die gesamte Volkswirtschaft, insbesondere im Hinblick auf § 69 Abs. 1 letzter Halbsatz oder die Aufrechterhaltung des Zahlungsverkehrs, so kann die Bundesregierung durch Verordnung bestimmen, daß alle Kreditinstitute
 - 1. in Österreich oder
 - 2. in einem bestimmten österreichischen Gebiet
@@ -2583,14 +2584,11 @@ für den Zahlungsverkehr mit ihrer Kundschaft vorübergehend geschlossen werden 
 (4) Hat die Bundesregierung die Erlassung einer Verordnung nach Abs. 1 beschlossen, so kann die FMA bei Gefahr im Verzug die betroffenen Kreditinstitute beauftragen, bis zum Inkrafttreten der Verordnung Zahlungen und Überweisungen weder zu leisten noch entgegenzunehmen. Diese Beauftragung ist unverzüglich im Amtsblatt zur Wiener Zeitung zu verlautbaren und erlischt spätestens am dritten Bankarbeitstag nach der Verlautbarung.
 (5) Während der Geltungsdauer einer Verordnung nach Abs. 1 und einer Beauftragung nach Abs. 4 sind auf die betroffenen Kreditinstitute die §§ 86 Abs. 1, 3, 4 und 5 sowie 87 Abs. 1 anzuwenden.
 (6) Durch die Bestimmungen der Abs. 1 bis 5 wird die Anwendbarkeit der Insolvenzordnung und der Geschäftsaufsichtsbestimmungen dieses Bundesgesetzes nicht berührt.
-(7) Soweit dies zur Erfüllung von völkerrechtlich verpflichtenden Entscheidungen der Vereinten Nationen erforderlich ist, ist die Bundesregierung ermächtigt, im Einvernehmen mit dem Hauptausschuß des Nationalrates durch Verordnung die Verfügung über bei Kreditinstituten gehaltene Konten zu verbieten, die
-- 1. im Eigentum von Behörden oder sonstigen staatlichen Stellen eines bestimmten Staates oder von Unternehmen mit Sitz in einem bestimmten Staat stehen oder
-- 2. im Eigentum von Unternehmen stehen, die von den in Z 1 genannten Behörden, Stellen oder Unternehmen finanziell oder organisatorisch beherrscht werden oder von diesen sonst wirtschaftlich kontrolliert werden.
-Für Fälle, bei denen diese Voraussetzungen zwischen dem Kreditinstitut und dem Kontoinhaber strittig sind, kann die Verordnung festlegen, daß der Beweis über das Nichtvorliegen dieser Voraussetzungen vom Kontoinhaber zu erbringen ist, soweit Umstände im Bereich des Kontoinhabers betroffen sind und deshalb die entsprechenden Aufklärungen dem Kreditinstitut nicht zugemutet werden können.
+(Anm.: Abs. 7 aufgehoben durch Art. 3 Z 7, BGBl. I Nr. 5/2025)
 (Anm.: Abs. 8 und 9 aufgehoben durch Art. 4 Z 48, BGBl. I Nr. 118/2016)
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40243474","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
+<!-- {"label":"§ 79","id":"NOR40266409","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 **XVI. Oesterreichische Nationalbank**
 § 79. (1) Die Oesterreichische Nationalbank hat auf dem Gebiete des Bankwesens dem Bundesminister für Finanzen und der FMA Beobachtungen und Feststellungen grundsätzlicher Art oder besonderer Bedeutung mitzuteilen und auf Verlangen die erforderlich scheinenden sachlichen Aufklärungen zu geben und Unterlagen zur Verfügung zu stellen sowie Gutachten zu erstatten.
@@ -2601,7 +2599,7 @@ Für Fälle, bei denen diese Voraussetzungen zwischen dem Kreditinstitut und dem
 - 2. bankaufsichtsrelevante Daten auf Grund von Meldungen gemäß §§ 44 bis 44b Nationalbankgesetz 1984 – NBG, BGBl. Nr. 50/1984;
 - 3. bankaufsichtsrelevante Daten in anonymisierter Form auf Grund von Meldungen nach dem Devisengesetz;
 - 4. Analysedaten und –ergebnisse gemäß Abs. 4a;
-- 5. gemäß § 8 Abs. 2 des Sanktionengesetzes 2010 – SanktG, BGBl. I Nr. 36/2010, ermittelte und verarbeitete institutsbezogene Daten;
+- 5. Gemäß § 12 Abs. 3 des Sanktionengesetzes 2024 ermittelte und verarbeitete institutsbezogene Daten;
 - 6. Meldungen gemäß § 4a BaSAG.
 Die Oesterreichische Nationalbank und die FMA sind bezüglich dieser Datenbank gemeinsam für die Verarbeitung Verantwortliche gemäß Art. 26 der Verordnung (EU) 2016/679. Die Oesterreichische Nationalbank ist darüber hinaus Anlaufstelle für die betroffenen Personen gemäß Art. 26 Abs. 1 letzter Satz der Verordnung (EU) 2016/679.
 (4) Die Oesterreichische Nationalbank hat ihr übertragene Prüfungen gemäß § 70 Abs. 1 Z 3 und § 70a Abs. 2, Gutachten im Rahmen der Bankaufsicht und Analysen gemäß Abs. 4a in eigener Verantwortung und im eigenen Namen durchzuführen. Die FMA hat sich weitestmöglich auf die Prüfungen, Gutachten und Analysen der Oesterreichischen Nationalbank sowie die in die Datenbank nach Abs. 3 eingestellten Daten zu stützen und kann sich auf deren Richtigkeit und Vollständigkeit verlassen, es sei denn, sie hat begründete Zweifel an deren Richtigkeit oder Vollständigkeit. Die Oesterreichische Nationalbank hat die Ergebnisse der Prüfungen der FMA unverzüglich mitzuteilen; weiters hat sie Stellungnahmen des betroffenen Kreditinstitutes unverzüglich der FMA zu übermitteln. Die Prüfungsfeststellungen der Oesterreichischen Nationalbank gelten im Verfahren als Sachverständigengutachten; die Beauftragung der Oesterreichischen Nationalbank gemäß § 70 Abs. 1 Z 3 und § 70a Abs. 2 steht jedoch einer allenfalls erforderlichen ergänzenden Beweisaufnahme durch eigene Erhebungen der FMA oder durch Wirtschaftsprüfer und sonstige Sachverständige nicht entgegen. Die Oesterreichische Nationalbank ist ermächtigt, dem Bankprüfer des betreffenden Kreditinstituts die erforderlichen Auskünfte über das Ergebnis von ihr durchgeführter Prüfungen zu erteilen.
@@ -3580,7 +3578,7 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 (3) § 99b, § 99d Abs. 5 und § 103 Z 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40264193","since":"2024-07-20","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 107","id":"NOR40266411","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3709,6 +3707,9 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 (Anm.: Abs. 111 bis 113 wurden nicht vergeben)
 (114) § 1 Abs. 3, § 11 Abs. 1 und 4, § 13 Abs. 1 sowie § 105 Abs. 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2024 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (115) § 39 Abs. 2, § 60 Abs. 3, § 69 Abs. 2 Z 2, § 70 Abs. 1 Z 1 und 3, § 105 Abs. 22 (Anm.: offensichtlich gemeint § 105 Abs. 23) und § 109 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 treten mit 17. Jänner 2025 in Kraft.
+(116) In der Fassung des Art. 3 des FATFPrüfungsanpassungsgesetzes 2024, BGBl. I Nr. 5/2025, treten in Kraft:
+- 1. die Einträge im Inhaltsverzeichnis zur Überschrift des XV. Abschnitts und zu § 78, § 38 Abs. 2 Z 5, § 38 Abs. 2 Z 15 und 16 in der Fassung der Z 4, die Überschrift des XV. Abschnitts und § 79 Abs. 3 Z 5 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt; gleichzeitig tritt § 78 Abs. 7 außer Kraft;
+- 2. § 38 Abs. 2 Z 16 in der Fassung der Z 5 und § 79 Abs. 4a erster und zweiter Satz mit 1. Jänner 2026; gleichzeitig tritt § 79 Abs. 3 Z 5 außer Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
