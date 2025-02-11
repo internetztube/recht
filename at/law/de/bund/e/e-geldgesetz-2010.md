@@ -29,10 +29,10 @@ language_status: "official"
 (3) Auf den Inhalt der in diesem Bundesgesetz verwendeten Begriffe sind, soweit in diesem Bundesgesetz nicht ausdrücklich anderes festgelegt wird, die Begriffsbestimmungen des ZaDiG 2018 anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40200754","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40266385","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 **Ausnahmen**
-§ 2. (1) Dieses Bundesgesetz ist auf die Europäische Zentralbank und Zentralbanken anderer Mitgliedstaaten des Europäischen Wirtschaftsraumes, wenn sie in ihrer Eigenschaft als Währungsbehörde oder sonst als Behörde handeln, und auf die Oesterreichische Nationalbank, wenn sie in ihrer Eigenschaft als Währungsbehörde oder im Rahmen der ihr durch dieses Bundesgesetz, das BWG, das Nationalbankgesetz 1984 – NBG, BGBl. Nr. 50/1984, das Devisengesetz 2004, BGBl. I Nr. 123/2003, das Finalitätsgesetz, BGBl. I Nr. 123/1999, das Scheidemünzengesetz 1988, BGBl. Nr. 597/1988, das Sanktionengesetz, BGBl. I Nr. 36/2010, das ZaDiG oder das Finanzmarktaufsichtsbehördengesetz – FMABG, BGBl. I Nr. 97/2001, übertragenen Aufgaben handelt, nicht anzuwenden.
+§ 2. (1) Dieses Bundesgesetz ist auf die Europäische Zentralbank und Zentralbanken anderer Mitgliedstaaten des Europäischen Wirtschaftsraumes, wenn sie in ihrer Eigenschaft als Währungsbehörde oder sonst als Behörde handeln, und auf die Oesterreichische Nationalbank, wenn sie in ihrer Eigenschaft als Währungsbehörde oder im Rahmen der ihr durch dieses Bundesgesetz, das BWG, das Nationalbankgesetz 1984 – NBG, BGBl. Nr. 50/1984, das Devisengesetz 2004, BGBl. I Nr. 123/2003, das Finalitätsgesetz, BGBl. I Nr. 123/1999, das Scheidemünzengesetz 1988, BGBl. Nr. 597/1988, das Sanktionengesetz 2024 – SanktG 2024, BGBl. I Nr. 5/2025, das ZaDiG oder das Finanzmarktaufsichtsbehördengesetz – FMABG, BGBl. I Nr. 97/2001, übertragenen Aufgaben handelt, nicht anzuwenden.
 (2) Das 2. Hauptstück ist nicht anzuwenden auf
 - 1. Kreditinstitute und CRR-Kreditinstitute gemäß den §§ 1 und 1a BWG, die nach dem Recht ihres Herkunftmitgliedstaates zur Ausgabe von E-Geld berechtigt sind, einschließlich deren Zweigstellen sowie Zweigstellen ausländischer Kreditinstitute im Sinne des § 2 Z 13 BWG, sofern sich diese Zweigstellen innerhalb des Europäischen Wirtschaftsraumes befinden;
 - 2. die Post hinsichtlich ihres Geldverkehrs;
@@ -519,7 +519,7 @@ begeht, eine Verwaltungsübertretung und ist von der FMA in den Fällen nach Z 1
 - 3. hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40200777","since":"2018-04-25","amended_by":"BGBl. I Nr. 17/2018"} -->
+<!-- {"label":"§ 41","id":"NOR40266386","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 **Inkrafttreten**
 § 41. (1) Dieses Bundesgesetz tritt mit 30. April 2011 in Kraft. § 36 tritt jedoch mit dem der Kundmachung folgenden Tag in Kraft.
@@ -531,6 +531,7 @@ begeht, eine Verwaltungsübertretung und ist von der FMA in den Fällen nach Z 1
 (7) § 2 Abs. 2 Z 2, Abs. 4, § 9 Abs. 2, § 13 Abs. 1, § 14 Abs. 3, § 22 Abs. 1, § 32 Abs. 2, § 35 Abs. 1, § 36 und § 37 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 1. Jänner 2017 in Kraft. § 13 Abs. 1 letzter Satz, § 26 Abs. 11, § 29 Abs. 3, Abs. 4 Z 3 und Abs. 11 treten mit Ablauf des 31. Dezember 2016 außer Kraft.
 (8) § 29 Abs. 13 und § 30 Abs. 2 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 (9) § 1 Abs. 1 und 3, § 2 Abs. 3 Z 1 und 2, § 3 Abs. 3 Z 1, 2 und 4, Einleitungsteil des § 4 Abs. 1, § 4 Abs. 1 Z 1, 3 und 4, § 4 Abs. 1 Z 3 lit. b, § 4 Abs. 2, Einleitungsteil des § 4 Abs. 3, § 4 Abs. 3 Z 1 bis 6, § 4 Abs. 3 Z 3 lit. b, § 4 Abs. 4, Einleitungsteil des § 5 Abs. 1, § 5 Abs. 1 Z 1 und 2, § 5 Abs. 2, § 6 Abs. 2, § 7 Abs. 1 Z 2 und 3, § 7 Abs. 2, § 9 Abs. 1 und 2, § 10, § 11 Abs. 3 Z 1, Schlussteil des § 12 Abs. 1, § 12 Abs. 2, § 13 Abs. 1, Einleitungsteil des § 13 Abs. 2, § 14 Abs. 3, § 15 Abs. 1 bis 3, § 19 Abs. 1, § 21, § 22 Abs. 2 und 3, § 23 Abs. 2 und 3, § 26 Abs. 9 und 12, § 29 Abs. 4 Z 1 und 2, § 29 Abs. 5, § 29 Abs. 8 Z 4, § 30 Abs. 4, § 31, § 32 Abs. 1 und 2, § 33 Abs. 2, § 33 Abs. 3 Z 1 und 2 sowie § 37 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018 treten mit 1. Juni 2018 in Kraft.
+(10) § 2 Abs. 1 in der Fassung des Art. 4 des FATFPrüfungsanpassungsgesetzes 2024, BGBl. I Nr. 5/2025, tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40200780","since":"2018-04-25"} -->
