@@ -319,7 +319,7 @@ language_status: "official"
 § 22. Ein Verbraucher mit rechtmäßigem Aufenthalt in der Europäischen Union, der ein Zahlungskonto oder den Zugang zu einem solchen Konto in Österreich beantragt, darf vom Kreditinstitut nicht wegen seiner Staatsangehörigkeit, seines Wohnsitzes, Geschlechts, Alters, seiner Rasse, Hautfarbe, ethnischen oder sozialen Herkunft, genetischen Merkmale, der Sprache, der Religion oder der Weltanschauung, der politischen oder sonstigen Anschauung, der Zugehörigkeit zu einer nationalen Minderheit, des Vermögens, der Geburt, einer Behinderung oder der sexuellen Ausrichtung diskriminiert werden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40189949","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 23","id":"NOR40266413","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 **Recht auf Zugang zu einem Zahlungskonto mit grundlegenden Funktionen**
 § 23. (1) Jeder Verbraucher mit rechtmäßigem Aufenthalt in der Europäischen Union hat unabhängig von seinem Wohnort das Recht, ein Zahlungskonto mit grundlegenden Funktionen bei einem in Österreich ansässigen Kreditinstitut zu eröffnen und zu nutzen.
@@ -333,7 +333,7 @@ language_status: "official"
 (7) Die Bestimmungen dieses Hauptstücks berühren nicht die Pflichten des Kreditinstituts
 - 1. nach den Bestimmungen des FM-GwG,
 - 2. aufgrund von Maßnahmen des Rats oder der Österreichischen Nationalbank nach den §§ 3 und 4 des Devisengesetzes 2004, BGBl. I Nr. 123/2003, durch die der Kapital- und Zahlungsverkehr mit dem Ausland beschränkt wird, und
-- 3. aufgrund völkerrechtlich verpflichtender Sanktionsmaßnahmen der Vereinten Nationen oder der Europäischen Union gemäß § 1 des Sanktionengesetzes 2010 – SanktG, BGBl. I Nr. 36/2010.
+- 3. aufgrund völkerrechtlich verpflichtender Sanktionsmaßnahmen der Vereinten Nationen oder der Europäischen Union sowie aufgrund nationaler Sanktionsmaßnahmen gemäß den §§ 2 oder 4 des Sanktionengesetzes 2024, BGBl. I Nr. 5/2025.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40189950","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
@@ -507,7 +507,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA in den Fällen nach den 
 betraut.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40200924","since":"2018-04-25","amended_by":"BGBl. I Nr. 17/2018"} -->
+<!-- {"label":"§ 36","id":"NOR40266414","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 **Inkrafttreten**
 § 36. (1) Die §§ 6 und 8 bis 13 treten neun Monate nach dem Inkrafttreten des delegierten Rechtsaktes in Kraft, den die Europäische Kommission gemäß Art. 3 Abs. 4 der Richtlinie 2014/92/EU zu erlassen hat.
@@ -515,6 +515,7 @@ betraut.
 (3) § 23 Abs. 6 und 7 sowie § 24 Abs. 3 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 1. Jänner 2017 in Kraft.
 (4) Die §§ 4 Abs. 2 und 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2017 und die Änderung im Inhaltsverzeichnis treten mit 13. Jänner 2018 in Kraft.
 (5) § 2 Z 4, 6 und 7, § 17 Abs. 1 Z 3 (Anm.: richtig: Abs. 1 Z 5) und Abs. 3, § 19 Abs. 3, § 20 Abs. 3 Z 2 und 3, § 20 Abs. 4 Z 1, § 27 Abs. 1 und § 32 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018 treten mit 1. Juni 2018 in Kraft.
+(6) § 23 Abs. 7 Z 3 in der Fassung des Art. 6 des FATFPrüfungsanpassungsgesetzes 2024, BGBl. I Nr. 5/2025, tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40181613","since":"2016-09-18"} -->
