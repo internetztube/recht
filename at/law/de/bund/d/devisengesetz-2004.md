@@ -37,22 +37,17 @@ juristische Personen, Personengesellschaften des Handelsrechts und Erwerbsgesell
 (2) Die Regelungen dieses Bundesgesetzes gelten unbeschadet der Zuständigkeit der Länder zur Regelung des Grundverkehrs gemäß Artikel 15 Abs. 1 B-VG sowie Art. VII der B-VG-Novelle 1974, BGBl. Nr. 444/1974.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40118633","since":"2010-07-01","amended_by":"BGBl. I Nr. 36/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40266415","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 **Kapital- und Zahlungsverkehr**
-§ 2. Der Kapital- und Zahlungsverkehr mit dem Ausland unterliegt, abgesehen von den in den Art. 64 bis 66, 75 und 215 AEUV sowie §§ 3 und 4 dieses Bundesgesetzes genannten Fällen, keinen Beschränkungen.
+§ 2. Der Kapital- und Zahlungsverkehr mit dem Ausland unterliegt, abgesehen von den in den Art. 64 bis 66, 75 und 215 AEUV sowie in den gesetzlich ausdrücklich genannten Fällen, keinen Beschränkungen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40118634","since":"2010-07-01","amended_by":"BGBl. I Nr. 36/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40266416","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
 
-§ 3. (1) Soweit der Rat Maßnahmen gemäß Art. 64 Abs. 2 und 3, Art. 66, 75 und 215 AEUV trifft, hat die Oesterreichische Nationalbank gemäß § 4 allenfalls erforderliche Schritte zur Durchführung dieser Maßnahmen gegenüber dem betroffenen Drittstaat zu setzen.
-(2) Zur Erfüllung völkerrechtlicher Verpflichtungen oder zur Wahrung der auswärtigen Interessen Österreichs kann die Oesterreichische Nationalbank, sofern unmittelbar anwendbares Recht der Europäischen Union nicht entgegensteht, gemäß § 4 die zur Einschränkung des Kapital- und Zahlungsverkehrs erforderlichen Maßnahmen treffen, um
-- 1. die Sicherheit der Republik Österreich zu gewährleisten oder
-- 2. eine Störung des friedlichen Zusammenlebens der Völker zu verhindern oder
-- 3. die Wirtschaftsbeziehungen Österreichs im Bereich des Kapital- und Zahlungsverkehrs mit Staaten einzuschränken, in denen ein bewaffneter Konflikt herrscht oder wiederholt schwere Menschenrechtsverletzungen stattfinden, oder
-- 4. zu verhüten, dass die auswärtigen Beziehungen der Republik Österreich erheblich gestört werden, oder
-- 5. völkerrechtlich verbindliche Beschlüsse im Rahmen der Gemeinsamen Außen- und Sicherheitspolitik der Europäischen Union durchzuführen.
-(3) Die Abs. 1 und 2 kommen nicht zur Anwendung, soweit das Sanktionengesetz 2010, BGBl. I Nr. 36/2010, anwendbar ist.
+§ 3. (1) Soweit der Rat Maßnahmen gemäß Art. 64 Abs. 2 und 3 und Art. 66 AEUV trifft, hat die Oesterreichische Nationalbank gemäß § 4 allenfalls erforderliche Schritte zur Durchführung dieser Maßnahmen gegenüber dem betroffenen Drittstaat zu setzen.
+(2) Soweit die unionsrechtlichen Voraussetzungen für die Einschränkung des Kapital- und Zahlungsverkehrs durch Mitgliedstaaten vorliegen, kann die Oesterreichische Nationalbank Maßnahmen gemäß § 4 treffen.
+(3) Die Abs. 1 und 2 kommen nicht zur Anwendung, soweit das Sanktionengesetz 2024 (SanktG 2024), BGBl. I Nr. 5/2025; anwendbar ist.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40047014","since":"2004-01-01"} -->
@@ -76,12 +71,12 @@ juristische Personen, Personengesellschaften des Handelsrechts und Erwerbsgesell
 - 13. Verfügung über Immaterialgüterrechte, soweit diese zugunsten eines Ausländers erfolgt oder ein Ausländer an der Verfügung beteiligt ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40203503","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40266417","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 § 5. (1) Die Oesterreichische Nationalbank hat die Einhaltung der von ihr gemäß § 4 Abs. 1 durch Verordnung oder Bescheid erlassenen Kapital- und Zahlungsverkehrsbeschränkungen sowie die Einhaltung jener Kapital- und Zahlungsverkehrsbeschränkungen zu überwachen, die in Bezug auf die in § 4 Abs. 4 genannten Rechtsgeschäfte und Handlungen auf Grund von unmittelbar anwendbarem Recht der Europäischen Union bestehen.
 (2) Zur Wahrnehmung der in Abs. 1 genannten Aufgaben ist die Oesterreichische Nationalbank berechtigt, von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit die hiefür erforderlichen Auskünfte und Meldungen einzuholen und Daten zu ermitteln und zu verarbeiten; dieses Recht umfasst auch die Befugnis, in Bücher, Schriftstücke und EDV-Datenträger vor Ort Einsicht zu nehmen und sich Auszüge davon herstellen zu lassen. Falls die erteilten Auskünfte oder Unterlagen keine ausreichenden Aufschlüsse zulassen, oder falls begründete Zweifel an der Richtigkeit oder Vollständigkeit der Auskünfte oder Unterlagen bestehen, ist die Oesterreichische Nationalbank berechtigt, entsprechende Erläuterungen oder Nachweise zu verlangen.
 (3) Die Verpflichtung zur Wahrung des Bankgeheimnisses (§ 38 Bankwesengesetz, BGBl. Nr. 532/1993) steht der Berechtigung der Oesterreichischen Nationalbank gemäß Abs. 2 nicht entgegen.
-(4) Der Bundesminister für Finanzen ist im Einvernehmen mit dem Bundesminister für Europa, Integration und Äußeres ermächtigt, die Oesterreichische Nationalbank durch Verordnung zu ermächtigen, die in Vollziehung der §§ 4 und 5 erhobenen personenbezogenen Daten auch an bestimmte internationale Organisationen zu übermitteln, soweit dies zur Erfüllung der völkerrechtlichen Verpflichtungen Österreichs erforderlich ist und soweit die Voraussetzungen gemäß Kapitel V der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1 erfüllt sind.
+(Anm.: Abs. 4 aufgehoben durch Art. 7 Z 5, BGBl. I Nr. 5/2025)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40196811","since":"2017-09-16","amended_by":"BGBl. I Nr. 136/2017"} -->
@@ -110,18 +105,18 @@ Dieses Recht umfasst auch die Befugnis, Unterlagen einzuholen, in Bücher, Schri
 § 7. Anstelle der Durchführung eigener Datenerhebungen gemäß § 44 Nationalbankgesetz 1984, BGBl. Nr. 50, ist die Oesterreichische Nationalbank berechtigt, die bereits gemäß § 6 Abs. 2 und 6 erhobenen Daten in unanonymisierter Form zu diesem Zweck heranzuziehen, sofern dadurch eine Belastung der Auskunftspflichtigen verringert wird. Die Daten dürfen nur nach Maßgabe des § 44 Nationalbankgesetz verarbeitet und übermittelt werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40138897","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 8","id":"NOR40266418","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 **Strafbestimmungen**
 **Verwaltungsstrafbestimmungen**
-§ 8. (1) Wer entgegen den gemäß § 4 Abs. 1 erlassenen Verordnungen oder Bescheiden oder entgegen gemäß Art. 64 bis 66, 75 und 215 AEUV erlassenem unmittelbar anwendbarem Recht der Europäischen Union Rechtsgeschäfte oder Handlungen gemäß § 4 Abs. 4 vornimmt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
+§ 8. (1) Wer entgegen den gemäß § 4 Abs. 1 erlassenen Verordnungen oder Bescheiden oder entgegen gemäß Art. 64 bis 66 AEUV erlassenem unmittelbar anwendbarem Recht der Europäischen Union Rechtsgeschäfte oder Handlungen gemäß § 4 Abs. 4 vornimmt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde – im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion – mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
 (2) Der Versuch ist strafbar.
 (3) Die im Abs. 1 bezeichneten Rechtsgeschäfte und Handlungen sind auch dann strafbar, wenn sie von einem Inländer im Ausland begangen werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40138898","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 9","id":"NOR40266419","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
 
-§ 9. Wer eine Bewilligung, die auf Grund einer nach diesem Bundesgesetz erlassenen Verordnung oder eines Bescheides oder auf Grund einer gemäß erlassenen unmittelbar Art. 64 bis 66, 75 und 215 AEUVanwendbarer Rechtsvorschriften der Europäischen Union erforderlich ist, durch unrichtige oder unvollständige Angaben erschleicht, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
+§ 9. Wer eine Bewilligung, die auf Grund einer nach diesem Bundesgesetz erlassenen Verordnung oder eines Bescheides oder auf Grund einer gemäß den Art. 64 bis 66 AEUV erlassenen, unmittelbar anwendbaren Rechtsvorschrift der Europäischen Union erforderlich ist, durch unrichtige oder unvollständige Angaben erschleicht, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde – im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion – mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40138899","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
@@ -129,27 +124,27 @@ Dieses Recht umfasst auch die Befugnis, Unterlagen einzuholen, in Bücher, Schri
 § 10. Wer seinen in § 5 Abs. 2 und § 6 Abs. 2 normierten Verpflichtungen zur Erteilung von Auskünften, zur Bekanntgabe von Daten, zur Vorlage von Unterlagen und Nachweisen oder zur Einsichtgewährung nicht vollständig und fristgerecht nachkommt, oder wer wissentlich unvollständige oder unrichtige Angaben macht, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion mit Geldstrafe bis zu 5 000 Euro zu bestrafen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40148806","since":"2014-01-01","amended_by":"BGBl. I Nr. 64/2013"} -->
+<!-- {"label":"§ 11","id":"NOR40266420","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
 
-§ 11. (1) Eine Verwaltungsübertretung nach den §§ 8 bis 10 liegt nicht vor, wenn das Sanktionengesetz 2010, BGBl. I Nr. 36/2010 zur Anwendung gelangt oder die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
+§ 11. (1) Eine Verwaltungsübertretung nach den §§ 8 bis 10 liegt nicht vor, wenn das Sanktionengesetz 2024, BGBl. I Nr. 5/2025, zur Anwendung gelangt.
 (2) Für Verwaltungsübertretungen gemäß §§ 8 bis 10 gilt anstelle der Verjährungsfrist von einem Jahr gemäß § 31 Abs. 1 Verwaltungsstrafgesetz 1991 – VStG, BGBl. Nr. 52/1991, eine Verjährungsfrist von 18 Monaten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40118640","since":"2010-07-01","amended_by":"BGBl. I Nr. 36/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40266421","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 **Gerichtliche Strafbestimmungen**
-§ 12. (1) Wer entgegen den gemäß § 4 Abs. 1 erlassenen Verordnungen oder Bescheiden oder entgegen gemäß Art. 64 bis 66, 75 und 215 AEUV erlassenem unmittelbar anwendbarem Recht der Europäischen Union ein Rechtsgeschäft oder eine Handlung gemäß § 4 Abs. 4 im Wert von mehr als 75 000 Euro vornimmt, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+§ 12. (1) Wer entgegen den gemäß § 4 Abs. 1 erlassenen Verordnungen oder Bescheiden oder entgegen gemäß den Art. 64 bis 66 AEUV erlassenem unmittelbar anwendbarem Recht der Europäischen Union ein Rechtsgeschäft oder eine Handlung gemäß § 4 Abs. 4 im Wert von mehr als 75 000 Euro vornimmt, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
 (2) Die im Abs. 1 bezeichneten Rechtsgeschäfte und Handlungen sind auch dann strafbar, wenn sie von einem Inländer im Ausland begangen werden.
-(3) Die Abs. 1 und 2 kommen nicht zur Anwendung, wenn das Sanktionengesetz 2010, BGBl. I Nr. 36/2010 zur Anwendung gelangt.
+(3) Die Abs. 1 und 2 kommen nicht zur Anwendung, wenn das Sanktionengesetz 2024, BGBl. I Nr. 5/2025, zur Anwendung gelangt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40118641","since":"2010-07-01","amended_by":"BGBl. I Nr. 36/2010"} -->
+<!-- {"label":"§ 13","id":"NOR40266422","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 **Zivilrechtliche Bestimmungen**
 § 13. (1) Rechtsgeschäfte, durch deren Abschluss das Tatbild des § 8 Abs. 1 oder des § 12 Abs. 1 verwirklicht wird, sind nichtig. Sie sind jedoch vom Zeitpunkt ihrer Vornahme an wirksam, wenn die erforderliche Bewilligung nachträglich erteilt wird.
 (2) Ist zur Leistung des Schuldners eine Bewilligung nach diesem Bundesgesetz erforderlich, so ist die Verurteilung oder Zwangsvollstreckung nur zulässig, wenn die Bewilligung erteilt worden ist.
 (3) Wird auf eine bewilligungspflichtige Leistung geklagt, so ist das Verfahren auf Antrag einer Partei zu unterbrechen, bis die Entscheidung der Oesterreichischen Nationalbank vorliegt.
-(4) Soweit auf Grund einer nach diesem Bundesgesetz erlassenen Verordnung oder eines Bescheides oder auf Grund gemäß Art. 64 bis 66, 75 und 215 AEUV erlassenen unmittelbar anwendbaren Rechts der Europäischen Union Werte nur mit Bewilligung erworben werden dürfen oder über Werte nur mit Bewilligung verfügt werden darf, gilt dies auch für den Erwerb oder für Verfügungen im Wege der Zwangsvollstreckung.
+(4) Soweit auf Grund einer nach diesem Bundesgesetz erlassenen Verordnung oder eines Bescheides oder auf Grund gemäß den Art. 64 bis 66 AEUV erlassenen unmittelbar anwendbaren Rechts der Europäischen Union Werte nur mit Bewilligung erworben werden dürfen oder über Werte nur mit Bewilligung verfügt werden darf, gilt dies auch für den Erwerb oder für Verfügungen im Wege der Zwangsvollstreckung.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40047024","since":"2004-01-01"} -->
@@ -185,13 +180,14 @@ Dieses Recht umfasst auch die Befugnis, Unterlagen einzuholen, in Bücher, Schri
 § 18. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 12 der Bundesminister für Justiz, hinsichtlich des § 13 der Bundesminister für Finanzen und der Bundesminister für Justiz, hinsichtlich des § 14 Abs. 2 und 3 der Bundesminister für Finanzen und der Bundesminister für Inneres und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40148808","since":"2013-04-18","amended_by":"BGBl. I Nr. 64/2013"} -->
+<!-- {"label":"§ 19","id":"NOR40266423","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 § 19. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2004 in Kraft.
 (2) Verordnungen auf Grund der Vorschriften dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft gesetzt werden.
 (3) § 1 Abs. 1 Z 14, § 2, § 3 Abs. 1 bis 3, § 5 Abs. 1, § 6 Abs. 5, § 8 Abs. 1, § 9, § 11 Abs. 1, § 12 Abs. 1 und 3, § 13 Abs. 4, § 15 Abs. 3, § 17 Abs. 2 und 3, und § 19 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2010 treten mit 1. Juli 2010 in Kraft.
 (4) § 8 Abs. 1 sowie §§ 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 (5) § 11 Abs. 2 und § 15 Abs. 1 und 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2013 treten mit 1. Jänner 2014 in Kraft.
+(6) § 2, § 3 Abs. 1, 2 und 3, § 8 Abs. 1, § 9, § 11 Abs. 1, § 12 Abs. 1 und 3 sowie § 13 Abs. 4 in der Fassung des Art. 7 des FATFPrüfungsanpassungsgesetzes 2024, BGBl. I Nr. 5/2025, treten mit Ablauf des Tages der Kundmachung in Kraft. Gleichzeitig tritt § 5 Abs. 4 außer Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40196808","since":"2017-09-16"} -->
