@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40264181","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 2","id":"NOR40266407","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 § 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Bankwesengesetz – BWG, BGBl. Nr. 532/1993 Art. I,
@@ -45,6 +45,7 @@ language_status: "official"
 - 21. im STS-Verbriefungsvollzugsgesetz – STS-VVG, BGBl. I Nr. 76/2018,
 - 22. im PEPP-Vollzugsgesetz, BGBl. I Nr. 74/2022,
 - 23. im MiCA-Verordnung-Vollzugsgesetz – MiCA-VVG, BGBl. I Nr. 111/2024,
+- 24. im Sanktionengesetz 2024, BGBl. I Nr. 5/2025,
 - 24. in der Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011, ABl. Nr. L 333 vom 27.12.2022 S. 1, und im DORA-Vollzugsgesetz – DORA-VG, BGBl. I Nr. 112/2024,
 geregelt und der FMA zugewiesen sind.
 (2) Zur Versicherungsaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
@@ -59,6 +60,7 @@ geregelt und der FMA zugewiesen sind.
 - 9. im PRIIP-Vollzugsgesetz,
 - 10. im STS-VVG,
 - 11. im PEPP-Vollzugsgesetz,
+- 12. im Sanktionengesetz 2024,
 - 12. in der Verordnung (EU) 2022/2554 und im DORA-VG,
 geregelt und der FMA zugewiesen sind.
 (3) Zur Wertpapieraufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
@@ -86,6 +88,7 @@ geregelt und der FMA zugewiesen sind.
 - 22. in der Verordnung (EU) 2022/2554 und im DORA-VG,
 - 23. im Wertpapierfirmengesetz – WPFG, BGBl. I Nr. 237/2022,
 - 24. im Wagniskapitalfondsgesetz – WKFG, BGBl. I Nr. 111/2023,
+- 25. im Sanktionengesetz 2024,
 geregelt und der FMA zugewiesen sind.
 (4) Zur Pensionskassenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Pensionskassengesetz – PKG, BGBl. Nr. 281/1990,
@@ -688,7 +691,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 § 27. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40267050","since":"2024-12-14","amended_by":"BGBl. I Nr. 151/2024"} -->
+<!-- {"label":"§ 28","id":"NOR40268360","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 28. (1) Die Bestimmungen der § 2, § 12, § 13, § 15 Abs. 1 Z 1 und Abs. 2 bis 9, § 18, § 19, § 20, § 21, § 22 und § 23 dieses Bundesgesetzes samt Überschriften treten mit 1. April 2002 in Kraft.
@@ -742,7 +745,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (50) § 2 Abs. 3 Z 24, § 22b Abs. 1, § 22c Abs. 1 und § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2023 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (51) § 2 Abs. 1 Z 23 und Abs. 3 Z 21, § 18 Abs. 1, § 19 Abs. 1, 5 und 5f, § 22b Abs. 1, § 22c Abs. 1, § 22d Abs. 1 sowie § 26b Z 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2024 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (52) § 2 Abs. 1 bis 4, § 18 Abs. 1 sowie § 19 Abs. 1 und Abs. 5g in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 treten mit 17. Jänner 2025 in Kraft.
-(Anm.: Abs. 53 wurde nicht vergeben)
+(53) § 2 Abs. 1 Z 23 (Anm.: offensichtlich gemeint Z 24), Abs. 2 Z 12 und Abs. 3 Z 25 in der Fassung des Art. 5 des FATFPrüfungsanpassungsgesetzes 2024, BGBl. I Nr. 5/2025, tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (54) § 19 Abs. 4 erster Satz tritt mit 1. Jänner 2026 in Kraft.
 
 ## § 29
