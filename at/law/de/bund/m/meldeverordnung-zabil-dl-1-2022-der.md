@@ -423,12 +423,13 @@ zu melden.
 § 38. Soweit in der gegenständlichen Meldeverordnung personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40239531","since":"2022-01-01"} -->
+<!-- {"label":"§ 39","id":"NOR40268421","since":"2025-02-13","amended_by":"BGBl. II Nr. 14/2025"} -->
 
 **Inkrafttreten**
 § 39. (1) Die gegenständliche Verordnung tritt am 1. Jänner 2022 in Kraft.
 (2) Auf quartalsweise Meldungen ist die gegenständliche Verordnung erstmalig auf die Meldeperiode erstes Quartal 2022 anzuwenden.
 (3) Für jährliche Meldungen ist diese Verordnung erstmalig auf die Meldeperiode 2021 anzuwenden.
+(4) § 3 Abs. 5, die Überschriften des 1., 2., 3., 4., 5., 6., 7. und 8. Abschnitts des 2. Hauptstückes, § 8 Abs. 1 Z 2, § 11, § 13 Abs. 1 Z 2, § 16, § 18 Abs. 1, § 19, § 25 Z 2, § 28 Z 2, § 30 Abs. 2 Z 1, § 31 Z 2, § 35 Abs. 1 Z 2, § 36 und § 37 Abs. 2 sowie die Z 5.1 bis 5.7 der Anlage in der Fassung der Verordnung BGBl. II Nr. 14/2025 treten mit 1. März 2025 in Kraft.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40239532","since":"2022-01-01"} -->
