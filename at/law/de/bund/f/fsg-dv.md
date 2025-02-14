@@ -584,7 +584,7 @@ Die Kursbesuchsbestätigung hat Ort und Datum der Absolvierung des Verkehrscoach
 In diesen Preisen sind alle Zuschläge enthalten („Inklusivpreise“). Im Fall von fremdsprachigen Kursteilnehmern kann von der organisierenden Institution ein Dolmetscher beigezogen werden. Die Kosten dafür sind von dem oder den Kursteilnehmern zu tragen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40264494","since":"2024-07-30","amended_by":"BGBl. II Nr. 210/2024"} -->
+<!-- {"label":"§ 16","id":"NOR40268440","since":"2025-02-14","amended_by":"BGBl. II Nr. 15/2025"} -->
 
 **VIII. Abschnitt**
 **Inkrafttreten**
@@ -610,6 +610,7 @@ Führerscheine, die nicht dem § 1 und dem Muster der Anlage 1 in der Fassung BG
 (17) § 4 und § 9 Abs. 1 in der Fassung BGBl. II Nr. 237/2020 treten am 1. Juli 2020 in Kraft.
 (18) § 6 Abs. 2, § 7 Abs. 1 und § 9 Abs. 1 in der Fassung BGBl. II Nr. 570/2020 treten am 1. Jänner 2021 in Kraft; zugleich tritt § 2 Abs. 4 Z 112 und 113 außer Kraft.
 (19) § 2 Abs. 4, § 4, § 9 Abs. 1, § 11 Abs. 3, § 13e Abs. 3, § 15 Abs. 6 und die Anlagen 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 210/2024, treten am 1. August 2024 in Kraft. § 13a Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 210/2024 tritt mit Ablauf des Tages der Kundmachung der genannten Verordnung in Kraft.
+(20) § 9 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 15/2025 tritt am 1. März 2025 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40156576","since":"2013-11-01","amended_by":"BGBl. II Nr. 290/2013"} -->
