@@ -23,7 +23,7 @@ language_status: "official"
 § 2. Gemäß dieser Verordnung sind „Extraktionslösungsmittel“ Lösungsmittel, die in einem Extraktionsverfahren bei der Bearbeitung von Rohstoffen, Lebensmitteln oder deren Bestandteilen oder Zutaten verwendet und aus dem Enderzeugnis vollständig oder bis auf technisch unvermeidbare Rückstände oder Rückstandsderivate wieder entfernt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12138889","since":"1996-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40267282","since":"2025-02-16","amended_by":"BGBl. II Nr. 374/2024"} -->
 
 § 3. (1) Als Extraktionslösungsmittel dürfen ausschließlich folgende verwendet werden:
   - 1. a) Wasser, dem gegebenenfalls Stoffe zur Regulierung der Azidität oder Alkalität zugesetzt wurden,
@@ -33,6 +33,7 @@ zur allgemeinen Verwendung unter Einhaltung der nach redlichem Herstellerbrauch 
 - 2. die in Anlage 2 genannten Stoffe für die dort angeführten Verwendungszwecke und unter Einhaltung der dort genannten Rückstandshöchstwerte;
 - 3. die in Anlage 3 genannten Stoffe für die Herstellung von Aromen aus natürlichen Aromaträgern. Die Restgehalte an Rückständen im verzehrfertigen, aromatisierten Lebensmittel oder Verzehrprodukt dürfen die in dieser Anlage genannten Werte nicht überschreiten.
 (2) Jedes der in den Anlagen 1 bis 3 angeführten Extraktionslösungsmittel darf im Kilogramm nicht mehr als 1 mg Arsen, 1 mg Blei und keine toxikologisch bedenklichen Mengen anderer Stoffe enthalten. In einem Kilogramm Ethylmethylketon darf der Gehalt an n-Hexan 50 mg nicht überschreiten.
+(3) Extraktionslösungsmittel haben den in Anlage 4 genannten spezifischen Reinheitskriterien zu entsprechen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12138890","since":"1996-01-01"} -->
@@ -47,12 +48,13 @@ zur allgemeinen Verwendung unter Einhaltung der nach redlichem Herstellerbrauch 
 (2) Abweichend davon dürfen die in Abs. 1 Z 2, 4, 5 und 6 genannten Angaben auch nur in den die Ware begleitenden Geschäftspapieren aufscheinen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40208324","since":"2018-10-03","amended_by":"BGBl. II Nr. 262/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40267283","since":"2025-02-16","amended_by":"BGBl. II Nr. 374/2024"} -->
 
 § 5. Durch diese Verordnung werden folgende Richtlinien der Europäischen Union umgesetzt:
 - – Richtlinie 2009/32/EG vom 23. April 2009 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Extraktionslösungsmittel, die bei der Herstellung von Lebensmitteln und Lebensmittelzutaten verwendet werden, ABl. Nr. L 141 vom 6. 6. 2009, S. 3,
 - – Richtlinie 2010/59/EG vom 26. August 2010 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Extraktionslösungsmittel, die bei der Herstellung von Lebensmitteln und Lebensmittelzutaten verwendet werden, ABl. Nr. L 225 vom 27. 8. 2010, S. 10,
-- – Richtlinie (EU) 2016/1855 zur Änderung der Richtlinie 2009/32/EG zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Extraktionslösungsmittel, die bei der Herstellung von Lebensmitteln und Lebensmittelzutaten verwendet werden, ABl. Nr. L 284 vom 20.10.2016, S.19.
+- – Richtlinie (EU) 2016/1855 zur Änderung der Richtlinie 2009/32/EG zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Extraktionslösungsmittel, die bei der Herstellung von Lebensmitteln und Lebensmittelzutaten verwendet werden, ABl. Nr. L 284 vom 20.10.2016, S.19,
+- – Richtlinie (EU) 2023/175 zur Änderung der Richtlinie 2009/32/EG in Bezug auf 2Methyloxolan, ABl. Nr. L 25 vom 27.1.2023 S. 67.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40267286","since":"2024-12-17","amended_by":"BGBl. II Nr. 374/2024"} -->
@@ -76,13 +78,16 @@ _________________
 *) Aceton darf nicht bei der Raffinierung von Oliventresteröl verwendet werden.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40208325","since":"2018-10-03","amended_by":"BGBl. II Nr. 262/2018"} -->
+<!-- {"label":"Anl. 2","id":"NOR40267284","since":"2025-02-16","amended_by":"BGBl. II Nr. 374/2024"} -->
 
 **Anlage 2**
 **Extraktionslösungsmittel mit festgelegten Verwendungsbedingungen und Rückstandshöchstwerten**
 | Bezeichnung | Verwendungsbedingungen | Rückstandshöchstwerte |
 | Hexan 1) 2) | Herstellung oder Fraktionierung von Fetten und Ölen und Herstellung von Kakaobutter | 1 mg/kg im Fett, Öl oder in der Kakaobutter |
 | Herstellung von entfettetem Proteinerzeugnissen und entfettetem Mehl | 10 mg/kg im Lebensmittel oder Verzehrprodukt, das die entfetteten Proteinerzeugnisse und das entfettete Mehl enthält 30 mg/kg in entfetteten Sojaerzeugnissen, wie sie an den Letztverbraucher abgegeben werden |
+| Herstellung von entfetteten Getreidekeimen | 5 mg/kg in entfetteten Getreidekeimen |
+| 2-Methyloxolan | Herstellung oder Fraktionierung von Fetten und Ölen und Herstellung von Kakaobutter | 1 mg/kg im Fett oder Öl oder in der Kakaobutter |
+| Herstellung von entfetteten Proteinerzeugnissen und entfettetem Mehl | 10 mg/kg im Lebensmittel, das die entfetteten Proteinerzeugnisse und das entfettete Mehl enthält 30 mg/kg in entfetteten Sojaerzeugnissen, wie sie an den Endverbraucher verkauft werden |
 | Herstellung von entfetteten Getreidekeimen | 5 mg/kg in entfetteten Getreidekeimen |
 | Methylacetat | Extraktion von Inhaltsstoffen wie Koffein und Bitterstoffe aus Kaffee und Tee | 20 mg/kg im Kaffee oder Tee |
 | Herstellung von Zucker aus Melasse | 1 mg/kg im Zucker |
@@ -100,13 +105,14 @@ _____________________________
 4)„Kollagen“ bedeutet ein Erzeugnis auf Eiweißbasis aus tierischen Knochen, Häuten, Fellen und Sehnen, das gemäß den Vorschriften der Verordnung (EG) Nr. 853/2004 hergestellt worden ist.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40132462","since":"2011-10-29","amended_by":"BGBl. II Nr. 345/2011"} -->
+<!-- {"label":"Anl. 3","id":"NOR40267285","since":"2025-02-16","amended_by":"BGBl. II Nr. 374/2024"} -->
 
 **Anlage 3**
 **Extraktionslösungsmittel mit festgelegten Verwendungsbedingungen**
 | Bezeichnung | Restgehalte im verzehrfertigen aromatisierten Lebensmittel oder Verzehrprodukt |
 | Diethylether | 2 mg/kg |
 | Hexan * | 1 mg/kg |
+| 2-Methyloxolan | 1 mg/kg |
 | Cyclohexan | 1 mg/kg |
 | Methylacetat | 1 mg/kg |
 | Butan-1-ol | 1 mg/kg |
@@ -119,3 +125,16 @@ _____________________________
 | Propan-2-ol | 1 mg/kg |
 ___________
 *) Die gleichzeitige Verwendung von Hexan und Ethylmethylketon ist unzulässig.
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR40267287","since":"2025-02-16","amended_by":"BGBl. II Nr. 374/2024"} -->
+
+**Anlage 4**
+**Spezifische Reinheitskriterien**
+| 2-Methyloxolan |
+| CAS-Nummer | 96-47-9 |
+| Gehalt | mindestens 99,9 % in der Trockenmasse |
+| Reinheit |
+| Furan | Höchstens 50 mg/kg (in der Trockenmasse) |
+| 2-Methylfuran | Höchstens 500 mg/kg (in der Trockenmasse) |
+| Ethanol | Höchstens 450 mg/kg (in der Trockenmasse)“ |
