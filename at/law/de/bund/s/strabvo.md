@@ -13,12 +13,12 @@ language_status: "official"
 # Straßenbahnverordnung 1999
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40204009","since":"2018-09-19","amended_by":"BGBl. II Nr. 127/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40268519","since":"2025-02-27","amended_by":"BGBl. II Nr. 26/2025"} -->
 
 **1. ABSCHNITT**
 **Allgemeines**
 **Geltungsbereich**
-§ 1. Diese Verordnung gilt für den Bau und den Betrieb von Straßenbahnen im Sinne des § 5 Abs. 1 und 2 des Eisenbahngesetzes 1957, BGBl. Nr. 60, in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2015 sowie nach Maßgabe des § 63 auch für Oberleitungs-Omnibusse im Sinne des § 5 Abs. 3 des Eisenbahngesetzes 1957.
+§ 1. Diese Verordnung gilt für den Bau und den Betrieb von Straßenbahnen im Sinne des § 5 Abs. 1 und 2 des Eisenbahngesetzes 1957, BGBl. Nr. 60in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2024 sowie nach Maßgabe des § 63 auch für Oberleitungs-Omnibusse im Sinne des § 5 Abs. 3 des Eisenbahngesetzes 1957.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40204010","since":"2018-09-19","amended_by":"BGBl. II Nr. 127/2018"} -->
@@ -194,13 +194,13 @@ Anm 1: Z 7 der Novelle BGBl. II Nr. 127/2018 lautet: „§ 4 Abs. 1 lautet: „(
 (3) Fahrbedienstete, die Züge führen, begleiten oder abfertigen, müssen in lebensrettenden Sofortmaßnahmen am Ort des Verkehrsunfalles unterwiesen sein.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40204019","since":"2018-09-19","amended_by":"BGBl. II Nr. 127/2018"} -->
+<!-- {"label":"§ 12","id":"NOR40268520","since":"2025-02-27","amended_by":"BGBl. II Nr. 26/2025"} -->
 
 **Ausbildung und Prüfung der Betriebsbediensteten**
 § 12. (1) Das Straßenbahnunternehmen hat für Ausbildung und Prüfung der Betriebsbediensteten zu sorgen.
 (2) Betriebsbedienstete sind unter Aufsicht von zuverlässigen und geeigneten Lehrbediensteten für ihre Tätigkeit auszubilden.
 (3) Während der Ausbildung trägt der Lehrbedienstete die Verantwortung für die ordnungsgemäße Bedienung von Betriebsanlagen und Fahrzeugen.
-(4) Nach Abschluss der Ausbildung hat der Betriebsleiter oder ein von ihm beauftragter Betriebsbediensteter, der an der Ausbildung nicht beteiligt war, durch eine Prüfung die Eignung des Ausgebildeten für die vorgesehene Tätigkeit festzustellen.
+(4) Nach Abschluss der Ausbildung hat der Betriebsleiter oder ein von ihm beauftragter Betriebsbediensteter, der an der Ausbildung nicht beteiligt war, durch eine Prüfung die Eignung des Ausgebildeten für die vorgesehene Tätigkeit festzustellen. Straßenbahnunternehmen im Sinne des § 21 Abs. 9 Z 3 EisbG haben hiefür sowie für die Fertigung des Ausweises gemäß Abs. 5 entsprechend qualifizierte Betriebsbedienstete zu bestellen.
 (5) Nach bestandener Eignungsprüfung ist ein vom Betriebsleiter oder dessen Beauftragten gefertigter Ausweis auszustellen, aus dem hervorgeht, für welche Tätigkeit der Betriebsbedienstete befähigt ist. Dieser Ausweis ist vom Betriebsbediensteten während der Ausübung seines Dienstes mit sich zu führen. Der Ausweis ist einzuziehen, wenn die Voraussetzungen für seine Ausstellung nicht mehr gegeben sind.
 (6) Das Straßenbahnunternehmen hat eine Weiterbildung anzuordnen, bevor Änderungen an den betrieblichen Rahmenbedingungen eintreten oder soweit eine Weiterbildung zur Aufrechterhaltung der Qualifikation der Betriebsbediensteten erforderlich ist. Bei Maßnahmen infolge von Gefahr im Verzug ist die über die sofortige Information hinausgehende notwendige Weiterbildung bei der nächsten Schulung zu vertiefen.
 
@@ -815,12 +815,13 @@ nicht überschreiten.
 (7) Die Aufzeichnungen über die Wartung sind bis zur nächsten Inspektion, mindestens jedoch drei Jahre, diejenigen über die Inspektionen bis zur Außerbetriebsetzung der Betriebsanlagen und Fahrzeuge aufzubewahren.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40204067","since":"2018-09-19","amended_by":"BGBl. II Nr. 127/2018"} -->
+<!-- {"label":"§ 62","id":"NOR40268521","since":"2025-02-27","amended_by":"BGBl. II Nr. 26/2025"} -->
 
 **8. ABSCHNITT**
 **Ausnahmen**
 § 62. (1) Die Behörde kann im Einzelfall andere als in dieser Verordnung vorgeschriebene Vorkehrungen zulassen, wenn den Erfordernissen der Sicherheit und Ordnung des Betriebes zumindest in demselben Maße Rechnung getragen wird.
 (2) Wenn es in Hinblick auf die Sicherheit und Ordnung des Betriebes erforderlich ist, kann die Behörde im Einzelfall auch Maßnahmen vorschreiben, die über die Bestimmungen dieser Verordnung hinausgehen.
+(3) § 6 Abs. 2 bis 4 und 6 sowie die §§ 7 bis 9 gelten nicht für Straßenbahnunternehmen im Sinne des § 21 Abs. 9 Z 3 EisbG. Solche Straßenbahnunternehmen haben die eindeutige Zuordnung der in dieser Verordnung dem Betriebsleiter zugewiesenen Zuständigkeiten, Rechenschaftspflichten und Befugnisse im Rahmen der Organisation dadurch sicherzustellen, dass sie den entsprechenden Anforderungen der delegierten Verordnung (EU) 2018/762 entsprechen.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40204071","since":"2018-09-19","amended_by":"BGBl. II Nr. 127/2018"} -->
