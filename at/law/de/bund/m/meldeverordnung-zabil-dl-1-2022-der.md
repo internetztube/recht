@@ -37,14 +37,14 @@ zu erstellen und der Öffentlichkeit auf geeignete Weise zugänglich zu machen. 
 § 2. Gegenstand der Meldung sind Daten gemäß dem 2. Hauptstück und der Anlage zur gegenständlichen Verordnung betreffend grenzüberschreitende Leistungen und Übertragungen, im Folgenden zusammengefasst als „grenzüberschreitende Dienstleistungen“.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40239495","since":"2022-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40268400","since":"2025-03-01","amended_by":"BGBl. II Nr. 14/2025"} -->
 
 **Allgemeine Meldebestimmungen**
 § 3. (1) Die Meldungen sind nach den von der OeNB bzw. der Bundesanstalt Statistik Österreich vorgegebenen technischen Standards, die auf der Website der OeNB bzw. der Bundesanstalt Statistik Österreich abgerufen werden können, auf elektronischen Übermittlungswegen zu legen.
 (2) Die Meldungen sind in deutscher Sprache zu legen.
 (3) Die zur Datenübermittlung erforderlichen Registrierungs-, Anmeldungs- und Authentisierungsschritte sind zeitgerecht vor der Meldungslegung zu setzen. Diesbezügliche Informationen können auf der Website der OeNB bzw. der Bundesanstalt Statistik Österreich abgerufen werden.
 (4) Die Meldeinhalte sind je Erhebung entsprechend den Ausprägungen zu gliedern, welche auf der Website der OeNB bzw. der Bundesanstalt Statistik Österreich abgerufen werden können.
-(5) Die im 2. Hauptstück angeführten Wirtschaftstätigkeiten entsprechen der laut § 4 Abs. 5 Bundesstatistikgesetz 2000, BGBl. I Nr. 163/1999 idgF in der Bundesanstalt Statistik Österreich aufliegenden und auf der Website der Bundesanstalt Statistik Österreich veröffentlichten Systematik der Wirtschaftstätigkeiten – ÖNACE 2008 – und erstrecken sich auf Abteilungen, Gruppen, Klassen und Unterklassen.
+(5) Die im 2. Hauptstück angeführten Wirtschaftstätigkeiten entsprechen der laut § 4 Abs. 5 Bundesstatistikgesetz 2000, BGBl. I Nr. 163/1999 idgF in der Bundesanstalt Statistik Österreich aufliegenden und auf der Website der Bundesanstalt Statistik Österreich veröffentlichten Systematik der Wirtschaftstätigkeiten – ÖNACE 2025 – und erstrecken sich auf Abteilungen, Gruppen, Klassen und Unterklassen.
 (6) Zu einer Meldeperiode sind je Erhebung alle Meldeinhalte in einer Meldung zu legen.
 (7) Die Meldungen sind in Euro-Werten zu erstatten. Euro-Gegenwerte sind mit den Wechselkursen (Tagesmittelkurs für den Zeitpunkt der Rechnungsstellung bzw. den Rechnungseingang) umzurechnen, welche auf der Website der OeNB abgerufen werden können.
 (8) Länder- und Währungscodes sind entsprechend den aktuell gültigen ISO-Standards anzugeben, welche auf der Website der OeNB abgerufen werden können.
@@ -75,12 +75,12 @@ zu erstellen und der Öffentlichkeit auf geeignete Weise zugänglich zu machen. 
 § 6. Die von der OeNB eingeholten Daten dürfen nur zu statistischen Zwecken verwendet werden und sind nach Maßgabe von § 6 Abs. 4 DevG 2004 streng vertraulich zu behandeln. Die Verpflichtung zur Wahrung des Bankgeheimnisses gemäß § 38 Bankwesengesetz (BWG) steht der Berechtigung der OeNB zur Auskunftseinholung nicht entgegen (§ 6 Abs. 8 DevG 2004).
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40239499","since":"2022-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40268401","since":"2025-03-01","amended_by":"BGBl. II Nr. 14/2025"} -->
 
 **2. Hauptstück**
 **Erhebungen**
 **1. Abschnitt**
-**Meldung des grenzüberschreitenden Dienstleistungsverkehrs im volkswirtschaftlichen Sektor Unternehmen betreffend die Abschnitte B bis J, L bis N, P bis S sowie die Gruppe 64.2 und die Abteilung 66 der ÖNACE 2008 – Jährliche Meldung**
+**Meldung des grenzüberschreitenden Dienstleistungsverkehrs im volkswirtschaftlichen Sektor Unternehmen betreffend die Abschnitte B bis K, M bis O, Q bis T, die Gruppe 64.2 sowie die Abteilung 66 der ÖNACE 2025 – Jährliche Meldung**
 **Meldeinhalt**
 § 7. (1) Zu melden sind grenzüberschreitende Dienstleistungen. Grenzüberschreitend ist eine Dienstleistung dann, wenn der Vertragspartner, der die Dienstleistung an den inländischen Meldepflichtigen erbringt (Dienstleistungs-Import), oder von dem inländischen Meldepflichtigen die Dienstleistung bezieht (Dienstleistungs-Export), seinen Sitz/Wohnsitz nicht in Österreich, sondern im Ausland hat oder eine internationale Organisation oder eine diplomatische Einrichtung (Botschaft, Konsulat) eines ausländischen Staates in Österreich ist.
 (2) Die Dienstleistungs-Exporte sind die Summe der Erlöse (exklusive Umsatzsteuer) aus den in der Meldeperiode für das Ausland erbrachten (grenzüberschreitenden) Dienstleistungen.
@@ -96,12 +96,12 @@ zu melden.
 - 4. Firmenbuchnummer.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40239500","since":"2022-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40268402","since":"2025-03-01","amended_by":"BGBl. II Nr. 14/2025"} -->
 
 **Meldepflichtige**
 § 8. (1) Meldepflichtig sind jene natürlichen oder juristischen Personen sowie eingetragene Personengesellschaften,
 - 1. die ihren Sitz/Wohnsitz im Inland haben,
-- 2. die schwerpunktmäßig Wirtschaftstätigkeiten gemäß der Abschnitte B bis J, L bis N, P bis S sowie der Gruppe 64.2 und der Abteilung 66 der ÖNACE 2008 selbständig und regelmäßig verrichten,
+- 2. die schwerpunktmäßig Wirtschaftstätigkeiten gemäß den Abschnitten B bis K, M bis O, Q bis T, der Gruppe 64.2 sowie der Abteilung 66 der ÖNACE 2025 selbständig und regelmäßig verrichten,
 - 3. deren Gesamterlöse (exklusive Umsatzsteuer) aus für das Ausland erbrachten grenzüberschreitenden Dienstleistungen (Dienstleistungs-Exporte) oder deren Gesamtaufwendungen (exklusive Umsatzsteuer) für aus dem Ausland bezogene grenzüberschreitende Dienstleistungen (Dienstleistungs-Importe) in dem der aktuellen Meldeperiode vorangegangenen Kalenderjahr die Meldegrenze gemäß § 9 erreicht oder überschritten haben.
 (2) Gemäß § 8 Abs. 1 Z 3 besteht die Meldepflicht für das Gesamtjahr, das dem Kalenderjahr, in dem die Meldegrenze erreicht oder überschritten wurde, folgt.
 (3) Eine durch Überschreiten der Meldegrenzen ausgelöste Meldepflicht besteht auch dann bis zum Ende der festgelegten Meldeperioden weiter, wenn die Meldegrenze nicht mehr erreicht oder überschritten wird bzw. keine grenzüberschreitenden Dienstleistungen im Sinne des § 7 Abs. 1 mehr getätigt werden (Leermeldung).
@@ -121,17 +121,16 @@ zu melden.
 (3) Die Meldung über das abgelaufene Kalenderjahr ist spätestens am 15. Februar des dem Kalenderjahr unmittelbar nachfolgenden Jahres zu erstatten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40239503","since":"2022-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40268403","since":"2025-03-01","amended_by":"BGBl. II Nr. 14/2025"} -->
 
 **Meldungslegung**
-§ 11. (1) Die Meldungen sind an die von der OeNB beauftragte Bundesanstalt Statistik Österreich zu erstatten.
-(2) Meldungen von Verwaltungsgesellschaften (§ 3 Abs. 2 Z 1 Investmentfondsgesetz 2011, BGBl. I 2011/177 idgF) sowie von Kapitalanlagegesellschaften für Immobilien (§ 2 Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003 idgF) müssen, sofern diese Gesellschaften schwerpunktmäßig Tätigkeiten gemäß Abteilung 66 der ÖNACE 2008 („Mit dem Finanz- und Versicherungsdienstleistungen verbundene Tätigkeiten“) ausüben, an die OeNB erstattet werden (siehe §§ 17 bis 20).
+§ 11. Die Meldungen sind an die von der OeNB beauftragte Bundesanstalt Statistik Österreich zu erstatten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40239504","since":"2022-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40268404","since":"2025-03-01","amended_by":"BGBl. II Nr. 14/2025"} -->
 
 **2. Abschnitt**
-**Meldung des grenzüberschreitenden Dienstleistungsverkehrs im volkswirtschaftlichen Sektor Unternehmen betreffend die Abschnitte B bis J, L bis N, P bis S sowie die Gruppe 64.2 und die Abteilung 66 der ÖNACE 2008 – Quartalsweise Meldung**
+**Meldung des grenzüberschreitenden Dienstleistungsverkehrs im volkswirtschaftlichen Sektor Unternehmen betreffend die Abschnitte B bis K, M bis O, Q bis T, die Gruppe 64.2 sowie die Abteilung 66 der ÖNACE 2025 – Quartalsweise Meldung**
 **Meldeinhalt**
 § 12. (1) Zu melden sind grenzüberschreitende Dienstleistungen. Grenzüberschreitend ist eine Dienstleistung dann, wenn der Vertragspartner, der die Dienstleistung an den inländischen Meldepflichtigen erbringt (Dienstleistungs-Import), oder von dem inländischen Meldepflichtigen die Dienstleistung bezieht (Dienstleistungs-Export), seinen Sitz/Wohnsitz nicht in Österreich, sondern im Ausland hat oder eine internationale Organisation oder eine diplomatische Einrichtung (Botschaft, Konsulat) eines ausländischen Staates in Österreich ist.
 (2) Die Dienstleistungs-Exporte sind die Summe der Erlöse (exklusive Umsatzsteuer) aus den in der Meldeperiode für das Ausland erbrachten (grenzüberschreitenden) Dienstleistungen.
@@ -147,12 +146,12 @@ zu melden.
 - 4. Firmenbuchnummer.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40239505","since":"2022-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40268405","since":"2025-03-01","amended_by":"BGBl. II Nr. 14/2025"} -->
 
 **Meldepflichtige**
 § 13. (1) Meldepflichtig sind jene natürlichen oder juristischen Personen sowie eingetragene Personengesellschaften,
 - 1. die ihren Sitz/Wohnsitz im Inland haben,
-- 2. die schwerpunktmäßig Wirtschaftstätigkeiten gemäß der Abschnitte B bis J, L bis N, P bis S sowie der Gruppe 64.2 und der Abteilung 66 der ÖNACE 2008 selbständig und regelmäßig verrichten,
+- 2. die schwerpunktmäßig Wirtschaftstätigkeiten gemäß den Abschnitten B bis K, M bis O, Q bis T, der Gruppe 64.2 sowie der Abteilung 66 der ÖNACE 2025 selbständig und regelmäßig verrichten,
 - 3. deren Gesamterlöse (exklusive Umsatzsteuer) aus für das Ausland erbrachten grenzüberschreitenden Dienstleistungen (Dienstleistungs-Exporte) oder deren Gesamtaufwendungen (exklusive Umsatzsteuer) für aus dem Ausland bezogene grenzüberschreitende Dienstleistungen (Dienstleistungs-Importe) in dem der aktuellen Meldeperiode vorangegangenen Kalenderjahren die Meldegrenze gemäß § 14 erreicht oder überschritten haben.
 (2) Die Meldepflicht besteht für die vier Quartale des dem Kalenderjahr, in dem die Meldegrenze erstmals erreicht oder überschritten wurde, folgenden Jahres.
 (3) Eine durch Überschreiten der Meldegrenzen ausgelöste Meldepflicht besteht auch dann bis zum Ende der festgelegten Meldeperioden weiter, wenn die Meldegrenze unterjährig nicht mehr erreicht oder überschritten wird bzw. keine grenzüberschreitenden Dienstleistungen im Sinne des § 12 Abs. 1 mehr getätigt werden (Leermeldung).
@@ -172,17 +171,16 @@ zu melden.
 (3) Die Meldung über das abgelaufene Kalenderquartal ist spätestens am 15. Kalendertag des dem Kalenderquartal unmittelbar nachfolgenden Monats zu erstatten.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40239508","since":"2022-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40268406","since":"2025-03-01","amended_by":"BGBl. II Nr. 14/2025"} -->
 
 **Meldungslegung**
-§ 16. (1) Die Meldungen sind an die von der OeNB beauftragte Bundesanstalt Statistik Österreich zu erstatten.
-(2) Meldungen von Verwaltungsgesellschaften (§ 3 Abs. 2 Z 1 Investmentfondsgesetz 2011, BGBl. I 2011/177 idgF) sowie von Kapitalanlagegesellschaften für Immobilien (§ 2 Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003 idgF) müssen, sofern diese Gesellschaften schwerpunktmäßig Tätigkeiten gemäß Abteilung 66 der ÖNACE 2008 („Mit dem Finanz- und Versicherungsdienstleistungen verbundene Tätigkeiten“) ausüben, an die OeNB erstattet werden (siehe §§ 17 bis 20).
+§ 16. Die Meldungen sind an die von der OeNB beauftragte Bundesanstalt Statistik Österreich zu erstatten.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40239509","since":"2022-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40268407","since":"2025-03-01","amended_by":"BGBl. II Nr. 14/2025"} -->
 
 **3. Abschnitt**
-**Meldung des grenzüberschreitenden Dienstleistungsverkehrs im volkswirtschaftlich finanziellen Sektor betreffend die Abteilungen 64 und 65 der ÖNACE 2008 (exklusive Gruppe 64.2) – Meldungen von Kreditinstituten**
+**Meldung des grenzüberschreitenden Dienstleistungsverkehrs im volkswirtschaftlichen Sektor finanzielle Unternehmen betreffend die Abteilung 64 und die Gruppe 65.3 der ÖNACE 2025 – Quartalsweise Meldung**
 **Meldeinhalt**
 § 17. (1) Zu melden sind grenzüberschreitende Dienstleistungen. Grenzüberschreitend ist eine Dienstleistung dann, wenn der Vertragspartner, der die Dienstleistung an den inländischen Meldepflichtigen erbringt (Dienstleistungs-Import), oder von dem inländischen Meldepflichtigen die Dienstleistung bezieht (Dienstleistungs-Export), seinen Sitz/Wohnsitz nicht in Österreich, sondern im Ausland hat oder eine internationale Organisation oder eine diplomatische Einrichtung (Botschaft, Konsulat) eines ausländischen Staates in Österreich ist.
 (2) Die Dienstleistungs-Exporte sind die Summe der Erlöse (exklusive Umsatzsteuer) aus den in der Meldeperiode für das Ausland erbrachten (grenzüberschreitenden) Dienstleistungen.
@@ -194,22 +192,22 @@ zu melden.
 (5) Vom Meldepflichtigen ist ferner seine OeNB-Identnummer zu melden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40239510","since":"2022-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40268408","since":"2025-03-01","amended_by":"BGBl. II Nr. 14/2025"} -->
 
 **Meldepflichtige**
-§ 18. (1) Meldepflichtig sind Kreditinstitute gemäß § 1 und § 9 sowie Finanzinstitute gemäß § 11 Bankwesengesetz, BGBl. Nr. 532/1993 idgF (BWG), die
+§ 18. (1) Meldepflichtig sind Kreditinstitute gemäß § 1 und § 9 des Bankwesengesetzes, BGBl. Nr. 532/1993, in der jeweils geltenden Fassung, Finanzinstitute gemäß § 11 BWG sowie Pensionskassen im Sinn des Pensionskassengesetzes, BGBl. Nr. 281/1990 in der jeweils geltenden Fassung, die
 - 1. ihren Sitz im Inland haben oder die Ihre Tätigkeit in Österreich über eine inländische Zweigstelle (§ 9 BWG) ausüben,
-- 2. schwerpunktmäßig Wirtschaftstätigkeiten gemäß der Abteilung 64 der ÖNACE 2008 selbständig und regelmäßig ausüben (exklusive Gruppe 64.2),
+- 2. schwerpunktmäßig Wirtschaftstätigkeiten gemäß der Abteilung 64 und der Gruppe 65.3 der ÖNACE 2025 selbständig und regelmäßig ausüben,
 - 3. grenzüberschreitende Dienstleistungen für das Ausland erbringen oder grenzüberschreitende Dienstleistungen aus dem Ausland beziehen und
 - 4. bei denen in dem, der Meldeperiode vorangegangenen Kalenderjahr die Meldegrenze gemäß § 19 erreicht oder überschritten wurde.
 (2) Die Meldepflicht besteht für die vier Quartale des dem Kalenderjahr, in dem die Meldegrenze erstmals erreicht oder überschritten wurde, nächstfolgenden Jahres.
 (3) Eine durch Überschreiten der Meldegrenzen ausgelöste Meldepflicht besteht auch dann bis zum Ende der festgelegten Meldeperioden weiter, wenn die Meldegrenze unterjährig nicht mehr erreicht oder überschritten wird bzw. keine grenzüberschreitenden Dienstleistungen im Sinne des § 17 Abs. 1 mehr getätigt werden (Leermeldung).
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40239511","since":"2022-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40268409","since":"2025-03-01","amended_by":"BGBl. II Nr. 14/2025"} -->
 
 **Meldegrenze**
-§ 19. Die Meldegrenze beträgt 10 000 000 EUR für die Summe der Provisionserträge und Provisionsaufwendungen aus dem Dienstleistungsgeschäft (laut Erfolgsausweis gemäß der Vermögens-, Erfolgs- und Risikoausweis-Verordnung, BGBl. II Nr. 63/2011 idgF) in dem, der Meldeperiode vorangegangenen Kalenderjahr.
+§ 19. Die Meldegrenze beträgt 10 000 000 EUR für die Summe der Provisionserträge und Provisionsaufwendungen aus dem Dienstleistungsgeschäft definiert im Erfolgsausweis gemäß der Vermögens-, Erfolgs- und Risikoausweis-Verordnung, BGBl. II Nr. 471/2006 in der jeweils geltenden Fassung.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40239512","since":"2022-01-01"} -->
@@ -220,10 +218,10 @@ zu melden.
 (3) Die Meldung über das abgelaufene Kalenderquartal ist spätestens am 15. Kalendertag des dem Kalenderquartal unmittelbar nachfolgenden Monats zu erstatten.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40239513","since":"2022-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40268410","since":"2025-03-01","amended_by":"BGBl. II Nr. 14/2025"} -->
 
 **4. Abschnitt**
-**Zusätzliche Meldungen von Zahlungsdienstleistern, die Issuing, Acquiring bzw. das Auszahlungsgeschäft via Geldausgabegerät gemäß § 1 Abs. 2 Z 2 und Z 5 Zahlungsdienstegesetz 2018 bzw. die Ausgabe und Verwaltung unbarer Zahlungsmittel gemäß § 1 Abs. 1 Z 6 BWG betreiben – Meldungen von Kartenorganisationen i.w.S.**
+**Meldungen des grenzüberschreitenden Dienstleistungsverkehrs von Zahlungsdienstleistern, die Issuing, Acquiring bzw. das Auszahlungsgeschäft via Geldausgabegerät gemäß § 1 Abs. 2 Z 2 und Z 5 des Zahlungsdienstegesetzes 2018 bzw. die Ausgabe und Verwaltung unbarer Zahlungsmittel gemäß § 1 Abs. 1 Z 6 BWG betreiben – Quartalsweise Meldung**
 **Meldeinhalt**
 § 21. (1) Zu melden sind
 - 1. die Summe der von ausländischen Kartenorganisationen in der Meldeperiode refundierten Beträge (Zahlungseingänge) zum Ausgleich aller Zahlungen, die der Meldepflichtige an Inländer vorgenommen hat, um Transaktionen zu bezahlen, welche Ausländer als kartengebundene Zahlungsvorgänge mit Inländern getätigt haben;
@@ -256,10 +254,10 @@ unbeschadet einer allfälligen Meldepflicht gemäß § 18.
 (5) Die Meldung über das abgelaufene Kalenderquartal ist spätestens 20 Bankarbeitstage nach dem letzten Tag der Meldeperiode an die OeNB zu erstatten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40239516","since":"2022-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40268411","since":"2025-03-01","amended_by":"BGBl. II Nr. 14/2025"} -->
 
 **5. Abschnitt**
-**Meldung von grenzüberschreitenden Versicherungsdienstleistungen – Quartalsweise Meldungen von Versicherungsunternehmen gemäß Versicherungsaufsichtsgesetz 2016**
+**Meldung von grenzüberschreitenden Versicherungsdienstleistungen im volkswirtschaftlichen Sektor Versicherungsgesellschaften betreffend die Gruppen 65.1 und 65.2 der ÖNACE 2025 bzw. Versicherungsunternehmen gemäß dem Versicherungsaufsichtsgesetz 2016 – Quartalsweise Meldung**
 **Meldeinhalt**
 § 24. (1) Zu melden sind grenzüberschreitende Dienstleistungen. Grenzüberschreitend ist eine Dienstleistung dann, wenn der Vertragspartner, der die Dienstleistung an den inländischen Meldepflichtigen erbringt (Dienstleistungs-Import), oder von dem inländischen Meldepflichtigen die Dienstleistung bezieht (Dienstleistungs-Export), seinen Sitz/Wohnsitz nicht in Österreich, sondern im Ausland hat oder eine internationale Organisation oder eine diplomatische Einrichtung (Botschaft, Konsulat) eines ausländischen Staates in Österreich ist.
 (2) Die Dienstleistungs-Exporte sind die Summe der Erlöse (exklusive Versicherungssteuer) aus den in der Meldeperiode für das Ausland erbrachten (grenzüberschreitenden) Dienstleistungen.
@@ -278,12 +276,12 @@ unbeschadet einer allfälligen Meldepflicht gemäß § 18.
 (6) Vom Meldepflichtigen ist ferner seine OeNB-Identnummer zu melden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40239517","since":"2022-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40268412","since":"2025-03-01","amended_by":"BGBl. II Nr. 14/2025"} -->
 
 **Meldepflichtige**
 § 25. Meldepflichtig sind Versicherungs- und Rückversicherungsunternehmen im Sinne des § 5 Z 1 und Z 2 Versicherungsaufsichtsgesetz 2016, BGBl. I Nr. 34/2015 in der jeweils geltenden Fassung, die
 - 1. ihren Sitz im Inland haben oder die ihre Tätigkeit in Österreich über eine inländische Zweigniederlassung ausüben und
-- 2. schwerpunktmäßig Wirtschaftstätigkeiten gemäß der Abteilung 65 der ÖNACE 2008 selbständig und regelmäßig verrichten.
+- 2. schwerpunktmäßig Wirtschaftstätigkeiten gemäß den Gruppen 65.1 und 65.2 der ÖNACE 2025 selbständig und regelmäßig verrichten.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40239518","since":"2022-01-01"} -->
@@ -294,10 +292,10 @@ unbeschadet einer allfälligen Meldepflicht gemäß § 18.
 (3) Die Meldung über das abgelaufene Kalenderquartal ist spätestens am 15. Kalendertag des dem Kalenderquartal unmittelbar nachfolgenden Monats zu erstatten.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40239519","since":"2022-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR40268413","since":"2025-03-01","amended_by":"BGBl. II Nr. 14/2025"} -->
 
 **6. Abschnitt**
-**Meldung von grenzüberschreitenden Versicherungsdienstleistungen – Jährliche Meldungen von Versicherungsunternehmen gemäß Versicherungsaufsichtsgesetz 2016**
+**Meldung von grenzüberschreitenden Versicherungsdienstleistungen im volkswirtschaftlichen Sektor Versicherungsgesellschaften betreffend die Gruppen 65.1 und 65.2 der ÖNACE 2025 bzw. Versicherungsunternehmen gemäß dem Versicherungsaufsichtsgesetz 2016 – Jährliche Meldung**
 **Meldeinhalt**
 § 27. (1) Zu melden sind grenzüberschreitende Dienstleistungen. Grenzüberschreitend ist eine Dienstleistung dann, wenn der Vertragspartner, der die Dienstleistung an den inländischen Meldepflichtigen erbringt (Dienstleistungs-Import), oder von dem inländischen Meldepflichtigen die Dienstleistung bezieht (Dienstleistungs-Export), seinen Sitz/Wohnsitz nicht in Österreich, sondern im Ausland hat oder eine internationale Organisation oder eine diplomatische Einrichtung (Botschaft, Konsulat) eines ausländischen Staates in Österreich ist.
 (2) Die Dienstleistungs-Exporte sind die Summe der Erlöse (exklusive Versicherungssteuer) aus den in der Meldeperiode für das Ausland erbrachten (grenzüberschreitenden) Dienstleistungen.
@@ -321,12 +319,12 @@ zu melden.
 (8) Vom Meldepflichtigen ist ferner seine OeNB-Identnummer zu melden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40239520","since":"2022-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40268414","since":"2025-03-01","amended_by":"BGBl. II Nr. 14/2025"} -->
 
 **Meldepflichtige**
 § 28. Meldepflichtig sind Versicherungs- und Rückversicherungsunternehmen im Sinne des § 5 Z 1 und Z 2 Versicherungsaufsichtsgesetz 2016, BGBl. I Nr. 34/2015 in der jeweils geltenden Fassung, die
 - 1. ihren Sitz im Inland haben oder die ihre Tätigkeit in Österreich über eine inländische Zweigniederlassung ausüben und
-- 2. schwerpunktmäßig Wirtschaftstätigkeiten gemäß der Abteilung 65 der ÖNACE 2008 selbständig und regelmäßig verrichten.
+- 2. schwerpunktmäßig Wirtschaftstätigkeiten gemäß den Gruppen 65.1 und 65.2 der ÖNACE 2025 selbständig und regelmäßig verrichten.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40239521","since":"2022-01-01"} -->
@@ -337,26 +335,26 @@ zu melden.
 (3) Die Meldung über das abgelaufene Kalenderjahr ist spätestens am 15. Februar des Folgejahres zu erstatten.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40239522","since":"2022-01-01"} -->
+<!-- {"label":"§ 30","id":"NOR40268415","since":"2025-03-01","amended_by":"BGBl. II Nr. 14/2025"} -->
 
 **7. Abschnitt**
-**Großschadensmeldung – Meldungen von Versicherungsunternehmen gemäß Versicherungsaufsichtsgesetz 2016 im Anlassfall**
+**Meldung von grenzüberschreitenden Großschäden im volkswirtschaftlichen Sektor Versicherungsgesellschaften betreffend die Gruppen 65.1 und 65.2 der ÖNACE 2025 bzw. Versicherungsunternehmen gemäß dem Versicherungsaufsichtsgesetz 2016 – Meldung im Anlassfall**
 **Meldeinhalt**
 § 30. (1) Im Speziellen ist eine Einzelmeldung für Schadenszahlungen in Form von Zahlungen für Versicherungsfälle, die aufgrund von mit Ausländern abgeschlossenen Direkt- und Rückversicherungsverträgen in der Meldeperiode geleistet oder erhalten wurden, zu legen.
 (2) Die in der Meldeperiode geleisteten Schadenszahlungen sind in der Gliederung nach
-- 1. Frachtversicherung und Sonstiger Direktversicherung,
+- 1. Frachtversicherung, Sonstige Direktversicherung und Rückversicherung,
 - 2. den Ländern, in denen die ausländischen Leistungsbezieher ihren Sitz/Wohnsitz haben, unter Angabe des ISO-Codes und
 - 3. der Unterscheidung in freien Dienstleistungs- oder Niederlassungsverkehr (für alle Länder außer AT)
 zu melden.
 (3) Vom Meldepflichtigen ist ferner seine OeNB-Identnummer zu melden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40239523","since":"2022-01-01"} -->
+<!-- {"label":"§ 31","id":"NOR40268416","since":"2025-03-01","amended_by":"BGBl. II Nr. 14/2025"} -->
 
 **Meldepflichtige**
 § 31. Meldepflichtig sind Versicherungs- und Rückversicherungsunternehmen im Sinne des § 5 Z 1 und Z 2 Versicherungsaufsichtsgesetz 2016, BGBl. I Nr. 34/2015 in der jeweils geltenden Fassung, die
 - 1. ihren Sitz im Inland haben oder die ihre Tätigkeit in Österreich über eine inländische Zweigniederlassung ausüben,
-- 2. schwerpunktmäßig Wirtschaftstätigkeiten gemäß der Abteilung 65 der ÖNACE 2008 selbständig und regelmäßig verrichten und
+- 2. schwerpunktmäßig Wirtschaftstätigkeiten gemäß den Gruppen 65.1 und 65.2 der ÖNACE 2025 selbständig und regelmäßig verrichten und
 - 3. bei denen in dem, der Meldeperiode vorangegangenen Kalenderjahr die Meldegrenze gemäß § 32 erreicht oder überschritten wurde.
 
 ## § 32
@@ -374,10 +372,10 @@ zu melden.
 (3) Die Meldung über das abgelaufene Kalenderquartal ist spätestens am 15. Kalendertag des dem Kalenderquartal unmittelbar nachfolgenden Monats zu erstatten.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40239526","since":"2022-01-01"} -->
+<!-- {"label":"§ 34","id":"NOR40268417","since":"2025-03-01","amended_by":"BGBl. II Nr. 14/2025"} -->
 
 **8. Abschnitt**
-**Meldung des sonstigen grenzüberschreitenden Dienstleistungsverkehrs – Quartalsweise Meldungen von Versicherungsunternehmen gemäß Versicherungsaufsichtsgesetz 2016**
+**Meldung von grenzüberschreitenden Dienstleistungen im volkswirtschaftlichen Sektor Versicherungsgesellschaften betreffend die Gruppen 65.1 und 65.2 der ÖNACE 2025 bzw. Versicherungsunternehmen gemäß dem Versicherungsaufsichtsgesetz 2016 – Quartalsweise Meldung**
 **Meldeinhalt**
 § 34. (1) Zu melden sind grenzüberschreitende Dienstleistungen. Grenzüberschreitend ist eine Dienstleistung dann, wenn der Vertragspartner, der die Dienstleistung an den inländischen Meldepflichtigen erbringt (Dienstleistungs-Import), oder von dem inländischen Meldepflichtigen die Dienstleistung bezieht (Dienstleistungs-Export), seinen Sitz/Wohnsitz nicht in Österreich, sondern im Ausland hat oder eine internationale Organisation oder eine diplomatische Einrichtung (Botschaft, Konsulat) eines ausländischen Staates in Österreich ist.
 (2) Die Dienstleistungs-Exporte sind die Summe der Erlöse (exklusive Versicherungssteuer) aus den in der Meldeperiode für das Ausland erbrachten (grenzüberschreitenden) Dienstleistungen.
@@ -389,29 +387,29 @@ zu melden.
 (5) Vom Meldepflichtigen ist ferner seine OeNB-Identnummer zu melden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40239527","since":"2022-01-01"} -->
+<!-- {"label":"§ 35","id":"NOR40268418","since":"2025-03-01","amended_by":"BGBl. II Nr. 14/2025"} -->
 
 **Meldepflichtige**
 § 35. (1) Meldepflichtig sind Versicherungsunternehmen- und Rückversicherungsunternehmen im Sinne des § 5 Z 1 und Z 2 Versicherungsaufsichtsgesetz 2016, BGBl. I Nr. 34/2015 in der jeweils geltenden Fassung, die
 - 1. ihren Sitz im Inland haben oder die ihre Tätigkeit in Österreich über eine inländische Zweigniederlassung ausüben,
-- 2. schwerpunktmäßig Wirtschaftstätigkeiten gemäß der Abteilung 65 der ÖNACE 2008 selbständig und regelmäßig verrichten,
+- 2. schwerpunktmäßig Wirtschaftstätigkeiten gemäß den Gruppen 65.1 und 65.2 der ÖNACE 2025 selbständig und regelmäßig verrichten,
 - 3. grenzüberschreitende Dienstleistungen für das Ausland erbringen oder grenzüberschreitende Dienstleistungen aus dem Ausland beziehen und
 - 4. bei denen in dem, der Meldeperiode vorangegangenen Kalenderjahr die Meldegrenze gemäß § 36 erreicht oder überschritten wurde.
 (2) Die Meldepflicht besteht für die vier Quartale des dem Kalenderjahr, in dem die Meldegrenze erstmals erreicht oder überschritten wurde, nächstfolgenden Jahres.
 (3) Eine durch Überschreiten der Meldegrenzen ausgelöste Meldepflicht besteht auch dann bis zum Ende der festgelegten Meldeperioden weiter, wenn die Meldegrenze unterjährig nicht mehr erreicht oder überschritten wird bzw. keine grenzüberschreitenden Dienstleistungen im Sinne des § 17 Abs. 1 mehr getätigt werden (Leermeldung).
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40239528","since":"2022-01-01"} -->
+<!-- {"label":"§ 36","id":"NOR40268419","since":"2025-03-01","amended_by":"BGBl. II Nr. 14/2025"} -->
 
 **Meldegrenze**
-§ 36. Die Meldegrenze beträgt 20 000 000 EUR für die Summe sämtlicher Erlöse und Aufwendungen aus grenzüberschreitenden Versicherungsdienstleistungen („Eigengeschäft“ gemäß 5. Abschnitt) in dem, der Meldeperiode vorangegangenen Kalenderjahr.
+§ 36. Die Meldegrenze beträgt 20 000 000 EUR für die Summe sämtlicher Erlöse und Aufwendungen aus grenzüberschreitenden Versicherungsdienstleistungen („Eigengeschäft“ gemäß 5. Abschnitt).
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40239529","since":"2022-01-01"} -->
+<!-- {"label":"§ 37","id":"NOR40268420","since":"2025-03-01","amended_by":"BGBl. II Nr. 14/2025"} -->
 
 **Meldeperiode und Meldungslegung**
 § 37. (1) Die Meldungen sind quartalsweise an die OeNB zu erstatten.
-(2) Die Meldeperiode ist das Kalenderquartal, dem die erbrachte oder bezogene Dienstleistung zuzurechnen ist.
+(2) Die Meldeperiode ist das Kalenderquartal, in dem die erbrachte oder bezogene Dienstleistung fakturiert wurde.
 (3) Die Meldung über das abgelaufene Kalenderquartal ist spätestens am 15. Kalendertag des dem Kalenderquartal unmittelbar nachfolgenden Monats zu erstatten.
 
 ## § 38
@@ -438,7 +436,7 @@ zu melden.
 § 40. Mit Inkrafttreten dieser Verordnung tritt die Meldeverordnung ZABIL-DL 1/2012 der Oesterreichischen Nationalbank betreffend die statistische Erfassung des grenzüberschreitenden Dienstleistungsverkehrs vom 12. September 2012 (verlautbart im Amtsblatt zur Wiener Zeitung Nr. 186 vom 25. September 2012) außer Kraft. Sie ist letztmalig auf quartalsweise und monatliche Meldungen anzuwenden, deren Meldeperiode am 31. Dezember 2021 endet und auf jährliche Meldungen, deren Meldeperiode am 31. Dezember 2020 endet.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40239534","since":"2022-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40268422","since":"2025-03-01","amended_by":"BGBl. II Nr. 14/2025"} -->
 
 **Anlage zur Meldeverordnung ZABIL-DL 1/2022 der Oesterreichischen Nationalbank betreffend die statistische Erfassung grenzüberschreitender Dienstleistungen (Einzelpositionen der Leistungen und Übertragungen)**
 - 1. Vergütung für Dienstleistungen im Rahmen der Lohnveredelung
@@ -474,11 +472,13 @@ zu melden.
   - 4.1 Bauleistungen im Ausland
   - 4.2 Bauleistungen im Inland
 - 5. Versicherungsdienstleistungen
-  - 5.1 Frachtversicherungen (verdiente Prämien, abgegrenzte Leistungen)
-  - 5.2 Sonstige Direktversicherungen (verdiente Prämien, abgegrenzte Leistungen)
-  - 5.3 Versicherungsnebenleistungen
-  - 5.4 Pensionskassen (verdiente Prämien, abgegrenzte Leistungen)
-  - 5.5 Standardisierte Garantien (verdiente Prämien, abgegrenzte Leistungen)
+  - 5.1 Lebensversicherung (verdiente Prämien, abgegrenzte Leistungen)
+  - 5.2 Frachtversicherungen (verdiente Prämien, abgegrenzte Leistungen)
+  - 5.3 Sonstige Direktversicherungen (verdiente Prämien, abgegrenzte Leistungen)
+  - 5.4 Rückversicherung
+  - 5.5 Versicherungsnebenleistungen
+  - 5.6 Pensionskassen (verdiente Prämien, abgegrenzte Leistungen)
+  - 5.7 Standardisierte Garantien (verdiente Prämien, abgegrenzte Leistungen)
 - 6. Explizit verrechnete und andere Finanzdienstleistungen
   - 6.1 Gebühren für Wertpapierleihe und Goldleihe
   - 6.2 Brutto-Transaktionsvolumen aus dem Verkauf von Wertpapieren an ausländische Geschäftspartner
