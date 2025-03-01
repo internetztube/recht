@@ -238,6 +238,14 @@ eingegangen wurde, gilt eine befristete Fortsetzung des Dienstverhältnisses nic
 - 2. durch Erklärung der oder des Vertragsbediensteten.
 (7) Telearbeit kann auch anlassbezogen, für bestimmte dienstliche Aufgaben und tageweise vereinbart werden, wobei von der in Abs. 1 genannten Voraussetzung der Regelmäßigkeit abgewichen werden kann.
 
+## § 5d
+<!-- {"label":"§ 5d","id":"NOR40265657","since":"2025-03-01","amended_by":"BGBl. I Nr. 143/2024"} -->
+
+**Nebentätigkeit**
+§ 5d. (1) Mit einer oder einem Vertragsbediensteten kann vereinbart werden, dass ihr oder ihm ohne unmittelbaren Zusammenhang mit den dienstlichen Aufgaben, die ihr oder ihm nach diesem Bundesgesetz obliegen, weitere Tätigkeiten für den Bund in einem anderen Wirkungskreis übertragen werden.
+(2) Eine Nebentätigkeit liegt auch vor, wenn die oder der Vertragsbedienstete auf Veranlassung ihrer oder seiner Personalstelle eine Funktion in Organen einer juristischen Person des privaten Rechts ausübt, deren Anteile ganz oder teilweise im Eigentum des Bundes stehen.
+(3) Die oder der Vertragsbedienstete, die oder der eine Teilzeitbeschäftigung gemäß § 20 Abs. 1 bis 3 oder § 20c oder nach MSchG oder VKG in Anspruch nimmt, darf eine Nebentätigkeit nur ausüben, wenn und insoweit die oberste Personalstelle dies genehmigt. Die Genehmigung ist zu versagen, wenn die Ausübung der Nebentätigkeit dem Grund der Teilzeitbeschäftigung widerstreitet.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12116807","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
@@ -579,7 +587,7 @@ Der Wiedereingliederungsplan muss bei der Gestaltung der Wiedereingliederungstei
 (2) § 12f GehG ist sinngemäß anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40267099","since":"2025-01-01","amended_by":"BGBl. I Nr. 155/2024"} -->
+<!-- {"label":"§ 22","id":"NOR40267098","since":"2025-03-01","amended_by":"BGBl. I Nr. 155/2024"} -->
 
 **Nebengebühren, Zulagen und Vergütungen**
 § 22. (1) Für die Nebengebühren, den Fahrtkostenzuschuss, die ökologische und nachhaltige Mobilitätsförderung für kurze Wegstrecken und die Jubiläumszuwendung gelten die einschlägigen Bestimmungen für die Bundesbeamten sinngemäß. Die Jubiläumszuwendung für den teilbeschäftigten Vertragsbediensteten ist jedoch nach jenem Teil des seiner Einstufung entsprechenden Monatsentgeltes zu bemessen, der seinem durchschnittlichen Beschäftigungsausmaß in seinem bisherigen Dienstverhältnis entspricht. Dem Übertritt oder der Versetzung in den Ruhestand im Sinne des § 20c GehG ist das Enden des Dienstverhältnisses gleichzuhalten, wenn zum Zeitpunkt des Endens die Anspruchsvoraussetzungen auf eine Pensionsleistung nach § 253 oder § 253b in der am 31. Dezember 2003 geltenden Fassung in Verbindung mit § 607 Abs. 10 ASVG erfüllt sind. Die §§ 15a, 16 und 17 GehG sind auf alle Fälle von Teilbeschäftigungen anzuwenden. § 20c Abs. 6 des Gehaltsgesetzes 1956 ist auf Vertragsbedienstete nicht anzuwenden.
