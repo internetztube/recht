@@ -147,9 +147,10 @@ zu erarbeiten.
 - 3. die Verleihung nicht länger als vier Jahre zurückliegt oder innerhalb von drei Monaten vor Ablauf dieser Frist ein Antrag auf Weiterführung des Gütesiegels gestellt wird.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40136922","since":"2012-04-01"} -->
+<!-- {"label":"§ 12","id":"NOR40268595","since":"2025-03-01","amended_by":"BGBl. II Nr. 33/2025"} -->
 
 **3. Abschnitt**
 **Schlussbestimmung**
 **In-Kraft-Treten**
-§ 12. Diese Verordnung tritt mit 1. April 2012, jedoch nicht vor Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
+§ 12. (1) Diese Verordnung tritt mit 1. April 2012, jedoch nicht vor Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
+(2) § 2 Abs. 4 in der Fassung BGBl. II Nr. 33/2025 tritt mit 15. April 2025 in Kraft.
