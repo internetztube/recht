@@ -366,7 +366,7 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 (5) An allgemein bildenden höheren Schulen kann bis einschließlich des Schuljahres 2028/29 anstelle der abschließende Arbeit gemäß Abs. 3 Z 1 lit. b eine weitere Klausurarbeit gemäß Abs. 3 Z 1 oder eine weitere mündliche Teilprüfung gemäß Abs. 3 Z 2 abgelegt werden. In der Verordnung gemäß Abs. 4 ist ein Datum festzulegen, bis zu welchem die Prüfungskandidatin oder der -kandidat der Schulleitung schriftlich bekannt zu geben hat, ob sie oder er eine abschließende Arbeit verfassen oder eine weitere (zusätzliche) schriftliche Klausurarbeit oder mündliche Teilprüfung ablegen will. Die Anmeldezahlen sind an die Bildungsdirektionen zu melden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40247619","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
+<!-- {"label":"§ 34","id":"NOR40264641","since":"2025-03-01","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Prüfungskommission**
 § 34. (1) Bei der Vorprüfung gehören den Prüfungskommissionen der einzelnen Prüfungsgebiete als Mitglieder an:
@@ -378,7 +378,7 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
   - a) die Schulleiterin oder der Schulleiter (Schulleitung) oder
   - b) die Schulleitung einer anderen Schule oder
   - c) eine Abteilungsvorständin oder ein Abteilungsvorstand,
-- 2. der Fachvorstand oder wenn kein Fachvorstand bestellt ist, eine vom Schulleiter zu bestellende fachkundige Lehrperson oder der Studienkoordinator oder die Studienkoordinatorin,
+- 2. die Schulleitung, wenn sie nicht gemäß Z 1 zum Vorsitz bestellt wurde, der Fachvorstand oder wenn kein Fachvorstand bestellt ist, eine vom Schulleiter zu bestellende fachkundige Lehrperson oder der Studienkoordinator oder die Studienkoordinatorin,
 - 3. jene Lehrperson, welche die abschließende Arbeit gemäß § 33 Abs. 3 Z 1 betreut hat oder den das jeweilige Prüfungsgebiet der Klausurprüfung oder der mündlichen Prüfung bildenden Unterrichtsgegenstand in der betreffenden Klasse unterrichtet hat (Prüfer), und
 - 4. bei Prüfungsgebieten der mündlichen Prüfung sowie bei mündlichen Kompensationsprüfungen der Klausurprüfung eine von der Schulleitung zu bestimmende fachkundige Lehrperson, beim Prüfungsgebiet „Religion“ eine Religionslehrperson (Beisitzender).
 Wenn für ein Prüfungsgebiet mehrere Lehrpersonen als Prüferin oder Prüfer gemäß Z 3 in Betracht kommen, hat die Schulleitung einen, wenn es die fachlichen Anforderungen erfordern jedoch höchstens zwei fachkundige Lehrpersonen als Prüferin oder Prüfer zu bestellen. Bei Bestellung von zwei Personen kommt diesen gemeinsam eine Stimme zu und erfolgt im Fall einer mündlichen Prüfung oder einer mündlichen Kompensationsprüfung keine Bestellung eines Beisitzers oder einer Beisitzerin gemäß Z 4. Wenn für ein Prüfungsgebiet keine fachkundige Lehrperson bzw. Religionslehrperson als Beisitzerin oder Beisitzer gemäß Z 4 zur Verfügung steht, hat die zuständige Schulbehörde eine fachkundige Lehrperson bzw. Religionslehrperson einer anderen Schule als Beisitzerin oder Beisitzer zu bestellen.
