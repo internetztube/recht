@@ -47,24 +47,24 @@ hinsichtlich der Bekämpfung der Blauzungenkrankheit.
 § 3. Österreich setzt im Sinne von Art. 82 Abs. 3 der delegierten Verordnung (EU) 2020/689 den Status „seuchenfrei“ für die Blauzungenkrankheit für die Gebiete in der Blauzungenzone aus.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40265173","since":"2024-09-14"} -->
+<!-- {"label":"§ 4","id":"NOR40268552","since":"2025-03-01","amended_by":"BGBl. II Nr. 29/2025"} -->
 
 **2. Abschnitt**
 **Behördliche Maßnahmen bei Seuchenverdacht und Bestätigung der Blauzungenkrankheit in Betrieben**
 **Maßnahmen bei Seuchenverdacht**
-§ 4. Nach der Meldung des Verdachts der Blauzungenkrankheit gemäß § 36 des Tiergesundheitsgesetzes 2024 (TGG 2024), BGBl. I Nr. 53/2024 hat der Tierhalter unverzüglich die Erfassung und Zählung aller Tiere des Bestandes unter Angabe der Anzahl bereits verendeter, infizierter oder ansteckungsverdächtiger Tiere vorzunehmen; diese Zählung ist laufend auf den neuesten Stand zu bringen, um alle im Verdachtszeitraum geborenen oder verendeten Tiere zu erfassen; diese Daten sind der amtlichen Tierärztin bzw. dem amtlichen Tierarzt auf Verlangen vorzulegen und können bei jeder Kontrolle überprüft werden.
+§ 4. (1) Nach der Meldung des Verdachts der Blauzungenkrankheit gemäß § 36 des Tiergesundheitsgesetzes 2024 (TGG 2024), BGBl. I Nr. 53/2024 hat der Tierhalter unverzüglich die Erfassung und Zählung aller Tiere des Bestandes unter Angabe der Anzahl bereits verendeter, infizierter oder ansteckungsverdächtiger Tiere vorzunehmen; diese Zählung ist laufend auf den neuesten Stand zu bringen, um alle im Verdachtszeitraum geborenen oder verendeten Tiere zu erfassen; diese Daten sind der amtlichen Tierärztin bzw. dem amtlichen Tierarzt auf Verlangen vorzulegen und können bei jeder Kontrolle überprüft werden.
 (2) Wenn dies aus veterinärfachlichen Gründen erforderlich ist, kann die Behörde auch in Betrieben, in denen ein Verdacht auf einen Ausbruch der Blauzungenkrankheit besteht, Maßnahmen gemäß § 5 anordnen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40265174","since":"2024-09-14"} -->
+<!-- {"label":"§ 5","id":"NOR40268553","since":"2025-03-01","amended_by":"BGBl. II Nr. 29/2025"} -->
 
 **Maßnahmen bei Seuchenausbruch**
 § 5. (1) Nach Feststellung des Ausbruchs der Blauzungenkrankheit kann die Bezirksverwaltungsbehörde die Maßnahmen gemäß § 4 einleiten oder veranlassen. Zudem kann die Behörde mittels Bescheid eine Betriebssperre mit einer oder mehreren der folgenden Anordnungen erlassen:
-- 1. Die Verbringung von empfänglichen Tieren aus dem gesperrten Betrieb ist ohne vorherige Genehmigung durch die amtliche Tierärztin bzw. den amtlichen Tierarzt verboten.
+- 1. Die Verbringung von empfänglichen Tieren aus dem gesperrten Betrieb ist ohne vorherige bescheidmäßige Genehmigung gemäß Abs. 2 durch die Behörde verboten.
 - 2. Das Einbringen von empfänglichen Tieren in den gesperrten Betrieb ist verboten.
 - 3. Es ist der Tierhalterin bzw. dem Tierhalter aufzutragen, dass eine ehestmögliche Behandlung klinisch erkrankter Tiere durch eine Tierärztin bzw. einen Tierarzt zu erfolgen hat.
 - 4. Die Tierhalterin bzw. der Tierhalter hat nach Anzeige des Verdachts oder Ausbruchs von Bluetongue die amtliche Tierärztin bzw. den amtlichen Tierarzt im Falle des Verendens eines Tieres einer empfänglichen Art unverzüglich davon zu unterrichten, um der amtlichen Tierärztin bzw. dem amtlichen Tierarzt die Möglichkeit zur Vornahme einer Untersuchung zu geben.
-(2) Die amtliche Tierärztin bzw. der amtliche Tierarzt kann eine Ausnahme vom Verbringungsverbot des Abs. 1 Z 1 sowie Abs. 5 nur dann gestatten, wenn die zu verbringenden Tiere keine klinischen Symptome der Blauzungenkrankheit zeigen, eine Ansteckung anderer Tiere durch die vom Betrieb zu verbringenden Tiere ausgeschlossen, wie insbesondere durch Vektorenschutz, eine Impfung eine PCR-Untersuchung ist und die Tiere nicht aus der Blauzungenzone verbracht werden.
+(2) Die Behörde kann eine Ausnahme vom Verbringungsverbot des Abs. 1 Z 1 sowie Abs. 5 nur dann gestatten, wenn die zu verbringenden Tiere keine klinischen Symptome der Blauzungenkrankheit zeigen, eine Ansteckung anderer Tiere durch die vom Betrieb zu verbringenden Tiere ausgeschlossen ist (beispielsweise durch Vektorenschutz, einer Impfung oder einer PCR-Untersuchung) und die Tiere nicht aus der Blauzungenzone verbracht werden.
 (3) In Fällen, bei denen eine Heilung klinisch erkrankter Tiere auf Grund des schweren Krankheitsverlaufes trotz einer nach Abs. 1 Z 3 angeordneten Behandlung ausgeschlossen erscheinen würde, kann von der Behörde die tierschutzgerechte Tötung angeordnet werden.
 (4) Weiters hat bei einem Seuchenausbruch die Behörde folgende Maßnahmen anzuordnen, sofern dies zweckmäßig und erforderlich ist, um eine Ausbreitung der Seuche zu verhindern:
 - 1. Die Tiere sind zu den Zeiten, zu denen die Vektoren aktiv sind, in Stallungen unterzubringen, sofern die erforderlichen Mittel für die Durchführung dieser Maßnahme, d.h. insbesondere ausreichend große und dafür geeignete Stallungen, verfügbar sind.
@@ -79,16 +79,16 @@ hinsichtlich der Bekämpfung der Blauzungenkrankheit.
 (2) Die Behörde hat für eine geeignete Kennzeichnung und Kundmachung der von Maßnahmen gemäß §§ 4 und 5 betroffenen Gebiete sowie für eine geeignete Information der Bevölkerung über die dort geltenden Restriktionsmaßnahmen zu sorgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40265176","since":"2024-09-14"} -->
+<!-- {"label":"§ 7","id":"NOR40268554","since":"2025-03-01","amended_by":"BGBl. II Nr. 29/2025"} -->
 
 **Aufhebung der Betriebssperre**
 § 7. (1) Betriebssperren nach § 4 Abs. 2 oder § 5 sind von der Behörde aufzuheben, sobald:
 - 1. gegebenenfalls die nach § 5 durchzuführenden Untersuchungen abgeschlossen sind,
 - 2. im Bestand keine Tiere mit klinischen Symptomen der Blauzungenkrankheit vorhanden sind,
 - 3. bei keinem Tier im Betrieb ein Erreger nachgewiesen werden kann und
-- 3. allenfalls erforderliche Maßnahmen nach § 5 Abs. 4 angeordnet wurden.
+- 4. allenfalls erforderliche Maßnahmen nach § 5 Abs. 4 angeordnet wurden.
 (2) Abweichend von Abs. 1 sind Einzeltiersperren nach § 5 Abs. 5 aufzuheben, sobald der Erreger nicht mehr nachgewiesen werden kann.
-(3) Ebenso können Sperren nach § 4 Abs. 2 oder 5 aufgehoben werden, wenn sich keine empfänglichen Tiere mehr im Betrieb befinden oder sich dieser Betrieb in einer Blauzungenzone befindet.
+(3) Ebenso können Sperren nach § 4 Abs. 2 oder § 5 aufgehoben werden, wenn sich keine empfänglichen Tiere mehr im Betrieb befinden oder sich dieser Betrieb in einer Blauzungenzone befindet.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40265177","since":"2024-09-14"} -->
@@ -124,16 +124,26 @@ zur Blauzungenzone erklärt.
 (2) Verbringungen empfänglicher Arten in einen anderen Mitgliedstaat der Europäischen Union erfolgen nach den Bestimmungen der delegierten Verordnung (EU) 2020/688.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40265180","since":"2024-09-14"} -->
+<!-- {"label":"§ 11","id":"NOR40268555","since":"2025-03-01","amended_by":"BGBl. II Nr. 29/2025"} -->
 
 **Impfungen**
 § 11. (1) Auf Wunsch der Tierhalterin bzw. des Tierhalters können empfängliche Tiere aus Gründen des Tierschutzes oder auf Grund handelsrelevanter Überlegungen einer Impfung gegen die Blauzungenkrankheit unterzogen werden, sofern
-- 1. die Impfung ausschließlich gegen einen oder mehrere in Anlage 2 gelistete Serotypen durchgeführt und
-- 2. ein für die Tierart nach den Vorschriften der Verordnung (EU) 2019/6 über Tierarzneimittel, ABl. Nr. L 4 vom 07.01.2019 S. 43, zuletzt geändert durch die delegierte Verordnung (EU) 2023/183, ABl. Nr. L 26 vom 30.01.2023 S. 7, zuletzt berichtigt durch die Berichtigung ABl. Nr. L 151 vom 02.06.2022 S. 74, zulässiger Impfstoff verwendet wird
-- 3. die Tiere über eine Einzeltierkennzeichnung verfügen.
+- 1. die Impfung ausschließlich gegen einen oder mehrere in Anlage 2 gelistete Serotypen durchgeführt,
+- 2. ein für die Tierart nach den Vorschriften der Verordnung (EU) 2019/6 über Tierarzneimittel, ABl. Nr. L 4 vom 07.01.2019 S. 43, zuletzt geändert durch die delegierte Verordnung (EU) 2023/183, ABl. Nr. L 26 vom 30.01.2023 S. 7, zuletzt berichtigt durch die Berichtigung ABl. Nr. L 151 vom 02.06.2022 S. 74, zulässiger Impfstoff verwendet wird und
+- 3. die Tiere nach den Vorschriften der delegierten Verordnung (EU) 2019/2035 hinsichtlich Vorschriften für Betriebe, in denen Landtiere gehalten werden, und für Brütereien sowie zur Rückverfolgbarkeit von bestimmten gehaltenen Landtieren und von Bruteiern ABl. Nr. L 314 vom 05.12.2019 S. 115, zuletzt geändert durch die delegierte Verordnung (EU) 2023/590, ABl. Nr. L 79 vom 17.03.2023 S. 46, zuletzt berichtigt durch die Berichtigung ABl. Nr. 267 vom 14.08.2020 S. 6, in Verbindung mit der Tierkennzeichnungs- und Registrierungsverordnung 2009, BGBl. II Nr. 291/2009, in der jeweils geltenden Fassung, gekennzeichnet sind.
 (2) Gemäß § 29 Abs. 4 TGG 2024 hat die behandelnde Tierärztin bzw. der behandelnde Tierarzt die beabsichtigte Impfung der zuständigen Behörde zeitgerecht im Voraus sowie unmittelbar nach deren Durchführung zur Kenntnis zu bringen. Über durchgeführte Impfungen ist mittels VIS eine vollständige Dokumentation zu führen.
 (3) Die Anzahl der in einem Kalenderjahr durchgeführten Impfungen gemäß Abs. 1 ist dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz vom Landeshauptmann bis längstens 30. April des Folgejahres bekanntzugeben.
 (4) Impfungen mit abgeschwächten Lebendimpfstoffen sind verboten.
+
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR40268557","since":"2025-03-01","amended_by":"BGBl. II Nr. 29/2025"} -->
+
+**Amtliches Impfprogramm**
+§ 11a. (1) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz kann ein amtliches Impfprogramm gegen die Blauzungenkrankheit zur Sicherstellung einer einheitlichen Durchführung und Dokumentation der Impfung in den Amtlichen Verbraucher- und Veterinärnachrichten veröffentlichen.
+(2) In diesem Programm werden nähere Inhalte über die praktische Durchführung, die erforderliche Dokumentation sowie die erforderliche Mithilfe des Tierhalters bzw. der Tierhalterin festgelegt.
+(3) Die administrative Durchführung des Impfprogrammes gemäß Abs. 1 wird gemäß § 64 Abs. 3 des Tierarzneimittelgesetzes (TAMG), BGBl. I Nr. 186/2023, in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2024, an die gemäß § 64 Abs. 2 TAMG von den Landeshauptleuten anerkannten Tiergesundheitsdienste übertragen.
+(4) Für die Durchführung der Impfung am Betrieb und der entsprechenden Dokumentation im VIS sind in dem Programm gemäß Abs. 1 TGD-Tierärztinnen oder TGD-Tierärzte im Sinne des § 2 Z 8 der Tiergesundheitsdienst-Verordnung 2009, BGBl. II Nr. 434/2009, heranzuziehen. Im Rahmen ihrer Aufgaben haben diese den Vor- und Zunamen, die Kontaktdaten und die jeweiligen Tiere des betroffenen Tierhalters bzw. der betroffenen Tierhalterin über das VIS zu verarbeiten.
+(5) Etwaige Abgeltungsbeträge für die Dokumentation der Impfung können im amtlichen Impfprogramm festgelegt werden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40265181","since":"2024-09-14"} -->
@@ -144,10 +154,11 @@ zur Blauzungenzone erklärt.
 § 12. Die Bluetongue-Bekämpfungsverordnung 2013, BGBl. II Nr. 287/2013, zuletzt geändert durch die Verordnung BGBl. II Nr. 202/2024, tritt im Zeitpunkt des Inkrafttretens dieser Verordnung außer Kraft.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40265182","since":"2024-09-14"} -->
+<!-- {"label":"§ 13","id":"NOR40268556","since":"2025-03-01","amended_by":"BGBl. II Nr. 29/2025"} -->
 
 **Inkrafttretensbestimmung**
-§ 13. Diese Verordnung tritt im Zeitpunkt ihrer Kundmachung im Bundesgesetzblatt in Kraft.
+§ 13. (1) Diese Verordnung tritt im Zeitpunkt ihrer Kundmachung im Bundesgesetzblatt in Kraft.
+(2) Das Inhaltsverzeichnis, § 4 Abs. 1, § 5 Abs. 1 Z 1 und Abs. 2, § 7 Abs. 1 und 3, § 11 Abs. 1 und § 11a in der Fassung der Verordnung BGBl. II Nr. 29/2025 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40265183","since":"2024-09-14"} -->
