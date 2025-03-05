@@ -13,7 +13,7 @@ language_status: "official"
 # Krankenversicherung für Personen gemäß § 9 ASVG
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40242913","since":"2022-03-12","amended_by":"BGBl. II Nr. 104/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40219933","since":"2025-03-05","amended_by":"BGBl. II Nr. 419/2019"} -->
 
 **Personenkreis**
 § 1. Nachstehend bezeichnete Gruppen von Personen sind gemäß § 9 ASVG. in die Krankenversicherung einbezogen, wenn diese Personen ihren Wohnsitz im Inland haben und nicht schon nach anderer gesetzlicher Vorschrift in der Krankenversicherung pflichtversichert sind:
@@ -39,7 +39,7 @@ language_status: "official"
 - 21. Ukrainische Staatsangehörige und weitere Personen, die ab dem 24. Februar 2022 wegen der kriegerischen Ereignisse in der Ukraine vorübergehend in Österreich aufgenommen werden, sofern sie nicht bereits nach einer anderen Bestimmung dieser Verordnung in die Krankenversicherung einbezogen sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40242914","since":"2022-03-12","amended_by":"BGBl. II Nr. 104/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40242920","since":"2025-03-05","amended_by":"BGBl. II Nr. 262/2010"} -->
 
 **Beginn und Ende der Pflichtversicherung**
 § 2. (1) Die Pflichtversicherung beginnt, soweit sie nicht schon auf Grund der bisher geltenden Vorschriften bestanden hat,
@@ -54,7 +54,7 @@ language_status: "official"
 - j) für die im § 1 Z 14 genannten Personen mit der Zuerkennung der italienischen Rentenleistung, frühestens mit dem 1. September 1975, wenn sie jedoch ihren Wohnsitz in Salzburg haben, frühestens mit dem 1. September 1976,
 - k) für die im § 1 Z 15 genannten Personen mit dem Anfall der Pensionsleistung, frühestens mit dem 1. Juli 1980,
 - l) für die im § 1 Z 17 genannten Personen mit dem Tag der Aufnahme in die Bundesbetreuung, frühestens mit dem 1. Jänner 1992,
-- m) für die im § 1 Z 18 und 21 genannten Personen mit dem Tag der Ankunft im Bundesgebiet,
+- m) für die im § 1 Z 18 genannten Personen mit dem Tag der Ankunft im Bundesgebiet,
 - n) für die im § 1 Z 19 genannten Personen mit dem Tag der Aufnahme in die Grundversorgung,
 - o) für die im § 1 Z 20 genannten Personen mit dem ersten Tag des Zeitraumes, für den eine in § 1 Z 20 genannte Leistung zuerkannt wird.
 (2) Die Pflichtversicherung endet, soweit sie nicht schon auf Grund des Beginnes einer Pflichtversicherung in der Krankenversicherung nach anderer gesetzlicher Vorschrift geendet hat:
@@ -66,22 +66,22 @@ language_status: "official"
 - g) für die im § 1 Z 7, 10, 12 bis 14 genannten Personen mit dem Ablauf des Monates, in dem die betreffende laufende Leistung eingestellt wird,
 - h) für die im § 1 Z 8, 9 und 11 genannten Personen mit dem Tag des Ausscheidens aus dem Ausbildungsverhältnis,
 - i) für die im § 1 Z 17 genannten Personen mit dem Ende der Bundesbetreuung,
-- j) für die im § 1 Z 18 und 21 genannten Personen mit dem Tag des Verlassens des Bundesgebietes,
+- j) für die im § 1 Z 18 genannten Personen mit dem Tag des Verlassens des Bundesgebietes,
 - k) für die im § 1 Z 19 genannten Personen mit dem Tag der Abmeldung aus der Grundversorgung,
 - l) für die im § 1 Z 20 genannten Personen mit dem letzten Tag des Zeitraumes, für den eine in § 1 Z 20 genannte Leistung zuerkannt wird.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40242915","since":"2022-03-12","amended_by":"BGBl. II Nr. 104/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40242921","since":"2025-03-05","amended_by":"BGBl. II Nr. 419/2019"} -->
 
 **Zuständigkeit**
 § 3. (1) Zur Durchführung der Krankenversicherung für die im § 1 Z 1 bis 6 sowie 8 bis 21 genannten Personen ist die Österreichische Gesundheitskasse zuständig.
 (2) Zur Durchführung der Krankenversicherung für die im § 1 Z 7 genannten Personen ist bei Vorschüssen der Pensionsversicherungsanstalt die Österreichische Gesundheitskasse, bei Vorschüssen der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau die betreffende Anstalt zuständig; bei Bezug von mehreren Vorschüssen richtet sich die Zuständigkeit nach dem höheren (höchsten) Bezug.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40242916","since":"2022-03-12","amended_by":"BGBl. II Nr. 104/2022"} -->
+<!-- {"label":"§ 4","id":"NOR40242922","since":"2025-03-05","amended_by":"BGBl. II Nr. 262/2010"} -->
 
 **Meldungen**
-§ 4. (1) Für die Meldungen der im § 1 Z 1 bis 6 und 8 bis 21 genannten Gruppen von Personen gelten die Bestimmungen der §§ 33 und 34 ASVG., für die Meldungen der im § 1 Z 7 genannten Personen die Bestimmungen des § 38 ASVG. entsprechend.
+§ 4. (1) Für die Meldungen der im § 1 Z 1 bis 6 und 8 bis 20 genannten Gruppen von Personen gelten die Bestimmungen der §§ 33 und 34 ASVG., für die Meldungen der im § 1 Z 7 genannten Personen die Bestimmungen des § 38 ASVG. entsprechend.
 (2) Die in den §§ 33 und 34 ASVG angeführten Pflichten obliegen:
 - a) für die im § 1 Z 1 genannten Personen dem örtlich zuständigen Landesarbeitsamt,
 - b) für die im § 1 Z 2 und Z 3 genannten Personen dem Bundesrechenamt,
@@ -97,12 +97,12 @@ language_status: "official"
 - l) für die im § 1 Z 15 genannten Personen, soweit der Pensionsaufwand vom Bund zu tragen ist, dem Bundesrechenamt, ansonsten der Austria Tabakwerke AG,
 - m) für die im § 1 Z 16 genannten Personen der Fonds der Wiener Kaufmannschaft,
 - n) für die im § 1 Z 17 genannten Personen der jeweils zuständigen Bundesbetreuungsstelle,
-- o) für die im § 1 Z 18 und 21 genannten Personen dem Bundesministerium für Inneres,
+- o) für die im § 1 Z 18 genannten Personen dem Bundesministerium für Inneres,
 - p) für die im § 1 Z 19 genannten Personen, soweit sie von einem Bundesland aufgenommen oder betreut werden, diesem Bundesland, sonst dem Bundesministerium für Inneres,
 - q) für die im § 1 Z 20 genannten Personen dem zuständigen Träger der Sozialhilfe.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40242917","since":"2022-03-12","amended_by":"BGBl. II Nr. 104/2022"} -->
+<!-- {"label":"§ 5","id":"NOR40242923","since":"2025-03-05","amended_by":"BGBl. II Nr. 529/2021"} -->
 
 **Beiträge**
 § 5. (1) Als Beitragsgrundlage je Kalendertag gilt für die im § 1 Z 1 bis 19 und 21 genannten Personen ein Betrag in der halben Höhe, wie er gemäß § 44 Abs. 6 des Allgemeinen Sozialversicherungsgesetzes für die im § 44 Abs. 6 lit. a dieses Gesetzes bezeichneten Personen im jeweiligen Beitragsjahr als täglicher Arbeitsverdienst anzunehmen ist.
@@ -114,7 +114,7 @@ language_status: "official"
 (5) Beitragszeitraum ist der Kalendermonat; er ist einheitlich mit 30 Kalendertagen anzunehmen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40242918","since":"2022-03-12","amended_by":"BGBl. II Nr. 104/2022"} -->
+<!-- {"label":"§ 6","id":"NOR40242924","since":"2025-03-05","amended_by":"BGBl. II Nr. 419/2019"} -->
 
 **Entrichtung der Beiträge**
 § 6. (1) Die Beiträge sind für die im § 1 Z 1 genannten Personen aus den Mitteln der Arbeitslosenversicherung, für die im § 1 Z 6 genannten Personen von der Schwesternvereinigung,Caritas Socialis`, für die im § 1 Z 8 genannten Personen von der Stadt Wien, für die im § 1 Z 9 genannten Personen vom Verein Evangelische Diakonissen-Anstalt Gallneukirchen und für die im § 1 Z 11 genannten Personen von der Stadt Graz zur Gänze zu tragen.
