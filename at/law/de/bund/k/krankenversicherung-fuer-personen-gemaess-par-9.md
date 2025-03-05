@@ -36,7 +36,7 @@ language_status: "official"
 - 18. aus dem Kosovo vertriebene Personen, die vorübergehend in Österreich aufgenommen werden;
 - 19. unterstützungswürdige hilfs- und schutzbedürftige Fremde nach Art. 2 der Vereinbarung gemäß Art. 15a B-VG über gemeinsame Maßnahmen zur vorübergehenden Grundversorgung für hilfs- und schutzbedürftige Fremde;
 - 20. Bezieherinnen und Bezieher einer Leistung der Sozialhilfe oder der Bedarfsorientierten Mindestsicherung nach den in Ausführung der Vereinbarung zwischen dem Bund und den Ländern gemäß Art. 15a B-VG über eine bundesweite Bedarfsorientierte Mindestsicherung beschlossenen Sozialhilfe- oder Mindestsicherungsgesetzen der Länder mit Ausnahme der nach § 19a ASVG selbstversicherten Personen sowie der anspruchsberechtigten Angehörigen einer nach einer anderen Bestimmung pflichtversicherten Person;
-- 21. Ukrainische Staatsangehörige und weitere Personen, die ab dem 24. Februar 2022 wegen der kriegerischen Ereignisse in der Ukraine vorübergehend in Österreich aufgenommen werden, sofern sie nicht bereits nach einer anderen Bestimmung dieser Verordnung in die Krankenversicherung einbezogen sind.
+(Anm.: Z 21 mit Ablauf des 4.3.2025 außer Kraft getreten)
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40242920","since":"2025-03-05","amended_by":"BGBl. II Nr. 262/2010"} -->
@@ -74,7 +74,7 @@ language_status: "official"
 <!-- {"label":"§ 3","id":"NOR40242921","since":"2025-03-05","amended_by":"BGBl. II Nr. 419/2019"} -->
 
 **Zuständigkeit**
-§ 3. (1) Zur Durchführung der Krankenversicherung für die im § 1 Z 1 bis 6 sowie 8 bis 21 genannten Personen ist die Österreichische Gesundheitskasse zuständig.
+§ 3. (1) Zur Durchführung der Krankenversicherung für die im § 1 Z 1 bis 6 sowie 8 bis 20 genannten Personen ist die Österreichische Gesundheitskasse zuständig.
 (2) Zur Durchführung der Krankenversicherung für die im § 1 Z 7 genannten Personen ist bei Vorschüssen der Pensionsversicherungsanstalt die Österreichische Gesundheitskasse, bei Vorschüssen der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau die betreffende Anstalt zuständig; bei Bezug von mehreren Vorschüssen richtet sich die Zuständigkeit nach dem höheren (höchsten) Bezug.
 
 ## § 4
@@ -126,7 +126,7 @@ language_status: "official"
 - e) für die im § 1 Z 15 genannten Personen, soweit der Pensionsaufwand vom Bund zu tragen ist, von diesem und soweit der Pensionsaufwand von der Austria Tabakwerke AG zu tragen ist, von dieser,
 - f) für die im § 1 Z 16 genannten Personen vom Fonds der Wiener Kaufmannschaft.
 (3) Die zur Entrichtung der Beiträge nach Abs. 2 verpflichteten Stellen haben von jeder an eine der im § 1 Z 2, 3, 12 und 15 genannten Personen zur Auszahlung gelangenden Leistung mit Ausnahme von Sonderzahlungen einen Betrag in der Höhe von 3 vH der Beitragsgrundlage (§ 5 Abs. 1) einzubehalten, wenn und solange sich der in Betracht kommende Leistungsempfänger ständig im Inland aufhält. Diese Beitragsanteile des/der Versicherten sind gemeinsam mit den übrigen Beitragsanteilen an die Österreichische Gesundheitskasse abzuführen.
-(4) Für die im § 1 Z 10, 13, 17 und 18 sowie 21 genannten Personen sind die Beiträge zur Gänze vom Bund zu tragen.
+(4) Für die im § 1 Z 10, 13, 17 und 18 genannten Personen sind die Beiträge zur Gänze vom Bund zu tragen.
 (5) Für die im § 1 Z 14 genannten Personen sind die Beiträge zur Gänze von dem Bundesland zu tragen, in dessen Bereich der Wohnsitz des Versicherten gelegen ist.
 (6) Der Fonds der Wiener Kaufmannschaft hat von jedem an eine der im § 1 Z 16 genannten Personen zur Auszahlung gelangenden Ruhegenuß einen Betrag in der Höhe von 5,25 vH der Beitragsgrundlage (§ 5 Abs. 1) einzubehalten. Der Beitragsanteil des Versicherten ist gemeinsam mit dem übrigen Beitragsanteil an die zuständige Gebietskrankenkasse abzuführen.
 (7) Die Beiträge für die im § 1 Z 19 genannten Personen sind, soweit diese von einem Bundesland betreut werden, von diesem Bundesland, sonst vom Bund zu entrichten.
