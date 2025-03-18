@@ -691,7 +691,7 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 (4) Werden der FMA zwei oder mehrere Vorhaben betreffend den Erwerb oder die Erhöhung von qualifizierten Beteiligungen an ein und demselben Kreditinstitut angezeigt, so hat die FMA alle interessierten Erwerber auf nicht diskriminierende Art und Weise zu behandeln.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40212693","since":"2019-01-28","amended_by":"BGBl. I Nr. 112/2018"} -->
+<!-- {"label":"§ 21","id":"NOR40268762","since":"2025-03-18","amended_by":"BGBl. I Nr. 6/2025"} -->
 
 **Bewilligungen**
 § 21. (1) Eine besondere Bewilligung der FMA ist erforderlich:
@@ -731,7 +731,7 @@ Die FMA hat bei der Erlassung einer Verordnung gemäß erstem Satz Art. 101 Abs.
 (5) Sind bei einem Institut, das einen internen Ansatz für das Marktrisiko verwendet, die gemäß Art. 366 der Verordnung (EU) Nr. 575/2013 festgestellten Überschreitungen so zahlreich, dass der interne Ansatz nicht oder nicht mehr präzise genug ist, hat die FMA wirksame und angemessene Maßnahmen zu ergreifen, damit das Institut eine rasche Verbesserung des internen Ansatzes vornimmt oder die Bewilligung zu widerrufen.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40249820","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
+<!-- {"label":"§ 21b","id":"NOR40268763","since":"2025-03-18","amended_by":"BGBl. I Nr. 6/2025"} -->
 
 **Sonstige Verordnungsermächtigungen der FMA**
 § 21b. (1) Die FMA ist ermächtigt, die ihr durch Art. 6 Abs. 4, Art. 18 Abs. 3 und 5 bis 8, Art. 26, Art. 27 Abs. 1 lit. a, Art. 77, Art. 78, Art. 89 Abs. 3, Art. 124 Abs. 1a und 2, Art. 125 Abs. 3, Art. 129 Abs. 1 lit. c, Art. 164 Abs. 6, Art. 178 Abs. 1 lit. b und Abs. 2 lit. d, Art. 298 Abs. 4, Art. 311 Abs. 3, Art. 327 Abs. 2, Art. 329 Abs. 1, Art. 336 Abs. 4 lit. a, Art. 380, Art. 395 Abs. 1, Art. 473, Art. 481 Abs. 2, Art. 495 Abs. 1 und Art. 500a Abs. 2 der Verordnung (EU) Nr. 575/2013 eingeräumten Befugnisse oder Befugnisse, die ihr in den gemäß Art. 394, Art. 415 und Teil 7a der Verordnung (EU) Nr. 575/2013 erlassenen technischen Durchführungsstandards eingeräumt werden, durch Verordnung auszuüben.
@@ -1352,7 +1352,7 @@ Die Auszahlung nach vorstehenden Bestimmungen ist nur zulässig, wenn nicht eine
 (9) Für die Verjährung von Forderungen aus Spareinlagen gelten die allgemeinen Verjährungsvorschriften. Zinsen für Spareinlagen verjähren wie Einlagen. Die Verjährung wird durch jede Zinsenzuschreibung in der Sparurkunde sowie durch jede Einzahlung oder Auszahlung unterbrochen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40178011","since":"2016-03-21","amended_by":"BGBl. I Nr. 159/2015"} -->
+<!-- {"label":"§ 33","id":"NOR40268764","since":"2025-03-18","amended_by":"BGBl. I Nr. 6/2025"} -->
 
 **VIII. Verbraucherbestimmungen**
 **Besondere Vorschriften für Hypothekar- und Immobilienkreditverträge**
@@ -2036,7 +2036,7 @@ ___________________
   - b) die Form der Ausweisung hereingenommener Mündelgeldspareinlagen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40263580","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 69","id":"NOR40268765","since":"2025-03-18","amended_by":"BGBl. I Nr. 6/2025"} -->
 
 **XIV. Abschnitt: Aufsicht**
 **Zuständigkeit der FMA und aufsichtliches Überprüfungsverfahren**
@@ -2588,7 +2588,7 @@ für den Zahlungsverkehr mit ihrer Kundschaft vorübergehend geschlossen werden 
 (Anm.: Abs. 8 und 9 aufgehoben durch Art. 4 Z 48, BGBl. I Nr. 118/2016)
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40266409","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
+<!-- {"label":"§ 79","id":"NOR40268794","since":"2025-03-18"} -->
 
 **XVI. Oesterreichische Nationalbank**
 § 79. (1) Die Oesterreichische Nationalbank hat auf dem Gebiete des Bankwesens dem Bundesminister für Finanzen und der FMA Beobachtungen und Feststellungen grundsätzlicher Art oder besonderer Bedeutung mitzuteilen und auf Verlangen die erforderlich scheinenden sachlichen Aufklärungen zu geben und Unterlagen zur Verfügung zu stellen sowie Gutachten zu erstatten.
@@ -2600,7 +2600,8 @@ für den Zahlungsverkehr mit ihrer Kundschaft vorübergehend geschlossen werden 
 - 3. bankaufsichtsrelevante Daten in anonymisierter Form auf Grund von Meldungen nach dem Devisengesetz;
 - 4. Analysedaten und –ergebnisse gemäß Abs. 4a;
 - 5. Gemäß § 12 Abs. 3 des Sanktionengesetzes 2024 ermittelte und verarbeitete institutsbezogene Daten;
-- 6. Meldungen gemäß § 4a BaSAG.
+- 6. Meldungen gemäß § 4a BaSAG;
+- 7. Meldungen gemäß § 15 Kreditdienstleister- und Kreditkäufergesetz – KKG, BGBl. I Nr. 6/2025.
 Die Oesterreichische Nationalbank und die FMA sind bezüglich dieser Datenbank gemeinsam für die Verarbeitung Verantwortliche gemäß Art. 26 der Verordnung (EU) 2016/679. Die Oesterreichische Nationalbank ist darüber hinaus Anlaufstelle für die betroffenen Personen gemäß Art. 26 Abs. 1 letzter Satz der Verordnung (EU) 2016/679.
 (4) Die Oesterreichische Nationalbank hat ihr übertragene Prüfungen gemäß § 70 Abs. 1 Z 3 und § 70a Abs. 2, Gutachten im Rahmen der Bankaufsicht und Analysen gemäß Abs. 4a in eigener Verantwortung und im eigenen Namen durchzuführen. Die FMA hat sich weitestmöglich auf die Prüfungen, Gutachten und Analysen der Oesterreichischen Nationalbank sowie die in die Datenbank nach Abs. 3 eingestellten Daten zu stützen und kann sich auf deren Richtigkeit und Vollständigkeit verlassen, es sei denn, sie hat begründete Zweifel an deren Richtigkeit oder Vollständigkeit. Die Oesterreichische Nationalbank hat die Ergebnisse der Prüfungen der FMA unverzüglich mitzuteilen; weiters hat sie Stellungnahmen des betroffenen Kreditinstitutes unverzüglich der FMA zu übermitteln. Die Prüfungsfeststellungen der Oesterreichischen Nationalbank gelten im Verfahren als Sachverständigengutachten; die Beauftragung der Oesterreichischen Nationalbank gemäß § 70 Abs. 1 Z 3 und § 70a Abs. 2 steht jedoch einer allenfalls erforderlichen ergänzenden Beweisaufnahme durch eigene Erhebungen der FMA oder durch Wirtschaftsprüfer und sonstige Sachverständige nicht entgegen. Die Oesterreichische Nationalbank ist ermächtigt, dem Bankprüfer des betreffenden Kreditinstituts die erforderlichen Auskünfte über das Ergebnis von ihr durchgeführter Prüfungen zu erteilen.
 (4a) Die FMA hat alle relevanten Informationen aus ihrer bankaufsichtlichen Tätigkeit in die gemeinsame Datenbank einzustellen. Relevante Informationen in diesem Sinn sind Daten gemäß § 77 Abs. 4, bankaufsichtliche Daten gemäß § 14 FKG, Berichte der Staatskommissäre, institutsbezogene Informationen aus ihrer Aufsichtstätigkeit nach dem FM-GwG, Ermittlungsergebnisse und sonstige institutsbezogene Wahrnehmungen, soweit sie den Zuständigkeitsbereich der FMA betreffen. Informationen, über die beide Institutionen verfügen, sind von der Oesterreichischen Nationalbank in die gemeinsame Datenbank einzustellen. Die Oesterreichische Nationalbank hat die Daten gemäß Abs. 3 und die sonstigen von ihr oder von der FMA eingestellten aufsichtlichen Informationen einer laufenden gesamthaften Auswertung für Zwecke der Bankaufsicht und zur Vorbereitung aufsichtsbehördlicher Ermittlungsverfahren zu unterziehen (Einzelbankanalyse). Alle Analyseergebnisse und relevanten Informationen sind der FMA von der Oesterreichischen Nationalbank zur Verfügung zu stellen und haben deutliche Aussagen dahingehend zu enthalten, ob eine wesentliche Veränderung der Risikolage vorliegt oder ob ein Verdacht auf Verletzung von bankaufsichtsrechtlichen Bestimmungen besteht. Das Vorliegen einer wesentlichen Veränderung der Risikolage oder eines Verdachts auf Verletzung von bankaufsichtsrechtlichen Bestimmungen ist der FMA unverzüglich mitzuteilen. Die Oesterreichische Nationalbank hat auf Ersuchen der FMA zusätzlich bestimmte Einzelbankanalysen zu erstellen und zu übermitteln sowie weitere Erläuterungen zu den Analyseergebnissen zu geben. Die Oesterreichische Nationalbank ist zur Auswertung der Einzelbankanalysedaten in einzel- und gesamtwirtschaftlicher Hinsicht insbesondere im Hinblick auf ihre Aufgaben im Rahmen der Finanzmarktstabilität berechtigt. Alle von ihr durchgeführten Einzelbankanalysen sind jedenfalls der FMA zur Verfügung zu stellen. Eine statistische Auswertung der Daten, die keine personenbezogenen Ergebnisse zum Ziel hat, durch die Oesterreichische Nationalbank ist zulässig.
@@ -2882,7 +2883,7 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 (2) Die nach Abs. 1 zu zahlenden Zinsen sind an den Bund abzuführen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40249829","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
+<!-- {"label":"§ 98","id":"NOR40268767","since":"2025-03-18","amended_by":"BGBl. I Nr. 6/2025"} -->
 
 § 98. (1) Wer
 - 1. Bankgeschäfte gemäß Art. 4 Abs. 1 Nr. 1 Buchstabe a der Verordnung (EU) Nr. 575/2013 ohne die erforderliche Berechtigung oder
@@ -3516,7 +3517,7 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 § 104. Die Worte „Bank“ und „öffentlich-rechtliche Kreditanstalt“ werden in allen Bundesgesetzlichen Regelungen durch die Worte „Kreditinstitut“ und „öffentlich-rechtliches Kreditinstitut“ ersetzt.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40264192","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 105","id":"NOR40268768","since":"2025-03-18","amended_by":"BGBl. I Nr. 6/2025"} -->
 
 **Verweise und Verordnungen**
 § 105. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
@@ -3578,7 +3579,7 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 (3) § 99b, § 99d Abs. 5 und § 103 Z 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40266411","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
+<!-- {"label":"§ 107","id":"NOR40268769","since":"2025-03-18","amended_by":"BGBl. I Nr. 6/2025"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
