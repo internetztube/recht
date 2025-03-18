@@ -239,6 +239,17 @@ Die in Z 1 und 2 genannten Informationen können dem Verbraucher in Form von zus
 (3) Die periodische Zahlungspflicht des Verbrauchers ist bei einer Änderung des Sollzinssatzes so anzupassen, dass der vom Verbraucher zu zahlende Gesamtbetrag innerhalb der ursprünglich vereinbarten Laufzeit zur Gänze beglichen ist. Eine abweichende Vereinbarung ist zulässig, wenn sie im Einzelnen ausgehandelt wird.
 (4) Der Kreditgeber hat dem Verbraucher in jedem ersten Vierteljahr eines Kalenderjahres eine Kontomitteilung auszuhändigen, in der zum Stichtag 31. Dezember des jeweiligen Vorjahres zumindest die einzelnen vom Verbraucher geleisteten Zahlungen, die einzelnen Belastungen sowie die aushaftenden Salden enthalten sind.
 
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR40268776","since":"2025-03-18","amended_by":"BGBl. I Nr. 6/2025"} -->
+
+**Informationen zur Änderung der Bedingungen des Kreditvertrags**
+§ 17a. Vor der Änderung der Bedingungen des Kreditvertrags hat der Kreditgeber dem Verbraucher folgende Informationen mitzuteilen:
+- 1. eine klare Beschreibung der vorgeschlagenen Änderungen und gegebenenfalls des Erfordernisses des Einverständnisses des Verbrauchers oder der gesetzlich eingeführten Änderungen;
+- 2. den zeitlichen Rahmen für die Umsetzung der in Z 1 genannten Änderungen;
+- 3. die Beschwerdemöglichkeiten, die dem Verbraucher gegen die in Z 1 genannten Änderungen zur Verfügung stehen;
+- 4. die Frist, innerhalb derer eine solche Beschwerde eingelegt werden kann;
+- 5. die Bezeichnung und die Anschrift der zuständigen Behörde, bei der der Verbraucher diese Beschwerde einreichen kann.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40176288","since":"2016-03-21"} -->
 
@@ -362,13 +373,13 @@ betragen.
 (7) Falls zutreffend, ist für die Berechnung des effektiven Jahreszinses von den in Anhang I genannten zusätzlichen Annahmen auszugehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40176300","since":"2016-03-21"} -->
+<!-- {"label":"§ 30","id":"NOR40268774","since":"2025-03-18","amended_by":"BGBl. I Nr. 6/2025"} -->
 
 **Strafbestimmungen**
 § 30. Sofern die Tat nicht den Tatbestand einer gerichtlich strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 10 000 Euro zu bestrafen, wer
 - 1. Kredite ohne die gemäß § 6 erforderlichen oder mit falschen Angaben bewirbt;
 - 2. die in § 7 vorgesehenen allgemeinen Informationen nicht oder nicht vollständig bereitstellt;
-- 3. in die gemäß § 8 gebotenen vorvertraglichen Informationen falsche Angaben aufnimmt, die Informationspflichten gemäß § 8, § 10 oder § 14 Abs. 2 und 3 nicht oder nicht vollständig erfüllt oder bei einem verbindlichen Angebot die in § 12 Abs. 1 enthaltenen Formpflichten verletzt;
+- 3. in die gemäß § 8 gebotenen vorvertraglichen Informationen falsche Angaben aufnimmt, die Informationspflichten gemäß § 8, § 10, § 14 Abs. 2 und 3 oder § 17a nicht oder nicht vollständig erfüllt oder bei einem verbindlichen Angebot die in § 12 Abs. 1 enthaltenen Formpflichten verletzt;
 - 4. die Kreditwürdigkeit des Verbrauchers nicht entsprechend § 9 Abs. 1 bis 3 und § 9 Abs. 6 bewertet, die Festlegungs-, Dokumentations- oder Aufbewahrungspflichten nach § 9 Abs. 4 verletzt, einen Kredit trotz Fehlens der Voraussetzungen des § 9 Abs. 5 gewährt oder den Verbraucher nicht gemäß § 9 Abs. 7 über die Ablehnung oder die Datenbankabfrage informiert;
 - 5. die Ausübungsregeln des § 14 Abs. 4 oder des § 15 missachtet;
 - 6. nicht entsprechend § 17 über eine Änderung des Sollzinssatzes informiert;
@@ -378,7 +389,7 @@ betragen.
 - 10. die Informationspflichten gemäß § 27 Z 1 oder § 28 nicht oder nicht vollständig erfüllt oder die Anforderungen an die Werbung in § 27 Z 2 oder § 28 missachtet.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40252010","since":"2023-04-21","amended_by":"BGBl. I Nr. 39/2023"} -->
+<!-- {"label":"§ 31","id":"NOR40268775","since":"2025-03-18","amended_by":"BGBl. I Nr. 6/2025"} -->
 
 **Inkrafttretens- und Übergangsbestimmung**
 § 31. (1) Dieses Bundesgesetz tritt mit 21. März 2016 in Kraft.
@@ -388,6 +399,7 @@ betragen.
 (5) §§ 5, 9, 10, 11, 20 und 27 sowie die Bezeichnung des 4. Abschnitts in der Fassung des Bundesgesetzes BGBl. I Nr. 1/2021 treten mit 1. Jänner 2021 in Kraft und sind auf Kreditverträge und Kreditierungen anzuwenden, die nach dem 31. Dezember 2020 geschlossen beziehungsweise gewährt werden.
 (6) § 20 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 199/2021 tritt mit 8. Juli 2022 in Kraft.
 (7) § 9 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2023 tritt mit 1. Mai 2023 in Kraft.
+(8) § 17a und § 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2025 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40176302","since":"2016-03-21"} -->
