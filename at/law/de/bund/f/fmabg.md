@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40266407","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
+<!-- {"label":"§ 2","id":"NOR40268770","since":"2025-03-18","amended_by":"BGBl. I Nr. 6/2025"} -->
 
 § 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Bankwesengesetz – BWG, BGBl. Nr. 532/1993 Art. I,
@@ -46,7 +46,8 @@ language_status: "official"
 - 22. im PEPP-Vollzugsgesetz, BGBl. I Nr. 74/2022,
 - 23. im MiCA-Verordnung-Vollzugsgesetz – MiCA-VVG, BGBl. I Nr. 111/2024,
 - 24. im Sanktionengesetz 2024, BGBl. I Nr. 5/2025,
-- 24. in der Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011, ABl. Nr. L 333 vom 27.12.2022 S. 1, und im DORA-Vollzugsgesetz – DORA-VG, BGBl. I Nr. 112/2024,
+- 25. in der Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011, ABl. Nr. L 333 vom 27.12.2022 S. 1, und im DORA-Vollzugsgesetz – DORA-VG, BGBl. I Nr. 112/2024,
+- 26. im Kreditdienstleister- und Kreditkäufergesetz – KKG, BGBl. I Nr. 6/2025,
 geregelt und der FMA zugewiesen sind.
 (2) Zur Versicherungsaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Versicherungsaufsichtsgesetz 2016 (VAG 2016), BGBl. I Nr. 34/2015,
@@ -494,10 +495,10 @@ berechtigt und verpflichtet.
 nicht rechtzeitig nach, so kann die FMA dem Unternehmen oder der sonstigen Person oder Einrichtung gleichzeitig mit der Aufforderung zur Nachholung für den Fall, dass sie erfolglos bleibt, oder nach vorangegangener erfolgloser Aufforderung die Zahlung einer Säumnisgebühr bis 7 000 Euro an den Bund vorschreiben. Hiebei ist auf das Ausmaß der Verspätung sowie auf die Behinderung der Überwachung der Geschäftsgebarung und die Mehrkosten Bedacht zu nehmen, die durch die verspätete Vorlage verursacht werden. Der Vorgang der Vorschreibung der Säumnisgebühr kann bis zum Wegfall der Säumnis mehrmals wiederholt werden.
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"NOR40263592","since":"2024-07-20","amended_by":"BGBl. I Nr. 111/2024"} -->
+<!-- {"label":"§ 22b","id":"NOR40268771","since":"2025-03-18","amended_by":"BGBl. I Nr. 6/2025"} -->
 
 **Unerlaubter Geschäftsbetrieb und Verstöße im Zusammenhang mit der Bekämpfung von Geldwäscherei und Terrorismusfinanzierung**
-§ 22b. (1) Zur Verfolgung der in § 98 Abs. 1 und 1a BWG, § 99 Abs. 1 ZaDiG 2018, § 29 Abs. 1 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 WAG 2018, § 105 Abs. 1 Z 1 und 2 und § 107 Abs. 8 BörseG 2018, § 4 Abs. 1 Z 1 ZvVG, § 47 PKG, § 23 Abs. 2 Z 1 WKFG, § 11 Z 2 und 3 MiCA-VVG, § 4 Abs. 2 Schwarmfinanzierung-Vollzugsgesetz, § 4 Abs. 1 RW-VG und § 329 VAG 2016 genannten Übertretungen ist die FMA berechtigt, von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit die erforderlichen Auskünfte einzuholen und die erforderlichen Daten zu verarbeiten; dieses Recht umfasst auch die Befugnis, in Bücher, Schriftstücke und EDV-Datenträger vor Ort Einsicht zu nehmen und sich Auszüge davon herstellen zu lassen.
+§ 22b. (1) Zur Verfolgung der in § 98 Abs. 1 und 1a BWG, § 99 Abs. 1 ZaDiG 2018, § 29 Abs. 1 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 WAG 2018, § 105 Abs. 1 Z 1 und 2 und § 107 Abs. 8 BörseG 2018, § 4 Abs. 1 Z 1 ZvVG, § 47 PKG, § 23 Abs. 2 Z 1 WKFG, § 11 Z 2 und 3 MiCA-VVG, § 4 Abs. 2 Schwarmfinanzierung-Vollzugsgesetz, § 4 Abs. 1 RW-VG, § 25 Abs. 5 KKG und § 329 VAG 2016 genannten Übertretungen ist die FMA berechtigt, von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit die erforderlichen Auskünfte einzuholen und die erforderlichen Daten zu verarbeiten; dieses Recht umfasst auch die Befugnis, in Bücher, Schriftstücke und EDV-Datenträger vor Ort Einsicht zu nehmen und sich Auszüge davon herstellen zu lassen.
 (2) Nach anderen als in Abs. 1 genannten Bundesgesetzen bestehende Vorschriften über das Berufsgeheimnis bleiben von den Bestimmungen dieses Bundesgesetzes unberührt.
 
 ## § 22c
@@ -691,7 +692,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 § 27. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40268360","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
+<!-- {"label":"§ 28","id":"NOR40268773","since":"2025-03-18","amended_by":"BGBl. I Nr. 6/2025"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 28. (1) Die Bestimmungen der § 2, § 12, § 13, § 15 Abs. 1 Z 1 und Abs. 2 bis 9, § 18, § 19, § 20, § 21, § 22 und § 23 dieses Bundesgesetzes samt Überschriften treten mit 1. April 2002 in Kraft.
@@ -747,6 +748,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (52) § 2 Abs. 1 bis 4, § 18 Abs. 1 sowie § 19 Abs. 1 und Abs. 5g in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 treten mit 17. Jänner 2025 in Kraft.
 (53) § 2 Abs. 1 Z 23 (Anm.: offensichtlich gemeint Z 24), Abs. 2 Z 12 und Abs. 3 Z 25 in der Fassung des Art. 5 des FATFPrüfungsanpassungsgesetzes 2024, BGBl. I Nr. 5/2025, tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (54) § 19 Abs. 4 erster Satz tritt mit 1. Jänner 2026 in Kraft.
+(55) § 2 Abs. 1 Z 25 (neu) und 26, § 22b Abs. 1 und § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2025 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40020515","since":"2001-08-08"} -->
