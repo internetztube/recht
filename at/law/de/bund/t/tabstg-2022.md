@@ -253,7 +253,7 @@ verwendet werden, sofern diese Verwendung gemäß § 8 bewilligt wurde (Tabakwar
 (8) Als Betriebsinhaber gilt die Person oder Personenvereinigung, auf deren Namen oder Firma die Bewilligung lautet.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40240676","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 15","id":"NOR40268831","since":"2025-03-19","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Herstellungsbetriebe, Erlöschen der Bewilligung**
 § 15. (1) Das Recht zur Führung eines Herstellungsbetriebes erlischt:
@@ -268,7 +268,7 @@ verwendet werden, sofern diese Verwendung gemäß § 8 bewilligt wurde (Tabakwar
 - 1b. wenn der Inhaber des Herstellungsbetriebes Verpflichtungen, die sich aus der Bewilligung ergeben, nicht binnen einer vom Zollamt Österreich gesetzten Frist erfüllt;
 - 2. wenn im Betrieb während eines ununterbrochenen Zeitraumes von mehr als zwölf Monaten keine Tabakwaren hergestellt, gelagert, bearbeitet oder verarbeitet wurden;
 - 3. wenn eine vom Inhaber des Herstellungsbetriebes bestellte Sicherheit, die unzureichend geworden ist, nicht binnen einer vom Zollamt Österreich gesetzten Frist ergänzt oder durch eine anderweitige Sicherheit ersetzt wurde;
-- 4. wenn Tatsachen die Annahme rechtfertigen, daß der Eingang der Tabaksteuer für die hergestellten, gelagerten, bearbeiteten oder verarbeiteten Tabakwaren gefährdet ist, es sei denn, es wird eine entsprechende Sicherheit geleistet.
+- 4. wenn Tatsachen die Annahme rechtfertigen, dass der Eingang der Tabaksteuer für die hergestellten, gelagerten, bearbeiteten oder verarbeiteten Tabakwaren gefährdet ist, es sei denn, es wird eine entsprechende Sicherheit geleistet.
 (3) Wenn die Bewilligung auf Grund anderer Abgabenvorschriften zurückgenommen oder aufgehoben wird, sind die Bestimmungen über den Widerruf (Abs. 2) sinngemäß anzuwenden. Die Zurücknahme oder Aufhebung darf nicht mit rückwirkender Kraft ausgesprochen werden.
 (4) Tabakwaren, die sich im Zeitpunkt des Erlöschens des Rechtes zur Führung des Herstellungsbetriebes im Betrieb befinden, gelten als im Zeitpunkt des Erlöschens in den steuerrechtlich freien Verkehr entnommen, soweit sie nicht binnen zwei Wochen nach dem Erlöschen in ein anderes Steuerlager aufgenommen werden.
 
@@ -642,10 +642,10 @@ Anm. 1: Art. 74 Z 3 der Novelle BGBl. I Nr. 104/2019 lautet: „In … § 32 Abs
 (2) Die Aufzeichnungen müssen den Bestimmungen des § 37 Abs. 2 Z 2 bis 6 entsprechen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12053486","since":"1995-01-01"} -->
+<!-- {"label":"§ 41","id":"NOR40268832","since":"2025-03-19","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 § 41. (1) Die Eintragungen in die Aufzeichnungen (§§ 37 bis 40) sind in der Regel am Tag des aufzuzeichnenden Ereignisses vorzunehmen, spätestens jedoch am zweiten darauffolgenden Werktag.
-(2) Die Aufzeichnungen sind so zu führen, daß in dem Betrieb, auf welchen sie sich beziehen, innerhalb einer angemessenen Frist die Eintragungen festgestellt und die dazugehörenden Belege eingesehen werden können.
+(2) Die Aufzeichnungen sind so zu führen, dass in dem Betrieb, auf welchen sie sich beziehen, innerhalb einer angemessenen Frist die Eintragungen festgestellt und die dazugehörenden Belege eingesehen werden können.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40240696","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
@@ -656,7 +656,7 @@ Anm. 1: Art. 74 Z 3 der Novelle BGBl. I Nr. 104/2019 lautet: „In … § 32 Abs
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40248349","since":"2022-12-07","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 43","id":"NOR40268833","since":"2025-03-19","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 § 43. (1) Durch das Bundesgesetz BGBl. I Nr. 227/2021 werden die Richtlinie (EU) 2020/262 zur Festlegung des allgemeinen Verbrauchsteuersystems (Neufassung), ABl. Nr. L 58 vom 27.2.2020 S. 4 einschließlich der Richtlinie 2019/2235 zur Änderung der Richtlinie 2006/112/EG über das gemeinsame Mehrwertsteuersystem und der Richtlinie 2008/118/EG über das allgemeine Verbrauchsteuersystem in Bezug auf Verteidigungsanstrengungen im Rahmen der Union, ABl. Nr. L 336 vom 30.12.2019, S. 10, in österreichisches Recht umgesetzt. Bezugnahmen in anderen Rechtsvorschriften auf die Richtlinie 2008/118/EG gelten als Bezugnahmen auf die Richtlinie (EU) 2020/262.
 (2) Soweit in den Abs. 3 bis 7 nicht anderes bestimmt ist,
@@ -672,3 +672,4 @@ Diese Verpflichtungen gelten bis zum Ablauf des 31. Dezember 2023 nicht, wenn di
 (6) Der Gesetzestitel samt Abschnittsüberschrift vor und die Überschrift zu § 1, § 6 Abs. 1 Z 2 und Abs. 3 Z 1, § 9 Abs. 1 Z 1 und Z 2, § 12 Abs. 1 erster und letzter Satz, § 15 Abs. 2 Z 2 und Abs. 4, § 16 Abs. 4, § 17 Abs. 4, § 18 Abs. 1, § 19 Abs. 3, § 22, § 23 Abs. 2, § 24 Abs. 7, § 29 Abs. 1, der Entfall von § 29a, § 30 Abs. 2 erster Satz und Abs. 3, § 34 Abs. 1, § 37 Abs. 2 Z 2 lit. b und § 42 in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2021 sind ab 1. Jänner 2022 anzuwenden.
 (7) §§ 1 bis 45 in der vor dem Bundesgesetz BGBl. I Nr. 227/2021 geltenden Fassung bleiben vorbehaltlich anderweitiger Regelungen in Abs. 6 weiterhin auf Tabakwaren anwendbar, für die die Steuerschuld vor dem 13. Februar 2023 entstanden ist.
 (8) § 4 Abs. 1 Z 1, 2, 3 und 5 sowie Abs. 3 in der Fassung des Budgetbegleitgesetzes 2023, BGBl. I Nr. 185/2022, treten mit 1. April 2023 in Kraft. § 4 Abs. 9 und § 5 Abs. 7 in der Fassung des genannten Bundesgesetzes treten mit dem der Kundmachung folgenden Tag in Kraft. § 4 Abs. 1 Z 1, 2, 3 und 5 und § 4 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2021 sind weiterhin auf Waren anzuwenden, für welche die Steuerschuld vor dem 1. April 2023 entstanden ist.
+(9) § 4 Abs. 1 Z 1 lit. d, § 4 Abs. 1 Z 5 lit. d, § 4 Abs. 3, § 4 Abs. 7 und § 5 Abs. 5, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025, sowie der Entfall des § 4 Abs. 1 Z 1 lit. e und des § 4 Abs. 1 Z 5 lit. e, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 185/2022, treten mit 1. April 2025 in Kraft. § 4 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/2022 ist weiterhin auf Waren anzuwenden, für welche die Steuerschuld vor dem 1. April 2025 entstanden ist.
