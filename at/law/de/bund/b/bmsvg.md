@@ -986,7 +986,7 @@ Nach Zustimmung des Anwartschaftsberechtigten können die Informationen gemäß 
 - 8. des 4. und 5. Teiles der Bundesminister für Wirtschaft und Arbeit und der Bundesminister für Finanzen im Rahmen ihres Wirkungsbereiches betraut.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40263099","since":"2024-07-23","amended_by":"BGBl. I Nr. 119/2024"} -->
+<!-- {"label":"§ 73","id":"NOR40268890","since":"2025-03-19","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Inkrafttreten**
 § 73. (1) § 30 Abs. 2 Z 6, § 30 Abs. 3 Z 9, § 31 Abs. 1 Z 5 und die Anlagen 1 und 2 zu § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
@@ -1030,6 +1030,7 @@ Nach Zustimmung des Anwartschaftsberechtigten können die Informationen gemäß 
 (39) § 7 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024 tritt rückwirkend mit 1. September 2022 in Kraft und ist anzuwenden, wenn hinsichtlich der Arbeitnehmerin der in § 120 Z 3 ASVG festgelegte Zeitpunkt nach Ablauf des 31. August 2022 eintrat. Trat dieser Zeitpunkt vor dem Tag der Kundmachung des Bundesgesetzes BGBl. I Nr. 64/2024 ein, ist diese Bestimmung nur anwendbar, wenn ein Antrag nach § 800 Abs. 2 ASVG bewilligt wurde.
 (39) Das Inhaltsverzeichnis hinsichtlich §§ 22, 22a und 26a und § 3, § 11 Abs. 2, §§ 22 und 22a samt Überschrift, § 24 Abs. 2, § 25 Abs. 2 und 4, § 26a samt Überschrift, § 29 Abs. 2, § 30 Abs. 1 bis 4 und 7 bis 10, § 31 Abs. 1, § 40 Abs. 7, § 44, § 51, § 53 Abs. 3 Z 6, § 60 Abs. 2 und 4, § 63, § 65 Abs. 2 Z 6, § 69 Abs. 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2024 treten mit 1. Oktober 2024 in Kraft.
 (40) § 30 Abs. 3 Z 8 lit. f tritt mit Ablauf des 30. September 2024 außer Kraft.
+(41) § 6 Abs. 4 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 tritt mit 1. April 2025 in Kraft. § 6 Abs. 4 erster Satz in der Fassung vor dem Bundesgesetz BGBl. I Nr. 7/2025 findet weiter auf vor Ablauf des 31. März 2025 vereinbarte Bildungsteilzeiten Anwendung, für die nach § 81 Abs. 19 AlVG Bildungsteilzeitgeld nach § 26a AlVG bezogen wird. § 7 Abs. 6a tritt mit Ablauf des 31. März 2025 mit der Maßgabe außer Kraft, dass diese Bestimmung weiter auf vor Ablauf des 31. März 2025 vereinbarte Bildungskarenzen Anwendung findet, für die nach § 81 Abs. 19 AlVG Weiterbildungsgeld nach § 26 AlVG bezogen wird. § 7 Abs. 7 erster Satz und Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 tritt mit 1. April 2025 in Kraft. § 7 Abs. 7 erster Satz und Abs. 8 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 7/2025 findet weiter auf vor Ablauf des 31. März 2025 vereinbarte Bildungskarenzen Anwendung, für die nach § 81 Abs. 19 AlVG Weiterbildungsgeld nach § 26 AlVG bezogen wird.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195793","since":"2017-07-27"} -->
