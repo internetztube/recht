@@ -1132,7 +1132,7 @@ Die Anwendung gelinderer Mittel ist aufzuheben, sobald ihre Voraussetzungen nich
 § 97. Die den Organen des Zollamtes Österreich zur Ausübung ihres Dienstes in den Zollvorschriften eingeräumten Befugnisse bleiben unberührt.
 
 ## Art. 1 § 98
-<!-- {"label":"Art. 1 § 98","id":"NOR40173958","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"Art. 1 § 98","id":"NOR40268529","since":"2025-03-19","amended_by":"BGBl. I Nr. 9/2025"} -->
 
 **V. Hauptstück. Beweise und deren Durchführung.**
 **A. Beweismittel. 1. Allgemeines.**
@@ -1140,7 +1140,7 @@ Die Anwendung gelinderer Mittel ist aufzuheben, sobald ihre Voraussetzungen nich
 (2) Tatsachen, die bei der Behörde offenkundig sind und solche, für deren Vorhandensein das Gesetz eine Vermutung aufstellt, bedürfen keines Beweises.
 (3) Die Finanzstrafbehörde hat unter sorgfältiger Berücksichtigung der Ergebnisse des Verfahrens nach freier Überzeugung zu beurteilen, ob eine Tatsache erwiesen ist oder nicht; bleiben Zweifel bestehen, so darf die Tatsache nicht zum Nachteil des Beschuldigten oder der Nebenbeteiligten als erwiesen angenommen werden.
 (4) Beweismittel, die unter Verletzung der Bestimmungen des § 84 Abs. 4 erster und letzter Satz, des § 89 Abs. 3, 4, 8 oder 9, des § 103 lit. a bis c oder des § 106 Abs. 2 gewonnen wurden, dürfen zur Fällung des Erkenntnisses (der Strafverfügung) zum Nachteil des Beschuldigten oder der Nebenbeteiligten nicht herangezogen werden.
-(5) Die Kriminalpolizei, Staatsanwaltschaften und Gerichte sind unter den Bedingungen des § 76 Abs. 4 erster und zweiter Satz StPO ermächtigt, nach der StPO erlangte personenbezogene Daten, die für die Durchführung eines Finanzstrafverfahrens erforderlich sind, den Finanzstrafbehörden für Zwecke der Finanzstrafrechtspflege zu übermitteln.
+(5) Die Kriminalpolizei, Staatsanwaltschaften und Gerichte sind unter den Bedingungen des § 76 Abs. 4 StPO ermächtigt, nach der StPO erlangte personenbezogene Daten, die für die Durchführung eines Finanzstrafverfahrens erforderlich sind, den Finanzstrafbehörden für Zwecke der Finanzstrafrechtspflege zu übermitteln.
 
 ## Art. 1 § 99
 <!-- {"label":"Art. 1 § 99","id":"NOR40246343","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
@@ -2497,7 +2497,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 - 6. § 34 Abs. 3 des Gebührengesetzes 1957, BGBl. Nr. 267.
 
 ## Art. 4 § 265
-<!-- {"label":"Art. 4 § 265","id":"NOR40267253","since":"2024-12-28","amended_by":"BGBl. I Nr. 157/2024"} -->
+<!-- {"label":"Art. 4 § 265","id":"NOR40268530","since":"2025-03-19","amended_by":"BGBl. I Nr. 9/2025"} -->
 
 § 265. (1) Dieses Bundesgesetz tritt am 1. Jänner 1959, die Regelung der Abs. 3 und 6 jedoch am 30. Juni 1958 in Kraft.
 (1a) § 176 Abs. 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -2551,6 +2551,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (6) § 228a in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft. Dabei gilt: § 228a ist auf Verfahren anzuwenden, in denen die in § 228a genannten verfahrensbeendenden Entscheidungen ab dem 1. Jänner 2024 rechtskräftig geworden sind. Ist in diesen Verfahren bereits über einen Beitrag zu den Kosten der Verteidigung nach § 228a in der Fassung des Bundesgesetzes BGBl. Nr. 571/1985 entschieden worden, so kann ein neuerlicher Antrag auf Zuerkennung eines Beitrags zu den Kosten für die Verteidigung gestellt werden. Für die Entscheidung über diesen Antrag ist § 228a in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 anzuwenden, wobei bei der Festsetzung der Höhe des Beitrags zu den Kosten der Verteidigung der bereits zugesprochene Beitrag zu berücksichtigen ist. Für vor dem 1. Jänner 2024 rechtskräftig gewordene verfahrensbeendende Entscheidungen gilt weiterhin § 228a in der Fassung des Bundesgesetzes BGBl. Nr. 571/1985.
 (6a) § 57 Abs. 4, § 84 Abs. 5, § 127 Abs. 1, § 201 und § 205 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 treten mit 1. Jänner 2025 in Kraft.
 (7) § 22 Abs. 3, § 30a Abs. 1 und 5, § 31 Abs. 2, § 35 Abs. 5, § 43 Abs. 1 § 51b, § 146 Abs. 1 und § 200b in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(8) § 98 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 4 § 265a
 <!-- {"label":"Art. 4 § 265a","id":"NOR40246355","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
