@@ -28,7 +28,7 @@ language_status: "official"
 Anhänger, die von einem Kraftfahrzeug eines anderen Steuerschuldners gezogen werden, sind bei der Feststellung, ob überzählige Anhänger vorhanden sind, nicht zu berücksichtigen; für sie ist die Steuer für den Kalendermonat, in dem die Verwendung erfolgt, zu erheben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40246204","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40268865","since":"2025-03-19","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Steuerbefreiungen**
 § 2. (1) Von der Steuer sind befreit:
@@ -55,7 +55,7 @@ der Tag, an dem die Hinterlegung erfolgt, und der Tag der Wiederausfolgung werde
   - d) die Steuerbefreiung steht nur für ein Kraftfahrzeug zu. Unter einem Wechselkennzeichen zum Verkehr zugelassene Kraftfahrzeuge werden von der Steuerbefreiung miterfasst;
 - 13. Anhänger, die für die Beförderung von Schienenfahrzeugen auf der Straße eingerichtet sind und ausschließlich dafür verwendet werden;
 - 14. in einem inländischen Zulassungsverfahren zugelassene Kraftfahrzeuge mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen in dem Kalendermonat, in welchem diese ausschließlich im Vor- und Nachlaufverkehr zum kombinierten Verkehr Straße/Schiene für die Zustellung und Abholung von Containern von mindestens 20 Fuß Länge, von auswechselbaren Aufbauten oder von bahnbeförderten Anhängern verwendet werden. Ein Vor- oder Nachlaufverkehr liegt nur dann vor, wenn von der Be- oder Entladestelle der nächstgelegene technisch geeignete inländische Ver- oder Entladebahnhof benützt wird.
-(2) Wird zwei oder drei Kraftfahrzeugen ein Wechselkennzeichen gemäß § 48 Abs. 2 des Kraftfahrgesetzes 1967 zugewiesen, so ist die Steuer nur für das Kraftfahrzeug zu entrichten, das der höchsten Steuer unterliegt. In die Berechnung sind auch Kraftfahrzeuge, die der motorbezogenen Versicherungssteuer (§ 6 Abs. 3 VersStG 1953) unterliegen, einzubeziehen. Kraftfahrzeuge, die gemäß Abs. 1 von der Steuer befreit sind, sind nicht zu berücksichtigen. Wird für eines der unter Wechselkennzeichen zugelassenen Kraftfahrzeuge motorbezogene Versicherungssteuer entrichtet, so ist diese, soweit sie auf den Steuerberechnungszeitraum (§ 6 Abs. 3) entfällt, auf die Kraftfahrzeugsteuer anzurechnen.
+(2) Wird zwei oder drei Kraftfahrzeugen ein Wechselkennzeichen gemäß § 48 Abs. 2 des Kraftfahrgesetzes 1967 zugewiesen, so ist die Steuer nur für das Kraftfahrzeug zu entrichten, das der höchsten Steuer unterliegt. In die Berechnung sind auch Kraftfahrzeuge, die der motorbezogenen Versicherungssteuer (§ 6 VersStG 1953) unterliegen, einzubeziehen. Kraftfahrzeuge, die gemäß Abs. 1 von der Steuer befreit sind, sind nicht zu berücksichtigen. Wird für eines der unter Wechselkennzeichen zugelassenen Kraftfahrzeuge motorbezogene Versicherungssteuer entrichtet, so ist diese, soweit sie auf den Steuerberechnungszeitraum (§ 6 Abs. 3) entfällt, auf die Kraftfahrzeugsteuer anzurechnen.
 (3) 1. Wird ein in einem inländischen Zulassungsverfahren zugelassenes Kraftfahrzeug mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen leer oder beladen im Huckepackverkehr im Inland mit der Eisenbahn befördert, so ermäßigt sich die Steuer für dieses Fahrzeug auf Antrag für jede Bahnbeförderung um 15% der monatlich für dieses Fahrzeug zu entrichtenden Steuer, höchstens jedoch um den Betrag, der für das Fahrzeug im Kalenderjahr an Steuer zu entrichten ist. Kann für das mit der Bahn beförderte Kraftfahrzeug die Ermäßigung nicht in Anspruch genommen werden, weil dieses Fahrzeug gemäß Abs. 1 Z 14 steuerbefreit ist, ermäßigt sich die Steuer auf Antrag für jede Bahnbeförderung dieses Fahrzeuges um 15% der monatlich für ein anderes Kraftfahrzeug desselben Steuerschuldners zu entrichtenden Steuer, soweit dessen höchstes zulässiges Gesamtgewicht jenes des mit der Bahn beförderten Fahrzeuges nicht übersteigt, höchstens jedoch um den Betrag, der für das mit der Bahn beförderte Fahrzeug im Kalenderjahr an Steuer zu entrichten ist.
 2. Der Nachweis, daß die Voraussetzungen für die Ermäßigung der Steuer erfüllt sind, ist für jedes Fahrzeug durch fortlaufend geführte Aufzeichnungen über die Bahnbeförderung und die vom Eisenbahnunternehmen darüber ausgestellte Rechnung zu erbringen.
 
@@ -152,7 +152,7 @@ Bei Sattelanhängern ist das kraftfahrrechtlich höchste zulässige Gesamtgewich
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen des Kraftfahrzeugsteuergesetzes 1952, BGBl. Nr. 110, verwiesen, bezieht sich diese Verweisung auf die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40258737","since":"2024-01-01","amended_by":"BGBl. I Nr. 201/2023"} -->
+<!-- {"label":"§ 11","id":"NOR40268814","since":"2025-03-19","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Inkrafttreten und Vollziehung**
 § 11. (1) 1. Die §§ 1 bis 9 sind unter Berücksichtigung der durch das Bundesgesetz BGBl. Nr. 254/1993 getroffenen Änderungen (§ 2 Abs. 1 Z 12 und § 5 Abs. 1 Z 2) für die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 30. April 1993 anzuwenden.
@@ -170,6 +170,7 @@ Bei Sattelanhängern ist das kraftfahrrechtlich höchste zulässige Gesamtgewich
 - 11. § 6 Abs. 1, Abs. 3 Z 2 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020 tritt mit 1. Jänner 2021 in Kraft. § 7 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020 tritt mit Ablauf des 31. Dezember 2020 außer Kraft.
 - 12. § 2 Abs. 1 Z 9, § 5 Abs. 1 Z 2 lit. a und § 5 Abs. 2 Teilstrich 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, treten mit 1. Jänner 2023 in Kraft.
 - 13. § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 201/2023 tritt mit 1. Jänner 2024 in Kraft und ist erstmalig auf Steuererklärungen für das Kalenderjahr 2023 anzuwenden.
+- 14. § 1 Abs. 1 Z 1 lit. a und c (Anm.: lit a von Novelle nicht betroffen), § 2 Abs. 1 Z 9 und § 5, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025, treten mit Ablauf des 31. März 2025 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des § 8 der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## Art. 18
