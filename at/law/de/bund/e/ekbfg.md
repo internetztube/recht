@@ -44,7 +44,7 @@ language_status: "official"
 (2) Der EKBF stellt eine nicht abzugsfähige Betriebsausgabe dar (§ 12 Abs. 1 Z 6 Körperschaftsteuergesetz 1988).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40260626","since":"2024-01-01","amended_by":"BGBl. I Nr. 13/2024"} -->
+<!-- {"label":"§ 4","id":"NOR40268903","since":"2025-03-19","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Absetzbetrag für begünstigte Investitionen**
 § 4. (1) Vom gemäß § 3 ermittelten EKBF kann ein Absetzbetrag für begünstigte Investitionen in erneuerbare Energien und Energieeffizienz abgezogen werden. Voraussetzung dafür ist, dass Anschaffungs- oder Herstellungskosten von begünstigten Investitionsgütern nach dem 31. Dezember 2021 und vor dem 1. Jänner 2024 (Erhebungszeiträume zweites Kalenderhalbjahr 2022 und Kalenderjahr 2023) oder nach dem 31. Dezember 2023 und vor dem 1. Jänner 2025 (Erhebungszeitraum Kalenderjahr 2024) anfallen. Erstreckt sich die Anschaffung oder Herstellung von begünstigten Investitionsgütern über diese Zeiträume hinaus, kann der Absetzbetrag auch für in den jeweiligen Zeiträumen anfallende Teilbeträge der Anschaffungs- oder Herstellungskosten geltend gemacht werden.
@@ -54,6 +54,7 @@ Der Bundesminister für Finanzen wird ermächtigt, die Voraussetzungen samt Inla
 (3) Begünstigte Investitionen sind
 - – in den Erhebungszeiträumen zweites Kalenderhalbjahr 2022 und Kalenderjahr 2023 im Ausmaß von 50 %
 - – im Erhebungszeitraum Kalenderjahr 2024 im Ausmaß von 75 %
+- – im Erhebungszeitraum April bis Dezember 2025, Kalenderjahr 2026, Kalenderjahr 2027, Kalenderjahr 2028 und Kalenderjahr 2029 im Ausmaß von 75%
 der tatsächlichen Anschaffungs- und Herstellungskosten als Absetzbetrag zu berücksichtigen. Der Absetzbetrag für begünstigte Investitionen beträgt höchstens 17,5 % des gemäß § 3 ermittelten Betrages.
 
 ## § 5
@@ -89,8 +90,9 @@ zu erfolgen.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40260628","since":"2024-03-28","amended_by":"BGBl. I Nr. 13/2024"} -->
+<!-- {"label":"§ 8","id":"NOR40268840","since":"2025-03-19","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Inkrafttreten**
 § 8. (1) Dieses Bundesgesetz tritt mit 31. Dezember 2022 in Kraft.
 (2) § 1 Abs. 3 Z 1, § 2 Abs. 1, § 4 sowie § 6 Abs. 1 und Abs. 2 Z 1 bis 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2024, treten mit 1. Jänner 2024 in Kraft.
+(3) § 1 Abs. 1 und Abs. 3 Z 1, § 2 Abs. 1 dritter Satz und Abs. 2 letzter Satz, § 3 Abs. 2, § 4 Abs. 1 erster Satz (Anm.: offensichtlich gemeint: § 4 Abs. 1 zweiter Satz), § 5 Abs. 1 und 2 sowie § 6 Abs. Abs. 2 Z 2 bis 8, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025, treten mit 1. April 2025 in Kraft.
