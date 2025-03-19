@@ -113,7 +113,7 @@ language_status: "official"
 
 **Schlussbestimmungen**
 § 10. (1) Die Stabilitätsabgabe und die Sonderzahlung (§ 5) stellen nicht abzugsfähige Betriebsausgaben dar (§ 12 Abs. 1 Z 6 Körperschaftsteuergesetz 1988, BGBl. Nr. 401/1988).
-(Anm.: Abs. 2 mit 1.1.2025 außer Kraft getreten)
+(2) Der Bundesminister für Finanzen hat die Steuersätze gemäß § 3 hinsichtlich der Auswirkungen auf die Finanzmarktstabilität und der budgetären Auswirkungen bis zum 31. Oktober 2029 zu evaluieren.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Finanzen betraut.
 (4) Der Bundesminister für Finanzen hat im Hinblick auf die Entwicklungen in der Europäischen Union die Stabilitätsabgabe unter Einbeziehung der Oesterreichischen Nationalbank spätestens bis 30. September 2012 und im Hinblick auf die Wirkungsweise des Fonds gemäß § 7a Abs. 3 spätestens bis 30. September 2013 zu evaluieren.
 (5) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
