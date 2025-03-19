@@ -996,7 +996,7 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 § 78. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40262570","since":"2024-07-05","amended_by":"BGBl. I Nr. 66/2024"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40268879","since":"2025-03-19","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1183,9 +1183,11 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 (182) § 8 Abs. 5 und § 81 Abs. 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2023 treten mit 1. Jänner 2024 in Kraft.
 (183) § 27 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023 tritt mit 1. Juli 2024 in Kraft.
 (184) § 17 sowie § 46 und § 46a jeweils samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2024 treten mit 1. Juli 2025 in Kraft. § 1 Abs. 2, § 12 Abs. 3, § 18 Abs. 7 Z 3, § 19 Abs. 1 sowie § 55 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2024 treten mit 1. Juli 2024 in Kraft.
+(185) § 81 Abs. 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 tritt rückwirkend mit 1. Jänner 2024 in Kraft.
+(186) § 81 Abs. 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 tritt mit 1. April 2025 in Kraft.
 
 ## Art. 7 § 80
-<!-- {"label":"Art. 7 § 80","id":"NOR40255760","since":"2023-10-13","amended_by":"BGBl. I Nr. 118/2023"} -->
+<!-- {"label":"Art. 7 § 80","id":"NOR40268880","since":"2025-03-19","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Außerkrafttreten**
 § 80. (1) § 18 Abs. 2 lit. c und Abs. 4 sowie die Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, treten mit Ablauf des 31. Juli 1993 außer Kraft. Vor dem Außerkrafttreten dieser Bestimmung geltend gemachte Ansprüche (§ 46) werden nicht berührt. Eine Geltendmachung liegt auch vor, wenn der Anspruch ruht.
@@ -1206,6 +1208,7 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 (16) § 34 samt Überschrift und § 42 Abs. 6 sowie die Notstandshilfeverordnung, BGBl. Nr. 352/1973, in der Fassung der Verordnung BGBl. II Nr. 490/2001, treten mit 1. Juli 2018 außer Kraft; sie gelten jedoch für Zeiträume vor dem 1. Juli 2018 weiter.
 (17) § 39a samt Überschrift tritt mit Ende Dezember 2021 außer Kraft.
 (18) § 20 Abs. 7, § 27 Abs. 2a und § 27a einschließlich Überschrift treten mit Ablauf des 31. Dezember 2023 außer Kraft. § 20 Abs. 7 ist für Maßnahmen, die bis Ende Dezember 2023 begonnen haben, weiterhin anzuwenden.
+(19) Die §§ 26 und 26a jeweils samt Überschrift treten mit Ablauf des 31. März 2025 außer Kraft.
 
 ## Art. 7 § 81
 <!-- {"label":"Art. 7 § 81","id":"NOR40268881","since":"2025-01-01","amended_by":"BGBl. I Nr. 7/2025"} -->
