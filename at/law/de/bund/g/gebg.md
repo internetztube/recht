@@ -71,11 +71,11 @@ language_status: "official"
 (2) Das Finanzamt Österreich kann zur Sicherung der Einhaltung der Gebührenvorschriften bei nicht ordnungsgemäßer Entrichtung oder nicht ordnungsgemäßer Gebührenanzeige bei den im Abs. 1 genannten Gebühren zusätzlich eine Erhöhung bis zu 50 vH, bei den anderen Gebühren, mit Ausnahme der Wettgebühren nach § 33 TP 17 Abs. 1 Z 1, eine Erhöhung bis zum Ausmaß der verkürzten (gesetzmäßigen) Gebühr erheben. Bei Festsetzung dieser Gebührenerhöhung ist insbesondere zu berücksichtigen, inwieweit dem Gebührenschuldner bei Beachtung dieses Bundesgesetzes das Erkennen der Gebührenpflicht einer Schrift oder eines Rechtsgeschäftes zugemutet werden konnte, ob eine Gebührenanzeige geringfügig oder beträchtlich verspätet erstattet wurde sowie, ob eine Verletzung der Gebührenbestimmungen erstmalig oder wiederholt erfolgt ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40050769","since":"2007-01-01","amended_by":"BGBl. I Nr. 10/2004"} -->
+<!-- {"label":"§ 10","id":"NOR40268795","since":"2025-03-19","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **II. Abschnitt.**
 **Feste Stempelgebühren für Schriften und Amtshandlungen.**
-§ 10. Unter Schriften im Sinne des § 1 sind die in den Tarifbestimmungen (§ 14) angeführten Eingaben und Beilagen, amtlichen Ausfertigungen, Protokolle, Rechnungen und Zeugnisse zu verstehen.
+§ 10. Unter Schriften im Sinne des § 1 sind die in den Tarifbestimmungen (§ 14) angeführten Eingaben und Beilagen, amtlichen Ausfertigungen, Protokolle und Zeugnisse sowie sonstigen Anträge und Erledigungen zu verstehen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40254880","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
@@ -840,7 +840,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 sind bei der Ermittlung der Bemessungsgrundlage für die Tarifposten 5 und 9 des § 33 nicht zu berücksichtigen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40263535","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
+<!-- {"label":"§ 37","id":"NOR40268797","since":"2025-03-19","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 § 37. (1) § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 tritt am 1. September 1997 in Kraft.
 (2) Die festen Gebührensätze, § 2 Z 3, § 4, § 5 Abs. 2, § 14 Tarifpost 1 Abs. 1 Z 1 und Abs. 3, Tarifpost 6 Abs. 3, Tarifpost 6 Abs. 5 Z 3, Z 4, Z 4a, Z 8, Z 14, Z 17, Z 19, Tarifpost 11 und Tarifpost 14 Abs. 2 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997, treten mit 1. Dezember 1997 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 30. November 1997 verwirklicht werden. § 14 Tarifpost 1 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist auf Sachverhalte anzuwenden, die vor dem 1. Dezember 1997 verwirklicht wurden. Abweichend vom ersten Satz treten die Gebührensätze des § 14 Tarifpost 15 (Anm.: idF BGBl. I Nr. 103/1997) mit 1. März 1998 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 28. Februar 1998 verwirklicht werden. § 14 Tarifpost 6 Abs. 5 Z 22 tritt mit 1. März 1998 in Kraft und ersetzt Art. IV Z 1 des Bundesgesetzes, mit dem das Kraftfahrgesetz 1967 (19. KFG-Novelle), die 4. Kraftfahrgesetz-Novelle und das Gebührengesetz 1957 geändert werden, BGBl. I Nr. 103/1997.
@@ -917,6 +917,8 @@ sind bei der Ermittlung der Bemessungsgrundlage für die Tarifposten 5 und 9 des
 - 4. § 14 Tarifpost 12 samt Überschrift in der Fassung des genannten Bundesgesetzes tritt mit 1. Juni 2025 in Kraft und ist auf Ansuchen anzuwenden, die nach dem 31. Mai 2025 gestellt werden.
 - 5. § 14 Tarifpost 6 Abs. 5 Z 9 in der Fassung des Art. 7 Z 3 des genannten Bundesgesetzes tritt mit 1. Jänner 2026 in Kraft und ist auf Ansuchen anzuwenden, die nach dem 31. Dezember 2025 gestellt werden.
 - 6. § 35 Abs. 7 in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 2025 in Kraft.
+(50) § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(51) § 33 TP 17 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 tritt mit 1. April 2025 in Kraft und ist auf Sachverhalte anzuwenden, für die die Gebührenschuld nach dem 31. März 2025 entsteht.
 (__________________
 Anm. 1: gemäß BGBl. II Nr. 340/2023: 5.12.2023)
 
