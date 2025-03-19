@@ -368,10 +368,10 @@ begründet ist.
 (6) In Rechtsstreitigkeiten nach Abs. 3 steht keiner Partei ein Kostenersatzanspruch an die andere Partei zu.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR40254008","since":"2023-11-01","amended_by":"BGBl. I Nr. 85/2023"} -->
+<!-- {"label":"§ 15a","id":"NOR40268858","since":"2025-03-19","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Kündigungs- und Entlassungsschutz**
-§ 15a. Der Arbeitnehmer kann ab Bekanntgabe einer in § 14a Abs. 1 oder 14e vorgesehenen Maßnahme und bis zum Ablauf von vier Wochen nach deren Ende rechtswirksam weder gekündigt noch entlassen werden. Abweichend vom ersten Satz kann eine Kündigung oder Entlassung rechtswirksam ausgesprochen werden, wenn vorher die Zustimmung des zuständigen Arbeits- und Sozialgerichts eingeholt wurde. Das Gericht hat über eine Kündigung unter Berücksichtigung der betrieblichen Erfordernisse und der Interessen des Arbeitnehmers zu entscheiden. Dasselbe gilt bei der Begleitung von schwersterkrankten Kindern.
+§ 15a. Der Arbeitnehmer kann ab Bekanntgabe einer in § 14a Abs. 1 § 14b oder 14e vorgesehenen Maßnahme und bis zum Ablauf von vier Wochen nach deren Ende rechtswirksam weder gekündigt noch entlassen werden. Abweichend vom ersten Satz kann eine Kündigung oder Entlassung rechtswirksam ausgesprochen werden, wenn vorher die Zustimmung des zuständigen Arbeits- und Sozialgerichts eingeholt wurde. Das Gericht hat über eine Kündigung unter Berücksichtigung der betrieblichen Erfordernisse und der Interessen des Arbeitnehmers zu entscheiden. Dasselbe gilt bei der Begleitung von schwersterkrankten Kindern.
 
 ## § 15b
 <!-- {"label":"§ 15b","id":"NOR40177166","since":"2016-01-01","amended_by":"BGBl. I Nr. 152/2015"} -->
@@ -428,7 +428,7 @@ Der Arbeitnehmer hat den Arbeitgeber unverzüglich über die Verkehrsbeschränku
 (Anm.: Abs. 3 mit 31.12.2024 außer Kraft getreten, vgl. BGBl. I Nr. 72/2020)
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40264614","since":"2024-07-20","amended_by":"BGBl. I Nr. 110/2024"} -->
+<!-- {"label":"§ 19","id":"NOR40268859","since":"2025-03-19","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum in Kraft.
@@ -491,6 +491,7 @@ Der Arbeitnehmer hat den Arbeitgeber unverzüglich über die Verkehrsbeschränku
 - 56. § 14 Abs. 1, § 14b, § 14c Abs. 2, § 14d Abs. 2 und 4a, § 15 Abs. 1 sowie § 16a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 treten mit 1. November 2023 in Kraft.
 - 57. Die §§ 1 Abs. 4, 2 Abs. 1 erster Satz, 2 Abs. 2 bis 6, 2i, 7 samt Überschrift, 7a samt Überschrift, 11b samt Überschrift, § 14e Abs. 1 und 3 und § 15 Abs. 1 und in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2024 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 2 Abs. 2 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2024 gilt für ab diesem Zeitpunkt abgeschlossene Arbeitsverträge.
 - 58. § 2h samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2024 tritt mit 1. Jänner 2025 in Kraft und ist auf ab diesem Zeitpunkt neu geschlossene Telearbeitsvereinbarungen sowie auf bestehende Vereinbarungen gemäß § 2h Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 110/2024 anzuwenden. § 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2024 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+- 59. § 11 Abs. 5, § 11a Abs. 6, § 13a Abs. 8 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 treten mit 1. April 2025 in Kraft. § 12 tritt mit Ablauf des 31. März 2025 mit der Maßgabe außer Kraft, dass diese Bestimmung weiter auf vor Ablauf des 31. März 2025 vereinbarte Freistellungen Anwendung findet, für die eine Förderung aus Mitteln der Arbeitslosenversicherung oder des Arbeitsmarktservice in Anspruch genommen wird. § 15a in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz, § 7b Abs. 3 und 6, § 7f sowie des § 18b Abs. 1a letzter Satz der/die Bundesminister/in für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
