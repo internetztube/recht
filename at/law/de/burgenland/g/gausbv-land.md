@@ -153,13 +153,14 @@ Für die Abhaltung der mündlichen kommissionellen Modulblockprüfungen hat die 
 (2) Bei Übernahme einer Leitungsfunktion im amtsärztlichen Dienst ist die Grundausbildung gemäß § 6 Abs. 3 in der Dienstprüfungsgruppe DPG 6 in vollem Umfang abzulegen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40027061","since":"2024-10-15"} -->
+<!-- {"label":"§ 13","id":"LBG40027821","since":"2025-03-21","amended_by":"LGBl. Nr. 12/2025"} -->
 
 **§ 13**
 **Rechtskundiger Verwaltungsdienst**
-Bedienstete des rechtskundigen Dienstes haben zusätzlich zur Absolvierung aller Module, im Rahmen ihrer praktischen Verwendung (§ 3 Abs. 2) nachstehende fachliche Verwendungen nachzuweisen:
+(1) Bedienstete des rechtskundigen Dienstes haben zusätzlich zur Absolvierung aller Module, im Rahmen ihrer praktischen Verwendung (§ 3 Abs. 2) nachstehende fachliche Verwendungen nachzuweisen:
 - 1. bei einer Bezirkshauptmannschaft für einen Zeitraum von mindestens sechs Monaten und
-- 2. in zumindest zwei Fachabteilungen des Amtes der Landesregierung für einen Zeitraum von mindestens sechs Monaten, wobei die Bediensteten in einer Fachabteilung mindestens für einen Zeitraum von zwei Monaten zu verwenden sind.
+- 2. in zumindest einer Fachabteilung des Amtes der Landesregierung für einen Zeitraum von mindestens sechs Monaten, wobei die Bediensteten im Falle einer Zuteilung für mehrere Fachabteilungen mindestens für einen Zeitraum von zwei Monaten in einer Fachabteilung zu verwenden sind.
+(2) Bedienstete, die nachweislich über eine mehrjährige Berufserfahrung im juristischen Bereich verfügen, können von der Pflicht zur Absolvierung einer praktischen Verwendung gemäß Abs. 1 ausgenommen werden. Im Falle des Vorliegens eines wichtigen dienstlichen Interesses kann in Einzelfällen von dieser Voraussetzung abgesehen werden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"LBG40027062","since":"2024-10-15"} -->
@@ -199,9 +200,10 @@ Soweit in dieser Verordnung auf landesrechtliche Regelungen verwiesen wird und n
 (3) Module, die vor dem Außerkrafttreten der Verordnung über die Grundausbildung für die Verwendungsgruppen A bis D, LGBl. Nr. 41/2005, in der Fassung der Verordnung LGBl. Nr. 80/2020, absolviert wurden sowie erfolgreich abgelegte mündliche Teilprüfungen sind auf die Grundausbildung anzurechnen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40027065","since":"2024-10-15"} -->
+<!-- {"label":"§ 17","id":"LBG40027822","since":"2025-03-21","amended_by":"LGBl. Nr. 12/2025"} -->
 
 **§ 17**
 **Inkrafttreten und Außerkrafttreten**
 (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Die Verordnung über die Grundausbildung für die Verwendungsgruppen A bis D, LGBl. Nr. 41/2005, in der Fassung der Verordnung LGBl. Nr. 80/2020, ist für Bedienstete, die den Ausnahmetatbeständen des § 9a Bgld. LVBG 2013 und des § 36a LBDG 1997 unterliegen, bis 30. Juni 2026 weiterhin in Geltung und tritt mit Ablauf des 30. Juni 2026 außer Kraft.
+(3) § 13 in der Fassung der Verordnung LGBl. Nr. 12/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
