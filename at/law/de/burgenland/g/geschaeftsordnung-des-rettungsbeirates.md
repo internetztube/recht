@@ -13,13 +13,13 @@ language_status: "official"
 # Geschäftsordnung des Rettungsbeirates
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40004039","since":"2004-04-15","amended_by":"LGBl. Nr. 36/2004"} -->
+<!-- {"label":"§ 1","id":"LBG40027827","since":"2025-03-29","amended_by":"LGBl. Nr. 14/2025"} -->
 
 **§ 1**
 **Einberufung**
 (1) Der Rettungsbeirat, im folgenden kurz Beirat genannt, ist vom Vorsitzenden oder bei dessen Verhinderung von seinem Stellvertreter (§ 6 Abs. 4) nach Bedarf, mindestens jedoch einmal in jedem Kalenderjahr einzuberufen. Er ist außerdem auf Verlangen von mindestens drei Mitgliedern so zeitgerecht einzuberufen, daß der Beirat spätestens vier Wochen nach Eintreffen dieses Verlangens bei der Geschäftsstelle (§ 1) zusammentreten kann.
 (2) Die Einladung zur Sitzung hat schriftlich an alle Mitglieder und alle Ersatzmitglieder des Beirates unter Bekanntgabe von Zeit, Ort und Tagesordnung derart zu ergehen, daß sie spätestens am fünften Tage vor der Sitzung jedem Mitglied und jedem Ersatzmitglied zukommt.
-In besonders dringlichen Fällen kann die Einladung - ohne Einhaltung dieser Frist - auch auf telefonischem oder telegrafischem Wege oder in sonst geeigneter Weise erfolgen.
+In besonders dringlichen Fällen kann die Einladung - ohne Einhaltung dieser Frist - auch auf telefonischem oder auch in jeder anderen technischen Weise, insbesondere elektronisch erfolgen oder in sonst geeigneter Weise erfolgen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG12006178","since":"1996-07-30"} -->
@@ -60,13 +60,14 @@ Die Tagesordnung wird vom Vorsitzenden festgelegt. Jeder stimmführende Sitzungs
 (4) Der Vorsitzende wird im Verhinderungsfalle durch das von ihm bestimmte Mitglied der Landesregierung vertreten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12006183","since":"1996-07-30"} -->
+<!-- {"label":"§ 7","id":"LBG40027828","since":"2025-03-29","amended_by":"LGBl. Nr. 14/2025"} -->
 
 **§ 7**
 **Beschlußfassung**
-(1) Der Beirat ist beschlußfähig, wenn eine ordnungsgemäße Einberufung erfolgt ist und der Vorsitzende oder sein Stellvertreter und wenigstens fünf weitere stimmführende Sitzungsteilnehmer anwesend sind. Ist zum Zeitpunkt des vom Vorsitzenden festgelegten Sitzungsbeginns die erforderliche Zahl an stimmführenden Teilnehmern nicht anwesend, so hat der Beirat eine halbe Stunde nach diesem Termin neuerlich zusammenzutreten und die Tagesordnung ohne Rücksicht auf die Zahl der Anwesenden zu behandeln und entsprechende Beschlüsse zu fassen.
-(2) Der Beirat faßt seine Beschlüsse mit einfacher Stimmenmehrheit, wobei jeder stimmführende Sitzungsteilnehmer eine Stimme hat. Die Abstimmung erfolgt durch Erheben einer Hand. Stimmenthaltung gilt als Ablehnung.
+(1) Der Beirat ist beschlußfähig, wenn eine ordnungsgemäße Einberufung erfolgt ist und der Vorsitzende oder sein Stellvertreter und mindestens die Hälfte stimmführende Sitzungsteilnehmer anwesend sind. Ist zum Zeitpunkt des vom Vorsitzenden festgelegten Sitzungsbeginns die erforderliche Zahl an stimmführenden Teilnehmern nicht anwesend, so hat der Beirat eine halbe Stunde nach diesem Termin neuerlich zusammenzutreten und die Tagesordnung ohne Rücksicht auf die Zahl der Anwesenden zu behandeln und entsprechende Beschlüsse zu fassen.
+(2) Der Beirat fasst seine Beschlüsse mit einfacher Stimmenmehrheit, wobei jeder stimmführende Sitzungsteilnehmer eine Stimme hat. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden, der zuletzt seine Stimme abgibt. Die Abstimmung erfolgt durch Handzeichen. Stimmenthaltung gilt als Ablehnung.
 (3) Wenn es der Beirat beschließt, hat die Abstimmung geheim oder namentlich zu erfolgen.
+(4) In dringenden Angelegenheiten kann ein Beschluss im Umlauf herbeigeführt werden (Umlaufbeschluss). Für einen gültigen Umlaufbeschluss haben mehr als die Hälfte der Mitglieder, darunter jedenfalls der Vorsitzende oder sein Stellvertreter, binnen sieben Tagen bei der Geschäftsstelle ihre Stimme schriftlich abzugeben. Der Vorsitzende des Beirates hat die Mitglieder unverzüglich über das Beschlussergebnis zu informieren. Kommt kein Umlaufbeschluss zustande, ist dieser Punkt bei der nächsten Sitzung des Beirates zu behandeln.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG12006184","since":"1996-07-30"} -->
@@ -106,8 +107,8 @@ Dem Vorsitzenden stehen für die Besorgung der laufenden Geschäfts des Beirates
 Die in dieser Verordnung verwendeten personenbezogenen Ausdrücke gelten für Frauen in der jeweiligen weiblichen Form.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG12006189","since":"1996-07-30"} -->
+<!-- {"label":"§ 13","id":"LBG40027829","since":"2025-03-29","amended_by":"LGBl. Nr. 14/2025"} -->
 
 **§ 13**
-**Schlußbestimmungen**
-Die im § 1 Abs. 1 enthaltene Verpflichtung zur Einberufung des Beirates mindestens in jedem Kalenderjahr gilt erstmalig für das zweite Halbjahr 1996.
+**Inkrafttreten**
+§ 1 Abs. 2, § 7 Abs. 1, 2 und 4, in der Fassung der Verordnung LGBl. Nr. 14/2025, treten mit dem der Kundmachung folgenden Tag in Kraft.
