@@ -40,7 +40,7 @@ Anhänger, die von einem Kraftfahrzeug eines anderen Steuerschuldners gezogen we
 - 6. Kraftfahrzeuge der Klassen L1e, L2e, L3e, L4e und L5e (Krafträder), deren Hubraum 100 Kubikzentimeter nicht übersteigt;
 - 7. Zugmaschinen und Motorkarren, die ausschließlich oder vorwiegend in land- und forstwirtschaftlichen Betrieben verwendet werden und ausschließlich von jenen gezogene Anhänger;
 - 8. kraftfahrrechtlich als selbstfahrende Arbeitsmaschine und als Anhänger-Arbeitsmaschine genehmigte Fahrzeuge;
-- 9. Kraftfahrzeuge, die auf Grund ihres Antriebes (insbesondere Elektro oder Wasserstoff) einen CO2Emissionswert von 0 g/km aufweisen;
+- 9. Elektrisch angetriebene Kraftfahrzeuge gemäß § 1 Abs. 1 Z 1 sowie der Klassen L1e, L2e, L3e, L4e und L5e (Krafträder), deren Leistung des Elektromotors in Kilowatt 4 Kilowatt nicht übersteigt. Kraftfahrzeuge gemäß § 1 Abs. 1 Z 1 lit. c sind von der Befreiung insoweit umfasst, als diese auch die Voraussetzungen nach § 1 Abs. 1 Z 1 lit. a oder b erfüllen;
 - 10. Kraftfahrzeuge, für die die Bescheinigung der Zulassung und die Kennzeichentafeln bei der zuständigen Behörde hinterlegt werden,
   - – bei Fahrzeugen, deren höchstes zulässiges Gesamtgewicht mehr als 3,5 Tonnen beträgt, für einen Zeitraum von mindestens zehn Tagen,
   - – bei anderen Fahrzeugen für einen Zeitraum von mindestens 45 Tagen;
