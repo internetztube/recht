@@ -362,12 +362,12 @@ Ich schwöre, daß ich die in der Republik Österreich geltende Rechtsordnung un
 - 3. der Bundespräsident hinsichtlich der übrigen Richter.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40230446","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 30","id":"NOR40274281","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Ausschreibung der Planstellen**
 § 30. (1) Jede zu besetzende Planstelle ist auszuschreiben, mehrere gleichartige Planstellen können gemeinsam ausgeschrieben werden. Mit der Ausschreibung einer Planstelle kann die Ausschreibung der durch die Besetzung dieser Planstelle allenfalls freiwerdenden Planstelle (Folgeposten) verbunden werden.
 (2) Die Planstellen des Präsidenten und der Vizepräsidenten des Obersten Gerichtshofes und der Präsidenten der Oberlandesgerichte sind vom Bundesministerium für Justiz auszuschreiben. Mit seiner Ermächtigung sind die anderen Planstellen des Obersten Gerichtshofes vom Präsidenten dieses Gerichtshofes, alle übrigen Planstellen vom Präsidenten des Oberlandesgerichtes, in dessen Sprengel die Planstelle zu besetzen ist, auszuschreiben.
-(3) Die Ausschreibung ist auf der beim Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport eingerichteten Website „Karriere Öffentlicher Dienst“ und zusätzlich im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen.
+(3) Die Ausschreibung ist auf der beim Bundeskanzleramt eingerichteten Website „Karriere Öffentlicher Dienst“ und zusätzlich im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40230447","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
@@ -2294,11 +2294,11 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (3) Mit Ermächtigung des Bundesministeriums für Justiz haben der Leiter der Generalprokuratur die Ausschreibung der übrigen Planstellen bei der Generalprokuratur und der Leiter der Oberstaatsanwaltschaft die Ausschreibung der übrigen Planstellen im Bereich der Oberstaatsanwaltschaft zu veranlassen.
 
 ## § 178
-<!-- {"label":"§ 178","id":"NOR40230479","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 178","id":"NOR40274292","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 § 178. (1) Die Ausschreibung hat die staatsanwaltschaftliche Planstelle zu bezeichnen und den Hinweis zu enthalten, dass Bewerber die gesetzlichen Voraussetzungen für die Ernennung zum Staatsanwalt erfüllen müssen.
 (2) Die Ausschreibung hat möglichst drei Monate vor, spätestens jedoch innerhalb eines Monats nach Freiwerden der Planstelle zu erfolgen.
-(3) Die Ausschreibung hat auf der beim Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport eingerichteten Website „Karriere Öffentlicher Dienst“ und zusätzlich im Amtsblatt zur Wiener Zeitung zu erfolgen. Sie kann daneben auch auf andere geeignete Weise verlautbart werden.
+(3) Die Ausschreibung hat auf der beim Bundeskanzleramt eingerichteten Website „Karriere Öffentlicher Dienst“ und zusätzlich im Amtsblatt zur Wiener Zeitung zu erfolgen. Sie kann daneben auch auf andere geeignete Weise verlautbart werden.
 (4) Für die Überreichung der Bewerbungsgesuche ist eine Frist zu setzen, die nicht weniger als einen Monat betragen soll.
 (5) Sobald eine Staatsanwältin, die bei Justizbehörden in den Ländern, oder bei der Generalprokuratur verwendet wird, die beabsichtigte Inanspruchnahme einer Karenz nach dem MSchG meldet, kann die Ausschreibung der nach dem Allgemeinen Teil des jährlichen Personalplans hiefür vorgesehenen Ersatzplanstelle erfolgen. Die Planstelle kann frühestens mit dem Beginn der mutterschutzbedingten Abwesenheit der Staatsanwältin besetzt werden.
 
@@ -2675,7 +2675,7 @@ Es beträgt:
 § 206. Auf die Richterinnen und Richter des Verwaltungsgerichtshofes sind die in § 7 des Verwaltungsgerichtshofgesetzes 1985, BGBl. Nr. 10, angeführten Bestimmungen dieses Bundesgesetzes mit der Maßgabe anzuwenden, dass in den §§ 65, 66 und 168 die Worte „des Obersten Gerichtshofes“ durch die Worte „des Verwaltungsgerichtshofes“ ersetzt werden.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR40265511","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 207","id":"NOR40274298","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Ernennung der Richterinnen und Richter des Bundesverwaltungs- und Bundesfinanzgerichts**
 § 207. (1) Zur Richterin oder zum Richter des Bundesverwaltungsgerichts und des Bundesfinanzgerichts kann nur ernannt werden, wer
@@ -2684,8 +2684,8 @@ Es beträgt:
 - 3. zumindest über eine fünfjährige juristische Berufserfahrung verfügt und
 - 4. für die mit der Ausübung der Tätigkeit einer Richterin oder eines Richters des Bundesverwaltungsgerichts oder des Bundesfinanzgerichts verbundenen Aufgaben persönlich und fachlich geeignet ist.
 - 5. Abweichend von Z 2 und 3 müssen die Richterinnen und Richter des Bundesfinanzgerichts ein einschlägiges Hochschulstudium, das dem Studium des österreichischen Rechts (§ 2a) in qualitativer und quantitativer Hinsicht entspricht, abgeschlossen haben und über eine fünfjährige einschlägige Berufserfahrung verfügen.
-(2) Vor der Ernennung der Präsidentin oder des Präsidenten oder der Vizepräsidentin oder des Vizepräsidenten ist die betreffende Planstelle von der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport, vor der Ernennung einer Richterin oder eines Richters von der Präsidentin oder vom Präsidenten zur allgemeinen Bewerbung auszuschreiben. Die Ausschreibung hat möglichst drei Monate vor, spätestens jedoch innerhalb eines Monats nach Freiwerden der Planstelle zu erfolgen.
-(3) Die Ausschreibung ist auf der beim Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport eingerichteten Website „Karriere Öffentlicher Dienst“ und zusätzlich im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen. Die Ausschreibung kann daneben auch auf andere geeignete Weise verlautbart werden.
+(2) Vor der Ernennung der Präsidentin oder des Präsidenten oder der Vizepräsidentin oder des Vizepräsidenten ist die betreffende Planstelle von der Bundeskanzlerin oder dem Bundeskanzler, vor der Ernennung einer Richterin oder eines Richters von der Präsidentin oder vom Präsidenten zur allgemeinen Bewerbung auszuschreiben. Die Ausschreibung hat möglichst drei Monate vor, spätestens jedoch innerhalb eines Monats nach Freiwerden der Planstelle zu erfolgen.
+(3) Die Ausschreibung ist auf der beim Bundeskanzleramt eingerichteten Website „Karriere Öffentlicher Dienst“ und zusätzlich im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen. Die Ausschreibung kann daneben auch auf andere geeignete Weise verlautbart werden.
 (4) Spätere Ernennungen gemäß § 25 Abs. 1 und § 174 Abs. 1 können bei Vorliegen der Voraussetzungen gemäß Abs. 1 Z 1 und Z 2 erfolgen, wenn die Richterin oder der Richter des Bundesverwaltungs- oder des Bundesfinanzgerichtes, eines Landesverwaltungsgerichtes oder des Verwaltungsgerichtshofes eine tatsächliche Dienstzeit von fünf Jahren als Richterin oder Richter zurückgelegt hat. Die in § 72 Abs. 5 angeführten Zeiten sind nicht einzurechnen.
 
 ## § 209
