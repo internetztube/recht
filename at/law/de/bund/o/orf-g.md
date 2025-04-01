@@ -634,18 +634,16 @@ Anm. 1: Art. 3 Z 24 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 15 Abs. 3 
 (4) Sämtliche Mitglieder der Stiftungsorgane sind, soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen im Rahmen ihrer Tätigkeit bekannt werdenden Umstände der Stiftung und der mit ihr verbundenen Unternehmen verpflichtet. Diese Geheimhaltungsverpflichtung besteht auch nach ihrem Ausscheiden als Mitglied eines Stiftungsorgans fort. Bei Ausscheiden sind alle schriftlichen Unterlagen, welche Angelegenheiten der Stiftung und der mit ihr verbundenen Unternehmen betreffen, an die Stiftung zurückzustellen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40229969","since":"2023-01-01","amended_by":"BGBl. I Nr. 10/2021"} -->
+<!-- {"label":"§ 20","id":"NOR40256351","since":"2025-04-01","amended_by":"BGBl. I Nr. 116/2023"} -->
 
 **Stiftungsrat**
 § 20. (1) Die Mitglieder des Stiftungsrates werden nach Maßgabe der nachfolgenden Bestimmungen bestellt:
 - 1. Sechs Mitglieder, die von der Bundesregierung unter Berücksichtigung des Stärkeverhältnisses der politischen Parteien im Nationalrat unter Bedachtnahme auf deren Vorschläge bestellt werden, wobei jede im Hauptausschuss des Nationalrates vertretene Partei durch mindestens ein Mitglied im Stiftungsrat vertreten sein muss;
 - 2. neun Mitglieder bestellen die Länder, wobei jedem Land das Recht auf Bestellung eines Mitgliedes zukommt;
-- 3. neun Mitglieder bestellt die Bundesregierung;
-- 4. sechs Mitglieder bestellt der Publikumsrat;
+(Anm.: Z 3 und 4 aufgehoben durch VfGH, BGBl. I Nr. 116/2023)
 - 5. fünf Mitglieder werden unter Anwendung des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, vom Zentralbetriebsrat bestellt.
 Bei der Bestellung von Mitgliedern nach Z 1 bis 4 ist darauf zu achten, dass diese
-- 1. die persönliche und fachliche Eignung durch eine entsprechende Vorbildung oder einschlägige Berufserfahrung in den vom Stiftungsrat zu besorgenden Angelegenheiten aufweisen und
-- 2. über Kenntnisse des österreichischen und internationalen Medienmarktes verfügen oder sich auf Grund ihrer bisherigen Tätigkeit im Bereich der Wirtschaft, Wissenschaft, Kunst oder Bildung hohes Ansehen erworben haben.
+- 1. die persönliche und fachliche Eignung durch eine entsprechende Vorbildung oder einschlägige Berufserfahrung in den vom Stiftungsrat zu besorgenden Angelegenheiten aufweisen.
 (2) Die Mitglieder des Stiftungsrates haben dieselbe Sorgfaltspflicht und Verantwortlichkeit wie Aufsichtsratsmitglieder einer Aktiengesellschaft. Über Ansprüche gegen Mitglieder des Stiftungsrates entscheiden die ordentlichen Gerichte nach den Bestimmungen der Zivilprozessordnung.
 (3) Zum Mitglied des Stiftungsrats dürfen nicht bestellt werden:
 - 1. Personen, die in einem Arbeitsverhältnis zum Österreichischen Rundfunk stehen; dieser Ausschlussgrund gilt nicht für die gemäß Abs. 1 Z 5 bestellten Mitglieder;
@@ -658,7 +656,7 @@ Bei der Bestellung von Mitgliedern nach Z 1 bis 4 ist darauf zu achten, dass die
 - 8. Angestellte von Rechtsträgern der staatsbürgerlichen Bildungsarbeit im Bereich der politischen Parteien (§ 1 PubFG, BGBl. Nr. 369/1984);
 - 9. Mitarbeiter des Kabinetts eines Bundesministers oder Büros eines Staatssekretärs oder eines anderen in § 5, 6 oder 8 Abs. 1 des Bezügegesetzes genannten Organs des Bundes oder eines Landes;
 - 10. Bedienstete der Kommunikationsbehörde Austria und Mitglieder des Bundesverwaltungsgerichtes sowie Angestellte der RTR-GmbH.
-(4) Die Funktionsperiode des Stiftungsrates dauert vier Jahre vom Tag seines ersten Zusammentretens an gerechnet, jedenfalls aber bis zu dem Tag, an dem der neu bestellte Stiftungsrat zusammentritt. Während einer Funktionsperiode können die von der Bundesregierung bestellten Mitglieder nur dann vorzeitig abberufen werden, wenn der Bundespräsident eine neue Bundesregierung bestellt hat, ein von einem Land bestelltes Mitglied nur dann, wenn der Landtag eine neue Landesregierung gewählt hat und die von Publikumsrat und Zentralbetriebsrat bestellten Mitglieder nur dann, wenn diese sich neu konstituiert haben. Im Fall des vorzeitigen Ausscheidens ist unverzüglich ein neues Mitglied für den Rest der Funktionsperiode zu bestellen. Hat ein Mitglied des Stiftungsrates drei aufeinander folgenden Einladungen zu einer Sitzung ohne genügende Entschuldigung keine Folge geleistet oder tritt bei einem Mitglied ein Ausschlussgrund gemäß Abs. 3 nachträglich ein, so hat dies nach seiner Anhörung der Stiftungsrat durch Beschluss festzustellen. Diese Feststellung hat den Verlust der Mitgliedschaft zur Folge und es ist ein neues Mitglied für den Rest der Funktionsperiode zu bestellen.
+(4) Die Funktionsperiode des Stiftungsrates dauert vier Jahre vom Tag seines ersten Zusammentretens an gerechnet, jedenfalls aber bis zu dem Tag, an dem der neu bestellte Stiftungsrat zusammentritt. Im Fall des vorzeitigen Ausscheidens ist unverzüglich ein neues Mitglied für den Rest der Funktionsperiode zu bestellen. Hat ein Mitglied des Stiftungsrates drei aufeinander folgenden Einladungen zu einer Sitzung ohne genügende Entschuldigung keine Folge geleistet oder tritt bei einem Mitglied ein Ausschlussgrund gemäß Abs. 3 nachträglich ein, so hat dies nach seiner Anhörung der Stiftungsrat durch Beschluss festzustellen. Diese Feststellung hat den Verlust der Mitgliedschaft zur Folge und es ist ein neues Mitglied für den Rest der Funktionsperiode zu bestellen.
 (5) Wenn die zur Bestellung von Mitgliedern des Stiftungsrates berechtigten Organe gemäß Abs. 1 von diesem Recht keinen Gebrauch machen und keine Mitglieder bestellen, so bleiben bei einer Feststellung der Beschlussfähigkeit des Stiftungsrates gemäß Abs. 6 die nicht bestellten Mitglieder außer Betracht.
 (6) Der Stiftungsrat gibt sich seine Geschäftsordnung selbst. Er wählt aus seiner Mitte einen Vorsitzenden und einen Vorsitzenden-Stellvertreter. Die Sitzungen des Stiftungsrates werden von seinem Vorsitzenden, im Verhinderungsfall von dessen Stellvertreter einberufen; der Vorsitzende ist zur unverzüglichen Einberufung des Stiftungsrates verpflichtet, wenn dies von einem Drittel seiner Mitglieder oder vom Generaldirektor schriftlich unter Beifügung des Entwurfes einer Tagesordnung verlangt wird. Er ist bei Anwesenheit von mindestens der Hälfte seiner Mitglieder beschlussfähig. Er fasst seine Beschlüsse in offener Abstimmung und – mit Ausnahme der Beschlüsse gemäß § 22 Abs. 5 und § 41 Abs. 1 – mit einfacher Mehrheit der abgegebenen Stimmen. Der Vorsitzende stimmt mit; bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden, im Verhinderungsfall die Stimme seines Stellvertreters. Bei Beschlüssen gemäß § 31 Abs. 1 und 2 sind die vom Zentralbetriebsrat bestellten Mitglieder des Stiftungsrates nicht stimmberechtigt und bei der Feststellung der Beschlussfähigkeit nicht mitzuzählen.
 (Anm.: Abs. 6a mit Ablauf des 31.12.2022 außer Kraft getreten)
@@ -786,7 +784,7 @@ nicht betraut werden.
 (2) Bei der Auswahl von Bewerbern um eine ausgeschriebene Stelle sowie bei der Beförderung von Dienstnehmern ist in erster Linie die fachliche Eignung zu berücksichtigen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40254113","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
+<!-- {"label":"§ 28","id":"NOR40256350","since":"2025-04-01","amended_by":"BGBl. I Nr. 116/2023"} -->
 
 **Publikumsrat**
 § 28. (1) Zur Wahrung der Interessen der Hörer und Seher ist am Sitz des Österreichischen Rundfunks ein Publikumsrat einzurichten.
@@ -807,12 +805,11 @@ nicht betraut werden.
 - 4. die evangelische Kirche bestellt ein Mitglied;
 - 5. die Rechtsträger der staatsbürgerlichen Bildungsarbeit im Bereich der politischen Parteien (BGBl. Nr. 369/1984) bestellen je ein Mitglied;
 - 6. die Akademie der Wissenschaften bestellt ein Mitglied.
-(4) Der Bundeskanzler hat für die weiteren Mitglieder Vorschläge von Einrichtungen bzw. Organisationen, die für die nachstehenden Bereiche bzw. Gruppen repräsentativ sind, einzuholen: die Hochschulen, die Bildung, die Kunst, der Sport, die Jugend, die Schüler, die älteren Menschen, die behinderten Menschen, die Eltern bzw. Familien, die Volksgruppen, die Touristik, die Kraftfahrer, die Konsumenten und der Umweltschutz.
-(5) Der Bundeskanzler hat die in Frage kommenden Einrichtungen und Organisationen gemäß Abs. 4 durch Verlautbarung auf der elektronischen Verlautbarungs- und Informationsplattform des Bundes zur Erstattung von Dreier-Vorschlägen einzuladen und die eingelangten Vorschläge öffentlich bekannt zu machen.
+(Anm.: Abs. 4 und 5 aufgehoben durch VfGH, BGBl. I Nr. 116/2023)
 (6) Der Bundeskanzler hat siebzehn weitere Mitglieder aus den eingelangten Vorschlägen zu den in Abs. 4 genannten Bereichen bzw. Gruppen zu bestellen, wobei für jeden Bereich ein Mitglied zu bestellen ist. Im Sinne von Art. 29 und 30 des Übereinkommens über die Rechte von Menschen mit Behinderungen, BGBl. III Nr. 155/2008, müssen im Publikumsrat die Interessen von Menschen mit Behinderungen durch eine selbst behinderte Person vertreten werden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40229970","since":"2023-01-01","amended_by":"BGBl. I Nr. 10/2021"} -->
+<!-- {"label":"§ 29","id":"NOR40256352","since":"2025-04-01","amended_by":"BGBl. I Nr. 116/2023"} -->
 
 **Funktionsdauer, Vorsitz und Beschlussfassung**
 § 29. (1) Die Funktionsperiode des Publikumsrates dauert vier Jahre vom Tag seines ersten Zusammentrittes an gerechnet, jedenfalls aber bis zu dem Tag, an dem der neue Publikumsrat zusammentritt.
@@ -821,15 +818,15 @@ nicht betraut werden.
 (4) Der Publikumsrat fasst seine Beschlüsse bei Anwesenheit von mindestens der Hälfte der Mitglieder und mit der einfachen Mehrheit der abgegebenen Stimmen. Für Beschlüsse gemäß § 41 Abs. 1 ist eine Zweidrittelmehrheit erforderlich. Die für den Stiftungsrat geltenden Bestimmungen zur Feststellung der Beschlussfähigkeit bei Nichtbestellung und über die Vertretung im Fall der Verhinderung bei einer Sitzung gelten sinngemäß.
 (Anm.: Abs. 4a mit Ablauf des 31.12.2022 außer Kraft getreten)
 (5) Hat ein Mitglied des Publikumsrates drei aufeinander folgenden Einladungen zu einer Sitzung ohne genügende Entschuldigung keine Folge geleistet oder tritt bei einem Mitglied nachträglich ein Ausschlussgrund gemäß § 28 Abs. 2 ein, so hat dies nach seiner Anhörung der Publikumsrat durch Beschluss festzustellen. Diese Feststellung hat den Verlust der Mitgliedschaft zur Folge und es ist unverzüglich für den Rest der Funktionsperiode ein neues Mitglied zu bestellen.
-(6) Scheidet ein Mitglied des Publikumsrates vor Ablauf seiner Funktionsperiode aus seiner Funktion, so ist für den Rest der Funktionsperiode ein neues Mitglied zu bestellen. Scheidet ein gemäß § 28 Abs. 6 bestelltes Mitglied vorzeitig aus, so hat der Bundeskanzler die Einrichtungen bzw. Gruppen des vom ausgeschiedenen Mitglied vertretenen Bereiches zur Erstattung von Vorschlägen aufzufordern. Die Vorschläge sind ohne Verzug zu erstatten. Aus den eingelangten Vorschlägen hat der Bundeskanzler ein Mitglied zu bestellen.
+(6) Scheidet ein Mitglied des Publikumsrates vor Ablauf seiner Funktionsperiode aus seiner Funktion, so ist für den Rest der Funktionsperiode ein neues Mitglied zu bestellen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40254114","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
+<!-- {"label":"§ 30","id":"NOR40256353","since":"2025-04-01","amended_by":"BGBl. I Nr. 116/2023"} -->
 
 **Aufgaben des Publikumsrats**
 § 30. (1) Dem Publikumsrat obliegt
 - 1. die Erstattung von Empfehlungen hinsichtlich der Programmgestaltung und von Vorschlägen für den technischen Ausbau;
-- 2. die Bestellung von sechs Mitgliedern des Stiftungsrates;
+(Anm.: Z 2 aufgehoben durch VfGH, BGBl. I Nr. 116/2023)
 - 3. die Anrufung der Regulierungsbehörde;
 - 4. die Genehmigung von Beschlüssen des Stiftungsrates, mit denen die Höhe des ORFBeitrags festgelegt wird;
 - 5. die Erstattung von Vorschlägen zur Erfüllung des gesetzlichen Auftrages in den in diesem Gesetz vorgesehenen Fällen, und Stellungnahme zur Anrechnung von Programmanteilen für Volksgruppen. Dazu können vom Publikumsrat Vertreter der Volksgruppenbeiräte angehört werden;
