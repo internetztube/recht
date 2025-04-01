@@ -13,10 +13,10 @@ language_status: "official"
 # Einsatzzulagengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40172088","since":"2015-06-30","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40274721","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Anspruch auf Einsatzzulage**
-§ 1. (1) Eine Einsatzzulage gebührt Personen, die in einem Dienstverhältnis zum Bundesministerium für Landesverteidigung und Sport stehen, sofern sie einer Organisationseinheit des Bundesheeres zugeordnet sind und im Rahmen eines Einsatzes nach § 2 Abs. 1 lit. a bis c des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, oder der unmittelbaren Vorbereitung eines Einsatzes verwendet werden.
+§ 1. (1) Eine Einsatzzulage gebührt Personen, die in einem Dienstverhältnis zum Bundesministerium für Landesverteidigung stehen, sofern sie einer Organisationseinheit des Bundesheeres zugeordnet sind und im Rahmen eines Einsatzes nach § 2 Abs. 1 lit. a bis c des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, oder der unmittelbaren Vorbereitung eines Einsatzes verwendet werden.
 (2) Die Einsatzzulage tritt während des Einsatzes oder der unmittelbaren Vorbereitung eines Einsatzes an die Stelle
 - 1. der Nebengebühren nach den §§ 16, 17 bis 18, 19a, 19b und 20 des Gehaltsgesetzes 1956, BGBl. Nr. 54 (bei Vertragsbediensteten in Verbindung mit § 22 Abs. 1 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86),
 - 2. der Ansprüche nach der Reisegebührenvorschrift 1955, BGBl. Nr. 133, und
@@ -105,7 +105,7 @@ des ihm nach dem Gehaltsgesetz 1956 gebührenden Monatsbezuges mit Ausnahme der 
 (8) Der Langtitel, § 1 Abs. 1, § 2 Abs. 1, § 2a Abs. 2, § 7a samt Überschrift und § 10, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015, treten mit 30. Juni 2015 in Kraft.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40172092","since":"2015-06-30","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 10","id":"NOR40274724","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Vollziehung**
-§ 10. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Landesverteidigung und Sport betraut.
+§ 10. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Landesverteidigung betraut.
