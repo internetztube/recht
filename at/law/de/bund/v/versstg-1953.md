@@ -41,7 +41,7 @@ language_status: "official"
 (2) Wird auf die Prämie ein Gewinnanteil verrechnet und nur der Unterschied zwischen Prämie und Gewinnanteil an den Versicherer gezahlt, so ist dieser Unterschiedsbetrag Versicherungsentgelt. Als Gewinnanteil gilt auch die Rückvergütung eines Teiles der Prämie für schadenfreien Verlauf (Bonus).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40246248","since":"2023-06-01","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 4","id":"NOR40268815","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Ausnahmen von der Besteuerung**
 § 4. (1) Von der Besteuerung ausgenommen ist die Zahlung des Versicherungsentgeltes
@@ -59,13 +59,13 @@ language_status: "official"
 - 10. für eine Versicherung beförderter Güter gegen Verlust oder Beschädigung als Transportgüterversicherung einschließlich Valoren-, Kriegsrisiko- und Streikrisikoversicherung, wenn sich die Versicherung auf Güter bezieht, die ausschließlich im Ausland oder im grenzüberschreitenden Verkehr einschließlich der Durchfuhr befördert werden; dies gilt nicht bei der Beförderung von Gütern zwischen inländischen Orten, bei der die Güter nur zur Durchfuhr in das Ausland gelangen. Die Besteuerung der Zahlung des Versicherungsentgeltes für eine Haftpflichtversicherung sowie eine Speditionsversicherung bleibt unberührt.
 - 11. für eine Versicherung, die die Voraussetzungen des § 108b des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400/1988, in der jeweils geltenden Fassung, in Verbindung mit § 17 des Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetzes – BMSVG, BGBl. I Nr. 100/2002 in der jeweils geltenden Fassung, oder gleichartigen österreichischen Rechtsvorschriften erfüllt, für eine Pensionskassenvorsorge im Sinne des § 17 Abs. 1 Z 4 lit. b BMSVG oder gleichartiger österreichischer Rechtsvorschriften, weiters für Versicherungen im Rahmen der Zukunftsvorsorge gemäß § 108g bis § 108i EStG 1988 einschließlich der Verfügungen nach § 108i Abs. 1 Z 2 und Z 3 lit. a, c, d und e EStG 1988.
 (2) Von der Besteuerung ausgenommen ist ferner die Zahlung des Versicherungsentgeltes unmittelbar an einen ausländischen Versicherer durch eine in Österreich beglaubigte diplomatische oder konsularische Vertretung oder durch die Mitglieder oder das sonstige Personal dieser Vertretung, sofern diese Personen Angehörige des Entsendestaates sind und entweder der inländischen Gerichtsbarkeit nicht unterliegen oder als Berufsbeamte außerhalb ihres Amtes in Österreich keine Erwerbstätigkeit ausüben. Die Steuer wird jedoch erhoben, wenn das Versicherungsentgelt an einen inländischen Bevollmächtigten des ausländischen Versicherers gezahlt wird.
-(3) Von der Steuer gemäß § 6 Abs. 3 sind ausgenommen:
+(3) Von der Steuer gemäß § 6 sind ausgenommen:
 - 1. Kraftfahrzeuge, die für eine Gebietskörperschaft zugelassen und zur Verwendung im Bereich des öffentlichen Sicherheitsdienstes oder der Justizwache bestimmt sind, sowie Heeresfahrzeuge;
 - 2. Kraftfahrzeuge, die ausschließlich oder vorwiegend für die Feuerwehr, für den Rettungsdienst oder als Krankenwagen bestimmt sind;
 - 3. Kraftfahrzeuge, die mit Probefahrtkennzeichen oder mit Überstellungskennzeichen benützt werden;
 - 4. Kraftfahrzeuge der Klassen M2 und M3 (Omnibusse) sowie Kraftfahrzeuge, die ausschließlich oder vorwiegend im Mietwagen- oder Taxigewerbe verwendet werden;
 - 5. Invalidenkraftfahrzeuge;
-- 6. Kraftfahrzeuge, die auf Grund ihres Antriebes (insbesondere Elektro oder Wasserstoff) einen CO2Emissionswert von 0 g/km aufweisen;
+- 6. Elektrisch angetriebene Kraftfahrzeuge der Klassen L1e, L2e, L3e, L4e und L5e (Krafträder), deren Leistung des Elektromotors in Kilowatt 4 Kilowatt nicht übersteigt;
 - 7. Kraftfahrzeuge der Klassen L1e, L2e, L3e, L4e und L5e (Krafträder), deren Hubraum 100 Kubikzentimeter nicht übersteigt;
 - 8. Kraftfahrzeuge, für die die Zulassungsbescheinigung und die Kennzeichentafeln bei der zuständigen Behörde für einen Zeitraum von mindestens 45 Tagen hinterlegt werden; der Tag, an dem die Hinterlegung erfolgt, und der Tag der Wiederausfolgung werden nicht in die Frist einbezogen;
 - 9. Kraftfahrzeuge, die von Menschen mit Behinderungen zur persönlichen Fortbewegung verwendet werden müssen, ab Stellung eines Befreiungsansuchens gemäß lit. f in einer für die Zulassung des Kraftfahrzeuges örtlich zuständigen Zulassungsstelle. Folgende Voraussetzungen müssen erfüllt sein:
@@ -95,37 +95,17 @@ jene Daten, die für den Vollzug der Befreiung gemäß Z 9 und der Bestimmungen 
 (4) Bei Wegfall der Voraussetzungen für die Ausnahme von der Besteuerung gemäß Abs. 3 tritt Steuerpflicht ein; hievon hat der Versicherungsnehmer den Versicherer unverzüglich in Kenntnis zu setzen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40246249","since":"2023-06-01","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 5","id":"NOR40268816","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Steuerberechnung**
 § 5. (1) Die Steuer wird für jede einzelne Versicherung berechnet. Die Bemessungsgrundlage ist
 - 1. regelmäßig das Versicherungsentgelt;
-- 2. bei Pflanzenversicherungen gegen Elementarschäden (Hagel, Frost und andere ungünstige Witterungsverhältnisse) in der Land- und Forstwirtschaft, einschließlich der Einrichtungen, die dem Schutz dieser Kulturen dienen, und bei Versicherungen von landwirtschaftlichen Nutztieren gegen Krankheiten, Seuchen und Unfälle für jedes Versicherungsjahr die Versicherungssumme;
-- 3. bei Versicherungsverträgen, die gemäß § 59 des Kraftfahrgesetzes 1967, BGBl. Nr. 267/1967, in der jeweils geltenden Fassung abgeschlossen werden, neben dem Versicherungsentgelt
-  - a) bei Kraftfahrzeugen der Klassen L1e, L2e, L3e, L4e und L5e,
-    - aa) die vor dem 1. Oktober 2020 erstmalig zugelassen wurden, der Hubraum in Kubikzentimetern,
-    - bb) die nach dem 30. September 2020 erstmalig zugelassen werden, der Hubraum in Kubikzentimetern und die kombinierten CO2-Emissionen in Gramm pro Kilometer, die nach dem World Motorcycle Test Cycle (WMTC) gemäß der Verordnung (EU) Nr. 168/2013 über die Genehmigung und Marktüberwachung von zwei- oder dreirädrigen und vierrädrigen Fahrzeugen, ABl. Nr. L 60 vom 2. März 2013, Seite 52 zuletzt geändert durch Verordnung (EU) Nr. 129/2019 zur Änderung der Verordnung (EU) Nr. 168/2013 hinsichtlich der Anwendung der Stufe Euro 5 auf die Typgenehmigung von zwei- oder dreirädrigen und vierrädrigen Fahrzeugen, ABl. Nr. L 30 vom 16. Januar 2019, Seite 106, ermittelt wurden;
-  - b) bei Kraftfahrzeugen der Klasse M1 mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen, ausgenommen Wohnmobile der Aufbauart „SA“, bei denen das Basisfahrzeug ein Kraftfahrzeug der Klasse N ist,
-    - aa) die vor dem 1. Oktober 2020 erstmalig zugelassen wurden, die Leistung des Verbrennungsmotors in Kilowatt,
-    - bb) die nach dem 30. September 2020 erstmalig zugelassen werden und für welche die CO2-Emissionen gemäß der Verordnung (EU) 2017/1151 zur Ergänzung der Verordnung (EG) Nr. 715/2007 über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Richtlinie 2007/46/EG, der Verordnung (EG) Nr. 692/2008 sowie der Verordnung (EU) Nr. 1230/2012 und zur Aufhebung der Verordnung (EG) Nr. 692/2008 (im Folgenden: Verordnung (EU) 2017/1151), ABl. Nr. L 175 vom 7. Juli 2017, Seite 1, nach dem weltweit harmonisierten Prüfverfahren für leichte Nutzfahrzeuge (WLTP) ermittelt wurden, die Leistung des Verbrennungsmotors in Kilowatt und der kombinierte WLTP-Wert der CO2-Emissionen in Gramm pro Kilometer, bei extern aufladbaren Hybridelektrofahrzeugen jedoch der gewichtet kombinierte WLTP-Wert der CO2-Emissionen in Gramm pro Kilometer,
-    - cc) die nach dem 30. September 2020 erstmalig zugelassen werden und für welche die CO2-Emissionen nicht gemäß der Verordnung (EU) 2017/1151 ermittelt wurden, die Leistung des Verbrennungsmotors in Kilowatt;
-  - c) bei allen übrigen Kraftfahrzeugen mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen, ausgenommen bei Zugmaschinen und Motorkarren, die Leistung des Verbrennungsmotors in Kilowatt.
+- 2. bei Pflanzenversicherungen gegen Elementarschäden (Hagel, Frost und andere ungünstige Witterungsverhältnisse) in der Land- und Forstwirtschaft, einschließlich der Einrichtungen, die dem Schutz dieser Kulturen dienen, und bei Versicherungen von landwirtschaftlichen Nutztieren gegen Krankheiten, Seuchen und Unfälle für jedes Versicherungsjahr die Versicherungssumme.
+(Anm.: Z 3 aufgehoben durch Art. 5 Z 4, BGBl. I Nr. 7/2025)
 (2) Bei Versicherungen, für die die Steuer vom Versicherungsentgelt und nach dem gleichen Steuersatz zu berechnen ist, darf der Versicherer die Steuer vom Gesamtbetrag der an ihn gezahlten Versicherungsentgelte berechnen, wenn er die Steuer in das Versicherungsentgelt eingerechnet hat. Hat der Versicherer die Steuer in das Versicherungsentgelt nicht eingerechnet, aber in den Geschäftsbüchern das Versicherungsentgelt und die Steuer in einer Summe gebucht, so darf er die Steuer von dem Gesamtbetrag dieser Summen berechnen.
 (3) Für Pflanzenversicherungen gegen Elementarschäden (Hagel, Frost und andere ungünstige Witterungsverhältnisse) in der Land- und Forstwirtschaft, einschließlich der Einrichtungen, die dem Schutz dieser Kulturen dienen, und für Versicherungen von landwirtschaftlichen Nutztieren gegen Krankheiten, Seuchen und Unfälle darf das Finanzamt dem Versicherer gestatten, die Steuer von der Gesamtversicherungssumme aller von ihm übernommenen Versicherungen zu berechnen.
 (4) In Fällen, in denen die Feststellung der Unterlagen für die Steuerfestsetzung unverhältnismäßig schwierig sein würde, kann die Berechnung und Entrichtung der Steuer im Pauschverfahren zugelassen werden.
-(5) Für die Steuerberechnung gemäß Abs. 1 Z 3 sind die in der Zulassungsbescheinigung eingetragenen Werte maßgebend. Ist die Leistung des Verbrennungsmotors nicht in Kilowatt angegeben, hat die Umrechnung gemäß § 64 des Maß- und Eichgesetzes 1950, BGBl. Nr. 152, in der Fassung des Bundesgesetzes BGBl. Nr. 174/1973, zu erfolgen. Bruchteile von Kilowatt oder Gramm pro Kilometer sind auf volle Kilowatt oder Gramm pro Kilometer aufzurunden. Fehlt eine entsprechende Eintragung, ist bei Kraftfahrzeugen
-- – gemäß § 5 Abs. 1 Z 3 lit. a sublit. aa ein Hubraum von 350 Kubikzentimeter,
-- – gemäß § 5 Abs. 1 Z 3 lit. a sublit. bb ein Hubraum von 350 Kubikzentimeter oder ein CO2-Ausstoß von 85 Gramm pro Kilometer,
-- – gemäß § 5 Abs. 1 Z 3 lit. b sublit. aa und cc sowie lit. c eine Leistung des Verbrennungsmotors von 50 Kilowatt,
-- – gemäß § 5 Abs. 1 Z 3 lit. b sublit. bb eine Leistung des Verbrennungsmotors von 85 Kilowatt oder ein CO2-Ausstoß von 125 Gramm pro Kilometer anzusetzen.
-(6) Werte in fremder Währung sind zur Berechnung der Steuer nach den für die Umsatzsteuer geltenden Vorschriften umzurechnen.
-(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 59/2001)
-
-## § 6
-<!-- {"label":"§ 6","id":"NOR40246250","since":"2023-06-01","amended_by":"BGBl. I Nr. 108/2022"} -->
-
-**Steuersatz**
-§ 6. (1) Die Steuer beträgt:
+(5) Die Steuer beträgt:
 - 1. bei der Lebens- und Invaliditätsversicherung (Kapital- und Rentenversicherungen aller Art) und bei ähnlichen Versicherungen:
   - a) 11 v. H. des Versicherungsentgeltes für Kapitalversicherungen einschließlich fondsgebundener Lebensversicherungen auf den Er- oder den Er- und Ablebensfall, mit einer Höchstlaufzeit
     - – von weniger als zehn Jahren ab Vertragsabschluss, wenn der Versicherungsnehmer und die versicherten Personen im Zeitpunkt des Abschlusses des Versicherungsvertrages jeweils das 50. Lebensjahr vollendet haben, beziehungsweise
@@ -138,64 +118,122 @@ wenn keine laufende, im Wesentlichen gleichbleibende Prämienzahlung vereinbart 
 - 5. bei der Überweisung des Deckungserfordernisses gemäß § 48 des Pensionskassengesetzes oder § 96 VAG 2016 oder bei Leistung von Übertragungsbeträgen an ausländische Einrichtungen im Sinne des § 5 Z 4 des Pensionskassengesetzes
   - – 2,5 vH des Deckungserfordernisses oder Übertragungsbetrages, wenn die Leistungszusage (§ 1 BPG) allen oder bestimmten Gruppen von bei diesen Unternehmen Beschäftigten gewährt wurde. Die Mitglieder von Vertretungsorganen juristischer Personen stellen allein jedenfalls keine bestimmte Gruppe von Beschäftigten dar.
   - – 4 vH des Deckungserfordernisses oder Übertragungsbetrages, wenn die Leistungszusage (§ 1 BPG) nicht allen oder bestimmten Gruppen von Beschäftigten eines Unternehmens gewährt wurde.
-(1a) Bei Lebensversicherungen unterliegt das gezahlte Versicherungsentgelt nachträglich einer weiteren Steuer von 7 v. H., wenn
-- 1. das Versicherungsverhältnis in welcher Weise immer in eine in Abs. 1 Z 1 lit. a bezeichnete Versicherung verändert wird; im Fall einer Prämienfreistellung gilt dies nur dann, wenn sie innerhalb von drei Jahren ab Vertragsabschluss auf einen Zeitraum von mehr als einem Jahr erfolgt;
+(6) Bei Lebensversicherungen unterliegt das gezahlte Versicherungsentgelt nachträglich einer weiteren Steuer von 7 v. H., wenn
+- 1. das Versicherungsverhältnis in welcher Weise immer in eine in Abs. 5 Z 1 lit. a bezeichnete Versicherung verändert wird; im Fall einer Prämienfreistellung gilt dies nur dann, wenn sie innerhalb von drei Jahren ab Vertragsabschluss auf einen Zeitraum von mehr als einem Jahr erfolgt;
 - 2. bei einem Versicherungsverhältnis, bei dem bei Vertragsabschluss keine laufende, im Wesentlichen gleichbleibende Prämienzahlung vereinbart war oder bei dem innerhalb von drei Jahren ab Vertragsabschluss eine Prämienfreistellung auf einen Zeitraum von mehr als einem Jahr erfolgt,
   - a) im Fall einer Kapitalversicherung einschließlich fondsgebundener Lebensversicherung oder einer Rentenversicherung vor Ablauf
     - – von zehn Jahren ab Vertragsabschluss, wenn der Versicherungsnehmer und die versicherten Personen im Zeitpunkt des Abschlusses des Versicherungsvertrages jeweils das 50. Lebensjahr vollendet haben, beziehungsweise
     - – von fünfzehn Jahren ab Vertragsabschluss in allen anderen Fällen
-ein Rückkauf erfolgt und die Versicherung dem Steuersatz des Abs. 1 Z 1 lit. b unterlegen hat. Ist der Versicherungsnehmer keine natürliche Person, gilt das Erfordernis der Vollendung des 50. Lebensjahres nur für die versicherten Personen.
+ein Rückkauf erfolgt und die Versicherung dem Steuersatz des Abs. 5 Z 1 lit. b unterlegen hat. Ist der Versicherungsnehmer keine natürliche Person, gilt das Erfordernis der Vollendung des 50. Lebensjahres nur für die versicherten Personen.
   - b) im Falle einer Rentenversicherung, bei der der Beginn der Rentenzahlungen vor Ablauf
     - – von zehn Jahren ab Vertragsabschluss, wenn der Versicherungsnehmer oder eine der versicherten Personen im Zeitpunkt des Abschlusses des Vertrages jeweils das 50. Lebensjahr vollendet haben, beziehungsweise
     - – von fünfzehn Jahren ab Vertragsabschluss in allen anderen Fällen
 vereinbart ist, diese mit einer Kapitalzahlung abgefunden wird. Ist der Versicherungsnehmer keine natürliche Person, gilt das Erfordernis der Vollendung des 50. Lebensjahres nur für die versicherten Personen.
 Als Prämienfreistellung gilt für die Frage der Versicherungssteuerpflicht gemäß Z 1 und 2 jede Nichtbezahlung der Prämie, es sei denn, die Nichtbezahlung betrifft ein Versicherungsverhältnis, bei dem der Arbeitgeber Prämien im Rahmen der betrieblichen Altersvorsorge für seine Arbeitnehmer auf der Grundlage eines Kollektivvertrages, einer Betriebsvereinbarung oder einer zwischen ihm und einem Arbeitnehmer abgeschlossenen Vereinbarung leistet.
 Prämienherabsetzungen sind wie Prämienfreistellungen zu beurteilen, wenn sie mehr als 50% des vereinbarten laufenden Versicherungsentgeltes umfassen.
-Im Übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehenden Versicherungsvertrages, der dem Steuersatz des Abs. 1 Z 1 lit. b unterliegt, auf insgesamt mehr als das Zweifache der ursprünglichen Versicherungssumme gegen eine nicht laufende, im Wesentlichen gleichbleibende Prämienzahlung für die Frage der Versicherungssteuerpflicht gemäß Abs. 1 Z 1 lit. a als selbständiger Abschluss eines neuen Versicherungsvertrages. Wird das Zweifache der Versicherungssumme erst nach mehrmaligen Aufstockungen überschritten, so unterliegt das gezahlte Versicherungsentgelt für die vorangegangenen Aufstockungen nachträglich einer weiteren Versicherungssteuer von 7 v. H.
-(2) Bei Pflanzenversicherungen gegen Elementarschäden (Hagel, Frost und andere ungünstige Witterungsverhältnisse) in der Land- und Forstwirtschaft, einschließlich der Einrichtungen, die dem Schutz dieser Kulturen dienen, und bei Versicherungen von landwirtschaftlichen Nutztieren gegen Krankheiten, Seuchen und Unfälle beträgt die Steuer für jedes Versicherungsjahr 0,2 ‰ der Versicherungssumme.
-- (3) 1. Bei der Kraftfahrzeug-Haftpflichtversicherung für im Inland zum Verkehr zugelassene Kraftfahrzeuge erhöht sich die nach § 5 Abs. 1 Z 1 ergebende Steuer für jeden Monat des Bestehens eines Versicherungsvertrages über die Kraftfahrzeug-Haftpflichtversicherung gemäß § 59 des Kraftfahrgesetzes 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung (motorbezogene Versicherungssteuer), wenn das Versicherungsentgelt jährlich zu entrichten ist, bei
-  - a) Kraftfahrzeugen der Klassen L1e, L2e, L3e, L4e und L5e
-    - aa) gemäß § 5 Abs. 1 Z 3 lit. a sublit. aa um 0,025 Euro je Kubikzentimeter Hubraum
-    - bb) gemäß § 5 Abs. 1 Z 3 lit. a sublit. bb um 0,014 Euro je Kubikzentimeter des um 52 Kubikzentimeter verringerten Hubraums sowie 0,20 Euro je Gramm des um 52 verringerten Wertes der CO2-Emissionen in Gramm pro Kilometer, mindestens aber 10 Gramm pro Kilometer;
-  - b) Kraftfahrzeugen der Klasse M1 mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen, ausgenommen Wohnmobile der Aufbauart „SA“, bei denen das Basisfahrzeug ein Kraftfahrzeug der Klasse N ist,
-    - aa) gemäß § 5 Abs. 1 Z 3 lit. b sublit. aa je Kilowatt der um 24 Kilowatt verringerten Leistung des Verbrennungsmotors
-      - – für die ersten 66 Kilowatt um 0,62 Euro,
-      - – für die weiteren 20 Kilowatt um 0,66 Euro
-      - – und für die darüber hinausgehenden Kilowatt um 0,75 Euro,
-mindestens um 6,20 Euro. Für mit einem Fremdzündungsmotor ausgestattete Kraftfahrzeuge, die vor dem 1. Jänner 1987 erstmals im Inland zum Verkehr zugelassen wurden, erhöht sich die motorbezogene Versicherungssteuer um 20%, sofern nicht nachgewiesen wird, dass das Kraftfahrzeug die gemäß § 1d Abs. 1 Z 3 Kategorie A oder B der KDV 1967, BGBl. Nr. 399/1967, in der Fassung der 34. Novelle, BGBl. Nr. 579/1991, vorgeschriebenen Schadstoffgrenzwerte einhält;
-    - bb) gemäß § 5 Abs. 1 Z 3 lit. b sublit. bb, um 0,72 Euro je Kilowatt der um 65 Kilowatt verringerten Leistung des Verbrennungsmotors sowie 0,72 Euro je Gramm des um 115 Gramm pro Kilometer verringerten Wertes der CO2-Emissionen in Gramm pro Kilometer; es sind aber mindestens 5 Kilowatt und mindestens 5 Gramm pro Kilometer anzusetzen;
-    - cc) gemäß § 5 Abs. 1 Z 3 lit. b sublit. cc, je Kilowatt der um 24 Kilowatt verringerten Leistung des Verbrennungsmotors
-    - – für die ersten 66 Kilowatt um 0,65 Euro,
-    - – für die weiteren 20 Kilowatt um 0,70 Euro,
-    - – und für die darüber hinausgehenden Kilowatt um 0,79 Euro,
-mindestens um 6,50 Euro;
-  - c) allen übrigen Kraftfahrzeugen gemäß § 5 Abs. 1 Z 3 lit. c je Kilowatt der um 24 Kilowatt verringerten Leistung des Verbrennungsmotors
-    - aa) die vor dem 1. Oktober 2020 erstmalig zugelassen wurden,
-    - – für die ersten 66 Kilowatt um 0,62 Euro,
-    - – für die weiteren 20 Kilowatt um 0,66 Euro,
-    - – und für die darüber hinausgehenden Kilowatt um 0,75 Euro,
-mindestens um 6,20 Euro, höchstens aber um 72 Euro;
-    - bb) die nach dem 30. September 2020 erstmalig zugelassen werden,
-    - – für die ersten 66 Kilowatt um 0,65 Euro,
-    - – für die weiteren 20 Kilowatt um 0,70 Euro,
-    - – und für die darüber hinausgehenden Kilowatt um 0,79 Euro,
-mindestens um 6,50 Euro, höchstens aber um 76 Euro.
-- 2. Die motorbezogene Versicherungssteuer für Kraftfahrzeuge gemäß Z 1 lit. a sublit. aa, lit. b sublit. aa und lit. c sublit. aa erhöht sich, wenn das Versicherungsentgelt
-- – halbjährlich zu entrichten ist, um 6%;
-- – vierteljährlich zu entrichten ist, um 8%;
-- – monatlich zu entrichten ist, um 10%.
-(Anm.: Z 2a aufgehoben durch BGBl. I Nr. 59/2001)
-- 3. Für Zeiträume, die kürzer sind als ein Monat, ist die motorbezogene Versicherungssteuer für den von einem vollen Monat abweichenden Zeitraum anteilig zu entrichten. Hiebei ist der Monat mit 30 Tagen anzusetzen.
-- 4. Wird zwei oder drei Kraftfahrzeugen ein Wechselkennzeichen gemäß § 48 Abs. 2 des Kraftfahrgesetzes 1967 zugewiesen, so ist die Steuer gemäß Z 1 bis 3 nur für das Kraftfahrzeug zu entrichten, das der höchsten Steuer unterliegt; dabei bleiben Kraftfahrzeuge, die gemäß § 4 Abs. 3 steuerbefreit sind oder gemäß Z 1 der motorbezogenen Versicherungssteuer nicht unterliegen, unberücksichtigt.
-- 5. Im Versicherungsschein sind die Bemessungsgrundlage und die Steuer gesondert auszuweisen.
-- 6. Der Versicherungsnehmer hat dem Versicherer alle für den Bestand und Umfang der Abgabepflicht bedeutsamen Umstände vollständig und wahrheitsgemäß darzulegen.
-- 7. Der Versicherer hat unrichtige Berechnungen der motorbezogenen Versicherungssteuer zu berichtigen. Berichtigungen können nur für das laufende und die zwei vorangegangenen Kalenderjahre erfolgen. Nachforderungen auf Grund von Berichtigungen sind vom Versicherungsnehmer ab Aufforderung zu entrichten. Die §§ 38 und 39 Versicherungsvertragsgesetz, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung, gelten entsprechend. Lehnt der Versicherer eine vom Versicherungsnehmer verlangte Berichtigung ab, hat er dem Versicherungsnehmer eine Bescheinigung über die von ihm entrichtete motorbezogene Versicherungssteuer auszustellen. Der Versicherungsnehmer kann vom Finanzamt Österreich die Rückzahlung einer zu Unrecht entrichteten motorbezogenen Versicherungssteuer beantragen. Anträge können bis zum Ablauf des zweiten Jahres gestellt werden, in welchem das Verlangen auf Richtigstellung schriftlich gestellt wurde.
-- 8. Für die motorbezogene Versicherungssteuer gelten, sofern sich nichts anderes ergibt, die Bestimmungen über die vom Versicherungsentgelt zu berechnende Steuer. Die Einteilung der Kraftfahrzeuge in Klassen richtet sich nach § 3 des Kraftfahrgesetzes 1967, BGBl. Nr. 267/1967, in der jeweils geltenden Fassung.
-  - 9. a) Beginnend mit 1. Jänner 2021 werden jährlich der Wert 115 Gramm pro Kilometer in Z 1 lit. b sublit. bb um den Wert 3 und der Wert 65 Kilowatt in Z 1 lit. b sublit. bb um den Wert 1 abgesenkt.
-  - b) Abweichend von lit. a wird der Bundesminister für Finanzen ermächtigt, einmal jährlich zum 1. Jänner des Folgejahres durch Verordnung die Steuersätze und die Abzugsbeträge gemäß Z 1 anzupassen, um die Änderung der durchschnittlichen CO2-Emissionen auf Grund der technischen Entwicklung und der regulatorischen Vorgaben zu berücksichtigen; dabei ist auf ökologische und soziale Zielsetzungen Bedacht zu nehmen.
-  - c) Die gemäß lit. a oder b angepassten Werte sind für jene Kraftfahrzeuge anzuwenden, die ab dem Wirksamwerden der Änderungen bis zum Wirksamwerden der Änderungen des Folgejahres erstmalig zugelassen werden.
-(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 33/2003)
-(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 33/2003)
+Im Übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehenden Versicherungsvertrages, der dem Steuersatz des Abs. 5 Z 1 lit. b unterliegt, auf insgesamt mehr als das Zweifache der ursprünglichen Versicherungssumme gegen eine nicht laufende, im Wesentlichen gleichbleibende Prämienzahlung für die Frage der Versicherungssteuerpflicht gemäß Abs. 5 Z 1 lit. a als selbständiger Abschluss eines neuen Versicherungsvertrages. Wird das Zweifache der Versicherungssumme erst nach mehrmaligen Aufstockungen überschritten, so unterliegt das gezahlte Versicherungsentgelt für die vorangegangenen Aufstockungen nachträglich einer weiteren Versicherungssteuer von 7 v. H.
+(7) Bei Pflanzenversicherungen gegen Elementarschäden (Hagel, Frost und andere ungünstige Witterungsverhältnisse) in der Land- und Forstwirtschaft, einschließlich der Einrichtungen, die dem Schutz dieser Kulturen dienen, und bei Versicherungen von landwirtschaftlichen Nutztieren gegen Krankheiten, Seuchen und Unfälle beträgt die Steuer für jedes Versicherungsjahr 0,2 ‰ der Versicherungssumme.
+(8) Der Versicherungsnehmer hat dem Versicherer alle für den Bestand und Umfang der Abgabepflicht bedeutsamen Umstände vollständig und wahrheitsgemäß darzulegen.
+(9) Werte in fremder Währung sind zur Berechnung der Steuer nach den für die Umsatzsteuer geltenden Vorschriften umzurechnen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40268817","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
+
+**Motorbezogene Versicherungssteuer**
+§ 6. (1) Bei der Kraftfahrzeug-Haftpflichtversicherung für im Inland zum Verkehr zugelassene Kraftfahrzeuge gemäß § 59 des Kraftfahrgesetzes 1967, BGBl. Nr. 267/1967, in der jeweils geltenden Fassung, erhöht sich die Versicherungssteuer (§ 5) um eine motorbezogene Versicherungssteuer. Die motorbezogene Versicherungssteuer beträgt für jeden Monat des Bestehens eines Versicherungsvertrages über die Kraftfahrzeug-Haftpflichtversicherung:
+- 1. für Kraftfahrzeuge der Klassen L1e, L2e, L3e, L4e und L5e mit
+  - a) rein elektrischem Antrieb 0,50 Euro je Kilowatt der um 5 Kilowatt verringerten Leistung des Elektromotors in Kilowatt; es sind aber mindestens 4 Kilowatt anzusetzen;
+  - b) anderem Antrieb, die
+    - aa) vor dem 1. Oktober 2020 erstmalig zugelassen wurden, 0,025 Euro je Kubikzentimeter des Hubraums in Kubikzentimetern;
+    - bb) nach dem 30. September 2020 erstmalig zugelassen werden, 0,014 Euro je Kubikzentimeter des um 52 Kubikzentimeter verringerten Hubraums sowie 0,20 Euro je Gramm des um 52 verringerten Wertes der CO2-Emissionen in Gramm pro Kilometer gemäß Abs. 2 Z 1; es sind aber mindestens 10 Gramm pro Kilometer anzusetzen;
+- 2. für Kraftfahrzeuge der Klasse M1 mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen, ausgenommen Wohnmobile der Aufbauart „SA“, bei denen das Basisfahrzeug ein Kraftfahrzeug der Klasse N ist, mit
+  - a) rein elektrischem Antrieb je Kilowatt der um 45 Kilowatt verringerten Leistung des Elektromotors in Kilowatt
+    - – für die ersten 35 Kilowatt 0,25 Euro,
+    - – für die nächsten 25 Kilowatt 0,35 Euro,
+    - – und für die darüber hinausgehenden Kilowatt 0,45 Euro;
+es sind aber mindestens 10 Kilowatt anzusetzen;
+sowie je Kilogramm des um 900 Kilogramm verringerten Eigengewichts in Kilogramm
+    - – für die ersten 500 Kilogramm 0,015 Euro,
+    - – für die nächsten 700 Kilogramm 0,030 Euro,
+    - – und für die darüber hinausgehenden Kilogramm 0,045 Euro;
+es sind aber mindestens 200 Kilogramm anzusetzen;
+  - b) anderem Antrieb, die vor dem 1. Oktober 2020 erstmalig zugelassen wurden, je Kilowatt der um 24 Kilowatt verringerten Leistung des Verbrennungsmotors in Kilowatt
+    - – für die ersten 66 Kilowatt 0,62 Euro,
+    - – für die weiteren 20 Kilowatt 0,66 Euro,
+    - – und für die darüber hinausgehenden Kilowatt 0,75 Euro,
+aber mindestens 6,20 Euro;
+  - c) anderem Antrieb, die nach dem 30. September 2020 erstmalig zugelassen werden und für welche die CO2-Emissionen gemäß Abs. 2 Z 2 ermittelt wurden, mit
+    - aa) extern aufladbarem Hybridelektroantrieb
+      - – 0,72 Euro je Kilowatt der um einen Abzugsbetrag gemäß sublit. cc erster Teilstrich verringerten Leistung des Verbrennungsmotors in Kilowatt sowie
+      - – 0,72 Euro je Gramm des um einen Abzugsbetrag gemäß sublit. cc dritter Teilstrich verringerten Wertes der gewichtet kombinierten CO2-Emissionen in Gramm pro Kilometer gemäß Abs. 2 Z 2;
+es sind aber mindestens 5 Kilowatt und mindestens 5 Gramm pro Kilometer anzusetzen;
+    - bb) nicht extern aufladbarem Hybridelektroantrieb sowie Fremd- oder Selbstzündungsmotor (Verbrennungsmotor)
+      - – 0,72 Euro je Kilowatt der um einen Abzugsbetrag gemäß sublit. cc erster Teilstrich verringerten Leistung des Verbrennungsmotors in Kilowatt sowie
+      - – 0,72 Euro je Gramm des um einen Abzugsbetrag gemäß sublit. cc zweiter Teilstrich verringerten Wertes der kombinierten CO2-Emissionen in Gramm pro Kilometer gemäß Abs. 2 Z 2;
+es sind aber mindestens 5 Kilowatt und mindestens 5 Gramm pro Kilometer anzusetzen;
+    - cc) Der Abzugsbetrag
+      - – von der Leistung des Verbrennungsmotors in Kilowatt beträgt für Kraftfahrzeuge, die im jeweiligen Jahr erstmalig zugelassen werden, in Kilowatt
+| 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 |
+| 65 | 64 | 63 | 62 | 61 | 60 | 59 | 58 | 57 | 56 | 55 | 54 | 53 |
+ausgehend von einem Abzugsbetrag von 53 Gramm pro Kilometer wird der Abzugsbetrag ab 1. Jänner 2033 weiter jährlich um den Wert 1 abgesenkt;
+      - – von den kombinierten CO2-Emissionen in Gramm pro Kilometer, beträgt für Kraftfahrzeuge, die im jeweiligen Jahr erstmalig zugelassen werden, in Gramm pro Kilometer
+| 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 |
+| 115 | 112 | 109 | 106 | 103 | 100 | 97 | 94 | 91 | 88 | 85 | 82 | 79 |
+ausgehend von einem Abzugsbetrag von 79 Gramm pro Kilometer wird der Abzugsbetrag ab 1. Jänner 2033 weiter jährlich um den Wert 3 abgesenkt;
+      - – von den gewichtet kombinierten CO2-Emissionen in Gramm pro Kilometer beträgt für Kraftfahrzeuge, die im jeweiligen Jahr erstmalig zugelassen werden, in Gramm pro Kilometer
+| 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 |
+| 17 | 16 | 15 | 14 | 13 | 12 | 24 | 24 | 36 | 35 | 34 | 33 | 32 |
+ausgehend von einem Abzugsbetrag von 32 Gramm pro Kilometer wird der Abzugsbetrag ab 1. Jänner 2033 weiter jährlich um den Wert 1 abgesenkt.
+  - d) anderem Antrieb, die nach dem 30. September 2020 erstmalig zugelassen werden und für welche die CO2-Emissionen nicht gemäß Abs. 2 Z 2 ermittelt wurden, je Kilowatt der um 24 Kilowatt verringerten Leistung des Verbrennungsmotors in Kilowatt
+    - – für die ersten 66 Kilowatt 0,65 Euro,
+    - – für die weiteren 20 Kilowatt 0,70 Euro,
+    - – und für die darüber hinausgehenden Kilowatt 0,79 Euro,
+aber mindestens 6,50 Euro;
+- 3. für Wohnmobile der Klasse M1 und Aufbauart „SA“, bei denen das Basisfahrzeug ein Kraftfahrzeug der Klasse N ist, sowie für alle übrigen Kraftfahrzeuge jeweils mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen, ausgenommen Zugmaschinen und Motorkarren, mit
+  - a) rein elektrischem Antrieb, je Kilowatt der um 16 Kilowatt verringerten Leistung des Elektromotors in Kilowatt
+    - – für die ersten 66 Kilowatt 0,65 Euro,
+    - – für die weiteren 20 Kilowatt 0,70 Euro,
+    - – und für die darüber hinausgehenden Kilowatt 0,79 Euro,
+aber mindestens 6,50 Euro, höchstens aber 76 Euro;
+  - b) anderem Antrieb, die vor dem 1. Oktober 2020 erstmalig zugelassen wurden, je Kilowatt der um 24 Kilowatt verringerten Leistung des Verbrennungsmotors in Kilowatt
+    - aa) für Wohnmobile der Klasse M1 und Aufbauart „SA“, bei denen das Basisfahrzeug ein Kraftfahrzeug der Klasse N ist,
+      - – für die ersten 66 Kilowatt 0,62 Euro,
+      - – für die weiteren 20 Kilowatt 0,66 Euro
+      - – und für die darüber hinausgehenden Kilowatt 0,75 Euro,
+aber mindestens 6,20 Euro;
+    - bb) für alle übrigen Kraftfahrzeuge mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen, ausgenommen Zugmaschinen und Motorkarren,
+      - – für die ersten 66 Kilowatt 0,62 Euro,
+      - – für die weiteren 20 Kilowatt 0,66 Euro,
+      - – und für die darüber hinausgehenden Kilowatt 0,75 Euro,
+aber mindestens 6,20 Euro, höchstens aber 72 Euro;
+  - c) anderem Antrieb, die nach dem 30. September 2020 erstmalig zugelassen werden, je Kilowatt der um 24 Kilowatt verringerten Leistung des Verbrennungsmotors in Kilowatt
+    - – für die ersten 66 Kilowatt 0,65 Euro,
+    - – für die weiteren 20 Kilowatt 0,70 Euro,
+    - – und für die darüber hinausgehenden Kilowatt 0,79 Euro,
+aber mindestens 6,50 Euro, höchstens aber 76 Euro.
+(2) Für die Berechnung der motorbezogenen Versicherungssteuer sind die CO2-Emissionen in Gramm pro Kilometer maßgeblich, die gemäß
+- 1. dem World Motorcycle Test Cycle (WMTC) gemäß der Verordnung (EU) Nr. 168/2013 über die Genehmigung und Marktüberwachung von zwei- oder dreirädrigen und vierrädrigen Fahrzeugen, ABl. Nr. L 60 vom 2. März 2013, S 52, zuletzt geändert durch Verordnung (EU) Nr. 129/2019 zur Änderung der Verordnung (EU) Nr. 168/2013 hinsichtlich der Anwendung der Stufe Euro 5 auf die Typgenehmigung von zwei- oder dreirädrigen und vierrädrigen Fahrzeugen, ABl. Nr. L 30 vom 16. Januar 2019, S 106;
+- 2. dem Worldwide Harmonised Light-Duty Vehicles Test Procedure (WLTP) gemäß der Verordnung (EU) 2017/1151 zur Ergänzung der Verordnung (EG) Nr. 715/2007 über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Richtlinie 2007/46/EG, der Verordnung (EG) Nr. 692/2008 sowie der Verordnung (EU) Nr. 1230/2012 und zur Aufhebung der Verordnung (EG) Nr. 692/2008 (im Folgenden: Verordnung (EU) 2017/1151), ABl. Nr. L 175 vom 7. Juli 2017, S 1;
+ermittelt wurden. Unter Leistung des Verbrennungsmotors oder Elektromotors in Kilowatt ist die Nennleistung oder Nenndauerleistung in kW laut Zulassungsbescheinigung zu verstehen.
+(3) Die motorbezogene Versicherungssteuer für Kraftfahrzeuge gemäß Abs. 1 Z 1 lit. b sublit. aa, Abs. 1 Z 2 lit. b, Abs. 1 Z 3 lit. b sublit. aa und bb erhöht sich, wenn das Versicherungsentgelt
+- 1. halbjährlich zu entrichten ist, um 6%,
+- 2. vierteljährlich zu entrichten ist, um 8%,
+- 3. monatlich zu entrichten ist, um 10%.
+(4) Die motorbezogene Versicherungssteuer gemäß Abs. 1 Z 2 lit. b sowie Abs. 1 Z 3 lit. b sublit. aa erhöht sich zusätzlich zu Abs. 3 für Kraftfahrzeuge, die mit einem Fremdzündungsmotor ausgestattet sind und vor dem 1. Jänner 1987 erstmals im Inland zum Verkehr zugelassen wurden, um 20%, sofern nicht nachgewiesen wird, dass das Kraftfahrzeug die gemäß § 1d Abs. 1 Z 3 Kategorie A oder B der Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 399/1967, in der Fassung BGBl. Nr. 579/1991, vorgeschriebenen Schadstoffgrenzwerte einhält.
+(5) Für Zeiträume, die kürzer sind als ein Monat, ist die motorbezogene Versicherungssteuer für den von einem vollen Monat abweichenden Zeitraum anteilig zu entrichten. Hiebei ist der Monat mit 30 Tagen anzusetzen.
+(6) Wird zwei oder drei Kraftfahrzeugen ein Wechselkennzeichen gemäß § 48 Abs. 2 des Kraftfahrgesetzes 1967 in der jeweils geltenden Fassung, zugewiesen, so ist die motorbezogene Versicherungssteuer nur für das Kraftfahrzeug zu entrichten, das der höchsten Steuer unterliegt; dabei bleiben Kraftfahrzeuge, die gemäß § 4 Abs. 3 steuerbefreit sind oder der motorbezogenen Versicherungssteuer nicht unterliegen, unberücksichtigt.
+(7) Im Versicherungsschein sind die Bemessungsgrundlage und die Steuer gesondert auszuweisen.
+(8) Der Versicherer hat unrichtige Berechnungen der motorbezogenen Versicherungssteuer zu berichtigen. Berichtigungen können nur für das laufende und die zwei vorangegangenen Kalenderjahre erfolgen. Nachforderungen auf Grund von Berichtigungen sind vom Versicherungsnehmer ab Aufforderung zu entrichten. Die §§ 38 und 39 Versicherungsvertragsgesetz, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung, gelten entsprechend. Lehnt der Versicherer eine vom Versicherungsnehmer verlangte Berichtigung ab, hat er dem Versicherungsnehmer eine Bescheinigung über die von ihm entrichtete motorbezogene Versicherungssteuer auszustellen. Der Versicherungsnehmer kann vom Finanzamt Österreich die Rückzahlung einer zu Unrecht entrichteten motorbezogenen Versicherungssteuer beantragen. Anträge können bis zum Ablauf des zweiten Jahres gestellt werden, in welchem das Verlangen auf Richtigstellung schriftlich gestellt wurde.
+(9) Für die motorbezogene Versicherungssteuer gelten, sofern sich nichts anderes ergibt, die Bestimmungen über die vom Versicherungsentgelt zu berechnende Steuer. Die Einteilung der Kraftfahrzeuge in Klassen richtet sich nach § 3 des Kraftfahrgesetzes 1967, BGBl. Nr. 267/1967, in der jeweils geltenden Fassung.
+(10) Für die Berechnung der motorbezogenen Versicherungssteuer sind die in der Zulassungsbescheinigung eingetragenen Werte maßgebend. Ist die Leistung des Verbrennungsmotors nicht in Kilowatt angegeben, hat die Umrechnung gemäß § 64 des Maß- und Eichgesetzes 1950, BGBl. Nr. 152, in der Fassung BGBl. Nr. 174/1973, zu erfolgen. Bruchteile von Kilogramm, Kilowatt oder Gramm pro Kilometer sind auf volle Kilogramm, Kilowatt oder Gramm pro Kilometer aufzurunden. Fehlt eine entsprechende Eintragung, ist bei Kraftfahrzeugen gemäß Abs. 1
+- 1. Z 1 lit. a eine Leistung des Elektromotors von 10 Kilowatt,
+- 2. Z 1 lit. b sublit. aa ein Hubraum von 350 Kubikzentimeter,
+- 3. Z 1 lit. b sublit. bb ein Hubraum von 350 Kubikzentimeter oder ein CO2-Ausstoß von 85 Gramm pro Kilometer,
+- 4. Z 2 lit. a eine Leistung des Elektromotors von 85 Kilowatt oder ein Eigengewicht von 1.700 Kilogramm,
+- 5. Z 2 lit. b, Z 2 lit. d, Z 3 lit. b sublit. aa und bb und Z 3 lit. c eine Leistung des Verbrennungsmotors von 50 Kilowatt,
+- 6. Z 2 lit. c sublit. aa eine Leistung des Verbrennungsmotors von 85 Kilowatt oder ein CO2-Ausstoß von 60 Gramm pro Kilometer,
+- 7. Z 2 lit. c sublit. bb eine Leistung des Verbrennungsmotors von 85 Kilowatt oder ein CO2-Ausstoß von 125 Gramm pro Kilometer,
+- 8. Z 3 lit. a eine Leistung des Elektromotors von 40 Kilowatt anzusetzen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40254578","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
