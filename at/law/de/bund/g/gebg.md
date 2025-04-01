@@ -699,7 +699,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt Österreich nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40254883","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 33","id":"NOR40268796","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost
@@ -756,7 +756,7 @@ Tarifpost 11
 (Anm.: Tarifpost 15 und 16 aufgehoben durch BGBl. Nr. 629/1994)
 17 Glücksverträge
 (1) Glücksverträge, wodurch die Hoffnung eines noch ungewissen Vorteiles versprochen und angenommen wird:
-- 1. Im Inland abgeschlossene Wetten, die nicht dem GSpG unterliegen, wenn zumindest eine der am Rechtsgeschäft mitwirkenden Personen Unternehmer im Sinne des § 2 Abs. 2 GSpG ist, vom Wetteinsatz und, wenn die Wetteinsätze verschieden sind, vom höheren Wetteinsatz 2 vH;
+- 1. Im Inland abgeschlossene Wetten, die nicht dem GSpG unterliegen, wenn zumindest eine der am Rechtsgeschäft mitwirkenden Personen Unternehmer im Sinne des § 2 Abs. 2 GSpG ist, vom Wetteinsatz und, wenn die Wetteinsätze verschieden sind, vom höheren Wetteinsatz 5 vH;
 - 2. Hoffnungskäufe beweglicher Sachen, vom Kaufpreise 2 vH;
 - 3. Leibrentenverträge, die nicht von Versicherungsanstalten abgeschlossen werden, wenn gegen die Leibrente bewegliche Sachen überlassen werden, vom Werte der Leibrente, mindestens aber vom Werte der Sachen 2 vH;
 (2) Eine Wette gilt auch dann als im Inland abgeschlossen, wenn sie vom Inland in das Ausland vermittelt (§ 28 Abs. 3) wird oder wenn die Teilnahme an dem Rechtsgeschäft Wette vom Inland aus erfolgt.
