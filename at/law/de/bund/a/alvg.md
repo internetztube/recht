@@ -1194,6 +1194,7 @@ nach dem 31. Dezember 2001, ist der gemäß § 21 Abs. 3 in der Fassung des Bund
 (Anm.: Abs. 16 mit Ablauf des 31.12.2024 außer Kraft getreten)
 (17) Gutachten des Kompetenzzentrums Begutachtung der Pensionsversicherungsanstalt zur Beurteilung der Erwerbsfähigkeit gemäß § 252 Abs. 2 Z 3 ASVG sind, sofern sie nicht vom AMS angeordnet wurden, für Personen bis zur Vollendung des 25. Lebensjahres außer Acht zu lassen. Gutachten, die nach dem 1. Jänner 2023 vom Arbeitsmarktservice angeordnet wurden, sind bis zur Vollendung des 25. Lebensjahres unbeachtlich.
 (18) § 20 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2020 sowie § 20 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2023 sind für Maßnahmen, die bis Ende Dezember 2023 begonnen haben, weiterhin anzuwenden.
+(19) § 26 und § 26a gelten für Personen, deren Bezug von Weiterbildungsgeld oder von Bildungsteilzeitgeld spätestens am 31. März 2025 begonnen hat, für die verbleibende, zuerkannte Bezugsdauer weiter. Diese gelten auch für Personen, die die Bildungskarenz oder Bildungsteilzeit nachweislich spätestens am 28. Februar 2025 vereinbart haben und die Bildungsmaßnahme spätestens am 31. Mai 2025 beginnt.
 
 ## Art. 7 § 82
 <!-- {"label":"Art. 7 § 82","id":"NOR40255761","since":"2024-01-01","amended_by":"BGBl. I Nr. 118/2023"} -->
