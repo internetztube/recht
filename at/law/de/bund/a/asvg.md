@@ -11933,11 +11933,11 @@ Anm.: Art. 1 Z 9 der Novelle BGBl. I Nr. 28/2021 lautet: „In den §§ 735 Abs.
 (Anm.: Abs. 6 und 7 aufgehoben durch Art. 4 Z 1, BGBl. I Nr. 69/2023)
 
 ## § 747
-<!-- {"label":"§ 747","id":"NOR40262589","since":"2024-07-01"} -->
+<!-- {"label":"§ 747","id":"NOR40269466","since":"2025-04-01","amended_by":"BGBl. I Nr. 20/2025"} -->
 
-**Impfung gegen SARS-CoV-2 im niedergelassenen Bereich**
-§ 747. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Österreichischen Gesundheitskasse durchzuführen.
-(2) Die Österreichische Gesundheitskasse hat für die Durchführung der Impfung samt Aufklärung und Dokumentation ein pauschales Honorar in Höhe von 15 Euro zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Österreichischen Gesundheitskasse die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
+**Impfung gegen SARSCoV2 im niedergelassenen Bereich**
+§ 747. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind berechtigt, Impfungen gegen SARSCoV2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Österreichischen Gesundheitskasse durchzuführen.
+(2) Die Österreichische Gesundheitskasse hat für die Durchführung der Impfung samt Aufklärung und Dokumentation ein pauschales Honorar in Höhe von 15 Euro zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Österreichischen Gesundheitskasse die ausgewiesenen tatsächlichen Kosten für das Honorar aus COVID19-Mitteln zu ersetzen.
 (2a) Abs. 2 gilt auch für Impfungen, die von einer durch ein Bundesland oder eine Gemeinde eingerichteten öffentlichen Impfstelle durchgeführt wurden.
 (3) Für den Fall, dass der nach Abs. 1 oder nach § 384 Abs. 1 GSVG, § 378 Abs. 1 BSVG beziehungsweise § 263 Abs. 1 BKUVG vom Bund zur Verfügung gestellte Impfstoff im Wege der öffentlichen Apotheken bezogen wird, hat die Österreichische Gesundheitskasse diesen für ihre Leistung ein Honorar in Höhe von fünf Euro pro Vial (Impffläschchen) zu bezahlen. Abs. 2 letzter Satz ist anzuwenden.
 
