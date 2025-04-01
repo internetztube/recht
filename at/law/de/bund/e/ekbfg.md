@@ -13,38 +13,38 @@ language_status: "official"
 # Energiekrisenbeitrag-fossile Energieträger
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40260624","since":"2024-01-01","amended_by":"BGBl. I Nr. 13/2024"} -->
+<!-- {"label":"§ 1","id":"NOR40268834","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Allgemeine Bestimmungen**
-§ 1. (1) Durch dieses Bundesgesetz wird der Energiekrisenbeitrag-fossile Energieträger (im Folgenden EKBF) näher geregelt und die Verordnung (EU) 2022/1854 des Rates über Notfallmaßnahmen als Reaktion auf die hohen Energiepreise, ABl. Nr. L 261 vom 07.10.2022, S. 1, (im Folgenden EUNotfallmaßnV) umgesetzt.
+§ 1. (1) Durch dieses Bundesgesetz wird der Energiekrisenbeitrag-fossile Energieträger (im Folgenden EKB-F) näher geregelt.
 (2) Der EKBF ist eine ausschließliche Bundesabgabe.
 (3) Im Sinne dieses Bundesgesetzes sind
-- 1. Erhebungszeiträume: das zweite Kalenderhalbjahr 2022, das Kalenderjahr 2023 und das Kalenderjahr 2024;
+- 1. Erhebungszeiträume: das zweite Kalenderhalbjahr 2022, das Kalenderjahr 2023, das Kalenderjahr 2024, das Kalenderjahr 2025 in Bezug auf das zweite bis vierte Quartal, das Kalenderjahr 2026, das Kalenderjahr 2027, das Kalenderjahr 2028 und das Kalenderjahr 2029;
 - 2. Vergleichszeitraum: die Kalenderjahre 2018 bis 2021.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40260625","since":"2024-01-01","amended_by":"BGBl. I Nr. 13/2024"} -->
+<!-- {"label":"§ 2","id":"NOR40268835","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Bemessungsgrundlage**
-§ 2. (1) Zur Ermittlung der Bemessungsgrundlage für den EKBF ist der steuerpflichtige Gewinn des jeweiligen Erhebungszeitraumes dem Durchschnitt der steuerpflichtigen Gewinne des Vergleichszeitraums gegenüberzustellen. Dabei bleiben ausländische Betriebsstätten außer Betracht. Bemessungsgrundlage für den EKBF ist jener unter Berücksichtigung von Abs. 2 und 3 ermittelte Betrag, um den der steuerpflichtige Gewinn
+§ 2. (1) Zur Ermittlung der Bemessungsgrundlage für den EKBF ist der steuerpflichtige Gewinn des jeweiligen Erhebungszeitraumes dem Durchschnitt der steuerpflichtigen Gewinne des Vergleichszeitraums gegenüberzustellen. Dabei bleiben ausländische Betriebsstätten außer Betracht. Bemessungsgrundlage für den EKB-F ist jener unter Berücksichtigung von Abs. 2 und 3 ermittelte Betrag, um den der steuerpflichtige Gewinn
 - – des Erhebungszeitraums zweites Kalenderhalbjahr 2022 um mehr als 20 %,
 - – des Erhebungszeitraums Kalenderjahr 2023 um mehr als 10 % und
-- – des Erhebungszeitraums Kalenderjahr 2024 um mehr als 5 %
+- – der Erhebungszeiträume ab Kalenderjahr 2024 um mehr als 5 %
 über dem Durchschnittsbetrag liegt. Ist der Durchschnitt der steuerpflichtigen Gewinne im Vergleichszeitraum negativ, beträgt der durchschnittliche steuerpflichtige Gewinn bei der Berechnung des EKBF null. Ist ein Unternehmen nur aufgrund § 5 Abs. 2 letzter Satz Beitragsschuldner, bleiben die Gewinne aus dem Tankstellengeschäft bei der Ermittlung der Bemessungsgrundlage außer Betracht.
-(2) Bezogen auf das Kalenderjahr 2022 ist für Zwecke des Abs. 1 der gesamte steuerpflichtige Gewinn des Kalenderjahres 2022 anzusetzen; der EKBF ist lediglich für das zweite Kalenderhalbjahr zu erheben, indem auf die Hälfte des ermittelten Betrages abzustellen ist.
+(2) Bezogen auf das Kalenderjahr 2022 ist für Zwecke des Abs. 1 der gesamte steuerpflichtige Gewinn des Kalenderjahres 2022 anzusetzen; der EKBF ist lediglich für das zweite Kalenderhalbjahr zu erheben, indem auf die Hälfte des ermittelten Betrages abzustellen ist. Bezogen auf das Kalenderjahr 2025 ist für Zwecke des Abs. 1 der gesamte steuerpflichtige Gewinn des Kalenderjahres 2025 anzusetzen; der EKB-F ist lediglich für das zweite bis vierte Quartal zu erheben, indem auf drei Viertel des ermittelten Betrages abzustellen ist.
 (3) Bei einer Gründung des Beitragsschuldners im Vergleichszeitraum sind die Kalenderjahre vor dem Gründungsjahr nicht und das Kalenderjahr der Gründung anteilig nach Maßgabe der angefangenen Kalendermonate zu berücksichtigen.
 (4) Der Bundesminister für Finanzen wird ermächtigt, die Ermittlung der Bemessungsgrundlage bei Beitragsschuldnern mit abweichenden Wirtschaftsjahren sowie die Vorgangsweise bei Vorliegen von Rumpfwirtschaftsjahren und Umgründungen im Vergleichs- oder Erhebungszeitraum näher festzulegen.
 (5) Eine Änderung der Bemessungsgrundlage nach der Entrichtung des EKBF gilt als rückwirkendes Ereignis im Sinne des § 295a der Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40250110","since":"2022-12-31"} -->
+<!-- {"label":"§ 3","id":"NOR40268836","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Höhe des Beitrags**
 § 3. (1) Der EKBF beträgt 40 % der Bemessungsgrundlage.
-(2) Der EKBF stellt eine nicht abzugsfähige Betriebsausgabe dar (§ 12 Abs. 1 Z 6 Körperschaftsteuergesetz 1988).
+(2) Der EKBF stellt eine nicht abzugsfähige Betriebsausgabe dar (§ 12 Abs. 1 Z 6 des Körperschaftsteuergesetzes 1988 – KStG 1988, BGBl. Nr. 401/1988).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40268903","since":"2025-03-19","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"§ 4","id":"NOR40268904","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Absetzbetrag für begünstigte Investitionen**
 § 4. (1) Vom gemäß § 3 ermittelten EKBF kann ein Absetzbetrag für begünstigte Investitionen in erneuerbare Energien und Energieeffizienz abgezogen werden. Voraussetzung dafür ist, dass Anschaffungs- oder Herstellungskosten von begünstigten Investitionsgütern nach dem 31. Dezember 2021 und vor dem 1. Jänner 2024 (Erhebungszeiträume zweites Kalenderhalbjahr 2022 und Kalenderjahr 2023) oder nach dem 31. Dezember 2023 und vor dem 1. Jänner 2025 (Erhebungszeitraum Kalenderjahr 2024) anfallen. Erstreckt sich die Anschaffung oder Herstellung von begünstigten Investitionsgütern über diese Zeiträume hinaus, kann der Absetzbetrag auch für in den jeweiligen Zeiträumen anfallende Teilbeträge der Anschaffungs- oder Herstellungskosten geltend gemacht werden.
@@ -58,25 +58,30 @@ Der Bundesminister für Finanzen wird ermächtigt, die Voraussetzungen samt Inla
 der tatsächlichen Anschaffungs- und Herstellungskosten als Absetzbetrag zu berücksichtigen. Der Absetzbetrag für begünstigte Investitionen beträgt höchstens 17,5 % des gemäß § 3 ermittelten Betrages.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40250112","since":"2022-12-31"} -->
+<!-- {"label":"§ 5","id":"NOR40268838","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Beitragsschuldner und Entstehung des Beitragsanspruchs**
 § 5. (1) Als Beitragsschuldner kommen in Betracht:
-- 1. im Inland ansässige Unternehmen, die im Inland Wirtschaftstätigkeiten im Sinne des Art. 2 Z 17 EUNotfallmaßnV im Erdöl-, Erdgas-, Kohle- und Raffineriebereich ausüben, sowie
-- 2. in einem anderen Mitgliedstaat ansässige Unternehmen, die Wirtschaftstätigkeiten im Sinne des Art. 2 Z 17 EUNotfallmaßnV im Erdöl-, Erdgas-, Kohle- und Raffineriebereich durch eine inländische Betriebsstätte ausüben.
-(2) Beitragsschuldner sind jene Unternehmen, die im jeweiligen Erhebungszeitraum (§ 1 Abs. 3 Z 1) mindestens 75 % ihres Umsatzes aus den in Art. 2 Z 17 EUNotfallmaßnV genannten Wirtschaftstätigkeiten erzielen. Dabei bleiben Umsätze aus dem Tankstellengeschäft außer Betracht.
+- 1. im Inland ansässige Unternehmen aus dem Erdöl-, Erdgas-, Kohle- und Raffineriebereich, die im Inland in Anhang I Abschnitt B und C der Verordnung (EG) Nr. 1893/2006, EU-ABl. L 393 vom 30.12.2006, S. 1 in der Fassung der Verordnung (EU) 2019/1243, EU-ABl. L 198 vom 20.6.2019, S. 241, genannte Wirtschaftstätigkeiten in den Bereichen Extraktion, Bergbau, Gewinnung von Erdöl und Erdgas, Erdölraffination oder Herstellung von Kokereierzeugnissen, Kokerei und Mineralölverarbeitung ausüben;
+- 2. in einem anderen Mitgliedstaat ansässige Unternehmen, die Wirtschaftstätigkeiten im Sinne der Z 1 durch eine inländische Betriebsstätte ausüben.
+(2) Beitragsschuldner sind jene Unternehmen, die im jeweiligen Erhebungszeitraum (§ 1 Abs. 3 Z 1) mindestens 75 % ihres Umsatzes aus den in Abs. 1 Z 1 genannten Wirtschaftstätigkeiten in den Bereichen Extraktion, Bergbau, Gewinnung von Erdöl und Erdgas, Erdölraffination oder Herstellung von Kokereierzeugnissen, Kokerei und Mineralölverarbeitung erzielen. Dabei bleiben Umsätze aus dem Tankstellengeschäft außer Betracht.
 (3) Der Beitragsschuldner ist verpflichtet, Aufzeichnungen, aus denen sich die Anwendbarkeit des Abs. 2 ergibt, zu führen und diese 10 Jahre lang aufzubewahren.
 (4) Die Entstehung des Beitragsanspruchs richtet sich betreffend die Vorauszahlung nach § 4 Abs. 2 lit. a Z 1 BAO, im Übrigen nach § 4 Abs. 2 lit. a Z 2 BAO.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40260627","since":"2024-01-01","amended_by":"BGBl. I Nr. 13/2024"} -->
+<!-- {"label":"§ 6","id":"NOR40268839","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Erhebung des Beitrags**
 § 6. (1) Der Beitragsschuldner hat bis zum Ablauf des 15. Juni des Folgejahres für den jeweiligen Erhebungszeitraum eine Vorauszahlung unter Erteilung einer Verrechnungsweisung im Sinne des § 214 Abs. 4 BAO zu leisten, deren Höhe vom Beitragsschuldner anhand der vorhandenen Daten zu schätzen ist.
 (2) Der Beitragsschuldner hat für den jeweiligen Erhebungszeitraum dem in Abs. 4 genannten Finanzamt eine Erklärung zu übermitteln. Die Erklärung hat innerhalb von zwei Monaten ab der Bekanntgabe des Körperschaftsteuerbescheides für
 - 1. das Jahr 2022 in Hinblick auf den Erhebungszeitraum zweites Kalenderhalbjahr 2022,
-- 2. das Jahr 2023 in Hinblick auf den Erhebungszeitraum Kalenderjahr 2023 und
-- 3. das Jahr 2024 in Hinblick auf den Erhebungszeitraum Kalenderjahr 2024
+- 2. das Jahr 2023 in Hinblick auf den Erhebungszeitraum Kalenderjahr 2023;
+- 3. das Jahr 2024 in Hinblick auf den Erhebungszeitraum Kalenderjahr 2024;
+- 4. das Jahr 2025 in Hinblick auf den Erhebungszeitraum April bis Dezember 2025;
+- 5. das Jahr 2026 in Hinblick auf den Erhebungszeitraum Kalenderjahr 2026;
+- 6. das Jahr 2027 in Hinblick auf den Erhebungszeitraum Kalenderjahr 2027;
+- 7. das Jahr 2028 in Hinblick auf den Erhebungszeitraum Kalenderjahr 2028 und
+- 8. das Jahr 2029 in Hinblick auf den Erhebungszeitraum Kalenderjahr 2029
 zu erfolgen.
 (3) In der Veranlagung ist die für den jeweiligen Erhebungszeitraum geleistete Vorauszahlung auf die Beitragsschuld anzurechnen. Ist die Beitragsschuld kleiner als der anzurechnende Betrag, ist der Unterschiedsbetrag gutzuschreiben.
 (4) Die Erhebung des EKBF obliegt dem Finanzamt für Großbetriebe.
