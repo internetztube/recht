@@ -13,7 +13,7 @@ language_status: "official"
 # Vertragsbedienstetengesetz 1948
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40230174","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40274512","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **ABSCHNITT I**
 **Allgemeine Bestimmungen**
@@ -37,7 +37,7 @@ language_status: "official"
 (4) Partieführer in der Wildbach- und Lawinenverbauung nach Abs. 3 Z 9 sind Angestellte, die die Aufträge des Gebietsbauleiters oder des örtlichen Bauleiters dadurch ausführen, dass sie vor allem
 - 1. auf den Baustellen nach den ihnen zur Verfügung gestellten Plänen oder den erteilten Aufgaben und Weisungen die Arbeiten der ihnen unterstellten Arbeiter einteilen und diese bei ihrer Tätigkeit anleiten und überwachen oder
 - 2. auf den Bauhöfen für das ordnungsgemäße Lagern und Verwahren der Baustoffe, der Maschinen und Geräte und für die Versorgung der Baustellen verantwortlich sind.
-Die Partieführer sind durch die Bundesministerin oder den Bundesminister für Landwirtschaft, Regionen und Tourismus schriftlich zu bestellen. Die Anstellungserfordernisse, die Dienstpflichten und die arbeits- und lohnrechtlichen Belange sind kollektivvertraglich zu regeln.
+Die Partieführer sind durch die Bundesministerin oder den Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft schriftlich zu bestellen. Die Anstellungserfordernisse, die Dienstpflichten und die arbeits- und lohnrechtlichen Belange sind kollektivvertraglich zu regeln.
 (5) Durch Verordnung der Bundesregierung können weitere Gruppen von Vertragsbediensteten des Bundes von der Anwendung dieses Bundesgesetzes ausgenommen und von der Anwendung ausgenommene Gruppen der Anwendung dieses Bundesgesetzes unterstellt werden.
 
 ## § 1a
@@ -60,20 +60,20 @@ Die Partieführer sind durch die Bundesministerin oder den Bundesminister für L
 (2) Werden Gruppen von Vertragsbediensteten nach § 1 Abs. 4 durch Verordnung der Bundesregierung der Anwendung dieses Bundesgesetzes unterstellt, so erlöschen die Rechtswirkungen eines für sie geltenden oder nach § 13 des Arbeitsverfassungsgesetzes weiterwirkenden Kollektivvertrages, einer für sie geltenden Satzung (§ 18 des Arbeitsverfassungsgesetzes) oder der sonst für sie geltenden Bestimmungen in dem Zeitpunkt, in dem für sie die Bestimmungen dieses Bundesgesetzes wirksam werden.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40230175","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 2a","id":"NOR40274513","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Besetzung von Planstellen**
-§ 2a. (1) Die für die Bundesbeamten geltenden gesetzlichen Bestimmungen über die Mitwirkung der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport an der Besetzung einer Planstelle und die Antragstellung hiefür sind auch auf Vertragsbedienstete anzuwenden.
+§ 2a. (1) Die für die Bundesbeamten geltenden gesetzlichen Bestimmungen über die Mitwirkung der Bundeskanzlerin oder des Bundeskanzlers an der Besetzung einer Planstelle und die Antragstellung hiefür sind auch auf Vertragsbedienstete anzuwenden.
 (2) Abs. 1 ist abweichend von den Bestimmungen des § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
 (3) Durch die Abs. 1 und 2 werden die wechselseitigen Rechtsbeziehungen zwischen Dienstgeber und Dienstnehmer nicht berührt.
 
 ## § 2e
-<!-- {"label":"§ 2e","id":"NOR40230176","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 2e","id":"NOR40274514","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Wahrnehmung der Dienstgeberzuständigkeit**
 § 2e. (1) Die obersten Verwaltungsorgane des Bundes sind innerhalb ihres Wirkungsbereiches als oberste Personalstellen zuständig.
-(1a) Jede Bundesministerin oder jeder Bundesminister kann im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport durch Verordnung innerhalb ihres oder seines Ressorts nachgeordnete Personalstellen errichten, denen, soweit in den Abs. 2 bis 5 nicht anderes bestimmt ist, für ihre Vertragsbediensteten jeweils die Zuständigkeit in Dienstrechtsangelegenheiten zukommt.
-(1b) Abweichend von Abs. 1 und 1a können einzelne Dienstrechtsangelegenheiten einer Personalstelle gemäß Abs. 1 oder 1a im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport durch Verordnung für alle dem Ressort angehörenden Vertragsbediensteten übertragen werden, sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist und die Personalstelle nach ihrer Organisation und personellen Besetzung zur Durchführung der zu übertragenden Aufgaben geeignet ist.
+(1a) Jede Bundesministerin oder jeder Bundesminister kann im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler durch Verordnung innerhalb ihres oder seines Ressorts nachgeordnete Personalstellen errichten, denen, soweit in den Abs. 2 bis 5 nicht anderes bestimmt ist, für ihre Vertragsbediensteten jeweils die Zuständigkeit in Dienstrechtsangelegenheiten zukommt.
+(1b) Abweichend von Abs. 1 und 1a können einzelne Dienstrechtsangelegenheiten einer Personalstelle gemäß Abs. 1 oder 1a im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler durch Verordnung für alle dem Ressort angehörenden Vertragsbediensteten übertragen werden, sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist und die Personalstelle nach ihrer Organisation und personellen Besetzung zur Durchführung der zu übertragenden Aufgaben geeignet ist.
 (2) In Dienstrechtsangelegenheiten einer oder eines Vertragsbediensteten, die oder der eine nachgeordnete Personalstelle leitet, sowie einer oder eines Vertragsbediensteten einer nachgeordneten Dienststelle, die oder der der Zentralstelle ohne Unterbrechung mehr als zwei Monate zur Dienstleistung zugeteilt ist, ist die oberste Personalstelle zuständig.
 (3) Dienstrechtsangelegenheiten, die ihrer Natur nach einer sofortigen Erledigung bedürfen oder von untergeordneter Bedeutung sind, obliegen dem Leiter der Dienststelle; welche Angelegenheiten dies sind, wird durch Verordnung der Bundesregierung festgestellt. Die Zuständigkeit des Leiters der Dienststelle erstreckt sich in diesem Falle auf alle bei der Dienststelle in Verwendung stehenden Vertragsbediensteten, unabhängig davon, ob diese der Dienststelle angehören oder nur zur Dienstleistung zugewiesen sind; diese Bestimmung ist insoweit nicht anzuwenden, als verfassungsrechtliche Vorschriften über die Ausübung der Diensthoheit entgegenstehen.
 (4) Welche Dienststelle als Personalstelle im einzelnen Fall zuständig ist, richtet sich bei Vertragsbediensteten nach der Dienststelle, der der Bedienstete angehört, und bei der Begründung eines Dienstverhältnisses nach der Dienststelle, bei der die Anstellung angestrebt wird. Ist die Dienststelle, der der Vertragsbedienstete angehört, nicht gleichzeitig Personalstelle, ist für sie jene Personalstelle zuständig, zu der sie auf Grund der Organisationsvorschriften gehört.
@@ -1209,21 +1209,21 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 (5) Ein wichtiger Grund, der den Dienstnehmer zur vorzeitigen Auflösung des Dienstverhältnisses (Austritt) berechtigt, liegt insbesondere vor, wenn der Vertragsbedienstete zur Dienstleistung unfähig wird oder die Dienstleistung ohne Schaden für seine Gesundheit nicht mehr fortsetzen kann.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40230177","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 35","id":"NOR40274521","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Anwendung des BMSVG**
 § 35. (1) Das Betriebliche Mitarbeiter- und Selbständigenvorsorgegesetz (BMSVG), BGBl. I Nr. 100/2002, ist mit folgenden Maßgaben anzuwenden:
-- 1. Abweichend von § 9 Abs. 1 BMSVG hat die Auswahl der Betrieblichen Vorsorgekasse für Bedienstete des Bundes durch die Bundesministerin oder den Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport nach Anhörung der Gewerkschaft Öffentlicher Dienst zu erfolgen.
+- 1. Abweichend von § 9 Abs. 1 BMSVG hat die Auswahl der Betrieblichen Vorsorgekasse für Bedienstete des Bundes durch die Bundeskanzlerin oder den Bundeskanzler nach Anhörung der Gewerkschaft Öffentlicher Dienst zu erfolgen.
 - 2. Abweichend von Z 1 erfolgt die Auswahl der Betrieblichen Vorsorgekasse für Bedienstete der Parlamentsdirektion durch den Präsidenten des Nationalrates, für Bedienstete des Rechnungshofes durch den Präsidenten des Rechnungshofes und für Bedienstete der Volksanwaltschaft durch den Vorsitzenden der Volksanwaltschaft nach Anhörung der Gewerkschaft Öffentlicher Dienst.
 - 3. § 10 und § 47 BMSVG sind nicht anzuwenden.
 (2) Abs. 1 ist abweichend von den Bestimmungen des § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40230178","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 36","id":"NOR40274522","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Sonderverträge**
-§ 36. (1) In Ausnahmefällen können im Dienstvertrag Regelungen getroffen werden, die von diesem Bundesgesetz abweichen. Solche Dienstverträge sind als Sonderverträge zu bezeichnen und bedürfen der Genehmigung der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport.
-(2) Die Bundesministerin oder der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport kann bei Bedarf verbindliche Richtlinien für die einheitliche Gestaltung bestimmter Arten von Sonderverträgen festlegen. Für den Abschluß solcher Sonderverträge kann von der Bundesministerin oder vom Bundesminister für öffentlichen Dienst und Sport eine generelle Genehmigung erteilt werden.
+§ 36. (1) In Ausnahmefällen können im Dienstvertrag Regelungen getroffen werden, die von diesem Bundesgesetz abweichen. Solche Dienstverträge sind als Sonderverträge zu bezeichnen und bedürfen der Genehmigung der Bundeskanzlerin oder des Bundeskanzlers.
+(2) Die Bundeskanzlerin oder der Bundeskanzler kann bei Bedarf verbindliche Richtlinien für die einheitliche Gestaltung bestimmter Arten von Sonderverträgen festlegen. Für den Abschluß solcher Sonderverträge kann von der Bundesministerin oder vom Bundesminister für öffentlichen Dienst und Sport eine generelle Genehmigung erteilt werden.
 (3) Bei Bedarf kann in den Richtlinien nach Abs. 2 auch bestimmt werden, daß der Abschluß solcher Sonderverträge nur mit Inhabern bestimmter, in den Richtlinien angeführter Arten von Arbeitsplätzen zulässig ist.
 (4) Auf Sonderverträge, die anläßlich der Betrauung mit einer Leitungsfunktion befristet abgeschlossen werden, ist § 4 Abs. 4 nicht anzuwenden.
 
@@ -1336,7 +1336,7 @@ Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Ü
 (2) Ist eine Planstelle unvorhergesehen frei geworden und ist sie so rasch zu besetzen, dass zuvor ein Ausschreibungs- und Bewerbungsverfahren nicht mehr durchführbar ist, kann sie bis zum Ende des laufenden Unterrichtsjahres auch ohne Durchführung eines solchen Verfahrens besetzt werden. Solche Vertragslehrpersonen dürfen jedoch über das Ende des laufenden Unterrichtsjahres hinaus nur aufgrund des Ergebnisses eines Ausschreibungs- und Bewerbungsverfahrens gemäß Abs. 1 verwendet werden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40265670","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 38","id":"NOR40274584","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Zuordnung**
 § 38. (1) Für Vertragsbedienstete im Pädagogischen Dienst (Vertragslehrpersonen) ist die Entlohnungsgruppe pd vorgesehen.
@@ -1364,7 +1364,7 @@ Bei einer Verwendung in der Berufsbildung ist die ergänzende pädagogisch-didak
   - a) 60 ECTS-Anrechnungspunkten bei Abschluss eines Hochschulstudiums gemäß Z 1.12 bzw. § 235 BDG 1979 oder
   - b) 90 ECTS-Anrechnungspunkten bei Abschluss eines Hochschulstudiums gemäß Z 1.12a BDG 1979.
 (4) Die Nichterfüllung des Bachelorstudiums gemäß Abs. 2b Z 1 lit. a, des Masterstudiums gemäß Abs. 2b Z 1 lit. b oder der ergänzenden pädagogisch-didaktischen Ausbildung gemäß Abs. 3 Z 3, Abs. 3a Z 3 und Abs. 7 steht einer Einreihung in die Entlohnungsgruppe pd nicht entgegen, wenn die Vertragslehrperson sich verpflichtet, diese ergänzende Lehramtsausbildung bzw. diese pädagogisch-didaktische Ausbildung innerhalb von acht Jahren berufsbegleitend zu absolvieren.
-(5) Vom Bundesministerium für Bildung, Wissenschaft und Forschung ist gemeinsam mit den Bildungsdirektionen eine Zertifizierungskommission zur Überprüfung der pädagogischen Eignung von Bewerberinnen und Bewerbern gemäß Abs. 3 und 3a einzurichten. Der Zertifizierungskommission, die in Senate untergliedert werden kann, haben vier Mitglieder anzugehören. Bei Bedarf kann die Mitgliederanzahl auf sechs Mitglieder erhöht werden. In beiden Fällen haben der Kommission jeweils 50% weibliche Mitglieder anzugehören. Bei einer angestrebten Verwendung in einem allgemeinbildenden Unterrichtsgegenstand hat die sich um eine Anstellung gemäß Abs. 3 oder 3a bewerbende Vertragslehrperson als zusätzliches Anstellungserfordernis spätestens bis zum Auswahlverfahren den von der Zertifizierungskommission ausgestellten Nachweis über die pädagogische Eignung für den Lehrberuf vorzulegen. Hat die Bewerberin oder der Bewerber diesen Nachweis noch nicht erhalten, dann nimmt sie oder er am Auswahlverfahren vorläufig weiter teil.
+(5) Vom Bundesministerium für Bildung ist gemeinsam mit den Bildungsdirektionen eine Zertifizierungskommission zur Überprüfung der pädagogischen Eignung von Bewerberinnen und Bewerbern gemäß Abs. 3 und 3a einzurichten. Der Zertifizierungskommission, die in Senate untergliedert werden kann, haben vier Mitglieder anzugehören. Bei Bedarf kann die Mitgliederanzahl auf sechs Mitglieder erhöht werden. In beiden Fällen haben der Kommission jeweils 50% weibliche Mitglieder anzugehören. Bei einer angestrebten Verwendung in einem allgemeinbildenden Unterrichtsgegenstand hat die sich um eine Anstellung gemäß Abs. 3 oder 3a bewerbende Vertragslehrperson als zusätzliches Anstellungserfordernis spätestens bis zum Auswahlverfahren den von der Zertifizierungskommission ausgestellten Nachweis über die pädagogische Eignung für den Lehrberuf vorzulegen. Hat die Bewerberin oder der Bewerber diesen Nachweis noch nicht erhalten, dann nimmt sie oder er am Auswahlverfahren vorläufig weiter teil.
 (6) Das Erfordernis der Berufspraxis gemäß Abs. 2b Z 2, Abs. 2c Z 2, Abs. 3 Z 2 und Abs. 3a Z 2 wird durch eine berufliche Tätigkeit erfüllt, für die die abgeschlossene Hochschulbildung eine geeignete Qualifikation dargestellt hat. Kann das Hochschulstudium berufsbegleitend absolviert werden, wird das Erfordernis der Berufspraxis durch eine berufliche Tätigkeit erfüllt, für die die Berufsausbildung eine geeignete Qualifikation dargestellt hat. Bei Verwendungen in der Allgemeinbildung können bis zu zwei Jahre der geforderten Berufspraxis auch durch eine lehramtliche Verwendung erfüllt werden.
 (7) Vertragslehrpersonen, die nach Abschluss eines Lehramtsstudiums aufgrund der am 31. August 2015 in Geltung stehenden Bestimmungen die für ihre Verwendung vorgesehenen Einreihungsvoraussetzungen in die Entlohnungsgruppe l 1 oder in die Entlohnungsgruppe l 2a 2 (§ 90d Abs. 2) erfüllen, erfüllen auch die Zuordnungserfordernisse zur Entlohnungsgruppe pd. Vertragslehrpersonen, die ohne Absolvierung eines Lehramtsstudiums aufgrund der am 31. August 2015 in Geltung stehenden Bestimmungen die für ihre Verwendung vorgesehenen Einreihungsvoraussetzungen in die Entlohnungsgruppe l 2a 2 (§ 90d Abs. 2) erfüllen, und sich zur Absolvierung einer ergänzenden pädagogisch-didaktischen Ausbildung im Ausmaß von 60 ECTS-Anrechnungspunkten gemäß Abs. 4 verpflichten, erfüllen ebenfalls die Zuordnungserfordernisse zur Entlohnungsgruppe pd.
 (8) Zuordnungsvoraussetzung für Vertragslehrpersonen für Religion ist ergänzend zu Abs. 2, 2a, 3 oder 3a die kirchlich oder religionsgesellschaftlich erklärte Befähigung und Ermächtigung für die Erteilung des entsprechenden Unterrichtes an der betreffenden Schulart nach den hiefür geltenden kirchlichen oder religionsgesellschaftlichen Vorschriften.
@@ -1440,7 +1440,7 @@ zu absolvieren.
 (6) Die Zeit der Freistellungen ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
 
 ## § 40a
-<!-- {"label":"§ 40a","id":"NOR40230180","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 40a","id":"NOR40274879","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Dienstpflichten**
 § 40a. (1) Die Vertragslehrperson ist zur gewissenhaften und engagierten Wahrnehmung der pädagogischen Kernaufgaben und zur sorgfältigen Erfüllung der sonstigen sich aus der lehramtlichen Stellung ergebenden Aufgaben verpflichtet.
@@ -1471,7 +1471,7 @@ mit wöchentlich unterschiedlichem Beschäftigungsausmaß ist Abs. 3 zweiter Sat
 (12) Die Vertragslehrperson ist zum Einsatz und zur berufsbegleitenden Weiterentwicklung ihrer professionsorientierten Kompetenzen verpflichtet und hat auf Anordnung Fortbildungsveranstaltungen bis zum Ausmaß von 15 Stunden pro Schuljahr in der unterrichtsfreien Zeit zu besuchen. Fortbildung darf nur bei Vorliegen eines wichtigen dienstlichen Interesses mit Unterrichtsentfall verbunden sein.
 (13) Die Vertragslehrperson hat ihre Vorbildfunktion im Sinne der Aufgaben der Schule auszuüben, dabei hat sie insbesondere einen achtungsvollen Umgang mit den ihr anvertrauten jungen Menschen zu pflegen und das Schaffen von Arbeitsbedingungen zu unterlassen, die deren menschliche Würde verletzen oder dies bezwecken oder sonst diskriminierend sind.
 (14) Die Vertragslehrperson hat auf Anordnung Aufgaben im Rahmen von Spezialfunktionen zu erfüllen, wenn sie die dafür vorgesehene Aus- oder Fortbildung absolviert hat.
-(15) Inwieweit die Wahrnehmung von Nebenleistungen, die nicht von der Anlage 3 oder den Bestimmungen über die Gleichhaltung mit der Unterrichtserteilung oder die Minderung der Unterrichtsverpflichtung erfasst sind, der Unterrichtserteilung gleichzuhalten sind, hat die zuständige Bundesministerin oder der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen. Maßgebend hiefür ist die aus der Nebenleistung erwachsende Belastung der Vertragslehrperson im Vergleich zu den in diesem Bundesgesetz geregelten Pflichten.
+(15) Inwieweit die Wahrnehmung von Nebenleistungen, die nicht von der Anlage 3 oder den Bestimmungen über die Gleichhaltung mit der Unterrichtserteilung oder die Minderung der Unterrichtsverpflichtung erfasst sind, der Unterrichtserteilung gleichzuhalten sind, hat die zuständige Bundesministerin oder der zuständige Bundesminister im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen. Maßgebend hiefür ist die aus der Nebenleistung erwachsende Belastung der Vertragslehrperson im Vergleich zu den in diesem Bundesgesetz geregelten Pflichten.
 (15a) Die Tätigkeit der Vertragslehrperson, die im Schulcluster mit pädagogisch-didaktischen Projekten und Projekten der Unterrichtsorganisation und Schulentwicklung betraut ist, ist – soweit dafür nicht eine andere Form der Abgeltung oder Berücksichtigung im Rahmen der dienstlichen Pflichten vorgesehen ist – der Unterrichtserteilung in dem Ausmaß gleichzuhalten, die sich aus der Zuweisung gemäß § 207n Abs. 5 Z 3 BDG 1979 ergibt, wobei jeder Werteinheit 1,1 Wochenstunden entsprechen.
 (16) Bei der teilbeschäftigten Vertragslehrperson entspricht eine Wochenstunde der Unterrichtsverpflichtung 4,545% bzw. für die um den Faktor 1,1 aufgewerteten Wochenstunden 5% der Vollbeschäftigung. An die Stelle der weiteren zwei zu erbringenden Wochenstunden (Abs. 3 dritter Satz) tritt die dem Anteil des Beschäftigungsausmaßes an der Vollbeschäftigung entsprechende Zahl von Wochenstunden. Beauftragungen mit Aufgaben gemäß Abs. 3 Z 1 bis 4 dürfen nur bei einem Beschäftigungsausmaß von mindestens 50% erfolgen. Je Wochenstunde der Unterrichtsverpflichtung sind im Verlauf des Unterrichtsjahres 3,273 Stunden bzw. für die um den Faktor 1,1 aufgewerteten Wochenstunden 3,6 Stunden an Beratungstätigkeit zu erbringen.
 (17) Bei einer Vertragslehrperson, die gemäß § 43a Abs. 2 zweiter Satz mit der Leitung einer Schule oder mehrerer Schulen betraut ist, ist die Ausübung der Leitungsfunktion der Unterrichtserteilung in folgendem Ausmaß gleichzuhalten:
@@ -1851,7 +1851,7 @@ Auf die Achtjahresfrist ist § 32 Abs. 3 sinngemäß anzuwenden.
 (4) Die Kündigungsfrist beträgt für beide Teile einen Monat und hat mit dem Ablauf eines Kalendermonates zu enden.
 
 ## § 48a
-<!-- {"label":"§ 48a","id":"NOR40230388","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 48a","id":"NOR40274624","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Lehrpersonen an Pädagogischen Hochschulen eingegliederten Praxisschulen**
 § 48a. (1) Der Besetzung einer freien Stelle einer Lehrperson an einer der Pädagogischen Hochschule eingegliederten Praxisschule hat ein Ausschreibungs- und Bewerbungsverfahren voranzugehen. Auf dieses Verfahren sind die § 37a Abs. 2 sowie §§ 203 bis 203h und § 207m BDG 1979 mit der Maßgabe anzuwenden, dass
@@ -1862,19 +1862,19 @@ Auf die Achtjahresfrist ist § 32 Abs. 3 sinngemäß anzuwenden.
   - b) die bisherige Verwendung auf Grund eines gleichartigen Ausschreibungs- und Bewerbungsverfahrens erlangt hat,
 - 4. die Ausschreibung gemäß § 203a Abs. 1 und 2 BDG 1979 dem Rektorat obliegt,
 - 5. an die Stelle der ausschreibenden Stelle in § 203b Abs. 3 BDG 1979 die Personalstelle tritt,
-- 6. die Ausschreibung anstelle von § 203c BDG 1979 auf der beim Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport eingerichteten Website „Karriere Öffentlicher Dienst“ sowie auf der Website der Bildungsdirektion des Bundeslandes in dessen örtlichen Wirkungsbereich die Pädagogische Hochschule ihren Sitz hat, zu verlautbaren ist und zusätzlich auch auf andere geeignete Weise verlautbart werden kann und
+- 6. die Ausschreibung anstelle von § 203c BDG 1979 auf der beim Bundeskanzleramt eingerichteten Website „Karriere Öffentlicher Dienst“ sowie auf der Website der Bildungsdirektion des Bundeslandes in dessen örtlichen Wirkungsbereich die Pädagogische Hochschule ihren Sitz hat, zu verlautbaren ist und zusätzlich auch auf andere geeignete Weise verlautbart werden kann und
 - 7. vor der Übermittlung der Auswahl an die Personalstelle gemäß § 203h Abs. 3 BDG 1979 der Schulleitung das Recht einzuräumen ist, einen Auswahlvorschlag zu erstellen und dem Rektorat vorzulegen.
 (2) Eine Verwendung an der Pädagogischen Hochschule außerhalb der Praxisschule ist, soweit sie nicht im Rahmen eines Lehrbeauftragtenverhältnisses erbracht wird, nach den Bestimmungen des § 48c zu behandeln, wobei die Zuweisung der Rektorin oder dem Rektor obliegt.
 (3) Der Besetzung einer freien Planstelle für die Leitung einer einer Pädagogischen Hochschule eingegliederten Praxisschule hat ein Ausschreibungs- und Bewerbungsverfahren voranzugehen. Auf dieses Verfahren sind die §§ 207a bis 207i und § 207m BDG 1979 mit der Maßgabe anzuwenden, dass
 - 1. an die Stelle der Dienstbehörde die Personalstelle tritt,
 - 2. an die Stelle der Bildungsdirektorin oder des Bildungsdirektors das Rektorat tritt,
 - 3. an die Stelle der Bildungsdirektion die Pädagogische Hochschule tritt,
-- 4. der Aufschub einer Ausschreibung gemäß § 207a Abs. 2 BDG 1979 durch die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung zu veranlassen ist,
-- 5. die Betrauung gemäß § 207a Abs. 3 BDG 1979 der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung obliegt,
+- 4. der Aufschub einer Ausschreibung gemäß § 207a Abs. 2 BDG 1979 durch die Bundesministerin oder den Bundesminister für Bildung zu veranlassen ist,
+- 5. die Betrauung gemäß § 207a Abs. 3 BDG 1979 der Bundesministerin oder dem Bundesminister für Bildung obliegt,
 - 6. die Ausschreibung zusätzlich zu § 207c BDG 1979 auch auf der Website der Bildungsdirektion des Bundeslandes, in dessen örtlichen Wirkungsbereich die Pädagogische Hochschule ihren Sitz hat, zu verlautbaren ist,
 - 7. der Begutachtungskommission anstelle der Mitglieder gemäß § 207f Abs. 2 in Verbindung mit Abs. 7 BDG 1979
   - a) die Rektorin oder der Rektor oder eine von ihr oder ihm zu entsendende fachlich geeignete Vertretung als Vorsitzende oder Vorsitzender,
-  - b) eine oder ein durch die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung zu entsendende Expertin oder zu entsendender Experte,
+  - b) eine oder ein durch die Bundesministerin oder den Bundesminister für Bildung zu entsendende Expertin oder zu entsendender Experte,
   - c) ein vom zuständigen Zentralausschuss zu entsendendes Mitglied sowie
   - d) ein von der Gewerkschaft Öffentlicher Dienst zu entsendendes Mitglied
 als stimmberechtigte Mitglieder angehören,
@@ -2085,14 +2085,14 @@ Für Lehrveranstaltungsstunden, mit denen kein ganzzahliges Vielfaches von 32 er
 (4) § 19 GehG ist auf Vertragshochschullehrpersonen nicht anzuwenden.
 
 ## § 48r
-<!-- {"label":"§ 48r","id":"NOR40249731","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 48r","id":"NOR40274540","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Abschnitt IIb**
 **Sonderbestimmungen für Vertragsbedienstete des Schulqualitätsmanagements**
 **Ausschreibung, Besetzung, Verwendung**
 § 48r. (1) Dieser Abschnitt ist auf Vertragsbedienstete des Schulqualitätsmanagements anzuwenden.
 (2) Für Vertragsbedienstete gemäß Abs. 1 ist die Entlohnungsgruppe „sqm“ vorgesehen.
-(3) Der Besetzung einer Planstelle des Schulqualitätsmanagements und der Besetzung der Funktion Leitung einer Bildungsregion hat eine Ausschreibung durch die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung voranzugehen. Spezifische Erfordernisse an die Qualifikation der Bewerberinnen und Bewerber, die sich auf Grund der verschiedenen Schularten des differenzierten österreichischen Schulsystems ergeben, sind in der Ausschreibung angemessen zu berücksichtigen. Auf das Ausschreibungs- und Besetzungsverfahren ist das Ausschreibungsgesetz 1989 mit der Maßgabe anzuwenden, dass der Begutachtungskommission anstelle der beiden Mitglieder, die gemäß § 7 Abs. 2 zweiter Satz Ausschreibungsgesetz 1989 durch die Leiterin oder den Leiter der Zentralstelle zu bestellen sind, folgende Personen angehören:
+(3) Der Besetzung einer Planstelle des Schulqualitätsmanagements und der Besetzung der Funktion Leitung einer Bildungsregion hat eine Ausschreibung durch die Bundesministerin oder den Bundesminister für Bildung voranzugehen. Spezifische Erfordernisse an die Qualifikation der Bewerberinnen und Bewerber, die sich auf Grund der verschiedenen Schularten des differenzierten österreichischen Schulsystems ergeben, sind in der Ausschreibung angemessen zu berücksichtigen. Auf das Ausschreibungs- und Besetzungsverfahren ist das Ausschreibungsgesetz 1989 mit der Maßgabe anzuwenden, dass der Begutachtungskommission anstelle der beiden Mitglieder, die gemäß § 7 Abs. 2 zweiter Satz Ausschreibungsgesetz 1989 durch die Leiterin oder den Leiter der Zentralstelle zu bestellen sind, folgende Personen angehören:
 - 1. die Bildungsdirektorin oder der Bildungsdirektor oder eine von der Bildungsdirektorin oder vom Bildungsdirektor bestellte Vertretung als Vorsitzende oder als Vorsitzender,
 - 2. die Leiterin oder der Leiter des Bereichs Pädagogischer Dienst oder eine von der Leiterin oder vom Leiter des Bereichs Pädagogischer Dienst bestellte Vertretung als weiteres Mitglied.
 Die Begutachtungskommission kann die zuständige Personalstelle mit der Prüfung der Erfüllung der Erfordernisse des Abs. 4 beauftragen. In Bezug auf Landeslehrpersonen bedarf die Einholung der Information der vorhergehenden Zustimmung der Landeslehrperson. Die Entscheidung über die Auswahl obliegt der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung.
@@ -2104,18 +2104,18 @@ Die Begutachtungskommission kann die zuständige Personalstelle mit der Prüfung
 - 2. eine mindestens fünfjährige erfolgreiche Lehr- oder Schulleitungspraxis an einer Schule, deren Schulart im Schulorganisationsgesetz – SchOG, BGBl. Nr. 242/1962, im Bundessportakademiengesetz, BGBl. Nr. 140/1974, oder im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, geregelt ist, oder an einer vergleichbaren Schule in einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, der Türkischen Republik oder der Schweizerischen Eidgenossenschaft;
 - 3. im Bereich des Minderheitenschulwesens überdies die im Minderheiten-Schulgesetz für Kärnten oder im Minderheiten-Schulgesetz für das Burgenland festgelegten weiteren besonderen Erfordernisse.
 (5) Dienststelle einer oder eines Vertragsbediensteten des Schulqualitätsmanagements ist die Bildungsdirektion oder eine für eine Bildungsregion zuständige Außenstelle der Bildungsdirektion.
-(6) Vertragsbediensteten des Schulqualitätsmanagements obliegt neben der Aufsicht über die Erfüllung der Aufgaben der österreichischen Schulen insbesondere die Sicherstellung der Implementierung von Reformen und Entwicklungsvorgaben in der Region, die Mitwirkung am Qualitätsmanagement (evidenzbasierte Steuerung der regionalen Bildungsplanung) und an der schularten- und standortbezogenen Schulentwicklung, das laufende Qualitäts-Controlling, die strategische Personalführung auf Ebene der Schulleitungen und Schulcluster-Leitungen, die Bereitstellung pädagogischer Expertise an Schnittstellen und das Krisen- und Beschwerdemanagement im Eskalationsfall. Darüber hinaus obliegt den Vertragsbediensteten des Schulqualitätsmanagements die Behandlung von allenfalls durch die Bildungsdirektorin oder den Bildungsdirektor den Bildungsregionen (Außenstellen der Bildungsdirektion) zugewiesenen Aufgaben im Rahmen ihres Zuständigkeitsbereiches. Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat die Aufgaben der Vertragsbediensteten des Schulqualitätsmanagements unter Berücksichtigung der Erfordernisse des Qualitätsmanagements im Rahmen der verschiedenen Schularten des differenzierten österreichischen Schulsystems näher durch Verordnung festzulegen.
+(6) Vertragsbediensteten des Schulqualitätsmanagements obliegt neben der Aufsicht über die Erfüllung der Aufgaben der österreichischen Schulen insbesondere die Sicherstellung der Implementierung von Reformen und Entwicklungsvorgaben in der Region, die Mitwirkung am Qualitätsmanagement (evidenzbasierte Steuerung der regionalen Bildungsplanung) und an der schularten- und standortbezogenen Schulentwicklung, das laufende Qualitäts-Controlling, die strategische Personalführung auf Ebene der Schulleitungen und Schulcluster-Leitungen, die Bereitstellung pädagogischer Expertise an Schnittstellen und das Krisen- und Beschwerdemanagement im Eskalationsfall. Darüber hinaus obliegt den Vertragsbediensteten des Schulqualitätsmanagements die Behandlung von allenfalls durch die Bildungsdirektorin oder den Bildungsdirektor den Bildungsregionen (Außenstellen der Bildungsdirektion) zugewiesenen Aufgaben im Rahmen ihres Zuständigkeitsbereiches. Die Bundesministerin oder der Bundesminister für Bildung hat die Aufgaben der Vertragsbediensteten des Schulqualitätsmanagements unter Berücksichtigung der Erfordernisse des Qualitätsmanagements im Rahmen der verschiedenen Schularten des differenzierten österreichischen Schulsystems näher durch Verordnung festzulegen.
 (7) Vertragsbedienstete des Schulqualitätsmanagements für den Bereich des Minderheitenschulwesens für Kärnten oder das Burgenland obliegt die Wahrnehmung der im jeweiligen Minderheiten-Schulgesetz vorgesehenen Aufgaben.
-(8) Vertragsbedienstete des Schulqualitätsmanagements sind verpflichtet, Veranstaltungen zur Weiterbildung zu absolvieren. Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat unter Bedachtnahme auf die Aufgaben des Schulqualitätsmanagements den Umfang und die Inhalte der Weiterbildung durch Verordnung festzulegen.
-(9) Kann eine Vertragsbedienstete oder ein Vertragsbediensteter des Schulqualitätsmanagements ihre oder seine Funktion für die Dauer von mindestens drei Monaten vorübergehend nicht wahrnehmen, darf ohne Durchführung eines Ausschreibungsverfahrens eine Lehrperson vorläufig mit der Funktion Schulqualitätsmanagement betraut werden. Betrauungen für einen Gesamtzeitraum von bis zu einem Jahr obliegen der Bildungsdirektorin oder dem Bildungsdirektor; sie enden spätestens mit Ablauf dieses Zeitraumes; darüber hinausgehende Betrauungen obliegen der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung.
+(8) Vertragsbedienstete des Schulqualitätsmanagements sind verpflichtet, Veranstaltungen zur Weiterbildung zu absolvieren. Die Bundesministerin oder der Bundesminister für Bildung hat unter Bedachtnahme auf die Aufgaben des Schulqualitätsmanagements den Umfang und die Inhalte der Weiterbildung durch Verordnung festzulegen.
+(9) Kann eine Vertragsbedienstete oder ein Vertragsbediensteter des Schulqualitätsmanagements ihre oder seine Funktion für die Dauer von mindestens drei Monaten vorübergehend nicht wahrnehmen, darf ohne Durchführung eines Ausschreibungsverfahrens eine Lehrperson vorläufig mit der Funktion Schulqualitätsmanagement betraut werden. Betrauungen für einen Gesamtzeitraum von bis zu einem Jahr obliegen der Bildungsdirektorin oder dem Bildungsdirektor; sie enden spätestens mit Ablauf dieses Zeitraumes; darüber hinausgehende Betrauungen obliegen der Bundesministerin oder dem Bundesminister für Bildung.
 
 ## § 48s
-<!-- {"label":"§ 48s","id":"NOR40265682","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 48s","id":"NOR40274541","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Leitung einer Bildungsregion**
 § 48s. (1) Einer Leiterin oder einem Leiter einer Bildungsregion obliegen die Entwicklung und Implementierung von regionalen Konzepten und Maßnahmen zur Verbesserung der Bildungsqualität und Erhöhung der Chancen- und Geschlechtergerechtigkeit, die Steuerung der Bildungsangebote in der Bildungsregion, die Abstimmung der Bildungsangebote aufeinander sowie deren Weiterentwicklung, die strategische Personalführung und -entwicklung der regionalen Teams, die Förderung der Zusammenarbeit aller Schulen (Schulcluster) sowie deren Zusammenarbeit mit den außerschulischen Einrichtungen einer Bildungsregion, die Steuerung des Qualitätsmanagements und der Agenden der Inklusion und Diversität, die Steuerung der Umsetzung regionaler Bildungskonzepte (z. B. Bildungsregionen, Cluster/Campus) und zentraler Reformen und Entwicklungsvorgaben, die Unterstützung der Leitung des Pädagogischen Bereiches in Planungs- und Steuerungsangelegenheiten der Bildungsdirektion sowie die Kommunikation und Zusammenarbeit mit Stakeholdern und externen Partnerinnen und Partnern in der Region.
 (2) Die Besetzung der Funktion Leitung einer Bildungsregion ist zunächst auf einen Zeitraum von fünf Jahren wirksam. § 207h Abs. 3 und 4 BDG 1979 ist mit der Maßgabe, dass sich die Verpflichtung auf die Absolvierung der Weiterbildung auf § 48r Abs. 8 bezieht, sinngemäß anzuwenden.
-(3) Kann die Leitung einer Bildungsregion ihre Funktion für die Dauer von mindestens einem Monat vorübergehend nicht wahrnehmen, darf ohne Durchführung eines Ausschreibungsverfahrens eine Person, die der Entlohnungsgruppe sqm angehört oder mit der Funktion Fachinspektion betraut ist, vorläufig mit der Funktion Leitung einer Bildungsregion betraut werden. Betrauungen für einen Gesamtzeitraum von bis zu einem Jahr obliegen der Bildungsdirektorin oder dem Bildungsdirektor; sie enden spätestens mit Ablauf dieses Zeitraumes; darüber hinausgehende Betrauungen obliegen der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung.
+(3) Kann die Leitung einer Bildungsregion ihre Funktion für die Dauer von mindestens einem Monat vorübergehend nicht wahrnehmen, darf ohne Durchführung eines Ausschreibungsverfahrens eine Person, die der Entlohnungsgruppe sqm angehört oder mit der Funktion Fachinspektion betraut ist, vorläufig mit der Funktion Leitung einer Bildungsregion betraut werden. Betrauungen für einen Gesamtzeitraum von bis zu einem Jahr obliegen der Bildungsdirektorin oder dem Bildungsdirektor; sie enden spätestens mit Ablauf dieses Zeitraumes; darüber hinausgehende Betrauungen obliegen der Bundesministerin oder dem Bundesminister für Bildung.
 
 ## § 48t
 <!-- {"label":"§ 48t","id":"NOR40220557","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
@@ -2244,7 +2244,7 @@ Die Begutachtungskommission kann die zuständige Personalstelle mit der Prüfung
 (7) Der Anspruch auf diese Freistellung ist bis zum dritten auf die Beendigung der Ausübung der akademischen Funktion folgenden Studienjahr geltend zu machen und möglichst ein Jahr vor dem beabsichtigten Antritt anzumelden.
 
 ## § 49f
-<!-- {"label":"§ 49f","id":"NOR40206312","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 49f","id":"NOR40274544","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **2. Unterabschnitt**
 **Professoren**
@@ -2270,7 +2270,7 @@ Die Hochschulbildung im Sinne der Z 1 kann auch durch eine gleich zu wertende k�
 (5) Die Universität hat sich bei ihrer Meinungsbildung einer anerkannten Methode der Personalauswahl zu bedienen.
 (6) Im Dienstvertrag sind die Fachbezeichnung und die Universität anzuführen.
 (7) Auf Professoren ist der Abschnitt I mit Ausnahme der §§ 3 Abs. 2 und 3, 3b, 4 Abs. 4, 4a, 10 bis 15a, 19, 22 Abs. 2 bis 4 und 6, 22a, 22b, 26, 27a Abs. 1 und 4 bis 8, 27c, 28b sowie 30 Abs. 5 und 6 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
-(8) Eine Versetzung (§ 6) oder eine Dienstzuteilung (§ 6a) ist nur mit Zustimmung des Professors zulässig. Keiner solchen Zustimmung bedarf es bei Auflassung des betreffenden Faches an der Universität im Rahmen studienrechtlicher Änderungen. Die Versetzung oder Dienstzuteilung obliegt der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung und ist an die Zustimmung der beteiligten Universitäten gebunden.
+(8) Eine Versetzung (§ 6) oder eine Dienstzuteilung (§ 6a) ist nur mit Zustimmung des Professors zulässig. Keiner solchen Zustimmung bedarf es bei Auflassung des betreffenden Faches an der Universität im Rahmen studienrechtlicher Änderungen. Die Versetzung oder Dienstzuteilung obliegt der Bundesministerin oder dem Bundesminister für Frauen, Wissenschaft und Forschung und ist an die Zustimmung der beteiligten Universitäten gebunden.
 (9) § 32 Abs. 2 Z 4 und Abs. 3 bis 5 ist nicht anzuwenden. Eine Kündigung ist weiters dann nicht zulässig, wenn sie wegen der vom Universitätsprofessor in Forschung (Entwicklung und Erschließung der Künste) oder Lehre vertretenen Auffassung oder Methode (Vorliegen eines verpönten Motivs) erfolgt. § 32 Abs. 2 Z 7 ist mit der Maßgabe anzuwenden, dass eine Kündigung erst mit Wirksamkeit des Ablaufs des Studienjahres erfolgen darf, in dem der Professor das 65. Lebensjahr vollendet.
 
 ## § 49g
@@ -2831,7 +2831,7 @@ einschließlich unmittelbar daran anschließender dienstfreier Tage bleiben auß
 (3) Soweit nicht Abs. 2 anzuwenden ist, ist bei einer einverständlichen Lösung des Dienstverhältnisses eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den in § 84 Abs. 3 angeführten Voraussetzungen aufgelöst worden ist und wenigstens drei Jahre gedauert hat.
 
 ## § 58d
-<!-- {"label":"§ 58d","id":"NOR40230502","since":"2020-10-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 58d","id":"NOR40274551","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Abschnitt IVa**
 **Sonderbestimmungen für Vertragsbedienstete in der Schulevaluation**
@@ -2843,7 +2843,7 @@ einschließlich unmittelbar daran anschließender dienstfreier Tage bleiben auß
 (6) Vertragsbedienstete in der Schulevaluation sind verpflichtet, Veranstaltungen zur Weiterbildung zu absolvieren. Die zuständige Bundesministerin oder der zuständige Bundesminister kann unter Bedachtnahme auf die Aufgaben in der Schulevaluation den Umfang und die Inhalte der Weiterbildung durch Verordnung festlegen.
 (7) Die Bestimmungen betreffend Dienstverhältnisse auf Probe sind auf Vertragsbedienstete in der Schulevaluation nicht anzuwenden. § 20 Abs. 1 Z 1 iVm § 50a BDG 1979 und § 29g sind auf die Dienstzeit der Vertragsbediensteten in der Schulevaluation nicht anzuwenden.
 (8) Die oder der Vertragsbedienstete in der Schulevaluation führt die Verwendungsbezeichnung „Schulevaluatorin“ oder „Schulevaluator“.
-(9) Die Voraussetzungen für die Verwendung in der Schulevaluation richten sich nach § 48r Abs. 4 mit der Maßgabe, dass an die Stelle der mindestens fünfjährigen erfolgreichen Lehr- und/oder Schulleitungspraxis eine mindestens zehnjährige entsprechende Praxis tritt und auch Zeiten in der Entlohnungsgruppe sqm anzurechnen sind. Zeiten der Aufsichtsführung über die dem Bundesministerium für Bildung, Wissenschaft und Forschung direkt unterstehenden Schulen (Zentrallehranstalten) sind Zeiten in der Entlohnungsgruppe sqm gleichgestellt.
+(9) Die Voraussetzungen für die Verwendung in der Schulevaluation richten sich nach § 48r Abs. 4 mit der Maßgabe, dass an die Stelle der mindestens fünfjährigen erfolgreichen Lehr- und/oder Schulleitungspraxis eine mindestens zehnjährige entsprechende Praxis tritt und auch Zeiten in der Entlohnungsgruppe sqm anzurechnen sind. Zeiten der Aufsichtsführung über die dem Bundesministerium für Bildung direkt unterstehenden Schulen (Zentrallehranstalten) sind Zeiten in der Entlohnungsgruppe sqm gleichgestellt.
 
 ## § 58e
 <!-- {"label":"§ 58e","id":"NOR40220578","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
@@ -2852,7 +2852,7 @@ einschließlich unmittelbar daran anschließender dienstfreier Tage bleiben auß
 § 58e. Für Vertragsbedienstete in der Schulevaluation sind die §§ 48v und 48x anzuwenden.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40230181","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 59","id":"NOR40274552","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **ABSCHNITT V**
 **Sonderbestimmungen für Vertragsbedienstete des Krankenpflegedienstes**
@@ -2866,7 +2866,7 @@ einschließlich unmittelbar daran anschließender dienstfreier Tage bleiben auß
 für die Ausübung einer in diesen Bundesgesetzen geregelten Tätigkeit erfüllt,
 - 2. die betreffende Tätigkeit tatsächlich ausübt und
 - 3. nicht nach § 61 Abs. 15 WG 2001 zur Ausübung einer Unteroffiziersfunktion herangezogen ist.
-(2) Werden medizinisch-technische Tätigkeiten außerhalb einer Krankenanstalt, einer Justizanstalt, einer Stellungskommission oder einer Feldambulanz ausgeübt, bedarf ihre Zuordnung zum Abs. 1 des Einvernehmens mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport.
+(2) Werden medizinisch-technische Tätigkeiten außerhalb einer Krankenanstalt, einer Justizanstalt, einer Stellungskommission oder einer Feldambulanz ausgeübt, bedarf ihre Zuordnung zum Abs. 1 des Einvernehmens mit der Bundeskanzlerin oder dem Bundeskanzler.
 (3) Den im MTD-Gesetz geregelten Tätigkeiten der medizinisch-technischen Dienste sind bei der Anwendung des Abs. 1 ferner folgende Tätigkeiten gleichzuhalten:
 - 1. Tätigkeiten der veterinärmedizinisch-technischen Dienste und
 - 2. medizinisch-technische Tätigkeiten an bakteriologischserologischen Bundesanstalten.
@@ -3350,7 +3350,7 @@ abberufen wird, wenn sie oder er nicht am Tag der Wirksamkeit der Abberufung Ver
 § 78. § 40a Abs. 1 und 3 bis 5, § 40b Abs. 1 bis 5 und § 40c Abs. 1 bis 4 und 6 des Gehaltsgesetzes 1956 sind auf entsprechend verwendete Vertragsbedienstete der Entlohnungsschemata v und h mit der Maßgabe anzuwenden, dass an die Stelle der im § 40b Abs. 5 und im § 40c Abs. 4 des Gehaltsgesetzes 1956 angeführten Arten von Teilbeschäftigungen eine Teilbeschäftigung oder Teilzeitbeschäftigung des Vertragsbediensteten tritt. § 40c Abs. 6 des Gehaltsgesetzes 1956 ist auf entsprechend verwendete Vertragsbedienstete des Entlohnungsschemas v mit der Maßgabe anzuwenden, dass an die Stelle der Zugehörigkeit zum Dienststand das Bestehen des Dienstverhältnisses des Vertragsbediensteten tritt.
 
 ## § 78a
-<!-- {"label":"§ 78a","id":"NOR40230182","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 78a","id":"NOR40274559","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Pensionskassenvorsorge**
 § 78a. (1) Der Bund hat allen
@@ -3364,7 +3364,7 @@ abberufen wird, wenn sie oder er nicht am Tag der Wirksamkeit der Abberufung Ver
 - 8. von Z 1 bis 7 nicht erfassten, nach dem 31. Dezember 1954 geborenen Vertragsbediensteten
 eine Pensionskassenzusage im Sinne des § 2 Z 1 des Betriebspensionsgesetzes (BPG), BGBl. Nr. 282/1990, zu erteilen. Zu diesem Zweck hat der Bund einen Kollektivvertrag nach Abs. 2 in Verbindung mit § 3 BPG mit dem Österreichischen Gewerkschaftsbund Gewerkschaft Öffentlicher Dienst sowie einen Pensionskassenvertrag nach § 15 PKG abzuschließen. Das BPG ist auch auf die in Z 2 angeführten Beamten anzuwenden.
 (2) Soweit dies zur Regelung der Pensionskassenvorsorge der in Abs. 1 genannten Bediensteten erforderlich ist, ist abweichend von § 1 Abs. 2 Z 3 des Arbeitsverfassungsgesetzes (ArbVG) und § 3 Abs. 1a Z 1 BPG ein Kollektivvertrag abzuschließen. Der Kollektivvertrag hat insbesondere Regelungen über die Errichtung der betrieblichen Pensionskasse sowie das Beitrags- und Leistungsrecht entsprechend dem BPG und PKG zu enthalten. Im übrigen finden auf diesen Kollektivvertrag die Bestimmungen des 1. Hauptstückes des I. Teiles des ArbVG Anwendung. Der Bund hat den Kollektivvertrag und dessen Änderungen auf geeignete Art kundzumachen.
-(3) Der Bund wird hinsichtlich des Abschlusses des Kollektivvertrages durch die Bundesministerin oder den Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Arbeit, Familie und Jugend, hinsichtlich des Abschlusses des Pensionskassenvertrages durch die Bundesministerin oder den Bundesminister für öffentlichen Dienst und Sport vertreten.
+(3) Der Bund wird hinsichtlich des Abschlusses des Kollektivvertrages durch die Bundeskanzlerin oder den Bundeskanzler im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, hinsichtlich des Abschlusses des Pensionskassenvertrages durch die Bundesministerin oder den Bundesminister für öffentlichen Dienst und Sport vertreten.
 (4) Die Pensionskassenzusage für Professoren nach Abs. 1 Z 4 ist in einem gesonderten Kollektivvertrag zu regeln. Die Zuständigkeit für den Abschluss dieses Kollektivvertrages auf Dienstgeberseite wird dem Dachverband nach § 108 Abs. 2 des Universitätsgesetzes 2002, BGBl. I Nr. 120, übertragen. Der Dachverband hat den Kollektivvertrag sowie einen Pensionskassenvertrag nach § 15 PKG für den Bund auch für den Zeitraum vom 1. Oktober 2001 bis zum 31. Dezember 2003 abzuschließen. Für den Zeitraum vom 1. Oktober 2001 bis zum 31. Dezember 2003 ist in diesem Kollektivvertrag ein Dienstgeberbeitrag in Höhe von 10% des Entgelts nach § 49j vorzusehen. Der Bund trägt den Aufwand an Dienstgeberbeiträgen für den Zeitraum vom 1. Oktober 2001 bis zum 31. Dezember 2003 zusätzlich zum Globalbetrag nach § 141 Abs. 1 des Universitätsgesetzes 2002.
 (5) Die Abs. 1 bis 3 sind auf nach dem 31. Dezember 1954 geborene Landesvertragslehrerinnen und Landesvertragslehrer nach dem LVG 1966 und dem LLVG mit den Maßgaben anzuwenden, dass
 - 1. vom jeweiligen Land auch eine überbetriebliche Pensionskassenzusage erteilt werden kann,
@@ -3373,7 +3373,7 @@ eine Pensionskassenzusage im Sinne des § 2 Z 1 des Betriebspensionsgesetzes (BP
 - 4. das ArbVG und das BPG für die Rechtsverhältnisse der Landesvertragslehrer gelten, soweit dies für die Regelung der Pensionskassenvorsorge erforderlich ist.
 (6) Das jeweilige Land kann seine Verpflichtung nach Abs. 5 auch auf folgende Weise erfüllen:
 - 1. Der Kollektivvertrag des Bundes hat Anpassungsbestimmungen für die Landesvertragslehrer vorzusehen. Der Pensionskassenvertrag des Bundes hat ein Angebot der Bundespensionskasse an die Länder zum Abschluss eines Pensionskassenvertrages für die Landesvertragslehrer auf Grundlage des genannten Kollektivvertrages und seines im Verhältnis zum Bund geltenden Vertragsinhaltes vorzusehen, sowie dabei Anpassungsbestimmungen für die Landesvertragslehrer vorzusehen.
-- 2. Ein Land kann durch Verordnung den Kollektivvertrag des Bundes auch bezüglich der noch nicht geltenden Bestimmungen auf die jeweiligen Landesvertragslehrer für anwendbar erklären. In diesem Fall hat das Land das in Z 1 angeführte Angebot eines Pensionskassenvertrages mit der Bundespensionskasse anzunehmen. Das Land hat die Erlassung der Verordnung sowie eine allfällige Aufhebung der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport schriftlich mitzuteilen. Die Verordnung kann im Jahr 2009 rückwirkend erlassen werden, frühestens jedoch ab 1. Jänner 2009.
+- 2. Ein Land kann durch Verordnung den Kollektivvertrag des Bundes auch bezüglich der noch nicht geltenden Bestimmungen auf die jeweiligen Landesvertragslehrer für anwendbar erklären. In diesem Fall hat das Land das in Z 1 angeführte Angebot eines Pensionskassenvertrages mit der Bundespensionskasse anzunehmen. Das Land hat die Erlassung der Verordnung sowie eine allfällige Aufhebung der Bundeskanzlerin oder dem Bundeskanzler schriftlich mitzuteilen. Die Verordnung kann im Jahr 2009 rückwirkend erlassen werden, frühestens jedoch ab 1. Jänner 2009.
 - 3. Hat ein Land eine Verordnung gemäß Z 2 erlassen, so gilt der Kollektivvertrag des Bundes mit seinem gesamten Inhalt für das betreffende Land und dessen Landesvertragslehrer in seiner jeweils geltenden Fassung. Änderungen im Pensionskassenvertrag des Bundes sind, soweit sie auch Länder betreffen, die eine Verordnung nach Z 2 erlassen haben, für den Pensionskassenvertrag zwischen dem jeweiligen Land und der Bundespensionskasse wirksam.
 - 4. Eine Kündigung des Pensionskassenvertrages des jeweiligen Landes mit der Bundespensionskasse durch das Land wird erst wirksam, wenn die gemäß Z 2 erlassene jeweilige Verordnung außer Kraft getreten ist.
 - 5. Ein Land kann eine gemäß Z 2 erlassene Verordnung aufheben,
@@ -3395,15 +3395,15 @@ Die Aufhebung der Verordnung kann in den Fällen der lit. a und lit. b nur erfol
 § 79. Für Organe, die mit Aufgaben der Bundesverwaltung betraut sind und für die keine dienstrechtliche Regelung über die Amtsverschwiegenheit besteht, gilt § 46 Abs. 1 bis 4 und 6 BDG 1979.
 
 ## § 79a
-<!-- {"label":"§ 79a","id":"NOR40230183","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 79a","id":"NOR40274560","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Abschnitt VIII**
 **Übergangsbestimmungen**
 **1. Unterabschnitt**
 **Allgemeine Übergangsbestimmungen**
 **Wahrnehmung der Dienstgeberzuständigkeit**
-§ 79a. (1) § 2 der Personalstellenverordnung, BGBl. II Nr. 153/1999, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 119/2016, gilt für den Wirkungsbereich der jeweiligen Bundesministerin oder des jeweiligen Bundesministers so lange als Bundesgesetz weiter, bis eine gemäß § 2e Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2016 erlassene Verordnung der jeweiligen Bundesministerin oder des jeweiligen Bundesministers im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport in Kraft tritt.
-(2) Verordnungen, die gemäß § 2e Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 erlassen wurden, gelten weiter. Änderungen dieser Verordnungen bedürfen jedoch ab Inkrafttreten des Bundesgesetzes BGBl. I Nr. 6/2010 des Einvernehmens mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport.
+§ 79a. (1) § 2 der Personalstellenverordnung, BGBl. II Nr. 153/1999, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 119/2016, gilt für den Wirkungsbereich der jeweiligen Bundesministerin oder des jeweiligen Bundesministers so lange als Bundesgesetz weiter, bis eine gemäß § 2e Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2016 erlassene Verordnung der jeweiligen Bundesministerin oder des jeweiligen Bundesministers im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler in Kraft tritt.
+(2) Verordnungen, die gemäß § 2e Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 erlassen wurden, gelten weiter. Änderungen dieser Verordnungen bedürfen jedoch ab Inkrafttreten des Bundesgesetzes BGBl. I Nr. 6/2010 des Einvernehmens mit der Bundeskanzlerin oder dem Bundeskanzler.
 (3) Verordnungen, die gemäß § 2e Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2010 erlassen wurden, gelten weiter.
 
 ## § 80
@@ -3569,14 +3569,14 @@ einschließlich unmittelbar daran anschließender dienstfreier Tage bleiben auß
 (4) Nicht vollbeschäftigte Vertragsbedienstete erhalten den ihrer Arbeitszeit entsprechenden Teil der Vergütung.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40230519","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 87","id":"NOR40274563","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Vertragsbedienstete in Unteroffiziersfunktion in einer Verwendung des Krankenpflegedienstes**
 § 87. (1) Einem Vertragsbediensteten, der
 - 1. nach § 61 Abs. 15 WG 2001 zur Ausübung einer Unteroffiziersfunktion herangezogen wird und
 - 2. außerdem die Erfordernisse des § 59 Abs. 1 Z 1 und 2 erfüllt,
 gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzungszulage nach den Abs. 4 und 5 und eine Vergütung nach den Abs. 6 und 7.
-(2) Für die Bemessung der Ergänzungszulage gilt das Erfordernis des § 59 Abs. 1 Z 1 auch dann als erfüllt, wenn der Vertragsbedienstete eine Sanitätsausbildung aufweist, die von der Bundesministerin oder vom Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz als gleichwertig anerkannt wird. Dabei sind jedoch die folgenden Gebiete nicht zu berücksichtigen: Kinderheilkunde, Gynäkologie und Geburtshilfe, Geriatrische Pflege, Haut- und Geschlechtskrankheiten, Hals-, Nasen- und Ohrenkrankheiten, Augenkrankheiten, Rehabilitation und Psychosomatik.
+(2) Für die Bemessung der Ergänzungszulage gilt das Erfordernis des § 59 Abs. 1 Z 1 auch dann als erfüllt, wenn der Vertragsbedienstete eine Sanitätsausbildung aufweist, die von der Bundesministerin oder vom Bundesminister für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz als gleichwertig anerkannt wird. Dabei sind jedoch die folgenden Gebiete nicht zu berücksichtigen: Kinderheilkunde, Gynäkologie und Geburtshilfe, Geriatrische Pflege, Haut- und Geschlechtskrankheiten, Hals-, Nasen- und Ohrenkrankheiten, Augenkrankheiten, Rehabilitation und Psychosomatik.
 (3) Anspruchsbegründende Tätigkeiten im Sinne des Abs. 1 sind:
 - 1. Tätigkeiten des gehobenen medizinisch-technischen Dienstes und des medizinisch-technischen Fachdienstes,
 - 2. Tätigkeiten im Heeresspital, in einem Militärspital, in einer Sanitätsanstalt, in einer Feldambulanz und bei einer Stellungskommission
@@ -4257,7 +4257,7 @@ hat die Personalstelle auf spätestens bis zum Ablauf des 31. Dezember 2021 einz
 Die ab dem Monat der Kundmachung des Bundesgesetzes BGBl. I Nr. 137/2023 zurückgelegte Dienstzeit ist in das in das Besoldungsdienstalter gemäß Z 1 oder 2 nicht einzurechnen.
 
 ## § 94c
-<!-- {"label":"§ 94c","id":"NOR40265693","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 94c","id":"NOR40274571","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Vergleichsstichtag**
 § 94c. (1) Der Vergleichsstichtag wird dadurch ermittelt, dass die Zeiten, die bei der Ermittlung des Vorrückungsstichtags voranzustellen waren oder bei Außerachtlassung der Altersgrenze von 18 Jahren voranzustellen gewesen wären, nach Maßgabe der Abs. 2 bis 6 dem Tag der Anstellung vorangestellt werden.
@@ -4274,7 +4274,7 @@ Maßgebend sind die Bestimmungen für jene Entlohnungsgruppe, welcher die oder d
   - a) zwischen dem Ablauf des 31. August jenes Kalenderjahres, in dem die oder der Vertragsbedienstete die Aufnahme in die zwölfte Schulstufe erreicht hat, und
   - b) dem Ablauf des 30. Juni des nachfolgenden Kalenderjahres
 zurückgelegt wurden. Wenn die für die Vertragsbedienstete oder den Vertragsbediensteten geltenden schulrechtlichen Vorschriften eine Regelstudiendauer von mehr als zwölf Schulstufen vorsehen, so verlängert sich der voranzustellende Zeitraum für jede weitere Schulstufe um ein Jahr;
-- 3. sind mit Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport Zeiten einer gleichwertigen Berufstätigkeit nach § 26 Abs. 2 Z 1a zur Gänze zu berücksichtigen, die
+- 3. sind mit Zustimmung der Bundeskanzlerin oder des Bundeskanzlers Zeiten einer gleichwertigen Berufstätigkeit nach § 26 Abs. 2 Z 1a zur Gänze zu berücksichtigen, die
   - a) vor Vollendung des 18. Lebensjahres zurückgelegt wurden oder
   - b) nach Vollendung des 18. Lebensjahres zurückgelegt wurden, wenn für die Voranstellung von sonstigen Zeiten im öffentlichen Interesse nach § 26 Abs. 3 in der damals geltenden Fassung eine Höchstgrenze gesetzlich vorgesehen war.
 Bei der Bemessung eines allfälligen Überstellungsverlusts gelten diese Zeiten als Zeiten in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft;
@@ -4285,13 +4285,13 @@ Bei der Bemessung eines allfälligen Überstellungsverlusts gelten diese Zeiten 
 (Anm.: Abs. 5 und 6 aufgehoben durch Art. 2 Z 1g, BGBl. I Nr. 137/2023)
 
 ## § 94d
-<!-- {"label":"§ 94d","id":"NOR40265694","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 94d","id":"NOR40274451","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Freizügigkeit der Arbeitnehmerinnen und Arbeitnehmer**
 § 94d. (1) Bei Vertragsbediensteten,
 - 1. deren erstmalige Festsetzung des Vorrückungsstichtags unter Berücksichtigung der Zeiten nach dem 30. Juni des Jahres, in dem nach der Aufnahme in die erste Schulstufe neun Schuljahre absolviert worden sind oder worden wären, erfolgt ist, oder
 - 2. deren auf das Besoldungsdienstalter anrechenbare Vordienstzeiten nach § 26 Abs. 5 in einer ab dem 12. Februar 2015 geltenden Fassung festgestellt wurden,
-ist mit Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport auf Antrag das Besoldungsdienstalter in jenem Ausmaß um die Zeiten einer gleichwertigen Berufstätigkeit nach § 26 Abs. 2 Z 1a zu erhöhen, in dem diese Zeiten bei der Festsetzung nach Z 1 oder der Feststellung nach Z 2 nicht zur Gänze berücksichtigt wurden. § 26 Abs. 5 dritter Satz und Abs. 6a sind anzuwenden.
+ist mit Zustimmung der Bundeskanzlerin oder des Bundeskanzlers auf Antrag das Besoldungsdienstalter in jenem Ausmaß um die Zeiten einer gleichwertigen Berufstätigkeit nach § 26 Abs. 2 Z 1a zu erhöhen, in dem diese Zeiten bei der Festsetzung nach Z 1 oder der Feststellung nach Z 2 nicht zur Gänze berücksichtigt wurden. § 26 Abs. 5 dritter Satz und Abs. 6a sind anzuwenden.
 (2) Für Vertragsbedienstete nach Abs. 1 Z 1 oder 2, die noch keinen Antrag gemäß Abs. 1 gestellt haben, ist ein Antrag gemäß Abs. 1 auch dann noch zulässig, wenn die Fristen gemäß § 26 Abs. 6 oder 6a bereits abgelaufen sind. Diesfalls ist eine Anrechnung zusätzlicher Zeiten über die in Abs. 1 genannten Zeiten hinaus ausgeschlossen.
 (Anm.: Abs. 3 aufgehoben durch Art. 3 Z 51, BGBl. I Nr. 153/2020)
 (4) Die Erhöhung des Besoldungsdienstalters um Zeiten nach Abs. 1 ist nicht zulässig, soweit diese Zeiten nach den Bestimmungen über den Vorrückungsstichtag von einem Verlust wie im Fall einer Überstellung oder nach den Bestimmungen über das Besoldungsdienstalter von einem Vorbildungsausgleich betroffen gewesen wären. Bei der Bemessung eines allfälligen Überstellungsverlusts gelten diese Zeiten als Zeiten in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft.
@@ -4330,10 +4330,10 @@ ist mit Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kul
 (3) Kranken- oder Wochengeld ist dem Monatsentgelt oder Ausbildungsbeitrag gleichzuhalten.
 
 ## § 96b
-<!-- {"label":"§ 96b","id":"NOR40230184","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 96b","id":"NOR40274573","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Ausgleichstaxe nach dem Behinderteneinstellungsgesetz**
-§ 96b. Die dem Dienstgeber Republik Österreich zentral zu verrechnende Ausgleichstaxe nach § 9 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, ist von der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport nach dem Verursacherprinzip je Kalenderjahr im Nachhinein den einzelnen Bundesministerien weiterzuverrechnen. Diese Bestimmung ist abweichend von § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
+§ 96b. Die dem Dienstgeber Republik Österreich zentral zu verrechnende Ausgleichstaxe nach § 9 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, ist von der Bundeskanzlerin oder dem Bundeskanzler nach dem Verursacherprinzip je Kalenderjahr im Nachhinein den einzelnen Bundesministerien weiterzuverrechnen. Diese Bestimmung ist abweichend von § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
 
 ## § 96c
 <!-- {"label":"§ 96c","id":"NOR40265695","since":"2025-01-01","amended_by":"BGBl. I Nr. 143/2024"} -->
@@ -4348,10 +4348,10 @@ ist mit Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kul
 § 97. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese sofern nicht ausdrücklich anderes angeordnet wird in der jeweils geltenden Fassung anzuwenden.
 
 ## § 97a
-<!-- {"label":"§ 97a","id":"NOR40230185","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 97a","id":"NOR40274574","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Mitwirkungsbefugnisse**
-§ 97a. Soweit dieses Bundesgesetz Mitwirkungsbefugnisse der Bundesregierung oder der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport bei Rechtsakten anderer Stellen vorsieht, beziehen sich diese nicht auf Rechtsakte der Bundespräsidentin oder des Bundespräsidenten, der Präsidentin oder des Präsidenten des Nationalrates, der Präsidentin oder des Präsidenten des Verfassungsgerichtshofes, der Präsidentin oder des Präsidenten des Verwaltungsgerichtshofes, der Präsidentin oder des Präsidenten des Rechnungshofes und der oder des Vorsitzenden der Volksanwaltschaft.
+§ 97a. Soweit dieses Bundesgesetz Mitwirkungsbefugnisse der Bundesregierung oder der Bundeskanzlerin oder des Bundeskanzlers bei Rechtsakten anderer Stellen vorsieht, beziehen sich diese nicht auf Rechtsakte der Bundespräsidentin oder des Bundespräsidenten, der Präsidentin oder des Präsidenten des Nationalrates, der Präsidentin oder des Präsidenten des Verfassungsgerichtshofes, der Präsidentin oder des Präsidenten des Verwaltungsgerichtshofes, der Präsidentin oder des Präsidenten des Rechnungshofes und der oder des Vorsitzenden der Volksanwaltschaft.
 
 ## § 98
 <!-- {"label":"§ 98","id":"NOR12116863","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
