@@ -334,12 +334,12 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 (3) Der Anspruch des Dienstnehmers auf den verhältnismäßigen Anteil des Ernteertrages wird im Falle einer früheren Auflösung des Dienstverhältnisses zwei Wochen nach Einbringung der Ernte fällig. An Stelle des gebührenden Ernteertrages kann eine entsprechende Vergütung in Geld vereinbart werden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40249451","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 18","id":"NOR40274577","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Anspruch auf Entgeltfortzahlung**
 § 18. (1) Ist der Dienstnehmer nach Antritt des Dienstes durch Krankheit (Unglücksfall) an der Dienstleistung verhindert, ohne dass er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er seinen Anspruch auf das Entgelt bis zur Dauer von sechs Wochen. Der Anspruch auf das Entgelt beträgt, wenn das Dienstverhältnis ein Jahr gedauert hat, jedenfalls acht Wochen; es erhöht sich auf die Dauer von zehn Wochen, wenn es fünfzehn Jahre, und auf zwölf Wochen, wenn es fünfundzwanzig Jahre ununterbrochen gedauert hat. Durch jeweils weitere vier Wochen behält der Dienstnehmer den Anspruch auf das halbe Entgelt.
 (Anm.: Abs. 1a aufgehoben durch Art. 9 Z 31, BGBl. I Nr. 205/2022)
-(2) Kur- und Erholungsaufenthalte, Aufenthalte in Heil- und Pflegeanstalten, Rehabilitationszentren und Rekonvaleszentenheimen, die aus Gründen der Erhaltung, Besserung oder Wiederherstellung der Arbeitsfähigkeit von einem Träger der Sozialversicherung, der Bundesministerin oder dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz gemäß § 12 Abs. 4 des Opferfürsorgegesetzes, einem Bundesamt für Soziales und Behindertenwesen oder auf Grund eines Behindertengesetzes (Sozialhilfegesetzes) von der hiefür zuständigen Behörde bewilligt oder angeordnet wurden, sind unbeschadet allfälliger Zuzahlungen durch den Versicherten (Beschädigten) der Dienstverhinderung gemäß Abs. 1 gleichzuhalten.
+(2) Kur- und Erholungsaufenthalte, Aufenthalte in Heil- und Pflegeanstalten, Rehabilitationszentren und Rekonvaleszentenheimen, die aus Gründen der Erhaltung, Besserung oder Wiederherstellung der Arbeitsfähigkeit von einem Träger der Sozialversicherung, der Bundesministerin oder dem Bundesminister für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz gemäß § 12 Abs. 4 des Opferfürsorgegesetzes, einem Bundesamt für Soziales und Behindertenwesen oder auf Grund eines Behindertengesetzes (Sozialhilfegesetzes) von der hiefür zuständigen Behörde bewilligt oder angeordnet wurden, sind unbeschadet allfälliger Zuzahlungen durch den Versicherten (Beschädigten) der Dienstverhinderung gemäß Abs. 1 gleichzuhalten.
 (3) Für die Bemessung der Dauer des Anspruches gemäß Abs. 1 und 5 sind Bundesdienstzeiten, die keine längeren Unterbrechungen als jeweils 60 Tage aufweisen, zusammenzurechnen. Diese Zusammenrechnung hat jedoch zu unterbleiben, wenn die Unterbrechung durch eine Kündigung des Dienstverhältnisses seitens des Dienstnehmers oder einen Austritt ohne wichtigen Grund oder eine vom Dienstnehmer verschuldete Entlassung eingetreten ist.
 (4) Bei wiederholter Dienstverhinderung durch Krankheit (Unglücksfall) innerhalb eines Dienstjahres besteht ein Anspruch auf Fortzahlung des Entgelts nur insoweit, als die Dauer des Anspruches gemäß Abs. 1 noch nicht erschöpft ist.
 (5) Wird ein Dienstnehmer durch Arbeitsunfall oder Berufskrankheit im Sinne der Vorschriften über die gesetzliche Unfallversicherung an der Leistung seiner Dienste verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er seinen Anspruch auf das Entgelt ohne Rücksicht auf andere Zeiten einer Dienstverhinderung bis zur Dauer von acht Wochen. Der Anspruch auf das Entgelt erhöht sich auf die Dauer von zehn Wochen, wenn das Dienstverhältnis 15 Jahre ununterbrochen gedauert hat. Bei wiederholten Dienstverhinderungen, die im unmittelbaren ursächlichen Zusammenhang mit einem Arbeitsunfall oder einer Berufskrankheit stehen, besteht ein Anspruch auf Fortzahlung des Entgeltes innerhalb eines Dienstjahres nur insoweit, als die Dauer des Anspruches nach dem ersten oder zweiten Satz noch nicht erschöpft ist. Wenn ein Dienstnehmer gleichzeitig noch bei anderen Dienstgebern beschäftigt ist, so entsteht ein Anspruch nach diesem Absatz nur dann, wenn die Dienstverhinderung im Sinne dieses Absatzes beim Dienstgeber Bund eingetreten ist; andernfalls entstehen Ansprüche nach Abs. 1.
@@ -421,11 +421,11 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 (5) Ist das Dienstverhältnis nur für die Zeit eines vorübergehenden Bedarfes vereinbart, so kann es während des ersten Monats von beiden Teilen jederzeit unter Einhaltung einer einwöchigen Kündigungsfrist gelöst werden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40249455","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 28","id":"NOR40274578","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Anwendung des BMSVG**
 § 28. (1) Das Betriebliche Mitarbeiter- und Selbständigenvorsorgegesetz (BMSVG), BGBl. I Nr. 100/2002, ist mit folgenden Maßgaben anzuwenden:
-- 1. Abweichend von § 9 Abs. 1 BMSVG hat die Auswahl der Mitarbeitervorsorgekasse für Bedienstete des Bundes durch die Bundesministerin oder den Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport zu erfolgen.
+- 1. Abweichend von § 9 Abs. 1 BMSVG hat die Auswahl der Mitarbeitervorsorgekasse für Bedienstete des Bundes durch die Bundeskanzlerin oder den Bundeskanzler zu erfolgen.
 - 2. § 9 Abs. 1, § 10 und § 47 BMSVG sind nicht anzuwenden.
 (2) Für Arbeiter der Österreichischen Bundesforste AG, die gemäß § 13 Abs. 5 des Bundesforstegesetzes, BGBl. Nr. 793/1996, diesem Bundesgesetz unterliegen, ist das BMSVG ohne die Maßgaben der Z 1 und 2 des Abs. 1 anzuwenden.
 
@@ -1180,11 +1180,11 @@ Nr. 94/2000 treten mit 1. April 2000 in Kraft.
 (20) § 3 samt Überschrift, § 7j samt Überschrift und § 35d Abs. 4 in der Fassung der Dienstrechts-Novelle 2024, BGBl. I Nr. 143/2024, tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40230366","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 94","id":"NOR40274581","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **9. ABSCHNITT**
 **Vollziehung**
-§ 94. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister, betraut.
+§ 94. Mit der Vollziehung dieses Bundesgesetzes ist die Bundeskanzlerin oder der Bundeskanzler, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister, betraut.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161323","since":"1982-01-01"} -->
