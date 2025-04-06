@@ -22,13 +22,13 @@ language_status: "official"
 (2) Hinsichtlich des in Abs. 1 genannten Zieles dient diese Verordnung auch der Durchführung der Verordnung (EU) 2016/429 zu Tierseuchen und zur Änderung und Aufhebung einiger Rechtsakte im Bereich der Tiergesundheit (im Folgenden: AHL) ABl. Nr. L 84 vom 31.03.2016 S.1, zuletzt geändert durch die delegierte Verordnung (EU) 2018/1629, ABl. Nr. L 272 vom 31.10.2018 S. 11, zuletzt berichtigt durch die Berichtigung ABl. Nr. L 90182 vom 15.12.2023 S. 1 inklusive der einschlägigen darauf basierenden Rechtsakten der Europäischen Union insbesondere der delegierten Verordnung (EU) 2020/687 hinsichtlich Vorschriften für die Prävention und Bekämpfung bestimmter gelisteter Seuchen, ABl. Nr. L 174 vom 03.06.2020 S. 64, zuletzt geändert durch die delegierte Verordnung (EU) 2023/751, ABl. Nr. L 100 vom 13.04.2023 S. 7, zuletzt berichtigt durch die Berichtigung ABl. Nr. L 096 vom 05.04.2023 S. 90.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40269030","since":"2025-03-27"} -->
+<!-- {"label":"§ 2","id":"NOR40269139","since":"2025-04-06","amended_by":"BGBl. II Nr. 58/2025"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Sollte im Folgenden nichts anderes bestimmt sein, gelten im Sinne dieser Verordnung alle Begriffsbestimmungen der anwendbaren Rechtsakte der Europäischen Union, insbesondere der in § 1 Abs. 2 genannten, als Begriffsbestimmungen dieser Verordnung.
 (2) Im Sinne dieser Verordnung gelten außerdem folgende Begriffsbestimmungen:
 - 1. Tier gelisteter Art: die im Anhang der Durchführungsverordnung (EU) 2018/1882 für die Maul- und Klauenseuche gelisteten Arten.
-- 2. Sperrzone: Sperrzone im Sinne des Art. 21 Abs. 1 der delegierten Verordnung (EU) 2020/687.
+- 2. Sperrzone: Sperrzone im Sinne des Art. 21 Abs. 1 der delegierten Verordnung (EU) 2020/687, bestehend aus Schutzzone, Überwachungszone und weiterer Sperrzone, sofern eingerichtet.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40269031","since":"2025-03-27"} -->
@@ -54,7 +54,7 @@ language_status: "official"
 § 5. Transportmittel für Verbringungen gehaltener Tiere gelisteter Arten und Erzeugnisse davon aus einer, in eine oder innerhalb einer Sperrzone bzw. durch eine Sperrzone hindurch müssen den Anforderungen des Art. 24 der delegierten Verordnung (EU) 2020/687 entsprechen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40269034","since":"2025-03-27"} -->
+<!-- {"label":"§ 6","id":"NOR40269140","since":"2025-04-06","amended_by":"BGBl. II Nr. 58/2025"} -->
 
 **Maßnahmen in einer Sperrzone – Betriebe in Sperrzonen**
 § 6. (1) In Betrieben der Sperrzone, in denen Tiere gelisteter Arten gehalten werden, gelten folgende Maßnahmen:
@@ -65,14 +65,11 @@ language_status: "official"
   - a) Personen, die mit gehaltenen Tieren gelisteter Arten oder deren Erzeugnissen in Berührung kommen, geeignete Maßnahmen treffen, um das Risiko der Übertragung der MKS auf ein Minimum zu reduzieren und
   - b) die Anzahl der Personen, die mit gehaltenen Tieren gelisteter Arten in Berührung kommen, auf ein erforderliches Ausmaß reduziert wird.
 - 5. Die Unternehmerin bzw. der Unternehmer hat Aufzeichnungen über alle Personen, die den Betrieb besuchen zu führen. Diese Aufzeichnungen sind jedoch nicht erforderlich, wenn die Besucherinnen und Besucher keinen Zugang zu den Bereichen haben, in denen die Tiere gehalten werden. Die Unternehmerin bzw. der Unternehmer hat diese Aufzeichnungen der Behörde auf Anfrage zur Verfügung zu stellen.
-- 6. Personen, die wild lebende Tiere gelisteter Arten erlegen oder tot auffinden haben dies der Bezirksverwaltungsbehörde zu melden. Die Bezirksverwaltungsbehörde hat von diesen Tieren Proben zu entnehmen und an das Nationale Referenzlabor einzusenden.
-(2) Die Genehmigung gemäß Art. 22 Abs. 7 der delegierten Verordnung (EU) 2020/687 gilt als
-erteilt, wenn der Tierarzt bzw. die Tierärztin die beabsichtigte Probenahme binnen zwei Werktagen vor
-der Probenahme bei der Behörde meldet und diese die Probenahme nicht untersagt hat. Die Behörde hat
-die Probenahme zu untersagen, wenn gegen diese veterinärfachliche Bedenken bestehen.
+- 6. Personen, die wild lebende Tiere gelisteter Arten erlegen oder tot auffinden, haben dies der Bezirksverwaltungsbehörde zu melden. Die Bezirksverwaltungsbehörde kann von diesen Tieren Proben entnehmen und an das Nationale Referenzlabor einsenden.
+(2) Die Genehmigung gemäß Art. 22 Abs. 7 der delegierten Verordnung (EU) 2020/687 gilt als erteilt, wenn der Tierarzt bzw. die Tierärztin die beabsichtigte Probenahme binnen zwei Werktagen vor der Probenahme bei der Behörde meldet und diese die Probenahme nicht untersagt hat. Die Behörde hat die Probenahme zu untersagen, wenn gegen diese veterinärfachliche Bedenken bestehen. Von der Genehmigungspflicht des Art. 22 Abs. 7 der delegierten Verordnung (EU) 2020/687 wird in weiteren Sperrzonen gemäß Art. 23 Buchstabe a der delegierten Verordnung (EU) 2020/687 abgesehen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40269035","since":"2025-03-27"} -->
+<!-- {"label":"§ 7","id":"NOR40269141","since":"2025-04-06","amended_by":"BGBl. II Nr. 58/2025"} -->
 
 **Verbote in der Sperrzone**
 § 7. (1) Folgende Tätigkeiten sind innerhalb von Sperrzonen verboten:
@@ -84,8 +81,8 @@ die Probenahme zu untersagen, wenn gegen diese veterinärfachliche Bedenken best
 - 6. Gewinnung von Samen, Eizellen und Embryonen von gehaltenen Tieren gelisteter Arten,
 - 7. ambulante künstliche Besamung gehaltener Tiere gelisteter Arten,
 - 8. ambulante Deckung im Natursprung gehaltener Tiere gelisteter Arten,
-- 9. Verbringung von frischem Fleisch (außer Schlachtnebenerzeugnissen) von gehaltenen und wild lebenden Tieren gelisteter Arten aus Schlachthöfen oder Wildbearbeitungsbetrieben in der Sperrzone,
-- 10. Verbringung von Schlachtnebenerzeugnissen gehaltener und wild lebender Tiere gelisteter Arten aus Schlachthöfen oder Wildbearbeitungsbetrieben in der Sperrzone,
+- 9. Verbringung von frischem Fleisch (außer Nebenprodukten der Schlachtung) von gehaltenen und wild lebenden Tieren gelisteter Arten aus Schlachthöfen oder Wildbearbeitungsbetrieben in der Sperrzone,
+- 10. Verbringung von Nebenprodukten der Schlachtung gehaltener und wild lebender Tiere gelisteter Arten aus Schlachthöfen oder Wildbearbeitungsbetrieben in der Sperrzone,
 - 11. Verbringung von Fleischerzeugnissen aus frischem Fleisch gelisteter Arten aus Betrieben in der Sperrzone,
 - 12. Verbringung von anderen tierischen Nebenprodukten als ganzen Körpern oder Teilen toter Tiere von gehaltenen Tieren gelisteter Arten aus Betrieben in der Sperrzone sowie
 - 13. Verbringung von Rohmilch und Kolostrum von gehaltenen Tieren gelisteter Arten aus Betrieben in der Sperrzone,
@@ -103,11 +100,15 @@ die Probenahme zu untersagen, wenn gegen diese veterinärfachliche Bedenken best
 - 2. die Bezirksverwaltungsbehörde dies aufgrund von epidemiologischen Nachweisen, dass die Seuche auf diese Erzeugnisse, ausgehend von diesen oder durch diese übertragen werden kann, anordnet.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40269036","since":"2025-03-27"} -->
+<!-- {"label":"§ 8","id":"NOR40269142","since":"2025-04-06","amended_by":"BGBl. II Nr. 58/2025"} -->
 
 **Verbote in der weiteren Sperrzone**
-§ 8. In weiteren Sperrzonen gemäß Art. 21 Abs. 1 Buchstabe c der delegierten Verordnung (EU) 2020/687 sind abweichend von § 7 folgende Tätigkeiten verboten:
-- 1. Messen, Märkte, Tierschauen und andere Zusammenführungen von gehaltenen Tieren gelisteter Arten, einschließlich Abholung und Verteilung dieser Arten.
+§ 8. (1) In weiteren Sperrzonen gemäß Art. 21 Abs. 1 Buchstabe c der delegierten Verordnung (EU) 2020/687 sind abweichend von § 7 nur folgende Tätigkeiten verboten:
+- 1. Messen, Märkte, Tierschauen und andere Zusammenführungen von gehaltenen Tieren gelisteter Arten, einschließlich Abholung und Verteilung dieser Arten und
+- 2. die Verbringung von gehaltenen Tieren gelisteter Arten aus Betrieben in der weiteren Sperrzone in Betriebe außerhalb der weiteren Sperrzone.
+(2) Die Bezirksverwaltungsbehörde kann Ausnahmen vom Verbot gemäß Abs. 1 Z 2 nach Durchführung einer Risikobewertung sowie einer klinischen Untersuchung der Tiere am Betrieb erteilen. In der Risikobewertung sind jedenfalls das Vorliegen etwaiger PCR-Testergebnisse und der Verbringungszweck (wie etwa die Verbringung zur direkten Schlachtung) zu berücksichtigen. (Anm. 1)
+(___________
+Anm. 1: Art. 1 Z 3 der Novelle BGBl. II Nr. 66/2025 lautet: „Dem § 8 wird folgender Abs. 3 angefügt: „(3) Von den Erfordernissen des Art. 28 und des Art. 43 der delegierten Verordnung (EU) 2020/687 wird gemäß Art. 23 Buchstabe a der delegierten Verordnung (EU) 2020/687 abgesehen.“. Diese Anweisung konnte nicht durchgeführt werden.)
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40269037","since":"2025-03-27"} -->
@@ -122,11 +123,22 @@ die Probenahme zu untersagen, wenn gegen diese veterinärfachliche Bedenken best
 - 2. außerhalb der Überwachungszone gehalten und geschlachtet wurden oder
 - 3. außerhalb der Überwachungszone gehalten und in der Schutzzone geschlachtet wurden.
 
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40269144","since":"2025-04-06","amended_by":"BGBl. II Nr. 58/2025"} -->
+
+**Allgemeine Biosicherheit**
+§ 9a. (1) Unternehmer und Unternehmerinnen von Betrieben in denen Tiere gelisteter Arten gehalten werden, haben eine Risikoabschätzung in Hinblick auf die Verbreitung von Tierkrankheiten vorzunehmen, um Vorkehrungen zu treffen, damit eine Verbreitung der Maul- und Klauenseuche bestmöglich verhindert wird. Die Dokumentation der Risikoabschätzung ist den Organen der Behörde auf deren Verlangen vorzuweisen.
+(2) Unternehmer und Unternehmerinnen von Betrieben, in denen Tiere gelisteter Arten gehalten werden, haben Aufzeichnungen über betriebsfremde Personen, die die Stallräumlichkeiten betreten, zu führen. Diese Aufzeichnungen sind über einen Zeitraum von 30 Tagen aufzubewahren und den Organen der Behörde auf deren Verlangen vorzulegen.
+(3) Transportunternehmer und Transportunternehmerinnen haben dafür zu sorgen, dass Transportmittel für die Verbringung gehaltener Tiere gelisteter Arten und Erzeugnisse von diesen Tieren sich in einem guten Erhaltungszustand befinden, sodass Gewähr für die Einhaltung guter Hygienebedingungen gegeben ist. Transportunternehmer und Transportunternehmerinnen, die Tiere gelisteter Arten und Erzeugnisse von diesen Tieren transportieren, haben dafür zu sorgen, dass Mittel zur Reinigung und Desinfektion der Transportmittel und Transportcontainer jederzeit mitgeführt werden.
+(4) Transportunternehmer und Transportunternehmerinnen haben dafür zu sorgen, dass Lenker und Lenkerinnen sowie weitere Insassen und Insassinnen ihrer Fahrzeuge, bevor sie Betriebe, in denen Tiere gelisteter Arten gehalten werden, betreten, geeignete Maßnahmen zur Prävention der Einschleppung der Maul- und Klauenseuche, wie beispielsweise die Verwendung von Einmalüberschuhen und Desinfektion der Hände, anwenden.
+(5) Veranstalter und Veranstalterinnen von Messen, Märkten, Tierschauen oder andere Zusammenführungen von gehaltenen Tieren gelisteter Arten haben die Örtlichkeiten nach jeder Veranstaltung angemessen zu reinigen und zu desinfizieren. Zudem haben sie geeignete Mittel zur Reinigung und Desinfektion von Transportmitteln und Transportcontainern zur Verfügung zu stellen. Im Rahmen von Biosicherheitskonzepten, welche der Behörde vorzulegen sind, haben sie geeignete Maßnahmen zur Prävention der Einschleppung der Maul- und Klauenseuche durch Personen, die die Örtlichkeit betreten, insbesondere Möglichkeiten zur Desinfektion von Händen und Schuhen an den Ein- und Ausgängen, vorzusehen.
+
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40269038","since":"2025-03-27"} -->
+<!-- {"label":"§ 10","id":"NOR40269143","since":"2025-04-06","amended_by":"BGBl. II Nr. 58/2025"} -->
 
 **Inkrafttreten**
-§ 10. Diese Verordnung tritt mit dem Zeitpunkt der Veröffentlichung im Bundesgesetzblatt in Kraft.
+§ 10. (1) Diese Verordnung tritt mit dem Zeitpunkt der Veröffentlichung im Bundesgesetzblatt in Kraft.
+(2) Der Titel, § 2 Abs. 2 Z 2, § 6 Abs. 1 Z 6 und Abs. 2, § 7 Abs. 1 Z 9 und 10, § 8 sowie § 9a in der Fassung der Verordnung BGBl. II Nr. 58/2025 treten mit der mit dem der Veröffentlichung im Bundesgesetzblatt folgenden Tag in Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40269039","since":"2025-03-27"} -->
