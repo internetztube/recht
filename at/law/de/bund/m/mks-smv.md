@@ -48,11 +48,12 @@ nach Österreich ist verboten, soweit diese Produkte seit dem 1. März 2025 in d
 (3) Lenker und Lenkerinnen dieser Fahrzeuge haben dieser Anordnung Folge zu leisten und die Reinigung und Desinfektion zu dulden bzw. durchzuführen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40269149","since":"2025-04-05","amended_by":"BGBl. II Nr. 58/2025"} -->
+<!-- {"label":"§ 3","id":"NOR40269197","since":"2025-04-12","amended_by":"BGBl. II Nr. 66/2025"} -->
 
 **Inkrafttreten**
 § 3. (1) Diese Kundmachung tritt mit dem Zeitpunkt der Kundmachung im Bundesgesetzblatt in Kraft.
 (2) § 1, § 2 Z 3, 4, 7 und 8, § 2a sowie § 2b in der Fassung der Verordnung BGBl. II Nr. 58/2025 treten mit dem Zeitpunkt der Kundmachung im Bundesgesetzblatt in Kraft.
+(3) § 2, 2a, § 2b Abs. 3 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 66/2025 treten mit 14. April 2025 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40269044","since":"2025-03-27"} -->

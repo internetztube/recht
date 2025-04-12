@@ -69,25 +69,25 @@ language_status: "official"
 (2) Die Genehmigung gemäß Art. 22 Abs. 7 der delegierten Verordnung (EU) 2020/687 gilt als erteilt, wenn der Tierarzt bzw. die Tierärztin die beabsichtigte Probenahme binnen zwei Werktagen vor der Probenahme bei der Behörde meldet und diese die Probenahme nicht untersagt hat. Die Behörde hat die Probenahme zu untersagen, wenn gegen diese veterinärfachliche Bedenken bestehen. Von der Genehmigungspflicht des Art. 22 Abs. 7 der delegierten Verordnung (EU) 2020/687 wird in weiteren Sperrzonen gemäß Art. 23 Buchstabe a der delegierten Verordnung (EU) 2020/687 abgesehen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40269141","since":"2025-04-06","amended_by":"BGBl. II Nr. 58/2025"} -->
+<!-- {"label":"§ 7","id":"NOR40269336","since":"2025-04-12","amended_by":"BGBl. II Nr. 66/2025"} -->
 
-**Verbote in der Sperrzone**
-§ 7. (1) Folgende Tätigkeiten sind innerhalb von Sperrzonen verboten:
-- 1. Verbringung gehaltener Tiere gelisteter Arten aus Betrieben in der Sperrzone,
-- 2. Verbringung gehaltener Tiere gelisteter Arten in Betriebe in der Sperrzone,
+**Verbote in der Schutz- und Überwachungszone**
+§ 7. (1) Folgende Tätigkeiten sind innerhalb von Schutz- und Überwachungszonen verboten:
+- 1. Verbringung gehaltener Tiere gelisteter Arten aus Betrieben in der Schutz- und Überwachungszone,
+- 2. Verbringung gehaltener Tiere gelisteter Arten in Betriebe in der Schutz- und Überwachungszone,
 - 3. Aufstockung von Wild gelisteter Arten,
 - 4. Messen, Märkte, Tierschauen und andere Zusammenführungen von gehaltenen Tieren gelisteter Arten, einschließlich Abholung und Verteilung dieser Arten,
 - 5. Verbringung von Sperma, Eizellen und Embryonen von gehaltenen Tieren gelisteter Arten aus Betrieben in der Sperrzone,
 - 6. Gewinnung von Samen, Eizellen und Embryonen von gehaltenen Tieren gelisteter Arten,
 - 7. ambulante künstliche Besamung gehaltener Tiere gelisteter Arten,
 - 8. ambulante Deckung im Natursprung gehaltener Tiere gelisteter Arten,
-- 9. Verbringung von frischem Fleisch (außer Nebenprodukten der Schlachtung) von gehaltenen und wild lebenden Tieren gelisteter Arten aus Schlachthöfen oder Wildbearbeitungsbetrieben in der Sperrzone,
-- 10. Verbringung von Nebenprodukten der Schlachtung gehaltener und wild lebender Tiere gelisteter Arten aus Schlachthöfen oder Wildbearbeitungsbetrieben in der Sperrzone,
-- 11. Verbringung von Fleischerzeugnissen aus frischem Fleisch gelisteter Arten aus Betrieben in der Sperrzone,
-- 12. Verbringung von anderen tierischen Nebenprodukten als ganzen Körpern oder Teilen toter Tiere von gehaltenen Tieren gelisteter Arten aus Betrieben in der Sperrzone sowie
-- 13. Verbringung von Rohmilch und Kolostrum von gehaltenen Tieren gelisteter Arten aus Betrieben in der Sperrzone,
-- 14. Verbringung von Milcherzeugnissen und Erzeugnissen auf Kolostrumbasis aus Betrieben in der Sperrzone,
-- 15. Verbringung von in der Sperrzone erzeugten Einzelfuttermitteln pflanzlichen Ursprungs und dort erzeugtem Stroh und
+- 9. Verbringung von frischem Fleisch (außer Nebenprodukten der Schlachtung) von gehaltenen und wild lebenden Tieren gelisteter Arten aus Schlachthöfen oder Wildbearbeitungsbetrieben in der Schutz- und Überwachungszone,
+- 10. Verbringung von Nebenprodukten der Schlachtung gehaltener und wild lebender Tiere gelisteter Arten aus Schlachthöfen oder Wildbearbeitungsbetrieben in der Schutz- und Überwachungszone,
+- 11. Verbringung von Fleischerzeugnissen aus frischem Fleisch gelisteter Arten aus Betrieben in der Schutz- und Überwachungszone,
+- 12. Verbringung von anderen tierischen Nebenprodukten als ganzen Körpern oder Teilen toter Tiere von gehaltenen Tieren gelisteter Arten aus Betrieben in der Schutz- und Überwachungszone sowie
+- 13. Verbringung von Rohmilch und Kolostrum von gehaltenen Tieren gelisteter Arten aus Betrieben in der Schutz- und Überwachungszone,
+- 14. Verbringung von Milcherzeugnissen und Erzeugnissen auf Kolostrumbasis aus Betrieben in der Schutz- und Überwachungszone,
+- 15. Verbringung von in der Schutz- und Überwachungszone erzeugten Einzelfuttermitteln pflanzlichen Ursprungs und dort erzeugtem Stroh und
 - 16. die Jagd von wild lebenden Tieren.
 (2) Die Verbote gemäß Abs. 1 gelten unbeschadet der durch die Bezirksverwaltungsbehörde zu erteilenden Ausnahmegenehmigungen im Sinne der Art. 28, 43 und 56 der delegierten Verordnung (EU) 2020/687.
 (3) Folgende Erzeugnisse sind von den in Abs. 1 vorgesehenen Verboten unbeschadet Abs. 4 ausgenommen:
@@ -100,15 +100,14 @@ language_status: "official"
 - 2. die Bezirksverwaltungsbehörde dies aufgrund von epidemiologischen Nachweisen, dass die Seuche auf diese Erzeugnisse, ausgehend von diesen oder durch diese übertragen werden kann, anordnet.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40269142","since":"2025-04-06","amended_by":"BGBl. II Nr. 58/2025"} -->
+<!-- {"label":"§ 8","id":"NOR40269337","since":"2025-04-12","amended_by":"BGBl. II Nr. 66/2025"} -->
 
 **Verbote in der weiteren Sperrzone**
 § 8. (1) In weiteren Sperrzonen gemäß Art. 21 Abs. 1 Buchstabe c der delegierten Verordnung (EU) 2020/687 sind abweichend von § 7 nur folgende Tätigkeiten verboten:
 - 1. Messen, Märkte, Tierschauen und andere Zusammenführungen von gehaltenen Tieren gelisteter Arten, einschließlich Abholung und Verteilung dieser Arten und
 - 2. die Verbringung von gehaltenen Tieren gelisteter Arten aus Betrieben in der weiteren Sperrzone in Betriebe außerhalb der weiteren Sperrzone.
-(2) Die Bezirksverwaltungsbehörde kann Ausnahmen vom Verbot gemäß Abs. 1 Z 2 nach Durchführung einer Risikobewertung sowie einer klinischen Untersuchung der Tiere am Betrieb erteilen. In der Risikobewertung sind jedenfalls das Vorliegen etwaiger PCR-Testergebnisse und der Verbringungszweck (wie etwa die Verbringung zur direkten Schlachtung) zu berücksichtigen. (Anm. 1)
-(___________
-Anm. 1: Art. 1 Z 3 der Novelle BGBl. II Nr. 66/2025 lautet: „Dem § 8 wird folgender Abs. 3 angefügt: „(3) Von den Erfordernissen des Art. 28 und des Art. 43 der delegierten Verordnung (EU) 2020/687 wird gemäß Art. 23 Buchstabe a der delegierten Verordnung (EU) 2020/687 abgesehen.“. Diese Anweisung konnte nicht durchgeführt werden.)
+(2) Die Bezirksverwaltungsbehörde kann Ausnahmen vom Verbot gemäß Abs. 1 Z 2 nach Durchführung einer Risikobewertung sowie einer klinischen Untersuchung der Tiere am Betrieb erteilen. In der Risikobewertung sind jedenfalls das Vorliegen etwaiger PCR-Testergebnisse und der Verbringungszweck (wie etwa die Verbringung zur direkten Schlachtung) zu berücksichtigen.
+(3) Von den Erfordernissen des Art. 28 und des Art. 43 der delegierten Verordnung (EU) 2020/687 wird gemäß Art. 23 Buchstabe a der delegierten Verordnung (EU) 2020/687 abgesehen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40269037","since":"2025-03-27"} -->
@@ -134,11 +133,12 @@ Anm. 1: Art. 1 Z 3 der Novelle BGBl. II Nr. 66/2025 lautet: „Dem § 8 wird fol
 (5) Veranstalter und Veranstalterinnen von Messen, Märkten, Tierschauen oder andere Zusammenführungen von gehaltenen Tieren gelisteter Arten haben die Örtlichkeiten nach jeder Veranstaltung angemessen zu reinigen und zu desinfizieren. Zudem haben sie geeignete Mittel zur Reinigung und Desinfektion von Transportmitteln und Transportcontainern zur Verfügung zu stellen. Im Rahmen von Biosicherheitskonzepten, welche der Behörde vorzulegen sind, haben sie geeignete Maßnahmen zur Prävention der Einschleppung der Maul- und Klauenseuche durch Personen, die die Örtlichkeit betreten, insbesondere Möglichkeiten zur Desinfektion von Händen und Schuhen an den Ein- und Ausgängen, vorzusehen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40269143","since":"2025-04-06","amended_by":"BGBl. II Nr. 58/2025"} -->
+<!-- {"label":"§ 10","id":"NOR40269202","since":"2025-04-12","amended_by":"BGBl. II Nr. 66/2025"} -->
 
 **Inkrafttreten**
 § 10. (1) Diese Verordnung tritt mit dem Zeitpunkt der Veröffentlichung im Bundesgesetzblatt in Kraft.
 (2) Der Titel, § 2 Abs. 2 Z 2, § 6 Abs. 1 Z 6 und Abs. 2, § 7 Abs. 1 Z 9 und 10, § 8 sowie § 9a in der Fassung der Verordnung BGBl. II Nr. 58/2025 treten mit der mit dem der Veröffentlichung im Bundesgesetzblatt folgenden Tag in Kraft.
+(3) § 7 Abs. 1 sowie 8 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 66/2025 treten mit 14. März 2025 in Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40269039","since":"2025-03-27"} -->
