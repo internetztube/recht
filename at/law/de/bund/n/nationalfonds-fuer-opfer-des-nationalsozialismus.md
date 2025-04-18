@@ -135,15 +135,15 @@ in besonderer Form würdigen.
 (5) Das Kuratorium kann eine Geschäftsordnung für die Simon-Wiesenthal-Preis-Jury beschließen, in welcher durch nähere Regelungen sichergestellt wird, dass die Simon-Wiesenthal-Preis-Jury die ihr übertragene Aufgabe ordnungsgemäß erfüllen kann.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40257221","since":"2024-01-01","amended_by":"BGBl. I Nr. 157/2023"} -->
+<!-- {"label":"§ 3","id":"NOR40269087","since":"2025-04-18","amended_by":"BGBl. I Nr. 15/2025"} -->
 
 § 3. (1) Organe des Fonds sind das Kuratorium (§ 4), das Komitee (§ 5) und der Vorstand (§ 6).
 (2) Der Fonds wird nach außen vom Vorsitzenden des Kuratoriums vertreten.
 (3) Die Leistungen des Fonds erfolgen im Wege der Privatwirtschaftsverwaltung.
-(4) (Verfassungsbestimmung) Die Verwaltung des Fonds wird unter Leitung des Präsidenten des Nationalrates bei der Parlamentsdirektion geführt. Der Präsident des Nationalrates kann zur Verwaltung des Fonds auch Bedienstete der Parlamentsdirektion heranziehen. Der Fonds kann die Abwicklung von Leistungen, die von ihm zuerkannt werden, auch dem Bundesminister für Arbeit und Soziales übertragen.
+(4) (Verfassungsbestimmung) Die Verwaltung des Fonds wird unter Leitung des Vorsitzenden des Kuratoriums bei der Parlamentsdirektion geführt. Der Präsident des Nationalrates stellt auf Vorschlag des Vorsitzenden des Kuratoriums das hierfür notwendige Personal dem Fonds zur Verfügung. Bei ihrer Tätigkeit für den Fonds sind die Bediensteten der Parlamentsdirektion fachlich an die Weisungen des Vorsitzenden des Kuratoriums gebunden. Der Fonds kann die Abwicklung von Leistungen, die von ihm zuerkannt werden, auch dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz übertragen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40257222","since":"2024-01-01","amended_by":"BGBl. I Nr. 157/2023"} -->
+<!-- {"label":"§ 4","id":"NOR40269088","since":"2025-04-18","amended_by":"BGBl. I Nr. 15/2025"} -->
 
 § 4. (Verfassungsbestimmung) (1) Das Kuratorium ist das oberste Organ des Fonds. Ihm obliegen insbesondere:
 - 1. Die Erlassung der Geschäftsordnung des Fonds.
@@ -160,7 +160,9 @@ in besonderer Form würdigen.
 - 2. der Bundeskanzler, der Vizekanzler, der Bundesminister für auswärtige Angelegenheiten, der Bundesminister für Arbeit und Soziales, der Bundesminister für Finanzen und der Bundesminister für Unterricht und kulturelle Angelegenheiten (oder von diesen entsandte Vertreter aus dem jeweiligen Ressort),
 - 3. zwölf weitere Mitglieder, die vom Hauptausschuß des Nationalrates gewählt werden.
 (3) Die vom Hauptausschuß zu wählenden Mitglieder sind dem Kreis der Mitglieder des Nationalrates und des Bundesrates einschließlich früherer Mitglieder des Nationalrates und des Bundesrates, sonstiger anerkannter Persönlichkeiten des öffentlichen, kulturellen und wissenschaftlichen Lebens Österreichs sowie Vertretern der betroffenen Opfer zu entnehmen und werden für die Dauer einer Gesetzgebungsperiode gewählt. Sie bleiben bis zur Wahl neuer Mitglieder im Amt.
-(4) Vorsitzender des Kuratoriums ist der Präsident des Nationalrates. Das Kuratorium wählt auf Vorschlag des Vorsitzenden einen Stellvertreter des Vorsitzenden. Das Kuratorium faßt seine Beschlüsse mit Zweidrittelmehrheit bei Anwesenheit von mindestens der Hälfte der Mitglieder.
+(4) Vorsitzender des Kuratoriums ist der Präsident des Nationalrates. Er kann sich vom Zweiten beziehungsweise Dritten Präsidenten des Nationalrates für bestimmte Angelegenheiten oder gesamthaft vertreten lassen, wobei in diesem Fall die Aufgaben im Umfang der Vertretung an den Vertreter übertragen sind. Das Kuratorium fasst seine Beschlüsse mit Zweidrittelmehrheit bei Anwesenheit von mindestens der Hälfte der Mitglieder.
+(4a) Der Hauptausschuss kann auf Vorschlag der Mehrheit der gemäß § 4 Abs. 2 Z 3 dem Kuratorium angehörenden derzeitigen oder ehemaligen Mitglieder des Nationalrates oder des Bundesrates den Zweiten Präsidenten des Nationalrates zum Vorsitzenden des Kuratoriums wählen. In diesem Fall gehen alle Aufgaben auf den gewählten Vorsitzenden des Kuratoriums über, der erste und zweite Satz des Abs. 4 gelten nicht. Der Hauptausschuss wählt zusätzlich einen Vertreter für den gemäß Satz 1 gewählten Vorsitzenden des Kuratoriums aus dem Kreis der Kuratoriumsmitglieder.
+(4b) Auf neuerlichen Vorschlag der Mehrheit der gemäß § 4 Abs. 2 Z 3 dem Kuratorium angehörenden derzeitigen oder ehemaligen Mitglieder des Nationalrates oder des Bundesrates kann der Hauptausschuss den Dritten Präsidenten des Nationalrates zum Vorsitzenden des Kuratoriums wählen. In diesem Fall gehen alle Aufgaben auf den so gewählten Vorsitzenden des Kuratoriums über, der erste und zweite Satz des Abs. 4 sowie Abs. 4a gelten nicht. Der Hauptausschuss hat zusätzlich einen Vertreter für den gemäß Satz 1 gewählten Vorsitzenden des Kuratoriums aus dem Kreis der Kuratoriumsmitglieder zu wählen.
 (5) Das Kuratorium kann beschließen, zu einzelnen Entscheidungen Vertreter der betroffenen Opfer oder andere Auskunftspersonen beizuziehen.
 (6) Der Vorsitzende des Kuratoriums hat vor dem Beschluß von Richtlinien über die Gewährung von Leistungen eine Stellungnahme des Bundesministers für Finanzen einzuholen.
 (7) Der Vorsitzende des Kuratoriums erstattet dem Hauptausschuß des Nationalrates über jedes Geschäftsjahr einen Bericht.
@@ -178,11 +180,11 @@ Die Mitglieder des Komitees gemäß Z 2 sind für die Dauer von fünf Jahren zu 
 (5) Der Vorsitzende des Komitees (oder sein Stellvertreter) hat dem Kuratorium in jeder Kuratoriumssitzung über die in der Zwischenzeit vom Komitee getroffenen Entscheidungen zu berichten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40257224","since":"2024-01-01","amended_by":"BGBl. I Nr. 157/2023"} -->
+<!-- {"label":"§ 6","id":"NOR40269089","since":"2025-04-18","amended_by":"BGBl. I Nr. 15/2025"} -->
 
 § 6. (1) Der Vorstand dient der Unterstützung des Vorsitzenden des Kuratoriums bei der Verwaltung des Fonds und bereitet die Beschlüsse und Entscheidungen des Kuratoriums und des Komitees vor.
 (2) Der Vorstand besteht aus zwei Mitgliedern. Diese haben über die notwendigen Kenntnisse auf dem Gebiet des Nationalsozialismus und dessen Nachgeschichte, über die notwendigen kaufmännischen Kenntnisse und über ausreichende Leitungserfahrung zu verfügen. Die Mitglieder des Vorstandes bleiben bis zur Bestellung neuer Mitglieder im Amt; Wiederbestellungen sind unter den gleichen Voraussetzungen wie Bestellungen (Abs. 3) zulässig. § 20 BDG 1979 ist sinngemäß anzuwenden.
-(3) (Verfassungsbestimmung) Die Mitglieder des Vorstandes werden vom Präsidenten des Nationalrates nach Durchführung einer öffentlichen Ausschreibung auf Grundlage einer Empfehlung des Kuratoriums und Zustimmung des Hauptausschusses des Nationalrates für fünf Jahre bestellt, wobei den Mitgliedern des Hauptausschusses die Bewerbungsunterlagen aller Kandidaten zu übermitteln sind und der Hauptausschuss seine Zustimmung in Anwesenheit von mindestens der Hälfte seiner Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen erteilt.
+(3) (Verfassungsbestimmung) Die Mitglieder des Vorstandes werden vom Vorsitzenden des Kuratoriums nach Durchführung einer öffentlichen Ausschreibung auf Grundlage einer Empfehlung des Kuratoriums und Zustimmung des Hauptausschusses des Nationalrates für fünf Jahre bestellt, wobei den Mitgliedern des Hauptausschusses die Bewerbungsunterlagen aller Kandidaten zu übermitteln sind und der Hauptausschuss seine Zustimmung in Anwesenheit von mindestens der Hälfte seiner Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen erteilt.
 (4) Mitglieder des Vorstandes dürfen nicht Mitglieder der Bundesregierung, Staatssekretäre, Mitglieder einer Landesregierung, Mitglieder des Nationalrats, des Bundesrats oder eines sonstigen allgemeinen Vertretungskörpers und Funktionäre einer politischen Partei sein. Mitglieder des Vorstandes dürfen eine dieser Funktionen auch in den letzten vier Jahren nicht ausgeübt haben.
 (5) Die Mitglieder des Vorstandes haben ihre Aufgaben mit der Sorgfalt ordentlicher Unternehmer sparsam, wirtschaftlich und zweckmäßig zu erfüllen.
 (6) Die Mitglieder des Vorstandes können nur gemeinsam tätig werden und haben bei der Erfüllung der Aufgaben des Vorstandes einvernehmlich vorzugehen. Bei Stimmengleichheit entscheidet der Vorsitzende des Kuratoriums. Der Vorstand hat die interne Aufgabenverteilung festzulegen.
@@ -206,7 +208,7 @@ Die Mitglieder des Komitees gemäß Z 2 sind für die Dauer von fünf Jahren zu 
 (2) Der Fonds ist berechtigt, personenbezogene Daten einschließlich besonderer Kategorien personenbezogener Daten zum Zweck der Erfüllung der ihm gesetzlich übertragenen Aufgaben zu verarbeiten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40257226","since":"2023-12-23","amended_by":"BGBl. I Nr. 157/2023"} -->
+<!-- {"label":"§ 8","id":"NOR40269090","since":"2025-04-18","amended_by":"BGBl. I Nr. 15/2025"} -->
 
 § 8. (1) Dieses Bundesgesetz tritt am 27. April 1995 in Kraft.
 (2) (Verfassungsbestimmung) § 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2001 tritt in Kraft, sobald die Regierung der Vereinigten Staaten von Amerika und die Österreichische Bundesregierung vereinbart haben, dass die in § 2b dieses Bundesgesetzes geregelten finanziellen Leistungen als „entsprechende rechtliche Möglichkeit“ im Sinne des Abkommens zwischen der Österreichischen Bundesregierung und der Regierung der Vereinigten Staaten von Amerika über den Österreichischen Fonds „Versöhnung, Frieden und Zusammenarbeit (Versöhnungsfonds)“ für auf Grund von oder im Zusammenhang mit Vorgängen zwischen dem 13. März 1938 und dem 9. Mai 1945 im Gebiet der heutigen Republik Österreich erlittene Vermögensverluste der Leistungsberechtigten in den in Abs. 2 genannten Kategorien anzusehen sind. Die Bundesregierung gibt den Tag des Inkrafttretens dieses Bundesgesetzes im Bundesgesetzblatt I bekannt.
@@ -216,3 +218,4 @@ Die Mitglieder des Komitees gemäß Z 2 sind für die Dauer von fünf Jahren zu 
 (6) § 2a Abs. 1, § 2e, § 2f und § 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2020 treten am 1. September 2020 in Kraft.
 (7) § 2 Abs. 4 bis 8, § 2a Abs. 1 Z 7 und 9 bis 12, § 2a Abs. 5 bis 7, § 2e Abs. 7 und 8, § 3 Abs. 1, § 6 Abs. 1 und 2 sowie 4 bis 9 und § 7a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2023 treten mit 1. Jänner 2024 in Kraft. § 2a Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2023 tritt mit 1. Dezember 2027 in Kraft. Ab dem 1. Jänner 2024 vermindert oder erhöht sich der Betrag gemäß § 2 Abs. 4 Z 1 in jenem Maß, in dem sich der von der Bundesanstalt „Statistik Österreich“ verlautbarte Verbraucherpreisindex 2010 oder der an seine Stelle tretende Index des Vorjahres verändert.
 (8) (Verfassungsbestimmung) § 4 Abs. 1 Z 2 und 9, § 5 und § 6 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2023 treten mit 1. Jänner 2024 in Kraft. Jene Person, die mit Ablauf des 31. Dezember 2023 zum Generalsekretär bzw. zur Generalsekretärin bestellt ist, gilt mit 1. Jänner 2024 gemäß § 6 Abs. 2 für fünf Jahre als Mitglied des Vorstandes bestellt. Sie hat bis zur Bestellung des zweiten Mitglieds des Vorstandes die Aufgaben des Vorstandes allein wahrzunehmen.
+(9) (Verfassungsbestimmung) § 3 Abs. 4 und § 4 Abs. 4 bis 4b sowie § 6 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2025 treten mit Ablauf des Tages der Kundmachung in Kraft.
