@@ -206,10 +206,11 @@ die Ausübung von physischer, psychischer oder sexualisierter Gewalt gegen eine 
 § 17. Diese Verordnung ist auf Schulcluster mit der Maßgabe anzuwenden, dass der Begriff Schule auf alle Schulen eines Schulclusters anzuwenden ist, außer im Fall des § 2, in welchem sich der Begriff Schule jeweils auf eine bestimmte Schule des Schulclusters bezieht.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40262082","since":"2024-09-01"} -->
+<!-- {"label":"§ 18","id":"NOR40269270","since":"2025-04-29","amended_by":"BGBl. II Nr. 80/2025"} -->
 
 **In- und Außerkrafttreten**
-§ 18. Diese Verordnung tritt mit 1. September 2024 in Kraft, gleichzeitig tritt die Verordnung des Bundesministers für Unterricht und Kunst vom 24. Juni 1974 betreffend die Schulordnung, BGBl. Nr. 373/1974, in der Fassung BGBl. II Nr. 256/2020, außer Kraft.
+§ 18. (1) Diese Verordnung tritt mit 1. September 2024 in Kraft, gleichzeitig tritt die Verordnung des Bundesministers für Unterricht und Kunst vom 24. Juni 1974 betreffend die Schulordnung, BGBl. Nr. 373/1974, in der Fassung BGBl. II Nr. 256/2020, außer Kraft.
+(2) § 7 Abs. 6 bis 8 in der Fassung der Verordnung BGBl. II Nr. 80/2025 tritt mit 1. Mai 2025 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40262083","since":"2024-09-01"} -->
