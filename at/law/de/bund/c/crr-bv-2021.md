@@ -64,6 +64,18 @@ Einer Kündigung von Geschäftsanteilen sind für die Zwecke der Vorabgenehmigun
 übersteigt.
 (2) Bei Instituten, die die in Art. 178 Abs. 1 Buchstaben a und b der Verordnung (EU) Nr. 575/2013 festgelegte Ausfalldefinition auf einzelne Kreditfazilitäten anwenden, ist Abs. 1 mit der Maßgabe anzuwenden, dass als „Gesamtbetrag aller in der Bilanz ausgewiesenen Risikopositionen des Instituts, dessen Mutterunternehmens oder dessen Tochterunternehmen gegenüber diesem Schuldner, mit Ausnahme von Beteiligungsrisikopositionen“ gemäß Abs. 1 Z 1 sowie als „Summe aller überfälligen Verbindlichkeiten“ gemäß Abs. 1 Z 1 und 2 die Höhe der Verbindlichkeiten des Schuldners aus einer einzigen vom Institut, dessen Mutterunternehmen oder dessen Tochterunternehmen gewährten Kreditfazilität heranzuziehen ist.
 
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40269280","since":"2025-05-01","amended_by":"BGBl. II Nr. 81/2025"} -->
+
+**Gedeckte Schuldverschreibungen – Immobilienbewertung**
+§ 4a. Für die Zwecke des Art. 129 Abs. 3 zweiter Unterabs. der Verordnung (EU) Nr. 575/2013 können die in Art. 229 Abs. 1 Buchstabe e der Verordnung (EU) Nr. 575/2013 festgelegten Schwellen unangewendet bleiben.
+
+## § 4b
+<!-- {"label":"§ 4b","id":"NOR40269281","since":"2025-05-01","amended_by":"BGBl. II Nr. 81/2025"} -->
+
+**Übergangsbestimmung ECAI-Bonitätsbeurteilungen**
+§ 4b. Abweichend von Art. 138 Buchstabe g der Verordnung (EU) Nr. 575/2013 dürfen Institute, die gemäß Art. 6 Abs. 4 erster Unterabs. und Abs. 6 der Verordnung (EU) Nr. 1024/2013 nicht der direkten Aufsicht durch die Europäische Zentralbank unterliegen, bis zum 30. Juni 2026 weiterhin in Bezug auf ein Institut eine ECAI-Bonitätsbeurteilung verwenden, in der eine implizite staatliche Unterstützung angenommen wird, sofern keine alternative ECAI-Bonitätsbeurteilung vorliegt, die keine implizite staatliche Unterstützung annimmt.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40239974","since":"2022-01-01"} -->
 
@@ -108,24 +120,24 @@ Einer Kündigung von Geschäftsanteilen sind für die Zwecke der Vorabgenehmigun
 § 9. Sind Institute untereinander durch eine Beziehung im Sinne des Art. 22 Abs. 7 der Richtlinie 2013/34/EU verbunden, ist eine Konsolidierung gemäß den Bestimmungen des Art. 2 der Delegierten Verordnung (EU) 2022/676 vorzunehmen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40266312","since":"2025-01-01","amended_by":"BGBl. II Nr. 315/2024"} -->
+<!-- {"label":"§ 10","id":"NOR40269278","since":"2025-05-01","amended_by":"BGBl. II Nr. 81/2025"} -->
 
 **6. Abschnitt**
 **Schlussbestimmungen**
 **Verweise**
 § 10. (1) Für Verweise auf Bundesgesetze in dieser Verordnung gilt Folgendes:
-- 1. soweit auf Bestimmungen des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 anzuwenden;
+- 1. soweit auf Bestimmungen des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2025 anzuwenden;
 - 2. soweit auf Bestimmungen des Sanierungs- und Abwicklungsgesetzes – BaSAG, BGBl. I Nr. 98/2014, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 anzuwenden;
 - 3. soweit auf Bestimmungen des Aktiengesetzes – AktG, BGBl. Nr. 98/1965, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 178/2023 anzuwenden;
 - 4. soweit auf Bestimmungen des Genossenschaftsgesetzes – GenG, RGBl. Nr. 70/1873, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2024 anzuwenden.
 (2) Für Verweise auf europäische Rechtsakte in dieser Verordnung gilt Folgendes:
-- 1. soweit auf Bestimmungen der Verordnung (EU) Nr. 575/2013 verwiesen wird, bezieht sich dies auf die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Verordnung (EU) 2024/1623, ABl. Nr. L 2024/1623 vom 19.06.2024;
+- 1. soweit auf Bestimmungen der Verordnung (EU) Nr. 575/2013 verwiesen wird, bezieht sich dies auf die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Verordnung (EU) 2024/2987, ABl. Nr. L 2024/2987 vom 04.12.2024;
 - 2. soweit auf Bestimmungen der Verordnung (EU) Nr. 1024/2013 verwiesen wird, bezieht sich dies auf die Verordnung (EU) Nr. 1024/2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank, ABl. Nr. L 287 vom 29.10.2013 S. 63, in der Fassung der Berichtigung ABl. Nr. L 218 vom 19.08.2015 S. 82;
-- 3. soweit auf Bestimmungen der Richtlinie 2013/36/EU verwiesen wird, bezieht sich dies auf die Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.06.2013 S. 338, in der Fassung der Richtlinie (EU) 2024/1619, ABl. Nr. L 2024/1619 vom 19.06.2024;
+- 3. soweit auf Bestimmungen der Richtlinie 2013/36/EU verwiesen wird, bezieht sich dies auf die Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.06.2013 S. 338, in der Fassung der Richtlinie (EU) 2024/2994, ABl. Nr. L 2024/2994 vom 04.12.2024;
 - 4. soweit auf Bestimmungen der Delegierten Verordnung (EU) Nr. 241/2014 verwiesen wird, bezieht sich dies auf die Delegierte Verordnung (EU) Nr. 241/2014 zur Ergänzung der Verordnung (EU) Nr. 575/2013 im Hinblick auf technische Regulierungsstandards für die für Institute geltenden Anforderungen an Eigenmittel und berücksichtigungsfähige Verbindlichkeiten, ABl. Nr. L 74 vom 14.03.2014 S. 8, in der Fassung der Delegierten Verordnung (EU) 2023/827, ABl. Nr. L 104 vom 19.04.2023 S. 1;
 - 5. soweit auf Bestimmungen der Durchführungsverordnung (EU) 2021/451 verwiesen wird, bezieht sich dies auf die Durchführungsverordnung (EU) 2021/451 zur Festlegung technischer Durchführungsstandards für die Anwendung der Verordnung (EU) Nr. 575/2013 auf die aufsichtlichen Meldungen der Institute und zur Aufhebung der Durchführungsverordnung (EU) Nr. 680/2014, ABl. Nr. L 97 vom 19.03.2021 S. 1, in der Fassung der Durchführungsverordnung (EU) 2024/855, ABl. Nr. L 2024/855 vom 24.04.2024;
-- 6. soweit auf Bestimmungen der Richtlinie 2002/87/EG verwiesen wird, bezieht sich dies auf die Richtlinie 2002/87/EG über die zusätzliche Beaufsichtigung der Kreditinstitute, Versicherungsunternehmen und Wertpapierfirmen eines Finanzkonglomerats und zur Änderung der Richtlinien 73/239/EWG, 79/267/EWG, 92/49/EWG, 92/96/EWG, 93/6/EWG und 93/22/EWG und der Richtlinien 98/78/EG und 2000/12/EG, ABl. Nr. L 35 vom 11.02.2003 S. 1, in der Fassung der Richtlinie (EU) 2023/2864, ABl. Nr. L 2023/2864 vom 20.12.2023;
-- 7. soweit auf Bestimmungen der Richtlinie 2013/34/EU verwiesen wird, bezieht sich dies auf die Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182 vom 29.06.2013 S. 19, in der Fassung der Richtlinie (EU) 2024/1306, ABl. Nr. L 2024/1306 vom 08.05.2024;
+- 6. soweit auf Bestimmungen der Richtlinie 2002/87/EG verwiesen wird, bezieht sich dies auf die Richtlinie 2002/87/EG über die zusätzliche Beaufsichtigung der Kreditinstitute, Versicherungsunternehmen und Wertpapierfirmen eines Finanzkonglomerats und zur Änderung der Richtlinien 73/239/EWG, 79/267/EWG, 92/49/EWG, 92/96/EWG, 93/6/EWG und 93/22/EWG und der Richtlinien 98/78/EG und 2000/12/EG, ABl. Nr. L 35 vom 11.02.2003 S. 1, in der Fassung der Richtlinie (EU) 2025/2, ABl. Nr. L 2025/2 vom 08.01.2025;
+- 7. soweit auf Bestimmungen der Richtlinie 2013/34/EU verwiesen wird, bezieht sich dies auf die Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182 vom 29.06.2013 S. 19, in der Fassung der Richtlinie (EU) 2025/2, ABl. Nr. L 2025/2 vom 08.01.2025;
 - 8. soweit auf Bestimmungen der Delegierten Verordnung (EU) 2022/676 verwiesen wird, bezieht sich dies auf die Delegierte Verordnung (EU) 2022/676 zur Ergänzung der Verordnung (EU) Nr. 575/2013 zur Festlegung der Bedingungen für eine Konsolidierung in den in Artikel 18 Absätze 3 bis 6 sowie 8 beschriebenen Fällen, ABl. Nr. L 123 vom 26.04.2022 S. 1.
 
 ## § 11
@@ -143,11 +155,12 @@ Einer Kündigung von Geschäftsanteilen sind für die Zwecke der Vorabgenehmigun
 § 12. Der in Art. 469 Abs. 1 Buchstabe c der Verordnung (EU) Nr. 575/2013 genannte Prozentsatz wird hinsichtlich der Posten gemäß Art. 36 Abs. 1 Buchstabe c der Verordnung (EU) Nr. 575/2013, die vor dem 1. Jänner 2014 bestanden, ab dem Kalenderjahr 2022 mit 100 vH festgesetzt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40266313","since":"2024-11-21","amended_by":"BGBl. II Nr. 315/2024"} -->
+<!-- {"label":"§ 13","id":"NOR40269279","since":"2025-05-01","amended_by":"BGBl. II Nr. 81/2025"} -->
 
 **In- und Außerkrafttretensbestimmungen**
 § 13. (1) Diese Verordnung tritt mit 1. Jänner 2022 in Kraft.
 (2) Die CRR-Begleitverordnung, BGBl. II Nr. 425/2013, zuletzt geändert durch die Verordnung BGBl. II Nr. 584/2020, tritt mit Ablauf des 31. Dezember 2021 außer Kraft.
 (3) § 2 Abs. 1, 2 und 4 Z 1 samt Überschrift, die §§ 6 bis 9 jeweils samt Überschrift sowie § 10 Abs. 1 Z 1 und 2 und Abs. 2 Z 5, 7 und 8 in der Fassung der Verordnung BGBl. II Nr. 482/2022 treten mit 1. Jänner 2023 in Kraft. Auf Rückzahlungen von Geschäftsguthaben im Kalenderjahr 2021 ist § 2 in der Fassung der Verordnung BGBl. II Nr. 542/2021 weiterhin anzuwenden.
 (4) Der Einleitungssatz des § 2 Abs. 1, § 2 Abs. 1 Z 3 bis 5, Abs. 2 und 4 Z 1 samt Überschrift sowie § 10 Abs. 2 Z 4 in der Fassung der Verordnung BGBl. II Nr. 336/2023 treten mit 1. Jänner 2024 in Kraft.
-(4) (Anm.: gemeint (5)) Die Überschrift des § 2, § 2 Abs. 1 Einleitungssatz, § 2 Abs. 1 Z 3 bis 5, Abs. 2 und 4 Z 1, die Überschrift des § 6, § 6 Abs. 1, die Überschrift des § 7 sowie § 10 in der Fassung der Verordnung BGBl. II Nr. 315/2024 treten mit 1. Jänner 2025 in Kraft.
+(5) Die Überschrift des § 2, § 2 Abs. 1 Einleitungssatz, § 2 Abs. 1 Z 3 bis 5, Abs. 2 und 4 Z 1, die Überschrift des § 6, § 6 Abs. 1, die Überschrift des § 7 sowie § 10 in der Fassung der Verordnung BGBl. II Nr. 315/2024 treten mit 1. Jänner 2025 in Kraft.
+(6) §§ 4a und 4b samt Überschriften, § 10 Abs. 1 Z 1 und Abs. 2 Z 1, 3, 6 und 7 sowie § 13 Abs. 5 in der Fassung der Verordnung BGBl. II 81/2025 treten mit Ablauf des Tages der Kundmachung in Kraft.
