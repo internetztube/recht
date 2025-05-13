@@ -13,7 +13,7 @@ language_status: "official"
 # Europaschutzgebiet Parndorfer Heide
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40008442","since":"2008-05-01"} -->
+<!-- {"label":"§ 1","id":"LBG40027964","since":"2025-05-13","amended_by":"LGBl. Nr. 27/2025"} -->
 
 **§ 1**
 **Schutzgebietsgrenzen**
@@ -29,34 +29,34 @@ language_status: "official"
 Zweck der Verordnung ist die Bewahrung, Entwicklung oder Wiederherstellung eines günstigen Erhaltungszustands des im Gebiet vorkommenden Lebensraumtyps und der Tierart gemäß § 3.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40008444","since":"2008-05-01"} -->
+<!-- {"label":"§ 3","id":"LBG40027965","since":"2025-05-13","amended_by":"LGBl. Nr. 27/2025"} -->
 
 **§ 3**
 **Schutzgegenstand**
 Den Schutzgegenstand bilden der Lebensraumtyp 6240 Subpannonische Steppen-Trockenrasen und das Europäische Ziesel (Spermophilus citellus).
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40008445","since":"2008-05-01"} -->
+<!-- {"label":"§ 4","id":"LBG40027966","since":"2025-05-13","amended_by":"LGBl. Nr. 27/2025"} -->
 
 **§ 4**
 **Nutzung**
 Die bisher übliche und nachhaltige land- und forstwirtschaftliche Nutzung und die rechtmäßige Ausübung der Jagd sind weiterhin zulässig.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40008446","since":"2008-05-01"} -->
+<!-- {"label":"§ 5","id":"LBG40027967","since":"2025-05-13","amended_by":"LGBl. Nr. 27/2025"} -->
 
 **§ 5**
 **Umsetzungshinweise**
 Durch diese Verordnung wird die Richtlinie 92/43/EWG zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen, ABl. Nr. L 206 vom 22. 07. 1992 S. 7, zuletzt geändert durch die Richtlinie 2006/105/EG zur Anpassung der Richtlinien 73/239/EWG, 74/557/EWG und 2002/83/EG im Bereich der Umwelt anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20. 12. 2006 S. 368, umgesetzt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40008447","since":"2008-05-01"} -->
+<!-- {"label":"§ 6","id":"LBG40027968","since":"2025-05-13","amended_by":"LGBl. Nr. 27/2025"} -->
 
 **§ 6**
 **Inkrafttreten**
 Diese Verordnung tritt mit dem der Verlautbarung folgenden Monatsersten in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40008448","since":"2008-05-01"} -->
+<!-- {"label":"Anl. 1","id":"LBG40027969","since":"2025-05-13","amended_by":"LGBl. Nr. 27/2025"} -->
 
 **Anlage**
