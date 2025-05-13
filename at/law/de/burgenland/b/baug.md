@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Baugesetz 1997
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40026709","since":"2024-07-04","amended_by":"LGBl. Nr. 42/2024"} -->
+<!-- {"label":"§ 1","id":"LBG40027879","since":"2025-05-13","amended_by":"LGBl. Nr. 19/2025"} -->
 
 **I. Abschnitt**
 **Allgemeines**
@@ -27,7 +27,7 @@ language_status: "official"
 - 4. Bauwerke oder Bauten im Zusammenhang mit Ver- und Entsorgungsleitungen und -anlagen (Freileitungen, Umspannwerke, Trafostationen, Kabelstationen, Kabelleitungen, Gasleitungen, Gasreduzierstationen, Fernwärmeleitungen, Funkleitungseinrichtungen, Pumpstationen, ELadestationen und dgl.) und Abwasserreinigungsanlagen, soweit für diese Bauwerke eine Bewilligungs- oder Anzeigepflicht nach anderen Gesetzen des Bundes oder des Landes besteht,
 - 5. militärische Bauwerke, ausgenommen Gebäude,
 - 6. Bauwerke, ausgenommen Gebäude, für die Bewilligungen nach den wasserrechtlichen, forstrechtlichen oder schifffahrtsrechtlichen Vorschriften erforderlich sind,
-- 7. Sonnenkollektoren und Photovoltaikanlagen bis 20 kW Engpassleistung, die bei Gebäuden der Gebäudeklasse 1, 2 und 3 parallel zu Dach- oder Wandflächen auf diesen aufliegen oder in diese eingefügt sind oder bis zu einem maximalen Winkel von 15 Grad aufgeständert werden und ein lotrechter Abstand zwischen Dacheindeckung und höchstem Punkt der Sonnenkollektoren oder der Photovoltaikanlage nicht mehr als 30 cm beträgt, sowie Energiespeicheranlagen mit einer Kapazität von bis zu 20 kWh,
+- 7. Sonnenkollektoren bis 20 kW und Photovoltaikanlagen bis 20 kWpeak, die bei Gebäuden der Gebäudeklasse 1, 2 und 3 parallel zu Dach- oder Wandflächen auf diesen aufliegen oder in diese eingefügt sind oder bis zu einem maximalen Winkel von 15 Grad aufgeständert werden und ein lotrechter Abstand zwischen Dacheindeckung und höchstem Punkt der Sonnenkollektoren oder der Photovoltaikanlage nicht mehr als 30 cm beträgt, sowie Energiespeicheranlagen mit einer Kapazität von bis zu 20 kWh,
 - 8. Anlagen zur Erzeugung von elektrischer Energie, Umwandlung von Strom in Wasserstoff oder synthetisches Gas und Energiespeicheranlagen, sofern diese Anlagen einer Genehmigungspflicht nach dem Burgenländischen Elektrizitätswesengesetz 2006, LGBl. Nr. 59/2006, in der jeweils geltenden Fassung unterliegen, sowie Gas-, Erdöl-, Fernwärmeleitungen und elektrische Leitungsanlagen,
 - 9. Baustelleneinrichtungen samt Bautafeln für die Dauer der Bauphase,
 - 10. Gruften und Grabstellen, die dem Burgenländischen Leichen- und Bestattungswesengesetz 2019, LGBl. Nr. 76/2018, in der jeweils geltenden Fassung, unterliegen,
@@ -45,14 +45,14 @@ language_status: "official"
 - 22. Werbe- und Ankündigungseinrichtungen von Wählergruppen, die sich an der Wahlwerbung für die Wahl zu einem allgemeinen Vertretungskörper oder zu den satzungsgebenden Organen einer gesetzlichen beruflichen Vertretung, für die Wahl zum Europäischen Parlament, des Bundespräsidenten oder für Volksabstimmungen, Volksbegehren und Volksbefragungen auf Grund landes- oder bundesgesetzlicher Vorschriften beteiligen, innerhalb von sechs Wochen vor dem Wahltag oder dem Tag der Volksabstimmung, der Volksbefragung oder des Volksbegehrens bis spätestens zwei Wochen danach.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40026222","since":"2024-03-01","amended_by":"LGBl. Nr. 11/2024"} -->
+<!-- {"label":"§ 2","id":"LBG40027880","since":"2025-05-13","amended_by":"LGBl. Nr. 19/2025"} -->
 
 **§ 2**
 **Begriffsbestimmungen**
 (1) Bauwerke oder Bauten sind Anlagen, die mit dem Boden in Verbindung stehen und zu deren fachgerechter Herstellung bautechnische Kenntnisse erforderlich sind.
 (2) Gebäude sind überdeckte, allseits oder überwiegend umschlossene Bauwerke, die von Personen betreten werden können. Folientunnel gelten nicht als Gebäude.
 (3) (Anm: entfallen mit LGBl. Nr. 53/2008)
-(4) Bauvorhaben sind die Errichtung, die Änderung oder der Abbruch von Bauwerken und damit im Zusammenhang stehende Maßnahmen die baupolizeiliche Interessen berühren sowie Niveauänderungen im Bauland, wenn diese die Höhe von 1m und eine Fläche von 100 m² überschreiten.
+(4) Bauvorhaben sind die Errichtung, die Änderung oder der Abbruch von Bauwerken und damit im Zusammenhang stehende Maßnahmen, die baupolizeiliche Interessen berühren, sowie Niveauänderungen im Bauland, wenn diese die Höhe von 1m und eine Fläche von 100 m² überschreiten.
 (5) Ein Baugrundstück besteht aus einem Grundstück oder mehreren Grundstücken, die für Bauvorhaben vorgesehen und geeignet sind.
 (6) Bauwerber im Sinne dieses Gesetzes ist derjenige, in dessen Auftrag und auf dessen Kosten Bauvorhaben ausgeführt werden. Ist der Bauwerber nicht der Grundeigentümer des Baugrundstückes dann ist für Anträge nach §§ 16 und 17 die Zustimmung des Grundeigentümers erforderlich.
 (7) Der Stand der Technik im Sinne dieses Gesetzes ist der auf den einschlägigen wissenschaftlichen Erkenntnissen beruhender Entwicklungsstand fortschrittlicher bautechnischer Verfahren, Einrichtungen und Bauweisen, deren Funktionstüchtigkeit erprobt oder sonst erwiesen ist.
@@ -65,6 +65,10 @@ language_status: "official"
 - 3. Zurückgesetzte Geschoße sind nicht auf die Gebäudehöhe anzurechnen, wenn sich alle Bauteile innerhalb eines Neigungswinkels von 45°, gemessen von der Schnittlinie der Dachhaut die auf der Außenwand aufliegt bzw. von dem von außen sichtbaren höchsten Punkt der Außenwand, der gemäß Z 1 als Bezugspunkt angenommen wurde, befinden.
 (12) Als verbaute Fläche gilt die senkrechte Projektion des Bauwerkes einschließlich aller raumbildenden oder raumergänzenden Vorbauten, wobei als raumbildend oder raumergänzend jene Bauteile gelten, die wenigstens zwei Wände oder eine Überdachung aufweisen. Davon ausgenommen sind untergeordnete Bauteile (zB Balkone, Dachvorsprünge, Schutzdächer und dgl.).
 (13) Unter der Änderung des Verwendungszweckes versteht man eine Änderung der Nutzung in Bezug auf die bisher genehmigte Verwendungsart.
+(14) Energie aus erneuerbaren Quellen oder erneuerbare Energie ist Energie aus erneuerbaren, nichtfossilen Energiequellen, das heißt Wind, Sonne (Solarthermie und Photovoltaik) und geothermische Energie, Salzgradient-Energie, Umgebungsenergie, Gezeiten-, Wellen- und sonstige Meeresenergie, Wasserkraft, Energie aus Biomasse, Deponiegas, Klärgas und Biogas.
+(15) Solarenergieanlagen sind Anlagen zur Umwandlung von Sonnenenergie in thermische oder elektrische Energie, insbesondere Solarthermie- (Sonnenkollektoren) und Photovoltaikanlagen.
+(16) Photovoltaikanlagen sind Anlagen zur Umwandlung von Sonnenenergie in elektrische Energie mit allen dazugehörenden baulichen und elektrotechnischen Anlagenteilen, gegebenenfalls bis zum Netzanschlusspunkt.
+(17) Salzgradient-Energie ist Energie, die durch den Unterschied im Salzgehalt zwischen zwei Flüssigkeiten, beispielsweise Süßwasser und Salzwasser, erzeugt wird.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40020727","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
@@ -380,6 +384,32 @@ hat die Baubehörde die Baubewilligung - erforderlichenfalls unter Auflagen, Bed
 - 3. Zusätzlich zu den Parteien im Sinne des § 21 Abs. 1 kommt den potentiell betroffenen Personen, Umweltorganisationen, die die Voraussetzungen gemäß § 19 Abs. 6 und 7 Umweltverträglichkeitsprüfungsgesetz 2000 - UVP-G 2000, BGBl. Nr. 697/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2023, erfüllen sowie Umweltorganisationen aus einem anderen Staat, wenn sich die Auswirkungen auf jenen Teil der Umwelt dieses Staates erstrecken, für deren Schutz die Umweltorganisation eintritt und sich die Umweltorganisation im anderen Staat am Verfahren gemäß § 18a beteiligen könnte, wenn dieses Vorhaben im anderen Staat ausgeführt würde, Parteistellung im durchzuführenden Baubewilligungsverfahren zu.
 - 4. Sofern den Parteien gemäß Z 3 nicht bereits auf Grund des § 21 Abs. 1 Parteistellung zukommt, können sie im Bauverfahren die Einhaltung des im Flächenwidmungsplan festgelegten Auswirkungsbereichs gemäß Abs. 1 und die Voraussetzungen des Abs. 2 und 3 als subjektiv-öffentliches Recht im Verfahren geltend machen. Nach Abschluss des Verfahrens hat die Behörde den Bescheid einschließlich aller nachfolgenden Aktualisierungen und die Ergebnisse der vor der Bescheiderlassung durchgeführten Konsultationen sowie eine Erklärung, wie diese im Rahmen der Bescheiderlassung berücksichtigt wurden, im Internet kundzumachen. Werden im Rechtsmittelverfahren Einwendungen oder Gründe erstmals vorgebracht, sind diese nicht zulässig, wenn ihr erstmaliges Vorbringen im Rechtsmittelverfahren missbräuchlich oder unredlich ist.
 
+## § 18b
+<!-- {"label":"§ 18b","id":"LBG40027885","since":"2025-05-13","amended_by":"LGBl. Nr. 19/2025"} -->
+
+**§ 18b**
+**Besondere Verfahrensbestimmungen für Anlagen zur Erzeugung von erneuerbarer Energie**
+(1) Das Genehmigungsverfahren für Anlagen zur Erzeugung von erneuerbarer Energie erstreckt sich auf alle behördlichen Stufen von der Bestätigung der Vollständigkeit nach Abs. 2 bis zur Mitteilung der endgültigen Entscheidung über das Ergebnis des Genehmigungsverfahrens durch die Behörde und umfasst:
+- 1. die Vollständigkeitsbestätigung nach Abs. 2,
+- 2. das Bewilligungsverfahren nach § 17.
+(2) Die Behörde hat innerhalb von 45 Tagen nach Einlangen eines Ansuchens nach Abs. 1 Z 2 dem Antragsteller entweder mitzuteilen, dass das Ansuchen im Hinblick auf § 17 vollständig ist, oder ihm nach § 13 Abs. 3 AVG den Auftrag zu erteilen, das Ansuchen oder die Mitteilung zu verbessern. Im Fall eines Auftrages nach § 13 Abs. 3 AVG hat die Behörde dem Antragsteller längstens innerhalb von vier Wochen nach Erfüllung dieses Verbesserungsauftrages mitzuteilen, dass das Ansuchen im Hinblick auf § 17 vollständig ist. Mit Zustellung der Mitteilung über die Vollständigkeit des Ansuchens beginnen die in den Abs. 3, 4 und 5 genannten Entscheidungsfristen zu laufen. Lässt die Behörde die im ersten bzw. im zweiten Satz genannte Frist ohne entsprechende Mitteilung oder Aufforderung verstreichen, so beginnen die Entscheidungsfristen mit Ablauf dieser Frist zu laufen. Ergibt sich im Zuge des Genehmigungsverfahrens, dass bestimmte Angaben oder Unterlagen fehlen, so hat die Behörde dem Antragsteller unverzüglich die Verbesserung der Unterlagen aufzutragen.
+(3) Die Behörde hat unbeschadet der Abs. 4 und 5 über das Ansuchen um die Erteilung der Bewilligung für die Errichtung, Anbringung oder Änderung von Anlagen zur Erzeugung von erneuerbarer Energie sowie Anlagen, die für die Integration von erneuerbarer Energie an Wärme- und Kältenetze erforderlich sind, innerhalb von sechs Monaten ab Einlangen des Ansuchens (§ 73 Abs. 1 AVG) zu entscheiden. In durch außergewöhnliche Umstände hinreichend begründeten Fällen kann diese Frist um bis zu sechs Monate verlängert werden. In diesen Fällen hat die Behörde den Antragsteller über die außergewöhnlichen Umstände, die diese Verlängerung rechtfertigen, zu informieren.
+(4) Die Behörde hat über Vorhaben für Sonnenkollektoren mit einer Leistung bis 100 kW und Photovoltaikanlagen mit einer Engpassleistung von bis 100 kWpeak nach § 18c sowie über Wärmepumpen mit einer Leistung von weniger als 50 MW spätestens innerhalb von einem Monat nach dem Einlangen des vollständigen Bauansuchens zu entscheiden. Ergeht innerhalb dieser Frist keine Entscheidung der Behörde, so gilt die Genehmigung als erteilt.
+(5) Die Behörde hat über Vorhaben zur Umwandlung von Sonnenenergie in thermische Energie nach § 18c mit einer Leistung von jeweils mehr als 100 kW sowie über Erdwärmepumpen mit einer Leistung von weniger als 50 MW spätestens innerhalb von drei Monaten nach dem Einlangen des vollständigen Bauansuchens zu entscheiden.
+(6) In die Fristen nach den Abs. 3, 4 und 5 sind die Dauer der erforderlichen behördlichen Etappen für umfassende Modernisierungen des Netzes, die notwendig sind, um die Netzstabilität, -zuverlässigkeit und -sicherheit sicherzustellen sowie die Dauer von Verfahren nach § 13a Abs. 4 des Burgenländischen Elektrizitätswesengesetzes 2006 - Bgld. ElWG 2006 und von Verfahren vor dem Landesverwaltungsgericht, dem Verwaltungsgerichtshof oder dem Verfassungsgerichtshof nicht einzurechnen.
+(7) § 13a Bgld. ElWG 2006 ist sinngemäß anzuwenden.
+
+## § 18c
+<!-- {"label":"§ 18c","id":"LBG40027886","since":"2025-05-13","amended_by":"LGBl. Nr. 19/2025"} -->
+
+**§ 18c**
+**Sonderregelungen für Solarenergieanlagen**
+(1) Einer Baubewilligung bedürfen, soweit diese nicht nach § 1 Abs. 2 Z 7 vom Geltungsbereich dieses Gesetzes ausgenommen sind,
+- 1. die Anbringung oder Änderung von Solarenergieanlagen an baulichen Anlagen,
+- 2. die Errichtung oder Änderung von freistehenden Solarenergieanlagen.
+(2) Dem Antrag auf Erteilung einer Bewilligung zur Errichtung einer Solarenergieanlage ist ein Nachweis anzuschließen, dass die Kapazität der Anlage die bestehende Kapazität des Anschlusses an das Verteilernetz nicht übersteigt.
+(3) Die Fertigstellungsanzeige von Photovoltaikanlagen und Solarenergieanlagen gemäß § 27 ist der Behörde unverzüglich mitzuteilen. Die Anzeige hat das betreffende Baugrundstück zu bezeichnen sowie Angaben zur Lage und Leistung der Anlage zu enthalten. Die Fertigstellungsanzeige ist vom Bauwerber an den örtlich zuständigen Feuerwehrkommandanten weiterzuleiten.
+
 ## § 19
 <!-- {"label":"§ 19","id":"LBG40008534","since":"2008-07-01","amended_by":"LGBl. Nr. 53/2008"} -->
 
@@ -564,7 +594,7 @@ Eine Nichtigerklärung ist nur zulässig:
 (6) Die Strafgelder fließen der Gemeinde zu, in der die Übertretung begangen wurde.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40027451","since":"2024-12-19","amended_by":"LGBl. Nr. 97/2024"} -->
+<!-- {"label":"§ 35","id":"LBG40027881","since":"2025-05-13","amended_by":"LGBl. Nr. 19/2025"} -->
 
 **§ 35**
 **Inkrafttreten und Übergangsbestimmungen**
@@ -586,10 +616,11 @@ Eine Nichtigerklärung ist nur zulässig:
 (13) § 1 Abs. 2 in der Fassung des Gesetzes, LGBl. Nr. 42/2022, treten mit dem der Kundmachung folgenden Tag in Kraft.
 (14) Das Inhaltsverzeichnis, § 2 Abs. 11 Z 1, § 18a und § 36 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 11/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (15) § 1 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 42/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
-(15) § 17 Abs. 3a bis c in der Fassung des Gesetzes LGBl. Nr. 97/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(16) § 17 Abs. 3a bis c in der Fassung des Gesetzes LGBl. Nr. 97/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(17) Das Inhaltsverzeichnis, § 1 Abs. 2, § 2 Abs. 4 und 14 bis 17, §§ 18b, 18c und 36 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 19/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40026225","since":"2024-03-01","amended_by":"LGBl. Nr. 11/2024"} -->
+<!-- {"label":"§ 36","id":"LBG40027882","since":"2025-05-13","amended_by":"LGBl. Nr. 19/2025"} -->
 
 **§ 36**
 **Umsetzungs- und Informationsverfahrenshinweis**
@@ -597,6 +628,7 @@ Eine Nichtigerklärung ist nur zulässig:
 (2) Die Burgenländische Baugesetz-Novelle 2012, LGBl. Nr. 11/2013, dient der Umsetzung der Richtlinie 2010/31/EU des Europäischen Rates und des Rates vom 19. Mai 2010 über die Gesamtenergieeffizienz von Gebäuden (Neufassung), ABl. Nr. L 153 vom 18.06.2010 und wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EWG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, ABl. Nr. L 204 vom 21.07.1998 S. 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S. 18, und der Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S. 81, der Europäischen Kommission notifiziert (Notifikationsnummer 2012/490/A).
 (3) Die Novelle zum Burgenländischen Baugesetz 1997, LGBl. Nr. 29/2019, wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission notifiziert (Notifikationsnummer 2018/602/A).
 (4) Die Novelle zum Burgenländischen Baugesetz 1997, LGBl. Nr. 11/2024, dient der Umsetzung der Richtlinie 2012/18/EU zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG, ABl. Nr. L 197 vom 24.07.2012 S. 1.
+(5) Die Novelle zum Burgenländischen Baugesetz 1997, LGBl. Nr. 19/2025, dient der Umsetzung der Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, ABl. Nr. L 328 vom 21.12.2018 S. 82, zuletzt geändert durch die Richtlinie (EU) 2023/2413, ABl. Nr. L 77 vom 31.10.2023 S. 1.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40014194","since":"2013-01-01","amended_by":"LGBl. Nr. 11/2013"} -->
