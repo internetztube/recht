@@ -13,56 +13,66 @@ language_status: "official"
 # Europaschutzgebiet Zurndorfer Eichenwald und Hutweide
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40008613","since":"2008-07-01"} -->
+<!-- {"label":"§ 1","id":"LBG40028052","since":"2025-05-13","amended_by":"LGBl. Nr. 31/2025"} -->
 
 **§ 1**
 **Schutzgebietsgrenzen**
 (1) Das Teilnaturschutzgebiet Zurndorfer Eichenwald und Hutweide (Verordnung vom 25. Juni 1969, LGBl. Nr. 27/1969) wird zum „Europaschutzgebiet Zurndorfer Eichenwald und Hutweide“ erklärt.
-(2) Das Europaschutzgebiet umfasst die Grundstücke Nr. 4742, 4743, 4746, 4747, 4749 (teilweise), 4750 bis 4754/2, 4756 bis 4799/2, 4800 bis 4848, 4859 bis 4864, 4866 bis 4889, 4891 bis 5069, 5070/2, 5072 bis 5104/3, 5106 bis 5197/2, 5258, 5259 (teilweise), 5260 bis 5262, 5265/1, 5265/398 und 5265/416 der KG Zurndorf.
-(3) Die Grenzen des „Europaschutzgebietes Zurndorfer Eichenwald und Hutweide“ verlaufen entsprechend der Darstellung der Anlage zu dieser Verordnung. Diese Anlage ist ein wesentlicher Bestandteil dieser Verordnung.
+(2) Die Fläche des „Europaschutzgebietes Zurndorfer Eichenwald und Hutweide“ wurde über Koordinaten im Gauß-Krüger-System BMN M34 erstellt und ist im Koordinatenverzeichnis (Anlage 1) im pdf-Format ausgewiesen. Diese Aufzählung ist konstitutiv. Bestehen Zweifel über den Grenzverlauf, ist die koordinatenbezogene Darstellung der Anlage 1 maßgeblich.
+(3) In Anlage 2 erfolgt in einem Übersichtsplan im Maßstab 1 : 11 000 die deklarative Darstellung der Ausdehnungsfläche des „Europaschutzgebietes Zurndorfer Eichenwald und Hutweide“.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40008614","since":"2008-07-01"} -->
+<!-- {"label":"§ 2","id":"LBG40028053","since":"2025-05-13","amended_by":"LGBl. Nr. 31/2025"} -->
 
 **§ 2**
 **Schutzzweck**
-Zweck der Verordnung ist die Bewahrung, Entwicklung oder Wiederherstellung eines günstigen Erhaltungszustands der im Gebiet vorkommenden Lebensraumtypen gemäß § 3.
+Zweck der Verordnung ist die Bewahrung, Entwicklung oder Wiederherstellung eines günstigen Erhaltungszustands der im Gebiet vorkommenden Lebensraumtypen und der Tierart gemäß § 3.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40008615","since":"2008-07-01"} -->
+<!-- {"label":"§ 3","id":"LBG40028054","since":"2025-05-13","amended_by":"LGBl. Nr. 31/2025"} -->
 
 **§ 3**
 **Schutzgegenstand**
-Den Schutzgegenstand bilden nachfolgend aufgelistete Lebensraumtypen:
-6210 Naturnahe Kalktrockenrasen und deren Verbuschungsstadien
-6240 Subpannonische Steppen-Trockenrasen
-6510 Magere Flachlandmähwiesen
-91F0 Hartholzauwälder mit Quercus robur, Ulmus laevis, Ulmus minor, Fraxinus excelsior oder
+Schutzgegenstand (* = prioritär) nach der Richtlinie 92/43/EWG zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen (FFH-Richtlinie), ABl. Nr. L 206 vom 22.07.1992 S. 7, in der Fassung der Richtlinie 2013/17/EU, ABl. Nr. L 158 vom 10.06.2013 S. 193, und der Berichtigung, ABl. Nr. L 95 vom 29.03.2014 S. 70, sind:
+Lebensraumtypen:
+40A0 * Subkontinentale peripannonische Gebüsche
+6210 Naturnahe Kalk-Trockenrasen und deren Verbuschungsstadien (Festuco-Brometalia)
+6240 * Subpannonische Steppen-Trockenrasen
+6510 Magere Flachland-Mähwiesen (Alopecurus pratensis, Sanguisorba officinalis)
+91F0 Hartholzauewälder mit Quercus robur, Ulmus laevis und Ulmus minor, Fraxinus excelsior oder
 Fraxinus angustifolia (Ulmenion minoris)
-91I0 Eurosibirische Eichen-Steppenwälder
+91I0 * Euro-Sibirische Eichen-Steppenwälder
+Tierart:
+Mopsfledermaus (Barbastella barbastellus)
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40008616","since":"2008-07-01"} -->
+<!-- {"label":"§ 4","id":"LBG40028055","since":"2025-05-13","amended_by":"LGBl. Nr. 31/2025"} -->
 
 **§ 4**
 **Nutzung**
-Die bisher übliche und nachhaltige land- und forstwirtschaftliche Nutzung und die rechtmäßige Ausübung der Jagd sind weiterhin zulässig.
+(1) Die nachhaltige land- und forstwirtschaftliche Nutzung ist unter den in den folgenden Absätzen genannten Voraussetzungen weiterhin zulässig, solange diese der Einhaltung des Schutzzwecks gemäß § 2 nicht entgegensteht.
+(2) Jedenfalls weiterhin zulässig ist die Änderung der Fruchtfolge bei einjährigen Ackerkulturen, der Wechsel zwischen ein- und mehrjährigen Kulturen, sofern es sich bei letzteren nicht um Dauerkulturen handelt, sowie der Wechsel von ein- und mehrjährigen Kulturen zu Dauergrünland, sofern dies im Rahmen einer nachhaltigen landwirtschaftlichen Nutzung geschieht.
+(3) Die Verjüngung im Rahmen einer nachhaltigen forstwirtschaftlichen Nutzung ist in folgendem Umfang weiterhin zulässig:
+- 1. auf den unter https://geodaten.bgld.gv.at kenntlich gemachten und in § 3 angeführten Waldlebensraumtypen mit autochthonem und standortgerechtem Pflanzmaterial;
+- 2. auf den sonstigen Flächen zusätzlich mit nicht-invasiven Baumarten, die in Europa oder dem Mittelmeerraum autochthon vorkommen.
+(4) Die rechtmäßige Ausübung der Jagd und Fischerei ist weiterhin zulässig.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40008617","since":"2008-07-01"} -->
+<!-- {"label":"§ 5","id":"LBG40028056","since":"2025-05-13","amended_by":"LGBl. Nr. 31/2025"} -->
 
 **§ 5**
 **Umsetzungshinweise**
-Durch diese Verordnung wird die Richtlinie 92/43/EWG zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen, ABl. Nr. L 206 vom 22. 07. 1992 S. 7, zuletzt geändert durch die Richtlinie 2006/105/EG zur Anpassung der Richtlinien 73/239/EWG, 74/557/EWG und 2002/83/EG im Bereich der Umwelt anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20. 12. 2006 S. 368, umgesetzt.
+Durch diese Verordnung wird die Richtlinie 92/43/EWG zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen, ABl. Nr. L 206 vom 22. 07. 1992 S. 7, zuletzt geändert durch die Richtlinie 2013/17/EU, ABl. Nr. L 158 vom 10.06.2013 S. 193, und die Berichtigung ABl. Nr. L 95 vom 29.03.2014 S. 70, umgesetzt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40008618","since":"2008-07-01"} -->
+<!-- {"label":"§ 6","id":"LBG40028057","since":"2025-05-13","amended_by":"LGBl. Nr. 31/2025"} -->
 
 **§ 6**
 **Inkrafttreten**
-Diese Verordnung tritt mit dem der Verlautbarung folgenden Monatsersten in Kraft.
+(1) Diese Verordnung tritt mit dem der Verlautbarung folgenden Monatsersten in Kraft.
+(2) § 1 Abs. 2 und 3, §§ 2, 3, 4 und 5 sowie die Anlagen 1 und 2 in der Fassung der Verordnung LGBl. Nr. 31/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40008733","since":"2008-07-01"} -->
+<!-- {"label":"Anl. 1","id":"LBG40028058","since":"2025-05-13","amended_by":"LGBl. Nr. 31/2025"} -->
 
-**Anlage**
+**Anlage 1**
