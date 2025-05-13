@@ -76,3 +76,8 @@ Durch diese Verordnung wird die Richtlinie 92/43/EWG zur Erhaltung der natürlic
 <!-- {"label":"Anl. 1","id":"LBG40028058","since":"2025-05-13","amended_by":"LGBl. Nr. 31/2025"} -->
 
 **Anlage 1**
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"LBG40028059","since":"2025-05-13","amended_by":"LGBl. Nr. 3172025"} -->
+
+**Anlage 2**
