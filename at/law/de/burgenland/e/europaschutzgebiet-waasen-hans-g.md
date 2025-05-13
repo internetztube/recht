@@ -13,56 +13,84 @@ language_status: "official"
 # Europaschutzgebiet Waasen-Hanság
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40008606","since":"2008-07-01"} -->
+<!-- {"label":"§ 1","id":"LBG40028060","since":"2025-05-13","amended_by":"LGBl. Nr. 32/2025"} -->
 
 **§ 1**
 **Schutzgebietsgrenzen**
 (1) Teile der Gemeinden Andau, Tadten und Wallern werden zum „Europaschutzgebiet Waasen-Hanság“ erklärt.
-(2) Die Grenzen des „Europaschutzgebietes Waasen-Hanság“ verlaufen entsprechend der Darstellung der Anlage zu dieser Verordnung. Diese Anlage ist wesentlicher Bestandteil dieser Verordnung.
+(2) Die Fläche des „Europaschutzgebietes Waasen-Hanság“ wurde über Koordinaten im Gauß-Krüger-System BMN M34 erstellt und ist im Koordinatenverzeichnis (Anlage 1) im pdf-Format ausgewiesen. Diese Aufzählung ist konstitutiv. Bestehen Zweifel über den Grenzverlauf, ist die koordinatenbezogene Darstellung der Anlage 1 maßgeblich.
+(3) In Anlage 2 erfolgt in einem Übersichtsplan im Maßstab 1 : 30 000 die deklarative Darstellung der Ausdehnungsfläche des „Europaschutzgebietes Waasen-Hanság“.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40008607","since":"2008-07-01"} -->
+<!-- {"label":"§ 2","id":"LBG40028061","since":"2025-05-13","amended_by":"LGBl. Nr. 32/2025"} -->
 
 **§ 2**
 **Schutzzweck**
-Zweck der Verordnung ist die Bewahrung oder Wiederherstellung eines günstigen Erhaltungszustands der im Gebiet vorkommenden Vogelarten gemäß § 3.
+Zweck der Verordnung ist die Bewahrung, Entwicklung oder Wiederherstellung eines günstigen Erhaltungszustands der im Gebiet vorkommenden Vogelarten gemäß § 3.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40008608","since":"2008-07-01"} -->
+<!-- {"label":"§ 3","id":"LBG40028062","since":"2025-05-13","amended_by":"LGBl. Nr. 32/2025"} -->
 
 **§ 3**
 **Schutzgegenstand**
-Den Schutzgegenstand bilden nachfolgend angeführte Vogelarten: Weißstorch (Ciconia ciconia), Seeadler (Haliaeetus albicilla), Kornweihe (Circus cyaneus), Wiesenweihe (Circus pygargus), Kaiseradler (Aquila heliaca), Rotfußfalke (Falco vespertinus), Merlin (Falco columbarius), Wachtelkönig (Crex crex), Großtrappe (Otis tarda), Großer Brachvogel (Numenius arquata), Sumpfohreule (Asio flammeus), Blaukehlchen (Luscinia svecica), Braunkehlchen (Saxicola rubetra).
+Schutzgegenstand nach der Richtlinie 2009/147/EG über die Erhaltung der wildlebenden Vogelarten, ABl. Nr. L 20 vom 26.01.2010 S. 7, in der Fassung der Verordnung (EU) 2019/1010, ABl. Nr. L 170 vom 25.06.2019 S. 115, (VS-Richtlinie) sind:
+Vogelarten aus Anhang I VS-Richtlinie:
+Blaukehlchen (Luscinia svecica)
+Großtrappe (Otis tarda)
+Kaiseradler (Aquila heliaca)
+Kornweihe (Circus cyaneus)
+Merlin (Falco columbarius)
+Rotfußfalke (Falco vespertinus)
+Seeadler (Haliaeetus albicilla)
+Sumpfohreule (Asio flammeus)
+Tüpfelsumpfhuhn (Porzana porzana)
+Wachtelkönig (Crex crex)
+Weißstorch (Ciconia ciconia)
+Wiesenweihe (Circus pygargus)
+Zugvogelarten gemäß Art. 4 Abs. 2 VS-Richtlinie:
+Bekassine (Gallinago gallinago)
+Braunkehlchen (Saxicola rubetra)
+Großer Brachvogel (Numenius arquata)
+Schafstelze (Motacilla flava)
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40008609","since":"2008-07-01"} -->
+<!-- {"label":"§ 4","id":"LBG40028063","since":"2025-05-13","amended_by":"LGBl. Nr. 32/2025"} -->
 
 **§ 4**
 **Wegegebot**
-Es ist verboten, Flächen abseits öffentlicher Wege zu begehen oder zu befahren. Ausgenommen sind Grundeigentümerinnen oder Grundeigentümer, Bewirtschafterinnen oder Bewirtschafter bei der Ausübung land-, forst-, jagd- und fischereiwirtschaftlicher Tätigkeiten.
+Es ist verboten, Flächen abseits öffentlicher Wege zu begehen oder zu befahren. Ausgenommen sind Grundeigentümerinnen oder Grundeigentümer, Bewirtschafterinnen oder Bewirtschafter bei der Ausübung land-, forst-, jagd- und fischereiwirtschaftlicher Tätigkeiten im Sinne des § 5.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40008610","since":"2008-07-01"} -->
+<!-- {"label":"§ 5","id":"LBG40028064","since":"2025-05-13","amended_by":"LGBl. Nr. 32/2025"} -->
 
 **§ 5**
 **Nutzung**
-Die übliche und nachhaltige land- und forstwirtschaftliche Nutzung und die rechtmäßige Ausübung der Jagd und Fischerei sind weiterhin zulässig.
+(1) Die nachhaltige land- und forstwirtschaftliche Nutzung ist unter den in den folgenden Absätzen genannten Voraussetzungen weiterhin zulässig, solange diese der Einhaltung des Schutzzwecks gemäß § 2 nicht entgegensteht.
+(2) Jedenfalls weiterhin zulässig ist die Änderung der Fruchtfolge bei einjährigen Ackerkulturen, der Wechsel zwischen ein- und mehrjährigen Kulturen, sofern es sich bei letzteren nicht um Dauerkulturen handelt, sowie der Wechsel von ein- und mehrjährigen Kulturen zu Dauergrünland, sofern dies im Rahmen einer nachhaltigen landwirtschaftlichen Nutzung geschieht.
+(3) Die Verjüngung im Rahmen einer nachhaltigen forstwirtschaftlichen Nutzung ist mit nicht-invasiven Baumarten, die in Europa oder dem Mittelmeerraum autochthon vorkommen, weiterhin zulässig.
+(4) Die rechtmäßige Ausübung der Jagd und Fischerei ist weiterhin zulässig.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40008611","since":"2008-07-01"} -->
+<!-- {"label":"§ 6","id":"LBG40028067","since":"2025-05-13","amended_by":"LGBl. Nr. 32/2025"} -->
 
 **§ 6**
 **Umsetzungshinweise**
-Durch diese Verordnung wird die Richtlinie 79/409/EWG über die Erhaltung der wildlebenden Vogelarten, ABl. Nr. L 103 vom 25. 04. 1979 S. 1, zuletzt geändert durch die Richtlinie 2006/105/EG zur Anpassung der Richtlinien 73/239/EWG, 74/557/EWG und 2002/83/EG im Bereich der Umwelt anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20. 12. 2006 S. 368, umgesetzt.
+Durch diese Verordnung wird die Richtlinie 2009/147/EG über die Erhaltung der wildlebenden Vogelarten, ABl. Nr. L 20 vom 26.01.2010 S. 7, in der Fassung der Verordnung (EU) 2019/1010, ABl. Nr. L 170 vom 25.06.2019 S. 115, umgesetzt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40008612","since":"2008-07-01"} -->
+<!-- {"label":"§ 7","id":"LBG40028065","since":"2025-05-13","amended_by":"LGBl. Nr. 32/2025"} -->
 
 **§ 7**
 **Inkrafttreten**
-Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2) § 1 Abs. 2 und 3, §§ 2, 3, 4, 5 und 6 sowie die Anlagen 1 und 2 in der Fassung der Verordnung LGBl. Nr. 32/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40008734","since":"2008-07-01"} -->
+<!-- {"label":"Anl. 1","id":"LBG40028066","since":"2025-05-13","amended_by":"LGBl. Nr. 32/2025"} -->
 
-**Anlage**
+**Anlage 1**
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"LBG40028068","since":"2025-05-13","amended_by":"LGBl. Nr. 32/2025"} -->
+
+**Anlage 2**
