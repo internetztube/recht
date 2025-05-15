@@ -806,7 +806,7 @@ bei der Renovierung bestehender Gebäude kann die Zusätzlichkeit entfallen;
 § 67. Die E-Control hat zumindest jährlich eine Liste der Ansprechpersonen von Beratungsstellen für Haushalte gemäß § 39 Abs. 5 Z 2 auf ihrer Website zu veröffentlichen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40253286","since":"2023-06-15","amended_by":"BGBl. I Nr. 59/2023"} -->
+<!-- {"label":"§ 68","id":"NOR40261160","since":"2025-05-15","amended_by":"BGBl. I Nr. 29/2024"} -->
 
 **Verwaltungsstrafen und Zuständigkeiten**
 § 68. (1) Verwaltungsstrafen nach diesem Bundesgesetz sind von der gemäß § 26 Verwaltungsstrafgesetz 1991 (VStG), BGBl. Nr. 52/1991, zuständigen Bezirksverwaltungsbehörde zu verhängen.
@@ -823,6 +823,7 @@ bei der Renovierung bestehender Gebäude kann die Zusätzlichkeit entfallen;
   - c) die Verpflichtungen gemäß § 39 Abs. 4, 5 und 6 oder § 43 Abs. 1, 2 und 4 verletzt;
   - d) als Verpflichtete bzw. Verpflichteter Energieaudits beauftragt, ohne dass die beauftragte Person die hiefür erforderlichen fachlichen Voraussetzungen gemäß § 44 besitzt;
   - e) als Eigentümerin ihren bzw. als Eigentümer seinen Verpflichtungen gemäß § 53 Abs. 2, § 54 Abs. 1, 2, 3, 4 und 5 oder § 55 Abs. 1 und 2 nicht nachkommt;
+  - f) ihrer bzw. seiner Verpflichtung gemäß § 72a Abs. 1 und 3 nicht oder nicht ordnungsgemäß nachkommt;
 - 4. mit Geldstrafe bis zu 10 000 Euro zu bestrafen, wer der E-Control die Einsicht oder Auskunft gemäß § 57 Abs. 3 verweigert.
 (5) Die Einnahmen aus den Verwaltungsstrafen gemäß Abs. 4 fließen dem Bund zu.
 (6) Die E-Control kann, ausgenommen Abs. 4 Z 3 lit. e, Verpflichtete, die Bestimmungen nach diesem Bundesgesetz verletzen, darauf hinweisen und ihnen auftragen, den gesetzmäßigen Zustand innerhalb einer von ihr festgelegten angemessenen Frist herzustellen, wenn Gründe zur Annahme bestehen, dass auch ohne Straferkenntnis ein rechtskonformes Verhalten erfolgen wird. Dabei hat sie auf die mit einer solchen Aufforderung verbundenen Rechtsfolgen hinzuweisen. Verpflichtete sind nicht zu bestrafen, wenn sie den gesetzmäßigen Zustand innerhalb der von der E-Control gesetzten Frist herstellen.
