@@ -41,7 +41,8 @@ language_status: "official"
 § 4. Bei der Angabe des Herstellungslands gemäß § 1 Abs. 3 SchKG kann die zweistellige Kurzbezeichnung nach ISO-Norm 3166-1 verwendet werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40227362","since":"2021-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40269316","since":"2025-05-16","amended_by":"BGBl. II Nr. 87/2025"} -->
 
 **Inkrafttreten**
-§ 5. Diese Verordnung tritt mit 1. Jänner 2021 in Kraft.
+§ 5. (1) Diese Verordnung tritt mit 1. Jänner 2021 in Kraft.
+(2) § 1a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 87/2025 tritt mit 22. Juli 2025 in Kraft.
