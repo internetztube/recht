@@ -31,12 +31,12 @@ language_status: "official"
 - 2. Sperrzone: Sperrzone im Sinne des Art. 21 Abs. 1 der delegierten Verordnung (EU) 2020/687, bestehend aus Schutzzone, Überwachungszone und weiterer Sperrzone, sofern eingerichtet.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40269031","since":"2025-03-27"} -->
+<!-- {"label":"§ 3","id":"NOR40269330","since":"2025-05-21","amended_by":"BGBl. II Nr. 89/2025"} -->
 
 **2. Hauptstück**
 **Bekämpfungsmaßnahmen**
 **Sperrzone**
-§ 3. Die Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz erklärt durch Veröffentlichung in den Amtlichen Verbraucher- und Veterinärnachrichten Gebiete zur Sperrzone, bestehend aus Schutzzone, Überwachungszone und gegebenenfalls weitere Sperrzone.
+§ 3. Die Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz erklärt durch Veröffentlichung in einer Verordnung in den Amtlichen Verbraucher- und Veterinärnachrichten mit dem Titel „Kundmachung zur Festlegung einer Sperrzone zur Bekämpfung der Maul- und Klauenseuche“ Gebiete zur Sperrzone, bestehend aus Schutzzone, Überwachungszone und gegebenenfalls weitere Sperrzone.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40269032","since":"2025-03-27"} -->
@@ -54,7 +54,7 @@ language_status: "official"
 § 5. Transportmittel für Verbringungen gehaltener Tiere gelisteter Arten und Erzeugnisse davon aus einer, in eine oder innerhalb einer Sperrzone bzw. durch eine Sperrzone hindurch müssen den Anforderungen des Art. 24 der delegierten Verordnung (EU) 2020/687 entsprechen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40269140","since":"2025-04-06","amended_by":"BGBl. II Nr. 58/2025"} -->
+<!-- {"label":"§ 6","id":"NOR40269331","since":"2025-05-21","amended_by":"BGBl. II Nr. 89/2025"} -->
 
 **Maßnahmen in einer Sperrzone – Betriebe in Sperrzonen**
 § 6. (1) In Betrieben der Sperrzone, in denen Tiere gelisteter Arten gehalten werden, gelten folgende Maßnahmen:
@@ -65,11 +65,11 @@ language_status: "official"
   - a) Personen, die mit gehaltenen Tieren gelisteter Arten oder deren Erzeugnissen in Berührung kommen, geeignete Maßnahmen treffen, um das Risiko der Übertragung der MKS auf ein Minimum zu reduzieren und
   - b) die Anzahl der Personen, die mit gehaltenen Tieren gelisteter Arten in Berührung kommen, auf ein erforderliches Ausmaß reduziert wird.
 - 5. Die Unternehmerin bzw. der Unternehmer hat Aufzeichnungen über alle Personen, die den Betrieb besuchen zu führen. Diese Aufzeichnungen sind jedoch nicht erforderlich, wenn die Besucherinnen und Besucher keinen Zugang zu den Bereichen haben, in denen die Tiere gehalten werden. Die Unternehmerin bzw. der Unternehmer hat diese Aufzeichnungen der Behörde auf Anfrage zur Verfügung zu stellen.
-- 6. Personen, die wild lebende Tiere gelisteter Arten erlegen oder tot auffinden, haben dies der Bezirksverwaltungsbehörde zu melden. Die Bezirksverwaltungsbehörde kann von diesen Tieren Proben entnehmen und an das Nationale Referenzlabor einsenden.
+(Anm.: Z 6 aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 89/2025)
 (2) Die Genehmigung gemäß Art. 22 Abs. 7 der delegierten Verordnung (EU) 2020/687 gilt als erteilt, wenn der Tierarzt bzw. die Tierärztin die beabsichtigte Probenahme binnen zwei Werktagen vor der Probenahme bei der Behörde meldet und diese die Probenahme nicht untersagt hat. Die Behörde hat die Probenahme zu untersagen, wenn gegen diese veterinärfachliche Bedenken bestehen. Von der Genehmigungspflicht des Art. 22 Abs. 7 der delegierten Verordnung (EU) 2020/687 wird in weiteren Sperrzonen gemäß Art. 23 Buchstabe a der delegierten Verordnung (EU) 2020/687 abgesehen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40269336","since":"2025-04-12","amended_by":"BGBl. II Nr. 66/2025"} -->
+<!-- {"label":"§ 7","id":"NOR40269338","since":"2025-05-21","amended_by":"BGBl. II Nr. 89/2025"} -->
 
 **Verbote in der Schutz- und Überwachungszone**
 § 7. (1) Folgende Tätigkeiten sind innerhalb von Schutz- und Überwachungszonen verboten:
@@ -89,7 +89,7 @@ language_status: "official"
 - 14. Verbringung von Milcherzeugnissen und Erzeugnissen auf Kolostrumbasis aus Betrieben in der Schutz- und Überwachungszone,
 - 15. Verbringung von in der Schutz- und Überwachungszone erzeugten Einzelfuttermitteln pflanzlichen Ursprungs und dort erzeugtem Stroh und
 - 16. die Jagd von wild lebenden Tieren.
-(2) Die Verbote gemäß Abs. 1 gelten unbeschadet der durch die Bezirksverwaltungsbehörde zu erteilenden Ausnahmegenehmigungen im Sinne der Art. 28, 43 und 56 der delegierten Verordnung (EU) 2020/687.
+(2) Ausnahmen von den Verboten gemäß Abs. 1 Z 1 bis 15 sind ausschließlich im Rahmen von Ausnahmegenehmigungen der Bezirksverwaltungsbehörde gemäß den Art. 28 bis 38 und 43 bis 52 sowie 56 der delegierten Verordnung (EU) 2020/687 zulässig.
 (3) Folgende Erzeugnisse sind von den in Abs. 1 vorgesehenen Verboten unbeschadet Abs. 4 ausgenommen:
 - 1. Erzeugnisse tierischen Ursprungs, die in Bezug auf die betreffende Seuche im Einklang mit Anhang VII der delegierten Verordnung (EU) 2020/687 als sichere Ware gelten,
 - 2. Erzeugnisse tierischen Ursprungs, die der entsprechenden Behandlung im Einklang mit Anhang VII der delegierten Verordnung (EU) 2020/687 unterzogen wurden,
@@ -98,6 +98,7 @@ language_status: "official"
 (4) Abweichend von Abs. 3 sind die in Abs. 3 genannten Erzeugnisse nicht von den in Abs. 1 vorgesehenen Verboten ausgenommen, wenn
 - 1. die Erzeugnisse während des Herstellungsprozesses, der Lagerung und des Transports nicht eindeutig von Erzeugnissen getrennt waren, die nicht für eine Versendung außerhalb der Sperrzone zugelassen sind, oder
 - 2. die Bezirksverwaltungsbehörde dies aufgrund von epidemiologischen Nachweisen, dass die Seuche auf diese Erzeugnisse, ausgehend von diesen oder durch diese übertragen werden kann, anordnet.
+(5) Die Bezirksverwaltungsbehörde kann jedoch mittels Bescheid Ausnahmen vom Verbot in Abs. 1 Z 16 gewähren, wenn dies zur Erlangung von beprobbaren Tierkörpern im Rahmen der aktiven oder passiven Seuchenüberwachung, zur Hege des Wildtierbestandes sowie zur Vermeidung von Wildschäden in wertvollen Kulturlandschaften oder Schutzwäldern, erforderlich ist. Die Behörde hat dabei im Bescheid anzuordnen, dass die Jagd nicht in Form einer Bewegungsjagd erfolgen darf.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40269337","since":"2025-04-12","amended_by":"BGBl. II Nr. 66/2025"} -->
@@ -123,22 +124,30 @@ language_status: "official"
 - 3. außerhalb der Überwachungszone gehalten und in der Schutzzone geschlachtet wurden.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40269144","since":"2025-04-06","amended_by":"BGBl. II Nr. 58/2025"} -->
+<!-- {"label":"§ 9a","id":"NOR40269333","since":"2025-05-21","amended_by":"BGBl. II Nr. 89/2025"} -->
 
 **Allgemeine Biosicherheit**
 § 9a. (1) Unternehmer und Unternehmerinnen von Betrieben in denen Tiere gelisteter Arten gehalten werden, haben eine Risikoabschätzung in Hinblick auf die Verbreitung von Tierkrankheiten vorzunehmen, um Vorkehrungen zu treffen, damit eine Verbreitung der Maul- und Klauenseuche bestmöglich verhindert wird. Die Dokumentation der Risikoabschätzung ist den Organen der Behörde auf deren Verlangen vorzuweisen.
-(2) Unternehmer und Unternehmerinnen von Betrieben, in denen Tiere gelisteter Arten gehalten werden, haben Aufzeichnungen über betriebsfremde Personen, die die Stallräumlichkeiten betreten, zu führen. Diese Aufzeichnungen sind über einen Zeitraum von 30 Tagen aufzubewahren und den Organen der Behörde auf deren Verlangen vorzulegen.
-(3) Transportunternehmer und Transportunternehmerinnen haben dafür zu sorgen, dass Transportmittel für die Verbringung gehaltener Tiere gelisteter Arten und Erzeugnisse von diesen Tieren sich in einem guten Erhaltungszustand befinden, sodass Gewähr für die Einhaltung guter Hygienebedingungen gegeben ist. Transportunternehmer und Transportunternehmerinnen, die Tiere gelisteter Arten und Erzeugnisse von diesen Tieren transportieren, haben dafür zu sorgen, dass Mittel zur Reinigung und Desinfektion der Transportmittel und Transportcontainer jederzeit mitgeführt werden.
-(4) Transportunternehmer und Transportunternehmerinnen haben dafür zu sorgen, dass Lenker und Lenkerinnen sowie weitere Insassen und Insassinnen ihrer Fahrzeuge, bevor sie Betriebe, in denen Tiere gelisteter Arten gehalten werden, betreten, geeignete Maßnahmen zur Prävention der Einschleppung der Maul- und Klauenseuche, wie beispielsweise die Verwendung von Einmalüberschuhen und Desinfektion der Hände, anwenden.
+(Anm.: Abs. 2 aufgehoben durch Art. 1 Z 5, BGBl. II Nr. 89/2025)
+(3) Transportunternehmer und Transportunternehmerinnen haben dafür zu sorgen, dass Transportmittel für die Verbringung gehaltener Tiere gelisteter Arten und Erzeugnisse von diesen Tieren sich in einem guten, den Mindestanforderungen der Art. 4 bis 6 der delegierten Verordnung (EU) 2020/688 hinsichtlich Tiergesundheitsanforderungen an Verbringungen von Landtieren und Bruteiern innerhalb der Union, ABl. Nr. L 174 vom 03.06.2020 S. 140, zuletzt geändert durch die delegierte Verordnung (EU) 2024/3160, ABl. Nr. L 3160 vom 20.12.2024 S. 1, zuletzt berichtigt durch die Berichtigung ABl. Nr. L 90691 vom 06.11.2024 S. 1, entsprechenden Erhaltungszustand befinden, sodass Gewähr für die Einhaltung guter Hygienebedingungen gegeben ist.
+(4) Wirtschaftstreibende, die im Rahmen ihrer Tätigkeit regelmäßig Kontakt zu betriebsfremden Tieren gelisteter Arten haben oder deren Stallungen betreten, haben eine Risikoabschätzung in Hinblick auf die Verbreitung von Tierkrankheiten vorzunehmen, um Vorkehrungen zu treffen, damit eine Verbreitung der Maul- und Klauenseuche bestmöglich verhindert wird. Die Dokumentation der Risikoabschätzung ist den Organen der Behörde auf deren Verlangen vorzuweisen. In dieser Risikoabschätzung ist Vorsorge zu treffen, dass die Reinigung und Desinfektion des Transportmittels sowie des Transportcontainers an dafür geeigneten Orten erfolgen kann.
 (5) Veranstalter und Veranstalterinnen von Messen, Märkten, Tierschauen oder andere Zusammenführungen von gehaltenen Tieren gelisteter Arten haben die Örtlichkeiten nach jeder Veranstaltung angemessen zu reinigen und zu desinfizieren. Zudem haben sie geeignete Mittel zur Reinigung und Desinfektion von Transportmitteln und Transportcontainern zur Verfügung zu stellen. Im Rahmen von Biosicherheitskonzepten, welche der Behörde vorzulegen sind, haben sie geeignete Maßnahmen zur Prävention der Einschleppung der Maul- und Klauenseuche durch Personen, die die Örtlichkeit betreten, insbesondere Möglichkeiten zur Desinfektion von Händen und Schuhen an den Ein- und Ausgängen, vorzusehen.
 
+## § 9b
+<!-- {"label":"§ 9b","id":"NOR40269335","since":"2025-05-21","amended_by":"BGBl. II Nr. 89/2025"} -->
+
+**Biosicherheit in Sperrzonen**
+§ 9b. (1) Transportunternehmer und Transportunternehmerinnen, die Tiere gelisteter Arten und Erzeugnisse von diesen Tieren transportieren, haben dafür zu sorgen, dass Mittel zur Reinigung und Desinfektion der Transportmittel und Transportcontainer jederzeit mitgeführt werden.
+(2) Transportunternehmer und Transportunternehmerinnen haben dafür zu sorgen, dass Lenker und Lenkerinnen sowie weitere Insassen und Insassinnen ihrer Fahrzeuge, bevor sie Betriebe, in denen Tiere gelisteter Arten gehalten werden, betreten, geeignete Maßnahmen zur Prävention der Einschleppung der Maul- und Klauenseuche, wie beispielsweise die Verwendung von Einmalüberschuhen und Desinfektion der Hände, anwenden.
+
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40269202","since":"2025-04-12","amended_by":"BGBl. II Nr. 66/2025"} -->
+<!-- {"label":"§ 10","id":"NOR40269334","since":"2025-05-21","amended_by":"BGBl. II Nr. 89/2025"} -->
 
 **Inkrafttreten**
 § 10. (1) Diese Verordnung tritt mit dem Zeitpunkt der Veröffentlichung im Bundesgesetzblatt in Kraft.
 (2) Der Titel, § 2 Abs. 2 Z 2, § 6 Abs. 1 Z 6 und Abs. 2, § 7 Abs. 1 Z 9 und 10, § 8 sowie § 9a in der Fassung der Verordnung BGBl. II Nr. 58/2025 treten mit der mit dem der Veröffentlichung im Bundesgesetzblatt folgenden Tag in Kraft.
-(3) § 7 Abs. 1 sowie 8 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 66/2025 treten mit 14. März 2025 in Kraft.
+(3) § 7 Abs. 1 sowie § 8 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 66/2025 treten mit dem der Veröffentlichung im Bundesgesetzblatt folgenden Tag in Kraft.
+(4) § 3, § 7 Abs. 2 sowie Abs. 5, § 9a Abs. 3 und 4 sowie § 9b samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 89/2025 treten mit dem 21. Mai 2025 in Kraft. Gleichzeitig treten § 6 Abs. 1 Z 6 sowie § 9a Abs. 2 außer Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40269039","since":"2025-03-27"} -->
