@@ -75,14 +75,24 @@ language_status: "official"
 (3) Um das Angebot an gebündelter Kapazität zu maximieren, können Fernleitungsnetzbetreiber gebündelte Kapazität auch mit Zuordnungsauflagen anbieten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40220325","since":"2022-10-01"} -->
+<!-- {"label":"§ 6","id":"NOR40269358","since":"2025-05-22","amended_by":"BGBl. II Nr. 91/2025"} -->
 
 **Kapazitätsumwandlung**
 § 6. (1) Fernleitungsnetzbetreiber bieten Netzbenutzern, die nicht korrespondierende ungebündelte feste Ein- oder Ausspeisekapazität an einer Seite eines Buchungspunktes halten, einen unentgeltlichen Kapazitätsumwandlungsdienst gemäß Art. 21 Abs. 3 der Verordnung (EU) Nr. 2017/459 an. Ein solcher Kapazitätsumwandlungsdienst gilt an jenem Buchungspunkt, an dem der Netzbenutzer Jahres-, Quartals- oder Monats-Kapazitätsprodukte für gebündelte frei zuordenbare Ein- oder Ausspeisekapazität kaufen musste, weil an der anderen Seite des Buchungspunkts keine ausreichende ungebündelte Ein- oder Ausspeisekapazität von einem benachbarten Fernleitungsnetzbetreiber angeboten wurde.
 (2) Durch den Kapazitätsumwandlungsdienst wird es Netzbenutzern ermöglicht, jenen Teil der gebündelt erworbenen frei zuordenbaren Ein- oder Ausspeisekapazität an den Fernleitungsnetzbetreiber zurück zu übertragen, welcher doppelt gekauft wurde. Hierbei wird den Netzbenutzern das Entgelt für die doppelt gekaufte, gebündelt erworbene frei zuordenbare Ein- oder Ausspeisekapazität nicht verrechnet. Auktionsaufschläge, die bei der Buchung der doppelt gekauften, gebündelt erworbenen frei zuordenbaren Ein- oder Ausspeisekapazität zur Anwendung kamen sowie eine positive Tarifdifferenz im Falle einer Höherwertigkeit der doppelt gekauften Ein- oder Ausspeisekapazität sind jedoch weiterhin von den Netzbenutzern, welche den Kapazitätsumwandlungsdienst nutzen, zu entrichten.
 (3) Netzbenutzer haben spätestens fünf Arbeitstage nach der gebündelten Buchung von frei zuordenbarer Ein- oder Ausspeisekapazität dem Fernleitungsnetzbetreiber die Inanspruchnahme des Kapazitätsumwandlungsdienstes anzuzeigen. Die Fernleitungsnetzbetreiber veröffentlichen zu diesem Zweck ein Standardformular auf ihrer Website. Die Fernleitungsnetzbetreiber haben spätestens drei Arbeitstage nach Erhalt der Anzeige des Netzbenutzers die Inanspruchnahme des Kapazitätsumwandlungsdiensts zu bestätigen.
 (4) Wird neu zu schaffende Kapazität in Angebotsstufen (Offer Levels) im Rahmen von Auktionen gemäß Art. 29 und Art. 30 der Verordnung (EU) Nr. 2017/459 angeboten, kann die Möglichkeit zur Inanspruchnahme des Kapazitätsumwandlungsdienstes für diese Auktionen vom Fernleitungsnetzbetreiber ausgeschlossen werden, wenn zu erwarten ist, dass durch Inanspruchnahme ein positives Ergebnis der Wirtschaftlichkeitsprüfung nachträglich zu einem negativen Ergebnis führen könnte. Die Fernleitungsnetzbetreiber haben der Regulierungsbehörde den Ausschluss der Möglichkeit zur Inanspruchnahme des Kapazitätsumwandlungsdienstes mindestens vier Wochen vor Veröffentlichung der Auktion anzuzeigen.
-(5) Der Kapazitätsumwandlungsdienst kann nur für jene Verträge über nicht korrespondierende ungebündelte feste Ein- oder Ausspeisekapazität in Anspruch genommen werden, die vor dem Inkrafttreten der GMMO-VO Novelle 2017, BGBl. II Nr. 236/2017, abgeschlossen wurden.
+(5) Der Kapazitätsumwandlungsdienst kann nur für jene Verträge über nicht korrespondierende ungebündelte feste Ein- oder Ausspeisekapazität in Anspruch genommen werden, die vor dem Inkrafttreten der GMMO-VO Novelle 2017, BGBl. II Nr. 236/2017, abgeschlossen wurden. Der Kapazitätsumwandlungsdienst kann nicht für Kapazitäten in Anspruch genommen werden, für die bereits der Kapazitätstausch gemäß § 6a in Anspruch genommen wurde.
+
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40269373","since":"2025-05-22","amended_by":"BGBl. II Nr. 91/2025"} -->
+
+**Kapazitätstausch („Reshuffling“)**
+§ 6a. (1) Fernleitungsnetzbetreiber haben Netzbenutzern, die feste frei zuordenbare oder dynamisch zuordenbare Ein- oder Ausspeisekapazität an einem Buchungspunkt aus Verträgen mit einer Laufzeit von einem Jahr oder länger halten, einen Kapazitätstauschdienst anzubieten. Der Kapazitätstauschdienst kann nur im Netz desselben Fernleitungsnetzbetreibers auf der Fernleitungsebene durchgeführt werden.
+(2) Durch den Kapazitätstausch wird es Netzbenutzern, die feste frei zuordenbare oder dynamisch zuordenbare Ein- oder Ausspeisekapazität an einem Buchungspunkt im Netz eines Fernleitungsnetzbetreibers aus Verträgen mit einer Laufzeit von einem Jahr oder länger halten, ermöglicht, neue Kapazitätsbuchungen von festen frei zuordenbaren Jahres-, Quartals- oder Monats-Kapazitätsprodukten im Netz des Fernleitungsnetzbetreibers wertmäßig für die Dauer dieser neuen Kapazitätsbuchungen auf den bestehenden Vertrag anzurechnen und in diesem Umfang die entsprechende Kapazität an den Fernleitungsnetzbetreiber rückzuübertragen. Auktionsaufschläge, die bei der Buchung von festen frei zuordenbaren Ein- oder Ausspeisekapazität zur Anwendung kamen sowie Aufschläge gemäß § 3 Abs. 9 und 9a der Gas-Systemnutzungsentgelte-Verordnung 2013 (GSNE-VO 2013) sind jedoch von den Netzbenutzern, welche den Kapazitätstauschdienst nutzen, zu entrichten und sind in der vorstehenden Berechnung nicht anzusetzen.
+(3) Der Kapazitätstauschdienst kann nur beim Erwerb von festen frei zuordenbaren Jahres-, Quartals- oder Monats-Kapazitätsprodukten in Anspruch genommen werden. Bei Jahreskapazitätsprodukten ist ein Kapazitätstausch nur für das erste Gasjahr möglich.
+(4) Netzbenutzer haben spätestens fünf Arbeitstage nach der Buchung von festen frei zuordenbaren Quartals- oder Monats-Kapazitätsprodukten an Ein- oder Ausspeisepunkten des Marktgebietes Ost auf der Fernleitungsebene dem Fernleitungsnetzbetreiber die Inanspruchnahme des Kapazitätstauschdienstes anzuzeigen. Der Fernleitungsnetzbetreiber veröffentlicht zu diesem Zweck ein Standardformular auf seiner Website. Der jeweilige Fernleitungsnetzbetreiber hat spätestens drei Arbeitstage nach Erhalt der Anzeige des Netzbenutzers die Inanspruchnahme des Kapazitätstauschdienstes zu bestätigen.
+(5) Der Kapazitätstauschdienst kann nicht für Kapazitäten in Anspruch genommen werden, für die bereits der Kapazitätsumwandlungsdienst gemäß § 6 in Anspruch genommen wurde.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40220326","since":"2022-10-01"} -->
@@ -148,21 +158,23 @@ language_status: "official"
 (4) An Grenzkopplungspunkten im Verteilernetz, über die Teile des Marktgebiets ausschließlich durch ein benachbartes Marktgebiet aufgespeist werden, bucht der MVGM die erforderlichen Kapazitäten.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40220333","since":"2020-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40269359","since":"2025-05-22","amended_by":"BGBl. II Nr. 91/2025"} -->
 
 **3. Abschnitt**
 **Gesonderte Regelungen zum Netzzugang für Speicherunternehmen, Produzenten und Erzeuger von erneuerbaren Gasen**
 **Gesonderte Regelungen zum Netzzugang für Speicherunternehmen**
-§ 14. (1) Speicherunternehmen vereinbaren einmal jährlich für das jeweils folgende Kalenderjahr mit dem Netzbetreiber, an dessen Netz die Speicheranlage angeschlossen ist (oder angeschlossen werden soll), die für die Ein- und Ausspeicherung maximal erforderliche Kapazität. Die Netzbetreiber sind verpflichtet, die zuletzt gebuchte feste Kapazität bzw. Standardkapazität für das Folgejahr dauerhaft vorzuhalten. Kommen Speicherunternehmen der Aufforderung der Netzbetreiber zur Kapazitätsbuchung nicht innerhalb der von den Netzbetreibern gesetzten angemessenen Frist nach, ist die zuletzt gebuchte Kapazität des jeweiligen Speicherunternehmens für das Folgejahr zugrunde zu legen. Eine Reduktion von mehr als zehn Prozent der jährlichen Buchung von fester Kapazität bzw. Standardkapazität gegenüber der zwischen dem Speicherunternehmen und dem Netzbetreiber für das betroffene Jahr vereinbarten festen Kapazität bzw. Standardkapazität ist nur in jenem Umfang möglich, in dem diese feste Kapazität bzw. Standardkapazität im Marktgebiet wirtschaftlich gleichwertig vermarktet werden kann. Die Reduktion der jährlichen Buchung von unterbrechbarer Kapazität gegenüber der zwischen dem Speicherunternehmen und dem Netzbetreiber für das betroffene Jahr vereinbarten unterbrechbaren Kapazität ist nicht durch die Bedingung einer wirtschaftlich gleichwertigen Vermarktung im Marktgebiet limitiert. Bei ausschließlich von einem einzelnen Speicherunternehmen initiiertem Kapazitätserweiterungsprojekt ist eine Reduktion der jährlichen Buchung nur nach Maßgabe des Kapazitätserweiterungsvertrags möglich. Eine Erhöhung der jährlichen Buchung gegenüber der bisher erforderlichen Kapazität ist im Wege des Netzzugangsantrags gemäß § 11 möglich. Kapazitätserhöhungen von bestehenden Buchungen für die Dauer von mindestens einem Monat bis zu zwei Jahren erhöhen nicht die Berechnungsgrundlage für die maximal mögliche jährliche Reduktion der Buchung, sind jedoch von den Netzbetreibern dementsprechend nicht dauerhaft vorzuhalten.
-(2) Abweichend von Abs. 1 können Speicherunternehmen mit dem Netzbetreiber, an dessen Netz die Speicheranlage angeschlossen ist (oder angeschlossen werden soll), die für die Ein- und Ausspeicherung maximal erforderliche Kapazität für eine Mindestdauer von jeweils 15 Jahren vereinbaren. Die Verpflichtung zur Vorhaltung der gebuchten festen Kapazität bzw. Standardkapazität endet mit Ablauf der Vertragsdauer, wenn nicht bis drei Jahre vor Ablauf eine Vereinbarung über die danach vorzuhaltende feste Kapazität bzw. Standardkapazität getroffen wird. Eine Reduktion der Buchung gegenüber der für die Vertragsdauer vereinbarten festen Kapazität bzw. Standardkapazität ist nur in jenem Umfang möglich, in dem diese feste Kapazität bzw. Standardkapazität im Marktgebiet wirtschaftlich gleichwertig vermarktet werden kann. Bei ausschließlich von einem einzelnen Speicherunternehmen initiierten Kapazitätserweiterungsprojekt ist eine Reduktion der Buchung nur nach Maßgabe des Kapazitätserweiterungsvertrags möglich. Eine Erhöhung der Buchung gegenüber der vorgehaltenen Kapazität ist im Wege des Netzzugangsantrags für die Vertragsdauer der vorgehaltenen Kapazität gemäß § 11 möglich. Kapazitätserhöhungen von bestehenden Buchungen für die Dauer von mindestens einem Monat bis zu zwei Jahren erhöhen nicht die Berechnungsgrundlage für die maximal mögliche jährliche Reduktion der Buchung, sind jedoch von den Netzbetreibern dementsprechend nicht dauerhaft vorzuhalten.
+§ 14. (1) Speicherunternehmen vereinbaren einmal jährlich für das jeweils folgende Kalenderjahr mit dem Netzbetreiber, an dessen Netz die Speicheranlage angeschlossen ist (oder angeschlossen werden soll), die für die Ein- und Ausspeicherung maximal erforderliche Kapazität. Die Netzbetreiber sind verpflichtet, die zuletzt gebuchte feste Kapazität bzw. Standardkapazität für das Folgejahr dauerhaft vorzuhalten. Kommen Speicherunternehmen der Aufforderung der Netzbetreiber zur Kapazitätsbuchung nicht innerhalb der von den Netzbetreibern gesetzten angemessenen Frist nach, ist die zuletzt gebuchte Kapazität des jeweiligen Speicherunternehmens für das Folgejahr zugrunde zu legen. Eine Reduktion von mehr als zehn Prozent der jährlichen Buchung von fester Kapazität bzw. Standardkapazität gegenüber der zwischen dem Speicherunternehmen und dem Netzbetreiber für das betroffene Jahr vereinbarten festen Kapazität bzw. Standardkapazität ist nur in jenem Umfang möglich, in dem diese feste Kapazität bzw. Standardkapazität im Marktgebiet wirtschaftlich gleichwertig vermarktet werden kann. Die Reduktion der jährlichen Buchung von unterbrechbarer Kapazität gegenüber der zwischen dem Speicherunternehmen und dem Netzbetreiber für das betroffene Jahr vereinbarten unterbrechbaren Kapazität ist nicht durch die Bedingung einer wirtschaftlich gleichwertigen Vermarktung im Marktgebiet limitiert. Bei ausschließlich von einem einzelnen Speicherunternehmen initiiertem Kapazitätserweiterungsprojekt ist eine Reduktion der jährlichen Buchung nur nach Maßgabe des Kapazitätserweiterungsvertrags möglich. Eine unterjährige Erhöhung der jährlichen Buchung gegenüber der bisher erforderlichen Kapazität hat für ganze Kalendermonate zu erfolgen und ist im Wege des Netzzugangsantrags gemäß § 11 möglich. Kapazitätserhöhungen von bestehenden Buchungen für die Dauer von mindestens einem Monat bis zu zwei Jahren erhöhen nicht die Berechnungsgrundlage für die maximal mögliche jährliche Reduktion der Buchung, sind jedoch von den Netzbetreibern dementsprechend nicht dauerhaft vorzuhalten. Bei Kapazitätserhöhungen mit einer durchgehenden Dauer von mehr als zwei Jahren erhöht sich die vom Netzbetreiber dauerhaft vorzuhaltende feste Kapazität bzw. Standardkapazität für das Folgejahr im gleichen Ausmaß.
+(1a) Netzzugangsverträge gemäß Abs. 1 können im Fall der dauerhaften Stilllegung der Speicheranlage durch das Speicherunternehmen oder einer dauerhaften Trennung der Anschlussleitung durch den Anschlussnetzbetreiber mit dem der Stilllegung bzw. Trennung folgenden Monatsletzten und danach unter Einhaltung einer einmonatigen Frist jeweils zum Monatsletzten beendet werden.
+(2) Abweichend von Abs. 1 können Speicherunternehmen mit dem Netzbetreiber, an dessen Netz die Speicheranlage angeschlossen ist (oder angeschlossen werden soll), die für die Ein- und Ausspeicherung maximal erforderliche Kapazität für eine Mindestdauer von jeweils 15 Jahren vereinbaren. Die Verpflichtung zur Vorhaltung der gebuchten festen Kapazität bzw. Standardkapazität endet mit Ablauf der Vertragsdauer, wenn nicht bis drei Jahre vor Ablauf eine Vereinbarung über die danach vorzuhaltende feste Kapazität bzw. Standardkapazität getroffen wird. Eine Reduktion der Buchung gegenüber der für die Vertragsdauer vereinbarten festen Kapazität bzw. Standardkapazität ist nur in jenem Umfang möglich, in dem diese feste Kapazität bzw. Standardkapazität im Marktgebiet wirtschaftlich gleichwertig vermarktet werden kann. Bei ausschließlich von einem einzelnen Speicherunternehmen initiierten Kapazitätserweiterungsprojekt ist eine Reduktion der Buchung nur nach Maßgabe des Kapazitätserweiterungsvertrags möglich. Eine Erhöhung der Buchung gegenüber der vorgehaltenen Kapazität ist im Wege des Netzzugangsantrags für die Vertragsdauer der vorgehaltenen Kapazität gemäß § 11 möglich.
 (3) Die Bestimmungen gemäß §§ 11 und 12 gelten sinngemäß auch für Speicherunternehmen, deren Speicheranlagen an ein Fernleitungsnetz angeschlossen sind.
 (4) MVGM und Speicherunternehmen, deren Speicheranlagen an ein Verteilernetz angeschlossen sind, haben die für die operative Abwicklung notwendigen Rechte und Pflichten in Verträgen zu vereinbaren.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40220334","since":"2022-10-01"} -->
+<!-- {"label":"§ 15","id":"NOR40269360","since":"2025-05-22","amended_by":"BGBl. II Nr. 91/2025"} -->
 
 **Gesonderte Regelungen zum Netzzugang für Produzenten und Erzeuger von erneuerbaren Gasen**
 § 15. (1) Produzenten und Erzeuger von erneuerbaren Gasen vereinbaren einmal jährlich für das jeweils folgende Kalenderjahr mit dem Netzbetreiber an deren Netz deren Anlage angeschlossen ist (bzw. angeschlossen werden soll) die maximal für die Produktion erforderliche Kapazität. Die Netzbetreiber sind verpflichtet, die zuletzt gebuchte Kapazität für das Folgejahr dauerhaft vorzuhalten. Kommen Produzenten und Erzeuger von erneuerbaren Gasen der Aufforderung der Netzbetreiber zur Kapazitätsbuchung nicht innerhalb der von den Netzbetreibern gesetzten angemessenen Frist nach, ist die zuletzt gebuchte Kapazität des jeweiligen Produzenten bzw. Erzeugers von erneuerbaren Gasen für das Folgejahr zugrunde zu legen. Eine Reduktion von mehr als zehn Prozent der jährlichen Buchung gegenüber der dauerhaft erforderlichen Kapazität ist nur in jenem Umfang möglich, in dem diese Kapazität im Marktgebiet wirtschaftlich gleichwertig vermarktet werden kann. Die Reduktionsbeschränkung gilt für die für Produktion bzw. Erzeugung vorgehaltene Kapazität von mehr als 10.000 kWh/h. Eine Erhöhung der jährlichen Buchung gegenüber der bisher erforderlichen Kapazität ist im Wege des Netzzugangsantrags gemäß § 11 möglich. Kapazitätserhöhungen von bestehenden Buchungen für die Dauer von mindestens einem Monat bis zu zwei Jahren erhöhen nicht die Berechnungsgrundlage für die maximal mögliche jährliche Reduktion der Buchung, sind jedoch von den Netzbetreibern dementsprechend nicht dauerhaft vorzuhalten.
+(1a) Netzzugangsverträge gemäß Abs. 1 können im Fall der dauerhaften Stilllegung der Anlage durch Produzenten und Erzeuger von erneuerbaren Gasen oder einer dauerhaften Trennung der Anschlussleitung durch den Anschlussnetzbetreiber mit dem der Stilllegung bzw. Trennung folgenden Monatsletzten und danach unter Einhaltung einer einmonatigen Frist jeweils zum Monatsletzten beendet werden.
 (2) MVGM und Produzenten sowie Erzeuger von erneuerbaren Gasen, deren Anlagen an ein Verteilernetz angeschlossen sind, haben die für die operative Abwicklung notwendigen Rechte und Pflichten in Verträgen zu vereinbaren.
 
 ## § 16
@@ -212,6 +224,16 @@ Hat ein Netzbenutzer seine gebuchte Kapazität mehreren Bilanzgruppen bzw. Sub-B
 (3) Bilanzgruppenverantwortliche haben bei den ihrer Bilanzgruppe zugeordneten Ein- und Ausspeisemengen durch entsprechende Prognosen sowie geeignete Maßnahmen innerhalb der Bilanzierungsperiode für einen bestmöglichen Ausgleich zu sorgen. Der Bilanzgruppenverantwortliche trägt gegenüber der Bilanzierungsstelle die wirtschaftliche Verantwortung für seine Bilanzgruppe bzw. seinen Bilanzgruppen.
 (4) Die Marktgebietsbilanzierung ist jeweils pro Bilanzgruppe für alle nominierten sowie gemessenen Gasmengen im Marktgebiet abzuwickeln und erfolgt in Energieeinheiten (kWh). Die Bilanzierungsperiode (Messperiode) im Marktgebiet ist der Gastag.
 (5) Der Handel im Marktgebiet, einschließlich der Übertragung von Gasmengen zwischen Bilanzgruppen, ist nur am Virtuellen Handelspunkt möglich. Ein Handel nach Ende der Bilanzierungsperiode ist nicht zulässig.
+
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR40269374","since":"2025-05-22","amended_by":"BGBl. II Nr. 91/2025"} -->
+
+**Bilanzgruppe zur Abwicklung von Solidaritätslieferungen**
+§ 18a. (1) Die von einem Mitgliedsstaat nach Art. 3 Abs. 2 Verordnung (EU) 2017/1938 zur Abwicklung der Solidaritätslieferungen betrauten Stelle hat im Marktgebiet eine Bilanzgruppe zur Abwicklung von Solidaritätslieferungen (BG-S) einzurichten. Für die Bilanzgruppe zur Abwicklung von Solidaritätslieferungen sind die Regelungen des § 90 bis § 94 GWG 2011 sinngemäß anzuwenden.
+(2) Für die Abwicklung von Solidaritätslieferungen ist eine gesonderte Bilanzgruppe zur Abwicklung von Solidaritätslieferungen (BG-S) einzurichten. Die Tätigkeit eines Bilanzgruppenverantwortlichen für eine Bilanzgruppe zur Abwicklung von Solidaritätsmaßnahmen (BGS) nach Abs. 2 Z 1 bedarf keiner Genehmigung gemäß § 93 GWG 2011.
+(3) Über die Bilanzgruppe zur Abwicklung von Solidaritätslieferungen können ausschließlich Solidaritätslieferungen im Rahmen einer Solidaritätsanfrage nach Art. 13 Abs. 3 Verordnung (EU) 2017/1938 abgewickelt werden. Der Bilanzgruppe zur Abwicklung von Solidaritätslieferungen können keine anderen Bilanzgruppenmitglieder zugeordnet werden. Für Solidaritätslieferungen sind dem solidaritätsanfordernden Mitgliedstaat im Sinne des Art. 13 Abs 3 Verordnung (EU) 2017/1938 nur Gasmengen auf Basis der Instrumente des § 28 Abs. 2 Z 2 und Z 3 anzubieten.
+(4) Für die Bilanzgruppe zur Abwicklung von Solidaritätslieferungen kommen in Bezug auf die Bilanzierungsumlage, das Clearingentgelt, die Hinterlegung von Sicherheiten und die Bonitätsprüfung gesonderte Reglungen zur Anwendung. Das Prozedere und die entsprechenden Regelungen sind in den Allgemeinen Bedingungen für Solidaritätsmaßnahmen der Bilanzierungsstelle festzulegen.
+(5) Die Regelungen des § 31 und § 31a für die Bilanzgruppe zur Abwicklung von Solidaritätslieferungen gelten sinngemäß, wobei im Solidaritätsfall die Maßnahmen nach § 31 und § 31a vom MVGM auch bei stündlichen Unausgeglichenheiten getroffen werden können, sofern die Netzstabilität gefährdet ist.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40255685","since":"2023-10-01","amended_by":"BGBl. II Nr. 270/2023"} -->
@@ -413,7 +435,7 @@ die Netzstabilität gefährden.
 (3) Sofern für ein Marktgebiet die Notfallstufe im Sinne des Art. 11 Abs. 1 lit. c der Verordnung (EU) 2017/1938 ausgerufen wurde, hat der MVGM nach Ausnutzung des Netzpuffers freie Speicherkapazitäten, die für die Beschaffung der strategischen Gasreserve gemäß § 18a GWG 2011 zur Verfügung stehen, zur Netzpufferung heranzuziehen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40255690","since":"2023-10-01","amended_by":"BGBl. II Nr. 270/2023"} -->
+<!-- {"label":"§ 32","id":"NOR40269362","since":"2025-05-22","amended_by":"BGBl. II Nr. 91/2025"} -->
 
 **5. Abschnitt**
 **Informationsbereitstellung und Transparenz**
@@ -426,7 +448,7 @@ die Netzstabilität gefährden.
 - 2. die Übermittlung der Nominierung für Ein- und Ausspeisemengen an das jeweilige Speicherunternehmen;
 - 3. die Übermittlung der Nominierung für Einspeisemengen aus Erdgas-Produktionsanlagen an den jeweiligen Produzenten;
 - 4. die Übermittlung von Handelsnominierungen an den Betreiber des Virtuellen Handelspunktes;
-- 5. die Übermittlung von Großabnehmerfahrplänen für Endverbraucher, die mit dem Netzbetreiber eine vertragliche Höchstleistung von mehr als 50.000 kWh/h je Zählpunkt vereinbart haben, an den MVGM. Diese werden primär für Zwecke der Netzsteuerung benötigt und sind daher disaggregiert pro Endverbraucher auszuweisen;
+- 5. die Übermittlung von Großabnehmerfahrplänen für Endverbraucher, die mit dem Netzbetreiber eine vertragliche Höchstleistung von mehr als 50.000 kWh/h je Zählpunkt vereinbart haben, an den MVGM. Diese werden primär für Zwecke der Netzsteuerung benötigt und sind daher disaggregiert pro Endverbraucher auszuweisen. In Abstimmung mit dem MVGM können mehrere Zählpunkte eines Endverbrauchers in Summe gemeldet werden, sofern diese netztechnisch direkt im Netz des betreffenden Netzbetreibers miteinander verbunden sind;
 - 6. die Übermittlung von Fahrplänen für Endverbraucher, die mit dem Netzbetreiber eine vertragliche Höchstleistung größer 25.000 kWh/h je Ausspeise‐ bzw. Zählpunkt und gemäß § 21 Abs. 6 das stündliche Profil der Messwerte als bilanzierungsrelevante Allokation vereinbart haben, je Ausspeise‐ bzw. Zählpunkt an den MVGM.
 (4) Die Datenbereitstellung des Versorgers beinhaltet insbesondere
 - 1. die Erstellung der Verbrauchsprognose der ihm zugeordneten SLP-Kunden unter Berücksichtigung von Abs. 10 Z 4;
@@ -441,8 +463,8 @@ die Netzstabilität gefährden.
 - 7. die Übermittlung von online gemessenen Durchfluss- und Druckwerten pro Grenzkopplungspunkt des Marktgebietes an den MVGM.
 (6) Die Datenbereitstellung der Speicherunternehmen beinhaltet insbesondere
 - 1. die Übermittlung der allokierten Ein- bzw. Ausspeichermengen je Bilanzgruppe in Form von Stundenzeitreihen an die Bilanzierungsstelle und den MVGM, soweit § 46 Abs. 5 nichts anderes bestimmt;
-- 2. die Übermittlung der allokierten Ein- bzw. Ausspeichermengen als Summen-Stundenzeitreihe pro Ein- und Ausspeisepunkt der Speicheranlagen, an den MVGM für Speicheranlagen im Verteilergebiet bzw. den Fernleitungsnetzbetreiber für Speicheranlagen im Fernleitungsnetz;
-- 3. die Übermittlung der Informationen über die ein- und ausgespeisten Mengen und die verfügbare Kapazität sowie über das Arbeitsgasvolumen je Speicheranlage auf täglicher Basis an den MVGM;
+- 2. die Übermittlung der allokierten Ein- bzw. Ausspeichermengen auf täglicher Basis als Summen-Stundenzeitreihe pro Ein- und Ausspeisepunkt der Speicheranlagen und, sofern die Speicheranlage an mehrere Marktgebiete angeschlossen ist, getrennt je Marktgebiet, an den MVGM für Speicheranlagen im Verteilergebiet bzw. an den MVGM und an den Fernleitungsnetzbetreiber für Speicheranlagen im Fernleitungsnetz;
+- 3. die Übermittlung der Informationen über die physisch in das oder aus dem Marktgebiet Ost ein- und ausgespeisten Mengen jeweils je Marktgebiet und die verfügbare Kapazität sowie über das Arbeitsgasvolumen und den Speicherfüllstand je Speicheranlage auf täglicher Basis als Stundenzeitreihe an den MVGM;
 - 4. die Übermittlung der für die laufende Simulation und Interpretation von Brennwerten gemäß Abs. 10 Z 6 erforderlichen Informationen zu Brennwertmessungen von Ein- und Ausspeisungen von bzw. zu Speicheranlagen in Kooperation mit Verteilernetzbetreibern in erforderlicher Granularität und Taktung an den MVGM.
 (7) Die Datenbereitstellung der Produzenten von Erdgas beinhaltet insbesondere
 - 1. die Übermittlung der allokierten Produktionsmengen je Bilanzgruppe in Form von Stundenzeitreihen an die Bilanzierungsstelle und den MVGM, soweit § 46 Abs. 5 nichts anderes bestimmt;
@@ -473,7 +495,7 @@ die Netzstabilität gefährden.
 - 8. die Übermittlung von Nominierungen der Netzkopplungspunkte Fernleitung/Verteilergebiet an die Fernleitungsnetzbetreiber.
 (11) Die Datenbereitstellung der Bilanzierungsstelle beinhaltet insbesondere
 - 1. die Übermittlung der standardisierten Lastprofile an die Verteilernetzbetreiber und an den MVGM;
-- 2. die tägliche Übermittlung jener aggregierten Allokationsdaten und Mengensalden je Bilanzgruppe an den MVGM, die dieser für die Informationsbereitstellung gemäß §§ 33 und 34 benötigt, soweit § 46 Abs. 5 nichts anderes bestimmt. Bilanzierungsstelle und MVGM haben durch entsprechende Koordination auf eine möglichst effiziente und nutzerfreundliche Bereitstellung dieser Daten hinzuwirken;
+- 2. die tägliche Übermittlung jener aggregierten Allokationsdaten und Mengensalden je Bilanzgruppe sowie Mengen- und Preisinformationen zu Abrufen physikalischer Ausgleichsenergie an den MVGM, die dieser für die Informationsbereitstellung gemäß §§ 33 und 34 benötigt, soweit § 46 Abs. 5 nichts anderes bestimmt. Bilanzierungsstelle und MVGM haben durch entsprechende Koordination auf eine möglichst effiziente und nutzerfreundliche Bereitstellung dieser Daten hinzuwirken;
 - 3. die tägliche Übermittlung der Ausgleichsenergiepreise gemäß § 22, des Kostenbeitrags zur untertätigen Strukturierung gemäß § 23 sowie der Höhe der Bilanzierungsumlage und des Stands des Neutralitätskontos gemäß § 25 jeweils für den Vortag an den MVGM.
 (12) Die Datenbereitstellung des unmittelbaren Bilanzgruppenmitglieds beinhaltet insbesondere die Übermittlung von Daten gemäß § 19 Abs. 4 Z 1.
 
@@ -497,7 +519,7 @@ die Netzstabilität gefährden.
 (6) In Ergänzung zur Veröffentlichung auf der webbasierten Plattform gemäß Abs. 1 bis 5 stellt der MVGM diese Information den Bilanzgruppenverantwortlichen und Versorgern auf deren Wunsch auch im Wege einer automationsunterstützten, elektronischen Datenübertragung zur Verfügung. Dafür gilt § 35 sinngemäß.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40255691","since":"2024-01-01","amended_by":"BGBl. II Nr. 270/2023"} -->
+<!-- {"label":"§ 34","id":"NOR40269363","since":"2025-05-22","amended_by":"BGBl. II Nr. 91/2025"} -->
 
 **Transparenzinformationen zum Marktgebietsstatus**
 § 34. (1) Der MVGM veröffentlicht aggregierte Informationen zum Marktgebietsstatus auf einer webbasierten Plattform. Diese umfassen insbesondere
@@ -505,7 +527,7 @@ die Netzstabilität gefährden.
 - 2. die tägliche Veröffentlichung der Ausgleichsenergiepreise gemäß § 22, des Kostenbeitrags zur untertätigen Strukturierung gemäß § 23 sowie der Höhe der Neutralitätsumlage und des Stands des Neutralitätskontos sowie der Neutralitätsumlage gemäß § 25 jeweils für den Vortag;
 - 3. die stündliche Veröffentlichung der für das Marktgebiet aggregierten Daten über den nutzbaren Netzpuffer sowie die Höhe der tatsächlichen Netzpufferung (Linepack) in Relation zu den vom MVGM definierten Grenzen der Netzpufferung gemäß § 27;
 - 4. die stündliche Veröffentlichung des Marktgebietssaldos als Aggregat der Informationen gemäß § 33 Abs. 2;
-- 5. die tägliche Veröffentlichung der allokierten, aggregierten Verbräuche von Endverbrauchern im Marktgebiet getrennt für die Endverbraucher mit zugeordnetem Standardlastprofil, Endverbraucher mit vertraglicher Höchstleistung bis zu 300.000 kWh/h je Ausspeise- bzw. Zählpunkt bzw. Endverbraucher mit vertraglicher Höchstleistung über 300.000 kWh/h je Ausspeise- bzw. Zählpunkt. Die veröffentlichten, aggregierten Werte sind nach Vorliegen von aktualisierten bzw. abrechnungsrelevanten Allokationen entsprechend zu korrigieren. Bei Allokationen für Endverbraucher mit zugeordneter Standardlast ist dabei die Differenz zwischen den Allokationen gemäß § 32 Abs. 9 Z 7 und 8 je Netzbetreiber und SLP-Typ auf täglicher Basis auszuweisen;
+- 5. die tägliche Veröffentlichung der allokierten, aggregierten Verbräuche von Endverbrauchern im Marktgebiet getrennt für die Endverbraucher gemäß § 21 Abs. 5, Abs. 6 und Abs. 7. Die veröffentlichten, aggregierten Werte sind nach Vorliegen von aktualisierten bzw. abrechnungsrelevanten Allokationen entsprechend zu korrigieren. Bei Allokationen für Endverbraucher mit zugeordneter Standardlast ist dabei die Differenz zwischen den Allokationen gemäß § 32 Abs. 9 Z 7 und 8 je Netzbetreiber und SLP-Typ auf täglicher Basis auszuweisen;
 - 6. die Veröffentlichung aller relevanten Kapazitätsdaten an den Ein- und Ausspeisepunkten des Marktgebietes gemäß § 32 Abs. 5 Z 3 jeweils für den vorherigen Gastag;
 - 7. die Veröffentlichung der Speicherinformationsdaten gemäß § 32 Abs. 6 Z 3 jeweils für den vorherigen Gastag;
 - 8. die Veröffentlichung einer aktuellen Liste der registrierten Bilanzgruppen und der zugehörigen Bilanzgruppenverantwortlichen;
@@ -524,15 +546,15 @@ die Netzstabilität gefährden.
 (6) Sofern ein Online-Austausch von Daten vorgesehen ist, erfolgt dieser auf Basis einer zwischen den involvierten Marktteilnehmern abzustimmenden Spezifikation.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40220355","since":"2022-10-01"} -->
+<!-- {"label":"§ 36","id":"NOR40269364","since":"2025-05-22","amended_by":"BGBl. II Nr. 91/2025"} -->
 
 **Regelungen für standardisierte Lastprofile**
 § 36. (1) Die Erstellung der SLP-Verbrauchsprognosen erfolgt unter Berücksichtigung von § 32 Abs. 9 Z 2 in Kooperation zwischen MVGM und dem jeweiligen Verteilernetzbetreiber. Dabei sind die gemäß § 32 Abs. 11 Z 1 von der Bilanzierungsstelle übermittelten standardisierten Lastprofile und eine geeignete Temperaturprognose heranzuziehen.
 (2) Die Übermittlung der SLP-Verbrauchsprognose als Stundenzeitreihe gemäß § 32 Abs. 10 Z 4 für den jeweiligen Folgetag erfolgt bis 12.00 Uhr des jeweiligen Gastages.
-(3) Die SLP-Verbrauchsprognose gemäß Abs. 2 ist anhand aktueller Temperaturprognosen innerhalb des Gastages dreimal täglich vor 24.00 Uhr zu aktualisieren, wobei die erste Aktualisierung vor 12.00 Uhr des jeweiligen Gastages erfolgt.
+(3) Die SLP-Verbrauchsprognose gemäß Abs. 2 ist anhand aktueller Temperaturprognosen innerhalb des Gastages stündlich zu aktualisieren, wobei die erste Aktualisierung vor 12.00 Uhr des jeweiligen Gastages erfolgt.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40238005","since":"2022-10-01","amended_by":"BGBl. II Nr. 398/2021"} -->
+<!-- {"label":"§ 37","id":"NOR40269365","since":"2025-05-22","amended_by":"BGBl. II Nr. 91/2025"} -->
 
 **5. Teil**
 **Registrierung im Marktgebiet**
@@ -545,7 +567,7 @@ die Netzstabilität gefährden.
 (7) Der Bilanzgruppenverantwortliche hat vor Aufnahme der operativen Tätigkeit gegenüber seinen Vertragspartnern nachzuweisen, dass er jederzeit den Datenaustausch und die Nominierungsabwicklung auf Basis der festgelegten Formate, Schnittstellen, Kommunikationswege, Sicherheitsstandards und Inhalte sicherstellen kann. Der MVGM koordiniert dazu einen Testlauf mit den jeweiligen Vertragspartnern im Marktgebiet.
 (8) Der MVGM hat nach Vorliegen aller notwendigen Verträge und Unterlagen sowie Schaffung aller Voraussetzungen gemäß Abs. 6 der Regulierungsbehörde schriftlich mitzuteilen, dass die Voraussetzungen für die Aufnahme der Tätigkeit als Bilanzgruppenverantwortlicher erfüllt sind.
 (9) Fällt einer der vom Bilanzgruppenverantwortlichen gemäß Abs. 2 abzuschließenden Verträge nachträglich weg, so sind gemäß § 94 GWG 2011 die Voraussetzungen für die operative Tätigkeit des Bilanzgruppenverantwortlichen nicht mehr gegeben. Darüber hat der jeweilige Vertragspartner jeweils die Regulierungsbehörde, die Bilanzierungsstelle, den MVGM sowie den Betreiber des Virtuellen Handelspunktes unverzüglich zu verständigen.
-(10) Versorger haben sich beim MVGM zu registrieren und laufend deren Zuordnung zu Bilanzgruppen aktualisiert zu halten.
+(10) Versorger haben sich beim MVGM zu registrieren und laufend deren Zuordnung zu Bilanzgruppen aktualisiert zu halten. Fehlt die gültige Zuordnung zu einer aktiven Bilanzgruppe, sind dem betroffenen Versorger keine Verbrauchswerte mehr zuzuordnen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40220357","since":"2022-10-01"} -->
@@ -651,7 +673,7 @@ Diese Einrichtung ist im Zuge einer nachgelagerten Detaillierung der Information
 (8) Endverbraucher mit einer vertraglich vereinbarten Höchstleistung von mehr als 50.000 kWh/h haben sich ab dem 1. Oktober 2022, Endverbraucher mit einer vertraglich vereinbarten Höchstleistung von mehr als 10.000 kWh/h bis 50.000 kWh/h haben sich ab dem 1. November 2022 gemäß § 30 Abs. 2 zu registrieren.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40255694","since":"2024-01-01","amended_by":"BGBl. II Nr. 270/2023"} -->
+<!-- {"label":"§ 47","id":"NOR40269371","since":"2025-05-22","amended_by":"BGBl. II Nr. 91/2025"} -->
 
 **Inkrafttreten**
 § 47. (1) Diese Verordnung tritt, soweit Abs. 2 bis 5 nichts anderes bestimmt, mit Beginn des Gastages 1. Oktober 2022 in Kraft. Gleichzeitig tritt die GMMO-VO 2012 außer Kraft.
@@ -660,9 +682,10 @@ Diese Einrichtung ist im Zuge einer nachgelagerten Detaillierung der Information
 (4) § 24 Abs. 6 tritt mit dem der Novelle BGBl. II Nr. 398/2021 folgenden Gastag in Kraft. Für den Bilanzgruppenkoordinator gilt diese Bestimmung sinngemäß bis zum Abschluss des letzten zweiten Clearings gemäß § 46 Abs. 1.
 (5) § 2 Abs. 1 Z 2 und § 32 Abs. 5 Z 7, in der Fassung der Verordnung BGBl. II Nr. 179/2022, treten zu dem in Abs. 1 bestimmten Zeitpunkt in Kraft. § 9 Abs. 3 und § 32 Abs. 3 Z 1a, in der Fassung der Verordnung BGBl. II Nr. 179/2022, sowie der Einleitungssatz zu § 32 Abs. 3 treten zu dem in § 21 Abs. 21 GSNE-VO 2013 bestimmten Zeitpunkt in Kraft.
 (6) § 19 Abs. 3a und 5, § 21 Abs. 4a, § 25 Abs. 2, 3, 5 und 6, § 31a Abs. 1 und § 32 Abs. 6 Z 3, in der Fassung der Verordnung BGBl. I Nr. 270/2023, treten mit Beginn des Gastages 1. Oktober 2023 in Kraft. § 32 Abs. 9, § 34 Abs. 1 Z 9, § 47 Abs. 2 und Anlage 2 Punkt IV, in der Fassung der Verordnung BGBl. II Nr. 270/2023, treten mit Beginn des Gastages 1. Jänner 2024 in Kraft.
+(7) § 28 Abs. 3, § 39 Abs. 2 bis 4, § 40 Abs. 2 bis 4, § 40 Abs. 6 und 7, § 41 Abs. 3 Z 2, § 41 Abs. 4 Z 2, § 41 Abs. 7, § 43 Abs. 2 und § 45 Abs. 3, in der Fassung der Verordnung BGBl. II Nr. 91/2025, treten mit Beginn des Gastages 1. Jänner 2026 in Kraft. § 6 Abs. 5 letzter Satz, § 6a, § 14, § 15 Abs. 1a, § 18a, § 32 Abs. 3 Z 5, § 32 Abs. 6 Z 2 und 3, § 32 Abs. 11 Z 2, § 34 Abs. 1 Z 5 erster Satz, § 36 Abs. 3, § 37 Abs. 10 letzter Satz sowie Anlage 1 Teil I Z 1 lit. g und Z 2 lit. f sowie Teil II Z 1 lit. d, in der Fassung der Verordnung BGBl. II Nr. 91/2025, treten mit dem der Kundmachung folgenden Gastag in Kraft. § 6a ist für Kapazitätstäusche ab dem Gastag 1. Oktober 2025 anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40220367","since":"2022-10-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40269372","since":"2025-05-22","amended_by":"BGBl. II Nr. 91/2025"} -->
 
 **Anlage 1: Netzzugang/Netzzutritt und Kapazitätserweiterung**
 **I. Netzzugang**
@@ -673,7 +696,7 @@ Diese Einrichtung ist im Zuge einer nachgelagerten Detaillierung der Information
   - d) prognostizierter Jahresverbrauch in kWh;
   - e) die Art des Endverbrauchers: Haushalt – Gewerbe (bis 50.000 kWh/h) – Industrie (ab 50.000 kWh/h) – Kraftwerke (bis 50.000 kWh/h) – Kraftwerke (ab 50.000 kWh/h);
   - f) den Verwendungszweck (Mehrfachnennung möglich): Heizen – Warmwasseraufbereitung – Kochen – Prozessgas;
-  - g) gewünschter minimaler und maximal zulässiger Druck am gewünschten Entnahmepunkt in bar;
+  - g) gewünschter minimaler und maximal zulässiger Druck am gewünschten Einspeisepunkt in bar, wobei der Netzbetreiber den minimal und maximal zulässigen Druck am technisch geeigneten Netzanschlusspunkt bestimmt;
   - h) Versorger des zu transportierenden Erdgases;
   - i) Zählpunktbezeichnung des Entnahmepunktes (für Neukunden gilt: Der Verteilernetzbetreiber hat vor der Weiterleitung des entsprechenden Netzzugangsantrages eine Zählpunktbezeichnung zu vergeben);
   - j) bei ausschließlich saisonaler Entnahme Angabe der Monate, in denen eine Entnahme erfolgt;
@@ -684,7 +707,7 @@ Diese Einrichtung ist im Zuge einer nachgelagerten Detaillierung der Information
   - c) Höchstleistung in kWh/h. Technischer und vertraglicher Anschlusswert, der den tatsächlichen Kapazitätsbedürfnissen des Netzzugangsberechtigten entspricht;
   - d) prognostizierte Jahreseinspeisung in kWh;
   - e) die Art der Einspeisung: Biogas – Erdgasproduktion – Speicher – Wasserstoff – synthetisches Gas;
-  - f) gewünschter minimaler und maximal zulässiger Druck am gewünschten Einspeisepunkt in bar;
+  - f) gewünschter minimaler und maximal zulässiger Druck am gewünschten Einspeisepunkt in bar, wobei der Netzbetreiber den minimal und maximal zulässigen Druck am technisch geeigneten Netzanschlusspunkt bestimmt;
   - g) Zählpunktbezeichnung des Einspeisepunktes (für Neukunden gilt: Der Verteilernetzbetreiber hat vor der Weiterleitung des entsprechenden Netzzugangsantrages eine Zählpunktbezeichnung zu vergeben);
   - h) Vermerk darüber, dass der Antrag auf Netzzugang auf Basis der Allgemeinen Verteilernetzbedingungen erfolgt.
 - 3. Ist ein Antrag auf Netzzugang auf einen einschränkbaren Netzzugang gerichtet, so hat der Antrag zusätzlich zu den in den Ziffern 1 und 2 genannten Angaben Folgendes zu enthalten:
@@ -719,7 +742,7 @@ Die vertraglich vereinbarte Entnahmeleistung kann in Ausnahmefällen – insbeso
   - a) Angabe des zu versorgenden Objektes (genaue Anschrift und Name);
   - b) prognostizierter Jahresverbrauch in kWh;
   - c) wenn die Anschlussleitung auf fremden Grundstücken hergestellt werden soll, Name und Kontaktdaten des Grundstückseigentümers;
-  - d) gewünschter minimaler und maximal zulässiger Druck am gewünschten Entnahmepunkt in bar;
+  - d) gewünschter minimaler und maximal zulässiger Druck am gewünschten Einspeisepunkt in bar, wobei der Netzbetreiber den minimal und maximal zulässigen Druck am technisch geeigneten Netzanschlusspunkt bestimmt;
   - e) Anschlussleistung in kWh/h.
 - 2. Mindestanforderungen an die Herstellung von Anschlussleitungen.
 (1) Der Verteilernetzbetreiber benachrichtigt den Netzbenutzer rechtzeitig über Art und Umfang der beabsichtigten Inanspruchnahme des Grundstücks. Die Inanspruchnahme hat unter tunlichster Schonung der benutzten Grundstücke und Baulichkeiten zu erfolgen. Dabei sind berechtigte Interessen des Netzbenutzers zu berücksichtigen. Der Netzbenutzer verständigt den Verteilernetzbetreiber von Maßnahmen auf seinem Grundstück, die Einrichtungen des Verteilernetzbetreibers gefährden könnten.
