@@ -23,7 +23,7 @@ language_status: "official"
 (2) Bestehen auf Grund einer Vereinbarung oder einer behördlichen Entscheidung besondere, von diesem Landesgesetz abweichende Verpflichtungen zur Herstellung oder Erhaltung einer öffentlichen Straße oder von Teilen davon, so bleiben diese Verpflichtungen weiter bestehen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40005839","since":"2005-10-01"} -->
+<!-- {"label":"§ 2","id":"LBG40028075","since":"2025-05-23","amended_by":"LGBl. Nr. 34/2025"} -->
 
 **§ 2**
 **Bestandteile der Straßen**
@@ -36,7 +36,7 @@ Als Bestandteil der Straßen gelten neben den unmittelbar dem Verkehr dienenden 
 - f) Parkflächen,
 - g) Haltestellenbuchten,
 - h) der Grenzabfertigung dienende Verkehrsflächen, auch bauliche Anlagen im Zuge einer Straße, wie insbesondere
-- i) Tunnels,
+- i) Tunnels und Brücken,
 - j) Einlaufschächte in den Kanal,
 - k) Durchlässe,
 - l) Stütz- und Futtermauern,
@@ -49,7 +49,7 @@ Als Bestandteil der Straßen gelten neben den unmittelbar dem Verkehr dienenden 
 - s) die an einer Straße gelegenen, der Erhaltung und der Beaufsichtigung der Straßen dienenden bebauten und unbebauten Grundstücke.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40005840","since":"2005-10-01"} -->
+<!-- {"label":"§ 3","id":"LBG40028076","since":"2025-05-23","amended_by":"LGBl. Nr. 34/2025"} -->
 
 **§ 3**
 **Öffentlichkeit von Straßen**
@@ -60,6 +60,7 @@ Als Bestandteil der Straßen gelten neben den unmittelbar dem Verkehr dienenden 
 (5) Bei der mündlichen Verhandlung sind die für die Beurteilung des dringenden Verkehrsbedürfnisses sowie der Art und Dauer der bisherigen Benutzung maßgebenden Verhältnisse, unbeschadet sonstiger Beweismittel unter Mitwirkung aller Beteiligten sowie durch Einvernahme von Zeugen festzustellen.
 (6) Der Bescheid über die Feststellung der Öffentlichkeit hat zum Ausdruck zu bringen, für welche Arten des öffentlichen Verkehrs die Straße benutzt werden darf. Wird festgestellt, dass es sich um eine öffentliche Straße handelt, ist der Gemeinde die Straßenerhaltung aufzutragen. Durch die Feststellungen der Öffentlichkeit einer Straße wird das Eigentum am Straßengrunde nicht berührt.
 (7) Die Behebung unzulässiger Behinderungen des Gemeingebrauches kann durch die Behörde mit Bescheid angeordnet werden.
+(8) Eine Ersitzung von Rechten an Straßengrund und öffentlichen Straßen sowie Straßenbestandteilen (§ 2) ist ausgeschlossen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG40005841","since":"2005-10-01"} -->
@@ -105,13 +106,13 @@ Als Bestandteil der Straßen gelten neben den unmittelbar dem Verkehr dienenden 
 (4) Bei der Erklärung von Straßen zu Landesstraßen, Gemeindestraßen oder öffentlichen Güterwegen durch Verordnung gemäß § 4 Abs. 5 ist auf die Ergebnisse der Anhörung Bedacht zu nehmen. Subjektive Rechte werden dadurch nicht begründet.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40007623","since":"2007-02-10","amended_by":"LGBl. Nr. 11/2007"} -->
+<!-- {"label":"§ 7","id":"LBG40028077","since":"2025-05-23","amended_by":"LGBl. Nr. 34/2025"} -->
 
 **§ 7**
 **Grundsätze für den Bau und die Erhaltung von Straßen**
 (1) Straßen sind derart zu planen, zu bauen und zu erhalten, dass sie dem jeweiligen Stand der Technik entsprechend nach Maßgabe und bei Beachtung der straßenpolizeilichen und kraftfahrrechtlichen Vorschriften von allen Straßenbenützern unter Bedachtnahme auf die durch die Witterungsverhältnisse oder durch Elementarereignisse bestimmten Umstände ohne besondere Gefahr benützbar sind; hiebei sind auch die Interessen der Sicherheit, Leichtigkeit und Flüssigkeit des Verkehrs zu wahren.
 (2) Bei Bauvorhaben ist in besonderer Weise auf die Wirtschaftlichkeit des Bauvorhabens, den Naturschutz, den Denkmalschutz, die Umweltverträglichkeit nach den Erfordernissen des Verkehrs und darüber hinaus auf die funktionelle Bedeutung des Straßenzuges Bedacht zu nehmen.
-(2a) Planungen für Straßen sind, wenn die Voraussetzungen des § 10a des Burgenländischen Raumplanungsgesetzes sinngemäß vorliegen, einer Umweltprüfung nach den §§ 10a bis 10g des Burgenländischen Raumplanungsgesetzes und den dazu ergangenen Verordnungen zu unterziehen. Ein nochmaliges Anhörungsverfahren gemäß § 6 Abs. 2 kann in diesen Fällen entfallen. § 10a Abs. 6 des Burgenländischen Raumplanungsgesetzes gilt sinngemäß auch für Straßenbauvorhaben.
+(2a) Planungen für Straßen sind, wenn die Voraussetzungen des § 16 des Burgenländischen Raumplanungsgesetzes 2019 - Bgld. RPG 2019, LGBl. Nr. 49/2019, in der jeweils geltenden Fassung, sinngemäß vorliegen, einer Umweltprüfung nach den §§ 16 bis 20 und 22 Bgld. RPG 2019 und den dazu ergangenen Verordnungen zu unterziehen. Ein nochmaliges Anhörungsverfahren gemäß § 6 Abs. 2 kann in diesen Fällen entfallen. § 16 Abs. 6 Bgld. RPG 2019 gilt sinngemäß auch für Straßenbauvorhaben.
 (3) Für Bauführungen dürfen nur geeignete und dem Stand der Technik entsprechende Bauprodukte verwendet werden. Als geeignet gelten jedenfalls jene Bauprodukte, die nach den bauprodukte- und akkreditierungsrechtlichen Bestimmungen zugelassen sind.
 (4) Sämtliche im Zuge öffentlicher Straßen liegende Brücken, Durchlässe und Stützmauern sind vom Straßenerhalter regelmäßig auf ihre Standfestigkeit zu überprüfen. Nach außergewöhnlichen Ereignissen, wie Hochwasser, Erdbeben, Anprall von Fahrzeugen und dergleichen, hat jedenfalls eine Überprüfung zu erfolgen.
 (5) Der Winterdienst (Aufstellen von Schneezeichen und Schneezäunen, Schneeräumung und Streuung) auf den öffentlichen Straßen obliegt dem jeweiligen Straßenerhalter.
@@ -155,7 +156,7 @@ Die Kosten des Baues und der Erhaltung der Straßen sind vom jeweiligen Straßen
 (3) Die Kosten für die Beleuchtung von Fahrbahnteilern, die als geschwindigkeitsdämpfende Maßnahmen knapp außerhalb des Ortsgebietes ohne verkehrstechnische Notwendigkeit auf Wunsch von Gemeinden errichtet werden, sind ebenfalls von den Gemeinden zu tragen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40005849","since":"2005-10-01"} -->
+<!-- {"label":"§ 12","id":"LBG40028078","since":"2025-05-23","amended_by":"LGBl. Nr. 34/2025"} -->
 
 **§ 12**
 **Straßenbaulast für Landesstraßen in Ortsgebieten**
@@ -169,13 +170,13 @@ Die Kosten des Baues und der Erhaltung der Straßen sind vom jeweiligen Straßen
 - g) für Wasserableitungsanlagen vom Einlauf bis zur Einleitung in den Längskanal sowie bei Straßenumbauten für die Anpassung dieser Anlagen und der Anpassung der Schachtabdeckungen des Längskanals
 (2) Im Ortsgebiet tragen die Gemeinden die Kosten des Baues für folgende Anlagenteile von Landesstraßen:
 - a) für alle baulichen Maßnahmen, die über die in Abs. 1 angeführten Maßnahmen hinausgehen,
-- b) für den Oberbau ab dem Planum der ungebundenen Tragschicht der in Abs. 1, Z f angeführten Anlagen,
+- b) für den Oberbau ab dem Planum der ungebundenen Tragschicht der in Abs. 1, lit. f angeführten Anlagen,
 - c) für Nebenfahrbahnen,
 - d) für Parkplätze,
 - e) für Über- und Unterführungen für Fußgänger und Radfahrer,
 - f) für Straßenbeleuchtungsanlagen (ausgenommen Anlagen zur Beleuchtung von Schutzwegen oder anderen Einrichtungen zur Regelung und Sicherung des Verkehrs).
 Für die unter lit. c) bis e) genannten Bestandteile haben die Gemeinden die Kosten aber nur zu tragen, wenn diese Bestandteile im Einvernehmen mit der Gemeinde errichtet wurden.
-(3) Für die Ableitung der auf der Landesstraße anfallenden Oberflächenwässer haben die Gemeinden auf die Dauer des Bestandes der Straße einen ausreichend dimensionierten funktionstüchtigen Längskanal zur Verfügung zu stellen. Die Landesstraßenverwaltung hat den Gemeinden hiefür eine Entschädigung zu entrichten. Die Höhe der Entschädigung ist durch Verordnung der Landesregierung für das gesamte Landesgebiet festzulegen. In dieser Verordnung ist ein angemessener Beitrag für die Mitbenützung des Längskanales festzusetzen. Bei der Festsetzung der Höhe des Beitrages sind die durchschnittlichen Kosten für die Errichtung, den Betrieb und die Erneuerung des Längskanales einerseits und die Mehrbeanspruchung durch die auf der Landesstraße anfallenden Straßenabwässer andererseits zu berücksichtigen.
+(3) (Anm.: entfallen mit LGBl. Nr. 34/2025)
 (4) Die Gemeinden können beim Neu- oder Umbau von Gehwegen, Hauszufahrtsbereichen und Parkplätzen mit den Eigentümern einer angrenzenden Liegenschaft einen den angemessenen Herstellungskosten entsprechenden Kostenersatz vereinbaren.
 (5) Das Land (die Landesstraßenverwaltung) kann für den Bau von Über- und Unterführungen für Fußgänger und Radfahrer nach Maßgabe der für den Durchzugsverkehr erzielbaren Vorteile oder allfällig ersparter sonstiger Aufwendungen einen Beitrag bis höchstens 50 von Hundert der Baukosten einer einfachen Bauausführung leisten. Soweit bestehende Anlagen durch Baumaßnahmen an Landesstraßen erweitert oder wiederhergestellt werden müssen, obliegt die Kostentragung für die Baumaßnahmen zur Gänze dem Land (der Landesstraßenverwaltung).
 (6) Die Gemeinden haben für die Erhaltung der Gehsteige, Gehwege, Hauszufahrtsbereiche, Fahrgastaufstellflächen von Bushaltestellen, Fußgängeraufstandsflächen bei Fahrbahnteilern, Radwege, Geh- und Radwege und Parkplätze, für die Erhaltung und Pflege der Grünflächen und der Bepflanzungen sowie für die Erhaltung und den Betrieb der Straßenbeleuchtungsanlagen aufzukommen. Die Erhaltung der Landesstraßen über dieses Ausmaß hinaus kann Gemeinden einvernehmlich gegen Kostenersatz für die Aufwendungen bei jederzeitigem Widerruf übertragen werden.
@@ -449,14 +450,14 @@ Auf Antrag der Straßenverwaltung kann die Behörde, wenn es Rücksichten des Be
 (3) Die gemäß Abs. 1 und 2 festgestellten Hauptverkehrsstraßen und die aktualisierten Feststellungen sind spätestens einen Monat nach den genannten Terminen der Kommission der Europäischen Gemeinschaften im Wege der Bundesdienststellen mitzuteilen.
 
 ## § 37b
-<!-- {"label":"§ 37b","id":"LBG40020484","since":"2018-12-22","amended_by":"LGBl. Nr. 80/2018"} -->
+<!-- {"label":"§ 37b","id":"LBG40028079","since":"2025-05-23","amended_by":"LGBl. Nr. 34/2025"} -->
 
 **§ 37b**
 **Strategische Lärmkarten**
 (1) Die Landesregierung hat strategische Lärmkarten zur Bewertung der auf den Verkehr zurückzuführenden Lärmbelastung auszuarbeiten, und zwar
 - a) bis spätestens 31. Mai 2007: eine Karte zur Gesamtbewertung der Belastung, die auf den Lärm von Hauptverkehrsstraßen gemäß § 37a Abs. 1 zurückzuführen ist;
 - b) bis spätestens 31. Mai 2012: eine Karte zur Gesamtbewertung der Belastung, die auf den Lärm von Hauptverkehrsstraßen gemäß § 37a Abs. 2 zurückzuführen ist.
-(2) Die strategischen Lärmkarten (Abs. 1) haben den Anforderungen der Richtlinie 2002/49/EG in der Fassung der Richtlinie 2015/996/EU zu entsprechen. Die Lärmsituation ist mittels eines Tag-Abend-Nacht-Lärmindexes sowie eines Nachtlärmindexes darzustellen. Falls die Lärmbelastung ein Ausmaß erreicht, das zu gesundheitsschädlichen Auswirkungen oder unzumutbaren Belästigungen führen könnte, ist diese Überschreitung der Schwellenwerte gesondert darzustellen und die davon betroffene Wohnbevölkerung auszuweisen.
+(2) Die strategischen Lärmkarten (Abs. 1) haben den Anforderungen der Richtlinie 2002/49/EG in der Fassung der Richtlinie 2015/996/EU sowie der Richtlinie 2020/367/EU zur Änderung des Anhangs III der Richtlinie 2002/49/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Methoden zur Bewertung der gesundheitsschädlichen Auswirkungen von Umgebungslärm, ABl. Nr. L 67 vom 05.03.2020 S. 132, und der Delegierten Richtlinie 2021/1226/EU zur Änderung des Anhangs II der Richtlinie 2002/49/EG hinsichtlich gemeinsamer Methoden zur Lärmbewertung zwecks Anpassung an den wissenschaftlichen und technischen Fortschritt, ABl. Nr. L 269 vom 28.07.2021 S. 65, zu entsprechen. Die Lärmsituation ist mittels eines Tag-Abend-Nacht-Lärmindexes sowie eines Nachtlärmindexes darzustellen. Falls die Lärmbelastung ein Ausmaß erreicht, das zu gesundheitsschädlichen Auswirkungen oder unzumutbaren Belästigungen führen könnte, ist diese Überschreitung der Schwellenwerte gesondert darzustellen und die davon betroffene Wohnbevölkerung auszuweisen.
 (3) Im Rahmen der Ausarbeitung der Lärmkarten sind die betroffenen Gemeinden auf Verlangen der Landesregierung verpflichtet,
 - a) die betroffene Wohnbevölkerung zu erheben und die diesbezüglichen Daten zu übermitteln;
 - b) vorhandene Daten zu übermitteln, sofern sie für die Ausarbeitung der Lärmkarten erforderlich sind;
@@ -492,28 +493,27 @@ Auf Antrag der Straßenverwaltung kann die Behörde, wenn es Rücksichten des Be
 (4) Die Landesregierung hat den von ihr beschlossenen Aktionsplan und die zugehörige strategische Lärmkarte beim Amt der Landesregierung zur allgemeinen Einsicht während der Amtsstunden aufzulegen und im Internet auf ihrer Homepage für die Allgemeinheit abrufbar zu halten. Im Amtsblatt für das Land Burgenland ist auf die Auflage beim Amt der Landesregierung und die Fundstelle im Internet hinzuweisen.
 
 ## § 37e
-<!-- {"label":"§ 37e","id":"LBG40007630","since":"2007-02-10","amended_by":"LGBl. Nr. 11/2007"} -->
+<!-- {"label":"§ 37e","id":"LBG40028080","since":"2025-05-23","amended_by":"LGBl. Nr. 34/2025"} -->
 
 **§ 37e**
 **Umweltprüfung für Aktionspläne**
-(1) Ein Aktionsplan ist vor seiner Erlassung oder Änderung einer Umweltprüfung zu unterziehen, wenn die Voraussetzungen des § 10a des Burgenländischen Raumplanungsgesetzes sinngemäß vorliegen.
-(2) Die §§ 10a bis 10d, 10e Abs. 1, §§ 10f und 10g des Burgenländischen Raumplanungsgesetzes sind sinngemäß anzuwenden. Der Umweltbericht hat Teil des nach § 37d Abs. 1 mit dem Entwurf des Aktionsplanes aufzulegenden Erläuterungsberichtes zu sein. Die Erklärung nach § 10f Abs. 2 des Burgenländischen Raumplanungsgesetzes ist gemeinsam mit dem Aktionsplan nach § 37d Abs. 4 zu veröffentlichen.
+(1) Ein Aktionsplan ist vor seiner Erlassung oder Änderung einer Umweltprüfung zu unterziehen, wenn die Voraussetzungen des § 16 Bgld. RPG 2019 sinngemäß vorliegen.
+(2) Die §§ 16 bis 19, 20 Abs. 1, §§ 21 und 22 Bgld. RPG 2019 sind sinngemäß anzuwenden. Der Umweltbericht hat Teil des nach § 37d Abs. 1 mit dem Entwurf des Aktionsplanes aufzulegenden Erläuterungsberichtes zu sein. Die Erklärung nach § 21 Abs. 2 Bgld. RPG 2019 ist gemeinsam mit dem Aktionsplan nach § 37d Abs. 4 zu veröffentlichen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40015776","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 38","id":"LBG40028081","since":"2025-05-23","amended_by":"LGBl. Nr. 34/2025"} -->
 
 **VII. Abschnitt**
 **Zuständigkeiten; Straf-, Übergangs- und Schlussbestimmungen**
 **§ 38**
-**Straßenbehörden**
+**Behörden**
 Behörden im Sinne dieses Gesetzes sind, sofern dieses Gesetz nicht etwas anderes bestimmt,
 - 1. die Landesregierung für Landesstraßen;
 - 2. die Bezirksverwaltungsbehörde
   - a) für Verfahren nach § 25, sofern sich diese nicht auf Landesstraßen beziehen,
   - b) für Enteignungsverfahren gemäß den §§ 27 bis 31, soweit sich diese auf Verkehrsflächen der Gemeinden beziehen, und
   - c) zur Handhabung des Verwaltungsstrafrechts,
-- 3. der Bürgermeister für alle sonstigen Verfahren betreffend Verkehrsflächen der Gemeinden und öffentliche Privatstraßen, soweit nach den gemeindeorganisationsrechtlichen Bestimmungen nicht der Gemeinderat zuständig ist,
-- 4. das Landesverwaltungsgericht.
+- 3. der Bürgermeister für alle sonstigen Verfahren betreffend Verkehrsflächen der Gemeinden und öffentliche Privatstraßen, soweit nach den gemeindeorganisationsrechtlichen Bestimmungen nicht der Gemeinderat zuständig ist.
 
 ## § 39
 <!-- {"label":"§ 39","id":"LBG40005876","since":"2005-10-01"} -->
@@ -552,7 +552,7 @@ Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen
 - l) entgegen § 37 Abs. 2 Straßengrund unbefugt benutzt.
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40015778","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 42","id":"LBG40028082","since":"2025-05-23","amended_by":"LGBl. Nr. 34/2025"} -->
 
 **§ 42**
 **Übergangsbestimmungen**
@@ -565,9 +565,10 @@ Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen
 (7) Trassenverordnungen gemäß § 4 BStG für Straßen, die mit dem Bundesstraßenübertragungsgesetz BGBl. I Nr. 50/2002 dem Land Burgenland übertragen wurden, aber noch nicht fertiggestellt wurden, gelten als Verordnungen der Landesregierung.
 (8) Dieses Landesgesetz wurde einem Informationsverfahren im Sinn der Richtlinie 98/34/EG des Europäischen Parlaments und des Rates vom 22. Juni 1998, geändert durch die Richtlinie 98/48/EG des Europäischen Parlaments und des Rates vom 20. Juli 1998 unterzogen.
 (9) § 7 Abs. 2a in der Fassung des Gesetzes LGBl. Nr. 11/2007 gilt nur für Planungen von Straßen, mit deren Bau erst nach dem 1. März 2007 begonnen wird.
+(10) Entschädigungen für die Mitbenützung von Kanälen durch die Landesstraßenverwaltung nach § 12 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 80/2018 gebühren nur insoweit, als die Gemeinden für die Ableitung der auf der Landesstraße anfallenden Oberflächenwässer auf die Dauer des Bestandes der Straße seit Inkrafttreten des Burgenländischen Straßengesetzes 2005, LGBl. Nr. 79/2005, mit 1. Oktober 2005 einen ausreichend dimensionierten, funktionstüchtigen Längskanal zur Verfügung gestellt haben. Handelt es sich hingegen um einen „Altkanal“ bzw. „Bestandskanal“, der vor Inkrafttreten des Burgenländischen Straßengesetzes 2005, LGBl. Nr. 79/2005, errichtet und betrieben wurde, wird ein solcher Kanal, selbst wenn er weiterhin betrieben oder erneuert wird, nicht zur Verfügung im Sinne des § 12 Abs. 3 erster Satz leg. cit. gestellt. Zum Zeitpunkt des Inkrafttretens des Gesetzes LGBl. Nr. 34/2025 anhängige Verwaltungsverfahren bezüglich derartiger Entschädigungsansprüche sind nach den Bestimmungen dieses Absatzes sowie nach § 1 der Verordnung über die Höhe der Entschädigung für die Mitbenützung von Kanälen durch die Landesstraßenverwaltung, LGBl. Nr. 3/2010, in der Fassung der Kundmachung LGBl. Nr. 2/2023, unter Berücksichtigung der bisherigen Verfahrensergebnisse fortzuführen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"LBG40015779","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 43","id":"LBG40028083","since":"2025-05-23","amended_by":"LGBl. Nr. 34/2025"} -->
 
 **§ 43**
 **Inkrafttreten, Außerkrafttreten, Verweisungen**
@@ -580,12 +581,13 @@ Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen
 - e) das Bundesgesetz vom 8.7.1921, BGBl. Nr. 387, betreffend die Bundesstraßen, BGBl. Nr. 387/1921 in der Fassung GBlfLÖ Nr. 7/1940;
 - f) das Gesetz vom 15.12.1949, betreffend die Bildung eines Fonds zum Ausbau und zur Instandhaltung der Landesstraßen II. Ordnung (Bezirksstraßenfondsgesetz), LGBl. Nr. 3/1950 in der Fassung LGBl. Nr. 4/1952;
 (3) Sofern auf Bundesgesetze verwiesen wird, gelten diese in folgender Fassung:
-- a) Straßenverkehrsordnung 1960 - StVO 1960, BGBl. Nr. 159/1960, in der Fassung des Gesetzes BGBl. I Nr. 39/2013;
-- b) Bundesstraßengesetz 1971 - BStG 1971, BGBl. Nr. 286/1971, in der Fassung des Gesetzes BGBl. I Nr. 96/2013;
+- a) Straßenverkehrsordnung 1960 - StVO 1960, BGBl. Nr. 159/1960, in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2024;
+- b) Bundesstraßengesetz 1971 - BStG 1971, BGBl. Nr. 286/1971, in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2023;
 - c) Eisenbahn-Enteignungsentschädigungsgesetz - EisbEG, BGBl. Nr. 71/1954, in der Fassung des Gesetzes BGBl. I Nr. 111/2010;
-- d) Allgemeines bürgerliches Gesetzbuch (ABGB), JGS 946/1811, in der Fassung des Gesetzes BGBl. I Nr. 50/2013;
-- e) Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. I Nr. 51/1991, in der Fassung des Gesetzes BGBl. I Nr. 33/2013.
+- d) Allgemeines bürgerliches Gesetzbuch (ABGB), JGS 946/1811, in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2024;
+- e) Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024.
 (4) § 8 Abs. 3, § 25 Abs. 2, § 30 Abs. 1 bis 5, § 31 Abs. 1 bis 3, § 38 Z 3 und 4, § 41 Abs. 1, § 42 Abs. 6, die Überschrift zu § 43 und § 43 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(5) Das Inhaltsverzeichnis, §§ 2, 3 Abs. 8, § 7 Abs. 2a, § 12 Abs. 2, § 37b Abs. 2, § 37e Abs. 1 und 2, die Überschrift zu § 38 und § 38 Z 3, § 42 Abs. 10, § 43 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 34/2025 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 12 Abs. 3 und § 38 Z 4.
 
 ## § 44
 <!-- {"label":"§ 44","id":"LBG40020485","since":"2018-12-22","amended_by":"LGBl. Nr. 80/2018"} -->
