@@ -13,7 +13,7 @@ language_status: "official"
 # Erneuerbaren-Ausbau-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40263214","since":"2024-07-23","amended_by":"BGBl. I Nr. 123/2024"} -->
+<!-- {"label":"§ 1","id":"NOR40269262","since":"2025-05-24","amended_by":"BGBl. I Nr. 18/2025"} -->
 
 **1. Teil**
 **Allgemeine Bestimmungen**
@@ -139,7 +139,7 @@ für Anlagen auf Basis von flüssigen Biobrennstoffen, für Anlagen auf Basis vo
 (4) Nähere Bestimmungen zu den Anforderungen und Kriterien für die Herstellung von erneuerbarem Wasserstoff nicht biogenen Ursprungs sind durch Verordnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft, dem Bundesminister für Finanzen sowie dem Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft festzulegen. Die Verordnung kann Regelungen zur Überprüfung und Kontrolle der Einhaltung der Anforderungen und Kriterien vorsehen. Dabei ist insbesondere auf die Vorgaben der Richtlinie (EU) 2018/2001 und der darauf basierenden Durchführungsrechtsakte sowie delegierten Rechtsakte Bedacht zu nehmen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40263213","since":"2024-07-23","amended_by":"BGBl. I Nr. 123/2024"} -->
+<!-- {"label":"§ 6a","id":"NOR40269263","since":"2025-05-24","amended_by":"BGBl. I Nr. 18/2025"} -->
 
 **Ökosoziale Kriterien**
 § 6a. (1) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie legt im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft bis zum 30. Juni 2023 mit Verordnung Kriterien zur Förderung erhöhter sozialer und arbeitnehmerschutzrechtlicher Standards fest, die Voraussetzungen für den Erhalt von Förderungen nach diesem Bundesgesetz darstellen.
@@ -149,7 +149,7 @@ für Anlagen auf Basis von flüssigen Biobrennstoffen, für Anlagen auf Basis vo
 - 3. arbeitsrechtliche Bedingungen einschließlich kollektivvertraglicher Einstufungen.
 (Anm.: Z 4 aufgehoben durch BGBl. I Nr. 123/2024)
 (3) Nachweise über die Einhaltung der gemäß Abs. 1 bestimmten Kriterien sind dem Gebot gemäß § 20 sowie den Anträgen gemäß den §§ 45, 54, 55 und 59 anzuschließen.
-(4) Sofern eine durch Investitionszuschuss nach dem 2. Teil dieses Bundesgesetzes geförderte Photovoltaikanlage mit technischen Komponenten mit europäischer (EWR) Wertschöpfung oder ein durch Investitionszuschuss geförderter Stromspeicher aus europäischer (EWR) Wertschöpfung errichtet wird, kann mit Verordnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft ein Zuschlag auf den Investitionszuschuss von bis zu 20% vorgesehen werden. Eine Differenzierung nach den relevanten technischen Komponenten bei Photovoltaikanlagen (zB Module, Wechselrichter) ist vorzusehen. Die in Art. 41 der Verordnung (EU) Nr. 651/2014 zur Feststellung der Vereinbarkeit bestimmter Gruppen von Beihilfen mit dem Binnenmarkt in Anwendung der Artikel 107 und 108 des Vertrages über die Arbeitsweise der Europäischen Union, ABl. Nr. L 187 vom 26.06.2014 S. 1, in der Fassung der Verordnung (EU) 2023/1315, ABl. Nr. L 167 vom 30.06.2023 S. 1, festgelegten Höchstgrenzen dürfen nicht überschritten werden.
+(4) Sofern eine durch Investitionszuschuss nach dem 2. Teil dieses Bundesgesetzes geförderte Photovoltaikanlage mit technischen Komponenten mit europäischer (EWR und Schweiz) Wertschöpfung oder ein durch Investitionszuschuss geförderter Stromspeicher aus europäischer (EWR und Schweiz) Wertschöpfung errichtet wird, kann mit Verordnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft ein Zuschlag auf den Investitionszuschuss von bis zu 20% vorgesehen werden. Eine Differenzierung nach den relevanten technischen Komponenten bei Photovoltaikanlagen (zB Module, Wechselrichter) ist vorzusehen. Die in Art. 41 der Verordnung (EU) Nr. 651/2014 zur Feststellung der Vereinbarkeit bestimmter Gruppen von Beihilfen mit dem Binnenmarkt in Anwendung der Artikel 107 und 108 des Vertrages über die Arbeitsweise der Europäischen Union, ABl. Nr. L 187 vom 26.06.2014 S. 1, in der Fassung der Verordnung (EU) 2023/1315, ABl. Nr. L 167 vom 30.06.2023 S. 1, festgelegten Höchstgrenzen dürfen nicht überschritten werden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40249495","since":"2022-12-31","amended_by":"BGBl. I Nr. 233/2022"} -->
@@ -1495,7 +1495,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 10 000 Euro zu
 - 5. im Übrigen die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40263216","since":"2024-07-23","amended_by":"BGBl. I Nr. 123/2024"} -->
+<!-- {"label":"§ 103","id":"NOR40269264","since":"2025-05-24","amended_by":"BGBl. I Nr. 18/2025"} -->
 
 **Inkrafttreten**
 § 103. (1) (Verfassungsbestimmung) Die Bestimmungen dieses Bundesgesetzes treten, soweit nicht anderes bestimmt wird, mit dem der Kundmachung folgenden Tag in Kraft.
@@ -1516,6 +1516,9 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 10 000 Euro zu
 (11) Für das Inkrafttreten des Bundesgesetzes BGBl. I Nr. 123/2024 gilt Folgendes:
 - 1. (Verfassungsbestimmung) § 1 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 - 2. § 6a Abs. 1, Abs. 2 Z 3 und 4 und Abs. 4 sowie § 102 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(12) Für das Inkrafttreten des Bundesgesetzes BGBl. I Nr. 18/2025 gilt Folgendes:
+- 1. (Verfassungsbestimmung) § 1 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+- 2. § 6a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (_________________
 Anm. 1: gemäß BGBl. I Nr. 13/2022 ist der Zeitpunkt der 1.1.2022)
 
