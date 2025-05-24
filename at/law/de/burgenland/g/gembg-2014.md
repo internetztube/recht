@@ -266,7 +266,7 @@ beinhalten.
 (3) Im Fall des Ruhens der Funktion der Gemeindeamtsleiterin oder des Gemeindeamtsleiters gemäß § 47 Abs. 2 Bgld. GemO 2003 ist Abs. 2 erster Satz anzuwenden. Abs. 1 und 2 zweiter bis vierter Satz sind nicht anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40016380","since":"2015-01-01"} -->
+<!-- {"label":"§ 21","id":"LBG40028161","since":"2025-05-24","amended_by":"LGBl. Nr. 35/2025"} -->
 
 **II. HAUPTSTÜCK**
 **Pflichten der Gemeindebediensteten**
@@ -274,7 +274,7 @@ beinhalten.
 **Allgemeine Bestimmungen**
 **§ 21**
 **Dienstpflichten, Pflichtenangelobung**
-(1) Die Gemeindebediensteten haben beim Dienstantritt durch Handschlag zu geloben, die Gesetze der Republik Österreich und des Landes Burgenland zu befolgen und alle mit ihrem Dienst verbundenen Pflichten treu und gewissenhaft zu erfüllen.
+(1) Die Gemeindebediensteten haben beim Dienstantritt zu geloben, die Gesetze der Republik Österreich und des Landes Burgenland zu befolgen und alle mit ihrem Dienst verbundenen Pflichten treu und gewissenhaft zu erfüllen.
 (2) Die Gemeindebediensteten sind verpflichtet, ihre dienstlichen Aufgaben unter Beachtung der geltenden Rechtsordnung treu, gewissenhaft, engagiert und unparteiisch mit den ihnen zur Verfügung stehenden Mitteln aus eigenem zu besorgen; sie haben in ihrem gesamten Verhalten darauf Bedacht zu nehmen, dass das Vertrauen der Allgemeinheit in die sachliche Wahrnehmung ihrer dienstlichen Aufgaben erhalten bleibt.
 (3) Die Gemeindebediensteten haben alle Bürgerinnen und Bürger, soweit es mit den Interessen des Dienstes und dem Gebot der Unparteilichkeit der Amtsführung vereinbar ist, im Rahmen ihrer dienstlichen Aufgaben zu unterstützen und zu informieren.
 (4) Die Gemeindebediensteten haben vorübergehend außerhalb der ihnen zugewiesenen Aufgaben auch andere dienstliche Arbeiten auszuführen.
@@ -516,7 +516,7 @@ insoweit nicht anzuwenden, als die Besonderheiten dieser Tätigkeiten einer Anwe
 (4) Abweichend von Abs. 2 Z 2 gilt für Gemeindebedienstete, zu deren Aufgabenbereich das Lenken von Dienstkraftwagen zählt, die Reisezeit im Ausmaß von 100% stets als Dienstzeit.
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40025635","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+<!-- {"label":"§ 41","id":"LBG40028162","since":"2025-05-24","amended_by":"LGBl. Nr. 35/2025"} -->
 
 **§ 41**
 **Mehrdienstleistung**
@@ -526,7 +526,7 @@ insoweit nicht anzuwenden, als die Besonderheiten dieser Tätigkeiten einer Anwe
 - 3. die Notwendigkeit der Mehrdienstleistung nicht auf Umstände zurückgeht, die von den Gemeindebediensteten, die die Mehrdienstleistung erbracht haben, hätten vermieden werden können, und
 - 4. die Gemeindebediensteten diese Mehrdienstleistung spätestens innerhalb einer Woche nach der Erbringung schriftlich melden; sind die Gemeindebediensteten durch ein unvorhergesehenes oder unabwendbares Ereignis ohne ihr Verschulden verhindert, diese Frist einzuhalten, so verlängert sie sich um die Dauer der Verhinderung.
 (2) An Werktagen erbrachte Mehrdienstleistungen (ausgenommen jene nach § 32 Z 2 lit. b) sind nach Möglichkeit im selben Kalendermonat im Verhältnis 1 : 1 in Freizeit auszugleichen. Mehrdienstleistungen außerhalb der Nachtzeit sind vor Mehrdienstleistungen in der Nachtzeit (22 Uhr bis 6 Uhr) auszugleichen. Mehrdienstleistungen an Sonn- und Feiertagen sind nicht durch Freizeit auszugleichen.
-(3) Mehrdienstleistungen an Werktagen, die im betreffenden Kalendermonat nicht durch Freizeit ausgeglichen sind, gelten mit Ablauf des Kalendermonats als Überstunden. Mehrdienstleistungen an Sonn- und Feiertagen gelten in jedem Fall als Überstunden und sind nach den Bestimmungen der Abs. 4 und 5 abzugelten.
+(3) Mehrdienstleistungen an Werktagen, die im betreffenden Kalendermonat nicht durch Freizeit ausgeglichen sind, gelten mit Ablauf des Kalendermonats als Überstunden. Mehrdienstleistungen an Sonn- und Feiertagen gelten in jedem Fall als Überstunden und sind nach den Bestimmungen der Abs. 4 abzugelten.
 (4) Werktagsüberstunden sind je nach Anordnung
 - 1. im Verhältnis 1 : 1,5 in Freizeit auszugleichen oder
 - 2. nach besoldungsrechtlichen Vorschriften abzugelten oder
@@ -2984,7 +2984,7 @@ anzuwenden ist und deren privatrechtliches Dienstverhältnis zu einer Gemeinde, 
 (6) Mit Wirksamkeit der Optionserklärung findet § 4 GemBÜG 2014 sinngemäß auf die Optanten Anwendung.
 
 ## § 158
-<!-- {"label":"§ 158","id":"LBG40026646","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
+<!-- {"label":"§ 158","id":"LBG40028176","since":"2025-05-24","amended_by":"LGBl. Nr. 35/2025"} -->
 
 **X. HAUPTSTÜCK**
 **Schlussbestimmungen**
@@ -2992,37 +2992,37 @@ anzuwenden ist und deren privatrechtliches Dienstverhältnis zu einer Gemeinde, 
 **Verweise**
 (1) Soweit in diesem Gesetz auf andere Landesgesetze verwiesen wird und nicht ausdrücklich etwas anderes bestimmt wird, sind diese Landesgesetze in der jeweils geltenden Fassung anzuwenden.
 (2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung anzuwenden:
-- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2024,
-- 2. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2023,
-- 3. Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2022,
+- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2024,
+- 2. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024,
+- 3. Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025,
 - 4. Arbeitsplatz-Sicherungsgesetz 1991 - APSG, BGBl. Nr. 683/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2021,
-- 5. Arbeitsvertragsrechts-Anpassungsgesetz - AVRAG, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023,
-- 6. Behinderteneinstellungsgesetz (BEinstG), BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 185/2022,
+- 5. Arbeitsvertragsrechts-Anpassungsgesetz - AVRAG, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025,
+- 6. Behinderteneinstellungsgesetz (BEinstG), BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2024,
 - 7. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018,
 - 8. Gesetz über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung - BAK-G, BGBl. I Nr. 72/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2023,
-- 9. Bundespflegegeldgesetz - BPGG, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2023,
+- 9. Bundespflegegeldgesetz - BPGG, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2024,
 - 10. Eingetragene Partnerschaft-Gesetz - EPG, BGBl. I Nr. 135/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2021,
-- 11. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2023,
-- 12. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2023,
-- 13. Gehaltsgesetz 1956 - GehG, BGBl. Nr. 54/1956, in der Fassung des Bundesgesetzes BGBl. I Nr. 166/2023,
+- 11. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025,
+- 12. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2025,
+- 13. Gehaltsgesetz 1956 - GehG, BGBl. Nr. 54/1956, in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2024,
 - 14. Heeresentschädigungsgesetz - HEG, BGBl. I Nr. 162/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018,
 - 15. Heeresversorgungsgesetz - HVG, BGBl. Nr. 27/1964, in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015,
-- 16. Hochschulgesetz 2005, BGBl. I Nr. 30/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2022,
-- 17. Kriegsopferversorgungsgesetz 1957 - KOVG 1957, BGBl. Nr. 152/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 215/2022,
-- 18. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2023,
-- 19. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023,
-- 20. Opferfürsorgegesetz, BGBl. Nr. 183/1947, in der Fassung des Bundesgesetzes BGBl. I Nr. 215/2022,
-- 21. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023,
-- 22. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023,
+- 16. Hochschulgesetz 2005, BGBl. I Nr. 30/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2024,
+- 17. Kriegsopferversorgungsgesetz 1957 - KOVG 1957, BGBl. Nr. 152/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2024,
+- 18. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2024,
+- 19. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024,
+- 20. Opferfürsorgegesetz, BGBl. Nr. 183/1947, in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2024,
+- 21. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2024,
+- 22. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2024,
 - 23. Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2023,
-- 24. Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 182/2023,
+- 24. Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024,
 - 25. Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022,
-- 26. Universitätsgesetz 2002 - UG, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2023,
+- 26. Universitätsgesetz 2002 - UG, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2024,
 - 27. Unvereinbarkeits- und Transparenz-Gesetz (Unv-Transparenz-G), BGBl. Nr. 330/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2021,
-- 28. Vertragsbedienstetengesetz 1948 - VBG, BGBl. Nr. 86/1948, in der Fassung des Bundesgesetzes BGBl. I Nr. 166/2023,
+- 28. Vertragsbedienstetengesetz 1948 - VBG, BGBl. Nr. 86/1948, in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2024,
 - 29. Volksgruppengesetz - VoGrG, BGBl. Nr. 396/1976, in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2013,
-- 30. Wehrgesetz 2001 - WG 2001, BGBl. I Nr. 146/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 207/2022,
-- 31. Zivildienstgesetz 1986 - ZDG, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 208/2022,
+- 30. Wehrgesetz 2001 - WG 2001, BGBl. I Nr. 146/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2024,
+- 31. Zivildienstgesetz 1986 - ZDG, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2024,
 - 32. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 205/2022.
 
 ## § 159

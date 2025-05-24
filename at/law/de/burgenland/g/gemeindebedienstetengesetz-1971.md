@@ -184,7 +184,7 @@ Disziplinarbehörden sind
 - 2. die Disziplinarkommission für Gemeindebeamtinnen und Gemeindebeamte; diese ist zuständig zur Erlassung von Disziplinarerkenntnissen und zur Entscheidung über Suspendierungen hinsichtlich der Gemeindebeamtinnen und Gemeindebeamten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40008887","since":"2007-01-01","amended_by":"LGBl. Nr. 88/2008"} -->
+<!-- {"label":"§ 18","id":"LBG40028123","since":"2025-05-24","amended_by":"LGBl. Nr. 35/2025"} -->
 
 **§ 18**
 **Disziplinarkommission für Gemeindebeamtinnen und Gemeindebeamte**
@@ -193,8 +193,19 @@ Disziplinarbehörden sind
 - 2. der Leiterin oder dem Leiter der Bezirkshauptmannschaft, in deren Amtsbereich sich der Dienstort der oder des Beschuldigten befindet, oder deren oder dessen Stellvertreterin oder Stellvertreter,
 - 3. zwei Bürgermeisterinnen oder Bürgermeistern,
 - 4. zwei Gemeindebeamtinnen oder Gemeindebeamten, die Leiterinnen oder Leiter von Gemeindeämtern sind.
-(2) Die Mitglieder der Disziplinarkommission, mit Ausnahme des unter Abs. 1 Z 2 angeführten Mitgliedes, werden von der Landesregierung auf die Dauer von vier Jahren bestellt. Für die unter Abs. 1 Z 3 und 4 angeführten Mitglieder sind auch Erstzmitglieder zu bestellen. Die oder der Vorsitzende und deren oder dessen Stellvertreterin oder Stellvertreter sind dem Stande der rechtskundigen Landesbeamtinnen und Landesbeamten zu entnehmen.
+(2) Die Mitglieder der Disziplinarkommission, mit Ausnahme des unter Abs. 1 Z 2 angeführten Mitgliedes, werden von der Landesregierung auf die Dauer von vier Jahren bestellt. Für die unter Abs. 1 Z 3 und 4 angeführten Mitglieder sind auch Ersatzmitglieder zu bestellen. Die oder der Vorsitzende und deren oder dessen Stellvertreterin oder Stellvertreter sind dem Stande der rechtskundigen Landesbeamtinnen und Landesbeamten bzw. dem Ruhestande der rechtskundigen Bundesbeamtinnen und Bundesbeamten zu entnehmen.
 (3) Ein Mitglied der Disziplinarkommission ist im Disziplinarverfahren durch sein Ersatzmitglied zu vertreten, wenn das Mitglied als Bürgermeisterin oder Bürgermeister oder als Leiterin oder Leiter des Gemeindeamtes Vorgesetzte oder Vorgesetzter der oder des Beschuldigten ist.
+
+## § 18a
+<!-- {"label":"§ 18a","id":"LBG40028126","since":"2025-05-24","amended_by":"LGBl. Nr. 35/2025"} -->
+
+§ 18a
+**Vergütung für Mitglieder der Disziplinarkommission des beamteten Ruhestandes**
+(1) Beamtinnen und Beamte des Ruhestandes, die Mitglieder der Disziplinarkommission sind, haben nach Maßgabe der folgenden Bestimmungen Anspruch auf Reisegebühren und auf eine Vergütung.
+(2) Die Reisegebühren bestehen aus der besonderen Entschädigung für die Benützung eines eigenen Kraftfahrzeuges für die Fahrt vom Wohnort zum Sitzungs- oder Verhandlungsort und zurück sowie aus der Reisezulage. Die Höhe der Reisegebühren richtet sich nach den für Landesbeamtinnen und Landesbeamte jeweils geltenden Bestimmungen.
+(3) Beamtinnen und Beamten des Ruhestandes, die Mitglieder der Disziplinarkommission sind, gebührt für den mit der Teilnahme an Sitzungen und Verhandlungen sowie mit der Vor- und Nachbereitung der Akten des Disziplinarverfahrens verbundenen Zeit- und Arbeitsaufwand eine Vergütung in der Höhe von 46 Euro für jede angefangene Stunde der Sitzung oder Verhandlung.
+(4) Die in Abs. 3 angeführte Vergütung ändert sich in dem Ausmaß, in dem sich das Gehalt einer Landesbeamtin oder eines Landesbeamten des Dienststands der Gehaltsstufe 2, Dienstklasse V, bzw. der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 ändert, erstmals mit 1. Jänner 2011.
+(5) Der durch die Abs. 1 bis 4 entstehende Aufwand ist durch das Land zu tragen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"LBG40008420","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
@@ -219,13 +230,13 @@ Die Landesregierung hat für die Disziplinarkommission aus dem Stande der rechts
 Die Strafe der Entlassung kann nur dann verhängt werden, wenn sich in der Disziplinarkommission fünf Mitglieder dafür aussprechen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40018514","since":"2015-11-01","amended_by":"LGBl. Nr. 84/2016"} -->
+<!-- {"label":"§ 22","id":"LBG40028124","since":"2025-05-24","amended_by":"LGBl. Nr. 35/2025"} -->
 
 **5. Abschnitt**
 **Kostentragung**
 **§ 22**
 **Aufwandsersatz des Landes**
-(1) Das Land hat, soferne in Abs. 2 nicht anderes bestimmt wird, den Gemeinden und Gemeindeverbänden den Aufwand zu ersetzen, der durch die Anwendung der für die Landesbeamtinnen und Landesbeamten geltenden pensionsrechtlichen Bestimmungen auf Gemeindebamtinnen und auf Gemeindebeamte und deren Hinterbliebene erwächst.
+(1) Das Land hat, sofern in Abs. 2 nicht anderes bestimmt wird, den Gemeinden und Gemeindeverbänden den Aufwand zu ersetzen, der durch die Anwendung der für die Landesbeamtinnen und Landesbeamten geltenden pensionsrechtlichen Bestimmungen auf Gemeindebeamtinnen und auf Gemeindebeamte und deren Hinterbliebene erwächst.
 (2) Absatz 1 findet auf den Mehraufwand, der durch die Beförderung einer Gemeindebeamtin oder eines Gemeindebeamten in die Dienstklasse VII erwächst, nur dann Anwendung, wenn
 - a) (Anm.: entfallen mit LGBl. Nr. 43/2014),
 - b) die Gemeindebeamtin oder der Gemeindebeamte mindestens sieben Jahre in der Dienstklasse VI zurückgelegt hat
@@ -497,7 +508,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 2. Richtlinie 2019/1158/EU zur Vereinbarkeit von Beruf und Privatleben für Eltern und pflegende Angehörige und zur Aufhebung der Richtlinie 2010/18/EU, ABl. Nr. L 188 vom 12.07.2019 S. 79.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40026657","since":"2024-01-01","amended_by":"LGBl. Nr. 34/2024"} -->
+<!-- {"label":"§ 47","id":"LBG40028125","since":"2025-05-24","amended_by":"LGBl. Nr. 35/2025"} -->
 
 **§ 47**
 **Inkrafttreten, Außerkrafttreten**
@@ -525,6 +536,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 2. § 3 Abs. 7 und § 38 Abs. 3c mit dem auf die Kundmachung folgenden Kalenderquartalsbeginn.
 (10) § 46b in der Fassung des Gesetzes LGBl. Nr. 35/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (11) § 32 Abs. 1a und § 46 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 34/2024 treten mit 1. Jänner 2024 in Kraft.
+(12) § 18 Abs. 2, §§ 18a und 22 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 35/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG12007431","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->

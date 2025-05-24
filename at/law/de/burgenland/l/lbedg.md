@@ -271,14 +271,14 @@ Für die Abhaltung der mündlichen kommissionellen Modulblockprüfungen hat die 
 (3) Hat die oder der Bedienstete bereits alle Modulblockprüfungen erfolgreich absolviert, gilt bei einer Höherreihung, Umreihung oder Rückreihung die Grundausbildung als absolviert.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40021760","since":"2020-01-01"} -->
+<!-- {"label":"§ 13","id":"LBG40028099","since":"2025-05-24","amended_by":"LGBl. Nr. 35/2025"} -->
 
 **2. Abschnitt**
 **Dienstpflichten**
 **§ 13**
 **Allgemeine Dienstpflichten und Pflichtenangelobung**
 (1) Die Bediensteten sind verpflichtet, ihre dienstlichen Aufgaben unter Beachtung der geltenden Rechtsordnung treu, gewissenhaft, engagiert und unparteiisch mit den ihnen zur Verfügung stehenden Mitteln aus eigenem zu besorgen. Die Bediensteten haben vorübergehend außerhalb der ihr oder ihm zugewiesenen dienstlichen Aufgaben auch andere dienstliche Arbeiten wahrzunehmen.
-(2) Die oder der Bedienstete hat beim Dienstantritt durch Handschlag zu geloben, die Gesetze der Republik Österreich und des Landes Burgenland zu befolgen und alle mit ihrem oder seinem Dienst verbundenen Pflichten treu und gewissenhaft zu erfüllen.
+(2) Die oder der Bedienstete hat beim Dienstantritt zu geloben, die Gesetze der Republik Österreich und des Landes Burgenland zu befolgen und alle mit ihrem oder seinem Dienst verbundenen Pflichten treu und gewissenhaft zu erfüllen.
 (3) Die Bediensteten haben in ihrem gesamten Verhalten darauf Bedacht zu nehmen, dass das Vertrauen der Allgemeinheit in die sachliche Wahrnehmung ihrer dienstlichen Aufgaben erhalten bleibt.
 (4) Die Bediensteten haben Bürgerinnen und Bürger, soweit es mit den Interessen des Dienstes und dem Gebot der Unparteilichkeit der Amtsführung vereinbar ist, auf deren Verlangen im Rahmen ihrer dienstlichen Aufgaben zu unterstützen und zu informieren.
 
@@ -2152,52 +2152,51 @@ Abweichend von § 64 tritt der Verfall von Erholungsurlaub, dessen Verbrauch aus
 (2) Soweit in diesem Gesetz auf das Burgenländische Mutterschutz- und Väter-Karenzgesetz - Bgld. MVKG verwiesen wird und nicht ausdrücklich anderes bestimmt ist, gilt dieser Verweis auch als Verweis auf gleichartige österreichische Rechtsvorschriften.
 
 ## § 141
-<!-- {"label":"§ 141","id":"LBG40027140","since":"2024-10-29","amended_by":"LGBl. Nr. 71/2024"} -->
+<!-- {"label":"§ 141","id":"LBG40028104","since":"2025-05-24","amended_by":"LGBl. Nr. 35/2025"} -->
 
 **§ 141**
 **Verweisung auf Bundesgesetze und -verordnungen**
 (1) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung anzuwenden:
-- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2024,
-- 2. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2023,
-- 3. Arbeitsverfassungsgesetz - ArbVG, BGBl. Nr. 22/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2023,
+- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2024,
+- 2. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024,
+- 3. Arbeitsverfassungsgesetz - ArbVG, BGBl. Nr. 22/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2024,
 - 4. Arbeitsplatz-Sicherungsgesetz 1991 - APSG, BGBl. Nr. 683/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2021,
-- 5. Arbeitsvertragsrechts-Anpassungsgesetz - AVRAG, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023,
+- 5. Arbeitsvertragsrechts-Anpassungsgesetz - AVRAG, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025,
 - 6. Arzneimittelgesetz - AMG, BGBl. Nr. 185/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 193/2023,
-- 7. Ärztegesetz 1998 - ÄrzteG 1998, BGBl. I Nr. 169/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2023,
-- 8. Behinderteneinstellungsgesetz (BEinstG), BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 185/2022,
+- 7. Ärztegesetz 1998 - ÄrzteG 1998, BGBl. I Nr. 169/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2024,
+- 8. Behinderteneinstellungsgesetz (BEinstG), BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2024,
 - 9. Berufsausbildungsgesetz - BAG, BGBl. Nr. 142/1969, in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2023,
-- 10. Betriebliches Mitarbeiter- und Selbständigenvorsorgegesetz - BMSVG, BGBl. I Nr. 100/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 199/2021,
+- 10. Betriebliches Mitarbeiter- und Selbständigenvorsorgegesetz - BMSVG, BGBl. I Nr. 100/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025,
 - 11. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018,
-- 12. Bundespflegegeldgesetz - BPGG, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2023,
+- 12. Bundespflegegeldgesetz - BPGG, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2024,
 - 13. Eingetragene Partnerschaft-Gesetz - EPG, BGBl. I Nr. 135/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2021,
-- 14. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2023,
+- 14. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025,
 - 15. Entwicklungshelfergesetz, BGBl. Nr. 574/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2018,
-- 16. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2023,
-- 17. Gesundheits- und Krankenpflegegesetz - GuKG, BGBl. I Nr. 108/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2023,
+- 16. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2025,
+- 17. Gesundheits- und Krankenpflegegesetz - GuKG, BGBl. I Nr. 108/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2024,
 - 18. Heeresentschädigungsgesetz - HEG, BGBl. I Nr. 162/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018,
 - 19. Krankenanstalten-Arbeitszeitgesetz - KA-AZG, BGBl. Nr. 8/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2022,
-- 20. Kriegsopferversorgungsgesetz 1957 - KOVG 1957, BGBl. Nr. 152/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 215/2022,
-- 21. Landesvertragslehrpersonengesetz 1966 - LVG, BGBl. Nr. 172/1966, in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2022,
-- 22. Land- und forstwirtschaftliches Landeslehrpersonen-Dienstrechtsgesetz - LLDG 1985, BGBl. Nr. 296/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2023,
-- 23. Medizinproduktegesetz 2021, BGBl. Nr. 122/2021, in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2023,
-- 24. Mietrechtsgesetz - MRG, BGBl. Nr. 520/1981, in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2023,
-- 25. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023,
-- 26. Opferfürsorgegesetz, BGBl. Nr. 183/1947, in der Fassung des Bundesgesetzes BGBl. I Nr. 215/2022,
-- 27. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023,
+- 20. Kriegsopferversorgungsgesetz 1957 - KOVG 1957, BGBl. Nr. 152/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2024,
+- 21. Landesvertragslehrpersonengesetz 1966 - LVG, BGBl. Nr. 172/1966, in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2024,
+- 22. Land- und forstwirtschaftliches Landeslehrpersonen-Dienstrechtsgesetz - LLDG 1985, BGBl. Nr. 296/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2024,
+- 23. Medizinproduktegesetz 2021, BGBl. Nr. 122/2021, in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2024,
+- 24. Mietrechtsgesetz - MRG, BGBl. Nr. 520/1981, in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2025,
+- 25. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024,
+- 26. Opferfürsorgegesetz, BGBl. Nr. 183/1947, in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2024,
+- 27. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2024,
 - 28. Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022,
 - 29. Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2023,
-- 30. Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 182/2023,
+- 30. Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024,
 - 31. Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022,
-- 32. Universitätsgesetz 2002 - UG, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2023,
+- 32. Universitätsgesetz 2002 - UG, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2024,
 - 33. Unvereinbarkeit- und Transparenz-Gesetz (Unv-Transparenz-G), BGBl. Nr. 330/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2021,
 - 34. Verwaltungsvollstreckungsgesetz 1991 - VVG, BGBl. Nr. 53/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2022,
-- 35. Wehrgesetz 2001 - WG 2001, BGBl. I Nr. 146/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 207/2022,
-- 36. Zivildienstgesetz 1986 - ZDG, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 208/2022,
+- 35. Wehrgesetz 2001 - WG 2001, BGBl. I Nr. 146/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2024,
+- 36. Zivildienstgesetz 1986 - ZDG, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2024,
 - 37. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 205/2022.
 (2) Soweit in diesem Gesetz auf Verordnungen des Bundes verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung anzuwenden:
-- 1. Ärztinnen-/Ärzte-Ausbildungsordnung 2006 - ÄAO 2006, BGBl. II Nr. 286/2006, in der Fassung der Verordnung BGBl. II Nr. 147/2015,
-- 2. Ärztinnen-/Ärzte-Ausbildungsordnung 2015 - ÄAO 2015, BGBl. II Nr. 147/2015, in der Fassung der Verordnung BGBl. II Nr. 49/2022,
-- 3. Fahrradverordnung, BGBl. II Nr. 146/2001, in der Fassung der Verordnung BGBl. II Nr. 297/2013.
+- 1. Ärztinnen-/Ärzte-Ausbildungsordnung 2015 - ÄAO 2015, BGBl. II Nr. 147/2015, in der Fassung der Verordnung BGBl. II Nr. 381/2024,
+- 2. Fahrradverordnung, BGBl. II Nr. 146/2001, in der Fassung der Verordnung BGBl. II Nr. 297/2013.
 
 ## § 142
 <!-- {"label":"§ 142","id":"LBG40021889","since":"2020-01-01"} -->

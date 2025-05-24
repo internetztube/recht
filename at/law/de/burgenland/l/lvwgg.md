@@ -386,7 +386,7 @@ In den Verfahren gemäß den §§ 20a bis 20d sind alle Schriftsätze der Partei
 Für die Mitglieder des Landesverwaltungsgerichtes gelten - bei voller Wahrung ihrer Unabhängigkeit - die Bestimmungen des Dienst-, Besoldungs- und Pensionsrechts der Landesbeamtinnen und Landesbeamten sinngemäß, soweit in diesem Landesgesetz nicht anderes bestimmt ist.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40026617","since":"2024-01-01","amended_by":"LGBl. Nr. 34/2024"} -->
+<!-- {"label":"§ 24","id":"LBG40028138","since":"2025-05-24","amended_by":"LGBl. Nr. 35/2025"} -->
 
 **§ 24**
 **Anwendbarkeit des Burgenländischen Landesbeamten-Besoldungsrechtsgesetzes 2001**
@@ -398,23 +398,23 @@ Für die Mitglieder des Landesverwaltungsgerichtes gelten - bei voller Wahrung i
 (4) Das Gehalt der Mitglieder des Landesverwaltungsgerichtes wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
 | in der Gehaltsstufe | in der Verwendungsgruppe R |
 | Euro |
-| 1 | 5.492,70 |
-| 2 | 5.492,70 |
-| 3 | 5.894,30 |
-| 4 | 6.536,83 |
-| 5 | 7.300,05 |
-| 6 | 7.953,70 |
-| 7 | 8.387,10 |
-| 8 | 8.744,00 |
-| 9 | 8.869,90 |
+| 1 | 5.684,90 |
+| 2 | 5.684,90 |
+| 3 | 6.100,60 |
+| 4 | 6.765,60 |
+| 5 | 7.555,60 |
+| 6 | 8.232,10 |
+| 7 | 8.680,60 |
+| 8 | 9.050,00 |
+| 9 | 9.180,30 |
 (5) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach dem für die Vorrückung in höhere Bezüge maßgebenden Besoldungsdienstalter. Für die Vorrückungen ist § 8 Abs. 1 und 2 LBBG 2001 mit der Maßgabe anzuwenden, dass anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
 (6) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten.
-(7) Der Präsidentin oder dem Präsidenten des Landesverwaltungsgerichtes gebührt eine ruhegenussfähige Dienstzulage im Ausmaß von 2 724,20 Euro.
-(8) Der Vizepräsidentin oder dem Vizepräsidenten des Landesverwaltungsgerichtes gebührt eine ruhegenussfähige Dienstzulage im Ausmaß von 1 236,40 Euro.
-(9) Den Mitgliedern des Landesverwaltungsgerichtes gebührt eine Aufwandsentschädigung in der Höhe von 43,50 Euro.
+(7) Der Präsidentin oder dem Präsidenten des Landesverwaltungsgerichtes gebührt eine ruhegenussfähige Dienstzulage im Ausmaß von 2.819,50 Euro.
+(8) Der Vizepräsidentin oder dem Vizepräsidenten des Landesverwaltungsgerichtes gebührt eine ruhegenussfähige Dienstzulage im Ausmaß von 1 279,70 Euro.
+(9) Den Mitgliedern des Landesverwaltungsgerichtes gebührt eine Aufwandsentschädigung in der Höhe von 45,00 Euro.
 (10) Wird eine Beamtin oder ein Beamter einer anderen Besoldungsgruppe zum Mitglied des Landesverwaltungsgerichtes ernannt, so bestimmen sich seine Gehaltsstufe und sein Vorrückungstermin nach der Zeit, die für seine Vorrückung als Mitglied des Landesverwaltungsgerichtes nach den Abs. 4 und 5 maßgebend gewesen wäre.
 (11) Die §§ 33 und 41 bis 50 LBBG 2001 sind nicht anzuwenden.
-(12) Ein Mitglied des Landesverwaltungsgerichtes, dem nach seiner Amtsenthebung eine Verwendung in einer anderen Dienststelle des Landes zugewiesen wird, hat Anspruch auf Ernennung zur Beamtin oder zum Beamten der Verwendungsgruppe A.
+(12) Ein Mitglied des Landesverwaltungsgerichtes, dem nach seiner Amtsenthebung eine Verwendung in einer anderen Dienststelle des Landes zugewiesen wird, hat Anspruch auf Ernennung zur Beamtin oder zum Beamten der Verwendungsgruppe A. Im Falle einer Amtsenthebung gemäß § 22 Abs. 1 Z 3 gebührt keine Ergänzungszulage gemäß § 12 LBBG 2001.
 
 ## § 25
 <!-- {"label":"§ 25","id":"LBG40017499","since":"2015-11-01","amended_by":"LGBl. Nr. 50/2015"} -->
@@ -586,7 +586,7 @@ Für die Mitglieder des Landesverwaltungsgerichtes sind folgende Verwendungsbeze
 Mit diesem Gesetz wird die Richtlinie 2022/2041/EU über angemessene Mindestlöhne in der Europäischen Union, ABl. Nr. L 275 vom 25.10.2022 S. 33, umgesetzt.
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40027490","since":"2024-12-20","amended_by":"LGBl. Nr. 104/2024"} -->
+<!-- {"label":"§ 39","id":"LBG40028139","since":"2025-05-24","amended_by":"LGBl. Nr. 35/2025"} -->
 
 **§ 39**
 **Inkrafttreten, Außerkrafttreten**
@@ -618,3 +618,4 @@ Mit diesem Gesetz wird die Richtlinie 2022/2041/EU über angemessene Mindestlöh
 - 1. § 24 Abs. 4 mit 1. Jänner 2024,
 - 2. § 22 Abs. 2 Z 4, § 37 Abs. 1a und 7 mit dem der Kundmachung folgenden Tag; gleichzeitig entfällt § 34 Abs. 4.
 (20) Das Inhaltsverzeichnis und § 38a in der Fassung des Gesetzes LGBl. Nr. 104/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(21) § 24 Abs. 4, 7, 8 und 9 in der Fassung des Gesetzes LGBl. Nr. 35/2025 treten rückwirkend mit 1. Jänner 2025 und § 24 Abs. 12 mit dem der Kundmachung folgenden Tag in Kraft.
