@@ -13,27 +13,30 @@ language_status: "official"
 # Lehrpläne für den katholischen Religionsunterricht an VS, MS, Unterstufe AHS, allgemeinen Sonderschulen, im Berufsvorbereitungsjahr an Sonderschulen, Berufsschulen, BMS und BHS (einschließlich des Lehrgangs für Früherziehung inklusive des Lehrgangs für Berufstätige, einschließlich des Aufbaulehrgangs der Bildungsanstalt für Elementarpädagogik inklusive des Aufbaulehrgangs für Berufstätige und ausgenommen Bildungsanstalten für Elementarpädagogik und Sozialpädagogik sowie deren Kollegs und Sonderformen)
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40260310","since":"2024-02-14","amended_by":"BGBl. II Nr. 39/2024"} -->
+<!-- {"label":"§ 1","id":"NOR40269381","since":"2025-05-24","amended_by":"BGBl. II Nr. 92/2025"} -->
 
 § 1. Die nachstehend genannten Lehrpläne für den katholischen Religionsunterricht wurden von der Katholischen Kirche erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht:
-| 1. Lehrplan für den katholischen Religionsunterricht an Volkschulen | Anlage 1, |
-| 1a. Lehrplan für den katholischen Religionsunterricht an Mittelschulen und an der Unterstufe allgemeinbildender höherer Schulen | Anlage 1a, |
-| 2. Lehrplan für den katholischen Religionsunterricht an berufsbildenden höheren Schulen (ausgenommen Bildungsanstalten und Sonderformen) | Anlage 2, |
-| 3. Lehrplan für den katholischen Religionsunterricht an Sonderformen der berufsbildenden höheren Schulen (ausgenommen Kollegs und Sonderformen der Bildungsanstalten) | Anlage 3, |
-| 4. Lehrplan für den katholischen Religionsunterricht an Berufsschulen | Anlage 4, |
-| 5. Lehrplan für den katholischen Religionsunterricht an einjährigen berufsbildenden mittleren Schulen | Anlage 5, |
-| 6. Lehrplan für den katholischen Religionsunterricht an zweijährigen berufsbildenden mittleren Schulen | Anlage 6, |
-| 7. Lehrplan für den katholischen Religionsunterricht an dreijährigen berufsbildenden mittleren Schulen | Anlage 7, |
-| 8. Lehrplan für den katholischen Religionsunterricht an vierjährigen berufsbildenden mittleren Schulen | Anlage 8, |
-| 9. Lehrplan für den katholischen Religionsunterricht an Sonderformen der berufsbildenden mittleren Schulen | Anlage 9, |
-| 10. Lehrplan für den katholischen Religionsunterricht an Lehrgängen für Früherziehung (einschließlich des Lehrgangs für Berufstätige) | Anlage 10 |
-| 11. Lehrplan für den katholischen Religionsunterricht an Aufbaulehrgängen der Bildungsanstalt für Elementarpädagogik (einschließlich des Aufbaulehrgangs für Berufstätige) | Anlage 11 |
-| 12. Lehrplan für den katholischen Religionsunterricht an Lehrgängen der Bildungsanstalt für Elementarpädagogik für Absolventinnen und Absolventen der Bildungsanstalt für Sozialpädagogik (einschließlich des Lehrgangs für Berufstätige) | Anlage 12, |
-| 13. Lehrplan für den katholischen Religionsunterricht an Lehrgängen der Bildungsanstalt für Elementarpädagogik für Absolventinnen und Absolventen der Bildungsanstalt für Sozialpädagogik (einschließlich des Lehrgangs für Berufstätige) | Anlage 13, |
-| 14. Lehrplan für den katholischen Religionsunterricht an der höheren Lehranstalt für Pflege und Sozialbetreuung | Anlage 14 |
+| 1. Lehrplan für den katholischen Religionsunterricht auf der Vorschulstufe an Volksschulen (Schulstufe 0) und unter besonderer Berücksichtigung von inklusiven Unterrichtssettings | Anlage 1 |
+| 2. Lehrplan für den katholischen Religionsunterricht an Volksschulen | Anlage 2 |
+| 3. Lehrplan für den katholischen Religionsunterricht an Mittelschulen und an der Unterstufe allgemeinbildender höherer Schulen | Anlage 3 |
+| 4. Lehrplan für den katholischen Religionsunterricht an allgemeinen Sonderschulen (1.-8. Schulstufe) und unter besonderer Berücksichtigung von inklusiven Unterrichtssettings | Anlage 4 |
+| 5. Lehrplan für den katholischen Religionsunterricht im Berufsvorbereitungsjahr an Sonderschulen (9. Schulstufe) und unter besonderer Berücksichtigung von inklusiven Unterrichtssettings | Anlage 5 |
+| 6. Lehrplan für den katholischen Religionsunterricht an berufsbildenden höheren Schulen (ausgenommen Bildungsanstalten und Sonderformen) | Anlage 6 |
+| 7. Lehrplan für den katholischen Religionsunterricht an Sonderformen der berufsbildenden höheren Schulen (ausgenommen Kollegs und Sonderformen der Bildungsanstalten) | Anlage 7 |
+| 8. Lehrplan für den katholischen Religionsunterricht an Berufsschulen | Anlage 8 |
+| 9. Lehrplan für den katholischen Religionsunterricht an einjährigen berufsbildenden mittleren Schulen | Anlage 9 |
+| 10. Lehrplan für den katholischen Religionsunterricht an zweijährigen berufsbildenden mittleren Schulen | Anlage 10 |
+| 11. Lehrplan für den katholischen Religionsunterricht an dreijährigen berufsbildenden mittleren Schulen | Anlage 11 |
+| 12. Lehrplan für den katholischen Religionsunterricht an vierjährigen berufsbildenden mittleren Schulen | Anlage 12 |
+| 13. Lehrplan für den katholischen Religionsunterricht an Sonderformen der berufsbildenden mittleren Schulen | Anlage 13 |
+| 14. Lehrplan für den katholischen Religionsunterricht an Lehrgängen für Früherziehung (einschließlich des Lehrgangs für Berufstätige) | Anlage 14 |
+| 15. Lehrplan für den katholischen Religionsunterricht an Aufbaulehrgängen der Bildungsanstalt für Elementarpädagogik (einschließlich des Aufbaulehrgangs für Berufstätige) | Anlage 15 |
+| 16. Lehrplan für den katholischen Religionsunterricht an Lehrgängen der Bildungsanstalt für Elementarpädagogik für Absolventinnen und Absolventen der Bildungsanstalt für Sozialpädagogik (einschließlich des Lehrgangs für Berufstätige) | Anlage 16 |
+| 17. Lehrplan für den katholischen Religionsunterricht an Lehrgängen der Bildungsanstalt für Elementarpädagogik für Absolventinnen und Absolventen der Bildungsanstalt für Sozialpädagogik (einschließlich des Lehrgangs für Berufstätige) | Anlage 17 |
+| 18. Lehrplan für den katholischen Religionsunterricht an der höheren Lehranstalt für Pflege und Sozialbetreuung | Anlage 18 |
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40260311","since":"2024-02-14","amended_by":"BGBl. II Nr. 39/2024"} -->
+<!-- {"label":"§ 2","id":"NOR40269382","since":"2025-05-24","amended_by":"BGBl. II Nr. 92/2025"} -->
 
 § 2. Hinsichtlich des Wirksamwerdens der in § 1 genannten Lehrpläne wurde seitens der Katholischen Kirche folgende Festlegung getroffen:
 - 1. Anlage 1 (Lehrplan für den katholischen Religionsunterricht an Hauptschulen, an Neuen Mittelschulen und an der Unterstufe allgemein bildender höherer Schulen) in der Fassung der Bekanntmachungen BGBl. II Nr. 571/2003 und BGBl. II Nr. 284/2014) tritt hinsichtlich aller Schulstufen der Hauptschule und der Unterstufe der allgemein bildenden höheren Schule (5. bis 8. Stufe) mit Wirksamkeit vom 1. September 2003 an die Stelle der
@@ -54,7 +57,8 @@ bekannt gemachten Lehrpläne für den katholischen Religionsunterricht,
 - 13. Anlage 1a (Lehrplan für den katholischen Religionsunterricht an Mittelschulen und an der Unterstufe allgemeinbildender höherer Schulen) in der Fassung der Bekanntmachung BGBl. II Nr. 47/2023 tritt hinsichtlich der 1., 2. und 3. Klassen mit 1. September 2023 und hinsichtlich der 4. Klassen mit 1. September 2024 an die Stelle des in der Bekanntmachung BGBl. II Nr. 375/2021 in der Anlage 1a bekannt gemachten Lehrplanes für den katholischen Religionsunterricht.
 - 14. Anlage 11 (Lehrplan für den katholischen Religionsunterricht an Aufbaulehrgängen der Bildungsanstalt für Elementarpädagogik (einschließlich des Aufbaulehrgangs für Berufstätige)) in der Fassung der Bekanntmachung BGBl. II Nr. 183/2023 wird mit Wirksamkeit vom 1. September 2023 bekannt gemacht.
 - „15. Anlage 12 (Lehrplan für den katholischen Religionsunterricht an Lehrgängen der Bildungsanstalt für Elementarpädagogik für Absolventinnen und Absolventen der Bildungsanstalt für Sozialpädagogik (einschließlich des Lehrgangs für Berufstätige)) in der Fassung der Bekanntmachung BGBl. II Nr. 253/2023 wird mit Wirksamkeit vom 1. September 2023 bekannt gemacht.
-- 15. (Anm.: gemeint 16.) Anlage 13 (Lehrplan für den katholischen Religionsunterricht an der Fachschule für Sozialberufe mit Pflegevorbereitung) und Anlage 14 (Lehrplan für den katholischen Religionsunterricht an der höheren Lehranstalt für Pflege und Sozialbetreuung) in der Fassung der Bekanntmachung BGBl. II Nr. 39/2024 werden bekannt gemacht.
+- 16. Anlage 13 (Lehrplan für den katholischen Religionsunterricht an der Fachschule für Sozialberufe mit Pflegevorbereitung) und Anlage 14 (Lehrplan für den katholischen Religionsunterricht an der höheren Lehranstalt für Pflege und Sozialbetreuung) in der Fassung der Bekanntmachung BGBl. II Nr. 39/2024 werden bekannt gemacht.
+- 17. Anlage 1 (Lehrplan für den katholischen Religionsunterricht auf der Vorschulstufe an Volksschulen (Schulstufe 0) und unter besonderer Berücksichtigung von inklusiven Unterrichtssettings), Anlage 4 (Lehrplan für den katholischen Religionsunterricht an allgemeinen Sonderschulen (1.-8. Schulstufe) und unter besonderer Berücksichtigung von inklusiven Unterrichtssettings) hinsichtlich der 1. bis 3. und der 5. bis 8. Schulstufe und Anlage 5 (Lehrplan für den katholischen Religionsunterricht im Berufsvorbereitungsjahr an Sonderschulen (9. Schulstufe) und unter besonderer Berücksichtigung von inklusiven Unterrichtssettings) in der Fassung der Bekanntmachung BGBl. II Nr. 92/2025 werden mit Wirksamkeit von 1. September 2025 bekannt gemacht. Anlage 4 (Lehrplan für den katholischen Religionsunterricht an allgemeinen Sonderschulen (1.-8. Schulstufe) und unter besonderer Berücksichtigung von inklusiven Unterrichtssettings) in der Fassung der Bekanntmachung BGBl. II Nr. 92/2025 wird hinsichtlich der 4. Schulstufe mit Wirksamkeit von 1. September 2026 bekannt gemacht.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40165586","since":"2014-11-12","amended_by":"BGBl. II Nr. 284/2014"} -->
@@ -149,10 +153,10 @@ In der Anlage (Fachschule für Sozialberufe) wird im Abschnitt V (Lehrpläne fü
 2. In Anlage 2 (Allgemeines Bildungsziel, Schulautonome Lehrplanbestimmungen, Didaktische Grundsätze und Gemeinsame Unterrichtsgegenstände an den technischen, gewerblichen und kunstgewerblichen Fachschulen mit Betriebspraktikum) wird im Abschnitt IV (Lehrpläne für den Religionsunterricht) lit. a (Katholischer Religionsunterricht) die Wendung „Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004“ durch die Wendung „Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004 und BGBl. II Nr. 284/2014“ ersetzt.
 3. In Anlage 3 (Allgemeines Bildungsziel, Schulautonome Lehrplanbestimmungen, Didaktische Grundsätze und Gemeinsame Unterrichtsgegenstände an den kunstgewerblichen Fachschulen) wird im Abschnitt IV (Lehrpläne für den Religionsunterricht) lit. a (Katholischer Religionsunterricht) die Wendung „Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004“ durch die Wendung „Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004 und BGBl. II Nr. 284/2014“ ersetzt.
 
-## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40251177","since":"2023-09-01","amended_by":"BGBl. II Nr. 47/2023"} -->
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40269393","since":"2025-05-24","amended_by":"BGBl. II Nr. 92/2025"} -->
 
-**Anlage 1**
+**Anlage 2**
 **LEHRPLAN FÜR DEN KATHOLISCHEN RELIGIONSUNTERRICHT AN VOLKSSCHULEN**
 **Bildungs- und Lehraufgabe (1. bis 4. Klasse):**
 Der katholische Religionsunterricht leistet einen wichtigen Beitrag zur reflexiven Grundbildung, indem er einen religiösen Weltzugang erschließt, der Orientierung in fundamentalen menschlichen Lebensfragen bietet. Er kann reflektierte Lebensbewältigung und gesellschaftliche Mitgestaltung unterstützen sowie zu einer eigenen verantworteten Position in Bezug auf Religion befähigen. Angesichts globaler Herausforderungen und einer durch digitale Medien geprägten Welt bietet der Religionsunterricht Raum für die gesellschaftlichen Fragen und Erfahrungen der Schülerinnen und Schüler.
@@ -399,10 +403,10 @@ Die Schülerinnen und Schüler
 | 10Sprachliche Bildung und Lesen | 11Umweltbildung für nachhaltige Entwicklung | 12Verkehrs- und Mobilitätsbildung |
 | 13Wirtschafts-, Finanz- und Verbraucher/innenbildung |
 
-## Anl. 1a
-<!-- {"label":"Anl. 1a","id":"NOR40251178","since":"2023-09-01","amended_by":"BGBl. II Nr. 47/2023"} -->
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40269394","since":"2025-05-24","amended_by":"BGBl. II Nr. 92/2025"} -->
 
-**Anlage 1a**
+**Anlage 3**
 **LEHRPLAN FÜR DEN KATHOLISCHEN RELIGIONSUNTERRICHT AN MITTELSCHULEN UND AN DER UNTERSTUFE ALLGEMEINBILDENDER HÖHERER SCHULEN**
 **Bildungs- und Lehraufgabe (1. bis 4. Klasse):**
 Der katholische Religionsunterricht leistet einen wichtigen Beitrag zur reflexiven Grundbildung, indem er einen religiösen Weltzugang erschließt, der Orientierung in fundamentalen menschlichen Lebensfragen bietet. Er kann reflektierte Lebensbewältigung und gesellschaftliche Mitgestaltung unterstützen sowie zu einer eigenen verantworteten Position in Bezug auf Religion befähigen. Angesichts globaler Herausforderungen und einer durch digitale Medien geprägten Welt bietet der Religionsunterricht Raum für die gesellschaftlichen Fragen und Erfahrungen der Schülerinnen und Schüler.
@@ -648,10 +652,10 @@ Die Schülerinnen und Schüler
 | 10Sprachliche Bildung und Lesen | 11Umweltbildung für nachhaltige Entwicklung | 12Verkehrs- und Mobilitätsbildung |
 | 13Wirtschafts-, Finanz- und Verbraucher/innenbildung |
 
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40187275","since":"2016-10-29","amended_by":"BGBl. II Nr. 296/2016"} -->
+## Anl. 6
+<!-- {"label":"Anl. 6","id":"NOR40269395","since":"2025-05-24","amended_by":"BGBl. II Nr. 92/2025"} -->
 
-**Anlage 2**
+**Anlage 6**
 **LEHRPLAN FÜR DEN KATHOLISCHEN RELIGIONSUNTERRICHT AN BERUFSBILDENDEN HÖHEREN SCHULEN (AUSGENOMMEN BILDUNGSANSTALTEN UND SONDERFORMEN)**
 **Präambel**
 Der adaptierte Lehrplan benennt Kompetenzen und ordnet diese den Themenbereichen und Einzelthemen zu. Dabei wird gewährleistet, dass die Übersetzung der bisherigen Ziele in Kompetenzen den Inhalten und Intentionen des Lehrplanes 2003 entspricht. Die Themenbereiche sind vom zweiten bis zum fünften Jahrgang auf Semester aufgeteilt.
@@ -1061,24 +1065,24 @@ Theodizee Kompetenz 1, Kompetenz 9
 Tod und Auferstehung Kompetenz 1
 Persönliches Gebet, Meditation und Psalmen Kompetenz 1, Kompetenz 6, Kompetenz 7, Kompetenz 8
 
-## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40187276","since":"2016-10-29","amended_by":"BGBl. II Nr. 296/2016"} -->
+## Anl. 7
+<!-- {"label":"Anl. 7","id":"NOR40269401","since":"2025-05-24","amended_by":"BGBl. II Nr. 92/2025"} -->
 
-**Anlage 3**
+**Anlage 7**
 **LEHRPLAN FÜR DEN KATHOLISCHEN RELIGIONSUNTERRICHT AN SONDERFORMEN DER BERUFSBILDENDEN HÖHEREN SCHULEN (AUSGENOMMEN KOLLEGS UND SONDERFORMEN DER BILDUNGSANSTALTEN)**
 **1. Bildungs- und Lehraufgabe**
-Siehe Anlage 2 Z 1.
+Siehe Anlage 6 Z 1.
 **2. Didaktische Grundsätze**
-Die in Anlage 2 Z 2 angeführten didaktischen Grundsätze gelten sinngemäß und in analoger Interpretation. Diese sind auf die Situation von Schülerinnen und Schülern, gegebenenfalls Studierenden, unter Einbeziehung der verschiedenen Arbeitsweisen der Erwachsenenbildung anzuwenden.
+Die in Anlage 6 Z 2 angeführten didaktischen Grundsätze gelten sinngemäß und in analoger Interpretation. Diese sind auf die Situation von Schülerinnen und Schülern, gegebenenfalls Studierenden, unter Einbeziehung der verschiedenen Arbeitsweisen der Erwachsenenbildung anzuwenden.
 An berufsbildenden höheren Schulen für Berufstätige soll auch die Familiensituation der Studierenden, die zum Teil selbst schon Eltern sind, Beachtung finden.
 **3. Themenbereiche und an Kompetenzen orientierte Einzelthemen**
-Es gelten die in Anlage 2 Z 3 und 4 angeführten Kompetenzen, Themenbereiche und an den Kompetenzen orientierten Einzelthemen.
+Es gelten die in Anlage 6 Z 3 und 4 angeführten Kompetenzen, Themenbereiche und an den Kompetenzen orientierten Einzelthemen.
 Die Themenbereiche sind in Schulen für Berufstätige sowie in Sonderformen, in denen Religion nicht im Ausmaß von fünf Jahren unterrichtet wird, in einer der Schulart und der Schuldauer entsprechenden Lehrstoffverteilung auszuwählen und aufzuteilen.
 
-## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40189159","since":"2016-09-01","amended_by":"BGBl. II Nr. 431/2016"} -->
+## Anl. 8
+<!-- {"label":"Anl. 8","id":"NOR40269402","since":"2025-05-24","amended_by":"BGBl. II Nr. 92/2025"} -->
 
-**Anlage 4**
+**Anlage 8**
 **LEHRPLAN FÜR DEN KATHOLISCHEN RELIGIONSUNTERRICHT AN BERUFSSCHULEN**
 **1. Bildungs- und Lehraufgabe:**
 **1.1 Katholischer Religionsunterricht im Rahmen der schulischen Bildung**
@@ -1204,10 +1208,10 @@ Die Schülerinnen und Schüler erkennen im christlichen Glauben eine tragfähige
 - – Kirche, ihre Aufgaben und Ämter
 - – Kirchenbeitrag
 
-## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40165656","since":"2014-11-12","amended_by":"BGBl. II Nr. 284/2014"} -->
+## Anl. 9
+<!-- {"label":"Anl. 9","id":"NOR40269403","since":"2025-05-24","amended_by":"BGBl. II Nr. 92/2025"} -->
 
-**Anlage 5**
+**Anlage 9**
 **LEHRPLAN FÜR DEN Katholischen Religionsunterricht aN EINJÄHRIGEN BERUFSBILDENDEN MITTLEREN SCHULEN**
 **Präambel**
 Der adaptierte Lehrplan benennt Kompetenzen und ordnet diese den Themenbereichen und Einzelthemen zu. Dabei wird gewährleistet, dass die Übersetzung der bisherigen Ziele in Kompetenzen den Inhalten und Intentionen des Lehrplanes 2004 entspricht.
@@ -1319,10 +1323,10 @@ Die Schülerinnen und Schüler …
 - – Okkulte Phänomene und Praktiken
 - – Sehnsucht nach Heil
 
-## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40165657","since":"2014-11-12","amended_by":"BGBl. II Nr. 284/2014"} -->
+## Anl. 10
+<!-- {"label":"Anl. 10","id":"NOR40269404","since":"2025-05-24","amended_by":"BGBl. II Nr. 92/2025"} -->
 
-**Anlage 6**
+**Anlage 10**
 **LEHRPLAN FÜR DEN KATHOLISCHEN RELIGIONSUNTERRICHT AN ZWEIJÄHRIGEN BERUFSBILDENDEN MITTLEREN SCHULEN**
 **Präambel**
 Der adaptierte Lehrplan benennt Kompetenzen und ordnet diese den Themenbereichen und Einzelthemen zu. Dabei wird gewährleistet, dass die Übersetzung der bisherigen Ziele in Kompetenzen den Inhalten und Intentionen des Lehrplanes 2004 entspricht.
@@ -1468,10 +1472,10 @@ Die Schülerinnen und Schüler …
 - – Eucharistie
 - – Gottesdienstgestaltung
 
-## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40165658","since":"2014-11-12","amended_by":"BGBl. II Nr. 284/2014"} -->
+## Anl. 11
+<!-- {"label":"Anl. 11","id":"NOR40269405","since":"2025-05-24","amended_by":"BGBl. II Nr. 92/2025"} -->
 
-**Anlage 7**
+**Anlage 11**
 **LEHRPLAN FÜR DEN Katholischen Religionsunterricht an DREIJÄHRIGEN BERUFSBILDENDEN MITTLEREN SCHULEN**
 **Präambel**
 Der adaptierte Lehrplan benennt Kompetenzen und ordnet diese den Themenbereichen und Einzelthemen zu. Dabei wird gewährleistet, dass die Übersetzung der bisherigen Ziele in Kompetenzen den Inhalten und Intentionen des Lehrplanes 2004 entspricht. Die Themenbereiche sind ab der 2. Klasse auf Semester aufgeteilt.
@@ -1654,10 +1658,10 @@ Die Schülerinnen und Schüler …
 - – Christliche Kirchen, Ökumene
 - – Weltweite Gerechtigkeit, Globalisierung, Konsumverhalten
 
-## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40165659","since":"2014-11-12","amended_by":"BGBl. II Nr. 284/2014"} -->
+## Anl. 12
+<!-- {"label":"Anl. 12","id":"NOR40269406","since":"2025-05-24","amended_by":"BGBl. II Nr. 92/2025"} -->
 
-**Anlage 8**
+**Anlage 12**
 **LEHRPLAN FÜR DEN KATHOLISCHEN RELIGIONSUNTERRICHT AN VIERJÄHRIGEN BERUFSBILDENDEN MITTLEREN SCHULEN**
 **Präambel**
 Der adaptierte Lehrplan benennt Kompetenzen und ordnet diese den Themenbereichen und Einzelthemen zu. Dabei wird gewährleistet, dass die Übersetzung der bisherigen Ziele in Kompetenzen den Inhalten und Intentionen des Lehrplanes 2004 entspricht. Die Themenbereiche sind ab der 2. Klasse auf Semester aufgeteilt.
@@ -1868,10 +1872,10 @@ Die Schülerinnen und Schüler …
 - – Christliche Soziallehre
 - – Weltweite Gerechtigkeit, Globalisierung, Konsumverhalten
 
-## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40165660","since":"2014-11-12","amended_by":"BGBl. II Nr. 284/2014"} -->
+## Anl. 13
+<!-- {"label":"Anl. 13","id":"NOR40269407","since":"2025-05-24","amended_by":"BGBl. II Nr. 92/2025"} -->
 
-**Anlage 9**
+**Anlage 13**
 **LEHRPLAN FÜR DEN KATHOLISCHEN RELIGIONSUNTERRICHT AN SONDERFORMEN DER BERUFSBILDENDEN MITTLEREN SCHULEN**
 **Präambel**
 Der adaptierte Lehrplan benennt Kompetenzen und ordnet diese den Themenbereichen und Einzelthemen zu. Dabei wird gewährleistet, dass die Übersetzung der bisherigen Ziele in Kompetenzen den Inhalten und Intentionen des Lehrplanes 2004 entspricht.
@@ -2004,10 +2008,10 @@ Die Schülerinnen und Schüler …
 - – Engagement und Solidarität
 - – Umgang mit Macht, Führungsqualitäten, Kommunikationsmodelle
 
-## Anl. 10
-<!-- {"label":"Anl. 10","id":"NOR40247465","since":"2022-09-01","amended_by":"BGBl. II Nr. 376/2022"} -->
+## Anl. 14
+<!-- {"label":"Anl. 14","id":"NOR40269408","since":"2025-05-24","amended_by":"BGBl. II Nr. 92/2025"} -->
 
-**Anlage 10**
+**Anlage 14**
 **Lehrplan für den katholischen Religionsunterricht Lehrgang für Früherziehung**
 **PRÄAMBEL**
 Im Gegenstand Katholische Religion liegen die Schwerpunkte auf Religionspädagogik und auf religiöser und spiritueller Bildung der Kinder vom 1. bis 3. Lebensjahr. Dem Charakter des Lehrplans als Rahmenlehrplan entspricht, dass die Formulierung von inhaltsbezogenen Teilkompetenzen bzw. die damit verbundene thematische Schwerpunktsetzung (vgl. die im Lehrplan genannten Einzelthemen) Aufgabe der Lehrerinnen und Lehrer ist.
@@ -2045,15 +2049,15 @@ Die Absolventinnen und Absolventen können Alltagsrituale, Stilleübungen und Ge
 - – Stilleübungen, Gebetsformen und -haltungen
 - – Philosophieren und Theologisieren mit Kindern
 
-## Anl. 11
-<!-- {"label":"Anl. 11","id":"NOR40253448","since":"2023-09-01","amended_by":"BGBl. II Nr. 183/2023"} -->
+## Anl. 15
+<!-- {"label":"Anl. 15","id":"NOR40269409","since":"2025-05-24","amended_by":"BGBl. II Nr. 92/2025"} -->
 
-**Anlage 11**
+**Anlage 15**
 
-## Anl. 12
-<!-- {"label":"Anl. 12","id":"NOR40255481","since":"2023-09-01","amended_by":"BGBl. II Nr. 253/2023"} -->
+## Anl. 16
+<!-- {"label":"Anl. 16","id":"NOR40269410","since":"2025-05-24","amended_by":"BGBl. II Nr. 92/2025"} -->
 
-**Anlage 12**
+**Anlage 16**
 **LEHRPLAN FÜR DEN KATHOLISCHEN RELIGIONSUNTERRICHT FÜR DEN LEHRGANG DER BILDUNGSANSTALT FÜR ELEMENTARPÄDAGOGIK FÜR ABSOLVENTINNEN UND ABSOLVENTEN DER BILDUNGSANSTALT FÜR SOZIALPÄDAGOGIK**
 **Präambel**
 Im Gegenstand Katholische Religion liegen die Schwerpunkte auf der Religionspädagogik und auf religiöser Bildung des Kindes im elementarpädagogischen Bereich. Der Lehrplan baut auf die Kompetenzen der bereits absolvierten Bildungsanstalt für Sozialpädagogik auf.
@@ -2094,10 +2098,10 @@ Interreligiöses und interkulturelles Lernen: kindgemäße Formen der Begegnung 
 Elternarbeit zu religiöser Bildung und interreligiöser Begegnung
 Das Bild des Kindes in den Religionen – Würde des Kindes – Kinderrechte
 
-## Anl. 13
-<!-- {"label":"Anl. 13","id":"NOR40260313","since":"2024-02-14","amended_by":"BGBl. II Nr. 39/2024"} -->
+## Anl. 17
+<!-- {"label":"Anl. 17","id":"NOR40269411","since":"2025-05-24","amended_by":"BGBl. II Nr. 92/2025"} -->
 
-**Anlage 13**
+**Anlage 17**
 **LEHRPLAN FÜR DEN KATHOLISCHEN RELIGIONSUNTERRICHT AN DER FACHSCHULE FÜR SOZIALBERUFE MIT PFLEGEVORBEREITUNG**
 **Präambel**
 Der Lehrplan benennt Kompetenzen und ordnet sie Themenbereichen und Einzelthemen zu. Die Themenbereiche sind ab der zweiten Klasse auf Semester (Kompetenzmodule) aufgeteilt.
@@ -2276,10 +2280,10 @@ Christliche Kirchen, Ökumene
 Religiöse Praxis in einer säkularen und religiös vielfältigen Gesellschaft
 Interreligiöses Begegnungslernen
 
-## Anl. 14
-<!-- {"label":"Anl. 14","id":"NOR40260314","since":"2024-02-14","amended_by":"BGBl. II Nr. 39/2024"} -->
+## Anl. 18
+<!-- {"label":"Anl. 18","id":"NOR40269412","since":"2025-05-24","amended_by":"BGBl. II Nr. 92/2025"} -->
 
-**Anlage 14**
+**Anlage 18**
 **LEHRPLAN FÜR EN KATHOLISCHEN RELIGIONSUNTERRICHT AN DER HÖHEREN LEHRANSTALT FÜR PFLEGE UND SOZIALBETREUUNG**
 **Präambel**
 Der Lehrplan benennt Kompetenzen und ordnet sie Themenbereichen und Einzelthemen zu. Die Themenbereiche sind vom zweiten bis zum fünften Jahrgang auf Semester aufgeteilt.
