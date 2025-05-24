@@ -579,14 +579,25 @@ Bis zum Einlangen dieser Mitteilung ist die Frist gemäß § 11 Abs. 5 FPG gehem
 (5) Nach dieser Bestimmung ist Familienangehöriger, wer Elternteil eines minderjährigen Kindes, Ehegatte oder zum Zeitpunkt der Antragstellung minderjähriges lediges Kind eines Fremden ist, dem der Status des subsidiär Schutzberechtigten oder des Asylberechtigten zuerkannt wurde, sofern die Ehe bei Ehegatten bereits vor der Einreise des subsidiär Schutzberechtigten oder des Asylberechtigten bestanden hat; dies gilt weiters auch für eingetragene Partner, sofern die eingetragene Partnerschaft bereits vor der Einreise des subsidiär Schutzberechtigten oder des Asylberechtigten bestanden hat.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40180788","since":"2016-05-21","amended_by":"BGBl. I Nr. 24/2016"} -->
+<!-- {"label":"§ 36","id":"NOR40269273","since":"2025-05-24","amended_by":"BGBl. I Nr. 17/2025"} -->
 
 **5. Abschnitt**
-**Sonderbestimmungen zur Aufrechterhaltung der öffentlichen Ordnung und des Schutzes der inneren Sicherheit während der Durchführung von Grenzkontrollen**
+**Sonderbestimmungen zur Aufrechterhaltung der öffentlichen Ordnung und des Schutzes der inneren Sicherheit**
 **Verordnung der Bundesregierung**
 § 36. (1) Stellt die Bundesregierung im Einvernehmen mit dem Hauptausschuss des Nationalrates mit Verordnung fest, dass die Aufrechterhaltung der öffentlichen Ordnung und der Schutz der inneren Sicherheit gefährdet sind, sind die Bestimmungen dieses Abschnittes während der Gültigkeitsdauer dieser Verordnung und der Durchführung von Grenzkontrollen an den Binnengrenzen (§ 10 Abs. 2 des Bundesgesetzes über die Durchführung von Personenkontrollen aus Anlass des Grenzübertrittes (Grenzkontrollgesetzes – GrekoG), BGBl. Nr. 435/1996) anzuwenden. §§ 17 und 18 Bundeshaushaltsgesetz 2013 (BHG 2013), BGBl. I Nr. 139/2009, sind in Bezug auf die Erlassung und Verlängerung dieser Verordnung und jener nach § 37 nicht anwendbar. Die Sonderbestimmungen für das Flughafenverfahren (3. Abschnitt) bleiben von diesem Abschnitt unberührt.
-(2) Die Feststellung, dass die Aufrechterhaltung der öffentlichen Ordnung und der Schutz der inneren Sicherheit gefährdet sind, hat die Bundesregierung gegenüber dem Hauptausschuss des Nationalrates schriftlich zu begründen. Dabei ist besonders auf die Anzahl von Fremden, die einen Antrag auf internationalen Schutz stellen, und auf jene staatlichen Systeme einzugehen, deren Funktionieren durch die aktuellen Migrationsbewegungen beeinträchtigt wird.
+(1a) In der Verordnung der Bundesregierung (Abs. 1) ist festzulegen, welche Regelungen der §§ 36a bis 41 während ihrer Gültigkeitsdauer Anwendung finden. Finden während der Gültigkeitsdauer der Verordnung Grenzkontrollen an der Binnengrenze nicht oder nur an bestimmten Abschnitten statt, so ist ausschließlich § 36a anwendbar.
+(2) Die Feststellung, dass die Aufrechterhaltung der öffentlichen Ordnung und der Schutz der inneren Sicherheit gefährdet sind, hat die Bundesregierung gegenüber dem Hauptausschuss des Nationalrates schriftlich zu begründen. Dabei ist besonders auf die Anzahl von Fremden, die einen Antrag auf internationalen Schutz oder auf Einreise gemäß § 35 stellen, und auf jene staatlichen Systeme einzugehen, deren Funktionieren durch die aktuellen Migrationsbewegungen beeinträchtigt wird.
 (3) Die Verordnung nach Abs. 1 kann für eine Gültigkeitsdauer von bis zu sechs Monaten erlassen und höchstens drei Mal um jeweils bis zu sechs Monate verlängert werden.
+
+## § 36a
+<!-- {"label":"§ 36a","id":"NOR40269276","since":"2025-05-24","amended_by":"BGBl. I Nr. 17/2025"} -->
+
+**Anträge auf Einreise gemäß § 35**
+§ 36a. (1) Der Lauf der Frist und die Pflicht zur Entscheidung über Anträge gemäß § 35 sind während der Gültigkeitsdauer einer Verordnung der Bundesregierung nach § 36 Abs. 1 gehemmt, soweit in Abs. 2 nichts anderes bestimmt ist.
+(2) Die Hemmung gemäß Abs. 1 tritt nicht ein, wenn eine Erledigung des Antrags innerhalb von sechs Monaten (§ 73 Abs. 1 AVG) gemäß Art. 8 EMRK (§ 9 Abs. 2 BFA-VG) dringend geboten ist. Die Mitteilung des Bundesamts gemäß § 35 Abs. 4 hat eine Einschätzung zu enthalten, ob diese Voraussetzung zutrifft.
+(3) Die für den Entfall der Hemmung nach Abs. 2 sprechenden Gründe sind bereits in dem Antrag auf Einreise gemäß § 35 genau zu bezeichnen. Auf gesonderten Antrag des Fremden hat die Vertretungsbehörde binnen acht Wochen mit Feststellungsbescheid zu entscheiden, ob die Voraussetzungen des Abs. 2 erster Satz vorliegen. Ein solcher Antrag, eine gegen dessen Zurück- oder Abweisung erhobene Beschwerde und eine wegen dessen nicht rechtzeitiger Erledigung erhobene Säumnisbeschwerde werden gegenstandslos, sobald über den Antrag auf Einreise gemäß § 35 entschieden ist.
+(4) Die Minderjährigkeit der Person, von welcher der Status des Asyl- oder subsidiär Schutzberechtigten im Familienverfahren (§ 34) abgeleitet werden soll (§ 35 Abs. 5 erster Fall), ist anhand des Zeitpunktes der Stellung des Antrages gemäß § 35 zu beurteilen.
+(5) Dem Antragsteller ist anlässlich der Antragstellung ein Merkblatt insbesondere zu den Rechtsfolgen gemäß Abs. 1 und 2 sowie zu der ihn treffenden Obliegenheit und seinem Antragsrecht gemäß Abs. 3 oder § 75 Abs. 28 in einer ihm verständlichen Sprache zu übergeben. Dieses Merkblatt ist in jenen Sprachen bereitzuhalten, von denen anzunehmen ist, dass die Antragsteller sie verstehen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40180789","since":"2016-05-21","amended_by":"BGBl. I Nr. 24/2016"} -->
@@ -885,7 +896,7 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 (Anm.: lit. b aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40262633","since":"2024-07-05","amended_by":"BGBl. I Nr. 67/2024"} -->
+<!-- {"label":"§ 73","id":"NOR40269274","since":"2025-05-24","amended_by":"BGBl. I Nr. 17/2025"} -->
 
 **Zeitlicher Geltungsbereich**
 § 73. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -915,6 +926,7 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 (24a) § 57 Abs. 1 Z 3 und Abs. 4 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, tritt mit 1. Juli 2021 in Kraft.
 (25) § 58 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2020 tritt mit 1. Juli 2022 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
 (26) § 62 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2024 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(27) Die Änderungen des Inhaltsverzeichnisses, der Überschrift des 5. Abschnitts des 4. Hauptstücks und des § 36 Abs. 2 sowie § 36 Abs. 1a und § 36a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2025 treten mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 30. September 2026 außer Kraft.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40067776","since":"2006-01-01"} -->
@@ -923,7 +935,7 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 § 74. Die Bestimmungen der Genfer Flüchtlingskonvention bleiben unberührt.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40205467","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 75","id":"NOR40269275","since":"2025-05-24","amended_by":"BGBl. I Nr. 17/2025"} -->
 
 **Übergangsbestimmungen**
 § 75. (1) Alle am 31. Dezember 2005 anhängigen Verfahren sind nach den Bestimmungen des Asylgesetzes 1997 mit der Maßgabe zu Ende zu führen, dass in Verfahren, die nach dem 31. März 2009 beim Bundesasylamt anhängig sind oder werden, § 10 in der Fassung BGBl. I Nr. 29/2009 mit der Maßgabe anzuwenden ist, dass eine Abweisung des Asylantrages, wenn unter einem festgestellt wurde, dass die Zurückweisung, Zurückschiebung oder Abschiebung des Asylwerbers in seinen Herkunftsstaat zulässig ist, oder eine Zurückweisung des Asylantrages als Entscheidung nach dem Asylgesetz 2005 gilt. § 44 AsylG 1997 gilt. Die §§ 24, 26, 54 bis 57 und 60 dieses Bundesgesetzes sind auf diese Verfahren anzuwenden. § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2009 ist auf diese Verfahren mit der Maßgabe anzuwenden, dass das Bundesasylamt oder der Asylgerichtshof zur Erlassung einer Ausweisung zuständig ist und der Sachverhalt, der zur Einleitung des Ausweisungsverfahrens führen würde, nach dem 31. Dezember 2005 verwirklicht wurde. § 57 Abs. 5 und 6 ist auf diese Verfahren mit der Maßgabe anzuwenden, dass nur Sachverhalte, die nach dem 31. Dezember 2005 verwirklicht wurden, zur Anwendung dieser Bestimmungen führen.
@@ -967,6 +979,9 @@ so hat das Bundesverwaltungsgericht in jedem Verfahren zu entscheiden, ob in die
 (25) Liegen bei Inkrafttreten dieses Bundesgesetzes die technischen Voraussetzungen für eine Ausstellung der Karte für Asylberechtigte noch nicht vor, ist diese nach Wegfall des Hinderungsgrundes auszufolgen.
 (26) Für Beschwerden gegen eine Hinderung an der Einreise, eine Zurückweisung oder eine Zurückschiebung gemäß § 40 iVm §§ 41 oder 45 FPG und die Rechtsfolgen in Bezug auf den Antrag auf internationalen Schutz (§ 41 Abs. 2 und 3) gelten die Bestimmungen des 5. Abschnittes des 4. Hauptstückes auch nach Ende seiner Anwendbarkeit (§ 36 Abs. 1) weiter.
 (27) § 17a in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 ist auf im Bundesgebiet aufhältige drittstaatszugehörige minderjährige ledige Kinder, deren Vertreter einen Antrag auf internationalen Schutz vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 56/2018 eingebracht haben, sowie auf vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 56/2018 im Bundesgebiet nachgeborene drittstaatszugehörige Kinder und deren Vertreter nicht anzuwenden.
+(28) In Verfahren nach § 35, die zum Zeitpunkt des Inkrafttretens einer Verordnung der Bundesregierung nach § 36 Abs. 1 bereits anhängig waren, gilt § 36a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2025 mit der Maßgabe, dass die für den Entfall der Fristenhemmung sprechenden Gründe ohne unnötigen Aufschub, spätestens aber in der Beschwerde wegen Verletzung der Entscheidungspflicht gemäß Art. 130 Abs. 1 Z 3 B-VG (Säumnisbeschwerde) – nach vorheriger Rechtsbelehrung gemäß § 13a AVG – genau zu bezeichnen sind.
+(29) Antragstellern, deren Verfahren nach § 35 zum Zeitpunkt des Inkrafttretens einer Verordnung der Bundesregierung nach § 36 Abs. 1 bereits anhängig ist, ist das Merkblatt gemäß § 36a Abs. 5 ohne unnötigen Aufschub nach Inkrafttreten des genannten Bundesgesetzes zur Verfügung zu stellen.
+(30) In allen zum Zeitpunkt des Inkrafttretens einer Verordnung der Bundesregierung nach § 36 Abs. 1 bereits anhängigen oder während deren Gültigkeitsdauer anhängig gewordenen Verfahren nach § 35 ist die Minderjährigkeit der Person, von welcher der Status des Asyl- oder subsidiär Schutzberechtigten im Familienverfahren (§ 34) abgeleitet werden soll (§ 35 Abs. 5 erster Fall), auch dann gemäß § 36a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2025 zu beurteilen, wenn über den Antrag auf Einreise erst nach dem Außerkrafttreten der genannten Verordnung oder dem 30. September 2026 entschieden wird.
 
 ## Art. 79
 <!-- {"label":"Art. 79","id":"NOR40112966","since":"2009-12-31"} -->
