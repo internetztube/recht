@@ -46,7 +46,7 @@ language_status: "official"
 10 Wochenstunden der Lehrverpflichtungsgruppe III ab 401 Internatsschülern
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40180938","since":"2016-05-12","amended_by":"BGBl. II Nr. 105/2016"} -->
+<!-- {"label":"§ 5","id":"NOR40269506","since":"2025-05-29","amended_by":"BGBl. II Nr. 100/2025"} -->
 
 **Betreuung von IT-Arbeitsplätzen**
 § 5. (1) Die pädagogische Betreuung von Informationstechnologie-Arbeitsplätzen (IT-Arbeitsplätzen) für pädagogisch-fachliche Einsatzbereiche ist in dem in Abs. 2 angeführten Ausmaß in die Lehrverpflichtung einzurechnen. Diese Betreuung umfasst im pädagogisch-fachlichen Bereich insbesondere
@@ -71,12 +71,13 @@ language_status: "official"
 | 1301 bis 1400 | 7,8 |
 Die Anzahl der Schülerinnen und Schüler bemisst sich für das jeweilige Schuljahr auf Grund der Gesamtzahl der Schülerinnen und Schüler zum Stichtag der österreichischen Schulstatistik zum vorangegangenen Schuljahr für die betreffende Schulart. Mit den oben angeführten sich an der Anzahl der Schülerinnen und Schüler bemessenden Werteinheiten gelten die gleichfalls mitzubetreuenden Lehrpersonen als berücksichtigt.
 (3) Für die pädagogisch-fachliche Betreuung von IT-Arbeitsplätzen an einem Schulstandort mit einer IT-Fachrichtung oder einem IT-Ausbildungsschwerpunkt oder für Schulen mit einem IT-Schwerpunkt im Umfang von insgesamt mindestens zusätzlichen sechs Wochenstunden gebührt eine Einrechnung in die Lehrverpflichtung von 1,105 Werteinheiten.
+(3a) Für die pädagogisch-fachliche Betreuung der zur Erreichung facheinschlägiger Berufsqualifikation erforderlichen IT-Arbeitsplätze unter umfassendem Einsatz hochwertiger Software (insbesondere CAD-Anlagen) an Schulstandorten mit entsprechender Fachabteilung gebührt eine Einrechnung in die Lehrverpflichtung im Ausmaß von 1,105 Werteinheiten.
 (4) Für die pädagogisch-fachliche Betreuung von im Unterricht verwendeten Lernplattformen (LMS-Systemen) wie beispielsweise Moodle oder dotLRN gebührt, wenn mindestens die Hälfte der Schülerinnen und Schüler sowie der Lehrpersonen eines Schulstandortes mit LMS-Systemen verwaltet werden, eine Einrechnung in die Lehrverpflichtung von 1,105 Werteinheiten.
-(5) Die Einrechnungen in die Lehrverpflichtung gemäß Abs. 3 und 4 gebühren zusätzlich zu den sich gemäß den Abs. 1 und 2 ergebenden Einrechnungen.
+(5) Die Einrechnungen in die Lehrverpflichtung gemäß Abs. 3, 3a und 4 gebühren zusätzlich zu den sich gemäß den Abs. 1 und 2 ergebenden Einrechnungen.
 (6) Sind an einer Schule mehrere Lehrpersonen mit der pädagogisch-fachlichen Betreuung von IT-Arbeitsplätzen befasst, so sind die Einrechnungen auf diese Lehrpersonen unter Bedachtnahme auf die übertragenen Aufgaben aufzuteilen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40180937","since":"2016-05-12","amended_by":"BGBl. II Nr. 105/2016"} -->
+<!-- {"label":"§ 6","id":"NOR40269507","since":"2025-05-29","amended_by":"BGBl. II Nr. 100/2025"} -->
 
 **Inkrafttreten; Außerkrafttreten**
 § 6. (1) Mit Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Land- und Forstwirtschaft vom 5. Juli 1990 über die Einrechnung von Nebenleistungen in die Lehrverpflichtung der Bundeslehrer, BGBl. Nr. 556/1990, in der Fassung BGBl. II Nr. 380/1998, außer Kraft.
@@ -84,3 +85,4 @@ Die Anzahl der Schülerinnen und Schüler bemisst sich für das jeweilige Schulj
 (3) § 5 in der Fassung der Verordnung BGBl. II Nr. 76/2014 tritt mit Ablauf des 31. August 2014 außer Kraft.
 (4) § 5 in der Fassung der Verordnung BGBl. II Nr. 144/2015 tritt mit Ablauf des 31. August 2015 außer Kraft.
 (5) § 5 in der Fassung der Verordnung BGBl. II Nr. 105/2016 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(6) § 5 Abs. 3a und 5 in der Fassung der Verordnung BGBl. II Nr. 100/2025 treten mit dem der Kundmachung der Verordnung folgenden Tag in Kraft.
