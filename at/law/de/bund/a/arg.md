@@ -350,12 +350,12 @@ Anteilige Ruhetage werden in dieser Berechnung der Mindestanzahl von aufeinander
 In diesem Fall gelten stattdessen die §§ 22b und 22c.
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"NOR12108825","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 22b","id":"NOR40269390","since":"2025-05-31","amended_by":"BGBl. I Nr. 19/2025"} -->
 
 **Wöchentliche Ruhezeit**
 § 22b. (1) Der Lenker hat in jeder Woche Anspruch auf eine ununterbrochene wöchentliche Ruhezeit von mindestens 45 Stunden. Diese wöchentliche Ruhezeit kann auf 36 zusammenhängende Stunden verkürzt werden. Durch Kollektivvertrag kann zugelassen werden, daß die wöchentliche Ruhezeit außerhalb des Standortes des Fahrzeuges oder des Heimatortes des Lenkers auf 24 zusammenhängende Stunden verkürzt wird. Jede Verkürzung ist durch eine zusammenhängende Ruhezeit auszugleichen, die vor Ende der auf die betreffende Woche folgenden dritten Woche zu nehmen ist. Diese als Ausgleich zustehende Ruhezeit ist zusammen mit einer anderen mindestens achtstündigen Ruhezeit zu gewähren, und zwar über Verlangen des Lenkers am Aufenthaltsort des Fahrzeugs oder am Heimatort des Lenkers.
 (2) Eine wöchentliche Ruhezeit, die in einer Woche beginnt und in die darauffolgende Woche reicht, kann auch der zweiten Woche zugerechnet werden.
-(3) Zwischen zwei wöchentlichen Ruhezeiten dürfen höchstens sechs Tage liegen. Durch Kollektivvertrag kann zugelassen werden, daß im grenzüberschreitenden Personenverkehr mit Ausnahme des Linienverkehrs zwischen zwei wöchentlichen Ruhezeiten höchstens zwölf Tage liegen dürfen und die wöchentlichen Ruhezeiten in einem Durchrechnungszeitraum von zwei Wochen spätestens am Ende der zweiten Woche zusammen gewährt werden.
+(3) Zwischen zwei wöchentlichen Ruhezeiten dürfen höchstens sechs Tage liegen. Durch Kollektivvertrag kann zugelassen werden, dass im Personengelegenheitsverkehr gemäß Art. 4 lit. na der Verordnung (EG) Nr. 561/2006 zwischen zwei wöchentlichen Ruhezeiten höchstens zwölf Tage liegen dürfen und die wöchentlichen Ruhezeiten in einem Durchrechnungszeitraum von zwei Wochen spätestens am Ende der zweiten Woche zusammen gewährt werden.
 
 ## § 22c
 <!-- {"label":"§ 22c","id":"NOR40166250","since":"2016-06-15","amended_by":"BGBl. I Nr. 91/2014"} -->
@@ -504,7 +504,7 @@ zu bestrafen.
 § 32a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 32b
-<!-- {"label":"§ 32b","id":"NOR40243263","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
+<!-- {"label":"§ 32b","id":"NOR40269391","since":"2025-05-31","amended_by":"BGBl. I Nr. 19/2025"} -->
 
 **Bezugnahme auf Richtlinien**
 § 32b. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
@@ -515,7 +515,7 @@ zu bestrafen.
 - 5. Richtlinie 2000/79/EG des Rates vom 27. November 2000 über die Durchführung der von der Vereinigung Europäischer Fluggesellschaften (AEA), der Europäischen Transportarbeiter-Föderation (ETF), der European Cockpit Association (ECA), der European Regions Airline Association (ERA) und der International Air Carrier Association (IACA) geschlossenen Europäischen Vereinbarung über die Arbeitszeitorganisation für das fliegende Personal der Zivilluftfahrt (ABl. Nr. L 302 vom 01.12.2000 S. 57);
 - 6. Richtlinie 2002/15/EG des Europäischen Parlaments und des Rates vom 11. März 2002 zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransportes ausüben (ABl. Nr. L 80 vom 23.03.2002 S. 35);
 - 7. Richtlinie 2005/47/EG des Europäischen Parlaments und des Rates vom 18. Juli 2005 betreffend die Vereinbarung zwischen der Gemeinschaft der Europäischen Bahnen (CER) und der Europäischen Transportarbeiter-Föderation (ETF) über bestimmte Aspekte der Einsatzbedingungen des fahrenden Personals im interoperablen grenzüberschreitenden Verkehr im Eisenbahnsektor (ABl. Nr. L 195 vom 27.07.2005, S. 15);
-- 8. Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates vom 15. März 2006 über die Mindestbedingungen für die Durchführung der Verordnungen (EWG) Nr. 3820/85 und (EWG) Nr. 3821/85 des Rates über Sozialvorschriften für Tätigkeiten im Kraftverkehr sowie zur Aufhebung der Richtlinie 88/599/EWG des Rates, ABl. Nr. L 102 vom 11.4.2006 S. 35, in der Fassung der Richtlinie (EU) Nr. 2020/1057 vom 15. Juli 2020, ABl. Nr. L 249 vom 31.07.2020 S. 49;
+- 8. Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates vom 15. März 2006 über die Mindestbedingungen für die Durchführung der Verordnungen (EWG) Nr. 3820/85 und (EWG) Nr. 3821/85 des Rates über Sozialvorschriften für Tätigkeiten im Kraftverkehr sowie zur Aufhebung der Richtlinie 88/599/EWG des Rates, ABl. Nr. L 102 vom 11.4.2006 S. 35, in der Fassung der Delegierten Richtlinie (EU) 2024/846, ABl. Nr. L vom 31.5.2024, S. 1;
 - 9. Richtlinie 2014/112/EU zur Durchführung der von der Europäischen Binnenschifffahrts Union (EBU), der Europäischen Schifferorganisation (ESO) und der Europäischen Transportarbeiter-Föderation (ETF) geschlossenen Europäischen Vereinbarung über die Regelung bestimmter Aspekte der Arbeitszeitgestaltung in der Binnenschifffahrt, ABl. Nr. L 367 vom 23.12.2014 S. 86.
 
 ## § 33
@@ -526,7 +526,7 @@ zu bestrafen.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Tag in Kraft gesetzt werden.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"NOR40243264","since":"2022-04-15","amended_by":"BGBl. I Nr. 58/2022"} -->
+<!-- {"label":"§ 33a","id":"NOR40269392","since":"2025-05-31","amended_by":"BGBl. I Nr. 19/2025"} -->
 
 **Inkrafttreten von Novellen**
 § 33a. (1) § 17 Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 158/1991 tritt mit 31. März 1991 in Kraft.
@@ -559,6 +559,7 @@ zu bestrafen.
 (28) Bestimmungen in Normen der kollektiven Rechtsgestaltung, die nur für Arbeitnehmer, die den evangelischen Kirchen AB und HB, der Altkatholischen Kirche oder der Evangelisch-methodistischen Kirche angehören, Sonderregelungen für den Karfreitag vorsehen, sind unwirksam und künftig unzulässig. Dies gilt auch für Arbeitnehmer gemäß § 1 Abs. 2.
 (29) Binnen drei Monaten nach Inkrafttreten dieses Bundesgesetzes kann der Arbeitnehmer einen Zeitpunkt für den Urlaubsantritt wählen, ohne die Frist gemäß § 7a einzuhalten. In diesem Fall hat der Arbeitnehmer den Zeitpunkt des Urlaubsantrittes frühestmöglich, spätestens aber zwei Wochen vor diesem Zeitpunkt dem Arbeitgeber bekannt zu geben.
 (30) § 1 Abs. 2 Z 6 lit. d, § 5 Abs. 3 und 4, § 9 Abs. 4, § 12b Abs. 3, § 13 Abs. 3, § 15 Abs. 1 und 2, § 26 Abs. 2, § 27 Abs. 2 und 5, § 32b Z 8 sowie § 34, in der Fassung BGBl. I Nr. 58/2022, treten mit 1. Juni 2022 in Kraft. Gleichzeitig tritt § 27 Abs. 6 außer Kraft.
+(31) § 22b Abs. 3 und § 32b Z 8, in der Fassung des BGBl. I Nr. 19/2025, treten mit dem der Kundmachung folgenden Tag in Kraft.
 (__________
 Anm. 1: Art. 1 Z 1 der Novelle BGBl. I Nr. 22/2019 lautet: „In § 5 Abs. 3 und 4, § 13 Abs. 3, § 15 Abs. 1 und 2, § 33a Abs. 21 sowie § 34 Abs. 1 Z 3 und 4 wird der Ausdruck „der Bundesminister für Arbeit, Soziales und Konsumentenschutz“ jeweils durch den Ausdruck „der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz“, ... ersetzt.“. Richtig wäre für § 33 Abs. 21: „... wird der Ausdruck „Der Bundesminister für Arbeit, Soziales und Konsumentenschutz“ jeweils durch den Ausdruck „Der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz“, ... ersetzt.“.)
 

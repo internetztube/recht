@@ -276,7 +276,7 @@ während der Nacht mindestens drei Stunden arbeiten.
 § 12d. Der Arbeitgeber hat sicherzustellen, dass Nachtarbeitnehmer über wichtige Betriebsgeschehnisse, die die Interessen der Nachtarbeitnehmer berühren, informiert werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40166331","since":"2016-06-15","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"§ 13","id":"NOR40269385","since":"2025-05-31","amended_by":"BGBl. I Nr. 19/2025"} -->
 
 **ABSCHNITT 4**
 **Sonderbestimmungen für Lenker von Kraftfahrzeugen**
@@ -295,7 +295,7 @@ und das weder unter eine Ausnahme des Artikels 3 der Verordnung (EG) Nr. 561/200
 - 6. ein regionaler Kraftfahrlinienverkehr ein Kraftfahrlinienverkehr mit einer Linienstrecke von nicht mehr als 50 km.
 (2) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 561/2006 verwiesen wird, ist dies ein Verweis auf die Verordnung (EG) Nr. 561/2006 über die Harmonisierung bestimmter Sozialvorschriften im Straßenverkehr, ABl. Nr. L 102 vom 11.04.2006 S. 1, in der jeweils geltenden Fassung.
 (3) Soweit in diesem Bundesgesetz auf die Verordnung (EU) Nr. 165/2014 verwiesen wird, ist dies ein Verweis auf die Verordnung (EU) Nr. 165/2014 über den Fahrtenschreiber im Straßenverkehr, ABl. Nr. L 60 vom 28.2.2014 S. 1, in der jeweils geltenden Fassung.
-(4) Soweit in diesem Bundesgesetz auf den Anhang III der Richtlinie 2006/22/EG verwiesen wird, ist dies ein Verweis auf die Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates vom 15. März 2006 über die Mindestbedingungen für die Durchführung der Verordnungen (EWG) Nr. 3820/85 und (EWG) Nr. 3821/85 des Rates über Sozialvorschriften für Tätigkeiten im Kraftverkehr (ABl. Nr. L 102 vom 11.4.2006, S. 35), zuletzt geändert durch die Richtlinie 2009/5/EG der Kommission vom 30. Jänner 2009 (ABl. Nr. L 29 vom 31.1.2009, S. 45).
+(4) Soweit in diesem Bundesgesetz auf den Anhang III der Richtlinie 2006/22/EG verwiesen wird, ist dies ein Verweis auf die Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates vom 15. März 2006 über die Mindestbedingungen für die Durchführung der Verordnungen (EWG) Nr. 3820/85 und (EWG) Nr. 3821/85 des Rates über Sozialvorschriften für Tätigkeiten im Kraftverkehr (ABl. Nr. L 102 vom 11.4.2006, S. 35), zuletzt geändert durch die Delegierte Richtlinie (EU) 2024/846, ABl. Nr. L vom 31.5.2024, S. 1.
 
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR40166332","since":"2014-12-17","amended_by":"BGBl. I Nr. 94/2014"} -->
@@ -482,10 +482,10 @@ haben die Lenkerinnen und Lenker ein Lenkprotokoll nach den Vorschriften der Abs
 (4) Der Arbeitgeber hat dafür zu sorgen, dass die vollständige, geordnete, inhaltsgleiche und authentische Wiedergabe der Daten gemäß Abs. 2 jederzeit gewährleistet ist. Er hat dem Arbeitsinspektorat diese Daten auf seine Kosten in elektronischer Form und einschließlich jener Hilfsmittel zur Verfügung zu stellen, die notwendig sind, um die Daten lesbar zu machen. Auf Verlangen ist auch ein Ausdruck dieser Daten vorzunehmen.
 
 ## § 17b
-<!-- {"label":"§ 17b","id":"NOR40243253","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
+<!-- {"label":"§ 17b","id":"NOR40269386","since":"2025-05-31","amended_by":"BGBl. I Nr. 19/2025"} -->
 
 **Aufzeichnungs- und Aufbewahrungspflicht**
-§ 17b. Der Arbeitgeber hat Aufzeichnungen über sämtliche geleisteten Arbeitsstunden von Lenkern zu führen und alle Lenkeraufzeichnungen mindestens 24 Monate lang aufzubewahren, wobei diese Frist bei einer Durchrechnung der Arbeitszeit mit dem Ende des Durchrechnungszeitraumes beginnt. Diese Aufzeichnungen sind dem Arbeitsinspektorat lückenlos und geordnet nach Lenker und Datum zur Verfügung zu stellen. Als Lenkeraufzeichnungen gelten neben sämtlichen herunter geladenen, übertragenen und gesicherten Daten im Sinne des § 17a Abs. 2 auch die Ausdrucke vom Kontrollgerät, Schaublätter, Arbeitszeitpläne, Fahrtenbücher sowie alle sonstigen Arbeitszeitaufzeichnungen einschließlich von Aufzeichnungen über das Verbringen der wöchentlichen Ruhezeit gemäß Art. 8 Abs. 8 der Verordnung (EG) Nr. 561/2006 in einer geeigneten Unterkunft.
+§ 17b. Der Arbeitgeber hat Aufzeichnungen über sämtliche geleisteten Arbeitsstunden von Lenkern zu führen und alle Lenkeraufzeichnungen mindestens 24 Monate lang aufzubewahren, wobei diese Frist bei einer Durchrechnung der Arbeitszeit mit dem Ende des Durchrechnungszeitraumes beginnt. Diese Aufzeichnungen sind dem Arbeitsinspektorat lückenlos und geordnet nach Lenker und Datum zur Verfügung zu stellen. Als Lenkeraufzeichnungen gelten neben sämtlichen herunter geladenen, übertragenen und gesicherten Daten im Sinne des § 17a Abs. 2 auch die Ausdrucke vom Kontrollgerät, Schaublätter, Arbeitszeitpläne, Lenkprotokolle sowie alle sonstigen Arbeitszeitaufzeichnungen einschließlich von Aufzeichnungen über das Verbringen der wöchentlichen Ruhezeit gemäß Art. 8 Abs. 8 der Verordnung (EG) Nr. 561/2006 in einer geeigneten Unterkunft.
 
 ## § 17c
 <!-- {"label":"§ 17c","id":"NOR40192202","since":"2017-07-01","amended_by":"BGBl. I Nr. 40/2017"} -->
@@ -868,7 +868,7 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 (3) Meldungen nach § 7 Abs. 4 und § 20 Abs. 2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40243249","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
+<!-- {"label":"§ 28","id":"NOR40269387","since":"2025-05-31","amended_by":"BGBl. I Nr. 19/2025"} -->
 
 **Strafbestimmungen**
 § 28. (1) Arbeitgeber, die
@@ -899,7 +899,7 @@ sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unt
 - 4. Lenkpausen gemäß § 15 oder § 15a Abs. 4 nicht gewähren;
 - 5. die tägliche Ruhezeit gemäß § 15a Abs. 1 bis 3 oder § 15b Abs. 2 nicht gewähren;
 - 6. die Aufzeichnungspflichten gemäß § 15d verletzen;
-- 7. Verordnungen gemäß § 15e Abs. 1 oder § 17 Abs. 3 oder Regierungsübereinkommen gemäß § 15e Abs. 2 übertreten;
+- 7. Verordnungen gemäß § 15e Abs. 1 oder § 17 Abs. 6 oder Regierungsübereinkommen gemäß § 15e Abs. 2 übertreten;
 - 8. Lenker über die gemäß § 16 Abs. 2 bis 4 zulässige Einsatzzeit hinaus einsetzen;
 - 9. nicht dafür sorgen, dass Lenkerinnen und Lenker das Lenkprotokoll gemäß § 17 Abs. 3 und 4 führen oder die ihre Pflichten gemäß § 17 Abs. 5 oder einer Verordnung nach § 17 Abs. 6 verletzen,
 sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72 Euro bis 1 815 Euro, im Wiederholungsfall von 145 Euro bis 1 815 Euro zu bestrafen.
@@ -923,7 +923,7 @@ sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unt
 sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe gemäß Abs. 6 zu bestrafen.
 (6) Sind Übertretungen gemäß Abs. 5 nach Anhang III der Richtlinie 2006/22/EG als
 - 1. leichte Übertretungen eingestuft oder in diesem Anhang nicht erwähnt, sind die Arbeitgeberinnen und Arbeitgeber
-  - a) in den Fällen der Z 1 bis 7 mit einer Geldstrafe von 72 Euro bis 1 815 Euro, im Wiederholungsfall von 145 Euro bis 1 815 Euro,
+  - a) in den Fällen der Z 1 bis 7 und 9 mit einer Geldstrafe von 72 Euro bis 1 815 Euro, im Wiederholungsfall von 145 Euro bis 1 815 Euro,
   - b) im Fall der Z 8 mit einer Geldstrafe von 145 Euro bis 2 180 Euro, im Wiederholungsfall von 200 Euro bis 3 600 Euro;
 - 2. schwerwiegende Übertretungen eingestuft, sind die Arbeitgeberinnen und Arbeitgeber mit einer Geldstrafe von 200 Euro bis 2 180 Euro, im Wiederholungsfall von 250 Euro bis 3 600 Euro;
 - 3. sehr schwerwiegende Übertretungen eingestuft, sind die Arbeitgeberinnen und Arbeitgeber mit einer Geldstrafe von 300 Euro bis 2 180 Euro, im Wiederholungsfall von 350 Euro bis 3 600 Euro,
@@ -991,7 +991,7 @@ S. 415/1944.
 § 31. Bescheide, die auf Grund von durch dieses Bundesgesetz außer Kraft gesetzten Arbeitszeitvorschriften erlassen wurden, verlieren spätestens mit dem Ablauf von drei Monaten nach dem Inkrafttreten dieses Bundesgesetzes ihre Wirksamkeit.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40243250","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
+<!-- {"label":"§ 32","id":"NOR40269388","since":"2025-05-31","amended_by":"BGBl. I Nr. 19/2025"} -->
 
 **Bezugnahme auf Richtlinien**
 § 32. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
@@ -1002,7 +1002,7 @@ S. 415/1944.
 - 5. Richtlinie 2000/79/EG des Rates vom 27. November 2000 über die Durchführung der von der Vereinigung Europäischer Fluggesellschaften (AEA), der Europäischen Transportarbeiter-Föderation (ETF), der European Cockpit Association (ECA), der European Regions Airline Association (ERA) und der International Air Carrier Association (IACA) geschlossenen Europäischen Vereinbarung über die Arbeitszeitorganisation für das fliegende Personal der Zivilluftfahrt (ABl. Nr. L 302 vom 01.12.2000 S. 57);
 - 6. Richtlinie 2002/15/EG des Europäischen Parlaments und des Rates vom 11. März 2002 zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransportes ausüben (ABl. Nr. L 80 vom 23.03.2002 S. 35);
 - 7. Richtlinie 2005/47/EG des Europäischen Parlaments und des Rates vom 18. Juli 2005 betreffend die Vereinbarung zwischen der Gemeinschaft der Europäischen Bahnen (CER) und der Europäischen Transportarbeiter-Föderation (ETF) über bestimmte Aspekte der Einsatzbedingungen des fahrenden Personals im interoperablen grenzüberschreitenden Verkehr im Eisenbahnsektor (ABl. Nr. L 195 vom 27.07.2005, S. 15);
-- 8. Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates vom 15. März 2006 über die Mindestbedingungen für die Durchführung der Verordnungen (EWG) Nr. 3820/85 und (EWG) Nr. 3821/85 des Rates über Sozialvorschriften für Tätigkeiten im Kraftverkehr sowie zur Aufhebung der Richtlinie 88/599/EWG des Rates, ABl. Nr. L 102 vom 11.4.2006 S. 35, in der Fassung der Richtlinie (EU) Nr. 2020/1057 vom 15. Juli 2020, ABl. Nr. L 249 vom 31.07.2020 S. 49;
+- 8. Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates vom 15. März 2006 über die Mindestbedingungen für die Durchführung der Verordnungen (EWG) Nr. 3820/85 und (EWG) Nr. 3821/85 des Rates über Sozialvorschriften für Tätigkeiten im Kraftverkehr sowie zur Aufhebung der Richtlinie 88/599/EWG des Rates, ABl. Nr. L 102 vom 11.4.2006 S. 35, in der Fassung der Delegierten Richtlinie (EU) 2024/846, ABl. Nr. L vom 31.5.2024, S. 1;
 - 9. Richtlinie 2014/112/EU zur Durchführung der von der Europäischen Binnenschifffahrts Union (EBU), der Europäischen Schifferorganisation (ESO) und der Europäischen Transportarbeiter-Föderation (ETF) geschlossenen Europäischen Vereinbarung über die Regelung bestimmter Aspekte der Arbeitszeitgestaltung in der Binnenschifffahrt, ABl. Nr. L 367 vom 23.12.2014 S. 86.
 
 ## § 32a
@@ -1050,7 +1050,7 @@ S. 415/1944.
 (4) Die Bundesministerin bzw. der Bundesminister für Arbeit ist auch mit der Vollziehung der Verordnung (EG) Nr. 561/2006 und der Verordnung (EU) Nr. 165/2014 betraut.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40259174","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
+<!-- {"label":"§ 34","id":"NOR40269389","since":"2025-05-31","amended_by":"BGBl. I Nr. 19/2025"} -->
 
 **Inkrafttreten von Novellen**
 § 34. (1) § 11 in der Fassung des Bundesgesetzes BGBl. Nr. 473/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -1092,3 +1092,4 @@ S. 415/1944.
 (37) § 1 Abs. 2 Z 7 und 8, § 4 Abs. 7, § 4b Abs. 4 und 5, § 7 Abs. 1, 5 und 6, § 8 Abs. 1 und 2, § 9 Abs. 1 bis 3, § 10 Abs. 4, § 12 Abs. 2a, § 18 Abs. 2, § 19a Abs. 8, § 19b Abs. 3 Z 3 und 5, § 20a Abs. 2, § 26 Abs. 2a, § 28 Abs. 1 Z 3 und Abs. 2 Z 1 sowie § 32c Abs. 10, in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2018, treten mit 1. September 2018 in Kraft. Mit diesem Zeitpunkt entfallen auch § 7 Abs. 2, 4 und 4a sowie § 20b Abs. 6.
 (38) § 1 Abs. 2 Z 2, § 15c, § 15d Abs. 3, § 17, § 17a Abs. 1, § 17b, § 18e Abs. 3 Z 3, § 19a Abs. 8, § 19b Abs. 3, § 19f Abs. 1 Z 1, § 20 Abs. 1, § 28 Abs. 3 Z 9, § 28 Abs. 5 Z 4, 6, 8 und 9, § 28 Abs. 7 Z 3, § 32 Z 8, sowie § 33 Abs. 3 und 4 in der Fassung BGBl. I Nr. 58/2022, treten mit 1. Juni 2022, § 13 Abs. 1 Z 2 lit. a tritt mit 1. Juli 2026 in Kraft. Die Frist in § 17 Abs. 4 beträgt bis zum Ablauf des 30. Dezember 2024 28 Tage.
 (39) § 19d Abs. 2a und 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(40) § 13 Abs. 4 und § 32 Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
