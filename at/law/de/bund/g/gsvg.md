@@ -5448,7 +5448,7 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (3) § 50 Abs. 1a ist bei den Pensionsanpassungen für die Kalenderjahre 2024 und 2025 nicht anzuwenden.
 
 ## § 408
-<!-- {"label":"§ 408","id":"NOR40262603","since":"2024-07-05","amended_by":"BGBl. I Nr. 65/2024"} -->
+<!-- {"label":"§ 408","id":"NOR40269483","since":"2025-05-31","amended_by":"BGBl. I Nr. 20/2025"} -->
 
 **Schlussbestimmungen zu Art. 5 des Bundesgesetzes BGBl. I Nr. 69/2023**
 § 408. (1) § 380 Abs. 1 in der Fassung der Z 2 des Bundesgesetzes BGBl. I Nr. 69/2023 tritt rückwirkend mit 5. Mai 2023 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
@@ -5459,8 +5459,7 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (5) Die für die Abrechnung des Kostenersatzes durch den Bund aus dem COVID-19-Krisenbewältigungsfonds nach den §§ 378, 380, 380a, 380b, 380c und 384 erforderlichen Unterlagen und Nachweise sind von der Sozialversicherungsanstalt dem/der Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz für die gesetzmäßigen Aufwendungen
 - – aus den Jahren 2020 bis 2022 bis längstens 31. Dezember 2023,
 - – aus dem Jahr 2023 bis längstens 31. Dezember 2024,
-- – aus dem Jahr 2024 bis längstens 31. Dezember 2025,
-- – aus dem Jahr 2025 bis längstens 31. März 2026
+- – aus dem Jahr 2024 bis längstens 31. Dezember 2025
 bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere wenn die erforderlichen Unterlagen und Nachweise aus sachlichen Gründen nicht rechtzeitig beigebracht werden können, kann diese Frist auf Antrag durch den/die Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz unter Angabe einer neuen Frist verlängert werden.
 
 ## § 408a
@@ -5577,6 +5576,23 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 **Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 145/2024**
 § 417. (1) § 91 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2024 tritt mit 1. Jänner 2025 in Kraft.
 (2) § 50 Abs. 1a ist bei der Pensionsanpassung für das Kalenderjahr 2026 nicht anzuwenden.
+
+## § 418
+<!-- {"label":"§ 418","id":"NOR40269484","since":"2025-05-31","amended_by":"BGBl. I Nr. 20/2025"} -->
+
+**Schlussbestimmungen zu Art. 9 des Bundesgesetzes BGBl. I Nr. 20/2025**
+§ 418. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2025 in Kraft:
+- 1. mit dem auf den Tag der Kundmachung folgenden Tag § 408 Abs. 5;
+- 2. mit 1. Juni 2025 § 29 Abs. 1;
+- 3. mit 1. Jänner 2026 § 92 Abs. 2;
+- 4. rückwirkend mit 1. April 2025 § 384 samt Überschrift.
+(2) § 384 samt Überschrift tritt mit 31. März 2027 außer Kraft.
+(3) Abweichend von § 92 Abs. 3 ist die Rezeptgebühr für das Jahr 2026 nicht zu vervielfachen.
+(4) Die für die Abrechnung des Kostenersatzes durch den Bund nach § 384 erforderlichen Unterlagen und Nachweise sind vom Krankenversicherungsträger dem/der Bundesminister/in für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz für die gesetzmäßigen Aufwendungen
+    - – aus dem Jahr 2025 bis längstens 31. Dezember 2026
+    - – aus den Jahren 2026 und 2027 bis längstens 31. Oktober 2027
+bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere wenn die erforderlichen Unterlagen und Nachweise aus sachlichen Gründen nicht rechtzeitig beigebracht werden können, kann diese Frist auf Antrag durch den/die Bundesminister/in für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz unter Angabe einer neuen Frist verlängert werden.
+(5) Abweichend von § 29 Abs. 1 ist im Jahr 2025 von Personen, die eine Ausgleichzulage, nicht aber einen Ausgleichzulagen- oder Pensionsbonus, beziehen sowie von deren im gemeinsamen Haushalt lebenden Ehegattinnen, Ehegatten, eingetragenen Partnerinnen und Partnern ein Beitrag in der Höhe von 5,1% einzubehalten. Eine dadurch bewirkte Erhöhung des Nettoeinkommens ist für den Anspruch auf Ausgleichszulage (§ 149 Abs. 1) nicht zu berücksichtigen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
