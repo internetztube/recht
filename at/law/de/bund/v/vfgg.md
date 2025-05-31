@@ -1072,7 +1072,7 @@ Es dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen
 - 2. zwischen einem Landesvolksanwalt und der Landesregierung oder einem Mitglied der Landesregierung über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Landesvolksanwalts regeln (Art. 148i Abs. 2 B-VG).
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40263286","since":"2024-07-19","amended_by":"BGBl. I Nr. 88/2024"} -->
+<!-- {"label":"§ 94","id":"NOR40269429","since":"2025-05-31","amended_by":"BGBl. I Nr. 20/2025"} -->
 
 **3. Teil**
 **Schlussbestimmungen**
@@ -1130,6 +1130,7 @@ Art. 1 Z 1, Z 1e und Z 4a dieses Bundesgesetzes entfallen, § 7 Abs. 2, § 17 Ab
 (38) § 20 Abs. 3, § 39 Abs. 2, § 57a Abs. 1 Z 9, § 62a Abs. 1 Z 9 und § 74 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2023 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft. Gleichzeitig tritt § 57a Abs. 1 Z 4, 5 und 10 außer Kraft.
 (39) § 1 Abs. 4, § 3a, § 13a, die Paragraphenbezeichnung des § 13b, § 22 und § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2024 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 (40) (Verfassungsbestimmung) § 5i Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2024 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
+(41) § 17a Z 1 tritt mit 1. Juli 2025 in Kraft und ist auf Eingaben anzuwenden, für die die Gebührenschuld nach dem 30. Juni 2025 entsteht.
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40139463","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
