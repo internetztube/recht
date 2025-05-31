@@ -13,7 +13,7 @@ language_status: "official"
 # Krankenversicherung für Personen gemäß § 9 ASVG
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40268841","since":"2025-03-13","amended_by":"BGBl. II Nr. 47/2025"} -->
+<!-- {"label":"§ 1","id":"NOR40268842","since":"2025-05-31","amended_by":"BGBl. II Nr. 47/2025"} -->
 
 **Personenkreis**
 § 1. Nachstehend bezeichnete Gruppen von Personen sind gemäß § 9 ASVG. in die Krankenversicherung einbezogen, wenn diese Personen ihren Wohnsitz im Inland haben und nicht schon nach anderer gesetzlicher Vorschrift in der Krankenversicherung pflichtversichert sind:
@@ -36,7 +36,7 @@ language_status: "official"
 - 18. aus dem Kosovo vertriebene Personen, die vorübergehend in Österreich aufgenommen werden;
 - 19. unterstützungswürdige hilfs- und schutzbedürftige Fremde nach Art. 2 der Vereinbarung gemäß Art. 15a B-VG über gemeinsame Maßnahmen zur vorübergehenden Grundversorgung für hilfs- und schutzbedürftige Fremde;
 - 20. Bezieherinnen und Bezieher einer Leistung der Sozialhilfe oder der Bedarfsorientierten Mindestsicherung nach den in Ausführung der Vereinbarung zwischen dem Bund und den Ländern gemäß Art. 15a B-VG über eine bundesweite Bedarfsorientierte Mindestsicherung beschlossenen Sozialhilfe- oder Mindestsicherungsgesetzen der Länder mit Ausnahme der nach § 19a ASVG selbstversicherten Personen sowie der anspruchsberechtigten Angehörigen einer nach einer anderen Bestimmung pflichtversicherten Person;
-- 21. Ukrainische Staatsangehörige und weitere Personen, die ab dem 24. Februar 2022 wegen der kriegerischen Ereignisse in der Ukraine vorübergehend in Österreich aufgenommen werden, sofern sie nicht bereits nach einer anderen Bestimmung dieser Verordnung in die Krankenversicherung einbezogen sind.
+(Anm.: Z 21 mit 31.5.2025 außer Kraft getreten)
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40268844","since":"2025-03-13","amended_by":"BGBl. II Nr. 47/2025"} -->
