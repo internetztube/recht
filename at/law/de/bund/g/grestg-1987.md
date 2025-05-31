@@ -258,7 +258,7 @@ die am Erwerbsvorgang beteiligten Personen.
 (5) Anträge nach Abs. 1 bis 4 sind bis zum Ablauf des fünften Kalenderjahres zu stellen, das auf das Jahr folgt, in dem das den Anspruch auf Nichtfestsetzung oder Abänderung der Steuer begründende Ereignis eingetreten ist. Die Frist endet keinesfalls jedoch vor Ablauf eines Jahres nach Wirksamwerden der Festsetzung.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40254515","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 18","id":"NOR40269400","since":"2025-05-31","amended_by":"BGBl. I Nr. 20/2025"} -->
 
 **Übergangsbestimmungen und Aufhebung bisheriger Rechtsvorschriften**
 § 18. (1) Die Bestimmungen dieses Bundesgesetzes sind auf alle Erwerbsvorgänge anzuwenden, die nach dem 30. Juni 1987 verwirklicht werden. Andere Rechtsvorschriften, die eine Grunderwerbsteuerbefreiung vorsehen, sind für Erwerbsvorgänge, die nach dem 30. Juni 1987 verwirklicht werden, nicht mehr anzuwenden. Die auf völkerrechtlichen Verträgen beruhenden sowie internationalen Organisationen eingeräumten grunderwerbsteuerlichen Begünstigungen bleiben unberührt. Die in den §§ 2 und 10 des Strukturverbesserungsgesetzes, BGBl. Nr. 69/1969, in der jeweils geltenden Fassung, enthaltenen Grunderwerbsteuerbefreiungen finden auf Erwerbsvorgänge Anwendung, bei welchen die der Verschmelzung oder Einbringung zugrunde zu legende Bilanz der übertragenden Gesellschaft oder des Einbringenden auf einen Zeitpunkt aufgestellt ist, der vor dem 1. Juli 1987 liegt.
@@ -291,6 +291,7 @@ Bei Schenkungsverträgen auf den Todesfall, die teils entgeltlich und teils unen
 - 1. § 18 Abs. 2p vorletzter Satz mit 15. August 2018,
 - 2. § 3 Abs. 1 Z 4 mit 1. Jänner 2020.
 (2u) § 9 Z 2a, § 10 Abs. 1a sowie § 11 Abs. 2 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023, treten mit 1. Jänner 2024 in Kraft und sind erstmals auf Erwerbsvorgänge anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2023 entsteht oder entstehen würde. § 3 Abs. 1 Z 3, § 7 Abs. 1 Z 2 lit. a, § 11 Abs. 1 und § 13 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
+(2v) § 7 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2025 tritt mit 1. Jänner 2026 in Kraft und ist erstmals auf Erwerbsvorgänge anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2025 entsteht.
 (3) Wird in anderen bundesgesetzlichen Vorschriften auf Bestimmungen des Grunderwerbsteuergesetzes 1955, BGBl. Nr. 140, zuletzt geändert durch die Kundmachung BGBl. Nr. 175/1987, verwiesen, bezieht sich diese Verweisung bei Erwerbsvorgängen, die nach dem 30. Juni 1987 verwirklicht werden, auf die entsprechenden Bestimmungen dieses Bundesgesetzes.
 (4) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
