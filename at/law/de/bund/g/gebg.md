@@ -840,7 +840,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 sind bei der Ermittlung der Bemessungsgrundlage für die Tarifposten 5 und 9 des § 33 nicht zu berücksichtigen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40268797","since":"2025-03-19","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"§ 37","id":"NOR40269449","since":"2025-05-31","amended_by":"BGBl. I Nr. 20/2025"} -->
 
 § 37. (1) § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 tritt am 1. September 1997 in Kraft.
 (2) Die festen Gebührensätze, § 2 Z 3, § 4, § 5 Abs. 2, § 14 Tarifpost 1 Abs. 1 Z 1 und Abs. 3, Tarifpost 6 Abs. 3, Tarifpost 6 Abs. 5 Z 3, Z 4, Z 4a, Z 8, Z 14, Z 17, Z 19, Tarifpost 11 und Tarifpost 14 Abs. 2 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997, treten mit 1. Dezember 1997 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 30. November 1997 verwirklicht werden. § 14 Tarifpost 1 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist auf Sachverhalte anzuwenden, die vor dem 1. Dezember 1997 verwirklicht wurden. Abweichend vom ersten Satz treten die Gebührensätze des § 14 Tarifpost 15 (Anm.: idF BGBl. I Nr. 103/1997) mit 1. März 1998 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 28. Februar 1998 verwirklicht werden. § 14 Tarifpost 6 Abs. 5 Z 22 tritt mit 1. März 1998 in Kraft und ersetzt Art. IV Z 1 des Bundesgesetzes, mit dem das Kraftfahrgesetz 1967 (19. KFG-Novelle), die 4. Kraftfahrgesetz-Novelle und das Gebührengesetz 1957 geändert werden, BGBl. I Nr. 103/1997.
@@ -919,6 +919,14 @@ sind bei der Ermittlung der Bemessungsgrundlage für die Tarifposten 5 und 9 des
 - 6. § 35 Abs. 7 in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 2025 in Kraft.
 (50) § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (51) § 33 TP 17 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 tritt mit 1. April 2025 in Kraft und ist auf Sachverhalte anzuwenden, für die die Gebührenschuld nach dem 31. März 2025 entsteht.
+(52) § 14a in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2025 tritt mit 1. Juli 2025 in Kraft. § 35 Abs. 6 in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 2026 in Kraft. §§ 6, 11 Abs. 3 und 14, jeweils in der Fassung des genannten Bundesgesetzes, treten mit 1. Juli 2025 in Kraft und sind anzuwenden auf
+- 1. Eingaben und Ansuchen, die nach dem 30. Juni 2025 gestellt werden;
+- 2. Beilagen, die nach dem 30. Juni 2025 eingebracht werden;
+- 3. Protokolle gemäß § 14 Tarifpost 7 Abs. 1 Z 1 und 2, die nach dem 30. Juni 2025 errichtet werden;
+- 4. Zeugnisse und Erledigungen, deren Eingaben oder Ansuchen nach dem 30. Juni 2025 gestellt werden;
+- 5. Protokolle gemäß § 14 Tarifpost 7 Abs. 1 Z 4 bis 6, für die die Gebührenschuld nach dem 30. Juni 2025 entsteht;
+- 6. amtswegig ausgestellte Zeugnisse und Erledigungen, für die die Gebührenschuld nach dem 30. Juni 2025 entsteht sowie
+- 7. Amtshandlungen, für die die Gebührenschuld nach dem 30. Juni 2025 entsteht.
 (__________________
 Anm. 1: gemäß BGBl. II Nr. 340/2023: 5.12.2023)
 
