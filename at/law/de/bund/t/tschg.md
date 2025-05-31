@@ -183,7 +183,7 @@ durchgeführt werden. Die Voraussetzungen für die Einbindung von Hilfspersonen 
 (3) Der Import, der Erwerb, die Vermittlung und die Weitergabe von Tieren, die keine landwirtschaftlichen Nutztiere sind, die nach dem 1. Jänner 2008 geboren und an deren Körperteilen Eingriffe vorgenommen wurden, die in Österreich verboten sind, ist verboten. Davon ausgenommen ist die Vermittlung und die Weitergabe von Tieren im Sinne des § 30 Abs. 1 sowie von einzelnen, individuell bestimmten Tieren im Sinne des § 8a Abs. 2 Z 5 durch den Halter oder eine gemäß § 30 mit den Pflichten eines Halters betraute Person und die Weitergabe im Wege der Erbschaft. Das Verbringen von Tieren ins Ausland zum Zwecke der Vornahme von Eingriffen, die in Österreich verboten sind, ist verboten.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40263306","since":"2025-01-01","amended_by":"BGBl. I Nr. 124/2024"} -->
+<!-- {"label":"§ 8a","id":"NOR40269314","since":"2025-05-31","amended_by":"BGBl. I Nr. 21/2025"} -->
 
 **Verkaufsverbot von Tieren**
 § 8a. (1) Das Feilbieten und das Verkaufen von Tieren auf öffentlich zugänglichen Plätzen, soweit dies nicht im Rahmen einer Veranstaltung gemäß § 28 erfolgt, sowie das Feilbieten von Tieren im Umherziehen sind verboten.
@@ -192,7 +192,7 @@ durchgeführt werden. Die Voraussetzungen für die Einbindung von Hilfspersonen 
 - 2. im Rahmen einer gemäß § 31 Abs. 1 bewilligten Haltung, oder
 - 3. durch Züchterinnen bzw. Züchter, die gemäß § 31b eine gemeldete oder bewilligte Zucht betreiben, eingeschränkt auf die von ihnen gezüchteten Tiere, oder die von der Meldepflicht gemäß § 31b Abs. 1 durch Verordnung ausgenommen sind, oder
 - 4. zum Zweck der Land- und Forstwirtschaft bzw. von in § 24 Abs. 1 Z 1 genannten Tieren, oder
-- 5. die Suche von Interessenten für einzelne, individuell bestimmte Tiere mit einem Alter von mehr als sechs Monaten bzw. für Hunde und Katzen, bei denen die bleibenden Eckzähne bereits ausgebildet sind, die nicht bei ihrem bisherigen Halter bleiben können oder dürfen, durch den Halter oder eine gemäß § 30 mit den Pflichten eines Halters betraute Person, Vereinigung oder Institution, wobei bei Hunden nachzuweisen ist, dass diese seit mindestens sechzehn Wochen in der Heimtierdatenbank gemeldet sind.
+- 5. die Suche von Interessenten für einzelne, individuell bestimmte Tiere mit einem Alter von mehr als sechs Monaten bzw. für Hunde und Katzen, bei denen die bleibenden Eckzähne bereits ausgebildet sind, die nicht bei ihrem bisherigen Halter bleiben können oder dürfen, durch den Halter oder eine gemäß § 30 mit den Pflichten eines Halters betraute Person, Vereinigung oder Institution, wobei bei Hunden nachzuweisen ist, dass diese seit mindestens sechzehn Wochen in der Datenbank gemäß § 24a gemeldet sind.
 Dies gilt auch für derartige Aktivitäten im Internet.
 (3) Es ist verboten, Tiere, die erkennbar entgegen Abs. 1 oder 2 zum Kauf oder zur sonstigen Abgabe angeboten werden, zu erwerben oder zu übernehmen.
 
@@ -918,7 +918,7 @@ Die Mitglieder werden der Bundesministerin bzw. dem Bundesminister für Soziales
 (2) Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40263348","since":"2025-01-01","amended_by":"BGBl. I Nr. 124/2024"} -->
+<!-- {"label":"§ 44","id":"NOR40269518","since":"2025-05-31","amended_by":"BGBl. I Nr. 21/2025"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2005, jedoch nicht vor dem Ablauf des Tages seiner Kundmachung im Bundesgesetzblatt, in Kraft.
@@ -980,6 +980,7 @@ soweit diese Anlagen und Haltungseinrichtungen jedoch zum In-Kraft-Tretens-Zeitp
 (38) Am 1. Jänner 2025 geltende Verordnungen gemäß § 31 Abs. 4 hinsichtlich Meldepflichten und Ausnahmen gelten bis zur Erlassung einer Verordnung der Bundesministerin bzw. des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz über die Haltungsanforderungen, die erforderlichen Dokumentationen, den Inhalt der Meldungen sowie Ausnahmen von der Meldepflicht bei der Zucht auch als Verordnung gemäß § 31b Abs. 3.
 (39) Die Bestellung der bisherigen Leitung der Fachstelle bleibt so lange aufrecht bis eine Bestellung aufgrund von § 18a Abs. 6 erfolgt. Eine Wiederbestellung ist möglich.
 (40) Die Abgabe sowie der Erwerb von Tieren, deren Zucht oder Einfuhr im Einklang mit den – bis zum Inkrafttreten des Bundesgesetzes BGBl. I Nr. 124/2024 – geltenden österreichischen Tierschutzbestimmungen erfolgte, ist im Inland zulässig.
+(41) § 44 Abs. 29 bis 32 und § 48 Z 3a in der Fassung BGBl. I Nr. 21/2025 treten mit 1. Juni 2025 in Kraft.
 ____________________________________________________________________
 1 LGBl. für Burgenland Nr. 33/1996, LGBl. für Kärnten Nr. 39/1994 idF Nr. 72/1995, LGBl. für Niederösterreich 0812, LGBl. für Oberösterreich Nr. 71/1995, LGBl. für Salzburg Nr. 119/1995, LGBl. für Steiermark Nr. 65/1995 idF Nr. 66/1995, LGBl. für Tirol Nr. 72/1995 idF Nr. 73/1995, LGBl. für Vorarlberg Nr. 34/1995 idF Nr. 68/1995, LGBl. für Wien Nr. 23/1994 idF Nr. 10/1995.
 
