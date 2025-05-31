@@ -404,7 +404,7 @@ Für Drehkolbengaszähler welche als intelligentes Messgerät Verwendung finden,
 (6) Für den Netzbereich Vorarlberg werden folgende Ausgleichszahlungen festgelegt: Stadtwerke Bregenz GmbH zahlt an Vorarlberger Energienetze GmbH: 1.185,2.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40220067","since":"2020-01-01","amended_by":"BGBl. II Nr. 423/2019"} -->
+<!-- {"label":"§ 18","id":"NOR40269515","since":"2025-05-31","amended_by":"BGBl. II Nr. 102/2025"} -->
 
 **Bestimmung von Entgelten für sonstige Leistungen**
 § 18. (1) Netzbetreiber sind berechtigt, für die Erbringung sonstiger Leistungen, die nicht durch die Entgelte gemäß § 72 Abs. 2 Z 1 bis 4 GWG 2011 abgegolten und vom Netzbenutzer unmittelbar verursacht sind, folgende Entgelte zu verrechnen:
@@ -413,10 +413,11 @@ Für Drehkolbengaszähler welche als intelligentes Messgerät Verwendung finden,
 | b) jede weitere Mahnung | 1,50 € |
 | c) letzte Mahnung gemäß § 127 Abs. 3 GWG 2011 | 5,00 € |
 - 2. Abschaltungen, Sperrungen und Trennung von Hausanschlüssen:
-| a) Abschaltung und Wiederherstellung des Netzzugangs gemäß § 127 Abs. 3 GWG 2011 vor Ort | 25,00 € |
-| b) Sperrung oder Wiedereinschaltung aus sicherheitstechnischen Gründen | 30,00 € |
-| c) Trennung der Anschlussleitung vom Verteilernetz bis DA 63 samt Freispülung der getrennten Hausanschlussleitung | 450,00 € |
-| d) Trennung der Anschlussleitung vom Verteilernetz größer DA 63 samt Freispülung der getrennten Hausanschlussleitung | 800,00 € |
+  - a) Abschaltung und Wiederherstellung des Netzzugangs gemäß § 127 Abs. 3 GWG 2011 vor Ort 30 Euro;
+  - b) Sperrung oder Wiedereinschaltung aus sicherheitstechnischen Gründen 36 Euro;
+  - c) Trennung der Anschlussleitung vom Verteilernetz auf unbefestigtem Untergrund samt Freispülung der getrennten Hausanschlussleitung 700 Euro;
+  - d) Trennung der Anschlussleitung vom Verteilernetz auf befestigtem Untergrund samt Freispülung der getrennten Hausanschlussleitung 1 500 Euro;
+  - e) Trennung der Anschlussleitung im Zählerkasten bis Zählergröße G 65 samt Freispülung der getrennten Hausanschlussleitung, wenn der Zählerkasten die Eigentumsgrenze zum Verteilernetz darstellt und öffentlich zugänglich ist 90 Euro;
 - 3. Ablesung von Messeinrichtungen und Zwischenabrechnung auf Veranlassung des Netzbenutzers:
 | a) Ablesung vor Ort ohne Zwischenabrechnung | 10,00 € |
 | b) Ablesung vor Ort mit Zwischenabrechnung | 15,00 € |
@@ -450,7 +451,7 @@ Alle Rechnungen sind am 15. des dem Leistungserbringungsmonat folgenden Monats f
 (5) Die Multiplikatoren gemäß § 3 Abs. 9 Z 3 und Z 4 sind erstmals für day-ahead-Kapazitäten sowie für Rest of the Day- und Within Day-Produkte mit einem Laufzeitbeginn ab 1. Oktober 2017, 6 Uhr, anwendbar; bis zu diesem Zeitpunkt gilt der Multiplikator 1.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40267233","since":"2024-12-17","amended_by":"BGBl. II Nr. 369/2024"} -->
+<!-- {"label":"§ 21","id":"NOR40269517","since":"2025-05-31","amended_by":"BGBl. II Nr. 102/2025"} -->
 
 **Inkrafttreten**
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
@@ -481,6 +482,7 @@ Alle Rechnungen sind am 15. des dem Leistungserbringungsmonat folgenden Monats f
 (26) § 2 Abs. 1 Z 2a erster und zweiter Satz, 11b und 13, § 3 Abs. 2a und 3a, § 4 Abs. 2a, § 7 Abs. 2, § 10 Abs. 3 und 8, § 11 Abs. 3 Z 6 und 7, § 12 Abs. 2, 6 und 7, § 13 Abs. 2 und 3, § 14 Abs. 7, § 16 Abs. 1, § 17 Abs. 2 bis 6 sowie § 19 Z 1 bis 3, in der Fassung der Verordnung BGBl. II Nr. 396/2023, treten mit Beginn des Gastages 1. Jänner 2024 in Kraft. § 2 Abs. 1 Z 2a letzter Satz tritt mit Beginn des Gastages 1. Jänner 2025 in Kraft. Die Anzahl und Einteilung der Brennwertbezirke nach § 2 Abs. 1 Z 2a sind durch die Netzbetreiber auf Aufforderung der Regulierungsbehörde jederzeit vorzulegen und falls erforderlich neu festzulegen.
 (27) § 3 Abs. 2 bis Abs. 3a, Abs. 6 und Abs. 6 (Anm.: offensichtlich gemeint Abs. 5) sowie Abs. 8a bis Abs. 9a, § 4 Abs. 2, Abs. 2a, Abs. 6 und Abs. 7, § 7 Abs. 2, § 12 Abs. 4 und Abs. 5 sowie Anlage 3a, in der Fassung der GSNE-VO 2013 – 2. Novelle 2024, BGBl. II Nr. 138/2024, treten mit Beginn des Gastages 1. Jänner 2025 in Kraft.
 (28) § 10 Abs. 8 Z 1 bis 3, § 11 Abs. 2 und 3, § 12 Abs. 2, 4, 5 und 7, § 13 Abs. 1 bis 3, § 14 Abs. 7 Z 1 bis 3, § 17 Abs. 2 bis 6 sowie § 19 Z 1 bis 3, in der Fassung der Verordnung BGBl. II Nr. 369/2024, treten mit Beginn des Gastages 1. Jänner 2025 in Kraft.
+(29) § 3 Abs. 2 bis Abs. 3a, § 4 Abs. 2 Z 1 und 2, § 4 Abs. 2a, § 4 Abs. 6 Z 1 und 2, § 4 Abs. 7 Z 1 und 2, § 7 und § 18 Abs. 1 Z 1, 3 und 4, in der Fassung der GSNE-VO 2013 – 2. Novelle 2025, BGBl. II Nr. 102/2025, treten mit Beginn des Gastages 1. Jänner 2026 in Kraft. § 18 Abs. 1 Z 2, in der Fassung der GSNE-VO 2013 – 2. Novelle 2025, BGBl. II Nr. 102/2025, tritt mit dem der Kundmachung folgenden Gastag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40223692","since":"2021-01-01","amended_by":"BGBl. II Nr. 254/2020"} -->
