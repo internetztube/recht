@@ -1880,14 +1880,14 @@ die Summe aller Beitragsgrundlagen der Pflichtversicherung – einschließlich d
 (3) Die Beiträge sind entsprechend ihrer zeitlichen Lagerung mit den Aufwertungsfaktoren (§ 108 Abs. 4) zum Stichtag der zuerkannten Leistung aufzuwerten. Mit der Erstattung erlöschen alle Ansprüche und Berechtigungen, die auf der Beitragsentrichtung beruhen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40216116","since":"2020-01-01","amended_by":"BGBl. I Nr. 84/2019"} -->
+<!-- {"label":"§ 73","id":"NOR40269463","since":"2025-06-01","amended_by":"BGBl. I Nr. 20/2025"} -->
 
 **2. UNTERABSCHNITT**
 **Sonstige Beiträge zur Pflichtversicherung**
 **Beiträge in der Krankenversicherung für Pensionisten (Übergangsgeldbezieher)**
 § 73. (1) Von jeder auszuzahlenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen sowie von jedem auszuzahlenden Übergangsgeld ist, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält, ein Betrag einzubehalten, und zwar
-- 1. bei Personen nach den §§ 8 Abs. 1 Z 1 lit. a, 572 Abs. 4 oder 600 Abs. 5 in der Höhe von 5,1%,
-- 2. bei Personen nach § 1 Abs. 1 Z 18 B-KUVG oder § 19 Abs. 2 Z 2 B-KUVG in der Höhe von 5,1%, handelt es sich dabei jedoch um eine Person, die nach § 2 Abs. 1 Z 2 B-KUVG ausgenommen ist, in der nach der jeweiligen landesrechtlichen Bestimmung vorgesehenen Höhe für die Krankenfürsorge
+- 1. bei Personen nach den §§ 8 Abs. 1 Z 1 lit. a, 572 Abs. 4 oder 600 Abs. 5 in der Höhe von 6%,
+- 2. bei Personen nach § 1 Abs. 1 Z 18 B-KUVG oder § 19 Abs. 2 Z 2 B-KUVG in der Höhe von 6% handelt es sich dabei jedoch um eine Person, die nach § 2 Abs. 1 Z 2 B-KUVG ausgenommen ist, in der nach der jeweiligen landesrechtlichen Bestimmung vorgesehenen Höhe für die Krankenfürsorge
 der auszuzahlenden Leistung. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse, die Ausgleichszulagenboni/Pensionsboni und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
 (Anm.: Abs. 1a aufgehoben durch BGBl. I Nr. 118/2015)
 (2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher), mit Ausnahme der im § 1 Abs. 1 Z 18 B-KUVG oder § 19 Abs. 2 Z 2 B-KUVG genannten Personen, hat die Pensionsversicherungsanstalt 178% der nach Abs. 1 einbehaltenen Beträge an den Dachverband zu überweisen. Als Beitrag für die im § 1 Abs. 1 Z 18 B-KUVG oder § 19 Abs. 2 Z 2 B-KUVG genannten Personen, mit Ausnahme jener in Abs. 2a genannten Personen hat die Pensionsversicherungsanstalt 171% der nach Abs. 1 einbehaltenen Beträge an die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau zu überweisen. Die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau hat für die im § 1 Abs. 1 Z 29 B-KUVG genannten Personen 308% der nach Abs. 1 einbehaltenen Beträge an die von ihr durchgeführte Krankenversicherung zu überweisen.
@@ -7606,13 +7606,14 @@ Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkann
 Nähere Regelungen sind durch die Geschäftsordnung zu treffen. Dem Bundesministerium für Arbeit, Soziales, Gesundheit und Konsumentenschutz und dem Bundesministerium für Finanzen ist im Rahmen der Zielsteuerung Gesundheit zu berichten.
 
 ## § 447f
-<!-- {"label":"§ 447f","id":"NOR40264375","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 447f","id":"NOR40269465","since":"2025-06-01","amended_by":"BGBl. I Nr. 20/2025"} -->
 
 **Beiträge der Träger der Sozialversicherung für die Krankenanstaltenfinanzierung; Ausgleichsfonds**
 § 447f. (1) Die Träger der Sozialversicherung leisten an die Landesgesundheitsfonds ab dem Jahr 2008 einen Pauschalbeitrag für Leistungen der Krankenanstalten nach § 148 Z 3. Die Pauschalbeiträge ab dem Jahr 2009 errechnen sich aus dem jeweiligen Jahresbeitrag des Vorjahres, erhöht um jenen Prozentsatz, um den die Beitragseinnahmen der Träger der Krankenversicherung gegenüber dem jeweils vorangegangenen Jahr gestiegen sind. Mehreinnahmen aus
 - – der Erhöhung der Höchstbeitragsgrundlagen auf Grund des Pensionsharmonisierungsgesetzes, BGBl. I Nr. 142/2004,
 - – der Erhöhung der Beitragssätze in der Krankenversicherung um 0,1 Prozentpunkte zum 1. Jänner 2005 auf Grund des Bundesgesetzes BGBl. I Nr. 156/2004, des Bundesgesetzes BGBl. I Nr. 101/2007 und der Fortschreibung der Erhöhung durch Bundesgesetz BGBl. I Nr. 81/2013
 - – der auf Grund der Beitragssatzerhöhung um 0,15 Prozentpunkte für Pensionisten und Pensionistinnen ab 1. Jänner 2008 aus Budgetmittel des Bundes erhöhten Überweisung der Pensionsversicherungsträger an die Krankenversicherung
+- – der Erhöhung der Beitragssätze gemäß § 73 Abs. 1 Z 1 und 2 dieses Bundesgesetzes, § 29 Abs. 1 GSVG, § 26 Abs. 1 BSVG und § 20 Abs. 2 und 2a BKUVG durch das Bundesgesetz BGBl. I Nr. 20/2025
 sind bei der Berechnung der Steigerungssätze ab dem Jahr 2008 nicht zu berücksichtigen.
 (2) Der vorläufige Pauschalbeitrag nach Abs. 1 ist bis zum 31. Dezember des jeweiligen Vorjahres aus dem Jahresbetrag des Pauschalbeitrages nach endgültiger Abrechnung für das jeweils zweitvorangegangene Jahr, vervielfacht mit den vorläufigen Prozentsätzen des jeweiligen Folgejahres, zu errechnen. Die vorläufigen Prozentsätze sind die geschätzten prozentuellen Steigerungen der Beitragseinnahmen der Träger der Krankenversicherung gegenüber dem jeweils vorangegangenen Jahr. Die endgültige Abrechnung des Pauschalbeitrages nach Abs. 3 Z 1 und 2 hat bis zum 31. Oktober des Folgejahres zu erfolgen, wobei Abrechnungsreste unverzüglich zu überweisen sind.
 (3) Der beim Dachverband errichtete Ausgleichsfonds für die Krankenanstaltenfinanzierung überweist an die Landesgesundheitsfonds der Länder
@@ -12375,7 +12376,7 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (6) Die am 31. Dezember 2023 geltenden gesamtvertraglichen Stellenpläne gelten bis zu einer Einigung über einen Stellenplan nach § 342 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023, längstens jedoch sechs Monate nach Wirksamwerden der jeweiligen Verordnung nach § 23 GZG zur Verbindlicherklärung von Teilen des Regionalen Strukturplanes Gesundheit weiter. Kommt in den sechs Monaten ab Wirksamwerden dieser Verordnung keine Einigung über einen Stellenplan nach § 342 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 zustande, ist § 342 Abs. 1c in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 anzuwenden. Mit Ablauf des 31. Dezember 2025 verlieren die am 31. Dezember 2023 geltenden gesamtvertraglichen Stellenpläne unabhängig vom Wirksamwerden der jeweiligen Verordnung nach § 23 G-ZG zur Verbindlicherklärung von Teilen des Regionalen Strukturplanes Gesundheit ihre Gültigkeit; in diesem Fall kommt § 24a G-ZG zur Anwendung.
 
 ## § 796
-<!-- {"label":"§ 796","id":"NOR40261140","since":"2024-03-29","amended_by":"BGBl. I Nr. 17/2024"} -->
+<!-- {"label":"§ 796","id":"NOR40269468","since":"2025-06-01","amended_by":"BGBl. I Nr. 20/2025"} -->
 
 **Verfügung über Impfstoffe und Bedarfsmaterialien zur Verabreichung von COVID-19-Impfstoffen sowie über COVID-19-Arzneimittel**
 § 796. (1) Der/Die Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz wird ermächtigt, über vom Bund angeschaffte COVID19Impfstoffe und über vom Bund angeschaffte Bedarfsmaterialien zur Verabreichung von COVID19Impfstoffen bis zum Ablauf des 30. Juni 2025 zu verfügen und zwar
@@ -12384,7 +12385,7 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 - 3. soweit der Bedarf im Inland gedeckt ist
   - a) im Einvernehmen mit dem/der Bundesminister/in für europäische und internationale Angelegenheiten durch die entgeltliche Übereignung von Impfstoffen an internationale Organisationen und Staaten, wobei die Übereignung auch unentgeltlich erfolgen kann, wenn dies entwicklungs-, nachbarschafts- bzw. gesundheitspolitische Gründe nahelegen, oder
   - b) durch die unentgeltliche Übertragung von Bedarfsmaterialien an internationale Organisationen und die entgeltliche oder unentgeltliche Übertragung von Bedarfsmaterialien an andere Staaten.
-(2) Für vom Bund angeschaffte COVID-19-Arzneimittel gilt Abs. 1 mit der Maßgabe, dass der/die Bundesminister/in ermächtigt wird, bis zum Ablauf des 31. Mai 2025 über diese zu verfügen.
+(2) Für vom Bund angeschaffte COVID-19-Arzneimittel gilt Abs. 1 mit der Maßgabe, dass der/die Bundesminister/in ermächtigt wird, bis zum Ablauf des 31. Dezember 2025 über diese zu verfügen.
 
 ## § 797
 <!-- {"label":"§ 797","id":"NOR40260735","since":"2024-03-29","amended_by":"BGBl. I Nr. 16/2024"} -->
