@@ -113,7 +113,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Ist die Anbringung des Vermerkes auf der Schrift selbst nicht möglich, muss die Gebührenentrichtung aus dem Verwaltungsakt nachvollziehbar sein. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40263538","since":"2024-10-01","amended_by":"BGBl. I Nr. 113/2024"} -->
+<!-- {"label":"§ 14","id":"NOR40263539","since":"2025-06-01","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -151,7 +151,7 @@ Tarifpost
 (1)
 | 1. | Auszüge aus Amtsschriften und amtlich verwahrten Privatschriften im allgemeinen wie amtliche Abschriften; |
 | 2. | Auszüge, Abschriften aus Personenstandsbüchern, aus dem Partnerschaftsbuch, aus Registern, Matriken sowie Bescheinigungen über Geburten, Aufgebote, Trauungen, Eintragungen einer Partnerschaft und Sterbefälle von jedem Bogen feste Gebühr ……………………………………. | 7,20 Euro. |
-| (Anm.: 3 aufgehoben durch BGBl. I Nr. 144/2001) |
+| (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 144/2001) |
 (2) Werden zwei oder mehrere Geburts-, Trauungs- oder Sterbefälle oder Fälle der Eintragung einer Partnerschaft in einer Ausfertigung bestätigt, so ist die Gebühr von 7,20 Euro so oft zu entrichten, als Fälle bestätigt werden.
 (3) Auszüge, Abschriften und Bescheinigungen gemäß Abs. 1 Z 2, die von gesetzlich anerkannten Kirchen oder Religionsgesellschaften ausgestellt werden, sind gebührenfrei.
 (4) Auszüge, Abschriften und Bescheinigungen gemäß Abs. 1 Z 2, die für Zwecke der Verleihung oder der Erstreckung der Verleihung der österreichischen Staatsbürgerschaft ausgestellt werden, sind gebührenfrei; dies gilt auch für jene ausländischen Schriften, die in diesem Zusammenhang zum amtlichen Gebrauch vorgelegt werden.
@@ -353,33 +353,30 @@ Tarifpost
 Tarifpost
 **12 Ausländerbeschäftigungsverfahren**
 (1) Antragsgebühr
-- 1. Ansuchen um Ausstellung der in Abs. 2 Z 1 angeführten Schrift 26 Euro
-- 2. Ansuchen um Ausstellung der in Abs. 2 Z 2 bis Z 9 angeführten Schriften 20 Euro
-- 3. Ansuchen um Registrierung als Stammsaisonier gemäß § 5 Abs. 6a des Ausländerbeschäftigungsgesetzes (AuslBG), BGBl. Nr. 218/1975 20 Euro
+- 1. Antrag auf Ausstellung einer EUEntsende- oder EUÜberlassungsbestätigung gemäß § 18 Abs. 12 des Ausländerbeschäftigungsgesetzes (AuslBG), BGBl. Nr. 218/1975 27 Euro
+- 2. Antrag auf Ausstellung einer Sicherungsbescheinigung gemäß § 11 AuslBG 32 Euro
+- 3. Antrag auf Ausstellung einer Entsendebewilligung gemäß § 18 Abs. 1 AuslBG 26 Euro
+- 4. Antrag auf Ausstellung einer Beschäftigungsbewilligung gemäß §§ 4, 4a und 5 AuslBG 28 Euro
+- 5. Antrag auf Ausstellung einer Bestätigung gemäß § 3 Abs. 8 AuslBG 32 Euro
+- 6. Antrag auf Ausstellung einer schriftlichen Feststellung gemäß § 2 Abs. 4 AuslBG, dass ein wesentlicher Einfluss auf die Geschäftsführung der Gesellschaft durch den Gesellschafter tatsächlich persönlich ausgeübt wird 13 Euro
+- 7. Antrag auf Ausstellung einer Anzeigebestätigung für Au-Pair-Kräfte gemäß § 1 Z 10 der Ausländerbeschäftigungsverordnung, BGBl. Nr. 609/1990, in der Fassung der Verordnung BGBl. II Nr. 263/2019 30 Euro
+- 8. Antrag auf Ausstellung einer Anzeigebestätigung gemäß § 3 Abs. 5 AuslBG für Ausländer, die als Volontäre, Ferial- oder Berufspraktikanten oder Praktikanten beschäftigt werden 27 Euro
+- 9. Antrag auf Ausstellung einer Anzeigebestätigung gemäß § 18 Abs. 3 AuslBG für Ausländer, die eine Schulungs- bzw. Aus- und Weiterbildungsmaßnahme absolvieren 31 Euro
+- 10. Antrag auf Registrierung als Stammsaisonier gemäß § 5 Abs. 6a AuslBG 31 Euro
 (2) Erledigungsgebühr
-- 1. Ausstellung einer Entsendebestätigung gemäß § 18 Abs. 12 AuslBG 8 Euro
-- 2. Ausstellung einer Sicherungsbescheinigung gemäß § 11 AuslBG 14 Euro
-- 3. Ausstellung einer Entsendebewilligung gemäß § 18 Abs. 1 AuslBG 12 Euro
-- 4. Ausstellung einer Beschäftigungsbewilligung gemäß §§ 4 und 5 AuslBG 12 Euro
-- 5. Ausstellung einer Bestätigung gemäß § 3 Abs. 8 AuslBG 20 Euro
-- 6. Schriftliche Feststellung gemäß § 2 Abs. 4 AuslBG, dass ein wesentlicher Einfluss auf die Geschäftsführung der Gesellschaft durch den Gesellschafter tatsächlich persönlich ausgeübt wird 6 Euro
-- 7. Ausstellung einer Anzeigebestätigung für Au-Pair-Kräfte gemäß § 1 Z 10 der Ausländerbeschäftigungsverordnung, BGBl. Nr. 609/1990, in der Fassung der Verordnung BGBl. II Nr. 263/2019 12 Euro
-- 8. Ausstellung einer Anzeigebestätigung gemäß § 3 Abs. 5 AuslBG für Ausländer, die als Volontäre, Ferial- oder Berufspraktikanten oder Praktikanten beschäftigt werden 12 Euro
-- 9. Ausstellung einer Anzeigebestätigung gemäß § 18 Abs. 3 AuslBG für Ausländer, die eine Schulungs- bzw. Aus- und Weiterbildungsmaßnahme absolvieren 12 Euro
-- 10. Ausstellung einer Bestätigung über die Registrierung als Stammsaisonier gemäß § 5 Abs. 6a AuslBG 15 Euro
-- 11. Von Amts wegen ausgestellte Beschäftigungsbewilligung gemäß § 4c Abs. 1 AuslBG 7 Euro
-- 12. Von Amts wegen ausgestellter Befreiungsschein gemäß § 4c Abs. 2 AuslBG 90 Euro
-- 13. Von Amts wegen ausgestellte Beschäftigungsbewilligung gemäß § 19 Abs. 7 AuslBG 7 Euro
-(3) Die Gebührenschuld für Anträge gemäß Abs. 1 entsteht mit Zustellung der das Verfahren in einer Instanz abschließenden schriftlichen Erledigung. Die Gebührenschuld für die Ausstellung der Schriften gemäß Abs. 2 entsteht mit deren Hinausgabe.
+- 1. Von Amts wegen ausgestellte Beschäftigungsbewilligung gemäß § 4c Abs. 1 AuslBG 7 Euro
+- 2. Von Amts wegen ausgestellter Befreiungsschein gemäß § 4c Abs. 2 AuslBG 95 Euro
+- 3. Von Amts wegen ausgestellte Beschäftigungsbewilligung gemäß § 19 Abs. 7 AuslBG 7 Euro
+(3) Die Gebührenschuld für Anträge gemäß Abs. 1 entsteht mit der Einbringung des Antrages. Die Gebührenschuld für die Ausstellung der Schriften gemäß Abs. 2 entsteht mit deren Hinausgabe.
 (4) Gebührenschuldner ist in den Fällen des Abs. 1 derjenige, in dessen Interesse der Antrag gestellt wird. Gebührenschuldner ist in den Fällen des Abs. 2 derjenige, für den oder in dessen Interesse die Erledigung ausgestellt wird.
-(5) Anträge gemäß Abs. 1 sind von der Gebührenpflicht des § 14 Tarifpost 6 befreit. Schriften gemäß Abs. 2 sind von der Gebührenpflicht des § 14 Tarifpost 2 und 14 befreit.
-(6) Die Ausstellung der in Abs. 2 angeführten Schriften und die in diesen Verfahren vorgenommenen Amtshandlungen sowie die Vornahme der in Abs. 2 angeführten Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit.
+(5) Anträge gemäß Abs. 1 sind von der Gebührenpflicht des § 14 Tarifpost 6 befreit. Gemäß Abs. 1 beantragte und gemäß Abs. 2 ausgestellte Schriften sind von der Gebührenpflicht des § 14 Tarifposten 2 und 14 befreit.
+(6) Die Ausstellung der gemäß Abs. 1 beantragten und der in Abs. 2 angeführten Schriften und die in diesen Verfahren vorgenommenen Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit.
 Tarifpost
 **13 Unterschriftsbeglaubigungen**
 Beurkundung der Echtheit von Unterschriften oder von Handzeichen durch Notare oder andere zur Beurkundung befugte Personen (Urkundspersonen) sowie durch vergleichbare ausländische Urkundspersonen, sofern die die Beglaubigung enthaltende Schrift geeignet ist, die Echtheit der Unterschriften oder Handzeichen nicht nur gegenüber einer bestimmten Behörde oder einem bestimmten Gericht zu bekunden, von jedem Bogen feste Gebühr ................................................................ 14,30 Euro.
 Tarifpost
 **14 Zeugnisse**
-(1) Amtliche Zeugnisse, das sind Schriften, die von Organen der Gebietskörperschaften oder von ausländischen Behörden oder Gerichten ausgestellt werden und durch die persönliche Eigenschaften oder Fähigkeiten oder tatsächliche Umstände bekundet werden, von jedem Bogen feste Gebühr …14,30 Euro.
+- (1) Amtliche Zeugnisse, das sind Schriften, die von Organen der Gebietskörperschaften oder von ausländischen Behörden oder Gerichten ausgestellt werden und durch die persönliche Eigenschaften oder Fähigkeiten oder tatsächliche Umstände bekundet werden, von jedem Bogen feste Gebühr 14,30 Euro.
 - (1a) Amtliche Zeugnisse (Abs. 1), die auf elektronischem Wege ausgestellt werden, je Zeugnis 14,30 Euro.
 (2) Der Gebühr unterliegen nicht
 - 1. Armutszeugnisse, auch als Beilagen stempelpflichtiger Eingaben und Protokolle;
@@ -415,7 +412,7 @@ Tarifpost
 (3) Von den Verwaltungsabgaben des Bundes befreit sind
 - 1. Bestätigungen über die Antragstellung gemäß Artikel 18 Abs. 1 lit. b des Abkommens über den Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft (Austrittsabkommen);
 - 2. Strafregisterbescheinigungen, die aufgrund einer gebührenbefreiten Eingabe gemäß § 14 Tarifpost 6 Abs. 5 Z 28 ausgestellt werden.
-(Anm.: Tarifpost)
+(Anm.: Tarifpost 15)
 **15. Zulassungsscheine und Überstellungsfahrtscheine (§§ 41 und 46 KFG, BGBl. Nr. 267, in der jeweils geltenden Fassung)**
 (1) Bescheinigungen, die von einer gemäß § 40a KFG 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung, eingerichteten Zulassungsstelle
 | a) | aus Anlaß der Zulassung zum Verkehr über die erfolgte Zulassung ausgestellt werden (Zulassungsschein), feste Gebühr …….………………..…………....... | 119,80 Euro, |
@@ -443,9 +440,9 @@ Tarifpost
 (5) Hinsichtlich des Entstehens der Gebührenschuld, des Gebührenschuldners sowie des Pauschalbetrages gilt § 14 Tarifpost 9 Abs. 4 und 5 sinngemäß mit der Maßgabe, dass der Pauschalbetrag in den Fällen des Abs. 1 Z 1 und 3 je Schrift 21,80 Euro, in allen anderen Fällen 19,60 Euro je Schrift oder Amtshandlung beträgt. Die Behörde darf den Führerschein nur nach erfolgter Entrichtung der Gebühr aushändigen.
 Tarifpost
 **17 Eheschließung**
-(1) Verfahren zur Ermittlung der Ehefähigkeit..……………………………………….50 Euro
+- (1) Verfahren zur Ermittlung der Ehefähigkeit 50 Euro
 (2) Eingaben, Protokolle, und Zeugnisse, die sich im Verfahren gemäß Abs. 1 ergeben, sind von der Gebührenpflicht gemäß § 14 Tarifpost 6, 7 und 14 befreit. Heiratsurkunden, die unmittelbar im Zuge der Eheschließung ausgestellt werden, sind von der Gebührenpflicht gemäß § 14 Tarifpost 4 befreit.
-(3) Ausländische Schriften, die im Verfahren zur Ermittlung der Ehefähigkeit vorgelegt werden (einschließlich darauf angebrachter Beglaubigungsvermerke).………………..………80 Euro
+- (3) Ausländische Schriften, die im Verfahren zur Ermittlung der Ehefähigkeit vorgelegt werden (einschließlich darauf angebrachter Beglaubigungsvermerke) 80 Euro
 (4) Die gemäß Abs. 3 vergebührten Schriften sind von der Gebührenpflicht gemäß § 14 Tarifpost 4, 13 und 14 befreit.
 (5) Die Gebührenschuld entsteht mit der Einbringung des Antrages auf Ermittlung der Ehefähigkeit. Gebührenschuldner sind die Antragsteller zur ungeteilten Hand.
 Tarifpost
