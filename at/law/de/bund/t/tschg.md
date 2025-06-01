@@ -918,7 +918,7 @@ Die Mitglieder werden der Bundesministerin bzw. dem Bundesminister für Soziales
 (2) Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40269518","since":"2025-05-31","amended_by":"BGBl. I Nr. 21/2025"} -->
+<!-- {"label":"§ 44","id":"NOR40269519","since":"2025-06-01","amended_by":"BGBl. I Nr. 21/2025"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2005, jedoch nicht vor dem Ablauf des Tages seiner Kundmachung im Bundesgesetzblatt, in Kraft.
@@ -1011,14 +1011,14 @@ S. 21, in der Fassung der Verordnung (EG) Nr. 806/2003, ABl. Nr. L 122 vom 16.05
 § 47. Dieses Bundesgesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, ABl. Nr. L 204 vom 21.07.1998 S. 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S. 18, notifiziert.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40263591","since":"2025-01-01","amended_by":"BGBl. I Nr. 124/2024"} -->
+<!-- {"label":"§ 48","id":"NOR40269315","since":"2025-06-01","amended_by":"BGBl. I Nr. 21/2025"} -->
 
 **Vollziehungsklausel**
 § 48. Mit der Vollziehung dieses Bundesgesetzes sind
 - 1. hinsichtlich des § 18 Abs. 3 Z 1 lit. b die Bundesregierung,
 - 2. hinsichtlich des § 34 die Bundesministerin bzw. der Bundesminister für Inneres,
 - 3. hinsichtlich des § 39 Abs. 4 die Bundesministerin bzw. der Bundesminister für Justiz,
-- 3a. hinsichtlich des § 44 Abs. 30 die Bundesministerin bzw. der Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz,
+- 3a. hinsichtlich des § 44 Abs. 32 der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft im Einvernehmen mit der Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz,
 - 4. hinsichtlich der §§ 43 bis 45 der bzw. die gemäß Z 2, 3 und 5 jeweils zuständige Bundesminister bzw. Bundesministerin,
 - 5. im Übrigen die Bundesministerin bzw. der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz, und zwar
   - a) hinsichtlich des § 5 Abs. 3 Z 4 und Abs. 4 Z 2 im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Inneres und der Bundesministerin bzw. dem Bundesminister für Landesverteidigung,
