@@ -128,7 +128,7 @@ Kontrolle liegt bei einem Aktienanteil von 50 vH zuzüglich einer Aktie oder ein
 § 4a. Nominees und Nominee-Direktoren müssen angemessene, präzise und aktuelle Informationen über die Identität ihres Nominators und der wirtschaftlichen Eigentümer des Nominators erheben und diese sowie ihren Status dem Rechtsträger gegenüber offenzulegen sowie den Verpflichteten (§ 9 Abs. 1), wenn diese Sorgfaltspflichten gegenüber Kunden anwenden, und den in § 12 Abs. 1 genannten Behörden nach Aufforderung offenlegen. § 3 Abs. 1 bis 3 sind sinngemäß anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40258446","since":"2024-09-17","amended_by":"BGBl. I Nr. 179/2023"} -->
+<!-- {"label":"§ 5","id":"NOR40266485","since":"2025-06-03","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **Meldung der Daten durch die Rechtsträger**
 § 5. (1) Die Rechtsträger haben die folgenden Daten über ihre wirtschaftlichen Eigentümer an die Bundesanstalt Statistik Österreich als Auftragsverarbeiterin der Registerbehörde zu melden:
@@ -138,7 +138,7 @@ Kontrolle liegt bei einem Aktienanteil von 50 vH zuzüglich einer Aktie oder ein
   - c) Geburtsdatum und Geburtsort;
   - d) Staatsangehörigkeit;
   - e) Wohnsitz;
-Wenn ein wirtschaftlicher Eigentümer verstorben ist, ist dies anzugeben; Diesfalls entfallen die Angaben gemäß lit. b bis e.
+Wenn ein wirtschaftlicher Eigentümer verstorben ist, ist dies anzugeben. Diesfalls sind die Angaben gemäß lit. c nur soweit wie möglich zu melden und die Angaben gemäß lit. b, d und e entfallen.
 - 2. bei indirekten wirtschaftlichen Eigentümern:
   - a) die Informationen gemäß Z 1 über den indirekten wirtschaftlichen Eigentümer;
   - b) sofern es sich bei einem obersten Rechtsträger um einen Rechtsträger gemäß § 1 handelt, die Stammzahl sowie den Anteil an Aktien, Stimmrechten oder die Beteiligung des wirtschaftlichen Eigentümers am obersten Rechtsträger;
@@ -218,7 +218,7 @@ Die Übermittlung von Aktenvermerken anstelle von Dokumenten ist nicht zulässig
 (7) Die Bundesanstalt Statistik Österreich hat die gemäß diesem Paragraph übernommenen Daten laufend aktuell zu halten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40266491","since":"2025-01-01","amended_by":"BGBl. I Nr. 151/2024"} -->
+<!-- {"label":"§ 7","id":"NOR40266492","since":"2025-06-03","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **Führung des Registers der wirtschaftlichen Eigentümer**
 § 7. (1) Die Registerbehörde hat zu den Zwecken der Verhinderung der Nutzung des Finanzsystems für Zwecke der Geldwäscherei und der Terrorismusfinanzierung, zur Durchführung unmittelbar anwendbarer Sanktionsmaßnahmen der Europäischen Union und Sanktionsmaßnahmen nach dem SanktG, zur Gewährleistung der Transparenz von wirtschaftlichen Eigentümern bei der Vergabe von öffentlichen Förderungen, öffentlichen Aufträgen und Konzessionen sowie zur außenwirtschaftsstatistischen Darstellung von Auslandsbeziehungen ein Register der wirtschaftlichen Eigentümer (Register) als regelmäßig ergänzte, zeitlich geschichtete Datensammlung zu führen und sich hiefür der in Abs. 5 genannten gesetzlichen Auftragsverarbeiter zu bedienen. Dieses Register hat die in § 5, § 5a und dieser Bestimmung genannten Daten sowie die Daten der vertretungsbefugten Personen, der Eigentümer der Rechtsträger, soweit möglich unter Verwendung des bereichsspezifischen Personenkennzeichens des Bereichs „Steuern und Abgaben – SA“ sowie die Daten betreffend der Rechtsträger gemäß § 25 Abs. 1 Z 1 bis 5, 7 und 9 des Bundesstatistikgesetzes 2000 zu enthalten. Soweit es sich bei den vertretungsbefugten Personen oder Eigentümern um natürliche Personen handelt, sind Name, Geburtsdatum und soweit vorhanden Geburtsort, Staatsangehörigkeit, Wohnsitz, Nummer und Art des amtlichen Lichtbildausweises, soweit es sich um juristische Personen handelt sind Name, Sitz, Rechtsform, Stammzahl und Stammregister zu speichern.
