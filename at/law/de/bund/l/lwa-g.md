@@ -13,7 +13,7 @@ language_status: "official"
 # Lebenshaltungs- und Wohnkosten-Ausgleichs-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40265491","since":"2024-10-10","amended_by":"BGBl. I Nr. 144/2024"} -->
+<!-- {"label":"§ 1","id":"NOR40265490","since":"2025-06-06","amended_by":"BGBl. I Nr. 144/2024"} -->
 
 **Zweck**
 § 1. (1) Mit diesem Bundesgesetz soll ein finanzieller Beitrag des Bundes zur leichteren Bewältigung von teuerungsbedingten Mehraufwendungen des täglichen Lebens von akut unterstützungsbedürftigen Personen und Haushalten geleistet werden. Zu den Maßnahmen des Bundes zählen:
@@ -24,7 +24,7 @@ language_status: "official"
 - 5. Unterstützung der gemeinnützigen und kostenlosen Lebensmittelweitergabe (§ 3c)
 - 6. Sonderzuwendungen für Alleinverdienende und Alleinerziehende mit geringem Einkommen und für Arbeitslose und Ausgleichszulagenbeziehende mit Kindern (§ 3d).
 (2) Dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz werden Mittel für Unterstützungsmaßnahmen gemäß Abs. 1 Z 1 in Höhe von 60 Millionen Euro für die Jahre 2022 bis 2026 zur Verfügung gestellt. Davon entfallen auf das Jahr 2022 5 Millionen Euro, auf die Jahre 2023 bis 2025 jeweils 15 Millionen Euro und auf das Jahr 2026 10 Millionen Euro.
-(2a) Dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz werden für die Jahre 2023 und 2024 weitere 55 Millionen Euro für Unterstützungsmaßnahmen gemäß Abs. 1 Z 1 zusätzlich zur Verfügung gestellt. Davon entfallen auf das Jahr 2023 30 Millionen Euro, auf das Jahr 2024 25 Millionen Euro.
+(Anm.: Abs. 2a mit 6.6.2025 außer Kraft getreten)
 (2b) Dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz werden für das Jahr 2024 weitere 25 Millionen Euro für Unterstützungsmaßnahmen gemäß Abs. 1 Z 1 zusätzlich zur Verfügung gestellt.
 (2c) Dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz werden für die Jahre 2024 bis 2026 100 Millionen Euro für Unterstützungsmaßnahmen gemäß Abs. 1 Z 1 zusätzlich zur Verfügung gestellt. Davon entfallen auf das Jahr 2024 12 Millionen Euro, auf das Jahr 2025 65 Millionen Euro und auf das Jahr 2026 23 Millionen Euro.
 (3) Für die Einmalzahlungen gemäß Abs. 1 Z 2 werden 38 Millionen Euro in der UG 21 bereitgestellt.
