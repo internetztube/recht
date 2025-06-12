@@ -13,13 +13,11 @@ language_status: "official"
 # Angaben zur Wirkungsorientierung-VO
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40131024","since":"2011-07-30"} -->
+<!-- {"label":"§ 1","id":"NOR40269595","since":"2025-06-12","amended_by":"BGBl. II Nr. 106/2025"} -->
 
 **1. Abschnitt**
 **Geltungsbereich**
-§ 1. Die Verordnung regelt
-- 1. die Vorgaben für die Darstellung der Angaben zur Wirkungsorientierung, insbesondere auch unter Berücksichtigung des Ziels der tatsächlichen Gleichstellung von Frauen und Männern im Bundesvoranschlagsentwurf und in den Teilheften in qualitativer und quantitativer Hinsicht je Gliederungsebene des Bundesvoranschlages und
-- 2. die Berücksichtigung von Empfehlungen des Rechnungshofes und die dazu ergehenden Stellungnahmen der zuständigen haushaltsleitenden Organe.
+§ 1. Die Verordnung regelt die Vorgaben für die Darstellung der Angaben zur Wirkungsorientierung, insbesondere auch unter Berücksichtigung des Ziels der tatsächlichen Gleichstellung von Frauen und Männern im Bundesvoranschlagsentwurf und in den Teilheften in qualitativer und quantitativer Hinsicht je Gliederungsebene des Bundesvoranschlages.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40131025","since":"2011-07-30"} -->
@@ -96,30 +94,19 @@ language_status: "official"
 (7) Im Sinne der Überprüfbarkeit sind Meilensteine und Kennzahlen für die Maßnahmen so zu wählen, dass nach Ablauf des Finanzjahres die tatsächliche Zielerreichung objektiv gemessen werden kann.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40131032","since":"2011-07-30"} -->
-
-**Berücksichtigung von Empfehlungen des Rechnungshofes**
-§ 9. Der Rechnungshof kann im Bundesvoranschlagsentwurf je Globalbudget gemäß Anhang 2 im Eingabefeld „Empfehlungen des Rechnungshofes“ Auszüge von Empfehlungen aus Prüfberichten im Zusammenhang mit den Angaben zur Wirkungsorientierung anfügen. Die Empfehlungen sind mit einer Quellenangabe zu versehen und bis zu einem von der Bundesministerin für Finanzen oder dem Bundesminister für Finanzen im Einvernehmen mit dem Rechnungshof festgelegten Zeitpunkt einzupflegen.
-
-## § 10
-<!-- {"label":"§ 10","id":"NOR40131033","since":"2011-07-30"} -->
-
-**Stellungnahmen der haushaltsleitenden Organe zu den Empfehlungen des Rechnungshofes**
-§ 10. Das jeweilige haushaltsleitende Organ kann im Bundesvoranschlagsentwurf je Globalbudget gemäß Anhang 2 im Eingabefeld „Stellungnahme des haushaltsleitenden Organs zu den Empfehlungen des Rechnungshofes“ einen Auszug aus Stellungnahmen, die in den entsprechenden Prüfberichten veröffentlicht wurden, anfügen. Diese Auszüge sind mit einer Quellenangabe zu versehen. Darüber hinaus hat das haushaltsleitende Organ mitzuteilen, ob und gegebenenfalls in welcher Weise die Empfehlungen des Rechnungshofes bereits umgesetzt wurden oder sich in Umsetzung befinden.
-
-## § 11
-<!-- {"label":"§ 11","id":"NOR40131034","since":"2011-07-30"} -->
+<!-- {"label":"§ 9","id":"NOR40269597","since":"2025-06-12","amended_by":"BGBl. II Nr. 106/2025"} -->
 
 **3. Abschnitt**
 **Technische Umsetzung**
-§ 11. Die Bundesministerin für Finanzen oder der Bundesminister für Finanzen hat den haushaltsleitenden Organen eine technische Eingabemöglichkeit für die Angaben zur Wirkungsorientierung im Bundesvoranschlag und in den Teilheften (§§ 4, 5 und 7) zur Verfügung zu stellen. Dabei hat die Bundesministerin für Finanzen oder der Bundesminister für Finanzen die maximale Größe der Eingabefelder festzulegen.
+§ 9. Die Bundesministerin für Finanzen oder der Bundesminister für Finanzen hat den haushaltsleitenden Organen eine technische Eingabemöglichkeit für die Angaben zur Wirkungsorientierung im Bundesvoranschlag und in den Teilheften (§§ 4, 5 und 7) zur Verfügung zu stellen. Dabei hat die Bundesministerin für Finanzen oder der Bundesminister für Finanzen die maximale Größe der Eingabefelder festzulegen.
 
-## § 12
-<!-- {"label":"§ 12","id":"NOR40131035","since":"2011-07-30"} -->
+## § 10
+<!-- {"label":"§ 10","id":"NOR40269598","since":"2025-06-12","amended_by":"BGBl. II Nr. 106/2025"} -->
 
 **Inkrafttreten und Übergangsbestimmung**
-§ 12. (1) Diese Verordnung ist erstmals bei Erstellung des Entwurfes des Bundesfinanzgesetzes und seiner Teilhefte für das Finanzjahr 2013 anzuwenden.
+§ 10. (1) Diese Verordnung ist erstmals bei Erstellung des Entwurfes des Bundesfinanzgesetzes und seiner Teilhefte für das Finanzjahr 2013 anzuwenden.
 (2) Bei der erstmaligen Erstellung der Angaben zur Wirkungsorientierung haben die haushaltsleitenden Organe im Eingabefeld „Istzustand aus dem letzten Bericht nach § 7 Wirkungscontrollingverordnung“ gemäß Anhang 2 und im Eingabefeld „Istzustand zum 31.12. n-1“ gemäß Anhang 3, das bei der erstmaligen Erstellung „Istzustand zum 31.12.2011“ genannt wird, jenen Istwert als Ausgangspunkt der Planung anzugeben, der dem Planwert des Entwurfes des Bundesvoranschlags 2013 zugrunde liegt.
+(3) § 1, die Bezeichnungen der §§ 9 und 10 (neu) und der Anhang 2 in der Fassung BGBl. II Nr. 106/2025 treten am Tag nach der Kundmachung in Kraft. Gleichzeitig treten die §§ 9 und 10 (alt) in der Fassung der Verordnung BGBl. II Nr. 244/2011 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40131036","since":"2011-07-30"} -->
@@ -132,14 +119,12 @@ language_status: "official"
 | Wie sieht Erfolg aus: |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40131040","since":"2011-07-30"} -->
+<!-- {"label":"Anl. 2","id":"NOR40269596","since":"2025-06-12","amended_by":"BGBl. II Nr. 106/2025"} -->
 
 | Anhang 2: Angaben zur Wirkungsorientierung auf Ebene des Globalbudgets im Bundesvoranschlag |
 | Maßnahmen inklusive Gleichstellungsmaßnahme/n |
 | Beitrag zu Wirkungsziel/en | Wie werden die Wirkungsziele verfolgt? Maßnahmen: | Wie sieht Erfolg aus? Meilensteine/Kennzahlen für n+1 | Istzustand aus dem letzten Bericht nach § 7 Wirkungs-controllingverordnung |
 | Kommentar zu Maßnahmen aus dem vorangegangenen Bundesvoranschlag, die im gegenständlichen Bundesvoranschlag nicht mehr unter den fünf wichtigsten Maßnahmen angeführt sind |
-| Empfehlungen des Rechnungshofes |
-| Stellungsnahme des haushaltsleitenden Organs zu den Empfehlungen des Rechnungshofes |
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40131041","since":"2011-07-30"} -->
