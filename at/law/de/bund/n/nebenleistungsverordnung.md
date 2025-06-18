@@ -52,7 +52,7 @@ sind, sofern es sich um öffentliche oder mit dem Öffentlichkeitsrecht ausgesta
 (3) Für Studienkoordinatoren an Schulen im Sinne des Abs. 1 erhöht sich die Zahl der in Abs. 2 Z 1 bis 4 angeführten Werteinheiten um je eine Werteinheit, wenn diese Schulen als selbstständige Abendschulen geführt werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40217210","since":"2019-09-01","amended_by":"BGBl. II Nr. 256/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40269612","since":"2025-06-18","amended_by":"BGBl. II Nr. 109/2025"} -->
 
 § 5. (1) Ist eine Lehrperson mit der Werkstättenleitung, der Werkstättenlaborleitung oder der Bauhofleitung an technischen Lehranstalten oder am Werkschulheim Felbertal in Ebenau betraut, ist die Tätigkeit je Schule in folgendem Ausmaß in die Lehrverpflichtung einzurechnen:
 | Klassen, in denen Werkstätten- oder Werkstättenlabor- oder Bauhofunterricht gemäß Lehrplan erteilt wird | Werteinheiten |
@@ -67,7 +67,7 @@ sind, sofern es sich um öffentliche oder mit dem Öffentlichkeitsrecht ausgesta
 | ab der 51. Klasse | je Klasse 0,774 |
 (4) Werden in einer Klasse mehrere Ausbildungsschwerpunkte durchgeführt, zählt diese Klasse entsprechend der Anzahl der Ausbildungsschwerpunkte.
 (5) Die Bildungsdirektion hat nach Maßgabe der wahrzunehmenden Aufgaben nach Befassung der oder des zuständigen Bediensteten des Schulqualitätsmanagements die sich für technische Lehranstalten ergebenden Einrechnungen in die Lehrverpflichtung um bis zu 10% einer Schule zu erhöhen, wenn eine Fachrichtung einzügig begonnen wurde und einzügig geführt wird. Wird eine Fachrichtung sowohl in der Fachschule als auch in der Höheren Lehranstalt oder als Sonderform geführt, darf keine Erhöhung genehmigt werden. Die Erhöhung ist jeweils für ein Schuljahr zu befristen.
-(6) Für die der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung unterstellten Schulen sind Abs. 1, 2 und 4 anzuwenden. Abs. 5 ist mit der Maßgabe anzuwenden, dass an die Stelle der Bildungsdirektion das Bundesministerium für Bildung, Wissenschaft und Forschung tritt.
+(6) Für die der Bundesministerin oder dem Bundesminister für Bildung unterstellten Schulen sind Abs. 1, 2 und 4 anzuwenden. Abs. 5 ist mit der Maßgabe anzuwenden, dass an die Stelle der Bildungsdirektion das Bundesministerium für Bildung tritt.
 (7) Sind an einer Schule mehrere Lehrpersonen mit der Werkstättenleitung, der Werkstättenlaborleitung oder der Bauhofleitung betraut, so ist die nach Abs. 1 bis 5 zu bestimmende Gesamteinrechnung auf diese Lehrpersonen unter Bedachtnahme auf die Anzahl der von diesen zu leitenden Werkstätten, Werkstättenlabore oder Bauhöfe und auf die Anzahl der Klassen, für die die betreffenden Werkstätten, Werkstättenlabore und Bauhöfe in Betracht kommen, aufzuteilen.
 (8) Jahrgänge gelten als Klassen.
 
@@ -169,7 +169,7 @@ Abs. 2 vorletzter Satz ist anzuwenden.
 § 10a. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40255511","since":"2023-09-01","amended_by":"BGBl. II Nr. 258/2023"} -->
+<!-- {"label":"§ 11","id":"NOR40269613","since":"2025-06-18","amended_by":"BGBl. II Nr. 109/2025"} -->
 
 § 11. (1) Diese Verordnung tritt mit 1. Dezember 2004 in Kraft.
 (2) Die Verordnung des Bundesministers für Unterricht und Kunst vom 29. Juni 1973 über die Einrechnung von Nebenleistungen in die Lehrverpflichtung der Bundeslehrer, BGBl. Nr. 346/1973 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000, und die Verordnung des Bundesministers für Unterricht, Kunst und Sport über das Ausmaß der Lehrverpflichtung der Bundeslehrer an Pädagogischen Akademien, Berufspädagogischen Akademien und Pädagogischen Instituten, BGBl. Nr. 688/1990 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000, treten mit Ablauf des 30. November 2004 außer Kraft.
@@ -182,4 +182,4 @@ Abs. 2 vorletzter Satz ist anzuwenden.
 (7) Der Titel, §§ 6, 6a, 7 und 10 in der Fassung der Verordnung BGBl. II Nr. 212/2014 treten mit 1. September 2014 in Kraft. § 6a in der Fassung der Verordnung BGBl. II Nr. 212/2014 tritt mit Ablauf des 31. August 2015 außer Kraft.
 (8) § 4 Abs. 2, § 6 Abs. 1, § 7, § 10 und § 10a in der Fassung der Verordnung BGBl. II Nr. 90/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (9) Der Titel und § 5 in der Fassung der Verordnung BGBl. II Nr. 256/2019 treten mit 1. September 2019 in Kraft.
-(10) Der Titel sowie § 6 Abs. 4a und 6 in der Fassung der Verordnung BGBl. II Nr. 399/2021 treten mit 6. September 2021 in Kraft. § 6 Abs. 4a in der Fassung der Verordnung BGBl. II Nr. 399/2021 tritt mit Ablauf des 31. August 2025 außer Kraft.
+(10) Der Titel sowie § 6 Abs. 4a und 6 in der Fassung der Verordnung BGBl. II Nr. 399/2021 treten mit 6. September 2021 in Kraft. § 6 Abs. 4a in der Fassung der Verordnung BGBl. II Nr. 399/2021 tritt mit Ablauf des 31. August 2027 außer Kraft.
