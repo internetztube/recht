@@ -33,7 +33,7 @@ gleichzuhalten.
 (2) Sind an einer Schule mehrere Vertragslehrpersonen mit der Wahrnehmung der in Z 1 und 2 genannten Tätigkeiten betraut, so ist die in diesen Ziffern bestimmte Gesamtanzahl an Wochenstunden auf diese Vertragslehrpersonen in aliquotem Ausmaß aufzuteilen. Die in Abs. 1 Z 2 vorgesehene Gleichhaltung gebührt für Abschlussklassen bis zum Beginn der Hauptferien.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40217214","since":"2019-09-01","amended_by":"BGBl. II Nr. 256/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40269618","since":"2025-06-18","amended_by":"BGBl. II Nr. 109/2025"} -->
 
 § 3. (1) Ist eine Lehrperson mit der Werkstättenleitung, der Werkstättenlaborleitung oder der Bauhofleitung an technischen Lehranstalten oder am Werkschulheim Felbertal in Ebenau betraut, ist die Tätigkeit je Schule in folgendem Ausmaß in die Lehrverpflichtung einzurechnen:
 | Klassen, in denen Werkstätten- oder Werkstättenlabor- oder Bauhofunterricht gemäß Lehrplan erteilt wird | Wochenstunden |
@@ -48,7 +48,7 @@ gleichzuhalten.
 | ab der 51. Klasse | je Klasse 0,851 |
 (4) Werden in einer Klasse mehrere Ausbildungsschwerpunkte durchgeführt, zählt diese Klasse entsprechend der Anzahl der Ausbildungsschwerpunkte.
 (5) Die Bildungsdirektion hat nach Maßgabe der wahrzunehmenden Aufgaben nach Befassung der oder des zuständigen Bediensteten des Schulqualitätsmanagements die sich für technische Lehranstalten ergebenden Einrechnungen in die Lehrverpflichtung um bis zu 10% einer Schule zu erhöhen, wenn eine Fachrichtung einzügig begonnen wurde und einzügig geführt wird. Wird eine Fachrichtung sowohl in der Fachschule als auch in der Höheren Lehranstalt oder als Sonderform geführt, darf keine Erhöhung genehmigt werden. Die Erhöhung ist jeweils für ein Schuljahr zu befristen.
-(6) Für die der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung unterstellten Schulen sind Abs. 1, 2 und 4 anzuwenden. Abs. 5 ist mit der Maßgabe anzuwenden, dass an die Stelle der Bildungsdirektion das Bundesministerium für Bildung, Wissenschaft und Forschung tritt.
+(6) Für die der Bundesministerin oder dem Bundesminister für Bildung unterstellten Schulen sind Abs. 1, 2 und 4 anzuwenden. Abs. 5 ist mit der Maßgabe anzuwenden, dass an die Stelle der Bildungsdirektion das Bundesministerium für Bildung tritt.
 (7) Sind an einer Schule mehrere Lehrpersonen mit der Werkstättenleitung, der Werkstättenlaborleitung oder der Bauhofleitung betraut, so ist die nach Abs. 1 bis 5 zu bestimmende Gesamteinrechnung auf diese Lehrpersonen unter Bedachtnahme auf die Anzahl der von diesen zu leitenden Werkstätten, Werkstättenlabore oder Bauhöfe und auf die Anzahl der Klassen, für die die betreffenden Werkstätten, Werkstättenlabore und Bauhöfe in Betracht kommen, aufzuteilen.
 (8) Jahrgänge gelten als Klassen.
 
@@ -177,9 +177,9 @@ Abs. 2 vorletzter Satz ist anzuwenden.
 § 11. Soweit die Betreuung von Aufgaben durch andere Bedienstete als Vertragsbedienstete im Pädagogischen Dienst oder Lehrpersonen, die nicht dem Abschnitt II des VBG unterliegen, erfolgt, ist eine Gleichhaltung solcher Aufgaben mit der Unterrichtserteilung ausgeschlossen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40255512","since":"2023-09-01","amended_by":"BGBl. II Nr. 258/2023"} -->
+<!-- {"label":"§ 12","id":"NOR40269619","since":"2025-06-18","amended_by":"BGBl. II Nr. 109/2025"} -->
 
 § 12. (1) Diese Verordnung tritt mit 1. September 2015 in Kraft. § 3 in der Fassung der Verordnung BGBl. II Nr. 448/2015 tritt mit Ablauf des 31. August 2019 außer Kraft.
 (2) § 4 Abs. 1, § 9 Abs. 4 und § 12 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 90/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt § 9 Abs. 2 außer Kraft.
 (3) Der Titel und § 3 in der Fassung der Verordnung BGBl. II Nr. 256/2019 treten mit 1. September 2019 in Kraft.
-(4) Der Titel sowie § 4 Abs. 4a und 6 in der Fassung der Verordnung BGBl. II Nr. 399/2021 treten mit 6. September 2021 in Kraft. § 4 Abs. 4a in der Fassung der Verordnung BGBl. II Nr. 399/2021 tritt mit Ablauf des 31. August 2025 außer Kraft.
+(4) Der Titel sowie § 4 Abs. 4a und 6 in der Fassung der Verordnung BGBl. II Nr. 399/2021 treten mit 6. September 2021 in Kraft. § 4 Abs. 4a in der Fassung der Verordnung BGBl. II Nr. 399/2021 tritt mit Ablauf des 31. August 2027 außer Kraft.
