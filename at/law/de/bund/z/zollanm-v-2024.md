@@ -55,7 +55,7 @@ Die technischen Spezifikationen für die im vorstehenden Unterabsatz vorgesehene
 (4) Die im Notfallverfahren abgegebenen Anmeldungen und Mitteilungen, ausgenommen Zollanmeldungen zum Versandverfahren, sind nachträglich im Informatikverfahren zu übermitteln, sobald das System wieder verfügbar ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40267978","since":"2025-01-29"} -->
+<!-- {"label":"§ 6","id":"NOR40269610","since":"2025-06-18","amended_by":"BGBl. II Nr. 108/2025"} -->
 
 § 6. (1) Die §§ 1 bis 5 dieser Verordnung treten mit 1. Dezember 2024 in Kraft.
   - (a) Die Bestimmungen betreffend den Versand in Anhang 1, Titel II, Abschnitt A, sowie Titel III, Abschnitt A, treten mit 1. Dezember 2024 in Kraft.
@@ -64,6 +64,7 @@ Die technischen Spezifikationen für die im vorstehenden Unterabsatz vorgesehene
 (3) Die Bestimmungen von Anhang 1 der Zollanmeldungs-Verordnung 2016 werden außer Kraft gesetzt, soweit diese die Zollförmlichkeiten:
   - (a) für den Versand betreffen, mit 1. Dezember 2024;
   - (b) für die Ausfuhr und Wiederausfuhr sowie für die passive Veredelung betreffen, mit 31. Mai 2025.
+(4) Die gemäß Abs. 3 lit. b außer Kraft getretenen Bestimmungen des Anhangs 1 der Zollanmeldungs-Verordnung 2016 treten wieder in Kraft. Sie treten mit Ablauf des 31. Juli 2025 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40267979","since":"2025-01-29"} -->
