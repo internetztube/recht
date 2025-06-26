@@ -30,10 +30,10 @@ language_status: "official"
 - 3. Vertretungen von Studierenden: Vertretungen von Studierenden an Bildungseinrichtungen, an denen keine Hochschülerinnen- und Hochschülerschaft eingerichtet ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40216553","since":"2019-07-20","amended_by":"BGBl. II Nr. 216/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40270083","since":"2025-06-26","amended_by":"BGBl. II Nr. 115/2025"} -->
 
 **Berechnung der Anzahl der Studierenden**
-§ 3. Den Berechnungen im Sinne dieser Verordnung ist die Zahl der Studierenden im vorhergehenden Wintersemester zu Grunde zu legen. Die Anzahl der Studierenden von gemeinsam eingerichteten Studien ist anhand der Verteilungsschlüssel gemäß § 22 Abs. 5 und 7 der Universitäts- und Hochschulstatistik- und Bildungsdokumentationsverordnung – UHSBV, BGBl. II Nr. 216/2019, unter Anwendung der in § 3 Abs. 2 HSG 2014 normierten Grundsätze, zu berechnen.
+§ 3. Den Berechnungen im Sinne dieser Verordnung ist die Zahl der Studierenden im vorhergehenden Wintersemester zu Grunde zu legen. Die Anzahl der Studierenden von gemeinsam eingerichteten Studien ist anhand der Verteilungsschlüssel gemäß § 22 Abs. 5 und 7 der Universitäts- und Hochschulstatistik- und Bildungsdokumentationsverordnung – UHSBV, BGBl. II Nr. 216/2019, unter Anwendung der in § 3 Abs. 2b HSG 2014 normierten Grundsätze, zu berechnen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40194209","since":"2017-07-01"} -->
@@ -79,12 +79,12 @@ language_status: "official"
 (4) Werden von der jeweiligen Hochschülerinnen- und Hochschülerschaft im Einvernehmen mit den zuständigen Organen der Universität Aufgaben der Universität wahrgenommen, die einen zusätzlichen Organisations- bzw. Bürobedarf verursachen, sind die nachweislich anfallenden Kosten von der Rektorin oder dem Rektor zu ersetzen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40194212","since":"2017-07-01"} -->
+<!-- {"label":"§ 7","id":"NOR40270084","since":"2025-06-26","amended_by":"BGBl. II Nr. 115/2025"} -->
 
 **Beiträge zum Verwaltungsaufwand für Hochschülerinnen- und Hochschülerschaften und Vertretungen von Studierenden an Pädagogischen Hochschulen, Fachhochschulen und Privatuniversitäten**
 § 7. (1) Hochschülerinnen- und Hochschülerschaften und Vertretungen von Studierenden an Pädagogischen Hochschulen, Fachhochschulen und Privatuniversitäten erhalten gemäß § 14 Abs. 4 Z 1 HSG 2014 von der zuständigen Bundesministerin oder dem zuständigen Bundesminister nach Maßgabe der budgetären Möglichkeiten Beiträge zum Verwaltungsaufwand der jeweiligen Hochschülerinnen- und Hochschülerschaft oder der jeweiligen Vertretungen von Studierenden, zur Schulung von Studierendenvertreterinnen und Studierendenvertretern sowie zur fachlichen Information der Studierenden.
 (2) Den Hochschülerinnen- und Hochschülerschaften und Vertretungen von Studierenden ist ein Mindestbeitrag zum Verwaltungsaufwand von 5 vH der Gesamtsumme der Studierendenbeiträge des jeweiligen Studienjahres an der zugehörigen Bildungseinrichtung zur Verfügung zu stellen.
-(3) Anträge auf Beiträge zum Verwaltungsaufwand sind bis spätestens 31. Jänner des jeweiligen Jahres an die zuständige Bundesministerin oder den zuständigen Bundesminister zu richten. Dabei ist ein Formular gemäß Anlage 1 zu verwenden.
+(3) Anträge auf Beiträge zum Verwaltungsaufwand sind bis spätestens 31. Jänner des jeweiligen Jahres an die zuständige Bundesministerin oder den zuständigen Bundesminister zu richten. Dabei ist ein Formular gemäß Anlage zu verwenden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40194213","since":"2017-07-01"} -->
@@ -101,7 +101,7 @@ language_status: "official"
 § 9. Die Verordnung tritt mit 1. Juli 2017 in Kraft und ist bezüglich der Beiträge zum Verwaltungsaufwand erstmals für die Erstellung des Jahresvoranschlages für das Wirtschaftsjahr 2018/2019 anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40194215","since":"2017-07-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40270085","since":"2025-06-26","amended_by":"BGBl. II Nr. 115/2025"} -->
 
-**Anlage 1**
+**Anlage**
 (Anm.: Anlage 1 ist als PDF dokumentiert)
