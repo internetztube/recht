@@ -26,12 +26,13 @@ language_status: "official"
 § 1a. (Verfassungsbestimmung) Soweit durch Bundesgesetz eine Zuständigkeit des Bundesamtes für Soziales und Behindertenwesen vorgesehen ist, können diese Angelegenheiten in unmittelbarer Bundesverwaltung besorgt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40066939","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40254055","since":"2025-06-28","amended_by":"BGBl. I Nr. 76/2023"} -->
 
 **Aufgaben**
 § 2. (1) Dem Bundesamt für Soziales und Behindertenwesen obliegen die Aufgaben und Befugnisse, die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes von den Bundesämtern für Soziales und Behindertenwesen (BGBl. Nr. 314/1994) wahrgenommen werden.
 (2) Das Bundesamt für Soziales und Behindertenwesen tritt in alle Rechte und Pflichten der Bundesämter für Soziales und Behindertenwesen zum jeweiligen Wirksamkeitszeitpunkt ein; insbesondere sind offene Verfahren fortzuführen.
 (3) Das Bundesamt für Soziales und Behindertenwesen hat das Schlichtungsverfahren gemäß §§ 14 ff des Bundes-Behindertengleichstellungsgesetzes (BGStG), BGBl. I Nr. 82/2005, durchzuführen.
+(3a) Das Bundesamt für Soziales und Behindertenwesen hat die sich aus dem Barrierefreiheitsgesetz (BaFG), BGBl. I Nr. 76/2023, ergebenden Aufgaben durchzuführen, insbesondere die Marktüberwachung gemäß den §§ 21 ff BaFG.
 (4) Bei der Erfüllung dieser Aufgaben hat sich das Bundesamt für Soziales und Behindertenwesen nach Maßgabe der Bestimmungen der §§ 4 und 5 der Landesstellen zu bedienen.
 
 ## § 2a
@@ -87,7 +88,7 @@ language_status: "official"
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 111/2010)
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40254056","since":"2023-07-20","amended_by":"BGBl. I Nr. 76/2023"} -->
+<!-- {"label":"§ 4","id":"NOR40254062","since":"2025-06-28","amended_by":"BGBl. I Nr. 76/2023"} -->
 
 **Aufgaben des Amtsleiters bzw. der Amtsleiterin**
 § 4. (1) Der Amtsleiter bzw. die Amtsleiterin hat, soweit nicht ausdrücklich anderes bestimmt ist, nach Maßgabe der Geschäftsordnung und -einteilung gemäß § 6 jene Angelegenheiten zu koordinieren, die über den Bereich eines Bundeslandes hinausgehen oder hinsichtlich derer eine gesamtösterreichisch einheitliche Vorgangsweise erforderlich ist.
