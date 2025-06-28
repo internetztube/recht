@@ -96,7 +96,8 @@ language_status: "official"
 - 1. die einheitliche Umsetzung der Zielvorgaben des Bundesministers für soziale Sicherheit und Generationen,
 - 2. die Koordination und Sicherstellung eines einheitlichen Vorgehens der Landesstellen unter Berücksichtigung regionaler Besonderheiten,
 - 3. die Voraussetzungen zur Aufgabenerfüllung durch geeignete organisatorische und personelle Maßnahmen und die Erstattung von Vorschlägen hinsichtlich der personellen und finanziellen Ressourcen an den Bundesminister für soziale Sicherheit und Generationen,
-- 4. Maßnahmen der Qualitätssicherung.
+- 4. Maßnahmen der Qualitätssicherung,
+- 5. die Wahrnehmung der sich aus dem BaFG ergebenden Aufgaben, insbesondere der Marktüberwachung gemäß den §§ 21 ff BaFG.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40254057","since":"2023-07-20","amended_by":"BGBl. I Nr. 76/2023"} -->
