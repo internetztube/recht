@@ -13,11 +13,11 @@ language_status: "official"
 # Backtechnologie-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40215614","since":"2019-08-01"} -->
+<!-- {"label":"§ 1","id":"NOR40270207","since":"2025-07-01","amended_by":"BGBl. II Nr. 129/2025"} -->
 
 **Lehrberuf Backtechnologie**
 § 1. (1) Der Lehrberuf Backtechnologie ist mit einer Lehrzeit von dreieinhalb Jahren als Ausbildungsversuch eingerichtet.
-(2) In die Ausbildung im Lehrberuf Backtechnologie kann bis zum Ablauf des 31. August 2025 eingetreten werden.
+(2) In die Ausbildung im Lehrberuf Backtechnologie kann bis zum Ablauf des 31. August 2027 eingetreten werden.
 (3) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Backtechnologe oder Backtechnologin) zu bezeichnen.
 
 ## § 2
