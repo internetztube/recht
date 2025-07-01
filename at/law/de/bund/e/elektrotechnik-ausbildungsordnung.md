@@ -13,7 +13,7 @@ language_status: "official"
 # Elektrotechnik-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40257872","since":"2024-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40270210","since":"2025-07-01","amended_by":"BGBl. II Nr. 130/2025"} -->
 
 **Lehrberuf Elektrotechnik**
 § 1. (1) Der Lehrberuf Elektrotechnik ist als Modullehrberuf eingerichtet.
@@ -33,15 +33,16 @@ language_status: "official"
 - 8. Eisenbahntransporttechnik (S8)
 - 9. Eisenbahnfahrzeuginstandhaltungstechnik (S9)
 - 10. Eisenbahnbetriebstechnik (S10)
+- 11. Eisenbahninfrastrukturnachhaltigkeitsservice (S11)
 (4) Folgende Kombinationen von Haupt- und Spezialmodulen sind möglich:
 | Hauptmodule | können kombiniert werden mit |
-| H1 | H2 | H3 | H4 | S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 |
+| H1 | H2 | H3 | H4 | S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 |
 | H1 | x | x | x | x |
 | Dauer | 4 | 4 | 4 | 4 |
 | H2 | x | x |
 | Dauer | 4 | 4 |
-| H3 | x | x | x | x | x | x | x | x | x | x | x |
-| Dauer | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
+| H3 | x | x | x | x | x | x | x | x | x | x |
+| Dauer | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 | H4 | x | x | x |
 | Dauer | 4 | 4 | 4 |
 (5) Die Ausbildung im Modullehrberuf Elektrotechnik dauert höchstens vier Jahre. In den ersten beiden Lehrjahren ist das Grundmodul zu vermitteln. Die Ausbildung im Grundmodul und im gewählten Hauptmodul dauert dreieinhalb Jahre. Wird ein weiteres Hauptmodul oder ein Spezialmodul absolviert, dauert die Lehrzeit vier Jahre. Eine Kombination von weiteren Modulen ist danach nicht mehr möglich.
@@ -49,7 +50,7 @@ language_status: "official"
 (7) Alle auszubildenden bzw. absolvierten Hauptmodule und Spezialmodule sind im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis durch einen entsprechenden Hinweis neben der Bezeichnung des Lehrberufs zu vermerken.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40257873","since":"2024-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40270211","since":"2025-07-01","amended_by":"BGBl. II Nr. 130/2025"} -->
 
 **Berufsprofil**
 § 2. (1) Mit dem positiven Abschluss der Lehrabschlussprüfung und der Berufsschule verfügt die ausgelernte Fachkraft im Lehrberuf Elektrotechnik über folgende berufliche Kompetenzen:
@@ -103,6 +104,7 @@ language_status: "official"
 | 14. Spezialmodul Eisenbahnbetriebstechnik |
 | Die Fachkraft im Lehrberuf Elektrotechnik mit der Spezialisierung Eisenbahnbetriebstechnik ist mit dem Stellen der Fahrstraßen mittels mechanischer, elektrischer und elektronischer Stellwerksanlagen sowie mit der Durchführung einer Start-Ziel-Bedienung betraut. Weiters gehört das Reagieren auf unvorhergesehene Situationen (etwa beim Ausfall von Sicherungsanlagen) in Abstimmung mit dem Fahrdienstleiter sowie das handlungssichere Bedienen von betrieblichen Kommunikationseinrichtungen, Bahnstromanlagen und Sicherheitssystemen (zB das Stellen von Weichen und entsprechender zugehöriger Signale) zu ihren Aufgaben. |
 | Zudem ist sie für die kundengerechte Kommunikation, insbesondere mit Fahrdienstleitern und Triebfahrzeugführern (verbal oder optisch über Displayanzeigen) und notwendige Ansagen (zB Abweichungen bekanntgeben, Informationen über Arbeiten an der Strecke an Reisende oder Personen weitergeben), zuständig. Darüber hinaus ist sie für das Setzen von Maßnahmen zur Betriebssicherheit, das Sicherstellen der Betriebssicherheit im eigenen Tätigkeitsbereich sowie im übertragenen Wirkungskreis sowie für die Gewährleistung der Sicherheit der Kunden und Kundinnen beim Umgang mit den Einrichtungen des Betriebsbereiches, verantwortlich. |
+| 15. Spezialmodul Eisenbahninfrastrukturnachhaltigkeitsservice Die Fachkraft im Lehrberuf Elektrotechnik mit der Spezialisierung Eisenbahninfrastrukturnachhaltigkeitsservice analysiert, basierend auf den Grundlagen einer effizienten Energieversorgung von Infrastruktur mit erneuerbaren Energien und dem Einsatz moderner Technologien wie der Digitalisierung von Gebäuden (Smart Building), die bestehende Infrastruktur (Gebäude, Eisenbahnanlagen) der Eisenbahn. Dabei erhebt sie Möglichkeiten zur Optimierung von Heizungsanlagen, Gas- und Abgasanlagen, Lüftungs-, Klima- und Sanitäranlagen, um einen energiesparenden oder energieeffizienteren Betrieb sicherzustellen. Darüber hinaus leitet sie aber auch Maßnahmen in Gebäuden ein, um Energie zu sparen, zB durch Sicherstellen einer regelmäßigen Wartung aller Anlagen, den Einsatz energieeffizienter Geräte, effizienter Beleuchtung, optimierte Steuerungen oder bauliche Maßnahmen. Bei der Planung von neu zu errichtenden Anlagen zur Erzeugung und Speicherung von erneuerbaren Energien (wie Photovoltaikanlagen, Windkraft, Energiespeichersysteme) wirkt die Fachkraft mit und bringt durch ihre Expertise Verbesserungsvorschläge, die beispielsweise zu einer Effizienzsteigerung beitragen, ein und beachtet dabei auch wirtschaftliche Aspekte (zB Kosten). Zu ihren weiteren Aufgaben zählt aber auch das Beraten über Energie-, Klima- und Umweltfragen (zB Möglichkeiten zur Energieeinsparung, Erreichen erhöhter Nachhaltigkeit, Steigerung der Energieeffizienz). Dabei beachtet die Fachkraft Trends im Bereich der erneuerbaren Energien und des Klimaschutzes und bietet Umsetzungsvorschläge an. |
 (3) Fachübergreifende Kompetenzbereiche:
 | 1. Arbeiten im betrieblichen und beruflichen Umfeld |
 | Im Rahmen des betrieblichen Leistungsspektrums führt die Fachkraft im Beruf Elektrotechnik ihre Aufgaben effizient aus und berücksichtigt dabei betriebswirtschaftliche Zusammenhänge. Sie agiert innerhalb der betrieblichen Ablauforganisation selbst-, sozial- und methodenkompetent und bearbeitet die ihr übertragenen Aufgaben lösungsorientiert und situationsgerecht. Darüber hinaus kommuniziert sie zielgruppenorientiert, berufsadäquat, auch unter Verwendung fremdsprachiger Fachausdrücke, und agiert kundenorientiert. |
@@ -833,27 +835,67 @@ language_status: "official"
 (3) Dem Lehrling ist vom Lehrberechtigten im Rahmen der Ausbildungszeit im Spezialmodul Gelegenheit zu geben, eine Unterweisung in lebensrettenden Sofortmaßnahmen sowie die Ausbildungen und Prüfungen für Betriebsdienst, Betriebsassistenz, Fahrdienstleistungsassistenz und Fahrdienstleitung gemäß den § 14, § 23 und §§ 26-28 EisbEPV zu absolvieren.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40257892","since":"2025-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40270226","since":"2025-07-01","amended_by":"BGBl. II Nr. 130/2025"} -->
+
+**Spezialmodul Eisenbahninfrastrukturnachhaltigkeitsservice**
+§ 21. Fachlicher Kompetenzbereich des Spezialmodules Eisenbahninfrastrukturnachhaltigkeitsservice:
+| 10. Kompetenzbereich: Eisenbahninfrastrukturnachhaltigkeitsservice |
+| Die auszubildende Person kann |
+| 10.1.1 die Grundlagen der Bauphysik (zB Wärme- und Feuchtigkeitsschutz, Raumklima, Luftfeuchtigkeit, U-Werte, Wärmestrahlung, Brandschutz, Schallschutz, Baukonstruktionen) sowie Lebenszyklen von Gebäuden erläutern. |
+| 10.1.2 Energieausweise lesen und eventuell notwendige Maßnahmen daraus ableiten. |
+| 10.1.3 einen Überblick über technologische, ökologische und ökonomische Eigenschaften (auch im Sinne der Klimaverträglichkeit) und Anwendungen unterschiedlicher Brennstoffe samt deren Möglichkeiten zur Lagerung und Verteilung geben. |
+| 10.1.4 die Ziele der Digitalisierung (dezentrale Gebäudesysteme) von Gebäuden (Smart Building) wie Erhöhung der Energieeffizienz und der Arbeitsqualität sowie der Sicherheit durch intelligente Algorithmen und Lösungen beschreiben. |
+| 10.1.5 den Aufbau und die Funktion eines hydraulischen Kreislaufs (zB anhand einer Heizungsanlage samt hydraulischen Grundschaltungen) erklären. |
+| 10.1.6 den grundlegenden Aufbau und die Funktion von Gas- und Abgasanlagen samt deren Bauteilen und Komponenten beschreiben. |
+| 10.1.7 die regelmäßige Wartung der betriebsinternen Gas- und Abgasanlagen sicherstellen und bei Betriebsstörungen notwendige Maßnahmen durch andere Personen bzw. Gewerke einleiten. |
+| 10.1.8 den grundlegenden Aufbau und die Funktion von Lüftungsanlagen samt deren Bauteilen und Komponenten beschreiben. |
+| 10.1.9 die regelmäßigen Wartung- und Erhaltungsarbeiten der betriebsinternen Lüftungsanlagen sicherstellen oder auch selbst durchführen, falls durch Herstellerangaben dies nicht ausgeschlossen ist. |
+| 10.1.10 bei Betriebsstörungen an betriebsinternen Lüftungsanlagen erste Sicherheitsmaßnahmen setzen sowie einfache Störungen im Rahmen von Erhaltungsarbeiten (falls durch Herstellerangaben nicht ausgeschlossen) selbst beheben und erkennen, wenn weitere Maßnahmen von anderen Personen bzw. Gewerken übernommen werden müssen. |
+| 10.1.11 den grundlegenden Aufbau und die Funktion von Heizungsanlagen – auch solche, die zum Betrieb mit erneuerbaren Energien (zB Erdwärme, Sonne, Biomasse) vorgesehen sind – samt deren Bauteilen und Komponenten beschreiben. |
+| 10.1.12 die regelmäßigen Wartungs- und Erhaltungsarbeiten der betriebsinternen Heizungsanlagen sicherstellen oder auch selbst durchführen, falls durch Herstellerangaben dies nicht ausgeschlossen ist. |
+| 10.1.13 bei Betriebsstörungen an betriebsinternen Heizungsanlagen erste Sicherheitsmaßnahmen setzen sowie einfache Störungen im Rahmen von Erhaltungsarbeiten (falls durch Herstellerangaben nicht ausgeschlossen) selbst beheben und erkennen, wenn weitere Maßnahmen von anderen Personen bzw. Gewerken übernommen werden müssen. |
+| 10.1.14 die Bedeutung der Sicherstellung einer effizienten Energieversorgung durch optimale Nutzung von geeigneten Energiequellen und Smart Buildings – auch als eine Maßnahme für den Klimaschutz – erläutern. |
+| 10.1.15 Möglichkeiten der Energieeinsparung (zB Gebäude- und Eisenbahnanlagenenergieeffizienz) und des umweltfreundlichen Heizens und der Maßnahmen zur Steigerung der Energieeffizienz beschreiben. |
+| 10.1.16 den grundlegenden Aufbau und die Funktion von Klimaanlagen samt deren Bauteilen und Komponenten beschreiben. |
+| 10.1.17 die regelmäßigen Wartungs- und Erhaltungsarbeiten der betriebsinternen Klimaanlagen sicher-stellen oder auch selbst durchführen, falls durch Herstellerangaben dies nicht ausgeschlossen ist. |
+| 10.1.18 bei Betriebsstörungen an betriebsinternen Klimaanlagen erste Sicherheitsmaßnahmen setzen sowie einfache Störungen im Rahmen von Erhaltungsarbeiten (falls durch Herstellerangaben nicht ausgeschlossen) selbst beheben und erkennen, wenn weitere Maßnahmen von anderen Personen bzw. Gewerken übernommen werden müssen. |
+| 10.1.19 den grundlegenden Aufbau und die Funktion von Sanitäranlagen samt deren Bauteilen und Komponenten beschreiben. |
+| 10.1.20 die regelmäßigen Wartungs- und Erhaltungsarbeiten der betriebsinternen Sanitäranlagen sicherstellen oder auch selbst durchführen, falls durch Herstellerangaben dies nicht ausgeschlossen ist. |
+| 10.1.21 bei Betriebsstörungen an betriebsinternen Sanitäranlagen erste Sicherheitsmaßnahmen setzen sowie einfache Störungen im Rahmen von Erhaltungsarbeiten (falls durch Herstellerangaben nicht ausgeschlossen) selbst beheben und erkennen, wenn weitere Maßnahmen von anderen Personen bzw. Gewerken übernommen werden müssen. |
+| 10.1.22 die durch andere Personen bzw. Gewerke instandgesetzten Gas- und Abgas-, Klima-, Heizungs- (zB Wärmepumpenheizungen), Lüftungs- und Sanitäranlagen übernehmen, wieder in Betrieb nehmen und die interne Dokumentation (zB Übernahmeprotokoll, Mess- oder Prüfprotokoll) einleiten. |
+| 10.1.23 systematisch Fehler, Mängel und Störungen an der betriebsinternen Mess-, Steuer- und Regel-technik betreffend die Systeme Klima-, Heizungs- (zB Wärmepumpenheizungen) und Lüftungsanlage samt den dazu notwendigen Geräten wie Sensoren, Aktoren, Leitungen und Steuerungen mit Endgeräten wie Tablets oder Smartphones eingrenzen, auffinden und Fehler beheben. |
+| 10.1.24 Maßnahmen einleiten, um in betriebsinternen Gebäuden Energie zu sparen (zB durch den Einsatz energieeffizienter Geräte, effizienter Beleuchtung und optimierte Steuerungen sowie bauliche Maßnahmen). |
+| 10.1.25 Effizienzsteigerungen und Energiesparmaßnahmen durch Systemoptimierungen der betriebsinternen Mess-, Steuer- und Regeltechnik betreffend die Systeme Klima-, Heizungs- (zB Wärmepumpenheizungen) und Lüftungsanlage samt den dazu notwendigen Geräten wie Sensoren, Aktoren, Leitungen und Steuerungen mit Endgeräten wie Tablets oder Smartphones vorschlagen und durchführen. |
+| 10.1.26 Änderungen zur Erhöhung der Energieeffizienz an betriebsinternen Gas-, Lüftungs-, Heizungs-, Klima- und Sanitäranlagen vorschlagen. |
+| 10.1.27 im Rahmen ihrer Schnittstellenfunktion zu anderen Gewerben Potentiale für ein optimiertes Zusammenspiel der Einzelkomponenten der Systeme Klima-, Heizung- (zB Wärmepumpenheizungen) und Lüftungsanlage für bestehende und neu zu errichtende betriebsinterne Anlagen identifizieren. |
+| 10.1.28 wirtschaftliche Aspekte (zB Kosten) für geplante Anlagen zur Erzeugung und Speicherung von erneuerbaren Energien (wie Photovoltaikanlagen, Windkraft, Energiespeichersysteme) einschätzen und Verbesserungsvorschläge, die beispielsweise zu einer Effizienzsteigerung beitragen, einbringen. |
+| 10.1.29 den grundlegenden Aufbau und die Funktion von Anlagen zur Erzeugung und Speicherung von erneuerbaren Energien (wie Photovoltaikanlagen, Windkraft, Energiespeichersysteme) beschreiben. |
+| 10.1.30 bei der Planung von betriebsinternen Anlagen zur Erzeugung von erneuerbaren Energien vor Ort unter Beachtung von Rahmenbedingungen (zB Verschattung) mitwirken. |
+| 10.1.31 systematisch Fehler, Mängel und Störungen an betriebsinternen Anlagen zur Erzeugung und Speicherung von erneuerbaren Energien (wie Photovoltaikanlagen, Windkraft, Energiespeichersysteme) erkennen und weitere Maßnahmen veranlassen. |
+| 10.1.32 über Energie-, Klima- und Umweltfragen (zB Möglichkeiten zur Energieeinsparung, Erreichen erhöhter Nachhaltigkeit, Steigerung der Energieeffizienz) beraten und dabei Trends im Bereich der erneuerbaren Energien und des Klimaschutzes beachten sowie Umsetzungsvorschläge anbieten. |
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40270212","since":"2025-07-01","amended_by":"BGBl. II Nr. 130/2025"} -->
 
 **Lehrabschlussprüfung**
 **Allgemeine Bestimmungen**
-§ 21. (1) Die Lehrabschlussprüfung gliedert sich in eine theoretische und praktische Prüfung.
+§ 22. (1) Die Lehrabschlussprüfung gliedert sich in eine theoretische und praktische Prüfung.
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die theoretische Prüfung entfällt, wenn die zur Lehrabschlussprüfung antretende Person die letzte Klasse der fachlichen Berufsschule positiv absolviert oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die Aufgaben der Lehrabschlussprüfung haben nach Umfang und Niveau deren Zweck und den Anforderungen der Berufspraxis zu entsprechen.
 (5) Schriftliche Prüfungsteile können von der Lehrlingsstelle auch in computerunterstützter Form durchgeführt werden.
 
-## § 22
-<!-- {"label":"§ 22","id":"NOR40257893","since":"2025-01-01"} -->
+## § 23
+<!-- {"label":"§ 23","id":"NOR40270213","since":"2025-07-01","amended_by":"BGBl. II Nr. 130/2025"} -->
 
 **Theoretische Prüfung**
-§ 22. Die Prüfung besteht aus den Gegenständen Grundlagen der Elektrotechnik sowie Fachzeichnen und hat schriftlich zu erfolgen.
+§ 23. Die Prüfung besteht aus den Gegenständen Grundlagen der Elektrotechnik sowie Fachzeichnen und hat schriftlich zu erfolgen.
 
-## § 23
-<!-- {"label":"§ 23","id":"NOR40257894","since":"2025-01-01"} -->
+## § 24
+<!-- {"label":"§ 24","id":"NOR40270214","since":"2025-07-01","amended_by":"BGBl. II Nr. 130/2025"} -->
 
 **Grundlagen der Elektrotechnik**
-§ 23. (1) Die zur Prüfung antretende Person hat kompetenzorientierte Aufgaben aus sämtlichen nachfolgenden Bereichen zu bearbeiten:
+§ 24. (1) Die zur Prüfung antretende Person hat kompetenzorientierte Aufgaben aus sämtlichen nachfolgenden Bereichen zu bearbeiten:
 - 1. Werkstoffe und Arbeitsverfahren,
 - 2. Grundlagen der Elektrotechnik und Elektronik,
 - 3. Elektrische Betriebsmittel, Bauteile, Maschinen und Anlagen,
@@ -867,11 +909,11 @@ language_status: "official"
 - 2. Vollständigkeit der Aufgabenlösung.
 (4) Die Aufgaben sind so zu konzipieren, dass sie im Regelfall in 120 Minuten bearbeitet werden können. Die Prüfung ist nach 150 Minuten zu beenden.
 
-## § 24
-<!-- {"label":"§ 24","id":"NOR40257895","since":"2025-01-01"} -->
+## § 25
+<!-- {"label":"§ 25","id":"NOR40270215","since":"2025-07-01","amended_by":"BGBl. II Nr. 130/2025"} -->
 
 **Fachzeichnen**
-§ 24. (1) Die zur Prüfung antretende Person hat nach Wahl der Prüfungskommission normgerechte Pläne (keine Skizzen) zu erstellen. Dabei sind jedenfalls die Aufgabe gemäß Z 1 sowie eine Aufgabe gemäß Z 2 oder 3 zu bearbeiten:
+§ 25. (1) Die zur Prüfung antretende Person hat nach Wahl der Prüfungskommission normgerechte Pläne (keine Skizzen) zu erstellen. Dabei sind jedenfalls die Aufgabe gemäß Z 1 sowie eine Aufgabe gemäß Z 2 oder 3 zu bearbeiten:
 - 1. Einen Auslassplan bzw. Installationsplan einer elektrischen Anlage erstellen oder auf Vollständigkeit prüfen, etwaige Mängel feststellen und dokumentieren,
 - 2. einen Stromlaufplan eines Verteilers nach Vorgabe (zB Auslassplan bzw. Installationsplan) unter Berücksichtigung verschiedener Netzformen erstellen oder
 - 3. einen Stromlaufplan und Funktionsbeschreibungen für zB Steuer-, und Regelsysteme, Bussysteme, Motorsteuerungen erstellen.
@@ -880,22 +922,22 @@ language_status: "official"
 - 2. Vollständigkeit.
 (3) Die Aufgaben sind so zu konzipieren, dass sie in der Regel in 90 Minuten bearbeitet werden können. Die Prüfung ist nach 105 Minuten zu beenden.
 
-## § 25
-<!-- {"label":"§ 25","id":"NOR40257896","since":"2025-01-01"} -->
+## § 26
+<!-- {"label":"§ 26","id":"NOR40270216","since":"2025-07-01","amended_by":"BGBl. II Nr. 130/2025"} -->
 
 **Praktische Prüfung**
-§ 25. Die praktische Prüfung gliedert sich in die Gegenstände Prüfarbeit und Fachgespräch.
+§ 26. Die praktische Prüfung gliedert sich in die Gegenstände Prüfarbeit und Fachgespräch.
 
-## § 26
-<!-- {"label":"§ 26","id":"NOR40257897","since":"2025-01-01"} -->
+## § 27
+<!-- {"label":"§ 27","id":"NOR40270217","since":"2025-07-01","amended_by":"BGBl. II Nr. 130/2025"} -->
 
 **Prüfarbeit**
-§ 26. (1) Die Prüfung ist nach Angabe der Prüfungskommission in Form der Bearbeitung von betrieblichen Arbeitsaufträgen durchzuführen. Dabei sind Arbeitsplanung, Arbeitsvorbereitung, Maßnahmen zur Sicherheit und Qualitätskontrolle sowie Dokumentation einzuschließen.
+§ 27. (1) Die Prüfung ist nach Angabe der Prüfungskommission in Form der Bearbeitung von betrieblichen Arbeitsaufträgen durchzuführen. Dabei sind Arbeitsplanung, Arbeitsvorbereitung, Maßnahmen zur Sicherheit und Qualitätskontrolle sowie Dokumentation einzuschließen.
 (2) Bei der Prüfarbeit hat die zur Prüfung antretende Person drei der nachfolgenden Inhalte des Grundmoduls und zwei der nachfolgenden, für das jeweilige Hauptmodul eigentümlichen, Inhalte zu bearbeiten. Für jedes weitere absolvierte Hauptmodul oder Spezialmodul sind jeweils zwei weitere der nachfolgenden, für das jeweilige Hauptmodul oder Spezialmodul eigentümlichen, Inhalte zu bearbeiten. Elektrische Schutzmaßnahmen haben auf jeden Fall Bestandteil der Aufgabenstellungen der Hauptmodule zu sein.
 (3) Die Prüfarbeit für das Grundmodul und ein Hauptmodul ist so zu konzipieren, dass die gestellten Aufgaben in der Regel in zwölf Stunden bearbeitet werden können. Die Prüfarbeit ist nach vierzehn Stunden zu beenden.
 (4) Die Prüfarbeit für das Grundmodul und zwei Hauptmodule oder ein Hauptmodul und ein Spezialmodul ist so zu konzipieren, dass die gestellten Aufgaben in der Regel in vierzehn Stunden bearbeitet werden können. Die Prüfarbeit ist nach sechzehn Stunden zu beenden.
 (5) Die Aufgabenstellung gemäß Abs. 4 bei Absolvierung eines Spezialmoduls kann in Form eines betrieblichen Arbeitsauftrages oder in Form einer schriftlichen Bearbeitung von Aufgabenstellungen erfolgen.
-(6) Die Prüfarbeit im Rahmen einer Zusatzprüfung gemäß § 27 Abs. 1 des Berufsausbildungsgesetzes (BAG), BGBl. Nr. 142/1969, in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2023, für ein Spezialmodul ist so zu konzipieren, dass basierend auf zwei der für dieses Spezialmodul eigentümlichen Inhalte gemäß § 26 Abs. 6 Z 6 bis Z 15, die gestellten Aufgaben in der Regel in vier Stunden bearbeitet werden können. Die Prüfarbeit ist nach fünf Stunden zu beenden.
+(6) Die Prüfarbeit im Rahmen einer Zusatzprüfung gemäß § 27 Abs. 1 des Berufsausbildungsgesetzes (BAG), BGBl. Nr. 142/1969, in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2023, für ein Spezialmodul ist so zu konzipieren, dass basierend auf zwei der für dieses Spezialmodul eigentümlichen Inhalte gemäß Z 6 bis 16, die gestellten Aufgaben in der Regel in vier Stunden bearbeitet werden können. Die Prüfarbeit ist nach fünf Stunden zu beenden.
 - 1. Grundmodul:
 - Die zur Prüfung antretende Person hat bei der Aufgabenstellung
   - a) technische Unterlagen zu lesen (zB Installationspläne, Übersichtsschaltpläne, Stromlaufpläne, Verdrahtungs- und Anschlusspläne, Betriebsanleitungen, berufsbezogene Vorschriften) und daraus benötigte Informationen zu entnehmen und anzuwenden,
@@ -1013,43 +1055,50 @@ language_status: "official"
   - c) mit dem betriebsspezifischen Steuer- und Regelungssystem zu arbeiten und bei Fehlern, Störungen und Problemen einzugreifen bzw. zu unterstützen (zB Abstimmung mit Zuständigen),
   - d) mechanische, elektrische oder elektronische Stellwerksanlagen, betriebliche Kommunikationseinrichtungen oder Bahnstromanlagen sowie im Anlassfall Sicherheitssysteme (zB Weichen und entsprechende zugehörige Signale stellen) handlungssicher zu bedienen,
   - e) sich an die Arbeitnehmerschutzvorschriften im Eisenbahnbetrieb zu halten, sich im Bereich von Gleisen und Bahnstromanlagen korrekt zu verhalten und sicherheitsrelevante Vorschriften einzuhalten sowie einschlägige Schutzmaßnahmen im Bereich von Bahnstromanlagen zu ergreifen.
+- 16. Spezialmodul Eisenbahninfrastrukturnachhaltigkeitsservice:
+Die zur Prüfung antretende Person hat bei der Aufgabenstellung
+  - a) Maßnahmen, um in Gebäuden Energie zu sparen (zB durch den Einsatz energieeffizienter Geräte, effizienter Beleuchtung, optimierte Steuerungen, bauliche Maßnahmen), einzuleiten,
+  - b) systematisch Fehler, Mängel und Störungen an der Mess-, Steuer- und Regeltechnik betreffend die Systeme Klima-, Heizungs- (zB Wärmepumpenheizungen) oder Lüftungsanlage samt den dazu notwendigen Geräten wie Sensoren, Aktoren, Leitungen und Steuerungen mit Endgeräten wie Tablets oder Smartphones einzugrenzen, aufzufinden und Fehler zu beheben,
+  - c) elektrotechnische Änderungen zur Effizienzsteigerung oder Systemoptimierung an der Mess-, Steuer- und Regeltechnik betreffend die Systeme Klima-, Heizungs- (zB Wärmepumpenheizungen) und Lüftungsanlage samt den dazu notwendigen Geräten wie Sensoren, Aktoren, Leitungen und Steuerungen mit Endgeräten wie Tablets oder Smartphones vorzuschlagen und durchzuführen,
+  - d) Änderungen zur Erhöhung der Energieeffizienz an Gas-, Lüftungs-, Heizungs-, Klima- und Sanitäranlagen vorzuschlagen,
+  - e) über Energie-, Klima- und Umweltfragen (zB Möglichkeiten zur Energieeinsparung, Erreichen erhöhter Nachhaltigkeit, Steigerung der Energieeffizienz) zu beraten und dabei Trends im Bereich der erneuerbaren Energien und des Klimaschutzes zu beachten sowie Umsetzungsvorschläge anzubieten.
 (7) Für die Bewertung der Prüfung sind folgende Kriterien maßgebend:
 - 1. fachgerechte und sichere Ausführung,
 - 2. fachgerechtes Handhaben der richtigen Werkzeuge, Geräte, Maschinen oder Anlagen,
 - 3. fachliche Richtigkeit (zB Genauigkeit) und Praxistauglichkeit (zB Funktion, Qualität, optischer Gesamteindruck),
 - 4. vollständige und nachvollziehbare Dokumentation.
 
-## § 27
-<!-- {"label":"§ 27","id":"NOR40257898","since":"2025-01-01"} -->
+## § 28
+<!-- {"label":"§ 28","id":"NOR40270218","since":"2025-07-01","amended_by":"BGBl. II Nr. 130/2025"} -->
 
 **Fachgespräch**
-§ 27. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
+§ 28. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
 (2) Im Fachgespräch ist im Rahmen eines Gesprächs, das sich auf konkrete Situationen aus dem beruflichen Alltag bezieht, die berufliche Kompetenz der zur Prüfung antretenden Person festzustellen. Dabei sind die Besonderheiten des Lehrbetriebs der zur Prüfung antretenden Person zu berücksichtigen. Inhalte zum Schutz gegen den elektrischen Schlag (Schutzmaßnahmen), Arbeitsausrüstung, Sicherheit und Umweltschutz sind miteinzubeziehen.
 (3) Für die Bewertung sind folgende Kriterien maßgebend:
 - 1. fachliche Richtigkeit und Praxistauglichkeit,
 - 2. professionelle Gesprächsführung.
 (4) Das Fachgespräch hat im Regelfall für jede zur Prüfung antretende Person 20 Minuten dauern, bei der gleichzeitigen Prüfung über ein weiteres Hauptmodul oder Spezialmodul 30 Minuten dauern. Es ist nach 30 Minuten, bei der gleichzeitigen Prüfung über ein weiteres Hauptmodul oder Spezialmodul nach 40 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung der zur Prüfung antretenden Person nicht möglich ist.
 
-## § 28
-<!-- {"label":"§ 28","id":"NOR40257899","since":"2025-01-01"} -->
+## § 29
+<!-- {"label":"§ 29","id":"NOR40270219","since":"2025-07-01","amended_by":"BGBl. II Nr. 130/2025"} -->
 
 **Wiederholungsprüfung**
-§ 28. (1) Die Lehrabschlussprüfung kann wiederholt werden.
+§ 29. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Lehrabschlussprüfung sind nur die mit „Nicht genügend“ bewerteten Gegenstände zu prüfen.
 
-## § 29
-<!-- {"label":"§ 29","id":"NOR40257900","since":"2025-01-01"} -->
+## § 30
+<!-- {"label":"§ 30","id":"NOR40270220","since":"2025-07-01","amended_by":"BGBl. II Nr. 130/2025"} -->
 
 **Eingeschränkte Zusatzprüfung**
-§ 29. (1) Nach erfolgreich abgelegter Lehrabschlussprüfung in einem Hauptmodul des Lehrberufs Elektrotechnik oder erfolgreich abgelegter Lehrabschlussprüfung in den Lehrberufen Anlagenelektrik, Elektroanlagentechnik, Elektrobetriebstechnik, Elektroenergietechnik, Elektroinstallationstechnik, Elektromaschinentechnik, Mechatronik oder Prozessleittechnik kann eine Zusatzprüfung gemäß § 27 Abs. 1 BAG in einem Hauptmodul und/oder Spezialmodul des Lehrberufs Elektrotechnik abgelegt werden.
+§ 30. (1) Nach erfolgreich abgelegter Lehrabschlussprüfung in einem Hauptmodul des Lehrberufs Elektrotechnik oder erfolgreich abgelegter Lehrabschlussprüfung in den Lehrberufen Anlagenelektrik, Elektroanlagentechnik, Elektrobetriebstechnik, Elektroenergietechnik, Elektroinstallationstechnik, Elektromaschinentechnik, Mechatronik oder Prozessleittechnik kann eine Zusatzprüfung gemäß § 27 Abs. 1 BAG in einem Hauptmodul und/oder Spezialmodul des Lehrberufs Elektrotechnik abgelegt werden.
 (2) Eine Zusatzprüfung in dem Hauptmodul oder Spezialmodul, dessen Bezeichnung gemäß § 32 geführt werden darf, ist nicht möglich.
 (3) Die Zusatzprüfung in einem Hauptmodul hat sich in diesem Fall auf den Gegenstand Fachgespräch, in einem Spezialmodul auf die Gegenstände Prüfarbeit, unter Berücksichtigung von § 26 Abs. 6, und Fachgespräch zu erstrecken. Für diese Zusatzprüfungen gelten die §§ 25 bis 28 sinngemäß.
 
-## § 30
-<!-- {"label":"§ 30","id":"NOR40257901","since":"2025-01-01"} -->
+## § 31
+<!-- {"label":"§ 31","id":"NOR40270221","since":"2025-07-01","amended_by":"BGBl. II Nr. 130/2025"} -->
 
 **Ablegung der Teilprüfung über den Fachbereich der Berufsreifeprüfung anlässlich der Lehrabschlussprüfung**
-§ 30. (1) Gemäß § 4 Abs. 3 des Bundesgesetzes über die Berufsreifeprüfung (BRPG), BGBl. I Nr. 68/1997, in der jeweils geltenden Fassung, in Verbindung mit § 22a Abs. 1 BAG kann anlässlich der erfolgreichen Ablegung der Lehrabschlussprüfung für einen Lehrberuf mit vierjähriger Ausbildungszeit zur Teilprüfung über den Fachbereich der Berufsreifeprüfung angetreten werden.
+§ 31. (1) Gemäß § 4 Abs. 3 des Bundesgesetzes über die Berufsreifeprüfung (BRPG), BGBl. I Nr. 68/1997, in der jeweils geltenden Fassung, in Verbindung mit § 22a Abs. 1 BAG kann anlässlich der erfolgreichen Ablegung der Lehrabschlussprüfung für einen Lehrberuf mit vierjähriger Ausbildungszeit zur Teilprüfung über den Fachbereich der Berufsreifeprüfung angetreten werden.
 (2) Die Teilprüfung über den Fachbereich der Berufsreifeprüfung besteht gemäß § 3 Abs. 1 Z 4 BRPG aus einer schriftlichen Klausurarbeit und einer mündlichen Prüfung. Sie ist mit einer Note zu beurteilen.
 (3) Die Klausurarbeit ist fünfstündig. Das Thema muss aus dem Berufsfeld, einschließlich des fachlichen Umfelds, der zur Prüfung antretenden Person stammen.
 (4) Die mündliche Prüfung ist in Form einer Auseinandersetzung mit der Klausurarbeit unter Einschluss des fachlichen Umfelds auf höherem Niveau durchzuführen. Sie hat vor der gesamten Prüfungskommission stattzufinden.
@@ -1059,20 +1108,20 @@ language_status: "official"
 (8) Die Beurteilung der Prüfung gemäß Abs. 2 erfolgt durch die Prüferinnen und Prüfer im Einvernehmen mit dem/der Vorsitzenden. Im Zweifel gibt die Stimme des/der Vorsitzenden den Ausschlag.
 (9) Die Prüfung gemäß Abs. 2 kann anlässlich der Lehrabschlussprüfung nicht wiederholt werden. Bei Nichtbestehen erfolgt die Zulassung zur Berufsreifeprüfung nach den Bestimmungen des Bundesgesetzes über die Berufsreifeprüfung.
 
-## § 31
-<!-- {"label":"§ 31","id":"NOR40257902","since":"2025-01-01"} -->
+## § 32
+<!-- {"label":"§ 32","id":"NOR40270222","since":"2025-07-01","amended_by":"BGBl. II Nr. 130/2025"} -->
 
 **Übergangsbestimmungen – Abschlussbezeichnungen**
-§ 31. (1) Personen, die die Lehrabschlussprüfung in den Lehrberufen Anlagenelektrik, Anlagenelektriker, Elektroanlagentechnik, Anlagenmonteur, Elektrobetriebstechnik oder Betriebselektriker abgelegt haben, sind gemäß § 24 Abs. 5 BAG unmittelbar zur Führung der Bezeichnung Elektrotechnik – Hauptmodul Anlagen- und Betriebstechnik berechtigt.
+§ 32. (1) Personen, die die Lehrabschlussprüfung in den Lehrberufen Anlagenelektrik, Anlagenelektriker, Elektroanlagentechnik, Anlagenmonteur, Elektrobetriebstechnik oder Betriebselektriker abgelegt haben, sind gemäß § 24 Abs. 5 BAG unmittelbar zur Führung der Bezeichnung Elektrotechnik – Hauptmodul Anlagen- und Betriebstechnik berechtigt.
 (2) Personen, die die Lehrabschlussprüfung in den Lehrberufen Elektroenergietechnik, Starkstrommonteur oder Elektromechaniker für Starkstrom abgelegt haben, sind gemäß § 24 Abs. 5 BAG unmittelbar zur Führung der Bezeichnung Elektrotechnik – Hauptmodul Elektroenergietechnik berechtigt.
 (3) Personen, die die Lehrabschlussprüfung in den Lehrberufen Elektroinstallationstechnik oder Elektroinstallateur abgelegt haben, sind gemäß § 24 Abs. 5 BAG unmittelbar zur Führung der Bezeichnung Elektrotechnik – Hauptmodul Elektro- und Gebäudetechnik berechtigt.
 (4) Personen, die die Lehrabschlussprüfung im Lehrberuf Prozessleittechnik oder Mess- und Regelmechaniker abgelegt haben, sind gemäß § 24 Abs. 5 BAG unmittelbar zur Führung der Bezeichnung Elektrotechnik – Hauptmodul Automatisierungs- und Prozessleittechnik berechtigt.
 
-## § 32
-<!-- {"label":"§ 32","id":"NOR40257903","since":"2024-01-01"} -->
+## § 33
+<!-- {"label":"§ 33","id":"NOR40270223","since":"2025-07-01","amended_by":"BGBl. II Nr. 130/2025"} -->
 
 **Inkrafttreten und Übergangsbestimmungen für Ausbildung und Lehrabschlussprüfungen**
-§ 32. (1) Diese Verordnung tritt mit Ausnahme der §§ 21 bis 31 mit 1. Jänner 2024 in Kraft.
+§ 33. (1) Diese Verordnung tritt mit Ausnahme der §§ 21 bis 31 mit 1. Jänner 2024 in Kraft.
 (2) Die §§ 21 bis 31 treten mit 1. Jänner 2025 in Kraft.
 (3) Die §§ 1 bis 3 der Verordnung über die Berufsausbildung im Lehrberuf Elektrotechnik (Elektrotechnik-Ausbildungsordnung), BGBl. II Nr. 195/2010, in der Fassung der Verordnung BGBl. II Nr. 148/2018, treten mit Ablauf des 31. Dezember 2023 außer Kraft.
 (4) Die Verordnung BGBl. II Nr. 195/2010, in der Fassung der Verordnung BGBl. II Nr. 148/2018 tritt mit Ablauf des 31. Dezember 2024 außer Kraft.
