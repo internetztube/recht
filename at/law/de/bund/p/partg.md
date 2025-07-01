@@ -42,7 +42,14 @@ language_status: "official"
 § 2. Im Sinne der folgenden Paragraphen bezeichnet
 - 1. „politische Partei“: jede Partei im Sinne des § 1, wobei dieser Begriff umfassend zu verstehen ist und alle territorialen und nicht-territorialen Gliederungen erfasst, unabhängig davon, ob einer Gliederung Rechtspersönlichkeit zukommt,
 - 2. „wahlwerbende Partei“: eine Wählergruppe, die sich unter Führung einer unterscheidenden Parteibezeichnung und Aufstellung einer Parteiliste an der Wahlwerbung zu einem allgemeinen Vertretungskörper oder dem Europäischen Parlament beteiligt,
-- 3. „nahestehende Organisation“: eine von der politischen Partei getrennte Organisation mit eigener Rechtspersönlichkeit, die diese Partei oder eine andere nahestehende Organisation dieser Partei unterstützt oder an der Willensbildung dieser Partei oder der anderen nahestehenden Organisation dieser Partei, insbesondere durch Entsendungen in Organe, mitwirkt, oder an deren Willensbildung diese Partei mitwirkt, sofern diese Unterstützung oder Mitwirkung in den Rechtsgrundlagen oder Satzungen einer der Organisationen oder der Partei festgelegt ist. Parlamentarische Klubs im Sinne des § 1 des Klubfinanzierungsgesetzes 1985, BGBl. Nr. 156, und Rechtsträger im Sinne des § 1 Abs. 2 des Publizistikförderungsgesetzes 1984, BGBl. Nr. 369, sowie Landtagsklubs und je Partei eine vom jeweiligen Bundesland geförderte Bildungseinrichtung dieser Partei sind keine nahestehenden Organisationen im Sinne dieses Gesetzes,
+- 3. „nahestehende Organisation“: eine von der politischen Partei getrennte Organisation mit eigener Rechtspersönlichkeit, die diese Partei oder eine andere nahestehende Organisation dieser Partei unterstützt oder an der Willensbildung dieser Partei oder der anderen nahestehenden Organisation dieser Partei, insbesondere durch Entsendungen in Organe, mitwirkt, oder an deren Willensbildung diese Partei mitwirkt, sofern diese Unterstützung oder Mitwirkung in den Rechtsgrundlagen oder Satzungen einer der Organisationen oder der Partei festgelegt ist.
+Keine nahestehenden Organisationen im Sinne dieses Gesetzes sind:
+  - a. Parlamentarische Klubs im Sinne des § 1 des Klubfinanzierungsgesetzes 1985, BGBl. Nr. 156;
+  - b. Rechtsträger im Sinne des § 1 Abs. 2 des Publizistikförderungsgesetzes 1984, BGBl. Nr. 369;
+  - c. Landtagsklubs;
+  - d. je Partei eine vom jeweiligen Bundesland geförderte Bildungseinrichtung dieser Partei;
+  - e. Fraktionen zum Europäischen Parlament;
+  - f. Internationale und europäische Vereinigungen politischer Parteien oder nahestehender Organisationen, sofern deren Tätigkeit vornehmlich nicht auf Österreich ausgerichtet ist.
 - 3a. „Personenkomitee“: ein von der politischen Partei verschiedener Zusammenschluss natürlicher oder juristischer Personen, mit dem Ziel, eine Partei oder einen Wahlwerber, jeweils zwischen dem Stichtag einer Wahl und dem Wahltag, ohne deren Widerspruch materiell zu unterstützen,
 - 4. „Wahlwerbungsaufwendungen“: sämtliche über den gewöhnlichen Betrieb hinausgehenden, spezifisch für die Wahlauseinandersetzung getätigten Aufwendungen einer politischen Partei oder einer wahlwerbenden Partei, die keine politische Partei ist, ab dem Stichtag der Wahl zum Nationalrat oder zum Europäischen Parlament bis zum Wahltag, unabhängig von Rechnungsdatum und Zahlungstermin,
 - 5. „Spende“: jede Zahlung, Sachleistung oder lebende Subvention (zur Verfügung gestelltes Personal), die natürliche oder juristische Personen
@@ -63,6 +70,9 @@ ohne entsprechende Gegenleistung gewähren.
   - g. Zuwendungen von gesetzlichen beruflichen Interessenvertretungen an die in ihren Organen vertretenen Gruppierungen sowie
   - h. Einzelzuwendungen und Sachleistungen im Einzelfall im Wert von bis zu € 150,-.
   - i. die unentgeltliche Zurverfügungstellung der eigenen Arbeitskraft sowie eigener Sachen, sofern diese nicht von einem Unternehmer für dieselben Zwecke zur Verfügung gestellt werden, für die er sie überwiegend in seinem Unternehmen verwendet hat,
+  - j. die Zurverfügungstellung von von Kabinetts- oder Büromitarbeitern einzelner Bundes- oder Landesregierungsmitglieder erstellten Inhalten und Beiträgen für mit dessen Zustimmung mit dem Namen dieses Regierungsmitglieds bezeichnete Auftritte auf Online-Plattformen, deren Medieninhaber das Regierungsmitglied selbst, die politische Partei, der das Regierungsmitglied angehört oder eine Gliederung oder nahestehende Organisation dieser Partei ist, sofern solche Inhalte und Beiträge durch geeignete Maßnahmen (Kennzeichnung) von parteipolitischen Inhalten dieser Auftritte auf Online-Plattformen abgrenzbar sind und im jeweiligen Impressum darauf hingewiesen wird, (Anm. 1)
+  - k. in sinngemäßer Anwendung des lit. j die Zurverfügungstellung von von Mitarbeitern der Parlaments- oder Landtagsklubs oder parlamentarischen Mitarbeitern erstellten Inhalten und Beiträge für mit deren Zustimmung mit dem Namen der Klubobleute oder Abgeordneten bezeichnete Auftritte auf Online-Plattformen, deren Medieninhaber der Klubobmann oder der Abgeordnete selbst, die politische Partei, der der dieser angehört oder eine Gliederung oder nahestehende Organisation dieser Partei ist, sowie
+  - l. Aufwendungen für politische Tätigkeiten und Informationstätigkeiten von Fraktionen im Europäischen Parlament gemäß § 2 Z 3 lit. e.
 - 6. „Sponsoring“: jede Zahlung, Sachleistung oder lebende Subvention einer natürlichen oder juristischen Person an
   - a. eine politische Partei,
   - b. eine wahlwerbende Partei, die keiner politischen Partei zuzuordnen ist,
@@ -71,6 +81,12 @@ ohne entsprechende Gegenleistung gewähren.
   - e. Abgeordnete oder Wahlwerber, zur Unterstützung ihrer politischen oder wahlwerbenden Partei,
 als im gewöhnlichen Geschäftsverkehr marktübliche Gegenleistung für eine werbliche Leistung des Empfängers. Inserate (Z 7) fallen nicht unter diesen Tatbestand,
 - 7. „Inserat“: eine gegen im gewöhnlichen Geschäftsverkehr marktübliche Gegenleistung (Zahlung, Sachleistung oder lebende Subvention) veranlasste Veröffentlichung in Medien, deren Medieninhaber oder Herausgeber eine politische Partei, eine nahestehende Organisation, ein Abgeordneter oder ein Wahlwerber, der auf einem von der politischen oder wahlwerbenden Partei eingebrachten Wahlvorschlag kandidiert hat, ist.
+(_______________
+Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 6. Oktober 2026, G 136/202526, G 27/202617, dem Bundeskanzler zugestellt am 4. November 2026, zu Recht erkannt:
+- „1. § 2 Z 5b lit. j und [...] Parteiengesetz 2012, jeweils BGBl. I Nr. 56/2012 idF BGBl. I Nr. 43/2025, werden als verfassungswidrig aufgehoben.
+- 2. Frühere gesetzliche Bestimmungen treten nicht wieder in Kraft.
+- 3. Die aufgehobenen Bestimmungen sind nicht mehr anzuwenden.“,
+vgl. BGBl. I Nr. 103/2026.)
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40245731","since":"2023-01-01","amended_by":"BGBl. I Nr. 125/2022"} -->
@@ -108,6 +124,7 @@ Aufwendungen für
 - 9. Sonstiges.
 (4) Alle Gliederungen der Partei, nahestehenden Organisationen, Personenkomitees und einzelnen Wahlwerber, die auf einem von der politischen Partei eingebrachten Wahlvorschlag kandidiert haben, haben der Partei alle für die Erstellung des Berichts erforderlichen Angaben zeitgerecht, korrekt und vollständig zu übermitteln.
 (5) Der Wahlwerbungsbericht muss von einem Wirtschaftsprüfer, der die Anforderungen gemäß § 9 erfüllt, überprüft werden. Der Wirtschaftsprüfer hat dabei gemäß § 8 vorzugehen. Der Wirtschaftsprüfer wird von der jeweiligen politischen Partei bestellt. Soweit die Partei bereits einen Wirtschaftsprüfer gemäß § 5 Abs. 2 bestellt hat, kann dieser Wirtschaftsprüfer auch die Prüfung des Wahlwerbungsberichts vornehmen.
+(6) Aufwendungen für politische Tätigkeiten und Informationstätigkeiten von Fraktionen im Europäischen Parlament gemäß § 2 Z 3 lit. e sind von den Beschränkungen und Berichtspflichten der Abs. 1 bis 5 ausgenommen.
 (_________________
 Anm. 1: siehe dazu § 14 Valorisierungsregel)
 
