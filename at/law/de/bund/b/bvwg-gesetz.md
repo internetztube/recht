@@ -31,6 +31,13 @@ language_status: "official"
 (13) Für die Rechnungslegung gelten die Bestimmungen des Rechnungslegungsgesetzes, BGBl. Nr. 475/1990.
 (14) Die Gesellschaft hat dem Bundesministerium für Finanzen alle jene Unterlagen zur Verfügung zu stellen, die für die Erstellung des Bundesvoranschlages bezüglich des Beitrages nach § 7 Abs. 1 erforderlich sind. Gegenüber dem Rechnungshof gilt gleiches für die zur Erstellung des Bundesrechenabschlusses erforderlichen Unterlagen.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40269965","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+
+**Weitere Liegenschaftsübertragungen**
+§ 1a. (1) Der Gesellschaft werden alle Liegenschaften der EZ 23 und EZ 89 der KG 56507 Elixhausen mit allen Grundstücksnummern in das Eigentum übertragen. Der Eigentumsübergang wird mit 31. Dezember 2025 wirksam, sofern bis dahin die in Abs. 2 angeführten Verträge abgeschlossen worden sind. Der Erwerb und die nachhaltige Bewirtschaftung der angeführten Liegenschaften einschließlich der darauf befindlichen Objekte stellt einen Gesellschaftszweck der Gesellschaft dar.
+(2) Die Gesellschaft hat für die ihr übertragenen Liegenschaften (Abs. 1) an den Bundesminister für Finanzen ein Entgelt zu leisten. Die Höhe des Entgelts ist anhand eines von einem befugten Sachverständigen zu erstellenden Wertermittlungsgutachtens festzulegen. Die Modalitäten für die Ermittlung und die Zahlung des Entgeltes sind vertraglich zwischen Bund (Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft) und der Gesellschaft zu regeln. Des Weiteren sind auch die Modalitäten der Bewirtschaftung vertraglich zwischen dem Bund (Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft) und der Gesellschaft zu regeln. Die Verträge sind bis zum Ablauf des 31. Dezember 2025 abzuschließen.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12139264","since":"1996-12-31"} -->
 
@@ -39,10 +46,10 @@ language_status: "official"
 (2) Das Fruchtgenußentgelt gemäß Abs. 1 ist halbjährlich im nachhinein zunächst auf Grundlage des budgetierten Jahresüberschusses zu entrichten. Nach Feststellung des Jahresüberschusses ist eine allfällige Differenz bei der darauffolgenden Zahlung auszugleichen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12139265","since":"1996-12-31"} -->
+<!-- {"label":"§ 3","id":"NOR40269968","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Befreiung von Steuern und Abgaben**
-§ 3. (1) Die Gründungsvorgänge gemäß § 1 Abs. 1 sind von allen bundesgesetzlich geregelten Steuern und Abgaben befreit. Ebenso sind die im § 1 Abs. 4 angeführten Einbringungen von Liegenschaften an die Gesellschaft von sämtlichen Abgaben und Gebühren sowie von Gerichts- und Justizverwaltungsgebühren befreit.
+§ 3. (1) Die Gründungsvorgänge gemäß § 1 Abs. 1 sind von allen bundesgesetzlich geregelten Steuern und Abgaben befreit. Ebenso sind die im § 1 Abs. 4 angeführten Einbringungen von Liegenschaften an die Gesellschaft sowie die in § 1a angeführte Übertragung von Liegenschaften an die Gesellschaft von sämtlichen Abgaben und Gebühren sowie von Gerichts- und Justizverwaltungsgebühren befreit.
 (2) Die Gesellschaft kann keine vom Bund kofinanzierten landwirtschaftlichen Förderungen erhalten, solange der Bund alleiniger Gesellschafter der Gesellschaft ist.
 
 ## § 4
@@ -118,6 +125,12 @@ language_status: "official"
 - 5. Satz, § 3 Abs. 1, § 4 Abs. 2 Z 1, 2. und 3. Satz und des § 6 Abs. 1, 2. Satz,
 - 5. der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundesminister für Landesverteidigung hinsichtlich des § 1 Abs. 3,
 - 6. der Bundesminister für Land- und Forstwirtschaft hinsichtlich aller übrigen Bestimmungen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40269967","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+
+**Inkrafttreten**
+§ 14. § 1a sowie § 3 Abs. 1 zweiter Satz in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12139276","since":"1996-12-31"} -->
