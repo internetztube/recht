@@ -13,7 +13,7 @@ language_status: "official"
 # Mechatronik-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40246839","since":"2022-09-01","amended_by":"BGBl. II Nr. 315/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40270229","since":"2025-07-01","amended_by":"BGBl. II Nr. 132/2025"} -->
 
 **Lehrberuf Mechatronik**
 § 1. (1) Der Lehrberuf Mechatronik ist als Modullehrberuf eingerichtet.
@@ -29,21 +29,21 @@ language_status: "official"
 - 2. SPS-Technik (S2)
 - 3. Additive Fertigung (Additive Manufacturing AM) (S3)
 - 4. Digitale Fertigungstechnik (S4)
-(4) ) Folgende Kombinationen von Haupt- und Spezialmodulen sind möglich:
+(4) Folgende Kombinationen von Haupt- und Spezialmodulen sind möglich:
 | Hauptmodule | können kombiniert werden mit |
 | H1 | H2 | H3 | H4 | H5 | H6 | S1 | S2 | S3 | S4 |
 | H1 | x | x | x | x | x | x | x |
 | Dauer | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
-| H2 | x | x | x | x |
-| Dauer | 4 | 4 | 4 | 4 |
+| H2 | x | x | x | x | x | x |
+| Dauer | 4 | 4 | 4 | 4 | 4 | 4 |
 | H3 | x | x | x | x | x | x |
 | Dauer | 4 | 4 | 4 | 4 | 4 | 4 |
-| H4 | x | x | x |
-| Dauer | 4 | 4 | 4 |
-| H5 | x | x | x | x |
+| H4 | x | x | x | x | x |
+| Dauer | 4 | 4 | 4 | 4 | 4 |
+| H5 | x | x | x | x | x | x |
+| Dauer | 4 | 4 | 4 | 4 | 4 | 4 |
+| H6 | x | x | x | x |
 | Dauer | 4 | 4 | 4 | 4 |
-| H6 | x | x |
-| Dauer | 4 | 4 |
 (5) Gemäß § 8 Abs. 4 BAG ist eine Kombination des Grundmoduls Mechatronik und des Hauptmoduls Automatisierungstechnik mit folgenden Spezialmodulen des Lehrberufes Elektrotechnik, BGBl. II Nr. 195/2010 in der Fassung der Verordnung BGBl. II Nr. 148/2018, möglich:
 - 1. Eisenbahnelektrotechnik
 - 2. Eisenbahnsicherungstechnik
