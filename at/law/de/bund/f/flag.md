@@ -1164,7 +1164,7 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40268781","since":"2025-03-19","amended_by":"BGBl. I Nr. 11/2025"} -->
+<!-- {"label":"§ 55","id":"NOR40269654","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1267,6 +1267,11 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 (65) § 39a Abs. 3 und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024 tritt rückwirkend mit 1. September 2022 in Kraft.
 (66) § 5 Abs. 1 und § 6 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2024 treten mit 1. Jänner 2024 in Kraft und sind für Zeiträume ab 1. Jänner 2024 anzuwenden. § 16 Abs. 1a und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2024 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft und ist erstmals für Zeiträume ab dem Kalenderjahr 2025 anzuwenden.
 (67) § 55 Abs. 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2025 tritt mit 4. März 2025 in Kraft.
+(68) § 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2025 kommt für die Kalenderjahre 2026 und 2027 nicht zur Anwendung.
+(69) Für das Inkrafttreten der vom Budgetbegleitgesetz 2025, BGBl. I Nr. 25/2025, erfassten Bestimmungen gilt Folgendes:
+- 1. § 55 Abs. 68 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+- 2. § 5 Abs. 1, § 6 Abs. 3, § 8 Abs. 2 bis 4 und 8, § 9 sowie § 30n Abs. 1 treten mit 1. Jänner 2026 in Kraft.
+- 3. § 30c Abs. 1 bis 3, § 30d Abs. 3, § 30f Abs. 1 und Abs. 3 lit. a, § 30j Abs. 1 lit. b sowie § 30o Abs. 4 treten mit 1. September 2026 in Kraft und sind ab dem Schuljahr 2026/27 anzuwenden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
