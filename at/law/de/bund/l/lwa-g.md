@@ -13,8 +13,10 @@ language_status: "official"
 # Lebenshaltungs- und Wohnkosten-Ausgleichs-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40265490","since":"2025-06-06","amended_by":"BGBl. I Nr. 144/2024"} -->
+<!-- {"label":"§ 1","id":"NOR40269827","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
+**1. Abschnitt**
+**Maßnahmen zur Bewältigung von teuerungsbedingten Mehraufwendungen**
 **Zweck**
 § 1. (1) Mit diesem Bundesgesetz soll ein finanzieller Beitrag des Bundes zur leichteren Bewältigung von teuerungsbedingten Mehraufwendungen des täglichen Lebens von akut unterstützungsbedürftigen Personen und Haushalten geleistet werden. Zu den Maßnahmen des Bundes zählen:
 - 1. Unterstützungsleistungen im Bereich Wohnen (§ 2 und § 2a)
@@ -155,11 +157,11 @@ erfüllen.
 (9) Die Aufteilung der Verwaltungskosten wird in einem Verwaltungsübereinkommen festgelegt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40255753","since":"2023-07-01","amended_by":"BGBl. I Nr. 119/2023"} -->
+<!-- {"label":"§ 4","id":"NOR40269828","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Berücksichtigung als Einkommen und Pfändungsverbot**
-§ 4. (1) Zuwendungen nach diesem Bundesgesetz gelten als Leistung im Sinne des § 7 Abs. 5a des Sozialhilfe-Grundsatzgesetzes, BGBI. 1 Nr. 41/2019, zuletzt geändert durch BGBI. 1 Nr. 45/2023, und sind bei der Prüfung von Ansprüchen und sonstigen Befreiungen aufgrund anderer Regelungen nicht als Einkommen zu berücksichtigen.
-(2) Zuwendungen nach diesem Bundesgesetz dürfen weder gepfändet noch verpfändet werden.
+§ 4. (1) Zuwendungen nach diesem Abschnitt gelten als Leistung im Sinne des § 7 Abs. 5a des Sozialhilfe-Grundsatzgesetzes, BGBI. 1 Nr. 41/2019, zuletzt geändert durch BGBI. 1 Nr. 45/2023, und sind bei der Prüfung von Ansprüchen und sonstigen Befreiungen aufgrund anderer Regelungen nicht als Einkommen zu berücksichtigen.
+(2) Zuwendungen nach diesem Abschnitt dürfen weder gepfändet noch verpfändet werden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40255754","since":"2023-07-01","amended_by":"BGBl. I Nr. 119/2023"} -->
@@ -189,16 +191,71 @@ erfüllen.
 (2) Hinsichtlich dieser Richtlinie ist das Einvernehmen mit dem Bundesminister für Finanzen herzustellen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40253501","since":"2023-07-01","amended_by":"BGBl. I Nr. 68/2023"} -->
+<!-- {"label":"§ 7","id":"NOR40269831","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
-**Vollziehung**
-§ 7. Mit der Vollziehung der §§ 3d und 3e sind die in § 3e Abs. 1 erster Satz genannten Bundesminister für ihren jeweiligen Verantwortungsbereich betraut. Mit der Vollziehung der anderen Bestimmungen dieses Bundesgesetzes ist der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz betraut.
+**2. Abschnitt**
+**Fonds zur Armutsbekämpfung und Sozialen Innovation**
+**Errichtung und Fondszweck**
+§ 7. (1) Zum Zweck der Verbesserung der Lebensbedingungen von armuts- und ausgrenzungsgefährdeten Menschen sowie vulnerablen Personengruppen und zur Erprobung neuer sozialer Maßnahmen und innovativer Instrumente zur Vermeidung von Armut wird ein Fonds errichtet. Dieser Fonds trägt die Bezeichnung „Fonds zur Armutsbekämpfung und Sozialen Innovation“.
+(2) Der Fonds dient ausschließlich gemeinnützigen Zwecken und besitzt eigene Rechtspersönlichkeit. Er hat seinen Sitz und Gerichtsstand in Wien.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40265494","since":"2024-10-10","amended_by":"BGBl. I Nr. 144/2024"} -->
+<!-- {"label":"§ 8","id":"NOR40269832","since":"2025-07-01"} -->
+
+**Maßnahmen und Zuwendungen**
+§ 8. (1) Der Fonds kann zur Erreichung des Fondszwecks gemäß § 7 Abs. 1 nach Maßgabe der Fondsmittel Förderungen für Projekte und Zuwendungen an juristische Personen gewähren sowie Aufträge erteilen. Die Förderungen und Zuwendungen werden nach den von der Bundesministerin bzw. dem Bundesminister für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz erlassenen Richtlinien gewährt.
+(2) Diese Richtlinien haben insbesondere nähere Bestimmungen über die Voraussetzungen, unter denen Förderungen und Zuwendungen gewährt werden können, deren Art und Ausmaß, das Verfahren sowie zur Einstellung und Rückforderung der Förderungen und Zuwendungen zu enthalten.
+(3) Der Fonds hat sich vor Gewährung von Zuwendungen auszubedingen, dass Förderungen und Zuwendungen zurückzuzahlen sind oder deren Auszahlung zu unterbleiben hat, wenn
+- 1. er vom Empfänger bzw. von der Empfängerin der Förderung oder Zuwendung über wesentliche Umstände unvollständig oder falsch unterrichtet wird,
+- 2. das geförderte Vorhaben nicht oder durch Verschulden der Empfängerin bzw. des Empfängers nicht rechtzeitig durchgeführt wird,
+- 3. die Zuwendung widmungswidrig verwendet oder Bedingungen aus Verschulden der Empfängerin bzw. des Empfängers nicht eingehalten werden oder
+- 4. von der Empfängerin bzw. dem Empfänger der Zuwendung die Überprüfung der widmungsgemäßen Verwendung vereitelt wird.
+(4) Die Bundesministerin bzw. der Bundesminister für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat die Richtlinien zu veröffentlichen und auf der Website des Bundesministeriums bereitzustellen.
+(5) Maßnahmen gemäß Abs. 1 können auf Grund eines Antrages oder eines Vorschlags der Bundesministerin bzw. des Bundesministers für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz gewährt werden und sind stets an den Nachweis der widmungsgemäßen Verwendung zu binden. Die Verwendung ist vom Fonds zu überprüfen. Hierbei hat sich der Fonds auszubedingen, dass die erforderlichen Auskünfte erteilt und die notwendigen Unterlagen vorgelegt werden.
+(6) Auf Leistungen des Fonds besteht kein Rechtsanspruch.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40269833","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+
+**Zuständigkeit**
+§ 9. Ansuchen auf Gewährung von Förderungen und Zuwendungen sind schriftlich unter Anschluss der Nachweise für das Vorliegen der Voraussetzungen gemäß den Richtlinien im Sinne des § 8 beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz einzubringen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40269834","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+
+**Mittel**
+§ 10. (1) Die Mittel des Fonds werden insbesondere aufgebracht durch
+- 1. Zuwendungen, Schenkungen, Erbschaften und Vermächtnisse sowie
+- 2. Zinsen und sonstige Erträgnisse des Fondsvermögens.
+(2) Das Fondsvermögen ist ausschließlich im Sinne des Fondzweckes zu verwenden.
+(3) Der Fonds gilt abgabenrechtlich als Körperschaft öffentlichen Rechts.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40269835","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+
+**Verwaltung des Fonds**
+§ 11. (1) Die Verwaltung und Vertretung des Fonds obliegt der Bundesministerin bzw. dem Bundesminister für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz.
+(2) Die Bundesministerin bzw. der Bundesminister für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz entscheidet über die Gewährung von Förderungen und Zuwendungen an juristische Personen sowie über die Erteilung von Aufträgen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40269836","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+
+**Kostentragung**
+§ 12. Der aus der Vollziehung der Bestimmungen über den Fonds erwachsende Verwaltungsaufwand ist vom Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz zu tragen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40269874","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+
+**3. Abschnitt**
+**Schlussbestimmungen**
+**Vollziehung**
+§ 13. Mit der Vollziehung der §§ 3d und 3e sind die in § 3e Abs. 1 erster Satz genannten Bundesminister für ihren jeweiligen Verantwortungsbereich betraut. Mit der Vollziehung der anderen Bestimmungen dieses Bundesgesetzes ist der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz betraut.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40269830","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Inkrafttreten**
-§ 8. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft und mit 31. Dezember 2026 außer Kraft.
+§ 14. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
 (2) § 1 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 6. Juni 2025 außer Kraft.
 (3) § 1 Abs. 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (4) § 1 Abs. 1 und 4, § 2 Abs. 1, § 3a, § 3b, § 3c sowie § 5 Abs. 2, 3 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
@@ -206,3 +263,6 @@ erfüllen.
 (6) § 3a Abs. 2 erster Satz, § 3d Abs. 2, § 4 Abs. 1 sowie § 5 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2023 treten rückwirkend mit 1. Juli 2023 in Kraft.
 (7) § 1 Abs. 2c in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (8) § 1 Abs. 1 Z 1, § 1 Abs. 2c, § 2a, § 3d Abs. 1 und 7 sowie § 6 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(9) Für das In- und Außerkrafttreten der vom Budgetbegleitgesetz 2025, BGBl. I Nr. 25/2025, erfassten Bestimmungen gilt Folgendes:
+- 1. Der Titel, Bezeichnung und Überschrift des 1. Abschnitts, § 4, der 2. Abschnitt, Bezeichnung und Überschrift des 3. Abschnitts, die Bezeichnungen der §§ 13 und 14 sowie § 14 Abs. 1 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+- 2. § 13 in der Fassung des Art. 43 Z 7 des genannten Bundesgesetzes tritt mit 1. Jänner 2027 in Kraft. Gleichzeitig treten Bezeichnung und Überschrift des 1. Abschnitts sowie die §§ 1 bis 6 samt Überschriften außer Kraft.
