@@ -41,6 +41,12 @@ language_status: "official"
 Dies gilt auch für Sonderzahlungen.
 (8) Bezugsberechtigte von Ruhe- und Versorgungsgenüssen aus direkten Leistungszusagen von Tochtergesellschaften der Gesellschaft, die der Kontrolle des Rechnungshofs unterliegen, haben, soweit ihre Ruhe- und Versorgungsgenüsse die Höhe der monatlichen Höchstbeitragsgrundlage (§ 45 ASVG) überschreiten, für jene Anteile, welchen den aus dem ASVG stammenden Teil übersteigen, einen Pensionssicherungsbeitrag an jene Tochtergesellschaft zu leisten, von der sie diese Bezüge beziehen. Dieser Pensionssicherungsbeitrag ist von der auszahlenden Tochtergesellschaft einzubehalten, seine Höhe bestimmt sich nach Abs. 7.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40269872","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+
+§ 2a. (1) Der Bund hat die Planung und Ausführung von baulichen Maßnahmen zur Heranführung des Internationalen Amtssitzzentrums an den Stand der Technik mit Kosten von höchstens 36 Millionen Euro der Aktiengesellschaft gemäß § 1 gegen Kostenersatz, soweit diese Kosten nicht durch eigene Einnahmen abgedeckt werden können, zu übertragen.
+(2) § 5 Abs. 1 gilt auch für die in Abs. 1 bezeichneten Aufgaben.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12007535","since":"1985-07-01","amended_by":"BGBl. Nr. 223/1985"} -->
 
@@ -52,9 +58,9 @@ Dies gilt auch für Sonderzahlungen.
 - e) die Aktiengesellschaft sich verpflichtet, Finanzierungsmaßnahmen nur mit Zustimmung des Bundesministers für Finanzen als Vertreter des Haftungsträgers Bund (§ 4) vorzubereiten und abzuschließen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40134876","since":"2011-12-30","amended_by":"BGBl. I Nr. 149/2011"} -->
+<!-- {"label":"§ 4","id":"NOR40269869","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
-§ 4. Der Bundesminister für Finanzen wird ermächtigt, für die von der Aktiengesellschaft zur Erfüllung ihrer Aufgaben nach § 1 Abs. 1 und 2 im In- und Ausland durchzuführenden Kreditoperationen namens des Bundes gemäß § 66 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986 in der jeweils geltenden Fassung, Haftungen als Bürge und Zahler gemäß § 1357 ABGB oder in Form von Garantien nach Maßgabe des jeweils geltenden Bundesfinanzgesetzes zu übernehmen.
+§ 4. Der Bundesminister für Finanzen wird ermächtigt, für die von der Aktiengesellschaft zur Erfüllung ihrer Aufgaben nach § 1 Abs. 1 und 2 im In- und Ausland durchzuführenden Kreditoperationen namens des Bundes gemäß § 82 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009 in der jeweils geltenden Fassung, Haftungen als Bürge und Zahler gemäß § 1357 ABGB oder in Form von Garantien nach Maßgabe des jeweils geltenden Bundesfinanzgesetzes zu übernehmen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12007537","since":"1985-07-01","amended_by":"BGBl. Nr. 223/1985"} -->
@@ -132,11 +138,12 @@ Dies gilt auch für Sonderzahlungen.
 (3) Die Einbringung von Grundstücken gemäß § 11 als Sacheinlage des Bundes in die Aktiengesellschaft ist von der Grunderwerbsteuer und von den Gerichts- und Justizverwaltungsgebühren befreit.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12007547","since":"1985-07-01","amended_by":"BGBl. Nr. 223/1985"} -->
+<!-- {"label":"§ 15","id":"NOR40269870","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
-§ 15. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 3 lit. d der Bundesminister für Bauten und Technik, hinsichtlich des § 1 der Bundesminister für Bauten und Technik im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen betraut.
+§ 15. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 3 lit. d der Bundesminister für Wirtschaft, Energie und Tourismus, hinsichtlich des § 1 der Bundesminister für Wirtschaft, Energie und Tourismus im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40163084","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
+<!-- {"label":"§ 16","id":"NOR40269871","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
-§ 16. § 2 Abs. 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
+§ 16. (1) § 2 Abs. 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
+(2) Der Titel, § 2a, § 4, § 15 und die Bezeichnung des § 16 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit dem auf die Kundmachung folgenden Tag in Kraft.
