@@ -291,7 +291,7 @@ Die Errichtung einer inländischen Kapitalgesellschaft zur Ausübung der Konzess
 Bei der Vergabe ist insbesondere auf die für einen befriedigenden Vertrieb erforderliche Geschäftstüchtigkeit, die Verfügung über voll entsprechende Geschäftsräumlichkeiten sowie die günstige örtliche Lage Bedacht zu nehmen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40248331","since":"2022-12-07","amended_by":"BGBl. I Nr. 187/2022"} -->
+<!-- {"label":"§ 17","id":"NOR40269941","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Konzessionsabgabe**
 § 17. (1) Der Konzessionär hat für die Überlassung des Rechts zur Durchführung der Glücksspiele eine Konzessionsabgabe zu entrichten.
@@ -306,7 +306,7 @@ für alle weiteren Beträge 27,5 vH;
 - 4. für das Zahlenlotto .................. 27,5 vH;
 - 5. für Nummernlotterien .............. 17,5 vH;
 - 6. für Bingo und Keno ................. 27,5 vH;
-- 7. für Elektronische Lotterien, ausgenommen Elektronische Lotterien über Video Lotterie Terminals nach § 12a Abs. 2 ............ 40 vH.
+- 7. für Elektronische Lotterien, ausgenommen Elektronische Lotterien über Video Lotterie Terminals nach § 12a Abs. 2 ............ 45 vH.
 (4) Für die Erhebung der Konzessionsabgabe ist das Finanzamt Österreich zuständig. Das Finanzamt Österreich ist unbeschadet der Befugnisse, die ihm nach der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961, in der jeweils geltenden Fassung, zustehen, berechtigt, den Betrieb des Konzessionärs zu überwachen. Insbesondere dürfen Organe des Finanzamtes Österreich zu Überwachungszwecken die Räume des Konzessionärs betreten. Der Konzessionär ist verpflichtet, solche Überwachungsmaßnahmen zu dulden. Die mit der Vornahme der Überwachungsmaßnahmen beauftragten Organe haben sich zu Beginn der Amtshandlung unaufgefordert über ihre Person und darüber auszuweisen, dass sie zur Vornahme der Überwachungsmaßnahmen berechtigt sind. Die Kosten der Überwachung trägt der Konzessionär; das Finanzamt Österreich hat den monatlichen Personal- und Sachaufwand für die Überwachung des Konzessionärs gemäß der WFA-Finanzielle-Auswirkungen-Verordnung (WFA-FinAV), BGBl. II Nr. 490/2012, in der Fassung der Kundmachung BGBl. II Nr. 292/2022, mit Bescheid zu bemessen und dem Konzessionär innerhalb von drei Monaten nach Ablauf jedes Kalendermonates zur Zahlung innerhalb von 14 Tagen vorzuschreiben.
 (5) Die Konzessionsabgabe ist jeweils am 20. des der Leistung der Einsätze folgenden Kalendermonats fällig; bei Sofortlotterien berechnet sich die Frist ab dem Zeitpunkt, in dem im Verhältnis zwischen Konzessionär und Vertriebsstelle die Abrechenbarkeit der geleisteten Einsätze eingetreten ist. Bis zum Zeitpunkt der Fälligkeit hat der Konzessionär über die abzuführenden Beträge an Konzessionsabgabe dem Finanzamt Österreich eine Abrechnung vorzulegen. Dieser Abrechnung sind Unterlagen anzuschließen, die eine Überprüfung der Wetteinsätze oder Spieleinsätze der Glücksspiele während des Abrechnungszeitraumes gewährleisten. Die Abrechnung gilt als Abgabenerklärung. Der Konzessionär hat darüber hinaus bis zum 15. März des Folgejahres für das abgelaufene Kalenderjahr eine Steuererklärung abzugeben, die alle in diesem Kalenderjahr endenden Veranlagungszeiträume zu erfassen hat. Diese Erklärung gilt als Jahresabgabenerklärung.
 (6) Der Konzessionär trägt die Glücksspielabgabe nach § 57 für die durchgeführten Glücksspiele.
@@ -813,12 +813,12 @@ Entsprechen die Werbemaßnahmen nicht den Anforderungen nach Abs. 1, kann dem Be
 § 56b. In Verfahren nach den §§ 14 und 21 hat die Entscheidung des Bundesverwaltungsgerichts durch einen Senat zu erfolgen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40217920","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 57","id":"NOR40269944","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **GLÜCKSSPIELABGABEN**
 **Glücksspielabgaben**
-§ 57. (1) Ausspielungen, an denen die Teilnahme vom Inland aus erfolgt, unterliegen – vorbehaltlich der folgenden Absätze – einer Glücksspielabgabe von 16 vH vom Einsatz. Bei turnierförmiger Ausspielung treten außerhalb des Anwendungsbereiches von § 17 Abs. 2 an Stelle der Einsätze die in Aussicht gestellten vermögenswerten Leistungen (Gewinne in Geld, Waren oder geldwerten Leistungen) des Turniers.
-(2) Für Ausspielungen gemäß § 12a (elektronische Lotterien), an denen die Teilnahme vom Inland aus erfolgt und die nicht über Video-Lotterie-Terminals im Sinne des § 12a Abs. 2 durchgeführt werden, beträgt die Glücksspielabgabe 40 vH der Jahresbruttospieleinnahmen. Besteht eine Abgabenpflicht nach § 17 Abs. 3, sind Ausspielungen gemäß § 12a von der Glücksspielabgabe befreit.
+§ 57. (1) Ausspielungen, an denen die Teilnahme vom Inland aus erfolgt, unterliegen – vorbehaltlich der folgenden Absätze – einer Glücksspielabgabe von 17,5 vH vom Einsatz. Bei turnierförmiger Ausspielung treten außerhalb des Anwendungsbereiches von § 17 Abs. 2 an Stelle der Einsätze die in Aussicht gestellten vermögenswerten Leistungen (Gewinne in Geld, Waren oder geldwerten Leistungen) des Turniers.
+(2) Für Ausspielungen gemäß § 12a (elektronische Lotterien), an denen die Teilnahme vom Inland aus erfolgt und die nicht über Video-Lotterie-Terminals im Sinne des § 12a Abs. 2 durchgeführt werden, beträgt die Glücksspielabgabe 45 vH der Jahresbruttospieleinnahmen. Besteht eine Abgabenpflicht nach § 17 Abs. 3, sind Ausspielungen gemäß § 12a von der Glücksspielabgabe befreit.
 (3) Für Ausspielungen mit Glücksspielautomaten und für elektronische Lotterien über Video-Lotterie-Terminals beträgt die Glücksspielabgabe – vorbehaltlich Abs. 4 – 30 vH der um die gesetzliche Umsatzsteuer verminderten Jahresbruttospieleinnahmen.
 (4) Für Ausspielungen mit Glücksspielautomaten und für elektronische Lotterien über Video-Lotterie-Terminals beträgt die Glücksspielabgabe 10 vH der um die gesetzliche Umsatzsteuer verminderten Jahresbruttospieleinnahmen (Bundesautomaten- und VLT-Abgabe), wenn sie
 - – im Falle von Glücksspielautomaten auf Basis einer landesrechtlichen Bewilligung nach § 5 oder
@@ -829,7 +829,7 @@ Die Regelung von Zuschlägen der Länder (Gemeinden) zur Bundesautomaten- und VL
 - 1. Ausspielungen in nach diesem Bundesgesetz konzessionierten Spielbanken im Sinne des § 21,
 - 2. Ausspielungen mit Glücksspielautomaten auf Basis einer landesrechtlichen Bewilligung unter Einhaltung der Vorgabe des § 4 Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 73/2010,
 - 3. die Ausnahmen aus dem Glücksspielmonopol des § 4 Abs. 3 bis 6.
-(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 118/2016)
+(7) Der Verwaltungskostenbeitrag gemäß § 16 Abs. 2 bis 8 unterliegt einer Glücksspielabgabe von 7,5 vH.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40217921","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -872,7 +872,7 @@ Die Regelung von Zuschlägen der Länder (Gemeinden) zur Bundesautomaten- und VL
 (6) Für die Erhebung der Gebühren ist das Finanzamt Österreich zuständig. Die Gebühren fließen dem Bund zu.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40266395","since":"2024-12-14","amended_by":"BGBl. I Nr. 151/2024"} -->
+<!-- {"label":"§ 60","id":"NOR40269943","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 § 60. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1990 in Kraft.
 (2) Die §§ 16, 17, 19, 22, 29, 31, 36, 38, 40, 42, 44, 46, 48 bis 50, 52, 57 und 58 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 344/1991 sowie der Entfall des § 5 treten mit 1. April 1991 in Kraft.
@@ -927,6 +927,9 @@ Die Regelung von Zuschlägen der Länder (Gemeinden) zur Bundesautomaten- und VL
 (44) § 17 Abs. 4, § 19 Abs. 1, § 29 Abs. 3, § 31 Abs. 1 und § 46 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 187/2022 treten mit Ablauf des Tages der Kundmachung in Kraft. § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 187/2022 tritt mit 1. Jänner 2023 in Kraft.
 (45) § 5 Abs. 6, § 14 Abs. 2 Z 7, § 19 Abs. 7 und Abs. 8 Z 1 bis 3, § 21 Abs. 2 Z 7, § 31 Abs. 5 und Abs. 6 Z 1 bis 3, § 31c Abs. 1, Abs. 2 Z 1, Abs. 3 Z 1 und Abs. 4, § 52b Abs. 2 und § 52e in der Fassung des Art. 5 des FMGwG Anpassungsgesetzes, BGBl. I Nr. 151/2024, treten mit Ablauf des Tages der Kundmachung in Kraft.
 (46) § 5 Abs. 6, § 14 Abs. 2 Z 7, § 19 Abs. 7 und Abs. 8 Z 1 bis 3, § 21 Abs. 2 Z 7, § 31 Abs. 5 und Abs. 6 Z 1 bis 3, § 31c Abs. 1 und Abs. 4 in der Fassung des Art. 6 des FMGwGAnpassungsgesetzes, BGBl. I Nr. 151/2024, treten mit 1. Jänner 2026 in Kraft.
+(47) § 17 Abs. 3 Z 7 sowie § 57 Abs. 1, 2 und 7 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit 1. Juli 2025 in Kraft und sind auf Sachverhalte anzuwenden, bei denen die Abgabenschuld nach dem 30. Juni 2025 entsteht. § 57 Abs. 4 in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 2026 in Kraft und ist auf Sachverhalte anzuwenden, bei denen die Abgabenschuld nach dem 31. Dezember 2025 entsteht.
+(48) Abweichend von § 20 stellt der Bund für die Kalenderjahre 2025 und 2026 jeweils einen Betrag von 110 Millionen Euro zur Verfügung.
+(49) Der Bundesminister für Finanzen hat Ende des Jahres 2028 einen Evaluierungsbericht über die Auswirkungen des Art. 61 des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, dem Nationalrat vorzulegen.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40217925","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
