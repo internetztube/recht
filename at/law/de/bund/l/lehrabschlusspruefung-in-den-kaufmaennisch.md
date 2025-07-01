@@ -13,7 +13,7 @@ language_status: "official"
 # Lehrabschlussprüfung in den kaufmännisch-administrativen Lehrberufen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40233400","since":"2022-05-01"} -->
+<!-- {"label":"§ 1","id":"NOR40270238","since":"2025-07-01","amended_by":"BGBl. II Nr. 136/2025"} -->
 
 § 1. Diese Prüfungsordnung gilt für die Lehrberufe:
 - 1. Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin,
@@ -38,7 +38,7 @@ language_status: "official"
 - 20. Kanzleiassistent/Kanzleiassistentin,
 - 21. Mobilitätsservice,
 - 22. Personaldienstleistung,
-- 23. Reisebüroassistent/Reisebüroassistentin,
+- 23. Reisebürokaufmann/ Reisebürokauffrau,
 - 24. Speditionskaufmann/Speditionskauffrau,
 - 25. Speditionslogistik,
 - 26. Sportadministrator/Sportadministratorin,
@@ -779,9 +779,9 @@ Im schriftlichen Teil sind von der Prüfungskommission zumindest zwei Aufgaben a
 - 2. Gespräch mit Bewerber bzw. Mitarbeiter
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40233429","since":"2022-05-01"} -->
+<!-- {"label":"§ 30","id":"NOR40270239","since":"2025-07-01","amended_by":"BGBl. II Nr. 136/2025"} -->
 
-**Reisebüroassistent/Reisebüroassistentin**
+**Reisebürokaufmann/ Reisebürokauffrau**
 § 30. (1) Für den Gegenstand Geschäftsprozesse gilt § 6. Im schriftlichen Teil ist von der Prüfungskommission zumindest eine Aufgabe aus jedem der folgenden Bereiche zu stellen: Er/Sie hat
 - 1. im Bereich Reisevermittlung/Reiseverkauf/Reiseveranstaltung
   - a) ein Schriftstück im Rahmen der ordnungsgemäßen Vertragserfüllung (zB Buchungs- und Reservierungsbestätigungen, Voucher) zu erstellen.
