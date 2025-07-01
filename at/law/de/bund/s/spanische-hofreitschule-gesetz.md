@@ -80,7 +80,7 @@ Die Mitglieder des Aufsichtsrates sind gegenüber dem Bundesminister für Land- 
 § 6. Für die Repräsentation und Unterstützung der Anliegen der Spanischen Hofreitschule und des Bundesgestütes Piber kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ein ehrenamtliches Komitee einrichten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40257483","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 7","id":"NOR40269960","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Bundesmittel**
 § 7. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat
@@ -92,7 +92,7 @@ Die Mitglieder des Aufsichtsrates sind gegenüber dem Bundesminister für Land- 
 einzubringen.
 (2) Die Burghauptmannschaft in Wien wird ermächtigt, im Einvernehmen mit der Gesellschaft ehestens, jedoch längstens bis 31. Dezember 2003, die Renovierung der in Anlage 3 angeführten Teile der Hofburg und der Stallburg, inklusive Innenhof der Stallburg, mit einem finanziellen Aufwand von 80 000 000 Schilling durchzuführen.
 (3) Für Investitionen in Piber wird der Bundesminister für Wirtschaft und Arbeit ermächtigt, der Gesellschaft eine zusätzliche Bareinlage in der Höhe von 30 000 000 Schilling zu leisten.
-(4) Der Bund hat der Gesellschaft für die Aufwendungen, die ihr im Zusammenhang mit der Erfüllung ihrer gesetzlichen Aufgaben entstehen, eine Basiszuwendung in Höhe von 2,5 Millionen Euro jährlich zu leisten.
+(4) Der Bund hat der Gesellschaft für die Aufwendungen, die ihr im Zusammenhang mit der Erfüllung ihrer gesetzlichen Aufgaben entstehen, eine Basiszuwendung in Höhe von 4,5 Millionen Euro jährlich zu leisten.
 (5) Der Bund hat, beginnend mit dem Jahr 2024, der Gesellschaft jeweils die Hälfte der Basiszuwendung bis zum 15. Jänner sowie bis zum 15. Juli jeden Jahres im Voraus zu überweisen.
 (6) Der Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft hat dem Nationalrat bis zum 30. September 2026 einen Evaluierungsbericht über die Verwendung der Mittel gemäß Abs. 4 zuzuleiten. Der Bericht hat auch auf die Umsetzung von Empfehlungen des Rechnungshofes und von Gleichstellungszielen sowie auf Belange des Tierschutzes einzugehen.
 
@@ -158,12 +158,13 @@ einzubringen.
 - 3. die Führung der Spanischen Hofreitschule und des Bundesgestütes Piber.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40257484","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 14a","id":"NOR40269961","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **In-Kraft-Treten**
 § 14a. (1) § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2006 tritt mit 1. Jänner 2007 in Kraft.
 (2) § 1, § 2 Abs. 1 Z 3, § 2 Abs. 2 sowie § 3 Abs. 2 letzter Satz in der Fassung des Verwaltungsreformgesetzes BMLFUW, BGBl. I Nr. 58/2017, treten mit 1. Jänner 2017 in Kraft. Gleichzeitig tritt § 2 Abs. 4 außer Kraft.
 (3) § 7 Abs. 4 bis 6 in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(4) § 7 Abs. 4 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40012738","since":"2000-11-25"} -->
