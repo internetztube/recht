@@ -13,7 +13,7 @@ language_status: "official"
 # Grunderwerbsteuergesetz 1987
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40205216","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40269926","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Erwerbsvorgänge**
 § 1. (1) Der Grunderwerbsteuer unterliegen die folgenden Rechtsvorgänge, soweit sie sich auf inländische Grundstücke beziehen:
@@ -23,15 +23,26 @@ language_status: "official"
 - 4. ein Rechtsgeschäft, das den Anspruch auf Abtretung der Rechte aus einem Kaufanbot begründet. Dem Kaufanbot steht ein Anbot zum Abschluß eines anderen Vertrages gleich, kraft dessen die Übereignung verlangt werden kann,
 - 5. der Erwerb eines der in den Z 3 und 4 bezeichneten Rechte, wenn kein Rechtsgeschäft vorausgegangen ist, das den Anspruch auf Erwerb der Rechte begründet.
 (2) Der Grunderwerbsteuer unterliegen auch Rechtsvorgänge, die es ohne Begründung eines Anspruches auf Übereignung einem anderen rechtlich oder wirtschaftlich ermöglichen, ein inländisches Grundstück auf eigene Rechnung zu verwerten.
-(2a) Gehört zum Vermögen einer Personengesellschaft ein inländisches Grundstück, unterliegt der Steuer eine Änderung des Gesellschafterbestandes dergestalt, dass innerhalb von fünf Jahren mindestens 95% der Anteile am Gesellschaftsvermögen auf neue Gesellschafter übergehen. Treuhändig gehaltene Gesellschaftsanteile sind dem Treugeber zuzurechnen. Ein inländisches Grundstück gehört zum Vermögen einer Personengesellschaft, wenn sie das Grundstück durch einen Rechtsvorgang gemäß Abs. 1 oder Abs. 2 erworben hat.
-(3) Gehört zum Vermögen einer Gesellschaft ein inländisches Grundstück, so unterliegen der Steuer, soweit eine Besteuerung nach Abs. 2a nicht in Betracht kommt, außerdem:
-- 1. ein Rechtsgeschäft, das den Anspruch auf Übertragung eines oder mehrerer Anteile am Gesellschaftsvermögen oder der Gesellschaft begründet, wenn durch die Übertragung mindestens 95% aller Anteile am Gesellschaftsvermögen oder der Gesellschaft in der Hand des Erwerbers allein oder in der Hand einer Unternehmensgruppe gemäß § 9 des Körperschaftsteuergesetzes 1988 vereinigt werden würden;
-- 2. die Vereinigung von mindestens 95% aller Anteile am Gesellschaftsvermögen oder der Gesellschaft, wenn kein schuldrechtliches Geschäft im Sinne der Z 1 vorausgegangen ist;
-- 3. ein Rechtsgeschäft, das den Anspruch auf Übertragung von mindestens 95% aller Anteile am Gesellschaftsvermögen oder der Gesellschaft begründet;
-- 4. der Erwerb von mindestens 95% aller Anteile am Gesellschaftsvermögen oder der Gesellschaft, wenn kein schuldrechtliches Geschäft im Sinne der Z 3 vorausgegangen ist.
-Treuhändig gehaltene Gesellschaftsanteile sind dem Treugeber zuzurechnen. Ein inländisches Grundstück gehört zum Vermögen einer Gesellschaft, wenn sie das Grundstück durch einen Rechtsvorgang gemäß Abs. 1 oder Abs. 2 erworben hat.
-(4) Ein im Abs. 1 bezeichneter Rechtsvorgang unterliegt der Steuer auch dann, wenn ihm einer der in den Abs. 2 und 3 bezeichneten Rechtsvorgänge vorausgegangen ist. Ein im Abs. 2 bezeichneter Rechtsvorgang unterliegt der Steuer auch dann, wenn ihm einer der im Abs. 1 bezeichneten Rechtsvorgänge vorausgegangen ist. Die Steuer wird jedoch nur insoweit erhoben, als die Bemessungsgrundlage für den späteren Rechtsvorgang den Betrag übersteigt, von dem beim vorausgegangenen Rechtsvorgang die Steuer berechnet worden ist.
-(5) Ein im Abs. 2a bezeichneter Rechtsvorgang unterliegt der Steuer auch dann, wenn ein in Abs. 2a oder Abs. 3 bezeichneter Rechtsvorgang vorausgegangen ist. Ein im Abs. 3 bezeichneter Rechtsvorgang unterliegt der Steuer auch dann, wenn ein in Abs. 2a oder Abs. 3 bezeichneter Rechtsvorgang vorausgegangen ist. Sofern die Rechtsvorgänge nach Abs. 2a oder Abs. 3 in der gleichen Unternehmensgruppe verwirklicht werden, wird die Steuer nur insoweit erhoben, als die Bemessungsgrundlage für den späteren Rechtsvorgang den Betrag übersteigt, von dem beim vorausgegangenen Rechtsvorgang die Steuer berechnet worden ist.
+(Anm.: Abs. 2a aufgehoben durch Art. 59 Z 1, BGBl. I Nr. 25/2025)
+(3) Der Grunderwerbsteuer unterliegen auch folgende Vorgänge, wenn zum Vermögen einer Personen- oder Kapitalgesellschaft ein inländisches Grundstück gehört:
+- 1. Eine Änderung des Gesellschafterbestandes dergestalt, dass innerhalb von sieben Jahren mindestens 75% der Anteile am Gesellschaftsvermögen oder der Gesellschaft unmittelbar auf neue Gesellschafter übergehen.
+- 2. Soweit eine Besteuerung nach Z 1 nicht in Betracht kommt, unterliegt der Grunderwerbsteuer außerdem,
+  - a) ein Rechtsgeschäft, das den Anspruch auf Übertragung
+    - aa) eines oder mehrerer Anteile am Gesellschaftsvermögen oder der Gesellschaft begründet, wenn durch die Übertragung unmittelbar oder mittelbar mindestens 75% aller Anteile am Gesellschaftsvermögen oder der Gesellschaft in der Hand eines Erwerbers oder, sofern dies nicht gegeben ist, in der Hand einer Erwerbergruppe vereinigt werden würden, oder
+    - bb) von mindestens 75% aller Anteile am Gesellschaftsvermögen oder der Gesellschaft auf einen Erwerber oder, sofern dies nicht gegeben ist, eine Erwerbergruppe begründet;
+  - b) wenn kein schuldrechtliches Geschäft im Sinne der lit. a vorausgegangen ist
+    - aa) die Vereinigung unmittelbar oder mittelbar von mindestens 75% aller Anteile am Gesellschaftsvermögen oder der Gesellschaft in der Hand eines Erwerbers oder, sofern dies nicht gegeben ist, in der Hand einer Erwerbergruppe, oder
+    - bb) der unmittelbare oder mittelbare Erwerb von mindestens 75% aller Anteile am Gesellschaftsvermögen oder der Gesellschaft durch einen Erwerber oder, sofern dies nicht gegeben ist, eine Erwerbergruppe.
+Für die Bestimmung der mittelbaren Beteiligung gemäß lit. a und b sind die prozentuellen Beteiligungen auf jeder Ebene miteinander zu multiplizieren. Erfüllt derselbe Vorgang die Voraussetzungen für einen unmittelbaren und mittelbaren Erwerbsvorgang, geht der unmittelbare Erwerbsvorgangs vor. Erfüllt derselbe Vorgang die Voraussetzungen für mehrere mittelbare Erwerbsvorgänge, geht jener mittelbare Erwerbsvorgang vor, der der grundstücksbesitzenden Personen- oder Kapitalgesellschaft am nächsten liegt.
+- 3. Für die Besteuerung gemäß Z 1 sind Übergänge von Anteilen an Kapitalgesellschaften außer Acht zu lassen, soweit diese an einer Wertpapierbörse gehandelt werden. Unter Wertpapierbörse versteht man einen geregelten Markt gemäß § 1 Z 2 und 10 Börsegesetz 2018 (BörseG 2018), BGBl. I Nr. 107/2017, in der jeweils geltenden Fassung, sowie einen vergleichbaren ausländischen Handelsplatz.
+- 4. Eine Erwerbergruppe gemäß Z 2 liegt vor, wenn Erwerber zu wirtschaftlichen Zwecken unter einheitlicher Leitung zusammengefasst sind oder auf Grund von Beteiligungen oder sonst unmittelbar oder mittelbar unter dem beherrschenden Einfluss einer Person stehen. Zu einer Erwerbergruppe gehören auch Personen, die die einheitliche Leitung oder den beherrschenden Einfluss ausüben.
+- 5. Bei einem Vorgang aufgrund einer Umgründung im Sinne des Umgründungssteuergesetzes liegen weder eine mittelbare Vereinigung noch ein mittelbarer Erwerb von Anteilen im Sinne der Z 2 vor, wenn die an der Umgründung Beteiligten derselben Erwerbergruppe gemäß Z 4 angehören.
+- 6. Bei der Ermittlung der Beteiligungsschwelle sind eigene Anteile der Gesellschaft außer Acht zu lassen.
+- 7. Treuhändig gehaltene Gesellschaftsanteile sind dem Treugeber zuzurechnen.
+- 8. Jedes Grundstück ist gesondert zu beurteilen. Ein inländisches Grundstück gehört zum Vermögen einer Personen- oder Kapitalgesellschaft, wenn sie das Grundstück durch einen Rechtsvorgang gemäß Abs. 1 oder 2 erworben oder das Grundstück selbst hergestellt hat.
+- 9. Die vorstehenden Ziffern sind auf Genossenschaften sinngemäß anzuwenden.
+(4) Ein in Abs. 1 bezeichneter Rechtsvorgang unterliegt der Steuer auch dann, wenn ihm einer der in den Abs. 2 und 3 bezeichneten Rechtsvorgänge vorausgegangen ist. Ein in Abs. 2 bezeichneter Rechtsvorgang unterliegt der Steuer auch dann, wenn ihm einer der in Abs. 1 bezeichneten Rechtsvorgänge vorausgegangen ist. Die Steuer wird jedoch nur insoweit erhoben, als die Bemessungsgrundlage für den späteren Rechtsvorgang den Betrag übersteigt, von dem beim vorausgegangenen Rechtsvorgang die Steuer berechnet worden ist.
+(5) Ein in Abs. 3 bezeichneter Rechtsvorgang unterliegt der Steuer auch dann, wenn ein in Abs. 3 bezeichneter Rechtsvorgang vorausgegangen ist. Sofern die Rechtsvorgänge nach Abs. 3 durch denselben Erwerber oder dieselbe Erwerbergruppe verwirklicht werden, wird die Steuer nur insoweit erhoben, als die Bemessungsgrundlage für den späteren Rechtsvorgang den Betrag übersteigt, von dem beim vorausgegangenen Rechtsvorgang die Steuer berechnet worden ist.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12049298","since":"1987-07-17"} -->
@@ -46,7 +57,7 @@ Treuhändig gehaltene Gesellschaftsanteile sind dem Treugeber zuzurechnen. Ein i
 (3) Bezieht sich ein Rechtsvorgang auf mehrere Grundstücke, die zu einer wirtschaftlichen Einheit gehören, so werden diese Grundstücke als ein Grundstück behandelt. Bezieht sich ein Rechtsvorgang auf einen oder mehrere Teile eines Grundstückes, so werden diese Teile als ein Grundstück behandelt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40254509","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 3","id":"NOR40269927","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Ausnahmen von der Besteuerung**
 § 3. (1) Von der Besteuerung sind ausgenommen:
@@ -71,7 +82,7 @@ Treuhändig gehaltene Gesellschaftsanteile sind dem Treugeber zuzurechnen. Ein i
 Bei einem Erwerb durch mehrere Erwerber steht jedem Erwerber unter Berücksichtigung der Teilstriche 1 bis 3 der seinem Anteil am erworbenen Vermögen entsprechende Teil des Freibetrages zu.
   - f) Die Steuer ist nachzuerheben, wenn der Erwerber innerhalb von fünf Jahren nach dem Erwerb das Vermögen gemäß lit. a oder wesentliche Grundlagen davon entgeltlich oder unentgeltlich überträgt, betriebsfremden Zwecken zuführt oder wenn der Betrieb oder Teilbetrieb aufgegeben wird. Der Erwerber hat Umstände, die zur Nacherhebung der Steuer führen, innerhalb eines Monats nach ihrem Eintritt dem Finanzamt Österreich anzuzeigen.
   - g) Lit. f gilt nicht, wenn die Vermögensübertragung einen nach dieser Bestimmung steuerbegünstigten Erwerb darstellt oder das erworbene Vermögen Gegenstand einer Umgründung nach dem Umgründungssteuergesetz, BGBl. Nr. 699/1991, in der jeweils geltenden Fassung, ist, sofern für das an seine Stelle getretene Vermögen kein in lit. f angeführter Grund für eine Nacherhebung der Steuer eintritt.
-- 2a. Erwerbe von land- und forstwirtschaftlichen Grundstücken durch den in § 26a Abs. 1 Z 1 des Gerichtsgebührengesetzes, BGBl. Nr. 501/1984 in der geltenden Fassung, genannten Personenkreis, sofern eine Gegenleistung nicht vorhanden, nicht ermittelbar oder geringer als der Einheitswert des Grundstückes ist, nach Maßgabe der folgenden Bestimmungen:
+- 2a. Erwerbe von land- und forstwirtschaftlichen Grundstücken durch den in § 26a Abs. 1 Z 1 des Gerichtsgebührengesetzes genannten Personenkreis, sofern eine Gegenleistung nicht vorhanden, nicht ermittelbar oder geringer als der Einheitswert des Grundstückes ist, nach Maßgabe der folgenden Bestimmungen:
   - a) Umfasst sind nur Grundstücke,
     - – soweit sie zum Betriebsvermögen eines erworbenen Betriebes oder Teilbetriebes gehören, der der Einkunftserzielung gemäß § 2 Abs. 3 Z 1 des Einkommensteuergesetzes 1988 dient, oder
     - – die der Mitunternehmerschaft von einem Mitunternehmer zur Nutzung überlassen sind (Sonderbetriebsvermögen), wenn diese gemeinsam mit Mitunternehmeranteilen zugewendet werden und der Übergeber im Zeitpunkt des Entstehens der Steuerschuld mindestens zu einem Viertel unmittelbar am Vermögen der Gesellschaft beteiligt ist.
@@ -94,21 +105,23 @@ durch den Ehegatten oder eingetragenen Partner, wenn das Grundstück dem Erwerbe
 (2) Wird ein Grundstück, das mehreren Miteigentümern gehört, von diesen der Fläche nach geteilt, so wird die Steuer nicht erhoben, soweit der Wert des Teilgrundstückes, das der einzelne Erwerber erhält, dem Bruchteil entspricht, mit dem er am gesamten zu verteilenden Grundstück beteiligt ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40178351","since":"2016-01-01","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 4","id":"NOR40269928","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
-**Art der Berechnung**
-§ 4. (1) Die Steuer ist zu berechnen vom Wert der Gegenleistung (§ 5), mindestens vom Grundstückswert. Bei Vorgängen gemäß § 1 Abs. 2a und 3, bei Vorgängen nach dem Umgründungssteuergesetz sowie bei Erwerben gemäß § 7 Abs. 1 Z 1 lit. b und c ist die Steuer immer vom Grundstückswert zu berechnen. Der Grundstückswert ist entweder
-- – als Summe des hochgerechneten (anteiligen) dreifachen Bodenwertes gemäß § 53 Abs. 2 des Bewertungsgesetzes 1955 – BewG. 1955, BGBl. Nr. 148/1955 in der jeweils geltenden Fassung, und des (anteiligen) Wertes des Gebäudes oder
-- – in Höhe eines von einem geeigneten Immobilienpreisspiegel abgeleiteten Wertes
-zu berechnen.
-Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundeskanzler unter Berücksichtigung der Grundsätze einer einfachen und sparsamen Verwaltung durch Verordnung sowohl die näheren Umstände und Modalitäten für die Hochrechnung des Bodenwertes und die Ermittlung des Gebäudewertes als auch den anzuwendenden Immobilienpreisspiegel samt Höhe eines Abschlages festzulegen.
-Weist ein Steuerschuldner nach, dass der gemeine Wert des Grundstückes im Zeitpunkt des Entstehens der Steuerschuld geringer ist als der nach der Verordnung ermittelte Grundstückswert, gilt der geringere gemeine Wert als Grundstückswert. Erfolgt dieser Nachweis durch Vorlage eines Schätzungsgutachtens, das von einem allgemein beeideten und gerichtlich zertifizierten Immobiliensachverständigen erstellt wurde, hat der von diesem festgestellte Wert die Vermutung der Richtigkeit für sich.
-(2) Abweichend von Abs. 1 ist bei den nachstehend angeführten Erwerbsvorgängen betreffend land- und forstwirtschaftliche Grundstücke die Steuer vom Einheitswert (§ 6) zu berechnen:
-- 1. bei Übertragung eines Grundstückes an den in § 26a Abs. 1 Z 1 des Gerichtsgebührengesetzes, BGBl. Nr. 501/1984 in der geltenden Fassung, angeführten Personenkreis;
-- 2. bei Erwerb eines Grundstückes durch Erbanfall, durch Vermächtnis oder in Erfüllung eines Pflichtteilsanspruches, wenn die Leistung an Erfüllungs Statt vor Beendigung des Verlassenschaftsverfahrens vereinbart wird, durch den in § 26a Abs. 1 Z 1 des Gerichtsgebührengesetzes, BGBl. Nr. 501/1984 in der geltenden Fassung, angeführten Personenkreis;
-- 3. bei Vorgängen gemäß § 1 Abs. 2a und 3;
+**Bemessungsgrundlage**
+§ 4. (1) Die Steuer ist zu berechnen vom Wert der Gegenleistung (§ 5), mindestens vom Wert des Grundstückes (§ 6).
+(2) Abweichend von Abs. 1 ist bei den nachstehend angeführten Erwerbsvorgängen betreffend land- und forstwirtschaftliche Grundstücke die Steuer vom Wert des Grundstückes (§ 6) zu berechnen:
+- 1. bei Übertragung eines Grundstückes an den in § 26a Abs. 1 Z 1 des Gerichtsgebührengesetzes angeführten Personenkreis;
+- 2. bei Erwerb eines Grundstückes durch Erbanfall, durch Vermächtnis oder in Erfüllung eines Pflichtteilsanspruches, wenn die Leistung an Erfüllungs Statt vor Beendigung des Verlassenschaftsverfahrens vereinbart wird, durch den in § 26a Abs. 1 Z 1 des Gerichtsgebührengesetzes angeführten Personenkreis;
+- 3. bei Vorgängen gemäß § 1 Abs. 3;
 - 4. bei Erwerb eines Grundstückes auf Grund einer Umgründung im Sinne des Umgründungssteuergesetzes.
-(3) Bei einem Tauschvertrag, der für jeden Vertragsteil den Anspruch auf Übereignung eines Grundstückes begründet, ist die Steuer sowohl vom Wert der Leistung des einen als auch vom Wert der Leistung des anderen Vertragsteils zu berechnen.
+(3) Abweichend von Abs. 1 und 2 ist bei den nachstehend angeführten Erwerbsvorgängen betreffend alle anderen Grundstücke die Steuer vom Wert des Grundstückes (§ 6) zu berechnen:
+- 1. bei unentgeltlichen Erwerbsvorgängen gemäß § 7 Abs. 1 Z 1 lit. b und c;
+- 2. bei Erwerbsvorgängen auf Grund einer Umgründung im Sinne des Umgründungssteuergesetzes und bei Vorgängen gemäß § 1 Abs. 3.
+(4) Abweichend von Abs. 3 ist bei Erwerbsvorgängen auf Grund einer Umgründung im Sinne des Umgründungssteuergesetzes und bei Vorgängen gemäß § 1 Abs. 3 jeweils im Zusammenhang mit einer Immobiliengesellschaft die Steuer für alle vom Erwerbsvorgang umfassten Grundstücke vom gemeinen Wert (§ 10 BewG 1955 in der jeweils geltenden Fassung) des Grundstückes zu berechnen. Dies gilt nicht, wenn alle an der grundstücksbesitzenden Gesellschaft vor und nach dem Umgründungsvorgang oder Vorgang gemäß § 1 Abs. 3 unmittelbar beteiligten Gesellschafter dem Personenkreis des § 26a Abs. 1 Z 1 des Gerichtsgebührengesetzes angehören. Eine Immobiliengesellschaft liegt vor, wenn der Schwerpunkt der Gesellschaft in der Veräußerung, Vermietung oder Verwaltung von Grundstücken liegt. Dies ist insbesondere anhand folgender Kriterien zu prüfen:
+- 1. Das Vermögen der Gesellschaft besteht überwiegend aus Grundstücken, die nicht für eigene betriebliche Zwecke genutzt werden. Keine betrieblichen Zwecke liegen bei der Veräußerung, Vermietung und Verwaltung von Grundstücken vor; oder
+- 2. Die Einkünfte der Gesellschaft werden überwiegend durch die Veräußerung, Vermietung oder die Verwaltung von Grundstücken erzielt.
+Gehören zum Vermögen der Gesellschaft gemischt genutzte Grundstücke, sind diese bei der Feststellung des Schwerpunktes der Gesellschaft, abhängig von der Nutzung anteilig zu berücksichtigen.
+(5) Bei einem Tauschvertrag, der für jeden Vertragsteil den Anspruch auf Übereignung eines Grundstückes begründet, ist die Steuer sowohl vom Wert der Leistung des einen als auch vom Wert der Leistung des anderen Vertragsteils zu berechnen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12049301","since":"1987-07-17"} -->
@@ -136,34 +149,45 @@ die Entschädigung. Wird ein Grundstück enteignet, das zusammen mit anderen Gru
 (4) Die Grunderwerbsteuer, die für den zu besteuernden Erwerbsvorgang zu entrichten ist, wird der Gegenleistung weder hinzugerechnet noch von ihr abgezogen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40162265","since":"2014-05-31","amended_by":"BGBl. I Nr. 36/2014"} -->
+<!-- {"label":"§ 6","id":"NOR40269929","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
-**Einheitswert**
-§ 6. (1) Maßgebend ist der Einheitswert, der auf den dem Erwerbsvorgang unmittelbar vorausgegangenen Feststellungszeitpunkt festgestellt ist.
+**Wert des Grundstückes**
+§ 6. (1) Als Wert des Grundstückes ist
+- 1. bei land- und forstwirtschaftlichen Grundstücken der Einheitswert, wobei jener Einheitswert maßgeblich ist, der auf den dem Erwerbsvorgang unmittelbar vorausgegangenen Feststellungszeitpunkt festgestellt ist;
+- 2. bei allen anderen Grundstücken der Grundstückswert gemäß Abs. 4
+anzusetzen.
 (2) Bildet das Grundstück, das Gegenstand des Erwerbsvorganges ist, einen Teil einer wirtschaftlichen Einheit (Untereinheit), für die ein Einheitswert festgestellt ist, so ist als Wert der entsprechende Teilbetrag des Einheitswertes anzusetzen. Der Teilbetrag ist unter sinngemäßer Anwendung der Grundsätze, die für die Zerlegung der Einheitswerte gelten, zu ermitteln.
 (3) Haben sich die Verhältnisse zwischen dem unmittelbar vorausgegangenen Feststellungszeitpunkt und dem Zeitpunkt des Erwerbsvorganges (Stichtag) dergestalt geändert, dass nach den Vorschriften des Bewertungsgesetzes die Voraussetzungen für eine Wertfortschreibung oder eine Artfortschreibung oder spätestens durch den Erwerbsvorgang die Voraussetzungen für eine Nachfeststellung gegeben sind, so ist auf den Zeitpunkt des Erwerbsvorganges (Stichtag) ein besonderer Einheitswert unter sinngemäßer Anwendung der Grundsätze für Fortschreibungen oder Nachfeststellungen zu ermitteln; in den Fällen des Abs. 2 aber nur dann, wenn sich die Wertabweichung auch auf den Teil der wirtschaftlichen Einheit erstreckt.
+(4) Der Grundstückswert ist entweder
+- – als Summe des hochgerechneten (anteiligen) dreifachen Bodenwertes gemäß § 53 Abs. 2 des Bewertungsgesetzes 1955 – BewG. 1955, BGBl. Nr. 148/1955 in der jeweils geltenden Fassung, und des (anteiligen) Wertes des Gebäudes oder
+- – in Höhe eines von einem geeigneten Immobilienpreisspiegel abgeleiteten Wertes
+zu berechnen.
+Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundeskanzler unter Berücksichtigung der Grundsätze einer einfachen und sparsamen Verwaltung durch Verordnung sowohl die näheren Umstände und Modalitäten für die Hochrechnung des Bodenwertes und die Ermittlung des Gebäudewertes als auch den anzuwendenden Immobilienpreisspiegel samt Höhe eines Abschlages festzulegen.
+Weist ein Steuerschuldner nach, dass der gemeine Wert des Grundstückes im Zeitpunkt des Entstehens der Steuerschuld geringer ist als der nach der Verordnung ermittelte Grundstückswert, gilt der geringere gemeine Wert als Grundstückswert. Erfolgt dieser Nachweis durch Vorlage eines Schätzungsgutachtens, das von einem allgemein beeideten und gerichtlich zertifizierten Immobiliensachverständigen erstellt wurde, hat der von diesem festgestellte Wert die Vermutung der Richtigkeit für sich.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40254510","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 7","id":"NOR40269931","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Tarif**
 § 7. (1) 1. a) Ein Erwerb gilt als
     - – unentgeltlich, wenn die Gegenleistung nicht mehr als 30%,
     - – teilentgeltlich, wenn die Gegenleistung mehr als 30%, aber nicht mehr als 70%,
     - – entgeltlich, wenn die Gegenleistung mehr als 70%
-des Grundstückswertes beträgt.
+des Grundstückswertes gemäß § 6 Abs. 1 Z 2 beträgt.
   - b) Ein Erwerb gilt als unentgeltlich, wenn er durch Erbanfall, durch Vermächtnis, durch Erfüllung eines Pflichtteilsanspruchs, wenn die Leistung an Erfüllung Statt vor Beendigung des Verlassenschaftsverfahrens vereinbart wird, oder gemäß § 14 Abs. 1 Z 1 WEG erfolgt.
-  - c) Ein Erwerb unter Lebenden durch den in § 26a Abs. 1 Z 1 des Gerichtsgebührengesetzes, BGBl. Nr. 501/1984 in der geltenden Fassung, angeführten Personenkreis gilt als unentgeltlich.
+  - c) Ein Erwerb unter Lebenden durch den in § 26a Abs. 1 Z 1 des Gerichtsgebührengesetzes angeführten Personenkreis gilt als unentgeltlich.
   - d) Liegt eine Gegenleistung vor und ist ihre Höhe nicht zu ermitteln, gilt der Erwerbsvorgang als teilentgeltlich, wobei die Gegenleistung in Höhe von 50% des Grundstückswertes angenommen wird.
   - 2. a) Die Steuer beträgt beim unentgeltlichen Erwerb von Grundstücken
     - – für die ersten 250 000 Euro 0,5%,
     - – für die nächsten 150 000 Euro 2%,
     - – darüber hinaus 3,5%
-des Grundstückswertes.
+des Grundstückswertes gemäß § 6 Abs. 1 Z 2.
 Dies gilt auch bei teilentgeltlichen Erwerben, insoweit keine Gegenleistung zu erbringen ist; insoweit eine Gegenleistung zu erbringen ist, gilt Z 3.
 Folgende Erwerbsvorgänge eines Erwerbers innerhalb der letzten fünf Jahre sind durch Zusammenrechnung als Vorerwerbe für die Ermittlung des Steuersatzes zu berücksichtigen. Erwerbe von derselben Person an den Erwerber (vertikale Zusammenrechnung) sowie Erwerbe einer wirtschaftlichen Einheit oder Teile einer wirtschaftlichen Einheit – durch zwei oder mehrere Erwerbsvorgänge – durch den Erwerber (horizontale Zusammenrechnung), jeweils soweit die Steuer nach dieser Litera berechnet wurde. Dabei sind frühere Erwerbe mit ihrem früheren Wert anzusetzen. Für die Berechnung der Fünfjahresfrist ist jeweils auf den Zeitpunkt des Entstehens der Steuerschuld abzustellen. Werden Erwerbsvorgänge gleichzeitig verwirklicht, hat der Steuerschuldner die Reihenfolge für die Erfassung als Vorerwerb im Rahmen der Abgabenerklärung oder Selbstberechnung bekannt zu geben.
   - b) Bei Erwerben, die unter § 3 Abs. 1 Z 2 fallen, ist die Steuer nach lit. a zu berechnen, beträgt aber höchstens 0,5% vom Grundstückswert. Dies gilt auch bei teilentgeltlichen Erwerben, insoweit keine Gegenleistung zu erbringen ist; insoweit eine Gegenleistung zu erbringen ist, gilt Z 3. Im Fall einer Nacherhebung gemäß § 3 Abs. 1 Z 2 lit. f ist die Steuer ohne Begrenzung zu berechnen.
-  - c) Die Steuer beträgt bei Vorgängen gemäß § 1 Abs. 2a und 3 oder bei Vorgängen nach dem Umgründungssteuergesetz, wenn die Steuer nicht vom Einheitswert zu berechnen ist, 0,5%.
+  - c) Die Steuer beträgt bei Erwerben von Grundstücken gemäß § 6 Abs. 1 Z 2 auf Grund einer Umgründung im Sinne des Umgründungssteuergesetzes oder eines Vorganges gemäß § 1 Abs. 3
+    - – wenn das Grundstück zum Vermögen einer Immobiliengesellschaft (§ 4 Abs. 4) gehört und die Steuer vom gemeinen Wert zu berechnen ist 3,5%,
+    - – in allen übrigen Fällen 0,5%.
   - d) Die Steuer beträgt bei Erwerben, bei denen die Steuer gemäß § 4 Abs. 2 Z 1 und 2 vom Einheitswert zu berechnen ist, 2%.
 - 3. In allen übrigen Fällen beträgt die Steuer 3,5%.
 (2) Fällt bei unentgeltlichen oder teilentgeltlichen Erwerben durch eine privatrechtliche Stiftung oder durch eine damit vergleichbare Vermögensmasse eine Steuer gemäß Abs. 1 an, erhöht sich diese Steuer um 2,5% des Unterschiedsbetrages zwischen dem Grundstückswert und einer allfälligen Gegenleistung (Stiftungseingangssteueräquivalent).
@@ -179,7 +203,7 @@ Folgende Erwerbsvorgänge eines Erwerbers innerhalb der letzten fünf Jahre sind
 (4) Bei Erwerben durch Erbanfall entsteht die Steuerschuld mit der Rechtskraft des Beschlusses über die Einantwortung und bei Erwerben durch Vermächtnis mit Bestätigung des Verlassenschaftsgerichts gemäß § 182 Abs. 3 Außerstreitgesetz, BGBl. I Nr. 111/2003, in der jeweils geltenden Fassung.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40254511","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 9","id":"NOR40269932","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Steuerschuldner**
 § 9. Steuerschuldner sind
@@ -187,17 +211,16 @@ Folgende Erwerbsvorgänge eines Erwerbers innerhalb der letzten fünf Jahre sind
 - 2. beim Enteignungsverfahren und beim Zuschlag im Zwangsversteigerungsverfahren
 der Erwerber,
 - 2a. bei Erwerben gemäß § 1 Abs. 1 Z 4 jene Person, die das Kaufanbot annimmt und jene Person, die das Kaufanbot unmittelbar an diese Person übertragen hat,
-  - 3. a) bei der Änderung des Gesellschafterbestandes einer Personengesellschaft die Personengesellschaft,
-  - b) bei der Vereinigung von mindestens 95% der Anteile am Gesellschaftsvermögen oder einer Gesellschaft in der Hand des Erwerbers, derjenige in dessen Hand die Anteile vereinigt werden,
-  - c) bei der Vereinigung von mindestens 95% der Anteile am Gesellschaftsvermögen oder einer Gesellschaft in der Hand einer Unternehmensgruppe, die am Erwerbsvorgang Beteiligten.
+  - 3. a) bei der Änderung des Gesellschafterbestandes gemäß § 1 Abs. 3 Z 1 die Gesellschaft,
+  - b) bei der Vereinigung der Anteile gemäß § 1 Abs. 3 Z 2, derjenige, in dessen Hand die Anteile vereinigt werden.
 - 4. bei allen übrigen Erwerbsvorgängen
 die am Erwerbsvorgang beteiligten Personen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40254512","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 10","id":"NOR40269933","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Abgabenerklärung**
-§ 10. (1) Erwerbsvorgänge, die diesem Bundesgesetz unterliegen, sind bis zum 15. Tag des auf den Kalendermonat, in dem die Steuerschuld entstanden ist, zweitfolgenden Monats beim Finanzamt Österreich mit einer Abgabenerklärung anzuzeigen; die Abgabenerklärung hat die Sozialversicherungsnummer oder Steuernummer der am Erwerbsvorgang Beteiligten zu enthalten. Hierzu sind die in § 9 genannten Personen sowie die Notare, Rechtsanwälte und sonstigen Bevollmächtigten, die beim Erwerb des Grundstückes oder bei Errichtung der Vertragsurkunde über den Erwerb mitgewirkt haben, zur ungeteilten Hand verpflichtet. Sind Erwerbsvorgänge von der Besteuerung ausgenommen, ist die Abgabenerklärung bis zum 15. Tag des auf den Kalendermonat, in dem die Steuerschuld entstanden wäre, zweitfolgenden Monats vorzulegen; in den Fällen des § 3 Abs. 1 Z 1 lit. b ist keine Abgabenerklärung vorzulegen. Ist über den Erwerbsvorgang eine Schrift (Urkunde, Beschluss, usw.) ausgefertigt worden, so ist sie unter Angabe des im automationsunterstützten Verfahren vergebenen Ordnungsbegriffes (Erfassungsnummer) dem Finanzamt Österreich in Abschrift zu übermitteln. Diese Verpflichtungen entfallen insgesamt bei Erwerbsvorgängen, für die gemäß § 11 eine Selbstberechnung der Steuer erfolgt.
+§ 10. (1) Erwerbsvorgänge, die diesem Bundesgesetz unterliegen, sind bis zum 15. Tag des auf den Kalendermonat, in dem die Steuerschuld entstanden ist, zweitfolgenden Monats beim Finanzamt Österreich mit einer Abgabenerklärung anzuzeigen; die Abgabenerklärung hat die Sozialversicherungsnummer oder Steuernummer der am Erwerbsvorgang Beteiligten zu enthalten. Hierzu sind die in § 9 genannten Personen sowie die Notare, Rechtsanwälte und sonstigen Bevollmächtigten, die beim Erwerb des Grundstückes oder bei Errichtung der Vertragsurkunde über den Erwerb eines Grundstückes oder bei Übertragungen von Anteilen mitgewirkt haben, zur ungeteilten Hand verpflichtet. Sind Erwerbsvorgänge von der Besteuerung ausgenommen, ist die Abgabenerklärung bis zum 15. Tag des auf den Kalendermonat, in dem die Steuerschuld entstanden wäre, zweitfolgenden Monats vorzulegen; in den Fällen des § 3 Abs. 1 Z 1 lit. b ist keine Abgabenerklärung vorzulegen. Ist über den Erwerbsvorgang eine Schrift (Urkunde, Beschluss, usw.) ausgefertigt worden, so ist sie unter Angabe des im automationsunterstützten Verfahren vergebenen Ordnungsbegriffes (Erfassungsnummer) dem Finanzamt Österreich in Abschrift zu übermitteln. Diese Verpflichtungen entfallen insgesamt bei Erwerbsvorgängen, für die gemäß § 11 eine Selbstberechnung der Steuer erfolgt.
 (1a) Abweichend von Abs. 1 sind Erwerbsvorgänge, welche nicht nach einem inländischen Verlassenschaftsverfahren und unter Vorlage eines gültigen Europäischen Nachlasszeugnisses gemäß Verordnung (EU) Nr. 650/2012 über die Zuständigkeit, das anzuwendende Recht, die Anerkennung und Vollstreckung von Entscheidungen und die Annahme und Vollstreckung öffentlicher Urkunden in Erbsachen sowie zur Einführung eines Europäischen Nachlasszeugnisses, ABl. Nr. L 201 vom 27.07.2012 S. 107, in der Fassung der Berichtigung ABl. Nr. L 363 vom 18.12.2014 S. 186, nachgewiesen werden, bis zum 15. Tag des auf den Kalendermonat, in dem das Europäische Nachlasszeugnis ausgestellt wurde, zweitfolgenden Monats beim Finanzamt Österreich mit einer Abgabenerklärung anzuzeigen.
 (2) Die Abgabenerklärung ist durch einen Parteienvertreter im Sinne des § 11 vorzulegen und elektronisch zu übermitteln. In den Fällen des § 3 Abs. 1 Z 4 und 5 kann die Abgabenerklärung auch durch die in § 9 genannten Personen vorgelegt und elektronisch übermittelt werden. Ist über den in der elektronischen Abgabenerklärung enthaltenen Erwerbsvorgang eine Urkunde errichtet worden, die in ein durch Bundesgesetz vorgesehenes Urkundenarchiv aufgenommen wurde, so ist der Abgabenbehörde der Zugriffscode zu dieser Urkunde bekannt zu geben. Die Abgabenbehörden sind berechtigt, auf diese Urkunden lesend zuzugreifen. Abweichend von Abs. 1 ist die Schrift nur über Verlangen der Abgabenbehörde vorzulegen; auf der Schrift ist der im automationsunterstützten Verfahren vergebene Ordnungsbegriff (Erfassungsnummer) anzugeben. Der Bundesminister für Finanzen wird ermächtigt, die Übermittlung der elektronischen Abgabenerklärung mit Verordnung näher zu regeln.
 (3) Eine Abgabenerklärung (Abs. 1) ist bis zum 15. Tag des auf den Kalendermonat, in dem die Leistung gewährt wird, zweitfolgenden Monats jedenfalls dann vorzulegen, wenn
@@ -214,16 +237,16 @@ die am Erwerbsvorgang beteiligten Personen.
 (3) Der Steuerschuldner hat dem selbstberechnenden Parteienvertreter die Grundlagen für die Selbstberechnung anzugeben und deren Richtigkeit und Vollständigkeit schriftlich zu bestätigen. Entsprechen die der Selbstberechnung zugrundeliegenden Angaben nicht den tatsächlichen Gegebenheiten, haben die in § 9 genannten Personen die Verpflichtungen des § 10 zu erfüllen; § 10 Abs. 1 letzter Satz ist nicht anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40162268","since":"2014-05-31","amended_by":"BGBl. I Nr. 36/2014"} -->
+<!-- {"label":"§ 12","id":"NOR40269934","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Selbstberechnungserklärung**
-§ 12. Der Parteienvertreter ist befugt, gegenüber dem Grundbuchsgericht je Erwerbsvorgang elektronisch zu erklären, dass eine Selbstberechnung gemäß § 11 vorgenommen worden ist und die Grunderwerbsteuer sowie die Eintragungsgebühr nach dem Gerichtsgebührengesetz – GGG, BGBl. Nr. 501/1984 in der jeweils geltenden Fassung, soweit das GGG die gemeinsame Entrichtung mit der Grunderwerbsteuer vorsieht, gemäß § 13 abgeführt werden. Die nähere Regelung betreffend die Form, den Inhalt und den elektronischen Übermittlungsweg der Selbstberechnungserklärung wird einer Verordnung des Bundesministers für Finanzen im Einvernehmen mit dem Bundesminister für Justiz vorbehalten.
+§ 12. Der Parteienvertreter ist befugt, gegenüber dem Grundbuchsgericht je Erwerbsvorgang elektronisch zu erklären, dass eine Selbstberechnung gemäß § 11 vorgenommen worden ist und die Grunderwerbsteuer sowie die Eintragungsgebühr nach dem Gerichtsgebührengesetz, soweit dieses die gemeinsame Entrichtung mit der Grunderwerbsteuer vorsieht, gemäß § 13 abgeführt werden. Die nähere Regelung betreffend die Form, den Inhalt und den elektronischen Übermittlungsweg der Selbstberechnungserklärung wird einer Verordnung des Bundesministers für Finanzen im Einvernehmen mit dem Bundesminister für Justiz vorbehalten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40254514","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 13","id":"NOR40269935","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Erhebung der Steuer bei Selbstberechnung**
-§ 13. (1) Parteienvertreter haben für Erwerbsvorgänge, für die sie eine Selbstberechnung vornehmen, spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat (Anmeldungszeitraum), in dem die Selbstberechnung erfolgt, zweitfolgenden Kalendermonats eine Anmeldung über die selbst berechneten Erwerbsvorgänge beim Finanzamt Österreich vorzulegen; die Anmeldung hat die Sozialversicherungsnummer oder Steuernummer der am Erwerbsvorgang Beteiligten zu enthalten. Die Selbstberechnung und Anmeldung hat elektronisch zu erfolgen. Ist über einen der in der elektronischen Anmeldung enthaltenen Erwerbsvorgänge eine Urkunde errichtet worden, die in ein durch Bundesgesetz vorgesehenes Urkundenarchiv aufgenommen wurde, so ist der Abgabenbehörde der Zugriffscode zu dieser Urkunde bekannt zu geben. Die Abgabenbehörden sind berechtigt, auf diese Urkunde lesend zuzugreifen. Der Bundesminister für Finanzen wird ermächtigt, die elektronische Selbstberechnung und Anmeldung durch Verordnung näher zu regeln, soweit sich die Regelungen auf die gerichtlichen Eintragungsgebühren und die elektronische Übermittlung der Daten an die Justiz beziehen, im Einvernehmen mit dem Bundesminister für Justiz. Aus der Anmeldung muss sich ergeben, für welchen Steuerschuldner in welchem Ausmaß die Steuer und – nach Maßgabe der Bestimmungen im GGG – die Eintragungsgebühren nach dem GGG selbst berechnet und entrichtet wurden. Im Zweifel ist bei den betreffenden Steuerschuldnern eine verhältnismäßige Entrichtung anzunehmen. Die Anmeldung gilt als Abgabenerklärung.
+§ 13. (1) Parteienvertreter haben für Erwerbsvorgänge, für die sie eine Selbstberechnung vornehmen, spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat (Anmeldungszeitraum), in dem die Selbstberechnung erfolgt, zweitfolgenden Kalendermonats eine Anmeldung über die selbst berechneten Erwerbsvorgänge beim Finanzamt Österreich vorzulegen; die Anmeldung hat die Sozialversicherungsnummer oder Steuernummer der am Erwerbsvorgang Beteiligten zu enthalten. Die Selbstberechnung und Anmeldung hat elektronisch zu erfolgen. Ist über einen der in der elektronischen Anmeldung enthaltenen Erwerbsvorgänge eine Urkunde errichtet worden, die in ein durch Bundesgesetz vorgesehenes Urkundenarchiv aufgenommen wurde, so ist der Abgabenbehörde der Zugriffscode zu dieser Urkunde bekannt zu geben. Die Abgabenbehörden sind berechtigt, auf diese Urkunde lesend zuzugreifen. Der Bundesminister für Finanzen wird ermächtigt, die elektronische Selbstberechnung und Anmeldung durch Verordnung näher zu regeln, soweit sich die Regelungen auf die gerichtlichen Eintragungsgebühren und die elektronische Übermittlung der Daten an die Justiz beziehen, im Einvernehmen mit dem Bundesminister für Justiz. Aus der Anmeldung muss sich ergeben, für welchen Steuerschuldner in welchem Ausmaß die Steuer und – nach Maßgabe der Bestimmungen im Gerichtsgebührengesetz – die Eintragungsgebühren nach dem Gerichtsgebührengesetz selbst berechnet und entrichtet wurden. Im Zweifel ist bei den betreffenden Steuerschuldnern eine verhältnismäßige Entrichtung anzunehmen. Die Anmeldung gilt als Abgabenerklärung.
 (2) Ist über den Erwerbsvorgang eine Schrift errichtet worden, so ist darauf der Umstand der Selbstberechnung und der im automationsunterstützten Verfahren vergebene Ordnungsbegriff (Erfassungsnummer) zu vermerken. Ist die Anbringung des Vermerkes auf einer elektronischen Urkunde selbst nicht möglich, muss abweichend davon die erfolgte Selbstberechnung, die Steuernummer des Parteienvertreters, der im automationsunterstützten Verfahren vergebene Ordnungsbegriff (Erfassungsnummer) und die Höhe der selbst berechneten Steuer in einer Beilage zur elektronischen Urkunde dokumentiert sein.
 (3) Ein gemäß § 201 BAO festgesetzter Steuerbetrag hat den im Abs. 1 genannten Fälligkeitstag. Die selbstzuberechnende Steuer ist spätestens am Fälligkeitstag zu entrichten.
 (4) Die Parteienvertreter haften für die Entrichtung der selbstberechneten Steuer.
@@ -236,10 +259,11 @@ die am Erwerbsvorgang beteiligten Personen.
 (2) Das Finanzamt Österreich ist befugt, Prüfungen hinsichtlich sämtlicher in der Anmeldung enthaltenen Angaben durchzuführen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40218873","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 16","id":"NOR40269936","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Mitteilungspflicht**
-§ 16. Stellt sich die Unrichtigkeit der Bemessungsgrundlage für die Selbstberechnung bei der Grunderwerbsteuer heraus, hat das Finanzamt Österreich ohne unnötigen Aufschub dem Grundbuchsgericht in elektronischer Form die richtige Bemessungsgrundlage mitzuteilen. Die nähere Regelung betreffend die Form, den Inhalt und den elektronischen Übermittlungsweg der Selbstberechnungserklärung wird einer Verordnung des Bundesministers für Finanzen im Einvernehmen mit dem Bundesminister für Justiz vorbehalten.
+§ 16. (1) Stellt sich die Unrichtigkeit der Bemessungsgrundlage für die Selbstberechnung bei der Grunderwerbsteuer heraus, hat das Finanzamt Österreich ohne unnötigen Aufschub dem Grundbuchsgericht in elektronischer Form die richtige Bemessungsgrundlage mitzuteilen. Die nähere Regelung betreffend die Form, den Inhalt und den elektronischen Übermittlungsweg der Selbstberechnungserklärung wird einer Verordnung des Bundesministers für Finanzen im Einvernehmen mit dem Bundesminister für Justiz vorbehalten.
+(2) Wird die Finanzmarktaufsichtsbehörde (FMA) über den Erwerb oder die Veräußerung eines Anteils an den Stimmrechten gemäß § 130 BörseG 2018, in der jeweils geltenden Fassung, in einem Ausmaß von mindestens 75% unterrichtet, hat sie diesen Umstand dem Finanzamt Österreich ohne unnötigen Aufschub elektronisch mitzuteilen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40105821","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
@@ -258,7 +282,7 @@ die am Erwerbsvorgang beteiligten Personen.
 (5) Anträge nach Abs. 1 bis 4 sind bis zum Ablauf des fünften Kalenderjahres zu stellen, das auf das Jahr folgt, in dem das den Anspruch auf Nichtfestsetzung oder Abänderung der Steuer begründende Ereignis eingetreten ist. Die Frist endet keinesfalls jedoch vor Ablauf eines Jahres nach Wirksamwerden der Festsetzung.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40269400","since":"2025-05-31","amended_by":"BGBl. I Nr. 20/2025"} -->
+<!-- {"label":"§ 18","id":"NOR40269937","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Übergangsbestimmungen und Aufhebung bisheriger Rechtsvorschriften**
 § 18. (1) Die Bestimmungen dieses Bundesgesetzes sind auf alle Erwerbsvorgänge anzuwenden, die nach dem 30. Juni 1987 verwirklicht werden. Andere Rechtsvorschriften, die eine Grunderwerbsteuerbefreiung vorsehen, sind für Erwerbsvorgänge, die nach dem 30. Juni 1987 verwirklicht werden, nicht mehr anzuwenden. Die auf völkerrechtlichen Verträgen beruhenden sowie internationalen Organisationen eingeräumten grunderwerbsteuerlichen Begünstigungen bleiben unberührt. Die in den §§ 2 und 10 des Strukturverbesserungsgesetzes, BGBl. Nr. 69/1969, in der jeweils geltenden Fassung, enthaltenen Grunderwerbsteuerbefreiungen finden auf Erwerbsvorgänge Anwendung, bei welchen die der Verschmelzung oder Einbringung zugrunde zu legende Bilanz der übertragenden Gesellschaft oder des Einbringenden auf einen Zeitpunkt aufgestellt ist, der vor dem 1. Juli 1987 liegt.
@@ -292,7 +316,10 @@ Bei Schenkungsverträgen auf den Todesfall, die teils entgeltlich und teils unen
 - 2. § 3 Abs. 1 Z 4 mit 1. Jänner 2020.
 (2u) § 9 Z 2a, § 10 Abs. 1a sowie § 11 Abs. 2 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023, treten mit 1. Jänner 2024 in Kraft und sind erstmals auf Erwerbsvorgänge anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2023 entsteht oder entstehen würde. § 3 Abs. 1 Z 3, § 7 Abs. 1 Z 2 lit. a, § 11 Abs. 1 und § 13 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 (2v) § 7 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2025 tritt mit 1. Jänner 2026 in Kraft und ist erstmals auf Erwerbsvorgänge anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2025 entsteht.
-(3) Wird in anderen bundesgesetzlichen Vorschriften auf Bestimmungen des Grunderwerbsteuergesetzes 1955, BGBl. Nr. 140, zuletzt geändert durch die Kundmachung BGBl. Nr. 175/1987, verwiesen, bezieht sich diese Verweisung bei Erwerbsvorgängen, die nach dem 30. Juni 1987 verwirklicht werden, auf die entsprechenden Bestimmungen dieses Bundesgesetzes.
+(2w) § 1 Abs. 3 bis 5, § 3 Abs. 1 Z 2a, § 4 samt Überschrift, § 6 Abs. 1 und 4 samt Überschrift sowie § 7 Abs. 1 Z 1 lit. a und c, Z 2 lit. a und c, § 9 Z 3, § 10 Abs. 1, § 12, § 13 Abs. 1, § 16 sowie § 18 Abs. 3, jeweils in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit 1. Juli 2025 in Kraft und sind erstmals auf Erwerbsvorgänge anzuwenden, für die die Steuerschuld nach Ablauf des 30. Juni 2025 entsteht oder entstehen würde. § 1 Abs. 2a, in der Fassung BGBl. I Nr. 110/2023, tritt mit Ablauf des 30. Juni 2025 außer Kraft und ist nicht mehr auf Erwerbsvorgänge anzuwenden, für die die Steuerschuld nach Ablauf des 30. Juni 2025 entstehen würde.
+Durch das Inkrafttreten des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, wird kein Erwerbsvorgang verwirklicht. Werden am 30. Juni 2025 mindestens 75% der Anteile am Gesellschaftsvermögen oder an der Gesellschaft in der Hand einer Person gehalten, ist § 1 Abs. 3 Z 2 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, auch auf Rechtsvorgänge anzuwenden, sofern dadurch das Beteiligungsausmaß verändert wird, aber nicht unter 75% sinkt und bezogen auf diese Anteile nicht bereits ein Tatbestand des § 1 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, oder des § 1 Abs. 2a und 3 in der Fassung des Bundesgesetzes vor Inkrafttreten des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, erfüllt wurde.
+Für Änderungen des Gesellschafterbestandes einer grundstücksbesitzenden Personengesellschaften vor dem 1. Juli 2025 ist der Fünfjahreszeitraum gemäß § 1 Abs. 2a, in der Fassung BGBl. I Nr. 110/2023 weiter anzuwenden. Änderungen des Gesellschafterbestandes einer grundstücksbesitzenden Kapitalgesellschaft, die vor dem 1. Juli 2025 erfolgten, sind bei Vorgängen im Sinne des § 1 Abs. 3 Z 1 nicht zu berücksichtigen. Werden Anteile am Gesellschaftsvermögen oder an der Gesellschaft, die bereits am 31. Dezember 2015 treuhändig gehalten wurden, nach diesem Tag an den Treugeber übertragen, ist § 1 Abs. 3 Z 7 nicht anzuwenden. Erwerbsvorgänge im Sinne des § 1 Abs. 2a in der Fassung des Bundesgesetzes vor Inkrafttreten des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025 gelten für Zwecke des § 1 Abs. 5 als Vorgänge im Sinne des § 1 Abs. 3 Z 1, jeweils in der Fassung des Budgetbegleitgesetzes 2025, BGBI. I Nr. 25/2025.
+(3) Wird in anderen bundesgesetzlichen Vorschriften auf Bestimmungen des Grunderwerbsteuergesetzes 1955, BGBl. Nr. 140, zuletzt geändert durch die Kundmachung BGBl. Nr. 175/1987, verwiesen, bezieht sich diese Verweisung bei Erwerbsvorgängen, die nach dem 30. Juni 1987 verwirklicht werden, auf die entsprechenden Bestimmungen dieses Bundesgesetzes. Soweit in diesem Bundesgesetz auf das Gerichtsgebührengesetz (GGG), BGBl. Nr. 501/1984, verwiesen wird, ist dieses in der jeweils geltenden Fassung anzuwenden.
 (4) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## Art. 1
