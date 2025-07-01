@@ -1149,6 +1149,7 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 (184) § 17 sowie § 46 und § 46a jeweils samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2024 treten mit 1. Juli 2025 in Kraft. § 1 Abs. 2, § 12 Abs. 3, § 18 Abs. 7 Z 3, § 19 Abs. 1 sowie § 55 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2024 treten mit 1. Juli 2024 in Kraft.
 (185) § 81 Abs. 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 tritt rückwirkend mit 1. Jänner 2024 in Kraft.
 (186) § 81 Abs. 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 tritt mit 1. April 2025 in Kraft.
+(187) § 1 Abs. 2 lit. d, Abs. 4 und 5, § 1a samt Überschrift, § 4 Abs. 1, § 5, § 12 Abs. 1, 2, 3 lit. g, 6, 9 und 10, § 36a Abs. 1, § 39b Abs. 6, § 42 Abs. 2 und § 81 Abs. 20 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit 1. Jänner 2026 in Kraft; gleichzeitig treten § 1 Abs. 1 lit. f sowie § 12 Abs. 2a und Abs. 3 lit. h außer Kraft. § 42 Abs. 1 und 5 in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 2027 in Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40268880","since":"2025-03-19","amended_by":"BGBl. I Nr. 7/2025"} -->
