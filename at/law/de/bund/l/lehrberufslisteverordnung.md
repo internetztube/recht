@@ -45,7 +45,7 @@ language_status: "official"
 (13) Die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 376/2024 tritt mit 1. Juli 2025 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40262851","since":"2024-07-01","amended_by":"BGBl. II Nr. 179/2024"} -->
+<!-- {"label":"Anl. 1","id":"NOR40270318","since":"2025-07-01","amended_by":"BGBl. II Nr. 133/2025"} -->
 
 **Anlage 1 (Lehrberufsliste zu § 1)**
 | Lehrberuf | Lehrzeit in Jahren | Verwandter Lehrberuf | Anrechnung der Lehrzeit auf den verwandten Lehrberuf |
@@ -81,7 +81,7 @@ language_status: "official"
 | Mobilitätsservice | 1. | voll |
 | Personaldienstleistung | 1. | voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent/Reisebüroassistentin | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. 2. | voll voll |
 | Speditionslogistik | 1. 2. | voll voll |
 | Sportadministrator/Sportadministratorin | 1. 2. | voll voll |
@@ -92,7 +92,7 @@ language_status: "official"
 | Bahnreise- und Mobilitätsservice | 1. | voll |
 | Bankkaufmann/Bankkauffrau | 1. 2. | voll voll |
 | Betriebsdienstleister/Betriebsdienstleisterin | 1. | voll |
-| Betriebslogistikkaufmann/ Betriebslogistikkauffrau | 1. | voll |
+| Betriebslogistikkaufmann/ Betriebslogistikkauffrau | 1. | Voll |
 | Buch- und Medienwirtschaft – Buch- und Musikalienhandel | 1. | voll |
 | Buch- und Medienwirtschaft – Buch- und Pressegroßhandel | 1. | voll |
 | Buch- und Medienwirtschaft – Verlag | 1. | voll |
@@ -117,7 +117,7 @@ language_status: "official"
 | Mobilitätsservice | 1. | voll |
 | Personaldienstleistung | 1. 2. | voll voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent/Reisebüroassistentin | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. | voll |
 | Speditionslogistik | 1. | voll |
 | Sportadministrator/Sportadministratorin | 1. 2. | voll voll |
@@ -158,7 +158,7 @@ language_status: "official"
 | Mobilitätsservice | 1. 2. 3. | voll voll voll |
 | Personaldienstleistung | 1. | voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent/ Reisebüroassistentin | 1. 2. | voll voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. 2. | voll voll |
 | Speditionskaufmann/ Speditionskauffrau | 1. 2. | voll voll |
 | Speditionslogistik | 1. 2. | voll voll |
 | Sportadministrator/ Sportadministratorin | 1. | voll |
@@ -194,7 +194,7 @@ language_status: "official"
 | Mobilitätsservice | 1. | voll |
 | Personaldienstleistung | 1. 2. | voll voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent/Reisebüroassistentin | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. | voll |
 | Speditionslogistik | 1. | voll |
 | Sportadministrator/Sportadministratorin | 1. 2. | voll voll |
@@ -222,17 +222,13 @@ language_status: "official"
 | Bekleidungsfertiger/ Bekleidungsfertigerin | 2 | Bekleidungsgestaltung | 1. 2. | voll voll |
 | Bekleidungsgestaltung | 3 bzw. 3,5 | Bekleidungsfertiger/Bekleidungsfertigerin | 1. 2. | voll voll |
 | Berufsfotografie | 3,5 | Foto- und Multimediakaufmann/Foto- und Multimediakauffrau | 1. | voll |
-| Medienfachmann/Medienfachfrau | 1. | voll |
+| Medienfachkraft | 1. | voll |
 | Reprografie | 1. | voll |
 | Berufskraftfahrer/ Berufskraftfahrerin | 3 | Kraftfahrzeugtechnik | 1. | voll |
 | Land- und Baumaschinentechnik | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. 2. | voll 1.Hälf-te voll |
 | Beschriftungsdesign und Werbetechnik | 3 | Lackiertechnik | 1. | voll |
-| Malerin und Beschichtungstechniker/Malerin und Beschichtungstechnikerin |
-| – Schwerpunkt Dekormaltechnik | 1. | voll |
-| – Schwerpunkt Funktionsbeschichtungen | 1. | voll |
-| – Schwerpunkt Historische Maltechnik | 1. | voll |
-| – Schwerpunkt Korrosionsschutz | 1. | voll |
+| Maler- und Beschichtungstechnik | 1. | voll |
 | Vergolden und Staffieren | 1. | voll |
 | Betonbau | 3 | Bautechnische Assistenz | 1. | voll |
 | Betonbauspezialist/Betonbauspezialistin | 1. 2. 3. | voll voll voll |
@@ -303,7 +299,7 @@ language_status: "official"
 | Mobilitätsservice | 1. 2. | voll voll |
 | Personaldienstleistung | 1. 2. | voll voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent/Reisebüroassistentin | 1. 2. | voll voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. 2. | voll voll |
 | Speditionskaufmann/Speditionskauffrau | 1. | voll |
 | Speditionslogistik | 1. | voll |
 | Sportadministrator/Sportadministratorin | 1. 2. | voll voll |
@@ -316,6 +312,7 @@ language_status: "official"
 | Bahnreise- und Mobilitätsservice | 1. | voll |
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 | Betriebsdienstleister/Betriebsdienstleisterin | 1. 2. | voll voll |
+| Brief- und Paketlogistik | 1. | voll |
 | Buch- und Medienwirtschaft – Buch- und Musikalienhandel | 1. 2. | voll voll |
 | Buch- und Medienwirtschaft – Buch- und Pressegroßhandel | 1. 2. | voll voll |
 | Buch- und Medienwirtschaft – Verlag | 1. 2. | voll voll |
@@ -338,7 +335,7 @@ language_status: "official"
 | Mobilitätsservice | 1. | voll |
 | Personaldienstleistung | 1. | voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent/Reisebüroassistentin | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. 2. | voll voll |
 | Speditionslogistik | 1. 2. | voll voll |
 | Sportadministrator/Sportadministratorin | 1. | voll |
@@ -350,6 +347,7 @@ language_status: "official"
 | Binnenschifffahrt | 3 | – | – |
 | Blechblasinstrumenten-erzeugung | 3 | – | – |
 | Bodenleger/ Bodenlegerin | 3 | Hochbau | 1. | voll |
+| Maler- und Beschichtungstechnik | 1. | voll |
 | Tapezierer und Dekorateur/ Tapeziererin und Dekorateurin | 1. | voll |
 | Bootbauer/Bootbauerin | 3 | Faserverbundtechnik | 1. | voll |
 | Kunststoffverfahrenstechnik | 1. | voll |
@@ -363,9 +361,11 @@ language_status: "official"
 | Lebensmitteltechnik | 1. | voll |
 | Milchtechnologie | 1. | voll |
 | Prozesstechnik | 1. | voll |
+| Brief- und Paketlogistik (Ausbildungsversuch) | 3 | Betriebslogistikkaufmann/ Betriebslogistikkauffrau | 1. | voll |
+| Speditionslogistik | 1. | voll |
 | Brunnen- und Grundbau | 3 | Betonbau | 1. | voll |
 | Hochbau | 1. | voll |
-| Straßenerhaltungsfachmann/ Straßenerhaltungsfachfrau | 1. | voll |
+| Straßenerhaltungsfachkraft | 1. | voll |
 | Tiefbau | 1. | voll |
 | Tiefbauspezialist/Tiefbauspezialistin – Siedlungswasserbau – Baumaschinenbetrieb | 1. | voll |
 | Buch- und Medienwirtschaft – Buch- und Musikalienhandel | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. 2. 3. | voll voll voll |
@@ -397,7 +397,7 @@ language_status: "official"
 | Mobilitätsservice | 1. | voll |
 | Personaldienstleistung | 1. | voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent/Reisebüroassistentin | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. 2. | voll voll |
 | Speditionslogistik | 1. 2. | voll voll |
 | Sportadministrator/Sportadministratorin | 1. 2. | voll voll |
@@ -434,7 +434,7 @@ language_status: "official"
 | Mobilitätsservice | 1. | voll |
 | Personaldienstleistung | 1. | voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent/Reisebüroassistentin | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. 2. | voll voll |
 | Speditionslogistik | 1. 2. | voll voll |
 | Sportadministrator/Sportadministratorin | 1. 2. | voll voll |
@@ -471,7 +471,7 @@ language_status: "official"
 | Mobilitätsservice | 1. | voll |
 | Personaldienstleistung | 1. | voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. 2. | voll voll |
 | Speditionslogistik | 1. 2. | voll voll |
 | Sportadministrator/Sportadministratorin | 1. 2. | voll voll |
@@ -516,7 +516,7 @@ language_status: "official"
 | Mobilitätsservice | 1. | voll |
 | Personaldienstleistung | 1. 2. | voll voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. | voll |
 | Speditionslogistik | 1. | voll |
 | Sportadministrator/Sportadministratorin | 1. 2. | voll voll |
@@ -570,7 +570,7 @@ language_status: "official"
 | Personaldienstleistung | 1. | voll |
 | Pharmatechnologie | 1. | voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. 2. | voll voll |
-| Reisebüroassistent/ Reisebüroassistentin | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. | voll |
 | Speditionslogistik | 1. | voll |
 | Sportadministrator/Sportadministratorin | 1. | voll |
@@ -579,7 +579,7 @@ language_status: "official"
 | Verwaltungsassistent/Verwaltungsassistentin | 1. | voll |
 | Waffen- und Munitionshändler/Waffen- und Munitionshändlerin | 1. | voll |
 | Drucktechnik | 3,5 | Buchbindetechnik und Postpresstechnologie | 1. | voll |
-| Druckvorstufentechnik | 3,5 | Medienfachmann/Medienfachfrau | 1. | voll |
+| Druckvorstufentechnik | 3,5 | Medienfachkraft | 1. | voll |
 | Reprografie | 1. | voll |
 | E-Commerce-Kaufmann/ E-Commerce-Kauffrau | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. 2. | voll voll |
@@ -608,12 +608,12 @@ language_status: "official"
 | Immobilienkaufmann/Immobilienkauffrau | 1. | voll |
 | Industriekaufmann/Industriekauffrau | 1. 2. | voll voll |
 | Kanzleiassistent/Kanzleiassistentin | 1. | voll |
-| Medienfachmann/Medienfachfrau – – SP Webdevelopment und audiovisuelle Medien (Audio, Video und Animation) – SP Grafik, Print, Publishing und audiovisuelle Medien (Audio, Video und Animation) – SP Online-Marketing – SP Agenturdienstleistungen | 1. 1. 1. 1. | voll voll voll voll |
+| Medienfachkraft | 1. | voll |
 | Medizinproduktekaufmann/ Medizinproduktekauffrau | 1. | voll |
 | Mobilitätsservice | 1. | voll |
 | Personaldienstleistung | 1. | voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent/Reisebüroassistentin | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. | voll |
 | Speditionslogistik | 1. | voll |
 | Sportadministrator/Sportadministratorin | 1. | voll |
@@ -644,7 +644,7 @@ language_status: "official"
 | Medizinproduktekaufmann/ Medizinproduktekauffrau | 1. | voll |
 | Personaldienstleistung | 1. 2. | voll voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent/Reisebüroassistentin | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. | voll |
 | Sportadministrator/Sportadministratorin | 1. | voll |
 | Versicherungskaufmann/ Versicherungskauffrau | 1. | voll |
@@ -679,7 +679,7 @@ language_status: "official"
 | Mobilitätsservice | 1. | voll |
 | Personaldienstleistung | 1. | voll |
 | Pharmazeutisch- kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. 2. | voll voll |
 | Speditionslogistik | 1. 2. | voll voll |
 | Sportadministrator/Sportadministratorin | 1. 2. | voll voll |
@@ -715,7 +715,7 @@ language_status: "official"
 | Mobilitätsservice | 1. | voll |
 | Personaldienstleistung | 1. | voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent/ Reisebüroassistentin | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. | voll |
 | Speditionslogistik | 1. | voll |
 | Sportadministrator/Sportadministratorin | 1. | voll |
@@ -783,7 +783,7 @@ language_status: "official"
 | Mobilitätsservice | 1. | voll |
 | Personaldienstleistung | 1. | voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent/Reisebüroassistentin | 1. 2. | voll voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. 2. | voll voll |
 | Speditionskaufmann/Speditionskauffrau | 1. | voll |
 | Speditionslogistik | 1. | voll |
 | Sportadministrator/Sportadministratorin | 1. 2. | voll voll |
@@ -792,6 +792,12 @@ language_status: "official"
 | Versicherungskaufmann/ Versicherungskauffrau | 1. 2. | voll voll |
 | Verwaltungsassistent/Verwaltungsassistentin | 1. 2. | voll voll |
 | Waffen- und Munitionshändler/Waffen- und Munitionshändlerin | 1. | voll |
+| Fachkraft für vegetarische Kulinarik (Ausbildungsversuch) | 3 | Gastronomiefachmann/ Gastronomiefachfrau | 1. | voll |
+| Hotel- und Restaurantfachmann/ Hotel- und Restaurantfachfrau | 1. | voll |
+| Koch/ Köchin | 1. | voll |
+| Konditorei (Zuckerbäckerei) | 1. | voll |
+| Restaurantfachmann/ Restaurantfachfrau | 1. | voll |
+| Systemgastronomiefachkraft | 1. | voll |
 | Fahrradmechatronik (Ausbildungsversuch) | 3 | Kraftfahrzeugtechnik | 1. | voll |
 | Land- und Baumaschinentechnik | 1. | voll |
 | Mechatronik | 1. | voll |
@@ -863,7 +869,7 @@ language_status: "official"
 | Mobilitätsservice | 1. | voll |
 | Personaldienstleistung | 1. 2. | voll voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent/Reisebüroassistentin | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. | voll |
 | Speditionslogistik | 1. | voll |
 | Sportadministrator/Sportadministratorin | 1. 2. | voll voll |
@@ -895,7 +901,7 @@ language_status: "official"
 | Mobilitätsservice | 1. | voll |
 | Personaldienstleistung | 1. 2. | voll voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent/ Reisebüroassistentin | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. | voll |
 | Speditionslogistik | 1. | voll |
 | Sportadministrator/Sportadministratorin | 1. 2. | voll voll |
@@ -941,7 +947,7 @@ language_status: "official"
 | Medizinproduktekaufmann/ Medizinproduktekauffrau | 1. 2. | voll voll |
 | Personaldienstleistung | 1. | voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent/Reisebüroassistentin | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. | voll |
 | Sportadministrator/Sportadministratorin | 1. | voll |
 | Versicherungskaufmann/ Versicherungskauffrau | 1. | voll |
@@ -960,8 +966,9 @@ language_status: "official"
 | Forsttechnik | 1. | voll |
 | Friedhofs- und Ziergärtner/Friedhofs- und Ziergärtnerin | 1. 2. | voll voll |
 | Klimagärtnerin/ Klimagärtner | 1. 2. 3. | voll voll voll |
-| Straßenerhaltungsfachmann/ Straßenerhaltungsfachfrau | 1. | voll |
-| Gastronomiefachmann/ Gastronomiefachfrau | 4 | Fleischverarbeitung | 1. | voll |
+| Straßenerhaltungsfachkraft | 1. | voll |
+| Gastronomiefachmann/ Gastronomiefachfrau | 4 | Fachkraft für vegetarische Kulinarik | 1. | voll |
+| Fleischverarbeitung | 1. | voll |
 | Hotelkaufmann/Hotelkauffrau | 1. | voll |
 | Hotel- und Gastgewerbeassistent/Hotel- und Gastgewerbeassistentin | 1. | voll |
 | Hotel- und Restaurantfachmann/Hotel- und Restaurantfachfrau | 1. 2. 3. | voll voll voll |
@@ -1002,8 +1009,8 @@ language_status: "official"
 | Gleisbautechnik | 3 | Betonbau | 1. | voll |
 | Hochbau | 1. | voll |
 | Metallbearbeitung | 1. | voll |
-| Tiefbau | 1. 2. | voll voll |
-| Tiefbauspezialist/Tiefbauspezialistin – Verkehrswegebau – Siedlungswasserbau | 1. | voll |
+| Tiefbau | 1. | voll |
+| Tiefbauspezialist/Tiefbauspezialistin | 1. | voll |
 | Gold- und Silberschmied und Juwelier/Gold- und Silberschmiedin und Juwelierin | 3,5 | Metalldesign – Schwerpunkt Gürtlerei – Schwerpunkt Gravur – Schwerpunkt Metalldrückerei | 1. 1. 1. | voll voll voll |
 | Gold-, Silber- und Perlensticker/Gold-, Silber- und Perlenstickerin | 3 | Textilgestaltung | 1. | voll |
 | Großhandelskaufmann/ Großhandelskauffrau | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. 2. | voll voll |
@@ -1035,7 +1042,7 @@ language_status: "official"
 | Mobilitätsservice | 1. | voll |
 | Personaldienstleistung | 1. | voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. 2. | voll voll |
 | Speditionslogistik | 1. 2. | voll voll |
 | Sportadministrator/Sportadministratorin | 1. 2. | voll voll |
@@ -1058,7 +1065,7 @@ language_status: "official"
 | Gleisbautechnik | 1. | voll |
 | Hochbauspezialist/Hochbauspezialistin | 1. 2. 3. | voll voll voll |
 | Pflasterer/Pflasterin | 1. | voll |
-| Straßenerhaltungsfachmann/ Straßenerhaltungsfachfrau | 1. | voll |
+| Straßenerhaltungsfachkraft | 1. | voll |
 | Stuckateur und Trockenausbauer/ Stuckateurin und Trockenausbauerin | 1. | voll |
 | Tiefbau | 1. 2. | voll voll |
 | Tiefbauspezialist/Tiefbauspezialistin | 1. 2. | voll voll |
@@ -1139,7 +1146,7 @@ language_status: "official"
 | Mobilitätsservice | 1. 2. | voll voll |
 | Personaldienstleistung | 1. | voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent/ Reisebüroassistentin | 1. 2. | voll voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. 2. | voll voll |
 | Restaurantfachmann/Restaurantfachfrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. | voll |
 | Speditionslogistik | 1. | voll |
@@ -1179,7 +1186,7 @@ language_status: "official"
 | Mobilitätsservice | 1. 2. | voll voll |
 | Personaldienstleistung | 1. | voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent | 1. 2. | voll voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. 2. | voll voll |
 | Restaurantfachmann/Restaurantfachfrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. | voll |
 | Speditionslogistik | 1. | voll |
@@ -1205,6 +1212,7 @@ language_status: "official"
 | Einkäufer/Einkäuferin | 1. 2. | voll voll |
 | Einzelhandel – alle Schwerpunkte | 1. | voll |
 | Eventkaufmann/Eventkauffrau | 1. 2. | voll voll |
+| Fachkraft für vegetarische Kulinarik | 1. | voll |
 | Finanzdienstleistungskaufmann/ Finanzdienstleistungskauffrau | 1. | voll |
 | Finanz- und Rechnungswesenassistenz | 1. | voll |
 | Foto- und Multimediakaufmann/Foto- und Multimediakauffrau | 1. | voll |
@@ -1221,7 +1229,7 @@ language_status: "official"
 | Mobilitätsservice | 1. 2. | voll voll |
 | Personaldienstleistung | 1. | voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent | 1. 2. | voll voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. 2. | voll voll |
 | Restaurantfachmann/Restaurantfachfrau | 1. 2. 3. | voll voll voll |
 | Speditionskaufmann/Speditionskauffrau | 1. | voll |
 | Speditionslogistik | 1. | voll |
@@ -1262,7 +1270,7 @@ language_status: "official"
 | Mobilitätsservice | 1. | voll |
 | Personaldienstleistung | 1. 2. | voll voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. | voll |
 | Speditionslogistik | 1. | voll |
 | Sportadministrator/Sportadministratorin | 1. 2. | voll voll |
@@ -1299,7 +1307,7 @@ language_status: "official"
 | Mobilitätsservice | 1. | voll |
 | Personaldienstleistung | 1. | voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent/ Reisebüroassistentin | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. 2. | voll voll |
 | Speditionslogistik | 1. | voll |
 | Sportadministrator/Sportadministratorin | 1. | voll |
@@ -1356,7 +1364,7 @@ language_status: "official"
 | Mobilitätsservice | 1. | voll |
 | Personaldienstleistung | 1. 2. | voll voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent/Reisebüroassistentin | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. | voll |
 | Speditionslogistik | 1. | voll |
 | Sportadministrator/Sportadministratorin | 1. 2. | voll voll |
@@ -1381,7 +1389,8 @@ language_status: "official"
 | Klavierbau | 3,5 | – | – |
 | Klimagärtnerin/ Klimagärtner (Ausbildungsversuch) | 3 | Friedhofs- und Ziergärtner/ Friedhofs- und Ziergärtnerin | 1. 2. | voll voll |
 | Garten- und Grünflächengestaltung | 1. 2. 3. | voll voll voll |
-| Koch/Köchin | 3 | Fleischverarbeitung | 1. | voll |
+| Koch/Köchin | 3 | Fachkraft für vegetarische Kulinarik | 1. | voll |
+| Fleischverarbeitung | 1. | voll |
 | Gastronomiefachmann/Gastronomiefachfrau | 1. 2. 3. | voll voll voll |
 | Hotelkaufmann/Hotelkauffrau | 1. | voll |
 | Hotel- und Gastgewerbeassistent/Hotel- und Gastgewerbeassistentin | 1. | voll |
@@ -1392,6 +1401,7 @@ language_status: "official"
 | Konditorei (Zuckerbäckerei) | 3 | Bäckerei | 1. 2. | voll ½ |
 | Backtechnologie | 1. 2. | voll ½ |
 | Chocolatier/Chocolatière | 1. 2. | voll ½ |
+| Fachkraft für vegetarische Kulinarik | 1. | voll |
 | Gastronomiefachmann/Gastronomiefachfrau | 1. | voll |
 | Koch/Köchin | 1. | voll |
 | Lebzelter und Wachszieher /Lebzelterin und Wachszieherin | 1. 2. | voll ½ |
@@ -1548,7 +1558,7 @@ language_status: "official"
 | Textilchemie | 1. | voll |
 | Lackiertechnik | 3 | Beschriftungsdesign und Werbetechnik | 1. | voll |
 | Karosseriebautechnik | 1. 2. | voll voll |
-| Malerin und Beschichtungstechniker/Malerin und Beschichtungstechnikerin | 1. | voll |
+| Maler- und Beschichtungstechnik | 1. | voll |
 | Land- und Baumaschinentechnik | 3,5 | Berufskraftfahrer/Berufskraftfahrerin | 1. | voll |
 | Fahrradmechatronik | 1. | voll |
 | Karosseriebautechnik | 1. | voll |
@@ -1585,8 +1595,10 @@ language_status: "official"
 | Metallbearbeitung | 1. 2. | voll voll |
 | Metalltechnik | 1. 2. | voll voll |
 | Prozesstechnik | 1. | voll |
-| Maler und Beschichtungstechniker/Malerin und Beschichtungstechnikerin – Funktionsbeschichtung – Historische Maltechnik – Dekormaltechnik – Korrosionsschutz | 3 | Lackiertechnik | 1. | voll |
-| Beschriftungsdesign und Werbetechnik | 1. | voll |
+| Maler- und Beschichtungstechnik | 3 | Beschriftungsdesign und Werbetechnik | 1. | voll |
+| Bodenleger/ Bodenlegerin | 1. | voll |
+| Lackiertechnik | 1. | voll |
+| Stuckateur und Trockenausbauer/Stuckateurin und Trockenausbauerin | 1. | voll |
 | Tapezierer und Dekorateur/Tapeziererin und Dekorateurin | 1. | voll |
 | Vergolden und Staffieren | 1. | voll |
 | Maskenbildner/ Maskenbildnerin (Ausbildungsversuch) | 3 | Friseur (Stylist)/Friseurin (Stylistin) | 1. | voll |
@@ -1608,7 +1620,7 @@ language_status: "official"
 | Seilbahntechnik | 1. | voll |
 | Sonnenschutztechnik | 1. | voll |
 | Textiltechnologie | 1. | voll |
-| Medienfachmann/ Medienfachfrau – SP Webdevelopment und audiovisuelle Medien (Audio, Video und Animation) – SP Grafik, Print, Publishing und Audiovisuelle Medien (Audio, Video und Animation) – SP Online-Marketing – SP Agenturdienst-leistungen | 3 | Berufsfotografie | 1. | voll |
+| Medienfachkraft | 3 | Berufsfotografie | 1. | voll |
 | Druckvorstufentechnik | 1. | voll |
 | E-Commerce-Kaufmann/E-Commerce-Kauffrau | 1. | voll |
 | Reprografie | 1. | voll |
@@ -1638,7 +1650,7 @@ language_status: "official"
 | Mobilitätsservice | 1. | voll |
 | Personaldienstleistung | 1. | voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent/Reisebüroassistentin | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. | voll |
 | Speditionslogistik | 1. | voll |
 | Sportadministrator/Sportadministratorin | 1. | voll |
@@ -1687,8 +1699,9 @@ language_status: "official"
 | Fahrradmechatronik | 1. | voll |
 | Fernwärmetechnik | 1. | voll |
 | Fertigungsmesstechnik | 1. | voll |
-| Gießereitechnik | 1. | voll |
 | Glasverfahrenstechnik | 1. | voll |
+| Gießereitechnik | 1. | voll |
+| Gleisbautechnik | 1. | voll |
 | Installations- und Gebäudetechnik | 1. | voll |
 | Kälteanlagentechnik | 1. | voll |
 | Karosseriebautechnik | 1. | voll |
@@ -1758,14 +1771,13 @@ language_status: "official"
 | Medizinproduktekaufmann/ Medizinproduktekauffrau | 1. | voll |
 | Personaldienstleistung | 1. | voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent/Reisebüroassistentin | 1. 2. | voll voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. 2. | voll voll |
 | Speditionskaufmann/Speditionskauffrau | 1. 2. | voll voll |
 | Speditionslogistik | 1. 2. | voll voll |
 | Sportadministrator/Sportadministratorin | 1. | voll |
 | Steuerassistenz | 1. | voll |
 | Versicherungskaufmann/ Versicherungskauffrau | 1. | voll |
 | Verwaltungsassistent | 1. | voll |
-| Nah- und Distributions-logistik (Ausbildungsversuch) | 3 | Bürokaufmann/Bürokauffrau | 1. | voll |
 | Oberflächentechnik | 3,5 | Metalltechnik | 1. | voll |
 | Oberteilherrichter/ Oberteilherrichterin | 2 | Orthopädieschuhmacher/ Orthopädieschuhmacherin | 1. 2. | voll voll |
 | Schuhmacher/Schuhmacherin | 1. 2. | voll voll |
@@ -1817,7 +1829,7 @@ language_status: "official"
 | Medizinproduktekaufmann/ Medizinproduktekauffrau | 1. | voll |
 | Mobilitätsservice | 1. | voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent/Reisebüroassistentin | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. | voll |
 | Speditionslogistik | 1. | voll |
 | Sportadministrator/Sportadministratorin | 1. | voll |
@@ -1827,7 +1839,7 @@ language_status: "official"
 | Waffen- und Munitionshändler/ Waffen- und Munitionshändlerin | 1. | voll |
 | Pflasterer/Pflasterin | 3 | Betonbau | 1. | voll |
 | Hochbau | 1. | voll |
-| Straßenerhaltungsfachmann/ Straßenerhaltungsfachfrau | 1. | voll |
+| Straßenerhaltungsfachkraft | 1. | voll |
 | Tiefbau | 1. | voll |
 | Tiefbauspezialist/Tiefbauspezialistin – Verkehrswegebau – Siedlungswasserbau | 1. | voll |
 | Pflegeassistenz (Ausbildungsversuch) | 3 | Pflegefachassistenz | 1. | voll |
@@ -1870,7 +1882,7 @@ language_status: "official"
 | Mobilitätsservice | 1. | voll |
 | Personaldienstleistung | 1. | voll |
 | Pharmatechnologie | 1. | voll |
-| Reisebüroassistent/Reisebüroassistentin | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. | voll |
 | Speditionslogistik | 1. | voll |
 | Sportadministrator/Sportadministratorin | 1. | voll |
@@ -1959,8 +1971,9 @@ language_status: "official"
 | Waffen- und Munitionshändler/Waffen- und Munitionshändlerin | 1. | voll |
 | Reprografie | 3 | Berufsfotografie | 1. | voll |
 | Druckvorstufentechnik | 1. | voll |
-| Medienfachmann/Medienfachfrau | 1. | voll |
-| Restaurantfachmann/ Restaurantfachfrau | 3 | Gastronomiefachmann/Gastronomiefachfrau | 1. 2. 3. | voll voll voll |
+| Medienfachkraft | 1. | voll |
+| Restaurantfachmann/ Restaurantfachfrau | 3 | Fachkraft für vegetarische Kulinarik | 1. | voll |
+| Gastronomiefachmann/Gastronomiefachfrau | 1. 2. 3. | voll voll voll |
 | Hotelkaufmann/Hotelkauffrau | 1. | voll |
 | Hotel- und Gastgewerbeassistent/Hotel- und Gastgewerbeassistentin | 1. | voll |
 | Hotel- und Restaurantfachmann/Hotel- und Restaurantfachfrau | 1. 2. 3. | voll voll voll |
@@ -2028,7 +2041,7 @@ language_status: "official"
 | Mobilitätsservice | 1. 2. | voll voll |
 | Personaldienstleistung | 1. | voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent/ Reisebüroassistentin | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionslogistik | 1. 2. | voll voll |
 | Sportadministrator/Sportadministratorin | 1. | voll |
 | Steuerassistenz | 1. | voll |
@@ -2040,6 +2053,7 @@ language_status: "official"
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 | Betriebsdienstleister/Betriebsdienstleisterin | 1. | voll |
 | Betriebslogistikkaufmann/ Betriebslogistikkauffrau | 1. 2. | voll voll |
+| Brief- und Paketlogistik | 1. | voll |
 | Buch- und Medienwirtschaft – Buch- und Musikalienhandel | 1. 2. | voll voll |
 | Buch- und Medienwirtschaft – Buch- und Pressegroßhandel | 1. 2. | voll voll |
 | Buch- und Medienwirtschaft – Verlag | 1. 2. | voll voll |
@@ -2062,7 +2076,7 @@ language_status: "official"
 | Mobilitätsservice | 1. 2. | voll voll |
 | Personaldienstleistung | 1. | voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. 2. | voll voll |
 | Sportadministrator/Sportadministratorin | 1. | voll |
 | Steuerassistenz | 1. | voll |
@@ -2109,7 +2123,7 @@ language_status: "official"
 | Mobilitätsservice | 1. | voll |
 | Personaldienstleistung | 1. | voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent/Reisebüroassistentin | 1. 2. | voll voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. 2. | voll voll |
 | Speditionskaufmann/Speditionskauffrau | 1. | voll |
 | Speditionslogistik | 1. | voll |
 | Steuerassistenz | 1. | voll |
@@ -2148,30 +2162,32 @@ language_status: "official"
 | Mobilitätsservice | 1. | voll |
 | Personaldienstleistung | 1. | voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent/Reisebüroassistentin | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. | voll |
 | Speditionslogistik | 1. | voll |
 | Sportadministrator/Sportadministratorin | 1. | voll |
 | Versicherungskaufmann/ Versicherungskauffrau | 1. | voll |
 | Verwaltungsassistent/Verwaltungsassistentin | 1. | voll |
-| Straßenerhaltungsfachmann/Straßenerhaltungsfachfrau | 3 | Brunnen- und Grundbau | 1. | voll |
+| Straßenerhaltungsfachkraft | 3 | Brunnen- und Grundbau | 1. | voll |
 | Garten- und Grünflächengestaltung | 1. | voll |
 | Hochbau | 1. | voll |
-| Pflasterer/Pflasterin | 1. | voll |
+| Pflasterer/ Pflasterin | 1. | voll |
 | Tiefbau | 1. | voll |
-| Tiefbauspezialist/Tiefbauspezialistin – Verkehrswegebau – Siedlungswasserbau – Baumaschinenbetrieb | 1. | voll |
+| Tiefbauspezialist/Tiefbauspezialistin | 1. | voll |
 | Streich- und Saiteninstrumentenbau | 3 | – | – |
 | Stuckateur/in und Trockenausbauer/in | 3 | Fertigteilhausbau | 1. | voll |
 | Hochbau | 1. | voll |
 | Hochbauspezialist/Hochbauspezialistin | 1. | voll |
+| Maler- und Beschichtungstechnik | 1. | voll |
 | Wärme-, Kälte-, Schall- und Brandschutztechnik | 1. | voll |
-| Systemgastronomiefachkraft | 3 | Gastronomiefachmann/ Gastronomiefachfrau | 1. | voll |
+| Systemgastronomiefachkraft | 3 | Fachkraft für vegetarische Kulinarik | 1. | voll |
+| Gastronomiefachmann/ Gastronomiefachfrau | 1. | voll |
 | Hotel- und Gastgewerbeassistent/Hotel- und Gastgewerbeassistentin | 1. | voll |
 | Hotel- und Restaurantfachmann/Hotel- und Restaurantfachfrau | 1. | voll |
 | Koch/Köchin | 1. | voll |
 | Restaurantfachmann/ Restaurantfachfrau | 1. | voll |
 | Tapezierer/in und Dekorateur/in | 3 | Bodenleger/Bodenlegerin | 1. | voll |
-| Maler und Beschichtungstechniker/Malerin und Beschichtungstechnikerin | 1. | voll |
+| Maler- und Beschichtungstechnik | 1. | voll |
 | Polsterer/Polsterin | 1. 2. 3. | voll voll voll |
 | Sattlerei – Reitsportsattlerei – Taschnerei – Fahrzeugsattlerei | 1. 1. 1. 2. | voll voll voll voll |
 | Sonnenschutztechnik | 1. | voll |
@@ -2200,7 +2216,7 @@ language_status: "official"
 | Hochbau | 1. 2. | voll voll |
 | Hochbauspezialist/Hochbauspezialistin | 1. 2. | voll voll |
 | Pflasterer/Pflasterin | 1. | voll |
-| Straßenerhaltungsfachmann/ Straßenerhaltungsfachfrau | 1. | voll |
+| Straßenerhaltungsfachkraft | 1. | voll |
 | Tiefbauspezialist/Tiefbauspezialistin | 1. 2. 3. | voll voll voll |
 | Transportbetontechnik | 1. | voll |
 | Tiefbauspezialist / Tiefbauspezialistin – Schwerpunkt Baumaschinenbetrieb (Ausbildungsversuch) | 4 | Bautechnische Assistenz | 1. | voll |
@@ -2211,7 +2227,7 @@ language_status: "official"
 | Hochbau | 1. 2. | voll voll |
 | Hochbauspezialist/Hochbauspezialistin | 1. 2. | voll voll |
 | Pflasterer/Pflasterin | 1. | voll |
-| Straßenerhaltungsfachmann/ Straßenerhaltungsfachfrau | 1. | voll |
+| Straßenerhaltungsfachkraft | 1. | voll |
 | Tiefbau | 1. 2. 3. | voll voll voll |
 | Transportbetontechnik | 1. | voll |
 | Tiefbauspezialist / Tiefbauspezialistin – Schwerpunkt Siedlungswasserbau (Ausbildungsversuch) | 4 | Bautechnische Assistenz | 1. | voll |
@@ -2223,7 +2239,7 @@ language_status: "official"
 | Hochbau | 1. 2. | voll voll |
 | Hochbauspezialist/Hochbauspezialistin | 1. 2. | voll voll |
 | Pflasterer/Pflasterin | 1. | voll |
-| Straßenerhaltungsfachmann/ Straßenerhaltungsfachfrau | 1. | voll |
+| Straßenerhaltungsfachkraft | 1. | voll |
 | Tiefbau | 1. 2. 3. | voll voll voll |
 | Transportbetontechnik | 1. | voll |
 | Tiefbauspezialist/ Tiefbauspezialistin – Schwerpunkt Tunnelbautechnik (Ausbildungsversuch) | 4 | Bautechnische Assistenz | 1. | voll |
@@ -2231,10 +2247,11 @@ language_status: "official"
 | Betonbauspezialist/Betonbauspezialistin | 1. 2. | voll voll |
 | Betonfertigungstechnik | 1. | voll |
 | Brunnen- und Grundbau | 1. | voll |
+| Gleisbautechnik | 1. | voll |
 | Hochbau | 1. 2. | voll voll |
 | Hochbauspezialist/Hochbauspezialistin | 1. 2. | voll voll |
 | Land- und Baumaschinentechnik | 1. | voll |
-| Straßenerhaltungsfachmann/-frau | 1. | voll |
+| Straßenerhaltungsfachkraft | 1. | voll |
 | Tiefbau | 1. 2. 3. | voll voll voll |
 | Transportbetontechnik | 1. | voll |
 | Tiefbauspezialist / Tiefbauspezialistin – Schwerpunkt Verkehrswegebau (Ausbildungsversuch) | 4 | Bautechnische Assistenz | 1. | voll |
@@ -2242,10 +2259,11 @@ language_status: "official"
 | Betonbauspezialist/Betonbauspezialistin | 1. 2. | voll voll |
 | Betonfertigteiltechnik | 1. | voll |
 | Brunnen- und Grundbau | 1. | voll |
+| Gleisbautechnik | 1. | voll |
 | Hochbau | 1. 2. | voll voll |
 | Hochbauspezialist/Hochbauspezialistin | 1. 2. | voll voll |
 | Land- und Baumaschinentechnik | 1. | voll |
-| Straßenerhaltungsfachmann/ Straßenerhaltungsfachfrau | 1. | voll |
+| Straßenerhaltungsfachkraft | 1. | voll |
 | Tiefbau | 1. 2. 3. | voll voll voll |
 | Transportbetontechnik | 1. | voll |
 | Tierärztliche Ordinationsassistenz | 3 | Bürokaufmann/Bürokauffrau | 1. | voll |
@@ -2293,7 +2311,7 @@ language_status: "official"
 | Metalltechnik | 1. | voll |
 | Verfahrenstechnik für die Getreidewirtschaft | 3 | Lebensmitteltechnik | 1. | voll |
 | Vergolden und Staffieren | 3 | Beschriftungsdesign und Werbetechnik | 1. | voll |
-| Maler und Beschichtungstechniker/ Malerin und Beschichtungstechnikerin | 1. | voll |
+| Maler- und Beschichtungstechnik | 1. | voll |
 | Vermessungs- und Geoinformationstechnik | 3 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 1. | voll |
 | Technischer Zeichner/ Technische Zeichnerin | 1. | voll |
 | Verpackungstechnik | 3,5 | Buchbindetechnik und Postpresstechnologie | 1. | voll |
@@ -2333,7 +2351,7 @@ language_status: "official"
 | Mobilitätsservice | 1. | voll |
 | Personaldienstleistung | 1. | voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent/Reisebüroassistentin | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. | voll |
 | Speditionslogistik | 1. | voll |
 | Sportadministrator/Sportadministratorin | 1. 2. | voll voll |
@@ -2370,7 +2388,7 @@ language_status: "official"
 | Mobilitätsservice | 1. | voll |
 | Personaldienstleistung | 1. 2. | voll voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. | voll |
 | Speditionslogistik | 1. | voll |
 | Sportadministrator/Sportadministratorin | 1. 2. | voll voll |
@@ -2407,7 +2425,7 @@ language_status: "official"
 | Medizinproduktekaufmann/ Medizinproduktekauffrau | 1. | voll |
 | Personaldienstleistung | 1. | voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
-| Reisebüroassistent/Reisebüroassistentin | 1. | voll |
+| Reisebürokaufmann/Reisebürokauffrau | 1. | voll |
 | Speditionskaufmann/Speditionskauffrau | 1. | voll |
 | Sportadministrator/Sportadministratorin | 1. | voll |
 | Versicherungskaufmann/ Versicherungskauffrau | 1. | voll |
@@ -2455,7 +2473,7 @@ language_status: "official"
 | Zimmerei | 1. 2. 3. | voll voll voll |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40262852","since":"2024-07-01","amended_by":"BGBl. II Nr. 179/2024"} -->
+<!-- {"label":"Anl. 2","id":"NOR40270319","since":"2025-07-01","amended_by":"BGBl. II Nr. 133/2025"} -->
 
 **Anlage 2 (zu § 2)**
 **Ersatz von Lehrabschlussprüfungen**
@@ -2539,7 +2557,7 @@ language_status: "official"
 | Orthopädieschuhmacher/Orthopädieschuhmacherin | Schuhmacher/Schuhmacherin |
 | Personaldienstleistung | Bürokaufmann/Bürokauffrau |
 | Pharmazeutisch-kaufmännische Assistenz | Einzelhandel |
-| Reisebüroassistent/Reisebüroassistentin | Bürokaufmann/Bürokauffrau |
+| Reisebürokaufmann/ Reisebürokauffrau | Bürokaufmann/Bürokauffrau |
 | Speditionskaufmann/Speditionskauffrau | Bürokaufmann/Bürokauffrau |
 | Speditionslogistik | Bürokaufmann/Bürokauffrau |
 | Sportadministrator/Sportadministratorin | Bürokaufmann/Bürokauffrau |
