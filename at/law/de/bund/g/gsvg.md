@@ -897,24 +897,14 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 8 085,00 €)
 § 49. Die Höchstbeitragsgrundlage ist kundzumachen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40228035","since":"2022-01-01","amended_by":"BGBl. I Nr. 28/2021"} -->
+<!-- {"label":"§ 50","id":"NOR40269763","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Anpassung der Pensionen aus der Pensionsversicherung**
 § 50. (1) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres sind
 - a) alle Pensionen aus der Pensionsversicherung, für die der Stichtag (§ 113 Abs. 2) vor dem 1. Jänner dieses Jahres liegt,
 - b) alle Hinterbliebenenpensionen, für die der Stichtag (§ 113 Abs. 2) am 1. Jänner dieses Jahres liegt, wenn diese Pensionen von der Pension bemessen wurden, auf die der Verstorbene am Todestag Anspruch hatte,
 mit dem Anpassungsfaktor (§ 47) zu vervielfachen. Lit. b ist nicht anzuwenden, wenn der Stichtag für die Pension des Verstorbenen gleichfalls am 1. Jänner dieses Jahres liegt.
-(1a) Die erstmalige Anpassung hat abweichend von Abs. 1 so zu erfolgen, dass Pensionen, deren Stichtag (§ 113 Abs. 2) in dem in der linken Spalte genannten Kalendermonat des der Anpassung vorangegangenen Kalenderjahres liegt, ab 1. Jänner mit dem in der rechten Spalte genannten Prozentsatz jenes Erhöhungsbetrages zu erhöhen sind, der sich aus der Anwendung des Anpassungsfaktors ergeben würde:
-| Februar | 90% |
-| März | 80% |
-| April | 70% |
-| Mai | 60% |
-| Juni | 50% |
-| Juli | 40% |
-| August | 30% |
-| September | 20% |
-| Oktober | 10% |
-Liegt der Stichtag im November oder im Dezember des der Anpassung vorangegangenen Kalenderjahres, so erfolgt die erstmalige Anpassung ab 1. Jänner des dem Stichtag zweitfolgenden Kalenderjahres. Für die erstmalige Anpassung von Hinterbliebenenpensionen, die aus einer bereits zuerkannten Leistung abgeleitet sind, ist der Stichtag dieser Leistung maßgebend.
+(1a) Die erstmalige Anpassung hat abweichend von Abs. 1 so zu erfolgen, dass Pensionen, deren Stichtag (§ 113 Abs. 2) in dem der Anpassung vorangegangenen Kalenderjahr liegt, mit 50% jenes Erhöhungsbetrages zu erhöhen sind, der sich aus der Anwendung des Anpassungsfaktors ergeben würde. Für die erstmalige Anpassung von Hinterbliebenenpensionen, die aus einer bereits zuerkannten Leistung abgeleitet sind, ist der Stichtag dieser Leistung maßgebend.
 (2) Der Anpassung nach Abs. 1 ist die Pension zugrunde zu legen, auf die nach den am 31. Dezember des vorangegangenen Jahres in Geltung gestandenen Vorschriften Anspruch bestand, jedoch mit Ausnahme der Kinderzuschüsse und der Ausgleichszulage sowie des Bonus nach § 156a und vor Anwendung von Ruhens- und Wegfallsbestimmungen sowie der Bestimmungen nach § 55 Abs. 2 Z 2 dritter und vierter Satz. Sie erfaßt im gleichen Ausmaß alle Pensionsbestandteile.
 (2a) Abweichend von Abs. 2 ist bei Hinterbliebenenpensionen, für die sich am 31. Dezember des vorangegangenen Jahres durch die Anwendung des § 145 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt, die mit dem Hundertsatz von 60 bemessene Pension der Anpassung nach Abs. 1 zugrunde zu legen.
 (3) Zu der nach Abs. 1 und 2 gebührenden Pension treten die Kinderzuschüsse und die Ausgleichszulage sowie der Bonus nach § 156a nach den hiefür geltenden Vorschriften.
@@ -5571,11 +5561,10 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (5) Rechtsträger, die Leistungen nach Abs. 2 dritter und letzter Satz auszahlen, haben die Höhe dieser Leistungen dem zuständigen Pensionsversicherungsträger bis zum 31. Dezember 2024 im Wege der zu diesem Zweck beim Dachverband eingerichteten Meldeschiene mitzuteilen. Auf dieselbe Weise hat der Pensionsversicherungsträger sodann diesen Rechtsträgern das Gesamtpensionseinkommen nach Abs. 2 mitzuteilen.
 
 ## § 417
-<!-- {"label":"§ 417","id":"NOR40265305","since":"2024-10-10","amended_by":"BGBl. I Nr. 145/2024"} -->
+<!-- {"label":"§ 417","id":"NOR40269764","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 145/2024**
-§ 417. (1) § 91 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2024 tritt mit 1. Jänner 2025 in Kraft.
-(2) § 50 Abs. 1a ist bei der Pensionsanpassung für das Kalenderjahr 2026 nicht anzuwenden.
+§ 417. § 91 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2024 tritt mit 1. Jänner 2025 in Kraft.
 
 ## § 418
 <!-- {"label":"§ 418","id":"NOR40269484","since":"2025-05-31","amended_by":"BGBl. I Nr. 20/2025"} -->
@@ -5593,6 +5582,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
     - – aus den Jahren 2026 und 2027 bis längstens 31. Oktober 2027
 bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere wenn die erforderlichen Unterlagen und Nachweise aus sachlichen Gründen nicht rechtzeitig beigebracht werden können, kann diese Frist auf Antrag durch den/die Bundesminister/in für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz unter Angabe einer neuen Frist verlängert werden.
 (5) Abweichend von § 29 Abs. 1 ist im Jahr 2025 von Personen, die eine Ausgleichzulage, nicht aber einen Ausgleichzulagen- oder Pensionsbonus, beziehen sowie von deren im gemeinsamen Haushalt lebenden Ehegattinnen, Ehegatten, eingetragenen Partnerinnen und Partnern ein Beitrag in der Höhe von 5,1% einzubehalten. Eine dadurch bewirkte Erhöhung des Nettoeinkommens ist für den Anspruch auf Ausgleichszulage (§ 149 Abs. 1) nicht zu berücksichtigen.
+
+## § 419
+<!-- {"label":"§ 419","id":"NOR40269765","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+
+**Schlussbestimmung zu Art. 29 des Bundesgesetzes BGBl. I Nr. 25/2025**
+§ 419. § 50 Abs. 1a und § 417 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
