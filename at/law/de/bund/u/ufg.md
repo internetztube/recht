@@ -13,13 +13,13 @@ language_status: "official"
 # Umweltförderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40261218","since":"2025-01-01","amended_by":"BGBl. I Nr. 30/2024"} -->
+<!-- {"label":"§ 1","id":"NOR40269991","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **1. Abschnitt**
 **ZIELE**
 § 1. Ziele dieses Bundesgesetzes sind
 - 1. der Schutz der Umwelt durch geordnete Abwasserentsorgung einschließlich betrieblicher Abwässer und Gewährleistung einer ausreichenden Wasserversorgung sowie durch Verbesserung des ökologischen Zustandes der Gewässer (Wasserwirtschaft),
-- 2. der Schutz der Umwelt und der menschlichen Gesundheit durch einen effizienten Einsatz von Energie und Ressourcen, durch Steigerung des Anteils von erneuerbaren Energieträgern oder biogenen Rohstoffen sowie durch andere Maßnahmen zur Reduktion von Belastungen in Form von sonstigen Treibhausgasemissionen oder umweltbelastenden Emissionen (Umweltförderung im Inland),
+- 2. der Schutz des Klimas, der Umwelt und der menschlichen Gesundheit durch einen effizienten Einsatz von Energie und Ressourcen, durch Steigerung des Anteils von erneuerbaren Energieträgern oder biogenen Rohstoffen sowie durch andere Maßnahmen zur Reduktion von Belastungen in Form von sonstigen Treibhausgasemissionen oder umweltbelastenden Emissionen (Umweltförderung im Inland),
 - 3. der Schutz der Umwelt durch Maßnahmen im Ausland, die der Umsetzung nationaler, unionsrechtlicher oder internationaler Umwelt- und Klimaschutzziele gemäß den §§ 35 ff und dem 5a. Abschnitt dienen,
 - 4. der Schutz der Umwelt durch Sanierung oder Beobachtung von Altlasten (Altlastenmaßnahmen) und Maßnahmen bei Altablagerungen und Altstandorten,
 - 5. der Schutz der Umwelt durch Maßnahmen zum Schutz, Wiederherstellung und Erhalt der Biodiversität in Umsetzung der österreichischen Biodiversitäts-Strategie in Ergänzung zu den Maßnahmen der Gemeinsamen Agrarpolitik der Europäischen Union und des Waldfondsgesetzes, BGBl. I Nr. 91/2020, (Biodiversitätsfonds) und
@@ -32,13 +32,13 @@ language_status: "official"
 (2) Das öffentliche Interesse am Umweltschutz im Sinne der in § 1 genannten Zielsetzungen, im Besonderen an der Transformation der Wirtschaft hin zur Klimaneutralität und Kreislaufwirtschaft, die technische Wirksamkeit sowie die betriebswirtschaftliche und volkswirtschaftliche Zweckmäßigkeit der Maßnahme sind zu beachten. Auf die Art und das Ausmaß der voraussichtlichen Auswirkungen der Maßnahme auf die genannten Zielsetzungen, die Verhinderung einer Verlagerung von Umweltbelastungen, den Anreiz zur Entwicklung und Verbesserung umweltschonender, rohstoff- und energiesparender Technologien sowie die Abfederung der mit dem Einsatz dieser Technologien verbundenen erhöhten Kosten ist Bedacht zu nehmen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40242571","since":"2022-03-19","amended_by":"BGBl. I Nr. 26/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40269992","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Allgemeine Förderungsvoraussetzungen**
 § 3. (1) Die Förderung setzt voraus, daß
 - 1. die Maßnahme den Anforderungen der jeweiligen Richtlinien (§ 13) entspricht;
-- 2. die Finanzierung der zu fördernden Maßnahme unter Berücksichtigung der Förderung sichergestellt ist.
-(2) Über zugesagte Förderungen kann weder durch Abtretung, Anweisung oder Verpfändung noch auf eine andere Weise unter Lebenden verfügt werden. Davon unberührt bleibt die vollständige Übernahme des Fördervertrages oder der Eintritt in den Fördervertrag durch eine oder mehrere Rechtspersonen. Haftungen können in geeigneten Fällen nach Maßgabe der in den Richtlinien gemäß § 6 Abs. 4 zu treffenden Regelungen abgetreten werden.
+- 2. die Umsetzung der zu fördernden Maßnahme unter Berücksichtigung der Förderung sichergestellt ist.
+(2) Über den Anspruch auf Förderung sowie zugesagte Förderungen kann weder durch Abtretung, Anweisung oder Verpfändung noch auf eine andere Weise unter Lebenden verfügt werden. Davon unberührt bleibt die vollständige Übernahme des Fördervertrages oder der Eintritt in den Fördervertrag durch eine oder mehrere Rechtspersonen. Haftungen können in geeigneten Fällen nach Maßgabe der in den Richtlinien gemäß § 6 Abs. 4 zu treffenden Regelungen abgetreten werden.
 (3) Der Förderungswerber hat sich bei Stellung des Ansuchens und in der Folge über den gesamten Zeitraum der Förderungsabwicklung hin zu verpflichten, die jeweils zuständige Abwicklungsstelle über die Inanspruchnahme weiterer Förderungen zu informieren.
 
 ## § 4
@@ -47,7 +47,7 @@ language_status: "official"
 § 4. Ein Rechtsanspruch auf Förderung besteht nicht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40261219","since":"2025-01-01","amended_by":"BGBl. I Nr. 30/2024"} -->
+<!-- {"label":"§ 5","id":"NOR40269993","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Mitteleinsatz**
 § 5. Zur Erreichung der Ziele dieses Bundesgesetzes können
@@ -55,22 +55,22 @@ language_status: "official"
   - a) Finanzierungs- oder Investitionszuschüssen und
   - b) sonstigen Zuschüssen für laufende Kosten im Rahmen der Umweltförderung im Inland gemäß § 24 Abs. 1 Z 8, für laufende Altlastenmaßnahmen und Maßnahmen bei Altablagerungen und Altstandorten gemäß § 30 Z 1, für Sofortmaßnahmen gemäß § 30 Z 3, für Maßnahmen im Rahmen des Biodiversitätsfonds sowie für Maßnahmen im Bereich der Kreislaufwirtschaft
 gewährt,
-- 2. Haftungen für Energie-Contracting-Projekte gemäß § 6 Abs. 4 eingegangen sowie
+- 2. Haftungen gemäß § 6 Abs. 4 eingegangen sowie
 - 3. Ansprüche auf Emissionsreduktionseinheiten gemäß §§ 35 bis 47 angekauft
 werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40261068","since":"2024-04-18","amended_by":"BGBl. I Nr. 31/2024"} -->
+<!-- {"label":"§ 6","id":"NOR40269994","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Nationale Mittel**
 § 6. (1) Für den Einsatz nationaler Mittel gelten die in den folgenden Absätzen getroffenen Regelungen.
 (1a) Die Mittel für Förderungen und Ankäufe von Ansprüchen auf Emissionsreduktionseinheiten werden aufgebracht:
 - 1. für Zwecke der Siedlungswasserwirtschaft (§ 16ff) durch Vorwegabzüge und Kostenbeiträge nach Maßgabe des jeweiligen Finanzausgleichsgesetzes;
 - 1a. für Zwecke der Verbesserung des ökologischen Zustandes der Gewässer (§§ 16a ff) einschließlich der Finanzierung von Maßnahmen gemäß § 12 Abs. 9 aus dem Reinvermögen des Umwelt- und Wasserwirtschaftsfonds (§ 51 Abs. 5a);
-- 2. für Zwecke der Umweltförderung im Inland (§ 23ff) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Förderungsmittel;
+- 2. für Zwecke der Umweltförderung im Inland (§ 23ff) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Förderungsmittel; soweit Zusagen für Zwecke der Erfüllung insbesondere der Energieeffizienzziele und Energieeinsparverpflichtungen, gemäß der Energieeffizienz-Richtlinie sowie allfälliger nationaler Vorgaben, im Rahmen des Abs. 2f Z 1a lit. a und Abs. 2f Z 1b dritter Satz („Energieeffizienz-Fonds“) und für Zwecke der Transformation der Industrie im Rahmen des Abs. 2f Z 3 vergeben werden, dürfen die für diese Zwecke vorgesehenen Ausgabenobergrenzen im jeweiligen Bundesfinanzgesetz vorgesehenen Detailbudget 40.06.01.00 für die Jahre 2025 bis 2029 nicht überschritten werden; soweit Zusagen für Zwecke der Unterstützung von einkommensschwachen Haushalten im Rahmen des § 6 Abs. 2f Z 1c vergeben werden, dürfen die für diese Zwecke vorgesehenen Ausgabenobergrenzen im jeweiligen Bundesfinanzgesetz vorgesehenen Detailbudget 43.01.02 für die Jahre 2023 bis 2030 nicht überschritten werden;
 - 3. für Zwecke der Altlastensanierung (§§ 29 und 30) durch Altlastenbeiträge (§ 12 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989 in der jeweils geltenden Fassung);
 - 4. für Zwecke des österreichischen JI/CDM-Programms (§ 35ff) aus den für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mitteln;
-- 5. für Zwecke der internationalen Klimafinanzierung (§§ 48a bis 48c) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mittel;
+- 5. für Zwecke der internationalen Klimafinanzierung (§§ 48a bis 48c) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mittel, wobei die in einem Jahr nicht ausgeschöpften Mittel in den Folgejahren eingesetzt werden können;
 - 6. für Zwecke des Biodiversitätsfonds aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Förderungsmittel, wobei die in einem Jahr nicht ausgeschöpften Mitteln in den Folgejahren eingesetzt werden können;
 - 7. für Zwecke der Kreislaufwirtschaft aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Förderungsmittel, wobei die in einem Jahr nicht ausgeschöpften Mitteln in den Folgejahren eingesetzt werden können.
 (1b) Die Mittel für die Abwicklung der Förderungen und Ankäufe werden aufgebracht:
@@ -81,35 +81,35 @@ werden.
 - 5. für Zwecke der internationalen Klimafinanzierung (§§ 48a bis 48c) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mittel;
 - 6. für Zwecke des Biodiversitätsfonds aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mittel, wobei die in einem Jahr nicht ausgeschöpften Mitteln in den Folgejahren eingesetzt werden können;
 - 7. für Zwecke der Kreislaufwirtschaft und des Flächenrecyclings aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Förderungsmittel, wobei die in einem Jahr nicht ausgeschöpften Mitteln in den Folgejahren eingesetzt werden können.
-(2) Der Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft kann für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß
+(2) Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft kann für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß
 - 1. in den Jahren 1993 bis 2000 jeweils einem Barwert von insgesamt 283,424 Millionen Euro,
 - 2. im Jahr 2001 einem Barwert von insgesamt 254,355 Millionen Euro,
 - 3. in den Jahren 2002 bis 2007 jeweils einem Barwert von insgesamt 218,019 Millionen Euro,
 - 4. in den Jahren 2008 und 2009 jeweils einem Barwert von insgesamt 215 Millionen Euro,
-- 5. in den Jahren 2010 bis 2013 einen Barwert von maximal 400 Millionen Euro, hievon in den Jahren 2010 und 2011 jeweils maximal 130 Millionen Euro und im Jahr 2012 maximal 95 Millionen Euro,
+- 5. in den Jahren 2010 bis 2013 einem Barwert von maximal 400 Millionen Euro, hievon in den Jahren 2010 und 2011 jeweils maximal 130 Millionen Euro und im Jahr 2012 maximal 95 Millionen Euro,
 - 6. im Jahr 2014 einem Barwert von insgesamt 100 Millionen Euro,
-- 7. in den Jahren 2015 und 2016 jeweils einen Barwert von 100 Millionen Euro,
+- 7. in den Jahren 2015 und 2016 jeweils einem Barwert von 100 Millionen Euro,
 - 8. ab dem Jahr 2017 bis zum Außerkrafttreten des Finanzausgleichsgesetzes 2017 – FAG 2017, BGBl. I Nr. 116/2016, jährlich jeweils einem Barwert von 80 Millionen Euro und
-- 9. ab dem Jahr 2024 bis zum Außerkrafttreten des Finanzausgleichsgesetzes 2024 – FAG 2024, BGBl. I Nr. 168/2023 jährlich jeweils einen Barwert von 100 Millionen Euro
-entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff auf das jeweilige Folgejahr an Förderungen zugesagt oder an Aufträgen gemäß Abs. 1 erteilt werden. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Förderungsmittel können bis zum Außerkrafttreten des FAG 2024 neuerlich zugesagt oder vergeben werden, sofern sie ab 1. Jänner 2011 frei werden. Der Bundesminister für Land und Forstwirtschaft, Umwelt- und Wasserwirtschaft hat nach Befassung der Kommission gemäß § 7 Z 1 im Einvernehmen mit dem Bundesminister für Finanzen für die gesamte Periode 2008 bis 2013 jenen Barwert festzulegen, der maximal für Maßnahmen der Sanierung gemäß § 17 Abs. 1 Z 4 zugesagt oder vergeben werden kann. Für Wiederinstandsetzungs- oder Ersatzmaßnahmen zur Beseitigung von Schäden auf Grund der Hochwasser im Sommer 2005 an Maßnahmen gemäß § 17 Abs. 1 Z 1 bis 3 können zu Lasten der Zusagerahmen 2005 bis 2007 bis zu insgesamt 20 Millionen Euro zugesagt oder vergeben werden.
-(2a) Der Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft kann in den Jahren 1993 bis 2026 zusätzlich zu Abs. 2 im Rahmen von Sondertranchen für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff), insbesondere für Maßnahmen der Trinkwasserversorgung, zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt dem Barwert von höchstens 657,839 Millionen Euro entspricht. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Förderungsmittel können neuerlich zugesagt oder vergeben werden, sofern sie ab 1. Jänner 2011 frei werden.
-(2b) Die Bundesministerin für Landwirtschaft, Regionen und Tourismus kann auf Grund von Hochwasserschäden im Jahre 2002 in den Jahren 2002 bis 2004 zusätzlich zu Abs. 2 und 2a im Rahmen einer Sondertranche für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt einem Barwert von 50 Millionen Euro entspricht.
-(Anm. : Abs. 2c aufgehoben durch Art. 8 Z 3, BGBl. I Nr. 98/2020)
-(2d) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann ab dem Jahr 2003 für Zwecke des österreichischen JI/CDM-Programms (§ 35ff) für Ankäufe von Ansprüchen auf Reduktionseinheiten Verpflichtungen eingehen. Im Jahr 2003 stehen mindestens 1 Million Euro, im Jahr 2004 12 Millionen Euro, im Jahr 2005 24 Millionen Euro und ab dem Jahr 2006 36 Millionen Euro zur Verfügung. Im Jahr 2007 werden zusätzlich 10 Millionen Euro, im Jahr 2008 20 Millionen Euro und ab dem Jahr 2009 jeweils zusätzlich 53 Millionen Euro zur Verfügung gestellt. Im Jahr 2012 werden darüber hinaus zusätzlich 20 Millionen Euro zur Verfügung gestellt. Soweit Verpflichtungen bis zu diesem Ausmaß nicht eingegangen oder diese Mittel nicht in vollem Ausmaß in Anspruch genommen werden, können diese Verpflichtungen in den Folgejahren zusätzlich eingegangen werden bzw. stehen diese Mittel in den Folgejahren zusätzlich zur Verfügung. Als Vorgriff auf Folgejahre können von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie jährlich Verpflichtungen im Ausmaß von höchstens 100 Millionen Euro eingegangen werden; darüber hinausgehende Vorgriffe bedürfen des Einvernehmens mit dem Bundesminister für Finanzen.
-(2e) Die Bundesministerin für Landwirtschaft, Regionen und Tourismus kann in den Jahren 2007 bis 2017 für Zwecke der Verbesserung des ökologischen Zustandes der Gewässer (§§ 16a ff) Förderungen zusagen oder Maßnahmen gemäß § 12 Abs. 9 finanzieren, deren Ausmaß insgesamt dem Barwert von höchstens 140 Millionen Euro entspricht. Davon steht für die Finanzierung von Maßnahmen gemäß § 12 Abs. 9 höchstens ein Barwert von insgesamt 20 Millionen Euro zur Verfügung. In den Jahren 2020 bis 2027 können für Zwecke der Verbesserung des ökologischen Zustandes der Gewässer und unbeschadet des im 3. Nationalen Gewässerbewirtschaftungsplan festzustellenden Finanzierungsbedarfs zur Erreichung der Ziele der Wasserrahmenrichtlinie, Förderungen zugesagt oder Maßnahmen gemäß § 12 Abs. 9 finanziert werden, deren Ausmaß insgesamt jedenfalls dem Barwert von 200 Millionen Euro entsprechen. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Mittel können neuerlich zugesagt oder vergeben werden.
-(2f) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann für Zwecke der Umweltförderung im Inland (§§ 23 ff)
-- 1. Förderungen zusagen und Aufträge erteilen, die in den Jahren 2009 bis 2020 jeweils einen Barwert von insgesamt maximal 90,238 Millionen Euro entsprechen; im Jahr 2020 erhöht sich der Betrag um bis zu 20 Millionen Euro, wobei die Förderungen hiezu auch im Jahr 2021 zugesagt werden können; zusätzlich können die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und der Bundesminister für Finanzen für die Jahre 2009 und 2010 weitere Zusagerahmen für Förderungen im Rahmen von Konjunkturpaketen festlegen; weiters kann die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie für Zwecke der thermischen Sanierung und für den Umstieg auf klimafreundliche Heizungen mit dem Bundesminister für Finanzen für die Jahre 2011 bis 2020 weitere Zusagerahmen festlegen;
-- 1a. weitere Förderungen zusagen und Aufträge erteilen, die im Jahr 2021 einem Barwert von maximal 110,238 Millionen Euro sowie im Jahr 2022 einem Barwert von maximal 150,238 Millionen Euro sowie in den Jahren 2023 bis 2027 insgesamt einem maximalen Barwert von 751 Millionen Euro entsprechen, wobei Förderungen hiezu auch in den Folgejahren zugesagt und ausbezahlt werden können, sofern das Ansuchen im Jahr des jeweiligen Zusagerahmens gestellt ist; der maximale Barwert erhöht sich
-  - a) für die Jahre 2023 bis 2030 um jenen Betrag, der zur Erfüllung insbesondere der Energieeffizienzziele und Energieeinsparverpflichtungen gemäß der Energieeffizienz-Richtlinie sowie allfälliger nationaler Vorgaben für zusätzliche Förderungen und Aufträge zur Verbesserung der Energieeffizienz erforderlich ist, wobei der sich daraus ergebende Mittelmehrbedarf zuzüglich jener aus den zusätzlichen Zusagen und Aufträgen gemäß Z 1b bis zum Jahr 2030 den Betrag von 1 520 Millionen Euro nicht unterschreiten darf; eine allfällige Reduktion des Mindestbetrags ist möglich, wenn die aufgrund der Betragsreduktion nicht über Förderungen und Aufträge zu erbringenden Endenergieeinsparungen durch andere strategische Maßnahmen erzielt werden; die Reduktion des Mindestbetrages ist von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie in geeigneter Weise zu verlautbaren;
+- 9. ab dem Jahr 2024 bis zum Außerkrafttreten des Finanzausgleichsgesetzes 2024 – FAG 2024, BGBl. I Nr. 168/2023, jährlich jeweils einem Barwert von 100 Millionen Euro
+entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff auf das jeweilige Folgejahr an Förderungen zugesagt oder an Aufträgen gemäß Abs. 1 erteilt werden. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Förderungsmittel können bis zum Außerkrafttreten des FAG 2024 neuerlich zugesagt oder vergeben werden, sofern sie ab 1. Jänner 2011 frei werden. Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft hat nach Befassung der Kommission gemäß § 7 Z 1 im Einvernehmen mit dem Bundesminister für Finanzen für die gesamte Periode 2008 bis 2013 jenen Barwert festzulegen, der maximal für Maßnahmen der Sanierung gemäß § 17 Abs. 1 Z 4 zugesagt oder vergeben werden kann. Für Wiederinstandsetzungs- oder Ersatzmaßnahmen zur Beseitigung von Schäden auf Grund der Hochwasser im Sommer 2005 an Maßnahmen gemäß § 17 Abs. 1 Z 1 bis 3 können zu Lasten der Zusagerahmen 2005 bis 2007 bis zu insgesamt 20 Millionen Euro zugesagt oder vergeben werden.
+(2a) Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft kann in den Jahren 1993 bis 2026 zusätzlich zu Abs. 2 im Rahmen von Sondertranchen für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff), insbesondere für Maßnahmen der Trinkwasserversorgung, zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt dem Barwert von höchstens 657,839 Millionen Euro entspricht. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Förderungsmittel können neuerlich zugesagt oder vergeben werden, sofern sie ab 1. Jänner 2011 frei werden.
+(2b) Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft kann auf Grund von Hochwasserschäden im Jahre 2002 in den Jahren 2002 bis 2004 zusätzlich zu Abs. 2 und 2a im Rahmen einer Sondertranche für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt einem Barwert von 50 Millionen Euro entspricht.
+(2d) Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft kann ab dem Jahr 2003 für Zwecke des österreichischen JI/CDMProgramms (§ 35ff) für Ankäufe von Ansprüchen auf Reduktionseinheiten Verpflichtungen eingehen. Im Jahr 2003 stehen mindestens 1 Million Euro, im Jahr 2004 12 Millionen Euro, im Jahr 2005 24 Millionen Euro und ab dem Jahr 2006 36 Millionen Euro zur Verfügung. Im Jahr 2007 werden zusätzlich 10 Millionen Euro, im Jahr 2008 20 Millionen Euro und ab dem Jahr 2009 jeweils zusätzlich 53 Millionen Euro zur Verfügung gestellt. Im Jahr 2012 werden darüber hinaus zusätzlich 20 Millionen Euro zur Verfügung gestellt. Soweit Verpflichtungen bis zu diesem Ausmaß nicht eingegangen oder diese Mittel nicht in vollem Ausmaß in Anspruch genommen werden, können diese Verpflichtungen in den Folgejahren zusätzlich eingegangen werden bzw. stehen diese Mittel in den Folgejahren zusätzlich zur Verfügung. Als Vorgriff auf Folgejahre können von dem Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft jährlich Verpflichtungen im Ausmaß von höchstens 100 Millionen Euro eingegangen werden; darüber hinausgehende Vorgriffe bedürfen des Einvernehmens mit dem Bundesminister für Finanzen.
+(2e) Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft kann in den Jahren 2007 bis 2017 für Zwecke der Verbesserung des ökologischen Zustandes der Gewässer (§§ 16a ff) Förderungen zusagen oder Maßnahmen gemäß § 12 Abs. 9 finanzieren, deren Ausmaß insgesamt dem Barwert von höchstens 140 Millionen Euro entspricht. Davon steht für die Finanzierung von Maßnahmen gemäß § 12 Abs. 9 höchstens ein Barwert von insgesamt 20 Millionen Euro zur Verfügung. In den Jahren 2020 bis 2027 können für Zwecke der Verbesserung des ökologischen Zustandes der Gewässer und unbeschadet des im 3. Nationalen Gewässerbewirtschaftungsplan festzustellenden Finanzierungsbedarfs zur Erreichung der Ziele der Wasserrahmenrichtlinie, Förderungen zugesagt oder Maßnahmen gemäß § 12 Abs. 9 finanziert werden, deren Ausmaß insgesamt jedenfalls dem Barwert von 200 Millionen Euro entsprechen. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Mittel können neuerlich zugesagt oder vergeben werden.
+(2f) Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft kann für Zwecke der Umweltförderung im Inland (§§ 23 ff), in Angelegenheiten des Energieeffizienz-Fonds und der Transformation der Industrie jedoch der Bundesminister für Wirtschaft, Energie und Tourismus,
+- 1. Förderungen zusagen und Aufträge erteilen, die in den Jahren 2009 bis 2020 jeweils einen Barwert von insgesamt maximal 90,238 Millionen Euro entsprechen; im Jahr 2020 erhöht sich der Betrag um bis zu 20 Millionen Euro, wobei die Förderungen hiezu auch im Jahr 2021 zugesagt werden können; zusätzlich können der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft und der Bundesminister für Finanzen für die Jahre 2009 und 2010 weitere Zusagerahmen für Förderungen im Rahmen von Konjunkturpaketen festlegen; weiters kann der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft für Zwecke der thermischen Sanierung und für den Umstieg auf klimafreundliche Heizungen mit dem Bundesminister für Finanzen für die Jahre 2011 bis 2020 weitere Zusagerahmen festlegen;
+- 1a. weitere Förderungen zusagen und Aufträge erteilen, die im Jahr 2021 einem Barwert von maximal 110,238 Millionen Euro sowie im Jahr 2022 einem Barwert von maximal 150,238 Millionen Euro sowie in den Jahren 2023 bis 2027 insgesamt einem maximalen Barwert von 751 Millionen Euro entsprechen, sowie in den Jahren 2028 und 2029 jeweils einem maximalen Barwert von 150 Millionen Euro entsprechen, wobei Förderungen hiezu auch in den Folgejahren zugesagt und ausbezahlt werden können, sofern das Ansuchen im Jahr des jeweiligen Zusagerahmens gestellt ist; der maximale Barwert erhöht sich
+  - a) für die Jahre 2023 bis 2030 um jenen Betrag, der zur Erfüllung insbesondere der Energieeffizienzziele und Energieeinsparverpflichtungen gemäß der Energieeffizienz-Richtlinie sowie allfälliger nationaler Vorgaben für zusätzliche Förderungen und Aufträge zur Verbesserung der Energieeffizienz erforderlich ist, wobei das sich daraus ergebende Zusagevolumen, zuzüglich jener aus den zusätzlichen Zusagen und Aufträgen zulasten des Energieeffizienz-Fonds gemäß Z 1b dritter Satz, bis zum Jahr 2030 den Betrag von 190 Millionen Euro je Kalenderjahr nicht überschreiten darf;
   - b) für das Jahr 2023 um insgesamt bis zu 20,53 Millionen Euro für Förderungen und Aufträge für Zwecke der Kreislaufwirtschaft (§ 24 Abs. 1 Z 8);
-- 1b. für Zwecke der thermisch-energetischen Sanierung und für den Umstieg auf klimafreundliche Heizungen weitere Förderungen zusagen und Aufträge erteilen, die in den Jahren 2021 und 2022 insgesamt einem Barwert von maximal 800 Millionen Euro sowie in den Jahren 2023 bis 2027 insgesamt einem Barwert von maximal 2 445 Millionen Euro zuzüglich eines Barwertes in Höhe von insgesamt 1 200 Millionen Euro für den Zeitraum 2024 bis 2026 entsprechen; wobei davon in den Jahren 2024 bis 2026 1 000 Millionen Euro für Zwecke des Umstiegs auf klimafreundliche Heizungen und im Jahr 2024 200 Millionen Euro für die thermisch-energetische Sanierung verwendet werden sollen; Förderungen für den Umstieg auf klimafreundliche Heizungen sind an die Gewährung von einschlägigen Förderungen durch die Länder gebunden; der Bund fördert – sofern das Förderungsausmaß gemäß § 27 nicht überschritten wird – mindestens 50% der jeweiligen technologiespezifischen Kostenobergrenzen, angepasst um die Veränderung des Baupreisindex im Vergleich zum Vorjahr; die Höhe der Förderungen von Bund und Ländern soll zumindest 75% der jeweiligen technologiespezifischen Kostenobergrenzen betragen; die Länder haben für das Förderjahr 2024 bis spätestens 31. Jänner 2024 sowie für die Folgejahre bis zum 10. Dezember des vorangehenden Jahres an eine von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie damit beauftragte Stelle schriftlich zu bestätigen, dass die Höhe der zum Zeitpunkt des Inkrafttretens dieser Regelung eingesetzten Landesmittel für einschlägige Förderungen in Förderprogrammen sowie deren Förderintensität im Vergleich zum Jahr 2023 nicht reduziert werden; wird dieser Nachweis durch ein Bundesland nicht erbracht, verringert sich die Gewährung von Förderungen durch die eingesetzten Bundesmittel für den Umstieg auf klimafreundliche Heizungen um 50% in dem jeweiligen Bundesland; der maximale Barwert für die Jahre 2023 bis 2030 erhöht sich um jenen Betrag, der – unter Einrechnung der zusätzlichen Förderungen und Aufträge gemäß Z 1a lit. a – zur Erfüllung insbesondere der Energieeffizienzziele und Energieeinsparverpflichtungen gemäß der Energieeffizienz-Richtlinie sowie allfälliger nationaler Vorgaben für zusätzliche Förderungen und Aufträge zur Verbesserung der Energieeffizienz erforderlich ist; bei Bedarf können Mittel gemäß Z 1c herangezogen werden, soweit die Erreichung der Zwecke gemäß Z 1c dadurch nicht gefährdet erscheint;
-- 1c. für die Unterstützung von einkommensschwachen Haushalte zur Abdeckung erhöhter Kosten infolge von thermisch-energetischen Sanierungsmaßnahmen und für den Umstieg auf klimafreundliche Heizungen den Ländern in den Jahren 2021 und 2022 insgesamt einen Barwert von maximal 140 Millionen Euro sowie in den Jahren 2023 bis 2030 insgesamt einen Barwert von maximal 1 600 Millionen Euro zur Verfügung stellen, wobei die Mittelbereitstellung an die Gewährung einer Förderung von Maßnahmen, die im Rahmen der Förderungen gemäß Z 1b gesetzt wurden, und von einschlägigen Förderungen durch die Länder gebunden sind; die Länder haben zudem den Nachweis zu erbringen, dass durch die Bundesmittel keine Landesmittel ersetzt werden; die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat die näheren Bedingungen für die Bereitstellung dieser Mittel festzulegen; bei Bedarf können Mittel gemäß Z 1b herangezogen werden, soweit die Erreichung der Zwecke gemäß Z 1b dadurch nicht gefährdet erscheint;
-Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Förderungsmittel können neuerlich zugesagt oder vergeben werden. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann im Einvernehmen mit dem Bundesminister für Finanzen eine Erhöhung der Zusagevolumina gemäß Z 1 bis 1b sowie des Unterstützungsvolumens gemäß Z 1c sowie diese Zusage- und Unterstützungsvolumina für die Folgejahre festlegen, wenn dies zur Erreichung der nationalen und europäischen Klimaschutzziele erforderlich ist.
-- 2. für Zwecke der Ausweitung und Dekarbonisierung von Fernwärme- und Fernkältesystemen gemäß § 24 Abs. 1 Z 1a Förderungen zusagen und Aufträge erteilen, die in den Jahren 2021 bis 2030 jährlich einem Barwert von jeweils maximal 30 Millionen Euro zuzüglich eines Barwertes in Höhe von insgesamt 316,9 Millionen Euro für den Zeitraum 2023 bis 2027 entsprechen, wobei in den Jahren 2022 bis 2024 der jährliche Barwert jedenfalls 15 Millionen Euro beträgt; nicht ausgeschöpfte Zusagerahmen eines Jahres können auch in die Folgejahre übertragen werden;
-- 3. für Zwecke der Transformation der Industrie (§ 23 Abs. 4) Förderungen zusagen und Aufträge erteilen, die in den Jahren 2023 bis 2030 insgesamt einem Barwert von insgesamt maximal 2 975 Millionen Euro entsprechen.
-(2g) Die Bundesministerin für Landwirtschaft, Regionen und Tourismus kann auf Grund von Hochwasserschäden im Mai und Juni des Jahres 2013 in den Jahren 2013 bis 2015 zusätzlich zu Abs. 2, 2a und 2b im Rahmen einer Sondertranche für Zwecke der Siedlungswasserwirtschaft (§§16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt einem Barwert von maximal 20 Millionen Euro entspricht.
-(2h) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann für Zwecke der Kreislaufwirtschaft Förderungen zusagen und Aufträge erteilen, die im Jahr 2024 einem Barwert von maximal 133 Millionen Euro, im Jahr 2025 einem Barwert von maximal 78 Millionen Euro sowie in den Jahren 2026 und 2027 einem jährlichen maximalen Barwert von 51 Millionen Euro entsprechen. Nicht zugesagte oder durch Auftragserteilungen gebundene oder nicht in Anspruch genommene Mittel eines Jahres können auch in Folgejahren zugesagt oder eingesetzt werden.
-(2i) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann für Zwecke des Flächenrecyclings Förderungen zusagen und Aufträge erteilen, wobei in den Jahren 2026 und 2027 der jährliche Barwert jedenfalls 2 Millionen Euro beträgt. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Förderungsmittel können neuerlich zugesagt oder vergeben werden. Nicht zugesagte oder durch Auftragserteilungen gebundene oder nicht in Anspruch genommene Mittel eines Jahres können auch in Folgejahren zugesagt oder eingesetzt werden.
+- 1b. für Zwecke der thermisch-energetischen Sanierung und für den Umstieg auf klimafreundliche Heizungen („Sanierungsoffensive des Bundes“) weitere Förderungen zusagen und Aufträge erteilen, die in den Jahren 2021 und 2022 insgesamt einem Barwert von maximal 800 Millionen Euro, in den Jahren 2023 bis 2027 insgesamt einem Barwert von maximal 2.445 Millionen Euro zuzüglich eines Barwertes in Höhe von insgesamt 1.200 Millionen Euro für den Zeitraum 2024 bis 2026 entsprechen; sowie zusätzlich in den Jahren 2026 bis 2030 jährlich einem Barwert von maximal 360 Millionen Euro; der maximale Barwert für die Jahre 2023 bis 2030 erhöht sich um jenen Betrag zulasten des Energieeffizienz-Fonds, der – unter Einrechnung der zusätzlichen Förderungen und Aufträge gemäß Z 1a lit. a – zur Erfüllung insbesondere der Energieeffizienzziele und Energieeinsparverpflichtungen gemäß der Energieeffizienz-Richtlinie sowie allfälliger nationaler Vorgaben für zusätzliche Förderungen und Aufträge zur Verbesserung der Energieeffizienz erforderlich ist; bei Bedarf können Mittel gemäß Z 1c herangezogen werden, soweit die Erreichung der Zwecke gemäß Z 1c dadurch nicht gefährdet erscheint;
+- 1c. für die Unterstützung von einkommensschwachen Haushalten zur Abdeckung erhöhter Kosten infolge von thermisch-energetischen Sanierungsmaßnahmen und für den Umstieg auf klimafreundliche Heizungen den Ländern in den Jahren 2021 und 2022 insgesamt einen Barwert von maximal 140 Millionen Euro sowie in den Jahren 2023 bis 2030 insgesamt einen Barwert von maximal 1 000 Millionen Euro zur Verfügung stellen, wobei die Mittelbereitstellung an die Gewährung einer Förderung von Maßnahmen, die im Rahmen der Förderungen gemäß Z 1b gesetzt wurden, und von einschlägigen Förderungen durch die Länder gebunden sind; die Länder haben zudem den Nachweis zu erbringen, dass durch die Bundesmittel keine Landesmittel ersetzt werden; der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft hat die näheren Bedingungen für die Bereitstellung dieser Mittel festzulegen; bei Bedarf können Mittel gemäß Z 1b herangezogen werden, soweit die Erreichung der Zwecke gemäß Z 1b dadurch nicht gefährdet erscheint;
+Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Förderungsmittel können neuerlich zugesagt oder vergeben werden. Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft, im Rahmen seiner Zuständigkeit der Bundesminister für Wirtschaft, Energie und Tourismus, kann im Einvernehmen mit dem Bundesminister für Finanzen eine Erhöhung der Zusagevolumina gemäß Z 1 bis 1b sowie des Unterstützungsvolumens gemäß Z 1c sowie diese Zusage- und Unterstützungsvolumina für die Folgejahre festlegen, wenn dies zur Erreichung der nationalen und europäischen Klimaschutzziele erforderlich ist.
+- 2. für Zwecke der Ausweitung und Dekarbonisierung von Fernwärme- und Fernkältesystemen gemäß § 24 Abs. 1 Z 1a Förderungen zusagen und Aufträge erteilen, die in den Jahren 2021 bis 2030 insgesamt einem Barwert von 266,9 Millionen Euro entsprechen, wobei der jährliche Barwert jedenfalls 15 Millionen Euro beträgt; nicht ausgeschöpfte Zusagerahmen eines Jahres können auch in die Folgejahre übertragen werden;
+- 3. für Zwecke der Transformation der Industrie (§ 23 Abs. 4) Förderungen zusagen und Aufträge erteilen, die in den Jahren 2023 und 2024 einem Barwert von insgesamt 575 Millionen und in den Jahren 2025 bis 2030 einem Barwert von jährlich maximal 400 Millionen Euro entsprechen.
+(2g) Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft kann auf Grund von Hochwasserschäden im Mai und Juni des Jahres 2013 in den Jahren 2013 bis 2015 zusätzlich zu Abs. 2, 2a und 2b im Rahmen einer Sondertranche für Zwecke der Siedlungswasserwirtschaft (§§16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt einem Barwert von maximal 20 Millionen Euro entspricht.
+(2h) Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft kann für Zwecke der Kreislaufwirtschaft Förderungen zusagen und Aufträge erteilen, die im Jahr 2024 einem Barwert von maximal 83 Millionen Euro, im Jahr 2025 einem Barwert von maximal 70 Millionen Euro sowie in den Jahren 2026 bis 2029 einem jährlichen maximalen Barwert von 81 Millionen Euro entsprechen. Nicht zugesagte oder durch Auftragserteilungen gebundene oder nicht in Anspruch genommene Mittel eines Jahres können auch in Folgejahren zugesagt oder eingesetzt werden.
+(2i) Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft kann für Zwecke des Flächenrecyclings Förderungen zusagen und Aufträge erteilen, wobei in den Jahren 2026 bis 2029 der jährliche Barwert jedenfalls 2 Millionen Euro beträgt. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Förderungsmittel können neuerlich zugesagt oder vergeben werden. Nicht zugesagte oder durch Auftragserteilungen gebundene oder nicht in Anspruch genommene Mittel eines Jahres können auch in Folgejahren zugesagt oder eingesetzt werden.
+(2j) Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft kann für Zwecke des Biodiversitätsfonds Förderungen zusagen und Aufträge erteilen, die in den Jahren 2025 bis 2029 jedenfalls einem Barwert von 5 Millionen Euro pro Jahr entsprechen. Nicht zugesagte oder durch Auftragserteilungen gebundene oder nicht in Anspruch genommene Mittel eines Jahres können auch in Folgejahren zugesagt oder eingesetzt werden.
 (3) Der Aufwand für folgende Aufträge gemäß § 12 Abs. 8 ist ganz oder teilweise aus Mitteln gemäß Abs. 1 zu tragen:
 - 1. Aufträge nach § 17 Abs. 1 Z 6 und § 21 unter Einrechnung in den Zusagerahmen gemäß § 6 Abs. 2 und 2a;
 - 1a. Aufträge nach § 17a Z 6 aus dem Reinvermögen des Umwelt- und Wasserwirtschaftsfonds unter Einrechnung in den Zusagerahmen gemäß § 6 Abs. 2e;
@@ -118,26 +118,26 @@ Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch gen
 - 4. Aufträge nach § 37 unter Einrechnung in den Zusagerahmen gemäß § 6 Abs. 2d;
 - 5. Aufträge im Zusammenhang mit der internationalen Klimafinanzierung (§§ 48a bis 48c);
 - 6. Aufträge zur Durchführung von Maßnahmen gemäß § 48e.
-(4) Die Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung (AWS) kann ab dem Jahr 2020 im eigenen Namen und auf eigene Rechnung Haftungen für Energie-Contracting-Verträge zur Umsetzung von Investitionen zur Energiegewinnung aus erneuerbaren Energieträgern und zur Einsparung oder effizienten Bereitstellung von Endenergie eingehen. Voraussetzung für die Übernahme der Verpflichtung des Bundes ist die Zustimmung der Beauftragten bzw. des Beauftragten (Stellvertreterin bzw. Stellvertreter). Die sonstigen Voraussetzungen und Bedingungen für die vertragliche Übernahme von Haftungen durch die AWS sind in den von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie gemäß § 13 Abs. 5 Z 1 im Einvernehmen mit dem Bundesminister für Finanzen zu erlassenden Richtlinien für die Umweltförderung im Inland „Klima-Haftungen“ festzulegen. Der Bundesminister für Finanzen ist ermächtigt, sich namens des Bundes zu verpflichten, die AWS schadlos zu halten, wenn diese Zahlungen aus übernommenen Haftungen zu leisten hat, soweit diese Zahlungen nicht im Rahmen jener Mittel Bedeckung finden, die der AWS für die Zahlungen zur Erfüllung von Leistungen aus übernommenen Haftungen zur Verfügung stehen. Der Bundesminister für Finanzen darf Schadloshaltungsverpflichtungen
+(4) Die Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung (AWS) kann ab dem Jahr 2020 im eigenen Namen und auf eigene Rechnung Haftungen zur Umsetzung von Investitionen zur Energiegewinnung aus erneuerbaren Energieträgern und zur Einsparung oder effizienten Bereitstellung von Endenergie eingehen. Voraussetzung für die Übernahme der Verpflichtung des Bundes ist die Zustimmung der Beauftragten bzw. des Beauftragten (Stellvertreterin bzw. Stellvertreter). Die sonstigen Voraussetzungen und Bedingungen für die vertragliche Übernahme von Haftungen durch die AWS sind in den von dem Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft gemäß § 13 Abs. 5 Z 1 im Einvernehmen mit dem Bundesminister für Finanzen zu erlassenden Richtlinien für die Umweltförderung im Inland „Klima-Haftungen“ festzulegen. Der Bundesminister für Finanzen ist ermächtigt, sich namens des Bundes zu verpflichten, die AWS schadlos zu halten, wenn diese Zahlungen aus übernommenen Haftungen zu leisten hat, soweit diese Zahlungen nicht im Rahmen jener Mittel Bedeckung finden, die der AWS für die Zahlungen zur Erfüllung von Leistungen aus übernommenen Haftungen zur Verfügung stehen. Der Bundesminister für Finanzen darf Schadloshaltungsverpflichtungen
 - 1. nur bis zu einem jeweils ausstehenden Gesamtbetrag von insgesamt 1 Milliarde Euro an Kapital zuzüglich Zinsen und Kosten sowie
 - 2. im Einzelfall nur bis zu einem ausstehenden Gesamtbetrag von 5 Millionen Euro an Kapital zuzüglich Zinsen und Kosten und für eine maximale Laufzeit von 20 Jahren
-übernehmen. Abweichend von § 12 Abs. 2 erfolgt die Befassung der Kommission in Angelegenheiten der Umweltförderung im Inland bezüglich der vertraglichen Übernahme von Haftungen in sinngemäßer Anwendung des § 11 Abs. 3 Z 5. Im Übrigen gelten die Verfahrensregeln gemäß § 12, soweit in diesem Gesetz nicht anderes bestimmt ist, sinngemäß. Die Befassung der Kommission in Angelegenheiten der Umweltförderung im Inland bezüglich der vertraglichen Übernahme von Haftungen erfolgt in sinngemäßer Anwendung des § 11 Abs. 3 Z 5. Der Bundesminister für Finanzen hat nach Anhörung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zur Wahrung der Rechte und Interessen des Bundes eine Beauftragte oder einen Beauftragten und eine Stellvertreterin oder einen Stellvertreter der Beauftragten bzw. des Beauftragten zu bestellen. § 76 Abs. 9 des Bankwesengesetzes (BWG), BGBl. Nr. 532/1993, ist auf die Beauftragten bzw. deren Stellvertretung sinngemäß anzuwenden. § 3 sowie § 7 Abs. 6 bis 9 des Bundesgesetzes über besondere Förderungen von kleinen und mittleren Unternehmen (KMU-Förderungsgesetz), BGBl. Nr. 432/1996 gelten sinngemäß. Die AWS hat zum Zwecke der Risikovorsorge für Zahlungen aus den gemäß diesem Absatz übernommenen Haftungen eine eigene Rücklage zu bilden. Diese Rücklage darf nur für Zahlungen aufgrund von gemäß diesem Absatz übernommenen Haftungen verwendet werden. Diese Rücklage ist getrennt von den Rücklagen gemäß §§ 1, 11 und 14 Garantiegesetz 1977 und § 7 Abs. 1 KMUFörderungsgesetz zu führen und im Jahresabschluss der AWS auszuweisen. Die AWS hat insbesondere Haftungsentgelte, Rückflüsse aus Haftungszahlungen, Rückflüsse aus der Betreibung von auf die AWS übergegangenen Forderungen und Rückflüsse aus der Verwertung von Sicherheiten in diese Rücklage einzustellen.
+übernehmen. Abweichend von § 12 Abs. 2 erfolgt die Befassung der Kommission in Angelegenheiten der Umweltförderung im Inland bezüglich der vertraglichen Übernahme von Haftungen in sinngemäßer Anwendung des § 11 Abs. 3 Z 5. Im Übrigen gelten die Verfahrensregeln gemäß § 12, soweit in diesem Gesetz nicht anderes bestimmt ist, sinngemäß. Die Befassung der Kommission in Angelegenheiten der Umweltförderung im Inland bezüglich der vertraglichen Übernahme von Haftungen erfolgt in sinngemäßer Anwendung des § 11 Abs. 3 Z 5. Der Bundesminister für Finanzen hat nach Anhörung des Bundesministers für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft zur Wahrung der Rechte und Interessen des Bundes eine Beauftragte oder einen Beauftragten und eine Stellvertreterin oder einen Stellvertreter der Beauftragten bzw. des Beauftragten zu bestellen. § 76 Abs. 9 des Bankwesengesetzes (BWG), BGBl. Nr. 532/1993, ist auf die Beauftragten bzw. deren Stellvertretung sinngemäß anzuwenden. § 3 sowie § 7 Abs. 6 bis 9 des Bundesgesetzes über besondere Förderungen von kleinen und mittleren Unternehmen (KMU-Förderungsgesetz), BGBl. Nr. 432/1996 gelten sinngemäß. Die AWS hat zum Zwecke der Risikovorsorge für Zahlungen aus den gemäß diesem Absatz übernommenen Haftungen eine eigene Rücklage zu bilden. Diese Rücklage darf nur für Zahlungen aufgrund von gemäß diesem Absatz übernommenen Haftungen verwendet werden. Diese Rücklage ist getrennt von den Rücklagen gemäß §§ 1, 11 und 14 Garantiegesetz 1977 und § 7 Abs. 1 KMUFörderungsgesetz zu führen und im Jahresabschluss der AWS auszuweisen. Die AWS hat insbesondere Haftungsentgelte, Rückflüsse aus Haftungszahlungen, Rückflüsse aus der Betreibung von auf die AWS übergegangenen Forderungen und Rückflüsse aus der Verwertung von Sicherheiten in diese Rücklage einzustellen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40257506","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 6a","id":"NOR40269995","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Europäische Mittel**
-§ 6a. Für Förderungen nach diesem Bundesgesetz kann die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch die Bundesministerin für Landwirtschaft, Regionen und Tourismus, ungeachtet des Einsatzes nationaler Mittel auch Europäische Mittel heranziehen. Dabei gilt Folgendes:
+§ 6a. Für Förderungen nach diesem Bundesgesetz kann der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft ungeachtet des Einsatzes nationaler Mittel auch Europäische Mittel heranziehen. Dabei gilt Folgendes:
 - 1. Für die im Österreichischen Aufbau- und Resilienzplan 2020 – 2026 (ÖARP) festgelegten Investitionen der Kreislaufwirtschaft (§ 48m Abs. 1) sowie die Investitionen des Flächenrecyclings (§ 48n) hat die Bedeckung der Förderungen und Aufträge ausschließlich aus den für diese Zwecke vorgesehenen Mittel des Europäischen Wiederaufbaufonds zu erfolgen; soweit diese Förderungen und Aufträge im Rahmen der Umweltförderung im Inland abgewickelt werden, werden diese nicht in die Zusagerahmen gemäß (§ 6 Abs. 2f Z 1a) eingerechnet.
 - 2. Die im ÖARP festgelegten Förderungen und Aufträge von Investitionen betreffend den Umstieg auf klimafreundliche Heizungen werden in den gemäß § 6 Abs. 2f Z 1b festgelegten Zusagerahmen eingerechnet.
 - 3. Für die sonstigen im ÖARP oder in Programmen anderer Europäischer Finanzierungsmechanismen festgelegten Investitionen gemäß dem 3. und 5b. Abschnitt hat die Bedeckung der Förderungen und Aufträge aus den für diese Zwecke vorgesehenen Mittel des Europäischen Wiederaufbaufonds oder der sonstigen Europäischen Finanzierungsmechanismen zu erfolgen, wobei keine Einrechnung in die Zusagerahmen und Unterstützungsvolumina gemäß § 6 Abs. 2f erfolgt und die Mittel gemäß § 6 Abs. 1a Z 2 nicht reduziert werden.
 Die Kosten der Abwicklung der Förderungen und Aufträge gemäß Z 1 und Z 3 werden aus den Mitteln gemäß § 6 Abs. 1b Z 2, Z 3, Z 6 und Z 7 bedeckt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40257507","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 7","id":"NOR40269996","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Kommissionen**
-§ 7. Zur Beratung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch der Bundesministerin für Landwirtschaft, Regionen und Tourismus, bei der Entscheidung über Ansuchen auf Förderung oder Anbote für den Verkauf von Ansprüchen auf Emissionsreduktionseinheiten, der Erstellung der Richtlinien (§ 13) und der Förderungs- und Ankaufsprogramme werden folgende Kommissionen eingerichtet:
+§ 7. Zur Beratung des jeweils zuständigen Bundesministers bei der Entscheidung über Ansuchen auf Förderung oder Anbote für den Verkauf von Ansprüchen auf Emissionsreduktionseinheiten, der Erstellung der Richtlinien (§ 13) und der Förderungs- und Ankaufsprogramme werden folgende Kommissionen eingerichtet:
 - 1. Kommission in Angelegenheiten der Wasserwirtschaft;
 - 2. Kommission in Angelegenheiten der Umweltförderung im Inland;
 - 3. Kommission in Angelegenheiten der Altlastensanierung;
@@ -146,55 +146,58 @@ Die Kosten der Abwicklung der Förderungen und Aufträge gemäß Z 1 und Z 3 wer
 - 6. Kommission in Angelegenheiten der Kreislaufwirtschaft und des Flächenrecyclings.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40223642","since":"2020-08-07","amended_by":"BGBl. I Nr. 98/2020"} -->
+<!-- {"label":"§ 8","id":"NOR40269997","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
-§ 8. (1) Die Mitglieder und deren jeweilige Ersatzmitglieder der Kommissionen (§ 7) werden für die Dauer der Gesetzgebungsperiode von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch von der Bundesministerin für Landwirtschaft, Regionen und Tourismus, auf Vorschlag der entsendenden Stellen bestellt. Die Ersatzmitglieder dürfen ihre Funktion nur in Abwesenheit des vertretenen Mitgliedes ausüben.
+§ 8. (1) Die Mitglieder und deren jeweilige Ersatzmitglieder der Kommissionen (§ 7) werden für die Dauer der Gesetzgebungsperiode von dem Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft auf Vorschlag der entsendenden Stellen bestellt. Die Ersatzmitglieder dürfen ihre Funktion nur in Abwesenheit des vertretenen Mitgliedes ausüben.
 (2) Die Funktionsperiode der Mitglieder (Ersatzmitglieder) gemäß Abs. 1 endet
 - 1. durch Zeitablauf;
 - 2. durch Tod;
 - 3. durch Abberufung über Vorschlag der entsendenden Stelle oder auf Wunsch des Mitgliedes (Ersatzmitgliedes);
 - 4. durch Abberufung bei grober Pflichtverletzung oder sonstigem wichtigen Grund oder
 - 5. durch Abberufung bei dauernder Unfähigkeit zur ordnungsgemäßen Ausübung des Amtes.
-(3) Der Vorsitzende einer Kommission und seine Stellvertreter sind von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch von der Bundesministerin für Landwirtschaft, Regionen und Tourismus, für die in Abs. 1 genannte Zeit nach Vorschlag der Kommission aus deren Mitgliedern zu bestellen.
+(3) Der Vorsitzende einer Kommission und seine Stellvertreter sind von dem Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft für die in Abs. 1 genannte Zeit nach Vorschlag der Kommission aus deren Mitgliedern zu bestellen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40242575","since":"2022-03-19","amended_by":"BGBl. I Nr. 26/2022"} -->
+<!-- {"label":"§ 9","id":"NOR40269998","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
-§ 9. (1) Die Kommissionen sind zur konstituierenden Sitzung von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch von der Bundesministerin für Landwirtschaft, Regionen und Tourismus, einzuberufen.
+§ 9. (1) Die Kommissionen sind zur konstituierenden Sitzung von dem Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft, im Rahmen seiner Zuständigkeit von dem Bundesminister für Wirtschaft, Energie und Tourismus, einzuberufen.
 (2) Eine Kommission ist, ausgenommen zur konstituierenden Sitzung, vom Vorsitzenden, im Falle der Verhinderung von dessen Stellvertreter bei Bedarf einzuberufen. Die Kommissionen tagen in Sitzungen an einem vorgegebenen Ort oder in Form von Videokonferenzen. Die jeweilige Kommission kann für einzelne Kommissionsaufgaben die Herbeiführung einer Kommissionsempfehlung auch im Umlaufverfahren festlegen oder in Fällen, in denen eine Behandlung innerhalb der Kommission aufgrund der Eindeutigkeit der Förderungsfähigkeit nicht notwendig erscheint, auf eine Befassung im Vorfeld der Förderentscheidung verzichten. Zur Vorbereitung der Empfehlungen der Kommission können von dieser auch Arbeitsgruppen eingerichtet werden.
-(3) Auf Verlangen der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch der Bundesministerin für Landwirtschaft, Regionen und Tourismus, oder von mindestens einem Viertel der Mitglieder einer Kommission ist eine Sitzung innerhalb von 14 Tagen nach Stellung des Begehrens einzuberufen.
+(3) Auf Verlangen des Bundesministers für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft oder des Bundesministers für Wirtschaft, Energie und Tourismus im Rahmen seiner Zuständigkeit oder von mindestens einem Viertel der Mitglieder einer Kommission ist eine Sitzung innerhalb von 14 Tagen nach Stellung des Begehrens einzuberufen.
 (4) Empfehlungen und sonstige Beschlüsse einer Kommission können nur unter Stimmabgabe von mindestens der Hälfte der Mitglieder mit Stimmenmehrheit verabschiedet werden. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden. Die Beratungen und Beschlußfassungen einer Kommission sind nach der auf Vorschlag der jeweiligen Kommission zu erlassenden Geschäftsordnung vorzunehmen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40242576","since":"2022-03-19","amended_by":"BGBl. I Nr. 26/2022"} -->
+<!-- {"label":"§ 10","id":"NOR40269999","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
-§ 10. (1) Die Empfehlungen der Kommissionen für die Entscheidung über Ansuchen auf Förderung oder Anbote für den Verkauf von Ansprüchen auf Emissionsreduktionseinheiten an die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch an die Bundesministerin für Landwirtschaft, Regionen und Tourismus, sind unter Bedachtnahme auf die entsprechenden gesetzlichen Bestimmungen, die Bestimmungen der Richtlinien, der Förderungs- oder Ankaufsprogramme und der finanziellen Bedeckung zu geben.
+§ 10. (1) Die Empfehlungen der Kommissionen für die Entscheidung über Ansuchen auf Förderung oder Anbote für den Verkauf von Ansprüchen auf Emissionsreduktionseinheiten an den jeweils zuständigen Bundesminister sind unter Bedachtnahme auf die entsprechenden gesetzlichen Bestimmungen, die Bestimmungen der Richtlinien, der Förderungs- oder Ankaufsprogramme und der finanziellen Bedeckung zu geben.
 (2) Für die Tätigkeit der Kommissionsmitglieder wird keine Entschädigung geleistet.
 (3) Die Mitglieder und Ersatzmitglieder einer Kommission sind zur gewissenhaften und objektiven Ausübung ihrer Funktion verpflichtet.
-(4) Die Mitglieder und Ersatzmitglieder einer Kommission dürfen Daten oder Informationen, die ihnen in dieser Eigenschaft anvertraut worden oder zugänglich geworden sind, während der Dauer ihrer Bestellung und auch nach Erlöschen ihrer Funktion nicht offenbaren oder verwerten. Dies gilt nicht für Daten oder Informationen, die aufgrund der Wahrnehmung der nach diesem Bundesgesetz übertragenen Aufgaben oder die mit Zustimmung des Förderwerbers veröffentlicht werden können.
+(4) Die Mitglieder und Ersatzmitglieder einer Kommission sind dazu verpflichtet die Vorschriften der Datenschutz-Grundverordnung (DSGVO) sowie die einschlägigen nationalen Datenschutzbestimmungen einzuhalten. Die Mitglieder und Ersatzmitglieder einer Kommission dürfen Daten oder Informationen, die ihnen in dieser Eigenschaft anvertraut worden oder zugänglich geworden sind, während der Dauer ihrer Bestellung und auch nach Erlöschen ihrer Funktion nicht offenbaren oder verwerten. Dies gilt nicht für Daten oder Informationen, die aufgrund der Wahrnehmung der nach diesem Bundesgesetz übertragenen Aufgaben oder die mit Zustimmung des Förderwerbers veröffentlicht werden können sowie für Informationen die in Vollziehung der Gesetze zu veröffentlichen sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40242577","since":"2022-03-19","amended_by":"BGBl. I Nr. 26/2022"} -->
+<!-- {"label":"§ 11","id":"NOR40270000","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
-§ 11. (1) Ungeachtet der Abwicklung der Haftungen gemäß § 6 Abs. 4 ist mit der Abwicklung der übrigen Förderungen nach diesem Bundesgesetz eine geeignete Stelle (Abwicklungsstelle) zu betrauen. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch die Bundesministerin für Landwirtschaft, Regionen und Tourismus, wird ermächtigt, die Abwicklungsstelle per Verordnung festzulegen und im Einvernehmen mit dem Bundesminister für Finanzen einen Vertrag über die inhaltliche Ausgestaltung der Abwicklung mit der Abwicklungsstelle abzuschließen.
+§ 11. (1) Ungeachtet der Abwicklung der Haftungen gemäß § 6 Abs. 4 ist mit der Abwicklung der übrigen Förderungen nach diesem Bundesgesetz eine geeignete Stelle (Abwicklungsstelle) zu betrauen. Der jeweils zuständige Bundesminister wird ermächtigt, die Abwicklungsstelle per Verordnung festzulegen und im Einvernehmen mit dem Bundesminister für Finanzen einen Vertrag über die inhaltliche Ausgestaltung der Abwicklung mit der Abwicklungsstelle abzuschließen.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 96/1997)
 (3) Der Vertrag hat insbesondere zu regeln
 - 1. die Aufbereitung und Prüfung der Förderungsansuchen gemäß den Bestimmungen dieses Gesetzes und den jeweiligen Richtlinien;
-- 2. die Übermittlung der aufbereiteten Förderungsansuchen an die entsprechende Kommission zur Beratung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch der Bundesministerin für Landwirtschaft, Regionen und Tourismus, hinsichtlich der Förderungsentscheidung;
-- 3. den Abschluß der Verträge im Namen und auf Rechnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch der Bundesministerin für Landwirtschaft, Regionen und Tourismus, mit den Förderungswerbern, die Abrechnung und die Auszahlung der Förderungsmittel sowie die Kontrolle der Einhaltung der Förderungsbedingungen;
+- 2. die Übermittlung der aufbereiteten Förderungsansuchen an die entsprechende Kommission zur Beratung des jeweils zuständigen Bundesministers hinsichtlich der Förderungsentscheidung;
+- 3. den Abschluss der Verträge im Namen und auf Rechnung des jeweils zuständigen Bundesministers mit den Förderungswerbern, die Abrechnung und die Auszahlung der Förderungsmittel sowie die Kontrolle der Einhaltung der Förderungsbedingungen;
 - 4. die Rückforderung von gewährten Förderungsmitteln und den Kostenersatz bei den in § 33 angeführten Fällen;
-- 5. die Aufbereitung und die Erstellung von Unterlagen für die entsprechende Kommission und die Durchführung der Entscheidung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch der Bundesministerin für Landwirtschaft, Regionen und Tourismus, hinsichtlich der Maßnahmen nach § 12 Abs. 8;
-- 6. die jährliche Vorlage eines geprüften Rechnungsabschlusses bis spätestens 1. Mai des Folgejahres an die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch an die Bundesministerin für Landwirtschaft, Regionen und Tourismus;
-- 7. die Vorlage eines Wirtschaftsplanes für das Folgejahr bis Ende des Geschäftsjahres an die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch an die Bundesministerin für Landwirtschaft, Regionen und Tourismus;
-- 8. die Vorlage von Tätigkeitsberichten an die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch an die Bundesministerin für Landwirtschaft, Regionen und Tourismus;
+- 5. die Aufbereitung und die Erstellung von Unterlagen für die entsprechende Kommission und die Durchführung der Entscheidung des jeweils zuständigen Bundesministers hinsichtlich der Maßnahmen nach § 12 Abs. 8;
+- 6. die jährliche Vorlage eines geprüften Rechnungsabschlusses bis spätestens 1. Mai des Folgejahres an den jeweils zuständigen Bundesminister;
+- 7. die Vorlage eines Wirtschaftsplanes für das Folgejahr bis Ende des Geschäftsjahres an den jeweils zuständigen Bundesminister;
+- 8. die Vorlage von Tätigkeitsberichten an den jeweils zuständigen Bundesminister;
 - 9. Vertragsauflösungsgründe;
 - 10. den Gerichtsstand.
 (4) Für die Abwicklung der Förderung ist ein angemessenes Entgelt festzusetzen.
-(5) Die Abwicklungsstelle hat bei der Erarbeitung von Entwürfen der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch der Bundesministerin für Landwirtschaft, Regionen und Tourismus, betreffend Förderungsprogramme für einen mindestens die nächsten drei Jahre umfassenden Zeitraum mitzuwirken. Dazu ist eine Finanzvorschau von der Abwicklungsstelle vorzulegen. Darin sind die bereits in Durchführung befindlichen und die beabsichtigten Projekte, die zu künftigen Belastungen führen, darzustellen.
-(6) Die Geschäfte sind mit der Sorgfalt eines ordentlichen Kaufmannes zu führen. Für die Abwicklung der Förderung ist ein gesonderter Rechnungskreis zu führen.
-(7) Der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch der Bundesministerin für Landwirtschaft, Regionen und Tourismus, ist jederzeit Einsicht insbesondere in die Förderungsansuchen und in die deren Abwicklung betreffenden Unterlagen zu gewähren.
-(8) Der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch der Bundesministerin für Landwirtschaft, Regionen und Tourismus, sind von der Abwicklungsstelle Auskünfte über Förderungsansuchen und deren Abwicklung zu erteilen und auf Verlangen entsprechende Berichte zu übermitteln.
-(9) Für die Prüfung der Tätigkeit nach diesem Bundesgesetz hat die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheit der Wasserwirtschaft jedoch die Bundesministerin für Landwirtschaft, Regionen und Tourismus, einen Wirtschaftsprüfer zu bestellen, der nicht mit dem nach handelsrechtlichen Bestimmungen zu bestellenden Abschlußprüfer ident ist. Der Wirtschaftsprüfer hat auch die Angemessenheit des jährlich festzustellenden Entgelts und die Kosten zu prüfen. Der Wirtschaftsprüfer hat das Ergebnis der Prüfung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch der Bundesministerin für Landwirtschaft, Regionen und Tourismus, umgehend vorzulegen.
+(5) Die Abwicklungsstelle hat bei der Erarbeitung von Entwürfen dem jeweils zuständigen Bundesminister betreffend Förderungsprogramme für einen mindestens die nächsten drei Jahre umfassenden Zeitraum mitzuwirken. Dazu ist eine Finanzvorschau von der Abwicklungsstelle vorzulegen. Darin sind die bereits in Durchführung befindlichen und die beabsichtigten Projekte, die zu künftigen Belastungen führen, darzustellen.
+(6) Die Geschäfte sind mit der Sorgfalt einer ordentlichen Unternehmerin zu führen. Für die Abwicklung der Förderung ist ein gesonderter Rechnungskreis zu führen.
+(7) Dem jeweils zuständigen Bundesminister ist jederzeit Einsicht insbesondere in die Förderungsansuchen und in die deren Abwicklung betreffenden Unterlagen zu gewähren.
+(8) Dem jeweils zuständigen Bundesminister sind von der Abwicklungsstelle Auskünfte über Förderungsansuchen und deren Abwicklung zu erteilen und auf Verlangen entsprechende Berichte zu übermitteln.
+(8a) Die Abwicklungsstelle ist verpflichtet, für ein transparentes Monitoring über den Verlauf der Liquidität der jeweiligen Förderinstrumente in standardisierter Form zu sorgen.
+- 1. Diese Daten sind dem Bundesministerium für Finanzen, dem Bundesministerium für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft sowie dem Bundesministerium für Wirtschaft, Energie und Tourismus alle zwei Monate zu übermitteln.
+- 2. Die Abwicklungsstelle sorgt für die Vollständigkeit und Aktualität der übermittelten Daten, wobei der Schutz personenbezogener Daten sichergestellt sein muss.
+(9) Für die Prüfung der Tätigkeit nach diesem Bundesgesetz hat der jeweils zuständige Bundesminister einen Wirtschaftsprüfer zu bestellen, der nicht mit dem nach handelsrechtlichen Bestimmungen zu bestellenden Abschlussprüfer ident ist. Der Wirtschaftsprüfer hat auch die Angemessenheit des jährlich festzustellenden Entgelts und die Kosten zu prüfen. Der Wirtschaftsprüfer hat das Ergebnis der Prüfung dem jeweils zuständigen Bundesminister umgehend vorzulegen.
 (10) Die Abwicklungsstelle unterliegt hinsichtlich ihrer Tätigkeit nach diesem Gesetz der Kontrolle durch den Rechnungshof.
 (Anm.: Abs. 11 aufgehoben durch BGBl. I Nr. 96/1997)
 
@@ -215,22 +218,22 @@ Die Kosten der Abwicklung der Förderungen und Aufträge gemäß Z 1 und Z 3 wer
 abzufragen und zu verarbeiten., wenn diese Daten verfügbar sind und zur Feststellung der Förderungswürdigkeit eines Förderungswerbers oder zur Überprüfung der Voraussetzungen für die Gewährung von Förderungen aus dem Unterstützungsvolumen oder für allfällige Rückforderungen erforderlich sind.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40248489","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 12","id":"NOR40270001","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Förderungsverfahren**
-§ 12. (1) Förderungsansuchen sind unter Anschluss der erforderlichen Unterlagen, soweit in anderen Bestimmungen dieses Gesetzes nichts anderes bestimmt, bei der Abwicklungsstelle (§ 11) oder bei einer von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch von der Bundesministerin für Landwirtschaft, Regionen und Tourismus, in deren Vertretung zur Annahme von Ansuchen ermächtigten Stelle einzubringen.
+§ 12. (1) Förderungsansuchen sind unter Anschluss der erforderlichen Unterlagen, soweit in anderen Bestimmungen dieses Gesetzes nichts anderes bestimmt, bei der Abwicklungsstelle (§ 11) oder bei einer von dem jeweils zuständigen Bundesminister in deren Vertretung zur Annahme von Ansuchen ermächtigten Stelle einzubringen.
 (2) Die Förderungsansuchen sind gemäß den jeweiligen Bestimmungen dieses Gesetzes und den Richtlinien von der Abwicklungsstelle zu prüfen und – vorbehaltlich eines Befassungsverzichtes gemäß § 9 Abs. 2 – der entsprechenden Kommission vorzulegen. Dem Förderungswerber ist in jenen Fällen, in denen die Abwicklungsstelle zu einem vom Förderungsansuchen abweichenden Förderungsvorschlag kommt, die Möglichkeit einer ergänzenden Stellungnahme zu diesem Vorschlag der Abwicklungsstelle einzuräumen.
 (3) Auf Anfrage sind dem Förderungswerber die der Beurteilung des Förderungsansuchens zugrundegelegten Unterlagen, wie Regionalstudien, Variantenuntersuchungen und generellen Projekte, bekanntzugeben.
-(4) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch die Bundesministerin für Landwirtschaft, Regionen und Tourismus, entscheidet über das Förderungsansuchen unter Bedachtnahme auf die Empfehlung der entsprechenden Kommission.
-(5) Nach stattgebender Entscheidung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch der Bundesministerin für Landwirtschaft, Regionen und Tourismus, hat die Abwicklungsstelle einen Förderungsvertrag mit dem Förderungswerber abzuschließen.
+(4) Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft, in Angelegenheiten der Förderungen im Rahmen des Energieeffizienz-Fonds sowie der Transformation der Industrie jedoch der Bundesminister für Wirtschaft, Energie und Tourismus, entscheidet über das Förderungsansuchen unter Bedachtnahme auf die Empfehlung der entsprechenden Kommission.
+(5) Nach stattgebender Entscheidung des jeweils zuständigen Bundesministers hat die Abwicklungsstelle einen Förderungsvertrag mit dem Förderungswerber abzuschließen.
 (6) Bei Ablehnung ist der Förderungswerber von der Abwicklungsstelle unter Angabe der für die Entscheidung maßgeblichen Gründe zu verständigen, sofern der Fördernehmer dies im Rahmen der Verständigung gemäß Abs. 2 schriftlich einfordert.
 (7) Im Förderungsvertrag gemäß Abs. 5 sind Bedingungen, Auflagen und Vorbehalte aufzunehmen, die insbesondere der Einhaltung der Ziele dieses Bundesgesetzes dienen.
-(8) Es kann, soweit öffentliche Rücksichten dies erfordern,
-- 1. die Bundesministerin für Landwirtschaft, Regionen und Tourismus Aufträge zur Durchführung von Maßnahmen gemäß § 17 Abs. 1 Z 6, § 17a Z 6 und § 21,
-- 2. die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie Aufträge zur Durchführung von Maßnahmen gemäß § 24 Abs. 1 Z 4, § 24 Abs. 2, § 27a, § 30 Z 3 und 4, § 30a Z 1 und 2, § 33a und § 48e sowie von themenspezifischen Aktionsprogrammen im Zusammenhang mit der Umsetzung der österreichischen Klimastrategie sowie des integrierten nationalen Energie- und Klimaplans für Österreich sowie
-- 3. die gemäß Z 1 oder 2 jeweils zuständige Bundesministerin auch Aufträge zur Durchführung von sonstigen, im Zusammenhang mit den Förderungen oder Ankäufen nach diesem Bundesgesetz stehenden Maßnahmen, insbesondere zur Optimierung der Förderungen und Ankäufe,
+(8) Es kann, soweit öffentliche Rücksichten dies erfordern der jeweils zuständige Bundesminister,
+- 1. Aufträge zur Durchführung von Maßnahmen gemäß § 17 Abs. 1 Z 6, § 17a Z 6 und § 21,
+- 2. Aufträge zur Durchführung von Maßnahmen gemäß § 24 Abs. 1 Z 4, § 24 Abs. 2, § 27a, § 30 Z 3 und 4, § 30a Z 1 und 2, § 33a, § 48e, § 48m und § 48n sowie von themenspezifischen Aktionsprogrammen im Zusammenhang mit der Umsetzung des nationalen Energie- und Klimaplans für Österreich (NEKP) sowie
+- 3. Aufträge zur Durchführung von sonstigen, im Zusammenhang mit den Förderungen oder Ankäufen nach diesem Bundesgesetz stehenden Maßnahmen, insbesondere zur Optimierung der Förderungen und Ankäufe,
 erteilen. Soweit dem keine Unvereinbarkeitsgründe oder sonstige rechtliche Gründe entgegenstehen, kann die Betrauung auch an die Abwicklungsstelle erfolgen. Diese Bestimmungen sind sinngemäß auch für Aufträge im Zusammenhang mit der internationalen Klimafinanzierung (§§ 48a bis 48c) anzuwenden.
-(9) Die Bundesministerin für Landwirtschaft, Regionen und Tourismus kann nach Befassung der Kommission in Angelegenheiten der Wasserwirtschaft Maßnahmen zur Verbesserung des ökologischen Zustandes der Gewässer gemäß § 17a Z 1 und 5 finanzieren,
+(9) Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft kann nach Befassung der Kommission in Angelegenheiten der Wasserwirtschaft Maßnahmen zur Verbesserung des ökologischen Zustandes der Gewässer gemäß § 17a Z 1 und 5 finanzieren,
 - 1. wenn der Bund als Träger eines bestehenden wasserrechtlichen Konsenses verpflichtet ist, diese umzusetzen, oder
 - 2. wenn auf Flächen des öffentlichen Wassergutes (§ 4 des Wasserrechtsgesetzes 1959 – WRG 1959, BGBl. Nr. 215/1959, in der jeweils geltenden Fassung) im öffentlichen Interesse eine einmalige Maßnahmensetzung durch den Bund als Grundeigentümer erforderlich ist, die infolge des Erlöschens des Wasserbenutzungsrechtes dem letzten Wasserberechtigten (§ 29 WRG 1959) nicht aufgetragen werden kann, weil
   - a) dieser nicht mehr existent ist oder
@@ -238,10 +241,10 @@ erteilen. Soweit dem keine Unvereinbarkeitsgründe oder sonstige rechtliche Grü
 Diese Maßnahmen müssen mit der ökologischen Prioritätenreihung des Nationalen Gewässerbewirtschaftungsplanes (§ 55c WRG 1959) in Einklang stehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40248490","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 13","id":"NOR40270002","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Richtlinien**
-§ 13. (1) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch die Bundesministerin für Landwirtschaft, Regionen und Tourismus, hat Richtlinien für die Durchführung der Förderungen zu erlassen.
+§ 13. (1) Der jeweils zuständige Bundesminister hat Richtlinien für die Durchführung der Förderungen zu erlassen.
 (2) Die Förderungsrichtlinien haben insbesondere Bestimmungen zu enthalten über
 - 1. Gegenstand der Förderung;
 - 2. förderbare Kosten;
@@ -253,7 +256,7 @@ Diese Maßnahmen müssen mit der ökologischen Prioritätenreihung des Nationale
   - b) Auszahlungsmodus
   - c) Berichtslegung (Kontrollrechte)
   - d) Einstellung und Rückforderung der Förderung;
-- 7. Gerichtsstand.
+- 7. – soweit anwendbar – beihilfenrechtliche Grundlagen.
 (3) Die technischen Richtlinien haben insbesondere Bestimmungen zu enthalten über
 - 1. Grundsätze der Projektierung und Vorleistungen;
 - 2. Umfang und Art der Planungsunterlagen, insbesondere der Variantenuntersuchungen;
@@ -263,15 +266,15 @@ Die technischen Richtlinien sind jedenfalls für Angelegenheiten der Siedlungswa
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 98/2013)
 (5) Bei der Erlassung der Richtlinien hat die jeweils zuständige Bundesministerin das Einvernehmen
 - 1. mit dem Bundesminister für Finanzen hinsichtlich der Richtlinien nach Abs. 2,
-- 2. mit dem Bundesminister für Arbeit und Wirtschaft hinsichtlich der Richtlinien nach Abs. 2 betreffend die Umweltförderung im Inland, ausgenommen jener gemäß § 6 Abs. 4 und
-- 3. mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus hinsichtlich der Richtlinien nach Abs. 2 betreffend den Biodiversitätsfonds zur Festlegung der Förderungsgegenstände, die überwiegend land- und forstwirtschaftliche Belange zum Inhalt haben,
+- 2. mit dem Bundesminister für Wirtschaft, Energie und Tourismus hinsichtlich der Richtlinien nach Abs. 2 betreffend die Umweltförderung im Inland, ausgenommen jener gemäß § 6 Abs. 4 und
+- 3. mit dem Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft hinsichtlich der Richtlinien nach Abs. 2 betreffend die Förderungen des Energieeffizienz-Fonds sowie der Transformation der Industrie,
 herzustellen.
-(6) Die von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch von der Bundesministerin für Landwirtschaft, Regionen und Tourismus, zu erlassenden Richtlinien (Abs. 2 bis 4) sind im „Amtsblatt zur Wiener Zeitung“ zu verlautbaren. Diese Verlautbarung kann durch die Bekanntgabe der Erlassung der Richtlinien unter Angabe des Ortes ihres Aufliegens im „Amtsblatt zur Wiener Zeitung“ ersetzt werden.
+(6) Die vom jeweils zuständigen Bundesminister zu erlassenden Richtlinien (Abs. 2 bis 4) sind in der elektronischen Verlautbarungs- und Informationsplattform des Bundes (EVI) kundzumachen. Aus besonderen in der Eigenart der betreffenden Förderung gelegenen Gründen, insbesondere wegen des Umfanges solcher Richtlinien, kann die Kundmachung auf den Hinweis beschränkt werden, dass Richtlinien erlassen wurden und wo in diese Einsicht genommen werden kann oder wo solche erhältlich sind.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40223654","since":"2020-08-07","amended_by":"BGBl. I Nr. 98/2020"} -->
+<!-- {"label":"§ 14","id":"NOR40270003","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
-§ 14. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch die Bundesministerin für Landwirtschaft, Regionen und Tourismus, hat die wesentlichen Effekte der Förderungen und Ankäufe in ökologischer und ökonomischer Hinsicht in regelmäßigen Abständen, spätestens jedoch alle drei Jahre, zu untersuchen und zu bewerten sowie dem Nationalrat zur Kenntnis zu bringen. Bei dieser Bewertung sind neben den Mitteln, die gemäß den Bestimmungen dieses Bundesgesetzes gewährt werden, auch weitere für die betreffenden Maßnahmen gewährte öffentliche Mittel zu berücksichtigen, soweit die entsprechenden Informationen zugänglich sind.
+§ 14. Der jeweils zuständige Bundesminister hat die wesentlichen Effekte der Förderungen und Ankäufe in ökologischer und ökonomischer Hinsicht in regelmäßigen Abständen, spätestens jedoch alle drei Jahre, zu untersuchen und zu bewerten sowie dem Nationalrat zur Kenntnis zu bringen. Bei dieser Bewertung sind neben den Mitteln, die gemäß den Bestimmungen dieses Bundesgesetzes gewährt werden, auch weitere für die betreffenden Maßnahmen gewährte öffentliche Mittel zu berücksichtigen, soweit die entsprechenden Informationen zugänglich sind.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12136484","since":"1993-04-01"} -->
@@ -360,22 +363,22 @@ herzustellen.
 § 21. Für Vorhaben im Bereich der Forschung und der Bewusstseinsbildung, die den Zwecken der Siedlungswasserwirtschaft oder der Verbesserung des ökologischen Zustandes – insbesondere im Zusammenhang mit der Anpassung an den Klimawandel – der Gewässer dienen, dürfen jährlich höchstens 4 Millionen Euro zur Verfügung gestellt werden. Bei Forschungsvorhaben, sind §§ 10 bis 13 des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981 in der jeweils geltenden Fassung, anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40223660","since":"2020-08-07","amended_by":"BGBl. I Nr. 98/2020"} -->
+<!-- {"label":"§ 22","id":"NOR40270004","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Kommission**
-§ 22. Die gemäß § 7 Z 1 (Wasserwirtschaft) eingerichtete Kommission besteht aus 13 Mitgliedern. Elf der Mitglieder werden von der Bundesministerin für Landwirtschaft, Regionen und Tourismus nach dem Stärkeverhältnis der im Nationalrat vertretenen politischen Parteien und nach deren Anhörung bestellt. Auf jede im Hauptausschuß des Nationalrates vertretene politische Partei entfällt zumindest ein Mitglied; für die Ermittlung, wieviele der übrigen Mitglieder auf die im Nationalrat vertretene politische Partei entfallen, sind die Bestimmungen der Nationalrats-Wahlordnung 1992, BGBl. Nr. 471/1992 in der jeweils geltenden Fassung, über die Berechnung der Mandate im dritten Ermittlungsverfahren sinngemäß anzuwenden. Je ein weiterer Vertreter sind auf Vorschlag des Städtebundes und des Gemeindebundes zu bestellen.
+§ 22. Die gemäß § 7 Z 1 (Wasserwirtschaft) eingerichtete Kommission besteht aus 13 Mitgliedern. Elf der Mitglieder werden vom Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft nach dem Stärkeverhältnis der im Nationalrat vertretenen politischen Parteien und nach deren Anhörung bestellt. Auf jede im Hauptausschuß des Nationalrates vertretene politische Partei entfällt zumindest ein Mitglied; für die Ermittlung, wieviele der übrigen Mitglieder auf die im Nationalrat vertretene politische Partei entfallen, sind die Bestimmungen der Nationalrats-Wahlordnung 1992, BGBl. Nr. 471/1992 in der jeweils geltenden Fassung, über die Berechnung der Mandate im dritten Ermittlungsverfahren sinngemäß anzuwenden. Je ein weiterer Vertreter sind auf Vorschlag des Städtebundes und des Gemeindebundes zu bestellen.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40223661","since":"2020-08-07","amended_by":"BGBl. I Nr. 98/2020"} -->
+<!-- {"label":"§ 22a","id":"NOR40270005","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Gemeinsamer Arbeitskreis des Bundes und der Länder**
-§ 22a. (1) Die Bundesministerin für Landwirtschaft, Regionen und Tourismus wird ermächtigt, einen gemeinsamen Arbeitskreis des Bundes und der Länder für die Förderungsangelegenheiten der Siedlungswasserwirtschaft und der Verbesserung des ökologischen Zustandes der Gewässer einzurichten. Dieser Arbeitskreis hat Vorschläge für die Organisation der Förderungsabwicklung zu behandeln und insbesondere bei der Erarbeitung von Richtlinien (§ 13) mitzuwirken.
-(2) Diesem Arbeitskreis werden zwei Vertreter des Bundesministeriums für Landwirtschaft, Regionen und Tourismus und je ein Vertreter der gemäß § 11 Abs. 1 mit der Förderungsabwicklung betrauten Abwicklungsstelle, eines jeden Bundeslandes sowie des österreichischen Städtebundes und des Österreichischen Gemeindebundes anzugehören haben.
-(3) Den Vorsitz dieses Arbeitskreises hat ein Vertreter des Bundesministeriums für Landwirtschaft, Regionen und Tourismus zu führen.
+§ 22a. (1) Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft wird ermächtigt, einen gemeinsamen Arbeitskreis des Bundes und der Länder für die Förderungsangelegenheiten der Siedlungswasserwirtschaft und der Verbesserung des ökologischen Zustandes der Gewässer einzurichten. Dieser Arbeitskreis hat Vorschläge für die Organisation der Förderungsabwicklung zu behandeln und insbesondere bei der Erarbeitung von Richtlinien (§ 13) mitzuwirken.
+(2) Diesem Arbeitskreis werden zwei Vertreter des Bundesministeriums für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft und je ein Vertreter der gemäß § 11 Abs. 1 mit der Förderungsabwicklung betrauten Abwicklungsstelle, eines jeden Bundeslandes sowie des österreichischen Städtebundes und des Österreichischen Gemeindebundes anzugehören haben.
+(3) Den Vorsitz dieses Arbeitskreises hat ein Vertreter des Bundesministeriums für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft zu führen.
 (Anm.: Abs. 4 aufgehoben durch Art. 8 Z 31, BGBl. I Nr. 98/2020)
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40257508","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 23","id":"NOR40270006","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **3. Abschnitt**
 **UMWELTFÖRDERUNG IM INLAND**
@@ -385,7 +388,7 @@ herzustellen.
 - 2. zu einem Einsatz oder zum Umstieg auf erneuerbare Energieträger oder biogenen Rohstoffe führen,
 - 3. zu einer größtmöglichen Verminderung von (sonstigen) Treibhausgasemissionen oder umweltbelastenden Emissionen führen oder
 - 4. den Ausbau und die Dekarbonisierung von Fernwärme- und Fernkältesysteme vorantreiben und damit – unter Einrechnung von Abwärme im Sinne von § 5 Abs. 1 Z 1 des Erneuerbaren-Ausbau-Gesetzes, BGBl. I Nr. 150/2021, – einen Beitrag zur Steigerung des jährlichen Anteils des Einsatzes der erneuerbaren Energieträger in der Fernwärme und -kälte im Ausmaß von mindestens 1,5 vH leisten sowie zur Erreichung der Klimaneutralität bis 2040 beitragen.
-Insgesamt soll damit im Einklang mit der nationalen und unionsrechtlichen Zielsetzung der Klimaneutralität und für einen umfassenden Umweltschutz ein Beitrag zur nachhaltigen Dekarbonisierung des Wirtschaftssystems und zur Vermeidung und Reduktion von Umweltbelastungen („Transformation der Wirtschaft“) geleistet werden.
+Insgesamt soll damit im Einklang mit der nationalen und unionsrechtlichen Zielsetzung der Klimaneutralität und für einen umfassenden Umweltschutz ein Beitrag zur nachhaltigen Dekarbonisierung des Wirtschaftssystems und zur Vermeidung und Reduktion von Umweltbelastungen geleistet werden.
 (2) Die gemäß § 6 Abs. 2f Z 1a und 1b für die Zwecke der Verbesserung der Energieeffizienz zulasten des Bundes zu tätigenden zusätzlichen Förderungszusagen zielen insbesondere darauf ab, dass Endenergieeinsparungen in Höhe von mindestens 250 Petajoule kumuliert bis 31. Dezember 2030 realisiert werden und zur Erfüllung insbesondere der Energieeffizienzziele und Energieeinsparverpflichtungen gemäß der Energieeffizienz-Richtlinie sowie allfälliger nationaler Vorgaben beitragen werden. Zu diesem Zwecke sollen die zu gewährenden Förderungen unter Beachtung eines effizienten und effektiven Mitteleinsatzes bestmöglich auf diese Zielsetzungen ausgerichtet werden.
 (3) Im Hinblick auf die Zielsetzungen gemäß Abs. 1 Z 4 sind die Förderbedingungen in geeigneter Weise festzulegen, dass
 - 1. die Förderung in Abstimmung mit der Förderung von Fernwärme- oder Fernkältesystemen auf Basis erneuerbarer Energieträger ausgerichtet sowie die Erreichung der langfristigen Zielsetzungen angestrebt wird;
@@ -393,11 +396,11 @@ Insgesamt soll damit im Einklang mit der nationalen und unionsrechtlichen Zielse
 - 3. durch die Errichtung von Kältenetzen der Stromverbrauchszuwachs für Klimatisierung gedämpft wird;
 - 4. die Emission von Luftschadstoffen, insbesondere in Sanierungsgebieten gemäß § 2 Abs. 8 Immissionsschutzgesetz-Luft (IG-L), BGBl. I Nr. 115/1997, in der jeweils geltenden Fassung, verringert werden;
 - 5. der Ausbau von Fernwärme- und Fernkältesystemen in den Ballungszentren beschleunigt wird.
-Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat im Rahmen der Evaluierung gemäß § 14 darzulegen, in welchem Umfang zur Zielerreichung durch diese Förderungen beigetragen wird. Soweit keine für die Zielsetzungen dieser Förderungen angemessenen Beiträge erzielt werden, sind die inhaltlichen Förderbedingungen in geeigneter Weise anzupassen.
-(4) Im Rahmen der Förderung der Transformation der Industrie unterstützt die Umweltförderung im Inland die größtmögliche Reduktion von Treibhausgasemissionen aus der Verbrennung von fossilen Energieträgern oder unmittelbar aus industriellen Produktionsprozessen, um so zur Dekarbonisierung dieser Wirtschaftsbereiche bis 2040 sowie zur Aufrechterhaltung und Stärkung des Industrie- und Wirtschaftsstandortes Österreich beizutragen. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat auf Basis erster Erkenntnisse aus einer Pilotphase (2023 bis 2025) beginnend ab 2026 die Wirkungsweisen und die Kosteneffektivität der Förderungen, insbesondere im Hinblick auf die Zielsetzungen dieses Bundesgesetzes, zu evaluieren.
+Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft hat im Rahmen der Evaluierung gemäß § 14 darzulegen, in welchem Umfang zur Zielerreichung durch diese Förderungen beigetragen wird. Soweit keine für die Zielsetzungen dieser Förderungen angemessenen Beiträge erzielt werden, sind die inhaltlichen Förderbedingungen in geeigneter Weise anzupassen.
+(4) Im Rahmen der Förderung der Transformation der Industrie unterstützt die Umweltförderung im Inland die größtmögliche Reduktion von Treibhausgasemissionen aus der Verbrennung von fossilen Energieträgern oder unmittelbar aus industriellen Produktionsprozessen, um so zur Dekarbonisierung dieser Wirtschaftsbereiche bis 2040 sowie zur Aufrechterhaltung und Stärkung des Industrie- und Wirtschaftsstandortes Österreich beizutragen. Der Bundesminister für Wirtschaft, Energie und Tourismus hat auf Basis erster Erkenntnisse aus einer Pilotphase (2023 bis 2025) beginnend ab 2026 die Wirkungsweisen und die Kosteneffektivität der Förderungen, insbesondere im Hinblick auf die Zielsetzungen dieses Bundesgesetzes, zu evaluieren.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40261069","since":"2024-04-18","amended_by":"BGBl. I Nr. 31/2024"} -->
+<!-- {"label":"§ 24","id":"NOR40270007","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Förderungsgegenstand**
 § 24. (1) Es können gefördert werden
@@ -411,7 +414,7 @@ Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation u
 - 3. Investitionen zur Steigerung der Ressourceneffizienz,
 (Anm.: Z 4 aufgehoben durch Art. 22 Z 22, BGBl. I Nr. 152/2023)
 - 5. Investitionen zur Vermeidung oder Verringerung der Umweltbelastungen durch Lärm, soweit Anlagen verbessert oder ersetzt werden,
-- 6. öko-innovative Investitionen, das sind Investitionen gemäß Z 1 bis 3, die durch den Einsatz fortschrittlichster Technologien besonders geeignet erscheinen, die Umweltbelastungen zu verringern,
+- 6. Investitionen in Demonstrationsvorhaben, das sind Investitionen gemäß Z 1 bis 3, die völlig neue Technologien („first of its kind“) demonstriert, die eine wesentliche, weit über den Stand der Technik hinausgehende Innovation,
 - 7. immaterielle Leistungen, das sind
   - a) Planungsleistungen, Projektvorleistungen und Umweltstudien, die im Zusammenhang mit den in Z 1 bis 6 genannten Maßnahmen notwendig sind, und
   - b) Beratungsleistungen, die entweder im Zusammenhang mit den in Z 1 bis 5 genannten Maßnahmen notwendig sind oder die im Zusammenhang mit diesen Maßnahmen stehen und im Rahmen von regionalen Programmen abgewickelt werden, sowie Leistungen von Dienstleistern zur energetischen Optimierung,
@@ -422,7 +425,7 @@ und
 (2) Für die Zwecke der Transformation der Industrie können Kosten von Maßnahmen bei stationären Anlagen zur größtmöglichen Reduktion von Treibhausgasemissionen aus der Verbrennung von fossilen Energieträgern oder unmittelbar aus industriellen Produktionsprozessen gemäß Abs. 1 Z 1 und Abs. 1 Z 8 lit. a gefördert werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40252083","since":"2024-01-01","amended_by":"BGBl. I Nr. 34/2023"} -->
+<!-- {"label":"§ 25","id":"NOR40270008","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Besondere Förderungsvoraussetzungen**
 § 25. (1) Die Förderung im Bereich der Umweltförderung im Inland setzt jedenfalls voraus, dass
@@ -433,15 +436,15 @@ und
   - c) ab dem Zeitpunkt der Inbetriebnahmen des Investitionsvorhabens im Fernwärme- oder Fernkälteleitungssystem mindestens 50 vH erneuerbare Energien, 50 vH Abwärme, 75 vH Wärme aus Kraft-Wärme-Kopplungsanlagen oder 50 vH einer Kombination dieser Energien zur Versorgung mit Wärme oder Kälte genutzt werden oder durch das Investitionsvorhaben ein Anschluss an ein Fernwärme- oder Fernkälteleitungssystem erfolgt, das diese Kriterien erfüllt;
   - d) durch das Projekt zumindest ein Endverbraucher mit Fernwärme oder Fernkälte versorgt wird, der nicht mit dem Fernwärmeunternehmen konzernmäßig im Sinne des § 189a Z 8 UGB, dRGBl. S 219/1897, in der jeweils geltenden Fassung, verbunden ist;
 - 2. die Durchführung der Maßnahmen von dazu befugten Personen oder Unternehmen erfolgt und
-- 3. soweit eine Förderung im Rahmen des § 6 Abs. 2f Z 1a und Z 1b zulasten der zusätzlichen Bundesmittel für die Zwecke der Verbesserungen der Energieeffizienz vergeben werden soll,
-  - a) die Verwendung der Mittel zur Erfüllung insbesondere der Energieeffizienzziele und Energieeinsparverpflichtungen gemäß der Energieeffizienz-Richtlinie sowie allfälliger nationaler Vorgaben sichergestellt ist und
-  - b) die Vergabe der Förderungen im Rahmen von Förderungsprogrammen erfolgt, die nach vorheriger Befassung der gemäß § 28 eingerichteten Kommission zu erstellen sind, wobei bei der Erstellung von Förderungsprogrammen, die konkrete Projekte für begünstigte Haushalte beinhalten, der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz zu befassen ist,
+- 3. soweit eine Förderung im Rahmen des § 6 Abs. 2f Z 1a und Z 1b für die Zwecke der Verbesserungen der Energieeffizienz vergeben werden soll,
+  - a) die Verwendung der Mittel zur Erfüllung insbesondere der Energieeffizienzziele und Energieeinsparverpflichtungen gemäß der Energieeffizienz-Richtlinie sowie allfälliger nationaler Vorgaben sichergestellt ist
+  - b) die Vergabe der Förderungen im Rahmen von Förderungsprogrammen erfolgt, die inhaltlich abgestimmt sind und nach vorheriger Befassung der gemäß § 28 eingerichteten Kommission erstellt sind,
 - 4. soweit Maßnahmen zur Transformation der Industrie gefördert werden sollen
   - a) die Maßnahmen im Rahmen einer offenen, klaren, transparenten und diskriminierungsfreien Ausschreibung und auf der Grundlage objektiver, vorab festgelegter Kriterien eingereicht wurden,
   - b) die formalen und inhaltlichen Voraussetzungen im Sinne der Vorgaben dieses Bundesgesetzes, der Förderungsrichtlinien, der beihilfenrechtlichen Vorgaben und der Ausschreibungskriterien von der Abwicklungsstelle (Förderungsfähigkeit) geprüft wurden,
-  - c) die Maßnahmen einer Bewertung durch eine Jury von Fachexpertinnen und Fachexperten („Jury“) im Hinblick auf die Zielsetzung dieser Förderung unterzogen wurden, wobei die Jury aus zwei unabhängigen und wissenschaftlichen Vertreterinnen und Vertretern der Klimatologie und Energiewirtschaft, zwei unabhängigen Vertreterinnen und Vertretern der Wirtschaftswissenschaft sowie zwei unabhängigen Vertreterinnen und Vertretern der technischen Wissenschaften zu bestehen hat, und die Auswahl der Mitglieder der Jury auf der Grundlage von Auswahlkriterien erfolgt, die die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Arbeit und Wirtschaft festzulegen hat, sowie
+  - c) die Maßnahmen einer Bewertung durch eine Jury von Fachexpertinnen und Fachexperten („Jury“) im Hinblick auf die Zielsetzung dieser Förderung unterzogen wurden, wobei die Jury aus zwei unabhängigen und wissenschaftlichen Vertreterinnen und Vertretern der Klimatologie und Energiewirtschaft, zwei unabhängigen Vertreterinnen und Vertretern der Wirtschaftswissenschaft sowie zwei unabhängigen Vertreterinnen und Vertretern der technischen Wissenschaften zu bestehen hat, und die Auswahl der Mitglieder der Jury auf der Grundlage von Auswahlkriterien erfolgt, die der Bundesminister für Wirtschaft, Energie und Tourismus im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft festzulegen hat, sowie
   - d) die Maßnahmen zur Reduktion von Treibhausgasemissionen gemäß § 24 Abs. 2 bei industriellen Anlagen für Tätigkeiten der im Anhang genannten Sektoren oder Teilsektoren führen.
-(2) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann zusätzliche Voraussetzungen, wie insbesondere die Prüfung der Wirtschaftlichkeit der Investition, für die Gewährung einer Förderung festlegen.
+(2) Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft sowie der Bundesminister für Wirtschaft, Energie und Tourismus im Rahmen seiner Zuständigkeit können zusätzliche Voraussetzungen, wie insbesondere die Prüfung der Wirtschaftlichkeit der Investition, für die Gewährung einer Förderung festlegen und in Informationsblättern oder in anderer tauglicher Form veröffentlichen.
 (3) Die erforderlichen Nachweise für das Vorliegen der Voraussetzungen obliegen dem Förderungswerber. Die zur Prüfung erforderlichen Unterlagen sind vom Förderungswerber beizubringen.
 (Anm. : Abs. 4 aufgehoben durch BGBl. I Nr. 98/2013)
 
@@ -474,15 +477,16 @@ nicht übersteigen.
 § 27a. Bei Forschungsvorhaben, die den Zwecken der Umweltförderung im Inland dienen, sind §§ 10 bis 13 des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981 in der jeweils geltenden Fassung, anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40223666","since":"2022-01-01","amended_by":"BGBl. I Nr. 98/2020"} -->
+<!-- {"label":"§ 28","id":"NOR40270009","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Kommission**
 § 28. Die gemäß § 7 Z 2 (Umweltförderung im Inland) eingerichtete Kommission besteht aus
-- 1. drei Vertretern des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie;
-- 2. zwei Vertretern des Bundesministeriums für Digitalisierung und Wirtschaftsstandort;
+- 1. zwei Vertretern des Bundesministeriums für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft;
+- 2. zwei Vertretern des Bundesministeriums für Wirtschaft, Energie und Tourismus;
 - 3. je einem Vertreter
   - a) des Bundesministeriums für Finanzen;
   - b) des Bundeskanzleramts;
+  - c) des Bundesministeriums für Innovation, Mobilität und Infrastruktur;
 - 4. je einem Vertreter
   - a) der Bundeskammer der gewerblichen Wirtschaft;
   - b) der Bundesarbeitskammer;
@@ -544,16 +548,15 @@ nicht übersteigen.
 § 33a. Bei Forschungsvorhaben im Zusammenhang mit Altlastenmaßnahmen und Maßnahmen bei Altablagerungen und Altstandorten sind §§ 10 bis 13 des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981 in der jeweils geltenden Fassung, anzuwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40257512","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 34","id":"NOR40270010","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Kommission**
 § 34. (1) Die gemäß § 7 Z 3 (Altlastensanierung) eingerichtete Kommission besteht aus
 - 1. je einem Vertreter
-  - a) des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie;
+  - a) des Bundesministeriums für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft;
   - b) des Bundesministeriums für Finanzen;
-(Anm.: lit. c aufgehoben durch BGBl. I Nr. 26/2000)
-  - d) des Bundesministeriums für Digitalisierung und Wirtschaftsstandort;
-  - e) des Bundesministeriums für Landwirtschaft, Regionen und Tourismus;
+  - d) des Bundesministeriums für Wirtschaft, Energie und Tourismus;
+  - e) des Bundesministeriums für Innovation, Mobilität und Infrastruktur;
   - f) des Bundeskanzleramtes;
 - 2. je einem Vertreter
   - a) der Bundeskammer der gewerblichen Wirtschaft;
@@ -565,7 +568,7 @@ nicht übersteigen.
   - a) des Städtebundes;
   - b) des Gemeindebundes;
 - 5. je einem Vertreter der im Hauptausschuß des Nationalrates vertretenen parlamentarischen Klubs.
-(2) Die Kommission berät die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie auch in Angelegenheiten der Erstellung der Prioritätenklassifizierung, der Errichtung, Erweiterung oder Verbesserung von Abfallbehandlungsanlagen.
+(2) Die Kommission berät den Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft auch in Angelegenheiten der Erstellung der Prioritätenklassifizierung, der Errichtung, Erweiterung oder Verbesserung von Abfallbehandlungsanlagen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40138089","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
@@ -585,25 +588,25 @@ nicht übersteigen.
 (4) Anbieter im Sinne dieses Gesetzes bezeichnet jede natürliche oder juristische Person, die dem österreichischen JI/CDM-Programm die Ansprüche auf Emissionsreduktionseinheiten aus einem Projekt zum Kauf anbietet.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40223669","since":"2020-08-07","amended_by":"BGBl. I Nr. 98/2020"} -->
+<!-- {"label":"§ 37","id":"NOR40270011","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Gegenstand des Programms**
 § 37. (1) Gegenstand des Programms ist der Ankauf von Emissionsreduktionseinheiten aus Projekten, die zur Vermeidung oder Verringerung von Emissionen von Treibhausgasen im Sinne der relevanten völkerrechtlich verbindlichen Übereinkünfte führen.
-(2) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann Ansprüche auf Emissionsreduktionseinheiten, die aus Projekten gemäß Abs. 1 resultieren, mit Mitteln des Programms zur Erfüllung des österreichischen Reduktionsziels (§ 35) ankaufen.
+(2) Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft kann Ansprüche auf Emissionsreduktionseinheiten, die aus Projekten gemäß Abs. 1 resultieren, mit Mitteln des Programms zur Erfüllung des österreichischen Reduktionsziels (§ 35) ankaufen.
 (3) Immaterielle Leistungen, wie etwa Grundsatzkonzepte, Studien, Gutachten, generelle Projekte und Detailprojekte, die im Zusammenhang mit den in Abs. 1 genannten Projekten erforderlich sind, einschließlich der hierfür erforderlichen Vorleistungen und Versuche, können aus Mitteln des Programms unterstützt werden.
 (4) Ansprüche auf Emissionsreduktionseinheiten aus Projekten, die Gegenstand der Förderung gemäß § 24 Z 6 lit. b sind, sind nicht Gegenstand dieses Programms.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40223670","since":"2020-08-07","amended_by":"BGBl. I Nr. 98/2020"} -->
+<!-- {"label":"§ 38","id":"NOR40270012","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Anerkennung als JI/CDM-Projekt**
-§ 38. Die Anerkennung eines Projekts als JI- oder CDM-Projekt erfolgt durch die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie. Sie setzt jedenfalls voraus, dass das Projekt die in den relevanten völkerrechtlich verbindlichen Übereinkünften und in den Richtlinien gemäß § 43 festgelegten Kriterien erfüllt.
+§ 38. Die Anerkennung eines Projekts als JI oder CDMProjekt erfolgt durch den Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft. Sie setzt jedenfalls voraus, dass das Projekt die in den relevanten völkerrechtlich verbindlichen Übereinkünften und in den Richtlinien gemäß § 43 festgelegten Kriterien erfüllt.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40223671","since":"2020-08-07","amended_by":"BGBl. I Nr. 98/2020"} -->
+<!-- {"label":"§ 39","id":"NOR40270013","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Voraussetzungen für den Ankauf von Ansprüchen auf Emissionsreduktionseinheiten**
-§ 39. (1) Die Zustimmung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zum Ankauf von Ansprüchen auf Emissionsreduktionseinheiten aus einem Projekt gemäß § 37 Abs. 1 setzt voraus, dass
+§ 39. (1) Die Zustimmung des Bundesministers für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft zum Ankauf von Ansprüchen auf Emissionsreduktionseinheiten aus einem Projekt gemäß § 37 Abs. 1 setzt voraus, dass
 - 1. das Projekt die in den Richtlinien gemäß § 43 festgelegten Kriterien erfüllt;
 - 2. im Fall von JI- oder CDM-Projekten die in den relevanten völkerrechtlich verbindlichen Übereinkünften festgelegten Kriterien erfüllt sind;
 - 3. das Gastland dem Projekt und im Fall eines Projekts in einer Vertragspartei der Anlage 1 des Klimarahmenübereinkommens dem Transfer von Emissionsreduktionseinheiten verbindlich zustimmt;
@@ -611,9 +614,9 @@ nicht übersteigen.
 - 5. die Finanzierung der Maßnahme unter Berücksichtigung des Ankaufs der Ansprüche auf Emissionsreduktionseinheiten sichergestellt ist und
 - 6. die Ziele und Prinzipien der österreichischen Entwicklungspolitik berücksichtigt werden, sofern das Projekt in einem Entwicklungsland durchgeführt wird.
 (2) Nähere Bestimmungen insbesondere betreffend die Projektkriterien und die bevorzugten Projekttypen sind in den Richtlinien gemäß § 43 zu regeln.
-(3) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann mit Mitteln des Programms Beteiligungen an Fonds (wie zB Kohlenstofffonds, Kohlenstofffazilitäten bei internationalen Finanzierungsinstitutionen wie EBRD, Weltbank ua.) zum Ankauf von Emissionsreduktionen aus Projekten gemäß § 37 Abs. 1 eingehen. Die näheren Bedingungen für die Beteiligung an derartigen Fonds sind in den Richtlinien gemäß § 43 zu regeln.
-(4) Die Zustimmung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zum Ankauf von Ansprüchen auf Reduktionseinheiten aus einem Projekt gemäß § 37 Abs. 1 bedeutet gleichzeitig die Anerkennung des Projekts als JIoder CDM-Projekt durch die Republik Österreich, sofern diese Anerkennung vom Anbieter beantragt wurde.
-(5) Wird ein Projekt gemäß § 37 Abs. 1 von zwei Vertragsparteien der Anlage 1 des Klimarahmenübereinkommens als JI-Projekt anerkannt oder vom Exekutivrat des CDM als CDM-Projekt registriert, kann die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie Emissionsreduktionseinheiten aus einem solchen Projekt ankaufen, sofern das Projekt nicht den Kriterien der Richtlinien gemäß § 43 widerspricht oder einem Projekttyp angehört, der gemäß den Richtlinien ausgeschlossen ist.
+(3) Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft kann mit Mitteln des Programms Beteiligungen an Fonds (wie zB Kohlenstofffonds, Kohlenstofffazilitäten bei internationalen Finanzierungsinstitutionen wie EBRD, Weltbank ua.) zum Ankauf von Emissionsreduktionen aus Projekten gemäß § 37 Abs. 1 eingehen. Die näheren Bedingungen für die Beteiligung an derartigen Fonds sind in den Richtlinien gemäß § 43 zu regeln.
+(4) Die Zustimmung des Bundesministers für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft zum Ankauf von Ansprüchen auf Reduktionseinheiten aus einem Projekt gemäß § 37 Abs. 1 bedeutet gleichzeitig die Anerkennung des Projekts als JI oder CDMProjekt durch die Republik Österreich, sofern diese Anerkennung vom Anbieter beantragt wurde.
+(5) Wird ein Projekt gemäß § 37 Abs. 1 von zwei Vertragsparteien der Anlage 1 des Klimarahmenübereinkommens als JIProjekt anerkannt oder vom Exekutivrat des CDM als CDMProjekt registriert, kann der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft Emissionsreduktionseinheiten aus einem solchen Projekt ankaufen, sofern das Projekt nicht den Kriterien der Richtlinien gemäß § 43 widerspricht oder einem Projekttyp angehört, der gemäß den Richtlinien ausgeschlossen ist.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40043871","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -634,10 +637,10 @@ nicht übersteigen.
 (3) Soweit der Anbieter für das Projekt gleichzeitig ein Ansuchen auf eine staatliche Garantie bei der Austria Wirtschaftsservice GmbH oder im Wege der Oesterreichischen Kontrollbank AG stellt, können die Unterlagen auch bei diesen Stellen eingereicht werden. In diesen Fällen übermittelt die Einreichstelle die Anbote gemäß diesem Programm an die Abwicklungsstelle. Diese bezieht die Prüfergebnisse der Einreichstellen hinsichtlich jener Aspekte des Anbots, die im Rahmen der Bearbeitung des Garantieansuchens von der Einreichstelle geprüft werden, in die Bewertung des Anbots ein.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40223672","since":"2020-08-07","amended_by":"BGBl. I Nr. 98/2020"} -->
+<!-- {"label":"§ 43","id":"NOR40270014","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Richtlinien**
-§ 43. (1) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat Richtlinien zu erlassen über die Anerkennung von Projekten als JI oder CDM-Projekte und über den Ankauf von Emissionsreduktionseinheiten aus Projekten gemäß § 37 Abs. 1. Die Richtlinien haben insbesondere Bestimmungen zu enthalten über
+§ 43. (1) Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft hat Richtlinien zu erlassen über die Anerkennung von Projekten als JI oder CDM-Projekte und über den Ankauf von Emissionsreduktionseinheiten aus Projekten gemäß § 37 Abs. 1. Die Richtlinien haben insbesondere Bestimmungen zu enthalten über
 - 1. ökologische, ökonomische, soziale und entwicklungspolitische Kriterien für die Auswahl der Projekte;
 - 2. Bedingungen für den Ankauf von Emissionsreduktionseinheiten aus Projekten;
 - 3. Unterstützungsmaßnahmen für die Projektvorbereitung;
@@ -646,7 +649,7 @@ nicht übersteigen.
   - b) Berichtslegung (Kontrollrechte)
   - c) Konsequenzen bei Verletzung der Vertragsvereinbarungen;
 - 5. Gerichtsstand.
-(2) Bei der Erlassung der Richtlinien ist das Einvernehmen mit dem Bundesminister für Finanzen, dem Bundesminister für europäische und internationale Angelegenheiten und der Bundesministerin für Digitalisierung und Wirtschaftsstandort herzustellen.
+(2) Bei der Erlassung der Richtlinien ist das Einvernehmen mit dem Bundesminister für Finanzen, dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Wirtschaft, Energie und Tourismus herzustellen.
 (3) § 13 Abs. 6 ist sinngemäß anzuwenden.
 
 ## § 44
@@ -655,17 +658,17 @@ nicht übersteigen.
 § 44. Die Abwicklungsstelle hat in ihre Tätigkeit, insbesondere bei der Projektidentifikation und Projektauswahl, die relevanten Finanzierungs- und Garantieinstitutionen, die für die Abwicklung staatlicher Entwicklungszusammenarbeit zuständigen Stellen sowie andere Institutionen, die über Expertise im Bereich der projektbezogenen Mechanismen des Kyoto-Protokolls verfügen, einzubeziehen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40223673","since":"2020-08-07","amended_by":"BGBl. I Nr. 98/2020"} -->
+<!-- {"label":"§ 45","id":"NOR40270015","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Kommission**
 § 45. Die gemäß § 7 Z 4 (österreichisches JI/CDM-Programm) eingerichtete Kommission besteht aus
-- 1. drei Vertretern des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie;
+- 1. zwei Vertretern des Bundesministeriums für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft;
 - 2. je einem Vertreter
   - a) des Bundeskanzleramtes;
   - b) des Bundesministeriums für europäische und internationale Angelegenheiten;
-  - c) des Bundesministeriums für Digitalisierung und Wirtschaftsstandort;
+  - c) des Bundesministeriums für Wirtschaft, Energie und Tourismus;
   - d) des Bundesministeriums für Finanzen;
-(Anm.: lit. e aufgehoben durch Art. 8 Z 45, BGBl. I Nr. 98/2020)
+  - e) des Bundesministeriums für Innovation, Mobilität und Infrastruktur;
 - 3. je einem Vertreter
   - a) der Wirtschaftskammer Österreich;
   - b) der Bundesarbeitskammer;
@@ -676,18 +679,18 @@ nicht übersteigen.
 - 5. je einem Vertreter der im Hauptausschuss des Nationalrates vertretenen parlamentarischen Klubs.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40223674","since":"2020-08-07","amended_by":"BGBl. I Nr. 98/2020"} -->
+<!-- {"label":"§ 46","id":"NOR40270016","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Abwicklungsstelle, Aufgaben**
-§ 46. (1) Mit der Abwicklung des Programms ist ab 1. Jänner 2004 eine geeignete Stelle (Abwicklungsstelle) zu betrauen. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie wird ermächtigt, die Abwicklungsstelle per Verordnung festzulegen und im Einvernehmen mit dem Bundesminister für Finanzen einen Vertrag über die inhaltliche Ausgestaltung der Abwicklung mit der Abwicklungsstelle abzuschließen. Für die Auswahl der Abwicklungsstelle gilt der Grundsatz der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit.
-(2) Für das Jahr 2003 wird die Kommunalkredit Austria AG als Abwicklungsstelle betraut. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen einen Vertrag über die inhaltliche Ausgestaltung der Abwicklung mit der Kommunalkredit Austria AG abzuschließen.
+§ 46. (1) Mit der Abwicklung des Programms ist ab 1. Jänner 2004 eine geeignete Stelle (Abwicklungsstelle) zu betrauen. Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft wird ermächtigt, die Abwicklungsstelle per Verordnung festzulegen und im Einvernehmen mit dem Bundesminister für Finanzen einen Vertrag über die inhaltliche Ausgestaltung der Abwicklung mit der Abwicklungsstelle abzuschließen. Für die Auswahl der Abwicklungsstelle gilt der Grundsatz der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit.
+(2) Für das Jahr 2003 wird die Kommunalkredit Austria AG als Abwicklungsstelle betraut. Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen einen Vertrag über die inhaltliche Ausgestaltung der Abwicklung mit der Kommunalkredit Austria AG abzuschließen.
 (3) Die Bestimmungen des § 11 Abs. 3 bis 10 sind sinngemäß anzuwenden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40223675","since":"2020-08-07","amended_by":"BGBl. I Nr. 98/2020"} -->
+<!-- {"label":"§ 47","id":"NOR40270017","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Registerstelle**
-§ 47. Mit der Führung des nationalen Registers ist eine geeignete Stelle (Registerstelle) zu betrauen. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie wird ermächtigt, die Registerstelle und deren Aufgaben per Verordnung festzulegen und einen Vertrag für die inhaltliche Ausgestaltung der Tätigkeit der Registerstelle abzuschließen. Dabei gelten die Bestimmungen gemäß § 11 Abs. 2 bis 6 sinngemäß.
+§ 47. Mit der Führung des nationalen Registers ist eine geeignete Stelle (Registerstelle) zu betrauen. Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft wird ermächtigt, die Registerstelle und deren Aufgaben per Verordnung festzulegen und einen Vertrag für die inhaltliche Ausgestaltung der Tätigkeit der Registerstelle abzuschließen. Dabei gelten die Bestimmungen gemäß § 11 Abs. 2 bis 6 sinngemäß.
 
 ## § 48a
 <!-- {"label":"§ 48a","id":"NOR40162519","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
@@ -698,16 +701,16 @@ nicht übersteigen.
 § 48a. Ziel des österreichischen Beitrags zur internationalen Klimafinanzierung für Entwicklungs- und Schwellenländer ist es, einen Beitrag zur Stabilisierung der Konzentrationen von Treibhausgasen in der Atmosphäre zu leisten, damit gefährliche oder nachteilige Auswirkungen des Klimawandels abzuwenden und hohe Kosten des Nicht-Handelns, die durch notwendige Anpassungs- und Schadensbehebungsmaßnahmen entstehen, zu vermeiden. Dieser Beitrag soll im Einklang mit der Strategie Österreichs zur internationalen Klimafinanzierung effektiv, effizient, transparent und in Kohärenz mit nationalen Maßnahmen erfüllt werden und Vereinbarungen auf internationaler Ebene und auf der Ebene der Europäischen Union umsetzen.
 
 ## § 48b
-<!-- {"label":"§ 48b","id":"NOR40223676","since":"2020-08-07","amended_by":"BGBl. I Nr. 98/2020"} -->
+<!-- {"label":"§ 48b","id":"NOR40270018","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Abwicklungsstelle**
-§ 48b. Mit der Abwicklung der Beiträge aus Mitteln des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie wird die gemäß § 46 Abs. 1 festgelegte Abwicklungsstelle betraut. Beiträge anderer Stellen können gegen entsprechende Abgeltung ebenfalls von der Abwicklungsstelle abgewickelt werden. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann sich für die nationale Datenerhebung sowie die Vorbereitung von Berichten zur internationalen Klimafinanzierung der Abwicklungsstelle bedienen. § 44 ist sinngemäß anzuwenden.
+§ 48b. Mit der Abwicklung der Beiträge aus Mitteln des Bundesministeriums für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft wird die gemäß § 46 Abs. 1 festgelegte Abwicklungsstelle betraut. Beiträge anderer Stellen können gegen entsprechende Abgeltung ebenfalls von der Abwicklungsstelle abgewickelt werden. Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft kann sich für die nationale Datenerhebung sowie die Vorbereitung von Berichten zur internationalen Klimafinanzierung der Abwicklungsstelle bedienen. § 44 ist sinngemäß anzuwenden.
 
 ## § 48c
-<!-- {"label":"§ 48c","id":"NOR40223677","since":"2020-08-07","amended_by":"BGBl. I Nr. 98/2020"} -->
+<!-- {"label":"§ 48c","id":"NOR40270019","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Richtlinien**
-§ 48c. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat für Projekte aus Beiträgen gemäß § 48b Richtlinien im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für europäische und internationale Angelegenheiten zu erlassen. Diese Richtlinien haben insbesondere Bestimmungen über ökologische, ökonomische, soziale und entwicklungspolitische Kriterien zu enthalten. Die Gültigkeit der Richtlinien wird zunächst auf die Periode 2014 bis 2020 begrenzt. Im Jahr 2018 ist eine Evaluierung der gemäß § 48b abgewickelten Projekte durchzuführen. Die ab dem Jahr 2020 festzulegenden Richtlinien haben auf die Ergebnisse dieser Evaluierung abzustellen.
+§ 48c. Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft hat für Projekte aus Beiträgen gemäß § 48b Richtlinien im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für europäische und internationale Angelegenheiten zu erlassen. Diese Richtlinien haben insbesondere Bestimmungen über ökologische, ökonomische, soziale und entwicklungspolitische Kriterien zu enthalten. Die Gültigkeit der Richtlinien wird zunächst auf die Periode 2014 bis 2020 begrenzt. Im Jahr 2018 ist eine Evaluierung der gemäß § 48b abgewickelten Projekte durchzuführen. Die ab dem Jahr 2020 festzulegenden Richtlinien haben auf die Ergebnisse dieser Evaluierung abzustellen.
 
 ## § 48d
 <!-- {"label":"§ 48d","id":"NOR40242593","since":"2022-03-19","amended_by":"BGBl. I Nr. 26/2022"} -->
@@ -733,7 +736,7 @@ nicht übersteigen.
 (2) Die Förderung nach diesem Abschnitt ist für Maßnahmen ausgeschlossen, für die aufgrund materiellgesetzlicher Vorgaben Förderungen aus Mitteln der Gemeinsamen Agrarpolitik oder des Waldfonds in einem, gemäß den unionsrechtlichen Vorgaben höchstmöglichen Ausmaß gewährt werden können. Die Förderung von Maßnahmen zur Verbesserung des ökologischen Zustands von Gewässern ist jedoch zulässig. Der Ausschluss der Förderbarkeit gilt nicht für Maßnahmen, die im Hinblick auf die nationale Biodiversitäts-Strategie von besonderer förderpolitischer Bedeutung sind. Die Festlegung der von diesen Bestimmungen umfassten Maßnahmen sowie die Bedingungen der Förderungen sind im Rahmen der Förderungsrichtlinien gemäß § 13 Abs. 2 zu treffen.
 
 ## § 48f
-<!-- {"label":"§ 48f","id":"NOR40242595","since":"2022-03-19","amended_by":"BGBl. I Nr. 26/2022"} -->
+<!-- {"label":"§ 48f","id":"NOR40270020","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Besondere Förderungsvoraussetzungen**
 § 48f. (1) Die Förderung im Rahmen des Biodiversitätsfonds setzt jedenfalls voraus, dass die geförderten Maßnahmen
@@ -741,7 +744,7 @@ nicht übersteigen.
 - 2. zur Erreichung der in der nationalen Biodiversitäts-Strategie vorgegebenen Ziele beitragen,
 - 3. von hiezu befugten Personen oder Unternehmen durchgeführt werden und
 - 4. im Inland oder im Rahmen der internationalen Zusammenarbeit im Bereich der Biodiversität gesetzt werden.
-(2) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann zusätzliche, den Erfolg der Förderungen sichernde Voraussetzungen, wie insbesondere die Prüfung der Wirtschaftlichkeit der Investition, für die Gewährung einer Förderung festlegen.
+(2) Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft kann zusätzliche, den Erfolg der Förderungen sichernde Voraussetzungen, wie insbesondere die Prüfung der Wirtschaftlichkeit der Investition, für die Gewährung einer Förderung festlegen.
 (3) Die erforderlichen Nachweise für das Vorliegen der Voraussetzungen obliegen dem Förderungswerber. Die zur Prüfung erforderlichen Unterlagen sind vom Förderungswerber beizubringen.
 
 ## § 48g
@@ -758,16 +761,15 @@ nicht übersteigen.
 § 48h. Die Höhe der Förderung darf unter Einhaltung der beihilfenrechtlichen Vorgaben die förderbaren Kosten nicht übersteigen.
 
 ## § 48i
-<!-- {"label":"§ 48i","id":"NOR40242598","since":"2022-03-19","amended_by":"BGBl. I Nr. 26/2022"} -->
+<!-- {"label":"§ 48i","id":"NOR40270021","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Kommission**
 § 48i. Die gemäß § 7 Abs. 1 Z 5 in Angelegenheiten des Biodiversitätsfonds eingerichtete Kommission („Biodiversitätsfonds-Kommission“) besteht aus
-- 1. zwei Vertretern des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie,
+- 1. zwei Vertretern des Bundesministeriums für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft,
 - 2. je einem Vertreter
   - a) des Bundesministeriums für Finanzen,
-  - b) des Bundesministeriums für Landwirtschaft, Tourismus und Regionen,
-  - c) des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz und
-  - d) des Bundesministeriums für Digitalisierung und Wirtschaftsstandort,
+  - c) des Bundesministeriums für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz und
+  - d) des Bundesministeriums für Wirtschaft, Energie und Tourismus,
 - 3. je einem Vertreter
   - a) der Bundeskammer der gewerblichen Wirtschaft,
   - b) der Bundesarbeitskammer,
@@ -856,13 +858,13 @@ nicht übersteigen.
 (2) Die Förderung von laufenden Kosten darf nicht dazu führen, dass mit der Gesamtförderung branchen- oder technologietypische Amortisationszeiten unterschritten werden.
 
 ## § 48q
-<!-- {"label":"§ 48q","id":"NOR40257522","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 48q","id":"NOR40270022","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Kommission**
 § 48q. Die gemäß § 7 Z 6 eingerichtete Kommission in Angelegenheiten der Kreislaufwirtschaft und des Flächenrecyclings besteht aus
-- 1. drei Vertretern des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie,
+- 1. drei Vertretern des Bundesministeriums für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft,
 - 2. je einem Vertreter
-  - a) des Bundesministeriums für Arbeit und Wirtschaft,
+  - a) des Bundesministeriums für Wirtschaft, Energie und Tourismus,
   - b) des Bundesministeriums für Finanzen,
   - c) der Wirtschaftskammer Österreich,
   - d) der Bundesarbeitskammer,
@@ -872,27 +874,29 @@ sowie
 - 3. je einem Vertreter der im Hauptausschuss des Nationalrates vertretenen Parteien.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40257513","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 49","id":"NOR40270023","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **6. Abschnitt**
 **SCHLUSSBESTIMMUNGEN**
 **Vollziehung**
 § 49. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. in Angelegenheiten der Umweltförderung im Inland, der Altlastensanierung, des Österreichischen JI/CDMProgramms, der Internationalen Klimafinanzierung, des Biodiversitätsfonds, des Flächenrecyclings und der Kreislaufwirtschaft die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen
+- 1. in Angelegenheiten der Umweltförderung im Inland, mit Ausnahme der Angelegenheiten in Z 2, der Altlastensanierung, des Österreichischen JI/CDMProgramms, der Internationalen Klimafinanzierung, des Biodiversitätsfonds, des Flächenrecyclings und der Kreislaufwirtschaft der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft im Einvernehmen
   - a) mit dem Bundesminister für Finanzen hinsichtlich § 11 Abs. 1 sowie der Richtlinien nach § 6 Abs. 4, § 13 Abs. 2 und § 43;
-  - b) mit dem Bundesminister für Arbeit und Wirtschaft hinsichtlich der Richtlinien nach § 13 Abs. 2 betreffend die Umweltförderung im Inland (§§ 23 ff), ausgenommen jener hinsichtlich § 6 Abs. 4;
+  - b) mit dem Bundesminister für Wirtschaft, Energie und Tourismus hinsichtlich der Richtlinien nach § 13 Abs. 2 betreffend die Umweltförderung im Inland (§§ 23 ff), ausgenommen jener hinsichtlich § 6 Abs. 4;
   - c) mit dem Bundesminister für europäische und internationale Angelegenheiten hinsichtlich der Richtlinien nach § 43;
-  - d) mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus hinsichtlich der Richtlinien gemäß § 13 Abs. 2 betreffend den Biodiversitätsfonds zur Festlegung der Förderungsgegenstände, die überwiegend land- und forstwirtschaftliche Belange zum Inhalt haben;
-- 2. in Angelegenheiten der Wasserwirtschaft die Bundesministerin für Landwirtschaft, Tourismus und Regionen im Einvernehmen mit dem Bundesminister für Finanzen hinsichtlich § 11 Abs. 1 sowie der Richtlinien nach § 13 Abs. 2;
+- 2. in Angelegenheiten der Wasserwirtschaft der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen hinsichtlich § 11 Abs. 1 sowie der Richtlinien nach § 13 Abs. 2;
 - 3. der Bundesminister für Finanzen hinsichtlich § 15 sowie hinsichtlich der Übernahme der Verpflichtung des Bundes zur Schadloshaltung der AWS gemäß § 6 Abs. 4;
-- 4. im Übrigen die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie in Angelegenheiten der Umweltförderung im Inland, der Altlastensanierung, des Österreichischen JI/CDMProgramms, der Internationalen Klimafinanzierung und des Biodiversitätsfonds sowie die Bundesministerin für Landwirtschaft, Regionen und Tourismus in Angelegenheiten der Wasserwirtschaft.
+- 3a. in Angelegenheiten der Förderungen im Rahmen des Energieeffizienz-Fonds sowie der Transformation der Industrie hinsichtlich der Richtlinien nach § 13 Abs. 2 der Bundesminister für Wirtschaft, Energie und Tourismus im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft und dem Bundesminister für Finanzen; weiters für jeden Ausschreibungsleitfaden gemäß § 6 Abs. 2f Z 3 der Bundesminister für Wirtschaft, Energie und Tourismus im Einvernehmen
+  - a) mit dem Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft hinsichtlich den qualitativen Ausschreibungskriterien sowie zur Mindestreduktion an Treibhausgasemissionen, zur maximalen Förderintensität, zum maximalen Förderbetrag und zur maximalen Fördersumme je eingereichter Maßnahme; sowie
+  - b) mit dem Bundesminister für Finanzen hinsichtlich den Anforderungen an die geförderten Maßnahmen, zum Fördervolumen, zur maximalen Fördersumme je eingereichter Maßnahme und Mindestreduktion an Treibhausgasemissionen sowie bei wesentlichen Änderungen zu den quantitativen und qualitativen Ausschreibungskriterien wobei quantitative Kriterien als wesentlich verändert anzusehen sind bei Abweichungen von 5%; qualitative Kriterien gelten als wesentlich verändert, wenn die Änderung über eine redaktionelle Anpassung hinausgeht;
+- 4. im Übrigen der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft in Angelegenheiten der Umweltförderung im Inland, der Altlastensanierung, des Österreichischen JI/CDMProgramms, der Internationalen Klimafinanzierung und des Biodiversitätsfonds.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40258567","since":"2023-12-31","amended_by":"BGBl. I Nr. 168/2023"} -->
+<!-- {"label":"§ 51","id":"NOR40270024","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Umwelt- und Wasserwirtschaftsfonds**
 § 51. (1) Der Umwelt- und Wasserwirtschaftsfonds (Fonds) wird mit Inkrafttreten dieses Bundesgesetzes nur mehr als Träger der Rechte und Pflichten tätig, die auf Grund von Förderungen nach den §§ 12, 13 und 14 des Wasserbautenförderungsgesetzes, BGBl. Nr. 148/1984 in der jeweils geltenden Fassung (WBFG), rechtsverbindlich entstanden oder zugesichert worden sind. Weiterhin bleibt er als Träger von Rechten und Pflichten nach § 3 Abs. 1 Z 2 des Marchfeldkanal-Gesetzes, BGBl. Nr. 507/1985 in der jeweils geltenden Fassung, bestehen.
-(2) Der Fonds wird mit Inkrafttreten dieses Bundesgesetzes von der Bundesministerin für Landwirtschaft, Regionen und Tourismus vertreten. Dabei hat sich die Bundesministerin für Landwirtschaft, Regionen und Tourismus zur Abwicklung der Geschäfte der gemäß § 11 betrauten Abwicklungsstelle als Geschäftsführung zu bedienen.
+(2) Der Fonds wird mit Inkrafttreten dieses Bundesgesetzes von dem Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft vertreten. Dabei hat sich der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft zur Abwicklung der Geschäfte der gemäß § 11 betrauten Abwicklungsstelle als Geschäftsführung zu bedienen.
 (3) Die Aufgaben der Wasserwirtschaftsfondskommission (§ 21 WBFG) werden von der Kommission in Angelegenheiten der Wasserwirtschaft (§ 7 Z 1) wahrgenommen.
 (4) Der Fonds kann
 - a) Nachförderungen auf Grund bestehender Zusagen wegen Kostenerhöhungen oder bei Kläranlagen auch wegen Katalogsänderungen durchführen;
@@ -929,7 +933,7 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1a Z 1 zuzuschlagen sind.
 (2) Die in diesem Bundesgesetz verwendeten Funktionsbezeichnungen sind geschlechtsneutral zu verstehen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40261327","since":"2024-04-18","amended_by":"BGBl. I Nr. 31/2024"} -->
+<!-- {"label":"§ 53","id":"NOR40270025","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Inkrafttreten**
 § 53. (1) Dieses Bundesgesetz tritt mit 1. April 1993 in Kraft.
@@ -966,14 +970,15 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1a Z 1 zuzuschlagen sind.
 (29) Der Schlusssatz des § 25 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2023 außer Kraft.
 (30) Der Titel, § 1 Z 2, 4, 5 und 6, § 5 Z 1 lit. b, § 6 Abs. 1a Z 6 und 7, Abs. 1b Z 6 und 7, Abs. 2f Z 1a bis 1c sowie Abs. 2h und 2i, § 6a Z 1 und der letzte Satz, § 7 Z 3, 5 und 6, § 23 Abs. 1 Z 1 und 2 und der letzte Satz sowie Abs. 4, § 24 Abs. 1 Z 3, 5 und 7 lit. b, § 27, die Überschrift des 4. Abschnitts, § 34 Abs. 2, der 5c. Abschnitt sowie § 49 Z 1 in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, treten mit 1. Jänner 2024 in Kraft. Gleichzeitig treten § 24 Abs. 1 Z 4 sowie die §§ 29a und 30a samt Überschriften außer Kraft.
 (31) § 1 Z 4, § 5 Z 1, § 29, § 30 Z 1 und 3 bis 5, § 31 Z 3, § 32, § 33a und § 34 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2024 treten mit 1. Jänner 2025 in Kraft. Zugleich treten § 31 Z 1 und § 33 zweiter Satz in der zu diesem Zeitpunkt geltenden Fassung außer Kraft.
-(31) § 6 Abs. 2h und § 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(32) § 6 Abs. 2h und § 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(33) § 1 Z 2, § 3 Abs. 1 Z 2 und Abs. 2, § 5 Z 2, § 6 Abs. 1a Z 2 und 5, § 6 Abs. 2 bis 2b, 2d bis 2j und 4, § 6a, § 7, § 8 Abs. 1 und 3, § 9 Abs. 1 und 3, § 10 Abs. 1 und 4, § 11 Abs. 1, Abs. 3 Z 2, 3 und 5 bis 8, sowie Abs. 5 bis 9, § 12 Abs. 1, 4, 5, 8 und 9, § 13 Abs. 1, Abs. 2 Z 7, Abs. 5 Z 2 und 3 sowie Abs. 6, § 14, § 22, § 22a, § 23 Abs. 1, 3 und 4, § 24 Abs. 1 Z 6, § 25 Abs. 1 Z 3 und Z 4 lit. c, § 25 Abs. 2, § 28 Z 1 bis 3, § 34 Abs. 1 Z 1, § 34 Abs. 2, § 37 Abs. 2, § 38, § 39 Abs. 1, 3 bis 5, § 43 Abs. 1 und 2, § 45 Z 1 und 2, § 46 Abs. 1 und 2, § 47, § 48b, § 48c, § 48f Abs. 2, § 48i Z 1 und 2, § 48q Z 1 und Z 2 lit. a, § 49 Z 1, 2, 3a und 4, § 51 Abs. 2, § 53 Abs. 32 sowie der Anhang in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40252082","since":"2023-04-21","amended_by":"BGBl. I Nr. 34/2023"} -->
+<!-- {"label":"Anl. 1","id":"NOR40270026","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Anhang**
 **Anlagen zur Herstellung folgender Produkte aus Sektoren, für die eine Förderung im Rahmen der Transformation der Industrie gewährt werden kann**
-| Nr. | NACE-Code | Beschreibung |
+| Nr. | NACECode | Beschreibung |
 | 1. | 0710 | Eisenerzbergbau |
 | 2. | 0729 | Sonstiger NE-Metallerzbergbau |
 | 3. | 0891 | Bergbau auf chemische und Düngemittelminerale |
@@ -985,8 +990,8 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1a Z 1 zuzuschlagen sind.
 | 9. | 1106 | Herstellung von Malz |
 | 10. | 1310 | Spinnstoffaufbereitung und Spinnerei |
 | 11. | 1330 | Veredlung von Textilien und Bekleidung |
-| 12. | 1395 | Herstellung von Vliesstoff und Erzeugnissen daraus (ohne Bekleidung) |
-| 13. | 1411 | Herstellung von Lederbekleidung |
+| 12. | 1395 | Herstellung von Vliesstoff und nicht konfektionierten Erzeugnissen daraus |
+| 13. | 1424 | Herstellung von Lederbekleidung und Pelzwaren |
 | 14. | 1621 | Herstellung von Furnier-, Sperrholz-, Holzfaser- und Holzspanplatten |
 | 15. | 1711 | Herstellung von Holz- und Zellstoff |
 | 16. | 1712 | Herstellung von Papier, Karton und Pappe |
@@ -1002,7 +1007,7 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1a Z 1 zuzuschlagen sind.
 | 26. | 2311 | Herstellung von Flachglas |
 | 27. | 2313 | Herstellung von Hohlglas |
 | 28. | 2314 | Herstellung von Glasfasern und Waren daraus |
-| 29. | 2319 | Herstellung, Veredlung und Bearbeitung von sonstigem Glas einschließlich technischen Glaswaren |
+| 29. | 2315 | Herstellung, Veredlung und Bearbeitung von sonstigem Glas einschließlich technischen Glaswaren |
 | 30. | 2320 | Herstellung von feuerfesten keramischen Werkstoffen und Waren |
 | 31. | 2331 | Herstellung von keramischen Wand- und Bodenfliesen und -platten |
 | 32. | 2332 | Herstellung von Ziegeln und sonstiger Baukeramik |
