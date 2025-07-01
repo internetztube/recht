@@ -358,7 +358,7 @@ Ein Rechtsanspruch auf Gewährung einer Förderung besteht nicht.
 § 29e. In den gesetzlich vorgesehenen Fällen kann eine Sozialnetzkonferenz durchgeführt werden, die darauf abzielt, das soziale Umfeld eines Beschuldigten, Angeklagten oder Verurteilten bei der Überwindung seiner Krise und der Bearbeitung seiner Konflikte einzubinden und ihm dabei zu einer Lebensführung zu verhelfen, die diesen in Zukunft von der Begehung mit Strafe bedrohter Handlungen abzuhalten vermag.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40202597","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 30","id":"NOR40269731","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **NEUNTER ABSCHNITT**
 **Schlußbestimmungen**
@@ -374,6 +374,9 @@ Ein Rechtsanspruch auf Gewährung einer Förderung besteht nicht.
 (9) §§ 26 Abs. 1 Z 3 und 26a in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2015 treten mit 1. Juli 2015 in Kraft.
 (10) § 29e in der Fassung des Bundesgesetzes BGBl. I Nr. 154/2015 tritt mit 1. Jänner 2016 in Kraft.
 (11) Die §§ 3 Abs. 1 und 2, 4 Abs. 1 und 3, 5 Abs. 3, 8 Abs. 1, 9, 10, 11, 12 Abs. 1, 13 Abs. 1, 2, 4, 6 und 7, 14, 24 Abs. 1, 3 und 4, 25 samt Überschrift, 26 Abs. 1 Z 3, 26a Abs. 1, 2 und 3, 28 Abs. 1, 2 und 3, 29 Abs. 1, 29d Abs. 1 lit. b und 31 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(12) In der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025 treten in Kraft:
+- 1. § 29c mit 1. September 2025,
+- 2. § 1 Abs. 1 und 2 mit 1. Jänner 2026.
 
 ## § 30a
 <!-- {"label":"§ 30a","id":"NOR40059111","since":"2004-12-31","amended_by":"BGBl. I Nr. 164/2004"} -->
