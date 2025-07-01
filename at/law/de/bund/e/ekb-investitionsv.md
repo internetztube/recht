@@ -13,28 +13,33 @@ language_status: "official"
 # Absetzbetrag für begünstigte Investitionen im Rahmen der Energiekrisenbeiträge
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40264955","since":"2024-09-07","amended_by":"BGBl. II Nr. 244/2024"} -->
+<!-- {"label":"§ 1","id":"NOR40272865","since":"2025-07-01","amended_by":"BGBl. II Nr. 244/2025"} -->
 
 **Allgemeines**
-§ 1. Voraussetzung für den Abzug eines Absetzbetrages für begünstigte Investitionen in erneuerbare Energien und Energieeffizienz vom Energiekrisenbeitrag-Strom (EKB-S) und vom Energiekrisenbeitrag fossile Energieträger (EKB-F) bis zu den Höchstbeträgen gemäß § 4 Abs. 2 und 2a EKBSG und § 4 Abs. 3 EKBFG ist, dass die Investitionen
+§ 1. Voraussetzung für den Abzug eines Absetzbetrages für begünstigte Investitionen in erneuerbare Energien und Energieeffizienz vom Energiekrisenbeitrag-Strom (EKB-S) und vom Energiekrisenbeitrag fossile Energieträger (EKB-F) bis zu den Höchstbeträgen gemäß § 4 Abs. 2 bis 2b EKBSG und § 4 Abs. 3 EKBFG ist, dass die Investitionen
 - 1. dem Zeitraum gemäß § 2 zeitlich zugeordnet werden,
 - 2. die inhaltlichen Voraussetzungen gemäß § 3 erfüllen,
 - 3. dem jeweiligen Beitragsschuldner gemäß § 4 zurechenbar sind und
 - 4. in einem Verzeichnis gemäß § 5 ausgewiesen werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40264956","since":"2024-09-07","amended_by":"BGBl. II Nr. 244/2024"} -->
+<!-- {"label":"§ 2","id":"NOR40272866","since":"2025-07-01","amended_by":"BGBl. II Nr. 244/2025"} -->
 
 **Zeitliche Zuordnung von Investitionen**
 § 2. (1) § 4 Abs. 1 EKBSG sowie § 4 Abs. 1 EKBFG sehen als zeitliche Voraussetzung für die Geltendmachung eines Absetzbetrages vor, dass die (Teil-)Anschaffungs- oder (Teil-)Herstellungskosten der jeweiligen Investitionen
-- – nach dem 31. Dezember 2021 und vor dem 1. Jänner 2024 für die Erhebungszeiträume 1 bzw. zweites Kalenderhalbjahr 2022 und Kalenderjahr 2023 und
-- – nach dem 31. Dezember 2023 und vor dem 1. Jänner 2025 für die Erhebungszeiträume 2 bzw. Kalenderjahr 2024
+- – nach dem 31. Dezember 2021 und vor dem 1. Jänner 2024 für die Erhebungszeiträume 1 bzw. zweites Kalenderhalbjahr 2022 und Kalenderjahr 2023,
+- – nach dem 31. Dezember 2023 und vor dem 1. Jänner 2025 für die Erhebungszeiträume 2 bzw. Kalenderjahr 2024,
+- – nach dem 31. März 2025 und vor dem 1. April 2026 für die Erhebungszeiträume 3 bzw. April bis Dezember 2025,
+- – nach dem 31. März 2026 und vor dem 1. April 2027 für den Erhebungszeitraum 4 bzw. nach dem 31. Dezember 2025 und vor dem 1. Jänner 2027 für den Erhebungszeitraum Kalenderjahr 2026,
+- – nach dem 31. März 2027 und vor dem 1. April 2028 für den Erhebungszeitraum 5 bzw. nach dem 31. Dezember 2026 und vor dem 1. Jänner 2028 für den Erhebungszeitraum Kalenderjahr 2027,
+- – nach dem 31. März 2028 und vor dem 1. April 2029 für den Erhebungszeitraum 6 bzw. nach dem 31. Dezember 2027 und vor dem 1. Jänner 2029 für den Erhebungszeitraum Kalenderjahr 2028 und
+- – nach dem 31. März 2029 und vor dem 1. April 2030 für den Erhebungszeitraum 7 bzw. nach dem 31. Dezember 2028 und vor dem 1. Jänner 2030 für den Erhebungszeitraum Kalenderjahr 2029,
 anfallen. Für die Beurteilung dieser Voraussetzung ist auf ertragsteuerliche Grundsätze abzustellen, das bedeutet insbesondere:
 - 1. Begünstigungsfähig sind grundsätzlich Investitionen, die Wirtschaftsgüter im ertragsteuerlichen Sinn darstellen.
 - 2. Anschaffungszeitpunkt ist der Zeitpunkt der Erlangung des wirtschaftlichen Eigentums gemäß § 24 der Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961, in der Fassung BGBl. I Nr. 201/2023, Herstellungszeitpunkt der Zeitpunkt der Fertigstellung.
 - 3. Für die Höhe des Absetzbetrages sind die ertragsteuerlichen Anschaffungs- oder Herstellungskosten (§ 6 Z 1 des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400/1988, in der Fassung BGBl. I Nr. 13/2024) maßgeblich. Diese vermindern sich um Beiträge von dritter Seite gemäß § 3 Abs. 1 Z 2 lit. b.
 - 4. Für Investitionen, deren Anschaffung oder Herstellung sich über den im ersten Satz genannten Zeitraum hinaus erstreckt, kann der Absetzbetrag auch bereits für nach Maßgabe des Baufortschrittes aktivierte Teilbeträge der Anschaffungs- oder Herstellungskosten geltend gemacht werden.
-(2) Gemäß § 9 Abs. 2 EKBSG und § 4 Abs. 2 EKBFG kann vorgesehen werden, dass Investitionen begünstigt sind, die vor dem 1. Jänner 2028 nachweislich begonnen haben und noch nicht abgeschlossen sind (Investitionsvorhaben). Die Geltendmachung eines Absetzbetrages für Investitionsvorhaben ist unter folgenden Voraussetzungen möglich:
+(2) Gemäß § 9 Abs. 2 EKBSG in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2024 und § 4 Abs. 2 EKBFG kann vorgesehen werden, dass Investitionen begünstigt sind, die vor dem 1. Jänner 2028 nachweislich begonnen haben und noch nicht abgeschlossen sind (Investitionsvorhaben). Die Geltendmachung eines Absetzbetrages für Investitionsvorhaben ist unter folgenden Voraussetzungen möglich:
 - 1. Vor dem 16. April 2025 wurden bereits erste Maßnahmen für das konkrete Investitionsvorhaben gesetzt, die nach Maßgabe der unternehmensinternen Voraussetzungen und Vorgaben beschlossen wurden sowie nach außen hin zum Ausdruck kommen. Als solche Maßnahmen kommen entsprechend dokumentierte Beschlüsse der Organe der Gesellschaft über das Investitionsvorhaben sowie Bestellungen, Kaufverträge, (teilweise) Lieferungen, der Beginn von Leistungen, Anzahlungen, Zahlungen, Rechnungen oder der Baubeginn in Frage.
 - 2. Soweit bereits Teilbeträge der Anschaffungs- oder Herstellungskosten
   - – bis zum 31. Dezember 2023 für die Erhebungszeiträume 1 bzw. zweites Kalenderhalbjahr 2022 und Kalenderjahr 2023 und
@@ -45,6 +50,7 @@ angefallen sind, kann für diese Teilbeträge ein Absetzbetrag ausschließlich n
   - c) Die zu erwartenden Kosten sind nach den Grundsätzen des § 201 Abs. 2 Z 7 des Unternehmensgesetzbuchs, dRGBl. S 219/1897, in der Fassung des Bundesgesetzes BGBl. I Nr. 187/2023 bestmöglich zu schätzen.
 - 4. Weichen die tatsächlichen (Teil-)Anschaffungs- oder (Teil-)Herstellungskosten des Investitionsvorhabens von den geschätzten und dem Absetzbetrag gemäß Z 3 zu Grunde gelegten Kosten um mehr als 10 % ab oder fallen die Voraussetzungen für die Zurechnung zu einem verbundenen Unternehmen gemäß § 4 Abs. 2 weg, gilt dies als rückwirkendes Ereignis gemäß § 295a BAO und der EKB-S bzw. der EKB-F ist entsprechend anzupassen.
 (3) Soweit (Teil-)Anschaffungs- oder (Teil-)Herstellungskosten von Investitionsvorhaben bereits als Absetzbetrag in einem früheren Erhebungszeitraum geltend gemacht wurden, können diese nicht in einem späteren Erhebungszeitraum geltend gemacht werden.
+(4) Begünstigte Investitionen können für Vorauszahlungen nach § 6 Abs. 2 EKBSG für den betreffenden Erhebungszeitraum berücksichtigt werden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40264957","since":"2024-09-07","amended_by":"BGBl. II Nr. 244/2024"} -->
@@ -74,7 +80,7 @@ zu erstellen.
 - 3. eine Bestätigung über das Ausmaß der Energieeinsparung und darüber, dass durch die betreffende Energieeffizienzmaßnahme der Schwellenwert in Abs. 1 Z 1 lit. d zumindest erreicht wird.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40264958","since":"2024-09-07","amended_by":"BGBl. II Nr. 244/2024"} -->
+<!-- {"label":"§ 4","id":"NOR40272867","since":"2025-07-01","amended_by":"BGBl. II Nr. 244/2025"} -->
 
 **Zurechenbarkeit zum Beitragsschuldner**
 § 4. (1) Voraussetzung für die Geltendmachung des Absetzbetrages ist grundsätzlich die Erlangung des wirtschaftlichen Eigentums an den Wirtschaftsgütern gemäß § 24 BAO, die dem Absetzbetrag zu Grunde gelegt werden. Auf Mieterinvestitionen sind die Regelungen sinngemäß anzuwenden.
@@ -85,7 +91,7 @@ zu erstellen.
   - c) nur im Inland ansässige Unternehmen oder in einem anderen Staat ansässige Unternehmen hinsichtlich ihrer Betriebsstätte im Inland für Zwecke dieser Bestimmung als verbundene Unternehmen gelten.
 - 2. Bei der Zurechnung zu mehreren Beitragsschuldnern, die im Verhältnis zueinander wiederum verbundene Unternehmen im Sinne der Z 1 sind (Gruppe von Beitragsschuldnern), sind die Investitionen im Verhältnis der individuellen Beitragsschulden der jeweiligen Beitragsschuldner aufzuteilen.
 - 3. Bei der Zurechnung zu mehreren Beitragsschuldnern, die im Verhältnis zueinander keine verbundenen Unternehmen im Sinne der Z 1 sind (z. B. Partnerunternehmen eines Joint Venture), sind die Investitionen im Verhältnis der Anteile der Beitragsschuldner bzw. Gruppen von Beitragsschuldnern am Stamm- oder Nennkapital des investierenden Unternehmens aufzuteilen. Die einer Gruppe von Beitragsschuldnern zugerechneten Investitionen sind innerhalb der Gruppe nach Z 2 aufzuteilen.
-- 4. In den Erhebungszeiträumen 2 bzw. Kalenderjahr 2024 ist auch eine Zurechnung von Investitionen von Beitragsschuldnern an mit ihnen verbundene Beitragsschuldner möglich. Dabei sind Investitionen zunächst beim jeweiligen Beitragsschuldner für die Geltendmachung eines Absetzbetrages zu verwenden. Nur soweit Investitionen beim jeweiligen Beitragsschuldner selbst nicht geltend gemacht werden können, ist eine Zurechnung an andere, verbundene Beitragsschuldner möglich. Die Zurechnung richtet sich nach den Z 2 und 3.
+- 4. In den Erhebungszeiträumen 2 bis 7 bzw. Kalenderjahr 2024 ist auch eine Zurechnung von Investitionen von Beitragsschuldnern an mit ihnen verbundene Beitragsschuldner möglich. Dabei sind Investitionen zunächst beim jeweiligen Beitragsschuldner für die Geltendmachung eines Absetzbetrages zu verwenden. Nur soweit Investitionen beim jeweiligen Beitragsschuldner selbst nicht geltend gemacht werden können, ist eine Zurechnung an andere, verbundene Beitragsschuldner möglich. Die Zurechnung richtet sich nach den Z 2 und 3.
 (3) In Fällen, in denen eine Personengesellschaft Beitragsschuldner ist, können Investitionen im Sonderbetriebsvermögen der Gesellschafter wie Investitionen der Personengesellschaft berücksichtigt werden.
 
 ## § 5
