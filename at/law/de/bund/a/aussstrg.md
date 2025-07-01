@@ -1295,15 +1295,15 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (4) Kann die Abgabestelle eines Angehörigen im Sinn des Abs. 1 nicht mit geringfügigem Aufwand ermittelt werden oder ist er zu einer Äußerung nicht nur vorübergehend unfähig, so ist dieser Angehörige wie eine nicht aktenkundige Partei zu behandeln und von einer Verständigung desselben abzusehen.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR40204943","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
+<!-- {"label":"§ 128","id":"NOR40270043","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **III. Änderung, Übertragung, Erneuerung und Beendigung der gerichtlichen Erwachsenenvertretung**
 § 128. (1) Die Vorschriften für das Verfahren zur Bestellung eines gerichtlichen Erwachsenenvertreters sind auch auf das Verfahren über die Erweiterung, Einschränkung, Übertragung, Erneuerung und Beendigung der gerichtlichen Erwachsenenvertretung anzuwenden, soweit im Folgenden nichts anderes bestimmt ist. Bei einer Einschränkung oder Beendigung der gerichtlichen Erwachsenenvertretung hat stets der Bund die Kosten endgültig zu tragen. § 125 gilt nur für den Beschluss über die Erweiterung der gerichtlichen Erwachsenenvertretung.
 (2) Das Gericht hat die in Abs. 1 genannten Verfahren auch auf Antrag des gerichtlichen Erwachsenenvertreters einzuleiten. Diesem kommen die Aufgaben des Rechtsbeistands im Verfahren (§ 119) zu. Im Verfahren über die Übertragung der gerichtlichen Erwachsenenvertretung kann das Gericht erforderlichenfalls einen vom bisherigen gerichtlichen Erwachsenenvertreter verschiedenen Vertreter für das Verfahren bestellen.
-(3) Das Gericht hat im Verfahren
-- 1. über die Erneuerung der Erwachsenenvertretung und
-- 2. zur Erweiterung der gerichtlichen Erwachsenenvertretung, wenn diese auf die Zustimmung zu einzelnen oder Arten von medizinischen Behandlungen, die Entscheidung über eine dauerhafte Änderung des Wohnortes oder auf einzelne oder Arten von Angelegenheiten des außerordentlichen Wirtschaftsbetriebes erweitert werden soll,
-den Erwachsenenschutzverein mit der Abklärung zu beauftragen und sich einen persönlichen Eindruck von der betroffenen Person zu verschaffen. In allen anderen Verfahren kann sich das Gericht, wenn es das für erforderlich hält, einen persönlichen Eindruck von der betroffenen Person verschaffen, einen Sachverständigen bestellen oder eine mündliche Verhandlung durchführen sowie, ausgenommen im Verfahren über die Übertragung der gerichtlichen Erwachsenenvertretung, den Erwachsenenschutzverein mit der Abklärung beauftragen.
+(3) Das Gericht
+- 1. hat sich im Verfahren über die Erneuerung der Erwachsenenvertretung einen persönlichen Eindruck von der betroffenen Person zu verschaffen und kann, wenn es das für erforderlich hält, den Erwachsenenschutzverein mit der Abklärung beauftragen;
+- 2. hat im Verfahren über die Erweiterung der gerichtlichen Erwachsenenvertretung, wenn diese um die Zustimmung zu einzelnen oder Arten von medizinischen Behandlungen, um die Entscheidung über eine dauerhafte Änderung des Wohnortes oder um einzelne oder Arten von Angelegenheiten des außerordentlichen Wirtschaftsbetriebes erweitert werden soll, den Erwachsenenschutzverein mit der Abklärung zu beauftragen und sich einen persönlichen Eindruck von der betroffenen Person zu verschaffen und
+- 3. kann sich in allen anderen Verfahren, wenn es das für erforderlich hält, einen persönlichen Eindruck von der betroffenen Person verschaffen, einen Sachverständigen bestellen oder eine mündliche Verhandlung durchführen sowie, ausgenommen im Verfahren über die Übertragung der gerichtlichen Erwachsenenvertretung, den Erwachsenenschutzverein mit der Abklärung beauftragen.
 (4) Das Gericht hat die betroffene Person und den gerichtlichen Erwachsenenvertreter zumindest ein halbes Jahr vor dem in § 123 Abs. 1 Z 4 genannten Zeitpunkt über die bevorstehende Beendigung der Erwachsenvertretung zu informieren und auf die Möglichkeit einer Erneuerung hinzuweisen. Wurde vor dem in § 123 Abs. 1 Z 4 genannten Zeitpunkt ein Antrag auf Erneuerung gestellt oder das Verfahren über die Erneuerung von Amts wegen mit Beschluss eingeleitet, so bleibt die Bestellung des gerichtlichen Erwachsenenvertreters bis zur rechtskräftigen Entscheidung über die Erneuerung aufrecht. Über das Einbringen des Antrags ist eine Bestätigung auszustellen. Unterbleibt eine Erneuerung der gerichtlichen Erwachsenenvertretung, so hat das Gericht deren Beendigung durch Beschluss festzustellen.
 (5) Das Gericht hat die Änderung, Übertragung, Einleitung des Erneuerungsverfahrens, Erneuerung und Beendigung der gerichtlichen Erwachsenenvertretung im Österreichischen Zentralen Vertretungsverzeichnis einzutragen.
 
@@ -2130,6 +2130,12 @@ Der Beglaubigungsvermerk ist entsprechend dem Antrag entweder auf der Papierurku
 
 **Inkrafttreten des Bundesgesetzes BGBl. I Nr. 91/2024**
 § 207r. § 93 Abs. 4 und § 178 Abs. 4. in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2024 treten mit 1. September 2024 in Kraft.
+
+## § 207s
+<!-- {"label":"§ 207s","id":"NOR40270044","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+
+**Inkrafttreten und Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 25/2025**
+§ 207s. § 128 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit 1. Juli 2025 in Kraft und ist auch auf alle zu diesem Zeitpunkt bereits eingerichteten gerichtlichen Erwachsenenvertretungen anzuwenden.
 
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40046836","since":"2005-01-01"} -->
