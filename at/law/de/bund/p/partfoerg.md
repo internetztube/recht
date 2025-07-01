@@ -51,11 +51,11 @@ Anm. 1: siehe dazu § 5 Valorisierungsregel)
 § 4. Jede politische Partei, die Fördermittel nach diesem Bundesgesetz erhält, hat über die Verwendung der Fördermittel Aufzeichnungen zu führen. Die Verwendung ist im ersten Berichtsteil des Rechenschaftsberichts im Sinne des § 5 Parteiengesetz 2012 – PartG, BGBl. I Nr. 56/2012, in einem eigenen Abschnitt nachzuweisen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40213796","since":"2019-01-01","amended_by":"BGBl. I Nr. 31/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40269629","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Valorisierungsregel**
 § 5. (1) Ab dem Jahr 2019 vermindern oder erhöhen sich der im Einleitungssatz des § 1 Abs. 2, in § 1 Abs. 2 Z 1, in § 1 Abs. 3 sowie der in § 2 Abs. 2 angeführte Betrag jeweils in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2015 oder des an seine Stelle tretenden Index des Vorjahres ergibt.
-(Anm.: Abs. 2 aufgehoben durch Art. 2 Z 2, BGBl. I Nr. 31/2019)
+(2) Abweichend von Abs. 1 wird für das Jahr 2026 für die in § 1 Abs. 2 erster Satz, § 1 Abs. 2 Z 1, § 1 Abs. 3 und § 2 Abs. 2 angeführten Beträge keine Anpassung an die Veränderung des Verbraucherpreisindex vorgenommen. Die Veränderung des Verbraucherpreisindex für das Jahr 2026 bleibt auch bei der zukünftigen Valorisierung gemäß Abs. 1 außer Betracht.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40140627","since":"2012-07-01"} -->
@@ -65,10 +65,11 @@ Anm. 1: siehe dazu § 5 Valorisierungsregel)
 (2) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40213797","since":"2019-04-25","amended_by":"BGBl. I Nr. 31/2019"} -->
+<!-- {"label":"§ 7","id":"NOR40269630","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 7. (1) Dieses Bundesgesetz tritt mit 1. Juli 2012 in Kraft.
 (2) Der Differenzbetrag, der sich für das Jahr 2012 zwischen der Berechnung der Fördermittel des Bundes nach der Regelung des § 2 Parteiengesetz, BGBl. Nr. 404/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010, und der Berechnung nach § 1 Abs. 2 dieses Bundesgesetzes ergibt, ist nach dem in § 1 Abs. 2 Z 2 angeführten Schlüssel zwischen den im Nationalrat vertretenen politischen Parteien zu verteilen und zusammen mit der ersten Rate der Jahresförderung für 2013 gemäß § 1 Abs. 4 auszubezahlen.
 (3) § 5 Abs. 1 und 2 in der Fassung des Bundesgesetzes 25/2018 (Anm.: BGBl. I Nr. 25/2018) tritt mit 1. Jänner 2018 in Kraft.
 (4) § 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2019 tritt mit 1. Jänner 2019 in Kraft. Gleichzeitig tritt § 5 Abs. 2 außer Kraft.
+(5) § 5 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
