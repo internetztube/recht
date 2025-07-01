@@ -1232,14 +1232,14 @@ In diesen Fällen ist der Jubiläumszuwendung das Monatsentgelt, welches der vol
 (7) Das Besoldungsdienstalter im Sinne des Abs. 1 bis 3 ist um die Zeit eines allfälligen Vorbildungsausgleichs zu verbessern.
 
 ## § 90
-<!-- {"label":"§ 90","id":"LBG40018062","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
+<!-- {"label":"§ 90","id":"LBG40028167","since":"2025-07-01","amended_by":"LGBl. Nr. 35/2025"} -->
 
 **4. Abschnitt**
 **Dienstreisen**
 **§ 90**
 **Sinngemäße Anwendung des LBBG 2001**
 (1) Soweit im Folgenden nicht anders bestimmt ist, sind auf die Gemeindebediensteten die für die Landesvertragsbediensteten jeweils geltenden reisegebührenrechtlichen Bestimmungen sinngemäß anzuwenden.
-(2) Für die Gemeindebediensteten beträgt die besondere Entschädigung für Personen- und Kombinationskraftwagen (§ 62 Abs. 3 Z 2 LBBG 2001) je Fahrkilometer 0,42 Euro.
+(2) Für die Gemeindebediensteten beträgt die besondere Entschädigung für Personen- und Kombinationskraftwagen je Fahrkilometer 0,50 Euro sowie für Motorfahrräder und Motorräder (§ 62 Abs. 3 LBBG 2001) je Fahrkilometer 0,25 Euro.
 (3) Abweichend von § 101 Abs. 2 LBBG 2001 erlischt der Anspruch auf Reisegebühren, wenn er von den Gemeindebediensteten nicht innerhalb von zwölf Kalendermonaten nach Ablauf jenes Kalendermonats, in dem der Anspruch auf Reisegebühren entstanden ist, bei ihrer Dienststelle geltend gemacht wird.
 
 ## § 91
