@@ -301,25 +301,13 @@ des sich nach § 5a Abs. 2 ergebenden Betrages für je 5,7 Tage der gemäß § 7
 § 10a. Die Bestimmungen über den Beitrag gemäß § 13a und § 91 Abs. 5 und 6 des Pensionsgesetzes 1965, BGBl. Nr. 340, sind auf die nach diesem Bundesgesetz gebührenden monatlich wiederkehrenden Leistungen anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40265387","since":"2024-10-10","amended_by":"BGBl. I Nr. 145/2024"} -->
+<!-- {"label":"§ 11","id":"NOR40269811","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Anpassung der Ruhe(Versorgungs)genüsse**
 § 11. (1) Die nach diesem Bundesgesetz gebührenden Ruhe- und Versorgungsbezüge sind zum selben Zeitpunkt und im selben Ausmaß wie die Pensionen in der gesetzlichen Pensionsversicherung anzupassen, wenn auf sie bereits
 - 1. vor dem 1. Jänner des betreffenden Jahres ein Anspruch bestanden hat oder
 - 2. sie von Ruhegenüssen abgeleitet werden, auf die vor dem 1. Jänner des betreffenden Jahres ein Anspruch bestanden hat.
-Die erstmalige Anpassung eines Ruhebezuges ist abweichend vom ersten Satz folgendermaßen vorzunehmen:
-Ruhebezüge, die ab dem in der linken Spalte genannten Monatsersten des vorangegangenen Kalenderjahres gebühren, sind ab 1. Jänner mit dem in der rechten Spalte genannten Prozentsatz des Anpassungsfaktors zu vervielfachen
-| 1. Jänner | 100% |
-| 1. Februar | 90% |
-| 1. März | 80% |
-| 1. April | 70% |
-| 1. Mai | 60% |
-| 1. Juni | 50% |
-| 1. Juli | 40% |
-| 1. August | 30% |
-| 1. September | 20% |
-| 1. Oktober | 10% |
-Bei Ruhebezügen, die ab 1. November oder ab 1. Dezember des vorangegangenen Kalenderjahres gebühren, erfolgt die erstmalige Anpassung ab 1. Jänner des dem Beginn des Anspruchs auf den Ruhebezug zweitfolgenden Kalenderjahres. Diese Prozentsätze gelten auch bei der erstmaligen Anpassung für von diesen – noch nicht erstmalig angepassten – Ruhebezügen abgeleitete Versorgungsbezüge. Bei der erstmaligen Anpassung von Versorgungsbezügen nach im Dienststand verstorbenen Beamtinnen und Beamten gilt der Prozentsatz, der im Falle der Ruhestandsversetzung der Beamtin oder des Beamten am Monatsersten nach ihrem oder seinem Todestag gegolten hätte.
+Bei der erstmaligen Anpassung sind Ruhebezüge und Versorgungsbezüge nach im Dienststand verstorbenen Bundestheaterbediensteten sowie Versorgungsbezüge nach verstorbenen Bundestheaterbediensteten, deren Ruhebezüge noch nicht erstmalig angepasst worden sind, mit 50% jenes Erhöhungsbetrages zu erhöhen, der sich aus der Anwendung des Anpassungsfaktors ergeben würde.
 (2) Die in § 634 Abs. 12 ASVG für das Kalenderjahr 2010 festgelegte Vorgangsweise bei der Pensionsanpassung ist bei vor dem 1. Jänner 1955 geborenen Bundestheaterbediensteten, die sich am 31. Dezember 2006 im Dienststand befunden haben, bei den ersten drei Anpassungen ihres Ruhebezuges oder der von diesem abgeleiteten Versorgungsbezüge anzuwenden, sofern für das jeweilige Kalenderjahr keine von § 108h Abs. 1 ASVG abweichende Regelung gilt.
 (3) § 667 ASVG ist sinngemäß anzuwenden.
 (4) § 700a ASVG ist sinngemäß mit der Maßgabe anzuwenden, dass die Einmalzahlung zum 30. Dezember 2016 zur höchsten monatlich wiederkehrenden Geldleistung nach diesem Bundesgesetz, auf die im Dezember 2016 Anspruch bestand, nachzuzahlen ist, sofern im Dezember 2016 kein Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung, aufgrund des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, oder des Bundesbahn-Pensionsgesetzes, BGBl. I Nr. 86/2001, besteht.
@@ -800,7 +788,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 § 21f. § 37 APG ist sinngemäß anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40265389","since":"2024-10-10","amended_by":"BGBl. I Nr. 145/2024"} -->
+<!-- {"label":"§ 22","id":"NOR40269812","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **ABSCHNITT IV**
 **SCHLUSSBESTIMMUNGEN**
@@ -917,7 +905,10 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 - 2. § 2e Abs. 3 mit 1. Jänner 2021.
 (50) § 11 Abs. 1 sowie § 19 Abs. 3, 5 und 6 treten mit 1. Jänner 2022 in Kraft.
 (51) Die §§ 2a und 22 Abs. 15 in der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, treten mit dem der Kundmachung folgenden Tag in Kraft.
-(52) § 11 Abs. 1 ist – mit Ausnahme des ersten Satzes – bei den Pensionsanpassungen für die Kalenderjahre 2024, 2025 und 2026 nicht anzuwenden.
+(52) § 11 Abs. 1 ist – mit Ausnahme des ersten Satzes – bei den Pensionsanpassungen für die Kalenderjahre 2024 und 2025 nicht anzuwenden.
+(53) In der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten in Kraft:
+- 1. § 11 Abs. 1 und § 22 Abs. 52 mit dem auf die Kundmachung folgenden Tag,
+- 2. § 2f Abs. 1 und § 18q samt Überschrift mit 1. Jänner 2026.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40229509","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
