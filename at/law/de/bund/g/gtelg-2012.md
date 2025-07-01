@@ -277,7 +277,7 @@ ermöglicht.
 § 12. Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin hat die Kontinuität der Behandlung und der Patient/inn/ensicherheit grenzüberschreitend zu unterstützen und die dafür erforderlichen, insbesondere technischen Grundlagen, zu schaffen.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40264290","since":"2024-09-30","amended_by":"BGBl. I Nr. 105/2024"} -->
+<!-- {"label":"§ 12a","id":"NOR40264291","since":"2025-07-01","amended_by":"BGBl. I Nr. 105/2024"} -->
 
 **Öffentliches Gesundheitsportal Österreichs**
 § 12a. (1) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin hat zur Bereitstellung qualitätsgesicherter gesundheitsbezogener Informationen für die Bevölkerung ein öffentlich zugängliches Gesundheitsportal zu betreiben.
@@ -288,6 +288,7 @@ ermöglicht.
 (Anm.: Z 4 aufgehoben durch Art. 1 Z 33, BGBl. I Nr. 105/2024)
 - 5. dem eEltern-Kind-Pass-Portal gemäß § 8 Abs. 1 Z 1 des eEltern-Kind-Pass-Gesetzes (EKPG), BGBl. I Nr. 82/2023,
 anzubieten und die Überprüfung der Identität der betroffenen Personen gemäß § 4 Abs. 3 in Verbindung mit § 18 Abs. 4 Z 2 zu gewährleisten.
+(3) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin kann das Gesundheitsportal auch für die eindeutige Identifizierung von Gesundheitsdiensteanbietern gemäß § 12b Abs. 2 und die eindeutige Identifizierung von betroffenen Personen gemäß § 18 Abs. 4 Z 2 zur Erbringung von telemedizinischen Diensten zur Verfügung stellen.
 
 ## § 12b
 <!-- {"label":"§ 12b","id":"NOR40264255","since":"2024-09-30","amended_by":"BGBl. I Nr. 105/2024"} -->
@@ -799,29 +800,27 @@ auf den eImpfpass zugreifen, nicht länger als 28 Tage zurückliegen.
 Anm. 1: gemäß BGBl. II Nr. 340/2023: 5.12.2023)
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40264293","since":"2025-01-01","amended_by":"BGBl. I Nr. 105/2024"} -->
+<!-- {"label":"§ 27","id":"NOR40264294","since":"2025-07-01","amended_by":"BGBl. I Nr. 105/2024"} -->
 
 **Übergangsbestimmungen**
 § 27. (1) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin hat das Zugangsportal (§ 23), die Widerspruchstelle (§ 17 Abs. 2 Z 3) sowie die ELGA-Ombudsstelle (§ 17 Abs. Abs. 2 Z 1) nach Maßgabe der technischen Verfügbarkeit bis 31. Dezember 2013 so zu errichten und zur Verfügung zu stellen, dass die Wahrnehmung der ELGATeilnehmer/innenrechte gewährleistet ist und zeitgerecht erfolgen kann. Ab diesem Zeitpunkt kann ELGA verwendet werden.
 (2) Sofern nicht eine Verordnung gemäß § 28a Abs. 1 Z 3 einen späteren Zeitpunkt bestimmt, gilt § 13 Abs. 3 ab 1. Jänner 2015 für
 - 1. Krankenanstalten gemäß § 3 Abs. 2b KAKuG, die über Landesgesundheitsfonds abgerechnet werden,
 - 2. die Allgemeine Unfallversicherungsanstalt, soweit sie gemäß § 24 Abs. 3 Z 1 ASVG Krankenanstalten betreibt, sowie
-- 3. Einrichtungen der Pflege gemäß § 2 Z 10 lit. e,
-soweit die Nutzung der ELGA-Komponenten (§ 24) zur Verarbeitung von ELGA-Gesundheitsdaten technisch möglich ist.
+- 3. Einrichtungen der Pflege gemäß § 2 Z 10 lit. e.
 (3) Sofern nicht eine Verordnung gemäß § 28a Abs. 1 Z 3 einen späteren Zeitpunkt bestimmt, gilt ab 1. Juli 2016 § 13 Abs. 3 für
 - 1. Apotheken gemäß § 1 des Apothekengesetzes,
 - 2. freiberuflich tätige Ärzte und Ärztinnen,
 - 3. Gruppenpraxen sowie
-- 4. selbstständige Ambulatorien gemäß § 3a KAKuG,
-soweit die Nutzung der ELGA-Komponenten (§ 24) zur Verarbeitung von ELGA-Gesundheitsdaten technisch möglich ist. Dies gilt jedoch nicht für freiberuflich tätige Ärzte und Ärztinnen, Gruppenpraxen sowie selbstständige Ambulatorien (§ 3a KAKuG) hinsichtlich der Verpflichtung gemäß § 13 Abs. 3 Z 4 und 6, wenn diese ELGA-Gesundheitsdiensteanbieter in keinem Vertragsverhältnis zu einem Träger der gesetzlichen Sozialversicherung gemäß § 341 oder § 343a ASVG stehen.
-(4) Sofern nicht eine Verordnung gemäß § 28a Abs. 1 Z 3 einen späteren Zeitpunkt bestimmt, gilt ab 1. Jänner 2017 § 13 Abs. 3 für private Krankenanstalten gemäß § 1 Abs. 2 des Privatkrankenanstalten-Finanzierungsfondsgesetzes (PRIKRAF-G), BGBl. I Nr. 165/2004, soweit die Nutzung der ELGA-Komponenten (§ 24) zur Verarbeitung von ELGA-Gesundheitsdaten technisch möglich ist.
+- 4. selbstständige Ambulatorien gemäß § 3a KAKuG.
+(4) Sofern nicht eine Verordnung gemäß § 28a Abs. 1 Z 3 einen späteren Zeitpunkt bestimmt, gilt ab 1. Jänner 2017 § 13 Abs. 3 für private Krankenanstalten gemäß § 1 Abs. 2 des Privatkrankenanstalten-Finanzierungsfondsgesetzes (PRIKRAF-G), BGBl. I Nr. 165/2004.
 (Anm.: Abs. 5 aufgehoben durch Art. 7 Z 18, BGBl. I Nr. 191/2023)
 (6) Sofern nicht eine Verordnung gemäß § 28a Abs. 1 Z 3 einen späteren Zeitpunkt bestimmt, gilt ab 1. Jänner 2022 § 13 Abs. 3 für
 - 1. freiberuflich tätige Zahnärzte und Zahnärztinnen,
 - 2. zahnärztliche Gruppenpraxen sowie
 - 3. selbstständige Zahnambulatorien.
 (7) Sofern nicht eine Verordnung gemäß § 28a Abs. 1 Z 3 einen späteren Zeitpunkt bestimmt, hat spätestens mit 1. Jänner 2015 als Standard gemäß § 28a Abs. 1 Z 1 lit. a bis c eine Suche in den Dokumentenmetadaten über das Dokumentenregister jedenfalls möglich zu sein.
-(8) Sofern nicht eine Verordnung gemäß § 28a Abs. 1 Z 3 einen späteren Zeitpunkt bestimmt, ist spätestens mit 1. Jänner 2015 als Standard gemäß § 28a Abs. 1 Z 1 lit. a bis c entweder eine inhaltlich einheitliche Struktur und Gliederung, sodass Inhalte in medizinische Informationssysteme übernommen werden können, oder zumindest eine Vereinheitlichung der Gliederung der Inhalte, sicherzustellen.
+(8) Sofern nicht eine Verordnung gemäß § § 28a Abs. 1 Z 3 einen späteren Zeitpunkt bestimmt, ist spätestens mit 1. Jänner 2015 als Standard gemäß § 28a Abs. 1 Z 1 lit. a bis c entweder eine inhaltlich einheitliche Struktur und Gliederung, sodass Inhalte in medizinische Informationssysteme übernommen werden können, oder zumindest eine Vereinheitlichung der Gliederung der Inhalte, sicherzustellen.
 (9) Sofern nicht eine Verordnung gemäß § 28a Abs. 1 Z 3 einen späteren Zeitpunkt bestimmt, hat spätestens mit 1. Jänner 2018 als Standard gemäß § 28a Abs. 1 Z 1 lit. a bis c eine Codierung der Informationen in ELGA nach einheitlichen Vorgaben zu erfolgen, die von den ELGA-Systempartnern unter Mitwirkung zuständiger gesetzlicher Interessenvertretungen erarbeitet werden.
 (10) Sind Nachweis oder Prüfung von Identität, Rollen oder Integrität nach den Bestimmungen des 2. Abschnitts (gerichtete und ungerichtete Kommunikation) insbesondere mangels vorhandener technischer Infrastruktur nicht zumutbar, dürfen Gesundheitsdaten und genetische Daten nur übermittelt werden, wenn zumindest die Identitäten und maßgeblichen Rollen der an der Übermittlung beteiligten Gesundheitsdiensteanbieter gegenseitig durch
 - 1. persönlichen Kontakt oder
