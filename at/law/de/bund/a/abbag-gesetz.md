@@ -48,11 +48,11 @@ language_status: "official"
 (7) § 66, § 67 und § 69 Insolvenzordnung – IO, RGBl. Nr. 337/1914, und die Bestimmungen des Unternehmensreorganisationsgesetzes – URG, BGBl. I Nr 114/1997, sind auf die ABBAG nicht anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40222325","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 3","id":"NOR40269840","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Bestellung der Organe**
-§ 3. (1) Die Geschäftsführung der Gesellschaft obliegt dem von der Generalversammlung auf Vorschlag des Bundesministers für Finanzen im Einvernehmen mit dem Vizekanzler zu bestellenden Geschäftsführer. Die Bestimmungen des Stellenbesetzungsgesetzes, BGBl. I Nr. 26/1998, finden Anwendung. Erster Geschäftsführer ist für die vertraglich mit der Gesellschaft vereinbarte Funktionsdauer der bei Umwandlung gemäß § 1 bestellte Vorstand.
-(2) Bei der Gesellschaft ist ein Aufsichtsrat einzurichten. Die näheren Regelungen sind in der Satzung der Gesellschaft festzulegen. Der nicht auf Arbeitnehmer entfallende Teil der Mitglieder des Aufsichtsrates ist auf Vorschlag des Bundesministers für Finanzen im Einvernehmen mit dem Vizekanzler zu bestellen.
+§ 3. (1) Die Geschäftsführung der Gesellschaft obliegt dem von der Generalversammlung auf Vorschlag des Bundesministers für Finanzen im Einvernehmen mit dem Bundeskanzler zu bestellenden Geschäftsführer. Die Bestimmungen des Stellenbesetzungsgesetzes, BGBl. I Nr. 26/1998, finden Anwendung. Erster Geschäftsführer ist für die vertraglich mit der Gesellschaft vereinbarte Funktionsdauer der bei Umwandlung gemäß § 1 bestellte Vorstand.
+(2) Bei der Gesellschaft ist ein Aufsichtsrat einzurichten. Die näheren Regelungen sind in der Satzung der Gesellschaft festzulegen. Der nicht auf Arbeitnehmer entfallende Teil der Mitglieder des Aufsichtsrates ist auf Vorschlag des Bundesministers für Finanzen im Einvernehmen mit dem Bundeskanzler zu bestellen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40164135","since":"2014-08-01"} -->
@@ -74,16 +74,17 @@ language_status: "official"
 § 5a. Bis zum Inkrafttreten Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, ist das Wertpapieraufsichtsgesetzes 2007 – WAG 2007, BGBl. I Nr. 60/2007, für die Erbringung von Dienstleistungen und das Ergreifen von Maßnahmen gemäß Abs. 2 sowie für den Abschluss damit im Zusammenhang stehender Hilfsgeschäfte der ABBAG nicht anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40263771","since":"2024-08-01","amended_by":"BGBl. I Nr. 86/2024"} -->
+<!-- {"label":"§ 6","id":"NOR40269841","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Vollziehung**
-§ 6. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der Befreiung von Gebühren nach dem GGG 1984 gemäß § 5 der Bundesminister für Justiz, hinsichtlich des § 3 der Bundesminister für Finanzen im Einvernehmen mit dem Vizekanzler und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
+§ 6. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der Befreiung von Gebühren nach dem GGG 1984 gemäß § 5 der Bundesminister für Justiz, hinsichtlich des § 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40263772","since":"2024-08-01","amended_by":"BGBl. I Nr. 86/2024"} -->
+<!-- {"label":"§ 7","id":"NOR40269842","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
-**Inkrafttreten**
-§ 7. Die Änderungen in § 2 Abs. 1 Z 1, Z 2 und Z 3, § 2 Abs. 2 Z 5, Z 6, Z 7 und Z 8, § 2 Abs. 2a, §§ 3a und 3b, §§ 6, 6a, 6b, 6c sowie § 7 in der Fassung des BGBl. I Nr. 86/2024 treten mit Ablauf des 31. Juli 2024 in Kraft.
+**In- und Außerkrafttretensbestimmungen ab der Novelle BGBl. I Nr. 86/2024**
+§ 7. (1) Die Änderungen in § 2 Abs. 1 Z 1, Z 2 und Z 3, § 2 Abs. 2 Z 5, Z 6, Z 7 und Z 8, § 2 Abs. 2a, §§ 3a und 3b, §§ 6, 6a, 6b, 6c sowie § 7 in der Fassung des BGBl. I Nr. 86/2024 treten mit Ablauf des 31. Juli 2024 in Kraft.
+(2) § 3 Abs. 1 und 2, § 6, die Überschrift zu § 7 sowie die Bezeichnung des § 7 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40223170","since":"2020-05-15","amended_by":"BGBl. I Nr. 44/2020"} -->
