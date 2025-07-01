@@ -13,17 +13,18 @@ language_status: "official"
 # Pauschalierte Höhe des Ersatzes der in Tarifpost 6 Abs. 7 in der Anlage zu § 1 des Konsulargebührengesetzes 1992
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40127755","since":"2011-04-01"} -->
+<!-- {"label":"§ 1","id":"NOR40270756","since":"2025-07-01","amended_by":"BGBl. II Nr. 163/2025"} -->
 
-§ 1. Die Höhe des Ersatzes der in Tarifpost 6 Abs. 7 Z 1 zu § 1 des Konsulargebührengesetzes 1992 genannten Auslagen wird mit € 30 pro Reisepass festgesetzt.
+§ 1. Die Höhe des Ersatzes der in Tarifpost 6 Abs. 7 in der Anlage zu § 1 des Konsulargebührengesetzes 1992 genannten Auslagen wird mit € 45 pro Reisedokument festgesetzt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40236226","since":"2021-08-02"} -->
+<!-- {"label":"§ 2","id":"NOR40270759","since":"2025-07-01","amended_by":"BGBl. II Nr. 163/2025"} -->
 
-§ 2. Die Höhe des Ersatzes der in Tarifpost 6 Abs. 7 Z 2 zu § 1 des Konsulargebührengesetzes 1992 genannten Auslagen wird mit € 30 pro Personalausweis festgesetzt.
+§ 2. Der Auslagenersatz gemäß Tarifpost 6 Abs. 7 ist nicht einzuheben, wenn das Reisedokument gebührenfrei ausgestellt wird.
 
-## § 4
-<!-- {"label":"§ 4","id":"NOR40236227","since":"2021-07-15","amended_by":"BGBl. II Nr. 315/2021"} -->
+## § 3
+<!-- {"label":"§ 3","id":"NOR40270760","since":"2025-07-01","amended_by":"BGBl. II Nr. 163/2025"} -->
 
-§ 4. (1) Diese Verordnung tritt mit 1. April 2011 in Kraft.
+§ 3. (1) Diese Verordnung tritt mit 1. April 2011 in Kraft.
 (2) § 2 in der Fassung der Verordnung BGBl. II Nr. 315/2021 tritt mit 2. August 2021 in Kraft.
+(3) § 1 und § 3 in der Fassung der Verordnung BGBl. II Nr. 163/2025 treten mit 1. Juli 2025 in Kraft. Gleichzeitig tritt § 2 außer Kraft.
