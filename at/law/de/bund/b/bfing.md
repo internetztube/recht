@@ -136,6 +136,12 @@ Die Entscheidung, ob die Länder oder Rechtsträger bezüglich der Angelegenheit
 **Sprachliche Gleichbehandlung**
 § 9a. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
+## § 9b
+<!-- {"label":"§ 9b","id":"NOR40269846","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+
+**Insolvenzrechtliche Bestimmung**
+§ 9b. Die Bestimmungen des Unternehmensreorganisationsgesetzes, BGBl. I Nr. 114/1997, sind auf die Österreichische Bundesfinanzierungsagentur nicht anzuwenden.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12051477","since":"1992-12-05"} -->
 
@@ -143,7 +149,7 @@ Die Entscheidung, ob die Länder oder Rechtsträger bezüglich der Angelegenheit
 § 10. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40240663","since":"2021-12-31","amended_by":"BGBl. I Nr. 236/2021"} -->
+<!-- {"label":"§ 11","id":"NOR40269845","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 § 11. (1) § 2 tritt mit 1. Jänner 1993 in Kraft.
 (2) § 2 in der Fassung des Bundesgesetzes BGBl. Nr. 185/1993 tritt mit 1. Jänner 1993 in Kraft.
@@ -159,6 +165,7 @@ Die Entscheidung, ob die Länder oder Rechtsträger bezüglich der Angelegenheit
 (12) § 1 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 tritt mit 3. Jänner 2018 in Kraft.
 (13) Die §§ 2c bis 2e in der Fassung des Bundesgesetzes BGBl. I Nr. 236/2021 treten gleichzeitig mit dem Vertrag zur Einrichtung des Europäischen Stabilitätsmechanismus (ESM-Vertrag), in der Fassung der Kundmachung BGBl. III Nr. XX/20XX in Kraft.
 (14) Abweichend von § 2c Abs. 2 können Emissionsbedingungen gemäß § 2c Abs. 1 bis zum Ende des auf den Zeitpunkt des Inkrafttretens des Vertrages zur Einrichtung des Europäischen Stabilitätsmechanismus (ESM-Vertrag), in der Fassung der Kundmachung BGBl. III Nr. XX/20XX, folgenden Monats, Umschuldungsklauseln enthalten, die dem Vertrag zur Einrichtung des Europäischen Stabilitätsmechanismus (ESM-Vertrag), in der Fassung der Kundmachung BGBl. III Nr. 138/2012 entsprechen.
+(15) § 9b samt Überschrift in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195164","since":"2017-07-27"} -->
