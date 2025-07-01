@@ -907,12 +907,12 @@ Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln ihrer Mitg
 (4) Näheres über die Organisation und Technik des ELSY sowie über seine Verwendung ist durch Verordnung des Dachverbandes nach Maßgabe der technischen Entwicklung und der volkswirtschaftlichen Zweckmäßigkeit von Chipkartensystemen zu regeln. Diese Verordnung bedarf der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Sie ist im Internet zu verlautbaren (§ 30a Abs. 4).
 
 ## § 31c
-<!-- {"label":"§ 31c","id":"NOR40262578","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
+<!-- {"label":"§ 31c","id":"NOR40269754","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Service-Entgelt**
 § 31c. (1) Eine innerhalb des ELSY zu verwendende Chipkarte (insbesondere die ecard) hat alle Arten von Krankenscheinen (Krankenkassenschecks, Behandlungsscheine, Patientenscheine, Arzthilfescheine) zu ersetzen. Sie ist zu diesem Zweck ab dem Zeitpunkt ihrer Verfügbarkeit bei jeder Inanspruchnahme eines/einer mit der entsprechenden technischen Infrastruktur ausgestatteten Vertragspartners/Vertragspartnerin (§§ 338 ff.) vorzulegen. Die Bundesministerin für Gesundheit und Frauen ist ermächtigt, im Einführungszeitraum regional jeweils den Zeitpunkt festzulegen, ab dem von der Vorlage des Krankenscheines wegen der gesicherten Verfügbarkeit der technischen Infrastruktur der ecard abzusehen ist.
-(2) Für die ecard ist vom Versicherten/von der Versicherten ein Service-Entgelt von 10 Euro (Anm. 1) pro Kalenderjahr für Rechnung des Versicherungsträgers zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals mit 1. Jänner 2013, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. Der vervielfachte Betrag ist auf fünf Cent zu runden. Das Service-Entgelt ist nicht zu zahlen von
-- 1. Bezieherinnen und Beziehern einer Pension nach diesem Bundesgesetz oder dem GSVG,
+(2) Für die ecard ist vom Versicherten/von der Versicherten ein Service-Entgelt von 25 Euro (Anm. 1) pro Kalenderjahr für Rechnung des Versicherungsträgers zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals mit 1. Jänner 2026, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. Der vervielfachte Betrag ist auf fünf Cent zu runden. Das Service-Entgelt ist nicht zu zahlen von
+(Anm.: Z 1 aufgehoben durch Art. 28 Z 2, BGBl. I Nr. 25/2025)
 - 2. Versicherten nach § 479a Abs. 1 Z 2,
 - 3. Bezieherinnen und Beziehern von Sonderunterstützung nach § 1 Abs. 1 des Sonderunterstützungsgesetzes, BGBl. Nr. 642/1973,
 - 4. Personen, die eine einkommensabhängige Rentenleistung nach dem Kriegsopferversorgungsgesetz 1957, dem Heeresversorgungsgesetz oder dem Opferfürsorgegesetz beziehen,
@@ -933,20 +933,16 @@ Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln ihrer Mitg
   - e) Personen, die Wochen- oder Sonderwochengeld beziehen,
   - f) Bezieherinnen und Beziehern von Rehabilitationsgeld, wenn der Anspruch nicht zur Gänze oder zur Hälfte nach § 143a Abs. 3 ruht oder Teilrehabilitationsgeld nach § 143a Abs. 4 geleistet wird,
   - g) Beziehern von Familienzeitbonus (§ 8 Abs. 1 Z 1 lit. g),
+- 3a. den Pensionsversicherungsträger bei Bezieherinnen und Beziehern einer Pension nach diesem Bundesgesetz oder dem GSVG,
 - 4. die sonst zur Ausstellung von Krankenscheinen (Abs. 1) verpflichtete Stelle bzw. nach Ablösung des Krankenscheines durch die ecard zuletzt verpflichtet gewesene Stelle.
 (4) Auf das Service-Entgelt sind die Vorschriften über die allgemeinen Beiträge entsprechend anzuwenden. Der Dachverband kann für die Einhebung und Abfuhr der Service-Entgelte abweichende Bestimmungen in den Richtlinien nach § 31 Abs. 5 Z 34 vorsehen.
 (5) Das Service-Entgelt ist auf Antrag der/des Betroffenen vom Krankenversicherungsträger rückzuerstatten,
 - 1. wenn es für eine Person nach Abs. 2 Z 1 bis 7 eingehoben wurde;
 - 2. wenn es für eine am 15. November eines Jahres nach diesem Bundesgesetz krankenversicherte Person eingehoben wurde, deren Pensionsstichtag (§ 223 Abs. 2 ASVG oder § 113 Abs. 2 GSVG) vor dem 1. April des folgenden Kalenderjahres liegt;
 - 3. wenn es in sonstigen Fällen für eine Person eingehoben wurde, die nicht zur Zahlung des Service-Entgelts verpflichtet ist;
-- 4. im Ausmaß des über Abs. 2 hinausgehenden Betrages, wenn es für eine Person für ein Kalenderjahr mehrfach eingehoben wurde.)
+- 4. im Ausmaß des über Abs. 2 hinausgehenden Betrages, wenn es für eine Person für ein Kalenderjahr mehrfach eingehoben wurde.
 (____________________
-Anm. 1: gemäß BGBl. II Nr. 348/2019 für 2020: 12,30 €
-gemäß BGBl. II Nr. 576/2020 für 2021: 12,70 €
-gemäß BGBl. II Nr. 590/2021 für 2022: 12,95 €
-gemäß BGBl. II Nr. 459/2022 für 2023: 13,35 €
-gemäß BGBl. II Nr. 407/2023 für 2024: 13,80 €
-gemäß BGBl. II Nr. 417/2024 für 2025: 14,65 €)
+Anm. 1: gemäß BGBl. II Nr. 263/2025 für 2026: 26,85 €)
 
 ## § 31d
 <!-- {"label":"§ 31d","id":"NOR40264317","since":"2024-09-30","amended_by":"BGBl. I Nr. 105/2024"} -->
@@ -2679,24 +2675,14 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 1,073)
 (6) Bei der Anwendung des Abs. 5 und der §§ 207 Abs. 1, 210 Abs. 2, 213 Abs. 2 und 220 sowie in Fällen des § 183, die mit einer Änderung der Bemessungsgrundlage gemäß § 181 Abs. 2 in Verbindung stehen, tritt an die Stelle der Bemessungsgrundlage der mit dem Anpassungsfaktor vervielfachte Betrag der Bemessungsgrundlage. Diese Vervielfachung ist ab 1. Jänner eines jeden Jahres in der Weise vorzunehmen, daß der Vervielfachung der für das vorangegangene Jahr ermittelte Betrag zugrunde zu legen ist.
 
 ## § 108h
-<!-- {"label":"§ 108h","id":"NOR40228012","since":"2022-01-01","amended_by":"BGBl. I Nr. 28/2021"} -->
+<!-- {"label":"§ 108h","id":"NOR40269756","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Anpassung der Pensionen aus der Pensionsversicherung**
 § 108h. (1) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres sind
 - a) alle Pensionen aus der Pensionsversicherung, für die der Stichtag (§ 223 Abs. 2) vor dem 1. Jänner dieses Jahres liegt,
 - b) alle Hinterbliebenenpensionen, für die der Stichtag (§ 223 Abs. 2) am 1. Jänner dieses Jahres liegt, wenn diese Pensionen von der Pension bemessen wurden, auf die der Verstorbene am Todestag Anspruch hatte,
 mit dem Anpassungsfaktor zu vervielfachen. Lit. b ist nicht anzuwenden, wenn der Stichtag für die Pension des Verstorbenen gleichfalls am 1. Jänner dieses Jahres liegt.
-(1a) Die erstmalige Anpassung hat abweichend von Abs. 1 so zu erfolgen, dass Pensionen, deren Stichtag (§ 223 Abs. 2) in dem in der linken Spalte genannten Kalendermonat des der Anpassung vorangegangenen Kalenderjahres liegt, ab 1. Jänner mit dem in der rechten Spalte genannten Prozentsatz jenes Erhöhungsbetrages zu erhöhen sind, der sich aus der Anwendung des Anpassungsfaktors ergeben würde:
-| Februar | 90% |
-| März | 80% |
-| April | 70% |
-| Mai | 60% |
-| Juni | 50% |
-| Juli | 40% |
-| August | 30% |
-| September | 20% |
-| Oktober | 10% |
-Liegt der Stichtag im November oder im Dezember des der Anpassung vorangegangenen Kalenderjahres, so erfolgt die erstmalige Anpassung ab 1. Jänner des dem Stichtag zweitfolgenden Kalenderjahres. Für die erstmalige Anpassung von Hinterbliebenenpensionen, die aus einer bereits zuerkannten Leistung abgeleitet sind, ist der Stichtag dieser Leistung maßgebend.
+(1a) Die erstmalige Anpassung hat abweichend von Abs. 1 so zu erfolgen, dass Pensionen, deren Stichtag (§ 223 Abs. 2) in dem der Anpassung vorangegangenen Kalenderjahr liegt, mit 50% jenes Erhöhungsbetrages zu erhöhen sind, der sich aus der Anwendung des Anpassungsfaktors ergeben würde. Für die erstmalige Anpassung von Hinterbliebenenpensionen, die aus einer bereits zuerkannten Leistung abgeleitet sind, ist der Stichtag dieser Leistung maßgebend.
 (2) Der Anpassung nach Abs. 1 ist die Pension zugrunde zu legen, auf die nach den am 31. Dezember des vorangegangenen Jahres in Geltung gestandenen Vorschriften Anspruch bestand, jedoch mit Ausnahme der Kinderzuschüsse und der Ausgleichszulage sowie des Bonus nach § 299a und vor Anwendung von Ruhens- und Wegfallsbestimmungen sowie der Bestimmungen nach § 86 Abs. 3 Z 2 dritter und vierter Satz. Sie erfaßt im gleichen Ausmaß alle Pensionsbestandteile.
 (2a) Abweichend von Abs. 2 ist bei Hinterbliebenenpensionen, für die sich am 31. Dezember des vorangegangenen Jahres durch die Anwendung des § 264 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt, die mit dem Hundertsatz von 60 bemessene Pension der Anpassung nach Abs. 1 zugrunde zu legen.
 (3) Zu der nach Abs. 1 und 2 gebührenden Pension treten die Kinderzuschüsse und die Ausgleichszulage sowie der Bonus nach § 299a nach den hiefür geltenden Vorschriften.
@@ -12376,7 +12362,7 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (6) Die am 31. Dezember 2023 geltenden gesamtvertraglichen Stellenpläne gelten bis zu einer Einigung über einen Stellenplan nach § 342 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023, längstens jedoch sechs Monate nach Wirksamwerden der jeweiligen Verordnung nach § 23 GZG zur Verbindlicherklärung von Teilen des Regionalen Strukturplanes Gesundheit weiter. Kommt in den sechs Monaten ab Wirksamwerden dieser Verordnung keine Einigung über einen Stellenplan nach § 342 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 zustande, ist § 342 Abs. 1c in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 anzuwenden. Mit Ablauf des 31. Dezember 2025 verlieren die am 31. Dezember 2023 geltenden gesamtvertraglichen Stellenpläne unabhängig vom Wirksamwerden der jeweiligen Verordnung nach § 23 G-ZG zur Verbindlicherklärung von Teilen des Regionalen Strukturplanes Gesundheit ihre Gültigkeit; in diesem Fall kommt § 24a G-ZG zur Anwendung.
 
 ## § 796
-<!-- {"label":"§ 796","id":"NOR40269468","since":"2025-06-01","amended_by":"BGBl. I Nr. 20/2025"} -->
+<!-- {"label":"§ 796","id":"NOR40269469","since":"2025-07-01","amended_by":"BGBl. I Nr. 20/2025"} -->
 
 **Verfügung über Impfstoffe und Bedarfsmaterialien zur Verabreichung von COVID-19-Impfstoffen sowie über COVID-19-Arzneimittel**
 § 796. (1) Der/Die Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz wird ermächtigt, über vom Bund angeschaffte COVID19Impfstoffe und über vom Bund angeschaffte Bedarfsmaterialien zur Verabreichung von COVID19Impfstoffen bis zum Ablauf des 30. Juni 2025 zu verfügen und zwar
@@ -12484,12 +12470,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (6) (Verfassungsbestimmung) Die Anpassung für das Kalenderjahr 2025 von Leistungen, die vom Sonderpensionenbegrenzungsgesetz, BGBl. I Nr. 46/2014, erfasst sind, darf die Erhöhung nach Abs. 1 unter Heranziehung des Gesamtpensionseinkommens (Abs. 2) und unter Berücksichtigung des Abs. 3 nicht überschreiten. Umfasst sind jedenfalls jene auf landesgesetzlichen Regelungen basierenden Leistungen, für die nach § 10 Abs. 6 BezBegrBVG, BGBl. I Nr. 64/1997, eine Befugnis zur Festlegung eines Sicherungsbeitrages besteht.
 
 ## § 808
-<!-- {"label":"§ 808","id":"NOR40265292","since":"2024-10-10","amended_by":"BGBl. I Nr. 145/2024"} -->
+<!-- {"label":"§ 808","id":"NOR40269757","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 145/2024**
 § 808. (1) § 435 Abs. 1 und 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2024 tritt mit 1. November 2024 in Kraft.
 (2) Die §§ 135 Abs. 1 Z 3 und 349 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2024 treten mit 1. Jänner 2025 in Kraft.
-(3) § 108h Abs. 1a ist bei der Pensionsanpassung für das Kalenderjahr 2026 nicht anzuwenden.
+(Anm.: Abs. 3 aufgehoben durch Art. 28 Z 5, BGBl. I Nr. 25/2025)
 
 ## § 809
 <!-- {"label":"§ 809","id":"NOR40269470","since":"2025-05-31","amended_by":"BGBl. I Nr. 20/2025"} -->
@@ -12512,6 +12498,20 @@ bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere
 (6) Abweichend von § 73 Abs. 1 ist im Jahr 2025 von Personen, die eine Ausgleichzulage, nicht aber einen Ausgleichzulagen- oder Pensionsbonus, beziehen sowie von deren im gemeinsamen Haushalt lebenden Ehegattinnen, Ehegatten, eingetragenen Partnerinnen und Partnern ein Beitrag in der Höhe von 5,1% einzubehalten. Eine dadurch bewirkte Erhöhung des Nettoeinkommens ist für den Anspruch auf Ausgleichszulage (§ 292 Abs. 1) nicht zu berücksichtigen.
 (7) Durch Gesetz ist bis 1. Jänner 2026 ein Fonds ohne eigene Rechtspersönlichkeit (unselbständiger Verwaltungsfonds) mit der Bezeichnung „Gesundheitsreformfonds“ einzurichten. Dem Fonds sollen jene Mittel zur Verfügung gestellt werden, um die sich die von den Pensionsversicherungsträgern zu leistenden Überweisungsbeträge durch die Erhöhung der Beitragssätze in der Krankenversicherung erhöhen.
 (8) Die Erhöhung der Beitragssätze in der Krankenversicherung gemäß § 73 Abs. 1 Z 1 und 2, § 29 Abs. 1 GSVG, § 26 Abs. 1 BSVG und § 20 Abs. 2 und 2a BKUVG ist von der/dem Bundesminister/in für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz bis zum 31. Dezember 2027 zu evaluieren. Die Krankenversicherungsträger und der Dachverband der Sozialversicherungsträger haben hiefür die notwendigen Unterlagen zur Verfügung zu stellen.
+
+## § 810
+<!-- {"label":"§ 810","id":"NOR40269758","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+
+**Schlussbestimmung zu Art. 28 des Bundesgesetzes BGBl. I Nr. 25/2025**
+§ 810. (1) Es treten in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, in Kraft:
+- 1. mit dem auf die Kundmachung folgenden Tag die §§ 31c Abs. 2 und Abs. 3 Z 3a sowie 108h Abs. 1a;
+- 2. mit 1. Jänner 2026 § 33 Abs. 1a Z 1.
+(2) Es treten außer Kraft:
+- 1. mit Ablauf des Tages der Kundmachung die §§ 31c Abs. 2 Z 1 und 808 Abs. 3;
+- 2. mit 1. April 2026 § 31c Abs. 5 Z 2.
+(3) Der Betrag nach § 5 Abs. 2 erster Satz ist abweichend von § 5 Abs. 2 zweiter Satz für das Kalenderjahr 2026 nicht zu vervielfachen.
+(4) Abweichend von § 31c Abs. 2 ist für das Jahr 2026 von Beziehern und Bezieherinnen einer Pension nach diesem Bundesgesetz oder dem GSVG kein ecard Service-Entgelt zu zahlen.
+(5) § 108i ist in den Kalenderjahren 2026 und 2027 nicht anzuwenden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->

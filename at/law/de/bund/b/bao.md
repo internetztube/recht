@@ -3467,7 +3467,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40263548","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
+<!-- {"label":"§ 323","id":"NOR40269940","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -3562,6 +3562,7 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 (81) § 80 Abs. 3 und § 160 Abs. 3, in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2023, treten mit 1. Jänner 2024 in Kraft.
 (82) § 134a Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 201/2023 tritt mit 1. Jänner 2024 in Kraft und ist erstmalig auf Abgabenerklärungen anzuwenden, die einen Veranlagungszeitraum betreffen, der nach dem 31. Dezember 2022 endet.
 (83) § 27a, § 61 Abs. 1 Z 1 lit. b, Z 3 und Z 12, § 64 Abs. 2, § 101 Abs. 3 und 4, § 111 Abs. 1, § 134 Abs. 2, § 205c Abs. 2 und § 262 Abs. 5, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2024, treten am Tag nach der Kundmachung in Kraft. § 27a ist auf alle Fälle anzuwenden, in denen der Bescheid zur Festsetzung der Abgabe im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes noch nicht bekannt gegeben ist.
+(84) § 98 Abs. 1a in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit 1. September 2025 in Kraft. Verordnungen aufgrund des § 98 Abs. 1a können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit 1. September 2025 in Kraft treten.
 (______________
 Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 mit BGBl. II Nr. 140/2019 kundgemacht.)
 

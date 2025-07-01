@@ -1143,7 +1143,7 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 (4) Solange die Vertretungsbefugnis eines Vorsorgebevollmächtigten oder Erwachsenenvertreters im Österreichischen Zentralen Vertretungsverzeichnis eingetragen ist, besteht sie fort, auch wenn die vertretene Person im Wirkungsbereich ihres Vertreters handlungsfähig ist oder ihre Handlungsfähigkeit erlangt.
 
 ## § 246
-<!-- {"label":"§ 246","id":"NOR40193052","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 246","id":"NOR40269688","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Änderung, Übertragung und Beendigung**
 § 246. (1) Die Vertretungsbefugnis des Vorsorgebevollmächtigten oder des Erwachsenenvertreters endet
@@ -1152,7 +1152,7 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 - 3. durch die Eintragung des Widerrufs oder der Kündigung einer Vorsorgevollmacht oder des Wegfalls des Vorsorgefalls im Österreichischen Zentralen Vertretungsverzeichnis,
 - 4. durch die Eintragung des Widerrufs oder der Kündigung einer gewählten Erwachsenenvertretung im Österreichischen Zentralen Vertretungsverzeichnis,
 - 5. bei einer gesetzlichen Erwachsenenvertretung durch die Eintragung des Widerspruchs der vertretenen Person oder ihres Vertreters im Österreichischen Zentralen Vertretungsverzeichnis oder mit dem Ablauf von drei Jahren, sofern sie nicht zuvor erneut eingetragen wird, oder
-- 6. bei einer gerichtlichen Erwachsenenvertretung spätestens mit dem Ablauf von drei Jahren nach Beschlussfassung erster Instanz über die Bestellung, sofern sie nicht erneuert wird; die Änderung oder Übertragung der Erwachsenenvertretung verlängert diese Frist nicht.
+- 6. bei einer gerichtlichen Erwachsenenvertretung spätestens mit dem Ablauf von fünf Jahren nach Beschlussfassung erster Instanz über die Bestellung, sofern sie nicht erneuert wird; die Änderung oder Übertragung der Erwachsenenvertretung verlängert diese Frist nicht.
 Für den Widerruf oder den Widerspruch der vertretenen Person genügt es, wenn sie zu erkennen gibt, dass sie nicht mehr vertreten sein will. Auf diese Möglichkeiten kann sie nicht verzichten. Die Eintragung des Widerrufs oder des Widerspruchs hat auf Verlangen der vertretenen Person oder ihres Vertreters zu erfolgen.
 (2) Für die Änderung der Vertretungsbefugnis des Vorsorgebevollmächtigten oder Erwachsenenvertreters gilt § 245 sinngemäß.
 (3) Das Gericht hat
@@ -1401,21 +1401,21 @@ persönlich zu belehren. Der Notar, der Rechtsanwalt oder der Mitarbeiter des Er
 (2) Eine Person, die das Gericht zum gerichtlichen Erwachsenenvertreter bestellen will, hat alle Umstände, die sie dafür ungeeignet erscheinen lassen, dem Gericht unverzüglich mitzuteilen. Treten solche Umstände nach der Bestellung ein, so hat sie diese ebenso unverzüglich offen zu legen. Unterlässt sie diese Mitteilung schuldhaft, so haftet sie für alle der volljährigen Person daraus entstehenden Nachteile.
 
 ## § 274
-<!-- {"label":"§ 274","id":"NOR40193029","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 274","id":"NOR40269689","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 § 274. (1) Zum Erwachsenenvertreter ist vorrangig mit deren Zustimmung die Person zu bestellen, die aus einer Vorsorgevollmacht, einer Vereinbarung einer gewählten Erwachsenenvertretung oder einer Erwachsenenvertreter-Verfügung hervorgeht.
 (2) Ist eine solche Person nicht verfügbar oder geeignet, so ist mit deren Zustimmung eine der volljährigen Person nahestehende und für die Aufgabe geeignete Person zu bestellen.
 (3) Kommt eine solche Person nicht in Betracht, so ist mit dessen Zustimmung ein Erwachsenenschutzverein (§ 1 ErwSchVG) zu bestellen.
 (4) Ist auch die Bestellung eines Erwachsenenschutzvereins nicht möglich, so ist – nach Maßgabe des § 275 – ein Notar (Notariatskandidat) oder Rechtsanwalt (Rechtsanwaltsanwärter) oder mit deren Zustimmung eine andere geeignete Person zu bestellen.
-(5) Ein Notar (Notariatskandidat) oder Rechtsanwalt (Rechtsanwaltsanwärter) ist vor allem dann zu bestellen, wenn die Besorgung der Angelegenheiten vorwiegend Rechtskenntnisse erfordert, ein Erwachsenenschutzverein (§ 1 ErwSchVG) vor allem dann, wenn sonst besondere Anforderungen mit der Erwachsenenvertretung verbunden sind.
+(Anm.: Abs. 5 aufgehoben durch Art. 16 Z 2, BGBl. I Nr. 25/2025)
 
 ## § 275
-<!-- {"label":"§ 275","id":"NOR40193030","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 275","id":"NOR40269690","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
-§ 275. Ein Notar (Notariatskandidat) oder Rechtsanwalt (Rechtsanwaltsanwärter), der nicht aufrecht in der Liste von zur Übernahme von Vorsorgevollmachten und gerichtlichen Erwachsenenvertretungen besonders geeigneten Rechtsanwälten oder Notaren eingetragen ist, kann die Übernahme einer gerichtlichen Erwachsenenvertretung nur ablehnen, wenn
-- 1. die Besorgung der Angelegenheiten nicht vorwiegend Rechtskenntnisse erfordert,
-- 2. er nachweist, dass ein Notar (Notariatskandidat) oder Rechtsanwalt (Rechtsanwaltsanwärter), der in der Liste von zur Übernahme von Vorsorgevollmachten und gerichtlichen Erwachsenenvertretungen besonders geeigneten Rechtsanwälten oder Notaren aufrecht eingetragen ist, mit der Übernahme der Erwachsenenvertretung einverstanden wäre oder
-- 3. ihm diese unter Berücksichtigung seiner persönlichen, familiären, beruflichen und sonstigen Verhältnisse nicht zugemutet werden kann. Dies wird bei mehr als fünf gerichtlichen Erwachsenenvertretungen vermutet.
+§ 275. (1) Ein Notar (Notariatskandidat) oder Rechtsanwalt (Rechtsanwaltsanwärter) ist vor allem dann zum Erwachsenenvertreter zu bestellen, wenn die Besorgung der Angelegenheiten vorwiegend Rechtskenntnisse erfordert, ein Erwachsenenschutzverein (§ 1 ErwSchVG) vor allem dann, wenn sonst besondere Anforderungen mit der Erwachsenenvertretung verbunden sind.
+(2) Ein Notar (Notariatskandidat) oder Rechtsanwalt (Rechtsanwaltsanwärter) kann die Übernahme einer gerichtlichen Erwachsenenvertretung ablehnen, wenn
+- 1. er nachweist, dass ein Notar (Notariatskandidat) oder Rechtsanwalt (Rechtsanwaltsanwärter), der in der Liste von zur Übernahme von Vorsorgevollmachten und gerichtlichen Erwachsenenvertretungen besonders geeigneten Rechtsanwälten oder Notaren aufrecht eingetragen ist, mit der Übernahme der Erwachsenenvertretung einverstanden wäre oder
+- 2. ihm diese unter Berücksichtigung seiner persönlichen, familiären, beruflichen und sonstigen Verhältnisse nicht zugemutet werden kann. Das wird bei mehr als fünf gerichtlichen Erwachsenenvertretungen vermutet.
 
 ## § 276
 <!-- {"label":"§ 276","id":"NOR40193031","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
@@ -6336,7 +6336,7 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 (Anm.: Abs. 4 aufgehoben durch Art. 6 Z 2, BGBl. I Nr. 153/2017)
 
 ## § 1159
-<!-- {"label":"§ 1159","id":"NOR40198684","since":"2021-10-01","amended_by":"BGBl. I Nr. 153/2017"} -->
+<!-- {"label":"§ 1159","id":"NOR40273790","since":"2025-07-01","amended_by":"BGBl. I Nr. 111/2025"} -->
 
 **Kündigung**
 § 1159. (1) Ist das Dienstverhältnis ohne Zeitbestimmung eingegangen oder fortgesetzt worden, so kann es durch Kündigung nach folgenden Bestimmungen gelöst werden.
@@ -8344,7 +8344,7 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 § 1502. Der Verjährung kann weder im voraus entsagt, noch kann eine längere Verjährungsfrist, als durch die Gesetze bestimmt ist, bedungen werden.
 
 ## § 1503
-<!-- {"label":"§ 1503","id":"NOR40261135","since":"2024-04-18","amended_by":"BGBl. I Nr. 33/2024"} -->
+<!-- {"label":"§ 1503","id":"NOR40269691","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Fünftes Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Februar 2013**
@@ -8421,7 +8421,8 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 - 4. Die Wirksamkeit eines Anerkenntnisses nach § 144 Abs. 1 Z 2 und Abs. 2 Z 2 ist nach den Bestimmungen in der Fassung des AbAG 2023 zu beurteilen, wenn die Urkunde über die Bezeichnung der anerkennenden Person dem Standesbeamten nach dem Zeitpunkt des Inkrafttretens zukommt.
 (24) § 20 Abs. 3 in der Fassung des DSABegleitgesetzes, BGBl. I Nr. 182/2023, tritt mit 17. Februar 2024 in Kraft. § 1490 tritt mit Ablauf des 16. Februar 2024 außer Kraft. Die anzuwendenden Bestimmungen in der Fassung des DSABegleitgesetzes wirken nicht auf Ansprüche zurück, die mit Ablauf des 16. Februar 2024 unter Anwendung des § 1490 in der bis dahin geltenden Fassung bereits verjährt sind.
 (25) § 1164a in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2024 tritt mit dem auf die Kundmachung folgenden Tag in Kraft und gilt für ab diesem Zeitpunkt abgeschlossene freie Dienstverträge.
-(25) § 1319b in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2024 tritt mit 1. Mai 2024 in Kraft und ist in dieser Fassung auf Schadensereignisse anzuwenden, die nach dem 30. April 2024 eintreten.
+(26) § 1319b in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2024 tritt mit 1. Mai 2024 in Kraft und ist in dieser Fassung auf Schadensereignisse anzuwenden, die nach dem 30. April 2024 eintreten.
+(27) § 246 Abs. 1 Z 6 und § 275 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit 1. Juli 2025 in Kraft und sind auf alle ab diesem Zeitpunkt neu zu bestellenden und auf alle bereits eingerichteten gerichtlichen Erwachsenenvertretungen anzuwenden. § 274 Abs. 5 tritt mit Ablauf des 30. Juni 2025 außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40065249","since":"2005-06-10"} -->
