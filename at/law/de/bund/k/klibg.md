@@ -103,7 +103,7 @@ language_status: "official"
 (3) Die Geltendmachung eines nicht ausgezahlten Klimabonus ist bis zum 31. Dezember 2027 möglich. Danach erlischt der Anspruch endgültig.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40257945","since":"2024-01-01","amended_by":"BGBl. I Nr. 204/2023"} -->
+<!-- {"label":"§ 10","id":"NOR40269990","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Inkrafttreten**
 § 10. (1) Dieses Bundesgesetz tritt mit 1. März 2022 in Kraft. Ausführungsbestimmungen zu § 7 sind bis zum 31. August 2022 zu erlassen und in Kraft zu setzen.
@@ -111,3 +111,4 @@ language_status: "official"
 (3) § 5 Abs. 1 Z. 2, Z. 3 und Z. 4 in der Fassung des BGBl. I Nr. 47/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (4) § 2 Abs. 1, 5 und 6, § 3 Abs. 1 und 4, § 5, §§ 7, 8 (neu), 9 (neu) und § 10 Abs. 4 (neu) in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2023 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt § 8 samt Überschrift außer Kraft.
 (5) § 5 Abs. 1 Z. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 204/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(6) § 2 Abs. 2 und 6, § 3 Abs. 1, § 5 Abs. 1 und 2, § 9 sowie § 9a samt Überschrift in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit 30. Juni 2025 in Kraft; gleichzeitig treten § 2 Abs. 7 und § 3 Abs. 4 außer Kraft.

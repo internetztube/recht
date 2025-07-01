@@ -13,12 +13,13 @@ language_status: "official"
 # Hagelversicherungs-Förderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40209534","since":"2018-12-23","amended_by":"BGBl. I Nr. 92/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40269796","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
-§ 1. Der Bund gewährt den Versicherungsnehmerinnen und Versicherungsnehmern für die Versicherungsprämien gegen Schäden
+§ 1. (1) Der Bund gewährt den Versicherungsnehmerinnen und Versicherungsnehmern für die Versicherungsprämien gegen Schäden
 - 1. an landwirtschaftlichen Kulturen infolge widriger Witterungsverhältnisse wie Hagel, Frost, Dürre, Stürme sowie starke oder anhaltende Regenfälle und
 - 2. an landwirtschaftlichen Nutztieren auf Grund von Tierseuchen und Tierkrankheiten, die in der Liste der Weltorganisation für Tiergesundheit (OIE) enthalten oder unionsrechtlich oder in nationalen Tierseuchen- und Tiergesundheitsbestimmungen geregelt sind, sowie sonstigen Infektionskrankheiten,
 eine Förderung im Ausmaß von 27,5 % der Versicherungsprämien unter der Voraussetzung, dass das jeweilige Land jeweils eine Förderung in gleicher Höhe wie der Bund leistet. Die Förderungsmaßnahme des Bundes erfolgt aus Mitteln des Katastrophenfonds. Die Zuweisung der Mittel aus dem Katastrophenfonds ist an den Nachweis der Leistung der Landesmittel geknüpft.
+(2) Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft kann in Abstimmung mit den Ländern in der aufgrund dieses Bundesgesetzes erlassenen Förderungsrichtlinie zum Zwecke der Begrenzung des Mittelbedarfs weitere Festlegungen zur Förderbarkeit der Versicherungsprämien für nachfolgende Versicherungsperioden treffen, insbesondere auf der Ebene der versicherten Kulturen und Nutztierart bzw. Risiken oder in Form der Beschränkung auf eine Basisversicherung.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40209535","since":"2018-12-23","amended_by":"BGBl. I Nr. 92/2018"} -->
@@ -41,11 +42,12 @@ eine Förderung im Ausmaß von 27,5 % der Versicherungsprämien unter der Voraus
 (2) Die in der Bilanz der Österreichischen Hagelversicherung, Versicherungsverein auf Gegenseitigkeit ausgewiesene Verlustrücklage ist auf die Rücklage gemäß Abs. 1 anzurechnen. Die vor Inkrafttreten dieses Bundesgesetzes erfolgten Zuführungen zu dieser Verlustrücklage sind im Jahre ihrer Zuführung bei Ermittlung des steuerpflichtigen Einkommens abzugsfähig.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40209536","since":"2018-12-23","amended_by":"BGBl. I Nr. 92/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40269797","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 § 5. (1) Die §§ 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997 sind erstmals auf die Versicherungsperiode anzuwenden, die im Jahr 1998 endet.
 (2) Die §§ 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2016 sind erstmals auf die Versicherungsperiode anzuwenden, die im Jahr 2016 endet.
 (3) § 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2018 ist erstmals auf Versicherungsverträge, die im Jahr 2019 abgeschlossen werden oder bei davor abgeschlossenen Versicherungsverträgen auf den Prämienanteil der im Jahr 2019 liegenden Versicherungsperiode anzuwenden.
+(4) § 1 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40209537","since":"2018-12-23","amended_by":"BGBl. I Nr. 92/2018"} -->
