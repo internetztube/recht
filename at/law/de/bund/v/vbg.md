@@ -4368,7 +4368,7 @@ ist mit Zustimmung der Bundeskanzlerin oder des Bundeskanzlers auf Antrag das Be
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40267139","since":"2024-12-28","amended_by":"BGBl. I Nr. 155/2024"} -->
+<!-- {"label":"§ 100","id":"NOR40269662","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
@@ -4750,7 +4750,7 @@ Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 
 (104) Vertragslehrpersonen, deren Dienstverhältnis mit Beginn des Schuljahres 2022/23 oder zu einem späteren Zeitpunkt des Schuljahres 2022/23 beginnt, haben die einführenden Lehrveranstaltungen gemäß § 38 Abs. 12 im Laufe des Schuljahres 2022/23 zu absolvieren.
 (105) Im Rahmen der Sommerschule 2022 hat die Schulleitung die Übertragung der Leitung der Sommerschule an eine Vertragslehrperson gemäß § 47c Abs. 7 spätestens zwei Wochen vor Beginn der Sommerschule der zuständigen Schulbehörde anzuzeigen.
 (106) Für Vertragslehrpersonen, die sich im Schuljahr 2022/23 in der Induktionsphase befinden, ist eine Heranziehung für die Wahrnehmung der Funktion einer Klassenvorständin oder eines Klassenvorstandes auch dann zulässig, wenn dies aus organisatorischen Gründen unbedingt erforderlich ist.
-(107) Solange trotz Ausschreibung der Planstelle geeignete Personen für die Verwendung in der individuellen Lernzeit oder im Freizeitteil im Rahmen der Tagesbetreuung an allgemein bildenden höheren Schulen sowie an Pädagogischen Hochschulen eingegliederten Praxisschulen nicht gefunden werden, dürfen mit der Zustimmung der Vertragslehrperson bis zum Schuljahr 2024/2025 abweichend von § 40a Abs. 2 Z 1 auch Vertragslehrpersonen im Entlohnungsschema pd für höchstens vier zu haltende Wochenstunden in der individuellen Lernzeit oder dem Freizeitteil eingesetzt werden. Betreffend die Einrechnung in die Unterrichtsverpflichtung ist § 40a Abs. 19 Z 4 sinngemäß anzuwenden.
+(107) Solange trotz Ausschreibung der Planstelle geeignete Personen für die Verwendung in der individuellen Lernzeit oder im Freizeitteil im Rahmen der Tagesbetreuung an allgemein bildenden höheren Schulen sowie an Pädagogischen Hochschulen eingegliederten Praxisschulen nicht gefunden werden, dürfen mit der Zustimmung der Vertragslehrperson bis zum Schuljahr 2026/2027 abweichend von § 40a Abs. 2 Z 1 auch Vertragslehrpersonen im Entlohnungsschema pd für höchstens vier zu haltende Wochenstunden in der individuellen Lernzeit oder dem Freizeitteil eingesetzt werden. Betreffend die Einrechnung in die Unterrichtsverpflichtung ist § 40a Abs. 19 Z 4 sinngemäß anzuwenden.
 (108) § 29p Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (108a) § 5 Abs. 1, § 41a Abs. 1, § 48n Abs. 2 Z 2 und § 79 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (109) In der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, treten in Kraft:
@@ -4781,6 +4781,8 @@ Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 
 - 1. § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 46 Abs. 1, § 46a Abs. 8 bis 11a, § 46b Abs. 3, § 46c Abs. 2, § 46e Abs. 2, § 46f, § 47 Abs. 4, § 47a, § 47b Abs. 2, § 47c Abs. 4 und 6, § 47d Abs. 4, § 48o Abs. 3 und 5, § 48p Abs. 2, § 48v Abs. 1, § 48w Abs. 1, § 49q Abs. 1 und 1a, § 49v Abs. 1, § 54a Abs. 4 und 4a, § 54e Abs. 1, § 56, § 56e Abs. 1, § 61, § 63d Abs. 1, § 63e, § 67 Abs. 4, § 71 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2, § 84c Abs. 2, § 90e Abs. 1, § 90o Abs. 2, § 90p Abs. 2 bis 9, § 90q, § 90r Abs. 1 sowie § 95 Abs. 1 und 2 mit 1. Jänner 2025;
 - 2. § 39c Abs. 1 mit 1. September 2025;
 - 3. § 94b Abs. 4a mit dem der Kundmachung folgenden Tag.
+(117) § 100 Abs. 107 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(118) § 94b Abs. 4, 5, 9a und 10 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit 1. August 2025 in Kraft.
 (________________
 Anm. 1: Endtermin verlängert:
 gemäß BGBl. II Nr. 136/2021 bis zum Ablauf des 31.5.2021);
