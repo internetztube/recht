@@ -158,33 +158,28 @@ language_status: "official"
 (3) Die Prüfung ist nach 80 Minuten zu beenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40214875","since":"2020-06-01"} -->
+<!-- {"label":"§ 9","id":"NOR40270232","since":"2025-07-01","amended_by":"BGBl. II Nr. 134/2025"} -->
 
 **Praktische Prüfung**
 **Prüfarbeit**
-§ 9. (1) Die Prüfung ist nach Angabe der Prüfungskommission in Form der Bearbeitung eines betrieblichen Arbeitsauftrages durchzuführen.
-(2) Die Prüfarbeit hat nach Angabe der Prüfungskommission folgende Aufgaben unter Einschluss von Arbeitsplanung, Vorbehandlung, Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit, allenfalls erforderlichen Maßnahmen zum Umweltschutz und Maßnahmen zur Qualitätskontrolle zu umfassen:
-- 1. Eine produktionstechnische Arbeitsprobe, wobei sämtliche nachstehenden Fertigkeiten nachzuweisen sind:
-  - a) Herstellen eines Werkstückes unter Verwendung von Bearbeitungsmaschinen,
-  - b) Herstellen einer elektropneumatischen Schaltung,
-  - c) Montage und Qualitätssicherung.
-- 2. eine qualitätstechnische Aufgabe, wobei sämtliche nachstehenden Fertigkeiten nachzuweisen sind:
-  - a) Vermessen vorgegebener Teile,
-  - b) Erstellen eines Prüfprotokolls.
-Die einzelnen Schritte bei der Ausführung der Aufgaben sind händisch oder rechnergestützt zu dokumentieren. Die Prüfungskommission kann dem Prüfungskandidaten/der Prüfungskandidatin anlässlich der Aufgabenstellung entsprechende Unterlagen zur Verfügung stellen.
-(3) Die Prüfungskommission hat unter Bedachtnahme auf den Zweck der Lehrabschlussprüfung und die Anforderungen der Berufspraxis jedem Prüfungskandidaten/jeder Prüfungskandidatin Aufgaben zu stellen, die in der Regel in sieben Stunden ausgeführt werden können. Hierbei sind der Aufgabe gemäß Abs. 2 Z 1 (produktionstechnische Aufgabe) eine Dauer von sechs Stunden (davon der Aufgabe gemäß lit. a eine Dauer von drei Stunden), der Aufgabe gemäß Abs. 2 Z 2 (qualitätstechnische Aufgabe) eine Dauer von einer Stunde zugrunde zu legen.
-(4) Die Prüfung ist nach acht Stunden zu beenden.
+§ 9. (1) Die Prüfung ist nach Angabe der Prüfungskommission in Form der Bearbeitung von betrieblichen Arbeitsaufträgen durchzuführen.
+(2) Die Prüfarbeit hat die folgenden Arbeitsaufträge unter Einschluss von Arbeitsplanung, Protokollierung von Daten oder Prozessaufzeichnungen sowie Maßnahmen zur Sicherheit, zum Gesundheitsschutz bei der Arbeit, zum Umweltschutz und zur Qualitätskontrolle zu umfassen:
+- 1. Lesen und Anwenden von technischen Unterlagen wie zB von Skizzen, Zeichnungen, Arbeitsanweisungen, Ablaufplänen, Bedienungsanleitungen, Wartungsplänen, Instandhaltungsplänen und Schaltplänen,
+- 2. Rüsten, Umrüsten, Beschicken sowie An- und Ausfahren von Produktionsanlagen (Fertigungsmaschinen, Fertigungsanlagen),
+- 3. Bedienen und Überwachen der Arbeitsabläufe von Produktionsanlagen (Fertigungsmaschinen, Fertigungsanlagen),
+- 4. Bedienen und Überwachen von Mess-, Steuer- und Regelungseinrichtungen,
+- 5. Durchführen einfacher Montage- oder Demontagearbeiten an Produktionsanlagen (Fertigungsmaschinen, Fertigungsanlagen),
+- 6. Überwachen und Sicherstellen der Produktqualität,
+- 7. Protokollieren, Darstellen und Bewerten von Arbeitsergebnissen.
+Die einzelnen Schritte bei der Ausführung der Aufgabe sind von Hand oder rechnergestützt zu dokumentieren. Die Prüfungskommission kann jeder zur Lehrabschlussprüfung antretenden Person anlässlich der Aufgabenstellung hiefür entsprechende Unterlagen zur Verfügung stellen.
+(3) Die Prüfungskommission hat unter Bedachtnahme auf den Zweck der Lehrabschlussprüfung, die Anforderungen der Berufspraxis und den Tätigkeitsbereich des Lehrbetriebes jeder zur Lehrabschlussprüfung antretenden Person eine Aufgabe zu stellen, die in der Regel in sieben Arbeitsstunden durchgeführt werden kann.
+(4) Die Prüfarbeit ist nach acht Stunden zu beenden.
 (5) Für die Bewertung sind folgende Kriterien maßgebend:
-- 1. bei der produktionstechnischen Aufgabe:
-  - a) zeichnungskonforme Herstellung,
-  - b) Maßhaltigkeit und Sauberkeit,
-  - c) fachgerechte Anwendung der Bauteile,
-  - d) funktionsgerechter Zusammenbau,
-  - e) Funktionsfähigkeit.
-- 2. bei der qualitätstechnischen Aufgabe:
-  - a) fachgerechtes Anwenden der Messmittel,
-  - b) korrekte Messwerte,
-  - c) korrektes Erstellen des Prüfprotokolls.
+- 1. fachgerechter Umgang mit Produktionsanlagen (Fertigungsmaschinen, Fertigungsanlagen),
+- 2. Erreichen von vorgegebenen Werten bzw. Einstellungen,
+- 3. fachgerechte Montage oder Demontage,
+- 4. fachgerechtes Protokollieren von Daten oder Prozessaufzeichnungen,
+- 5. Arbeitssicherheit, Ordnung und Sauberkeit.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40214876","since":"2020-06-01"} -->
