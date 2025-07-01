@@ -116,7 +116,7 @@ sie umfassen die zusätzlichen Kosten, die über die üblichen, mit der Durchfü
 § 9. Bei Benützung eines Flugzeuges wird der Flugpreis für das zur Benützung vorgeschriebene Flugzeug vergütet.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40265515","since":"2025-01-01","amended_by":"BGBl. I Nr. 144/2024"} -->
+<!-- {"label":"§ 10","id":"NOR40269627","since":"2025-07-01","amended_by":"BGBl. I Nr. 26/2025"} -->
 
 § 10. (1) Die Benützung von Beförderungsmitteln, die nicht Massenbeförderungsmittel im Sinne des § 6 Abs. 1 sind, ist zulässig, wenn die Benützung dieses Beförderungsmittels im dienstlichen Interesse liegt. Hiebei gebührt dem Beamten, soweit nicht in den folgenden Absätzen etwas anderes bestimmt ist, der Ersatz der tatsächlich aufgelaufenen Kosten. Reisen in einem solchen Falle mehrere Beamte gemeinsam, so haben sie das Beförderungsmittel nach Maßgabe der vorhandenen Sitzplätze gemeinsam zu benützen.
 (2) Der Beamte erhält für die Benützung eines eigenen Kraftfahrzeuges eine besondere Entschädigung an Stelle der sonst in Betracht kommenden Reisekostenvergütung nur dann, wenn die vorgesetzte Dienststelle bestätigt, daß die Benützung des eigenen Kraftfahrzeuges im dienstlichen Interesse liegt. Sind die Voraussetzungen des ersten Satzes nicht gegeben, so steht dem Beamten der Reisekostenersatz in der aus § 7 sich ergebenden Höhe oder der Ersatz des Fahrpreises eines sonstigen Massenbeförderungsmittels zu.
@@ -126,9 +126,11 @@ sie umfassen die zusätzlichen Kosten, die über die üblichen, mit der Durchfü
   - b) der Ort der Dienstverrichtung nicht zeitgerecht
 erreicht werden kann und ein Dienstkraftfahrzeug nicht zur Verfügung steht oder
 - 2. der Beamtin oder dem Beamten die Benützung von Massenbeförderungsmitteln im Sinne des § 6 Abs. 1 nicht zumutbar ist.
-(3) Die besondere Entschädigung gemäß Abs. 2 beträgt für Motorfahrräder und Motorräder sowie für Personen- und Kombinationsfahrzeuge 0,50 Euro je Fahrkilometer.
+(3) Die besondere Entschädigung gemäß Abs. 2 beträgt:
+- 1. für Motorfahrräder und Motorräder je Fahrkilometer 0,25 €
+- 2. für Personen- und Kombinationskraftwagen je Fahrkilometer 0,50 €
 (4) Für jede Person, deren Mitbeförderung in einem Personen- oder Kombinationskraftwagen dienstlich notwendig ist, gebührt ein Zuschlag von 0,15 € je Fahrkilometer.
-(5) Bei Benützung eines eigenen Fahrrads gelten die Bestimmungen über das Kilometergeld (§ 11) mit der Maßgabe, dass 0,50 € je Fahrkilometer gebühren.
+(5) Bei Benützung eines eigenen Fahrrads gelten die Bestimmungen über das Kilometergeld (§ 11) mit der Maßgabe, dass 0,25 € je Fahrkilometer gebühren.
 (6) Bei Benützung eines dem Beamten unentgeltlich zur Verfügung gestellten Kraftfahrzeuges gebührt keine Reisekostenvergütung.
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 111/2010)
 (8) Patrouillengänge und Dienstgänge der Beamten des Exekutivdienstes und der Wache- und sonstigen Aufsichts- und Schutzorgane sowie Zustellgänge aller Art begründen keinen Anspruch auf eine Entschädigung nach Abs. 2 bis 7.
@@ -803,7 +805,7 @@ verbunden sind, haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetz
 § 76. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40265725","since":"2024-10-10","amended_by":"BGBl. I Nr. 144/2024"} -->
+<!-- {"label":"§ 77","id":"NOR40269628","since":"2025-07-01","amended_by":"BGBl. I Nr. 26/2025"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 77. (1) § 21 Abs. 1 und § 25c Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 treten mit 1. Juli 1993 in Kraft.
@@ -892,6 +894,7 @@ Mit Ablauf des 31. Juli 1999 tritt § 62 samt Überschrift in der bis zu diesem 
 - 1. § 25c Abs. 1, § 74 und § 75a sowie der Entfall des § 72a mit 1. Jänner 2025;
 - 2. § 2 Abs. 5, § 7 Abs. 4 und § 13 Abs. 7 mit dem der Kundmachung folgenden Tag.
 (45) § 7 Abs. 4, 5 und 6, § 10 Abs. 3 bis 5, § 11 Abs. 1 und § 13 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2024, treten mit 1. Jänner 2025 in Kraft.
+(46) § 10 Abs. 3 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2025, treten mit 1. Juli 2025 in Kraft. Auf Reisebewegungen auf Grund vor dem 1. Juli 2025 erteilter Dienstaufträge ist § 10 in der bis zum 30. Juni 2025 geltenden Fassung weiterhin anzuwenden.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12107159","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
