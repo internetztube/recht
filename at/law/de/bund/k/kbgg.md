@@ -57,19 +57,16 @@ Für nachgeborene Kinder wird das Kinderbetreuungsgeld rückwirkend gewährt. Gl
 (2) Krisenpflegekinder im Sinne dieses Bundesgesetzes sind Kinder, die aufgrund einer akut gefährdenden Lebenssituation kurzfristig von Krisenpflegepersonen betreut werden. Krisenpflegekinder sind keine Pflegekinder im Sinne dieses Gesetzes, die auf Pflegekinder anzuwendenden Bestimmungen sind jedoch auf Krisenpflegekinder sinngemäß anzuwenden, es sei denn, dieses Gesetz sieht abweichende Bestimmungen für Krisenpflegekinder vor.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40254078","since":"2024-01-01","amended_by":"BGBl. I Nr. 82/2023"} -->
+<!-- {"label":"§ 3","id":"NOR40269655","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Höhe und Anspruchsdauer**
-§ 3. (1) Das Kinderbetreuungsgeld beträgt bei einer Anspruchsdauer von bis zu 365 Tagen ab der Geburt des Kindes 33,88 Euro (Anm. 1) täglich. Eine kürzere Inanspruchnahme erhöht nicht den Tagesbetrag. Eine verlängerte Inanspruchnahme ist gemäß § 5 möglich.
+§ 3. (1) Das Kinderbetreuungsgeld beträgt bei einer Anspruchsdauer von bis zu 365 Tagen ab der Geburt des Kindes 41,14 Euro täglich. Eine kürzere Inanspruchnahme erhöht nicht den Tagesbetrag. Eine verlängerte Inanspruchnahme ist gemäß § 5 möglich.
 (1a) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres, erstmals mit 1. Jänner 2023, ist das Kinderbetreuungsgeld (Abs. 1 erster Satz) mit dem Anpassungsfaktor des § 108f des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, zu vervielfachen. Der Vervielfachung ist der Betrag zugrunde zu legen, der am 31. Dezember des vorangegangenen Jahres in Geltung steht. Der vervielfachte Betrag ist kaufmännisch auf zwei Dezimalstellen zu runden.
 (2) Der Bezug von Kinderbetreuungsgeld nach Abs. 1 kann abwechselnd durch beide Elternteile erfolgen, wodurch sich die Anspruchsdauer über den 365. Tag ab der Geburt hinaus um die bereits bezogenen Tage des jeweils anderen Elternteiles verlängert, maximal jedoch auf bis zu 456 Tage ab der Geburt des Kindes. Jedem Elternteil ist hierbei eine Anspruchsdauer von 91 Tagen unübertragbar vorbehalten. Pro Kind ist nur ein zweimaliger Wechsel zwischen den Elternteilen zulässig.
 (3) Ist der beziehende Elternteil durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert, das Kind im gemeinsamen Haushalt (§ 2 Abs. 6) zu betreuen, kann ein Wechsel über das in Abs. 2 angeführte Ausmaß erfolgen.
 (4) Werden die im § 7 Abs. 2 vorgesehenen Eltern-Kind-Pass-Untersuchungen nicht bis zu den vorgesehenen Zeitpunkten nachgewiesen, so reduziert sich der Anspruch auf Kinderbetreuungsgeld für jeden Elternteil um 1 300 Euro.
 (5) Das Kinderbetreuungsgeld kann stets, also unabhängig von einem Wechsel, jeweils nur in Blöcken von mindestens 61 Tagen beansprucht werden. Als beansprucht gelten ausschließlich Zeiträume des tatsächlichen Bezuges der Leistung.
 (6) Der Anspruch auf Kinderbetreuungsgeld endet spätestens mit Ablauf jenes Tages, welcher der Geburt eines weiteren Kindes bzw. der Adoption (In-Pflege-Nahme) eines jüngeren Kindes vorangeht. Endet der Anspruch für das weitere Kind vorzeitig, lebt der Anspruch für jenes Kind, für welches davor Kinderbetreuungsgeld bezogen wurde, wieder auf.
-(__________________
-Anm. 1: gemäß BGBl. II Nr. 328/2023 für 2024: 39,33 €
-gemäß BGBl. II Nr. 314/2024 für 2025: 41,14 €)
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40254079","since":"2024-01-01","amended_by":"BGBl. I Nr. 82/2023"} -->
@@ -264,7 +261,7 @@ Hat der verhinderte Elternteil bereits Kinderbetreuungsgeld für dieses Kind bez
 (3) Nur bei Erfüllung der nationalen Gleichstellungserfordernisse des Abs. 2 zweiter Satz liegt eine gleichgestellte Situation im Sinne des Art. 68 iVm Art. 1 lit. a der Verordnung (EG) Nr. 883/2004 zur Koordinierung der Systeme der sozialen Sicherheit, ABl. Nr. L 166 vom 30.04.2004 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 1372/2013, ABl. Nr. L 346 vom 20.12.2013 S. 27, vor, wobei diese der Ausübung einer Erwerbstätigkeit gleichgestellte Situation für alle Eltern spätestens mit Ablauf des zweiten Lebensjahres eines Kindes endet. Eine Scheinkarenz löst keine österreichische Zuständigkeit aus, dasselbe gilt für Zeiten, in denen mangels Erfüllung der gesetzlichen Voraussetzungen kein gesetzlicher Anspruch auf die österreichische Karenz besteht, etwa bei gleichzeitiger Inanspruchnahme einer in- oder ausländischen Karenzzeit durch den anderen Elternteil.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR40262517","since":"2024-01-01","amended_by":"BGBl. I Nr. 64/2024"} -->
+<!-- {"label":"§ 24a","id":"NOR40269656","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Höhe**
 § 24a. (1) Das Kinderbetreuungsgeld beträgt täglich
@@ -276,13 +273,10 @@ Hat der verhinderte Elternteil bereits Kinderbetreuungsgeld für dieses Kind bez
 | Summe der maßgeblichen Einkünfte x 0,62 + 4000 365 |
 Die Berechnung des fiktiven Wochengeldes nach Z 3 und 4 erfolgt mit der Maßgabe, dass auf den Zeitraum vor den letzten acht Wochen vor Geburt des Kindes und nicht auf den Eintritt des Versicherungsfalles der Mutterschaft abzustellen ist.
 (1a) Sonderwochengeld gemäß § 163 ASVG ist kein Wochengeld im Sinne des Abs. 1 und bleibt bei der Berechnung der Höhe des Kinderbetreuungsgeldes als Ersatz des Erwerbseinkommens außer Ansatz.
-(2) Das Kinderbetreuungsgeld nach Abs. 1 beträgt in jedem Fall mindestens den Tagsatz nach Abs. 1 Z 5, höchstens jedoch 66 € (Anm. 1) täglich.
+(2) Das Kinderbetreuungsgeld nach Abs. 1 beträgt in jedem Fall mindestens den Tagsatz nach Abs. 1 Z 5, höchstens jedoch 80,12 Euro täglich.
 (2a) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres, erstmals mit 1. Jänner 2023, ist der Höchstbetrag (Abs. 2) mit dem Anpassungsfaktor des § 108f ASVG zu vervielfachen. Der Vervielfachung ist der Betrag zugrunde zu legen, der am 31. Dezember des vorangegangenen Jahres in Geltung steht. Der vervielfachte Betrag ist kaufmännisch auf zwei Dezimalstellen zu runden.
 (3) Maßgebliche Einkünfte sind jene Einkünfte gemäß § 2 Abs. 3 Z 1 bis 3 des EStG 1988 sowie Einkünfte gemäß § 2 Abs. 3 Z 4 des EStG 1988, wenn sie auf Grund eines bestehenden Dienstverhältnisses erzielt wurden, die im zum Zeitpunkt der Antragstellung geltenden Einkommensteuerbescheid für das letzte Kalenderjahr vor der Geburt des Kindes ausgewiesen sind. Liegt zum Zeitpunkt der Antragstellung noch kein Einkommensteuerbescheid für dieses Kalenderjahr vor, ist der erste erlassene Einkommensteuerbescheid für dieses Kalenderjahr heranzuziehen. Bis zur Feststellung der tatsächlichen Höhe gebührt Kinderbetreuungsgeld vorläufig in der nach § 33 Abs. 5 festgelegten Höhe. Abweichend von § 30 erfolgt eine Berichtigung der Leistungshöhe aufgrund späterer Abänderungen und Aufhebungen dieses Einkommensteuerbescheides (insbesondere nach den §§ 276 Abs. 1, 293 bis 303 BAO), sofern die Berichtigung ausdrücklich verlangt wird oder eine von Amts wegen eingeleitete Überprüfung ergibt, dass die Abänderung und Aufhebung des Bescheides nicht auf ein überwiegendes Verschulden der Abgabenbehörde zurückzuführen ist.
 (4) Werden die in § 24c vorgesehenen Eltern-Kind-Pass-Untersuchungen nicht bis zu den vorgesehen Zeitpunkten nachgewiesen, so reduziert sich der Anspruch auf Kinderbetreuungsgeld für jeden Elternteil um 1 300 Euro.
-(__________________
-Anm. 1: gemäß BGBl. II Nr. 328/2023 für 2024: 76,60 €
-gemäß BGBl. II Nr. 314/2024 für 2025: 80,12 €)
 
 ## § 24b
 <!-- {"label":"§ 24b","id":"NOR40182289","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
@@ -309,16 +303,12 @@ gemäß BGBl. II Nr. 314/2024 für 2025: 80,12 €)
 - 2. die jeweiligen Nachweise bis spätestens zur Vollendung des 18. Lebensmonates des Kindes nachgebracht werden.
 
 ## § 24d
-<!-- {"label":"§ 24d","id":"NOR40255890","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
+<!-- {"label":"§ 24d","id":"NOR40269657","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Sonderleistungen**
-§ 24d. (1) Liegt der nach § 24a Abs. 1 ermittelte Tagesbetrag unter 33,88 Euro (Anm. 1) oder erfüllt der Elternteil die Anspruchsvoraussetzungen nach § 24 Abs. 1 Z 2 nicht, so gebührt bei Erfüllung sämtlicher anderer Anspruchsvoraussetzungen auf Antrag des Elternteiles ein Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens in Höhe von 33,88 Euro (Anm. 1) täglich. Mit Wirksamkeit ab 1. Jänner eines jeden Jahres, erstmals mit 1. Jänner 2023, ist diese Sonderleistung mit dem Anpassungsfaktor des § 108f ASVG zu vervielfachen, dasselbe gilt für den Grenzbetrag nach Abs. 1 erster Halbsatz. Der Vervielfachung ist der Betrag zugrunde zu legen, der am 31. Dezember des vorangegangenen Jahres in Geltung steht. Der vervielfachte Betrag ist kaufmännisch auf zwei Dezimalstellen zu runden.
+§ 24d. (1) Liegt der nach § 24a Abs. 1 ermittelte Tagesbetrag unter 41,14 Euro oder erfüllt der Elternteil die Anspruchsvoraussetzungen nach § 24 Abs. 1 Z 2 nicht, so gebührt bei Erfüllung sämtlicher anderer Anspruchsvoraussetzungen auf Antrag des Elternteiles ein Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens in Höhe von 41,14 Euro täglich. Mit Wirksamkeit ab 1. Jänner eines jeden Jahres, erstmals mit 1. Jänner 2023, ist diese Sonderleistung mit dem Anpassungsfaktor des § 108f ASVG zu vervielfachen, dasselbe gilt für den Grenzbetrag nach Abs. 1 erster Halbsatz. Der Vervielfachung ist der Betrag zugrunde zu legen, der am 31. Dezember des vorangegangenen Jahres in Geltung steht. Der vervielfachte Betrag ist kaufmännisch auf zwei Dezimalstellen zu runden.
 (2) Wurde gegen die Ablehnung des Kinderbetreuungsgeldes als Ersatz des Erwerbseinkommens mangels Erfüllung des Erfordernisses der tatsächlichen Ausübung einer sozialversicherungspflichtigen Erwerbstätigkeit Klage erhoben, so hat der Krankenversicherungsträger bei Erfüllung sämtlicher anderer Anspruchsvoraussetzungen auf Antrag des klagenden Elternteiles ein Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens in Höhe von 33 Euro täglich zu gewähren. Diese Leistung ist auf das nach rechtskräftiger Beendigung des Gerichtsverfahrens allfällig zu gewährende Kinderbetreuungsgeld anzurechnen.
 (3) Ist ein Elternteil aufgrund eines unabwendbaren und unvorhersehbaren Ereignisses, dessen Dauer den Wegfall des gemeinsamen Haushaltes mit dem Kind bewirkt, am Bezug des Kinderbetreuungsgeldes als Ersatz des Erwerbseinkommens für dieses Kind verhindert, so verlängert sich die Bezugsdauer des anderen Elternteiles im Zeitraum der Verhinderung auf Antrag um die Anzahl der Verhinderungstage, maximal aber um 61 Tage. Das Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens entspricht im Verlängerungszeitraum der Höhe der Sonderleistung gemäß Abs. 1. § 5c Abs. 1 ist sinngemäß anzuwenden.
-(__________________
-Anm. 1: gemäß BGBl. II Nr. 413/2022 für 2023: 35,85 €
-gemäß BGBl. II Nr. 328/2023 für 2024: 39,33 €
-gemäß BGBl. II Nr. 314/2024 für 2025: 41,14 €)
 
 ## § 24e
 <!-- {"label":"§ 24e","id":"NOR40254083","since":"2024-01-01","amended_by":"BGBl. I Nr. 82/2023"} -->
@@ -623,7 +613,7 @@ sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (24) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2009 tritt mit 1. Jänner 2010 in Kraft und ist auf Geburten nach dem 30. September 2009 anzuwenden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40268784","since":"2025-03-19","amended_by":"BGBl. I Nr. 11/2025"} -->
+<!-- {"label":"§ 50","id":"NOR40269659","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 § 50. (1) §§ 24a Abs. 1, 25 Abs. 2 und 3, 31 Abs. 4, 32 Abs. 1 und 3, 36 Abs. 2, 37 Abs. 1, 38 Abs. 2 und 3, 42 und 43 samt Überschriften sowie 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2011 treten mit 1. Jänner 2012 in Kraft.
 (2) §§ 8 Abs. 1 Z 2, 8b Abs. 1 Z 1 und 2, 24 Abs 1 Z 2 und Abs. 2 sowie 24a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2011 treten mit 1. Jänner 2012 in Kraft und sind für Geburten nach dem 31. Dezember 2011 anzuwenden.
@@ -670,3 +660,5 @@ sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (43) § 6 Abs. 1 und § 24a Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024 treten rückwirkend mit 1. September 2022 in Kraft.
 (44) § 9 Abs. 3 und § 24 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2025 treten mit 1. Jänner 2025 in Kraft.
 (45) § 50 Abs. 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2025 tritt mit 4. März 2025 in Kraft.
+(46) § 3 Abs. 1, § 24a Abs. 2 sowie § 24d Abs. 1 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit dem auf die Kundmachung folgenden Tag in Kraft und sind für Bezugszeiträume ab 1. Jänner 2025 anzuwenden. § 50 Abs. 47 in der Fassung des genannten Bundesgesetzes tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(47) § 3 Abs. 1a, § 24a Abs. 2a, § 24d Abs. 1 zweiter bis vierter Satz sowie § 33 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2025 kommen für die Kalenderjahre 2026 und 2027 nicht zur Anwendung.
