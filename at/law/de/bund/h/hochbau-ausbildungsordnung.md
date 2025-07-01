@@ -13,11 +13,11 @@ language_status: "official"
 # Hochbau-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40215699","since":"2020-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40270227","since":"2025-07-01","amended_by":"BGBl. II Nr. 131/2025"} -->
 
 **Lehrberuf Hochbau**
 § 1. (1) Der Lehrberuf Hochbau ist mit einer Lehrzeit von drei Jahren als Ausbildungsversuch eingerichtet.
-(2) In die Ausbildung im Lehrberuf Hochbau kann bis zum Ablauf des 31. Dezember 2025 eingetreten werden.
+(2) In die Ausbildung im Lehrberuf Hochbau kann bis zum Ablauf des 31. Dezember 2027 eingetreten werden.
 (3) Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Hochbauer oder Hochbauerin) zu bezeichnen.
 
 ## § 2
