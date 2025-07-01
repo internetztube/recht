@@ -156,11 +156,11 @@ Dabei sind die Aufwendungen und Erträge innerhalb der einzelnen Rechnungskreise
 § 13. Unter sinngemäßer Anwendung der §§ 189 bis 243 UGB sind ein Jahresabschluss und ein Lagebericht der Buchhaltungsagentur zu erstellen, durch einen Abschlussprüfer unter sinngemäßer Anwendung der §§ 268 bis 276 UGB zu prüfen und dem Aufsichtsrat zur Prüfung vorzulegen. Der vom Bundesminister für Finanzen festgestellte Jahresabschluss ist in den Bundesrechnungsabschluss aufzunehmen (§ 119 Abs. 3 Z 4 BHG 2013) und beim Firmenbuch einzureichen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40227502","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 14","id":"NOR40269843","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Aufsichtsrat**
 § 14. (1) Der Aufsichtsrat setzt sich wie folgt zusammen:
-- 1. Sechs Mitglieder werden vom Bundesminister für Finanzen bestellt, wobei der Bundesministerin für Justiz und dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport jeweils ein Nominierungsrecht für ein Mitglied zukommt.
+- 1. Sechs Mitglieder werden vom Bundesminister für Finanzen bestellt, wobei der Bundesministerin für Justiz und dem Bundeskanzler jeweils ein Nominierungsrecht für ein Mitglied zukommt.
 - 2. Zusätzlich wird eine entsprechende Anzahl von Mitgliedern in sinngemäßer Anwendung von § 110 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, vom Betriebsrat entsandt.
 (2) Die Mitglieder des Aufsichtsrates gemäß Abs. 1 Z 1 werden für die Funktionsdauer des Aufsichtsrates von fünf Jahren bestellt. Die Funktionsperiode beginnt mit dem ersten Zusammentreten der Mitglieder des neu bestellten Aufsichtsrates. Scheidet ein Mitglied vorzeitig aus, ist der Aufsichtsrat durch Neubestellungen zu ergänzen. Nach Ablauf der Funktionsperiode hat der Aufsichtsrat die Geschäfte so lange weiterzuführen, bis der neu bestellte Aufsichtsrat zusammentritt. Eine Wiederbestellung zum Mitglied des Aufsichtsrates ist zulässig.
 (3) Die in Abs. 1 Z 1 angeführten Aufsichtsratsmitglieder sind vor Ablauf der Funktionsperiode vom bestellenden Organ von ihrer Funktion abzuberufen, wenn das Mitglied
@@ -348,7 +348,7 @@ Dabei sind die Aufwendungen und Erträge innerhalb der einzelnen Rechnungskreise
 § 30. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40227508","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 31","id":"NOR40269844","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **In-Kraft-Treten**
 § 31. (1) Dieses Bundesgesetz tritt mit 1. Mai 2004 in Kraft.
@@ -357,6 +357,7 @@ Dabei sind die Aufwendungen und Erträge innerhalb der einzelnen Rechnungskreise
 (4) § 2 Abs. 1, Abs. 2 erster Satz, Abs. 3 bis 6, § 3 Abs. 1, § 12 Abs. 1 letzter Satz, § 13 und § 18 Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 183/2013 treten mit dem der Kundmachung folgenden Tag in Kraft.
 Die Änderung der § 1 Abs. 3 Z 2, § 7 Abs. 1 erster und zweiter Satz, § 7 Abs. 2 erster und zweiter Satz, § 7 Abs. 5, § 7 Abs. 6, § 8 Abs.1 erster und zweiter Satz, § 8 Abs. 2 erster Satz, § 8 Abs. 3, 8 Abs. 4, § 8 Abs. 5, § 9 Abs. 1, § 10 Abs. 1 erster und zweiter Satz, § 11 Abs. 1, § 11 Abs. 2, § 12 Abs. 1 erster Satz, zweiter Satz und dritter Satz, § 12 Abs. 2, § 12 Abs. 4 erster Satz, § 14 Abs. 6, § 14 Abs. 7 zweiter Satz, § 14 Abs. 10 erster und zweiter Satz, § 15 Abs. 2 zweiter Satz, § 15 Abs. 3 erster und dritter Satz, § 15 Abs. 4 erster und zweiter Satz, § 17 Abs. 2 erster und zweiter Satz, § 17 Abs. 5, § 18 Abs. 1 fünfter Satz, § 18 Abs. 3, § 19 Abs. 1 zweiter Satz, § 19 Abs. 3 Z 2, § 20 Abs. 1 zweiter und dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (5) § 2 Abs. 1 bis 4, § 3 Abs. 1, § 4 samt Überschrift § 7 Abs. 2, § 9 samt Überschrift, § 11 Abs. 3 und 4, § 14 samt Überschrift, § 16 Abs. 1, § 17 Abs. 5 Z 2 und Abs. 7, § 18 Abs. 1 und Abs. 2 Z 3 und 4, § 19 Abs. 3 Z 6, § 21 Abs. 3 und 8 sowie § 32 Z 2, 3 und 4 in der Fassung des Budgetbegleitgesetzes 2021, BGBl. I Nr. 135/2020, treten mit 1. Jänner 2021 in Kraft; gleichzeitig tritt § 7 Abs. 6 außer Kraft. § 9 Abs. 3 und 4 sowie § 11 Abs. 3 und 4 treten mit Ablauf des 31. Dezember 2028 außer Kraft.
+(6) § 14 Abs. 1 Z 1 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40227509","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
