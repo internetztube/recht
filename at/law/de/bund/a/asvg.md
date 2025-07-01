@@ -12365,7 +12365,7 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 <!-- {"label":"§ 796","id":"NOR40269469","since":"2025-07-01","amended_by":"BGBl. I Nr. 20/2025"} -->
 
 **Verfügung über Impfstoffe und Bedarfsmaterialien zur Verabreichung von COVID-19-Impfstoffen sowie über COVID-19-Arzneimittel**
-§ 796. (1) Der/Die Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz wird ermächtigt, über vom Bund angeschaffte COVID19Impfstoffe und über vom Bund angeschaffte Bedarfsmaterialien zur Verabreichung von COVID19Impfstoffen bis zum Ablauf des 30. Juni 2025 zu verfügen und zwar
+§ 796. (1) Der/Die Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz wird ermächtigt, über vom Bund angeschaffte COVID19Impfstoffe und über vom Bund angeschaffte Bedarfsmaterialien zur Verabreichung von COVID19Impfstoffen bis zum Ablauf des 31. März 2027 zu verfügen und zwar
 - 1. durch die entgeltliche Verteilung an inländische Rechtsträger oder Einzelpersonen oder
 - 2. durch die unentgeltliche Verteilung an inländische Rechtsträger oder Einzelpersonen, soweit diese zur Eindämmung von COVID-19 erforderlich ist, oder
 - 3. soweit der Bedarf im Inland gedeckt ist
