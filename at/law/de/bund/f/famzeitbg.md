@@ -39,16 +39,13 @@ language_status: "official"
 (7) Als der Ausübung einer kranken- und pensionsversicherungspflichtigen Erwerbstätigkeit gleichgestellt gelten Zeiten der vorübergehenden Unterbrechung dieser zuvor mindestens 182 Kalendertage andauernden Erwerbstätigkeit zum Zwecke der Kindererziehung während Inanspruchnahme einer Karenz nach dem Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989, bis maximal zum Ablauf des zweiten Lebensjahres eines Kindes.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40255880","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
+<!-- {"label":"§ 3","id":"NOR40269660","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Höhe, Anspruchsdauer und Antragstellung**
-§ 3. (1) Der Familienzeitbonus beträgt 47,82 Euro (Anm. 1) täglich. Der Anspruch auf den Bonus reduziert sich um den Anspruch auf vergleichbare Leistungen nach anderen in- oder ausländischen Rechtsvorschriften.
+§ 3. (1) Der Familienzeitbonus beträgt 54,87 Euro täglich. Der Anspruch auf den Bonus reduziert sich um den Anspruch auf vergleichbare Leistungen nach anderen in- oder ausländischen Rechtsvorschriften.
 (1a) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres, erstmals mit 1. Jänner 2023, ist der Familienzeitbonus (Abs. 1 erster Satz) mit dem Anpassungsfaktor des § 108f des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, zu vervielfachen. Der Vervielfachung ist der Betrag zugrunde zu legen, der am 31. Dezember des vorangegangenen Jahres in Geltung steht. Der vervielfachte Betrag ist kaufmännisch auf zwei Dezimalstellen zu runden.
 (2) Der Familienzeitbonus gebührt ausschließlich für eine ununterbrochene Dauer von 28, 29, 30 oder 31 aufeinanderfolgenden Kalendertagen innerhalb eines Zeitraumes von 91 Tagen ab dem Tag der Geburt des Kindes.
 (3) Der Familienzeitbonus gebührt auf Antrag, frühestens ab dem Tag der Geburt des Kindes, bei Adoptiv- und Pflegekindern gebührt der Bonus frühestens ab dem Tag, an dem das Kind in Pflege genommen wird. Der Antrag muss, bei sonstigem Anspruchsverlust, spätestens binnen 121 Tagen ab dem Tag der Geburt des Kindes gestellt werden. Bei der Antragstellung ist die Anspruchsdauer festzulegen, diese kann ausschließlich 28, 29, 30 oder 31 Kalendertage betragen und kann binnen 182 Tagen ab der Geburt einmalig geändert werden.
-(____________________
-Anm. 1: gemäß BGBl. II Nr. 328/2023 für 2024: 52,46 €
-gemäß BGBl. II Nr. 314/2024 für 2025: 54,87 €)
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40215128","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -124,7 +121,7 @@ gemäß BGBl. II Nr. 314/2024 für 2025: 54,87 €)
 § 11. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Familien und Jugend betraut.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40255883","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
+<!-- {"label":"§ 12","id":"NOR40269661","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Inkrafttreten**
 § 12. (1) Dieses Bundesgesetz tritt am 1. März 2017 in Kraft und ist auf Geburten nach dem 28. Februar 2017 anzuwenden.
@@ -135,3 +132,5 @@ gemäß BGBl. II Nr. 314/2024 für 2025: 54,87 €)
 (6) § 6 Abs. 4 in der Fassung BGBl. I Nr. 174/2022 tritt mit 1. November 2022 in Kraft.
 (7) § 2 Abs. 3a und 3b, § 3 Abs. 3 sowie § 12 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 treten mit 1. November 2023 in Kraft und sind auf Geburten nach dem 31. Oktober 2023 anzuwenden.
 (8) § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft und ist auf Geburten nach dem 31. Juli 2023 anzuwenden.
+(9) § 3 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit dem auf die Kundmachung folgenden Tag in Kraft und ist für Bezugszeiträume ab 1. Jänner 2025 anzuwenden. § 12 Abs. 10 in der Fassung des genannten Bundesgesetzes tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(10) § 3 Abs. 1a und § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 kommen für die Kalenderjahre 2026 und 2027 nicht zur Anwendung.
