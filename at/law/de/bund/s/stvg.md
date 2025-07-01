@@ -1996,7 +1996,7 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (5) Die Untersuchung und Bestrafung der Verwaltungsübertretung steht der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, aber der Landespolizeidirektion zu.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40250235","since":"2022-12-31","amended_by":"BGBl. I Nr. 223/2022"} -->
+<!-- {"label":"§ 181","id":"NOR40269749","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Siebenter Teil**
 **Schlußbestimmungen**
@@ -2032,6 +2032,7 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (30) § 144a und § 152 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2021 treten mit 1. Jänner 2022 in Kraft.
 (31) § 54 Abs. 2 und § 156b Abs. 3a und 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2022 treten mit 1. Mai 2022 in Kraft.
 (32) Die §§ 3 Abs. 2, 5 Abs. 3 Z 3, 6 Abs. 1, 152 Abs. 2a, 157a bis 157k samt Überschriften, die Überschrift des § 158, § 158 Abs. 1 und 2, die §§ 161, 162 Abs. 2 und 3, die Überschrift des Dritten Abschnitts des Vierten Teils, die §§ 164 Abs. 1, 167a Abs. 1 und 3 sowie 178a Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022 treten mit 1. März 2023 in Kraft.
+(33) Der Titel, § 3 Abs. 2, § 101a samt Überschrift, § 102b Abs. 2a und 3, § 103 Abs. 2 Z 5 und Abs. 3 und 4, § 105 Abs. 1 bis 3, § 156b Abs. 4, § 156c Abs. 1 Z 1 und 2 lit. d und Abs. 1a sowie § 156d Abs. 4 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025 treten mit 1. September 2025 in Kraft. Die §§ 18c und 18d samt Überschriften, § 144 Abs. 3 und 4, § 145 Abs. 1, § 148 Abs. 2 und 3, § 152a Abs. 1, § 152b samt Überschrift, § 153 sowie § 156 Abs. 2 in der Fassung des genannten Bundesgesetzes treten mit 1. Jänner 2026 in Kraft.
 
 ## § 181a
 <!-- {"label":"§ 181a","id":"NOR40156043","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
