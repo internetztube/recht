@@ -688,11 +688,11 @@ Abgenommene Karten sind dem Bundesamt vorzulegen.
 (3) Bei unbegleiteten minderjährigen Asylwerbern hat der Rechtsberater als gesetzlicher Vertreter im Zulassungsverfahren bei jeder Befragung und jeder Einvernahme teilzunehmen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40214620","since":"2021-01-01"} -->
+<!-- {"label":"§ 52","id":"NOR40264675","since":"2025-07-01","amended_by":"BGBl. I Nr. 134/2024"} -->
 
 **Rechtsberatung vor dem Bundesverwaltungsgericht**
 § 52. (1) Das Bundesamt hat den Fremden oder Asylwerber bei Erlassung einer Entscheidung, ausgenommen Entscheidungen nach § 53 BFA-VG, §§ 19, 76 bis 78 AVG, §§ 46 Abs. 2 bis 2b, 60 Abs. 1 und 2, 69 Abs. 2, 88 bis 94 FPG und nach dem VVG, oder einer Aktenvorlage gemäß § 16 Abs. 2 VwGVG, schriftlich darüber zu informieren, dass ihm kostenlos ein Rechtsberater amtswegig zur Seite gestellt wird. Zugleich hat das Bundesamt den bestellten Rechtsberater oder die Bundesagentur für Betreuungs- und Unterstützungsleistungen Gesellschaft mit beschränkter Haftung davon in Kenntnis zu setzen.
-(2) Rechtsberater unterstützen und beraten Fremde oder Asylwerber jedenfalls beim Einbringen einer Beschwerde und im Beschwerdeverfahren gemäß Abs. 1 vor dem Bundesverwaltungsgericht, sowie bei der Beischaffung eines Dolmetschers. Rechtsberater haben ihre Beratungstätigkeit objektiv und nach bestem Wissen durchzuführen und den Beratenen die Erfolgsaussicht ihrer Beschwerde darzulegen. Auf deren Ersuchen haben sie die betreffenden Fremden oder Asylwerber auch im Verfahren, einschließlich einer mündlichen Verhandlung, zu vertreten. Im Fall der Erlassung eines Schubhaftbescheides bezieht sich die Beratung und Vertretung durch den Rechtsberater auch auf die unmittelbar vorangegangene Festnahme und Anhaltung nach diesem Bundesgesetz.
+(2) Rechtsberater unterstützen und beraten Fremde oder Asylwerber jedenfalls beim Einbringen einer Beschwerde und im Beschwerdeverfahren gemäß Abs. 1 vor dem Bundesverwaltungsgericht, sowie bei der Beischaffung eines Dolmetschers. Rechtsberater haben ihre Beratungstätigkeit gesetzmäßig und nach bestem Wissen durchzuführen und den Beratenen die Erfolgsaussicht ihres Vorbringens oder ihrer Beschwerde darzulegen. Auf deren Ersuchen haben sie die betreffenden Fremden oder Asylwerber auch im Verfahren, einschließlich einer mündlichen Verhandlung, zu vertreten. Im Fall der Erlassung eines Schubhaftbescheides bezieht sich die Beratung und Vertretung durch den Rechtsberater auch auf die unmittelbar vorangegangene Festnahme und Anhaltung nach diesem Bundesgesetz.
 
 ## § 52a
 <!-- {"label":"§ 52a","id":"NOR40227017","since":"2021-01-01","amended_by":"BGBl. I Nr. 145/2020"} -->
