@@ -25,14 +25,17 @@ language_status: "official"
 Inland ist das Bundesgebiet, ausgenommen das Gebiet der Gemeinden Mittelberg und Jungholz.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40246200","since":"2022-09-01","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40269622","since":"2025-07-01","amended_by":"BGBl. I Nr. 26/2025"} -->
 
 **Kraftfahrzeuge**
 § 2. (1) Als Kraftfahrzeuge gelten:
 - 1. Krafträder und Kraftfahrzeuge mit zwei oder drei Rädern (Klassen L3e, L4e und L5e), jeweils mit einem Hubraum von mehr als 125 Kubikzentimetern;
 - 2. Schwere vierrädrige Kraftfahrzeuge (Klasse L7e) mit einem Hubraum von mehr als 125 Kubikzentimetern;
-- 3. Personen- und Kombinationskraftwagen (Klasse M1) sowie
-- 4. Kraftfahrzeuge zur Güterbeförderung mit mindestens vier Rädern und einer zulässigen Gesamtmasse von nicht mehr als 3.500 kg (Klasse N1).
+- 3. Personen- und Kombinationskraftwagen der Klasse M1 sowie andere Kraftfahrzeuge, die ihrer Beschaffenheit nach hauptsächlich zur Personenbeförderung bestimmt sind, unabhängig von ihrer kraftfahrrechtlichen Einordnung. Das sind andere Kraftfahrzeuge mit mehr als drei aber weniger als zehn Sitzplätzen und einer zulässigen Gesamtmasse von nicht mehr als 3.500 kg.
+- 4. Abweichend von Z 3 gelten andere Kraftfahrzeuge mit zwei Sitzreihen,
+  - a) bei geschlossenem Aufbau (sog. Kastenwägen), wenn sich hinter der zweiten Sitzreihe eine klimadichte Trennwand befindet, in dem dahinter befindlichen Laderaum ein Würfel mit einer Seitenlänge von mindestens einem Meter Platz findet und die Seitenfenster im Laderaum verblecht sind oder
+  - b) bei offenem Aufbau (sog. Pritschenwägen), wenn ein geschlossener Bereich für Passagiere und eine Ladefläche von der Art eines Lastkraftwagens (mit seitlich klappbaren Bordwänden, ohne Radkästen, auch abnehmbar oder kippbar) oder bei ausschließlich nach hinten klappbarer Bordwand eine Ladefläche, bei der die innere Länge auf dem Boden des für die Beförderung von Waren bestimmten Bereichs länger ist als 50% der Länge des Radstands und eine einfache Ausstattung, vorhanden sind,
+nicht als Kraftfahrzeuge, die ihrer Beschaffenheit nach hauptsächlich zur Personenbeförderung bestimmt sind.
 Ausgenommen sind jeweils historische Fahrzeuge gemäß § 2 Abs. 1 Z 43 Kraftfahrgesetz 1967.
 (2) Die Einteilung der Kraftfahrzeuge in Klassen richtet sich nach § 3 Kraftfahrgesetz 1967, BGBl. Nr. 267/1967, in der jeweils geltenden Fassung. Für die Einordnung eines Kraftfahrzeuges in diese Klassen ist der Typenschein, der Einzelgenehmigungsbescheid oder die EG- bzw. EUÜbereinstimmungsbescheinigung, jeweils gemäß Abschnitt III des Kraftfahrgesetzes 1967, maßgeblich. Wurde für ein Kraftfahrzeug keine oder eine falsche Einordnung in einem entsprechenden Fahrzeugdokument vorgenommen, sind für die Einordnung die kraftfahrrechtlichen Vorschriften (§ 3 Kraftfahrgesetz 1967) sinngemäß anzuwenden.
 
@@ -83,27 +86,27 @@ Die Befreiung steht auch dann zu, wenn das Kraftfahrzeug nicht an den Menschen m
 (3) Die Normverbrauchsabgabe gehört nicht zur Bemessungsgrundlage.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40230676","since":"2021-07-01","amended_by":"BGBl. I Nr. 18/2021"} -->
+<!-- {"label":"§ 6","id":"NOR40269623","since":"2025-07-01","amended_by":"BGBl. I Nr. 26/2025"} -->
 
 **Tarif**
 § 6. (1) Für Kraftfahrzeuge gemäß § 2 Abs. 1 Z 1 und Z 2 bestimmt sich der Steuersatz in Prozent nach der folgenden Formel: (CO2Emissionswert in g/km minus 55 (CO2Abzugsbetrag) g/km) dividiert durch vier. Die errechneten Steuersätze sind auf volle Prozentsätze auf- bzw. abzurunden. Der Höchststeuersatz beträgt 30%. Hat ein Fahrzeug einen höheren CO2Ausstoß als 150 g/km, erhöht sich die Steuer für den die Grenze von 150 g/km übersteigenden CO2Ausstoß um 20 Euro je g/km.
 (2) Für Kraftfahrzeuge gemäß § 2 Abs. 1 Z 3 bestimmt sich der Steuersatz in Prozent nach der folgenden Formel: (CO2Emissionswert in g/km minus 112 (CO2Abzugsbetrag) g/km) dividiert durch fünf. Die errechneten Steuersätze sind auf volle Prozentsätze auf- bzw. abzurunden. Der Höchststeuersatz beträgt 50%. Hat ein Fahrzeug einen höheren CO2Ausstoß als 200 g/km (Malusgrenzwert), erhöht sich die Steuer für den, den Malusgrenzwert übersteigenden CO2Ausstoß um 50 Euro (Malusbetrag) je g/km. Die so errechnete Steuer ist um einen Abzugsposten in Höhe von 350 Euro (Abzugsbetrag) zu vermindern. Die Berechnung kann zu keiner Steuergutschrift führen.
-(3) Für Kraftfahrzeuge gemäß § 2 Abs. 1 Z 4 bestimmt sich der Steuersatz in Prozent nach der folgenden Formel: (CO2Emissionswert in g/km minus 165 (CO2Abzugsbetrag) g/km) dividiert durch fünf. Die errechneten Steuersätze sind auf volle Prozentsätze auf- bzw. abzurunden. Der Höchststeuersatz beträgt 50%. Hat ein Fahrzeug einen höheren CO2Ausstoß als 253 g/km (Malusgrenzwert), erhöht sich die Steuer für den, den Malusgrenzwert übersteigenden CO2Ausstoß um 50 Euro (Malusbetrag) je g/km. Die so errechnete Steuer ist um einen Abzugsposten in Höhe von 350 Euro (Abzugsbetrag) zu vermindern. Die Berechnung kann zu keiner Steuergutschrift führen.
+(Anm.: Abs. 3 aufgehoben durch Art. 1 Z 2, BGBl. I Nr. 26/2025)
 (4) Der maßgebliche CO2Emissionswert ist der kombinierte WLTPWert der CO2Emissionen in g/km, bei extern aufladbaren Elektro-Hybridfahrzeugen jedoch der gewichtet kombinierte WLTPWert der CO2Emissionen in g/km. Für Krafträder ist der WMTCWert der CO2Emissionen in g/km, heranzuziehen. Es ist jeweils der Wert laut Typenschein, Einzelgenehmigungsbescheid oder der EG- bzw. EU-Übereinstimmungsbescheinigung, jeweils gemäß Abschnitt III des Kraftfahrgesetzes 1967, maßgeblich.
-(5) Werden für ein Kraftfahrzeug gemäß § 2 Abs. 1 Z 4 die CO2Emissionen nicht nach dem WLTPMesszyklus, sondern ausschließlich nach dem NEFZMesszyklus ermittelt (auslaufende Serien), sind die nach dem NEFZMesszyklus ermittelten kombinierten CO2Emissionen maßgeblich. Für diese Kraftfahrzeuge sind für die Ermittlung der Steuer gemäß Abs. 3 als CO2Abzugsbetrag ein Wert von 140 g/km und als Malusgrenzwert ein Wert von 238 g/km anzunehmen.
+(Anm.: Abs. 5 aufgehoben durch Art. 1 Z 2, BGBl. I Nr. 26/2025)
 (6) Liegt für ein Kraftfahrzeug kein CO2Emissionswert vor, gilt Folgendes:
 - 1. Für Kraftfahrzeuge gemäß § 2 Abs. 1 Z 1 und 2 bestimmt sich der Steuersatz in Prozent aus dem um 100 Kubikzentimeter verminderten Hubraum in Kubikzentimeter multipliziert mit 0,02. Die errechneten Steuersätze sind auf volle Prozentsätze auf- bzw. abzurunden. Der Höchststeuersatz beträgt 30%.
-- 2. Für Kraftfahrzeuge gemäß § 2 Abs. 1 Z 3 und Z 4 bestimmt sich der CO2Emissionswert mit dem Zweifachen der Nennleistung des Verbrennungsmotors in Kilowatt.
+- 2. Für Kraftfahrzeuge gemäß § 2 Abs. 1 Z 3 bestimmt sich der CO2Emissionswert mit dem Zweifachen der Nennleistung des Verbrennungsmotors in Kilowatt.
 - 3. Wird vom Antragsteller der entsprechende CO2Emissionswert gemäß Absatz 4 nachgewiesen, ist dieser heranzuziehen.
 - 4. Für Wohnmobile der Aufbauart „SA“ laut Typenschein, Einzelgenehmigungsbescheid oder EG- bzw. EUÜbereinstimmungsbescheinigung, jeweils gemäß Abschnitt III des Kraftfahrgesetzes 1967, kann der CO2Emissionswert, der der Berechnung des Steuersatzes nach Abs. 2 zugrunde liegt, wahlweise mit dem Zweifachen der Nennleistung des Verbrennungsmotors in Kilowatt angenommen werden. Der Mindeststeuersatz beträgt in diesem Fall und bei Anwendung der Z 2 für Wohnmobile der Aufbauart „SA“ 16%.
-(7) Beginnend mit 1. Jänner 2024 wird der CO2Abzugsbetrag nach Abs. 1 alle zwei Jahre jeweils um den Wert 2 abgesenkt. Beginnend mit 1. Jänner 2022 und letztmalig mit 1. Jänner 2024 werden in Abs. 2 und 3 jährlich jeweils:
+(7) Beginnend mit 1. Jänner 2024 wird der CO2Abzugsbetrag nach Abs. 1 alle zwei Jahre jeweils um den Wert 2 abgesenkt. Beginnend mit 1. Jänner 2022 und letztmalig mit 1. Jänner 2024 werden in Abs. 2 jährlich jeweils:
 - – der CO2-Abzugsbetrag um den Wert 5 und
 - – der Malusgrenzwert um den Wert 15 abgesenkt sowie
 - – der Malusbetrag um den Wert 10 und
 - – der Höchststeuersatz um 10 Prozentpunkte erhöht.
-Die jährliche Absenkung des CO2Abzugsbetrages gemäß Abs. 2 und 3 wird ab 1. Jänner 2025 mit dem Wert 3 fortgesetzt. Zur Sicherstellung der Umsetzung wirksamer Maßnahmen zum Klimaschutz und der Wettbewerbsfähigkeit des Wirtschaftsstandortes hat der Bundesminister für Finanzen im Einvernehmen mit der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie bis zum 31. März 2024 die Entwicklung der CO2Emissionen im Sektor Verkehr im Hinblick auf die Ausgestaltung des CO2Abzugsbetrages ab 1. Jänner 2025 zu evaluieren. Auf Grundlage des Ergebnisses der Evaluierung hat die Bundesregierung einen Vorschlag zur Anpassung des CO2Abzugsbetrages bis zum 31. Mai 2024, mit Wirksamkeit ab 1. Jänner 2025, dem Nationalrat vorzulegen.
+Die jährliche Absenkung des CO2Abzugsbetrages gemäß Abs. 2 wird ab 1. Jänner 2025 mit dem Wert 3 fortgesetzt. Zur Sicherstellung der Umsetzung wirksamer Maßnahmen zum Klimaschutz und der Wettbewerbsfähigkeit des Wirtschaftsstandortes hat der Bundesminister für Finanzen im Einvernehmen mit der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie bis zum 31. März 2024 die Entwicklung der CO2Emissionen im Sektor Verkehr im Hinblick auf die Ausgestaltung des CO2Abzugsbetrages ab 1. Jänner 2025 zu evaluieren. Auf Grundlage des Ergebnisses der Evaluierung hat die Bundesregierung einen Vorschlag zur Anpassung des CO2Abzugsbetrages bis zum 31. Mai 2024, mit Wirksamkeit ab 1. Jänner 2025, dem Nationalrat vorzulegen.
 Auf Fahrzeuge, für die ein unwiderruflicher schriftlicher Kaufvertrag vor dem 1. Dezember eines Jahres abgeschlossen wurde und deren Lieferung gemäß § 1 Z 1 oder deren innergemeinschaftlicher Erwerb gemäß § 1 Z 2 vor dem 1. April des Folgejahres erfolgt, können die bis zum 31. Dezember eines Jahres geltenden Werte weiter angewendet werden.
-(8) Bei Gebrauchtfahrzeugen, die unmittelbar aus dem übrigen Unionsgebiet in das Inland gebracht werden und im übrigen Unionsgebiet zugelassen waren, ist die Steuer nach jener Rechtslage zu bemessen, die im Zeitpunkt der erstmaligen Zulassung des Fahrzeuges im übrigen Unionsgebiet im Inland anzuwenden gewesen wäre. Dabei ist für die Bonus-Malus-Berechnung und den Abzugsbetrag die Wertentwicklung des Fahrzeuges zu berücksichtigen. Dies gilt sinngemäß für Vorgänge gemäß § 1 Z 3 lit. b und Z 4 betreffend Kraftfahrzeuge, die bereits im Geltungszeitraum einer älteren Rechtslage im Inland zugelassen waren, aber gemäß § 3 befreit waren und Kraftfahrzeuge gemäß § 2 Abs. 1 Z 4, die bereits im Geltungszeitraum einer älteren Rechtslage im Inland zugelassen waren, aber nicht der Normverbrauchsabgabe unterlegen sind.
+(8) Bei Gebrauchtfahrzeugen, die unmittelbar aus dem übrigen Unionsgebiet in das Inland gebracht werden und im übrigen Unionsgebiet zugelassen waren, ist die Steuer nach jener Rechtslage zu bemessen, die im Zeitpunkt der erstmaligen Zulassung des Fahrzeuges im übrigen Unionsgebiet im Inland anzuwenden gewesen wäre. Dabei ist für die Bonus-Malus-Berechnung und den Abzugsbetrag die Wertentwicklung des Fahrzeuges zu berücksichtigen. Dies gilt sinngemäß für Vorgänge gemäß § 1 Z 3 lit. b und Z 4 betreffend Kraftfahrzeuge, die bereits im Geltungszeitraum einer älteren Rechtslage im Inland zugelassen waren, aber gemäß § 3 befreit waren.
 (9) Wird für ein Fahrzeug nach der Lieferung durch den Fahrzeughändler oder der erstmaligen Zulassung beim unmittelbar folgenden umsatzsteuerpflichtigen Rechtsgeschäft über das Kraftfahrzeug die Normverbrauchsabgabe für die Berechnung des Entgelts einbezogen, dann ist dem Erwerber des Fahrzeuges ein Betrag von 16,67% der Normverbrauchsabgabe zu vergüten.
 
 ## § 7
@@ -192,7 +195,7 @@ Ist der Vorgang gemäß § 3 Abs. 4 Z 3 befreit, darf eine Zulassung nur dann vo
 § 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40246203","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 15","id":"NOR40269624","since":"2025-07-01","amended_by":"BGBl. I Nr. 26/2025"} -->
 
 **Inkrafttreten, Übergangsregelungen**
 § 15. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Dezember 1991 anzuwenden.
@@ -221,6 +224,8 @@ Ist der Vorgang gemäß § 3 Abs. 4 Z 3 befreit, darf eine Zulassung nur dann vo
 (24) § 11 Abs. 1, § 12 Abs. 3 und § 12a Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020, treten mit 1. Jänner 2021 in Kraft.
 (25) § 1 Z 4, § 2, § 3, § 6 und § 12 Abs. 1 Z 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2021, treten mit 1. Juli 2021 in Kraft. Auf Fahrzeuge, für die ein unwiderruflicher schriftlicher Kaufvertrag vor dem 1. Juni 2021 abgeschlossen wurde und deren Lieferung gemäß § 1 Z 1 oder deren innergemeinschaftlicher Erwerb gemäß § 1 Z 2 vor dem 1. Mai 2022 erfolgt, kann die bis zum 30. Juni 2021 geltende Rechtslage angewendet werden.
 (26) § 2 Abs. 1 Z 2, § 3 Abs. 1 Z 2, § 3 Abs. 2 Z 2 lit. a, § 3 Abs. 3 Z 8 und § 13 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, treten mit 1. September 2022 in Kraft.
+(27) § 2 Abs. 1 Z 3 und 4 sowie § 6 Abs. 6, 7 und 8, jeweils in der Fassung des Bundesgesetztes BGBl. I Nr. 26/2025, treten mit 1. Juli 2025 in Kraft. § 6 Abs. 3 und 5 tritt mit Ablauf des 30. Juni 2025 außer Kraft. Auf Kraftfahrzeuge, für die ein unwiderruflicher schriftlicher Kaufvertrag vor dem 1. Juli 2025 abgeschlossen wurde und deren Lieferung gemäß § 1 Z 1 oder deren innergemeinschaftlicher Erwerb gemäß § 1 Z 2 vor dem 31. Dezember 2025 erfolgt, kann die bis zum 30. Juni 2025 geltende Rechtslage angewendet werden.
+Der Bundesminister für Finanzen hat im Jahr 2026 die Ausnahme bestimmter Kraftfahrzeuge gemäß § 2 Abs. 1 Z 4 vom Fahrzeugbegriff zu evaluieren. Auf Grundlage des Ergebnisses der Evaluierung hat die Bundesregierung zur Sicherstellung der Zielsetzung gegebenenfalls einen Vorschlag zur Anpassung der gesetzlichen Bestimmung dem Nationalrat vorzulegen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40218525","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
