@@ -3374,6 +3374,13 @@ Hinsichtlich der Z 1 bis 3 gilt dies nur insofern, als Personen aus dem Kreis de
 bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere wenn die erforderlichen Unterlagen und Nachweise aus sachlichen Gründen nicht rechtzeitig beigebracht werden können, kann diese Frist auf Antrag durch den/die Bundesminister/in für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz unter Angabe einer neuen Frist verlängert werden.
 (8) Abweichend von § 20 Abs. 2 und 2a sind im Jahr 2025 von Personen, die eine Ergänzungszulage auf Grund des § 26 des Pensionsgesetzes 1965 oder auf Grund anderer entsprechender Bestimmungen beziehen sowie von deren im gemeinsamen Haushalt lebenden Ehegattinnen, Ehegatten, eingetragenen Partnerinnen und Partnern die Beiträge in der Höhe der jeweils am 1. Jänner 2025 geltenden Fassung zu leisten. Eine dadurch bewirkte Erhöhung des monatlichen Gesamteinkommens ist für den Anspruch auf Ergänzungszulage nicht zu berücksichtigen.
 
+## § 293
+<!-- {"label":"§ 293","id":"NOR40269767","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+
+**Schlussbestimmungen zu Art. 31 des Bundesgesetzes BGBl. I Nr. 25/2025**
+§ 293. (1) § 11 Abs. 2 Z 1 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit 1. Jänner 2026 in Kraft.
+(2) § 85b ist in den Kalenderjahren 2026 und 2027 nicht anzuwenden.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
