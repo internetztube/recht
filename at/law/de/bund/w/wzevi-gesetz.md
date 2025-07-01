@@ -139,7 +139,7 @@ language_status: "official"
 § 11. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, bezieht sich dieser Verweis auf die jeweils geltende Fassung.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40252958","since":"2023-05-01"} -->
+<!-- {"label":"§ 12","id":"NOR40269681","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Inkrafttreten, Außerkrafttreten von Rechtvorschriften, Übergangsbestimmungen**
 § 12. (1) Dieses Bundesgesetz tritt mit 1. Juli 2023 in Kraft.
@@ -147,6 +147,11 @@ language_status: "official"
 (3) Mit dem Inkrafttreten dieses Bundesgesetzes treten das Verlautbarungsgesetz 1985, BGBl. Nr. 201/1985, das Staatsdruckereigesetz 1996, BGBl. I Nr. 1/1997, und die Verordnung des Bundeskanzlers über die Höchstsätze der Entgelte für Veröffentlichungen im,,Amtsblatt zur Wiener Zeitung“, BGBl. II Nr. 124/2002, außer Kraft.
 (4) Soweit sich mit dem Inkrafttreten dieses Bundesgesetzes die Einnahmen der Wiener Zeitung GmbH verringern und aufgrund des Wegfalls des gesetzlichen Auftrages zur Herstellung und zum Verlag der Wiener Zeitung (§ 2 Staatsdruckereigesetz 1996) Umstrukturierungsmaßnahmen in der Wiener Zeitung GmbH erforderlich sind, sind diese mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag einzuleiten und durchzuführen.
 (5) Weiters hat die Wiener Zeitung GmbH mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag alle Maßnahmen einzuleiten und durchzuführen, damit mit 1. Juli 2023 die Aufgaben gemäß § 2 Abs. 1 Z 1 bis 4, 6 und 8 wahrgenommen werden können. Die „Wiener Zeitung“ ist spätestens mit 31. Dezember 2023 entsprechend § 3 vollumfänglich umzusetzen.
+(6) Abweichend von § 10 Abs. 1 leistet der Bund in den Jahren 2025 und 2026 jährlich folgende Beträge:
+- 1. für die Aufgaben gemäß § 2 Abs. 1 Z 3 bis 7 jährlich 3 Millionen Euro zuzüglich des jährlich an die BRZ GmbH zu leistenden Betrages;
+- 2. für die Aufgaben gemäß § 3 jährlich 5 Millionen Euro;
+- 3. für die Aufgaben gemäß § 4 jährlich 3,5 Millionen Euro.
+(7) § 12 Abs. 6 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40252959","since":"2023-05-01"} -->
