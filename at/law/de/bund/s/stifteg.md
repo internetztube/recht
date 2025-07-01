@@ -58,7 +58,7 @@ im Zeitpunkt der Zuwendung einen Wohnsitz, den gewöhnlichen Aufenthalt, den Sit
 § 4. Für die Erhebung der Steuer ist das Finanzamt für Großbetriebe zuständig.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40246163","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 5","id":"NOR40269911","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 § 5. Dieses Bundesgesetz ist anzuwenden:
 - 1. bei Zuwendungen von Todes wegen, wenn der Todestag nach dem 31. Juli 2008 liegt und
@@ -70,6 +70,7 @@ im Zeitpunkt der Zuwendung einen Wohnsitz, den gewöhnlichen Aufenthalt, den Sit
 - 7. § 1 Abs. 6 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2017 tritt mit 1. Jänner 2018 in Kraft und ist ab diesem Zeitpunkt auf Zuwendungen anzuwenden, wenn die Steuerschuld nach dem 31. Dezember 2017 entsteht oder entstehen würde.
 - 8. Zuwendungen von Vermögen der in § 718 Abs. 8 ASVG genannten Betriebskrankenkassen an eine gemäß § 718 Abs. 9 ASVG errichtete Privatstiftung unterliegen nicht der Stiftungseingangssteuer, wenn die Steuerschuld vor dem 1. Jänner 2021 entstehen würde.
 - 9. § 2 Abs. 1 lit. b und § 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
+- 10. Der Titel in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit dem auf die Kundmachung folgenden Tag in Kraft. § 2 Abs. 1 in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 2026 in Kraft und ist ab diesem Zeitpunkt auf Zuwendungen anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2025 entsteht.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40099508","since":"2008-06-27"} -->
