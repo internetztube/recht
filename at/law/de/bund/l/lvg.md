@@ -608,7 +608,7 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 § 31. Auf Berufsschullehrpersonen, welche im Studienjahr 2017/18 die Ausbildung für das Bachelor-Studium „Lehramt an Berufsschulen“ im Rahmen des 180 ECTS-Lehramtsstudiums absolvieren, ist § 30 in der bis 31. August 2017 geltenden Fassung weiterhin anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40267085","since":"2024-12-28","amended_by":"BGBl. I Nr. 155/2024"} -->
+<!-- {"label":"§ 32","id":"NOR40269706","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 § 32. (1) Dieses Bundesgesetz tritt am 1. September 1966 in Kraft.
 (2) Der Titel sowie § 1, § 2 Abs. 2 lit. d bis i und § 4 in der Fassung des Bundesgesetzes BGBl. Nr. 644/1994 treten mit 1. September 1994 in Kraft.
@@ -720,6 +720,7 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 1. die Anlage zu § 8 mit 1. September 2024;
 - 2. § 18 Abs. 1, § 19 Abs. 8 bis 10, § 20 Abs. 2, § 21 Abs. 2, § 21b, § 22 Abs. 2, § 23 Abs. 4, § 24, § 24a Abs. 4 und 6 und § 24b Abs. 4 mit 1. Jänner 2025;
 - 3. § 2 Abs. 6 mit dem der Kundmachung folgenden Tag.
+(44) § 8 Abs. 17a in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit 1. September 2025 in Kraft. § 8 Abs. 17a in der Fassung der Dienstrechts-Novelle 2024, BGBl. Nr. 143/2024, tritt nicht in Kraft.
 (______________
 Anm. 1: In Art. 7 der Novelle BGBl. I Nr. 205/2022 findet sich keine spezielle Anweisung zu § 15 Abs. 2 und 3, sondern nur der Entfall des gesamten § 15 (siehe Art. 7 Z 10). Diese Außerkrafttretensanordnung scheint ein redaktionelles Versehen zu sein.)
 
