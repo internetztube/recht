@@ -25,7 +25,7 @@ language_status: "official"
 (2) Der Richteramtsanwärter ist ohne Bestimmung eines Dienstortes für einen Oberlandesgerichtssprengel zu ernennen. Eine spätere Ernennung für einen anderen Oberlandesgerichtssprengel ist auf Ansuchen des Richteramtsanwärters zulässig.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40189229","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40269724","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Aufnahmeerfordernisse**
 § 2. (1) Erfordernisse für die Aufnahme in den richterlichen Vorbereitungsdienst sind:
@@ -36,7 +36,7 @@ language_status: "official"
   - b) die Zurücklegung des rechtswissenschaftlichen Diplomstudiums nach dem Bundesgesetz über die Studien an den Universitäten, BGBl. I Nr. 48/1997, oder nach dem Bundesgesetz über das Studium der Rechtswissenschaften, BGBl. Nr. 140/1978, und der auf Grund dieses Studiums erlangte akademische Grad eines Magisters der Rechtswissenschaften oder
   - c) die Zurücklegung der rechts- und staatswissenschaftlichen Studien nach der juristischen Studien- und Staatsprüfungsordnung, StGBl. Nr. 164/1945,
 und
-- 5. eine Gerichtspraxis als Rechtspraktikant in der Dauer von sieben Monaten.
+- 5. eine Gerichtspraxis als Rechtspraktikant in der Dauer von fünf Monaten.
 (1a) Von der Aufnahme in den richterlichen Vorbereitungsdienst sind Personen ausgeschlossen,
 - 1. die wegen einer mit Vorsatz begangenen strafbaren Handlung zu einer drei Monate übersteigenden Freiheitsstrafe verurteilt worden sind, solange die Verurteilung nicht der Beschränkung der Auskunft aus dem Strafregister unterliegt oder getilgt ist oder
 - 2. gegen die wegen eines Verbrechens ein Strafverfahren eingeleitet ist.
@@ -2733,7 +2733,7 @@ Es beträgt:
 § 211b. Bei Bediensteten, bei denen das Besoldungsdienstalter nach § 12 GehG festgesetzt wird, sind Zeiten der Gerichtspraxis als Zeiten nach § 12 Abs. 3 GehG anrechenbar, soweit sie die Dauer nach § 5 Abs. 2 des Rechtspraktikantengesetzes (RPG), BGBl. Nr. 644/1987, überschreiten.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40267048","since":"2024-12-28","amended_by":"BGBl. I Nr. 155/2024"} -->
+<!-- {"label":"§ 212","id":"NOR40269727","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **7. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2946,6 +2946,8 @@ anzuwenden und
 (82) In der Fassung der 2. Dienstrechts-Novelle 2024, BGBl. I Nr. 155/2024, treten in Kraft:
 - 1. § 66 Abs. 1 und 12, § 67, § 68, § 168 Abs. 2, § 169a, § 170 Abs. 1, § 190 Abs. 1 und 7, § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 mit 1. Jänner 2025;
 - 2. Art. III samt Überschrift mit dem der Kundmachung folgenden Tag.
+(83) § 2 Abs. 1 Z 5 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit 1. Juli 2025 in Kraft. § 2 Abs. 1 Z 5 in der Fassung vor dem genannten Bundesgesetz ist auf Personen, die bis spätestens 30. Juni 2025 einen Antrag auf Zulassung zur Gerichtspraxis gestellt und zum Zeitpunkt der Antragstellung alle Zulassungsvoraussetzungen nach § 1 Abs. 1 und § 2 des Rechtspraktikantengesetzes erfüllt haben, weiter anzuwenden; dies gilt auch im Fall späterer Unterbrechungen der Gerichtspraxis.
+(84) § 87a Abs. 1 und § 166l samt Überschrift in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit 1. Jänner 2026 in Kraft.
 
 ## § 212a
 <!-- {"label":"§ 212a","id":"NOR40168568","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
