@@ -560,26 +560,14 @@ nicht übersteigen.
 (4) Aus berücksichtigungswürdigen Gründen kann die Rückzahlung gestundet werden. Von der Hereinbringung rückforderbarer Leistungen kann Abstand genommen werden, wenn die Hereinbringung eine besondere Härte bedeuten würde oder mit Kosten und Weiterungen verbunden wäre, die in keinem Verhältnis zum Rückforderungsbetrag stehen würden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40265379","since":"2024-10-10","amended_by":"BGBl. I Nr. 145/2024"} -->
+<!-- {"label":"§ 37","id":"NOR40269805","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Auswirkung künftiger Änderungen pensionsrechtlicher Bestimmungen, des Gehaltes und der ruhegenussfähigen Zulagen**
 § 37. (1) Änderungen dieses Bundesgesetzes, durch die weder die Höhe der Leistungen nach diesem Bundesgesetz geändert wird noch die Anspruchsvoraussetzungen auf diese Leistungen geändert werden, gelten auch für Personen, die zum Zeitpunkt ihres In-Kraft-Tretens Anspruch auf monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz haben. Änderungen von Bemessungsvorschriften oder von Anspruchsvoraussetzungen auf Leistungen gelten für Personen, die zum Zeitpunkt ihres In-Kraft-Tretens Anspruch auf Leistungen nach diesem Bundesgesetz haben, nur dann, wenn dies ausdrücklich bestimmt ist.
 (2) Die nach diesem Bundesgesetz gebührenden Ruhe- und Versorgungsbezüge mit Ausnahme der Zulagen gemäß §§ 23 und 24 sind zum selben Zeitpunkt und im selben Ausmaß wie die Pensionen in der gesetzlichen Pensionsversicherung anzupassen, wenn auf sie bereits
 - 1. vor dem 1. Jänner des betreffenden Jahres ein Anspruch bestanden hat oder
 - 2. sie von Ruhegenüssen abgeleitet werden, auf die vor dem 1. Jänner des betreffenden Jahres ein Anspruch bestanden hat.
-Die erstmalige Anpassung eines Ruhebezuges ist abweichend vom ersten Satz folgendermaßen vorzunehmen:
-Ruhebezüge, die ab dem in der linken Spalte genannten Monatsersten des vorangegangenen Kalenderjahres gebühren, sind ab 1. Jänner mit dem in der rechten Spalte genannten Prozentsatz des Anpassungsfaktors zu vervielfachen
-| 1. Jänner | 100% |
-| 1. Februar | 90% |
-| 1. März | 80% |
-| 1. April | 70% |
-| 1. Mai | 60% |
-| 1. Juni | 50% |
-| 1. Juli | 40% |
-| 1. August | 30% |
-| 1. September | 20% |
-| 1. Oktober | 10% |
-Bei Ruhebezügen, die ab 1. November oder ab 1. Dezember des vorangegangenen Kalenderjahres gebühren, erfolgt die erstmalige Anpassung ab 1. Jänner des dem Beginn des Anspruchs auf den Ruhebezug zweitfolgenden Kalenderjahres. Diese Prozentsätze gelten auch bei der erstmaligen Anpassung für von diesen – noch nicht erstmalig angepassten – Ruhebezügen abgeleitete Versorgungsbezüge. Bei der erstmaligen Anpassung von Versorgungsbezügen nach im Dienststand verstorbenen Beamtinnen und Beamten gilt der Prozentsatz, der im Falle der Ruhestandsversetzung der Beamtin oder des Beamten am Monatsersten nach ihrem oder seinem Todestag gegolten hätte.
+Bei der erstmaligen Anpassung sind Ruhebezüge und Versorgungsbezüge nach im Dienststand verstorbenen Beamtinnen und Beamten sowie Versorgungsbezüge nach verstorbenen Beamtinnen und Beamten, deren Ruhebezüge noch nicht erstmalig angepasst worden sind, mit 50% jenes Erhöhungsbetrages zu erhöhen, der sich aus der Anwendung des Anpassungsfaktors ergeben würde.
 (3) Die in § 634 Abs. 12 ASVG für das Kalenderjahr 2010 festgelegte Vorgangsweise bei der Pensionsanpassung ist bei vor dem 1. Jänner 1955 geborenen Beamten, die sich am 31. Dezember 2006 im Dienststand befunden haben, bei den ersten drei Anpassungen ihrer Ruhebezüge oder der von diesen abgeleiteten Versorgungsbezüge anzuwenden, sofern für das jeweilige Kalenderjahr keine von § 108h Abs. 1 ASVG abweichende Regelung gilt.
 (4) Die in § 711 ASVG für das Kalenderjahr 2018 festgelegte Vorgangsweise bei der Pensionsanpassung ist sinngemäß mit der Maßgabe anzuwenden, dass das Gesamtpensionseinkommen einer Person auch die Summe aller im Dezember 2017 nach diesem Bundesgesetz und nach dem Bundestheaterpensionsgesetz, BGBl. Nr. 159/1958, gebührenden und der Pensionsanpassung zum 1. Jänner 2018 unterliegenden Ruhe- und Versorgungsbezüge umfasst. Bei einer Erhöhung nach § 711 Abs. 1 Z 2 ASVG ist der gesamte Erhöhungsbetrag dem Ruhe- oder Versorgungsgenuss zuzurechnen.
 (5) Die in § 717a Abs. 1 und 2 ASVG für das Kalenderjahr 2019 festgelegte Vorgangsweise bei der Pensionsanpassung ist sinngemäß mit der Maßgabe anzuwenden, dass kein Gesamtpensionseinkommen zu bilden ist. Bei einer Erhöhung nach § 717a Abs. 1 Z 4 ASVG ist der gesamte Erhöhungsbetrag dem Ruhe- oder Versorgungsgenuss zuzurechnen.
@@ -1005,7 +993,7 @@ zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit au
 § 59. Die im § 56 Abs. 2 Z 3 angeführten Eurobeträge sind erstmals mit Wirkung ab 1. Jänner 2002 mit dem jeweiligen Anpassungsfaktor nach § 108f ASVG zu vervielfachen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40265380","since":"2024-10-10","amended_by":"BGBl. I Nr. 145/2024"} -->
+<!-- {"label":"§ 60","id":"NOR40269806","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Übergangsbestimmungen**
 § 60. (1) Die §§ 55 bis 59 und die Abs. 2 und 3 sind nur auf Pensionen anzuwenden, die nach dem 31. Dezember 2000 erstmals gebühren.
@@ -1041,7 +1029,7 @@ der Vollpension nicht überschreiten.
 - 1. die Direktzahlung zusammen mit der für März 2023 gebührenden (höchsten) laufenden Pensionszahlung auszuzahlen ist;
 - 2. der Anspruch auf Direktzahlung nach diesem Bundesgesetz ausgeschlossen ist, wenn die Direktzahlung nach § 776 ASVG, § 402 GSVG oder § 396 BSVG gebührt.
 Nachzahlungen, die auf Grund der rückwirkenden Änderung des § 776 Abs. 2 ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2023 gebühren, haben zusammen mit der für Juli 2023 gebührenden Pensionszahlung von jener pensionsauszahlenden Stelle zu erfolgen, die die Direktzahlung mit der für März 2023 gebührenden Pensionszahlung ausgezahlt hat.
-(21) § 37 Abs. 2 ist – mit Ausnahme des ersten Satzes – bei den Pensionsanpassungen für die Kalenderjahre 2024, 2025 und 2026 nicht anzuwenden.
+(21) § 37 Abs. 2 ist – mit Ausnahme des ersten Satzes – bei den Pensionsanpassungen für die Kalenderjahre 2024 und 2025 nicht anzuwenden.
 
 ## § 60a
 <!-- {"label":"§ 60a","id":"NOR40256651","since":"2023-11-16","amended_by":"BGBl. I Nr. 134/2023"} -->
@@ -1171,7 +1159,7 @@ Nachzahlungen, die auf Grund der rückwirkenden Änderung des § 776 Abs. 2 ASVG
 (3) In diesem Bundesgesetz angeführte Gehaltsgruppen oder Gehaltsstufen beziehen sich auf die Anlage 2 der AVB.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40239108","since":"2021-12-14","amended_by":"BGBl. I Nr. 210/2021"} -->
+<!-- {"label":"§ 62","id":"NOR40269807","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 55 bis 60 und 64 mit 1. Oktober 2000 in Kraft.
@@ -1260,6 +1248,9 @@ Nachzahlungen, die auf Grund der rückwirkenden Änderung des § 776 Abs. 2 ASVG
 - 3. § 15 Abs. 1, § 16 Abs. 8b und § 17 Abs. 3 mit dem der Kundmachung folgenden Tag.
 (41) § 16 Abs. 8b in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2021 tritt mit 1. Juli 2021 in Kraft.
 (42) § 37 Abs. 2 sowie § 66 Abs. 3, 5 und 6 treten mit 1. Jänner 2022 in Kraft.
+(43) In der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten in Kraft:
+- 1. der Titel, § 37 Abs. 2 und § 60 Abs. 21 mit dem auf die Kundmachung folgenden Tag,
+- 2. § 2b Abs. 1 und § 60c samt Überschrift mit 1. Jänner 2026.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40172018","since":"2016-01-01","amended_by":"BGBl. I Nr. 65/2015"} -->
