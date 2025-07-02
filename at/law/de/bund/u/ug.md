@@ -216,7 +216,7 @@ Der Teilbetrag umfasst die Beträge für die von den Universitäten genutzten Ge
 (3) Der gesamtösterreichische Universitätsentwicklungsplan wird bis spätestens Ende des ersten Jahres jeder Leistungsvereinbarungsperiode für die zwei kommenden Leistungsvereinbarungsperioden erstellt und bis spätestens 31. Oktober des zweiten Jahres jeder Leistungsvereinbarungsperiode, insbesondere hinsichtlich der Statistiken zu Entwicklungen und Prognosen in der Lehre, Forschung bzw. Entwicklung und Erschließung der Künste sowie zum Universitätspersonal, aktualisiert.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40269916","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 13","id":"NOR40269920","since":"2025-07-02","amended_by":"BGBl. I Nr. 28/2025"} -->
 
 **Leistungsvereinbarung**
 § 13. (1) Die Leistungsvereinbarung ist ein öffentlich-rechtlicher Vertrag. Sie ist zwischen den einzelnen Universitäten und dem Bund im Rahmen der Gesetze für jeweils drei Jahre abzuschließen.
@@ -256,7 +256,7 @@ Es sind Indikatoren festzulegen, anhand derer die Erreichung von bestimmten Leis
 - 3. die in der Leistungsvereinbarung definierten Leistungsprozesse mit ihren Outputgrößen und Wirkungen.
 Die Wissensbilanz hat einen Berichtsteil zu enthalten, der auf der Basis der Leistungsvereinbarung zu erstellen ist. Nach dem zweiten Budgetjahr ist überdies eine Prognose über die zu erwartenden Leistungsergebnisse aufzunehmen. Die Bundesministerin oder der Bundesminister hat durch Verordnung Richtlinien für den Aufbau und die Gestaltung der Wissensbilanz einschließlich des durch das Bundesministerium für Frauen, Wissenschaft und Forschung durchzuführenden Datenclearingprozesses zu erlassen.
 (7) Im dritten Jahr einer Leistungsperiode hat die Universität der Bundesministerin oder dem Bundesminister bis 30. April einen Entwurf für die nächste Leistungsvereinbarung vorzulegen. Die Bundesministerin oder der Bundesminister hat bis 31. August dazu Stellung zu nehmen. Die Verhandlungen über die Leistungsvereinbarung sind bis 31. Dezember abzuschließen.
-(7a) Spätestens bis 31. Dezember des zweiten Jahres jeder Leistungsvereinbarungsperiode haben die Universitäten der Bundesministerin oder dem Bundesminister zum Zweck der Vorbereitungen der Verhandlungen der jeweiligen Leistungsvereinbarungen gemäß Abs. 1 eine Planungsübersicht, basierend auf dem jeweiligen Entwicklungsplan, insbesondere hinsichtlich der gemäß § 13b Abs. 2 enthaltenen Entwicklungsziele und Strategien, vorzulegen. Darüber hinaus sind darin die Stellen gemäß § 13b Abs. 3 Z 7 bis 11 in tabellarischer Form anzuführen. Das Rektorat hat die Planungsübersicht zu erstellen sowie nach Information des Senats und des Universitätsrats an die Bundesministerin oder den Bundesminister weiterzuleiten. Die Bundesministerin oder der Bundesminister hat eine Verordnung zur Gestaltung der Planungsübersicht zu erlassen, die insbesondere deren Struktur sowie das Vorlageprozedere regelt.
+(7a) Spätestens bis 31. Dezember des zweiten Jahres jeder Leistungsvereinbarungsperiode haben die Universitäten der Bundesministerin oder dem Bundesminister zum Zweck der Vorbereitungen der Verhandlungen der jeweiligen Leistungsvereinbarungen gemäß Abs. 1 eine Planungsübersicht, basierend auf dem jeweiligen Entwicklungsplan, insbesondere hinsichtlich der gemäß § 13b Abs. 3 enthaltenen Entwicklungsziele und Strategien, vorzulegen. Darüber hinaus sind darin die Stellen gemäß § 13b Abs. 3 Z 7 bis 11 in tabellarischer Form anzuführen. Das Rektorat hat die Planungsübersicht zu erstellen sowie nach Information des Senats und des Universitätsrats an die Bundesministerin oder den Bundesminister weiterzuleiten. Die Bundesministerin oder der Bundesminister hat eine Verordnung zur Gestaltung der Planungsübersicht zu erlassen, die insbesondere deren Struktur sowie das Vorlageprozedere regelt.
 (8) Kommt eine Leistungsvereinbarung nicht rechtzeitig zustande, bestimmt die Schlichtungskommission (§ 13a) auf Antrag der Bundesministerin oder des Bundesministers oder der betreffenden Universität im Rahmen der Bestimmungen dieses Bundesgesetzes unter Abwägung der wechselseitigen Interessen und auf der Grundlage des bisherigen Verhandlungsstandes den Inhalt der Leistungsvereinbarung durch Bescheid. Bis zur Rechtskraft dieses Bescheides gilt die Leistungsvereinbarung der vorhergehenden Leistungsperiode provisorisch weiter. Der Bescheid der Schlichtungskommission ersetzt die zu treffende Vereinbarung. Er steht dem späteren einvernehmlichen Abschluss einer Leistungsvereinbarung nach Abs. 1 nicht entgegen und tritt mit dem Abschluss einer solchen Vereinbarung außer Kraft.
 (9) Die Bundesministerin oder der Bundesminister stellt von Amts wegen oder auf Antrag jener Universität, die Vertragspartner einer Leistungsvereinbarung nach Abs. 1 ist, durch Bescheid die Gültigkeit oder allfällige Ungültigkeit dieser Leistungsvereinbarung fest. Dies gilt nicht für jene Leistungsvereinbarungen, die durch Bescheid der Schlichtungskommission errichtet wurden. Die Universität hat in diesem Verfahren Parteistellung sowie das Recht, gegen den das Verfahren abschließenden Bescheid vor dem Bundesverwaltungsgericht Beschwerde zu führen.
 (10) Die Bundesministerin oder der Bundesminister stellt von Amts wegen oder auf Antrag bescheidmäßig die aus einer Leistungsvereinbarung nach Abs. 1 oder Abs. 8 folgenden Verpflichtungen fest. Die Universität hat in diesem Verfahren Parteistellung sowie das Recht, gegen den das Verfahren abschließenden Bescheid vor dem Verwaltungsgerichtshof Beschwerde zu führen.
@@ -351,7 +351,7 @@ durchzuführen.
 (2) Alle dem Bund auf Grund bundesgesetzlicher Bestimmungen eingeräumten abgaben- und gebührenrechtlichen Begünstigungen finden auch auf die Universitäten Anwendung, soweit diese in Erfüllung ihrer gesetzlichen Aufgaben tätig werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40261542","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
+<!-- {"label":"§ 19","id":"NOR40269707","since":"2025-07-02","amended_by":"BGBl. I Nr. 28/2025"} -->
 
 **2. Abschnitt**
 **Leitung und innerer Aufbau der Universität**
@@ -370,7 +370,7 @@ durchzuführen.
 - 8. Richtlinien für akademische Ehrungen;
 - 9. Art und Ausmaß der Einbindung der Absolventinnen und Absolventen der Universität.
 (Anm.: Abs. 2a aufgehoben durch Art. 1 Z 14, BGBl. I Nr. 50/2024)
-(2b) In die Satzung können Bestimmungen über die Verwendung von Fremdsprachen bei der Abhaltung von Lehrveranstaltungen und Prüfungen und bei der Abfassung von wissenschaftlichen Arbeiten aufgenommen werden.
+(2b) In die Satzung können Bestimmungen über die Verwendung von Fremdsprachen bei der Abhaltung von Lehrveranstaltungen und Prüfungen und bei der Abfassung von wissenschaftlichen Arbeiten aufgenommen werden. Für gemeinsame Studienprogramme, die zu einem joint degree führen, kann bei Bedarf die Abfassung von Urkunden über die Verleihung akademischer Grade und akademischer Bezeichnungen sowie die Ausstellung von Zeugnissen und Abgangsbescheinigungen in englischer Sprache in der Satzung vorgesehen werden.
 (3) Wahlen sind geheim durchzuführen, das Wahlrecht ist persönlich und unmittelbar auszuüben.
 
 ## § 20
@@ -460,12 +460,12 @@ oder der Rektor und der Senat.
 (5) Geldwerte Leistungen für interhochschulische Organisationseinheiten, die nach Maßgabe der Leistungsvereinbarung im Interesse des Bundes eingerichtet wurden, unterliegen nicht § 6 Abs. 1 PrivHG.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40261543","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
+<!-- {"label":"§ 21","id":"NOR40269708","since":"2025-07-02","amended_by":"BGBl. I Nr. 28/2025"} -->
 
 **Universitätsrat**
 § 21. (1) Der Universitätsrat hat in seiner Funktion als begleitend und vorausschauend tätiges Aufsichtsorgan folgende Aufgaben:
 - 1. Genehmigung des Entwicklungsplans, des Organisationsplans, des Entwurfs der Leistungsvereinbarung sowie der Geschäftsordnung des Rektorats;
-- 2. Ausschreibung der Funktion der Rektorin oder des Rektors spätestens zehn Monate vor dem voraussichtlichen Freiwerden dieser Funktion bzw. innerhalb von zwei Monaten ab dem Zeitpunkt der Abberufung oder der Rücktrittserklärung;
+- 2. Ausschreibung der Funktion der Rektorin oder des Rektors;
 - 3. Erlassung der Bestimmungen für die Wahl der Rektorin oder des Rektors nach Einholung einer Stellungnahme des Senates, die dieser innerhalb von vier Wochen nach Vorlage abzugeben hat;
 - 4. Wahl der Rektorin oder des Rektors aus dem Dreiervorschlag des Senats innerhalb von vier Wochen ab Vorlage des Vorschlags;
 - 5. Wahl der Vizerektorinnen und Vizerektoren auf Grund eines Vorschlags der Rektorin oder des Rektors und nach Stellungnahme des Senats;
@@ -543,7 +543,7 @@ Der Senat und die Bundesregierung haben gleich viele Mitglieder zu bestellen, di
 (7) Die Mitglieder des Rektorats sind in dieser Funktion an keine Weisungen oder Aufträge gebunden (Art. 81c Abs. 1 B-VG); die Vizerektorinnen und Vizerektoren sind in dieser Funktion auch an keine Weisungen oder Aufträge der Rektorin oder des Rektors gebunden. Die Mitglieder des Rektorats sind bei ihrer Tätigkeit zu entsprechender Sorgfalt verpflichtet.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40261544","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
+<!-- {"label":"§ 23","id":"NOR40269709","since":"2025-07-02","amended_by":"BGBl. I Nr. 28/2025"} -->
 
 **Rektorin oder Rektor**
 § 23. (1) Die Rektorin oder der Rektor hat folgende Aufgaben:
@@ -557,7 +557,7 @@ Der Senat und die Bundesregierung haben gleich viele Mitglieder zu bestellen, di
 - 8. Führung von Berufungsverhandlungen;
 - 9. Abschluss von Arbeits- und Werkverträgen;
 - 10. Erteilung von Vollmachten gemäß § 28 Abs. 1.
-(2) Die Funktion der Rektorin oder des Rektors ist vom Universitätsrat nach Zustimmung des Senats, spätestens zehn Monate vor dem voraussichtlichen Freiwerden der Funktion bzw. innerhalb von drei Monaten ab dem Zeitpunkt der Abberufung oder des Rücktritts, öffentlich auszuschreiben. Zur Rektorin oder zum Rektor kann nur eine Person mit internationaler Erfahrung, Kenntnissen des österreichischen und europäischen Universitätssystems und der Fähigkeit zur organisatorischen und wirtschaftlichen Leitung einer Universität gewählt werden.
+(2) Die Funktion der Rektorin oder des Rektors ist vom Universitätsrat nach Zustimmung des Senats, spätestens zehn Monate vor dem voraussichtlichen Freiwerden der Funktion bzw. innerhalb von zwei Monaten ab dem Zeitpunkt der Abberufung oder der Rücktrittserklärung, öffentlich auszuschreiben. Zur Rektorin oder zum Rektor kann nur eine Person mit internationaler Erfahrung, Kenntnissen des österreichischen und europäischen Universitätssystems und der Fähigkeit zur organisatorischen und wirtschaftlichen Leitung einer Universität gewählt werden.
 (3) Die Rektorin oder der Rektor ist vom Universitätsrat aus einem Dreiervorschlag des Senats für eine Funktionsperiode von vier Jahren zu wählen. Stehen dem Universitätsrat weniger als drei geeignete Kandidatinnen bzw. Kandidaten für seine Auswahlentscheidung zur Verfügung, kann der Universitätsrat eine Neuausschreibung vornehmen. Die zweimalige unmittelbar aufeinanderfolgende Wiederwahl ist zulässig.
 (4) Der Arbeitsvertrag und die Zielvereinbarung mit der Rektorin oder dem Rektor wird vom Universitätsrat abgeschlossen.
 (5) Die Rektorin oder der Rektor kann vom Universitätsrat wegen einer schweren Pflichtverletzung, einer strafgerichtlichen Verurteilung, wegen mangelnder gesundheitlicher Eignung oder wegen eines begründeten Vertrauensverlusts durch Bescheid von der Funktion abberufen werden. Die Abberufung kann auf Antrag des Senats oder von Amts wegen durch den Universitätsrat erfolgen. Im ersten Fall ist in beiden Organen jeweils die einfache Mehrheit aller Mitglieder erforderlich; im zweiten Fall bedarf der Beschluss im Universitätsrat der Zweidrittelmehrheit aller Mitglieder, der Senat ist anzuhören. Mit der Wirksamkeit der Abberufung endet das Arbeitsverhältnis der Rektorin oder des Rektors zur Universität.
@@ -1705,7 +1705,7 @@ Auf die Durchführung der Aufnahme- oder Auswahlverfahren ist § 41 B-GlBG anzuw
 (5) Die Festlegung von Fristen und die Verpflichtung zur Ablegung von Lehrveranstaltungsprüfungen als Voraussetzung für die Wiederholung von Prüfungen sind unzulässig.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40261574","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
+<!-- {"label":"§ 78","id":"NOR40269711","since":"2025-07-02","amended_by":"BGBl. I Nr. 28/2025"} -->
 
 **Anerkennung von Prüfungen, anderen Studienleistungen, Tätigkeiten und Kompetenzen**
 § 78. (1) Positiv beurteilte Prüfungen und andere Studienleistungen sind anzuerkennen, wenn
@@ -1713,7 +1713,8 @@ Auf die Durchführung der Aufnahme- oder Auswahlverfahren ist § 41 B-GlBG anzuw
 - 2. sie an einer der folgenden Bildungseinrichtungen abgelegt wurden:
   - a) einer anerkannten postsekundären Bildungseinrichtung gemäß § 51 Abs. 2 Z 1;
   - b) einer berufsbildenden höheren Schule in den für die künftige Berufstätigkeit erforderlichen berufsqualifizierenden Fächern;
-  - c) einer allgemeinbildenden höheren Schule unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung in künstlerischen und künstlerisch-wissenschaftlichen sowie in sportlichen und sportlich-wissenschaftlichen Fächern.
+  - c) einer allgemeinbildenden höheren Schule unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung in künstlerischen und künstlerisch-wissenschaftlichen sowie in sportlichen und sportlich-wissenschaftlichen Fächern;
+  - d) einem österreichischen Konservatorium mit Öffentlichkeitsrecht.
 (2) Folgende wissenschaftliche, künstlerische und berufliche Tätigkeiten sind anzuerkennen, wenn keine wesentlichen Unterschiede hinsichtlich der erworbenen Kompetenzen (Lernergebnisse) bestehen:
 - 1. wissenschaftliche Tätigkeiten oder wissenschafts- oder ausbildungsbezogene Praktika in Betrieben oder Forschungseinrichtungen außerhalb der Universität und bei gemeinsam eingerichteten Studien außerhalb der beteiligten Bildungseinrichtungen, die eine wissenschaftliche Berufsvorbildung vermitteln können;
 - 2. künstlerische Tätigkeiten und kunstbezogene Praktika in Organisationen und Unternehmen außerhalb der Universität und bei gemeinsam eingerichteten Studien außerhalb der beteiligten Bildungseinrichtungen, die eine künstlerische Berufsvorbildung vermitteln können;
@@ -1722,8 +1723,8 @@ Auf die Durchführung der Aufnahme- oder Auswahlverfahren ist § 41 B-GlBG anzuw
 (4) Für Anerkennungen von Prüfungen, anderen Studienleistungen, Tätigkeiten und Kompetenzen gilt Folgendes:
 - 1. Die Anerkennung erfolgt auf Antrag der oder des Studierenden für ein ordentliches oder außerordentliches Studium.
 (Anm.: Z 2 aufgehoben durch Art. 1 Z 68, BGBl. I Nr. 50/2024)
-- 3. Die für die Beurteilung notwendigen Unterlagen sind von der Antragstellerin oder dem Antragsteller dem Antrag anzuschließen.
-- 4. Die Anerkennung erfolgt durch Bescheid des für die studienrechtlichen Angelegenheiten zuständigen Organs für ein ordentliches oder außerordentliches Studium. Über Anerkennungsanträge ist abweichend von § 73 AVG spätestens zwei Monate nach Einlangen des Antrages zu entscheiden. Für Beschwerden gegen den Bescheid gilt § 46 Abs. 2. § 60 Abs. 3a ist sinngemäß anzuwenden.
+- 3. Die für die Beurteilung notwendigen Unterlagen sind von der Antragstellerin oder dem Antragsteller dem Antrag anzuschließen. § 60 Abs. 3a ist sinngemäß anzuwenden.
+- 4. Die Anerkennung erfolgt durch Bescheid des für die studienrechtlichen Angelegenheiten zuständigen Organs für ein ordentliches oder außerordentliches Studium. Über Anerkennungsanträge ist abweichend von § 73 AVG spätestens zwei Monate nach Einlangen des Antrages zu entscheiden. Für Beschwerden gegen den Bescheid gilt § 46 Abs. 2.
 - 5. Die Anerkennung von Prüfungen und anderen Studienleistungen, die entgegen der Bestimmung des § 63 Abs. 8 und 9 an einer anderen Universität oder Pädagogischen Hochschule abgelegt wurden, ist ausgeschlossen.
 - 6. Die Universität kann absolvierte Prüfungen gemäß Abs. 1 Z 2 lit. b und c bis zu einem Höchstausmaß von 60 ECTS-Anrechnungspunkten sowie berufliche oder außerberufliche Kompetenzen bis zu einem Höchstausmaß von 60 ECTS-Anrechnungspunkten anerkennen. Diese Anerkennungen sind bis zu einem Höchstausmaß von insgesamt 90 ECTS-Anrechnungspunkten zulässig.
 - 7. Die Anerkennung als Prüfung gilt als Prüfungsantritt und positive Beurteilung der entsprechenden im Curriculum vorgeschriebenen Prüfung in dem Studium, für welches die Anerkennung erfolgt.
@@ -1799,7 +1800,7 @@ Auf die Durchführung der Aufnahme- oder Auswahlverfahren ist § 41 B-GlBG anzuw
 (4) Anlässlich der Übergabe einer wissenschaftlichen oder künstlerischen Arbeit oder der Dokumentation der künstlerischen Arbeit ist die Verfasserin oder der Verfasser berechtigt, den Ausschluss der Benützung der abgelieferten Exemplare für längstens fünf Jahre nach der Übergabe zu beantragen. Dem Antrag ist vom für die studienrechtlichen Angelegenheiten zuständigen Organ stattzugeben, wenn die oder der Studierende glaubhaft macht, dass wichtige rechtliche oder wirtschaftliche Interessen der oder des Studierenden gefährdet sind.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40269918","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 87","id":"NOR40269922","since":"2025-07-02","amended_by":"BGBl. I Nr. 28/2025"} -->
 
 **6. Abschnitt**
 **Akademische Grade**
@@ -1822,6 +1823,7 @@ Auf die Durchführung der Aufnahme- oder Auswahlverfahren ist § 41 B-GlBG anzuw
 (5) Wird ein ordentliches Studium auf Grund eines gemeinsamen Studienprogrammes abgeschlossen, bei dessen Durchführung bei einem Studienumfang von bis zu 120 ECTS-Anrechnungspunkten jeweils mindestens 30 ECTS-Anrechnungspunkte, bei einem Studienumfang von mehr als 120 ECTS-Anrechnungspunkten jeweils mindestens 60 ECTS-Anrechnungspunkte unter der Verantwortung der beteiligten österreichischen Partnerinstitution erbracht wurden, ist es zulässig,
 - 1. gemeinsam einen akademischen Grad (joint degree) zu verleihen oder
 - 2. bei double oder multiple degree programmes einen akademischen Grad zu verleihen, wobei die allenfalls verliehenen akademischen Grade der Partnerinstitutionen auszuweisen sind.
+(5a) Bei gemeinsamen Studienprogrammen, die von mindestens drei Partnerinstitutionen und unter Beteiligung ausländischer Partnerinstitutionen durchgeführt werden, kann die beteiligte österreichische Partnerinstitution bei Bedarf vom Mindeststudienumfang gemäß Abs. 5 abweichen.
 (6) Bei gemeinsam eingerichteten Studien gemäß §54e hat das für die studienrechtlichen Angelegenheiten zuständige Organ der zulassenden Bildungseinrichtung den akademischen Grad zu verleihen, wobei die weiteren an der Durchführung des Studiums beteiligten Bildungseinrichtungen auszuweisen sind.
 (7) Zur Unterstützung der internationalen Mobilität der Studierenden sowie der Absolventinnen und Absolventen ist dem Verleihungsbescheid ein Anhang (Diploma Supplement) gemäß Art. IX.3 des Übereinkommens über die Anerkennung von Qualifikationen im Hochschulbereich in der europäischen Region, BGBl. III Nr. 71/1999, anzuschließen. Die Bundesministerin oder der Bundesminister für Frauen, Wissenschaft und Forschung hat durch eine Verordnung festzulegen, in welcher Form das Diploma Supplement auszustellen ist.
 
@@ -2643,7 +2645,7 @@ und damit die quantitativen Entwicklungen dieser Aspekte zu dokumentieren und na
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem In-Kraft-Treten dieses Bundesgesetzes neue Bestimmungen wirksam werden, sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40269919","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 143","id":"NOR40269923","since":"2025-07-02","amended_by":"BGBl. I Nr. 28/2025"} -->
 
 **Inkrafttreten und Außerkrafttreten von Rechtsvorschriften**
 § 143. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Oktober 2002 in Kraft, soweit im Folgenden nicht anderes bestimmt ist.
@@ -2772,6 +2774,10 @@ Vor der Festlegung des Aufnahme- oder Auswahlverfahrens durch das Rektorat ist d
 (101) Studierende, die vor dem Studienjahr 2024/25 ein Erweiterungsstudium gemäß § 54c begonnen haben, sind berechtigt, dieses Studium innerhalb einer angemessenen Frist zu abzuschließen. Die Fristen gemäß diesem Absatz sind durch das Rektorat festzulegen und haben jedenfalls die vorgesehene Studiendauer zuzüglich zweier Semester und für Studierende, die die vorgesehene Studiendauer bereits erreicht haben, jedenfalls zwei weitere Semester, zu umfassen.
 (102) Die Bundesministerin oder der Bundesminister hat den Gesamtbetrag im Sinn des § 12 Abs. 2 und dessen Aufteilung auf Budgetsäulen für die Leistungsvereinbarungsperiode 2025 bis 2027 im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen erneut festzusetzen und darüber das Einvernehmen gemäß § 60 BHG herzustellen.
 (103) § 13 Abs. 6, § 13a Abs. 1, § 42 Abs. 8f, § 59 Abs. 1a, § 60 Abs. 5, § 87 Abs. 7, § 91 Abs. 6, § 92 Abs. 6, § 135 Abs. 8 Z 2, § 143 Abs. 102 sowie § 144 Z 2 bis 7 und 9 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(104) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 28/2025 geänderten oder eingefügten Bestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
+- 1. § 13 Abs. 7a, § 19 Abs. 2b, § 21 Abs. 1 Z 2, § 23 Abs. 2, § 78 Abs. 1 Z 2 lit. d, Abs. 4 Z 3 und 4 sowie § 87 Abs. 5a treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 60 Abs. 4 und § 62 Abs. 5 treten mit 1. September 2025 in Kraft.
+(105) Beim Abschluss von Arbeitsverträgen für Angehörige des wissenschaftlichen und künstlerischen Personals gemäß § 94 Abs. 2 im Zeitraum vom 1. Juli 2025 bis 30. September 2026 mit Personen, deren Mittelpunkt ihrer Forschungs- und Lehrtätigkeit in den vergangenen 24 Monaten vor Abschluss des Arbeitsvertrages in den Vereinigten Staaten von Amerika lag, kann die Rektorin oder der Rektor von der Anwendung der Bestimmungen des § 13b Abs. 3 Z 8, des § 98 Abs. 2 und des § 107 Abs. 1 absehen. Der Abschluss von Arbeitsverträgen gemäß § 99a ist im genannten Zeitraum für die betreffende Personengruppe bis höchstens 10 vH der Stellen der Universitätsprofessorinnen und Universitätsprofessoren gemäß § 98 zulässig, auch wenn eine entsprechende Festlegung im Entwicklungsplan gemäß § 13b Abs. 3 Z 10 nicht erfolgt ist.
 
 ## § 144
 <!-- {"label":"§ 144","id":"NOR40269701","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
