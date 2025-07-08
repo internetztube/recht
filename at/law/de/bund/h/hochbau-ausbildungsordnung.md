@@ -268,7 +268,7 @@ Die Ausführung der Aufgaben ist händisch oder rechnergestützt zu dokumentiere
 § 13. Die Zweckmäßigkeit der Ausbildung im Lehrberuf Hochbau ist mit wissenschaftlicher Begleitung zu evaluieren. Der Bundes-Berufsausbildungsbeirat hat bis zum 31. Jänner 2025 ein Gutachten (Befund, Motivenbericht und Schlussfolgerungen) über die Überführung des Lehrberufes Hochbau in die Regelausbildung an die Bundesministerin für Digitalisierung und Wirtschaftsstandort zu erstatten. Sofern bei der Erarbeitung eines Gutachtens keine Stimmeneinhelligkeit zustande kommt, ist gemäß § 31 Abs. 7 des Berufsausbildungsgesetzes vorzugehen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40215712","since":"2020-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40270228","since":"2025-07-08","amended_by":"BGBl. II Nr. 131/2025"} -->
 
 **Inkrafttreten und Schlussbestimmungen**
 § 14. (1) Die Bestimmungen der §§ 1 bis 4 und 14 betreffend die Ausbildungsordnung für den Lehrberuf Hochbau treten mit 1. Januar 2020 in Kraft.
@@ -276,3 +276,4 @@ Die Ausführung der Aufgaben ist händisch oder rechnergestützt zu dokumentiere
 (3) Die Bestimmungen der Maurer/Maurerin-Ausbildungsordnung, BGBl. II Nr. 104/2008, treten unbeschadet Abs. 5 mit Ablauf des 31. Dezember 2022 außer Kraft.
 (4) Lehrlinge, die am 31. Dezember 2022 im Lehrberuf Maurer/Maurerin ausgebildet werden, können gemäß den in Abs. 3 angeführten Bestimmungen bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung auf Grund der Bestimmungen gemäß Abs. 3 antreten.
 (5) Die Lehrzeiten, die im Lehrberuf Maurer/Maurerin gemäß der in Abs. 3 angeführten Ausbildungsordnung zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Hochbau gemäß dieser Verordnung voll anzurechnen.
+(6) § 1 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 131/2025 tritt mit 1. Juli 2025 in Kraft.
