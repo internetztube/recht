@@ -992,7 +992,7 @@ in Kraft.
 | Tischlereitechnik – Schwerpunkt Modell- und Formenbau | 1. | voll |
 | Glasbautechnik | 3 bzw. 4 | Glasbläser und Glasinstrumentenerzeuger/Glasbläserin und Glasinstrumentenerzeugerin | 1. | voll |
 | Glasmacherei | 1. | voll |
-| Glasverfahrenstechnik | 1. | voll |
+| Glas-Verfahrenstechnik | 1. | voll |
 | Hohlglasveredler – Gravur Hohlglasveredlerin – Gravur | 1. | voll |
 | Hohlglasveredler – Kugeln Hohlglasveredlerin – Kugeln | 1. | voll |
 | Glasbläser und Glasinstrumentenerzeuger/Glasbläserin und Glasinstrumentenerzeugerin | 3 | Glasbautechnik | 1. | voll |
@@ -1001,11 +1001,11 @@ in Kraft.
 | Hohlglasveredler – Kugeln Hohlglasveredlerin – Kugeln | 1. | voll |
 | Glasmacherei | 3 | Glasbautechnik | 1. | voll |
 | Glasbläser und Glasinstrumentenerzeuger/Glasbläserin und Glasinstrumentenerzeugerin | 1. | voll |
-| Glasverfahrenstechnik | 1. | voll |
+| Glas-Verfahrenstechnik | 1. | voll |
 | Hohlglasveredler – Glasmalerei Hohlglasveredlerin – Glasmalerei | 1. | voll |
 | Hohlglasveredler – Gravur Hohlglasveredler – Gravur | 1. | voll |
 | Hohlglasveredler – Kugeln Hohlglasveredler – Kugeln | 1. | voll |
-| Glasverfahrenstechnik (Ausbildungsversuch) | 3,5 | Glasbautechnik | 1. | voll |
+| Glas-Verfahrenstechnik | 3,5 | Glasbautechnik | 1. | voll |
 | Glasmacherei | 1. | voll |
 | Lebensmitteltechnik | 1. | voll |
 | Metallbearbeitung | 1. | voll |
@@ -1583,7 +1583,7 @@ in Kraft.
 | Chocolatier/Chocolatière | 1. | voll |
 | Destillateur/Destillateurin | 1. | voll |
 | Fertigungsmesstechnik | 1. | voll |
-| Glasverfahrenstechnik | 1. | voll |
+| Glas-Verfahrenstechnik | 1. | voll |
 | Labortechnik | 1. | voll |
 | Milchtechnologie | 1. 2. | voll voll |
 | Metallbearbeitung | 1. | voll |
@@ -1667,7 +1667,7 @@ in Kraft.
 | Metallbearbeitung | 3 | Elektrotechnik | 1. | voll |
 | Fahrradmechatronik | 1. | voll |
 | Fernwärmetechnik | 1. | voll |
-| Glasverfahrenstechnik | 1. | voll |
+| Glas-Verfahrenstechnik | 1. | voll |
 | Gleisbautechnik | 1. | voll |
 | Hufschmied/ Hufschmiedin | 1. | voll |
 | Installations- und Gebäudetechnik | 1. | voll |
@@ -1705,8 +1705,8 @@ in Kraft.
 | Fahrradmechatronik | 1. | voll |
 | Fernwärmetechnik | 1. | voll |
 | Fertigungsmesstechnik | 1. | voll |
-| Glasverfahrenstechnik | 1. | voll |
 | Gießereitechnik | 1. | voll |
+| Glas-Verfahrenstechnik | 1. | voll |
 | Gleisbautechnik | 1. | voll |
 | Installations- und Gebäudetechnik | 1. | voll |
 | Kälteanlagentechnik | 1. | voll |
@@ -1909,7 +1909,7 @@ in Kraft.
 | Elektrotechnik | 1. | voll |
 | Faserverbundtechnik | 1. | voll |
 | Fertigungsmesstechnik | 1. | voll |
-| Glasverfahrenstechnik | 1. 2. | voll voll |
+| Glas-Verfahrenstechnik | 1. 2. | voll voll |
 | Holztechnik | 1. | voll |
 | Konstrukteur/ Konstrukteurin – Schwerpunkt Maschinenbautechnik – Schwerpunkt Metallbautechnik | 1. 1. | voll voll |
 | Kunststoffverfahrenstechnik | 1. | voll |
@@ -2321,7 +2321,7 @@ in Kraft.
 | Vermessungs- und Geoinformationstechnik | 3 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 1. | voll |
 | Technischer Zeichner/ Technische Zeichnerin | 1. | voll |
 | Verpackungstechnik | 3,5 | Buchbindetechnik und Postpresstechnologie | 1. | voll |
-| Glasverfahrenstechnik | 1. | voll |
+| Glas-Verfahrenstechnik | 1. | voll |
 | Kartonagewarenerzeuger/ Kartonagewarenerzeugerin | 1. 2. 3. | voll voll voll |
 | Konstrukteur – Maschinenbautechnik | 1. | voll |
 | Konstrukteur – Werkzeugbautechnik | 1. | voll |
