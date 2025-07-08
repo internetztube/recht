@@ -204,7 +204,7 @@ Die einzelnen Schritte bei der Ausführung der Aufgabe sind von Hand oder rechne
 § 12. Nach erfolgreich abgelegter Lehrabschlussprüfung im Lehrberuf Kristallschleiftechnik kann eine eingeschränkte Zusatzprüfung gemäß § 27 Abs. 2 des Berufsausbildungsgesetzes im Lehrberuf Prozesstechnik abgelegt werden. Diese erstreckt sich auf den Gegenstand Fachgespräch. Für die Zusatzprüfung gelten die §§ 10 und 11 sinngemäß.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40214879","since":"2019-05-28"} -->
+<!-- {"label":"§ 13","id":"NOR40270233","since":"2025-07-08","amended_by":"BGBl. II Nr. 134/2025"} -->
 
 **Inkrafttreten und Schlussbestimmungen**
 § 13. (1) Die Bestimmungen der §§ 1 bis 3 betreffend die Ausbildungsordnung für den Lehrberuf Prozesstechnik gemäß dieser Verordnung treten mit 1. Juni 2019 in Kraft.
@@ -212,3 +212,4 @@ Die einzelnen Schritte bei der Ausführung der Aufgabe sind von Hand oder rechne
 (3) Die Bestimmungen der §§ 1 bis 3 betreffend die Ausbildungsordnung für den Lehrberuf Prozesstechnik, BGBl. II Nr. 125/2015, treten unbeschadet Abs. 5 mit Ablauf des 31. Mai 2019 außer Kraft.
 (4) Die Bestimmungen der §§ 4 bis 13 betreffend die Lehrabschlussprüfung für den Lehrberuf Prozesstechnik, BGBl. II Nr. 125/2015, treten unbeschadet Abs. 5 mit Ablauf des 31. Mai 2020 außer Kraft.
 (5) Lehrlinge, die am 31. Mai 2019 im Lehrberuf Prozesstechnik ausgebildet werden, können gemäß der in Abs. 3 angeführten Ausbildungsordnung bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung auf Grund der in der Ausbildungsordnung gemäß Abs. 4 enthaltenen Prüfungsvorschriften antreten.
+(6) § 9 in der Fassung der Verordnung BGBl. II Nr. 134/2025 tritt mit 1. Juli 2025 in Kraft.
