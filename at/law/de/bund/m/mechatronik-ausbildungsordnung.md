@@ -549,7 +549,7 @@ Einen betrieblichen Arbeitsauftrag welcher Kenntnisse und Fertigkeiten umfasst, 
 - 3. EDV-Systemtechnik: Mechatronik – Hauptmodul Büro- und EDV-Systemtechnik.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40246842","since":"2022-08-25","amended_by":"BGBl. II Nr. 315/2022"} -->
+<!-- {"label":"§ 15","id":"NOR40270230","since":"2025-07-08","amended_by":"BGBl. II Nr. 132/2025"} -->
 
 **Inkrafttreten und Schlussbestimmungen**
 § 15. (1) Die Bestimmungen der §§ 1 bis 3 sowie 14 und 15 betreffend die Ausbildungsordnung für den Lehrberuf Mechatronik gemäß dieser Verordnung treten mit 1. August 2019 in Kraft.
@@ -560,3 +560,4 @@ Einen betrieblichen Arbeitsauftrag welcher Kenntnisse und Fertigkeiten umfasst, 
 (6) Die Lehrzeiten, die im Lehrberuf Mechatronik gemäß der in Abs. 3 angeführten Ausbildungsordnung zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Mechatronik gemäß dieser Verordnung ab 1. August 2019 voll anzurechnen.
 (7) § 1 Abs. 3 und 4, § 2 Abs. 9 und § 3 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 195/2021 treten mit 1. Mai 2021 in Kraft.
 (8) § 1 Abs. 3 und 4, § 2 Abs. 10 und § 3 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 315/2022 treten mit 1. September 2022 in Kraft.
+(9) § 1 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 132/2025 tritt mit 1. Juli 2025 in Kraft.
