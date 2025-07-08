@@ -28,7 +28,7 @@ language_status: "official"
 § 3. In der Anlage 3 werden die Lehrberufe festgelegt, die außerhalb des Berufsausbildungsgesetzes auf Grund anderer Rechtsvorschriften des Bundes oder der Länder eingerichtet sind und die mit auf Grund des Berufsausbildungsgesetzes eingerichteten Lehrberufen verwandt sind. Weiters wird festgelegt, in welchem Ausmaß die in jenen Lehrberufen zurückgelegte Lehrzeit auf die Dauer eines gemäß dem Berufsausbildungsgesetz eingerichteten Lehrberuf angerechnet wird.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40267301","since":"2024-12-19","amended_by":"BGBl. II Nr. 376/2024"} -->
+<!-- {"label":"§ 4","id":"NOR40270231","since":"2025-07-08","amended_by":"BGBl. II Nr. 133/2025"} -->
 
 § 4. (1) Diese Verordnung tritt mit 1. Mai 2020 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Handel, Gewerbe und Industrie vom 14. Mai 1975, BGBl. Nr. 268/1975, mit der die Lehrberufsliste erlassen wird, zuletzt geändert durch die Verordnung BGBl. II Nr. 186/2019, außer Kraft. In bestehende Lehrverhältnisse wird dadurch nicht eingegriffen.
@@ -43,9 +43,15 @@ language_status: "official"
 (11) Die Anlage 1 in der Fassung der Z 1 und 7 der Verordnung BGBl. II Nr. 383/2023 tritt mit 1. Jänner 2024 in Kraft; die Anlagen 1 und 2 in der Fassung der Z 2 bis 6 sowie 8 und 9 der Verordnung BGBl. II Nr. 383/2023 treten mit 1. Februar 2024 in Kraft.
 (12) Die Anlagen 1, 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 179/2024 treten mit 1. Juli 2024 in Kraft.
 (13) Die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 376/2024 tritt mit 1. Juli 2025 in Kraft.
+(14) Für das Inkrafttreten der Verordnung BGBl. II Nr. 133/2025 gilt Folgendes:
+- 1. Die Anlage 1 in der Fassung der genannten Verordnung tritt
+  - a) hinsichtlich der Z 10 und 11 mit Ablauf des Tages der Kundmachung,
+  - b) im Übrigen mit 1. Juli 2025
+in Kraft.
+- 2. Die Anlage 2 in der Fassung der genannten Verordnung tritt 1. Juli 2025 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40270318","since":"2025-07-01","amended_by":"BGBl. II Nr. 133/2025"} -->
+<!-- {"label":"Anl. 1","id":"NOR40270399","since":"2025-07-08","amended_by":"BGBl. II Nr. 133/2025"} -->
 
 **Anlage 1 (Lehrberufsliste zu § 1)**
 | Lehrberuf | Lehrzeit in Jahren | Verwandter Lehrberuf | Anrechnung der Lehrzeit auf den verwandten Lehrberuf |
