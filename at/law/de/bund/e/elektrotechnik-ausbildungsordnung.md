@@ -1087,12 +1087,12 @@ Die zur Prüfung antretende Person hat bei der Aufgabenstellung
 (2) Bei der Wiederholung der Lehrabschlussprüfung sind nur die mit „Nicht genügend“ bewerteten Gegenstände zu prüfen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40270220","since":"2025-07-01","amended_by":"BGBl. II Nr. 130/2025"} -->
+<!-- {"label":"§ 30","id":"NOR40270224","since":"2025-07-08","amended_by":"BGBl. II Nr. 130/2025"} -->
 
 **Eingeschränkte Zusatzprüfung**
 § 30. (1) Nach erfolgreich abgelegter Lehrabschlussprüfung in einem Hauptmodul des Lehrberufs Elektrotechnik oder erfolgreich abgelegter Lehrabschlussprüfung in den Lehrberufen Anlagenelektrik, Elektroanlagentechnik, Elektrobetriebstechnik, Elektroenergietechnik, Elektroinstallationstechnik, Elektromaschinentechnik, Mechatronik oder Prozessleittechnik kann eine Zusatzprüfung gemäß § 27 Abs. 1 BAG in einem Hauptmodul und/oder Spezialmodul des Lehrberufs Elektrotechnik abgelegt werden.
-(2) Eine Zusatzprüfung in dem Hauptmodul oder Spezialmodul, dessen Bezeichnung gemäß § 32 geführt werden darf, ist nicht möglich.
-(3) Die Zusatzprüfung in einem Hauptmodul hat sich in diesem Fall auf den Gegenstand Fachgespräch, in einem Spezialmodul auf die Gegenstände Prüfarbeit, unter Berücksichtigung von § 26 Abs. 6, und Fachgespräch zu erstrecken. Für diese Zusatzprüfungen gelten die §§ 25 bis 28 sinngemäß.
+(2) Eine Zusatzprüfung in dem Hauptmodul oder Spezialmodul, dessen Bezeichnung gemäß § 33 geführt werden darf, ist nicht möglich.
+(3) Die Zusatzprüfung in einem Hauptmodul hat sich in diesem Fall auf den Gegenstand Fachgespräch, in einem Spezialmodul auf die Gegenstände Prüfarbeit, unter Berücksichtigung von § 27 Abs. 6, und Fachgespräch zu erstrecken. Für diese Zusatzprüfungen gelten die §§ 26 bis 29 sinngemäß.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40270221","since":"2025-07-01","amended_by":"BGBl. II Nr. 130/2025"} -->
@@ -1118,7 +1118,7 @@ Die zur Prüfung antretende Person hat bei der Aufgabenstellung
 (4) Personen, die die Lehrabschlussprüfung im Lehrberuf Prozessleittechnik oder Mess- und Regelmechaniker abgelegt haben, sind gemäß § 24 Abs. 5 BAG unmittelbar zur Führung der Bezeichnung Elektrotechnik – Hauptmodul Automatisierungs- und Prozessleittechnik berechtigt.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40270223","since":"2025-07-01","amended_by":"BGBl. II Nr. 130/2025"} -->
+<!-- {"label":"§ 33","id":"NOR40270225","since":"2025-07-08","amended_by":"BGBl. II Nr. 130/2025"} -->
 
 **Inkrafttreten und Übergangsbestimmungen für Ausbildung und Lehrabschlussprüfungen**
 § 33. (1) Diese Verordnung tritt mit Ausnahme der §§ 21 bis 31 mit 1. Jänner 2024 in Kraft.
@@ -1129,3 +1129,4 @@ Die zur Prüfung antretende Person hat bei der Aufgabenstellung
 (6) Lehrlinge, die gemäß dieser Verordnung ausgebildet werden und deren vereinbarte Lehrzeit vor dem 1. Jänner 2025 endet oder gemäß der Elektrotechnik-Ausbildungsordnung, BGBl. II Nr. 195/2010, in der Fassung BGBl. II Nr. 148/2018 ausgebildet werden, können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung gemäß den §§ 4 bis 12 der Elektrotechnik-Ausbildungsordnung, BGBl. II Nr. 195/2010, in der Fassung BGBl. II Nr. 148/2018, antreten.
 (7) Lehrzeiten, die gemäß der Elektrotechnik-Ausbildungsordnung, BGBl. II Nr. 195/2010 in der Fassung BGBl. II Nr. 148/2018 absolviert wurden, sind auf die Lehrzeit gemäß dieser Verordnung zur Gänze anzurechnen.
 (8) Die Ausbildung von Lehrlingen in einem Spezialmodul gemäß dieser Verordnung ist frühestens ab dem 1. September 2026 möglich. Lehrlinge, die zu Beginn ihrer Lehrzeit gemäß der Elektrotechnik-Ausbildungsordnung, BGBl. II Nr. 195/2010, in der Fassung BGBl. II Nr. 148/2018 ausgebildet wurden oder gemäß dieser Verordnung ausgebildet werden und deren Ausbildungszeit in Grund- und Hauptmodul vor dem 1. September 2026 endet, können in einem Spezialmodul gemäß der Elektrotechnik-Ausbildungsordnung BGBl. II Nr. 195/2010 in der Fassung BGBl. II Nr. 148/2018 ausgebildet werden.
+(9) Das Inhaltsverzeichnis, § 1 Abs. 3 und 4, § 2 Abs. 2, § 21 samt Überschrift, die Paragraphenbezeichnungen der §§ 22 bis 33 sowie § 27 Abs. 6 in der Fassung der Verordnung BGBl. II Nr. 130/2025 treten mit 1. Juli 2025 in Kraft.
