@@ -1022,10 +1022,10 @@ Er/Sie hat
 - 5. Die Aufgaben im schriftlichen Teil sind von der Prüfungskommission so zu konzipieren, dass sie in 50 Minuten bearbeitet werden können. Die Prüfung ist nach 60 Minuten zu beenden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40236586","since":"2021-07-24","amended_by":"BGBl. II Nr. 332/2021"} -->
+<!-- {"label":"§ 39","id":"NOR40270240","since":"2025-07-08","amended_by":"BGBl. II Nr. 136/2025"} -->
 
 **Inkrafttreten und Schlussbestimmungen**
 § 39. (1) Diese Verordnung tritt mit Ausnahme von § 1 Z 1, Z 3 bis 11 und Z 13 bis 29 sowie der §§ 8, 10 bis 18 und 20 bis 36 am 1. Mai 2021 in Kraft.
 (2) Die §§ 1 Z 1, Z 3 bis 11 und Z 13 bis 29, 8, 10 bis 18 und 20 bis 36 treten mit 1. Mai 2022 in Kraft.
 (3) Die Verordnung des Bundesministers für Wirtschaft und Arbeit über die Lehrabschlussprüfungen in den kaufmännisch-administrativen Lehrberufen, BGBl. II Nr. 245/2004, in der Fassung der Verordnung BGBl. II Nr. 153/2018, tritt mit Ablauf des 30. April 2022 außer Kraft.
-(Anm.: Abs. 4 aufgehoben durch Art. 5, Z 2, BGBl. II Nr. 332/2021)
+(4) § 1 Z 23 und § 30 in der Fassung der Verordnung BGBl. II Nr. 136/2025 treten mit 1. Juli 2025 in Kraft.
