@@ -1,0 +1,19 @@
+---
+title: "Aufhebung einer Verordnung des Gemeinderates der Gemeinde Schandorf - Trennstücke"
+short: "AUFHEBUNG-EINER-VERORDNUNG-DES-GEMEINDERATES-1524"
+type: "landesrecht"
+first_published: "LGBl. Nr. 47/2025"
+source_id: "20001524"
+country: "at"
+level: "burgenland"
+language: "de"
+language_status: "official"
+---
+
+# Aufhebung einer Verordnung des Gemeinderates der Gemeinde Schandorf - Trennstücke
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"LBG40028212","since":"2025-07-15"} -->
+
+Die Verordnung des Gemeinderates der Gemeinde Schandorf vom 24.06.2023, ohne Zahl, mit der entsprechend der Vermessungsurkunde der Landesvermesser Ehrlich GmbH, vom 10.10.2022, Trennstücke der Grundstücke 3787/4 und 3789/1 KG Schandorf ins öffentlichen Gut gewidmet werden, wird als gesetzwidrig aufgehoben.
+Die Verordnung tritt mit dem auf die Kundmachung im Landesgesetzblatt folgenden Tag in Kraft.
