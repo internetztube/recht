@@ -13,7 +13,7 @@ language_status: "official"
 # Zuerkennung der Rechtsstellung einer Internationalen Nichtregierungsorganisation oder einer Quasi-Internationalen Organisation an Nichtregierungsorganisationen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40262792","since":"2024-07-03","amended_by":"BGBl. II Nr. 174/2024"} -->
+<!-- {"label":"§ 1","id":"NOR40270520","since":"2025-07-15","amended_by":"BGBl. II Nr. 160/2025"} -->
 
 **Internationale Nichtregierungsorganisationen**
 § 1. Folgenden Nichtregierungsorganisationen wird die Rechtsstellung einer Internationalen Nichtregierungsorganisation (§ 15 ASG) zuerkannt:
@@ -26,19 +26,20 @@ language_status: "official"
 - 7. Internationale Biathlon Union (IBU), Salzburg;
 - 8. Internationales Presseinstitut – International Press Institute (IPI), Wien;
 - 9. Internationaler Rat zur Erhaltung des Wildes und der Jagd (CIC), Wien;
-- 10. One Earth Future Austria – Verein zur Prävention und Klärung bewaffneter Konflikte (OEF Austria), Wien;
+- 10. PAX sapiens Austria, Wien;
 - 10a. UNCAC Coalition – Verein zur Umsetzung der UN-Konvention gegen Korruption, Wien;
 - 11. Vienna Economic Forum (VEF), Wien;
 - 12. Weltverband von Fremdenführervereinen (WFTGA), Wien;
 - 13. World Institute for Nuclear Security – Weltweites Institut für Nukleare Sicherheit (WINS), Wien.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40262793","since":"2024-07-03","amended_by":"BGBl. II Nr. 174/2024"} -->
+<!-- {"label":"§ 2","id":"NOR40270521","since":"2025-07-15","amended_by":"BGBl. II Nr. 160/2025"} -->
 
 **Quasi-Internationale Organisationen**
 § 2. Folgenden Nichtregierungsorganisationen wird die Rechtsstellung einer Quasi-Internationalen Organisation (§ 16 ASG) zuerkannt:
 - 1. Ban Ki-moon Centre for Global Citizens – Ban Ki-moon Zentrum für globale Bürger, Wien;
 - 1a. Dialogbüro für zivilgesellschaftliche Zusammenarbeit – hbs, Wien;
+- 1b. Europäisches Institut für Weltraumpolitik, European Space Policy Institute (ESPI), Wien;
 - 2. FES Regionalbüro für Internationale Zusammenarbeit, Wien;
 - 3. Frauen ohne Grenzen – Women without Borders / SAVE – Sisters Against Violent Extremism, gemeinnütziger Verein, Wien;
 - 4. International Union of Forest Research Organizations – Internationaler Verband Forstlicher Forschungsanstalten (IUFRO), Wien;
