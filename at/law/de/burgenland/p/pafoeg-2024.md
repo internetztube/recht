@@ -13,11 +13,11 @@ language_status: "official"
 # Burgenländisches Parteien-Förderungsgesetz 2024
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40026741","since":"2024-07-04"} -->
+<!-- {"label":"§ 1","id":"LBG40028234","since":"2025-07-17","amended_by":"LGBl. Nr. 53/2025"} -->
 
 **§ 1**
 **Parteienförderung**
-Das Land Burgenland als Träger von Privatrechten gewährt auf deren Begehren den im Landtag von Burgenland vertretenen politischen Parteien für die Mitwirkung an der demokratischen Willensbildung nach Maßgabe der Bestimmungen dieses Gesetzes Förderungen.
+Das Land Burgenland als Träger von Privatrechten gewährt auf deren Begehren den im Landtag von Burgenland vertretenen politischen Parteien für die Mitwirkung an der demokratischen Willensbildung nach Maßgabe der Bestimmungen dieses Gesetzes Förderungen. Die Mittel der Förderung sind insbesondere für Öffentlichkeitsarbeit und Wahlwerbung sowie die Sicherstellung des personellen und sachlichen Aufwandes zu verwenden. Jegliche Verwendung für private Zwecke von Mandataren und Mitgliedern, selbst wenn diese mit der politischen Tätigkeit in Zusammenhang stehen, ist - mit Ausnahme der Verwendung von Arbeitsmitteln - unzulässig.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40026742","since":"2024-07-04"} -->
@@ -92,15 +92,17 @@ Wird von der Partei in ihrem Bericht (§ 6) belegt, dass Aufwendungen nicht auss
 Die politischen Parteien haben eine entsprechende Aufstellung ihrer Wahlwerbungsaufwendungen, gegliedert je Wahlwerbungsaufwendung nach Leistungsart, Leistungserbringer, Leistungszeitraum und Höhe der Aufwendung vorzunehmen und diese der Landesregierung bis zum 30. September des der Landtagswahl folgenden Jahres zur Prüfung zu übermitteln.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40026748","since":"2024-07-04"} -->
+<!-- {"label":"§ 8","id":"LBG40028235","since":"2025-07-17","amended_by":"LGBl. Nr. 53/2025"} -->
 
 **§ 8**
 **Sanktionen**
-(1) Werden durch die Landesregierung eine widmungswidrige Verwendung von Fördermitteln, die Überschreitung der Grenze für Wahlwerbungsaufwendungen oder die Verletzung der zeitlichen Begrenzung gemäß § 4 Abs. 4, unrechtmäßig angenommene oder nicht ausgewiesene Spenden oder eine verspätete Übermittlung oder rechnerische Unrichtigkeit des Landes-Rechenschaftsberichts festgestellt, hat das Land Sanktionen in Form von Geldbußen über die jeweilige Partei zu verhängen. Über das Vorliegen für die Gründe für die Verhängung der Geldbuße ist auf Verlangen der betroffenen Partei ein Feststellungsbescheid zu erlassen.
+(1) Werden durch die Landesregierung eine widmungswidrige Verwendung von Fördermitteln, die Überschreitung der Grenze für Wahlwerbungsaufwendungen oder die Verletzung der zeitlichen Begrenzung gemäß § 4 Abs. 4, unrechtmäßig angenommene oder nicht ausgewiesene Spenden oder eine verspätete Übermittlung oder rechnerische Unrichtigkeit des Landes-Rechenschaftsberichts festgestellt oder liegt ein Fall nach Abs. 5a oder 5b vor, hat das Land Sanktionen in Form von Geldbußen über die jeweilige Partei zu verhängen. Über das Vorliegen für die Gründe für die Verhängung der Geldbuße ist auf Verlangen der betroffenen Partei ein Feststellungsbescheid zu erlassen.
 (2) Für den Fall der Überschreitung des im § 4 geregelten Höchstbetrags ist eine Geldbuße unter Berücksichtigung der Überschreitung des Höchstbetrags in Prozent zu verhängen. Die Höhe der zu verhängenden Geldbuße ergibt sich aus demselben Prozentsatz der jährlich gebührenden Parteiförderung für jedes Jahr der folgenden Gesetzgebungsperiode gemäß Art. 12 L-VG: die jährlich gebührende Parteiförderung ist dabei um denselben Prozentsatz zu kürzen um den der Höchstbetrag überschritten wurde. Eine Überschreitung des Höchstbetrags in einem Ausmaß von mehr als 100% ist als Überschreitung im Ausmaß von 100% zu betrachten.
 (3) Wurden Spenden unter Verstoß gegen § 5 angenommen oder deren zulässige Höchstgrenze überschritten, ist eine Geldbuße je nach Schwere des Vergehens bis zum Dreifachen des rechtswidrig erlangten Betrags, mindestens jedoch in der Höhe des rechtswidrig erlangten Betrags, zu verhängen.
 (4) Wurde gegen die zeitliche Begrenzung für Wahlwerbemaßnahmen gemäß § 4 Abs. 4 verstoßen, ist eine Geldbuße, abhängig von der Dauer der Überschreitung, bis zu 100 000 Euro zu verhängen.
 (5) Wurde der Landes-Rechenschaftsbericht nicht innerhalb der festgelegten Frist übermittelt, ist eine Geldbuße in Höhe von mindestens 10 000 Euro zu verhängen.
+(5a) Eine Geldbuße kann zudem verhängt werden, wenn gegen einen Mandatar einer nach § 2 geförderten politischen Partei oder gegen ein dieser Partei gemäß Art. 14 Abs. 2 L-VG zuzuordnendes Mitglied der Landesregierung eine rechtswirksame Anklage wegen eines Vorsatzdelikts vorliegt, die gemäß § 22a Landtagswahlordnung 1995 - LTWO 1995, LGBl. Nr. 4/1996, in der jeweils geltenden Fassung, im Falle der Verurteilung zum Ausschluss von der Wählbarkeit führen könnte. In diesem Fall ist je nach Schwere der der oder dem Angeklagten zur Last gelegten Tat und Dauer der angeklagten Tatbegehungshandlungen einmalig eine Geldbuße bis zu 50 000 Euro zu verhängen, solange der Angeklagte dieser Partei angehört.
+(5b) Wird das Verfahren gegen die oder den Angeklagten rechtskräftig eingestellt oder erfolgt ein rechtskräftiger Freispruch in Bezug auf alle zur Last gelegten Vorsatzdelikte, so ist die gemäß Abs. 5a verhängte Geldbuße auf Antrag der betroffenen politischen Partei vollständig zurückzuzahlen. Allfällige Zinsen sind entsprechend den Bestimmungen des § 1000 Allgemeines bürgerliches Gesetzbuch (ABGB), JGS Nr. 946/1811, in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2024, ab dem Tag der Zahlung der Geldbuße bis zur Rückzahlung zu leisten.
 (6) Die vom Land verhängten Geldbußen sind von der zuständigen Förderstelle in Form einer anteiligen oder vollständigen Rückforderung der gemäß § 2 gewährten Förderungen einzubringen. Dabei können alternativ die verhängten Geldbußen von der Förderstelle mit den zukünftig zu gewährenden Förderungen gegengerechnet und bei Auszahlung der Fördermittel für die darauffolgenden Perioden in Abzug gebracht werden. Die Rückforderung bei einer widmungswidrigen Verwendung von Fördermitteln hat sich auf den widmungswidrig verwendeten Teil zu beschränken.
 
 ## § 9
@@ -118,15 +120,16 @@ Für Sponsoring und Inserate gelten die Bestimmungen des § 7 PartG.
 Die Bestimmungen der §§ 5 und 9 gelten, soweit Wahlwerbungsaufwendungen, Spenden, Sponsoring und Inserate betroffen sind, sinngemäß für wahlwerbende Parteien, die keine politischen Parteien sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40026751","since":"2024-07-04"} -->
+<!-- {"label":"§ 11","id":"LBG40028236","since":"2025-07-17","amended_by":"LGBl. Nr. 53/2025"} -->
 
 **§ 11**
 **Valorisierung**
-Ab dem Jahr 2025 unterliegen die sich aus § 2 Abs. 1, § 4 Abs. 1 erster Satz und § 5 Abs. 2 ergebenden Beträge einer jährlichen Valorisierung entsprechend der vom Österreichischen Statistischen Zentralamt verlautbarten durchschnittlichen prozentuellen Veränderung des Verbraucherpreisindex des Vorjahres. Die sich aus dieser Berechnung ergebenden neuen Beträge sind auf einen vollen Eurobetrag zu runden, wobei Beträge bis einschließlich 50 Cent abgerundet und Beträge über 50 Cent aufgerundet werden, und von der Landesregierung auf der Internetseite des Amtes der Burgenländischen Landesregierung kundzumachen.
+Ab dem Jahr 2021 unterliegen die sich aus § 2 Abs. 1, § 4 Abs. 1 erster Satz und § 5 Abs. 2 ergebenden Beträge einer jährlichen Valorisierung entsprechend der von der Bundesanstalt „Statistik Österreich“ verlautbarten durchschnittlichen prozentuellen Veränderung des Verbraucherpreisindex des Vorjahres. Die sich aus dieser Berechnung ergebenden neuen Beträge sind auf einen vollen Eurobetrag zu runden, wobei Beträge bis einschließlich 50 Cent abgerundet und Beträge über 50 Cent aufgerundet werden, und von der Landesregierung auf der Internetseite des Amtes der Burgenländischen Landesregierung kundzumachen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40026752","since":"2024-07-04"} -->
+<!-- {"label":"§ 12","id":"LBG40028237","since":"2025-07-17","amended_by":"LGBl. Nr. 53/2025"} -->
 
 **§ 12**
 **Inkrafttreten, Außerkrafttreten**
-Dieses Gesetz tritt mit dem auf die Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt das Burgenländische Parteien-Förderungsgesetz 2012 - Bgld. PaFöG 2012, LGBl. Nr. 78/2012, außer Kraft.
+(1) Dieses Gesetz tritt mit dem auf die Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt das Burgenländische Parteien-Förderungsgesetz 2012 - Bgld. PaFöG 2012, LGBl. Nr. 78/2012, außer Kraft.
+(2) §§ 1, 8 Abs. 1, 5a und 5b sowie § 11 in der Fassung des Gesetzes LGBl. Nr. 53/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
