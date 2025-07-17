@@ -34,7 +34,7 @@ language_status: "official"
 (3) Die Anpassung des Ausgangsbetrages richtet sich nach § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40026622","since":"2024-01-01","amended_by":"LGBl. Nr. 34/2024"} -->
+<!-- {"label":"§ 3","id":"LBG40028238","since":"2025-07-17","amended_by":"LGBl. Nr. 55/2025"} -->
 
 **§ 3**
 **Höhe der Bezüge**
@@ -42,20 +42,17 @@ language_status: "official"
 | 1. | den Landeshauptmann | 178,73% |
 | 2. | den Landeshauptmannstellvertreter | 169,23% |
 | 3. | ein Mitglied der Landesregierung, das weder Landeshauptmann noch Landeshauptmannstellvertreter ist | 159,73% |
-| 4. | den Präsidenten des Landtages (wenn kein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) | 131,24% |
-| 5. | einen Klubobmann im Landtag (wenn kein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) | 121,75% |
+| 4. | den Präsidenten des Landtages | 131,24% |
+| 5. | einen Klubobmann im Landtag (im Falle der Bestellung als geschäftsführender Obmann) | 121,75% |
 | 6. | den Direktor des Landes-Rechnungshofes | 102,75% |
-| 7. | den Präsidenten des Landtages (wenn ein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) | 93,26% |
-| 8. | den 2. Präsidenten und den 3. Präsidenten des Landtages | 83,76% |
-| 9. | einen Klubobmann im Landtag (wenn ein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) | 83,76% |
-| 10. | (entfallen mit LGBl. Nr. 12/2022) |
-| 11. | (entfallen mit LGBl. Nr. 38/2015) |
-| 12. | einen Abgeordneten zum Landtag | 64,77% |
-| 13. | (entfallen mit LGBl. Nr. 38/2015) |
+| 7. | den Zweiten Präsidenten und den Dritten Präsidenten des Landtages | 83,76% |
+| 8. | einen Klubobmann im Landtag | 64,77% |
+| 9. | einen Abgeordneten zum Landtag | 64,77% |
 des Ausgangsbetrages nach § 2 Abs. 1.
 (2) Hätte ein Organ gleichzeitig Anspruch auf mehrere Bezüge nach Abs. 1, gebührt ihm nur der jeweils höchste Bezug.
-(3) Der Präsident des Landtages sowie jeder Klubobmann im Landtag haben innerhalb von vier Wochen nach Übernahme der Funktion zu erklären, ob auf die weitere Ausübung eines Berufes mit Erwerbsabsicht verzichtet wird.
+(3) Neben der Funktion des Präsidenten des Landtages und des Klubobmannes im Landtag darf - abgesehen von den ersten drei Monaten nach der Bestellung - kein Beruf mit Erwerbsabsicht ausgeübt werden.
 (4) Bestehen neben dem Anspruch auf Bezug nach Abs. 1 ein Anspruch bzw. Ansprüche auf Ruhebezüge nach den bezügerechtlichen Regelungen des Bundes, der Länder und bzw. oder ein Ruhegehalt als Mitglied der Kommission der Europäischen Gemeinschaften, so ist der Bezug nach Abs. 1 nur in dem Ausmaß auszuzahlen, um den er die Summe dieser Ansprüche übersteigt. Würde unter Anwendung des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, die Summe der nach diesem Bundesverfassungsgesetz verbleibenden Ansprüche den Bezug nach Abs. 1 unterschreiten, erhöht sich das Ausmaß des auszuzahlenden Bezuges nach Abs. 1 um den Betrag, um den dieser Bezug nach Anwendung dieses Bundesverfassungsgesetzes unterschritten würde.
+(5) Organe, die nach Abs. 3 oder § 2 des Unvereinbarkeits- und Transparenz-Gesetzes keinen anderen Beruf ausüben dürfen, üben ihre Funktion hauptberuflich im Sinne dieses Landesgesetzes aus. Die Verwaltung des eigenen Vermögens sowie die Ausübung von Funktionen in einer politischen Partei, in einer gesetzlichen Interessenvertretung oder freiwilligen Berufsvereinigung, in die die Person gewählt wurde, sowie die Funktion eines nebenberuflichen Bürgermeisters gelten nicht als Ausübung eines Berufes mit Erwerbsabsicht.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG40024509","since":"2022-03-02","amended_by":"LGBl. Nr. 12/2022"} -->
@@ -244,7 +241,7 @@ Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nach
 - 5. Unvereinbarkeits- und Transparenz-Gesetz (Unv-Transparenz-G), BGBl. Nr. 330/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2021.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40028142","since":"2025-01-01","amended_by":"LGBl. Nr. 35/2025"} -->
+<!-- {"label":"§ 18","id":"LBG40028239","since":"2025-07-17","amended_by":"LGBl. Nr. 55/2025"} -->
 
 **§ 18**
 **Inkrafttreten**
@@ -267,6 +264,7 @@ Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nach
 (15) Die Überschrift zu § 2, § 2 Abs. 2 und 3, § 3 Abs. 1, § 8 Abs. 2, § 9 Abs. 1 und 2 und § 17 in der Fassung des Gesetzes LGBl. Nr. 34/2024 treten mit 1. Jänner 2024 in Kraft.
 (16) Die in § 2 Abs. 3 vorgesehene Anpassung des Ausgangsbetrages gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre entfällt bis 31. Dezember 2025.
 (17) § 2 Abs. 2 und § 17 in der Fassung des Gesetzes LGBl. Nr. 35/2025 treten mit 1. Jänner 2025 in Kraft.
+(18) § 3 Abs. 1, 3 und 5 in der Fassung des Gesetzes LGBl. Nr. 55/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"LBG40015016","since":"2013-11-30","amended_by":"LGBl. Nr. 66/2013"} -->

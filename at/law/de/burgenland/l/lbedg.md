@@ -936,12 +936,12 @@ so ist der oder dem Bediensteten im Fall der Z 1 innerhalb von zwei Monaten nach
 Der oder dem Bediensteten, die oder der sich um das Amt des Bundespräsidenten oder ein Mandat im Nationalrat, im Europäischen Parlament oder in einem Landtag bewirbt, ist ab der Einbringung des Wahlvorschlages bei der zuständigen Wahlbehörde bis zur Bekanntgabe des amtlichen Wahlergebnisses die erforderliche freie Zeit zu gewähren.
 
 ## § 68
-<!-- {"label":"§ 68","id":"LBG40021815","since":"2020-01-01"} -->
+<!-- {"label":"§ 68","id":"LBG40028278","since":"2025-07-17","amended_by":"LGBl. Nr. 55/2025"} -->
 
 **§ 68**
 **Außerdienststellung zur Gänze bei Übernahme einer bestimmten öffentlichen Funktion**
 Die oder der Bedienstete, die oder der
-- 1. Bundespräsidentin oder Bundespräsident, Mitglied der Bundesregierung, Staatssekretärin oder Staatssekretär, Präsidentin oder Präsident des Rechnungshofes, Präsidentin oder Präsident des Nationalrates, Obfrau oder Obmann eines Klubs des Nationalrates, Mitglied der Volksanwaltschaft, Mitglied einer Landesregierung (in Wien die Bürgermeisterin oder der Bürgermeister oder die Amtsführende Stadträtin oder der Amtsführende Stadtrat), Direktorin oder Direktor des Landes-Rechnungshofes oder
+- 1. Bundespräsidentin oder Bundespräsident, Mitglied der Bundesregierung, Staatssekretärin oder Staatssekretär, Präsidentin oder Präsident des Rechnungshofes, Präsidentin oder Präsident des Nationalrates, Obfrau oder Obmann eines Klubs des Nationalrates, Mitglied der Volksanwaltschaft, Mitglied einer Landesregierung (in Wien die Bürgermeisterin oder der Bürgermeister oder die Amtsführende Stadträtin oder der Amtsführende Stadtrat), Präsidentin oder Präsident des Landtages, Obfrau oder Obmann eines Klubs des Landtages, Direktorin oder Direktor des Landes-Rechnungshofes oder
 - 2. Mitglied des Europäischen Parlaments oder der Europäischen Kommission
 ist, ist für die Dauer dieser Funktion außer Dienst zu stellen.
 
@@ -2231,7 +2231,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 18. Richtlinie 2022/2041/EU über angemessene Mindestlöhne in der Europäischen Union, ABl. Nr. L 275 vom 25.10.2022 S. 33.
 
 ## § 144
-<!-- {"label":"§ 144","id":"LBG40028105","since":"2025-01-01","amended_by":"LGBl. Nr. 35/2025"} -->
+<!-- {"label":"§ 144","id":"LBG40028279","since":"2025-07-17","amended_by":"LGBl. Nr. 55/2025"} -->
 
 **§ 144**
 **Inkrafttreten, Außerkrafttreten**
@@ -2267,6 +2267,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 (19) In der Fassung des Gesetzes LGBl. Nr. 35/2025 treten in Kraft:
 - 1. § 99 Abs. 2, § 127 Abs. 7, § 135 Abs. 2, 5 bis 7, § 136 Abs. 2 und Anlage 2 mit 1. Jänner 2025;
 - 2. § 13 Abs. 2 und § 141 mit dem der Kundmachung folgenden Tag.
+(20) § 68 in der Fassung des Gesetzes LGBl. Nr. 55/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40026582","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->

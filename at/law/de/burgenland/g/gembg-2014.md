@@ -1366,12 +1366,12 @@ so ist den Gemeindebediensteten im Fall der Z 1 innerhalb von zwei Monaten nach 
 Den Gemeindebediensteten, die sich um das Amt der Bundespräsidentin oder des Bundespräsidenten oder ein Mandat im Nationalrat, im Europäischen Parlament oder in einem Landtag bewerben, ist ab der Einbringung des Wahlvorschlags bei der zuständigen Wahlbehörde bis zur Bekanntgabe des amtlichen Wahlergebnisses die erforderliche freie Zeit zu gewähren.
 
 ## § 102
-<!-- {"label":"§ 102","id":"LBG40020217","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
+<!-- {"label":"§ 102","id":"LBG40028280","since":"2025-07-17","amended_by":"LGBl. Nr. 55/2025"} -->
 
 **§ 102**
 **Außerdienststellung**
 Gemeindebedienstete sind, solange sie die folgenden Funktionen bekleiden, unter Entfall der Bezüge außer Dienst zu stellen:
-- 1. Bundespräsidentin oder Bundespräsident, Mitglied der Bundesregierung, Staatssekretärin oder Staatssekretär, Präsidentin oder Präsident des Rechnungshofes, Präsidentin oder Präsident des Nationalrates, Obfrau oder Obmann eines Klubs des Nationalrates, Mitglied der Volksanwaltschaft, Mitglied einer Landesregierung (in Wien die Bürgermeisterin oder der Bürgermeister oder Amtsführende Stadträtin oder Amtsführender Stadtrat), Direktorin oder Direktor des Landes-Rechnungshofes oder
+- 1. Bundespräsidentin oder Bundespräsident, Mitglied der Bundesregierung, Staatssekretärin oder Staatssekretär, Präsidentin oder Präsident des Rechnungshofes, Präsidentin oder Präsident des Nationalrates, Obfrau oder Obmann eines Klubs des Nationalrates, Mitglied der Volksanwaltschaft, Mitglied einer Landesregierung (in Wien die Bürgermeisterin oder der Bürgermeister oder Amtsführende Stadträtin oder Amtsführender Stadtrat), Präsidentin oder Präsident des Landtages, Obfrau oder Obmann eines Klubs des Landtages, Direktorin oder Direktor des Landes-Rechnungshofes oder
 - 2. Mitglied
   - a) des Europäischen Parlaments oder
   - b) der Kommission der Europäischen Union.
@@ -3070,7 +3070,7 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 162
-<!-- {"label":"§ 162","id":"LBG40028177","since":"2025-01-01","amended_by":"LGBl. Nr. 35/2025"} -->
+<!-- {"label":"§ 162","id":"LBG40028281","since":"2025-07-17","amended_by":"LGBl. Nr. 55/2025"} -->
 
 **§ 162**
 **Inkrafttreten, Außerkrafttreten**
@@ -3156,6 +3156,7 @@ zum Gegenstand haben.
 - 1. das Inhaltsverzeichnis, § 15 Abs. 2, §§ 57, 58 Abs. 1, § 62 Abs. 1, § 88 Abs. 2, §§ 133g, 133i Abs. 1, § 133j Abs. 1, §§ 133u, § 150c Abs. 1, §§ 151, 151c Abs. 1a und 1b, § 151e Abs. 1, 3 und 6, § 157i, die Überschrift zu § 157m und § 157m mit 1. Jänner 2025;
 - 2. § 21 Abs. 1, § 41 Abs. 3 und § 158 Abs. 2 mit dem der Kundmachung folgenden Tag;
 - 3. § 90 Abs. 2 mit 1. Juli 2025.
+(33) § 102 in der Fassung des Gesetzes LGBl. Nr. 55/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40018083","since":"2015-11-01"} -->
