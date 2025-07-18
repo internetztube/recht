@@ -1154,7 +1154,7 @@ Durch das vorliegende Gesetz werden folgende Richtlinien der Europäischen Gemei
 Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission und der Bestimmungen der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36 des Europäischen Parlaments und des Rates notifiziert (Notifikationsnummer 2019/116/A).
 
 ## § 59
-<!-- {"label":"§ 59","id":"LBG40027592","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
+<!-- {"label":"§ 59","id":"LBG40028372","since":"2025-07-18","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 59**
 **Inkrafttreten, Außerkrafttreten**
@@ -1172,11 +1172,12 @@ Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/E
 - 1. § 24a Abs. 2 Z 9 mit 1. Jänner 2022,
 - 2. § 24a Abs. 7 mit dem der Kundmachung folgenden Tag.
 (12) Das Inhaltsverzeichnis, §§ 22a, 32 Abs. 5, § 33 Abs. 3 Z 4, § 50 Abs. 3 Z 2 und § 56 Abs. 15 in der Fassung des Gesetzes LGBl. Nr. 11/2024 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 32 Abs. 6.
-(13) In der Fassung des Gesetzes LGBl. Nr. 108/2024 treten
+(13) Das Inhaltsverzeichnis, §§ 22b bis 22f, § 24c, § 55 Abs. 1 und § 56 Abs. 13a in der Fassung des Gesetzes LGBl. Nr. 107/2024 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen die §§ 37, 38 und 53a bis 53c.
+(14) In der Fassung des Gesetzes LGBl. Nr. 108/2024 treten
 - 1. in Kraft:
   - a) § 1 Abs. 2, § 28 Abs. 4, § 32 Abs. 5a und § 57 mit dem der Kundmachung folgenden Tag;
   - b) das Inhaltsverzeichnis, § 12 Abs. 2, § 24 Abs. 3, 4 und 7, § 26 Abs. 2, § 28 Abs. 3, § 29 Abs. 1 bis 3 und 5 bis 7, § 31 Abs. 4, § 32 Abs. 6, § 33 Abs. 3, 4 und 5, § 37 Abs. 6a (§ 22b Abs. 6a neu), §§ 42, 42a, 43 Abs. 2 und 4, §§ 44, 44a, 44b, 45 Abs. 3, §§ 48, 48a, 49 Abs. 4 und 5, § 50 Abs. 3 und 4, § 52 Abs. 3 und § 56 Abs. 16 mit 7. Jänner 2025;
 - 2. außer Kraft:
   - a) § 33 Abs. 7 mit dem der Kundmachung folgenden Tag und
   - b) § 44 mit 1. Jänner 2028.
-(14) Das Inhaltsverzeichnis, §§ 22b bis 22f, § 24c, § 55 Abs. 1 und § 56 Abs. 13a in der Fassung des Gesetzes LGBl. Nr. 107/2024 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen die §§ 37, 38 und 53a bis 53c.
+(15) § 9 und § 59 Abs. 13 und 14 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft.
