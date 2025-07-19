@@ -43,10 +43,11 @@ language_status: "official"
 (2) Ergeben sich bei der Berechnung durch die Punktewerte Centbeträge, so sind Beträge auf volle 10-Cent-Beträge auf- oder abzurunden. Hierbei werden Beträge bis 4 Cent abgerundet, Beträge ab 5 Cent aufgerundet.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40174705","since":"2015-09-10","amended_by":"BGBl. II Nr. 249/2015"} -->
+<!-- {"label":"§ 6","id":"NOR40270801","since":"2025-07-19","amended_by":"BGBl. II Nr. 165/2025"} -->
 
 **Inkrafttreten**
 § 6. (1) § 5 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 296/2011 tritt mit dem der Verlautbarung im Bundesgesetzblatt folgenden Tag in Kraft.
 (2) Der Titel, die Überschrift zu § 5, § 5 Abs. 1, die Überschrift zu § 6 und die Absatzbezeichnung des § 6 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 305/2012 treten mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft.
 (3) § 2 Abs. 1 und § 5 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 213/2014 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (4) § 5 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 249/2015 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(5) § 5 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 165/2025 tritt mit 1. September 2025 in Kraft.
