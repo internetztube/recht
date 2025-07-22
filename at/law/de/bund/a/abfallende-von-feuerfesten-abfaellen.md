@@ -37,7 +37,7 @@ language_status: "official"
   - b) nicht einzeln untersucht, sondern mit anderen Stichproben zu einer qualifizierten Stichprobe zusammengefasst wird.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40261307","since":"2024-05-01"} -->
+<!-- {"label":"§ 3","id":"NOR40270816","since":"2025-07-22","amended_by":"BGBl. II Nr. 166/2025"} -->
 
 **Abfallende für feuerfeste Abfälle**
 § 3. (1) Recycling-Refractories müssen die Anforderungen gemäß Anhang 1 erfüllen und verlieren mit der Deklaration auf Basis der Übermittlung eines Beurteilungsnachweises der Erstuntersuchung an die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie einschließlich der Erklärung über die Einhaltung des Vermischungsverbotes gemäß § 15 Abs. 2 AWG 2002 ihre Abfalleigenschaft für die bestimmungsgemäße Verwendung. In den Aufzeichnungen gemäß der Verordnung über Jahresabfallbilanzen (AbfallbilanzV), BGBl. II Nr. 497/2008, in der jeweils geltenden Fassung, ist das Ende der Abfalleigenschaft in Form einer Buchung in ein Produktlager zu dokumentieren. Die Beurteilungsnachweise der Erstuntersuchung müssen elektronisch – soweit eingerichtet im Wege des Registers gemäß § 22 Abs. 1 AWG 2002 – übermittelt werden.
@@ -46,9 +46,9 @@ language_status: "official"
 (4) Recycling-Refractories dürfen nur
 - 1. für die Herstellung von feuerfesten Werkstoffen
   - a) für die Ofenzustellung in der Eisen- und Stahlindustrie, der Nicht-Eisen-Metallindustrie, der Gießereiindustrie, der Glasindustrie, der Keramikindustrie, der Zement-, Kalk- und Gipsindustrie, der Chemieindustrie und
-  - b) in Kokereien
-  - sowie
-- 2. für Ausmauerungen von Feuerungsanlagen und Abfallverbrennungsanlagen
+  - b) in Kokereien,
+- 2. für Ausmauerungen von Feuerungsanlagen und Abfallverbrennungsanlagen sowie
+- 3. als Zuschlagstoff (Schlackenkonditionierer) in Öfen der Eisen- und Stahlindustrie (mit Ausnahme der Produktgruppen 2c und 2g gemäß Anhang 1 Kapitel 3)
 verwendet werden (bestimmungsgemäße Verwendung).
 (5) Der Hersteller von Recycling-Refractories hat diese eindeutig zu bezeichnen. Die Bezeichnung hat gemäß dem Stand der Technik ((bau)technische Eigenschaften, wie zB Hauptbestandteile, Korngröße, Feuchte) zu erfolgen und die Benennung „RCR“ sowie die Zuordnung zur jeweiligen Produktgruppe gemäß Anhang 1 Punkt 3 zu enthalten.
 (6) Der Hersteller von Recycling-Refractories muss der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie bis zum Ablauf des 30. April jedes Jahres die Abnehmer der Recycling-Refractories des vorangegangenen Kalenderjahres elektronisch – soweit eingerichtet im Wege des Registers gemäß § 22 Abs. 1 AWG 2002 – übermitteln.
@@ -64,12 +64,13 @@ verwendet werden (bestimmungsgemäße Verwendung).
 § 4. Für elektronische Übermittlungen sind die durch die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie am EDM-Portal (edm.gv.at) veröffentlichten Spezifikationen und die für die elektronischen Übermittlungen über das Register eingerichteten Anwendungen zu verwenden. Die Verwendung der jeweiligen Anwendung ist nach Ablauf eines Monats nach ihrer Übernahme in den Regelbetrieb verpflichtend. Die Information über die Übernahme in den Regelbetrieb erfolgt am EDM-Portal (edm.gv.at).
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40261309","since":"2024-05-01"} -->
+<!-- {"label":"§ 5","id":"NOR40270817","since":"2025-07-22","amended_by":"BGBl. II Nr. 166/2025"} -->
 
 **Inkrafttreten**
 § 5. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Monatsersten in Kraft, soweit Abs. 2 nicht anderes bestimmt.
-(2) Abweichend von Anhang 1 Punkt 3 dürfen Analysen der Parameter MgO, Al2O3, CaO, SiO2, Cr2O3, C und Fe2O3 bis zum Ablauf des 31. Dezember 2025 durch befugte Fachpersonen oder Fachanstalten durchgeführt werden, die keine dafür akkreditierten Konformitätsbewertungsstellen sind.
+(2) Abweichend von Anhang 1 Punkt 3 dürfen Analysen der Parameter MgO, Al2O3, CaO, SiO2, Cr2O3, C und Fe2O3 bis zum Ablauf des 31. Dezember 2027 durch befugte Fachpersonen oder Fachanstalten durchgeführt werden, die keine dafür akkreditierten Konformitätsbewertungsstellen sind.
 (3) Diese Verordnung ist auf Recycling-Refractories anzuwenden, die vor dem Inkrafttreten dieser Verordnung als Produkte verwendet wurden. Bescheidmäßige Bestimmungen, die dieser Verordnung wiedersprechen, treten mit Inkrafttreten dieser Verordnung außer Kraft.
+(4) § 3 Abs. 4 und § 5 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 166/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40261310","since":"2024-05-01"} -->
