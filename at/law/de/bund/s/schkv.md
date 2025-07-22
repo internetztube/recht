@@ -18,6 +18,12 @@ language_status: "official"
 **Schriftgröße**
 § 1. Die für die Kennzeichnung von Schusswaffen und wesentlichen Bestandteilen von Schusswaffen zu verwendende Schriftgröße hat mindestens 1,6 mm zu betragen. Sind die wesentlichen Bestandteile zu klein, um sie gemäß § 1 SchKG zu kennzeichnen, kann erforderlichenfalls eine kleinere Schriftgröße gewählt werden.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40269317","since":"2025-07-22","amended_by":"BGBl. II Nr. 87/2025"} -->
+
+**Mindesttiefe**
+§ 1a. Die Tiefe der Kennzeichnung von Schusswaffen und wesentlichen Bestandteilen von Schusswaffen hat mindestens 0,0762 mm zu betragen.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40227359","since":"2021-01-01"} -->
 
