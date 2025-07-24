@@ -13,7 +13,7 @@ language_status: "official"
 # Tabak- und Nichtraucherinnen- bzw. Nichtraucherschutzgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40181069","since":"2016-05-21","amended_by":"BGBl. I Nr. 22/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40270515","since":"2025-07-24","amended_by":"BGBl. I Nr. 36/2025"} -->
 
 **Begriffsbestimmungen**
 § 1. Im Sinne dieses Bundesgesetzes gilt als
@@ -49,6 +49,7 @@ language_status: "official"
 - 10. „vermarkten“ die Weitergabe von Tabakerzeugnissen durch die Herstellerin oder den Hersteller bzw. die Importeurin oder den Importeur,
 - 11. „öffentlicher Ort“ jeder Ort, der von einem nicht von vornherein beschränkten Personenkreis ständig oder zu bestimmten Zeiten betreten werden kann einschließlich der nicht ortsfesten Einrichtungen des öffentlichen und privaten Bus-, Schienen-, Flug- und Schiffsverkehrs,
 - 12. „Versandhandel“ (Fernabsatz) Versand und Lieferung von Tabakerzeugnissen und verwandten Erzeugnissen insbesondere durch Herstellerinnen bzw. Hersteller, Importeurinnen bzw. Importeure, Händlerinnen bzw. Händler an Verbraucherinnen bzw. Verbraucher.
+- 13. „erhitztes Tabakerzeugnis“ ein neuartiges Tabakerzeugnis, das erhitzt wird, damit Nikotin und andere Chemikalien freigesetzt werden, die dann von der Nutzerin oder dem Nutzer inhaliert werden, und das je nach seinen Eigenschaften den rauchlosen Tabakerzeugnissen oder den Rauchtabakerzeugnissen zugerechnet wird.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40181083","since":"2017-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
@@ -136,10 +137,10 @@ www.rauchfrei.at“
 (5) Die Bundesministerin oder der Bundesminister für Gesundheit hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen, soweit dies nach Vorgabe eines aufgrund des Art. 10 Abs. 3 der Richtlinie 2014/40/EU erlassenen Rechtsaktes der Europäischen Union erforderlich ist, durch Verordnung Änderungen des Anhanges nach Abs. 1 festzulegen.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40181087","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
+<!-- {"label":"§ 5b","id":"NOR40270516","since":"2025-07-24","amended_by":"BGBl. I Nr. 36/2025"} -->
 
-**Kennzeichnung von Rauchtabakerzeugnissen mit Ausnahme von Zigaretten, von Tabak zum Selbstdrehen und von Tabak für Wasserpfeifen**
-§ 5b. (1) Abweichend von § 5a hat jede Packung und jede Außenverpackung von Rauchtabakerzeugnissen mit Ausnahme von Zigaretten, von Tabak zum Selbstdrehen und von Tabak für Wasserpfeifen zusätzlich zum allgemeinen Warnhinweis gemäß § 5 Abs. 1 einen der textlichen Warnhinweise gemäß dem Anhang zu tragen. Der allgemeine Warnhinweis gemäß § 5 Abs. 1 hat einen Verweis auf das Raucherentwöhnungsangebot des § 5a Abs. 1 Z 2 zu enthalten.
+**Kennzeichnung von Rauchtabakerzeugnissen mit Ausnahme von Zigaretten, von Tabak zum Selbstdrehen, von Tabak für Wasserpfeifen und von erhitzten Tabakerzeugnissen**
+§ 5b. (1) Abweichend von § 5a hat jede Packung und jede Außenverpackung von Rauchtabakerzeugnissen mit Ausnahme von Zigaretten, von Tabak zum Selbstdrehen, von Tabak für Wasserpfeifen und von erhitzten Tabakerzeugnissen zusätzlich zum allgemeinen Warnhinweis gemäß § 5 Abs. 1 einen der textlichen Warnhinweise gemäß dem Anhang zu tragen. Der allgemeine Warnhinweis gemäß § 5 Abs. 1 hat einen Verweis auf das Raucherentwöhnungsangebot des § 5a Abs. 1 Z 2 zu enthalten.
 (2) Der allgemeine Warnhinweis ist auf der am ehesten ins Auge fallenden Fläche der Packung und der Außenverpackung anzubringen.
 (3) Der textliche Warnhinweis hat bei jeder Marke dieser Tabakerzeugnisse in gleicher Anzahl aufzuscheinen und ist auf der nächsten am ehesten ins Auge fallenden Fläche der Packung und der Außenverpackung anzubringen.
 (4) Bei Packungen mit einem Klappdeckel ist die nächste am ehesten ins Auge fallende Fläche jene Fläche, die bei geöffneter Packung sichtbar wird.
@@ -276,7 +277,7 @@ In diesen Studien sind die betreffenden Erzeugnisse unter bestimmungsgemäßer V
 (6) Alle Daten und Informationen, welche gemäß der §§ 8 und 8a gefordert sind, sind in elektronischer Form bereitzustellen. Sowohl die Europäische Kommission als auch jeder Mitgliedstaat haben für Zwecke der Anwendung der Richtlinie 2014/40/EU Zugriff auf diese Daten, wobei die Geschäftsgeheimnisse und vertrauliche Informationen vertraulich zu behandeln sind.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR40181095","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
+<!-- {"label":"§ 8b","id":"NOR40270517","since":"2025-07-24","amended_by":"BGBl. I Nr. 36/2025"} -->
 
 **Inhaltsstoffe**
 § 8b. (1) Das Inverkehrbringen von Tabakerzeugnissen mit charakteristischem Aroma ist verboten. Dies gilt nicht für die Verwendung von Zusatzstoffen, die für die Herstellung von Tabakerzeugnissen wesentlich sind, z. B. Zucker als Ersatz für während des Trocknungsprozesses verlorengegangenem Zucker, sofern diese Stoffe nicht zu einem Erzeugnis mit einem charakteristischen Aroma führen und das Suchtpotential, die Toxizität oder die CMR-Eigenschaften des Tabakerzeugnisses nicht auf signifikante oder messbare Weise erhöhen. Der Europäischen Kommission sind vom Bundesministerium für Gesundheit alle diesbezüglichen Maßnahmen zu melden. Die Bundesministerin bzw. der Bundesminister für Gesundheit hat die Meldungen von Verstößen entgegenzunehmen und die weiteren Maßnahmen festzulegen.
@@ -289,7 +290,7 @@ In diesen Studien sind die betreffenden Erzeugnisse unter bestimmungsgemäßer V
 (3) Wenn Zusatzstoffe in Tabakerzeugnissen in Mengen enthalten sind, welche – gestützt auf wissenschaftliche Erkenntnisse – die toxische und suchterzeugende Wirkung oder die CMR-Eigenschaften eines Tabakerzeugnisses beim Konsum um ein signifikantes oder messbares Maß erhöhen, hat das Bundesministerium für Gesundheit ein Verbot des Inverkehrbringens dieser Tabakerzeugnisse zu verfügen.
 (4) Das Inverkehrbringen von Tabakerzeugnissen, die in einem ihrer Bestandteile Aromastoffe enthalten oder die sonstige technische Merkmale enthalten, mit denen sich der Geruch oder Geschmack der betreffenden Tabakprodukte oder deren Rauchintensität verändern lässt, ist verboten. In Filter, Papier oder Kapseln dürfen weder Nikotin noch Tabak enthalten sein.
 (5) Der Europäischen Kommission sind vom Bundesministerium für Gesundheit alle Maßnahmen im Zusammenhang mit Abs. 3 zu melden.
-(6) Die Abs. 1 und 4 gelten nicht für Tabakprodukte mit Ausnahme von Zigaretten und Tabak zum Selbstdrehen.
+(6) Die Abs. 1 und 4 gelten nicht für Tabakprodukte mit Ausnahme von Zigaretten, Tabak zum Selbstdrehen und erhitzten Tabakerzeugnissen.
 (7) Die Bundesministerin oder der Bundesminister für Gesundheit kann, wenn es zum Schutz der Verbraucherinnen bzw. Verbraucher vor vermeidbaren Gesundheitsschädigungen erforderlich ist, durch Verordnung Höchstmengen
 - – für Zusätze und Hilfsstoffe für die Herstellung von Tabakerzeugnissen,
 - – an Rückständen von Pflanzenschutz- und Vorratsschutzmitteln in Tabakerzeugnissen und
@@ -577,7 +578,7 @@ begeht, sofern die Tat nicht nach anderen Verwaltungsbestimmungen mit strengerer
 (13) § 7 Abs. 2, 4, 5, 6, 8 und 11 in der Fassung BGBl. I Nr. 37/2018 tritt mit 20. Mai 2019 in Kraft. § 10b Abs. 3 Z 1 und Abs. 5 in der Fassung BGBl. I Nr. 37/2018 tritt mit 25. Mai 2018 in Kraft.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40216552","since":"2019-07-24","amended_by":"BGBl. I Nr. 66/2019"} -->
+<!-- {"label":"§ 18","id":"NOR40270518","since":"2025-07-24","amended_by":"BGBl. I Nr. 36/2025"} -->
 
 § 18. (1) Tabakerzeugnisse, die den Bestimmungen der §§ 4a bis 8 und den auf Grund dieser erlassenen Verordnungen nicht entsprechen, dürfen bis 30. September 2003 vermarktet werden.
 (2) In Abweichung zu Abs. 1 dürfen von Zigaretten verschiedene Tabakerzeugnisse, die den Bestimmungen der §§ 4a bis 8 und den auf Grund dieser erlassenen Verordnungen nicht entsprechen, bis 30. September 2004 vermarktet werden.
@@ -606,6 +607,7 @@ sind die §§ 13a, 13b, 13c sowie 14 Abs. 4 und 5 dieses Bundesgesetzes in der F
 ist bis zum 20. Mai 2017 zulässig.
 (14) Bei neuartigen Tabakerzeugnissen hat die Meldung zur Zulassung gemäß § 10a spätestens sechs Monate vor dem beabsichtigten Inverkehrbringen zu erfolgen.
 (15) § 12 Abs. 1 Z 4 tritt mit 1. November 2019 in Kraft. § 13 a und § 13 b Abs. 4 treten mit 31. Oktober 2019 außer Kraft.
+(16) § 1 Z 13, § 5b Abs. 1 samt Überschrift, § 8b Abs. 6, § 18 Abs. 16 sowie § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2025 treten mit dem der Kundmachung folgenden Tag in Kraft. Erhitzte Tabakerzeugnisse, die den §§ 5b Abs. 1 und 8b Abs. 6 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 36/2025 nicht entsprechen und bereits vor Inkrafttreten dieses Bundesgesetzes in Verkehr gebracht wurden, dürfen noch bis zum Ablauf des 31. Mai 2026 verkauft werden.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40200913","since":"2018-04-25","amended_by":"BGBl. I Nr. 13/2018"} -->
@@ -613,9 +615,9 @@ ist bis zum 20. Mai 2017 zulässig.
 § 19. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin bzw. der Bundesminister für Gesundheit, hinsichtlich der §§ 5 Abs. 8, 5a Abs. 4 und 5 und 7a im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen, betraut. Mit der Vollziehung der §§ 2a und 7 ist die Bundesministerin bzw. der Bundesminister für Finanzen betraut. Hinsichtlich der Bestimmungen des § 4 Abs. 2 und 3 hat die Bundesministerin bzw. der Bundesminister für Gesundheit die Zustimmung des Hauptausschusses des Nationalrates einzuholen. Mit der Vollziehung des § 12 Abs. 4 ist die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie betraut.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40181105","since":"2016-05-21","amended_by":"BGBl. I Nr. 22/2016"} -->
+<!-- {"label":"§ 20","id":"NOR40270519","since":"2025-07-24","amended_by":"BGBl. I Nr. 36/2025"} -->
 
-§ 20. Durch dieses Bundesgesetz werden die Richtlinie 2014/40/EU zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Herstellung, die Aufmachung und den Verkauf von Tabakerzeugnissen und verwandten Erzeugnissen und zur Aufhebung der Richtlinie 2001/37/EG, ABl. Nr. L 127 vom 29.04.2014 S. 1, zuletzt geändert durch die Delegierte Richtlinie 2014/109/EU, ABl. Nr. L 360 vom 17.12.2014 S. 22, und die darauf bezugnehmenden Rechtsakte der Europäischen Union umgesetzt.
+§ 20. Durch dieses Bundesgesetz werden die Richtlinie 2014/40/EU zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Herstellung, die Aufmachung und den Verkauf von Tabakerzeugnissen und verwandten Erzeugnissen und zur Aufhebung der Richtlinie 2001/37/EG, ABl. Nr. L 127 vom 29.04.2014 S. 1, geändert durch die Delegierte Richtlinie 2014/109/EU, ABl. Nr. L 360 vom 17.12.2014 S. 22, sowie die Delegierte Richtlinie (EU) 2022/2100, ABl. L 283 vom 3.11.2022 S. 4-6 und die darauf bezugnehmenden Rechtsakte der Europäischen Union umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40181106","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
