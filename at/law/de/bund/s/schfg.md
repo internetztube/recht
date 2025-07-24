@@ -13,7 +13,7 @@ language_status: "official"
 # Schifffahrtsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40240170","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40270546","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
 
 **1. Teil**
 **Allgemeine Bestimmungen**
@@ -21,13 +21,13 @@ language_status: "official"
 § 1. (1) Dieses Bundesgesetz gilt für öffentliche fließende Gewässer (§ 2 des Wasserrechtsgesetzes 1959, BGBl. Nr. 215) sowie für die in der Anlage 1 zu diesem Bundesgesetz angeführten öffentlichen Gewässer und Privatgewässer.
 (2) Dieses Bundesgesetz gilt für sonstige schiffbare Privatgewässer, soweit in den §§ 3 Abs. 2, 45 Abs. 2, 90 Abs. 2, 99 Abs. 2 und 116 Abs. 2 nichts anderes bestimmt ist.
 (3) Der 4. und 7. Teil gelten nach Maßgabe der §§ 74 bzw. 116 Abs. 1 auch für ausländische Binnengewässer.
-(4) Vom 2., 6. und 7. Teil gelten nur die §§ 5 Abs. 8, 6 Abs. 2 bis 8, 26 Abs. 3 und 4, 37 Abs. 1 und 2, 38 Abs. 1 bis 3, 42 Abs. 2 Z 3 und 8, 107, 109 Abs. 7, 118, 125 und 154 Abs. 6 für den Bodensee und den Alten Rhein von seiner Mündung bis zur Straßenbrücke Rheineck-Gaissau sowie für den Neuen Rhein von der Mündung in den Bodensee bis zur Straßenbrücke Hard-Fussach.
+(4) Vom 2., 6. und 7. Teil gelten nur die § 5 Abs. 8, § 6 Abs. 2 bis 9, § 26 Abs. 3 und 4, § 37 Abs. 1 und 2, § 38 Abs. 1 bis 3 und 7a, § 42 Abs. 2 Z 3, 3a und 8, § 107, § 109 Abs. 7, § 118, § 125 sowie § 154 Abs. 6 für den Bodensee und den Alten Rhein von seiner Mündung bis zur Straßenbrücke Rheineck-Gaißau sowie für den Neuen Rhein von der Mündung in den Bodensee bis zur Straßenbrücke Hard-Fußach .
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40240193","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40270547","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
 
 **Begriffsbestimmungen**
-§ 2. Im Sinne dieses Bundesgesetzes gelten als
+§ 2. (1) Im Sinne dieses Bundesgesetzes gelten als
 - 1. „Fahrzeuge“: Binnenschiffe einschließlich Kleinfahrzeuge, Fahrgastschiffe, Sportfahrzeuge und Fähren sowie schwimmende Geräte und Seeschiffe (§ 2 Z 2 des Seeschifffahrtsgesetzes – SeeSchFG, BGBl. Nr. 174/1981 in der geltenden Fassung);
 - 2. „Fahrgastschiffe“: Fahrzeuge, die zur Beförderung von mehr als zwölf Fahrgästen zugelassen sind;
 - 3. „Kleinfahrzeuge“: Fahrzeuge, deren Länge gemessen am Schiffskörper, weniger als 20 m beträgt, ausgenommen Fahrgastschiffe;
@@ -91,6 +91,13 @@ Schwimmkörper mit weniger als 4 m Länge, der mit einem Verbrennungsmotor mit S
   - c) auf dem terrestrische Navigation erforderlich ist oder
   - d) für den für die Navigation Schiffsausrüstung benötigt wird, deren Bedienung besondere Kenntnisse erfordert.
 - 48. „Simulator“: ein Fahrsimulator oder Radarsimulator im Sinne des Anhangs III der delegierten Richtlinie (EU) 2020/12.
+(2) Für dieses Bundesgesetz gelten weiters folgende Begriffsbestimmungen:
+- 1. „Genehmigungsentscheidung“: die nach nationalem Recht und nationalem Verwaltungsrecht von einer Behörde oder mehreren Behörden eines Mitgliedstaats mit Ausnahme von Stellen, die für verwaltungsrechtliche oder gerichtliche Rechtsbehelfe zuständig sind, gleichzeitig oder nacheinander getroffene Entscheidung oder Reihe von Entscheidungen — auch verwaltungsrechtlicher Natur — entsprechend der Richtlinie (EU) 2021/1187 mit dem Abspruch darüber, ob ein Vorhabenträger berechtigt ist, das Vorhaben auf dem betreffenden geografisch abgegrenzten Gebiet durchzuführen, unbeschadet etwaiger Entscheidungen, die im Zusammenhang mit einem verwaltungsrechtlichen oder gerichtlichen Rechtsbehelfsverfahren getroffen werden.
+- 2. „Genehmigungsverfahren“: jedes Verfahren, das im Zusammenhang mit einem einzelnen Vorhaben, das in den Anwendungsbereich der Richtlinie (EU) 2021/1187 fällt, durchgeführt werden muss, um die Genehmigungsentscheidung zu erhalten, die von der Behörde oder von mehreren Behörden eines Mitgliedstaats nach Unions- oder nationalem Recht verlangt wird, mit Ausnahme der Flächennutzungs- und Bauleitplanung, der Verfahren zur Vergabe eines öffentlichen Auftrags sowie der Schritte, die auf strategischer Ebene unternommen wurden und sich nicht auf ein bestimmtes Vorhaben beziehen, wie strategische Umweltprüfungen, Planung des öffentlichen Haushalts oder einzelstaatliche oder regionale Verkehrspläne.
+- 3. „Vorhaben im Anwendungsbereich Richtlinie (EU) 2021/1187“: ein Entwurf im Anwendungsbereich der Richtlinie (EU) 2021/1187 für den Bau, die Anpassung oder die Änderung eines festgelegten Abschnitts der Verkehrsinfrastruktur, der bzw. die auf die Verbesserung der Kapazität, Sicherheit und Effizienz dieser Infrastruktur entsprechend der Richtlinie (EU) 2021/1187 abzielt und für dessen bzw. deren Durchführung eine Genehmigungsentscheidung erforderlich ist.
+- 4. „Grenzüberschreitendes Vorhaben im Anwendungsbereich der Richtlinie 2021/1187/EU“: ein Vorhaben entsprechend der Richtlinie (EU) 2021/1187, das einen grenzüberschreitenden Abschnitt zwischen zwei oder mehr Mitgliedstaaten umfasst.
+- 5. „Vorhabenträger im Anwendungsbereich der Richtlinie 2021/1187/EU“: die Person, die eine Genehmigung für die Durchführung eines Vorhabens entsprechend der Richtlinie (EU) 2021/1187 beantragt, oder die Behörde, die ein solches Vorhaben anstößt.
+- 6. „Benannte Behörde“: die Behörde, die entsprechend der Richtlinie (EU) 2021/1187 die Anlaufstelle für den Vorhabenträger im Anwendungsbereich der Richtlinie (EU) 2021/1187 ist und die effiziente und strukturierte Durchführung der Genehmigungsverfahren gemäß der Richtlinie (EU) 2021/1187 erleichtert. Sie überwacht den Zeitrahmen des Genehmigungsverfahrens und dokumentiert insbesondere jegliche Verlängerung der Frist gemäß Art. 5 Abs. 4 der Richtlinie (EU) 2021/1187, sie ist die Anlaufstelle für leicht zugängliche Informationen für den Vorhabenträger und für andere an dem Verfahren beteiligte einschlägige Behörden und gibt dem Vorhabenträger - sofern von ihm beantragt – Orientierungshilfe bezüglich der Vorlage sämtlicher einschlägiger Informationen und Unterlagen, einschließlich aller Bewilligungen, die für die Genehmigungsentscheidung eingeholt und vorgelegt werden müssen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40104728","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
@@ -109,6 +116,27 @@ Schwimmkörper mit weniger als 4 m Länge, der mit einem Verbrennungsmotor mit S
 **Benützung der Gewässer durch die Schifffahrt**
 § 4. (1) Die Schifffahrt auf öffentlichen Gewässern ist unter Beachtung der gesetzlichen Vorschriften jedem gestattet.
 (2) Über die Ausübung der Schifffahrt auf Privatgewässern entscheiden die über diese Gewässer Verfügungsberechtigten.
+
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40270562","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
+
+**Kontrollregister**
+§ 4a. (1) Bei der Bundesministerin bzw. dem Bundesminister für Innovation, Mobilität und Infrastruktur wird ein Kontrollregister eingerichtet, das der Vollziehung der schifffahrtspolizeilichen Aufgaben der gemäß § 38 Abs. 2 Z 1 und Abs. 8 zuständigen Organe, sowie den gemäß Abs. 7 ermächtigten Organen des öffentlichen Sicherheitsdienstes dient. Hierbei kann sich die Bundesministerin bzw. der Bundesminister für Innovation, Mobilität und Infrastruktur auch der Bundesrechenzentrum GmbH als Auftragsverarbeiterin nach Art. 4 Z 8 DSGVO bedienen, wenn sie bzw. er davon Gebrauch macht, gilt dies als gesetzlich übertragene Aufgabe im Sinne des § 2 Abs. 6 des Bundesgesetzes über die Bundesrechenzentrum GmbH, BGBl. Nr. 757/1996.
+(2) Im Rahmen dieses Registers werden folgende Daten in Erfüllung der gesetzlichen Aufgaben gemäß § 38 Abs. 1
+- 1. in jedem Fall verarbeitet:
+  - a) das eintragende Kontrollorgan sowie die zugehörige Organisationseinheit;
+  - b) Kennzeichen, Fahrzeugtyp und Namen des kontrollierten Fahrzeuges bzw. Verbandes;
+  - c) Datum, Zeit und Ort der erfolgten Kontrolle und Kontrollergebnis;
+- 2. im Falle von Beanstandungen oder Havarien zusätzlich verarbeitet:
+  - a) Name, Geburtsdatum, Geburtsort, Staatsangehörigkeit, Arbeitgeber bzw. Arbeitgeberin (bei Besatzungsmitgliedern), Befähigungszeugnisse sowie Funktion der überprüften Person, Zustelladresse, sowie falls bekannt gegeben Email-Adresse und Telefonnummer der überprüften Person;
+  - b) Schiffsurkunden, Besatzungs- und Ladungsdokumente;
+  - c) Niederschrift;
+  - d) Beanstandungen;
+  - e) Schadensdokumentation;
+  - f) Behördliche Maßnahmen.
+(3) Dem Bundesminister bzw. der Bundesministerin für Innovation, Mobilität und Infrastruktur sowie dessen bzw. deren gemäß § 38 Abs. 2 Z 1 und Abs. 8 zuständigen Organen und dem Bundesminister bzw. der Bundesministerin für Inneres sowie dessen bzw. deren gemäß § 38 Abs. 7 zuständigen Organen ist im Rahmen ihrer gesetzlichen Aufgaben der Zugriff auf die in dem Register befindlichen Daten zu gewähren.
+(4) Die im Register verarbeiteten Daten sind von dem Bundesminister bzw. der Bundesministerin für Innovation, Mobilität und Infrastruktur im Einzelfall auf Anfrage an die Zollbehörden, die Finanzpolizei, die Wasserrechtsbehörde und an das Arbeitsinspektorat zu übermitteln soweit diese Daten zur Wahrnehmung der ihnen übertragenen Aufgaben eine wesentliche Voraussetzung bilden.
+(5) Die im Register verarbeiteten Daten sind nach drei Jahren zu löschen., personenbezogene Daten sind darüber hinaus jedenfalls nach Mitteilung über das Ableben der betroffenen Person zu löschen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40240172","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
@@ -511,7 +539,7 @@ bestimmt; sie dienen nicht dem öffentlichen Verkehr.
 (6) Für Betrauungen gemäß § 41 Abs. 1 Z 6 ist der Landeshauptmann zuständig.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40208840","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
+<!-- {"label":"§ 38","id":"NOR40270548","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
 
 **Organe der Schifffahrtspolizei**
 § 38. (1) Schifffahrtspolizeiliche Aufgaben sind:
@@ -529,7 +557,7 @@ bestimmt; sie dienen nicht dem öffentlichen Verkehr.
 (7) Durch Verordnung können für Wasserstraßen außer den Organen der Schifffahrtsaufsicht auch Organe des öffentlichen Sicherheitsdienstes, Zollorgane, Angehörige des Bundesheeres oder der Heeresverwaltung sowie Bedienstete der Bundeswasserstraßenverwaltung mit bestimmten schifffahrtspolizeilichen Aufgaben betraut werden, sofern dies im Interesse der Zweckmäßigkeit und der Kostenersparnis gelegen ist und die Betrauten nach Art ihrer Ausbildung und Verwendung für die ihnen zu übertragenden Aufgaben geeignet sind. Die Betrauten sind berechtigt, Anordnungen gemäß Abs. 3 im Rahmen der ihnen übertragenen Aufgaben zu erteilen. Durch Verordnung ist eine besondere Kennzeichnung der betrauten Personen bzw. der von ihnen verwendeten Fahrzeuge festzulegen.
 (8) Ein mit der schifffahrtspolizeilichen Verkehrsregelung bei den Schleusen der Staustufen auf der Wasserstraße Donau (Schleusenaufsicht) bundesgesetzlich betrautes Unternehmen darf zur Schleusenaufsicht nur Bedienstete verwenden, die
 - 1. Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind (EWR-Staatsangehörige);
-- 2. die erforderliche geistige und körperliche Eignung und die persönliche Verlässlichkeit für die Führung eines Fahrzeugs bis zu 10 m Länge gemäß § 124 Abs. 2 besitzen;
+- 2. die erforderliche geistige und körperliche Eignung für die Führung eines Fahrzeugs bis zu 10 m Länge gemäß § 147 Abs. 2 besitzen;
 - 3. in den technischen Grundlagen der Schleusenanlagen sowie in der Handhabung der Bedienungs- und Signalisierungseinrichtungen unterwiesen wurden und die erforderlichen Kenntnisse und Fähigkeiten durch eine Prüfung nachgewiesen haben;
 - 4. mit den die Schifffahrt und die Reinhaltung der Gewässer betreffenden Verwaltungsvorschriften, soweit sie für die Ausübung ihres Dienstes in Betracht kommen, vertraut sind und dies durch eine behördliche Prüfung nachgewiesen haben.
 Die Bediensteten sind vom Bundesminister für Verkehr, Innovation und Technologie nach gemäß Z 3 und 4 bestandener Prüfung zu bestellen, auf ihre Dienstpflichten zu vereidigen und mit Dienstausweis und Dienstabzeichen zu versehen.
@@ -545,17 +573,17 @@ Die Bediensteten sind vom Bundesminister für Verkehr, Innovation und Technologi
 (2) Durch Verordnung sind nähere Bestimmungen über die Kostentragung gemäß Abs. 1 zu erlassen, insbesondere über Art und Umfang der zu tragenden Kosten, den Zeitpunkt der Fälligkeit und die Form der Kostentragung.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40208841","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
+<!-- {"label":"§ 40","id":"NOR40270549","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
 
-**Hafenmeister**
-§ 40. (1) Wenn es in einem öffentlichen Hafen die Sicherheit, Flüssigkeit und Ordnung der Schifffahrt, der besondere Umfang des Schiffsverkehrs oder die Vermeidung von Verunreinigungen der Gewässer durch die Schifffahrt erfordern, kann zur Entlastung der in § 38 Abs. 2 genannten Organe durch Verordnung bestimmt werden, daß geeignete Bedienstete der die Verwaltung des Hafens ausübenden Stelle mit der Überwachung der für die Schifffahrt im Bereich des Hafens geltenden Verwaltungsvorschriften betraut werden und Anordnungen gemäß § 38 Abs. 3 erteilen können (Hafenmeister).
-(2) Hafenmeister sind Hilfsorgane der in § 38 Abs. 2 genannten Organe und in Ausübung ihrer schifffahrtspolizeilichen Aufgaben an deren Weisungen gebunden.
-(3) Hafenmeister können nur Personen sein, die
-- 1. Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind (EWR-Staatsangehöriger);
-- 2. die erforderliche geistige und körperliche Eignung (§ 124 Abs. 2 Z 2) und die persönliche Verläßlichkeit (§ 124 Abs. 2 Z 3) besitzen;
+**Hafenmeister bzw. Hafenmeisterin**
+§ 40. (1) Wenn es in einem öffentlichen Hafen die Sicherheit, Flüssigkeit und Ordnung der Schifffahrt, der besondere Umfang des Schiffsverkehrs oder die Vermeidung von Verunreinigungen der Gewässer durch die Schifffahrt erfordern, kann zur Entlastung der in § 38 Abs. 2 genannten Organe durch Verordnung bestimmt werden, dass geeignete Bedienstete der die Verwaltung des Hafens ausübenden Stelle mit der Überwachung der für die Schifffahrt im Bereich des Hafens geltenden Verwaltungsvorschriften betraut werden und Anordnungen gemäß § 38 Abs. 3 erteilen können (Hafenmeister bzw. Hafenmeisterin).
+(2) Hafenmeister bzw. Hafenmeisterinnen sind Hilfsorgane der in § 38 Abs. 2 genannten Organe und in Ausübung ihrer schifffahrtspolizeilichen Aufgaben an deren Weisungen gebunden.
+(3) Hafenmeister bzw. Hafenmeisterinnen können nur Personen sein, die
+- 1. Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind (EWRStaatsangehöriger);
+- 2. die erforderliche geistige und körperliche Eignung (§ 147 Abs. 2) besitzen;
 - 3. mit den die Schifffahrt und die Reinhaltung der Gewässer betreffenden Verwaltungsvorschriften, soweit sie für die Ausübung ihres Dienstes in Betracht kommen, vertraut sind und dies durch eine Prüfung nachgewiesen haben;
-- 4. Inhaber eines Befähigungsausweises gemäß § 119 Abs. 2, der zur selbständigen Führung von Fahrzeugen mit einer Länge von mehr als 10 m berechtigt, für das betreffende Gewässer, an dem der Hafen liegt, sind.
-(4) Hafenmeister sind von der Behörde zu prüfen (Abs. 3 Z 3), nach bestandener Prüfung zu bestellen, auf ihre Dienstpflichten zu vereidigen und mit Dienstausweis und Dienstabzeichen zu versehen.
+- 4. Inhaber bzw. Inhaberinnen eines Befähigungsausweises gemäß § 117, der zur selbständigen Führung von Fahrzeugen mit einer Länge von mehr als 10 m berechtigt, für das betreffende Gewässer, an dem der Hafen liegt, sind.
+(4) Hafenmeister bzw. Hafenmeisterinnen sind von der Behörde zu prüfen (Abs. 3 Z 3), nach bestandener Prüfung zu bestellen, auf ihre Dienstpflichten zu vereidigen und mit Dienstausweis und Dienstabzeichen zu versehen.
 (5) Durch Verordnung sind Vorschriften über die Überprüfung der Voraussetzungen des Abs. 3, die Bestellung und Abberufung, den Dienstausweis und das Dienstabzeichen zu erlassen.
 
 ## § 41
@@ -573,7 +601,7 @@ Die Bediensteten sind vom Bundesminister für Verkehr, Innovation und Technologi
 (3) Betraute Personen sind Hilfsorgane der in § 38 Abs. 2 genannten Organe und in Ausübung ihrer schifffahrtspolizeilichen Aufgaben an deren Weisungen gebunden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40240190","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 42","id":"NOR40270550","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
 
 **8. Hauptstück**
 **Schlußbestimmungen**
@@ -616,9 +644,9 @@ Die Bediensteten sind vom Bundesminister für Verkehr, Innovation und Technologi
 - 4. gegen die Vorschriften des § 12 Abs. 2 verstößt,
 - 5. als Schiffsführer gefährliche Güter ohne entsprechende geistige und körperliche Eignung oder ohne entsprechende Befähigung befördert (§§ 5 Abs. 2 und 6 Abs. 1) oder
 - 6. als Schiffsführer beim Transport gefährlicher Güter bei Vorliegen der Voraussetzungen des § 6 sich nicht einer Untersuchung der Atemluft auf Alkoholgehalt unterzieht, sich nicht einem Arzt vorführen läßt oder sich nicht der ärztlichen Untersuchung hinsichtlich einer Beeinträchtigung seiner geistigen oder körperlichen Eignung unterzieht (§ 6 Abs. 2 und 4).
-(4) Organe der Schifffahrtsaufsicht sind ermächtigt, mit Organstrafverfügungen gemäß § 50 Abs. 1 VStG Geldstrafen einzuheben oder gemäß § 50 Abs. 2 VStG an Stelle der Einhebung eines Geldbetrages einen zur postalischen Einzahlung des Strafbetrages geeigneten Beleg dem Täter zu übergeben oder, wenn dieser am Tatort nicht anwesend ist, zu hinterlassen. Die Ermächtigung ist vom Bundesminister für Verkehr, Innovation und Technologie in den Dienstausweis einzutragen; eine Urkunde gemäß § 50 Abs. 3 VStG ist nicht erforderlich. Der Dienstausweis ist auf Verlangen des Beanstandeten vorzuweisen.
-(5) Der für Verwaltungsübertretungen gemäß Abs. 1 und 2 sowie gemäß §§ 72, 97, 114 und 138 dieses Bundesgesetzes durch Organstrafverfügung einzuhebende Höchstbetrag sowie einheitliche Strafbeträge für bestimmte Verwaltungsübertretungen sind durch Verordnung festzulegen.
-(6) Die durch Organstrafverfügung eingehobenen Geldbeträge fließen der Gebietskörperschaft zu, die den Amtsaufwand der für schifffahrtspolizeiliche Aufgaben zuständigen Behörde (§ 37 Abs. 1) zu tragen hat.
+(4) Organe der Schifffahrtsaufsicht sind ermächtigt, mit Organstrafverfügungen gemäß § 50 Abs. 1 VStG Geldstrafen einzuheben oder gemäß § 50 Abs. 2 VStG an Stelle der Einhebung eines Geldbetrages einen zur postalischen Einzahlung des Strafbetrages geeigneten Beleg dem bzw. der Beanstandeten zu übergeben oder, wenn dieser am Tatort nicht anwesend ist, zu hinterlassen. Die Ermächtigung ist vom Bundesminister bzw. der Bundesministerin für Innovation, Mobilität und Infrastruktur in den Dienstausweis einzutragen; eine Urkunde gemäß § 50 Abs. 3 VStG ist nicht erforderlich. Der Dienstausweis ist auf Verlangen des bzw. der Beanstandeten vorzuweisen.
+(5) Der für Verwaltungsübertretungen gemäß Abs. 1 und 2 sowie gemäß §§ 72, 97, 114 und 155 dieses Bundesgesetzes durch Organstrafverfügung und vorläufiger Sicherheit einzuhebende Höchstbetrag sowie einheitliche Strafbeträge für bestimmte Verwaltungsübertretungen sind durch Verordnung festzulegen.
+(6) Die durch Organstrafverfügung eingehobenen Geldbeträge fließen der Gebietskörperschaft zu, die den Amtsaufwand der für schifffahrtspolizeiliche Aufgaben zuständigen Behörde (§ 37 Abs. 1) zu tragen hat, sofern dies der Bund ist, kommen die Geldbeträge dem Bundesministerium für Innovation, Mobilität und Infrastruktur zu.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40104760","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
@@ -665,6 +693,24 @@ Die Bediensteten sind vom Bundesminister für Verkehr, Innovation und Technologi
 (3) Maßnahmen zur Instandhaltung oder Instandsetzung der Anlage, auch wenn damit eine Verbesserung vorhandener Einrichtungen verbunden ist, gelten nicht als wesentliche Änderung.
 (4) Ohne Bewilligung errichtete Schifffahrtsanlagen oder Anlagen gemäß § 66 sind unbeschadet der Bestimmung des § 72 Abs. 2 Z 1 zu entfernen; die Kosten der Entfernung sind vom Verfügungsberechtigten zu tragen.
 
+## § 47a
+<!-- {"label":"§ 47a","id":"NOR40270563","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
+
+**Priorisierung von Vorhaben**
+§ 47a. (1) Der Vorhabenträger zeigt der benannten Behörde das Vorhaben an. Die Anzeige des Vorhabens durch den Vorhabenträger stellt den Beginn des Genehmigungsverfahrens dar.
+(2) Verfahren über Vorhaben des Art. 1 Abs. 1 lit. a und b der Richtlinie (EU) 2021/1187 über die Straffung von Maßnahmen zur rascheren Verwirklichung des transeuropäischen Verkehrsnetzes (TENV) sind von der Behörde prioritär zu behandeln und es ist für eine effiziente Durchführung Sorge zu tragen.
+(3) Bei grenzüberschreitenden Vorhaben gemäß der Richtlinie (EU) 2021/1187 hat die benannte Behörde mit den benannten Behörden der betroffenen Mitgliedstaaten zusammenzuarbeiten.
+
+## § 47b
+<!-- {"label":"§ 47b","id":"NOR40270564","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
+
+**Informationsrechte**
+§ 47b. (1) Die benannte Behörde hat die Vorhabenträger als Anleitung für die Anzeige von Vorhaben über Anfrage allgemeine, verkehrsträgerspezifisch angepasste Informationen sowie Informationen über die Bewilligungen, die für die Durchführung eines Vorhabens erforderlich sein können, zu geben. Diese Informationen können insbesondere durch digitale Informationsportale (Website der benannten Behörde) zur Verfügung gestellt werden.
+(2) Diese Informationen enthalten für jede Bewilligung Folgendes:
+- 1. allgemeine Informationen über den Umfang und den Detaillierungsgrad der Angaben, die vom Vorhabenträger einzureichen sind;
+- 2. geltende Fristen und
+- 3. die Einzelheiten der Behörden und Interessenträger, die üblicherweise an den mit den verschiedenen Bewilligungen verknüpften Konsultationen beteiligt sind.
+
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40104764","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
 
@@ -676,6 +722,12 @@ Die Bediensteten sind vom Bundesminister für Verkehr, Innovation und Technologi
 - 4. die Angabe der nach diesem Teil zulässigen Zwangsrechte, deren Anwendung erforderlich werden könnte, unter Angabe der Eigentümer der betroffenen Liegenschaften und der sonstigen Berechtigten;
 - 5. Angaben über eine zum Zeitpunkt der Antragstellung allenfalls bereits vorliegende Bewilligung nach dem Wasserrechtsgesetz 1959;
 - 6. die Angabe, ob die Anlage eine öffentliche oder eine private Schifffahrtsanlage sein soll.
+
+## § 48a
+<!-- {"label":"§ 48a","id":"NOR40270565","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
+
+**Reife von Vorhaben im Sinne der Richtlinie (EU) 2021/1187**
+§ 48a. Bei Vorhaben im Sinne der Richtlinie (EU) 2021/1187 ist gemäß Art. 6 Abs. 2 der Richtlinie (EU) 2021/1187 der Genehmigungsantrag spätestens vier Monate nach Antragstellung zurückzuweisen, wenn aufgrund offensichtlicher und schwerwiegender Mängel der Unterlagen keine erforderliche Reife des Vorhabens vorliegt und der Projektwerber bzw. die Projektwerberin diese Mängel nicht gemäß § 13 Abs. 3 AVG innerhalb einer angemessenen Frist behoben hat.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40240191","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
@@ -707,6 +759,22 @@ Die Bediensteten sind vom Bundesminister für Verkehr, Innovation und Technologi
 (7) Auf Wasserstraßen darf die Bewilligung zur Errichtung von Schifffahrtsanlagen für den gewerbsmäßigen Umschlag unbeschadet des Abs. 1 nur erteilt werden, wenn hiefür ein volkswirtschaftliches Interesse besteht; dabei ist auf die gesetzlich vorgesehenen Pflichten bereits bewilligter öffentlicher Häfen Bedacht zu nehmen. Eine Ausfertigung der Bewilligung ist der Bundesanstalt Statistik Österreich zuzustellen.
 (8) Im Verfahren hinsichtlich Schifffahrtsanlagen an Wasserstraßen, ausgenommen in die Landesvollziehung fallende, ist zur Gewährleistung der Erfordernisse der Schifffahrt (Abs. 4) der örtlich zuständigen Schifffahrtsaufsicht Gelegenheit zur Stellungnahme zu geben.
 (9) Ist der Bewilligungsinhaber auch Eigentümer der Schifffahrtsanlage, so geht im Falle der Übertragung des Eigentums die Bewilligung auf den neuen Eigentümer über. Die Übertragung ist vom neuen Bewilligungsinhaber der Behörde binnen zwei Wochen ab Eigentumsübergang anzuzeigen.
+
+## § 49a
+<!-- {"label":"§ 49a","id":"NOR40270566","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
+
+**Entscheidungen zu Vorhaben im Sinne der Richtlinie (EU) 2021/1187**
+§ 49a. (1) Bei Vorhaben gemäß der Richtlinie (EU) 2021/1187 kann in hinreichend begründeten Fällen eine angemessene Verlängerung der Entscheidungsfrist gemäß Art. 5 Abs. 4 der Richtlinie (EU) 2021/1187 gewährt werden.
+(2) Wird die in Art. 5 Abs. 1 der Richtlinie (EU) 2021/1187 genannte Frist nicht eingehalten, so sind die betreffenden europäischen Koordinatoren, auf deren Ersuchen hin über die Maßnahmen, die ergriffen wurden, oder über die Maßnahmen, die ergriffen werden wollen, zu unterrichten, um den Abschluss des Genehmigungsverfahrens mit möglichst geringer Verzögerung zu ermöglichen.
+(3) Die Entscheidungen über ein Vorhaben im Sinne der Richtlinie (EU) 2021/1187 ist der benannten Behörde zur Kenntnis zu bringen.
+
+## § 49b
+<!-- {"label":"§ 49b","id":"NOR40270567","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
+
+**Koordinierung grenzüberschreitender Genehmigungsverfahren im Zusammenhang mit der Richtlinie (EU) 2021/1187**
+§ 49b. (1) Bei Vorhaben im Sinne der Richtlinie (EU) 2021/1187, die zwei oder mehr Mitgliedstaaten betreffen, hat die benannte Behörde mit den benannten Behörden der ebenso betroffenen Mitgliedstaaten zusammenzuarbeiten, um die Zeitpläne zu koordinieren und einen gemeinsamen Zeitplan für das Genehmigungsverfahren zu vereinbaren.
+(2) Den gemäß Art. 45 der Verordnung (EU) 1315/2013 benannten europäischen Koordinatoren sind Informationen über die Genehmigungsverfahren zu übermitteln, sodass die europäischen Koordinatoren die Kontakte zwischen den benannten Behörden im Rahmen der Genehmigungsverfahren für Vorhaben, die zwei oder mehr Mitgliedstaaten betreffen, erleichtern können.
+(3) Wird die in Art. 5 Abs. 1 Richtlinie (EU) 2021/1187 genannte Frist nicht eingehalten, so sind die betreffenden europäischen Koordinatoren zu informieren und auf deren Ersuchen hin auch über die Maßnahmen, die ergriffen wurden bzw. werden, um den Abschluss des Genehmigungsverfahrens mit möglichst geringer Verzögerung zu ermöglichen, zu informieren.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12158408","since":"1997-07-01"} -->
@@ -793,7 +861,7 @@ werden.
 (3) Umschlagsanlagen für flüssige gefährliche Güter als Massengut, deren Flammpunkt unter 60°C liegt, dürfen außerhalb von Häfen nur dann neu errichtet oder wesentlich geändert werden und frühere derartige Anlagen dürfen nur dann wieder verwendet werden, wenn der Antragsteller nachweist, dass bei einem Austritt dieser Güter während des Umschlags keine zündfähigen Gaswolken entstehen können, die durch vorbeifahrende Fahrzeuge zur Explosion gebracht werden könnten. Durch Verordnung sind unter Berücksichtigung des Stands der Technik und der internationalen Vorschriften für die Beförderung gefährlicher Güter nähere Bestimmungen hinsichtlich der für den Nachweis zu berücksichtigenden Schadensfälle und sonstiger Rahmenbedingungen zu erlassen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40104771","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 58","id":"NOR40270551","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
 
 **Ausgestaltung, Betrieb, Benützung und Erhaltung von Schifffahrtsanlagen**
 § 58. (1) Schifffahrtsanlagen sind in einem der Bewilligung entsprechenden Zustand zu erhalten und so zu betreiben, daß die Erfordernisse des § 49 Abs. 1 gewährleistet sind.
@@ -807,7 +875,8 @@ werden.
 (9) Organe gemäß §§ 38 Abs. 2 und 40 sind ermächtigt, im Einzelfall bei öffentlichen Schifffahrtsanlagen Ausnahmen vom Betretungsverbot des Abs. 8 zu gestatten, insbesondere zum Besuch der Schiffsbesatzungen durch Angehörige oder zur Besichtigung von Schleusen oder Häfen unter der Aufsicht sachkundiger Personen, wenn dadurch weder der Betrieb der Anlage behindert noch die Sicherheit von Personen beeinträchtigt wird.
 (10) Außer im Notfall oder zur Hilfeleistung ist es anderen Personen als dem Bewilligungsinhaber oder einem von ihm Beauftragten verboten, die Festmacheeinrichtungen von Schifffahrtsanlagen zu lösen.
 (11) Die Beschädigung, Verunreinigung oder unbefugte Bedienung öffentlicher Schifffahrtsanlagen oder ihrer Einrichtungen sowie die Beeinträchtigung ihres Gebrauches sind verboten.
-(12) Durch Verordnung sind unter Bedachtnahme auf die Erfordernisse der Abs. 1 bis 11, des § 49 Abs. 1 sowie auf den jeweiligen Stand der Technik Bestimmungen über Verwendungszweck, Bauart, Mindestmaße, Festigkeit, Ausgestaltung und Einrichtung, Kennzeichnung, Betrieb und Benützung bestimmter Arten von Schifffahrtsanlagen, wie Länden, Häfen, Umschlagsanlagen, schwimmende Anlagen für die Lagerung gefährlicher Güter, Versorgungsanlagen, Anlagen für den Fahrgastverkehr, Fähranlagen sowie Schleusen, zu erlassen. Dabei können im Interesse der Zweckmäßigkeit und Kostenersparnis diesbezügliche ÖNORMEN (Normengesetz 1971, BGBl. Nr. 240) und elektrotechnische Sicherheitsvorschriften (Elektrotechnikgesetz 1992, BGBl. Nr. 106/1993) ganz oder teilweise für verbindlich erklärt werden.
+(12) Durch Verordnung sind unter Bedachtnahme auf die Erfordernisse der Abs. 1 bis 11, des § 49 Abs. 1 sowie auf den jeweiligen Stand der Technik Bestimmungen über Verwendungszweck, Bauart, Mindestmaße, Festigkeit, Ausgestaltung und Einrichtung, Kennzeichnung, Betrieb und Benützung bestimmter Arten von Schifffahrtsanlagen, wie Länden, Häfen, Umschlagsanlagen, schwimmende Anlagen für die Lagerung gefährlicher Güter, Versorgungsanlagen, Anlagen für den Fahrgastverkehr, Landstromanlagen, Fähranlagen sowie Schleusen, zu erlassen. Dabei können im Interesse der Zweckmäßigkeit und Kostenersparnis diesbezügliche ÖNORMEN (Normengesetz 1971, BGBl. Nr. 240) und elektrotechnische Sicherheitsvorschriften (Elektrotechnikgesetz 1992, BGBl. Nr. 106/1993) ganz oder teilweise für verbindlich erklärt werden.
+(12a) Unbeschadet Abs. 12 kann durch Verordnung festgelegt werden, dass bei Neuerrichtung eines Hafens oder eines Teiles desselben dieser dafür ausgelegt werden muss, dass er vorzugsweise und nach Maßgabe des Standes der Technik auch von Fahrzeugen genutzt werden kann, die aufgrund ihres Antriebes (insbesondere Elektro- oder Wasserstoffantrieb) einen CO2Emissionswert von 0 g/km aufweisen.
 (13) In der Verordnung gemäß Abs. 12 können Erleichterungen hinsichtlich der Ausstattung von Schifffahrtsanlagen mit Anlagen zur Aufnahme von bestimmten Abfällen sowie hinsichtlich der Verpflichtung des Anlagenbetreibers zur deren Übernahme und Entsorgung für den Fall vorgesehen werden, dass sich der Betreiber der Anlage nachweislich an einem übergreifenden System zur Erfassung derartiger Abfälle auf österreichischen Wasserstraßen beteiligt; diese Erleichterungen dürfen nicht zu einem gänzlichen Entfall diesbezüglicher Anlagen in der Schifffahrtsanlage führen.
 
 ## § 59
@@ -938,7 +1007,7 @@ werden.
 - 5. das Entstehen des Entgeltanspruches und den Zeitpunkt der Fälligkeit der Hafenentgelte.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40151211","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
+<!-- {"label":"§ 71","id":"NOR40270552","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
 
 **7. Hauptstück**
 **Behörden und Organe**
@@ -948,15 +1017,17 @@ werden.
 (3) Für die Erlassung von Verordnungen nach diesem Teil ist der Bundesminister für Verkehr, Innovation und Technologie zuständig, sofern in Abs. 4 nichts anderes bestimmt ist.
 (4) Für die Erlassung von Verordnungen gemäß § 53 Abs. 4 ist hinsichtlich der Wasserstraßen, ausgenommen in die Landesvollziehung fallende, derjenigen Teile der Donau, die nicht Wasserstraßen sind, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer der Landeshauptmann, hinsichtlich der übrigen Gewässer die Landesregierung zuständig.
 (5) Die Überwachung der Einhaltung der Bestimmungen dieses Teiles und der auf Grund dieses Teiles erlassenen Verordnungen obliegt den im § 38 Abs. 2 bestimmten Organen.
+(6) Die Bundesministerin bzw. der Bundesminister für Innovation, Mobilität und Infrastruktur ist benannte Behörde iSd Art. 4 der Richtlinie (EU) 2021/1187, dieser obliegen die Aufgaben nach dem Art. 4 und des Art. 7 dieser Richtlinie.
 
 ## § 71a
-<!-- {"label":"§ 71a","id":"NOR40170223","since":"2015-05-28","amended_by":"BGBl. I Nr. 61/2015"} -->
+<!-- {"label":"§ 71a","id":"NOR40270568","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
 
 **Außergerichtliche Streitbeilegung betreffend Fahrgastanlagen**
-§ 71a. (1) Unbeschadet der Zuständigkeit der ordentlichen Gerichte ist die Agentur für Passagier- und Fahrgastrechte (Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte, BGBl. I Nr. 61/2015) Durchsetzungsstelle gegenüber Hafen- und Fahrgastanlagenbetreibern/innen als Terminalbetreiber im Sinne der Verordnung (EU) Nr. 1177/2010 über die Fahrgastrechte im See- und Binnenschiffsverkehr und zur Änderung der Verordnung (EG) Nr. 2006/2004, ABl. Nr. L 334 vom 17.12.2010 S. 1, in der jeweils geltenden Fassung.
-(2) Fahrgäste haben Beschwerden gemäß Art. 25 Abs. 3 der Verordnung (EU) Nr. 1177/2010 vor einer Einbringung bei der Agentur für Passagier- und Fahrgastrechte an den Hafen- oder Fahrgastanlagenbetreiber/die Hafen- oder Fahrgastanlagenbetreiberin zu richten und gemäß Art. 24 Abs. 2 der Verordnung (EU) Nr. 1177/2010 die endgültige Beantwortung oder den Ablauf der Frist für die endgültige Beantwortung von zwei Monaten ab Eingang der Beschwerde abzuwarten.
-(3) Hafen- und Fahrgastanlagenbetreiber/innen sind verpflichtet, an einem Verfahren der Agentur für Passagier- und Fahrgastrechte mitzuwirken und ihr alle zur Beurteilung der Sachlage erforderlichen Auskünfte zu erteilen und Unterlagen vorzulegen. Kommen Hafen- und Fahrgastanlagenbetreiber/innen diesen Verpflichtungen nicht nach, hat die Agentur für Passagier- und Fahrgastrechte dem Bundesminister/der Bundesministerin für Verkehr, Innovation und Technologie sowie der Bezirksverwaltungsbehörde darüber zu berichten.
-(4) Bei der Streitbeilegung ist die im Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte festgelegte Verfahrensweise anzuwenden.
+§ 71a. (1) Unbeschadet der Zuständigkeit der ordentlichen Gerichte können Kunden Beschwerden in Streit- bzw. Beschwerdefällen, welche die Beförderung von Fahrgästen oder Reisegepäck betreffen und die mit einem Terminalbetreiber im Sinne des Art. 3 lit. s der Verordnung (EU) 1177/2010 nicht befriedigend gelöst worden sind, bei der Agentur für Passagier- und Fahrgastrechte einbringen. Beschwerden zum selben Vorfall können zusammen behandelt werden.
+(2) Unbeschadet der Zuständigkeit der ordentlichen Gerichte können Fahrgäste in Streit- bzw. Beschwerdefällen gegen Terminalbetreiber im Sinne des Art. 3 lit. s der Verordnung (EU) 1177/2010 über die Fahrgastrechte im See- und Binnenschiffsverkehr und zur Änderung der Verordnung (EG) 2006/2004, ABl. Nr. L 334 vom 17.12.2010 S. 1, in der jeweils geltenden Fassung wegen behaupteter Verstöße gegen Ge- oder Verbote, die sich aus der Verordnung (EU) 1177/2010 ergeben, Beschwerde bei der Agentur für Passagier- und Fahrgastrechte einbringen.
+(3) Eine Beschwerde gemäß Art. 25 Abs. 3 der Verordnung (EU) 1177/2010 kann bei der Agentur für Passagier- und Fahrgastrechte eingebracht werden, nachdem der Fahrgast den Hafen- oder Fahrgastanlagenbetreiber bzw. die Hafen- oder Fahrgastanlagenbetreiberin befasst hat und es gemäß Art. 24 Abs. 2 der Verordnung (EU) 1177/2010 zu keiner Einigung gekommen ist oder binnen zwei Monaten nach Eingang der Beschwerde keine endgültige Beantwortung durch den Hafen- oder Fahrgastanlagenbetreiber bzw. die Hafen- oder Fahrgastanlagenbetreiberin erfolgte.
+(4) Hafen- und Fahrgastanlagenbetreiber sowie Hafen- und Fahrgastanlagenbetreiberinnen als Terminalbetreiber bzw. Terminalbetreiberinnen sind verpflichtet, an einem Schlichtungsverfahren gemäß Abs. 1 oder 2 mitzuwirken und der Agentur für Passagier- und Fahrgastrechte alle zur Beurteilung der Sachlage erforderlichen Auskünfte zu erteilen und Unterlagen vorzulegen. Kommen Hafen- und Fahrgastanlagenbetreiber bzw. Hafen- und Fahrgastanlagenbetreiberinnen diesen Verpflichtungen nicht nach, hat die Agentur für Passagier- und Fahrgastrechte dem Bundesminister bzw. der Bundesministerin für Innovation, Mobilität und Infrastruktur darüber zu berichten.
+(5) Bei Streitbeilegung ist die im Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte festgelegte Verfahrensweise anzuwenden.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40208843","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
@@ -1025,13 +1096,13 @@ werden.
 (3) Das Anbieten einer den Gegenstand eines Schifffahrtsgewerbes bildenden Tätigkeit an einen größeren Kreis von Personen oder bei Ausschreibungen wird der Ausübung des Schifffahrtsgewerbes gleichgehalten.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40240182","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 76","id":"NOR40270553","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
 
 **Ausnahme**
 § 76. (1) Eine Konzession gemäß § 75 ist nicht erforderlich für
 - 1. Werkverkehr (Abs. 2);
 - 2. Personen- und Güterbeförderung sowie Remork durch ausländische Schifffahrtsunternehmen im grenzüberschreitenden Verkehr unter den Voraussetzungen des Abs. 4;
-- 3. Durchführung von Transporten, deren Quell- und Zielpunkt sich auf österreichischem Hoheitsgebiet befinden, gemäß der Verordnung (EWG) Nr. 3921/91 des Rates vom 16. Dezember 1991 (CELEX-Nr. 391R3921, ABl. Nr. L 373 vom 31. Dezember 1991, S 1 ff.) über die Bedingungen für die Zulassung von Verkehrsunternehmen im Binnenschiffsgüter- und Personenverkehr innerhalb eines Mitgliedstaates, in dem sie nicht ansässig sind (Kabotage);
+- 3. Durchführung von Transporten, deren Quell- und Zielpunkt sich auf österreichischem Hoheitsgebiet befinden, gemäß der Verordnung (EWG) Nr. 3921/91 des Rates vom 16. Dezember 1991 (CELEXNr. 31991R3921, ABl. Nr. L 373 vom 31. Dezember 1991, S 1 ff.) über die Bedingungen für die Zulassung von Verkehrsunternehmen im Binnenschiffsgüter- und Personenverkehr innerhalb eines Mitgliedstaates, in dem sie nicht ansässig sind (Kabotage);
 - 4. Personenbeförderung im Gelegenheitsverkehr mit Ruder- oder Segelfahrzeugen, für die gemäß § 101 keine Zulassung erforderlich ist und bei denen gewöhnlich die Mitwirkung von Personen, die sich zusätzlich zum Schiffsführer an Bord des Fahrzeuges befinden, an der Fortbewegung des Fahrzeuges notwendig ist;
 - 5. Erbringung sonstiger Leistungen mit Fahrzeugen, ausgenommen Bugsieren in Häfen, durch ausländische Unternehmen unter den Voraussetzungen des Abs. 4;
 - 6. Schifffahrt zur gewerbsmäßigen Schulung von Schiffsführern;
@@ -1040,9 +1111,9 @@ werden.
 - 1. die Beförderung von Arbeitnehmern eines Unternehmens, soweit sie ausschließlich der Erreichung des Unternehmens, der jeweiligen Arbeitsstätte des Unternehmens oder der Wohnung der Arbeitnehmer dient, oder
 - 2. die Beförderung von Gütern, soweit
   - a) die Güter im Eigentum des Unternehmens stehen oder von diesem verkauft, gekauft, verliehen, geliehen, vermietet, gemietet, erzeugt, bearbeitet oder aus dem Gewässer gefördert worden sind,
-  - b) die Beförderung unmittelbar zum oder vom Unternehmen oder zu oder von den Arbeitsstätten des Unternehmens erfolgt und
+  - b) die Beförderung unmittelbar zum oder vom Unternehmen zum Eigengebrauch des Unternehmens oder zu oder von den Arbeitsstätten zum Eigengebrauch des Unternehmens erfolgt und
   - c) die Beförderung nur eine Hilfstätigkeit im Rahmen des Unternehmens darstellt,
-mit Fahrzeugen, die in der Verfügungsberechtigung des Unternehmens stehen und deren Besatzungsmitglieder Arbeitnehmer des Unternehmens sind, sowie ohne Inanspruchnahme einer Remorkleistung.
+mit Fahrzeugen, die in der Verfügungsberechtigung des Unternehmens stehen und deren Besatzungsmitglieder Arbeitnehmer des Unternehmens sind, sowie ohne Inanspruchnahme einer Remorkleistung. Liegen nicht alle der oben genannten Voraussetzungen des Werkverkehrs vor, so handelt es sich um eine gewerbsmäßige Güterbeförderung.
 (3) Die Aufnahme eines Werkverkehrs ist der Behörde unter Angabe folgender Merkmale anzuzeigen: Befahrenes Verkehrsgebiet, Kennzeichen, Antriebsleistung und Tragfähigkeit bzw. zulässige Fahrgastanzahl jedes verwendeten Fahrzeuges oder Schwimmkörpers sowie die Art der beförderten Güter. Die Einstellung des Betriebes sowie Änderungen, die die vorstehenden Merkmale berühren, sind der Behörde ebenfalls anzuzeigen.
 (3a) Die Aufnahme eines Schifffahrtsbetriebs zur gewerbsmäßigen Schulung von Schiffsführern mit Fahrzeugen, für die ein Befähigungsausweis erforderlich ist, ist der Behörde unter Angabe folgender Merkmale mindestens zwei Wochen im Voraus anzuzeigen:
 - 1. Befahrene Gewässer, Ein- und Austiegsstellen;
@@ -1062,7 +1133,7 @@ Die Einstellung des Betriebs sowie Änderungen, die die vorstehenden Merkmale be
 - 2. – sofern keine zwischenstaatlichen Abkommen bestehen – als der Staat, in dem die ausländischen Schifffahrtsunternehmen ihren Sitz haben, österreichischen Schifffahrtsunternehmen die Schifffahrt ohne Konzession auf seinen Gewässern gestattet.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40240183","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 77","id":"NOR40270554","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
 
 **2. Hauptstück**
 **Verfahren**
@@ -1070,7 +1141,7 @@ Die Einstellung des Betriebs sowie Änderungen, die die vorstehenden Merkmale be
 § 77. (1) Konzessionen dürfen nur für folgende Arten der gewerbsmäßigen Ausübung der Schifffahrt erteilt werden:
 - 1. Personenbeförderung im Linienverkehr;
 - 2. Personenbeförderung im Gelegenheitsverkehr;
-- 3. Güterbeförderung;
+- 3. Güterbeförderung, sowie Bunkerdienste mit Fahrzeugen gemäß § 2 Abs. 1 Z 1;
 - 4. Remork;
 - 5. Fährverkehr;
 - 6. Personenbeförderung im Gelegenheitsverkehr mit Schwimmkörpern;
@@ -1078,7 +1149,7 @@ Die Einstellung des Betriebs sowie Änderungen, die die vorstehenden Merkmale be
 (2) Die Konzessionen gemäß Abs. 1 können einzeln oder nebeneinander erteilt werden.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40208844","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
+<!-- {"label":"§ 78","id":"NOR40270555","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
 
 **Voraussetzungen für die Erteilung einer Konzession**
 § 78. (1) Die Konzession darf nur erteilt werden
@@ -1089,7 +1160,7 @@ Die Einstellung des Betriebs sowie Änderungen, die die vorstehenden Merkmale be
 - 3. einer juristischen Person, wenn die Stimmrecht gewährenden Anteilsrechte zu mehr als 50 vom Hundert EWR-Staatsangehörigen, dem Bund, einem Land, einer Gemeinde oder einem Gemeindeverband zustehen, die Mehrheit der Mitglieder jedes ihrer leitenden Organe (wie Geschäftsführer, Vorstand) einschließlich des Vorsitzenden die Voraussetzungen gemäß Z 1 lit. a und b erfüllen; stehen Anteilsrechte an der juristischen Person einer Personengesellschaft oder einer juristischen Person zu, so hat diese nach den Vorschriften eines EWR-Staates errichtet zu sein und ihren Sitz in einem EWR-Staat zu haben;
 - 4. dem Bund, den Ländern, den Gemeinden und den Gemeindeverbänden.
 (2) Die Konzession darf darüber hinaus nur erteilt werden,
-- 1. wenn der Konzessionswerber fachlich geeignet ist; erfüllt dieser als natürliche Person diese Voraussetzung nicht oder ist er keine natürliche Person, so hat er der Behörde eine Person zu benennen, die das Unternehmen zumindest auf der Grundlage einer Handlungsvollmacht (§ 54 Abs. 1 Unternehmensgesetzbuch – UGB) tatsächlich und ständig leitet (Betriebsleiter). Der Betriebsleiter hat die Voraussetzungen der Verläßlichkeit (Abs. 1 Z 1 lit. b) und der fachlichen Eignung zu erfüllen und ist von der Behörde zu genehmigen,
+- 1. wenn der Konzessionswerber fachlich geeignet ist; erfüllt dieser als natürliche Person diese Voraussetzung nicht oder ist er keine natürliche Person, so hat er der Behörde eine Person zu benennen, die das Unternehmen zumindest auf der Grundlage einer Handlungsvollmacht (§ 54 Abs. 1 Unternehmensgesetzbuch – UGB) tatsächlich und ständig leitet (Betriebsleiter). Der Betriebsleiter hat die Voraussetzungen der Verlässlichkeit (Abs. 1 Z 1 lit. b) und der fachlichen Eignung zu erfüllen und ist von der Behörde zu genehmigen. Scheidet der Betriebsleiter aus, so darf der Schifffahrtsbetrieb bis zur Genehmigung eines neuen Betriebsleiters, längstens jedoch während eines Monats, weiter ausgeübt werden,
 - 2. wenn der Konzessionswerber finanziell leistungsfähig ist,
 (Anm.: Z 3 und 4 aufgehoben durch BGBl. I Nr. 180/2013)
 - 5. sofern die Schifffahrt auf einem Privatgewässer (§ 3 des Wasserrechtsgesetzes 1959) ausgeübt werden soll, wenn der über das Gewässer Verfügungsberechtigte der Ausübung der Schifffahrt durch den Konzessionswerber in der von diesem beabsichtigten Art zustimmt.
@@ -1117,7 +1188,7 @@ Die Einstellung des Betriebs sowie Änderungen, die die vorstehenden Merkmale be
 (4) Die Behörde hat im Falle des Ausschlusses von der Ausübung des Schifffahrtsgewerbes gemäß Abs. 1 die Nachsicht von diesem Ausschluss zu erteilen, wenn nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des Verurteilten die Begehung der gleichen oder einer ähnlichen Straftat bei Ausübung des Schifffahrtsgewerbes nicht zu erwarten ist. Die Nachsicht ist nicht zu erteilen, wenn andere Ausschlussgründe vorliegen als jene, für welche die Nachsicht erteilt werden soll.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40240185","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 80","id":"NOR40270556","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
 
 **Fachliche Eignung – Befähigungsnachweis**
 § 80. (1) Die Voraussetzung der fachlichen Eignung (Befähigungsnachweis) ist erfüllt durch
@@ -1129,9 +1200,9 @@ Die Einstellung des Betriebs sowie Änderungen, die die vorstehenden Merkmale be
 - 2. für Bewerber, deren Hauptwohnsitz oder Sitz in Oberösterreich, Salzburg, Tirol, Vorarlberg, der Steiermark oder Kärnten liegt, eine Kommission beim Landeshauptmann von Oberösterreich.
 (3) Die Prüfungskommission ist vom Landeshauptmann zu bestellen, in dessen Bereich die Kommission einzurichten ist. Sie besteht aus
 - 1. einem geeigneten Beamten des höheren Dienstes als Vorsitzenden,
-- 2. zwei über Vorschlag der Wirtschaftskammer Österreich, Fachverband der Schifffahrtsunternehmungen, berufenen Personen, die das betreffende Gewerbe als Gewerbeinhaber oder Pächter seit mindestens drei Jahren ohne Unterbrechung ausüben oder in diesem Gewerbe als Geschäftsführer oder leitender Angestellter ebensolange ohne Unterbrechung tätig sind,
-- 3. zwei weiteren Fachleuten, von denen einer über Vorschlag der Kammer für Arbeiter und Angestellte zu berufen ist.
-Wurden Vorschläge nicht innerhalb einer Frist von vier Wochen erstattet, hat der Landeshauptmann die jeweilige Berufung nach Anhörung der säumigen Stelle vorzunehmen.
+- 2. zwei über Vorschlag der Wirtschaftskammer Österreich, Fachverband der Autobus-, Luftfahrt- und Schifffahrtsunternehmungen, Berufsgruppe Schifffahrt, berufenen Personen, die das betreffende Gewerbe als Gewerbeinhaber oder Pächter seit mindestens drei Jahren ohne Unterbrechung ausüben oder in diesem Gewerbe als Geschäftsführer oder leitender Angestellter ebensolange ohne Unterbrechung tätig sind, und
+- 3. zwei weiteren Fachleuten, von denen einer über Vorschlag der Kammer für Arbeiter und Angestellte zu bestellen ist.
+Die Bestellung erfolgt für fünf Jahre, Wiederbestellungen sind zulässig. Wurden Vorschläge nicht innerhalb einer Frist von vier Wochen erstattet, hat der Landeshauptmann die jeweilige Berufung nach Anhörung der säumigen Stelle vorzunehmen.
 (4) Der Bundesminister für Verkehr, Innovation und Technologie hat unter Bedachtnahme auf den jeweiligen Stand der Entwicklung des betreffenden Gewerbes, auf die von Personen, die die Leistungen des Gewerbes in Anspruch nehmen, üblicherweise gestellten Anforderungen, auf Gefahren für Leben, Gesundheit oder Eigentum, die von der Gewerbeausübung ausgehen, sowie auf die für die Gewerbeausübung geltenden besonderen Rechtsvorschriften, durch Verordnung folgendes festzulegen:
 - 1. die Sachgebiete der Prüfung,
 - 2. die Form der Prüfung,
@@ -1195,6 +1266,12 @@ Wurden Vorschläge nicht innerhalb einer Frist von vier Wochen erstattet, hat de
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 41/2005)
 (4) Hinterläßt der Konzessionsinhaber einen Ehegatten oder erbberechtigte Kinder, so kann die Konzession bis zur rechtskräftigen Beendigung des Verlassenschaftsverfahrens von der Verlassenschaft nach dem Konzessionsinhaber, danach vom Ehegatten bzw. bis zur Vollendung des 24. Lebensjahres der Kinder von diesen ausgeübt werden, sofern dies innerhalb eines Jahres nach dem Tod des Konzessionsinhabers angezeigt wird; der Ablauf der Frist gemäß Abs. 2 Z 3 wird dadurch nicht gehemmt. Für die weitere Ausübung der Konzession bedürfen jedoch der Ehegatte bzw. die Kinder, wenn die im § 78 angeführten Erfordernisse nicht gegeben sind, eines Betriebsführers, der diese Voraussetzungen erfüllt.
 
+## § 85a
+<!-- {"label":"§ 85a","id":"NOR40270569","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
+
+**Verzeichnis über Konzessionen, Werkverkehr etc.**
+§ 85a. Die gemäß § 86 zuständige Behörde hat im Rahmen ihres Zuständigkeitsbereiches ein Verzeichnis über Konzessionen, Werkverkehre, gewerbsmäßige Schulungen von Schiffsführerinnen bzw. Schiffsführern mit Fahrzeugen, für die ein Befähigungsausweis erforderlich ist, und über gewerbsmäßiges Rafting zu führen. Dieses Verzeichnis hat das Unternehmen, die Anschrift, die Art der ausgeübten Schifffahrt, allfällige Beschränkungen, Zeitpunkt der Erteilung der schifffahrtsrechtlichen Bewilligung, Zeitpunkt der Aufnahme des Betriebes und allenfalls einen Hinweis auf die Beendigung des Betriebes zu enthalten. Die Daten über eine natürliche bzw. juristische Person sind 10 Jahre nach Beendigung des Betriebes zu löschen.
+
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40151212","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
@@ -1218,14 +1295,15 @@ Wurden Vorschläge nicht innerhalb einer Frist von vier Wochen erstattet, hat de
 § 87. Die Schifffahrtsunternehmen unterliegen hinsichtlich der Einhaltung der in diesem Bundesgesetz geregelten Angelegenheiten und der sich aus der Konzession ergebenden Verpflichtungen der Aufsicht der nach § 86 zuständigen Behörde; sie haben der Behörde die dafür erforderlichen Auskünfte zu erteilen.
 
 ## § 87a
-<!-- {"label":"§ 87a","id":"NOR40170224","since":"2015-05-28","amended_by":"BGBl. I Nr. 61/2015"} -->
+<!-- {"label":"§ 87a","id":"NOR40270557","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
 
 **Außergerichtliche Streitbeilegung betreffend Personenbeförderungen**
-§ 87a. (1) Unbeschadet der Zuständigkeit der ordentlichen Gerichte ist die Agentur für Passagier- und Fahrgastrechte (Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte, BGBl. I Nr. 61/2015) Durchsetzungsstelle gegenüber Konzessionsinhabern/Konzessionsinhaberinnen als Beförderer im Sinne der Verordnung (EU) Nr. 1177/2010 über die Fahrgastrechte im See- und Binnenschiffsverkehr und zur Änderung der Verordnung (EG) Nr. 2006/2004, ABl. Nr. L 334 vom 17.12.2010 S. 1, in der jeweils geltenden Fassung.
-(2) Fahrgäste haben Beschwerden gemäß Art. 25 Abs. 3 der Verordnung (EU) Nr. 1177/2010 vor einer Einbringung bei der Agentur für Passagier- und Fahrgastrechte an den Konzessionsinhaber/die Konzessionsinhaberin zu richten und gemäß Art. 24 Abs. 2 der Verordnung (EU) Nr. 1177/2010 die endgültige Beantwortung oder den Ablauf der Frist für die endgültige Beantwortung von zwei Monaten ab Eingang der Beschwerde abzuwarten.
-(3) Konzessionsinhaber/innen sind verpflichtet, an einem Verfahren der Agentur für Passagier- und Fahrgastrechte mitzuwirken und ihr alle zur Beurteilung der Sachlage erforderlichen Auskünfte zu erteilen und Unterlagen vorzulegen. Kommen Konzessionsinhaber/innen diesen Verpflichtungen nicht nach, hat die Agentur für Passagier- und Fahrgastrechte dem Bundesminister/der Bundesministerin für Verkehr, Innovation und Technologie sowie der Bezirksverwaltungsbehörde darüber zu berichten.
-(4) Bei der Streitbeilegung ist die im Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte festgelegte Verfahrensweise anzuwenden.
-(5) Die Bestimmungen gemäß Abs. 1 und 4 gelten sinngemäß auch für Fahrscheinverkäufer/innen, Reisevermittler/innen und Reiseveranstalter/innen gemäß der Verordnung (EU) Nr. 1177/2010.
+§ 87a. (1) Unbeschadet der Zuständigkeit der ordentlichen Gerichte können Kunden Beschwerden in Streit- bzw. Beschwerdefällen, welche die Beförderung von Fahrgästen oder Reisegepäck betreffen und die mit einem ausführenden Beförderer im Sinne des Artikel lit. d und h der Verordnung (EU) 1177/2010 nicht befriedigend gelöst worden sind, bei der Agentur für Passagier- und Fahrgastrechte einbringen. Beschwerden zum selben Vorfall können zusammen behandelt werden.
+(2) Unbeschadet der Zuständigkeit der ordentlichen Gerichte können Fahrgäste in Streit- bzw. Beschwerdefällen gegen Konzessionsinhaber bzw. Konzessionsinhaberinnen als Beförderer im Sinne des Artikel 3 lit. d und h der Verordnung (EU) 1177/2010 über die Fahrgastrechte im See- und Binnenschiffsverkehr und zur Änderung der Verordnung (EG) Nr. 2006/2004, ABI. Nr. L 334 vom 17.12.2010 S. 1, in der jeweils geltenden Fassung wegen behaupteter Verstöße gegen Ge- oder Verbote, die sich aus der Verordnung (EU) 1177/2010 ergeben, Beschwerde bei der Agentur für Passagier- und Fahrgastrechte einbringen.
+(3) Eine Beschwerde gemäß Art. 25 Abs. 3 der Verordnung (EU) 1177/2010 kann bei der Agentur für Passagier- und Fahrgastrechte eingebracht werden, nachdem der Fahrgast den Konzessionsinhaber bzw. die Konzessionsinhaberin befasst hat und es gemäß Art. 24 Abs. 2 der Verordnung (EU) 1177/2010 zu keiner Einigung gekommen ist oder binnen zwei Monaten nach Eingang der Beschwerde keine endgültige Beantwortung durch den Konzessionsinhaber bzw. die Konzessionsinhaberin erfolgte.
+(4) Konzessionsinhaber bzw. Konzessionsinhaberinnen als Beförderer sind verpflichtet, an einem Verfahren der Agentur für Passagier- und Fahrgastrechte mitzuwirken und ihr alle zur Beurteilung der Sachlage erforderlichen Auskünfte zu erteilen und Unterlagen vorzulegen. Kommen Konzessionsinhaber bzw. Konzessionsinhaberinnen diesen Verpflichtungen nicht nach, hat die Agentur für Passagier- und Fahrgastrechte dem Bundesminister bzw. der Bundesministerin für Innovation, Mobilität und Infrastruktur zu berichten.
+(5) Bei der Streitbeilegung ist die im Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte festgelegte Verfahrensweise anzuwenden.
+Diese Bestimmungen gelten sinngemäß auch für Fahrscheinverkäufer bzw. Fahrscheinverkäuferinnen, Reisevermittler bzw. Reisevermittlerinnen und Reiseveranstalter bzw. Reiseveranstalterinnen gemäß Art. 3 lit. o, p und q der Verordnung (EU) 1177/2010.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR40170220","since":"2015-05-28","amended_by":"BGBl. I Nr. 61/2015"} -->
@@ -1245,11 +1323,12 @@ Wurden Vorschläge nicht innerhalb einer Frist von vier Wochen erstattet, hat de
 - 6. als Konzessionsinhaber/in bzw. Beförderer oder Beförderin sowie Fahrscheinverkäufer/in, Reisevermittler/in oder Reiseveranstalter/in Verpflichtungen gemäß der Verordnung (EU) Nr. 1177/2010 nicht erfüllt oder als Konzessionsinhaber/in entgegen den Verpflichtungen gemäß § 87a Abs. 3 an einem Verfahren nicht mitwirkt, Auskünfte nicht erteilt oder Unterlagen nicht vorlegt.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40155142","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 89","id":"NOR40270558","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
 
 **Übergangsbestimmung**
 § 89. (1) Nach den Bestimmungen des Binnenschiffahrtsverwaltungsgesetzes, BGBl. Nr. 550/1935, in der Fassung des Bundesgesetzes BGBl. Nr. 12/1973, des Binnenschiffahrts-Konzessionsgesetzes, BGBl. Nr. 533/1978, sowie des Schiffahrtsgesetzes 1990, BGBl. Nr. 87/1989, in der Fassung des Bundesgesetzes BGBl. Nr. 429/1995 erteilte Konzessionen gelten als Konzessionen im Sinne dieses Teiles.
 (2) Nach den Bestimmungen dieses Teils vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 180/2013 für Rafting erteilte Konzessionen ersetzen die Anzeige gemäß § 76 Abs. 3b.
+(3) Unternehmen, die bis zum Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 35/2025 Bunkerungen in Österreich auf Grundlage einer österreichischen Konzession gemäß § 77 Abs. 1 Z 3 ausüben, dürfen dies auch weiterhin. Unternehmen, die bis zum Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 35/2025 Bunkerungen in Österreich auf Grundlage einer österreichischen Konzession gemäß § 77 Abs. 1 Z 7 ausüben, dürfen dies unbeschadet des § 77 Abs. 1 Z 3 ein Jahr lang ab Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 35/2025, danach dürfen auch diese Unternehmen Bunkerungen nur auf Grundlage einer Konzession gemäß § 77 Abs. 1 Z 3 durchführen.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR40155143","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
@@ -1533,7 +1612,7 @@ als Sachverständige heranzuziehen.
 (5) Bei Fahrzeugen, deren Besatzung von einer ausländischen Behörde festgelegt wurde, muss die Besatzung den in der Zulassungsurkunde eingetragenen Angaben einschließlich deren Rechtsgrundlage entsprechen. Sofern in der Zulassungsurkunde eines Fahrzeugs keine Mindestbesatzung eingetragen ist, sind für die Beurteilung der nach Zahl und Befähigung ausreichenden Besatzung gemäß § 5 Abs. 1 die Bestimmungen der Abs. 2 und 3 sinngemäß anzuwenden.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40208855","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
+<!-- {"label":"§ 112","id":"NOR40270559","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
 
 **5. Hauptstück**
 **Verzeichnis**
@@ -1555,11 +1634,11 @@ erfasst werden und von der diese Daten an die europäische Schiffsdatenbank gem�
 (2c) Die Daten werden aus der Datenbank gemäß Abs. 2a gelöscht, wenn das Fahrzeug verschrottet wird.
 (3) Personen, die ein rechtliches Interesse glaubhaft machen, ist über die Person des Verfügungsberechtigten, das Kennzeichen und die technischen Daten eines Fahrzeuges Auskunft zu geben.
 (4) Den für die Erteilung der Zulassung (Schiffsattest, Unionszeugnis, Gefahrgut-Zulassungszeugnis) sowie den für die Aufrechterhaltung von Sicherheit und Leichtigkeit des Schiffsverkehrs zuständigen Behörden von EWR-Staaten, Vertragsstaaten der Revidierten Rheinschifffahrtsakte sowie Vertragsparteien des Übereinkommens über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstraßen (ADN) ist nach Maßgabe der Gegenseitigkeit Zugang zu den Verzeichnissen gemäß Abs. 2 und 2a zu gewähren.
-(5) Organen des öffentlichen Sicherheitsdienstes ist für Zwecke der Sicherheitspolizei und der Strafrechtspflege die jederzeitige Einsicht in das Verzeichnis der Zulassungsurkunden für Sportfahrzeuge im Wege des Datenfernverkehrs zu gewähren; die Abfrage darf nur unter Verwendung einer vollständigen Fahrzeugidentifikationsnummer oder Motoridentifikationsnummer oder eines vollständigen amtlichen Kennzeichens erfolgen.
+(5) Organen gemäß § 38 Abs. 2 und 7 ist die jederzeitige Einsicht in das Verzeichnis der Zulassungsurkunden für Kleinfahrzeuge iSd § 2 Z 3 im Wege des Datenfernverkehrs zu gewähren; die Abfrage darf nur unter Verwendung einer vollständigen Fahrzeugidentifikationsnummer oder der öffentlichen Motoridentifikationsnummer oder eines vollständigen amtlichen Kennzeichens erfolgen.
 (6) Den Abgabenbehörden des Bundes ist für Zwecke der Abgabenerhebung die jederzeitige Einsicht in das Verzeichnis der Zulassungsurkunden für Sportfahrzeuge im Wege des Datenfernverkehrs zu gewähren; die Abfrage darf nur unter Verwendung einer vollständigen Fahrzeugidentifikationsnummer oder einer Motoridentifikationsnummer oder eines vollständigen amtlichen Kennzeichens oder eines Namens eines Verfügungsberechtigten erfolgen.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40208856","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
+<!-- {"label":"§ 113","id":"NOR40270560","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
 
 **6. Hauptstück**
 **Behörden und Organe**
@@ -1573,6 +1652,7 @@ erfasst werden und von der diese Daten an die europäische Schiffsdatenbank gem�
   - e) die nicht unter lit. a bis d fallen und für die die Ausstellung eines Unionszeugnisses beantragt wurde, sowie für schwimmende Geräte;
 - 2. der Landeshauptmann, in dessen Bereich der jeweilige Hauptwohnsitz oder Sitz des Verfügungsberechtigten eines Fahrzeuges liegt, für die nicht in Z 1 genannten Fahrzeuge sowie für nicht frei fahrende Fähren; bei Sportfahrzeugen ist in Ermangelung eines Wohnsitzes der Landeshauptmann zuständig, in dessen Bereich der Aufenthaltsort des Verfügungsberechtigten liegt;
 - 3. die Bezirksverwaltungsbehörde für Verwaltungsstrafverfahren.
+- 4. Abweichend von Z 2 ist für die Ausstellung von Probekennzeichen die Behörde zuständig, in deren örtlichem Wirkungsbereich der Ort liegt, von dem aus die Antragstellerin oder der Antragsteller hauptsächlich über die Verwendung der Probekennzeichen verfügt.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 96/2013)
 (3) Der Bundesminister für Verkehr, Innovation und Technologie kann, soweit er gemäß Abs. 1 Z 1 zuständig ist, im Einzelfall sowohl zur Vornahme von Amtshandlungen als auch zur Durchführung des Verwaltungsverfahrens einschließlich der Erlassung von Bescheiden, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis liegt, nach Maßgabe der örtlichen Zuständigkeit den Landeshauptmann von Niederösterreich, den Landeshauptmann von Oberösterreich oder den Landeshauptmann von Wien ermächtigen, der für diesen Fall an die Stelle des Bundesministers für Verkehr, Innovation und Technologie tritt.
 (4) Für die Erlassung von Verordnungen nach diesem Teil ist der Bundesminister für Verkehr, Innovation und Technologie zuständig.
@@ -1619,7 +1699,7 @@ erfasst werden und von der diese Daten an die europäische Schiffsdatenbank gem�
 (2) Auf sonstigen schiffbaren Privatgewässern gilt dieser Teil nur für die Führung und Bedienung von Fahrzeugen und Schwimmkörpern, die der gewerbsmäßigen Schifffahrt, der Vermietung oder anderen gewerblichen Zwecken dienen
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40240195","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 117","id":"NOR40270561","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
 
 **Berechtigung zur Schiffsführung und zur Bedienung eines Fahrzeuges**
 § 117. (1) Zur selbstständigen Führung eines Motorfahrzeuges oder eines motorisierten Schwimmkörpers und zur Ausübung von Tätigkeiten gemäß 2. und 3. Hauptstück sind Befähigungszeugnisse erforderlich.
@@ -1633,11 +1713,12 @@ erfasst werden und von der diese Daten an die europäische Schiffsdatenbank gem�
 - 4. Fahrgastschiffe;
 - 5. Fahrzeuge, für die ein Zulassungszeugnis für die Beförderung gefährlicher Güter gemäß der Schiffstechnikverordnung, BGBl. II Nr. 263/2018 in der jeweils geltenden Fassung, verlangt wird;
 - 6. schwimmende Geräte.
+(2a) Personen, die über ein Unionsbefähigungszeugnis für Schiffsführer verfügen, sind unbeschadet von Abs. 2 auch zur selbstständigen Führung von Fahrzeugen jeder Art und Größe, die nicht unter die Richtlinie (EU) 2017/2397 fallen, auf Wasserstraßen und Binnengewässern berechtigt.
 (3) Die Verpflichtung gemäß Abs. 2 gilt nicht für Personen, die
 - 1. die genannten Gewässer zu Sport- oder Erholungszwecken befahren;
 - 2. am Betrieb nicht frei fahrender Fähren beteiligt sind;
 - 3. am Betrieb von Fahrzeugen beteiligt sind, die von der Schifffahrtsaufsicht, dem Bundesheer, dem öffentlichen Sicherheitsdienst, der Zollverwaltung sowie den Rettungs-, Hilfeleistungs- und Feuerlöschdiensten verwendet werden.
-(4) Ein von einem Mitgliedstaat der Europäischen Union gemäß der Richtlinie 2017/2397/EU ausgestelltes Unionsbefähigungszeugnis sowie ein gemäß dieser Richtlinie anerkanntes Befähigungszeugnis eines Drittlandes gelten als Befähigungszeugnisse gemäß Abs. 2.
+(4) Ein von einem Mitgliedstaat der Europäischen Union gemäß der Richtlinie 2017/2397/EU ausgestelltes Unionsbefähigungszeugnis sowie ein gemäß dieser Richtlinie anerkanntes Befähigungszeugnis eines Mitgliedstaates der Europäischen Union oder eines Drittlandes gelten als Befähigungszeugnisse gemäß Abs. 2.
 (5) Durch Verordnung können über die Anforderungen des Abs. 2 und 3 hinaus für Tätigkeiten an Bord, die im Hinblick auf die Sicherheit des Fahrzeuges und von Personen eine besondere Qualifikation erfordern, unter Bedachtnahme auf die von internationalen Organisationen geschaffenen Richtlinien für Besatzungsmitglieder entsprechende Befähigungszeugnisse vorgeschrieben werden.
 (6) Für Mitglieder einer Decksmannschaft, die auf Gewässern verkehren, die nicht in Abs. 2 genannt sind, ist abweichend von Abs. 2 bis 5 auch der Nachweis einer Befähigung nach dem 3. Hauptstück ausreichend.
 
@@ -1803,10 +1884,10 @@ ist die Gültigkeit des Befähigungszeugnisses für die Dauer von sechs Monaten,
 (6) Die näheren Bestimmungen über die Kriterien für die medizinische Tauglichkeit, über die Anforderungen an sachverständige Ärztinnen bzw. sachverständige Ärzte sowie über die Kosten für die Untersuchung und die Erstellung des Zeugnisses gemäß Abs. 1 sind durch Verordnung festzulegen.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR40240210","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 132","id":"NOR40270570","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
 
 **Zulassung von Ausbildungsprogrammen**
-§ 132. (1) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann unter den Voraussetzungen des Abs. 2 Ausbildungsprogramme mit Bescheid anerkennen, die im Bundesgebiet von öffentlichen oder mit Öffentlichkeitsrecht ausgestatteten Schulen durchgeführt werden und in deren Rahmen Zeugnisse erworben werden können, die die Erfüllung der für die Ausstellung von Unionsbefähigungszeugnissen für Mitglieder einer Decksmannschaft, Sachkundige für die Fahrgastschifffahrt und Sachkundige für Flüssigerdgas sowie Schiffsführerinnen und Schiffsführer und besondere Berechtigungen von Schiffsführerinnen und Schiffsführern erforderlichen Kenntnisse und Fertigkeiten nachweisen.
+§ 132. (1) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann unter den Voraussetzungen des Abs. 2 Ausbildungsprogramme mit Bescheid anerkennen, die im Bundesgebiet von öffentlichen oder mit Öffentlichkeitsrecht ausgestatteten Schulen oder von Bildungseinrichtungen (zB das Wirtschaftsförderungsinstitut einer Wirtschaftskammer, das Berufsförderungsinstitut oder eine vergleichbare berufsbildende Einrichtung) durchgeführt werden und in deren Rahmen Zeugnisse erworben werden können, die die Erfüllung der für die Ausstellung von Unionsbefähigungszeugnissen für Mitglieder einer Decksmannschaft, Sachkundige für die Fahrgastschifffahrt und Sachkundige für Flüssigerdgas sowie Schiffsführerinnen und Schiffsführer und besondere Berechtigungen von Schiffsführerinnen und Schiffsführern erforderlichen Kenntnisse und Fertigkeiten nachweisen.
 (2) Die Voraussetzungen für die Zulassung eines Ausbildungsprogrammes sind durch Verordnung festzulegen.
 (3) Die Bewertung und Sicherung der Qualitätsstandards der Ausbildungsprogramme erfolgt im Rahmen des Qualitätssicherungssystems gemäß § 140.
 (4) Erfüllt ein gemäß Abs. 1 zugelassenes Ausbildungsprogramm nicht mehr die für die Zulassung erforderlichen Voraussetzungen, so ist die erteilte Zulassung mit Bescheid zu widerrufen.
@@ -1841,11 +1922,11 @@ Durch Verordnung sind nähere Bestimmungen über diese Voraussetzungen unter Ber
 (6) Ein von einer zuständigen Behörde eines anderen Mitgliedstaates der Europäischen Union gemäß der Richtlinie 2017/2397/EU und Anhang III der Durchführungsverordnung (EU) Nr. 182/2020 ausgestelltes Zeugnis über eine bestandene praktische Prüfung an einem Simulator ersetzt die praktische Prüfung gemäß Abs. 2.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR40240221","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 135","id":"NOR40270571","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
 
 **Prüfungsorgan**
 § 135. (1) Das Prüfungsorgan zur Überprüfung der für die Ausstellung des Unionsbefähigungszeugnisses für Schiffsführerinnen bzw. Schiffsführer erforderlichen Kenntnisse und Fertigkeiten besteht aus einer rechtskundigen Prüferin bzw. einem rechtskundigen Prüfer, einer technischen Prüferin bzw. einem technischen Prüfer und einer nautischen Prüferin bzw. einem nautischen Prüfer, welche bzw. welcher auch die praktische Prüfung abnimmt.
-(2) Zur Überprüfung der erforderlichen Kenntnisse und Fertigkeiten für die Ausstellung des Unionsbefähigungszeugnisses für Matrosen können vom Bundesminister bzw. von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie mit Bescheid anerkannte Berufsschulen, die die Anforderungen gemäß § 132 erfüllen, herangezogen werden. Das Prüfungsorgan für Unionsbefähigungszeugnisse für Matrosen richtet sich in diesen Fällen nach § 22 des Berufsausbildungsgesetzes – BAG, BGBl. Nr. 142/1969. Sofern keine mit Bescheid anerkannte Berufsschule herangezogen wird, besteht das Prüfungsorgan aus einer rechtskundigen Prüferin bzw. einem rechtskundigen Prüfer, einer technischen Prüferin bzw. einem technischen Prüfer und einer nautischen Prüferin bzw. einem nautischen Prüfer.
+(2) Zur Überprüfung der erforderlichen Kenntnisse und Fertigkeiten für die Ausstellung des Unionsbefähigungszeugnisses für Matrosen können vom Bundesminister bzw. von der Bundesministerin für Innovation, Mobilität und Infrastruktur mit Bescheid anerkannte Berufsschulen bzw. mit Bescheid anerkannte Bildungseinrichtungen (zB das Wirtschaftsförderungsinstitut einer Wirtschaftskammer, das Berufsförderungsinstitut oder eine vergleichbare berufsbildende Einrichtung, welche die Anforderungen gemäß § 132 erfüllen) herangezogen werden. Das Prüfungsorgan für Unionsbefähigungszeugnisse für Matrosinnen und Matrosen richtet sich in diesen Fällen nach § 22 des Berufsausbildungsgesetzes – BAG, BGBl. Nr. 142/1969. Sofern keine mit Bescheid anerkannte Berufsschule bzw. mit Bescheid anerkannte Bildungseinrichtung herangezogen wird, besteht das Prüfungsorgan aus einer rechtskundigen Prüferin bzw. einem rechtskundigen Prüfer, einer technischen Prüferin bzw. einem technischen Prüfer und einer nautischen Prüferin bzw. einem nautischen Prüfer.
 (3) Zur Überprüfung der erforderlichen Kenntnisse und Fertigkeiten für die Ausstellung des Unionsbefähigungszeugnisses für Steuerleute, die noch nicht über die Befähigung als Matrosin bzw. Matrose verfügen, ist das Prüfungsorgan gemäß Abs. 2 heranzuziehen.
 (4) Zur Überprüfung der erforderlichen Kenntnisse und Fertigkeiten für die Ausstellung des Unionsbefähigungszeugnisses für Sachkundige für die Fahrgastschifffahrt und des Unionsbefähigungszeugnisses für Sachkundige für Flüssigerdgas sind sachkundige Prüferinnen bzw. Prüfer heranzuziehen, deren Qualifikation durch Verordnung festgelegt wird.
 (5) Zur Überprüfung der erforderlichen Kenntnisse und Fertigkeiten für die Berechtigung zum Befahren von Binnenwasserstraßenabschnitten mit besonderen Risiken ist eine nautische Prüferin bzw. ein nautischer Prüfer heranzuziehen.
@@ -1868,22 +1949,23 @@ Durch Verordnung sind nähere Bestimmungen über diese Voraussetzungen unter Ber
 (3) Die Höhe der jeweiligen Prüfungstaxe ist entsprechend dem Berechtigungsumfang des angestrebten Befähigungszeugnisses und dem damit verbundenen Prüfungsaufwand durch Verordnung festzusetzen.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR40240223","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 137","id":"NOR40270572","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
 
 **Verlängerung der Gültigkeit zeitlich befristeter Unionsbefähigungszeugnisse**
-§ 137. Die Gültigkeit eines befristet ausgestellten Befähigungszeugnisses kann auf Antrag in Form der Ausstellung eines neuen Zeugnisses unter folgenden Voraussetzungen verlängert werden:
+§ 137. (1) Die Gültigkeit eines befristet ausgestellten Befähigungszeugnisses kann auf Antrag in Form der Ausstellung eines neuen Zeugnisses unter folgenden Voraussetzungen verlängert werden:
 - 1. bei Unionsbefähigungszeugnissen für Mitglieder einer Decksmannschaft und bei besonderen Berechtigungen gemäß § 120 Abs. 1 mit Ausnahme derjenigen gemäß § 120 Abs. 1 Z 4 durch Vorlage des in § 133 Abs. 2 Z 2 genannten Nachweises,
 - 2. bei Unionsbefähigungszeugnissen für Sachkundige für die Fahrgastschifffahrt und für Sachkundige für Flüssigerdgas durch Vorlage der in § 133 Abs. 2 Z 3 und 5 genannten Nachweise.
+(2) Die Gültigkeit von Befähigungszeugnissen, die durch Zeitablauf ihre Gültigkeit verloren haben, kann ebenso unter den Voraussetzungen des Abs. 1 in Form der Ausstellung von neuen Zeugnissen verlängert werden.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40240224","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 138","id":"NOR40270573","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
 
 **Register für Unionsbefähigungszeugnisse**
 § 138. (1) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie führt ein Register der Unionsbefähigungszeugnisse, Schifferdienstbücher und Bordbücher, die unter ihrer bzw. seiner Zuständigkeit ausgestellt wurden, und gegebenenfalls auch der Urkunden, deren Gültigkeit verlängert wurde, die ausgesetzt oder entzogen oder die als verloren, gestohlen oder zerstört gemeldet wurden. Der Eintrag im Register stellt das Original dar.
 (2) Bei Unionsbefähigungszeugnissen werden im Register die im Unionsbefähigungszeugnis angeführten Daten, die Zustelladresse für ein schriftlich ausgefertigtes Unionsbefähigungszeugnis, die Kontaktdaten, der Status des Unionsbefähigungszeugnisses, die ausstellende Behörde sowie die Daten für die Nutzerverwaltung mit Zugangsdaten, Kontaktdaten und Berechtigungen der behördlichen Nutzer erfasst.
 (3) Bei Schifferdienstbüchern werden im Register der Name und die Nummer der Person, die über das Schifferdienstbuch verfügt, die Kontaktdaten, die Nummer des Schifferdienstbuches, das Ausstellungsdatum und die ausstellende Behörde erfasst.
 (4) Bei Bordbüchern werden im Register der Name des Fahrzeuges, die Einheitliche Europäische Schiffsnummer (ENINummer), die Nummer des Bordbuchs, das Ausstellungsdatum und die ausstellende Behörde erfasst.
-(5) Den zuständigen Stellen und Behörden der Europäischen Kommission, anderer EWRStaaten sowie von Drittstaaten und Internationalen Organisationen, denen die Europäische Kommission gemäß Art. 25 Abs. 2 lit. b) und Abs. 4 der Richtlinie 2017/2397/EU Zugang zur Datenbank gemäß Art. 25 Abs. 2 der Richtlinie 2017/2397/EU gewährt, ist der jederzeitige Zugriff auf die im Register nach Abs. 1 befindlichen Daten gemäß der in Anhang 1 der Delegierten Verordnung (EU) 473/2020 zur Ergänzung der Richtlinie 2017/2397/EU in Bezug auf die Standards der Datenbanken für Unionsbefähigungszeugnisse, Schifferdienstbücher und Bordbücher, ABl. Nr. L 100 vom 01.04.2020 S. 1, definierten Nutzer- und Zugangsrechte zu gewährleisten.
+(5) Den zuständigen Stellen und Behörden der Europäischen Kommission, der EWRStaaten sowie von Drittstaaten und Internationalen Organisationen, denen die Europäische Kommission gemäß Art. 25 Abs. 2 lit. b) und Abs. 4 der Richtlinie 2017/2397/EU Zugang zur Datenbank gemäß Art. 25 Abs. 2 der Richtlinie 2017/2397/EU gewährt, ist der jederzeitige Zugriff auf die im Register nach Abs. 1 befindlichen Daten gemäß der in Anhang 1 der Delegierten Verordnung (EU) 473/2020 zur Ergänzung der Richtlinie 2017/2397/EU in Bezug auf die Standards der Datenbanken für Unionsbefähigungszeugnisse, Schifferdienstbücher und Bordbücher, ABl. Nr. L 100 vom 01.04.2020 S. 1, definierten Nutzer- und Zugangsrechte zu gewährleisten.
 (6) Die im Register erfassten und für die schriftliche Ausfertigung von Unionsbefähigungszeugnissen, Schifferdienstbüchern und Bordbüchern erforderlichen Daten können an die mit der schriftlichen Ausfertigung beauftragten Stellen und Behörden übermittelt werden.
 (7) Alle personenbezogenen Daten, die sich in dem in Abs. 1 genannten Register befinden, müssen mit dem 120. Geburtstag der betroffenen Person gelöscht werden.
 (8) Unbeschadet des Abs. 7 sind personenbezogene Daten jedenfalls nach Mitteilung über das Ableben der betroffenen Person oder spätestens 10 Jahre nach Verlust der Gültigkeit einer Berechtigung zu löschen.
@@ -1907,7 +1989,7 @@ Durch Verordnung sind nähere Bestimmungen über diese Voraussetzungen unter Ber
 (3) Durch Verordnung können nähere Bestimmung zum Evaluierungs- und Qualitätssicherungsverfahren festgelegt werden.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40240226","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 141","id":"NOR40270574","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
 
 **3. Hauptstück**
 **Sonstige Befähigungsausweise**
@@ -1921,7 +2003,7 @@ Durch Verordnung sind nähere Bestimmungen über diese Voraussetzungen unter Ber
   - d) schwimmende Geräte, deren Länge weniger als 20 m beträgt,
   - e) Fahrzeuge des Bundesheeres, des öffentlichen Sicherheitsdienstes, des Katastrophenschutzes, der Schifffahrtsbehörden sowie der Feuerwehr und anderer Notfalldienste;
 - 3. Streckenzeugnis – AT: Berechtigung zum Befahren von österreichischen Binnenwasserstraßenabschnitten mit besonderen Risiken in Verbindung mit Schiffsführerzeugnissen, die keine Unionsbefähigungszeugnisse sind;
-- 4. Schiffsführerpatent – 20 m: Berechtigung zur selbständigen Führung von Fahrzeugen jeder Art, deren Länge weniger als 20 m beträgt und die nicht mehr als 12 Fahrgäste befördern, soweit sie nicht unter § 117 Abs. 2 fallen, auf Wasserstraßen und sonstigen Binnengewässern, sowie von Fahrgastschiffen, deren Länge weniger als 20 m beträgt, auf Binnengewässern, ausgenommen Wasserstraßen;
+- 4. Schiffsführerpatent – 20 m: Berechtigung zur selbständigen Führung von Fahrzeugen jeder Art, deren Länge weniger als 20 m beträgt und die nicht mehr als 12 Fahrgäste befördern, soweit sie nicht unter § 117 Abs. 2 fallen, sowie für Fahrzeuge gemäß § 117 Abs. 3, deren Länge weniger als 20 m beträgt, auf Wasserstraßen und sonstigen Binnengewässern, sowie von Fahrgastschiffen, deren Länge weniger als 20 m beträgt, auf Binnengewässern, ausgenommen Wasserstraßen;
 - 5. Schiffsführerpatent – 10 m: Berechtigung zur selbständigen Führung von Kleinfahrzeugen mit einer Länge bis zu 10 m, soweit sie nicht unter § 117 Abs. 2 fallen, auf Wasserstraßen und sonstigen Binnengewässern;
 - 6. Decksfrau – AT bzw. Decksmann – AT;
 - 7. Maschinistin bzw. Maschinist.
@@ -2023,10 +2105,10 @@ Durch Verordnung sind nähere Bestimmungen über diese Voraussetzungen unter Ber
 (2) Die Höhe der jeweiligen Prüfungstaxe ist entsprechend dem Berechtigungsumfang des angestrebten Befähigungsausweises und dem damit verbundenen Prüfungsaufwand durch Verordnung festzusetzen.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR40240237","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 152","id":"NOR40270575","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
 
 **Verlängerung der Gültigkeit zeitlich befristeter Befähigungsausweise**
-§ 152. (1) Die Gültigkeit eines befristet ausgestellten Befähigungsausweises kann bei rechtzeitig vor Ablauf der Gültigkeit gestelltem Antrag durch Vorlage des in § 147 Abs. 2 Z 2 genannten Nachweises verlängert werden.
+§ 152. (1) Die Gültigkeit eines befristet ausgestellten Befähigungsausweises kann, unbeschadet der Übergangsvorschriften des § 156, über Antrag durch Vorlage des in § 147 Abs. 2 Z 2 genannten Nachweises verlängert werden. Dies gilt auch für Befähigungsausweise, die ihre Gültigkeit durch Zeitablauf verloren haben.
 (2) Die Verlängerung der Gültigkeit erfolgt in Form der Ausstellung eines neuen Befähigungsausweises gegen Rückgabe des Befähigungsausweises, dessen Gültigkeit befristet ist.
 
 ## § 153
@@ -2091,7 +2173,7 @@ Durch Verordnung sind nähere Bestimmungen über diese Voraussetzungen unter Ber
 § 157. Die nach den Bestimmungen der mit Bundesgesetz BGBl. Nr. 535/1978 auf Gesetzesstufe gestellten Schiffsführerschulenverordnung, BGBl. Nr. 353/1936, des Schiffahrtsgesetzes 1990, BGBl. Nr. 87/1989 in der Fassung des Bundesgesetzes BGBl. Nr. 429/1995, sowie des 8. Teils in der bis zum Inkrafttreten des Bundesgesetzes BGBl. I Nr. 180/2013 geltenden Fassung erteilten Bewilligungen ersetzen die Anzeige gemäß § 76 Abs. 3a.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR40240215","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 158","id":"NOR40270576","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -2113,6 +2195,7 @@ Durch Verordnung sind nähere Bestimmungen über diese Voraussetzungen unter Ber
 (14) Das Inhaltsverzeichnis, § 1 Abs. 4, § 2 Z 1, 46 und 47, § 6, § 18 Abs. 5, § 20 Abs. 1, § 21 Abs. 1, § 23 Abs. 2 und 5, § 29 Abs. 3, § 31 Abs. 1, 3a und 5, § 37 Abs. 4, § 38 Abs. 4 und Abs. 8 Z 2, § 40 Abs. 3 Z 2 und 4, § 42 Abs. 2 Z 2a und 21a, § 78 Abs. 1 Z 1, § 100 Abs. 2, § 101 Abs. 1 Z 3, 4, 5 und 6, § 102 Abs.2, 3 sowie 7 bis 9, § 103 Abs. 3 und Abs. 7 Z 1, § 105 Abs. 2 bis 5, § 106 Abs. 1 Z 6 und Abs. 2 Z 4, § 108, § 109 Abs. 1, 2, 2a, 3, 4, 6, 7 und 10, § 110, § 111 Abs. 3 und 4, § 112 Abs. 2, 2a bis 2c und 4, § 113 Abs. 1 lit. e, § 121 Abs. 1, § 124 Abs. 3 und 4, § 129 Abs. 1 Z 4 und 5, § 149 und § 153 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2018 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (15) § 152b. samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt rückwirkend am 14. März 2020 in Kraft.
 (16) Das Inhaltsverzeichnis, § 1 Abs. 4, § 2 Z 11a., Z 15, Z 15a., Z 15b., Z 32, Z 42 bis 47, § 5 Abs. 2d letzter Satz, § 6 Abs. 3, § 14, § 24 Abs. 9 und 17, § 26 Abs. 1 letzter Halbsatz, § 31 Abs. 1, § 42 Abs. 2 Z 3, § 49 Abs. 1 Z 7, § 76 Abs. 3c, § 77 Abs. 1 Z 7, § 80 Abs. 2 Z 1 und 2, § 83 Abs. 3 und 5, § 99 Abs. 3, § 108 Abs. 5 und 6, § 109 Abs. 10, der 7. Teil, § 158 Abs. 16, § 162 Z 8 und § 163 Abs. 3 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 230/2021 treten mit 17. Jänner 2022 in Kraft.
+(17) Das Inhaltsverzeichnis, § 1 Abs. 4, § 2 Abs. 2, § 4a samt Überschrift, § 38 Abs. 8 Z 2, § 40, § 42 Abs. 4, 5 und 6, die §§ 47a, 47b, 48a, 49a sowie 49b jeweils samt Überschriften, § 58 Abs. 12, 12a und 14, § 71 Abs. 6, § 71a samt Überschrift, § 76 Abs. 1 Z 3 und Abs. 2, 77 Abs. 1 Z 3, § 78 Abs. 2 Z 1, § 80 Abs. 3, § 85a samt Überschrift, § 87a samt Überschrift, § 89 Abs. 3, § 112 Abs. 5, § 113 Abs. 1 Z 4, § 117 Abs. 2a und 4, § 132 Abs. 1, § 135 Abs. 2, § 137, § 138 Abs. 5, § 152 Abs. 1 sowie § 162 Z 7 bis 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2025 treten mit Ablauf des Tages der Kundmachung in Kraft. Auf Vorhaben im Anwendungsbereich der Richtlinie (EU) 2021/1187, für die ein Genehmigungsverfahren nach dem 3. Teil vor dem 10. August 2023 eingeleitet wurde, sind diese Änderungen nicht anzuwenden.
 
 ## § 159
 <!-- {"label":"§ 159","id":"NOR40240216","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
@@ -2135,7 +2218,7 @@ Durch Verordnung sind nähere Bestimmungen über diese Voraussetzungen unter Ber
 § 161. Die in diesem Bundesgesetz zitierten bundesgesetzlichen Vorschriften sind in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR40240243","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 162","id":"NOR40270577","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
 
 **Umsetzungshinweis**
 § 162. Durch die Bestimmungen dieses Bundesgesetzes werden umgesetzt:
@@ -2145,9 +2228,10 @@ Durch Verordnung sind nähere Bestimmungen über diese Voraussetzungen unter Ber
 (Anm.: Z 4 aufgehoben durch Z 31, BGBl. I Nr. 230/2021)
 - 5. die Richtlinie 2005/44/EG über harmonisierte Binnenschifffahrtsinformationsdienste (RIS) auf den Binnenwasserstraßen der Gemeinschaft, ABl. Nr. L 255 vom 30.9.2005 S. 152, zuletzt geändert durch Verordnung (EG) Nr. 219/2009, ABl. Nr. L 87 vom 31.03.2009 S. 109;
 - 6. die Richtlinie 2006/87/EG über die technischen Vorschriften für Binnenschiffe und zur Aufhebung der Richtlinie 82/714/EWG des Rates, ABl. Nr. L 389 vom 30.12.2006 S. 1, zuletzt geändert durch Richtlinie 2012/49/EU, ABl. Nr. L 6 vom 10.01.2013 S. 49;
-- 7. die Richtlinie 2009/100/EG über die gegenseitige Anerkennung von Schiffsattesten für Binnenschiffe, ABl. Nr. L 259 vom 02.10.2009 S. 8.
-- 8. die Richtlinie 2017/2397/EU über die Anerkennung von Berufsqualifikationen in der Binnenschifffahrt und zur Aufhebung der Richtlinien 91/672/EWG und 96/50/EG des Rates, ABl. Nr. L 345 vom 27.12.2017, S. 53.
-- 9. die Richtlinie 2021/1233/EU zur Abänderung der Richtlinie 2017/2397/EU bezüglich der Übergangsbestimmungen für die Anerkennung von Zeugnissen von Drittstaaten.
+- 7. die Richtlinie 2009/100/EG über die gegenseitige Anerkennung von Schiffsattesten für Binnenschiffe, ABl. Nr. L 259 vom 02.10.2009 S. 8, in der Fassung der Richtlinie (EU) 2016/1629, ABl. Nr. L 252 vom 16.09.2016 S. 118;
+- 8. die Richtlinie 2017/2397/EU über die Anerkennung von Berufsqualifikationen in der Binnenschifffahrt und zur Aufhebung der Richtlinien 91/672/EWG und 96/50/EG, ABl. Nr. L 345 vom 27.12.2017 S. 53, zuletzt geändert durch die Delegierte Verordnung (EU) 2022/184, ABl. Nr. L 30 vom 11.02.2022 S. 3;
+- 9. die Richtlinie 2021/1233/EU zur Abänderung der Richtlinie 2017/2397/EU bezüglich der Übergangsmaßnahmen für die Anerkennung von Zeugnissen von Drittstaaten, ABl. Nr. L 274 vom 30.07.2021 S. 52;
+- 10. die Richtlinie (EU) 2021/1187 über die Straffung von Maßnahmen zur rascheren Verwirklichung des transeuropäischen Verkehrsnetzes (TENV), ABl. Nr. L 258 vom 20.07.2021 S. 1.
 
 ## § 163
 <!-- {"label":"§ 163","id":"NOR40241222","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
