@@ -39,7 +39,7 @@ Auf Rechtsträger gemäß Z 2 bis 4 ist dieses Bundesgesetz nur dann anzuwenden,
 (4) Dieses Bundesgesetz ist nicht auf Unternehmen anzuwenden, die auch gemäß Art. 14 der Verordnung (EU) Nr. 648/2012 zugelassen sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40250081","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40270427","since":"2025-07-24","amended_by":"BGBl. I Nr. 34/2025"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes gelten folgende Begriffsbestimmungen:
@@ -150,6 +150,9 @@ Auf Rechtsträger gemäß Z 2 bis 4 ist dieses Bundesgesetz nur dann anzuwenden,
     - bb) Tochterunternehmen anderer Abwicklungseinheiten sind oder
     - cc) in einem Drittland niedergelassene Unternehmen sind, die gemäß dem Abwicklungsplan nicht der Abwicklungsgruppe angehören, und deren Tochterunternehmen oder
   - b) eine Zentralorganisation, Kreditinstitute und deren Tochterunternehmen, die einem Kreditinstitute-Verbund gemäß § 30a BWG angehören, wenn mindestens eines dieser Kreditinstitute oder Unternehmen oder die Zentralorganisation eine Abwicklungseinheit ist;
+- 82c. Liquidationseinheit: eine in der Union niedergelassene juristische Person, für die,
+  - a) im Fall eines Unternehmens, das Teil einer Gruppe ist, der Gruppenabwicklungsplan gemäß § 22 vorsieht, dass das Unternehmen im Wege eines regulären Insolvenzverfahrens zu liquidieren ist, oder das Unternehmen innerhalb einer Abwicklungsgruppe, bei dem es sich nicht um eine Abwicklungseinheit handelt, für die im Gruppenabwicklungsplan die Ausübung von Herabschreibungs- und Umwandlungsbefugnissen nicht vorgesehen ist, oder
+  - b) im Fall eines Unternehmens, das nicht Teil einer Gruppe ist, im Abwicklungsplan gemäß § 19 vorgesehen ist, dass das Unternehmen im Wege eines regulären Insolvenzverfahrens zu liquidieren ist;
 - 83. EU-Tochterunternehmen: ein Institut, das in einem Mitgliedstaat niedergelassen ist und Tochterunternehmen eines Drittlandsinstituts oder eines Drittlandsmutterunternehmens ist;
 - 84. EU-Mutterunternehmen: ein EU-Mutterinstitut, eine EU-Mutterfinanzholdinggesellschaft oder eine gemischte EU-Mutterfinanzholdinggesellschaft;
 - 85. Drittlandsinstitut: ein Unternehmen, dessen Hauptsitz sich in einem Drittland befindet und von der Begriffsbestimmung des „Instituts“ erfasst würde, wenn es in der Union niedergelassen wäre.
@@ -1891,7 +1894,7 @@ ergibt.
 - 6. die Auswirkungen etwaiger Umstrukturierungskosten auf die Rekapitalisierung der Abwicklungseinheit.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40234693","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 102","id":"NOR40270428","since":"2025-07-24","amended_by":"BGBl. I Nr. 34/2025"} -->
 
 **Festlegung des Mindestbetrags an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten**
 § 102. (1) Die in § 100 Abs. 1 genannte Anforderung ist von der Abwicklungsbehörde nach Anhörung der FMA anhand folgender Kriterien zu bestimmen:
@@ -1903,7 +1906,19 @@ ergibt.
 (2) Ist im Abwicklungsplan vorgesehen, dass gemäß einem in § 20 Abs. 3 genannten Szenario Abwicklungsmaßnahmen zu treffen sind oder dass von den Befugnissen, relevante Kapitalinstrumente und berücksichtigungsfähige Verbindlichkeiten im Einklang mit den §§ 70 und 71 herabzuschreiben oder umzuwandeln, Gebrauch zu machen ist, so muss die in § 100 Abs. 1 genannte Anforderung hoch genug sein, um Folgendes zu gewährleisten:
 - 1. Die erwarteten Verluste, die das Unternehmen zu tragen hat, werden vollständig absorbiert (Verlustabsorption);
 - 2. die Abwicklungseinheit und ihre Tochterunternehmen, bei denen es sich um Institute oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4, aber nicht um Abwicklungseinheiten handelt, werden auf ein Niveau rekapitalisiert, das ihnen ermöglicht, weiterhin den Zulassungsvoraussetzungen zu genügen und die Tätigkeiten, für die sie gemäß BWG oder WAG 2018 oder einem vergleichbaren Gesetzgebungsakt konzessioniert sind, für einen angemessenen Zeitraum, der nicht länger als ein Jahr ist, weiter auszuüben (Rekapitalisierung).
-(3) Sieht der Abwicklungsplan für das Unternehmen eine Liquidation im Rahmen des normalen Insolvenzverfahrens oder anderer gleichwertiger nationaler Verfahren vor, so bewertet die Abwicklungsbehörde, ob es gerechtfertigt ist, die in § 100 Abs. 1 genannte Anforderung für dieses Unternehmen zu beschränken, sodass sie nicht über den zur Absorption der Verluste gemäß Abs. 2 Z 1 ausreichenden Betrag hinausgeht. In der Bewertung der Abwicklungsbehörde wird insbesondere die im ersten Satz genannte Beschränkung hinsichtlich etwaiger Auswirkungen auf die Finanzmarktstabilität und auf die Ansteckungsgefahr für das Finanzsystem evaluiert. Kommt die Abwicklungsbehörde in ihrer Bewertung zum Schluss, dass eine Beschränkung der in § 100 Abs. 1 genannten Anforderung gerechtfertigt ist und nicht über den zur Absorption der Verluste gemäß Abs. 2 Z 1 ausreichenden Betrag hinausgeht, teilt sie dies dem Unternehmen im Rahmen der Information gemäß § 20 Abs. 5 letzter Satz mit.
+(Anm.: Abs. 3 aufgehoben durch Art. 2 Z 2, BGBl. I Nr. 34/2025)
+(3a) Die Abwicklungsbehörde legt die in § 100 Abs. 1 genannte Anforderung nicht für Liquidationseinheiten fest.
+(3b) Abweichend vom Grundsatz des Abs. 3a kann die Abwicklungsbehörde die in § 100 Abs. 1 genannte Anforderung für eine Liquidationseinheit auf Einzelinstitutsebene in Höhe eines Betrages festlegen, der die Verlustabsorption gemäß § 100 Abs. 1 übersteigt. Die Festlegung hat unter Beachtung möglicher Auswirkungen auf die Finanzstabilität, das Risiko einer Ansteckungsgefahr für das Finanzsystem und die Finanzierungsfähigkeit von Einlagensicherungssystemen zu erfolgen. In diesen Fällen hat die Liquidationseinheit die in § 100 Abs. 1 genannte Anforderung durch
+- 1. Eigenmittel,
+- 2. berücksichtigungsfähige Verbindlichkeiten, die den in Art. 72a der Verordnung (EU) Nr. 575/2013 angeführten Kriterien für die Berücksichtigungsfähigkeit entsprechen, wobei berücksichtigungsfähige Verbindlichkeiten gemäß Art. 72b Abs. 2 Buchstaben b und d der genannten Verordnung davon ausgenommen sind, oder
+- 3. Verbindlichkeiten gemäß § 101 Abs. 3
+einzuhalten.
+(3c) Art. 77 Abs. 2 und Art. 78a der Verordnung (EU) Nr. 575/2013 gelten nicht für Liquidationseinheiten, für die die Abwicklungsbehörde die in § 100 Abs. 1 genannte Anforderung nicht festgelegt hat.
+(3d) Positionen in Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten, die von Tochterinstituten begeben werden, die Liquidationseinheiten sind und für die die Abwicklungsbehörde die in § 100 Abs. 1 genannte Anforderung nicht festgelegt hat, werden nicht gemäß Art. 72e Abs. 5 der Verordnung (EU) Nr. 575/2013 in Abzug gebracht.
+(3e) Abweichend von Abs. 3d hat ein Unternehmen gemäß § 1 Abs. 1, das zwar selbst keine Abwicklungseinheit ist, aber
+- 1. ein Tochterunternehmen einer Abwicklungseinheit ist, oder
+- 2. ein Tochterunternehmen eines Drittlandunternehmens ist, das eine Abwicklungseinheit wäre, wenn es in der Union niedergelassen wäre,
+seine Position in Eigenmittelinstrumenten in Tochterinstituten, die derselben Abwicklungsgruppe angehören und bei denen es sich um Liquidationseinheiten handelt, für die die Abwicklungsbehörde die Anforderungen nach § 100 Abs. 1 nicht festgelegt hat, in Abzug zu bringen, wenn der Gesamtbetrag dieser Position 7 vH des Gesamtbetrags seiner Eigenmittel und Verbindlichkeiten entspricht oder übersteigt, die die in § 105 Abs. 8 festgelegten Kriterien für die Berücksichtigungsfähigkeit erfüllen, bei einer jährlichen Berechnung zum 31. Dezember als Durchschnitt der vergangenen zwölf Monate.
 (4) Für Abwicklungseinheiten entspricht der in Abs. 2 genannte Betrag
 - 1. für die Zwecke der Berechnung der Anforderung gemäß § 100 Abs. 1 nach Maßgabe von § 100 Abs. 2 Z 1 der Summe aus
   - a) den bei der Abwicklung zu absorbierenden Verlusten, die den Anforderungen des Art. 92 Abs. 1 lit. c der Verordnung (EU) Nr. 575/2013 und des § 70b BWG an die Abwicklungseinheit auf konsolidierter Basis auf Ebene der Abwicklungsgruppe entsprechen, und
@@ -1951,7 +1966,7 @@ Liegt keine Entscheidung gemäß Abs. 13 vor, so haben jegliche Entscheidungen g
 (24) Für die Zwecke der Abs. 4 bis 10 und 15 bis 21 sind die Kapitalanforderungen so auszulegen, wie es die zuständigen Behörden bei der Anwendung der Übergangsbestimmungen tun, die in Teil 10 Titel I Kapitel 1, 2 und 4 der Verordnung (EU) Nr. 575/2013 und in den nationalen Rechtsvorschriften zur Ausübung der Optionen, die den zuständigen Behörden im Rahmen der Verordnung (EU) Nr. 575/2013 zur Verfügung stehen, festgelegt sind.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40234694","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 103","id":"NOR40270429","since":"2025-07-24","amended_by":"BGBl. I Nr. 34/2025"} -->
 
 **Mindestbetrag an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten für Abwicklungseinheiten von Global Systemrelevanten Instituten und bedeutenden EUTochterunternehmen von Global Systemrelevanten Instituten aus Drittstaaten**
 § 103. (1) Abwicklungseinheiten, bei denen es sich um ein GSRI oder ein Tochterunternehmen eines GSRI handelt, haben einen Mindestbetrag an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten zu halten, der aus folgenden Bestandteilen besteht:
@@ -1961,9 +1976,9 @@ Liegt keine Entscheidung gemäß Abs. 13 vor, so haben jegliche Entscheidungen g
 - 1. den in den Art. 92b und 494 der Verordnung (EU) Nr. 575/2013 genannten Anforderungen und
 - 2. jeglicher zusätzlichen Anforderung an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten, die von der Abwicklungsbehörde im Zusammenhang mit diesem bedeutenden Tochterunternehmen gemäß Abs. 3 festgelegt wurde und mit Eigenmitteln und Verbindlichkeiten zu erfüllen ist, die den in den §§ 105 und 137 Abs. 4 genannten Bedingungen genügen.
 (3) Ist die Abwicklungsbehörde die für eine Abwicklungseinheit, bei der der es sich um ein GSRI, einen Teil eines GSRI oder ein bedeutendes EUTochterunternehmen eines GSRI aus einem Drittstaat handelt, zuständige Abwicklungsbehörde, legt sie eine zusätzliche Anforderung an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten gemäß Abs. 1 Z 2 und Abs. 2 Z 2 fest, wenn die in Abs. 1 Z 1 oder Abs. 2 Z 1 genannte Anforderung nicht ausreicht, um die Bedingungen gemäß § 102 zu erfüllen, in einer Höhe, die die Erfüllung der Bedingungen gemäß § 102 sicherstellt.
-(4) Handelt es sich bei mehr als einem Tochterunternehmen desselben GSRI um Abwicklungseinheiten und ist die Abwicklungsbehörde die für diese Tochterunternehmen zuständige Abwicklungsbehörde, hat die Abwicklungsbehörde die zusätzliche Anforderung an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten gemäß Abs. 1 lit. b und Abs. 2 lit. b für die Zwecke des § 105b Abs. 4
-- 1. für jede Abwicklungseinheit;
-- 2. für das EUMutterunternehmen unter der Annahme, dass es sich um die einzige Abwicklungseinheit des GSRI handelt,
+(4) Handelt es sich bei mehr als einem Tochterunternehmen desselben G-SRI um Abwicklungseinheiten oder Drittlandseinheiten, die Abwicklungseinheiten wären, wenn sie in der Union niedergelassen wären, und ist die Abwicklungsbehörde die für diese Tochterunternehmen zuständige Abwicklungsbehörde, hat die Abwicklungsbehörde die zusätzliche Anforderung an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten gemäß Abs. 1 Z 2 und Abs. 2 Z 2 für die Zwecke des § 105b Abs. 4
+- 1. für jede Abwicklungseinheit oder Drittlandseinheit, die eine Abwicklungseinheit wäre, wenn sie in der Union niedergelassen wäre;
+- 2. für das EU-Mutterunternehmen unter der Annahme, dass es sich um die einzige Abwicklungseinheit des G-SRI handelt,
 festzulegen.
 (5) Die Abwicklungsbehörde hat im Bescheid die Entscheidung zur Vorschreibung einer zusätzlichen Anforderung an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten gemäß Abs. 1 lit. b und Abs. 2 lit. b unter Berücksichtigung der Bedingungen des Abs. 3 festzustellen.
 (6) Die FMA hat der Abwicklungsbehörde unverzüglich jegliche Änderung des zusätzlichen Eigenmittelerfordernisses gemäß § 70b BWG anzuzeigen. Daraufhin hat die Abwicklungsbehörde die Angemessenheit der Höhe der zusätzlichen Anforderung an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten gemäß Abs. 1 Z 2 und Abs. 2 Z 2 zu überprüfen und, unter Berücksichtigung der Bedingungen des Abs. 3, gegebenenfalls einen neuen Bescheid zu erlassen.
@@ -1977,14 +1992,32 @@ festzulegen.
 (3) Ist die Abwicklungsbehörde die für eine Abwicklungsgruppe, die ein Kreditinstitutsverbund gemäß § 30a BWG ist, zuständige Abwicklungsbehörde, hat sie unter Berücksichtigung der Merkmale des § 30a Abs. 10 BWG und der von ihr bevorzugten Abwicklungsstrategie festzulegen, welche Unternehmen dieser Abwicklungsgruppe in welcher Höhe und Weise § 102 Abs. 4 bis 12 und § 103 Abs. 1 zu erfüllen haben, um zu gewährleisten, dass die Abwicklungsgruppe gesamthaft die Anforderungen gemäß Abs. 1 und 2 erfüllt.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40234696","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 105","id":"NOR40270430","since":"2025-07-24","amended_by":"BGBl. I Nr. 34/2025"} -->
 
 **Mindestbetrag an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten bei Unternehmen, die selbst keine Abwicklungseinheiten sind**
 § 105. (1) Institute, die Tochterunternehmen einer Abwicklungseinheit oder eines Drittlandunternehmens aber selbst keine Abwicklungseinheiten sind, haben den in § 102 festgelegten Anforderungen auf Ebene des Einzelunternehmens nachzukommen.
 (2) Nach Anhörung der FMA kann die Abwicklungsbehörde einem Unternehmen gemäß § 1 Abs. 1 Z 2, 3 oder 4, das ein Tochterunternehmen einer Abwicklungseinheit aber selbst keine Abwicklungseinheit ist, einen Mindestbetrag an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten vorschreiben.
 (3) Abweichend von Abs. 1 haben EUMutterunternehmen, die selbst keine Abwicklungseinheiten, aber Tochterunternehmen von Drittlandunternehmen sind, den in den §§ 102 und 103 festgelegten Anforderungen auf konsolidierter Basis nachzukommen.
+(3a) Abweichend von Abs. 1 und 2 kann die Abwicklungsbehörde beschließen, die in § 102 festgelegte Anforderung für die in der Z 1 genannten Tochterunternehmen auf konsolidierter Basis festzulegen, wenn die Abwicklungsbehörde zum Schluss kommt, dass alle folgenden Bedingungen erfüllt sind:
+- 1. Das Tochterunternehmen erfüllt eine der folgenden Bedingungen:
+  - a) Das Tochterunternehmen wird direkt von der Abwicklungseinheit gehalten, wobei
+    - aa) die Abwicklungseinheit eine EU-Mutterfinanzholdinggesellschaft oder eine gemischte EU-Mutterfinanzholdinggesellschaft ist;
+    - bb) das Tochterunternehmen und die Abwicklungseinheit haben ihren Sitz in demselben Mitgliedstaat und sind Teil derselben Abwicklungsgruppe;
+    - cc) die Abwicklungseinheit ist selbst außer an dem betroffenen Tochterunternehmen weder unmittelbar an einem Tochterinstitut noch einem anderen Tochterunternehmen gemäß § 1 Abs. 1, das selbst Anforderungen gemäß § 102 zu erfüllen hat, beteiligt;
+    - dd) das Tochterunternehmen wäre nach Einschätzung der Abwicklungsbehörde unverhältnismäßig stark von den Abzugsregelungen des Art. 72e Abs. 5 der Verordnung (EU) Nr. 575/2013 betroffen;
+  - b) das Tochterunternehmen unterliegt der Anforderung gemäß § 70b BWG nur auf konsolidierter Basis und die Festlegung der Anforderung gemäß § 102 auf konsolidierter Basis führt nicht dazu, dass der Rekapitalisierungsbedarf der Teilgruppe, die aus Unternehmen innerhalb des betreffenden Konsolidierungskreises besteht, für die Zwecke des § 102 Abs. 1 Z 2 zu hoch angesetzt wird, insbesondere wenn im selben Konsolidierungskreis vorwiegend Abwicklungseinheiten vertreten sind oder
+- 2. die Einhaltung der Anforderung gemäß § 102 auf konsolidierter Basis anstelle der Einhaltung dieser Anforderungen auf Einzelbasis beeinträchtigt nicht wesentlich eines der Folgenden:
+  - a) die Glaubwürdigkeit und Durchführbarkeit der Gruppenabwicklungsstrategie;
+  - b) die Fähigkeit des Tochterunternehmens, seine Eigenmittelanforderung nach Ausübung der Herabschreibungs- und Umwandlungsbefugnisse zu erfüllen;
+  - c) die Angemessenheit der internen Verlusttragungs- und Rekapitalisierungsmechanismen, einschließlich der Herabschreibung oder Umwandlung (§§ 70 bis 73) relevanter Kapitalinstrumente und berücksichtigungsfähiger Verbindlichkeiten des betreffenden Tochterunternehmens oder anderer Unternehmen der Abwicklungsgruppe.
 (4) Abwicklungsgruppen, die gemäß § 2 Z 82b lit. b bestimmt wurden, Kreditinstitute, die einer Zentralorganisation ständig zugeordnet, selbst aber keine Abwicklungseinheiten sind, eine Zentralorganisation, die keine Abwicklungseinheit ist, sowie alle Abwicklungseinheiten, die nicht den Anforderungen des § 104 Abs. 3 unterliegen, haben § 102 Abs. 15 bis 21 auf Ebene des Einzelunternehmens nachzukommen.
 (5) Für ein Unternehmen gemäß Abs. 1 bis 4 wird der Mindestbetrag an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten gemäß den §§ 105b und 137, je nach Anwendbarkeit, und anhand der in § 102 festgelegten Anforderungen bestimmt.
+(5a) Erfüllt ein in Abs. 1 genanntes Unternehmen die in § 100 Abs. 1 genannte Anforderung auf konsolidierter Basis, so umfasst der Mindestbetrag an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten dieses Unternehmens die folgenden Verbindlichkeiten, die gemäß Abs. 8 Z 1 von einem in der Union niedergelassenen und in die Konsolidierung dieses Unternehmens einbezogenen Tochterunternehmen begeben wurden:
+- 1. Verbindlichkeiten, die entweder direkt oder indirekt über andere Unternehmen derselben Abwicklungsgruppe, die nicht in die Konsolidierung des Unternehmens einbezogen sind und die in § 100 Abs. 1 genannte Anforderung auf konsolidierter Basis erfüllen, an die Abwicklungseinheit begeben und von dieser erworben wurden;
+- 2. Verbindlichkeiten, die an einen der bestehenden Anteilseigner begeben wurden, der nicht Teil derselben Abwicklungsgruppe ist.
+(5b) Die Verbindlichkeiten gemäß Abs. 5a Z 1 und 2 dürfen den Betrag nicht übersteigen, der sich ergibt, wenn von dem Betrag der in § 100 Abs. 1 genannten Anforderung, die für das in die Konsolidierung einbezogene Tochterunternehmen gilt, die Summe aus Z 1 und 2 abgezogen wird:
+- 1. die Verbindlichkeiten, die entweder direkt oder indirekt über andere Unternehmen derselben Abwicklungsgruppe, die in die Konsolidierung des betreffenden Unternehmens einbezogen sind, an das Unternehmen, das die in § 100 Abs. 1 genannte Anforderung auf konsolidierter Basis erfüllt, begeben und von ihm erworben wurden;
+- 2. der Betrag der gemäß Abs. 8 Z 2 begebenen Eigenmittel.
 (6) Ist die Abwicklungsbehörde die für ein Tochterunternehmen, bei dem es sich nicht um eine Abwicklungseinheit handelt, zuständige Abwicklungsbehörde, kann sie dieses von der Anwendung dieses Paragraphen ausnehmen, wenn
 - 1. sowohl das Tochterunternehmen als auch die Abwicklungseinheit ihren Sitz im Inland haben und Teil derselben Abwicklungsgruppe sind;
 - 2. die Abwicklungseinheit den Mindestbetrag an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten gemäß § 104 hält;
@@ -2039,7 +2072,7 @@ Für die Zwecke der Z 7 hat die Abwicklungseinheit auf Verlangen der Abwicklungs
 - 6. es ist kein wesentliches tatsächliches oder rechtliches Hindernis für die unverzügliche Übertragung von Eigenmitteln oder die Rückzahlung von Verbindlichkeiten zwischen der Zentralorganisation und den ihr ständig zugeordneten Kreditinstituten im Fall der Abwicklung vorhanden oder abzusehen.
 
 ## § 105b
-<!-- {"label":"§ 105b","id":"NOR40234713","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 105b","id":"NOR40270431","since":"2025-07-24","amended_by":"BGBl. I Nr. 34/2025"} -->
 
 **Verfahren zur Bestimmung des Mindestbetrages an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten**
 § 105b. (1) Ist die Abwicklungsbehörde die für die Abwicklungseinheit zuständige Abwicklungsbehörde oder die für die Gruppenabwicklung zuständige Behörde oder die für ein Tochterunternehmen einer Abwicklungsgruppe, das der Anforderung gemäß § 105 auf Einzelunternehmensbasis unterliegt, zuständige Abwicklungsbehörde, hat sie sich zu bemühen, mit den anderen zuständigen Abwicklungsbehörden binnen vier Monaten zu einer gemeinsamen Entscheidung in Bezug auf Folgendes zu gelangen:
@@ -2051,10 +2084,10 @@ Die gemeinsame Entscheidung hat im Einklang mit den §§ 104 und 105 zu stehen.
 - 2. als die für ein Unternehmen einer Abwicklungsgruppe, bei dem es sich nicht um eine Abwicklungseinheit handelt, zuständige Abwicklungsbehörde an das Unternehmen;
 - 3. als die für die Abwicklungseinheit zuständige Abwicklungsbehörde an das EUMutterunternehmen, falls dieses EUMutterunternehmen nicht selbst eine Abwicklungseinheit derselben Abwicklungsgruppe ist.
 (3) In der gemeinsamen Entscheidung gemäß Abs. 1 kann vorgesehen werden, dass die Anforderungen gemäß § 102 Abs. 15 bis 21 von dem betreffenden Tochterunternehmen im Einklang mit § 105 Abs. 8, teilweise mit Instrumenten erfüllt werden können, die an Unternehmen, die nicht der Abwicklungsgruppe angehören, begeben und von diesen erworben werden, sofern dies im Einklang mit der Abwicklungsstrategie steht und die Abwicklungseinheit weder direkt noch indirekt ausreichende Instrumente erworben hat, die den Anforderungen des § 105 Abs. 8 genügen.
-(4) Handelt es sich bei mehr als einem Tochterunternehmen desselben GSRI um Abwicklungseinheiten, so hat
-- 1. die Abwicklungsbehörde als die für das GSRI zuständige Abwicklungsbehörde mit den in Abs. 1 genannten Abwicklungsbehörden, soweit angemessen und mit der Abwicklungsstrategie des GSRI vereinbar, oder
-- 2. die Abwicklungsbehörde als die für ein Tochterunternehmen eines GSRI zuständige Abwicklungsbehörde mit den in Abs. 1 genannten Abwicklungsbehörden und der für das GSRI zuständigen Abwicklungsbehörde
-die Anwendung von Art. 72e der Verordnung (EU) Nr. 575/2013 sowie eine eventuelle Anpassung zur weitest möglichen Verringerung oder Beseitigung der Differenz zwischen der Summe der in § 103 Abs. 4 Z 1 und der in Art. 12a der Verordnung (EU) Nr. 575/2013 genannten Beträge für einzelne Abwicklungseinheiten und der Summe der in § 103 Abs. 4 Z 2 und der in Art. 12a der Verordnung (EU) Nr. 575/2013 genannten Beträge für das EU-Mutterunternehmen zu erörtern und zu vereinbaren. Die Anpassung kann mit Rücksicht auf Unterschiede bei der Berechnung der Gesamtrisikobeträge in den betreffenden Mitgliedstaaten erfolgen, indem die Höhe der Anforderung gemäß § 103 angepasst wird. Sie darf jedoch nicht erfolgen, um Unterschiede auszugleichen, die sich aus Risikopositionen zwischen Abwicklungsgruppen ergeben. Die Summe der in § 103 Abs. 4 Z 1 und der in Art. 12a der Verordnung (EU) 575/2013 für einzelne Abwicklungseinheiten genannten Beträge darf nicht geringer sein als die Summe der in § 103 Abs. 4 Z 2 und der in Art. 12a der Verordnung (EU) 575/2013 genannten Beträge für das EU-Mutterunternehmen.
+(4) Handelt es sich bei mehr als einem Tochterunternehmen desselben G-SRI um Abwicklungseinheiten oder Drittlandseinheiten, die Abwicklungseinheiten wären, wenn sie in der Union niedergelassen wären, so hat
+- 1. die Abwicklungsbehörde als die für das G-SRI zuständige Abwicklungsbehörde mit den in Abs. 1 genannten Abwicklungsbehörden, soweit angemessen und mit der Abwicklungsstrategie des G-SRI vereinbar, oder
+- 2. die Abwicklungsbehörde als zuständige Abwicklungsbehörde für ein Tochterunternehmen eines G-SRI mit den in Abs. 1 genannten Abwicklungsbehörden und der für das G-SRI zuständigen Abwicklungsbehörde
+die Anwendung von Art. 72e der Verordnung (EU) Nr. 575/2013 sowie eine eventuelle Anpassung zur weitest möglichen Verringerung oder Beseitigung der Differenz zwischen der Summe der in § 103 Abs. 4 Z 1 und der in Art. 12a Buchstabe a der Verordnung (EU) Nr. 575/2013 genannten Beträge für einzelne Abwicklungseinheiten oder Drittlandseinheiten und der Summe der in § 103 Abs. 4 Z 2 und der in Art. 12a Buchstabe b der Verordnung (EU) Nr. 575/2013 genannten Beträge für das EUMutterunternehmen zu erörtern und zu vereinbaren. Die Anpassung kann mit Rücksicht auf Unterschiede bei der Berechnung der Gesamtrisikobeträge in den betreffenden Mitgliedstaaten oder Drittländern erfolgen, indem die Höhe der Anforderung gemäß § 103 angepasst wird. Sie darf jedoch nicht erfolgen, um Unterschiede auszugleichen, die sich aus Risikopositionen zwischen Abwicklungsgruppen ergeben. Die Summe der in § 103 Abs. 4 Z 1 und der in Art. 12a Buchstabe a der Verordnung (EU) Nr. 575/2013 genannten Beträge für einzelne Abwicklungseinheiten oder Drittlandseinheiten, die Abwicklungseinheiten wären, wenn sie in der Union niedergelassen wären, darf nicht geringer sein als die Summe der in § 103 Abs. 4 Z 2 und der in Art. 12a Buchstabe b der Verordnung (EU) Nr. 575/2013 genannten Beträge für das EU-Mutterunternehmen.
 (5) Ist die Abwicklungsbehörde die für die Abwicklungseinheit zuständige Abwicklungsbehörde und liegt binnen vier Monaten in Bezug auf die konsolidierte Anforderung für die Abwicklungsgruppe gemäß § 104 keine gemeinsame Entscheidung vor, so hat die Abwicklungsbehörde vorbehaltlich der Bestimmungen gemäß Abs. 6 allein zu entscheiden. Sie hat hierbei folgenden Punkten Rechnung zu tragen:
 - 1. der von den anderen zuständigen Abwicklungsbehörden vorgenommenen Bewertung der Unternehmen der Abwicklungsgruppe, bei denen es sich nicht um eine Abwicklungseinheit handelt;
 - 2. der Stellungnahme der für die Gruppenabwicklung zuständigen Behörde.
@@ -2080,7 +2113,7 @@ die Anwendung von Art. 72e der Verordnung (EU) Nr. 575/2013 sowie eine eventuell
 (15) Die Abwicklungsbehörde hat in Abstimmung mit den anderen zuständigen Abwicklungsbehörden die Einhaltung der Anforderung gemäß § 100 Abs. 1 zu überprüfen und trifft gegebenenfalls notwendige Entscheidungen gemäß Abs. 1 bis 14 parallel zur Ausarbeitung und Fortschreibung der Abwicklungspläne.
 
 ## § 105c
-<!-- {"label":"§ 105c","id":"NOR40234716","since":"2024-01-01","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 105c","id":"NOR40270432","since":"2025-07-24","amended_by":"BGBl. I Nr. 34/2025"} -->
 
 **Meldung und Offenlegung des Mindestbetrages an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten**
 § 105c. (1) Die Unternehmen gemäß § 1 Abs. 1, die dem Mindestbetrag gemäß § 100 Abs. 1 unterliegen, haben der FMA, der Abwicklungsbehörde und der Oesterreichischen Nationalbank unter Berücksichtigung der Vorgaben gemäß Abs. 2 folgende Angaben zu melden:
@@ -2100,9 +2133,9 @@ zu melden. Die FMA oder die Abwicklungsbehörde können von den in Abs. 1 genann
 - 2. die Zusammensetzung der unter Z 1 genannten Posten, einschließlich ihres Fälligkeitsprofils und ihres Rangs im regulären Insolvenzverfahren;
 - 3. die anzuwendenden Anforderungen gemäß §104 und § 105, ausgedrückt gemäß § 100 Abs. 2.
 Hat die Abwicklungsbehörde einen längeren Übergangszeitraum gemäß § 161 Abs. 7 festgesetzt, so gelten die Offenlegungspflichten gemäß diesem Absatz erst mit Ablauf des Übergangszeitraumes.
-(4) Die Abs. 1 und 3 sind für Unternehmen, deren Abwicklungsplan vorsieht, dass das Unternehmen im Wege eines regulären Insolvenzverfahrens zu liquidieren ist, nicht anzuwenden.
+(4) Die Abs. 1 und 3 gelten nicht für Liquidationseinheiten, es sei denn, die Abwicklungsbehörde hat für ein solches Unternehmen gemäß § 102 Abs. 3b die Anforderungen des § 100 Abs. 1 festgelegt. In diesem Fall legt die Abwicklungsbehörde Inhalt und Häufigkeit der Melde- und Offenlegungspflichten für dieses Unternehmen fest. Die Abwicklungsbehörde teilt der betreffenden Liquidationseinheit diese Melde- und Offenlegungspflichten mit, welche nicht über das zur Überwachung der Einhaltung der in § 102 Abs. 3b festgelegten Anforderungen erforderliche Maß hinausgehen.
 (5) Wurden Abwicklungsmaßnahmen durchgeführt oder wurde die Abschreibungs- oder Umwandlungsbefugnis gemäß § 70 ausgeübt, so gelten die Offenlegungspflichten gemäß Abs. 3 ab dem genannten Stichtag gemäß § 161 Abs. 5 für die Erfüllung der Anforderungen gemäß §§ 104 oder 105.
-(6) Die Abwicklungsbehörde hat der EBA den Mindestbetrag an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten, den sie für jedes Unternehmen in ihrer Zuständigkeit im Einklang mit §§ 104 oder 105 festgelegt hat, mitzuteilen.
+(6) Die Abwicklungsbehörde hat der EBA den Mindestbetrag an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten, den sie für jedes Unternehmen in ihrer Zuständigkeit im Einklang mit den §§ 104 und 105 festgelegt hat, sowie ihre für jedes in ihrer Zuständigkeit unterliegende Unternehmen gemäß § 105 Abs. 3a getroffene Entscheidung mitzuteilen.
 (7) Die Oesterreichische Nationalbank hat zu den Meldungen gemäß Abs. 1 Z 1 gutachterliche Äußerungen zu erstatten.
 (8) Die Abs. 1 bis 7 sind entsprechend auf Meldungen gemäß Art. 12 Abs. 2 der Verordnung (EU) Nr. 806/2014 anzuwenden.
 
@@ -3114,7 +3147,7 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 § 166. Mit der Vollziehung dieses Bundesgesetzes ist bezüglich der Befreiung von Gebühren nach dem GGG 1984 der Bundesminister für Justiz, hinsichtlich § 32 Abs. 4, § 59, § 60, § 117, § 118 Abs. 5 und § 119 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR40263609","since":"2024-07-20","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 167","id":"NOR40270433","since":"2025-07-24","amended_by":"BGBl. I Nr. 34/2025"} -->
 
 **Inkrafttreten und Anwendung**
 § 167. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2015 in Kraft.
@@ -3130,14 +3163,16 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 (11) § 160 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 ist erstmalig auf das FMAGeschäftsjahr 2023 anzuwenden. Vorauszahlungen sind erstmalig für das FMAGeschäftsjahr 2024 vorzuschreiben.
 (12) § 2 Z 3, 3b und 21, § 3 Abs. 5, § 4a Abs. 1 bis 4, § 50 Abs. 4 und 5, § 100 Abs. 3 bis 5, § 125 Abs. 1 bis 4, § 126 Abs. 1, 2, 5 und 6, § 127 Abs. 1, § 160 Abs. 1 und 1a, § 164 Abs. 2, § 167 und § 168 in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 treten mit 1. Februar 2023 in Kraft. § 123 Abs. 8 und § 164 Abs. 3 und 4 treten mit Ablauf des 31. Januar 2023 außer Kraft.
 (13) § 20 Abs. 5 Z 3 und 17, Anlage zu § 9 Z 16, Anlage zu § 21 Z 14, 14a, Anlage zu § 27 Z 4 und Z 4a, § 164 Abs. 2 Z 11 und § 168 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 treten mit 17. Jänner 2025 in Kraft.
+(14) § 2 Z 82c, § 102 Abs. 3a bis 3e, § 103 Abs. 4, § 105 Abs. 3a, 5a und 5b, § 105b Abs. 4, § 105c Abs. 4 und 6 und § 168 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2025 treten mit Ablauf des Tages der Kundmachung in Kraft; zugleich tritt § 102 Abs. 3 außer Kraft.
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR40263610","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 168","id":"NOR40270434","since":"2025-07-24","amended_by":"BGBl. I Nr. 34/2025"} -->
 
 **Umsetzungshinweis**
 § 168. (1) Mit dem Bundesgesetz BGBl. I Nr. 98/2021 wird die Richtlinie (EU) 2019/879 zur Änderung der Richtlinie 2014/59/EU in Bezug auf die Verlustabsorptions- und Rekapitalisierungskapazität von Kreditinstituten und Wertpapierfirmen und der Richtlinie 98/26/EG, ABl. Nr. L 150 vom 07.06.2019 S. 296, umgesetzt.
 (2) Mit dem Bundesgesetz BGBl. I Nr. 237/2022 wird die Richtlinie (EU) 2019/2034 über die Beaufsichtigung von Wertpapierfirmen und zur Änderung der Richtlinien 2002/87/EG, 2009/65/EG, 2011/61/EG, 2013/36/EU, 2014/59/EU und 2014/65/EU, ABl. Nr. L 314 vom 05.12.2019 S. 64, in der Fassung der Berichtigung ABl. Nr. L 214 vom 17.06.2021 S. 74, umgesetzt.
 (3) Das Bundesgesetz BGBl. I Nr. 112/2024 dient der Umsetzung der Richtlinie (EU) 2022/2556 zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU, 2013/36/EU, 2014/59/EU, 2014/65/EU, (EU) 2015/2366 und (EU) 2016/2341 hinsichtlich der digitalen operationalen Resilienz im Finanzsektor, ABl. Nr. L 333 vom 27.12.2022 S. 153.
+(4) Das Bundesgesetz BGBl. I Nr. 34/2025 dient der Umsetzung von Art. 2 der Verordnung (EU) 2022/2036 zur Änderung der Verordnung (EU) Nr. 575/2013 und der Richtlinie 2014/59/EU im Hinblick auf die aufsichtliche Behandlung global systemrelevanter Institute mit einer multiplen Abwicklungsstrategie und auf Methoden für die indirekte Zeichnung von Instrumenten, die zur Erfüllung der Mindestanforderung an Eigenmittel und berücksichtigungsfähige Verbindlichkeiten berücksichtigungsfähig sind, ABl. Nr. L 275 vom 25.10.2022 S. 1 sowie der Umsetzung von Art. 1 der Richtlinie (EU) 2024/1174 zur Änderung der Richtlinie 2014/59/EU und der Verordnung (EU) Nr. 806/2014 im Hinblick auf bestimmte Aspekte der Mindestanforderung an Eigenmittel und berücksichtigungsfähige Verbindlichkeiten, ABl. Nr. L 2024/1174 vom 22.04.2024.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195726","since":"2017-07-27"} -->
