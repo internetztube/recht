@@ -1544,7 +1544,7 @@ Dieses Bundesgesetz kann nur auf Grund von Selbständigen Anträgen von Abgeordn
 § 108a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40263204","since":"2024-07-12","amended_by":"BGBl. I Nr. 81/2024"} -->
+<!-- {"label":"§ 109","id":"NOR40270686","since":"2025-07-24","amended_by":"BGBl. I Nr. 32/2025"} -->
 
 **§ 109**
 (1) Dieses Bundesgesetz tritt – mit Ausnahme des § 86 – mit 1. Oktober 1975 in Kraft; § 86 tritt mit 1. Juli 1976 in Kraft.
@@ -1563,6 +1563,7 @@ Dieses Bundesgesetz kann nur auf Grund von Selbständigen Anträgen von Abgeordn
 (14) § 8 Abs. 3 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2023 tritt mit 15. Juni 2023 in Kraft. Gleichzeitig tritt § 8 Abs. 3 Z 6 außer Kraft.
 (15) § 8 Abs. 4 Z 2 und § 41a in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2023 treten mit 15. Juni 2023 in Kraft.
 (16) § 7a, § 14 Abs. 8 bis 10, § 23b Abs. 3 und 4, § 37a Abs. 1 zweiter Satz, § 47 Abs. 1 zweiter Satz und § 98 Abs. 5 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2024 treten mit 15. Juli 2024 in Kraft.
+(17) § 8 Abs. 5 und § 14 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2025 treten mit 1. September 2025 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40232233","since":"2021-04-01","amended_by":"BGBl. I Nr. 63/2021"} -->
