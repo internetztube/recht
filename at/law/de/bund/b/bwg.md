@@ -3590,7 +3590,7 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 (3) § 99b, § 99d Abs. 5 und § 103 Z 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40268769","since":"2025-03-18","amended_by":"BGBl. I Nr. 6/2025"} -->
+<!-- {"label":"§ 107","id":"NOR40270459","since":"2025-07-24","amended_by":"BGBl. I Nr. 37/2025"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3723,6 +3723,7 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 - 1. die Einträge im Inhaltsverzeichnis zur Überschrift des XV. Abschnitts und zu § 78, § 38 Abs. 2 Z 5, § 38 Abs. 2 Z 15 und 16 in der Fassung der Z 4, die Überschrift des XV. Abschnitts und § 79 Abs. 3 Z 5 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt; gleichzeitig tritt § 78 Abs. 7 außer Kraft;
 - 2. § 38 Abs. 2 Z 16 in der Fassung der Z 5 und § 79 Abs. 4a erster und zweiter Satz mit 1. Jänner 2026; gleichzeitig tritt § 79 Abs. 3 Z 5 außer Kraft.
 (117) § 21 Abs. 5, § 21b Abs. 1, § 33 Abs. 6, § 69 Abs. 1, § 79 Abs. 3 Z 7, § 98 Abs. 5d und § 105 Abs. 5 Z 2, Abs. 24 und 25 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2025 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(118) § 38 Abs. 1 zweiter und dritter Satz, § 69b Abs. 1 Z 5 und 7, § 77 Abs. 1 Z 1, § 103c Z 6 und § 103g Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2025 treten mit 1. September 2025 in Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
