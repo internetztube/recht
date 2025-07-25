@@ -740,13 +740,13 @@ Die in Frage kommenden Datenarten sind:
 § 22b. Für die Dienststellen des Bundes, der Länder und Gemeinden, die nicht unter die Bestimmungen des Arbeitsverfassungsgesetzes fallen, gelten unter Zugrundelegung der gesetzlichen Vorschriften über die Personalvertretung die Bestimmungen des § 22a mit der Maßgabe, dass die Tätigkeitsdauer fünf Jahre beträgt.
 
 ## Art. 2 § 22c
-<!-- {"label":"Art. 2 § 22c","id":"NOR40264113","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
+<!-- {"label":"Art. 2 § 22c","id":"NOR40271114","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Barrierefreiheitsbeauftragte**
-§ 22c. (1) Alle Bundesministerien einschließlich ihrer nachgeordneten Dienststellen, der Präsident oder die Präsidentin des Verfassungsgerichtshofes, des Verwaltungsgerichtshofes, des Rechnungshofes, des Nationalrates und des Bundesrates, die Volksanwaltschaft sowie das Bundesverwaltungsgericht und das Bundesfinanzgericht haben in ihrem Zuständigkeitsbereich Barrierefreiheitsbeauftragte sowie die erforderliche Anzahl von Stellvertretungen einzurichten.
+§ 22c. Alle Bundesministerien einschließlich ihrer nachgeordneten Dienststellen, der Präsident oder die Präsidentin des Verfassungsgerichtshofes, des Verwaltungsgerichtshofes, des Rechnungshofes, des Nationalrates und des Bundesrates, die Volksanwaltschaft sowie das Bundesverwaltungsgericht und das Bundesfinanzgericht haben in ihrem Zuständigkeitsbereich Barrierefreiheitsbeauftragte sowie die erforderliche Anzahl von Stellvertretungen einzurichten.
 
 ## Art. 2 § 22d
-<!-- {"label":"Art. 2 § 22d","id":"NOR40264114","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
+<!-- {"label":"Art. 2 § 22d","id":"NOR40271115","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Aufgaben**
 § 22d. (1) Die Barrierefreiheitsbeauftragten und ihre Stellvertretungen sind berufen, sich innerhalb ihrer Organisation mit Fragen der umfassenden Barrierefreiheit – einschließlich der Vornahme angemessener Vorkehrungen – für Bedienstete sowie externe Personen zu befassen.
@@ -763,7 +763,7 @@ Insbesondere sollen sie
   - 7. in Vergabeverfahren;
 - d) sich ressortübergreifend mit anderen Barrierefreiheitsbeauftragten austauschen sowie
 - e) mit Experten oder Expertinnen in den Behindertenorganisationen zusammenarbeiten.
-(2) Die in Abs. 1 genannten Stellen haben die Barrierefreiheitsbeauftragten und deren Stellvertretungen in die Planungsprozesse aller Maßnahmen einzubeziehen, die im Zusammenhang mit der umfassenden Barrierefreiheit für Menschen mit Behinderungen relevant sind.
+(2) Die in § 22c genannten Stellen haben die Barrierefreiheitsbeauftragten und deren Stellvertretungen in die Planungsprozesse aller Maßnahmen einzubeziehen, die im Zusammenhang mit der umfassenden Barrierefreiheit für Menschen mit Behinderungen relevant sind.
 
 ## Art. 2 § 22e
 <!-- {"label":"Art. 2 § 22e","id":"NOR40264115","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
@@ -818,7 +818,7 @@ Insbesondere sollen sie
 (Anm.: Abs. 7 Vollziehungsklausel)
 
 ## Art. 3 § 25
-<!-- {"label":"Art. 3 § 25","id":"NOR40264119","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
+<!-- {"label":"Art. 3 § 25","id":"NOR40271117","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Artikel III**
 **Übergangs- und Schlußbestimmungen**
@@ -853,6 +853,8 @@ Insbesondere sollen sie
 (27) § 10 Abs. 1c in der Fassung des Budgetbegleitgesetzes 2023, BGBl. I Nr. 185/2022, tritt mit 1. Jänner 2023 in Kraft.
 (28) § 6 Abs. 2 lit. d, § 10 Abs. 7 lit. a und b, § 10a Abs. 1 lit. c, § 11 Abs. 1 bis 4, § 11 Abs. 4 lit. a, c und g, Abs. 5, Abs. 6 und 8, § 14 Abs. 1, § 16 Abs. 6, § 19b Abs. 3 und 6, die Einleitung des § 22 Abs. 4, § 22c samt Überschrift, § 22d samt Überschrift, § 22e samt Überschrift, § 22f samt Überschrift, § 22g samt Überschrift sowie § 25a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2024 treten mit Ablauf des Tages ihrer Kundmachung in Kraft. § 14 Abs. 7 tritt rückwirkend mit 31. Juli 2016 in Kraft.
 (29) § 22h in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2024 tritt mit 1. Jänner 2025 in Kraft.
+(30) § 22c und § 22d Abs. 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
+(31) § 22g samt Überschrift in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft; gleichzeitig tritt § 20 samt Überschrift außer Kraft.
 
 ## Art. 3 § 25a
 <!-- {"label":"Art. 3 § 25a","id":"NOR40264120","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
