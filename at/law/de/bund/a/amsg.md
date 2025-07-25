@@ -1093,7 +1093,7 @@ Hinsichtlich der Beamten und Bediensteten des Arbeitsmarktservice, die mit Aufga
 § 77. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 41 Abs. 1 und 4, § 42, § 48 Abs. 5 und 6, § 49 Abs. 1, § 61 Abs. 1 1. Satz, § 62 Abs. 1, 2 und 3 und § 70 der Bundesminister für Finanzen, hinsichtlich § 61 Abs. 2, § 62 Abs. 4 und § 66 Abs. 2 der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich § 61 Abs. 1, soweit es Gerichts- und Justizverwaltungsabgaben betrifft, und § 62 Abs. 5 der Bundesminister für Justiz, hinsichtlich § 61 Abs. 1, soweit es Bundesverwaltungsabgaben betrifft, und § 65 der Bundeskanzler, hinsichtlich § 37e Abs. 3, § 40 Abs. 2, § 43 Abs. 4, 5 und 6, § 44 Abs. 2, § 45 Abs. 2, § 47 Abs. 2 und 3 und § 48 Abs. 2 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Soziales betraut.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40269453","since":"2025-05-31","amended_by":"BGBl. I Nr. 20/2025"} -->
+<!-- {"label":"§ 78","id":"NOR40271192","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 5 Abs. 4, 7 Abs. 4 Z 5 und 6, 13 Abs. 1, 15 Abs. 2, 20 Abs. 2, 54 Abs. 3 und 4, 62 Abs. 2 bis 4, 69 und 75 am 1. Juli 1994 in Kraft.
@@ -1152,6 +1152,7 @@ Hinsichtlich der Beamten und Bediensteten des Arbeitsmarktservice, die mit Aufga
 (52) § 50 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, tritt mit 1. Jänner 2024 in Kraft.
 (53) § 38a in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2023 tritt mit 1. Jänner 2024 in Kraft.
 (54) § 25 Abs. 9 und 9a sowie § 50 Abs. 2 und 3 in der Fassung des Budgetsanierungsmaßnahmengesetzes 2025 Teil II – BSMG 2025 II, BGBl. I Nr. 20/2025, treten mit 1. Juni 2025 in Kraft.
+(55) Das Inhaltsverzeichnis und § 27 samt Überschrift in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR40253098","since":"2023-06-22","amended_by":"BGBl. I Nr. 61/2023"} -->

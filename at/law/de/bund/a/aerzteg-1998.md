@@ -3684,6 +3684,12 @@ mit 1. Jänner 2023 fortzuführen.
 **Inkrafttretensbestimmung des Bundesgesetzes BGBl. I Nr. 195/2023**
 § 254. § 4 Abs. 3a, § 117f Abs. 2a, § 135 Abs. 1, § 140 Abs. 3 und 5, §§ 149 und 195e Abs. 2, §§ 250 und 251 Abs. 1 sowie § 253 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
+## § 254a
+<!-- {"label":"§ 254a","id":"NOR40271135","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+
+**Inkrafttretensbestimmung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025**
+§ 254a. § 89 samt Überschrift, § 130 Abs. 4 und § 199 Abs. 3 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
+
 ## § 255
 <!-- {"label":"§ 255","id":"NOR40260717","since":"2024-03-29","amended_by":"BGBl. I Nr. 21/2024"} -->
 
