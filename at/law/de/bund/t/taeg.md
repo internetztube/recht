@@ -550,7 +550,7 @@ Die Hausapotheke dient ausschließlich dem Bedarf der jeweils geführten Ordinat
 innehaben, gegen die in § 18 Abs. 2 und 3 angeführten Verpflichtungen verstoßen haben, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet. Juristische Personen (Tierärztegesellschaften) können nach dieser Gesetzesstelle auch verantwortlich gemacht werden, wenn mangelnde Überwachung oder Kontrolle durch eine oben genannte Person die Begehung dieser Verstöße durch eine für die juristische Person tätige Person ermöglicht hat. Eine Bestrafung der handelnden Personen gemäß Abs. 1 Z 8 ist nicht Voraussetzung für die Verhängung einer Geldstrafe nach Abs. 2.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40260631","since":"2024-05-22","amended_by":"BGBl. I Nr. 53/2024"} -->
+<!-- {"label":"§ 42","id":"NOR40271097","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **7. Abschnitt**
 **Schluss- und Übergangsbestimmungen**
@@ -560,6 +560,7 @@ innehaben, gegen die in § 18 Abs. 2 und 3 angeführten Verpflichtungen verstoß
 (3) § 6 Abs. 3a, § 8 Abs. 2 Z 8a, § 9 Abs. 4 und Abs. 7 Z 2, § 13 Abs. 1a, § 27 Abs. 1a und § 41 Abs. 1 Z 2a und 4 in der Fassung BGBl. I Nr. 65/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (3) § 5 Abs. 3, § 7 Abs. 5a, § 15 Abs. 3, § 20 Abs. 6 sowie § 23 Abs. 6 jeweils in der Fassung BGBl. I Nr. 186/2023, treten mit 1. Jänner 2024 in Kraft. Gleichzeitig tritt § 23 Abs. 7 außer Kraft.
 (4) § 8 in der Fassung von BGBl. I Nr. 53/2024 tritt mit 1. Juli 2024 in Kraft.
+(5) Das Inhaltsverzeichnis und § 29 samt Überschrift in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40237564","since":"2021-06-01"} -->

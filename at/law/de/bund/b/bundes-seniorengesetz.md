@@ -290,7 +290,7 @@ bestellt.
 § 26. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen (zB Senioren) gilt die gewählte Form für beide Geschlechter.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40142939","since":"2012-11-15","amended_by":"BGBl. I Nr. 94/2012"} -->
+<!-- {"label":"§ 27","id":"NOR40271119","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten, Übergangsbestimmungen**
 § 27. (1) Dieses Bundesgesetz tritt mit 1. Juli 1998 in Kraft.
@@ -303,6 +303,7 @@ bestellt.
 (6) § 19 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2001 tritt mit 1. Jänner 2002 in Kraft.
 (7) § 19 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 tritt rückwirkend mit 1. Jänner 2009 in Kraft.
 (8) § 1, § 4 Abs. 1, 2 und 3, § 5 Abs. 1 und 2, § 6 Abs. 1 und 2, § 8, § 9, § 11 Abs. 1 und 2, § 16, § 17, § 18 Abs. 2, § 19 Abs. 4, § 20, § 20a, § 22 Abs. 1 und 3, § 24 Abs. 2, 4, 5 und 6 sowie § 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2012 treten mit 1. Jänner 2013 in Kraft.
+(9) § 15 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40142940","since":"2013-01-01","amended_by":"BGBl. I Nr. 94/2012"} -->
