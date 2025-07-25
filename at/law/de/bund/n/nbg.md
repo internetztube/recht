@@ -613,7 +613,7 @@ Die Echtheitsprüfung der Euro-Banknoten hat gemäß Art. 6 Abs. 1 der Verordnun
 Die Bestimmung gelangt erstmalig für das Geschäftsjahr 2013 zur Anwendung.
 
 ## Art. 16 § 89
-<!-- {"label":"Art. 16 § 89","id":"NOR40200903","since":"2018-04-25","amended_by":"BGBl. I Nr. 17/2018"} -->
+<!-- {"label":"Art. 16 § 89","id":"NOR40270974","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttretensbestimmung**
 § 89. (1) § 67 Abs. 1 und 3, § 69 Abs. 1 Z 1, Abs. 3 und 4, die Überschrift vor § 88 und § 88 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 treten am 1. Jänner 1998 in Kraft. § 69 Abs. 1 Z 1, Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 sind erstmals auf den Jahresabschluß über das Geschäftsjahr 1997 anzuwenden.
@@ -628,3 +628,4 @@ Die Bestimmung gelangt erstmalig für das Geschäftsjahr 2013 zur Anwendung.
 (10) § 67 Abs. 3 und § 68 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 treten mit 20. Juli 2015 in Kraft.
 (11) § 38 Abs. 5 und 6 mit der Fassung des Bundesgesetzes BGBl. I Nr. 150/2017 treten mit 3. Jänner 2018 in Kraft. § 44b Abs. 2 und § 44d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2017 treten mit 1. September 2018 in Kraft.
 (12) § 79 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018 tritt mit 1. Juni 2018 in Kraft.
+(13) § 45 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.

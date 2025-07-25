@@ -252,11 +252,11 @@ Steht ein Sachverständiger der Kinder- und Jugendpsychiatrie nicht oder nicht r
 (3) Gerichte haben ab der ersten Amtshandlung zu prüfen, ob die Informationen nach Abs. 1 tatsächlich erteilt wurden und gegebenenfalls Ergänzungen vorzunehmen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40250212","since":"2023-01-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+<!-- {"label":"§ 33","id":"NOR40271307","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Verständigungen**
 § 33. (1) Die Staatsanwaltschaft hat den Kinder- und Jugendhilfeträger und das Pflegschaftsgericht von der Einleitung eines Strafverfahrens gegen einen Jugendlichen zu verständigen.
-(2) Von der Beendigung des Strafverfahrens gegen einen Jugendlichen oder einen Unmündigen hat den Kinder- und Jugendhilfeträger und das Pflegschaftsgericht im Fall der Einstellung oder des Rücktritts von der Verfolgung (§§ 194 und 208 Abs. 4 StPO) die Staatsanwaltschaft, in den übrigen Fällen das Gericht zu verständigen.
+(2) Von der Beendigung des Strafverfahrens gegen einen Jugendlichen oder einen Unmündigen hat den Kinder- und Jugendhilfeträger und das Pflegschaftsgericht im Fall der Einstellung oder des Rücktritts von der Verfolgung (§§ 194 und 208 Abs. 4 StPO) die Staatsanwaltschaft, in den übrigen Fällen das Gericht zu verständigen. In allen Fällen sind dem Pflegschaftsgericht jene Daten, die zur Prüfung, ob Verfügungen der Pflegschaftsgerichte oder der Kinder- und Jugendhilfeträger erforderlich sind, nach Maßgabe des § 76 Abs. 4 StPO zu übermitteln oder es ist dem Pflegschaftsgericht in diese Daten Einsicht zu gewähren.
 (3) Erfahren der Kinder- und Jugendhilfeträger oder das Pflegschaftsgericht, dass gegen den Beschuldigten bei verschiedenen Staatsanwaltschaften oder Gerichten Strafverfahren anhängig sind, so haben sie die beteiligten Behörden davon zu verständigen.
 (4) Wird ein Schüler einer öffentlichen oder mit Öffentlichkeitsrecht ausgestatteten Schule zu einer mehr als sechsmonatigen Freiheitsstrafe verurteilt oder wird seine Unterbringung in einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme angeordnet, so ist davon die zuständige Schulbehörde erster Instanz zu verständigen.
 (5) Weitere in der Strafprozeßordnung 1975 oder in anderen Bundesgesetzen vorgesehene Verständigungen sind nur unter folgenden Voraussetzungen vorzunehmen:
@@ -566,7 +566,7 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 (8) Im Strafregister sind Verurteilungen nach den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen bis zum 31. Dezember 1989 unter den Bezeichnungen der §§ 12 und 13 des Jugendgerichtsgesetzes 1961 ersichtlich zu machen. Mit 1. Jänner 1990 sind alle Verurteilungen nach den §§ 12 und 13 des Jugendgerichtsgesetzes 1961 und den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen unter den neuen Bezeichnungen der §§ 12 und 13 dieses Bundesgesetzes ersichtlich zu machen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40267271","since":"2024-12-28","amended_by":"BGBl. I Nr. 157/2024"} -->
+<!-- {"label":"§ 63","id":"NOR40271308","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttretens- und Übergangsbestimmungen zu Novellen ab dem Jahr 2004**
 § 63. (1) § 24 und seine Überschrift treten mit Ablauf des 31. Dezember 2004 außer Kraft.
@@ -588,6 +588,7 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 (17) Beschlüsse, die bis Ablauf des 31. August 2023 gefasst wurden und mit denen – gestützt auf § 5 Z 6b oder § 17b in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022 – eine Entlassung ausgesprochen wurde, sind ohne Wirkung.
 (18) § 19 Abs. 2, § 35 Abs. 4 und § 38 Abs. 1a und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (19) § 44 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 tritt mit 1. Jänner 2025 in Kraft.
+(20) § 33 Abs. 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit dem der Kundmachung folgenden Tag in Kraft. § 17c Abs. 1 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40177424","since":"2015-12-29","amended_by":"BGBl. I Nr. 154/2015"} -->
