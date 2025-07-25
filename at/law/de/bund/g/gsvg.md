@@ -2474,13 +2474,13 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 616,70 €)
 (3) Die Witwe (Der Witwer) oder der/die hinterbliebene eingetragene PartnerIn hat keinen Anspruch auf Abfindung, wenn für sie (ihn) ein Witwen(Witwer)pensionsanspruch aus früherer Ehe oder früherer eingetragener Partnerschaft nach § 146 Abs. 2 wieder auflebt.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40264409","since":"2025-01-01","amended_by":"BGBl. I Nr. 109/2024"} -->
+<!-- {"label":"§ 149","id":"NOR40270622","since":"2025-07-25","amended_by":"BGBl. I Nr. 40/2025"} -->
 
 **3. Unterabschnitt**
 **Ausgleichszulage**
 **Voraussetzungen für den Anspruch auf Ausgleichszulage**
 § 149. (1) Erreicht die Pension zuzüglich eines aus übrigen Einkünften des Pensionsberechtigten erwachsenden Nettoeinkommens und der gemäß § 151 zu berücksichtigenden Beträge nicht die Höhe des für ihn geltenden Richtsatzes (§ 150), so hat der Pensionsberechtigte, solange er seinen rechtmäßigen, gewöhnlichen Aufenthalt im Inland hat, nach Maßgabe der Bestimmungen dieses Unterabschnittes Anspruch auf eine Ausgleichszulage zur Pension.
-(2) Bei Feststellung des Anspruches gemäß Abs. 1 ist auch das gesamte Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden Ehegatten (Ehegattin) oder eingetragenen Partners (eingetragenen Partnerin) unter Bedachtnahme auf § 151 Abs. 4 zu berücksichtigen.
+(2) Bei Feststellung des Anspruches gemäß Abs. 1 ist auch das gesamte Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden Ehegatten (Ehegattin) oder eingetragenen Partners (eingetragenen Partnerin), der (die) seinen (ihren) rechtmäßigen Aufenthalt im Inland hat, unter Bedachtnahme auf § 151 Abs. 4 zu berücksichtigen.
 (3) Nettoeinkommen im Sinne der Abs. 1 und 2 ist, soweit im folgenden nichts anderes bestimmt wird, die Summe sämtlicher Einkünfte in Geld oder Geldeswert nach Ausgleich mit Verlusten und vermindert um die gesetzlich geregelten Abzüge. Für die Bewertung der Sachbezüge gilt, soweit nicht Abs. 7 anzuwenden ist, die Bewertung für Zwecke der Lohnsteuer mit der Maßgabe, daß als Wert der vollen freien Station der Betrag von 216,78 € (Anm. 1) heranzuziehen ist; an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit dem Anpassungsfaktor (§ 47) vervielfachte Betrag. Im Falle des Bezuges einer Hinterbliebenenpension (§ 135) vermindert sich dieser Betrag, wenn für die Ermittlung der Ausgleichszulage zur Pension des verstorbenen Ehegatten/der verstorbenen Ehegattin oder des verstorbenen eingetragenen Partners/der verstorbenen eingetragenen Partnerin (Elternteiles) Abs. 7 anzuwenden war oder anzuwenden gewesen wäre und der (die) Hinterbliebene nicht Eigentümer (Miteigentümer) des land(forst)wirtschaftlichen Betriebes war, für Einheitswerte unter 4 400 € im Verhältnis des maßgeblichen Einheitswertes zu dem genannten Einheitswert, gerundet auf Cent; entsprechendes gilt auch bei der Bewertung von sonstigen Sachbezügen.
 (4) Bei Anwendung der Abs. 1 bis 3 haben außer Betracht zu bleiben:
 - a) die Wohnbeihilfen nach dem Wohnbauförderungsgesetz 1968, BGBl. Nr. 280/1967 bzw. nach dem Wohnungsverbesserungsgesetz, BGBl. Nr. 426/1969, und vom Bund, den Ländern oder Gemeinden zur Erleichterung der Tragung des Mietzinsaufwandes (der Mietzinsmehrbelastung) gewährte Beihilfen (Abgeltungsbeträge);
@@ -2504,7 +2504,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 616,70 €)
 - t) die SV-Rückerstattung nach § 33 Abs. 8 Z 3 EStG 1988.
 (5) Der Ermittlung des Nettoeinkommens aus einem land(forst)wirtschaftlichen Betrieb sind 70 vH des Versicherungswertes (§ 23 des Bauern-Sozialversicherungsgesetzes) zugrunde zu legen. § 23 Abs. 10 des Bauern-Sozialversicherungsgesetzes ist hiebei nicht anzuwenden. Dieser Betrag, gerundet auf Cent, gilt als monatliches Nettoeinkommen aus einem land(forst)wirtschaftlichen Betrieb.
 (6) Steht das Recht zur Bewirtschaftung des land(forst)wirtschaftlichen Betriebes auf eigene Rechnung und Gefahr nicht einer einzigen Person zu, so gilt das gemäß Abs. 5 ermittelte Nettoeinkommen, sofern bei dessen Ermittlung die Bewirtschaftung durch mehrere Personen nicht bereits berücksichtigt wurde, nur im Verhältnis der Anteile am land(forst)wirtschaftlichen Betrieb als Nettoeinkommen.
-(7) Wurde die Bewirtschaftung eines land(forst)wirtschaftlichen Betriebes aufgegeben, der Betrieb übergeben, verpachtet oder auf andere Weise jemandem zur Bewirtschaftung überlassen, so ist bei Ermittlung des Einkommens des bisherigen Eigentümers (des Verpächters) ohne Rücksicht auf Art und Ausmaß der ausbedungenen Leistungen vom Einheitswert der übergebenen, verpachteten oder zur Bewirtschaftung überlassenen land(forst)wirtschaftlichen Flächen auszugehen, sofern die Übergabe (Verpachtung, Überlassung) nicht mehr als zehn Jahre, gerechnet vom Stichtag, zurückliegt. Bei einer Übergabe (Verpachtung, Überlassung) vor dem Stichtag ist vom durchschnittlichen Einheitswert (Abs. 9), in allen übrigen Fällen von dem auf die übergebenen Flächen entfallenden Einheitswert im Zeitpunkt der Übergabe (Verpachtung, Überlassung) auszugehen. Als monatliches Einkommen gilt für Personen, die mit dem Ehegatten (der Ehegattin) oder dem (der) eingetragenen PartnerIn im gemeinsamen Haushalt leben, bei einem Einheitswert von 5 600 € und darüber sowie bei alleinstehenden Personen bei einem Einheitswert von 3 900 € und darüber ein Betrag von 7,5% des jeweiligen Richtsatzes, und zwar
+(7) Wurde die Bewirtschaftung eines land(forst)wirtschaftlichen Betriebes aufgegeben, der Betrieb übergeben, verpachtet oder auf andere Weise jemandem zur Bewirtschaftung überlassen, so ist bei Ermittlung des Einkommens des bisherigen Eigentümers (des Verpächters) ohne Rücksicht auf Art und Ausmaß der ausbedungenen Leistungen vom Einheitswert der übergebenen, verpachteten oder zur Bewirtschaftung überlassenen land(forst)wirtschaftlichen Flächen auszugehen, sofern die Übergabe (Verpachtung, Überlassung) nicht mehr als zehn Jahre, gerechnet vom Stichtag, zurückliegt. Bei einer Übergabe (Verpachtung, Überlassung) vor dem Stichtag ist vom durchschnittlichen Einheitswert (Abs. 9), in allen übrigen Fällen von dem auf die übergebenen Flächen entfallenden Einheitswert im Zeitpunkt der Übergabe (Verpachtung, Überlassung) auszugehen. Als monatliches Einkommen gilt für Personen, die mit dem Ehegatten (der Ehegattin) oder dem (der) eingetragenen PartnerIn, der/die seinen/ihren rechtmäßigen Aufenthalt im Inland hat, im gemeinsamen Haushalt leben, bei einem Einheitswert von 5 600 € und darüber sowie bei alleinstehenden Personen bei einem Einheitswert von 3 900 € und darüber ein Betrag von 7,5% des jeweiligen Richtsatzes, und zwar
 - 1. für alleinstehende Personen und für Pensionsberechtigte auf Witwen(Witwer)pension bzw. auf Waisenpension des Richtsatzes nach § 150 Abs. 1 lit. a bb,
 - 2. für alle übrigen Personen des Richtsatzes nach § 150 Abs. 1 lit. a aa, gerundet auf Cent.
 Diese Beträge vermindern sich für Einheitswerte unter 5 600 € und 3 900 € im Verhältnis des maßgeblichen Einheitswertes zu den genannten Einheitswerten, gerundet auf Cent. Abs. 6 ist entsprechend anzuwenden.
@@ -2516,16 +2516,19 @@ Diese Beträge vermindern sich für Einheitswerte unter 5 600 € und 3 900 € 
 (13) Bestehen begründete Zweifel am gewöhnlichen Aufenthalt im Inland nach Abs. 1, so ist ein Verfahren zur Entziehung der Ausgleichszulage einzuleiten. In diesem Verfahren ist der Beweis für den gewöhnlichen Aufenthalt im Inland von der pensionsbeziehenden Person zu erbringen.
 (_________________
 Anm. 1: gemäß BGBl. II Nr. 417/2024 für 2025: 376,27 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 386,43 €
 Anm. 2: für 2025: 278,13 €
-Anm. 3: für 2025: 73,00 €)
+für 2026: 298,43 €
+Anm. 3: für 2025: 73,00 €
+für 2026: 78,00 €)
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40248160","since":"2023-01-01","amended_by":"BGBl. I Nr. 175/2022"} -->
+<!-- {"label":"§ 150","id":"NOR40270623","since":"2025-07-25","amended_by":"BGBl. I Nr. 40/2025"} -->
 
 **Richtsätze**
 § 150. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
 - a) für Pensionsberechtigte aus eigener Pensionsversicherung,
-  - aa) wenn sie mit dem Ehegatten/der Ehegattin oder dem/der eingetragenen Partner/in im gemeinsamen Haushalt leben 1 751,56 € (Anm. 1),
+  - aa) wenn sie mit dem Ehegatten/der Ehegattin oder dem/der eingetragenen Partner/in, der/die seinen/ihren rechtmäßigen Aufenthalt im Inland hat, im gemeinsamen Haushalt leben 1 751,56 € (Anm. 1),
   - bb) wenn die Voraussetzungen nach sublit. aa nicht zutreffen 1 110,26 € (Anm. 2),
 - b) für Pensionsberechtigte auf Witwen/Witwerpension oder Pension nach § 137 1 110,26 € (Anm. 2),
 - c) für Pensionsberechtigte auf Waisenpension:
@@ -2533,7 +2536,7 @@ Anm. 3: für 2025: 73,00 €)
 falls beide Elternteile verstorben sind 613,16 € (Anm. 4),
   - bb) nach Vollendung des 24. Lebensjahres 725,67 € (Anm. 5),
 falls beide Elternteile verstorben sind 1 110,26 € (Anm. 2).
-Der Richtsatz nach lit. a erhöht sich um 171,31 € (Anm. 6) für jedes Kind (§ 128), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
+Der Richtsatz nach lit. a erhöht sich um 171,31 € (Anm. 6) für jedes Kind (§ 128), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht, solange das Kind einen rechtmäßigen Aufenthalt im Inland hat.
 (2) An die Stelle der Richtsätze und der Richtsatzerhöhung gemäß Abs. 1 treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2024, die unter Bedachtnahme auf § 51 mit dem Anpassungsfaktor (§ 47) vervielfachten Beträge. Ist die Erhöhung auf Grund der Anpassung mit dem Anpassungsfaktor niedriger als die Erhöhung der Verbraucherpreise nach § 156a Abs. 2, so ist die Erhöhung der Richtsätze auf Grund der Erhöhung der Verbraucherpreise nach § 156a Abs. 2 vorzunehmen.
 (3) Hat eine Person Anspruch auf mehrere Pensionen aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz, so ist der höchste der in Betracht kommenden Richtsätze anzuwenden. In diesem Fall gebührt die Ausgleichszulage zu der Pension, zu der vor Anfall der weiteren Pension Anspruch auf Ausgleichszulage bestanden hat, sonst zur höheren Pension.
 (4) Haben beide Ehegatten oder eingetragene PartnerInnen Anspruch auf eine Pension aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz und leben sie im gemeinsamen Haushalt, so besteht der Anspruch auf Ausgleichszulage bei der Pension, bei der er früher entstanden ist.
@@ -2541,19 +2544,25 @@ Der Richtsatz nach lit. a erhöht sich um 171,31 € (Anm. 6) für jedes Kind (�
 (_________________
 Anm. 1: gemäß BGBl. II Nr. 407/2023 für 2024: 1 921,46 €
 gemäß BGBl. II Nr. 417/2024 für 2025: 2 009,85 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 2 064,12 €
 Anm. 2: für 2024: 1 217,96 €
 für 2025: 1 273,99 €
+für 2026: 1 308,39 €
 Anm. 3: für 2024: 447,97 €
 für 2025: 468,58 €
+für 2026: 481,23 €
 Anm. 4: für 2024: 672,64 €
 für 2025: 703,58 €
+für 2026: 722,58 €
 Anm. 5: für 2024: 796,06 €
 für 2025: 832,68 €
+für 2026: 855,16 €
 Anm. 6: für 2024: 187,93 €
-für 2025: 196,57 €)
+für 2025: 196,57 €
+für 2026: 201,88 €)
 
 ## § 151
-<!-- {"label":"§ 151","id":"NOR40241510","since":"2021-12-31","amended_by":"BGBl. I Nr. 238/2021"} -->
+<!-- {"label":"§ 151","id":"NOR40270624","since":"2025-07-25","amended_by":"BGBl. I Nr. 40/2025"} -->
 
 **Unterhaltsansprüche und Nettoeinkommen**
 § 151. (1) Bei Anwendung des § 149 sind Unterhaltsansprüche des Pensionsberechtigten gegen
@@ -2562,7 +2571,7 @@ für 2025: 196,57 €)
 gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht wird, dadurch zu berücksichtigen, daß dem Nettoeinkommen des Pensionsberechtigten in den Fällen der lit. c 12,5 vH des monatlichen Nettoeinkommens der dort genannten Personen zuzurechnen sind. Der so festgestellte Betrag vermindert sich jedoch in dem Ausmaß, in dem das dem Verpflichteten verbleibende Nettoeinkommen den Richtsatz gemäß § 150 Abs. 1 lit. b unterschreitet.
 (2) Ist eine der im Abs. 1 angeführten Personen auch gegenüber anderen Angehörigen als dem Pensionsberechtigten unterhaltspflichtig, so ist der gemäß Abs. 1 in Betracht kommende Hundertsatz des monatlichen Nettoeinkommens für jeden dieser Unterhaltsberechtigten um 2 v. H. zu vermindern.
 (3) Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung, wenn die nach Abs. 1 und 2 berechnete Unterhaltsforderung der Höhe nach trotz durchgeführter Zwangsmaßnahmen einschließlich gerichtlicher Exekutionsführung uneinbringlich oder die Verfolgung eines Unterhaltsanspruches in dieser Höhe offenbar aussichtslos oder offenbar unzumutbar ist.
-(4) Wenn und solange das Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden Ehegatten (Ehegattin) oder eingetragenen Partners (eingetragenen Partnerin) (§ 149 Abs. 2) nicht nachgewiesen wird, ist es in der Höhe der Höchstbeitragsgrundlage (§ 48) anzunehmen.
+(4) Wenn und solange das Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden, sich im Inland rechtmäßig aufhaltenden Ehegatten (Ehegattin) oder eingetragenen Partners (eingetragenen Partnerin) (§ 149 Abs. 2) nicht nachgewiesen wird, ist es in der Höhe der Höchstbeitragsgrundlage (§ 48) anzunehmen.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 83/2009)
 
 ## § 152
@@ -2573,13 +2582,13 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (2) Bei Anwendung der Bestimmungen der §§ 61a, 62 und 63 ist die Ausgleichszulage außer Betracht zu lassen.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR40114556","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 153","id":"NOR40270625","since":"2025-07-25","amended_by":"BGBl. I Nr. 40/2025"} -->
 
 **Höhe und Feststellung der Ausgleichszulage**
 § 153. (1) Die Ausgleichszulage gebührt in der Höhe des Unterschiedes zwischen der Summe aus Pension, Nettoeinkommen (§ 149) und den gemäß § 151 zu berücksichtigenden Beträgen einerseits und dem Richtsatz (§ 150) andererseits.
 (2) Die Ausgleichszulage ist erstmalig auf Grund des Pensionsantrages festzustellen. Sie gebührt ab dem Tag, an dem die Voraussetzungen für den Anspruch erfüllt sind. Wird die Ausgleichszulage erst nach dem Zeitpunkt der Erfüllung der Voraussetzungen beantragt, so gebührt sie frühestens ab dem Beginn des vor dem Tag der Antragstellung liegenden vollen Kalendermonates. Der Anspruch auf Ausgleichszulage endet mit dem Ende des Monates, in dem die Voraussetzungen für den Anspruch wegfallen. Das gleiche gilt für die Erhöhung bzw. Herabsetzung der Ausgleichszulage. Ist die Herabsetzung der Ausgleichszulage in einer auf Grund gesetzlicher Vorschriften erfolgten Änderung des Ausmaßes der Pension oder des aus übrigen Einkünften des Pensionsberechtigten erwachsenden Nettoeinkommens (§ 149) begründet, so wird sie mit dem Ende des der Änderung vorangehenden Monates wirksam. Erhöhungen der Ausgleichszulage auf Grund der Bestimmungen der §§ 149 Abs. 4 lit. h und 150 Abs. 2 sind von Amts wegen festzustellen.
 (3) Bei einer Änderung der für die Zuerkennung der Ausgleichszulage maßgebenden Sach- und Rechtslage hat der Träger der Pensionsversicherung die Ausgleichszulage auf Antrag des Berechtigten oder von Amts wegen neu festzustellen.
-(4) Entsteht durch eine rückwirkende Zuerkennung oder Erhöhung einer Leistung aus der gesetzlichen Kranken-, Unfall- oder Pensionsversicherung ein Überbezug an Ausgleichszulage, so ist dieser Überbezug gegen die Nachzahlung einer Leistung aus der gesetzlichen Kranken-, Unfall- oder Pensionsversicherung aufzurechnen. Dies gilt auch dann, wenn Anspruchsberechtigter auf die Nachzahlung einer Leistung aus der gesetzlichen Kranken-, Unfall- oder Pensionsversicherung der (die) im gemeinsamen Haushalt lebende Ehegatte (Ehegattin) oder eingetragene PartnerIn ist.
+(4) Entsteht durch eine rückwirkende Zuerkennung oder Erhöhung einer Leistung aus der gesetzlichen Kranken-, Unfall- oder Pensionsversicherung ein Überbezug an Ausgleichszulage, so ist dieser Überbezug gegen die Nachzahlung einer Leistung aus der gesetzlichen Kranken-, Unfall- oder Pensionsversicherung aufzurechnen. Dies gilt auch dann, wenn Anspruchsberechtigter auf die Nachzahlung einer Leistung aus der gesetzlichen Kranken-, Unfall- oder Pensionsversicherung der (die) im gemeinsamen Haushalt lebende, sich im Inland rechtmäßig aufhaltende Ehegatte (Ehegattin) oder eingetragene PartnerIn ist.
 (5) Hat der Pensionsberechtigte in einem Kalenderjahr sonstige monatliche Nettoeinkünfte weniger als 14mal jährlich oder in unterschiedlicher Höhe bezogen, kann er beim leistungszuständigen Versicherungsträger bis 31. März des folgenden Kalenderjahres die Durchführung eines Jahresausgleiches beantragen. Der Jahresausgleich kann im Verlauf des folgenden Kalenderjahres auch von Amts wegen erfolgen.
 (6) Die Durchführung des Jahresausgleiches hat nach folgenden Grundsätzen zu erfolgen:
 - 1. Der Berechnung ist die Summe der in einem Kalenderjahr gemäß § 150 jeweils in Betracht kommenden Richtsätze für die Pensionen und für die Pensionssonderzahlungen zugrunde zu legen. Richtsatz für die Pensionssonderzahlungen ist der für die Monate Mai bzw. Oktober geltende Richtsatz.
@@ -2611,7 +2620,7 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (4) Die näheren Bestimmungen zur Durchführung der Abs. 1 bis 3 trifft der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 156a
-<!-- {"label":"§ 156a","id":"NOR40264404","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 156a","id":"NOR40270626","since":"2025-07-25","amended_by":"BGBl. I Nr. 40/2025"} -->
 
 **Ausgleichszulagenbonus/Pensionsbonus**
 § 156a. (1) Langzeitversicherten Personen gebührt, solange sie ihren rechtmäßigen, gewöhnlichen Aufenthalt im Inland haben, zur Ausgleichszulage nach § 150 Abs. 1 lit. a sublit. bb oder zur Pension aus eigener Pensionsversicherung ein Bonus (Ausgleichszulagenbonus/Pensionsbonus), wenn sie
@@ -2622,9 +2631,9 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 - 1. bis zum Stichtag (§ 113 Abs. 2) mindestens 480 Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit erworben haben und
 - 2. ihr Gesamteinkommen (Abs. 8) 1 315 € (Anm. 3) nicht übersteigt.
 (4) Die Höhe des Bonus nach Abs. 3 ergibt sich aus der Differenz von 1 315 € (Anm. 3) und dem Gesamteinkommen und ist mit 381,94 € (Anm. 4)begrenzt.
-(5) Langzeitversicherten Personen, die mit dem Ehegatten bzw. der Ehegattin oder dem eingetragenen Partner bzw. der eingetragenen Partnerin im gemeinsamen Haushalt leben, gebührt, solange sie ihren rechtmäßigen, gewöhnlichen Aufenthalt im Inland haben, zur Ausgleichszulage nach § 150 Abs. 1 lit. a sublit. aa oder zur Pension aus eigener Pensionsversicherung ein Bonus (Ausgleichszulagenbonus/Pensionsbonus), wenn sie
+(5) Langzeitversicherten Personen, die mit dem Ehegatten bzw. der Ehegattin oder dem eingetragenen Partner bzw. der eingetragenen Partnerin, der/die seinen/ihren rechtmäßigen Aufenthalt im Inland hat, im gemeinsamen Haushalt leben, gebührt, solange sie ihren rechtmäßigen, gewöhnlichen Aufenthalt im Inland haben, zur Ausgleichszulage nach § 150 Abs. 1 lit. a sublit. aa oder zur Pension aus eigener Pensionsversicherung ein Bonus (Ausgleichszulagenbonus/Pensionsbonus), wenn sie
 - 1. bis zum Stichtag (§ 113 Abs. 2) mindestens 480 Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit erworben haben und
-- 2. ihr Gesamteinkommen (Abs. 8) samt dem Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden Ehegatten (Ehegattin) oder eingetragenen Partners (Partnerin) und der nach § 151 Abs. 4 zu berücksichtigenden Beträge 1 782 € (Anm. 5) nicht übersteigt.
+- 2. ihr Gesamteinkommen (Abs. 8) samt dem Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden, sich im Inland rechtmäßig aufhaltenden Ehegatten (Ehegattin) oder eingetragenen Partners (Partnerin) und der nach § 151 Abs. 4 zu berücksichtigenden Beträge 1 782 € (Anm. 5) nicht übersteigt.
 (6) Die Höhe des Bonus nach Abs. 5 ergibt sich aus der Differenz von 1 782 € (Anm. 5)und dem Gesamteinkommen samt dem Nettoeinkommen des (der) Ehegatten (Ehegattin) bzw. eingetragenen Partners (Partnerin) und der zu berücksichtigenden Beträge nach § 151 Abs. 4 und ist mit 383,03€ (Anm. 6) begrenzt. Haben beide Eheleute (eingetragenen Partner bzw. Partnerinnen) einen Anspruch auf den Bonus nach Abs. 5, so gebührt er zu jener Pension, die früher entstanden ist.
 (7) Als Beitragsmonate auf Grund einer Erwerbstätigkeit nach Abs. 1 Z 1, Abs. 3 Z1 und Abs. 5 Z 1 gelten auch
 - 1. bis zu zwölf Versicherungsmonate für Zeiten eines Präsenz- oder Zivildienstes (§§ 3 Abs. 3 Z 1 und 2 oder 116 Abs. 1 Z 3 dieses Bundesgesetzes oder §§ 8 Abs. 1 Z 2 lit. d und e oder 227 Abs. 1 Z 7 und 8 ASVG oder §§ 4a Abs. 1 Z 1 und 2 oder 107 Abs. 1 Z 3 BSVG),
@@ -2642,31 +2651,37 @@ gemäß BGBl. II Nr. 590/2021 für 2022: 1 141,83 €
 gemäß BGBl. II Nr. 459/2022 für 2023: 1 208,06 €
 gemäß BGBl. II Nr. 407/2023 für 2024: 1 325,24 €
 gemäß BGBl. II Nr. 417/2024 für 2025: 1 386,20 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 1 423,63 €
 Anm. 2: für 2021: 151,50 €
 für 2022: 155,36 €
 für 2023: 164,37 €
 für 2024: 180,31 €
 für 2025: 188,60 €
+für 2026: 193,69 €
 Anm. 3: für 2021: 1 339,99 €
 für 2022: 1 364,11 €
 für 2023: 1 443,23 €
 für 2024: 1 583,22 €
 für 2025: 1 656,05 €
+für 2026: 1 700,76 €
 Anm. 4: für 2021: 389,20 €
 für 2022: 396,21 €
 für 2023: 419,19 €
 für 2024: 459,85 €
 für 2025: 481,00 €
+für 2026: 493,99 €
 Anm. 5: für 2021: 1 808,73 €
 für 2022: 1 841,29 €
 für 2023: 1 948,08 €
 für 2024: 2 137,04 €
 für 2025: 2 235,34 €
+für 2026: 2 295,69 €
 Anm. 6: für 2021: 388,78 €
 für 2022: 395,78 €
 für 2023: 418,74 €
 für 2024: 459,36 €
-für 2025: 480,49 €)
+für 2025: 480,49 €
+für 2026: 493,46 €)
 
 ## § 157
 <!-- {"label":"§ 157","id":"NOR40125219","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -5588,6 +5603,12 @@ bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere
 
 **Schlussbestimmung zu Art. 29 des Bundesgesetzes BGBl. I Nr. 25/2025**
 § 419. § 50 Abs. 1a und § 417 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+
+## § 420
+<!-- {"label":"§ 420","id":"NOR40270627","since":"2025-07-25","amended_by":"BGBl. I Nr. 40/2025"} -->
+
+**Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 40/2025**
+§ 420. Die §§ 149 Abs. 2 und Abs. 7 dritter Satz, 150 Abs. 1, 151 Abs. 4, 153 Abs. 4 zweiter Satz und § 156a Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2025 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
