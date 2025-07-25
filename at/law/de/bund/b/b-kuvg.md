@@ -3381,6 +3381,12 @@ bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere
 § 293. (1) § 11 Abs. 2 Z 1 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit 1. Jänner 2026 in Kraft.
 (2) § 85b ist in den Kalenderjahren 2026 und 2027 nicht anzuwenden.
 
+## § 294
+<!-- {"label":"§ 294","id":"NOR40271036","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+
+**Schlussbestimmung zu Art. 28 des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025**
+§ 294. Der Titel und § 136 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
