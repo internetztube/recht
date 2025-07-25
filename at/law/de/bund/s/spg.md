@@ -1413,7 +1413,7 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 (3) Der Verpflichtete gemäß Abs. 2 hat die örtlich zuständige Sicherheitsbehörde zu informieren, sobald die Bildaufnahme an öffentlichen Orten dauerhaft beendet wird.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40263029","since":"2024-07-23","amended_by":"BGBl. I Nr. 122/2024"} -->
+<!-- {"label":"§ 94","id":"NOR40271219","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1476,6 +1476,7 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 (54) Die §§ 24 Abs. 1 Z 4 und 5, 35 Abs. 1 Z 5 lit. a, c und d, 57 Abs. 1 Z 8a und 9 sowie 65 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2021 treten mit dem im Beschluss der Europäischen Kommission gemäß Art. 79 Abs. 2 der Verordnung (EU) 2018/1862 über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS) im Bereich der polizeilichen Zusammenarbeit und der justiziellen Zusammenarbeit in Strafsachen, zur Änderung und Aufhebung des Beschlusses 2007/533/JI und zur Aufhebung der Verordnung (EG) Nr. 1986/2006 und des Beschlusses 2010/261/EU, ABl. Nr. L 312 vom 07.12.2018 S. 56, in der Fassung der Verordnung (EU) 2019/818, ABl. Nr. L 135 vom 22.05.2019 S. 85, festgelegten Tag in Kraft. (Anm. 1)
 (55) § 36a Abs. 1a und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2022 treten mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft. Die Änderung des § 36a Abs. 2 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2022 treten mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft. § 94a in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2022 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (56) Das Inhaltsverzeichnis sowie § 13a Abs. 2a und 4, § 13b samt Überschrift, § 41 samt Überschrift, § 53 Abs. 3a und 3b, § 53a Abs. 5, § 54 Abs. 4b, § 57 Abs. 3, § 58e Abs. 2a, § 63 Abs. 3, § 75 Abs. 1, § 91c und § 92a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2024 treten mit Ablauf des Tages der Kundmachung in Kraft. Gleichzeitig tritt § 58 Abs. 3 außer Kraft.
+(57) § 53 Abs. 3, § 56 Abs. 1 Z 9, § 91a Abs. 1 und § 91d Abs. 1 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 (___________
 Anm. 1: Als Zeitpunkt wurde der 7.3.2023 festgelegt, vgl. Durchführungsbeschluss (EU) 2023/201 der Europäischen Kommission.)
 

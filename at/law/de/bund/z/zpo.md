@@ -848,12 +848,12 @@ Für Personen, an welche die Zustellung wegen Unbekanntheit des Aufenthaltes nur
 (2) Die Mitteilung nach § 115 ist zu löschen, wenn seit ihrer Aufnahme ein Monat vergangen ist und das Gericht keine längere Bekanntmachungsdauer bestimmt hat.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR40105044","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 121","id":"NOR40271316","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Zustellung im Ausland**
 § 121. (1) Für Zustellungen an Personen im Ausland, die nicht zu den im § 11 Abs. 2 und 3 des Zustellgesetzes aufgezählten Empfängern gehören, kann der Bundesminister für Justiz im Einvernehmen mit dem Bundeskanzler durch Verordnung die Zustellung durch die Post unter Benützung der im Weltpostverkehr üblichen Rückscheine nach denjenigen Staaten zulassen, in denen die Zustellung nach § 11 Abs. 1 des Zustellgesetzes nicht möglich oder mit Schwierigkeiten verbunden ist.
 (2) Wenn die Bestätigung über die erfolgte Zustellung an eine im Ausland befindliche Person binnen einer angemessenen Zeit nicht einlangt, kann die betreibende Partei je nach Lage der Sache die Zustellung durch öffentliche Bekanntmachung (§ 25 des Zustellgesetzes) oder eine Kuratorbestellung nach § 116 beantragen. Gleiches gilt auch für den Fall, daß eine Zustellung im Ausland vergeblich versucht worden ist oder das Ersuchen wegen offenkundiger Verweigerung der Rechtshilfe durch die ausländische Behörde keinen Erfolg verspricht.
-(3) Die Vorschriften der Verordnung (EG) Nr. 1393/2007 über die Zustellung gerichtlicher und außergerichtlicher Schriftstücke in Zivil- oder Handelssachen in den Mitgliedstaaten und zur Aufhebung der Verordnung (EG) Nr. 1348/2000, ABl. Nr. L 324 vom 10.12.2007 S. 79, bleiben unberührt.
+(3) Die Vorschriften der Verordnung (EU) 2020/1784 über die Zustellung gerichtlicher und außergerichtlicher Schriftstücke in Zivil- oder Handelssachen in den Mitgliedstaaten, ABl. Nr. L 405 vom 2.12.2020, S. 40, bleiben unberührt.
 
 ## § 123
 <!-- {"label":"§ 123","id":"NOR12020256","since":"1898-01-01"} -->
@@ -2067,14 +2067,14 @@ Aus dem Umstande, dass die von einer ausländischen Behörde vorgenommene Beweis
 (2) Beschlüsse, durch welche die stenographische Aufzeichnung einer Beweisaufnahme gestattet, dem Beweisführer die Bestellung eines Ersuchschreibens gemäß §. 283, Absatz 1, übertragen, oder für die Beweisaufnahme oder für die Vorlage der Acten über eine außerhalb des Geltungsgebietes dieses Gesetzes stattfindende Beweisaufnahme eine Frist bestimmt wird, ferner Beschlüsse, durch welche die Ergänzung oder Wiederholung einer Beweisaufnahme angeordnet wird, können durch ein Rechtsmittel überhaupt nicht angefochten werden.
 
 ## § 291a
-<!-- {"label":"§ 291a","id":"NOR40046906","since":"2004-01-01","amended_by":"BGBl. I Nr. 114/2003"} -->
+<!-- {"label":"§ 291a","id":"NOR40271317","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Beweisaufnahme im Ausland**
 § 291a. (1) Liegen die Voraussetzungen für die Beweisaufnahme durch ein ersuchtes ausländisches Gericht vor, so kann das Prozessgericht auf Antrag einer Partei im Ausland an der Beweisaufnahme des ersuchten Gerichtes teilnehmen oder an dessen Stelle selbst Beweis aufnehmen, wenn
 - 1. dies völker- oder gemeinschaftsrechtlich zulässig und unter Bedachtnahme auf den Reiseaufwand und die tatsächlichen Verhältnisse im betreffenden Staat zumutbar ist,
 - 2. auf Grund außergewöhnlicher Umstände, etwa wegen der besonderen Schwierigkeit des Beweisthemas oder der über das gewöhnliche Maß hinausgehenden Bedeutung eines persönlichen Eindrucks, eine Beweisaufnahme nur durch das ersuchte Gericht nicht ausreicht und
 - 3. die voraussichtlichen Kosten der auswärtigen Amtshandlung und damit allfällig verbundener Dolmetscherkosten als Vorschuss bei Gericht erliegen; das ist nicht erforderlich, wenn allen Parteien, die nach § 3 GEG einen Kostenvorschuss zu erlegen hätten, Verfahrenshilfe gemäß § 64 Abs. 1 Z 1 lit. b und c gewährt wurde.
-(2) Zur Frage, ob eine Amtshandlung außerhalb des Geltungsbereichs der Verordnung (EG) Nr. 1206/2001, ABl. Nr. 2001, L 174, S 1, zulässig ist, ist vorweg eine Erklärung des Bundesministers für Justiz einzuholen. Dieser hat zuvor das Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten herzustellen. Ansuchen um Beweisaufnahme sind in diesem Fall im Wege des Bundesministeriums für Justiz zu stellen.
+(2) Zur Frage, ob eine Amtshandlung außerhalb des Geltungsbereichs der Verordnung (EU) 2020/1783 über die Zusammenarbeit zwischen den Gerichten der Mitgliedstaaten auf dem Gebiet der Beweisaufnahme in Zivil- oder Handelssachen, ABl. Nr. L 405 vom 2.12.2020, S. 1, zulässig ist, ist vorweg eine Erklärung des Bundesministers für Justiz einzuholen. Dieser hat zuvor das Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten herzustellen. Ansuchen um Beweisaufnahme sind in diesem Fall im Wege des Bundesministeriums für Justiz zu stellen.
 
 ## § 291b
 <!-- {"label":"§ 291b","id":"NOR40046907","since":"2004-01-01","amended_by":"BGBl. I Nr. 114/2003"} -->
@@ -4812,7 +4812,7 @@ in der Ediktsdatei zu veröffentlichen.
 § 635. Der Beitritt eines Verbrauchers zu einer Verbandsklage auf Abhilfe hemmt die Verjährung des im Beitritt geltend gemachten Anspruchs. Der Beitritt hemmt den Ablauf von Verjährungsfristen rückwirkend mit dem Zeitpunkt der Einbringung der Verbandsklage auf Abhilfe bei Gericht. Nach Zurückweisung einer Verbandsklage auf Abhilfe verbleibt einem Verbraucher, der mit einem Anspruch bereits beigetreten war, jedenfalls noch eine Frist von drei Monaten ab Rechtskraft der Zurückweisungsentscheidung, um den Anspruch in einem Einzelverfahren oder durch Beitritt zu einer Verbandsklage geltend machen.
 
 ## § 636
-<!-- {"label":"§ 636","id":"NOR40263852","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
+<!-- {"label":"§ 636","id":"NOR40271319","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Siebenter Teil**
 **Schlussbestimmungen**
@@ -4834,6 +4834,7 @@ in der Ediktsdatei zu veröffentlichen.
 - 13. § 502 Abs. 5 Z 6 in der Fassung der ZVN 2022 ist auf Verfahren anzuwenden, in denen die Klage nach dem 30. April 2022 und vor dem 1. Mai 2032 eingebracht wird.
 (3) § 132a, § 134 Z 1 und § 460 Z 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2023 treten mit 14. Juli 2023 in Kraft.
 (4) Der Fünfte Abschnitt des Sechsten Theils, die Überschrift des Siebenden Teils, Bezeichnung und Überschrift des § 636 sowie § 637 samt Überschrift in der Fassung der Verbandsklagen-Richtlinie- Umsetzungs-Novelle, BGBl. I Nr. 85/2024, treten mit dem auf die Kundmachung folgenden Tag in Kraft. Der Fünfte Abschnitt des Sechsten Theils ist auf Verfahren anzuwenden, in denen die Klage nach dem Tag der Kundmachung eingebracht wird. Mit dieser Novelle wird die Richtlinie 2020/1828/EU des Europäischen Parlaments und des Rates über Verbandsklagen zum Schutz der Kollektivinteressen der Verbraucher und zur Aufhebung der Richtlinie 2009/22/EG, ABl. Nr. L 409 vom 4. Dezember 2022 S. 1, umgesetzt
+(5) § 121 Abs. 3 sowie § 291a Abs. 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit dem der Kundmachung folgenden Tag in Kraft. § 320 Z 3 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 
 ## § 637
 <!-- {"label":"§ 637","id":"NOR40263876","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->

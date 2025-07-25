@@ -153,12 +153,13 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (3) Dem Evidenzbüro obliegt insbesondere die Registrierung der Erkenntnisse des Verwaltungsgerichtshofes, im Bedarfsfall auch der Entscheidungen anderer oberster Gerichte und des einschlägigen Schrifttums.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40263270","since":"2024-07-19","amended_by":"BGBl. I Nr. 88/2024"} -->
+<!-- {"label":"§ 18","id":"NOR40270769","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Übertragung in elektronische Dokumente**
 § 18. (1) Soweit der Verwaltungsgerichtshof die die Rechtssache betreffenden Akten elektronisch führt, sind einlangende nichtelektronische Dokumente von der Geschäftsstelle nach dem Stand der Technik in ein elektronisches Dokument zu übertragen. Die bildliche und inhaltliche Übereinstimmung des elektronischen Dokuments mit dem ursprünglichen Schriftsatz bzw. der ursprünglichen Beilage und die Unveränderbarkeit und Aufwärtskompatibilität des elektronischen Dokuments sind sicherzustellen. Der Zeitpunkt der Übertragung ist unveränderbar zu dokumentieren.
 (2) Ist die Übertragung in ein elektronisches Dokument nicht möglich oder untunlich oder wurden Beilagen auf Papier in Urschrift oder im Original vorgelegt, sind die nichtelektronischen Dokumente gesondert aufzubewahren.
 (3) Nichtelektronische Dokumente können, sofern sie nicht gemäß Abs. 2 gesondert aufzubewahren oder gemäß § 30c Abs. 2 zurückzustellen sind, sechs Monate nach der Übertragung in ein elektronisches Dokument gemäß Abs. 1 vernichtet werden.
+(4) Werden Akten elektronisch geführt, so sind auf Papier erstellte Erledigungen des Verwaltungsgerichtshofes nach dem Stand der Technik in ein elektronisches Dokument zu übertragen. Die Geschäftsstelle hat die Übereinstimmung mit der Urschrift und die Unterfertigung zu bestätigen. Danach kann die Urschrift vernichtet werden. Als rechtlicher Zeitpunkt der Erstellung der elektronischen Urschrift gilt die Unterschriftsleistung auf der auf Papier erstellten Urschrift.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12011204","since":"1985-01-05"} -->
@@ -220,10 +221,10 @@ Partei im Sinne des § 21 Abs. 1 Z 2 ist.
 (4) Für Schriftsätze, die elektronisch eingebracht werden, genügt eine einfache Einbringung. Soweit mehrere Ausfertigungen von im elektronischen Rechtsverkehr eingebrachten Schriftsätzen benötigt werden, hat der Verwaltungsgerichtshof die entsprechenden Ausdrucke herzustellen. In Fällen, in denen Ausfertigungen von im elektronischen Rechtsverkehr eingebrachten Schriftsätzen mit außergewöhnlichem Umfang oder in außergewöhnlicher Anzahl benötigt werden, kann der Berichter der Partei unter Setzung einer angemessenen Frist die Beibringung der Ausfertigungen auftragen.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR40269426","since":"2025-07-01","amended_by":"BGBl. I Nr. 20/2025"} -->
+<!-- {"label":"§ 24a","id":"NOR40270770","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 24a. Für Revisionen, Fristsetzungsanträge und Anträge auf Wiederaufnahme des Verfahrens und auf Wiedereinsetzung in den vorigen Stand einschließlich der Beilagen ist nach Maßgabe der folgenden Bestimmungen eine Eingabengebühr zu entrichten:
-- 1. Die Gebühr beträgt 340 Euro. Der Bundeskanzler und der Bundesminister für Finanzen sind ermächtigt, die Eingabengebühr durch Verordnung neu festzusetzen, sobald und soweit sich der von der Bundesanstalt „Statistik Österreich“ verlautbarte Verbraucherpreisindex 2010 oder ein an dessen Stelle tretender Index gegenüber der für Jänner 2013 verlautbarten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 10% geändert hat. Der neue Betrag ist aus dem im ersten Satz genannten Betrag im Verhältnis der Veränderung der für Jänner 2013 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden Indexzahl zu berechnen, jedoch auf ganze zehn Euro kaufmännisch auf- oder abzurunden.
+- 1. Die Gebühr beträgt 340 Euro. Der Bundeskanzler und der Bundesminister für Finanzen werden ermächtigt, zur Abgeltung der Inflation diesen Gebührensatz zu erhöhen. Der neue Gebührensatz ist aus dem Gebührensatz des ersten Satzes im Verhältnis der Veränderung der für Jänner 2025 oder für Jänner des Jahres der letzten Erhöhung verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden Indexzahl zu berechnen. Maßgeblich ist der von der Bundesanstalt „Statistik Österreich“ verlautbarte Verbraucherpreisindex 2020 oder ein an dessen Stelle tretender Index. Der sich daraus ergebende Gebührensatz ist auf ganze Euro kaufmännisch auf- oder abzurunden.
 - 2. Gebietskörperschaften und, in Angelegenheiten des Art. 130 Abs. 1a B-VG, Untersuchungsausschüsse des Nationalrates bzw. deren Vorsitzende sowie, in Angelegenheiten betreffend Verarbeitungen gemäß § 35a Abs. 1 oder gegebenenfalls Abs. 2 des Datenschutzgesetzes – DSG, BGBl. I Nr. 165/1999, die für diese Verarbeitungen Verantwortlichen sind von der Entrichtung der Gebühr befreit.
 - 3. Die Gebührenschuld entsteht im Zeitpunkt der Überreichung der Eingabe oder, wenn diese im Weg des elektronischen Rechtsverkehrs eingebracht wird, mit dem Zeitpunkt der Einbringung beim Verwaltungsgerichtshof gemäß § 75 Abs. 1. Die Gebühr wird mit diesem Zeitpunkt fällig.
 - 4. Die Gebühr ist unter Angabe des Verwendungszwecks durch Überweisung auf ein entsprechendes Konto des Finanzamtes Österreich zu entrichten. Die Entrichtung der Gebühr ist durch einen von einer Post-Geschäftsstelle oder einem Kreditinstitut bestätigten Zahlungsbeleg in Urschrift nachzuweisen. Dieser Beleg ist der Eingabe anzuschließen. Die Einlaufstelle des Verwaltungsgerichtes oder des Verwaltungsgerichtshofes hat den Beleg dem Revisionswerber (Antragsteller) auf Verlangen zurückzustellen, zuvor darauf einen deutlichen Sichtvermerk anzubringen und auf der im Akt verbleibenden Ausfertigung der Eingabe zu bestätigen, dass die Gebührenentrichtung durch Vorlage des Zahlungsbeleges nachgewiesen wurde. Für jede Eingabe ist die Vorlage eines gesonderten Beleges erforderlich. Rechtsanwälte (Steuerberater oder Wirtschaftsprüfer) können die Entrichtung der Gebühr auch durch einen schriftlichen Beleg des spätestens zugleich mit der Eingabe weiterzuleitenden Überweisungsauftrages nachweisen, wenn sie darauf mit Datum und Unterschrift bestätigen, dass der Überweisungsauftrag unter einem unwiderruflich erteilt wird.
@@ -797,7 +798,7 @@ fassen.
 § 78. Mit der Vollziehung des § 24a ist, soweit darin nicht anderes bestimmt ist, der Bundesminister für Finanzen betraut, mit der Vollziehung der sonstigen Bestimmungen dieses Bundesgesetzes, soweit in den §§ 49 und 54 bis 56 nicht anderes bestimmt ist, die Bundesregierung.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40269427","since":"2025-05-31","amended_by":"BGBl. I Nr. 20/2025"} -->
+<!-- {"label":"§ 79","id":"NOR40270771","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
 § 79. (1) § 24 Abs. 1 und Abs. 2 bis 4, § 34 Abs. 2 und 4, § 36 Abs. 2 dritter Satz, § 39 Abs. 2 Z 6, § 43 Abs. 8 sowie die Absatzbezeichnung des Abs. 9, § 48 Abs. 1 Z 1, § 49 Abs. 1, die Änderung in § 55 Abs. 1, § 55 Abs. 4, die Absatzänderung in § 58 und § 58 Abs. 2 und § 72 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 treten mit 1. September 1997 in Kraft. § 33a samt Überschrift in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 1998 in Kraft.
@@ -842,8 +843,9 @@ Soweit durch das Verwaltungsgerichtsbarkeits-Übergangsgesetz – VwGbk-ÜG, BGB
 - 3. § 24 Abs. 1 zweiter Satz, § 30a Abs. 6 bis 8, § 30b Abs. 2 und § 46 Abs. 3 erster Satz mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 109/2021.
 (25) Der Eintrag im Inhaltsverzeichnis zu § 30c, § 25a Abs. 4a, § 30a Abs. 8, § 30b Abs. 2, § 30c samt Überschrift, § 44 Abs. 2 und § 47 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2023 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 (26) § 24a Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2024 tritt mit 15. Juli 2024 in Kraft.
-(26) Das Inhaltsverzeichnis, § 1 Abs. 3 und § 18 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2024 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
-(27) § 24a Z 1 tritt mit 1. Juli 2025 in Kraft und ist auf Eingaben anzuwenden, für die die Gebührenschuld nach dem 30. Juni 2025 entsteht.
+(27) Das Inhaltsverzeichnis, § 1 Abs. 3 und § 18 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2024 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
+(28) § 24a Z 1 tritt mit 1. Juli 2025 in Kraft und ist auf Eingaben anzuwenden, für die die Gebührenschuld nach dem 30. Juni 2025 entsteht.
+(29) § 18 Abs. 4 und § 24a Z 1 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft. § 24a Z 1 erster Satz ist auf Eingaben anzuwenden, für die die Gebührenschuld nach Ablauf dieses Tages entsteht.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40148113","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->

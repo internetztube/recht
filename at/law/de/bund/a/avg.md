@@ -778,7 +778,7 @@ language_status: "official"
 § 81. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40267268","since":"2024-12-28","amended_by":"BGBl. I Nr. 157/2024"} -->
+<!-- {"label":"§ 82","id":"NOR40270755","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
 § 82. (1) § 78 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 866/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -817,6 +817,7 @@ language_status: "official"
 (23) § 7 Abs. 1 Z 1, § 10 Abs. 1, § 11 und § 49 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018 treten mit 1. August 2018 in Kraft.
 (24) § 21, § 33 Abs. 3, § 41 Abs. 2, § 43a, § 44, § 71 Abs. 1 Z 1 und Abs. 2 und § 78a Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2023 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 (25) § 55a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
+(26) § 48 Z 3, die Überschrift zu § 53 und § 53 Abs. 3 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40095853","since":"2008-01-05"} -->

@@ -12539,6 +12539,12 @@ bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere
 (4) Abweichend von § 31c Abs. 2 ist für das Jahr 2026 von Beziehern und Bezieherinnen einer Pension nach diesem Bundesgesetz oder dem GSVG kein ecard Service-Entgelt zu zahlen.
 (5) § 108i ist in den Kalenderjahren 2026 und 2027 nicht anzuwenden.
 
+## § 811
+<!-- {"label":"§ 811","id":"NOR40270834","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+
+**Schlussbestimmung zu Art. 27 des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025**
+§ 811. Der Titel und die §§ 424, 460 Abs. 5 und 460a samt Überschrift in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
+
 ## § 812
 <!-- {"label":"§ 812","id":"NOR40270824","since":"2025-07-25","amended_by":"BGBl. I Nr. 47/2025"} -->
 

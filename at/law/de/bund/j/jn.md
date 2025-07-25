@@ -366,26 +366,26 @@ Ist ein Gericht aus einem der im §. 19 vorgesehenen Gründe an der Ausübung de
 (Anm.: Z 3 aufgehoben durch Art. II Z 10 BGBl. Nr. 135/1983.)
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40046887","since":"2004-01-01","amended_by":"BGBl. I Nr. 114/2003"} -->
+<!-- {"label":"§ 39","id":"NOR40271310","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **§. 39.**
 (1) Die begehrte Rechtshilfe ist nach den Vorschriften der für das ersuchte Gericht verbindlichen Gesetze zu gewähren. Soweit es nach diesen Gesetzen zulässig ist, hat das ersuchte Gericht alle zur Erfüllung des Ersuchens erforderlichen Vorkehrungen und Verfügungen von amtswegen zu treffen.
 (2) Bei Gewährung der Rechtshilfe von den Vorschriften der im Inlande geltenden Gesetze abzuweichen ist nur dann gestattet, wenn ausdrücklich ersucht wurde, bei den vorzunehmenden Handlungen einen bestimmten, durch das ausländische Recht geforderten Vorgang einzuhalten, und dieser Vorgang durch keine Vorschrift der inländischen Gesetzgebung verboten erscheint.
-(3) Auf die Teilnahme des ersuchenden Gerichtes an der Beweisaufnahme ist Art. 12 der Verordnung (EG) Nr. 1206/2001, ABl. Nr. 2001, L 174, S 1, auch dann entsprechend anzuwenden, wenn es sich um kein Gericht eines Mitgliedstaates im Sinne dieser Verordnung handelt.
+(3) Auf die Teilnahme des ersuchenden Gerichtes an der Beweisaufnahme ist Art. 14 der Verordnung (EU) 1783/2020 über die Zusammenarbeit zwischen den Gerichten der Mitgliedstaaten auf dem Gebiet der Beweisaufnahme in Zivil- oder Handelssachen, ABl. Nr. L 405 vom 2.12.2020, S. 1, auch dann entsprechend anzuwenden, wenn es sich um kein Gericht eines Mitgliedstaates im Sinne dieser Verordnung handelt.
 
 ## § 39a
-<!-- {"label":"§ 39a","id":"NOR40046888","since":"2004-01-01","amended_by":"BGBl. I Nr. 114/2003"} -->
+<!-- {"label":"§ 39a","id":"NOR40271311","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Beweisaufnahme durch ausländische Gerichte**
 § 39a. (1) Eine unmittelbare Beweisaufnahme durch ausländische Gerichte ist im Inland nur zulässig, wenn sie vom Bundesminister für Justiz genehmigt wurde.
-(2) Außerhalb des Geltungsbereichs der Verordnung (EG) Nr. 1206/2001, ABl. Nr. 2001, L 174, S 1, ist die Genehmigung zu erteilen, wenn
+(2) Außerhalb des Geltungsbereichs der Verordnung (EU) 1783/2020 ist die Genehmigung zu erteilen, wenn
 - 1. die Gegenseitigkeit gewährleistet ist,
 - 2. die beabsichtigte Beweisaufnahme nicht gegen Grundwertungen der österreichischen Rechtsordnung einschließlich der Bestimmungen der Konvention zum Schutze der Menschenrechte und Grundfreiheiten (EMRK), BGBl. Nr. 210/1958, verstößt,
 - 3. sichergestellt ist, dass alle von der Beweisaufnahme betroffenen Personen freiwillig mitwirken und dass das ausländische Gericht im Inland keine Zwangsmaßnahmen setzt, sowie
 - 4. die beabsichtigte Beweisaufnahme nicht völkerrechtlichen Verpflichtungen oder außenpolitischen Interessen der Republik Österreich zuwiderläuft; insofern ist vor Abgabe der Erklärung das Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten herzustellen.
 (3) Die Genehmigung kann davon abhängig gemacht werden, dass das nach § 37 Abs. 2 zuständige Gericht an der Beweisaufnahme teilnimmt. Droht bei dieser Beweisaufnahme
-- 1. im Geltungsbereich der Verordnung (EG) Nr. 1206/2001, ABl. Nr. 2001, L 174, S 1, ein Verstoß gegen deren Art. 17 Abs. 2 oder Abs. 5 lit. c oder
-- 2. außerhalb des Geltungsbereichs der Verordnung (EG) Nr. 1206/2001, ABl. Nr. 2001, L 174, S 1, ein Verstoß gegen Abs. 2 Z 2 und 3,
+- 1. im Geltungsbereich der Verordnung (EU) 1783/2020 ein Verstoß gegen deren Art. 19 Abs. 2 oder Abs. 7 lit. c oder
+- 2. außerhalb des Geltungsbereichs der Verordnung (EU) 1783/2020 ein Verstoß gegen Abs. 2 Z 2 und 3,
 so hat dieses Gericht die Beweisaufnahme insofern zu untersagen.
 (4) Das nach § 37 Abs. 2 zuständige Gericht hat auf Ersuchen des ausländischen Gerichtes bei der Durchführung der Beweisaufnahme tatsächliche Unterstützung zu gewähren.
 
@@ -1151,7 +1151,7 @@ Die Beglaubigung von Unterschriften, die Vidimirung von Abschriften und die geri
 § 122. Sind die zur nicht streitigen Gerichtsbarkeit gehörigen Rechtssachen bei dem Bezirksgericht an einem Ort anzubringen, für den mehrere Bezirksgerichte eingerichtet sind, so wird das zuständige Gericht durch den Wohnsitz, den gewöhnlichen Aufenthalt oder, wenn sie an diesem Ort keines von beiden hat, durch den Aufenthalt derjenigen Personen bestimmt, deren allgemeiner Gerichtsstand in Streitsachen für die Zuständigkeit entscheiden soll. Hat diese Person an diesem Ort weder Wohnsitz noch Aufenthalt, so kann die Rechtssache bei jedem der an diesem Ort befindlichen Bezirksgericht anhängig gemacht werden.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40243826","since":"2022-04-15","amended_by":"BGBl. I Nr. 61/2022"} -->
+<!-- {"label":"§ 123","id":"NOR40271312","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Vierter Teil**
 **Inkrafttreten, Schluss- und Übergangsbestimmungen**
@@ -1160,6 +1160,7 @@ Die Beglaubigung von Unterschriften, die Vidimirung von Abschriften und die geri
 - 1. Die §§ 7, 8, 10, 15 bis 18 samt Überschrift, 92b samt Überschrift, 92c, 101a samt Überschrift, 109b und 118 in der Fassung der ZVN 2022 treten mit 1. Mai 2022 in Kraft. Die §§ 7, 8, 10, 15 bis 18 samt Überschrift sind auf nach dem 30. April 2022 zu bestellende fachkundige Laienrichter in Handelssachen anzuwenden. §§ 92b und 101a sind in dieser Fassung auf Klagen anzuwenden, die nach dem 30. April 2022 eingebracht werden.
 - 2. Die Verordnung der Bundesregierung vom 26. Juli 1933 über Änderungen der Gerichtsverfassung und des gerichtlichen Verfahrens (Achte Gerichtsentlastungsnovelle), BGBl. Nr. 346/1933, und die Verordnung der Minister der Justiz und des Handels vom 1. Juni 1897 über die Ernennung der fachmännischen Laienrichter aus dem Handelsstande und aus dem Kreise der Schiffahrtskundigen, RGBl. Nr. 129/1897, werden mit Ablauf des 30. April 2022 aufgehoben.
 - 3. Soweit in anderen Bundesgesetzen auf den Begriff „fachmännischer Laienrichter“ in der jeweiligen grammatikalischen Form Bezug genommen wird, tritt mit Wirkung vom 1. Mai 2022 an dessen Stelle der Begriff „fachkundiger Laienrichter“ in der jeweiligen grammatikalisch richtigen Form. Dies gilt nicht für die Verwendung dieses Begriffs in Schluss- und Übergangsbestimmungen sowie in In- und Außerkrafttretensbestimmungen.
+(3) § 15 Abs. 4 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft. § 39 Abs. 3 sowie § 39a Abs. 2 und 3 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40216585","since":"2019-07-23"} -->

@@ -23,17 +23,16 @@ language_status: "official"
 (4) Die Ausschreibung ist auf der elektronischen Verlautbarungs- und Informationsplattform des Bundes und in den für amtliche Kundmachungen bestimmten Landeszeitungen zu veröffentlichen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40095744","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40270772","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-§ 2. (1) Der Verfassungsgerichtshof wählt aus seiner Mitte auf die Dauer von drei Jahren ständige Referenten. Der Vizepräsident kann auch mit der Funktion eines ständigen Referenten betraut werden. Solange keine Wahl vorgenommen werden kann, bestellt die fehlenden ständigen Referenten der Präsident.
-(2) Der Präsident oder der Vizepräsident, wenigstens zwei der ständigen Referenten und wenigstens zwei Ersatzmitglieder müssen ihren Wohnsitz in Wien haben.
+§ 2. Der Verfassungsgerichtshof wählt aus seiner Mitte auf die Dauer von drei Jahren ständige Referenten. Der Vizepräsident kann auch mit der Funktion eines ständigen Referenten betraut werden. Solange keine Wahl vorgenommen werden kann, bestellt die fehlenden ständigen Referenten der Präsident.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40147794","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40270773","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 3. (1) Die Leitung des Verfassungsgerichtshofes steht dem Präsidenten zu; er führt den Vorsitz bei den Verhandlungen und Beratungen.
-(2) Im Fall seiner Verhinderung hat ihn der Vizepräsident zu vertreten.
-(3) Ist auch dieser verhindert, so übernimmt die Leitung das in Wien anwesende an Jahren älteste Mitglied des Verfassungsgerichtshofes.
+(2) Im Fall seiner Verhinderung hat ihn der Vizepräsident zu vertreten. Ein Aufenthalt in einem anderen Mitgliedstaat der Europäischen Union gilt nicht als Verhinderung.
+(3) Ist auch der Vizepräsident verhindert, so übernimmt die Leitung das in Wien anwesende an Jahren älteste Mitglied des Verfassungsgerichtshofes.
 (4) Die Bestimmungen der Abs. 2 und 3 gelten auch, wenn die Stelle des Präsidenten unbesetzt ist.
 (5) Der Präsident kann dem Vizepräsidenten auch, abgesehen vom Fall des Abs. 2, den Vorsitz bei Verhandlungen und Beratungen übertragen. Der Vizepräsident ist berechtigt, an den Verhandlungen, in denen er nicht den Vorsitz führt, als Stimmführer teilzunehmen.
 
@@ -43,23 +42,23 @@ language_status: "official"
 § 3a. Die §§ 1 bis 14 und 15a bis 16 des Gerichtsorganisationsgesetzes – GOG, RGBl. Nr. 217/1896, gelten sinngemäß mit der Maßgabe, dass die Hausordnung durch Bereitstellung im Internet kundzumachen ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40147795","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40270774","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-§ 4. (1) Die Mitglieder des Verfassungsgerichtshofes erhalten ab dem ersten Tag des ihrer Bestellung nachfolgenden Monats eine Geldentschädigung, in einem Prozentsatz bezogen auf den Ausgangsbetrag des § 1 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, in folgender Höhe:
+§ 4. (1) Die Mitglieder des Verfassungsgerichtshofes erhalten eine Geldentschädigung, in einem Prozentsatz bezogen auf den Ausgangsbetrag des § 1 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, in folgender Höhe:
 - 1. der Präsident im Ausmaß von 180 vH,
 - 2. der Vizepräsident und die ständigen Referenten im Ausmaß von 160 vH,
 - 3. die übrigen Mitglieder im Ausmaß von 90 vH.
+Auf die Geldentschädigung ist § 4 des Bundesbezügegesetzes – BBezG, BGBl. I Nr. 64/1997, sinngemäß anzuwenden.
 (2) Bekleidet der Vizepräsident auch die Funktion eines ständigen Referenten, so erhält er für diese Funktion keine Entschädigung.
 (3) Ersatzmitglieder des Verfassungsgerichtshofes erhalten für jede Sitzung, an der sie teilgenommen haben, eine Entschädigung, die für jeden Sitzungstag ein Zehntel der für einen Monat entfallenden Entschädigung der in Abs. 1 Z 3 genannten Mitglieder beträgt.
 (4) Außer den Entschädigungen erhalten die Mitglieder des Verfassungsgerichtshofes Sonderzahlungen in sinngemäßer Anwendung der Bestimmungen der §§ 3 Abs. 3 und 7 Abs. 2 des Gehaltsgesetzes 1956, BGBl. Nr. 54/1956.
-(5) Dem Präsidenten gebührt ein Dienstwagen, der mit seinem Einverständnis auch dem Vizepräsidenten und den übrigen Mitgliedern des Verfassungsgerichtshofes für Dienstfahrten zur Verfügung zu stellen ist. § 9 Abs. 2 des Bundesbezügegesetzes – BBezG, BGBl. I Nr. 64/1997, gilt.
+(5) Dem Präsidenten gebührt ein Dienstwagen, der mit seinem Einverständnis auch dem Vizepräsidenten und den übrigen Mitgliedern des Verfassungsgerichtshofes für Dienstfahrten zur Verfügung zu stellen ist. § 9 Abs. 2 BBezG gilt.
 (6) Außer den Bezügen ist der Präsident einem Bundesminister, der Vizepräsident einem Staatssekretär, der mit der Besorgung bestimmter Aufgaben betraut ist, gleichgestellt.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40045920","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"§ 5a","id":"NOR40270775","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-§ 5a. (1) Den nicht in Wien wohnenden Mitgliedern und Ersatzmitgliedern wird außer den im § 4 bestimmten Entschädigungen für jede Sitzung eine Vergütung der Reisekosten und überdies eine Vergütung der durch den Aufenthalt in Wien verursachten besonderen Kosten gewährt. Das Ausmaß der Reisekosten und der durch den Aufenthalt in Wien verursachten besonderen Kosten wird von der Bundesregierung besonders geregelt.
-(2) Die Geldentschädigungen nach § 4 und Abs. 1 sind exekutionsfrei.
+§ 5a. Den nicht in Wien wohnenden Mitgliedern und Ersatzmitgliedern wird außer den im § 4 bestimmten Entschädigungen für jede Sitzung eine Vergütung der Reisekosten und überdies eine Vergütung der durch den Aufenthalt in Wien verursachten besonderen Kosten gewährt. Das Ausmaß der Reisekosten und der durch den Aufenthalt in Wien verursachten besonderen Kosten wird von der Bundesregierung besonders geregelt.
 
 ## § 5b
 <!-- {"label":"§ 5b","id":"NOR40147796","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -241,10 +240,10 @@ Wird eine der in den Z 1 und 2 genannten Tätigkeiten nach erfolgter Bestellung 
 (4) Die Schriftsätze können auch Rechtsausführungen enthalten.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40269428","since":"2025-07-01","amended_by":"BGBl. I Nr. 20/2025"} -->
+<!-- {"label":"§ 17a","id":"NOR40270777","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 17a. Für Anträge gemäß § 15 Abs. 1 einschließlich der Beilagen ist nach Maßgabe der folgenden Bestimmungen eine Eingabengebühr zu entrichten:
-- 1. Die Gebühr beträgt 340 Euro. Der Bundeskanzler und der Bundesminister für Finanzen sind ermächtigt, die Eingabengebühr durch Verordnung neu festzusetzen, sobald und soweit sich der von der Bundesanstalt „Statistik Österreich“ verlautbarte Verbraucherpreisindex 2010 oder ein an dessen Stelle tretender Index gegenüber der für Jänner 2013 verlautbarten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 10% geändert hat. Der neue Betrag ist aus dem im ersten Satz genannten Betrag im Verhältnis der Veränderung der für Jänner 2013 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden Indexzahl zu berechnen, jedoch auf ganze zehn Euro kaufmännisch auf- oder abzurunden.
+- 1. Die Gebühr beträgt 340 Euro. Der Bundeskanzler und der Bundesminister für Finanzen werden ermächtigt, zur Abgeltung der Inflation diesen Gebührensatz zu erhöhen. Der neue Gebührensatz ist aus dem Gebührensatz des ersten Satzes im Verhältnis der Veränderung der für Jänner 2025 oder für Jänner des Jahres der letzten Erhöhung verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden Indexzahl zu berechnen. Maßgeblich ist der von der Bundesanstalt „Statistik Österreich“ verlautbarte Verbraucherpreisindex 2020 oder ein an dessen Stelle tretender Index. Der sich daraus ergebende Gebührensatz ist auf ganze Euro kaufmännisch auf- oder abzurunden.
 - 2. Gebietskörperschaften und Mitglieder des Nationalrates in den Angelegenheiten des Art. 138b Abs. 1 Z 1 bis 6 B-VG sind von der Entrichtung der Gebühr befreit.
 - 3. Die Gebührenschuld entsteht im Zeitpunkt der Überreichung der Eingabe; die Gebühr wird mit diesem Zeitpunkt fällig. Bei elektronisch eingebrachten Schriftsätzen ist in den Fällen des § 14a Abs. 1 jener Zeitpunkt maßgeblich, der sich aus den für die jeweilige Form der Einbringung maßgeblichen Bestimmungen des GOG bzw. des ZustG ergibt; soweit eine andere Form der Einbringung für zulässig erklärt ist (§ 14a Abs. 2), ist der Zeitpunkt des Einlangens in den elektronischen Verfügungsbereich des Verfassungsgerichtshofes maßgeblich.
 - 4. Die Gebühr ist unter Angabe des Verwendungszwecks durch Überweisung auf ein entsprechendes Konto des Finanzamtes Österreich zu entrichten. Die Entrichtung der Gebühr ist durch einen von einer Post-Geschäftsstelle oder einem Kreditinstitut bestätigten Zahlungsbeleg in Urschrift nachzuweisen. Dieser Beleg ist der Eingabe anzuschließen. Die Einlaufstelle hat den Beleg dem Beschwerdeführer (Antragsteller) auf Verlangen zurückzustellen, zuvor darauf einen deutlichen Sichtvermerk anzubringen und auf der im Akt verbleibenden Ausfertigung der Eingabe zu bestätigen, dass die Gebührenentrichtung durch Vorlage des Zahlungsbeleges nachgewiesen wurde. Für jede Eingabe ist die Vorlage eines gesonderten Beleges erforderlich. Rechtsanwälte können die Entrichtung der Gebühr auch durch einen schriftlichen Beleg des spätestens zugleich mit der Eingabe weiterzuleitenden Überweisungsauftrages nachweisen, wenn sie darauf mit Datum und Unterschrift bestätigen, dass der Überweisungsauftrag unter einem unwiderruflich erteilt wird.
@@ -1072,7 +1071,7 @@ Es dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen
 - 2. zwischen einem Landesvolksanwalt und der Landesregierung oder einem Mitglied der Landesregierung über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Landesvolksanwalts regeln (Art. 148i Abs. 2 B-VG).
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40269429","since":"2025-05-31","amended_by":"BGBl. I Nr. 20/2025"} -->
+<!-- {"label":"§ 94","id":"NOR40270779","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **3. Teil**
 **Schlussbestimmungen**
@@ -1131,6 +1130,10 @@ Art. 1 Z 1, Z 1e und Z 4a dieses Bundesgesetzes entfallen, § 7 Abs. 2, § 17 Ab
 (39) § 1 Abs. 4, § 3a, § 13a, die Paragraphenbezeichnung des § 13b, § 22 und § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2024 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 (40) (Verfassungsbestimmung) § 5i Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2024 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 (41) § 17a Z 1 tritt mit 1. Juli 2025 in Kraft und ist auf Eingaben anzuwenden, für die die Gebührenschuld nach dem 30. Juni 2025 entsteht.
+(42) In der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten in Kraft:
+- 1. § 2, § 3 Abs. 2 und 3, § 4 Abs. 1 und 5 und § 5a mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes;
+- 2. § 8a, § 10 Abs. 1 lit. c und § 74 Abs. 3 mit 1. September 2025;
+- 3. § 17a Z 1 mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes. § 17a Z 1 erster Satz ist auf Eingaben anzuwenden, für die die Gebührenschuld nach Ablauf dieses Tages entsteht.
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40139463","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->

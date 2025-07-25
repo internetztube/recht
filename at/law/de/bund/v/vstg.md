@@ -732,7 +732,7 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 (4) § 34a in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2018 dient der Umsetzung der Richtlinie 2016/343/EU über die Stärkung bestimmter Aspekte der Unschuldsvermutung und des Rechts auf Anwesenheit in der Verhandlung in Strafverfahren, ABl. Nr. L 65 vom 11.3.2016 S. 1.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40261213","since":"2024-04-18","amended_by":"BGBl. I Nr. 34/2024"} -->
+<!-- {"label":"§ 69","id":"NOR40270758","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
 § 69. (1) § 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 867/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -757,7 +757,7 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 - 1. § 26 Abs. 2 in der Fassung der Z 9 mit 1. September 2012;
 - 2. § 1 Abs. 2, § 22 samt Überschrift, § 26 Abs. 1 in der Fassung der Z 8, § 27 Abs. 2a, § 30 Abs. 3 erster Satz, § 43 Abs. 2, § 51 Abs. 7, § 55 Abs. 1, § 64 Abs. 2 in der Fassung der Z 57 und § 64 Abs. 3a mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes;
 - 3. § 19 Abs. 1, § 25 Abs. 3, § 31 samt Überschrift, § 32 Abs. 2, § 34, § 37 Abs. 1, 2, 4 und 5, § 37a, § 41, § 44 Abs. 3 Z 1, § 45 Abs. 1, § 47, § 48, § 49a Abs. 1, 2 und 6, § 50 Abs. 1 und 5a, § 52, § 54b Abs. 1, 1a und 3 und § 64 Abs. 5 mit 1. Juli 2013; gleichzeitig tritt § 21 samt Überschrift außer Kraft; soweit Bestimmungen in den Verwaltungsvorschriften für Strafverfügungen, Anonymverfügungen und Organstrafverfügungen geringere Höchstbeträge vorsehen als § 47, § 49a Abs. 1 und § 50 Abs. 1 treten sie ebenfalls gleichzeitig außer Kraft;
-4. § 24 zweiter Satz, § 26 in der Fassung der Z 10, § 30 Abs. 3 zweiter Satz, § 37 Abs. 3, § 39 Abs. 6, § 45 Abs. 2 erster Satz, § 46 Abs. 1, die Abschnittsbezeichnung „5. Abschnitt:“, § 52a Abs. 1, § 53 Abs. 1 erster Satz, § 53a erster Satz, § 56 Abs. 3, § 57 Abs. 3, § 64 Abs. 1, § 64 Abs. 2 in der Fassung der Z 58 und § 66 Abs. 1 mit 1. Jänner 2014; gleichzeitig treten § 23, der 5. Abschnitt des II. Teiles samt Überschrift, § 52b samt Überschrift, § 56 Abs. 4, § 64 Abs. 3a und § 65 außer Kraft.
+- 4. § 24 zweiter Satz, § 26 in der Fassung der Z 10, § 30 Abs. 3 zweiter Satz, § 37 Abs. 3, § 39 Abs. 6, § 45 Abs. 2 erster Satz, § 46 Abs. 1, die Abschnittsbezeichnung „5. Abschnitt:“, § 52a Abs. 1, § 53 Abs. 1 erster Satz, § 53a erster Satz, § 56 Abs. 3, § 57 Abs. 3, § 64 Abs. 1, § 64 Abs. 2 in der Fassung der Z 58 und § 66 Abs. 1 mit 1. Jänner 2014; gleichzeitig treten § 23, der 5. Abschnitt des II. Teiles samt Überschrift, § 52b samt Überschrift, § 56 Abs. 4, § 64 Abs. 3a und § 65 außer Kraft.
 (20) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 57/2018 geänderten oder eingefügten Bestimmungen und für das Außerkrafttreten der durch das genannte Bundesgesetz aufgehobenen Bestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
 - 1. § 24, § 32a samt Überschrift, die Überschrift vor § 33, § 33 Abs. 2 und 3, die Überschrift vor § 34, § 34a samt Überschrift, § 36 Abs. 1, 3 und 4, § 36a samt Überschrift, § 40 Abs. 2, § 43 Abs. 4, § 44 Abs. 1, § 44b, § 46 Abs. 1a und 2, § 53c Abs. 5, § 64 Abs. 3, die Änderungen der Paragraphenbezeichnungen der §§ 66a, 66b und 67, der Entfall des § 68 sowie § 68 (neu) samt Überschrift treten mit Ablauf des Tages der Kundmachung in Kraft.
 - 2. § 5 Abs. 1a, § 14 Abs. 1, § 26 Abs. 3, § 27 Abs. 2a Z 1 und Abs. 3, § 30 Abs. 3 erster Satz, § 31 Abs. 3 Z 3, § 32 Abs. 2, § 33a samt Überschrift, die Überschrift zum 2. Abschnitt des II. Teiles, § 34b samt Überschrift, § 37a Abs. 1, Abs. 3 erster Satz und Abs. 4, § 39 Abs. 2 erster Satz, § 39a samt Überschrift, § 41 Abs. 2, § 44 Abs. 3 Z 1, § 45 Abs. 1 Z 6 und 7, die Überschrift vor den §§ 47 bis 49, § 47 Abs. 1 und Abs. 2, § 49 Abs. 2 und Abs. 3, § 49a Abs. 1, Abs. 2, Abs. 6 letzter Satz und Abs. 10, § 50 Abs. 1, Abs. 3, Abs. 6 letzter Satz, Abs. 7a und Abs. 9, § 52a Abs. 2 letzter Satz, § 53b Abs. 3, § 53c Abs. 6, § 53d Abs. 2, § 53e Abs. 2, § 54 Abs. 3, § 54a Abs. 3 und Abs. 4, § 54b Abs. 1b und Abs. 3 erster Satz, § 54d Abs. 2, § 55 Abs. 2 und § 64 Abs. 5 treten mit 1. Jänner 2019 in Kraft. Zugleich treten § 27 Abs. 4, § 36 Abs. 2 erster Satz, § 37a Abs. 3 letzter Satz und § 53b Abs. 2 dritter Satz außer Kraft.
@@ -765,6 +765,7 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 (21) § 38 und § 59 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, treten mit 1. August 2018 in Kraft.
 (22) § 42 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2023 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 (23) § 33 Abs. 2, § 36 Abs. 1 dritter Satz und § 68 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(24) § 34a Abs. 2 und 3 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40206172","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->

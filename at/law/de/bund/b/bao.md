@@ -519,10 +519,10 @@ Im Rahmen der Amtshilfe nach Z 1 bis 3 sind möglichst genaue und umfassende Ang
 (2) Die Verarbeitung besonderer Kategorien personenbezogener Daten im Sinne des Art. 9 Abs. 1 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1 (im Folgenden: DSGVO), durch eine Abgabenbehörde ist zulässig, wenn die Voraussetzungen des Abs. 1 und ein erhebliches öffentliches Interesse im Sinne des Art. 9 Abs. 2 lit. g DSGVO vorliegen.
 
 ## § 48e
-<!-- {"label":"§ 48e","id":"NOR40202629","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 48e","id":"NOR40271206","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 48e. (1) Die Pflicht der Abgabenbehörde, die betroffene Person gemäß Art. 14 Abs. 1 und 2 DSGVO über die Erhebung oder gemäß Art. 13 Abs. 3 oder Art. 14 Abs. 4 DSGVO über die beabsichtigte Weiterverarbeitung personenbezogener Daten zu informieren, besteht zusätzlich zu den in Art. 13 Abs. 4 und Art. 14 Abs. 5 DSGVO genannten Ausnahmen nicht, wenn durch die Erteilung der Information
-- 1. die ordnungsgemäße Erfüllung der Aufgaben der Abgabenbehörde oder ein Finanzstrafverfahren oder ein abgabenrechtliches Verwaltungsstrafverfahren gefährdet würde und das Interesse an der Nichterteilung der Information die Interessen der betroffenen Person überwiegt, insbesondere weil die Erteilung der Information
+- 1. die ordnungsgemäße Erfüllung der Aufgaben der Abgabenbehörde oder ein Finanzstrafverfahren oder ein abgabenrechtliches Verwaltungsstrafverfahren gefährdet wären und das Interesse an der Nichterteilung der Information die Interessen der betroffenen Person überwiegt, insbesondere weil die Erteilung der Information
   - a) jemanden in die Lage versetzen könnte, die Abgabenbehörde bei der Erfüllung ihrer Aufgaben zu beeinträchtigen, oder
   - b) Rückschlüsse auf die Ausgestaltung automationsunterstützter Risikomanagementsysteme zulassen könnte oder
   - c) Rückschlüsse auf geplante Ermittlungs-, Kontroll-, Überwachungs- oder Prüfungsmaßnahmen zulassen könnte
@@ -530,7 +530,7 @@ und damit die Ermittlung der tatsächlichen und rechtlichen Verhältnisse, die f
 - 2. die öffentliche Sicherheit oder Ordnung gefährdet würde oder
 - 3. der Rechtsträger der Abgabenbehörde in der Geltendmachung, Ausübung oder Verteidigung zivilrechtlicher Ansprüche oder in der Verteidigung gegen ihn geltend gemachter zivilrechtlicher Ansprüche beeinträchtigt würde und die Abgabenbehörde nach dem Zivilrecht nicht zur Information verpflichtet ist oder
 - 4. im Falle einer Offenbarung von personenbezogenen Daten
-  - a) zum Zweck der Durchführung eines Abgabenverfahrens, eines Finanzstrafverfahrens, eines abgabenrechtlichen Verwaltungsstrafverfahrens oder eines Monopolverfahrens oder
+  - a) zum Zweck der Durchführung eines der in § 48a Abs. 1 angeführten Verfahren oder
   - b) auf Grund einer gesetzlichen Verpflichtung oder
   - c) im zwingenden öffentlichen Interesse
 der Offenbarungszweck vereitelt oder wesentlich beeinträchtigt würde oder
@@ -556,9 +556,9 @@ der Offenbarungszweck vereitelt oder wesentlich beeinträchtigt würde oder
 (3) Wird die Richtigkeit personenbezogener Daten bestritten und lässt sich bei der Überprüfung der Richtigkeit durch die Abgabenbehörde weder die Richtigkeit noch die Unrichtigkeit der personenbezogenen Daten feststellen, besteht ab diesem Zeitpunkt für die betroffene Person kein Recht mehr auf Einschränkung der Verarbeitung gemäß Art. 18 Abs. 1 lit. a DSGVO.
 
 ## § 48h
-<!-- {"label":"§ 48h","id":"NOR40202632","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 48h","id":"NOR40271207","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-§ 48h. Die §§ 48d bis 48g gelten auch für Verantwortliche im Sinn des Art. 4 Z 7 DSGVO, soweit ihnen abgabenrechtliche Aufgaben übertragen wurden, ohne selbst Abgabenbehörde zu sein.
+§ 48h. Die §§ 48e bis 48g gelten auch für Verantwortliche im Sinn des Art. 4 Z 7 DSGVO, soweit ihnen abgabenrechtliche Aufgaben übertragen wurden, ohne selbst Abgabenbehörde zu sein.
 
 ## § 48i
 <!-- {"label":"§ 48i","id":"NOR40202633","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -3467,7 +3467,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40269940","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 323","id":"NOR40271085","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -3563,6 +3563,7 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 (82) § 134a Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 201/2023 tritt mit 1. Jänner 2024 in Kraft und ist erstmalig auf Abgabenerklärungen anzuwenden, die einen Veranlagungszeitraum betreffen, der nach dem 31. Dezember 2022 endet.
 (83) § 27a, § 61 Abs. 1 Z 1 lit. b, Z 3 und Z 12, § 64 Abs. 2, § 101 Abs. 3 und 4, § 111 Abs. 1, § 134 Abs. 2, § 205c Abs. 2 und § 262 Abs. 5, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2024, treten am Tag nach der Kundmachung in Kraft. § 27a ist auf alle Fälle anzuwenden, in denen der Bescheid zur Festsetzung der Abgabe im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes noch nicht bekannt gegeben ist.
 (84) § 98 Abs. 1a in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit 1. September 2025 in Kraft. Verordnungen aufgrund des § 98 Abs. 1a können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit 1. September 2025 in Kraft treten.
+(85) Die Zwischenüberschrift vor § 48a, § 48a samt Überschrift, § 48b samt Überschrift, § 48c samt Überschrift, § 48d samt Überschrift, die Überschriften jeweils vor § 48e, § 48f, § 48g, § 48h, § 48i und § 48j, § 54a Abs. 4 bis 6, § 118b Abs. 2 und 6, § 153i Abs. 3 und § 170 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft; gleichzeitig treten die Zwischenüberschriften „F. Datenschutz“ vor § 48d und „G. Verwendung technischer Einrichtungen zur Wort- und Bildübertragung“ vor § 48j außer Kraft.
 (______________
 Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 mit BGBl. II Nr. 140/2019 kundgemacht.)
 
