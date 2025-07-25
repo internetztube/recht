@@ -434,15 +434,12 @@ Der Begriff „Geldstrafen oder Geldbuße“ umfasst weder Anordnungen über die
 § 24. Mit Inkrafttreten dieses Bundesgesetzes wird das EU-Finanzstrafvollstreckungsgesetz (EU-FinStrVG), BGBl. I Nr. 19/2009, aufgehoben.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR40222364","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 24a","id":"NOR40271159","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
-§ 24a. § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Jänner 2021 in Kraft.
-
-## § 24b
-<!-- {"label":"§ 24b","id":"NOR40268538","since":"2025-03-19"} -->
-
-§ 24b. Der Eintrag im Inhaltsverzeichnis zum 3. Abschnitt, § 1 Abs. 2, die §§ 5 und 6 samt Überschriften, § 8 und § 25 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
+§ 24a. (1) § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Jänner 2021 in Kraft.
+(2) Der Eintrag im Inhaltsverzeichnis zum 3. Abschnitt, § 1 Abs. 2, die §§ 5 und 6 samt Überschriften, § 8 und § 25 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(3) Das Inhaltsverzeichnis und § 8d Abs. 4 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40268537","since":"2025-03-19","amended_by":"BGBl. I Nr. 9/2025"} -->

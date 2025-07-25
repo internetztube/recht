@@ -329,7 +329,7 @@ __________________
 begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 000 Euro, im Wiederholungsfall mit Geldstrafe bis zu 4 600 Euro, im Falle ihrer Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu vier Wochen zu bestrafen. § 86 SPG gilt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40266427","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
+<!-- {"label":"§ 18","id":"NOR40271225","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
 § 18. (1) Dieses Bundesgesetz tritt mit 1. Juli 2016 in Kraft.
@@ -341,6 +341,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 000 Euro, im
 (7) § 11 Abs. 1 Z 5 und 7 in der Fassung des Bundesgesetzes BGBl. I. Nr. 190/2021 (Anm.: richtig: BGBl. I Nr. 190/2021) tritt mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft.
 (8) § 17a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2023 tritt nach Ablauf des Tages der Kundmachung in Kraft.
 (9) § 6 Abs. 3 Z 4 in der Fassung des Art. 8 des FATFPrüfungsanpassungsgesetzes 2024, BGBl. I Nr. 5/2025, tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(10) § 6a Abs. 2, § 10 Abs. 3, § 15 Abs. 1, § 17a Abs. 4 und § 17c Abs. 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40180158","since":"2016-07-01"} -->

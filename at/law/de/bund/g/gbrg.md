@@ -13,7 +13,7 @@ language_status: "official"
 # Gesundheitsberuferegister-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40242669","since":"2022-07-01","amended_by":"BGBl. I Nr. 15/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40271193","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **1. Abschnitt**
 **Allgemeines**
@@ -21,7 +21,7 @@ language_status: "official"
 § 1. (1) Dieses Bundesgesetz regelt die Einrichtung und Führung eines Gesundheitsberuferegisters.
 (2) Das Gesundheitsberuferegister wird für
 - 1. Angehörige der Gesundheits- und Krankenpflegeberufe gemäß Gesundheits- und Krankenpflegegesetz (GuKG), BGBl. I Nr. 108/1997,
-- 2. Angehörige der gehobenen medizinisch-technischen Dienste gemäß Bundesgesetz über die Regelung der gehobenen medizinisch-technischen Dienste (MTD-Gesetz), BGBl. Nr. 460/1992,
+- 2. Angehörige der gehobenen medizinisch-therapeutisch-diagnostischen Gesundheitsberufe gemäß Bundesgesetz über die gehobenen medizinisch-therapeutisch-diagnostischen Gesundheitsberufe (MTDGesetz 2024 – MTDG), BGBl. I Nr. 100/2024,
 - 3. Angehörige der Operationstechnischen Assistenz gemäß Medizinische Assistenzberufegesetz (MABG), BGBl. I Nr. 89/2012,
 eingerichtet.
 (3) Die Registrierung nach den Bestimmungen dieses Bundesgesetzes berührt die Mitgliedschaft zu gesetzlichen Interessenvertretungen nicht.
@@ -177,7 +177,7 @@ mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizer
 (5) Die Daten gemäß Abs. 2 und 4 sind nach Antragstellung durch den/die Berufsangehörige/n, spätestens jedoch zwei Jahre nach Übermittlung zu löschen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40192680","since":"2017-01-01","amended_by":"BGBl. I Nr. 54/2017"} -->
+<!-- {"label":"§ 13","id":"NOR40271195","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **3. Abschnitt**
 **Registrierungsbeirat**
@@ -194,8 +194,8 @@ mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizer
 - 7. ein/e Vertreter/in des Österreichischen Gewerkschaftsbundes,
 - 8. ein/e vom Österreichischen Gewerkschaftsbund nominierte/r Berufsangehörige/r der Gesundheits- und Krankenpflegeberufe,
 - 9. sechs Vertreter/innen des Österreichischen Gesundheits- und Krankenpflegeverbands,
-- 10. drei vom Österreichischen Gewerkschaftsbund nominierte Berufsangehörige verschiedener Sparten der gehobenen medizinisch-technischen Dienste,
-- 11. je ein/e vom Dachverband der gehobenen medizinisch-technischen Dienste nominierte/r Vertreter/in der sieben Sparten der gehobenen medizinisch-technischen Dienste.
+- 10. drei vom Österreichischen Gewerkschaftsbund nominierte Berufsangehörige verschiedener gehobener medizinisch-therapeutisch-diagnostischer Gesundheitsberufe,
+- 11. je ein/e vom Dachverband der gehobenen medizinisch-therapeutisch-diagnostischen Gesundheitsberufe Österreichs nominierte/r Vertreter/in der sieben gehobenen medizinisch-therapeutisch-diagnostischen Gesundheitsberufe.
 Für jedes Mitglied ist ein stellvertretendes Mitglied zu nominieren.
 (3) Die Mitglieder gemäß Abs. 2 Z 3 bis 5a und 7 bis 11 sowie deren Stellvertreter/innen sind vom/von der Bundesminister/in für Gesundheit und Frauen für einen Zeitraum von fünf Jahren zu ernennen. Eine Wiederernennung ist möglich.
 (4) Die Mitglieder des Registrierungsbeirates üben ihre Aufgaben ehrenamtlich aus.
@@ -395,7 +395,7 @@ sind gleichzeitig mit der Eintragung des in Z 2 genannten Gesundheits- und Krank
 § 28a. Alle im Verfahren nach diesem Bundesgesetz erforderlichen Schriften sind von den Stempelgebühren und Verwaltungsabgaben des Bundes befreit.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40242672","since":"2022-03-01","amended_by":"BGBl. I Nr. 15/2022"} -->
+<!-- {"label":"§ 29","id":"NOR40271197","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
 § 29. (1) Das Inhaltsverzeichnis, der 1. Abschnitt, die §§ 4 bis 9 und 11 sowie der 3. und 6. Abschnitt in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2017 treten mit 1. Jänner 2017 in Kraft.
@@ -409,6 +409,7 @@ sind gleichzeitig mit der Eintragung des in Z 2 genannten Gesundheits- und Krank
 (9) Mit 1. Juli 2021 tritt § 19 Abs. 2 Z 4 außer Kraft. Vor dem 1. Juli 2021 gemäß § 19 in der Fassung vor der Novelle BGBl. I Nr. 49/2021 ausgestellte Berufsausweise behalten bis zum Ablauf ihrer Gültigkeitsdauer ihre Gültigkeit.
 (10) Mit 1. Juli 2022 treten § 1 Abs. 2 Z 3 und § 15 Abs. 1 und Abs. 8a Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2022 in Kraft.
 (11) Für Personen, die vor dem 1. Juli 2022 auf Grund der partiellen Anerkennung in der Spezialisierung Pflege im Operationsbereich gemäß § 30a GuKG in das Gesundheitsberuferegister eingetragen wurden, bleibt die Registrierung gemäß § 18 Abs. 1 erster Satz sowie der Berufsausweis gemäß § 19 bis zum Ablauf ihrer Gültigkeitsdauer gültig. Eine Verlängerung gemäß § 18 Abs. 1 zweiter Satz hat für diese Personen in der Operationstechnischen Assistenz zu erfolgen.
+(12) Das Inhaltsverzeichnis, § 8 samt Überschrift und § 28 Abs. 1 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40186872","since":"2017-01-01"} -->
