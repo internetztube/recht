@@ -230,13 +230,14 @@ language_status: "official"
 - 4. der übrigen Bestimmungen die Bundesministerin für Justiz betraut.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40240055","since":"2022-01-01","amended_by":"BGBl. I Nr. 239/2021"} -->
+<!-- {"label":"§ 11","id":"NOR40271391","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 11. (1) Dieses Bundesgesetz tritt mit 1. Oktober 1977 in Kraft.
 (2) § 8 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 (3) § 8 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 (4) Dieses Bundesgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2005 tritt am 1. Jänner 2006 in Kraft.
 (5) Der Titel „Bundesgesetz zur Verbesserung der Nahversorgung und der Wettbewerbsbedingungen (Faire-Wettbewerbsbedingungen-Gesetz – FWBG)“, die Abschnittsbezeichnung und -überschrift des 1. Abschnitts, der 2. Abschnitt, die Abschnittsbezeichnung und -überschrift des 3. Abschnitts, § 6 Abs. 1, 3 und 4, § 7 Abs. 2, 2a, 2b und 4, § 9a, § 10, Anhang I und Anhang II jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 239/2021 treten mit dem der Kundmachung folgenden Tag in Kraft. § 6 Abs. 2 tritt mit 1. Mai 2022 in Kraft. Liefervereinbarungen, die vor dem Inkrafttreten dieses Bundesgesetzes abgeschlossen wurden, müssen bis zum 1. Mai 2022 mit diesem Bundesgesetz in Einklang gebracht werden. § 5a Abs. 2 Z 6 tritt mit 31. Dezember 2025 außer Kraft.
+(6) § 5e Abs. 1 und § 5h Abs. 3 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## Art. 13
 <!-- {"label":"Art. 13","id":"NOR40024060","since":"2002-01-01"} -->
