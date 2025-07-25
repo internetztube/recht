@@ -1037,7 +1037,7 @@ Z 1 gilt nicht, wenn der (ehemalige) Arbeitnehmer infolge der Einführung von Pe
 § 99. Der gesamte Schriftverkehr der Arbeiterkammern und der Bundesarbeitskammer mit den in § 93 genannten Behörden, Ämtern und Körperschaften, ausgenommen im gerichtlichen Verfahren, ist von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40245402","since":"2022-07-20","amended_by":"BGBl. I Nr. 113/2022"} -->
+<!-- {"label":"§ 100","id":"NOR40271172","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Abschnitt 13**
 **Inkrafttreten, Übergangsbestimmungen und Vollziehung**
@@ -1062,6 +1062,7 @@ Z 1 gilt nicht, wenn der (ehemalige) Arbeitnehmer infolge der Einführung von Pe
 (18) § 54 Abs. 3 Ziffer 15, § 60a und § 85 Abs. 1 Ziffer 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2021 treten mit 31. Dezember 2021 außer Kraft.
 (19) § 54 Abs. 3 Z 15, § 60a (Anm.: gemeint ist wohl samt Überschrift) und § 85 Abs. 1 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 240/2021 treten mit 30. Juni 2022 außer Kraft.
 (20) § 54 Abs. 3 Z 15, § 60a samt Überschrift und § 85 Abs. 1 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2022 treten mit 31. Dezember 2022 außer Kraft.
+(21) § 13 samt Überschrift in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR12105873","since":"1992-01-01"} -->
