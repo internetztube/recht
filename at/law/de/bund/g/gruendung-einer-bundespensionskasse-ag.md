@@ -61,10 +61,11 @@ beschränkt.
 - 2. im Übrigen der Bundesminister für Finanzen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40203194","since":"2018-06-15","amended_by":"BGBl. I Nr. 34/2018"} -->
+<!-- {"label":"§ 7","id":"NOR40271429","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
 § 7. (1) Dieses Bundesgesetz tritt am 1. August 1999 in Kraft.
 (2) § 1 Abs. 3 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2002 tritt mit 1. Dezember 2001 in Kraft.
 (3) § 1 Abs. 3 Z 2 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2009 treten mit 1. Jänner 2009 in Kraft.
 (4) § 2 Abs. 2 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 34/2018, tritt mit 25. Mai 2018 in Kraft.
+(5) § 3a in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
