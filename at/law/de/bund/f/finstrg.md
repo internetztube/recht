@@ -2497,7 +2497,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 - 6. § 34 Abs. 3 des Gebührengesetzes 1957, BGBl. Nr. 267.
 
 ## Art. 4 § 265
-<!-- {"label":"Art. 4 § 265","id":"NOR40268530","since":"2025-03-19","amended_by":"BGBl. I Nr. 9/2025"} -->
+<!-- {"label":"Art. 4 § 265","id":"NOR40271144","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 265. (1) Dieses Bundesgesetz tritt am 1. Jänner 1959, die Regelung der Abs. 3 und 6 jedoch am 30. Juni 1958 in Kraft.
 (1a) § 176 Abs. 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -2552,6 +2552,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (6a) § 57 Abs. 4, § 84 Abs. 5, § 127 Abs. 1, § 201 und § 205 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 treten mit 1. Jänner 2025 in Kraft.
 (7) § 22 Abs. 3, § 30a Abs. 1 und 5, § 31 Abs. 2, § 35 Abs. 5, § 43 Abs. 1 § 51b, § 146 Abs. 1 und § 200b in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (8) § 98 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(9) Die §§ 57a Abs. 3 und 7, 74a Abs. 1, 74b Abs. 3, 103 lit. c, 120 Abs. 2, 127 Abs. 2, 180 Abs. 3 und 213 Abs. 1 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft; gleichzeitig treten die §§ 251 und 252 samt Überschrift außer Kraft.
 
 ## Art. 4 § 265a
 <!-- {"label":"Art. 4 § 265a","id":"NOR40246355","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->

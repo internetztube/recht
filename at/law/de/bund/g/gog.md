@@ -1140,7 +1140,7 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 (3) Maßnahmen nach Abs. 1 und 2 sind innerhalb von sechs Monaten ab dem Inkrafttreten dieser Bestimmung zulässig.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40267237","since":"2024-12-28","amended_by":"BGBl. I Nr. 157/2024"} -->
+<!-- {"label":"§ 98","id":"NOR40271305","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **§. 98.**
 (1) Die Bestimmungen des gegenwärtigen Gesetzes treten, soweit in demselben nichts anderes angeordnet ist, mit dem Beginne der Wirksamkeit der Civilprocessordnung in Kraft.
@@ -1188,6 +1188,7 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 (32) § 15b Abs. 3, § 16 Abs. 1 sowie Abs. 3 Z 1 und 2, § 50 Abs. 2 und § 73a Abs. 2 in der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, treten mit 1. Jänner 2023 in Kraft.
 (33) § 85b in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2023 tritt mit 14. Juli 2023 in Kraft.
 (34) § 26 Abs. 6, § 32 Abs. 5 und § 48a in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 treten mit 1. Jänner 2025 in Kraft. § 48a in der Fassung dieses Bundesgesetzes ist auf Entscheidungen anzuwenden, die nach dem 31. Dezember 2024 gefasst werden. Im Falle des § 48a Abs. 5 sind jene Entscheidungen maßgeblich, in denen auf andere nicht veröffentlichte rechtskräftige Entscheidungen Bezug genommen wird.
+(35) § 20 und § 86a in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR40233235","since":"2021-05-15","amended_by":"BGBl. I Nr. 87/2021"} -->
