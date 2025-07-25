@@ -473,6 +473,12 @@ die §§ 25 Abs. 7 GSVG und 23 Abs. 12 BSVG sind in diesen Fällen nicht anzuwen
 (3) Für Arbeitnehmerinnen und Arbeitnehmer, die eine Altersteilzeitvereinbarung im Sinne des § 27 AlVG, BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023 oder einer früheren Fassung abgeschlossen haben, die vor dem 16. Juni 2025 wirksam geworden ist, gilt § 4 Abs. 2 in der am 31. Dezember 2025 in Kraft stehenden Fassung weiter. Dies gilt auch dann, wenn die Arbeitgeberin bzw. der Arbeitgeber nur deshalb kein Altersteilzeitgeld nach § 27 AlVG erhalten hat, weil das der verringerten Arbeitszeit entsprechende Entgelt die Höchstbeitragsgrundlage überschritten hat.
 (4) Für Arbeitnehmerinnen und Arbeitnehmer, die zum 16. Juni 2025 bereits Überbrückungsgeld nach § 13l Bauarbeiter-Urlaubs- und Abfertigungsgesetz (BUAG), BGBl. Nr. 414/1972, beziehen und für Arbeitnehmerinnen und Arbeitnehmer, deren Gewährung von Überbrückungsgeld bereits vor dem 16. Juni 2025 durch die Urlaubs- und Abfertigungskasse gemäß § 13n Abs. 2 BUAG zuerkannt wurde, gilt § 4 Abs. 2 in der am 31. Dezember 2025 in Kraft stehenden Fassung weiter.
 
+## § 39
+<!-- {"label":"§ 39","id":"NOR40270643","since":"2025-07-25","amended_by":"BGBl. I Nr. 47/2025"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 47/2025 (18. Novelle)**
+§ 39. Die §§ 4a, 5 Abs. 1, 7 Z 3a, 10 Abs. 3 und 13a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2025 treten mit 1. Jänner 2026 in Kraft.
+
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40110395","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
