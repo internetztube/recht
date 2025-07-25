@@ -13,7 +13,7 @@ language_status: "official"
 # Wertpapierfirmengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40250256","since":"2023-02-01"} -->
+<!-- {"label":"§ 1","id":"NOR40270437","since":"2025-07-25","amended_by":"BGBl. I Nr. 49/2025"} -->
 
 **1. Abschnitt**
 **Anwendungsbereich und Begriffe**
@@ -26,7 +26,7 @@ language_status: "official"
 (2) Dieses Bundesgesetz gilt für Wertpapierfirmen mit Sitz oder Tätigkeit im Bundesgebiet, die
 - 1. gemäß § 3 des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, konzessioniert sind und beaufsichtigt werden, sowie
 - 2. natürliche und juristische Personen, die in ihrem Herkunftsmitgliedstaat zur Erbringung von Wertpapierdienstleistungen oder Anlagetätigkeiten als Wertpapierfirma im Sinne von Art. 4 Abs. 1 Nr. 1 der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zugelassen sind und Tätigkeiten über eine Zweigstelle im Inland ausüben.
-(3) Abweichend von Abs. 2 sind die §§ 7 bis 31, 33 bis 35 und 38 bis 51 auf die in § 4 und in Art. 1 Abs. 2 zweiter Unterabsatz der Verordnung (EU) 2019/2033 genannten Wertpapierfirmen nicht anzuwenden; stattdessen werden die genannten Wertpapierfirmen gemäß Bankwesengesetz – BWG, BGBl. Nr. 532/1993, beaufsichtigt.
+(3) Abweichend von Abs. 2 sind die §§ 7 bis 31, 33 bis 35 und 38 bis 51 auf die in Art. 1 Abs. 2 und Abs. 5 der Verordnung (EU) 2019/2033 genannten Wertpapierfirmen nicht anzuwenden; stattdessen werden die genannten Wertpapierfirmen gemäß Bankwesengesetz – BWG, BGBl. Nr. 532/1993, beaufsichtigt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40250257","since":"2023-02-01"} -->
@@ -88,7 +88,7 @@ besteht;
 - 3. Mitgliedern der Geschäftsleitung oder des Aufsichtsrats der Wertpapierfirma oder jeder anderen für einen Verstoß oder Missstand verantwortlichen natürlichen Person die Ausübung ihrer Tätigkeiten in Wertpapierfirmen oder Kreditinstituten untersagen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40250259","since":"2023-02-01"} -->
+<!-- {"label":"§ 4","id":"NOR40270439","since":"2025-07-25","amended_by":"BGBl. I Nr. 49/2025"} -->
 
 **Ermessensspielraum der FMA bei der Anwendung der Verordnung (EU) Nr. 575/2013 auf bestimmte Wertpapierfirmen**
 § 4. (1) Die FMA kann anordnen, dass eine Wertpapierfirma, die Handel für eigene Rechnung gemäß § 1 Z 3 lit. c WAG 2018 oder die Übernahme der Emission von Finanzinstrumenten oder Platzierung von Finanzinstrumenten mit fester Übernahmeverpflichtung gemäß § 1 Z 3 lit. f WAG 2018 betreibt und deren konsolidierte Bilanzsumme einem Gesamtwert von fünf Milliarden Euro entspricht oder diesen übersteigt, die Bestimmungen der Verordnung (EU) Nr. 575/2013 anzuwenden hat, wenn die Wertpapierfirma
@@ -96,7 +96,7 @@ besteht;
 - 2. ein Clearingmitglied gemäß Art. 4 Abs. 1 Nr. 3 der Verordnung (EU) 2019/2033 ist oder
 - 3. aufgrund ihrer Größe, ihrer Verflechtung mit dem Finanzsystem, der Art, des Umfangs und der Komplexität der Tätigkeiten oder ihrer grenzüberschreitend erbrachten Tätigkeiten erhebliche Relevanz für die Wirtschaft der Europäischen Union oder Österreichs hat.
 (2) Abs. 1 ist auf Waren- und Emissionszertifikatehändler, Organismen für gemeinsame Anlagen und Versicherungsunternehmen nicht anzuwenden.
-(3) Die §§ 7 bis 31, 33 bis 35 und 38 bis 51 sind auf die in Abs. 1 und in Art. 1 Abs. 2 zweiter Unterabsatz der Verordnung (EU) 2019/2033 genannten Wertpapierfirmen nicht anzuwenden; stattdessen werden die entsprechenden Wertpapierfirmen gemäß BWG beaufsichtigt.
+(3) Die §§ 7 bis 31, 33 bis 35 und 38 bis 51 sind auf die in Abs. 1 genannten Wertpapierfirmen nicht anzuwenden; stattdessen werden die entsprechenden Wertpapierfirmen gemäß BWG beaufsichtigt.
 (4) Wenn eine Wertpapierfirma den in Abs. 1 genannten Schwellenwert über einen zusammenhängenden Zeitraum von zwölf Monaten nicht mehr erreicht oder überschreitet oder wenn die Kriterien gemäß Abs. 1 Z 1 bis 3 nicht mehr vorliegen, hat die Wertpapierfirma dies der FMA unverzüglich anzuzeigen. Die FMA hat ihre Anordnung gemäß Abs. 1 bei Wegfall der entsprechenden Voraussetzungen mit Wirkung zum Zeitpunkt des Eingangs der Anzeige zu widerrufen.
 (5) Widerruft die FMA eine Anordnung gemäß Abs. 1, hat sie die betreffende Wertpapierfirma unverzüglich davon in Kenntnis zu setzen.
 (6) Die FMA hat die Europäischen Bankenaufsichtsbehörde – EBA (Verordnung (EU) Nr. 1093/2010 unverzüglich von sämtlichen Anordnungen gemäß Abs. 1, 4 und 5 in Kenntnis zu setzen.
@@ -541,7 +541,7 @@ zu informieren.
 (7) Bei ihren Entscheidungen hat die FMA die Relevanz der von den in Abs. 5 genannten Behörden zu planenden oder zu koordinierenden Aufsichtstätigkeit zu berücksichtigen. Die FMA hat die Modalitäten für die Einrichtung und Arbeitsweise der Aufsichtskollegien im Einvernehmen mit den in Abs. 5 genannten Behörden schriftlich festzulegen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40250296","since":"2023-02-01"} -->
+<!-- {"label":"§ 41","id":"NOR40270444","since":"2025-07-25","amended_by":"BGBl. I Nr. 49/2025"} -->
 
 **Zusammenarbeit der FMA mit anderen zuständigen Behörden**
 § 41. (1) Die FMA hat, sofern sie gemäß § 38 für die Gruppenaufsicht zuständig ist, den in § 40 Abs. 5 genannten Behörden alle für die Erfüllung ihrer Aufgaben relevanten Informationen zu übermitteln, darunter:
@@ -550,7 +550,7 @@ zu informieren.
 - 3. Angaben zu allen ungünstigen Entwicklungen bei Wertpapierfirmen oder anderen Unternehmen einer Wertpapierfirmengruppe, die diesen Wertpapierfirmen ernsthaft schaden könnten;
 - 4. Angaben zu allen erheblichen Sanktionen oder außergewöhnlichen Maßnahmen, die die FMA gemäß diesem Bundesgesetz oder andere zuständige Behörden gemäß den nationalen Vorschriften zur Umsetzung der Richtlinie (EU) 2019/2034 verhängt oder ergriffen haben;
 - 5. Angaben zur Festlegung von besonderen Eigenmittelerfordernissen gemäß § 28.
-(2) Lehnt eine zuständige Behörde in einem anderen Mitgliedstaat ein Ersuchen der FMA zur Zusammenarbeit, insbesondere zum Austausch relevanter Informationen, ab oder führt das Ersuchen nicht innerhalb eines angemessenen Zeitraumes zu einer Reaktion, kann die FMA die EBA gemäß Art. 19 Abs. 1 der Verordnung (EU) Nr. 1093/2010 um Hilfe ersuchen.
+(2) Lehnt eine zuständige Behörde in einem anderen Mitgliedstaat ein Ersuchen der FMA zur Zusammenarbeit, insbesondere zum Austausch relevanter Informationen gemäß Abs. 1, ab oder wurden solche relevante Informationen nicht unverzüglich gemeldet oder führt das Ersuchen nicht innerhalb eines angemessenen Zeitraumes zu einer Reaktion, kann die FMA die EBA gemäß Art. 19 Abs. 1 der Verordnung (EU) Nr. 1093/2010 um Hilfe ersuchen.
 (3) Die FMA hat die in § 40 Abs. 5 genannten zuständigen Behörden vor einer Entscheidung, die für die Aufsichtsaufgaben der entsprechenden zuständigen Behörden von Bedeutung sein könnte, in Bezug auf folgende Punkte zu konsultieren:
 - 1. Änderungen in der Gesellschafter, Organisations oder Führungsstruktur von Wertpapierfirmen einer Wertpapierfirmengruppe, die von den entsprechenden zuständigen Behörden genehmigt oder zugelassen werden müssen,
 - 2. erhebliche Sanktionen oder außergewöhnliche Maßnahmen, die die entsprechenden zuständigen Behörden gegen Wertpapierfirmen verhängt oder ergriffen haben, und
@@ -610,6 +610,18 @@ zu informieren.
 § 47. (1) Unbeschadet der Meldeverpflichtungen gemäß den Art. 54 und 55 der Verordnung (EU) 2019/2033 haben Wertpapierfirmen unverzüglich nach Ablauf eines jeden Kalendervierteljahres Meldungen gemäß der nach Abs. 3 erlassenen Verordnung zu übermitteln.
 (2) Abweichend von Abs. 1 haben kleine und nicht-verflochtene Wertpapierfirmen gemäß Art. 12 der Verordnung (EU) 2019/2033 einen Jahresbericht vorzulegen.
 (3) Die FMA hat Meldestichtage, Gliederungen, Art der Übermittlung und Inhalte der Meldungen und die Meldeintervalle gemäß Abs. 1 und 2 durch Verordnung festzusetzen und dabei die europaweit vereinheitlichten Meldeinhalte, Intervalle und Stichtage der technischen Regulierungsstandards gemäß der Verordnung (EU) 2019/2033 und deren Anwendungsbereich zu berücksichtigen.
+
+## § 47a
+<!-- {"label":"§ 47a","id":"NOR40270449","since":"2025-07-25","amended_by":"BGBl. I Nr. 49/2025"} -->
+
+**Offenlegung der Anlagestrategie**
+§ 47a. (1) Wertpapierfirmen, die die in Z 23 lit. b der Anlage zu § 21 genannten Kriterien nicht erfüllen, haben gemäß Art. 46 der Verordnung (EU) 2019/2033
+- 1. den Anteil der mit den von ihnen direkt oder indirekt gehaltenen Aktien verbundenen Stimmrechte, aufgeschlüsselt nach Mitgliedstaaten und Sektoren,
+- 2. eine vollständige Beschreibung ihres Wahlverhaltens in den allgemeinen Hauptversammlungen der Unternehmen, deren Aktien sie gemäß Abs. 3 halten, eine Erläuterung der Abstimmungen und den Anteil der vom Verwaltungs- oder Leitungsorgan des Unternehmens vorgelegten Vorschläge, denen sie zugestimmt haben,
+- 3. eine Erläuterung ihres Rückgriffs auf Stimmrechtsberater und
+- 4. die Abstimmungsleitlinien für Unternehmen, deren Aktien sie gemäß Abs. 3 halten offenzulegen.
+(2) Die Offenlegungspflicht gemäß Abs. 1 Z 2 gilt nicht, wenn nach den vertraglichen Vereinbarungen aller Aktionäre, die von der Wertpapierfirma in der Aktionärsversammlung vertreten werden, die Wertpapierfirma nicht ermächtigt ist, im Namen der Aktionäre abzustimmen, es sei denn, diese haben ausdrückliche Abstimmungsanweisungen erteilt, nachdem sie die Tagesordnung der Versammlung erhalten haben.
+(3) Wertpapierfirmen, die die in Z 23 lit. b der Anlage zu § 21 genannten Kriterien nicht erfüllen, haben Abs. 1 nur in Bezug auf jedes Unternehmen, dessen Aktien zum Handel an einem geregelten Markt zugelassen sind, und nur in Bezug auf die Aktien, die mit Stimmrechten verbunden sind, sofern der Anteil der Stimmrechte, die die Wertpapierfirma direkt oder indirekt hält, mehr als 5 vH aller mit den vom betreffenden Unternehmen emittierten Aktien verbundenen Stimmrechte beträgt, anzuwenden. Die Stimmrechte sind ausgehend von der Gesamtzahl der mit Stimmrechten verbundenen Aktien zu berechnen, auch wenn die Ausübung dieser Stimmrechte ausgesetzt ist.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40250303","since":"2023-02-01"} -->
@@ -729,13 +741,14 @@ innehaben, gegen die in Abs. 1 angeführten Verpflichtungen verstoßen haben.
 § 55. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40250311","since":"2023-02-01"} -->
+<!-- {"label":"§ 56","id":"NOR40270447","since":"2025-07-25","amended_by":"BGBl. I Nr. 49/2025"} -->
 
 **Inkrafttreten**
-§ 56. Dieses Bundesgesetz tritt mit dem 01.02.2023 in Kraft.
+§ 56. (1) Dieses Bundesgesetz tritt mit dem 01.02.2023 in Kraft.
+(2) § 2 Z 35, 36 und 37, § 16 Abs. 1 Z 2, § 20 Abs. 1 Z 4 und 5, § 20 Abs. 6a, § 25 Abs. 2a, Einleitungsteil des § 28 Abs. 2, § 28 Abs. 2 Z 13 und 14, § 53 Abs. 2 Z 11 sowie § 54 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2025 treten mit 25. Juni 2026 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40250312","since":"2023-02-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40270448","since":"2025-07-25","amended_by":"BGBl. I Nr. 49/2025"} -->
 
 **Anlage zu § 21**
 **Grundsätze der Vergütungspolitik und praktiken**
@@ -744,7 +757,7 @@ innehaben, gegen die in Abs. 1 angeführten Verpflichtungen verstoßen haben.
 - 3. Die Vergütungspolitik ist mit einem soliden und wirksamen Risikomanagement vereinbar und diesem förderlich.
 - 4. Die Vergütungspolitik steht im Einklang mit der Geschäftsstrategie und den Zielen der Wertpapierfirma und berücksichtigt auch langfristige Effekte der Anlageentscheidungen.
 - 5. Die Vergütungspolitik umfasst Maßnahmen zur Vermeidung von Interessenkonflikten, fördert ein verantwortungsvolles unternehmerisches Handeln, schärft das Risikobewusstsein und fördert ein umsichtiges Risikoverhalten.
-- 6. Der Aufsichtsrat oder das sonst nach Gesetz oder Satzung zuständige Aufsichtsorgan der Wertpapierfirma genehmigt die allgemeinen Grundsätze der Vergütungspolitik, überprüft diese regelmäßig und ist für die Überwachung ihrer Umsetzung verantwortlich. Bei Wertpapierfirmen, bei denen gemäß § 23 ein Vergütungsausschuss eingerichtet ist, können diese Aufgaben vom Vergütungsausschuss wahrgenommen werden.
+- 6. Der Aufsichtsrat oder das sonst nach Gesetz oder Satzung zuständige Aufsichtsorgan der Wertpapierfirma genehmigt die Vergütungspolitik, überprüft diese regelmäßig und ist für die Überwachung ihrer Umsetzung verantwortlich. Bei Wertpapierfirmen, bei denen gemäß § 23 ein Vergütungsausschuss eingerichtet ist, können diese Aufgaben vom Vergütungsausschuss wahrgenommen werden.
 - 7. Die Umsetzung der Vergütungspolitik wird im Rahmen einer zentralen und unabhängigen internen Überprüfung mindestens einmal jährlich geprüft.
 - 8. Mitarbeiter, die Kontrollfunktionen innehaben, müssen unabhängig von den von ihnen kontrollierten Geschäftsbereichen sein, über ausreichende Befugnisse verfügen und entsprechend der Erreichung der mit ihren Aufgaben verbundenen Ziele entlohnt werden, und zwar unabhängig vom Ergebnis der von ihnen kontrollierten Geschäftsbereiche.
 - 9. Die Vergütung der Mitglieder der Geschäftsleitung im Risikomanagement und in Compliance-Funktionen ist unmittelbar von dem in § 23 genannten Vergütungsausschuss oder – falls ein solcher nicht eingesetzt wurde – vom Aufsichtsrat oder vom sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgan zu überwachen.
@@ -758,10 +771,10 @@ innehaben, gegen die in Abs. 1 angeführten Verpflichtungen verstoßen haben.
 - 11. Bei der Gesamtvergütung stehen fixe und variable Bestandteile in einem angemessenen Verhältnis, wobei der fixe Vergütungsanteil so hoch ist, dass eine flexible Politik in Bezug auf die variablen Vergütungskomponenten uneingeschränkt möglich ist und auch zur Gänze auf die Gewährung einer variablen Vergütung verzichtet werden kann.
 - 12. Für die Zwecke von Z 11 haben die Wertpapierfirmen für das Verhältnis zwischen der variablen und der fixen Vergütungskomponente unter Berücksichtigung der Geschäftstätigkeit der Wertpapierfirma und der damit einhergehenden Risiken sowie der Auswirkungen, die die einzelnen in § 21 genannten Kategorien von Mitarbeitern auf das Risikoprofil der Wertpapierfirma haben, angemessene Werte festzulegen.
 - 13. Bei erfolgsabhängiger Vergütung liegt dieser insgesamt eine Bewertung sowohl der Leistung des betreffenden Mitarbeiters und seiner Abteilung als auch des Gesamtergebnisses der Wertpapierfirma zugrunde, und bei der Bewertung der individuellen Leistung werden finanzielle wie auch nichtfinanzielle Kriterien berücksichtigt:
-  - a) Zur Gewährleistung, dass die Beurteilung auf die längerfristige Leistung abstellt und die tatsächliche Auszahlung erfolgsabhängiger Vergütungskomponenten über einen Zeitraum verteilt ist, der dem zugrundeliegenden Geschäftszyklus des Unternehmens Rechnung trägt, hat die Leistungsbeurteilung in einem mehrjährigen Rahmen zu erfolgen.
+  - a) Zur Gewährleistung, dass die Beurteilung auf die längerfristige Leistung abstellt und die tatsächliche Auszahlung erfolgsabhängiger Vergütungskomponenten über einen Zeitraum verteilt ist, der dem zugrundeliegenden Geschäftszyklus des Unternehmens und seinen Geschäftsrisiken Rechnung trägt, hat die Leistungsbeurteilung in einem mehrjährigen Rahmen zu erfolgen.
   - b) Die gesamte variable Vergütung schränkt die Fähigkeit der Wertpapierfirma zur Verbesserung ihrer Eigenmittelausstattung nicht ein.
   - c) Eine garantierte variable Vergütung steht nicht in Einklang mit solidem Risikomanagement oder dem Prinzip leistungsorientierter Vergütung und darf nicht Bestandteil künftiger Vergütungssysteme sein; ausnahmsweise kann eine garantierte variable Vergütung im Zusammenhang mit der Einstellung neuer Mitarbeiter gewährt werden, wenn sie auf das erste Jahr der Beschäftigung beschränkt ist und die Wertpapierfirma über eine solide und ausreichende Eigenmittelausstattung verfügt.
-- 14. Zahlungen im Zusammenhang mit der vorzeitigen Beendigung eines Vertrages spiegeln den langfristigen Erfolg wider und sind so gestaltet, dass sie Misserfolg nicht belohnen.
+- 14. Zahlungen im Zusammenhang mit der vorzeitigen Beendigung eines Arbeitsvertrags tragen der Leistung des Mitarbeiters im Zeitverlauf Rechnung und dürfen mangelnde Leistung oder Fehlverhalten nicht belohnen.
 - 15. Vergütungspakete im Zusammenhang mit Ausgleichs- oder Abfindungszahlungen aus Verträgen in früheren Beschäftigungsverhältnissen müssen mit den langfristigen Interessen der Wertpapierfirma in Einklang stehen.
 - 16. Die Erfolgsmessung, anhand derer die Pools von variablen Vergütungskomponenten berechnet werden, trägt allen Arten laufender und künftiger Risiken sowie den Kapitalkosten und der entsprechend der Verordnung (EU) 2019/2033 erforderlichen Liquidität Rechnung.
 - 17. Bei der Allokation der variablen Vergütungskomponenten innerhalb der Wertpapierfirma wird ebenfalls allen Arten laufender und künftiger Risiken Rechnung getragen.
@@ -770,7 +783,7 @@ innehaben, gegen die in Abs. 1 angeführten Verpflichtungen verstoßen haben.
   - b) mit Anteilen verknüpften Instrumenten oder gleichwertigen nicht liquiditätswirksamen Instrumenten;
   - c) Instrumenten des zusätzlichen Kernkapitals oder des Ergänzungskapitals oder anderen Instrumenten, die vollständig in Instrumente des harten Kernkapitals umgewandelt oder abgeschrieben werden können und die die Bonität der Wertpapierfirma unter der Annahme der Unternehmensfortführung angemessen widerspiegeln;
   - d) unbaren Zahlungsinstrumenten, die die Instrumente der verwalteten Portfolios widerspiegeln.
-Die genannten Instrumente sind für angemessene Zeit einzubehalten, um die Anreize der Person nach den längerfristigen Interessen der Wertpapierfirma, ihrer Gläubiger und Kunden auszurichten.
+Die genannten Instrumente sind für angemessene Zeit einzubehalten, um die Anreize der Person nach den längerfristigen Interessen der Wertpapierfirma, ihrer Gläubiger und Kunden auszurichten. Die FMA kann Art und Ausgestaltung dieser Instrumente einschränken oder die Nutzung bestimmter Instrumente für die variable Vergütung untersagen.
 - 19. Abweichend von Z 18 kann die FMA einer Wertpapierfirma, die keine der in Z 18 genannten Instrumente begibt, bescheidmäßig bewilligen, dass die Wertpapierfirma alternative Regelungen in ihrer Vergütungspolitik festlegt und anwendet, wenn dadurch die Ziele erfüllt werden, die durch die grundsätzliche Vorgabe der in Z 18 genannten Instrumente für mindestens 50 vH der variablen Vergütung verfolgt werden.
 - 20. Die FMA kann unter Berücksichtigung des gemäß Art. 32 Abs. 8 der Richtlinie (EU) 2019/2034 erlassenen technischen Regulierungsstandards alternative Regelungen zu den in Z 18 genannten Instrumenten, auch durch Verordnung bestimmen, sofern dies im Interesse der Verwaltungsökonomie zweckmäßig ist.
 - 21. Je nach Geschäftszyklus und Art der Geschäftstätigkeit der Wertpapierfirma und der damit verbundenen Risiken sowie der Tätigkeiten des betreffenden Mitarbeiters werden mindestens 40 vH der variablen Vergütungskomponente je nach Sachlage für drei bis fünf Jahre zurückbehalten. Macht die variable Komponente einen besonders hohen Betrag aus, so wird die Auszahlung von mindestens 60 vH des Betrags zurückgestellt. Die Dauer des Rückstellungszeitraums steht in Einklang mit dem Geschäftszyklus, der Art der Geschäftstätigkeit, ihrer Risiken sowie den Tätigkeiten des betreffenden Mitarbeiters:
