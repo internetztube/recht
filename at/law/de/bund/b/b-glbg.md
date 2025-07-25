@@ -860,7 +860,7 @@ tritt.
 § 46. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40265351","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 47","id":"NOR40271018","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
 § 47. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag, § 21 mit 1. März 1993 in Kraft.
@@ -914,6 +914,7 @@ tritt.
 (30) § 22a Abs. 2 in der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (31) § 3 und § 4a Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2023 treten mit 1. November 2023 in Kraft.
 (32) Die das 1. Hauptstück des I. Teils und den § 46a betreffenden Einträge des Inhaltsverzeichnisses, § 2 Abs. 6, die Überschrift des 1. Hauptstücks des I. Teils, § 3, § 4a Abs. 2 Z 3 lit. c bis f, § 7 Abs. 5, § 20 Abs. 6, § 22a Abs. 1 Z 1 und Abs. 2, § 23 Abs. 1 und 2, § 27 Abs. 1, § 29 Abs. 1, § 35 Abs. 1 und § 42 Abs. 1 Z 6 sowie der Entfall des § 1 Abs. 4 und § 46a samt Überschrift in der Fassung der Dienstrechts-Novelle 2024, BGBl. I Nr. 143/2024, treten mit dem der Kundmachung folgenden Tag in Kraft.
+(33) Das Inhaltsverzeichnis, § 25 Abs. 4 und § 38 samt Überschrift in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40052880","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
