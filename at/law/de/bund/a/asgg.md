@@ -355,11 +355,11 @@ Beschlüsse.
 - 2. für einen im Instanzenzug übergeordneten Gerichtshof gewählt (entsandt) werden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12011289","since":"1987-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR40271285","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Gelöbnis**
 § 29. (1) Die zu fachkundigen Laienrichtern gewählten (entsandten) Personen haben vor ihrer ersten Verwendung als Beisitzer dem Präsidenten des Gerichtshofs, für den sie gewählt (zu dem sie entsandt) worden sind, folgendes Gelöbnis zu leisten:
-„Ich gelobe, die Verfassung und die anderen Gesetze der Republik Österreich unverbrüchlich zu beachten, die Pflichten meines Amtes gewissenhaft, uneigennützig, unparteiisch und ohne Unterschied der Person – besonders ohne Rücksicht auf deren Angehörigkeit zum Kreis der Arbeitgeber oder der Arbeitnehmer – zu erfüllen und das Amtsgeheimnis zu wahren.“
+„Ich gelobe, die Verfassung und die anderen Gesetze der Republik Österreich unverbrüchlich zu beachten, die Pflichten meines Amtes gewissenhaft, uneigennützig, unparteiisch und ohne Unterschied der Person – besonders ohne Rücksicht auf deren Angehörigkeit zum Kreis der Arbeitgeber oder der Arbeitnehmer – zu erfüllen.“
 (2) Der Präsident des Gerichtshofs kann die Abnahme des Gelöbnisses den Vorsitzenden der Senate überlassen.
 (3) Die Leistung des Gelöbnisses ist in das Beeidigungsbuch einzutragen.
 (4) Nach Leistung des Gelöbnisses ist dem fachkundigen Laienrichter gebührenfrei eine Urkunde auszustellen. Sie hat zu enthalten:
