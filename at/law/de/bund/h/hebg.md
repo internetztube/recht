@@ -212,7 +212,7 @@ aufzuklären.
 - 5. in das Hebammenregister eingetragen sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40156287","since":"2013-09-27","amended_by":"BGBl. I Nr. 197/2013"} -->
+<!-- {"label":"§ 11","id":"NOR40271187","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Qualifikationsnachweis – Inland**
 § 11. (1) Als Qualifikationsnachweis gilt ein Diplom über eine Ausbildung an
@@ -231,7 +231,7 @@ zu enthalten.
 - 1. bei der Bearbeitung der Anträge auf Akkreditierung, Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung zur Hebamme zwei von der Bundesministerin/vom Bundesminister für Gesundheit nominierte Sachverständige zur Beurteilung der Übereinstimmung der Anträge bzw. der Fachhochschul-Bachelorstudiengänge mit den Anforderungen der Verordnung gemäß Abs. 3 beizuziehen,
 - 2. bei der Entscheidung über Anträge auf Akkreditierung, Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung zur Hebamme das Einvernehmen der Bundesministerin / des Bundesministers für Gesundheit einzuholen,
 - 3. eine Abschrift der Entscheidung über die Akkreditierung, die Verlängerung oder den Widerruf der Akkreditierung eines Fachhochschul-Bachelorstudienganges für die Ausbildung zur Hebamme der Bundesministerin / dem Bundesminister für Gesundheit zu übermitteln und
-- 4. einen jährlichen Bericht über den Stand der Entwicklungen betreffend Ausbildungen zur Hebamme im Fachhochschulbereich im abgelaufenen Kalenderjahr einschließlich Informationen über die einzelnen Studienbetriebe und den kurz-, mittel- und längerfristigen Bedarf bis 1. März eines jeden Jahres der Bundesministerin / dem Bundesminister für Gesundheit zu erstatten.
+- 4. einen jährlichen Bericht über den Stand der Entwicklungen betreffend Ausbildungen zur Hebamme im Fachhochschulbereich im abgelaufenen Kalenderjahr einschließlich Informationen über die einzelnen Studienbetriebe und den kurz-, mittel- und längerfristigen Bedarf bis zum Ablauf des 30. September eines jeden Jahres der Bundesministerin / dem Bundesminister für Gesundheit zu erstatten.
 Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssicherung und Akkreditierung Austria im Rahmen der kontinuierlichen begleitenden Aufsicht über akkreditierte Fachhochschul-Bachelorstudiengänge mit der Evaluierung der Einhaltung der in der Verordnung gemäß Abs. 3 festgelegten Anforderungen zu beauftragen (§ 3 Abs. 3 Z 5 und 8 Hochschul-Qualitätssicherungsgesetz-HS-QSG, BGBl. I Nr. 74/2011). Bei der Evaluierung sind zwei von der Bundesministerin / vom Bundesminister für Gesundheit nominierte Sachverständige beizuziehen.
 
 ## § 12
@@ -802,7 +802,7 @@ unter Einhaltung der DSGVO und des DSG zu übermitteln.
 (6) § 54a Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2002 tritt mit 1. Jänner 2003 in Kraft.
 
 ## § 62a
-<!-- {"label":"§ 62a","id":"NOR40243912","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
+<!-- {"label":"§ 62a","id":"NOR40271189","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 62a. (1) Mit 1. Juni 2002 treten
 - 1. § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2002 sowie
@@ -829,7 +829,8 @@ in Kraft.
 - 1. das Inhaltsverzeichnis, § 42 Abs. 4, § 48 Abs. 6 und § 61d samt Überschrift in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, in Kraft und
 - 2. § 40 Abs. 4 außer Kraft.
 (12) Mit 1. Juli 2018 treten § 10 Z 1, § 22a Abs. 1, Abs. 2 Z 1, Abs. 3 Z 1 und Abs. 4 sowie § 41 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 in Kraft.
-(13) § 1 Abs. 1, § 2 Abs. 2a, § 12 Abs. 2, Abs. 2a, Abs. 2b, Abs. 3 und Abs. 6 Z 2, § 16 Abs. 2 Z 1, § 21 Abs. 4 und Abs. 8, § 42a Abs. 7 Z 1 und § 54 Abs. 1 Einleitungssatz, Z 3 und Z 4 (Anm.: offensichtlich gemeint § 54a Abs. 1 Einleitungssatz, Z 3 und Z 4) in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(13) § 1 Abs. 1, § 2 Abs. 2a, § 12 Abs. 2, Abs. 2a, Abs. 2b, Abs. 3 und Abs. 6 Z 2, § 16 Abs. 2 Z 1, § 21 Abs. 4 und Abs. 8, § 42a Abs. 7 Z 1 und § 54a Abs. 1 Einleitungssatz, Z 3 und Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(14) Das Inhaltsverzeichnis und § 51 samt Überschrift in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft. § 11 Abs. 4 Z 4 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40097202","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
