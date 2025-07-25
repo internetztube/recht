@@ -1690,7 +1690,7 @@ in der Fassung des Bundesgesetzes BGBl I Nr. 70/2015.
 (Anm.: Abs. 35 mit Ablauf des 30.6.2021 außer Kraft getreten)
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40245662","since":"2022-07-20","amended_by":"BGBl. I Nr. 106/2022"} -->
+<!-- {"label":"§ 126","id":"NOR40271256","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **In-Kraft-Treten**
 § 126. (1) Dieses Bundesgesetz mit Ausnahme des § 9 Abs. 1 tritt mit 1. Jänner 2006 in Kraft.
@@ -1720,6 +1720,7 @@ in der Fassung des Bundesgesetzes BGBl I Nr. 70/2015.
 (25) Die §§ 2 Abs. 3, 29 samt Überschrift und 32 Abs. 4 sowie der Eintrag im Inhaltsverzeichnis zu § 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2021 treten mit 1. Mai 2021 in Kraft. § 95 samt Überschrift und der Eintrag im Inhaltsverzeichnis zu § 95 treten mit Ablauf des 30. April 2021 außer Kraft.
 (26) Die §§ 2 Abs. 4 Z 25 bis 27, 21 Abs. 2 Z 6 und 98 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2021 treten mit dem im Beschluss der Europäischen Kommission gemäß Art. 66 Abs. 2 der Verordnung SIS-Grenze festgelegten Tag in Kraft. § 106 in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2021 tritt mit dem Ablauf des Tages der Kundmachung in Kraft.(Anm. 1)
 (27) Die §§ 2 Abs. 4 Z 25 und 26, 15 Abs. 4, 19 Abs. 1 und 3, 24 Abs. 2 Z 2 und 3, 31 und 61 Abs. 1 sowie der Eintrag im Inhaltsverzeichnis zu § 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2022 treten mit 1. Oktober 2022 in Kraft.
+(28) § 99 Abs. 2a in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 (___________
 Anm. 1: Als Zeitpunkt wurde der 7. März 2023 festgelegt, vgl. Durchführungsbeschluss (EU) 2023/201 der Europäischen Kommission.)
 
