@@ -151,10 +151,11 @@ für welche ein gemeinschaftliches Referenzlabor eingesetzt wurde, nationale Ref
 § 11. Dieses Gesetz dient der Umsetzung der Richtlinie 2003/99/EG des Parlamentes und des Rates zur Überwachung von Zoonosen und Zoonoseerregern, ABl. Nr. L 325 vom 12. 12. 2003 S 31.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40070462","since":"2006-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40271087","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**In-Kraft-Treten**
-§ 12. Dieses Gesetz tritt mit 1. Jänner 2006 in Kraft.
+**Inkrafttreten**
+§ 12. (1) Dieses Gesetz tritt mit 1. Jänner 2006 in Kraft.
+(2) § 3 Abs. 7 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40070463","since":"2006-01-01"} -->

@@ -171,9 +171,10 @@ Der vollständige Wortlaut des Entwurfs in deutscher Sprache ist anzuschließen.
 - 3. im übrigen der Bundesminister für wirtschaftliche Angelegenheiten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12159467","since":"1999-08-20"} -->
+<!-- {"label":"§ 13","id":"NOR40271399","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-§ 13. Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz zur Durchführung eines Informationsverfahrens auf dem Gebiet der technischen Vorschriften und Normen (Notifikationsgesetz – NotifG), BGBl. Nr. 180/1996, außer Kraft.
+§ 13. (1) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz zur Durchführung eines Informationsverfahrens auf dem Gebiet der technischen Vorschriften und Normen (Notifikationsgesetz – NotifG), BGBl. Nr. 180/1996, außer Kraft.
+(2) § 8 Abs. 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12159468","since":"1999-08-20"} -->
