@@ -246,7 +246,7 @@ language_status: "official"
 § 24a. Die in § 3a getroffenen Regelungen gelten sinngemäß für die Wahrnehmung der sonstigen dem Rechnungshof gesetzlich übertragenen Aufgaben.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40262667","since":"2024-07-05","amended_by":"BGBl. I Nr. 71/2024"} -->
+<!-- {"label":"§ 25","id":"NOR40270766","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 | VI. Abschnitt. |
 **Schlußbestimmungen.**
@@ -258,6 +258,7 @@ language_status: "official"
 (4) § 9 samt Überschrift in der Fassung des Art. 3 Z 1 des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft und mit Ablauf des 31. Dezember 2012 außer Kraft.
 (5) § 9 samt Überschrift in der Fassung des Art. 3 Z 2 des Budgetbegleitgesetzes 2011 tritt mit 1. Jänner 2013 in Kraft.
 (6) § 3a und § 24a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2024 treten mit 15. Juli 2024 in Kraft.
+(7) § 23a und § 25a in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft. § 23a ist nur auf Informationen von allgemeinem Interesse anzuwenden, die ab dem 1. September 2025 entstehen; früher entstandene Informationen von allgemeinem Interesse können nach Maßgabe der genannten Bestimmung veröffentlicht werden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12003716","since":"1948-08-14"} -->

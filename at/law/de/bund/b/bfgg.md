@@ -342,7 +342,7 @@ language_status: "official"
 § 26. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40246276","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 27","id":"NOR40271067","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
 § 27. (1) § 1 tritt mit 1. Jänner 2014 in Kraft. Gleichzeitig tritt das Bundesgesetz über den unabhängigen Finanzsenat (UFS-Gesetz – UFSG), BGBl. I Nr. 97/2002, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 51/2012, außer Kraft.
@@ -353,6 +353,7 @@ language_status: "official"
 (6) § 9 Abs. 3 und 4 sowie § 10 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 ist erstmals auf jene Periode des Geschäftsverteilungsausschusses anzuwenden, die im Jahr 2020 beginnt.
 (7) § 9 Abs. 7a und § 24 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (8) § 13 Abs. 12 und 15 und § 24 Abs. 8, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, treten mit 1. Jänner 2023 in Kraft.
+(9) § 1 Abs. 2 und 3 und § 23 Abs. 1 und 3 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 (________________
 Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 mit BGBl. II Nr. 140/2019 kundgemacht.)
 

@@ -204,7 +204,7 @@ Die Abberufung der von einer Nichtregierungsorganisation nominierten Mitglieder 
 § 22. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 10 der Bundesminister für Finanzen, im übrigen der Bundeskanzler betraut.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40262682","since":"2024-07-05","amended_by":"BGBl. I Nr. 71/2024"} -->
+<!-- {"label":"§ 23","id":"NOR40270901","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
 § 23. (1) Der Titel und § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 treten mit 1. Jänner 1999 in Kraft.
@@ -215,3 +215,4 @@ Die Abberufung der von einer Nichtregierungsorganisation nominierten Mitglieder 
 (6) In der Fassung des Bundesgesetzes BGBl. I Nr. 71/2024 treten in Kraft:
 - 1. § 1 Abs. 2 Z 3 mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes;
 - 2. § 5 mit 15. Juli 2024.
+(7) Der Titel und § 7 Abs. 3 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft. § 7 Abs. 3 ist nur auf Informationen von allgemeinem Interesse anzuwenden, die ab dem 1. September 2025 entstehen; früher entstandene Informationen von allgemeinem Interesse können nach Maßgabe der genannten Bestimmung veröffentlicht werden.
