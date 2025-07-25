@@ -1759,7 +1759,7 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 (3) Im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bestehende Verordnungen (Satzungen), die auf Grund des Handelskammergesetzes, BGBl. Nr. 182/1946, in der Fassung BGBl. Nr. 661/1994 erlassen wurden, bleiben aufrecht, soweit sie nicht im Widerspruch zu den Bestimmungen dieses Bundesgesetzes stehen.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40245382","since":"2022-07-20","amended_by":"BGBl. I Nr. 113/2022"} -->
+<!-- {"label":"§ 150","id":"NOR40271443","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
 § 150. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1999 in Kraft.
@@ -1774,6 +1774,7 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 (9) Der Eintrag ‚§ 61a Durchführung von Organsitzungen im Falle außergewöhnlicher Verhältnisse‘ im Inhaltsverzeichnis und § 61a in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2021, treten mit 31. Dezember 2021 außer Kraft.
 (10) Der Eintrag ‚§ 61a Durchführung von Organsitzungen im Falle außergewöhnlicher Verhältnisse‘ im Inhaltsverzeichnis und § 61a (Anm.: gemeint ist wohl samt Überschrift) in der Fassung des Bundesgesetzes BGBl. I Nr. 240/2021, treten mit 1. Jänner 2022 in Kraft und mit 30. Juni 2022 außer Kraft.
 (11) Der Eintrag ‚§ 61a Durchführung von Organsitzungen im Falle außergewöhnlicher Verhältnisse‘ im Inhaltsverzeichnis und § 61a in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2022, treten mit 1. Juli 2022 in Kraft und mit 31. Dezember 2022 außer Kraft.
+(12) Das Inhaltsverzeichnis, § 4 Abs. 1 Z 5, § 50 Abs. 2, § 69 samt Überschrift, § 70 samt Überschrift, § 71 Abs. 4, § 81 Abs. 11 und § 136 Abs. 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR40078119","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
