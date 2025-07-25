@@ -167,7 +167,7 @@ Die bei den Erhebungen gemäß Abs. 1 gewonnenen personenbezogenen Daten sind sp
 § 15. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung betraut.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40250443","since":"2022-12-31","amended_by":"BGBl. I Nr. 227/2022"} -->
+<!-- {"label":"§ 16","id":"NOR40271200","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
 § 16. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
@@ -176,3 +176,4 @@ Die bei den Erhebungen gemäß Abs. 1 gewonnenen personenbezogenen Daten sind sp
 (4) § 2 Abs. 2 Z 1 sowie § 4 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2021 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (5) § 5 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2021 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (6) § 2 Abs. 3 sowie § 4 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2022 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(7) § 5 Abs. 3 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.

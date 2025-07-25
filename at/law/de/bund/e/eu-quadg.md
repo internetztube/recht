@@ -354,7 +354,7 @@ zuwiderhandelt.
 (6) Dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz steht gemäß Art. 133 Abs. 8 BVG das Recht zu, gegen Erkenntnisse oder Beschlüsse der Verwaltungsgerichte der Länder Revision wegen Rechtswidrigkeit aufgrund einer Verletzung unionsrechtlicher Vorschriften beim Verwaltungsgerichtshof zu erheben.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40264800","since":"2024-09-19","amended_by":"BGBl. I Nr. 139/2024"} -->
+<!-- {"label":"§ 19","id":"NOR40271059","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten und Außerkrafttreten**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme § 11 Abs. 4 mit 1. Jänner 2016 in Kraft.
@@ -363,6 +363,7 @@ zuwiderhandelt.
 (4) Das Bundesgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2017 tritt am 1. Jänner 2018 in Kraft.
 (5) Das Bundesgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 257/2021 tritt am 1. Jänner 2022 in Kraft.
 (6) § 1 Abs. 1 Z 2 und 4 sowie Abs. 2, § 2 Abs. 1 Z 6 bis 13 und Abs. 2, § 3 Abs. 1 bis 5a, 6 Z 1 und Abs. 8 sowie 9, § 4 Abs. 1 und 2 sowie 4 bis 7, § 5 Abs. 2 bis 4a, 6, 7 und 9 bis 11, § 6 Abs. 1 bis 3, 5, 6, 8 bis 10, und 15 bis 17, § 7 Abs. 1, 2 und 5, die Überschrift zu § 8, § 8 Abs. 1 bis 3 und 9, § 9 Abs. 1 Z 3 bis 5 und 7 bis 10, Abs. 2, 3, 4 sowie 6, die §§ 10 und 11 samt Überschriften, § 13 Abs. 3, 4, 5, 9 und 10, § 14 samt Überschrift, § 18 Abs. 1 Z 2 lit. b bis e sowie Z 3 lit. a, § 20 Abs. 9 bis 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2024 treten mit dem auf die Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt § 18 erster Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 257/2021 außer Kraft. § 3 Abs. 6 Z 2 und 3 tritt mit 1. Jänner 2025 in Kraft.
+(7) § 10 Abs. 4 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40264801","since":"2024-09-19","amended_by":"BGBl. I Nr. 139/2024"} -->
