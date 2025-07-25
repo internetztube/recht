@@ -181,10 +181,11 @@ Die Mitglieder des Standortentwicklungsbeirates müssen ein technisches, rechts-
 (2) Die Bestimmungen des 2. Hauptstückes des 2. Teiles sind auf im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängige UVP-Verfahren, in denen nach Aufhebung einer Entscheidung durch die Gerichtshöfe des öffentlichen Rechts in der Sache das Genehmigungsverfahren von der Behörde oder dem Verwaltungsgericht fortzusetzen sind, anzuwenden, sofern der bezughabende Genehmigungsantrag mindestens drei Jahre vor dem Inkrafttreten dieses Bundesgesetzes eingebracht worden ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40210856","since":"2019-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40271385","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
-§ 18. Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt, frühestens jedoch mit 1. Jänner 2019, in Kraft.
+§ 18. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt, frühestens jedoch mit 1. Jänner 2019, in Kraft.
+(2) § 6 Abs. 3 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40210857","since":"2019-01-01"} -->

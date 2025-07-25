@@ -210,10 +210,11 @@ von einer Konzessionspflicht nach dem Bankwesengesetz – BWG, BGBl. Nr. 532/199
 § 17. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40241032","since":"2021-12-31"} -->
+<!-- {"label":"§ 18","id":"NOR40271002","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
-§ 18. Dieses Bundesgesetz tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+§ 18. (1) Dieses Bundesgesetz tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(2) § 12 samt Überschrift in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40241033","since":"2021-12-31"} -->
