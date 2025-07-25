@@ -166,10 +166,11 @@ Hinsichtlich jener Bediensteten, die gemäß § 11 Abs. 4 zu Arbeitnehmer/innen 
 § 17. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, bezieht sich dieser Verweis auf die jeweils geltende Fassung.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40073544","since":"2006-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40270921","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**In-Kraft-Treten**
-§ 18. Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
+**Inkrafttreten**
+§ 18. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
+(2) § 1 Abs. 4 und 5, § 3 Abs. 2 Z 6 und Abs. 3, § 5 Abs. 1, § 10 Abs. 1, § 11 Abs. 3 und § 20 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40073545","since":"2006-01-01"} -->
