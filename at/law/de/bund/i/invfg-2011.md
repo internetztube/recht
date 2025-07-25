@@ -2893,6 +2893,8 @@ geschaffen.
 (36) § 6 Abs. 2 Z 12 lit. a, § 8 Abs. 2 und § 196 Abs. 2 Z 3, 7, 13, 17 und 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 treten mit 1. Februar 2023 in Kraft. § 6 Abs. 2 Z 12 lit. c tritt mit Ablauf des 31. Januar 2023 außer Kraft.
 (37) § 164 Abs. 3 Z 8, § 166 Abs. 3 sowie § 186 Abs. 1, 3 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2023 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 186 Abs. 5 Z 2 lit. c und d in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2023 treten mit 1. Jänner 2024 in Kraft und sind erstmalig auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2023 beginnen.
 (38) § 10 Abs. 4a, § 36 Abs. 4 erster und dritter Satz, § 196 Abs. 2 Z 29 und § 196a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 treten mit 17. Jänner 2025 in Kraft.
+(39) § 3 Abs. 2 Z 36 und 37, § 74 Abs. 1, 2 und 3 Z 3, § 196 Abs. 2 Z 27, 29 und 30 sowie § 196a Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2025 treten mit 25. Juni 2026 in Kraft.
+(40) § 157 Abs. 6 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40200808","since":"2018-04-25"} -->
