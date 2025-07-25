@@ -5079,7 +5079,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person der Täterin
 - 2. soweit sie dem Land zukommt, die Landesregierung.
 
 ## § 430
-<!-- {"label":"§ 430","id":"NOR40268869","since":"2025-03-19","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"§ 430","id":"NOR40270680","since":"2025-07-25","amended_by":"BGBl. I Nr. 47/2025"} -->
 
 **Inkrafttreten**
 § 430. (1) Dieses Bundesgesetz tritt mit 1. Juli 2021 in Kraft. Abweichend davon tritt § 107 mit 1. Oktober 2021 in Kraft und ist nur auf Kündigungen anzuwenden, die nach dem 30. September 2021 ausgesprochen werden.
@@ -5110,6 +5110,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person der Täterin
 (15) § 43 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (16) § 58 Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 tritt mit 1. April 2025 in Kraft. § 59 tritt mit Ablauf des 31. März 2025 mit der Maßgabe außer Kraft, dass diese Bestimmung weiter auf vor Ablauf des 31. März 2025 vereinbarte Freistellungen Anwendung findet, für die eine Förderung aus Mitteln der Arbeitslosenversicherung oder des Arbeitsmarktservice in Anspruch genommen wird.
 (17) § 86 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 tritt mit 1. April 2025 in Kraft. § 86 Abs. 8 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 7/2025 findet weiter auf vor Ablauf des 31. März 2025 vereinbarte Bildungsteilzeiten Anwendung, für die nach § 81 Abs. 19 AlVG Bildungsteilzeitgeld nach § 26a AlVG bezogen wird. § 87 Abs. 8 tritt mit Ablauf des 31. März 2025 mit der Maßgabe außer Kraft, dass diese Bestimmung weiter auf vor Ablauf des 31. März 2025 vereinbarte Bildungskarenzen Anwendung findet, für die nach § 81 Abs. 19 AlVG Weiterbildungsgeld nach § 26 AlVG bezogen wird. § 87 Abs. 9 erster Satz und Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 tritt mit 1. April 2025 in Kraft. § 87 Abs. 9 erster Satz und Abs. 10 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 7/2025 findet weiter auf vor Ablauf des 31. März 2025 vereinbarte Bildungskarenzen Anwendung, für die nach § 81 Abs. 19 AlVG Weiterbildungsgeld nach § 26 AlVG bezogen wird.
+(18) § 93 Abs. 4 Z 1 und § 111a in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2025 treten mit dem 1. Jänner 2026 in Kraft.
 
 ## § 431
 <!-- {"label":"§ 431","id":"NOR40233050","since":"2021-07-01"} -->
