@@ -1747,7 +1747,7 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40269792","since":"2025-07-02","amended_by":"BGBl. I Nr. 29/2025"} -->
+<!-- {"label":"§ 82","id":"NOR40270630","since":"2025-07-25","amended_by":"BGBl. I Nr. 44/2025"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1918,6 +1918,7 @@ Anwendung.
 - 4. § 35 Abs. 2 Z 2 tritt mit 1. März 2025 in Kraft;
 - 5. § 34 Abs. 5 tritt mit 1. Jänner 2030 außer Kraft.
 (27) § 82i tritt mit dem Ablauf des Tages der Kundmachung in Kraft und mit 31. März 2026 außer Kraft.
+(28) § 4 Abs. 2b und 4a sowie § 9 Abs. 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2025 treten mit 1. September 2025 in Kraft.
 
 ## § 82a
 <!-- {"label":"§ 82a","id":"NOR40185164","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
