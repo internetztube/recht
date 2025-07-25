@@ -605,7 +605,7 @@ zu enthalten.
 § 79. Mit Ausnahme der im § 70 vorgesehenen Mitteilungen und Bekanntmachungen sind Mitteilungen an die Öffentlichkeit über den Verlauf und die Ergebnisse eines Disziplinarverfahrens, über den Inhalt der Disziplinarakten sowie über den Inhalt einer nichtöffentlichen mündlichen Verhandlung und der Disziplinarentscheidungen untersagt. Die Bestimmungen über die Entscheidungsdokumentation Justiz (§ 15 OGH-Gesetz) bleiben unberührt. Der Rechtsanwalt, auf den sich das Disziplinarverfahren bezogen hat, darf jedoch über den Ausgang des Disziplinarverfahrens soweit berichten, als er damit nicht seine berufliche Verschwiegenheit verletzt.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40263846","since":"2024-07-19","amended_by":"BGBl. I Nr. 93/2024"} -->
+<!-- {"label":"§ 80","id":"NOR40271301","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Dreizehnter Abschnitt**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Jänner 2017**
@@ -622,6 +622,7 @@ zu enthalten.
 (11) § 7 Abs. 2, § 13 und § 16 Abs. 10 in der Fassung des Berufsrechts-Änderungsgesetzes 2022, BGBl. I Nr. 71/2022, treten mit 1. Juli 2022 in Kraft. § 24 Abs. 3 und 4 sowie § 80 Abs. 7 in der Fassung des Berufsrechts-Änderungsgesetzes 2022 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (12) § 80 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 224/2022 tritt mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
 (13) § 27 Abs. 1, § 27a, § 28 Abs. 2a, § 29 Abs. 2 und 3, § 40, § 41 Abs. 2, § 42 Abs. 1, § 46, § 48 Abs. 1a und 2 sowie § 76a in der Fassung des Berufsrechts-Änderungsgesetzes 2024, BGBl. I Nr. 93/2024, treten mit 1. August 2024 in Kraft und sind auf Disziplinarvergehen anzuwenden, die ab diesem Zeitpunkt begangen werden. § 16 Abs. 1 Z 2, § 20a Abs. 1, § 24 Abs. 2 und § 78 Abs. 3 in der Fassung dieses Bundesgesetzes treten mit 1. Jänner 2025 in Kraft. § 16 Abs. 1 Z 2 in der Fassung dieses Bundesgesetzes ist auf Disziplinarvergehen anzuwenden, die nach dem 31. Dezember 2024 begangen werden.
+(14) § 24 Abs. 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12160378","since":"1999-06-01"} -->
