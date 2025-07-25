@@ -357,7 +357,7 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäfte sowie der Art 
 (3) Die FMA kann mittels Verordnung unter Bedachtnahme auf die europäischen Gepflogenheiten nähere Kriterien im Hinblick auf die Mitarbeiterkategorien gemäß § 17a Abs. 1, auf welche die Vergütungspolitik und -praxis jedenfalls anzuwenden ist, die Kriterien zur Prüfung der erheblichen Bedeutung einer Verwaltungsgesellschaft sowie die in § 17c Abs. 1 genannten Grundsätze der Vergütungspolitik festlegen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40239673","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
+<!-- {"label":"§ 18","id":"NOR40270791","since":"2025-07-25","amended_by":"BGBl. I Nr. 49/2025"} -->
 
 **Persönliche Geschäfte**
 § 18. (1) Die Verwaltungsgesellschaft hat angemessene Vorkehrungen festzulegen, umzusetzen und aufrechtzuerhalten, die relevante Personen, deren Tätigkeiten zu einem Interessenkonflikt Anlass geben könnten, oder die aufgrund von Tätigkeiten, die sie für die Verwaltungsgesellschaft ausüben, Zugang zu Insider-Informationen im Sinne von Art. 7 Abs. 1 bis 4 der Verordnung (EU) Nr. 596/2014 über Marktmissbrauch (Marktmissbrauchsverordnung) und zur Aufhebung der Richtlinie 2003/6/EG und der Richtlinien 2003/124/EG, 2003/125/EG und 2004/72/EG, ABl. Nr. L 173 vom 12.06.2014 S. 1 oder zu anderen vertraulichen Informationen über OGAW oder über die mit oder für OGAW getätigten Geschäfte haben, daran hindern sollen,
@@ -366,7 +366,7 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäfte sowie der Art 
   - b) es ist mit dem Missbrauch oder der vorschriftswidrigen Weitergabe vertraulicher Informationen verbunden;
   - c) es kollidiert mit einer Pflicht der Verwaltungsgesellschaft aus diesem Bundesgesetz, dem WAG 2018 oder einer gemäß der Richtlinie 2009/65/EG oder der Richtlinie 2014/65/EU erlassenen Verordnung oder wird voraussichtlich damit kollidieren;
 - 2. außerhalb ihres regulären Beschäftigungsverhältnisses oder Dienstleistungsvertrags einer anderen Person ein Geschäft mit Finanzinstrumenten zu empfehlen, das – würde es sich um ein persönliches Geschäft (Art. 28 der delegierten Verordnung (EU) 2017/565) der relevanten Person handeln – unter Z 1 oder unter Art. 37 Abs. 2 Buchstabe a oder b der delegierten Verordnung (EU) 2017/565 fiele oder einen anderweitigen Missbrauch von Informationen über laufende Aufträge darstellen würde, oder diese Person zu einem solchen Geschäft zu veranlassen;
-- 3. außerhalb ihres regulären Beschäftigungsverhältnisses oder Dienstleistungsvertrags und unbeschadet des § 153 Abs. 1 Z 2 Börsegesetz 2018 – BörseG 2018, BGBl. I Nr. 107/2017, Informationen oder Meinungen an eine andere Person weiterzugeben, wenn der relevanten Person klar ist oder nach vernünftigem Ermessen klar sein sollte, dass diese Weitergabe die andere Person dazu veranlassen wird oder veranlassen dürfte,
+- 3. außerhalb ihres regulären Beschäftigungsverhältnisses oder Dienstleistungsvertrags und unbeschadet des Art. 10 Abs. 1 und Art. 14 Buchstabe a der Verordnung (EU) Nr. 596/2014 Informationen oder Meinungen an eine andere Person weiterzugeben, wenn der relevanten Person klar ist oder nach vernünftigem Ermessen klar sein sollte, dass diese Weitergabe die andere Person dazu veranlassen wird oder veranlassen dürfte,
   - a) ein Geschäft mit Finanzinstrumenten einzugehen, das – würde es sich um ein persönliches Geschäft (Art. 28 der delegierten Verordnung (EU) 2017/565) der relevanten Person handeln – unter Z 1 oder unter Art. 37 Abs. 2 Buchstabe a oder b der delegierten Verordnung (EU) 2017/565 fiele oder einen anderweitigen Missbrauch von Informationen über laufende Aufträge darstellen würde;
   - b) einer anderen Person zu einem solchen Geschäft zu raten oder zu verhelfen.
 (2) Die in Abs. 1 vorgeschriebenen Vorkehrungen müssen insbesondere Folgendes gewährleisten:
@@ -379,7 +379,7 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäfte sowie der Art 
 - 2. persönliche Geschäfte mit OGAW oder mit Anteilen an Organismen für gemeinsame Anlagen, die nach der Rechtsvorschrift eines Mitgliedstaats, die für deren Anlagen ein gleich hohes Maß an Risikostreuung vorschreibt, der Aufsicht unterliegen, wenn die relevante Person oder jede andere Person, für deren Rechnung die Geschäfte getätigt werden, nicht an der Verwaltung dieses Organismus beteiligt ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40195266","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 19","id":"NOR40270792","since":"2025-07-25","amended_by":"BGBl. I Nr. 49/2025"} -->
 
 **Aufzeichnung von Portfoliogeschäften**
 § 19. (1) Die Verwaltungsgesellschaft hat sicherzustellen, dass jedes Portfoliogeschäft im Zusammenhang mit OGAW unverzüglich so aufgezeichnet wird, dass der Auftrag und das ausgeführte Geschäft im Einzelnen rekonstruiert werden können.
@@ -393,7 +393,7 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäfte sowie der Art 
 - 7. den Namen der Person, die den Auftrag übermittelt oder das Geschäft ausführt;
 - 8. gegebenenfalls die Gründe für den Widerruf eines Auftrags;
 - 9. bei ausgeführten Geschäften die Gegenpartei und den Ausführungsplatz.
-(3) Unter einem Ausführungsplatz gemäß Abs. 2 Z 9 ist ein geregelter Markt im Sinne von § 1 Z 2 BörseG 2018, ein multilaterales Handelssystem im Sinne von § 1 Z 24 WAG 2018, ein organisiertes Handelssystem im Sinne von § 1 Z 25 WAG 2018, ein systematischer Internalisierer im Sinne von § 1 Z 28 WAG 2018 oder ein Market Maker (§ 52 BörseG 2018), ein sonstiger Liquiditätsgeber oder eine Einrichtung, die in einem Drittland eine ähnliche Funktion erfüllt, zu verstehen.
+(3) Unter einem Ausführungsplatz gemäß Abs. 2 Z 9 ist ein geregelter Markt im Sinne von § 1 Z 2 Börsegesetz 2018 – BörseG 2018, BGBl. I Nr. 107/2017, ein multilaterales Handelssystem im Sinne von § 1 Z 24 WAG 2018, ein organisiertes Handelssystem im Sinne von § 1 Z 25 WAG 2018, ein systematischer Internalisierer im Sinne von § 1 Z 28 WAG 2018 oder ein Market Maker (§ 52 BörseG 2018), ein sonstiger Liquiditätsgeber oder eine Einrichtung, die in einem Drittland eine ähnliche Funktion erfüllt, zu verstehen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40173449","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
@@ -694,7 +694,7 @@ Jede Maßnahme gemäß diesem Absatz ist zu begründen und der Verwaltungsgesell
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 115/2015)
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40204817","since":"2018-08-21","amended_by":"BGBl. I Nr. 67/2018"} -->
+<!-- {"label":"§ 42","id":"NOR40270793","since":"2025-07-25","amended_by":"BGBl. I Nr. 49/2025"} -->
 
 **Pflichten der Depotbank**
 § 42. (1) Die Depotbank hat die Cashflows des OGAW ordnungsgemäß zu überwachen und insbesondere zu gewährleisten, dass sämtliche bei der Zeichnung von Anteilen eines OGAW von Anteilinhabern oder im Namen von Anteilinhabern geleistete Zahlungen entgegengenommen und dass sämtliche Gelder des OGAW auf Geldkonten verbucht wurden, die
@@ -705,7 +705,7 @@ Werden die Geldkonten auf den Namen der für den OGAW handelnden Verwahrstelle g
 (2) Das Vermögen des OGAW wird der Depotbank wie folgt zur Verwahrung anvertraut:
 - 1. Für Finanzinstrumente, die in Verwahrung genommen werden können, hat die Depotbank
   - a) sämtliche Finanzinstrumente, die im Depot auf einem Konto für Finanzinstrumente verbucht werden können und sämtliche Finanzinstrumente, die der Verwahrstelle physisch übergeben werden können, zu verwahren und
-  - b) sicherzustellen, dass Finanzinstrumente, die im Depot auf einem Konto für Finanzinstrumente verbucht werden können, gemäß den in § 29 WAG 2007 festgelegten Grundsätzen in den Büchern der Verwahrstelle auf gesonderten Konten registriert werden, die auf den Namen des OGAW oder der für den OGAW handelnden Verwaltungsgesellschaft eröffnet wurden, so dass die Finanzinstrumente jederzeit eindeutig als gemäß geltendem Recht im Eigentum des OGAW befindliche Instrumente identifiziert werden können.
+  - b) sicherzustellen, dass Finanzinstrumente, die im Depot auf einem Konto für Finanzinstrumente verbucht werden können, gemäß den in § 38 WAG 2018 festgelegten Grundsätzen in den Büchern der Verwahrstelle auf gesonderten Konten registriert werden, die auf den Namen des OGAW oder der für den OGAW handelnden Verwaltungsgesellschaft eröffnet wurden, so dass die Finanzinstrumente jederzeit eindeutig als gemäß geltendem Recht im Eigentum des OGAW befindliche Instrumente identifiziert werden können.
 - 2. Für andere Vermögenswerte hat die Depotbank
   - a) zu prüfen, ob der OGAW oder die für den OGAW handelnde Verwaltungsgesellschaft Eigentümer der betreffenden Vermögenswerte ist, indem sie auf der Grundlage der vom OGAW oder der Verwaltungsgesellschaft vorgelegten Informationen und Unterlagen und, soweit verfügbar, anhand externer Nachweise feststellt, ob der OGAW oder die für den OGAW handelnde Verwaltungsgesellschaft Eigentümer ist und
   - b. Aufzeichnungen über jene Vermögenswerte, bei denen sie sich vergewissert hat, dass der OGAW oder die für den OGAW handelnde Verwaltungsgesellschaft Eigentümer ist, zu führen und ihre Aufzeichnungen auf dem neuesten Stand zu halten.
@@ -1881,7 +1881,7 @@ sein. Insbesondere darf eine Werbung, die eine Aufforderung zum Erwerb von Antei
 (3) Soweit Anteilscheine nicht von der Verwaltungsgesellschaft verwahrt werden oder diese die Übermittlung von Informationen selbst nicht vornehmen kann, hat sie den depotführenden Stellen der Anteilinhaber die Informationen in angemessener Weise für eine Übermittlung an die Anteilinhaber bereitzustellen. Die depotführenden Stellen haben die Informationen unverzüglich nach der Bereitstellung den Anteilinhabern zu übermitteln.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR40245909","since":"2023-01-01","amended_by":"BGBl. I Nr. 112/2022"} -->
+<!-- {"label":"§ 134","id":"NOR40270795","since":"2025-07-25","amended_by":"BGBl. I Nr. 49/2025"} -->
 
 **3. Abschnitt**
 **Wesentliche Informationen für den Anleger – Kundeninformationsdokument**
@@ -1889,7 +1889,7 @@ sein. Insbesondere darf eine Werbung, die eine Aufforderung zum Erwerb von Antei
 § 134. (1) Die Verwaltungsgesellschaft hat für jeden OGAW, den sie verwaltet, ein kurzes Dokument mit wesentlichen Informationen für den Anleger zu erstellen. Dieses Dokument wird in der Verordnung (EU) Nr. 583/2010 als „Wesentliche Anlegerinformation“ und in diesem Bundesgesetz als „Kundeninformationsdokument“ oder kurz „KID“ bezeichnet. Der Ausdruck „Wesentliche Anlegerinformation“ ist im KID klar und in deutscher Sprache zu erwähnen.
 (2) Das Kundeninformationsdokument ist eine vorvertragliche Information. Es muss redlich, eindeutig und nicht irreführend sein und mit den einschlägigen Teilen des Prospekts übereinstimmen. Die zentralen Elemente (§ 135 Abs. 2) des KID müssen stets auf dem neuesten Stand (§ 131 Abs. 6) sein.
 (3) Aufgrund des KID, einschließlich der Übersetzung, alleine kann der Anleger noch keine zivilrechtliche Haftung ableiten, es sei denn, die Informationen sind irreführend, unrichtig oder nicht mit den einschlägigen Teilen des Prospekts vereinbar. Das KID muss eine eindeutige diesbezügliche Warnung enthalten.
-(4) Das KID ist kurz zu halten und in allgemein verständlicher Sprache abzufassen. Es ist in einem einheitlichen Format zu erstellen, um Vergleiche zu ermöglichen, und in einer Weise zu präsentieren, die für Kleinanleger im Sinne von § 1 Z 36 WAG 2018 aller Voraussicht nach verständlich ist. Dabei sind die Vorgaben der Verordnung (EU) Nr. 583/2010 einzuhalten. Die FMA kann mittels Verordnung unter Berücksichtigung der europäischen Gepflogenheiten in diesem Bereich nähere Angaben zu Art. 8 und Art. 10 Abs. 2 Buchstabe b sowie Annex I der Verordnung (EU) Nr. 583/2010 insbesondere im Hinblick auf die Übergangsbestimmungen, die Beschreibung eines synthetischen Indikators, auf die Risikokategorien, die Wertentwicklungen des OGAW sowie die laufenden Kosten festlegen.
+(4) Das KID ist kurz zu halten und in allgemein verständlicher Sprache abzufassen. Es ist in einem einheitlichen Format zu erstellen, um Vergleiche zu ermöglichen, und in einer Weise zu präsentieren, die für Privatkunden im Sinne von § 1 Z 36 WAG 2018 aller Voraussicht nach verständlich ist. Dabei sind die Vorgaben der Verordnung (EU) Nr. 583/2010 einzuhalten. Die FMA kann mittels Verordnung unter Berücksichtigung der europäischen Gepflogenheiten in diesem Bereich nähere Angaben zu Art. 8 und Art. 10 Abs. 2 Buchstabe b sowie Annex I der Verordnung (EU) Nr. 583/2010 insbesondere im Hinblick auf die Übergangsbestimmungen, die Beschreibung eines synthetischen Indikators, auf die Risikokategorien, die Wertentwicklungen des OGAW sowie die laufenden Kosten festlegen.
 (5) Das KID ist in allen Mitgliedstaaten, in denen der Vertrieb der OGAW-Anteile gemäß § 139 notifiziert wurde, abgesehen von der Übersetzung, ohne Änderungen oder Ergänzungen zu verwenden.
 (6) Hat die Verwaltungsgesellschaft oder gegebenenfalls Investmentgesellschaft ein Basisinformationsblatt im Sinne der Verordnung (EU) Nummer 1286/2014 über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsanlageprodukte (PRIIP), ABl. Nr. L 352 vom 09.12.2014 S. 1 für ein Anlageprodukt erstellt, ist kein Kundeninformationsdokument gemäß Abs. 1 zu erstellen und gelten die Vorgaben der Abs. 2 bis 5 und des § 135 als erfüllt.
 
@@ -2086,7 +2086,7 @@ durch Verwaltungsgesellschaften mit Sitz im Inland laufend zu überwachen. Dazu 
 Die Verwaltungsgesellschaften haben der FMA alle erforderlichen Auskünfte über die Grundlagen der Kostenbemessung zu erteilen.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40216228","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 145","id":"NOR40270796","since":"2025-07-25","amended_by":"BGBl. I Nr. 49/2025"} -->
 
 **Datenschutz**
 § 145. (1) Die FMA und die Oesterreichische Nationalbank sind zur konventionellen und automatisierten Ermittlung und Verarbeitung von personenbezogenen Daten im Sinne der Verordnung (EU) 2016/679 ermächtigt, soweit dies in ihrem Aufgabenbereich nach diesem Bundesgesetz liegt; dieser umfasst:
@@ -2099,7 +2099,7 @@ Die Verwaltungsgesellschaften haben der FMA alle erforderlichen Auskünfte über
 - 7. aufsichtsbehördliche Maßnahmen gemäß §§ 147 bis 150 und Rechtsmittelverfahren gegen solche Maßnahmen;
 - 8. Verwaltungsstrafen gemäß §§ 190 bis 192;
 - 9. Ermittlungen gemäß den §§ 147 bis 149 und 157, 158, 161 und 162 dieses Bundesgesetzes, § 153 oder § 140 Abs. 1 BörseG 2018, § 70 BWG, § 90 WAG 2018, § 14 KMG 2019 und § 22b FMABG;
-- 10. Informationen, die von zuständigen Behörden im Rahmen des Informationsaustausches gemäß Abs. 2 dieser Bestimmung, den §§ 157, 158, 160 bis 162 dieses Bundesgesetzes oder gemäß §§ 101, 102 und § 140 Abs. 3 und 4 BörseG 2018 oder Art. 26 und 26 der Verordnung (EU) Nr. 596/2014 oder im Wege des § 21 FMABG erlangt wurden;
+- 10. Informationen, die von zuständigen Behörden im Rahmen des Informationsaustausches gemäß Abs. 2 dieser Bestimmung, den §§ 157, 158, 160 bis 162 dieses Bundesgesetzes oder gemäß §§ 101, 102 und § 140 Abs. 3 und 4 BörseG 2018 oder gemäß Art. 25 und 26 der Verordnung (EU) Nr. 596/2014 oder im Wege des § 21 FMABG erlangt wurden;
 - 11. die Zuordnung von Kosten für die Investmentfondsaufsicht;
 - 12. Bewilligung von OGAW und AIF und die für die Erteilung maßgeblichen Umstände;
 - 13. Beachtung der Bestimmungen des 2. Abschnittes des 1. Hauptstückes;
@@ -2849,7 +2849,7 @@ geschaffen.
 - 3. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40263480","since":"2024-07-20","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 200","id":"NOR40271093","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
 § 200. (1) Dieses Bundesgesetz tritt mit 1. September 2011 in Kraft.
