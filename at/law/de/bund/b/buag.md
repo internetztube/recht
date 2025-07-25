@@ -1005,7 +1005,7 @@ Um die Datenabfrage vornehmen zu können, hat die BauID GmbH der Urlaubs- und Ab
 - 2. Die Durchführungsverordnung zum Bauarbeiter-Urlaubsgesetz vom 26. Mai 1946, BGBl. Nr. 114, in der Fassung der Verordnungen BGBl. Nr. 192/1946, 260/1956 und 445/1971.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40263575","since":"2024-07-23","amended_by":"BGBl. I Nr. 120/2024"} -->
+<!-- {"label":"§ 40","id":"NOR40270683","since":"2025-07-25","amended_by":"BGBl. I Nr. 47/2025"} -->
 
 **Wirksamkeitsbeginn**
 § 40. (1) Dieses Bundesgesetz tritt am 1. Jänner 1973 in Kraft. §§ 13a Abs. 1 Z 5 und 5a, 13e Abs. 1 erster Satz und Abs. 3, 13f Abs. 2, 25a Abs. 7 und 29 Abs. 1 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1072,6 +1072,7 @@ Um die Datenabfrage vornehmen zu können, hat die BauID GmbH der Urlaubs- und Ab
 (47) Die §§ 20, 33g Abs. 1 und 33j, die Abschnittsbezeichnung vor § 34 sowie die §§ 34 bis 34d und 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2021 treten mit 1. August 2021 in Kraft.
 (48) Die §§ 1 Abs. 2, 8 Abs. 1 und 5, 13m Abs. 3, 21 Abs. 3 Z1 lit. a, 23e, 31, 34a Abs. 3, 34c Abs. 2 und 37 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2022 treten mit dem der Kundmachung folgenden Tag in Kraft. Für Arbeitnehmer, die einen Antrag auf Überbrückungsabgeltung gemäß § 13m Abs. 3 vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 73/2022 gestellt haben, gilt § 13m Abs. 3 in der Fassung vor BGBl. I Nr. 73/2022. § 39b samt Überschrift tritt mit Ablauf des 31. März 2021 außer Kraft.
 (49) § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2024 tritt rückwirkend mit 1. Jänner 2024 in Kraft. § 43 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2024 tritt mit 1. August 2024 in Kraft. § 3 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2024 tritt mit Ablauf des 31. Juli 2024 außer Kraft. Für die Einbeziehung in das System der Urlaubs- und Abfertigungskasse von Arbeitnehmern (Lehrlingen), deren Arbeitsverhältnis zu einem Spenglerbetrieb bereits zum In-Kraft-Treten dieses Bundesgesetzes bestanden hat, gilt § 43, sofern diese Arbeitnehmer (Lehrlinge) der Urlaubs- und Abfertigungskasse vom jeweiligen Arbeitgeber bis zum Ablauf des 31. Oktober 2024 auf elektronischem Weg gemeldet werden. Die Urlaubs- und Abfertigungskasse ist ermächtigt, diese Frist aus besonders berücksichtigungswürdigen Gründen zu erstrecken. Im Fall einer späteren Meldung gilt für die Einbeziehung § 27 Abs. 1 bis 3, 5 und 6.
+(50) § 13c Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2025 tritt mit 1. Jänner 2026 in Kraft.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40040313","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
