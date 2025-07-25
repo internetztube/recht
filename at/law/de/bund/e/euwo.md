@@ -873,7 +873,7 @@ Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt,
 § 90. Mit der Vollziehung des § 2 Abs. 1 und 2 ist die Bundesregierung, mit der Vollziehung des § 9a Abs. 1, 2, 3 und 8 ist der Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich des Abs. 8 im Einvernehmen mit dem Bundesminister für Inneres, betraut. Mit der Vollziehung der übrigen Bestimmungen mit Ausnahme des § 78 Abs. 5 letzter Halbsatz ist der Bundesminister für Inneres, hinsichtlich der §§ 9a Abs. 4, 27 Abs. 1, 39 Abs. 9 und 69 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich der §§ 27 Abs. 8 und 39 Abs. 8 im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft und hinsichtlich des § 46 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung, betraut. Die Vollziehung des § 86 fällt in die Zuständigkeit des Bundesministers für Finanzen.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40256587","since":"2023-11-16"} -->
+<!-- {"label":"§ 91","id":"NOR40271269","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
 § 91. (1) Die §§ 16 Abs. 4, 31 Abs. 5 und 6, 45 Abs. 3, 48 Abs. 3, 50 Abs. 2, 52 Abs. 4 und 61 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001, treten mit 1. Jänner 2002 in Kraft.
@@ -900,6 +900,7 @@ Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt,
 (18) § 39 Abs. 7 und 8 im Wortlaut der Novellierungsanordnung Z 36 des Wahlrechtsänderungsgesetzes 2023 tritt mit Ablauf des 31. Dezember 2027 außer Kraft. § 39 Abs. 7 und 8 im Wortlaut der Novellierungsanordnung Z 37 des Wahlrechtsänderungsgesetzes 2023 tritt mit 1. Jänner 2028 in Kraft.
 (19) § 29 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2023 tritt am 1. September 2023 in Kraft.
 (20) § 65 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2023 tritt mit 1. Jänner 2024 in Kraft.
+(21) § 17 Abs. 2 und § 47 Abs. 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40250952","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->

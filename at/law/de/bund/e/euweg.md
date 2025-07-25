@@ -192,7 +192,7 @@ gemäß BGBl. II Nr. 94/2026 ab 1.5.2026: 0,54 Euro)
 § 19. Mit der Vollziehung des Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 1 Abs. 3 im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft, hinsichtlich des § 3 im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich der §§ 5 und 13 Abs. 7 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten betraut. Die Vollziehung des § 16 Abs. 2 fällt in die Zuständigkeit des Bundesministers für Finanzen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40251015","since":"2023-02-25","amended_by":"BGBl. I Nr. 7/2023"} -->
+<!-- {"label":"§ 20","id":"NOR40271276","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
 § 20. (1) Die §§ 7 Abs. 4 und 12 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001, treten mit 1. Jänner 2002 in Kraft.
@@ -210,6 +210,7 @@ gemäß BGBl. II Nr. 94/2026 ab 1.5.2026: 0,54 Euro)
 (13) § 6 Abs. 2 sowie § 13 Abs. 4 und 5 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
 (14) § 1 Abs. 3, § 18 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 19 sowie die Absatzbezeichnung „(13)“ des bisherigen § 20 Abs. 12 in der Fassung des Wahlrechtsänderungsgesetzes 2022, BGBl. I Nr. 101/2022, treten mit Ablauf des Tages der Kundmachung in Kraft.
 (15) § 1 Abs. 3, § 2 Abs. 3, 6 und 9, § 4 Abs. 5 und 7, § 6 Abs. 1 und 2, § 9 Abs. 1 und § 11 samt Überschrift und Eintrag im Inhaltsverzeichnis in der Fassung des Wahlrechtsänderungsgesetztes 2023, BGBl. I Nr. 7/2023 treten mit 1. Jänner 2024 in Kraft.
+(16) § 8 Abs. 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40116136","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
