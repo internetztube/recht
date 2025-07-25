@@ -338,7 +338,7 @@ Das Verfahren richtet sich nach den Bestimmungen der StPO, sofern im Gerichtsorg
 § 41. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40267224","since":"2024-12-28","amended_by":"BGBl. I Nr. 157/2024"} -->
+<!-- {"label":"§ 42","id":"NOR40271088","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
 § 42. (1) Dieses Bundesgesetz tritt mit 1. Juli 1986 in Kraft.
@@ -367,6 +367,7 @@ Das Verfahren richtet sich nach den Bestimmungen der StPO, sofern im Gerichtsorg
 (21) § 34a Abs. 2a und 6 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
 (22) § 5 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 182/2023 tritt mit 17. Februar 2024 in Kraft.
 (23) § 8 Abs. 3, § 34 Abs. 2, § 36 samt Überschrift und § 36a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 treten mit 1. Jänner 2025 in Kraft; gleichzeitig entfällt § 35c samt Überschrift.
+(24) § 29b Abs. 6 und § 31 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12014817","since":"1994-07-09","amended_by":"BGBl. Nr. 507/1994"} -->
