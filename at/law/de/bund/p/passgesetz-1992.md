@@ -381,7 +381,7 @@ begeht, sofern die Tat nicht eine gerichtlich strafbare Handlung darstellt, eine
 (2) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, der Landespolizeidirektion.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40235258","since":"2021-07-07","amended_by":"BGBl. I Nr. 123/2021"} -->
+<!-- {"label":"§ 25","id":"NOR40271233","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 25. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1993 in Kraft. Die §§ 3, 4a, 5, 6, 9, 10a, 11a, 13, 14, 15, 15a, 16, 19, 20, 22, 22a, 22b, 22c, 24, 25, 25a und 25b in der Fassung des Bundesgesetzes BGBl. Nr. 507/1995 treten mit 1. Jänner 1996 in Kraft.
@@ -407,6 +407,7 @@ begeht, sofern die Tat nicht eine gerichtlich strafbare Handlung darstellt, eine
 (19) § 22a Abs. 1 lit. m und § 22b Abs. 1 lit. a und Abs. 3 bis 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2020 treten mit Ablauf des Tages der Kundmachung in Kraft. § 22b Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft und findet erst ab dem Zeitpunkt Anwendung, den der Bundesminister für Inneres gemäß § 24 Abs. 6 EGovG letzter Satz im Bundesgesetzblatt kundmacht (Anm. 3).
 (20) Die Einträge im Inhaltsverzeichnis zu § 3, § 22e und § 25a bis § 25c, § 3 Abs. 2a bis 2c sowie Abs. 5 und 6, § 13, § 14 Abs. 1 Z 5 und Abs. 4, § 19 Abs. 2 und 5, § 22a Abs. 1 lit. c und m, § 22a Abs. 3 und 5a, § 22b Abs. 1 lit. f sowie Abs. 2, § 22e samt Überschrift, § 24 Abs. 1 Z 2 und § 25c in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2021 treten mit 2. August 2021 in Kraft. Gleichzeitig treten § 3 Abs. 4, § 9 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 13 Abs. 2, § 14 Abs. 3, § 19 Abs. 3 sowie § 22a Abs. 1 lit. n außer Kraft.
 (21) § 3 Abs. 2a und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2021 sind in Bezug auf die sechsstellige Zugangsnummer für jene Reisepässe anzuwenden, die ab 1. Juli 2023 ausgestellt werden. Der Bundesminister für Inneres ist ermächtigt, einen anderen – nicht nach dem 1. Juli 2025 liegenden – Zeitpunkt durch Verordnung zu bestimmen, sofern die technischen und organisatorischen Voraussetzungen zu einem anderen Zeitpunkt vorliegen.
+(22) § 3 Abs. 5a in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 (__________________
 Anm. 1: gemäß BGBl. II Nr. 223/2006: 16.6.2006
 Anm. 2: gemäß BGBl. II Nr. 79/2009: 30.3.2009
