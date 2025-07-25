@@ -401,13 +401,14 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 25 000 E
 (2) In Bundesgesetzen wird die Verweisung „§ 25a AußWG, BGBl. I Nr. 26/2011 in der jeweils geltenden Fassung, ist anzuwenden.“ durch die Verweisung „Das Investitionskontrollgesetz, BGBl. I Nr. 87/2020 in der jeweils geltenden Fassung, ist anzuwenden.“ ersetzt.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40249114","since":"2022-12-31","amended_by":"BGBl. I Nr. 231/2022"} -->
+<!-- {"label":"§ 29","id":"NOR40271397","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 29. (1) Der 3. Abschnitt sowie § 19 Abs. 1 Z 3 und § 19 Abs. 2, soweit er sich auf § 19 Abs. 1 Z 3 bezieht, treten am 11. Oktober 2020 in Kraft.
 (2) Alle anderen Bestimmungen dieses Bundesgesetzes und die Anlage treten mit Ablauf des Tages der Freigabe zur Abfrage im Bundesgesetzblatt in Kraft.
 (3) Teil 1 Z 6 der Anlage tritt am 31. Dezember 2023 außer Kraft.
 (4) Die Bestimmungen dieses Bundesgesetzes sind auf Direktinvestitionen anzuwenden, für die eine Genehmigungspflicht nach dessen Inkrafttreten entsteht.
+(5) § 17 Abs. 1 Z 2, § 21 Abs. 5 und § 24 Abs. 1 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40225589","since":"2020-07-25"} -->

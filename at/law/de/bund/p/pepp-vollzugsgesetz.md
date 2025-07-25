@@ -272,10 +272,11 @@ zuzuordnen, dem die Wahrnehmung von Aufsichtsaufgaben nach den in § 2 Abs. 1 Z 
 § 21. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40244739","since":"2022-06-11"} -->
+<!-- {"label":"§ 22","id":"NOR40270984","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
-§ 22. Dieses Bundesgesetz tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+§ 22. (1) Dieses Bundesgesetz tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(2) § 16 samt Überschrift in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40244740","since":"2022-06-11"} -->

@@ -803,7 +803,8 @@ und die österreichische zuständige Behörde sich mit den zuständigen Behörde
 § 81. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40216511","since":"2019-09-01"} -->
+<!-- {"label":"§ 82","id":"NOR40271069","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
-§ 82. Dieses Bundesgesetz tritt mit 1. September 2019 in Kraft und ist anwendbar auf Streitbeilegungsbeschwerden hinsichtlich Streitfragen in einem Zusammenhang mit Einkommen oder Vermögen, das in einem Besteuerungszeitraum, der am oder nach dem 1. Jänner 2018 beginnt, erwirtschaftet wird.
+§ 82. (1) Dieses Bundesgesetz tritt mit 1. September 2019 in Kraft und ist anwendbar auf Streitbeilegungsbeschwerden hinsichtlich Streitfragen in einem Zusammenhang mit Einkommen oder Vermögen, das in einem Besteuerungszeitraum, der am oder nach dem 1. Jänner 2018 beginnt, erwirtschaftet wird.
+(2) Das Inhaltsverzeichnis und § 57a samt Überschrift in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
