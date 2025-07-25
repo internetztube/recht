@@ -88,7 +88,7 @@ language_status: "official"
 § 12. Die Bestimmungen dieses Abschnittes finden auch Anwendung, wenn der Ersatzanspruch des Rechtsträgers gegen den Nachlaß oder die Erben eines Organs geltend gemacht wird.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40147764","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40270765","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **III. ABSCHNITT**
 **Schlussbestimmungen**
@@ -96,6 +96,7 @@ language_status: "official"
 (2) In der Fassung des Bundesgesetzes BGBl. I Nr. 33/2013 treten in Kraft:
 - 1. der Titel, § 1 Abs. 1, § 3 Abs. 2, § 5, § 9 in der Fassung der Z 6, § 10 Abs. 2, § 11 Abs. 2 und 3, die Überschrift zum III. Abschnitt und § 14 mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes;
 - 2. § 2 Abs. 1 und § 9 Abs. 1 und 2 in der Fassung der Z 7 mit 1. Jänner 2014.
+(3) § 11 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40147762","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
