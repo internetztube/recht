@@ -956,7 +956,7 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 § 78. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40269864","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40270648","since":"2025-07-25","amended_by":"BGBl. I Nr. 47/2025"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1146,6 +1146,9 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 (185) § 81 Abs. 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 tritt rückwirkend mit 1. Jänner 2024 in Kraft.
 (186) § 81 Abs. 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 tritt mit 1. April 2025 in Kraft.
 (187) § 1 Abs. 2 lit. d, Abs. 4 und 5, § 1a samt Überschrift, § 4 Abs. 1, § 5, § 12 Abs. 1, 2, 3 lit. g, 6, 9 und 10, § 36a Abs. 1, § 39b Abs. 6, § 42 Abs. 2 und § 81 Abs. 20 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit 1. Jänner 2026 in Kraft; gleichzeitig treten § 1 Abs. 1 lit. f sowie § 12 Abs. 2a und Abs. 3 lit. h außer Kraft. § 42 Abs. 1 und 5 in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 2027 in Kraft.
+(Anm.: Abs. 188 wurde nicht vergeben)
+(189) § 21 Abs. 1 Z 7 und 8, § 27 Abs. 2, 4 und 5, § 28 sowie § 82 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2025 treten mit 1. Jänner 2026 in Kraft. § 27 Abs. 2, 4 und 5 gilt für kontinuierliche Altersteilzeitvereinbarungen, deren Laufzeit nach Ablauf des 31. Dezember 2025 begonnen hat. § 28 Abs. 2 gilt für Altersteilzeitvereinbarungen, deren Laufzeit vor Ablauf des 31. Dezember 2025 begonnen hat, mit der Maßgabe, dass Altersteilzeitgeld nur gebührt, wenn Altersteilzeitgeld ausschließende Beschäftigungen bei anderen Arbeitgebern bis zum 30. Juni 2026 beendet werden. § 28 Abs. 2 letzter Satz ist auf Altersteilzeitvereinbarungen anzuwenden, deren Laufzeit nach Ablauf des 31. Dezember 2025 begonnen hat.
+(190) § 46 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2025 tritt mit 1. Juli 2025 in Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40268880","since":"2025-03-19","amended_by":"BGBl. I Nr. 7/2025"} -->
