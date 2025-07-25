@@ -2002,13 +2002,14 @@ sind vom Gericht mit einer Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (11) § 70a und § 99 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2023 treten am 1. Oktober 2024 in Kraft und treten mit Ablauf des 30. September 2026 außer Kraft.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR40194939","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
+<!-- {"label":"§ 110","id":"NOR40271454","since":"2025-07-25"} -->
 
 **Inkrafttreten von Grundsatzbestimmungen und Ausführungsgesetzen**
 § 110. (1) Die als Grundsatzbestimmungen bezeichneten Bestimmungen dieses Bundesgesetzes treten mit 3. März 2011 in Kraft; gleichzeitig treten die als Grundsatzbestimmungen bezeichneten Bestimmungen des Elektrizitätswirtschaftsgesetzes, BGBl. I Nr. 143/1999 (Anm.: richtig: BGBl. I Nr. 143/1998), in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2008, mit Ausnahme von § 68a Abs. 1 bis 3, außer Kraft.
 (2) Die Ausführungsgesetze der Länder sind binnen sechs Monaten nach dem der Kundmachung folgenden Tag zu erlassen.
 (3) § 23 Abs. 7 und § 90, in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2013, treten am 1. Jänner 2014 in Kraft.
 (4) Die als Grundsatzbestimmungen bezeichneten Bestimmungen des Bundesgesetzes BGBl. I Nr. 108/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(5) § 91 Abs. 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft. Die Ausführungsgesetze der Länder sind binnen sechs Monaten ab dem der Kundmachung des genannten Bundesgesetzes folgenden Tag zu erlassen.
 
 ## § 111
 <!-- {"label":"§ 111","id":"NOR40236275","since":"2021-07-28"} -->
