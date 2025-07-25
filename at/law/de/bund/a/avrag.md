@@ -426,7 +426,7 @@ Der Arbeitnehmer hat den Arbeitgeber unverzüglich über die Verkehrsbeschränku
 (Anm.: Abs. 3 mit 31.12.2024 außer Kraft getreten, vgl. BGBl. I Nr. 72/2020)
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40268859","since":"2025-03-19","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"§ 19","id":"NOR40270650","since":"2025-07-25","amended_by":"BGBl. I Nr. 47/2025"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum in Kraft.
@@ -456,7 +456,7 @@ Der Arbeitnehmer hat den Arbeitgeber unverzüglich über die Verkehrsbeschränku
 - 23. §§ 14a und 14b in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 - 24. § 7b Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2009 tritt mit 1. Jänner 2010 in Kraft.
 - 25. § 3 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2010 tritt mit 1. Juli 2010 in Kraft und ist bei Sanierungs- und Konkursverfahren anzuwenden, die nach dem 30. Juni 2010 eröffnet oder wieder aufgenommen werden.
-- 26. § 7a Abs. 3, § 7b Abs. 3, Abs. 4 Z 8, Abs. 5, Abs. 9 und 10 sowie die §§ 7d bis 7m samt Überschriften und § 18a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2011 treten mit 1. Mai 2011 in Kraft. Die §§ 7d bis 7m sind auf Sachverhalte anzuwenden, die sich nach dem 30. April 2011 ereignen.
+- 26. § 7a Abs. 3, § 7b Abs. 3, Abs. 4 Z 8, Abs. 5, Abs. 9 und 10 sowie die 7d bis 7m samt Überschriften und § 18a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2011 treten mit 1. Mai 2011 in Kraft. Die §§ 7d bis 7m sind auf Sachverhalte anzuwenden, die sich nach dem 30. April 2011 ereignen.
 - 27. § 2 Abs. 2 Z 13 und Abs. 8, die Überschrift zu § 7a, § 7a Abs. 1, die Überschrift zu § 7b, § 7b Abs. 1 und Abs. 9, § 7j Abs. 1 und § 19 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2012 treten mit 1. Jänner 2013 in Kraft.
 - 28. § 11 Abs. 3a, § 11a samt Überschrift und § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2013 treten mit 1. Juli 2013 in Kraft.
 - 29. § 7e Abs. 6, § 7i Abs. 6 bis 8, § 7k Abs. 5, § 7l Abs. 1 erster Satz, § 7l Abs. 2 und Abs. 3 sowie Abs. 4 dritter und vierter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft.
@@ -490,6 +490,7 @@ Der Arbeitnehmer hat den Arbeitgeber unverzüglich über die Verkehrsbeschränku
 - 57. Die §§ 1 Abs. 4, 2 Abs. 1 erster Satz, 2 Abs. 2 bis 6, 2i, 7 samt Überschrift, 7a samt Überschrift, 11b samt Überschrift, § 14e Abs. 1 und 3 und § 15 Abs. 1 und in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2024 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 2 Abs. 2 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2024 gilt für ab diesem Zeitpunkt abgeschlossene Arbeitsverträge.
 - 58. § 2h samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2024 tritt mit 1. Jänner 2025 in Kraft und ist auf ab diesem Zeitpunkt neu geschlossene Telearbeitsvereinbarungen sowie auf bestehende Vereinbarungen gemäß § 2h Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 110/2024 anzuwenden. § 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2024 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 - 59. § 11 Abs. 5, § 11a Abs. 6, § 13a Abs. 8 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 treten mit 1. April 2025 in Kraft. § 12 tritt mit Ablauf des 31. März 2025 mit der Maßgabe außer Kraft, dass diese Bestimmung weiter auf vor Ablauf des 31. März 2025 vereinbarte Freistellungen Anwendung findet, für die eine Förderung aus Mitteln der Arbeitslosenversicherung oder des Arbeitsmarktservice in Anspruch genommen wird. § 15a in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+- 60. § 14f in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2025 tritt mit dem 1. Jänner 2026 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz, § 7b Abs. 3 und 6, § 7f sowie des § 18b Abs. 1a letzter Satz der/die Bundesminister/in für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
