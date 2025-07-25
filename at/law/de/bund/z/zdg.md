@@ -972,7 +972,7 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 (14) Für Zivildienstleistende, die ihren Zivildienst vor dem 1. Jänner 2019 angetreten sind, gilt § 19a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2018 mit der Maßgabe, dass Tage der Dienstunfähigkeit vor dem 1. Jänner 2019 in die Dauer einzurechnen sind. Zivildienstleistende, die bereits vor dem 1. Jänner 2019 mindestens 24 Kalendertage aus gesundheitlichen Gründen dienstunfähig waren, gelten mit Ablauf des ersten Kalendertags einer Dienstunfähigkeit nach dem 31. Dezember 2018 gemäß § 19a Abs. 2 als vorzeitig aus dem Zivildienst entlassen.
 
 ## § 76c
-<!-- {"label":"§ 76c","id":"NOR40263264","since":"2024-07-19","amended_by":"BGBl. I Nr. 104/2024"} -->
+<!-- {"label":"§ 76c","id":"NOR40270926","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 76c. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 23, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
 (2) § 3, § 4 Abs. 1, § 4 Abs. 5 und 5a, § 5 Abs. 1 bis 4 und 6, § 5a, § 6 Abs. 1 bis 4, § 7 Abs. 2 bis 5, § 14 Z 3, § 21 Abs. 1, 4 und 5, § 23a Abs. 1 Z 2, § 34b, § 43 Abs. 2 Z 4, § 51 Abs. 1, § 56 Abs. 1, Abschnitt IXa und § 76 in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten rückwirkend mit 1. Jänner 1994 in Kraft.
@@ -1014,6 +1014,7 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 (37) § 4 Abs. 1 Z 1 und 3 bis 5, Abs. 3 Z 1, Abs. 4 Z 1, 2, 4 und 6, Abs. 4a und 5, § 5a Abs. 1 Z 1, § 6 Abs. 3 Z 1, § 6b Abs. 1 und 4, § 8 Abs. 3, § 15 Abs. 2 Z 4, § 19a Abs. 2 und 3, § 20, § 23c Abs. 1a, § 38 Abs. 1 Z 1, § 39 Abs. 4 und § 76b Abs. 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2018 treten mit 1. Jänner 2019 in Kraft; gleichzeitig tritt § 5a Abs. 2 außer Kraft.
 (38) § 4 Abs. 3 Z 2 und 3, Abs. 3a, 3b und 4 Z 5, § 22a, § 38 Abs. 2 und 5a, § 41 Abs. 1 und § 76b Abs. 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2018 treten mit 1. Juli 2019 in Kraft.
 (39) § 3 Abs. 1, § 4 Abs. 5, § 5 Abs. 3, § 7 Abs. 3 und 4, § 8 Abs. 1 und 4, § 13 Abs. 1 Z 2, § 15 Abs. 2 Z 4, § 22 Abs. 2, § 23a Abs. 4a, 6 und 7, § 23c Abs. 4, § 32 Abs. 2, § 34 Abs. 5, § 37b, § 37d, § 38 Abs. 6, § 39 Abs. 1 Z 1 und Z 4, § 53, § 57a Abs. 1, 1a und 2, Abs. 3 Z 3 und 9 sowie Abs. 5, 8 und 9, § 77 Abs. 1 Z 2 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2024 tritt mit XX. XXXX 202X in Kraft. Gleichzeitig treten § 8 Abs. 6 und § 39 Abs. 1 Z 5 außer Kraft.
+(40) § 23 Abs. 2, § 37c Abs. 3 Z 1 lit. a und § 52 Abs. 1 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## § 76d
 <!-- {"label":"§ 76d","id":"NOR12065711","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
