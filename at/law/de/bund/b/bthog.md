@@ -307,13 +307,14 @@ Der Bund räumt der Bundestheater-Holding GmbH an den Liegenschaften gemäß Z 1
 § 20. Auf die Arbeitnehmer der Gesellschaften gemäß § 3 Abs. 1 ist das Bundes-Gleichbehandlungsgesetz, BGBl. Nr. 100/1993, sinngemäß anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12127496","since":"1998-08-04"} -->
+<!-- {"label":"§ 21","id":"NOR40270511","since":"2025-07-25","amended_by":"BGBl. I Nr. 39/2025"} -->
 
 **Weitergeltung des Bundestheaterpensionsgesetzes**
 § 21. (1) Das Bundestheaterpensionsgesetz, BGBl. Nr. 159/1958, gilt nur für jene Arbeitnehmer gemäß § 18 Abs. 1, auf die zum 30. Juni 1998 auf Grund ihres Dienstverhältnisses zum Bund das Bundestheaterpensionsgesetz Anwendung findet. Abweichend von § 18 Abs. 1 bleiben die Anwartschaften und Ansprüche dieser Bediensteten nach dem Bundestheaterpensionsgesetz gegenüber dem Bund bestehen. Bei unmittelbarem Wechsel der Dienstverhältnisse zwischen den Gesellschaften gemäß § 3 Abs. 1 bleiben die erworbenen Anwartschaften und Ansprüche nach dem Bundestheaterpensionsgesetz unberührt.
 (2) Die jeweilige Gesellschaft hat von den Arbeitnehmern, auf die das Bundestheaterpensionsgesetz Anwendung findet, von ihren Dienstbezügen, von den Sonderzahlungen und vom Nebengebührendurchschnittssatz gemäß dem Bundestheaterpensionsgesetz den Pensionsbeitrag einzubehalten und an den Bund abzuführen. Die jeweilige Gesellschaft hat für diese Arbeitnehmer der Gesellschaft dem Bund einen Beitrag zur Deckung des Pensionsaufwandes zu leisten. Dieser Beitrag beträgt 31 vH aller Geldleistungen, von denen ein Pensionsbeitrag zu entrichten ist. Die von den Arbeitnehmern einbehaltenen Pensionsbeiträge sind anzurechnen. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages ändert sich der Prozentsatz des Deckungsbeitrages im gleichen Verhältnis. Sind ab dem Zeitpunkt der Gesamtrechtsnachfolge gemäß § 5 Abs. 1 von Versicherungsträgern Überweisungsbeiträge geleistet worden, sind diese in voller Höhe unverzüglich an den Bund zu überweisen. Die sonstigen Zahlungen der Gesellschaft an den Bund sind jeweils am 10. des betreffenden Monats fällig.
-(3) Die Bundestheater-Holding GmbH nimmt im Auftrag des Bundes gegenüber den Anspruchsberechtigten die sich aus dem Bundestheaterpensionsgesetz ergebenden Rechte und Pflichten des Bundes wahr. Die Aufwendungen für die Ansprüche nach dem Bundestheaterpensionsgesetz trägt der Bund.
-(4) Auf Bedienstete gemäß Abs. 1 findet ab dem Zeitpunkt, ab dem sie sich in einem unkündbaren Dienstverhältnis zu einer der Gesellschaften gemäß § 3 Abs. 1 befinden, das Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, keine Anwendung.
+(3) Die Bundestheater-Holding GmbH und die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau (BVAEB) nehmen als jeweils Verantwortlicher gemäß Art. 4 Z 7 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (im Folgenden: DSGVO), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021 S. 35, für den Bund gegenüber den Anspruchsberechtigten die sich aus dem Bundestheaterpensionsgesetz ergebenden Rechte und Pflichten des Bundes wahr. Soweit nicht anders angeordnet kommt der BVAEB dabei in entsprechender Anwendung der §§ 1 Abs. 2 und 2 bis 6 des Bundesgesetzes über die Übertragung der Aufgaben des Bundespensionsamtes an die Versicherungsanstalt öffentlich Bediensteter (Bundespensionsamtübertragungs-Gesetz – BPAÜG), BGBl. I Nr. 89/2006, die Wahrnehmung der auf die Ruhestands- und Hinterbliebenenversorgung bezogenen Rechte und Pflichten zu. Die BVAEB kann auf Anfrage jeder Person mit Anwartschaft auf eine Pensionsleistung nach dem Bundestheaterpensionsgesetz einmal unverbindlich Auskunft über die voraussichtliche Höhe von bis zu drei Jahren in der Zukunft gelegenen Leistungen erteilen.
+(4) Die Bundestheater-Holding GmbH ist als Verantwortlicher gemäß Art. 4 Z 7 DSGVO ermächtigt, die zum Zwecke der Erfüllung der in Abs. 3 übertragenen Aufgaben erforderlichen personenbezogenen Daten und besonderen Kategorien personenbezogener Daten gemäß Art. 9 DSGVO zu verarbeiten und der BVAEB zur Erfüllung der dieser in Abs. 3 übertragenen Aufgaben zu übermitteln. Die BVAEB ist als Verantwortlicher gemäß Art. 4 Z 7 DSGVO insbesondere und unbeschadet der entsprechenden Anwendung des § 5 BPAÜG ermächtigt, die zum Zwecke der Erfüllung der in Abs. 3 übertragenen Aufgaben erforderlichen und insbesondere seitens der Bundestheater-Holding GmbH übermittelten personenbezogenen Daten und besonderen Kategorien personenbezogener Daten gemäß Art. 9 DSGVO zu verarbeiten und das Ergebnis dieser Verarbeitung der Bundestheater-Holding GmbH sowie der jeweils von der Verarbeitung betroffenen Person zu übermitteln. Die Ermächtigungen zur Verarbeitung bzw. Übermittlung nach diesem Absatz beziehen sich auf die erforderlichen dienstrechtlichen, arbeits- und sozialrechtlichen, besoldungsrechtlichen sowie pensionsrechtlichen personenbezogenen Daten. Die Verarbeitung bzw. Übermittlung von besonderen Kategorien personenbezogener Daten gemäß Art. 9 DSGVO darf dabei nur im Fall unbedingter Erforderlichkeit erfolgen.
+(5) Auf Bedienstete gemäß Abs. 1 findet ab dem Zeitpunkt, ab dem sie sich in einem unkündbaren Dienstverhältnis zu einer der Gesellschaften gemäß § 3 Abs. 1 befinden, das Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, keine Anwendung.
 
 ## § 21a
 <!-- {"label":"§ 21a","id":"NOR40087616","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
@@ -400,7 +401,7 @@ Der Bund räumt der Bundestheater-Holding GmbH an den Liegenschaften gemäß Z 1
 § 31. Von dem der Kundmachung dieses Bundesgesetzes folgenden Tag sind, soweit nicht bereits erfolgt, alle Maßnahmen zu setzen, die für eine unverzügliche Aufnahme der Tätigkeit der Gesellschaften erforderlich sind. Der Vorsitzende des Aufsichtsrates der Bundestheater-Holding GmbH hat unverzüglich nach Eintritt der Gesamtrechtsnachfolge gemäß § 5 Abs. 1 die Wahl der Mitglieder des Publikumsforums gemäß § 16 Abs. 2 durchzuführen.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40257493","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 31a","id":"NOR40270514","since":"2025-07-25","amended_by":"BGBl. I Nr. 39/2025"} -->
 
 § 31a. (1) § 7 Abs. 2 in der Fassung BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 (2) Es treten mit 1. Jänner 2007 § 7 Abs. 2 und 4 sowie mit 1. März 2007 §§ 3, 4, 12, 13, 17, 18 und 32 in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, in Kraft.
@@ -412,16 +413,17 @@ Der Bund räumt der Bundestheater-Holding GmbH an den Liegenschaften gemäß Z 1
 (8) § 7 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2022, BGBl. I Nr. 202/2021, tritt mit 1. Jänner 2022 in Kraft.
 (9) § 7 Abs. 2 in der Fassung des Art. 19 Z 1 des Budgetbegleitgesetzes 2023, BGBl. I Nr. 185/2022, tritt mit 1. Jänner 2023 in Kraft. § 7 Abs. 2 in der Fassung des Art. 19 Z 2 des genannten Bundesgesetzes tritt nicht in Kraft.
 (10) § 7 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, tritt mit 1. Jänner 2024 in Kraft.
+(11) § 21 Abs. 3 bis 5 in der Fassung BGBl. I Nr. 39/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft. Die Bundestheater-Holding GmbH hat im Zusammenhang mit der Übertragung der Aufgaben binnen drei Monaten nach dem Inkrafttreten einmalig einen Pauschalbetrag in der Höhe von 250 000 Euro an die BVAEB zu leisten. Die BVAEB hat den Betrag im Rechenkreis nach § 8 Abs. 3 BPAÜG iVm § 1 Abs. 1 Z 1 BPAÜG zu vereinnahmen und ihren Aufwand für die Wahrnehmung der nach § 21 Abs. 3 und 4 übertragenen Aufgaben ebenfalls diesem Rechenkreis zuzuordnen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40173366","since":"2015-09-01","amended_by":"BGBl. I Nr. 100/2015"} -->
+<!-- {"label":"§ 32","id":"NOR40270513","since":"2025-07-25","amended_by":"BGBl. I Nr. 39/2025"} -->
 
 **Vollziehung**
 § 32. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. Hinsichtlich des § 3 Abs. 1 und des § 7 Abs. 2 bis 3 und des § 27 der Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen;
 - 2. hinsichtlich des § 5 Abs. 1 und 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler;
-- 3. hinsichtlich des § 5 Abs. 2 vorletzter Satz, § 7 Abs. 1, § 8, soweit dieser nicht Gerichts- und Justizverwaltungsgebühren oder Bundesverwaltungsabgaben betrifft, § 13 Abs. 3 Z 3, § 13 Abs. 4 Z 3, § 17 Abs. 5 und des § 21 Abs. 1 bis 3 der Bundesminister für Finanzen;
-- 4. hinsichtlich des § 11, § 17 Abs. 4, § 21 Abs. 4 und § 22 der Bundesminister für Arbeit, Soziales und Konsumentenschutz;
+- 3. hinsichtlich des § 5 Abs. 2 vorletzter Satz, § 7 Abs. 1, § 8, soweit dieser nicht Gerichts- und Justizverwaltungsgebühren oder Bundesverwaltungsabgaben betrifft, § 13 Abs. 3 Z 3, § 13 Abs. 4 Z 3, § 17 Abs. 5 und des § 21 Abs. 1 bis 4 der Bundesminister für Finanzen;
+- 4. hinsichtlich des § 11, § 17 Abs. 4, § 21 Abs. 5 und § 22 der Bundesminister für Arbeit, Soziales und Konsumentenschutz;
 - 5. hinsichtlich des § 8, soweit dieser Gerichts- und Justizverwaltungsgebühren betrifft, der Bundesminister für Justiz;
 - 6. hinsichtlich des § 17 Abs. 6 und des § 25 der Bundesminister für Wissenschaft, Forschung und Wirtschaft;
 - 7. hinsichtlich der §§ 24 und 31 der jeweils zuständige Bundesminister;
