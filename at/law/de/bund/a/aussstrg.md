@@ -2132,10 +2132,10 @@ Der Beglaubigungsvermerk ist entsprechend dem Antrag entweder auf der Papierurku
 § 207r. § 93 Abs. 4 und § 178 Abs. 4. in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2024 treten mit 1. September 2024 in Kraft.
 
 ## § 207s
-<!-- {"label":"§ 207s","id":"NOR40270044","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 207s","id":"NOR40271291","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Inkrafttreten und Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 25/2025**
-§ 207s. § 128 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit 1. Juli 2025 in Kraft und ist auch auf alle zu diesem Zeitpunkt bereits eingerichteten gerichtlichen Erwachsenenvertretungen anzuwenden.
+**Inkrafttreten des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025**
+§ 207s. § 146 Abs. 4 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40046836","since":"2005-01-01"} -->
