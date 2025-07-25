@@ -2169,7 +2169,7 @@ begeht eine Standespflichtverletzung.
 (3) Die Organe der Schiedsgerichte sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR40269715","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 189","id":"NOR40271315","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **XIII. Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 2015**
@@ -2196,6 +2196,7 @@ begeht eine Standespflichtverletzung.
 - 3. § 36a Abs. 5 und 6, § 37 Abs. 5 und 8, § 69b Abs. 5, § 82 Abs. 1 und 2, § 109a Abs. 7, § 112 Abs. 5, § 113, § 140a Abs. 2 Z 13, § 140d Abs. 1, § 154 Abs. 1, 3, 4 und 6, § 158 Abs. 1 Z 2 und § 161 Abs. 5 mit 1. Jänner 2025 und
 - 4. § 140i Abs. 1 und 3 in der Fassung dieses Bundesgesetzes mit 15. Jänner 2025.
 (19) § 117a Abs. 2 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit 1. Juli 2025 in Kraft. § 117a Abs. 2 in der Fassung vor dem genannten Bundesgesetz ist auf Personen, die bis spätestens 30. Juni 2025 einen Antrag auf Zulassung zur Gerichtspraxis gestellt und zum Zeitpunkt der Antragstellung alle Zulassungsvoraussetzungen nach § 1 Abs. 1 und § 2 des Rechtspraktikantengesetzes erfüllt haben, weiter anzuwenden; dies gilt auch im Fall späterer Unterbrechungen der Gerichtspraxis.
+(20) § 154 Abs. 3 und § 161 Abs. 5 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40196785","since":"2017-09-16"} -->
