@@ -1004,7 +1004,7 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 § 72. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40269643","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 73","id":"NOR40270904","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten, Übergangsbestimmungen**
 § 73. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2000 in Kraft.
@@ -1028,6 +1028,7 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 (13) § 32 Abs. 5 in der Fassung des Budgetbegleitgesetzes 2023, BGBl. I Nr. 185/2022, tritt mit 1. Jänner 2023 in Kraft.
 (14) § 32 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2024 tritt rückwirkend mit 1. Jänner 2024 in Kraft.
 (15) § 32 Abs. 5 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit 1. Jänner 2026 in Kraft. § 73 Abs. 14 in der Fassung des genannten Bundesgesetzes tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(16) § 17 Abs. 4 und § 29 Abs. 1 Z 1 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40124817","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
