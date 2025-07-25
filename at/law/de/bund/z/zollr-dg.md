@@ -1280,7 +1280,7 @@ Die in Z 1 bis 3 genannten Daten werden für jede Person oder jedes Unternehmen 
 (2) Bei Vorliegen einer Ausschreibung gemäß der §§ 39 und 40 EUPolKG haben die befassten Zollorgane die zuständige Sicherheitsbehörde unverzüglich zu verständigen.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40240609","since":"2021-12-31","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 120","id":"NOR40271404","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Abschnitt H**
 **Inkrafttreten, Übergangs- und Schlußbestimmungen**
@@ -1336,6 +1336,7 @@ samt den zu diesen Bundesgesetzen jeweils ergangenen Verordnungen. Diese Rechtsv
 - – § 29 Bundesstraßen-Mautgesetz,
 - – Wachebediensteten-Hilfeleistungsgesetz, BGBl. Nr. 177/1992,
 - – Bundes-Personalvertretungsgesetz.
+(9) § 8 und § 112 Abs. 1 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 _________________________________
 *) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen. (Anm.: Das Neapel II-Übereinkommen ist mit 23.6.2009 in Kraft getreten (vgl. BGBl. III Nr. 80/2009).)
 
