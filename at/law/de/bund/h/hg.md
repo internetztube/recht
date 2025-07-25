@@ -1499,7 +1499,7 @@ um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro f
 - 3. im Übrigen die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40261663","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
+<!-- {"label":"§ 80","id":"NOR40270678","since":"2025-07-25","amended_by":"BGBl. I Nr. 44/2025"} -->
 
 **In-Kraft-Treten**
 § 80. (1) Dieses Bundesgesetz tritt wie folgt in Kraft:
@@ -1580,6 +1580,7 @@ Verordnungen auf Grund des Bundesgesetzes BGBl. I Nr. 129/2017 können bereits a
 (25) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 50/2024 geänderten oder eingefügten Bestimmungen und das Außerkrafttreten der durch dieses Bundesgesetz entfallenen Bestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
 - 1. Die den § 52b und 56 betreffenden Zeilen des Inhaltsverzeichnisses, § 9 Abs. 6 Z 3a, § 12 Abs. 9 Z 1, § 13 Abs. 4, § 35 Z 41, § 41 Abs. 3, § 45 Abs. 1 Z 2, § 50 Abs. 4 Z 2, § 52 Abs. 8, die Überschrift des § 52b, § 52b Abs. 2, die Überschrift des § 56, § 56 Abs. 1, 3 und 4 Z 5, 6 und 8, § 63a Abs. 1 sowie § 67 Abs. 1 und 2 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 28 Abs. 3, § 35 Z 34, 35 und 37 sowie § 56 Abs. 4 Z 2 und Abs. 6 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
+(26) § 54 sowie § 55 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2025 treten mit 1. September 2025 in Kraft.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40075852","since":"2007-10-01"} -->
