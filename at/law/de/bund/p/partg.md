@@ -36,7 +36,7 @@ language_status: "official"
 - 6. ein Verzeichnis der registrierten Personenkomitees zu führen, Mitteilungen über Meldungen von Personenkomitees an die unterstützen Personen oder Parteien zu übermitteln und gegebenenfalls Widersprüche dieser unterstützten Personen oder Parteien entgegenzunehmen und zu vermerken, sowie die Proponenten und Bezeichnungen der Komitees unter Angabe der unterstützten Person oder Partei sowie gegebenenfalls von der unterstützten Person oder Partei erhobene Widersprüche auf seiner Website zu veröffentlichen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40270450","since":"2025-07-01","amended_by":"BGBl. I Nr. 43/2025"} -->
+<!-- {"label":"§ 2","id":"NOR40270453","since":"2025-07-25","amended_by":"BGBl. I Nr. 43/2025"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne der folgenden Paragraphen bezeichnet
@@ -430,7 +430,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu € 50.0
 (3) Hinsichtlich Verwaltungsstrafen und Geldbußen sind auf Sachverhalte, die vor Inkrafttreten des Bundesgesetzes in der Fassung BGBl. I Nr. 125/2022 verwirklicht wurden, die §§ 10 Abs 6 bis 8 und § 12 in der Fassung BGBl. I Nr. 247/2021 anzuwenden. Die §§ 12, 12a und 12b in der Fassung BGBl. I Nr. 125/2022 sind auf Sachverhalte anzuwenden, die nach 1.1. 2023 verwirklicht wurden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40269641","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 16","id":"NOR40270452","since":"2025-07-25","amended_by":"BGBl. I Nr. 43/2025"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 16. (1) (Verfassungsbestimmung) Vorbehaltlich der in Abs. 3 getroffenen Anordnung treten § 1, § 3, § 6 Abs. 10, § 11 Abs. 1 und 6 sowie § 14 Abs. 1 mit 1. Juli 2012 in Kraft; gleichzeitig tritt das Parteiengesetz, BGBl. Nr. 404/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010, mit Ausnahme seines § 4 außer Kraft. Soweit dies zur Anpassung an § 3 erforderlich ist, ist die Abänderung landesgesetzlicher Regelungen bis spätestens bis zum Ablauf des 31. Dezember 2012 vorzunehmen.
@@ -445,3 +445,10 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu € 50.0
 (10) (Verfassungsbestimmung) § 1 Abs. 2, 3 und 6; die Abschnittsbezeichnung und Überschrift zu § 3; § 3; § 6 Abs. 10 sowie § 7 Abs. 4 und § 10 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2022 treten mit 1. Jänner 2023 in Kraft. § 1 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2022 treten mit 1. Jänner 2024 in Kraft.
 (11) § 2, die Abschnittsbezeichnung und Überschrift zu § 4; § 4; § 4a samt Überschrift; § 5 samt Überschrift; § 6 Abs. 1; § 6 Abs. 1a; § 6 Abs. 2, 3, 5, 6, 7, 8 und 9, Abs. 7, 9; § 7 Abs. 1 bis 3; § 7a samt Überschrift; die Überschrift zu § 8; § 8 Abs. 1, 4 und 5; § 9 Abs. 2 Z 4 und Abs. 5; § 10 Abs. 1 bis 9 samt Überschrift; § 10a samt Überschrift; § 11a Abs. 1; § 12 samt Abschnittsbezeichnung und Überschrift; §§ 12a; 12b samt Überschriften; die Abschnittsbezeichnung vor § 13; § 13; die Abschnittsbezeichnung vor § 14 und § 14 Abs. 2 sowie § 15a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2022 treten mit 1. Jänner 2023 in Kraft. Gleichzeitig treten § 6 Abs. 3 und 4, § 6 Abs. 9a, § 11 Abs. 5a sowie § 11a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 247/2021 außer Kraft.
 (12) § 6 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit 1. Juli 2025 in Kraft.
+(12) § 2 Z 3, § 2 Z 5b lit. j, k und l sowie § 4 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2025 treten mit 1. Juli 2025 in Kraft und sind auf alle bis dahin nicht vom Unabhängigen Parteien-Transparenz-Senat entschiedenen Sachverhalte anzuwenden, wobei für Sachverhalte, die vor dem 1. Juli 2025 verwirklicht wurden, die im letzten Halbsatz von § 2 Z 5b lit. j formulierten Erfordernisse (Kennzeichnung, Impressum) entfallen. (Anm. 1)
+(_______________
+Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 6. Oktober 2026, G 136/202526, G 27/202617, dem Bundeskanzler zugestellt am 4. November 2026, zu Recht erkannt:
+- „1. § 2 Z 5b lit. j und die Wort- und Zeichenfolgen „ j,“ sowie „, wobei für Sachverhalte, die vor dem 1. Juli 2025 verwirklicht wurden, die im letzten Halbsatz von § 2 Z 5b lit. j formulierten Erfordernisse (Kennzeichnung, Impressum) entfallen“ in § 16 (zweiter) Abs. 12 Parteiengesetz 2012, jeweils BGBl. I Nr. 56/2012 idF BGBl. I Nr. 43/2025, werden als verfassungswidrig aufgehoben.
+- 2. Frühere gesetzliche Bestimmungen treten nicht wieder in Kraft.
+- 3. Die aufgehobenen Bestimmungen sind nicht mehr anzuwenden.“,
+vgl. BGBl. I Nr. 103/2026.)
