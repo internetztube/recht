@@ -848,19 +848,16 @@ verhängt worden ist, kann vor deren Tilgung nicht zum Mitglied des Disziplinarr
 (4) Die Amtsdauer der Mitglieder des Disziplinarrats, des/der Disziplinaranwalts/Disziplinaranwältin und der Untersuchungsführer/Untersuchungsführerinnen ist gleich jener des Bundesausschusses der Österreichischen Zahnärztekammer. Sie endet mit der Neubestellung der Disziplinarorgane.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40259233","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
+<!-- {"label":"§ 62","id":"NOR40271181","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Disziplinarrat**
 § 62. (1) Über Disziplinarvergehen erkennt der Disziplinarrat der Österreichischen Zahnärztekammer.
 (2) Der Disziplinarrat besteht
-- 1. aus dem/der Vorsitzenden, der/die rechtskundig sein muss und auf Vorschlag des Bundesausschusses der Österreichischen Zahnärztekammer vom/von der Bundesminister/Bundesministerin für Gesundheit und Frauen (Anm. 1) bestellt wird, sowie
+- 1. aus dem/der Vorsitzenden, der/die rechtskundig sein muss und vom Bundesausschuss der Österreichischen Zahnärztekammer bestellt wird, sowie
 - 2. aus zwei zahnärztlichen Beisitzern/Beisitzerinnen, die vom Bundesausschuss der Österreichischen Zahnärztekammer bestellt werden.
-(3) Für den/die Vorsitzenden/Vorsitzende sind gleichzeitig zwei Stellvertreter/Stellvertreterinnen, die rechtskundig sein müssen, auf Vorschlag des Bundesausschusses der Österreichischen Zahnärztekammer vom/von der Bundesminister/Bundesministerin für Gesundheit und Frauen (Anm. 2) und für die zahnärztlichen Beisitzer/Beisitzerinnen gleichzeitig vier Stellvertreter/Stellvertreterinnen vom Bundesausschuss der Österreichischen Zahnärztekammer zu bestellen.
+(3) Für den/die Vorsitzenden/Vorsitzende sind gleichzeitig zwei Stellvertreter/Stellvertreterinnen, die rechtskundig sein müssen, und für die zahnärztlichen Beisitzer/Beisitzerinnen gleichzeitig vier Stellvertreter/Stellvertreterinnen vom Bundesausschuss der Österreichischen Zahnärztekammer zu bestellen.
 (4) Mitglieder des Bundesausschusses der Österreichischen Zahnärztekammer dürfen dem Disziplinarrat nicht angehören.
 (5) Die zahnärztlichen Beisitzer/Beisitzerinnen haben dem/der Vorsitzenden vor Antritt ihrer Tätigkeit die gewissenhafte und unparteiische Erfüllung ihrer Pflichten zu geloben.
-(___________
-Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 195/2023 lautet: „In § 62 Abs. 2 Z 1 wird die Wortfolge „auf Vorschlag des Bundesausschusses der Österreichischen Zahnärztekammer vom/von der Bundesminister/Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz“ durch die Wortfolge „vom Bundesausschuss der Österreichischen Zahnärztekammer“ ersetzt.“ Diese Novellierungsanweisung konnte nicht durchgeführt werden.
-Anm. 2: Art. 2 Z 6 der Novelle BGBl. I Nr. 195/2023 lautet: „In § 62 Abs. 3 entfallen im 1. Satz die Wortfolge „auf Vorschlag des Bundesausschusses der Österreichischen Zahnärztekammer vom/von der Bundesminister/Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz“ sowie der 2. Satz.“ Die Novellierungsanweisung betreffend den 1. Satz konnte nicht durchgeführt werden.)
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40150234","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
@@ -1422,7 +1419,7 @@ sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzusch
 § 125. Für Disziplinarvergehen von Angehörigen des zahnärztlichen Berufs, hinsichtlich derer mit Ablauf des 31. Dezember 2005 keine Verfolgungshandlung gesetzt oder kein Einleitungsbeschluss gefasst wurde, wird der Fortlauf der Verjährungsfrist gemäß § 56 Abs. 1 vom 1. Jänner 2006 bis zur Konstituierung der Disziplinarorgane erster Instanz nach den Bestimmungen dieses Bundesgesetzes, spätestens bis 30. Juni 2006, gehemmt.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40259235","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
+<!-- {"label":"§ 126","id":"NOR40271183","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **2. Abschnitt**
 **Schlussbestimmungen**
@@ -1450,12 +1447,13 @@ sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzusch
 (17) § 20 Abs. 1 Z 12 und 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2023 tritt mit 1. September 2023 in Kraft.
 (18) § 19 Abs. 1 Z 3, § 22 Z 6 und 7, § 55 Abs. 1 Z 1, § 61 Abs. 4, § 62 Abs. 2 Z 1 und Abs. 3 sowie § 109 Abs. 6 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (19) Die Mitglieder des Disziplinarrats, die vor Inkrafttreten der Novelle BGBl. I Nr. 195/2023 bestellt worden sind, behalten für die laufende Funktionsperiode ihre Funktion.
+(20) Das Inhaltsverzeichnis, § 4 samt Überschrift, § 5 Abs. 1 und 2 und § 110 Abs. 1 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40097463","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 127","id":"NOR40271184","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Vollziehung**
-§ 127. Mit der Vollziehung dieses Bundesgesetzes ist der/die Bundesminister/Bundesministerin für Gesundheit und Frauen, hinsichtlich § 62 Abs. 3 letzter Satz, § 66 Abs. 2 und § 119 Abs. 8 Z 1 im Einvernehmen mit dem/der Bundesminister/Bundesministerin für Justiz, betraut.
+§ 127. Mit der Vollziehung dieses Bundesgesetzes ist der/die Bundesminister/Bundesministerin für Gesundheit und Frauen, hinsichtlich § 119 Abs. 8 Z 1 im Einvernehmen mit dem/der Bundesminister/Bundesministerin für Justiz, betraut.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40095694","since":"2007-12-29"} -->
