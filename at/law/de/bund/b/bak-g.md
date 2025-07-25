@@ -204,7 +204,7 @@ Darüber hinaus hat der Bundesminister für Inneres ein Beiratsmitglied vorzeiti
 § 12. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise. Bei der Anwendung der Bezeichnungen auf bestimmte natürliche Personen ist die geschlechtsspezifische Form zu verwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40254814","since":"2024-01-22","amended_by":"BGBl. I Nr. 107/2023"} -->
+<!-- {"label":"§ 13","id":"NOR40271229","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
 § 13. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2010 in Kraft.
@@ -215,6 +215,7 @@ Darüber hinaus hat der Bundesminister für Inneres ein Beiratsmitglied vorzeiti
 (6) § 4 Abs. 1 Z 9a und 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2019 treten mit 28. Dezember 2019 in Kraft.
 (7) §§ 1, 8 Abs. 1 und 9 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2023 treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
 (8) § 1, § 2 Abs. 1 und 2 sowie Abs. 5 bis 12, § 4 Abs. 1 Z 9a und 13 sowie Abs. 3 bis 5, § 4a samt Überschrift, § 5, § 6, § 7, § 8 Abs. 4, die §§ 9a bis 9d samt Überschriften, § 12, § 15 samt Überschrift und § 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2023 treten sechs Monate nach dem Tag der Kundmachung in Kraft.
+(9) § 4 Abs. 1 Z 8a, § 9 Abs. 2 und 3 und § 9c Abs. 1 und 3 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40108479","since":"2010-01-01"} -->
