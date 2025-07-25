@@ -1244,7 +1244,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 25 000 E
 § 92. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40225558","since":"2020-07-25","amended_by":"BGBl. I Nr. 87/2020"} -->
+<!-- {"label":"§ 93","id":"NOR40271393","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 93. (1) Das 4. Hauptstück und die §§ 55 und 80 dieses Bundesgesetzes treten mit 30. Juni 2012, die übrigen Bestimmungen treten mit 1. Oktober 2011 in Kraft.
@@ -1261,6 +1261,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 25 000 E
 (12) § 1 Abs. 1 Z 6 und Z 11 sowie § 84 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015 treten mit 1. Mai 2016 in Kraft.
 (13) § 83 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
 (14) § 79 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2020 tritt mit Ablauf des Tages der Freigabe zur Abfrage im Bundesgesetzblatt in Kraft; zugleich treten der 4. Abschnitt des 3. Hauptstücks § 79 Abs. 1 Z 25 und 26 sowie § 87 Abs. 6 außer Kraft. § 79 Abs. 1 Z 25 und 26 und Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 sind auf vor diesem Zeitpunkt begangene strafbare Handlungen mit der Maßgabe weiter anwendbar, dass sich die Strafhöhen nach § 25 InvKG richten
+(15) § 78 Abs. 7 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR40128053","since":"2011-10-01"} -->
