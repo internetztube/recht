@@ -1146,7 +1146,7 @@ macht sich, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Ge
 § 92. Soweit dieses Bundesgesetz auf andere Bundesgesetze verweist, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden. Soweit dieses Bundesgesetz auf Rechtsakte der Europäischen Union verweist, sind diese in ihrer zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes geltenden Fassung anzuwenden.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40260637","since":"2024-05-22","amended_by":"BGBl. I Nr. 53/2024"} -->
+<!-- {"label":"§ 93","id":"NOR40271106","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 93. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2024 in Kraft. Gleichzeitig tritt das Tierarzneimittelkontrollgesetz – TAKG, BGBl. I Nr. 28/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018, außer Kraft.
@@ -1175,8 +1175,9 @@ macht sich, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Ge
 - 16. Bundesgesetz über Suchtgifte, psychotrope Stoffe und Drogenausgangsstoffe (Suchtmittelgesetz – SMG), BGBl. I Nr. 112/1997,
 - 17. Bundesgesetz über die Besteuerung der Umsätze (Umsatzsteuergesetz 1994 – UStG 1994), BGBl. Nr. 663/1994,
 - 18. Bundesgesetz über die Prüfung der Umweltverträglichkeit (Umweltverträglichkeitsprüfungsgesetz 2000 – UVPG 2000), BGBl. Nr. 697/1993.
-(9) Das Inhaltsverzeichnis, § 3 Abs. 1 Z 4, § 10, § 22 Abs. 1, § 38 Abs. 4, die Überschrift zu § 54, § 61 Abs. 6 und die Überschrift zu § 88 in der Fassung des Bundesgesetzes BGBl. I Nr. 194/2023 treten an dem der Kundmachung des Tierarzneimittelgesetzes, BGBl. I Nr. 186/2023, folgenden Tag, frühestens aber am 2. Jänner 2024, in Kraft. § 64 (Anm.: von Novelle nicht betroffen) in der Fassung des Bundesgesetzes BGBl. I Nr. 1942023 (Anm.: BGBl. I Nr. 194/2023) tritt mit 1. Juli 2024 in Kraft.
-(9) § 59 Abs. 1, in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2024 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. § 23 Abs. 1, § 62, § 64 und § 79 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2024 treten mit 1. Juli 2024 in Kraft.
+(9) Das Inhaltsverzeichnis, § 3 Abs. 1 Z 4, § 10, § 22 Abs. 1, § 38 Abs. 4, die Überschrift zu § 54, § 61 Abs. 6 und die Überschrift zu § 88 in der Fassung des Bundesgesetzes BGBl. I Nr. 194/2023 treten an dem der Kundmachung des Tierarzneimittelgesetzes, BGBl. I Nr. 186/2023, folgenden Tag, frühestens aber am 2. Jänner 2024, in Kraft.
+(10) § 59 Abs. 1, in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2024 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. § 23 Abs. 1, § 62, § 64 und § 79 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2024 treten mit 1. Juli 2024 in Kraft.
+(11) Das Inhaltsverzeichnis und § 84 samt Überschrift in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR40258855","since":"2024-01-01"} -->
