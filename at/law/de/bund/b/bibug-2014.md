@@ -1042,6 +1042,11 @@ Anm. 1: Z 30 der Novelle BGBl. I Nr. 66/2020 lautet: „§ 63 Abs. 5 2. Satz wir
 
 § 67j. § 43 in der Fassung des Bundesgesetzes BGBl I Nr. 150/2024 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
+## § 67k
+<!-- {"label":"§ 67k","id":"NOR40271434","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+
+§ 67k. § 64 samt Überschrift in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
+
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40245376","since":"2022-07-20","amended_by":"BGBl. I Nr. 113/2022"} -->
 
