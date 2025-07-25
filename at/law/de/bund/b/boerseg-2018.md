@@ -13,7 +13,7 @@ language_status: "official"
 # Börsegesetz 2018
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40203492","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40270462","since":"2025-07-25","amended_by":"BGBl. I Nr. 48/2025"} -->
 
 **1. Hauptstück**
 **Marktinfrastruktur**
@@ -32,7 +32,7 @@ language_status: "official"
   - a) Aktien des Emittenten in eigenem Namen und für eigene Rechnung,
   - b) Aktien des Emittenten in eigenem Namen, aber im Auftrag einer anderen natürlichen oder juristischen Person,
   - c) Zertifikate, wobei der Inhaber des Zertifikats als Aktionär der zugrunde liegenden, durch das Zertifikat vertretenen Aktien gilt.
-- 10. multilaterales Handelssystem (MTF): ein multilaterales Handelssystem .
+- 10. multilaterales Handelssystem (MTF): ein multilaterales Handelssystem gemäß § 1 Z 24 WAG 2018.
 - 11. organisiertes Handelssystem (OTF): ein organisiertes Handelssystem gemäß § 1 Z 25 WAG 2018.
 - 12. Handelsplatz: ein Handelsplatz gemäß § 1 Z 26 WAG 2018.
 - 13. Wertpapiere: übertragbare Wertpapiere gemäß § 1 Z 5 WAG 2018 mit Ausnahme von Geldmarktinstrumenten gemäß § 1 Z 6 WAG 2018.
@@ -47,7 +47,7 @@ die Begriffsbestimmung „Herkunftsmitgliedstaat“ gilt für Schuldtitel, die a
 - 15. Aufnahmemitgliedstaat: ein Mitgliedstaat, in dem Wertpapiere zum Handel an einem geregelten Markt zugelassen sind, sofern es sich dabei nicht um den Herkunftsmitgliedstaat handelt.
 - 16. Market Maker: eine Person, die an den Finanzmärkten dauerhaft ihre Bereitschaft anzeigt, durch den An- und Verkauf von Finanzinstrumenten unter Einsatz des eigenen Kapitals zu von ihr festgestellten Kursen Handel für eigene Rechnung zu betreiben.
 - 17. Marktbetreiber: wer einen geregelten Markt leitet und verwaltet einschließlich eines österreichischen Börseunternehmens, das eine Wertpapierbörse betreibt; ein Marktbetreiber kann der geregelte Markt selbst sein.
-- 18. Börseunternehmen: ein Maktbetreiber gemäß Z 17 oder der Betreiber einer allgemeinen Warenbörse.
+- 18. Börseunternehmen: ein Marktbetreiber gemäß Z 17 oder der Betreiber einer allgemeinen Warenbörse.
 - 19. Börsemitglieder: Personen, die gemäß § 29 Zugang zu geregelten Märkten oder MTF haben.
 - 20. Börsebesucher: diejenigen physischen Personen, die zur Erteilung von Aufträgen und zum Abschluss von Geschäften für Börsemitglieder an der Börse oder im Handelssystem berechtigt und vom Börseunternehmen als Börsebesucher zugelassen sind.
 - 21. Betreiber: eine Person im Sinne der Richtlinie 2003/87/EG über ein System für den Handel mit Treibhausgasemissionszertifikaten in der Gemeinschaft und zur Änderung der Richtlinie 96/61/EG, ABl. Nr. L 275 vom 25.10.2003 S. 32, zuletzt geändert durch den Beschluss (EU) 2015/1814, ABl. Nr. L 264 vom 09.10.2015 S. 1.
@@ -233,16 +233,16 @@ Anm. 1: Art. 2 Z 4 der Novelle BGBl. I Nr. 98/2021 lautet: „In § 5 Abs. 2, 3 
 § 16. Das Börseunternehmen, alle Börsemitglieder und –besucher sind verpflichtet, die im Geschäftsverkehr verwendeten Uhren, die sie benutzen, um das Datum und die Uhrzeit von Ereignissen aufzuzeichnen, die gemeldet werden müssen, zu synchronisieren.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40195539","since":"2018-01-03"} -->
+<!-- {"label":"§ 17","id":"NOR40270465","since":"2025-07-25","amended_by":"BGBl. I Nr. 48/2025"} -->
 
 **Aussetzung des Handels und Ausschluss von Finanzinstrumenten zum Handel am geregelten Markt**
-§ 17. (1) Das Börseunternehmen hat unbeschadet des § 93 Abs. 2 Z 7 den Handel mit einem Finanzinstrument, das den Regeln des geregelten Marktes nicht mehr entspricht, auszusetzen, sofern eine solche Maßnahme nicht den Anlegerinteressen oder dem Interesse am ordnungsgemäßen Funktionieren des Marktes entgegensteht.
-(2) Das Börseunternehmen, das den Handel mit einem Finanzinstrument aussetzt oder dieses vom Handel gemäß Abs. 1 ausschließt, hat ebenfalls den Handel mit Derivaten gemäß § 1 Z 7 lit. d bis k WAG 2018, die mit diesem Finanzinstrument verbunden sind oder sich darauf beziehen, auszusetzen oder sie vom Handel auszuschließen, wenn dies zur Verwirklichung der Ziele der Aussetzung des Handels mit dem zugrundeliegenden Finanzinstrument oder dessen Ausschlusses vom Handel erforderlich ist. Das Börseunternehmen hat seine Entscheidung über die Aussetzung des Handels mit dem Finanzinstrument oder mit entsprechenden Derivaten oder deren Ausschluss vom Handel zu veröffentlichen und die einschlägigen Entscheidungen dafür der FMA zu übermitteln.
-(3) Die FMA hat, sofern die Aussetzung oder der Ausschluss gemäß Abs. 1 in ihrem Zuständigkeitsbereich veranlasst wurde, vorzusehen, dass andere inländische geregelte Märkte, MTF, OTF und systematische Internalisierer, die mit demselben Finanzinstrument oder mit Derivaten gemäß § 1 Z 7 lit. d bis k WAG 2018 handeln, die mit dem betreffenden Finanzinstrument verbunden sind oder sich darauf beziehen, den Handel mit diesem Finanzinstrument oder diesen Derivaten ebenfalls aussetzen oder sie vom Handel ausschließen, sofern die Aussetzung oder der Ausschluss gemäß Abs. 1 durch einen mutmaßlichen Marktmissbrauch, ein Übernahmeangebot oder die Nichtveröffentlichung von Insider-Informationen über den Emittenten oder das Finanzinstrument unter Verstoß gegen die Art. 7 und 17 der Verordnung (EU) Nr. 596/2014 bedingt ist, außer in den Fällen, in denen durch eine solche Aussetzung oder einen solchen Ausschluss die Anlegerinteressen oder das ordnungsgemäße Funktionieren des Marktes erheblich geschädigt werden könnten.
-(4) Setzt das Börseunternehmen den Handel mit einem Finanzinstrument oder mit Derivaten gemäß § 1 Z 7 lit. d bis k WAG 2018, die mit diesem Finanzinstrument verbunden sind oder sich darauf beziehen aus, hat es seine Entscheidung in einem der Öffentlichkeit zugänglichen Medium zu veröffentlichen und die FMA von der Aussetzung zu verständigen; dabei hat das Börseunternehmen alle einschlägigen Informationen an die FMA zu übermitteln. Zusätzlich kann das Börseunternehmen die Betreiber anderer geregelter Märkte direkt von der Aussetzung vom Handel des betreffenden Finanzinstruments oder von Derivaten gemäß § 1 Z 7 lit. d bis k WAG 2018, die mit diesem Finanzinstrument verbunden sind oder sich darauf beziehen, unterrichten. Die FMA hat ESMA und die zuständigen Behörden der anderen Mitgliedstaaten über die Aussetzung des Handels zu informieren.
-(5) Die FMA hat, sofern das Börseunternehmen nicht von sich aus gemäß Abs. 1 vorgeht, die Aussetzung des Handels für ein Finanzinstrument oder von Derivaten gemäß § 1 Z 7 lit. d bis k WAG 2018, die mit diesem Finanzinstrument verbunden sind oder sich darauf beziehen, an einem oder mehreren geregelten Märkten anzuordnen, wenn dies im Interesse eines ordnungsgemäß funktionierenden Marktes notwendig ist und Anlegerinteressen dem nicht entgegenstehen. Dabei hat die FMA ihre Entscheidung unverzüglich zu veröffentlichen und ESMA und die zuständigen Behörden der anderen Mitgliedstaaten darüber zu informieren. Falls die FMA entscheidet, den Handel mit dem Finanzinstrument oder den Derivaten gemäß § 1 Z 7 lit. d bis k WAG 2018, die mit diesem Finanzinstrument verbunden sind oder sich darauf beziehen, nicht auszusetzen oder diese nicht vom Handel auszuschließen, hat sie ihre Entscheidung zu erläutern.
-(6) Erhält die FMA von einer zuständigen Behörde eines anderen Mitgliedstaates Informationen, die zur Aussetzung eines Finanzinstruments oder von Derivaten gemäß § 1 Z 7 lit. d bis k WAG 2018, die mit diesem Finanzinstrument verbunden sind oder sich darauf beziehen, vom Amtlichen Handel oder einem sonstigen inländischen geregelten Markt oder eines systematischen Internalisierers oder vom Handel innerhalb eines MTF oder eines OTF, das vom Börseunternehmen betrieben wird, führen können, so hat die FMA das Börseunternehmen darüber unverzüglich zu informieren. Das Börseunternehmen hat in der Folge die FMA über eine Aussetzung des betreffenden Finanzinstruments oder von Derivaten gemäß Anhang I Abschnitt C Nummern 4 bis 10 der Richtlinie 2014/65/EU, die mit diesem Finanzinstrument verbunden sind oder sich darauf beziehen zu verständigen.
-(7) Abs. 1 bis 6 gelten ebenfalls, wenn die Aussetzung des Handels mit einem Finanzinstrument oder mit Derivaten gemäß § 1 Z 7 lit. d bis k WAG 2018, die mit diesem Finanzinstrument verbunden sind oder sich darauf beziehen, aufgehoben wird.
+§ 17. (1) Das Börseunternehmen hat unbeschadet des § 93 Abs. 2 Z 7 und Z 12 den Handel mit einem Finanzinstrument, das den Regeln des geregelten Marktes nicht mehr entspricht, auszusetzen, sofern eine solche Maßnahme nicht den Anlegerinteressen oder dem Interesse am ordnungsgemäßen Funktionieren des Marktes entgegensteht.
+(2) Das Börseunternehmen, das den Handel mit einem Finanzinstrument aussetzt oder dieses vom Handel gemäß Abs. 1 ausschließt, hat ebenfalls den Handel mit Derivaten gemäß § 1 Z 7 lit. d bis j WAG 2018, die mit diesem Finanzinstrument verbunden sind oder sich darauf beziehen, auszusetzen oder sie vom Handel auszuschließen, wenn dies zur Verwirklichung der Ziele der Aussetzung des Handels mit dem zugrundeliegenden Finanzinstrument oder dessen Ausschlusses vom Handel erforderlich ist. Das Börseunternehmen hat seine Entscheidung über die Aussetzung des Handels mit dem Finanzinstrument oder mit entsprechenden Derivaten oder deren Ausschluss vom Handel zu veröffentlichen und die einschlägigen Entscheidungen dafür der FMA zu übermitteln.
+(3) Die FMA hat, sofern die Aussetzung oder der Ausschluss gemäß Abs. 1 in ihrem Zuständigkeitsbereich veranlasst wurde, vorzusehen, dass andere inländische geregelte Märkte, MTF, OTF und systematische Internalisierer, die mit demselben Finanzinstrument oder mit Derivaten gemäß § 1 Z 7 lit. d bis j WAG 2018 handeln, die mit dem betreffenden Finanzinstrument verbunden sind oder sich darauf beziehen, den Handel mit diesem Finanzinstrument oder diesen Derivaten ebenfalls aussetzen oder sie vom Handel ausschließen, sofern die Aussetzung oder der Ausschluss gemäß Abs. 1 durch einen mutmaßlichen Marktmissbrauch, ein Übernahmeangebot oder die Nichtveröffentlichung von Insider-Informationen über den Emittenten oder das Finanzinstrument unter Verstoß gegen die Art. 7 und 17 der Verordnung (EU) Nr. 596/2014 bedingt ist, außer in den Fällen, in denen durch eine solche Aussetzung oder einen solchen Ausschluss die Anlegerinteressen oder das ordnungsgemäße Funktionieren des Marktes erheblich geschädigt werden könnten.
+(4) Setzt das Börseunternehmen den Handel mit einem Finanzinstrument oder mit Derivaten gemäß § 1 Z 7 lit. d bis j WAG 2018, die mit diesem Finanzinstrument verbunden sind oder sich darauf beziehen aus, hat es seine Entscheidung in einem der Öffentlichkeit zugänglichen Medium zu veröffentlichen und die FMA von der Aussetzung zu verständigen; dabei hat das Börseunternehmen alle einschlägigen Informationen an die FMA zu übermitteln. Zusätzlich kann das Börseunternehmen die Betreiber anderer geregelter Märkte direkt von der Aussetzung vom Handel des betreffenden Finanzinstruments oder von Derivaten gemäß § 1 Z 7 lit. d bis j WAG 2018, die mit diesem Finanzinstrument verbunden sind oder sich darauf beziehen, unterrichten. Die FMA hat ESMA und die zuständigen Behörden der anderen Mitgliedstaaten über die Aussetzung des Handels zu informieren.
+(5) Die FMA hat, sofern das Börseunternehmen nicht von sich aus gemäß Abs. 1 vorgeht, die Aussetzung des Handels für ein Finanzinstrument oder von Derivaten gemäß § 1 Z 7 lit. d bis j WAG 2018, die mit diesem Finanzinstrument verbunden sind oder sich darauf beziehen, an einem oder mehreren geregelten Märkten anzuordnen, wenn dies im Interesse eines ordnungsgemäß funktionierenden Marktes notwendig ist und Anlegerinteressen dem nicht entgegenstehen. Dabei hat die FMA ihre Entscheidung unverzüglich zu veröffentlichen und ESMA und die zuständigen Behörden der anderen Mitgliedstaaten darüber zu informieren. Falls die FMA entscheidet, den Handel mit dem Finanzinstrument oder den Derivaten gemäß § 1 Z 7 lit. d bis j WAG 2018, die mit diesem Finanzinstrument verbunden sind oder sich darauf beziehen, nicht auszusetzen oder diese nicht vom Handel auszuschließen, hat sie ihre Entscheidung zu erläutern.
+(6) Erhält die FMA von einer zuständigen Behörde eines anderen Mitgliedstaates Informationen, die zur Aussetzung eines Finanzinstruments oder von Derivaten gemäß § 1 Z 7 lit. d bis j WAG 2018, die mit diesem Finanzinstrument verbunden sind oder sich darauf beziehen, vom Amtlichen Handel oder einem sonstigen inländischen geregelten Markt oder eines systematischen Internalisierers oder vom Handel innerhalb eines MTF oder eines OTF, das vom Börseunternehmen betrieben wird, führen können, so hat die FMA das Börseunternehmen darüber unverzüglich zu informieren. Das Börseunternehmen hat in der Folge die FMA über eine Aussetzung des betreffenden Finanzinstruments oder von Derivaten gemäß Anhang I Abschnitt C Nummern 4 bis 10 der Richtlinie 2014/65/EU, die mit diesem Finanzinstrument verbunden sind oder sich darauf beziehen zu verständigen.
+(7) Abs. 1 bis 6 gelten ebenfalls, wenn die Aussetzung des Handels mit einem Finanzinstrument oder mit Derivaten gemäß § 1 Z 7 lit. d bis j WAG 2018, die mit diesem Finanzinstrument verbunden sind oder sich darauf beziehen, aufgehoben wird.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40244319","since":"2022-06-09","amended_by":"BGBl. I Nr. 69/2022"} -->
@@ -325,7 +325,7 @@ mindestens einmal täglich eine vollständige Aufschlüsselung ihrer Positionen 
 (3) Die Börseunternehmen haben der FMA, jedoch bei allgemeinen Warenbörsen der Bundesministerin für Digitalisierung und Wirtschaftsstandort, unverzüglich jede Änderung in der Person eines Geschäftsleiters sowie jede sonstige Änderung der für die Konzessionserteilung gemäß § 4 maßgeblichen Umstände schriftlich anzuzeigen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40195544","since":"2018-01-03"} -->
+<!-- {"label":"§ 22","id":"NOR40270470","since":"2025-07-25","amended_by":"BGBl. I Nr. 48/2025"} -->
 
 **Auslagerung von Aufgaben**
 § 22. (1) Das Börseunternehmen darf nur dann die Wahrnehmung einer oder mehrerer Aufgaben an Dritte (Dienstleister) auslagern, wenn folgende Voraussetzungen erfüllt werden;
@@ -335,7 +335,7 @@ mindestens einmal täglich eine vollständige Aufschlüsselung ihrer Positionen 
 - 4. das Verhältnis und die Pflichten des Börseunternehmens gegenüber den Börsemitgliedern, den Börsebesuchern und den Emittenten müssen unverändert bleiben;
 - 5. die Auslagerung darf die Wirksamkeit der Beaufsichtigung des Börseunternehmens und des Börsehandels in keiner Weise beeinträchtigen;
 - 6. unter Berücksichtigung der Art der auszulagernden Aufgabe muss der Dritte über die entsprechende Qualifikation verfügen und in der Lage sein, die betreffende Aufgabe wahrzunehmen;
-- 7. es muss sichergestellt sein, dass das Börseunternehmen den Dritten jederzeit wirksam überwachen kann, jederzeit weitere Anweisungen erteilen kann und die Auslagerung jederzeit mit sofortiger Wirkung beenden kann;
+- 7. es muss sichergestellt sein, dass das Börseunternehmen den Dritten jederzeit wirksam überwachen kann, jederzeit weitere Anweisungen erteilen kann und die Auslagerung jederzeit beenden kann und zwar gegebenenfalls mit sofortiger Wirkung, wenn dadurch die Kontinuität und Qualität des Börsebetriebs nicht beeinträchtigt wird;
 - 8. es müssen angemessene Vorkehrungen getroffen sein, um unnötige zusätzliche Geschäftsrisiken zu vermeiden.
 Sofern das Börseunternehmen und der Dritte demselben Konzern angehören, kann berücksichtigt werden, in welchem Umfang das Börseunternehmen den Dritten kontrolliert oder sein Handeln beeinflussen kann.
 (2) Die Übertragung von Aufgaben an Dritte im Sinne des Abs. 1 führt zu keiner Einschränkung der Verantwortlichkeit des Börseunternehmens gegenüber Behörden.
@@ -564,13 +564,13 @@ Die Regelung der in Z 2 und 3 genannten Voraussetzungen kann unterbleiben oder e
 (10) Das Börseunternehmen hat einen Widerruf der Zulassung unverzüglich auf seiner Internetseite zu veröffentlichen und dabei unter Berücksichtigung der Interessen des Emittenten und der Anleger den Zeitpunkt festzulegen, zu dem der Widerruf wirksam wird. Der Zeitraum zwischen der Veröffentlichung und dem Wirksamwerden des Widerrufs darf nicht weniger als drei und nicht mehr als zwölf Monate betragen. Die Veröffentlichung des Widerrufs der Zulassung ist unverzüglich auch vom Emittenten auf seiner Internetseite vorzunehmen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40216206","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 39","id":"NOR40270471","since":"2025-07-25","amended_by":"BGBl. I Nr. 48/2025"} -->
 
 **Allgemeine Zulassungsvoraussetzungen zum geregelten Markt**
 § 39. (1) Der Handel mit Finanzinstrumenten an einem geregelten Markt bedarf der Zulassung durch das Börseunternehmen. Die Zulassung ist zu erteilen, wenn die Finanzinstrumente fair, ordnungsgemäß und effizient gehandelt werden können und – im Falle übertragbarer Wertpapiere – frei handelbar sind. Wird die Zulassung zum Amtlichen Handel beantragt, sind auch die Voraussetzungen gemäß §§ 40 und 41 zu erfüllen.
-(2) Bei der Beurteilung, ob übertragbare Wertpapiere gemäß § 1 Z 5 WAG 2018 oder Investmentfondsanteile gemäß § 3 Abs. 2 Z 30 des Investmentfondsgesetzes 2011 – InvFG 2011, BGBl. I Nr. 77/2011 fair, ordnungsgemäß und effizient handelbar sind, hat das Börseunternehmen die Art. 35 Abs. 4 und 6 oder Art. 36 Abs. 1, 3 und 4 der Verordnung (EG) Nr. 1287/2006 zu berücksichtigen.
-(3) Ein übertragbares Wertpapier gilt dann als frei handelbar, wenn die Anforderungen gemäß Art. 35 Abs. 1 bis 3 oder Abs. 5 der Verordnung (EG) Nr. 1287/2006 erfüllt sind.
-(4) Bei der Zulassung von Derivaten gemäß § 1 Z 7 lit. d bis j WAG 2018 zum Handel ist Art. 37 der Verordnung (EG) Nr. 1287/2006 anzuwenden.
+(2) Bei der Beurteilung, ob übertragbare Wertpapiere gemäß § 1 Z 5 WAG 2018 oder Investmentfondsanteile gemäß § 3 Abs. 2 Z 30 des Investmentfondsgesetzes 2011 – InvFG 2011, BGBl. I Nr. 77/2011 fair, ordnungsgemäß und effizient handelbar sind, hat das Börseunternehmen die Art. 2 oder 4 der delegierten Verordnung (EU) 2017/568 zu berücksichtigen.
+(3) Ein übertragbares Wertpapier gilt dann als frei handelbar, wenn die Anforderungen gemäß Art. 1 oder 3 der delegierten Verordnung (EU) 2017/568 erfüllt sind.
+(4) Bei der Zulassung von Derivaten gemäß § 1 Z 7 lit. d bis j WAG 2018 zum Handel ist Art. 5 der delegierten Verordnung (EU) 2017/568 anzuwenden.
 (5) Übertragbare Wertpapiere können auch ohne Zustimmung des Emittenten vom Börseunternehmen zum Handel an einem geregelten Markt zugelassen werden, wenn diese Wertpapiere bereits an einem der folgenden geregelten Märkte zum Handel zugelassen sind:
 - 1. an einer Wertpapierbörse;
 - 2. an einem geregelten Markt in einem anderen Mitgliedstaat oder
@@ -964,7 +964,7 @@ Bei dem System, bei dem gegenläufige Kundenaufträge eingehen, können die Betr
 (3) Die Betreiber eines OTF haben Vorkehrungen zu treffen, um sicherzustellen, dass die Definition der „Zusammenführung sich deckender Kundenaufträge“ in § 1 Z 23 erfüllt wird.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40195602","since":"2018-01-03"} -->
+<!-- {"label":"§ 80","id":"NOR40270473","since":"2025-07-25","amended_by":"BGBl. I Nr. 48/2025"} -->
 
 **2. Unterabschnitt**
 **Überwachung (MTF, OTF)**
@@ -979,7 +979,7 @@ Bei dem System, bei dem gegenläufige Kundenaufträge eingehen, können die Betr
 zu erkennen;
 - 2. die Ressourcen einzusetzen, die notwendig sind, um sicherzustellen, dass eine solche Überwachung effektiv ist.
 (3) Der Betreiber eines MTF oder OTF kann von einem Emittenten oder bei einer Einbeziehung in den Handel ohne Zustimmung des Emittenten von demjenigen, der die Einbeziehung in den Handel beantragt hat, die Übermittlung aller erforderlicher Referenzdaten in Bezug auf dessen Finanzinstrumente verlangen, soweit dies zur Erfüllung der Anforderungen nach Art. 27 der Verordnung (EU) Nr. 600/2014 und Art. 4 der Verordnung (EU) Nr. 596/2014 erforderlich ist. Unter denselben Bedingungen kann ein systematischer Internalisierer gemäß § 1 Z 28 WAG 2018 die Übermittlung von Referenzdaten verlangen.
-(4) Bei Verdacht auf Vorliegen von marktstörenden Handelsbedingungen, von Verhaltensweisen, die auf nach der Verordnung (EU) Nr. 596/2014 verbotene Tätigkeiten hindeuten, bei Systemstörungen in Bezug auf ein Finanzinstrument oder der Verletzung von anderen in die Zuständikeit der FMA fallenden Vorschriften haben die Betreiber eines MTF oder OTF der FMA unverzüglich zu informieren.
+(4) Bei Verdacht auf Vorliegen von marktstörenden Handelsbedingungen, von Verhaltensweisen, die auf nach der Verordnung (EU) Nr. 596/2014 verbotene Tätigkeiten hindeuten, bei Systemstörungen in Bezug auf ein Finanzinstrument oder der Verletzung von anderen in die Zuständigkeit der FMA fallenden Vorschriften haben die Betreiber eines MTF oder OTF der FMA unverzüglich zu informieren.
 (5) Die FMA hat die einschlägigen Informationen im Sinne von Abs. 3 an die ESMA und die zuständigen Behörden der anderen Mitgliedstaaten zu übermitteln. Sofern es sich dabei um Informationen handelt, die auf verbotene Tätigkeiten gemäß der Verordnung (EU) Nr. 596/2014 hindeuten, muss die FMA vom Bestehen des Verdachts auf eine solche Tätigkeit überzeugt sein, bevor sie ESMA und die zuständigen Behörden der anderen Mitgliedstaaten davon in Kenntnis setzt.
 (6) Die Betreiber eines MTF oder OTF haben der FMA die einschlägigen Informationen gemäß Abs. 4 und 5 unverzüglich zu übermitteln und sie bei Ermittlungen wegen Marktmissbrauchs innerhalb oder über ihre Systeme und dessen Verfolgung in vollem Umfang zu unterstützen.
 (7) Die FMA kann, wenn dies für die Aufrechterhaltung des ordnungsgemäßen Funktionierens eines MTF nötig ist, den Betreibern eines MTF die Nutzung einer zentralen Gegenpartei, einer Clearingstelle oder eines Abrechnungssystems in einem anderen Mitgliedstaat untersagen. Die Nutzung eines solchen Abrechnungssystems kann insbesondere untersagt werden, wenn
@@ -988,17 +988,17 @@ zu erkennen;
 (8) Abs. 7 lässt das Recht der Zuständigkeit der Oesterreichischen Nationalbank (OeNB) als Aufsichtsorgan von Zahlungssystemen gemäß § 44a des Nationalbankgesetzes 1984 – NBG, BGBl. I Nr. 50/1984, unberührt. Die FMA hat die von der OeNB bereits ausgeübte Aufsicht zu berücksichtigen, um unnötige Doppelkontrollen zu vermeiden.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40195603","since":"2018-01-03"} -->
+<!-- {"label":"§ 81","id":"NOR40270474","since":"2025-07-25","amended_by":"BGBl. I Nr. 48/2025"} -->
 
 **Aussetzung des Handels und Ausschluss von Finanzinstrumenten vom Handel an einem MTF oder einem OTF**
-§ 81. (1) Betreiber eines MTF oder OTF haben unbeschadet des § 93 Abs. 2 Z 7 und Z 12 den Handel mit einem Finanzinstrument, das den Regeln des MTF oder OTF gemäß §§ 75 bis 79 nicht mehr entspricht, aussetzen oder dieses Instrument vom Handel ausschließen, sofern eine solche Maßnahme nicht den Anlegerinteressen wegen der Gefahr einer erheblichen Schädigung oder dem Interesse am ordnungsgemäßen Funktionieren des Marktes wegen der Gefahr einer erheblichen Störung entgegensteht.
-(2) Der Betreiber eines MTF oder OTF, der den Handel mit einem Finanzinstrument aussetzt oder dieses vom Handel gemäß Abs. 1 ausschließt, hat ebenfalls den Handel mit Derivaten gemäß § 1 Z 7 lit. d bis k WAG 2018, die mit diesem Finanzinstrument verbunden sind oder sich darauf beziehen, auszusetzen, wenn dies zur Verwirklichung der Ziele der Aussetzung des Handels mit dem zugrundeliegenden Finanzinstrument oder dessen Ausschlusses vom Handel erforderlich ist.
+§ 81. (1) Betreiber eines MTF oder OTF haben unbeschadet des § 93 Abs. 2 Z 7 und Z 12 den Handel mit einem Finanzinstrument, das den Regeln des MTF oder OTF gemäß §§ 75 bis 79 nicht mehr entspricht, auszusetzen oder dieses Instrument vom Handel auszuschließen, sofern eine solche Maßnahme nicht den Anlegerinteressen wegen der Gefahr einer erheblichen Schädigung oder dem Interesse am ordnungsgemäßen Funktionieren des Marktes wegen der Gefahr einer erheblichen Störung entgegensteht.
+(2) Der Betreiber eines MTF oder OTF, der den Handel mit einem Finanzinstrument aussetzt oder dieses vom Handel gemäß Abs. 1 ausschließt, hat ebenfalls den Handel mit Derivaten gemäß § 1 Z 7 lit. d bis j WAG 2018, die mit diesem Finanzinstrument verbunden sind oder sich darauf beziehen, auszusetzen, wenn dies zur Verwirklichung der Ziele der Aussetzung des Handels mit dem zugrundeliegenden Finanzinstrument oder dessen Ausschlusses vom Handel erforderlich ist.
 (3) Der Betreiber eines MTF oder OTF, hat seine Entscheidung über die Aussetzung des Handels mit dem Finanzinstrument oder mit entsprechenden Derivaten oder deren Ausschluss vom Handel zu veröffentlichen und die einschlägigen Entscheidungen dafür der FMA zu übermitteln.
 (4) Die FMA hat vorzusehen, dass geregelte Märkte, andere MTF, andere OTF und systematische Internalisierer, die mit demselben Finanzinstrument oder mit Derivaten gemäß Anhang I Abschnitt C Nummern 4 bis 10 der Richtlinie 2014/65/EU handeln, die mit dem betreffenden Finanzinstrument verbunden sind oder sich darauf beziehen, den Handel mit diesem Finanzinstrument oder diesen Derivaten ebenfalls aussetzen oder sie vom Handel ausschließen, sofern die Aussetzung oder der Ausschluss durch einen mutmaßlichen Marktmissbrauch, ein Übernahmeangebot oder die Nichtveröffentlichung von Insider-Informationen über den Emittenten oder das Finanzinstrument unter Verstoß gegen die Artikel 7 und 17 der Verordnung (EU) Nr. 596/2014 bedingt ist, außer in den Fällen, in denen durch eine solche Aussetzung oder einen solchen Ausschluss die Anlegerinteressen oder das ordnungsgemäße Funktionieren des Marktes erheblich geschädigt werden könnten. Die FMA hat ihre Entscheidung unverzüglich zu veröffentlichen und diese ESMA und den zuständigen Behörden der anderen Mitgliedstaaten mitzuteilen.
 (5) Wenn die FMA die Meldung der zuständigen Behörde eines anderen Mitgliedstaates hinsichtlich der Aussetzung des Handels oder des Ausschlusses von Finanzinstrumenten vom Handel erhält, hat sie vorzusehen, dass der geregelte Markt, MTF, OTF und systematische Internalisierer, die mit demselben Finanzinstrument oder mit Derivaten gemäß Anhang I Abschnitt C Nummern 4 bis 10 der Richtlinie 2014/65/EU handeln, die mit dem betreffenden Finanzinstrument verbunden sind oder sich darauf beziehen, den Handel mit diesem Finanzinstrument oder diesen Derivaten ebenfalls aussetzen oder diese vom Handel ausschließen, sofern die Aussetzung oder der Ausschluss durch einen mutmaßlichen Marktmissbrauch, ein Übernahmeangebot oder die Nichtveröffentlichung von Insider-Informationen über den Emittenten oder das Finanzinstrument unter Verstoß gegen die Artikel 7 und 17 der Verordnung (EU) Nr. 596/2014 bedingt ist, außer in den Fällen, in denen durch eine solche Aussetzung oder einen solchen Ausschluss die Anlegerinteressen oder das ordnungsgemäße Funktionieren des Marktes erheblich geschädigt werden könnten.
-(6) Wenn die FMA entscheidet, den Handel mit dem Finanzinstrument oder den Derivaten gemäß § 1 Z 7 lit. d bis k WAG 2018, die mit diesem Finanzinstrument verbunden sind oder sich darauf beziehen, nicht auszusetzen oder diese nicht vom Handel auszuschließen, hat sie ESMA und die anderen zuständigen Behörden davon in Kenntnis zu setzen.
-(7) Die Meldepflichten gemäß Abs. 3 bis 6 gelten ebenfalls, wenn die Aussetzung des Handels mit einem Finanzinstrument oder mit Derivaten gemäß § 1 Z 7 lit. d bis k WAG 2018, die mit dem betreffenden Finanzinstrument verbunden sind oder sich darauf beziehen, aufgehoben wird.
-(8) Die Meldepflichten gemäß Abs. 3 bis 6 gelten auch für den Fall, dass die Entscheidung über die Aussetzung des Handels mit einem Finanzinstrument oder mit Derivaten gemäß § 1 Z 7 lit. d bis k WAG 2018, die mit dem betreffenden Finanzinstrument verbunden sind oder sich darauf beziehen, oder über deren Ausschluss oder Aussetzung vom Handel von der FMA gemäß § 93 Abs. 2 Z 7 und Z 12 getroffen wird.
+(6) Wenn die FMA entscheidet, den Handel mit dem Finanzinstrument oder den Derivaten gemäß § 1 Z 7 lit. d bis j WAG 2018, die mit diesem Finanzinstrument verbunden sind oder sich darauf beziehen, nicht auszusetzen oder diese nicht vom Handel auszuschließen, hat sie ESMA und die anderen zuständigen Behörden davon in Kenntnis zu setzen.
+(7) Die Meldepflichten gemäß Abs. 3 bis 6 gelten ebenfalls, wenn die Aussetzung des Handels mit einem Finanzinstrument oder mit Derivaten gemäß § 1 Z 7 lit. d bis j WAG 2018, die mit dem betreffenden Finanzinstrument verbunden sind oder sich darauf beziehen, aufgehoben wird.
+(8) Die Meldepflichten gemäß Abs. 3 bis 6 gelten auch für den Fall, dass die Entscheidung über die Aussetzung des Handels mit einem Finanzinstrument oder mit Derivaten gemäß § 1 Z 7 lit. d bis j WAG 2018, die mit dem betreffenden Finanzinstrument verbunden sind oder sich darauf beziehen, oder über deren Ausschluss oder Aussetzung vom Handel von der FMA gemäß § 93 Abs. 2 Z 7 und Z 12 getroffen wird.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40216210","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
@@ -1044,12 +1044,12 @@ zu erkennen;
 (5) Zur Aufsicht über jene Angelegenheiten der Wiener Börse, die keine sachliche Bindung an den Wertpapier- oder Warenhandel haben, ist die FMA im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort zuständig.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40243387","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
+<!-- {"label":"§ 93","id":"NOR40270476","since":"2025-07-25","amended_by":"BGBl. I Nr. 48/2025"} -->
 
 **Überwachungsbefugnisse der FMA**
 § 93. (1) Die FMA hat alle Untersuchungen durchzuführen und jene Maßnahmen zu ergreifen, die erforderlich sind,
 - 1. um die Ordnungsmäßigkeit und Fairness des Handels mit Instrumenten, die auf einem geregelten Markt eines Mitgliedstaates (§ 2 Z 5 BWG) zugelassen sind, beurteilen und sichern zu können;
-- 2. um im Hinblick auf die Einstellung von Geboten im Sinne von Art. 3 Z 5 der Verordnung (EU) Nr. 1031/2010 die Wahrung der Bestimmungen gemäß Art. 59 der Verordnung (EU) Nr. 1031/2010 zu gewährleisten;
+(Anm.: Z 2 aufgehoben durch Art. 1 Z 32, BGBl. I Nr. 48/2025)
 - 3. um anderen Verwaltungsbehörden, insbesondere dem Bundesminister für Finanzen, der Europäischen Kommission, ESMA und den zuständigen Behörden (Art. 4 Abs. 1 Nummer 40 der Verordnung (EU) Nr. 575/2013) anderer Mitgliedstaaten, die zur Erfüllung ihrer Aufgaben nach dem BWG und den für Kreditinstitute geltenden sonstigen Gesetzen (§ 69 Abs. 1 BWG) oder ihrer Aufgaben gemäß der Verordnung (EU) 600/2014 sowie den Richtlinien 2014/65/EU, und 2013/36/EU erforderlichen Informationen zu erteilen und um die Zusammenarbeit und den Informationsaustausch gemäß den §§ 101 bis 103 zu gewährleisten;
 (2) In ihrem Zuständigkeitsbereich (§ 92) ist die FMA unbeschadet der ihr aufgrund anderer bundesgesetzlicher Bestimmungen zustehenden Befugnisse berechtigt:
 - 1. in Bücher, Schriftstücke und Datenträger unabhängig von der technischen Ausgestaltung Einsicht zu nehmen und Kopien von ihnen zu erhalten;
@@ -1092,10 +1092,10 @@ zu erkennen;
 (2) Kostenpflichtige Wertpapierbörsen haben als Ersatz für die Aufwendungen aus der Aufsicht jeweils einen Pauschalbetrag von 300 000 Euro zu leisten, der von der FMA mit Bescheid vorzuschreiben ist und von den Kostenpflichtigen in vier gleichen Teilen jeweils bis spätestens 15. Jänner, April, Juli und Oktober des betreffenden Geschäftsjahres zu leisten ist. Die Vorschreibung einer Vorauszahlung gemäß § 19 Abs. 5 FMABG hat zu entfallen. Verbleibt im gemeinsamen Subrechnungskreis Marktinfrastruktur ein Fehlbetrag, so ist dieser gemäß § 19 Abs. 2 FMABG auf die einzelnen Rechnungskreise aufzuteilen; ein Überschuss ist einer Rückstellung zuzuführen, die im nächsten Geschäftsjahr aufzulösen und nur von den Kosten des Subrechnungskreises Marktinfrastruktur abzuziehen ist.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40243388","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
+<!-- {"label":"§ 95","id":"NOR40270477","since":"2025-07-25","amended_by":"BGBl. I Nr. 48/2025"} -->
 
 **Meldung von Verstößen**
-§ 95. (1) Wertpapierfirmen, Marktbetreiber, Datenbereitstellungsdienste, die nach dem aufgrund von Art. 2 Abs. 3 der Verordnung (EU) Nr. 600/2014 erlassenen delegierten Rechtsakt der Aufsicht der FMA unterliegen, Wertpapier- oder Nebendienstleistungen erbringende oder Anlagetätigkeiten ausübende Kreditinstitute sowie Zweigniederlassungen von Drittlandfirmen haben über angemessene Verfahren zu verfügen, die es ihren Mitarbeitern unter Wahrung der Vertraulichkeit ihrer Identität ermöglichen, betriebsinterne Verstöße gegen die Bestimmungen dieses Bundesgesetzes, gegen auf Grund dieser Bestimmungen erlassenen Verordnungen oder Bescheide, gegen die Bestimmungen der Verordnung (EU) Nr. 600/2014 oder gegen aufgrund dieser Verordnung oder der Richtlinie 2014/65/EU erlassenen delegierten Verordnung oder Bescheide an eine geeignete Stelle zu melden. Die Verfahren nach diesem Absatz müssen den Anforderungen des Abs. 3 Z 2 bis 4 entsprechen.
+§ 95. (1) Wertpapierfirmen, Marktbetreiber, Datenbereitstellungsdienste, die nach dem aufgrund von Art. 2 Abs. 3 der Verordnung (EU) Nr. 600/2014 erlassenen delegierten Rechtsakt der Aufsicht der FMA unterliegen, Wertpapier- oder Nebendienstleistungen erbringende oder Anlagetätigkeiten ausübende Kreditinstitute sowie Zweigniederlassungen von Drittlandfirmen haben über angemessene Verfahren zu verfügen, die es ihren Mitarbeitern unter Wahrung der Vertraulichkeit ihrer Identität ermöglichen, betriebsinterne Verstöße gegen die Bestimmungen dieses Bundesgesetzes, gegen auf Grund dieser Bestimmungen erlassenen Verordnungen oder Bescheide, gegen die Bestimmungen der Verordnung (EU) Nr. 600/2014 oder gegen aufgrund dieser Verordnung oder der Richtlinie 2014/65/EU erlassenen delegierten Verordnung oder Bescheide an eine geeignete Stelle zu melden. Die Verfahren nach diesem Absatz müssen den Anforderungen des Abs. 3 entsprechen.
 (2) Die FMA hat über wirksame Mechanismen zu verfügen, die dazu ermutigen, Verstöße oder den Verdacht eines Verstoßes gegen die Bestimmungen dieses Bundesgesetzes, gegen auf Grund dieser Bestimmungen erlassene Verordnungen oder Bescheide, gegen die Bestimmungen der Verordnung (EU) Nr. 600/2014 anzuzeigen.
 (3) Die in Abs. 2 angeführten Mechanismen umfassen zumindest
 - 1. spezielle Verfahren für den Empfang der Meldungen über Verstöße und deren Weiterverfolgung;
@@ -1192,13 +1192,13 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 
 hat auf alle mit diesen Geschäften verbundenen Vergütungen, wie insbesondere Provisionen, keinen Anspruch. Die Rechtsunwirksamkeit der mit diesen Geschäften verbundenen Vereinbarungen zieht nicht die Rechtsunwirksamkeit des ganzen Geschäfts nach sich. Entgegenstehende Vereinbarungen sowie mit diesen Geschäften verbundene Bürgschaften und Garantien sind rechtsunwirksam.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40243390","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
+<!-- {"label":"§ 106","id":"NOR40270478","since":"2025-07-25","amended_by":"BGBl. I Nr. 48/2025"} -->
 
 § 106. (1) Wer
 - 1. in Bezug auf den Börsehandel gegen eine Überwachungspflicht gemäß § 7 Abs. 1 und 2 oder eine Mitteilungspflicht gemäß § 7 Abs. 4 Satz 1,
-- 2. gegen die Handelsregeln gemäß§ 9 als Börsemitglied oder Börsebesucher gegen die Verpflichtung gemäß § 33 Z 1,
-- 3. gegen die Anforderungen in Bezug auf die Belastbarkeit der Handelssysteme und die Notfallvorkehrungen gemäß § 11,
-- 4. gegen die Anforderungen in Bezug auf die Durchführung des Algorithmischen Handels gemäß § 12,
+- 2. als Börsemitglied gegen die Handelsregeln gemäß § 9 oder als Börsebesucher gegen die Verpflichtung gemäß § 33 Z 1,
+- 3. gegen die Anforderungen in Bezug auf die Belastbarkeit der Handelssysteme und die Notfallvorkehrungen gemäß § 10,
+- 4. gegen die Anforderungen in Bezug auf die Durchführung des Algorithmischen Handels gemäß den §§ 11 und 12,
 - 5. gegen die Anforderungen in Bezug auf die Zurverfügungstellung eines direkten elektronischen Zugangs gemäß § 13,
 - 6. gegen die Verpflichtung zur Festlegung von Tick-Größen und in Bezug auf die Anforderungen an die Systeme für diese gemäß den §§ 14 und 15,
 - 7. gegen die Verpflichtung zur Synchronisierung der am geregelten Markt im Geschäftsverkehr verwendeten Uhren gemäß § 16,
@@ -1222,7 +1222,7 @@ hat auf alle mit diesen Geschäften verbundenen Vergütungen, wie insbesondere P
 - 25. gegen die Verpflichtung zur Synchronisierung der im Geschäftsverkehr an einem MTF oder OTF verwendeten Uhren gemäß § 76,
 - 26. gegen die Anforderungen zur Ausführung von Aufträgen auf einem MTF gemäß § 77,
 - 27. gegen die Anforderungen zur Ausführung von Aufträgen auf einem OTF gemäß den §§ 78 und 79,
-- 28. gegen eine Überwachungs- oder Meldeververpflichtung in Bezug auf die Nutzung eines MTF oder OTF gemäß § 80 Abs. 1, 2, 4 und 6,
+- 28. gegen eine Überwachungs- oder Meldeverpflichtung in Bezug auf die Nutzung eines MTF oder OTF gemäß § 80 Abs. 1, 2, 4 und 6,
 - 29. gegen die Anforderungen an die Aussetzung des Handels und an den Ausschluss von Finanzinstrumenten vom Handel an einem MTF oder einem OTF gemäß § 81 Abs. 1 bis 3, 7 und 8,
 - 30. gegen die Anforderungen zur Errichtung eines KMU-Wachstumsmarktes gemäß § 82 Abs. 2,
 - 31. gegen die organisatorischen Anforderungen in Bezug auf das Leitungsorgan eines Datenbereitstellungsdienstes gemäß Art. 27f der Verordnung (EU) Nr. 600/2014,
@@ -2361,7 +2361,7 @@ Die Informationen nach diesem Absatz haben auf den Websites der Stimmrechtsberat
 begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von bis zu 25 000 Euro zu bestrafen. Eine Bestrafung gemäß der Z 6 hat zu entfallen, sofern von der in § 185 Abs. 1 vorgesehenen Möglichkeit der öffentlichen Erklärung, warum die Entscheidung gefallen ist, eine oder mehrere Anforderungen gemäß den Z 1 oder 2 nicht zu erfüllen, Gebrauch gemacht wurde.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40263599","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 190","id":"NOR40270479","since":"2025-07-25","amended_by":"BGBl. I Nr. 48/2025"} -->
 
 **6. Hauptstück**
 **Schlussbestimmungen**
@@ -2391,7 +2391,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 - 1. Verordnung (EG) Nr. 45/2001 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die Organe und Einrichtungen der Gemeinschaft und zum freien Datenverkehr, ABl. Nr. L 8 vom 12.01.2001 S. 1;
 - 2. Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards, ABl. Nr. L 243 vom 19.07.2002 S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 297/2008, ABl. Nr. L 97 vom 09.04.2008 S. 62;
 - 3. Verordnung (EG) Nr. 2273/2003 zur Durchführung der Richtlinie 2003/6/EG —Ausnahmeregelungen für Rückkaufprogramme und Kursstabilisierungsmaßnahmen, ABl. Nr. L 336 vom 22.12.2003 S. 33;
-- 4. Verordnung (EG) Nr. 1287/2006 zur Durchführung der Richtlinie 2004/39/EG betreffend die Aufzeichnungspflichten für Wertpapierfirmen, die Meldung von Geschäften, die Markttransparenz, die Zulassung von Finanzinstrumenten zum Handel und bestimmte Begriffe im Sinne dieser Richtlinie, ABl. Nr. L 241 vom 02.09.2006 S. 1;
+- 4. Delegierte Verordnung (EU) 2017/568 zur Ergänzung der Richtlinie 2014/65/EU durch technische Regulierungsstandards für die Zulassung von Finanzinstrumenten zum Handel an geregelten Märkten, ABl. Nr. L 87 vom 31.03.2017 S. 117;
 - 5. Verordnung (EU) Nr. 1031/2010 über den zeitlichen und administrativen Ablauf sowie sonstige Aspekte der Versteigerung von Treibhausgasemissionszertifikaten gemäß der Richtlinie 2003/87/EG über ein System für den Handel mit Treibhausgasemissionszertifikaten in der Gemeinschaft, ABl. Nr. L 302 vom 18.11.2010 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 176/2014, ABl. Nr. L 56 vom 26.02.2014 S. 11;
 - 6. Verordnung (EU) Nr. 1092/2010 über die Finanzaufsicht der Europäischen Union auf Makroebene und zur Errichtung eines Europäischen Ausschusses für Systemrisiken, ABl. Nr. L 331 vom 24.11.2010 S. 1;
 - 7. Verordnung (EU) Nr. 1095/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/77/EG der Kommission, ABl. Nr. L 331 vom 15.12.2010 S. 84, zuletzt geändert durch die Richtlinie 2014/51/EU, ABl. Nr. L 153 vom 22.05.2014 S. 1;
@@ -2440,7 +2440,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 § 193. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR40263601","since":"2024-07-20","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 194","id":"NOR40271091","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
 § 194. (1) Dieses Bundesgesetz tritt am 3. Jänner 2018 in Kraft. § 94 ist auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2017 beginnen.
