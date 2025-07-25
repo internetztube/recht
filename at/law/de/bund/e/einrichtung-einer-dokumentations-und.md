@@ -132,8 +132,9 @@ language_status: "official"
 (2) Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 5 Abs. 7 der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz, hinsichtlich § 12 der Bundesminister für Finanzen betraut.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40202085","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 14","id":"NOR40270915","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
 § 14. (1) Dieses Bundesgesetz tritt mit dem seiner Kundmachung folgenden Monatsersten in Kraft.
 (2) § 5 samt Überschrift, § 10 Abs. 1, § 11 und § 13 Abs. 2 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 14 Abs. 1 in der Fassung des genannten Bundesgesetzes tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(3) Der Titel, § 6 Abs. 1, Abs. 3, Abs. 4 Z 5 und 6 sowie Abs. 6, § 7 Abs. 1 und 2, § 8 Abs. 1, § 9, § 10 Abs. 2, § 11 samt Überschrift und § 13 Abs. 1 und 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
