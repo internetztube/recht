@@ -46,13 +46,13 @@ Es gilt nicht für Fuhrwerksdienste, auf die die Gewerbeordnung 1994 (GewO 1994)
 (4) Wer ein Gewerbe gemäß Abs. 2 ausüben will, hat einen Antrag auf Erteilung einer Konzession bei der Behörde, die für den beabsichtigten Standort zuständig ist, einzubringen. Dem Antrag sind die Belege gemäß § 339 Abs. 3 Z 1 bis 3 GewO 1994 und die Nachweise der Konzessionsvoraussetzungen gemäß § 5 anzuschließen. Die Frist für die Bearbeitung des Antrags auf Erteilung einer Konzession richtet sich nach § 73 Allgemeines Verwaltungsverfahrensgesetz 1991, BGBl.Nr 51, mit der Maßgabe, dass ab dem Zeitpunkt, zu dem alle erforderlichen Belege bei der Behörde eingelangt sind, eine Frist von drei Monaten gemäß Art. 11 Abs. 3 Verordnung (EG) Nr. 1071/09 nicht überschritten werden darf.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40147529","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40270523","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Umfang der Konzession**
 § 3. (1) Die Konzession ist für eine bestimmte Anzahl von Kraftfahrzeugen zu erteilen. Die Behörde (§ 20) stellt dem Konzessionsinhaber so viele beglaubigte Abschriften der Konzessionsurkunde oder beglaubigte Auszüge aus dem Gewerberegister aus, als Kraftfahrzeuge vom Konzessionsumfang umfasst sind.
 (2) Eine Vermehrung der Anzahl der Kraftfahrzeuge bedarf einer Genehmigung, für die, ausgenommen das Erfordernis der Erbringung des Befähigungsnachweises, dieselben Vorschriften wie für die Erteilung der Konzession gelten.
 (2a) Setzt der Konzessionsinhaber weniger Kraftfahrzeuge ein, als vom Konzessionsumfang umfasst sind, so bedarf dies keiner Genehmigung. Die finanzielle Leistungsfähigkeit ist jedoch, solange keine entsprechende Änderung des Konzessionsumfanges beantragt wird, weiterhin für den in der Konzession angeführten Umfang nachzuweisen. Wird der Konzessionsumfang eingeschränkt, so sind die überzähligen, gemäß der Verordnung (EG) Nr. 1072/09 ausgegebenen beglaubigten Abschriften der Gemeinschaftslizenz und gemäß § 3 Abs. 1 ausgestellten Abschriften der Konzessionsurkunde oder beglaubigten Auszüge aus dem Gewerberegister unverzüglich bei der Konzessionsbehörde abzugeben.
-(3) Mietfahrzeuge sind Kraftfahrzeuge, die einem Konzessionsinhaber im Rahmen eines Vertrages gegen Entgelt für einen bestimmten Zeitraum ohne Beistellung eines Fahrers zur Verfügung gestellt werden. Mietfahrzeuge dürfen im gewerblichen Güterverkehr nur dann verwendet werden, wenn deren Nutzung innerhalb der vom Konzessionsumfang festgelegten Anzahl der Kraftfahrzeuge liegt. Den Mietfahrzeugen sind Kraftfahrzeuge gleichgestellt, bei denen der Konzessionsinhaber nicht Zulassungsbesitzer ist.
+(3) Mietfahrzeuge sind Kraftfahrzeuge, die einem Konzessionsinhaber oder Unternehmer gemäß § 7 Abs. 1 im Rahmen eines Vertrages gegen Entgelt für einen bestimmten Zeitraum ohne Beistellung eines Fahrers zur Verfügung gestellt werden. Mietfahrzeuge dürfen im gewerblichen Güterverkehr nur dann verwendet werden, wenn deren Nutzung innerhalb der vom Konzessionsumfang festgelegten Anzahl der Kraftfahrzeuge liegt. Den Mietfahrzeugen sind Kraftfahrzeuge gleichgestellt, bei denen der Konzessionsinhaber oder Unternehmer gemäß § 7 Abs. 1 nicht Zulassungsbesitzer ist.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40147530","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
@@ -68,7 +68,7 @@ Es gilt nicht für Fuhrwerksdienste, auf die die Gewerbeordnung 1994 (GewO 1994)
   - b) in Ausübung des Schienenersatzverkehrs bei Unterbrechung der Schienenwege, insbesondere im Falle eines Betriebsnotstandes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40242615","since":"2022-05-21","amended_by":"BGBl. I Nr. 18/2022"} -->
+<!-- {"label":"§ 5","id":"NOR40270524","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Voraussetzungen für die Erteilung der Konzession**
 § 5. (1) Die Konzession darf nur erteilt werden, wenn neben den allgemeinen Voraussetzungen für die Ausübung eines reglementierten Gewerbes folgende Voraussetzungen gemäß Artikel 3 Verordnung (EG) Nr. 1071/09 erfüllt sind:
@@ -77,7 +77,7 @@ Es gilt nicht für Fuhrwerksdienste, auf die die Gewerbeordnung 1994 (GewO 1994)
 - 3. die fachliche Eignung (Befähigungsnachweis) und
 - 4. eine tatsächliche und dauerhafte Niederlassung in Österreich.
 Der Bewerber um eine Konzession für die gewerbsmäßige Beförderung von Gütern mit Kraftfahrzeugen gemäß § 1 Abs. 1 Z 1 hat überdies entsprechend dem beabsichtigten Konzessionsumfang (§ 3) in der in Aussicht genommenen Standortgemeinde oder einer anderen Gemeinde im selben oder einem angrenzenden Verwaltungsbezirk über die erforderlichen Abstellplätze außerhalb von Straßen mit öffentlichem Verkehr zu verfügen. Sämtliche Voraussetzungen müssen während der gesamten Dauer der Gewerbeausübung vorliegen. Werden diese Voraussetzungen vom Gewerbetreibenden nicht mehr erfüllt, so ist die Konzession zu entziehen. Die §§ 87 bis 91 GewO 1994 bleiben hiervon unberührt. Die zuständige Gliederung der Landeskammer der gewerblichen Wirtschaft ist vor der Erteilung der Konzession aufzufordern, zur Frage der Leistungsfähigkeit des Betriebes eine Stellungnahme abzugeben.
-(1a) Die in Abs. 1 genannten Voraussetzungen sind der zur Erteilung der Konzession zuständigen Behörde alle fünf Jahre ab Erteilung der Konzession nachzuweisen. Überprüfungen im Rahmen der Erteilung einer Gemeinschaftslizenz gemäß Art. 6 in Verbindung mit Art. 4 der Verordnung (EG) Nr. 1072/09 gelten als Überprüfung der Voraussetzungen gemäß Abs. 1 Z 1 bis 4.
+(1a) Die in Abs. 1 genannten Voraussetzungen sind der zur Erteilung der Konzession zuständigen Behörde alle zehn Jahre ab Erteilung der Konzession nachzuweisen. Überprüfungen im Rahmen der Erteilung einer Gemeinschaftslizenz gemäß Art. 6 in Verbindung mit Art. 4 der Verordnung (EG) Nr. 1072/09 gelten als Überprüfung der Voraussetzungen gemäß Abs. 1 Z 1 bis 4.
 (1b) Bewerber um eine Konzession für die gewerbsmäßige Beförderung von Gütern gemäß § 1 Abs. 1 Z 3, die nachweisen können, dass sie in dem Zeitraum von zehn Jahren vor dem 20. August 2020 ohne Unterbrechung ein Unternehmen derselben Art geleitet haben, sind vom Nachweis der fachlichen Eignung gemäß Abs. 1 Z 3 befreit.
 (2) Die Zuverlässigkeit ist, abgesehen von den in Art. 6 Abs. 1 Verordnung (EG) Nr. 1071/09 geregelten Fällen, insbesondere dann nicht gegeben, wenn
 - 1. der Antragsteller, der Gewerbeberechtigte oder der Verkehrsleiter von einem Gericht zu einer drei Monate übersteigenden Freiheitsstrafe oder zu einer Geldstrafe von mehr als 180 Tagessätzen verurteilt wurde, solange die Verurteilung weder getilgt ist noch der Beschränkung der Auskunft aus dem Strafregister unterliegt (§§ 1 bis 6 Tilgungsgesetz 1972, BGBl. Nr. 68), oder
@@ -89,7 +89,7 @@ rechtskräftig bestraft wurde.
 (3) Die finanzielle Leistungsfähigkeit gemäß Art. 7 Verordnung (EG) Nr. 1071/09 ist gegeben, wenn die zur ordnungsgemäßen Inbetriebnahme und Führung des Unternehmens erforderlichen finanziellen Mittel verfügbar sind und keine erheblichen Rückstände an Steuern oder an Beiträgen zur Sozialversicherung bestehen, die aus unternehmerischer Tätigkeit geschuldet werden.
 (4) Die Voraussetzung der fachlichen Eignung (Befähigungsnachweis) wird nachgewiesen durch eine Bescheinigung gemäß Anhang III der Verordnung (EG) Nr. 1071/09 über die erfolgreiche Ablegung einer Prüfung vor einer Prüfungskommission, die von der Landeshauptfrau/vom Landeshauptmann bestellt wird. Die Gestaltung der Bescheinigung (Sicherheitsmerkmale) ist durch Verordnung der Bundesministerin/des Bundesministers für Verkehr, Innovation und Technologie festzulegen. Die §§ 18 und 19 GewO 1994 sind nicht anzuwenden.
 (5) Die Prüfungskommissionen sind von der Landeshauptfrau/vom Landeshauptmann zu bestellen. In diese Kommissionen hat die Landeshauptfrau/der Landeshauptmann zwei Personen, die das betreffende Gewerbe als Gewerbeinhaber oder Pächter seit mindestens drei Jahren ohne Unterbrechung ausüben oder in diesem Gewerbe als Geschäftsführer, Filialgeschäftsführer oder Verkehrsleiter ebensolange ohne Unterbrechung tätig sind, aufgrund eines Vorschlages der zuständigen Fachgruppe zu berufen. In die Kommissionen sind überdies unter Berücksichtigung der Sachgebiete der Prüfung zwei weitere Fachleute zu berufen; die Berufung eines dieser Fachleute wird von der Landeshauptfrau/vom Landeshauptmann aufgrund eines Vorschlages der zuständigen Kammer für Arbeiter und Angestellte vorgenommen. Wurden Vorschläge nicht innerhalb einer Frist von vier Wochen erstattet, hat die Landeshauptfrau/der Landeshauptmann die jeweilige Berufung nach Anhörung der säumigen Stelle vorzunehmen. Zum Vorsitzenden der Kommission hat die Landeshauptfrau/der Landeshauptmann einen für diese Aufgabe geeigneten öffentlich Bediensteten des höheren Dienstes zu bestellen.
-(6) Die Bundesministerin/der Bundesminister für Verkehr, Innovation und Technologie hat unter Bedachtnahme auf den jeweiligen Stand der Entwicklung des betreffenden Gewerbes, auf die von Personen, die die Leistungen des Gewerbes in Anspruch nehmen, üblicherweise gestellten Anforderungen, auf Gefahren für Leben, Gesundheit oder Eigentum, die von der Gewerbeausübung ausgehen, auf die für die Gewerbeausübung geltenden besonderen Rechtsvorschriften, durch Verordnung
+(6) Die Bundesministerin/der Bundesminister für Innovation, Mobilität und Infrastruktur hat unter Bedachtnahme auf den jeweiligen Stand der Entwicklung des betreffenden Gewerbes, auf die von Personen, die die Leistungen des Gewerbes in Anspruch nehmen, üblicherweise gestellten Anforderungen, auf Gefahren für Leben, Gesundheit oder Eigentum, die von der Gewerbeausübung ausgehen, auf die für die Gewerbeausübung geltenden besonderen Rechtsvorschriften, durch Verordnung
 - 1. die Form und Dauer der Prüfung,
 - 2. die Anforderungen an die Prüfer,
 - 3. nähere Bestimmungen über die Anberaumung der Termine,
@@ -115,13 +115,13 @@ rechtskräftig bestraft wurde.
 (4) Die Bestimmungen des Artikel 13 Abs. 1 lit. a Verordnung (EG) Nr. 1071/09 gelten unbeschadet der Bestimmungen der §§ 41 bis 45 GewO 1994 über die Fortbetriebsrechte.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40147533","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40270525","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Bestimmungen über die Gewerbeausübung**
 § 6. (1) Die zur gewerbsmäßigen Beförderung von Gütern verwendeten Kraftfahrzeuge müssen im Zulassungsschein bzw. in der Zulassungsbescheinigung die Verwendungsbestimmung „zur Verwendung für die gewerbsmäßige Beförderung bestimmt“ eingetragen haben. Die gewerbsmäßige Beförderung von Gütern ist auch mit Kraftfahrzeugen gemäß § 3 Abs. 3 und solchen gemäß § 11 Z 1 zulässig.
 (2) Der Unternehmer hat dafür zu sorgen, dass in jedem zur Ausübung des Güterverkehrs verwendeten Kraftfahrzeug während der gesamten Fahrt eine beglaubigte Abschrift der Konzessionsurkunde oder ein beglaubigter Auszug aus dem Gewerberegister sowie die allenfalls nach Abs. 4 erforderlichen Dokumente mitgeführt werden.
 (3) Der Lenker hat in jedem zur Ausübung des Güterverkehrs verwendeten Kraftfahrzeug eine beglaubigte Abschrift der Konzessionsurkunde oder einen beglaubigten Auszug aus dem Gewerberegister mitzuführen und den Aufsichtsorganen auf Verlangen auszuhändigen.
-(4) Werden Mietfahrzeuge gemäß § 3 Abs. 3 zur gewerbsmäßigen Beförderung von Gütern oder für den Werkverkehr verwendet, sind folgende Dokumente im Kraftfahrzeug mitzuführen und den Aufsichtsorganen auf Verlangen auszuhändigen:
+(4) Werden Mietfahrzeuge gemäß § 3 Abs. 3 zur gewerbsmäßigen Beförderung von Gütern oder für den Werkverkehr verwendet, sind folgende Dokumente in elektronischer oder Papierform im Kraftfahrzeug mitzuführen und den Aufsichtsorganen auf Verlangen auszuhändigen:
 - 1. Vertrag über die Vermietung des Kraftfahrzeuges, aus dem der Name des Vermieters, der Name des Mieters, das Datum und die Laufzeit des Vertrages sowie das Kennzeichen des Kraftfahrzeuges hervorgehen;
 - 2. sofern der Lenker nicht der Mieter ist, Beschäftigungsvertrag des Lenkers, aus dem der Name des Arbeitgebers, der Name des Arbeitnehmers, das Datum und die Laufzeit des Beschäftigungsvertrages hervorgehen oder eine Bestätigung des Arbeitgebers mit diesen Inhalten.
 (5) Für die Dauer einer vorübergehend erhöhten Nachfrage nach Transportleistungen, wie insbesondere aus Anlass der Durchführung von Großbauvorhaben, bei Großveranstaltungen oder zu Erntezeiten, kann der Landeshauptmann auf Antrag des Inhabers einer Konzession nach § 2 Abs. 2 Z 1 die Ausübung des innerstaatlichen Güterverkehrs mit einer bestimmten Anzahl von Kraftfahrzeugen bewilligen. Die Bewilligung hat den besonderen Anlass, die Gültigkeitsdauer sowie die Anzahl der Kraftfahrzeuge anzuführen.
@@ -133,8 +133,14 @@ rechtskräftig bestraft wurde.
 § 6a. (1) Für weitere Betriebsstätten gelten die Bestimmungen der §§ 46 bis 48 GewO 1994 mit den Maßgaben, dass der Konzessionsinhaber in der Gemeinde der weiteren Betriebsstätte oder einer anderen Gemeinde im selben oder einem angrenzenden Verwaltungsbezirk für die dort betriebenen Kraftfahrzeuge über die erforderlichen Abstellplätze außerhalb von Straßen mit öffentlichem Verkehr zu verfügen hat und dass an die Stelle der Bezirksverwaltungsbehörde die Konzessionsbehörde tritt.
 (2) Werden die erforderlichen Abstellplätze nicht nachgewiesen, so hat die Behörde die Ausübung des Gewerbes in der weiteren Betriebstätte zu untersagen.
 
+## § 6b
+<!-- {"label":"§ 6b","id":"NOR40270543","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
+
+**Pflichten des Unternehmers**
+§ 6b. Der Unternehmer hat die amtlichen Kennzeichen der Mietfahrzeuge der Fahrzeugklassen N1, N2 und N3 sowie die Anhänger der Klassen O1, O2, O3 und O4, über die das Unternehmen verfügt, unverzüglich nach Beginn und Ende der Miete an die konzessionserteilende Behörde zu melden.
+
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40147534","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40270526","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Verkehr über die Grenze**
 § 7. (1) Die gewerbsmäßige Beförderung von Gütern mit Kraftfahrzeugen von Orten, die außerhalb des Bundesgebietes liegen, in das Bundesgebiet oder durch das Bundesgebiet hindurch, oder von innerhalb des Bundesgebietes liegenden Orten in das Ausland ist außer Inhabern von Konzessionen nach § 2 auch Unternehmern gestattet, die nach den im Staat des Standortes ihres Unternehmens geltenden Vorschriften zur Beförderung von Gütern mit Kraftfahrzeugen befugt sind und Inhaber einer der folgenden Berechtigungen sind:
@@ -143,23 +149,24 @@ rechtskräftig bestraft wurde.
 - 3. Bewilligung der Bundesministerin/des Bundesministers für Verkehr, Innovation und Technologie für den Verkehr nach, durch oder aus Österreich,
 - 4. aufgrund zwischenstaatlicher Abkommen vergebene Genehmigung der Bundesministerin/des Bundesministers für Verkehr, Innovation und Technologie.
 Eine solche Berechtigung ist jedoch nicht erforderlich, wenn eine anders lautende Anordnung nach Abs. 4 ergangen ist.
+(1a) Die gewerbsmäßige Beförderung von Gütern mit Kraftfahrzeugen von Orten, die außerhalb des Bundesgebietes liegen, in das Bundesgebiet oder durch das Bundesgebiet hindurch, oder von innerhalb des Bundesgebietes liegenden Orten in das Ausland ist den in Abs. 1 bezeichneten Unternehmern auch mit Kraftfahrzeugen gemäß § 3 Abs. 3 gestattet.
 (2) Die gewerbsmäßige Beförderung von Gütern, deren Be- und Entladeort innerhalb Österreichs liegt, durch Güterkraftverkehrsunternehmer mit Sitz im Ausland (Kabotage) ist – ausgenommen für die in Art. 8 Abs. 1, 5 und 6 Verordnung (EG) Nr. 1072/09 genannten Güterkraftverkehrsunternehmer verboten; sie ist nur gestattet,
 - 1. wenn mit dem Staat, in dem der Unternehmer seinen Sitz hat, eine diesbezügliche Vereinbarung besteht, sowie
 - 2. im Rahmen des Vor- oder Nachlaufs im grenzüberschreitenden Kombinierten Verkehr mit einem in einem EWR-Staat zugelassenen Kraftfahrzeug; durch Verordnung der Bundesministerin/des Bundesministers für Verkehr, Innovation und Technologie ist festzulegen, unter welchen Voraussetzungen grenzüberschreitender Kombinierter Verkehr vorliegt und welche Nachweise mitzuführen sind.
-(3) Die Bundesministerin/der Bundesminister für Verkehr, Innovation und Technologie kann Kabotagevereinbarungen mit Drittländern aufgrund dieses Bundesgesetzes abschließen, wenn für österreichische Unternehmer in dem betreffenden Staat Gegenseitigkeit besteht und verkehrspolitische und volkswirtschaftliche Interessen dem nicht entgegenstehen. Die Bundesministerin/der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung festzusetzen:
+(3) Die Bundesministerin/der Bundesminister für Innovation, Mobilität und Infrastruktur kann Kabotagevereinbarungen mit Drittländern aufgrund dieses Bundesgesetzes abschließen, wenn für österreichische Unternehmer in dem betreffenden Staat Gegenseitigkeit besteht und verkehrspolitische und volkswirtschaftliche Interessen dem nicht entgegenstehen. Die Bundesministerin/der Bundesminister für Innovation, Mobilität und Infrastruktur hat durch Verordnung festzusetzen:
 - 1. die Staaten, mit denen Kabotagevereinbarungen bestehen,
 - 2. die Voraussetzungen, unter denen Kabotage durchgeführt werden darf,
 - 3. die Pflichten der Unternehmer und des Lenkpersonals und
 - 4. etwaige Meldepflichten der Behörden.
-(4) Der Bundesminister für Verkehr, Innovation und Technologie kann anordnen, dass die gewerbsmäßige Beförderung von Gütern nach, durch oder aus Österreich durch ausländische Unternehmer ohne die in Abs. 1 vorgeschriebenen Berechtigungen gestattet ist, wenn und insoweit der betreffende ausländische Staat in dieser Hinsicht Gegenseitigkeit einräumt oder wenn wirtschaftliche Interessen Österreichs dies rechtfertigen.
-(5) Die Bundesministerin/der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung nähere Bestimmungen hinsichtlich des Mitführens und der ordnungsgemäßen Erfassung der Fahrten im Fahrtenberichtsheft gemäß Anhang 7 des Handbuches der Europäischen Verkehrsministerkonferenz festzulegen.
+(4) Der Bundesminister für Innovation, Mobilität und Infrastruktur kann anordnen, dass die gewerbsmäßige Beförderung von Gütern nach, durch oder aus Österreich durch ausländische Unternehmer ohne die in Abs. 1 vorgeschriebenen Berechtigungen gestattet ist, wenn und insoweit der betreffende ausländische Staat in dieser Hinsicht Gegenseitigkeit einräumt oder wenn wirtschaftliche Interessen Österreichs dies rechtfertigen.
+(5) Die Bundesministerin/der Bundesminister für Innovation, Mobilität und Infrastruktur hat durch Verordnung nähere Bestimmungen hinsichtlich des Mitführens und der ordnungsgemäßen Erfassung der Fahrten im Fahrtenberichtsheft gemäß Anhang 7 des Handbuches der Europäischen Verkehrsministerkonferenz festzulegen.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40147543","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 7a","id":"NOR40270527","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Gemeinschaftslizenz**
 § 7a. (1) Die Gemeinschaftslizenz gemäß § 7 Abs. 1 Z 1 und die beglaubigten Kopien entsprechen dem Muster in Anhang II der Verordnung (EG) Nr. 1072/09. Die Gestaltung der Gemeinschaftslizenz (Sicherheitsmerkmale) ist durch Verordnung der Bundesministerin/des Bundesministers für Verkehr, Innovation und Technologie festzulegen.
-(2) Die Gemeinschaftslizenz wird für die Dauer von fünf Jahren ausgestellt.
+(2) Die Gemeinschaftslizenz wird für die Dauer von zehn Jahren ausgestellt.
 (3) Die Seriennummern der Gemeinschaftslizenz und der beglaubigten Kopien, die gemäß § 24a Abs. 3 in das Verkehrsunternehmensregister einzutragen sind, müssen aus lateinischen Buchstaben und arabischen Ziffern bestehen. Die Seriennummer muss mit den Buchstaben „AT“, danach einem Bindestrich gefolgt von einem oder zwei Buchstaben als Bezeichnung der Behörde, die die Gemeinschaftslizenz oder die beglaubigte Kopie ausgibt, beginnen. Auf die Bezeichnung der Behörde haben ein Bindestrich, der Buchstabe „G“, ein Bindestrich, die letzten beiden Stellen der Jahreszahl des Ausgabejahres der Gemeinschaftslizenz, ein weiterer Bindestrich und danach eine fortlaufende Ausgabenummer, bezogen auf das Ausgabejahr, als vierstellige Zahl zu folgen; im Fall einer beglaubigten Kopie ist zusätzlich nach einem weiteren Bindestrich die Nummer der Kopie als vierstellige Zahl anzufügen. Leerstellen in der Seriennummer sind nicht zulässig; die Ausgabenummern und die Nummern der Kopien sind nach dem Muster „0001“ bis „9999“ auszuführen.
 (4) Als Bezeichnung der Behörde (Abs. 2) sind folgende Buchstaben zu verwenden:
 - – für die Landeshauptfrau/den Landeshauptmann von Burgenland: B
@@ -184,14 +191,14 @@ Eine solche Berechtigung ist jedoch nicht erforderlich, wenn eine anders lautend
 (3) Liegen die Voraussetzungen für die Ausstellung der Fahrerbescheinigung gemäß Art. 5 Abs. 1 Verordnung (EG) Nr. 1072/09 nicht mehr vor, ist die Fahrerbescheinigung der ausstellenden Behörde rückzuerstatten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40138995","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 8","id":"NOR40270528","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Erlangung der Berechtigungen**
 § 8. (1) Die Bewilligung nach § 7 Abs. 1 Z 3 wird für einzelne Güterbeförderungen erteilt. Die Bewilligung ist nur zu erteilen, wenn daran ein erhebliches öffentliches Interesse besteht. Der Antragsteller hat glaubhaft zu machen, dass die Fahrt weder durch organisatorische Maßnahmen noch durch die Wahl eines anderen Verkehrsmittels vermieden werden kann. Die Bewilligung ist zu versagen, wenn (insbesondere auch im Hinblick auf die im Bundesgebiet bereits bestehenden Verkehrseinrichtungen) ein Bedürfnis für die beantragte Güterbeförderung nicht besteht. Dabei sind die verkehrsmäßigen und volkswirtschaftlichen Interessen Österreichs, der Schutz der Bevölkerung und der Umwelt sowie die Möglichkeit der Durchführung der Güterbeförderung im Wege anderer Verkehrseinrichtungen zu berücksichtigen.
-(2) Der Bundesminister für Verkehr, Innovation und Technologie kann den Landeshauptmann sowie im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, auch die Landespolizeidirektionen, in dessen oder deren örtlichem Wirkungsbereich das Fahrzeug in das Bundesgebiet eingebracht wird, gegebenenfalls unter Beschränkungen hinsichtlich Zahl oder Umfang der zu erteilenden Bewilligungen, ermächtigen, die Bewilligungen nach § 7 Abs. 1 Z 3 in seinem Namen und Auftrag zu erteilen, soweit die verkehrsmäßigen und volkswirtschaftlichen Interessen Österreichs sowie Gründe der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der Verwaltung dies erfordern.
+(2) Der Bundesminister für Innovation, Mobilität und Infrastruktur kann den Landeshauptmann sowie im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, auch die Landespolizeidirektionen, in dessen oder deren örtlichem Wirkungsbereich das Fahrzeug in das Bundesgebiet eingebracht wird, gegebenenfalls unter Beschränkungen hinsichtlich Zahl oder Umfang der zu erteilenden Bewilligungen, ermächtigen, die Bewilligungen nach § 7 Abs. 1 Z 3 in seinem Namen und Auftrag zu erteilen, soweit die verkehrsmäßigen und volkswirtschaftlichen Interessen Österreichs sowie Gründe der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der Verwaltung dies erfordern.
 (3) Auf Grundlage dieses Bundesgesetzes können Vereinbarungen über die grenzüberschreitende Beförderung von Gütern gemäß § 7 geschlossen werden, wenn der Umfang des zwischenstaatlichen Güterverkehrs dies erfordert. In den Vereinbarungen ist vorzusehen, dass Kraftfahrzeuge mit ausländischem Kennzeichen auf der Grundlage der Gegenseitigkeit Fahrten nach, durch und aus Österreich durchführen können. Dabei können auch zwischenstaatliche Kontingente festgelegt werden, bei deren Ausmaß die verkehrsmäßigen und volkswirtschaftlichen Interessen Österreichs sowie der Schutz der Bevölkerung und der Umwelt zu berücksichtigen sind. Die Vergabe der Kontingenterlaubnis gemäß Abs. 4 vierter Satz durch ausländische Behörden kann vereinbart werden. Die Kundmachung der Kontingente erfolgt durch Verlautbarung in der offiziellen Zeitschrift des Fachverbandes und der Fachgruppen des Güterbeförderungsgewerbes.
 (4) Die Vergabe der vereinbarten Kontingente erfolgt in einem vereinfachten Verfahren. Die zuständige Behörde kann Bestätigungen darüber ausgeben, dass die in der Vereinbarung festgelegten Voraussetzungen, insbesondere die Einhaltung des vereinbarten Kontingents, gegeben sind (Kontingenterlaubnis). Die Vergabe der Kontingenterlaubnis zur Beförderung von Gütern nach, durch und aus dem anderen Staat an österreichische Unternehmer kann nur erfolgen, wenn diese je nach der Art der vorgesehenen Beförderung entweder zur gewerbsmäßigen Beförderung von Gütern mit Kraftfahrzeugen oder zur Ausübung des Werkverkehrs (§ 10) berechtigt sind und den Anforderungen der gemäß Abs. 5 zu erlassenden Verordnung entsprechen und wenn volkswirtschaftliche Interessen Österreichs nicht entgegenstehen. Die Vergabe der Kontingenterlaubnis an ausländische Unternehmer kann auch durch die zuständige Behörde des gegenbeteiligten Vertragspartners vorgenommen werden.
-(5) Durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie sind die Vergabe der Kontingenterlaubnis nach Abs. 4 in zeitlicher, räumlicher und sachlicher Hinsicht, deren äußere Form, die näheren Bestimmungen des Vergabeverfahrens sowie der fachlichen Eignung und die Voraussetzungen der betrieblichen Leistungsfähigkeit des Güterbeförderungsunternehmers für die grenzüberschreitende Beförderung von Gütern zu regeln. Neubewerber um die Ausstellung einer Kontingenterlaubnis sind im Verhältnis zu den Marktanteilen der bereits in der grenzüberschreitenden Beförderung von Gütern tätigen Unternehmer angemessen zu berücksichtigen. Der Bundesminister für Verkehr, Innovation und Technologie kann die Vergabe der Kontingenterlaubnis ganz oder teilweise an den Landeshauptmann in seinem Namen und Auftrag übertragen, soweit die verkehrsmäßigen und volkswirtschaftlichen Interessen Österreichs sowie Gründe der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der Verwaltung dies erfordern.
+(5) Durch Verordnung des Bundesministers für Innovation, Mobilität und Infrastruktur sind die Vergabe der Kontingenterlaubnis nach Abs. 4 in zeitlicher, räumlicher und sachlicher Hinsicht, deren äußere Form, die näheren Bestimmungen des Vergabeverfahrens sowie der fachlichen Eignung und die Voraussetzungen der betrieblichen Leistungsfähigkeit des Güterbeförderungsunternehmers für die grenzüberschreitende Beförderung von Gütern zu regeln. Neubewerber um die Ausstellung einer Kontingenterlaubnis sind im Verhältnis zu den Marktanteilen der bereits in der grenzüberschreitenden Beförderung von Gütern tätigen Unternehmer angemessen zu berücksichtigen. Der Bundesminister für Innovation, Mobilität und Infrastruktur kann die Vergabe der Kontingenterlaubnis ganz oder teilweise an den Landeshauptmann in seinem Namen und Auftrag übertragen, soweit die verkehrsmäßigen und volkswirtschaftlichen Interessen Österreichs sowie Gründe der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der Verwaltung dies erfordern.
 (6) Bei der erstmaligen Vergabe und dem Entzug von Kontingenterlaubnissen sind die gesetzlichen beruflichen Vertretungen zu hören.
 
 ## § 9
@@ -244,9 +251,9 @@ durchgeführt werden.
 (2) Die Tarife sind im „Amtsblatt zur Wiener Zeitung“ kundzumachen und treten frühestens vier Wochen nach dem Tag ihrer Kundmachung in Kraft.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40022570","since":"2001-08-11","amended_by":"BGBl. I Nr. 106/2001"} -->
+<!-- {"label":"§ 14","id":"NOR40270529","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
-§ 14. (1) Der Bundesminister für Verkehr, Innovation und Technologie kann, hinsichtlich der Baustellentransporte im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit,
+§ 14. (1) Der Bundesminister für Innovation, Mobilität und Infrastruktur kann, hinsichtlich der Baustellentransporte im Einvernehmen mit dem Bundesminister für Wirtschaft, Energie und Tourismus,
 - 1. für bestimmte Arten der gewerbsmäßigen Beförderung von Gütern (zB Baustellentransporte, Kühl- und Warmhaltetransporte, Stückguttransporte) oder
 - 2. für die gewerbsmäßige Beförderung bestimmter Güter über Entfernungen bis höchstens 65 km, gerechnet in der Luftlinie vom Standort des Gewerbes (der weiteren Betriebsstätte), unter Zugrundelegung bestehender Verbandsempfehlungen des Fachverbandes für das Güterbeförderungsgewerbe gemäß § 31 KartG 1988, BGBl. Nr. 600,
 durch Verordnung verbindliche Tarife, die die durchschnittlichen Gesamtkosten und einen angemessenen Gewinn zu berücksichtigen haben, nach Maßgabe der folgenden Absätze festsetzen, wenn sich Be- und Entladeort im Inland befinden.
@@ -281,20 +288,20 @@ durch Verordnung verbindliche Tarife, die die durchschnittlichen Gesamtkosten un
 § 18. Die Bestimmungen der §§ 12 bis 17 finden auf die Beförderung von Postsendungen keine Anwendung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40242605","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
+<!-- {"label":"§ 19","id":"NOR40270530","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **ABSCHNITT V**
 **Ausbildung der Lenker**
 **Fahrerqualifizierungsnachweis**
 § 19. (1) Unbeschadet des § 14 des Gefahrgutbeförderungsgesetzes, BGBl. I Nr. 145/1998, haben Lenker,
-- 1. die Kraftfahrzeuge gemäß § 1 Abs. 1 lenken, für die eine Lenkberechtigung für die Klassen C1, C1E, C oder CE erforderlich ist,
+- 1. Kraftfahrzeuge des Straßenverkehrs oder solchen mit Anhängern, bei denen die Summe der höchsten zulässigen Gesamtgewichte insgesamt 3 500 kg übersteigt lenken, für die eine Lenkberechtigung für die Klassen C1, C1E, C oder CE erforderlich ist,
 - 2. die
   - a) Staatsangehörige eines Mitgliedstaates der Europäischen Union oder
   - b) Staatsangehörige eines Drittlandes sind und die von einem in einem Mitgliedstaat niedergelassenen Unternehmen beschäftigt oder eingesetzt werden,
 und
 - 3. denen nach dem 9. September 2009 eine Lenkberechtigung für die Klassen C1, C1E, C oder CE erstmals erteilt wurde,
 einen von der zuständigen Behörde eines Mitgliedstaates ausgestellten Fahrerqualifizierungsnachweis mitzuführen und den Aufsichtsorganen auf Verlangen auszuhändigen.
-(2) In Abs. 1 Z 1 und 2 genannte Lenker, denen vor dem 10. September 2009 eine Lenkberechtigung für die Klassen C1 oder C erstmals erteilt wurde, haben ab dem 10. September 2014 einen von der zuständigen Behörde eines Mitgliedstaates ausgestellten Fahrerqualifizierungsnachweis mitzuführen und den Aufsichtsorganen auf Verlangen auszuhändigen.
+(2) In Abs. 1 Z 1 und 2 genannte Lenker, denen vor dem 10. September 2009 eine Lenkberechtigung für die Klassen C1, C1E, C oder CE erstmals erteilt wurde, haben ab dem 10. September 2014 einen von der zuständigen Behörde eines Mitgliedstaates ausgestellten Fahrerqualifizierungsnachweis mitzuführen und den Aufsichtsorganen auf Verlangen auszuhändigen.
 (3) Ausgenommen von den Bestimmungen der Abs. 1 und 2 sind Lenker von
 - 1. Kraftfahrzeugen, deren nach den kraftfahrrechtlichen Bestimmungen zulässige Höchstgeschwindigkeit nicht über 45 km/h liegt;
 - 2. Kraftfahrzeugen, die von den Streitkräften, dem Katastrophenschutz, der Feuerwehr und den für die Aufrechterhaltung der öffentlichen Ordnung zuständigen Kräften eingesetzt werden oder ihrer Kontrolle unterstellt sind, wenn die Beförderung im Rahmen der diesen Diensten zugewiesenen Aufgaben ausgeführt wird;
@@ -305,21 +312,21 @@ einen von der zuständigen Behörde eines Mitgliedstaates ausgestellten Fahrerqu
 - 7. Kraftfahrzeugen zur Beförderung von Material, Ausrüstung oder Maschinen, das bzw. die der Lenker zur Ausübung seines Berufs verwendet, sofern es sich beim Lenken des Fahrzeugs nicht um die Hauptbeschäftigung des Fahrers handelt.
 (4) Als Fahrerqualifizierungsnachweise gelten:
 - 1. eine von der zuständigen Behörde eines Mitgliedstaates neben der Fahrzeugklasse in Lenkberechtigungen vorgenommene Eintragung des harmonisierten Codes „95“ der Union gemäß Anhang I der Richtlinie 2006/126/EG, oder
-- 2. ein von der zuständigen Behörde eines Mitgliedstaates ausgestellter Fahrerqualifizierungsnachweis nach dem Modell in Anhang II der Richtlinie 2003/59/EG oder
+- 2. ein von der zuständigen Behörde eines Mitgliedstaates ausgestellter Fahrerqualifizierungsnachweis nach dem Modell in Anhang II der Richtlinie (EU) 2022/2561 oder
 - 3. eine von der zuständigen Behörde eines Mitgliedstaates vorgenommene Eintragung des Unionscodes „95“ auf einer gemäß der Verordnung (EG) Nr. 1072/2009 ausgestellten Fahrerbescheinigung.
-Fahrerbescheinigungen, auf denen der Unionscode ‚95‘ nicht vermerkt ist und die gemäß Artikel 5 der Verordnung (EG) Nr. 1072/2009, und insbesondere dessen Abs. 7, vor dem 23. Mai 2020 zum Nachweis der Erfüllung der Ausbildungsanforderungen nach der Richtlinie 2003/59/EG ausgestellt wurden, werden bis zum Ablauf ihrer Gültigkeitsdauer als Fahrerqualifizierungsnachweis anerkannt.
-(5) Für Lenker, die in § 19c genannt sind, ist von der Behörde ein Fahrerqualifizierungsnachweis für jeweils fünf Jahre auszustellen, wenn ein Nachweis über eine Grundqualifikation oder eine Weiterbildung vorgelegt wird. Die Bundesministerin/der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung die Form, den Inhalt und die Vorgangsweise bei der Ausstellung des Fahrerqualifizierungsnachweises festzusetzen.
+Fahrerbescheinigungen, auf denen der Unionscode ‚95‘ nicht vermerkt ist und die gemäß Artikel 5 der Verordnung (EG) Nr. 1072/2009, und insbesondere dessen Abs. 7, vor dem 23. Mai 2020 zum Nachweis der Erfüllung der Ausbildungsanforderungen nach der Richtlinie (EU) 2022/2561 ausgestellt wurden, werden bis zum Ablauf ihrer Gültigkeitsdauer als Fahrerqualifizierungsnachweis anerkannt.
+(5) Für Lenker, die in § 19c genannt sind, ist von der Behörde ein Fahrerqualifizierungsnachweis für jeweils fünf Jahre auszustellen, wenn ein Nachweis über eine Grundqualifikation oder eine Weiterbildung vorgelegt wird. Die Bundesministerin/der Bundesminister für Innovation, Mobilität und Infrastruktur hat durch Verordnung die Form, den Inhalt und die Vorgangsweise bei der Ausstellung des Fahrerqualifizierungsnachweises festzusetzen.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40242606","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
+<!-- {"label":"§ 19a","id":"NOR40270531","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Grundqualifikation**
-§ 19a. (1) Lenker von Kraftfahrzeugen gemäß § 1 Abs. 1, denen nach dem 9. September 2009 eine Lenkberechtigung für die Klassen C1, C1E, C oder CE erstmals erteilt wurde, haben eine Grundqualifikation nachzuweisen. Der Nachweis der Grundqualifikation wird durch eine Bescheinigung über die erfolgreiche Ablegung einer theoretischen Prüfung vor einer Prüfungskommission und einer praktischen Fahrprüfung erbracht. Der Nachweis der Grundqualifikation einer dieser Klassen gilt als Nachweis der Grundqualifikation für die anderen Klassen.
+§ 19a. (1) Lenker von Kraftfahrzeugen des Straßenverkehrs oder solchen mit Anhängern, bei denen die Summe der höchsten zulässigen Gesamtgewichte insgesamt 3 500 kg übersteigt, denen nach dem 9. September 2009 eine Lenkberechtigung für die Klassen C1, C1E, C oder CE erstmals erteilt wurde, haben eine Grundqualifikation nachzuweisen. Der Nachweis der Grundqualifikation wird durch eine Bescheinigung über die erfolgreiche Ablegung einer theoretischen Prüfung vor einer Prüfungskommission und einer praktischen Fahrprüfung erbracht. Der Nachweis der Grundqualifikation einer dieser Klassen gilt als Nachweis der Grundqualifikation für die anderen Klassen.
 (2) Die Prüfungskommissionen sind vom Landeshauptmann zu bestellen. In diese Kommissionen sind zu berufen:
 - 1. ein geeigneter rechtskundiger Bediensteter des höheren Dienstes als Vorsitzender und
 - 2. zwei weitere Mitglieder unter Berücksichtigung der Sachgebiete der Prüfung, von denen ein Mitglied auf Grund eines Vorschlages der zuständigen Kammer für Arbeiter und Angestellte und ein Mitglied auf Grund eines Vorschlages des zuständigen Fachverbandes zu bestellen ist.
 Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erstattet, hat der Landeshauptmann die jeweilige Berufung nach Anhörung der säumigen Stelle vorzunehmen. Für die Abnahme der praktischen Fahrprüfung ist ein gemäß § 8 FSG-PV, BGBl. II Nr. 321/1997 in der Fassung BGBl. II Nr. 65/2006, bestellter Fahrprüfer zu berufen.
-(3) Der Bundesminister für Verkehr, Innovation und Technologie hat hinsichtlich der Prüfung zur Erlangung der Grundqualifikation durch Verordnung festzulegen:
+(3) Der Bundesminister bzw. die Bundesministerin für Innovation, Mobilität und Infrastruktur hat hinsichtlich der Prüfung zur Erlangung der Grundqualifikation durch Verordnung festzulegen:
 - 1. die Sachgebiete der Prüfung,
 - 2. die Form und Dauer der Prüfung,
 - 3. die Anforderungen an die Prüfer,
@@ -329,16 +336,15 @@ Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erst
 - 7. der vom Prüfling zu zahlende, dem besonderen Verwaltungsaufwand einschließlich einer angemessenen Entschädigung der Mitglieder der Prüfungskommission entsprechende Kostenbeitrag, wobei auch auf die wirtschaftlichen Verhältnisse des Prüflings Bedacht genommen werden kann,
 - 8. die aus den Kostenbeiträgen zu zahlende angemessene Entschädigung der Mitglieder der Prüfungskommission,
 - 9. die Voraussetzung für die Rückzahlung des Kostenbeitrags bei Nichtablegung oder teilweiser Ablegung der Prüfung sowie die Höhe des rückzuzahlenden Kostenbeitrags und
-- 10. die Prüfungen, die den Vorgaben der Richtlinie 2003/59/EG entsprechen und daher eine Prüfung gemäß Abs. 1 ersetzen.
+- 10. die Prüfungen, die den Vorgaben der Richtlinie (EU) 2022/2561 entsprechen und daher eine Prüfung gemäß Abs. 1 ersetzen.
 
 ## § 19b
-<!-- {"label":"§ 19b","id":"NOR40081343","since":"2006-09-27","amended_by":"BGBl. I Nr. 153/2006"} -->
+<!-- {"label":"§ 19b","id":"NOR40270532","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Weiterbildung**
-§ 19b. (1) Lenker von Kraftfahrzeugen gemäß § 1 Abs. 1, die Inhaber eines Fahrerqualifizierungsnachweises sind, müssen entweder alle fünf Jahre vor Ablauf der Gültigkeitsdauer des Fahrerqualifizierungsnachweises oder wenn die Gültigkeitsdauer
-bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildung nachweisen. Lenker, denen vor dem 10. September 2009 eine Lenkberechtigung für die Klassen C1 oder C erteilt wurde, haben spätestens bis zum 10. September 2014 oder, wenn die Tätigkeit zu diesem Zeitpunkt nicht ausgeübt wird, vor Aufnahme der Tätigkeit eine Weiterbildung nachzuweisen. Der Nachweis der Weiterbildung einer dieser Klassen gilt als Nachweis der Weiterbildung für die andere Klasse.
+§ 19b. (1) Lenker von Kraftfahrzeugen des Straßenverkehrs oder solchen mit Anhängern, bei denen die Summe der höchsten zulässigen Gesamtgewichte insgesamt 3 500 kg übersteigt, die Inhaber eines Fahrerqualifizierungsnachweises sind, müssen entweder alle fünf Jahre vor Ablauf der Gültigkeitsdauer des Fahrerqualifizierungsnachweises oder, wenn die Gültigkeitsdauer bereits abgelaufen ist, vor einer Wiederaufnahme der Tätigkeit eine Weiterbildung nachweisen. Lenker, denen vor dem 10. September 2009 eine Lenkberechtigung für die Klassen C1, C1E, C oder CE erteilt wurde, haben spätestens bis zum 10. September 2014 oder, wenn die Tätigkeit zu diesem Zeitpunkt nicht ausgeübt wird, vor Aufnahme der Tätigkeit eine Weiterbildung nachzuweisen. Der Nachweis der Weiterbildung einer dieser Klassen gilt als Nachweis der Weiterbildung für die andere Klasse.
 (2) Die Weiterbildung darf nur von Ausbildungsstätten auf Grund einer Ermächtigung des Landeshauptmannes durchgeführt werden. Diese ist auf Antrag zu erteilen, wenn der Antragsteller die durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie festgelegten Voraussetzungen erfüllt. Die Ermächtigung ist zu widerrufen, wenn die Voraussetzungen für die Erteilung nicht mehr gegeben sind. Die Ausbildungsstätten haben als Nachweis über eine erfolgte Weiterbildung eine Bescheinigung auszustellen.
-(3) Der Bundesminister für Verkehr, Innovation und Technologie hat mit Verordnung nähere Vorschriften über die Sachgebiete, den Umfang und die Art der Weiterbildung sowie über die Voraussetzungen, unter denen eine Ermächtigung gemäß Abs. 2 zu erteilen ist, über die Voraussetzungen, unter denen ein Ausbilder zugelassen wird, über den Weiterbildungsort und über die auszustellenden Bescheinigungen zu erlassen.
+(3) Der Bundesminister für Innovation, Mobilität und Infrastruktur hat mit Verordnung nähere Vorschriften über die Sachgebiete, den Umfang und die Art der Weiterbildung sowie über die Voraussetzungen, unter denen eine Ermächtigung gemäß Abs. 2 zu erteilen ist, über die Voraussetzungen, unter denen ein Ausbilder zugelassen wird, über den Weiterbildungsort und über die auszustellenden Bescheinigungen zu erlassen.
 
 ## § 19c
 <!-- {"label":"§ 19c","id":"NOR40081344","since":"2006-09-27","amended_by":"BGBl. I Nr. 153/2006"} -->
@@ -349,7 +355,7 @@ bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildun
 (3) Lenker, die ihren Hauptwohnsitz in Österreich haben oder bei einem in Österreich niedergelassenen Unternehmen arbeiten, können die Weiterbildung in Österreich durchlaufen.
 
 ## § 19d
-<!-- {"label":"§ 19d","id":"NOR40242616","since":"2022-04-01","amended_by":"BGBl. I Nr. 18/2022"} -->
+<!-- {"label":"§ 19d","id":"NOR40270533","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Berufskraftfahrerqualifikationsregister**
 § 19d. (1) Die Bundesministerin/der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat bei der Bundesrechenzentrum GmbH ein automationsunterstütztes zentrales Berufskraftfahrerqualifikationsregister zu führen. Sie/er ist Verantwortliche/r im Sinne des Art. 4 Z 7 der Verordnung (EU) Nr. 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S.1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021 S. 35. Die Bundesrechenzentrum GmbH ist Auftragsverarbeiter im Sinne des Art. 4 Z 8 der Datenschutz-Grundverordnung und damit zur Wahrnehmung der Datenschutzpflichten gemäß Artikel 28 Abs. 3 lit. a bis h der Datenschutz-Grundverordnung verpflichtet. Im Register sind sämtliche, von inländischen Behörden ausgestellte Fahrerqualifizierungsnachweise zu erfassen, um feststellen zu können, ob ein Berufskraftfahrer über die erforderliche Qualifikation verfügt.
@@ -377,21 +383,21 @@ bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildun
   - c) Eintragungsdatum;
   - d) Ablaufdatum;
   - e) Fahrerbescheinigungsnummer.
-(4) Zum Zweck der Umsetzung von Artikel 10 Abs. 1 zweiter Unterabsatz und Prüfung der Einhaltung von Artikel 10a der Richtlinie 2003/59/EG dürfen die Behörden gemäß Abs. 2 auf die Daten gemäß Abs. 3 lit. a bis c zugreifen und diese verarbeiten. Das Berufskraftfahrerqualifikationsregister hat eine vollständige Protokollierung aller erfolgten Datenabfragen vorzunehmen, aus der erkennbar ist, welcher Person welche Daten aus dem Berufskraftfahrerqualifikationsregister übermittelt wurden. Diese Protokolldaten sind zu speichern und drei Jahre nach der Entstehung dieser Daten zu löschen.
+(4) Zum Zweck der Umsetzung von Art. 10 Abs. 1 zweiter Unterabsatz und zur Prüfung der Einhaltung von Art. 11 der Richtlinie (EU) 2022/2561 dürfen die Behörden gemäß Abs. 2 auf die Daten gemäß Abs. 3 zugreifen und diese verarbeiten. Das Berufskraftfahrerqualifikationsregister hat eine vollständige Protokollierung aller erfolgten Datenabfragen vorzunehmen, aus der erkennbar ist, welcher Person welche Daten aus dem Berufskraftfahrerqualifikationsregister übermittelt wurden. Diese Protokolldaten sind zu speichern und drei Jahre nach der Entstehung dieser Daten zu löschen.
 (5) Auskünfte aus dem Register sind im Wege der Datenfernverarbeitung zu erteilen:
-- 1. den Organen des Bundes, der Länder und der Gemeinden, und
+- 1. den Organen des Bundes, der Länder und der Gemeinden sowie
 - 2. den zuständigen Behörden anderer Mitgliedstaaten,
-soweit sie für die Umsetzung und Überwachung der Einhaltung von Artikel 10a der Richtlinie 2003/59/EG zuständig sind und das Auskunftsersuchen der Prüfung der Einhaltung dieser Richtlinie dient.
+soweit sie für die Umsetzung und Überwachung der Einhaltung von Art. 11 der Richtlinie (EU) 2022/2561 zuständig sind und das Auskunftsersuchen der Prüfung der Einhaltung dieser Richtlinie dient.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40151196","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
+<!-- {"label":"§ 20","id":"NOR40270534","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **ABSCHNITT VI**
 **Behörden**
-§ 20. (1) Konzessionen für den innerstaatlichen Güterverkehr (§ 2 Abs. 2 Z 1) erteilt die Bezirksverwaltungsbehörde.
-(2) Konzessionen für den grenzüberschreitenden Güterverkehr (§ 2 Abs. 2 Z 2) erteilt die Landeshauptfrau/der Landeshauptmann. Gemeinschaftslizenzen und Fahrerbescheinigungen gemäß der Verordnung (EG) Nr. 1072/09 werden von der Landeshauptfrau/vom Landeshauptmann ausgestellt.
+§ 20. (1) Konzessionen für den innerstaatlichen Güterverkehr erteilt die Bezirksverwaltungsbehörde.
+(2) Konzessionen für den grenzüberschreitenden Güterverkehr erteilt die Landeshauptfrau/der Landeshauptmann. Gemeinschaftslizenzen und Fahrerbescheinigungen gemäß der Verordnung (EG) Nr. 1072/09 werden von der Landeshauptfrau/vom Landeshauptmann ausgestellt.
 (3) Die Untersagung der Güterbeförderung (§ 9 Abs. 6) verfügt die Bezirksverwaltungsbehörde.
-(4) Den Entzug der erforderlichen Bewilligung oder der Kontingenterlaubnis (§ 9 Abs. 8) verfügt der Bundesminister für Verkehr, Innovation und Technologie, im Falle der Ermächtigung des Landeshauptmannes im Sinne des § 8 Abs. 5 der Landeshauptmann.
+(4) Den Entzug der erforderlichen Bewilligung oder der Kontingenterlaubnis (§ 9 Abs. 8) verfügt der Bundesminister für Innovation, Mobilität und Infrastruktur, im Falle der Ermächtigung des Landeshauptmannes im Sinne des § 8 Abs. 5 der Landeshauptmann.
 (5) Die konzessionserteilende Behörde ist insbesondere auch zuständig für:
 - 1. das Konzessionsentziehungsverfahren;
 - 2. die Genehmigung und den Widerruf der Bestellung eines Geschäftsführers;
@@ -404,20 +410,20 @@ soweit sie für die Umsetzung und Überwachung der Einhaltung von Artikel 10a de
   - b) die Überprüfung gemäß Art. 11 Verordnung (EG) Nr. 1071/09, ob ein Verkehrsleiter, sofern Zweifel an der Zuverlässigkeit eines Unternehmens bestehen, zum Zeitpunkt der Antragstellung in einem Mitgliedstaat für ungeeignet erklärt wurde;
   - c) die Erklärung gemäß Art. 14 Verordnung (EG) Nr. 1071/09, dass ein Verkehrsleiter ungeeignet ist, die Verkehrstätigkeiten eines Unternehmens zu leiten;
 - 8. die Eintragung der einschlägigen Daten in das Verkehrsunternehmensregister gemäß § 24a, sowie deren Berichtigung, Übermittlung und Löschung;
-- 9. die Meldung an das Bundesministerium für Verkehr, Innovation und Technologie gemäß Art. 26 Abs. 1 lit. b und c Verordnung (EG) Nr. 1071/09 und gemäß Art. 17 Abs. 1 und 2 Verordnung (EG) Nr. 1072/09 über
-  - a) die Anzahl der erteilten, ausgesetzten und entzogenen Güterbeförderungskonzessionen sowie die Angabe der Gründe, die zu dieser Entscheidung geführt haben, aufgeschlüsselt nach Jahr und Art,
-  - b) die Anzahl der Erklärungen, dass ein Verkehrsleiter ungeeignet ist, die Verkehrstätigkeiten eines Unternehmens zu leiten sowie die Angabe der Gründe, die zu dieser Entscheidung geführt haben, aufgeschlüsselt nach Jahr und Art,
+- 9. die Meldung an das Bundesministerium für Innovation, Mobilität und Infrastruktur gemäß Art. 26 Abs. 1 lit. b und c und Abs. 3 der Verordnung (EG) Nr. 1071/2009 sowie gemäß Art. 17 Abs. 1 und 2 der Verordnung (EG) Nr. 1072/2009 über
+  - a) die Anzahl der erteilten, ausgesetzten und entzogenen Güterbeförderungskonzessionen sowie die Angabe der Gründe, die zu dieser Entscheidung geführt haben, aufgeschlüsselt nach Jahr, Art und Güterkraftverkehrsunternehmen, die ausschließlich Kraftfahrzeuge oder Fahrzeugkombinationen mit einer zulässigen Gesamtmasse von höchstens 3 500 kg nutzen, und allen anderen Güterkraftverkehrsunternehmen,
+  - b) die Anzahl der Erklärungen, dass ein Verkehrsleiter ungeeignet ist, die Verkehrstätigkeiten eines Unternehmens zu leiten sowie die Angabe der Gründe, die zu dieser Entscheidung geführt haben, aufgeschlüsselt nach Jahr, Art und Güterkraftverkehrsunternehmen, die ausschließlich Kraftfahrzeuge oder Fahrzeugkombinationen mit einer zulässigen Gesamtmasse von höchstens 3 500 kg nutzen, und allen anderen Güterkraftverkehrsunternehmen,
   - c) die Anzahl der jedes Jahr erteilten Bescheinigungen über die fachliche Eignung,
-  - d) die Anzahl der am 31.12. des vorangegangenen Jahres im Umlauf befindlichen Gemeinschaftslizenzen und der beglaubigten Kopien alle zwei Jahre, beginnend mit dem 31.12.2011, wobei die Meldung bis zum 31.1. des Folgejahres im Bundesministerium für Verkehr, Innovation und Technologie eingelangt sein muss, und
-  - e) die Anzahl der im Vorjahr ausgestellten und der am 31.12. des vorangegangenen Jahres im Umlauf befindlichen Fahrerbescheinigungen, wobei die Meldung bis zum 31.1. des Folgejahres im Bundesministerium für Verkehr, Innovation und Technologie eingelangt sein muss.
+  - d) die Anzahl der am 31. Dezember des vorangegangenen Jahres im Umlauf befindlichen Gemeinschaftslizenzen und der beglaubigten Kopien alle zwei Jahre, aufgeschlüsselt nach Güterkraftverkehrsunternehmen, die ausschließlich Kraftfahrzeuge oder Fahrzeugkombinationen mit einer zulässigen Gesamtmasse von höchstens 3 500 kg nutzen, und allen anderen Güterkraftverkehrsunternehmen, wobei die Meldung bis zum 31. Jänner des Folgejahres im Bundesministerium für Innovation, Mobilität und Infrastruktur eingelangt sein muss, und
+  - e) die Anzahl der im Vorjahr ausgestellten und der am 31. Dezember des vorangegangenen Jahres im Umlauf befindlichen Fahrerbescheinigungen alle zwei Jahre, aufgeschlüsselt nach Güterkraftverkehrsunternehmen, die ausschließlich Kraftfahrzeuge oder Fahrzeugkombinationen mit einer zulässigen Gesamtmasse von höchstens 3 500 kg nutzen, und allen anderen Güterkraftverkehrsunternehmen, wobei die Meldung bis zum 31. Jänner des Folgejahres im Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie eingelangt sein muss.
 (6) Auf Grund des Bescheides, mit dem eine Konzession erteilt wurde, hat die Bezirksverwaltungsbehörde für jedes im Umfang der Konzession enthaltene Fahrzeug einen beglaubigten Auszug aus dem Gewerberegister auszufertigen, aus dem insbesondere das Datum des Bescheides, der Inhaber der Konzession, die genaue Bezeichnung und der Umfang des Gewerbes sowie der Standort der Gewerbeausübung und die weiteren Betriebsstätten, gegebenenfalls Bedingungen, Beschränkungen oder Auflagen ersichtlich sind. Die Bezirksverwaltungsbehörde hat für die gewerbsmäßige Beförderung von Gütern im Sinne von § 1 Abs. 2 für jedes eingesetzte Kraftfahrzeug, bei dem im Zulassungsschein die Verwendungsbestimmung gemäß § 6 Abs. 1 eingetragen ist, sowie für alle in § 3 Abs. 3 genannten Kraftfahrzeuge einen beglaubigten Auszug aus dem Gewerberegister auszufertigen.
-(7) (Anm.: aufgehoben durch BGBl. I Nr. 96/2013)
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 96/2013)
 (8) Zuständige Behörde für den Informationsaustausch gemäß den in § 22 genannten Bestimmungen ist jene Behörde, die das zugrundeliegende Verfahren geführt hat.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40217615","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 21","id":"NOR40270535","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
-§ 21. An der Vollziehung dieses Bundesgesetzes, von unmittelbar anwendbaren Vorschriften der Europäischen Union über den Güterverkehr auf der Straße sowie von Abkommen mit Staatengemeinschaften über den grenzüberschreitenden Güterverkehr mit Kraftfahrzeugen durch die Bezirksverwaltungsbehörde, den Landeshauptmann sowie den Bundesminister für Verkehr, Innovation und Technologie haben die Aufsichtsorgane mitzuwirken; es sind dies
+§ 21. An der Vollziehung dieses Bundesgesetzes, von unmittelbar anwendbaren Vorschriften der Europäischen Union über den Güterverkehr auf der Straße sowie von Abkommen mit Staatengemeinschaften über den grenzüberschreitenden Güterverkehr mit Kraftfahrzeugen durch die Bezirksverwaltungsbehörde, den Landeshauptmann sowie den Bundesminister für Innovation, Mobilität und Infrastruktur haben die Aufsichtsorgane mitzuwirken; es sind dies
 - 1. die Organe der Straßenaufsicht (§ 97 StVO), ausgenommen die Organe der Bundespolizei, sowie
 - 2. in Wahrnehmung der ihnen sonst obliegenden Aufgaben die Organe der Bundespolizei, die Zollorgane sowie die Organe des Amtes für Betrugsbekämpfung.
 Die Aufsichtsorgane unterstehen dabei in fachlicher Hinsicht der jeweils zuständigen Behörde.
@@ -476,12 +482,12 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
 § 24. Als vorläufige Sicherheit im Sinne des § 37a VStG kann bei Verdacht einer Übertretung der Vorschriften über den grenzüberschreitenden Güterverkehr mit Kraftfahrzeugen (§§ 7 bis 9) oder einer Zuwiderhandlung gemäß § 23 Abs. 1 Z 3, 6 sowie Z 8 und 9 ein Betrag von 1 453 Euro festgesetzt werden. Bei Verdacht einer Übertretung des Unternehmers gilt dabei der Lenker als Vertreter des Unternehmers, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei den Amtshandlungen anwesend ist.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR40204098","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 24a","id":"NOR40270537","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **ABSCHNITT VIII**
 **Erfassung der Verkehrsunternehmen**
 **Verkehrsunternehmensregister**
-§ 24a. (1) Die Bundesministerin/der Bundesminister für Verkehr, Innovation und Technologie hat bei der Bundesrechenzentrum GmbH ein automationsunterstütztes zentrales Verkehrsunternehmensregister im Sinne des Art. 16 Verordnung (EG) Nr. 1071/09 zu führen. Im Register werden die im Inland konzessionierten Güterbeförderungsunternehmen erfasst. Das Register wird zur Speicherung von Daten geführt, die erforderlich sind, um feststellen zu können, welche Güterbeförderungsunternehmen über eine Konzession verfügen, welche Verkehrsleiter oder rechtlichen Vertreter für diese Unternehmen bestellt wurden, über welche Art der Konzession diese Unternehmen verfügen, für welche Anzahl von Kraftfahrzeugen die Konzession erteilt wurde, gegebenenfalls die laufende Nummer der Gemeinschaftslizenz und der beglaubigten Kopien gemäß Art. 4 Verordnung (EG) Nr. 1072/09. Weiters ist in dem Register auch die Anzahl, Kategorie und Art der schwerwiegenden Verstöße gemäß § 5 Abs. 2 Z 3 und die Namen der Personen, die für ungeeignet erklärt wurden, die Verkehrstätigkeiten eines Unternehmens zu leiten, zu erfassen.
+§ 24a. (1) Die Bundesministerin/der Bundesminister für Innovation, Mobilität und Infrastruktur hat bei der Bundesrechenzentrum GmbH ein automationsunterstütztes zentrales Verkehrsunternehmensregister im Sinne des Art. 16 Verordnung (EG) Nr. 1071/09 zu führen. Im Register werden die im Inland konzessionierten Güterbeförderungsunternehmen erfasst. Das Register wird zur Speicherung von Daten geführt, die erforderlich sind, um feststellen zu können, welche Güterbeförderungsunternehmen über eine Konzession verfügen, welche Verkehrsleiter oder rechtlichen Vertreter für diese Unternehmen bestellt wurden, über welche Art der Konzession diese Unternehmen verfügen, für welche Anzahl von Kraftfahrzeugen die Konzession erteilt wurde, gegebenenfalls die laufende Nummer der Gemeinschaftslizenz und der beglaubigten Kopien gemäß Art. 4 Verordnung (EG) Nr. 1072/09. Weiters ist in dem Register auch die Anzahl, Kategorie und Art der schwerwiegenden Verstöße gemäß § 5 Abs. 2 Z 3 und die Namen der Personen, die für ungeeignet erklärt wurden, die Verkehrstätigkeiten eines Unternehmens zu leiten, zu erfassen.
 (2) Die gemäß § 20 Abs. 5 zuständige Behörde sowie die gemäß § 21 zuständigen Verwaltungsstrafbehörden haben die erforderlichen Daten online über eine gesicherte Datenverbindung an die Bundesrechenzentrum GmbH zu übermitteln.
 (3) Folgende Daten sind gemäß Art. 16 Abs. 2 Verordnung (EG) Nr. 1071/09 in das Verkehrsunternehmensregister einzutragen:
 - 1. Name und Rechtsform des Unternehmens;
@@ -489,7 +495,12 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
 - 3. Namen der Verkehrsleiter, die zur Erfüllung der Voraussetzungen hinsichtlich Zuverlässigkeit und fachlicher Eignung benannt wurden, oder gegebenenfalls eines rechtlichen Vertreters;
 - 4. Art der Konzession und Anzahl der Kraftfahrzeuge, für die die Konzession erteilt wurde, und gegebenenfalls laufende Nummer der Gemeinschaftslizenz und der beglaubigten Kopien;
 - 5. Anzahl, Kategorie und Art der in § 5 Abs. 2 Z 3 genannten schwerwiegenden Verstöße, die in den vorangehenden zwei Jahren zu einer rechtskräftigen Verurteilung oder einer Bestrafung geführt haben;
-- 6. Namen der Personen, die für ungeeignet erklärt wurden, als Verkehrsleiter die Verkehrstätigkeiten eines Unternehmens zu leiten, solange die Zuverlässigkeit der betreffenden Person nicht wieder hergestellt ist.
+- 6. Namen der Personen, die für ungeeignet erklärt wurden, als Verkehrsleiter die Verkehrstätigkeiten eines Unternehmens zu leiten, solange die Zuverlässigkeit der betreffenden Person nicht wieder hergestellt ist;
+- 7. die amtlichen Kennzeichen der Fahrzeuge, über die das Unternehmen verfügt, wobei die Mietfahrzeuge gesondert einzutragen sind;
+- 8. die Anzahl der am 31. Dezember des Vorjahres in einem Unternehmen beschäftigten Personen;
+- 9. die Risikoeinstufung des Unternehmens gemäß § 103c des Kraftfahrgesetzes 1967, BGBl. Nr. 267/1967.
+(3a) Der Dachverband der Sozialversicherungsträger hat im Auftrag der Bundesministerin bzw. des Bundesministers für Innovation, Mobilität und Infrastruktur der Bundesrechenzentrum GmbH bis 28. Februar jeden Kalenderjahres die Anzahl der mit Stichtag 31. Dezember des vorangegangenen Jahres in den Güterbeförderungsunternehmen unselbstständig beschäftigten Personen, für welche die Bundesrechenzentrum GmbH die Kennziffern des Unternehmensregisters übermittelt, bekanntzugeben. Zum Zweck der Ermittlung der Anzahl dieser Personen ist der Dachverband berechtigt, die bei ihm gespeicherten Daten mit den Kennziffern im Unternehmensregister (§ 25 Abs. 1 Z 7 des Bundesstatistikgesetzes 2000, BGBl. I Nr. 163/1999) aller im Verkehrsunternehmensregister gespeicherten Güterkraftverkehrsunternehmen zu verknüpfen. Die Bundesrechenzentrum GmbH hat zu diesem Zweck dem Dachverband der Sozialversicherungsträger jeweils bis 31. Jänner jeden Jahres die Kennziffern im Unternehmensregister (§ 25 Abs. 1 Z 7 Bundesstatistikgesetz) aller im Verkehrsunternehmensregister gespeicherten Güterkraftverkehrsunternehmen bekanntzugeben.
+(3b) Die Gemeinschaftseinrichtung der zum Betrieb der Kraftfahrzeug-Haftpflichtversicherung berechtigten Versicherer hat im Auftrag der Bundesministerin bzw. des Bundesministers für Innovation, Mobilität und Infrastruktur der Bundesrechenzentrum GmbH täglich die amtlichen Kennzeichen der Fahrzeuge der Fahrzeugklassen N1, N2 und N3, sowie die Anhänger der Klassen O1, O2, O3 und O4, über die ein Güterkraftverkehrsunternehmen verfügt, bekanntzugeben. Zum Zweck der Ermittlung der amtlichen Kennzeichen ist die Gemeinschaftseinrichtung berechtigt, die bei ihr gespeicherten Daten mit den Kennziffern im Unternehmensregister (§ 25 Abs. 1 Z 7 Bundesstatistikgesetz) aller im Verkehrsunternehmensregister gespeicherten Güterkraftverkehrsunternehmen zu verknüpfen. Die Bundesrechenzentrum GmbH hat zu diesem Zweck der Gemeinschaftseinrichtung der zum Betrieb der Kraftfahrzeug-Haftpflichtversicherung berechtigten Versicherer die Kennziffern im Unternehmensregister (§ 25 Abs. 1 Z 7 Bundesstatistikgesetz) aller im Verkehrsunternehmensregister gespeicherten Güterkraftverkehrsunternehmen bekanntzugeben.
 (4) Die gemäß § 20 Abs. 5 zuständigen Behörden können auf die jeweils in Betracht kommenden Daten zugreifen und diese verarbeiten. Das Verkehrsunternehmensregister hat eine vollständige Protokollierung aller Datenabfragen vorzunehmen, aus der erkennbar ist, welcher Person welche Daten aus dem Verkehrsunternehmensregister übermittelt wurden. Diese Protokolldaten sind zu speichern und drei Jahre nach der Entstehung dieser Daten zu löschen.
 (5) Zusätzlich zu den in Abs. 3 genannten Daten sind folgende Daten in das Verkehrsunternehmensregister einzutragen:
 - 1. bei natürlichen Personen das Geburtsdatum;
@@ -554,20 +565,20 @@ zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 § 24f. Jeder selbstständige Kraftfahrer hat Aufzeichnungen über die von ihm geleistete Arbeitszeit zu führen und diese mindestens 2 Jahre lang aufzubewahren. Diese Aufzeichnungen sind der Behörde nach Aufforderung lückenlos und geordnet nach Datum zur Verfügung zu stellen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40242609","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
+<!-- {"label":"§ 25","id":"NOR40270538","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **ABSCHNITT X**
 **Schluß- und Übergangsbestimmungen**
 **Verweisungen**
 § 25. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 (2) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 1071/09 verwiesen wird, ist die Verordnung (EG) Nr. 1071/2009 zur Festlegung gemeinsamer Regeln für die Zulassung zum Beruf des Kraftverkehrsunternehmers und zur Aufhebung der Richtlinie 96/26/EG des Rates, ABl. Nr. L 300 vom 14.11.2009 S. 51, anzuwenden.
-(3) Soweit in diesem Bundesgesetz auf die Richtlinie 2003/59/EG verwiesen wird, ist die Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates vom 15.07.2003 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates, ABl. Nr. L 226 vom 10.09.2003, S. 4, geändert durch die Richtlinie 2004/66/EG vom 26.04.2004, ABl. Nr. L 168 vom 01.05.2004, S. 35, anzuwenden.
+(3) Soweit in diesem Bundesgesetz auf die Richtlinie (EU) 2022/2561 verwiesen wird, ist die Richtlinie (EU) 2022/2561 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr, ABl. Nr. L 330 vom 23.12.2022 S. 46, anzuwenden.
 (4) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 1072/09 verwiesen wird, ist die Verordnung (EG) Nr. 1072/2009 über gemeinsame Regeln für den Zugang zum Markt des grenzüberschreitenden Güterkraftverkehrs, ABl. Nr. L 300 vom 14.11.2009 S. 72, anzuwenden.
 (5) Soweit in diesem Bundesgesetz auf die Richtlinie 2003/109/EG verwiesen wird, ist die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.1.2004 S. 44, in der Fassung der Richtlinie 2011/51/EU, ABl. Nr. L 132 vom 19.5.2011 S. 1, anzuwenden.
 (6) Soweit in diesem Bundesgesetz auf die Richtlinie 2006/126/EG verwiesen wird, ist die Richtlinie 2006/126/EG über den Führerschein, ABl. Nr. L 403 vom 30.12.2006 S. 18, in der Fassung der Richtlinie 2020/612/EU, ABl. Nr. L 141 vom 5.5.2020 S. 9, anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40271336","since":"2022-05-21","amended_by":"BGBl. I Nr. 41/2025"} -->
+<!-- {"label":"§ 26","id":"NOR40270545","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Übergangsbestimmungen**
 § 26. (1) Berechtigungen zur gewerbsmäßigen Beförderung von Gütern im Umfang des § 5 Abs. 1 dieses Bundesgesetzes, in der Fassung BGBl. Nr. 126/1993, die auf Grund der bisher in Geltung gestandenen Vorschriften erlangt oder aufrechterhalten worden sind, gelten nach Maßgabe ihres sachlichen Inhaltes und der folgenden Bestimmungen als entsprechende Berechtigungen im Sinne der Bestimmungen dieses Bundesgesetzes, in der Fassung BGBl. Nr. 126/1993, und der Gewerbeordnung 1994.
@@ -583,23 +594,25 @@ zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 (11) Bestehende Konzessionen, bei deren Erteilung der Antragsteller von den Voraussetzungen des § 5 Abs. 7 in der Fassung vor dem Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2025 befreit wurde, bleiben aufrecht.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40022580","since":"2001-08-11","amended_by":"BGBl. I Nr. 106/2001"} -->
+<!-- {"label":"§ 27","id":"NOR40270540","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Vollziehung**
-§ 27. Mit der Vollziehung ist der Bundesminister für Verkehr, Innovation und Technologie, hinsichtlich des § 14 im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit, betraut.
+§ 27. Mit der Vollziehung ist der Bundesminister für Innovation, Mobilität und Infrastruktur, hinsichtlich des § 14 im Einvernehmen mit dem Bundesminister für Wirtschaft, Energie und Tourismus, betraut.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40242611","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
+<!-- {"label":"§ 27a","id":"NOR40270541","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Bezugnahme auf Richtlinien**
-§ 27a. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Gemeinschaft umgesetzt:
+§ 27a. (1) Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
 - 1. Richtlinie 2002/15/EG zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransports ausüben, ABl. Nr. L 80 vom 23.03.2002 S. 35;
 - 2. Richtlinie 2006/1/EG über die Verwendung von ohne Fahrer gemieteten Fahrzeugen im Güterkraftverkehr, ABl. Nr. L 33 vom 04.02.2006 S. 82;
-- 3. Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates vom 15.07.2003 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates, ABl. Nr. L 226 vom 10.09.2003, S. 4, geändert durch die Richtlinie 2004/66/EG vom 26.04.2004, ABl. Nr. L 168 vom 01.05.2004, S. 35.
-- 4. Richtlinie 2018/645/EU zur Änderung der Richtlinie 2003/59/EG über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und der Richtlinie 2006/126/EG über den Führerschein, ABl. Nr. L 112 vom 02.05.2018 S. 29.
+- 3. Richtlinie (EU) 2022/2561 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr, ABl. Nr. L 330 vom 23.12.2022 S. 46;
+- 4. Richtlinie (EU) 2018/645 zur Änderung der Richtlinie 2003/59/EG über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und der Richtlinie 2006/126/EG über den Führerschein, ABl. Nr. L 112 vom 02.05.2018 S. 29;
+- 5. Richtlinie (EU) 2022/738 zur Änderung der Richtlinie 2006/1/EG über die Verwendung von ohne Fahrer gemieteten Fahrzeugen im Güterkraftverkehr, ABl. Nr. L 137 vom 16.05.2022 S. 1.
+(2) Nationale Kontaktstelle für den Informationsaustausch mit den anderen Mitgliedstaaten gemäß Art. 3a Abs. 2 der Richtlinie 2006/1/EG über die Verwendung von ohne Fahrer gemieteten Fahrzeugen im Güterkraftverkehr, ABl. Nr. L 33 vom 04.02.2006 S. 82, in der Fassung der Richtlinie (EU) 2022/738, ABl. Nr. L 137 vom 16.05.2022 S. 1, ist die Bundesministerin bzw. der Bundesminister für Innovation, Mobilität und Infrastruktur.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40242612","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
+<!-- {"label":"§ 28","id":"NOR40270542","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Inkrafttreten**
 § 28. (1) § 3 Abs. 3 und § 6 Abs. 1 (Anm.: richtig: idF BGBl. I Nr. 17/1998) treten mit 1. September 1995 in Kraft.
@@ -609,3 +622,4 @@ zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 (5) § 24a Abs. 4 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
 (6) § 21 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
 (7) § 1 Abs. 3, § 5 Abs. 7 Z 1 und 8, § 9 Abs. 4, § 19 Abs. 1, 3 und 4, § 19a Abs. 1, § 23 Abs. 1a, 4 und 10, § 24, § 25 Abs. 5 und 6 und § 27a Z 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2022 treten mit Ablauf des Tages der Kundmachung des genannten Gesetzes in Kraft; gleichzeitig treten § 9 Abs. 3 und 9 und § 23 Abs. 1 Z 10 außer Kraft. § 19d tritt mit 1. April 2022 in Kraft. § 1 Abs. 1 und 2, § 2 Abs. 3a, § 5 Abs. 1 und 1b und § 26 Abs. 10 treten mit 21. Mai 2022 in Kraft. Anträge auf Erteilung einer Konzession für die gewerbsmäßige Beförderung von Gütern gemäß § 1 Abs. 1 Z 3 und Anmeldungen für die Prüfung der fachlichen Eignung (§ 5 Abs. 4) sind bereits ab dem der Kundmachung folgenden Tag zulässig.
+(8) § 3 Abs. 3, § 5 Abs. 1a § 6 Abs. 4, § 6b samt Überschrift, § 7 Abs. 1, § 7a Abs. 2, § 19 Abs. 1 Z 1 und Abs. 4, § 19a Abs. 1 und 3, § 19b Abs. 1, § 19d Abs. 4 und 5, § 20 Abs. 1, 2 und Abs. 5 Z 9, § 24a Abs. 3 Z 6, 7, 8 und 9, Abs. 3a und 3b, § 25 Abs. 3, § 26 Abs. 12 und § 27a in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2025 treten mit Ablauf des Tages der Kundmachung des genannten Gesetzes in Kraft. § 24 tritt drei Monate nach dem Tag der Kundmachung dieses Bundesgesetzes in Kraft. § 26 Abs. 11 tritt rückwirkend mit 18. März 2022 in Kraft.

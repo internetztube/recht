@@ -57,7 +57,7 @@ Dieses Bundesgesetz gilt nicht für die gewerbsmäßige Beförderung von Persone
 (3) Setzt der Konzessionsinhaber weniger Kraftfahrzeuge ein, als vom Konzessionsumfang umfasst sind, so bedarf dies keiner Genehmigung. Die finanzielle Leistungsfähigkeit ist jedoch, solange keine entsprechende Änderung des Konzessionsumfanges beantragt wird, weiterhin für den in der Konzession angeführten Umfang nachzuweisen. Wird der Konzessionsumfang eingeschränkt, so sind die überzähligen, gemäß der Verordnung (EG) Nr. 1073/09 ausgegebenen beglaubigten Abschriften der Gemeinschaftslizenz unverzüglich bei der Konzessionsbehörde abzugeben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40229008","since":"2021-01-08","amended_by":"BGBl. I Nr. 13/2021"} -->
+<!-- {"label":"§ 5","id":"NOR40270578","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Voraussetzungen für die Erteilung der Konzession**
 § 5. (1) Die Konzession darf nur erteilt werden, wenn neben den allgemeinen Voraussetzungen für die Ausübung eines reglementierten Gewerbes folgende Voraussetzungen gemäß Art. 3 Verordnung (EG) Nr. 1071/09 erfüllt sind:
@@ -67,7 +67,7 @@ Dieses Bundesgesetz gilt nicht für die gewerbsmäßige Beförderung von Persone
 - 4. eine tatsächliche und dauerhafte Niederlassung in Österreich.
 Z 1 bis 4 gilt auch für die nicht von der Verordnung (EG) Nr. 1071/09 erfassten Gewerbe. Der Bewerber hat überdies entsprechend dem beabsichtigten Konzessionsumfang (§ 4) in der in Aussicht genommenen Standortgemeinde oder einer daran unmittelbar angrenzenden Gemeinde über die erforderlichen Abstellplätze außerhalb von Straßen mit öffentlichem Verkehr zu verfügen. Sämtliche Voraussetzungen müssen während der gesamten Dauer der Gewerbeausübung vorliegen. Werden diese Voraussetzungen vom Gewerbetreibenden nicht mehr erfüllt, so ist die Konzession zu entziehen. Die §§ 87 bis 91 GewO 1994 bleiben hiervon unberührt. Die zuständige Gliederung der Landeskammer der gewerblichen Wirtschaft ist vor der Erteilung der Konzession aufzufordern, zur Frage der Leistungsfähigkeit des Betriebes eine Stellungnahme abzugeben.
 (2) Für das Gästewagen-Gewerbe mit Personenkraftwagen sind die finanzielle Leistungsfähigkeit (Abs. 1 Z 2) und die fachliche Eignung (Befähigungsnachweis) (Abs. 1 Z 3) nicht erforderlich.
-(2a) Beim Ausflugswagen-Gewerbe, Stadtrundfahrten-Gewerbe und Mietwagen-Gewerbe mit Omnibussen sind die Voraussetzungen gemäß Abs. 1 Z 1 bis 4 der zur Erteilung der Konzession zuständigen Behörde mindestens alle fünf Jahre ab Erteilung der Konzession nachzuweisen. Überprüfungen im Rahmen der Erteilung einer Gemeinschaftslizenz gemäß Art. 4 der Verordnung (EG) Nr. 1073/09 gelten als Überprüfung der Voraussetzungen gemäß Abs. 1 Z 1 bis 4.
+(2a) Beim Ausflugswagen-Gewerbe, Stadtrundfahrten-Gewerbe und Mietwagen-Gewerbe mit Omnibussen sind die Voraussetzungen gemäß Abs. 1 Z 1 bis 4 der zur Erteilung der Konzession zuständigen Behörde mindestens alle zehn Jahre ab Erteilung der Konzession nachzuweisen. Überprüfungen im Rahmen der Erteilung einer Gemeinschaftslizenz gemäß Art. 4 der Verordnung (EG) Nr. 1073/09 gelten als Überprüfung der Voraussetzungen gemäß Abs. 1 Z 1 bis 4.
 (2b) Beim Personenbeförderungsgewerbe mit Pkw (Taxi) sind der zur Erteilung der Konzession zuständigen Behörde mindestens alle 5 Jahre ab Erteilung der Konzession nachzuweisen
 - 1. dass die Voraussetzung gemäß Abs. 1 Z 1 gegeben ist und
 - 2. dass keine Rückstände an Steuern und, soweit dies in Betracht kommt, an Beiträgen zur Sozialversicherung bestehen, die aus unternehmerischer Tätigkeit geschuldet werden. Als Nachweis über das Nichtvorhandensein von Rückständen an Steuern und Sozialversicherungsbeiträgen kommen insbesondere eine Unbedenklichkeitsbescheinigung des Finanzamtes oder eine entsprechende Erklärung der zuständigen Sozialversicherungsträger in Betracht; die Nachweise dürfen nicht älter als drei Monate sein.
@@ -133,6 +133,12 @@ festzulegen.
 (6) Die zur gewerbsmäßigen Beförderung von Personen verwendeten Kraftfahrzeuge müssen im Zulassungsschein bzw. in der Zulassungsbescheinigung die der Gewerbeart entsprechende Verwendungsbestimmung gemäß Anlage 4 der Zulassungsstellenverordnung – ZustV, BGBl. II Nr. 464/1998 in der jeweils geltenden Fassung, eingetragen haben. Die Zulassung des Fahrzeuges hat am dauernden Standort gem. § 40 Abs. 1 KFG zu erfolgen.
 (7) Für weitere Betriebsstätten gelten die Bestimmungen der §§ 46 bis 48 GewO 1994 mit den Maßgaben, dass der Konzessionsinhaber in der Gemeinde der weiteren Betriebsstätte oder einer daran unmittelbar angrenzenden Gemeinde über die für die dort betriebenen Kraftfahrzeuge erforderlichen Abstellplätze außerhalb von Straßen mit öffentlichem Verkehr zu verfügen hat und dass an die Stelle der Bezirksverwaltungsbehörde die Konzessionsbehörde tritt. Werden die erforderlichen Abstellplätze nicht nachgewiesen, so hat die Behörde die Ausübung des Gewerbes in der weiteren Betriebstätte zu untersagen.
 
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40270589","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
+
+**Pflichten des Unternehmers**
+§ 10a. Der Unternehmer hat die amtlichen Kennzeichen der Mietfahrzeuge der Fahrzeugklassen M2 und M3, sowie die Anhänger der Klassen O1, O2, O3 und O4, über die das Unternehmen verfügt, unverzüglich nach Beginn und Ende der Miete an die konzessionserteilende Behörde zu melden.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40229010","since":"2021-01-08","amended_by":"BGBl. I Nr. 13/2021"} -->
 
@@ -150,11 +156,11 @@ sind oder eine genehmigungsfreie Gelegenheitsfahrt gemäß einer in Z 4 und 5 ge
 (5) Der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann anordnen, dass die gewerbsmäßige Beförderung von Personen nach, durch oder aus Österreich durch ausländische Unternehmer ohne die in Abs. 1 Z 2 vorgeschriebene Genehmigung gestattet ist, wenn und insoweit der betreffende ausländische Staat in dieser Hinsicht Gegenseitigkeit einräumt oder wenn wirtschaftliche Interessen Österreichs dies rechtfertigen; die Aufnahme neuer Fahrgäste durch ausländische Unternehmen im Bundesgebiet bedarf aber jedenfalls der in Abs. 1 Z 2 vorgeschriebenen Genehmigung.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40229011","since":"2021-01-08","amended_by":"BGBl. I Nr. 13/2021"} -->
+<!-- {"label":"§ 11a","id":"NOR40270579","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Gemeinschaftslizenz**
 § 11a. (1) Die Gemeinschaftslizenz gemäß § 11 Abs. 1 Z 1 und die beglaubigten Kopien gemäß § 11 Abs. 1 Z 1 entsprechen dem Muster in Anhang II der Verordnung (EG) Nr. 1073/09. Die Gestaltung der Gemeinschaftslizenz (Sicherheitsmerkmale) ist durch Verordnung der Bundesministerin/des Bundesministers für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie festzulegen.
-(2) Die Gemeinschaftslizenz wird für die Dauer von fünf Jahren ausgestellt.
+(2) Die Gemeinschaftslizenz wird für die Dauer von zehn Jahren ausgestellt.
 (3) Die Seriennummern der Gemeinschaftslizenz und der beglaubigten Kopien, die gemäß § 18a Abs. 3 in das Verkehrsunternehmensregister einzutragen sind, müssen aus lateinischen Buchstaben und arabischen Ziffern bestehen. Die Seriennummer muss mit den Buchstaben „AT“, danach einem Bindestrich gefolgt von einem oder zwei Buchstaben als Bezeichnung der Behörde, die die Gemeinschaftslizenz oder die beglaubigte Kopie ausgibt, beginnen. Auf die Bezeichnung der Behörde haben ein Bindestrich, der Buchstabe „P“, ein Bindestrich, die letzten beiden Stellen der Jahreszahl des Ausgabejahres der Gemeinschaftslizenz, ein weiterer Bindestrich und danach eine fortlaufende Ausgabenummer, bezogen auf das Ausgabejahr, als vierstellige Zahl zu folgen; im Fall einer beglaubigten Kopie ist zusätzlich nach einem weiteren Bindestrich die Nummer der Kopie als vierstellige Zahl anzufügen. Leerstellen in der Seriennummer sind nicht zulässig; die Ausgabenummern und die Nummern der Kopien sind nach dem Muster „0001“ bis „9999“ auszuführen.
 (4) Als Bezeichnung der Behörde (Abs. 2) sind folgende Buchstaben zu verwenden:
 - – für die Landeshauptfrau/den Landeshauptmann von Burgenland: B
@@ -216,7 +222,7 @@ im Vorhinein bekanntzugeben. Wurde eine Verordnung gem. Abs. 1 erlassen, darf de
 (6) Die im Abs. 1 festgelegten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40242617","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
+<!-- {"label":"§ 14a","id":"NOR40270580","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Fahrerqualifizierungsnachweis**
 § 14a. (1) Lenker von Kraftfahrzeugen für die gewerbsmäßige Beförderung von Personen mit Omnibussen,
@@ -225,7 +231,7 @@ im Vorhinein bekanntzugeben. Wurde eine Verordnung gem. Abs. 1 erlassen, darf de
 und
 - 3. denen nach dem 9. September 2008 eine Lenkberechtigung für die Klassen D1, D1E, D oder DE erstmals erteilt wurde,
 haben einen von der zuständigen Behörde eines Mitgliedstaates ausgestellten Fahrerqualifizierungsnachweis mitzuführen und den Aufsichtsorganen auf Verlangen auszuhändigen.
-(2) In Abs. 1 Z 1 und 2 genannte Lenker von Kraftfahrzeugen für die gewerbsmäßige Beförderung von Personen mit Omnibussen, denen vor dem 10. September 2008 eine Lenkberechtigung für die Klasse D erstmals erteilt wurde, haben ab dem 10. September 2013 einen von der zuständigen Behörde eines Mitgliedstaates ausgestellten Fahrerqualifizierungsnachweis mitzuführen und den Aufsichtsorganen auf Verlangen auszuhändigen.
+(2) In Abs. 1 Z 1 und 2 genannte Lenker von Kraftfahrzeugen für die gewerbsmäßige Beförderung von Personen mit Omnibussen, denen vor dem 10. September 2008 eine Lenkberechtigung für die Klassen D1, D1E, D oder DE erstmals erteilt wurde, haben ab dem 10. September 2013 einen von der zuständigen Behörde eines Mitgliedstaates ausgestellten Fahrerqualifizierungsnachweis mitzuführen und den Aufsichtsorganen auf Verlangen auszuhändigen.
 (3) Ausgenommen von den Bestimmungen der Abs. 1 und 2 sind Lenker von:
 - 1. Kraftfahrzeugen, deren höchstzulässige Bauartgeschwindigkeit nicht über 45 km/h liegt;
 - 2. Kraftfahrzeugen, die von den Streitkräften, dem Katastrophenschutz, der Feuerwehr und den für die Aufrechterhaltung der öffentlichen Ordnung zuständigen Kräften eingesetzt werden oder ihrer Kontrolle unterstellt sind, wenn die Beförderung im Rahmen der diesen Diensten zugewiesenen Aufgaben ausgeführt wird;
@@ -236,11 +242,11 @@ haben einen von der zuständigen Behörde eines Mitgliedstaates ausgestellten Fa
 - 7. Kraftfahrzeugen, die vom Wartungspersonal ohne Fahrgäste zu einer Wartungsstätte oder wieder zurück gefahren werden, die sich in der Nähe des nächsten, vom Verkehrsunternehmer genutzten Wartungsstandorts befindet, sofern das Führen des Fahrzeugs nicht die Hauptbeschäftigung des Fahrers darstellt.
 (4) Als Fahrerqualifizierungsnachweise gelten:
 - 1. eine von der zuständigen Behörde eines Mitgliedstaates neben der Fahrzeugklasse in Lenkberechtigungen vorgenommene Eintragung des harmonisierten Codes „95“ der Union gemäß Anhang I der Richtlinie 2006/126/EG oder
-- 2. ein von der zuständigen Behörde eines Mitgliedstaates ausgestellter Fahrerqualifizierungsnachweis nach dem Modell in Anhang II der Richtlinie 2003/59/EG.
+- 2. ein von der zuständigen Behörde eines Mitgliedstaates ausgestellter Fahrerqualifizierungsnachweis nach dem Modell in Anhang II der Richtlinie (EU) 2022/2561.
 (5) Für Lenker, die in § 14d genannt sind, ist von der Behörde ein Fahrerqualifizierungsnachweis für jeweils fünf Jahre auszustellen, wenn ein Nachweis über eine Grundqualifikation oder eine Weiterbildung vorgelegt wird. Die Bundesministerin/der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat durch Verordnung die Form, den Inhalt und die Vorgangsweise bei der Ausstellung des Fahrerqualifizierungsnachweises festzusetzen.
 
 ## § 14b
-<!-- {"label":"§ 14b","id":"NOR40242618","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
+<!-- {"label":"§ 14b","id":"NOR40270581","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Grundqualifikation**
 § 14b. (1) Lenker von Kraftfahrzeugen für die gewerbsmäßige Beförderung von Personen mit Omnibussen, denen nach dem 9. September 2008 eine Lenkberechtigung für die Klassen D1, D1E, D oder DE erstmals erteilt wurde, haben eine Grundqualifikation nachzuweisen. Der Nachweis der Grundqualifikation wird durch eine Bescheinigung über die erfolgreiche Ablegung einer theoretischen Prüfung vor einer Prüfungskommission und einer praktischen Fahrprüfung erbracht.
@@ -248,7 +254,7 @@ haben einen von der zuständigen Behörde eines Mitgliedstaates ausgestellten Fa
 - 1. ein geeigneter rechtskundiger Bediensteter des höheren Dienstes als Vorsitzender und
 - 2. zwei weitere Mitglieder unter Berücksichtigung der Sachgebiete der Prüfung, von denen ein Mitglied auf Grund eines Vorschlages der zuständigen Kammer für Arbeiter und Angestellte und ein Mitglied auf Grund eines Vorschlages des zuständigen Fachverbandes zu bestellen ist.
 Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erstattet, hat der Landeshauptmann die jeweilige Berufung nach Anhörung der säumigen Stelle vorzunehmen. Für die Abnahme der praktischen Fahrprüfung ist ein gemäß § 8 FSG-PV, BGBl. II Nr. 321/1997 in der Fassung BGBl. II Nr. 65/2006, bestellter Fahrprüfer zu berufen.
-(3) Der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat hinsichtlich der Prüfung zur Erlangung der Grundqualifikation durch Verordnung festzulegen:
+(3) Die Bundesministerin bzw. der Bundesminister für Innovation, Mobilität und Infrastruktur hat hinsichtlich der Prüfung zur Erlangung der Grundqualifikation durch Verordnung festzulegen:
 - 1. die Sachgebiete der Prüfung,
 - 2. die Form und Dauer der Prüfung,
 - 3. die Anforderungen an die Prüfer,
@@ -258,13 +264,13 @@ Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erst
 - 7. der vom Prüfling zu zahlende, dem besonderen Verwaltungsaufwand einschließlich einer angemessenen Entschädigung der Mitglieder der Prüfungskommission entsprechende Kostenbeitrag, wobei auch auf die wirtschaftlichen Verhältnisse des Prüflings Bedacht genommen werden kann,
 - 8. die aus den Kostenbeiträgen zu zahlende angemessene Entschädigung der Mitglieder der Prüfungskommission,
 - 9. die Voraussetzung für die Rückzahlung des Kostenbeitrags bei Nichtablegung oder teilweiser Ablegung der Prüfung sowie die Höhe des rückzuzahlenden Kostenbeitrags und
-- 10. die Prüfungen, die den Vorgaben der Richtlinie 2003/59/EG entsprechen und daher eine Prüfung gemäß Abs. 1 ersetzen.
+- 10. die Prüfungen, die den Vorgaben der Richtlinie (EU) 2022/2561 entsprechen und daher eine Prüfung gemäß Abs. 1 ersetzen.
 
 ## § 14c
-<!-- {"label":"§ 14c","id":"NOR40229019","since":"2021-01-08","amended_by":"BGBl. I Nr. 13/2021"} -->
+<!-- {"label":"§ 14c","id":"NOR40270582","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Weiterbildung**
-§ 14c. (1) Lenker von Kraftfahrzeugen für die gewerbsmäßige Beförderung von Personen mit Omnibussen, die Inhaber eines Fahrerqualifizierungsnachweises sind, müssen entweder alle fünf Jahre vor Ablauf der Gültigkeitsdauer des Fahrerqualifizierungsnachweises oder – wenn die Gültigkeitsdauer bereits abgelaufen ist – vor einer Wiederaufnahme der Tätigkeit eine Weiterbildung nachweisen. Lenker, denen vor dem 10. September 2008 eine Lenkberechtigung für die Klasse D erteilt wurde, haben spätestens bis zum 10. September 2013 oder, wenn die Tätigkeit zu diesem Zeitpunkt nicht ausgeübt wird, vor Aufnahme der Tätigkeit eine Weiterbildung nachzuweisen.
+§ 14c. (1) Lenker von Kraftfahrzeugen für die gewerbsmäßige Beförderung von Personen mit Omnibussen, die Inhaber eines Fahrerqualifizierungsnachweises sind, müssen entweder alle fünf Jahre vor Ablauf der Gültigkeitsdauer des Fahrerqualifizierungsnachweises oder – wenn die Gültigkeitsdauer bereits abgelaufen ist – vor einer Wiederaufnahme der Tätigkeit eine Weiterbildung nachweisen. Lenker, denen vor dem 10. September 2008 eine Lenkberechtigung für die Klassen D1, D1E, D oder DE erteilt wurde, haben spätestens bis zum 10. September 2013 oder, wenn die Tätigkeit zu diesem Zeitpunkt nicht ausgeübt wird, vor Aufnahme der Tätigkeit eine Weiterbildung nachzuweisen.
 (2) Die Weiterbildung darf nur von Ausbildungsstätten auf Grund einer Ermächtigung des Landeshauptmannes durchgeführt werden. Diese ist auf Antrag zu erteilen, wenn der Antragsteller die durch Verordnung des Bundesministers für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie festgelegten Voraussetzungen erfüllt. Die Ermächtigung ist zu widerrufen, wenn die Voraussetzungen für die Erteilung nicht mehr gegeben sind. Die Ausbildungsstätten haben als Nachweis über eine erfolgte Weiterbildung eine Bescheinigung auszustellen.
 (3) Der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat mit Verordnung nähere Vorschriften über die Sachgebiete, den Umfang und die Art der Weiterbildung, sowie über die Voraussetzungen, unter denen eine Ermächtigung gemäß Abs. 2 zu erteilen ist, über die Voraussetzungen, unter denen ein Ausbilder zugelassen wird, über den Weiterbildungsort und über die auszustellenden Bescheinigungen zu erlassen.
 
@@ -277,7 +283,7 @@ Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erst
 (3) Lenker, die ihren Hauptwohnsitz in Österreich haben oder bei einem in Österreich niedergelassenen Unternehmen arbeiten, können die Weiterbildung in Österreich durchlaufen.
 
 ## § 14e
-<!-- {"label":"§ 14e","id":"NOR40242623","since":"2022-04-01","amended_by":"BGBl. I Nr. 18/2022"} -->
+<!-- {"label":"§ 14e","id":"NOR40270583","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Berufskraftfahrerqualifikationsregister**
 § 14e. (1) Die Bundesministerin/der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat bei der Bundesrechenzentrum GmbH ein automationsunterstütztes zentrales Berufskraftfahrerqualifikationsregister zu führen. Sie/er ist Verantwortliche/r im Sinne des Art. 4 Z 7 der Verordnung (EU) Nr. 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S.1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021 S. 35. Die Bundesrechenzentrum GmbH ist Auftragsverarbeiter im Sinne des Art. 4 Z 8 der Datenschutz-Grundverordnung und damit zur Wahrnehmung der Datenschutzpflichten gemäß Artikel 28 Abs. 3 lit. a bis h der Datenschutz-Grundverordnung verpflichtet. Im Register sind sämtliche, von inländischen Behörden ausgestellte Fahrerqualifizierungsnachweise zu erfassen, um feststellen zu können, ob ein Berufskraftfahrer über die erforderliche Qualifikation verfügt.
@@ -299,11 +305,11 @@ Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erst
   - f) Führerscheinnummer;
   - g) Seriennummer des Nachweises;
   - h) Fahrzeugklassen.
-(4) Zum Zweck der Umsetzung von Artikel 10 Abs. 1 zweiter Unterabs. und Prüfung der Einhaltung von Artikel 10a der Richtlinie 2003/59/EG dürfen die Behörden gemäß Abs. 2 auf die Daten gemäß Abs. 3 lit. a und b zugreifen und diese verarbeiten. Das Berufskraftfahrerqualifikationsregister hat eine vollständige Protokollierung aller erfolgten Datenabfragen vorzunehmen, aus der erkennbar ist, welcher Person welche Daten aus dem Berufskraftfahrerqualifikationsregister übermittelt wurden. Diese Protokolldaten sind zu speichern und drei Jahre nach der Entstehung dieser Daten zu löschen.
+(4) Zum Zweck der Umsetzung von Art. 10 Abs. 1 zweiter Unterabsatz und zur Prüfung der Einhaltung von Art. 11 der Richtlinie (EU) 2022/2561 dürfen die Behörden gemäß Abs. 2 auf die Daten gemäß Abs. 3 zugreifen und diese verarbeiten. Das Berufskraftfahrerqualifikationsregister hat eine vollständige Protokollierung aller erfolgten Datenabfragen vorzunehmen, aus der erkennbar ist, welcher Person welche Daten aus dem Berufskraftfahrerqualifikationsregister übermittelt wurden. Diese Protokolldaten sind zu speichern und drei Jahre nach der Entstehung dieser Daten zu löschen.
 (5) Auskünfte aus dem Register sind im Wege der Datenfernverarbeitung zu erteilen:
-- 1. den Organen des Bundes, der Länder und der Gemeinden, und
+- 1. den Organen des Bundes, der Länder und der Gemeinden, sowie
 - 2. den zuständigen Behörden anderer Mitgliedstaaten,
-soweit sie für die Umsetzung und Überwachung der Einhaltung von Artikel 10a der Richtlinie 2003/59/EG zuständig sind und das Auskunftsersuchen der Prüfung der Einhaltung dieser Richtlinie dient.
+soweit sie für die Umsetzung und Überwachung der Einhaltung von Art. 11 der Richtlinie 2022/2561 zuständig sind und das Auskunftsersuchen der Prüfung der Einhaltung dieser Richtlinie dient.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40242619","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
@@ -381,19 +387,19 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
 § 17. Über Art. 24 Verordnung (EG) Nr. 1071/09 und Art. 20 Verordnung (EG) Nr. 1073/09 hinausgehende gegenseitige Amts- und Rechtshilfeabkommen bleiben aufrecht.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40242620","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
+<!-- {"label":"§ 18","id":"NOR40270585","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Verweisungen**
 § 18. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 (2) Soweit in diesem Bundesgesetz auf das Landverkehrsabkommen mit der Schweiz verwiesen wird, ist das Abkommen zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über den Güter- und Personenverkehr auf Schiene und Straße, ABl. Nr. L 114 vom 30.4.2002, S 91, anzuwenden.
 (3) Soweit in diesem Bundesgesetz auf das Interbus-Übereinkommen verwiesen wird, ist das Übereinkommen über die Personenbeförderung im grenzüberschreitenden Gelegenheitsverkehr mit Omnibussen, ABl. Nr. L 321 vom 26.11.2002, S 11, anzuwenden.
-(4) Soweit in diesem Bundesgesetz auf die Richtlinie 2003/59/EG verwiesen wird, ist die Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates vom 15.07.2003 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates, ABl. Nr. L 226 vom 10.09.2003, S. 4, geändert durch die Richtlinie 2004/66/EG vom 26.04.2004, ABl. Nr. L 168 vom 01.05.2004, S. 35, anzuwenden.
+(4) Soweit in diesem Bundesgesetz auf die Richtlinie (EU) 2022/2561 verwiesen wird, ist die Richtlinie (EU) 2022/2561 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr, ABl. Nr. L 330 vom 23.12.2022 S. 46, anzuwenden.
 (5) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 1071/09 verwiesen wird, ist die Verordnung (EG) Nr. 1071/2009 zur Festlegung gemeinsamer Regeln für die Zulassung zum Beruf des Kraftverkehrsunternehmers und zur Aufhebung der Richtlinie 96/26/EG des Rates, ABl. Nr. L 300 vom 14.11.2009 S. 51, anzuwenden.
 (6) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 1073/09 verwiesen wird, ist die Verordnung (EG) Nr. 1073/2009 über gemeinsame Regeln für den Zugang zum grenzüberschreitenden Personenkraftverkehrsmarkt und zur Änderung der Verordnung (EG) Nr. 561/2006, ABl. Nr. L 300 vom 14.11.2009 S. 88, anzuwenden.
 (7) Soweit in diesem Bundesgesetz auf die Richtlinie 2006/126/EG verwiesen wird, ist die Richtlinie 2006/126/EG über den Führerschein, ABl. Nr. L 403 vom 30.12.2006 S. 18, in der Fassung der Richtlinie 2020/612/EU, ABl. Nr. L 141 vom 5.5.2020 S. 9, anzuwenden.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR40229022","since":"2021-01-08","amended_by":"BGBl. I Nr. 13/2021"} -->
+<!-- {"label":"§ 18a","id":"NOR40270586","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **ABSCHNITT IV**
 **Erfassung der Verkehrsunternehmen**
@@ -406,7 +412,12 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
 - 3. Namen der Verkehrsleiter, die zur Erfüllung der Voraussetzungen hinsichtlich Zuverlässigkeit und fachlicher Eignung benannt wurden, oder gegebenenfalls eines rechtlichen Vertreters;
 - 4. Art der Konzession und Anzahl der Kraftfahrzeuge, für die die Konzession erteilt wurde, und gegebenenfalls laufende Nummer der Gemeinschaftslizenz und der beglaubigten Kopien;
 - 5. Anzahl, Kategorie und Art der in § 5 Abs. 3 Z 3 genannten schwerwiegenden Verstöße, die in den vorangehenden zwei Jahren zu einer rechtskräftigen Verurteilung oder einer Bestrafung geführt haben;
-- 6. Namen der Personen, die für ungeeignet erklärt wurden, als Verkehrsleiter die Verkehrstätigkeiten eines Unternehmens zu leiten, solange die Zuverlässigkeit der betreffenden Person nicht wieder hergestellt ist.
+- 6. Namen der Personen, die für ungeeignet erklärt wurden, als Verkehrsleiter die Verkehrstätigkeiten eines Unternehmens zu leiten, solange die Zuverlässigkeit der betreffenden Person nicht wieder hergestellt ist;
+- 7. die amtlichen Kennzeichen der Fahrzeuge, über die das Unternehmen verfügt;
+- 8. die Anzahl der am 31. Dezember des Vorjahres in einem Unternehmen beschäftigten Personen;
+- 9. die Risikoeinstufung des Unternehmens gemäß § 103c des Kraftfahrgesetzes 1967, BGBl. Nr. 267/1967.
+(3a) Der Dachverband der Sozialversicherungsträger hat im Auftrag der Bundesministerin bzw. des Bundesministers für Innovation, Mobilität und Infrastruktur der Bundesrechenzentrum GmbH bis 28. Februar jeden Kalenderjahres die Anzahl der mit Stichtag 31. Dezember des vorangegangenen Jahres in den Personenbeförderungsunternehmen unselbstständig beschäftigten Personen, für welche die Bundesrechenzentrum GmbH die Kennziffern des Unternehmensregisters übermittelt, bekanntzugeben. Zum Zweck der Ermittlung der Anzahl dieser Personen ist der Dachverband berechtigt, die bei ihm gespeicherten Daten mit den Kennziffern im Unternehmensregister (§ 25 Abs. 1 Z 7 Bundesstatistikgesetz) aller im Verkehrsunternehmensregister gespeicherten Personenkraftverkehrsunternehmen zu verknüpfen. Die Bundesrechenzentrum GmbH hat zu diesem Zweck dem Dachverband der Sozialversicherungsträger jeweils bis 31. Jänner jeden Jahres die Kennziffern im Unternehmensregister (§ 25 Abs. 1 Z 7 Bundesstatistikgesetz) aller im Verkehrsunternehmensregister gespeicherten Personenkraftverkehrsunternehmen bekanntzugeben.
+(3b) Die Gemeinschaftseinrichtung der zum Betrieb der Kraftfahrzeug-Haftpflichtversicherung berechtigten Versicherer hat im Auftrag der Bundesministerin bzw. des Bundesministers für Innovation, Mobilität und Infrastruktur der Bundesrechenzentrum GmbH täglich die amtlichen Kennzeichen der Fahrzeuge der Fahrzeugklassen M2 und M3, sowie die Anhänger der Klassen O1, O2, O3 und O4, über die ein Personenkraftverkehrsunternehmen verfügt, bekanntzugeben. Zum Zweck der Ermittlung der amtlichen Kennzeichen ist die Gemeinschaftseinrichtung berechtigt, die bei ihr gespeicherten Daten mit den Kennziffern im Unternehmensregister (§ 25 Abs. 1 Z 7 Bundesstatistikgesetz) aller im Verkehrsunternehmensregister gespeicherten Personenkraftverkehrsunternehmen zu verknüpfen. Die Bundesrechenzentrum GmbH hat zu diesem Zweck der Gemeinschaftseinrichtung der zum Betrieb der Kraftfahrzeug-Haftpflichtversicherung berechtigten Versicherer die Kennziffern im Unternehmensregister (§ 25 Abs. 1 Z 7 Bundesstatistikgesetz) aller im Verkehrsunternehmensregister gespeicherten Personenkraftverkehrsunternehmen bekanntzugeben.
 (4) Die gemäß § 16 Abs. 3 zuständigen Behörden können auf die jeweils in Betracht kommenden Daten zugreifen und diese verarbeiten. Das Verkehrsunternehmensregister hat eine vollständige Protokollierung aller Datenabfragen vorzunehmen, aus der erkennbar ist, welcher Person welche Daten aus dem Verkehrsunternehmensregister übermittelt wurden. Diese Protokolldaten sind zu speichern und drei Jahre nach der Entstehung dieser Daten zu löschen.
 (5) Zusätzlich zu den in Abs. 3 genannten Daten sind folgende Daten in das Verkehrsunternehmensregister einzutragen:
 - 1. bei natürlichen Personen das Geburtsdatum;
@@ -499,7 +510,7 @@ zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 (2) Am Tag des Inkrafttretens dieses Bundesgesetzes, in der Fassung BGBl. Nr. 129/1993, anhängige Verfahren sind nach der bis zum Inkrafttreten des Bundesgesetzes BGBl. Nr. 129/1993 geltenden Rechtslage zu Ende zu führen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40242621","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
+<!-- {"label":"§ 21","id":"NOR40270587","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Wirksamkeitsbeginn und Vollziehung**
 § 21. (1) Mit der Vollziehung, ausgenommen § 1 Abs. 3, ist der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie betraut.
@@ -512,12 +523,13 @@ zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 (8) Die §§ 3 Abs. 1 Z 2 und 3, 5 Abs. 2b, 2c, 4, 5a, 7 und 8 Z 1, 5 und 7, 6 Abs. 1 und 2, 10 Abs. 4 und 6, 13 Abs. 3 und 4, 14 Abs. 4, 16 Abs. 2 und 19 Abs. 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2019 treten mit 1. Jänner 2021 in Kraft. §§ 14 Abs. 1a und 1b treten mit 1. Jänner 2020 in Kraft. 19 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2019 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (9) § 14 Abs. 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2021 tritt mit 1. März 2021 in Kraft, § 14 Abs. 1c in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2021 tritt mit 1. Juni 2021 in Kraft.
 (10) Die §§ 14a Abs. 1, 3 und 4, 14b Abs. 1, 15 Abs. 10, 18 Abs. 7 und 22 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2022 treten mit Ablauf des Tages der Kundmachung des genannten Gesetzes in Kraft. § 14e tritt mit 1. April 2022 in Kraft.
+(11) § 5 Abs. 2a, § 10a samt Überschrift, § 11a Abs. 2, § 14a Abs. 2 und 4, § 14b Abs. 3, § 14c Abs. 1, § 14e Abs. 4 und 5, § 18 Abs. 4, § 18a Abs. 3 Z 6, 7, 8 und 9, Abs. 3a und 3b und § 22 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2025 treten mit Ablauf des Tages der Kundmachung des genannten Gesetzes in Kraft. § 15a tritt drei Monate nach dem Tag der Kundmachung dieses Bundesgesetzes in Kraft.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40242622","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
+<!-- {"label":"§ 22","id":"NOR40270588","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Bezugnahme auf Richtlinien**
 § 22. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Gemeinschaft umgesetzt:
 - 1. Richtlinie 2002/15/EG des europäischen Parlaments und des Rates vom 11. März 2002 zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransports ausüben, ABl. Nr. L 80 vom 23.03.2002, S. 35;
-- 2. Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates vom 15.07.2003 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates, ABl. Nr. L 226 vom 10.09.2003, S. 4, geändert durch die Richtlinie 2004/66/EG vom 26.04.2004, ABl. Nr. L 168 vom 01.05.2004, S. 35.
+- 2. Richtlinie (EU) 2022/2561 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr, ABl. Nr. L 330 vom 23.12.2022 S. 46;
 - 3. Richtlinie 2018/645/EU zur Änderung der Richtlinie 2003/59/EG über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und der Richtlinie 2006/126/EG über den Führerschein, ABl. Nr. L 112 vom 02.05.2018 S. 29.

@@ -78,18 +78,24 @@ language_status: "official"
 - 3. der wechselseitige Entfall nationaler Gebühren und Abgaben für die Erteilung von Konzessionen und mit diesen in Zusammenhang stehenden Bewilligungen.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40259180","since":"2024-01-01","amended_by":"BGBl. I Nr. 203/2023"} -->
+<!-- {"label":"§ 4a","id":"NOR40270590","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Verkehrsunternehmensregister**
-§ 4a. (1) Der Bundesminister bzw. die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat bei der Bundesrechenzentrum GmbH ein automationsunterstütztes zentrales Verkehrsunternehmensregister im Sinne des Artikels 16 Verordnung (EG) Nr. 1071/2009 zu führen. Im Register werden die im Inland zum Beruf des Personenkraftverkehrsunternehmers zugelassenen Unternehmen erfasst. Das Register wird zur Speicherung von Daten geführt, die erforderlich sind, um feststellen zu können, welche Personenkraftverkehrsunternehmen über eine Konzession verfügen, welche Verkehrsleiter oder rechtlichen Vertreter für diese Unternehmen bestellt wurden, über welche Art der Konzession diese Unternehmen verfügen, gegebenenfalls die laufende Nummer der Gemeinschaftslizenz und der beglaubigten Kopien. Weiters sind in dem Register auch die Anzahl, Kategorie und Art der schwerwiegenden Verstöße gemäß § 9 Abs. 2 und die Namen der Personen, die für ungeeignet erklärt wurden, die Verkehrstätigkeiten eines Unternehmens zu leiten, zu erfassen.
+§ 4a. (1) Der Bundesminister bzw. die Bundesministerin für Innovation, Mobilität und Infrastruktur hat bei der Bundesrechenzentrum GmbH ein automationsunterstütztes zentrales Verkehrsunternehmensregister im Sinne des Art. 16 der Verordnung (EG) Nr. 1071/2009 zu führen. Im Register werden die im Inland zum Beruf des Personenkraftverkehrsunternehmers zugelassenen Unternehmen erfasst. Das Register wird zur Speicherung von Daten geführt, die erforderlich sind, um feststellen zu können, welche Personenkraftverkehrsunternehmen über eine Zulassung zum Beruf des Personenkraftverkehrsunternehmers verfügen, welche Verkehrsleiterinnen und Verkehrsleiter oder rechtlichen Vertreter für diese Unternehmen bestellt wurden, über welche Art der Zulassung zum Beruf des Kraftverkehrsunternehmers diese Unternehmen verfügen, gegebenenfalls die laufende Nummer der Gemeinschaftslizenz und der beglaubigten Kopien. Weiters sind in dem Register auch die Anzahl, Kategorie und Art der schwerwiegenden Verstöße gemäß § 9 Abs. 2 Z 3 und die Namen der Personen zu erfassen, die für ungeeignet erklärt wurden, die Verkehrstätigkeiten eines Unternehmens zu leiten.
 (2) Die zuständige Aufsichtsbehörde (§ 3 Abs. 1 und 2) sowie die zuständigen Verwaltungsstrafbehörden (§ 47 Abs. 1 bis 5) haben die erforderlichen Daten online über eine gesicherte Datenverbindung an die Bundesrechenzentrum GmbH zu übermitteln.
-(3) Folgende Daten sind gemäß Artikel 16 Abs. 2 Verordnung (EG) Nr. 1071/2009 in das Verkehrsunternehmensregister einzutragen:
+(3) Folgende Daten sind gemäß Art. 16 Abs. 2 der Verordnung (EG) Nr. 1071/2009 in das Verkehrsunternehmensregister einzutragen:
 - 1. Name und Rechtsform des Unternehmens;
 - 2. Anschrift der Niederlassung;
-- 3. Namen der Verkehrsleiter, die zur Erfüllung der Voraussetzungen hinsichtlich Zuverlässigkeit und fachlicher Eignung benannt wurden, oder gegebenenfalls eines rechtlichen Vertreters des Unternehmens;
-- 4. Art der Konzession, Anzahl der im Kraftfahrlinienverkehr eingesetzten Kraftfahrzeuge und gegebenenfalls die laufende Nummer der Gemeinschaftslizenz und der beglaubigten Kopien;
-- 5. Anzahl, Kategorie und Art der in § 9 Abs. 2 genannten schwerwiegenden Verstöße, die in den vorangegangenen zwei Jahren zu einer rechtskräftigen Verurteilung oder einer Bestrafung geführt haben;
-- 6. Namen der Personen, die für ungeeignet erklärt wurden, die Verkehrstätigkeiten eines Unter-nehmens zu leiten, solange die Zuverlässigkeit der betreffenden Person nicht wieder hergestellt ist.
+- 3. Namen der Verkehrsleiter, die anerkanntermaßen die Anforderungen an Zuverlässigkeit und fachliche Eignung erfüllen, oder gegebenenfalls Name einer rechtlichen Vertreterin bzw. eines rechtlichen Vertreters des Unternehmens;
+- 4. Art der Zulassung zum Beruf des Kraftverkehrsunternehmers, Anzahl der Kraftfahrzeuge, für die die Zulassung zum Beruf des Personenkraftverkehrsunternehmers erteilt wurde und gegebenenfalls die laufende Nummer der Gemeinschaftslizenz und der beglaubigten Kopien;
+- 5. Anzahl, Kategorie und Art der in § 9 Abs. 2 Z 3 genannten schwerwiegenden Verstöße, die in den vorangegangenen zwei Jahren zu einer rechtskräftigen Verurteilung oder einer Bestrafung geführt haben;
+- 6. Namen der Personen, die für ungeeignet erklärt wurden, die Verkehrstätigkeiten eines Unternehmens zu leiten, solange die Zuverlässigkeit der betreffenden Person nicht wiederhergestellt ist;
+- 7. die amtlichen Kennzeichen der Fahrzeuge, über die das Unternehmen verfügt;
+- 8. die Anzahl der am 31. Dezember des Vorjahres in einem Unternehmen beschäftigten Personen;
+- 9. die Risikoeinstufung des Unternehmens gemäß § 103c des Kraftfahrgesetzes 1967 (KFG 1967), BGBl. Nr. 267/1967.
+(3a) Die zuständige Aufsichtsbehörde (§ 3 Abs. 1 und 2) hat die Kennziffer des Unternehmensregisters (§ 25 Abs. 1 Z 7 des Bundesstatistikgesetzes 2000, BGBl. I Nr. 163/1999) für jedes Personenkraftverkehrsunternehmen, bei welchem die Kennziffer des Unternehmensregisters noch nicht im Verkehrsunternehmensregister eingetragen ist, online über eine gesicherte Datenverbindung an die Bundesrechenzentrum GmbH zu übermitteln.
+(3b) Der Dachverband der Sozialversicherungsträger hat im Auftrag der Bundesministerin bzw. des Bundesministers für Innovation, Mobilität und Infrastruktur der Bundesrechenzentrum GmbH bis 28. Februar jeden Kalenderjahres die Anzahl der mit Stichtag 31. Dezember des vorangegangenen Jahres in den Personenkraftverkehrsunternehmen unselbstständig beschäftigten Personen, für welche die Bundesrechenzentrum GmbH die Kennziffern des Unternehmensregisters übermittelt, bekanntzugeben. Zum Zweck der Ermittlung der Anzahl dieser Personen ist der Dachverband berechtigt, die bei ihm gespeicherten Daten mit den Kennziffern im Unternehmensregister aller im Verkehrsunternehmensregister gespeicherten Personenkraftverkehrsunternehmen zu verknüpfen. Die Bundesrechenzentrum GmbH hat zu diesem Zweck dem Dachverband der Sozialversicherungsträger jeweils bis 31. Jänner jeden Jahres die Kennziffern im Unternehmensregister aller im Verkehrsunternehmensregister gespeicherten Personenkraftverkehrsunternehmen bekanntzugeben.
+(3c) Die Gemeinschaftseinrichtung der zum Betrieb der KraftfahrzeugHaftpflichtversicherung berechtigten Versicherer hat im Auftrag der Bundesministerin bzw. des Bundesministers für Innovation, Mobilität und Infrastruktur der Bundesrechenzentrum GmbH täglich die amtlichen Kennzeichen der Fahrzeuge der Fahrzeugklassen M2 und M3, sowie die Anhänger der Klassen O1, O2, O3 und O4, über die ein Personenkraftverkehrsunternehmen verfügt, bekanntzugeben. Zum Zweck der Ermittlung der amtlichen Kennzeichen ist die Gemeinschaftseinrichtung berechtigt, die bei ihr gespeicherten Daten mit den Kennziffern im Unternehmensregister aller im Verkehrsunternehmensregister gespeicherten Personenkraftverkehrsunternehmen zu verknüpfen. Die Bundesrechenzentrum GmbH hat zu diesem Zweck der Gemeinschaftseinrichtung der zum Betrieb der Kraftfahrzeug-Haftpflichtversicherung berechtigten Versicherer die Kennziffern im Unternehmensregister aller im Verkehrsunternehmensregister gespeicherten Personenkraftverkehrsunternehmen bekanntzugeben.
 (4) Die in Abs. 2 genannten Behörden können auf die jeweils in Betracht kommenden Daten zugreifen und diese verarbeiten. Das Verkehrsunternehmensregister hat eine vollständige Protokollierung aller Datenabfragen vorzunehmen, aus der erkennbar ist, welcher Person welche Daten aus dem Verkehrsunternehmensregister übermittelt wurden. Diese Protokolldaten sind zu speichern und drei Jahre nach der Entstehung dieser Daten zu löschen.
 (5) Zusätzlich zu den in Abs. 3 genannten Daten sind folgende Daten in das Verkehrsunternehmensregister einzutragen:
 - 1. bei natürlichen Personen das Geburtsdatum;
@@ -561,14 +567,15 @@ zu betreiben (Betriebspflicht);
 (5) Der Unternehmer kann für bestimmte räumliche oder sachlich abgegrenzte Bereiche des Betriebes eigene Leiter des Betriebsdienstes einsetzen. Auf diese ist Abs. 4 ebenfalls anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40259191","since":"2024-01-01","amended_by":"BGBl. I Nr. 203/2023"} -->
+<!-- {"label":"§ 42","id":"NOR40270591","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Meldepflichten**
 § 42. (1) Der Unternehmer, der Verkehrsleiter oder der Leiter des Betriebsdienstes hat der Aufsichtsbehörde anzuzeigen:
 - 1. Unfälle im Linienbetrieb, bei denen eine Person getötet oder schwer verletzt worden ist;
 - 2. Betriebsstörungen von mehr als 24 Stunden;
-- 3. sonstige Betriebsvorkommnisse von besonderer Bedeutung.
-- 4. sonstige Umstände von besonderer Bedeutung hinsichtlich Haltestellen, die von dem Berechtigungsinhaber bedient werden, insbesondere solche die die Sicherheit der Fahrgäste und die Verkehrssicherheit betreffen.
+- 3. sonstige Betriebsvorkommnisse von besonderer Bedeutung;
+- 4. sonstige Umstände von besonderer Bedeutung hinsichtlich Haltestellen, die von dem Berechtigungsinhaber bedient werden, insbesondere solche die die Sicherheit der Fahrgäste und die Verkehrssicherheit betreffen;
+- 5. die amtlichen Kennzeichen der Mietfahrzeuge der Fahrzeugklassen M2 und M3, sowie die Anhänger der Klassen O1, O2, O3 und O4, über die das Unternehmen verfügt, unverzüglich nach Beginn und Ende der Miete.
 (2) Bei Unfällen, in die ein Linienfahrzeug verwickelt war und bei denen eine Person getötet oder erkennbar schwer verletzt wurde, ist der Aufsichtsbehörde eine Durchschrift der von den Organen des öffentlichen Sicherheitsdienstes oder der Straßenaufsicht angefertigten Verkehrsunfallsanzeige zu übersenden.
 (3) Die Unternehmerin bzw. der Unternehmer oder die Verkehrsleiterin bzw. der Verkehrsleiter hat der Aufsichtsbehörde bis Ende Februar für das abgelaufene Kalenderjahr Meldung zu machen über:
 - 1. Art und Anzahl der im internationalen Linienverkehr verwendeten Fahrzeuge;
@@ -591,7 +598,7 @@ zu betreiben (Betriebspflicht);
 § 44. Fahrgäste haben bei Benützung der Linienfahrzeuge die behördlich genehmigten Beförderungsbedingungen zu beachten und den sich darauf beziehenden Anordnungen des Unternehmers und der im Fahrdienst tätigen Personen Folge zu leisten, widrigenfalls sie von der Fahrt ausgeschlossen werden können.
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR40242631","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
+<!-- {"label":"§ 44a","id":"NOR40270592","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Abschnitt V**
 **Bestimmungen über die Aus- und Weiterbildung von Fahrzeuglenkern**
@@ -610,11 +617,11 @@ denen eine Lenkberechtigung für die Klassen D1, D1E, D oder DE erteilt wurde, h
 - 7. Kraftfahrzeugen, für die ein Führerschein der Klassen D oder D1 erforderlich ist und die vom Wartungspersonal ohne Fahrgäste zu einer Wartungsstätte oder wieder zurück gefahren werden, die sich in der Nähe des nächsten, vom Verkehrsunternehmer genutzten Wartungsstandorts befindet, sofern das Führen des Fahrzeugs nicht die Hauptbeschäftigung der Fahrerin bzw. des Fahrers darstellt;
 (3) Als Fahrerqualifizierungsnachweise gelten:
 - 1. eine von der zuständigen Behörde eines Mitgliedstaates neben der Fahrzeugklasse in Lenkberechtigungen vorgenommene Eintragung des harmonisierten Codes „95“ der Union gemäß Anhang I der Richtlinie 2006/126/EG oder
-- 2. ein von der zuständigen Behörde eines Mitgliedstaates ausgestellter Fahrerqualifizierungsnachweis nach dem Modell in Anhang II der Richtlinie 2003/59/EG.
+- 2. ein von der zuständigen Behörde eines Mitgliedstaates ausgestellter Fahrerqualifizierungsnachweis nach dem Modell in Anhang II der Richtlinie (EU) 2022/2561.
 (4) Für Lenkerinnen bzw. Lenker, die in § 44d genannt sind, ist von der Behörde ein Fahrerqualifizierungsnachweis für jeweils fünf Jahre auszustellen, wenn ein Nachweis über eine Grundqualifikation oder eine Weiterbildung vorgelegt wird. Der Bundesminister bzw. die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat durch Verordnung die Form, den Inhalt und die Vorgangsweise bei der Ausstellung des Fahrerqualifizierungsnachweises festzusetzen.
 
 ## § 44b
-<!-- {"label":"§ 44b","id":"NOR40242632","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
+<!-- {"label":"§ 44b","id":"NOR40270593","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Grundqualifikation**
 § 44b. (1) Lenkerinnen bzw. Lenker von Omnibussen des Kraftfahrlinienverkehrs, denen nach dem 9. September 2008 eine Lenkberechtigung für die Klassen D1, D1E, D oder DE erstmals erteilt wurde, haben eine Grundqualifikation nachzuweisen. Der Nachweis der Grundqualifikation wird durch eine Bescheinigung über die erfolgreiche Ablegung einer theoretischen Prüfung vor einer Prüfungskommission und einer praktischen Fahrprüfung erbracht.
@@ -632,13 +639,13 @@ Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erst
 - 7. der von den Prüflingen zu zahlende, dem besonderen Verwaltungsaufwand einschließlich einer angemessenen Entschädigung der Mitglieder der Prüfungskommission entsprechende Kostenbeitrag, wobei auch auf die wirtschaftlichen Verhältnisse der Prüflinge Bedacht genommen werden kann,
 - 8. die aus den Kostenbeiträgen zu zahlende angemessene Entschädigung der Mitglieder der Prüfungskommission,
 - 9. die Voraussetzung für die Rückzahlung des Kostenbeitrags bei Nichtablegung oder teilweiser Ablegung der Prüfung sowie die Höhe des rückzuzahlenden Kostenbeitrags und
-- 10. die Prüfungen, die den Vorgaben der Richtlinie 2003/59/EG entsprechen und daher eine Prüfung gemäß Abs. 1 ersetzen.
+- 10. die Prüfungen, die den Vorgaben der Richtlinie (EU) 2022/2561 entsprechen und daher eine Prüfung gemäß Abs. 1 ersetzen.
 
 ## § 44c
-<!-- {"label":"§ 44c","id":"NOR40259192","since":"2024-01-01","amended_by":"BGBl. I Nr. 203/2023"} -->
+<!-- {"label":"§ 44c","id":"NOR40270594","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Weiterbildung**
-§ 44c. (1) Lenker von Omnibussen des Kraftfahrlinienverkehrs, die Inhaber eines Fahrerqualifizierungsnachweises sind, müssen entweder alle fünf Jahre vor Ablauf der Gültigkeitsdauer des Fahrerqualifizierungsnachweises oder wenn die Gültigkeitsdauer bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildung nachweisen. Lenker, denen vor dem 10. September 2008 eine Lenkberechtigung für die Klasse D erteilt wurde, haben spätestens bis zum 10. September 2013 oder, wenn die Tätigkeit zu diesem Zeitpunkt nicht ausgeübt wird, vor Aufnahme der Tätigkeit eine Weiterbildung nachzuweisen.
+§ 44c. (1) Lenker von Omnibussen des Kraftfahrlinienverkehrs, die Inhaber eines Fahrerqualifizierungsnachweises sind, müssen entweder alle fünf Jahre vor Ablauf der Gültigkeitsdauer des Fahrerqualifizierungsnachweises oder wenn die Gültigkeitsdauer bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildung nachweisen. Lenker, denen vor dem 10. September 2008 eine Lenkberechtigung für die Klassen D1, D1E, D oder DE erteilt wurde, haben spätestens bis zum 10. September 2013 oder, wenn die Tätigkeit zu diesem Zeitpunkt nicht ausgeübt wird, vor Aufnahme der Tätigkeit eine Weiterbildung nachzuweisen.
 (2) Die Weiterbildung darf nur von Ausbildungsstätten auf Grund einer Ermächtigung des Landeshauptmannes bzw. der Landeshauptfrau durchgeführt werden. Diese ist auf Antrag zu erteilen, wenn die Antragstellerin bzw. der Antragsteller die durch Verordnung des Bundesministers bzw. der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie festgelegten Voraussetzungen erfüllt. Die Ermächtigung ist zu widerrufen, wenn die Voraussetzungen für die Erteilung nicht mehr gegeben sind. Die Ausbildungsstätten haben als Nachweis über eine erfolgte Weiterbildung eine Bescheinigung auszustellen.
 (3) Der Bundesminister bzw. die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat mit Verordnung nähere Vorschriften über die Gegenstände, den Umfang und die Art der Ausbildung, sowie über die Voraussetzungen, unter denen eine Ermächtigung gemäß Abs. 2 zu erteilen ist, über die Voraussetzungen, unter denen eine Ausbilderin bzw. ein Ausbilder zugelassen wird, über den Weiterbildungsort und über die auszustellenden Bescheinigungen zu erlassen.
 
@@ -651,7 +658,7 @@ Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erst
 (3) Lenker, die ihren Hauptwohnsitz in Österreich haben oder bei einem in Österreich niedergelassenen Unternehmen arbeiten, können die Weiterbildung in Österreich durchlaufen.
 
 ## § 44e
-<!-- {"label":"§ 44e","id":"NOR40242636","since":"2022-04-01","amended_by":"BGBl. I Nr. 18/2022"} -->
+<!-- {"label":"§ 44e","id":"NOR40270595","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Berufskraftfahrerqualifikationsregister**
 § 44e. (1) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat bei der Bundesrechenzentrum GmbH ein automationsunterstütztes zentrales Berufskraftfahrerqualifikationsregister zu führen. Sie bzw. er ist Verantwortliche bzw. Verantwortlicher im Sinne des Art. 4 Z 7 der Verordnung (EU) Nr. 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S.1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021 S. 35. Die Bundesrechenzentrum GmbH ist Auftragsverarbeiter im Sinne des Art. 4 Z 8 der Datenschutz-Grundverordnung und damit zur Wahrnehmung der Datenschutzpflichten gemäß Artikel 28 Abs. 3 lit. a bis h der Datenschutz-Grundverordnung verpflichtet. Im Register sind sämtliche, von inländischen Behörden ausgestellte Fahrerqualifizierungsnachweise zu erfassen, um feststellen zu können, ob eine Berufskraftfahrerin bzw. ein Berufskraftfahrer über die erforderliche Qualifikation verfügt.
@@ -673,11 +680,11 @@ Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erst
   - f) Führerscheinnummer;
   - g) Seriennummer des Nachweises;
   - h) Fahrzeugklassen.
-(4) Zum Zweck der Umsetzung von Artikel 10 Abs. 1 zweiter Unterabs. und Prüfung der Einhaltung von Artikel 10a der Richtlinie 2003/59/EG dürfen die Behörden gemäß Abs. 2 auf die Daten gemäß Abs. 3 Z 1 und 2 zugreifen und diese verarbeiten. Das Berufskraftfahrerqualifikationsregister hat eine vollständige Protokollierung aller erfolgten Datenabfragen vorzunehmen, aus der erkennbar ist, welcher Person welche Daten aus dem Berufskraftfahrerqualifikationsregister übermittelt wurden. Diese Protokolldaten sind zu speichern und drei Jahre nach der Entstehung dieser Daten zu löschen.
+(4) Zum Zweck der Umsetzung von Artikel 10 Abs. 1 zweiter Unterabs. und Prüfung der Einhaltung von Art. 11 der Richtlinie (EU) 2022/2561 dürfen die Behörden gemäß Abs. 2 auf die Daten gemäß Abs. 3 Z 1 und 2 zugreifen und diese verarbeiten. Das Berufskraftfahrerqualifikationsregister hat eine vollständige Protokollierung aller erfolgten Datenabfragen vorzunehmen, aus der erkennbar ist, welcher Person welche Daten aus dem Berufskraftfahrerqualifikationsregister übermittelt wurden. Diese Protokolldaten sind zu speichern und drei Jahre nach der Entstehung dieser Daten zu löschen.
 (5) Auskünfte aus dem Register sind im Wege der Datenfernverarbeitung zu erteilen:
 - 1. den Organen des Bundes, der Länder und der Gemeinden, und
 - 2. den zuständigen Behörden anderer Mitgliedstaaten,
-soweit sie für die Umsetzung und Überwachung der Einhaltung von Artikel 10a der Richtlinie 2003/59/EG zuständig sind und das Auskunftsersuchen der Prüfung der Einhaltung dieser Richtlinie dient.
+soweit sie für die Umsetzung und Überwachung der Einhaltung von Art. 11 der Richtlinie (EU) 2022/2561 zuständig sind und das Auskunftsersuchen der Prüfung der Einhaltung dieser Richtlinie dient.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40259193","since":"2024-01-01","amended_by":"BGBl. I Nr. 203/2023"} -->
@@ -721,13 +728,13 @@ soweit sie für die Umsetzung und Überwachung der Einhaltung von Artikel 10a de
 (2) Durch Verordnung kann der Landeshauptmann bzw. die Landeshauptfrau festlegen, dass sich andere Straßen als Bundesautobahnen und Bundesschnellstraßen (BStG 1971, BGBl. Nr. 286) aus Gründen der Verkehrssicherheit und wegen ihres Bauzustandes für die Befahrung durch eine Kraftfahrlinie eigenen (§ 7 Abs. 1 Z 4 lit. a).
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40242633","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
+<!-- {"label":"§ 47","id":"NOR40270596","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Strafbestimmungen**
 § 47. (1) Wer als Berechtigungsinhaber gegen die Bestimmungen des § 20 Abs. 1 und als Verkehrsleiter gegen die Bestimmungen des § 20 Abs. 1a verstößt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 726 Euro bis zu 7 267 Euro zu bestrafen.
 (2) Wer als Reisevermittler, Reiseveranstalter, Fahrscheinverkäufer oder Busbahnhofbetreiber gemäß Artikel 3 lit. g, h, i und o der Verordnung (EU) Nr. 181/2011 gegen Bestimmungen der Verordnung (EU) Nr. 181/2011 verstößt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 726 Euro bis zu 7 267 Euro zu bestrafen.
 (3) Wer als Fahrzeuglenker gegen die Bestimmungen des § 20 Abs. 2 verstößt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 726 Euro zu bestrafen.
-(4) Wer gegen die Bestimmungen der auf Grund des § 46 Abs. 1 Z 1 lit. c ergangenen Verordnungen verstößt und hierdurch die öffentliche Sicherheit gefährdet, begeht hinsichtlich der Tat dann, wenn sie nicht gerichtlich strafbar ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit einer Geldstrafe von 726 Euro bis zu 7 267 Euro zu bestrafen.
+(4) Wer gegen die Bestimmungen der auf Grund des § 46 Abs. 1 Z 1 lit. c ergangenen Verordnungen verstößt und hierdurch die öffentliche Sicherheit gefährdet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit einer Geldstrafe von 726 Euro bis zu 7 267 Euro zu bestrafen.
 (5) Wer eine Kraftfahrlinie ohne die gemäß § 1 Abs. 3 erforderliche Berechtigung betreibt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit einer Geldstrafe von 2 180 Euro bis zu 7 267 Euro zu bestrafen.
 (6) Strafbar nach Abs. 1 ist der Berechtigungsinhaber auch dann, wenn er in § 20 Abs. 1 genannte Pflichten im Ausland verletzt. Örtlich zuständig ist diesfalls jene Behörde, in deren Sprengel der Lenker im Zuge einer Straßenkontrolle betreten wurde, sonst jene Behörde, in deren Sprengel der Grenzübertritt in das Bundesgebiet erfolgte.
 (7) Als vorläufige Sicherheit gemäß § 37a VStG, BGBl. Nr. 52/1991, kann bei Verdacht einer Übertretung nach Abs. 1 und 5 ein Betrag bis zu 7 267 Euro festgesetzt werden, bei Verdacht einer Übertretung nach Abs. 3 ein Betrag bis zu 726 Euro. Bei Verdacht einer Übertretung des Unternehmers gilt dabei der Lenker als Vertreter des Unternehmens, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei der Amtshandlung anwesend ist.
@@ -751,26 +758,26 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
 (2) Die Organe der Bundespolizei haben den nach diesem Bundesgesetz zuständigen Organen der Aufsichtsbehörden über deren Ersuchen zur Sicherung der Ausübung des Aufsichtsrechtes gemäß § 45 Abs. 1 im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40242634","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
+<!-- {"label":"§ 49","id":"NOR40270597","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Verweisungen**
 § 49. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 (2) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 1071/2009 verwiesen wird, ist die Verordnung (EG) Nr. 1071/2009 zur Festlegung gemeinsamer Regeln für die Zulassung zum Beruf des Kraftverkehrsunternehmers und zur Aufhebung der Richtlinie 96/26/EG des Rates, ABl. Nr. L 300 vom 14.11.2009, S. 51 anzuwenden.
 (3) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 1073/2009 verwiesen wird, ist die Verordnung (EG) Nr. 1073/2009 über gemeinsame Regeln für den Zugang zum grenzüberschreitenden Personenkraftverkehrsmarkt und zur Änderung der Verordnung (EG) Nr. 561/2006, ABl. Nr. L 300 vom 14.11.2009, S. 88 anzuwenden.
 (4) Soweit in diesem Bundesgesetz auf das Landverkehrsabkommen zwischen der Europäischen Union und der Schweizerischen Eidgenossenschaft verwiesen wird, ist das Abkommen zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über den Güter- und Personenverkehr auf Schiene und Straße, ABl. Nr. L 114 vom 30.4.2002, S. 91, anzuwenden.
-(5) Soweit in diesem Bundesgesetz auf die Richtlinie 2003/59/EG verwiesen wird, ist die Richtlinie 2003/59/EG über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr, ABl. Nr. L 226 vom 10.09.2003, S. 4, in der Fassung der Verordnung (EU) 2019/1243, ABl. Nr. L 198 vom 25.07.2019, S. 241, anzuwenden.
+(5) Soweit in diesem Bundesgesetz auf die Richtlinie (EU) 2022/2561 verwiesen wird, ist die Richtlinie (EU) 2022/2561 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr, ABl. Nr. L 330 vom 23.12.2022 S. 46, anzuwenden.
 (6) Soweit in diesem Bundesgesetz auf die Richtlinie 2002/15/EG verwiesen wird, ist die Richtlinie 2002/15/EG zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransports ausüben, ABl. Nr. L 80 vom 23.03.2002, S. 35 anzuwenden.
 (7) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 1370/2007 verwiesen wird, ist die Verordnung (EG) Nr. 1370/2007 des Europäischen Parlaments und des Rates vom 23. Oktober 2007 über öffentliche Personenverkehrsdienste auf Schiene und Straße und zur Aufhebung der Verordnungen (EWG) Nr. 1191/69 und (EWG) Nr. 1107/70 des Rates ABl. Nr. L 315 vom 03.12.2007, S. 1, anzuwenden.
 (8) Soweit in diesem Bundesgesetz auf die Verordnung (EU) Nr. 181/2011 verwiesen wird, ist dies die Verordnung (EU) Nr. 181/2011 vom 16. Februar 2011 über die Fahrgastrechte im Kraftomnibusverkehr und zur Änderung der Verordnung (EU) Nr. 2006/2004, ABl. Nr. L 55 vom 28.02.2011 S. 1, in der jeweils geltenden Fassung.
 (9) Soweit in diesem Bundesgesetz auf die Richtlinie 2006/126/EG verwiesen wird, ist die Richtlinie 2006/126/EG über den Führerschein, ABl. Nr. L 403 vom 30.12.2006 S. 18, in der Fassung der Richtlinie (EU) 2020/612, ABl. Nr. L 141 vom 5.5.2020 S. 9, anzuwenden.
 
 ## § 49a
-<!-- {"label":"§ 49a","id":"NOR40242637","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
+<!-- {"label":"§ 49a","id":"NOR40270598","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Bezugnahme auf Richtlinien**
 § 49a. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
 - 1. Richtlinie 2002/15/EG zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransports ausüben, ABl. Nr. L 80 vom 23.03.2002, S. 35;
-- 2. Richtlinie 2003/59/EG über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates, ABl. Nr. L 226 vom 10.09.2003, S. 4, in der Fassung der Richtlinie 2004/66/EG vom 26.04.2004, ABl. Nr. L 168 vom 01.05.2004, S. 35;
+- 2. Richtlinie (EU) 2022/2561 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr, ABl. Nr. L 330 vom 23.12.2022 S. 46.
 - 3. Richtlinie 2018/645/EU zur Änderung der Richtlinie 2003/59/EG über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- und Personenkraftverkehr und der Richtlinie 2006/126/EG über den Führerschein, ABl. Nr. L 112 vom 02.05.2018, S. 29.
 
 ## § 50
@@ -780,7 +787,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
 § 50. Der Bundesminister bzw. die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann gegen Erkenntnisse der Verwaltungsgerichte der Länder zu Bescheiden des Landeshauptmannes bzw. der Landeshauptfrau Revision wegen Rechtswidrigkeit vor dem Verwaltungsgerichtshof erheben.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40259196","since":"2024-01-01","amended_by":"BGBl. I Nr. 203/2023"} -->
+<!-- {"label":"§ 51","id":"NOR40270599","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Inkrafttreten**
 § 51. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2000 in Kraft.
@@ -791,6 +798,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
 (6) § 4a Abs. 4 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
 (7) Die § 39 Abs. 2, § 44a, § 44b, § 44c, § 44d, § 47 Abs. 11, § 49 Abs. 5 und 9 sowie § 49a in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2022 treten mit Ablauf des Tages der Kundmachung des genannten Gesetzes in Kraft. § 44e tritt mit 1. April 2022 in Kraft.
 (8) § 3 Abs. 2 und 4, § 4a Abs. 1, § 5 Abs. 1 Z 3, § 8a Abs. 1 und 3, § 10 Abs. 2, § 13 Abs. 4 und 5, § 32, § 33 Abs. 1, 1b und 2a, § 34 Abs. 4, § 35 Abs. 1, 4 und 5, § 36 Abs. 1, § 38 Abs. 3 Z 2, § 42 Abs. 1 und 3, § 44c Abs. 2 und 3, § 45 Abs. 2, § 46 Abs. 1, § 50, § 54 und Anlage 1 (Anm.: von Novelle nicht betroffen) in der Fassung des Bundesgesetzes BGBl. I Nr. 203/2023 treten mit Ablauf des Tages der Kundmachung des genannten Gesetzes in Kraft.
+(9) Die § 4a Abs. 1, 3, 3a, 3b und 3c, § 42 Abs. 1, § 44a Abs. 3 Z 2, § 44b Abs. 3 Z 10, § 44c Abs. 1, § 44e Abs. 4 und 5, § 47 Abs. 4, § 49 Abs. 5 und § 49a Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2025 treten mit Ablauf des Tages der Kundmachung des genannten Gesetzes in Kraft. § 47 Abs. 7 tritt drei Monate nach dem Tag der Kundmachung dieses Bundesgesetzes in Kraft.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40170321","since":"2015-05-28","amended_by":"BGBl. I Nr. 58/2015"} -->
