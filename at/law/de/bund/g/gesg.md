@@ -604,7 +604,7 @@ bereits ab Inkrafttreten dieses Bundesgesetzes durchgeführt werden.
 (9) Mit der Vollziehung des § 19 Abs. 13a ist der jeweilige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40269825","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 21","id":"NOR40271170","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten von Novellenvorschriften**
 § 21. (1) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 tritt am 1. Jänner 2014 in Kraft.
@@ -620,6 +620,7 @@ bereits ab Inkrafttreten dieses Bundesgesetzes durchgeführt werden.
 (11) § 6a Abs. 1 Z 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 192/2023 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (12) § 6c Abs. 1 Z 4 und 5 sowie die Absatzbezeichnungen des § 21 Abs. 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2024 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 6c Abs. 1 Z 6 und 7 treten mit 1. Jänner 2025 in Kraft.
 (13) § 12 Abs. 1 sowie die Bezeichnungen der Abs. 10 bis 12 des § 21 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(14) § 9 Abs. 2 und 3 bis 3c in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40095653","since":"2007-12-29"} -->
