@@ -1359,7 +1359,7 @@ Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt,
 § 128. Mit der Vollziehung des § 1 Abs. 2 und 3 ist die Bundesregierung, mit der Vollziehung des § 20a Abs. 1, 2, 3 und 8 ist der Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich des Abs. 8 im Einvernehmen mit dem Bundesminister für Inneres, und mit der Vollziehung des § 125 ist der Bundesminister für Finanzen betraut. Mit der Vollziehung der übrigen Bestimmungen ist der Bundesminister für Inneres, hinsichtlich des § 22 im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich der §§ 20a Abs. 4, 39 Abs. 1, 52 Abs. 8, 76 Abs. 3 und 87 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich der §§ 39 Abs. 8 und 52 Abs. 7 im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft und hinsichtlich des § 60 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung betraut.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40256585","since":"2023-11-16","amended_by":"BGBl. I Nr. 130/2023"} -->
+<!-- {"label":"§ 129","id":"NOR40271266","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
 § 129. (1) Dieses Bundesgesetz tritt mit 1. Mai 1993 in Kraft.
@@ -1386,6 +1386,7 @@ Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt,
 (15) § 52 Abs. 6 und 7 im Wortlaut der Novellierungsanordnung Z 49 des Wahlrechtsänderungsgesetzes 2023 tritt mit Ablauf des 31. Dezember 2027 außer Kraft und § 52 Abs. 6 und 7 im Wortlaut der Novellierungsanordnung Z 50 des Wahlrechtsänderungsgesetzes 2023 tritt mit 1. Jänner 2028 in Kraft.
 (16) § 41 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2023 tritt mit 1. September 2023 in Kraft.
 (17) § 68 Abs. 2 und § 81 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2023 treten mit 1. Jänner 2024 in Kraft.
+(18) § 6 Abs. 7, § 29 Abs. 2 und § 61 Abs. 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40188355","since":"2017-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
