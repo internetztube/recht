@@ -309,7 +309,7 @@ Mit der ersten nach außen tretenden Ermittlungshandlung der Bundeswettbewerbsbe
 (2) Sofern in diesem Bundesgesetz nichts anderes bestimmt ist, entscheidet die Bundeswettbewerbsbehörde in den Fällen, in denen sie zur Bescheiderlassung zuständig ist, in oberster Instanz und unterliegen ihre Bescheide nicht der Aufhebung oder Abänderung im Verwaltungsweg.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40236087","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
+<!-- {"label":"§ 21","id":"NOR40271388","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
 § 21. (1) Dieses Bundesgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2005 tritt am 1. Jänner 2006 in Kraft.
@@ -322,6 +322,7 @@ Mit der ersten nach außen tretenden Ermittlungshandlung der Bundeswettbewerbsbe
 (8) § 10 Abs. 1 und 1a sowie § 11 Abs. 3 bis 5 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft; gleichzeitig tritt § 14 Abs. 3 außer Kraft.
 (9) § 2 Abs. 1 Z 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2021 tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft; zugleich tritt § 2 Abs. 1 Z 10 außer Kraft.
 (10) § 10 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2021 ist auf Zusammenschlüsse anzuwenden, die nach dem Inkrafttreten dieses Bundesgesetzes angemeldet werden. § 10a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2021 ist auf Zusammenschlüsse anzuwenden, die nach dem 31. Dezember 2021 angemeldet werden. § 11a. Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2021 ist auf Zuwiderhandlungen anzuwenden, die nach dem Inkrafttreten dieses Bundesgesetzes begangen werden. § 11b Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2021 ist auf Kronzeugenanträge anzuwenden, die nach Inkrafttreten dieses Bundesgesetzes gestellt werden. Im Übrigen tritt dieses Bundesgesetz in der Fassung des BGBl. I Nr. 176/2021 mit dem der Kundmachung folgenden Tag in Kraft.
+(11) § 16 Abs. 5 und § 17 Abs. 4 bis 6 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40096452","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->

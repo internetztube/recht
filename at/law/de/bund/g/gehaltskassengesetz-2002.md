@@ -786,7 +786,7 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 § 75. Die im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bestehenden Organe der Gehaltskasse bleiben bis zum Ablauf der Funktionsperiode der Delegiertenversammlung der Österreichischen Apothekerkammer, die bei Wirksamkeitsbeginn dieses Bundesgesetzes tätig ist, in ihrem Amt.
 
 ## § 75a
-<!-- {"label":"§ 75a","id":"NOR40260662","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
+<!-- {"label":"§ 75a","id":"NOR40271175","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 75a. (1) § 19 Abs. 2 Z 5 und 6 sowie § 19 Abs. 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 5/2004 treten mit 1. Juni 2002 in Kraft.
 (2) § 44 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 tritt mit 1. Jänner 2014 in Kraft.
@@ -795,6 +795,7 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 (5) § 19 Abs. 2 Z 3a, § 21 Abs. 1 Z 1, § 48 Abs. 1, § 53 Abs. 1 sowie § 71 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (6) § 1 Abs. 2 Z 1 und § 3a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (7) § 19 Abs. 2 Z 4 lit. d und § 21 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(8) § 68 samt Überschrift, das 6. Hauptstück und die Bezeichnungen des 7. und 8. Hauptstückes in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40026090","since":"2002-01-01"} -->
