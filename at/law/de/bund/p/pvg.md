@@ -799,7 +799,7 @@ und die Bestimmung des § 4 bezüglich der Bildung mehrerer Personalvertretungen
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, die Bundesministerin oder der Bundesminister für Bildung, sofern aber Landeslehrerinnen oder Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, die Bundesministerin oder der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40263115","since":"2024-07-23","amended_by":"BGBl. I Nr. 118/2024"} -->
+<!-- {"label":"§ 45","id":"NOR40271010","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -899,6 +899,7 @@ Der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachaus
 - 2. § 11 Abs. 1 Z 8 und § 13 Abs. 1 Z 4 sowie der Entfall des § 11 Abs. 1 Z 9 mit 18. Juli 2022;
 - 3. § 9 Abs. 3 lit. m, § 13 Abs. 1 Z 2 lit. c, § 16 Abs. 2, § 20 Abs. 2 und 7, § 27 Abs. 2 und 6, § 37a Abs. 1 Z 1, § 41d Abs. 5 sowie § 42 mit dem der Kundmachung folgenden Tag;
 - 4. § 13 Abs. 1 Z 5 und 6 mit Ablauf der gesetzlichen Tätigkeitsdauer der im Zeitpunkt der Kundmachung dieses Gesetzes bestehenden Organe der Personalvertretung; auf die Vorbereitung und Durchführung der Wahl für die nächste gesetzliche Tätigkeitsperiode sind diese Bestimmungen anzuwenden.
+(51) § 26 Abs. 1 bis 5 und § 41 Abs. 3 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40053727","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
