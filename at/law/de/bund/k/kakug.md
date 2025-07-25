@@ -1495,7 +1495,7 @@ an. Bei Abstimmungen zu Arzneispezialitäten, die gemäß § 62e Abs. 3 Z 2 für
 (4) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu § 2 Abs. 1 Z 6, § 2 Abs. 2 lit. f, § 2 Abs. 4, § 2a Abs. 2, § 2a Abs. 5 Z 1, § 2b Abs. 2 Z 1, § 3 Abs. 1 und 6, § 3a Abs. 1, 5 und 8, § 3b Abs. 2, § 3c, § 4 Abs. 2, § 5b Abs. 4, § 6 Abs. 1 lit. i und Abs. 4, § 6a Abs. 2, § 7 Abs. 4a, § 7b Abs. 2, § 8 Abs. 1 Z 2 und Z 8, § 8c Abs. 8, § 8g samt Überschrift, § 10 Abs. 1 Z 3, § 10a Abs. 4, § 19a Abs. 3 Z 4, § 26 Abs. 1 Z 5 sowie zum Hauptstück G in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2016 innerhalb von sechs Monaten zu erlassen.
 
 ## § 65b
-<!-- {"label":"§ 65b","id":"NOR40260605","since":"2024-03-29","amended_by":"BGBl. I Nr. 24/2024"} -->
+<!-- {"label":"§ 65b","id":"NOR40271165","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 65b. (1) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu den Änderungen in § 3 Abs. 2a, § 3a Abs. 4, § 5a Abs. 1 Z 2, § 5b Abs. 6, § 10a Abs. 1, § 19a Abs. 3 und § 27b Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 innerhalb von sechs Monaten zu erlassen.
 (2) Die §§ 56a, 59, 59a, 59c, 59e, 59g und 59j in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 treten mit 1. Jänner 2013 in Kraft.
@@ -1515,6 +1515,7 @@ an. Bei Abstimmungen zu Arzneispezialitäten, die gemäß § 62e Abs. 3 Z 2 für
 (14) Die § 2b Abs. 2, § 3 Abs. 2a, 2b und 6, § 3a Abs. 2 Z 1, Abs. 3 bis 5 und 8, § 3b Abs. 2, § 10a Abs. 2 Z 8, § 19a Abs. 3, Abs. 4 Z 3 und Abs. 5, § 20 Abs. 1, § 26 Abs. 1 Z 6 bis 8, § 57 Abs. 1a, § 59 Abs. 6 Z 2, Abs. 11 bis 13, § 59d Abs. 3 Z 1 lit. c bis g, § 59e Abs. 1 und 2, § 59f, § 59g Abs. 1 Z 2 und Abs. 5 sowie das Hauptstück G samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 und der Entfall der § 3a Abs. 3a, 9 und 10 treten mit 1. Jänner 2024 in Kraft.
 (15) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu den Änderungen in § 2b Abs. 2, § 3 Abs. 2a, 2b und 6, § 3a Abs. 2 Z 1, Abs. 3 bis 5 und 8, § 3b Abs. 2, § 10a Abs. 2 Z 8, § 19a Abs. 3, Abs. 4 Z 3 und Abs. 5, § 20 Abs. 1 und § 26 Abs. 1 Z 6 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 sowie den Entfall der § 3a Abs. 3a, 9 und 10 innerhalb von sechs Monaten zu erlassen und mit 1. Jänner 2024 in Kraft zu setzen.
 (16) § 8 Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft. Die Landesgesetzgebung hat die Ausführungsbestimmungen zur Änderung in § 8 Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2024 binnen sechs Monaten zu erlassen.
+(17) § 9 samt Überschrift in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft. Die Ausführungsgesetze der Länder sind binnen sechs Monaten ab dem der Kundmachung des genannten Bundesgesetzes folgenden Tag zu erlassen.
 
 ## § 65c
 <!-- {"label":"§ 65c","id":"NOR40161736","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
