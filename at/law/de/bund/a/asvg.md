@@ -2161,6 +2161,17 @@ für 2026: 233,60 €)
 § 79a. (1) Die Finanzierung der gesetzlichen Pensionsversicherung ist durch Beiträge der Versicherten, durch Beiträge des Bundes, durch Beiträge des Arbeitsmarktservice sowie durch Beiträge von Fonds sicherzustellen.
 (Anm.: Abs. 2 und 3 aufgehoben durch Art. 1 Z 6, BGBl. I Nr. 29/2017)
 
+## § 79b
+<!-- {"label":"§ 79b","id":"NOR40270811","since":"2025-07-25","amended_by":"BGBl. I Nr. 47/2025"} -->
+
+**Nachhaltigkeitsmechanismus**
+§ 79b. (1) Die Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat für die Kalenderjahre 2026 bis 2030 die jährliche Abweichung der Aufwendungen der Untergliederung (UG) 22 vom Zielpfad (Abs. 2) bis spätestens 31. August des jeweiligen Folgejahres festzustellen. Die Feststellung erfolgt durch Abzug des Wertes des Zielpfades für das jeweilige Jahr von den Aufwendungen der UG 22 gemäß Bundesrechnungsabschluss für das jeweilige Jahr, wobei ein Rechenergebnis kleiner Null eine Einhaltung des Zielpfades im jeweiligen Jahr bedeutet. Eine Überschreitung des Zielpfades im jeweiligen Jahr um mehr als 0,5% ist durch die Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz gesondert auszuweisen. Neben der Feststellung der Abweichung für das jeweilige Jahr hat auch eine Feststellung der gesamthaften Abweichung zu erfolgen. Dazu ist aus den Abweichungen der einzelnen Jahre von 2026 bis zum jeweiligen Jahr eine Summe zu bilden. Die durch diesen Pfad erreichbaren Einsparungen im Jahr 2030 entsprechen budgetwirksam dem Effekt einer Anhebung des faktischen Pensionsantrittsalters um ein Jahr. Über die Ergebnisse der Feststellung ist dem Nationalrat jährlich ein Bericht zur nachhaltigen Absicherung des Pensionssystems zuzuleiten.
+(2) Der Zielpfad erstreckt sich über den Zeitraum von 2026 bis 2030. Die Zielwerte der einzelnen Jahre entsprechen den Aufwendungen der UG 22 in den Bundesfinanzrahmengesetzen für 2025 bis 2028 und 2026 bis 2029 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2025. Unter Ansetzung eines Prognosewertes für 2030 lautet der Zielpfad daher:
+| Jahr | 2026 | 2027 | 2028 | 2029 | 2030 |
+| Zielpfad UG 22 in Mio. € | 20.292,829 | 21.112,492 | 22.160,485 | 23.378,036 | 24.814,163 |
+(3) Ergibt die für den Zeitraum 2026 bis 2030 nach Abs. 1 festgestellte Summe der gesamthaften Abweichung eine Überschreitung des Zielpfades um mehr als 0,5% des kumulierten Zielpfades nach Abs. 2, sind die erforderlichen Versicherungsjahre für die Korridorpension ab 1. Jänner 2035 in Halbjahresschritten zu erhöhen und kostendämpfende Änderungen betreffend Beitragssatz, Kontoprozentsatz, Anfallsalter, Pensionsanpassung und Anspruchsvoraussetzungen (Nachhaltigkeitsmechanismus) vorzusehen. Jedenfalls ist eine Fortsetzung des Zielpfades ab 2031 nach Maßgabe und unter Fortführung der bis 2030 vorgesehenen Zielwerte und Kostendämpfungen spätestens Ende 2031 festzulegen. Die Festlegung hat rückwirkend ab 1. Jänner 2031 zu erfolgen und das aktuelle von der Alterssicherungskommission beschlossene Mittelfristgutachten entsprechend zu berücksichtigen. Die Überprüfung der Einhaltung des Zielpfades ab 2031 hat entsprechend den Vorgaben in Abs. 1 zu erfolgen.
+(4) Die Festlegung der kostendämpfenden Änderungen nach Abs. 3 hat im finanziellen Ausmaß der festgestellten Abweichungen nach Abs. 1 zu erfolgen und die festgestellten Abweichungen zu kompensieren.
+
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40060027","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
@@ -5542,13 +5553,13 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 147,46 €)
 § 291. § 269 ist entsprechend anzuwenden.
 
 ## § 292
-<!-- {"label":"§ 292","id":"NOR40264387","since":"2025-01-01","amended_by":"BGBl. I Nr. 109/2024"} -->
+<!-- {"label":"§ 292","id":"NOR40270819","since":"2025-07-25","amended_by":"BGBl. I Nr. 47/2025"} -->
 
 **ABSCHNITT V**
 **Ausgleichszulage zu Pensionen aus der Pensionsversicherung**
 **Voraussetzungen für den Anspruch auf Ausgleichszulage**
 § 292. (1) Erreicht die Pension zuzüglich eines aus übrigen Einkünften des Pensionsberechtigten erwachsenden Nettoeinkommens und der gemäß § 294 zu berücksichtigenden Beträge nicht die Höhe des für ihn geltenden Richtsatzes (§ 293), so hat der Pensionsberechtigte, solange er seinen rechtmäßigen, gewöhnlichen Aufenthalt im Inland hat, nach Maßgabe der Bestimmungen dieses Abschnittes Anspruch auf eine Ausgleichszulage zur Pension.
-(2) Bei Feststellung des Anspruches nach Abs. 1 ist auch das gesamte Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden Ehegatten (Ehegattin) oder eingetragenen Partners (eingetragenen Partnerin) unter Bedachtnahme auf § 294 Abs. 4 zu berücksichtigen.
+(2) Bei Feststellung des Anspruches nach Abs. 1 ist auch das gesamte Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden Ehegatten (Ehegattin) oder eingetragenen Partners (eingetragenen Partnerin), der (die) seinen (ihren) rechtmäßigen Aufenthalt im Inland hat, unter Bedachtnahme auf § 294 Abs. 4 zu berücksichtigen.
 (3) Nettoeinkommen im Sinne der Abs. 1 und 2 ist, soweit im folgenden nichts anderes bestimmt wird, die Summe sämtlicher Einkünfte in Geld oder Geldeswert nach Ausgleich mit Verlusten und vermindert um die gesetzlich geregelten Abzüge. Für die Bewertung der Sachbezüge gilt, soweit nicht Abs. 8 anzuwenden ist, die Bewertung für Zwecke der Lohnsteuer mit der Maßgabe, daß als Wert der vollen freien Station der Betrag von 216,78 € (Anm. 1) heranzuziehen ist; an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1994, der unter Bedachtnahme auf § 108 Abs. 6 mit dem Anpassungsfaktor (§ 108f) vervielfachte Betrag. Im Falle des Bezuges einer Hinterbliebenenpension (§ 257) vermindert sich dieser Betrag, wenn für die Ermittlung der Ausgleichszulage zur Pension des verstorbenen Ehegatten/der verstorbenen Ehegattin oder des verstorbenen eingetragenen Partners/der verstorbenen eingetragenen Partnerin (Elternteiles) Abs. 8 anzuwenden war oder anzuwenden gewesen wäre und der (die) Hinterbliebene nicht Eigentümer (Miteigentümer) des land(forst)wirtschaftlichen Betriebes war, für Einheitswerte unter 4 400 € im Verhältnis des maßgeblichen Einheitswertes zu dem genannten Einheitswert, gerundet auf Cent; Entsprechendes gilt auch bei der Bewertung von sonstigen Sachbezügen.
 (4) Bei Anwendung der Abs. 1 bis 3 haben außer Betracht zu bleiben:
 - a) die Wohnbeihilfen nach dem Wohnbauförderungsgesetz 1968, BGBl. Nr. 280/1967, bzw. nach dem Wohnungsverbesserungsgesetz, BGBl. Nr. 426/1969, und vom Bund, den Ländern oder Gemeinden zur Erleichterung der Tragung des Mietzinsaufwandes (der Mietzinsmehrbelastung) gewährte Beihilfen (Abgeltungsbeträge);
@@ -5573,7 +5584,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 147,46 €)
 (5) Der Ermittlung des Nettoeinkommens aus einem land(forst)wirtschaftlichen Betrieb sind 70 vH des Versicherungswertes (§ 23 des Bauern-Sozialversicherungsgesetzes) dieses Betriebes zugrunde zu legen. § 23 Abs. 10 des Bauern-Sozialversicherungsgesetzes ist hiebei nicht anzuwenden. Dieser Betrag, gerundet auf Cent, gilt als monatliches Nettoeinkommen aus einem land(forst)wirtschaftlichen Betrieb.
 (Anm.: Abs. 6 aufgehoben durch Art. IV Z 28 lit. d, BGBl. Nr. 704/1976)
 (7) Steht das Recht zur Bewirtschaftung des land(forst)wirtschaftlichen Betriebes auf eigene Rechnung und Gefahr nicht einer einzigen Person zu, so gilt das gemäß Abs. 5 ermittelte Nettoeinkommen nur im Verhältnis der Anteile am land(forst)wirtschaftlichen Betrieb als Nettoeinkommen.
-(8) Wurde die Bewirtschaftung eines land(forst)wirtschaftlichen Betriebes aufgegeben, der Betrieb übergeben, verpachtet oder auf andere Weise jemandem zur Bewirtschaftung überlassen, so ist bei Ermittlung des Einkommens des bisherigen Eigentümers (des Verpächters) ohne Rücksicht auf Art und Ausmaß der ausbedungenen Leistungen vom Einheitswert der übergebenen, verpachteten oder zur Bewirtschaftung überlassenen land(forst)wirtschaftlichen Flächen auszugehen, sofern die Übergabe (Verpachtung, Überlassung) nicht mehr als zehn Jahre, gerechnet vom Stichtag, zurückliegt. Bei einer Übergabe (Verpachtung, Überlassung) vor dem Stichtag ist vom durchschnittlichen Einheitswert (Abs. 10), in allen übrigen Fällen von dem auf die übergebenen Flächen entfallenden Einheitswert im Zeitpunkt der Übergabe (Verpachtung, Überlassung) auszugehen. Als monatliches Einkommen gilt für Personen, die mit dem Ehegatten (der Ehegattin) oder dem/der eingetragenen PartnerIn im gemeinsamen Haushalt leben, bei einem Einheitswert von 5 600 € und darüber sowie bei alleinstehenden Personen bei einem Einheitswert von 3 900 € und darüber ein Betrag von 7,5% des jeweiligen Richtsatzes, und zwar
+(8) Wurde die Bewirtschaftung eines land(forst)wirtschaftlichen Betriebes aufgegeben, der Betrieb übergeben, verpachtet oder auf andere Weise jemandem zur Bewirtschaftung überlassen, so ist bei Ermittlung des Einkommens des bisherigen Eigentümers (des Verpächters) ohne Rücksicht auf Art und Ausmaß der ausbedungenen Leistungen vom Einheitswert der übergebenen, verpachteten oder zur Bewirtschaftung überlassenen land(forst)wirtschaftlichen Flächen auszugehen, sofern die Übergabe (Verpachtung, Überlassung) nicht mehr als zehn Jahre, gerechnet vom Stichtag, zurückliegt. Bei einer Übergabe (Verpachtung, Überlassung) vor dem Stichtag ist vom durchschnittlichen Einheitswert (Abs. 10), in allen übrigen Fällen von dem auf die übergebenen Flächen entfallenden Einheitswert im Zeitpunkt der Übergabe (Verpachtung, Überlassung) auszugehen. Als monatliches Einkommen gilt für Personen, die mit dem Ehegatten (der Ehegattin) oder dem/der eingetragenen PartnerIn, der/die seinen/ihren rechtmäßigen Aufenthalt im Inland hat, im gemeinsamen Haushalt leben, bei einem Einheitswert von 5 600 € und darüber sowie bei alleinstehenden Personen bei einem Einheitswert von 3 900 € und darüber ein Betrag von 7,5% des jeweiligen Richtsatzes, und zwar
 - 1. für alleinstehende Personen und für Pensionsberechtigte auf Witwen(Witwer)pension bzw. auf Waisenpension des Richtsatzes nach § 293 Abs. 1 lit. a bb,
 - 2. für alle übrigen Personen des Richtsatzes nach § 293 Abs. 1 lit. a aa,
 gerundet auf Cent. Diese Beträge vermindern sich für Einheitswerte unter 5 600 € und 3 900 € im Verhältnis des maßgeblichen Einheitswertes zu den genannten Einheitswerten, gerundet auf Cent. Abs. 7 ist entsprechend anzuwenden.“
@@ -5585,16 +5596,19 @@ gerundet auf Cent. Diese Beträge vermindern sich für Einheitswerte unter 5 600
 (14) Bestehen begründete Zweifel am gewöhnlichen Aufenthalt im Inland nach Abs. 1, so ist ein Verfahren zur Entziehung der Ausgleichszulage einzuleiten. In diesem Verfahren ist der Beweis für den gewöhnlichen Aufenthalt im Inland von der pensionsbeziehenden Person zu erbringen.
 (___________________
 Anm. 1: gemäß BGBl. II Nr. 417/2024 für 2025: 376,27 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 386,43 €
 Anm. 2: für 2025: 278,12 €
-Anm. 3: für 2025: 73,00 €)
+für 2026: 298,43 €
+Anm. 3: für 2025: 73,00 €
+für 2026: 78,00 €)
 
 ## § 293
-<!-- {"label":"§ 293","id":"NOR40248135","since":"2023-01-01","amended_by":"BGBl. I Nr. 175/2022"} -->
+<!-- {"label":"§ 293","id":"NOR40270820","since":"2025-07-25","amended_by":"BGBl. I Nr. 47/2025"} -->
 
 **Richtsätze**
 § 293. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
   - a) für Pensionsberechtigte aus eigener Pensionsversicherung,
-    - aa) wenn sie mit dem Ehegatten/der Ehegattin oder dem/der eingetragenen Partner/in im gemeinsamen Haushalt leben 1751,56 € (Anm. 1),
+    - aa) wenn sie mit dem Ehegatten/der Ehegattin oder dem/der eingetragenen Partner/in, der/die seinen/ihren rechtmäßigen Aufenthalt im Inland hat, im gemeinsamen Haushalt leben 1751,56 € (Anm. 1),
     - bb) wenn die Voraussetzungen nach sublit. aa nicht zutreffen 1 110,26 € (Anm. 2),
   - b) für Pensionsberechtigte auf Witwen/Witwerpension oder Pension nach § 259 1 110,26 € (Anm. 2),
   - c) für Pensionsberechtigte auf Waisenpension:
@@ -5602,7 +5616,7 @@ Anm. 3: für 2025: 73,00 €)
 falls beide Elternteile verstorben sind 613,16 € (Anm. 4),
     - bb) nach Vollendung des 24. Lebensjahres 725,67 € (Anm. 5),
 falls beide Elternteile verstorben sind 1 110,26 € (Anm. 2).
-Der Richtsatz nach lit. a erhöht sich um 171,31 € (Anm. 6) für jedes Kind (§ 252), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
+Der Richtsatz nach lit. a erhöht sich um 171,31 € (Anm. 6) für jedes Kind (§ 252), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht, solange das Kind einen rechtmäßigen Aufenthalt im Inland hat.
 (2) An die Stelle der Richtsätze und der Richtsatzerhöhung gemäß Abs. 1 treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2024, die unter Bedachtnahme auf § 108 Abs. 6 mit dem Anpassungsfaktor (§ 108f) vervielfachten Beträge.
 (3) Hat eine Person Anspruch auf mehrere Pensionen aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz, so ist der höchste der in Betracht kommenden Richtsätze anzuwenden. In diesem Fall gebührt die Ausgleichszulage zu der Pension, zu der vor Anfall der weiteren Pension Anspruch auf Ausgleichszulage bestanden hat, sonst zur höheren Pension.
 (4) Haben beide Ehegatten oder eingetragenen PartnerInnen Anspruch auf eine Pension aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz und leben sie im gemeinsamen Haushalt, so besteht der Anspruch auf Ausgleichszulage bei der Pension, bei der er früher entstanden ist.
@@ -5610,19 +5624,25 @@ Der Richtsatz nach lit. a erhöht sich um 171,31 € (Anm. 6) für jedes Kind (�
 (___________________
 Anm. 1: gemäß BGBl. II Nr. 407/2023 für 2024: 1 921,46 €
 gemäß BGBl. II Nr. 417/2024 für 2025: 2 009,85 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 2 064,12 €
 Anm. 2: für 2024: 1 217,96 €
 für 2025: 1 273,99 €
+für 2026: 1 308,39 €
 Anm. 3: für 2024: 447,97 €
 für 2025: 468,58 €
+für 2026: 481,23 €
 Anm. 4: für 2024: 672,64 €
 für 2025: 703,58 €
+für 2026: 722,58 €
 Anm. 5: für 2024: 796,06 €
 für 2025: 832,68 €
+für 2026: 855,16 €
 Anm. 6: für 2024: 187,93 €
-für 2025: 196,57 €)
+für 2025: 196,57 €
+für 2026: 201,88 €)
 
 ## § 294
-<!-- {"label":"§ 294","id":"NOR40114498","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 294","id":"NOR40270821","since":"2025-07-25","amended_by":"BGBl. I Nr. 47/2025"} -->
 
 **Unterhaltsansprüche und Nettoeinkommen**
 § 294. (1) Bei Anwendung des § 292 sind Unterhaltsansprüche des Pensionsberechtigten gegen
@@ -5632,7 +5652,7 @@ für 2025: 196,57 €)
 gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht wird, dadurch zu berücksichtigen, daß dem Nettoeinkommen des Pensionsberechtigten in den Fällen der lit. c 12,5 vH des monatlichen Nettoeinkommens der dort genannten Personen zuzurechnen sind. Der so festgestellte Betrag vermindert sich jedoch in dem Ausmaß, in dem das dem Verpflichteten verbleibende Nettoeinkommen den Richtsatz gemäß § 293 Abs. 1 lit. b unterschreitet.
 (2) Ist eine der im Abs. 1 angeführten Personen auch gegenüber anderen Angehörigen als dem Pensionsberechtigten unterhaltspflichtig, so ist der nach Abs. 1 in Betracht kommende Hundertsatz des monatlichen Nettoeinkommens für jeden dieser Unterhaltsberechtigten um 2 v. H. zu vermindern.
 (3) Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung, wenn die nach Abs. 1 und 2 berechnete Unterhaltsforderung der Höhe nach trotz durchgeführter Zwangsmaßnahmen einschließlich gerichtlicher Exekutionsführung uneinbringlich oder die Verfolgung eines Unterhaltsanspruches in dieser Höhe offenbar aussichtslos oder offenbar unzumutbar ist.
-(4) Wenn und solange das Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden Ehegatten (Ehegattin) oder eingetragenen Partners (eingetragenen Partnerin) (§ 292 Abs. 2) nicht nachgewiesen wird, ist es in der Höhe des Dreißigfachen der Höchstbeitragsgrundlage in der Pensionsversicherung (§ 45 Abs. 1) anzunehmen.
+(4) Wenn und solange das Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden, sich im Inland rechtmäßig aufhaltenden Ehegatten (Ehegattin) oder eingetragenen Partners (eingetragenen Partnerin) (§ 292 Abs. 2) nicht nachgewiesen wird, ist es in der Höhe des Dreißigfachen der Höchstbeitragsgrundlage in der Pensionsversicherung (§ 45 Abs. 1) anzunehmen.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 83/2009)
 
 ## § 295
@@ -5643,13 +5663,13 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (2) Bei Anwendung der §§ 90, 95 und 96 ist die Ausgleichszulage außer Betracht zu lassen.
 
 ## § 296
-<!-- {"label":"§ 296","id":"NOR40114499","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 296","id":"NOR40270822","since":"2025-07-25","amended_by":"BGBl. I Nr. 47/2025"} -->
 
 **Höhe und Feststellung der Ausgleichszulage**
 § 296. (1) Die Ausgleichszulage gebührt in der Höhe des Unterschiedes zwischen der Summe aus Pension, Nettoeinkommen (§ 292) und den gemäß § 294 zu berücksichtigenden Beträgen einerseits und dem Richtsatz (§ 293) andererseits.
 (2) Die Ausgleichszulage ist erstmalig auf Grund des Pensionsantrages festzustellen. Sie gebührt ab dem Tag, an dem die Voraussetzungen für den Anspruch erfüllt sind. Wird die Ausgleichszulage erst nach dem Zeitpunkt der Erfüllung der Voraussetzungen beantragt, so gebührt sie frühestens ab dem Beginn des vor dem Tag der Antragstellung liegenden vollen Kalendermonates. Der Anspruch auf Ausgleichszulage endet mit dem Ende des Monates, in dem die Voraussetzungen für den Anspruch wegfallen. Das gleiche gilt für die Erhöhung bzw. Herabsetzung der Ausgleichszulage. Ist die Herabsetzung der Ausgleichszulage in einer auf Grund gesetzlicher Vorschriften erfolgten Änderung des Ausmaßes der Pension oder des aus übrigen Einkünften des Pensionsberechtigten erwachsenden Nettoeinkommens (§ 292) begründet, so wird sie mit dem Ende des der Änderung vorangehenden Monates wirksam. Erhöhungen der Ausgleichszulage auf Grund der Bestimmungen der §§ 292 Abs. 4 lit. h und 293 Abs. 2 sind von Amts wegen festzustellen.
 (3) Bei einer Änderung der für die Zuerkennung der Ausgleichszulage maßgebenden Sach- und Rechtslage hat der Träger der Pensionsversicherung die Ausgleichszulage auf Antrag des Berechtigten oder von Amts wegen neu festzustellen.
-(4) Entsteht durch eine rückwirkende Zuerkennung oder Erhöhung einer Leistung aus einer Pensionsversicherung ein Überbezug an Ausgleichszulage, so ist dieser Überbezug gegen die Pensionsnachzahlung aufzurechnen. Dies gilt auch dann, wenn Anspruchsberechtigter auf die Pensionsnachzahlung der (die) im gemeinsamen Haushalt lebende Ehegatte (Ehegattin) oder eingetragene PartnerIn ist.
+(4) Entsteht durch eine rückwirkende Zuerkennung oder Erhöhung einer Leistung aus einer Pensionsversicherung ein Überbezug an Ausgleichszulage, so ist dieser Überbezug gegen die Pensionsnachzahlung aufzurechnen. Dies gilt auch dann, wenn Anspruchsberechtigter auf die Pensionsnachzahlung der (die) im gemeinsamen Haushalt lebende, sich im Inland rechtmäßig aufhaltende Ehegatte (Ehegattin) oder eingetragene PartnerIn ist.
 (5) Hat der Pensionsberechtigte in einem Kalenderjahr sonstige monatliche Nettoeinkünfte weniger als 14mal jährlich oder in unterschiedlicher Höhe bezogen, kann er beim leistungszuständigen Versicherungsträger bis 31. März des folgenden Kalenderjahres die Durchführung eines Jahresausgleiches beantragen. Der Jahresausgleich kann im Verlauf des folgenden Kalenderjahres auch von Amts wegen erfolgen.
 (6) Die Durchführung des Jahresausgleiches hat nach folgenden Grundsätzen zu erfolgen:
 - 1. Der Berechnung ist die Summe der in einem Kalenderjahr gemäß § 293 jeweils in Betracht kommenden Richtsätze für die Pensionen und für die Pensionssonderzahlungen zugrunde zu legen. Richtsatz für die Pensionssonderzahlungen ist der für die Monate Mai bzw. Oktober geltende Richtsatz.
@@ -5681,7 +5701,7 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (4) Die näheren Bestimmungen zur Durchführung der Abs. 1 bis 3 trifft der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Inneres.
 
 ## § 299a
-<!-- {"label":"§ 299a","id":"NOR40216122","since":"2020-01-01","amended_by":"BGBl. I Nr. 84/2019"} -->
+<!-- {"label":"§ 299a","id":"NOR40270823","since":"2025-07-25","amended_by":"BGBl. I Nr. 47/2025"} -->
 
 **Ausgleichszulagenbonus/Pensionsbonus**
 § 299a. (1) Langzeitversicherten Personen gebührt, solange sie ihren rechtmäßigen, gewöhnlichen Aufenthalt im Inland haben, zur Ausgleichszulage nach § 293 Abs. 1 lit. a sublit. bb oder zur Pension aus eigener Pensionsversicherung ein Bonus (Ausgleichszulagenbonus/Pensionsbonus), wenn sie
@@ -5692,9 +5712,9 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 - 1. bis zum Stichtag (§ 223 Abs. 2) mindestens 480 Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit erworben haben und
 - 2. ihr Gesamteinkommen (Abs. 8) 1 315 € (Anm. 3) nicht übersteigt.
 (4) Die Höhe des Bonus nach Abs. 3 ergibt sich aus der Differenz von 1 315 € (Anm. 3) und dem Gesamteinkommen und ist mit 381,94 € (Anm. 4) begrenzt.
-(5) Langzeitversicherten Personen, die mit dem Ehegatten bzw. der Ehegattin oder dem eingetragenen Partner bzw. der eingetragenen Partnerin im gemeinsamen Haushalt leben, gebührt, solange sie ihren rechtmäßigen, gewöhnlichen Aufenthalt im Inland haben, zur Ausgleichszulage nach § 293 Abs. 1 lit. a sublit. aa oder zur Pension aus eigener Pensionsversicherung ein Bonus (Ausgleichszulagenbonus/Pensionsbonus), wenn sie
+(5) Langzeitversicherten Personen, die mit dem Ehegatten bzw. der Ehegattin oder dem eingetragenen Partner bzw. der eingetragenen Partnerin, der/die seinen/ihren rechtmäßigen Aufenthalt im Inland hat, im gemeinsamen Haushalt leben, gebührt, solange sie ihren rechtmäßigen, gewöhnlichen Aufenthalt im Inland haben, zur Ausgleichszulage nach § 293 Abs. 1 lit. a sublit. aa oder zur Pension aus eigener Pensionsversicherung ein Bonus (Ausgleichszulagenbonus/Pensionsbonus), wenn sie
 - 1. bis zum Stichtag (§ 223 Abs. 2) mindestens 480 Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit erworben haben und
-- 2. ihr Gesamteinkommen (Abs. 8) samt dem Nettoeinkommen des/der im gemeinsamen Haushalt lebenden Ehegatten/Ehegattin oder eingetragenen Partners/Partnerin und der nach § 294 Abs. 4 zu berücksichtigenden Beträge 1 782 € (Anm. 5) nicht übersteigt.
+- 2. ihr Gesamteinkommen (Abs. 8) samt dem Nettoeinkommen des/der im gemeinsamen Haushalt lebenden, sich im Inland rechtmäßig aufhaltenden Ehegatten/Ehegattin oder eingetragenen Partners/Partnerin und der nach § 294 Abs. 4 zu berücksichtigenden Beträge 1 782 € (Anm. 5) nicht übersteigt.
 (6) Die Höhe des Bonus nach Abs. 5 ergibt sich aus der Differenz von 1 782 € (Anm. 5) und dem Gesamteinkommen samt dem Nettoeinkommen des Ehegatten/der Ehegattin bzw. des eingetragenen Partners/der eingetragenen Partnerin und der zu berücksichtigenden Beträge nach § 294 Abs. 4 und ist mit 383,03 € (Anm. 6) begrenzt. Haben beide Eheleute (eingetragenen Partner bzw. Partnerinnen) einen Anspruch auf den Bonus nach Abs. 5, so gebührt er zu jener Pension, die früher entstanden ist.
 (7) Als Beitragsmonate auf Grund einer Erwerbstätigkeit nach Abs. 1 Z 1, Abs. 3 Z1 und Abs. 5 Z 1 gelten auch
 - 1. bis zu zwölf Versicherungsmonate für Zeiten eines Präsenz- oder Zivildienstes (§§ 8 Abs. 1 Z 2 lit. d und e oder 227 Abs. 1 Z 7 und 8 dieses Bundesgesetzes oder §§ 3 Abs. 3 Z 1 und 2 oder 116 Abs. 1 Z 3 GSVG oder §§ 4a Abs. 1 Z 1 und 2 oder 107 Abs. 1 Z 3 BSVG),
@@ -5712,31 +5732,37 @@ gemäß BGBl. II Nr. 590/2021 für 2022: 1 141,83 €
 gemäß BGBl. II Nr. 459/2022 für 2023: 1 208,06 €
 gemäß BGBl. II Nr. 407/2023 für 2024: 1 325,24 €
 gemäß BGBl. II Nr. 417/2024 für 2025: 1 386,20 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 1 423,63 €
 Anm. 2: für 2021: 151,50 €
 für 2022: 155,36 €
 für 2023: 164,37 €
 für 2024: 180,31 €
 für 2025: 188,60 €
+für 2026: 193,69 €
 Anm. 3: für 2021: 1 339,99 €
 für 2022: 1 364,11 €
 für 2023: 1 443,23 €
 für 2024: 1 583,22 €
 für 2025: 1 656,05 €
+für 2026: 1 700,76 €
 Anm. 4: für 2021: 389,20 €
 für 2022: 396,21 €
 für 2023: 419,19 €
 für 2024: 459,85 €
 für 2025: 481,00 €
+für 2026: 493,99 €
 Anm. 5: für 2021: 1 808,73 €
 für 2022: 1 841,29 €
 für 2023: 1 948,08 €
 für 2024: 2 137,04 €
 für 2025: 2 235,34 €
+für 2026: 2 295,69 €
 Anm. 6: für 2021: 388,78 €
 für 2022: 395,78 €
 für 2023: 418,74 €
 für 2024: 459,36 €
-für 2025: 480,49 €)
+für 2025: 480,49 €
+für 2026: 493,46 €)
 
 ## § 300
 <!-- {"label":"§ 300","id":"NOR40191775","since":"2017-01-01","amended_by":"BGBl. I Nr. 38/2017"} -->
@@ -12512,6 +12538,13 @@ bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere
 (3) Der Betrag nach § 5 Abs. 2 erster Satz ist abweichend von § 5 Abs. 2 zweiter Satz für das Kalenderjahr 2026 nicht zu vervielfachen.
 (4) Abweichend von § 31c Abs. 2 ist für das Jahr 2026 von Beziehern und Bezieherinnen einer Pension nach diesem Bundesgesetz oder dem GSVG kein ecard Service-Entgelt zu zahlen.
 (5) § 108i ist in den Kalenderjahren 2026 und 2027 nicht anzuwenden.
+
+## § 812
+<!-- {"label":"§ 812","id":"NOR40270824","since":"2025-07-25","amended_by":"BGBl. I Nr. 47/2025"} -->
+
+**Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 47/2025**
+§ 812. (1) § 79b in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2025 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(2) Die §§ 40 Abs. 2 Z 2, 90 erster Satz, 92 Abs. 1 erster Satz, 100 Abs. 4, 105 Abs. 3a, 108h Abs. 1a, 143d Abs. 2 sowie 264 Abs. 1 Z 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2025 treten mit 1. Jänner 2026 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
