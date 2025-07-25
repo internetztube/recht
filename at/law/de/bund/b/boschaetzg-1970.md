@@ -177,7 +177,7 @@ getroffen und in den Schätzungsbüchern und den Schätzungskarten (§ 1 Abs. 3)
 (4) Unbeglaubigte amtliche Abschriften und Auszüge gemäß Abs. 1 und 2 sind von den Stempelgebühren befreit.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40263132","since":"2024-07-23","amended_by":"BGBl. I Nr. 135/2024"} -->
+<!-- {"label":"§ 17","id":"NOR40271131","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 17. (1) Die Vorschriften des Bodenschätzungsgesetzes vom 16. Oktober 1934, Deutsches RGBl. I S. 1050, sowie die hiezu ergangenen Durchführungsvorschriften, insbesondere die Durchführungsbestimmungen zum Bodenschätzungsgesetz vom 12. Februar 1935, Deutsches RGBl. I S. 198, samt Berichtigung hiezu vom 22. Februar 1935, Deutsches RGBl. I S. 276, und die Verordnung über die Offenlegung der Ergebnisse der Bodenschätzung vom 31. Jänner 1936, Deutsches RGBl. I S. 120, werden unbeschadet der Bestimmungen der Absätze 2 bis 4 aufgehoben.
 (2) Die Bestimmungen der §§ 13 bis 16 dieses Bundesgesetzes finden auch für die nach den im Abs. 1 angeführten Rechtsvorschriften ermittelten Bodenschätzungsergebnisse Anwendung.
@@ -196,6 +196,7 @@ getroffen und in den Schätzungsbüchern und den Schätzungskarten (§ 1 Abs. 3)
 (11) § 1 Abs. 4, § 4 Abs. 3 Z 1 und § 5 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020, treten mit 1. Jänner 2021 in Kraft.
 (12) § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2022 ist erstmals für Auflegungen anzuwenden, die nach dem 31. Dezember 2023 erfolgen.
 (13) § 2 und § 4 Abs. 1 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2024 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft. Die bei Inkrafttreten des Bundesgesetzes BGBl. I Nr. 135/2024 im Amt befindlichen Mitglieder des Bundesschätzungsbeirates bleiben bis zu deren Ausscheiden im Amt. Soweit aufgrund der in § 4 Abs. 1 Z 3 genannten Anzahl eine Nominierung nicht erfolgen kann und entsprechende Experten dem Beirat nicht angehören findet § 4 Abs. 1 letzter Satz Anwendung.
+(14) § 4 Abs. 4 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40143639","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
