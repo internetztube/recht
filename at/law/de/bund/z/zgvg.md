@@ -36,7 +36,7 @@ language_status: "official"
 (4) Die FMA hat bei der Vollziehung dieses Bundesgesetzes, der Verordnung (EU) Nr. 648/2012 und der Verordnung (EU) 2021/23 der europäischen Konvergenz der Aufsichtsinstrumente und Aufsichtsverfahren Rechnung zu tragen. Zu diesem Zweck hat die FMA die Leitlinien, Empfehlungen und anderen von der ESMA (European Securities and Markets Authority) beschlossene Maßnahmen im Anwendungsbereich der Verordnung (EU) Nr. 648/2012 und der Verordnung (EU) 2021/23 anzuwenden. Die FMA kann von diesen Leitlinien und Empfehlungen abweichen, sofern dafür ein berechtigter Grund, insbesondere Widerspruch zu bundesgesetzlichen Vorschriften, vorliegt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40243279","since":"2022-08-12","amended_by":"BGBl. I Nr. 57/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40270487","since":"2025-07-25","amended_by":"BGBl. I Nr. 49/2025"} -->
 
 **2. Abschnitt**
 **Aufgaben und Befugnisse der FMA und der Abwicklungsbehörde**
@@ -66,9 +66,15 @@ vorläufig als Regierungskommissär bestellen. Diese Bestellung tritt mit der Be
 (7) Bescheide, mit denen Geschäftsleitern die Führung einer zentralen Gegenpartei ganz oder teilweise untersagt wird (Abs. 3 Z 3 und Abs. 8), sind, wie auch eine allfällige Aufhebung dieser Maßnahme, von der FMA dem Firmenbuchgericht zur Eintragung in das Firmenbuch zu übermitteln.
 (Anm.: Abs. 8 aufgehoben durch Art. 3 Z 23, BGBl. I Nr. 57/2022)
 (9) Bescheide in Verfahren gemäß der Verordnung (EU) Nr. 648/2012 gelten mit Hinterlegung bei der FMA ohne vorhergehenden Zustellversuch als im Sinne der Verordnung (EU) Nr. 648/2012 erlassen. Gegenüber den Bescheidadressaten bleiben die an die Zustellung gebundenen Fristen nach den allgemeinen Verwaltungsverfahrensvorschriften und die Regeln des Zustellgesetzes, BGBl. Nr. 200/1982, unberührt.
-(10) Besteht der Verdacht einer Übertretung gemäß § 6 Abs. 1 durch eine finanzielle Gegenpartei, so hat die FMA unabhängig von der Einleitung eines Strafverfahrens der finanziellen Gegenpartei unter Androhung einer Zwangsstrafe aufzutragen, den rechtmäßigen Zustand binnen jener Frist herzustellen, die im Hinblick auf die Umstände des Falles angemessen ist. Im Übrigen gelten die Bestimmungen des § 22d FMABG.
+(10) Besteht der Verdacht einer Übertretung gemäß § 6 Abs. 1 durch eine zentrale Gegenpartei, eine finanzielle Gegenpartei oder eine nichtfinanzielle Gegenpartei, so hat die FMA unabhängig von der Einleitung eines Strafverfahrens der zentralen Gegenpartei, der finanziellen Gegenpartei oder der nichtfinanziellen Gegenpartei unter Androhung einer Zwangsstrafe aufzutragen, den rechtmäßigen Zustand binnen jener Frist herzustellen, die im Hinblick auf die Umstände des Falles angemessen ist. Im Übrigen gelten die Bestimmungen des § 22d FMABG.
 (11) Die vorstehenden Absätze werden auch im Rahmen der Überwachung und Durchsetzung von Art. 7 Abs. 9 der Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und -abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1, durch die FMA als zuständige Behörde gemäß § 2 angewendet.
 (12) Die FMA hat bei der Wahrnehmung ihrer Aufgaben gegenüber nichtfinanziellen Gegenparteien als zuständige Behörde gemäß Art. 10 Abs. 5 der Verordnung (EU) Nr. 648/2012 die von der nichtfinanziellen Gegenpartei vorzulegende Bescheinigung eines Wirtschaftsprüfers oder einer Wirtschaftsprüfungsgesellschaft als Nachweis gemäß Art. 10 Abs. 2 der Verordnung (EU) Nr. 648/2012 zu Grunde zu legen, es sei denn, dass sie begründete Zweifel an der Richtigkeit oder Vollständigkeit der Bescheinigung oder an der Fachkunde oder Sorgfalt des Wirtschaftsprüfers hat.
+
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40270490","since":"2025-07-25","amended_by":"BGBl. I Nr. 49/2025"} -->
+
+**Form der elektronischen Kommunikation mit der FMA – elektronische Übermittlung**
+§ 3a. Die FMA kann nach Anhörung der Oesterreichischen Nationalbank durch Verordnung vorschreiben, dass die Anzeigen und sonstigen Übermittlungen gemäß § 3 Abs. 1 Z 1, 2 und 5 dieses Bundesgesetzes, Art. 4a Abs. 1 Buchstabe a, Art. 7a Abs. 1 der Verordnung (EU) Nr. 648/2012, soweit dies finanzielle Gegenparteien betrifft, Art. 7b Abs. 1 und Abs. 2 der Verordnung (EU) Nr. 648/2012, soweit dies jeweils finanzielle Gegenparteien betrifft, Art. 11 Abs. 3 dritter Unterabsatz der Verordnung (EU) Nr. 648/2012, soweit dies finanzielle Gegenparteien betrifft, Art. 27 Abs. 3, Art. 28 Abs. 5, Art. 29 Abs. 3, Art. 31 Abs. 1 und 3, Art. 35 Abs. 3, Art. 37 Abs. 2 zweiter Unterabsatz, Art. 38 Abs. 3, Art. 41 Abs. 2, Art. 52 Abs. 1 dritter Unterabsatz und Art. 54 Abs. 1 der Verordnung (EU) Nr. 648/2012 ausschließlich in elektronischer Form zu erfolgen sowie bestimmten Gliederungen, technischen Mindestanforderungen und Übermittlungsmodalitäten zu entsprechen haben. Die FMA hat sich dabei an den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit zu orientieren und dafür zu sorgen, dass die jederzeitige elektronische Verfügbarkeit der Daten für die FMA und die OeNB gewährleistet bleibt und Aufsichtsinteressen nicht beeinträchtigt werden. Weiters kann die FMA in dieser Verordnung Abschlussprüfern gemäß § 3 Abs. 1 Z 6 dieses Bundesgesetzes eine fakultative Teilnahme an dem elektronischen System der Übermittlung gemäß dem ersten Satz ermöglichen. Die FMA hat geeignete Vorkehrungen dafür zu treffen, dass sich die Meldepflichtigen oder gegebenenfalls ihre Einbringungsverantwortlichen während eines angemessenen Zeitraums im System über die Richtigkeit und Vollständigkeit der von ihnen oder ihren Einbringungsverantwortlichen erstatteten Meldedaten vergewissern können.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40171415","since":"2015-06-19","amended_by":"BGBl. I Nr. 69/2015"} -->
@@ -180,7 +186,7 @@ Bei der Erlassung von Verordnungen gemäß Z 1 und 2 ist in Bezug auf den Subrec
 - 2. im Wiederholungs- oder Fortsetzungsfall den Geschäftsleitern der zentralen Gegenpartei die Geschäftsführung ganz oder teilweise untersagen, es sei denn, dass dies nach Art und Schwere des Verstoßes unangemessen wäre, und die Wiederherstellung des rechtmäßigen Zustandes durch nochmaliges Vorgehen gemäß Z 1 erwartet werden kann; in diesem Fall ist die erstverhängte Zwangsstrafe zu vollziehen und der Auftrag unter Androhung einer höheren Zwangsstrafe zu wiederholen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40243275","since":"2022-08-12","amended_by":"BGBl. I Nr. 57/2022"} -->
+<!-- {"label":"§ 6","id":"NOR40270488","since":"2025-07-25","amended_by":"BGBl. I Nr. 49/2025"} -->
 
 **Strafbestimmungen**
 § 6. (1) Wer als Verantwortlicher (§ 9 des Verwaltungsstrafgesetzes 1991 – VStG, BGBl. Nr. 52/1991) einer zentralen Gegenpartei, einer finanziellen Gegenpartei oder einer nichtfinanziellen Gegenpartei gegen Bestimmungen dieses Bundesgesetzes oder der Verordnung (EU) Nr. 648/2012 verstößt oder wer Clearingdienstleistungen ohne die erforderliche Zulassung nach Art. 14 Abs. 1 der Verordnung (EU) Nr. 648/2012 erbringt oder wer als Verantwortlicher (§ 9 VStG) eines Clearingmitglieds gegen Bestimmungen der Verordnung (EU) 2021/23 verstößt, begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von bis zu 150 000 Euro zu bestrafen.
@@ -191,6 +197,8 @@ Bei der Erlassung von Verordnungen gemäß Z 1 und 2 ist in Bezug auf den Subrec
 - 2. der Abwicklungsbehörde alle für die Ausarbeitung von Abwicklungsplänen erforderlichen Informationen gemäß Art. 13 der Verordnung (EU) 2021/23 bereitzustellen;
 - 3. die FMA gemäß Art. 70 Abs. 1 der Verordnung (EU) 2021/23 darüber zu unterrichten, dass die zentrale Gegenpartei ausfällt oder wahrscheinlich ausfällt,
 begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu fünf Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
+(5) Die FMA kann von der Bestrafung gemäß Abs. 1 eines Verantwortlichen (§ 9 VStG) einer finanziellen Gegenpartei oder einer nichtfinanziellen Gegenpartei wegen eines Verstoßes gegen die Verpflichtung des Art. 7a der Verordnung (EU) Nr. 648/2012 absehen, wenn es zum Abstellen des Rechtsverstoßes geboten ist, stattdessen die Herstellung des rechtmäßigen Zustandes binnen angemessener Frist unter Androhung einer Zwangsstrafe gegenüber der finanziellen Gegenpartei oder gegenüber der nichtfinanziellen Gegenpartei gemäß § 3 Abs. 10 anzuordnen, wobei als Zwangsstrafe abweichend von § 22 Abs. 11 FMABG ein Geldbetrag in Höhe von bis zu 3 vH des durchschnittlichen Tagesumsatzes im vorangegangenen Geschäftsjahr für einen Zeitraum von bis zu sechs Monaten zu verhängen ist. Die Zwangsstrafe ist für jeden Tag des Verzugs, bis der Verstoß beendet ist, zu verhängen und ab dem in dem Bescheid über die Verhängung der Zwangsstrafe festgelegten Termin zu berechnen. Nach Ende dieses Zeitraums hat die FMA diese Maßnahme zu überprüfen und sie erforderlichenfalls zu verlängern.
+(6) Die FMA kann von der Bestrafung gemäß Abs. 1 eines Verantwortlichen (§ 9 VStG) einer zentralen Gegenpartei, einer finanziellen Gegenpartei oder einer nichtfinanziellen Gegenpartei wegen eines Verstoßes gegen die Meldepflicht gemäß Art. 9 der Verordnung (EU) Nr. 648/2012 durch wiederholt systematische offensichtliche Fehler in den gemeldeten Angaben absehen, wenn es zum Abstellen des Rechtsverstoßes geboten ist, stattdessen die Herstellung des rechtmäßigen Zustandes binnen angemessener Frist unter Androhung einer Zwangsstrafe gegenüber der zentralen Gegenpartei, finanziellen Gegenpartei und nicht finanziellen Gegenpartei gemäß § 3 Abs. 10 anzuordnen, wobei als Zwangsstrafe abweichend von § 22 Abs. 11 FMABG ein Geldbetrag in Höhe von bis zu 1 vH des durchschnittlichen Tagesumsatzes im vorangegangenen Geschäftsjahr für einen Zeitraum von bis zu sechs Monaten zu verhängen ist. Die Zwangsstrafe ist ab dem Zeitpunkt, der in dem Bescheid der FMA festgelegt ist, für jeden Tag zu verhängen, an dem der Verstoß andauert, bis die Einhaltung der Verpflichtung festgestellt oder wiederhergestellt ist.
 
 ## § 6a
 <!-- {"label":"§ 6a","id":"NOR40243288","since":"2022-08-12","amended_by":"BGBl. I Nr. 57/2022"} -->
@@ -254,12 +262,18 @@ Die Bestimmungen des VStG bleiben durch diesen Paragraphen unberührt.
 § 10. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40243277","since":"2022-08-12","amended_by":"BGBl. I Nr. 57/2022"} -->
+<!-- {"label":"§ 11","id":"NOR40270489","since":"2025-07-25","amended_by":"BGBl. I Nr. 49/2025"} -->
 
 **Verweise**
 § 11. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-(2) Soweit in diesem Bundesgesetz auf die Verordnung (EU) Nr. 648/2012 verwiesen wird, so ist, sofern nichts anderes angeordnet ist, die Verordnung (EU) Nr. 648/2012 über OTCDerivate, zentrale Gegenparteien und Transaktionsregister, ABl. Nr. L 201 vom 27.07.2012 S. 1, in der Fassung der Berichtigung, ABl. Nr. L 321 vom 30.11.2013 S. 6, zuletzt geändert durch die Verordnung (EU) 2021/23, ABl. Nr. L 22 vom 22.01.2021 S. 1, anzuwenden.
+(2) Soweit in diesem Bundesgesetz auf die Verordnung (EU) Nr. 648/2012 verwiesen wird, so ist, sofern nichts anderes angeordnet ist, die Verordnung (EU) Nr. 648/2012 über OTC-Derivate, zentrale Gegenparteien und Transaktionsregister, ABl. Nr. L 201 vom 27.07.2012 S. 1, in der Fassung der Verordnung (EU) 2024/2987, ABl. Nr. L 2024/2987 vom 04.12.2024, anzuwenden.
 (3) Soweit in diesem Bundesgesetz auf die Verordnung (EU) 2021/23 verwiesen wird, so ist, sofern nichts anderes angeordnet ist, die Verordnung (EU) 2021/23 über einen Rahmen für die Sanierung und Abwicklung zentraler Gegenparteien und zur Änderung der Verordnungen (EU) Nr. 1095/2010, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 806/2014 und (EU) 2015/2365 sowie der Richtlinien 2002/47/EG, 2004/25/EG, 2007/36/EG, 2014/59/EU und (EU) 2017/1132, ABl. Nr. L 22 vom 22.01.2021 S. 1, anzuwenden.
+
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR40270491","since":"2025-07-25","amended_by":"BGBl. I Nr. 49/2025"} -->
+
+**Umsetzungshinweis**
+§ 11a. Das Bundesgesetz BGBl. I Nr. 49/2025 dient dem Wirksamwerden der Verordnung (EU) 2024/2987 zur Änderung der Verordnungen (EU) Nr. 648/2012, (EU) Nr. 575/2013 und (EU) 2017/1131 im Hinblick auf Maßnahmen zur Minderung übermäßiger Risikopositionen gegenüber zentralen Gegenparteien aus Drittstaaten und zur Steigerung der Effizienz der Clearingmärkte der Union, ABl. Nr. L 2024/2987 vom 04.12.2024.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40243278","since":"2022-04-15","amended_by":"BGBl. I Nr. 57/2022"} -->
