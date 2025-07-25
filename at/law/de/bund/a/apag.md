@@ -1145,11 +1145,12 @@ ausnehmen.
 (17) Die Funktionsperiode der vom Bundeskanzler gemäß § 9 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2016 bestellten Mitglieder des Aufsichtsrates endet mit Ablauf von zwei Monaten nach Inkrafttreten des § 9 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40195144","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 85","id":"NOR40270982","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
 § 85. (1) § 23 bis § 78 treten mit 1. Oktober 2016 in Kraft.
 (2) § 73 Abs. 4, § 75 Abs. 1 und 2, § 76 Abs. 1 und 2 und § 79 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft.
+(3) Das Inhaltsverzeichnis, § 17 samt Überschrift und § 18 Abs. 7 letzter Satz in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40186165","since":"2016-08-12"} -->

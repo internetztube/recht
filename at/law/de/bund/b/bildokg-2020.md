@@ -634,7 +634,7 @@ Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 7. Oktober 2025, G 26/
 vgl. BGBl. I Nr. 81/2025.)
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40269784","since":"2025-07-02","amended_by":"BGBl. I Nr. 28/2025"} -->
+<!-- {"label":"§ 22","id":"NOR40271204","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
 § 22. (1) Dieses Bundesgesetz tritt wie folgt in Kraft:
@@ -651,7 +651,10 @@ vgl. BGBl. I Nr. 81/2025.)
 - 2. § 5 Abs. 1 Z 19 hinsichtlich der Wendung „die Teilnahme an der Sommerschule“, der Schlussteil des § 18 Abs. 1, Anlage 1 Z 11a und Anlage 5 Z 28a treten mit 1. Jänner 2025 in Kraft;
 - 3. § 5 Abs. 1 Z 19 hinsichtlich der Wendung „Ergebnis des standardisierten Testverfahrens gemäß § 4 Abs. 2a SchUG“, § 14 Abs. 1 Z 1 lit. b, § 18 Abs. 4 Z 1 lit. a, Anlage 1 Z 10 und Anlage 5 Z 27 treten mit 1. September 2026 in Kraft;
 - 4. § 4 Abs. 2 sowie Anlage 4 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes außer Kraft.
-(6) Das Inhaltsverzeichnis, § 2 Z 4 lit a, § 4 Abs. 1 Z 3 bis 6, § 5a Abs. 1, 2 und 5, § 6 Abs. 1 und 4, § 6a Abs. 1, 3 und 7, § 6e Abs. 1, 3, 4, 6 und 7, § 9, § 10 samt Überschrift, § 11 samt Überschrift, § 11a samt Überschrift, § 12 Abs. 1, 2, 4 und 5, § 13 Abs. 2, 3, 4 und 5, § 14 Abs. 1 und 2, § 18 Abs. 2 und 7, § 19 Abs. 2 Z 2, § 24 Abs. 4, § 26 sowie die Anlagen 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2025 treten mit 1. September 2025 in Kraft. § 10 Abs. 4 Z 9 und § 11a in der Fassung des genannten Bundesgesetzes finden jedoch erst Anwendung, wenn die technischen und organisatorischen Voraussetzungen für den Echtbetrieb des digitalen Studierendenausweises im Studierendenregister vorliegen. Dieser Zeitpunkt ist von der Bundesministerin oder dem Bundesminister für Frauen, Wissenschaft und Forschung im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler sowie der Bundesministerin oder dem Bundesminister für Bildung durch Verordnung im Bundesgesetzblatt kundzumachen.
+(6) Das Inhaltsverzeichnis, § 2 Z 4 lit a, § 4 Abs. 1 Z 3 bis 6, § 5a Abs. 1, 2 und 5, § 6 Abs. 1 und 4, § 6a Abs. 1, 3 und 7, § 6e Abs. 1, 3, 4, 6 und 7, § 9, § 10 samt Überschrift, § 11 samt Überschrift, § 11a samt Überschrift, § 12 Abs. 1, 2, 4 und 5, § 13 Abs. 2, 3, 4 und 5, § 14 Abs. 1 und 2, § 18 Abs. 2 und 7, § 19 Abs. 2 Z 2, § 24 Abs. 4, § 26 sowie die Anlagen 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2025 treten mit 1. September 2025 in Kraft. § 10 Abs. 4 Z 9 und § 11a in der Fassung des genannten Bundesgesetzes finden jedoch erst Anwendung, wenn die technischen und organisatorischen Voraussetzungen für den Echtbetrieb des digitalen Studierendenausweises im Studierendenregister vorliegen. Dieser Zeitpunkt ist von der Bundesministerin oder dem Bundesminister für Frauen, Wissenschaft und Forschung im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler sowie der Bundesministerin oder dem Bundesminister für Bildung durch Verordnung im Bundesgesetzblatt kundzumachen. (Anm. 1)
+(7) Das Inhaltsverzeichnis, § 3 Abs. 8, § 6e Abs. 7, § 21 Abs. 4 und 5 und § 25a samt Überschrift in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
+(________________
+Anm. 1: gemäß BGBl. II Nr. 83/2026: 7.4.2026)
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40230962","since":"2021-01-08"} -->
