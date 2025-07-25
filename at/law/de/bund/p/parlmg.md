@@ -157,7 +157,7 @@ language_status: "official"
 (2) Mit der Vollziehung des § 6 und des § 8 Abs. 4 ist der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut. Hinsichtlich der Vollziehung der der Buchhaltungsagentur des Bundes zukommenden Aufgaben gemäß § 8 Abs. 1 und § 9 sowie mit der Vollziehung des § 11 ist der Bundesminister für Finanzen betraut.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40252804","since":"2023-05-20","amended_by":"BGBl. I Nr. 49/2023"} -->
+<!-- {"label":"§ 15","id":"NOR40270425","since":"2025-07-25","amended_by":"BGBl. I Nr. 42/2025"} -->
 
 **Inkrafttreten**
 § 15. (1) Dieses Bundesgesetz tritt mit 15. Juni 1992 in Kraft. § 9a in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 tritt mit 1. April 1997 in Kraft. § 3 Abs. 3a in der Fassung des BGBl. I Nr. 64/1997 und der Entfall des § 9a treten mit 1. August 1997 in Kraft. § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1997 tritt mit 1. Jänner 1998 in Kraft. § 3 Abs. 3b tritt mit 1. Juli 2003 in Kraft. § 3 Abs. 6 in der Fassung BGBl. I Nr. 48/2008 tritt mit 1. März 2008 in Kraft. Der Titel, die Überschrift zu § 1, § 2 Abs. 4, § 3 Abs. 2, § 3 Abs. 7, § 4 Abs. 1, § 8 Abs. 1, § 9, die Überschrift zu § 12, § 12a und § 14 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2010 treten mit 1. Jänner 2011 in Kraft. Der Titel sowie § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2011 treten mit 1. Jänner 2012 in Kraft.
@@ -166,3 +166,4 @@ language_status: "official"
 (4) § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2014 tritt mit 1. August 2014 in Kraft.
 (5) § 3 Abs. 1 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 65/2015 tritt mit 12. Februar 2015 in Kraft.
 (6) § 1 Abs. 1a, § 3 Abs. 2, 2a und 2b sowie § 6 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(7) § 12 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2025 tritt mit 1. September 2025 in Kraft.
