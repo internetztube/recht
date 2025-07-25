@@ -269,7 +269,7 @@ Dem Präsidenten der Finanzprokuratur gebührt ein Fixgehalt der Funktionsgruppe
 § 24. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40224264","since":"2020-08-07","amended_by":"BGBl. I Nr. 99/2020"} -->
+<!-- {"label":"§ 25","id":"NOR40271163","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Inkrafttreten**
 § 25. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 23 am 1. Jänner 2009 in Kraft.
@@ -278,3 +278,4 @@ Dem Präsidenten der Finanzprokuratur gebührt ein Fixgehalt der Funktionsgruppe
 (4) Die Tabelle in § 16 Abs. 2 und § 16 Abs. 3 treten mit dem der Kundmachung folgenden Tag in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 in Kraft.
 (5) § 16 Abs. 2 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 tritt mit 1. Jänner 2016 in Kraft.
 (6) § 6 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020, tritt mit 1. Jänner 2021 in Kraft.
+(7) § 4 Abs. 5, 9 und 10 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
