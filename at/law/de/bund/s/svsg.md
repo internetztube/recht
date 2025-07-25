@@ -659,3 +659,9 @@ Ein gemeinsamer Rechnungskreis ist von der Hauptversammlung der Sozialversicheru
 
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 143/2024**
 § 58. § 29 Abs. 1 und 1a in der Fassung Dienstrechts-Novelle 2024, BGBl. I Nr. 143/2024, tritt mit 1. November 2024 in Kraft.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR40271041","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+
+**Schlussbestimmung zu Art. 29 des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025**
+§ 59. Das Inhaltsverzeichnis und die §§ 21, 45 Abs. 7 und 46 samt Überschrift in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
