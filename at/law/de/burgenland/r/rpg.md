@@ -1154,7 +1154,7 @@ Durch das vorliegende Gesetz werden folgende Richtlinien der Europäischen Gemei
 Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission und der Bestimmungen der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36 des Europäischen Parlaments und des Rates notifiziert (Notifikationsnummer 2019/116/A).
 
 ## § 59
-<!-- {"label":"§ 59","id":"LBG40028372","since":"2025-07-18","amended_by":"LGBl. Nr. 58/2025"} -->
+<!-- {"label":"§ 59","id":"LBG40028374","since":"2025-07-26","amended_by":"LGBl. Nr. 60/2025"} -->
 
 **§ 59**
 **Inkrafttreten, Außerkrafttreten**
@@ -1181,3 +1181,4 @@ Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/E
   - a) § 33 Abs. 7 mit dem der Kundmachung folgenden Tag und
   - b) § 44 mit 1. Jänner 2028.
 (15) § 9 und § 59 Abs. 13 und 14 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft.
+(15) § 24a Abs. 1, 2 und 8 treten mit 1. Jänner 2024 in Kraft.
