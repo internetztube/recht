@@ -203,10 +203,11 @@ language_status: "official"
 § 17. Das System der Informationssicherheit ist durch den jeweiligen Informationssicherheitsbeauftragten einmal jährlich nachweislich zu überprüfen oder überprüfen zu lassen. Dabei ist insbesondere die Vollständigkeit der Aufzeichnungen, die Sicherheit der Behältnisse, das Schlüsselsystem und die Sicherungsmaßnahmen von Kommunikations- und Informationssystemen einer Überprüfung zu unterziehen. Liegen Informationen der Klassifizierungsstufe GEHEIM oder STRENG GEHEIM vor, so ist eine vollständige Überprüfung der Vorgänge des abgelaufenen Jahres vorzunehmen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40245337","since":"2022-07-07","amended_by":"BGBl. II Nr. 268/2022"} -->
+<!-- {"label":"§ 18","id":"NOR40271237","since":"2025-07-26","amended_by":"BGBl. II Nr. 169/2025"} -->
 
 **Inkrafttreten**
-§ 18. § 16 in der Fassung BGBl. II Nr. 268/2022, tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+§ 18. (1) § 16 in der Fassung BGBl. II Nr. 268/2022, tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(2) § 3 in der Fassung des Bundesgesetzes (Anm.: offensichtlich gemeint: der Verordnung) BGBl. II Nr. 169/2025 tritt mit 1. September 2025 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40137139","since":"2012-03-15","amended_by":"BGBl. II Nr. 67/2012"} -->
