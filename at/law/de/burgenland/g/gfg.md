@@ -56,7 +56,7 @@ soweit diese Krankenanstalten am 31. Dezember 1996 Zuschüsse des Krankenanstalt
 Der Burgenländische Gesundheitsfonds ist von allen landesgesetzlich geregelten Abgaben befreit.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40019775","since":"2017-01-01"} -->
+<!-- {"label":"§ 5","id":"LBG40028411","since":"2025-07-31","amended_by":"LGBl. Nr. 61/2025"} -->
 
 **2. Abschnitt**
 **Finanzielle Bestimmungen**
@@ -64,14 +64,14 @@ Der Burgenländische Gesundheitsfonds ist von allen landesgesetzlich geregelten 
 **Mittel des Burgenländischen Gesundheitsfonds**
 (1) Mittel des Burgenländischen Gesundheitsfonds sind:
 - 1. Beiträge der Bundesgesundheitsagentur,
-- 2. der auf das Land Burgenland gemäß der Vereinbarung OF entfallende Anteil an 0,949% des Umsatzsteueraufkommens im betreffenden Jahr nach Abzug des im § 9 Abs. 2 Z 1 des FAG 2017 genannten Betrages von den Ländern,
+- 2. der auf das Land Burgenland gemäß der Vereinbarung OF entfallende Anteil an 0,949% des Umsatzsteueraufkommens im betreffenden Jahr nach Abzug des im § 10 Abs. 2 Z 1 des FAG 2024 genannten Betrages von den Ländern,
 - 3. Beiträge der Gemeinden nach Maßgabe einer besonderen bundesgesetzlichen Regelung (Umsatzsteueranteile),
 - 4. Beiträge der Sozialversicherung,
 - 5. zusätzliche Mittel, die für die Gesundheitsreform aufgrund der Vereinbarung über den Finanzausgleich 2005 bis 2008 zur Verfügung gestellt werden,
 - 6. Mittel nach Maßgabe des Bgld. KAG 2000,
 - 7. Mittel gemäß dem Gesundheits- und Sozialbereichs-Beihilfengesetz,
 - 8. sonstige Mittel.
-(2) Der Burgenländische Gesundheitsfonds hat zur Stärkung der Gesundheitsförderung und Prävention ein Sondervermögen ohne Rechtspersönlichkeit mit eigenem Verrechnungskreis einzurichten. Das Sondervermögen trägt die Bezeichnung „Gesundheitsförderungsfonds“. Die Dotierung des Fonds erfolgt durch das Land und die Träger der Sozialversicherung entsprechend dem Artikel 10 Abs. 2 der Vereinbarung OF. Im Geschäftsjahr nicht verwendete Mittel sind im Folgejahr den zur Verfügung stehenden Gesundheitsförderungsmitteln zuzuschlagen.
+(2) Der Burgenländische Gesundheitsfonds hat zur Stärkung der Gesundheitsförderung und Prävention ein Sondervermögen ohne Rechtspersönlichkeit mit eigenem Verrechnungskreis einzurichten. Das Sondervermögen trägt die Bezeichnung „Gesundheitsförderungsfonds“. Die Dotierung des Fonds erfolgt durch das Land und die Träger der Sozialversicherung entsprechend dem Artikel 12 Abs. 2 der Vereinbarung OF. Im Geschäftsjahr nicht verwendete Mittel sind im Folgejahr den zur Verfügung stehenden Gesundheitsförderungsmitteln zuzuschlagen.
 (3) Finanzielle Zuwendungen werden seitens des Burgenländischen Gesundheitsfonds nur nach Maßgabe der dem Burgenländischen Gesundheitsfonds zur Verfügung stehenden Mittel geleistet und können vertraglich von der Einhaltung von Bedingungen und Auflagen durch die Empfängerinnen und Empfänger abhängig gemacht werden. Der Burgenländische Gesundheitsfonds ist insbesondere ermächtigt, die Gewährung von finanziellen Zuwendungen davon abhängig zu machen, durch eigene oder beauftragte Organe in alle für die Abrechnung maßgebenden Bücher oder Aufzeichnungen (einschließlich der Krankengeschichten) der Empfängerinnen und Empfänger von Zuwendungen Einsicht zu nehmen.
 
 ## § 6
@@ -183,7 +183,7 @@ Der Bund verfügt über ein Vetorecht gegen Beschlüsse, die gegen geltendes Rec
 (6) Bei Einschränkungen des Leistungsangebotes ist einvernehmlich vorzugehen. Die bislang maßgebliche Vertragslage ist dabei zu berücksichtigen. Die finanziellen Folgen von plan- und vertragswidrigen Leistungseinschränkungen hat jene Institution zu tragen, die sie verursacht hat.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40028417","since":"2024-01-01","amended_by":"LGBl. Nr. 61/2025"} -->
+<!-- {"label":"§ 12","id":"LBG40028449","since":"2025-07-31","amended_by":"LGBl. Nr. 61/2025"} -->
 
 **§ 12**
 **Ausschuss der Gesundheitsplattform**
@@ -423,17 +423,18 @@ Für Entscheidungen der Schlichtungsstelle ist die einfache Mehrheit erforderlic
 zur Kenntnis zu bringen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG40025378","since":"2023-03-08","amended_by":"LGBl. Nr. 15/2023"} -->
+<!-- {"label":"§ 28","id":"LBG40028428","since":"2025-07-31","amended_by":"LGBl. Nr. 61/2025"} -->
 
 **4. Hauptstück**
 **Schlussbestimmungen**
 **§ 28**
 **Verweisungen auf Bundes- und Landesgesetze**
-Die in diesem Gesetz enthaltenen Verweisungen auf Bundes- und Landesgesetze sind in folgender Fassung anzuwenden:
-- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2022
-- 2. Finanzausgleichsgesetz 2017 - FAG 2017, BGBl. I Nr. 116/2016, in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2022
-- 3. Gesundheits- und Sozialbereich-Beihilfengesetz - GSBG, BGBl. Nr. 746/1996, in der Fassung des Bundesgesetzes BGBl. I Nr. 104 /2019
-- 4. Burgenländisches Krankenanstaltengesetz 2000 - Bgld. KAG 2000, LGBl. Nr. 52/2000, in der geltenden Fassung.
+(1) Die in diesem Gesetz enthaltenen Verweisungen auf Bundesgesetze sind in folgender Fassung anzuwenden:
+- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2024;
+- 2. Finanzausgleichsgesetz 2024 - FAG 2024, BGBl. I Nr. 168/2023, in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2024;
+- 3. Gesundheits- und Sozialbereich-Beihilfengesetz - GSBG, BGBl. Nr. 746/1996, in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023;
+- 4. Bundesgesetz über Krankenanstalten und Kuranstalten (KAKuG), BGBl. Nr. 1/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2024.
+(2) Verweise in diesem Gesetz auf landesrechtliche Regelungen sind - sofern keine besonderen Anordnungen getroffen wurden - als Verweise auf die jeweils geltende Fassung zu verstehen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"LBG40026116","since":"2024-01-18","amended_by":"LGBl. Nr. 1/2024"} -->
