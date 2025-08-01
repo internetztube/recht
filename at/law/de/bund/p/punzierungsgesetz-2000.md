@@ -297,7 +297,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 10. den Kontrollorganen bei der Nachschau alle überwachungspflichtigen Gegenstände vorzuzeigen,
 - 11. den Kontrollorganen die erforderlichen Auskünfte zu erteilen und Einsicht in die erforderlichen Unterlagen zu gewähren,
 - 12. die Edelmetallgegenstände gemäß § 15 Abs. 1 zur Überprüfung vorzulegen,
-- 13. dem Zollamt Österreich die Eröffnung eines Betriebes gemäß § 17 Abs. 1 bis 3 anzuzeigen,
+- 13. dem Bundesamt für Eich- und Vermessungswesen die Eröffnung eines Betriebes gemäß § 17 Abs. 1 bis 3 anzuzeigen,
 - 14. Meldungen gemäß § 17 Abs. 4 zu erstatten,
 - 15. die Änderung seiner registrierten Daten gemäß § 19 Abs. 3 bekannt zu geben,
 - 16. seine Stempel für die Verantwortlichkeitspunze oder für die Ausfuhrpunze dem § 19 Abs. 4 gemäß vorzulegen,
