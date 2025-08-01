@@ -13,21 +13,19 @@ language_status: "official"
 # Ehegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40192558","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 1","id":"NOR40270601","since":"2025-08-01","amended_by":"BGBl. I Nr. 46/2025"} -->
 
 **Erster Abschnitt**
 **Recht der Eheschließung**
 **A. Ehefähigkeit**
-§ 1. (1) Ehefähig ist, wer volljährig und entscheidungsfähig ist.
-(2) Das Gericht hat eine Person, die das 16. Lebensjahr vollendet hat, auf ihren Antrag für ehefähig zu erklären, wenn der künftige Ehegatte volljährig ist und sie für diese Ehe reif erscheint; die minderjährige Person bedarf zur Eingehung der Ehe der Zustimmung des gesetzlichen Vertreters. Verweigert dieser die Zustimmung, so hat das Gericht sie auf Antrag der minderjährigen Person, die ihrer bedarf, zu ersetzen, wenn keine gerechtfertigten Gründe für die Weigerung vorliegen.
+§ 1. Ehefähig ist, wer volljährig und entscheidungsfähig ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12024705","since":"1938-08-01"} -->
+<!-- {"label":"§ 6","id":"NOR40270602","since":"2025-08-01","amended_by":"BGBl. I Nr. 46/2025"} -->
 
 **B. Eheverbote**
-**§ 6**
 **Verwandtschaft**
-Eine Ehe darf nicht geschlossen werden zwischen Blutsverwandten gerader Linie und zwischen voll- oder halbbürtigen Geschwistern, gleichgültig ob die Blutsverwandtschaft auf ehelicher oder unehelicher Geburt beruht.
+§ 6. Eine Ehe darf nicht geschlossen werden zwischen Verwandten gerader Linie und zwischen Verwandten bis einschließlich zum vierten Grad der Seitenlinie.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12024709","since":"1938-08-01"} -->
@@ -42,11 +40,10 @@ Niemand darf eine Ehe eingehen, bevor seine frühere Ehe für nichtig erklärt o
 § 9. Eine Person darf keine Ehe eingehen, bevor ihre eingetragene Partnerschaft für nichtig erklärt oder aufgelöst worden ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12024713","since":"1938-08-01"} -->
+<!-- {"label":"§ 10","id":"NOR40270603","since":"2025-08-01","amended_by":"BGBl. I Nr. 46/2025"} -->
 
-**§ 10**
-**Annahme an Kindes Statt**
-Eine Ehe soll nicht geschlossen werden zwischen einem angenommenen Kinde und seinen Abkömmlingen einerseits und dem Annehmenden andererseits, solange das durch die Annahme begründete Rechtsverhältnis besteht.
+**Adoption**
+§ 10. Eine Ehe soll nicht geschlossen werden zwischen einem Adoptivkind und seinen Nachkommen sowie seinen Verwandten bis einschließlich zum vierten Grad der Seitenlinie einerseits und dem Adoptivelternteil andererseits, solange das durch die Adoption begründete Rechtsverhältnis besteht.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40192559","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
@@ -80,10 +77,10 @@ Eine Ehe soll nicht geschlossen werden zwischen einem angenommenen Kinde und sei
 (2) Die Ehe ist jedoch als von Anfang an gültig anzusehen, wenn die Ehegatten nach der Eheschließung fünf Jahre oder, falls einer von ihnen vorher verstorben ist, bis zu dessen Tode, jedoch mindestens drei Jahre, als Ehegatten miteinander gelebt haben, es sei denn, daß bei Ablauf der fünf Jahre oder zur Zeit des Todes des einen Ehegatten die Nichtigkeitsklage erhoben ist.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40192560","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 22","id":"NOR40270604","since":"2025-08-01","amended_by":"BGBl. I Nr. 46/2025"} -->
 
 **Mangel der Ehefähigkeit**
-§ 22. (1) Eine Ehe ist nichtig, wenn einer der Ehegatten zur Zeit der Eheschließung nicht ehefähig war und nicht der Aufhebungsgrund des § 35 vorliegt.
+§ 22. (1) Eine Ehe ist nichtig, wenn einer der Ehegatten zur Zeit der Eheschließung nicht ehefähig war.
 (2) Die Ehe ist jedoch als von Anfang an gültig anzusehen, wenn der Ehegatte nach Eintritt der Ehefähigkeit zu erkennen gibt, dass er die Ehe fortsetzen will.
 
 ## § 23
@@ -114,10 +111,10 @@ Eine Ehe soll nicht geschlossen werden zwischen einem angenommenen Kinde und sei
 Niemand kann sich auf die Nichtigkeit einer Ehe berufen, solange nicht die Ehe durch gerichtliches Urteil für nichtig erklärt worden ist.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40192561","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 28","id":"NOR40270605","since":"2025-08-01","amended_by":"BGBl. I Nr. 46/2025"} -->
 
 **Begehren der Nichtigerklärung**
-§ 28. (1) Ist eine Ehe auf Grund des § 22 Abs. 1 nichtig, so kann einer der beiden Ehegatten die Nichtigerklärung begehren. Ist eine Ehe auf Grund des § 23 Abs. 1 nichtig, so kann nur der Staatsanwalt die Nichtigerklärung begehren.
+§ 28. (1) Ist eine Ehe auf Grund des § 23 Abs. 1 nichtig, so kann nur der Staatsanwalt die Nichtigerklärung begehren.
 (2) In allen übrigen Fällen der Nichtigkeit können der Staatsanwalt und jeder der Ehegatten, im Fall des § 24 auch der frühere Ehegatte oder eingetragene Partner die Nichtigerklärung begehren. Ist die Ehe aufgelöst, so kann nur der Staatsanwalt die Nichtigerklärung begehren.
 (3) Sind beide Ehegatten verstorben, so kann die Nichtigerklärung nicht mehr begehrt werden.
 
@@ -144,25 +141,18 @@ Niemand kann sich auf die Nichtigkeit einer Ehe berufen, solange nicht die Ehe d
 Einem Dritten gegenüber können aus der Nichtigkeit der Ehe Einwendungen gegen ein zwischen ihm und einem der Ehegatten vorgenommenes Rechtsgeschäft oder gegen ein zwischen ihnen ergangenes rechtskräfiges Urteil nur hergeleitet werden, wenn die Ehe bereits zur Zeit der Vornahme des Rechtsgeschäfts oder zur Zeit des Eintritts der Rechtshängigkeit für nichtig erklärt oder die Nichtigkeit dem Dritten bekannt war.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12024759","since":"1938-08-01"} -->
+<!-- {"label":"§ 33","id":"NOR40270606","since":"2025-08-01","amended_by":"BGBl. I Nr. 46/2025"} -->
 
 **E. Aufhebung der Ehe**
 **I. Allgemeine Vorschriften**
 **§ 33**
-§ 33. Die Aufhebung einer Ehe kann nur in den Fällen der §§ 35 bis 39 und 44 dieses Gesetzes begehrt werden.
+§ 33. Die Aufhebung einer Ehe kann nur in den Fällen der §§ 36 bis 39 und 44 dieses Gesetzes begehrt werden.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12024761","since":"1938-08-01"} -->
 
 **§ 34**
 Die Ehe wird durch gerichtliches Urteil aufgehoben. Sie ist mit der Rechtskraft des Urteils aufgelöst.
-
-## § 35
-<!-- {"label":"§ 35","id":"NOR40192564","since":"2018-07-01"} -->
-
-**II. Aufhebungsgründe**
-**Mangel der Zustimmung des gesetzlichen Vertreters**
-§ 35. Ein Ehegatte kann die Aufhebung der Ehe begehren, wenn er zur Zeit der Eheschließung minderjährig war und sein gesetzlicher Vertreter nicht die Zustimmung zur Eheschließung erteilt hat, außer es hat dieser oder der Ehegatte nach Erlangung der Volljährigkeit nachträglich zugestimmt oder das Gericht die verweigerte nachträgliche Zustimmung des gesetzlichen Vertreters ersetzt.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12024765","since":"1938-08-01"} -->
@@ -206,12 +196,12 @@ Die Ehe wird durch gerichtliches Urteil aufgehoben. Sie ist mit der Rechtskraft 
 (2) Fehlt ihm diese Fähigkeit, so kann ihn ein gesetzlicher Vertreter dabei nur vertreten, wenn die Vertretungshandlung zur Wahrung seines Wohles erforderlich ist. Gibt der Ehegatte aber zu erkennen, dass er die vom gesetzlichen Vertreter geplante Vertretungshandlung ablehnt, so hat diese zu unterbleiben, es sei denn, sein Wohl wäre sonst erheblich gefährdet.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40192565","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 40","id":"NOR40270607","since":"2025-08-01","amended_by":"BGBl. I Nr. 46/2025"} -->
 
 **§ 40**
 **Klagefrist**
 (1) Die Aufhebungsklage kann nur binnen eines Jahres erhoben werden.
-(2) Die Frist beginnt im Fall des § 35 mit dem Zeitpunkt, in welchem die Eingehung oder die Bestätigung der Ehe dem gesetzlichen Vertreter bekannt wird oder der Ehegatte entscheidungsfähig wird, in den Fällen der §§ 36 bis 38 mit dem Bekanntwerden des Irrtums oder der Täuschung, im Fall des § 39 mit dem Ende der Zwangslage.
+(2) Die Frist beginnt in den Fällen der §§ 36 bis 38 mit dem Bekanntwerden des Irrtums oder der Täuschung, im Fall des § 39 mit dem Ende der Zwangslage.
 (3) Der Lauf der Frist ist gehemmt, solange der klageberechtigte Ehegatte innerhalb der letzten sechs Monate der Klagefrist durch einen unabwendbaren Zufall an der Erhebung der Aufhebungsklage gehindert ist.
 (4) Hat ein klageberechtigter Ehegatte, der nicht entscheidungsfähig ist, keinen gesetzlichen Vertreter, so endet die Klagefrist nicht vor dem Ablauf von sechs Monaten nach dem Zeitpunkt, von dem an der Ehegatte die Aufhebungsklage selbständig erheben kann.
 
@@ -223,12 +213,12 @@ Die Ehe wird durch gerichtliches Urteil aufgehoben. Sie ist mit der Rechtskraft 
 Hat der gesetzliche Vertreter eines nicht entscheidungsfähigen Ehegatten die Aufhebungsklage nicht rechtzeitig erhoben, so kann der Ehegatte selbst innerhalb von sechs Monaten seit dem Wegfall der Entscheidungsunfähigkeit die Aufhebungsklage erheben.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12024777","since":"1938-08-01"} -->
+<!-- {"label":"§ 42","id":"NOR40270608","since":"2025-08-01","amended_by":"BGBl. I Nr. 46/2025"} -->
 
 **IV. Folgen der Aufhebung**
 **§ 42**
 (1) Die Folgen der Aufhebung einer Ehe bestimmen sich nach den Vorschriften über die Folgen der Scheidung.
-(2) In den Fällen der §§ 35 bis 37 ist der Ehegatte als schuldig anzusehen, der den Aufhebungsgrund bei Eingehung der Ehe kannte, in den Fällen der §§ 38 und 39 der Ehegatte, von dem oder mit dessen Wissen die Täuschung oder die Drohung verübt worden ist.
+(2) In den Fällen der §§ 36 und 37 ist der Ehegatte als schuldig anzusehen, der den Aufhebungsgrund bei Eingehung der Ehe kannte, in den Fällen der §§ 38 und 39 der Ehegatte, von dem oder mit dessen Wissen die Täuschung oder die Drohung verübt worden ist.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12024779","since":"1938-08-01"} -->
