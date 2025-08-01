@@ -169,7 +169,7 @@ schriftlich (postalisch oder E-Mail) mit.
 (12) Die Beilagen 1 und 4 in der Fassung der Verordnung BGBl. II Nr. 119/2025 treten mit 1. August 2025 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40266262","since":"2025-01-01","amended_by":"BGBl. II Nr. 310/2024"} -->
+<!-- {"label":"Anl. 1","id":"NOR40270087","since":"2025-08-01","amended_by":"BGBl. II Nr. 119/2025"} -->
 
 **Beilage 1: Allgemeine Geschäftsbedingungen für den Kauf des KlimaTicket Ö**
 **AGB Geltungsbereich und Änderungen**
@@ -364,20 +364,20 @@ Anm. 3: Z 17 der Novelle BGBl. II Nr. 136/2023 lautet: „In der Beilage 1 wird 
 - • auf dem deutschen Abschnitt zwischen Salzburg Hauptbahnhof und Kufstein, bei Fahrtantritt und Fahrtziel in Österreich
 - • auf dem liechtensteinischen Abschnitt zwischen Tisis und Buchs (SG)
 **Anhang 3: Ticketpreise**
-| Ticketkategorie | Preis (inkl. 10 % Ust) |
-| KlimaTicket Ö Classic | € 1.179,30 |
-| KlimaTicket Ö Jugend | € 884,20 |
-| KlimaTicket Ö Senior | € 884,20 |
-| KlimaTicket Ö Spezial | € 884,20 |
-| KlimaTicket Ö (Classic, Jugend, Senior, Spezial) Familie | € 1.297,80/€ 1.002,70 (Classic Familie/Jugend, Senior, Spezial Familie) |
+| Ticketkategorie | Preis ab 1. August 2025 (inkl. 10 % Ust) | Preis ab 1. Jänner 2026 (inkl. 10 % Ust) |
+| KlimaTicket Ö Classic | € 1.300,00 | € 1.400,00 |
+| KlimaTicket Ö Jugend | € 975,00 | € 1.050,00 |
+| KlimaTicket Ö Senior | € 975,00 | € 1.050,00 |
+| KlimaTicket Ö Spezial | € 975,00 | € 1.050,00 |
+| KlimaTicket Ö (Classic, Jugend, Senior, Spezial) Familie | € 1.430,00/€ 1.105,00 (Classic Familie/Jugend, Senior, Spezial Familie) | € 1.540,00/€ 1.190,00 (Classic Familie/Jugend, Senior, Spezial Familie) |
 **Anhang 4: Entgelte**
-| Art des Entgelts | Höhe |
-| Kündigungsentgelt (ausgenommen außerordentliche Kündigung) | € 98,30/€ 73,70/€ 108,20/€ 83,60 (= ein monatlicher Teilbetrag für Classic/Jugend, Senior, Spezial/Classic Familie/ Jugend, Senior, Spezial Familie) |
-| Ersatzleistungsentgelt für die Ersatzausstellung bzw. Änderungsausstellung | € 10 |
-| Mahnentgelt (ab zweitem Mahnschreiben) | € 10 |
+| Art des Entgelts | Höhe ab 1 August 2025 | Höhe ab 1. Jänner 2026 |
+| Kündigungsentgelt (ausgenommen außerordentliche Kündigung) | € 108,30, € 81,30, € 119,20, € 92,10 (= ein monatlicher Teilbetrag für Classic/Jugend, Senior, Spezial/Classic Familie/ Jugend, Senior, Spezial Familie) | € 116,70, € 87,50, € 128,30, € 99,20 (= ein monatlicher Teilbetrag für Classic/Jugend, Senior, Spezial/Classic Familie/ Jugend, Senior, Spezial Familie) |
+| Ersatzleistungsentgelt für die Ersatzausstellung bzw. Änderungsausstellung | € 10 | € 10 |
+| Mahnentgelt (ab zweitem Mahnschreiben) | € 10 | € 10 |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40262290","since":"2024-05-30","amended_by":"BGBl. II Nr. 136/2024"} -->
+<!-- {"label":"Anl. 4","id":"NOR40270088","since":"2025-08-01","amended_by":"BGBl. II Nr. 119/2025"} -->
 
 **Geltungsbereich KlimaTicket Ö**
 **AGB Geltungsbereich und Änderungen**
@@ -517,4 +517,4 @@ Anm. 2: Z 20 der Novelle BGBl. II Nr. 293/2023 lautet: „20. In der Beilage 4 w
 **Anhang 3: Entgelte**
 | Art des Entgelts | Höhe |
 | Ersatzleistungsentgelt für die Ersatzausstellung bzw. Änderungsausstellung | € 10 |
-| Aufzahlungsentgelt | € 250“ |
+| Aufzahlungsentgelt | € 300 |
