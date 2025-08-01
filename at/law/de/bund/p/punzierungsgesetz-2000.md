@@ -123,7 +123,7 @@ geprüft und punziert worden sind.
 (3) Der Bundesminister für Finanzen kann aus Gründen der Gleichbehandlung und zur Entlastung der Verantwortlichen gemäß § 10 Abs. 1 unter Bedachtnahme auf den Konsumentenschutz durch Verordnung Überprüfungen und Punzierungen gemäß anderer als der in Abs. 2 genannten Rechtsvorschriften als den Überprüfungen und Punzierungen gemäß Abs. 2 gleichwertig anerkennen, sofern die Überprüfung und Punzierung durch eine unabhängige Stelle erfolgt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40017018","since":"2001-04-01"} -->
+<!-- {"label":"§ 9","id":"NOR40269847","since":"2025-08-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Prüfverfahren**
 § 9. (1) Die Überprüfung des Feingehaltes hat
@@ -133,7 +133,7 @@ geprüft und punziert worden sind.
 zu erfolgen.
 (2) Die Überprüfung des Feingehaltes gemäß Abs. 1 am fertigen Edelmetallgegenstand kann entfallen, wenn durch Qualitätssicherungsmaßnahmen vor und während der Erzeugung, insbesondere durch die Führung eines nachvollziehbaren Legierungsbuches, sichergestellt ist, dass der Edelmetallgegenstand den angegebenen Feingehalt aufweist.
 (3) Die Überprüfung des Feingehaltes gemäß Abs. 1 ist nicht erforderlich bei Edelmetallgegenständen, die die Verantwortlichkeitspunze eines in einem EWR-Staat ansässigen Erzeugers aufweisen, sofern der gemäß § 10 Abs. 1 Verantwortliche nachweisen kann, dass diese Edelmetallgegenstände einer den Vorschriften dieses Bundesgesetzes gleichwertigen oder strengeren Kontrolle unterzogen worden sind. Der Verantwortliche hat sich in regelmäßigen Abständen auf geeignete Weise von der Durchführung solch gleichwertiger Kontrollen zu überzeugen.
-(4) Zur Sicherstellung der fachgerechten Durchführung der Überprüfungen und zum Schutz des Konsumenten kann der Bundesminister für Finanzen unter Bedachtnahme auf die mit den Überprüfungen verbundenen Kostenbelastungen durch Verordnung nähere Bestimmungen über die Prüfverfahren und Qualitätssicherungsmaßnahmen gemäß Abs. 1 bis 3, insbesondere über Losgrößen und die erforderliche Stichprobendichte bei den Prüfungen, sowie über die gemäß § 12 erforderlichen Aufzeichnungspflichten erlassen.
+(4) Zur Sicherstellung der fachgerechten Durchführung der Überprüfungen und zum Schutz des Konsumenten kann der Bundesminister für Wirtschaft, Energie und Tourismus im Einvernehmen mit dem Bundesminister für Finanzen unter Bedachtnahme auf die mit den Überprüfungen verbundenen Kostenbelastungen durch Verordnung nähere Bestimmungen über die Prüfverfahren und Qualitätssicherungsmaßnahmen gemäß Abs. 1 bis 3, insbesondere über Losgrößen und die erforderliche Stichprobendichte bei den Prüfungen erlassen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40017019","since":"2001-04-01"} -->
@@ -163,13 +163,13 @@ zu erfolgen.
 (6) Sofern ein gemäß § 10 Abs. 1 Verantwortlicher von einem Beauftragten lediglich Feingehaltsprüfungen gemäß § 9 an Rohmaterialien, Halbfertigwaren oder am fertigen Edelmetallgegenstand vornehmen lässt, hat er sich die entsprechenden Prüfunterlagen oder Bestätigungen ausfolgen zu lassen. Abs. 5 ist sinngemäß anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40218989","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 13","id":"NOR40269848","since":"2025-08-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
-§ 13. (1) Die Punzierungskontrollorgane (§ 21 Abs. 1 Z 1) und das Edelmetallkontrolllabor (§ 21 Abs. 1 Z 2) sind berechtigt, nach Maßgabe der vorhandenen technischen und personellen Kapazitäten gegen Einhebung eines Kostenersatzes Feingehaltsprüfungen an bei ihnen zur Überprüfung eingereichten Edelmetallgegenständen, Rohmaterialien und Halbfertigwaren aus Edelmetallen vorzunehmen und Gutachten darüber zu erstatten. Die Höhe des für die Überprüfung einzuhebenden Kostenersatzes ist entsprechend den erfahrungsgemäß im Durchschnitt hiebei auflaufenden Kosten vom Bundesminister für Finanzen mit Verordnung in einem Tarif festzulegen. Wenn die Untersuchung eines von einem Konsumenten eingereichten Gegenstandes Anlass zu einer Anzeige gegeben hat, ist kein Kostenersatz zu entrichten.
+§ 13. (1) Die Punzierungskontrollorgane (§ 21 Abs. 1 Z 1) und das Edelmetallkontrolllabor (§ 21 Abs. 1 Z 2) sind berechtigt, nach Maßgabe der vorhandenen technischen und personellen Kapazitäten gegen Einhebung eines Kostenersatzes Feingehaltsprüfungen an bei ihnen zur Überprüfung eingereichten Edelmetallgegenständen, Rohmaterialien und Halbfertigwaren aus Edelmetallen vorzunehmen und Gutachten darüber zu erstatten. Die Höhe des für die Überprüfung einzuhebenden Kostenersatzes ist als Bundesverwaltungsabgabe entsprechend den erfahrungsgemäß im Durchschnitt hierbei auflaufenden Kosten vom Bundesminister für Wirtschaft, Energie und Tourismus im Einvernehmen mit dem Bundesminister für Finanzen mit Verordnung in einem Tarif festzulegen. Die geprüften Gegenstände dürfen erst ausgefolgt werden, wenn der Kostenersatz entrichtet wurde oder dessen Entrichtung sichergestellt ist. Wenn die Untersuchung eines von einem Konsumenten eingereichten Gegenstandes Anlass zu einer Anzeige gegeben hat, ist kein Kostenersatz zu entrichten.
 (Anm.: Abs. 2 aufgehoben durch Art. 20 Z 3, BGBl. I Nr. 103/2019)
-(3) Die Münze Österreich Aktiengesellschaft hat von jedem Guss, der zur Ausprägung von Edelmetallmünzen bestimmt ist, eine Gussprobe und von den aus einem solchen Guss geprägten Münzen eine Stockprobe dem Edelmetallkontrolllabor zur Bestimmung des Feingehaltes sowie des Rau- und Feingewichtes zu übermitteln. Das Edelmetallkontrolllabor hat darüber hinaus auch vor Ort stichprobenweise Überprüfungen des von der Münze Österreich Aktiengesellschaft zur Ausprägung von Edelmetallmünzen verwendeten Gussmaterials sowie der geprägten Münzen vorzunehmen. Die Höhe der dafür zu entrichtenden Gebühr ist entsprechend den erfahrungsgemäß im Durchschnitt hiebei auflaufenden Kosten vom Bundesminister für Finanzen mit Verordnung in einem Tarif festzulegen.
+(3) Die Münze Österreich Aktiengesellschaft hat von jedem Guss, der zur Ausprägung von Edelmetallmünzen bestimmt ist, eine Gussprobe und von den aus einem solchen Guss geprägten Münzen eine Stockprobe dem Edelmetallkontrolllabor zur Bestimmung des Feingehaltes sowie des Rau- und Feingewichtes zu übermitteln. Das Edelmetallkontrolllabor hat darüber hinaus auch vor Ort stichprobenweise Überprüfungen des von der Münze Österreich Aktiengesellschaft zur Ausprägung von Edelmetallmünzen verwendeten Gussmaterials sowie der geprägten Münzen vorzunehmen. Die Höhe der dafür zu entrichtenden Gebühr ist als Bundesverwaltungsabgabe entsprechend den erfahrungsgemäß im Durchschnitt hierbei auflaufenden Kosten vom Bundesminister für Wirtschaft, Energie und Tourismus im Einvernehmen mit dem Bundesminister für Finanzen mit Verordnung in einem Tarif festzulegen. Die geprüften Gegenstände dürfen erst ausgefolgt werden, wenn die Gebühr entrichtet wurde oder deren Entrichtung sichergestellt ist.
 (4) Die Punzierungskontrollorgane und das Edelmetallkontrolllabor haben Feingehaltsüberprüfungen gemäß Abs. 1 und 3 sowie § 15 Abs. 1 nach den in § 9 Abs. 1 vorgesehenen Prüfverfahren durchzuführen. Die gemäß § 15 Abs. 1 eingereichten Gegenstände sind ohne unnötigen Aufschub zu überprüfen und an den Einreicher zurückzustellen.
-(5) Gebühren gemäß Abs. 1 und 3 sind Abgaben im Sinne des § 1 der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961, und ausschließliche Bundesabgaben. Die geprüften Gegenstände dürfen erst ausgefolgt werden, wenn die Gebühr entrichtet wurde oder deren Entrichtung sichergestellt ist.
+(Anm.: Abs. 5 aufgehoben durch Art. 46 Z 4, BGBl. I Nr. 25/2025)
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40218990","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -198,10 +198,10 @@ zu erfolgen.
 § 16. Für Amtshandlungen der Punzierungskontrollorgane und des Edelmetallkontrolllabors sind keine Kommissionsgebühren gemäß § 77 AVG 1991, BGBl. Nr. 50, zu entrichten.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40218991","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 17","id":"NOR40269849","since":"2025-08-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Registrierung**
-§ 17. (1) Die Inhaber von Betrieben, in denen Edelmetallgegenstände erzeugt, geprüft, gelagert, zum Verkauf angeboten, belehnt oder versteigert werden, haben spätestens 14 Tage vor Eröffnung eines Betriebes beim Zollamt Österreich schriftlich ihre Registrierung zu beantragen.
+§ 17. (1) Die Inhaber von Betrieben, in denen Edelmetallgegenstände erzeugt, geprüft, gelagert, zum Verkauf angeboten, belehnt oder versteigert werden, haben spätestens 14 Tage vor Eröffnung eines Betriebes beim Bundesamt für Eich- und Vermessungswesen schriftlich ihre Registrierung zu beantragen.
 (2) Gewerbetreibende haben
 - 1. ihren Namen,
 - 2. die Art des Gewerbes,
@@ -215,10 +215,10 @@ zu erfolgen.
 anzugeben.
 (3) Personen, die eine Tätigkeit ausüben, die gemäß § 2 Abs. 1 Z 7 Gewerbeordnung, BGBl. Nr. 194/1994, als Ausübung der schönen Künste von der Gewerbeordnung ausgenommen ist, haben neben den Angaben gemäß Abs. 2 Z 1, Z 4 und Z 6 bis 9 den Nachweis der Tätigkeit der Ausübung der schönen Künste gemäß § 2 Abs. 11 Gewerbeordnung zu erbringen. Dies kann insbesondere durch den Nachweis
 - 1. der Pflichtversicherung des Antragstellers in der Pensionsversicherung gemäß § 2 Abs. 1 Z 4 GSVG, BGBl. Nr. 560/1978, auf Grund einer Tätigkeit als bildender Künstler gemäß § 2 Künstler-Sozialversicherungsfondsgesetz, BGBl. I Nr. 131/2000,
-- 2. die Absolvierung einer in § 6 der Verordnung des Bundesministers für Unterricht und Kunst über die Beurteilung der Tätigkeit als freiberuflicher bildender Künstler durch eine Kommission im Hinblick auf die Sozialversicherungspflicht, BGBl. Nr. 55/1980, in der Fassung BGBl. Nr. 192/1994, genannten Bildungseinrichtungen,
+- 2. die Absolvierung einer in § 6 der Verordnung über die Beurteilung der Tätigkeit als freiberuflicher bildender Künstler durch eine Kommission im Hinblick auf die Sozialversicherungspflicht, BGBl. Nr. 55/1980, in der Fassung der Verordnung BGBl. Nr. 192/1994, genannten Bildungseinrichtungen,
 - 3. der Beibringung der Bestätigung der Künstlereigenschaft durch eine Berufsvereinigung für bildende Künstler
 erfolgen. In Zweifelsfällen sind vor der Registrierung der Bundeskanzler und die Gewerbebehörde anzuhören.
-(4) Gerichte, Verwaltungsbehörden, Pfandleih- und Versteigerungsanstalten haben das Zollamt Österreich spätestens eine Woche vor der öffentlichen Veräußerung von Edelmetallgegenständen zu verständigen.
+(4) Gerichte, Verwaltungsbehörden, Pfandleih- und Versteigerungsanstalten haben das Bundesamt für Eich- und Vermessungswesen spätestens eine Woche vor der öffentlichen Veräußerung von Edelmetallgegenständen zu verständigen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40017027","since":"2001-04-01"} -->
@@ -226,7 +226,7 @@ erfolgen. In Zweifelsfällen sind vor der Registrierung der Bundeskanzler und di
 § 18. Der Importeur von Edelmetallgegenständen, die zu Handelszwecken ins Bundesgebiet verbracht werden, hat bei der Zollabfertigung seine Registrierung gemäß § 17 nachzuweisen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40218992","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 19","id":"NOR40269850","since":"2025-08-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 § 19. (1) Die zur Registrierung beantragte Verantwortlichkeits- oder Ausfuhrpunze darf nicht mit
 - 1. anderen registrierten Verantwortlichkeits- oder Ausfuhrpunzen,
@@ -234,17 +234,17 @@ erfolgen. In Zweifelsfällen sind vor der Registrierung der Bundeskanzler und di
 - 3. Punzen einer unabhängigen ausländischen Edelmetallkontrollstelle
 verwechselt werden können.
 (2) Sofern Feingehaltsprüfungen gemäß § 9 nicht vom Verantwortlichen gemäß § 10 Abs. 1 selbst und auch nicht von einem Beauftragten gemäß § 11 Abs. 1 durchgeführt werden, hat der Verantwortliche bei den Angaben gemäß § 17 Abs. 2 Z 6 auch den Namen oder die Firma des mit den Feingehaltsüberprüfungen Beauftragten anzugeben.
-(3) Alle Änderungen der gemäß § 17 registrierten Daten sind binnen 14 Tagen dem Zollamt Österreich schriftlich bekannt zu geben.
-(4) Bei vorübergehender oder dauernder Betriebseinstellung sowie bei Entzug der Berechtigung zur Überprüfung und Punzierung auf bestimmte Zeit gemäß § 15 Abs. 3 sind innerhalb von 14 Tagen sämtliche Stempel für die Verantwortlichkeitspunze und die Ausfuhrpunze dem Zollamt Österreich zur amtlichen Verwahrung, im Falle des Erlöschens der Gewerbeberechtigung oder des dauernden Entzuges der Berechtigung zur Überprüfung und Punzierung gemäß § 15 Abs. 3 zur Unbrauchbarmachung vorzulegen.
+(3) Alle Änderungen der gemäß § 17 registrierten Daten sind binnen 14 Tagen dem Bundesamt für Eich- und Vermessungswesen schriftlich bekannt zu geben.
+(4) Bei vorübergehender oder dauernder Betriebseinstellung sowie bei Entzug der Berechtigung zur Überprüfung und Punzierung auf bestimmte Zeit gemäß § 15 Abs. 3 sind innerhalb von 14 Tagen sämtliche Stempel für die Verantwortlichkeitspunze und die Ausfuhrpunze dem Bundesamt für Eich- und Vermessungswesen zur amtlichen Verwahrung, im Falle des Erlöschens der Gewerbeberechtigung oder des dauernden Entzuges der Berechtigung zur Überprüfung und Punzierung gemäß § 15 Abs. 3 zur Unbrauchbarmachung vorzulegen.
 (5) In das Register (§ 28 Abs. 4) sind die Ergebnisse jeder amtlichen Überprüfung des Betriebes aufzunehmen. Die Registrierung kann auch automationsunterstützt erfolgen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40218993","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 21","id":"NOR40269851","since":"2025-08-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Zuständigkeit**
-§ 21. Die Überwachung der Einhaltung der Vorschriften dieses Bundesgesetzes obliegt vorbehaltlich des § 27 Abs. 2 dem Zollamt Österreich. Die Beschwerde an das Bundesverwaltungsgericht ist zulässig. Das Zollamt Österreich hat sich zur Erfüllung seiner Aufgaben zu bedienen:
+§ 21. Die Überwachung der Einhaltung der Vorschriften dieses Bundesgesetzes obliegt vorbehaltlich des § 27 Abs. 2 dem Bundesamt für Eich- und Vermessungswesen. Die Beschwerde an das Bundesverwaltungsgericht ist zulässig. Das Bundesamt für Eich- und Vermessungswesen hat sich zur Erfüllung seiner Aufgaben zu bedienen:
 - 1. der Punzierungskontrollorgane,
-2. des Edelmetallkontrolllabors.
+- 2. des Edelmetallkontrolllabors.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40017032","since":"2001-04-01"} -->
@@ -282,7 +282,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (4) Liegt der Feingehalt nicht mehr als drei Tausendteile unter dem angebrachten Feingehalt, so sind bei fahrlässiger oder erstmaliger Begehung die in Abs. 1 Z 1 und 2 genannten Verwaltungsübertretungen mit Geldstrafe bis zu 360 Euro zu bestrafen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40269852","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 25","id":"NOR40269855","since":"2025-08-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 § 25. (1) Wer es unterlässt
 - 1. auf von ihm für das Verbringen aus dem Bundesgebiet erzeugten Edelmetallgegenständen eine Ausfuhrpunze gemäß § 7 Abs. 1 anzubringen,
@@ -346,6 +346,11 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 <!-- {"label":"§ 28b","id":"NOR40218997","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 28b. Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 104/2019 eingeleitete Verfahren gemäß §§ 13, 14, 15, 17, 19, 26 und 27 Abs. 2 zweiter Satz sind vom Zollamt Österreich fortzuführen. Gebühren gemäß § 13 sind ab Inkrafttreten des Bundesgesetzes BGBl. I Nr. 104/2019 vom Zollamt Österreich einzuheben. Das bisher beim Zollamt Wien gemäß § 17 geführte Register ist ab Inkrafttreten des Bundesgesetzes BGBl. I Nr. 104/2019 vom Zollamt Österreich zu führen.
+
+## § 28c
+<!-- {"label":"§ 28c","id":"NOR40269856","since":"2025-08-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+
+§ 28c. Am 1. August 2025 anhängige Verfahren gemäß den §§ 13, 14, 15, 17, 19, 26 und 27 Abs. 2 zweiter Satz sind vom Bundesamt für Eich- und Vermessungswesen fortzuführen. Ab diesem Zeitpunkt sind Gebühren gemäß § 13 vom Bundesamt für Eich- und Vermessungswesen einzuheben. Das zuvor vom Zollamt Österreich gemäß § 17 geführte Register ist ab dem genannten Zeitpunkt vom Bundesamt für Eich- und Vermessungswesen zu führen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40017038","since":"2001-04-01"} -->
