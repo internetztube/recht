@@ -40,13 +40,12 @@ language_status: "official"
 § 4. Eine eingetragene Partnerschaft kann begründen, wer volljährig und entscheidungsfähig ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40199482","since":"2019-01-01","amended_by":"BGBl. I Nr. 161/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40270619","since":"2025-08-01","amended_by":"BGBl. I Nr. 46/2025"} -->
 
 **Begründungshindernisse**
 § 5. (1) Eine eingetragene Partnerschaft darf nicht begründet werden
-(Anm.: Z 1 aufgehoben durch VfGH, BGBl. I Nr. 161/2017);
-- 2. mit einer Person, die bereits verheiratet ist oder mit einer anderen Person eine noch aufrechte eingetragene Partnerschaft begründet hat;
-- 3. zwischen Verwandten in gerader Linie und zwischen voll- oder halbbürtigen Geschwistern sowie zwischen einem an Kindesstatt angenommenen Kind und seinen Abkömmlingen einerseits und dem Annehmenden andererseits, solange das durch die Annahme begründete Rechtsverhältnis besteht.
+- 1. mit einer Person, die bereits verheiratet ist oder mit einer anderen Person eine noch aufrechte eingetragene Partnerschaft begründet hat;
+- 2. zwischen Verwandten in gerader Linie, zwischen Verwandten bis zum vierten Grad der Seitenlinie sowie zwischen einem Adoptivkind und seinen Nachkommen sowie Verwandten bis zum vierten Grad der Seitenlinie einerseits und dem Adoptivelternteil andererseits, solange das durch die Adoption begründete Rechtsverhältnis besteht.
 (2) Das Verbot des Abs. 1 Z 2 steht einer Wiederholung der Begründung der eingetragenen Partnerschaft nicht entgegen, wenn die eingetragenen Partner Zweifel an der Gültigkeit oder dem Fortbestand ihrer eingetragenen Partnerschaft hegen.
 
 ## § 6
@@ -173,7 +172,7 @@ language_status: "official"
 (5) Wird in demselben Rechtsstreit Auflösung aus Gründen des § 14 und des § 15 begehrt, so ist die Schuld des eingetragenen Partners, die das Auflösungsbegehren nach § 15 oder einen Schuldantrag gegenüber diesem Begehren rechtfertigt, im Schuldausspruch zu berücksichtigen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40192580","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 19","id":"NOR40270620","since":"2025-08-01","amended_by":"BGBl. I Nr. 46/2025"} -->
 
 **5. Abschnitt**
 **Nichtigkeit der eingetragenen Partnerschaft**
@@ -184,7 +183,7 @@ language_status: "official"
 - 3. ein eingetragener Partner zur Zeit ihrer Begründung mit einer dritten Person in gültiger Ehe oder in gültiger eingetragener Partnerschaft lebte;
 - 4. sie den Verboten des § 5 Abs. 1 Z 3 zuwider zwischen Verwandten begründet worden ist, oder
 - 5. sie ausschließlich oder vorwiegend zu dem Zweck begründet worden ist, dem einen eingetragenen Partner die Führung des Namens des anderen oder den Erwerb der Staatsangehörigkeit des anderen zu ermöglichen, ohne dass die partnerschaftliche Lebensgemeinschaft begründet werden soll; sie ist jedoch als von Anfang an gültig anzusehen, wenn beide eingetragenen Partner nach ihrer Begründung fünf Jahre oder, falls einer von ihnen vorher verstorben ist, bis zu dessen Tod, jedoch mindestens drei Jahre, als eingetragene Partner miteinander gelebt haben, es sei denn, dass bei Ablauf der fünf Jahre oder zur Zeit des Todes des einen Teils die Nichtigkeitsklage erhoben ist.
-(3) Die Nichtigkeit kann jeder eingetragene Partner oder – ausgenommen im Fall des Abs. 2 Z 2 – die Staatsanwaltschaft, im Fall des Abs. 2 Z 3 auch der frühere Ehegatte oder eingetragene Partner, durch Klage geltend machen. Ist die eingetragene Partnerschaft aufgelöst, so kann nur die Staatsanwaltschaft die Nichtigkeitsklage erheben. Sind beide eingetragenen Partner verstorben, so kann eine Nichtigkeitsklage nicht mehr erhoben werden.
+(3) Die Nichtigkeit kann jeder eingetragene Partner oder die Staatsanwaltschaft, im Fall des Abs. 2 Z 3 auch der frühere Ehegatte oder eingetragene Partner, durch Klage geltend machen. Ist die eingetragene Partnerschaft aufgelöst, so kann nur die Staatsanwaltschaft die Nichtigkeitsklage erheben. Sind beide eingetragenen Partner verstorben, so kann eine Nichtigkeitsklage nicht mehr erhoben werden.
 (4) Die Nichtigkeitsklage der Staatsanwaltschaft ist gegen beide eingetragenen Partner und, wenn einer von ihnen verstorben ist, gegen den überlebenden Teil zu richten. Die Nichtigkeitsklage des einen eingetragenen Partners ist gegen den anderen zu richten. Für den Fall, dass zur Zeit der Begründung der eingetragenen Partnerschaft ein eingetragener Partner mit einer dritten Person in gültiger Ehe oder eingetragener Partnerschaft lebte, ist die Nichtigkeitsklage des ersten Ehegatten oder eingetragenen Partners gegen beide Teile der späteren Ehe bzw. eingetragenen Partnerschaft zu richten.
 (5) Begründet ein eingetragener Partner nach Auflösung einer Ehe oder eingetragenen Partnerschaft durch eine ausländische Entscheidung eine neue eingetragene Partnerschaft, so ist die neue eingetragene Partnerschaft nicht deswegen nichtig, weil die Voraussetzungen für eine Anerkennung der ausländischen Entscheidung nicht gegeben sind. Dies gilt nicht, wenn beide Teile der neuen eingetragenen Partnerschaft bei ihrer Begründung wussten, dass die ausländische Entscheidung im Inland nicht anerkannt werden kann.
 
