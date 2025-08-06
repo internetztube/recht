@@ -31,7 +31,7 @@ language_status: "official"
 - 8. Lehrplan der Mittelschule unter besonderer Berücksichtigung der englischsprachigen Ausbildung (Sonderform Bilinguale Mittelschule) (Anlage 8).
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40265809","since":"2024-10-18","amended_by":"BGBl. II Nr. 280/2024"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40271470","since":"2025-08-06","amended_by":"BGBl. II Nr. 178/2025"} -->
 
 § 2. (1) Diese Verordnung sowie die Anlagen zu dieser Verordnung (mit Ausnahme der Lehrpläne für den Religionsunterricht) treten mit 1. September 2012 in Kraft und finden auf
 - 1. die jeweils ersten Klassen der Hauptschulen, die gemäß § 130a Abs. 1 und 3 des Schulorganisationsgesetzes als Mittelschulen geführt werden, schulstufenweise aufsteigend Anwendung,
@@ -58,6 +58,7 @@ language_status: "official"
 - 1. § 1 Z 6a, 7 und 8, Anlage 1 Fünfter und Achter Teil, Anlage 2 Sechster und Achter Teil, Anlage 3 Sechster und Achter Teil sowie Anlage 4 Sechster und Achter Teil treten hinsichtlich der 1. und 2. Klassen mit 1. September 2024, hinsichtlich der 3. Klassen mit 1. September 2025 und hinsichtlich der 4. Klassen mit 1. September 2026 in Kraft;
 - 2. die Anlagen 6a und 8 treten hinsichtlich der 1. Klassen mit 1. September 2024 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft.
 (12) Anlage 1 Sechster und Achter Teil in der Fassung der Verordnung BGBl. II Nr. 280/2024 tritt hinsichtlich der 1. Klassen mit 1. September 2025 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft.
+(13) Anlage 1 Sechster Teil Unterabschnitt 3 und Achter Teil Abschnitt F in der Fassung der Verordnung BGBl. II Nr. 178/2025 tritt mit 1. September 2025 in Kraft.
 
 ## Art. 1 § 3
 <!-- {"label":"Art. 1 § 3","id":"NOR40255184","since":"2023-09-01","amended_by":"BGBl. II Nr. 239/2023"} -->
@@ -72,7 +73,7 @@ language_status: "official"
 Die im Fünften Teil der Anlage 1 enthaltenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 36/2012, bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40263955","since":"2024-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
+<!-- {"label":"Anl. 1","id":"NOR40271472","since":"2025-08-06","amended_by":"BGBl. II Nr. 178/2025"} -->
 
 **Anlage 1**
 **LEHRPLAN DER MITTELSCHULE**
@@ -407,7 +408,6 @@ Alle schulautonomen Unterrichtsgegenstände müssen der Aufgabe der Mittelschule
 Den differenzierten Unterrichtsgegenständen Deutsch, Mathematik und Lebende Fremdsprache kommt im Hinblick auf den weiteren Bildungs- bzw. Ausbildungsweg besondere Bedeutung zu, da Kulturtechniken vermittelt werden, die Kommunikationsfähigkeit erweitert wird und die Übertrittsmöglichkeiten in mittlere und höhere Schulen sich in besonderem Maße an den erbrachten Leistungen in diesen Unterrichtsgegenständen orientieren.
 In den differenzierten Pflichtgegenständen Deutsch, Mathematik und Lebende Fremdsprache erfolgt ab der 6. Schulstufe eine Unterscheidung nach den zwei Leistungsniveaus „Standard“ und „Standard AHS“. Die inhaltlichen Anforderungen des Niveaus „Standard AHS“ entsprechen jenen der Unterstufe der allgemeinbildenden höheren Schule.
 Ein differenziertes Angebot an Aufgaben, die beiden Leistungsniveaus entsprechen, ist grundsätzlich vorzusehen, um die Durchlässigkeit im Schulwesen sicherzustellen. Die Lehrerinnen und Lehrer haben ihre Beurteilung in Bezug auf den Leistungsstand der Schülerinnen und Schüler regelmäßig durch genaue Beobachtung zu aktualisieren, die Differenzierungsmaßnahmen darauf abzustimmen und bei Bedarf eine Neuzuordnung zu einem der beiden Leistungsniveaus vorzunehmen. Einschätzungen und Prognosen über die Leistungsfähigkeit dürfen nicht bewirken, dass einzelnen Schülerinnen und Schülern Teile des Bildungsangebots vorenthalten werden. Der Wechsel zwischen den Leistungsniveaus „Standard“ und „Standard AHS“ kann während des Unterrichtsjahres, basierend auf der Beurteilung der unterrichtenden Lehrerin oder des unterrichtenden Lehrers, unverzüglich erfolgen (§ 31b Abs. 4 und 5 des Schulunterrichtsgesetzes). Pädagogische Maßnahmen sollen möglichst viele Schülerinnen und Schüler zum Bildungsziel des Leistungsniveaus „Standard AHS“ führen.
-Der Bund finanziert sechs zusätzliche Lehrpersonenwochenstunden je Mittelschulklasse, die zweckgewidmet für Individualisierungsmaßnahmen in den differenzierten Pflichtgegenständen (Deutsch, Mathematik und Lebende Fremdsprache) sowie bei Bedarf in den Pflichtgegenständen eines (schulautonomen) Schwerpunktbereiches im Sinne der Lehr- und Lerninhalte der Mittelschule zur Verfügung stehen.
 **5. Schularbeiten**
 In jenen Unterrichtsgegenständen, für welche im achten Teil des Lehrplans Schularbeiten vorgesehen sind und keine näheren Festlegungen über Zahl und Dauer getroffen werden, beträgt der Zeitrahmen für deren Durchführung pro Schuljahr insgesamt je vier bis sechs Unterrichtseinheiten und die Anzahl der Schularbeiten vier bis sechs. Davon abweichend stehen in der Lebenden Fremdsprache für drei bis vier Schularbeiten drei bis vier Unterrichtseinheiten zur Verfügung.
 **6. Förderunterricht**
@@ -1538,12 +1538,12 @@ Die Schülerinnen und Schüler können natürliche Zahlen sowie nichtnegative De
   - – Erweitern und Kürzen von Brüchen, insbesondere mithilfe von Visualisierungen;
   - – Deuten von Brüchen als Quotienten;
   - – Wechseln zwischen Bruch- und Dezimaldarstellung in einfachen Fällen (zB 0,6
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img1is.png
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img2is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img2is.png
     ; 1,25
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img3is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img3is.png
     ;
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img4is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img4is.png
     ;
   - – Vergleichen und Ordnen natürlicher Zahlen sowie nichtnegativer Dezimal- und Bruchzahlen;
   - – Lesen und allenfalls Schreiben römischer Zahldarstellungen; Erkennen der Vorteile des dezimalen Stellenwertsystems im Vergleich zur römischen Zahldarstellung.
@@ -1551,11 +1551,11 @@ Die Schülerinnen und Schüler können Rechenoperationen mit natürlichen Zahlen
   - – schriftliches Durchführen der vier Grundrechenoperationen mit natürlichen Zahlen und nichtnegativen Dezimalzahlen, in einfachen Fällen auch im Kopf;
   - – Beschreiben der Algorithmen für die Grundrechenoperationen10 anhand konkreter Beispiele; allenfalls Begründen der Algorithmen anhand konkreter Beispiele mithilfe von Rechenregeln und Eigenschaften des dezimalen Stellenwertsystems;
   - – Runden von Zahlen, Abschätzen von Rechenergebnissen, Ermitteln von Schranken (zB
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img5is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img5is.png
     ist größer als
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img6is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img6is.png
     und kleiner als
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img7is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img7is.png
     );
   - – Erkennen, wie sich Änderungen eines Operanden (Summand, Faktor, ...) auf das Ergebnis auswirken; Nutzen dieser Einsichten;
   - – Veranschaulichen der Rechenoperationen, zB mittels Zahlenstrahl, Strecken, Rechtecken, Punktmuster;
@@ -1632,10 +1632,10 @@ Die Schülerinnen und Schüler können mit Vielfachen und Teilern natürlicher Z
 Die Schülerinnen und Schüler können nichtnegative Dezimal- und Bruchzahlen sowie ganze Zahlen interpretieren, darstellen und vergleichen.
   - – Wiederholen und Festigen: Deuten, Erweitern und Kürzen von Brüchen; Darstellen am Zahlenstrahl, Vergleichen und Ordnen nichtnegativer Dezimal- und Bruchzahlen;
   - – Wechseln zwischen Bruch- und Dezimaldarstellung auch bei Zahlen mit einfacher periodischer Dezimaldarstellung (zB
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img8is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img8is.png
     ;
   - – Wechseln zwischen Bruch- und Dezimaldarstellung und Prozentdarstellung (zB
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img9is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img9is.png
     );
   - – Deuten von Brüchen als relative Anteile und relative Häufigkeiten;
   - – Darstellen ganzer Zahlen als Punkte auf der Zahlengeraden; Interpretieren ganzer Zahlen auch in außermathematischen Situationen;
@@ -1644,39 +1644,39 @@ Die Schülerinnen und Schüler können nichtnegative Dezimal- und Bruchzahlen so
 Die Schülerinnen und Schüler können Rechenoperationen mit nichtnegativen Bruchzahlen durchführen und interpretieren; die Addition bzw. Subtraktion einer natürlichen Zahl zu bzw. von einer ganzen Zahl als Bewegung auf der Zahlengeraden deuten.
   - – Wiederholen und Festigen: Grundvorstellungen zu den Grundrechenoperationen; Durchführen von Rechenverfahren mit nichtnegativen Dezimalzahlen; Abschätzen von Rechenergebnissen, Ermitteln von Schranken;
   - – Deuten des Multiplizierens mit Bruchzahlen, zB als Teilen und nachfolgendes Vervielfachen bzw. als Vervielfachen und nachfolgendes Teilen, oder als Ermitteln eines relativen Anteils („Von-Deutung“ der Multiplikation: zB
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img10is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img10is.png
     von
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img11is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img11is.png
     von
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img12is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img12is.png
     );
   - – Deuten des Dividierens durch eine Bruchzahl zB als Messen, als Umkehren des Multiplizierens;
   - – schriftliches Durchführen der vier Grundrechenoperationen mit Bruchzahlen, in einfachen Fällen auch im Kopf;
   - – Beschreiben und Anwenden der Rechenregeln für Bruchzahlen; Interpretieren dieser Rechenregeln durch geometrische Deutungen und in Sachsituationen;
   - – Erkennen, wie sich Änderungen eines Operanden (Summand, Faktor, ...) auf das Ergebnis auswirken, allenfalls im Zusammenhang mit Variablen (zB
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img13is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img13is.png
     wird doppelt so groß, wenn
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img14is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img14is.png
     gleich bleibt und
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img15is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img15is.png
     halbiert wird);
   - – Wissen, dass für Bruchzahlen die gleichen Rechengesetze sowie Klammer- und Vorrangregeln wie für natürliche Zahlen und nichtnegative Dezimalzahlen gelten; Anwenden dieser Gesetze und Regeln auf Rechnungen mit Bruchzahlen;
   - – Erkennen von Vorteilen und Nachteilen der Bruch- bzw. Dezimaldarstellung beim Durchführen von Rechenoperationen;
   - – Deuten und Darstellen von Additionen und Subtraktionen der Form
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img16is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img16is.png
     und
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img17is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img17is.png
     mit
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img18is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img18is.png
     und
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img19is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img19is.png
     als Bewegungen auf der Zahlengeraden; Verwenden dieser Deutung, um entsprechende Rechenaufgaben zu lösen.
 Die Schülerinnen und Schüler können mit Proportionalitäten und Prozenten arbeiten.
   - – Erkennen direkter und indirekter Proportionalitäten in Sachsituationen, die in Texten, durch Daten in Tabellen oder grafisch gegeben sein können; Begründen bzw. Widerlegen von Proportionalitäten;
   - – Rechnen mit Prozenten in vielfältigen Situationen; Verwenden additiver und multiplikativer Berechnungen und Begründen der entsprechenden Zusammenhänge (zB Erhöhung um 20 %:
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img20is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img20is.png
     , oder Verringerung um 10 %:
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img21is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img21is.png
     );
   - – Anwenden von Proportionalitäten und Prozenten in Sachsituationen; Beschreiben, Vergleichen und Begründen von Lösungswegen; kritisches Betrachten von Ergebnissen und ihrer Genauigkeit.
 Kompetenzbereich 2: Variablen und Funktionen
@@ -1746,54 +1746,54 @@ Die Schülerinnen und Schüler können Terme, Gleichungen und Formeln auch im Zu
   - – Wiederholen und Festigen: Lösen von Aufgaben mit direkten und indirekten Proportionalitäten;
   - – Aufstellen von Termen, Gleichungen und Formeln in unterschiedlichen Kontexten;
   - – kontextbezogenes Deuten von Termen und Formeln (zB
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img22is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img22is.png
     deuten als Weg = Geschwindigkeit
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img23is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img23is.png
     Zeit, oder als Flächeninhalt eines Rechtecks = Länge
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img24is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img24is.png
     Breite);
   - – Beschreiben, wie sich die Änderung von Größen auf eine andere Größe in einer Formel auswirkt (zB Wie ändert sich A in
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img25is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img25is.png
     , wenn c verdoppelt und h verdreifacht wird? Wie ändert sich
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img26is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img26is.png
     in s = v ⋅ t, wenn
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img27is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img27is.png
     verdreifacht wird und
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img28is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img28is.png
     konstant bleibt?);
   - – Erkennen und Beschreiben von Termstrukturen, insbesondere im Hinblick auf die Anwendbarkeit von Rechenregeln;
   - – Darstellen direkter und indirekter Proportionalitäten mithilfe von Tabellen und Diagrammen;
   - – Beschreiben von Proportionalitäten mit Gleichungen und mithilfe von Verhältnissen (zB Beschreiben des direkt proportionalen Zusammenhangs zwischen einem Preis
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img29is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img29is.png
     und einer Warenmenge
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img30is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img30is.png
     durch
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img31is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img31is.png
     bzw.
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img32is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img32is.png
     bzw.
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img33is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img33is.png
     );
   - – Umformen von Proportionen, insbesondere durch Anwenden von
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img34is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img34is.png
     (für
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img35is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img35is.png
     ).
 Die Schülerinnen und Schüler können Terme umformen, auch unter Anwendung der Potenzdarstellung mit positiven ganzzahligen Exponenten.
   - – Kennen und Anwenden der Potenzdarstellung mit positiven ganzzahligen Exponenten;
   - – Kennen und Anwenden der elementaren Rechenregeln für Potenzen; allenfalls Begründen dieser Regeln;
   - – Umformen von Termen zB durch Ausmultiplizieren, Zusammenfassen, Herausheben, Kürzen (zB
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img36is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img36is.png
     ;
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img37is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img37is.png
     ;
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img38is.png
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img39is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img38is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img39is.png
     ;
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img40is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img40is.png
     );
   - – Herleiten, grafisches Veranschaulichen und Anwenden der drei binomischen Formeln; allenfalls Herleiten weiterer Rechenregeln (zB
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img41is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img41is.png
     …).
 Die Schülerinnen und Schüler können Gleichungen und Formeln umformen; Gleichungen durch Äquivalenzumformungen lösen.
   - – Wiederholen und Festigen: Lösen von Gleichungen;
@@ -1801,15 +1801,15 @@ Die Schülerinnen und Schüler können Gleichungen und Formeln umformen; Gleichu
   - – Lösen von Gleichungen, die sich durch einfache Umformungen auf lineare Gleichungen zurückführen lassen;
   - – Anwenden von Gleichungen in Sachsituationen; kritisches Betrachten7 der Angemessenheit der mathematischen Beschreibung, der Ergebnisse und ihrer Genauigkeit;
   - – Umformen einfacher Formeln (zB
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img42is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img42is.png
     ), insbesondere auch bei Flächeninhaltsformeln von Dreiecken und besonderen Vierecken.
 Die Schülerinnen und Schüler können Wachstums- und Abnahmeprozesse modellieren und mit den zugehörigen Modellen arbeiten.
   - – Wiederholen und Festigen: Bearbeiten von Fragestellungen im Zusammenhang mit der Prozentrechnung;
   - – Erkennen, Bearbeiten und Darstellen linearer Wachstums- und Abnahmeprozesse in Sachsituationen; Überprüfen der Anwendbarkeit linearer Modelle (zB absolute Änderung pro Zeiteinheit ist konstant);
   - – vertiefendes Bearbeiten von Aufgaben zur Prozentrechnung in ein- und mehrstufigen Situationen, insbesondere unter Verwendung von Änderungsfaktoren (zB Erhöhen von
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img43is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img43is.png
     um 20 % und Verringern des neuen Wertes um 5 % ergibt
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img44is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img44is.png
     );
   - – Aufstellen von Formeln im Zusammenhang mit Zinsen bzw. Zinseszinsen;13
   - – Bearbeiten von Aufgaben im Kontext von Wachstums- und Abnahmeprozessen mit einem Tabellenkalkulationsprogramm4, insbesondere bei konstanter prozentueller Änderung pro Zeiteinheit.
@@ -1821,11 +1821,11 @@ Die Schülerinnen und Schüler können mit Vielecken und ihren Flächeninhalten 
   - – Lösen von Umkehraufgaben zu Flächeninhalten, insbesondere durch Umformen von Formeln;
 Die Schülerinnen und Schüler können Figuren zentrisch vergrößern bzw. verkleinern; ähnliche Figuren erkennen und nutzen.
   - – zentrisches Vergrößern bzw. Verkleinern von Figuren mit einem positiven Faktor
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img45is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img45is.png
     ; Erkennen, dass einander entsprechende Winkel gleich groß sind, dass alle neuen Strecken
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img46is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img46is.png
     -mal so lang wie die ursprünglichen Strecken sind und dass der neue Flächeninhalt
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img47is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img47is.png
     -mal so groß wie der ursprüngliche Flächeninhalt ist;
   - – Beschreiben von Eigenschaften ähnlicher Figuren10; Kennen und Anwenden des Ähnlichkeitsfaktors; Anwenden und allenfalls Begründen, dass Dreiecke mit paarweise gleich großen Winkeln zueinander ähnlich sind;
   - – allenfalls Teilen von Strecken in einem gegebenen Verhältnis durch Konstruktion.
@@ -1864,21 +1864,21 @@ Kompetenzbereich 1: Zahlen und Maße
 Die Schülerinnen und Schüler können den Unterschied zwischen rationalen und nichtrationalen Zahlen verstehen und beschreiben; Rechenoperationen mit reellen Zahlen durchführen; mit Wurzeln und Näherungswerten arbeiten.
   - – Wiederholen und Festigen: Darstellen rationaler Zahlen auf der Zahlengeraden, Vergleichen und Ordnen rationaler Zahlen, Durchführen von Rechenoperationen;
   - – Wissen und allenfalls Begründen, dass es Zahlen gibt, die nicht rational sind, zB
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img48is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img48is.png
     ;
   - – Wissen, dass durch die Erweiterung der rationalen Zahlen zu den reellen Zahlen die Zahlengerade lückenlos ausgefüllt wird;
   - – näherungsweises Berechnen bzw. Schätzen von Quadratwurzeln durch systematisches Probieren; Berechnen von Quadrat- und Kubikwurzeln nur mittels Technologieeinsatz;4
   - – Kennen und Anwenden der Regeln
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img49is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img49is.png
     und
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img50is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img50is.png
     ; Begründen, dass im Allgemeinen
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img51is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img51is.png
     ist;
   - – Durchführen von Rechenoperationen mit reellen Zahlen; Kennen der Problematik des Rechnens mit Näherungswerten (zB
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img52is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img52is.png
     , aber
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img53is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img53is.png
     ).
 Kompetenzbereich 2: Variablen und Funktionen
 Die Schülerinnen und Schüler können mit Termen, Gleichungen mit einer Variablen und Formeln in vielfältigen Situationen arbeiten.
@@ -1890,26 +1890,26 @@ Die Schülerinnen und Schüler können unterschiedliche Darstellungsformen funkt
   - – Interpretieren grafischer Darstellungen in Sachsituationen (zB Temperaturkurve, Zeit-Weg Diagramm), insbesondere Ablesen von Werten und Beschreiben von Änderungen;
   - – Wissen, dass eine Funktion eine eindeutige Zuordnung ist;
   - – Kennen verschiedener Darstellungsformen einfacher reeller Funktionen: verbale Beschreibung, Funktionsterm bzw. Funktionsgleichung (zB
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img54is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img54is.png
     ,
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img55is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img55is.png
     ), Wertetabelle, Funktionsgraph; Wechseln der Darstellungsform in einfachen Fällen;
   - – Erkennen und Begründen, ob durch eine gegebene grafische Darstellung bzw. Tabelle ein funktionaler Zusammenhang beschrieben wird.
 Die Schülerinnen und Schüler können mit linearen Funktionen arbeiten.
   - – Kennen der Eigenschaften einer linearen Funktion
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img56is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img56is.png
     mit
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img57is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img57is.png
     ;
   - – Wechseln zwischen Funktionsgleichung und Funktionsgraph, auch mithilfe von Steigungsdreiecken unter Verwendung der Parameter
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img58is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img58is.png
     und
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img59is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img59is.png
     ;
   - – Deuten der Parameter
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img60is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img60is.png
     und
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img61is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img61is.png
     , auch in Sachsituationen;
   - – Anwenden von linearen Funktionen in Sachsituationen; kritisches Betrachten13 der Angemessenheit der Modellierung mit linearen Funktionen;
   - – allenfalls Begründen, dass der Graph einer linearen Funktion eine Gerade ist.
@@ -1926,9 +1926,9 @@ Die Schülerinnen und Schüler können mit dem pythagoräischen Lehrsatz arbeite
   - – Anwenden des pythagoräischen Lehrsatzes für Berechnungen in Körpern (zB Längen von Raumdiagonalen, Oberflächeninhalte von Pyramiden); allenfalls Aufstellen von Formeln.
 Die Schülerinnen und Schüler können Umfang und Flächeninhalt von Kreisen und Kreisteilen ermitteln.
   - – Wissen, dass bei jedem Kreis das Verhältnis von Umfang zu Durchmesser die gleiche Zahl
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img62is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img62is.png
     ergibt; experimentelles Ermitteln von Näherungswerten für
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img63is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img63is.png
     ;
   - – allenfalls näherungsweises Ermitteln des Flächeninhalts von Kreisen;
   - – Kennen und Anwenden der Formeln für die Berechnung des Umfangs und des Flächeninhalts eines Kreises; Anwenden dieser Formeln auf den Halbkreis, Viertelkreis und Achtelkreis;
@@ -2419,7 +2419,7 @@ Die Schülerinnen und Schüler können
 Anwendungsbereiche
   - – Beschreibung von (auch zweidimensionalen) Bewegungen, Tempo und Geschwindigkeit;
   - – Je-desto-Zusammenhang zwischen der Änderung einer Geschwindigkeit und einer Einwirkung von außen (qualitativer Zugang zur newtonschen Bewegungsgleichung in der Form
-/Dokumente/Bundesnormen/NOR40263955/hauptdokument.img64is.png
+/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img64is.png
     ;
   - – Phänomenologische Behandlung von Kraftarten;
   - – Wechselwirkungsgesetz;
