@@ -60,7 +60,7 @@ language_status: "official"
 (Anm.: Abs. 5 aufgehoben durch BGBl. II Nr. 135/2000)
 
 ## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR40265827","since":"2024-10-18","amended_by":"BGBl. II Nr. 280/2024"} -->
+<!-- {"label":"Art. 1 § 5","id":"NOR40271468","since":"2025-08-06","amended_by":"BGBl. II Nr. 178/2025"} -->
 
 § 5. (1) Artikel I § 4 Abs. 1 lit. f sowie die Änderungen der Anlagen A, B und C 1 dieser Verordnung durch die Verordnung BGBl. Nr. 528/1992 treten mit 1. September 1992 in Kraft.
 (2) Artikel I § 3, Artikel I § 4 sowie die Änderungen der Anlagen dieser Verordnung durch die Verordnung BGBl. Nr. 546/1993 treten mit 1. September 1993 in Kraft.
@@ -118,6 +118,7 @@ language_status: "official"
 (32) Die nachstehenden Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 280/2024 treten wie folgt in bzw. außer Kraft:
 - 1. Der Titel, § 4 Abs. 1 und Abs. 4 sowie Anlage A Sechster und Neunter Teil treten hinsichtlich der 1. und 5. Schulstufe mit 1. September 2025, hinsichtlich der 2. und 6. Schulstufe mit 1. September 2026, hinsichtlich der 3. und 7. Schulstufe mit 1. September 2027, hinsichtlich der 4. und 8. Schulstufe mit 1. September 2028 und hinsichtlich der 9. Schulstufe mit 1. September 2029 schulstufenweise aufsteigend in Kraft; gleichzeitig treten § 3, ausgenommen dessen Abs. 1 Z 6, § 4 Abs. 1 lit. c und d sowie die Anlagen C1 bis C 5 außer Kraft;
 - 2. § 3 Abs. 1 Z 6 sowie Anlage C6 treten mit Ablauf des 31. August 2025 außer Kraft.
+(33) Anlage A Sechster Teil Abschnitt c) und Zehnter Teil Abschnitt A und B in der Fassung der Verordnung BGBl. II Nr. 178/2025 tritt mit 1. September 2025 in Kraft.
 
 ## Art. 1 § 6
 <!-- {"label":"Art. 1 § 6","id":"NOR40255721","since":"2023-09-16","amended_by":"BGBl. II Nr. 269/2023"} -->
