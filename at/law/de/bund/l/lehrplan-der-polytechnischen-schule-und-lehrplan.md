@@ -29,7 +29,7 @@ Auf Grund des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, zuletzt geändert 
 § 2. Personenbezogene Bezeichnungen in dieser Verordnung umfassen Knaben und Mädchen bzw. Männer und Frauen gleichermaßen, außer es ist ausdrücklich anderes angeordnet.
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR40266102","since":"2024-11-01","amended_by":"BGBl. II Nr. 298/2024"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR40271473","since":"2025-08-06","amended_by":"BGBl. II Nr. 178/2025"} -->
 
 § 3. (1) Diese Verordnung sowie die Anlage zu dieser Verordnung treten mit 1. September 1997 in Kraft.
 (2) Abschnitt VII Unterabschnitt A und C der Anlage zu dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 137/2000 treten mit 1. September 2000 in Kraft.
@@ -41,6 +41,7 @@ Auf Grund des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, zuletzt geändert 
 (8) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 298/2024 treten wie folgt in Kraft:
 - 1. Die Anlage 1/PTS tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. der Titel sowie die Anlage 2/BVJ treten mit 1. September 2025 in Kraft.
+(9) Die Anlage 1/PTS in der Fassung der Verordnung BGBl. II Nr. 178/2025 tritt mit 1. September 2025 in Kraft.
 
 ## Art. 1 § 4
 <!-- {"label":"Art. 1 § 4","id":"NOR12126816","since":"1997-09-01"} -->
