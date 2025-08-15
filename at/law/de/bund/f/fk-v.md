@@ -244,7 +244,7 @@ nachweist.
 - 5. Einrichtungen des berufsbildenden mittleren und höheren Schulwesens.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40161243","since":"2014-02-19","amended_by":"BGBl. II Nr. 26/2014"} -->
+<!-- {"label":"§ 16","id":"NOR40271525","since":"2025-08-15","amended_by":"BGBl. II Nr. 183/2025"} -->
 
 **Übergangs- und Schlussbestimmungen**
 § 16. (1) Zeugnisse über den Nachweis von Fachkenntnissen, die vor In-Kraft-Treten dieser Verordnung durch Unterrichtsanstalten oder ermächtigte Einrichtungen gemäß § 7 Abs. 1 der Verordnung über den Nachweis der Fachkenntnisse für bestimmte Arbeiten, BGBl. Nr. 441/1975, oder durch ermächtigte Einrichtungen gemäß § 5 Abs. 1 der Verordnung über den Nachweis der Fachkenntnisse für die Vorbereitung und Organisation von bestimmten Arbeiten unter elektrischer Spannung über 1 kV, BGBl. Nr. 10/1982, ausgestellt wurden, gelten als Nachweis der Fachkenntnisse im Sinn dieser Verordnung.
@@ -264,6 +264,7 @@ nachweist.
 (12) § 12 Abs. 7, § 13 Abs. 1 und § 14 Abs. 1 in der Fassung BGBl. II Nr. 215/2012 treten mit 1. Juli 2012 in Kraft.
 (13) Die § 13 Abs. 1 bis 4 und § 14 Abs. 1 jeweils in der Fassung BGBl. II Nr. 210/2013 treten mit dem der Kundmachung folgenden Monatsersten in Kraft. § 12 Abs. 7 in der Fassung BGBl. II Nr. 210/2013 tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
 (14) § 1, § 10 Abs. 4 und § 14 Abs. 5 in der Fassung BGBl. II Nr. 26/2014, treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
+(15) § 12 Abs. 1 und § 14 Abs. 1 Z 3 in der Fassung der Verordnung BGBl. II Nr. 183/2025 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40086385","since":"2007-02-01"} -->
