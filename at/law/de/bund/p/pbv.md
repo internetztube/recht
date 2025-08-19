@@ -30,11 +30,12 @@ language_status: "official"
 Sämtliche verwendeten Datengrundlagen sind im Bericht offenzulegen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40248912","since":"2022-12-14"} -->
+<!-- {"label":"§ 2","id":"NOR40271528","since":"2025-08-19","amended_by":"BGBl. II Nr. 184/2025"} -->
 
-§ 2. Die Ergebnisse des Progressionsberichtes eines Jahres sind im zweitfolgenden Jahr zu evaluieren. Dabei hat unter Berücksichtigung des tatsächlichen Einkommensteueraufkommens eine Ex-post-Prüfung des prognostizierten Einkommensteueraufkommens im Hinblick auf die dafür verwendeten Grundlagen zu erfolgen. Das Ergebnis der Evaluierung ist dem Nationalrat vorzulegen.
+§ 2. Die Ergebnisse des Progressionsberichtes eines Jahres sind spätestens im fünftfolgenden Jahr zu evaluieren. Dabei hat unter Berücksichtigung des tatsächlichen Einkommensteueraufkommens eine Ex-post-Prüfung des prognostizierten Einkommensteueraufkommens im Hinblick auf die dafür verwendeten Grundlagen zu erfolgen. Das Ergebnis der Evaluierung ist dem Nationalrat vorzulegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40248913","since":"2022-12-14"} -->
+<!-- {"label":"§ 3","id":"NOR40271529","since":"2025-08-19","amended_by":"BGBl. II Nr. 184/2025"} -->
 
-§ 3. Diese Verordnung ist erstmalig auf den Progressionsbericht für das Kalenderjahr 2024 anzuwenden. § 2 der Verordnung ist auf die Studie des Instituts für Höhere Studien (IHS) und des Österreichischen Instituts für Wirtschaftsforschung (WIFO) vom 31. August 2022 „Schätzung der kalten Progression als Grundlage für Maßnahmen zur Inflationsabgeltung für das Jahr 2023“ entsprechend anzuwenden.
+§ 3. (1) Diese Verordnung ist erstmalig auf den Progressionsbericht für das Kalenderjahr 2024 anzuwenden. § 2 der Verordnung ist auf die Studie des Instituts für Höhere Studien (IHS) und des Österreichischen Instituts für Wirtschaftsforschung (WIFO) vom 31. August 2022 „Schätzung der kalten Progression als Grundlage für Maßnahmen zur Inflationsabgeltung für das Jahr 2023“ entsprechend anzuwenden.
+(2) § 2 in der Fassung der Verordnung BGBl. II Nr. 184/2025 ist auf Progressionsberichte anzuwenden, die Kalenderjahre ab dem Jahr 2023 betreffen.
