@@ -116,19 +116,6 @@ Die Organe des Verbandes sind:
 - 5. die Beschlussfassung über die Geschäftsordnung des Vorstandes;
 - 6. die Beschlussfassung über den Umfang der Bauherstellungen und über deren Finanzierung.
 
-## § 8
-<!-- {"label":"§ 8","id":"LBG40019203","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
-
-**§ 8**
-**Sitzungen des Vorstandes**
-(1) Die Obfrau oder der Obmann hat den Vorstand binnen vier Wochen nach der Wahl der Mitglieder zur ersten Sitzung einzuberufen.
-(2) Der Vorstand fasst seine Beschlüsse in Sitzungen und tritt hiezu nach Bedarf, mindestens aber in jedem Vierteljahr zusammen. Der Vorstand ist innerhalb von vier Wochen einzuberufen, wenn es wenigstens von zwei Vorstandsmitgliedern unter Bekanntgabe wenigstens eines Tagesordnungspunktes verlangt wird. Die Sitzung ist spätestens innerhalb von weiteren acht Tagen abzuhalten.
-(2a) Dringende Angelegenheiten können auch schriftlich im Umlaufweg der Beschlussfassung zugeführt werden. Beschlüsse im Umlaufweg kommen nur dann gültig zustande, wenn sämtliche Mitglieder auf schriftlichem Weg um ihre Stimmabgabe ersucht werden und kein Mitglied diesem Verfahren widerspricht. Die Mitglieder haben bei schriftlicher Beschlussfassung binnen sieben Tagen ihre Stimme abzugeben. Stimmen, die innerhalb dieser Frist nicht einlangen, gelten als Ablehnung. Ein Beschluss im Umlaufweg ist dann rechtsgültig zustande gekommen, wenn dem Beschlussantrag mehr als die Hälfte aller Vorstandsmitglieder zugestimmt haben. Der Beschlussantrag ist hierbei den Mitgliedern des Vorstands in jeder technisch möglichen Weise zu übermitteln. Das einzelne Mitglied des Vorstands stimmt dem Beschluss durch Anbringen seiner Unterschrift auf dem Beschlussantrag und nachweislicher Rückübersendung zu. Über diese Beschlussfassung ist bei der nächstfolgenden Vorstandssitzung zu berichten und der Beschluss in das Protokoll dieser Sitzung aufzunehmen.
-(3) Zeit und Ort der Sitzung bestimmt die Obfrau oder der Obmann. Die Einladung zur Sitzung ist samt der Tagesordnung wenigstens drei Tage vorher, in Fällen besonderer Dringlichkeit wenigstens 24 Stunden vor Beginn der Sitzung zuzustellen.
-(4) Der Vorstand ist beschlussfähig, wenn wenigstens vier Mitglieder anwesend sind. Zu einem gültigen Beschluss ist die einfache Mehrheit der in beschlussfähiger Anzahl anwesenden Stimmberechtigten erforderlich. Bei Stimmengleichheit gibt die Stimme des oder der Vorsitzenden den Ausschlag.
-(5) An den Sitzungen des Vorstandes haben auch der oder die leitende Bedienstete und der technische Betriebsleiter oder die technische Betriebsleiterin mit beratender Stimme teilzunehmen. Soweit dies für die Beratungen zweckdienlich erscheint, können auch andere Personen beigezogen werden, welche durch Ablegung eines Gelöbnisses zur Verschwiegenheit zu verpflichten sind.
-(6) Die Sitzungen des Vorstandes sind nicht öffentlich.
-
 ## § 9
 <!-- {"label":"§ 9","id":"LBG40019204","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
@@ -424,19 +411,6 @@ Die in diesem Gesetz geregelten Aufgaben der Gemeinden und des Verbandes sind so
 **§ 39**
 **Rechtsnachfolge**
 Der „Wasserleitungsverband Nördliches Burgenland“ im Sinne dieses Gesetzes ist Gesamtrechtsnachfolger des mit Landesgesetz vom 12. 7. 1956, LGBl. 10/1956, gebildeten Verbandes.
-
-## § 40
-<!-- {"label":"§ 40","id":"LBG40025968","since":"2023-11-22","amended_by":"LGBl. Nr. 80/2023"} -->
-
-**§ 40**
-**Inkrafttreten, Außerkrafttreten**
-(1) Dieses Gesetz tritt am 1. Dezember 2007 in Kraft.
-(2) Mit Inkrafttreten dieses Gesetzes tritt das Gesetz vom 13. Juli 1956, über die Bildung eines Verbandes zur Errichtung und zum Betrieb einer öffentlichen Wasserleitung für die Gemeinden des nördlichen Burgenlandes, LGBl. 10/1956, außer Kraft.
-(3) Die Änderung des § 33 Abs. 3, in der Fassung des Gesetzes LGBl. Nr. 10/2010, tritt mit 1. Jänner 2010 in Kraft.
-(4) §§ 36 und 37 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
-(5) § 1 Abs. 3 und § 40 in der Fassung des Gesetzes LGBl. Nr. 59/2014 treten mit dem der Kundmachung folgenden Tag in Kraft.
-(6) §§ 1a, 3 Abs. 2, § 4 Abs. 1 bis 3, § 5 Abs. 2, 3 bis 6, § 6 Abs. 1, § 7 Abs. 1 und 2, § 8 Abs. 2, 2a, 4 und 5, § 9 Abs. 2, § 10 Abs. 2, §§ 11, 12 Abs. 2, § 15 Abs. 1 und 4, § 18 Abs. 2, § 19 Abs. 1, § 20 Abs. 2, § 21 Abs. 1 und 2, § 22 Abs. 1, § 23 Abs. 3 bis 5, § 24 Abs. 2 und 3, § 25 Abs. 1, §§ 26, 27 Abs. 1, 3, 4, 6 und 7, § 28 Abs. 1 und 3, §§ 29, 31 Abs. 1, die Überschrift zu § 32, § 32 Abs. 1, 2 und 4, § 33 Abs. 3, §§ 34 und 37 in der Fassung des Gesetzes LGBl. Nr. 33/2017 treten mit 1. Juli 2017 in Kraft; gleichzeitig entfallen die §§ 14 und 33 Abs. 4 und 5.
-(7) §§ 28a, 37 und 41 in der Fassung des Gesetzes LGBl. Nr. 80/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 41
 <!-- {"label":"§ 41","id":"LBG40025967","since":"2023-11-22","amended_by":"LGBl. Nr. 80/2023"} -->
