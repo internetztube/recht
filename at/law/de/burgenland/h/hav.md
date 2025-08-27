@@ -124,7 +124,7 @@ Die wichtigsten sozialrechtlichen Bestimmungen kennenlernen; berufsrelevante Gru
 (5) Eine praktische Ausbildung darf ein Mal wiederholt werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40012152","since":"2011-06-08"} -->
+<!-- {"label":"§ 8","id":"LBG40028596","since":"2025-08-27","amended_by":"LGBl. Nr. 72/2025"} -->
 
 **§ 8**
 **Kommissionelle Abschlussprüfung**
@@ -135,8 +135,8 @@ Die wichtigsten sozialrechtlichen Bestimmungen kennenlernen; berufsrelevante Gru
 (5) Voraussetzung für die Zulassung zur Abschlussprüfung ist:
 - 1. die Bestätigung der Erfüllung der Teilnahmepflicht;
 - 2. das Vorliegen der Bestätigung, dass das Praktikum positiv abgeschlossen wurde;
-- 3. der positive Abschluss der Einzelprüfung im Sinne des § 10 der Gesundheits- und Krankenpflege-Basisversorgungs-Ausbildungsverordnung und
-- 4. die Bestätigung über die positive Beurteilung der praktischen Ausbildung gemäß § 9 Abs. 1 der Gesundheits- und Krankenpflege-Basisversorgungs-Ausbildungsverordnung.
+- 3. der positive Abschluss der Einzelprüfung im Sinne des § 10 der GuK-BAV und
+- 4. die Bestätigung über die positive Beurteilung der praktischen Ausbildung gemäß § 9 Abs. 1 GuK-BAV.
 (6) Die Abschlussprüfung hat durch Fallbeispiele oder in Form von Einzelfragen pro Fach zu erfolgen.
 (7) Die Beurteilung hat durch „mit Erfolg bestanden“ oder „nicht bestanden“ zu erfolgen.
 (8) Die Abschlussprüfung darf zwei Mal wiederholt werden.
