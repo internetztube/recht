@@ -1,0 +1,31 @@
+---
+title: "Daten-Governance-Benennungsverordnung"
+short: "DGBenV"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 186/2025"
+source_id: "20012954"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Daten-Governance-Benennungsverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40271541","since":"2025-08-27"} -->
+
+**Gegenstand**
+§ 1. Diese Verordnung legt zuständige Stellen für den Zugang zur Weiterverwendung von geschützten Daten in bestimmten Datenkategorien gemäß § 5 Abs. 1 DZG fest.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40271542","since":"2025-08-27"} -->
+
+**Zuständige Stellen**
+§ 2. Zuständige Stelle im Sinne des § 5 DZG für Forschungsmikrodaten und Ergebnisdatensätze der Amtlichen Statistik ist die Bundesanstalt Statistik Österreich.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40271543","since":"2025-08-27"} -->
+
+**Inkrafttreten**
+§ 3. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft.
