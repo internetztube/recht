@@ -119,13 +119,14 @@ Angehörige anderer Wachkörper
 § 13. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40193584","since":"2017-06-13"} -->
+<!-- {"label":"§ 14","id":"NOR40271602","since":"2025-08-30","amended_by":"BGBl. II Nr. 189/2025"} -->
 
 **Schluss- und Übergangsbestimmungen**
 § 14. (1) Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft. Gleichzeitig tritt die Verordnung der Bundesministerin für Inneres über die Grundausbildungen für den Exekutivdienst (Grundausbildungsverordnung – Exekutivdienst des BMI), BGBl. II Nr. 430/2006, außer Kraft.
 (2) Grundausbildungen für den Exekutivdienst oder für Wachebeamte im Ressortbereich des BMI, die vor dem Inkrafttreten dieser Verordnung erfolgreich abgeschlossen wurden, gelten als Grundausbildungen im Sinne dieser Verordnung.
 (3) Vor dem Inkrafttreten dieser Verordnung begonnene Grundausbildungslehrgänge können nach den Bestimmungen dieser Verordnung durchgeführt und abgeschlossen werden, wenn deren Anwendung zur Erreichung des Ausbildungsziels für zweckmäßig erachtet wird. Ansonsten sind diese Grundausbildungslehrgänge nach den Vorschriften weiterzuführen und zu beenden, die bei Beginn des Grundausbildungslehrgangs in Kraft waren.
 (4) Der Bundesminister für Inneres hat die Prüfungskommissionen (§ 10) bis spätestens 31. Oktober 2017 zu bestellen. Die bisherigen Prüfungskommissionen sind bis zur Bestellung der neuen Prüfungskommissionen bestellt.
+(5) § 1, § 5 Abs. 5, § 7, § 9 Abs. 1, § 10 Abs. 3 bis 5 und § 12 sowie die Anlagen 1a, 1b und 2 in der Fassung der Verordnung BGBl. II Nr. 189/2025 treten mit 1. September 2025 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40193585","since":"2017-06-13"} -->
