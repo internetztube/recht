@@ -13,54 +13,45 @@ language_status: "official"
 # Burgenländisches Informationsweiterverwendungs- und Statistikgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40007556","since":"2007-03-01"} -->
+<!-- {"label":"§ 1","id":"LBG40028350","since":"2025-08-31","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **1. Abschnitt**
-**Allgemeine Auskunftspflicht**
+**Datenschutz**
 **§ 1**
-**Auskunftspflicht**
-(1) Die Organe des Landes, der Gemeinden, der Gemeindeverbände und der durch Landesgesetz geregelten Selbstverwaltungskörper haben über Angelegenheiten ihres Wirkungsbereichs Auskünfte zu erteilen, soweit dem eine gesetzliche Verschwiegenheitspflicht nicht entgegensteht.
-(2) Jede Person hat das Recht, Auskünfte zu verlangen.
-(3) Auskünfte sind Wissenserklärungen über Angelegenheiten, die dem zur Auskunft verpflichteten Organ zum Zeitpunkt der Einbringung des Auskunftsbegehrens bekannt sind.
-(4) Auskünfte sind nur insoweit zu erteilen, als dadurch die Besorgung der übrigen Aufgaben der Verwaltung nicht wesentlich beeinträchtigt wird. Berufliche Vertretungen sind nur gegenüber den ihnen jeweils Zugehörigen auskunftspflichtig und dies insoweit, als dadurch die ordnungsgemäße Erfüllung ihrer gesetzlichen Aufgaben nicht verhindert wird.
-(5) Auskünfte sind nicht zu erteilen, wenn sie offenbar mutwillig verlangt werden, wenn umfangreiche Ausarbeitungen erforderlich wären oder wenn die Informationen dem Auskunftswerber anders unmittelbar zugänglich sind.
+**Datenschutzbeauftragte oder Datenschutzbeauftragter**
+(1) Die oder der Datenschutzbeauftragte und die für sie oder ihn tätigen Personen sind unbeschadet sonstiger Verschwiegenheitspflichten bei der Erfüllung der Aufgaben zur Geheimhaltung verpflichtet. Dies gilt insbesondere in Bezug auf die Identität betroffener Personen, die sich an die Datenschutzbeauftragte oder den Datenschutzbeauftragten gewandt haben, sowie über Umstände, die Rückschlüsse auf diese Personen zulassen, es sei denn, es erfolgte eine ausdrückliche Entbindung von der Verschwiegenheit durch die betroffene Person. Die oder der Datenschutzbeauftragte und die für ihn tätigen Personen dürfen die zugänglich gemachten Informationen ausschließlich für die Erfüllung der Aufgaben verwenden und sind auch nach Ende ihrer Tätigkeit zur Geheimhaltung verpflichtet.
+(2) Erhält eine Datenschutzbeauftragte oder ein Datenschutzbeauftragter bei seiner Tätigkeit Kenntnis von Daten, für die einer der Kontrolle der oder des Datenschutzbeauftragten unterliegenden Stelle beschäftigten Person ein gesetzliches Aussageverweigerungsrecht zusteht, steht dieses Recht auch der oder dem Datenschutzbeauftragten und den für sie oder ihn tätigen Personen insoweit zu, als die Person, der das gesetzliche Aussageverweigerungsrecht zusteht, davon Gebrauch gemacht hat. Im Umfang des Aussageverweigerungsrechts der oder des Datenschutzbeauftragten unterliegen seine Akten und andere Schriftstücke einem Sicherstellungs- und Beschlagnahmeverbot.
+(3) Die oder der Datenschutzbeauftragte im öffentlichen Bereich ist bezüglich der Ausübung seiner Aufgaben weisungsfrei. Das oberste Organ hat das Recht, sich über die Gegenstände der Geschäftsführung bei der oder dem Datenschutzbeauftragten im öffentlichen Bereich zu unterrichten. Dem ist von der oder dem Datenschutzbeauftragten nur insoweit zu entsprechen, als dies nicht der Unabhängigkeit der oder des Datenschutzbeauftragten im Sinne von Art. 38 Abs. 3 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, widerspricht.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40007557","since":"2007-03-01"} -->
+<!-- {"label":"§ 2","id":"LBG40028344","since":"2025-08-31","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 2**
-**Auskunftsbegehren**
-(1) Auskünfte können mündlich, telefonisch oder schriftlich verlangt werden, wobei für die Form der Einbringung des Auskunftsbegehrens das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG) anzuwenden ist.
-(2) Die Auskunftswerberin oder der Auskunftswerber kann um schriftliche Ausführung eines mündlichen oder telefonischen Auskunftsbegehrens sowie um Verbesserung eines unklaren schriftlichen Auskunftsbegehrens innerhalb einer angemessenen mindestens zweiwöchigen Frist ersucht werden, wenn aus dem Begehren der Inhalt oder der Umfang der gewünschten Auskunft nicht ausreichend klar hervorgeht. Wird einem solchen Auftrag nicht entsprochen, gilt das Auskunftsbegehren als nicht eingebracht.
+(Anm.: entfallen mit LGBl. Nr. 58/2025)
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40007558","since":"2007-03-01"} -->
+<!-- {"label":"§ 3","id":"LBG40028345","since":"2025-08-31","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 3**
-**Auskunftserteilung**
-(1) Auskünfte sind, soweit möglich, mündlich oder telefonisch zu erteilen.
-(2) Auskünfte sind ohne unnötigen Aufschub, spätestens aber binnen acht Wochen nach ihrem Einlangen, zu erteilen. Kann diese Frist aus besonderen Gründen nicht eingehalten werden, ist der Auskunftswerber jedenfalls zu verständigen.
+(Anm.: entfallen mit LGBl. Nr. 58/2025)
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40015513","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 4","id":"LBG40028346","since":"2025-08-31","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 4**
-**Auskunftsverweigerung**
-Wird eine Auskunft nicht erteilt, ist auf Antrag der Auskunftswerberin oder des Auskunftswerbers hierüber ein Bescheid zu erlassen.
+(Anm.: entfallen mit LGBl. Nr. 58/2025)
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40007560","since":"2007-03-01"} -->
+<!-- {"label":"§ 5","id":"LBG40028347","since":"2025-08-31","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 5**
-**Eigener Wirkungsbereich der Gemeinde**
-Die in diesem Abschnitt genannten Angelegenheiten sind, soweit sie von Organen der Gemeinden oder Gemeindeverbände wahrzunehmen sind, solche des eigenen Wirkungsbereichs der Gemeinde.
+(Anm.: entfallen mit LGBl. Nr. 58/2025)
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40007561","since":"2007-03-01"} -->
+<!-- {"label":"§ 6","id":"LBG40028348","since":"2025-08-31","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 6**
-**Befreiung von Verwaltungsabgaben**
-Auskunftsbegehren und Amtshandlungen nach diesem Abschnitt sind von Landes- und Gemeindeverwaltungsabgaben befreit.
+(Anm.: entfallen mit LGBl. Nr. 58/2025)
 
 ## § 7
 <!-- {"label":"§ 7","id":"LBG40023774","since":"2021-07-17","amended_by":"LGBl. Nr. 59/2021"} -->
@@ -443,7 +434,7 @@ Soweit in diesem Gesetz auf Bestimmungen anderer Landesgesetze verwiesen wird, s
 Mit dem 2. Abschnitt dieses Gesetzes wird die Richtlinie 2019/1024/EU über offene Daten und die Weiterverwendung von Informationen des öffentlichen Sektors, ABl. Nr. L 172 vom 26.06.2019 S. 56, umgesetzt.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40023790","since":"2021-07-17","amended_by":"LGBl. Nr. 59/2021"} -->
+<!-- {"label":"§ 33","id":"LBG40028349","since":"2025-08-31","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 33**
 **Inkrafttretensbestimmung**
@@ -454,3 +445,4 @@ Mit dem 2. Abschnitt dieses Gesetzes wird die Richtlinie 2019/1024/EU über offe
 (5) Die die §§ 8a, 13 und 14 betreffenden Einträge im Inhaltsverzeichnis, § 8 Abs. 1 und 3, §§ 8a, 9 Abs. 1 und 1a, § 10 Abs. 1, § 11 Z 3 bis 7, § 12 Abs. 4, §§ 13, 14, 16, 18 und 32 in der Fassung des Gesetzes LGBl. Nr. 31/2015 treten am 18. Juli 2015 in Kraft.
 (6) § 8 Abs. 3 und § 24 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 40/2018 treten mit 25. Mai 2018 in Kraft.
 (7) Die die §§ 18a und 18b betreffenden Einträge im Inhaltsverzeichnis, der 2. Abschnitt (§§ 7 bis 20) sowie § 32 in der Fassung des Gesetzes LGBl. Nr. 59/2021 treten am 17. Juli 2021 in Kraft.
+(8) Der Titel, das Inhaltverzeichnis und § 1 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft; gleichzeitig treten die §§ 2 bis 6 außer Kraft.

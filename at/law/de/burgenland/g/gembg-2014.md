@@ -316,14 +316,14 @@ Gemeindebedienstete haben einander achtungsvoll zu begegnen und sich so zu verha
 Die Gemeindebediensteten sorgen - im Zusammenwirken mit den demokratisch gewählten Organen der Gemeinde - für eine den Interessen der Gemeindebürgerinnen und Gemeindebürger verpflichtete Verwaltung. Daher bemühen sie sich, den Erfolg der gemeinsamen Arbeit - aber auch die für eine eigenverantwortliche Arbeit erforderliche persönliche Zufriedenheit und das eigene Wohlbefinden - zu fördern, indem sie regelmäßig - mindestens einmal jährlich - vertrauensvolle Gespräche, insbesondere zur Hintanhaltung von Konflikten, führen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40016385","since":"2015-01-01"} -->
+<!-- {"label":"§ 26","id":"LBG40028352","since":"2025-08-31","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 26**
-**Amtsverschwiegenheit**
-(1) Die Gemeindebediensteten sind über alle ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekanntgewordenen Tatsachen, deren Geheimhaltung im Interesse der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, der umfassenden Landesverteidigung, der auswärtigen Beziehungen, im wirtschaftlichen Interesse einer Körperschaft des öffentlichen Rechts, zur Vorbereitung einer Entscheidung oder im überwiegenden Interesse der Parteien geboten ist, gegenüber allen Personen, denen sie über solche Tatsachen nicht eine amtliche Mitteilung zu machen haben, zur Verschwiegenheit verpflichtet (Amtsverschwiegenheit).
-(2) Die Pflicht zur Amtsverschwiegenheit besteht auch nach Beendigung des Dienstverhältnisses.
-(3) Haben Gemeindebedienstete vor Gericht oder vor einer Verwaltungsbehörde auszusagen und lässt sich aus der Ladung erkennen, dass der Gegenstand der Aussage der Amtsverschwiegenheit unterliegen könnte, so haben sie dies der Gemeinde zu melden. Die Gemeinde hat zu entscheiden, ob die Gemeindebediensteten von der Pflicht zur Amtsverschwiegenheit zu entbinden sind. Die Gemeinde hat dabei das Interesse an der Geheimhaltung gegen das Interesse an der Aussage abzuwägen, wobei der Zweck des Verfahrens sowie der den Gemeindebediensteten allenfalls drohende Schaden zu berücksichtigen sind. Die Gemeinde kann die Entbindung von der Amtsverschwiegenheit unter der Voraussetzung aussprechen, dass die Öffentlichkeit von dem Teil der Aussage, der den Gegenstand der Entbindung bildet, ausgeschlossen wird.
-(4) Lässt sich hingegen aus der Ladung nicht erkennen, dass der Gegenstand der Aussage der Amtsverschwiegenheit unterliegen könnte, und stellt sich dies erst bei der Aussage der Gemeindebediensteten heraus, so haben die Gemeindebediensteten die Beantwortung weiterer Fragen zu verweigern. Hält die vernehmende Behörde oder das vernehmende Gericht die Aussage für erforderlich, so hat sie die Entbindung der Gemeindebediensteten von der Pflicht zur Amtsverschwiegenheit zu beantragen. Die Gemeinde hat gemäß Abs. 3 zweiter bis vierter Satz vorzugehen.
+**Geheimhaltung**
+(1) Die Gemeindebediensteten sind über alle ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen zur Geheimhaltung verpflichtet, soweit und solange deren Geheimhaltung aus zwingenden integrations- oder außenpolitischen Gründen, im Interesse der nationalen Sicherheit, der umfassenden Landesverteidigung oder der Aufrechterhaltung der öffentlichen Ordnung und Sicherheit, zur Vorbereitung einer Entscheidung, zur Abwehr eines erheblichen wirtschaftlichen oder finanziellen Schadens einer Gebietskörperschaft oder eines sonstigen Selbstverwaltungskörpers oder zur Wahrung überwiegender berechtigter Interessen eines anderen erforderlich ist.
+(2) Die Pflicht zur Geheimhaltung besteht auch nach Beendigung des Dienstverhältnisses.
+(3) Haben Gemeindebedienstete vor Gericht oder vor einer Verwaltungsbehörde auszusagen und lässt sich aus der Ladung erkennen, dass der Gegenstand der Aussage der Geheimhaltungspflicht unterliegen könnte, so haben sie dies der Gemeinde zu melden. Die Gemeinde hat zu entscheiden, ob die Gemeindebediensteten von der Pflicht zur Geheimhaltung zu entbinden sind. Die Gemeinde hat zu überprüfen, ob eine Geheimhaltung aus den in Art. 22a Abs. 2 B-VG genannten Gründen erforderlich ist und dabei das Interesse an der Geheimhaltung gegen das Interesse an der Aussage abzuwägen. Dabei ist der Zweck des Verfahrens sowie der dem Gemeindebediensteten allenfalls drohende Schaden zu berücksichtigen. Die Gemeinde kann die Entbindung von der Geheimhaltungspflicht unter der Voraussetzung aussprechen, dass die Öffentlichkeit von dem Teil der Aussage, der den Gegenstand der Entbindung bildet, ausgeschlossen wird.
+(4) Lässt sich hingegen aus der Ladung nicht erkennen, dass der Gegenstand der Aussage der Geheimhaltung unterliegen könnte, und stellt sich dies erst bei der Aussage der Gemeindebediensteten heraus, so haben die Gemeindebediensteten die Beantwortung weiterer Fragen zu verweigern. Hält die vernehmende Behörde oder das vernehmende Gericht die Aussage für erforderlich, so hat sie die Entbindung der Gemeindebediensteten von der Pflicht zur Geheimhaltung zu beantragen. Die Gemeinde hat gemäß Abs. 3 zweiter bis vierter Satz vorzugehen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG40016386","since":"2015-01-01"} -->
@@ -362,14 +362,14 @@ Bei Gefahr im Verzug haben, wenn die Vertretung durch ein anderes Organ nicht so
 (2) Auf die Versetzung und Dienstzuteilung von Bediensteten der Gemeindeverbände und Verwaltungsgemeinschaften sind die §§ 15 und 16 des Burgenländischen Landesvertragsbedienstetengesetzes 2013 - Bgld. LVBG 2013, LGBl. Nr. 57/2013, anzuwenden.
 
 ## § 29a
-<!-- {"label":"§ 29a","id":"LBG40025634","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+<!-- {"label":"§ 29a","id":"LBG40028353","since":"2025-08-31","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 29a**
 **Telearbeit**
 (1) Soweit nicht dienstliche oder sonstige öffentliche Interessen entgegenstehen, kann mit Bediensteten vereinbart werden, regelmäßig bestimmte dienstliche Aufgaben in einer von ihr oder ihm gewählten, nicht zur Dienststelle gehörigen Örtlichkeit unter Einsatz von Informations- und Kommunikationstechnik zu verrichten (Telearbeit), wenn
 - 1. sich die oder der Bedienstete hinsichtlich Arbeitserfolg, Einsatzbereitschaft und der Fähigkeit zum selbständigen Arbeiten bewährt hat,
 - 2. die Erreichung des von der oder dem Bediensteten zu erwartenden Arbeitserfolges durch ergebnisorientierte Kontrollen festgestellt werden kann und
-- 3. die oder der Bedienstete sich verpflichtet, die für die Wahrung der Datensicherheit, Amtsverschwiegenheit und anderer Geheimhaltungspflichten erforderlichen Vorkehrungen zu treffen.
+- 3. die oder der Bedienstete sich verpflichtet, die für die Wahrung der Datensicherheit und anderer Geheimhaltungspflichten erforderlichen Vorkehrungen zu treffen.
 (2) In der Vereinbarung nach Abs. 1 sind insbesondere zu regeln:
 - 1. Art, Umfang und Qualität der in Telearbeit zu erledigenden dienstlichen Aufgaben,
 - 2. die dienstlichen Abläufe und die Art der Kommunikation zwischen Vorgesetzten und Bediensteten der Dienststelle und der Telearbeit verrichtenden Bediensteten,
@@ -2499,13 +2499,13 @@ Unbeschadet des § 32 Abs. 1 des Gemeindebedienstetengesetzes 1971 ist dieser Ab
 (2) Abweichend von § 66 Abs. 2 beträgt der Vorrückungszeitraum zwei Jahre.
 
 ## § 150d
-<!-- {"label":"§ 150d","id":"LBG40023318","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
+<!-- {"label":"§ 150d","id":"LBG40028354","since":"2025-08-31","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **3. Abschnitt**
 **Besondere Bestimmungen für Betreuungspersonen der Entlohnungsgruppen gb1 und gb2**
 **§ 150d**
 **Anwendungsbereich**
-Dieser Abschnitt ist auf jene Betreuungspersonen anzuwenden, die zwischen dem 1. September 2016 und der Wirksamkeit des Beschlusses gemäß § 133a Abs. 3 ein Dienstverhältnis zu einer burgenländischen Gemeinde als Betreuungsperson oder als pädagogische Fachkraft (§ 151a Abs. 1) begründen oder eine Erklärung nach § 157g abgegeben haben.
+(1) Dieser Abschnitt ist auf jene Betreuungspersonen anzuwenden, die zwischen dem 1. September 2016 und der Wirksamkeit des Beschlusses gemäß § 133a Abs. 3 ein Dienstverhältnis zu einer burgenländischen Gemeinde als Betreuungsperson oder als pädagogische Fachkraft (§ 151a Abs. 1) begründen oder eine Erklärung nach § 157g abgegeben haben.
 (2) Auf die Dienstverhältnisse von Beschäftigten zu Gemeinden, die keinen Beschluss gemäß § 133a Abs. 3 getroffen haben, ist Abs. 1 in der bis zur Wirksamkeit des Beschlusses gemäß § 133a Abs. 3 geltenden Fassung weiter anzuwenden.
 
 ## § 150e
@@ -2701,13 +2701,13 @@ Dieser Abschnitt ist auf jene pädagogischen Fachkräfte anzuwenden, die bereits
 Das Monatsentgelt der in § 151l genannten pädagogischen Fachkräfte richtet sich nach § 150c Abs. 1 in Verbindung mit § 151c Abs. 1. § 150c Abs. 2 ist anzuwenden.
 
 ## § 151n
-<!-- {"label":"§ 151n","id":"LBG40023319","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
+<!-- {"label":"§ 151n","id":"LBG40028355","since":"2025-08-31","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **3. Abschnitt**
 **Besondere Bestimmungen für pädagogische Fachkräfte der Entlohnungsgruppen gb1 und gb2**
 **§ 151n**
 **Anwendungsbereich**
-Dieser Abschnitt ist auf jene pädagogischen Fachkräfte anzuwenden, die zwischen dem 1. September 2016 und der Wirksamkeit des Beschlusses gemäß § 133a Abs. 3 ein Dienstverhältnis zu einer burgenländischen Gemeinde als pädagogische Fachkraft oder als Betreuungsperson (§ 141 Abs. 1) begründen oder eine Erklärung nach § 157g abgegeben haben.
+(1) Dieser Abschnitt ist auf jene pädagogischen Fachkräfte anzuwenden, die zwischen dem 1. September 2016 und der Wirksamkeit des Beschlusses gemäß § 133a Abs. 3 ein Dienstverhältnis zu einer burgenländischen Gemeinde als pädagogische Fachkraft oder als Betreuungsperson (§ 141 Abs. 1) begründen oder eine Erklärung nach § 157g abgegeben haben.
 (2) Auf die Dienstverhältnisse von Beschäftigten zu Gemeinden, die keinen Beschluss gemäß § 133a Abs. 3 getroffen haben, ist Abs. 1 in der bis zur Wirksamkeit des Beschlusses gemäß § 133a Abs. 3 geltenden Fassung weiter anzuwenden.
 
 ## § 151o
@@ -3070,7 +3070,7 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 162
-<!-- {"label":"§ 162","id":"LBG40028281","since":"2025-07-17","amended_by":"LGBl. Nr. 55/2025"} -->
+<!-- {"label":"§ 162","id":"LBG40028356","since":"2025-08-31","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 162**
 **Inkrafttreten, Außerkrafttreten**
@@ -3157,6 +3157,7 @@ zum Gegenstand haben.
 - 2. § 21 Abs. 1, § 41 Abs. 3 und § 158 Abs. 2 mit dem der Kundmachung folgenden Tag;
 - 3. § 90 Abs. 2 mit 1. Juli 2025.
 (33) § 102 in der Fassung des Gesetzes LGBl. Nr. 55/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(34) Das Inhaltsverzeichnis, §§ 26, 29a Abs. 1, § 150d Abs. 1 und § 151n Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40018083","since":"2015-11-01"} -->

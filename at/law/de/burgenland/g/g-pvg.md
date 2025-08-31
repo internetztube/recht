@@ -422,16 +422,16 @@ innerhalb einer Funktionsperiode. Pro Kalenderjahr dürfen nicht mehr als fünf 
 (3) Die Einsichtnahme in einen Personalakt und in automationsunterstützt aufgezeichnete Dienstnehmerdaten, die über die im Personalverzeichnis enthaltenen personenbezogenen Daten hinausgehen, ist nur mit Einwilligung des betroffenen Bediensteten zulässig.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG40015585","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 30","id":"LBG40028357","since":"2025-08-31","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 30**
-**Verschwiegenheitspflicht**
-(1) Die Personalvertreter, die Mitglieder der Wahlausschüsse und die im Sinne des § 13 Abs. 6 beigezogenen sachkundigen Bediensteten haben über alle ihnen ausschließlich in Ausübung ihres Amtes bekanntgewordenen Dienst- und Betriebsgeheimnisse, insbesondere über die ihnen als geheim bezeichneten Angelegenheiten, technischen Einrichtungen, Verfahren und Eigentümlichkeiten des Dienstbetriebes, strengste Verschwiegenheit zu beobachten.
-(2) Die im Abs. 1 Genannten sind außerdem, soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen von einzelnen Bediensteten gemachten Mitteilungen verpflichtet, die der Sache nach oder auf Wunsch des Bediensteten vertraulich zu behandeln sind.
-(3) Die Verpflichtung zur Verschwiegenheit nach den Abs. 1 und 2 besteht auch nach Beendigung der Funktion als Personalvertreter oder Mitglied eines Wahlausschusses.
-(4) Dem Mitglied eines Personalvertreterausschusses oder eines Zentralausschusses, der die ihm obliegende Verschwiegenheitspflicht verletzt, kann der Zentralwahlausschuss - wenn ein solcher nicht besteht, der Personalvertreterwahlausschuss - mit Zweidrittelmehrheit sein Mandat aberkennen. Auf das Verfahren vor dem Zentralwahlausschuss finden die Bestimmungen des AVG Anwendung.
-(5) Verletzt eine Vertrauensperson ihre Verschwiegenheitspflicht, so hat der Leiter des inneren Dienstes die Einberufung einer Bedienstetenversammlung durch den an Lebensjahren ältesten stimmberechtigten Bediensteten zu verlangen. Die Bedienstetenversammlung hat in diesem Fall über die Enthebung der Vertrauensperson zu entscheiden.
-(6) Die Vorschriften des Abs. 4 finden auf die Mitglieder der Wahlausschüsse mit der Maßgabe sinngemäße Anwendung, dass dem Mitglied des Wahlausschusses, das beschuldigt ist, die ihm obliegende Verschwiegenheitspflicht verletzt zu haben, bei der Abstimmung dieses Ausschusses kein Stimmrecht zukommt.
+**Geheimhaltung**
+(1) Die Personalvertreter, die Mitglieder der Wahlausschüsse und die im Sinne des § 13 Abs. 6 beigezogenen sachkundigen Bediensteten sind zur Geheimhaltung über alle ihnen ausschließlich im Rahmen ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet, soweit und solange deren Geheimhaltung zur Wahrung überwiegender berechtigter Interessen eines anderen, insbesondere zur Wahrung des Rechts auf Schutz der personenbezogenen Daten und zur Wahrung von Berufs-, Geschäfts- oder Betriebsgeheimnissen, erforderlich ist.
+(2) Die im Abs. 1 Genannten sind außerdem, soweit gesetzlich nicht anderes bestimmt ist, zur Geheimhaltung über alle ihnen von einzelnen Bediensteten gemachten Mitteilungen verpflichtet, die der Sache nach oder auf Wunsch des Bediensteten vertraulich zu behandeln sind.
+(3) Die Geheimhaltungspflicht nach den Abs. 1 und 2 besteht auch nach Beendigung der Funktion als Personalvertreter oder Mitglied eines Wahlausschusses.
+(4) Dem Mitglied eines Personalvertreterausschusses oder eines Zentralausschusses, der die ihm obliegende Geheimhaltungspflicht verletzt, kann der Zentralwahlausschuss - wenn ein solcher nicht besteht, der Personalvertreterwahlausschuss - mit Zweidrittelmehrheit sein Mandat aberkennen. Auf das Verfahren vor dem Zentralwahlausschuss finden die Bestimmungen des AVG Anwendung.
+(5) Verletzt eine Vertrauensperson ihre Geheimhaltungspflicht, so hat der Leiter des inneren Dienstes die Einberufung einer Bedienstetenversammlung durch den an Lebensjahren ältesten stimmberechtigten Bediensteten zu verlangen. Die Bedienstetenversammlung hat in diesem Fall über die Enthebung der Vertrauensperson zu entscheiden.
+(6) Die Vorschriften des Abs. 4 finden auf die Mitglieder der Wahlausschüsse mit der Maßgabe sinngemäße Anwendung, dass dem Mitglied des Wahlausschusses, das beschuldigt ist, die ihm obliegende Geheimhaltungspflicht verletzt zu haben, bei der Abstimmung dieses Ausschusses kein Stimmrecht zukommt.
 
 ## § 31
 <!-- {"label":"§ 31","id":"LBG40002937","since":"2000-01-01"} -->
@@ -548,7 +548,7 @@ Soweit in diesem Gesetz auf andere Gesetze verwiesen wird und nicht ausdrücklic
 Mit diesem Gesetz wird die Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1, umgesetzt.
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40026311","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
+<!-- {"label":"§ 41","id":"LBG40028358","since":"2025-08-31","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 41**
 **Wirksamkeitsbeginn**
@@ -557,6 +557,7 @@ Mit diesem Gesetz wird die Richtlinie 2021/1883/EU über die Bedingungen für di
 (3) § 19 Abs. 2 und 12, § 25 Abs. 7 und § 30 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (4) § 29 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 40/2018 tritt mit 25. Mai 2018 in Kraft.
 (5) § 40a in der Fassung des Gesetzes LGBl. Nr. 16/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(6) § 30 in der Fassung des Gesetzes LGBl. Nr. 58/2025 tritt mit 1. September 2025 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40003174","since":"2002-11-01","amended_by":"LGBl. Nr. 102/2002"} -->
