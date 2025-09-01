@@ -516,6 +516,7 @@ Im Rahmen der Amtshilfe nach Z 1 bis 3 sind möglichst genaue und umfassende Ang
 ## § 48e
 <!-- {"label":"§ 48e","id":"NOR40271075","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
+**Datenschutzrechtliche Informationspflicht**
 § 48e. (1) Die Pflicht der Abgabenbehörde, die betroffene Person gemäß Art. 14 Abs. 1 und 2 DSGVO über die Erhebung oder gemäß Art. 13 Abs. 3 oder Art. 14 Abs. 4 DSGVO über die beabsichtigte Weiterverarbeitung personenbezogener Daten zu informieren, besteht zusätzlich zu den in Art. 13 Abs. 4 und Art. 14 Abs. 5 DSGVO genannten Ausnahmen nicht, wenn durch die Erteilung der Information
 - 1. die ordnungsgemäße Erfüllung der Aufgaben der Abgabenbehörde oder ein Finanzstrafverfahren oder ein abgabenrechtliches Verwaltungsstrafverfahren gefährdet wären und das Interesse an der Nichterteilung der Information die Interessen der betroffenen Person überwiegt, insbesondere weil die Erteilung der Information
   - a) jemanden in die Lage versetzen könnte, die Abgabenbehörde bei der Erfüllung ihrer Aufgaben zu beeinträchtigen, oder
@@ -555,6 +556,7 @@ der Offenbarungszweck vereitelt oder wesentlich beeinträchtigt würde oder
 ## § 48h
 <!-- {"label":"§ 48h","id":"NOR40271078","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
+**Datenschutzrechtliche Verpflichtungen Dritter**
 § 48h. Die §§ 48e bis 48g gelten auch für Verantwortliche im Sinn des Art. 4 Z 7 DSGVO, soweit ihnen abgabenrechtliche Aufgaben übertragen wurden, ohne selbst Abgabenbehörde zu sein.
 
 ## § 48i

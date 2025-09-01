@@ -1752,13 +1752,13 @@ laufend zu beobachten.
 § 90. (Grundsatzbestimmung) Sofern im Einzelfall nichts anderes bestimmt ist, ist Behörde im Sinne der Grundsatzbestimmungen dieses Bundesgesetzes die Landesregierung.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40154993","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
+<!-- {"label":"§ 91","id":"NOR40271453","since":"2025-09-01"} -->
 
 **13. Teil**
 **Besondere organisatorische Bestimmungen**
 **Landeselektrizitätsbeirat**
 § 91. (Grundsatzbestimmung) (1) Zur Beratung der Landesregierung in grundsätzlichen elektrizitätswirtschaftlichen Angelegenheiten können die Ausführungsgesetze einen Elektrizitätsbeirat vorsehen.
-(2) Die Ausführungsgesetze haben Personen, die an einem auf Grund eines Ausführungsgesetzes durchgeführten Verfahren teilnehmen, zur Verschwiegenheit zu verpflichten.
+(2) Die Ausführungsgesetze haben Personen, die an einem auf Grund eines Ausführungsgesetzes durchgeführten Verfahren teilnehmen, zur Geheimhaltung zu verpflichten.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR40230566","since":"2021-01-08"} -->
