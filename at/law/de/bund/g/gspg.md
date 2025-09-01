@@ -675,10 +675,10 @@ Die Haftung ist innerhalb von drei Jahren nach dem jeweiligen Verlust gerichtlic
 (11) Verwaltungsbehörden haben die zu ihrer Kenntnis gelangenden begründeten Verdachtsfälle verbotener Ausspielungen den Bezirksverwaltungsbehörden, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, der Landespolizeidirektion, unverzüglich anzuzeigen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40189760","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 51","id":"NOR40271407","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Spielgeheimnis**
-§ 51. (1) Die Veranstalter von dem Glücksspielmonopol unterliegenden Glücksspielen, ihre Organmitglieder, Beschäftigte, Vertragspartner sowie sonst für die Veranstalter tätige Personen, haben über die Spieler und deren Teilnahme am Spiel (Gewinn oder Verlust) Verschwiegenheit zu bewahren (Spielgeheimnis). Werden Organen von Behörden bei ihrer dienstlichen Tätigkeit Tatsachen bekannt, die dem Spielgeheimnis unterliegen, so haben sie das Spielgeheimnis als Amtsgeheimnis zu wahren.
+§ 51. (1) Die Veranstalter von dem Glücksspielmonopol unterliegenden Glücksspielen, ihre Organmitglieder, Beschäftigte, Vertragspartner sowie sonst für die Veranstalter tätige Personen, haben über die Spieler und deren Teilnahme am Spiel (Gewinn oder Verlust) Verschwiegenheit zu bewahren (Spielgeheimnis). Werden Organen von Behörden bei ihrer dienstlichen Tätigkeit Tatsachen bekannt, die dem Spielgeheimnis unterliegen, so haben sie das Spielgeheimnis bei Vorliegen der in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Voraussetzungen zu wahren.
 (2) Die Verpflichtung zur Wahrung des Spielgeheimnisses besteht nicht
 - 1. in Verfahren vor Zivilgerichten und in Zusammenhang mit einem Strafverfahren gemäß der StPO;
 - 2. gegenüber Verlassenschaftsabhandlungs- und Pflegschaftsgerichten;
