@@ -144,7 +144,7 @@ language_status: "official"
 (5) Entscheidet das Bundesfinanzgericht nach Abs. 4 dass die Konteneinschau zu Unrecht bewilligt wurde, dann gilt bezüglich der bei dieser Konteneinschau gewonnenen Beweise ein Verwertungsverbot in dem Abgabenverfahren, in dem das Auskunftsverlangen gestellt wurde.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40174124","since":"2015-08-15"} -->
+<!-- {"label":"§ 10","id":"NOR40271405","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **4. Teil**
 **Rechtsschutzbeauftragter**
@@ -154,7 +154,7 @@ language_status: "official"
 - 2. ihm auf Verlangen Abschriften (Ablichtungen) einzelner Aktenstücke unentgeltlich auszufolgen
 - 3. ihm die Protokollaufzeichnungen der Kontenregisterabfragen (§ 4 Abs. 3) zugänglich zu machen und
 - 4. alle erforderlichen Auskünfte zu erteilen.
-(2) Die Abgabenbehörde kann sich gegenüber dem Rechtsschutzbeauftragten weder auf die Amtsverschwiegenheit (Art. 20 Abs. 3 B-VG) noch auf die abgabenrechtliche Geheimhaltungspflicht (§ 48a BAO) berufen.
+(2) Die Abgabenbehörde kann sich gegenüber dem Rechtsschutzbeauftragten nicht auf eine gesetzliche Pflicht zur Geheimhaltung berufen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40174125","since":"2015-08-15"} -->
