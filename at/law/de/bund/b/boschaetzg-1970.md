@@ -43,7 +43,7 @@ language_status: "official"
 (4) Die Nachschätzung wirkt vom Beginn jenes Kalenderjahres, das dem Kalenderjahr nachfolgt, in welchem erstmalig die Voraussetzungen für eine Nachschätzung im Sinne des Abs. 1 gegeben sind. Spätestens wirkt die Nachschätzung vom Beginn jenes Kalenderjahres, das dem Kalenderjahr nachfolgt, in welchem das zuständige Finanzamt von der Änderung der Ertragsfähigkeit Kenntnis erlangt hat.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40263131","since":"2024-07-23","amended_by":"BGBl. I Nr. 135/2024"} -->
+<!-- {"label":"§ 4","id":"NOR40271130","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 4. (1) Der Bundesminister für Finanzen hat zu seiner Unterstützung und Beratung bei der Bodenschätzung einen Bundesschätzungsbeirat zu bilden.
 Dem Bundesschätzungsbeirat gehören an:
@@ -64,7 +64,7 @@ Diesen gehören an:
 - 2. ein Bediensteter des Bodenschätzungsdienstes als Stellvertreter des Leiters des Schätzungsausschusses für die technische Durchführung der Bodenschätzung,
 - 3. zwei unter Bedachtnahme auf den Vorschlag der zuständigen Landeslandwirtschaftskammer berufene Mitglieder, die die im Abs. 1 Z 3 vorgesehenen Voraussetzungen erfüllen; soweit von der Landeslandwirtschaftskammer keine Personen namhaft gemacht werden, ist von der Beiziehung solcher Mitglieder abzusehen,
 - 4. ein Bediensteter der Vermessungsbehörde für die vermessungstechnischen Belange; es sei denn, dass vermessungstechnische Arbeiten für den Schätzungsausschuss nicht erforderlich sind.
-(4) Die in den Abs. 1 bis 3 jeweils unter Z 3 berufenen Mitglieder üben ihre Funktionen ehrenamtlich aus. Alle in den Abs. 1 bis 3 angeführten Personen sind verpflichtet, über alle ihnen in Ausübung ihrer Tätigkeit bekannt gewordenen Amts-, Geschäfts- und Betriebsgeheimnisse Verschwiegenheit zu bewahren. Auf Verletzungen der Geheimhaltungspflicht finden die Bestimmungen der §§ 251 und 252 des Finanzstrafgesetzes, BGBl. Nr. 129/1958, Anwendung. Die für die Bodenschätzung maßgebenden objektiven Verhältnisse, das sind die natürlichen Ertragsbedingungen, unterliegen der Geheimhaltungspflicht nicht.
+(4) Die in den Abs. 1 bis 3 jeweils unter Z 3 berufenen Mitglieder üben ihre Funktionen ehrenamtlich aus.
 (5) Der Vorsitzende des Bundesschätzungsbeirates sowie die Vorsitzenden der Landesschätzungsbeiräte leiten die Verhandlungen jener Beiräte, für die sie bestellt wurden. Abstimmungen finden nicht statt. Ein Beirat ist funktionsfähig, wenn die in Abs. 1 und 2 jeweils unter Z 1 und 2 angeführten Mitglieder vollzählig, die in den gleichen Absätzen unter Z 3 angeführten Mitglieder zumindest zur Hälfte bei ordnungsgemäßer Ladung aller Mitglieder anwesend sind. Die Ladung ist ordnungsgemäß, wenn sie mindestens zwei Wochen vor dem Beratungstermin abgesendet wurde.
 (6) Der Bundesminister für Finanzen hat entsprechend den im Abs. 5 dargelegten Grundsätzen im Verordnungswege eine Geschäftsordnung für Bundesschätzungsbeirat, Landesschätzungsbeiräte und Schätzungsausschüsse zu erlassen und hiebei die Höhe der Entschädigung für den Aufwand, der dem in den Abs. 1 bis 3 jeweils unter Z 3 umschriebenen Personenkreis in Ausübung der Funktion notwendigerweise erwächst, festzusetzen.
 
