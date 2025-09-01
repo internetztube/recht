@@ -13,10 +13,10 @@ language_status: "official"
 # Schulveranstaltungen-Reisegebühren-Verordnung 2024
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40262282","since":"2024-05-29"} -->
+<!-- {"label":"§ 1","id":"NOR40271624","since":"2025-09-01","amended_by":"BGBl. II Nr. 193/2025"} -->
 
 **Anwendung der Reisegebührenvorschrift 1955**
-§ 1. Für die Teilnahme an Schulveranstaltungen im Sinne der Schulveranstaltungenverordnung 1995 – SchVV, der Verordnung BGBl. Nr. 498/1995 in der Fassung der Verordnung BGBl. II Nr. 90/2017, ist für Lehrpersonen an Pflichtschulen sowie an mittleren und höheren Schulen die Reisegebührenvorschrift 1955, BGBl. Nr. 133/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 205/2022, anzuwenden, soweit in den §§ 2 bis 4 nichts Abweichendes vorgesehen wird.
+§ 1. Für die Teilnahme an Schulveranstaltungen im Sinne der Schulveranstaltungenverordnung 1995 – SchVV, der Verordnung BGBl. Nr. 498/1995 in der Fassung der Verordnung BGBl. II Nr. 90/2017, ist für Lehrpersonen an Pflichtschulen sowie an mittleren und höheren Schulen die Reisegebührenvorschrift 1955, BGBl. Nr. 133/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2025, anzuwenden, soweit in den §§ 2 bis 4 nichts Abweichendes vorgesehen wird.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40262283","since":"2024-05-29"} -->
