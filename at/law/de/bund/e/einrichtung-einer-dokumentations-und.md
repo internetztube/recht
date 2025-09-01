@@ -67,56 +67,56 @@ language_status: "official"
 (7) Ein vom Datenschutzrat einzusetzender Arbeitsausschuss ist berechtigt, Einschau in die bei der Bundesstelle für Sektenfragen vorhandenen Unterlagen zu halten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12128003","since":"1998-09-01"} -->
+<!-- {"label":"§ 6","id":"NOR40270908","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Leitung der Bundesstelle für Sektenfragen**
-§ 6. (1 ) Die Bundesstelle für Sektenfragen wird von einem vom Bundesminister für Umwelt, Jugend und Familie zu bestellenden Geschäftsführer geleitet. Der Geschäftsführer hat aus den Dienstnehmern der Bundesstelle für Sektenfragen einen Stellvertreter zu bestellen; diese Bestellung bedarf der Zustimmung des Bundesministers für Umwelt, Jugend und Familie.
+§ 6. (1 ) Die Bundesstelle für Sektenfragen wird von einem vom Bundeskanzler zu bestellenden Geschäftsführer geleitet. Der Geschäftsführer hat aus den Dienstnehmern der Bundesstelle für Sektenfragen einen Stellvertreter zu bestellen; diese Bestellung bedarf der Zustimmung des Bundeskanzlers.
 (2) Die Funktion des Geschäftsführers ist ausschließlich auf Grund einer besonderen Eignung der Bewerber zu vergeben. Die Eignung ist insbesondere auf Grund fachlicher Vorbildung und bisheriger Berufserfahrung der Bewerber, ihrer Fähigkeit zur Menschenführung, ihrer organisatorischen Fähigkeiten, ihrer persönlichen Zuverlässigkeit sowie auf Grund ihrer Unbefangenheit und Unbeeinflußbarkeit festzustellen.
-(3) Der Dienstvertrag mit dem Geschäftsführer wird vom Bundesminister für Umwelt, Jugend und Familie abgeschlossen. Die Entlohnung des Geschäftsführers hat sich an der Besoldung für Bundesbedienstete zu orientieren.
+(3) Der Dienstvertrag mit dem Geschäftsführer wird vom Bundeskanzler abgeschlossen. Die Entlohnung des Geschäftsführers hat sich an der Besoldung für Bundesbedienstete zu orientieren.
 (4) Der Aufgabenbereich des Geschäftsführers umfaßt insbesondere folgende Angelegenheiten:
 - 1. Leitung der Bundesstelle für Sektenfragen;
 - 2. Führung der laufenden Angelegenheiten der Bundesstelle für Sektenfragen;
 - 3. jährliche Erstellung eines Arbeitsprogramms sowie eines Finanz- und Personalplanes für das folgende Kalenderjahr (§ 8);
 - 4. jährliche Erstellung des Geschäftsberichtes einschließlich eines Tätigkeitsberichtes und des Rechnungsabschlusses (§ 9);
-- 5. halbjährliche Berichterstattung über die von der Bundesstelle für Sektenfragen wahrgenommenen Dokumentations- und Informationsfälle an den Bundesminister für Umwelt, Jugend und Familie (§ 10 Abs. 1);
-- 6. regelmäßige Berichterstattung über die Tätigkeit der Bundesstelle für Sektenfragen an den Bundesminister für Umwelt, Jugend und Familie auf dessen Verlangen.
+- 5. halbjährliche Berichterstattung über die von der Bundesstelle für Sektenfragen wahrgenommenen Dokumentations- und Informationsfälle an den Bundeskanzler (§ 10 Abs. 1);
+- 6. regelmäßige Berichterstattung über die Tätigkeit der Bundesstelle für Sektenfragen an den Bundeskanzler auf dessen Verlangen.
 (5) Der Geschäftsführer ist berechtigt, Angestellte durch Dienstvertrag einzustellen sowie ein Dienstverhältnis durch Kündigung zu beenden. Auf das Dienstverhältnis der Dienstnehmer ist das Angestelltengesetz, BGBl. Nr. 292/1921 in der jeweils geltenden Fassung, anzuwenden.
-(6) Der Bundesminister für Umwelt, Jugend und Familie hat die Bestellung zum Geschäftsführer aus wichtigen Gründen, wie grober Pflichtverletzung sowie bei Verzicht oder bei längerfristiger Dienstverhinderung, zu widerrufen.
+(6) Der Bundeskanzler hat die Bestellung zum Geschäftsführer aus wichtigen Gründen, wie grober Pflichtverletzung sowie bei Verzicht oder bei längerfristiger Dienstverhinderung, zu widerrufen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12128004","since":"1998-09-01"} -->
+<!-- {"label":"§ 7","id":"NOR40270909","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Aufsichtsrecht**
-§ 7. (1) Die Bundesstelle für Sektenfragen unterliegt hinsichtlich der Besorgung ihrer Aufgaben (§ 4) der Aufsicht durch den Bundesminister für Umwelt, Jugend und Familie. Diese Aufsicht umfaßt die Sorge für die Rechtmäßigkeit der Führung der Geschäfte und die Aufrechterhaltung der ordnungsgemäßen Erfüllung der Aufgaben sowie die Kontrolle der Gebarung der Bundesstelle für Sektenfragen.
-(2) Der Bundesminister für Umwelt, Jugend und Familie hat Entscheidungen des Geschäftsführers aufzuheben, wenn diese in Widerspruch zu der geltenden Rechtsordnung stehen, der ordnungsgemäßen Erfüllung der Aufgaben gemäß diesem Bundesgesetz zuwiderlaufen oder wegen der finanziellen Auswirkungen nicht durchführbar sind.
+§ 7. (1) Die Bundesstelle für Sektenfragen unterliegt hinsichtlich der Besorgung ihrer Aufgaben (§ 4) der Aufsicht durch den Bundeskanzler. Diese Aufsicht umfaßt die Sorge für die Rechtmäßigkeit der Führung der Geschäfte und die Aufrechterhaltung der ordnungsgemäßen Erfüllung der Aufgaben sowie die Kontrolle der Gebarung der Bundesstelle für Sektenfragen.
+(2) Der Bundeskanzler hat Entscheidungen des Geschäftsführers aufzuheben, wenn diese in Widerspruch zu der geltenden Rechtsordnung stehen, der ordnungsgemäßen Erfüllung der Aufgaben gemäß diesem Bundesgesetz zuwiderlaufen oder wegen der finanziellen Auswirkungen nicht durchführbar sind.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12128005","since":"1998-09-01"} -->
+<!-- {"label":"§ 8","id":"NOR40270910","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Arbeitsprogramm, Finanz- und Personalplan**
-§ 8. (1) Die Bundesstelle für Sektenfragen hat jährlich spätestens bis 1. November für das jeweils folgende Kalenderjahr ein Arbeitsprogramm sowie einen Finanz- und Personalplan zu erstellen, die der Genehmigung des Bundesministers für Umwelt, Jugend und Familie bedürfen.
+§ 8. (1) Die Bundesstelle für Sektenfragen hat jährlich spätestens bis 1. November für das jeweils folgende Kalenderjahr ein Arbeitsprogramm sowie einen Finanz- und Personalplan zu erstellen, die der Genehmigung des Bundeskanzlers bedürfen.
 (2) Jene Aufgaben, die gemäß § 4 Abs. 1 bis 3 von der Bundesstelle für Sektenfragen erbracht werden, sind im Arbeitsprogramm sowie im Finanzplan gesondert auszuweisen.
 (3) Der Bund hat die laut Arbeitsprogramm und Finanzplan gemäß Abs. 2 ausgewiesenen und genehmigten Kosten des notwendigen Personal- und Sachaufwandes der Bundesstelle für Sektenfragen nach Maßgabe der jeweils geltenden finanzgesetzlichen Ermächtigung zu tragen.
 (4) Die Bundesstelle für Sektenfragen hat Einnahmen, die aus der Durchführung von Aufgaben für Dritte gemäß § 4 Abs. 4 erzielt werden, im Finanzplan zu berücksichtigen und zur Bestreitung ihrer Ausgaben zu verwenden. Diese Einnahmen mindern die vom Bund gemäß Abs. 3 zu tragenden Kosten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12128006","since":"1998-09-01"} -->
+<!-- {"label":"§ 9","id":"NOR40270911","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Rechnungsabschluß, Geschäfts- und Tätigkeitsbericht**
-§ 9. Die Bundesstelle für Sektenfragen hat für jedes Kalenderjahr einen Rechnungsabschluß in Form der Jahresbilanz und der Gewinn- und Verlustrechnung sowie einen Geschäftsbericht nach den Grundsätzen eines ordentlichen Kaufmannes zu erstellen. Der Geschäftsbericht hat einen umfassenden Bericht über die Tätigkeit der Bundesstelle für Sektenfragen zu enthalten. Der Rechnungsabschluß und der Geschäftsbericht sind bis spätestens 30. April des Folgejahres dem Bundesminister für Umwelt, Jugend und Familie vorzulegen und bedürfen dessen Genehmigung.
+§ 9. Die Bundesstelle für Sektenfragen hat für jedes Kalenderjahr einen Rechnungsabschluß in Form der Jahresbilanz und der Gewinn- und Verlustrechnung sowie einen Geschäftsbericht nach den Grundsätzen eines ordentlichen Kaufmannes zu erstellen. Der Geschäftsbericht hat einen umfassenden Bericht über die Tätigkeit der Bundesstelle für Sektenfragen zu enthalten. Der Rechnungsabschluß und der Geschäftsbericht sind bis spätestens 30. April des Folgejahres dem Bundeskanzler vorzulegen und bedürfen dessen Genehmigung.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40202082","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 10","id":"NOR40270912","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Besondere Berichtslegungspflichten**
 § 10. (1) Die Bundesstelle für Sektenfragen hat die von ihr wahrgenommenen Dokumentations- und Informationsfälle in einem zusammengefassten Bericht, der keine personenbezogenen Daten natürlicher Personen enthält, halbjährlich dem Bundeskanzler vorzulegen.
-(2) Der Bundesminister für Umwelt, Jugend und Familie hat dem Nationalrat jährlich einen Bericht über die Tätigkeit der Bundesstelle für Sektenfragen zu erstatten.
+(2) Der Bundeskanzler hat dem Nationalrat jährlich einen Bericht über die Tätigkeit der Bundesstelle für Sektenfragen zu erstatten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40202083","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40270913","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Verschwiegenheit**
-§ 11. Die Organe und die Bediensteten der Bundesstelle für Sektenfragen sind zur Verschwiegenheit über alle ihnen aus ihrer Tätigkeit gemäß § 4 Abs. 1 bis 3 bekanntgewordenen Tatsachen verpflichtet. Die Verpflichtung zur Verschwiegenheit gilt auch nach dem Ausscheiden aus der Funktion und nach Beendigung des Dienstverhältnisses. Die Verpflichtung zur Verschwiegenheit besteht nicht, wenn die Offenlegung der Information im überwiegenden öffentlichen Interesse liegt.
+**Geheimhaltung**
+§ 11. Die Organwalter und die Bediensteten der Bundesstelle für Sektenfragen sind zur Geheimhaltung über alle ihnen ausschließlich aus ihrer Tätigkeit gemäß § 4 Abs. 1 bis 3 bekannt gewordenen Tatsachen verpflichtet, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist. Die Verpflichtung zur Geheimhaltung gilt auch nach dem Ausscheiden aus der Funktion und nach Beendigung des Dienstverhältnisses.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12128009","since":"1998-09-01"} -->
@@ -125,11 +125,11 @@ language_status: "official"
 § 12. Die Bundesstelle für Sektenfragen gilt abgabenrechtlich als Körperschaft öffentlichen Rechts soweit sie in Erfüllung der Aufgaben gemäß § 4 Abs. 1 bis 3 tätig wird. Die dem Aufgabenbereich des § 4 Abs. 1 bis 3 entsprechende Tätigkeit ist abgabenrechtlich kein Betrieb gewerblicher Art.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40202084","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 13","id":"NOR40270914","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Vollziehung**
-§ 13. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Umwelt, Jugend und Familie betraut, soweit Abs. 2 nicht anderes bestimmt.
-(2) Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 5 Abs. 7 der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz, hinsichtlich § 12 der Bundesminister für Finanzen betraut.
+§ 13. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut, soweit Abs. 2 nicht anderes bestimmt.
+(2) Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 5 Abs. 7 die Bundesministerin für Justiz, hinsichtlich § 12 der Bundesminister für Finanzen betraut.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40270915","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
