@@ -13,14 +13,14 @@ language_status: "official"
 # Errichtung der Gesellschaft „Familie & Beruf Management GmbH“
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40092592","since":"2007-12-05","amended_by":"BGBl. I Nr. 91/2007"} -->
+<!-- {"label":"§ 1","id":"NOR40270916","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Errichtung**
 § 1. (1) Es wird die Gesellschaft mit dem Firmenwortlaut „Familie Beruf Management GmbH“ (im Folgenden: die Gesellschaft) errichtet.
 (2) Der Sitz der Gesellschaft ist Wien, das Geschäftsjahr ist das Kalenderjahr. Die Gesellschaft ist berechtigt, ihrer Firma das Bundeswappen beizusetzen.
 (3) Die Gesellschaft entsteht unter Ausschluss des § 2 Abs. 1 des Gesetzes vom 6.3.1906 über Gesellschaften mit beschränkter Haftung (GmbHG), RGBl. Nr. 58/1906 in der jeweils geltenden Fassung, mit 1.1.2006. Auf die Gesellschaft sind die Bestimmungen des GmbH-Gesetzes anzuwenden, soweit in diesem Bundesgesetz nichts anderes bestimmt ist. Die Gesellschaft ist unverzüglich von der Geschäftsführung zur Eintragung in das Firmenbuch anzumelden und vom Gericht in das Firmenbuch einzutragen. § 5 Abs. 1 des GmbHG ist nicht anzuwenden. Soweit in diesem Gesetz die in § 4 des GmbHG geforderten Angaben nicht enthalten sind, sind diese in die Erklärung über die Errichtung der Gesellschaft aufzunehmen. Das Stammkapital der Gesellschaft beträgt Euro 70.000,-- und ist zur Gänze nach Anmeldung der Gesellschaft einzuzahlen.
-(4) Alleiniger Gründer und Eigentümer der Gesellschaft ist der Bund. Dieser wird für diese Zwecke, einschließlich der Ausübung der Gesellschafterrechte und der Verwaltung der Anteilsrechte von dem/der Bundesminister/in für Gesundheit, Familie und Jugend vertreten.
-(5) Die Erklärung über die Errichtung der Gesellschaft ist von dem/der Bundesminister/in für soziale Sicherheit, Generationen und Konsumentenschutz abzugeben und bei der Anmeldung der Gesellschaft zur Eintragung in das Firmenbuch vorzulegen. Erforderliche Änderungen der Erklärung haben in entsprechender Weise zu erfolgen.
+(4) Alleiniger Gründer und Eigentümer der Gesellschaft ist der Bund. Dieser wird für diese Zwecke, einschließlich der Ausübung der Gesellschafterrechte und der Verwaltung der Anteilsrechte vom Bundeskanzler bzw. von der Bundeskanzlerin vertreten.
+(5) Die Erklärung über die Errichtung der Gesellschaft ist vom Bundeskanzler bzw. von der Bundeskanzlerin abzugeben und bei der Anmeldung der Gesellschaft zur Eintragung in das Firmenbuch vorzulegen. Erforderliche Änderungen der Erklärung haben in entsprechender Weise zu erfolgen.
 (6) Der Bund bringt in die Gesellschaft zusätzlich eine Bareinlage von Euro 125.000,-- ein.
 (7) Die Erklärungen, einschließlich jener über die Errichtung der Gesellschaft, Beschlüsse und Amtsbestätigungen im Zusammenhang mit der Gesellschaft bedürfen, sofern sie mit dem Amtssiegel versehen sind, keiner Beurkundung.
 
@@ -33,7 +33,7 @@ language_status: "official"
 (3) Die Eröffnungsbilanz hat als Anlage eine zusammenfassende Darstellung der vom Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz auf die Gesellschaft übergegangenen Aktiven und Passiven zu enthalten, die ihr nachvollziehbar und betriebsnotwendig zuzuordnen sind, und aus der die übergehenden Gläubiger- und Schuldnerpositionen erkennbar sind. Die Anlage hat darüber hinaus alle nicht aus der Bilanz ersichtlichen Vermögenswerte, Rechtsverhältnisse und Belastungen zu enthalten, die vom Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz auf die Gesellschaft übergehen. Dabei sind auf den Vermögensübergang die aktienrechtlichen Vorschriften über die Gründung mit Sacheinlage gemäß § 6a Abs. 4 GmbHG mit Ausnahme der Prüfberichte der Geschäftsführung und des Aufsichtsrates gemäß § 25 Abs. 1 des Aktiengesetzes 1965, BGBl. Nr. 98/1965 in der jeweils geltenden Fassung anzuwenden. Die Eröffnungsbilanz ist durch einen Prüfer zu prüfen und zu bestätigen; der Prüfbericht gilt als Gründungsbericht gemäß § 25 Abs. 2 Z 2 des Aktiengesetzes. Die Veröffentlichung der Eröffnungsbilanz gemäß § 10 des Handelsgesetzbuches, dRGBl. 1897 S 219, in der jeweils geltenden Fassung, sowie des Jahresabschlusses in der Wiener Zeitung einschließlich der Einreichung des Nachweises über die Veranlassung dieser Veröffentlichung beim Firmenbuchgericht gemäß § 277 Abs. 2 des Handelsgesetzbuches ist von der Geschäftsführung zu veranlassen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40092593","since":"2007-12-05","amended_by":"BGBl. I Nr. 91/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40270917","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Unternehmensgegenstand, Aufgaben der Gesellschaft**
 § 3. (1) Unternehmensgegenstand der Gesellschaft ist das Management von Maßnahmen zur Vereinbarkeit von Familie Beruf, sowie die Koordination der Forschungsförderungen für das Österreichische Institut für Familienforschung bzw. dessen Rechtsnachfolger.
@@ -43,8 +43,8 @@ language_status: "official"
 - 3. Beratung und Betreuung von regionalen und betrieblichen Familieninitiativen.
 - 4. Verfassen von Publikationen, Informationsmaterial und strategische Öffentlichkeitsarbeit.
 - 5. Organisation und Durchführung von Fachtagungen und Schulungen.
-- 6. Entwicklung und Förderung innovativer Modelle, sowie Organisation von Maßnahmen des/der Bundesminister/in für soziale Sicherheit, Generationen und Konsumentenschutz zur Vereinbarkeit von Familie Beruf.
-(3) Die Gesellschaft hat ein jährliches Arbeitsprogramm samt Jahresbudget für das Folgejahr und Vorschaurechnungen auszuarbeiten, das von dem/der zuständigen Bundesminister/in gemäß § 1 Abs. 4 zu genehmigen ist. Das Arbeitsprogramm hat insbesondere die Arbeitsschwerpunkte und die Arbeitsziele der Gesellschaft sowie Angaben über die dafür notwendigen operationellen und administrativen Mittel zu enthalten. Es ist von der Gesellschaft nach Maßgabe der im jeweiligen Bundesfinanzgesetz bereitgestellten Mittel umzusetzen. Wesentliche Änderungen des Arbeitsprogrammes bedürfen der vorherigen Genehmigung des/der Bundesminister/in für soziale Sicherheit, Generationen und Konsumentenschutz, der/die auch jederzeit die Vorlage eines neuen Arbeitsprogrammes verlangen kann.
+- 6. Entwicklung und Förderung innovativer Modelle, sowie Organisation von Maßnahmen des Bundeskanzlers bzw. der Bundeskanzlerin zur Vereinbarkeit von Familie Beruf.
+(3) Die Gesellschaft hat ein jährliches Arbeitsprogramm samt Jahresbudget für das Folgejahr und Vorschaurechnungen auszuarbeiten, das von dem/der zuständigen Bundesminister/in gemäß § 1 Abs. 4 zu genehmigen ist. Das Arbeitsprogramm hat insbesondere die Arbeitsschwerpunkte und die Arbeitsziele der Gesellschaft sowie Angaben über die dafür notwendigen operationellen und administrativen Mittel zu enthalten. Es ist von der Gesellschaft nach Maßgabe der im jeweiligen Bundesfinanzgesetz bereitgestellten Mittel umzusetzen. Wesentliche Änderungen des Arbeitsprogrammes bedürfen der vorherigen Genehmigung des Bundeskanzlers bzw. der Bundeskanzlerin, der bzw. die auch jederzeit die Vorlage eines neuen Arbeitsprogrammes verlangen kann.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40092594","since":"2007-12-05","amended_by":"BGBl. I Nr. 91/2007"} -->
@@ -54,10 +54,10 @@ language_status: "official"
 (2) Der/Die jeweils zuständige Bundesminister/in gemäß § 1 Abs. 4 kann der Geschäftsführung allgemeine Weisungen oder Weisungen im Einzelfall erteilen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40092595","since":"2007-12-05","amended_by":"BGBl. I Nr. 91/2007"} -->
+<!-- {"label":"§ 5","id":"NOR40270918","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Aufsichtsrat**
-§ 5. (1) Nach Kundmachung dieses Gesetzes ist ein Aufsichtsrat einzurichten, der aus 4 Mitgliedern besteht, deren Funktionsperiode bis zu vier Jahre beträgt. In den Aufsichtsrat entsenden der/die jeweils zuständige Bundesminister/in gemäß § 1 Abs. 4 ein Mitglied, welches zur/zum Vorsitzenden ernannt wird und der/die Bundeskanzler/in, der/die Bundesminister/in für Soziales und Konsumentenschutz sowie der/die Bundesminister/in für Wirtschaft und Arbeit je ein Mitglied.
+§ 5. (1) Nach Kundmachung dieses Gesetzes ist ein Aufsichtsrat einzurichten, der aus 4 Mitgliedern besteht, deren Funktionsperiode bis zu vier Jahre beträgt. In den Aufsichtsrat entsenden der/die jeweils zuständige Bundesminister/in gemäß § 1 Abs. 4 ein Mitglied, welches zur/zum Vorsitzenden ernannt wird und der Bundesminister bzw. die Bundesministerin für Frauen, Wissenschaft und Forschung, der Bundesminister bzw. die Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz sowie der Bundesminister bzw. die Bundesministerin für Wirtschaft, Energie und Tourismus je ein Mitglied.
 (2) Der Aufsichtsrat entscheidet mit einfacher Mehrheit. Bei Stimmengleichheit entscheidet die Stimme des/der Vorsitzenden.
 (3) Dem Aufsichtsrat obliegt insbesondere
 - 1. die Genehmigung von Programmen und Projekten, soweit die Entscheidung darüber nicht in die Zuständigkeit der Geschäftsführung fällt,
@@ -104,19 +104,19 @@ language_status: "official"
 (2) Für Aufträge des Bundes an die Gesellschaft, sowie auf die Inanspruchnahme von Leistungen von Dienststellen des Bundes durch die Gesellschaft ist, auch wenn dies jeweils entgeltlich erfolgt, das BVergG nicht anzuwenden. Gleiches gilt für sonstige Rechtsträger, die im Alleineigentum des Bundes stehen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40073536","since":"2006-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40270919","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Arbeitnehmer/innen der Gesellschaft**
-§ 10. (1) Die Arbeitnehmer/innen der Gesellschaft sind bei der Erfüllung ihrer Aufgaben zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer Tätigkeit bekannt gewordenen Tatsachen verpflichtet. Die Bestimmungen des § 46 Abs. 1 bis 4 des Beamten-Dienstrechtsgesetzes 1979 BDG 1979, BGBl. Nr. 333, in der jeweils geltenden Fassung, sind sinngemäß anzuwenden.
+§ 10. (1) Die Arbeitnehmer und Arbeitnehmerinnen der Gesellschaft sind zur Geheimhaltung über alle ihnen ausschließlich aus ihrer Tätigkeit bekannt gewordenen Tatsachen verpflichtet. Die Bestimmungen des § 46 Abs. 1 bis 4 des Beamten-Dienstrechtsgesetzes 1979 – BDG 1979, BGBl. Nr. 333/1979, in der jeweils geltenden Fassung, sind sinngemäß anzuwenden.
 (2) Für alle Arbeitnehmer/innen der Gesellschaft gilt das Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in der geltenden Fassung. Die Gesellschaft gilt als Betrieb im Sinne des § 34 des Arbeitsverfassungsgesetzes.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40073537","since":"2006-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40270920","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Überleitung von Beamten/Beamtinnen**
 § 11. (1) Beamte/Beamtinnen (§ 1 Abs. 1 BDG 1979) des Bundesministeriums für soziale Sicherheit, Generationen und Konsumentenschutz, die am 31.12.2005 zumindest überwiegend Aufgaben besorgen, die der Gesellschaft übertragen sind, werden mit 1.1.2006 für die Dauer ihres Dienststandes der Gesellschaft zur dauernden Dienstleistung zugewiesen.
 (2) Die Verwendung der gemäß Abs. 1 zugewiesenen Beamten/Beamtinnen bei einer Rechtsnachfolgerin der Gesellschaft ist zulässig.
-(3) Die Dienstaufsicht einschließlich der Ausübung des diesbezüglichen Weisungsrechtes gegenüber den zugewiesenen Beamten/Beamtinnen hat durch die Geschäftsführung zu erfolgen, die in dieser Funktion an die Weisungen des/der Bundesminister/in für soziale Sicherheit, Generationen und Konsumentenschutz gebunden ist.
+(3) Die Dienstaufsicht einschließlich der Ausübung des diesbezüglichen Weisungsrechtes gegenüber den zugewiesenen Beamten/Beamtinnen hat durch die Geschäftsführung zu erfolgen, die in dieser Funktion an die Weisungen des Bundeskanzlers bzw. der Bundeskanzlerin gebunden ist.
 (4) Beamte/Beamtinnen gemäß Abs. 1 haben, wenn sie innerhalb von 5 Jahren nach dem In-Kraft-Treten dieses Bundesgesetzes ihren Austritt aus dem Bundesdienst erklären, Anspruch auf Aufnahme in ein Arbeitsverhältnis zur Gesellschaft oder einer Rechtsnachfolgerin der Gesellschaft. Die beim Bund verbrachte Dienstzeit ist durch die Gesellschaft für alle Dienstzeit abhängigen Ansprüche anzurechnen.
 (5) Für die Beamten/Beamtinnen gemäß Abs. 1 hat die Gesellschaft dem Bund den gesamten Aktivitätsaufwand samt Nebenkosten zu ersetzen sowie einen Beitrag zur Deckung des Pensionsaufwandes zu leisten (Deckungsbeitrag). Dieser monatliche Beitrag beträgt 31,8 vH des Aufwandes an Aktivbezügen. Als Aktivbezüge gelten alle Geldleistungen, von denen ein Pensionsbeitrag zu entrichten ist. Die von den Beamten/Beamtinnen einbehaltenen Pensionsbeiträge sind mit Ausnahme der besonderen Pensionsbeiträge anzurechnen. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages der Beamten/Beamtinnen gem. § 22 des Gehaltsgesetzes 1956, BGBl. Nr. 54, in der jeweils geltenden Fassung, ändert sich der Prozentsatz des Deckungsbeitrages im gleichen Ausmaß. Nach dem In-Kraft-Treten dieses Bundesgesetzes an die Gesellschaft geleistete besondere Pensionsbeiträge und Überweisungsbeträge sind umgehend in voller Höhe an den Bund zu überweisen. Die sonstigen Zahlungen an den Bund sind jeweils am 10. des betreffenden Monats fällig.
 (6) Für Beamte/Beamtinnen, die der Gesellschaft zur dauernden Dienstleistung zugewiesen sind, gilt das ArbeitnehmerInnenschutzgesetz, BGBl. Nr. 450/1994, in der jeweils geltenden Fassung.
@@ -179,7 +179,7 @@ Hinsichtlich jener Bediensteten, die gemäß § 11 Abs. 4 zu Arbeitnehmer/innen 
 § 19. Bis zur Wahl eines Betriebsrates nach der Arbeitsverfassung übernimmt der Zentralausschuss beim Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz die Aufgaben eines Betriebsrates.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40092597","since":"2007-12-05","amended_by":"BGBl. I Nr. 91/2007"} -->
+<!-- {"label":"§ 20","id":"NOR40270922","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Vollziehung**
-§ 20. Mit der Vollziehung dieses Bundesgesetzes sind der/die Bundesminister/in für Gesundheit, Familie und Jugend und der/die Bundesminister/in für Finanzen betraut.
+§ 20. Mit der Vollziehung dieses Bundesgesetzes sind der Bundeskanzler bzw. die Bundeskanzlerin und der Bundesminister bzw. die Bundesministerin für Finanzen betraut.
