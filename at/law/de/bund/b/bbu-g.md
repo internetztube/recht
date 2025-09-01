@@ -175,12 +175,12 @@ Das nach Z 6 vorzuschlagende Mitglied muss in einem rechtswissenschaftlichen Fac
 (6) Die Tätigkeiten der Bundesagentur unterliegen nicht den Bestimmungen der Gewerbeordnung 1994 (GewO 1994), BGBl. Nr. 194/1994.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40264665","since":"2024-07-23","amended_by":"BGBl. I Nr. 134/2024"} -->
+<!-- {"label":"§ 13","id":"NOR40271260","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **4. Abschnitt**
 **Besondere Bestimmungen zu den Aufgaben der Bundesagentur**
 **Rechtsberatung**
-§ 13. (1) Rechtsberater sind bei der Wahrnehmung der in § 2 Abs. 1 Z 2 festgelegten Aufgabe unabhängig und haben diese weisungsfrei wahrzunehmen. Sie haben die Beratungstätigkeit gesetzmäßig und nach bestem Wissen durchzuführen. Sämtliche Beschäftigte des Geschäftsbereichs Rechtsberatung sind in Bezug auf die Wahrnehmung ihrer Aufgaben zur Verschwiegenheit verpflichtet.
+§ 13. (1) Rechtsberater sind bei der Wahrnehmung der in § 2 Abs. 1 Z 2 festgelegten Aufgabe unabhängig und haben diese weisungsfrei wahrzunehmen. Sie haben die Beratungstätigkeit gesetzmäßig und nach bestem Wissen durchzuführen. Sämtliche Beschäftigte des Geschäftsbereichs Rechtsberatung sind in Bezug auf die Wahrnehmung ihrer Aufgaben zur Geheimhaltung verpflichtet.
 (2) Rechtsberater haben nachzuweisen:
 - 1. den erfolgreichen Abschluss eines rechtswissenschaftlichen Studiums,
 - 2. den erfolgreichen Abschluss eines Studiums mit vierjähriger Mindestdauer, einschließlich einer dreijährigen durchgehenden Tätigkeit im Bereich des Fremdenrechtes oder
@@ -188,7 +188,7 @@ Das nach Z 6 vorzuschlagende Mitglied muss in einem rechtswissenschaftlichen Fac
 (3) Rechtsberater haben Gewähr für ihre Verlässlichkeit zu bieten und sich jeglichen Verhaltens zu enthalten, das geeignet ist
 - 1. die gewissenhafte Wahrnehmung ihrer Aufgaben hintanzuhalten,
 - 2. den Eindruck einer ihrer Aufgaben widersprechenden Wahrnehmung ihrer Pflichten zu erwecken oder
-- 3. die Verschwiegenheit zu gefährden.
+- 3. die Geheimhaltung zu gefährden.
 (4) Die Bundesagentur hat insbesondere sicherzustellen, dass sie
 - 1. über eine ausreichende Anzahl an Rechtsberatern zur flächendeckenden Rechtsberatung im Bundesgebiet verfügt,
 - 2. regelmäßige Fortbildungsmaßnahmen für die von ihr beschäftigten Rechtsberater gewährleistet,
@@ -306,11 +306,11 @@ Das nach Z 6 vorzuschlagende Mitglied muss in einem rechtswissenschaftlichen Fac
 § 23. Auf die Arbeitnehmer der Bundesagentur ist das Bundes-Gleichbehandlungsgesetz (B-GlBG), BGBl. Nr. 100/1993, sinngemäß anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40264670","since":"2024-07-23","amended_by":"BGBl. I Nr. 134/2024"} -->
+<!-- {"label":"§ 24","id":"NOR40271261","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Verschwiegenheit**
-§ 24. (1) Die von der Bundesagentur zur Wahrnehmung ihrer Aufgaben gemäß § 2 Abs. 1 Beschäftigten sind über alle ihnen aus ihrer Tätigkeit für die Bundesagentur bekannt gewordenen Tatsachen, einschließlich personenbezogener Daten im Sinne der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1 (DSGVO), und des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, gegenüber jedermann zur Verschwiegenheit verpflichtet, soweit nicht etwas anderes bestimmt ist oder sie, unbeschadet des § 13 Abs. 1, nicht durch den Bundesminister für Inneres von der Verschwiegenheit entbunden werden.
-(2) Die Pflicht zur Verschwiegenheit besteht auch nach Beendigung der Tätigkeit für die Bundesagentur.
+**Geheimhaltung**
+§ 24. (1) Die von der Bundesagentur zur Wahrnehmung ihrer Aufgaben gemäß § 2 Abs. 1 Beschäftigten sind über alle ihnen aus ihrer Tätigkeit für die Bundesagentur bekannt gewordenen Tatsachen, einschließlich personenbezogener Daten im Sinne der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1 (DSGVO), und des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, gegenüber jedermann zur Geheimhaltung verpflichtet, soweit nicht etwas anderes bestimmt ist oder sie, unbeschadet des § 13 Abs. 1, nicht durch den Bundesminister für Inneres von der Geheimhaltung entbunden werden.
+(2) Die Pflicht zur Geheimhaltung besteht auch nach Beendigung der Tätigkeit für die Bundesagentur.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40215366","since":"2019-06-20"} -->

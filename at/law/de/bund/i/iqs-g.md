@@ -60,12 +60,12 @@ Die bei den Erhebungen gemäß Abs. 1 gewonnenen personenbezogenen Daten sind sp
 (3) Wenn der Mitwirkung von Schülerinnen und Schülern wichtige schulische Interessen entgegenstehen, hat die Schulleitung und bei Schulen, die an einem Schulcluster beteiligt sind, die Leitung des Schulclusters das Einvernehmen mit dem IQS bezüglich eines Ersatztermins herzustellen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40230985","since":"2021-01-08","amended_by":"BGBl. I Nr. 20/2021"} -->
+<!-- {"label":"§ 5","id":"NOR40271199","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Daten, Datenschutz**
 § 5. (1) Das IQS hat bei der Wahrnehmung sämtlicher Aufgaben die Grundsätze des Datenschutzes zu wahren.
 (2) Das IQS ist berechtigt, bei seinen Untersuchungen Daten aus den gemäß dem Bildungsdokumentationsgesetz 2020, BGBl. I Nr. 20/2021, eingerichteten Gesamtevidenzen der Schülerinnen und Schüler sowie der Studierenden zu verwenden und vorhandene Auswertungen aus diesen Evidenzen zu nutzen.
-(3) Das IQS ist nicht berechtigt, Auskunftsbegehren gemäß dem Auskunftspflichtgesetz, BGBl. Nr. 287/1987, betreffend schulstandortbezogene Daten zu beantworten.
+(3) Das IQS ist nicht berechtigt, schulstandortbezogene Daten, auch in aggregierter Form, zu veröffentlichen oder Informationsbegehren zu beantworten.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40215230","since":"2019-06-13"} -->
