@@ -466,12 +466,12 @@ Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestel
 § 8g. Allgemeine Krankenanstalten, an denen Abteilungen für Frauenheilkunde und Geburtshilfe betrieben werden, sowie Sonderkrankenanstalten für Frauenheilkunde und Geburtshilfe sind berechtigt, Einrichtungen zum Sammeln und zur Abgabe von Muttermilch zu betreiben.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40143487","since":"2012-12-14","amended_by":"BGBl. I Nr. 108/2012"} -->
+<!-- {"label":"§ 9","id":"NOR40271164","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Verschwiegenheitspflicht.**
-§ 9. (1) Für die bei Trägern von Krankenanstalten und in Krankenanstalten beschäftigten Personen sowie für die Mitglieder von Ausbildungskommissionen (§ 8 Abs. 4) und für die Mitglieder von Kommissionen gemäß § 8c besteht Verschwiegenheitspflicht, sofern ihnen nicht schon nach anderen gesetzlichen oder dienstrechtlichen Vorschriften eine solche Verschwiegenheitspflicht auferlegt ist. Die Verpflichtung zur Verschwiegenheit erstreckt sich auf alle den Gesundheitszustand betreffenden Umstände sowie auf die persönlichen, wirtschaftlichen und sonstigen Verhältnisse der Pfleglinge, die ihnen in Ausübung ihres Berufes bekannt geworden sind, bei Eingriffen gemäß § 5 des Organtransplantationsgesetzes, BGBl. I Nr. 108/2012 auch auf die Person des Spenders und des Empfängers.
-(2) Durchbrechungen der Verschwiegenheitspflicht bestimmen sich nach den dienst- oder berufsrechtlichen Vorschriften. Im Übrigen besteht die Verschwiegenheitspflicht nicht, wenn die Offenbarung des Geheimnisses nach Art und Inhalt durch ein öffentliches Interesse, insbesondere durch Interessen der öffentlichen Gesundheitspflege oder der Rechtspflege gerechtfertigt ist.
-(3) Durch die Landesgesetzgebung sind Vorschriften über die Ahndung von Zuwiderhandlungen gegen die Verschwiegenheitspflicht zu erlassen.
+**Geheimhaltungspflicht**
+§ 9. (1) Für die bei Trägern von Krankenanstalten und in Krankenanstalten beschäftigten Personen sowie für die Mitglieder von Ausbildungskommissionen (§ 8 Abs. 4) und für die Mitglieder von Kommissionen gemäß § 8c besteht Geheimhaltungspflicht, sofern ihnen nicht schon nach anderen gesetzlichen oder dienstrechtlichen Vorschriften eine solche Geheimhaltungspflicht auferlegt ist. Die Verpflichtung zur Geheimhaltung erstreckt sich auf alle den Gesundheitszustand betreffenden Umstände sowie auf die persönlichen, wirtschaftlichen und sonstigen Verhältnisse der Pfleglinge, die ihnen in Ausübung ihres Berufes bekannt geworden sind, bei Eingriffen gemäß § 5 des Organtransplantationsgesetzes, BGBl. I Nr. 108/2012 auch auf die Person des Spenders und des Empfängers.
+(2) Durchbrechungen der Geheimhaltungspflicht bestimmen sich nach den dienst- oder berufsrechtlichen Vorschriften. Im Übrigen besteht die Geheimhaltungspflicht nicht, wenn die Offenbarung des Geheimnisses nach Art und Inhalt durch ein öffentliches Interesse, insbesondere durch Interessen der öffentlichen Gesundheitspflege oder der Rechtspflege gerechtfertigt ist.
+(3) Durch die Landesgesetzgebung sind Vorschriften über die Ahndung von Zuwiderhandlungen gegen die Geheimhaltungspflicht zu erlassen.
 
 ## § 9a
 <!-- {"label":"§ 9a","id":"NOR40203843","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
