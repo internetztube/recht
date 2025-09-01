@@ -1995,10 +1995,10 @@ Vor der Enthebung des Versicherungsvertreters/der Versicherungsvertreterin nach 
 (8) Der Beschwerde gegen die Enthebung eines Versicherungsvertreters/einer Versicherungsvertreterin von seinem/ihrem Amt kommt keine aufschiebende Wirkung zu. Eine Aufhebung der Entscheidung über die Enthebung eines Versicherungsvertreters/einer Versicherungsvertreterin wirkt nicht zurück.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40211605","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 136","id":"NOR40271035","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Pflichten und Haftung der Versicherungsvertreter/innen**
-§ 136. Die Mitglieder der Verwaltungskörper haben bei der Ausübung ihres Amtes die Rechtsvorschriften zu beachten. Sie sind zur Amtsverschwiegenheit sowie zur gewissenhaften und unparteiischen Ausübung ihres Amtes verpflichtet. Sie haften unbeschadet des Amtshaftungs- und des Organhaftpflichtgesetzes für jeden Schaden, der der Versicherungsanstalt aus der Vernachlässigung ihrer Pflichten erwächst. Die Versicherungsanstalt kann auf Ansprüche aus der Haftung nur mit Genehmigung der Aufsichtsbehörde verzichten. Macht die Versicherungsanstalt trotz mangelnder Genehmigung der Aufsichtsbehörde die Haftung nicht geltend, so kann diese die Haftung an Stelle und auf Kosten der Versicherungsanstalt geltend machen.
+§ 136. Die Mitglieder der Verwaltungskörper haben bei der Ausübung ihres Amtes die Rechtsvorschriften zu beachten. Sie sind zur Geheimhaltung, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist, sowie zur gewissenhaften und unparteiischen Ausübung ihres Amtes verpflichtet. Sie haften unbeschadet des Amtshaftungs- und des Organhaftpflichtgesetzes für jeden Schaden, der der Versicherungsanstalt aus der Vernachlässigung ihrer Pflichten erwächst. Die Versicherungsanstalt kann auf Ansprüche aus der Haftung nur mit Genehmigung der Aufsichtsbehörde verzichten. Macht die Versicherungsanstalt trotz mangelnder Genehmigung der Aufsichtsbehörde die Haftung nicht geltend, so kann diese die Haftung an Stelle und auf Kosten der Versicherungsanstalt geltend machen.
 
 ## § 137
 <!-- {"label":"§ 137","id":"NOR40211606","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
