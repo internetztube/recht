@@ -40,6 +40,11 @@ beschränkt.
 **Beratung und Vertretung durch die Finanzprokuratur**
 § 3. Die Gesellschaft ist berechtigt, die Beratung und Vertretung durch die Finanzprokuratur gegen Entgelt in Anspruch zu nehmen, solange der Bund an der Gesellschaft zumindest mehrheitlich beteiligt ist.
 
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40271430","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+
+§ 3a. Ist durch eine Bekanntgabe der Information gemäß Art. 22a Abs. 3 des Bundes-Verfassungsgesetzes – BVG, BGBl. Nr. 1/1930, und dem Informationsfreiheitsgesetz – IFG, BGBl. I Nr. 5/2024, die Wettbewerbsfähigkeit der Bundespensionskasse AG, insbesondere der Schutz von Berufs-, Geschäfts- oder Betriebsgeheimnissen, konkret gefährdet oder ist ein vergleichbarer Zugang zu Informationen bereits in anderer Form gesetzlich sichergestellt, kommen die Informationspflichten selbiger nicht zur Anwendung.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12092153","since":"1999-08-01"} -->
 
