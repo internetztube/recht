@@ -1357,7 +1357,7 @@ notwendig und verhältnismäßig ist.
 (7) Die Behörden nach Abs. 1 sind ermächtigt, dem SIRENE-Büro (§ 4 Abs. 1 des Bundeskriminalamt-Gesetzes, BGBl. I Nr. 22/2002) die nach diesem Bundesgesetz verarbeiteten personenbezogenen Daten zu übermitteln, soweit dies zum Zweck der Erfüllung der in der Verordnung SIS-Rückkehr und der Verordnung SIS-Grenze genannten Aufgaben erforderlich ist.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40202937","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 99","id":"NOR40271255","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Verarbeitung erkennungsdienstlicher Daten**
 § 99. (1) Die Landespolizeidirektionen sind ermächtigt, einen Fremden zum Zweck der Feststellung seiner Identität erkennungsdienstlich zu behandeln, wenn
@@ -1368,7 +1368,7 @@ notwendig und verhältnismäßig ist.
 - 7. ihm eine Bewilligung zur Wiedereinreise während der Gültigkeitsdauer eines Einreise- oder Aufenthaltsverbotes erteilt werden soll oder
 - 8. die Feststellung seiner Identität anders nicht möglich ist.
 (2) Die österreichischen Vertretungsbehörden sind ermächtigt, Fremde in den Fällen des Abs. 1 Z 7 erkennungsdienstlich zu behandeln.
-(2a) Zur Durchführung der erkennungsdienstlichen Behandlung dürfen nur geeignete und besonders geschulte Bedienstete, welche der Verschwiegenheitspflicht unterliegen, ermächtigt werden. Die erkennungsdienstliche Behandlung hat unter Achtung der Menschenwürde und mit möglichster Schonung der Person zu erfolgen.
+(2a) Zur Durchführung der erkennungsdienstlichen Behandlung dürfen nur geeignete und besonders geschulte Bedienstete, welche einer gesetzlichen Pflicht zur Geheimhaltung unterliegen, ermächtigt werden. Die erkennungsdienstliche Behandlung hat unter Achtung der Menschenwürde und mit möglichster Schonung der Person zu erfolgen.
 (3) Erkennungsdienstliche Daten sind von Amts wegen zu löschen, wenn
 - 1. der Tod des Betroffenen bekannt wird und seither fünf Jahre verstrichen sind;
 - 2. in den Fällen des Abs. 1 Z 7 seit der erkennungsdienstlichen Behandlung zwei Jahre vergangen sind;
