@@ -28,7 +28,7 @@ zur Verbesserung der schulischen Infrastrukturen und für Personalkosten im Frei
 - 3. ein ganzjähriges bedarfsorientiertes Angebot für die Erziehungsberechtigten darstellen und somit zu einer besseren Vereinbarkeit von Familie und Beruf beitragen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40257947","since":"2023-12-31","amended_by":"BGBl. I Nr. 168/2023"} -->
+<!-- {"label":"§ 2","id":"NOR40275470","since":"2025-09-01","amended_by":"BGBl. I Nr. 3/2026"} -->
 
 **2. Abschnitt**
 **Anschubfinanzierungsmittel des Bundes**
@@ -50,20 +50,20 @@ zur Verbesserung der schulischen Infrastrukturen und für Personalkosten im Frei
 | Wien | 6 572 070,36 | 6 066 526,50 | 6 066 526,50 | je 6 167 635,28 |
 | Österreich | 32 500 000,00 | 30 000 000,00 | 30 000 000,00 | je 30 500 000,00 |
 (2b) Die Beträge für das Jahr 2020 erhöhen sich für die einzelnen Bundesländer um 80 % und für das Jahr 2023 um die verbliebenen 20 % der je Bundesland nicht verbrauchten Mittel gemäß Art. 4 Abs. 1 der Vereinbarung gemäß Art. 15a B-VG über den Ausbau der ganztägigen Schulformen, BGBl. I Nr. 115/2011, sowie Art. 4 Abs. 2 und Art. 5 Abs. 2 der Vereinbarung gemäß Art. 15a B-VG über den weiteren Ausbau ganztägiger Schulformen, BGBl. I Nr. 192/2013.
-(2c) Der Betrag von 30 500 000 Euro in den Tabellen gemäß Abs. 1 und 2 erhöht sich ab dem Jahr 2025 bis zum Außerkrafttreten des Finanzausgleichsgesetzes 2024 österreichweit jährlich um 10 000 000 Euro. Dieser zusätzliche Betrag steht ausschließlich für tatsächlich anfallende Personalkosten im Freizeitbereich in der schulischen Tagesbetreuung sowie für außerschulische Betreuungsangebote an ganztägigen Schulformen in den Ferienzeiten bzw. an für schulfrei erklärten Tagen zur Verfügung und ist auf die Bundesländer nach der Volkszahl (§ 11 Abs. 8 des Finanzausgleichsgesetzes 2024, BGBl. I Nr. 168/2023) zu verteilen.
-(3) Werden die Beträge des Bundes gemäß Abs. 2 im jeweiligen Bundesland nicht zur Gänze ausgeschöpft, können diese bis in das Jahr 2033 jeweils in das nächste und übernächste Jahr übertragen werden. Dasselbe gilt für die Beträge gemäß Abs. 2b, jedoch können die Mittel nur bis in das Jahr 2025 übertragen werden.
+(2c) Der Betrag von 30 500 000 Euro in den Tabellen gemäß Abs. 1 und 2 erhöht sich ab dem Jahr 2025 bis zum Außerkrafttreten des Finanzausgleichsgesetzes 2024 österreichweit jährlich um 10 000 000 Euro. Dieser zusätzliche Betrag steht ausschließlich für tatsächlich anfallende Personalkosten im Freizeitbereich in der bestehenden schulischen Tagesbetreuung sowie für bestehende außerschulische Betreuungsangebote an ganztägigen Schulformen in den Ferienzeiten bzw. an für schulfrei erklärten Tagen zur Verfügung und ist auf die Bundesländer nach der Volkszahl (§ 11 Abs. 8 des Finanzausgleichsgesetzes 2024, BGBl. I Nr. 168/2023) zu verteilen.
+(3) Werden die Beträge des Bundes gemäß Abs. 2 und 2c im jeweiligen Bundesland nicht zur Gänze ausgeschöpft, können diese bis in das Jahr 2033 jeweils in das nächste und übernächste Jahr übertragen werden. Beträge gemäß Abs. 2b können bis 2033 ausgeschöpft werden.
 (4) Jedenfalls 75 % bis 80 % der Gesamtsummen pro Bundesland gemäß Abs. 2 dürfen ausschließlich zur Erreichung des Ausbauziels entsprechend den Ausbauplänen gemäß § 5 Abs. 7 für die schulische Tagesbetreuung und die Ferienbetreuung im Zusammenhang mit neu geschaffenen Betreuungsplätzen für Qualitätsverbesserungen im Infrastrukturbereich, zur Abdeckung von tatsächlich anfallenden Personalkosten im Freizeitbereich schulischer Tagesbetreuungen (§ 8 lit. j des Schulorganisationsgesetzes, BGBl. Nr. 242/1962) sowie für außerschulische Betreuungsangebote an ganztägigen Schulformen in den Ferienzeiten bzw. an für schulfrei erklärten Tagen nach Maßgabe der folgenden Bestimmungen für öffentliche allgemein bildende Pflichtschulen, die nicht Praxisschulen sind, und für mit dem Öffentlichkeitsrecht ausgestattete ganztägige Schulen bis zur neunten Schulstufe eingesetzt werden.
 (4a) Die verbleibenden bis zu 25 % der Mittel gemäß Abs. 2 und die Mittel gemäß Abs. 2b können für bestehende schulische Tagesbetreuungen für Qualitätsverbesserungen im Infrastrukturbereich, zur Abdeckung von tatsächlich anfallenden Personalkosten im Freizeitbereich schulischer Tagesbetreuungen (§ 8 lit. j des Schulorganisationsgesetzes) sowie für bestehende außerschulische Betreuungsangebote an ganztägigen Schulformen in den Ferienzeiten bzw. an für schulfrei erklärten Tagen nach Maßgabe der folgenden Bestimmungen für öffentliche allgemein bildende Pflichtschulen, die nicht Praxisschulen sind, und für mit dem Öffentlichkeitsrecht ausgestattete ganztägige Schulen bis zur neunten Schulstufe verwendet werden.
-(4b) In Ländern, in welchen der Anteil der Schülerinnen und Schüler in ganztägigen Schulen entsprechend den Daten der Stellenplananträge gemäß Art. IV des Bundesverfassungsgesetzes, mit dem das Bundes-Verfassungsgesetz in der Fassung von 1929 hinsichtlich des Schulwesens geändert wird, BGBl. Nr. 215/1962, des jeweiligen Schuljahres bereits mindestens 30 % beträgt, stehen die Gesamtsummen gemäß Abs. 2 auch für Maßnahmen gemäß Abs. 4a zur Verfügung. Gemäß § 2 Abs. 3 ins übernächste Jahr übertragene Mittel stehen befristet bis zum Jahr 2025 ebenfalls für Maßnahmen gemäß Abs. 4a zur Verfügung.
+(4b) In Ländern, in welchen der Anteil der Schülerinnen und Schüler in ganztägigen Schulen entsprechend den Daten der Stellenplananträge gemäß Art. IV des Bundesverfassungsgesetzes, mit dem das Bundes-Verfassungsgesetz in der Fassung von 1929 hinsichtlich des Schulwesens geändert wird, BGBl. Nr. 215/1962, des jeweiligen Schuljahres bereits mindestens 30 % beträgt, stehen die Gesamtsummen gemäß Abs. 2 auch für Maßnahmen gemäß Abs. 4a zur Verfügung. Davon abweichend stehen in den Jahren 2026 und 2027 (Schuljahre 2025/26 und 2026/27) die Gesamtsummen gemäß Abs. 2 je Land auch dann für Maßnahmen gemäß Abs. 4a zur Verfügung, wenn der Anteil der Schülerinnen und Schüler in ganztägigen Schulen entsprechend den Daten der Stellenplananträge gemäß Art. IV des Bundesverfassungsgesetzes, mit dem das Bundes-Verfassungsgesetz in der Fassung von 1929 hinsichtlich des Schulwesens geändert wird, BGBl. Nr. 215/1962, sich im Vergleich zum vorangegangenen Schuljahr um 0,5 Prozentpunkte erhöht hat, aber dennoch weniger als 30 % beträgt. Gemäß § 2 Abs. 3 ins übernächste Jahr übertragene Mittel stehen befristet bis zum Jahr 2027 ebenfalls für Maßnahmen gemäß Abs. 4a zur Verfügung.
 (5) Die für das Jahr 2020 vorgesehenen Anschubfinanzierungsmittel gemäß Abs. 2b können nach Maßgabe des § 3 auch für infrastrukturelle Maßnahmen des Schuljahres 2018/19 verwendet werden, die noch nicht nach einer der in Abs. 2b genannten Vereinbarungen gemäß Art. 15a B-VG gefördert wurden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40216041","since":"2019-09-01","amended_by":"BGBl. I Nr. 87/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40275471","since":"2025-09-01","amended_by":"BGBl. I Nr. 3/2026"} -->
 
 **Zweckzuschüsse und Förderungen zur Verbesserung der schulischen Infrastrukturen für ganztägige Schulformen**
 § 3. (1) Für die Verbesserung der schulischen Infrastrukturen ganztägiger Schulformen können die Länder den Schulerhaltern für infrastrukturelle Maßnahmen Mittel gemäß § 2 zur Verfügung stellen.
-(1a) Der Höchstbetrag je Gruppe in der schulischen Tagesbetreuung beträgt einmalig 55 000 Euro, höchstens jedoch die nachzuweisenden, tatsächlich angefallenen Investitionskosten. Maßgeblich ist die Zahl der Gruppen, um die die ganztägige Schulform durch die Investition erweitert wurde.
-(2) Aus den gemäß § 2 je Bundesland zur Verfügung stehenden Mitteln können den Schulerhaltern Mittel in Höhe von bis zu 70 % des Höchstbetrages gemäß Abs. 1a gewährt werden, höchstens jedoch die nachzuweisenden, tatsächlich angefallenen Investitionskosten abzüglich allfällig gewährter Förderungen der Länder oder Zuwendungen Dritter zur Verbesserung der schulischen Infrastrukturen der ganztägigen Schulform.
+(1a) Der Höchstbetrag je Gruppe in der schulischen Tagesbetreuung beträgt einmalig 60 000 Euro, höchstens jedoch die nachzuweisenden, tatsächlich angefallenen Investitionskosten. Maßgeblich ist die Zahl der Gruppen, um die die ganztägige Schulform durch die Investition erweitert wurde.
+(2) Aus den gemäß § 2 je Bundesland zur Verfügung stehenden Mitteln können den Schulerhaltern Mittel in Höhe von bis zu 85 % des Höchstbetrages gemäß Abs. 1a gewährt werden, höchstens jedoch die nachzuweisenden, tatsächlich angefallenen Investitionskosten abzüglich allfällig gewährter Förderungen der Länder oder Zuwendungen Dritter zur Verbesserung der schulischen Infrastrukturen der ganztägigen Schulform.
 (3) Diese Mittel werden insbesondere für
 - 1. die Schaffung oder Adaptierung von Speisesälen und Küchen,
 - 2. die Schaffung oder Adaptierung von Räumen für eine adäquate Betreuung,
@@ -75,13 +75,13 @@ den Schulerhaltern bereitgestellt.
 (4) Bei Qualitätsverbesserungen an bestehenden schulischen Tagesbetreuungen gelten die Abs. 1 bis 3 mit der Maßgabe, dass bei der Berechnung des Höchstbetrages gemäß Abs. 1a die Zahl der bestehenden Gruppen der ganztägigen Schulform maßgeblich ist, auf die sich die Qualitätsverbesserung bezieht.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40216042","since":"2019-09-01","amended_by":"BGBl. I Nr. 87/2019"} -->
+<!-- {"label":"§ 4","id":"NOR40275472","since":"2025-09-01","amended_by":"BGBl. I Nr. 3/2026"} -->
 
 **Zweckzuschüsse und Förderungen für Maßnahmen im Personalbereich für ganztägige Schulformen**
 § 4. (1) Die Mittel gemäß § 2 werden zur Abdeckung von tatsächlich anfallenden Personalkosten im Freizeitbereich in der schulischen Tagesbetreuung sowie für außerschulische Betreuungsangebote an ganztägigen Schulformen in den Ferienzeiten bzw. an für schulfrei erklärten Tagen gewährt.
-(2) Der Höchstbetrag je eingerichteter Gruppe in der schulischen Tagesbetreuung beträgt 9 000 Euro jährlich, höchstens jedoch die nachzuweisenden, tatsächlich angefallenen Personalkosten. Für Gruppen mit Kindern mit sonderpädagogischem Förderbedarf kann der Betrag von 9 000 Euro entsprechend der Richtlinien gemäß § 6 erhöht, maximal jedoch verdoppelt, werden.
-(3) Der Höchstbetrag der Mittel für Personalkosten für außerschulische Betreuungsangebote an ganztägigen Schulformen in den Ferienzeiten bzw. an für schulfrei erklärten Tagen beträgt pro eingerichteter Gruppe jährlich 6 500 Euro, höchstens jedoch die nachzuweisenden, tatsächlich angefallenen Personalkosten.
-(4) Aus den gemäß § 2 je Bundesland zur Verfügung stehenden Mitteln können den Schulerhaltern Mittel in Höhe von bis zu 70 % des Höchstbetrages gemäß Abs. 2 bzw. 3 gewährt werden.
+(2) Der Höchstbetrag je eingerichteter Gruppe in der schulischen Tagesbetreuung beträgt 10 000 Euro jährlich, höchstens jedoch die nachzuweisenden, tatsächlich angefallenen Personalkosten. Für Gruppen mit Kindern mit sonderpädagogischem Förderbedarf kann der Betrag von 10 000 Euro entsprechend der Richtlinien gemäß § 6 erhöht, maximal jedoch verdoppelt, werden.
+(3) Der Höchstbetrag der Mittel für Personalkosten für außerschulische Betreuungsangebote an ganztägigen Schulformen in den Ferienzeiten bzw. an für schulfrei erklärten Tagen beträgt pro eingerichteter Gruppe jährlich 7 000 Euro, höchstens jedoch die nachzuweisenden, tatsächlich angefallenen Personalkosten.
+(4) Aus den gemäß § 2 je Bundesland zur Verfügung stehenden Mitteln können den Schulerhaltern Mittel in Höhe von bis zu 85 % des Höchstbetrages gemäß Abs. 2 bzw. 3 gewährt werden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40216043","since":"2019-09-01","amended_by":"BGBl. I Nr. 87/2019"} -->
@@ -126,11 +126,11 @@ Die Länder haben der zuständigen Bundesministerin oder dem zuständigen Bundes
 § 8. Die Länder überprüfen vor der Zuweisung von Mitteln an die Schulerhalter, ob die Erfordernisse für die Gewährung von Mitteln im Sinne der Zielsetzungen gemäß § 1 und entsprechend den Bedingungen gemäß § 5 sowie unter Beachtung der Richtlinien gemäß § 6 vorliegen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40245803","since":"2022-09-01","amended_by":"BGBl. I Nr. 132/2022"} -->
+<!-- {"label":"§ 9","id":"NOR40275473","since":"2025-09-01","amended_by":"BGBl. I Nr. 3/2026"} -->
 
 **Auszahlung der Zweckzuschüsse**
 § 9. (1) Die Auszahlung der Zweckzuschüsse an die Länder erfolgt jährlich nach vorheriger bedarfsgerechter Anforderung durch die Länder unter Berücksichtigung bereits ausgezahlter und nicht verbrauchter Mittel und der Ausbaupläne gemäß § 5 Abs. 7 im März durch das Bundesministerium für Bildung, Wissenschaft und Forschung.
-(2) Nicht verbrauchte Mittel eines Jahres sind, sofern sie nicht gemäß § 2 Abs. 3 übertragen werden, spätestens im jeweils übernächsten Jahr an den Bund zurückzuzahlen. Nicht verbrauchte Mittel gemäß § 2 Abs. 2b sind bis spätestens im Jahr 2024 an den Bund zurückzuzahlen.
+(2) Nicht verbrauchte Mittel gemäß § 2 Abs. 2 und 2c eines Jahres sind, sofern sie nicht gemäß § 2 Abs. 3 übertragen werden, spätestens im jeweils übernächsten Jahr an den Bund zurückzuzahlen. Eine Rückzahlung aller nicht verbrauchten Mittel hat jedenfalls im Jahr 2033 zu erfolgen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40216048","since":"2019-09-01","amended_by":"BGBl. I Nr. 87/2019"} -->
