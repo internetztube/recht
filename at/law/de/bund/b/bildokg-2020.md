@@ -27,7 +27,7 @@ language_status: "official"
 (2) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes, BGBl. Nr. 341/1981, auch im Anwendungsbereich dieses Bundesgesetzes anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40264678","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+<!-- {"label":"§ 2","id":"NOR40269768","since":"2025-09-01","amended_by":"BGBl. I Nr. 28/2025"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes sind zu verstehen:
@@ -50,7 +50,7 @@ language_status: "official"
   - f) Ausbildungen, Aufschulungsmodule, Spezialqualifikationsausbildungen und Ausbildungen für Lehraufgaben gemäß dem Medizinischem Masseur- und Heilmasseurgesetz – MMHmG, BGBl. I Nr. 169/2002, sowie
   - g) Lehrgänge für Zahnärztliche Assistenz und Weiterbildungen in der Prophylaxeassistenz gemäß dem Zahnärztegesetz – ZÄG, BGBl. I Nr. 126/2005;
 - 4. unter postsekundären Bildungseinrichtungen:
-  - a) Universitäten gemäß § 6 Abs. 1 des Universitätsgesetzes 2002 – UG, BGBl. I Nr. 120/2002,
+  - a) Universitäten gemäß § 6 Abs. 1 des Universitätsgesetzes 2002, BGBl. I Nr. 120/2002, und § 1 Abs. 1 des Bundesgesetzes über das Institute of Digital Sciences Austria (Interdisciplinary Transformation University), BGBl. I Nr. 43/2024,
   - b) Pädagogische Hochschulen gemäß dem Hochschulgesetz 2005 – HG, BGBl. I Nr. 30/2006 (öffentliche Pädagogische Hochschulen und anerkannte private Pädagogische Hochschulen),
   - c) Privathochschulen und Privatuniversitäten gemäß dem Privathochschulgesetz (PrivHG), BGBl. I Nr. 77/2020,
   - d) theologische Lehranstalten gemäß Artikel V § 1 Abs. 1 des Konkordates zwischen dem Heiligen Stuhle und der Republik Österreich, BGBl. II Nr. 2/1934, und
@@ -87,7 +87,7 @@ gemäß der EGovernment-Bereichsabgrenzungsverordnung – E-Gov-BerAbgrV, BGBl. 
 - 22. unter „Bildungsdaten“: jene mit dem Schulbesuch zusammenhängenden Daten, die keine Personenstammdaten sind und die im Zuge der Ausbildung gemäß den schulrechtlichen Vorschriften zu verarbeiten sind. Darunter sind Daten gemäß § 5 Abs. 1 Z 16 bis 20 sowie Daten der Anlagen 1 bis 3 und 6 zu verstehen. Diese Daten werden nur in den lokalen Evidenzen der jeweils besuchten Schule verarbeitet, sowie gemäß den Bestimmungen dieses Bundesgesetzes im Datenverbund der Schulen zu gesetzlich festgelegten Zwecken bereitgestellt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40230939","since":"2021-01-08"} -->
+<!-- {"label":"§ 3","id":"NOR40271201","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Allgemeine Bestimmungen**
 § 3. (1) Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen angeführt sind, beziehen sich diese auf alle Geschlechtsformen in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
@@ -105,7 +105,7 @@ im automationsunterstützten Datenverkehr bekannt zu geben.
 (7) Geben Personen, auf die Abs. 6 zutrifft, der Bildungseinrichtung eine Sozialversicherungsnummer später bekannt oder können bPK später erzeugt werden, so ist bei dessen bzw. deren erstmaliger Übermittlung an die Bundesanstalt „Statistik Österreich“ das Ersatzkennzeichen zum Zweck der eindeutigen Zuordnung zusätzlich anzugeben. Die Bundesanstalt „Statistik Österreich“ hat alle Datensätze dieser Personen auf das bPK bzw., falls kein bPK erzeugt werden konnte, auf die Sozialversicherungsnummer, zusammenzuführen und entsprechend zu speichern. Stimmen die so ermittelten Daten zur Person nicht überein, so hat auf Verlangen der Bundesanstalt „Statistik Österreich“ der Dachverband der österreichischen Sozialversicherungsträger die Sozialversicherungsnummern zu den verschlüsselten bPK-SV zu ermitteln und die Sozialversicherungsnummern mit den bPK-BF und bPK-AS, jeweils in verschlüsselter Form, an die Bundesanstalt „Statistik Österreich“ zum Zwecke der Datenbereinigung zu übermitteln.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40264679","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+<!-- {"label":"§ 4","id":"NOR40269769","since":"2025-09-01","amended_by":"BGBl. I Nr. 28/2025"} -->
 
 **Allgemeine datenschutzrechtliche Bestimmungen**
 § 4. (1) Verantwortliche im Sinne des Art. 4 Z 7 DSGVO sind
@@ -115,11 +115,13 @@ im automationsunterstützten Datenverkehr bekannt zu geben.
   - c) der Wahrung der Rechte der betroffenen Schülerinnen oder Schüler einer Bildungseinrichtung sowie deren Erziehungsberechtigter,
 wobei die Schulleiterin bzw. der Schulleiter hinsichtlich ihrer datenschutzrechtlichen Aufgaben durch eine Datenschutzbeauftragte oder einen Datenschutzbeauftragten in der zuständigen Schulbehörde zu unterstützen ist;
 - 2. die Stelle des öffentlichen Bereichs bzw. eine Schulerhalterin oder ein Schulerhalter, die bzw. der über die technisch-organisatorische Ausgestaltung und den Einsatz der ITSysteme und Dienste entscheidet, hinsichtlich der Gewährleistung der Datensicherheit derselben (zB einer Schulverwaltungssoftware und deren Hosting);
-- 3. die zuständige Bildungsdirektorin oder der zuständige Bildungsdirektor für die Evidenzen der Schülerinnen und Schüler hinsichtlich des gleichwertigen Unterrichts für die der allgemeinen Schulpflicht unterliegenden Schülerinnen und Schüler gemäß § 5 Abs. 3 und 4 und
-- 4. die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung für
-  - a) die Gesamtevidenzen der Schülerinnen und Schüler und der Studierenden, die Durchführung von Vorhaben im öffentlichen Interesse gemäß § 13, den Datenverbund der Schulen und das Bildungsstammportal des Bundes, wobei die Bundesrechenzentrum GmbH (BRZ GmbH) den Datenverbund der Schulen und das Bildungsstammportal des Bundes als Auftragsverarbeiterin gemäß Art. 4 Z 8 DSGVO nach Maßgabe eines Vertrages gemäß Art. 28 Abs. 3 DSGVO betreibt,
+- 3. die zuständige Bildungsdirektorin oder der zuständige Bildungsdirektor für die Evidenzen der Schülerinnen und Schüler hinsichtlich des gleichwertigen Unterrichts für die der allgemeinen Schulpflicht unterliegenden Schülerinnen und Schüler gemäß § 5 Abs. 3 und 4;
+- 4. die Bundesministerin oder der Bundesminister für Bildung für
+  - a) die Gesamtevidenzen der Schülerinnen und Schüler und der Studierenden der Pädagogischen Hochschulen, die Durchführung von Vorhaben im öffentlichen Interesse gemäß § 13 bezüglich der Pädagogischen Hochschulen, den Datenverbund der Schulen und das Bildungsstammportal des Bundes, wobei die Bundesrechenzentrum GmbH (BRZ GmbH) den Datenverbund der Schulen und das Bildungsstammportal des Bundes als Auftragsverarbeiterin gemäß Art. 4 Z 8 DSGVO nach Maßgabe eines Vertrages gemäß Art. 28 Abs. 3 DSGVO betreibt,
   - b) das Bildungsportal sowie
-  - c) für alle IT-Systeme und Dienste, die seitens der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung bereitgestellt werden oder in denen Daten aus dem Datenverbund der Schulen zu Zwecken des Schulrechtsvollzugs verarbeitet werden.
+  - c) für alle ITSysteme und Dienste, die seitens der Bundesministerin oder des Bundesministers für Bildung bereitgestellt werden oder in denen Daten aus dem Datenverbund der Schulen zu Zwecken des Schulrechtsvollzugs verarbeitet werden;
+- 5. die Bundesministerin oder der Bundesminister für Frauen, Wissenschaft und Forschung für die Gesamtevidenzen der Studierenden und für die Durchführung von Vorhaben im öffentlichen Interesse gemäß § 13, jeweils mit Ausnahme jener der Pädagogischen Hochschulen und
+- 6. hinsichtlich der Evidenzen der Studierenden die postsekundäre Bildungseinrichtung gemäß § 2 Z 4.
 (Anm.: Abs. 2 aufgehoben durch Art. 4 Z 5, BGBl I Nr. 121/2024)
 (3) Die zuständige Bundesministerin oder der zuständige Bundesminister hat durch Verordnung festzulegen:
 - 1. geeignete technische und organisatorische Maßnahmen zur Gewährleistung der Sicherheit der Datenverarbeitung gemäß Art. 32 DSGVO (das sind insbesondere Maßnahmen zur sicheren Authentifizierung und sicheren Datenübertragung auf Endgeräten, Mindestanforderungen an die eingesetzte Hostingumgebung sowie Leitlinien für von den Bildungseinrichtungen festzulegenden IT-Nutzungsbedingungen),
@@ -202,10 +204,10 @@ Die Daten zur erfolgten oder nicht erfolgten Ablegung und zum Ergebnis einer Pr�
 (4) Sofern keine Prüfung gemäß § 11 Abs. 4 des Schulpflichtgesetzes 1985 erforderlich ist oder von einer Prüfung gemäß § 13 Abs. 3 des Schulpflichtgesetzes 1985 abgesehen wird sowie bei Befreiung vom Besuch der Berufsschule gemäß § 23 des Schulpflichtgesetzes 1985 und bei Befreiung vom Schulbesuch gemäß § 15 des Schulpflichtgesetzes 1985 hat die jeweils zuständige Bildungsdirektorin oder der jeweils zuständige Bildungsdirektor nach Maßgabe der technischen Möglichkeiten automationsunterstützt personenbezogene Daten gemäß Abs. 1 Z 2 bis 10 und 12 sowie Anlage 3 Z 2 zu verarbeiten.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40264681","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+<!-- {"label":"§ 5a","id":"NOR40269770","since":"2025-09-01","amended_by":"BGBl. I Nr. 28/2025"} -->
 
 **Datenverarbeitungen zum Zweck des Schulbesuchs vertriebener junger Menschen aus der Ukraine**
-§ 5a. (1) Zum Zweck der Unterrichtsorganisation, der Sicherstellung der Erfüllung der allgemeinen Schulpflicht sowie der Gewährleistung des Rechtes auf Bildung gemäß Art. 2 des 1. Zusatzprotokolls der Europäischen Menschenrechtskonvention – EMRK, BGBl. Nr. 210/1958, haben die Leiterinnen und Leiter von Bildungseinrichtungen gemäß § 2 Z 1 und 2 wöchentlich der jeweils zuständigen Bildungsdirektion die Leiterinnen und Leiter von Zentrallehranstalten dem Bundesminister für Bildung, Wissenschaft und Forschung, im Wege der Bundesrechenzentrum GmbH (BRZ) als Auftragsverarbeiterin der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung im Sinne des Art. 4 Z 8 der Datenschutz-Grundverordnung nachstehend genannte personenbezogene Daten hinsichtlich jener Schülerinnen und Schüler mit ukrainischer Staatsangehörigkeit die ab dem 24. Februar 2022 in die Schule aufgenommen wurden, automationsunterstützt zu übermitteln:
+§ 5a. (1) Zum Zweck der Unterrichtsorganisation, der Sicherstellung der Erfüllung der allgemeinen Schulpflicht sowie der Gewährleistung des Rechtes auf Bildung gemäß Art. 2 des 1. Zusatzprotokolls der Europäischen Menschenrechtskonvention – EMRK, BGBl. Nr. 210/1958, haben die Leiterinnen und Leiter von Bildungseinrichtungen gemäß § 2 Z 1 und 2 wöchentlich der jeweils zuständigen Bildungsdirektion die Leiterinnen und Leiter von Zentrallehranstalten dem Bundesminister für Bildung, im Wege der Bundesrechenzentrum GmbH (BRZ) als Auftragsverarbeiterin der Bundesministerin oder des Bundesministers für Bildung im Sinne des Art. 4 Z 8 der Datenschutz-Grundverordnung nachstehend genannte personenbezogene Daten hinsichtlich jener Schülerinnen und Schüler mit ukrainischer Staatsangehörigkeit die ab dem 24. Februar 2022 in die Schule aufgenommen wurden, automationsunterstützt zu übermitteln:
 - 1. die Schulkennzahl,
 - 2. die Schulformkennzahl,
 - 3. ein bildungseinrichtungsspezifisches Personenkennzeichen,
@@ -218,20 +220,20 @@ Die Daten zur erfolgten oder nicht erfolgten Ablegung und zum Ergebnis einer Pr�
 - 10. den Hauptwohnsitz und allfällige weitere Wohnadressen in Österreich,
 - 11. die Ausstellungsbehörde, das Ausstellungsdatum und die Ausstellungsnummer vorgelegter (Reise)Dokumente und
 - 12. die Kontaktdaten der Erziehungsberechtigten einschließlich jener für die elektronische Kommunikation gemäß § 70a SchUG.
-(2) Die Bildungsdirektionen haben die Daten gemäß Abs. 1 der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung im Wege der BRZ automationsunterstützt zu übermitteln.
+(2) Die Bildungsdirektionen haben die Daten gemäß Abs. 1 der Bundesministerin oder dem Bundesminister für Bildung im Wege der BRZ automationsunterstützt zu übermitteln.
 (3) Dazu sind die erforderlichen Daten gemäß § 6a sowie, soweit vorhanden, die Ausstellungsbehörde, das Ausstellungsdatum und die Ausstellungsnummer vorgelegter (Reise)Dokumente zu übermitteln.
 (4) Durch automationsunterstützten Abgleich der Daten gemäß Abs. 1 bis 3 werden wöchentlich jene Personen festgestellt, die
 - 1. in den Datenmeldungen gemäß Abs. 1 bis 3,
 - 2. ausschließlich in den Datenmeldungen gemäß Abs. 1 und 2,
 - 3. ausschließlich in den Datenmeldungen gemäß Abs. 3
 erfasst sind. Die Datensätze sind mit Ende des Schuljahres zu löschen.
-(5) Hinsichtlich der nur gemäß Abs. 4 Z 3 erfassten Personen hat die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung den Bildungsdirektionen im Wege der BRZ die entsprechenden Datensätze automationsunterstützt zu übermitteln. Diese haben sodann Vorkehrungen zur Sicherstellung (bei schulpflichtigen Schülerinnen und Schülern) bzw. Ermöglichung des Schulbesuchs zu treffen.
+(5) Hinsichtlich der nur gemäß Abs. 4 Z 3 erfassten Personen hat die Bundesministerin oder der Bundesminister für Bildung den Bildungsdirektionen im Wege der BRZ die entsprechenden Datensätze automationsunterstützt zu übermitteln. Diese haben sodann Vorkehrungen zur Sicherstellung (bei schulpflichtigen Schülerinnen und Schülern) bzw. Ermöglichung des Schulbesuchs zu treffen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40264682","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+<!-- {"label":"§ 6","id":"NOR40269771","since":"2025-09-01","amended_by":"BGBl. I Nr. 28/2025"} -->
 
 **Datenverbund der Schulen**
-§ 6. (1) Für den Bereich der Schulen gemäß § 2 Z 1 und der Schulbehörden wird ein Datenverbund der Schulen bei der Bundesministerin bzw. beim Bundesminister für Bildung, Wissenschaft und Forschung zu folgenden Zwecken eingerichtet:
+§ 6. (1) Für den Bereich der Schulen gemäß § 2 Z 1 und der Schulbehörden wird ein Datenverbund der Schulen bei der Bundesministerin bzw. beim Bundesminister für Bildung zu folgenden Zwecken eingerichtet:
 - 1. für die Verarbeitung von Personenstammdaten der Schülerinnen und Schüler sowie deren Erziehungsberechtigten anlässlich der erstmaligen Aufnahme von Schülerinnen und Schülern an einer Schule (§ 6a);
 - 2. für die Bereitstellung von Personenstammdaten und Bildungsdaten der Schülerinnen und Schüler zum Zweck der Durchführung der Beendigung des Besuchs einer Schule und Aufnahme an einer anderen Schule (§ 6b);
 - 3. für die Verarbeitung von Personenstammdaten der Schülerinnen und Schüler sowie deren Erziehungsberechtigten zum Zweck der schulorganisatorischen Planung, insbesondere gemäß § 8a Abs. 3 SchOG bzw. § 8a Abs. 3 Land- und forstwirtschaftliches Bundesschulgesetz, sowie zum Zweck der Ermittlung der der allgemeinen Schulpflicht unterliegenden Schülerinnen und Schüler gemäß § 5 Abs. 3 und 4 iVm § 16 Schulpflichtgesetz 1985;
@@ -245,19 +247,19 @@ erfasst sind. Die Datensätze sind mit Ende des Schuljahres zu löschen.
 - 1. hinsichtlich Abs. 1 Z 1 bis 6 die Schulleiterinnen und Schulleiter;
 - 2. hinsichtlich Abs. 1 Z 1 bis 6 und 8 die Leiterinnen und Leiter der jeweils zuständigen Schulbehörde und
 - 3. hinsichtlich Abs. 1 Z 1, Z 4 bis 8 die zuständige Bundesministerin bzw. der zuständige Bundesminister.
-(4) Die näheren Bestimmungen zu den Verfahrensabläufen, technischen Verfahren und Formaten der Datenverarbeitung, zum Verfahren der Übermittlung von Daten an die abfrageberechtigten Einrichtungen gemäß Abs. 3 sowie zu den Datensicherheitsmaßnahmen sind durch Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung zu regeln.
+(4) Die näheren Bestimmungen zu den Verfahrensabläufen, technischen Verfahren und Formaten der Datenverarbeitung, zum Verfahren der Übermittlung von Daten an die abfrageberechtigten Einrichtungen gemäß Abs. 3 sowie zu den Datensicherheitsmaßnahmen sind durch Verordnung der Bundesministerin oder des Bundesministers für Bildung zu regeln.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40264691","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+<!-- {"label":"§ 6a","id":"NOR40269772","since":"2025-09-01","amended_by":"BGBl. I Nr. 28/2025"} -->
 
 **Verarbeitung von Personenstammdaten anlässlich der erstmaligen Aufnahme von Schülerinnen und Schülern an einer Schule**
-§ 6a. (1) Zum Zweck der Durchführung der erstmaligen Aufnahme von Schülerinnen und Schülern an einer Schule hat die Bundesministerin oder der Bundesminister für Inneres zu allen in Österreich gemeldeten Kindern, die gemäß § 2 Schulpflichtgesetz 1985 im darauffolgenden Schuljahr schulpflichtig werden, die folgenden Daten der BRZGmbH als Auftragsverarbeiterin der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung zu übermitteln:
+§ 6a. (1) Zum Zweck der Durchführung der erstmaligen Aufnahme von Schülerinnen und Schülern an einer Schule hat die Bundesministerin oder der Bundesminister für Inneres zu allen in Österreich gemeldeten Kindern, die gemäß § 2 Schulpflichtgesetz 1985 im darauffolgenden Schuljahr schulpflichtig werden, die folgenden Daten der BRZGmbH als Auftragsverarbeiterin der Bundesministerin oder des Bundesministers für Bildung zu übermitteln:
 - 1. deren Personenstammdaten gemäß § 2 Z 21 lit. a aus dem Datenbestand des ZMR gemäß § 16a Abs. 4 MeldeG und
 - 2. deren besondere Personenstandsdaten zur Geburt aus dem Datenbestand des ZPR gemäß § 2 Abs. 3 Z 1, eingeschränkt auf Elterndaten gemäß § 2 Abs. 2 Z 1 bis 3, 5 bis 7 PStG 2013, sowie Hauptwohnsitz und weitere Wohnsitze der Eltern aus dem Datenbestand des ZMR.
-Weiters hat die Bundesministerin oder der Bundesminister für Inneres hinsichtlich der Schülerinnen und Schüler und deren Eltern das verschlüsselte bPKBF, das verschlüsselte bPK-AS sowie verschlüsselte bPK, für deren Verarbeitung eine gesetzliche Grundlage besteht, als Auftragsverarbeiterin bzw. Auftragsverarbeiter der Stammzahlenregisterbehörde an den Datenverbund der Schulen zu übermitteln. Es sind jene verschlüsselten bPK bereitzustellen, für die eine gesetzliche Verpflichtung im Sinne des § 5 Abs. 1 Z 5 oder eine andere gesetzliche Bestimmung als Grundlage zur Übermittlung aus dem Datenverbund Schule an den Register- und Systemverbund gemäß § 1 Abs. 3 Z 2 Unternehmensserviceportalgesetz, BGBl. I Nr. 52/2009, besteht. Die Festlegung der Stichtage der Übermittlung hat mit Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung zu erfolgen.
+Weiters hat die Bundesministerin oder der Bundesminister für Inneres hinsichtlich der Schülerinnen und Schüler und deren Eltern das verschlüsselte bPKBF, das verschlüsselte bPK-AS sowie verschlüsselte bPK, für deren Verarbeitung eine gesetzliche Grundlage besteht, als Auftragsverarbeiterin bzw. Auftragsverarbeiter der Stammzahlenregisterbehörde an den Datenverbund der Schulen zu übermitteln. Es sind jene verschlüsselten bPK bereitzustellen, für die eine gesetzliche Verpflichtung im Sinne des § 5 Abs. 1 Z 5 oder eine andere gesetzliche Bestimmung als Grundlage zur Übermittlung aus dem Datenverbund Schule an den Register- und Systemverbund gemäß § 1 Abs. 3 Z 2 Unternehmensserviceportalgesetz, BGBl. I Nr. 52/2009, besteht. Die Festlegung der Stichtage der Übermittlung hat mit Verordnung der Bundesministerin oder des Bundesministers für Bildung zu erfolgen.
 (2) An der Schule, an der das Kind angemeldet ist, hat die Schulleitung die Daten gemäß § 2 Z 21 lit. a und b aus dem Datenverbund der Schulen in der Evidenz der Schülerinnen und Schüler zu übernehmen. Soweit eine Schülerin bzw. ein Schüler nach Prüfung durch die zuständige Bildungsdirektorin oder den zuständigen Bildungsdirektor weder im ZMR gemäß § 16 MeldeG, noch im Ergänzungsregister für natürliche Personen (ERnP) gemäß Ergänzungsregisterverordnung 2022 – ERegV 2022, BGBl. II Nr. 241/2022, eingetragen ist, hat die zuständige Bildungsdirektorin oder der zuständige Bildungsdirektor unverzüglich bei der Stammzahlenregisterbehörde gemäß § 4 ERegV 2022 um Eintragung in das ERnP anzusuchen. Für eine allenfalls nötige Überprüfung der korrekten Namensschreibweise hat die Schülerin oder der Schüler einen amtlichen Lichtbildausweis vorzulegen.
 (3) Zur automatisierten Erfassung der Personenstammdaten der Erziehungsberechtigten eines Kindes ist folgendermaßen vorzugehen:
-- 1. Die Bundesministerin oder der Bundesminister für Inneres hat die besonderen Personenstandsdaten zur Geburt gemäß § 2 Abs. 3 Z 1 PStG 2013 aus dem Datenbestand des ZPR der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zu übermitteln.
+- 1. Die Bundesministerin oder der Bundesminister für Inneres hat die besonderen Personenstandsdaten zur Geburt gemäß § 2 Abs. 3 Z 1 PStG 2013 aus dem Datenbestand des ZPR der Bundesministerin oder dem Bundesminister für Bildung zu übermitteln.
 - 2. Im Zuge der persönlichen Vorstellung des Kindes bei Aufnahme in die Schule ist durch die Schulleiterin bzw. den Schulleiter festzustellen, ob den gemäß § 2 Z 21 lit. c übermittelten Daten der Eltern zu entnehmen ist, dass diese auch die Erziehungsberechtigten sind. In diesem Fall sind die Personenstandsdaten der Eltern, die gemäß Z 1 übermittelt wurden, zu übernehmen.
 Bestehen Zweifel an der Obsorgeberechtigung gemäß § 177 des Allgemeinen bürgerlichen Gesetzbuches (ABGB), JGS Nr. 946/1811, ist im Zuge der persönlichen Vorstellung des Kindes zusätzlich zum Nachweis der Obsorgeberechtigung eine Meldebestätigung der Erziehungsberechtigten vorzulegen, aus der Namen, Geburtsdatum sowie der Hauptwohnsitz zum Zweck der Stammzahlenregisterabfrage erfasst werden können. Die Daten der Erziehungsberechtigten sind durch die aufnehmende Schule im Datenverbund der Schulen zu erfassen. Die Datensätze von Eltern, die nicht erziehungsberechtigt sind, sind unverzüglich zu löschen.
 - 3. Die zuständige Bildungsdirektorin bzw. der zuständige Bildungsdirektor hat zu jenen Erziehungsberechtigten, für die noch keine bPK gefunden wurde, unverzüglich gemäß § 4 ERegV 2022 bei der Stammzahlenregisterbehörde um Eintragung in das ERnP anzusuchen.
@@ -267,7 +269,7 @@ Bestehen Zweifel an der Obsorgeberechtigung gemäß § 177 des Allgemeinen bürg
 - 2. sich im 6. bis 20. Lebensjahr befinden und
 - 3. seit dem letzten Stichtag gemäß der Abfrage nach Abs. 1 aus dem Ausland nach Österreich zugezogen sind.
 (6) Die ermittelten Personenstammdaten der im ZMR gemeldeten Schülerinnen und Schüler sowie der Erziehungsberechtigten sind laufend durch die Verwendung des Änderungsdienstes gemäß § 16c MeldeG zu überprüfen und gegebenenfalls im Datenverbund der Schulen zu aktualisieren. Die Personenstandsdaten der Eltern, die aus dem Personenstandsregister übernommen wurden, sind laufend durch die Verwendung des Änderungsdienstes gemäß § 50 PStG 2013 zu überprüfen und gegebenenfalls im Datenverbund der Schulen zu aktualisieren.
-(7) Die Bundesministerin bzw. der Bundesminister für Bildung, Wissenschaft und Forschung ist ermächtigt, für alle im Datenverbund der Schulen gemäß § 6 Abs. 2 enthaltenen Personen die Daten gemäß § 2 Z 21 mittels verschlüsseltem bPK-ZP sowie dem Familiennamen im ZMR und im ZPR zum Zweck der Korrektur allfälliger falscher Schreibweisen abzufragen
+(7) Die Bundesministerin bzw. der Bundesminister für Bildung ist ermächtigt, für alle im Datenverbund der Schulen gemäß § 6 Abs. 2 enthaltenen Personen die Daten gemäß § 2 Z 21 mittels verschlüsseltem bPK-ZP sowie dem Familiennamen im ZMR und im ZPR zum Zweck der Korrektur allfälliger falscher Schreibweisen abzufragen
 
 ## § 6b
 <!-- {"label":"§ 6b","id":"NOR40264692","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
@@ -302,18 +304,20 @@ Bestehen Zweifel an der Obsorgeberechtigung gemäß § 177 des Allgemeinen bürg
 - 3. die Daten gemäß Z 2 lit. a bis e und g des Verwaltungspersonals an Schulen.
 
 ## § 6e
-<!-- {"label":"§ 6e","id":"NOR40264695","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+<!-- {"label":"§ 6e","id":"NOR40269773","since":"2025-09-01","amended_by":"BGBl. I Nr. 28/2025"} -->
 
 **Bildungsstammportale und Bildungsportalverbund, Bildungsportal – bildung.gv.at sowie angebundene ITSysteme und Dienste**
-§ 6e. (1) Zur Umsetzung des EGovernment-Gesetzes – EGovG, BGBl. I Nr. 10/2004, in der Schulverwaltung, zur Gewährleistung der ITSicherheit in Schulen, in der Schulverwaltung und zum Schutz der Rechte von Schülerinnen und Schülern, Lehrpersonen und Erziehungsberechtigten ist für alle öffentlichen und privaten Schulen gemäß § 2 Z 1 von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung als datenschutzrechtliche Verantwortliche oder als datenschutzrechtlicher Verantwortlicher gemäß Art. 4 Z 7 DSGVO ein Bildungsstammportal zu betreiben, sofern nicht von der Möglichkeit des Betriebs eines eigenen Bildungsstammportals gemäß Abs. 5 Gebrauch gemacht wird.
+§ 6e. (1) Zur Umsetzung des EGovernment-Gesetzes – EGovG, BGBl. I Nr. 10/2004, in der Schulverwaltung, zur Gewährleistung der ITSicherheit in Schulen, in der Schulverwaltung und zum Schutz der Rechte von Schülerinnen und Schülern, Lehrpersonen und Erziehungsberechtigten ist für alle öffentlichen und privaten Schulen gemäß § 2 Z 1 von der Bundesministerin oder dem Bundesminister für Bildung als datenschutzrechtliche Verantwortliche oder als datenschutzrechtlicher Verantwortlicher gemäß Art. 4 Z 7 DSGVO ein Bildungsstammportal zu betreiben, sofern nicht von der Möglichkeit des Betriebs eines eigenen Bildungsstammportals gemäß Abs. 5 Gebrauch gemacht wird.
 (2) Das Bildungsstammportal ermöglicht den Zutritt in das Bildungsportal und die darin enthaltenen Anwendungen. Weiters verwaltet es die Zugriffsberechtigungen von Schülerinnen und Schülern, Lehr- und Verwaltungspersonal sowie von Erziehungsberechtigten auf schulbezogene ITSysteme und Dienste, wie insbesondere auf Lernplattformen oder auf Kommunikationstools. Die dafür benötigten Identitätsdaten (§ 6d) dieser Personengruppen werden im Bildungsportal mittels eines Identity- und Access-Managementsystems für Schülerinnen und Schüler, Erziehungsberechtigte sowie Lehrpersonen verwaltet und aus dem Datenverbund der Schulen bzw. hinsichtlich der Lehrpersonen aus den Personalverwaltungssystemen gespeist.
-(3) Im Datenverbund der Schulen sind über eine von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung betriebene Schnittstelle jene Personenstammdaten und Bildungsdaten aus den lokalen Evidenzen bereitzustellen, die vom Bildungsportal und den daran angebundenen ITSystemen und Diensten aufgrund der schulrechtlichen Anforderungen benötigt werden.
-(4) Die näheren Anforderungen an die ITSysteme und Dienste, an deren Betreiberinnen oder Betreiber als Auftragsverarbeiterin oder Auftragsverarbeiter gemäß Art. 4 Z 8 DSGVO, ihre jeweilige Zuordnung zu den konkreten schulrechtlichen Regelungen, die Art der Anbindung an das Bildungsportal sowie Schnittstellen gemäß Abs. 2 sind durch die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung durch Verordnung festzulegen. Werden diese ITSysteme und Dienste nicht von den Verantwortlichen gemäß § 4 unmittelbar selbst betrieben, sind die Betreiberinnen oder Betreiber dieser ITSysteme Auftragsverarbeiterin oder Auftragsverarbeiter gemäß Art. 4 Z 8 DSGVO nach Maßgabe eines Vertrages gemäß Art. 28 Abs. 3 DSGVO, den konkretisierenden Bestimmungen dieses Bundesgesetzes und der IKTSchulverordnung.
+(3) Im Datenverbund der Schulen sind über eine von der Bundesministerin oder dem Bundesminister für Bildung betriebene Schnittstelle jene Personenstammdaten und Bildungsdaten aus den lokalen Evidenzen bereitzustellen, die vom Bildungsportal und den daran angebundenen ITSystemen und Diensten aufgrund der schulrechtlichen Anforderungen benötigt werden.
+(4) Die näheren Anforderungen an die ITSysteme und Dienste, an deren Betreiberinnen oder Betreiber als Auftragsverarbeiterin oder Auftragsverarbeiter gemäß Art. 4 Z 8 DSGVO, ihre jeweilige Zuordnung zu den konkreten schulrechtlichen Regelungen, die Art der Anbindung an das Bildungsportal sowie Schnittstellen gemäß Abs. 2 sind durch die Bundesministerin oder den Bundesminister für Bildung durch Verordnung festzulegen. Werden diese ITSysteme und Dienste nicht von den Verantwortlichen gemäß § 4 unmittelbar selbst betrieben, sind die Betreiberinnen oder Betreiber dieser ITSysteme Auftragsverarbeiterin oder Auftragsverarbeiter gemäß Art. 4 Z 8 DSGVO nach Maßgabe eines Vertrages gemäß Art. 28 Abs. 3 DSGVO, den konkretisierenden Bestimmungen dieses Bundesgesetzes und der IKTSchulverordnung.
 (5) Jene öffentliche Stelle, die über den Einsatz von ITSystemen und Diensten gemäß § 2 Z 20 entscheidet oder eine Schulerhalterin oder ein Schulerhalter kann als datenschutzrechtlich Verantwortliche oder datenschutzrechtlich Verantwortlicher gemäß Art. 4 Z 7 DSGVO ein Bildungsstammportal für die Schülerinnen und Schüler, deren Erziehungsberechtigte sowie Lehr- und Verwaltungspersonal im eigenen Zuständigkeitsbereich betreiben.
 (6) Solche Bildungsstammportale haben für die Aufnahme in den Bildungsportalverbund die folgenden Anforderungen zu erfüllen:
 - 1. Sie haben die allgemeine Zugänglichkeit für Schülerinnen und Schüler, Lehr- und Verwaltungspersonal sowie Erziehungsberechtigte im jeweiligen Geltungsbereich eines Bildungsstammportals zu gewährleisten und
-- 2. sie haben für das Bildungsportal und daran angebundene ITSysteme und Dienste im Bildungsbereich auf eigene Kosten Schnittstellen zu den durch die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung betriebenen ITSystemen Bildungsportal und Identity- und Access-Managementsystem vorzusehen und die dafür benötigten Daten gemäß § 6d zur Verfügung zu stellen.
-(7) Die Betreiberinnen oder Betreiber eines Bildungsstammportals gemäß Abs. 5 haben dem Bildungsportalverbund beizutreten und eine unterzeichnete Bildungsportalverbundvereinbarung bei der Bundesministerin oder beim Bundesminister für Bildung, Wissenschaft und Forschung als Depositär zu hinterlegen. Diese Vereinbarung hat der Festlegung gemeinsamer Rechte, Pflichten und Nutzungsbedingungen der Betreiberinnen oder Betreiber von Bildungsstammportalen zu dienen und einen einheitlichen Rahmen für den Zugriff auf verschiedene ITSysteme und Dienste, wie sie insbesondere im Bildungsportal gemäß Abs. 1 beinhaltet sind, zu schaffen. Der Text der Bildungsportalverbundvereinbarung ist auf der Webseite des Bundesministeriums für Bildung, Wissenschaft und Forschung zu veröffentlichen.
+- 2. sie haben für das Bildungsportal und daran angebundene ITSysteme und Dienste im Bildungsbereich auf eigene Kosten Schnittstellen zu den durch die Bundesministerin oder den Bundesminister für Bildung betriebenen ITSystemen Bildungsportal und Identity- und Access-Managementsystem vorzusehen und die dafür benötigten Daten gemäß § 6d zur Verfügung zu stellen.
+(7) Die Betreiberinnen oder Betreiber eines Bildungsstammportals gemäß Abs. 5 haben dem Bildungsportalverbund beizutreten und eine unterzeichnete Bildungsportalverbundvereinbarung bei der Bundesministerin oder beim Bundesminister für Bildung als Depositär zu hinterlegen. Diese Vereinbarung hat der Festlegung gemeinsamer Rechte, Pflichten und Nutzungsbedingungen der Betreiberinnen oder Betreiber von Bildungsstammportalen zu dienen und einen einheitlichen Rahmen für den Zugriff auf verschiedene ITSysteme und Dienste, wie sie insbesondere im Bildungsportal gemäß Abs. 1 beinhaltet sind, zu schaffen. Der Text der Bildungsportalverbundvereinbarung ist auf der Webseite des Bundesministeriums für Bildung zu veröffentlichen.(Anm. 1)
+(__________________
+Anm. 1: Art. 59 Z 3 des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025 lautet: „In § 6e Abs. 7 entfällt jeweils die Wendung „ , Wissenschaft und Forschung“.“. Diese Anordnung konnte nicht eingearbeitet werden.)
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40264683","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
@@ -342,12 +346,12 @@ Bestehen Zweifel an der Obsorgeberechtigung gemäß § 177 des Allgemeinen bürg
 (7) Die zuständige Bundesministerin oder der zuständige Bundesminister hat der Bundesanstalt „Statistik Österreich“ den mit dem Vollzug des Abs. 4 und 5 verbundenen Aufwand abzugelten und die näheren Bestimmungen durch Verordnung festzulegen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40230946","since":"2021-01-08"} -->
+<!-- {"label":"§ 9","id":"NOR40269774","since":"2025-09-01","amended_by":"BGBl. I Nr. 28/2025"} -->
 
 **3. Abschnitt**
 **Datenverarbeitungen hinsichtlich der Studierenden**
 **Evidenzen der Studierenden**
-§ 9. Das für die Zulassung von Studierenden an postsekundären Bildungseinrichtungen gemäß § 2 Z 4 lit. a, c, d und e zuständige Organ, an Pädagogischen Hochschulen die Rektorin oder der Rektor, hat für die Vollziehung des Universitätsgesetzes 2002, des Hochschulgesetzes 2005, des Fachhochschulgesetzes, des Privathochschulgesetzes sowie der sonstigen hochschulrechtlichen Normen insbesondere folgende personenbezogene Daten nach Maßgabe der technischen Möglichkeiten automationsunterstützt zu verarbeiten:
+§ 9. (1) Postsekundäre Bildungseinrichtungen haben für die Vollziehung des Universitätsgesetzes 2002, des Hochschulgesetzes 2005, des Fachhochschulgesetzes, des Privathochschulgesetzes sowie der sonstigen hochschulrechtlichen Normen insbesondere folgende personenbezogene Daten nach Maßgabe der technischen Möglichkeiten automationsunterstützt zu verarbeiten:
 - 1. die Matrikelnummer an postsekundären Bildungseinrichtungen gemäß § 2 Z 4 lit. a bis c und e und allfällige weitere bildungseinrichtungsspezifische Personenkennzeichen;
 - 2. das bPK-BF oder ein entsprechendes Ersatzkennzeichen, sowie allenfalls für die Erfüllung gesetzlicher Verpflichtungen erforderliche bPK anderer Bereiche in verschlüsselter Form;
 - 3. die Namen (Vor- und Familiennamen, einschließlich allfälliger akademischer Grade);
@@ -361,7 +365,7 @@ Bestehen Zweifel an der Obsorgeberechtigung gemäß § 177 des Allgemeinen bürg
   - b) aus den Beständen der mit der Registrierung des Elektronischen Identitätsnachweises – E-ID betrauten Behörden (§§ 4a und 4b E-GovG),
   - c) aus den Beständen des Führerscheinregisters (§§ 16 ff. und 35 des Führerscheingesetzes – FSG, BGBl. I Nr. 120/1997),
   - d) aus den Beständen des Zentralen Fremdenregisters (§ 26 des BFA-Verfahrensgesetzes, BGBl. I Nr. 87/2012)
-automationsunterstützt im Rahmen einer Online-Abfrage unter Verwendung des bereichsspezifischen Personenkennzeichens (bPK) nach § 9 E-GovG zu verarbeiten, wobei Näheres durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers festgelegt werden kann;
+automationsunterstützt im Rahmen einer Online-Abfrage unter Verwendung des bereichsspezifischen Personenkennzeichens (bPK) nach § 9 E-GovG zu verarbeiten, wobei Näheres durch Verordnung der jeweils zuständigen Bundesministerin oder des jeweils zuständigen Bundesministers festgelegt werden kann;
 - 10. die Form, das Datum und den Ausstellungsstaat der allgemeinen Universitätsreife;
 - 11. das Datum des Beginns des Studiums unter Angabe dessen Bezeichnung;
 - 12. das Datum und die Form der Beendigung des Studiums unter Angabe der Bezeichnung des beendeten Studiums;
@@ -369,20 +373,35 @@ automationsunterstützt im Rahmen einer Online-Abfrage unter Verwendung des bere
 - 14. den Status des Studienbeitrages bzw. der Studiengebühren und des Studierendenbeitrages;
 - 15. die Prüfungsdaten einschließlich jener der Studienberechtigungsprüfung sowie Daten der Eignungs-, Aufnahme- und Auswahlverfahren und
 - 16. die Mobilitätsdaten.
+(2) Postsekundäre Bildungseinrichtungen haben die Verordnung (EU) 2018/1724 über die Einrichtung eines einheitlichen digitalen Zugangstors zu Informationen, Verfahren, Hilfs- und Problemlösungsdiensten (SDGVerordnung), ABl. Nr. L 295 vom 21.11.2018, gemäß Artikel 6 in Verbindung mit Anhang II Zeile „Studium“ der SDGVerordnung umzusetzen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40230947","since":"2021-01-08"} -->
+<!-- {"label":"§ 10","id":"NOR40269775","since":"2025-09-01","amended_by":"BGBl. I Nr. 28/2025"} -->
 
-**Datenverbund der Universitäten und Hochschulen**
-§ 10. (1) Für den Bereich der Universitäten, der Pädagogischen Hochschulen, der Fachhochschulen und Fachhochschul-Studiengänge sowie der Privathochschulen und Privatuniversitäten ist zur Vollziehung hochschulrechtlicher, studienrechtlicher, studienförderungsrechtlicher und hochschülerinnen- und hochschülerschaftsrechtlicher Vorschriften ein gemeinsamer Datenverbund der Universitäten und Hochschulen eingerichtet.
-(2) Gemeinsam Verantwortliche des Datenverbundes der Universitäten und Hochschulen im Sinne des Art. 4 Z 7 in Verbindung mit Art. 26 DSGVO sind die für die Zulassung von Studierenden an postsekundären Bildungseinrichtungen gemäß § 2 Z 4 lit. a, c und d zuständigen Organe, an Pädagogischen Hochschulen die Rektorin oder der Rektor, und bezüglich der Fachhochschul-Studiengänge und Fachhochschulen die Erhalter jeweils mit der zuständigen Bundesministerin oder dem zuständigen Bundesminister, wobei Folgendes festgelegt wird:
-- 1. Die Leiterinnen und Leiter der postsekundären Bildungseinrichtungen gemäß Abs. 1 und bezüglich der Fachhochschul-Studiengänge und Fachhochschulen die Erhalter sind datenschutzrechtlich Verantwortliche für die von ihnen an den Datenverbund der Universitäten und Hochschulen übermittelten Daten und unterliegen bezüglich dieser den datenschutzrechtlichen Informationspflichten. Sie dienen als Anlaufstelle gemäß Art. 26 DSGVO, insbesondere in Hinblick auf die Geltendmachung von Betroffenenrechten. In der Wahrnehmung ihrer Pflichten sind die Verantwortlichen durch die BRZ-GmbH als Auftragsverarbeiterin im erforderlichen Ausmaß zu unterstützen.
+**Datenverbund der Universitäten und Hochschulen (DVUH) mit Studierendenregister**
+§ 10. (1) Für den Bereich der Universitäten, der Pädagogischen Hochschulen, der Fachhochschulen sowie der Privathochschulen und Privatuniversitäten ist zur Vollziehung hochschulrechtlicher, studienrechtlicher, studienförderungsrechtlicher und hochschülerinnen- und hochschülerschaftsrechtlicher Vorschriften ein gemeinsamer Datenverbund der Universitäten und Hochschulen eingerichtet.
+(2) Auf der Grundlage des Datenverbundes der Universitäten und Hochschulen ist ein Studierendenregister eingerichtet, welches folgende Daten bereitstellt:
+- 1. die Matrikelnummer;
+- 2. das bereichsspezifische PersonenkennzeichenBF;
+- 3. Vor- und Familiennamen;
+- 4. Zeitpunkt und Umfang der datenschutzrechtlichen Einwilligungen oder Widersprüche;
+- 5. Informationen zur allgemeinen Universitätsreife;
+- 6. Organisationsform und Studiengangskennzahl;
+- 7. das Geburtsdatum;
+- 8. die akademischen Grade;
+- 9. Lichtbild gemäß § 9 Abs. 1 Z 9;
+- 10. postsekundäre Bildungseinrichtung(en), an denen eine Zulassung/Fortsetzungsmeldung besteht;
+- 11. Zulassungsstatus der postsekundäre(n) Bildungseinrichtung(en), an denen eine Zulassung/Fortsetzungsmeldung besteht;
+- 12. Gültigkeitsdauer.
+Das Studierendenregister dient der Übermittlung und Koordinierung von Daten der einzelnen Register gemäß Abs. 4 Z 6 bis 9.
+(3) Gemeinsam Verantwortliche des Datenverbundes der Universitäten und Hochschulen im Sinne des Art. 4 Z 7 in Verbindung mit Art. 26 DSGVO sind die postsekundären Bildungseinrichtungen gemäß § 2 Z 4 jeweils mit der zuständigen Bundesministerin oder dem zuständigen Bundesminister, wobei Folgendes festgelegt wird:
+- 1. Die postsekundären Bildungseinrichtungen sind datenschutzrechtlich Verantwortliche für die von ihnen an den Datenverbund der Universitäten und Hochschulen übermittelten Daten und unterliegen bezüglich dieser den datenschutzrechtlichen Informationspflichten. Sie dienen als Anlaufstelle gemäß Art. 26 DSGVO, insbesondere in Hinblick auf die Geltendmachung von Betroffenenrechten. In der Wahrnehmung ihrer Pflichten sind die Verantwortlichen durch die BRZGmbH als Auftragsverarbeiterin im erforderlichen Ausmaß zu unterstützen.
 - 2. Die zuständige Bundesministerin oder der zuständige Bundesminister hat ausschließlich folgende Aufgaben:
   - a) Koordination des Betriebes sowie der technischen und operativen Vorgaben,
   - b) terminliche und inhaltliche Abstimmung zur Datenbereitstellung,
   - c) Festlegung und Durchführung von Qualitätssicherungsmaßnahmen, insbesondere betreffend die Datenformate, die Feldinhalte, die Codex-Informationen, die Studienvergleichstabellen sowie das Verfahren zum Datenclearing und zum Fehlerreporting.
-- 3. Die BRZ-GmbH betreibt den Datenverbund der Universitäten und Hochschulen als Auftragsverarbeiterin gemäß Art. 4 Z 8 DSGVO nach Maßgabe eines Vertrages gemäß Art. 28 Abs. 3 DSGVO, welcher durch die .zuständige Bundesministerin oder den zuständigen Bundesminister für alle gemeinsam Verantwortlichen mit der BRZ-GmbH abzuschließen ist.
-(3) Der Datenverbund der Universitäten und Hochschulen dient folgenden Zwecken:
+- 3. Die BRZGmbH betreibt den Datenverbund der Universitäten und Hochschulen als Auftragsverarbeiterin gemäß Art. 4 Z 8 DSGVO nach Maßgabe eines Vertrages gemäß Art. 28 Abs. 3 DSGVO, welcher durch die zuständige Bundesministerin oder den zuständigen Bundesminister für alle gemeinsam Verantwortlichen mit der BRZGmbH abzuschließen ist.
+(4) Der Datenverbund der Universitäten und Hochschulen dient folgenden Zwecken:
 - 1. Gewährleistung der ordentlichen Vergabe, Administration und Sperrung von Matrikelnummern;
 - 2. Bereitstellung von studierenden-, studien-, studienbeitrags- und studienerfolgsbezogenen Daten für die Gesamtevidenzen der Studierenden und für den Vollzug studienförderungsrechtlicher und schülerbeihilfenrechtlicher Vorschriften;
 - 3. Übermittlung der Zulassungsinformationen und der Fortsetzungsmeldungen von Studierenden gemeinsam eingerichteter Studien sowie sonstiger für die Durchführung gemeinsam eingerichteter Studien erforderlicher Daten an die beteiligten Bildungseinrichtungen;
@@ -390,83 +409,108 @@ automationsunterstützt im Rahmen einer Online-Abfrage unter Verwendung des bere
   - a) Bereitstellung der Verzeichnisse der Studierenden gemäß § 6 Abs. 1 des Hochschülerinnen- und Hochschülerschaftsgesetzes 2014 – HSG 2014, BGBl. I Nr. 45/2014, an die Österreichische Hochschülerinnen- und Hochschülerschaft,
   - b) Bereitstellung des Verzeichnisses der Studierenden gemäß § 13 Abs. 4 HSG 2014 an die jeweilige Hochschülerinnen- und Hochschülerschaft,
   - c) Bereitstellung des Verzeichnisses der Studierenden gemäß § 24 Abs. 4 HSG 2014 an die jeweilige Hochschulvertretung,
-  - d) Bereitstellung der Daten der wahlberechtigten Studierenden gemäß § 43 Abs. 6 HSG 2014 an die Wahlkommission der Österreichischen Hochschülerinnen- und Hochschülerschaft und
-- 5. Sicherung der Einhebung eines etwaigen Studienbeitrages sowie des Studierendenbeitrages.
-(4) Die postsekundären Bildungseinrichtungen gemäß Abs. 1 haben im Datenverbund der Universitäten und Hochschulen studierenden-, studien- und studienbeitragsbezogene Daten gemäß Anlage 7 zu verarbeiten.
-(5) Abfrageberechtigt sind zur Vollziehung
-- 1. des Abs. 3 Z 1 die postsekundären Bildungseinrichtungen gemäß § 2 Z 4 hinsichtlich der Daten aller Studierenden;
-- 2. des Abs. 3 Z 2 bis 4 die postsekundären Bildungseinrichtungen gemäß § 2 Z 4 hinsichtlich der Daten der Studierenden, die der jeweiligen postsekundären Bildungseinrichtung angehören (einschließlich Mitbelegerinnen und Mitbeleger);
-- 3. des Abs. 3 Z 5 die Universitäten und die Pädagogischen Hochschulen hinsichtlich der Daten aller Studierenden und
-- 4. des Abs. 3 Z 2 die zuständige Bundesministerin oder der zuständige Bundesminister für die Erstellung der Gesamtevidenzen der Studierenden. Betreffend Daten aus dem Fachhochschulbereich gemäß der Universitäts- und Hochschulstatistik- und Bildungsdokumentationsverordnung – UHSBV, BGBl. II Nr. 216/2019, ist die zuständige Bundesministerin oder der zuständige Bundesminister berechtigt, Daten des Datenverbundes für die Applikation Bereitstellung von Informationen über den Studienbetrieb (BIS) für Zwecke der gegenseitigen Validierung und Qualitätssicherung zu nutzen.
-(6) Folgende Einrichtungen sind abfrageberechtigt:
+  - d) Bereitstellung der Daten der wahlberechtigten Studierenden gemäß § 43 Abs. 6 HSG 2014 an die Wahlkommission der Österreichischen Hochschülerinnen- und Hochschülerschaft;
+- 5. Sicherung der Einhebung eines etwaigen Studienbeitrages sowie des Studierendenbeitrages;
+- 6. Bereitstellung von Daten für Zwecke des § 18 Abs. 1 EGovG sowie als Data-Provider für Umsetzungsverpflichtungen gemäß Artikel 6 in Verbindung mit Anhang II Zeile „Studium“ der SDGVerordnung;
+- 7. Verarbeitung der Daten der abschließenden Prüfungen (Reifeprüfung, Reife- und Diplomprüfung, Externistenprüfung, die einer Reifeprüfung oder einer Reife- und Diplomprüfung entspricht, sowie Berufsreifeprüfung) aus dem Datenverbund der Schulen;
+- 8. Unterstützung beim digitalen Zulassungsverfahren (Online-Onboarding) an den postsekundären Bildungseinrichtungen;
+- 9. Zurverfügungstellung der Daten für den digitalen Studierendenausweis gemäß § 11a.
+(5) Die postsekundären Bildungseinrichtungen gemäß Abs. 1 haben im Datenverbund der Universitäten und Hochschulen studierenden-, studien- und studienbeitragsbezogene Daten gemäß Anlage 7 zu verarbeiten. Die Meldedaten der Studierenden sind von den postsekundären Bildungseinrichtungen durch Abfrage im ZMR bzw. laufend durch die Verwendung des Änderungsdienstes gemäß § 16c MeldeG zu überprüfen und gegebenenfalls zu aktualisieren. Zum Zweck der Durchführung der Überprüfung und Aktualisierung hat die Bundesministerin oder der Bundesminister für Inneres der jeweils zuständigen Bundesministerin oder dem jeweils zuständigen Bundesminister (als Verantwortliche oder als Verantwortlicher) die Meldedaten der Studierenden im Wege der BRZGmbH (als Auftragsverarbeiterin) zu übermitteln. Zur Sicherstellung der vollständigen Ausstattung mit bereichsspezifischen Personenkennzeichen sind die zulassenden Bildungseinrichtungen ermächtigt, für jene Personen, bei denen zur Studientätigkeit keine Meldeanschrift in Österreich erforderlich ist, beim Ergänzungsregister für natürliche Personen eine entsprechende Eintragung vorzunehmen.
+(6) Abfrageberechtigt sind zur Vollziehung
+- 1. des Abs. 4 Z 1, 6, 7, 8 und 9 die postsekundären Bildungseinrichtungen gemäß § 2 Z 4 hinsichtlich der Daten aller Studierenden;
+- 2. des Abs. 4 Z 2 bis 4 die postsekundären Bildungseinrichtungen gemäß § 2 Z 4 hinsichtlich der Daten der Studierenden, die der jeweiligen postsekundären Bildungseinrichtung angehören (einschließlich Mitbelegerinnen und Mitbeleger);
+- 3. des Abs. 4 Z 5 die Universitäten und die Pädagogischen Hochschulen hinsichtlich der Daten aller Studierenden;
+- 4. des Abs. 4 Z 2 die jeweils zuständige Bundesministerin oder der jeweils zuständige Bundesminister für die Erstellung der Gesamtevidenzen der Studierenden. Betreffend Daten aus dem Fachhochschulbereich gemäß der Universitäts- und Hochschulstatistik- und Bildungsdokumentationsverordnung – UHSBV, BGBl. II Nr. 216/2019, ist die zuständige Bundesministerin oder der zuständige Bundesminister berechtigt, Daten des Datenverbundes der Universitäten und Hochschulen für die Applikation Bereitstellung von Informationen über den Studienbetrieb (BIS) für Zwecke der gegenseitigen Validierung und Qualitätssicherung zu nutzen;
+- 5. der Abs. 4 Z 6 bis 9 die Universitäten, die Pädagogischen Hochschulen und die Fachhochschulen und
+- 6. des Abs. 4 Z 6 Verantwortliche des öffentlichen Bereichs und Dritte gemäß § 18 Abs. 1 EGovG.
+(7) Folgende Einrichtungen sind aufgrund sondergesetzlicher Regelungen abfrageberechtigt:
 - 1. die Studienbeihilfebehörde gemäß dem Studienförderungsgesetz 1992, BGBl. Nr. 305/1992;
 - 2. die Finanzämter gemäß dem Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, und
 - 3. die Schülerbeihilfenbehörden gemäß dem Schülerbeihilfengesetz 1983, BGBl. Nr. 455/1983.
-(7) Abfrageberechtigt in Vollziehung hochschülerinnen- und hochschülerschaftsrechtlicher Normen gemäß Abs. 3 Z 4 sind:
-- 1. die oder der Vorsitzende der Bundesvertretung der Österreichischen Hochschülerinnen- und Hochschülerschaft bezüglich der Daten gemäß Abs. 3 Z 4 lit. a;
-- 2. die oder der Vorsitzende der Hochschulvertretung der Hochschülerinnen- und Hochschülerschaft bezüglich der Daten gemäß Abs. 3 Z 4 lit. b;
-- 3. die oder der Vorsitzende der Hochschulvertretung bezüglich der Daten gemäß Abs. 3 Z 4 lit. c und
-- 4. die oder der Vorsitzende der Wahlkommission der Österreichischen Hochschülerinnen- und Hochschülerschaft bezüglich der Daten gemäß Abs. 3 Z 4 lit. d.
-(8) Die von den Universitäten, anerkannten privaten Pädagogischen Hochschulen oder privaten Hochschullehrgängen sowie von der Bundesministerin oder dem Bundesminister für Finanzen für die öffentlichen pädagogischen Hochschulen mit der Führung der Studienbeitragskonten beauftragten Banken sind hinsichtlich der Zuordnung von Daten zur Sicherung der Einhebung von Studienbeiträgen Verantwortliche gemäß Art. 4 Z 7 DSGVO. Dabei haben diese einen Lesezugriff auf folgende Felder: Vorname(n), Familienname, Anschrift, Universitätskennzeichen, Matrikelnummer und Semester. Der Schreibzugriff beschränkt sich ausschließlich auf eine allfällige Zuordnung oder Änderung der Zahlungsreferenz.
-(9) Öffentlichen Einrichtungen und Anbietern von Dienstleistungen, die Studierenden Vergünstigungen oder Ermäßigungen gewähren, kann zur Überprüfung des Vorliegens des Status „Studierende“ oder „Studierender“ eine Abfrageberechtigung eingeräumt werden. Diese ist unter Beachtung des Abs. 11 zu erteilen, wenn ein begründetes Interesse an der Abfrage besteht. Eine Abfrage durch eine öffentliche Einrichtung oder durch einen Anbieter von Dienstleistungen darf nur durchgeführt werden, wenn ein Antrag auf eine Vergünstigung oder eine Ermäßigung der oder des Studierenden bei der öffentlichen Einrichtung oder dem Anbieter von Dienstleistungen vorliegt, wobei Folgendes zu beachten ist:
-- 1. Die anfragende öffentliche Einrichtung oder der Anbieter von Dienstleistungen hat, soweit dies für die konkrete Datenverarbeitung erforderlich ist, folgende Daten an den Datenverbund der Universitäten und Hochschulen zu übermitteln: Vorname(n), Familienname, Matrikelnummer und allenfalls weitere, insbesondere zur eindeutigen Identifikation erforderliche, Daten (bPK-BF/Ersatzkennzeichen, Geburtsdatum).
+(8) Abfrageberechtigt in Vollziehung hochschülerinnen- und hochschülerschaftsrechtlicher Normen gemäß Abs. 4 Z 4 sind:
+- 1. die oder der Vorsitzende der Bundesvertretung der Österreichischen Hochschülerinnen- und Hochschülerschaft bezüglich der Daten gemäß Abs. 4 Z 4 lit. a;
+- 2. die oder der Vorsitzende der Hochschulvertretung der Hochschülerinnen- und Hochschülerschaft bezüglich der Daten gemäß Abs. 4 Z 4 lit. b;
+- 3. die oder der Vorsitzende der Hochschulvertretung bezüglich der Daten gemäß Abs. 4 Z 4 lit. c und
+- 4. die oder der Vorsitzende der Wahlkommission der Österreichischen Hochschülerinnen- und Hochschülerschaft bezüglich der Daten gemäß Abs. 4 Z 4 lit. d.
+(9) Die von den Universitäten, anerkannten privaten Pädagogischen Hochschulen oder privaten Hochschullehrgängen sowie von der Bundesministerin oder dem Bundesminister für Finanzen für die öffentlichen pädagogischen Hochschulen mit der Führung der Studienbeitragskonten beauftragten Banken sind hinsichtlich der Zuordnung von Daten zur Sicherung der Einhebung von Studienbeiträgen Verantwortliche gemäß Art. 4 Z 7 DSGVO. Dabei haben diese einen Lesezugriff auf folgende Felder: Vorname(n), Familienname, Anschrift, Universitätskennzeichen, Matrikelnummer und Semester. Der Schreibzugriff beschränkt sich ausschließlich auf eine allfällige Zuordnung oder Änderung der Zahlungsreferenz.
+(10) Öffentlichen Einrichtungen und Anbietern von Dienstleistungen, die Studierenden Vergünstigungen oder Ermäßigungen gewähren, kann zur Überprüfung des Vorliegens des Status „Studierende“ oder „Studierender“ eine Abfrageberechtigung eingeräumt werden. Diese ist unter Beachtung des Abs. 12 zu erteilen, wenn ein begründetes Interesse an der Abfrage besteht. Eine Abfrage durch eine öffentliche Einrichtung oder durch einen Anbieter von Dienstleistungen darf nur durchgeführt werden, wenn ein Antrag auf eine Vergünstigung oder eine Ermäßigung der oder des Studierenden bei der öffentlichen Einrichtung oder dem Anbieter von Dienstleistungen vorliegt, wobei Folgendes zu beachten ist:
+- 1. Die anfragende öffentliche Einrichtung oder der Anbieter von Dienstleistungen hat, soweit dies für die konkrete Datenverarbeitung erforderlich ist, folgende Daten an den Datenverbund der Universitäten und Hochschulen zu übermitteln: Vorname(n), Familienname, Matrikelnummer und allenfalls weitere, zur eindeutigen Identifikation erforderliche, Daten (bPKBF/Ersatzkennzeichen, Geburtsdatum).
 - 2. Der Datenverbund der Universitäten und Hochschulen hat der anfragenden öffentlichen Stelle oder dem Anbieter von Dienstleistungen sodann in der Form „ja“ oder „nein“ rückzumelden, ob der Status „Studierende“ oder „Studierender“ vorliegt.
-(10) Der Datenverbund der Universitäten und Hochschulen hat die Daten der letzten acht Semester zu enthalten. Ältere Daten sind zu löschen, doch sind die Anschrift am Heimatort und die Zustelladresse zehn Jahre und folgende Merkmale der Studierenden im Hinblick auf die Gewährleistung der ordnungsgemäßen Vergabe von Matrikelnummern 99 Jahre – gerechnet ab dem Zeitpunkt der Beendigung des Studiums – zu speichern:
+(11) Der Datenverbund der Universitäten und Hochschulen hat die Daten der letzten acht Semester zu enthalten. Ältere Daten sind zu löschen, doch sind die Anschrift am Heimatort und die Zustelladresse zehn Jahre und folgende Merkmale der Studierenden im Hinblick auf die Gewährleistung der ordnungsgemäßen Vergabe von Matrikelnummern, der Bereitstellung von Daten gemäß § 18 Abs. 1 EGovG und gemäß Artikel 6 in Verbindung mit Anhang II Zeile „Studium“ der SDGVerordnung und von Vorhaben im öffentlichen Interesse 99 Jahre – gerechnet ab dem Zeitpunkt der Beendigung des Studiums – zu speichern:
 - 1. die Matrikelnummer;
-- 2. das bPK-BF;
+- 2. das bPKBF;
 - 3. die Namen (Vor- und Familiennamen);
 - 4. das Geburtsdatum;
 - 5. die Staatsangehörigkeit;
 - 6. das Geschlecht;
-- 7. das Datum der allgemeinen Universitätsreife und
-- 8. die Kennzeichnung als ungültige Matrikelnummer.
+- 7. das Datum der allgemeinen Universitätsreife;
+- 8. die Kennzeichnung als ungültige Matrikelnummer und
+- 9. die akademischen Grade.
 § 4 Abs. 7 erster Satz ist anzuwenden.
-(11) Die BRZ-GmbH ist als Auftragsverarbeiterin des Datenverbundes der Universitäten und Hochschulen verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen. Sie hat Abfragen von Abfrageberechtigten gemäß Abs. 6 bis 9 nur dann zuzulassen, wenn die Datensicherheitsmaßnahmen gemäß § 4 Abs. 5 nachgewiesen werden. § 4 Abs. 6 ist sinngemäß anzuwenden. Die Abfrage ist seitens der BRZ-GmbH so einzurichten, dass nur unter der Verwendung von Antragsdaten nach den jeweiligen gesetzlichen Bestimmungen auf die Daten von Studierenden zugegriffen werden kann.
-(12) Die näheren Bestimmungen zu den zu übermittelnden Daten, Stichtagen, Verfahrensabläufen, technischen Verfahren und Formaten der Datenverarbeitung, zum Verfahren der Übermittlung von Daten an die abfrageberechtigten Einrichtungen gemäß Abs. 5 bis 9 sowie zu den Datensicherheitsmaßnahmen und der datenschutzrechtlichen Ausgestaltung, wie insbesondere der genaue Inhalt der Vereinbarung der gemeinsamen Verantwortlichen gemäß Art. 26 DSGVO sind durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers festzulegen.
+(12) Die BRZGmbH ist als Auftragsverarbeiterin des Datenverbundes der Universitäten und Hochschulen verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen. Sie hat Abfragen von Abfrageberechtigten gemäß Abs. 7 bis 10 nur dann zuzulassen, wenn die Datensicherheitsmaßnahmen gemäß § 4 Abs. 5 nachgewiesen werden. § 4 Abs. 6 ist sinngemäß anzuwenden. Die Abfrage ist seitens der BRZGmbH so einzurichten, dass nur unter der Verwendung von Antragsdaten nach den jeweiligen gesetzlichen Bestimmungen auf die Daten von Studierenden zugegriffen werden kann.
+(13) Die näheren Bestimmungen zu den zu übermittelnden Daten, Stichtagen, Verfahrensabläufen, technischen Verfahren und Formaten der Datenverarbeitung, zum Verfahren der Übermittlung von Daten an die abfrageberechtigten Einrichtungen gemäß Abs. 6 bis 10 sowie zu den Datensicherheitsmaßnahmen und der datenschutzrechtlichen Ausgestaltung, wie insbesondere der genaue Inhalt der Vereinbarung der gemeinsamen Verantwortlichen gemäß Art. 26 DSGVO, sind durch Verordnung der für das Universitäts- und Hochschulwesen zuständigen Bundesministerin bzw. des für das Universitäts- und Hochschulwesen zuständigen Bundesministers gemeinsam mit der für das Schulwesen zuständigen Bundesministerin bzw. dem für das Schulwesen zuständigen Bundesminister festzulegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40230948","since":"2021-01-08"} -->
+<!-- {"label":"§ 11","id":"NOR40269776","since":"2025-09-01","amended_by":"BGBl. I Nr. 28/2025"} -->
 
-**Austrian Higher Education Systems Network**
-§ 11. (1) Für den Bereich der Universitäten, der Pädagogischen Hochschulen, der Fachhochschulen und Fachhochschul-Studiengänge sowie der Privathochschulen und Privatuniversitäten ist zum Zweck der Gewährleistung der ordentlichen Verwaltung und Durchführung von gemeinsamen Studienprogrammen und gemeinsam eingerichteten Studien das Austrian Higher Education Systems Network (AHESN) eingerichtet.
-(2) Im AHESN werden die für die Verwaltung und Durchführung von gemeinsamen Studienprogrammen und gemeinsam eingerichteten Studien erforderlichen Daten, insbesondere aus folgenden Bereichen verarbeitet:
+**Austrian Higher Education Systems Network (AHESN)**
+§ 11. (1) Für den Bereich der Universitäten, der Pädagogischen Hochschulen, der Fachhochschulen sowie der Privathochschulen und Privatuniversitäten ist zur Unterstützung der ordnungsgemäßen Verwaltung und Durchführung von Studien, gemeinsamen Studienprogrammen und gemeinsam eingerichteten Studien sowie Anerkennungen von Prüfungen und anderen Studienleistungen das Austrian Higher Education Systems Network (AHESN) eingerichtet.
+(2) Im AHESN werden zur Unterstützung der ordnungsgemäßen Verwaltung und Durchführung von Studien, gemeinsamen Studienprogrammen und gemeinsam eingerichteten Studien sowie Anerkennungen von Prüfungen und anderen Studienleistungen erforderliche Daten, insbesondere aus folgenden Bereichen verarbeitet:
 - 1. Studierenden- und Studiendaten;
 - 2. Daten zu Lehrveranstaltungen und Prüfungen;
 - 3. Studienleistungsdaten und
 - 4. Informationen zum Curriculum und zu den Lehrveranstaltungsangeboten.
-(3) Gemeinsam Verantwortliche im Sinne des Art. 4 Z 7 in Verbindung mit Art. 26 DSGVO sind die für die Zulassung von Studierenden an postsekundären Bildungseinrichtungen gemäß § 2 Z 4 lit. a, c und d zuständigen Organe, an Pädagogischen Hochschulen die Rektorin oder der Rektor, und bezüglich der Fachhochschulen und Fachhochschul-Studiengänge die Erhalter, die zur Verwaltung und Durchführung von gemeinsamen Studienprogrammen und gemeinsam eingerichteten Studien die Datenverarbeitung AHESN verwenden.
+(3) Gemeinsam Verantwortliche im Sinne des Art. 4 Z 7 in Verbindung mit Art. 26 DSGVO sind die postsekundären Bildungseinrichtungen, die zur Verwaltung und Durchführung von Studien, gemeinsamen Studienprogrammen und gemeinsam eingerichteten Studien sowie Anerkennungen von Prüfungen und anderen Studienleistungen die Datenverarbeitung AHESN verwenden.
+
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR40269789","since":"2025-09-01","amended_by":"BGBl. I Nr. 28/2025"} -->
+
+**Digitaler Studierendenausweis**
+§ 11a. (1) Für den Bereich der Universitäten, der Pädagogischen Hochschulen sowie der Fachhochschulen wird von der jeweils zuständigen Bundesministerin oder dem jeweils zuständigen Bundesminister ein digitaler Studierendenausweis bereitgestellt. Die für den digitalen Studierendenausweis erforderlichen Daten werden aus dem Studierendenregister über den Register- und Systemverbund (RSV) gemäß § 1 Abs. 3 Z 2 Unternehmensserviceportalgesetz, BGBl. I Nr. 52/2009, der Stammzahlenregisterbehörde bereitgestellt. Der Zugang zum digitalen Studierendenausweis erfolgt mittels elektronischem Identitätsnachweis (EID, §§ 4 ff EGovG).
+(2) Folgende Daten aus dem Studierendenregister werden der Stammzahlenregisterbehörde zugänglich gemacht und für den digitalen Studierendenausweis auf der Ausweisplattform des Bundes bereitgestellt, wobei zur Identifizierung der Person das bereichsspezifische Personenkennzeichen-BF herangezogen wird:
+- 1. die Matrikelnummer;
+- 2. Vor- und Familienname;
+- 3. das Geburtsdatum;
+- 4. die akademischen Grade;
+- 5. Lichtbild gemäß § 9 Abs. 1 Z 9; zur Abfrage des Bildes aus dem Führerscheinregister wird das verschlüsselte bereichsspezifische Personenkennzeichen VT (Verkehr und Technik) und für die Abfrage des Bildes aus dem Identitätsdokumentenregister und dem Zentralen Fremdenregister wird das verschlüsselte bereichsspezifische Personenkennzeichen ZP (Personenidentität und Bürgerrechte) benötigt. Falls kein Lichtbild in diesen Registern vorhanden ist, wird das Lichtbild aus dem DVUH bezogen.
+- 6. Postsekundäre Bildungseinrichtung(en), an denen eine Zulassung/Fortsetzungsmeldung besteht;
+- 7. Zulassungsstatus der postsekundäre(n) Bildungseinrichtung(en), an denen eine Zulassung/Fortsetzungsmeldung besteht;
+- 8. Gültigkeitsdauer.
+(3) Der vereinfachte Nachweis von Merkmalen (§ 4 Abs. 6 E-GovG) für Daten gemäß Abs. 2 ist zulässig. Die EID-Inhaberin oder der EID-Inhaber kann diese Daten zu ihrer oder seiner EID speichern. Es ist in der Applikation ersichtlich zu machen, wann diese Daten zuletzt aktualisiert wurden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40230949","since":"2021-01-08"} -->
+<!-- {"label":"§ 12","id":"NOR40269777","since":"2025-09-01","amended_by":"BGBl. I Nr. 28/2025"} -->
 
 **Gesamtevidenzen der Studierenden**
-§ 12. (1) Die zuständige Bundesministerin oder der zuständige Bundesminister hat als Verantwortliche oder Verantwortlicher gemäß Art. 4 Z 7 DSGVO automationsunterstützt die Gesamtevidenzen der Studierenden einzurichten. Innerhalb der Gesamtevidenzen der Studierenden werden Daten aus den Evidenzen der Studierenden
+§ 12. (1) Die jeweils zuständige Bundesministerin oder der jeweils zuständige Bundesminister hat als Verantwortliche oder Verantwortlicher gemäß Art. 4 Z 7 DSGVO automationsunterstützt die Gesamtevidenzen der Studierenden einzurichten. Innerhalb der Gesamtevidenzen der Studierenden werden Daten aus den Evidenzen der Studierenden
 - 1. der Universitäten,
 - 2. der Pädagogischen Hochschulen und
 - 3. der Fachhochschulen und Fachhochschul-Studiengänge
 verarbeitet und zusammengeführt.
-(2) Die zuständige Bundesministerin oder der zuständige Bundesminister hat zum Zwecke der Erstellung der Gesamtevidenzen der Studierenden die studierenden-, studien-, studienbeitrags- und studienerfolgsbezogenen Daten gemäß Anlage 8 zu verarbeiten. Fachhochschulen und Fachhochschul-Studiengänge haben die Daten im Wege der Agentur für Qualitätssicherung und Akkreditierung Austria zu übermitteln.
+(2) Die jeweils zuständige Bundesministerin oder der jeweils zuständige Bundesminister hat zum Zwecke der Erstellung der Gesamtevidenzen der Studierenden die studierenden-, studien-, studienbeitrags- und studienerfolgsbezogenen Daten gemäß Anlage 8 zu verarbeiten. Fachhochschulen und Fachhochschul-Studiengänge haben die Daten im Wege der Agentur für Qualitätssicherung und Akkreditierung Austria zu übermitteln.
 (3) Die Leiterin oder der Leiter einer Privathochschule oder Privatuniversität hat über die Bundesanstalt „Statistik Österreich“ die Daten gemäß § 9 Z 1, 2, 4 bis 7, 11 bis 13 und 16 und § 14 Abs. 1 Z 1 lit. a und b der zuständigen Bundesministerin oder dem zuständigen Bundesminister für die Zwecke der Planung, der Steuerung, der Wahrung der gesetzlichen Aufsichtspflichten und der Verwaltungsstatistik zu übermitteln.
-(4) Die zuständige Bundesministerin oder der zuständige Bundesminister hat zum Zwecke der Qualitätssicherung sowie zum Zwecke der Gewährleistung der Datenrichtigkeit gemäß Art. 5 Abs. 1 lit. d DSGVO im Rahmen der Verarbeitung identifizierte fehlerhafte Daten an den Datenverbund der Universitäten und Hochschulen zur Berichtigung durch die postsekundären Bildungseinrichtungen gemäß § 10 Abs. 1 zu übermitteln.
-(5) Die näheren Bestimmungen zu den zu übermittelnden Daten, Stichtagen, Verfahrensabläufen, technischen Verfahren und Formaten der Datenübermittlung sind durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers festzulegen.
+(4) Die jeweils zuständige Bundesministerin oder der jeweils zuständige Bundesminister hat zum Zwecke der Qualitätssicherung sowie zum Zwecke der Gewährleistung der Datenrichtigkeit gemäß Art. 5 Abs. 1 lit. d DSGVO im Rahmen der Verarbeitung identifizierte fehlerhafte Daten an den Datenverbund der Universitäten und Hochschulen zur Berichtigung durch die postsekundären Bildungseinrichtungen gemäß § 10 Abs. 1 zu übermitteln.
+(5) Die näheren Bestimmungen zu den zu übermittelnden Daten, Stichtagen, Verfahrensabläufen, technischen Verfahren und Formaten der Datenübermittlung sind durch Verordnung der jeweils zuständigen Bundesministerin oder des jeweils zuständigen Bundesministers festzulegen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40230950","since":"2021-01-08"} -->
+<!-- {"label":"§ 13","id":"NOR40269778","since":"2025-09-01","amended_by":"BGBl. I Nr. 28/2025"} -->
 
 **Vorhaben im öffentlichen Interesse**
 § 13. (1) Vorhaben im öffentlichen Interesse leisten einen Beitrag zur Weiterentwicklung des österreichischen und/oder des europäischen Hochschulraums. Insbesondere Studien, Erhebungen, Befragungen und Forschungs- und Evaluierungsprojekte gelten als solche Vorhaben.
-(2) Die zuständige Bundesministerin oder der zuständige Bundesminister ist zum Zwecke der Durchführung von Vorhaben im öffentlichen Interesse nach Information der Universitäten, der Pädagogischen Hochschulen, der Fachhochschulen und Fachhochschul-Studiengänge sowie der Privathochschulen und Privatuniversitäten berechtigt, Kontaktdaten (die für Studierende bzw. das Personal eingerichtete bzw. die bekanntgegebene E-Mail-Adresse und die Anschrift am Heimatort und die Zustelladresse) von Studienwerberinnen und -werbern, Studierenden, Studienabbrecherinnen und -abbrechern, Absolventinnen und Absolventen sowie des Personals zu verarbeiten. Diese Daten dürfen ausschließlich zur Kontaktaufnahme verwendet werden.
-(3) Im Zuge der Durchführung von Vorhaben im öffentlichen Interesse haben die Universitäten, die Pädagogischen Hochschulen, die Fachhochschulen und Fachhochschul-Studiengänge sowie die Privathochschulen und Privatuniversitäten bei der Bereitstellung von Kontaktdaten von Studienwerberinnen und -werbern, Studierenden, Studienabbrecherinnen und -abbrechern, Absolventinnen und Absolventen sowie des Personals oder bei der Kontaktaufnahme mit den genannten Gruppen aktiv mitzuwirken und dürfen die dafür notwendigen personenbezogenen Daten verarbeiten.
-(4) Werden Vorhaben im öffentlichen Interesse durch die zuständige Bundesministerin oder den zuständigen Bundesminister beauftragt und sind an diesen postsekundäre Bildungseinrichtungen gemäß Abs. 2 durch die Verarbeitung von personenbezogenen Daten beteiligt, so ist bezüglich dieser Verarbeitungen die zuständige Bundesministerin oder der zuständige Bundesminister Verantwortliche oder Verantwortlicher im Sinne des Art. 4 Z 7 DSGVO. Die Leiterinnen und Leiter der postsekundären Bildungseinrichtungen gemäß Abs. 2 und bezüglich der Fachhochschul-Studiengänge und Fachhochschulen die Erhalter können als Auftragsverarbeiter gemäß Art. 4 Z 8 DSGVO herangezogen werden.
-(5) Die näheren Bestimmungen zur Bereitstellung der erforderlichen Kontaktdaten von Studienwerberinnen und -werbern, Studierenden, Studienabbrecherinnen und -abbrechern, Absolventinnen und Absolventen sowie des Personals sind durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers festzulegen.
+(2) Die jeweils zuständige Bundesministerin oder der jeweils zuständige Bundesminister ist zum Zwecke der Durchführung von Vorhaben im öffentlichen Interesse nach Information der Universitäten, der Pädagogischen Hochschulen, der Fachhochschulen sowie der Privathochschulen und Privatuniversitäten berechtigt, Kontaktdaten (die für Studierende bzw. das Personal eingerichtete bzw. die bekanntgegebene E-Mail-Adresse und die Anschrift am Heimatort und die Zustelladresse) von Studienwerberinnen und -werbern, Studierenden, Studienabbrecherinnen und -abbrechern, Absolventinnen und Absolventen sowie des Personals zu verarbeiten. Diese Daten dürfen ausschließlich zur Kontaktaufnahme verwendet werden.
+(3) Im Zuge der Durchführung von Vorhaben im öffentlichen Interesse haben die Universitäten, die Pädagogischen Hochschulen, die Fachhochschulen sowie die Privathochschulen und Privatuniversitäten bei der Bereitstellung von Kontaktdaten von Studienwerberinnen und -werbern, Studierenden, Studienabbrecherinnen und -abbrechern, Absolventinnen und Absolventen sowie des Personals oder bei der Kontaktaufnahme mit den genannten Gruppen aktiv mitzuwirken und dürfen die dafür notwendigen personenbezogenen Daten verarbeiten.
+(4) Werden Vorhaben im öffentlichen Interesse durch die zuständige Bundesministerin oder den zuständigen Bundesminister (Anm. 1) beauftragt und sind an diesen postsekundäre Bildungseinrichtungen gemäß Abs. 2 durch die Verarbeitung von personenbezogenen Daten an diesen beteiligt, so ist bezüglich dieser Verarbeitungen die jeweils zuständige Bundesministerin oder der jeweils zuständige Bundesminister Verantwortliche oder Verantwortlicher im Sinne des Art. 4 Z 7 DSGVO. Die postsekundären Bildungseinrichtungen können als Auftragsverarbeiter gemäß Art. 4 Z 8 DSGVO herangezogen werden.
+(5) Die näheren Bestimmungen zur Bereitstellung der erforderlichen Kontaktdaten von Studienwerberinnen und -werbern, Studierenden, Studienabbrecherinnen und -abbrechern, Absolventinnen und Absolventen sowie des Personals sind durch Verordnung der jeweils zuständigen Bundesministerin oder des jeweils zuständigen Bundesministers festzulegen.
+(_________
+Anm. 1: Die Novellierungsanweisung in Art. 2 Z 17, BGBl. I Nr. 28/2025 lautet: „In § 12 Abs. 1, 2 und 4, § 13 Abs. 2 und 4 (zweifach) sowie § 14 Abs. 1 erster Satz wird die Wendung „zuständige Bundesministerin oder der zuständige Bundesminister“ durch die Wendung „jeweils zuständige Bundesministerin oder der jeweils zuständige Bundesminister“ ersetzt.“. Diese Anordnung konnte in § 13 Abs. 4 nur einmal eingearbeitet werden.)
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40230951","since":"2021-01-08"} -->
+<!-- {"label":"§ 14","id":"NOR40269780","since":"2025-09-01","amended_by":"BGBl. I Nr. 28/2025"} -->
 
 **4. Abschnitt**
 **Datenverarbeitungen hinsichtlich der Bildungseinrichtungen**
 **Evidenzen über den Aufwand für Bildungseinrichtungen**
-§ 14. (1) Die zuständige Bundesministerin oder der zuständige Bundesminister hat Evidenzen über den Personal-, Betriebs- und Erhaltungsaufwand jener Bildungseinrichtungen gemäß § 2 Z 1 und 4 zu führen, bei denen dieser Aufwand zur Gänze oder zum Teil aus Bundesmitteln getragen wird. Zu diesem Zweck sind der zuständigen Bundesministerin oder dem zuständigen Bundesminister insbesondere folgende Daten zu übermitteln:
+§ 14. (1) Die jeweils zuständige Bundesministerin oder der jeweils zuständige Bundesminister hat Evidenzen über den Personal-, Betriebs- und Erhaltungsaufwand jener Bildungseinrichtungen gemäß § 2 Z 1 und 4 zu führen, bei denen dieser Aufwand zur Gänze oder zum Teil aus Bundesmitteln getragen wird. Zu diesem Zweck sind der jeweils zuständigen Bundesministerin oder dem jeweils zuständigen Bundesminister insbesondere folgende Daten zu übermitteln:
 - 1. vom Rechtsträger, der die Dienstgeberfunktion an der Bildungseinrichtung wahrnimmt, deren Personalaufwand aus Bundesmitteln getragen wird:
   - a) die Bezeichnung, Anschrift und Rechtsnatur des Erhalters der Bildungseinrichtung,
   - b) die Anzahl der beschäftigten Personen, gegliedert nach Ausbildung, Verwendung, Funktion, Geschlecht, Geburtsdatum, Staatsangehörigkeit der beschäftigten Personen der Bildungseinrichtungen gemäß § 2 Z 4, Beschäftigungsart und -ausmaß und Bildungseinrichtung,
@@ -476,7 +520,7 @@ verarbeitet und zusammengeführt.
   - a) die Bezeichnung, Anschrift und Rechtsnatur des Erhalters der Bildungseinrichtung,
   - b) die Einnahmen und Ausgaben in der Bildungseinrichtungserhaltung, gegliedert nach Einnahmen- und Ausgabenarten sowie Arten der Bildungseinrichtungen, und
   - c) die räumliche und technische Ausstattung der Bildungseinrichtungen.
-(2) Die Übermittlung der Daten gemäß Abs. 1 an die Evidenzen über den Aufwand hat im automationsunterstützten Datenverkehr zu erfolgen, sofern die Daten in elektronisch lesbarer Form vorhanden sind. Die näheren Bestimmungen zu den zu übermittelnden Daten, Stichtagen, Verfahrensabläufen, technischen Verfahren und Formaten der Datenübermittlung sind durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers festzulegen.
+(2) Die Übermittlung der Daten gemäß Abs. 1 an die Evidenzen über den Aufwand hat im automationsunterstützten Datenverkehr zu erfolgen, sofern die Daten in elektronisch lesbarer Form vorhanden sind. Die näheren Bestimmungen zu den zu übermittelnden Daten, Stichtagen, Verfahrensabläufen, technischen Verfahren und Formaten der Datenübermittlung sind durch Verordnung der jeweils zuständigen Bundesministerin oder des jeweils zuständigen Bundesministers festzulegen.
 (3) Berichtszeitraum ist jeweils der der Datenübermittlung vorangegangene Zeitraum ab Stichtag.
 
 ## § 15
@@ -521,7 +565,7 @@ zu übermitteln. Die Daten werden grundsätzlich in kategorisierter Form übermi
 (3) Die näheren Bestimmungen zu den Stichtagen, zu den Verfahrensabläufen, zur Ausdifferenzierung der zu liefernden Daten, zu technischen Verfahren und Formaten der Datenübermittlung, zu den Datensicherheitsmaßnahmen sowie zur Kennzeichnung der Schulstandorte, Schulstufen und Klassen sind durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers festzulegen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40264698","since":"2025-01-01","amended_by":"BGBl. I Nr. 121/2024"} -->
+<!-- {"label":"§ 18","id":"NOR40269782","since":"2025-09-01","amended_by":"BGBl. I Nr. 28/2025"} -->
 
 **6. Abschnitt**
 **Bundesstatistik zum Bildungswesen und Bildungsstandregister**
@@ -534,7 +578,7 @@ zu übermitteln. Die Daten werden grundsätzlich in kategorisierter Form übermi
 - 5. die Schülerströme zwischen den einzelnen Ausbildungsangeboten und innerhalb derselben (Verlaufsstatistik) und
 - 6. die Verweildauer im Bildungssystem.
 Die Bundesanstalt „Statistik Österreich“ hat die Ergebnisse der Statistik entsprechend den §§ 19 und 30 des Bundesstatistikgesetzes 2000 zu veröffentlichen, wobei die Veröffentlichung unter Angabe von Name oder Bezeichnung und Adresse der Bildungseinrichtung für Zwecke der Qualitätssicherung, der Bildungsplanung und der Raumordnung zulässig ist, ausgenommen Daten gemäß Abs. 1 Z 2 bis 4 für Bildungseinrichtungen gemäß § 2 Z 1 bis 3 und 5.
-(2) Zum Zweck der Erstellung der Statistik gemäß Abs. 1 haben die Leiterinnen und Leiter der Bildungseinrichtungen gemäß § 2 Z 1 bis 3 und 5, der postsekundären Bildungseinrichtungen gemäß § 2 Z 4 sowie die Bildungsdirektorinnen und Bildungsdirektoren gemäß § 5 Abs. 3 und 4 folgende Daten, soweit sie anfallen, zu den durch Verordnung gemäß Abs. 3 festgesetzten Stichtagen und Berichtsterminen der Bundesanstalt „Statistik Österreich“ zu übermitteln:
+(2) Zum Zweck der Erstellung der Statistik gemäß Abs. 1 haben die Leiterinnen und Leiter der Bildungseinrichtungen gemäß § 2 Z 1 bis 3 und 5, die postsekundären Bildungseinrichtungen gemäß § 2 Z 4 sowie die Bildungsdirektorinnen und Bildungsdirektoren gemäß § 5 Abs. 3 und 4 folgende Daten, soweit sie anfallen, zu den durch Verordnung gemäß Abs. 3 festgesetzten Stichtagen und Berichtsterminen der Bundesanstalt „Statistik Österreich“ zu übermitteln:
 - 1. in Bezug auf Schülerinnen und Schüler:
   - a) die Schulkennzahl,
   - b) die Schulformkennzahl,
@@ -552,7 +596,7 @@ Die Bundesanstalt „Statistik Österreich“ hat die Ergebnisse der Statistik e
   - n) das Datum und die Form der Beendigung der jeweiligen Ausbildung unter Angabe der Bezeichnung der beendeten Ausbildung,
   - o) die Information, ob ein sonderpädagogischer Förderbedarf festgestellt wurde,
   - p) Daten aufgrund § 5 Abs. 1 Z 19 in Verbindung mit Anlage 1, Abs. 2 in Verbindung mit Anlage 3 sowie Abs. 4, soweit für Zwecke der Bundesstatistik zum Bildungswesen erforderlich, und
-  - q) Daten aufgrund der Verordnung BGBl. II Nr. 58/2004 des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, soweit für Zwecke der Bundesstatistik zum Bildungswesen erforderlich;
+  - q) Daten aufgrund der Verordnung BGBl. II Nr. 192/2023 des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, soweit für Zwecke der Bundesstatistik zum Bildungswesen erforderlich;
 - 2. in Bezug auf Studierende an postsekundären Bildungseinrichtungen gemäß § 2 Z 4:
   - a) allfällige bildungseinrichtungsspezifische Personenkennzeichen, einschließlich der Matrikelnummer,
   - b) das bPK-BF im Wege des Datenverbundes der Universitäten und Hochschulen in verschlüsselter Form, soweit vorhanden,
@@ -583,20 +627,20 @@ Die Bundesanstalt „Statistik Österreich“ hat die Ergebnisse der Statistik e
 - 7. die Herkunft und Bildungslaufbahn der Eltern und
 - 8. die private E-Mail-Adresse
 durchzuführen.
-(7) Die näheren Bestimmungen zu den statistischen Erhebungen gemäß Abs. 6 sind durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler festzulegen. Dabei ist insbesondere Folgendes zu regeln:
+(7) Die näheren Bestimmungen zu den statistischen Erhebungen gemäß Abs. 6 sind durch Verordnung der jeweils zuständigen Bundesministerin oder des jeweils zuständigen Bundesministers im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler festzulegen. Dabei ist insbesondere Folgendes zu regeln:
 - 1. die zu erhebenden Daten,
 - 2. die Durchführung der statistischen Erhebung,
 - 3. der Zugriff der postsekundären Bildungseinrichtungen gemäß § 2 Z 4 auf die erhobenen Daten.
 Bei Studien mit einem Eignungs- oder Aufnahmeverfahren kann festgelegt werden, dass die statistische Erhebung bereits im Zuge der erstmaligen verbindlichen Anmeldung zu einem Eignungs- oder Aufnahmeverfahren durchgeführt werden kann bzw. durchzuführen ist, wobei zusätzlich folgende Merkmale zu erheben sind: Art der Hochschulzugangsberechtigung sowie Studienkennung des angestrebten Studiums bzw. im Falle von Fachhochschulen weiters die Studiengangs-Kennzahl und die Organisationsform.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40264687","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+<!-- {"label":"§ 19","id":"NOR40269783","since":"2025-09-01","amended_by":"BGBl. I Nr. 28/2025"} -->
 
 **Errichtung und Führung des Bildungsstandregisters**
 § 19. (1) Die Bundesanstalt „Statistik Österreich“ hat ein regional gegliedertes Register über den Bildungsstand der österreichischen Wohnbevölkerung (Bildungsstandregister) unter Verwendung des bPK-AS zu führen. Dieses Register dient zur Erstellung von Verlaufsstatistiken über die Änderungen im Bildungsstand. Diese Statistik ist jährlich zu erstellen.
 (2) Für Zwecke gemäß Abs. 1 hat die Bundesanstalt „Statistik Österreich“ die im Rahmen der Bundesstatistik über das Bildungswesen gemäß § 18 Abs. 2 Z 1 lit. f, i und n sowie Z 2 lit. c, f und j und Z 3 erhobenen Daten heranzuziehen. Diese Daten haben weiters für Zwecke gemäß Abs. 1
 - 1. die Prüfungsstellen der Landeskammern der Wirtschaftskammer Österreich und die Land- und Forstwirtschaftlichen Lehrlings- und Fachausbildungsstellen betreffend Personen, die im Zeitraum vom 1. Oktober des Vorjahres bis 30. September des Übermittlungsjahres eine Lehrabschlussprüfung, Facharbeiterprüfung, Meisterprüfung oder Befähigungsprüfung und Module dieser Prüfungen, „Lehre mit Matura“, eine verlängerte Lehre sowie Teilqualifikationen erfolgreich absolviert haben,
-- 2. die Bundesministerin oder der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz betreffend Personen, die im Zeitraum vom 1. Oktober des Vorjahres bis 30. September des Übermittlungsjahres eine Diplomprüfung im kardiotechnischen Dienst erfolgreich absolviert haben,
+- 2. die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz betreffend Personen, die im Zeitraum vom 1. Oktober des Vorjahres bis 30. September des Übermittlungsjahres eine Diplomprüfung im kardiotechnischen Dienst erfolgreich absolviert haben,
 - 3. die gemäß dem Bundesgesetz über die höhere berufliche Bildung – HBB-Gesetz, BGBl. I Nr. 7/2024, eingerichteten Validierungs- und Prüfungsstellen betreffend Personen, die im Zeitraum vom 1. Oktober des Vorjahres bis 30. September des Übermittlungsjahres eine Qualifikation gemäß dem HBB-Gesetz erworben haben,
 bis zum 1. Dezember jedes Kalenderjahres der Bundesanstalt „Statistik Österreich“ gemäß § 10 Abs. 2 des Bundesstatistikgesetzes 2000 zu übermitteln.
 (3) Zur Ergänzung des Bildungsstandregisters mit Ausbildungen, die nicht bei einer Bildungseinrichtung gemäß § 2 Z 1 bis 5 absolviert worden sind, sind der Bundesanstalt „Statistik Österreich“ bis zum 1. Dezember jedes Kalenderjahres gemäß § 10 Abs. 2 des Bundesstatistikgesetzes 2000 verknüpft mit dem bPK-AS in verschlüsselter Form zu übermitteln:
@@ -618,7 +662,7 @@ der Gemeldeten gemäß § 10 Abs. 2 des Bundesstatistikgesetzes 2000 an die Bund
 (4) Entsprechend Art. 89 Abs. 2 DSGVO in Verbindung mit § 15 Abs. 1 des Bundesstatistikgesetzes 2000 finden die Art. 15, 16, 18 und 21 DSGVO auf mit bPK-AS pseudonymisierte Daten insofern keine Anwendung, als dadurch die Verarbeitung der Daten für statistische Zwecke erheblich beeinträchtigt oder unmöglich gemacht würde.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40230960","since":"2021-01-08"} -->
+<!-- {"label":"§ 21","id":"NOR40271203","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **7. Abschnitt**
 **Übergangs- und Schlussbestimmungen**
@@ -669,13 +713,13 @@ Anm. 1: gemäß BGBl. II Nr. 83/2026: 7.4.2026)
 (3) Verordnungen, die aufgrund § 4, § 5 Abs. 3, § 6 Abs. 2, § 7 Abs. 2, § 7a Abs. 11, § 7c Abs. 7 sowie § 8 Abs. 1 und 2 des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002, erlassen wurden, gelten solange als Bundesgesetze weiter, bis die ihren Gegenstand regelnden Verordnungen aufgrund dieses Bundesgesetzes in Kraft treten, längstens jedoch bis 31. August 2021.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40230963","since":"2021-01-08"} -->
+<!-- {"label":"§ 24","id":"NOR40269785","since":"2025-09-01","amended_by":"BGBl. I Nr. 28/2025"} -->
 
 **Übergangsbestimmungen hinsichtlich des 1. bis 3. Abschnittes**
 § 24. (1) Die Bestimmungen zu den Datenübermittlungen gemäß Z 1.3, 1.4, 1.5, und 1.6 der Anlage 7 sind durch Fachhochschulen und Fachhochschul-Studiengänge mit der Maßgabe anzuwenden, dass die Fachhochschulen und Fachhochschul-Studiengänge auch in diesen Bereichen in den Datenverbund der Universitäten und Hochschulen integriert sind und die technischen Voraussetzungen für den Austausch der Daten vorliegen.
 (2) § 6 sowie die Anlage 4 sind bis Ende des Schuljahres 2021/22 nur nach Maßgabe der technischen Möglichkeiten anzuwenden; anderenfalls finden § 7c sowie die Anlage 4 des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002, Anwendung.
 (3) Es sind ab dem Schuljahr 2023/24, unbeschadet des § 3 Abs. 2 Z 1 und des § 5 Abs. 1 Z 4, das jeweils im Bereich zu verwendende bPK oder ein entsprechendes Ersatzkennzeichen und die für die Erfüllung gesetzlicher Verpflichtungen erforderlichen bPK anderer Bereiche in verschlüsselter Form ausschließlich zu verarbeiten. Sind die technischen Voraussetzungen bereits zu einem früheren Zeitpunkt gegeben, ist das jeweils im Bereich zu verwendende bPK oder ein entsprechendes Ersatzkennzeichen ab diesem Zeitpunkt zu verarbeiten. Anderenfalls kann die zuständige Bundesministerin oder der zuständige Bundesminister durch Verordnung für den 2. Abschnitt einen bis zu zwei Jahre späteren Zeitpunkt für die Umstellung von Sozialversicherungsnummern bzw. Ersatzkennzeichen auf bPK festlegen.
-(4) Es ist ab dem Studienjahr 2023/24 ausschließlich das jeweils im Bereich zu verwendende bPK oder ein entsprechendes Ersatzkennzeichen zu verarbeiten. Sind die technischen Voraussetzungen bereits zu einem früheren Zeitpunkt gegeben, ist das jeweils im Bereich zu verwendende bPK oder ein entsprechendes Ersatzkennzeichen ab diesem Zeitpunkt zu verarbeiten. Anderenfalls kann die zuständige Bundesministerin oder der zuständige Bundesminister durch Verordnung für den 3. Abschnitt einen bis zu zwei Jahre späteren Zeitpunkt für die Umstellung von Sozialversicherungsnummern bzw. Ersatzkennzeichen auf bPK festlegen. Die Leiterinnen und Leiter einer postsekundären Bildungseinrichtung gemäß § 2 Z 4 haben die Sozialversicherungsnummern bzw. Ersatzkennzeichen von Studierenden zusätzlich zu den in § 9 genannten Daten zu verarbeiten.
+(4) Es ist ab dem Studienjahr 2023/24 ausschließlich das jeweils im Bereich zu verwendende bPK oder ein entsprechendes Ersatzkennzeichen zu verarbeiten. Sind die technischen Voraussetzungen bereits zu einem früheren Zeitpunkt gegeben, ist das jeweils im Bereich zu verwendende bPK oder ein entsprechendes Ersatzkennzeichen ab diesem Zeitpunkt zu verarbeiten. Anderenfalls kann die zuständige Bundesministerin oder der zuständige Bundesminister durch Verordnung für den 3. Abschnitt einen bis zu zwei Jahre späteren Zeitpunkt für die Umstellung von Sozialversicherungsnummern bzw. Ersatzkennzeichen auf bPK festlegen. Die postsekundären Bildungseinrichtungen gemäß § 2 Z 4 haben die Sozialversicherungsnummern bzw. Ersatzkennzeichen von Studierenden zusätzlich zu den in § 9 genannten Daten zu verarbeiten.
 (5) Sofern die technischen Voraussetzungen gemäß Abs. 3 bis zum Schuljahr 2023/24 nicht gegeben sind und die Schülerin oder der Schüler bzw. die Prüfungskandidatin oder der Prüfungskandidat die Sozialversicherungsnummer hinsichtlich der §§ 8 und 16 der Schulleiterin oder dem Schulleiter bzw. der Leiterin oder dem Leiter eines Erwachsenenbildungsinstituts noch nicht bekannt gegeben hat, ist diese im Rahmen der periodischen Überprüfungen von Lernergebnissen bzw. im Rahmen der abschließenden Prüfungen, Externistenprüfungen, die einer abschließenden Prüfung entsprechen, sowie der Berufsreifeprüfung bzw. von Teilprüfungen von den Schülerinnen und Schülern bzw. Prüfungskandidatinnen und Prüfungskandidaten bekannt zu geben und von der Schulleiterin oder dem Schulleiter bzw. der Leiterin oder dem Leiter einer Bildungseinrichtung gemäß § 2 Z 5 an Stelle der bPK entsprechend der Bestimmung in § 3 Abs. 4 Z 1 und Abs. 5 zu verarbeiten. Falls keine Sozialversicherungsnummer vorhanden ist, ist gemäß § 3 Abs. 4 Z 2, Abs. 6 und 7 vorzugehen.
 (6) Die gemäß § 3 Abs. 6 des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002, bis zu dessen Außerkrafttreten gemäß § 23 für die Zuweisung von Ersatzkennzeichen der Bundesanstalt „Statistik Österreich“ bekanntgegebenen Daten sind zum Zweck der Ersetzung der Identitätsdaten durch bPK bis zu den in Abs. 3 und 4 genannten Zeitpunkten von der Bundesanstalt „Statistik Österreich“ im Wege der Stammzahlenregisterbehörde durch das bPK-AS und das verschlüsselte bPK-SV sowie für die Datensätze gemäß § 9 des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002, bis zu dessen Außerkrafttreten gemäß § 23 zusätzlich durch das verschlüsselte bPK-BF zu ersetzen.
 (7) Die Bundesanstalt „Statistik Österreich“ ist zwecks Überführung und Pseudonymisierung
@@ -694,14 +738,14 @@ berechtigt, die genannten Daten im Wege des Dachverbandes der österreichischen 
 (3) Die zuständige Bundesministerin oder der zuständige Bundesminister kann vorbehaltlich der Bestimmung des § 18 Abs. 2 Z 1 lit. d für die Bildungseinrichtungen gemäß § 2 Z 3 durch Verordnung für den 6. Abschnitt einen bis zu zwei Jahre späteren Zeitpunkt für die Umstellung von Sozialversicherungsnummern bzw. Ersatzkennzeichen auf bPK festlegen. Sofern nicht eine Verordnung für den 6. Abschnitt einen bis zu zwei Jahre späteren Zeitpunkt bestimmt, ist ab dem Schuljahr 2023/24 bzw. dem Studienjahr 2023/24 das jeweils im Bereich zu verwendende bPK und die für die Erfüllung gesetzlicher Verpflichtungen erforderlichen bPK anderer Bereiche in verschlüsselter Form zu verarbeiten. Sind die technischen Voraussetzungen bereits zu früheren Zeitpunkten gegeben, ist das jeweils im Bereich zu verwendende bPK ab diesem Zeitpunkt zu verarbeiten.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40264690","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+<!-- {"label":"§ 26","id":"NOR40269786","since":"2025-09-01","amended_by":"BGBl. I Nr. 28/2025"} -->
 
 **Vollziehung**
 § 26. Mit der Vollziehung dieses Bundesgesetzes ist
-- 1. hinsichtlich der in § 2 Z 1 lit. a, c, e und f sowie Z 4 (mit Ausnahme der Hochschule für Agrar- und Umweltpädagogik Wien) genannten Bildungseinrichtungen die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung,
-- 2. hinsichtlich der in § 2 Z 1 lit. b und d sowie Z 2 genannten Bildungseinrichtungen, der Hochschule für Agrar- und Umweltpädagogik Wien sowie der in § 19 Abs. 2 Z 1 genannten Land- und Forstwirtschaftlichen Lehrlings- und Fachausbildungsstellen die Bundesministerin oder der Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft,
-- 3. hinsichtlich der in § 2 Z 3 genannten Bildungseinrichtungen die Bundesministerin oder der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz,
-- 4. hinsichtlich der in § 19 Abs. 2 Z 1 genannten Prüfungsstellen der Landeskammern der Wirtschaftskammer Österreich und der in § 19 Abs. 2 Z 3 genannten Validierungs- und Prüfungsstellen die Bundesministerin oder der Bundesminister für Arbeit und Wirtschaft,
+- 1. hinsichtlich der in § 2 Z 1 lit. a, c, e, f und Z 4 lit. b (mit Ausnahme der Hochschule für Agrar- und Umweltpädagogik Wien) genannten Bildungseinrichtungen die für das Schulwesen zuständige Bundesministerin bzw. der für das Schulwesen zuständige Bundesminister sowie der in § 2 Z 4 lit. a, c, d, e sowie Z 5 genannten Bildungseinrichtungen die für das Universitäts- und Hochschulwesen zuständige Bundesministerin bzw. der für das Universitäts- und Hochschulwesen zuständige Bundesminister,
+- 2. hinsichtlich der in § 2 Z 1 lit. b und d sowie Z 2 genannten Bildungseinrichtungen, der Hochschule für Agrar- und Umweltpädagogik Wien sowie der in § 19 Abs. 2 Z 1 genannten Land- und Forstwirtschaftlichen Lehrlings- und Fachausbildungsstellen die Bundesministerin oder der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft,
+- 3. hinsichtlich der in § 2 Z 3 genannten Bildungseinrichtungen die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz,
+- 4. hinsichtlich der in § 19 Abs. 2 Z 1 genannten Prüfungsstellen der Landeskammern der Wirtschaftskammer Österreich und der in § 19 Abs. 2 Z 3 genannten Validierungs- und Prüfungsstellen die Bundesministerin oder der Bundesminister für Wirtschaft, Energie und Tourismus,
 - 5. im Übrigen die jeweils zuständige Bundesministerin oder der jeweils zuständige Bundesminister
 betraut.
 
@@ -850,26 +894,27 @@ Die Schulleiterin oder der Schulleiter bzw. die Leiterin oder der Leiter eines E
 - 15. den Erfolg in standardisierten Prüfungsgebieten im Rahmen der abschließenden Prüfungen, Externistenprüfungen, die einer abschließenden Prüfung entsprechen, sowie der Berufsreifeprüfung auf Aufgabenebene und unter Angabe der Prüfungsumgebung.
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40230972","since":"2021-01-08"} -->
+<!-- {"label":"Anl. 7","id":"NOR40269787","since":"2025-09-01","amended_by":"BGBl. I Nr. 28/2025"} -->
 
 **Anlage 7 zu § 10 Abs. 4**
 **Verarbeitung von Daten im Datenverbund der Universitäten und Hochschulen:**
 Die postsekundären Bildungseinrichtungen gemäß § 2 Z 4 lit. a bis c und e haben im Datenverbund der Universitäten und Hochschulen folgende studierenden-, studien- und studienbeitragsbezogene Daten zu verarbeiten:
-- 1. Universitäten und Pädagogische Hochschulen bzw. Fachhochschulen und Fachhochschul-Studiengänge, die an einem gemeinsam eingerichteten Studium beteiligt sind oder bei denen die Vollintegration in den Datenverbund der Universitäten und Hochschulen abgeschlossen und die technischen Voraussetzungen gegeben sind:
+- 1. Universitäten, Pädagogische Hochschulen und Fachhochschulen, die an einem gemeinsam eingerichteten Studium beteiligt sind oder bei denen die Vollintegration in den Datenverbund der Universitäten und Hochschulen abgeschlossen und die technischen Voraussetzungen gegeben sind:
   - 1.1. Einordnungsdaten:
     - a) meldende postsekundäre Bildungseinrichtung,
     - b) Bezugssemester und
     - c) Statistikmarken für die Personen- und Studienzählung;
   - 1.2. Personendaten:
     - a) Matrikelnummer und allfällige weitere bildungseinrichtungsspezifische Personenkennzeichen und
-    - b) Sozialversicherungsnummer (§ 24 Abs. 4)/ Ersatzkennzeichen, bPK-BF/ Ersatzkennzeichen und bPK-AS in verschlüsselter Form,
+    - b) bPKBF / Ersatzkennzeichen und bPKAS in verschlüsselter Form sowie allenfalls die für die Erfüllung gesetzlicher Verpflichtungen erforderlichen bPK anderer Bereiche in verschlüsselter Form gemäß § 9 EGovG,
     - c) Namen (Vor- und Familiennamen),
     - d) akademische Grade,
     - e) Geburtsdatum,
     - f) Staatsangehörigkeit,
     - g) Geschlecht,
-    - h) Anschrift am Heimatort und Zustelladresse und
-    - i) E-Mail-Adresse;
+    - h) Anschrift am Heimatort und Zustelladresse;
+    - i) EMail-Adresse und
+    - j) Lichtbild;
   - 1.3. Studienbeitragsdaten:
     - a) Studienbeitragsstatus,
     - b) Beträge und Valutadatum der Beitragsvorschreibung,
@@ -887,11 +932,11 @@ Die postsekundären Bildungseinrichtungen gemäß § 2 Z 4 lit. a bis c und e ha
     - g) Curriculumversion;
   - 1.5. Studienerfolgsdaten:
     - a) Kennzeichnung des Studiums,
-    - b) Semesterzahl Fach-1,
-    - c) Semesterzahl Fach-2,
+    - b) Semesterzahl Fach1,
+    - c) Semesterzahl Fach2,
     - d) Semesterstunden abgelegter Prüfungen,
     - e) Semesterstunden positiv beurteilter Prüfungen,
-    - f) erlangte ECTS-Anrechnungspunkte und
+    - f) erlangte ECTSAnrechnungspunkte und
     - g) Art und Datum von erfolgreich abgelegten Prüfungen, die ein Studium oder einen Studienabschnitt eines Diplomstudiums oder eines Studienganges gemäß § 35 Z 1 HG, BGBl. I Nr. 30/2006 idF BGBl. I Nr. 73/2011, abschließen;
   - 1.6. Daten zu Studienberechtigungsprüfungen:
     - a) laufende Nummer des Studienberechtigungsfalles,
@@ -904,21 +949,21 @@ Die postsekundären Bildungseinrichtungen gemäß § 2 Z 4 lit. a bis c und e ha
     - b) Bezugssemester;
   - 2.2. Personendaten:
     - a) Matrikelnummer und allfällige weitere bildungseinrichtungsspezifische Personenkennzeichen,
-    - b) Sozialversicherungsnummer (§ 24 Abs. 4)/ Ersatzkennzeichen, bPK-BF/ Ersatzkennzeichen,
-    - c) bPK-AS in verschlüsselter Form,
+    - b) bPKBF / Ersatzkennzeichen,
+    - c) bPKAS in verschlüsselter Form,
     - d) Namen (Vor- und Familiennamen),
     - e) akademische Grade,
     - f) Geburtsdatum,
     - g) Staatsangehörigkeit,
     - h) Geschlecht,
     - i) Anschrift am Heimatort und Zustelladresse und
-    - j) E-Mail-Adresse;
+    - j) EMail-Adresse;
 - 3. Privathochschulen und Privatuniversitäten, die an einem gemeinsam eingerichteten Studium beteiligt sind:
   - 3.1. Studienbeitragsdaten:
     - a) Studienbeitragsstatus,
     - b) Beträge und Valutadatum der Beitragsvorschreibung,
     - c) Beträge und Valutadatum der allfälligen Nachforderung,
-    - d) Bezahlungsstatus und Ist-Betrag,
+    - d) Bezahlungsstatus und IstBetrag,
     - e) letztes Buchungsdatum und
     - f) Studienbeitragskonto der Privathochschule oder Privatuniversität;
   - 3.2. Studiendaten:
@@ -933,22 +978,22 @@ Die postsekundären Bildungseinrichtungen gemäß § 2 Z 4 lit. a bis c und e ha
     - a) Kennzeichnung des Studiums,
     - b) Semesterstunden abgelegter Prüfungen,
     - c) Semesterstunden positiv beurteilter Prüfungen,
-    - d) erlangte ECTS-Anrechnungspunkte und
+    - d) erlangte ECTSAnrechnungspunkte und
     - e) Art und Datum von erfolgreich abgelegten Prüfungen, die ein Studium oder einen Studienabschnitt eines Diplomstudiums abschließen.
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40230973","since":"2021-01-08"} -->
+<!-- {"label":"Anl. 8","id":"NOR40269788","since":"2025-09-01","amended_by":"BGBl. I Nr. 28/2025"} -->
 
 **Anlage 8 zu § 12 Abs. 2**
 **Verarbeitung von Daten der Gesamtevidenzen der Studierenden:**
-Die Universitäten, Pädagogischen Hochschulen, Fachhochschulen und Fachhochschul-Studiengänge haben laufend aus dem Datenverbund der Universitäten und Hochschulen folgende studierenden-, studien-, studienbeitrags- und studienerfolgsbezogene Daten an die zuständige Bundesministerin oder den zuständigen Bundesminister für die Gesamtevidenzen der Studierenden zu übermitteln:
+Die Universitäten, Pädagogischen Hochschulen und Fachhochschulen haben laufend aus dem Datenverbund der Universitäten und Hochschulen folgende studierenden-, studien-, studienbeitrags- und studienerfolgsbezogene Daten an die jeweils zuständige Bundesministerin oder den jeweils zuständigen Bundesminister für die Gesamtevidenzen der Studierenden zu übermitteln:
 - 1.1. Einordnungsdaten:
   - a) meldende postsekundäre Bildungseinrichtung,
   - b) Bezugssemester und
   - c) Statistikmarken für die Personen- und Studienzählung;
 - 1.2. Personendaten:
   - a) Matrikelnummer und allfällige weitere bildungseinrichtungsspezifische Personenkennzeichen,
-  - b) bPK-BF/Ersatzkennzeichen,
+  - b) bPKBF /Ersatzkennzeichen,
   - c) Geburtsdatum,
   - d) Staatsangehörigkeit,
   - e) Geschlecht,
@@ -965,11 +1010,11 @@ Die Universitäten, Pädagogischen Hochschulen, Fachhochschulen und Fachhochschu
   - f) Art der internationalen Mobilität und Gastland des Auslandsaufenthaltes;
 - 1.5. Studienerfolgsdaten (ausgenommen Fachhochschulen und Fachhochschul-Studiengänge):
   - a) Kennzeichnung des Studiums,
-  - b) Semesterzahl Fach-1,
-  - c) Semesterzahl Fach-2,
+  - b) Semesterzahl Fach1,
+  - c) Semesterzahl Fach2,
   - d) Semesterstunden abgelegter Prüfungen,
   - e) Semesterstunden positiv beurteilter Prüfungen,
-  - f) erlangte ECTS-Anrechnungspunkte und
+  - f) erlangte ECTSAnrechnungspunkte und
   - g) Art und Datum von erfolgreich abgelegten Prüfungen, die ein Studium oder einen Studienabschnitt eines Diplomstudiums oder eines Studienganges gemäß § 35 Z 1 des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006 idF BGBl. I Nr. 73/2011, abschließen;
 - 1.6. Daten zu Studienberechtigungsprüfungen:
   - a) laufende Nummer des Studienberechtigungsfalles,
