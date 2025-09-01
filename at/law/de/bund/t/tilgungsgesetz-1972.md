@@ -60,10 +60,10 @@ wenn er zu einer mehr als dreijährigen Freiheitsstrafe verurteilt oder seine Un
 (5) Verurteilungen, die zueinander im Verhältnis des § 265 der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631, stehen, gelten für die Tilgung nicht als gesonderte Verurteilungen. Die Tilgungsfrist ist unter Zugrundelegung der Summe der verhängten Strafen nach § 3 zu bestimmen. Das gleiche gilt für Verurteilungen, die wegen derselben Tat im Inland und im Ausland erfolgt sind.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40105171","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 4a","id":"NOR40269733","since":"2025-09-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Tilgung von Verurteilungen wegen Sexualstraftaten**
-§ 4a. (1) Im Fall einer Verurteilung wegen einer strafbaren Handlung nach den §§ 201, 202, 205, 206, 207, 207a oder 207b StGB zu einer unbedingten Freiheitsstrafe oder im Fall einer Anordnung einer Unterbringung gemäß § 21 Abs. 1 StGB wegen einer solchen Tat verlängert sich die Tilgungsfrist (§ 3) um das Einfache.
+§ 4a. (1) Im Fall einer Verurteilung wegen einer strafbaren Handlung nach den §§ 201, 202, 205, 205a, 206, 207, 207a oder 207b StGB zu einer unbedingten Freiheitsstrafe oder im Fall einer Anordnung einer Unterbringung gemäß § 21 Abs. 1 StGB wegen einer solchen Tat verlängert sich die Tilgungsfrist (§ 3) um das Einfache.
 (2) Im Fall einer Verurteilung wegen einer sonstigen im 10. Abschnitt des Besonderen Teils des StGB bezeichneten strafbaren Handlung zu einer unbedingten Freiheitsstrafe oder im Fall einer Anordnung einer Unterbringung gemäß § 21 Abs. 1 StGB wegen einer solchen Tat verlängert sich die Tilgungsfrist (§ 3) um die Hälfte.
 (3) Das erkennende Gericht hat auf Antrag des Verurteilten zu prüfen, ob unter Berücksichtigung der gesamten Umstände, insbesondere der Persönlichkeit des Täters und seiner Entwicklung die Verlängerung der Tilgung gemäß Abs. 1 oder 2 zu beenden ist. Ein solcher Antrag ist frühestens nach Ablauf der Tilgungsfrist nach § 3 zulässig. Wird der Antrag abgewiesen, so ist eine erneute Antragstellung erst nach Ablauf von fünf Jahren ab Rechtskraft der Entscheidung zulässig.
 
