@@ -56,6 +56,11 @@ Auf Grund des § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, 
 Die in der Anlage unter Abschnitt VI wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekanntgemacht.
 
 ## Anl. 1/PTS
-<!-- {"label":"Anl. 1/PTS","id":"NOR40266103","since":"2024-11-01","amended_by":"BGBl. II Nr. 298/2024"} -->
+<!-- {"label":"Anl. 1/PTS","id":"NOR40271474","since":"2025-09-01","amended_by":"BGBl. II Nr. 178/2025"} -->
 
 **Anlage 1/PTS**
+
+## Anl. 2/BVJ
+<!-- {"label":"Anl. 2/BVJ","id":"NOR40266104","since":"2025-09-01","amended_by":"BGBl. II Nr. 298/2024"} -->
+
+**Anlage 2/BVJ**
