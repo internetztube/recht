@@ -2256,7 +2256,7 @@ Stellt der Abschlussprüfer sonstige Mängel, nicht besorgniserregende Veränder
 § 156. Sind Master-OGAW und/oder Feeder-OGAW in Österreich bewilligt, so hat die FMA den Feeder-OGAW unmittelbar über jede Entscheidung, Maßnahme, Feststellung von Zuwiderhandlungen gegen die Bestimmungen des 3. Hauptstückes 5. Abschnitt sowie alle gemäß § 154 Abs. 1 und 4 mitgeteilten Informationen, die den Master-OGAW oder seine Verwaltungsgesellschaft, seine Verwahrstelle oder seinen Abschlussprüfer betreffen, zu unterrichten und gegebenenfalls eine entsprechende Information der weiteren Anteilinhaber des Master-OGAW sicherzustellen.
 
 ## § 157
-<!-- {"label":"§ 157","id":"NOR40189995","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 157","id":"NOR40270799","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **2. Abschnitt**
 **Europäische und Internationale Zusammenarbeit**
@@ -2283,7 +2283,7 @@ zusammenarbeiten, wenn dies zur Wahrnehmung von in den Richtlinien 2009/65/EG, 2
 - 5. der Europäischen Bankenaufsichtsbehörde – EBA (Verordnung (EU) Nr. 1093/2010 vom 24. November 2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/78/EG der Kommission – ABl. Nr. L 331 vom 15.12.2010, S. 12),
 - 6. der Europäischen Versicherungsaufsichtsbehörde – EIOPA (Verordnung (EU) Nr. 1094/2010 vom 24. November 2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/79/EG der Kommission – ABl. Nr. L 331 vom 15.12.2010, S. 48); oder
 - 7. dem ESRB.
-Das Amtsgeheimnis, die Abs. 2 bis 4 sowie § 145 Abs. 3 und 5 stehen dieser Weiterleitung von Informationen oder einer Weiterleitung durch die Behörden oder Stellen gemäß Z 1 bis 7 an die zuständigen Behörden oder an die mit der Verwaltung von Anlegerentschädigungssystemen betrauten Stellen, die diese Informationen zur Erfüllung ihrer Aufgaben gemäß der Richtlinie 2009/65/EG benötigen, nicht entgegen, sofern diese Behörden oder Stellen dem Berufsgeheimnis im Sinne von Art. 102 der Richtlinie 2009/65/EG unterliegen.
+Die Abs. 2 bis 4 und § 145 Abs. 3 und 5 stehen dieser Weiterleitung von Informationen oder einer Weiterleitung durch die Behörden oder Stellen gemäß Z 1 bis 7 an die zuständigen Behörden oder an die mit der Verwaltung von Anlegerentschädigungssystemen betrauten Stellen, die diese Informationen zur Erfüllung ihrer Aufgaben gemäß der Richtlinie 2009/65/EG benötigen, nicht entgegen, sofern diese Behörden oder Stellen dem Berufsgeheimnis im Sinne von Art. 102 der Richtlinie 2009/65/EG unterliegen.
 (7) Die FMA hat jede Entscheidung über die Entziehung der Bewilligung gemäß § 50 und jede andere gegen einen OGAW getroffene schwerwiegende Maßnahme gemäß § 148 oder jede ihm auferlegte Maßnahme zur Aussetzung der Ausgabe, des Rückkaufs oder der Rücknahme seiner Anteile den zuständigen Behörden der Aufnahmemitgliedstaaten des OGAW und, wenn die Verwaltungsgesellschaft eines OGAW in einem anderen Mitgliedstaat niedergelassen ist, den zuständigen Behörden des Herkunftmitgliedstaates der Verwaltungsgesellschaft unverzüglich mitzuteilen.
 
 ## § 158
