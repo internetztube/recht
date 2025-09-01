@@ -463,11 +463,11 @@ In seinen Aufgabenbereich fallen folgende Angelegenheiten:
 (3) Die Organe und Mitarbeiter des Arbeitsmarktservice sind berechtigt, die zuständigen Behörden zu verständigen, wenn sie im Rahmen ihrer Tätigkeit zu dem begründeten Verdacht gelangen, daß eine Übertretung arbeitsrechtlicher, sozialversicherungsrechtlicher, gewerberechtlicher oder steuerrechtlicher Vorschriften vorliegt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12108626","since":"1994-07-01"} -->
+<!-- {"label":"§ 27","id":"NOR40271191","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Verschwiegenheitspflicht**
-§ 27. (1) Die Organe des Arbeitsmarktservice sind, soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen aus ihrer amtlichen Tätigkeit bekanntgewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, der umfassenden Landesverteidigung, der auswärtigen Beziehungen, im wirtschaftlichen Interesse des Arbeitsmarktservice, zur Vorbereitung einer Entscheidung oder im überwiegenden Interesse der Parteien geboten ist. Von dieser Verpflichtung hat der zuständige Vorgesetzte auf Verlangen eines Gerichtes oder einer Verwaltungsbehörde zu entbinden, wenn dies im Interesse der Rechtspflege oder im sonstigen öffentlichen Interesse liegt.
-(2) Die Verpflichtung zur Verschwiegenheit gemäß Abs. 1 gilt auch nach dem Ausscheiden aus der Funktion und nach Beendigung des Dienstverhältnisses. Die Verpflichtung zur Verschwiegenheit gemäß Abs. 1 gilt auch für Personen, die einem Ausschuß des Verwaltungsrates, des Landesdirektoriums oder des Regionalbeirates angehören.
+**Geheimhaltungspflicht**
+§ 27. (1) Die Organe des Arbeitsmarktservice sind über alle ihnen in Ausübung des Dienstes oder mit Beziehung auf ihre Stellung bekannt gewordenen Angelegenheiten zur Geheimhaltung verpflichtet, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist.
+(2) Die Verpflichtung zur Geheimhaltung gemäß Abs. 1 gilt auch nach dem Ausscheiden aus der Funktion und nach Beendigung des Dienstverhältnisses. Die Verpflichtung zur Geheimhaltung gemäß Abs. 1 gilt auch für Personen, die einem Ausschuss des Verwaltungsrates, des Landesdirektoriums oder des Regionalbeirates angehören.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12108627","since":"1994-07-01"} -->

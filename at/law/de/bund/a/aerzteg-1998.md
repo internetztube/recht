@@ -2058,10 +2058,11 @@ Näheres, insbesondere über die Wahl der Mitglieder, hat die Satzung zu bestimm
 § 88. Der Präsident sowie die Vizepräsidenten und Kurienobmänner haben nach ihrer Wahl in die Hand des Landeshauptmannes, die übrigen Kammerräte in die Hand des Präsidenten das Gelöbnis auf Einhaltung der Gesetze und getreue Erfüllung der Obliegenheiten abzulegen.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40022913","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 89","id":"NOR40271132","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Verschwiegenheitspflicht**
-§ 89. Die Organe und Referenten sowie das gesamte Personal der Ärztekammer sind, soweit sie nicht schon nach anderen gesetzlichen Vorschriften zur Verschwiegenheit verpflichtet sind, zur Verschwiegenheit über alle ihnen aus ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse der Kammer, einer Gebietskörperschaft oder der Parteien geboten ist; dies gilt insbesondere für Schriftstücke, die für vertraulich erklärt wurden. Von dieser Verpflichtung hat die Aufsichtsbehörde auf Verlangen eines Gerichtes oder einer Verwaltungsbehörde den zur Verschwiegenheit Verpflichteten zu entbinden, wenn dies im Interesse der Rechtspflege oder im sonstigen öffentlichen Interesse liegt. Eine Entbindung kann auch auf Verlangen des zur Verschwiegenheit Verpflichteten erfolgen, wenn sich aus der Ladung erkennen lässt, dass der Gegenstand der Aussage vor Gericht oder einer Verwaltungsbehörde der Verschwiegenheitspflicht unterliegen könnte und die Entbindung im Interesse der Rechtspflege oder im sonstigen öffentlichen Interesse liegt.
+**Geheimhaltungspflicht**
+§ 89. (1) Die Funktionärinnen/Funktionäre, Referentinnen/Referenten und das Personal der Ärztekammer sind, soweit sie nicht schon nach anderen gesetzlichen Bestimmungen zur Geheimhaltung verpflichtet sind, zur Geheimhaltung über alle ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Informationen verpflichtet, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist.
+(2) Von dieser Verpflichtung hat sie die Aufsichtsbehörde auf Verlangen eines Gerichtes oder einer Verwaltungsbehörde oder sofern sich aus der Ladung erkennen lässt, dass der Gegenstand der Aussage vor Gericht oder einer Verwaltungsbehörde der Geheimhaltungspflicht unterliegen könnte, auf Verlangen der/des Betroffenen zu entbinden, wenn dies im Interesse der Rechtspflege oder im sonstigen öffentlichen Interesse liegt.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR40114451","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
@@ -2712,7 +2713,7 @@ Da es keinen Absatz 5 gibt, konnte diese Anweisung nicht eingearbeitet werden.)
 - 5. die Deckung der Kosten.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR40163052","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
+<!-- {"label":"§ 130","id":"NOR40271133","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Kammeramt**
 § 130. (1) Das Kammeramt wird geleitet durch einen Kammeramtsdirektor, der dem Präsidenten gegenüber weisungsgebunden ist. Der Kammeramtsdirektor führt die Dienstaufsicht und ist fachlich und dienstlich Vorgesetzter der Kammerangestellten. Er ist verantwortlich für die innere Organisation des Kammeramtes und hat dabei auf eine möglichst effiziente und sparsame Erfüllung der Aufgaben des Kammeramtes hinzuwirken. Die Bestellung eines zweiten gleichrangigen Kammeramtsdirektors ist zulässig. Wenn ein zweiter Kammeramtsdirektor bestellt wird, hat zumindest ein Kammeramtsdirektor rechtskundig zu sein.
@@ -2727,7 +2728,7 @@ Da es keinen Absatz 5 gibt, konnte diese Anweisung nicht eingearbeitet werden.)
 - 2. 10% für jenen Teil dieser Leistung, der über 150% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 200% der monatlichen Höchstbeitragsgrundlage beträgt,
 - 3. 20% für jenen Teil dieser Leistung, der über 200% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 300% der monatlichen Höchstbeitragsgrundlage beträgt und
 - 4. 25% für jenen Teil dieser Leistung, der über 300% der monatlichen Höchstbeitragsgrundlage liegt.
-(4) § 89 über die Verschwiegenheitspflicht ist auf die Organe, Referenten und das Personal der Österreichischen Ärztekammer mit der Maßgabe anzuwenden, daß im gegebenen Fall der Bundesminister für Arbeit, Gesundheit und Soziales von einer solchen Verpflichtung zu entbinden hat.
+(4) § 89 gilt.
 
 ## § 131
 <!-- {"label":"§ 131","id":"NOR40022952","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
@@ -3257,13 +3258,13 @@ und die Österreichische Ärztekammer im Rahmen der gesetzlichen Möglichkeiten 
 § 198. Die Ausführungsgesetze zu § 196 sind binnen sechs Monaten zu erlassen (Art. 15 Abs. 6 B-VG).
 
 ## § 199
-<!-- {"label":"§ 199","id":"NOR40243891","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
+<!-- {"label":"§ 199","id":"NOR40271134","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **6. Hauptstück**
 **Strafbestimmungen**
 § 199. (1) Wer eine in den §§ 2 Abs. 2 und 3 umschriebene Tätigkeit ausübt, ohne hiezu nach diesem Bundesgesetz oder nach anderen gesetzlichen Vorschriften berechtigt zu sein, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 630 Euro zu bestrafen. Der Versuch ist strafbar.
 (2) Sofern aus der Tat (Abs. 1) eine schwer wiegende Gefahr für Leib, Leben oder Gesundheit einer Person entstanden ist oder der Täter bereits zweimal wegen unbefugter ärztlicher Tätigkeit bestraft worden ist, ist der Täter mit Geldstrafe bis zu 21 800 Euro zu bestrafen.
-(3) Wer den im § 5a Abs. 1b Z 1 und 2 § 7 Abs. 3, § 8 Abs. 2, § 12 Abs. 3, § 12a Abs. 4, § 15 Abs. 1 zweiter Satz, § 15 Abs. 5, § 27 Abs. 2, § 29 Abs. 1, § 31 Abs. 3, § 32 Abs. 3, § 35 Abs. 7, § 36, § 37 Abs. 1 oder 8, § 43 Abs. 2, 3, 4 oder 6, § 45 Abs. 3 oder 4, § 46, § 47 Abs. 1, § 48, § 49, § 49a Abs. 1, § 50 Abs. 1 oder 3, § 50a, § 50b, § 51, § 52 Abs. 2, § 53 Abs. 1 bis 3, § 54 Abs. 1, § 55, § 56 Abs. 1, § 57 Abs. 1, § 63, § 89 oder § 194 erster Satz enthaltenen Anordnungen oder Verboten zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2 180 Euro zu bestrafen. Der Versuch ist strafbar.
+(3) Wer den im § 5a Abs. 1b Z 1 und 2 § 7 Abs. 3, § 8 Abs. 2, § 12 Abs. 3, § 12a Abs. 4, § 15 Abs. 1 zweiter Satz, § 15 Abs. 5, § 27 Abs. 2, § 29 Abs. 1, § 31 Abs. 3, § 32 Abs. 3, § 35 Abs. 7, § 36, § 37 Abs. 1 oder 8, § 43 Abs. 2, 3, 4 oder 6, § 45 Abs. 3 oder 4, § 46, § 47 Abs. 1, § 48, § 49, § 49a Abs. 1, § 50 Abs. 1 oder 3, § 50a, § 50b, § 51, § 52 Abs. 2, § 53 Abs. 1 bis 3, § 54 Abs. 1, § 55, § 56 Abs. 1, § 57 Abs. 1, § 63, § 89 Abs. 1, § 130 Abs. 4 oder § 194 erster Satz enthaltenen Anordnungen oder Verboten zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2 180 Euro zu bestrafen. Der Versuch ist strafbar.
 (4) Wer den Anordnungen zuwiderhandelt, die in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2 180 Euro zu bestrafen. Der Versuch ist strafbar.
 
 ## § 200
