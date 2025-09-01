@@ -136,11 +136,11 @@ Der vollständige Wortlaut des Entwurfs in deutscher Sprache ist anzuschließen.
 (4) In bezug auf technische Vorschriften gemäß § 1 Abs. 2 Z 3 können sich ausführliche Stellungnahmen oder Bemerkungen nur auf diejenigen Aspekte der Maßnahme beziehen, die möglicherweise ein Handelshemmnis oder, sofern es sich um Vorschriften betreffend Dienste handelt, ein Hindernis für den freien Dienstleistungsverkehr oder die Niederlassungsfreiheit von Betreibern darstellen, nicht aber auf den steuerlichen oder finanziellen Aspekt der Maßnahme. Eine ausführliche Stellungnahme zu einem Entwurf für eine Vorschrift betreffend Dienste darf überdies nicht die kulturpolitischen Maßnahmen, insbesondere im Bereich der audiovisuellen Medien, berühren, die gegebenenfalls von den Mitgliedstaaten im Einklang mit dem Gemeinschaftsrecht unter Berücksichtigung ihrer sprachlichen Vielfalt, der nationalen und regionalen Besonderheiten sowie ihres Kulturerbes getroffen werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12159462","since":"1999-08-20"} -->
+<!-- {"label":"§ 8","id":"NOR40271398","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Vertraulichkeit**
 § 8. (1) Die auf Grund dieses Bundesgesetzes den zuständigen Stellen zugekommenen Informationen sind vertraulich zu behandeln, wenn dies vom jeweiligen Mitgliedstaat in seiner Notifikation beantragt wurde.
-(2) Sofern von der zuständigen Stelle Sachverständige herangezogen werden, dürfen diese Amtsgeheimnisse, die ihnen in dieser Eigenschaft anvertraut wurden oder zugänglich geworden sind, während der Dauer ihrer Bestellung und auch nach Erlöschen ihrer Funktion nicht offenbaren oder verwerten. Sie sind, soweit sie nicht auf Grund ihrer Zugehörigkeit zu einer öffentlichen Dienststelle der Amtsverschwiegenheit unterliegen, vom jeweils zuständigen Bundesminister auf die gewissenhafte Erfüllung ihrer Obliegenheiten zu verpflichten.
+(2) Sofern von der zuständigen Stelle Sachverständige herangezogen werden, ist auf diese § 46 des Beamten-Dienstrechtsgesetzes 1979 – BDG 1979, BGBl. Nr. 333/1979, in der jeweils geltenden Fassung, sinngemäß anzuwenden. Sie sind vom jeweils zuständigen Bundesminister auf die gewissenhafte Erfüllung ihrer Obliegenheiten zu verpflichten.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12159463","since":"1999-08-20"} -->
