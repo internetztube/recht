@@ -1007,10 +1007,10 @@ Sie haben darüber der bzw. dem Betroffenen sofort eine Bescheinigung auszustell
 § 83. In Bezug auf den automationsunterstützten Datenverkehr ist § 80 AMG anzuwenden.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40258845","since":"2024-01-01"} -->
+<!-- {"label":"§ 84","id":"NOR40271105","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Verschwiegenheitspflicht und Transparenz**
-§ 84. Alle mit Aufgaben im Rahmen der Vollziehung des II. Hauptstückes dieses Bundesgesetzes betrauten Personen sind, soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen ausschließlich aus dieser Tätigkeit bekannt gewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse einer Gebietskörperschaft oder der Parteien geboten ist. Im Hinblick auf Unabhängigkeit und Transparenz gilt § 82a AMG sinngemäß.
+**Geheimhaltungspflicht und Transparenz**
+§ 84. Alle mit Aufgaben im Rahmen der Vollziehung des II. Hauptstücks betrauten Personen sind, soweit gesetzlich nicht anderes bestimmt ist, zur Geheimhaltung über alle ihnen ausschließlich aus dieser Tätigkeit bekannt gewordenen Tatsachen verpflichtet. Im Hinblick auf Unabhängigkeit und Transparenz gilt § 82a AMG sinngemäß.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40258846","since":"2024-01-01"} -->
