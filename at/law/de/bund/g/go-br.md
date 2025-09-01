@@ -751,7 +751,7 @@ Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründe
 (8) Über nicht öffentliche Verhandlungen ist ein gesondertes Amtliches Protokoll zu verfassen, welches noch unter Ausschluß der Öffentlichkeit zu verlesen ist. Wird keine Einwendung erhoben, gilt das Protokoll als genehmigt. Über allfällige Einwendungen hat der Präsident ohne Debatte zu entscheiden. Ob und inwieweit dieses Protokoll veröffentlicht wird, hängt von dem noch während des Ausschlusses der Öffentlichkeit zu fassenden Beschluß des Bundesrates ab. Erfolgt keine Veröffentlichung, ist das Protokoll unter Verschluß zu halten.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40170467","since":"2015-05-14","amended_by":"BGBl. I Nr. 53/2015"} -->
+<!-- {"label":"§ 65","id":"NOR40271270","since":"2025-09-01","amended_by":"BGBl. I Nr. 51/2025"} -->
 
 **Stenographisches Protokoll und Veröffentlichungen**
 § 65. (1) Über die öffentlichen Sitzungen des Bundesrates werden Stenographische Protokolle verfasst und veröffentlicht. Diese Protokolle haben die Verhandlungen vollständig wiederzugeben. Über nicht öffentliche Verhandlungen wird ein Stenographisches Protokoll nur dann verfasst, wenn der Bundesrat dies beschließt. Ob und inwieweit dieses Protokoll veröffentlicht wird, hängt von dem noch während des Ausschlusses der Öffentlichkeit zu fassenden Beschluss des Bundesrates ab. Erfolgt keine Veröffentlichung, ist das Stenographische Protokoll unter Verschluss dem Amtlichen Protokoll der Sitzung beizugeben.
@@ -761,7 +761,7 @@ Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründe
 (5) In das Stenographische Protokoll sind ferner aufzunehmen: die Besetzung von Ausschussmandaten und die Wahl der Vorsitzenden und Schriftführer der Ausschüsse sowie spätere diesbezügliche Änderungen.
 (6) Bedenken gegen das Stenographische Protokoll sind dem Präsidenten mitzuteilen, der, wenn er sie begründet findet, eine Berichtigung veranlasst.
 (7) Gesetzesbeschlüsse (Beschlüsse) des Nationalrates, Selbständige Anträge von Bundesräten, Vorlagen der Bundesregierung oder ihrer Mitglieder, Berichte von parlamentarischen Delegationen, Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Bundesrates, Selbständige Anträge von Ausschüssen sowie schriftliche Ausschussberichte und Minderheitsberichte sind, sofern nicht nach § 18 Abs. 2 von einer Vervielfältigung und Verteilung abgesehen wird, als Beilagen zu den Stenographischen Protokollen herauszugeben.
-(8) Der Präsident kann verfügen, dass alle oder einzelne den Bundesrat betreffende parlamentarische Dokumente und Materialien sowie sonstige den Bundesrat betreffende Informationen auf den Webseiten des Parlaments veröffentlicht werden.
+(8) Der Präsident kann verfügen, dass alle oder einzelne den Bundesrat betreffende parlamentarische Dokumente und Materialien sowie sonstige den Bundesrat betreffende Informationen auf den Webseiten des Parlaments veröffentlicht werden. Informationen von allgemeinem Interesse sind im Sinne des Art. 30 Abs. 7 B-VG vom Präsidenten auf der Website des Parlaments zu veröffentlichen. Über grundsätzliche Fragen zu diesen Veröffentlichungen hat der Präsident Rücksprache mit den Mitgliedern der Präsidialkonferenz zu halten.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40114868","since":"2010-01-01","amended_by":"BGBl. I Nr. 154/2009"} -->
