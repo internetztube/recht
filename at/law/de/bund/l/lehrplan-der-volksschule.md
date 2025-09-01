@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Für die Volksschule wird der in Anlage A enthaltene Lehrplan (mit Ausnahme der darin im Siebenten Teil wiedergegebenen Lehrpläne für den Religionsunterricht) erlassen.
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR40226200","since":"2020-09-01","amended_by":"BGBl. II Nr. 379/2020"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR40265823","since":"2025-09-01"} -->
 
 § 3. (1) Für Sonderschulen werden (mit Ausnahme der darin wiedergegebenen Lehrpläne für den Religionsunterricht) folgende Lehrpläne erlassen:
 - 1. für die Allgemeine Sonderschule der in Anlage C/1 enthaltene Lehrplan,
@@ -45,18 +45,18 @@ language_status: "official"
 (9) Für Kurse zur Überprüfung des sonderpädagogischen Förderbedarfs gemäß § 25 Abs. 6 des Schulorganisationsgesetzes für Schüler an Volksschulen und Mittelschulen, bezüglich deren ein Verfahren gemäß § 8 des Schulpflichtgesetzes eingeleitet wurde, wird das Stundenausmaß mit zwei Wochenstunden je Kurs festgesetzt. Die Kursdauer darf den Zeitraum von der Antragstellung an die Bildungsdirektion bis zur Entscheidung über die Sonderschulaufnahme, längstens jedoch das Ausmaß von drei Monaten nicht überschreiten
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR40250491","since":"2023-09-01","amended_by":"BGBl. II Nr. 1/2023"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40265825","since":"2025-09-01","amended_by":"BGBl. II Nr. 280/2024"} -->
 
-§ 4. (1) Die Bildungsdirektionen werden gemäß § 6 Abs. 1 des Schulorganisationsgesetzes ermächtigt, im Rahmen der Bestimmungen der in den §§ 1 bis 3 genannten Lehrpläne nach den örtlichen Erfordernissen zusätzliche Lehrplanbestimmungen zu erlassen. Insbesondere haben sie folgende Angelegenheiten zu regeln:
+§ 4. (1) Die Bildungsdirektionen werden gemäß § 6 Abs. 1 des Schulorganisationsgesetzes ermächtigt, im Rahmen der Bestimmungen des Lehrplans der Volksschule nach den örtlichen Erfordernissen zusätzliche Lehrplanbestimmungen zu erlassen. Insbesondere haben sie folgende Angelegenheiten zu regeln:
 - a) Soweit in den Lehrplänen für Schüler mit anderen Erstsprachen als Deutsch hinsichtlich des besonderen Förderunterrichtes, der unverbindlichen Übung „Erstsprachenunterricht“ und des Freigegenstandes „Erstsprachenunterricht“ nur die Mindest- und Höchstzahl des Wochenstundenausmaßes angegeben ist, haben sie das Stundenausmaß im Rahmen der vorgesehenen Grenzen zu bestimmen oder die Bestimmung den Schulforen der betreffenden Schulen zu übertragen;
 - b) für die Oberstufe der Volksschule haben sie nach den örtlichen Gegebenheiten die Bildungs- und Lehraufgabe sowie den Lehrstoff der einzelnen Pflichtgegenstände festzulegen, wobei sie sich am Lehrplan der Mittelschule, Anlage 1 zur Verordnung BGBl. II Nr. 185/2012, in der jeweils geltenden Fassung, zu orientieren haben.
 - c) hinsichtlich der im § 3 Abs. 2 bis 7 genannten Sonderschulen und der im § 3 Abs. 8 genannten Sprachheilkurse haben sie den Lehrstoff der therapeutischen und funktionellen Übungen zu bestimmen und auf die einzelnen Schulstufen aufzuteilen;
 - d) für die Sonderschulen für mehrfach behinderte Kinder haben sie Lehrpläne zu erlassen, wobei die Bestimmungen der nach den Behinderungsarten in Betracht kommenden Sonderschullehrpläne soweit als möglich heranzuziehen sind. Die Gesamtstundenzahl in den einzelnen Schulstufen darf hiebei die höchste in den in Betracht kommenden Sonderschullehrplänen vorgesehene Gesamtstundenzahl nicht überschreiten;
-- e) für Schülerinnen und Schüler mit anderen Erstsprachen als Deutsch haben sie hinsichtlich des besonderen Förderunterrichtes gemäß Anlage A, Fünfter Teil, Z 8 letzter Absatz bzw. gemäß Z 4 und 5 der Bemerkungen zur Stundentafel der Grundstufen I und II sowie gemäß Z 3 und 4 der Bemerkungen zur Stundentafel der Sekundarstufe I der Allgemeinen Sonderschule die allfällige Kürzung der Wochenstundenanzahl in Pflichtgegenständen festzulegen oder die Festlegung den Schulforen der betreffenden Schulen zu übertragen.
+- e) für Schülerinnen und Schüler mit anderen Erstsprachen als Deutsch haben sie hinsichtlich des besonderen Förderunterrichtes gemäß Anlage A, Fünfter Teil, Z 8 letzter Absatz bzw. gemäß Z 4 und 5 der Bemerkungen zur Stundentafel der Grundstufen I und II die allfällige Kürzung der Wochenstundenanzahl in Pflichtgegenständen festzulegen oder die Festlegung den Schulforen der betreffenden Schulen zu übertragen.
 - f) für Klassen, in denen die geringe Schülerzahl es zulässt und begleitende pädagogische und organisatorische Maßnahmen die Qualität des Unterrichts sicher stellen, kann die Gesamtwochenstundenzahl für die Grundschule und für die Oberstufe der Volksschule innerhalb des in der Stundentafel für die einzelnen Schulstufen vorgegebenen schulautonomen Rahmens um höchstens zwei Wochenstunden verringert werden.
 (2) Die Bildungsdirektion für Burgenland kann für die Schüler der Grundschule Kroatisch, Ungarisch und Romanes als unverbindliche Übung im Ausmaß von bis zu drei Wochenstunden vorsehen. Für die Bildungs- und Lehraufgaben sowie für den Lehrstoff gelten die Bestimmungen der in den Anlagen 2 und 3 der Verordnung des Bundesministers für Unterricht BGBl. Nr. 118/1966 enthaltenen Lehrpläne für den Pflichtgegenstand Kroatisch und Ungarisch; die Anforderungen sind jedoch entsprechend zu vermindern.
 (3) Bezüglich der Praxisvolksschulen, die einer Pädagogischen Hochschule zum Zwecke lehrplanmäßig vorgesehener Übungen eingegliedert sind, ist für die im Abs. 1 genannten Maßnahmen die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung zuständig.
-(4) Das Schulforum der Volksschule oder der Sonderschule hat unter Bedachtnahme auf die örtlichen Gegebenheiten für die Grundschule die Wochenstunden im Bereich der Stundentafel der Vorschulstufe festzulegen, wobei auf eine gemeinsame oder getrennte Führung der Schulstufen zu achten ist.
+(4) Das Schulforum der Volksschule hat unter Bedachtnahme auf die örtlichen Gegebenheiten für die Grundschule die Wochenstunden im Bereich der Stundentafel der Vorschulstufe festzulegen, wobei auf eine gemeinsame oder getrennte Führung der Schulstufen zu achten ist.
 (Anm.: Abs. 5 aufgehoben durch BGBl. II Nr. 135/2000)
 
 ## Art. 1 § 5
@@ -133,7 +133,7 @@ language_status: "official"
 Die jeweils im vierten Teil der Anlagen wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiemit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes in der Fassung der Religionsunterrichtsgesetz-Novelle 1962, BGBl. Nr. 243, bekanntgemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40263891","since":"2024-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
+<!-- {"label":"Anl. 1","id":"NOR40271469","since":"2025-09-01","amended_by":"BGBl. II Nr. 178/2025"} -->
 
 **Anlage A**
 **LEHRPLAN DER VOLKSSCHULE**
@@ -10619,8 +10619,3 @@ Die Bildungsdirektionen werden ermächtigt, für einzelne Klassen oder Schulen d
 Dabei ist Sorge zu tragen, dass die erforderliche sozialpädagogische Förderung in ausreichendem Ausmaß gewährleistet ist.
 Zusätzlich zu den Wochenstundenangaben in den Lehrplänen der Volksschule, der Mittelschule, der Allgemeinen Sonderschule oder der Polytechnischen Schule sind für Persönlichkeitsbildung und soziales Lernen vertiefend drei Wochenstunden vorzusehen, die additiv oder integrativ geführt werden können. Dadurch sollen mittels geeigneter Maßnahmen die Selbstwahrnehmung verbessert, Selbstvertrauen und Selbstakzeptanz vermittelt und zweckmäßige, soziale Interessen berücksichtigende Verhaltensweisen und Haltungen gegenüber anderen Personen, Gruppen und Sachen aufgebaut werden.
 In entsprechenden Settings sollen Übungen zur Entfaltung der individuellen Persönlichkeit, zur Erweiterung und zum Aufbau von Kontakt-, Beziehungs- und Gemeinschaftsfähigkeit, zur Übernahme von Selbstverantwortung, zum Abbau von Angst und Aggressivität und zum Erwerb adäquater Konflikt- und Problemlösungskompetenzen angeboten werden.
-
-## Anl. 3/6
-<!-- {"label":"Anl. 3/6","id":"NOR40226713","since":"2020-09-01"} -->
-
-**Anlage C 6**
