@@ -72,7 +72,7 @@ sowie die den gewerberechtlichen Vorschriften unterliegenden Tätigkeiten nicht 
 ist verboten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40264009","since":"2024-09-01"} -->
+<!-- {"label":"§ 4","id":"NOR40264121","since":"2025-09-01"} -->
 
 **1. Abschnitt**
 **Biomedizinische Analytikerin / Biomedizinischer Analytiker**
@@ -96,8 +96,15 @@ ist verboten.
 § 5. (1) Biomedizinische Analytikerinnen / Biomedizinische Analytiker werden vorbehaltlich § 6 nach ärztlicher oder zahnärztlicher Anordnung eigenverantwortlich tätig.
 (2) Biomedizinische Analytikerinnen / Biomedizinische Analytiker sind nach Maßgabe des § 6 Medizinische Assistenzberufe-Gesetz (MABG), BGBl. I Nr. 89/2012, befugt, die Aufsicht über Angehörige der Laborassistenz auszuüben. Im Einzelfall kann die Biomedizinische Analytikerin / der Biomedizinische Analytiker die ihr / ihm angeordnete Tätigkeit an Angehörige der Laborassistenz weiterdelegieren und die Aufsicht über deren Durchführung wahrnehmen.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR40264011","since":"2025-09-01"} -->
+
+§ 6. Die / Der für das Gesundheitswesen zuständige Bundesministerin / Bundesminister kann nach Anhörung des MTDBeirats, der MTDBerufsverbände, der Österreichischen Ärztekammer, der Österreichischen Zahnärztekammer und des Dachverbands der Sozialversicherungsträger im Verordnungswege festlegen,
+- 1. in welchen medizinischen Bereichen Biomedizinische Analytikerinnen / Biomedizinische Analytiker welche Arzneimittel (einschließlich Verabreichungsform) und Medizinprodukte nach ärztlicher oder zahnärztlicher Anordnung weiterverordnen dürfen und
+- 2. in welchen medizinischen Bereichen Biomedizinische Analytikerinnen / Biomedizinische Analytiker welche Arzneimittel (einschließlich Verabreichungsform) und Medizinprodukte ohne ärztliche oder zahnärztliche Anordnung verordnen und verabreichen dürfen.
+
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40264012","since":"2024-09-01"} -->
+<!-- {"label":"§ 7","id":"NOR40264072","since":"2025-09-01"} -->
 
 **2. Abschnitt**
 **Diätologin / Diätologe**
@@ -122,8 +129,15 @@ ist verboten.
 § 8. (1) Diätologinnen / Diätologen werden vorbehaltlich Abs. 2 sowie § 9 nach ärztlicher oder zahnärztlicher Anordnung eigenverantwortlich tätig.
 (2) Im Bereich der Gesundheitsförderung und der Primär- und Sekundärprävention in intra- und extramuralen Settings werden Diätologinnen / Diätologen ohne Anordnung im Rahmen ihres Berufsbilds und Kompetenzbereichs eigenverantwortlich tätig.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR40264014","since":"2025-09-01"} -->
+
+§ 9. Die / Der für das Gesundheitswesen zuständige Bundesministerin / Bundesminister kann nach Anhörung des MTDBeirats, der MTDBerufsverbände, der Österreichischen Ärztekammer, der Österreichischen Zahnärztekammer und des Dachverbands der Sozialversicherungsträger im Verordnungswege festlegen,
+- 1. in welchen medizinischen Bereichen Diätologinnen / Diätologen welche Arzneimittel (einschließlich Verabreichungsform) und Medizinprodukte nach ärztlicher oder zahnärztlicher Anordnung weiterverordnen dürfen und
+- 2. in welchen medizinischen Bereichen Diätologinnen / Diätologen welche Arzneimittel (einschließlich Verabreichungsform) und Medizinprodukte ohne ärztliche oder zahnärztliche Anordnung verordnen und verabreichen dürfen.
+
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40264015","since":"2024-09-01"} -->
+<!-- {"label":"§ 10","id":"NOR40264073","since":"2025-09-01"} -->
 
 **3. Abschnitt**
 **Ergotherapeutin / Ergotherapeut**
@@ -149,8 +163,15 @@ ist verboten.
 § 11. (1) Ergotherapeutinnen / Ergotherapeuten werden vorbehaltlich Abs. 2 sowie § 12 nach ärztlicher Anordnung eigenverantwortlich tätig.
 (2) Im Bereich der Gesundheitsförderung und der Primär- und Sekundärprävention in intra- und extramuralen Settings werden Ergotherapeutinnen / Ergotherapeuten ohne Anordnung im Rahmen ihres Berufsbilds und Kompetenzbereichs eigenverantwortlich tätig.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR40264017","since":"2025-09-01"} -->
+
+§ 12. Die / Der für das Gesundheitswesen zuständige Bundesministerin / Bundesminister kann nach Anhörung des MTDBeirats, der MTDBerufsverbände, der Österreichischen Ärztekammer und des Dachverbands der Sozialversicherungsträger im Verordnungswege festlegen,
+- 1. in welchen medizinischen Bereichen Ergotherapeutinnen / Ergotherapeuten welche Arzneimittel (einschließlich Verabreichungsform) und Medizinprodukte nach ärztlicher oder zahnärztlicher Anordnung weiterverordnen dürfen und
+- 2. in welchen medizinischen Bereichen Ergotherapeutinnen / Ergotherapeuten welche Arzneimittel (einschließlich Verabreichungsform) und Medizinprodukte ohne ärztliche oder zahnärztliche Anordnung verordnen und verabreichen dürfen.
+
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40264018","since":"2024-09-01"} -->
+<!-- {"label":"§ 13","id":"NOR40264074","since":"2025-09-01"} -->
 
 **4. Abschnitt**
 **Logopädin / Logopäde**
@@ -175,8 +196,15 @@ ist verboten.
 § 14. (1) Logopädinnen / Logopäden werden vorbehaltlich Abs. 2 sowie § 15 nach ärztlicher oder zahnärztlicher Anordnung eigenverantwortlich tätig.
 (2) Im Bereich der Gesundheitsförderung und der Primär- und Sekundärprävention in intra- und extramuralen Settings werden Logopädinnen / Logopäden ohne Anordnung im Rahmen ihres Berufsbilds und Kompetenzbereichs eigenverantwortlich tätig.
 
+## § 15
+<!-- {"label":"§ 15","id":"NOR40264020","since":"2025-09-01"} -->
+
+§ 15. Die / Der für das Gesundheitswesen zuständige Bundesministerin / Bundesminister kann nach Anhörung des MTDBeirats, der MTDBerufsverbände, der Österreichischen Ärztekammer, der Österreichischen Zahnärztekammer und des Dachverbands der Sozialversicherungsträger im Verordnungswege festlegen,
+- 1. in welchen medizinischen Bereichen Logopädinnen / Logopäden welche Arzneimittel (einschließlich Verabreichungsform) und Medizinprodukte nach ärztlicher oder zahnärztlicher Anordnung weiterverordnen dürfen und
+- 2. in welchen medizinischen Bereichen Logopädinnen / Logopäden welche Arzneimittel (einschließlich Verabreichungsform) und Medizinprodukte ohne ärztliche oder zahnärztliche Anordnung verordnen und verabreichen dürfen.
+
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40264021","since":"2024-09-01"} -->
+<!-- {"label":"§ 16","id":"NOR40264075","since":"2025-09-01"} -->
 
 **5. Abschnitt**
 **Orthoptistin / Orthoptist**
@@ -200,8 +228,15 @@ ist verboten.
 § 17. (1) Orthoptistinnen / Orthoptisten werden vorbehaltlich Abs. 2 sowie § 18 nach ärztlicher Anordnung eigenverantwortlich tätig.
 (2) Im Bereich der Gesundheitsförderung und der Primär- und Sekundärprävention in intra- und extramuralen Settings werden Orthoptistinnen / Orthoptisten ohne Anordnung im Rahmen ihres Berufsbilds und Kompetenzbereichs eigenverantwortlich tätig.
 
+## § 18
+<!-- {"label":"§ 18","id":"NOR40264023","since":"2025-09-01"} -->
+
+§ 18. Die / Der für das Gesundheitswesen zuständige Bundesministerin / Bundesminister kann nach Anhörung des MTDBeirats, der MTDBerufsverbände, der Österreichischen Ärztekammer und des Dachverbands der Sozialversicherungsträger im Verordnungswege festlegen,
+- 1. in welchen medizinischen Bereichen Orthoptistinnen / Orthoptisten welche Arzneimittel (einschließlich Verabreichungsform) und Medizinprodukte nach ärztlicher oder zahnärztlicher Anordnung weiterverordnen dürfen und
+- 2. in welchen medizinischen Bereichen Orthoptistinnen / Orthoptisten welche Arzneimittel (einschließlich Verabreichungsform) und Medizinprodukte ohne ärztliche oder zahnärztliche Anordnung verordnen und verabreichen dürfen.
+
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40264024","since":"2024-09-01"} -->
+<!-- {"label":"§ 19","id":"NOR40264076","since":"2025-09-01"} -->
 
 **6. Abschnitt**
 **Physiotherapeutin / Physiotherapeut**
@@ -227,8 +262,15 @@ ist verboten.
 (2) Im Bereich der Gesundheitsförderung und der Primär- und Sekundärprävention in intra- und extramuralen Settings werden Physiotherapeutinnen / Physiotherapeuten ohne Anordnung im Rahmen ihres Berufsbilds und Kompetenzbereichs eigenverantwortlich tätig.
 (3) Physiotherapeutinnen / Physiotherapeuten sind nach Maßgabe des § 5 Medizinischer Masseur- und Heilmasseurgesetz (MMHmG), BGBl. I Nr. 169/2002, befugt, die Aufsicht über medizinische Masseurinnen / Masseure auszuüben.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR40264026","since":"2025-09-01"} -->
+
+§ 21. Die / Der für das Gesundheitswesen zuständige Bundesministerin / Bundesminister kann nach Anhörung des MTDBeirats, der MTDBerufsverbände, der Österreichischen Ärztekammer, der Österreichischen Zahnärztekammer und des Dachverbands der Sozialversicherungsträger im Verordnungswege festlegen,
+- 1. in welchen medizinischen Bereichen Physiotherapeutinnen / Physiotherapeuten welche Arzneimittel (einschließlich Verabreichungsform) und Medizinprodukte nach ärztlicher oder zahnärztlicher Anordnung weiterverordnen dürfen und
+- 2. in welchen medizinischen Bereichen Physiotherapeutinnen / Physiotherapeuten welche Arzneimittel (einschließlich Verabreichungsform) und Medizinprodukte ohne ärztliche oder zahnärztliche Anordnung verordnen und verabreichen dürfen.
+
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40264027","since":"2024-09-01"} -->
+<!-- {"label":"§ 22","id":"NOR40264077","since":"2025-09-01"} -->
 
 **7. Abschnitt**
 **Radiologietechnologin / Radiologietechnologe**
@@ -252,6 +294,13 @@ ist verboten.
 **Eigenverantwortung und Zusammenarbeit**
 § 23. (1) Radiologietechnologinnen / Radiologietechnologen werden vorbehaltlich § 24 nach ärztlicher oder zahnärztlicher Anordnung eigenverantwortlich tätig.
 (2) Radiologietechnologinnen / Radiologietechnologen sind nach Maßgabe des § 10 Abs. 1 MABG befugt, die Aufsicht über Angehörige der Röntgenassistenz auszuüben. Im Einzelfall kann die Radiologietechnologin / der Radiologietechnologe die ihr / ihm angeordnete Tätigkeit an Röntgenassisteninnen / Röntgenassistenten weiterdelegieren und die Aufsicht über deren Durchführung wahrnehmen.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40264029","since":"2025-09-01"} -->
+
+§ 24. Die / Der für das Gesundheitswesen zuständige Bundesministerin / Bundesminister kann nach Anhörung des MTDBeirats, der MTDBerufsverbände, der Österreichischen Ärztekammer, der Österreichischen Zahnärztekammer und des Dachverbands der Sozialversicherungsträger im Verordnungswege festlegen,
+- 1. in welchen medizinischen Bereichen Radiologietechnologinnen / Radiologietechnologen welche Arzneimittel (einschließlich Verabreichungsform) und Medizinprodukte nach ärztlicher oder zahnärztlicher Anordnung weiterverordnen dürfen und
+- 2. in welchen medizinischen Bereichen Radiologietechnologinnen / Radiologietechnologen welche Arzneimittel (einschließlich Verabreichungsform) und Medizinprodukte ohne ärztliche oder zahnärztliche Anordnung verordnen und verabreichen dürfen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40264030","since":"2024-09-01"} -->
