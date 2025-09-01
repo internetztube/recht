@@ -227,13 +227,13 @@ Verantwortlicher im Sinne des Art. 4 Z 7 der Datenschutz-Grundverordnung für pe
 (3) Sofern in einem Rechtsakt gemäß § 4 Abs. 1 Z 1 oder Bundesgesetz nichts anderes bestimmt ist, dürfen personenbezogene und unternehmensbezogene Daten nur für Zwecke gemäß § 5 Abs. 2, § 25a Abs. 3, §§ 31, 31a und 31b verwendet werden, es sei denn, der Betroffene hat ausdrücklich einer anderen Verwendung zugestimmt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40202888","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 17","id":"NOR40270902","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Statistikgeheimnis**
 § 17. (1) Personenbezogene und unternehmensbezogene Daten dürfen nur entsprechend § 16 Abs. 3 verarbeitet werden. Sie dürfen insbesondere nicht in der Weise ausgewertet werden, dass das Zutreffen von Merkmalen personenbezogen oder unternehmensbezogen dargestellt wird.
 (2) Die Organe der Bundesstatistik dürfen personenbezogene und unternehmensbezogene Daten an Dritte nur übermitteln, wenn Rechtsakte gemäß § 4 Abs. 1 Z 1 oder bundesgesetzliche Bestimmungen dies vorsehen oder der Betroffene ausdrücklich und unmißverständlich der Übermittlung zugestimmt hat.
 (3) Die mit Aufgaben der Bundesstatistik betrauten Personen sind über alle personenbezogenen und unternehmensbezogenen Daten, die ihnen in Wahrnehmung dieser Tätigkeit, und über alle Tatsachen, die ihnen bei der statistischen Erhebung zur Kenntnis gelangt sind, zur Verschwiegenheit verpflichtet. Bei der Wahrnehmung der Aufgaben der Bundesstatistik sind sie Beamte im Sinne des § 74 des Strafgesetzbuches (StGB), BGBl. Nr. 60/1974.
-(4) Das Statistikgeheimnis gilt als Amtsgeheimnis gemäß § 310 StGB.
+(4) Das Statistikgeheimnis gilt als Pflicht zur Geheimhaltung gemäß § 310 StGB.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12067250","since":"2000-01-01"} -->
@@ -410,11 +410,11 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 (3) Soweit beim Auskunftspflichtigen offensichtlich die technischen Voraussetzungen gegeben sind, sind diesem die Unterlagen zur Auskunftserteilung für statistische Erhebungen vornehmlich auf elektronischem Wege zu übermitteln.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12067261","since":"2000-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR40270903","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Besondere Informations- und Beratungstätigkeit**
 § 29. (1) Die Bundesanstalt hat, sofern ein Rechtsakt gemäß § 4 Abs. 1 Z 1, eine Vereinbarung gemäß Art. 15a B-VG oder ein Bundesgesetz nichts anderes bestimmt, für folgende Informations- und Beratungstätigkeiten die Entrichtung einer angemessenen Vergütung vertraglich zu vereinbaren:
-- 1. für Auskunftserteilungen in Angelegenheiten der Bundesstatistik, die über die Auskunftspflicht nach dem Auskunftspflichtgesetz, BGBl. Nr. 287/1987, hinausgehen und
+- 1. für die Erteilung von Informationen in Angelegenheiten der Bundesstatistik, die über die Verpflichtungen nach dem Informationsfreiheitsgesetz – IFG, BGBl. I Nr. 5/2024, hinausgehen, und
 - 2. für fachliche Beratungsleistungen in Angelegenheiten der Bundesstatistik, für besondere statistische Auswertungen und für die Zurverfügungstellung von statistischen Daten.
 (2) Die Bundesanstalt hat auf eine adäquate Verwendung und Interpretation von veröffentlichten Statistiken hinzuwirken.
 (3) Die Bundesanstalt ist verpflichtet,
