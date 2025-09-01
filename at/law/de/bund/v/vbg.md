@@ -212,7 +212,7 @@ eingegangen wurde, gilt eine befristete Fortsetzung des Dienstverhältnisses nic
 - 2. wenn und solange hinreichende Gründe für die Annahme vorliegen, die Strafbarkeit der Tat werde binnen kurzem durch schadenbereinigende Maßnahmen entfallen.
 
 ## § 5c
-<!-- {"label":"§ 5c","id":"NOR40249696","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 5c","id":"NOR40270965","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Telearbeit**
 § 5c. (1) Soweit nicht dienstliche oder sonstige öffentliche Interessen entgegenstehen, kann mit einer oder einem Vertragsbediensteten als Telearbeit vereinbart werden, dass sie oder er regelmäßig bestimmte dienstliche Aufgaben in der Wohnung (Homeoffice) oder einer von ihr oder ihm selbst gewählten, nicht zu ihrer oder seiner Dienststelle gehörigen Örtlichkeit unter Einsatz der dafür erforderlichen Informations- und Kommunikationstechnik verrichtet, wenn
@@ -411,7 +411,7 @@ der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
 (4) Ergibt sich die Notwendigkeit, einen Vertragsbediensteten des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Vertragsbediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihm für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das er in der höheren Entlohnungsgruppe Anspruch hätte, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40246075","since":"2022-07-01"} -->
+<!-- {"label":"§ 15","id":"NOR40265658","since":"2025-09-01","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Überstellung und Vorbildungsausgleich**
 § 15. (1) Die vor Beginn des Dienstverhältnisses zurückgelegten Studien- und Ausbildungszeiten sind mit dem jeweils für die erste Entlohnungsstufe vorgesehenen Betrag pauschal abgegolten. Hat eine Vertragsbedienstete oder ein Vertragsbediensteter diese Studienzeiten nicht oder nicht vollständig absolviert, so ist als Ausgleich für diese fehlenden Zeiten einer Vorbildung ein entsprechender Zeitraum beim Besoldungsdienstalter in Abzug zu bringen (fester Vorbildungsausgleich). Soweit die bereits pauschal abgegoltenen Studienzeiten der oder des Vertragsbediensteten hinsichtlich ihrer zeitlichen Lage mit den für das Besoldungsdienstalter berücksichtigten Zeiten zusammenfallen, sind diese beim Besoldungsdienstalter in Abzug zu bringen, um eine doppelte Abgeltung ein und desselben Zeitraums zu vermeiden (individueller Vorbildungsausgleich). Der feste und der individuelle Vorbildungsausgleich bilden gemeinsam den Vorbildungsausgleich. Ein Vorbildungsausgleich ist anlässlich
@@ -445,8 +445,8 @@ nach Maßgabe der Abs. 2 bis 5 zu bemessen. Überstellung ist die Einreihung ein
 (4a) Die Regelstudiendauer gemäß Abs. 4 beträgt bei Studien, denen nach den jeweils geltenden studienrechtlichen Vorschriften ECTS-Anrechnungspunkte zugeordnet sind, je sechs Monate (ein Semester) für 30 ECTS-Anrechnungspunkte an zu erbringender Studienleistung, mindestens jedoch
 - 1. vier Jahre (240 ECTS-Anrechnungspunkte) bei Diplomstudien,
 - 2. drei Jahre (180 ECTS-Anrechnungspunkte) bei Bachelor-Studien,
-- 3. eineinhalb Jahre (90 ECTS-Anrechnungspunkte) bei Master-Studien für das Lehramt Sekundarstufe (Allgemeinbildung),
-- 4. ein Jahr (60 ECTS-Anrechnungspunkte) bei Master-Studien für das Lehramt Primarstufe und für das Lehramt Sekundarstufe (Berufsbildung) und
+- 3. eineinhalb Jahre (90 ECTS-Anrechnungspunkte) bei Master-Studien gemäß dem Bundesrahmengesetz zur Einführung einer neuen Ausbildung für Pädagoginnen und Pädagogen, BGBl. I Nr. 124/2013, für das Lehramt Sekundarstufe (Allgemeinbildung),
+- 4. ein Jahr (60 ECTS-Anrechnungspunkte) bei Master-Studien gemäß dem Bundesrahmengesetz zur Einführung einer neuen Ausbildung für Pädagoginnen und Pädagogen, BGBl. I Nr. 124/2013, für das Lehramt Primarstufe und für das Lehramt Sekundarstufe (Berufsbildung) und
 - 5. zwei Jahre (120 ECTS-Anrechnungspunkte) bei sonstigen Master-Studien.
 Bei sonstigen Studien bestimmt sich die Regelstudiendauer nach den jeweils geltenden studienrechtlichen Vorschriften. Wurde das Studium vor Ablauf der Regelstudiendauer durch positive Beurteilung der letzten zu erbringenden Studienleistung abgeschlossen und wurden dabei von der Hochschule keine vor Studienbeginn erbrachten Leistungen als Ersatz für Studienleistungen anerkannt, so ist statt dem Ablauf der Regelstudiendauer der Tag der Beurteilung der letzten Prüfung, Lehrveranstaltung oder wissenschaftlichen Arbeit des Studiums maßgebend.
 (5) Ein fester Vorbildungsausgleich ist bei einer oder einem Vertragsbediensteten einer akademischen Entlohnungsgruppe in Abzug zu bringen, wenn sie oder er kein Studium gemäß Z 1.12 oder Z 1.12a der Anlage 1 zum BDG 1979 oder im Master-Bereich ausschließlich das Bachelor-Studium gemäß Z 1.12a der Anlage 1 zum BDG 1979 abgeschlossen hat. Dieser feste Vorbildungsausgleich beträgt
@@ -1303,7 +1303,7 @@ Die Ersatzleistung gebührt in dem Ausmaß der Bemessungsbasis, das dem Verhält
 § 36e. Die Begründung eines unentgeltlichen Ausbildungs- oder Beschäftigungsverhältnisses zum Bund ist unzulässig.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40230345","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 37","id":"NOR40265669","since":"2025-09-01","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **ABSCHNITT II**
 **Sonderbestimmungen für Vertragsbedienstete im Pädagogischen Dienst**
@@ -1324,7 +1324,7 @@ Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Ü
 (7) Soweit die Bestimmungen der §§ 50a bis 50e BDG 1979 über die Herabsetzung der regelmäßigen Wochendienstzeit gemäß § 20 für Vertragsbedienstete gelten, sind sie auf Vertragslehrpersonen mit den Abweichungen anzuwenden, die sich aus § 213 BDG 1979 ergeben, wobei eine Werteinheit 1,2 Wochenstunden entspricht.
 (8) Auf Vertragslehrpersonen ist das Bundeslehrer-Lehrverpflichtungsgesetz – BLVG, BGBl. Nr. 244/1965, nicht anzuwenden.
 (9) Das Prüfungstaxengesetz – Schulen/Pädagogische Hochschulen, BGBl. Nr. 314/1976, ist auf Vertragslehrpersonen insoweit anzuwenden, als es sich auf Prüfungen an mittleren und höheren Schulen ab der neunten Schulstufe und auf Vergütungen für Externistenprüfungen bezieht.
-(10) § 39a ist auch auf Bundeslehrer gemäß dem 7. Abschnitt des Besonderen Teiles des BDG 1979 und auf Vertragsbedienstete im Lehramt im Sinne des Abschnittes VIII 3. Unterabschnitt anzuwenden, wenn sie der Bestellung zur Mentorin oder zum Mentor zustimmen.
+(10) §§ 39a und 39c Abs. 5 sind auch auf Bundeslehrer gemäß dem 7. Abschnitt des Besonderen Teiles des BDG 1979 und auf Vertragsbedienstete im Lehramt im Sinne des Abschnittes VIII 3. Unterabschnitt anzuwenden, wenn sie der Bestellung zur Mentorin oder zum Mentor zustimmen.
 (11) §§ 48a bis 48d sind auch auf Lehrpersonen im Sinne des Abschnittes VIII 3. Unterabschnitt anzuwenden.
 (12) § 20c ist auf Vertragslehrpersonen mit der Maßgabe anzuwenden, dass während der Wiedereingliederungsteilzeit die regelmäßige Wochendienstzeit 30vH der Lehrverpflichtung nicht unterschreiten darf, wobei eine Werteinheit 1,2 Wochenstunden entspricht. Im Anwendungsbereich des § 40a Abs. 8 steht hinsichtlich der Heranziehung einer Lehrperson zur anteiligen Supplierverpflichtung (gemäß § 47 Abs. 4) § 20c Abs. 3 nicht entgegen.
 
@@ -1336,7 +1336,7 @@ Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Ü
 (2) Ist eine Planstelle unvorhergesehen frei geworden und ist sie so rasch zu besetzen, dass zuvor ein Ausschreibungs- und Bewerbungsverfahren nicht mehr durchführbar ist, kann sie bis zum Ende des laufenden Unterrichtsjahres auch ohne Durchführung eines solchen Verfahrens besetzt werden. Solche Vertragslehrpersonen dürfen jedoch über das Ende des laufenden Unterrichtsjahres hinaus nur aufgrund des Ergebnisses eines Ausschreibungs- und Bewerbungsverfahrens gemäß Abs. 1 verwendet werden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40274584","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
+<!-- {"label":"§ 38","id":"NOR40274524","since":"2025-09-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Zuordnung**
 § 38. (1) Für Vertragsbedienstete im Pädagogischen Dienst (Vertragslehrpersonen) ist die Entlohnungsgruppe pd vorgesehen.
@@ -1421,6 +1421,20 @@ Hat eine Bewerberin oder ein Bewerber diese Lehrveranstaltungen noch nicht besuc
 (5) Die Schulleitung hat zur Erstellung des Berichtes über den Verwendungserfolg der der Induktionsphase unterliegenden Vertragslehrpersonen deren Unterricht in einem für eine zuverlässige Beurteilung erforderlichen Ausmaß zu hospitieren und sich über deren sonstigen Verwendungserfolg zu informieren. Weiters hat die Schulleitung soweit erforderlich die der Induktionsphase unterliegenden Vertragslehrpersonen zu beraten und zu unterstützen.
 (6) Bis zum Schuljahr 2029/2030 dürfen auch Lehrpersonen als Mentorinnen oder als Mentoren eingesetzt werden, die für diese Tätigkeit auf Grund ihrer bisherigen Verwendung insbesondere in den Bereichen Team- und Personalentwicklung sowie auf Grund ihrer Kommunikationsfähigkeit besonders geeignet sind.
 
+## § 39b
+<!-- {"label":"§ 39b","id":"NOR40265672","since":"2025-09-01","amended_by":"BGBl. I Nr. 143/2024"} -->
+
+**Erleichterungen während der Absolvierung des Masterstudiums für das Lehramt**
+§ 39b. (1) Auf die studienbedingten Mehrbelastungen der das Masterstudium für das Lehramt absolvierenden Vertragslehrperson ist bei ihrer dienstlichen Verwendung angemessen Rücksicht zu nehmen. Zur Absolvierung des Masterstudiums für das Lehramt sind Vertragslehrpersonen
+- 1. nur bis zum Umfang einer halben Unterrichtsverpflichtung zu verwenden,
+- 2. nicht mit der Wahrnehmung der Funktion einer Klassenvorständin oder eines Klassenvorstandes zu betrauen und
+- 3. in den Unterrichtsgegenständen zu verwenden, in welchen sie über die Lehrbefähigung verfügen.
+Die Einteilung der Vertragslehrperson als Klassenlehrerin oder als Klassenlehrer ist jedoch zulässig. Weiters hat eine Heranziehung der Vertragslehrperson zu dauernden Mehrdienstleistungen zu unterbleiben. Eine das Ausmaß der halben Unterrichtsverpflichtung überschreitende Verwendung ist im Umfang von bis zu zwei Wochenstunden jedoch soweit zulässig, als sich dies im Fachlehrpersonensystem zur Unterrichtung des vollen Stundenausmaßes in den laut Lehrfächerverteilung zugewiesenen Klassen als notwendig erweist.
+(2) Die Schulleitung hat bei der Diensteinteilung der gemäß Abs. 1 das Masterstudium für das Lehramt absolvierenden Vertragslehrpersonen auf den Besuch von Lehrveranstaltungen im universitären oder hochschulischen Bereich Rücksicht zu nehmen.
+(3) Die gemäß Abs. 1 ergangene Herabsetzung der Unterrichtsverpflichtung ist auf die zeitliche Obergrenze gemäß § 20 Abs. 1 Z 2 nicht anzurechnen. Die Verwendung der Vertragslehrperson mit einem die halbe Unterrichtsverpflichtung einer Vertragslehrperson übersteigenden Beschäftigungsausmaß ist jedoch soweit zulässig, als die Vertragslehrperson durch einen jeweils ein Schuljahr betreffenden Antrag eine höhere Unterrichtsverpflichtung anstrebt. Ebenso ist im Einvernehmen mit der Vertragslehrperson deren Einteilung als Klassenvorständin oder als Klassenvorstand zulässig, sofern keine andere Vertragslehrperson für die Klassenführung in Betracht kommt.
+(4) Die Personalstelle kann für die weitere Gewährung der für eine Vertragslehrperson für die Absolvierung des Masterstudiums für das Lehramt gemäß Abs. 1 und 2 vorgesehenen Erleichterungen für jedes Studienjahr den Nachweis eines Studienerfolges verlangen. Wird dieser Studienerfolg gegenüber der Schulleitung für mindestens zwei Studienjahre nicht spätestens bis zum Ende des zweiten Unterrichtsjahres nachgewiesen, hat die Vertragslehrperson keinen Anspruch auf die weitere Gewährung der gemäß Abs. 1 und 2 vorgesehenen Erleichterungen. Aus besonders berücksichtigungswürdigen Gründen kann die Personalstelle die Gewährung der gemäß Abs. 1 und 2 vorgesehenen Erleichterungen um bis zu zwei Schuljahre verlängern.
+(5) Abweichend zu § 100 Abs. 67 erfüllen Absolventinnen und Absolventen des sechssemestrigen Bachelorstudiums für das Lehramt die Voraussetzungen für die Einreihung in die Entlohnungsgruppe pd, wenn sie sich verpflichten, das Masterstudium für das Lehramt binnen fünf Jahren berufsbegleitend zu absolvieren. Für Absolventinnen und Absolventen des sechssemestrigen Bachelorstudiums für das Lehramt gilt für die Kündigung des Dienstverhältnisses nach § 48 Abs. 1 Z 1 anstelle des Zeitraums von acht Jahren der Zeitraum von fünf Jahren und ist § 32 Abs. 3 auf diese Fünfjahresfrist sinngemäß anzuwenden.
+
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40249711","since":"2022-09-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
@@ -1440,7 +1454,7 @@ zu absolvieren.
 (6) Die Zeit der Freistellungen ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
 
 ## § 40a
-<!-- {"label":"§ 40a","id":"NOR40274879","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
+<!-- {"label":"§ 40a","id":"NOR40274525","since":"2025-09-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Dienstpflichten**
 § 40a. (1) Die Vertragslehrperson ist zur gewissenhaften und engagierten Wahrnehmung der pädagogischen Kernaufgaben und zur sorgfältigen Erfüllung der sonstigen sich aus der lehramtlichen Stellung ergebenden Aufgaben verpflichtet.
@@ -1511,7 +1525,7 @@ auf die Unterrichtsverpflichtung anzurechnen.
 (5) Die Vertragslehrperson unterliegt für die Dauer einer Verwendung gemäß Abs. 3, soweit sie nicht in der Ausübung des Lehramtes besteht, den für die Bediensteten dieser Dienststelle geltenden Bestimmungen über die dienstliche Tätigkeit, die Pflichten, die Feiertagsruhe und den Urlaub.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40265676","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 41a","id":"NOR40270966","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Amtsverschwiegenheit, Meldepflichten, Nebenbeschäftigung**
 § 41a. (1) Auf Lehrpersonen, die Privatschulen zur Dienstleistung zugewiesen sind, ist § 46 Abs. 1 bis 4 und 6 BDG 1979 mit der Maßgabe anzuwenden, dass sie auch über Tatsachen, deren Geheimhaltung im Interesse der Privatschule geboten ist, Stillschweigen zu bewahren haben. Eine Meldung gemäß § 5 Abs. 3 des Gesetzes über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung – BAKG, BGBl. I Nr. 72/2009, oder eine Hinweisgebung gemäß § 6 des HinweisgeberInnenschutzgesetzes – HSchG, BGBl. I Nr. 6/2023, an die gemäß § 12 HSchG zuständige interne Stelle oder an die gemäß § 15 Abs. 1 und 3 HSchG zuständige externe Stelle oder gemäß § 14 Abs. 2 HSchG stellt keine Verletzung der Geheimhaltungsverpflichtung gemäß dem ersten Satz dar.
@@ -1645,7 +1659,7 @@ an Dienstleistung entfallen.
 (2) Die Inhaberin oder der Inhaber der Leitungsfunktion hat für ihre oder seine Vertretung eine Diensteinteilung dahingehend zu treffen, dass während ihrer oder seiner Abwesenheit eine dauernde Vertretung sicher gestellt ist.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40267102","since":"2025-01-01","amended_by":"BGBl. I Nr. 155/2024"} -->
+<!-- {"label":"§ 46","id":"NOR40267101","since":"2025-09-01","amended_by":"BGBl. I Nr. 155/2024"} -->
 
 **Entgelt**
 § 46. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
@@ -1675,7 +1689,7 @@ an Dienstleistung entfallen.
 (7) Abweichend von Abs. 1 gebührt Vertragslehrpersonen für die Teilnahme an den Lehrveranstaltungen gemäß § 38 Abs. 12 dritter Satz ab dem Beginn der Lehrveranstaltungen für die jeweilige Lehrveranstaltungswoche ein Entgelt in der Höhe von 6,25% des für die Entlohnungsstufe 1 vorgesehenen Monatsentgelts.
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40267104","since":"2025-01-01","amended_by":"BGBl. I Nr. 155/2024"} -->
+<!-- {"label":"§ 46a","id":"NOR40267103","since":"2025-09-01","amended_by":"BGBl. I Nr. 155/2024"} -->
 
 **Dienstzulagen für bestimmte Funktionen**
 § 46a. (1) Einer Vertragslehrperson, die nach Absolvierung der einschlägigen Ausbildung mit der Wahrnehmung einer der folgenden Spezialfunktionen betraut ist, gebührt eine Dienstzulage:
@@ -2020,7 +2034,7 @@ gewährt werden. Die Zeit der Freistellung nach Z 2 ist für Rechte, die von der
 (2) Jede Vertragshochschullehrperson hat das Recht, eigene wissenschaftlich-berufsfeldbezogene oder künstlerische Arbeiten selbstständig zu veröffentlichen. Bei der Veröffentlichung der Ergebnisse der Forschung sind Vertragshochschullehrpersonen, die einen eigenen wissenschaftlichen oder künstlerischen Beitrag zu dieser Arbeit geleistet haben, als Mitautorinnen oder Mitautoren zu nennen.
 
 ## § 48n
-<!-- {"label":"§ 48n","id":"NOR40265678","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 48n","id":"NOR40270967","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Sonderbestimmungen**
 § 48n. (1) Auf Vertragshochschullehrpersonen ist § 27a Abs. 4 nicht anzuwenden.
@@ -3388,7 +3402,7 @@ Die Aufhebung der Verordnung kann in den Fällen der lit. a und lit. b nur erfol
 (10) Der Kollektivvertrag des Bundes und Kollektivverträge gemäß Abs. 8 können auch Regelungen entsprechend § 3 Abs. 1a BPG für überlassene Arbeitskräfte enthalten, die auf Grund von § 10 Abs. 1a des Arbeitskräfteüberlassungsgesetzes (AÜG), BGBl. Nr. 196/1988, nach Maßgabe dieser Kollektivverträge in deren Pensionskassenregelungen einzubeziehen sind.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40251042","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
+<!-- {"label":"§ 79","id":"NOR40270968","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **ABSCHNITT VII**
 **Verschwiegenheitspflicht sonstiger Organe**
@@ -4933,23 +4947,15 @@ Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland
 (2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40249759","since":"2022-09-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"Anl. 2","id":"NOR40265697","since":"2025-09-01","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Anlage 2 zu § 38**
 (1) Das Lehramtsstudium im Bereich der Allgemeinbildung hat einen Arbeitsaufwand von zumindest 300 ECTS-Anrechnungspunkte zu umfassen. Davon abweichend hat das Lehramtsstudium im Bereich der Berufsbildung in den dafür festgelegten Einsatzbereichen zumindest 240 ECTS-Anrechnungspunkte zu umfassen.
-(2) Im Rahmen des Lehramtsstudiums nach Abs. 1 hat die Entwicklung professionsorientierter Kompetenzen wie allgemeine pädagogische Kompetenzen, fachliche und didaktische Kompetenzen, Diversitäts- und Genderkompetenzen, soziale Kompetenzen und Professionsverständnis zu erfolgen. Im Rahmen des Studiums nach Abs. 1 sind nachweislich angemessene Kenntnisse in den in Abs. 3 bis 5 angeführten Studienbereichen zu erwerben.
-(3) Für den Einsatz an Volksschulen ein Bachelor- und Masterstudium zur Erlangung eines Lehramtes im Bereich der Primarstufe im Gesamtausmaß von zumindest 300 ECTS-Anrechnungspunkten:
-- 1. allgemeine bildungswissenschaftliche Grundlagen im Ausmaß von zumindest 60 ECTS-Anrechnungspunkten,
-- 2. Elementar- und Primarstufenpädagogik und – didaktik mit Schwerpunkt im jeweiligen Altersbereich (Elementar- oder Primarstufe) im Ausmaß von 120 bis 130 ECTS-Anrechnungspunkten, wobei der Anteil der Fachdidaktik zumindest 20 % zu umfassen hat,
-- 3. Schwerpunkt (z. B. in einem fachlichen Bildungsbereich oder einem pädagogischen Schwerpunkt) im Ausmaß von 60 bis 80 ECTS-Anrechnungspunkten sowie
-- 4. die Absolvierung von pädagogisch-praktischen Studienanteilen im Gesamtstudium im Ausmaß von zumindest 40 ECTS-Anrechnungspunkten.
-(4) Für den Einsatz in allgemeinbildenden Unterrichtsgegenständen an allen Schulen der Sekundarsstufe ein Bachelor- und Masterstudium zur Erlangung eines Lehramtes im Bereich der Sekundarstufe (Allgemeinbildung) im Gesamtausmaß von zumindest 330 ECTS-Anrechnungspunkten:
-- 1. allgemeine bildungswissenschaftliche Grundlagen im Ausmaß von zumindest 60 ECTS-Anrechnungspunkten,
-- 2. pro Unterrichtsgegenstand im Ausmaß von 95 bis 115 ECTS-Anrechnungspunkten für unterrichtsgegenstandsbezogene Fachwissenschaften und Fachdidaktik bzw. für mehr als zwei sich gegenseitig inhaltlich überschneidende Unterrichtsgegenstände (kohärentes Fächerbündel) im Ausmaß von 190 bis 230 ECTS-Anrechnungspunkten, wobei der Anteil der Fachdidaktik vom Gesamtausmaß der unterrichtsgegenstandsbezogenen Fachwissenschaften und Fachdidaktik zumindest 20 % zu umfassen hat, oder
-- 3. statt des zweiten Unterrichtsgegenstandes eine pädagogische Spezialisierung im Umfang von 95 bis 115 ECTS-Anrechnungspunkte sowie
-- 4. die Absolvierung von pädagogisch-praktischen Studienanteilen im Gesamtstudium im Ausmaß von zumindest 40 ECTS-Anrechnungspunkten.
-(4a) Bei einem Wechsel der Hochschule oder der Universität während eines Studiums können die in Abs. 3 Z 1 bis 4 oder Abs. 4 Z 1 bis 4 festgelegten ECTS-Anrechnungspunkte um bis zu 10 ECTS-Anrechnungspunkte unterschritten werden. Das Gesamtausmaß der für die Absolvierung des Lehramtsstudiums vorgesehenen ECTS-Anrechnungspunkte ändert sich dadurch nicht.
-(5) Im Rahmen der allgemeinen bildungswissenschaftlichen Grundlagen gemäß Abs. 3 Z 1 und Abs. 4 Z 1 sind nachweislich angemessene Kenntnisse über jedenfalls folgende Wissensgebiete zu erwerben:
+(2) Im Rahmen des Lehramtsstudiums nach Abs. 1 hat die Entwicklung professionsorientierter Kompetenzen wie allgemeine pädagogische und bildungswissenschaftliche Kompetenzen, fachliche und didaktische Kompetenzen, Diversitäts- und Genderkompetenzen, soziale Kompetenzen und Professionsverständnis zu erfolgen. Im Rahmen des Studiums nach Abs. 1 sind nachweislich angemessene Kenntnisse in den in Abs. 3 bis 5 angeführten Studienbereichen zu erwerben.
+(3) Für den Einsatz an Volksschulen sind im Rahmen des Bachelor- und Masterstudiums für das Lehramt im Bereich der Primarstufe die in Z 1 der Anlage zu § 30a Abs. 1 Z 4 des Hochschul-Qualitätssicherungsgesetzes – HS-QSG, BGBl. I Nr. 74/2011, dargestellten Inhalte zu erbringen. Auf Lehramtsstudien, die aufgrund der Rechtslage gemäß dem Bundesrahmengesetz zur Einführung einer neuen Ausbildung für Pädagoginnen und Pädagogen, BGBl. I Nr. 124/2013, abgeschlossen wurden, ist Abs. 3 der Anlage 2 zu § 38 in der bis zum 31. August 2025 geltenden Fassung weiterhin anzuwenden.
+(4) Für den Einsatz in allgemeinbildenden Unterrichtsgegenständen an allen Schulen der Sekundarstufe sind im Rahmen des Bachelor- und Masterstudiums für das Lehramt im Bereich der Sekundarstufe (Allgemeinbildung) die in Z 2 der Anlage zu § 30a Abs. 1 Z 4 HS-QSG dargestellten Inhalte zu erbringen. Auf Lehramtsstudien, die aufgrund der Rechtslage gemäß dem Bundesrahmengesetz zur Einführung einer neuen Ausbildung für Pädagoginnen und Pädagogen, BGBl. I Nr. 124/2013, abgeschlossen wurden, ist Abs. 4 der Anlage 2 zu § 38 in der bis zum 31. August 2025 geltenden Fassung weiterhin anzuwenden.
+(4a) Bei einem Wechsel der Hochschule oder der Universität während eines Studiums können die in Abs. 3 oder Abs. 4 jeweils in Verbindung mit der Anlage zu § 30a Abs. 1 Z 4 HS-QSG festgelegten ECTS-Anrechnungspunkte um bis zu 10 ECTS-Anrechnungspunkte unterschritten werden. Das Gesamtausmaß der für die Absolvierung des Lehramtsstudiums vorgesehenen ECTS-Anrechnungspunkte ändert sich dadurch nicht.
+(5) Im Rahmen der allgemeinen bildungswissenschaftlichen Grundlagen sind nachweislich angemessene Kenntnisse über jedenfalls folgende Wissensgebiete zu erwerben:
 - 1. Erziehungs- und bildungswissenschaftliche Grundlagen,
 - 2. Bildung in Österreich und ihre Organisation (Schule und andere Bildungsorganisationen),
 - 3. Diagnostik und Förderung,
