@@ -241,23 +241,21 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 (4) Die APAB und die Qualitätsprüfungskommission haben den Bund in Amtshaftungs- und Rückersatzverfahren nach Abs. 1 und 2 zu unterstützen, soweit dies für die Durchführung dieser Verfahren erforderlich ist. Dabei darf der Eingriff in das Grundrecht auf Datenschutz der jeweiligen betroffenen natürlichen oder juristischen Person nur in der gelindesten zum Ziel führenden Art vorgenommen werden. Sie hat insbesondere alle Informationen und Unterlagen, die das Amtshaftungs- oder Rückersatzverfahren betreffen, zur Verfügung zu stellen sowie dafür zu sorgen, dass der Bund das Wissen und die Kenntnisse der Organe und Bediensteten der APAB über die verfahrensgegenständlichen Aufsichtsmaßnahmen in Anspruch nehmen kann.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40186096","since":"2016-08-12"} -->
+<!-- {"label":"§ 17","id":"NOR40270980","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Verschwiegenheitspflicht und Schutz personenbezogener Daten**
-§ 17. (1) Die Vorschriften über die Verschwiegenheitspflicht gemäß § 46 Abs. 1 bis 4 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333/1979, gelten für
+**Geheimhaltungspflicht und Schutz personenbezogener Daten**
+§ 17. (1) Die Vorschriften über die Geheimhaltungspflicht gemäß § 46 Abs. 1 bis 4 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333/1979, gelten sinngemäß für
 - 1. die Organe der APAB,
 - 2. die Mitarbeiter der APAB,
 - 3. die Mitglieder und Ersatzmitglieder der Qualitätsprüfungskommission,
 - 4. die Qualitätssicherungsprüfer und ihre qualifizierten Assistenten und
 - 5. die beigezogenen Sachverständigen.
-(2) Die Verschwiegenheitspflicht gemäß Abs. 1 besteht nicht gegenüber anderen Personen, die im Rahmen derselben Qualitätssicherungsprüfung tätig werden.
-(3) Die Organe und Mitarbeiter der APAB sind verpflichtet, über persönliche Verhältnisse, Einrichtungen und Geschäfts- und Betriebsverhältnisse, die ihnen in Wahrnehmung ihrer Aufgaben zur Kenntnis gelangen, Verschwiegenheit zu bewahren. Jede Verwertung von Geschäfts- und Betriebsgeheimnissen ist ihnen untersagt.
-(4) Die Entbindung von der Verschwiegenheitspflicht gemäß Abs. 1 obliegt dem Vorstand der APAB.
-(5) Die APAB hat Unterlagen und Aufzeichnungen, insbesondere die von ihr erlassene Bescheide, so lange aufzubewahren, als dies für die Erfüllung ihrer Aufgaben erforderlich ist.
-(6) Die APAB hat gemäß § 14 Datenschutzgesetz 2000 – DSG 2000, BGBl I. Nr. 165/1999, Datensicherheitsmaßnahmen, insbesondere hinsichtlich der Zutritts- und Zugriffsberechtigungen, der Protokollierung sowie der Dokumentation der getroffenen Maßnahmen, zu ergreifen.
+(2) Die Entbindung von der Geheimhaltungspflicht gemäß Abs. 1 obliegt dem Vorstand der APAB.
+(3) Die APAB hat Unterlagen und Aufzeichnungen, insbesondere die von ihr erlassene Bescheide, so lange aufzubewahren, als dies für die Erfüllung ihrer Aufgaben erforderlich ist.
+(4) Die APAB hat gemäß § 14 Datenschutzgesetz 2000 – DSG 2000, BGBl I. Nr. 165/1999, Datensicherheitsmaßnahmen, insbesondere hinsichtlich der Zutritts- und Zugriffsberechtigungen, der Protokollierung sowie der Dokumentation der getroffenen Maßnahmen, zu ergreifen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40186097","since":"2016-08-12"} -->
+<!-- {"label":"§ 18","id":"NOR40270981","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Budget**
 § 18. (1) Die gesamte Gebarung der APAB und alle Ausgaben haben nach den Grundsätzen der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit zu erfolgen.
@@ -266,7 +264,7 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 (4) Durch den Stellenplan des jährlichen Planbudgets ist die Anzahl der Bediensteten der APAB festzulegen. Hierbei dürfen Planstellen nur in der Art und Anzahl vorgesehen werden, die zur Bewältigung der Aufgaben der APAB erforderlich sind. Die erforderliche Anzahl an Inspektoren ist anhand der Anzahl der Unternehmen von öffentlichem Interesse, der Anzahl der einer Inspektion gemäß § 43 unterliegenden Abschlussprüfer und Prüfungsgesellschaften und der darauf basierend geschätzten Anzahl der erforderlichen Leistungsstunden für Inspektionen festzulegen. Die Anzahl der Inspektoren hat in einem angemessenen Verhältnis zu dem für die Durchführung der Inspektionen erforderlichen Zeitaufwand zu stehen.
 (5) Der Vorstand hat dem Aufsichtsrat zumindest halbjährlich über die Einhaltung des Planbudgets einschließlich des Investitions- und Stellenplanes zu berichten. Ergeben sich voraussichtlich Überschreitungen der Planwerte im Ausmaß von mehr als 5 vH, so dürfen die entsprechenden Maßnahmen nur nach Genehmigung des Aufsichtsrates getroffen werden.
 (6) Durch eine im Planbudget, Investitions- oder Stellenplan angeführte bindende Grundlage werden Ansprüche oder Verbindlichkeiten weder begründet noch aufgehoben.
-(7) Der Vorstand hat den Mitgliedern des Aufsichtsrates aussagekräftige Informationen über die wesentlichen Positionen des Planbudgets und des Investitions- und Stellenplans ehestmöglich, in der Regel zwei Wochen vor der betreffenden Sitzung des Aufsichtsrates, zu übermitteln. Der Vorstand hat hierbei erforderlichenfalls jene Informationen zu bezeichnen, über die die Amtsverschwiegenheit zu wahren ist.
+(7) Der Vorstand hat den Mitgliedern des Aufsichtsrates aussagekräftige Informationen über die wesentlichen Positionen des Planbudgets und des Investitions- und Stellenplans ehestmöglich, in der Regel zwei Wochen vor der betreffenden Sitzung des Aufsichtsrates, zu übermitteln. Der Vorstand hat hierbei erforderlichenfalls jene Informationen zu bezeichnen, die der Geheimhaltung gemäß § 6 Abs. 1 IFG unterliegen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40186098","since":"2016-08-12"} -->
