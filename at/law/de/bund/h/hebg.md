@@ -646,10 +646,10 @@ nach vollständiger Vorlage der Unterlagen zu erledigen.
 (3) Die/Der Leiter/in der Bundesgeschäftsstelle wird auf Vorschlag der/des Präsidentin/Präsidenten vom Gremialvorstand ernannt.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12137425","since":"1994-04-29"} -->
+<!-- {"label":"§ 51","id":"NOR40271188","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Verschwiegenheitspflicht**
-§ 51. Alle Organe und das gesamte Personal des Österreichischen Hebammengremiums sind, soweit gesetzlich nichts anderes bestimmt ist, zur Verschwiegenheit über alle ihnen in Ausübung ihres Amtes bekanntgewordenen Tatsachen verpflichtet. Von dieser Verpflichtung kann der Bundesminister für Gesundheit, Sport und Konsumentenschutz entbinden, wenn dies im öffentlichen Interesse liegt.
+**Geheimhaltungspflicht**
+§ 51. Das Personal des Österreichischen Hebammengremiums ist, soweit es nicht schon nach anderen gesetzlichen Bestimmungen zur Geheimhaltung verpflichtet ist, zur Geheimhaltung über alle ihm ausschließlich aus seiner amtlichen Tätigkeit bekannt gewordenen Informationen verpflichtet, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist. Von dieser Verpflichtung kann die Aufsichtsbehörde entbinden, wenn dies im öffentlichen Interesse liegt.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40031686","since":"2002-06-26","amended_by":"BGBl. I Nr. 92/2002"} -->
