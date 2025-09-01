@@ -43,24 +43,20 @@ language_status: "official"
 - 6. Beauftragte: Personen, die von der Österreichischen Zahnärztekammer oder einer Landeszahnärztekammer mit der Durchführung bestimmter Projekte betraut sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40071836","since":"2006-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40271179","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Verschwiegenheitspflicht**
-§ 4. (1) Die Organe, Funktionäre/Funktionärinnen, Referenten/Referentinnen und das Personal der Österreichischen Zahnärztekammer sowie der Landeszahnärztekammern sind, soweit sie nicht anderen gesetzlichen Verschwiegenheitspflichten unterliegen, zur Verschwiegenheit über alle in Ausübung ihres Amtes bekannt gewordenen Tatsachen, deren Geheimhaltung im Interesse der Kammer, einer Gebietskörperschaft oder der Parteien geboten ist, verpflichtet.
-(2) Von dieser Verpflichtung hat die Aufsichtsbehörde auf Verlangen eines Gerichts, einer Verwaltungsbehörde oder der Volksanwaltschaft zu entbinden, wenn dies im Interesse der Rechtspflege oder im sonstigen öffentlichen Interesse liegt.
-(3) Auf Verlangen des/der zur Verschwiegenheit Verpflichteten kann dieser/diese durch die Aufsichtsbehörde von der Verschwiegenheitspflicht entbunden werden, wenn
-- 1. die Aussage vor Gericht oder einer Verwaltungsbehörde Tatsachen betreffen könnte, die der Verschwiegenheitspflicht unterliegen, und
-- 2. die Entbindung im Interesse der Rechtspflege oder im sonstigen öffentlichen Interesse liegt.
+**Geheimhaltungspflicht**
+§ 4. (1) Die Funktionäre/Funktionärinnen, Referenten/Referentinnen und das Personal der Österreichische Zahnärztekammer sowie der Landeszahnärztekammern sind, soweit sie nicht schon nach anderen gesetzlichen Bestimmungen zur Geheimhaltung verpflichtet sind, zur Geheimhaltung über alle ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Informationen verpflichtet, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist.
+(2) Von dieser Verpflichtung hat sie die Aufsichtsbehörde auf Verlangen eines Gerichtes oder einer Verwaltungsbehörde oder sofern sich aus der Ladung erkennen lässt, dass der Gegenstand der Aussage vor Gericht oder einer Verwaltungsbehörde der Geheimhaltungspflicht unterliegen könnte, auf Verlangen der/des Betroffenen zu entbinden, wenn dies im Interesse der Rechtspflege oder im sonstigen öffentlichen Interesse liegt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40071837","since":"2006-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40271180","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Auskunftspflicht**
-§ 5. (1) Die Österreichische Zahnärztekammer und die Landeszahnärztekammern sind verpflichtet, den Kammermitgliedern über Angelegenheiten ihres Wirkungsbereichs Auskünfte zu erteilen, soweit die Verschwiegenheitspflicht gemäß § 4 oder eine andere gesetzliche Verschwiegenheitspflicht dem nicht entgegensteht.
+§ 5. (1) Die Österreichische Zahnärztekammer und die Landeszahnärztekammern sind verpflichtet, den Kammermitgliedern über Angelegenheiten ihres Wirkungsbereichs Auskünfte zu erteilen, soweit die Geheimhaltungspflicht gemäß § 4 oder eine andere gesetzliche Geheimhaltungspflicht dem nicht entgegensteht.
 (2) Auskünfte gemäß Abs. 1 sind nur insoweit zu erteilen, als
 - 1. dadurch die ordnungsgemäße Erledigung ihrer gesetzlichen Aufgaben nicht verhindert wird und
 - 2. diese nicht offensichtlich mutwillig verlangt werden.
-Das Auskunftspflichtgesetz, BGBl. Nr. 357/1990, ist anzuwenden.
 (3) Für über die gesetzliche Auskunftspflicht hinausgehende Leistungen kann die Österreichische Zahnärztekammer bzw. die jeweilige Landeszahnärztekammer eine angemessene finanzielle Abgeltung verlangen.
 (4) Die Landeszahnärztekammern sind verpflichtet, den Ärztekammern des jeweiligen Bundeslandes die für die Verwaltung der Wohlfahrtsfonds erforderlichen
 - 1. Daten zu erheben und in der vom Verwaltungsausschuss der jeweiligen Ärztekammer festgelegten elektronischen Form zu übermitteln sowie
@@ -1236,11 +1232,11 @@ bedarf der Genehmigung des/der Bundesministers/Bundesministerin für Gesundheit.
 (7) Die Österreichische Zahnärztekammer hat dem/der Bundesminister/Bundesministerin für Gesundheit und Frauen bis spätestens 31. März einen Jahresbericht vorzulegen, der insbesondere den Tätigkeitsbericht über das vorangegangene Jahr, eine statistische Auswertung im Zusammenhang mit der Zahnärzteliste sowie allfällige Vorschläge für die Weiterentwicklung des zahnärztlichen Berufs- und Standesrechts zu umfassen hat, und diesen im Volltext im Internet allgemein zugänglich oder im offiziellen Presseorgan der Österreichischen Zahnärztekammer zu veröffentlichen.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR40071942","since":"2006-01-01"} -->
+<!-- {"label":"§ 110","id":"NOR40271182","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **3. Abschnitt**
 **Strafbestimmungen**
-§ 110. (1) Wer der Verschwiegenheitspflicht gemäß §§ 4 und 103 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 2 500 Euro zu bestrafen.
+§ 110. (1) Wer der Geheimhaltungspflicht gemäß § 4 Abs. 1 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 2 500 Euro zu bestrafen.
 (2) Auch der Versuch ist strafbar.
 
 ## § 111
