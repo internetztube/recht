@@ -87,7 +87,7 @@ ist verboten.
   - e) die Durchführung der Postanalytik und Evaluierung des Prozesses;
 - 2. die Mitwirkung an sowie die Durchführung und Evaluierung von Assessments und Screeningverfahren einschließlich biomedizinisch-analytische Befundung;
 - 3. die Verabreichung von Arzneimitteln und die Anwendung von Medizinprodukten im Bereich des funktionsdiagnostischen Prozesses;
-(Anm.: Z 4 tritt mit 1.9.2025 in Kraft)
+- 4. die Verordnung von Arzneimitteln und Medizinprodukten im Bereich des funktionsdiagnostischen Prozesses nach Maßgabe der Verordnung gemäß § 6.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40264010","since":"2024-09-01"} -->
@@ -120,7 +120,7 @@ ist verboten.
   - f) die Evaluierung und Reflexion;
 - 2. die Mitwirkung an sowie die Durchführung und Evaluierung von Assessments und Screeningverfahren einschließlich diätologische Befundung;
 - 3. die Verabreichung von Arzneimitteln und die Anwendung von Medizinprodukten;
-(Anm.: Z 4 tritt mit 1.9.2025 in Kraft)
+- 4. die Verordnung von Arzneimitteln und Medizinprodukten im Bereich nach Maßgabe der Verordnung gemäß § 9.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40264013","since":"2024-09-01"} -->
@@ -153,7 +153,7 @@ ist verboten.
   - f) die Evaluierung und Reflexion;
 - 2. die Mitwirkung an sowie die Durchführung und Evaluierung von Assessments und Screeningverfahren einschließlich ergotherapeutische Befundung;
 - 3. die Verabreichung von Arzneimitteln und die Anwendung von Medizinprodukten;
-(Anm.: Z 4 tritt mit 1.9.2025 in Kraft)
+- 4. die Verordnung von Arzneimitteln und Medizinprodukten nach Maßgabe der Verordnung gemäß § 12;
 - 5. im Rahmen des ergotherapeutischen Prozesses zwecks Erreichung der darin festgelegten Ziele die Entwicklung, Mitentwicklung, Herstellung und Adaptierung von Hilfsmitteln, einschließlich Schienen, Heilbehelfen und Medizinprodukten bzw. assistierenden Technologien für jene Personen, die von dem/der Berufsangehörigen behandelt werden.
 
 ## § 11
@@ -187,7 +187,7 @@ ist verboten.
   - f) die Evaluierung und Reflexion;
 - 2. die Mitwirkung an sowie die Durchführung und Evaluierung von Assessments und Screeningverfahren einschließlich logopädische Befundung;
 - 3. die Verabreichung von Arzneimitteln und die Anwendung von Medizinprodukten;
-(Anm.: Z 4 tritt mit 1.9.2025 in Kraft)
+- 4. die Verordnung von Arzneimitteln und Medizinprodukten nach Maßgabe der Verordnung gemäß § 15.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40264019","since":"2024-09-01"} -->
@@ -219,7 +219,7 @@ ist verboten.
   - e) die Evaluierung;
 - 2. die Mitwirkung an sowie die Durchführung und Evaluierung von Assessments und Screeningverfahren einschließlich orthoptische Befundung;
 - 3. die Verabreichung von Arzneimitteln und die Anwendung von Medizinprodukten;
-(Anm.: Z 4 tritt mit 1.9.2025 in Kraft)
+- 4. die Verordnung von Arzneimitteln und Medizinprodukten nach Maßgabe der Verordnung gemäß § 18.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40264022","since":"2024-09-01"} -->
@@ -251,7 +251,7 @@ ist verboten.
   - e) die Evaluierung und Reflexion;
 - 2. die Mitwirkung an sowie die Durchführung und Evaluierung von Assessments und Screeningverfahren einschließlich physiotherapeutische Befundung;
 - 3. die Verabreichung von Arzneimitteln und die Anwendung von Medizinprodukten;
-(Anm.: Z 4 tritt mit 1.9.2025 in Kraft)
+- 4. die Verordnung von Arzneimitteln und Medizinprodukten nach Maßgabe der Verordnung gemäß § 21;
 - 5. im Rahmen des physiotherapeutischen Prozesses zwecks Erreichung der darin festgelegten Ziele die Mitentwicklung und Anpassung von Hilfsmitteln für jene Personen, die von dem/der Berufsangehörigen behandelt werden.
 
 ## § 20
@@ -286,7 +286,7 @@ ist verboten.
   - f) die radiologietechnologische diagnostische bzw. therapeutische Dokumentation, Auswertung und Analyse (Befundungsverfahren);
 - 2. die Mitwirkung an sowie die Durchführung und Evaluierung von Assessments und Screeningverfahren einschließlich radiologietechnologische Befundung;
 - 3. die Verabreichung von Arzneimitteln, einschließlich der Anwendung von Kontrastmitteln und Radiopharmaka, sowie die Anwendung von Medizinprodukten;
-(Anm.: Z 4 tritt mit 1.9.2025 in Kraft)
+- 4. die Verordnung von Arzneimitteln und Medizinprodukten nach Maßgabe der Verordnung gemäß § 24.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40264028","since":"2024-09-01"} -->
