@@ -74,7 +74,7 @@ Die Daten gemäß Z 2 stehen dem zuständigen Mitglied der Bundesregierung, der 
 (7) Beim zuständigen Mitglied der Bundesregierung ist eine Ombudsstelle einzurichten. Diese hat die Erfüllung der Aufgabe der österreichischen Schule durch Beratung und Unterstützung von Personen, die von behaupteten Missständen an Schulen oder in der Schulverwaltung betroffen sind, zu fördern.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40197317","since":"2019-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40271538","since":"2025-09-01","amended_by":"BGBl. I Nr. 53/2025"} -->
 
 **3. Abschnitt**
 **Organisation der Bildungsdirektionen**
@@ -86,7 +86,7 @@ Die Daten gemäß Z 2 stehen dem zuständigen Mitglied der Bundesregierung, der 
 - 1. in Angelegenheiten des Vollziehungsbereiches des Bundes an die Weisungen des zuständigen Regierungsmitglieds und
 - 2. in Angelegenheiten des Vollziehungsbereiches des Landes an die Weisungen der Landesregierung
 gebunden. Für den Fall, dass durch Landesgesetz ein Präsident oder eine Präsidentin der Bildungsdirektion bestellt wurde, unterliegt der Bildungsdirektor oder die Bildungsdirektorin in den Angelegenheiten der Z 1 und 2 auch dessen bzw. deren Weisungen.
-(3) Der Bildungsdirektor oder die Bildungsdirektorin hat dem zuständigen Mitglied der Bundesregierung das Gelöbnis der Amtsverschwiegenheit und der unparteiischen, gewissenhaften und uneigennützigen Erfüllung seiner oder ihrer Amtspflichten zu leisten. Die Verweigerung des Amtsgelöbnisses hat den Verlust der Funktion durch Abberufung (§ 8 Abs. 2 Z 3 und Abs. 4) zur Folge.
+(3) Der Bildungsdirektor oder die Bildungsdirektorin hat dem zuständigen Mitglied der Bundesregierung das Gelöbnis der Einhaltung der Bestimmungen über die dienstliche Geheimhaltung und der unparteiischen, gewissenhaften und uneigennützigen Erfüllung seiner oder ihrer Amtspflichten zu leisten. Die Verweigerung des Amtsgelöbnisses hat den Verlust der Funktion durch Abberufung (§ 8 Abs. 2 Z 3 und Abs. 4) zur Folge.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40197318","since":"2019-01-01"} -->
