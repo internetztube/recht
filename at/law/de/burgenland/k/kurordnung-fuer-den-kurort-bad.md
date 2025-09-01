@@ -71,11 +71,11 @@ Die Mittel des Kurfonds werden gemäß den Bestimmungen des § 17 Abs. 3 Bgld. H
 Die Aufgaben des Kurfonds werden durch seine Organe (Kurkommission und Vorsitzender der Kurkommission) wahrgenommen, wobei eine umfassende Zuständigkeit für alle Angelegenheiten des Kurwesens der Kurkommission zukommt, sofern nicht einzelne Angelegenheiten ausdrücklich anderen Organen zugewiesen sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40026243","since":"2024-03-01","amended_by":"LGBl. Nr. 12/2024"} -->
+<!-- {"label":"§ 7","id":"LBG40028504","since":"2025-09-01","amended_by":"LGBl. Nr. 64/2025"} -->
 
 **§ 7**
-**Kurversammlung**
-(Anm.: entfallen mit LGBl. Nr. 12/2024)
+**Geheimhaltung**
+Die Mitglieder (Ersatzmitglieder) der Kurkommission unterliegen der Verpflichtung zur Geheimhaltung über alle ihnen ausschließlich in Ausübung ihres Amtes bekannt gewordenen Tatsachen, soweit und solange deren Geheimhaltung zur Wahrung überwiegender berechtigter Interessen eines anderen, insbesondere zur Wahrung des Rechts auf Schutz der personenbezogenen Daten und zur Wahrung von Berufs-, Geschäfts- oder Betriebsgeheimnissen, erforderlich ist.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG40020650","since":"2019-02-15","amended_by":"LGBl. Nr. 9/2019"} -->
@@ -96,7 +96,7 @@ Hinsichtlich der die Kurkommission betreffenden Belange und Aufgaben wie beispie
 (5) Unmittelbarer Dienstvorgesetzter aller Bediensteten des Kurfonds ist der Vorsitzende der Kurkommission.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG12005459","since":"1995-11-01"} -->
+<!-- {"label":"§ 10","id":"LBG40028505","since":"2025-09-01","amended_by":"LGBl. Nr. 64/2025"} -->
 
 **3. Abschnitt**
 **Geschäftsführung**
@@ -105,7 +105,7 @@ Hinsichtlich der die Kurkommission betreffenden Belange und Aufgaben wie beispie
 (1) Die konstituierende Sitzung der Kurkommission hat unverzüglich, spätestens jedoch binnen acht Wochen nach dem rechtskräftigen Abschluß der jeweiligen Neuwahl des Gemeinderates der Gemeinde Bad Sauerbrunn stattzufinden. Ihre Einberufung hat durch den neugewählten Bürgermeister von Bad Sauerbrunn in seiner Eigenschaft als Vorsitzender der Kurkommission schriftlich und so rechtzeitig zu erfolgen, daß das Einberufungsschreiben wenigstens acht Tage vor dem Sitzungstag den neuen Mitgliedern der Kurkommission zukommt.
 (2) In der konstituierenden Sitzung sind die Mitglieder (Ersatzmitglieder) der Kurkommission durch den Vorsitzenden anzugeloben und die Wahl des Vorsitzenden-Stellvertreters durchzuführen. Später eintretende Mitglieder der Kurkommission sind vom Vorsitzenden anzugeloben.
 (3) Die Gelöbnisformel lautet:
-“Ich gelobe, die Bundesverfassung und die Landesverfassung sowie die Gesetze der Republik Österreich und des Landes Burgenland gewissenhaft zu beachten, meine Aufgabe unparteiisch und uneigennützig zu erfüllen, das Amtsgeheimnis zu wahren und das Wohl des Kurortes und des Kurfonds Bad Sauerbrunn nach bestem Wissen und Gewissen zu fördern”.
+“Ich gelobe, die Bundesverfassung und die Landesverfassung sowie die Gesetze der Republik Österreich und des Landes Burgenland gewissenhaft zu beachten, meine Aufgabe unparteiisch und uneigennützig zu erfüllen, Geheimhaltungspflichten zu wahren und das Wohl des Kurortes und des Kurfonds Bad Sauerbrunn nach bestem Wissen und Gewissen zu fördern”.
 Dieses Gelöbnis ist von den Mitgliedern (Ersatzmitgliedern) der Kurkommission durch die Worte “Ich gelobe” vor dem Vorsitzenden abzulegen. Über die Angelobung ist eine Niederschrift anzufertigen.
 
 ## § 11
@@ -130,11 +130,11 @@ Mitglieder (Ersatzmitglieder) der Kurkommission dürfen bei der Beratung und Bes
 nicht anwesend sein.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG12005462","since":"1995-11-01"} -->
+<!-- {"label":"§ 13","id":"LBG40028506","since":"2025-09-01","amended_by":"LGBl. Nr. 64/2025"} -->
 
 **§ 13**
 **Öffentlichkeit der Sitzungen**
-Die Sitzungen der Kurkommission sind öffentlich, doch kann ausnahmsweise die Ausschließung der Öffentlichkeit auf Antrag des Vorsitzenden oder dreier Mitglieder der Kurkommission beschlossen werden. Hiebei sind insbesondere die datenschutzrechtlichen Bestimmungen und bestehende Verschwiegenheitspflichten zu beachten.
+Die Sitzungen der Kurkommission sind öffentlich, doch kann ausnahmsweise die Ausschließung der Öffentlichkeit auf Antrag des Vorsitzenden oder dreier Mitglieder der Kurkommission beschlossen werden. Hiebei sind insbesondere die datenschutzrechtlichen Bestimmungen und bestehende Geheimhaltungspflichten zu beachten.
 
 ## § 14
 <!-- {"label":"§ 14","id":"LBG40026246","since":"2024-03-01","amended_by":"LGBl. Nr. 12/2024"} -->
@@ -284,7 +284,7 @@ Als ortsgebundene Kurmittel gelten Heilquellen und Heilpeloide (Heilmoorschlamm 
 (4) Für die Ausübung des Aufsichtsrechts sind die Bestimmungen der jeweiligen Burgenländischen Gemeindeordnung mit der Maßgabe sinngemäß anzuwenden, daß an Stelle der Gemeinde der Kurfonds, an Stelle des Gemeinderates und des Gemeindevorstandes die Kurkommission und an Stelle des Bürgermeisters der Vorsitzende der Kurkommission zu treten haben.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG40026252","since":"2024-03-01","amended_by":"LGBl. Nr. 12/2024"} -->
+<!-- {"label":"§ 30","id":"LBG40028507","since":"2025-09-01","amended_by":"LGBl. Nr. 64/2025"} -->
 
 **§ 30**
 **Inkraftreten; Außerkrafttreten**
@@ -295,3 +295,4 @@ Als ortsgebundene Kurmittel gelten Heilquellen und Heilpeloide (Heilmoorschlamm 
 (5) § 27 Abs. 1 Z 2 und § 27 Abs. 3 in der Fassung der Verordnung LGBl. Nr. 69/2016 treten mit dem auf die Kundmachung folgenden Monatsersten in Kraft.
 (6) Die Promulgationsklausel, § 1 Abs. 1, § 3 Abs. 2, §§ 4 und 5 Abs. 2, §§ 7, 8, 11 Abs. 1, §§ 22, 24 Abs. 1 und 2, § 25 Abs. 1 und 2, §§ 26, 27 Abs. 1 und § 29 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 9/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (7) § 1 Abs. 1 und 3, § 5 Abs. 1, §§ 6, 11 Abs. 1 und 3, §§ 12, 14 Abs. 1, § 17 Abs. 2, § 19 Abs. 2, § 20 Abs. 1, §§ 24 und 25 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 12/2024 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen §§ 2 und 7.
+(8) § 7, § 10 Abs. 3 und § 13 in der Fassung der Verordnung LGBl. Nr. 64/2025 treten mit 1. September 2025 in Kraft.
