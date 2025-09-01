@@ -13,10 +13,11 @@ language_status: "official"
 # Rezeptpflichtgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40256725","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
+<!-- {"label":"§ 1","id":"NOR40264004","since":"2025-09-01","amended_by":"BGBl. I Nr. 100/2024"} -->
 
 § 1. (1) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat unter Bedachtnahme auf den jeweiligen Stand der Wissenschaft durch Verordnung zu bestimmen, welche Arzneimittel und Tierarzneimittel auch bei bestimmungsgemäßem Gebrauch das Leben oder die Gesundheit von Menschen oder Tieren gefährden können, wenn sie ohne ärztliche, zahnärztliche oder tierärztliche Überwachung angewendet werden und welche deshalb nur auf Grund einer Verschreibung (Rezept) eines Arztes, Zahnarztes, Tierarztes, Dentisten oder persönlich an eine Hebamme oder einen Viehschneider abgegeben werden dürfen. Dabei ist vor allem auch zu beachten, dass vor dem Hintergrund des Informationsgehalts von Kennzeichnung und Gebrauchsinformation sowie der Beratungsfunktion von Arzt und Apotheker der Gebrauch von nicht verschreibungspflichtigen Arzneispezialitäten und Veterinärarzneispezialitäten im Falle geringfügiger Beschwerden angezeigt sein kann, dies jedoch unter Berücksichtigung vor allem der notwendigen Behandlungsdauer sowie der besonderen Anforderungen im Hinblick auf bestimmte Verbrauchergruppen.
-(Anm.: Abs. 1a aufgehoben durch Art. 13 Z 3, BGBl. I Nr. 186/2023)
+(1a) Angehörige der gehobenen medizinisch-therapeutisch-diagnostischen Gesundheitsberufe sind berechtigt, Arzneimittel nach Maßgabe der §§ 4 Abs. 2 Z 4, 6, 7 Abs. 2 Z 4, 9, 10 Abs. 2 Z 4, 12, 13 Abs. 2 Z 4, 15, 16 Abs. 4 Z 4, 18, 19 Abs. 2 Z 4, 21, 22 Abs. 2 Z 4 und 24 MTDGesetzes 2024 (MTDG), BGBl. I Nr. 100/2024, weiterzuverschreiben oder zu verschreiben.
+(1b) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege sind berechtigt, Arzneimittel nach Maßgabe des § 15b des Gesundheits- und Krankenpflegegesetzes (GuKG), BGBl. I Nr. 108/1997, zu verschreiben.
 (2) An Hebammen dürfen solche Arzneimittel abgegeben werden, zu deren Bezug sie auf Grund einer Anforderung gemäß § 5 Abs. 5 Hebammengesetz, BGBl. Nr. 310/1994, berechtigt sind.
 (2a) An Viehschneider dürfen solche Arzneimittel und Tierarzneimittel abgegeben werden, die zur tierschutzgerechten Ausübung ihrer gewerberechtlichen Befugnisse notwendig sind.
 (3) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat in einer Verordnung gemäß Abs. 1 auch festzulegen, in welchem Umfang die Arzneimittel und Tierarzneimittel der Verschreibungspflicht unterliegen.
