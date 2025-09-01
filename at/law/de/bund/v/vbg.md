@@ -1341,12 +1341,12 @@ Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Ü
 **Zuordnung**
 § 38. (1) Für Vertragsbedienstete im Pädagogischen Dienst (Vertragslehrpersonen) ist die Entlohnungsgruppe pd vorgesehen.
 (2) Voraussetzung für die Zuordnung zur Entlohnungsgruppe pd in Gegenständen der Allgemeinbildung ist eine der Verwendung (den Unterrichtsgegenständen/dem Unterrichtsgegenstand) entsprechende Lehrbefähigung. Diese ist nachzuweisen
-- 1. durch den Erwerb eines Bachelorgrades nach Abschluss eines Lehramtsstudiums im Ausmaß von mindestens 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 HG oder § 87 Abs. 1 UG und
+- 1. durch den Erwerb eines Bachelorgrades nach Abschluss eines Lehramtsstudiums im Ausmaß von mindestens 180 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 HG oder § 87 Abs. 1 UG und
 - 2. durch den Erwerb eines auf diesen Bachelorgrad aufbauenden Mastergrades nach Abschluss eines Lehramts-Masterstudiums im Ausmaß von mindestens 60 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 HG oder § 87 Abs. 1 UG sowie
 - 3. bei einer Verwendung als Praxislehrperson an einer Pädagogischen Hochschule eine mindestens einjährige Lehrpraxis.
 (2a) Bei einer Verwendung im Unterrichtsgegenstand Religion kann die dem Unterrichtsgegenstand entsprechende Lehrbefähigung gemäß Abs. 2 Z 1 und 2 auch durch den Erwerb eines Bachelor- und Mastergrades gemäß § 87 Abs. 1 UG nach Abschluss eines polyvalenten Masterstudiums, das für pädagogische und außerpädagogische theologische Berufsfelder qualifiziert, im Ausmaß von mindestens 300 ECTS-Anrechnungspunkten nachgewiesen werden.
 (2b) Bei einer Verwendung in Unterrichtsgegenständen der Berufsbildung ist die den Unterrichtsgegenständen entsprechende Lehrbefähigung nachzuweisen durch
-  - 1. a) den Erwerb eines Bachelorgrades nach Abschluss eines Lehramtsstudiums im Ausmaß von mindestens 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 HG oder
+  - 1. a) den Erwerb eines Bachelorgrades nach Abschluss eines Lehramtsstudiums im Ausmaß von mindestens 180 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 HG oder
   - b) den Erwerb eines Bachelorgrades gemäß lit. a sowie eines darauf aufbauenden Mastergrades nach Abschluss eines Lehramts-Masterstudiums im Ausmaß von 60 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 HG und
 - 2. eine nach dem Erwerb des Bachelorgrades zurückzulegende fachlich geeignete Berufspraxis im Ausmaß von drei Jahren.
 (2c) Bei einer Verwendung in Unterrichtsgegenständen der Fachtheorie im Fachbereich der Wirtschaftspädagogik ist die Lehrbefähigung nachzuweisen durch
@@ -1480,7 +1480,7 @@ zu absolvieren.
 - 2. Vor- und Nachbereitung des Unterrichts und der Lernzeiten, Korrektur schriftlicher Arbeiten, Evaluierung der Lernergebnisse, Reflexion und Evaluierung der eigenen Lehrleistung.
 (3) Die Unterrichtsverpflichtung einer vollbeschäftigten Vertragslehrperson beträgt 24 Wochenstunden. Von dieser Unterrichtsverpflichtung sind 22 Wochenstunden im Sinne des Abs. 2 Z 1 zu erbringen; dabei sind auf der Sekundarstufe 2 Wochenstunden in Unterrichtsgegenständen, die gemäß BLVG in die Lehrverpflichtungsgruppe I oder II eingereiht sind, mit je 1,1 Wochenstunden auf die Erfüllung der Unterrichtsverpflichtung anzurechnen. Im Gesamtumfang von weiteren zwei Wochenstunden sind von der vollbeschäftigten Vertragslehrperson je nach Beauftragung Aufgaben, die jeweils einer Wochenstunde entsprechen, aus folgenden Tätigkeitsbereichen zu erbringen:
 - 1. Aufgaben eines Klassen- oder Jahrgangsvorstandes (§ 54 Schulunterrichtsgesetz – SchUG, BGBl. Nr. 472/1986),
-- 2. Funktion einer Mentorin oder eines Mentors (§ 39a),
+- 2. Funktion einer Mentorin oder eines Mentors (§§ 39a und 39c Abs. 5),
 - 3. Aufgaben des Praxisschulunterrichts (§ 23 HG),
 - 4. Aufgaben im Sinne der Anlage 3,
 - 5. qualifizierte Beratungstätigkeit im Sinne des Abs. 4.
@@ -1702,13 +1702,14 @@ an Dienstleistung entfallen.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 32/2015)
 (6) Während der Dauer einer Ausbildungsphase gemäß § 40 Abs. 2 Z 6 gebührt das Monatsentgelt im Ausmaß von 85% der Beträge gemäß Abs. 1.
 (7) Abweichend von Abs. 1 gebührt Vertragslehrpersonen für die Teilnahme an den Lehrveranstaltungen gemäß § 38 Abs. 12 dritter Satz ab dem Beginn der Lehrveranstaltungen für die jeweilige Lehrveranstaltungswoche ein Entgelt in der Höhe von 6,25% des für die Entlohnungsstufe 1 vorgesehenen Monatsentgelts.
+(8) Die Vorrückung einer Vertragslehrperson, die das in § 38 Abs. 2 Z 2 vorgeschriebene Masterstudium für das Lehramt im Dienstverhältnis nicht innerhalb von acht Jahren ab dem Zeitpunkt der erstmaligen Anstellung erfolgreich absolviert hat, wird, sofern die Person erstmals ab dem Schuljahr 2025/26 in ein Lehrpersonendienstverhältnis aufgenommen wurde, bis zum Abschluss des Masterstudiums für das Lehramt gehemmt.
 
 ## § 46a
 <!-- {"label":"§ 46a","id":"NOR40267103","since":"2025-09-01","amended_by":"BGBl. I Nr. 155/2024"} -->
 
 **Dienstzulagen für bestimmte Funktionen**
 § 46a. (1) Einer Vertragslehrperson, die nach Absolvierung der einschlägigen Ausbildung mit der Wahrnehmung einer der folgenden Spezialfunktionen betraut ist, gebührt eine Dienstzulage:
-- 1. Mentoring (§ 39a),
+- 1. Mentoring (§§ 39a und 39c Abs. 5),
 - 2. Bildungsberatung (Abs. 2),
 - 3. Berufsorientierungskoordination (Abs. 3),
 - 4. Lerndesign Mittelschule (Abs. 4),
