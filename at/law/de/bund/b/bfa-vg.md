@@ -333,7 +333,7 @@ notwendig und verhältnismäßig ist.
 Abweichend von Z 3 sind Informationen betreffend ohne Befristung erworbene Rechte, die für die Einreise, den Aufenthalt oder die Unzulässigkeit der Abschiebung maßgeblich sind, 20 Jahre nach Erreichen des 80. Lebensjahres des Betroffenen zu löschen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40205474","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 24","id":"NOR40271252","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Erkennungsdienstliche Behandlung**
 § 24. (1) Das Bundesamt ist ermächtigt, einen Fremden, der das 14. Lebensjahr vollendet hat, zum Zweck der Feststellung seiner Identität erkennungsdienstlich zu behandeln, wenn
@@ -348,7 +348,7 @@ Abweichend von Z 3 sind Informationen betreffend ohne Befristung erworbene Recht
 - 9. die Feststellung seiner Identität anders nicht möglich ist.
 (2) Die erkennungsdienstliche Behandlung und Personenfeststellung kann auch von Organen des öffentlichen Sicherheitsdienstes durchgeführt werden. Sie schreiten in diesem Fall für das Bundesamt ein.
 (3) Die Vertretungsbehörden sind ermächtigt, Fremde in den Fällen des Abs. 1 Z 8 erkennungsdienstlich zu behandeln.
-(3a) Zur Durchführung der erkennungsdienstlichen Behandlung dürfen nur geeignete und besonders geschulte Bedienstete, welche der Verschwiegenheitspflicht unterliegen, ermächtigt werden. Die erkennungsdienstliche Behandlung hat unter Achtung der Menschenwürde und mit möglichster Schonung der Person zu erfolgen.
+(3a) Zur Durchführung der erkennungsdienstlichen Behandlung dürfen nur geeignete und besonders geschulte Bedienstete, welche einer gesetzlichen Pflicht zur Geheimhaltung unterliegen, ermächtigt werden. Die erkennungsdienstliche Behandlung hat unter Achtung der Menschenwürde und mit möglichster Schonung der Person zu erfolgen.
 (4) Die §§ 64 Abs. 1 bis 5, 65 Abs. 4 und Abs. 6 sowie 73 Abs. 7 des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, gelten mit der Maßgabe, dass an die Stelle der Sicherheitsbehörden die nach diesem Bundesgesetz zuständigen Behörden treten. Eine Personenfeststellung kann in den Fällen des Abs. 1 Z 1 bis 5 und 8 vorgenommen werden.
 
 ## § 25
