@@ -139,7 +139,7 @@ einzusetzen und personenbezogene Daten zu verarbeiten, auch wenn es sich dabei u
 (5) An Grenzübergangsstellen, die nicht dem allgemeinen Grenzverkehr, sondern ausschließlich oder überwiegend den Interessen weniger dienen, ist die Grenzkontrolle von der Behörde mit Bescheid anzuordnen. Im Übrigen gelten die §§ 5a und 5b SPG mit der Maßgabe, dass die Verpflichtung zur Entrichtung der Überwachungsgebühren jene trifft, deren Interessen die Grenzübergangsstelle dient.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40202987","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 12a","id":"NOR40271257","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Befugnisse der Organe des öffentlichen Sicherheitsdienstes**
 § 12a. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Personen einer Grenzkontrolle zu unterziehen, sofern Grund zur Annahme besteht, dass diese grenzkontrollpflichtig sind oder dass sie den Grenzübertritt unbefugt außerhalb von Grenzübergangsstellen vornehmen wollen oder vorgenommen haben. Diese Ermächtigung besteht bei Grenzübertritten an Grenzübergangsstellen innerhalb des Grenzkontrollbereiches, sonst an jener Stelle, an der ein Grenzkontrollpflichtiger angetroffen wird; sie besteht auch an jener Stelle, an der eine Person, die den Grenzübertritt unbefugt außerhalb einer Grenzübergangsstelle vornehmen will oder vorgenommen hat, auf frischer Tat betreten wird.
@@ -158,7 +158,7 @@ Die Organe des öffentlichen Sicherheitsdienstes sind dabei ermächtigt, die von
 - 1. der Reisepass gemäß § 15 PassG, Personalausweis gemäß § 19 Abs. 2 PassG iVm § 15 PassG, Fremdenpass gemäß § 93 Fremdenpolizeigesetz 2005 – FPG, BGBl. I Nr.100 oder Konventionsreisepass gemäß § 94 Abs. 5 FPG iVm § 93 FPG vollstreckbar entzogen oder
 - 2. die Ausstellung eines in Z 1 genannten Dokumentes gemäß § 14 PassG, § 19 Abs. 2 PassG iVm § 14 PassG, § 92 FPG oder § 94 Abs. 5 iVm § 92 FPG versagt wurde,
 den Grenzübertritt zu verwehren. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, die von ihnen getroffenen Anordnungen nach Maßgabe des § 50 Abs. 2 und 3 SPG mit unmittelbarer Befehls- und Zwangsgewalt durchzusetzen.
-(7) Zur Durchführung der erkennungsdienstlichen Behandlung dürfen nur geeignete und besonders geschulte Bedienstete, welche der Verschwiegenheitspflicht unterliegen, ermächtigt werden. Die erkennungsdienstliche Behandlung hat unter Achtung der Menschenwürde und mit möglichster Schonung der Person zu erfolgen.
+(7) Zur Durchführung der erkennungsdienstlichen Behandlung dürfen nur geeignete und besonders geschulte Bedienstete, welche einer gesetzlichen Pflicht zur Geheimhaltung unterliegen, ermächtigt werden. Die erkennungsdienstliche Behandlung hat unter Achtung der Menschenwürde und mit möglichster Schonung der Person zu erfolgen.
 
 ## § 12b
 <!-- {"label":"§ 12b","id":"NOR40210081","since":"2018-12-23","amended_by":"BGBl. I Nr. 93/2018"} -->
