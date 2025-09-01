@@ -2295,7 +2295,7 @@ Eine Partei, welche die Echtheit einer Urkunde in muthwilliger Weise bestritten 
 (2) Die gemäß §§. 303, 307 und 316 gefassten Beschlüsse können durch ein abgesondertes Rechtsmittel nicht angefochten werden.
 
 ## § 320
-<!-- {"label":"§ 320","id":"NOR40041449","since":"2004-05-01","amended_by":"BGBl. I Nr. 29/2003"} -->
+<!-- {"label":"§ 320","id":"NOR40271318","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Vierter Titel.**
 **Beweis durch Zeugen.**
@@ -2304,7 +2304,7 @@ Eine Partei, welche die Echtheit einer Urkunde in muthwilliger Weise bestritten 
 Als Zeugen dürfen nicht vernommen werden:
 - 1. Personen, welche zur Mittheilung ihrer Wahrnehmungen unfähig sind, oder welche zur Zeit, auf welche sich ihre Aussage beziehen soll, zur Wahrnehmung der zu beweisenden Thatsache unfähig waren;
 - 2. Geistliche in Ansehung dessen, was ihnen in der Beichte oder sonst unter dem Siegel geistlicher Amtsverschwiegenheit anvertraut wurde;
-- 3. Staatsbeamte, wenn sie durch ihre Aussage das ihnen obliegende Amtsgeheimnis verletzen würden, insofern sie der Pflicht zur Geheimhaltung nicht durch ihre Vorgesetzten entbunden sind;
+- 3. Beamte über Umstände, hinsichtlich derer sie einer gesetzlichen Verpflichtung zur Geheimhaltung unterliegen, soweit sie nicht davon entbunden wurden;
 - 4. eingetragene Mediatoren nach dem Zivilrechts-Mediations-Gesetz, BGBl. I Nr. 29/2003, in Ansehung dessen, was ihnen im Rahmen der Mediation anvertraut oder sonst bekannt wurde.
 
 ## § 321

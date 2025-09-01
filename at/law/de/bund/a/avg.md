@@ -451,13 +451,13 @@ language_status: "official"
 § 47. Die Beweiskraft von öffentlichen Urkunden und Privaturkunden ist von der Behörde nach den §§ 292 bis 294, 296, 310 und 311 ZPO zu beurteilen. Dabei gilt § 292 Abs. 1 erster Satz ZPO jedoch mit der Maßgabe, daß inländische öffentliche Urkunden den Beweis auch über jene Tatsachen und Rechtsverhältnisse liefern, die die Voraussetzung für ihre Ausstellung bildeten und in der Urkunde ausdrücklich genannt sind; wenn die Behörde im Hinblick auf die besonderen Umstände des Einzelfalles dagegen Bedenken hat, daß die Urkunde diesen Beweis liefert, so kann sie der Partei auftragen, den Beweis auf andere Weise zu führen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40095831","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 48","id":"NOR40270753","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Zeugen**
 § 48. Als Zeugen dürfen nicht vernommen werden:
 - 1. Personen, die zur Mitteilung ihrer Wahrnehmungen unfähig sind oder die zur Zeit, auf die sich ihre Aussage beziehen soll, zur Wahrnehmung der zu beweisenden Tatsache unfähig waren;
 - 2. Geistliche darüber, was ihnen in der Beichte oder sonst unter dem Siegel geistlicher Amtsverschwiegenheit anvertraut wurde;
-- 3. mit Aufgaben der Bundes-, Landes- und Gemeindeverwaltung betraute Organe sowie Organe anderer Körperschaften des öffentlichen Rechts, wenn der Gegenstand ihrer Aussage der Amtsverschwiegenheit unterliegt und sie von der Pflicht zur Amtsverschwiegenheit nicht entbunden worden sind.
+- 3. mit der Besorgung von Geschäften der Bundes- oder Landesverwaltung, der Gesetzgebung oder der Gerichtsbarkeit betraute Organe, soweit sie hinsichtlich dieser Geschäfte einer gesetzlichen Pflicht zur Geheimhaltung unterliegen und davon nicht entbunden worden sind.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40205609","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
@@ -498,10 +498,12 @@ language_status: "official"
 (4) Der Bestellung zum nichtamtlichen Sachverständigen hat Folge zu leisten, wer zur Erstattung von Gutachten der erforderten Art öffentlich bestellt ist oder wer die Wissenschaft, die Kunst oder das Gewerbe, deren Kenntnis die Voraussetzung der geforderten Begutachtung ist, öffentlich als Erwerb ausübt oder zu deren Ausübung öffentlich angestellt oder ermächtigt ist. Nichtamtliche Sachverständige sind zu beeiden, wenn sie nicht schon für die Erstattung von Gutachten der erforderten Art im allgemeinen beeidet sind. Die §§ 49 und 50 gelten auch für nichtamtliche Sachverständige.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40148223","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 53","id":"NOR40270754","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
+**Befangenheit und Ausgeschlossenheit sowie Geheimhaltungspflicht der Sachverständigen**
 § 53. (1) Auf Amtssachverständige ist § 7 anzuwenden. Andere Sachverständige sind ausgeschlossen, wenn einer der Gründe des § 7 Abs. 1 Z 1, 2 und 4 zutrifft; außerdem können sie von einer Partei abgelehnt werden, wenn diese Umstände glaubhaft macht, die die Unbefangenheit oder Fachkunde des Sachverständigen in Zweifel stellen. Die Ablehnung kann vor der Vernehmung des Sachverständigen, später aber nur dann erfolgen, wenn die Partei glaubhaft macht, daß sie den Ablehnungsgrund vorher nicht erfahren oder wegen eines für sie unüberwindbaren Hindernisses nicht rechtzeitig geltend machen konnte.
 (2) Die Entscheidung über den Ablehnungsantrag erfolgt durch Verfahrensanordnung.
+(3) Die Sachverständigen sind zur Geheimhaltung aller ihnen ausschließlich aus ihrer Tätigkeit bekannt gewordenen Tatsachen verpflichtet, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist.
 
 ## § 53a
 <!-- {"label":"§ 53a","id":"NOR40154650","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->

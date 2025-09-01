@@ -293,12 +293,12 @@ Eine Verzichtserklärung muss freiwillig und unmissverständlich abgegeben werde
 Bei einer wesentlichen Änderung der für diese Beurteilung maßgeblichen Umstände ist das Strafverfahren einzuleiten oder fortzuführen.
 
 ## § 34a
-<!-- {"label":"§ 34a","id":"NOR40205664","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
+<!-- {"label":"§ 34a","id":"NOR40270757","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Information der Medien**
 § 34a. (1) Den Behörden obliegt die Information der Medien (§ 1 des Mediengesetzes – MedienG, BGBl. Nr. 314/1981) über die von ihnen geführten Ermittlungsverfahren nach Maßgabe der nachstehenden Absätze unter Berücksichtigung des Interesses der Öffentlichkeit an sachlicher Information über Verfahren von öffentlicher Bedeutung.
-(2) Eine Information der Medien ist nur zulässig, wenn durch ihren Zeitpunkt und Inhalt die Persönlichkeitsrechte der betroffenen Personen, der Grundsatz der Unschuldsvermutung sowie der Anspruch auf ein faires Verfahren nicht verletzt werden.
-(3) Auskünfte sind nicht zu erteilen, soweit schutzwürdige Geheimhaltungsinteressen entgegenstehen oder wenn durch die Auskunft der Zweck des Ermittlungsverfahrens gefährdet wäre.
+(2) Eine Information der Medien gemäß Abs. 1 ist nicht zulässig, soweit und solange eine Geheimhaltung aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist. Insbesondere dürfen durch den Zeitpunkt und den Inhalt der Information die Persönlichkeitsrechte der betroffenen Personen, der Grundsatz der Unschuldsvermutung und der Anspruch auf ein faires Verfahren nicht verletzt sowie der Zweck des Ermittlungsverfahrens nicht gefährdet werden.
+(3) Die Geheimhaltungsgründe gemäß Abs. 2 zweiter Satz sind auch bei der Erledigung von Informationsbegehren gemäß § 7 IFG zu berücksichtigen.
 
 ## § 34b
 <!-- {"label":"§ 34b","id":"NOR40205665","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->

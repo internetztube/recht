@@ -534,13 +534,15 @@ voraussichtlich mit wirtschaftlichem Nutzen abgebaut werden können und durch de
 § 64. Für Sicherstellungen im Sinn des § 58 Abs. 1 gelten die Vorschriften des bürgerlichen Rechtes. Über die Freigabe solcher Sicherstellungen oder von Teilen davon entscheidet die Behörde.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40243533","since":"2023-01-01","amended_by":"BGBl. I Nr. 60/2022"} -->
+<!-- {"label":"§ 65","id":"NOR40271047","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 65. (1) Das die aufgelassene Bergwerksberechtigung betreffende, in den vorgelegten Verzeichnissen ausgewiesene Karten- und Unterlagenmaterial ist geschützt und gesichert aufzubewahren.
 (2) Will der frühere Bergwerksberechtigte das Karten- und Unterlagenmaterial oder auch nur Teile davon nicht mehr aufbewahren, so hat er dies der Behörde anzuzeigen. Der § 59 Abs. 2 gilt sinngemäß.
 (3) Falls die GeoSphere Austria oder die Montanuniversität Leoben das ihnen ausgehändigte Karten- und Unterlagenmaterial oder auch nur Teile davon nicht mehr aufbewahren wollen, haben sie dies der Behörde bekanntzugeben. Der § 59 Abs. 2 letzter Satz gilt sinngemäß.
 (4) Das Karten- und Unterlagenmaterial darf nur mit Zustimmung der Behörde vernichtet werden. Dies gilt auch für Teile davon.
-(5) Die Einsicht in das Karten- und Unterlagenmaterial ist jedem zu gestatten, der ein berechtigtes Interesse darlegt. In Zweifelsfällen entscheidet die Behörde.
+(5) Für die Einsicht in das Karten- und Unterlagenmaterial gilt Folgendes:
+- 1. Soweit aufgrund der Bestimmungen des Art. 22a Abs. 2 des Bundes-Verfassungsgesetzes – BVG, BGBl. Nr. 1/1930, sowie des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, Zugang zum die aufgelassene Bergwerksberechtigung betreffenden Karten- und Unterlagenmaterial, das von der Behörde beansprucht wurde (§ 59 Abs. 2) und bei dieser aufliegt, zu gewähren ist, sind diese Informationen durch Einsichtnahme bei der Behörde zugänglich zu machen.
+- 2. Wird das die aufgelassene Bergwerksberechtigung betreffende Karten- und Unterlagenmaterial, in das Einsicht begehrt wird, von der zuletzt Bergwerksberechtigten weiterhin aufbewahrt (§ 59 Abs. 1) und liegt es bei dieser auf, so hat die Behörde dieser aufzutragen, die Einsichtnahme zu gewähren, soweit diejenige Person, die Einsicht begehrt, einen darauf gerichteten Antrag stellt, in dem sie glaubhaft macht, dass sie ein berechtigtes Interesse an der Einsichtnahme hat und ihr die Einsichtnahme von der zuletzt Bergwerksberechtigten verweigert wurde.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12091380","since":"1999-01-01"} -->
@@ -921,13 +923,15 @@ Weiters sind der Behörde die Änderung und die Auflösung eines Bergbaubetriebe
 (3) Zur Vorsorge für den Schutz der Umwelt hat der Bergbauberechtigte Maßnahmen zur Vermeidung von Einwirkungen zu treffen, die geeignet sind, insbesondere den Boden, den Pflanzenbestand oder den Tierbestand bleibend zu schädigen. Nach bergrechtlichen Vorschriften zulässige Veränderungen an Grundstücken sind hievon nicht betroffen, jedoch sind Einwirkungen der vorgenannten Art so gering wie möglich zu halten. Er hat ferner die im § 2 Abs. 1 angeführten Tätigkeiten so auszuüben, daß nach dem besten Stand der Technik vermeidbare Emissionen unterbleiben. Für die Bestimmung des besten Standes der Technik (beste verfügbare Techniken – BVT) gilt § 71a Abs. 1 der Gewerbeordnung 1994. Soweit es sich um die Bewirtschaftung bergbaulicher Abfälle handelt, hat der Bergbauberechtigte darüber hinaus Maßnahmen zur Vermeidung einer über das zumutbare Maß hinausgehenden Beeinträchtigung von Gewässern (§ 119 Abs. 5 letzter Satz) zu treffen und ferner den Stand der Technik im Hinblick auf die Eigenschaften der Abfallentsorgungsanlage, ihres Standortes und der Umweltbedingungen am Standort zu berücksichtigen. Der Einsatz einer bestimmten Technologie wird hierdurch nicht vorgeschrieben.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR12091424","since":"1999-01-01"} -->
+<!-- {"label":"§ 110","id":"NOR40271048","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Bergbaukartenwerk**
 § 110. (1) Der Bergbauberechtigte hat für jeden Bergbaubetrieb unter Aufsicht eines verantwortlichen Markscheiders ein Bergbaukartenwerk (Abs. 2) anfertigen und nachtragen zu lassen. Mit Bewilligung der Behörde kann für mehrere räumlich zusammenhängende Bergbaubetriebe in ihrem Verwaltungsbezirk ein gemeinsames Bergbaukartenwerk geführt werden, wenn dadurch die Richtigkeit, Genauigkeit und Vollständigkeit des Bergbaukartenwerkes nicht beeinträchtigt wird.
 (2) Das Bergbaukartenwerk hat geometrisch richtig, vollständig und deutlich besonders die Bergbauanlagen und die in Bergbaugebieten sowie in Gewinnungsfeldern von Kohlenwasserstoffen gelegenen Teile der Tagesoberfläche darzustellen.
 (3) Der Behörde sind auf Verlangen Kopien oder Auszüge von Teilen des Bergbaukartenwerkes zum Amtsgebrauch vom Bergbauberechtigten zu überlassen. Die Kopien oder Auszüge können von Hand, auf mechanischem oder fotomechanischem Wege, automationsunterstützt oder nach einem sonstigen von der Behörde für geeignet befundenen Verfahren hergestellt werden. Diese kann auch verlangen, daß die ihr überlassenen Kopien oder Auszüge nachgetragen oder durch den neuesten Stand wiedergebende Kopien oder Auszüge ersetzt werden.
-(4) Die Einsichtnahme in die bei der Behörde befindlichen Kopien oder Auszüge (Abs. 3) ist nur demjenigen zu gewähren, der ein berechtigtes Interesse der Behörde gegenüber glaubhaft macht. Sie ist auf den Teil zu beschränken, auf den sich das Interesse bezieht. Vor Gewährung der Einsichtnahme ist der Bergbauberechtigte zu hören. Diesem ist auch Gelegenheit zu geben, bei der Einsichtnahme zugegen zu sein. Liegen Kopien oder Auszüge der Teile des Bergbaukartenwerkes, in die Einsicht begehrt wird, nicht bei der Behörde auf, so kann unter den genannten Voraussetzungen beim Bergbauberechtigten in das Bergbaukartenwerk eingesehen werden. Auf Verlangen hat daran ein Organ der Behörde teilzunehmen.
+(4) Für die Einsichtnahme in das Bergbaukartenwerk gilt Folgendes:
+- 1. Soweit aufgrund der Bestimmungen des Art. 22a Abs. 2 des Bundes-Verfassungsgesetzes – BVG, BGBl. Nr. 1/1930, sowie des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, Zugang zu bei der Behörde befindlichen Kopien oder Auszügen von Teilen des Bergbaukartenwerks (Abs. 3) zu gewähren ist, sind diese Informationen durch Einsichtnahme bei der Behörde zugänglich zu machen. Dabei hat die Informationswerberin die Bestandteile des Bergbaukartenwerks, auf die sich das Interesse bezieht, möglichst präzise zu bezeichnen. Der Bergbauberechtigten ist Gelegenheit zu geben, bei der Einsichtnahme anwesend zu sein.
+- 2. Liegen bei der Behörde Kopien oder Auszüge der Teile des Bergbaukartenwerkes, in die Einsicht begehrt wird, nicht auf, so hat die Behörde der Bergbauberechtigten aufzutragen, die Einsichtnahme zu gewähren, soweit diejenige Person, die Einsicht begehrt, einen darauf gerichteten Antrag stellt, in dem sie glaubhaft macht, dass sie ein berechtigtes Interesse an der Einsichtnahme hat und ihr die Einsichtnahme von der Bergbauberechtigten verweigert wurde. Dabei hat die Informationswerberin die Bestandteile des Bergbaukartenwerks, auf die sich das Interesse bezieht, möglichst präzise zu bezeichnen.
 (5) Die Zeitabstände, in denen das Bergbaukartenwerk nachzutragen ist (Abs. 1), dessen Aufbau, Inhalt, Anfertigung und Führung, Ausgestaltung sowie die einzuhaltende Genauigkeit der erforderlichen markscheiderischen Messungen bestimmt nach dem Stand der montanistischen Wissenschaften, dem technischen Stand des Markscheidewesens und den Erfordernissen der Sicherheit der Bundesminister für wirtschaftliche Angelegenheiten durch Verordnung.
 
 ## § 111
@@ -1851,32 +1855,53 @@ zu erlassen.
 § 184. Bei Durchführung von Tätigkeiten der im § 2 Abs. 1 genannten Art durch Fremdunternehmer gelten die sonst von diesen einzuhaltenden Rechtsvorschriften nur soweit, als dieses Bundesgesetz, die auf Grund dieses Bundesgesetzes erlassenen Verordnungen oder die sonstigen von den Behörden anzuwendenden Rechtsvorschriften nicht besonderes bestimmen.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR40026452","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
+<!-- {"label":"§ 185","id":"NOR40271049","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **IX. Abschnitt**
-**Vormerkungen und Übersichtskarten (Bergbauinformationssystem BergIS)**
-§ 185. (1) Der Bundesminister für Wirtschaft und Arbeit hat Vormerkungen über alle Bergbauberechtigungen sowie Übersichtskarten zu führen, aus denen die Bergbaugebiete (§ 153 Abs. 1) und diejenigen Gebiete zu ersehen sind, auf die sich die Bergbauberechtigungen beziehen. In den Übersichtskarten sind die Bergbaugebiete, auf die sich der Geltungsbereich einer Verordnung nach § 156 Abs. 5 bezieht, besonders zu kennzeichnen.
-(2) Die Vormerkungen und die Eintragungen in die Übersichtskarten haben keine rechtsbegründende, rechtsändernde oder sonstige rechtsgestaltende Wirkung.
-(3) Der Bundesminister für Wirtschaft und Arbeit hat die Vormerkungen und Übersichtskarten automationsunterstützt zu führen (Bergbauinformationssystem BergIS), Auszüge daraus automationsunterstützt herzustellen und die in Abs. 4 lit. a bis d angeführten Daten für das Internet in geeigneter Form aufzubereiten.
-(4) Das Bergbauinformationssystem hat zu umfassen:
-- a) Angaben zur Bergbauberechtigung: Art, Bezeichnung, Geltungsdauer sowie die Lage nach Gemeinde, Katastralgemeinde (Nummer und Name) und soweit es sich um Bergbaugebiete gemäß § 153 Abs. 1 handelt nach Grundstücken,
-- b) die rechtsbegründenden, rechtsändernden und sonstigen rechtsgestaltenden Daten über Bergbauberechtigungen,
-- c) die Übersichtskarten,
-- d) Angaben zum Bergbauberechtigten: bei natürlichen Personen Name, Geburtsdatum und Zustelladresse, bei juristischen Personen und Personengesellschaften des Handelsrechts Name, Rechtsform, Firmenbuchnummer und Sitz,
-- e) Angaben zum Bergbaubevollmächtigten: Name, Geburtsdatum, Wohnsitz und Zustelladresse,
-- f) Angaben zum Fremdunternehmer, der nicht ausschließlich Tätigkeiten gewerblicher Natur obertags durchführt: bei natürlichen Personen Name, Geburtsdatum und Zustelladresse, bei juristischen Personen und Personengesellschaften des Handelsrechts Name, Rechtsform, Firmenbuchnummer und Sitz,
-- g) Angaben zu den verantwortlichen Personen: Name, Geburtsdatum, Dienstanschrift, Bestellung und Funktion,
-- h) die in § 108 angeführten Angaben zum Bergbaubetrieb, zu selbständigen Betriebsabteilungen und zu Betriebsstätten,
-- i) die rechtsbegründenden, rechtsändernden und sonstigen rechtsgestaltenden Daten über die Betriebsstätten und über den Bergbaubevollmächtigten, den Fremdunternehmer und die verantwortlichen Personen,
-- j) die Art, Beschaffenheit und Menge des mineralischen Rohstoffes innerhalb des von der Gewinnungsberechtigung erfassten Raumes oder die Ausdehnung der geologischen Struktur,
-- k) Angaben zu § 112 Abs. 4,
-- l) die Bergbaubetriebsart.
-(5) Die Einsicht in die in Abs. 4 lit. a bis d angeführten Daten ist jedem gestattet. Die Einsicht in die in Abs. 4 lit. e bis l angeführten Daten sowie die Übermittlung dieser Daten ist nur zulässig, soweit dies zur Wahrung eines berechtigten Interesses an der Auskunft erforderlich ist, das die schutzwürdigen Interessen des Betroffenen an der Geheimhaltung überwiegt. Das berechtigte Interesse an der Einsicht oder Übermittlung der im Abs. 4 lit. e bis l angeführten Daten ist glaubhaft zu machen.
-(6) Vom Bergbauinformationssystem BergIS können nach Maßgabe des Abs. 5 Auszüge verlangt werden. Die Auszüge können nach Maßgabe der technischen Möglichkeiten schriftlich oder automationsunterstützt zur Verfügung gestellt werden.
-(7) Das Bundesministerium für Wirtschaft und Arbeit hat der Wirtschaftskammer Österreich die in das BergIS einzutragenden Daten zu übermitteln, soweit dies zur Wahrnehmung der den Wirtschaftskammern gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bildet.
-(8) Die Übermittlung von in das BergIS einzutragenden Daten durch das Bundesministerium für Wirtschaft und Arbeit an die Bezirksverwaltungsbehörden und an die Landeshauptmänner ist zulässig, soweit dies zur Wahrnehmung der diesen Behörden gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bildet.
-(9) Die Bezirksverwaltungsbehörden und die Landeshauptmänner sind verpflichtet, dem Bundesminister für Wirtschaft und Arbeit die in Abs. 4 genannten Daten aus ihrem Vollzugsbereich automatisationsunterstützt bekannt zu geben.
-(10) Auf die in Abs. 4 lit. a bis d angeführten Daten sowie auf die Übermittlung von Daten gemäß Abs. 7 bis 9 ist § 26 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, nicht anzuwenden.
+**Bergbauinformationssystem – BergIS**
+§ 185. (1) Der Bundesminister für Finanzen hat ein elektronisches Register zu führen, in das die in Abs. 4 angeführten Angaben einzutragen sind (Bergbauinformationssystem – BergIS).
+(2) Die Eintragungen in das BergIS haben keine rechtsbegründende, rechtsändernde oder sonstige rechtsgestaltende Wirkung.
+(3) Die Bezirksverwaltungsbehörden und die Landeshauptleute sind verpflichtet, dem Bundesminister für Finanzen die in Abs. 4 genannten Daten aus ihrem Vollzugsbereich automatisationsunterstützt bekannt zu geben.
+(4) Das BergIS hat jedenfalls folgende Angaben zu umfassen:
+- 1. Angaben zu allen Bergbauberechtigungen:
+  - a) Art, Geltungsdauer und gegebenenfalls Bezeichnung und
+  - b) die rechtsbegründenden, rechtsändernden und sonstigen rechtsgestaltenden Daten
+- 2. Angaben zur Lage des jeweils von der Bergbauberechtigung erfassten Raumes:
+  - a) Bei einem Freischurf:
+    - – Koordinaten des Freischurfmittelpunktes (§ 10 Abs. 2),
+    - – vom Freischurf betroffene Katastralgemeinden (Nummern und Namen) und
+    - – gegebenenfalls Angabe, in welchem Freischurfgebiet der Freischurf liegt;
+  - b) Bei einem Grubenmaß und einer Überschar, einem Gewinnungsfeld mit Ausnahme jener auf Vorkommen von Kohlenwasserstoffen sowie einem Speicherfeld:
+    - – Koordinaten der Eckpunkte der Schnittfigur des Raumes, auf den sich die Bergbauberechtigung bezieht (§ 27 Abs. 1 Z 7, § 35 Abs. 1 Z 5, § 75 Abs. 1 Z 3, § 91 Abs. 1 Z 5),
+    - – Katastralgemeinden (Nummern und Namen) sowie Grundstücke und Grundstücksteile (Nummern) im Zeitpunkt der Verleihung, die von der Schnittfigur des Raumes, auf den sich die Bergbauberechtigung bezieht, betroffen sind;
+  - c) Bei einem Aufsuchungsgebiet gemäß § 69:
+    - – Koordinaten der Eckpunkte des Aufsuchungsgebiets und
+    - – vom Aufsuchungsgebiet betroffene Katastralgemeinden (Nummern und Namen);
+  - d) Bei einem Gewinnungsfeld auf Vorkommen von Kohlenwasserstoffen:
+    - – Koordinaten der Eckpunkte der Schnittfigur des Raumes, auf den sich die Bergbauberechtigung bezieht (§ 75 Abs. 1 Z 3) und
+    - – von der Schnittfigur des Raumes, auf den sich die Bergbauberechtigung bezieht, betroffene Katastralgemeinden (Nummern und Namen);
+  - e) Bei Grundstücken und Grundstücksteilen, auf die sich ein genehmigter Gewinnungsbetriebsplan für grundeigene mineralische Rohstoffe bezieht:
+    - – Koordinaten der Eckpunkte der Grundstücke und Grundstücksteile, auf die sich die Bergbauberechtigung bezieht (§ 80 Abs. 2 Z 5) und
+    - – Katastralgemeinden (Nummern und Namen) sowie Grundstücke und Grundstücksteile (Nummern) zum Zeitpunkt der Genehmigung des Gewinnungsbetriebsplans;
+- 3. Angaben zu den Bergbauberechtigten:
+  - a) Bei natürlichen Personen: Name, Geburtsdatum, Wohnsitz und gegebenenfalls abweichende Zustelladresse
+  - b) Bei juristischen Personen und eingetragenen Personengesellschaften: Name, Rechtsform, Sitz und gegebenenfalls Firmenbuchnummer oder Vereinsregisternummer
+  - c) Gegebenenfalls Angaben zur Bergbaubevollmächtigten: Name, Geburtsdatum, Wohnsitz und Zustelladresse sowie die rechtsbegründenden, rechtsändernden und sonstigen rechtsgestaltenden Daten über die Bergbaubevollmächtigte;
+- 4. Sofern ein Bergbaubetrieb besteht:
+  - a) Angaben zu den bestellten verantwortlichen Personen: Name, Geburtsdatum, Wohnsitz und gegebenenfalls abweichende Zustelladresse, Funktion sowie die rechtsbegründenden, rechtsändernden und sonstigen rechtsgestaltenden Daten über die verantwortlichen Personen,
+  - b) die in § 108 angeführten Angaben zum Bergbaubetrieb, zu selbständigen Betriebsabteilungen und zu Betriebsstätten,
+  - c) Angabe der Betriebsstättenart (§ 1 Z 26) für jede Betriebsstätte und
+  - d) Angabe, ob ein Bergbau geringer Gefährlichkeit vorliegt (§ 112 Abs. 4) für jede Gewinnungsstätte;
+- 5. Gegebenenfalls Angaben zur Fremdunternehmerin, die nicht ausschließlich Tätigkeiten gewerblicher Natur obertags durchführt:
+  - a) Bei natürlichen Personen: Name, Geburtsdatum, Wohnsitz und gegebenenfalls abweichende Zustelladresse;
+  - b) Bei juristischen Personen und eingetragenen Personengesellschaften: Name, Rechtsform, Sitz und gegebenenfalls Firmenbuchnummer oder Vereinsregisternummer;
+- 6. Art, Beschaffenheit und Menge des mineralischen Rohstoffes innerhalb des von der Gewinnungsberechtigung erfassten Raumes oder die Ausdehnung der geologischen Struktur;
+- 7. Angaben zu Bergbaugebieten, auf die sich der Geltungsbereich einer Verordnung nach § 156 Abs. 5 bezieht;
+- 8. Angaben zu Grundstücken und Grundstücksteilen, die nach § 154 Abs. 2 als Bergbaugebiet bezeichnet worden sind und
+- 9. Angaben zu Bergbaugebieten, die aufgrund des § 209 Abs. 1 bestehen.
+(5) Der Bundesminister für Finanzen hat die in Abs. 4 Z 1 und Z 3 lit. a und lit. b angeführten Daten aufzubereiten und (mit Ausnahme von Geburtsdatum, Wohnsitz und Zustelladresse natürlicher Personen) in einer für jedermann zugänglichen Art und Weise im Internet zu veröffentlichen. Weiters hat der Bundesminister für Finanzen die in Abs. 4 Z 2 genannte Lage der jeweils von der Bergbauberechtigung erfassten Räume sowie die Lage der in Abs. 4 Z 7 bis 9 genannten Bergbaugebiete auf einer Übersichtskarte darzustellen und diese in einer für jedermann zugänglichen Art und Weise im Internet zu veröffentlichen.
+(6) Die Übermittlung von in das BergIS einzutragenden Daten durch das Bundesministerium für Finanzen an die Bezirksverwaltungsbehörden und an die Landeshauptleute ist zulässig, soweit dies zur Wahrnehmung der diesen Behörden gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bildet.
+(7) Das Bundesministerium für Finanzen hat der Wirtschaftskammer Österreich die in das BergIS einzutragenden Daten zu übermitteln, soweit dies zur Wahrnehmung der den Wirtschaftskammern gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bildet.
 
 ## § 186
 <!-- {"label":"§ 186","id":"NOR12091500","since":"1999-01-01"} -->
@@ -2269,10 +2294,10 @@ festzusetzen und den gemäß den zur Verfügung gestellten Notfallplänen (§ 18
 § 221. Soweit in diesem Bundesgesetz personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der geschlechtsspezifischen Form zu verwenden.
 
 ## § 221a
-<!-- {"label":"§ 221a","id":"NOR40172331","since":"2015-07-10","amended_by":"BGBl. I Nr. 80/2015"} -->
+<!-- {"label":"§ 221a","id":"NOR40271050","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Verweise auf andere Bundesgesetze**
-§ 221a. Soweit in diesem Bundesgesetz auf Bestimmungen der Exekutionsordnung, RGBl. Nr. 79/1896, der Gewerbeordnung 1994, BGBl. Nr. 194, des Umweltverträglichkeitsprüfungsgesetzes 2000 (UVP-G 2000), BGBl. Nr. 697/1993, des Wasserrechtsgesetzes 1959 (WRG 1959), BGBl. Nr. 215/1959, des Arbeitsinspektionsgesetzes 1993 (ArbIG), BGBl. Nr. 27/1993, des Eisenbahngesetzes 1957, BGBl. Nr. 60/1957, des Immissionsschutzgesetzes – Luft (IG-L), BGBl. I Nr. 115/1997, des Bundes-Umgebungslärmschutzgesetzes (Bundes-LärmG), BGBl. I Nr. 60/2005, des Eisenbahn-Enteignungsentschädigungsgesetzes, BGBl. Nr. 71/1954, des Bundesstraßengesetzes 1971, BGBl Nr. 286, des ArbeitnehmerInnenschutzgesetzes, BGBl. Nr. 450/1994, des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, der Bundesabgabenordnung, BGBl. Nr. 194/1961, der Abgabenexekutionsordnung, BGBl. Nr. 104/1949, und des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39, verwiesen wird, sind diese in ihrer jeweils geltenden Fassung zu verwenden. Dies gilt nicht, wenn ausdrücklich eine bestimmte Fassung der verwiesenen Norm angeführt ist.
+§ 221a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden. Dies gilt nicht, wenn ausdrücklich eine bestimmte Fassung der verwiesenen Bestimmung angeführt ist.
 
 ## § 222
 <!-- {"label":"§ 222","id":"NOR40078192","since":"2006-07-01","amended_by":"BGBl. I Nr. 84/2006"} -->

@@ -457,66 +457,61 @@ sein Besteuerungsrecht nicht endgültig in jenem Umfang ausgeübt hat, von dem d
 ## § 48a
 <!-- {"label":"§ 48a","id":"NOR40271071","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**E. Abgabenrechtliche Geheimhaltungspflicht.**
-§ 48a. (1) Im Zusammenhang mit der Durchführung von Abgabenverfahren, Monopolverfahren (§ 2 lit. b) oder Finanzstrafverfahren besteht die Verpflichtung zur abgabenrechtlichen Geheimhaltung.
-(2) Ein Beamter (§ 74 Abs. 1 Z 4 Strafgesetzbuch) oder ehemaliger Beamter verletzt diese Pflicht, wenn er
-- a) der Öffentlichkeit unbekannte Verhältnisse oder Umstände eines anderen, die ihm ausschließlich kraft seines Amtes in einem Abgaben- oder Monopolverfahren oder in einem Finanzstrafverfahren anvertraut oder zugänglich geworden sind,
-- b) den Inhalt von Akten eines Abgaben- oder Monopolverfahrens oder eines Finanzstrafverfahrens oder
-- c) den Verlauf der Beratung und Abstimmung der Senate im Abgabenverfahren oder Finanzstrafverfahren
-unbefugt offenbart oder verwertet.
-(3) Jemand anderer als die im Abs. 2 genannten Personen verletzt die abgabenrechtliche Geheimhaltungspflicht, wenn er der Öffentlichkeit unbekannte Verhältnisse oder Umstände eines anderen, die ihm ausschließlich
-- a) durch seine Tätigkeit als Sachverständiger oder als dessen Hilfskraft in einem Abgaben- oder Monopolverfahren oder in einem Finanzstrafverfahren,
-- b) aus Akten(inhalten) oder Abschriften (Ablichtungen) eines Abgaben- oder Monopolverfahrens oder eines Finanzstrafverfahrens oder
-- c) durch seine Mitwirkung bei der Personenstands- und Betriebsaufnahme
-anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
-(4) Die Offenbarung oder Verwertung von Verhältnissen oder Umständen ist befugt,
-- a) wenn sie der Durchführung eines Abgaben- oder Monopolverfahrens oder eines Finanzstrafverfahrens dient,
-- b) wenn sie auf Grund einer gesetzlichen Verpflichtung erfolgt oder wenn sie im zwingenden öffentlichen Interesse gelegen ist,
-- c) wenn ein schutzwürdiges Interesse offensichtlich nicht vorliegt oder ihr diejenigen zustimmen, deren Interessen an der Geheimhaltung verletzt werden könnten oder
-- d) soweit sie nach § 48b Abs. 2, 3 oder 4 befugt ist.
+**E. Geheimhaltungspflicht und Datenschutz**
+**Abgabenrechtliche Geheimhaltungspflicht**
+§ 48a. (1) Im Zusammenhang mit der Durchführung von Abgabenverfahren, Tabakmonopolverfahren, Finanzstrafverfahren und abgabenrechtlichen Verwaltungsstrafverfahren besteht die Pflicht zur abgabenrechtlichen Geheimhaltung personenbezogener Daten. Daten, die sich auf juristische Personen oder auf Personenvereinigungen (Personengemeinschaften) beziehen, sind für Zwecke dieser Bestimmung wie personenbezogene Daten zu behandeln.
+(2) Ein Beamter (§ 74 Abs. 1 Z 4 des Strafgesetzbuches – StGB, BGBl. Nr. 60/1974) oder ehemaliger Beamter verletzt diese Pflicht, wenn er
+- 1. der Öffentlichkeit unbekannte personenbezogene Daten, die ihm ausschließlich kraft seines Amtes in einem der in Abs. 1 angeführten Verfahren anvertraut wurden oder zugänglich geworden sind,
+- 2. den Inhalt von Akten eines der in Abs. 1 angeführten Verfahren oder
+- 3. den Verlauf der Beratung und Abstimmung der Senate oder der Kollegialorgane einer Gemeinde im Abgabenverfahren, Finanzstrafverfahren oder abgabenrechtlichen Verwaltungsstrafverfahren
+unzulässigerweise offenbart oder verwertet.
+(3) Eine Person, die weder Beamter noch ehemaliger Beamter im Sinn des Abs. 2 ist und an einem der in Abs. 1 angeführten Verfahren mitwirkt, verletzt diese Pflicht, wenn sie der Öffentlichkeit unbekannte personenbezogene Daten, die ihr ausschließlich aufgrund dieses Verfahrens anvertraut wurden oder zugänglich geworden sind, unzulässigerweise offenbart oder verwertet. Dies betrifft insbesondere eine Person, die anlässlich eines Auftrags einer Verwaltungsbehörde oder eines Gerichts in einem solchen Verfahren eine Dienstleistung erbringt oder zu ihrer Erbringung herangezogen wird.
+(4) Zulässig ist die Offenbarung oder Verwertung von personenbezogenen Daten, die durch die abgabenrechtliche Geheimhaltungspflicht geschützt sind, insoweit, als sie der Durchführung eines der in Abs. 1 angeführten Verfahren dient oder sonst eine datenschutzrechtliche Grundlage für die zur Offenbarung oder Verwertung erforderliche Datenverarbeitung vorliegt. Das ist insbesondere bei einer gesetzlichen Verpflichtung zur Informationserteilung aufgrund des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, der Fall. Die Offenbarung oder Verwertung von personenbezogenen Daten gegenüber Verwaltungsbehörden oder Gerichten, die weder in Erfüllung einer rechtlichen Verpflichtung noch im lebenswichtigen Interesse des Betroffenen oder mit seiner Zustimmung erfolgt, ist nur zulässig, wenn die Verwaltungsbehörde oder das Gericht bei der Ermittlung des Sachverhaltes von Amts wegen vorzugehen hat.
 
 ## § 48b
 <!-- {"label":"§ 48b","id":"NOR40271072","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-§ 48b. (1) Die Abgabenbehörden sind verpflichtet, von ihnen aufgegriffene Umstände über Personen, die unter § 4 Abs. 4 ASVG fallen könnten, im Wege des Austausches von Nachrichten für Zwecke der Durchführung des Versicherungs-, Melde- und Beitragswesens der Österreichischen Gesundheitskasse mitzuteilen.
-(2) Die Abgabenbehörden sind berechtigt, die zuständigen Behörden zu verständigen, wenn sie im Rahmen ihrer Tätigkeit zu einem begründeten Verdacht gelangen, dass eine Übertretung arbeitsrechtlicher, sozialversicherungsrechtlicher, gewerberechtlicher, finanzmarktrechtlicher oder berufsrechtlicher Vorschriften oder eine Übertretung der vorgeschriebenen Auflagen für die Zulassung oder Bewilligung einer Probe- oder Überstellungsfahrt oder eine widerrechtliche Verwendung von Kraftfahrzeugen und Anhängern mit ausländischem Kennzeichen vorliegt.
-(2a) Die Abgabenbehörden, an die aufgrund von § 18 Abs. 11 und 12 UStG 1994 Aufzeichnungen übermittelt worden sind, dürfen diese den Abgabenbehörden der Länder und Gemeinden, die mit der Erhebung von Abgaben auf die Nächtigung und sonstige (vorübergehende) Aufenthalte betraut sind, in jenem Umfang übermitteln, der für den Vollzug der jeweiligen Abgabe erforderlich ist. Voraussetzung ist, dass die jeweilige Abgabenbehörde
-- 1. eine entsprechende Anfrage gestellt hat und
-- 2. bestätigt hat, dass die zu übermittelnden Daten für Zwecke der Abgabenerhebung erforderlich sind.
-(Anm.: Z 3 aufgehoben durch Art. 5 Z 2 lit. d, BGBl. I Nr. 3/2021)
-Der Bundesminister für Finanzen hat mit Verordnung den Ablauf sowie den ersten Einsatzzeitpunkt der Anfragestellung und der Datenübermittlung zu bestimmen.
-(2b) Die Abgabenbehörden sind berechtigt, den Finanzstrafbehörden für Zwecke der Sicherung, Einhebung und Einbringung der Geldstrafen und Wertersätze sowie im Finanzstrafverfahren angefallener sonstiger Geldansprüche Daten zu übermitteln.
-  - (3) 1. Der Bundesminister für Finanzen ist zur Übermittlung des bei der Stammzahlenregisterbehörde gemäß § 10 Abs. 2 des EGovernment-Gesetzes, BGBl. I Nr. 10/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016, angeforderten verschlüsselten bereichsspezifischen Personenkennzeichens Zustellungen (vbPK-ZU) an
-    - a) einen Verantwortlichen des öffentlichen Bereichs (§ 26 Abs. 1 des Datenschutzgesetzes, BGBl. I Nr. 165/1999 – DSG),
-    - b) einen zugelassenen Zustelldienst (§ 30 des Zustellgesetzes – ZustG),
-    - c) ein Unternehmen, das einen Universaldienst (§ 3 Z 4 des Postmarktgesetzes, BGBl. I Nr. 123/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2015) betreibt, und
-    - d) einen Betreiber eines Anzeigemoduls (§ 37b ZustG)
-berechtigt. Voraussetzung dafür ist, dass der Bundesminister für Finanzen zur Anforderung und Übermittlung des vbPK-ZU unter Verwendung der einem Teilnehmer an FinanzOnline von den Abgabenbehörden gemäß § 1 der FinanzOnline-Verordnung 2006 – FOnV 2006, BGBl. II Nr. 97/2006, in der Fassung der Verordnung BGBl. II Nr. 46/2016, erteilten Teilnehmeridentifikation, Benutzeridentifikation und des persönlichen Passworts in der dafür vorgesehenen Weise elektronisch aufgefordert wurde.
-(Anm.: Z 2 aufgehoben durch Art. 7 Z 1 lit. a, BGBl. I Nr. 104/2018)
-  - 3. Im Zug einer elektronischen Zustellung kann der Bundesminister für Finanzen dem Betreiber eines Anzeigemoduls die in den Datenbeständen der Finanzverwaltung aktuell erfassten elektronischen Verständigungsadressen des Empfängers übermitteln.
-  - 4. Wird ein Dokument über FinanzOnline elektronisch zugestellt, hat der Bundesminister für Finanzen zum Zweck der Anzeige der das Dokument beschreibenden Daten und der Abholung des Dokuments im Anzeigemodul (§ 37b ZustG) nach Maßgabe der technischen Voraussetzungen dem Betreiber des Anzeigemoduls die das Dokument beschreibenden Daten sowie die elektronische Information für die technische Möglichkeit der elektronischen identifizierten und authentifizierten Abholung des Dokuments zu übermitteln und die Anzeige des Dokuments direkt an zur Abholung berechtigte Personen zuzulassen. In diesem Fall gilt Folgendes:
-    - a) Zur Abholung berechtigte Personen sind der Empfänger und, soweit dies nicht ausgeschlossen worden ist, eine zur Empfangnahme bevollmächtigte Person.
-    - b) Der Betreiber des Anzeigemoduls ist gesetzlicher Auftragsverarbeiter im Sinn des Art. 4 Z 8 DSGVO für den Bundesminister für Finanzen insbesondere zum Zweck der Identifikation und Authentifikation von zur Abholung berechtigten Personen.
-    - c) Das Anzeigemodul hat sämtliche Daten über die Abholung durch den Empfänger zu protokollieren und an den Bundesminister für Finanzen elektronisch zu übermitteln.
-(4) Die Abgabenbehörden sind in folgenden Fällen berechtigt, der Finanzmarktaufsichtsbehörde (FMA) durch Erteilung von Auskünften Amtshilfe zu leisten:
-- 1. bei Vorliegen substantiierter Hinweise auf Verletzungen von Bestimmungen der in § 2 Abs. 1 bis 4 des Finanzmarktaufsichtsbehördengesetzes – FMABG, BGBl. I Nr. 97/2001, angeführten Bundesgesetze, einschließlich Hinweise auf unerlaubte Geschäftsbetriebe gemäß den in § 22b Abs. 1 FMABG und § 32b des Finanzmarkt-Geldwäschegesetzes – FMGwG, BGBl. I Nr. 118/2016, genannten Bestimmungen, sowie Pflichtverletzungen nach dem FMGwG von Verpflichteten nach § 1 Abs. 1 FMGwG;
-- 2. bei Vorliegen substantiierter Hinweise, dass Unternehmen, die über eine Berechtigung nach einem der in § 2 Abs. 1 bis 4 FMABG angeführten Bundesgesetze verfügen, in Anlagebetrug oder systematisch in Modelle der Steuerhinterziehung involviert sind;
-- 3. bei Abgabenrückständen, wenn diese im Zusammenhang mit der Prüfung geordneter wirtschaftlicher Verhältnisse oder Eigentümerkontrollverfahren im Einzelfall von der FMA als erforderlich angesehen werden.
-Im Rahmen der Amtshilfe nach Z 1 bis 3 sind möglichst genaue und umfassende Angaben über die betroffenen natürlichen oder juristischen Personen und eine Zusammenfassung des Sachverhalts zu übermitteln. Die Erteilung von Auskünften kann in den Fällen der Z 1 und 2 auch ohne vorhergehendes Ersuchen der FMA erfolgen. Die Übermittlung substantiierter Hinweise nach Z 1 hat ausschließlich durch das Finanzamt für Großbetriebe, jene nach Z 2 hat durch die Abgabenbehörde, die jeweils davon Kenntnis erlangt hat, zu erfolgen. Sofern in Fällen der Z 2 eine Sachverhaltsdarstellung oder Anzeige an die Staatsanwaltschaft erfolgt, ist diese der FMA zur Kenntnis zu bringen.
+**Allgemeine Grundlage für die Datenverarbeitung**
+§ 48b. (1) Die ganz oder teilweise automatisierte sowie die nichtautomatisierte Verarbeitung personenbezogener Daten durch eine Abgabenbehörde ist zulässig, wenn sie für Zwecke der Abgabenerhebung oder sonst zur Erfüllung ihrer Aufgaben oder in Ausübung öffentlicher Gewalt, die ihr übertragen wurde, erforderlich ist.
+(2) Die Verarbeitung besonderer Kategorien personenbezogener Daten im Sinne des Art. 9 Abs. 1 DSGVO durch eine Abgabenbehörde ist zulässig, wenn die Voraussetzungen des Abs. 1 und ein erhebliches öffentliches Interesse im Sinne des Art. 9 Abs. 2 lit. g DSGVO vorliegen.
 
 ## § 48c
 <!-- {"label":"§ 48c","id":"NOR40271073","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-§ 48c. Für Landes- und Gemeindeabgaben gilt Folgendes:
-- 1. § 48a gilt auch für in einem abgabenrechtlichen Verwaltungsstrafverfahren anvertraute oder zugänglich gewordene Verhältnisse oder Umstände sowie für den Inhalt von Akten eines abgabenrechtlichen Verwaltungsstrafverfahrens. Die Offenbarung oder Verwertung nach § 48a Abs. 4 ist weiters zulässig, wenn sie der Durchführung eines abgabenrechtlichen Verwaltungsstrafverfahrens dient.
-- 2. Für Abgabenbehörden der Länder und Gemeinden gilt § 48b nicht.
+**Besondere Grundlagen für die Datenverarbeitung**
+§ 48c. (1) Die Abgabenbehörden sind verpflichtet, von ihnen aufgegriffene Umstände über Personen, die unter § 4 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBl. Nr. 189/1955, fallen könnten, im Wege des Austausches von Nachrichten für Zwecke der Durchführung des Versicherungs-, Melde- und Beitragswesens der Österreichischen Gesundheitskasse mitzuteilen.
+(2) Gelangen die Abgabenbehörden im Rahmen ihrer Tätigkeit zu einem begründeten Verdacht, dass insbesondere eine Übertretung arbeitsrechtlicher, sozialversicherungsrechtlicher, gewerberechtlicher, finanzmarktrechtlicher oder berufsrechtlicher Vorschriften oder eine Übertretung der vorgeschriebenen Auflagen für die Zulassung oder Bewilligung einer Probe- oder Überstellungsfahrt oder eine widerrechtliche Verwendung von Kraftfahrzeugen und Anhängern mit ausländischem Kennzeichen vorliegt, sind sie berechtigt, die für die Vollziehung des jeweiligen Materiengesetzes zuständige Behörde darüber zu verständigen.
+(3) Die Abgabenbehörden sind berechtigt, personenbezogene Daten ganz oder teilweise automatisiert sowie nichtautomatisiert zu verarbeiten, wenn diese im Rahmen behörden- oder gerichtsinterner Ausbildungs- oder Schulungsmaßnahmen nur mit unverhältnismäßig hohem Aufwand pseudonymisiert werden könnten.
+(4) Die Abgabenbehörden sind berechtigt, zum Zweck der Validierung von elektronischen Signaturen und Siegeln das zentrale Prüfservice für elektronische Dokumente der Rundfunk und Telekom Regulierungs-GmbH (RTR) zu nutzen.
+(5) Die Abgabenbehörden, an die aufgrund von § 18 Abs. 11 und 12 des Umsatzsteuergesetzes 1994 – UStG 1994, BGBl. Nr. 663/1994, Aufzeichnungen übermittelt worden sind, dürfen diese den Abgabenbehörden der Länder und Gemeinden, die mit der Erhebung von Abgaben auf die Nächtigung und sonstige (vorübergehende) Aufenthalte betraut sind, in jenem Umfang übermitteln, der für den Vollzug der jeweiligen Abgabe erforderlich ist. Voraussetzung ist, dass die jeweilige Abgabenbehörde
+- 1. eine entsprechende Anfrage gestellt hat und
+- 2. bestätigt hat, dass die zu übermittelnden Daten für Zwecke der Abgabenerhebung erforderlich sind.
+Der Bundesminister für Finanzen hat mit Verordnung den Ablauf sowie den ersten Einsatzzeitpunkt der Anfragestellung und der Datenübermittlung zu bestimmen.
+(6) Die Abgabenbehörden sind berechtigt, den Finanzstrafbehörden für Zwecke der Sicherung, Einhebung und Einbringung der Geldstrafen und Wertersätze sowie im Finanzstrafverfahren angefallener sonstiger Geldansprüche Daten zu übermitteln.
+- (7) 1. Der Bundesminister für Finanzen ist zur Übermittlung des bei der Stammzahlenregisterbehörde gemäß § 10 Abs. 2 des E-Government-Gesetzes – EGovG, BGBl. I Nr. 10/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016, angeforderten verschlüsselten bereichsspezifischen Personenkennzeichens Zustellungen (vbPK-ZU) an
+    - a) einen Verantwortlichen des öffentlichen Bereichs (§ 26 Abs. 1 DSG),
+    - b) einen zugelassenen Zustelldienst (§ 30 des Zustellgesetzes – ZustG, BGBl. Nr. 200/1982),
+    - c) ein Unternehmen, das einen Universaldienst (§ 3 Z 4 des Postmarktgesetzes – PMG, BGBl. I Nr. 123/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2015) betreibt, und
+    - d) einen Betreiber eines Anzeigemoduls (§ 37b ZustG)
+berechtigt. Voraussetzung dafür ist, dass der Bundesminister für Finanzen zur Anforderung und Übermittlung des vbPKZU unter Verwendung der einem Teilnehmer an FinanzOnline von den Abgabenbehörden gemäß § 1 der FinanzOnline-Verordnung 2006 – FOnV 2006, BGBl. II Nr. 97/2006, in der Fassung der Verordnung BGBl. II Nr. 46/2016, erteilten Teilnehmeridentifikation, Benutzeridentifikation und des persönlichen Passworts in der dafür vorgesehenen Weise elektronisch aufgefordert wurde.
+- 2. Im Zuge einer elektronischen Zustellung kann der Bundesminister für Finanzen dem Betreiber eines Anzeigemoduls die in den Datenbeständen der Finanzverwaltung aktuell erfassten elektronischen Verständigungsadressen des Empfängers übermitteln.
+- 3. Wird ein Dokument über FinanzOnline elektronisch zugestellt, hat der Bundesminister für Finanzen zum Zweck der Anzeige der das Dokument beschreibenden Daten und der Abholung des Dokuments im Anzeigemodul (§ 37b ZustG) nach Maßgabe der technischen Voraussetzungen dem Betreiber des Anzeigemoduls die das Dokument beschreibenden Daten sowie die elektronische Information für die technische Möglichkeit der elektronischen identifizierten und authentifizierten Abholung des Dokuments zu übermitteln und die Anzeige des Dokuments direkt an zur Abholung berechtigte Personen zuzulassen. In diesem Fall gilt Folgendes:
+    - a) Zur Abholung berechtigte Personen sind der Empfänger und, soweit dies nicht ausgeschlossen worden ist, eine zur Empfangnahme bevollmächtigte Person.
+    - b) Der Betreiber des Anzeigemoduls ist gesetzlicher Auftragsverarbeiter im Sinn des Art. 4 Z 8 DSGVO für den Bundesminister für Finanzen insbesondere zum Zweck der Identifikation und Authentifikation von zur Abholung berechtigten Personen.
+    - c) Das Anzeigemodul hat sämtliche Daten über die Abholung durch den Empfänger zu protokollieren und an den Bundesminister für Finanzen elektronisch zu übermitteln.
+(8) Die Abgabenbehörden sind in folgenden Fällen berechtigt, der Finanzmarktaufsichtsbehörde (FMA) durch Erteilung von Auskünften Amtshilfe zu leisten:
+- 1. bei Vorliegen substantiierter Hinweise auf Verletzungen von Bestimmungen der in § 2 Abs. 1 bis 4 des Finanzmarktaufsichtsbehördengesetzes – FMABG, BGBl. I Nr. 97/2001, angeführten Bundesgesetze, einschließlich Hinweise auf unerlaubte Geschäftsbetriebe gemäß den in § 22b Abs. 1 FMABG und § 32b des Finanzmarkt-Geldwäschegesetzes – FMGwG, BGBl. I Nr. 118/2016, genannten Bestimmungen, sowie Pflichtverletzungen nach dem FMGwG von Verpflichteten nach § 1 Abs. 1 FMGwG;
+- 2. bei Vorliegen substantiierter Hinweise, dass Unternehmen, die über eine Berechtigung nach einem der in § 2 Abs. 1 bis 4 FMABG angeführten Bundesgesetze verfügen, in Anlagebetrug oder systematisch in Modelle der Steuerhinterziehung involviert sind;
+- 3. bei Abgabenrückständen, wenn diese im Zusammenhang mit der Prüfung geordneter wirtschaftlicher Verhältnisse oder Eigentümerkontrollverfahren im Einzelfall von der FMA als erforderlich angesehen werden.
+Im Rahmen der Amtshilfe nach Z 1 bis 3 sind möglichst genaue und umfassende Angaben über die betroffenen natürlichen oder juristischen Personen und eine Zusammenfassung des Sachverhalts zu übermitteln. Die Erteilung von Auskünften kann in den Fällen der Z 1 und 2 auch ohne vorhergehendes Ersuchen der FMA erfolgen. Die Übermittlung substantiierter Hinweise nach Z 1 hat ausschließlich durch das Finanzamt für Großbetriebe, jene nach Z 2 hat durch die Abgabenbehörde, die jeweils davon Kenntnis erlangt hat, zu erfolgen. Sofern in Fällen der Z 2 eine Sachverhaltsdarstellung oder Anzeige an die Staatsanwaltschaft erfolgt, ist diese der FMA zur Kenntnis zu bringen.
+(9) Die Einrichtungen der Bundesfinanzverwaltung, die Abgabenbehörden der Länder und Gemeinden sowie die Verwaltungsgerichte dürfen für Zwecke der Anhörung oder der Verständigung der von einem Informationsbegehren betroffenen Person (§ 10 IFG) die ihnen jeweils verfügbaren personenbezogenen Daten der betroffenen Person im erforderlichen Ausmaß verarbeiten.
+(10) Die Abgabenbehörden sind berechtigt, personenbezogene Daten ganz oder teilweise automatisiert sowie nichtautomatisiert zu verarbeiten, wenn deren Verarbeitung der Vorbereitung eines Rechtsetzungsverfahrens dient.
 
 ## § 48d
 <!-- {"label":"§ 48d","id":"NOR40271074","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**F. Datenschutz**
-§ 48d. (1) Die ganz oder teilweise automatisierte sowie die nichtautomatisierte Verarbeitung personenbezogener Daten durch eine Abgabenbehörde ist zulässig, wenn sie für Zwecke der Abgabenerhebung oder sonst zur Erfüllung ihrer Aufgaben oder in Ausübung öffentlicher Gewalt, die ihr übertragen wurde, erforderlich ist.
-(2) Die Verarbeitung besonderer Kategorien personenbezogener Daten im Sinne des Art. 9 Abs. 1 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1 (im Folgenden: DSGVO), durch eine Abgabenbehörde ist zulässig, wenn die Voraussetzungen des Abs. 1 und ein erhebliches öffentliches Interesse im Sinne des Art. 9 Abs. 2 lit. g DSGVO vorliegen.
+**Ausnahme für Landes- und Gemeindeabgaben**
+§ 48d. Für Landes- und Gemeindeabgaben gilt § 48c Abs. 1 und 5 bis 8 nicht.
 
 ## § 48e
 <!-- {"label":"§ 48e","id":"NOR40271075","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
@@ -541,6 +536,7 @@ der Offenbarungszweck vereitelt oder wesentlich beeinträchtigt würde oder
 ## § 48f
 <!-- {"label":"§ 48f","id":"NOR40271076","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
+**Datenschutzrechtliches Auskunftsrecht**
 § 48f. (1) Das Recht der betroffenen Person auf Auskunft gemäß Art. 15 DSGVO besteht gegenüber einer Abgabenbehörde nicht, soweit
 - 1. die betroffene Person nach § 48e Abs. 1 Z 1 bis 6 nicht zu informieren ist oder
 - 2. die betroffene Person am Auskunftsverfahren nicht gemäß Abs. 3 mitwirkt.
@@ -551,6 +547,7 @@ der Offenbarungszweck vereitelt oder wesentlich beeinträchtigt würde oder
 ## § 48g
 <!-- {"label":"§ 48g","id":"NOR40271077","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
+**Datenschutzrechtliches Recht auf Berichtigung**
 § 48g. (1) Das Recht gemäß Art. 16 DSGVO und die Pflicht gemäß Art. 5 Abs. 1 lit. d DSGVO besteht hinsichtlich einer Berichtigung, Aktualisierung oder Vervollständigung von personenbezogenen Daten, die in einem Bescheid, einem Beschluss, einem Erkenntnis oder in einer Selbstberechnung enthalten sind, nur insoweit, als dies in diesem Bundesgesetz oder anderen Abgabenvorschriften vorgesehen ist. Eine allfällige Berichtigung, Aktualisierung oder Vervollständigung hat nach Maßgabe dieses Bundesgesetzes oder anderer Abgabenvorschriften zu erfolgen.
 (2) In den nicht von Abs. 1 erfassten Fällen hat eine Berichtigung, Aktualisierung oder Vervollständigung mittels eines ergänzenden Vermerks zu erfolgen, soweit eine nachträgliche Änderung mit dem Dokumentationszweck unvereinbar ist und in diesem Bundesgesetz oder sonstigen Abgabenvorschriften nicht anderes bestimmt ist. Ist die Berichtigung, Aktualisierung oder Vervollständigung nicht möglich, ist dies zu vermerken.
 (3) Wird die Richtigkeit personenbezogener Daten bestritten und lässt sich bei der Überprüfung der Richtigkeit durch die Abgabenbehörde weder die Richtigkeit noch die Unrichtigkeit der personenbezogenen Daten feststellen, besteht ab diesem Zeitpunkt für die betroffene Person kein Recht mehr auf Einschränkung der Verarbeitung gemäß Art. 18 Abs. 1 lit. a DSGVO.
@@ -563,12 +560,13 @@ der Offenbarungszweck vereitelt oder wesentlich beeinträchtigt würde oder
 ## § 48i
 <!-- {"label":"§ 48i","id":"NOR40271079","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
+**Aufbewahrung von Protokolldaten**
 § 48i. Sofern gesetzlich nicht ausdrücklich anderes angeordnet ist, sind Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, zumindest drei Jahre lang aufzubewahren.
 
 ## § 48j
 <!-- {"label":"§ 48j","id":"NOR40271080","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**G. Verwendung technischer Einrichtungen zur Wort- und Bildübertragung**
+**Verwendung technischer Einrichtungen zur Wort- und Bildübertragung**
 § 48j. (1) Mündliche Verhandlungen, Erörterungstermine, Vernehmungen, (Schluss)Besprechungen, Nachschauen, Außenprüfungen, Augenscheine und sonstige Beweisaufnahmen können unter Verwendung geeigneter technischer Einrichtungen zur Wort- und Bildübertragung durchgeführt werden.
 (2) Soweit von der Möglichkeit gemäß Abs. 1 Gebrauch gemacht wird, ist den Personen, die der Amtshandlung beigezogen werden, Gelegenheit zu geben, unter Verwendung der technischen Einrichtungen zur Wort- und Bildübertragung an der betreffenden Amtshandlung teilzunehmen. Sind der Amtshandlung Parteien beizuziehen, sind diese aufzufordern, bekanntzugeben, ob ihnen solche technischen Einrichtungen zur Wort- und Bildübertragung zur Verfügung stehen; ist dies nicht der Fall, kann ein Antrag gestellt werden, von der Inanspruchnahme des Abs. 1 abzusehen, andernfalls kann die Amtshandlung auch in ihrer Abwesenheit durchgeführt werden. Diesfalls ist den Parteien, die aus diesem Grund an der Amtshandlung nicht teilnehmen können, in sonst geeigneter Weise Gelegenheit zu geben, ihre Rechte auszuüben bzw. bei der Feststellung des Sachverhalts mitzuwirken.
 (3) Wird eine Amtshandlung unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung durchgeführt, braucht eine Niederschrift abweichend von § 87 Abs. 4 erster Satz und § 275 Abs. 7 letzter Satz außer vom Leiter der Amtshandlung von keiner weiteren Person unterschrieben zu werden. In diesem Fall ist § 87 Abs. 6 mit der Maßgabe sinngemäß anzuwenden, dass statt der Verwendung von Schallträgern ein Mitschnitt der Wort- und Bildübertragung zulässig ist.
@@ -644,9 +642,9 @@ vornehmen. Die zuständige Abgabenbehörde des Bundes ist von den vorgenommenen 
 - 3. Die ganz oder teilweise automatisierte sowie die nichtautomatisierte Verarbeitung personenbezogener Daten durch das Finanzamt Österreich ist zulässig, soweit sie für Zwecke der Digitalisierung und Zur-Verfügung-Stellung von Anbringen erforderlich ist.
 (2) Die mit der Entgegennahme von Barzahlungen (§ 211 Abs. 1 Z 5) betrauten Organe des Finanzamtes Österreich oder des Amts für Betrugsbekämpfung haben die damit verbundenen Tätigkeiten auch für jede andere Einrichtung der Bundesfinanzverwaltung, außer für das Zollamt Österreich, auszuüben.
 (Anm.: Abs. 3 aufgehoben durch Art. 13 Z 1, BGBl. I Nr. 110/2023)
-(4) An der Erledigung eines Antrags auf einen Auskunftsbescheid (§ 118) dürfen auch Organe einer anderen Abgabenbehörde des Bundes mitwirken. Die Offenbarung von Verhältnissen oder Umständen gegenüber diesen Organen dient der Durchführung eines Abgabenverfahrens im Sinn der § 48a Abs. 4 lit. a und § 48e Abs. 1 Z 4 lit. a.
-(5) An einem Verständigungs- oder Schiedsverfahren aufgrund eines Abkommens oder Übereinkommens (§ 3 Abs. 1 Z 1 EU-BStbG) einschließlich Verfahren auf die das EU-BStbG anzuwenden ist, dürfen auch Organe einer anderen Abgabenbehörde des Bundes mitwirken. Die Offenbarung von Verhältnissen oder Umständen gegenüber diesen Organen dient der Durchführung eines Abgabenverfahrens im Sinn der § 48a Abs. 4 lit. a und § 48e Abs. 1 Z 4 lit. a.
-(6) Die Offenbarung von Verhältnissen oder Umständen gegenüber Organen einer Einrichtung der Bundesfinanzverwaltung, die zur Erledigung von Aufgaben, die mehrere Abgabenbehörden betreffen, ämterübergreifend zusammenarbeiten, dient der Durchführung eines Abgabenverfahrens im Sinn von § 48a Abs. 4 lit. a und § 48e Abs. 1 Z 4 lit. a.
+(4) An der Erledigung eines Antrags auf einen Auskunftsbescheid (§ 118) dürfen auch Organe einer anderen Abgabenbehörde des Bundes mitwirken. Die Offenbarung von personenbezogenen Daten gegenüber diesen Organen dient der Durchführung eines Abgabenverfahrens im Sinn der § 48c Abs. 2 und § 48e Abs. 1 Z 4 lit. a.
+(5) An einem Verständigungs- oder Schiedsverfahren aufgrund eines Abkommens oder Übereinkommens (§ 3 Abs. 1 Z 1 EU-BStbG) einschließlich Verfahren auf die das EU-BStbG anzuwenden ist, dürfen auch Organe einer anderen Abgabenbehörde des Bundes mitwirken. Die Offenbarung von personenbezogenen Daten gegenüber diesen Organen dient der Durchführung eines Abgabenverfahrens im Sinn der § 48c Abs. 2 und § 48e Abs. 1 Z 4 lit. a.
+(6) Die Offenbarung von personenbezogene Daten gegenüber Organen einer Einrichtung der Bundesfinanzverwaltung, die zur Erledigung von Aufgaben, die mehrere Abgabenbehörden betreffen, ämterübergreifend zusammenarbeiten, dient der Durchführung eines Abgabenverfahrens im Sinn von § 48b Abs. 1 und § 48e Abs. 1 Z 4 lit. a.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40217490","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -1248,7 +1246,7 @@ Wird der Antrag von mehreren Parteien gestellt, so sind sie Gesamtschuldner. Fü
 
 **Multilaterale Risikobewertung**
 § 118b. (1) Das Finanzamt für Großbetriebe kann gemeinsam mit ausländischen Steuerverwaltungen als leitende oder mitwirkende Steuerverwaltung an multilateralen Verfahren zur Bewertung grenzüberschreitender ertragsteuerlicher Risiken teilnehmen. Die Teilnahme als leitende Steuerverwaltung erfolgt auf Antrag eines Unternehmers mit Sitz in Österreich. Die Teilnahme als mitwirkende Steuerverwaltung erfolgt auf Einladung der leitenden ausländischen Steuerverwaltung.
-(2) Der Antrag kann für einen oder mehrere Abgabepflichtige gestellt werden. Wird der Antrag für mehrere Abgabepflichtige gestellt, ist er vom obersten inländischen Unternehmer der Beteiligungskette zu stellen. Er hat sämtliche in das Verfahren einzubeziehende inländische Unternehmer und einen Vorschlag, welche ausländischen Steuerverwaltungen mitwirken und welche Risiken bewertet werden sollen, zu enthalten. Er ist von den gesetzlichen Vertretern aller im Antrag angeführten inländischen Unternehmer zu bestätigen. Die letzte Bestätigung bestimmt den Zeitpunkt der Antragstellung. Alle einzubeziehenden inländischen Unternehmer haben eine Zustimmung gemäß § 48a Abs. 4 lit. c zu erteilen und die Verarbeitung personenbezogener Daten zum Zweck der multilateralen Risikobewertung zur Kenntnis zu nehmen. Der Bundesminister für Finanzen kann mit Verordnung festlegen, dass die Antragstellung ausschließlich über FinanzOnline zulässig ist.
+(2) Der Antrag kann für einen oder mehrere Abgabepflichtige gestellt werden. Wird der Antrag für mehrere Abgabepflichtige gestellt, ist er vom obersten inländischen Unternehmer der Beteiligungskette zu stellen. Er hat sämtliche in das Verfahren einzubeziehende inländische Unternehmer und einen Vorschlag, welche ausländischen Steuerverwaltungen mitwirken und welche Risiken bewertet werden sollen, zu enthalten. Er ist von den gesetzlichen Vertretern aller im Antrag angeführten inländischen Unternehmer zu bestätigen. Die letzte Bestätigung bestimmt den Zeitpunkt der Antragstellung. Alle einzubeziehenden inländischen Unternehmer haben die Verarbeitung personenbezogener Daten zum Zweck der multilateralen Risikobewertung zur Kenntnis zu nehmen. Der Bundesminister für Finanzen kann mit Verordnung festlegen, dass die Antragstellung ausschließlich über FinanzOnline zulässig ist.
 (3) Sämtliche im Antrag angeführten Unternehmer müssen in einem länderbezogenen Bericht gemäß § 2 Z 6 VPDG, der für das zweitvorangegangene Wirtschaftsjahr übermittelt worden (§ 8 VPDG) oder eingegangen ist (§ 12 VPDG), angeführt sein. Über keinen im Antrag angeführten Unternehmer darf in den fünf Jahren vor der Antragstellung wegen eines in den letzten sieben Jahren vor der Antragstellung vorsätzlich oder grob fahrlässig begangenen Finanzvergehens rechtskräftig eine Strafe oder Verbandsgeldbuße verhängt worden sein.
 (4) Bei der Prüfung des Antrags ist die Eignung der einzubeziehenden Unternehmer für die multilaterale Risikobewertung zu beurteilen; dabei sind insbesondere zu berücksichtigen:
 - 1. die zu erwartende Kooperationsbereitschaft,
@@ -1258,7 +1256,7 @@ Wird der Antrag von mehreren Parteien gestellt, so sind sie Gesamtschuldner. Fü
 - 5. die Kapazitäten des Finanzamtes für Großbetriebe sowie
 - 6. die Anzahl teilnahmebereiter ausländischer Steuerverwaltungen.
 (5) Nach positivem Abschluss der Antragsprüfung ist der oberste Unternehmer der Beteiligungskette über die teilnahmebereiten ausländischen Steuerverwaltungen und den beabsichtigten Umfang der multilateralen Risikobewertung zu informieren. Er hat der Fortführung der multilateralen Risikobewertung innerhalb der gesetzten Frist zuzustimmen, ansonsten gilt der Antrag als zurückgenommen. Liegen dagegen die Voraussetzungen für die multilaterale Risikobewertung nicht vor, ist der Antrag mit Bescheid abzuweisen.
-(6) Die Kriterien der Abs. 3 und 4 sind bei der Entscheidung über die Teilnahme an einer multilateralen Risikobewertung als mitwirkende Steuerverwaltung zu berücksichtigen. Eine Teilnahme ist nur möglich, wenn alle einzubeziehenden inländischen Unternehmer eine Zustimmung gemäß § 48a Abs. 4 lit. c erteilt haben und die Verarbeitung personenbezogener Daten zur Kenntnis genommen haben.
+(6) Die Kriterien der Abs. 3 und 4 sind bei der Entscheidung über die Teilnahme an einer multilateralen Risikobewertung als mitwirkende Steuerverwaltung zu berücksichtigen. Eine Teilnahme ist nur möglich, wenn alle einzubeziehenden inländischen Unternehmer die Verarbeitung personenbezogener Daten zur Kenntnis genommen haben.
 (7) Zum Abschluss der multilateralen Risikobewertung ist ein Risikobewertungsbericht aus der Sicht des Finanzamtes für Großbetriebe zu erstellen. Dieser hat jedenfalls zu enthalten:
 - 1. die am Verfahren beteiligten Unternehmer und Steuerverwaltungen,
 - 2. die verfahrensgegenständlichen Risiken,
@@ -1746,7 +1744,7 @@ im Sinn des § 24 EStG 1988 an eine oder mehrere Personen aus dem Kreis ihrer An
 **Antrag auf Begleitung einer Unternehmensübertragung**
 § 153i. (1) Der Antrag auf Begleitung einer Unternehmensübertragung kann gestellt werden, wenn für die Erhebung der Umsatzsteuer bzw. der Einkommensteuer des Antragstellers und sämtlicher im Antrag angeführter voraussichtlicher Erwerber – sowie gegebenenfalls für die Feststellung der Einkünfte der Mitunternehmerschaft – das Finanzamt Österreich zuständig ist.
 (2) Der Antrag ist beim Finanzamt Österreich durch Übermittlung des amtlichen elektronischen Formulars im Verfahren FinanzOnline zu stellen.
-(3) Als Teil des Antrags ist im Verfahren FinanzOnline eine Erklärung darüber zu übermitteln, dass an der Begleitung der Unternehmensübertragung mitgewirkt wird und dass der Offenbarung von Informationen, die der abgabenrechtlichen Geheimhaltung unterliegen (§ 48a Abs. 4 lit. c), zugestimmt wird, soweit dies für die Durchführung der Begleitung der Unternehmensübertragung erforderlich ist. Diese Erklärung ist vom Antragsteller sowie von allen angeführten voraussichtlichen Erwerbern und – im Fall der Übertragung eines Mitunternehmeranteils – von sämtlichen Mitunternehmern zu unterzeichnen. Die Unterzeichnung kann entweder mittels qualifizierter elektronischer Signatur oder durch eine elektronische Abbildung der eigenhändigen Unterschrift erfolgen. Enthält der Antrag elektronische Abbildungen einer eigenhändigen Unterschrift, ist der Antragsteller verpflichtet, das Original einer jeden betroffenen Unterschrift sieben Jahre lang zu Beweiszwecken aufzubewahren.
+(3) Als Teil des Antrags ist im Verfahren FinanzOnline eine Erklärung darüber zu übermitteln, dass an der Begleitung der Unternehmensübertragung mitgewirkt wird und dass der Offenbarung von Informationen, die der abgabenrechtlichen Geheimhaltung unterliegen, zugestimmt wird, soweit dies für die Durchführung der Begleitung der Unternehmensübertragung erforderlich ist. Diese Erklärung ist vom Antragsteller sowie von allen angeführten voraussichtlichen Erwerbern und – im Fall der Übertragung eines Mitunternehmeranteils – von sämtlichen Mitunternehmern zu unterzeichnen. Die Unterzeichnung kann entweder mittels qualifizierter elektronischer Signatur oder durch eine elektronische Abbildung der eigenhändigen Unterschrift erfolgen. Enthält der Antrag elektronische Abbildungen einer eigenhändigen Unterschrift, ist der Antragsteller verpflichtet, das Original einer jeden betroffenen Unterschrift sieben Jahre lang zu Beweiszwecken aufzubewahren.
 
 ## § 153j
 <!-- {"label":"§ 153j","id":"NOR40262251","since":"2024-12-01","amended_by":"BGBl. I Nr. 56/2024"} -->
@@ -1930,7 +1928,7 @@ Die Buchhaltungsagentur des Bundes hat dem Bundesminister für Finanzen auf dess
 § 170. Als Zeugen dürfen nicht vernommen werden
 - 1. Personen, die zur Mitteilung ihrer Wahrnehmungen unfähig sind oder die zur Zeit, auf die sich ihre Aussage beziehen soll, zur Wahrnehmung der zu beweisenden Tatsache unfähig waren;
 - 2. Geistliche darüber, was ihnen in der Beichte oder sonst unter dem Siegel geistlicher Amtsverschwiegenheit zur Kenntnis gelangt ist;
-- 3. Organe des Bundes und der übrigen Gebietskörperschaften, wenn sie durch ihre Aussage das ihnen obliegende Amtsgeheimnis verletzen würden, insofern sie der Pflicht zur Geheimhaltung nicht entbunden sind.
+- 3. Organe des Bundes und der übrigen Gebietskörperschaften, wenn sie durch ihre Aussage die sie treffenden Geheimhaltungspflichten verletzen würden, insofern sie der Pflicht zur Geheimhaltung nicht entbunden sind.
 
 ## § 171
 <!-- {"label":"§ 171","id":"NOR40205346","since":"2018-07-01","amended_by":"BGBl. I Nr. 62/2018"} -->

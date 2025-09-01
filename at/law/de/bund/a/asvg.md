@@ -7298,10 +7298,10 @@ Vor der Enthebung des Versicherungsvertreters/der Versicherungsvertreterin nach 
 (8) Der Beschwerde gegen die Enthebung eines Versicherungsvertreters/einer Versicherungsvertreterin von seinem/ihrem Amt kommt keine aufschiebende Wirkung zu. Die Aufhebung der Entscheidung über die Enthebung eines Versicherungsvertreters/einer Versicherungsvertreterin wirkt nicht zurück.
 
 ## § 424
-<!-- {"label":"§ 424","id":"NOR40211149","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 424","id":"NOR40270831","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Pflichten und Haftung der Versicherungsvertreter/innen**
-§ 424. Die Mitglieder der Verwaltungskörper der Versicherungsträger und des Dachverbandes haben bei der Ausübung ihres Amtes die Rechtsvorschriften zu beachten. Sie sind zur Amtsverschwiegenheit und zur gewissenhaften und unparteiischen Ausübung ihres Amtes verpflichtet. Sie haften unbeschadet des Amtshaftungs- und des Organhaftpflichtgesetzes für jeden Schaden, der dem Versicherungsträger (dem Dachverband) aus der Vernachlässigung ihrer Pflichten erwächst. Die Versicherungsträger (der Dachverband) können auf Ansprüche aus der Haftung nur mit Genehmigung der Aufsichtsbehörde verzichten. Macht ein Versicherungsträger (der Dachverband) trotz mangelnder Genehmigung der Aufsichtsbehörde die Haftung nicht geltend, so kann diese die Haftung anstelle und auf Kosten des Versicherungsträgers (des Dachverbandes) geltend machen.
+§ 424. Die Mitglieder der Verwaltungskörper der Versicherungsträger und des Dachverbandes haben bei der Ausübung ihres Amtes die Rechtsvorschriften zu beachten. Sie sind zur Geheimhaltung, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist, und zur gewissenhaften und unparteiischen Ausübung ihres Amtes verpflichtet. Sie haften unbeschadet des Amtshaftungs- und des Organhaftpflichtgesetzes für jeden Schaden, der dem Versicherungsträger (dem Dachverband) aus der Vernachlässigung ihrer Pflichten erwächst. Die Versicherungsträger (der Dachverband) können auf Ansprüche aus der Haftung nur mit Genehmigung der Aufsichtsbehörde verzichten. Macht ein Versicherungsträger (der Dachverband) trotz mangelnder Genehmigung der Aufsichtsbehörde die Haftung nicht geltend, so kann diese die Haftung anstelle und auf Kosten des Versicherungsträgers (des Dachverbandes) geltend machen.
 
 ## § 425
 <!-- {"label":"§ 425","id":"NOR40211150","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -7997,7 +7997,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (5) Die nach den Abs. 1 bis 4 übermittelten Daten dürfen nur zur Feststellung des Bestandes und Umfanges von Leistungen der Krankenversicherung bzw. der Krankenfürsorge verwendet werden.
 
 ## § 460
-<!-- {"label":"§ 460","id":"NOR40264373","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 460","id":"NOR40270832","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **ABSCHNITT IX**
 **Bedienstete**
@@ -8009,17 +8009,15 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (3b) Ist ein Bediensteter (eine Bedienstete) eines Versicherungsträgers (des Dachverbandes) mit einer Funktion nach Abs. 3a betraut worden, so darf er (sie) nach Ablauf der Befristung mit einem Dienstposten betraut werden, der mit einer Verschlechterung der Entgelt- oder sonstigen Arbeitsbedingungen verbunden ist.
 (4) Der leitende Angestellte und der leitende Arzt der im § 427 genannten Versicherungsträger und des Dachverbandes dürfen erst nach vorher eingeholter Zustimmung des jeweils zuständigen Bundesministers (§ 446 Abs. 3 Z 1 und 2) bestellt und entlassen werden.
 (4a) Für den leitenden Angestellten/die leitende Angestellte der im § 427 Z 1 und 3 genannten Versicherungsträger dürfen jeweils drei ständige Stellvertreter/innen bestellt werden; für den leitenden Angestellten/die leitende Angestellte des im § 427 Z 2 genannten Versicherungsträgers dürfen zwei ständige Stellvertreter/innen bestellt werden. Für jeden leitenden Arzt/jede leitende Ärztin darf jeweils nur ein ständiger Stellvertreter/eine ständige Stellvertreterin bestellt werden.
-(5) Der Bedienstete hat beim Dienstantritt dem Obmann (dem/der Verbandsvorsitzenden) durch Handschlag zu geloben, die Gesetze der Republik Österreich unverbrüchlich zu beachten, sich mit ganzer Kraft dem Dienst zu widmen, seine Dienstobliegenheiten gewissenhaft, unparteiisch und uneigennützig zu erfüllen, jederzeit auf die Wahrung der öffentlichen Interessen bedacht zu sein, die dienstlichen Anordnungen seiner Vorgesetzten zu befolgen, das Dienstgeheimnis treu zu bewahren und bei seinem Verhalten in und außer Dienst sich seiner Stellung angemessen zu betragen. Die Angelobung der Bediensteten der Landesstellen kann vom Obmann einem anderen Versicherungsvertreter übertragen werden. Über die Pflichtenangelobung ist eine Niederschrift aufzunehmen, die der Bedienstete zu unterzeichnen hat.
+(5) Der Bedienstete hat beim Dienstantritt dem Obmann (dem/der Verbandsvorsitzenden) durch Handschlag zu geloben, die Gesetze der Republik Österreich unverbrüchlich zu beachten, sich mit ganzer Kraft dem Dienst zu widmen, seine Dienstobliegenheiten gewissenhaft, unparteiisch und uneigennützig zu erfüllen, jederzeit auf die Wahrung der öffentlichen Interessen bedacht zu sein, die dienstlichen Anordnungen seiner Vorgesetzten zu befolgen, die Geheimhaltungspflicht der Bediensteten nach § 460a zu wahren und bei seinem Verhalten in und außer Dienst sich seiner Stellung angemessen zu betragen. Die Angelobung der Bediensteten der Landesstellen kann vom Obmann einem anderen Versicherungsvertreter übertragen werden. Über die Pflichtenangelobung ist eine Niederschrift aufzunehmen, die der Bedienstete zu unterzeichnen hat.
 
 ## § 460a
-<!-- {"label":"§ 460a","id":"NOR12094036","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+<!-- {"label":"§ 460a","id":"NOR40270833","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Verschwiegenheitspflicht der Bediensteten**
-§ 460a. (1) Die Bediensteten haben über alle ihnen in Ausübung des Dienstes oder mit Beziehung auf ihre Stellung bekanntgewordenen Angelegenheiten, die im Interesse des Versicherungsträgers oder der Versicherten, ihrer Angehörigen oder Dienstgeber Geheimhaltung erfordern oder ihnen ausdrücklich als vertraulich bezeichnet worden sind, gegen jedermann, dem sie über solche Angelegenheiten eine dienstliche Mitteilung zu machen nicht verpflichtet sind, Verschwiegenheit zu beobachten.
-(2) Eine Ausnahme von der im Abs. 1 bezeichneten Verpflichtung tritt nur insoweit ein, als ein Bediensteter für einen bestimmten Fall von der Verpflichtung zur Wahrung des Dienstgeheimnisses entbunden wurde.
-(3) Über die im Abs. 1 bezeichnete Verpflichtung hinaus haben die fachkundigen Organe der Träger der Unfallversicherung (§ 187) über alle ihnen bei Ausübung ihres Dienstes bekanntgewordenen Geschäfts- und Betriebsgeheimnisse, insbesondere über die ihnen als geheim bezeichneten Betriebseinrichtungen, Betriebsmittel, Arbeitsstoffe, Arbeitsvorgänge oder Arbeitsverfahren sowie sonstige Eigentümlichkeiten der Betriebe Verschwiegenheit zu beobachten.
-(4) Die Bestimmungen des Abs. 3 gelten für die gemäß § 42 Abs. 1 mit der Einsicht beauftragten Bediensteten.
-(5) Die im Abs. 1, 3 und 4 bezeichneten Bediensteten sind an die Verschwiegenheitspflicht auch im Verhältnis außer Dienst, im Ruhestand sowie nach Auflösung des Dienstverhältnisses gebunden.
+**Geheimhaltungspflicht der Bediensteten**
+§ 460a. (1) Die Bediensteten sind über alle ihnen in Ausübung des Dienstes oder mit Beziehung auf ihre Stellung bekannt gewordenen Angelegenheiten im Interesse des Versicherungsträgers, der Versicherten, ihrer Angehörigen oder Dienstgeber/innen gegenüber jeder Person, der sie über solche Angelegenheiten eine dienstliche Mitteilung zu machen nicht verpflichtet sind, aus den in § 6 Abs. 1 IFG genannten Gründen, soweit und solange dies erforderlich und verhältnismäßig ist, zur Geheimhaltung verpflichtet.
+(2) Eine Ausnahme von der im Abs. 1 bezeichneten Verpflichtung tritt nur insoweit ein, als ein Bediensteter/eine Bedienstete für einen bestimmten Fall davon entbunden wurde.
+(3) Die Bediensteten sind an die Geheimhaltungspflicht auch im Verhältnis außer Dienst, im Ruhestand sowie nach Beendigung des Dienstverhältnisses gebunden.
 
 ## § 460b
 <!-- {"label":"§ 460b","id":"NOR40163069","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->

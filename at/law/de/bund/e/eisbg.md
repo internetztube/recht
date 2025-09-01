@@ -2143,7 +2143,7 @@ Zugang zu diesen Anschlussbahnen zwecks Erbringung von Eisenbahnverkehrsdiensten
 (5) Das Stammkapital für die Gründung der Gesellschaft ist beim bundesfinanzgesetzlichen Ansatz 1/65133 im Jahr 1999 zu budgetieren.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40176480","since":"2015-11-27","amended_by":"BGBl. I Nr. 137/2015"} -->
+<!-- {"label":"§ 77","id":"NOR40271272","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Aufgaben der Schienen-Control GmbH**
 § 77. (1) Der Schienen-Control GmbH obliegen neben den ihr im 2., 5. und 6c. Teil dieses Bundesgesetzes zugewiesenen Zuständigkeiten (insbesondere §§ 74a Abs. 3, 78a, 78c und 84 Abs. 3) oder durch andere Bundesgesetze zugewiesene Zuständigkeiten folgende Aufgaben:
@@ -2156,7 +2156,7 @@ Zugang zu diesen Anschlussbahnen zwecks Erbringung von Eisenbahnverkehrsdiensten
 (3) Die Schienen-Control GmbH kann zur Durchsetzung der ihr zukommenden Aufgaben mit Bescheid Anordnungen erlassen.
 (4) Der Bundesminister für Verkehr, Innovation und Technologie kann im Zusammenhang mit seinen Zuständigkeiten im Bereich des Schienenverkehrs auf Haupt- und Nebenbahnen die Schienen-Control GmbH mit der Durchführung vorbereitender Aufgaben und der Erstellung von Gutachten beauftragen.
 (5) Die Schienen-Control GmbH hat alle organisatorischen Vorkehrungen zu treffen, um ihre Aufgaben erfüllen zu können und der Schienen-Control Kommission die unabhängige Erfüllung von deren Aufgaben zu ermöglichen; Anforderungen der Schienen-Control Kommission bezüglich der zur unabhängigen Erfüllung ihrer Aufgaben nötigen personellen Ressourcen und des nötigen Sachaufwandes sind zu berücksichtigen.
-(6) Die Organe und die Bediensteten der Schienen-Control GmbH sind entsprechend Art. 20 Abs. 3 B-VG zur Verschwiegenheit verpflichtet.
+(6) Die Organe und die Bediensteten der Schienen-Control GmbH sind zur Geheimhaltung über alle ihnen ausschließlich aus ihrer Tätigkeit bekannt gewordenen Tatsachen verpflichtet, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR40176481","since":"2015-11-27","amended_by":"BGBl. I Nr. 137/2015"} -->
@@ -2244,7 +2244,7 @@ Zugang zu diesen Anschlussbahnen zwecks Erbringung von Eisenbahnverkehrsdiensten
 (5) Die Schienen-Control Kommission ist verpflichtet, den Bundesminister für Verkehr, Innovation und Technologie auf dessen Verlangen über alle Gegenstände ihrer Geschäftsführung zu unterrichten. Würde durch eine verlangte Unterrichtung ein Eingriff in die Rechtsprechung der Schienen-Control Kommission resultieren, kann sie von der Schienen-Control Kommission verweigert werden.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40176486","since":"2015-11-27","amended_by":"BGBl. I Nr. 137/2015"} -->
+<!-- {"label":"§ 82","id":"NOR40271273","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Zusammensetzung der Schienen-Control Kommission**
 § 82. (1) Die Schienen-Control Kommission besteht aus drei Mitgliedern. Für jedes Mitglied ist ein Ersatzmitglied zu bestellen. Das Ersatzmitglied tritt bei Verhinderung eines Mitglieds an dessen Stelle. Ein Mitglied und das für dieses Mitglied bestellte Ersatzmitglied haben dem Richterstand anzugehören. Die übrigen Mitglieder und die für sie bestellten Ersatzmitglieder haben Fachleute für die einschlägigen Bereiche des Verkehrswesens oder für andere netzgebundene Bereiche zu sein. Die Mitglieder und Ersatzmitglieder sind über Vorschlag des Bundesministers für Verkehr, Innovation und Technologie von der Bundesregierung zu bestellen. Den jeweiligen Bestellungen hat ein transparentes Auswahlverfahren zugrunde zu liegen.
@@ -2262,7 +2262,7 @@ Zugang zu diesen Anschlussbahnen zwecks Erbringung von Eisenbahnverkehrsdiensten
 - 6. für ein Mitglied mit der Feststellung aller übrigen Mitglieder, dass das Mitglied Einladungen zu drei aufeinanderfolgenden Sitzungen ohne genügende Entschuldigung keine Folge geleistet hat;
 - 7. für ein Ersatzmitglied mit der Feststellung der Mitglieder, dass das Ersatzmitglied Einladungen zu drei aufeinanderfolgenden Sitzungen ohne genügende Entschuldigung keine Folge geleistet hat;
 - 8. für das richterliche Mitglied und das richterliche Ersatzmitglied wegen Ausscheidens aus dem Richterstand.
-(5) Die Mitglieder und die Ersatzmitglieder sind entsprechend Art. 20 Abs. 3 B-VG zur Verschwiegenheit verpflichtet.
+(5) Die Mitglieder und die Ersatzmitglieder sind zur Geheimhaltung über alle ihnen ausschließlich aus ihrer Tätigkeit bekannt gewordenen Tatsachen verpflichtet, soweit und solange dies aus den in § 6 Abs. 1 IFG genannten Gründen erforderlich und verhältnismäßig ist.
 
 ## § 82a
 <!-- {"label":"§ 82a","id":"NOR40176535","since":"2015-11-27","amended_by":"BGBl. I Nr. 137/2015"} -->
