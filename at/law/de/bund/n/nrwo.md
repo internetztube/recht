@@ -99,7 +99,7 @@ language_status: "official"
 (3) Zum Wirksamwerden einer Gebietsänderung ist die Verlautbarung der Mandatszahlen (Abs. 1) neuerlich durchzuführen. Mit dieser Kundmachung tritt die letzte Kundmachung der Mandatsverteilung außer Kraft.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40250811","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
+<!-- {"label":"§ 6","id":"NOR40271263","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **2. Abschnitt**
 **Wahlbehörden**
@@ -110,6 +110,7 @@ language_status: "official"
 (4) Das Amt des Mitgliedes einer Wahlbehörde ist ein öffentliches Ehrenamt, zu dessen Annahme jeder Wahlberechtigte verpflichtet ist, der in der Gemeinde, in der die betreffende Wahlbehörde ihren Sitz hat, seinen Hauptwohnsitz hat.
 (5) Den Sitzungen der Wahlbehörden können nach Maßgabe des § 15 Abs. 4 auch Vertreter der wahlwerbenden Parteien beiwohnen.
 (6) Das Ausüben mehrerer Funktionen durch eine Person in ein und derselben Wahlbehörde ist unzulässig.
+(7) Die Wahlleiter, ihre Stellvertreter, die Beisitzer, die Ersatzbeisitzer, die Vertrauenspersonen gemäß § 15 Abs. 4 sowie die Hilfskräfte gemäß § 7 Abs. 2 sind verpflichtet, alle ihnen ausschließlich in Ausübung ihrer Tätigkeit bekannt gewordenen Informationen geheim zu halten, soweit und solange dies aus den in Art. 22a Abs. 2 BVG genannten Gründen erforderlich und verhältnismäßig ist.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40250812","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
@@ -343,11 +344,11 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (4) Wer offensichtlich mutwillig Berichtigungsanträge stellt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40152562","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 29","id":"NOR40271264","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Verständigung der zur Streichung beantragten Personen**
 § 29. (1) Die Gemeinde hat die Personen, gegen deren Aufnahme in das Wählerverzeichnis ein Berichtigungsantrag gestellt wurde, hiervon unter gleichzeitiger Bekanntgabe der Gründe innerhalb von 24 Stunden nach Einlangen des Berichtigungsantrages zu verständigen. Den Betroffenen steht es frei, binnen vier Tagen nach Zustellung der Verständigung schriftlich oder mündlich Einwendungen bei der zur Entscheidung über den Berichtigungsantrag berufenen Behörde vorzubringen.
-(2) Die Namen der Antragsteller unterliegen der Amtsverschwiegenheit. Den Strafgerichten sind sie auf Verlangen bekanntzugeben.
+(2) Die Namen der Antragsteller unterliegen der Geheimhaltung. Den Strafgerichten sind sie auf Verlangen bekanntzugeben.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40250827","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
@@ -641,12 +642,12 @@ Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt,
 (6) Am Wahltag hat die Bezirkswahlbehörde von 8.00 bis 17.00 Uhr für die Entgegennahme von Wahlkarten Sorge zu tragen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40250844","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
+<!-- {"label":"§ 61","id":"NOR40271265","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **2. Abschnitt**
 **Wahlzeugen**
 § 61. (1) Zu jeder örtlichen Wahlbehörde und in jede besondere Wahlbehörde können von jeder Partei, deren Landeswahlvorschlag veröffentlicht wurde, zwei wahlberechtigte Wahlzeugen entsendet werden. Die Wahlzeugen sind der Bezirkswahlbehörde spätestens am zehnten Tag vor dem Wahltag durch den zustellungsbevollmächtigten Vertreter der Partei oder einer von diesem bevollmächtigten Person schriftlich namhaft zu machen. Der Austausch eines Wahlzeugen durch die für die Namhaftmachung befugten Personen ist bis zum dritten Tag vor dem Wahltag zulässig. Jeder Wahlzeuge erhält vom Gemeindewahlleiter, in Statutarstädten vom Bezirkswahlleiter, einen Eintrittsschein, der ihn zum Eintritt in das Wahllokal ermächtigt und beim Betreten des Wahllokals der Wahlbehörde vorzuweisen ist.
-(2) Die Wahlzeugen haben lediglich als Vertrauensleute der wahlwerbenden Partei zu fungieren; ein weiterer Einfluß auf den Gang der Wahlhandlung steht ihnen nicht zu. Den Wahlzeugen ist keine Verpflichtung zur Verschwiegenheit über ihnen aus ihrer Tätigkeit bekanntgewordenen Tatsachen auferlegt.
+(2) Die Wahlzeugen haben lediglich als Vertrauensleute der wahlwerbenden Partei zu fungieren; ein weiterer Einfluß auf den Gang der Wahlhandlung steht ihnen nicht zu. Den Wahlzeugen ist keine Verpflichtung zur Geheimhaltung über ihnen aus ihrer Tätigkeit bekanntgewordenen Tatsachen auferlegt.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40250845","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
