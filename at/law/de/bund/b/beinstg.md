@@ -640,12 +640,6 @@ im Wege der automationsunterstützten Datenverarbeitung erlassen worden sind, ka
 (6) Bei Senatsentscheidungen in Verfahren gemäß § 14 Abs. 2 hat ein Vertreter oder eine Vertreterin der Interessenvertretung der Menschen mit Behinderungen als fachkundiger Laienrichter oder fachkundige Laienrichterin mitzuwirken. Abs. 3 dritter Satz ist anzuwenden. Für den Vertreter oder die Vertreterin ist jeweils auch die erforderliche Anzahl von Ersatzmitgliedern zu entsenden.
 (7) Die fachkundigen Laienrichterinnen oder Laienrichter (Ersatzmitglieder) in Verfahren nach Abs. 2, 4 und 6 haben für die jeweiligen Agenden die erforderliche Qualifikation (insbesondere Fachkunde im Bereich des Sozial- und Arbeitsrechts) aufzuweisen.
 
-## Art. 2 § 20
-<!-- {"label":"Art. 2 § 20","id":"NOR12096120","since":"1970-01-21"} -->
-
-**Verschwiegenheitspflicht**
-§ 20. Die zur Einholung von Auskünften (§ 16) befugten oder mit der Überwachung (§ 17) betrauten oder sonst an der Durchführung dieses Bundesgesetzes beteiligten Organe sind zur Geheimhaltung der zu ihrer Kenntnis gelangenden Geschäfts- und Betriebsverhältnisse verpflichtet.
-
 ## Art. 2 § 21
 <!-- {"label":"Art. 2 § 21","id":"NOR40018854","since":"2002-01-01","amended_by":"BGBl. I Nr. 60/2001"} -->
 
@@ -780,10 +774,10 @@ Insbesondere sollen sie
 (2) Den Barrierefreiheitsbeauftragten steht unter Fortzahlung ihrer Dienstbezüge die zur Erfüllung ihrer Aufgaben sowie die für die erforderliche Aus-, Weiter- und Fortbildung notwendige freie Zeit zu; die Inanspruchnahme ist der oder dem Dienstvorgesetzten mitzuteilen.
 
 ## Art. 2 § 22g
-<!-- {"label":"Art. 2 § 22g","id":"NOR40264117","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
+<!-- {"label":"Art. 2 § 22g","id":"NOR40271116","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Verschwiegenheitspflicht**
-§ 22g. Die Barrierefreiheitsbeauftragten (Stellvertretungen) haben über alle ihnen ausschließlich in Ausübung ihres Amtes bekannt gewordenen Dienst- und Betriebsgeheimnisse Verschwiegenheit zu bewahren.
+**Dienst- und Betriebsgeheimnisse**
+§ 22g. Die den Barrierefreiheitsbeauftragten (Stellvertretungen) ausschließlich in Ausübung ihres Amtes bekannt gewordenen Dienst- und Betriebsgeheimnisse unterliegen der Geheimhaltung, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist.
 
 ## Art. 2 § 22h
 <!-- {"label":"Art. 2 § 22h","id":"NOR40264118","since":"2025-01-01","amended_by":"BGBl. I Nr. 98/2024"} -->
