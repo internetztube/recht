@@ -734,7 +734,7 @@ sind die Sicherheitsbehörden ermächtigt, ihm mit Bescheid aufzuerlegen, zu ein
 § 52. Personenbezogene Daten dürfen von den Sicherheitsbehörden gemäß diesem Hauptstück nur verarbeitet werden, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben erforderlich ist. Ermächtigungen nach anderen Bundesgesetzen bleiben unberührt.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40263019","since":"2024-07-23","amended_by":"BGBl. I Nr. 122/2024"} -->
+<!-- {"label":"§ 53","id":"NOR40271215","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Zulässigkeit der Verarbeitung**
 § 53. (1) Die Sicherheitsbehörden dürfen personenbezogene Daten verarbeiten
@@ -891,7 +891,7 @@ sowie tat- und fallbezogene Informationen und Verwaltungsdaten verarbeiten.
 - 2. Maßnahmen zur Gewährleistung der nachträglichen Feststellbarkeit des Zuganges zu solchen Informationen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40235184","since":"2021-07-07","amended_by":"BGBl. I Nr. 124/2021"} -->
+<!-- {"label":"§ 56","id":"NOR40271216","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Zulässigkeit der Übermittlung**
 § 56. (1) Die Sicherheitsbehörden dürfen personenbezogene Daten nur übermitteln
@@ -1312,13 +1312,13 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2 500 Euro, im
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 104/2002)
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40154258","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 89","id":"NOR40261134","since":"2025-09-01","amended_by":"BGBl. I Nr. 10/2024"} -->
 
 **Beschwerden wegen Verletzung von Richtlinien für das Einschreiten**
 § 89. (1) Insoweit mit einer Beschwerde an das Landesverwaltungsgericht die Verletzung einer gemäß § 31 festgelegten Richtlinie behauptet wird, hat das Landesverwaltungsgericht sie der zur Behandlung einer Aufsichtsbeschwerde in dieser Sache zuständigen Behörde zuzuleiten.
 (2) Menschen, die in einer binnen sechs Wochen, wenn auch beim Landesverwaltungsgericht (Abs. 1), eingebrachten Aufsichtsbeschwerde behaupten, beim Einschreiten eines Organs des öffentlichen Sicherheitsdienstes, von dem sie betroffen waren, sei eine gemäß § 31 erlassene Richtlinie verletzt worden, haben Anspruch darauf, daß ihnen die Dienstaufsichtsbehörde den von ihr schließlich in diesem Punkte als erwiesen angenommenen Sachverhalt mitteilt und sich hiebei zur Frage äußert, ob eine Verletzung vorliegt.
 (3) Wenn dies dem Interesse des Beschwerdeführers dient, einen Vorfall zur Sprache zu bringen, kann die Dienstaufsichtsbehörde eine auf die Behauptung einer Richtlinienverletzung beschränkte Beschwerde zum Anlaß nehmen, eine außerhalb der Dienstaufsicht erfolgende Aussprache des Beschwerdeführers mit dem von der Beschwerde betroffenen Organ des öffentlichen Sicherheitsdienstes zu ermöglichen. Von einer Mitteilung (Abs. 2) kann insoweit Abstand genommen werden, als der Beschwerdeführer schriftlich oder niederschriftlich erklärt, klaglos gestellt worden zu sein.
-(4) Jeder, dem gemäß Abs. 2 mitgeteilt wurde, daß die Verletzung einer Richtlinie nicht festgestellt worden sei, hat das Recht, binnen 14 Tagen die Entscheidung des Landesverwaltungsgerichts zu verlangen, in dessen Sprengel das Organ eingeschritten ist; dasselbe gilt, wenn eine solche Mitteilung (Abs. 2) nicht binnen drei Monaten nach Einbringung der Aufsichtsbeschwerde ergeht. Das Landesverwaltungsgericht hat festzustellen, ob eine Richtlinie verletzt worden ist.
+(Anm.: Abs. 4 aufgehoben durch VfGH, BGBl. I Nr. 10/2024)
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 161/2013)
 
 ## § 90
@@ -1338,7 +1338,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2 500 Euro, im
 (2) Das oberste, mit der Führung der Organe des öffentlichen Sicherheitsdienstes betraute Organ kann gegen Bescheide gemäß § 5b, wegen Rechtswidrigkeit Beschwerde an das Landesverwaltungsgericht sowie gegen dessen Erkenntnisse Revision an den Verwaltungsgerichtshof erheben. Die Beschwerde- oder Revisionsfrist beginnt mit der Zustellung der Entscheidung an die Behörde.
 
 ## § 91a
-<!-- {"label":"§ 91a","id":"NOR40236093","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
+<!-- {"label":"§ 91a","id":"NOR40271217","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **3. Abschnitt**
 **Rechtsschutzbeauftragter**
@@ -1364,7 +1364,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2 500 Euro, im
 (3) Sicherheitsbehörden, die die erstmalige Inbetriebnahme bildverarbeitender technischer Einrichtungen gemäß § 54 Abs. 4b beabsichtigen, haben unverzüglich den Bundesminister für Inneres zu verständigen. Dieser hat dem Rechtsschutzbeauftragten Gelegenheit zur Äußerung binnen zwei Wochen zu geben. Abs. 2 letzter Satz gilt sinngemäß.
 
 ## § 91d
-<!-- {"label":"§ 91d","id":"NOR40202151","since":"2018-05-25","amended_by":"BGBl. I Nr. 29/2018"} -->
+<!-- {"label":"§ 91d","id":"NOR40271218","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Rechte und Pflichten des Rechtsschutzbeauftragten**
 § 91d. (1) Die Sicherheitsbehörden haben dem Rechtsschutzbeauftragten bei der Wahrnehmung seiner Aufgaben jederzeit Einblick in alle erforderlichen Unterlagen und Aufzeichnungen zu gewähren, ihm auf Verlangen Abschriften (Ablichtungen) einzelner Aktenstücke unentgeltlich auszufolgen und alle erforderlichen Auskünfte zu erteilen; insofern kann ihm gegenüber Amtsverschwiegenheit nicht geltend gemacht werden. Dies gilt jedoch nicht für Auskünfte über die Identität von Personen nach Maßgabe des § 162 StPO.
