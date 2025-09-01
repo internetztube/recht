@@ -183,10 +183,10 @@ Eine ergänzende theoretische Ausbildung ist nicht erforderlich. Zusätzliche pr
 (5) Wenn ein Originalzeugnis in Verlust geraten ist, hat die Ausbildungseinrichtung über von ihr ausgestellte Zeugnisse ein Duplikat auszustellen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40196710","since":"2017-08-29","amended_by":"BGBl. II Nr. 226/2017"} -->
+<!-- {"label":"§ 12","id":"NOR40271523","since":"2025-09-01","amended_by":"BGBl. II Nr. 183/2025"} -->
 
 **Ausbildung im Ausland**
-§ 12. (1) Eine gemäß § 14 ermächtigte Ausbildungseinrichtung, die als öffentlich-rechtliche Körperschaft eingerichtet ist, muss auf Antrag an Staatsangehörige eines Mitgliedstaates der Europäischen Union ohne Absolvierung einer Ausbildung und Ablegung einer Prüfung nach dieser Verordnung ein Zeugnis gemäß § 11 Abs. 1 Z 2 ausstellen, wenn diese Person nachweist einen entsprechenden Befähigungs- oder Ausbildungsnachweis zu besitzen, der in einem anderen Mitgliedstaat erforderlich ist, um in dessen Hoheitsgebiet die Erlaubnis zur Aufnahme oder Ausübung dieses Berufs zu erhalten.
+§ 12. (1) Eine gemäß § 14 ermächtigte Ausbildungseinrichtung, die als öffentlich-rechtliche Körperschaft eingerichtet ist oder an der eine öffentlich-rechtliche Körperschaft oder mehrere öffentlich-rechtliche Körperschaften überwiegend beteiligt ist oder sind, muss auf Antrag an Staatsangehörige eines Mitgliedstaates der Europäischen Union ohne Absolvierung einer Ausbildung und Ablegung einer Prüfung nach dieser Verordnung ein Zeugnis gemäß § 11 Abs. 1 Z 2 ausstellen, wenn diese Person nachweist einen entsprechenden Befähigungs- oder Ausbildungsnachweis zu besitzen, der in einem anderen Mitgliedstaat erforderlich ist, um in dessen Hoheitsgebiet die Erlaubnis zur Aufnahme oder Ausübung dieses Berufs zu erhalten.
 (2) Ist im Herkunftsstaat einer/eines Staatsangehörigen eines Mitgliedstaates der Europäischen Union kein Befähigungs- oder Ausbildungsnachweis erforderlich, um die Erlaubnis zur Aufnahme oder Ausübung dieses Berufs in dessen Hoheitsgebiet zu erhalten (Art. 13 Abs. 2 der Richtlinie des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen 2005/36/EG, ABl. Nr. L 255/22, in der Fassung der Änderungsrichtlinie 2013/55/EU des Europäischen Parlaments und des Rates vom 20. November 2013, ABl. L 354, S. 132 vom 28.12.2013), muss die Ausbildungseinrichtung (Abs. 1) ein Zeugnis zum Nachweis der Fachkenntnisse ausstellen, wenn die betreffende Person
 - 1. den Abschluss einer die jeweiligen Fachkenntnisse vermittelnden reglementierten Ausbildung im Sinn des Artikels 3 Abs. 1 lit. e) der Richtlinie 2005/36/EG oder
 - 2. eine einschlägige Berufserfahrung im Sinn des Art. 3 lit. f der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen (ABl. L 255/22 vom 30.9.2005, in der Fassung der Änderungsrichtlinie 2013/55/EU des Europäischen Parlaments und des Rates vom 20. November 2013, ABl. L 354, S. 132 vom 28.12.2013) ein Jahr lang in Normalarbeitszeit oder während einer entsprechenden Gesamtdauer in Teilzeit in den letzten zehn Jahren nachweist.
@@ -215,13 +215,13 @@ nachweist.
 (4) Auf Verlangen des in Abs. 1 genannten Bundesministeriums sind die in der Ausbildung verwendeten Lehrmittel, insbesondere Skripten und Unterlagen zum Selbststudium, und das Prüfungsprotokoll zur Einsichtnahme zu übermitteln.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40161242","since":"2014-03-01","amended_by":"BGBl. II Nr. 26/2014"} -->
+<!-- {"label":"§ 14","id":"NOR40271524","since":"2025-09-01","amended_by":"BGBl. II Nr. 183/2025"} -->
 
 **Ermächtigung von Ausbildungseinrichtungen**
 § 14. (1) Auf Antrag des Betreibers/der Betreiberin der Ausbildungseinrichtung hat der Bundesminister für Arbeit, Soziales und Konsumentenschutz die Ermächtigung zur Ausstellung von Zeugnissen gemäß § 63 Abs. 1 ASchG zu erteilen, wenn
 - 1. die vorgesehene Ausbildung §§ 5 bis 8 sowie dem Anhang entspricht,
 - 2. die notwendigen Voraussetzungen gemäß §§ 9f vorliegen und
-- 3. die vorgesehenen Prüfungen und Zeugnisse §§ 10 und 11, bei einer als öffentlich-rechtlichen Körperschaft eingerichteten Ausbildungseinrichtung weiters § 12 Abs. 1 bis 4, entsprechen.
+- 3. die vorgesehenen Prüfungen und Zeugnisse §§ 10 und 11, bei einer als öffentlich-rechtlichen Körperschaft eingerichteten Ausbildungseinrichtung oder einer Ausbildungseinrichtung, an der eine öffentlich-rechtliche Körperschaft oder mehrere öffentlich-rechtliche Körperschaften überwiegend beteiligt ist oder sind, weiters § 12 Abs. 1 bis 4, entsprechen.
 (2) Der/die Antragsteller/in hat zum Nachweis der Voraussetzungen nach Abs. 1 geeignete Unterlagen vorzulegen, insbesondere
 - 1. einen Ausbildungsplan, der die einzelnen Ausbildungsgegenstände samt Zahl der jeweils vorgesehenen Unterrichtseinheiten einschließlich praktischer Übungen, bei Kombinationsausbildungen weiters Angaben zu Art und Umfang der kombinierten Ausbildungsinhalte sowie bei blockweiser Ausbildung auch die zeitliche Einteilung enthält,
 - 2. eine Prüfungsordnung, die zumindest regelt: Zulassung zu den Prüfungen, Organisation und Inhalt der Prüfungen, ob mündliche Prüfungen durchgeführt werden, weiters Angaben zur Feststellung des Prüfungsergebnisses.
