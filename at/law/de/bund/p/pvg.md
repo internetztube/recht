@@ -458,13 +458,21 @@ besitzen.
 - 3. Reden und Verhandeln.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40149948","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
+<!-- {"label":"§ 26","id":"NOR40271008","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-§ 26. (1) Die Personalvertreterinnen oder Personalvertreter, die Mitglieder der Wahlausschüsse und die nach § 22 Abs. 6 beigezogenen Bediensteten haben über alle ihnen ausschließlich in Ausübung ihres Amtes bekanntgewordenen Dienst- und Betriebsgeheimnisse, insbesondere über die ihnen als geheim bezeichneten Angelegenheiten, technischen Einrichtungen, Verfahren und Eigentümlichkeiten des Betriebes, strengste Verschwiegenheit zu beobachten.
-(2) Die in Abs. 1 genannten Bediensteten sind außerdem zur Verschwiegenheit über alle ihnen von einzelnen Bediensteten gemachten Mitteilungen verpflichtet, die der Sache nach oder auf Wunsch der oder des Bediensteten vertraulich zu behandeln sind.
-(3) Die Verpflichtung zur Verschwiegenheit nach den Abs. 1 und 2 besteht auch nach Beendigung der Funktion als Personalvertreterin oder Personalvertreter, Mitglied eines Wahlausschusses oder nach der Beiziehung im Sinne des § 22 Abs. 6 fort.
-(4) Der Personalvertreterin oder dem Personalvertreter, der die ihr oder ihm obliegende Verschwiegenheitspflicht verletzt, kann der zuständige Zentralwahlausschuss sein Mandat aberkennen. Erfolgt die Verletzung der Verschwiegenheitspflicht nach dem Erlöschen der Mitgliedschaft zum Dienststellen(Fach-, Zentral)ausschuss, so kann der Zentralwahlausschuss, der für die Personalvertreterin oder den Personalvertreter zuletzt zuständig war, verfügen, dass die oder der Bedienstete für eine bestimmte Zeit oder für immer als Personalvertreterin oder Personalvertreter nicht wählbar ist. Auf das Verfahren vor dem Zentralwahlausschuss ist das AVG anzuwenden.
-(5) Die Vorschriften des Abs. 4 finden auf die Mitglieder der Wahlausschüsse mit der Maßgabe sinngemäße Anwendung, dass dem Mitgliede des Zentralwahlausschusses, das beschuldigt ist, die ihm obliegende Verschwiegenheitspflicht verletzt zu haben, bei der Abstimmung dieses Ausschusses kein Stimmrecht zukommt.
+§ 26. (1) Die Personalvertreterinnen oder Personalvertreter, die Mitglieder der Wahlausschüsse und die nach § 22 Abs. 6 beigezogenen Bediensteten sind verpflichtet, die ihnen ausschließlich aus ihrer Tätigkeit bekannt gewordenen Tatsachen gegenüber jedermann, dem sie über solche Tatsachen keine Mitteilung zu machen haben, geheim zu halten, soweit und solange dies
+- 1. aus zwingenden integrations- oder außenpolitischen Gründen oder
+- 2. im Interesse der nationalen Sicherheit oder
+- 3. im Interesse der umfassenden Landesverteidigung oder
+- 4. im Interesse der Aufrechterhaltung der öffentlichen Ordnung und Sicherheit oder
+- 5. zur Vorbereitung einer Entscheidung oder
+- 6. zur Abwehr eines erheblichen wirtschaftlichen oder finanziellen Schadens einer Gebietskörperschaft oder eines sonstigen Selbstverwaltungskörpers oder
+- 7. zur Wahrung überwiegender berechtigter Interessen eines anderen
+erforderlich und verhältnismäßig ist (Geheimhaltung).
+(2) Die in Abs. 1 genannten Bediensteten sind außerdem zur Geheimhaltung über alle ihnen von einzelnen Bediensteten gemachten Mitteilungen verpflichtet, die der Sache nach oder auf Wunsch der oder des Bediensteten vertraulich zu behandeln sind.
+(3) Die Verpflichtung zur Geheimhaltung nach den Abs. 1 und 2 besteht auch nach Beendigung der Funktion als Personalvertreterin oder Personalvertreter, Mitglied eines Wahlausschusses oder nach der Beiziehung im Sinne des § 22 Abs. 6 fort.
+(4) Der Personalvertreterin oder dem Personalvertreter, der die ihr oder ihm obliegende Geheimhaltungspflicht verletzt, kann der zuständige Zentralwahlausschuss sein Mandat aberkennen. Erfolgt die Verletzung der Geheimhaltungspflicht nach dem Erlöschen der Mitgliedschaft zum Dienststellen(Fach-, Zentral)ausschuss, so kann der Zentralwahlausschuss, der für die Personalvertreterin oder den Personalvertreter zuletzt zuständig war, verfügen, dass die oder der Bedienstete für eine bestimmte Zeit oder für immer als Personalvertreterin oder Personalvertreter nicht wählbar ist. Auf das Verfahren vor dem Zentralwahlausschuss ist das AVG anzuwenden.
+(5) Die Vorschriften des Abs. 4 finden auf die Mitglieder der Wahlausschüsse mit der Maßgabe sinngemäße Anwendung, dass dem Mitgliede des Zentralwahlausschusses, das beschuldigt ist, die ihm obliegende Geheimhaltungspflicht verletzt zu haben, bei der Abstimmung dieses Ausschusses kein Stimmrecht zukommt.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40263111","since":"2024-07-23","amended_by":"BGBl. I Nr. 118/2024"} -->
@@ -599,11 +607,11 @@ im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder
 (6) Scheiden Mitglieder der Aufsichtsbehörde während der Bestellungsdauer aus, so sind, soweit erforderlich, für den Rest der Bestellungsdauer andere Aufsichtsbehördenmitglieder zu bestellen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40216073","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 41","id":"NOR40271009","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 41. (1) Der Aufsichtsbehörde obliegt die Aufsicht über die Personalvertretungsorgane, welche insbesondere die Sorge um die Gesetzmäßigkeit der Geschäftsführung der Organe der Personalvertretung umfasst. Die Aufsicht erfolgt von Amts wegen oder auf Antrag einer Person oder eines Organs der Personalvertretung, die oder das die Verletzung ihrer oder seiner Rechte durch rechtswidrige Geschäftsführung behauptet. Bescheide und Verordnungen der Organe der Personalvertretung unterliegen nicht der Aufsicht.
 (2) Die Aufsichtsbehörde ist bei Handhabung ihres Aufsichtsrechts insbesondere berechtigt, erforderliche Auskünfte von den betroffenen Personalvertretungsorganen einzuholen, rechtswidrige Beschlüsse der Personalvertretungsorgane aufzuheben und ein Personalvertretungsorgan aufzulösen, wenn es seine Pflichten dauernd verletzt. Die Aufhebung von Beschlüssen und die Auflösung eines Personalvertretungsorgans erfolgt durch Bescheid.
-(3) Die betroffenen Personalvertretungsorgane haben der Aufsichtsbehörde die verlangten Auskünfte umgehend zu erteilen. Bei diesen Auskünften gilt die Verschwiegenheitspflicht gemäß § 26 nicht.
+(3) Die betroffenen Personalvertretungsorgane haben der Aufsichtsbehörde die verlangten Auskünfte umgehend zu erteilen. Bei diesen Auskünften gilt die Geheimhaltungspflicht gemäß § 26 nicht.
 (4) Ein Organ der Personalvertretung (§ 3 Abs. 1) kann sich bei der Aufsichtsbehörde wegen behaupteter Verletzung dieses Bundesgesetzes innerhalb des letzten Jahres durch ein Organ des Dienstgebers beschweren. Jede solche Beschwerde ist von der Aufsichtsbehörde zu prüfen.
 (5) Beschwerden nach Abs. 4 sind im Wege des Zentralausschusses einzubringen. Gelangt der Zentralausschuss zu der Ansicht, dass die Beschwerde unbegründet ist, so hat er sich mit dem Dienststellen(Fach)ausschuss zu beraten. Kommt ein Einvernehmen nicht zustande, so hat der Zentralausschuss die Beschwerde an die Aufsichtsbehörde weiterzuleiten.
 (6) Das Ergebnis der Prüfung gemäß Abs. 4 ist mitzuteilen:
