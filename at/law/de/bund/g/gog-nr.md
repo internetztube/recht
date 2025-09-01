@@ -88,7 +88,7 @@ language_status: "official"
 § 7a. Die parlamentarischen Klubs machen dem Präsidenten je einen Datenschutzbeauftragten namhaft; diese gelten damit für die Dauer der jeweiligen Gesetzgebungsperiode als zu gemeinsamen Datenschutzbeauftragten des Nationalrates und des Bundesrates gewählt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40253334","since":"2023-06-15","amended_by":"BGBl. I Nr. 54/2023"} -->
+<!-- {"label":"§ 8","id":"NOR40270684","since":"2025-09-01","amended_by":"BGBl. I Nr. 32/2025"} -->
 
 **§ 8**
 (1) Die Präsidenten und die Obmänner der Klubs bilden die Präsidialkonferenz. Die Obmänner der Klubs können sich vertreten lassen.
@@ -110,6 +110,7 @@ language_status: "official"
 - 7. der Entscheidungen gemäß § 6 Abs. 2, § 10 Abs. 1 und 3 sowie § 13 Abs. 1 Z 6 und Abs. 2 Z 2 des Bundesgesetzes über die Informationsordnung des Nationalrates und des Bundesrates (Informationsordnungsgesetz – InfOG), BGBl. I Nr. 102/2014,
 - 8. der Regelungen gemäß der §§ 26 und 27 InfOG
 der vorherigen Beratung in der Präsidialkonferenz.
+(5) Über grundsätzliche Fragen zu Veröffentlichungen gemäß § 14 Abs. 8 zweiter Satz hat der Präsident Rücksprache mit den Mitgliedern der Präsidialkonferenz zu halten.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12008314","since":"1975-10-01"} -->
@@ -156,7 +157,7 @@ Jeder Abgeordnete, dessen Wahlschein in der Parlamentsdirektion hinterlegt ist, 
 (8) Der Präsident führt die Liste von Personen zur Wahl des Verfahrensrichters, des Verfahrensanwalts bzw. deren Stellvertreter für einen Untersuchungsausschuss gemäß § 7 Abs. 1 VOUA.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40263199","since":"2024-07-15","amended_by":"BGBl. I Nr. 81/2024"} -->
+<!-- {"label":"§ 14","id":"NOR40270685","since":"2025-09-01","amended_by":"BGBl. I Nr. 32/2025"} -->
 
 **§ 14**
 (1) Der Präsident übt das Hausrecht in den Parlamentsgebäuden aus und erläßt nach Beratung in der Präsidialkonferenz die Hausordnung.
@@ -166,7 +167,7 @@ Jeder Abgeordnete, dessen Wahlschein in der Parlamentsdirektion hinterlegt ist, 
 (5) Bei der Vollziehung der dem Präsidenten des Nationalrates nach Art. 30 B-VG zustehenden Verwaltungsangelegenheiten ist dieser oberstes Verwaltungsorgan und übt diese Befugnisse allein aus. Die Erlassung von Verordnungen steht dem Präsidenten des Nationalrates insoweit zu, als diese ausschließlich im Art. 30 B-VG geregelte Verwaltungsangelegenheiten betreffen.
 (6) Dem Präsidenten obliegt die Vorsorge für den Stenographendienst und allfällige andere Aufnahmen von den Verhandlungen (Ton- und Bildaufnahmen).
 (7) Am Beginn jeder Gesetzgebungsperiode und nach größeren Veränderungen auch während einer solchen veranlaßt der Präsident die Herausgabe einer Liste der Abgeordneten durch die Parlamentsdirektion. Diese Liste hat neben dem Namen des jeweiligen Abgeordneten folgende Angaben zu enthalten: in welchem Wahlkreis (Wahlkreisverband) er gewählt wurde, welchem Klub er angehört und schließlich seine Wohn- beziehungsweise Postanschrift. Die Aufnahme weiterer Angaben kann der Präsident nach Beratung in der Präsidialkonferenz verfügen.
-(8) Veröffentlichungen nach diesem Bundesgesetz veranlasst der Präsident. Andere Veröffentlichungen sind dem Präsidenten anheimgestellt, wobei er einen Beschluß des Nationalrates einholen kann.
+(8) Veröffentlichungen nach diesem Bundesgesetz veranlasst der Präsident. Informationen von allgemeinem Interesse sind im Sinne des Art. 30 Abs. 7 BVG vom Präsidenten auf der Website des Parlaments zu veröffentlichen. Andere Veröffentlichungen sind dem Präsidenten anheimgestellt, wobei er einen Beschluß des Nationalrates einholen kann.
 (9) Hegt der Präsident datenschutzrechtliche Bedenken gegen eine Veröffentlichung personenbezogener Daten, die nicht auf Grundlage eines Beschlusses erfolgt, so hat er die gemeinsamen Datenschutzbeauftragten einzubinden. Beziehen sich die datenschutzrechtlichen Bedenken auf die Veröffentlichung personenbezogener Daten in einem parlamentarischen Dokument, das von Abgeordneten erstellt oder im Nationalrat eingebracht wurde, hat der Präsident die betreffenden Abgeordneten und den vom betreffenden parlamentarischen Klub namhaft gemachten Datenschutzbeauftragten einzubinden. Bei einer datenschutzrechtlichen Prüfung sind die schutzwürdigen Interessen an der Geheimhaltung personenbezogener Daten gegenüber anderen Interessen, insbesondere Kontroll- und Transparenzinteressen sowie der Freiheit der Meinungsäußerung, abzuwägen. Der Präsident hat das Ergebnis einer für den Nationalrat vorgenommenen datenschutzrechtlichen Prüfung zu begründen und gegebenenfalls die betreffenden Abgeordneten darüber zu informieren.
 (10) Der Präsident entscheidet für den Nationalrat über datenschutzrechtliche Anträge von betroffenen Personen und vertritt den Nationalrat in behördlichen oder gerichtlichen Verfahren in datenschutzrechtlichen Angelegenheiten des Nationalrates. Die gemeinsamen Datenschutzbeauftragten sind einzubinden. Bezieht sich ein Antrag oder Verfahren auf personenbezogene Daten, die von einzelnen oder mehreren Abgeordneten für den Nationalrat verarbeitet wurden bzw. werden, hat der Präsident die betreffenden Abgeordneten unter Setzung einer angemessenen Frist aufzufordern, ihm gegenüber zu diesem Antrag bzw. Verfahren schriftlich Stellung zu nehmen, und er hat den vom betreffenden parlamentarischen Klub namhaft gemachten Datenschutzbeauftragten einzubinden. Er hat seine für den Nationalrat vorzunehmende Entscheidung zu begründen und gegebenenfalls die betreffenden Abgeordneten darüber zu informieren.
 
