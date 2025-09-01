@@ -20,7 +20,7 @@ language_status: "official"
 § 1. Dieses Bundesgesetz ist auf Landesvertragslehrpersonen an öffentlichen Volksschulen, Mittelschulen, Sonderschulen, Polytechnischen Schulen sowie Berufsschulen mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen, sofern diese Schulen nicht vom Bund erhalten werden, anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40267069","since":"2024-12-28","amended_by":"BGBl. I Nr. 155/2024"} -->
+<!-- {"label":"§ 2","id":"NOR40267070","since":"2025-09-01","amended_by":"BGBl. I Nr. 155/2024"} -->
 
 **2. Abschnitt**
 **Pädagogischer Dienst**
@@ -46,7 +46,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (14) § 20c VBG ist auf Landesvertragslehrpersonen mit der Maßgabe anzuwenden, dass während der Wiedereingliederungsteilzeit die regelmäßige Wochendienstzeit 30vH der Lehrverpflichtung nicht unterschreiten darf, wobei eine Werteinheit 1,2 Wochenstunden entspricht. Im Anwendungsbereich des § 8 Abs. 8 steht hinsichtlich der Heranziehung einer Landesvertragslehrperson zur anteiligen Supplierverpflichtung (gemäß § 23 Abs. 4) § 20c Abs. 3 VBG nicht entgegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40274623","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
+<!-- {"label":"§ 3","id":"NOR40274472","since":"2025-09-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Zuordnung**
 § 3. (1) Für Vertragsbedienstete im Pädagogischen Dienst (Landesvertragslehrpersonen) ist die Entlohnungsgruppe pd vorgesehen.
@@ -176,8 +176,37 @@ zu absolvieren.
 (5) Berufsschullehrpersonen kann für ihre berufsbegleitend zu absolvierende Ausbildung zur Berufsschullehrperson für den Besuch von Lehrveranstaltungen an der Pädagogischen Hochschule eine Freistellung von der Unterrichtsverpflichtung im Gesamtausmaß von bis zu 22 Wochen oder höchstens 110 Tagen, soweit dies für die Präsenz an der Pädagogischen Hochschule erforderlich ist, unter Beibehaltung des Entgeltes gewährt werden.
 (6) Die Zeit der Freistellungen ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40265400","since":"2025-09-01","amended_by":"BGBl. I Nr. 143/2024"} -->
+
+**Erleichterungen während der Absolvierung des Masterstudiums für das Lehramt**
+§ 7a. (1) Auf die studienbedingten Mehrbelastungen der das Masterstudium für das Lehramt absolvierenden Landesvertragslehrperson ist bei ihrer dienstlichen Verwendung angemessen Rücksicht zu nehmen. Zur Absolvierung des Masterstudiums für das Lehramt sind Landesvertragslehrpersonen
+- 1. nur bis zum Umfang einer halben Unterrichtsverpflichtung zu verwenden,
+- 2. nicht mit der Wahrnehmung der Funktion einer Klassenvorständin oder eines Klassenvorstandes zu betrauen und
+- 3. in den Unterrichtsgegenständen zu verwenden, in welchen sie über die Lehrbefähigung verfügen.
+Die Einteilung der Landesvertragslehrperson als Klassenlehrerin oder als Klassenlehrer ist jedoch zulässig. Weiters hat eine Heranziehung der Landesvertragslehrperson zu dauernden Mehrdienstleistungen zu unterbleiben. Eine das Ausmaß der halben Unterrichtsverpflichtung überschreitende Verwendung ist im Umfang von bis zu zwei Wochenstunden jedoch soweit zulässig, als sich dies im Fachlehrpersonensystem zur Unterrichtung des vollen Stundenausmaßes in den laut Lehrfächerverteilung zugewiesenen Klassen als notwendig erweist.
+(2) Die Schulleitung hat bei der Diensteinteilung der gemäß Abs. 1 das Masterstudium für das Lehramt absolvierenden Landesvertragslehrpersonen auf den Besuch von Lehrveranstaltungen im universitären oder hochschulischen Bereich Rücksicht zu nehmen.
+(3) Die gemäß Abs. 1 ergangene Herabsetzung der Unterrichtsverpflichtung ist auf die zeitliche Obergrenze gemäß § 20 Abs. 1 Z 2 VBG nicht anzurechnen. Die Verwendung der Landesvertragslehrperson mit einem die halbe Unterrichtsverpflichtung einer Landesvertragslehrperson übersteigenden Beschäftigungsausmaß ist jedoch soweit zulässig, als die Landesvertragslehrperson durch einen jeweils ein Schuljahr betreffenden Antrag eine höhere Unterrichtsverpflichtung anstrebt. Ebenso ist im Einvernehmen mit der Landesvertragslehrperson deren Einteilung als Klassenvorständin oder als Klassenvorstand zulässig, sofern keine andere Landesvertragslehrperson für die Klassenführung in Betracht kommt.
+(4) Die Personalstelle kann für die weitere Gewährung der für die Landesvertragslehrperson für die Absolvierung des Masterstudiums für das Lehramt gemäß Abs. 1 und 2 vorgesehenen Erleichterungen für jedes Studienjahr den Nachweis eines Studienerfolges verlangen. Wird dieser Studienerfolg gegenüber der Schulleitung für mindestens zwei Studienjahre nicht spätestens bis zum Ende des zweiten Unterrichtsjahres nachgewiesen, hat die Landesvertragslehrperson keinen Anspruch auf die weitere Gewährung der gemäß Abs. 1 und 2 vorgesehenen Erleichterungen. Aus besonders berücksichtigungswürdige Gründen kann die Personalstelle trotz Fehlens eines Studienerfolges die Gewährung der gemäß Abs. 1 und 2 vorgesehenen Erleichterungen um bis zu zwei Schuljahre verlängern.
+(5) Abweichend zu § 32 Abs. 15 erfüllen Absolventinnen und Absolventen des sechssemestrigen Bachelorstudiums für das Lehramt die Voraussetzungen für die Einreihung in die Entlohnungsgruppe pd, wenn sie sich verpflichten, das Masterstudium für das Lehramt binnen fünf Jahren berufsbegleitend zu absolvieren. Für Absolventinnen und Absolventen des sechssemestrigen Bachelorstudiums für das Lehramt gilt für die Kündigung des Dienstverhältnisses nach § 25 Abs. 1 Z 1 anstelle des Zeitraums von acht Jahren der Zeitraum von fünf Jahren und ist § 32 Abs. 3 VBG auf diese Fünfjahresfrist sinngemäß anzuwenden.
+
+## § 7b
+<!-- {"label":"§ 7b","id":"NOR40265401","since":"2025-09-01","amended_by":"BGBl. I Nr. 143/2024"} -->
+
+**Absolvierung der pädagogisch-praktischen Studien**
+§ 7b. (1) Die Landesvertragslehrperson hat die Absolvierung der pädagogisch-praktischen Studien unter Angabe der mit den zu absolvierenden pädagogisch-praktischen Studien verbundenen ECTS-Anrechnungspunkte der Schulleitung mindestens drei Monate vor dem für die Absolvierung der pädagogisch-praktischen Studien anstehenden Beginn unter Angabe der im Semester an der Universität oder Pädagogischen Hochschule zu absolvierenden ECTS-Anrechnungspunkte mitzuteilen. Die Schulleitung hat daraufhin der Landesvertragslehrperson für die Absolvierung der pädagogisch-praktischen Studien eine Mentorin oder einen Mentor gemäß § 6 zuzuweisen. Die Landesvertragslehrperson hat zu Beginn der pädagogisch-praktischen Studien gegenüber der Schulleitung und der zugeteilten Mentorin bzw. dem zugeteilten Mentor die die pädagogisch-praktischen Studien an der Universität bzw. an der Pädagogischen Hochschule betreuende Universitäts- bzw. Hochschullehrperson bekannt zu geben.
+(2) Die Landesvertragslehrperson unterliegt im Rahmen der pädagogisch-praktischen Studien den Pflichten gemäß § 5 Abs. 10.
+(3) Befindet sich die Landesvertragslehrperson im Rahmen der Absolvierung der pädagogisch-praktischen Studien zugleich in der Induktionsphase, so hat sie die Induktionsphase und die pädagogisch-praktischen Studien gemeinsam zu absolvieren. Die in der Induktionsphase geleisteten Tätigkeiten sind für die Absolvierung der pädagogisch-praktischen Studien anzurechnen.
+(4) Die Schulleitung kann in Abstimmung mit der die pädagogisch-praktischen Studien an der Universität bzw. Pädagogischen Hochschule betreuenden Universitäts- bzw. Hochschullehrperson festlegen, dass die in einem Semester an der Universität bzw. Pädagogischen Hochschule zu absolvierenden pädagogisch-praktischen Studien an der Schule in geblockter Form absolviert werden.
+(5) Die mit der Funktion Mentoring betraute Landesvertragslehrperson hat im Rahmen der Betreuung der Landesvertragslehrperson bei den pädagogisch-praktischen Studien die ihr als Mentorin oder als Mentor gemäß § 6 Abs. 2 und 3 zukommenden Aufgaben wahrzunehmen. Weiters hat sie zum Ende des Semesters an der Universität bzw. Pädagogischen Hochschule über die Tätigkeit der Landesvertragslehrperson bei den pädagogisch-praktischen Studien eine Leistungsbeschreibung zur Vorlage an die das Masterstudium für das Lehramt betreuende Universität bzw. Pädagogische Hochschule zu erstellen. In dieser Leistungsbeschreibung ist der Erfolg der Landesvertragslehrperson betreffend
+- 1. die Vermittlung des im Lehrplan vorgeschriebenen Lehrstoffes unter Berücksichtigung der dem Unterrichtsgegenstand entsprechenden didaktischen und methodischen Grundsätze,
+- 2. die Umsetzung der schulrechtlichen Vorgaben,
+- 3. das pädagogische Wirken der Landesvertragslehrperson,
+- 4. die für die Unterrichts- und Erziehungsarbeit erforderliche Zusammenarbeit mit anderen Lehrpersonen sowie den Erziehungsberechtigten
+zu dokumentieren. Ferner soll sich die Mentorin oder der Mentor bei Bedarf mit der die pädagogisch-praktischen Studien an der Universität bzw. Pädagogischen Hochschule betreuenden Universitäts- bzw. Hochschullehrperson über die Absolvierung der pädagogisch-praktischen Studien inhaltlich abstimmen.
+
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40249785","since":"2023-09-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 8","id":"NOR40269705","since":"2025-09-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Dienstpflichten**
 § 8. (1) Die Landesvertragslehrperson ist zur gewissenhaften und engagierten Wahrnehmung der pädagogischen Kernaufgaben und zur sorgfältigen Erfüllung der sonstigen sich aus der lehramtlichen Stellung ergebenden Aufgaben verpflichtet.
@@ -239,7 +268,7 @@ Eine volle Lehrverpflichtung (§ 8 Abs. 3; § 43, §§ 52 und 53 LDG 1984) entsp
 (7) Die Landesvertragslehrperson unterliegt für die Dauer einer solchen Verwendung, soweit sie nicht in der Ausübung des Lehramtes besteht, den für die Bediensteten dieser Dienststelle geltenden Bestimmungen über die dienstliche Tätigkeit, die Pflichten, die Feiertagsruhe und den Urlaub.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40265403","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 10","id":"NOR40271003","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Amtsverschwiegenheit, Meldepflichten, Nebenbeschäftigung**
 § 10. (1) Auf Landesvertragslehrpersonen, die Privatschulen zur Dienstleistung zugewiesen sind, ist § 46 Abs. 1 bis 4 und 6 BDG 1979 mit der Maßgabe anzuwenden, dass sie auch über Tatsachen, deren Geheimhaltung im Interesse der Privatschule geboten ist, Stillschweigen zu bewahren haben. Eine Meldung gemäß § 5 Abs. 3 des Gesetzes über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung– BAKG, BGBl. I Nr. 72/2009, oder eine Hinweisgebung gemäß § 6 des HinweisgeberInnenschutzgesetzes – HSchG, BGBl. I Nr. 6/2023, an eine landesgesetzlich vorgesehene zuständige Stelle oder gemäß § 14 Abs. 2 HSchG stellt keine Verletzung der Geheimhaltungsverpflichtung gemäß dem ersten Satz dar.
@@ -347,7 +376,7 @@ an Dienstleistung entfallen.
 (3) Soweit für den Bereich der Berufsschulen eine Stellvertretung für die Leiterin oder den Leiter bestellt ist, übt diese oder dieser die teilweise Vertretung gemäß Abs. 1 aus. Sofern durch die Maßnahme die Stellvertreterin oder der Stellvertreter mehr als eine volle Freistellung aufweisen würde, ist für die aus Anlass der Vertretung anfallenden zusätzlichen Abzugsstunden eine Landesvertragslehrperson mit der zusätzlichen Unterstützung zu betrauen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40267073","since":"2025-01-01","amended_by":"BGBl. I Nr. 155/2024"} -->
+<!-- {"label":"§ 18","id":"NOR40267074","since":"2025-09-01","amended_by":"BGBl. I Nr. 155/2024"} -->
 
 **Entgelt**
 § 18. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
@@ -377,7 +406,7 @@ an Dienstleistung entfallen.
 (6) Abweichend von Abs. 1 gebührt Landesvertragslehrpersonen für die Teilnahme an den Lehrveranstaltungen gemäß § 3 Abs. 12 dritter Satz ab dem Beginn der Lehrveranstaltungen für die jeweilige Lehrveranstaltungswoche ein Entgelt in der Höhe von 6,25% des für die Entlohnungsstufe 1 vorgesehenen Monatsentgelts.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40267075","since":"2025-01-01","amended_by":"BGBl. I Nr. 155/2024"} -->
+<!-- {"label":"§ 19","id":"NOR40267076","since":"2025-09-01","amended_by":"BGBl. I Nr. 155/2024"} -->
 
 **Dienstzulagen für bestimmte Funktionen**
 § 19. (1) Einer Landesvertragslehrperson, die nach Absolvierung der einschlägigen Ausbildung mit der Wahrnehmung einer der folgenden Spezialfunktionen betraut ist, gebührt eine Dienstzulage:
