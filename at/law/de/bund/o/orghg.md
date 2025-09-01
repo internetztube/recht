@@ -76,11 +76,11 @@ language_status: "official"
 (2) Liegt dem Ersatzanspruch eine Rechtsverletzung zugrunde, die bereits Gegenstand einer Anklage gemäß den Art. 142 und 143 B-VG beim Verfassungsgerichtshof ist, so hat das Gericht das Verfahren bis zur Fällung des Erkenntnisses des Verfassungsgerichtshofes zu unterbrechen. Das Gericht ist an das Erkenntnis des Verfassungsgerichtshofes ebenso wie an ein sonstiges rechtskräftiges verurteilendes Erkenntnis eines Strafgerichtes über das Verschulden eines Organs gebunden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40147760","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 11","id":"NOR40270764","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-§ 11. (1) Im Verfahren nach diesem Bundesgesetz sind weder das Organ noch die als Zeugen oder Sachverständige zu vernehmenden Personen zur Wahrung des Amtsgeheimnisses verpflichtet.
-(2) Die Öffentlichkeit der Verhandlung ist auf Antrag einer Partei auch dann auszuschließen (§ 172 ZPO), wenn Tatsachen erörtert oder bewiesen werden müssen, die sonst durch das Amtsgeheimnis gedeckt wären.
-(3) Das Gericht hat überdies den anwesenden Personen auf Antrag einer Partei die Geheimhaltung von Tatsachen, die sonst durch das Amtsgeheimnis gedeckt wären, zur Pflicht zu machen. Dieser Beschluß ist im Verhandlungsprotokoll zu beurkunden. Die Verletzung der Pflicht zur Geheimhaltung ist ebenso zu bestrafen wie eine verbotene Veröffentlichung (§ 301 des Strafgesetzbuches, BGBl. Nr. 60/1974).
+§ 11. (1) Im Verfahren nach diesem Bundesgesetz besteht für Personen, die als Organ eines Rechtsträgers handeln oder gehandelt haben, keine dienstrechtliche oder vergleichbare Pflicht zur Geheimhaltung.
+(2) Die Öffentlichkeit der Verhandlung ist auf Antrag einer Partei auch dann auszuschließen (§ 172 der Zivilprozessordnung – ZPO, RGBl. Nr. 113/1895), wenn Tatsachen erörtert oder bewiesen werden müssen, die sonst durch eine Pflicht zur Geheimhaltung gedeckt wären.
+(3) Das Gericht hat überdies den anwesenden Personen auf Antrag einer Partei die Geheimhaltung von Tatsachen, die sonst durch eine Pflicht zur Geheimhaltung gedeckt wären, zur Pflicht zu machen. Dieser Beschluß ist im Verhandlungsprotokoll zu beurkunden. Die Verletzung der Pflicht zur Geheimhaltung ist ebenso zu bestrafen wie eine verbotene Veröffentlichung (§ 301 des Strafgesetzbuches, BGBl. Nr. 60/1974).
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12006805","since":"1968-01-01"} -->

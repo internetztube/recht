@@ -81,11 +81,11 @@ language_status: "official"
 (5) Wer im Wähleranlageblatt wissentlich unwahre Angaben macht, begeht, wenn darin keine von den Gerichten zu bestrafende Handlung gelegen ist, eine Verwaltungsübertretung und wird mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen bestraft.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40188283","since":"2018-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40271277","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Verständigung der von Berichtigungsanträgen betroffenen Personen**
 § 7. (1) Die Gemeinde hat die Personen, zu deren Eintragung in die Wählerevidenz ein Berichtigungsantrag gestellt wurde, hiervon unter gleichzeitiger Bekanntgabe der Gründe binnen zwei Wochen nach Einlangen des Berichtigungsantrages zu verständigen. Den Betroffenen steht es frei, binnen zwei Wochen nach Zustellung der Verständigung, schriftlich oder mündlich Einwendungen bei der zur Entscheidung über den Berichtigungsantrag berufenen Behörde vorzubringen.
-(2) Die Namen der Antragsteller unterliegen dem Amtsgeheimnis. Den Strafgerichten sind sie auf Verlangen bekanntzugeben.
+(2) Die Namen der Antragsteller unterliegen der Geheimhaltung. Den Strafgerichten sind sie auf Verlangen bekanntzugeben.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40188284","since":"2018-01-01"} -->
