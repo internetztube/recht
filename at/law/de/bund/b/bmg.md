@@ -70,7 +70,7 @@ zugewiesen werden.
 § 3. Sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist, kann die Bundesregierung zu den ihr nach den bestehenden gesetzlichen Vorschriften obliegenden Akten der Vollziehung, sofern ihr diese nicht durch Bundesverfassungsgesetz vorbehalten sind, auch den zuständigen Bundesminister ermächtigen.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40268744","since":"2025-04-01","amended_by":"BGBl. I Nr. 10/2025"} -->
+<!-- {"label":"§ 3a","id":"NOR40268749","since":"2025-09-01","amended_by":"BGBl. I Nr. 10/2025"} -->
 
 **Grundsätze der Wahrnehmung von Aufgaben durch die Bundesministerien**
 § 3a. (1) Die Bundesministerien haben gemäß den Weisungen (Art. 20 Abs. 1 B-VG) und unter der Verantwortung (Art. 74, 76 und 142 B-VG) des mit ihrer Leitung (Art. 77 Abs. 3 B-VG) betrauten Bundesministers im Rahmen ihres Wirkungsbereiches auf Grund der Gesetze die ihnen durch bundesverfassungsgesetzliche Vorschriften, allgemeine Entschließungen des Bundespräsidenten, durch dieses Bundesgesetz oder andere bundesgesetzliche Vorschriften oder durch Verordnungen auf Grund des § 13 übertragenen Geschäfte der obersten Bundesverwaltung in zweckmäßiger, wirtschaftlicher und sparsamer Weise zu besorgen.
@@ -80,6 +80,7 @@ zugewiesen werden.
 - 3. alle Fragen wahrzunehmen und zusammenfassend zu prüfen, denen vom Standpunkt der Koordinierung der vorausschauenden Planung der ihnen übertragenen Sachgebiete oder vom Standpunkt der wirtschaftlichen und zweckmäßigen Einrichtung und Arbeitsweise der Vollziehung im Bereich des Bundes grundsätzlich Bedeutung zukommt; sie haben hiebei auf alle Gesichtspunkte Bedacht zu nehmen, die seitens des Bundes für den Bereich der ihnen zugewiesenen Sachgebiete vom rechts-, verwaltungs- und wirtschaftspolitischen Standpunkt von Bedeutung sind; sie haben die Ergebnisse dieser Prüfung für die Bundesregierung und für die Bundesminister bereitzustellen und bei Besorgung der ihnen obliegenden Geschäfte der obersten Bundesverwaltung entsprechend zu verwerten;
 - 4. alle Interessen wahrzunehmen, die im Zusammenhang mit den von ihnen zu besorgenden Geschäften der obersten Bundesverwaltung hinsichtlich der Besorgung der den Ländern verfassungsmäßig übertragenen Sachgebiete von Bedeutung sind, sowie auf die wechselseitige Koordinierung der Vollziehung des Bundes und der Länder Bedacht zu nehmen;
 - 5. alle Interessen wahrzunehmen, die im Zusammenhang mit den von ihnen zu besorgenden Geschäften der obersten Bundesverwaltung hinsichtlich der Aufgaben der Organe der Gesetzgebung von Bedeutung sind.
+(3) Die Mitglieder der Bundesregierung sind verpflichtet, die ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekanntgewordenen Tatsachen geheim zu halten, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist.
 
 ## § 3b
 <!-- {"label":"§ 3b","id":"NOR40268745","since":"2025-04-01","amended_by":"BGBl. I Nr. 10/2025"} -->
@@ -88,13 +89,12 @@ zugewiesen werden.
 § 3b. Die Bundesminister haben in geeigneter Weise dafür Sorge zu tragen, dass die ihren Bundesministerien nachgeordneten Verwaltungsbehörden, Ämter und Einrichtungen des Bundes so strukturiert sind, dass sie den Grundsätzen der Wirkungsorientierung, Effizienz und Transparenz gemäß Art. 51 Abs. 8 B-VG dienen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40268746","since":"2025-04-01","amended_by":"BGBl. I Nr. 10/2025"} -->
+<!-- {"label":"§ 4","id":"NOR40268750","since":"2025-09-01","amended_by":"BGBl. I Nr. 10/2025"} -->
 
 **Dienstaufsicht im Ressortbereich**
 § 4. (1) Die Bundesminister haben in geeigneter Weise, erforderlichenfalls durch unmittelbare Einschau, dafür Sorge zu tragen, daß die ihren Bundesministerien nachgeordneten Verwaltungsbehörden, Ämter und Einrichtungen des Bundes ihre Geschäfte in gesetzmäßiger, zweckmäßiger, wirtschaftlicher und sparsamer Weise besorgen und die bei diesen Dienststellen und sonstigen Organen beschäftigten Bediensteten sachgerecht verwendet werden (Dienstaufsicht).
 (2) Die Bundesminister haben Mißstände, die sie in Ausübung der Dienstaufsicht feststellen, mit den ihnen gesetzlich zu Gebote stehenden Mitteln unverzüglich abzustellen.
-(3) Die Bundesminister haben weiters in geeigneter Weise dafür Sorge zu tragen, daß die ihren Bundesministerien nachgeordneten Verwaltungsbehörden, Ämter und Einrichtungen des Bundes innerhalb ihrer örtlichen und sachlichen Zuständigkeit Auskünfte erteilen, soweit eine Verpflichtung zur Amtsverschwiegenheit dem nicht entgegensteht.
-(4) Die Abs. 1 bis 3 sind auf Behörden der mittelbaren Bundesverwaltung nicht anzuwenden.
+(3) Die Abs. 1 und 2 sind auf Behörden der mittelbaren Bundesverwaltung nicht anzuwenden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40268751","since":"2025-04-01","amended_by":"BGBl. I Nr. 10/2025"} -->
@@ -115,7 +115,7 @@ zugewiesen werden.
 (BGBl. Nr. 617/1983, Art. I Z 2)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40268753","since":"2025-04-01","amended_by":"BGBl. I Nr. 10/2025"} -->
+<!-- {"label":"§ 7","id":"NOR40268758","since":"2025-09-01","amended_by":"BGBl. I Nr. 10/2025"} -->
 
 **Abschnitt III**
 **Einrichtung der Bundesministerien**
@@ -131,7 +131,7 @@ zugewiesen werden.
 - 2. der Einrichtung von Kommissionen (§ 8)
 für den Bereich mehrerer Bundesministerien nicht entgegen. In diesem Fall haben die mit der Leitung dieser Bundesministerien betrauten Bundesminister, unbeschadet der Zuständigkeit jedes dieser Bundesministerien zur Ausübung der Fachaufsicht (Z 8 des Teiles 1 der Anlage), für die Angelegenheiten ihres Wirkungsbereiches durch Verordnung zu bestimmen, welches dieser Bundesministerien die in den Z 3 bis 7 und 9 bis 13 sowie in Z 16 des Teiles 1 der Anlage genannten Geschäfte hinsichtlich dieser Einrichtungen, Stellen oder Kommissionen wahrnimmt.
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 3/2009)
-(8) Die Zahl der Sektionen und Abteilungen sowie allenfalls die Einrichtung von Gruppen, Referaten und von Einrichtungen gemäß den Abs. 3 bis 6 und die Aufteilung der Geschäfte auf sie ist in der Geschäftseinteilung jedes Bundesministeriums festzusetzen. Die Geschäftseinteilung ist vom Bundesminister für das von ihm geleitete Bundesministerium zu erlassen und zur öffentlichen Einsicht aufzulegen, wobei die Zuteilung der Bediensteten zu den Sektionen, Gruppen, Abteilungen und Referaten mindestens einmal jährlich auszuweisen ist.
+(8) Die Zahl der Sektionen und Abteilungen sowie allenfalls die Einrichtung von Gruppen, Referaten und von Einrichtungen gemäß den Abs. 3 bis 6 und die Aufteilung der Geschäfte auf sie ist in der Geschäftseinteilung jedes Bundesministeriums festzusetzen. Die Geschäftseinteilung ist vom Bundesminister für das von ihm geleitete Bundesministerium zu erlassen, wobei die Zuteilung der Bediensteten zu den Sektionen, Gruppen, Abteilungen und Referaten mindestens einmal jährlich auszuweisen ist.
 (9) Der Bundesminister für Inneres kann für die in seinem Bereich bestehende Generaldirektion für die öffentliche Sicherheit (§ 6 Abs. 1 des Sicherheitspolizeigesetzes, BGBl. Nr. 566/1991) insoweit Ausnahmen von den Abs. 1 bis 4 verfügen, als dies zur wirkungsvollen Erfüllung der Aufgaben der Generaldirektion für die öffentliche Sicherheit auf dem Gebiet der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit notwendig ist.
 (10) Der Bundesminister für Landesverteidigung kann für den Bereich seines Bundesministeriums insoweit Ausnahmen von den Abs. 1 bis 4 verfügen, als dies zur wirkungsvollen Erfüllung der dem Bundesheer obliegenden Aufgaben notwendig ist.
 (11) Der Bundesminister kann unbeschadet seiner bundesverfassungsrechtlich geregelten Verantwortlichkeit und unbeschadet der ihm bundesverfassungsgesetzlich vorbehaltenen Geschäfte mit der zusammenfassenden Behandlung aller zum Wirkungsbereich des Bundesministeriums gehörenden Geschäfte einen Generalsekretär betrauen. Der Generalsekretär ist unbeschadet seiner allfälligen sonstigen Funktionen der unmittelbare Vorgesetzte aller Sektionsleiter im Bundesministerium sowie Vorgesetzter aller dem Bundesministerium nachgeordneter Dienststellen.
@@ -179,10 +179,11 @@ durchzuführen.
 (5) In den Fällen des § 7 Abs. 3 bis 5 kann hinsichtlich der Geschäftsbehandlung eine von den Abs. 1 bis 4 abweichende Regelung getroffen werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40268759","since":"2025-04-01","amended_by":"BGBl. I Nr. 10/2025"} -->
+<!-- {"label":"§ 11","id":"NOR40268761","since":"2025-09-01","amended_by":"BGBl. I Nr. 10/2025"} -->
 
 **Staatssekretäre**
-§ 11. Soweit ein Bundesminister einen Staatssekretär mit der Besorgung bestimmter Geschäfte betraut hat, ist der Staatssekretär berechtigt, Weisungen zu erteilen. Der Bundesminister hat die Betrauung, deren Zeitpunkt und den Umfang der Aufgaben unverzüglich im Bundesgesetzblatt zu verlautbaren.
+§ 11. (1) § 3a Abs. 3 ist auf Staatssekretäre sinngemäß anzuwenden.
+(2) Soweit ein Bundesminister einen Staatssekretär mit der Besorgung bestimmter Geschäfte betraut hat, ist der Staatssekretär berechtigt, Weisungen zu erteilen. Der Bundesminister hat die Betrauung, deren Zeitpunkt und den Umfang der Aufgaben unverzüglich im Bundesgesetzblatt zu verlautbaren.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40268760","since":"2025-04-01","amended_by":"BGBl. I Nr. 10/2025"} -->
