@@ -46,7 +46,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (14) § 20c VBG ist auf Landesvertragslehrpersonen mit der Maßgabe anzuwenden, dass während der Wiedereingliederungsteilzeit die regelmäßige Wochendienstzeit 30vH der Lehrverpflichtung nicht unterschreiten darf, wobei eine Werteinheit 1,2 Wochenstunden entspricht. Im Anwendungsbereich des § 8 Abs. 8 steht hinsichtlich der Heranziehung einer Landesvertragslehrperson zur anteiligen Supplierverpflichtung (gemäß § 24 Abs. 4) § 20c Abs. 3 VBG nicht entgegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40274698","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
+<!-- {"label":"§ 3","id":"NOR40274511","since":"2025-09-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Zuordnung**
 § 3. (1) Für Landesvertragslehrpersonen im Pädagogischen Dienst ist die Entlohnungsgruppe pd vorgesehen.
@@ -116,16 +116,17 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 - 2. für diese Tätigkeit auf Grund ihrer bisherigen Verwendung insbesondere in den Bereichen Team- und Personalentwicklung sowie auf Grund ihrer Kommunikationsfähigkeit besonders geeignet sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40246390","since":"2022-09-01","amended_by":"BGBl. I Nr. 137/2022"} -->
+<!-- {"label":"§ 7","id":"NOR40271013","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Ausbildungsphase**
-§ 7. (1) Landesvertragslehrpersonen, die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 3 Abs. 3 (allenfalls in Verbindung mit § 3 Abs. 4 und 5) oder gemäß § 3 Abs. 11 erfüllen, beginnen ihr Dienstverhältnis neben einer gegebenenfalls zeitgleich gemäß § 5 zu absolvierenden Induktionsphase mit der Ausbildungsphase.
+§ 7. (1) Landesvertragslehrpersonen, die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 3 Abs. 3 (allenfalls in Verbindung mit § 3 Abs. 4 und 5), Abs. 3a oder gemäß § 3 Abs. 11 erfüllen, beginnen ihr Dienstverhältnis neben einer gegebenenfalls zeitgleich gemäß § 5 zu absolvierenden Induktionsphase mit der Ausbildungsphase.
 (2) Die Landesvertragslehrperson in der Ausbildungsphase hat:
 - 1. eine möglichst vor Aufnahme der Tätigkeit anzubietende Einführung in die Strukturen und Rechtsgrundlagen des Schulwesens, die Methoden der Planung, Durchführung und Auswertung von Unterricht im Ausmaß von mindestens einer Woche und
 - 2. berufsbegleitend
   - a) im Falle des § 3 Abs. 3 Z 1 lit. b (Fachtheorie, allgemein bildende Unterrichtsgegenstände) die erforderliche ergänzende Lehramtsausbildung gemäß § 3 Abs. 3 Z 3,
   - b) in den Fällen des § 3 Abs. 5 (Fachpraxis) das Studium gemäß § 3 Abs. 3 Z 1 lit. a,
-  - c) in den Fällen des § 3 Abs. 11 das Lehramtsstudium gemäß § 3 Abs. 2 Z 1
+  - c) in den Fällen des § 3 Abs. 11 das Lehramtsstudium gemäß § 3 Abs. 2 Z 1,
+  - d) im Falle des § 3 Abs. 3a die erforderliche ergänzende Lehramtsausbildung gemäß § 3 Abs. 3a Z 3
 zu absolvieren.
 (3) Die Ausbildungsphase endet bei Nachweis des erfolgreichen Abschlusses des Studiums gemäß Abs. 2 Z 2 rückwirkend mit Ablauf des Monates, in dem die Beurteilung der letzten Prüfung, Lehrveranstaltung oder wissenschaftlichen Arbeit dieses Studiums erfolgt ist.
 (4) Anschließend an die Ausbildungsphase ist in den Fällen des Abs. 2 Z 2 lit. c das auf das berufsbegleitend abzuschließende Lehramtsstudium aufbauende Masterstudium gemäß § 3 Abs. 2 Z 2 zu absolvieren.
@@ -198,9 +199,9 @@ auf die Unterrichtsverpflichtung anzurechnen.
 (6) Der Landesvertragslehrperson unterliegt für die Dauer einer solchen Verwendung, soweit sie nicht in der Ausübung des Lehramtes besteht, den für die Bediensteten dieser Dienststelle geltenden Bestimmungen über die dienstliche Tätigkeit, die Pflichten, die Feiertagsruhe und den Urlaub.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40265393","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 10","id":"NOR40271014","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Amtsverschwiegenheit, Meldepflichten, Nebenbeschäftigung**
+**Geheimhaltung, Meldepflichten, Nebenbeschäftigung**
 § 10. (1) Auf Landesvertragslehrpersonen, die Privatschulen zur Dienstleistung zugewiesen sind, ist § 46 Abs. 1 bis 4 und 6 BDG 1979 mit der Maßgabe anzuwenden, dass sie auch über Tatsachen, deren Geheimhaltung im Interesse der Privatschule geboten ist, Stillschweigen zu bewahren haben. Eine Meldung gemäß § 5 Abs. 3 des Gesetzes über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung – BAKG, BGBl. I Nr. 72/2009, oder eine Hinweisgebung gemäß § 6 des HinweisgeberInnenschutzgesetzes – HSchG, BGBl. I Nr. 6/2023, an eine landesgesetzlich vorgesehene zuständige Stelle oder gemäß § 14 Abs. 2 HSchG stellt keine Verletzung der Geheimhaltungsverpflichtung gemäß dem ersten Satz dar.
 (2) Die während der Hauptferien beurlaubte Landesvertragslehrperson hat für ihre Erreichbarkeit angemessene Vorsorge zu treffen. Eine Landesvertragslehrperson in der Funktion Schulleitung hat diese Vorsorge auch für die Zeit der Weihnachts-, Semester- und Osterferien zu treffen. Die gerechtfertigt vom Dienst abwesende Landesvertragslehrperson hat die Aufenthaltnahme außerhalb des Wohnsitzes der unmittelbar vorgesetzten Dienststelle zu melden.
 (3) § 56 BDG 1979 ist auf Landesvertragslehrpersonen mit der Maßgabe anzuwenden, dass der Betrieb einer Privatschule oder einer Privatlehr- und Erziehungsanstalt sowie die Erteilung des Privatunterrichtes an Schülerinnen oder Schüler der eigenen Schule und die Aufnahme solcher Schülerinnen und Schüler in Kost und Quartier der vorhergehenden Genehmigung der Personalstelle bedarf.
