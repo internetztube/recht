@@ -247,10 +247,10 @@ Vor der Enthebung des Versicherungsvertreters/der Versicherungsvertreterin nach 
 (8) Der Beschwerde gegen die Enthebung eines Versicherungsvertreters/einer Versicherungsvertreterin von seinem/ihrem Amt kommt keine aufschiebende Wirkung zu. Eine Aufhebung der Entscheidung über die Enthebung eines Versicherungsvertreters/einer Versicherungsvertreterin wirkt nicht zurück.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40210651","since":"2020-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40271038","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Pflichten und Haftung der Versicherungsvertreter/innen**
-§ 21. Die Mitglieder der Verwaltungskörper des Versicherungsträgers haben bei der Ausübung ihres Amtes die Rechtsvorschriften zu beachten. Sie sind zur Amtsverschwiegenheit sowie zur gewissenhaften und unparteiischen Ausübung ihres Amtes verpflichtet. Sie haften unbeschadet der Bestimmungen des Amtshaftungs- und des Organhaftpflichtgesetzes für jeden Schaden, der dem Versicherungsträger aus der Vernachlässigung ihrer Pflichten erwächst. Der Versicherungsträger kann auf Ansprüche aus der Haftung nur mit Genehmigung der Aufsichtsbehörde verzichten. Macht der Versicherungsträger trotz mangelnder Genehmigung der Aufsichtsbehörde die Haftung nicht geltend, so kann diese die Haftung an Stelle und auf Kosten des Versicherungsträgers geltend machen.
+§ 21. Die Mitglieder der Verwaltungskörper des Versicherungsträgers haben bei der Ausübung ihres Amtes die Rechtsvorschriften zu beachten. Sie sind zur Geheimhaltung, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist, sowie zur gewissenhaften und unparteiischen Ausübung ihres Amtes verpflichtet. Sie haften unbeschadet der Bestimmungen des Amtshaftungs- und des Organhaftpflichtgesetzes für jeden Schaden, der dem Versicherungsträger aus der Vernachlässigung ihrer Pflichten erwächst. Der Versicherungsträger kann auf Ansprüche aus der Haftung nur mit Genehmigung der Aufsichtsbehörde verzichten. Macht der Versicherungsträger trotz mangelnder Genehmigung der Aufsichtsbehörde die Haftung nicht geltend, so kann diese die Haftung an Stelle und auf Kosten des Versicherungsträgers geltend machen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40210652","since":"2020-01-01"} -->
@@ -516,7 +516,7 @@ Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkann
 (5) Der Verwaltungsrat beschließt eine für alle Landesstellenausschüsse gleichlautende Geschäftsordnung; Abs. 2 ist anzuwenden.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40210677","since":"2020-01-01"} -->
+<!-- {"label":"§ 45","id":"NOR40271039","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **ABSCHNITT VII**
 **Bedienstete**
@@ -527,15 +527,15 @@ Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkann
 (4a) Für den leitenden Angestellten/die leitende Angestellte dürfen zwei ständige Stellvertreter/innen bestellt werden; für den leitenden Arzt/die leitende Ärztin darf nur ein ständiger Stellvertreter/eine ständige Stellvertreterin bestellt werden.
 (5) Ist ein Bediensteter/eine Bedienstete des Versicherungsträgers mit einer Funktion nach Abs. 4 betraut, so darf er/sie nach Ablauf der Befristung mit einem Dienstposten betraut werden, der mit einer Verschlechterung der Entgelt- oder sonstigen Arbeitsbedingungen verbunden ist.
 (6) Der/Die leitende Angestellte und der/die leitende Arzt/Ärztin des Versicherungsträgers dürfen erst nach vorher eingeholter Zustimmung der Aufsichtsbehörde bestellt und entlassen werden.
-(7) Der/Die Bedienstete hat beim Dienstantritt dem Obmann/der Obfrau durch Handschlag zu geloben, die Gesetze der Republik Österreich unverbrüchlich zu beachten, sich mit ganzer Kraft dem Dienst zu widmen, seine/ihre Dienstobliegenheiten gewissenhaft, unparteiisch und uneigennützig zu erfüllen, jederzeit auf die Wahrung der öffentlichen Interessen bedacht zu sein, die dienstlichen Anordnungen seiner/ihrer Vorgesetzten zu befolgen, das Dienstgeheimnis treu zu bewahren und bei seinem/ihrem Verhalten in und außer Dienst sich seiner/ihrer Stellung angemessen zu betragen. Die Angelobung der Bediensteten der Landesstellen kann vom Obmann/von der Obfrau einem anderen Versicherungsvertreter/einer anderen Versicherungsvertreterin übertragen werden. Über die Pflichtenangelobung ist eine Niederschrift aufzunehmen, die der/die Bedienstete zu unterzeichnen hat.
+(7) Der/Die Bedienstete hat beim Dienstantritt dem Obmann/der Obfrau durch Handschlag zu geloben, die Gesetze der Republik Österreich unverbrüchlich zu beachten, sich mit ganzer Kraft dem Dienst zu widmen, seine/ihre Dienstobliegenheiten gewissenhaft, unparteiisch und uneigennützig zu erfüllen, jederzeit auf die Wahrung der öffentlichen Interessen bedacht zu sein, die dienstlichen Anordnungen seiner/ihrer Vorgesetzten zu befolgen, die Geheimhaltungspflicht der Bediensteten nach § 46 zu wahren und bei seinem/ihrem Verhalten in und außer Dienst sich seiner/ihrer Stellung angemessen zu betragen. Die Angelobung der Bediensteten der Landesstellen kann vom Obmann/von der Obfrau einem anderen Versicherungsvertreter/einer anderen Versicherungsvertreterin übertragen werden. Über die Pflichtenangelobung ist eine Niederschrift aufzunehmen, die der/die Bedienstete zu unterzeichnen hat.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40210678","since":"2020-01-01"} -->
+<!-- {"label":"§ 46","id":"NOR40271040","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Verschwiegenheitspflicht der Bediensteten**
-§ 46. (1) Die Bediensteten haben über alle ihnen in Ausübung des Dienstes oder mit Beziehung auf ihre Stellung bekannt gewordenen Angelegenheiten, die im Interesse des Versicherungsträgers oder der Versicherten und ihrer Angehörigen Geheimhaltung erfordern oder ihnen ausdrücklich als vertraulich bezeichnet worden sind, gegen jedermann, dem sie über solche Angelegenheiten eine dienstliche Mitteilung zu machen nicht verpflichtet sind, Verschwiegenheit zu wahren.
-(2) Eine Ausnahme von der im Abs. 1 bezeichneten Verpflichtung tritt nur insoweit ein, als ein Bediensteter/eine Bedienstete für einen bestimmten Fall von der Verpflichtung zur Wahrung des Dienstgeheimnisses entbunden wurde.
-(3) Die Bediensteten sind an die Verschwiegenheitspflicht auch im Verhältnis außer Dienst, im Ruhestand sowie nach Auflösung des Dienstverhältnisses gebunden.
+**Geheimhaltungspflicht der Bediensteten**
+§ 46. (1) Die Bediensteten sind über alle ihnen in Ausübung des Dienstes oder mit Beziehung auf ihre Stellung bekannt gewordenen Angelegenheiten im Interesse des Versicherungsträgers, der Versicherten oder ihrer Angehörigen gegenüber jeder Person, der sie über solche Angelegenheiten eine dienstliche Mitteilung zu machen nicht verpflichtet sind, aus den in § 6 Abs. 1 IFG genannten Gründen, soweit und solange dies erforderlich und verhältnismäßig ist, zur Geheimhaltung verpflichtet.
+(2) Eine Ausnahme von der im Abs. 1 bezeichneten Verpflichtung tritt nur insoweit ein, als ein Bediensteter/eine Bedienstete für einen bestimmten Fall davon entbunden wurde.
+(3) Die Bediensteten sind an die Geheimhaltungspflicht auch im Verhältnis außer Dienst, im Ruhestand sowie nach Beendigung des Dienstverhältnisses gebunden.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40210679","since":"2019-01-01"} -->
