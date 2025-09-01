@@ -360,11 +360,15 @@ zu erstatten und die diesbezüglich geforderten Unterlagen vorzulegen.
 (3) Die in § 44 Abs. 2 genannten Meldepflichtigen haben zur Erfüllung ihrer Meldepflichten an die Oesterreichische Nationalbank das Datenmodell (Abs. 1) zu verwenden.
 
 ## Art. 9 § 45
-<!-- {"label":"Art. 9 § 45","id":"NOR40130239","since":"2011-08-01","amended_by":"BGBl. I Nr. 50/2011"} -->
+<!-- {"label":"Art. 9 § 45","id":"NOR40270973","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **ARTIKEL IX**
 **Verschwiegenheitsverpflichtung**
-§ 45. Die Oesterreichische Nationalbank, ihr Aktionär, die Mitglieder ihrer Organe, ihre Dienstnehmer, sonst für die Oesterreichische Nationalbank tätige Personen sowie der Staatskommissär und sein Stellvertreter sind über alle ihnen ausschließlich aus ihrer Tätigkeit oder Funktion bekannt gewordenen vertraulichen Tatsachen zur Verschwiegenheit verpflichtet, soweit nicht auf Grund von Auskunftspflichten im Rahmen des ESZB oder auf Grund des Vorliegens eines der in § 38 Abs. 2 BWG genannten Tatbestandes über diese Tatsachen Auskunft zu erteilen ist. Diese Verschwiegenheitspflicht besteht auch nach dem Ausscheiden aus Organfunktionen, nach Beendigung des Dienstverhältnisses zur Oesterreichischen Nationalbank, der sonstigen Tätigkeit oder Funktion weiter.
+§ 45. Die Oesterreichische Nationalbank, ihr Aktionär, die Mitglieder ihrer Organe, ihre Dienstnehmer, sonst für die Oesterreichische Nationalbank tätige Personen sowie der Staatskommissär und sein Stellvertreter sind über alle ihnen ausschließlich aus ihrer Tätigkeit oder Funktion bekannt gewordenen vertraulichen Tatsachen zur Verschwiegenheit verpflichtet, soweit nicht auf Grund
+- 1. von Auskunftspflichten im Rahmen des ESZB,
+- 2. des Vorliegens eines der in § 38 Abs. 2 BWG genannten Tatbestände oder
+- 3. des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024,
+über diese Tatsachen Auskunft zu erteilen ist. Diese Verschwiegenheitspflicht besteht auch nach dem Ausscheiden aus Organfunktionen, nach Beendigung des Dienstverhältnisses zur Oesterreichischen Nationalbank, der sonstigen Tätigkeit oder Funktion weiter.
 
 ## Art. 10 § 47
 <!-- {"label":"Art. 10 § 47","id":"NOR40130240","since":"2011-08-01","amended_by":"BGBl. I Nr. 50/2011"} -->
