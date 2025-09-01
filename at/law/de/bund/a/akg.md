@@ -146,10 +146,10 @@ language_status: "official"
 § 12. Jeder kammerzugehörige Arbeitnehmer hat nach Maßgabe der §§ 19 bis 21 das aktive und passive Wahlrecht zur Vollversammlung der Arbeiterkammer.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12105785","since":"1992-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40271171","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Auskunftsrecht**
-§ 13. Jeder kammerzugehörige Arbeitnehmer hat nach Maßgabe des Auskunftspflichtgesetzes, BGBl. Nr. 287/1987, in der jeweils geltenden Fassung das Recht auf Auskunft gegenüber den Organen der Arbeiterkammer in den Angelegenheiten ihres Wirkungsbereiches.
+**Recht auf Information**
+§ 13. Jeder kammerzugehörige Arbeitnehmer hat nach Maßgabe des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, in der jeweils geltenden Fassung das Recht auf Information gegenüber den Organen der Arbeiterkammer in den Angelegenheiten ihres Wirkungsbereiches.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12105786","since":"1992-01-01"} -->
