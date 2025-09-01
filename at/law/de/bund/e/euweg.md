@@ -96,11 +96,11 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (4) Wer offensichtlich mutwillig Berichtigungsanträge stellt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40152911","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40271275","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Verständigung der von Berichtigungsanträgen betroffenen Personen**
 § 8. (1) Die Gemeinde hat die Personen, zu deren Eintragung in die Europa-Wählerevidenz ein Berichtigungsantrag gestellt wurde, hiervon unter gleichzeitiger Bekanntgabe der Gründe binnen zwei Wochen nach Einlangen des Berichtigungsantrages zu verständigen. Den Betroffenen steht es frei, binnen zwei Wochen nach Zustellung der Verständigung, schriftlich oder mündlich Einwendungen bei der zur Entscheidung über den Berichtigungsantrag berufenen Behörde vorzubringen.
-(2) Die Namen der Antragsteller unterliegen dem Amtsgeheimnis. Den Strafgerichten sind sie auf Verlangen bekanntzugeben.
+(2) Die Namen der Antragsteller unterliegen der Geheimhaltung. Den Strafgerichten sind sie auf Verlangen bekanntzugeben.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40251013","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->

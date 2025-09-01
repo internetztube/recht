@@ -166,11 +166,11 @@ language_status: "official"
 (4) Wer offensichtlich mutwillig Berichtigungsanträge stellt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40152889","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 17","id":"NOR40271267","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Verständigung der zur Streichung beantragten Personen**
 § 17. (1) Die Gemeinde hat die Personen, gegen deren Aufnahme in das Wählerverzeichnis ein Berichtigungsantrag gestellt wurde, hiervon unter gleichzeitiger Bekanntgabe der Gründe innerhalb von 24 Stunden nach Einlangen des Berichtigungsantrages zu verständigen. Den Betroffenen steht es frei, binnen vier Tagen nach Zustellung der Verständigung schriftlich oder mündlich Einwendungen bei der zur Entscheidung über den Berichtigungsantrag berufenen Behörde vorzubringen.
-(2) Die Namen der Antragsteller unterliegen der Amtsverschwiegenheit. Den Strafgerichten sind sie auf Verlangen bekanntzugeben.
+(2) Die Namen der Antragsteller unterliegen der Geheimhaltung. Den Strafgerichten sind sie auf Verlangen bekanntzugeben.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40250910","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
@@ -442,11 +442,11 @@ Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt,
 (6) Am Wahltag hat die Bezirkswahlbehörde von 8.00 bis 17.00 Uhr für die Entgegennahme von Wahlkarten Sorge zu tragen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40250926","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
+<!-- {"label":"§ 47","id":"NOR40271268","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Wahlzeugen**
 § 47. (1) Zu jeder örtlichen Wahlbehörde und in jede besondere Wahlbehörde können von jeder Partei, deren Wahlvorschlag veröffentlicht wurde, zwei wahlberechtigte Wahlzeugen entsendet werden. Die Wahlzeugen sind der Bezirkswahlbehörde spätestens am zehnten Tag vor dem Wahltag durch den zustellungsbevollmächtigten Vertreter der Partei oder einer von diesem bevollmächtigten Person schriftlich namhaft zu machen. Der Austausch eines Wahlzeugen durch die für die Namhaftmachung befugten Personen ist bis zum dritten Tag vor dem Wahltag zulässig. Jeder Wahlzeuge erhält vom Gemeindewahlleiter, in Statutarstädten vom Bezirkswahlleiter, einen Eintrittschein, der ihn zum Eintritt in das Wahllokal ermächtigt und beim Betreten des Wahllokals der Wahlbehörde vorzuweisen ist.
-(2) Die Wahlzeugen haben lediglich als Vertrauensleute der wahlwerbenden Parteien zu fungieren; ein weiterer Einfluß auf den Gang der Wahlhandlung steht ihnen nicht zu. Den Wahlzeugen ist keine Verpflichtung zur Verschwiegenheit über ihnen aus ihrer Tätigkeit bekanntgewordenen Tatsachen auferlegt.
+(2) Die Wahlzeugen haben lediglich als Vertrauensleute der wahlwerbenden Parteien zu fungieren; ein weiterer Einfluß auf den Gang der Wahlhandlung steht ihnen nicht zu. Den Wahlzeugen ist keine Verpflichtung zur Geheimhaltung über ihnen aus ihrer Tätigkeit bekanntgewordenen Tatsachen auferlegt.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40250927","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
