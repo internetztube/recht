@@ -581,7 +581,7 @@ behauptet,
 (8) Für die Teilnahme an Verhandlungen oder Einvernahmen vor der Bundes-Gleichbehandlungskommission haben Personen gemäß § 1 Abs. 1 Anspruch auf Ersatz der Reisekosten nach Maßgabe der Reisegebührenvorschriften des Bundes.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40202267","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 25","id":"NOR40271016","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Verfahren vor der Gleichbehandlungskommission**
 § 25. (1) Auf das Verfahren vor den Senaten der Kommission sind die §§ 6 Abs. 1, 7, 13, 14 bis 16 sowie 18 bis 22, 32, 33, 45 und 46 AVG, BGBl. Nr. 51/1991, anzuwenden. Für die Beiziehung von Dolmetschern und Übersetzern gelten die Bestimmungen der §§ 39a, 52 Abs. 3 und 4 sowie 53 AVG, wobei die Kosten von Amts wegen zu tragen sind.
@@ -589,7 +589,7 @@ behauptet,
 - 1. bei Berufung auf § 4 oder § 13 Abs. 1 bei Abwägung aller Umstände eine höhere Wahrscheinlichkeit dafür spricht, dass ein anderes von ihr oder ihm glaubhaft gemachtes Motiv für die unterschiedliche Behandlung ausschlaggebend war oder das andere Geschlecht unverzichtbare Voraussetzung für die auszuübende Tätigkeit ist oder ein Rechtfertigungsgrund im Sinne des § 13b vorliegt,
 - 2. bei Berufung auf § 8, § 8a oder § 16 bei Abwägung aller Umstände eine höhere Wahrscheinlichkeit dafür spricht, dass die von ihr oder ihm glaubhaft gemachten Tatsachen der Wahrheit entsprechen.
 (3) Jede Vertreterin und jeder Vertreter des Dienstgebers ist verpflichtet, dem befassten Senat der Kommission die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
-(4) Soweit keine Verpflichtung zur Amtsverschwiegenheit entgegensteht, sind den Senaten der Kommission die Kopien der für die Entscheidung des konkreten Falles notwendigen Bewerbungsunterlagen, Akten oder Aktenbestandteile binnen drei Wochen zu übermitteln, deren Kenntnis für die Entscheidung des konkreten Falles erforderlich ist.
+(4) Soweit keine Verpflichtung zur Geheimhaltung entgegensteht, sind den Senaten der Kommission die Kopien der für die Entscheidung des konkreten Falles notwendigen Bewerbungsunterlagen, Akten oder Aktenbestandteile binnen drei Wochen zu übermitteln, deren Kenntnis für die Entscheidung des konkreten Falles erforderlich ist.
 (5) Von der Übermittlung ausgenommen sind Aktenbestandteile, soweit deren Kenntnis durch die Kommission eine Schädigung berechtigter Interessen einer Dienstnehmerin oder eines Dienstnehmers oder eine Gefährdung der Aufgaben der Behörde herbeiführen oder den Zweck des Verfahrens beeinträchtigen würde.
 (6) Die Einsichtnahme in einen Personalakt ist nur mit Zustimmung der oder des betroffenen Bediensteten zulässig. Über personenbezogene Daten oder besondere Kategorien personenbezogener Daten hat jedes Mitglied eines Senates der Kommission gegenüber jedermann Stillschweigen zu bewahren.
 
@@ -729,12 +729,20 @@ behauptet,
 - 5. Reden und Verhandeln.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40115755","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 38","id":"NOR40271017","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Verschwiegenheitspflicht**
-§ 38. (1) Die Gleichbehandlungsbeauftragten, Kontaktfrauen (Frauenbeauftragten) und Mitglieder des Arbeitskreises für Gleichbehandlungsfragen gemäß § 21 des Hochschulgesetzes 2005 haben über alle ihnen ausschließlich in Ausübung ihres Amtes bekannt gewordenen Dienst- und Betriebsgeheimnisse, insbesondere über die ihnen als geheim bezeichneten Angelegenheiten, technischen Einrichtungen, Verfahren und Eigentümlichkeiten des Betriebes, strengste Verschwiegenheit zu bewahren.
-(2) Die in Abs. 1 genannten Bediensteten sind außerdem zur Verschwiegenheit über alle ihnen von einzelnen Dienstnehmerinnen oder Dienstnehmern gemachten Mitteilungen verpflichtet, die der Sache nach oder auf Wunsch der Dienstnehmerinnen oder Dienstnehmer vertraulich zu behandeln sind.
-(3) Die Verpflichtung zur Verschwiegenheit nach den Abs. 1 und 2 besteht auch nach der Beendigung der Tätigkeit als Gleichbehandlungsbeauftragte, Gleichbehandlungsbeauftragter oder Kontaktfrau (Frauenbeauftragte) fort.
+**Geheimhaltungspflicht**
+§ 38. (1) Die Gleichbehandlungsbeauftragten, Kontaktfrauen (Frauenbeauftragten) und Mitglieder des Arbeitskreises für Gleichbehandlungsfragen gemäß § 21 des Hochschulgesetzes 2005 sind verpflichtet, die ihnen ausschließlich aus ihrer Tätigkeit bekannt gewordenen Tatsachen gegenüber jedermann, dem sie über solche Tatsachen keine Mitteilung zu machen haben, geheim zu halten, soweit und solange dies
+- 1. aus zwingenden integrations- oder außenpolitischen Gründen oder
+- 2. im Interesse der nationalen Sicherheit oder
+- 3. im Interesse der umfassenden Landesverteidigung oder
+- 4. im Interesse der Aufrechterhaltung der öffentlichen Ordnung und Sicherheit oder
+- 5. zur Vorbereitung einer Entscheidung oder
+- 6. zur Abwehr eines erheblichen wirtschaftlichen oder finanziellen Schadens einer Gebietskörperschaft oder eines sonstigen Selbstverwaltungskörpers oder
+- 7. zur Wahrung überwiegender berechtigter Interessen eines anderen
+erforderlich und verhältnismäßig ist (Geheimhaltung).
+(2) Die in Abs. 1 genannten Bediensteten sind außerdem zur Geheimhaltung über alle ihnen von einzelnen Dienstnehmerinnen oder Dienstnehmern gemachten Mitteilungen verpflichtet, die der Sache nach oder auf Wunsch der Dienstnehmerinnen oder Dienstnehmer vertraulich zu behandeln sind.
+(3) Die Verpflichtung zur Geheimhaltung nach den Abs. 1 und 2 besteht auch nach der Beendigung der Tätigkeit als Gleichbehandlungsbeauftragte, Gleichbehandlungsbeauftragter oder Kontaktfrau (Frauenbeauftragte) fort.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40159867","since":"2011-03-01","amended_by":"BGBl. I Nr. 210/2013"} -->
