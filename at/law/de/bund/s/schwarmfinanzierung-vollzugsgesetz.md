@@ -172,10 +172,10 @@ Derjenige, der ein Schwarmfinanzierungsangebot im Inland ohne Zustimmung des Pro
 von einer Konzessionspflicht nach dem Bankwesengesetz – BWG, BGBl. Nr. 532/1993, oder nach einem anderen Bundesgesetz ausgenommen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40241026","since":"2021-12-31"} -->
+<!-- {"label":"§ 12","id":"NOR40271001","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Amtsgeheimnis**
-§ 12. Alle Personen, die für die FMA tätig sind oder waren, sind an das Amtsgeheimnis gebunden.
+**Verschwiegenheit**
+§ 12. Auf alle Personen, die für die FMA tätig sind oder waren, ist § 14 Abs. 2 des Finanzmarktaufsichtsbehördengesetzes – FMABG, BGBl. I Nr. 97/2001, anzuwenden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40241027","since":"2021-12-31"} -->

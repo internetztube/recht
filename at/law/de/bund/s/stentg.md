@@ -66,12 +66,12 @@ language_status: "official"
 (2) Die Bundesministerin für Digitalisierung und Wirtschaftsstandort bereitet nach Beurteilung durch den Standortentwicklungsbeirat die Unterlagen gemäß Abs. 1 entscheidungsreif auf und erstellt für die Entscheidung gemäß § 7 Abs. 1 eine entsprechende begründete Empfehlung.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40210844","since":"2019-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40271384","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Standortentwicklungsbeirat**
 § 6. (1) Der Standortentwicklungsbeirat dient der Beurteilung von standortrelevanten Vorhaben und der Abgabe von Empfehlungen dazu, ob die standortrelevanten Vorhaben im besonderen öffentlichen Interesse der Republik liegen oder nicht. Darüber hinaus dient der Beirat zum Meinungsaustausch zu standortrelevanten Angelegenheiten von allgemeiner Bedeutung.
 (2) Der Standortentwicklungsbeirat hat nach Vorlage der Vorhabensunterlagen zu standortrelevanten Vorhaben gemäß § 5 Abs. 1 binnen vier Wochen zur Beurteilung und zur Abgabe von Empfehlungen zu diesen zu tagen. Die Empfehlungen zu den einzelnen standortrelevanten Vorhaben sind unverzüglich in begründeter und schriftlicher Form der Bundesministerin für Digitalisierung und Wirtschaftsstandort zu übermitteln.
-(3) Die Mitglieder des Standortentwicklungsbeirates werden von der Bundesministerin für Digitalisierung und Wirtschaftsstandort für eine Funktionsdauer von fünf Jahren bestellt. Die Mitglieder üben ihre Tätigkeit ehrenamtlich aus und unterliegen der Verpflichtung zur Wahrung des Amtsgeheimnisses. Dem Standortentwicklungsbeirat gehören an
+(3) Die Mitglieder des Standortentwicklungsbeirates werden von der Bundesministerin für Digitalisierung und Wirtschaftsstandort für eine Funktionsdauer von fünf Jahren bestellt. Die Mitglieder üben ihre Tätigkeit ehrenamtlich aus. Auf die Mitglieder ist § 46 des Beamten-Dienstrechtsgesetzes 1979 – BDG 1979, BGBl. Nr. 333/1979, sinngemäß anzuwenden. Dem Standortentwicklungsbeirat gehören an
 - 1. ein Vertreter auf Vorschlag des Bundeskanzlers;
 - 2. ein Vertreter auf Vorschlag der Bundesministerin für Digitalisierung und Wirtschaftsstandort;
 - 3. ein Vertreter auf Vorschlag der Bundesministerin für Nachhaltigkeit und Tourismus;
