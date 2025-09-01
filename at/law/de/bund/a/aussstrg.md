@@ -1535,12 +1535,12 @@ Das ersuchte Gericht und die ersuchende Stelle haben das Geheimhaltungsinteresse
 (3) Der Gerichtskommissär hat die Beendigung einer Vorsorgevollmacht oder Erwachsenenvertretung, die im Österreichischen Zentralen Vertretungsverzeichnis für den Verstorbenen, sei es als Vertretener oder Vertreter, eingetragen ist, zu registrieren.
 
 ## § 146
-<!-- {"label":"§ 146","id":"NOR40173148","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 146","id":"NOR40271290","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 146. (1) Der Gerichtskommissär kann zum Zweck der Erhebungen die Wohnung, das Geschäftslokal und Schrankfächer des Verstorbenen, seine Schränke und sonstigen Behältnisse schonend öffnen. Dazu sind zwei volljährige Personen, vorzugsweise Angehörige, Mitbewohner oder Nachbarn des Verstorbenen, als Vertrauenspersonen beizuziehen; diese sind zur Hilfeleistung verpflichtet.
 (2) Findet der Gerichtskommissär Fremdgelder, Kassenschlüssel, Schriftstücke oder Akten, die sich auf die Tätigkeit des Verstorbenen im öffentlichen Dienst beziehen, so hat er diese ohne nähere Einsicht sicherzustellen und der Dienstbehörde zu übergeben.
 (3) Der Gerichtskommissär hat den Tod von Personen, die aus öffentlichen Kassen fortlaufende Zahlungen erhalten haben, der auszahlenden Stelle unverzüglich zu melden, wenn diese nicht schon offenkundig Kenntnis davon hat.
-(4) Unterlag der Verstorbene einem Amts- oder Berufsgeheimnis, so ist der Gerichtskommissär verpflichtet, alles zu unterlassen, was die dadurch geschützten Geheimhaltungsinteressen beeinträchtigen oder gefährden könnte.
+(4) Unterlag der Verstorbene einer gesetzlichen Geheimhaltungspflicht, so ist der Gerichtskommissär verpflichtet, alles zu unterlassen, was die dadurch geschützten Geheimhaltungsinteressen beeinträchtigen oder gefährden könnte.
 
 ## § 147
 <!-- {"label":"§ 147","id":"NOR40173149","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
