@@ -455,7 +455,7 @@ sein Besteuerungsrecht nicht endgültig in jenem Umfang ausgeübt hat, von dem d
 (5) Ist Abs. 1 nicht anwendbar, kann der Bundesminister für Finanzen oder dessen bevollmächtigter Vertreter bei Abgabepflichtigen, die der Abgabenhoheit mehrerer Staaten unterliegen, soweit dies zur Ausgleichung der in- und ausländischen Besteuerung oder zur Erzielung einer den Grundsätzen der Gegenseitigkeit entsprechenden Behandlung erforderlich ist, anordnen, bestimmte Gegenstände der Abgabenerhebung ganz oder teilweise aus der Abgabepflicht auszuscheiden oder ausländische, auf solche Gegenstände entfallende Abgaben ganz oder teilweise auf die inländischen Abgaben anzurechnen. Dies gilt nur für bundesrechtlich geregelte Abgaben, die von Abgabenbehörden des Bundes zu erheben sind.
 
 ## § 48a
-<!-- {"label":"§ 48a","id":"NOR40230895","since":"2021-01-23","amended_by":"BGBl. I Nr. 25/2021"} -->
+<!-- {"label":"§ 48a","id":"NOR40271071","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **E. Abgabenrechtliche Geheimhaltungspflicht.**
 § 48a. (1) Im Zusammenhang mit der Durchführung von Abgabenverfahren, Monopolverfahren (§ 2 lit. b) oder Finanzstrafverfahren besteht die Verpflichtung zur abgabenrechtlichen Geheimhaltung.
@@ -476,7 +476,7 @@ anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
 - d) soweit sie nach § 48b Abs. 2, 3 oder 4 befugt ist.
 
 ## § 48b
-<!-- {"label":"§ 48b","id":"NOR40230896","since":"2021-01-23","amended_by":"BGBl. I Nr. 25/2021"} -->
+<!-- {"label":"§ 48b","id":"NOR40271072","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 48b. (1) Die Abgabenbehörden sind verpflichtet, von ihnen aufgegriffene Umstände über Personen, die unter § 4 Abs. 4 ASVG fallen könnten, im Wege des Austausches von Nachrichten für Zwecke der Durchführung des Versicherungs-, Melde- und Beitragswesens der Österreichischen Gesundheitskasse mitzuteilen.
 (2) Die Abgabenbehörden sind berechtigt, die zuständigen Behörden zu verständigen, wenn sie im Rahmen ihrer Tätigkeit zu einem begründeten Verdacht gelangen, dass eine Übertretung arbeitsrechtlicher, sozialversicherungsrechtlicher, gewerberechtlicher, finanzmarktrechtlicher oder berufsrechtlicher Vorschriften oder eine Übertretung der vorgeschriebenen Auflagen für die Zulassung oder Bewilligung einer Probe- oder Überstellungsfahrt oder eine widerrechtliche Verwendung von Kraftfahrzeugen und Anhängern mit ausländischem Kennzeichen vorliegt.
@@ -505,21 +505,21 @@ berechtigt. Voraussetzung dafür ist, dass der Bundesminister für Finanzen zur 
 Im Rahmen der Amtshilfe nach Z 1 bis 3 sind möglichst genaue und umfassende Angaben über die betroffenen natürlichen oder juristischen Personen und eine Zusammenfassung des Sachverhalts zu übermitteln. Die Erteilung von Auskünften kann in den Fällen der Z 1 und 2 auch ohne vorhergehendes Ersuchen der FMA erfolgen. Die Übermittlung substantiierter Hinweise nach Z 1 hat ausschließlich durch das Finanzamt für Großbetriebe, jene nach Z 2 hat durch die Abgabenbehörde, die jeweils davon Kenntnis erlangt hat, zu erfolgen. Sofern in Fällen der Z 2 eine Sachverhaltsdarstellung oder Anzeige an die Staatsanwaltschaft erfolgt, ist diese der FMA zur Kenntnis zu bringen.
 
 ## § 48c
-<!-- {"label":"§ 48c","id":"NOR40104633","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 48c","id":"NOR40271073","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 48c. Für Landes- und Gemeindeabgaben gilt Folgendes:
 - 1. § 48a gilt auch für in einem abgabenrechtlichen Verwaltungsstrafverfahren anvertraute oder zugänglich gewordene Verhältnisse oder Umstände sowie für den Inhalt von Akten eines abgabenrechtlichen Verwaltungsstrafverfahrens. Die Offenbarung oder Verwertung nach § 48a Abs. 4 ist weiters zulässig, wenn sie der Durchführung eines abgabenrechtlichen Verwaltungsstrafverfahrens dient.
 - 2. Für Abgabenbehörden der Länder und Gemeinden gilt § 48b nicht.
 
 ## § 48d
-<!-- {"label":"§ 48d","id":"NOR40202628","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 48d","id":"NOR40271074","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **F. Datenschutz**
 § 48d. (1) Die ganz oder teilweise automatisierte sowie die nichtautomatisierte Verarbeitung personenbezogener Daten durch eine Abgabenbehörde ist zulässig, wenn sie für Zwecke der Abgabenerhebung oder sonst zur Erfüllung ihrer Aufgaben oder in Ausübung öffentlicher Gewalt, die ihr übertragen wurde, erforderlich ist.
 (2) Die Verarbeitung besonderer Kategorien personenbezogener Daten im Sinne des Art. 9 Abs. 1 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1 (im Folgenden: DSGVO), durch eine Abgabenbehörde ist zulässig, wenn die Voraussetzungen des Abs. 1 und ein erhebliches öffentliches Interesse im Sinne des Art. 9 Abs. 2 lit. g DSGVO vorliegen.
 
 ## § 48e
-<!-- {"label":"§ 48e","id":"NOR40271206","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 48e","id":"NOR40271075","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 48e. (1) Die Pflicht der Abgabenbehörde, die betroffene Person gemäß Art. 14 Abs. 1 und 2 DSGVO über die Erhebung oder gemäß Art. 13 Abs. 3 oder Art. 14 Abs. 4 DSGVO über die beabsichtigte Weiterverarbeitung personenbezogener Daten zu informieren, besteht zusätzlich zu den in Art. 13 Abs. 4 und Art. 14 Abs. 5 DSGVO genannten Ausnahmen nicht, wenn durch die Erteilung der Information
 - 1. die ordnungsgemäße Erfüllung der Aufgaben der Abgabenbehörde oder ein Finanzstrafverfahren oder ein abgabenrechtliches Verwaltungsstrafverfahren gefährdet wären und das Interesse an der Nichterteilung der Information die Interessen der betroffenen Person überwiegt, insbesondere weil die Erteilung der Information
@@ -539,7 +539,7 @@ der Offenbarungszweck vereitelt oder wesentlich beeinträchtigt würde oder
 (2) Fällt der Grund für die Nichterteilung der Information weg, ist die Erteilung der Information ohne unnötigen Aufschub nachzuholen, sofern das nicht unmöglich oder mit einem unverhältnismäßigen Aufwand verbunden ist.
 
 ## § 48f
-<!-- {"label":"§ 48f","id":"NOR40218799","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 48f","id":"NOR40271076","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 48f. (1) Das Recht der betroffenen Person auf Auskunft gemäß Art. 15 DSGVO besteht gegenüber einer Abgabenbehörde nicht, soweit
 - 1. die betroffene Person nach § 48e Abs. 1 Z 1 bis 6 nicht zu informieren ist oder
@@ -549,24 +549,24 @@ der Offenbarungszweck vereitelt oder wesentlich beeinträchtigt würde oder
 (4) Im Falle der Nichterteilung der Auskunft gemäß Abs. 1 Z 1 hat die Begründung der Unterrichtung der betroffenen Person gemäß Art. 12 Abs. 4 DSGVO soweit zu unterbleiben, als sie dem mit der Nichterteilung der Auskunft verfolgten Zweck zuwiderliefe.
 
 ## § 48g
-<!-- {"label":"§ 48g","id":"NOR40202631","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 48g","id":"NOR40271077","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 48g. (1) Das Recht gemäß Art. 16 DSGVO und die Pflicht gemäß Art. 5 Abs. 1 lit. d DSGVO besteht hinsichtlich einer Berichtigung, Aktualisierung oder Vervollständigung von personenbezogenen Daten, die in einem Bescheid, einem Beschluss, einem Erkenntnis oder in einer Selbstberechnung enthalten sind, nur insoweit, als dies in diesem Bundesgesetz oder anderen Abgabenvorschriften vorgesehen ist. Eine allfällige Berichtigung, Aktualisierung oder Vervollständigung hat nach Maßgabe dieses Bundesgesetzes oder anderer Abgabenvorschriften zu erfolgen.
 (2) In den nicht von Abs. 1 erfassten Fällen hat eine Berichtigung, Aktualisierung oder Vervollständigung mittels eines ergänzenden Vermerks zu erfolgen, soweit eine nachträgliche Änderung mit dem Dokumentationszweck unvereinbar ist und in diesem Bundesgesetz oder sonstigen Abgabenvorschriften nicht anderes bestimmt ist. Ist die Berichtigung, Aktualisierung oder Vervollständigung nicht möglich, ist dies zu vermerken.
 (3) Wird die Richtigkeit personenbezogener Daten bestritten und lässt sich bei der Überprüfung der Richtigkeit durch die Abgabenbehörde weder die Richtigkeit noch die Unrichtigkeit der personenbezogenen Daten feststellen, besteht ab diesem Zeitpunkt für die betroffene Person kein Recht mehr auf Einschränkung der Verarbeitung gemäß Art. 18 Abs. 1 lit. a DSGVO.
 
 ## § 48h
-<!-- {"label":"§ 48h","id":"NOR40271207","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 48h","id":"NOR40271078","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 48h. Die §§ 48e bis 48g gelten auch für Verantwortliche im Sinn des Art. 4 Z 7 DSGVO, soweit ihnen abgabenrechtliche Aufgaben übertragen wurden, ohne selbst Abgabenbehörde zu sein.
 
 ## § 48i
-<!-- {"label":"§ 48i","id":"NOR40202633","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 48i","id":"NOR40271079","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 48i. Sofern gesetzlich nicht ausdrücklich anderes angeordnet ist, sind Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, zumindest drei Jahre lang aufzubewahren.
 
 ## § 48j
-<!-- {"label":"§ 48j","id":"NOR40246280","since":"2022-07-01","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 48j","id":"NOR40271080","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **G. Verwendung technischer Einrichtungen zur Wort- und Bildübertragung**
 § 48j. (1) Mündliche Verhandlungen, Erörterungstermine, Vernehmungen, (Schluss)Besprechungen, Nachschauen, Außenprüfungen, Augenscheine und sonstige Beweisaufnahmen können unter Verwendung geeigneter technischer Einrichtungen zur Wort- und Bildübertragung durchgeführt werden.
@@ -635,7 +635,7 @@ vornehmen. Die zuständige Abgabenbehörde des Bundes ist von den vorgenommenen 
 (4) Sonstige Befugnisse, die sich aus anderen rechtlichen Bestimmungen ergeben, bleiben unberührt.
 
 ## § 54a
-<!-- {"label":"§ 54a","id":"NOR40254843","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 54a","id":"NOR40271081","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Unterstützungsleistungen innerhalb der Bundesfinanzverwaltung**
 § 54a. (1) Organe des Finanzamtes Österreich haben schriftliche Anbringen (§ 85 Abs. 1) entgegenzunehmen, für deren Behandlung entweder das Finanzamt für Großbetriebe, das Amt für den nationalen Emissionszertifikatehandel im Zollamt Österreich oder das Amt für Betrugsbekämpfung zuständig ist. Dabei gilt Folgendes:
@@ -1048,10 +1048,11 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 - 2. Eine Übermittlung im Weg automationsunterstützter Datenübertragung oder in jeder anderen technischen Form ist weiters zulässig, wenn die Partei ein Anbringen in derselben Art eingebracht und dieser Übermittlungsart nicht gegenüber der Behörde ausdrücklich widersprochen hat, sofern die Übermittlung spätestens zwei Werktage nach Einlangen des Anbringens erfolgt. § 96 Abs. 2 gilt sinngemäß.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40211773","since":"2019-12-01","amended_by":"BGBl. I Nr. 104/2018"} -->
+<!-- {"label":"§ 98","id":"NOR40269939","since":"2025-09-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **G. Zustellungen.**
 § 98. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind Zustellungen nach dem Zustellgesetz, BGBl. Nr. 200/1982, vorzunehmen; das gilt nicht für den 3. Abschnitt des ZustG (Elektronische Zustellung).
+(1a) Die Finanzämter haben nach Maßgabe ihrer technischen Möglichkeiten Zustellungen an Empfänger, die Teilnehmer an FinanzOnline sind, elektronisch vorzunehmen. Teilnehmer, die nicht zur Einreichung einer Umsatzsteuererklärung verpflichtet sind, können auf die elektronische Zustellung im Verfahren FinanzOnline verzichten. Der Bundesminister für Finanzen kann durch Verordnung die Ausgestaltung der elektronischen Zustellung festlegen.
 (2) Elektronisch zugestellte Dokumente gelten als zugestellt, sobald sie in den elektronischen Verfügungsbereich des Empfängers gelangt sind. Im Zweifel hat die Behörde die Tatsache und den Zeitpunkt des Einlangens von Amts wegen festzustellen. Die Zustellung gilt als nicht bewirkt, wenn sich ergibt, dass der Empfänger wegen Abwesenheit von der Abgabestelle nicht rechtzeitig vom Zustellvorgang Kenntnis erlangen konnte, doch wird die Zustellung mit dem der Rückkehr an die Abgabestelle folgenden Tag wirksam.
 
 ## § 98a
@@ -1243,7 +1244,7 @@ Wird der Antrag von mehreren Parteien gestellt, so sind sie Gesamtschuldner. Fü
 (2) Der Verwaltungskostenbeitrag (§ 118 Abs. 10) beträgt 1 000 Euro. Im Fall des § 118 Abs. 11 beträgt der Verwaltungskostenbeitrag 200 Euro.
 
 ## § 118b
-<!-- {"label":"§ 118b","id":"NOR40246291","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 118b","id":"NOR40271082","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Multilaterale Risikobewertung**
 § 118b. (1) Das Finanzamt für Großbetriebe kann gemeinsam mit ausländischen Steuerverwaltungen als leitende oder mitwirkende Steuerverwaltung an multilateralen Verfahren zur Bewertung grenzüberschreitender ertragsteuerlicher Risiken teilnehmen. Die Teilnahme als leitende Steuerverwaltung erfolgt auf Antrag eines Unternehmers mit Sitz in Österreich. Die Teilnahme als mitwirkende Steuerverwaltung erfolgt auf Einladung der leitenden ausländischen Steuerverwaltung.
@@ -1740,7 +1741,7 @@ im Sinn des § 24 EStG 1988 an eine oder mehrere Personen aus dem Kreis ihrer An
 (3) Nach Beendigung der Begleitung einer Unternehmensübertragung gemäß § 153l Abs. 1 sind die von dieser umfassten (Teil-)Betriebe für die jeweils umfassten Zeiträume von einer Außenprüfung auszunehmen. Für die Mitunternehmerschaft gilt § 148 Abs. 3a sinngemäß.
 
 ## § 153i
-<!-- {"label":"§ 153i","id":"NOR40262250","since":"2024-12-01","amended_by":"BGBl. I Nr. 56/2024"} -->
+<!-- {"label":"§ 153i","id":"NOR40271083","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Antrag auf Begleitung einer Unternehmensübertragung**
 § 153i. (1) Der Antrag auf Begleitung einer Unternehmensübertragung kann gestellt werden, wenn für die Erhebung der Umsatzsteuer bzw. der Einkommensteuer des Antragstellers und sämtlicher im Antrag angeführter voraussichtlicher Erwerber – sowie gegebenenfalls für die Feststellung der Einkünfte der Mitunternehmerschaft – das Finanzamt Österreich zuständig ist.
@@ -1924,7 +1925,7 @@ Die Buchhaltungsagentur des Bundes hat dem Bundesminister für Finanzen auf dess
 § 169. Soweit sich aus diesem Bundesgesetz nicht anderes ergibt, ist jedermann verpflichtet, vor den Abgabenbehörden als Zeuge über alle ihm bekannten, für ein Abgabenverfahren maßgebenden Tatsachen auszusagen.
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR12043944","since":"1962-01-01"} -->
+<!-- {"label":"§ 170","id":"NOR40271084","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 170. Als Zeugen dürfen nicht vernommen werden
 - 1. Personen, die zur Mitteilung ihrer Wahrnehmungen unfähig sind oder die zur Zeit, auf die sich ihre Aussage beziehen soll, zur Wahrnehmung der zu beweisenden Tatsache unfähig waren;
