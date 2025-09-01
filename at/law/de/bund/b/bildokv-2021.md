@@ -199,7 +199,7 @@ Sofern § 13 Abs. 3 zur Anwendung gelangt ist, kann die Bundesministerin oder de
 (3) Vor den Übermittlungen gemäß Abs. 1 und 2 sind alle erforderlichen Bearbeitungen im Datenbestand durchzuführen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40255625","since":"2023-09-09","amended_by":"BGBl. II Nr. 262/2023"} -->
+<!-- {"label":"§ 17","id":"NOR40255633","since":"2025-09-01","amended_by":"BGBl. II Nr. 262/2023"} -->
 
 **4. Abschnitt**
 **Datenverarbeitungen hinsichtlich des Bildungscontrollings**
@@ -210,7 +210,7 @@ Sofern § 13 Abs. 3 zur Anwendung gelangt ist, kann die Bundesministerin oder de
 (2) Die Übermittlung zu Basis- und Zyklusmodulen ist zu folgenden Berichtsterminen vorzunehmen:
 - 1. hinsichtlich der Daten betreffend Schule, Schülerinnen und Schüler sowie Lehrerinnen und Lehrern gemäß Anlage 10 Z 1 bis 7, 9 bis 14 und 19 BilDokG 2020 spätestens in der 42. Kalenderwoche jedes Kalenderjahres, hinsichtlich jener Schulen der Sekundarstufe I, die durch das IQS für die Teilnahme im Rahmen einer Sonderstichprobe ausgewählt wurden, spätestens in der 40. Kalenderwoche jedes Kalenderjahres,
 - 2. hinsichtlich der Daten zur Dokumentation über die erfolgte Durchführung der Basis- und Zyklusmodule gemäß Anlage 10 Z 15 bis 17 BilDokG 2020 spätestens vier Wochen nach Ende des Testfensters;
-- 3. hinsichtlich der Daten durch die Schulleiterin oder den Schulleiter zur Dokumentation über die erfolgte Durchführung der durch die zuständigen Lehrerinnen und Lehrer nach schulrechtlichen Bestimmungen geführten Gespräche gemäß Anlage 10 Z 18 BilDokG 2020 binnen Wochenfrist nach Abschluss der Gespräche, für die Volksschule jedenfalls bis spätestens Ende des Sommersemesters, für die Schulen der Sekundarstufe I jedenfalls bis spätestens Ende des Wintersemesters.
+- 3. hinsichtlich der Daten zur Dokumentation über die erfolgte Durchführung der durch die zuständigen Lehrerinnen und Lehrer nach schulrechtlichen Bestimmungen geführten Gespräche gemäß Anlage 10 Z 18 BilDokG 2020 binnen Wochenfrist nach Abschluss der Gespräche, für die Volksschule jedenfalls bis spätestens Ende des Sommersemesters, für die Schulen der Sekundarstufe I jedenfalls bis spätestens Ende des Wintersemesters.
 (3) Vor den Übermittlungen gemäß Abs. 2 Z 1 sind von der Schulleiterin bzw. dem Schulleiter alle erforderlichen Bearbeitungen und Qualitätsprüfungen im Datenbestand durchzuführen. Zwischen den in Abs. 2 Z 1 festgelegten Berichtsterminen und den Basis- und Zyklusmodulen anfallende oder geänderte Daten sind unverzüglich zu übermitteln.
 (4) Nach Durchführung der Basis- und Zyklusmodule durch die Lehrerin bzw. den Lehrer gemäß § 18 Abs. 2 hat die Schulleiterin bzw. der Schulleiter die Vollständigkeit und Richtigkeit der Daten gemäß Abs. 2 Z 1 (Anlage 10 Z 1 bis 7, 9 bis 14 und 19 BilDokG 2020) und Abs. 2 Z 2 (Anlage 10 Z 15 bis 17 BilDokG 2020) binnen vier Wochen nach Ende des Testfensters zu bestätigen.
 
