@@ -717,17 +717,17 @@ Gestellte Fragen sind nur soweit aufzunehmen, als dies für das Verständnis der
 (8) Nach rechtswirksamer Beendigung eines Finanzstrafverfahrens ist die neuerliche Verfolgung desselben Verdächtigen wegen derselben Tat unzulässig. Die Bestimmungen über die Wiederaufnahme des Verfahrens und die Wiedereinsetzung in den vorigen Stand sowie die Fortführung des Verfahrens nach § 170 bleiben hievon unberührt.
 
 ## Art. 1 § 57a
-<!-- {"label":"Art. 1 § 57a","id":"NOR40202647","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"Art. 1 § 57a","id":"NOR40271136","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **B. Datenschutz**
 **Grundsätze**
 § 57a. (1) Für die Verarbeitung personenbezogener Daten zum Zweck der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Finanzvergehen sowie des Vollzuges von nach diesem Bundesgesetz verhängten Strafen gelten die Bestimmungen dieses Bundesgesetzes. Die Bestimmungen des dritten Hauptstückes des Datenschutzgesetzes (DSG), BGBl. Nr. 165/1999, sind nur dann anzuwenden, wenn in diesem Bundesgesetz ausdrücklich darauf verwiesen wird. Die §§ 36 Abs. 2, 46 bis 49, 50 Abs. 1, 2, 4 und 5 sowie 51 bis 59 DSG sind anzuwenden. Auf die Übermittlung personenbezogener Daten auf Grundlage völkerrechtlicher Übereinkommen, die vor dem 6. Mai 2016 abgeschlossen wurden und zu diesem Zeitpunkt mit dem Recht der Europäischen Union vereinbar waren, sind die §§ 58 und 59 DSG nicht anzuwenden.
 (2) Die ganz oder teilweise automatisierte sowie die nichtautomatisierte Verarbeitung personenbezogener Daten durch die Finanzstrafbehörden, die für sie tätigen Organe oder durch den Bundesminister für Finanzen ist zulässig, wenn sie für Zwecke der Finanzstrafrechtspflege oder sonst zur Erfüllung ihrer Aufgaben erforderlich ist.
-(3) Die Verarbeitung personenbezogener Daten zu einem anderen Zweck als zu demjenigen, zu dem sie erhoben oder erfasst wurden, ist nur zulässig, wenn dies für die in Abs. 2 genannten Zwecke, insbesondere auch für Zwecke der Abgabenerhebung, der Betrugsbekämpfung oder der Aufsicht oder für statistische Zwecke oder das Risikomanagement, erforderlich ist.
+(3) Die Verarbeitung personenbezogener Daten zu einem anderen Zweck als zu demjenigen, zu dem sie erhoben oder erfasst wurden, ist nur zulässig, wenn dies für die in Abs. 2 genannten Zwecke, insbesondere auch für Zwecke der Abgabenerhebung, der Betrugsbekämpfung oder der Aufsicht oder für statistische Zwecke oder das Risikomanagement oder Ausbildungs- und Schulungsmaßnahmen im Sinne des § 48c Abs. 3 BAO oder bei einer gesetzlichen Verpflichtung zur Informationserteilung aufgrund des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024,, erforderlich ist.
 (4) Soweit möglich ist zwischen faktenbasierten und auf persönlichen Einschätzungen beruhenden personenbezogenen Daten zu unterscheiden.
 (5) Besondere Kategorien personenbezogener Daten im Sinne des § 39 DSG dürfen insoweit verarbeitet werden, als dies für finanzstrafrechtliche Zwecke unbedingt erforderlich ist.
 (6) Die §§ 31 bis 35 DSG gelten sinngemäß. Die von den Spruchsenaten oder deren Vorsitzenden und die vom Bundesfinanzgericht im Rahmen der richterlichen Tätigkeit vorgenommenen Datenverarbeitungen unterliegen nicht der Aufsicht der Datenschutzbehörde.
-(7) Für die Verarbeitung personenbezogener Daten, die in den Anwendungsbereich der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, fällt, sind die §§ 48d bis 48g BAO sinngemäß anzuwenden.
+(7) Für die Verarbeitung personenbezogener Daten, die in den Anwendungsbereich der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, fällt, sind die §§ 48b und 48e bis 48g BAO sinngemäß anzuwenden.
 
 ## Art. 1 § 57b
 <!-- {"label":"Art. 1 § 57b","id":"NOR40202648","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -893,21 +893,21 @@ Die Durchführung des Beschwerdeverfahrens vor der mündlichen Verhandlung oblie
 (4) Gegen die gemäß Abs. 1 bis 3 über die Ablehnung ergehenden Entscheidungen ist ein abgesondertes Rechtsmittel nicht zulässig. Wird die Ablehnung als begründet anerkannt, so hat sich der Abgelehnte von diesem Zeitpunkt an der Ausübung seines Amtes zu enthalten.
 
 ## Art. 1 § 74a
-<!-- {"label":"Art. 1 § 74a","id":"NOR40173956","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"Art. 1 § 74a","id":"NOR40271137","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **D. Rechtsschutzbeauftragter**
-§ 74a. (1) Zur Wahrnehmung des besonderen Rechtsschutzes im verwaltungsbehördlichen Finanzstrafverfahren ist beim Bundesminister für Finanzen ein Rechtsschutzbeauftragter mit zwei Stellvertretern eingerichtet. Sie sind bei der Besorgung der ihnen nach dem Finanzstrafgesetz zukommenden Aufgaben unabhängig und weisungsfrei. Sie unterliegen der Amtsverschwiegenheit und der abgabenrechtlichen Geheimhaltungspflicht (§ 48a BAO).
+§ 74a. (1) Zur Wahrnehmung des besonderen Rechtsschutzes im verwaltungsbehördlichen Finanzstrafverfahren ist beim Bundesminister für Finanzen ein Rechtsschutzbeauftragter mit zwei Stellvertretern eingerichtet. Sie sind bei der Besorgung der ihnen nach dem Finanzstrafgesetz zukommenden Aufgaben unabhängig und weisungsfrei. Sie sind verpflichtet, die ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen geheim zu halten, soweit und solange dies aus den in § 6 Abs. 1 des IFG genannten Gründen erforderlich und verhältnismäßig ist, und sie unterliegen der abgabenrechtlichen Geheimhaltungspflicht (§ 48a BAO).
 (2) Der Rechtsschutzbeauftragte und seine Stellvertreter müssen besondere Kenntnisse und Erfahrungen auf dem Gebiet der Grund- und Freiheitsrechte aufweisen und mindestens fünf Jahre in einem Beruf tätig gewesen sein, in dem der Abschluss des Studiums der Rechtswissenschaften Berufsvoraussetzung ist. Beamte des Dienststandes und Vertragsbedienstete des Bundesministeriums für Finanzen sowie dessen nachgeordneter Dienststellen, Richter und Staatsanwälte des Dienststandes, Rechtsanwälte, die in die Liste der Rechtsanwälte eingetragen sind, und andere Personen, die vom Amt eines Geschworenen oder Schöffen ausgeschlossen oder zu diesem nicht zu berufen sind (§§ 2 und 3 des Geschworenen- und Schöffengesetzes 1990) dürfen nicht bestellt werden.
 (3) Die Bestellung des Rechtsschutzbeauftragten und seiner Stellvertreter erlischt bei Verzicht, im Todesfall oder mit Wirksamkeit der Neu- oder Wiederbestellung. Bei Vorliegen von Befangenheitsgründen im Sinne des § 72 Abs. 1 hat sich der Rechtsschutzbeauftragte von dem Zeitpunkt, zu dem ihm der Grund bekannt geworden ist, des Einschreitens in der Sache zu enthalten.
 (4) Der Rechtsschutzbeauftragte und seine Stellvertreter haben gleiche Rechte und Pflichten. Sie werden vom Bundesminister für Finanzen nach Anhörung der Präsidenten des Nationalrates sowie der Präsidenten des Verfassungsgerichtshofes und des Verwaltungsgerichtshofes auf die Dauer von fünf Jahren bestellt. Wiederbestellungen sind zulässig.
 (5) Der Bundesminister für Finanzen stellt dem Rechtsschutzbeauftragten die zur Bewältigung der administrativen Tätigkeit notwendigen Personal- und Sacherfordernisse zur Verfügung. Dem Rechtsschutzbeauftragten und seinen Stellvertretern gebührt für die Erfüllung ihrer Aufgaben eine Entschädigung. Der Bundesminister für Finanzen ist ermächtigt, mit Verordnung Pauschalsätze für die Bemessung dieser Entschädigung festzusetzen.
 
 ## Art. 1 § 74b
-<!-- {"label":"Art. 1 § 74b","id":"NOR40173957","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"Art. 1 § 74b","id":"NOR40271138","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 74b. (1) Die Finanzstrafbehörden sind verpflichtet, den Rechtsschutzbeauftragten über Auskunftsverlangen (§ 99 Abs. 3a) und die Information Betroffener darüber ehestmöglich zu informieren. Dem Rechtschutzbeauftragten obliegt die Prüfung der nach diesem Absatz erstatteten Meldungen. Dem Rechtsschutzbeauftragten steht gegen die Anordnung nach § 99 Abs. 3a Beschwerde an das Bundesfinanzgericht zu; dieses Recht erlischt mit dem Ablauf der Beschwerdefrist des Beschuldigten.
 (2) Wurde gemäß § 99 Abs. 6 die Zustellung an den Beschuldigten und die Verfügungsberechtigten vorläufig aufgeschoben, ist dies dem Rechtsschutzbeauftragten unter Anschluss der Anordnung samt Auskunftsersuchen unverzüglich mitzuteilen. Dem Rechtsschutzbeauftragten steht in diesem Fall gegen die Anordnung nach § 99 Abs. 6 erster Satz Beschwerde an das Bundesfinanzgericht zu. Die Beschwerde-frist (§ 150 Abs. 2) beginnt mit dem Einlangen der Mitteilung zu laufen.
-(3) Die Finanzstrafbehörden haben dem Rechtsschutzbeauftragten bei der Wahrnehmung seiner Aufgaben jederzeit Einblick in alle erforderlichen Unterlagen und Aufzeichnungen zu gewähren, ihm auf Verlangen Abschriften (Ablichtungen) einzelner Aktenstücke unentgeltlich auszufolgen und alle erforderlichen Auskünfte zu erteilen; insofern kann ihm gegenüber die Amtsverschwiegenheit und die abgabenrechtliche Geheimhaltungspflicht nicht geltend gemacht werden.
+(3) Die Finanzstrafbehörden haben dem Rechtsschutzbeauftragten bei der Wahrnehmung seiner Aufgaben jederzeit Einblick in alle erforderlichen Unterlagen und Aufzeichnungen zu gewähren, ihm auf Verlangen Abschriften (Ablichtungen) einzelner Aktenstücke unentgeltlich auszufolgen und alle erforderlichen Auskünfte zu erteilen; insofern kann ihm gegenüber eine gesetzliche Pflicht zur Geheimhaltung nicht geltend gemacht werden.
 (4) Der Rechtsschutzbeauftragte erstattet dem Bundesminister für Finanzen jährlich bis spätestens 31. März des Folgejahres einen Bericht über seine Tätigkeit und Wahrnehmungen im Rahmen seiner Aufgabenerfüllung nach dem Finanzstrafgesetz.
 
 ## Art. 1 § 75
@@ -1181,12 +1181,12 @@ Anm. 1: Art. 3 Z 25 des Betrugsbekämpfungsgesetzes 2025 Teil Steuern – BBKG 2
 (4) Soweit jemand als Zeuge zur Aussage verpflichtet ist, hat er auf Verlangen der Finanzstrafbehörde auch Schriftstücke, Urkunden, die einschlägigen Stellen seiner Geschäftsbücher und Daten in allgemein lesbarer Form zur Einsicht vorzulegen, die sich auf bestimmt zu bezeichnende Tatsachen beziehen; er hat Gegenstände, die er für den Beschuldigten verwahrt, vorzulegen und Einsicht in verschlossene Behältnisse zu gewähren, die er dem Beschuldigten überlassen hat.
 
 ## Art. 1 § 103
-<!-- {"label":"Art. 1 § 103","id":"NOR12043133","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 103","id":"NOR40271139","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 103. Als Zeugen dürfen nicht vernommen werden:
 - a) Personen, die zur Mitteilung ihrer Wahrnehmungen unfähig sind oder die zur Zeit, auf die sich ihre Aussage beziehen soll, zur Wahrnehmung der zu beweisenden Tatsache unfähig waren;
 - b) Geistliche darüber, was ihnen in der Beichte oder sonst unter dem Siegel geistlicher Amtsverschwiegenheit zur Kenntnis gelangt ist;
-- c) Organe des Bundes und der übrigen Gebietskörperschaften, wenn sie durch ihre Aussage das ihnen obliegende Amtsgeheimnis verletzen würden, insofern sie der Pflicht zur Geheimhaltung nicht entbunden sind;
+- c) Organe des Bundes und der übrigen Gebietskörperschaften, wenn sie durch ihre Aussage eine sie treffende gesetzliche Pflicht zur Geheimhaltung verletzen würden, insofern sie der Pflicht zur Geheimhaltung nicht entbunden sind;
 - d) in jedem Finanzstrafverfahren die Nebenbeteiligten des Verfahrens.
 
 ## Art. 1 § 104
@@ -1312,10 +1312,10 @@ Anm. 1: Art. 3 Z 25 des Betrugsbekämpfungsgesetzes 2025 Teil Steuern – BBKG 2
 § 119. Zur Untersuchung des Sachverhaltes kann die Finanzstrafbehörde Ermittlungen und Beweisaufnahmen jeder Art selbst durchführen oder andere Dienststellen der Bundesfinanzverwaltung um deren Durchführung ersuchen.
 
 ## Art. 1 § 120
-<!-- {"label":"Art. 1 § 120","id":"NOR40205289","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"Art. 1 § 120","id":"NOR40271140","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 120. (1) Die Finanzstrafbehörde ist berechtigt, zum Zwecke der Finanzstrafrechtspflege die Unterstützung aller Behörden und öffentlichen Dienststellen des Bundes, der Länder und der Gemeinden sowie anderer durch Gesetz eingerichteter Körperschaften und Anstalten des öffentlichen Rechts sowie der Oesterreichischen Nationalbank in Bezug auf ihre Aufgaben nach dem Devisengesetz 2004, BGBl. I Nr. 123/2003, unmittelbar in Anspruch zu nehmen. Solchen Ersuchen ist ehest möglich zu entsprechen oder es sind entgegenstehende Hindernisse unverzüglich bekannt zu geben. Erforderlichenfalls ist Akteneinsicht zu gewähren.
-(2) Ersuchen der Finanzstrafbehörde, die sich auf Straftaten einer bestimmten Person beziehen, dürfen mit dem Hinweis auf bestehende gesetzliche Verpflichtungen zur Verschwiegenheit oder darauf, daß es sich um automationsunterstützt verarbeitete personenbezogene Daten handelt, nur dann abgelehnt werden, wenn diese Verpflichtungen Abgabenbehörden gegenüber ausdrücklich auferlegt sind oder wenn der Beantwortung überwiegende öffentliche Interessen entgegenstehen, die im einzelnen anzuführen und zu begründen sind.
+(2) Ersuchen der Finanzstrafbehörde, die sich auf Straftaten einer bestimmten Person beziehen, dürfen mit dem Hinweis auf gesetzliche Verpflichtungen zur Geheimhaltung oder darauf, daß es sich um automationsunterstützt verarbeitete personenbezogene Daten handelt, nur dann abgelehnt werden, wenn diese Verpflichtungen Abgabenbehörden gegenüber ausdrücklich auferlegt sind oder wenn der Beantwortung überwiegende öffentliche Interessen entgegenstehen, die im einzelnen anzuführen und zu begründen sind.
 (3) Die im § 158 Abs. 4 BAO den Abgabenbehörden eingeräumten Befugnisse stehen auch den Finanzstrafbehörden und dem Bundesminister für Finanzen für Zwecke des Finanzstrafverfahrens oder sonst zur Erfüllung ihrer Aufgaben zu. Darüber hinaus sind die Finanzstrafbehörden berechtigt, die gemäß § 57 Abs. 1 Z 1 bis 6, 10 bis 11 und 12 des Sicherheitspolizeigesetzes – SPG, BGBl. Nr. 566/1991, die zur Sachenfahndung gemäß § 57 Abs. 2 SPG, die gemäß § 22b Abs. 2 des Passgesetzes 1992, BGBl. Nr. 839/1992 sowie die gemäß § 55 Abs. 4 des Waffengesetzes 1996 – WaffG, BGBl. I Nr. 12/1997, soweit Waffenverbote betroffen sind, verarbeiteten Daten für Zwecke der Finanzstrafrechtspflege einzusehen, soweit dies für die Durchführung eines Finanzstrafverfahrens wegen des Verdachtes auf ein gemäß § 58 Abs. 2 lit. a in die Zuständigkeit eines Spruchsenates fallendes Finanzvergehen erforderlich ist. Die Einsichtnahme hat zu unterbleiben, wenn im Einzelfall schutzwürdige Geheimhaltungsinteressen (§ 1 Abs. 1 DSG) die mit der Einsichtnahme verfolgten Zwecke überwiegen.
 (4) Auf den Verkehr mit ausländischen Behörden sowie Dienststellen und Einrichtungen der Europäischen Union sind völkerrechtliche Verträge, unmittelbar wirksame Rechtsvorschriften der Europäischen Union, das EU-Amtshilfegesetz (EU-AHG), BGBl. I Nr. 112/2012, das Zollrechts-Durchführungsgesetz (ZollR-DG), BGBl. Nr. 659/1994 sowie das Finanzstrafzusammenarbeitsgesetz (FinStrZG), BGBl. I Nr. 105/2014 anzuwenden.
 (5) Soweit dies zur Durchführung von Abgaben- oder Monopolverfahren erforderlich ist, haben die Finanzstrafbehörden Daten an die Abgabenbehörden und die Monopolbehörde zu übermitteln.
@@ -1359,14 +1359,13 @@ Anm. 1: Art. 3 Z 25 des Betrugsbekämpfungsgesetzes 2025 Teil Steuern – BBKG 2
 § 126. Kommt der Beschuldigte oder ein Nebenbeteiligter einer Vorladung zu einer gemäß § 125 anberaumten mündlichen Verhandlung oder einer sonstigen amtlichen Aufforderung nicht nach, ohne durch Krankheit, Behinderung oder ein sonstiges begründetes Hindernis abgehalten zu sein, so hindert dies nicht die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses auf Grund der Verfahrensergebnisse. Darüber ist der Beschuldigte oder der Nebenbeteiligte in der Vorladung zu informieren. Der Beschuldigte kann jedoch unter den Voraussetzungen des § 117 Abs. 2 vorgeführt werden, wobei die Unterstützung durch die Organe des öffentlichen Sicherheitsdienstes in Anspruch genommen werden kann.
 
 ## Art. 1 § 127
-<!-- {"label":"Art. 1 § 127","id":"NOR40267249","since":"2025-01-01","amended_by":"BGBl. I Nr. 157/2024"} -->
+<!-- {"label":"Art. 1 § 127","id":"NOR40271141","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 127. (1) Die mündliche Verhandlung wird vom Vorsitzenden des Spruchsenates, in den Fällen des § 125 Abs. 2 von einem Einzelbeamten der Finanzstrafbehörde geleitet (Verhandlungsleiter). Der mündlichen Verhandlung ist ein Schriftführer und wenn der Beschuldigte oder ein Nebenbeteiligter der Verhandlungssprache nicht hinreichend kundig, gehörlos oder hochgradig hör- oder sprachbehindert ist, ein Dolmetscher gemäß § 57 Abs. 4 beizuziehen. Der Verhandlungsleiter kann, wenn er es für notwendig erachtet, die mündliche Verhandlung vertagen.
 (2) Die mündliche Verhandlung vor dem Spruchsenat ist öffentlich.
 Die Öffentlichkeit ist auszuschließen:
-- a) wenn der Beschuldigte und die gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten es übereinstimmend verlangen;
-- b) von Amts wegen oder auf Antrag des Amtsbeauftragten, des Beschuldigten, eines Nebenbeteiligten oder eines Zeugen, wenn und solange zur Aufklärung des Finanzvergehens Verhältnisse oder Umstände des Beschuldigten, des Nebenbeteiligten oder des Zeugen erörtert werden müssen, die unter die Geheimhaltungspflicht nach § 48a BAO fallen;
-- c) von Amts wegen oder auf Antrag des jugendlichen Beschuldigten (§ 1 Abs. 1 Z 2 JGG) oder dessen gesetzlichen Vertreters bzw. der Vertrauensperson (§ 182 Abs. 1) oder der in § 182 Abs. 5 genannten Person, wenn dies in einem Verfahren gegen einen jugendlichen Beschuldigten in dessen Interesse geboten ist.
+- a) von Amts wegen oder auf Antrag des Amtsbeauftragten, des Beschuldigten, eines Nebenbeteiligten oder eines Zeugen, wenn und solange zur Aufklärung des Finanzvergehens Verhältnisse oder Umstände des Beschuldigten, des Nebenbeteiligten oder des Zeugen erörtert werden müssen, die unter die Geheimhaltungspflicht nach § 48a BAO fallen;
+- b) von Amts wegen oder auf Antrag des jugendlichen Beschuldigten (§ 1 Abs. 1 Z 2 JGG) oder dessen gesetzlichen Vertreters bzw. der Vertrauensperson (§ 182 Abs. 1) oder der in § 182 Abs. 5 genannten Person, wenn dies in einem Verfahren gegen einen jugendlichen Beschuldigten in dessen Interesse geboten ist.
 (3) Obliegt die Durchführung der mündlichen Verhandlung einem Einzelbeamten, so ist sie nicht öffentlich.
 (4) Ist die mündliche Verhandlung nicht öffentlich oder ist die Öffentlichkeit ausgeschlossen, so haben der Beschuldigte und die Nebenbeteiligten das Recht, zur Verhandlung zwei an der Sache nicht beteiligte Personen ihres Vertrauens beizuziehen. Personen, die im Verfahren als Zeugen oder Sachverständige in Betracht kommen, dürfen als Vertrauenspersonen nicht beigezogen werden.
 (5) Sachverständige können, wenn es zur Erforschung der Wahrheit zweckdienlich erscheint, der Verhandlung schon vor Erstattung ihres Gutachtens zugezogen werden.
@@ -1830,14 +1829,14 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 (3) Der Vollzug einer Ersatzfreiheitsstrafe hat zu unterbleiben, wenn der Bestrafte gemeinnützige Leistungen (§ 3a StVG) erbringt. Darüber ist er in der Aufforderung zum Strafantritt zu informieren, wobei ihm auch das Ausmaß der zu erbringenden gemeinnützigen Leistungen mitzuteilen ist. Eine Gleichschrift dieser Mitteilung darf auch einer in der Sozialarbeit erfahrenen Person (§ 29b des Bewährungshilfegesetzes, BGBl. Nr. 146/1969) übermittelt werden. § 3a Abs. 1 bis 4 StVG und § 29b Bewährungshilfegesetz sind mit der Maßgabe sinngemäß anzuwenden, dass an Stelle des Gerichtes die Finanzstrafbehörde tritt. Die Vermittlung gemeinnütziger Leistungen hat nur über Ersuchen des Bestraften zu erfolgen.
 
 ## Art. 1 § 180
-<!-- {"label":"Art. 1 § 180","id":"NOR40246350","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"Art. 1 § 180","id":"NOR40271142","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **X. Hauptstück.**
 **Sonderbestimmungen für das Verfahren gegen Jugendliche.**
 § 180. (1) Die Finanzstrafbehörden sollen sich in Strafverfahren gegen Jugendliche (§ 1 Abs. 1 Z 2 JGG) nach Möglichkeit der Mithilfe der öffentlichen Unterrichts- und Erziehungsanstalten und der mit der Jugendfürsorge betrauten Behörden (Kinder- und Jugendhilfe) sowie solcher Personen und Körperschaften bedienen, die in der Jugendfürsorge tätig sind und sich den Behörden zur Verfügung stellen (Jugendgerichtshilfe). Die Mithilfe kann insbesondere in der Erhebung der persönlichen Verhältnisse des Jugendlichen, in der Fürsorge für seine Person und in dem Beistand bestehen, dessen er im Verfahren bedarf. Strafverfahren wegen einer Jugendstraftat (§ 24 Abs. 2) sind ohne Verzug sowie unter besonderer Berücksichtigung von Alter und Reifegrad des Beschuldigten durchzuführen.
 (2) Soweit es zur Wahrung der Verteidigungsrechte des Jugendlichen unter Berücksichtigung der Schwere des Finanzvergehens erforderlich ist, ist einem jugendlichen Beschuldigten vor der Vernehmung von Amts wegen ein Verteidiger für das gesamte Verfahren beizugeben, dessen Kosten er nicht zu tragen hat. Dies gilt insbesondere, wenn der gesetzliche Vertreter nicht bekannt, nicht erreichbar oder an der strafbaren Tat beteiligt ist oder der gesetzliche Vertreter außerstande ist (§ 77 Abs. 3), die Kosten der Verteidigung zu tragen. Die Beigabe des Verteidigers bleibt aufrecht, auch wenn der jugendliche Beschuldigte im Laufe des Verfahrens das achtzehnte Lebensjahr überschreitet.
 (3) Der jugendliche Beschuldigte ist unbeschadet des § 57 Abs. 3 sobald wie möglich zu informieren über:
-- 1. das Recht auf Ausschluss der Öffentlichkeit (§ 127 Abs. 2 lit. c),
+- 1. das Recht auf Ausschluss der Öffentlichkeit (§ 127 Abs. 2 lit. b),
 - 2. das Recht auf Unterstützung durch einen Verteidiger gemäß Abs. 2,
 - 3. die Information des gesetzlichen Vertreters bzw. der Vertrauensperson (§ 182 Abs. 1),
 - 4. die Möglichkeit der Begleitung durch den gesetzlichen Vertreter bzw. die Vertrauensperson (§ 182 Abs. 2).
@@ -2176,12 +2175,10 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (6) Auch wenn die Staatsanwaltschaft in der Hauptverhandlung zur Überzeugung kommt, daß die Gerichte zur Ahndung eines Finanzvergehens nicht zuständig seien, darf sie der gerichtlichen Zuständigkeitsentscheidung nicht durch den Rücktritt von der Anklage vorgreifen.
 
 ## Art. 1 § 213
-<!-- {"label":"Art. 1 § 213","id":"NOR40144963","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 213","id":"NOR40271143","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Zu den §§ 229 und 268**
-§ 213. (1) Die Öffentlichkeit der Hauptverhandlung über die Anklage wegen eines Finanzvergehens ist auch auszuschließen,
-- a) wenn der Angeklagte und die Nebenbeteiligten es übereinstimmend verlangen,
-- b) von Amts wegen oder auf Antrag der Staatsanwaltschaft, der Finanzstrafbehörde, des Angeklagten, eines Nebenbeteiligten oder eines Zeugen, wenn und solange zur Aufklärung des Finanzvergehens Verhältnisse oder Umstände des Angeklagten, eines Nebenbeteiligten oder eines Zeugen, die unter die Geheimhaltungspflicht nach § 48a BAO fallen, erörtert werden müssen.
+§ 213. (1) Die Öffentlichkeit der Hauptverhandlung über die Anklage wegen eines Finanzvergehens ist auch auszuschließen, von Amts wegen oder auf Antrag der Staatsanwaltschaft, der Finanzstrafbehörde, des Angeklagten, eines Nebenbeteiligten oder eines Zeugen, wenn und solange zur Aufklärung des Finanzvergehens Verhältnisse oder Umstände des Angeklagten, eines Nebenbeteiligten oder eines Zeugen, die unter die Geheimhaltungspflicht nach § 48a BAO fallen, erörtert werden müssen.
 (2) War die Öffentlichkeit der Hauptverhandlung nach Abs. 1 ausgeschlossen, so ist sie auch bei der Verkündung der Urteilsentscheidungsgründe auszuschließen, soweit dabei Verhältnisse oder Umstände im Sinne des Abs. 1 zur Sprache kommen.
 
 ## Art. 1 § 214
@@ -2413,21 +2410,6 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 **Falsche Verdächtigung.**
 § 250. (1) Wer einen anderen dadurch der Gefahr einer behördlichen Verfolgung aussetzt, daß er ihn eines von der Finanzstrafbehörde zu verfolgenden Finanzvergehens mit Ausnahme der Finanzordnungswidrigkeiten falsch verdächtigt, ist, wenn er weiß (§ 5 Abs. 3 StGB), daß die Verdächtigung falsch ist, vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) § 297 Abs. 2 StGB gilt dem Sinne nach.
-
-## Art. 2 § 251
-<!-- {"label":"Art. 2 § 251","id":"NOR40088810","since":"2008-01-01"} -->
-
-**Verletzung der abgabenrechtlichen Geheimhaltungspflicht**
-§ 251. (1) Wer als Beamter (§ 74 Abs. 1 Z 4 StGB) oder als ehemaliger Beamter die abgabenrechtliche Geheimhaltungspflicht verletzt (§ 48a Abs. 2 BAO), ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, vom Gericht nach § 310 StGB zu bestrafen.
-(2) Vor der Entscheidung, ob die Offenbarung oder Verwertung im zwingenden öffentlichen Interesse gelegen war (§ 48a Abs. 4 lit. b BAO), hat das Gericht das Bundesministerium für Finanzen zu hören.
-
-## Art. 2 § 252
-<!-- {"label":"Art. 2 § 252","id":"NOR12043285","since":"1986-01-01"} -->
-
-§ 252. (1) Wer, ohne Beamter oder ehemaliger Beamter zu sein, die abgabenrechtliche Geheimhaltungspflicht verletzt (§ 48a Abs. 3 BAO), ist vom Gericht nach § 121 Abs. 1 StGB zu bestrafen.
-(2) Wer die Tat begeht, um sich oder einem anderen einen Vermögensvorteil zuzuwenden oder einem anderen einen Nachteil zuzufügen, ist vom Gericht nach § 121 Abs. 2 StGB zu bestrafen.
-(3) § 251 Abs. 2 ist anzuwenden.
-(4) Der Täter ist nur auf Verlangen des in seinem Interesse an der Geheimhaltung Verletzten zu verfolgen.
 
 ## Art. 3 § 254
 <!-- {"label":"Art. 3 § 254","id":"NOR40166776","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->

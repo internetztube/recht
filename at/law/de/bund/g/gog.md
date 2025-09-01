@@ -251,6 +251,25 @@ Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlic
 § 19. (1) Zur Vornahme von Exekutionshandlungen können bei einzelnen Gerichten nach Maßgabe des Bedarfes besondere Vollstreckungsbeamte bestellt werden.
 (2) Bei den Gerichten, für welche solche Vollstreckungsbeamte nicht bestellt sind, erfolgt die Vornahme der den Vollstreckungsorganen zugewiesenen Exekutionshandlungen durch andere durch das Gesetz hiezu berufene Organe.
 
+## § 20
+<!-- {"label":"§ 20","id":"NOR40271303","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+
+**Geheimhaltungspflicht der Laienrichterinnen und Laienrichter**
+§ 20. (1) Laienrichterinnen und Laienrichter sind über alle ihnen ausschließlich aus ihrer Tätigkeit im Verfahren bekanntgewordenen Tatsachen gegenüber jedermann zur Geheimhaltung verpflichtet, soweit und solange dies
+- 1. aus zwingenden integrations- oder außenpolitischen Gründen oder
+- 2. im Interesse der nationalen Sicherheit oder
+- 3. im Interesse der umfassenden Landesverteidigung oder
+- 4. im Interesse der Aufrechterhaltung der öffentlichen Ordnung und Sicherheit oder
+- 5. zur Vorbereitung einer Entscheidung oder
+- 6. zur Abwehr eines erheblichen wirtschaftlichen oder finanziellen Schadens einer Gebietskörperschaft oder eines sonstigen Selbstverwaltungskörpers oder
+- 7. zur Wahrung überwiegender berechtigter Interessen eines anderen
+erforderlich und verhältnismäßig ist (Geheimhaltung).
+(2) Hat die Laienrichterin oder der Laienrichter vor Gericht oder vor einer Verwaltungsbehörde auszusagen und lässt sich aus der Ladung erkennen, dass der Gegenstand der Aussage der Pflicht zur Geheimhaltung unterliegen könnte, so hat sie oder er dies der Präsidentin oder dem Präsidenten des Gerichtshofs, bei dem er oder sie tätig wurde, zu melden. Dieser oder diese hat zu entscheiden, ob die Laienrichterin oder der Laienrichter von der Pflicht zur Geheimhaltung zu entbinden ist. Dabei ist das Interesse an der Geheimhaltung gegen das Interesse an der Aussage abzuwägen, wobei der Zweck des Verfahrens sowie der der Laienrichterin oder dem Laienrichter allenfalls drohende Schaden zu berücksichtigen sind. Die Entbindung kann unter der Voraussetzung ausgesprochen werden, dass die Öffentlichkeit von dem Teil der Aussage, der den Gegenstand der Entbindung bildet, ausgeschlossen wird.
+(3) Lässt sich aus der Ladung nicht erkennen, dass der Gegenstand der Aussage der Pflicht zur Geheimhaltung unterliegen könnte, und stellt sich dies erst bei der Vernehmung der Laienrichterin oder des Laienrichters heraus, so hat sie oder er die Beantwortung weiterer Fragen zu verweigern. Bei fortdauerndem Interesse an der Aussage hat das Gericht oder die Verwaltungsbehörde die Entbindung der Laienrichterin oder des Laienrichters von der Pflicht zur Geheimhaltung bei der Präsidentin oder dem Präsidenten des Gerichtshofs, bei dem er oder sie tätig wurde, zu beantragen. Die Entscheidung ist nach den im Abs. 2 festgelegten Grundsätzen zu treffen.
+(4) Die Pflicht zur Geheimhaltung besteht auch nach Beendigung der Tätigkeit der Laienrichterin oder des Laienrichters unverändert fort.
+(5) Die Laienrichterin oder der Laienrichter darf ihre oder seine Ansicht über die von ihr oder ihm zu erledigenden Rechtssachen außerhalb des Verfahrens nicht äußern.
+(6) Eine Meldung oder Hinweisgebung gemäß § 58b zweiter Satz des Richter- und Staatsanwaltschaftsdienstgesetzes – RStDG, BGBl. Nr. 305/1961, unterliegt nicht der Pflicht zur Geheimhaltung und stellt keine Verletzung der Verschwiegenheitspflicht gemäß § 4 des Informationssicherheitsgesetzes – InfoSiG, BGBl. I Nr. 23/2002, dar. Die Laienrichterin oder der Laienrichter, die oder der nachweislich ausreichend über den Umgang mit klassifizierten Informationen unterwiesen wurde, hat unbeschadet dessen den gesetzlichen Handlungsanweisungen des Geheimschutzes Folge zu leisten.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40095097","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
@@ -867,6 +886,12 @@ nach überblicksartiger Durchsicht und unter Verzicht auf eine ins Einzelne gehe
 § 86. (1) Als Sachverständige, Dolmetscherinnen und Dolmetscher sind vorrangig Personen zu bestellen, die in die Gerichtssachverständigen- und Gerichtsdolmetscherliste (§ 2 Abs. 1 SDG) eingetragen sind, bei Dolmetscherinnen und Dolmetschern vorrangig eine von der Justizbetreuungsagentur zur Verfügung gestellte geeignete Person.
 (2) Unter der Voraussetzung, dass eine in Abs. 1 genannte Person nicht oder nicht rechtzeitig zur Verfügung steht, kann auch eine andere geeignete Person bestellt werden. Diesfalls hat die betreffende Person vor oder gegebenenfalls mit dem Beginn ihrer Tätigkeit im Verfahren ihre Ausbildung und Qualifikation darzulegen und ihre Vertrauenswürdigkeit nachzuweisen; von einem Nachweis der Vertrauenswürdigkeit kann nur dann abgesehen werden, wenn dies aufgrund der Besonderheiten der Verfahrensart und der konkreten Umstände des Tätigwerdens ausnahmsweise nicht erforderlich erscheint. Bei fehlender Qualifikation oder unzureichendem Nachweis der Vertrauenswürdigkeit ist von einer Bestellung Abstand zu nehmen.
 (3) Bei den in Abs. 1 genannten Personen genügt der Hinweis auf die aufrechte Zertifizierung (§ 1 SDG) oder die Bereitstellung durch die Justizbetreuungsagentur.
+
+## § 86a
+<!-- {"label":"§ 86a","id":"NOR40271304","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+
+**Geheimhaltungspflicht von Sachverständigen und Dolmetschern**
+§ 86a. Sachverständige, Dolmetscher und Dolmetscherinnen sind verpflichtet, die ihnen ausschließlich aus ihrer Tätigkeit im Verfahren bekanntgewordenen Tatsachen geheim zu halten, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12013012","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
