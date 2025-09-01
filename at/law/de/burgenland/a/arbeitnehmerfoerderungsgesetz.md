@@ -111,13 +111,13 @@ Förderungsanträge sind beim Amt der Landesregierung unter Anschluß der Unterl
 (5) Für jedes Mitglied ist ein Ersatzmitglied vorzuschlagen, das das Mitglied bei dessen Verhinderung zu vertreten hat. Scheidet ein Mitglied (Ersatzmitglied) vor Ablauf der Amtszeit aus dem Amte, so ist binnen zwei Wochen ein neues Mitglied (Ersatzmitglied) vorzuschlagen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40022429","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 9","id":"LBG40028341","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 9**
 **Sitzungen**
 (1) Den Vorsitz in der konstituierenden Sitzung des Beirates hat bis zur vollzogenen Angelobung des Obmannes das älteste Mitglied zu führen.
 (2) Der Beirat hat aus seiner Mitte mit einfacher Stimmenmehrheit einen Obmann und einen Ersten und Zweiten Obmann-Stellvertreter zu wählen. Die Aufgaben des Obmannes hat bei dessen Verhinderung der Erste Obmann-Stellvertreter, ist auch dieser verhindert, der Zweite Obmann-Stellvertreter wahrzunehmen.
-(3) Die Mitglieder des Beirates haben ihr Amt gewissenhaft und unparteiisch auszuüben. Für sie gelten die Bestimmungen des Art. 20 Abs. 3 B-VG über die Amtsverschwiegenheit.
+(3) Die Mitglieder des Beirates haben ihr Amt gewissenhaft und unparteiisch auszuüben und sind zur Geheimhaltung über alle ihnen ausschließlich im Rahmen ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet, soweit und solange deren Geheimhaltung aus den in Art. 22a Abs. 2 B-VG genannten Gründen erforderlich ist.
 (4) Der Beirat ist vom Obmann nach Bedarf - mindestens aber einmal im Jahr - schriftlich unter Bekanntgabe der Tagesordnung zu den Sitzungen einzuberufen. Der Beirat ist weiters einzuberufen, wenn es die Landesregierung oder mindestens ein Drittel seiner Mitglieder unter Vorschlag einer Tagesordnung verlangen. Er ist beschlußfähig, wenn der Obmann oder einer seiner Stellvertreter und wenigstens 3 weitere Mitglieder anwesend sind. Zu einem Beschluß ist die einfache Stimmenmehrheit erforderlich. Der Vorsitzführende stimmt zuletzt ab und gibt bei Stimmengleichheit mit seiner Stimme den Ausschlag.
 (5) Der Obmann hat - unbeschadet des Abs. 1 - den Vorsitz in den Sitzungen des Beirates zu führen.
 (5a) Sitzungen des Beirates können in dringenden Fällen auch in Form einer Telefon- oder Videokonferenz durchgeführt werden. Dabei gelten die Bestimmungen über Präsenzsitzungen sinngemäß.
@@ -126,12 +126,13 @@ Förderungsanträge sind beim Amt der Landesregierung unter Anschluß der Unterl
 (7) Nähere Bestimmungen über die Tätigkeit des Beirates werden in eine Geschäftsordnung, die sich der Beirat selbst gibt, aufgenommen. Die Geschäftsordnung ist von der Landesregierung zu genehmigen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40023254","since":"2020-12-17","amended_by":"LGBl. Nr. 83/2020"} -->
+<!-- {"label":"§ 10","id":"LBG40028342","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **III. Abschnitt**
 **§ 10**
-**Inkrafttreten**
+**Inkrafttreten, Außerkrafttreten**
 (1) Dieses Gesetz tritt mit 1. Jänner 1988 in Kraft.
 (2) Die erstmalige Bestellung des Beirates (§ 7) hat binnen einem Monat nach Inkrafttreten dieses Gesetzes zu erfolgen.
 (3) § 9 Abs. 5a und 6a in der Fassung des Gesetzes LGBl. Nr. 25/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (4) § 9 Abs. 5a und 6a in der Fassung des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2021 in Kraft.
+(5) § 9 Abs. 3 und die Überschrift zu § 10 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft.

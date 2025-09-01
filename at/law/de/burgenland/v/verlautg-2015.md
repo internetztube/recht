@@ -43,7 +43,7 @@ language_status: "official"
 (3) Soweit die Gesetze nicht anderes oder ausschließlich die ortsübliche Kundmachung anordnen, sind Verordnungen sonstiger Landesbehörden jedenfalls durch Anschlag an der Amtstafel für die Dauer von zwei Wochen kundzumachen. Ihre Rechtswirksamkeit beginnt, wenn in den Verordnungen oder verfassungsmäßig nicht anderes bestimmt ist, mit dem auf den Ablauf dieses Kundmachungszeitraums folgenden Tag. Bei Vorliegen besonderer Gründe, wie etwa bei Gefahr im Verzug, kann jedoch in der Verordnung angeordnet werden, dass ihre Rechtswirksamkeit bereits vor diesem Zeitpunkt beginnt, frühestens jedoch mit Ablauf des ersten Kundmachungstags. Die Rechtswirksamkeit von Verordnungen erstreckt sich, soweit nicht ausdrücklich etwas anderes bestimmt ist, auf den gesamten Zuständigkeitsbereich der Behörde.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40024985","since":"2023-01-01","amended_by":"LGBl. Nr. 72/2022"} -->
+<!-- {"label":"§ 3","id":"LBG40028339","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 3**
 **Elektronische Verlautbarung**
@@ -52,6 +52,7 @@ language_status: "official"
 (3) Wenn und solange die Verlautbarung der im Landesgesetzblatt zu verlautbarenden Rechtsvorschriften oder die Bereithaltung zur Abfrage im Internet nicht bloß vorübergehend unmöglich ist, hat deren Verlautbarung oder Bereithaltung in anderer dem Art. 35 L-VG entsprechenden Weise zu erfolgen.
 (4) Die gemäß Abs. 3 kundgemachten Rechtsvorschriften sind sobald wie möglich im Internet unter der in Abs. 2 genannten Internetadresse wiederzugeben. Die Wiedergabe hat einen Hinweis auf ihren bloßen Mitteilungscharakter, die Art der Verlautbarung und den Zeitpunkt des Inkrafttretens zu enthalten.
 (5) Die im Landesgesetzblatt verlautbarten Rechtsvorschriften können zusätzlich auch noch in anderer geeigneter Weise, insbesondere im E-Government-Portal des Landes Burgenland unter http://e-government.bgld.gv.at, bekannt gemacht werden. Diesen Bekanntmachungen kommt keine verbindliche Wirkung zu. Für die Richtigkeit und Vollständigkeit dieser nicht authentischen Daten wird nicht gehaftet.
+(6) Soweit Materialien (Erläuterungen und dergleichen) zu den kundgemachten Rechtsvorschriften vorhanden sind, sind diese zugleich mit der Kundmachung unter der in Abs. 2 genannten Internetadresse dauerhaft zu veröffentlichen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG40024986","since":"2023-01-01","amended_by":"LGBl. Nr. 72/2022"} -->
@@ -185,10 +186,11 @@ In anderen Gesetzen getroffene Bestimmunen über die Verlautbarung oder Kundmach
 (2) Nach Abs. 1 hergestellte Werke können unabhängig von den an ihnen bestehenden Besitz- und Eigentumsverhältnissen für verfallen erklärt werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40024991","since":"2023-01-01","amended_by":"LGBl. Nr. 72/2022"} -->
+<!-- {"label":"§ 16","id":"LBG40028340","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 16**
 **Inkrafttreten, Außerkrafttreten**
 (1) Dieses Gesetz tritt am 1. Jänner 2015 in Kraft.
 (2) Mit dem Inkrafttreten dieses Gesetzes tritt das Gesetz vom 29. Oktober 1990 über Verlautbarungen im Burgenland, LGBl. Nr. 17/1991, außer Kraft.
 (3) Das Inhaltsverzeichnis, § 2 Abs. 3, § 3 Abs. 2, § 4 Abs. 1, Ia. Abschnitt, §§ 11, 12 Abs. 1 und 3, § 13 Abs. 2a sowie § 15 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 72/2022 treten mit 1. Jänner 2023 in Kraft.
+(4) § 3 Abs. 6 in der Fassung des Gesetzes LGBl. Nr. 58/2025 tritt mit 1. September 2025 in Kraft.

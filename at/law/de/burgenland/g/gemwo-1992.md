@@ -283,7 +283,7 @@ Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt,
 (3) Unter denselben Voraussetzungen sind auch allfällige Nachträge zum Wählerverzeichnis auszufolgen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40027747","since":"2025-02-19","amended_by":"LGBl. Nr. 10/2005"} -->
+<!-- {"label":"§ 23","id":"LBG40028394","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 23**
 **Berichtigungsverfahren**
@@ -291,7 +291,7 @@ Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt,
 (2) Berichtigungsanträge sind, falls sie schriftlich eingebracht werden, für jeden Einzelfall gesondert einzubringen. Berichtigungsanträge müssen beim Gemeindeamt (Magistrat) vor Ablauf der Einsichtsfrist eingebracht werden oder einlangen.
 (3) Hat der Berichtigungsantrag das Aufnahmebegehren eines vermeintlich Wahlberechtigten zum Gegenstand, sind auch die zur Begründung notwendigen Belege, insbesondere ein vom vermeintlich Wahlberechtigten ausgefülltes Wähleranlageblatt (Muster Anlage 1 Burgenländisches Wählerevidenz-Gesetz, LGBl. Nr. 5/1996, in der jeweils geltenden Fassung) anzuschließen. Wird im Berichtigungsantrag die Streichung eines vermeintlich Nichtwahlberechtigten begehrt, ist der Grund hiefür anzugeben. Alle Berichtigungsanträge, auch mangelhaft belegte, sind von der Gemeinde entgegenzunehmen und weiterzuleiten.
 (4) Die Gemeinde hat die Personen, gegen deren Aufnahme in das Wählerverzeichnis ein Berichtigungsantrag eingebracht wurde, hievon spätestens am Tag nach dem Einlangen des Antrags unter gleichzeitiger Bekanntgabe der Gründe nachweislich zu verständigen. Den Betroffenen steht es frei, mündlich oder schriftlich Einwendungen an die Gemeindewahlbehörde zu erheben. Einwendungen können nur berücksichtigt werden, wenn sie binnen vier Tagen nach Zustellung der Verständigung beim Gemeindeamt (Magistrat) einlangen oder vorgebracht werden.
-(5) Die Namen der Antragsteller unterliegen dem Amtsgeheimnis.
+(5) Die Namen der Antragsteller unterliegen der Verpflichtung zur Geheimhaltung, soweit und solange deren Geheimhaltung im überwiegenden berechtigten Interesse der Antragsteller erforderlich ist.
 (6) Auf die zu Beginn des Einsichtszeitraums anhängigen Berichtigungs- und Beschwerdeverfahren gegen die Wählerevidenz gemäß dem Burgenländischen Wählerevidenz-Gesetz, LGBl. Nr. 5/1995, in der jeweils geltenden Fassung, sind die Bestimmungen der §§ 23 bis 25 dieses Gesetzes anzuwenden.
 
 ## § 24
@@ -1429,7 +1429,7 @@ Die in diesem Gesetz geregelten Angelegenheiten sind, unbeschadet der Zuständig
 Durch dieses Gesetz wird die Richtlinie 2013/19/EU zur Anpassung der Richtlinie 94/80/EG über die Einzelheiten der Ausübung des aktiven und passiven Wahlrechts bei den Kommunalwahlen für Unionsbürger mit Wohnsitz in einem Mitgliedstaat, dessen Staatsangehörigkeit sie nicht besitzen, aufgrund des Beitritts der Republik Kroatien, ABl. Nr. L 158 vom 10.06.2013 S. 231, umgesetzt.
 
 ## § 110
-<!-- {"label":"§ 110","id":"LBG40027779","since":"2025-02-19","amended_by":"LGBl. Nr. 10/2005"} -->
+<!-- {"label":"§ 110","id":"LBG40028395","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 110**
 **Inkrafttreten, Außerkrafttreten**
@@ -1446,6 +1446,7 @@ Durch dieses Gesetz wird die Richtlinie 2013/19/EU zur Anpassung der Richtlinie 
 (11) § 16 Abs. 2 und § 19 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 68/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (12) Das Inhaltsverzeichnis, § 5 Abs. 2 und 3, § 6 Abs. 3, § 8 Abs. 1, § 11 Abs. 1, 2, 4, 4a und 5, § 13 Abs. 2, die Überschrift zu § 14, § 14 Abs. 1 bis 3, §§ 15, 15a, 16 Abs. 1 und 2, § 18 Abs. 1, § 19 Abs. 1 und 4, § 21 Abs. 2, § 22 Abs. 1, § 23 Abs. 1, § 24 Abs. 1, § 25 Abs. 1, die Überschrift zu § 27, § 30a Abs. 2 bis 4, § 30b Abs. 1, 2, 6 bis 8, § 41 Abs. 1, § 44 Abs. 8, § 45 Abs. 1 und 2, § 46 Abs. 2 und 4, § 47 Abs. 3, § 49 Abs. 1, § 50 Abs. 1 und 2, § 51 Abs. 2, § 55 Abs. 1, 4 und 6, § 55a Abs. 1 bis 4, § 55b Abs. 1, §§ 55c, 55d, 57 Abs. 7, § 61 Abs. 2, § 62 Abs. 3, die Überschrift zu § 64, § 66 Abs. 1, 2a, 5 und 8, § 69 Abs. 1 und 2, §§ 71, 80 Abs. 5, § 82 Abs. 3, § 87 Abs. 1, § 94 Abs. 1 und 2, § 98 Abs. 1, die Überschrift zum VI. Hauptstück, § 104 Abs. 1 und 2, §§ 104a bis 104c, 107 sowie die Anlagen 1 und 2 in der Fassung des Gesetzes LGBl. Nr. 92/2021 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen §§ 30d und 52 Abs. 4 bis 6.
 (13) Das Inhaltsverzeichnis, § 5 Abs. 2, § 6 Abs. 4, § 7 Abs. 4, § 8 Abs. 4, § 10 Abs. 2, § 11 Abs. 4a und 5, § 13 Abs. 2, § 14 Abs. 1 und 2, § 15a Abs. 7, § 18 Abs. 1, § 19a Abs. 1, § 20 Abs. 6, § 21 Abs. 1, § 22 Abs. 1, § 23 Abs. 6, § 24 Abs. 1, § 27 Abs. 3, § 30a Abs. 2 und 3, § 30b Abs. 1, 2, 3, 4 und 9, § 30c Abs. 2, § 31 Abs. 4, § 38 Abs. 3, § 45 Abs. 5, § 46 Abs. 4, § 47 Abs. 3 und 4, § 50 Abs. 2, § 51 Abs. 2 und 4, § 52 Abs. 3, § 53 Abs. 1, 3 und 4, § 54 Abs. 2 und 3, § 55 Abs. 4, § 55a Abs. 3 und 3a, § 55c Abs. 1 und 3, § 57 Abs. 7, § 66 Abs. 1, 2a, 4, 7 und 8, § 67 Abs. 1, § 68 Abs. 4, § 71 Abs. 4, § 74 Abs. 8, § 80 Abs. 5, die Überschrift zu § 81, § 98 Abs. 1, 2a, 4 und 5, § 99 Abs. 1, 2 und 4, §§ 104, 104b und 107 sowie die Anlagen 1 und 2 in der Fassung des Gesetzes LGBl. Nr. 10/2025 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 55c Abs. 4.
+(14) § 23 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 58/2025 tritt mit 1. September 2025 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40024259","since":"2021-12-24","amended_by":"LGBl. Nr. 92/2021"} -->

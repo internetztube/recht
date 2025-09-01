@@ -233,12 +233,12 @@ für einen ordnungsgemäßen Geschäftsgang erforderlich ist.
 (3) In der Geschäftsordnung dürfen weder Angelegenheiten der Justizverwaltung noch dienstrechtliche Angelegenheiten geregelt werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40024584","since":"2022-04-21","amended_by":"LGBl. Nr. 25/2022"} -->
+<!-- {"label":"§ 19","id":"LBG40028388","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 19**
 **Geschäftsstelle und Evidenzstelle**
 (1) Die Präsidentin oder der Präsident des Landesverwaltungsgerichtes hat eine Geschäftsstelle und eine Evidenzstelle einzurichten und zu leiten. Die Präsidentin oder der Präsident kann mit den Aufgaben der Geschäftsstelle und Evidenzstelle qualifizierte nichtrichterliche Bedienstete betrauen.
-(2) Der Geschäftsstelle obliegt die Besorgung der Kanzleigeschäfte des Gerichtes, der Evidenzstelle eine vollständige, allen Mitgliedern des Landesverwaltungsgerichtes zugängliche Dokumentation der Entscheidungen des Landesverwaltungsgerichtes, wobei Entscheidungen von grundsätzlicher Bedeutung auch zu veröffentlichen sind.
+(2) Der Geschäftsstelle obliegt die Besorgung der Kanzleigeschäfte des Gerichtes, der Evidenzstelle eine vollständige, allen Mitgliedern des Landesverwaltungsgerichtes zugängliche Dokumentation der Entscheidungen des Landesverwaltungsgerichtes, wobei Entscheidungen bei Vorliegen eines allgemeinen Interesses auch zu veröffentlichen sind.
 (2a) Bei Veröffentlichungen und bei Übermittlungen nach § 20 Abs. 2 sind personenbezogene Daten in der Entscheidung soweit unkenntlich zu machen, als es die berechtigten Interessen der Parteien an der Geheimhaltung dieser Daten gebieten. Die für die Bearbeitung durch das Evidenzbüro notwendigen Anordnungen hat das erkennende Mitglied zu treffen oder der erkennende Senat zu beschließen.
 (3) Das für die Geschäftsstelle und die Evidenzstelle notwendige Personal und die Sacherfordernisse sind vom Amt der Landesregierung zur Verfügung zu stellen.
 (4) Für die vorläufige Berechnung der Gebühren der Zeugen und Beteiligten, deren Bekanntgabe und Auszahlung hat die Präsidentin oder der Präsident eine Bedienstete oder einen Bediensteten oder mehrere Bedienstete als Kostenbeamtinnen bzw. -beamte zu bestimmen.
@@ -451,7 +451,7 @@ Die Mitglieder des Landesverwaltungsgerichtes der Verwendungsgruppe R werden nac
 (2) Mitgliedern des Landesverwaltungsgerichtes dürfen Nebentätigkeiten nur mit ihrer Zustimmung übertragen werden. Sie haben Nebentätigkeiten der Präsidentin oder dem Präsidenten zu melden. Die Präsidentin oder der Präsident hat Nebentätigkeiten der Vizepräsidentin oder dem Vizepräsidenten zu melden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG40014688","since":"2014-01-01"} -->
+<!-- {"label":"§ 28","id":"LBG40028389","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 28**
 **Dienstort, Dienstreisen**
@@ -459,7 +459,7 @@ Die Mitglieder des Landesverwaltungsgerichtes der Verwendungsgruppe R werden nac
 (2) Die Mitglieder des Landesverwaltungsgerichtes haben ihre Dienstleistung an der Dienststelle zu erbringen, sofern ihre Abwesenheit nicht aus dienstlichen Gründen erforderlich oder nach den dienstrechtlichen Vorschriften sonst gerechtfertigt ist.
 (3) Der Präsident oder die Präsidentin darf unter Bedachtnahme auf die Aufrechterhaltung des Dienstbetriebes und die für den Parteienverkehr bestimmte Zeit abweichend von Abs. 2 regeln:
 - 1. die Erbringung der Dienstleistung außerhalb der Dienststelle,
-- 2. die Voraussetzungen für die Besorgung der Aufgaben außerhalb der Dienststelle, insbesondere die für die Wahrung der Amtsverschwiegenheit und Datensicherheit erforderlichen Vorkehrungen,
+- 2. die Voraussetzungen für die Besorgung der Aufgaben außerhalb der Dienststelle, insbesondere die für die Wahrung von Geheimhaltungspflichten und Datensicherheit erforderlichen Vorkehrungen,
 - 3. Berichtspflichten über Anzahl und Art der entschiedenen Fälle außerhalb der Dienststelle,
 - 4. für jene Tage, an denen die Dienstleistung an der Dienststelle zu erbringen ist, die zur Aufrechterhaltung des Dienstbetriebes erforderlichen Vorkehrungen.
 (4) Die Mitglieder des Landesverwaltungsgerichtes bedürfen für Dienstreisen, die in einem unmittelbaren Zusammenhang mit ihrer richterlichen Tätigkeit in einem bestimmten Verfahren stehen, keines Dienstreiseauftrags. Die Präsidentin oder der Präsident hat die sachliche und rechnerische Richtigkeit der Reiserechnung zu prüfen.
@@ -586,7 +586,7 @@ Für die Mitglieder des Landesverwaltungsgerichtes sind folgende Verwendungsbeze
 Mit diesem Gesetz wird die Richtlinie 2022/2041/EU über angemessene Mindestlöhne in der Europäischen Union, ABl. Nr. L 275 vom 25.10.2022 S. 33, umgesetzt.
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40028139","since":"2025-05-24","amended_by":"LGBl. Nr. 35/2025"} -->
+<!-- {"label":"§ 39","id":"LBG40028390","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 39**
 **Inkrafttreten, Außerkrafttreten**
@@ -619,3 +619,4 @@ Mit diesem Gesetz wird die Richtlinie 2022/2041/EU über angemessene Mindestlöh
 - 2. § 22 Abs. 2 Z 4, § 37 Abs. 1a und 7 mit dem der Kundmachung folgenden Tag; gleichzeitig entfällt § 34 Abs. 4.
 (20) Das Inhaltsverzeichnis und § 38a in der Fassung des Gesetzes LGBl. Nr. 104/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (21) § 24 Abs. 4, 7, 8 und 9 in der Fassung des Gesetzes LGBl. Nr. 35/2025 treten rückwirkend mit 1. Jänner 2025 und § 24 Abs. 12 mit dem der Kundmachung folgenden Tag in Kraft.
+(22) § 19 Abs. 2, § 28 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft.

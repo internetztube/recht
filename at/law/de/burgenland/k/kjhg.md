@@ -145,7 +145,7 @@ Die einjährige Berufserfahrung darf nicht verlangt werden, wenn durch den Ausbi
 (4) Die in Abs. 1 und 2 genannte Ausbildung ist durch von den nach den Verwaltungsvorschriften des betreffenden Staates zuständigen Behörden ausgestellte Ausbildungs- oder Befähigungsnachweise nachzuweisen. Darin ist zu bescheinigen, dass die Antragstellerin oder der Antragsteller auf die Ausübung des betreffenden Berufes vorbereitet wurde. Die Ausbildung muss überwiegend in einem der in Abs. 1 genannten Staaten absolviert worden sein. Dies gilt nicht, wenn die betreffende Tätigkeit in einem nach Abs. 1 genannten Staat aufgrund einer von diesem anerkannten, in einem Drittstaat absolvierten Ausbildung zumindest drei Jahre lang vollzeitlich bzw. im Fall der Teilzeitbeschäftigung entsprechend länger ausgeübt wurde. Die Ausübung der Tätigkeit ist durch eine Bescheinigung des betreffenden Staates nachzuweisen.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"LBG40024138","since":"2021-11-25","amended_by":"LGBl. Nr. 78/2021"} -->
+<!-- {"label":"§ 8a","id":"LBG40028463","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 8a**
 **Verfahren zur Anerkennung von Ausbildungen**
@@ -159,7 +159,7 @@ Die einjährige Berufserfahrung darf nicht verlangt werden, wenn durch den Ausbi
 Die Landesregierung kann der Antragstellerin oder dem Antragsteller die Absolvierung eines Anpassungslehrganges und zusätzlich die Ablegung einer Ergänzungsprüfung vorschreiben, wenn deren oder dessen Qualifikation dem Qualifikationsniveau nach Art. 11 lit. l der Richtlinie 2005/36/EG entspricht, der betreffende Beruf dagegen dem Qualifikationsniveau nach Art. 11 lit. d der Richtlinie 2005/36/EG entsprechend eingestuft ist. Die Behörde hat den Antrag aber abzuweisen, wenn die Ausbildung der Antragstellerin oder des Antragstellers dem Qualifikationsniveau nach Art. 11 lit. a der Richtlinie 2005/36/EG entspricht, der betreffende Beruf dagegen dem Qualifikationsniveau nach Art. 11 lit. e der Richtlinie 2005/36/EG entsprechend eingestuft ist.
 (4) Wesentliche Unterschiede liegen dann vor, wenn Kenntnisse, Fähigkeiten und Kompetenzen eine wesentliche Voraussetzung für die Ausübung des Berufes sind, bei denen die bisherige Ausbildung der Antragstellerin oder des Antragstellers wesentliche Abweichungen hinsichtlich des Inhalts gegenüber der in Österreich geforderten Ausbildung aufweist.
 (5) Anträge auf Anerkennung sind schriftlich beim Amt der Landesregierung einzubringen. Der Antrag hat die Ausbildung einschließlich allfälliger Zeiten der Berufsausübung, aufgrund deren die Anerkennung vorgenommen werden soll, zu bezeichnen. Dem Antrag sind weiters die entsprechenden Urkunden und Befähigungs- und Ausbildungsnachweise und gegebenenfalls die Bescheinigungen über die Berufsausübung gemäß § 8 Abs. 4 anzuschließen. Sämtliche Unterlagen sind in deutscher Sprache oder in beglaubigter Übersetzung vorzulegen. Insbesondere muss die Antragstellerin oder der Antragsteller bei den Unterlagen einen Nachweis beibringen, dass sie oder er der deutschen Sprache für die Ausübung ihres oder seines Berufes ausreichend mächtig ist. Die Landesregierung hat der Antragstellerin oder dem Antragsteller das Einlangen des Antrages unverzüglich, spätestens binnen eines Monats zu bestätigen. Liegen die erforderlichen Nachweise nicht oder nicht vollständig vor, so ist mittels Mängelbehebungsauftrag nach § 13 Abs. 3 AVG binnen derselben Frist vorzugehen.
-(6) Bestehen berechtigte Zweifel, dass die Ausübung des Berufes durch die Betroffene oder den Betroffenen nicht aufgrund eines schwerwiegenden standeswidrigen Verhaltens oder einer Verurteilung wegen strafbarer Handlungen ausgesetzt oder untersagt wurde, kann von der zuständigen Behörde eines Mitgliedstaats eine diesbezügliche Bestätigung dieser Tatsache verlangt werden. Der Informationsaustausch hat dabei über das EU-Binnenmarkt-Informationssystem (IMI) zu erfolgen. Die Bestimmungen des III. Abschnitts des Burgenländischen EU-Berufsangelegenheitengesetzes - Bgld. EU-BA-G, LGBl. Nr. 4/2016, sind anzuwenden.
+(6) Bestehen berechtigte Zweifel, dass die Ausübung des Berufes durch die Betroffene oder den Betroffenen nicht aufgrund eines schwerwiegenden standeswidrigen Verhaltens oder einer Verurteilung wegen strafbarer Handlungen ausgesetzt oder untersagt wurde, kann von der zuständigen Behörde eines Mitgliedstaats eine diesbezügliche Bestätigung dieser Tatsache verlangt werden. Der Informationsaustausch hat dabei über das EU-Binnenmarkt-Informationssystem (IMI) zu erfolgen. Die Bestimmungen des III. Abschnitts des Burgenländischen EU-Berufsangelegenheiten-Gesetzes - Bgld. EU-BA-G, LGBl. Nr. 4/2016, sind anzuwenden.
 (7) Die Landesregierung hat über Anträge ohne unnötigen Aufschub, spätestens jedoch innerhalb von vier Monaten nach Vorliegen der vollständigen Unterlagen, zu entscheiden.
 
 ## § 8b
@@ -652,7 +652,7 @@ Die Mitwirkung umfasst folgende Tätigkeiten:
 (2) Bei der Wahrnehmung von Aufgaben gemäß Abs. 1 Z 2 sind die Bestimmungen internationaler Verträge und sonstige völkerrechtliche Verpflichtungen, insbesondere das Haager Übereinkommen vom 29. Mai 1993 über den Schutz von Kindern und die Zusammenarbeit im Hinblick auf grenzüberschreitende Adoptionen, BGBl. III Nr. 145/1999, einzuhalten.
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40014917","since":"2013-12-01"} -->
+<!-- {"label":"§ 39","id":"LBG40028464","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **9. Abschnitt**
 **Burgenländische Kinder- und Jugendanwaltschaft**
@@ -662,7 +662,7 @@ Die Mitwirkung umfasst folgende Tätigkeiten:
 (2) Das Land Burgenland hat die für die Tätigkeit der Kinder- und Jugendanwaltschaft erforderlichen personellen und sachlichen Mittel bereit zu stellen.
 (3) (Verfassungsbestimmung) Die Burgenländische Kinder- und Jugendanwaltschaft ist ein Organ des Landes Burgenland und untersteht dienstrechtlich und organisatorisch der Landesregierung. Die Kinder- und Jugendanwältin oder der Kinder- und Jugendanwalt ist in Ausübung ihrer oder seiner Tätigkeit nicht an Weisungen gebunden; die ihr oder ihm nachgeordneten Bediensteten sind in diesen Angelegenheiten ausschließlich an ihre oder seine fachlichen Weisungen gebunden.
 (4) Die Landesregierung hat dafür zu sorgen, dass der Zugang zur Burgenländischen Kinder- und Jugendanwaltschaft leicht und unentgeltlich möglich ist.
-(5) Die Behörden und Dienststellen des Landes, die Gemeinden, die privaten Kinder- und Jugendhilfeeinrichtungen sowie sonstige mit einem konkreten Fall befasste Stellen haben der Burgenländischen Kinder- und Jugendanwaltschaft die zur Ausübung ihrer gesetzlichen Aufgaben notwendige Unterstützung und die erforderlichen Auskünfte zu gewähren. Die Kinder- und Jugendanwaltschaft ist zur Verschwiegenheit über ihr ausschließlich aus ihrer Tätigkeit bekanntgewordene Tatsachen verpflichtet, insoweit deren Geheimhaltung im Interesse der betroffenen Kinder und Jugendlichen oder im sonstigen Interesse der Kinder- und Jugendhilfe geboten ist.
+(5) Die Behörden und Dienststellen des Landes, die Gemeinden, die privaten Kinder- und Jugendhilfeeinrichtungen sowie sonstige mit einem konkreten Fall befasste Stellen haben der Burgenländischen Kinder- und Jugendanwaltschaft die zur Ausübung ihrer gesetzlichen Aufgaben notwendige Unterstützung und die erforderlichen Auskünfte zu gewähren. Die Kinder- und Jugendanwaltschaft ist zur Geheimhaltung über ihr ausschließlich aus ihrer Tätigkeit bekanntgewordene Tatsachen verpflichtet, insoweit deren Geheimhaltung zur Wahrung überwiegender berechtigter Interessen der betroffenen Kinder und Jugendlichen oder eines anderen erforderlich ist.
 (6) Die Landesregierung ist berechtigt, sich über alle Gegenstände der Geschäftsführung der Burgenländischen Kinder- und Jugendanwaltschaft zu unterrichten.
 (7) Das Amt der Burgenländischen Kinder- und Jugendanwältin oder des Burgenländischen Kinder- und Jugendanwalts endet durch Verzicht, Tod oder Abberufung aus wichtigem Grund.
 (8) Die Burgenländische Kinder- und Jugendanwältin oder der Burgenländische Kinder- und Jugendanwalt ist von der Landesregierung aus wichtigem Grund vorzeitig abzuberufen. Ein wichtiger Grund liegt insbesondere vor, wenn
@@ -790,7 +790,7 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Gemeinschaft um
 (6) Personen, welche gemäß § 7 Abs. 4 Z 3 Burgenländisches Kinder- und Jugendhilfegesetz - Bgld. KJHG, LGBl. Nr. 62/2013, in der Fassung des Gesetzes LGBl. Nr. 40/2018, mit Aufgaben der Sozialarbeit betraut waren, dürfen ihre bisherige Tätigkeit auch nach Entfall der Z 3 fortsetzen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"LBG40026322","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
+<!-- {"label":"§ 49","id":"LBG40028465","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 49**
 **Inkrafttreten**
@@ -804,6 +804,7 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Gemeinschaft um
 (8) Das Inhaltsverzeichnis, die Überschriften der §§ 2, 3, 4 und 21, §§ 1, 3, 4 Z 2a, 8a bis 11, §§ 5, 7 Abs. 2 und 5, § 8 Abs. 1, 2 Z 1 und 2, § 8a Abs. 3, 5 bis 7, § 8b Abs. 1, 2 und 4, § 8c Abs. 1, § 9 Abs. 3, § 10 Abs. 1 bis 4, §§ 11, 11a, 11b, 12 Abs. 1, 3 und 5, §§ 13, 14 Abs. 3, § 15 Abs. 1 und 2 Z 1, 2, 6 und 7, §§ 16, 18, 20, 21 Abs. 2, §§ 23, 23a bis 23c, 24, 25 Abs. 1, § 26 Abs. 1 und 4, § 28 Abs. 5, § 31 Abs. 1 und 2, § 32 Abs. 2, § 33 Abs. 4 und § 35 Abs. 2, § 38 Abs. 1 und § 46 Abs. 1 Z 1 bis 11 in der Fassung des Gesetzes LGBl. Nr. 78/2021 treten mit dem der Kundmachung folgendem Tag in Kraft.
 (9) § 23 Abs. 9, 10, 11, 12 und 13 sowie § 24 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 7/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (10) § 47 in der Fassung des Gesetzes LGBl. Nr. 16/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(11) Das Inhaltsverzeichnis, § 8a Abs. 6 und § 39 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft.
 
 ## § 50
 <!-- {"label":"§ 50","id":"LBG40014928","since":"2013-12-01"} -->

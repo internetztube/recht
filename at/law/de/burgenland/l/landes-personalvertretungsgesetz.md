@@ -337,15 +337,15 @@ Wird eine Dienststelle neu geschaffen, so hat der Landespersonalausschuß binnen
 (4) Den Personalvertretern und den Mitgliedern der Wahlausschüsse ist unter Fortzahlung ihrer Dienstbezüge die zur Erfüllung ihrer Obliegenheiten notwendige freie Zeit zu gewähren. Auf Antrag des Landespersonalausschusses sind von der Landesregierung Personalvertreter im Umfang von drei Vollbeschäftigungsäquivalenten unter Fortzahlung der laufenden Bezüge mit Ausnahme der in Bauschbeträgen festgesetzten Reisegebühren vom Dienst freizustellen. Dabei hat jedenfalls ein Dienstfreistellungskontingent im Ausmaß von 75 % eines Vollbeschäftigungsäquivalents auf einen Personalvertreter jener Wählergruppe zu entfallen, für welche in der Wahl die zweitmeisten gültigen Stimmen abgegeben wurden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40015691","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 25","id":"LBG40028380","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
-**Verschwiegenheitspflicht**
+**Geheimhaltung**
 **§ 25**
-(1) Die Personalvertreter, die Mitglieder der Wahlausschüsse und die im Sinne des § 20 Abs. 6 beigezogenen sachkundigen Bediensteten haben über alle ihnen ausschließlich in Ausübung ihres Amtes bekanntgewordenen Dienst- und Betriebsgeheimnisse, insbesondere über die ihnen als geheim bezeichneten Angelegenheiten, technischen Einrichtungen, Verfahren und Eigentümlichkeiten des Dienstbetriebes, strengste Verschwiegenheit zu beobachten.
-(2) Die in Abs. 1 Genannten sind außerdem, soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen von einzelnen Bediensteten gemachten Mitteilungen verpflichtet, die der Sache nach oder auf Wunsch des Bediensteten vertraulich zu behandeln sind.
-(3) Die Verpflichtung zur Verschwiegenheit nach den Abs. 1 und 2 besteht auch nach Beendigung der Funktion als Personalvertreter oder Mitglied eines Wahlausschusses.
-(4) Dem Personalvertreter, der die ihm obliegende Verschwiegenheitspflicht verletzt, kann der Landeswahlausschuß mit Zweidrittelmehrheit sein Mandat aberkennen. Auf das Verfahren vor dem Landeswahlausschuß finden die Bestimmungen des AVG Anwendung.
-(5) Die Vorschriften des Abs. 4 finden auf die Mitglieder der Wahlausschüsse mit der Maßgabe sinngemäße Anwendung, daß dem Mitglied des Landeswahlausschusses, das beschuldigt ist, die ihm obliegende Verschwiegenheitspflicht verletzt zu haben, bei der Abstimmung dieses Ausschusses kein Stimmrecht zukommt.
+(1) Die Personalvertreter, die Mitglieder der Wahlausschüsse und die im Sinne des § 20 Abs. 6 beigezogenen sachkundigen Bediensteten sind zur Geheimhaltung über alle ihnen ausschließlich im Rahmen ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet, soweit und solange deren Geheimhaltung zur Wahrung überwiegender berechtigter Interessen eines anderen, insbesondere zur Wahrung des Rechts auf Schutz der personenbezogenen Daten und zur Wahrung von Berufs-, Geschäfts- oder Betriebsgeheimnissen, erforderlich ist.
+(2) Die in Abs. 1 Genannten sind außerdem, soweit gesetzlich nicht anderes bestimmt ist, zur Geheimhaltung über alle ihnen von einzelnen Bediensteten gemachten Mitteilungen verpflichtet, die der Sache nach oder auf Wunsch des Bediensteten vertraulich zu behandeln sind.
+(3) Die Verpflichtung zur Geheimhaltung nach den Abs. 1 und 2 besteht auch nach Beendigung der Funktion als Personalvertreter oder Mitglied eines Wahlausschusses.
+(4) Dem Personalvertreter, der die ihm obliegende Geheimhaltungspflicht verletzt, kann der Landeswahlausschuss mit Zweidrittelmehrheit sein Mandat aberkennen. Auf das Verfahren vor dem Landeswahlausschuss finden die Bestimmungen des AVG Anwendung.
+(5) Die Vorschriften des Abs. 4 finden auf die Mitglieder der Wahlausschüsse mit der Maßgabe sinngemäße Anwendung, dass dem Mitglied des Landeswahlausschusses, das beschuldigt ist, die ihm obliegende Geheimhaltungspflicht verletzt zu haben, bei der Abstimmung dieses Ausschusses kein Stimmrecht zukommt.
 
 ## § 26
 <!-- {"label":"§ 26","id":"LBG40011891","since":"2011-03-01","amended_by":"LGBl. Nr. 18/2011"} -->
@@ -419,7 +419,7 @@ Die Bediensteten dürfen in der Ausübung ihrer Rechte in der Dienststellenversa
 Mit diesem Gesetz wird die Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsagenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1, umgesetzt.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40026309","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
+<!-- {"label":"§ 32","id":"LBG40028381","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **Inkrafttreten und Außerkrafttreten**
 **§ 32**
@@ -429,3 +429,4 @@ Mit diesem Gesetz wird die Richtlinie 2021/1883/EU über die Bedingungen für di
 (4) § 18 Abs. 2 und 13, § 19 Abs. 6, § 25 Abs. 4 und § 31 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (5) § 28 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 75/2018 tritt mit 1. März 2011 in Kraft. § 28 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 75/2018 ist erstmals auf jene Vertrauenspersonen anzuwenden, die im Jahr 2011 gewählt wurden.
 (6) § 13 Abs. 5 und § 31a in der Fassung des Gesetzes LGBl. Nr. 16/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(7) § 25 in der Fassung des Gesetzes LGBl. Nr. 58/2025 tritt mit 1. September 2025 in Kraft.

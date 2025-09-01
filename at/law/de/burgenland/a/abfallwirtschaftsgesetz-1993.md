@@ -57,7 +57,7 @@ language_status: "official"
 Bestehen begründete Zweifel, ob eine Sache Abfall im Sinne dieses Gesetzes ist oder nicht sowie darüber, welcher Abfallart sie zuzuordnen ist, hat die Bezirksverwaltungsbehörde dies von Amts wegen oder auf Antrag des Burgenländischen Müllverbandes, einer Gemeinde oder des Verfügungsberechtigten binnen vier Wochen mit Bescheid festzustellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40020599","since":"2019-02-02","amended_by":"LGBl. Nr. 7/2019"} -->
+<!-- {"label":"§ 4","id":"LBG40028454","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **II. Abschnitt**
 **Ziele, Grundsätze und Maßnahmen der Abfallwirtschaft**
@@ -89,7 +89,7 @@ Bestehen begründete Zweifel, ob eine Sache Abfall im Sinne dieses Gesetzes ist 
 - 6. Geräusche und Lärm im übermäßigen Ausmaß verursacht werden können,
 - 7. das Auftreten und die Vermehrung von schädlichen Tieren und Pflanzen sowie von Krankheitserregern begünstigt werden,
 - 8. die öffentliche Ordnung und Sicherheit gestört werden kann und
-- 9. Das Orts- und Landschaftsbild sowie Kulturgüter erheblich beeinträchtigt werden können.
+- 9. das Orts- und Landschaftsbild sowie Kulturgüter erheblich beeinträchtigt werden können.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG40000591","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
@@ -414,14 +414,14 @@ Der Grundstückseigentümer hat auf allgemein zugänglichen Plätzen im Freien, 
 (2) Diese Verpflichtung entfällt, wenn die Beseitigung von Bauschutt, Bodenaushub und Abraummaterial durch Beauftragung befugter Dritter oder Gemeindeverbände durchgeführt wird und in einer Gemeinde des Gemeindeverbandes geeignete Anlage zur Verfügung stehen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40020626","since":"2019-02-02","amended_by":"LGBl. Nr. 7/2019"} -->
+<!-- {"label":"§ 38","id":"LBG40028455","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **VI. Abschnitt**
 **Pflichten und Verbote**
 **§ 38**
 **Betreten von Grundstücken**
-(1) Den Organen und Behörden im Rahmen ihrer Zuständigkeiten und den von diesen herangezogenen Sachverständigen bzw. den Beauftragten des Verbandes in Besorgung der im § 1 Abs. 3 genannten Angelegenheiten ist zur Prüfung, ob die Bestimmungen dieses Gesetzes oder der darauf gegründeten Verordnungen und Bescheide befolgt werden, ungehinderter Zutritt zu allen in Frage kommenden Teilen von Grundstücken und erforderliche Auskunft zu gewähren. Die Auskunftspflicht ist ausgeschlossen in den Fällen des § 49 Abs. 1 AVG sowie im Hinblick auf die datenschutzrechtlichen Bestimmungen in jenen Fällen, in denen das Interesse des Betroffenen an der Geheimhaltung das öffentliche Interesse an der Erteilung der Auskunft offenkundig überwiegt. Die Beauftragten haben einen vom Verband ausgestellten Ausweis mit sich zu führen und diesen auf Verlangen den Grundstückseigentümern oder sonstigen Berechtigten vorzuweisen.
-(2) Die den Beauftragten des Verbandes dabei bekanntgewordenen persönlichen, betrieblichen oder gesellschaftlichen Verhältnisse unterliegen der Amtsverschwiegenheit.
+(1) Den Organen und Behörden im Rahmen ihrer Zuständigkeiten und den von diesen herangezogenen Sachverständigen bzw. den Beauftragten des Verbandes in Besorgung der im § 1 Abs. 3 genannten Angelegenheiten ist zur Prüfung, ob die Bestimmungen dieses Gesetzes oder der darauf gegründeten Verordnungen und Bescheide befolgt werden, ungehinderter Zutritt zu allen in Frage kommenden Teilen von Grundstücken und erforderliche Auskunft zu gewähren. Die Auskunftspflicht ist ausgeschlossen in den Fällen des § 49 Abs. 1 AVG sowie im Hinblick auf die datenschutzrechtlichen Bestimmungen in jenen Fällen, in denen das berechtigte Interesse des Betroffenen an der Geheimhaltung das öffentliche Interesse an der Erteilung der Auskunft überwiegt. Die Beauftragten haben einen vom Verband ausgestellten Ausweis mit sich zu führen und diesen auf Verlangen den Grundstückseigentümern oder sonstigen Berechtigten vorzuweisen.
+(2) Die Beauftragten des Verbandes unterliegen der Verpflichtung zur Geheimhaltung über ihnen ausschließlich aus ihrer Tätigkeit bekannt gewordenen Tatsachen, soweit und solange deren Geheimhaltung zur Wahrung überwiegender berechtigter Interessen eines anderen, insbesondere zur Wahrung des Rechts auf Schutz der personenbezogenen Daten und zur Wahrung von Berufs-, Geschäfts- oder Betriebsgeheimnissen, erforderlich ist.
 
 ## § 39
 <!-- {"label":"§ 39","id":"LBG12004979","since":"1994-01-01"} -->
@@ -766,7 +766,7 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Union umgesetz
 - 3. Richtlinie 2008/98/EG über Abfälle und zur Aufhebung bestimmter Richtlinien, ABl. Nr. L 312 vom 22.11.2008 S. 3, zuletzt geändert durch die Richtlinie 2018/851/EU, ABl. Nr. L 150 vom 30.05.2018 S. 109.
 
 ## § 71
-<!-- {"label":"§ 71","id":"LBG40020639","since":"2019-02-02","amended_by":"LGBl. Nr. 7/2019"} -->
+<!-- {"label":"§ 71","id":"LBG40028456","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 71**
 **Schlußbestimmungen**
@@ -785,6 +785,7 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Union umgesetz
 - 3. § 2 Abs. 7 bis 10 und 20, § 20 Abs. 3 Z 3, § 23, der Klammerausdruck in § 24 Abs. 1, §§ 29 bis 36, die Klammerausdrücke in § 37 Abs. 1, § 37 Abs. 3 bis 5, § 38 Abs. 3 und § 41 Abs. 2 treten auf Grund des Gesetzes LGBl. Nr. 7/2019 mit dem der Kundmachung dieses Gesetzes im Landesgesetzblatt für das Burgenland folgenden Tag außer Kraft.
 - 4. (Verfassungsbestimmung) Der Klammerausdruck in § 64 Abs. 3 tritt auf Grund des Gesetzes LGBl. Nr. 7/2019 mit dem der Kundmachung dieses Gesetzes im Landesgesetzblatt für das Burgenland folgenden Tag außer Kraft.
 - 5. Die nächste Prüfung im Sinne von § 7 Abs. 1 hat im Jahr 2021 zu erfolgen.
+(9) § 4 Abs. 3 sowie § 38 Abs. 1 und 2 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40007497","since":"2000-07-01","amended_by":"LGBl. Nr. 43/2001"} -->

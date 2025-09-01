@@ -317,11 +317,11 @@ Die Bediensteten haben als Vorgesetzte ihren Mitarbeiterinnen und Mitarbeitern u
 <!-- {"label":"§ 17","id":"LBG40028376","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 17**
-**Amtsverschwiegenheit**
-(1) Die Bediensteten sind über alle ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekanntgewordenen Tatsachen, deren Geheimhaltung im Interesse der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, der umfassenden Landesverteidigung, der auswärtigen Beziehungen, im wirtschaftlichen Interesse einer Körperschaft des öffentlichen Rechts, zur Vorbereitung einer Entscheidung oder im überwiegenden Interesse der Bürgerinnen oder Bürger geboten ist, gegenüber jedermann, dem sie oder er über solche Tatsachen nicht eine amtliche Mitteilung zu machen hat, zur Verschwiegenheit verpflichtet (Amtsverschwiegenheit).
-(2) Die Pflicht zur Amtsverschwiegenheit besteht auch nach Beendigung des Dienstverhältnisses.
-(3) Hat die oder der Bedienstete vor Gericht oder vor einer Verwaltungsbehörde auszusagen und lässt sich aus der Ladung erkennen, dass der Gegenstand der Aussage der Amtsverschwiegenheit unterliegen könnte, so hat sie oder er dies dem Dienstgeber zu melden. Der Dienstgeber hat zu entscheiden, ob die oder der Bedienstete von der Pflicht zur Amtsverschwiegenheit zu entbinden ist. Er hat dabei das Interesse an der Geheimhaltung gegen das Interesse an der Aussage abzuwägen, wobei der Zweck des Verfahrens sowie der der oder dem Bediensteten allenfalls drohende Schaden zu berücksichtigen sind. Der Dienstgeber kann die Entbindung unter der Voraussetzung aussprechen, dass die Öffentlichkeit von dem Teil der Aussage, der den Gegenstand der Entbindung bildet, ausgeschlossen wird.
-(4) Lässt sich aus der Ladung nicht erkennen, dass der Gegenstand der Aussage der Amtsverschwiegenheit unterliegen könnte, und stellt sich dies erst bei der Aussage der oder des Bediensteten heraus, so hat sie oder er die Beantwortung weiterer Fragen zu verweigern. Hält die vernehmende Behörde die Aussage für erforderlich, so hat sie die Entbindung der oder des Bediensteten von der Pflicht zur Amtsverschwiegenheit zu beantragen. Der Dienstgeber hat gemäß Abs. 3 zweiter bis vierter Satz vorzugehen.
+**Geheimhaltung**
+(1) Die Bediensteten sind über alle ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen zur Geheimhaltung verpflichtet, soweit und solange deren Geheimhaltung aus zwingenden integrations- oder außenpolitischen Gründen, im Interesse der nationalen Sicherheit, der umfassenden Landesverteidigung oder der Aufrechterhaltung der öffentlichen Ordnung und Sicherheit, zur Vorbereitung einer Entscheidung, zur Abwehr eines erheblichen wirtschaftlichen oder finanziellen Schadens einer Gebietskörperschaft oder eines sonstigen Selbstverwaltungskörpers oder zur Wahrung überwiegender berechtigter Interessen eines anderen erforderlich ist.
+(2) Die Pflicht zur Geheimhaltung besteht auch nach Beendigung des Dienstverhältnisses.
+(3) Hat die oder der Bedienstete vor Gericht oder vor einer Verwaltungsbehörde auszusagen und lässt sich aus der Ladung erkennen, dass der Gegenstand der Aussage einer Geheimhaltungspflicht unterliegen könnte, so hat sie oder er dies dem Dienstgeber zu melden. Der Dienstgeber hat zu entscheiden, ob die oder der Bedienstete von der Pflicht zur Geheimhaltung zu entbinden ist. Er hat zu überprüfen, ob die Geheimhaltung aus den in Art. 22a Abs. 2 B-VG genannten Gründen erforderlich ist und dabei das Interesse an der Geheimhaltung gegen das Interesse an der Aussage abzuwägen, wobei der Zweck des Verfahrens sowie der dem Bediensteten allenfalls drohende Schaden zu berücksichtigen sind. Der Dienstgeber kann die Entbindung unter der Voraussetzung aussprechen, dass die Öffentlichkeit von dem Teil der Aussage, der den Gegenstand der Entbindung bildet, ausgeschlossen wird.
+(4) Lässt sich aus der Ladung nicht erkennen, dass der Gegenstand der Aussage einer Geheimhaltungspflicht unterliegen könnte, und stellt sich dies erst bei der Aussage der oder des Bediensteten heraus, so hat sie oder er die Beantwortung weiterer Fragen zu verweigern. Hält die vernehmende Behörde die Aussage für erforderlich, so hat sie die Entbindung der oder des Bediensteten von der Pflicht zur Geheimhaltung zu beantragen. Der Dienstgeber hat gemäß Abs. 3 zweiter bis vierter Satz vorzugehen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"LBG40021765","since":"2020-01-01"} -->
@@ -519,7 +519,7 @@ Diese Verwendungsbeschränkungen gelten auch im Verhältnis zwischen Bedienstete
 (1) Soweit nicht dienstliche oder sonstige öffentliche Interessen entgegenstehen, kann mit Bediensteten vereinbart werden, regelmäßig bestimmte dienstliche Aufgaben in einer von ihr oder ihm gewählten, nicht zur Dienststelle gehörigen Örtlichkeit unter Einsatz von Informations- und Kommunikationstechnik zu verrichten (Telearbeit), wenn
 - 1. sich die oder der Bedienstete hinsichtlich Arbeitserfolg, Einsatzbereitschaft und der Fähigkeit zum selbständigen Arbeiten bewährt hat,
 - 2. die Erreichung des von der oder dem Bediensteten zu erwartenden Arbeitserfolges durch ergebnisorientierte Kontrollen festgestellt werden kann und
-- 3. die oder der Bedienstete sich verpflichtet, die für die Wahrung der Datensicherheit, Amtsverschwiegenheit und anderer Geheimhaltungspflichten erforderlichen Vorkehrungen zu treffen.
+- 3. die oder der Bedienstete sich verpflichtet, die für die Wahrung der Datensicherheit und anderer Geheimhaltungspflichten erforderlichen Vorkehrungen zu treffen.
 (2) In der Vereinbarung nach Abs. 1 sind insbesondere zu regeln:
 - 1. Art, Umfang und Qualität der in Telearbeit zu erledigenden dienstlichen Aufgaben,
 - 2. die dienstlichen Abläufe und die Art der Kommunikation zwischen Vorgesetzten und Bediensteten der Dienststelle und den Telearbeit verrichtenden Bediensteten,
@@ -2121,8 +2121,8 @@ mitzuberücksichtigen.
 **17. Abschnitt**
 **Sonderbestimmungen für sonstige Organe**
 **§ 138**
-**Verschwiegenheitspflicht sonstiger Organe**
-Für Organe, die mit Aufgaben der Landesverwaltung betraut sind und für die keine dienstrechtliche Regelung über die Amtsverschwiegenheit besteht, gilt § 17.
+**Geheimhaltungspflicht sonstiger Organe**
+Für Organe, die mit Aufgaben der Landesverwaltung betraut sind und für die keine dienstrechtliche Regelung über Geheimhaltungspflichten besteht, gilt § 17.
 
 ## § 138a
 <!-- {"label":"§ 138a","id":"LBG40024328","since":"2022-01-01","amended_by":"LGBl. Nr. 93/2021"} -->

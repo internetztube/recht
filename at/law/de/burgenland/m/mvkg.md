@@ -212,7 +212,7 @@ Werdenden und stillenden Müttern, die in Arbeitsstätten oder auf Baustellen (�
 (2) Eine sachliche Rechtfertigung der Befristung liegt insbesondere vor, wenn diese im Interesse der Dienstnehmerin liegt oder wenn das Dienstverhältnis für die Dauer der Vertretung an der Dienstleistung verhinderter Dienstnehmerinnen oder Dienstnehmer, zu Ausbildungszwecken, für die Zeit der Saison oder zur Erprobung abgeschlossen wurde, wenn aufgrund der in der vorgesehenen Verwendung erforderlichen Qualifikation eine über die gesetzliche Probezeit hinausgehende Erprobung notwendig ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40018204","since":"2016-10-01","amended_by":"LGBl. Nr. 65/2016"} -->
+<!-- {"label":"§ 16","id":"LBG40028392","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 16**
 **Entlassungsschutz**
@@ -220,7 +220,7 @@ Werdenden und stillenden Müttern, die in Arbeitsstätten oder auf Baustellen (�
 (2) Das Gericht darf die Zustimmung zur Entlassung nur erteilen, wenn die Dienstnehmerin
 - 1. die ihr aufgrund des Dienstverhältnisses obliegenden Pflichten schuldhaft gröblich verletzt, insbesondere wenn sie ohne einen rechtmäßigen Hinderungsgrund während einer den Umständen nach erheblichen Zeit die Dienstleistung unterlässt;
 - 2. im Dienst untreu ist oder sich in ihrer Tätigkeit ohne Wissen des Dienstgebers von dritten Personen unberechtigt Vorteile zuwenden lässt;
-- 3. das Amtsgeheimnis verletzt oder einer dem Dienstbetrieb abträglichen Nebenbeschäftigung nachgeht und diese trotz Aufforderung des Dienstgebers nicht aufgibt;
+- 3. Geheimhaltungspflichten verletzt oder einer dem Dienstbetrieb abträglichen Nebenbeschäftigung nachgeht und diese trotz Aufforderung des Dienstgebers nicht aufgibt;
 - 4. sich Tätlichkeiten oder erhebliche Ehrverletzungen gegen Vorgesetzte oder Mitbedienstete zuschulden kommen lässt;
 - 5. sich einer gerichtlich strafbaren Handlung, die nur vorsätzlich begangen werden kann und mit einer mehr als einjährigen Freiheitsstrafe bedroht ist, oder einer mit Bereicherungsvorsatz begangenen gerichtlich strafbaren Handlung schuldig macht;
 - 6. die Aufnahme in das Dienstverhältnis durch unwahre Angaben, ungültige Urkunden oder durch Verschweigen von Umständen erschlichen hat, die ihre Aufnahme nach den Bestimmungen des Burgenländischen Landesvertragsbedienstetengesetzes 1985, LGBl. Nr. 49, oder nach anderen Rechtsvorschriften ausgeschlossen hätte.
@@ -562,10 +562,10 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 3. Richtlinie 2019/1158/EU zur Vereinbarkeit von Beruf und Privatleben für Eltern und pflegende Angehörige und zur Aufhebung der Richtlinie 2010/18/EU, ABl. Nr. L 188 vom 12.07.2019 S. 79.
 
 ## § 45
-<!-- {"label":"§ 45","id":"LBG40026262","since":"2024-03-27","amended_by":"LGBl. Nr. 14/2024"} -->
+<!-- {"label":"§ 45","id":"LBG40028393","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 45**
-**In-Kraft-Treten, Außer-Kraft-Treten**
+**Inkrafttreten, Außerkrafttreten**
 (1) Dieses Gesetz tritt mit 1. Jänner 2005 in Kraft.
 (2) Mit dem In-Kraft-Treten dieses Gesetzes treten das Landesbeamtengesetz 1985, LGBl. Nr. 48, und § 2 Abs. 1 Z 4 und 5 des Landesvertragsbedienstetengesetzes 1985, LGBl. Nr. 49, außer Kraft.
 (3) Das Inhaltsverzeichnis sowie § 18 Abs. 2, § 27 Abs. 9a, § 34 Abs. 4 und 5 und § 43 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 61/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig treten § 34 Abs. 2 Z 5 und der 8. Abschnitt außer Kraft.
@@ -578,3 +578,4 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 2. § 4a Abs. 1 und 4 mit dem der Kundmachung folgenden Tag.
 (9) § 21 Abs. 1 und 2, § 22 Abs. 3, § 27 Abs. 1 und § 44 in der Fassung des Gesetzes LGBl. Nr. 35/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (10) § 19 Abs. 1, 1a, 1b und 3a, § 20 Abs. 1 und 2, § 21 Abs. 1, 3, 4 und 7, § 27 Abs. 2, § 29 Abs. 1 und 2, § 33 Abs. 1, § 34 Abs. 4, § 36 Abs. 1, 1a und 3 in der Fassung des Gesetzes LGBl. Nr. 14/2024 treten mit dem der Kundmachung folgenden Tag in Kraft und gelten für Mütter (Adoptiv- und Pflegemütter) und Väter, deren Kinder ab diesem Zeitpunkt geboren (adoptiert oder in unentgeltliche Pflege genommen) werden.
+(11) Das Inhaltsverzeichnis, § 16 Abs. 2 und die Überschrift zu § 45 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft.

@@ -48,7 +48,7 @@ Schutzbedürftig sind:
     - bb) die entsprechende unverzügliche Ausreise- und Rückkehrbereitschaft nach Ablauf von vier Wochen nach der rechtskräftig abweisenden, durchsetzbaren Entscheidung im fremdenrechtlichen und asylrechtlichen Verfahren sowie dem Verlust der Aufenthaltsberechtigung zu beurteilen ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40027541","since":"2024-12-21","amended_by":"LGBl. Nr. 110/2024"} -->
+<!-- {"label":"§ 3","id":"LBG40028466","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 3**
 **Anspruch**
@@ -56,8 +56,7 @@ Schutzbedürftig sind:
 Krankenhilfe ist zu gewähren, wenn keine Pflichtversicherung besteht und keine Mitversicherung möglich ist.
 (2) Leistungen der Grundversorgung nach diesem Gesetz sind hilfs- und schutzbedürftigen Fremden zu gewähren, die ihren Hauptwohnsitz oder mangels eines solchen ihren Aufenthalt im Burgenland haben.
 (3) Die Grundversorgung ist nur Personen zu gewähren, deren regelmäßige Anwesenheit an der bekannten Aufenthaltsadresse glaubhaft gegeben ist oder welche die Änderung der Aufenthaltsadresse bekannt geben.
-(4) Bei der Versorgung der in die Betreuung nach diesem Gesetz aufgenommenen Fremden und der Schaffung und Erhaltung der nötigen Infrastruktur kann das Land Burgenland humanitäre, kirchliche oder private Einrichtungen oder Institutionen der freien Wohlfahrtspflege zur Mitarbeit heranziehen.
-Diese werden für das Land tätig und haben diesem über Aufforderung oder bei Notwendigkeit zu berichten und sind im Rahmen des abgeschlossenen Betreuungsvertrages tätig. Die beauftragten Einrichtungen oder Institutionen bzw. die befassten Bediensteten sind vertraglich zur Verschwiegenheit zu verpflichten.
+(4) Bei der Versorgung der in die Betreuung nach diesem Gesetz aufgenommenen Fremden und der Schaffung und Erhaltung der nötigen Infrastruktur kann das Land Burgenland humanitäre, kirchliche oder private Einrichtungen oder Institutionen der freien Wohlfahrtspflege zur Mitarbeit heranziehen. Diese werden für das Land tätig und haben diesem über Aufforderung oder bei Notwendigkeit zu berichten und sind im Rahmen des abgeschlossenen Betreuungsvertrages tätig. Die beauftragten Einrichtungen oder Institutionen bzw. die befassten Bediensteten sind vertraglich zur Geheimhaltung über alle ihnen ausschließlich aus ihrer Tätigkeit bekannt gewordenen Tatsachen zu verpflichten, soweit deren Geheimhaltung aus den in Art. 22a Abs. 2 B-VG genannten Gründen erforderlich ist.
 (5) Eine Haftungserklärung ist gemäß § 2 Abs.1 Z 15 NAG grundsätzlich nach ihrem Inhalt zu beurteilen und für die Begünstigten fünf Jahre durchsetzbar.
 
 ## § 4
@@ -149,11 +148,11 @@ Diese werden für das Land tätig und haben diesem über Aufforderung oder bei N
 (2) Im Falle einer Massenfluchtbewegung kann die nach § 4 vorgesehene Grundversorgung dieser Fremden beschränkt werden. Die Befriedigung der Grundbedürfnisse darf nicht gefährdet sein. Auf Artikel 8 EMRK ist Bedacht zu nehmen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40025832","since":"2023-10-03","amended_by":"LGBl. Nr. 61/2023"} -->
+<!-- {"label":"§ 9","id":"LBG40028467","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 9**
 **Kostenhöchstsätze - Kostenaufteilung - Kostentragung bei Asylwerberinnen und Asylwerbern**
-(1) Die Kostenhöchstsätze, die Kostenaufteilung und die Kostentragung für die Erfüllung der Aufgaben nach § 4 Abs. 1 Z 1 bis 14 und § 5 Abs. 2 sowie §§ 7 und 8 richten sich nach der Grundversorgungsvereinbarung gemäß Art. 15a B-VG, LGBl. Nr. 63/2004, in der Fassung LGBl. Nr. 94/2022, wobei im Einzelfall die dort vorgesehenen Höchstsätze überschritten werden können. Die Kosten, welche über die Grundversorgungsvereinbarung gemäß Art. 15a B-VG hinausgehen, werden zur Gänze vom Land getragen.
+(1) Die Kostenhöchstsätze, die Kostenaufteilung und die Kostentragung für die Erfüllung der Aufgaben nach § 4 Abs. 1 Z 1 bis 14 und § 5 Abs. 2 sowie §§ 7 und 8 richten sich nach der Grundversorgungsvereinbarung gemäß Art. 15a B-VG, LGBl. Nr. 63/2004, in der Fassung LGBl. Nr. 5/2025, wobei im Einzelfall die dort vorgesehenen Höchstsätze überschritten werden können. Die Kosten, welche über die Grundversorgungsvereinbarung gemäß Art. 15a B-VG hinausgehen, werden zur Gänze vom Land getragen.
 (2) Die Landesregierung kann durch Verordnung Kostenhöchstsätze für Leistungen der Grundversorgung festlegen.
 (3) Hilfs- und schutzbedürftigen Fremden, die ein Einkommen aus einer Erwerbstätigkeit erzielen, ist für die damit verbundenen Aufwendungen ein Freibetrag einzuräumen, dessen Höhe durch Verordnung der Landesregierung festgelegt werden kann.
 
@@ -211,10 +210,10 @@ Diese werden für das Land tätig und haben diesem über Aufforderung oder bei N
 - 5. Richtlinie 2013/33/EU zur Festlegung von Normen für die Aufnahme von Personen, die internationalen Schutz beantragen, ABl. Nr. L 180 vom 29.06.2013, S. 96.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40027547","since":"2024-12-21","amended_by":"LGBl. Nr. 110/2024"} -->
+<!-- {"label":"§ 13","id":"LBG40028468","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 13**
-**Inkrafttreten**
+**Inkrafttreten, Außerkrafttreten**
 (1) Dieses Gesetz tritt mit dem auf die Kundmachung folgenden Monatsersten in Kraft.
 (2) In der Fassung des Gesetzes LGBl. Nr. 79/2013 treten in Kraft:
 - 1. § 5 Abs. 1 mit dem auf die Kundmachung folgenden Tag;
@@ -225,3 +224,4 @@ Diese werden für das Land tätig und haben diesem über Aufforderung oder bei N
 - 1. § 2 Abs. 1 und 5 mit 1. März 2022;
 - 2. § 3 Abs. 1, § 4 Abs. 1, § 5 Abs. 4, 4a, 4b, 6 und 7, § 7 Abs. 2, § 9 sowie § 12 Abs. 1 und 2 mit dem der Kundmachung folgenden Tag.
 (6) § 2 Abs. 1 und 5, § 3 Abs. 1, die Überschrift zu § 5, § 5 Abs. 3 bis 5, § 5a, die Überschrift zu § 7, § 10 Abs. 3 und 4, § 11a Abs. 1 und § 12 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 110/2024 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt der bisherige § 5 Abs. 3, 4a, 4b und 5.
+(7) § 3 Abs. 4, § 9 Abs. 1 und die Überschrift zu § 13 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft.

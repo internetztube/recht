@@ -84,10 +84,10 @@ language_status: "official"
 (2) Die internen Meldestellen und die externe Meldestelle sind nicht zur Entgegennahme anonymer Meldungen und deren Weiterverfolgung im Sinne dieses Gesetzes verpflichtet.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40024614","since":"2022-04-21"} -->
+<!-- {"label":"§ 6","id":"LBG40028487","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 6**
-**Vertraulichkeit, Verschwiegenheitspflicht und Schutz der Identität des Hinweisgebers**
+**Vertraulichkeit, Geheimhaltungspflicht und Schutz der Identität des Hinweisgebers**
 (1) Die Identität des Hinweisgebers sowie die Identität von der Meldung betroffener Personen sind zu schützen. Die Identität darf anderen Personen als jenen, die mit den Aufgaben der internen oder externen Meldestelle betraut sind, nur mit ausdrücklicher Zustimmung des Hinweisgebers offengelegt werden. Dies gilt auch für Informationen, aus denen die Identität des Hinweisgebers direkt oder indirekt ableitbar ist.
 (2) Abweichend von Abs. 1 dürfen die Identität des Hinweisgebers und die im Abs. 1 zweiter Satz genannten Informationen dann offengelegt werden, wenn dies im Rahmen eines verwaltungsbehördlichen oder gerichtlichen Verfahrens im Hinblick auf dessen Verfahrenszweck oder auf die Wahrung der Rechte der von der Meldung betroffenen Person notwendig und im Hinblick auf eine mögliche Gefährdung des Hinweisgebers verhältnismäßig ist. In diesem Fall ist der Hinweisgeber von der Offenlegung seiner Identität unter Darlegung der Gründe schriftlich zu verständigen.
 
@@ -260,13 +260,13 @@ Eine juristische Person nach § 9 Abs. 1 hat sicherzustellen, dass das von ihr e
 (2) Die Person, die für die Vergeltungsmaßnahmen für eine gerechtfertigte Meldung (§ 5 Abs. 1) verantwortlich ist, ist zur Wiederherstellung des rechtmäßigen Zustandes, zum Ersatz des Vermögensschadens sowie zu einer Entschädigung für die erlittene persönliche Beeinträchtigung verpflichtet.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40024627","since":"2022-04-21"} -->
+<!-- {"label":"§ 19","id":"LBG40028488","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 19**
 **Rechtsschutz, Haftungsbefreiung**
 (1) In behördlichen und gerichtlichen Verfahren, die sich auf eine von einem Hinweisgeber erlittene Benachteiligung beziehen und in denen der Hinweisgeber geltend macht, diese Benachteiligung infolge der Meldung oder Offenlegung erlitten zu haben, wird bis zum Beweis des Gegenteils vermutet, dass die Benachteiligung eine Vergeltungsmaßnahme für die Meldung oder Offenlegung war.
 (2) Hinweisgeber, die im Sinne des § 5 Abs. 1 schutzwürdig sind, und Personen in ihrem Umkreis haften nicht für tatsächliche oder rechtliche Folgen eines berechtigten Hinweises.
-(3) Hinweisgeber, die vom Melderecht oder Offenlegungsrecht Gebrauch machen, begehen keine Verletzung der Amtsverschwiegenheit, soweit hinreichender Grund zur Annahme bestand, dass die Meldung oder Offenlegung notwendig war, um den Verstoß aufzudecken.
+(3) Hinweisgeber, die vom Melderecht oder Offenlegungsrecht Gebrauch machen, begehen keine Verletzung der Geheimhaltungspflichten, soweit hinreichender Grund zur Annahme bestand, dass die Meldung oder Offenlegung notwendig war, um den Verstoß aufzudecken.
 
 ## § 20
 <!-- {"label":"§ 20","id":"LBG40024628","since":"2022-04-21"} -->
@@ -288,11 +288,12 @@ begeht eine Verwaltungsübertretung und ist, wenn die Tat nicht nach einer ander
 Durch dieses Gesetz wird die Richtlinie 2019/1937/EU zum Schutz von Personen, die Verstöße gegen das Unionsrecht melden, ABl. Nr. L 305 vom 26.11.2019 S. 17, umgesetzt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40024630","since":"2022-04-21"} -->
+<!-- {"label":"§ 22","id":"LBG40028489","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 22**
 **Inkrafttreten**
-Dieses Gesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(1) Dieses Gesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2) Das Inhaltsverzeichnis, die Überschrift zu § 6 und § 19 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"LBG40024631","since":"2022-04-21"} -->

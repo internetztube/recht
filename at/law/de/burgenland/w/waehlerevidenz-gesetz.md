@@ -79,13 +79,13 @@ Auf Verlangen der Gemeinde hat der Antragsteller seine Identität durch einen mi
 (3) Jeweils mit Stand zum 10. Februar und zum 10. August sind die in § 1 Abs. 3 angeführten Daten der Landes- oder Gemeinde-Wählerevidenzen aller Gemeinden, ausgenommen das bereichsspezifische Personenkennzeichen, für Zwecke des § 1 Abs. 2 des Parteiengesetzes 2012 - PartG, BGBl. I Nr. 56/2012, in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2019, sowie für Zwecke der Statistik auf Antrag, der innerhalb von zehn Tagen nach dem 10. Februar und 10. August bei der Landesregierung einzubringen ist, unentgeltlich an die zur Vertretung nach außen berufenen Organe der im Landtag vertretenen Parteien mittels maschinell lesbarer Datenträger oder im Wege der Datenfernverarbeitung von der Landesregierung zu übermitteln. Der Empfänger hat den betroffenen Personenkreis in geeigneter Weise zu informieren. Die Ausfolgung der beantragten Daten hat nach Verfügbarkeit der Daten binnen zwei Wochen zu erfolgen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40016008","since":"2014-01-01","amended_by":"LGBl. Nr. 1/2014"} -->
+<!-- {"label":"§ 6","id":"LBG40028403","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 6**
 **Berichtigungsantrag**
 (1) Jeder österreichische Staatsbürger kann gegen die Aufnahme oder Nichtaufnahme einer Person in die Landes-Wählerevidenz und die Gemeinde-Wählerevidenz schriftlich oder mündlich einen begründeten Berichtigungsantrag erheben. Das Antragsrecht auf Berichtigung gegen die Gemeinde-Wählerevidenz steht auch Angehörigen eines anderen Mitgliedsstaates der Europäischen Union zu. Im Berichtigungsantrag kann auch die Aufnahme einer Person in die Landes-Wählerevidenz oder eine Gemeinde-Wählerevidenz oder die Streichung einer Person aus diesen Evidenzen begehrt werden. Wenn der Berichtigungsantrag mündlich erhoben wird, ist sein wesentlicher Inhalt in einer Niederschrift, die vom Berichtigungswerber zu unterfertigen ist, festzuhalten. Schriftliche Berichtigungsanträge können nach Maßgabe der zur Verfügung stehenden technischen Mittel auch telegraphisch, fernschriftlich, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise eingebracht werden.
 (2) Der Berichtigungsantrag ist beim Gemeindeamt jener Gemeinde einzubringen, in deren Landes-Wählerevidenz oder Gemeinde-Wählerevidenz eine Änderung begehrt wird. Das Gemeindeamt hat den Berichtigungsantrag unverzüglich der Gemeindewahlbehörde zur Entscheidung vorzulegen.
-(3) Die Namen der Berichtigungswerber unterliegen der Amtsverschwiegenheit.
+(3) Die Namen der Berichtigungswerber unterliegen der Verpflichtung zur Geheimhaltung, soweit und solange deren Geheimhaltung im überwiegenden berechtigten Interesse der Berichtigungswerber erforderlich ist.
 (4) Die Gemeindewahlbehörde hat die Person, gegen deren Aufnahme in die Landes-Wählerevidenz oder die Gemeinde-Wählerevidenz Berichtigungsantrag erhoben wurde, hievon unter Bekanntgabe der Gründe innerhalb von zwei Wochen nach Einlangen des Berichtigungsantrages mit der Mitteilung zu verständigen, daß sie innerhalb von zwei Wochen schriftlich oder mündlich Stellung nehmen kann.
 (5) Die Gemeindewahlbehörde hat über den Berichtigungsantrag innerhalb von drei Monaten zu entscheiden. Der Berichtigungsantrag ist zurückzuweisen, wenn der Berichtigungswerber zur Erhebung des Berichtigungsantrages nicht berechtigt ist oder der Berichtigungsantrag kein bestimmtes Begehren oder keine Begründung enthält. In allen anderen Fällen ist in der Sache selbst zu entscheiden. Die Entscheidung ist zu begründen und mit einer Rechtsmittelbelehrung zu versehen. Die Entscheidung ist schriftlich auszufertigen und dem Berichtigungswerber sowie der Person, gegen deren Aufnahme oder Nichtaufnahme in die Landes-Wählerevidenz oder die Gemeinde-Wählerevidenz Berichtigungsantrag erhoben wurde, zu eigenen Handen zuzustellen.
 (6) Wenn die Entscheidung eine Richtigstellung der Landes-Wählerevidenz oder der Gemeinde-Wählerevidenz erfordert, ist sie nach Rechtskraft auch der Gemeinde gegebenenfalls unter Anschluß des Wähleranlageblattes zuzustellen. Die Gemeinde hat die Richtigstellung der Landes-Wählerevidenz bzw. der Gemeinde-Wählerevidenz unter Anführung der Entscheidungsdaten durchzuführen.
@@ -168,7 +168,7 @@ Die in diesem Gesetz verwendeten personenbezogenen Ausdrücke beziehen sich glei
 § 3 Abs. 1, § 5 und § 6 Abs. 1 ergehen in Umsetzung der Richtlinie 94/80/EG des Rates vom 19. Dezember 1994 über die Einzelheiten der Ausübung des aktiven und passiven Wahlrechtes bei den Kommunalwahlen für Unionsbürger mit Wohnsitz in einem Mitgliedsstaat, dessen Staatsangehörigkeit sie nicht besitzen, ABl. 1994 Nr. L 368/38.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40021400","since":"2019-10-23","amended_by":"LGBl. Nr. 68/2019"} -->
+<!-- {"label":"§ 15","id":"LBG40028404","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 15**
 **Inkrafttreten**
@@ -177,6 +177,7 @@ Die in diesem Gesetz verwendeten personenbezogenen Ausdrücke beziehen sich glei
 (3) § 6 Abs. 1 bis 5, § 7 Abs. 1, § 9 und § 10 Z 1 in der Fassung des Gesetzes LGBl. Nr. 1/2014 treten mit 1. Jänner 2014 in Kraft.
 (4) §§ 5 und 7a in der Fassung des Gesetzes LGBl. Nr. 40/2018 treten mit 25. Mai 2018 in Kraft.
 (5) § 1 Abs. 1 und 3, § 2 Abs. 1 bis 5 und 7, § 3 Abs. 1, 2, 4, 5 und 6, § 4 Abs. 2 und 3, §§ 5, 9a, 10 Abs. 1 und 2 und § 16 in der Fassung des Gesetzes LGBl. Nr. 68/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(6) § 6 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 58/2025 tritt mit 1. September 2025 in Kraft.
 
 ## § 16
 <!-- {"label":"§ 16","id":"LBG40021402","since":"2019-10-23","amended_by":"LGBl. Nr. 68/2019"} -->

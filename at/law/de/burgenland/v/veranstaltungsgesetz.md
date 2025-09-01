@@ -476,12 +476,12 @@ Die Landesregierung kann, wenn dies im Interesse der Zweckmäßigkeit, Raschheit
 (6) Die Bewilligungsinhaberin hat der Bundesministerin oder dem Bundesminister für Finanzen über Spenden an einzelne Spendenempfänger von mehr als 10 000 Euro im Kalenderjahr bis zum 15. März des Folgejahres jährlich zu berichten.
 
 ## § 8u
-<!-- {"label":"§ 8u","id":"LBG40021205","since":"2019-08-03","amended_by":"LGBl. Nr. 56/2019"} -->
+<!-- {"label":"§ 8u","id":"LBG40028398","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 8u**
 **Spielgeheimnis**
-(1) Die Bewilligungsinhaberin, Geschäftsleiterinnen, Geschäftsleiter, Beschäftigte sowie Vertragspartnerinnen und Vertragspartner haben über die Spielerinnen und Spieler und deren Teilnahme am Spiel (Gewinn oder Verlust) Verschwiegenheit zu bewahren (Spielgeheimnis). Werden Organen von Behörden bei ihrer dienstlichen Tätigkeit Tatsachen bekannt, die dem Spielgeheimnis unterliegen, so haben sie das Spielgeheimnis als Amtsgeheimnis zu wahren, von dem sie nur in den Fällen des Abs. 2 entbunden werden dürfen.
-(2) Die Verpflichtung zur Wahrung des Spielgeheimnisses besteht nicht
+(1) Die Bewilligungsinhaberin, Geschäftsleiterinnen, Geschäftsleiter, Beschäftigte sowie Vertragspartnerinnen und Vertragspartner haben über die Spielerinnen und Spieler und deren Teilnahme am Spiel (Gewinn oder Verlust) Verschwiegenheit zu bewahren (Spielgeheimnis). Werden Organen von Behörden bei ihrer dienstlichen Tätigkeit Tatsachen bekannt, die dem Spielgeheimnis unterliegen, so sind sie, mit Ausnahme der in Abs. 2 genannten Fälle, zur Geheimhaltung dieser Tatsachen verpflichtet, sofern dies zur Wahrung überwiegender berechtigter Interessen der Spielerinnen und Spieler erforderlich ist.
+(2) Die Verpflichtung zur Geheimhaltung des Spielgeheimnisses besteht nicht
 - 1. in Verfahren vor Zivilgerichten und in Zusammenhang mit einem Strafverfahren gemäß der Strafprozessordnung;
 - 2. gegenüber Verlassenschaftsabhandlungs- und Pflegschaftsgerichten;
 - 3. gegenüber Abgaben- und Finanzstrafbehörden für Zwecke von Abgabenverfahren und verwaltungsbehördlichen Finanzstrafverfahren;
@@ -827,7 +827,7 @@ Juristische Personen sind wegen Übertretungen nach Abs. 1 Z 24 auch dann verant
 - 3. Veranstaltungen mit historischem oder traditionellem Charakter.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40027169","since":"2024-11-15","amended_by":"LGBl. Nr. 78/2024"} -->
+<!-- {"label":"§ 26","id":"LBG40028399","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **XI. Abschnitt**
 **§ 26**
@@ -861,6 +861,7 @@ Juristische Personen sind wegen Übertretungen nach Abs. 1 Z 24 auch dann verant
 (17) § 8o Abs. 2 Z 1, Abs. 4a und 6, § 8q Abs. 3, § 8r Abs. 1a und 11, § 8s Abs. 3, 6a, 11 und 12, § 29 Abs. 1 Z 1 und Abs. 2 Z 4 und 5 in der Fassung des Gesetzes LGBl. Nr. 84/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (18) § 8b Abs. 6 in der Fassung der Z 1 des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft; § 8b Abs. 6 in der Fassung der Z 2 des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2022 in Kraft.
 (19) § 8j Abs. 4 und 7 sowie § 26 Abs. 10 und 11 in der Fassung des Gesetzes LGBl. Nr. 78/2024 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 8j Abs. 5.
+(20) § 8u Abs. 1 und 2 in der Fassung des Gesetzes LGBl. Nr. 58/2025 tritt mit 1. September 2025 in Kraft.
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG40021197","since":"2019-08-03","amended_by":"LGBl. Nr. 56/2019"} -->

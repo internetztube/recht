@@ -85,7 +85,7 @@ language_status: "official"
 (6) Das Dienstabzeichen und der Dienstausweis (sofern vorhanden) sind der Behörde zurückzugeben, sobald die Funktion beendet ist. Auf einem allenfalls bestehenden Berechtigungsausweis ist der Vermerk der Bestätigung als Aufsichtsorgan zu löschen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40025681","since":"2023-06-01"} -->
+<!-- {"label":"§ 7","id":"LBG40028478","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 7**
 **Befugnisse von Aufsichtsorganen**
@@ -98,7 +98,7 @@ language_status: "official"
 - 1. Beschlagnahme von Gegenständen gemäß § 39 Abs. 2 VStG
 - 2. Ausstellung von Organstrafverfügungen gemäß § 50 VStG nach Ermächtigung durch die Verwaltungsstrafbehörde.
 (4) Aufsichtsorgane sind bei Ausübung ihrer Aufsichtstätigkeit an die Weisungen jener Behörden gebunden, für die sie jeweils tätig sind.
-(5) Aufsichtsorgane unterliegen der Amtsverschwiegenheit nach Art. 20 Abs. 3 B-VG.
+(5) Aufsichtsorgane sind zur Geheimhaltung über alle ihnen ausschließlich im Rahmen ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet, soweit und solange deren Geheimhaltung aus den in Art. 22a Abs. 2 B-VG genannten Gründen erforderlich ist.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG40025682","since":"2023-06-01"} -->
@@ -214,11 +214,12 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2 200 Euro zu 
 Soweit in diesem Gesetz auf Bestimmungen anderer Landesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40025692","since":"2023-06-01"} -->
+<!-- {"label":"§ 18","id":"LBG40028479","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 18**
 **Inkrafttreten**
-Dieses Gesetz tritt mit dem der Kundmachung folgenden Monatsersten in Kraft.
+(1) Dieses Gesetz tritt mit dem der Kundmachung folgenden Monatsersten in Kraft.
+(2) § 7 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 58/2025 tritt mit 1. September 2025 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"LBG40025693","since":"2023-06-01"} -->

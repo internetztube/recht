@@ -115,11 +115,11 @@ Bis zur Erreichung der Klimaneutralität kommt dem Ziel der Sicherung der Energi
 Die Landesregierung hat für Zwecke der Raumplanung den Zustand des Raumes und seine bisherige und voraussichtlich zukünftige Entwicklung durch Untersuchung der naturgegebenen, wirtschaftlichen, sozialen und kulturellen Voraussetzungen zu erforschen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40021118","since":"2019-08-01"} -->
+<!-- {"label":"§ 9","id":"LBG40028371","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 9**
 **Auskunftspflicht**
-Die Gemeinden und andere Planungsträger, insbesondere Elektrizitäts-, Verkehrs- und Versorgungsgesellschaften sind verpflichtet, der Landesregierung über alle Umstände Auskunft zu geben, die für die Landesplanung von Bedeutung sind oder werden können, soweit dadurch nicht Geschäfts- oder Betriebsgeheimnisse verletzt werden.
+Die Gemeinden und andere Planungsträger, insbesondere Elektrizitäts-, Verkehrs- und Versorgungsgesellschaften sind verpflichtet, der Landesregierung über alle Umstände Auskunft zu geben, die für die Landesplanung von Bedeutung sind oder werden können, wobei Auskünfte über Informationen, deren Geheimhaltung zur Wahrung überwiegender berechtigter Interessen, insbesondere zur Wahrung von Berufs-, Geschäfts oder Betriebsgeheimnissen erforderlich ist, nicht zu erteilen sind.
 
 ## § 10
 <!-- {"label":"§ 10","id":"LBG40023582","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->

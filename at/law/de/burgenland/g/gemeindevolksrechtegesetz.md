@@ -220,14 +220,15 @@ Die Verordnung über die Anordnung der Volksbefragung und eine Information über
 (3) Vom ersten Tag der Auflegung an dürfen Änderungen in den Stimmlisten nur mehr auf Grund des Berichtigungsverfahrens oder einer Entscheidung des Landesverwaltungsgerichtes (§§ 17 ff) vorgenommen werden. Ausgenommen hievon ist die Behebung von offenbar ausschließlich auf technisch mangelhaftem Betrieb einer automationsunterstützten Datenverarbeitungsanlage beruhenden Unrichtigkeiten in den Eintragungen von Stimmberechtigten, die Behebung von Formgebrechen und die Berichtigung von Schreibfehlern und dergleichen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40025207","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
+<!-- {"label":"§ 17","id":"LBG40028400","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 17**
 **Berichtigungsverfahren**
 (1) Innerhalb der Einsichtsfrist (§ 16 Abs. 1) kann jede Person, die die österreichische Staatsbürgerschaft besitzt und jeder Angehörige eines anderen Mitgliedstaates der Europäischen Union, der entweder in der Stimmliste eingetragen ist oder für sich das Stimmrecht im Abstimmungsgebiet in Anspruch nimmt, unter Angabe seines Namens und der Wohnadresse gegen die Stimmliste wegen Aufnahme vermeintlich Nichtstimmberechtigter oder wegen Nichtaufnahme vermeintlich Stimmberechtigter mündlich durch persönliches Erscheinen oder schriftlich einen Antrag auf Berichtigung der Stimmliste einbringen.
 (2) Berichtigungsanträge gegen die Stimmlisten sind, falls sie schriftlich eingebracht werden, für jeden Einzelfall gesondert einzubringen. Berichtigungsanträge müssen beim Gemeindeamt (Magistrat) vor Ablauf der Einsichtsfrist eingebracht werden oder einlangen.
 (3) Hat der Berichtigungsantrag das Aufnahmebegehren eines vermeintlich Stimmberechtigten zum Gegenstand, sind auch die zur Begründung notwendigen Belege, insbesondere ein vom vermeintlich Stimmberechtigten ausgefülltes Wähleranlageblatt (Muster Anlage 1 des Burgenländischen Wählerevidenz-Gesetzes, LGBl. Nr. 5/1996, in der jeweils geltenden Fassung) anzuschließen. Wird im Berichtigungsantrag die Streichung eines vermeintlich Nichtstimmberechtigten begehrt, ist der Grund hierfür anzugeben. Alle Berichtigungsanträge, auch mangelhaft belegte, sind von der Gemeinde entgegenzunehmen und weiterzuleiten.
-(4) Die Gemeinde hat die Personen, gegen deren Aufnahme in die Stimmliste ein Berichtigungsantrag eingebracht wurde, hievon spätestens am Tage nach dem Einlangen des Berichtigungsantrages unter gleichzeitiger Bekanntgabe der Gründe nachweislich zu verständigen. Den Betroffenen steht es frei, mündlich oder schriftlich Einwendungen an die Gemeindewahlbehörde (Stadtwahlbehörde) zu erheben. Einwendungen können nur berücksichtigt werden, wenn sie binnen vier Tagen nach Zustellung der Verständigung beim Gemeindeamt (Magistrat) einlangen oder vorgebracht werden. Die Namen der Antragsteller unterliegen dem Amtsgeheimnis.
+(4) Die Gemeinde hat die Personen, gegen deren Aufnahme in die Stimmliste ein Berichtigungsantrag eingebracht wurde, hievon spätestens am Tage nach dem Einlangen des Berichtigungsantrages unter gleichzeitiger Bekanntgabe der Gründe nachweislich zu verständigen. Den Betroffenen steht es frei, mündlich oder schriftlich Einwendungen an die Gemeindewahlbehörde (Stadtwahlbehörde) zu erheben. Einwendungen können nur berücksichtigt werden, wenn sie binnen vier Tagen nach Zustellung der Verständigung beim Gemeindeamt (Magistrat) einlangen oder vorgebracht werden.
+(5) Die Namen der Antragsteller unterliegen der Verpflichtung zur Geheimhaltung, soweit und solange deren Geheimhaltung im überwiegenden berechtigten Interesse der Antragsteller erforderlich ist.
 
 ## § 18
 <!-- {"label":"§ 18","id":"LBG40027786","since":"2025-02-19","amended_by":"LGBl. Nr. 10/2025"} -->
@@ -809,11 +810,11 @@ Geltung.
 (3) Petitionen können sowohl in Angelegenheiten des eigenen sowie des übertragenen Wirkungsbereiches eingebracht werden. Petitionsgegenstände dürfen keine Individualakte, Bescheid- oder Beschwerdeverfahren betreffen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"LBG12003230","since":"1988-10-12"} -->
+<!-- {"label":"§ 63","id":"LBG40028401","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 63**
 **Beschwerderecht**
-Jedermann hat das Recht, bei den Organen der Gemeinde in Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde Beschwerden zu erheben. Die beim Gemeindeamt (Magistrat) einzubringenden Beschwerden sind umgehend aufzuklären, soweit die Amtsverschwiegenheit oder andere gesetzliche Bestimmungen dem nicht entgegenstehen.
+Jedermann hat das Recht, bei den Organen der Gemeinde in Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde Beschwerden zu erheben. Die beim Gemeindeamt (Magistrat) einzubringenden Beschwerden sind umgehend aufzuklären, soweit die Geheimhaltungspflichten oder andere gesetzliche Bestimmungen dem nicht entgegenstehen.
 
 ## § 64
 <!-- {"label":"§ 64","id":"LBG12003231","since":"1988-10-12"} -->
@@ -860,7 +861,7 @@ Für die in den §§ 8 Abs. 3 lit. b und c, 49 Abs. 1 lit. a und b, 50 Abs. 2 li
 (3) Bei Übertretungen nach Abs. 1 lit. e können die betreffenden Stimmzettel für verfallen erklärt werden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"LBG40027799","since":"2025-02-19","amended_by":"LGBl. Nr. 10/2025"} -->
+<!-- {"label":"§ 68","id":"LBG40028402","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 68**
 **Inkrafttreten, Außerkrafttreten**
@@ -869,6 +870,7 @@ Für die in den §§ 8 Abs. 3 lit. b und c, 49 Abs. 1 lit. a und b, 50 Abs. 2 li
 (3) § 4a in der Fassung des Gesetzes LGBl. Nr. 40/2018 tritt mit 25. Mai 2018 in Kraft.
 (4) § 10 Abs. 1 und 5, § 12 Abs. 1, §§ 12a, 16 Abs. 1 und 3, §§ 17, 18, 18a und 19, die Überschrift zu § 20, § 20 Abs. 1, § 21 Abs. 2 bis 5, § 23 Abs. 4, § 28 Abs. 5, § 30 Abs. 3, 6 und 9, § 35 Abs. 2a und 6, § 36 Abs. 1 und 2, § 39 Abs. 2, § 53 Abs. 1 und 5, § 55 Abs. 1, §§ 55a, 58, 62 Abs. 1 und 3, § 65a sowie die Anlagen 1 bis 7 in der Fassung des Gesetzes LGBl. Nr. 104/2022 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (5) § 4 Abs. 2, § 10 Abs. 5, § 11 Abs. 3, § 11a Abs. 4, § 16 Abs. 1 und 2, § 18 Abs. 1, § 23 Abs. 1 und 4, § 24 Abs. 4, § 27 Abs. 2 und 4, § 28 Abs. 3, § 29 Abs. 1, 3 und 4, § 30 Abs. 4 und 8, § 35 Abs. 1 und 4, § 36 Abs. 1, § 37 Abs. 3, § 53 Abs. 5, § 54 Abs. 4, § 54a Abs. 5, § 55 Abs. 1, § 65a sowie die Anlagen 2, 4 und 6 in der Fassung des Gesetzes LGBl. Nr. 10/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(6) § 17 Abs. 4 und 5 sowie § 63 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40025228","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->

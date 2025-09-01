@@ -93,13 +93,13 @@ Im Sinne dieses Gesetzes bedeuten:
 (2) Das Landesarchiv hat seine Aufgaben nach dem Stand der Wissenschaft zu besorgen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40023168","since":"2020-12-19"} -->
+<!-- {"label":"§ 5","id":"LBG40028472","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **3. Abschnitt**
 **Archivierung**
 **§ 5**
 **Anbietungspflicht**
-(1) Die in § 3 Z 4 lit. a bis d genannten Stellen haben sämtliche Unterlagen, die sie zur Erfüllung ihrer laufenden Aufgaben nicht mehr benötigen, nach Ablauf einer durch Organisationsvorschriften festgelegten Frist oder spätestens nach 30 Jahren dem Landesarchiv zur Übernahme anzubieten. Für digitale Unterlagen gilt eine Frist von zehn Jahren. Sind die Unterlagen aktenmäßig zusammengefasst, ist das Datum des jüngsten Schriftstücks für die Berechnung der Frist maßgeblich. In gleicher Weise können Dienststellen des Bundes sowie andere Personen ihre Unterlagen zur Übernahme anbieten.
+(1) Die in § 3 Z 4 lit. a bis d genannten Stellen haben sämtliche Unterlagen, die sie zur Erfüllung ihrer laufenden Aufgaben nicht mehr benötigen, nach Ablauf einer durch Organisationsvorschriften festgelegten Frist oder spätestens nach 20 Jahren dem Landesarchiv zur Übernahme anzubieten. Bestehen im Zeitpunkt der Anbietung der Unterlagen weiterhin schutzwürdige Interessen an ihrer Geheimhaltung nach Art. 22a Abs. 2 zweiter Satz B-VG, so ist darauf und auf den voraussichtlichen Zeitpunkt des Wegfalls dieser schutzwürdigen Interessen gesondert hinzuweisen. Sind die Unterlagen aktenmäßig zusammengefasst, ist das Datum des jüngsten Schriftstücks für die Berechnung der Frist maßgeblich. In gleicher Weise können Dienststellen des Bundes sowie andere Personen ihre Unterlagen zur Übernahme anbieten.
 (2) Abs. 1 gilt auch für die in § 3 Z 4 lit. e bis h genannten Stellen, soweit diese nicht ein eigenes Archiv führen und damit eine fachgemäße Verwahrung von Archivgut sicherstellen.
 (3) Endet die Funktion als Mitglied der Landesregierung, als Präsidentin oder Präsident des Landtags oder als Direktorin oder Direktor des Landes-Rechnungshofs, sind die bei ihnen angefallenen Unterlagen nach einer Bewertung der Archivwürdigkeit dem Landesarchiv zur Übernahme anzubieten.
 (4) Die verpflichtende Anbietung zur Übernahme gemäß Abs. 1 bis 3 besteht auch für Unterlagen, die personenbezogene Daten enthalten, die gemäß den Bestimmungen der DSGVO oder anderer Rechtsvorschriften zu löschen wären. Die Verpflichtung zur Löschung solcher Daten gilt nicht, soweit die Verarbeitung für im öffentlichen Interesse liegende Archivzwecke, wissenschaftliche oder historische Forschungszwecke oder für statistische Zwecke erforderlich ist und eine Löschung dieser Daten voraussichtlich die Verwirklichung der Ziele der Verarbeitung dieser Daten unmöglich macht oder ernsthaft beeinträchtigt.
@@ -175,37 +175,44 @@ ergeben. Die Beurteilung erfolgt im Einvernehmen mit der anbietenden Stelle.
 (2) Über die Versagung der Beifügung einer Gegendarstellung ist auf Antrag bescheidmäßig zu entscheiden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40023176","since":"2020-12-19"} -->
+<!-- {"label":"§ 13","id":"LBG40028473","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **4. Abschnitt**
 **Zugang und Nutzung des Archivguts**
 **§ 13**
 **Schutzfristen**
-(1) Archivgut unterliegt einer Schutzfrist von 30 Jahren, soweit nicht gesetzlich anderes bestimmt ist oder das Archivgut bereits im Zeitpunkt seiner Entstehung zur Veröffentlichung bestimmt oder vor seiner Übergabe bereits öffentlich zugänglich war.
+(1) Archivgut unterliegt einer Schutzfrist von 20 Jahren, soweit nicht gesetzlich anderes bestimmt ist oder das Archivgut bereits im Zeitpunkt seiner Entstehung zur Veröffentlichung bestimmt oder vor seiner Übergabe bereits öffentlich zugänglich war.
 (2) Der Lauf der Schutzfrist beginnt mit dem Datum der letzten inhaltlichen Bearbeitung der Unterlagen. Sind die Unterlagen aktenmäßig zusammengefasst, ist das Datum des jüngsten Schriftstücks für die Berechnung der Frist maßgeblich.
 (3) Abweichend von Abs. 2 beginnt der Lauf der Schutzfrist betreffend Archivgut gemäß § 5 Abs. 3 mit dem Ausscheiden der jeweiligen Funktionsträgerin oder des jeweiligen Funktionsträgers aus ihrer oder seiner Funktion.
 (4) Archivgut, das besondere Kategorien von personenbezogenen Daten im Sinne des Art. 9 Abs. 1 DSGVO oder personenbezogene Daten über strafrechtliche Verurteilungen und Straftaten oder personenbezogene Daten für Zwecke der Sicherheitspolizei einschließlich des polizeilichen Staatsschutzes, des militärischen Eigenschutzes, der Aufklärung und Verfolgung von Straftaten, der Strafvollstreckung und des Maßnahmenvollzugs enthält, unterliegt einer verlängerten Schutzfrist, die erst mit dem Tod der betroffenen Person endet, es sei denn, die betroffene Person hat in eine Einsichtnahme schon zu Lebzeiten ausdrücklich eingewilligt. Ist der Todestag nicht oder nur mit unverhältnismäßig hohem Aufwand feststellbar, endet die Schutzfrist 110 Jahre nach der Geburt der betreffenden Person.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40023177","since":"2020-12-19"} -->
+<!-- {"label":"§ 14","id":"LBG40028474","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 14**
 **Nutzung des Archivguts**
 (1) Nach Ablauf der Schutzfrist steht das Archivgut der Öffentlichkeit nach Maßgabe dieses Gesetzes und der Benutzungsordnung (§ 16) zur Verfügung.
 (2) Die Nutzung von Archivgut für amtliche Zwecke und die Nutzung durch die anbietende Stelle ist auch innerhalb der Schutzfrist zulässig.
-(3) Vor Ablauf der Schutzfrist kann die Nutzung von Archivgut für wissenschaftliche Zwecke und aus besonders berücksichtigungswürdigen Gründen einer Person auf Antrag bewilligt werden, wenn keine gesetzlichen oder unionsrechtlichen Bestimmungen und keine überwiegenden schutzwürdigen Interessen des Landes, des Bundes oder Privater entgegenstehen. Die Bewilligung der Behörde setzt das Einvernehmen mit der anbietenden Stelle oder mit der anbietenden Funktionsträgerin oder dem anbietenden Funktionsträger gemäß § 5 Abs. 3 voraus. Die Bewilligung kann unter Auflagen und Bedingungen erteilt werden, die zur Sicherstellung der schutzwürdigen Interessen des Landes, des Bundes oder Privater erforderlich sind.
+(3) Vor Ablauf der Schutzfrist kann die Nutzung von Archivgut für wissenschaftliche Zwecke und aus besonders berücksichtigungswürdigen Gründen einer Person auf Antrag bewilligt werden, sofern nicht einer oder mehrere der in § 15 Abs. 1 genannten Gründe einer Gewährung des Zugangs entgegenstehen. Die Bewilligung der Behörde setzt das Einvernehmen mit der anbietenden Funktionsträgerin oder dem anbietenden Funktionsträger gemäß § 5 Abs. 3 voraus. Die Bewilligung kann unter Auflagen und Bedingungen erteilt werden, die zur Wahrung überwiegender berechtigter Interessen des Landes, des Bundes oder Dritter erforderlich sind.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40023178","since":"2020-12-19"} -->
+<!-- {"label":"§ 15","id":"LBG40028475","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 15**
 **Nutzungsbeschränkungen**
 (1) Die Nutzung des Archivguts ist zu versagen:
-- 1. vor Ablauf der Schutzfrist, sofern nicht § 14 Abs. 2 anwendbar ist oder eine Bewilligung nach § 14 Abs. 3 vorliegt,
-- 2. wegen entgegenstehender gesetzlicher oder unionsrechtlicher Bestimmungen, schutzwürdiger Interessen des Landes oder Dritter oder privatrechtlicher Vereinbarungen betreffend übernommenes Archivgut,
-- 3. wegen Gefährdung des Archivguts in konservatorischer Hinsicht,
-- 4. wegen Verursachung eines unverhältnismäßigen Verwaltungsaufwands oder Erschwerung der Aufgaben des Landesarchivs in einem unvertretbaren Maß,
-- 5. wenn der Benutzungszweck anderweitig, insbesondere durch Einsichtnahme in Druckwerke oder Reproduktionen erreicht werden kann.
+- 1. vor Ablauf der Schutzfrist, sofern nicht § 14 Abs. 2 anwendbar ist oder eine Bewilligung nach § 14 Abs. 3 vorliegt;
+- 2. sofern die Geheimhaltung des betreffenden Archivguts
+  - a) aus zwingenden integrations- oder außenpolitischen Gründen,
+  - b) im Interesse der nationalen Sicherheit, der umfassenden Landesverteidigung oder der Aufrechterhaltung der öffentlichen Ordnung und Sicherheit,
+  - c) zur Vorbereitung einer Entscheidung,
+  - d) zur Abwehr eines erheblichen wirtschaftlichen oder finanziellen Schadens einer Gebietskörperschaft oder eines sonstigen Selbstverwaltungskörpers,
+  - e) zur Wahrung überwiegender berechtigter Interessen des Landes oder eines anderen,
+erforderlich ist;
+- 3. wegen entgegenstehender gesetzlicher, unionsrechtlicher Bestimmungen oder privatrechtlicher Vereinbarungen betreffend übernommenes Archivgut;
+- 4. wegen Gefährdung des Archivguts in konservatorischer Hinsicht;
+- 5. wegen Verursachung eines unverhältnismäßigen Verwaltungsaufwands oder Erschwerung der Aufgaben des Landesarchivs in einem unvertretbaren Maß;
+- 6. wenn der Benutzungszweck anderweitig, insbesondere durch Einsichtnahme in Druckwerke oder Reproduktionen erreicht werden kann.
 (2) Hat eine Person wiederholt oder schwerwiegend gegen dieses Gesetz oder die Benutzungsordnung verstoßen, kann ihr die Nutzung des Archivguts versagt werden.
 (3) Über die gänzliche oder teilweise Versagung der Nutzung von Archivgut ist auf Antrag mit Bescheid zu entscheiden.
 
@@ -255,21 +262,22 @@ Behörde im Sinne dieses Gesetzes ist, soweit darin nicht anderes bestimmt ist:
 - 2. die Bürgermeisterin oder der Bürgermeister bzw. die Verbandsobfrau oder der Verbandsobmann des jeweiligen Gemeindeverbands, soweit die behördlichen Aufgaben Kommunalarchivgut betreffen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40023183","since":"2020-12-19"} -->
+<!-- {"label":"§ 20","id":"LBG40028476","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 20**
 **Verweise**
 (1) Verweise in diesem Gesetz auf Bundesgesetze sind als Verweise auf folgende Fassung zu verstehen:
 - 1. Bundesarchivgesetz, BGBl. I Nr. 162/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018,
-- 2. Denkmalschutzgesetz - DMSG, BGBl. Nr. 533/1923, in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2013.
+- 2. Denkmalschutzgesetz - DMSG, BGBl. Nr. 533/1923, in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2024.
 (2) Verweise in diesem Gesetz auf Vorschriften der Europäischen Union sind als Verweise auf folgende Fassung zu verstehen:
 Verordnung (EU) Nr. 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72.
 (3) Soweit in diesem Gesetz auf andere burgenländische Landesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Landesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40023184","since":"2020-12-19"} -->
+<!-- {"label":"§ 21","id":"LBG40028477","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 21**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Die Bestimmungen dieses Gesetzes gelten sinngemäß auch für Archivgut, das vor dem Inkrafttreten dieses Gesetzes angefallen ist.
+(3) § 5 Abs. 1, § 13 Abs. 1, § 14 Abs. 3, § 15 Abs. 1 und § 20 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft.

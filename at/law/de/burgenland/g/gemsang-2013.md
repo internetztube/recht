@@ -20,18 +20,18 @@ language_status: "official"
 Die Gemeinden haben für den Aufbau und die Organisation des Gemeindesanitätsdienstes zu sorgen. Der Gemeindesanitätsdienst ist nach Maßgabe der Bestimmungen des § 2 so aufzubauen, dass die Gemeinden die ihnen auf dem Gebiet des öffentlichen Gesundheitswesens nach Maßgabe bundes- oder landesgesetzlicher Vorschriften im eigenen oder übertragenen Wirkungsbereich obliegenden Aufgaben erfüllen können.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40014751","since":"2014-01-01"} -->
+<!-- {"label":"§ 2","id":"LBG40028494","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 2**
 **Gemeindeärztinnen und Gemeindeärzte**
-(1) Die Gemeinde hat dafür zu sorgen, dass ihr zur Besorgung ihrer im § 1 angeführten Aufgaben sowie für vergleichbare Aufgaben, die sie als Träger von Privatrechten besorgt, eine Ärztin oder ein Arzt für Allgemeinmedizin zur Verfügung steht, die oder der in die Liste gemäß § 27 des Ärztegesetzes 1998, BGBl. I Nr. 169/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013, eingetragen und zur selbständigen Berufsausübung berechtigt ist und von der oder dem auf Grund ihres oder seines Berufssitzes oder Wohnsitzes angenommen werden kann, dass sie oder er diese Aufgaben auch erfüllen kann. Diese führen die Funktionsbezeichnung „Gemeindeärztin“ oder „Gemeindearzt“.
+(1) Die Gemeinde hat dafür zu sorgen, dass ihr zur Besorgung ihrer im § 1 angeführten Aufgaben sowie für vergleichbare Aufgaben, die sie als Träger von Privatrechten besorgt, eine Ärztin oder ein Arzt für Allgemeinmedizin zur Verfügung steht, die oder der in die Liste gemäß § 27 des Ärztegesetzes 1998, BGBl. I Nr. 169/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2024, eingetragen und zur selbständigen Berufsausübung berechtigt ist und von der oder dem auf Grund ihres oder seines Berufssitzes oder Wohnsitzes angenommen werden kann, dass sie oder er diese Aufgaben auch erfüllen kann. Diese führen die Funktionsbezeichnung „Gemeindeärztin“ oder „Gemeindearzt“.
 (2) Die Gemeinde kann zur Erfüllung der Verpflichtung nach Abs. 1 eigene Bedienstete heranziehen oder Verträge mit mehreren Ärztinnen oder Ärzten oder einen Vertrag hinsichtlich aller zu besorgenden Aufgaben mit einer Ärztin oder einem Arzt abschließen. Zum Zwecke des Abschlusses derartiger Verträge können auch Gemeindeverbände nach dem Burgenländischen Gemeindeverbandsgesetz gebildet werden.
 (3) Die Verträge gemäß Abs. 2 sind schriftlich abzufassen, der Ärztekammer für Burgenland bekannt zu geben und haben jedenfalls zu enthalten:
 - 1. die Aufgaben, zu deren Erfüllung sich die Gemeindeärztin oder der Gemeindearzt verpflichtet,
-- 2. Hinweise auf die Amtsverschwiegenheit und Befangenheit,
+- 2. Hinweise auf die Geheimhaltungspflichten und Befangenheit,
 - 3. Regelungen über die Art und die Grundlage für die Ermittlung des Entgelts, das für die erfüllten Aufgaben gebührt,
 - 4. die Gründe für die Auflösung des Vertrags.
-(4) Die Gemeindeärztin oder der Gemeindearzt ist vor Aufnahme der Tätigkeit von der Bürgermeisterin oder vom Bürgermeister (Obfrau oder Obmann des Gemeindeverbands) anzugeloben; die erfolgte Angelobung ist schriftlich festzuhalten. Die Verpflichtung zur Amtsverschwiegenheit nach Art. 20 Abs. 3 B-VG besteht auch nach Auflösung des Vertrags.
+(4) Die Gemeindeärztin oder der Gemeindearzt ist vor Aufnahme der Tätigkeit von der Bürgermeisterin oder vom Bürgermeister (Obfrau oder Obmann des Gemeindeverbands) anzugeloben; die erfolgte Angelobung ist schriftlich festzuhalten. Die Verpflichtung zur Geheimhaltung über alle ihnen ausschließlich im Rahmen ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen, soweit und solange deren Geheimhaltung aus den in Art. 22a Abs. 2 B-VG genannten Gründen erforderlich ist, besteht auch nach Auflösung des Vertrags.
 (5) Gemeindeärztinnen und Gemeindeärzte sowie deren Vertreterinnen und Vertreter stehen im öffentlichen Sanitätsdienst.
 (6) Die Abs. 3 bis 5 sind auf die Vertreterinnen und Vertreter von Gemeindeärztinnen und Gemeindeärzten sinngemäß anzuwenden.
 
@@ -68,8 +68,9 @@ Verordnungen auf Grund dieses Gesetzes dürfen auch rückwirkend, frühestens je
 Soweit in diesem Gesetz auf andere Landesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Landesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40014755","since":"2014-01-01"} -->
+<!-- {"label":"§ 6","id":"LBG40028495","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 6**
 **Inkrafttreten, Außerkrafttreten**
-Dieses Gesetz tritt mit 1. Jänner 2014 in Kraft. Gleichzeitig tritt das Gemeindesanitätsgesetz 1971, LGBl. Nr. 14/1972, in der Fassung des Gesetzes LGBl. Nr. 76/2009, vorbehaltlich der Übergangsbestimmungen in § 4 dieses Gesetzes, außer Kraft.
+(1) Dieses Gesetz tritt mit 1. Jänner 2014 in Kraft. Gleichzeitig tritt das Gemeindesanitätsgesetz 1971, LGBl. Nr. 14/1972, in der Fassung des Gesetzes LGBl. Nr. 76/2009, vorbehaltlich der Übergangsbestimmungen in § 4 dieses Gesetzes, außer Kraft.
+(2) § 2 Abs. 1, 3 und 4 in der Fassung des Gesetzes LGBl. Nr. 58/2025 tritt mit 1. September 2025 in Kraft.
