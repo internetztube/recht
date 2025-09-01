@@ -73,7 +73,7 @@ language_status: "official"
 Die im Fünften Teil der Anlage 1 enthaltenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 36/2012, bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40271472","since":"2025-08-06","amended_by":"BGBl. II Nr. 178/2025"} -->
+<!-- {"label":"Anl. 1","id":"NOR40271471","since":"2025-09-01","amended_by":"BGBl. II Nr. 178/2025"} -->
 
 **Anlage 1**
 **LEHRPLAN DER MITTELSCHULE**
@@ -695,6 +695,7 @@ Erstsprachenunterricht: Für Schülerinnen und Schüler mit einer anderen Erstsp
 | Polnisch |
 | Türkisch |
 | Romanes |
+| Österreichische Gebärdensprache | 6-12 |
 | Erstsprachenunterricht | 2-6 | 2-6 | 2-6 | 2-6 | 8-24 |
 | Schwerpunkt Mathematik und Naturwissenschaften |
 | Informatik | 2-8 |
@@ -721,7 +722,8 @@ i) Bemerkungen zu den Stundentafeln:
 - 1) Unterrichtsgegenstände mit weniger als 2 Wochenstunden können in größeren Einheiten geblockt geführt werden.
 - 2) Für Schülerinnen und Schüler, die die allgemeine Schulpflicht in der 2. oder 3. Klasse vollenden, kann in der 1. und 2. Klasse bzw. in der 2. Klasse ein bestimmtes Angebot an zusätzlichen Freigegenständen vorgesehen werden (zB Ernährung und Haushalt, Bildungs- und Berufsorientierung).
 - 3) Für ordentliche Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch kann zusätzlich zum Förderunterrichtsangebot ein besonderer Förderunterricht im Ausmaß von bis zu sechs Wochenstunden angeboten werden. Dieser Förderunterricht hat sich am Lehrplanzusatz Deutsch als Zweitsprache für ordentliche Schülerinnen und Schüler zu orientieren und kann sowohl parallel zum Unterricht in den Pflichtgegenständen als auch mit diesem gemeinsam geführt werden. Bei Bedarf ist eine ganzjährige Führung dieses Förderunterrichts zulässig. Sofern dieser Unterricht mehr als zwei Wochenstunden umfasst, kann für die teilnehmenden Schülerinnen und Schüler die Gesamtwochenstundenanzahl der Pflichtgegenstände um bis zu drei Wochenstunden gekürzt werden.
-**3. Stundentafel der Deutschförderklassen**
+**3. Stundentafel der Deutschförderklassen einschließlich der Orientierungsklasse**
+a) Stundentafel der Deutschförderklassen
 Pflichtgegenstände und verbindliche Übungen
 | Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester |
 | Deutsch der Deutschförderklasse | 20 |
@@ -734,6 +736,13 @@ _____________________________
 1 Wie Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen der Stundentafeln der Mittelschule entsprechend dem jeweiligen Schwerpunkt; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
 2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
 3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe des jeweiligen Schwerpunkts gemäß der Stundentafel der Mittelschule.
+b) Stundentafel für den Orientierungsunterricht in der Deutschförderklasse (Orientierungsklasse)1
+| Pflichtgegenstand | Wochenstunden pro Semester |
+| Orientierungsunterricht | x2 |
+| Gesamtwochenstundenzahl | x3 |
+1 Diese Stundentafel findet nur Anwendung, wenn eine Orientierungsklasse gesondert geführt wird; andernfalls gelten die Lehrplanbestimmungen für Deutschförderklassen (einschließlich der Stundentafeln), wobei an die Stelle von „Deutsch in der Deutschförderklasse“ „Orientierungsunterricht“ tritt.
+2 Die Anzahl der Wochenstunden des Orientierungsunterrichts entspricht der Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe des jeweiligen Schwerpunkts gemäß der Stundentafel.
 **SIEBENTER TEIL**
 **LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 **(Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)**
@@ -1538,12 +1547,12 @@ Die Schülerinnen und Schüler können natürliche Zahlen sowie nichtnegative De
   - – Erweitern und Kürzen von Brüchen, insbesondere mithilfe von Visualisierungen;
   - – Deuten von Brüchen als Quotienten;
   - – Wechseln zwischen Bruch- und Dezimaldarstellung in einfachen Fällen (zB 0,6
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img1is.png
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img2is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img2is.png
     ; 1,25
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img3is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img3is.png
     ;
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img4is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img4is.png
     ;
   - – Vergleichen und Ordnen natürlicher Zahlen sowie nichtnegativer Dezimal- und Bruchzahlen;
   - – Lesen und allenfalls Schreiben römischer Zahldarstellungen; Erkennen der Vorteile des dezimalen Stellenwertsystems im Vergleich zur römischen Zahldarstellung.
@@ -1551,11 +1560,11 @@ Die Schülerinnen und Schüler können Rechenoperationen mit natürlichen Zahlen
   - – schriftliches Durchführen der vier Grundrechenoperationen mit natürlichen Zahlen und nichtnegativen Dezimalzahlen, in einfachen Fällen auch im Kopf;
   - – Beschreiben der Algorithmen für die Grundrechenoperationen10 anhand konkreter Beispiele; allenfalls Begründen der Algorithmen anhand konkreter Beispiele mithilfe von Rechenregeln und Eigenschaften des dezimalen Stellenwertsystems;
   - – Runden von Zahlen, Abschätzen von Rechenergebnissen, Ermitteln von Schranken (zB
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img5is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img5is.png
     ist größer als
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img6is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img6is.png
     und kleiner als
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img7is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img7is.png
     );
   - – Erkennen, wie sich Änderungen eines Operanden (Summand, Faktor, ...) auf das Ergebnis auswirken; Nutzen dieser Einsichten;
   - – Veranschaulichen der Rechenoperationen, zB mittels Zahlenstrahl, Strecken, Rechtecken, Punktmuster;
@@ -1632,10 +1641,10 @@ Die Schülerinnen und Schüler können mit Vielfachen und Teilern natürlicher Z
 Die Schülerinnen und Schüler können nichtnegative Dezimal- und Bruchzahlen sowie ganze Zahlen interpretieren, darstellen und vergleichen.
   - – Wiederholen und Festigen: Deuten, Erweitern und Kürzen von Brüchen; Darstellen am Zahlenstrahl, Vergleichen und Ordnen nichtnegativer Dezimal- und Bruchzahlen;
   - – Wechseln zwischen Bruch- und Dezimaldarstellung auch bei Zahlen mit einfacher periodischer Dezimaldarstellung (zB
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img8is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img8is.png
     ;
   - – Wechseln zwischen Bruch- und Dezimaldarstellung und Prozentdarstellung (zB
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img9is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img9is.png
     );
   - – Deuten von Brüchen als relative Anteile und relative Häufigkeiten;
   - – Darstellen ganzer Zahlen als Punkte auf der Zahlengeraden; Interpretieren ganzer Zahlen auch in außermathematischen Situationen;
@@ -1644,39 +1653,39 @@ Die Schülerinnen und Schüler können nichtnegative Dezimal- und Bruchzahlen so
 Die Schülerinnen und Schüler können Rechenoperationen mit nichtnegativen Bruchzahlen durchführen und interpretieren; die Addition bzw. Subtraktion einer natürlichen Zahl zu bzw. von einer ganzen Zahl als Bewegung auf der Zahlengeraden deuten.
   - – Wiederholen und Festigen: Grundvorstellungen zu den Grundrechenoperationen; Durchführen von Rechenverfahren mit nichtnegativen Dezimalzahlen; Abschätzen von Rechenergebnissen, Ermitteln von Schranken;
   - – Deuten des Multiplizierens mit Bruchzahlen, zB als Teilen und nachfolgendes Vervielfachen bzw. als Vervielfachen und nachfolgendes Teilen, oder als Ermitteln eines relativen Anteils („Von-Deutung“ der Multiplikation: zB
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img10is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img10is.png
     von
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img11is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img11is.png
     von
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img12is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img12is.png
     );
   - – Deuten des Dividierens durch eine Bruchzahl zB als Messen, als Umkehren des Multiplizierens;
   - – schriftliches Durchführen der vier Grundrechenoperationen mit Bruchzahlen, in einfachen Fällen auch im Kopf;
   - – Beschreiben und Anwenden der Rechenregeln für Bruchzahlen; Interpretieren dieser Rechenregeln durch geometrische Deutungen und in Sachsituationen;
   - – Erkennen, wie sich Änderungen eines Operanden (Summand, Faktor, ...) auf das Ergebnis auswirken, allenfalls im Zusammenhang mit Variablen (zB
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img13is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img13is.png
     wird doppelt so groß, wenn
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img14is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img14is.png
     gleich bleibt und
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img15is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img15is.png
     halbiert wird);
   - – Wissen, dass für Bruchzahlen die gleichen Rechengesetze sowie Klammer- und Vorrangregeln wie für natürliche Zahlen und nichtnegative Dezimalzahlen gelten; Anwenden dieser Gesetze und Regeln auf Rechnungen mit Bruchzahlen;
   - – Erkennen von Vorteilen und Nachteilen der Bruch- bzw. Dezimaldarstellung beim Durchführen von Rechenoperationen;
   - – Deuten und Darstellen von Additionen und Subtraktionen der Form
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img16is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img16is.png
     und
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img17is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img17is.png
     mit
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img18is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img18is.png
     und
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img19is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img19is.png
     als Bewegungen auf der Zahlengeraden; Verwenden dieser Deutung, um entsprechende Rechenaufgaben zu lösen.
 Die Schülerinnen und Schüler können mit Proportionalitäten und Prozenten arbeiten.
   - – Erkennen direkter und indirekter Proportionalitäten in Sachsituationen, die in Texten, durch Daten in Tabellen oder grafisch gegeben sein können; Begründen bzw. Widerlegen von Proportionalitäten;
   - – Rechnen mit Prozenten in vielfältigen Situationen; Verwenden additiver und multiplikativer Berechnungen und Begründen der entsprechenden Zusammenhänge (zB Erhöhung um 20 %:
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img20is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img20is.png
     , oder Verringerung um 10 %:
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img21is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img21is.png
     );
   - – Anwenden von Proportionalitäten und Prozenten in Sachsituationen; Beschreiben, Vergleichen und Begründen von Lösungswegen; kritisches Betrachten von Ergebnissen und ihrer Genauigkeit.
 Kompetenzbereich 2: Variablen und Funktionen
@@ -1746,54 +1755,54 @@ Die Schülerinnen und Schüler können Terme, Gleichungen und Formeln auch im Zu
   - – Wiederholen und Festigen: Lösen von Aufgaben mit direkten und indirekten Proportionalitäten;
   - – Aufstellen von Termen, Gleichungen und Formeln in unterschiedlichen Kontexten;
   - – kontextbezogenes Deuten von Termen und Formeln (zB
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img22is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img22is.png
     deuten als Weg = Geschwindigkeit
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img23is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img23is.png
     Zeit, oder als Flächeninhalt eines Rechtecks = Länge
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img24is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img24is.png
     Breite);
   - – Beschreiben, wie sich die Änderung von Größen auf eine andere Größe in einer Formel auswirkt (zB Wie ändert sich A in
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img25is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img25is.png
     , wenn c verdoppelt und h verdreifacht wird? Wie ändert sich
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img26is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img26is.png
     in s = v ⋅ t, wenn
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img27is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img27is.png
     verdreifacht wird und
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img28is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img28is.png
     konstant bleibt?);
   - – Erkennen und Beschreiben von Termstrukturen, insbesondere im Hinblick auf die Anwendbarkeit von Rechenregeln;
   - – Darstellen direkter und indirekter Proportionalitäten mithilfe von Tabellen und Diagrammen;
   - – Beschreiben von Proportionalitäten mit Gleichungen und mithilfe von Verhältnissen (zB Beschreiben des direkt proportionalen Zusammenhangs zwischen einem Preis
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img29is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img29is.png
     und einer Warenmenge
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img30is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img30is.png
     durch
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img31is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img31is.png
     bzw.
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img32is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img32is.png
     bzw.
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img33is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img33is.png
     );
   - – Umformen von Proportionen, insbesondere durch Anwenden von
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img34is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img34is.png
     (für
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img35is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img35is.png
     ).
 Die Schülerinnen und Schüler können Terme umformen, auch unter Anwendung der Potenzdarstellung mit positiven ganzzahligen Exponenten.
   - – Kennen und Anwenden der Potenzdarstellung mit positiven ganzzahligen Exponenten;
   - – Kennen und Anwenden der elementaren Rechenregeln für Potenzen; allenfalls Begründen dieser Regeln;
   - – Umformen von Termen zB durch Ausmultiplizieren, Zusammenfassen, Herausheben, Kürzen (zB
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img36is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img36is.png
     ;
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img37is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img37is.png
     ;
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img38is.png
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img39is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img38is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img39is.png
     ;
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img40is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img40is.png
     );
   - – Herleiten, grafisches Veranschaulichen und Anwenden der drei binomischen Formeln; allenfalls Herleiten weiterer Rechenregeln (zB
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img41is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img41is.png
     …).
 Die Schülerinnen und Schüler können Gleichungen und Formeln umformen; Gleichungen durch Äquivalenzumformungen lösen.
   - – Wiederholen und Festigen: Lösen von Gleichungen;
@@ -1801,15 +1810,15 @@ Die Schülerinnen und Schüler können Gleichungen und Formeln umformen; Gleichu
   - – Lösen von Gleichungen, die sich durch einfache Umformungen auf lineare Gleichungen zurückführen lassen;
   - – Anwenden von Gleichungen in Sachsituationen; kritisches Betrachten7 der Angemessenheit der mathematischen Beschreibung, der Ergebnisse und ihrer Genauigkeit;
   - – Umformen einfacher Formeln (zB
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img42is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img42is.png
     ), insbesondere auch bei Flächeninhaltsformeln von Dreiecken und besonderen Vierecken.
 Die Schülerinnen und Schüler können Wachstums- und Abnahmeprozesse modellieren und mit den zugehörigen Modellen arbeiten.
   - – Wiederholen und Festigen: Bearbeiten von Fragestellungen im Zusammenhang mit der Prozentrechnung;
   - – Erkennen, Bearbeiten und Darstellen linearer Wachstums- und Abnahmeprozesse in Sachsituationen; Überprüfen der Anwendbarkeit linearer Modelle (zB absolute Änderung pro Zeiteinheit ist konstant);
   - – vertiefendes Bearbeiten von Aufgaben zur Prozentrechnung in ein- und mehrstufigen Situationen, insbesondere unter Verwendung von Änderungsfaktoren (zB Erhöhen von
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img43is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img43is.png
     um 20 % und Verringern des neuen Wertes um 5 % ergibt
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img44is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img44is.png
     );
   - – Aufstellen von Formeln im Zusammenhang mit Zinsen bzw. Zinseszinsen;13
   - – Bearbeiten von Aufgaben im Kontext von Wachstums- und Abnahmeprozessen mit einem Tabellenkalkulationsprogramm4, insbesondere bei konstanter prozentueller Änderung pro Zeiteinheit.
@@ -1821,11 +1830,11 @@ Die Schülerinnen und Schüler können mit Vielecken und ihren Flächeninhalten 
   - – Lösen von Umkehraufgaben zu Flächeninhalten, insbesondere durch Umformen von Formeln;
 Die Schülerinnen und Schüler können Figuren zentrisch vergrößern bzw. verkleinern; ähnliche Figuren erkennen und nutzen.
   - – zentrisches Vergrößern bzw. Verkleinern von Figuren mit einem positiven Faktor
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img45is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img45is.png
     ; Erkennen, dass einander entsprechende Winkel gleich groß sind, dass alle neuen Strecken
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img46is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img46is.png
     -mal so lang wie die ursprünglichen Strecken sind und dass der neue Flächeninhalt
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img47is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img47is.png
     -mal so groß wie der ursprüngliche Flächeninhalt ist;
   - – Beschreiben von Eigenschaften ähnlicher Figuren10; Kennen und Anwenden des Ähnlichkeitsfaktors; Anwenden und allenfalls Begründen, dass Dreiecke mit paarweise gleich großen Winkeln zueinander ähnlich sind;
   - – allenfalls Teilen von Strecken in einem gegebenen Verhältnis durch Konstruktion.
@@ -1864,21 +1873,21 @@ Kompetenzbereich 1: Zahlen und Maße
 Die Schülerinnen und Schüler können den Unterschied zwischen rationalen und nichtrationalen Zahlen verstehen und beschreiben; Rechenoperationen mit reellen Zahlen durchführen; mit Wurzeln und Näherungswerten arbeiten.
   - – Wiederholen und Festigen: Darstellen rationaler Zahlen auf der Zahlengeraden, Vergleichen und Ordnen rationaler Zahlen, Durchführen von Rechenoperationen;
   - – Wissen und allenfalls Begründen, dass es Zahlen gibt, die nicht rational sind, zB
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img48is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img48is.png
     ;
   - – Wissen, dass durch die Erweiterung der rationalen Zahlen zu den reellen Zahlen die Zahlengerade lückenlos ausgefüllt wird;
   - – näherungsweises Berechnen bzw. Schätzen von Quadratwurzeln durch systematisches Probieren; Berechnen von Quadrat- und Kubikwurzeln nur mittels Technologieeinsatz;4
   - – Kennen und Anwenden der Regeln
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img49is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img49is.png
     und
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img50is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img50is.png
     ; Begründen, dass im Allgemeinen
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img51is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img51is.png
     ist;
   - – Durchführen von Rechenoperationen mit reellen Zahlen; Kennen der Problematik des Rechnens mit Näherungswerten (zB
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img52is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img52is.png
     , aber
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img53is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img53is.png
     ).
 Kompetenzbereich 2: Variablen und Funktionen
 Die Schülerinnen und Schüler können mit Termen, Gleichungen mit einer Variablen und Formeln in vielfältigen Situationen arbeiten.
@@ -1890,26 +1899,26 @@ Die Schülerinnen und Schüler können unterschiedliche Darstellungsformen funkt
   - – Interpretieren grafischer Darstellungen in Sachsituationen (zB Temperaturkurve, Zeit-Weg Diagramm), insbesondere Ablesen von Werten und Beschreiben von Änderungen;
   - – Wissen, dass eine Funktion eine eindeutige Zuordnung ist;
   - – Kennen verschiedener Darstellungsformen einfacher reeller Funktionen: verbale Beschreibung, Funktionsterm bzw. Funktionsgleichung (zB
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img54is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img54is.png
     ,
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img55is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img55is.png
     ), Wertetabelle, Funktionsgraph; Wechseln der Darstellungsform in einfachen Fällen;
   - – Erkennen und Begründen, ob durch eine gegebene grafische Darstellung bzw. Tabelle ein funktionaler Zusammenhang beschrieben wird.
 Die Schülerinnen und Schüler können mit linearen Funktionen arbeiten.
   - – Kennen der Eigenschaften einer linearen Funktion
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img56is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img56is.png
     mit
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img57is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img57is.png
     ;
   - – Wechseln zwischen Funktionsgleichung und Funktionsgraph, auch mithilfe von Steigungsdreiecken unter Verwendung der Parameter
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img58is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img58is.png
     und
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img59is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img59is.png
     ;
   - – Deuten der Parameter
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img60is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img60is.png
     und
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img61is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img61is.png
     , auch in Sachsituationen;
   - – Anwenden von linearen Funktionen in Sachsituationen; kritisches Betrachten13 der Angemessenheit der Modellierung mit linearen Funktionen;
   - – allenfalls Begründen, dass der Graph einer linearen Funktion eine Gerade ist.
@@ -1926,9 +1935,9 @@ Die Schülerinnen und Schüler können mit dem pythagoräischen Lehrsatz arbeite
   - – Anwenden des pythagoräischen Lehrsatzes für Berechnungen in Körpern (zB Längen von Raumdiagonalen, Oberflächeninhalte von Pyramiden); allenfalls Aufstellen von Formeln.
 Die Schülerinnen und Schüler können Umfang und Flächeninhalt von Kreisen und Kreisteilen ermitteln.
   - – Wissen, dass bei jedem Kreis das Verhältnis von Umfang zu Durchmesser die gleiche Zahl
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img62is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img62is.png
     ergibt; experimentelles Ermitteln von Näherungswerten für
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img63is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img63is.png
     ;
   - – allenfalls näherungsweises Ermitteln des Flächeninhalts von Kreisen;
   - – Kennen und Anwenden der Formeln für die Berechnung des Umfangs und des Flächeninhalts eines Kreises; Anwenden dieser Formeln auf den Halbkreis, Viertelkreis und Achtelkreis;
@@ -2419,7 +2428,7 @@ Die Schülerinnen und Schüler können
 Anwendungsbereiche
   - – Beschreibung von (auch zweidimensionalen) Bewegungen, Tempo und Geschwindigkeit;
   - – Je-desto-Zusammenhang zwischen der Änderung einer Geschwindigkeit und einer Einwirkung von außen (qualitativer Zugang zur newtonschen Bewegungsgleichung in der Form
-/Dokumente/Bundesnormen/NOR40271472/hauptdokument.img64is.png
+/Dokumente/Bundesnormen/NOR40271471/hauptdokument.img64is.png
     ;
   - – Phänomenologische Behandlung von Kraftarten;
   - – Wechselwirkungsgesetz;
@@ -3738,6 +3747,8 @@ Verkehrs- und Mobilitätsbildung unterstützt Schülerinnen und Schüler im Erwe
 **Fremdsprachen:**
 **Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch, Türkisch, Romanes:**
 Die Inhalte entsprechen dem Pflichtgegenstand Lebende Fremdsprache im Abschnitt A.
+**Österreichische Gebärdensprache:**
+Der Freigegenstand bzw. die Unverbindliche Übung ermöglicht Schülerinnen und Schülern, die Gebärdensprache zu erlernen. Die die Österreichische Gebärdensprache betreffenden Inhalte in Anlage 5 (Lehrplanzusatz Förderbereich Hören und Kommunikation) der Verordnung über die Lehrpläne der Sonderschulen, BGBl. II Nr. 280/2024, finden Anwendung.
 **Geometrisches Zeichnen:**
 Die Inhalte entsprechen dem Pflichtgegenstand Geometrisches Zeichnen im Abschnitt A.
 **ERSTSPRACHENUNTERRICHT**
@@ -3992,6 +4003,62 @@ Die Schülerin/der Schüler ist zum Umgang mit gesellschaftlicher Vielfalt befä
 Für die weiteren Pflichtgegenstände und verbindlichen Übungen sind die jeweiligen „Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff“ wie in den Abschnitten A und B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 **Freigegenstände und unverbindliche Übungen**
 Für die Freigegenstände und unverbindlichen Übungen sind die jeweiligen „Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff“ wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**ORIENTIERUNGSUNTERRICHT IN DER DEUTSCHFÖRDERKLASSE (ORIENTIERUNGSKLASSE)**
+**Bildungs- und Lehraufgabe:**
+Der Orientierungsunterricht bereitet zugewanderte, quereinsteigende Kinder und Jugendliche im schulpflichtigen Alter ohne institutionelle (vor-)schulische Erfahrung auf den Einstieg in das Schulsystem vor. Sie schafft einen geeigneten Lernraum für Ankommen, Orientierung und soziale sowie sprachliche Lernprozesse im Kontext Schule. In einer wertschätzenden und respektvollen Lernatmosphäre bietet der Orientierungsunterricht erste Gelegenheit, sich mit schulischen Gegebenheiten, Regeln des Miteinanders, Abläufen im Schulalltag vertraut zu machen sowie zielgerichtet Basiskompetenzen und Vorläuferfertigkeiten für den Alphabetisierungsprozess (präliterale Bildung) aufzubauen und Gelerntes zu erproben. Eine besondere Rolle haben dabei die Lehrpersonen des Erstsprachenunterrichts, um die Einbeziehung der Erstsprachkompetenzen der Kinder für die Gestaltung von Lernprozessen zu gewährleisten. Der Lehrplan beschreibt anzustrebende Basiskompetenzen, die als Grundlage für den weiteren Aufbau von Zielkompetenzen laut Lehrplan Deutsch in der Deutschförderklasse zu sehen sind. Er bildet dabei einen Rahmen, der den Pädagoginnen und Pädagogen jenen Gestaltungsspielraum bietet, um Lernende ausgehend von den individuellen Lernausgangslagen zu fördern.
+**Didaktische Grundsätze:**
+Im Orientierungsunterricht achtet die Lehrperson als Wissensvermittlerin bzw. Wissensvermittler, Sprachlernberaterin bzw. Sprachlernberater und Brückenbauerin bzw. Brückenbauer darauf, an die Sprach-, Bildungs- und Lernerfahrung der Schülerinnen und Schüler im Unterricht anzuknüpfen und spezifische Lerngelegenheiten für deren Weiterentwicklung zu schaffen. Dabei werden relevante Lernvoraussetzungen für den Schriftspracherwerb (Umgang mit Bildern, Symbolen und Zeichen, Interesse an Schrift, Buchstabenkenntnisse, Erproben von Schreibutensilien und Schreibhandlungen) gezielt gefördert. Der Unterricht fokussiert auf die Entwicklung der mündlichen Kompetenzen (Wortschatz, Hören, Hörverstehen, Sprechen) und der phonologischen Bewusstheit (zB Laute oder Reime erkennen) als Grundlage für den Schriftspracherwerb. Die Lehrperson setzt dazu methodische Verfahren zur Schulung des Hörverstehens, die ohne Schrift auskommen, ein. Sie fördert die phonologische Bewusstheit der Schülerinnen und Schüler gezielt, indem sie eine Vielfalt von Übungstypen zur akustischen Gliederung in Laute und in Betonungsmuster einsetzt. Sie achtet auf grundlegende grob- und feinmotorische Fähigkeiten und fördert sie bei Bedarf.
+Ausgehend von einem Basiswissen über die Erstsprachen der Schülerinnen und Schüler wird der Bezug zu der/den jeweiligen Erst- bzw. Familiensprache/n hergestellt. Ihr gesamtes sprachliches Repertoire wird für den Erwerb der neuen Sprache Deutsch genutzt. Sprachliche und kulturelle Gemeinsamkeiten und Unterschiede sind positiv besetzt und werden als Lernanlass gesehen.
+Die Lehrperson nutzt das gesamte Unterrichtsgeschehen als Gestaltungsmöglichkeit für sprachförderliche Lernsituationen, indem sie ästhetisch-kreative und motorische Lernwege einbindet und sie verbal und nonverbal versprachlicht. Je nach Voraussetzung führt sie die Lernenden an die Nutzung digitaler Tools für das Lernen der Zielsprache heran.
+Häufige Wiederholungen, feste Abläufe und Rituale tragen dazu bei, Vertrauen aufzubauen und Sicherheit zu geben und dabei Regeln (Pünktlichkeit, Ordnung, Verhalten im Unterricht etc.) im Schulalltag kennenzulernen und einzuhalten. Die Lehrperson gibt den Schülerinnen und Schülern ausreichend Zeit und schafft Lerngelegenheiten, Gemeinschaft kennenzulernen und mitzugestalten sowie Zugehörigkeit aufzubauen. Relevante Werte für das Zusammenleben in einer demokratischen Gesellschaft, zB Respekt, Gleichwertigkeit, Toleranz, Partizipation, Gemeinschaft, Verantwortung und Selbstbestimmung, werden altersgerecht vermittelt und von den Schülerinnen und Schülern im Schulalltag implizit und explizit erfahren, erlebt und erlernt. Dabei kommt der Heranführung an die österreichischen Grundwerte, Traditionen und Kultur (einschließlich der Alltagskultur) und der Auswahl der Unterrichtsbeispiele (Bilder, Bildgeschichten aus dem österreichischen Alltag bzw. mit österreichischen Traditionen) durch die Lehrpersonen eine besondere Rolle zu.
+Lernorte außerhalb des Klassenzimmers bieten besonders wirkungsvolle Impulse in der Phase des Ankommens und der Orientierung.
+Alle beteiligten Lehrpersonen fungieren als Handlungs- und Sprachvorbilder. Die Teamarbeit mit Unterstützung der Schulleitung ist dabei von großer Bedeutung. Gute Kooperationen und Absprachen mit den Eltern bzw. Erziehungsberechtigten der Lernenden sowie weiteren Betreuungspersonen sind Voraussetzung für eine gelingende Begleitung im Orientierungsunterricht.
+**Kompetenzbeschreibungen:**
+Die folgenden Kompetenzbeschreibungen benennen Zielkompetenzen, die Schülerinnen und Schüler im Laufe des Orientierungsunterrichts schrittweise entwickeln, ausgehend von ihrem individuellen Sprach- und Lernstand.
+**VORLÄUFERFERTIGKEITEN FÜR SPRACHE UND SCHRIFT**
+**Phonologische Bewusstheit und Schrift (Präliterale Kompetenz)**
+Die Schülerinnen und Schüler können
+- – ansatzweise stimmliche (Lautstärke, Betonung, Pause, Sprechtempo) und körpersprachliche (Mimik, Gestik) Mittel der Kommunikation in der Unterrichtssprache Deutsch anwenden;
+- – Laute erkennen und nachahmen;
+- – Laute und Buchstaben als kleinste bedeutungsunterscheidende Elemente (Haus/Maus, Hase/Hose) erkennen;
+- – die Bedeutung von Symbolen (Piktogramme und einfache Wortbilder, Formelemente wie Kreis, Quadrat, Dreieck, Strich) in Alltag und Schule erkennen und deuten;
+- – erste Buchstaben und Zahlen wiedererkennen und nachbilden;
+- – erste grafomotorische und feinmotorische Tätigkeiten im Umgang mit Schulmaterialien (zB Schere, Kleber, Spitzer, Pinsel, Stifte mit unterschiedlicher Stärke) ausführen;
+- – sich auf Schreibflächen (Blatt, Heft, Buch) orientieren.
+**Mündliche Sprachhandlungskompetenz**
+Hörverstehen und Hör-/Sehverstehen
+Die Schülerinnen und Schüler können
+- – einfache alltags- und unterrichtstypische Sprachhandlungen (Fragen, Arbeitsanweisungen, Aufforderungen) verstehen.
+Sprechen/Mündliches Sprachhandeln
+Die Schülerinnen und Schüler können
+- – auf Sprachhandlungen anderer reagieren und selbst sprachliche Kontakte in vertrauten Situationen herstellen;
+- – in kurzen, zielorientierten Alltagsgesprächen erlernte Wendungen und Ausdrücke (Chunks) anwenden;
+- – im Fall von Nichtverstehen Strategien wie zB Nachfragen, Bitten um sprachliche Hilfe oder Klärung anwenden und auch ihre Erstsprache oder weitere Sprachen als Brückensprache(n) nutzen.
+**Linguistische Kompetenzen (Wortschatz/Chunks, Strukturen, Aussprache)**
+Die Schülerinnen und Schüler können
+- – in Alltagssituationen und im Unterricht einige wenige wichtige memorierte Wendungen (Chunks) einsetzen;
+- – Fragen und Antworten formulieren;
+- – aktiv nach Bezeichnungen und Bedeutungen fragen;
+- – die meisten Laute und Lautgruppen annähernd korrekt nachsprechen;
+- – unterschiedliche Sprechabsichten wie Aussage, Frage oder Aufforderung durch den richtigen Einsatz der Prosodie deutlich machen.
+**GESELLSCHAFT UND KULTUR**
+**Werteverständnis und interkulturelle Kompetenz**
+Die Schülerinnen und Schüler können
+- – kulturelle und sprachliche Gemeinsamkeiten und Unterschiede wahrnehmen;
+- – Diversität, religiöse Pluralität und Religionsfreiheit als gesellschaftliche und schulische Normalität wahrnehmen;
+- – mit unterschiedlichen Lebensentwürfen respektvoll umgehen;
+- – eine wertschätzende Grundhaltung einnehmen (als Grundlage für Zivilcourage und eine konstruktive Konfliktkultur ohne kulturelle Zuschreibungen);
+- – die Grundlagen eines demokratischen Systems auf Basis der Klassengemeinschaft erkennen;
+- – die Gleichstellung und Gleichberechtigung der Geschlechter als demokratischen Grundwert begreifen;
+- – mit religiöser Pluralität umgehen und Religionsfreiheit als Menschenrecht begreifen.
+**Selbstkompetenz und soziale Kompetenz**
+Die Schülerinnen und Schüler können
+- – sich im Schulleben räumlich und zeitlich orientieren (Schulhaus, Klassenzimmer, Umgebung);
+- – Verantwortung für eigene Unterrichtsmaterialien und das Lernen übernehmen;
+- – basale Gesprächsregeln beachten (zB anderen aufmerksam zuhören, andere aussprechen lassen, Blickkontakt aufnehmen bzw. erwidern, Redebedarf anzeigen, je nach Situation leise oder laut sprechen);
+- – sich in unterschiedlichen Arbeitsformen (Einzel-, Team-, und Gruppenarbeit) am Unterricht beteiligen und dabei Spiel- und Gruppenregeln einhalten;
+- – Kontakt zu ihren Bezugspersonen aufnehmen und Bedürfnisse ausdrücken;
+- – soziale Rollen wahrnehmen und Regeln des Miteinanders im Schulkontext einhalten.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40263956","since":"2024-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
