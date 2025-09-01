@@ -257,14 +257,14 @@ ist verboten.
 (5) Der gehobene Dienst für Gesundheits- und Krankenpflege entwickelt, organisiert und implementiert pflegerische Strategien, Konzepte und Programme zur Stärkung der Gesundheitskompetenz, insbesondere bei chronischen Erkrankungen, im Rahmen der Familiengesundheitspflege, der Schulgesundheitspflege sowie der gemeinde- und bevölkerungsorientierten Pflege.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40185022","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 13","id":"NOR40264586","since":"2025-09-01","amended_by":"BGBl. I Nr. 109/2024"} -->
 
 **Kompetenzbereich**
 § 13. Der Kompetenzbereich des gehobenen Dienstes für Gesundheits- und Krankenpflege umfasst
 - 1. die pflegerischen Kernkompetenzen (§ 14),
 - 2. Kompetenz bei Notfällen (§ 14a),
 - 3. Kompetenzen bei medizinischer Diagnostik und Therapie (§ 15),
-- 4. Weiterverordnung von Medizinprodukten (§ 15a),
+- 4. Verordnung von Medizinprodukten (§ 15a) und Verordnung von Arzneimitteln (§ 15b),
 - 5. Kompetenzen im multiprofessionellen Versorgungsteam (§ 16),
 - 6. Spezialisierungen (§ 17).
 
@@ -335,6 +335,21 @@ ist verboten.
 zu verordnen.
 (2) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die Medizinprodukte gemäß Abs. 1 verordnen, haben den behandelnden Arzt jedenfalls über Änderungen des Zustandsbilds des betroffenen Patienten, Klienten oder pflegebedürftigen Menschen zu informieren, soweit diese für die ärztliche Behandlung relevant sein können.
 
+## § 15b
+<!-- {"label":"§ 15b","id":"NOR40264588","since":"2025-09-01","amended_by":"BGBl. I Nr. 109/2024"} -->
+
+**Verordnung von Arzneimitteln**
+§ 15b. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege sind zur Verordnung von Arzneimitteln gemäß Abs. 3 in den Bereichen
+- 1. Nahrungsaufnahme,
+- 2. Körperpflege sowie
+- 3. Pflegeinterventionen und -prophylaxen
+berechtigt.
+(2) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege sind nach Maßgabe der ärztlichen Anordnung berechtigt, Arzneimittel solange weiterzuverordnen, bis die sich ändernde Patientensituation die Einstellung der Weiterverordnung oder die Rückmeldung an den Arzt erforderlich machen oder der Arzt die Anordnung ändert. Bei Ablehnung der Weiterverordnung durch den gehobenen Dienst für Gesundheits- und Krankenpflege ist dies dem anordnenden Arzt mitzuteilen. Eine Abänderung von ärztlich verordneten Arzneimitteln durch Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege ist nicht zulässig.
+(3) Der für das Gesundheitswesen zuständige Bundesminister kann im Verordnungswege festlegen,
+- 1. welche Arzneimittel (einschließlich Verabreichungsform) nach ärztlicher Anordnung in den Bereichen gemäß Abs. 1 Z 1 bis 3 weiterverordnet werden dürfen und
+- 2. welche Arzneimittel (einschließlich Verabreichungsform) ohne ärztliche Anordnung in den Bereichen gemäß Abs. 1 Z 1 bis 3 verordnet werden dürfen.
+Vor Erlassung der Verordnung sind der Gesundheits- und Krankenpflege-Beirat, die berufliche Vertretung der Gesundheits- und Krankenpflegeberufe, die Österreichische Ärztekammer und der Dachverband der Sozialversicherungsträger zu hören.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40185026","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
 
@@ -353,26 +368,27 @@ zu verordnen.
 - 9. der Förderung der Gesundheitskompetenz.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40241368","since":"2023-07-01","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 17","id":"NOR40264589","since":"2025-09-01","amended_by":"BGBl. I Nr. 109/2024"} -->
 
 **Spezialisierungen**
 § 17. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege können
 - 1. setting- und zielgruppenspezifische Spezialisierungen sowie
 - 2. Spezialisierungen für Lehr- oder Führungsaufgaben
 erwerben.
-(2) Setting- und zielgruppenspezifische Spezialisierungen sind:
+(2) Setting- und zielgruppenspezifische Spezialisierungen sind insbesondere:
 - 1. Kinder- und Jugendlichenpflege
 - 2. Psychiatrische Gesundheits- und Krankenpflege
 - 3. Intensivpflege
+- 3a. Kinderintensivpflege
 - 4. Anästhesiepflege
 - 5. Pflege bei Nierenersatztherapie
 - 6. Pflege im Operationsbereich
-- 7. Krankenhaushygiene
-- 8. Wundmanagement und Stomaversorgung
+- 7. Infektionsprävention und Hygiene
+- 8. Wund-, Stoma- und Kontinenzmanagement
 - 9. Hospiz- und Palliativversorgung
-- 10. Psychogeriatrische Pflege.
-(3) Voraussetzung für die Ausübung von Spezialisierungen gemäß Abs. 2, die über die Kompetenzen gemäß §§ 14 bis 16 hinausgehen, ist die erfolgreiche Absolvierung der entsprechenden Sonderausbildung oder Spezialisierung, Niveau 2 (Befugniserweiterung), innerhalb von fünf Jahren ab Aufnahme der Tätigkeit.
-(Anm.: Abs. 3a mit Ablauf des 30.6.2023 außer Kraft getreten.)
+(Anm.: Z 10 aufgehoben durch Art. 6 Z 21, BGBl. I Nr. 109/2024)
+(3) Der für das Gesundheitswesen zuständige Bundesminister kann nach Anhörung des Gesundheits- und Krankenpflege-Beirats, der beruflichen Vertretung der Gesundheits- und Krankenpflegeberufe und der Österreichischen Ärztekammer durch Verordnung weitere setting- und zielgruppenspezifische Spezialisierungen festlegen.
+(3a) Voraussetzung für die Ausübung von Spezialisierungen gemäß Abs. 2 und 3, die über die in der Ausbildung der Gesundheits- und Krankenpflege bzw. in Weiterbildungen erworbenen Kompetenzen hinausgehen, ist die erfolgreiche Absolvierung der entsprechenden Sonderausbildung oder Spezialisierung, innerhalb von fünf Jahren ab Aufnahme der Tätigkeit.
 (4) Personen, die eine spezielle Grundausbildung in der Kinder- und Jugendlichenpflege bzw. in der psychiatrischen Gesundheits- und Krankenpflege nach den Bestimmungen des 6. Abschnitts in der Fassung vor der Novelle BGBl. I Nr. 75/2016 erfolgreich absolviert haben, sind
 - 1. zur Ausübung der Spezialisierungen gemäß § 18 bzw. § 19 und
 - 2. zur Ausübung der allgemeinen Gesundheits- und Krankenpflege, sofern und soweit sie über die erforderlichen Kenntnisse und Fertigkeiten verfügen,
@@ -417,10 +433,11 @@ berechtigt.
 - 7. Übergangspflege.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40049959","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 20","id":"NOR40264590","since":"2025-09-01","amended_by":"BGBl. I Nr. 109/2024"} -->
 
-**Intensivpflege, Anästhesiepflege, Pflege bei Nierenersatztherapie**
+**Intensivpflege, Kinderintensivpflege, Anästhesiepflege, Pflege bei Nierenersatztherapie**
 § 20. (1) Die Intensivpflege umfaßt die Beobachtung, Betreuung, Überwachung und Pflege von Schwerstkranken sowie die Mitwirkung bei Anästhesie und Nierenersatztherapie.
+(1a) Die Kinderintensivpflege umfasst die Beobachtung, Betreuung, Überwachung und Pflege von schwerstkranken Früh- und Neugeborenen, Kindern und Jugendlichen einschließlich Mitwirkung bei Anästhesie und Nierenersatztherapie.
 (2) Die Anästhesiepflege umfaßt die Beobachtung, Betreuung, Überwachung und Pflege von Patienten vor, während und nach der Narkose sowie die Mitwirkung bei Narkosen.
 (3) Die Pflege bei Nierenersatztherapie umfaßt die Beobachtung, Betreuung, Überwachung, Pflege, Beratung und Einschulung von chronisch niereninsuffizienten Patienten vor, während und nach der Nierenersatztherapie sowie die Vorbereitung und Nachbetreuung bei Nierentransplantationen.
 (4) Zu den Tätigkeitsbereichen gemäß Abs. 1 bis 3 zählen insbesondere:
@@ -459,10 +476,10 @@ unter Berücksichtigung der notwendigen Ablauf-, Aufbereitungs-, Desinfektions- 
 - 6. Mitwirkung an der Weiterentwicklung von Handlungsabläufen, Standards, Prozessoptimierung, Medizinprodukten, Zulassungsverfahren.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12140593","since":"1997-09-01"} -->
+<!-- {"label":"§ 22","id":"NOR40264591","since":"2025-09-01","amended_by":"BGBl. I Nr. 109/2024"} -->
 
-**Krankenhaushygiene**
-§ 22. (1) Die Krankenhaushygiene umfaßt die Mitwirkung bei allen Maßnahmen, die der Erkennung, Verhütung und Bekämpfung von Krankenhausinfektionen und der Gesunderhaltung dienen.
+**Infektionsprävention und Hygiene**
+§ 22. (1) Die Infektionsprävention und Hygiene umfasst die Mitwirkung bei allen Maßnahmen, die der Erkennung, Verhütung und Bekämpfung von Gesundheitssystem-assoziierten Infektionen und der Sicherstellung der Hygiene in allen Settings dienen.
 (2) Hiezu zählen insbesondere:
 - 1. Ermittlung des Hygienestatus in pflegerischen, diagnostischen, therapeutischen und versorgungstechnischen Bereichen,
 - 2. Mitwirkung bei der Erstellung von Hygieneplänen, Hygienestandards und Hygienerichtlinien,
@@ -471,11 +488,12 @@ unter Berücksichtigung der notwendigen Ablauf-, Aufbereitungs-, Desinfektions- 
 - 5. Mitwirkung bei allen Planungen für Neu-, Zu- und Umbauten.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40185065","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 22a","id":"NOR40264592","since":"2025-09-01","amended_by":"BGBl. I Nr. 109/2024"} -->
 
-**Wundmanagement und Stomaversorgung**
+**Wund-, Stoma- und Kontinenzmanagement**
 § 22a. (1) Das Wundmanagement umfasst alle übertragenen medizinischen und originär pflegerischen Maßnahmen und Interventionen, die dazu dienen, die Entstehung einer chronischen Wunde zu verhindern, eine Wunde zu erkennen, den Wundheilungsprozess zu beschleunigen, Rezidive zu vermeiden und die Lebensqualität sowie Selbst- und Gesundheitskompetenz der Patienten zu erhöhen.
-(2) Die Stomaversorgung und -beratung umfasst neben der Wundversorgung die individuelle Pflege von Patienten mit Stoma, Inkontinenzleiden, Fisteln und sekundär heilenden Wunden.
+(2) Das Stomamanagement umfasst die individuelle Pflege, Versorgung und Beratung von Patienten mit Stoma, Inkontinenzleiden, Fisteln und sekundär heilenden Wunden in Bezug auf die Wundversorgung, Hautpflege, Ernährung und Stärkung der Gesundheitskompetenz der Patienten.
+(3) Das Kontinenzmanagement umfasst alle medizinisch-pflegerischen Maßnahmen, die der Aufrechterhaltung der Kontinenz sowie der Versorgung und Beratung von Patienten und Klienten mit Kontinenzproblemen, insbesondere im Hinblick auf Ernährung, Hautpflege und Hilfsmittel, dienen.
 
 ## § 22b
 <!-- {"label":"§ 22b","id":"NOR40192703","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
@@ -490,19 +508,6 @@ unter Berücksichtigung der notwendigen Ablauf-, Aufbereitungs-, Desinfektions- 
 - 6. kontinuierliche und enge Zusammenarbeit und Kommunikation mit verschiedenen Professionen, Disziplinen sowie Einrichtungen,
 - 7. Mitwirkung in der umfassenden multiprofessionellen Versorgungsplanung und Unterstützung im Zugang zu externen Ressourcen,
 - 8. Beistand in der Auseinandersetzung mit Krankheit, Abschied, Sterben und Tod.
-
-## § 22c
-<!-- {"label":"§ 22c","id":"NOR40185067","since":"2016-08-02"} -->
-
-**Psychogeriatrische Pflege**
-§ 22c. (1) Die psychogeriatrische Pflege umfasst die Pflege von alten und hochbetagten Menschen mit insbesondere Demenz, Delir, Depression, Angst, Sucht und Suizidalität mit dem Ziel, die geistigen und körperlichen Fähigkeiten, die Persönlichkeit bzw. Identität des Kranken und dessen soziale Bindungen möglichst lange zu erhalten und zu fördern, wobei die pflegenden An- und Zugehörigen einzubinden und in ihrer Betreuungskompetenz zu stärken sind.
-(2) Sie umfasst insbesondere
-- 1. das Erkennen und Vermindern von Risiken und Problembereichen,
-- 2. die Informationssammlung zum Lebenswerdegang und zu den Lebenserfahrungen als Teil des Pflegeassessments (Biografiearbeit in der Pflege),
-- 3. psychosoziale Interventionen, insbesondere mittels wahrnehmungs- und körperbezogenen sowie verhaltensorientierten Konzepten, kognitiver Stimulation bzw. kognitivem Training, Aktivitätsaufbau, Aromapflege und Entlastungsstrategien,
-- 4. den Schutz vor Selbst- und Fremdgefährdung,
-- 5. die Progressionsverzögerung und
-- 6. das Monitoring der medikamentösen Symptombehandlung.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40192704","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
@@ -646,20 +651,10 @@ sind berechtigt, sich in der Pflegefachassistenz in das Gesundheitsberuferegiste
 (2) Der Bundesminister für Gesundheit, Familie und Jugend hat durch Verordnung nähere Bestimmungen über die gemäß Abs. 1 Z 1 bis 6 anzuerkennenden Qualifikationsnachweise festzulegen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40192710","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
+<!-- {"label":"§ 30","id":"NOR40264598","since":"2025-09-01","amended_by":"BGBl. I Nr. 109/2024"} -->
 
 **EWR-Qualifikationsnachweise – Spezialisierungen**
-§ 30. (1) Als Qualifikationsnachweise
-- 1. in der Kinder- und Jugendlichenpflege,
-- 2. in der psychiatrischen Gesundheits- und Krankenpflege,
-- 3. in der Intensivpflege,
-- 4. in der Anästhesiepflege,
-- 5. in der Pflege bei Nierenersatztherapie,
-- 6. in der Pflege im Operationsbereich,
-- 7. in der Krankenhaushygiene,
-- 8. für Lehraufgaben und
-- 9. für Führungsaufgaben
-sind Qualifikationsnachweise gemäß § 28a Abs. 1 und 2 nach den Bestimmungen der Richtlinie 2005/36/EG anzuerkennen, sofern sie eine Ausbildung abschließen, die der entsprechenden österreichischen Ausbildung gleichwertig ist.
+§ 30. (1) Als Qualifikationsnachweise für Spezialisierungen gemäß § 17 sind Qualifikationsnachweise gemäß § 28a Abs. 1 und 2 nach den Bestimmungen der Richtlinie 2005/36/EG anzuerkennen, sofern diese eine Ausbildung abschließen, die der entsprechenden österreichischen Ausbildung gleichwertig ist.
 (2) Die Anerkennung in Spezialisierungen gemäß § 28a Abs. 1 ist an die Bedingung der erfolgreichen Absolvierung eines höchstens dreijährigen Anpassungslehrgangs oder einer Eignungsprüfung zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der entsprechenden österreichischen Ausbildung unterscheidet. Im Rahmen der Anerkennung in der Kinder- und Jugendlichenpflege und in der psychiatrischen Gesundheits- und Krankenpflege steht dem Antragsteller die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung zu.
 (3) Ein Anpassungslehrgang gemäß Abs. 2 ist die Ausübung der entsprechenden Spezialisierungen in Österreich unter der Verantwortung eines qualifizierten Angehörigen des entsprechenden gehobenen Dienstes für Gesundheits- und Krankenpflege, hat mit einer Zusatzausbildung einherzugehen, sofern diese fachlich erforderlich ist, und ist zu bewerten.
 (4) Eine Eignungsprüfung gemäß Abs. 2 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des Antragstellers betreffende Prüfung, mit der die Fähigkeit des Antragstellers, in Österreich die jeweiligen Spezialisierungen auszuüben, beurteilt wird.
@@ -812,10 +807,10 @@ die gemäß Abs. 1 zuständige Bezirksverwaltungsbehörde zu verständigen.
 für einen Berufsangehörigen zu verständigen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40185034","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 63","id":"NOR40264600","since":"2025-09-01","amended_by":"BGBl. I Nr. 109/2024"} -->
 
 **5. Abschnitt**
-**Fort-, Weiter- und Sonderausbildungen**
+**Fortbildungen, Weiterbildungen und Höherqualifizierungen**
 **Fortbildung**
 § 63. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege sind verpflichtet, zur
 - 1. Information über die neuesten Entwicklungen und Erkenntnisse insbesondere der Pflegewissenschaft sowie der medizinischen Wissenschaft oder
@@ -865,6 +860,19 @@ erfolgreich absolviert wurden, sind auf die entsprechenden Prüfungen und Prakti
 - 1. alle Änderungen von Studienplänen von Ausbildungen, die gemäß Abs. 2 Z 2 anerkannt sind, und
 - 2. Studienpläne von Ausbildungen, für die eine Anerkennung gemäß Abs. 2 Z 2 angestrebt wird,
 von der jeweiligen Ausbildungseinrichtung unter Nachweis der Erfüllung der Anerkennungsvoraussetzungen zu übermitteln.
+
+## § 65b
+<!-- {"label":"§ 65b","id":"NOR40264609","since":"2025-09-01","amended_by":"BGBl. I Nr. 109/2024"} -->
+
+**Höherqualifizierung – Setting- und zielgruppenspezifische Spezialisierungen**
+§ 65b. (1) Für Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege sind zur Höherqualifizierung, die für die Ausübung von setting- und zielgruppenspezifischen Spezialisierungen gemäß § 17 Abs. 2 und 3 erforderlich ist, Spezialisierungsausbildungen nach den hochschulrechtlichen Regelungen im Mindestumfang von 60 ECTS-Anrechnungspunkten anzubieten. Die Spezialisierungsausbildungen haben theoretische und praktische Ausbildungsinhalte zu umfassen.
+(2) Spezialisierungsausbildungen gemäß Abs. 1 können als in sich geschlossene Studiengänge oder gestuft in Lehrgängen mit Einzelabschlüssen angeboten werden.
+(3) Bei Spezialisierungen mit mehreren Fachbereichen können diese auch getrennt in Fachbereichen angeboten und absolviert werden, sie gelten jedoch als Spezialisierung gemäß Abs. 1 nur bei Absolvierung aller vorgesehenen Fachbereiche.
+(4) Der für das Gesundheitswesen zuständige Bundesminister hat durch Verordnung für Spezialisierungsausbildungen gemäß Abs. 1 insbesondere
+- 1. die zu vermittelnden Qualifikationsprofile,
+- 2. die Mindestanforderungen an eine qualitätsgesicherte Ausbildung,
+- 3. die Zugangsvoraussetzungen
+festzulegen.
 
 ## § 65c
 <!-- {"label":"§ 65c","id":"NOR40193109","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
@@ -991,15 +999,6 @@ umfassen eine gemeinsame Basisausbildung und eine darauf aufbauende spezielle Zu
 - 4. Kommunikation, Angewandte Pädagogik, Gesprächsführung und Konfliktbewältigung
 - 5. Projektmanagement und Qualitätsmanagement in der Krankenhaushygiene
 - 6. Gesetzliche Grundlagen der Krankenhaushygiene.
-
-## § 70a
-<!-- {"label":"§ 70a","id":"NOR40185069","since":"2016-08-02"} -->
-
-**Spezialisierungen**
-§ 70a. (1) Spezialisierungen umfassen insgesamt mindestens 90 ECTS theoretische und praktische Ausbildung. Sie können als in sich geschlossene Studiengänge oder gestuft in Lehrgängen mit Einzelabschlüssen (Niveau 1 und 2) angeboten werden.
-(2) Das Niveau 1 (ohne Befugniserweiterung) umfasst die medizinische, pflegerische und wissenschaftliche Vertiefung in den entsprechenden Fachbereichen im Umfang von mindestens 30 ECTS.
-(3) Das Niveau 2 (mit Befugniserweiterung) setzt das Niveau 1 voraus und umfasst die medizinische, pflegerische und wissenschaftliche Erweiterung in den entsprechenden Fachbereichen im Umfang von mindestens 60 ECTS.
-(4) Spezialisierungen mit mehreren Fachbereichen können im Niveau 1 auch getrennt voneinander angeboten und absolviert werden, sind jedoch im Niveau 2 zusammenzuführen.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR40185040","since":"2016-08-02"} -->
@@ -1553,6 +1552,13 @@ unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung 
 **Übergangsbestimmung zum Gesundheitsberuferegister-Gesetz**
 § 116b. (1) Personen, die am 1. Juli 2018 zur Berufsausübung in einem Gesundheits- und Krankenpflegeberuf nach den Bestimmungen dieses Bundesgesetzes berechtigt sind, haben sich bis 30. Juni 2019 bei der Registrierungsbehörde gemäß § 4 GBRG registrieren zu lassen.
 (2) Berufsausweise gemäß § 10, die Angehörigen der Gesundheits- und Krankenpflegeberufe vor dem 1. Juli 2018 ausgestellt wurden, verlieren mit Ausstellung eines Berufsausweises nach dem Gesundheitsberuferegister-Gesetz, spätestens aber mit Ablauf des 31. Dezember 2019, ihre Gültigkeit.
+
+## § 116c
+<!-- {"label":"§ 116c","id":"NOR40264606","since":"2025-09-01","amended_by":"BGBl. I Nr. 109/2024"} -->
+
+**Übergangsbestimmung – Sonderausbildungen**
+§ 116c. (1) Sonderausbildungen gemäß §§ 65 ff. in der Fassung vor der Novelle BGBl. I Nr. 109/2024 können nach diesen Bestimmungen bis längstens 31. Dezember 2032 begonnen und nach diesen Bestimmungen durchgeführt und abgeschlossen werden.
+(2) Diplome über eine Sonderausbildung gemäß §§ 66 bis 70 in der Fassung vor der Novelle BGBl. I Nr. 109/2024 gelten als Höherqualifizierung für die entsprechende setting- oder zielgruppenspezifische Spezialisierung gemäß § 65b in der Fassung BGBl. I Nr. 109/2024.
 
 ## § 117
 <!-- {"label":"§ 117","id":"NOR40264607","since":"2024-07-20","amended_by":"BGBl. I Nr. 109/2024"} -->
