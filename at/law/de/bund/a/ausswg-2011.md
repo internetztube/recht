@@ -989,7 +989,7 @@ an die Organe und Mitgliedstaaten der Europäischen Union sowie an andere Staate
 (3) Verordnungen gemäß den §§ 14 Abs. 2 und 3, 18 Abs. 2 und 25 sind im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten zu erlassen, soweit völkerrechtliche Verpflichtungen oder außenpolitische Interessen der Republik Österreich betroffen sind.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40128037","since":"2011-10-01"} -->
+<!-- {"label":"§ 78","id":"NOR40271392","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Befassung anderer Bundesminister und Errichtung eines Beirates**
 § 78. (1) Falls bei der Prüfung der Voraussetzungen für die Erlassung einer Verordnung oder eines Bescheids oder für die Ausstellung eines Importzertifikates aufgrund dieses Bundesgesetzes oder aufgrund von unmittelbar anwendbarem Recht der Europäischen Union Fragen zu beurteilen sind, die den Wirkungsbereich eines anderen Bundesministers betreffen, ist dem betroffenen Bundesminister Gelegenheit zur Stellungnahme zu diesen Fragen innerhalb angemessener Frist zu geben.
@@ -1001,7 +1001,7 @@ an die Organe und Mitgliedstaaten der Europäischen Union sowie an andere Staate
 (4) Für jedes Mitglied des Beirates sind Ersatzmitglieder zu bestellen.
 (5) Die im Abs. 3 Z 2 genannten Mitglieder (Ersatzmitglieder) werden auf Vorschlag der entsendenden Interessenvertretung, das im Abs. 3 Z 3 genannte Mitglied (Ersatzmitglied) auf Vorschlag der Landeshauptleute vom Bundesminister für Wirtschaft, Familie und Jugend bestellt.
 (6) Die Mitglieder (Ersatzmitglieder) des Beirates gemäß Abs. 3 Z 2 und 3 üben ihre Funktion ehrenamtlich aus.
-(7) Die Mitglieder (Ersatzmitglieder) des Beirates sowie allenfalls herangezogene Sachverständige dürfen Amts-, Geschäfts- oder Betriebsgeheimnisse, die ihnen in dieser Eigenschaft anvertraut wurden oder zugänglich geworden sind, während der Dauer ihrer Bestellung und auch nach Erlöschen ihrer Funktion nicht offenbaren oder verwerten. Sie sind, soweit sie nicht beamtete Vertreter sind, vom Bundesminister für Wirtschaft, Familie und Jugend auf die gewissenhafte Erfüllung ihrer Obliegenheiten zu verpflichten.
+(7) Die Mitglieder (Ersatzmitglieder) des Beirates sowie allenfalls herangezogene Sachverständige und alle ihre Mitarbeiter dürfen Geschäfts- oder Betriebsgeheimnisse oder sonstige Tatsachen, die der Geheimhaltung unterliegen, die ihnen in dieser Eigenschaft anvertraut wurden oder zugänglich geworden sind, während der Dauer ihrer Bestellung und auch nach Erlöschen ihrer Funktion nicht offenbaren oder verwerten. Im Übrigen ist § 46 des Beamten-Dienstrechtsgesetzes 1979 – BDG 1979, BGBl. Nr. 333/1979, sinngemäß anzuwenden, soweit nicht andere dienstrechtliche Geheimhaltungspflichten gelten.
 (8) Den Vorsitz im Beirat führt der Bundesminister für Wirtschaft, Familie und Jugend, der sich durch einen Bediensteten seines Ministeriums vertreten lassen kann. Die Geschäfte des Beirates werden vom Bundesministerium für Wirtschaft, Familie und Jugend geführt.
 (9) Für die Beratertätigkeit des Beirates ist die Anwesenheit von mindestens der Hälfte der Mitglieder erforderlich. Sollte jedoch zu Beginn der Sitzung die erforderliche Zahl der Mitglieder nicht anwesend sein, hat der Beirat eine Stunde nach dem in den Einladungen genannten Termin neuerlich zusammenzutreten und die Tagesordnung ohne Rücksicht auf die Zahl der anwesenden Vertreter zu behandeln.
 
