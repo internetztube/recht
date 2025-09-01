@@ -36,10 +36,10 @@ language_status: "official"
 § 4. Werden in einzelnen Fällen Lern- und Arbeitsmittelbeiträge eingehoben, so haben diese kostendeckend zu sein.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40174704","since":"2015-09-10","amended_by":"BGBl. II Nr. 249/2015"} -->
+<!-- {"label":"§ 5","id":"NOR40270800","since":"2025-09-01","amended_by":"BGBl. II Nr. 165/2025"} -->
 
 **Punktewert**
-§ 5. (1) Ein Punkt des in dieser Verordnung festgesetzten Schülerheimbeitrages entspricht einem Betrag von 1,408 Euro.
+§ 5. (1) Ein Punkt des in dieser Verordnung festgesetzten Schülerheimbeitrages entspricht einem Betrag von 1,667 Euro.
 (2) Ergeben sich bei der Berechnung durch die Punktewerte Centbeträge, so sind Beträge auf volle 10-Cent-Beträge auf- oder abzurunden. Hierbei werden Beträge bis 4 Cent abgerundet, Beträge ab 5 Cent aufgerundet.
 
 ## § 6
