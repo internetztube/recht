@@ -50,11 +50,11 @@ sofern in den Materiengesetzen nichts anderes bestimmt ist.
 - 2. die administrative Vor- und Nachbereitung von Sitzungen nach Absprache mit den jeweiligen Vorsitzenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40258901","since":"2024-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40271060","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Expertin bzw. Experte**
 § 4. (1) Es können weitere Expertinnen bzw. Experten, die keiner Arbeitsgruppe gemäß § 2 angehören, zu Beratungen in den Arbeitsgruppen gemäß § 2 beigezogen werden; zur entgeltlichen Beratung allerdings nur mit Zustimmung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz. Ein Antrag auf Kostenersatz ist in schriftlicher Form vor Aufnahme der Tätigkeit als Expertin bzw. Experte an das Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz zu richten und hat neben der Aufstellung der anfallenden Kosten eine Begründung zu enthalten. Die erwachsenden Kosten sind anhand von Originalbelegen mit dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz abzurechnen. Allfällige Reisekosten der Expertinnen bzw. Experten im Rahmen ihrer Tätigkeit im Zusammenhang mit den zusätzlichen Arbeitsgruppen gemäß § 6 werden vom Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz getragen.
-(2) Die beratenden Expertinnen bzw. Experten gemäß Abs. 1 sind verpflichtet, über alle vertraulichen Informationen, die ihnen im Rahmen ihrer Tätigkeit bekannt werden, Verschwiegenheit zu wahren.
+(2) Die beratenden Expertinnen bzw. Experten gemäß Abs. 1 sind verpflichtet, über alle vertraulichen Informationen, die ihnen im Rahmen ihrer Tätigkeit bekannt werden, Geheimhaltung zu wahren.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40258902","since":"2024-01-01"} -->

@@ -591,6 +591,12 @@ Anschließend hat sie der bzw. dem Vorsitzenden die Geschäftsordnung und einen 
 **Geheimhaltungspflichten der Schiedsrichterinnen bzw. Schiedsrichter**
 § 57. Alle Mitglieder des Schiedsgerichtes unterliegen in Bezug auf Informationen, Nachweise und Unterlagen, von denen sie in ihrer Eigenschaft als Mitglieder des Schiedsgerichtes Kenntnis erlangen, der abgabenrechtlichen Geheimhaltungspflicht gemäß § 48a BAO.
 
+## § 57a
+<!-- {"label":"§ 57a","id":"NOR40271070","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+
+**Gerichtlich strafbare Verletzung der Geheimhaltungspflichten**
+§ 57a. Wer die Geheimhaltungspflichten nach den §§ 54 oder 57 verletzt, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, vom Gericht nach § 121 Abs. 3 des Strafgesetzbuches – StGB, BGBl. Nr. 60/1974, zu bestrafen.
+
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40216487","since":"2019-09-01"} -->
 

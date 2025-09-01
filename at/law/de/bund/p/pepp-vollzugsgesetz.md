@@ -232,10 +232,10 @@ Die FMA kann Gliederung und Inhalt des PEPP Supervisory Report durch Verordnung 
 (2) In Fällen, in denen mehrere Mitgliedstaaten betroffen sind, können Beschwerdeführer mit Wohnsitz in Österreich ihre Beschwerde unabhängig davon, wo der Verstoß stattgefunden hat, bei der FMA einbringen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40244733","since":"2022-06-11"} -->
+<!-- {"label":"§ 16","id":"NOR40270983","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Amtsgeheimnis**
-§ 16. Alle Personen, die für die FMA tätig sind oder waren, sind an das Amtsgeheimnis gebunden.
+**Verschwiegenheit**
+§ 16. Auf alle Personen, die für die FMA tätig sind oder waren, ist § 14 Abs. 2 des Finanzmarktaufsichtsbehördengesetzes – FMABG, BGBl. I Nr. 97/2001, anzuwenden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40244734","since":"2022-06-11"} -->

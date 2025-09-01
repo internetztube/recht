@@ -230,12 +230,12 @@ Wird innerhalb dieser Frist kein Bescheid zugestellt, so gilt die Genehmigung al
 (2) Das führend zuständige Mitglied der Bundesregierung hat unverzüglich alle Informationen, die es gemäß Abs. 1 erhalten hat oder die ihm selbst zur Verfügung stehen, an den anderen EU-Mitgliedstaat weiterzuleiten oder diesem mitzuteilen, dass derartige Informationen in Österreich nicht verfügbar sind.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40225575","since":"2020-10-11"} -->
+<!-- {"label":"§ 17","id":"NOR40271394","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Ermächtigung zur Verarbeitung von Daten**
 § 17. (1) Das führend zuständige Mitglied der Bundesregierung kann Daten gemäß § 6 Abs. 4 und § 12 Abs. 3 über Direktinvestitionen in Österreich an die Organe der Europäischen Union und an die im Einklang mit unmittelbar anwendbarem Recht der EU eingerichteten nationalen Kontaktstellen der anderen EU-Mitgliedstaaten übermitteln. Eine solche Übermittlung darf nur erfolgen, wenn sie
 - 1. zur Durchführung des Kooperationsmechanismus gemäß diesem Abschnitt erforderlich ist und
-- 2. die vertrauliche Behandlung personenbezogener Daten unter Einhaltung der Datenschutzgrundverordnung der EU, Verordnung (EU) 2016/679, ABl. Nr. L 119 vom 04.05.2016 S. 1 und des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999 gewährleistet ist.
+- 2. die Wahrung des Rechts auf Schutz der personenbezogenen Daten unter Einhaltung der Datenschutzgrundverordnung der EU, Verordnung (EU) 2016/679, ABl. Nr. L 119 vom 04.05.2016 S. 1 und des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999 gewährleistet.
 (2) Das führend zuständige Mitglied der Bundesregierung kann Daten über Direktinvestitionen aus öffentlich zugänglichen Registern und Fachpublikationen verarbeiten, soweit dies erforderlich ist
 - 1. zur Feststellung, ob ein Vorgang einer Genehmigungspflicht gemäß § 2 unterliegt, oder
 - 2. zur Erstellung des Tätigkeitsberichts gemäß § 23.
@@ -286,7 +286,7 @@ Aufzeichnungen zu führen. Diese Aufzeichnungen müssen alle Geschäftspapiere u
 (5) Die Mitglieder und Ersatzmitglieder üben ihre Funktion ehrenamtlich aus.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40225580","since":"2020-07-25"} -->
+<!-- {"label":"§ 21","id":"NOR40271395","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Aufgaben und Geschäftstätigkeit des Komitees**
 § 21. (1) Das Komitee hat folgende Aufgaben:
@@ -297,7 +297,7 @@ Aufzeichnungen zu führen. Diese Aufzeichnungen müssen alle Geschäftspapiere u
 (2) Der Vorsitz im Komitee sowie dessen Geschäftsführung obliegen dem führend zuständigen Mitglied der Bundesregierung, das sich durch Bedienstete seines Bundesministeriums vertreten lassen kann.
 (3) Das führend zuständige Mitglied der Bundesregierung hat vor einer Mitteilung gemäß § 7 Abs. 2 Z 2 sowie vor der Erlassung von Bescheiden gemäß § 7 Abs. 3 jedenfalls eine Sitzung des Komitees zur Beratung einzuberufen. Zur Beratung über Angelegenheiten im Sinne von Abs. 1 Z 2 bis 4 sind Sitzungen in regelmäßigen zeitlichen Abständen einzuberufen.
 (4) Für die Beratungstätigkeit des Komitees ist die Anwesenheit von mindestens der Hälfte der Mitglieder erforderlich. Sollte jedoch zu Beginn der Sitzung die erforderliche Zahl der Mitglieder nicht anwesend sein, hat das Komitee eine Stunde nach dem in den Einladungen genannten Termin neuerlich zusammenzutreten und die Tagesordnung ohne Rücksicht auf die Zahl der anwesenden Mitglieder zu behandeln.
-(5) Jedes Mitglied des Komitees kann in seinem Zuständigkeitsbereich und unter seiner Verantwortung Sachverständige beiziehen. Jedes Mitglied des Komitees haftet für die korrekte Behandlung vertraulicher Informationen gemäß § 24 durch die in seinem Zuständigkeitsbereich beigezogenen Sachverständigen. Die Bundesministerin bzw. der Bundesminister für Finanzen kann insbesondere Sachverständige der Österreichischen Beteiligungs AG (ÖBAG) heranziehen, wenn diese dadurch weder einen ungerechtfertigten Wettbewerbsvorteil erhalten könnten noch auf ihrer Seite Befangenheitsgründe vorliegen.
+(5) Jedes Mitglied des Komitees kann in seinem Zuständigkeitsbereich und unter seiner Verantwortung Sachverständige beiziehen. Jedes Mitglied des Komitees haftet für die korrekte bzw. die rechtmäßige Behandlung vertraulicher Informationen gemäß § 24 durch die in seinem Zuständigkeitsbereich beigezogenen Sachverständigen. Die Bundesministerin bzw. der Bundesminister für Finanzen kann insbesondere Sachverständige der Österreichischen Beteiligungs AG (ÖBAG) heranziehen, wenn diese dadurch weder einen ungerechtfertigten Wettbewerbsvorteil erhalten könnten noch auf ihrer Seite Befangenheitsgründe vorliegen.
 (6) Vor Entscheidungsempfehlungen des Komitees ist dessen Mitgliedern ein Vorschlag vorzulegen, und es ist ihnen eine angemessene Frist von mindestens fünf und höchstens zehn Arbeitstagen zur Abgabe einer begründeten Stellungnahme zu setzen, ob bei einem gemäß den §§ 7 oder 8 überprüften Erwerbsvorgang der begründete Verdacht einer Gefährdung der Sicherheit oder öffentlichen Ordnung im Sinne von § 3 besteht. Gibt ein Mitglied bis zum Ablauf dieser Frist keine Stellungnahme ab, so gilt dies als Zustimmung zum Vorschlag. Gibt ein Mitglied eine Stellungnahme ab, die von der beschlossenen Entscheidungsempfehlung abweicht, so ist diese dem führend zuständigen Mitglied der Bundesregierung gemeinsam mit der Entscheidungsempfehlung als Informationsgrundlage vorzulegen. Das führend zuständige Mitglied der Bundesregierung ist jedoch in seiner Entscheidung weder an die Entscheidungsempfehlungen des Komitees noch an allfällige abweichende Stellungnahmen gebunden.
 (7) Den Komiteemitgliedern und deren Ersatzmitgliedern gemäß § 20 Abs. 2 und 3 sind unverzüglich zu übermitteln:
 - 1. Genehmigungsanträge gemäß § 6 Abs. 4,
@@ -343,12 +343,12 @@ Aufzeichnungen zu führen. Diese Aufzeichnungen müssen alle Geschäftspapiere u
 (6) Sind aus den Zahlen gemäß Abs. 2 Rückschlüsse auf einzelne Unternehmen möglich, so dürfen diese Zahlen nicht in die öffentliche Kundmachung gemäß Abs. 5 übernommen werden und müssen auch im Komitee vertraulich behandelt werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40225583","since":"2020-07-25"} -->
+<!-- {"label":"§ 24","id":"NOR40271396","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **6. Abschnitt**
 **Behandlung vertraulicher Informationen**
 **Maßnahmen zum Schutz vertraulicher Informationen**
-§ 24. (1) Bedienstete, die mit Aufgaben des nationalen Kontaktpunktes gemäß § 11 oder der Kontaktstellen der Komiteemitglieder gemäß § 22 betraut sind, Mitglieder und Ersatzmitglieder des Komitees sowie Sachverständige, die in Sitzungen des Komitees oder im Rahmen der Prüfung von Vorgängen, die diesem Bundesgesetz unterliegen, herangezogen werden, dürfen Amts-, Geschäfts- oder Betriebsgeheimnisse, die ihnen in dieser Eigenschaft anvertraut wurden oder zugänglich geworden sind, während der Dauer ihrer Tätigkeit oder Bestellung und auch nach Erlöschen ihrer Funktion nicht offenbaren oder verwerten.
+§ 24. (1) Bedienstete, die mit Aufgaben des nationalen Kontaktpunktes gemäß § 11 oder der Kontaktstellen der Komiteemitglieder gemäß § 22 betraut sind, Mitglieder und Ersatzmitglieder des Komitees sowie Sachverständige, die in Sitzungen des Komitees oder im Rahmen der Prüfung von Vorgängen, die diesem Bundesgesetz unterliegen, herangezogen werden, dürfen Geschäfts- oder Betriebsgeheimnisse oder sonstige Tatsachen, die der Geheimhaltung unterliegen, die ihnen in dieser Eigenschaft anvertraut wurden oder zugänglich geworden sind, während der Dauer ihrer Tätigkeit oder Bestellung und auch nach Erlöschen ihrer Funktion nicht offenbaren oder verwerten. Im Übrigen ist § 46 des Beamten-Dienstrechtsgesetzes 1979 – BDG 1979, BGBl. Nr. 333/1979, sinngemäß anzuwenden, soweit nicht andere dienstrechtliche Geheimhaltungspflichten gelten.
 (2) Alle Personen gemäß Abs. 1 müssen die Voraussetzungen gemäß § 3 Abs. 1 des Informationssicherheitsgesetzes (InfoSiG), BGBl. I Nr. 23/2002, erfüllen.
 
 ## § 25
