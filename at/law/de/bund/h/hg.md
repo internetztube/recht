@@ -1112,20 +1112,20 @@ und eine insgesamt vierjährige Ausbildungsdauer (allenfalls durch Absolvierung 
 - 6. der Name und die Matrikelnummer der oder des Studierenden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40196592","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 54","id":"NOR40270676","since":"2025-09-01","amended_by":"BGBl. I Nr. 44/2025"} -->
 
 **Studierendenausweis**
-§ 54. Den ordentlichen und außerordentlichen Studierenden ist durch die Ausstellung eines Studierendenausweises, der als Lichtbildausweis ausgestaltet sein kann, zu beurkunden, dass sie der Pädagogischen Hochschule (§ 72) angehören. Der Ausweis hat zumindest Namen, Geburtsdatum und Matrikelnummer der oder des Studierenden und die Gültigkeitsdauer zu enthalten. Der Studierendenausweis kann über ein Speichermedium mit weiteren Funktionalitäten ausgestattet sein.
+§ 54. Den ordentlichen und außerordentlichen Studierenden ist durch die Ausstellung eines Studierendenausweises, der als Lichtbildausweis ausgestaltet sein kann, bzw. eines digitalen Studierendenausweises gemäß § 11a des Bildungsdokumentationsgesetzes 2020 zu beurkunden, dass sie der Pädagogischen Hochschule (§ 72) angehören. Der Studierendenausweis hat zumindest Namen, Geburtsdatum und Matrikelnummer der oder des Studierenden und die Gültigkeitsdauer zu enthalten. Der Studierendenausweis bzw. der digitale Studierendenausweis kann mit weiteren Funktionalitäten ausgestattet sein.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40232443","since":"2021-10-01","amended_by":"BGBl. I Nr. 93/2021"} -->
+<!-- {"label":"§ 55","id":"NOR40270677","since":"2025-09-01","amended_by":"BGBl. I Nr. 44/2025"} -->
 
 **Meldung der Fortsetzung des Studiums**
 § 55. (1) Das Rektorat hat nach Anhörung des Hochschulkollegiums für jedes Semester die Frist für die Meldung der Fortsetzung des Studiums festzulegen. Dies ist der Zeitraum, in dem die Studierenden der Pädagogischen Hochschule, an der eine Zulassung zum Studium besteht, mit Ausnahme des ersten Semesters, die Meldung der Fortsetzung ihres Studiums vorzunehmen und bei Bestehen einer Studienbeitragspflicht den Studienbeitrag zu entrichten haben. Die Frist zur Meldung der Fortsetzung hat für das Wintersemester mindestens acht Wochen und für das Sommersemester mindestens vier Wochen zu betragen. Die Frist für das Wintersemester endet am 31. Oktober und für das Sommersemester am 31. März.
 (2) Die Meldung der Fortsetzung des Studiums ist unwirksam, solange die Studierendenbeiträge samt allfälliger Sonderbeiträge nach den Bestimmungen des HSG 2014 und die allfälligen Studienbeiträge nicht eingelangt sind.
 (Anm.: Abs. 3 mit Ablauf des 30.9.2021 außer Kraft getreten)
 (4) Über die Meldung der Fortsetzung des Studiums hat die Pädagogische Hochschule den Studierenden Studienbestätigungen auszustellen. Diese müssen jedenfalls Namen, Geburtsdatum, Matrikelnummer und Sozialversicherungsnummer der oder des Studierenden sowie den Studierendenstatus, das Studium und das Semester enthalten.
-(5) Die Meldung der Fortsetzung des Studiums ist im Studierendenausweis (§ 54) zu vermerken.
+(5) Die Meldung der Fortsetzung des Studiums ist im Studierendenausweis bzw. im digitalen Studierendenausweis (§ 54) zu vermerken.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40261668","since":"2024-10-01","amended_by":"BGBl. I Nr. 50/2024"} -->
