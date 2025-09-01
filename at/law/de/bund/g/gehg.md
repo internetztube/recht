@@ -173,7 +173,7 @@ Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll f�
 (8) Die mehrfache Anrechnung ein und desselben Zeitraumes ist nicht zulässig.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40246049","since":"2022-07-01","amended_by":"BGBl. I Nr. 137/2022"} -->
+<!-- {"label":"§ 12a","id":"NOR40265631","since":"2025-09-01","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Überstellung und Vorbildungsausgleich**
 § 12a. (1) Die vor Beginn des Dienstverhältnisses zurückgelegten Studien- und Ausbildungszeiten sind mit dem jeweils für die erste Gehaltsstufe vorgesehenen Betrag pauschal abgegolten. Hat eine Beamtin oder ein Beamter diese Studienzeiten nicht oder nicht vollständig absolviert, so ist als Ausgleich für diese fehlenden Zeiten einer Vorbildung ein entsprechender Zeitraum beim Besoldungsdienstalter in Abzug zu bringen (fester Vorbildungsausgleich). Soweit die bereits pauschal abgegoltenen Studienzeiten der Beamtin oder des Beamten hinsichtlich ihrer zeitlichen Lage mit den für das Besoldungsdienstalter berücksichtigten Zeiten zusammenfallen, sind diese beim Besoldungsdienstalter in Abzug zu bringen, um eine doppelte Abgeltung ein und desselben Zeitraums zu vermeiden (individueller Vorbildungsausgleich). Der feste und der individuelle Vorbildungsausgleich bilden gemeinsam den Vorbildungsausgleich. Ein Vorbildungsausgleich ist anlässlich
@@ -211,8 +211,8 @@ nach Maßgabe der Abs. 2 bis 5 zu bemessen. Überstellung ist die Ernennung zur 
 (4a) Die Regelstudiendauer gemäß Abs. 4 beträgt bei Studien, denen nach den jeweils geltenden studienrechtlichen Vorschriften ECTS-Anrechnungspunkte zugeordnet sind, je sechs Monate (ein Semester) für 30 ECTS-Anrechnungspunkte an zu erbringender Studienleistung, mindestens jedoch
 - 1. vier Jahre (240 ECTS-Anrechnungspunkte) bei Diplomstudien,
 - 2. drei Jahre (180 ECTS-Anrechnungspunkte) bei Bachelor-Studien,
-- 3. eineinhalb Jahre (90 ECTS-Anrechnungspunkte) bei Master-Studien für das Lehramt Sekundarstufe (Allgemeinbildung),
-- 4. ein Jahr (60 ECTS-Anrechnungspunkte) bei Master-Studien für das Lehramt Primarstufe und für das Lehramt Sekundarstufe (Berufsbildung) und
+- 3. eineinhalb Jahre (90 ECTS-Anrechnungspunkte) bei Master-Studien gemäß dem Bundesrahmengesetz zur Einführung einer neuen Ausbildung für Pädagoginnen und Pädagogen, BGBl. I Nr. 124/2013, für das Lehramt Sekundarstufe (Allgemeinbildung),
+- 4. ein Jahr (60 ECTS-Anrechnungspunkte) bei Master-Studien gemäß dem Bundesrahmengesetz zur Einführung einer neuen Ausbildung für Pädagoginnen und Pädagogen, BGBl. I Nr. 124/2013, für das Lehramt Primarstufe und für das Lehramt Sekundarstufe (Berufsbildung) und
 - 5. zwei Jahre (120 ECTS-Anrechnungspunkte) bei sonstigen Master-Studien.
 Bei sonstigen Studien bestimmt sich die Regelstudiendauer nach den jeweils geltenden studienrechtlichen Vorschriften. Wurde das Studium vor Ablauf der Regelstudiendauer durch positive Beurteilung der letzten zu erbringenden Studienleistung abgeschlossen und wurden dabei von der Hochschule keine vor Studienbeginn erbrachten Leistungen als Ersatz für Studienleistungen anerkannt, so ist statt dem Ablauf der Regelstudiendauer der Tag der Beurteilung der letzten Prüfung, Lehrveranstaltung oder wissenschaftlichen Arbeit des Studiums maßgebend.
 (5) Ein fester Vorbildungsausgleich ist bei einer Beamtin oder einem Beamten einer akademischen Verwendungs- oder Besoldungsgruppe in Abzug zu bringen, wenn sie oder er kein Studium gemäß Z 1.12 oder Z 1.12a der Anlage 1 zum BDG 1979 oder im Master-Bereich ausschließlich das Bachelor-Studium gemäß Z 1.12a der Anlage 1 zum BDG 1979 abgeschlossen hat. Dieser feste Vorbildungsausgleich beträgt
