@@ -330,11 +330,11 @@ Die Berichte sind schriftlich zu erstatten, sofern das Gericht nicht anderes bes
 (4) Für die Tätigkeit des Vermittlers gilt § 29a Abs. 4 und 5 sinngemäß.
 
 ## § 29c
-<!-- {"label":"§ 29c","id":"NOR40120420","since":"2010-09-01","amended_by":"BGBl. I Nr. 64/2010"} -->
+<!-- {"label":"§ 29c","id":"NOR40269730","since":"2025-09-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
-**Betreuung während des Strafvollzugs durch elektronisch überwachten Hausarrest**
-§ 29c. (1) An der Betreuung des Strafgefangenen während des Strafvollzugs durch elektronisch überwachten Hausarrest wirken auf Ersuchen der Justizanstalten in der Sozialarbeit erfahrene Personen als Betreuer mit.
-(2) Der Betreuer unterrichtet den Strafgefangenen über das Wesen des Strafvollzugs durch elektronisch überwachten Hausarrest und unterstützt den Beschuldigten bei der Einhaltung der ihm auferlegten Bedingungen (§ 156b Abs. 2 StVG).
+**Vorbereitung und Betreuung während des Strafvollzuges durch elektronisch überwachten Hausarrest**
+§ 29c. (1) An der Vorbereitung der Entscheidung (§ 156d Abs. 1 StVG) und der Betreuung des Strafgefangenen während des Strafvollzugs durch elektronisch überwachten Hausarrest (§ 156d Abs. 2 StVG) wirken auf Ersuchen der Justizanstalten in der Sozialarbeit erfahrene Personen als Betreuer mit.
+(2) Der Betreuer erhebt die entscheidungsrelevanten Umstände (§ 156c Abs. 1 und Abs. 1a StVG), unterrichtet den Antragsteller über das Wesen des Strafvollzugs durch elektronisch überwachten Hausarrest und unterstützt den Inhaftierten bei der Einhaltung der ihm auferlegten Bedingungen (§ 156b Abs. 2 StVG).
 (3) Für die Tätigkeit des Betreuers sind die Bestimmungen des Zweiten und Dritten Abschnittes sinngemäß anzuwenden.
 
 ## § 29d
