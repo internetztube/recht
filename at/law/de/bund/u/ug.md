@@ -983,8 +983,10 @@ erhebt.
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40271209","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Verschwiegenheitspflicht**
-§ 48. Die Mitglieder von Kollegialorganen und andere Universitätsorgane sind zur Amtsverschwiegenheit verpflichtet (Art. 20 Abs. 3 B-VG).
+**Zugang zu Informationen und proaktive Veröffentlichungspflicht**
+§ 48. (1) Die Universitäten unterliegen der Informationspflicht nach Art. 22a BVG und haben Informationen von allgemeinem Interesse in einer für jedermann zugänglichen Art und Weise zu veröffentlichen, soweit und solange diese nicht gemäß Abs. 3 geheim zu halten sind.
+(2) Der Zugang zu Informationen ist darüber hinaus auf Antrag zu gewähren. Die Antragstellerinnen und Antragsteller haben die Informationen möglichst präzise zu bezeichnen (§ 7 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024).
+(3) Die Mitglieder von gemäß diesem Bundesgesetz sowie durch den Organisationsplan und die Satzung der Universität eingerichteten Kollegialorganen sowie andere Universitätsorgane sind zur Geheimhaltung verpflichtet, soweit und solange dies aus den Gründen des Art. 22a Abs. 2 BVG erforderlich und gesetzlich nicht anderes bestimmt ist. Insbesondere sind Informationen geheim zu halten, die gemäß § 6 Abs. 1 IFG nicht zur Veröffentlichung bestimmt und auch nicht auf Antrag zugänglich zu machen sind.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40109722","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
