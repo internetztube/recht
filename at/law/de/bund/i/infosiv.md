@@ -31,14 +31,14 @@ language_status: "official"
 - 5. technische Geräte, technische Systeme und deren Teilkomponenten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40137125","since":"2012-03-15","amended_by":"BGBl. II Nr. 67/2012"} -->
+<!-- {"label":"§ 3","id":"NOR40271236","since":"2025-09-01","amended_by":"BGBl. II Nr. 169/2025"} -->
 
 **Klassifizierungsstufen**
 § 3. (1) Klassifizierte Informationen sind zu qualifizieren als
-- 1. EINGESCHRÄNKT (E), wenn die unbefugte Weitergabe der Informationen den in Art. 20 Abs. 3 B-VG genannten Interessen zuwiderlaufen würde,
+- 1. EINGESCHRÄNKT (E), wenn die unbefugte Weitergabe der Informationen den in § 6 Abs. 1 Informationsfreiheitsgesetz, IFG, BGBl I Nr. 5/2024 genannten Interessen zuwiderlaufen würde,
 - 2. VERTRAULICH (V), wenn die Informationen nach anderen Bundesgesetzen unter strafrechtlichem Geheimhaltungsschutz stehen und ihre Geheimhaltung im öffentlichen Interesse gelegen ist,
-- 3. GEHEIM (G), wenn die Informationen vertraulich sind und ihre Preisgabe zudem die Gefahr einer erheblichen Schädigung der in Art. 20 Abs. 3 B-VG genannten Interessen schaffen würde,
-- 4. STRENG GEHEIM (SG), wenn die Informationen geheim sind und überdies ihr bekannt werden eine schwere Schädigung der in Art. 20 Abs. 3 B-VG genannten Interessen wahrscheinlich machen würde.
+- 3. GEHEIM (G), wenn die Informationen vertraulich sind und ihre Preisgabe zudem die Gefahr einer erheblichen Schädigung der in § 6 Abs. 1 IFG genannten Interessen schaffen würde,
+- 4. STRENG GEHEIM (SG), wenn die Informationen geheim sind und überdies ihr bekannt werden eine schwere Schädigung der in § 6 Abs. 1 IFG genannten Interessen wahrscheinlich machen würde.
 (2) Die Klassifizierung, Deklassifizierung sowie die Herabstufung einer Information erfolgt durch ihren Urheber. Die Deklassifizierung ist schriftlich festzuhalten. Empfänger einer klassifizierten Information sind von der Deklassifizierung zu informieren.
 
 ## § 4
