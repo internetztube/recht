@@ -965,11 +965,11 @@ es sei denn, die Meldung ist vorsätzlich unwahr abgegeben worden. Dem Arbeitgeb
 Anm. 1: Z 30 der Novelle BGBl. I Nr. 66/2020 lautet: „§ 63 Abs. 5 2. Satz wird das Wort „Berufsberufsbefugnis“ durch das Wort „Berufsbefugnis“ ersetzt.“. Das zu ersetzende Wort befindet sich im 1. Satz.)
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40194391","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
+<!-- {"label":"§ 64","id":"NOR40271433","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Verschwiegenheitspflicht**
-§ 64. (1) Die Behörde ist verpflichtet, über persönliche Verhältnisse, Einrichtungen und Geschäfts- und Betriebsverhältnisse, die ihr in Wahrnehmung ihrer Aufgaben in der Behörde zur Kenntnis gelangen, Verschwiegenheit zu bewahren. Jede Verwertung von Geschäfts- und Betriebsgeheimnissen ist ihr untersagt.
-(2) Von der Verschwiegenheitspflicht kann auf Verlangen eines Gerichtes oder einer Behörde der Bundesminister für Wissenschaft, Forschung und Wirtschaft entbinden. Gegenüber dem Bundesminister für Wissenschaft, Forschung und Wirtschaft bestehen keine Verschwiegenheitspflichten.
+**Geheimhaltungspflicht**
+§ 64. (1) Die Behörde und alle nach diesem Bundesgesetz errichteten Beiräte und Ausschüsse, alle ihre Mitarbeiter sowie die Experten und deren Mitarbeiter sind verpflichtet, die ihnen ausschließlich aus ihrer Tätigkeit bekannt gewordenen Tatsachen geheim zu halten, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist. Jede Offenbarung oder Verwertung von Geschäfts- und Betriebsgeheimnissen ist untersagt.
+(2) Der Bundesminister für Wirtschaft, Energie und Tourismus kann auf Verlangen eines Gerichtes oder einer Behörde von der Geheimhaltungspflicht entbinden. Gegenüber dem Bundesminister für Wirtschaft, Energie und Tourismus besteht keine Geheimhaltungspflicht nach Abs. 1.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40155982","since":"2014-01-01"} -->
