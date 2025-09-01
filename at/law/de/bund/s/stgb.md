@@ -567,7 +567,7 @@ zu einer Freiheitsstrafe verurteilt oder gegen den wegen einer solchen Handlung 
 (3) Die Organe des öffentlichen Sicherheitsdienstes sind zur Erfüllung der den Sicherheitsbehörden gemäß Abs. 2 übertragenen Aufgaben zur Feststellung der Identität einer Person nach den Vorschriften des Sicherheitspolizeigesetzes ermächtigt, wenn aufgrund bestimmter Tatsachen anzunehmen ist, sie stehe unter gerichtlicher Aufsicht und habe die ihr erteilten Weisungen nicht befolgt oder sonst ein Verhalten gesetzt, das mit den Zwecken der gerichtlichen Aufsicht nicht vereinbar ist.
 
 ## § 52b
-<!-- {"label":"§ 52b","id":"NOR40250136","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+<!-- {"label":"§ 52b","id":"NOR40270788","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Gerichtliche Aufsicht bei staatsfeindlichen und terroristischen Strafsachen sowie Völkermord, Verbrechen gegen die Menschlichkeit, Kriegsverbrechen**
 § 52b. (1) Wird ein Rechtsbrecher, der
@@ -2507,18 +2507,19 @@ unter Ausnützung seiner Stellung dieser Person gegenüber eine geschlechtliche 
 (2) Wer eine Person (Abs. 1) mit dem Vorsatz, daß sie in einem anderen Staat als in dem, dessen Staatsangehörigkeit sie besitzt oder in dem sie ihren gewöhnlichen Aufenthalt hat, der Prostitution nachgehe, durch Täuschung über dieses Vorhaben verleitet oder mit Gewalt oder durch gefährliche Drohung nötigt, sich in einen anderen Staat zu begeben, oder sie mit Gewalt oder unter Ausnützung ihres Irrtums über dieses Vorhaben in einen anderen Staat befördert, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 
 ## § 218
-<!-- {"label":"§ 218","id":"NOR40194050","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
+<!-- {"label":"§ 218","id":"NOR40270781","since":"2025-09-01","amended_by":"BGBl. I Nr. 45/2025"} -->
 
 **Sexuelle Belästigung und öffentliche geschlechtliche Handlungen**
 § 218. (1) Wer eine Person durch eine geschlechtliche Handlung
 - 1. an ihr oder
 - 2. vor ihr unter Umständen, unter denen dies geeignet ist, berechtigtes Ärgernis zu erregen,
-belästigt, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(1a) Nach Abs. 1 ist auch zu bestrafen, wer eine andere Person durch eine intensive Berührung einer der Geschlechtssphäre zuzuordnenden Körperstelle in ihrer Würde verletzt.
+belästigt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(1a) Ebenso ist zu bestrafen, wer eine andere Person durch eine intensive Berührung einer der Geschlechtssphäre zuzuordnenden Körperstelle in ihrer Würde verletzt.
+(1b) Ebenso ist zu bestrafen, wer eine andere Person belästigt, indem er ihr im Wege einer Telekommunikation oder unter Verwendung eines Computersystems eine Bildaufnahme, die wesentlich menschliche Genitalien zeigt, eine vergleichbare bearbeitete Bildaufnahme oder vergleichbares künstlich erstelltes Material unaufgefordert und absichtlich übermittelt.
 (2) Ebenso ist zu bestrafen, wer öffentlich und unter Umständen, unter denen sein Verhalten geeignet ist, durch unmittelbare Wahrnehmung berechtigtes Ärgernis zu erregen, eine geschlechtliche Handlung vornimmt.
 (2a) Wer wissentlich an einer Zusammenkunft mehrerer Menschen teilnimmt, die darauf abzielt, dass eine sexuelle Belästigung nach Abs. 1 Z 1 oder Abs. 1a begangen werde, ist, wenn es zu einer solchen Tat gekommen ist, mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen.
 (2b) Wer eine sexuelle Belästigung nach Abs. 1 Z 1 oder Abs. 1a mit mindestens einer weiteren Person in verabredeter Verbindung begeht, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
-(3) Im Falle der Abs. 1 und 1a ist der Täter nur mit Ermächtigung der verletzten Person zu verfolgen.
+(3) Der Täter ist nach Abs. 1, 1a oder 1b nur zu bestrafen, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist. Er ist im Fall des Abs. 1, 1a oder 1b nur mit Ermächtigung der verletzten Person zu verfolgen.
 
 ## § 219
 <!-- {"label":"§ 219","id":"NOR12029768","since":"1975-01-01"} -->
@@ -3442,7 +3443,7 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (3) Wer die Tat in Bezug auf einen 3 000 Euro übersteigenden Vorteil begeht, ist mit Freiheitsstrafe bis zu drei Jahren, übersteigt der Vorteil jedoch 50 000 Euro mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 ## § 310
-<!-- {"label":"§ 310","id":"NOR40166562","since":"2014-12-30","amended_by":"BGBl. I Nr. 101/2014"} -->
+<!-- {"label":"§ 310","id":"NOR40270789","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Verletzung des Amtsgeheimnisses**
 § 310. (1) Ein Beamter oder ehemaliger Beamter, der ein ihm ausschließlich kraft seines Amtes anvertrautes oder zugänglich gewordenes Geheimnis offenbart oder verwertet, dessen Offenbarung oder Verwertung geeignet ist, ein öffentliches oder ein berechtigtes privates Interesse zu verletzen, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
@@ -3736,11 +3737,12 @@ C. Die durch lit. A dieses Artikels geänderten Strafbestimmungen sind in Strafs
 (2) Die Bundesministerin bzw. der Bundesminister für Justiz hat die Anwendung der §§ 265a, 304 Abs. 1a und 307 Abs. 1a StGB durch die Staatsanwaltschaften und Gerichte für den Zeitraum bis 31. Dezember 2027 zu evaluieren und dem Nationalrat spätestens bis zum 30. Juni 2028 einen Bericht über das Ergebnis der Evaluierung vorzulegen. Im Bericht ist auch die Anzahl der in Zusammenhang mit den genannten Bestimmungen geführten Verfahren (Anzeigen, anonyme Hinweise, Zurücklegungen von Anzeigen, Ermittlungsverfahren, Einstellungen von Ermittlungsverfahren, Anklagen, Urteile, Rechtsmittelentscheidungen) anzuführen
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40252087","since":"2023-04-21"} -->
+<!-- {"label":"Art. 3","id":"NOR40270782","since":"2025-09-01"} -->
 
 **Artikel 3**
-**Umsetzung von Richtlinien der Europäischen Union (Anm.: aus BGBl. I Nr. 40/2023 zu § 278c, BGBl. Nr. 60/1974)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie (EU) 2017/541 zur Terrorismusbekämpfung, ABl. Nr. L 88 vom 31.3.2017, S. 6.
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 45/2025, zu § 218, BGBl. Nr. 60/1974)**
+Art. 1 Z 3 dieses Bundesgesetzes dient der Umsetzung der Richtlinie (EU) 2024/1385 zur Bekämpfung von Gewalt gegen Frauen und häuslicher Gewalt, ABl. Nr. L 2024/1358 vom 24.05.2024.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR40208387","since":"2018-10-26"} -->
