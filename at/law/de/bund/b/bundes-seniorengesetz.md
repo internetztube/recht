@@ -144,10 +144,10 @@ bestellt.
 (3) Der Beirat faßt seine Beschlüsse mit einer Mehrheit von zwei Dritteln der anwesenden Mitglieder. Eine Stimmenthaltung ist unzulässig.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12016825","since":"1998-07-01"} -->
+<!-- {"label":"§ 15","id":"NOR40271118","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Öffentlichkeit**
-§ 15. Die Sitzungen des Beirates sind nicht öffentlich. Die Teilnehmer an den Sitzungen sind zur Amtsverschwiegenheit verpflichtet.
+§ 15. Die Sitzungen des Beirates sind nicht öffentlich. Die Teilnehmer an den Sitzungen sind zur Geheimhaltung, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist, verpflichtet.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40142932","since":"2013-01-01","amended_by":"BGBl. I Nr. 94/2012"} -->
