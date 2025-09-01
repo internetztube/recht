@@ -114,14 +114,11 @@ in das Gesundheitsberuferegister eintragen lassen.
 (2) Das Verzeichnis gemäß Abs. 1 hat die unter § 6 Abs. 2 Z 1 bis 7, 9 und 21 angeführten Daten zu enthalten. § 6 Abs. 4 und 5 ist hinsichtlich dieser Daten anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40186850","since":"2017-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40271194","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Verschwiegenheitspflicht**
-§ 8. (1) Die Organe und das Personal der Gesundheit Österreich GmbH, der Bundesarbeitskammer und der Arbeiterkammern sind, soweit sie nicht anderen gesetzlichen Verschwiegenheitspflichten unterliegen, zur Geheimhaltung aller ihnen aus ihrer Tätigkeit nach diesem Bundesgesetz bekannt gewordenen Tatsachen verpflichtet.
-(2) Von dieser Verpflichtung hat der/die Bundesminister/in für Gesundheit und Frauen auf Verlangen eines Gerichts, einer Verwaltungsbehörde oder der Volksanwaltschaft zu entbinden, wenn dies im Interesse der Rechtspflege oder im sonstigen öffentlichen Interesse liegt.
-(3) Auf Verlangen des/der zur Verschwiegenheit Verpflichteten kann diese/r durch den/die Bundesminister/in für Gesundheit und Frauen von der Verschwiegenheitspflicht entbunden werden, wenn
-- 1. die Aussage vor Gericht oder einer Verwaltungsbehörde Tatsachen betreffen könnte, die der Verschwiegenheitspflicht unterliegen, und
-- 2. die Entbindung im Interesse der Rechtspflege oder im sonstigen öffentlichen Interesse liegt.
+**Geheimhaltungspflicht**
+§ 8. (1) Das Personal der Gesundheit Österreich GmbH, der Bundesarbeitskammer und der Arbeiterkammern ist, soweit es nicht schon nach anderen gesetzlichen Bestimmungen zur Geheimhaltung verpflichtet ist, zur Geheimhaltung über alle ihm aus seiner Tätigkeit aus diesem Bundesgesetz bekannt gewordenen Informationen verpflichtet, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist.
+(2) Von dieser Verpflichtung hat es der Bundesminister für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz auf Verlangen eines Gerichtes oder einer Verwaltungsbehörde oder sofern sich aus der Ladung erkennen lässt, dass der Gegenstand der Aussage vor Gericht oder einer Verwaltungsbehörde der Geheimhaltungspflicht unterliegen könnte, auf Verlangen der/des Betroffenen zu entbinden, wenn dies im Interesse der Rechtspflege oder im sonstigen öffentlichen Interesse liegt.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40215322","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -382,10 +379,10 @@ sind gleichzeitig mit der Eintragung des in Z 2 genannten Gesundheits- und Krank
 § 27. Die Dienstgeber/innen können die im § 12 genannten Daten für die in § 26 Abs. 1 genannten Personen mittels elektronischer Datenfernübertragung in vom Hauptverband der österreichischen Sozialversicherungsträger festgelegten einheitlichen Datensätzen melden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40186870","since":"2017-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40271196","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Strafbestimmungen**
-§ 28. (1) Wer der Verschwiegenheitspflicht gemäß § 8 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 3 000 Euro zu bestrafen.
+§ 28. (1) Wer der Geheimhaltungspflicht gemäß § 8 Abs. 1 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 3 000 Euro zu bestrafen.
 (2) Der Versuch ist strafbar.
 
 ## § 28a

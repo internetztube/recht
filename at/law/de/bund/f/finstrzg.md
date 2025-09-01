@@ -194,12 +194,13 @@ Der Begriff „Geldstrafen oder Geldbuße“ umfasst weder Anordnungen über die
 - 4. die Identifizierung von Inhabern einer bestimmten IP-Adresse.
 
 ## § 8d
-<!-- {"label":"§ 8d","id":"NOR40202815","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+<!-- {"label":"§ 8d","id":"NOR40271158","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Vollstreckung**
 § 8d. (1) Die Finanzstrafbehörde führt die in der Europäischen Ermittlungsanordnung angegebene Ermittlungsmaßnahme in derselben Weise durch, als wäre sie im Rahmen eines innerstaatlichen Finanzstrafverfahrens durchzuführen.
 (2) Die Ermittlungsmaßnahme ist so bald als möglich, jedenfalls binnen 90 Tagen nach Entscheidung über die Vollstreckung durchzuführen. Die Durchführung der Ermittlungsmaßnahme oder Übermittlung der Beweismittel ist so lange aufzuschieben, als der Zweck der Europäischen Ermittlungsanordnung oder laufender Ermittlungen andernfalls gefährdet wäre oder die Beweismittel in einem innerstaatlichen Verfahren benötigt werden.
 (3) Die in der Europäischen Ermittlungsanordnung angegebenen Form- oder Verfahrensvorschriften sowie Fristen sind einzuhalten, soweit diese nicht im Widerspruch zu den innerstaatlichen Rechtsgrundsätzen stehen. Können diese oder die Frist gemäß Abs. 2 nicht eingehalten werden oder erscheinen im Einzelfall weitere Maßnahmen erforderlich, ist die Anordnungsbehörde hiervon zu unterrichten.
+(4) Die Anordnungsbehörde ist zu verständigen, bevor Sachverhalt oder Inhalt einer Europäischen Ermittlungsanordnung veröffentlicht werden.
 
 ## § 8e
 <!-- {"label":"§ 8e","id":"NOR40202816","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
