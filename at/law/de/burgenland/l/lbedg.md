@@ -314,7 +314,7 @@ Die Bediensteten haben als Vorgesetzte ihren Mitarbeiterinnen und Mitarbeitern u
 - 2. wenn und solange hinreichende Gründe für die Annahme vorliegen, die Strafbarkeit der Tat werde binnen kurzem durch schadensbereinigende Maßnahmen entfallen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40021764","since":"2020-01-01"} -->
+<!-- {"label":"§ 17","id":"LBG40028376","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 17**
 **Amtsverschwiegenheit**
@@ -512,7 +512,7 @@ Diese Verwendungsbeschränkungen gelten auch im Verhältnis zwischen Bedienstete
 (3) Abs. 1 und 2 sind auf befristete Betrauungen mit einem Arbeitsplatz gemäß § 28 Abs. 4 und auf Verwendungen gemäß § 8 Abs. 1 und Abs. 2 Z 1 und 4 nicht anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40025593","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+<!-- {"label":"§ 33","id":"LBG40028377","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **§ 33**
 **Telearbeit**
@@ -2116,7 +2116,7 @@ mitzuberücksichtigen.
 (8) Für Vertragsbedienstete gemäß Abs. 1 ist die Höhe einer fiktiven Abfertigung im Sinne des § 82 Bgld. LVBG 2013 am Tag vor der Wirksamkeit der Optionserklärung festzustellen. Diese ist mit Dienstgebererklärung der oder dem Bediensteten mitzuteilen. Endet das Dienstverhältnis, entsteht unter den Voraussetzungen des § 82 Bgld. LVBG 2013, Anspruch auf den gemäß dem ersten Satz festgestellten Betrag, erhöht um denselben Prozentsatz, wie sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 seit der Wirksamkeit der Erklärung erhöht hat.
 
 ## § 138
-<!-- {"label":"§ 138","id":"LBG40021885","since":"2020-01-01"} -->
+<!-- {"label":"§ 138","id":"LBG40028378","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
 
 **17. Abschnitt**
 **Sonderbestimmungen für sonstige Organe**
@@ -2231,7 +2231,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 18. Richtlinie 2022/2041/EU über angemessene Mindestlöhne in der Europäischen Union, ABl. Nr. L 275 vom 25.10.2022 S. 33.
 
 ## § 144
-<!-- {"label":"§ 144","id":"LBG40028279","since":"2025-07-17","amended_by":"LGBl. Nr. 55/2025"} -->
+<!-- {"label":"§ 144","id":"LBG40028379","since":"2025-09-01"} -->
 
 **§ 144**
 **Inkrafttreten, Außerkrafttreten**
@@ -2268,6 +2268,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 1. § 99 Abs. 2, § 127 Abs. 7, § 135 Abs. 2, 5 bis 7, § 136 Abs. 2 und Anlage 2 mit 1. Jänner 2025;
 - 2. § 13 Abs. 2 und § 141 mit dem der Kundmachung folgenden Tag.
 (20) § 68 in der Fassung des Gesetzes LGBl. Nr. 55/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(21) Das Inhaltsverzeichnis, §§ 17, 33 Abs. 1 und § 138 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40026582","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
