@@ -87,24 +87,20 @@ Die Tierärztekammer ist verpflichtet, die rechtskräftigen Urteile im Sinne der
 (3) Hinsichtlich der Übermittlung von personenbezogenen Daten gemäß § 5 sowie bei der Verarbeitung personenbezogener Daten gemäß Abs. 1 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 Datenschutz-Grundverordnung ausgeschlossen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40141824","since":"2012-08-15"} -->
+<!-- {"label":"§ 7","id":"NOR40271099","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Verschwiegenheitspflicht**
-§ 7. (1) Die Organe, die Funktionärinnen und Funktionäre sowie das Personal der Tierärztekammer sind, soweit sie nicht anderen gesetzlichen Verschwiegenheitspflichten unterliegen, zur Verschwiegenheit über alle in Ausübung ihres Amtes bekannt gewordenen Tatsachen, deren Geheimhaltung im Interesse der Tierärztekammer, einer Gebietskörperschaft oder der Kammermitglieder geboten ist, verpflichtet.
-(2) Von dieser Verpflichtung hat die Aufsichtsbehörde auf Verlangen eines Gerichts, einer Verwaltungsbehörde oder der Volksanwaltschaft zu entbinden, wenn dies im Interesse der Rechtspflege oder im sonstigen öffentlichen Interesse liegt.
-(3) Auf Verlangen der bzw. des zur Verschwiegenheit Verpflichteten kann diese bzw. dieser durch die Aufsichtsbehörde von der Verschwiegenheitspflicht entbunden werden, wenn
-- 1. die Aussage vor Gericht, einer Verwaltungsbehörde oder der Volksanwaltschaft Tatsachen betreffen könnte, die der Verschwiegenheitspflicht unterliegen, und
-- 2. die Entbindung im Interesse der Rechtspflege oder im sonstigen öffentlichen Interesse liegt.
+**Geheimhaltungspflicht**
+§ 7. (1) Die Organe, die Funktionärinnen und Funktionäre sowie das Personal der Tierärztekammer sind zur Geheimhaltung über alle in Ausübung dieser Tätigkeit bekannt gewordenen Tatsachen, deren Geheimhaltung im Interesse der unbeeinträchtigten Vorbereitung einer Entscheidung, im Sinne der unbeeinträchtigten rechtmäßigen Willensbildung und ihrer unmittelbaren Vorbereitung, zur Abwehr eines erheblichen wirtschaftlichen oder finanziellen Schadens der Organe, Gebietskörperschaften oder der Tierärztekammer oder im überwiegenden berechtigten Interesse eines anderen erforderlich und verhältnismäßig sind und gesetzlich nicht anderes bestimmt ist, verpflichtet.
+(2) Von dieser Verpflichtung hat sie die Aufsichtsbehörde auf Verlangen eines Gerichtes oder einer Verwaltungsbehörde oder sofern sich aus der Ladung erkennen lässt, dass der Gegenstand der Aussage vor Gericht oder einer Verwaltungsbehörde der Geheimhaltungspflicht unterliegen könnte, auf Verlangen der/des Betroffenen zu entbinden, wenn dies im Interesse der Rechtspflege oder im sonstigen öffentlichen Interesse liegt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40203861","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40271100","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Auskunftspflicht und Mitgliederinformation**
-§ 8. (1) Die Tierärztekammer ist verpflichtet, den Kammermitgliedern über Angelegenheiten ihres Wirkungsbereichs Auskünfte zu erteilen, soweit die Verschwiegenheitspflicht gemäß § 7 oder eine andere gesetzliche Verschwiegenheitspflicht dem nicht entgegensteht.
+§ 8. (1) Die Tierärztekammer ist verpflichtet, den Kammermitgliedern über Angelegenheiten ihres Wirkungsbereichs Auskünfte zu erteilen, soweit die Geheimhaltungspflicht gemäß § 7 oder eine andere gesetzliche Geheimhaltungspflicht dem nicht entgegensteht.
 (2) Auskünfte gemäß Abs. 1 sind nur insoweit zu erteilen, als
 - 1. dadurch die ordnungsgemäße Erledigung ihrer gesetzlichen Aufgaben nicht verhindert wird und
 - 2. diese nicht offensichtlich mutwillig verlangt werden.
-Das Auskunftspflichtgesetz, BGBl. Nr. 357/1990, ist anzuwenden.
 (3) Für über die gesetzliche Auskunftspflicht hinausgehende Leistungen kann die Tierärztekammer eine angemessene finanzielle Abgeltung verlangen.
 (4) Die Tierärztekammer – sowie ein von ihr allenfalls beauftragter Auftragsverarbeiter gemäß Art. 4 Z 8 Datenschutz-Grundverordnung – kann den Kammermitgliedern Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an Kammermitglieder, die der Erfüllung der der Tierärztekammer übertragenen Aufgaben dienen, bedürfen keiner Einwilligung der Empfänger nach § 107 Telekommunikationsgesetz 2003 (TKG), BGBl. I Nr. 70.
 
@@ -1041,20 +1037,20 @@ zu verständigen.
 (6) Die verhängten Geldstrafen sowie die von der bzw. dem Bestraften zu tragenden Kosten des Disziplinarverfahrens fließen der Tierärztekammer zu und können von dieser nach dem Verwaltungsvollstreckungsgesetz 1991 (VVG), BGBl. Nr. 53, eingebracht werden.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40141898","since":"2012-08-15"} -->
+<!-- {"label":"§ 81","id":"NOR40271101","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Mitteilungen an die Öffentlichkeit**
 § 81. (1) Mitteilungen an die Öffentlichkeit über den Verlauf und die Ergebnisse eines Disziplinarverfahrens, über den Inhalt der Disziplinarakten sowie über den Inhalt einer mündlichen Verhandlung und der Disziplinarentscheidungen sind, außer im Fall des § 64 Abs. 6, untersagt.
-(2) Das Kammermitglied, auf das sich das Disziplinarverfahren bezogen hat, darf jedoch über den Ausgang des Disziplinarverfahrens soweit berichten, als es damit nicht seine berufliche Verschwiegenheitspflicht verletzt.
+(2) Das Kammermitglied, auf das sich das Disziplinarverfahren bezogen hat, darf jedoch über den Ausgang des Disziplinarverfahrens soweit berichten, als es damit nicht seine berufliche Geheimhaltungspflicht verletzt.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40141899","since":"2012-08-15"} -->
+<!-- {"label":"§ 82","id":"NOR40271102","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **6. Hauptstück**
 **1. Abschnitt**
 **Strafbestimmungen**
 **Strafbestimmungen**
-§ 82. (1) Wer der Verschwiegenheitspflicht gemäß §§ 7 und 81 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 2.500,-- Euro zu bestrafen.
+§ 82. (1) Wer der Geheimhaltungspflicht gemäß §§ 7 und 81 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 2.500,-- Euro zu bestrafen.
 (2) Auch der Versuch ist strafbar.
 
 ## § 83
