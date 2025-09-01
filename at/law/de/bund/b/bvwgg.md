@@ -149,6 +149,25 @@ Die §§ 31 Abs. 1 und Abs. 2 letzter Satz, 32 Abs. 5 und 6, 32a Abs. 1 erster S
 (8) Die fachkundigen Laienrichter und Ersatzrichter sind in Ausübung ihres Amtes unabhängig; sie haben hiebei die mit dem Richteramt verbundenen Befugnisse in vollem Umfang.
 (9) Den fachkundigen Laienrichtern und Ersatzrichtern gebührt für die Erfüllung ihrer Aufgaben eine Entschädigung. Die Höhe dieser Entschädigung legt der Bundeskanzler durch Verordnung fest.
 
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40271295","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+
+**Geheimhaltungspflicht der Laienrichter**
+§ 12a. (1) Die fachkundigen Laienrichter und Ersatzrichter sind über alle ihnen ausschließlich aus ihrer Tätigkeit im Verfahren bekanntgewordenen Tatsachen gegenüber jedermann zur Geheimhaltung verpflichtet, soweit und solange dies
+- 1. aus zwingenden integrations- oder außenpolitischen Gründen oder
+- 2. im Interesse der nationalen Sicherheit oder
+- 3. im Interesse der umfassenden Landesverteidigung oder
+- 4. im Interesse der Aufrechterhaltung der öffentlichen Ordnung und Sicherheit oder
+- 5. zur Vorbereitung einer Entscheidung oder
+- 6. zur Abwehr eines erheblichen wirtschaftlichen oder finanziellen Schadens einer Gebietskörperschaft oder eines sonstigen Selbstverwaltungskörpers oder
+- 7. zur Wahrung überwiegender berechtigter Interessen eines anderen
+erforderlich und verhältnismäßig ist (Geheimhaltung).
+(2) Hat der Laienrichter oder Ersatzrichter vor Gericht oder vor einer Verwaltungsbehörde auszusagen und lässt sich aus der Ladung erkennen, dass der Gegenstand der Aussage der Pflicht zur Geheimhaltung unterliegen könnte, so hat er dies dem Präsidenten zu melden. Dieser hat zu entscheiden, ob der Laienrichter oder Ersatzrichter von der Pflicht zur Geheimhaltung zu entbinden ist. Er hat dabei das Interesse an der Geheimhaltung gegen das Interesse an der Aussage abzuwägen, wobei der Zweck des Verfahrens sowie der dem Laienrichter oder Ersatzrichter allenfalls drohende Schaden zu berücksichtigen sind. Die Entbindung kann unter der Voraussetzung ausgesprochen werden, dass die Öffentlichkeit von dem Teil der Aussage, der den Gegenstand der Entbindung bildet, ausgeschlossen wird.
+(3) Lässt sich aus der Ladung nicht erkennen, dass der Gegenstand der Aussage der Pflicht zur Geheimhaltung unterliegen könnte, und stellt sich dies erst bei der Vernehmung des Laienrichters oder Ersatzrichters heraus, so hat er die Beantwortung weiterer Fragen zu verweigern. Bei fortdauerndem Interesse an der Aussage hat das Gericht oder die Verwaltungsbehörde die Entbindung des Laienrichters oder Ersatzrichters von der Pflicht zur Geheimhaltung beim Präsidenten zu beantragen. Die Entscheidung ist nach den im Abs. 2 festgelegten Grundsätzen zu treffen.
+(4) Die Pflicht zur Geheimhaltung besteht auch nach Beendigung der Tätigkeit des Laienrichters oder Ersatzrichters unverändert fort.
+(5) Der Laienrichter oder Ersatzrichter darf seine Ansicht über die von ihm zu erledigenden Rechtssachen außerhalb des Verfahrens nicht äußern.
+(6) Eine Meldung oder Hinweisgebung gemäß § 58b zweiter Satz RStDG unterliegt nicht der Pflicht zur Geheimhaltung und stellt keine Verletzung der Verschwiegenheitspflicht gemäß § 4 des Informationssicherheitsgesetzes – InfoSiG, BGBl. I Nr. 23/2002, dar. Der Laienrichter oder Ersatzrichter, der nachweislich ausreichend über den Umgang mit klassifizierten Informationen unterwiesen wurde, hat unbeschadet dessen den gesetzlichen Handlungsanweisungen des Geheimschutzes Folge zu leisten.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40146348","since":"2014-01-01"} -->
 
@@ -165,10 +184,11 @@ kann bei Bedarf die Besorgung von Angelegenheiten der Gerichtsbarkeit übertrage
 (5) Der Rechtspfleger ist an die Weisungen des nach der Geschäftsverteilung zuständigen Mitglieds gebunden; § 8 sowie §§ 9 Abs. 2 und 10 des Rechtspflegergesetzes – RpflG, BGBl. Nr. 560/1985, gelten sinngemäß. Das nach der Geschäftsverteilung zuständige Mitglied kann sich die Erledigung solcher Geschäfte unbeschränkt vorbehalten oder an sich ziehen; ist der Rechtspfleger befangen, hat es dies zu tun.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40146349","since":"2014-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40271293","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Amtssachverständige**
-§ 14. Dem Bundesverwaltungsgericht stehen in den Fällen des Art. 131 Abs. 2 erster Satz und Abs. 4 Z 2 des Bundes-Verfassungsgesetzes – B-VG, BGBl. Nr. 1/1930, die im Bereich der Vollziehung des Bundes tätigen Amtssachverständigen zur Verfügung.
+**Sachverständige und Dolmetscher**
+§ 14. (1) Dem Bundesverwaltungsgericht stehen in den Fällen des Art. 131 Abs. 2 erster Satz und Abs. 4 Z 2 des Bundes-Verfassungsgesetzes – B-VG, BGBl. Nr. 1/1930, die im Bereich der Vollziehung des Bundes tätigen Amtssachverständigen zur Verfügung.
+(2) Sachverständige, Dolmetscher und Dolmetscherinnen sind verpflichtet, die ihnen ausschließlich aus ihrer Tätigkeit im Verfahren bekanntgewordenen Tatsachen geheim zu halten, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40146350","since":"2014-01-01"} -->

@@ -233,6 +233,11 @@ language_status: "official"
 § 23. (1) Der Präsident des Rechnungshofes verkehrt mit dem Nationalrat und dessen Ausschüssen unmittelbar, und zwar persönlich oder durch die von ihm entsandten Vertreter.
 (2) Er ist verpflichtet, über Gegenstände seines Wirkungskreises dem Nationalrat und dessen Ausschüssen jederzeit Auskunft zu erteilen.
 
+## § 23a
+<!-- {"label":"§ 23a","id":"NOR40270767","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+
+§ 23a. Auf die Veröffentlichung von Informationen von allgemeinem Interesse (Art. 121 Abs. 5 BVG) sind § 2, § 3 Abs. 1, § 4 Abs. 1, § 5 Abs. 1 zweiter und dritter Satz und Abs. 2 und § 6 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, sinngemäß anzuwenden.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12003714","since":"1948-08-14"} -->
 
@@ -259,6 +264,11 @@ language_status: "official"
 (5) § 9 samt Überschrift in der Fassung des Art. 3 Z 2 des Budgetbegleitgesetzes 2011 tritt mit 1. Jänner 2013 in Kraft.
 (6) § 3a und § 24a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2024 treten mit 15. Juli 2024 in Kraft.
 (7) § 23a und § 25a in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft. § 23a ist nur auf Informationen von allgemeinem Interesse anzuwenden, die ab dem 1. September 2025 entstehen; früher entstandene Informationen von allgemeinem Interesse können nach Maßgabe der genannten Bestimmung veröffentlicht werden.
+
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40270768","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+
+§ 25a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12003716","since":"1948-08-14"} -->

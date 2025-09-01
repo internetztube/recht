@@ -57,11 +57,11 @@ language_status: "official"
 § 7. Wenn österreichische Staatsangehörige in einem fremden Staat Ersatzansprüche im Sinne dieses Bundesgesetzes überhaupt nicht oder nicht unter den gleichen Bedingungen geltend machen können wie Angehörige des betreffenden Staates, und wenn ihren Interessen auch nicht in anderer Weise durch den betreffenden Staat Rechnung getragen wird, kann die Bundesregierung durch Verordnung festlegen, daß den Angehörigen des betreffenden Staates Ansprüche auf Grund dieses Bundesgesetzes nicht zustehen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40148285","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40270761","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **II. Abschnitt**
 **Verfahren**
-§ 8. (1) Der Geschädigte soll den Rechtsträger, gegen den er den Ersatzanspruch geltend machen will, zunächst schriftlich auffordern, ihm binnen einer Frist von drei Monaten eine Erklärung zukommen zu lassen, ob er den Ersatzanspruch anerkennt oder den Ersatz ganz oder zum Teil ablehnt. Das im § 9 genannte Gericht kann dem Ersatzwerber für dieses Aufforderungsverfahren nach den Bestimmungen der ZPO über die Verfahrenshilfe einen Rechtsanwalt beigeben.
+§ 8. (1) Der Geschädigte soll den Rechtsträger, gegen den er den Ersatzanspruch geltend machen will, zunächst schriftlich auffordern, ihm binnen einer Frist von drei Monaten eine Erklärung zukommen zu lassen, ob er den Ersatzanspruch anerkennt oder den Ersatz ganz oder zum Teil ablehnt. Das im § 9 genannte Gericht kann dem Ersatzwerber für dieses Aufforderungsverfahren nach den Bestimmungen der Zivilprozessordnung – ZPO, RGBl. Nr. 113/1895, über die Verfahrenshilfe einen Rechtsanwalt beigeben.
 (2) Hat der Geschädigte den Rechtsträger zur Anerkennung eines Anspruches nicht oder nicht hinreichend deutlich aufgefordert oder die Klage vor Ablauf der Frist von drei Monaten erhoben oder den Anspruch erst im Laufe des Rechtsstreites geltend gemacht, so steht dem Rechtsträger, soweit er den Ersatzanspruch anerkennt oder erfüllt, für die Dauer von drei Monaten ab Geltendmachung, längstens jedoch bis zum Schluß der mündlichen Streitverhandlung, Kostenersatz nach § 45 ZPO zu.
 
 ## § 9
@@ -97,11 +97,11 @@ für haftbar erachtet, den Streit zu verkünden (§ 21 ZPO). Diese können dem R
 (2) Wenn die Klage auf Ersatz des Schadens gegen den Bund oder ein Land wegen einer Rechtsverletzung erhoben wird, die bereits Gegenstand einer Anklage gemäß den Art. 142 und 143 B-VG beim Verfassungsgerichtshof ist, kann das Gericht sein Verfahren über die Schadenersatzklage bis zur Fällung des Erkenntnisses des Verfassungsgerichtshofes unterbrechen. Das Gericht ist an das Erkenntnis des Verfassungsgerichtshofes ebenso wie an ein sonstiges rechtskräftiges gerichtliches Straferkenntnis über das Verschulden eines Organes gebunden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40148289","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40270762","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-§ 13. (1) Im Verfahren nach diesem Bundesgesetz sind weder das Organ noch die als Zeugen oder Sachverständigen zu vernehmenden Personen zur Wahrung des Amtsgeheimnisses verpflichtet.
-(2) Die Öffentlichkeit der Verhandlung ist auf Antrag einer Partei auch dann auszuschließen (§ 172 ZPO), wenn Tatsachen erörtert oder bewiesen werden müssen, die sonst durch das Amtsgeheimnis gedeckt wären.
-(3) Das Gericht hat überdies den anwesenden Personen auf Antrag einer Partei die Geheimhaltung von Tatsachen, die sonst durch das Amtsgeheimnis gedeckt wären, zur Pflicht zu machen. Dieser Beschluß ist im Verhandlungsprotokoll zu beurkunden. Die Verletzung der Pflicht zur Geheimhaltung ist ebenso zu bestrafen wie eine verbotene Veröffentlichung (§ 301 des Strafgesetzbuches, BGBl. Nr. 60/1974).
+§ 13. (1) Im Verfahren nach diesem Bundesgesetz besteht für Personen, die als Organ eines Rechtsträgers handeln oder gehandelt haben, keine dienstrechtliche oder vergleichbare Pflicht zur Geheimhaltung.
+(2) Die Öffentlichkeit der Verhandlung ist auf Antrag einer Partei auch dann auszuschließen (§ 172 ZPO), wenn Tatsachen erörtert oder bewiesen werden müssen, die sonst durch eine Pflicht zur Geheimhaltung gedeckt wären.
+(3) Das Gericht hat überdies den anwesenden Personen auf Antrag einer Partei die Geheimhaltung von Tatsachen, die sonst durch eine Pflicht zur Geheimhaltung gedeckt wären, zur Pflicht zu machen. Dieser Beschluß ist im Verhandlungsprotokoll zu beurkunden. Die Verletzung der Pflicht zur Geheimhaltung ist ebenso zu bestrafen wie eine verbotene Veröffentlichung (§ 301 des Strafgesetzbuches, BGBl. Nr. 60/1974).
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12003795","since":"1949-02-01"} -->

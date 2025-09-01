@@ -13,7 +13,7 @@ language_status: "official"
 # Bundesfinanzgerichtsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40246271","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40271065","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **1. Teil**
 **Organisation des Bundesfinanzgerichtes**
@@ -21,14 +21,14 @@ language_status: "official"
 **Zuständigkeit, Sitz und Zusammensetzung des Bundesfinanzgerichtes**
 **Zuständigkeit des Bundesfinanzgerichtes**
 § 1. (1) Dem Verwaltungsgericht des Bundes für Finanzen (Bundesfinanzgericht – BFG) obliegen Entscheidungen über Beschwerden gemäß Art. 130 Abs. 1 Z 1 bis 3 B-VG in Rechtssachen in Angelegenheiten der öffentlichen Abgaben (mit Ausnahme der Verwaltungsabgaben des Bundes, der Länder und Gemeinden) und des Finanzstrafrechts sowie in sonstigen gesetzlich festgelegten Angelegenheiten, soweit die genannten Angelegenheiten unmittelbar von den Abgaben- oder Finanzstrafbehörden des Bundes besorgt werden.
-(Anm.: Abs. 2 aufgehoben durch Art. 25 Z 1 lit. a, BGBl. I Nr. 104/2019)
-(3) Zu den sonstigen Angelegenheiten (Abs. 1) gehören
+(2) Zu den sonstigen Angelegenheiten (Abs. 1) gehören
 - 1. Angelegenheiten der Beiträge an öffentliche Fonds oder an Körperschaften des öffentlichen Rechts, die nicht Gebietskörperschaften sind, soweit diese Beiträge durch Abgabenbehörden des Bundes (Abs. 2) zu erheben sind,
 - 2. Entscheidungen über Beschwerden gemäß Art. 130 Abs. 1 Z 2 B-VG gegen Abgabenbehörden des Bundes oder das Amt für Betrugsbekämpfung, soweit nicht Angelegenheiten der öffentlichen Abgaben (Abs. 1) oder der Beiträge (Z 1) betroffen sind,
 - 3. Entscheidungen über Beschwerden gemäß Art. 130 Abs. 2a B-VG von Personen, die durch das Bundesfinanzgericht in Ausübung seiner gerichtlichen Zuständigkeiten in ihren Rechten gemäß der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1 (im Folgenden: DSGVO), verletzt zu sein behaupten,
 - 4. Entscheidungen über Beschwerden gemäß Art. 130 Abs. 2 Z 1 B-VG wegen Rechtswidrigkeit eines Verhaltens des Bundesministers für Finanzen oder dessen bevollmächtigten Vertreters in Vollziehung des EU-Besteuerungsstreitbeilegungsgesetzes – EU-BStbG, BGBl. I Nr. 62/2019,
 - 5. Benennungen einer unabhängigen Person und deren Stellvertreterin bzw. Stellvertreter gemäß § 42 EU-BStbG.
 - 6. Entscheidungen über Vollzugsbeschwerden gemäß § 6a der Abgabenexekutionsordnung, BGBl. Nr. 104/1949.
+(3) Das Bundesfinanzgericht ist nicht zuständig für die Entscheidung in Angelegenheiten des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40146298","since":"2013-01-12"} -->
@@ -286,12 +286,12 @@ language_status: "official"
 (4) Ausführende Regelungen sind in der Geschäftsordnung zu treffen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40161314","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 23","id":"NOR40271066","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Veröffentlichung der Entscheidungen**
-§ 23. (1) Die Bundesministerin oder der Bundesminister für Finanzen hat die Erkenntnisse und Beschlüsse des Bundesfinanzgerichtes (Volltexte, soweit vorhanden Rechtssätze) der Öffentlichkeit im Internet unentgeltlich zugänglich zu machen.
+§ 23. (1) Die Bundesministerin oder der Bundesminister für Finanzen hat die Erkenntnisse und Beschlüsse des Bundesfinanzgerichtes (Volltexte, soweit vorhanden Rechtssätze) der Öffentlichkeit im Internet unentgeltlich zugänglich zu machen. Auf die Veröffentlichung von Entscheidungen des Bundesfinanzgerichtes ist § 5 IFG nicht anzuwenden.
 (2) Bei der Veröffentlichung sind personenbezogene Daten nur soweit unkenntlich zu machen, als es die berechtigten Interessen der Parteien an der Geheimhaltung dieser Daten gebieten (wie etwa Umstände des Privat- und Familienlebens, Steuergeheimnis), ohne hiedurch die Verständlichkeit der Entscheidung zu beeinträchtigen.
-(3) Eine Veröffentlichung hat zu unterbleiben, wenn im Einzelfall wesentliche Interessen der Parteien oder wesentliche öffentliche Interessen entgegenstehen. Die Veröffentlichung von Formalbeschlüssen sowie von Erkenntnissen ohne besondere rechtliche Bedeutung insbesondere betreffend Verwaltungsübertretungen kann unterbleiben.
+(3) Die Veröffentlichung hat zu unterbleiben, soweit und solange eine der Voraussetzungen des § 6 Abs. 1 IFG vorliegt. Die Veröffentlichung von Formalbeschlüssen sowie von Erkenntnissen betreffend Verwaltungsübertretungen kann unterbleiben.
 (4) Der Ausschluss der Veröffentlichung ist von jenem Organ, das die Entscheidung getroffen hat, zu verfügen. Dieses hat bei zu veröffentlichenden Entscheidungen festzulegen, welche personenbezogenen Daten unkenntlich zu machen sind; die Festlegung kann bei einem Senat einem Mitglied ganz oder teilweise übertragen werden.
 (5) Ausführende Regelungen sind in der Geschäftsordnung zu treffen.
 (6) Die Bundesministerin oder der Bundesminister für Finanzen ist ermächtigt, durch Verordnung nähere Bestimmungen im Hinblick auf technische Standards der Entscheidungsdokumentation festzulegen.

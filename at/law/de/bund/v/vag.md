@@ -78,11 +78,11 @@ Durch die Geschäftsordnung oder die Geschäftsverteilung können weitere Angele
 § 6. Die mit den obersten Verwaltungsgeschäften des Bundes betrauten Organe sind verpflichtet, innerhalb einer Frist von acht Wochen den an sie gerichteten Empfehlungen der Volksanwaltschaft zu entsprechen und dies der Volksanwaltschaft mitzuteilen oder schriftlich zu begründen, warum der Empfehlung nicht entsprochen wurde. Auf begründetes Ersuchen kann die Volksanwaltschaft diese Frist verlängern. Der Beschwerdeführer ist von der Mitteilung in Kenntnis zu setzen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40135054","since":"2012-07-01","amended_by":"BGBl. I Nr. 1/2012"} -->
+<!-- {"label":"§ 7","id":"NOR40270900","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 7. (1) Gesetzes- und Verordnungsentwürfe sind der Volksanwaltschaft rechtzeitig unter Einräumung einer angemessenen Frist zur Begutachtung zu übermitteln.
 (2) Die Volksanwaltschaft kann eine Änderung oder Erlassung von Gesetzen anregen.
-(3) Die Volksanwaltschaft kooperiert mit Wissenschaft und Lehre und schulischen sowie sonstigen Bildungseinrichtungen und informiert die Öffentlichkeit über ihre Tätigkeit.
+(3) Die Volksanwaltschaft kooperiert mit Wissenschaft und Lehre und schulischen sowie sonstigen Bildungseinrichtungen und informiert die Öffentlichkeit über ihre Tätigkeit. § 2, § 3 Abs. 1, § 4 Abs. 1, § 5 Abs. 1 zweiter und dritter Satz und Abs. 2 und § 6 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, sind sinngemäß anzuwenden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40135048","since":"2012-07-01","amended_by":"BGBl. I Nr. 1/2012"} -->
