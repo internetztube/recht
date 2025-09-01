@@ -297,7 +297,7 @@ Artikel 19. (1) Die obersten Organe der Vollziehung sind der Bundespräsident, d
 (2) Durch Bundesgesetz kann die Zulässigkeit der Betätigung der im Abs. 1 bezeichneten Organe und von sonstigen öffentlichen Funktionären in der Privatwirtschaft beschränkt werden.
 
 ## Art. 20
-<!-- {"label":"Art. 20","id":"NOR40245775","since":"2023-01-01","amended_by":"BGBl. I Nr. 141/2022"} -->
+<!-- {"label":"Art. 20","id":"NOR40260252","since":"2025-09-01","amended_by":"BGBl. I Nr. 5/2024"} -->
 
 Artikel 20. (1) Unter der Leitung der obersten Organe des Bundes und der Länder führen nach den Bestimmungen der Gesetze auf Zeit gewählte Organe, ernannte berufsmäßige Organe oder vertraglich bestellte Organe die Verwaltung. Sie sind den ihnen vorgesetzten Organen für ihre amtliche Tätigkeit verantwortlich und, soweit in Gesetzen gemäß Abs. 2 nicht anderes bestimmt ist, an deren Weisungen gebunden. Das nachgeordnete Organ kann die Befolgung einer Weisung ablehnen, wenn die Weisung entweder von einem unzuständigen Organ erteilt wurde oder die Befolgung gegen strafgesetzliche Vorschriften verstoßen würde.
 (2) Durch Gesetz können Organe
@@ -310,9 +310,7 @@ Artikel 20. (1) Unter der Leitung der obersten Organe des Bundes und der Länder
 - 7. zur Durchführung und Leitung von Wahlen, oder,
 - 8. soweit dies nach Maßgabe des Rechts der Europäischen Union geboten ist,
 von der Bindung an Weisungen der ihnen vorgesetzten Organe freigestellt werden. Durch Landesverfassungsgesetz können weitere Kategorien weisungsfreier Organe geschaffen werden. Durch Gesetz ist ein der Aufgabe des weisungsfreien Organs angemessenes Aufsichtsrecht der obersten Organe vorzusehen, zumindest das Recht, sich über alle Gegenstände der Geschäftsführung der weisungsfreien Organe zu unterrichten, und – soweit es sich nicht um Organe gemäß den Z 2, 5 und 8 handelt – das Recht, weisungsfreie Organe aus wichtigem Grund abzuberufen.
-(3) Alle mit Aufgaben der Bundes-, Landes- und Gemeindeverwaltung betrauten Organe sowie die Organe anderer Körperschaften des öffentlichen Rechts sind, soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, der umfassenden Landesverteidigung, der auswärtigen Beziehungen, im wirtschaftlichen Interesse einer Körperschaft des öffentlichen Rechts, zur Vorbereitung einer Entscheidung oder im überwiegenden Interesse der Parteien geboten ist (Amtsverschwiegenheit). Die Amtsverschwiegenheit besteht für die von einem allgemeinen Vertretungskörper bestellten Funktionäre nicht gegenüber diesem Vertretungskörper, wenn er derartige Auskünfte ausdrücklich verlangt.
-(4) Alle mit Aufgaben der Bundes-, Landes- und Gemeindeverwaltung betrauten Organe sowie die Organe anderer Körperschaften des öffentlichen Rechts haben über Angelegenheiten ihres Wirkungsbereiches Auskünfte zu erteilen, soweit eine gesetzliche Verschwiegenheitspflicht dem nicht entgegensteht; berufliche Vertretungen sind nur gegenüber den ihnen jeweils Zugehörigen auskunftspflichtig und dies insoweit, als dadurch die ordnungsgemäße Erfüllung ihrer gesetzlichen Aufgaben nicht verhindert wird. Die näheren Regelungen sind hinsichtlich der Organe des Bundes sowie der durch die Bundesgesetzgebung zu regelnden Selbstverwaltung in Gesetzgebung und Vollziehung Bundessache, hinsichtlich der Organe der Länder und Gemeinden sowie der durch die Landesgesetzgebung zu regelnden Selbstverwaltung in der Grundsatzgesetzgebung Bundessache, in der Ausführungsgesetzgebung und in der Vollziehung Landessache.
-(5) Alle mit Aufgaben der Bundes-, Landes- und Gemeindeverwaltung betrauten Organe haben Studien, Gutachten und Umfragen, die sie in Auftrag gegeben haben, samt deren Kosten in einer für jedermann zugänglichen Art und Weise zu veröffentlichen, solange und soweit deren Geheimhaltung nicht gemäß Abs. 3 geboten ist.
+(Anm. Abs. 3 bis 5 aufgehoben durch Art. 1 Z 2, BGBl. I Nr. 5/2024)
 
 ## Art. 21
 <!-- {"label":"Art. 21","id":"NOR40197293","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -331,6 +329,21 @@ Artikel 21. (1) Den Ländern obliegt die Gesetzgebung und Vollziehung in den Ang
 <!-- {"label":"Art. 22","id":"NOR40139663","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 22. Alle Organe des Bundes, der Länder, der Gemeinden und der Gemeindeverbände sowie der sonstigen Selbstverwaltungskörper sind im Rahmen ihres gesetzmäßigen Wirkungsbereiches zur wechselseitigen Hilfeleistung verpflichtet.
+
+## Art. 22a
+<!-- {"label":"Art. 22a","id":"NOR40260260","since":"2025-09-01","amended_by":"BGBl. I Nr. 5/2024"} -->
+
+Artikel 22a. (1) Die mit der Besorgung von Geschäften der Bundesverwaltung oder der Landesverwaltung betrauten Organe, die Organe der ordentlichen Gerichtsbarkeit, die Verwaltungsgerichte, der Verwaltungsgerichtshof und der Verfassungsgerichtshof haben Informationen von allgemeinem Interesse in einer für jedermann zugänglichen Art und Weise zu veröffentlichen, soweit und solange diese nicht gemäß Abs. 2 geheim zu halten sind. Gemeinden mit weniger als 5 000 Einwohnern sind nicht zur Veröffentlichung verpflichtet; sie können solche Informationen nach Maßgabe dieser Bestimmung veröffentlichen.
+(2) Jedermann hat gegenüber den mit der Besorgung von Geschäften der Bundesverwaltung oder der Landesverwaltung betrauten Organen das Recht auf Zugang zu Informationen. Dies gilt nicht, soweit deren Geheimhaltung aus zwingenden integrations- oder außenpolitischen Gründen, im Interesse der nationalen Sicherheit, der umfassenden Landesverteidigung oder der Aufrechterhaltung der öffentlichen Ordnung und Sicherheit, zur Vorbereitung einer Entscheidung, zur Abwehr eines erheblichen wirtschaftlichen oder finanziellen Schadens einer Gebietskörperschaft oder eines sonstigen Selbstverwaltungskörpers oder zur Wahrung überwiegender berechtigter Interessen eines anderen erforderlich und gesetzlich nicht anderes bestimmt ist. Die sonstigen Selbstverwaltungskörper (Art. 120a) sind in Bezug auf Angelegenheiten des eigenen Wirkungsbereiches nur gegenüber ihren Mitgliedern informationspflichtig.
+(3) Jedermann hat das Recht auf Zugang zu Informationen gegenüber den sonstigen der Kontrolle des Rechnungshofes oder eines Landesrechnungshofes unterliegenden Stiftungen, Fonds, Anstalten und Unternehmungen, sofern
+- 1. im Fall der Beteiligung des Bundes, des Landes oder der Gemeinde allein oder gemeinsam mit anderen der Zuständigkeit des Rechnungshofes unterliegenden Rechtsträgern an der Unternehmung eine Beteiligung von mindestens 50 vH des Stamm-, Grund- oder Eigenkapitals besteht oder
+- 2. der Bund, das Land oder die Gemeinde allein oder gemeinsam mit anderen der Zuständigkeit des Rechnungshofes unterliegenden Rechtsträgern durch finanzielle oder sonstige wirtschaftliche oder organisatorische Maßnahmen die Unternehmung tatsächlich beherrscht oder
+- 3. es sich um eine Unternehmung jeder weiteren Stufe, bei der die Voraussetzungen gemäß der Z 1 oder der Z 2 vorliegen, handelt.
+Dies gilt nicht, soweit die Geheimhaltung der Informationen in sinngemäßer Anwendung des Abs. 2 oder zur Abwehr einer Beeinträchtigung der Wettbewerbsfähigkeit der Stiftung, des Fonds, der Anstalt oder der Unternehmung erforderlich ist oder, sofern ein vergleichbarer Zugang zu Informationen gewährleistet ist, gesetzlich anderes bestimmt ist.
+(4) Die näheren Regelungen sind
+- 1. auch in den Angelegenheiten, in denen die Gesetzgebung den Ländern zusteht, durch Bundesgesetz zu treffen, soweit ein Bedürfnis nach Erlassung einheitlicher Vorschriften als vorhanden erachtet wird;
+- 2. in Vollziehung Bundes- oder Landessache, je nachdem, ob die den Gegenstand der Information betreffende Angelegenheit der Vollziehung nach Bundes- oder Landessache ist.
+Der Bund hat den Ländern Gelegenheit zu geben, an der Vorbereitung von Gesetzesvorhaben gemäß Z 1 mitzuwirken. Ein solches Bundesgesetz darf nur mit Zustimmung der Länder kundgemacht werden. Abweichende Regelungen können in den die einzelnen Gebiete regelnden Bundes- oder Landesgesetzen nur dann getroffen werden, wenn sie zur Regelung des Gegenstandes erforderlich sind.
 
 ## Art. 23
 <!-- {"label":"Art. 23","id":"NOR40045748","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
@@ -490,7 +503,7 @@ Artikel 29. (1) Der Bundespräsident kann den Nationalrat auflösen, er darf die
 (3) Nach einer gemäß Abs. 2 erfolgten Auflösung sowie nach Ablauf der Zeit, für die der Nationalrat gewählt ist, dauert die Gesetzgebungsperiode bis zum Tag, an dem der neugewählte Nationalrat zusammentritt.
 
 ## Art. 30
-<!-- {"label":"Art. 30","id":"NOR40087979","since":"2007-07-01","amended_by":"BGBl. I Nr. 27/2007"} -->
+<!-- {"label":"Art. 30","id":"NOR40260253","since":"2025-09-01","amended_by":"BGBl. I Nr. 5/2024"} -->
 
 Artikel 30. (1) Der Nationalrat wählt aus seiner Mitte den Präsidenten, den zweiten und dritten Präsidenten.
 (2) Die Geschäfte des Nationalrates werden auf Grund eines besonderen Bundesgesetzes geführt. Das Bundesgesetz über die Geschäftsordnung des Nationalrates kann nur bei Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
@@ -498,6 +511,7 @@ Artikel 30. (1) Der Nationalrat wählt aus seiner Mitte den Präsidenten, den zw
 (4) Dem Präsidenten des Nationalrates stehen insbesondere auch die Ernennung der Bediensteten der Parlamentsdirektion und alle übrigen Befugnisse in Personalangelegenheiten dieser Bediensteten zu.
 (5) Der Präsident des Nationalrates kann den parlamentarischen Klubs zur Erfüllung parlamentarischer Aufgaben Bedienstete der Parlamentsdirektion zur Dienstleistung zuweisen.
 (6) Bei der Vollziehung der nach diesem Artikel dem Präsidenten des Nationalrates zustehenden Verwaltungsangelegenheiten ist dieser oberstes Verwaltungsorgan und übt diese Befugnisse allein aus. Die Erlassung von Verordnungen steht dem Präsidenten des Nationalrates insoweit zu, als diese ausschließlich in diesem Artikel geregelte Verwaltungsangelegenheiten betreffen.
+(7) Der Nationalrat und der Bundesrat haben Informationen von allgemeinem Interesse in einer für jedermann zugänglichen Art und Weise zu veröffentlichen, soweit und solange diese nicht nach Maßgabe des Art. 22a Abs. 2 zweiter Satz geheim zu halten sind. Nähere Bestimmungen treffen das Bundesgesetz über die Geschäftsordnung des Nationalrates und die Geschäftsordnung des Bundesrates.
 
 ## Art. 30a
 <!-- {"label":"Art. 30a","id":"NOR40262607","since":"2024-07-15","amended_by":"BGBl. I Nr. 68/2024"} -->
@@ -779,12 +793,17 @@ Artikel 51d. (1) Die Mitwirkung des Nationalrates an der Haushaltsführung oblie
 (2) Weitere über Art. 51b Abs. 2 und 51c Abs. 3 hinausgehende Berichte sind dem mit der Vorberatung von Bundesfinanzgesetzen betrauten Ausschuss des Nationalrates nach Maßgabe besonderer bundesgesetzlicher Vorschriften zu übermitteln.
 
 ## Art. 52
-<!-- {"label":"Art. 52","id":"NOR40152502","since":"2013-08-01","amended_by":"BGBl. I Nr. 114/2013"} -->
+<!-- {"label":"Art. 52","id":"NOR40260254","since":"2025-09-01","amended_by":"BGBl. I Nr. 5/2024"} -->
 
 Artikel 52. (1) Der Nationalrat und der Bundesrat sind befugt, die Geschäftsführung der Bundesregierung zu überprüfen, deren Mitglieder über alle Gegenstände der Vollziehung zu befragen und alle einschlägigen Auskünfte zu verlangen sowie ihren Wünschen über die Ausübung der Vollziehung in Entschließungen Ausdruck zu geben.
 (1a) Die zuständigen Ausschüsse des Nationalrates und des Bundesrates sind befugt, die Anwesenheit des Leiters eines gemäß Art. 20 Abs. 2 weisungsfreien Organs in den Sitzungen der Ausschüsse zu verlangen und diesen zu allen Gegenständen der Geschäftsführung zu befragen.
 (2) Kontrollrechte gemäß Abs. 1 bestehen gegenüber der Bundesregierung und ihren Mitgliedern auch in bezug auf Unternehmungen, an denen der Bund mit mindestens 50 vH des Stamm-, Grund- oder Eigenkapitals beteiligt ist und die der Kontrolle des Rechnungshofes unterliegen. Einer solchen finanziellen Beteiligung ist die Beherrschung von Unternehmungen durch andere finanzielle oder sonstige wirtschaftliche oder organisatorische Maßnahmen gleichzuhalten. Dies gilt auch für Unternehmungen jeder weiteren Stufe, bei denen die Voraussetzungen gemäß diesem Absatz vorliegen.
 (3) Jedes Mitglied des Nationalrates und des Bundesrates ist befugt, in den Sitzungen des Nationalrates oder des Bundesrates kurze mündliche Anfragen an die Mitglieder der Bundesregierung zu richten.
+(3a) Die Verpflichtung zur Erteilung von Auskünften gemäß den Abs. 1 bis 3 besteht nicht, soweit
+- 1. sie Quellen betreffen, deren Bekanntwerden die nationale Sicherheit oder die Sicherheit von Menschen gefährden würde,
+- 2. die rechtmäßige Willensbildung der Bundesregierung oder von einzelnen ihrer Mitglieder oder ihre unmittelbare Vorbereitung beeinträchtigt wird,
+- 3. ihre Geheimhaltung zur Wahrung überwiegender berechtigter Interessen eines anderen erforderlich ist oder
+- 4. sie Maßnahmen gemäß Art. 52a Abs. 1 betreffen.
 (4) Die nähere Regelung hinsichtlich des Fragerechtes wird durch das Bundesgesetz über die Geschäftsordnung des Nationalrates sowie durch die Geschäftsordnung des Bundesrates getroffen.
 
 ## Art. 52a
@@ -935,10 +954,11 @@ Artikel 67. (1) Alle Akte des Bundespräsidenten erfolgen, soweit nicht verfassu
 (2) Alle Akte des Bundespräsidenten bedürfen, soweit nicht verfassungsgesetzlich anderes bestimmt ist, zu ihrer Gültigkeit der Gegenzeichnung des Bundeskanzlers oder der zuständigen Bundesminister.
 
 ## Art. 67a
-<!-- {"label":"Art. 67a","id":"NOR40094610","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 67a","id":"NOR40260255","since":"2025-09-01","amended_by":"BGBl. I Nr. 5/2024"} -->
 
 Artikel 67a. (1) Zur Unterstützung des Bundespräsidenten bei der Besorgung seiner Amtsgeschäfte ist die Präsidentschaftskanzlei berufen, die dem Bundespräsidenten untersteht. Das Nähere über den Geschäftsgang in der Präsidentschaftskanzlei kann durch eine vom Bundespräsidenten zu erlassende Geschäftsordnung geregelt werden.
 (2) Art. 67 gilt nicht für die Erlassung der Geschäftsordnung der Präsidentschaftskanzlei, für die Ernennung von Bediensteten der Präsidentschaftskanzlei und die Verleihung von Amtstiteln an diese sowie für Akte des Bundespräsidenten in Ausübung der Diensthoheit diesen gegenüber.
+(3) In den Angelegenheiten gemäß Art. 22a Abs. 1 und 2 betreffend Informationen aus dem Wirkungsbereich des Bundespräsidenten ist die Präsidentschaftskanzlei zuständig.
 
 ## Art. 68
 <!-- {"label":"Art. 68","id":"NOR40180895","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
@@ -1422,7 +1442,7 @@ Artikel 120c. (1) Die Organe der Selbstverwaltungskörper sind aus dem Kreis ihr
 (3) Die Selbstverwaltungskörper sind selbständige Wirtschaftskörper. Sie können im Rahmen der Gesetze zur Erfüllung ihrer Aufgaben Vermögen aller Art erwerben, besitzen und darüber verfügen.
 
 ## Art. 121
-<!-- {"label":"Art. 121","id":"NOR40197298","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"Art. 121","id":"NOR40260256","since":"2025-09-01","amended_by":"BGBl. I Nr. 5/2024"} -->
 
 **Siebentes Hauptstück**
 **Rechnungs- und Gebarungskontrolle**
@@ -1430,6 +1450,7 @@ Artikel 121. (1) Zur Überprüfung der Gebarung des Bundes, der Länder, der Gem
 (2) Der Rechnungshof verfasst den Bundesrechnungsabschluss und legt ihn dem Nationalrat vor.
 (3) Alle Urkunden über Finanzschulden des Bundes sind, soweit sich aus ihnen eine Verpflichtung des Bundes ergibt, vom Präsidenten des Rechnungshofes, in dessen Verhinderung von seinem Stellvertreter, gegenzuzeichnen. Die Gegenzeichnung gewährleistet lediglich die Gesetzmäßigkeit der Schuldaufnahme und die ordnungsmäßige Eintragung in das Hauptbuch der Staatsschuld.
 (4) Der Rechnungshof hat bei Unternehmungen und Einrichtungen, die seiner Kontrolle unterliegen und für die eine Berichterstattungspflicht an den Nationalrat besteht, jedes zweite Jahr die durchschnittlichen Einkommen einschließlich aller Sozial- und Sachleistungen sowie zusätzliche Leistungen für Pensionen von Mitgliedern des Vorstandes und des Aufsichtsrates sowie aller Beschäftigten durch Einholung von Auskünften bei diesen Unternehmungen und Einrichtungen zu erheben und darüber dem Nationalrat zu berichten. Die durchschnittlichen Einkommen der genannten Personenkreise sind hiebei für jede Unternehmung und jede Einrichtung gesondert auszuweisen.
+(5) Der Rechnungshof hat Informationen von allgemeinem Interesse in einer für jedermann zugänglichen Art und Weise zu veröffentlichen, soweit und solange diese nicht nach Maßgabe des Art. 22a Abs. 2 zweiter Satz geheim zu halten sind.
 
 ## Art. 122
 <!-- {"label":"Art. 122","id":"NOR40245776","since":"2023-01-01","amended_by":"BGBl. I Nr. 141/2022"} -->
@@ -1854,10 +1875,10 @@ Artikel 148a. (1) Jedermann kann sich bei der Volksanwaltschaft wegen behauptete
 (6) Die Volksanwaltschaft ist in Ausübung ihres Amtes unabhängig.
 
 ## Art. 148b
-<!-- {"label":"Art. 148b","id":"NOR40139709","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 148b","id":"NOR40260258","since":"2025-09-01","amended_by":"BGBl. I Nr. 5/2024"} -->
 
-Artikel 148b. (1) Alle Organe des Bundes, der Länder, der Gemeinden und der Gemeindeverbände sowie der sonstigen Selbstverwaltungskörper haben die Volksanwaltschaft bei der Besorgung ihrer Aufgaben zu unterstützen, ihr Akteneinsicht zu gewähren und auf Verlangen die erforderlichen Auskünfte zu erteilen. Amtsverschwiegenheit besteht nicht gegenüber der Volksanwaltschaft.
-(2) Die Volksanwaltschaft unterliegt der Amtsverschwiegenheit im gleichen Umfang wie das Organ, an das die Volksanwaltschaft in Erfüllung ihrer Aufgaben herangetreten ist. Bei der Erstattung der Berichte an den Nationalrat ist die Volksanwaltschaft zur Wahrung der Amtsverschwiegenheit aber nur insoweit verpflichtet, als dies im Interesse der Parteien oder der nationalen Sicherheit geboten ist.
+Artikel 148b. (1) Alle Organe des Bundes, der Länder, der Gemeinden und der Gemeindeverbände sowie der sonstigen Selbstverwaltungskörper haben die Volksanwaltschaft bei der Besorgung ihrer Aufgaben zu unterstützen, ihr Akteneinsicht zu gewähren und auf Verlangen die erforderlichen Auskünfte zu erteilen. Gegenüber der Volksanwaltschaft besteht keine Verpflichtung zur Geheimhaltung.
+(2) Die Volksanwaltschaft unterliegt der Verpflichtung zur Geheimhaltung im gleichen Umfang wie das Organ, an das die Volksanwaltschaft in Erfüllung ihrer Aufgaben herangetreten ist. Bei der Erstattung der Berichte an den Nationalrat und an den Bundesrat ist die Volksanwaltschaft zur Geheimhaltung nur insoweit verpflichtet, als dies im Interesse der nationalen Sicherheit oder der umfassenden Landesverteidigung oder zur Wahrung überwiegender berechtigter Interessen eines anderen erforderlich ist.
 (3) Die Abs. 1 und 2 gelten sinngemäß auch für die Mitglieder der Kommissionen und die Mitglieder und Ersatzmitglieder des Menschenrechtsbeirats.
 
 ## Art. 148c
@@ -1870,6 +1891,11 @@ Artikel 148c. Die Volksanwaltschaft kann den mit den obersten Verwaltungsgeschä
 
 Artikel 148d. (1) Die Volksanwaltschaft hat dem Nationalrat und dem Bundesrat jährlich über ihre Tätigkeit zu berichten. Überdies kann die Volksanwaltschaft über einzelne Wahrnehmungen jederzeit an den Nationalrat und den Bundesrat berichten. Die Berichte der Volksanwaltschaft sind nach Vorlage an den Nationalrat und den Bundesrat zu veröffentlichen.
 (2) Die Mitglieder der Volksanwaltschaft haben das Recht, an den Verhandlungen über die Berichte der Volksanwaltschaft im Nationalrat und im Bundesrat sowie in deren Ausschüssen (Unterausschüssen) teilzunehmen und auf ihr Verlangen jedes Mal gehört zu werden. Dieses Recht steht den Mitgliedern der Volksanwaltschaft auch hinsichtlich der Verhandlungen über die die Volksanwaltschaft betreffenden Untergliederungen des Entwurfes des Bundesfinanzgesetzes im Nationalrat und in seinen Ausschüssen (Unterausschüssen) zu. Näheres bestimmen das Bundesgesetz über die Geschäftsordnung des Nationalrates und die Geschäftsordnung des Bundesrates.
+
+## Art. 148e
+<!-- {"label":"Art. 148e","id":"NOR40260261","since":"2025-09-01","amended_by":"BGBl. I Nr. 5/2024"} -->
+
+Artikel 148e. Die Volksanwaltschaft hat Informationen von allgemeinem Interesse in einer für jedermann zugänglichen Art und Weise zu veröffentlichen, soweit und solange diese nicht nach Maßgabe des Art. 22a Abs. 2 zweiter Satz geheim zu halten sind.
 
 ## Art. 148f
 <!-- {"label":"Art. 148f","id":"NOR40152551","since":"2013-08-01","amended_by":"BGBl. I Nr. 114/2013"} -->
