@@ -364,10 +364,10 @@ vorgelegt haben.
 (7) Die Absolvierung des Moduls ist während der Dienstzeit zu ermöglichen, wobei betreffend den Zeitpunkt und die Dauer auf die dienstlichen Interessen der Einrichtung angemessen Rücksicht zu nehmen ist.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40122087","since":"2010-11-01","amended_by":"BGBl. I Nr. 83/2010"} -->
+<!-- {"label":"§ 23","id":"NOR40270923","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 23. (1) Die tägliche und wöchentliche Dienstzeit des Zivildienstleistenden richtet sich nach den Erfordernissen seiner jeweiligen Verwendung. Sie hat mindestens der Zeit zu entsprechen, während welcher Personen, die bei der Einrichtung mit im wesentlichen gleichartigen Dienstleistungen beschäftigt sind, zu Arbeitsleistungen herangezogen werden. Das zur Erhaltung der Gesundheit des Zivildienstleistenden erforderliche Mindestmaß an Schlafruhe und Freizeit ist zu gewährleisten. Durch Verordnung des Bundesministers für Inneres können im Einvernehmen mit dem Hauptausschuß des Nationalrates für den ordentlichen Zivildienst nähere Bestimmungen über die Dienstzeit, insbesondere über Minimal- und Maximaldienstzeit, Dienstplan, Überstunden, Zeitausgleich, Ruhezeiten, Nachtdienst sowie Sonn- und Feiertagsdienst, erlassen werden.
-(2) Der Zivildienstleistende hat die ihm auf Grund seiner Dienstleistung bekanntgewordenen Amts-, Dienst- und Betriebsgeheimnisse auch nach seinem Ausscheiden aus dem Zivildienst zu bewahren.
+(2) Die Zivildienstleistenden sind zur Geheimhaltung über alle ihnen ausschließlich aus ihrer Dienstleistung gemäß § 3 Abs. 1 bis 3 bekannt gewordenen Tatsachen verpflichtet, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist. Dienst- und Betriebsgeheimnisse sind auch nach dem Ausscheiden aus dem Zivildienst zu bewahren.
 (3) Der Zivildienstleistende ist verpflichtet, eine vom Rechtsträger der Einrichtung oder von der Zivildienstserviceagentur zugewiesene dienstliche Unterkunft zu beziehen.
 (4) Der Zivildienstleistende ist von der Zivildienstserviceagentur mit einem individualisierten Dienstabzeichen (Zivildienstabzeichen) auszustatten. Er ist verpflichtet, das Zivildienstabzeichen während seines Einsatzes zu tragen, sofern nicht auf andere Weise die Erkennbarkeit als Zivildienstleistender sichergestellt ist. Nach vollständiger Ableistung des ordentlichen Zivildienstes geht das Zivildienstabzeichen in das Eigentum des Zivildienstpflichtigen über; bei vorzeitiger Beendigung des ordentlichen Zivildienstes ist es der Zivildienstserviceagentur unverzüglich zu übermitteln. Eine missbräuchliche Verwendung des Zivildienstabzeichens sowie die Veräußerung desselben sind verboten. Ein neuerlicher Anspruch auf kostenlose Ausfolgung eines solchen Zivildienstabzeichens besteht nur dann, wenn es während des Zivildienstes nachweisbar unverschuldet unbrauchbar geworden, gestohlen oder verloren worden ist. Auf dem Zivildienstabzeichen sind insbesondere die Identität des Inhabers und dessen Eigenschaft als Zivildienstleistender anzuführen. Der Bundesminister für Inneres bestimmt durch Verordnung Näheres zu Gestaltung und Tragweise des Zivildienstabzeichens und wie auf andere Weise die Erkennbarkeit als Zivildienstleistender sichergestellt werden kann.
 (5) Die Zivildienstleistenden sind von den Bestimmungen des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967, und der Landesgesetze auf dem Gebiete des Personalvertretungsrechtes ausgenommen.
@@ -592,7 +592,7 @@ hat Anspruch auf Familienunterhalt, Partnerunterhalt und Wohnkostenbeihilfe, wie
 (3) Der Stellvertreter hat bei der Besorgung der Aufgaben der Vertrauensperson mitzuwirken. Er vertritt diese in deren Abwesenheit und nimmt die Aufgaben der Vertrauensperson in den Fällen des Erlöschens dieser Funktion (§ 37d Abs. 3) wahr.
 
 ## § 37c
-<!-- {"label":"§ 37c","id":"NOR40068185","since":"2005-10-01","amended_by":"BGBl. I Nr. 106/2005"} -->
+<!-- {"label":"§ 37c","id":"NOR40270924","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 § 37c. (1) Die Vertrauensperson hat die Interessen der von ihm vertretenen Zivildienstleistenden gegenüber der Einrichtung (Einsatzstelle) und deren Rechtsträger, soweit sie den Dienstbetrieb betreffen, zu wahren und zu fördern. Er hat insbesondere das Recht, mitzuwirken:
 - 1. In Angelegenheiten der Erbringung der im § 25 Abs. 2 genannten Naturalleistungen,
@@ -601,7 +601,7 @@ hat Anspruch auf Familienunterhalt, Partnerunterhalt und Wohnkostenbeihilfe, wie
 - 4. bei Vorbringen von Wünschen und Beschwerden.
 (2) Die Vertrauensperson hat das Recht, in Angelegenheiten nach Abs. 1 vom Vorgesetzten gehört zu werden sowie Vorschläge zu erstatten. Er kann, wenn er einer Einrichtung mit einer oder mehreren Einsatzstellen zugewiesen ist, vom Rechtsträger der Einrichtung nur mit Zustimmung der Zivildienstserviceagentur zu einer anderen Einsatzstelle, zur Einrichtung selbst oder von dieser zu einer Einsatzstelle zugeteilt werden.
 (3) 1. Der Rechtsträger der Einrichtung (Einsatzstelle) hat der Vertrauensperson insbesondere
-- a) die für die Wahrnehmung seiner Aufgaben (Abs. 1 und 2) notwendigen Informationen zu erteilen, soweit Interessen der Einrichtung (Einsatzstelle) oder gesetzliche Verpflichtungen zur Verschwiegenheit nicht entgegenstehen,
+- a) die für die Wahrnehmung seiner Aufgaben (Abs. 1 und 2) notwendigen Informationen zu erteilen, soweit Interessen der Einrichtung (Einsatzstelle) oder gesetzliche Verpflichtungen zur Geheimhaltung nicht entgegenstehen,
 - b) die für die Ausübung seiner Funktion notwendige freie Zeit zu gewähren,
 - c) beabsichtigte Mitteilungen des Rechtsträgers nach § 39 Abs. 1 Z 1 zur Kenntnis zu bringen und Gelegenheit zur Stellungnahme zu geben sowie
 - d) die zur ordnungsgemäßen Wahrnehmung seiner Aufgaben notwendigen Sacherfordernisse im angemessenen Ausmaß zur Verfügung zu stellen.
@@ -735,9 +735,9 @@ hat Anspruch auf Familienunterhalt, Partnerunterhalt und Wohnkostenbeihilfe, wie
 (3) Über die Ansprüche nach Abs. 1 und 2 hat der Bundesminister für Inneres zu entscheiden. Die Auszahlung der Vergütungen obliegt der Zivildienstserviceagentur.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40154834","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 52","id":"NOR40270925","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-§ 52. (1) Die Beiratsmitglieder sind zur Amtsverschwiegenheit verpflichtet.
+§ 52. (1) Die Beiratsmitglieder sind zur Geheimhaltung über alle ihnen ausschließlich aus ihrer Tätigkeit gemäß § 43 Abs. 2 bekannt gewordenen Tatsachen verpflichtet, soweit und solange dies aus den in § 6 Abs. 1 IFG genannten Gründen erforderlich und verhältnismäßig ist.
 (2) Beiratsmitglieder, die ihr Amt pflichtwidrig versehen oder zweimal unentschuldigt Sitzungen fernbleiben, sind vom Bundespräsidenten über Vorschlag der Bundesregierung oder des von ihr ermächtigten Bundesministers (Art. 67 Abs. 1 B-VG) ihres Amtes zu entheben.
 
 ## § 53
