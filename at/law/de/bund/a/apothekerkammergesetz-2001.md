@@ -392,10 +392,11 @@ Aufwandsentschädigungen in Form von pauschaliertem Auslagenersatz und Funktions
 § 20. Der Präsident und die Vizepräsidenten der Apothekerkammer haben vor ihrem Amtsantritt in die Hand des Bundesministers für soziale Sicherheit und Generationen das Gelöbnis auf Einhaltung der Gesetze und die getreue Erfüllung ihrer Obliegenheiten abzulegen. Die übrigen Mitglieder des Kammervorstandes haben dieses Gelöbnis gegenüber dem Präsidenten abzulegen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40023340","since":"2001-09-01"} -->
+<!-- {"label":"§ 21","id":"NOR40271145","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Verschwiegenheitspflicht**
-§ 21. Alle Funktionäre und das Personal der Apothekerkammer sind, soweit sie nicht schon nach anderen gesetzlichen Bestimmungen zur Verschwiegenheit verpflichtet sind, zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse der Kammer, einer Gebietskörperschaft oder der Parteien geboten ist. Von dieser Verpflichtung hat sie die Aufsichtsbehörde auf Verlangen eines Gerichtes oder einer Verwaltungsbehörde oder sofern sich aus der Ladung erkennen lässt, dass der Gegenstand der Aussage vor Gericht oder einer Verwaltungsbehörde der Verschwiegenheitspflicht unterliegen könnte, auf Verlangen des Betroffenen zu entbinden, wenn dies im Interesse der Rechtspflege oder im sonstigen öffentlichen Interesse liegt.
+**Geheimhaltungspflicht**
+§ 21. (1) Die Funktionäre und das Personal der Apothekerkammer sind, soweit sie nicht schon nach anderen gesetzlichen Bestimmungen zur Geheimhaltung verpflichtet sind, zur Geheimhaltung über alle ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Informationen verpflichtet, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist.
+(2) Von dieser Verpflichtung hat sie die Aufsichtsbehörde auf Verlangen eines Gerichtes oder einer Verwaltungsbehörde oder sofern sich aus der Ladung erkennen lässt, dass der Gegenstand der Aussage vor Gericht oder einer Verwaltungsbehörde der Geheimhaltungspflicht unterliegen könnte, auf Verlangen des Betroffenen zu entbinden, wenn dies im Interesse der Rechtspflege oder im sonstigen öffentlichen Interesse liegt.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40023341","since":"2001-09-01"} -->
@@ -797,7 +798,7 @@ Ist ein zum Tatbestand gehörender Erfolg erst nach Beendigung des disziplinäre
 (2) Der Disziplinarrat hat die wesentlichen Inhalte der rechtskräftigen Verurteilungen des Disziplinarrates und der Rechtsmittelinstanzen in der „Österreichischen Apotheker-Zeitung“ und deren gesamten Wortlaut in anonymisierter Form auf der Website der Österreichischen Apothekerkammer zu veröffentlichen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40235283","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
+<!-- {"label":"§ 72","id":"NOR40271146","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **5. Abschnitt**
 **Kammeramt**
@@ -818,7 +819,7 @@ Ist ein zum Tatbestand gehörender Erfolg erst nach Beendigung des disziplinäre
 - 13. die Anlegung von Wählerlisten im Wahlverfahren,
 - 14. die Einbringung der Kammerumlagen und
 - 15. die Erlassung von Bescheiden gemäß § 2a Abs. 1.
-(3) Bei der Erfüllung der Aufgaben des Kammeramts ist die Verschwiegenheit gemäß § 21 zu wahren. Die Organe der Apothekerkammer und ihre Mitglieder haben in die vom Kammeramt wahrzunehmenden Aufgaben des übertragenen Wirkungsbereichs gemäß § 2a nur insoweit Einsicht, als dies durch eine gesetzliche Grundlage gerechtfertigt ist.
+(3) Bei der Erfüllung der Aufgaben des Kammeramts ist die Geheimhaltung gemäß § 21 zu wahren. Die Organe der Apothekerkammer und ihre Mitglieder haben in die vom Kammeramt wahrzunehmenden Aufgaben des übertragenen Wirkungsbereichs gemäß § 2a nur insoweit Einsicht, als dies durch eine gesetzliche Grundlage gerechtfertigt ist.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR40163061","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
@@ -934,11 +935,19 @@ Im Fall der Z 4 hat der Bundesminister für Gesundheit einen Regierungskommissä
 § 80. Der Schriftwechsel der Apothekerkammer sowie ihrer Organe mit öffentlichen Behörden und Ämtern ist von den Stempel- und Rechtsgebühren befreit.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40260673","since":"2024-03-29","amended_by":"BGBl. I Nr. 22/2024"} -->
+<!-- {"label":"§ 81","id":"NOR40271150","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **8. Abschnitt**
+**Strafbestimmungen**
+§ 81. (1) Wer der Geheimhaltungspflicht gemäß § 21 Abs. 1 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 2 500 Euro zu bestrafen.
+(2) Auch der Versuch ist strafbar.
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR40271148","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+
+**9. Abschnitt**
 **Schluss- und Übergangsbestimmungen**
-§ 81. (1) Dieses Bundesgesetz tritt mit dem seiner Kundmachung folgenden Monatsersten in Kraft.
+§ 82. (1) Dieses Bundesgesetz tritt mit dem seiner Kundmachung folgenden Monatsersten in Kraft.
 (2) Die §§ 1 bis 18, § 19 Abs. 1 bis 6 und die §§ 20 bis 28 des Apothekerkammergesetzes, BGBl. Nr. 152/1947, treten mit dem der Kundmachung folgenden Monatsersten außer Kraft.
 (3) Durchführungsverordnungen zu diesem Bundesgesetz dürfen bereits vor In-Kraft-Treten dieses Bundesgesetzes erlassen werden. Sie dürfen jedoch frühestens mit dem In-Kraft-Treten dieses Bundesgesetzes in Kraft gesetzt werden.
 (4) Mit dem In-Kraft-Treten dieses Bundesgesetzes gilt die zu diesem Zeitpunkt in Kraft befindliche
@@ -965,12 +974,13 @@ Im Fall der Z 4 hat der Bundesminister für Gesundheit einen Regierungskommissä
 (21) § 2 Abs. 3 und 4, § 7 Abs. 4, § 9 Abs. 1, § 10 Abs. 5, § 12 Abs. 4, § 13 Abs. 2, § 18a samt Überschrift, § 29 Abs. 3, § 31 Abs. 1, § 34 Abs. 1, § 35 Abs. 1, § 37 Abs. 1, § 42 Abs. 2a und 3, § 47 samt Überschrift, § 48 Abs. 1, § 49 Abs. 2, § 52 Abs. 3 und 4, § 71 Abs. 1 und 2, § 72 Abs. 2 und 3, § 79a Abs. 3 sowie § 79c Abs. 1 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (22) § 2a Abs. 1 Z 5 sowie § 7b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (23) § 2 Abs. 3 Z 9 bis 11, § 2 Abs. 4 Z 14 bis 16, § 2a Abs. 1 Z 1d, 3, 7 und 11, § 7 Abs. 3, § 14 Abs. 2 Z 6 bis 8, § 17 Abs. 2 Z 2 bis 7 und § 79c Abs. 2 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(24) § 21 samt Überschrift, § 72 Abs. 3, der 8. Abschnitt, die Abschnittsbezeichnung des 9. Abschnitts sowie die §§ 82 und 83 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
-## § 82
-<!-- {"label":"§ 82","id":"NOR40192347","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
+## § 83
+<!-- {"label":"§ 83","id":"NOR40271149","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Vollziehung**
-§ 82. Mit der Vollziehung dieses Bundesgesetzes sind
+§ 83. Mit der Vollziehung dieses Bundesgesetzes sind
 - 1. hinsichtlich des § 80 der Bundesminister für Finanzen,
 - 2. im Übrigen der Bundesminister für soziale Sicherheit und Generationen,
   - a) hinsichtlich der §§ 3 und 4 im Einvernehmen mit dem jeweils zuständigen Bundesminister,
