@@ -104,11 +104,11 @@ language_status: "official"
 (3) Im Fall der Neubestellung von Mitgliedern nach Abs. 2 hat die Bundesregierung zu ihrem Vorschlag eine Stellungnahme der KommAustria einzuholen. Die KommAustria hat die Stellungnahme unter Berücksichtigung datenschutzrechtlicher Erfordernisse in geeigneter Weise zu veröffentlichen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40119383","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 6","id":"NOR40271021","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Stellung der Mitglieder**
 § 6. (1) Die Mitglieder sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden.
-(2) Die Mitglieder sind entsprechend Art. 20 Abs. 3 B-VG zur Verschwiegenheit verpflichtet.
+(2) Die Mitglieder sind verpflichtet, die ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekanntgewordenen Tatsachen geheim zu halten, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40119414","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
