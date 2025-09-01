@@ -715,12 +715,11 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 (2) Der Direktor der Gehaltskasse führt die Dienstaufsicht und ist fachlich und dienstlich Vorgesetzter der Dienstnehmer der Gehaltskasse.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40026082","since":"2002-01-01"} -->
+<!-- {"label":"§ 68","id":"NOR40271173","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Verschwiegenheitspflicht**
-§ 68. (1) Die Mitglieder der Organe der Gehaltskasse sind hinsichtlich der ihnen in Ausübung ihrer Funktion oder mit Beziehung auf diese bekannt gewordenen geheimen Tatsachen zur Verschwiegenheit verpflichtet. Sie sind jedoch in Erfüllung ihrer Aufgaben berechtigt, die Standesöffentlichkeit unter Wahrung wirtschaftlicher und persönlicher Interessen der Mitglieder der Gehaltskasse über ihre Tätigkeit zu unterrichten.
-(2) Die Angestellten der Gehaltskasse haben über alle ihnen in Ausübung ihrer Tätigkeit oder mit Beziehung auf diese bekannt gewordenen Angelegenheiten, die im Interesse des Apothekerstandes oder im Interesse eines Mitgliedes der Gehaltskasse Geheimhaltung erfordern oder ihnen als vertraulich bezeichnet worden sind, gegen jedermann, dem sie über solche Angelegenheiten eine Mitteilung zu machen nicht verpflichtet sind, strengstes Stillschweigen zu beobachten.
-(3) Der Bundesminister für soziale Sicherheit und Generationen kann die in den Abs. 1 und 2 genannten Personen von der Verschwiegenheitspflicht auf Verlangen eines Gerichtes oder einer Verwaltungsbehörde entbinden, wenn dem kein öffentliches Interesse entgegensteht.
+**Geheimhaltungspflicht**
+§ 68. (1) Die Mitglieder der Organe und das Personal der Gehaltskasse sind, soweit sie nicht schon nach anderen gesetzlichen Bestimmungen zur Geheimhaltung verpflichtet sind, zur Geheimhaltung über alle ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Informationen verpflichtet, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist.
+(2) Von dieser Verpflichtung hat sie die Aufsichtsbehörde auf Verlangen eines Gerichtes oder einer Verwaltungsbehörde oder sofern sich aus der Ladung erkennen lässt, dass der Gegenstand der Aussage vor Gericht oder einer Verwaltungsbehörde der Geheimhaltungspflicht unterliegen könnte, auf Verlangen des Betroffenen zu entbinden, wenn dies im Interesse der Rechtspflege oder im sonstigen öffentlichen Interesse liegt.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR40153680","since":"2013-08-07","amended_by":"BGBl. I Nr. 172/2013"} -->
@@ -759,10 +758,18 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 (4) Der Verwalter hat bis zur Beendigung der Neuwahl des Vorstandes die Geschäfte der Obleute und des Vorstandes zu führen.
 (5) Die Neuwahl des Vorstandes ist spätestens drei Monate nach Ernennung des Verwalters vorzunehmen.
 
-## § 74
-<!-- {"label":"§ 74","id":"NOR40179735","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+## § 73a
+<!-- {"label":"§ 73a","id":"NOR40271176","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **6. Hauptstück**
+**Strafbestimmungen**
+§ 73a. (1) Wer der Geheimhaltungspflicht gemäß § 68 Abs. 1 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 2 500 Euro zu bestrafen.
+(2) Auch der Versuch ist strafbar.
+
+## § 74
+<!-- {"label":"§ 74","id":"NOR40271174","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+
+**7. Hauptstück**
 **Übergangs- und Schlussbestimmungen**
 § 74. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2002 in Kraft.
 (1a) § 33 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 tritt mit 1. Jänner 2003 in Kraft, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz BMVG etwas anderes angeordnet wird.
@@ -803,9 +810,9 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 § 76. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für soziale Sicherheit und Generationen, hinsichtlich § 11 Abs. 6, § 13, § 14 Abs. 1, der §§ 15 und 16, § 18, der §§ 32 bis 34, § 36 Abs. 1 bis 3, der §§ 37 und 38 und der §§ 68 und 69 im Einvernehmen mit dem Bundesminister für Justiz betraut.
 
 ## Art. 79
-<!-- {"label":"Art. 79","id":"NOR40113164","since":"2009-12-31"} -->
+<!-- {"label":"Art. 79","id":"NOR40271178","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**7. Hauptstück**
+**8. Hauptstück**
 **Schluss- und Übergangsbestimmungen**
 **Artikel 79**
 **Inkrafttreten und Übergangsbestimmungen**

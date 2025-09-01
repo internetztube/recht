@@ -1311,6 +1311,12 @@ ist die ausstellende Behörde um Nachreichung, Vervollständigung oder ergänzen
 (2) Abweichend von Abs. 1 hat der Ausstellungsstaat die Kosten der Übertragung der Ergebnisse einer Überwachung von Nachrichten in Bild- oder Schriftform zu tragen.
 (3) Bestehen Anhaltspunkte dafür, dass die Kosten der Durchführung einer in der Europäischen Ermittlungsanordnung genannten Maßnahme ein außergewöhnlich hohes Ausmaß erreichen werden, so kann die ausstellende Behörde zum Zwecke der Teilung der Kosten konsultiert werden. Der ausstellenden Behörde ist der als außergewöhnlich hoch erachtete Teil der Kosten bekannt zu geben. Kann keine Einigung erzielt werden, ist die ausstellende Behörde unter Setzung einer angemessenen Frist aufzufordern, sich mit der Tragung des Teils der Kosten einverstanden zu erklären, widrigenfalls angenommen werden würde, dass die Europäische Ermittlungsanordnung im Hinblick auf diese Maßnahme zurückgezogen wird.
 
+## § 55n
+<!-- {"label":"§ 55n","id":"NOR40270897","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+
+**Verständigung vor Veröffentlichung**
+§ 55n. Die Anordnungsbehörde ist zu verständigen, bevor Sachverhalt oder Inhalt einer Europäischen Ermittlungsanordnung veröffentlicht werden.
+
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40234407","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
