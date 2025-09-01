@@ -485,11 +485,11 @@ notwendig und verhältnismäßig ist.
 (6) Die Verfahrensdaten sind zu löschen, sobald sie nicht mehr benötigt werden, spätestens fünfzehn Jahre nach Eintritt der Rechtskraft der Entscheidung.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40202975","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 35","id":"NOR40271234","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Verarbeitung erkennungsdienstlicher Daten**
 § 35. (1) Die nach diesem Bundesgesetz zuständigen Behörden und Berufsvertretungsbehörden sind ermächtigt, Fremde, die einen Aufenthaltstitel beantragen oder denen ein solcher ausgestellt werden soll, erkennungsdienstlich zu behandeln. Dies gilt auch für die Ausstellung einer Aufenthaltskarte oder Daueraufenthaltskarte.
-(1a) Zur Durchführung der erkennungsdienstlichen Behandlung dürfen nur geeignete und besonders geschulte Bedienstete, welche der Verschwiegenheitspflicht unterliegen, ermächtigt werden. Die erkennungsdienstliche Behandlung hat unter Achtung der Menschenwürde und mit möglichster Schonung der Person zu erfolgen.
+(1a) Zur Durchführung der erkennungsdienstlichen Behandlung dürfen nur geeignete und besonders geschulte Bedienstete, welche einer gesetzlichen Pflicht zur Geheimhaltung unterliegen, ermächtigt werden. Die erkennungsdienstliche Behandlung hat unter Achtung der Menschenwürde und mit möglichster Schonung der Person zu erfolgen.
 (2) Die §§ 64 Abs. 1 bis 5, 65 Abs. 4 und Abs. 6 sowie 73 Abs. 7 des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, gelten mit der Maßgabe, dass an die Stelle der Sicherheitsbehörden die nach diesem Bundesgesetz zuständigen Behörden treten.
 (3) Die Behörde hat einen Fremden, den sie einer erkennungsdienstlichen Behandlung zu unterziehen hat, unter Bekanntgabe des maßgeblichen Grundes formlos hiezu aufzufordern. Kommt der Betroffene der Aufforderung nicht nach, ist er schriftlich, unter Hinweis auf die Folgen einer mangelnden Mitwirkung, ein weiteres Mal zur Vornahme der erkennungsdienstlichen Behandlung aufzufordern.
 
