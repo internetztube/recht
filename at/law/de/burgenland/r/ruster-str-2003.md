@@ -153,13 +153,20 @@ Gemeindemitglieder sind jene österreichischen Staatsbürger, die im Stadtgebiet
 (5) Der Bürgermeister und die übrigen Mitglieder des Stadtsenats werden auf die Funktionsdauer des Gemeinderats (§ 7) gewählt. Ihre Funktion beginnt mit ihrer Angelobung und endet, sofern gesetzlich nicht anderes bestimmt ist, mit der Angelobung des Bürgermeisters der neuen Funktionsperiode. Findet eine Gemeinderatswahl mangels Vorliegens eines Wahlvorschlags nicht statt, so endet die Funktionsperiode des Stadtsenats mit Ablauf des vorgesehenen Wahltags.
 (6) Die näheren Bestimmungen über die Wahl des Bürgermeisters (einschließlich Regelungen über den Wohnsitz) und der sonstigen Mitglieder des Stadtsenats sind durch die Gemeindewahlordnung zu treffen.
 
+## § 8a
+<!-- {"label":"§ 8a","id":"LBG40028338","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
+
+**§ 8a**
+**Geheimhaltung**
+Die Organe der Stadt sind zur Geheimhaltung über alle ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet, soweit und solange deren Geheimhaltung aus zwingenden integrations- oder außenpolitischen Gründen, im Interesse der nationalen Sicherheit, der umfassenden Landesverteidigung oder der Aufrechterhaltung der öffentlichen Ordnung und Sicherheit, zur Vorbereitung einer Entscheidung, zur Abwehr eines erheblichen wirtschaftlichen oder finanziellen Schadens einer Gebietskörperschaft oder eines sonstigen Selbstverwaltungskörpers oder zur Wahrung überwiegender berechtigter Interessen eines anderen erforderlich ist.
+
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40018608","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
+<!-- {"label":"§ 9","id":"LBG40028333","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
 
 **§ 9**
 **Angelobung**
 (1) Der Bürgermeister und die Vizebürgermeister sind nach der Wahl vor Antritt ihres Amts vom Landeshauptmann mit folgender Gelöbnisformel anzugeloben:
-„Ich gelobe, die Bundesverfassung und die Landesverfassung sowie die Gesetze der Republik Österreich und des Landes Burgenland gewissenhaft zu beachten, meine Aufgabe unparteiisch und uneigennützig zu erfüllen, die Amtsverschwiegenheit zu wahren und das Wohl der Stadt nach bestem Wissen und Gewissen zu fördern.“
+„Ich gelobe, die Bundesverfassung und die Landesverfassung sowie die Gesetze der Republik Österreich und des Landes Burgenland gewissenhaft zu beachten, meine Aufgabe unparteiisch und uneigennützig zu erfüllen, die Geheimhaltungspflichten zu wahren und das Wohl der Stadt nach bestem Wissen und Gewissen zu fördern.“
 Das Gelöbnis ist durch die Worte „Ich gelobe“ abzulegen.
 (2) Das Gelöbnis nach Abs. 1 haben über Aufforderung des Bürgermeisters alle übrigen Mitglieder des Gemeinderats (Ersatzmitglieder nach § 7a) zu leisten.
 (3) Später eintretende Gemeinderatsmitglieder (Ersatzmitglieder nach § 7a) leisten die Angelobung in der ersten Gemeinderatssitzung, an der sie teilnehmen.
@@ -180,11 +187,11 @@ Das Gelöbnis ist durch die Worte „Ich gelobe“ abzulegen.
 (3) Die näheren Bestimmungen über das Enden des Mandats eines Mitglieds des Gemeinderats (Ersatzmitglieds nach § 7a), das Enden des Amts eines Mitglieds des Stadtsenats und des Bürgermeisters sowie über die Neubesetzung frei gewordener Stellen enthält die Gemeindewahlordnung.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40018610","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
+<!-- {"label":"§ 11","id":"LBG40028334","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
 
 **§ 11**
-**Entbindung von der Amtsverschwiegenheit**
-Die Mitglieder des Gemeinderats (Ersatzmitglieder nach § 7a) können in Angelegenheiten des eigenen Wirkungsbereichs vom Gemeinderat von der Verpflichtung zur Amtsverschwiegenheit entbunden werden, wenn dies durch ein öffentliches Interesse, insbesondere durch Interessen der Rechtspflege, gerechtfertigt ist.
+**Entbindung von der Geheimhaltungspflicht**
+Die Mitglieder des Gemeinderats (Ersatzmitglieder nach § 7a) können in Angelegenheiten des eigenen Wirkungsbereichs vom Gemeinderat von der Verpflichtung zur Geheimhaltung entbunden werden, wenn dies durch ein öffentliches Interesse, insbesondere durch Interessen der Rechtspflege, gerechtfertigt ist.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG40021561","since":"2020-01-01","amended_by":"LGBl. Nr. 72/2019"} -->
@@ -492,12 +499,12 @@ Zur Prüfung der Gebarung der Stadt einschließlich der Gebarung der wirtschaftl
 (2) Ein Mitglied des Gemeinderats, welches voraussichtlich länger als drei Monate an der Teilnahme an Gemeinderatssitzungen aus triftigen Gründen verhindert ist, hat dies dem Bürgermeister mitzuteilen, damit dieser bei Zutreffen der Gründe auf eine bestimmte Zeit die Beurlaubung des verhinderten Mitglieds des Gemeinderats ausspricht und das nach den Bestimmungen der Gemeindewahlordnung vorgesehene Ersatzmitglied beruft.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40018622","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
+<!-- {"label":"§ 37","id":"LBG40028335","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
 
 **§ 37**
 **Rechte der Mitglieder des Gemeinderats**
 (1) Die Mitglieder des Gemeinderats sind in Ausübung ihres Mandats frei und an keine Weisungen gebunden.
-(2) Die Mitglieder des Gemeinderats sind berechtigt in den Gemeinderatssitzungen zu den einzelnen Verhandlungsgegenständen das Wort zu ergreifen, Anträge zu stellen und das Stimmrecht auszuüben. Sie haben ferner das Recht nach Bekanntgabe der Tagesordnung während der Amtsstunden bis zur Sitzung und während der Sitzung in die Akten von Verhandlungsgegenständen Einsicht zu nehmen. Das Recht auf Akteneinsicht beinhaltet das Recht, nach Maßgabe der vorhandenen technischen Mittel Kopien anfertigen zu lassen oder an Ort und Stelle Abschriften selbst anzufertigen. Die Bestimmungen über die Amtsverschwiegenheit bleiben hiedurch unberührt.
+(2) Die Mitglieder des Gemeinderats sind berechtigt in den Gemeinderatssitzungen zu den einzelnen Verhandlungsgegenständen das Wort zu ergreifen, Anträge zu stellen und das Stimmrecht auszuüben. Sie haben ferner das Recht nach Bekanntgabe der Tagesordnung während der Amtsstunden bis zur Sitzung und während der Sitzung in die Akten von Verhandlungsgegenständen Einsicht zu nehmen. Das Recht auf Akteneinsicht beinhaltet das Recht, nach Maßgabe der vorhandenen technischen Mittel Kopien anfertigen zu lassen oder an Ort und Stelle Abschriften selbst anzufertigen. Die Bestimmungen über die Geheimhaltungspflichten bleiben hiedurch unberührt.
 (3) In Angelegenheiten des eigenen Wirkungsbereichs der Stadt sind die Mitglieder des Gemeinderats berechtigt, in den Gemeinderatssitzungen Anfragen an den Bürgermeister und an die Mitglieder des Stadtsenats zu richten. Diese Anfragen sind spätestens in der nächsten Sitzung zu beantworten.
 (4) Anfragen nach Abs. 3 können auch schriftlich beim Magistrat eingebracht werden. Die Anfrage ist längstens innerhalb von acht Wochen nach dem Einlangen schriftlich zu beantworten. Findet innerhalb dieser Frist eine Sitzung des Gemeinderats statt, so kann die Anfrage auch mündlich beantwortet werden.
 (5) Anfragen nach Abs. 3 und 4 sind nur insoweit zu beantworten, als dadurch die Besorgung der übrigen Aufgaben der Stadtverwaltung nicht wesentlich beeinträchtigt wird. Anfragen sind nicht zu beantworten, wenn sie offenbar mutwillig verlangt werden, wenn umfangreiche Ausarbeitungen, die zu einer Lähmung des Amtsbetriebs führen würden, erforderlich wären, oder wenn die Informationen dem Anfragenden auf anderem Weg unmittelbar zugänglich sind.
@@ -645,14 +652,14 @@ verlangt wird. Die Volksbefragung ist mit Verordnung des Gemeinderats anzuordnen
 (3) Das Ergebnis der Volksbefragung ist zum Gegenstand der Beratung und Entscheidung des zuständigen Stadtorgans zu machen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"LBG40018628","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
+<!-- {"label":"§ 50","id":"LBG40028336","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
 
 **§ 50**
 **Bürgerinitiative**
 (1) Das Recht der Bürgerinitiative umfasst das Verlangen auf Erlassung, Änderung oder Aufhebung von Verordnungen und sonstigen Maßnahmen in Angelegenheiten des eigenen Wirkungsbereichs der Stadt. Bürgerinitiativen können für die ganze Stadt oder für Stadtbezirke durchgeführt werden.
 (2) Eine Bürgerinitiative kann sich sowohl auf den Bereich der Hoheitsverwaltung der Stadt beziehen als auch an die Stadt als Träger von Privatrechten richten.
 (3) Das zuständige Stadtorgan hat über die Bürgerinitiative innerhalb eines Jahres zu entscheiden, wenn die Initiative von mindestens 20 % der zum Gemeinderat Wahlberechtigten oder in Angelegenheiten, die sich ausschließlich auf einen Stadtbezirk beziehen, von mindestens 20 %, jedoch nicht weniger als 50 der in diesem Stadtbezirk zum Gemeinderat Wahlberechtigten unterstützt wird. Die Entscheidung des zuständigen Stadtorgans über die Bürgerinitiative ist vom Bürgermeister durch Anschlag an der Amtstafel kundzumachen.
-(4) Der Antragsteller einer Bürgerinitiative, die von mindestens 10 % der zum Gemeinderat Wahlberechtigten unterstützt wird, kann verlangen, dass der Bürgermeister über das Vorhaben, auf das sich die Initiative bezieht, Auskünfte erteilt. Einem solchen Verlangen ist innerhalb von sechs Wochen zu entsprechen, sofern nicht Gründe der Amtsverschwiegenheit entgegenstehen.
+(4) Der Antragsteller einer Bürgerinitiative, die von mindestens 10 % der zum Gemeinderat Wahlberechtigten unterstützt wird, kann verlangen, dass der Bürgermeister über das Vorhaben, auf das sich die Initiative bezieht, Auskünfte erteilt. Einem solchen Verlangen ist innerhalb von vier Wochen zu entsprechen, sofern nicht Geheimhaltungsgründe gemäß Art. 22a Abs. 2 B-VG entgegenstehen.
 
 ## § 51
 <!-- {"label":"§ 51","id":"LBG40004363","since":"2003-08-15"} -->
@@ -1201,7 +1208,7 @@ Die in diesem Gesetz verwendeten geschlechtsspezifischen Begriffe und Bezeichnun
 (4) Auf alle Maßnahmen, die das Haushaltsjahr 2019 betreffen, sind die Bestimmungen dieses Landesverfassungsgesetzes in der Fassung LGBl. Nr. 83/2016 anzuwenden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"LBG40024556","since":"2022-03-24","amended_by":"LGBl. Nr. 18/2022"} -->
+<!-- {"label":"§ 95","id":"LBG40028337","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
 
 **§ 95**
 **Inkrafttreten und Außerkrafttreten von Bestimmungen**
@@ -1216,7 +1223,8 @@ Die in diesem Gesetz verwendeten geschlechtsspezifischen Begriffe und Bezeichnun
 (9) § 32 Abs. 4 und 5 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 30. Juni 2021 außer Kraft. § 69 Abs. 5 und § 71 Abs. 4 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 5/2021 treten mit 1. Juli 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
 (10) § 32 Abs. 4 und 5 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 71/2021 treten mit 1. Juli 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
 (11) § 32 Abs. 4 und 5 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 14/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft.
-(11) § 69 Abs. 5 und § 71 Abs. 4 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 18/2022 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
+(12) § 69 Abs. 5 und § 71 Abs. 4 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 18/2022 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
+(13) Das Inhaltsverzeichnis, § 8a, § 9 Abs. 1, § 11 samt Überschrift, § 37 Abs. 2, § 50 Abs. 4 und § 95 Abs. 12 in der Fassung des Gesetzes LGBl. Nr. 54/2025 treten mit 1. September 2025 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"LBG40004305","since":"2003-08-15"} -->

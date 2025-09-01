@@ -46,7 +46,7 @@ Die deutsche Sprache ist die Verhandlungssprache des Landtages und seiner Aussch
 (2) Später eintretende Landtagsabgeordnete leisten über Aufforderung des Präsidenten des Landtages die Angelobung bei ihrem Eintritt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40022598","since":"2022-07-01","amended_by":"LGBl. Nr. 43/2020"} -->
+<!-- {"label":"§ 5","id":"LBG40028300","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
 
 **§ 5**
 **Wahl der Präsidenten des Landtages**
@@ -55,7 +55,7 @@ Die deutsche Sprache ist die Verhandlungssprache des Landtages und seiner Aussch
 (3) Wird ein gemeinsamer Wahlvorschlag nicht eingebracht oder erhält er nicht die erforderliche Stimmenanzahl, so sind der Präsident, der Zweite Präsident und der Dritte Präsident nach den Bestimmungen der Absätze 4 bis 7 zu wählen.
 (4) Der Präsident wird auf Grund eines Wahlvorschlages der an Mandaten stärksten, bei gleicher Mandatsstärke von der nach dem Ergebnis der letzten Landtagswahl an Stimmen stärksten Partei gewählt. Der Präsident ist gewählt, wenn der Wahlvorschlag mindestens zwei Drittel der Anzahl an Stimmen, bezogen auf die Zahl der Landtagsabgeordneten jener Partei, die den Wahlvorschlag eingebracht hat, erhält. Erhält dieser Wahlvorschlag nicht die erforderliche Stimmenanzahl, dann wird der Präsident in einem gesonderten Wahlgang ohne Bindung an diesen Wahlvorschlag mit einfacher Stimmenmehrheit gewählt.
 (5) Der Zweite Präsident wird auf Grund eines Wahlvorschlages der an Mandaten zweitstärksten, bei gleicher Mandatsstärke von der nach dem Ergebnis der letzten Landtagswahl an Stimmen zweitstärksten Partei gewählt. Der Zweite Präsident ist gewählt, wenn der Wahlvorschlag mindestens zwei Drittel der Anzahl an Stimmen, bezogen auf die Zahl der Landtagsabgeordneten jener Partei, die den Wahlvorschlag eingebracht hat, erhält. Erhält dieser Wahlvorschlag nicht die erforderliche Stimmenanzahl, dann wird der Zweite Präsident in einem gesonderten Wahlgang ohne Bindung an diesen Wahlvorschlag mit einfacher Stimmenmehrheit gewählt.
-(6) Der Dritte Präsident wird in sinngemäßer Anwendung des § 8 Absatz 7 der Geschäftsordnung des Burgenländischen Landtages LGBl. Nr. 47/1981 in der Fassung LGBl. Nr. 76/2013 gewählt.
+(6) Der Dritte Präsident wird in sinngemäßer Anwendung des § 8 Absatz 7 der Geschäftsordnung des Burgenländischen Landtages, LGBl. Nr. 47/1981, in der Fassung des Gesetzes LGBl. Nr. 76/2013, gewählt.
 (7) Erstattet eine Partei, der nach den Bestimmungen der vorhergehenden Absätze ein Präsident zukommt, keinen oder nur einen ungültigen Wahlvorschlag, dann wird der betreffende Präsident auf Vorschlag der übrigen anspruchsberechtigten Parteien in der Reihenfolge absteigender Mandatsstärke (bei gleicher Mandatsstärke in der Reihenfolge absteigender Stimmenanzahl nach dem Ergebnis der letzten Landtagswahl) mit einfacher Stimmenmehrheit gewählt.
 (8) Gehört ein nach den Bestimmungen der vorhergehenden Absätze gewählter Präsident nicht derjenigen Partei an, aufgrund deren Wahlvorschlag er gewählt wurde, so wird sein Amt dieser Partei zugerechnet.
 
@@ -102,7 +102,7 @@ Die deutsche Sprache ist die Verhandlungssprache des Landtages und seiner Aussch
 (3) Die Bestellungsurkunden des Landeshauptmannes und der übrigen Mitglieder der Landesregierung sind vom Präsidenten des Landtages mit dem Tag der Angelobung gemäß Absatz 1 und 2 auszufertigen und, soweit es sich um die übrigen Mitglieder der Landesregierung handelt, vom Landeshauptmann gegenzuzeichnen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40022600","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
+<!-- {"label":"§ 10","id":"LBG40028301","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
 
 **§ 10**
 **Landtagsklubs**
@@ -117,6 +117,7 @@ Die deutsche Sprache ist die Verhandlungssprache des Landtages und seiner Aussch
 - 3. bei einer Mitgliederzahl ab zehn: zwei Referenten, zwei Sachbearbeiter sowie ein halbes Vollzeitäquivalent einer Sekretariatskraft,
 - 4. bei einer Mitgliederzahl ab fünfzehn: drei Referenten, drei Sachbearbeiter sowie ein halbes Vollzeitäquivalent einer Sekretariatskraft,
 zur Verfügung zu stellen.
+(7) Unbeschadet Artikel 14 Absatz 2 L-VG sind Mitglieder der Landesregierung bei der Mindestzahl nach Abs. 3, der Berechnung der Ausstattung mit Personal und Sacheinrichtungen nach Abs. 6 sowie im Hinblick auf die Höhe der Unterstützung nach dem Burgenländischen Landtagsklubsfinanzierungsgesetz - Bgld. LKFinG, LGBl. Nr. 79/2012 in der jeweils geltenden Fassung, nicht zu berücksichtigen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG40015065","since":"2013-12-18","amended_by":"LGBl. Nr. 76/2013"} -->
@@ -185,7 +186,7 @@ zur Verfügung zu stellen.
 (3) Die Landtagsdirektion hat jedem Landtagsabgeordneten, für den der Wahlschein hinterlegt ist, eine amtliche Legitimation mit seinem Lichtbild auszustellen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40016938","since":"2015-07-09","amended_by":"LGBl. Nr. 5/2015"} -->
+<!-- {"label":"§ 17","id":"LBG40028302","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
 
 **§ 17**
 **Teilnahmepflicht**
@@ -194,7 +195,7 @@ zur Verfügung zu stellen.
 (3) Teilt ein Landtagsabgeordneter dem Präsidenten des Landtages eine Verhinderung von mehr als 30 Tagen mit und ist diese nicht durch Krankheit begründet, so hat der Präsident des Landtages dies dem Landtag bekanntzugeben. Wird gegen die Triftigkeit des Grundes der Abwesenheit eine Einwendung erhoben, so entscheidet der Landtag ohne Debatte, ob der Landtagsabgeordnete aufzufordern ist, unverzüglich an den Sitzungen des Landtages wieder teilzunehmen.
 (4) Landtagsabgeordnete können einen Karenzurlaub gemäß Artikel 22 Absatz 5 L-VG gegen Entfall der Bezüge in der Dauer von mindestens drei Monaten und höchstens einem Jahr in Anspruch nehmen, wenn sie
 - 1. Mutter oder Vater eines Kindes werden, und zwar ab der Geburt des Kindes, oder
-- 2. schwer erkrankte nahe Angehörige mit Anspruch auf Pflegegeld zumindest der Stufe 3 nach dem Bundespflegegeldgesetz, BGBl. Nr. 110/1993, in der Fassung des Gesetzes BGBl. Nr. 40/2014, unter gänzlicher Beanspruchung ihrer Arbeitskraft in häuslicher Umgebung pflegen.
+- 2. schwer erkrankte nahe Angehörige mit Anspruch auf Pflegegeld zumindest der Stufe 3 nach dem Bundespflegegeldgesetz, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2024, unter gänzlicher Beanspruchung ihrer Arbeitskraft in häuslicher Umgebung pflegen.
 Nahe Angehörige im Sinne der Z 2 sind Ehegatten oder eingetragene Partner und Personen, die mit dem Landtagsabgeordneten in gerader Linie verwandt sind, ferner Geschwister, Schwiegereltern, Stief-, Wahl-, Schwieger- und Pflegekinder sowie die Person, mit der der Landtagsabgeordnete in Lebensgemeinschaft lebt.
 (5) Landtagsabgeordnete, die einen Karenzurlaub gemäß Absatz 4 in Anspruch nehmen wollen, haben dies dem Präsidenten des Landtages unter Angabe des Zeitraumes des Karenzurlaubes zu melden. Im Falle des Karenzurlaubes gemäß Absatz 4 Z 1 hat diese Meldung spätestens zwei Monate vor dem gewollten Wirksamkeitsbeginn zu erfolgen. Der Präsident des Landtages hat die Landeswahlbehörde über Meldungen gemäß Satz 1 unverzüglich zu informieren. Die Landeswahlbehörde hat sodann den Vertreter des in Karenzurlaub befindlichen Mitgliedes unter sinngemäßer Anwendung der §§ 85 und 87 der LTWO 1995, für die angegebene Zeit des Karenzurlaubes zu berufen.
 (6) Landtagsabgeordnete, die einen Karenzurlaub in Anspruch nehmen, haben den Wegfall der Voraussetzungen der Karenzierung dem Präsidenten des Landtages unverzüglich zu melden. Im Falle des Wegfalles des Grundes der Karenzierung endet der Karenzurlaub vorzeitig.
@@ -269,7 +270,7 @@ Nahe Angehörige im Sinne der Z 2 sind Ehegatten oder eingetragene Partner und P
 (2) Die Vorberatung eines Volksbegehrens hat innerhalb von drei Monaten nach Zuweisung durch den Präsidenten des Landtages an den Ausschuß zu beginnen; nach weiteren sechs Monaten ist dem Landtag jedenfalls ein Bericht zu erstatten.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40005689","since":"2005-10-25","amended_by":"LGBl. Nr. 74/2005"} -->
+<!-- {"label":"§ 22","id":"LBG40028303","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
 
 **§ 22**
 **Selbständige Anträge von Landtagsabgeordneten**
@@ -281,7 +282,7 @@ Nahe Angehörige im Sinne der Z 2 sind Ehegatten oder eingetragene Partner und P
 (6) Der Präsident des Landtages hat selbständige Anträge dahingehend zu prüfen, ob eine Beschlussfassung im Landtag rechtlich zulässig ist. Ist dies aus seiner Sicht nicht gegeben, so ist dieser Antrag in der Präsidialkonferenz zu beraten und auf Beschluss des Präsidiums entweder in einer späteren Sitzung des Landtages im Einlauf zu berücksichtigen oder zur geschäftsordnungsgemäßen Behandlung nicht zuzulassen.
 (7) Jeder gehörig unterstützte selbständige Antrag eines Landtagsabgeordneten oder eines Ausschusses wird vervielfältigt und an die Landtagsabgeordneten verteilt, wobei dies auch auf elektronischem Weg erfolgen kann.
 (8) Die Verlesung eines selbständigen Antrages findet nur auf Anordnung des Präsidenten oder über einen ohne Debatte zu fassenden Beschluß des Landtages statt.
-(9) Selbständige Anträge können bis zum Beginn der Abstimmung im Ausschuß vom Antragsteller geändert oder zurückgezogen werden. Die Zurückziehung eines selbständigen Antrages hat schriftlich zu erfolgen und ist vom Präsidenten des Landtages dem Landtag mitzuteilen. Über die Mitteilung findet keine Debatte statt.
+(9) Selbständige Anträge - ausgenommen Abänderungsanträge - können bis eine Stunde vor Beginn der Sitzung im Plenum vom Antragsteller geändert oder zurückgezogen werden. Abänderungsanträge können hingegen bis zum Beginn der Abstimmung im Ausschuss vom Antragsteller geändert oder zurückgezogen werden. Die Zurückziehung eines selbständigen Antrages hat schriftlich zu erfolgen und ist vom Präsidenten des Landtages dem Landtag mitzuteilen. Über die Mitteilung findet keine Debatte statt.
 (10) Hat der Ausschuß die Vorberatung eines selbständigen Antrages nicht binnen sechs Monaten nach Zuweisung durch den Präsidenten des Landtages begonnen, so kann von jedem Antragsteller verlangt werden, daß innerhalb von sechs Monaten ab Übergabe des Verlangens mit der Vorberatung begonnen wird. Ein solches Verlangen ist dem Präsidenten des Landtages schriftlich zu übergeben, der hievon dem Landtag Mitteilung macht und die Verständigung des Obmannes des Ausschusses durch die Landtagsdirektion veranlaßt.
 (11) Anträge, die eine über den Landesvoranschlag hinausgehende Belastung des Landes vorsehen oder bewirken, sind vom Präsidenten des Landtages vor Behandlung im Landtag dem Finanzausschuß mit dem Auftrag zuzuweisen, innerhalb von höchstens drei Monaten eine gutächtliche Äußerung abzugeben. Wenn innerhalb dieser Frist kein Gutachten erstattet wird, ist der Antrag der geschäftsordnungsmäßigen Behandlung zu unterziehen.
 
@@ -294,15 +295,15 @@ Nahe Angehörige im Sinne der Z 2 sind Ehegatten oder eingetragene Partner und P
 (2) Der Landtag beschließt, ob über einen solchen Antrag unmittelbar in die zweite Lesung einzugehen ist oder ob er einem anderen Ausschuß zur neuerlichen Vorberatung zugewiesen werden soll.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40005691","since":"2005-10-25","amended_by":"LGBl. Nr. 74/2005"} -->
+<!-- {"label":"§ 24","id":"LBG40028304","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
 
 **§ 24**
 **Dringlichkeitsanträge**
 (1) Anträge, die ohne Ausschussberatungen im Landtag zur Verhandlung gelangen sollen, sind als dringlich zu bezeichnen. Jeder Landtagsklub kann jährlich zwei dringliche Anträge stellen. Über diese Anzahl hinausgehende Anträge sind von wenigstens einem Viertel der Landtagsabgeordneten zu unterfertigen. Kein Landtagsabgeordneter darf mehr als zwei dringliche Anträge unterstützen, die in derselben Sitzung eingebracht werden. Dringlichkeitsanträge sind mindestens eine Stunde vor Beginn der Sitzung in der Landtagsdirektion einzubringen.
 (2) Gesetzesanträge dürfen nicht im Dringlichkeitswege verhandelt werden.
 (3) Dringlichkeitsanträge, die eine Entschließung, mit welcher der Landtag seinen Wünschen über die Ausübung der Vollziehung Ausdruck geben will, beinhalten, sind nach Erledigung der Tagesordnung, spätestens jedoch um 15 Uhr, frühestens aber drei Stunden nach Eingang in die Tagesordnung, von jenem Landtagsabgeordneten, der den Antrag als erster unterfertigt hat, mündlich zu begründen und anschließend hat darüber eine Debatte stattzufinden.
-(4) Bei Dringlichkeitsanträgen, die keine Entschließung zum Inhalt haben, erhält der als erster Antragsteller unterfertige Landtagsabgeordnete nur zur Begründung der Dringlichkeit das Wort. Über die Dringlichkeit ist ohne Debatte abzustimmen. Wird dem Antrag die Dringlichkeit durch Beschluss zuerkannt, so ist nach Erledigung der Tagesordnung, spätestens jedoch um 15 Uhr, frühestens aber drei Stunden nach Eingang in die Tagesordnung in die Verhandlungen über den Gegenstand selbst einzugehen. Wird diese abgelehnt, so ist der Antrag dem zuständigen Ausschuss zur geschäftsordnungsgemäßen Behandlung zuzuweisen.
-(5) Langen mehrere Anträge gemäß Absatz 3 oder 4 vor einer Sitzung des Landtages ein, so ist für die Reihenfolge deren Behandlung die Reihenfolge des Einlangens in der Landtagsdirektion maßgeblich, wobei mit dem ersten Antrag spätestens um 15 Uhr zu beginnen ist
+(4) Bei Dringlichkeitsanträgen, die keine Entschließung zum Inhalt haben, erhält der als erster Antragsteller unterfertige Landtagsabgeordnete nur zur Begründung der Dringlichkeit das Wort. Über die Dringlichkeit ist ohne Debatte abzustimmen. Wird dem Antrag die Dringlichkeit durch Beschluss zuerkannt, so ist nach Erledigung der Tagesordnung, spätestens jedoch nach fünf Stunden, frühestens aber drei Stunden nach Eingang in die Tagesordnung in die Verhandlungen über den Gegenstand selbst einzugehen. Wird diese abgelehnt, so ist der Antrag dem zuständigen Ausschuss zur geschäftsordnungsgemäßen Behandlung zuzuweisen.
+(5) Langen mehrere Anträge gemäß Absatz 3 oder 4 vor einer Sitzung des Landtages ein, so ist für die Reihenfolge deren Behandlung die Reihenfolge des Einlangens in der Landtagsdirektion maßgeblich, wobei mit dem ersten Antrag spätestens nach fünf Stunden zu beginnen ist.
 (6) Über den Zeitpunkt des Beginns der Behandlung eines oder mehrerer Dringlichkeitsanträge gemäß Absatz 3 und 4 entscheidet der Präsident des Landtages.
 
 ## § 25
@@ -355,15 +356,52 @@ Nahe Angehörige im Sinne der Z 2 sind Ehegatten oder eingetragene Partner und P
 (4) Wird dem Begehren des Landtagsabgeordneten nicht entsprochen, so hat auf dessen Verlangen das Mitglied der Landesregierung dies im Landtag zu begründen.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"LBG40022604","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
+<!-- {"label":"§ 28a","id":"LBG40028305","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
 
 **§ 28a**
-**Wahrung des Datenschutzes**
-(1) Im Rahmen der Tätigkeit des Landtages ist bei der Weitergabe von Informationen, selbst wenn sie im Zuge von Beratungen in nicht öffentlichen Sitzungen bekannt werden, das Grundrecht auf Datenschutz gemäß § 1 des des Datenschutzgesetzes - DSG, BGBl. I Nr. 165/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2019, im Einklang mit dem Grundsatz der Öffentlichkeit parlamentarischer Tätigkeit zu wahren.
+**Wahrung des Datenschutzes und Verarbeitung personenbezogener Daten im Bereich des Landtages**
+(1) Im Rahmen der Tätigkeit des Landtages ist bei der Weitergabe von Informationen, selbst wenn sie im Zuge von Beratungen in nicht öffentlichen Sitzungen bekannt werden, das Grundrecht auf Datenschutz gemäß § 1 des Datenschutzgesetzes - DSG, BGBl. I Nr. 165/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2024, im Einklang mit dem Grundsatz der Öffentlichkeit parlamentarischer Tätigkeit zu wahren.
 (2) Hat das zuständige Organ bzw. ein Mitglied des Landtages gegen die Weitergabe von Informationen Bedenken, so darf es die Informationen nur in einer den Erfordernissen des Absatz 1 entsprechenden Weise weitergeben.
+(3) Der Landtag einschließlich seiner Mitglieder, seine Organe sowie die Funktionäre von Untersuchungsausschüssen im Sinne des Artikel 46 Absatz 1 und 1a L-VG, § 53 sowie der Anlage 1, sind berechtigt, personenbezogene Daten für Zwecke der Gesetzgebung, der Mitwirkung an der Vollziehung des Bundes einschließlich deren Kontrolle sowie der Mitwirkung an Vorhaben im Rahmen der Europäischen Union zu verarbeiten.
+(4) Die Verarbeitung besonderer Kategorien personenbezogener Daten im Sinne des Art. 9 Abs. 1 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverrdnung), ABl. Nr. L 119 vom 04.05.2016 S. 1 (im Folgenden: DSGVO), ist für Zwecke der Gesetzgebung, der Mitwirkung an der Vollziehung des Bundes einschließlich deren Kontrolle sowie der Mitwirkung an Vorhaben im Rahmen der Europäischen Union zulässig, soweit dies zur Aufgabenerfüllung erforderlich ist und somit und solange ein erhebliches öffentliches Interesse an der Verarbeitung besteht und wirksame Maßnahmen zum Schutz der Rechte und Freiheiten der betroffenen Personen bestehen.
+(5) Die Verarbeitung von personenbezogenen Daten über gerichtlich oder verwaltungsbehördlich strafbare Handlungen oder Unterlassungen, insbesondere auch über den Verdacht der Begehung von Straftaten, sowie über strafrechtliche Verurteilungen oder vorbeugende Maßnahmen ist für Zwecke der Gesetzgebung, der Mitwirkung an der Kontrolle der Vollziehung des Landes einschließlich deren Kontrolle sowie der Mitwirkung an Vorhaben im Rahmen der Europäischen Integration zulässig, soweit und solange dies zur Aufgabenerfüllung erforderlich ist.
+(6) Verantwortlicher gemäß Art. 4 Z 7 DSGVO für Datenverarbeitungen zur Erfüllung der gesetzlichen Aufgaben des Landtages, seiner Organe und dessen Mitglieder sowie der Funktionäre des Verfahrensrichters und -anwalts gemäß Anlage 1 einschließlich der jeweiligen Vorbereitung ist der Landtag. Der Landtag handelt durch die im Gesetz über die Geschäftsordnung des Burgenländischen Landtages vorgesehenen Organe und Mitglieder.
+(7) Der Landtag wird nach außen durch den Präsidenten des Landtages vertreten. Er entscheidet für den Landtag über datenschutzrechtliche Anträge von betroffenen Personen und vertritt den Landtag in behördlichen oder gerichtlichen Verfahren in datenschutzrechtlichen Angelegenheiten des Landtages.
+
+## § 28b
+<!-- {"label":"§ 28b","id":"LBG40028314","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
+
+**§ 28b**
+**Rechte betroffener Personen**
+(1) Für Verhandlungsgegenstände, die im Landtag entstehen, und deren Vorbereitung gelten die Rechte der betroffenen Personen gemäß den Art. 13 bis 19 und 21 DSGVO und § 1 Abs. 3 DSG, im Hinblick auf Art. 23 Abs. 1 lit. e und h DSGVO nach Maßgabe der Abs. 2 bis 8. Dasselbe gilt für sonstige Anträge und die dazu gefassten Beschlüsse, Verlangen, Berichte der Ausschüsse, Minderheitsberichte, abweichende persönliche Stellungnahmen, Stenographische Protokolle und auszugsweise Darstellungen, Konsultationsvereinbarungen sowie sonstige parlamentarische Dokumente, die im Landtag entstehen, und deren jeweilige Vorbereitung.
+(2) Die nach Art. 13 und 14 DSGVO vorgeschriebenen Informationen sind in Form einer Erklärung auf elektronischem Weg zur Verfügung zu stellen (Datenschutzerklärung). Die Informationspflichten gemäß Art. 13 Abs. 1 lit. e sowie Art. 14 Abs. 1 lit. d und e und Abs. 2 lit. f DSGVO finden keine Anwendung.
+(3) Das Auskunftsrecht gemäß Art. 15 DSGVO und § 1 Abs. 3 DSG findet in Bezug auf Datenverarbeitungen durch den Landtag einschließlich seiner Mitglieder sowie der Funktionäre von Untersuchungsausschüssen im Sinne des Artikel 46 Absatz 1 und 1a L-VG, § 53 sowie der Anlage 1 keine Anwendung
+- 1. bei nicht-öffentlichen Informationen oder Gegenständen und Inhalten nichtöffentlicher, vertraulicher oder geheimer Beratungen, Verhandlungen, Sitzungen und Beschlüsse,
+- 2. hinsichtlich der Rechte gemäß Art. 15 Abs. 1 lit. c und g sowie Abs. 3 DSGVO,
+- 3. in Bezug auf einzelne oder mehrere Mitglieder des Landtages in Ausübung ihres Mandates.
+(4) Das Recht auf Berichtigung gemäß Art. 16 DSGVO und § 1 Abs. 3 DSG ist auf Schreibfehler und andere offensichtliche Unrichtigkeiten beschränkt. Zu darüberhinausgehenden unrichtigen oder unvollständigen personenbezogenen Daten kann die betroffene Person eine (ergänzende) Erklärung abgeben, die ohne Kosten für die betroffene Person gemeinsam mit den als unrichtig oder unvollständig gerügten personenbezogenen Daten zu veröffentlichen ist. In Bezug auf wörtliche Protokolle über die Befragung von Auskunftspersonen und Sachverständigen in einem Untersuchungsausschuss besteht das Recht auf Berichtigung für Auskunftspersonen bzw. Sachverständige nur im Rahmen und Umfang der Anlage 1.
+(5) Das Recht auf Löschung gemäß Art. 17 DSGVO und § 1 Abs. 3 DSG umfasst bei den in Abs. 1 genannten parlamentarischen Dokumenten nur das Recht auf Entfernung veröffentlichter personenbezogener Daten von der Website des Landtages.
+(6) Das Recht auf Einschränkung der Verarbeitung gemäß Art. 18 DSGVO und die Mitteilungspflicht gemäß Art. 19 DSGVO kommen nicht zur Anwendung.
+(7) Das Widerspruchsrecht gemäß Art. 21 DSGVO ist auf die Veröffentlichung der in Abs. 1 genannten parlamentarischen Dokumente beschränkt. Anstelle eines Nachweises überwiegender schutzwürdiger Gründe für die Verarbeitung durch den Verantwortlichen genügt die Glaubhaftmachung solcher Gründe.
+(8) Sämtliche in Abs. 2 bis 7 genannten Beschränkungen gelangen nur insoweit zur Anwendung, als die Beschränkung jeweils zur Erfüllung der gesetzlichen Aufgaben des Landtages und seiner Mitglieder, seiner Organe sowie der Funktionäre von Untersuchungsausschüssen im Sinne des Artikel 46 Absatz 1 und 1a L-VG, § 53 sowie der Anlage 1 geeignet und erforderlich ist.
+
+## § 28c
+<!-- {"label":"§ 28c","id":"LBG40028315","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
+
+**§ 28c**
+**Datenschutz bei zugeleiteten Verhandlungsgegenständen**
+(1) In Bezug auf dem Landtag zugeleitete Verhandlungsgegenstände sind die Rechte der betroffenen Personen gemäß den Art. 15 bis 21 DSGVO und § 1 DSG beim jeweiligen Urheber geltend zu machen. Urheber im Sinne dieses Gesetzes ist das Organ, unter dessen Aufsicht und Verantwortung Informationen erstellt oder dem Landtag zugeleitet wurden. Der Urheber hat den Landtag unverzüglich schriftlich über allenfalls getroffene Veranlassungen zu informieren und gegebenenfalls eine datenschutzrechtlich angepasste Version zu übermitteln. Diese ist der weiteren Behandlung im Landtag zugrunde zu legen, sofern dem nicht überwiegende Gründe entgegenstehen.
+(2) Abs. 1 erster und dritter Satz gelten sinngemäß in Bezug auf Akten und Unterlagen, die einem Untersuchungsausschuss des Landtages gemäß Artikel 46 L-VG vorgelegt wurden, sowie für sonstige zugeleitete parlamentarische Dokumente und Stellungnahmen.
+
+## § 28d
+<!-- {"label":"§ 28d","id":"LBG40028316","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
+
+**§ 28d**
+**Datenschutzbelehrung**
+Alle Landtagsabgeordneten sind nachweislich über die einschlägigen datenschutzrechtlichen Rechte und Pflichten sowie über die Folgen einer Verletzung von Datenschutzvorschriften zu belehren.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40022605","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
+<!-- {"label":"§ 29","id":"LBG40028312","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
 
 **§ 29**
 **Schriftliche Anfragen**
@@ -372,18 +410,18 @@ Nahe Angehörige im Sinne der Z 2 sind Ehegatten oder eingetragene Partner und P
 (3) Eine den formellen Erfordernissen entsprechende Anfrage an die Landesregierung hat der Präsident des Landtages unverzüglich an deren Vorsitzenden, sonstige Anfragen an das befragte Mitglied der Landesregierung weiterzuleiten, wobei dies auch auf elektronischem Weg erfolgen kann. Fragesteller können ihre Anfrage schriftlich bis zum Einlangen der Beantwortung beim Präsidenten des Landtages zurückziehen. Der Präsident des Landtages veranlaßt die unverzügliche Verständigung des Befragten und teilt die Zurückziehung in der nächstfolgenden Sitzung dem Landtag mit.
 (4) Der Befragte hat innerhalb von sechs Wochen von dem der Zustellung nachfolgenden Tag an gerechnet mündlich oder schriftlich zu antworten. Ist dem Befragten eine Erteilung der gewünschten Auskunft nicht möglich, so hat er dies in der Beantwortung zu begründen. Auf Debatten über eine mündliche Beantwortung finden die Bestimmungen des § 64 Anwendung.
 (5) Die Anfrage und ihre Beantwortung sind in der amtlichen Verhandlungsschrift und im Sitzungsbericht (Wortprotokoll) aufzunehmen. Unbeschadet der Landtagsanhängigkeit kann innerhalb von zwei Wochen ab Einlangen der Beantwortung Akteneinsicht nach § 28 beantragt werden.
-(6) Der Landtag kann ohne Debatte beschließen oder jeder Landtagsklub kann höchstens zwei Mal jährlich verlangen, dass über die schriftliche Beantwortung einer Anfrage in der Sitzung, in welcher der Präsident des Landtages das Einlangen der Anfragebeantwortung bekannt gegeben hat, nach Erledigung der Tagesordnung, spätestens jedoch um 15 Uhr, frühestens aber drei Stunden nach Eingang in die Tagesordnung, eine Debatte stattfindet. Ein derartiges Verlangen ist spätestens eine Stunde vor Sitzungsbeginn schriftlich beim Präsidenten des Landtages einzubringen.
+(6) Der Landtag kann ohne Debatte beschließen oder jeder Landtagsklub kann höchstens zwei Mal jährlich verlangen, dass über die schriftliche Beantwortung einer Anfrage in der Sitzung, in welcher der Präsident des Landtages das Einlangen der Anfragebeantwortung bekannt gegeben hat, nach Erledigung der Tagesordnung, spätestens nach fünf Stunden, frühestens aber drei Stunden nach Eingang in die Tagesordnung, eine Debatte stattfindet. Ein derartiges Verlangen ist spätestens eine Stunde vor Sitzungsbeginn schriftlich beim Präsidenten des Landtages einzubringen.
 (6a) Darüber hinaus kann ein Verlangen im Sinne des Abs. 6 von einem Drittel der Landtagsabgeordneten eingebracht werden.
 (7) Werden in derselben Sitzung ein oder mehrere Dringlichkeitsanträge oder dringliche Anfragen behandelt, so ist diese Debatte erst danach durchzuführen.
 (8) Bei der Debatte über eine Anfragebeantwortung darf kein Redner länger als 20 Minuten sprechen.
 (9) Bei einer solchen Debatte kann nur ein allfällig begründeter Antrag gestellt werden, daß der Landtag die Beantwortung als begründet oder als nicht ausreichend begründet erachte. Dieser Antrag ist schriftlich einzubringen und muss von mindestens vier Landtagsabgeordneten unterstützt sein.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG40015074","since":"2013-12-18","amended_by":"LGBl. Nr. 76/2013"} -->
+<!-- {"label":"§ 30","id":"LBG40028313","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
 
 **§ 30**
 **Dringliche Anfrage**
-(1) Der Landtag kann ohne Debatte beschließen oder jeder Landtagsklub kann höchstens zwei Mal jährlich verlangen, dass eine in derselben Sitzung vor Eingang in die Tagesordnung eingebrachte schriftliche Anfrage an ein Mitglied der Landesregierung vom Fragesteller nach Erledigung der Tagesordnung, spätestens jedoch um 15 Uhr, frühestens aber drei Stunden nach Eingang in die Tagesordnung, mündlich begründet werde und hierauf eine Debatte über den Gegenstand stattfinde.
+(1) Der Landtag kann ohne Debatte beschließen oder jeder Landtagsklub kann höchstens zwei Mal jährlich verlangen, dass eine in derselben Sitzung vor Eingang in die Tagesordnung eingebrachte schriftliche Anfrage an ein Mitglied der Landesregierung vom Fragesteller nach Erledigung der Tagesordnung, spätestens nach fünf Stunden, frühestens aber drei Stunden nach Eingang in die Tagesordnung, mündlich begründet werde und hierauf eine Debatte über den Gegenstand stattfinde.
 (2) Darüber hinaus kann ein Verlangen im Sinne des Absatz 1 von mindestens sechs Landtagsabgeordneten eingebracht werden, wobei einem solchen Antrag stattzugeben ist, wenn er von mindestens einem Viertel der Landtagsabgeordneten unterstützt wird.
 (3) Das befragte Mitglied der Landesregierung ist verpflichtet, nach der Begründung der Anfrage und vor Eingang in die Debatte eine Stellungnahme zum Gegenstand abzugeben.
 (4) Bei der Debatte über dringliche Anfrage darf kein Redner länger als 20 Minuten sprechen.
@@ -406,7 +444,7 @@ Nahe Angehörige im Sinne der Z 2 sind Ehegatten oder eingetragene Partner und P
 (9) Melden sich mehrere Landtagsabgeordnete gleichzeitig zu einer weiteren Zusatzfrage zu Wort, so bestimmt der Präsident des Landtages die Reihenfolge, in der die weiteren Zusatzfragen zu stellen sind.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"LBG40015076","since":"2013-12-18","amended_by":"LGBl. Nr. 76/2013"} -->
+<!-- {"label":"§ 31a","id":"LBG40028306","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
 
 **§ 31a**
 **Aussprache über Themen von allgemeinem aktuellem Interesse**
@@ -414,7 +452,7 @@ Nahe Angehörige im Sinne der Z 2 sind Ehegatten oder eingetragene Partner und P
 (2) Eine Aktuelle Stunde findet in den Sitzungen des Landtages statt, wenn dies von zumindest einem Klub verlangt wird. Ein solches Verlangen muß jedenfalls vom Obmann des jeweiligen Klubs (seinem Stellvertreter) und einem weiteren Mitglied des Klubs unterstützt sein. Während einer Tagung des Landtages kann jeder Klub höchstens einmal ein derartiges Verlangen stellen, wobei einvernehmliche Anträge aller im Landtag vertretenen Klubs nicht eingerechnet werden.
 (3) Ein Antrag auf Durchführung einer Aktuellen Stunde darf nur für die nächste Sitzung gestellt werden und muß spätestens am dritten Tag vor der Sitzung des Landtages, in der die Aktuelle Stunde stattfinden soll, schriftlich dem Präsidenten im Wege der Landtagsdirektion überreicht werden. In diese Frist werden Samstage, Sonntage und anerkannte Feiertage nicht eingerechnet. Im Antrag ist das Thema, das behandelt werden soll, anzugeben. Ein Antrag, der nicht zeitgerecht gestellt wird, Anträge, in denen mehrere Themen oder kein Thema angegeben werden, sowie Anträge, die über die in Absatz 2 festgelegte Anzahl hinausgehen, sind den antragstellenden Klubs zurückzustellen und gelten als nicht eingebracht. Der Präsident hat von jedem gültig eingebrachten Antrag unverzüglich die einzelnen Abgeordneten und die Mitglieder der Landesregierung abschriftlich in Kenntnis zu setzen. Der antragstellende Klub kann seinen Antrag bis zu Beginn der Aktuellen Stunde zurückziehen.
 (4) Von den gültig eingebrachten Anträgen hat der Präsident einen auf die Tagesordnung der nächsten Sitzung zu setzen, wobei nach Maßgabe des Absatz 2 auf einen Wechsel zwischen den antragstellenden Klubs Bedacht zu nehmen ist. Zieht ein Klub seinen Antrag zurück, ist er erst beim nächsten Wechsel zu berücksichtigen. Einvernehmliche Anträge aller im Landtag vertretenen Klubs ändern die Reihenfolge nicht.
-(5) In der Aktuellen Stunde kann nur ein Antrag behandelt werden. Die Aktuelle Stunde ist nach der Fragestunde durchzuführen. Für den Fall, daß die Behandlung einer Dringlichen Anfrage (§ 30) über 16 Uhr hinausgeht, ist die Aktuelle Stunde im Anschluß daran durchzuführen.
+(5) In der Aktuellen Stunde kann nur ein Antrag behandelt werden. Die Aktuelle Stunde ist nach der Fragestunde durchzuführen.
 (6) Zu Beginn der Aktuellen Stunde ist einem Sprecher der antragstellenden Klubs Gelegenheit zu geben, als erster Redner die Meinung der Antragsteller zum Thema darzulegen; sodann ist je einem Sprecher jener Klubs, denen der erste Redner nicht angehört, Gelegenheit zur Meinungsäußerung zu geben. Für die Reihenfolge der Reden und die Worterteilung an die Mitglieder der Landesregierung gilt ansonsten § 64 sinngemäß.
 (7) Die Dauer der Aussprache in der Aktuellen Stunde soll in der Regel 90 Minuten nicht überschreiten. Sofern die Redezeit der Mitglieder der Landesregierung insgesamt 15 Minuten überschreitet, verlängert sich die Redezeit der Abgeordneten im Ausmaß der Überschreitung. Der Präsident hat die Aktuelle Stunde nach 120 Minuten jedenfalls für beendet zu erklären.
 (8) Die Redezeit der ersten Wortmeldung der im Absatz 6 erster Satz genannten Sprecher ist auf 15 Minuten beschränkt. Die Redezeit jedes Regierungsmitgliedes ist pro Wortmeldung auf fünf Minuten beschränkt, wobei die Redezeit aller Mitglieder der Landesregierung zusammengerechnet 35 Minuten nicht übersteigen darf. Die Redezeit der übrigen Redner ist auf fünf Minuten beschränkt. Jeder Redner darf sich - es sei denn, es handelt sich um Mitglieder der Landesregierung - nur einmal zu Wort melden. Die Bestimmungen über die tatsächliche Berichtigung finden keine Anwendung.
@@ -701,12 +739,15 @@ Für die Einsetzung und das Verfahren der Untersuchungsausschüsse gilt die Verf
 (5) Der selbständige Antrag eines Landtagsabgeordneten wird auf dessen Verlangen in erste Lesung genommen. Bei der ersten Lesung eines solchen Antrages erhalten der Antragsteller, bei mehreren Antragstellern verschiedener Parteien nur die von ihnen bezeichneten Antragsteller das Wort zur Begründung.
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40015086","since":"2013-12-18","amended_by":"LGBl. Nr. 76/2013"} -->
+<!-- {"label":"§ 58","id":"LBG40028307","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
 
 **§ 58**
 **Fristsetzung**
-(1) Der Landtag kann auf Vorschlag des Präsidenten des Landtages oder auf Antrag eines Landtagsabgeordneten jederzeit - auch während der Verhandlung über einen Gegenstand im Ausschuß - dem Ausschuß eine Frist zur Berichterstattung setzen. Die Bekanntgabe eines diesbezüglichen Vorschlages durch den Präsidenten des Landtages oder die Stellung eines solchen Antrages hat vor Eingang in die Tagesordnung einer Sitzung schriftlich zu erfolgen. Die Abstimmung hierüber ist vom Präsidenten des Landtages nach Beendigung der Verhandlungen in dieser Sitzung vorzunehmen.
+(1) Der Landtag kann auf Vorschlag des Präsidenten des Landtages oder auf Antrag eines Landtagsabgeordneten jederzeit - auch während der Verhandlung über einen Gegenstand im Ausschuss - dem Ausschuss eine Frist zur Berichterstattung setzen. Die Bekanntgabe eines diesbezüglichen Vorschlages durch den Präsidenten des Landtages oder die Stellung eines solchen Antrages hat vor Eingang in die Tagesordnung einer Sitzung schriftlich zu erfolgen. Die Abstimmung hierüber ist, sofern keine Debatte stattfindet, vom Präsidenten des Landtages nach Beendigung der Verhandlungen in dieser Sitzung vorzunehmen, findet eine Debatte statt, so erfolgt die Abstimmung nach Schluss dieser Debatte.
 (2) Wenn es mindestens ein Drittel der Landtagsabgeordneten verlangt, darf die zur Berichterstattung gesetzte Frist einen Zeitraum von sechs Monaten nicht überschreiten.
+(3) Fünf Abgeordnete können vor Eingang in die Tagesordnung schriftlich eine Debatte über Anträge gemäß Abs. 1 oder 2 verlangen. Kurze Debatten über einen Fristsetzungsantrag werden von einem Antragsteller bzw. einem Abgeordneten, der ein diesbezügliches Verlangen unterzeichnet hat, eröffnet, wobei dessen Redezeit drei Minuten beträgt. Danach kann jeder Klub einen Redner melden, dessen Redezeit auf drei Minuten beschränkt ist. Bei gleichzeitiger Wortmeldung richtet sich die Reihenfolge der Worterteilung nach der Stärke der Klubs. Von Abgeordneten, die demselben Klub angehören, kann nur ein solches Verlangen pro Sitzungswoche eingebracht werden. Wird ein solches Verlangen von Abgeordneten mehrerer Klubs unterstützt, ist es dem Klub, dem der Erstunterzeichner angehört, anzurechnen. Gehört dieser keinem Klub an, gilt diese Bestimmung hinsichtlich des Zweitunterzeichners und so weiter.
+(4) Die Bestimmungen über die tatsächliche Berichtigung (§ 65) finden keine Anwendung.
+(5) Debatten gemäß Abs. 3 finden nach Erledigung der Tagesordnung statt.
 
 ## § 59
 <!-- {"label":"§ 59","id":"LBG12002461","since":"1982-10-04"} -->
@@ -831,7 +872,7 @@ Wortmeldungen werden ab Beginn der Sitzung entgegengenommen.
 (7) Es steht dem Präsidenten des Landtages auch frei, sofern er es zur Vereinfachung oder Klarstellung der Abstimmung oder zur Beseitigung unnötiger Abstimmungen für zweckmäßig erachtet, vorerst einen grundsätzlichen Antrag zur Beschlußfassung zu bringen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"LBG40016943","since":"2015-07-09","amended_by":"LGBl. Nr. 5/2015"} -->
+<!-- {"label":"§ 71","id":"LBG40028308","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
 
 **§ 71**
 **Beschlußfähigkeit und Beschlußerfordernisse**
@@ -844,7 +885,7 @@ Wortmeldungen werden ab Beginn der Sitzung entgegengenommen.
 (7) Wurde der Zweite oder der Dritte Präsident in einem gesonderten Wahlgang ohne Bindung an einen Wahlvorschlag gewählt, kann ein Beschluß, mit dem ein so gewählter Präsident abberufen wird, gültig nur bei Anwesenheit von mindestens der Hälfte der Landtagsabgeordneten und mit einfacher Mehrheit der abgegebenen Stimmen gefaßt werden.
 (8) Ein Misstrauensantrag gegen ein Mitglied der Landesregierung kann gültig nur von mindestens einem Drittel der Landtagsabgeordneten gestellt werden.
 (9) Ein Beschluss mit dem ein Mitglied der Landesregierung abberufen wird, kann nur bei Anwesenheit von mindestens der Hälfte der Landtagsabgeordneten und mit einfacher Mehrheit der abgegebenen gültigen Stimmen gefasst werden.
-(10) (Anm: entfällt mit LGBl. Nr. 5/2015)
+(10) Für die Anträge gemäß Abs. 5 oder 8 können fünf Abgeordnete vor Eingang in die Tagesordnung schriftlich eine Debatte verlangen. Für diese gelten die Regelungen nach § 58 Abs. 3 bis 5.
 (11) Zu einem Beschluß auf Auflösung des Landtages ist die Anwesenheit von mindestens der Hälfte der Landtagsabgeordneten erforderlich.
 
 ## § 72
@@ -912,7 +953,7 @@ Wortmeldungen werden ab Beginn der Sitzung entgegengenommen.
 (5) Die Wortprotokolle und ihre Beilagen sind den Landtagsabgeordneten zuzumitteln.
 
 ## § 78
-<!-- {"label":"§ 78","id":"LBG40022614","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
+<!-- {"label":"§ 78","id":"LBG40028309","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
 
 **IX. Gebarungskontrolle des Landes**
 **§ 78**
@@ -926,7 +967,7 @@ Wortmeldungen werden ab Beginn der Sitzung entgegengenommen.
 - 3. Für den Obmann, den Obmann-Stellvertreter sowie jedes weitere Mitglied ist in gleicher Weise ein Ersatzmitglied zu bestellen. Der Landes-Rechnungshofausschuss wählt aus seiner Mitte einen Ersten und Zweiten Schriftführer.
 (2) Erstattet eine Partei, der gemäß Absatz 1 Mitglieder im Landes-Rechnungshofausschuss zukommen, keinen oder nur einen ungültigen Wahlvorschlag, dann werden die betreffenden Mitglieder des Landes-Rechnungshofausschusses auf Vorschlag der übrigen anspruchsberechtigten Parteien in der Reihenfolge absteigender Stimmenstärke mit einfacher Stimmenmehrheit gewählt. Für den Fall, dass es keine stimmenschwächere Partei gibt oder erstattet auch diese keinen oder nur einen ungültigen Wahlvorschlag so geht das Wahlvorschlagsrecht auf die Parteien in aufsteigender Stimmenstärke über. In beiden Fällen werden die so gewählten Mitglieder denjenigen Parteien zugerechnet, denen nach dem Grundsatz der Verhältniswahl das Wahlvorschlagsrecht zugekommen wäre.
 (3) Die Stellung eines Mitgliedes der Landesregierung ist mit der Stellung eines Mitgliedes oder eines Ersatzmitgliedes des Landes-Rechnungshofausschusses unvereinbar.
-(4) Der Landes-Rechnungshofausschuss ist nur dem Landtag verantwortlich. Seine Mitglieder sind zur Verschwiegenheit über alle ihnen ausschließlich aufgrund ihrer Tätigkeit im Landes-Rechnungshofausschuss bekanntgewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse einer Gebietskörperschaft oder der Parteien geboten ist, wenn sie davon nicht vom Landes-Rechnungshofausschuss selbst entbunden sind.
+(4) Der Landes-Rechnungshofausschuss ist nur dem Landtag verantwortlich. Seine Mitglieder sind zur Geheimhaltung über alle ihnen ausschließlich auf Grund ihrer Tätigkeit im Landes-Rechnungshofausschuss bekanntgewordenen Tatsachen verpflichtet, soweit und solange deren Geheimhaltung im überwiegend berechtigten Interesse einer Gebietskörperschaft oder der Parteien geboten ist, wenn sie davon nicht vom Landes-Rechnungshofausschuss selbst entbunden sind.
 (4a) Bei den Sitzungen des Landes-Rechnungshofausschusses ist lediglich die Anwesenheit der Ausschussmitglieder, des Landtagsdirektors und seines Stellvertreters sowie des Landesamtsdirektors zulässig.
 (5) Die Mitglieder des Landes-Rechnungshofausschuss behalten ihre Funktion, bis ein neugewählter Landtag den Landes-Rechnungshofausschuss gewählt hat. Der Landes-Rechnungshofausschuss ist in der ersten Sitzung des Landtages zu wählen.
 (6) Die Sitzungen des Landes-Rechnungshofausschusses sind vertraulich. Der Landes-Rechnungshofausschuss kann durch einen mit einer Mehrheit von mindestens zwei Dritteln der abgegebenen Stimmen gefaßten Beschluß die Vertraulichkeit aufheben.
@@ -979,7 +1020,7 @@ Dieses Gesetz kann nur auf Grund von selbständigen Anträgen von Landtagsabgeor
 Personenbezogene Bezeichnungen, die in diesem Gesetz nur in der männlichen Form verwendet werden, gelten für Frauen in ihrer jeweiligen weiblichen Form.
 
 ## § 84
-<!-- {"label":"§ 84","id":"LBG40022665","since":"2020-08-08","amended_by":"LGBl. Nr. 54/2020"} -->
+<!-- {"label":"§ 84","id":"LBG40028310","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
 
 **§ 84**
 **Inkrafttreten, Außerkrafttreten**
@@ -997,3 +1038,4 @@ Personenbezogene Bezeichnungen, die in diesem Gesetz nur in der männlichen Form
 - 2. § 10 Abs. 3 tritt mit dem der Kundmachung folgenden Tag in Kraft. Abweichend von § 10 Abs. 1 ist die Konstituierung eines Klubs für die XXII. Gesetzgebungsperiode des Landtages nicht nur spätestens einen Monat vom Tag des ersten Zusammentritts des Landtages an gerechnet möglich, sondern zugleich auch binnen eines Monats ab der Kundmachung dieses Gesetzes LGBl. Nr. 43/2020.
 - 3. § 10 Abs. 6, § 12 Abs. 6 und 9, § 14 Abs. 3, § 28 Abs. 2 und 3, § 28a, § 29 Abs. 5, § 31, § 35 Abs. 5, § 41 Abs. 1, § 51 Abs. 2a und 2b, § 55 Abs. 1, § 56 Abs. 3a, § 72 Abs. 1 und § 78 Abs. 4a treten mit dem der Kundmachung folgenden Tag in Kraft.
 (8) § 53 und Anlage 1 in der Fassung des Gesetzes LGBl. Nr. 54/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(9) Das Inhaltsverzeichnis, § 5 Abs. 6, § 10 Abs. 7, § 17 Abs. 4, § 22 Abs. 9, § 24 Abs. 4 und 5, die Überschrift zu § 28a, § 28a Abs. 1, 3 bis 8, §§ 28b bis 28d, § 29 Abs. 6, § 30 Abs. 1, § 31a Abs. 5, § 58 Abs. 1, 3 bis 5, § 71 Abs. 10, § 78 Abs. 4 sowie die Anlage 1 in der Fassung des Gesetzes LGBl. Nr. 54/2025 treten mit 1. September 2025 in Kraft.

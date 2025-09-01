@@ -135,11 +135,12 @@ Wahlkreis 7: den politischen Bezirk Jennersdorf.
 (2) Die Landesregierung hat binnen drei Wochen nach der Auflösung des Landtages Neuwahlen auszuschreiben und den Wahltag so festzusetzen, daß die Wahl zum frühestmöglichen Zeitpunkt durchgeführt werden kann. Artikel 12 Absätze 2 und 3 sind anzuwenden.
 
 ## Art. 14
-<!-- {"label":"Art. 14","id":"LBG40015240","since":"2013-12-18","amended_by":"LGBl. Nr. 75/2013"} -->
+<!-- {"label":"Art. 14","id":"LBG40028291","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
 
 **Artikel 14**
 **Landtagsklubs**
-Mitglieder des Landtages derselben wahlwerbenden Partei haben das Recht, sich in einem Klub zusammenzuschließen. Die Konstituierung eines Klubs ist der Präsidentin oder dem Präsidenten des Landtages schriftlich mitzuteilen. Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen.
+(1) Abgeordnete, die derselben wahlwerbenden Partei angehören, bilden den Landtagsklub dieser Partei.
+(2) Mitglieder der Landesregierung gehören jeweils dem Landtagsklub jener Abgeordneten derselben wahlwerbenden Partei bei der Landtagswahl an, auf Grund deren Wahlvorschlages (Artikel 53 Absatz 4) sie zu Mitgliedern der Landesregierung gewählt wurden. Sofern die Person bei der Landtagswahl keiner wahlwerbenden Partei angehört hat, ist bei gemeinsamen Wahlvorschlägen zudem klarzustellen, welchem Landtagsklub das Regierungsmitglied zuzuordnen ist.
 
 ## Art. 15
 <!-- {"label":"Art. 15","id":"LBG40022583","since":"2022-07-01","amended_by":"LGBl. Nr. 43/2020"} -->
@@ -204,12 +205,15 @@ Mitglieder des Landtages derselben wahlwerbenden Partei haben das Recht, sich in
 (3) Wahrheitsgetreue Berichte über die Verhandlungen in den öffentlichen Sitzungen des Landtages und seiner Ausschüsse bleiben von jeder rechtlichen Verantwortung frei.
 
 ## Art. 21
-<!-- {"label":"Art. 21","id":"LBG12002364","since":"1982-10-04"} -->
+<!-- {"label":"Art. 21","id":"LBG40028292","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
 
 **Artikel 21**
 **Geschäftsordnung des Landtages**
-(1) Die Führung der Geschäfte des Landtages wird durch ein besonderes Gesetz geregelt, welches nur bei Anwesenheit von mindestens der Hälfte der Mitglieder des Landtages und mit einer Mehrheit von mindestens zwei Dritteln der abgegebenen Stimmen beschlossen oder geändert werden kann (Geschäftsordnung des Landtages).
+(1) Die Führung der Geschäfte des Landtages sowie der besondere Schutz und die Geheimhaltung von Informationen und der Schutz personenbezogener Daten im Bereich des Landtages werden durch ein besonderes Gesetz geregelt, welches nur bei Anwesenheit von mindestens der Hälfte der Mitglieder des Landtages und mit einer Mehrheit von mindestens zwei Dritteln der abgegebenen Stimmen beschlossen oder geändert werden kann (Geschäftsordnung des Landtages).
 (2) In der Geschäftsordnung ist auch zu bestimmen, daß der Landtag zur Vorberatung seiner Verhandlungsgegenstände Ausschüsse zu bilden hat. Die Zusammensetzung der Ausschüsse hat den Grundsätzen der Verhältniswahl (d`Hondtsches Verfahren) zu entsprechen.
+(3) Das Parlamentarische Datenschutzkomitee ist zuständig für die Aufsicht über die Datenverarbeitungen
+- 1. des Landtages einschließlich dessen Mitgliedern in Ausübung ihres Mandates, seiner Organe, insbesondere des Landes-Rechnungshofes, sowie der Funktionärinnen oder Funktionäre von Untersuchungsausschüssen gemäß Artikel 46 Absatz 1 und 1a L-VG, § 53 und Anlage 1 der Geschäftsordnung des Burgenländischen Landtages und
+- 2. im Bereich der Verwaltungsangelegenheiten des Landtages und seiner Organe.
 
 ## Art. 22
 <!-- {"label":"Art. 22","id":"LBG40016828","since":"2015-07-09","amended_by":"LGBl. Nr. 64/2014"} -->
@@ -648,14 +652,13 @@ ist die Zustimmung von mindestens drei Viertel der Mitglieder der Landesregierun
 Die Beschlüsse der Landesregierung werden durch den Landeshauptmann und das ihm unterstellte Amt der Landesregierung durchgeführt.
 
 ## Art. 62
-<!-- {"label":"Art. 62","id":"LBG12003734","since":"1990-06-09","amended_by":"LGBl. Nr. 36/1990"} -->
+<!-- {"label":"Art. 62","id":"LBG40028293","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
 
 **Artikel 62**
-**Amtsverschwiegenheit und Auskunftspflicht**
-(1) Die Mitglieder der Landesregierung und alle anderen Organe des Landes, der Gemeinden und der durch Landesgesetzgebung zu regelnden Selbstverwaltung sind, soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, der umfassenden Landesverteidigung, der auswärtigen Beziehungen, im wirtschaftlichen Interesse einer Körperschaft des öffentlichen Rechts, zur Vorbereitung einer Entscheidung oder im überwiegenden Interesse der Parteien geboten ist (Amtsverschwiegenheit).
-(2) Die Amtsverschwiegenheit besteht für die Mitglieder der Landesregierung nicht gegenüber dem Landtag, wenn er derartige Auskünfte ausdrücklich verlangt.
-(3) Von der Verpflichtung zur Wahrung der Amtsverschwiegenheit können die Mitglieder der Landesregierung in den gesetzlich bestimmten Fällen durch einen unter sinngemäßer Anwendung des Artikels 60 Absatz 2 zu fassenden Beschluß der Landesregierung entbunden werden.
-(4) Die Organe des Landes, der Gemeinden, der Gemeindeverbände und der durch Landesgesetz geregelten Selbstverwaltungskörper haben über Angelegenheiten ihres Wirkungsbereiches Auskünfte zu erteilen, soweit dem eine gesetzliche Verschwiegenheitspflicht nicht entgegensteht; berufliche Vertretungen sind nur gegenüber den ihnen jeweils Zugehörigen auskunftspflichtig und dies insoweit, als dadurch die ordnungsgemäße Erfüllung ihrer gesetzlichen Aufgaben nicht verhindert wird.
+**Informationspflicht, Geheimhaltung**
+(1) Die Landesregierung hat nach Maßgabe des Artikel 22a Absatz 1 und 2 BVG Informationen von allgemeinem Interesse in einer für jedermann zugänglichen Art und Weise zu veröffentlichen und jedermann Zugang zu Informationen zu gewähren.
+(2) Die Mitglieder der Landesregierung sind zur Geheimhaltung über alle ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet, soweit und solange deren Geheimhaltung aus zwingenden integrations- oder außenpolitischen Gründen, im Interesse der nationalen Sicherheit, der umfassenden Landesverteidigung oder der Aufrechterhaltung der öffentlichen Ordnung und Sicherheit, zur Vorbereitung einer Entscheidung, zur Abwehr eines erheblichen wirtschaftlichen oder finanziellen Schadens einer Gebietskörperschaft oder eines sonstigen Selbstverwaltungskörpers oder zur Wahrung überwiegender berechtigter Interessen eines anderen erforderlich ist.
+(3) Von der Verpflichtung zur Wahrung von Geheimhaltungspflichten können die Mitglieder der Landesregierung in den Angelegenheiten der Landesverwaltung durch einen unter sinngemäßer Anwendung des Artikels 60 Absatz 2 zu fassenden Beschluss der Landesregierung entbunden werden. In den Angelegenheiten der mittelbaren Bundesverwaltung und der dem Landeshauptmann übertragenen Verwaltung von Bundesvermögen erfolgt die Entbindung durch den Landeshauptmann.
 
 ## Art. 63
 <!-- {"label":"Art. 63","id":"LBG12002397","since":"1982-10-04"} -->
@@ -673,13 +676,13 @@ Die Beschlüsse der Landesregierung werden durch den Landeshauptmann und das ihm
 Die Mitglieder der Landesregierung haben gegenüber dem Land Burgenland Anspruch auf Bezüge, soweit nicht Ansprüche gegenüber dem Bund nach bundesrechtlichen Regelungen bestehen. Die näheren Bestimmungen sind durch Landesgesetz zu treffen.
 
 ## Art. 65
-<!-- {"label":"Art. 65","id":"LBG12003735","since":"1990-06-09","amended_by":"LGBl. Nr. 36/1990"} -->
+<!-- {"label":"Art. 65","id":"LBG40028294","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
 
 **B. LANDESHAUPTMANN**
 **Artikel 65**
 **Aufgaben des Landeshauptmannes**
 (1) Der Landeshauptmann vertritt das Land. Er führt den Vorsitz in der Landesregierung und ist Vorstand des Amtes der Landesregierung.
-(2) Der Landeshauptmann unterfertigt die im Namen des Landes auszustellenden Urkunden von besonderer Wichtigkeit; sie sind mit dem Landessiegel zu versehen und von zwei weiteren Mitgliedern der Landesregierung mitzufertigen.
+(2) (Anm.: entfallen mit LGBl. Nr. 54/2025)
 (3) Der Landeshauptmann und die ihm unterstellten Landesbehörden üben die Vollziehung in den Angelegenheiten der mittelbaren Bundesverwaltung aus.
 (4) Der Landeshauptmann und die ihm unterstellten Behörden im Lande besorgen die ihnen übertragene Verwaltung des Bundesvermögens.
 (5) Wenn in Angelegenheiten der unmittelbaren Bundesverwaltung die sofortige Erlassung von Maßnahmen zur Abwehr eines offenkundigen, nicht wieder gutzumachenden Schadens für die Allgemeinheit zu einer Zeit notwendig wird, zu der die obersten Organe der Verwaltung des Bundes wegen höherer Gewalt nicht in der Lage sind, hat der Landeshauptmann an deren Stelle die Maßnahmen zu treffen.
@@ -725,11 +728,11 @@ Der Landeshauptmann wird durch den Landeshauptmann-Stellvertreter vertreten.
 (6) Die näheren Bestimmungen sind durch Landesgesetz zu treffen.
 
 ## Art. 69
-<!-- {"label":"Art. 69","id":"LBG40005508","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
+<!-- {"label":"Art. 69","id":"LBG40028295","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
 
 **Artikel 69**
-**Auskunfts- und Beschwerderecht der Bürgerinnen und Bürger**
-Die Landesregierung hat im Amt der Landesregierung und in jeder Bezirkshauptmannschaft eine rechtskundige Beamtin oder einen rechtskundigen Beamten zu beauftragen, Bürgerinnen und Bürgern in Rechtsangelegenheiten Auskünfte zu erteilen und Beschwerden entgegenzunehmen.
+**Informations- und Beschwerderecht der Bürgerinnen und Bürger**
+Die Landesregierung hat im Amt der Landesregierung und in jeder Bezirkshauptmannschaft eine rechtskundige oder einen rechtskundigen Bediensteten zu beauftragen, Bürgerinnen und Bürgern in Rechtsangelegenheiten Informationen zu erteilen und Beschwerden entgegenzunehmen.
 
 ## Art. 70
 <!-- {"label":"Art. 70","id":"LBG12002403","since":"1982-10-04"} -->
@@ -766,7 +769,7 @@ Die Zuständigkeit der bundesgesetzlich eingerichteten Volksanwaltschaft erstrec
 (4) Der Landesamtsdirektor hat für einen gesetzmäßigen, einheitlichen und geregelten Geschäftsgang in sämtlichen Geschäften des Amtes der Landesregierung zu sorgen. Er ist auch in den Angelegenheiten der mittelbaren Bundesverwaltung das Hilfsorgan des Landeshauptmannes.
 
 ## Art. 74
-<!-- {"label":"Art. 74","id":"LBG40016837","since":"2016-01-01","amended_by":"LGBl. Nr. 64/2014"} -->
+<!-- {"label":"Art. 74","id":"LBG40028296","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
 
 **F. GEBARUNGSKONTROLLE**
 **Artikel 74**
@@ -775,8 +778,9 @@ Die Zuständigkeit der bundesgesetzlich eingerichteten Volksanwaltschaft erstrec
 (2) Der Landes-Rechnungshof hat folgende Aufgaben:
 - 1. die Prüfung der Gebarung des Landes;
 - 2. die Prüfung der Gebarung
-  - a) der der Landesregierung unterstellten öffentlichen Ämter sowie
+  - a) der der Landesregierung unterstellten öffentlichen Ämter;
   - b) der Anstalten, Stiftungen und Fonds, die von Organen des Landes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Landes bestellt sind;
+  - c) öffentlich-rechtlicher Körperschaften, Fonds, Stiftungen und Anstalten mit Mitteln des Landes;
 - 3. die Prüfung der Gebarung von Unternehmungen, die das Land allein betreibt oder an denen ihm die finanziellen Anteile zu mehr als 25 % zustehen. Einer solchen finanziellen Beteiligung ist die Beherrschung von Unternehmungen durch andere finanzielle oder sonstige Maßnahmen gleichzuhalten. Die Zuständigkeit des Landes-Rechnungshofes erstreckt sich auch auf Unternehmungen jeder weiteren Stufe, bei denen die vorangeführten Voraussetzungen zutreffen, wobei dieses Beteiligungsverhältnis jeweils von einer Stufe zur nächsten zu prüfen ist;
 - 4. die Prüfung der Gebarung von nicht unter Z 3 fallenden Unternehmungen, an denen eine zusammengerechnete Beteiligung des Landes einerseits und burgenländischer Gemeinden und/oder burgenländischer Gemeindeverbände andererseits zu mehr als 25 % vorliegt. Einer solchen finanziellen Beteiligung ist die Beherrschung von Unternehmungen durch andere finanzielle oder sonstige Maßnahmen gleichzuhalten. Die Zuständigkeit des Landes-Rechnungshofes erstreckt sich auch auf Unternehmungen jeder weiteren Stufe, bei denen die vorangeführten
 Voraussetzungen zutreffen, wobei dieses Beteiligungsverhältnis jeweils von einer Stufe zur nächsten zu prüfen ist;
@@ -793,6 +797,7 @@ Förderungen, einschließlich der vom Land übernommenen Haftungen für den Bere
 - 14. die Prüfung der Gebarung von Stiftungen, Fonds und Anstalten, die von Organen einer Gemeinde mit mindestens 10 000 Einwohnern oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen einer Gemeinde mit mindestens 10 000 Einwohnern bestellt sind;
 - 15. die Prüfung der Gebarung von Unternehmungen, an denen einer Gemeinde mit mindestens 10 000 Einwohnern allein oder gemeinsam mit anderen der Zuständigkeit des Landes-Rechnungshofes unterliegenden Rechtsträgern finanzielle Anteile zu mehr als 50% zustehen oder die eine solche Gemeinde allein oder gemeinsam mit anderen solchen Rechtsträgern betreibt. Einer solchen finanziellen Beteiligung ist die Beherrschung von Unternehmungen durch andere finanzielle oder sonstige Maßnahmen gleichzuhalten. Die Zuständigkeit des Landes-Rechnungshofes erstreckt sich auch auf Unternehmungen jeder weiteren Stufe, bei denen die vorangeführten Voraussetzungen zutreffen, wobei dieses Beteiligungsverhältnis jeweils von einer Stufe zur nächsten zu prüfen ist;
 - 16. die Prüfung der Gebarung öffentlich-rechtlicher Körperschaften mit Mitteln einer Gemeinde mit mindestens 10 000 Einwohnern.
+(2a) Die für die Überprüfung der Gemeinden geltenden Bestimmungen des Absatz 2 finden sinngemäß Anwendung auf die Überprüfung der Gebarung der Gemeindeverbände.
 (3) Bei der Erfüllung von Aufträgen gemäß Absatz 2 Z 6 gilt der Landes-Rechnungshof als eine dem Amt der Landesregierung einbezogene Einrichtung zur Erstellung von Gutachten über die Gebarung der genannten Rechtsträger für die Ausübung der Aufsicht nach den gemeinderechtlichen Vorschriften und ist nicht Organ des Landtages gemäß Absatz 1. Die Landesregierung hat die Präsidentin oder den Präsidenten des Landtages von solchen Prüfungsaufträgen in Kenntnis zu setzen. Der Landes-Rechnungshof ist bei Erstellung von Gutachten gemäß Absatz 2 Z 6 unabhängig und an keine Weisungen gebunden.
 (4) Weitere Aufgaben können dem Landes-Rechnungshof nur mit Landesgesetz übertragen werden.
 (5) Der Landes-Rechnungshof hat - unbeschadet einer allfälligen Einschränkung des Umfangs der Prüfung aufgrund eines Verlangens gemäß Artikel 74a Absatz 1 Z 1 bis 7 - die ihm obliegenden Prüfungs- und Begutachtungsaufgaben dahingehend auszuüben, ob und allenfalls inwieweit die betreffende Gebarung ziffernmäßig richtig ist, mit den bestehenden Rechtsvorschriften übereinstimmt sowie den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit entspricht.
@@ -849,7 +854,7 @@ zur Kenntnis zu bringen. Danach hat der Landes-Rechnungshof derartige Berichte i
 Die näheren Bestimmungen über die Aufgaben, das Verfahren und die Organisation des Landes-Rechnungshofes sind mit Landesgesetz zu treffen.
 
 ## Art. 75
-<!-- {"label":"Art. 75","id":"LBG40016839","since":"2015-07-09","amended_by":"LGBl. Nr. 64/2014"} -->
+<!-- {"label":"Art. 75","id":"LBG40028297","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
 
 **Artikel 75**
 **Landes-Rechnungshofausschuss**
@@ -862,7 +867,7 @@ Die näheren Bestimmungen über die Aufgaben, das Verfahren und die Organisation
 - 3. Für die Obfrau oder den Obmann, die Stellvertreterin oder den Stellvertreter der Obfrau oder des Obmannes sowie jedes Mitglied ist in gleicher Weise ein Ersatzmitglied zu bestellen. Der Landes-Rechnungshofausschuss wählt aus seiner Mitte eine Erste oder einen Ersten und eine Zweite oder einen Zweiten Schriftführer.
 (2) Erstattet eine Partei, der gemäß Absatz 1 Mitglieder im Landes-Rechnungshofausschuss zukommen, keinen oder nur einen ungültigen Wahlvorschlag, dann werden die betreffenden Mitglieder des Landes-Rechnungshofausschusses auf Vorschlag der übrigen anspruchsberechtigten Parteien in der Reihenfolge absteigender Stimmenstärke mit einfacher Stimmenmehrheit gewählt. Für den Fall, dass es keine stimmenschwächere Partei gibt, oder erstattet auch diese keinen oder nur einen ungültigen Wahlvorschlag, so geht das Wahlvorschlagsrecht auf die Parteien in aufsteigender Stimmenstärke über. In beiden Fällen werden die so gewählten Mitglieder denjenigen Parteien zugerechnet, denen nach dem Grundsatz der Verhältniswahl das Wahlvorschlagsrecht zugekommen wäre.
 (3) Die Stellung eines Mitgliedes der Landesregierung ist mit der Stellung eines Mitgliedes oder eines Ersatzmitgliedes des Landes-Rechnungshofausschusses unvereinbar.
-(4) Die Mitglieder des Landes-Rechnungshofausschusses sind zur Verschwiegenheit verpflichtet, insofern sie davon nicht vom Landes-Rechnungshofausschuss selbst entbunden sind, wobei die näheren Bestimmungen durch die Geschäftsordnung des Landtages zu treffen sind.
+(4) Die Mitglieder des Landes-Rechnungshofausschusses sind zur Geheimhaltung von aus der amtlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet, soweit und solange deren Geheimhaltung aus den in Artikel 22a Absatz 2 zweiter Satz B-VG genannten Interessen erforderlich ist und sie davon nicht vom Landes-Rechnungshofausschuss selbst entbunden sind, wobei die näheren Bestimmungen durch die Geschäftsordnung des Landtages zu treffen sind.
 (5) Die Mitglieder des Landes-Rechnungshofausschusses behalten ihre Funktion, bis ein neu gewählter Landtag den Landes-Rechnungshofausschuss gewählt hat. Der Landes-Rechnungshofausschuss ist in der ersten Sitzung des Landtages zu wählen.
 
 ## Art. 76
@@ -987,7 +992,7 @@ Akte der Vollziehung und sonstige Rechtsakte auf Grund des Landes-Verfassungsges
 Die zur Durchführung eines Volksbegehrens, einer Volksabstimmung, einer Volksbefragung oder Bürgerinitiative und Bürgerbegutachtung erforderlichen Eingaben, Bestätigungen und sonstigen Schriften sind von Landes- und Gemeindeverwaltungsabgaben befreit.
 
 ## Art. 90
-<!-- {"label":"Art. 90","id":"LBG40022597","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
+<!-- {"label":"Art. 90","id":"LBG40028298","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
 
 **Artikel 90**
 **Inkrafttreten, Außerkrafttreten**
@@ -1006,3 +1011,4 @@ Die zur Durchführung eines Volksbegehrens, einer Volksabstimmung, einer Volksbe
 (6) Für das Inkrafttreten des Landesverfassungsgesetzes LGBl. Nr. 43/2020 gilt Folgendes:
 - 1. die Änderungen des Art. 15 und Art. 16 Abs. 2 treten mit Ablauf des Tages der Wahl des Landtages für die XXIII. Gesetzgebungsperiode des Landtages in Kraft und sind erstmals bei der Wahl der Präsidenten für die XXIII. Gesetzgebungsperiode des Landtages anzuwenden.
 - 2. die Änderung im Inhaltsverzeichnis, Art. 10 Abs. 5, Art. 19 Abs. 3, Art. 24 Abs. 1, Art. 32, Art. 37 Abs. 1, 1a und 6, Art. 38, Art. 39 Abs. 2 Z 1, Art. 40, Art. 41, Art. 43 Abs. 2, Art. 48 Abs. 1, Art. 72 Abs. 1 und 2 sowie Art. 73 Abs. 2 und 3 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(7) Die Änderung im Inhaltsverzeichnis, Art. 14, 21 Abs. 1 und 3, Art. 62, 69 und 74 Abs. 2 und 2a sowie Art. 75 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 54/2025 treten mit 1. September 2025 in Kraft; gleichzeitig entfällt Art. 65 Abs. 2.
