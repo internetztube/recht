@@ -218,7 +218,7 @@ eingegangen wurde, gilt eine befristete Fortsetzung des Dienstverhältnisses nic
 § 5c. (1) Soweit nicht dienstliche oder sonstige öffentliche Interessen entgegenstehen, kann mit einer oder einem Vertragsbediensteten als Telearbeit vereinbart werden, dass sie oder er regelmäßig bestimmte dienstliche Aufgaben in der Wohnung (Homeoffice) oder einer von ihr oder ihm selbst gewählten, nicht zu ihrer oder seiner Dienststelle gehörigen Örtlichkeit unter Einsatz der dafür erforderlichen Informations- und Kommunikationstechnik verrichtet, wenn
 - 1. sich die oder der Vertragsbedienstete hinsichtlich Arbeitserfolg, Einsatzbereitschaft und der Fähigkeit zum selbständigen Arbeiten bewährt hat,
 - 2. die Erreichung des von der oder dem Vertragsbediensteten zu erwartenden Arbeitserfolges durch ergebnisorientierte Kontrollen festgestellt werden kann und
-- 3. die oder der Vertragsbedienstete sich verpflichtet, die für die Wahrung der Datensicherheit, Verschwiegenheitspflichten und anderer Geheimhaltungspflichten erforderlichen Vorkehrungen zu treffen.
+- 3. die oder der Vertragsbedienstete sich verpflichtet, die für die Wahrung der Datensicherheit und anderer Geheimhaltungspflichten erforderlichen Vorkehrungen zu treffen.
 (2) In der Vereinbarung nach Abs. 1 sind insbesondere zu regeln:
 - 1. der Arbeitserfolg (Art, Umfang und Qualität) der in Form von Telearbeit zu erledigenden dienstlichen Aufgaben,
 - 2. die dienstlichen Abläufe und die Formen der Kommunikation zwischen Vorgesetzten und Mitarbeiterinnen und Mitarbeitern der Dienststelle und der oder dem Telearbeit verrichtenden Vertragsbediensteten,
@@ -1542,7 +1542,7 @@ auf die Unterrichtsverpflichtung anzurechnen.
 ## § 41a
 <!-- {"label":"§ 41a","id":"NOR40270966","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Amtsverschwiegenheit, Meldepflichten, Nebenbeschäftigung**
+**Geheimhaltung, Meldepflichten, Nebenbeschäftigung**
 § 41a. (1) Auf Lehrpersonen, die Privatschulen zur Dienstleistung zugewiesen sind, ist § 46 Abs. 1 bis 4 und 6 BDG 1979 mit der Maßgabe anzuwenden, dass sie auch über Tatsachen, deren Geheimhaltung im Interesse der Privatschule geboten ist, Stillschweigen zu bewahren haben. Eine Meldung gemäß § 5 Abs. 3 des Gesetzes über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung – BAKG, BGBl. I Nr. 72/2009, oder eine Hinweisgebung gemäß § 6 des HinweisgeberInnenschutzgesetzes – HSchG, BGBl. I Nr. 6/2023, an die gemäß § 12 HSchG zuständige interne Stelle oder an die gemäß § 15 Abs. 1 und 3 HSchG zuständige externe Stelle oder gemäß § 14 Abs. 2 HSchG stellt keine Verletzung der Geheimhaltungsverpflichtung gemäß dem ersten Satz dar.
 (2) Die während der Hauptferien beurlaubte Vertragslehrperson hat für ihre Erreichbarkeit angemessene Vorsorge zu treffen. Eine Vertragslehrperson in der Funktion Schulleitung hat diese Vorsorge auch für die Zeit der Weihnachts-, Semester- und Osterferien zu treffen. Die gerechtfertigt vom Dienst abwesende Vertragslehrperson hat die Aufenthaltnahme außerhalb des Wohnsitzes der unmittelbar vorgesetzten Dienststelle zu melden.
 (3) § 56 BDG 1979 ist auf Vertragslehrpersonen mit der Maßgabe anzuwenden, dass der Betrieb einer Privatschule oder einer Privatlehr- und Erziehungsanstalt sowie die Erteilung des Privatunterrichtes an Schülerinnen oder Schüler der eigenen Schule und die Aufnahme solcher Schüler in Kost und Quartier der vorhergehenden Genehmigung der Personalstelle bedarf.
@@ -2055,7 +2055,7 @@ gewährt werden. Die Zeit der Freistellung nach Z 2 ist für Rechte, die von der
 § 48n. (1) Auf Vertragshochschullehrpersonen ist § 27a Abs. 4 nicht anzuwenden.
 (2) Auf die Vertragshochschullehrperson sind mit folgenden Maßgaben anzuwenden:
 - 1. § 5 Abs. 1 in Verbindung mit den §§ 45a und 45b BDG 1979 (Mitarbeitergespräch, Teamarbeitsbesprechung) mit der Maßgabe, dass als Vorgesetzte oder Vorgesetzter je nach organisatorischer Zuordnung neben der Institutsleiterin oder dem Institutsleiter auch die Vizerektorin, der Vizerektor, die Rektorin oder der Rektor in Betracht kommt;
-- 2. § 5 Abs. 1 in Verbindung mit § 46 Abs. 1 bis 4 und 6 BDG 1979 (Amtsverschwiegenheit) mit der Maßgabe, dass auch über Tatsachen, deren Geheimhaltung im Interesse des privaten Trägers geboten ist, Stillschweigen zu bewahren ist; eine Meldung gemäß § 5 Abs. 3 BAKG oder eine Hinweisgebung gemäß § 6 HSchG an die gemäß § 12 HSchG zuständige interne Stelle oder an die gemäß § 15 Abs. 1 und 3 HSchG zuständige externe Stelle oder gemäß § 14 Abs. 2 HSchG stellt keine Verletzung der Geheimhaltungsverpflichtung gemäß dem ersten Satz dar;
+- 2. § 5 Abs. 1 in Verbindung mit § 46 Abs. 1 bis 4 und 6 BDG 1979 (Geheimhaltung) mit der Maßgabe, dass auch über Tatsachen, deren Geheimhaltung im Interesse des privaten Trägers geboten ist, Stillschweigen zu bewahren ist; eine Meldung gemäß § 5 Abs. 3 BAKG oder eine Hinweisgebung gemäß § 6 HSchG an die gemäß § 12 HSchG zuständige interne Stelle oder an die gemäß § 15 Abs. 1 und 3 HSchG zuständige externe Stelle oder gemäß § 14 Abs. 2 HSchG stellt keine Verletzung der Geheimhaltungsverpflichtung gemäß dem ersten Satz dar;
 - 3. § 27e Abs. 1 (Erholungsurlaub) mit der Maßgabe, dass die Vereinbarung über den Verbrauch des Erholungsurlaubes nicht der Terminisierung der Lehrveranstaltungsstunden (§ 48h Abs. 2) widersprechen darf, im Übrigen aber nicht an die lehrveranstaltungsfreie Zeit gebunden ist; einem Urlaubstag entsprechen dabei acht Stunden;
 - 4. § 20 mit der Maßgabe, dass § 47a, § 48 Abs. 1, Abs. 2 dritter Satz, Abs. 2a erster und zweiter Satz und Abs. 3 bis 6, die §§ 48a bis 48e und § 49 BDG 1979 nicht anzuwenden sind;
 - 5. § 20a (Sabbatical) mit den Maßgaben und dem zeitlichen Anwendungsbereich, die für Vertragslehrpersonen im § 91d vorgesehen sind.
@@ -3420,8 +3420,8 @@ Die Aufhebung der Verordnung kann in den Fällen der lit. a und lit. b nur erfol
 <!-- {"label":"§ 79","id":"NOR40270968","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **ABSCHNITT VII**
-**Verschwiegenheitspflicht sonstiger Organe**
-§ 79. Für Organe, die mit Aufgaben der Bundesverwaltung betraut sind und für die keine dienstrechtliche Regelung über die Amtsverschwiegenheit besteht, gilt § 46 Abs. 1 bis 4 und 6 BDG 1979.
+**Geheimhaltung seitens sonstiger Organe**
+§ 79. Für Organe, die mit Aufgaben der Bundesverwaltung betraut sind und für die keine dienstrechtliche Regelung über die Geheimhaltung besteht, gilt § 46 Abs. 1 bis 4 und 6 BDG 1979.
 
 ## § 79a
 <!-- {"label":"§ 79a","id":"NOR40274560","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
