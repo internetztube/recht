@@ -42,7 +42,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (10) Auf Landesvertragslehrpersonen ist die Reisegebührenvorschrift 1955, BGBl. Nr. 133, anzuwenden.
 (11) Das Prüfungstaxengesetz – Schulen/Pädagogische Hochschulen, BGBl. Nr. 314/1976, ist auf Landesvertragslehrpersonen nur insoweit anzuwenden, als es sich auf Vergütungen für Externistenprüfungen bezieht.
 (12) Auf Landesvertragslehrpersonen ist § 121 Abs. 1 Z 2 und 3 LDG 1984 anzuwenden.
-(13) § 6 ist auch auf Landeslehrer gemäß § 1 LDG 1984 und auf Landesvertragslehrpersonen im Sinne des § 26 Abs. 1a anzuwenden, wenn sie der Bestellung zur Mentorin oder zum Mentor zustimmen.
+(13) §§ 6 und 7b Abs. 5 sind auch auf Landeslehrer gemäß § 1 LDG 1984 und auf Landesvertragslehrpersonen im Sinne des § 26 Abs. 1a anzuwenden, wenn sie der Bestellung zur Mentorin oder zum Mentor zustimmen.
 (14) § 20c VBG ist auf Landesvertragslehrpersonen mit der Maßgabe anzuwenden, dass während der Wiedereingliederungsteilzeit die regelmäßige Wochendienstzeit 30vH der Lehrverpflichtung nicht unterschreiten darf, wobei eine Werteinheit 1,2 Wochenstunden entspricht. Im Anwendungsbereich des § 8 Abs. 8 steht hinsichtlich der Heranziehung einer Landesvertragslehrperson zur anteiligen Supplierverpflichtung (gemäß § 23 Abs. 4) § 20c Abs. 3 VBG nicht entgegen.
 
 ## § 3
@@ -51,11 +51,11 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 **Zuordnung**
 § 3. (1) Für Vertragsbedienstete im Pädagogischen Dienst (Landesvertragslehrpersonen) ist die Entlohnungsgruppe pd vorgesehen.
 (2) Voraussetzung für die Zuordnung zur Entlohnungsgruppe pd ist eine der Verwendung entsprechende Lehrbefähigung. Diese ist nachzuweisen durch:
-- 1. den Erwerb eines Bachelorgrades nach Abschluss eines Lehramtsstudiums im Ausmaß von mindestens 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 HG oder § 87 Abs. 1 des Universitätsgesetzes 2002 – UG, BGBl. I Nr. 120/2002 sowie
+- 1. den Erwerb eines Bachelorgrades nach Abschluss eines Lehramtsstudiums im Ausmaß von mindestens 180 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 HG oder § 87 Abs. 1 des Universitätsgesetzes 2002 – UG, BGBl. I Nr. 120/2002 sowie
 - 2. den Erwerb eines auf diesen Bachelorgrad aufbauenden Masterstudiums im Ausmaß von mindestens 60 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 HG oder § 87 Abs. 1 UG.
 (2a) Bei einer Verwendung im Unterrichtsgegenstand Religion kann die dem Unterrichtsgegenstand entsprechende Lehrbefähigung gemäß Abs. 2 Z 1 und 2 auch durch den Erwerb eines Bachelor- und Mastergrades gemäß § 87 Abs. 1 UG nach Abschluss eines polyvalenten Masterstudiums, das für pädagogische und außerpädagogische theologische Berufsfelder qualifiziert, im Ausmaß von mindestens 300 ECTS-Anrechnungspunkten nachgewiesen werden.
 (2b) Bei einer Verwendung in den Unterrichtsgegenständen der Berufsbildung ist die den Unterrichtsgegenständen entsprechende Lehrbefähigung nachzuweisen durch
-- 1. den Erwerb eines Bachelorgrades nach Abschluss eines Lehramtsstudiums im Ausmaß von mindestens 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 HG und
+- 1. den Erwerb eines Bachelorgrades nach Abschluss eines Lehramtsstudiums im Ausmaß von mindestens 180 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 HG und
 - 2. eine vor oder nach dem Erwerb des Bachelorgrades zurückzulegende dreijährige fachlich geeignete Berufspraxis.
 (3) Die Zuordnungsvoraussetzungen zur Entlohnungsgruppe pd werden ausgenommen für Verwendungen an Volksschulen auch erfüllt durch
 - 1. eine der Verwendung entsprechende abgeschlossene Hochschulbildung gemäß Z 1.12 der Anlage 1 bzw. § 235 BDG 1979,
@@ -405,13 +405,14 @@ an Dienstleistung entfallen.
 - 6. in die Entlohnungsstufe 7 sechs Jahre.
 (5) Während der Dauer einer Ausbildungsphase gemäß § 7 Abs. 2 Z 4 gebührt das Monatsentgelt im Ausmaß von 85% der Beträge gemäß Abs. 1.
 (6) Abweichend von Abs. 1 gebührt Landesvertragslehrpersonen für die Teilnahme an den Lehrveranstaltungen gemäß § 3 Abs. 12 dritter Satz ab dem Beginn der Lehrveranstaltungen für die jeweilige Lehrveranstaltungswoche ein Entgelt in der Höhe von 6,25% des für die Entlohnungsstufe 1 vorgesehenen Monatsentgelts.
+(7) Die Vorrückung einer Landesvertragslehrperson, die das in § 3 Abs. 2 Z 2 vorgeschriebene Masterstudium für das Lehramt im Dienstverhältnis nicht innerhalb von acht Jahren ab dem Zeitpunkt der erstmaligen Anstellung erfolgreich absolviert hat, wird, sofern die Person erstmals ab dem Schuljahr 2025/26 in ein Landeslehrpersonendienstverhältnis aufgenommen wurde, bis zum Abschluss des Masterstudiums für das Lehramt gehemmt.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40267076","since":"2025-09-01","amended_by":"BGBl. I Nr. 155/2024"} -->
 
 **Dienstzulagen für bestimmte Funktionen**
 § 19. (1) Einer Landesvertragslehrperson, die nach Absolvierung der einschlägigen Ausbildung mit der Wahrnehmung einer der folgenden Spezialfunktionen betraut ist, gebührt eine Dienstzulage:
-- 1. Mentoring (§ 6),
+- 1. Mentoring (§§ 6 und 7b Abs. 5),
 - 2. Schülerberatung (Abs. 2),
 - 3. Berufsorientierungskoordination (Abs. 3),
 - 4. Lerndesign Mittelschule (Abs. 4),
