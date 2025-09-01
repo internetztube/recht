@@ -2042,11 +2042,12 @@ Ausfertigungen des Tarifs sind vom Bundeministerium (Anm.: richtig: Bundesminist
 § 81a. Das Bundesamt für Sicherheit im Gesundheitswesen ist nach Maßgabe der technischen Möglichkeiten ermächtigt, durch Verordnung vorzusehen, dass die nach diesem Bundesgesetz, nach dem Tierarzneimittelgesetz, BGBl. I Nr. 186/2023, nach dem Arzneiwareneinfuhrgesetz 2010, dem Blutsicherheitsgesetz, dem Rezeptpflichtgesetz, dem Medizinproduktegesetz und dem Gewebesicherheitsgesetz vorgesehenen Anträge, Anzeigen und Meldungen in elektronischer Form zu erfolgen haben. In dieser Verordnung sind jedenfalls Ausnahmen für Härtefälle vorzusehen.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40071284","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
+<!-- {"label":"§ 82","id":"NOR40271156","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **XII. ABSCHNITT**
-**Verschwiegenheitspflicht und Transparenz**
-§ 82. Alle mit Aufgaben im Rahmen der Vollziehung dieses Bundesgesetzes betrauten Personen sind, soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen ausschließlich aus dieser Tätigkeit bekannt gewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse einer Gebietskörperschaft oder der Parteien geboten ist.
+**Geheimhaltungspflicht und Transparenz**
+§ 82. (1) Alle mit Aufgaben im Rahmen der Vollziehung dieses Bundesgesetzes betrauten Personen sind, soweit sie nicht schon nach anderen gesetzlichen Bestimmungen zur Geheimhaltung verpflichtet sind, zur Geheimhaltung über alle ihnen ausschließlich aus dieser Tätigkeit bekannt gewordenen Informationen verpflichtet, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist.
+(2) Von dieser Verpflichtung hat sie die Aufsichtsbehörde auf Verlangen eines Gerichtes oder einer Verwaltungsbehörde oder sofern sich aus der Ladung erkennen lässt, dass der Gegenstand der Aussage vor Gericht oder einer Verwaltungsbehörde der Geheimhaltungspflicht unterliegen könnte, auf Verlangen des Betroffenen zu entbinden, wenn dies im Interesse der Rechtspflege oder im sonstigen öffentlichen Interesse liegt.
 
 ## § 82a
 <!-- {"label":"§ 82a","id":"NOR40107459","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
