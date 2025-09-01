@@ -981,7 +981,7 @@ erhebt.
 (3) Ist der Universitätsrat im Sinne des Abs. 2 oder in einer Angelegenheit des § 21 Abs. 1 säumig, hat die Bundesministerin oder der Bundesminister die Ersatzvornahme vorzunehmen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40033942","since":"2002-10-01"} -->
+<!-- {"label":"§ 48","id":"NOR40271209","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Verschwiegenheitspflicht**
 § 48. Die Mitglieder von Kollegialorganen und andere Universitätsorgane sind zur Amtsverschwiegenheit verpflichtet (Art. 20 Abs. 3 B-VG).
@@ -1256,7 +1256,7 @@ erhebt.
 - 3. Sanktionen bei Nichterfüllung der Vereinbarung (insbesondere keine Rückerstattung des Studienbeitrages, etc.).
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40269917","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 60","id":"NOR40269921","since":"2025-09-01","amended_by":"BGBl. I Nr. 28/2025"} -->
 
 **Zulassung zum Studium**
 § 60. (1) Das Rektorat hat Personen, welche die Zulassungsvoraussetzungen erfüllen, auf Grund ihres Antrages mit Bescheid zum jeweiligen Studium zuzulassen. Das Rektorat ist berechtigt, die höchstzulässige Anzahl der Anträge auf Zulassung zum Studium innerhalb einer Zulassungsfrist pro Studienwerberin bzw. Studienwerber festzulegen, wobei die Zulassung für bis zu fünf Studien sicherzustellen ist.
@@ -1284,7 +1284,7 @@ Es ist zulässig, die Orientierungsveranstaltungen oder die Orientierungsinforma
 (3) Das Rektorat ist berechtigt, die Verpflichtung zur Vorlage einzelner Unterlagen nachzusehen, wenn glaubhaft gemacht wird, dass deren Beibringung innerhalb einer angemessenen Frist unmöglich oder mit unverhältnismäßig großen Schwierigkeiten verbunden ist und die vorgelegten Unterlagen für eine Entscheidung ausreichen.
 (3a) Bestehen Zweifel an der Echtheit der Urkunden, mit denen die Erfüllung der Zulassungsvoraussetzungen nachgewiesen wird, oder an deren inhaltlicher Richtigkeit oder reichen diese für eine Entscheidung nicht aus, kann das Rektorat die Überprüfung der Unterlagen oder der Kenntnisse vornehmen oder durch vom Rektorat bestellte Sachverständige vornehmen lassen. Dafür kann vom Rektorat eine Kaution in der Höhe von höchstens 500 Euro eingehoben werden, welche der Studienwerberin oder dem Studienwerber rückzuerstatten ist, wenn die Überprüfung die Echtheit und Richtigkeit der Unterlagen ergeben hat und diese oder dieser zu einem Studium zugelassen worden ist.
 (3b) Bestehen Zweifel an der Wertigkeit von ausländischen Qualifikationen für den Universitätszugang gemäß § 64 Abs. 2, kann das Rektorat vor der Zulassung eine Bewertung der für den Universitätszugang erforderlichen Bildungsdokumente durch Sachverständige oder durch auf Bewertungen im Hinblick auf das österreichische Hochschulsystem spezialisierte Stellen vornehmen lassen. Nähere Regelungen sind in der Satzung zu treffen.
-(4) Mit der Zulassung wird die Studienwerberin oder der Studienwerber als ordentliche oder außerordentliche Studierende oder ordentlicher oder außerordentlicher Studierender Angehörige oder Angehöriger dieser Universität. Dies ist durch die Ausstellung eines Studierendenausweises zu beurkunden, der als Lichtbildausweis ausgestaltet sein kann. Der Ausweis hat zumindest Namen, Geburtsdatum und Matrikelnummer der oder des Studierenden und die Gültigkeitsdauer zu enthalten. Der Studierendenausweis kann über ein Speichermedium mit weiteren Funktionalitäten ausgestattet sein.
+(4) Mit der Zulassung wird die Studienwerberin oder der Studienwerber als ordentliche oder außerordentliche Studierende oder ordentlicher oder außerordentlicher Studierender Angehörige oder Angehöriger dieser Universität. Dies ist durch die Ausstellung eines Studierendenausweises, der als Lichtbildausweis ausgestaltet sein kann, bzw. eines digitalen Studierendenausweises gemäß § 11a BilDokG 2020 zu beurkunden. Der Studierendenausweis bzw. der digitale Studierendenausweis kann mit weiteren Funktionalitäten ausgestattet sein.
 (5) Einer Studienwerberin oder einem Studienwerber, die oder der noch an keiner Universität, Pädagogischen Hochschule, Einrichtung zur Durchführung von Fachhochschul-Studiengängen oder Privatuniversität zugelassen war, hat die Universität anlässlich der erstmaligen Zulassung eine Matrikelnummer zuzuordnen. Diese ist für alle weiteren Studienzulassungen der oder des betreffenden Studierenden beizubehalten. Die näheren Bestimmungen über Bildung und Vergabe von Matrikelnummern sind durch eine Verordnung der Bundesministerin oder des Bundesministers für Frauen, Wissenschaft und Forschung zu treffen.
 (6) Universitäten gemäß § 6 Abs. 1 Z 1 bis 15 und 22 haben ausländischen Studienwerberinnen und Studienwerbern, die zur sichtvermerksfreien Einreise berechtigt sind oder über einen gültigen Aufenthaltstitel verfügen, den Zulassungsbescheid direkt zuzustellen. Langen an österreichischen Berufsvertretungsbehörden Anträge anderer ausländischer Studienwerberinnen und Studienwerber auf Zulassung zum Studium zur Weiterleitung an die zuständige Universität ein, können die Berufsvertretungsbehörden auf die Vollständigkeit und Schlüssigkeit des Antrags sowie darauf hinwirken, dass die Zulassung zum Studium und der Erstaufenthaltstitel zeitgleich zugestellt werden können. Hierbei ist der Studienwerberin oder dem Studienwerber Gelegenheit zu geben, auf ihre oder seine Kosten Ergänzungen und Klarstellungen vorzunehmen. Die Vertretung ausländischer Studienwerberinnen und -werber durch Personen, die nicht zur berufsmäßigen Parteienvertretung in Österreich zugelassen oder nicht durch Gesetz zur Vertretung berechtigt sind, ist nicht zulässig. Anträge, die diesen Anforderungen nicht entsprechen, sind zurückzuweisen.
 
@@ -1306,14 +1306,14 @@ Weitere Ausnahmefälle können vom Rektorat nach Anhörung des Senates festgeleg
 (4) Für alle anderen ausländischen Staatsangehörigen und Staatenlosen kann das Rektorat nach Anhörung des Senates eine abweichende besondere Zulassungsfrist festlegen.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40232350","since":"2021-05-28","amended_by":"BGBl. I Nr. 93/2021"} -->
+<!-- {"label":"§ 62","id":"NOR40269710","since":"2025-09-01","amended_by":"BGBl. I Nr. 28/2025"} -->
 
 **Meldung der Fortsetzung des Studiums**
 § 62. (1) Das Rektorat hat nach Anhörung des Senates für jedes Semester die Frist für die Meldung der Fortsetzung des Studiums festzulegen. Dies ist der Zeitraum, in dem, mit Ausnahme des ersten Semesters, die Studierenden die Meldung der Fortsetzung ihres Studiums vornehmen und bei Bestehen einer Studienbeitragspflicht gemäß § 91 Abs. 1 bis 3 den Studienbeitrag zu entrichten haben. Die Frist zur Meldung der Fortsetzung hat für das Wintersemester mindestens acht Wochen und für das Sommersemester mindestens vier Wochen zu betragen. Die Studierenden sind verpflichtet, für das Wintersemester bis 31. Oktober und für das Sommersemester bis 31. März der Universität, an der eine Zulassung zum Studium besteht, die Fortsetzung des Studiums zu melden.
 (2) Die Meldung der Fortsetzung des Studiums ist unwirksam, solange die Studierendenbeiträge samt allfälliger Sonderbeiträge nach den Bestimmungen des HSG 2014 und die allfälligen Studienbeiträge nicht eingelangt sind.
 (3) Die Wirkung der Meldung der Fortsetzung des Studiums für das Wintersemester erstreckt sich bis zum 31. März des unmittelbar darauffolgenden Sommersemesters, die Wirkung der Meldung der Fortsetzung des Studiums für das Sommersemester erstreckt sich bis zum 31. Oktober des unmittelbar darauffolgenden Wintersemesters, in beiden Fällen sofern die Zulassung zum Studium noch nicht erloschen ist.
 (4) Über die Meldung der Fortsetzung des Studiums hat die Universität den Studierenden Studienbestätigungen auszustellen. Diese müssen jedenfalls Namen, Geburtsdatum, Matrikelnummer und Sozialversicherungsnummer der oder des Studierenden sowie den Studierendenstatus, das Studium und das Semester enthalten.
-(5) Die Meldung der Fortsetzung des Studiums ist im Studierendenausweis (§ 60 Abs. 4) zu vermerken.
+(5) Die Meldung der Fortsetzung des Studiums ist im Studierendenausweis bzw. im digitalen Studierendenausweis (§ 60 Abs. 4) zu vermerken.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40261563","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
