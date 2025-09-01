@@ -46,7 +46,7 @@ Die nach diesem Bundesgesetz errichteten Körperschaften bilden in ihrer Gesamth
 (2) Die Organisationen der gewerblichen Wirtschaft sind selbständige Wirtschaftskörper. Sie haben das Recht, innerhalb der Schranken der allgemeinen Bundes- und Landesgesetze Vermögen aller Art zu besitzen, zu erwerben und darüber zu verfügen, Leistungen gegen Entgelt auszuführen, wirtschaftliche Unternehmungen zu betreiben und im Rahmen der Bestimmungen dieses Gesetzes ihren Haushalt selbständig zu führen und Umlagen vorzuschreiben.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12090025","since":"1999-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40271436","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Rechte und Pflichten der Mitglieder**
 § 4. (1) Den Mitgliedern kommen insbesondere folgende Rechte zu:
@@ -54,7 +54,7 @@ Die nach diesem Bundesgesetz errichteten Körperschaften bilden in ihrer Gesamth
 - 2. die Mitwirkung an der Willensbildung der Organe in den Wirtschaftskammern und Fachorganisationen,
 - 3. der Zugang zu den Leistungen der Organisationen der gewerblichen Wirtschaft,
 - 4. die Einsichtnahme in die genehmigten Voranschläge und Rechnungsabschlüsse und
-- 5. das Recht auf Auskunftserteilung.
+- 5. das Recht auf Zugang zu Informationen.
 (2) Die Mitglieder haben insbesondere folgende Pflichten:
 - 1. die Anzeige der Aufnahme einer unternehmerischen Tätigkeit gemäß § 2 Abs. 1 bis 3, sofern nicht eine behördliche Meldung gemäß § 68 Abs. 2 vorgesehen ist,
 - 2. die Entrichtung von Umlagen,
@@ -588,13 +588,13 @@ Hiezu gehören insbesondere:
 § 49. Für die Fachverbände gelten die Bestimmungen des § 46 betreffend die Errichtung von Berufsgruppenausschüssen innerhalb der Fachgruppe sinngemäß.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40025908","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 50","id":"NOR40271437","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **6. Abschnitt**
 **Funktionäre**
 **Rechte und Pflichten**
 § 50. (1) Die Funktionäre üben ihre Tätigkeit ehrenamtlich und ohne Bindung an einen Auftrag aus.
-(2) Die Funktionäre sind verpflichtet, sich bei der Erfüllung ihrer Aufgaben den Zielsetzungen der Organisationen der gewerblichen Wirtschaft entsprechend zu verhalten, an den Sitzungen der Organe teilzunehmen und die Verschwiegenheitspflicht gemäß § 69 zu beachten. Einzelorgane sind verpflichtet, für die Einhaltung der rechtlichen Vorschriften sowie für die Umsetzung der Beschlüsse der Organe ihrer Wirkungsbereiche Sorge zu tragen.
+(2) Die Funktionäre sind verpflichtet, sich bei der Erfüllung ihrer Aufgaben den Zielsetzungen der Organisationen der gewerblichen Wirtschaft entsprechend zu verhalten, an den Sitzungen der Organe teilzunehmen und die Geheimhaltungspflicht gemäß § 70 zu beachten. Einzelorgane sind verpflichtet, für die Einhaltung der rechtlichen Vorschriften sowie für die Umsetzung der Beschlüsse der Organe ihrer Wirkungsbereiche Sorge zu tragen.
 (3) Die den Funktionären bei der Ausübung ihrer Tätigkeit erwachsenden Auslagen sind in der Art und dem Ausmaß zu vergüten, wie es das Erweiterte Präsidium der Bundeskammer festzulegen hat.
 (4) Aufwandsentschädigungen als pauschalierter Auslagenersatz und Funktionsentschädigungen können nur Funktionären mit erheblicher Inanspruchnahme durch die Funktion gewährt werden. Aufwandsentschädigungen und Funktionsentschädigungen gebühren zwölfmal pro Jahr. Abfertigungen und Ruhe- oder Versorgungsgenüsse dürfen nicht gewährt werden. Die nähere Regelung hat das Erweiterte Präsidium der Bundeskammer unter Berücksichtigung des Bezügebegrenzungsgesetzes, BGBl. I Nr. 64/1997, zu treffen.
 (5) Alle Mitglieder der Wirtschaftsparlamente sind berechtigt, während der Dauer ihrer Funktion den Titel Delegierter zum Wirtschaftsparlament zu führen. Die unbefugte Führung dieses Titels ist als Verwaltungsübertretung strafbar.
@@ -797,27 +797,26 @@ Hiezu gehören insbesondere:
 § 68a. Die Verpflichtung der Behörden und Sozialversicherungsträger zur Übermittlung von Daten zur Erfüllung der gesetzlichen Aufgaben der Organisationen der gewerblichen Wirtschaft erstreckt sich auch auf die laufende Übermittlung von Daten, die insbesondere mit der Vorschreibung und Einhebung von Umlagen in Zusammenhang stehen, unter Einschluss von Daten über die Zahl der Beschäftigten von Unternehmen. Beschäftigtendaten dürfen seitens der Organisationen der gewerblichen Wirtschaft auch zur Wahrnehmung ihrer gesetzlichen Aufgaben wie insbesondere der zielgruppenspezifischen Mitgliederbetreuung verwendet werden.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12090090","since":"1999-01-01"} -->
+<!-- {"label":"§ 69","id":"NOR40271438","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Verschwiegenheitspflicht**
-§ 69. Alle Funktionäre und Mitarbeiter der nach diesem Gesetz gebildeten Organisationen sind, soweit gesetzlich nichts anderes bestimmt ist, zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer Tätigkeit bekanntgewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, der umfassenden Landesverteidigung, der auswärtigen Beziehungen, im wirtschaftlichen Interesse der nach diesem Bundesgesetz gebildeten Organisationen der gewerblichen Wirtschaft, zur Vorbereitung einer Entscheidung oder im überwiegenden Interesse der Parteien geboten ist. Von dieser Verpflichtung hat auf Verlangen eines Gerichtes oder einer Verwaltungsbehörde bei Funktionären und Mitarbeitern der zuständige Präsident zu entbinden, wenn dies im Interesse der Rechtspflege oder im sonstigen überwiegenden öffentlichen Interesse gelegen ist.
+**Zugang zu Informationen und Auskunftspflicht**
+§ 69. (1) Die nach diesem Bundesgesetz gebildeten Organisationen der gewerblichen Wirtschaft haben einander die zur Erfüllung ihrer Aufgaben erforderlichen Auskünfte zu erteilen und Informationen zur Verfügung zu stellen sowie in ihrer Wirksamkeit zu unterstützen. Die näheren Bestimmungen hat die Geschäftsordnung zu treffen.
+(2) Die Mitglieder sind verpflichtet, den Organisationen der gewerblichen Wirtschaft auf Verlangen die zur Erfüllung der Aufgaben erforderlichen Auskünfte zu erteilen und sie in ihrer Wirksamkeit zu unterstützen und an allfälligen Verfahren nach diesem Gesetz mitzuwirken.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12090091","since":"1999-01-01"} -->
+<!-- {"label":"§ 70","id":"NOR40271439","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
-**Auskunftspflicht**
-§ 70. (1) Die nach diesem Bundesgesetz gebildeten Organisationen der gewerblichen Wirtschaft haben ihren Mitgliedern über Angelegenheiten ihres Wirkungsbereiches Auskünfte zu erteilen, soweit eine gesetzliche Verschwiegenheitspflicht dem nicht entgegensteht und dadurch die ordnungsgemäße Erfüllung ihrer gesetzlichen Aufgaben nicht verhindert wird. Bei der Auskunftserteilung ist nach dem Auskunftspflichtgesetz, BGBl. Nr. 287/1987, vorzugehen.
-(2) Weiters haben die nach diesem Bundesgesetz gebildeten Organisationen der gewerblichen Wirtschaft einander die zur Erfüllung ihrer Aufgaben erforderlichen Auskünfte zu erteilen und Informationen zur Verfügung zu stellen sowie in ihrer Wirksamkeit zu unterstützen. Die näheren Bestimmungen hat die Geschäftsordnung zu treffen.
-(3) Die Mitglieder sind verpflichtet, den Organisationen der gewerblichen Wirtschaft auf Verlangen die zur Erfüllung der Aufgaben erforderlichen Auskünfte zu erteilen und sie in ihrer Wirksamkeit zu unterstützen und an allfälligen Verfahren nach diesem Gesetz mitzuwirken.
+**Geheimhaltungspflicht**
+§ 70. Alle Funktionäre und Mitarbeiter der nach diesem Gesetz gebildeten Organisationen sind verpflichtet, die ihnen ausschließlich aus ihrer Tätigkeit wie insbesondere aus ihrer Teilnahme an nichtöffentlichen Sitzungen bekannt gewordenen Tatsachen geheim zu halten, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist. Von der Pflicht zur Geheimhaltung kann auf Verlangen eines Gerichtes oder einer Verwaltungsbehörde bei Funktionären und Mitarbeitern der zuständige Präsident entbinden, wenn dies im Interesse der Rechtspflege oder sonst im überwiegenden öffentlichen Interesse gelegen ist.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40025925","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 71","id":"NOR40271440","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Statistik**
 § 71. (1) Angaben, die im Zuge statistischer Erhebungen nach dem Bundesstatistikgesetz 2000, BGBl. I Nr. 163/1999, von Kammermitgliedern erhoben werden, sowie Kammermitglieder betreffende Daten, die nach den Bestimmungen des Bundesstatistikgesetzes 2000 der Bundesanstalt Statistik Österreich auf andere Weise zugänglich werden, sind an die Organisationen der gewerblichen Wirtschaft zu übermitteln, wenn dies der Wahrnehmung der diesen gesetzlich übertragenen Aufgaben dient.
 (2) Die Organisationen der gewerblichen Wirtschaft sind nach entsprechender Koordinierung zur Durchführung statistischer Erhebungen und Auswertungen berechtigt. Die Kammermitglieder sind verpflichtet, an statistischen Erhebungen der Organisationen der gewerblichen Wirtschaft mitzuwirken.
 (3) Werden Auswertungen der nach Abs. 1 oder Abs. 2 ermittelten Angaben veröffentlicht, so sind hinsichtlich der statistischen Geheimhaltung jene Bestimmungen sinngemäß anzuwenden, die das Bundesstatistikgesetz 2000 vorsieht. Angaben, welche für statistische Zwecke erhoben werden, dürfen für andere Zwecke nur mit ausdrücklicher Zustimmung der Betroffenen verwendet werden.
-(4) Die mit der Erhebung oder Auswertung von Angaben gemäß Abs. 1 und Abs. 2 für statistische Zwecke beauftragten Personen sind zur Geheimhaltung der Einzelangaben verpflichtet.
+(4) Die mit der Erhebung oder Auswertung von Angaben gemäß Abs. 1 und 2 für statistische Zwecke beauftragten Personen sind zur Geheimhaltung der Einzelangaben verpflichtet, soweit und solange dies aus den in § 6 Abs. 1 IFG genannten Gründen erforderlich und verhältnismäßig ist.
 (5) Verletzungen der Geheimhaltungspflichten gemäß Abs. 3 und 4 sind gemäß § 17 des Bundesstatistikgesetzes zu bestrafen, sofern die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist.
 
 ## § 72
@@ -961,7 +960,7 @@ Hiezu gehören insbesondere:
 (6) Bei der Festlegung der Gesamtzahl an Mitgliedern von allen zu errichtenden Zweigwahlkommissionen gilt die Bestimmung des § 78 Abs. 2, letzter Satz.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40025935","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 81","id":"NOR40271441","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Angelobung, Einberufung, Beschlussfassung und Geschäftsführung der Wahlbehörden**
 § 81. (1) Vor Antritt des Amtes haben der Vorsitzende der Hauptwahlkommission und sein Stellvertreter in die Hand des Bundesministers für Wirtschaft und Arbeit das Gelöbnis strenger Unparteilichkeit und gewissenhafter Erfüllung der mit dem Amt verbundenen Pflichten abzulegen. Der Bundesminister für Wirtschaft und Arbeit kann den Landeshauptmann zur Entgegennahme des Gelöbnisses ermächtigen, sofern dies im Interesse der Zweckmäßigkeit und der Zeitersparnis gelegen ist. Das gleiche Gelöbnis haben die übrigen Mitglieder und Ersatzmitglieder der Hauptwahlkommission sowie die Mitglieder und Ersatzmitglieder der Wahlkommissionen und der Zweigwahlkommissionen durch Zusendung der unterfertigten Gelöbnisformel an den Vorsitzenden der Hauptwahlkommission abzulegen.
@@ -974,7 +973,7 @@ Hiezu gehören insbesondere:
 (8) Für die Hauptwahlkommission und für die Wahlkommissionen sind Geschäftsstellen im Bereich des Generalsekretariates (der Kammerdirektion) einzurichten.
 (9) Den Sitzungen der Hauptwahlkommission sind der Generalsekretär (Direktor) sowie der Leiter ihrer Geschäftsstelle mit beratender Stimme beizuziehen. Den Sitzungen der Wahlkommissionen ist ein vom Generalsekretär (Direktor) zu bestimmender Mitarbeiter mit beratender Stimme beizuziehen.
 (10) Der Generalsekretär (Direktor) sowie der Leiter der Geschäftsstelle der Hauptwahlkommission sind berechtigt, an den Sitzungen sämtlicher Wahl- und Zweigwahlkommissionen teilzunehmen.
-(11) Die Hauptwahlkommissionen und die Wahlkommissionen können beschließen, Kammermitglieder oder Kammerangestellte für bestimmte Aufgaben zur Mitarbeit heranzuziehen sowie ihren Sitzungen beizuziehen. Diese Personen sind zur strikten Einhaltung der Verschwiegenheit verpflichtet und vom betreffenden Vorsitzenden auf diese Verpflichtung ausdrücklich hinzuweisen.
+(11) Die Hauptwahlkommissionen und die Wahlkommissionen können beschließen, Kammermitglieder oder Kammerangestellte für bestimmte Aufgaben zur Mitarbeit heranzuziehen sowie ihren Sitzungen beizuziehen. Diese Personen sind zur strikten Geheimhaltung verpflichtet und vom betreffenden Vorsitzenden auf diese Verpflichtung ausdrücklich hinzuweisen.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40025936","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
@@ -1651,13 +1650,13 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 (8) Die näheren Bestimmungen hat die Kontrollausschussordnung zu treffen.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40078114","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
+<!-- {"label":"§ 136","id":"NOR40271442","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **5. Hauptstück**
 **Aufsicht**
 **Aufsichtsbehörde**
 § 136. (1) Die Wirtschaftskammern und die Fachorganisationen werden vom Bundesminister für Wirtschaft und Arbeit beaufsichtigt.
-(2) Die Aufsicht umfasst die Sorge für die gesetzmäßige Führung der Geschäfte und Aufrechterhaltung des ordnungsmäßigen Ganges der Verwaltung. Die Aufsichtsbehörde ist bei Handhabung ihres Aufsichtsrechtes insbesondere berechtigt, erforderliche Auskünfte von den betroffenen Organisationen der gewerblichen Wirtschaft einzuholen und rechtswidrige Beschlüsse aufzuheben. Die betroffenen Organisationen haben ihre Auskünfte umgehend im Wege der Bundeskammer an die Aufsichtsbehörde zu übermitteln. Bei diesen Auskünften gilt die Verschwiegenheitspflicht gemäß § 69 nicht.
+(2) Die Aufsicht umfasst die Sorge für die gesetzmäßige Führung der Geschäfte und Aufrechterhaltung des ordnungsmäßigen Ganges der Verwaltung. Die Aufsichtsbehörde ist bei Handhabung ihres Aufsichtsrechtes insbesondere berechtigt, erforderliche Auskünfte von den betroffenen Organisationen der gewerblichen Wirtschaft einzuholen und rechtswidrige Beschlüsse aufzuheben. Die betroffenen Organisationen haben ihre Auskünfte umgehend im Wege der Bundeskammer an die Aufsichtsbehörde zu übermitteln. Bei diesen Auskünften gilt die Geheimhaltungspflicht gemäß § 70 nicht.
 
 ## § 137
 <!-- {"label":"§ 137","id":"NOR40152459","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2013"} -->
