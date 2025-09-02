@@ -50,8 +50,9 @@ der Tagesgebühr nach Tarif I.
 § 4. § 7 Abs. 2 der Reisegebührenvorschrift 1955 ist nicht anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40262286","since":"2024-05-29"} -->
+<!-- {"label":"§ 5","id":"NOR40271625","since":"2025-09-02","amended_by":"BGBl. II Nr. 193/2025"} -->
 
 **In- und Außerkrafttreten; Übergangsbestimmungen**
 § 5. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt die Verordnung über die Festsetzung der Reisegebühren für die Teilnahme an Schulveranstaltungen, BGBl. Nr. 622/1991, außer Kraft.
 (2) Auf Schulveranstaltungen, die vor dem Außerkrafttreten der Verordnung über die Festsetzung der Reisegebühren für die Teilnahme an Schulveranstaltungen, BGBl. Nr. 622/1991, begonnen haben, ist die genannte Verordnung weiterhin anzuwenden.
+(3) In der Fassung der Verordnung BGBl. II Nr. 193/2025 treten der Titel mit dem der Kundmachung folgenden Tag und § 1 mit 1. September 2025 in Kraft.
