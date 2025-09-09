@@ -143,9 +143,10 @@ sowie Sorgfaltspflichten und Immaterialgüterrechte im USP.
 (2) Der Teilnehmer gemäß § 5 Abs. 1 USPG ist alleine dafür verantwortlich, dass nur solche Inhalte in seinem Wirkungsbereich hochgeladen werden, zu deren Verwendung, Verbreitung und Veröffentlichung er berechtigt ist.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40179508","since":"2016-02-02"} -->
+<!-- {"label":"§ 12","id":"NOR40271680","since":"2025-09-09","amended_by":"BGBl. II Nr. 199/2025"} -->
 
 **5. Abschnitt**
 **Schlussbestimmung**
 **Inkrafttreten**
-§ 12. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
+§ 12. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2) § 2 Z 9 und 10, § 3 Abs. 3, § 4 Abs. 1 bis 5, § 6 Abs. 2 und 3, § 10 Abs. 4 Z 4 bis 6 sowie § 11 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 199/2025, treten am 1. Oktober 2025 in Kraft. Gleichzeitig tritt § 4 Abs. 6 außer Kraft.
