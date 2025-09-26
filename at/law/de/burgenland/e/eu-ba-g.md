@@ -132,7 +132,7 @@ Die Vertraulichkeit der ausgetauschten Informationen ist sicherzustellen und die
 Der Informationsaustausch zwischen der Behörde und den zuständigen Behörden der EU-Mitgliedstaaten nach diesem Abschnitt hat über das EU-Binnenmarkt-Informationssystem (IMI) gemäß der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Richtlinie 2014/67/EU, ABl. Nr. L 159 vom 28.05.2014 S. 1, zu erfolgen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40017673","since":"2016-01-18"} -->
+<!-- {"label":"§ 11","id":"LBG40028564","since":"2025-09-26","amended_by":"LGBl. Nr. 68/2025"} -->
 
 **§ 11**
 **Verbindungsstelle**
@@ -142,10 +142,10 @@ Der Informationsaustausch zwischen der Behörde und den zuständigen Behörden d
 - 1. wenn eine Behörde keinen Zugang zum EU-Binnenmarkt-Informationssystem (IMI) hat oder
 - 2. bei der Ermittlung der zuständigen Behörde, wenn eine Behörde eines anderen EU-Mitgliedstaates, eines anderen EWR-Vertragsstaates oder der Schweiz ein Ersuchen um Verwaltungszusammenarbeit an eine unzuständige Behörde gerichtet hat.
 (4) Fehlt es an einer innerstaatlichen Zuständigkeit, hat die Verbindungsstelle das Ersuchen um Verwaltungszusammenarbeit unter begründetem Hinweis darauf unverzüglich an die ersuchende Behörde zurückzustellen.
-(5) Die Verbindungsstelle ist bei Erfüllung ihrer Aufgaben nach den Abs. 3 und 4 gesetzlicher Dienstleister (§ 10 Abs. 2 DSG 2000) der zur Verwaltungszusammenarbeit verpflichteten Stellen.
+(5) Die Verbindungsstelle ist bei Erfüllung ihrer Aufgaben nach den Abs. 3 und 4 gesetzlicher Auftragsverarbeiter der zur Verwaltungszusammenarbeit verpflichteten Stellen.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"LBG40023546","since":"2021-04-27","amended_by":"LGBl. Nr. 25/2021"} -->
+<!-- {"label":"§ 11a","id":"LBG40028565","since":"2025-09-26","amended_by":"LGBl. Nr. 68/2025"} -->
 
 **IIIa. Abschnitt**
 **Verhältnismäßigkeitsprüfung vor der Erlassung neuer Berufsreglementierungen**
@@ -156,7 +156,9 @@ Der Informationsaustausch zwischen der Behörde und den zuständigen Behörden d
 - 2. im Zusammenhang mit der vorübergehenden und gelegentlichen Ausübung des betreffenden Berufes spezifische Anforderungen im Sinne von Titel II der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen vorsehen oder
 - 3. bestehende Regelungen nach Z 1 oder 2 ändern.
 (2) Gesetzesvorschlägen und Entwürfen von Verordnungen, die einer Verhältnismäßigkeitsprüfung zu unterziehen sind, müssen Erläuterungen beigegeben werden, welche die für die beabsichtigte Berufsreglementierung maßgebenden Gründe so ausführlich darlegen, dass auf ihrer Grundlage die Verhältnismäßigkeitsprüfung durchgeführt werden kann. Diesem Erfordernis kann durch einen Hinweis auf eine dem jeweiligen Entwurf angeschlossene Verhältnismäßigkeitsprüfung entsprochen werden.
-(3) Eine Verhältnismäßigkeitsprüfung kann unterbleiben, wenn ein Gesetzesvorschlag oder Entwurf einer Verordnung der Durchführung eines Rechtsaktes im Rahmen der Europäischen Union dient, der spezifische Anforderungen an einen bestimmten Beruf derart festlegt, dass hinsichtlich der Art und Weise ihrer Umsetzung kein Spielraum verbleibt.
+(3) Eine Verhältnismäßigkeitsprüfung kann unterbleiben, wenn
+- 1. ein Gesetzesvorschlag oder Entwurf einer Verordnung der Durchführung eines Rechtsaktes im Rahmen der Europäischen Union dient, der spezifische Anforderungen an einen bestimmten Beruf derart festlegt, dass hinsichtlich der Art und Weise ihrer Umsetzung kein Spielraum verbleibt, oder
+- 2. weder Beschränkungen nach Abs. 1 Z 1 noch spezifische Anforderungen nach Abs. 1 Z 2 vorsieht, einschließlich redaktioneller Änderungen oder technischer Anpassungen des Inhalts von Ausbildungsgängen oder der Aktualisierung von Ausbildungsvorschriften.
 (4) Die Landesregierung hat Entwicklungen im Bereich der landesgesetzlich geregelten Berufe, für die Reglementierungen im Sinne des Abs. 1 Z 1 oder 2 bestehen, zu verfolgen und auf dieser Grundlage deren Verhältnismäßigkeit regelmäßig zu evaluieren.
 
 ## § 11b
@@ -198,7 +200,7 @@ Der Informationsaustausch zwischen der Behörde und den zuständigen Behörden d
 (2) Gründe, die rein wirtschaftlicher Natur sind, oder rein verwaltungstechnische Gründe stellen keine zwingenden Gründe des Allgemeininteresses dar, die eine Beschränkung des Zugangs zu reglementierten Berufen oder ihrer Ausübung rechtfertigen können.
 
 ## § 11e
-<!-- {"label":"§ 11e","id":"LBG40023550","since":"2021-04-27","amended_by":"LGBl. Nr. 25/2021"} -->
+<!-- {"label":"§ 11e","id":"LBG40028566","since":"2025-09-26","amended_by":"LGBl. Nr. 68/2025"} -->
 
 **§ 11e**
 **Verhältnismäßigkeit**
@@ -215,7 +217,8 @@ Der Informationsaustausch zwischen der Behörde und den zuständigen Behörden d
 - 3. die Möglichkeit zum Erlangen der beruflichen Qualifikation auf alternativen Wegen,
 - 4. ob und warum die bestimmten Berufen vorbehaltenen Tätigkeiten mit anderen Berufen geteilt oder nicht geteilt werden können,
 - 5. der Grad an Autonomie bei der Ausübung eines reglementierten Berufs und die Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Zieles, insbesondere wenn die mit einem reglementierten Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen,
-- 6. die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbraucherinnen und Verbrauchern tatsächlich abbauen oder verstärken können.
+- 6. die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbraucherinnen und Verbrauchern tatsächlich abbauen oder verstärken können,
+- 7. das Ziel der Sicherstellung eines hohen Gesundheitsschutzniveaus.
 (3) Im Rahmen des Abs. 1 Z 6 ist die Auswirkung der betreffenden Regelung, wenn sie mit einer oder mehreren Anforderungen kombiniert wird, zu prüfen, wobei die Tatsache zu berücksichtigen ist, dass diese Auswirkungen sowohl positiv als auch negativ sein können, und insbesondere die folgenden:
 - 1. Tätigkeitsvorbehalte, geschützte Berufsbezeichnung oder jede sonstige Form der Reglementierung im Sinne von Art. 3 Abs. 1 lit. a der Richtlinie 2005/36/EG,
 - 2. Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung,
@@ -262,18 +265,18 @@ Die Gemeinden haben die in diesem Abschnitt geregelten Angelegenheiten im eigene
 (2) Behörde im Sinne des III. Abschnitts dieses Gesetzes ist auch das Landesverwaltungsgericht.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40023543","since":"2021-04-27","amended_by":"LGBl. Nr. 25/2021"} -->
+<!-- {"label":"§ 13","id":"LBG40028567","since":"2025-09-26","amended_by":"LGBl. Nr. 68/2025"} -->
 
 **§ 13**
 **Verweise**
 (1) Soweit in diesem Gesetz auf andere Landesgesetze verwiesen wird und nicht ausdrücklich etwas anderes bestimmt wird, sind diese Landesgesetze in der jeweils geltenden Fassung anzuwenden.
 (2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird und nicht ausdrücklich etwas anderes bestimmt wird, sind diese in der nachstehend angeführten Fassung anzuwenden:
-- 1. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018;
-- 2. EGovernment-Gesetz - E-GovG, BGBl. I Nr. 10/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2018;
-- 3. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2020.
+- 1. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024;
+- 2. EGovernment-Gesetz - E-GovG, BGBl. I Nr. 10/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2024;
+- 3. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 205/2022.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40026325","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
+<!-- {"label":"§ 14","id":"LBG40028568","since":"2025-09-26","amended_by":"LGBl. Nr. 68/2025"} -->
 
 **§ 14**
 **Umsetzungshinweise**
@@ -291,10 +294,10 @@ Durch dieses Gesetz werden in österreichisches Recht umgesetzt:
 - 11. die Richtlinie 2014/66/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen im Rahmen eines unternehmensinternen Transfers, ABl. Nr. L 157 vom 27.05.2014 S. 1;
 - 12. die Richtlinie 2016/801/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zu Forschungs- oder Studienzwecken, zur Absolvierung eines Praktikums, zur Teilnahme an einem Freiwilligendienst, Schüleraustauschprogrammen oder Bildungsvorhaben und zur Ausübung einer Au-pair-Tätigkeit, ABl. Nr. L 132 vom 21.05.2016 S. 21;
 - 13. Richtlinie 2018/958/EU über eine Verhältnismäßigkeitsprüfung vor Erlass neuer Berufsreglementierungen, ABl. Nr. L 173 vom 09.07.2018 S. 25;
-- 14. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1.
+- 14. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40026326","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
+<!-- {"label":"§ 15","id":"LBG40028569","since":"2025-09-26","amended_by":"LGBl. Nr. 68/2025"} -->
 
 **§ 15**
 **Inkrafttreten, Außerkrafttreten**
@@ -304,3 +307,4 @@ Durch dieses Gesetz werden in österreichisches Recht umgesetzt:
 (4) Der Titel, das Inhaltsverzeichnis, §§ 1, 8 Abs. 1 und 2, die Abschnittsbezeichnung und die Überschrift des IIIa. Abschnittes, §§ 11a, 11b Abs. 1 und 2 Z 1, 3 und 4, § 11c Abs. 1 bis 4 und Abs. 5 Z 1, 3 und 4, §§ 11d und 11e, § 11f Abs. 1 und 3, §§ 11g und § 13 Abs. 2, § 14 Z 12 und 13 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (5) (Verfassungsbestimmung) § 11b Abs. 2 Z 2, § 11c Abs. 5 Z 2 und § 11f Abs. 2 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (6) § 14 in der Fassung des Gesetzes LGBl. Nr. 16/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(7) § 11 Abs. 5, § 11a Abs. 3, § 11e Abs. 2, § 13 Abs. 2 und § 14 in der Fassung des Gesetzes LGBl. Nr. 68/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
