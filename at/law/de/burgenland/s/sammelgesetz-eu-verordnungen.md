@@ -29,21 +29,22 @@ language_status: "official"
 (2) Die Zuständigkeiten des Bundes zur Durchführung dieser Verordnungen bleiben unberührt.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"LBG40021595","since":"2019-10-24"} -->
+<!-- {"label":"Art. 1 § 2","id":"LBG40028570","since":"2025-09-26","amended_by":"LGBl. Nr. 67/2025"} -->
 
 **2. Abschnitt**
 **Begleitende Maßnahmen betreffend die IAS-Verordnung**
 **§ 2**
-**Dringlichkeitsmaßnahmen, Aktionspläne, Managementmaßnahmen, Wiederherstellungsmaßnahmen**
-(1) Die Landesregierung hat bei Vorliegen der Voraussetzungen nach Art. 10 der IAS-Verordnung durch Verordnung für invasive gebietsfremde Arten, die im Burgenland vorkommen oder bei denen das unmittelbare Risiko der Einbringung in das Landesgebiet besteht, Dringlichkeitsmaßnahmen im Sinne des Art. 7 Abs. 1 der IAS-Verordnung festzulegen.
-(2) Die Landesregierung hat einen Aktionsplan im Sinne des Art. 13 der IAS-Verordnung zu erstellen (Landesaktionsplan); in diesem sind Zeitpläne für die Maßnahmen, eine Beschreibung der zu treffenden Maßnahmen und gegebenfalls der freiwilligen Maßnahmen sowie Verhaltenskodizes festzusetzen, die im Hinblick auf die prioritären Pfade anzuwenden sind und mit denen die Ausbreitung invasiver gebietsfremder Arten im Burgenland verhindert werden soll.
-(3) Die Landesregierung hat durch Verordnung Managementmaßnahmen im Sinne des Art. 19 der IAS-Verordnung für invasive gebietsfremde Arten von unionsweiter Bedeutung, die im Burgenland weit verbreitet sind, festzulegen, um deren Auswirkungen auf die Biodiversität und die damit verbundenen Ökosystemdienstleistungen zu minimieren. In dieser Verordnung sind insbesondere tödliche oder nicht tödliche physikalische, chemische oder biologische Maßnahmen zur Beseitigung, Populationskontrolle oder Eindämmung einer Population solcher invasiver gebietsfremder Arten festzulegen. Dabei hat die Landesregierung die Interessen nach Art. 19 Abs. 1 und 3 der IAS-Verordnung angemessen zu berücksichtigen. Die Anordnung von Managementmaßnahmen ist unzulässig, wenn diese im Sinne des Art. 19 Abs. 1 zweiter UAbs. der IAS-Verordnung außer Verhältnis zu den Auswirkungen auf die Umwelt stünden.
+**Dringlichkeitsmaßnahmen, Aktionspläne, Managementmaßnahmen, Wiederherstzu Abs. 1ellungsmaßnahmen**
+(1) Die Landesregierung kann bei Vorliegen der Voraussetzungen nach Art. 10 der IAS-Verordnung durch Verordnung für invasive gebietsfremde Arten, die im Burgenland vorkommen oder bei denen das unmittelbare Risiko der Einbringung in das Landesgebiet besteht, Dringlichkeitsmaßnahmen im Sinne des Art. 7 Abs. 1 der IAS-Verordnung festlegen.
+(2) Die Landesregierung hat einen Aktionsplan im Sinne des Art. 13 der IAS-Verordnung zu erstellen (Landesaktionsplan) oder an der Erstellung eines bundesweiten Aktionsplans mitzuwirken; in diesem sind Zeitpläne für die Maßnahmen, eine Beschreibung der zu treffenden Maßnahmen und gegebenenfalls der freiwilligen Maßnahmen sowie Verhaltenskodizes festzusetzen, die im Hinblick auf die prioritären Pfade anzuwenden sind und mit denen die Ausbreitung invasiver gebietsfremder Arten im Burgenland verhindert werden soll.
+(3) Die Landesregierung hat Managementmaßnahmen im Sinne des Art. 19 der IAS-Verordnung für invasive gebietsfremde Arten von unionsweiter Bedeutung, die im Burgenland weit verbreitet sind, festzulegen, um deren Auswirkungen auf die Biodiversität und die damit verbundenen Ökosystemdienstleistungen zu minimieren. Diese Managementmaßnahmen sind in einem Plan zusammenzufassen. Zur Ausgestaltung einzelner Maßnahmen, die allgemein verbindliche Normen beinhalten, kann die Landesregierung Managementverordnungen erlassen. Die Managementmaßnahmen können insbesondere tödliche oder nicht tödliche physikalische, chemische oder biologische Maßnahmen zur Beseitigung, Populationskontrolle oder Eindämmung einer Population solcher invasiver gebietsfremder Arten umfassen. Dabei hat die Landesregierung die Interessen nach Art. 19 Abs. 1 und 3 der IAS-Verordnung angemessen zu berücksichtigen. Die Anordnung von Managementmaßnahmen ist unzulässig, wenn diese im Sinne des Art. 19 Abs. 1 zweiter Unterabsatz der IAS-Verordnung außer Verhältnis zu den Auswirkungen auf die Umwelt stünden.
 (4) Die Landesregierung hat im Fall der Beeinträchtigung, Schädigung oder Zerstörung eines Ökosystems durch invasive gebietsfremde Arten von unionsweiter Bedeutung anhand der verfügbaren Daten zu beurteilen,
 - 1. ob die Erholung des Ökosystems durch geeignete Wiederherstellungsmaßnahmen mit einem in Verhältnis zum Erfolg vertretbaren Aufwand gefördert werden kann oder
 - 2. ob die Kosten dieser Maßnahmen hoch sind und in keinem angemessenen Verhältnis zum Nutzen der Wiederherstellung stehen werden.
 Im Fall der Z 1 können durch Verordnung Wiederherstellungsmaßnahmen im Sinne des Art. 20 Abs. 2 der IAS-Verordnung angeordnet werden.
 (5) Die Landesregierung kann durch Verordnung für invasive gebietsfremde Arten, die in der nationalen Liste im Sinne des Art. 12 Abs. 1 der IAS-Verordnung angeführt sind, Maßnahmen im Sinne der Art. 7, 13, 19 und 20 der IAS-Verordnung festlegen.
-(6) Vor der Erlassung, Änderung oder Aufhebung eines Landesaktionsplanes nach Abs. 2 oder von Managementmaßnahmen nach Abs. 3 ist der jeweilige Entwurf auf der Internetseite des Landes bekannt zu machen. Jedermann kann zum Entwurf binnen sechs Wochen Stellung nehmen. Eingelangte Stellungnahmen sind bei der Entscheidung über die Erlassung, Änderung oder Aufhebung eines Landesaktionsplanes nach Abs. 2 oder von Managementmaßnahmen nach Abs. 3 angemessen zu berücksichtigen.
+(6) Vor der Erlassung, Änderung oder Aufhebung eines Landesaktionsplanes nach Abs. 2 oder von Managementmaßnahmen nach Abs. 3 ist der jeweilige Entwurf auf der Internetseite des Landes bekannt zu machen. Jedermann kann zum Entwurf binnen sechs Wochen Stellung nehmen. Fristgerecht eingelangte Stellungnahmen sind bei der Entscheidung über die Erlassung, Änderung oder Aufhebung eines Landesaktionsplanes nach Abs. 2 oder von Managementmaßnahmen nach Abs. 3 angemessen zu berücksichtigen.
+(7) Für Bescheide gemäß Art. 8 der IAS-Verordnung gilt hinsichtlich der Rechtsmittelbefugnis von Umweltorganisationen § 52b Abs. 1 Z 1 Burgenländisches Naturschutz- und Landschaftspflegegesetz - NG 1990, LGBl. Nr. 27/1991, in der jeweils geltenden Fassung, sinngemäß.
 
 ## Art. 1 § 3
 <!-- {"label":"Art. 1 § 3","id":"LBG40021596","since":"2019-10-24"} -->
@@ -56,22 +57,22 @@ Im Fall der Z 1 können durch Verordnung Wiederherstellungsmaßnahmen im Sinne d
 (2) Die Landesregierung kann mit Verordnung einzelne Aufgaben gemäß Abs. 1 Z 1 an die Bezirksverwaltungsbehörden delegieren, wenn dies im Interesse der Zweckmäßigkeit, Einfachheit und Sparsamkeit gelegen ist.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"LBG40021597","since":"2019-10-24"} -->
+<!-- {"label":"Art. 1 § 4","id":"LBG40028571","since":"2025-09-26","amended_by":"LGBl. Nr. 67/2025"} -->
 
 **§ 4**
 **Betretungsrechte, Auskunfts- und Ausweispflichten**
-(1) Den mit der Vollziehung der IAS-Verordnung betrauten behördlichen oder sachverständigen Organen ist für Erhebungen, die Kontrolle, die Aufsicht, die Überwachung, die Erstellung eines Aktionsplanes und die Durchführung von Managementmaßnahmen von den Verfügungsberechtigten (Abs. 4) ungehinderter Zutritt bzw. ungehinderte Zufahrt zu den in Betracht kommenden Grundstücken und Gebäuden zu gewähren, auf Verlangen die erforderliche Auskunft zu erteilen sowie die unentgeltliche Entnahme von Proben zum Zweck wissenschaftlicher Untersuchungen zu gestatten.
+(1) Den mit der Vollziehung der IAS-Verordnung betrauten behördlichen oder sachverständigen Organen ist für Erhebungen, die Kontrolle, die Aufsicht, die Überwachung, die Erstellung eines Aktionsplanes und die Durchführung von Managementmaßnahmen von den Verfügungsberechtigten (Abs. 4) ungehinderter Zutritt oder ungehinderte Zufahrt zu den in Betracht kommenden Grundstücken und Gebäuden (ausgenommen Wohnungen und sonstige zum Hauswesen gehörige Räumlichkeiten), im unbedingt erforderlichen Ausmaß zu gewähren, auf Verlangen die erforderliche Auskunft zu erteilen sowie die unentgeltliche Entnahme von Proben zum Zweck wissenschaftlicher Untersuchungen zu gestatten. Sie haben dabei verhältnismäßig und unter möglichster Schonung der Rechte und schutzwürdigen Interessen der Verfügungsberechtigten vorzugehen. Eine Auskunft darf nur verweigert werden, wenn es sich um eine eigene Sache der Auskunftsperson handelt oder wenn die Auskunftsperson von der Ablegung eines Zeugnisses nach § 38 Verwaltungsstrafgesetz 1991 - VStG, BGBl. Nr. 52/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2024, befreit wäre. Zur Erwirkung des Zutrittes ist die Ausübung unmittelbarer Befehls- und Zwangsgewalt zulässig.
 (2) Abs. 1 gilt sinngemäß für die von der Landesregierung mit der Durchführung von Erhebungen im Zusammenhang mit der IAS-Verordnung beauftragten Personen.
 (3) Organe nach Abs. 1 haben bei der Durchführung der ihnen obliegenden Aufgaben einen ihrer Organschaft bestätigenden Ausweis, Personen nach Abs. 2 haben einen schriftlichen Auftrag der Landesregierung und einen zur Feststellung ihrer Identität geeigneten Lichtbildausweis mit sich zu führen und auf Verlangen der oder dem Verfügungsberechtigten vorzuweisen.
 (4) Die Verfügungsberechtigung bezieht sich auf die Grundstücke und Gebäude oder die der IAS-Verordnung unterliegenden Tiere und Pflanzen.
-(5) Werden Grundstücke benutzt, so haben die Eigentümer der betroffenen Grundstücke bzw. die sonstigen Nutzungsberechtigten gegenüber der Behörde Anspruch auf Vergütung für die ihnen dadurch verursachten Vermögensschäden. Die Ersatzansprüche sind bei sonstigem Verlust binnen drei Monaten nach dem Tag, an dem die oder der Betroffene von dem Schaden Kenntnis erlangt hat, bei der Behörde (§ 3) geltend zu machen. Im Verfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 - AVG anzuwenden. Gegen die Entscheidung der Behörde ist eine Beschwerde an das Landesverwaltungsgericht zulässig.
+(5) Werden Grundstücke benutzt, so haben die Eigentümer der betroffenen Grundstücke bzw. die sonstigen Nutzungsberechtigten gegenüber der Behörde Anspruch auf Vergütung für die ihnen dadurch (Zutritt oder Zufahrt gemäß Abs. 1) verursachten Vermögensschäden. Die Ersatzansprüche sind bei sonstigem Verlust binnen drei Monaten nach dem Tag, an dem die oder der Betroffene von dem Schaden Kenntnis erlangt hat, bei der Behörde (§ 3) geltend zu machen. Im Verfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 - AVG anzuwenden. Gegen die Entscheidung der Behörde ist eine Beschwerde an das Landesverwaltungsgericht zulässig.
 
 ## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"LBG40021598","since":"2019-10-24"} -->
+<!-- {"label":"Art. 1 § 5","id":"LBG40028572","since":"2025-09-26","amended_by":"LGBl. Nr. 67/2025"} -->
 
 **§ 5**
 **Strafbestimmungen**
-(1) Verstöße gegen die im § 3 Z 1 angeführten Bestimmungen der IAS-Verordnung sowie gegen Verordnungen und Bescheide der Landesregierung oder der Bezirksverwaltungsbehörden aufgrund dieser Bestimmungen oder aufgrund des § 2 Abs. 1, 3, 4 oder 5 stellen Verwaltungsübertretungen dar und sind von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 30 000 Euro zu bestrafen.
+(1) Verstöße gegen die im § 3 Abs. 1 Z 1 angeführten Bestimmungen der IAS-Verordnung sowie gegen Verordnungen und Bescheide der Landesregierung oder der Bezirksverwaltungsbehörden auf Grund dieser Bestimmungen oder auf Grund des § 2 Abs. 1, 3, 4 oder 5 stellen Verwaltungsübertretungen dar und sind von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 30 000 Euro zu bestrafen.
 (2) Der Versuch ist strafbar.
 (3) Neben der Verhängung einer Geldstrafe können im Straferkenntnis Genehmigungen gemäß Art. 8 und 9 der IAS-Verordnung entzogen werden.
 (4) Der Verfall von invasiven gebietsfremden Arten von unionsweiter Bedeutung, die entgegen Art. 7 Abs. 1 der IAS-Verordnung gehalten, gezüchtet, verwendet, getauscht, zur Fortpflanzung, Aufzucht oder Veredelung gebracht oder in die Umwelt freigesetzt werden, kann nach Maßgabe des § 17 Verwaltungsstrafgesetz 1991 - VStG erklärt werden.
@@ -132,11 +133,12 @@ Soweit in diesem Gesetz auf Verordnungen der Europäischen Union Bezug genommen 
 - 4. Verordnung (EU) 2016/1191 zur Förderung der Freizügigkeit von Bürgern durch die Vereinfachung der Anforderungen an die Vorlage bestimmter öffentlicher Urkunden innerhalb der Europäischen Union und zur Änderung der Verordnung (EU) Nr. 1024/2012 (Urkundenverordnung), ABl. Nr. L 200 vom 26.07.2016 S. 1.
 
 ## Art. 1 § 11
-<!-- {"label":"Art. 1 § 11","id":"LBG40021604","since":"2019-10-24"} -->
+<!-- {"label":"Art. 1 § 11","id":"LBG40028573","since":"2025-09-26","amended_by":"LGBl. Nr. 67/2025"} -->
 
 **§ 11**
 **Inkrafttreten**
-Dieses Gesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(1) Dieses Gesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2) § 2 Abs. 1, 2, 3, 6 und 7, § 4 Abs. 1 und 5 sowie § 5 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 67/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40021606","since":"2019-10-24"} -->
