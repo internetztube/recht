@@ -26,14 +26,14 @@ language_status: "official"
 (3) Regelungen des Bundes über die Ausbildung zu Gesundheits- und Krankenpflegeberufen bleiben unberührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40015380","since":"2013-12-24"} -->
+<!-- {"label":"§ 2","id":"LBG40028597","since":"2025-09-27","amended_by":"LGBl. Nr. 74/2025"} -->
 
 **§ 2**
 **Ausbildungseinrichtungen**
 (1) Sonstige Ausbildungseinrichtungen für Diplom-Sozialbetreuerinnen oder Diplom-Sozialbetreuer bedürfen einer Zertifizierung durch die Landesregierung.
 (2) Die Zertifizierung von Ausbildungseinrichtungen für Diplom-Sozialbetreuerinnen oder Diplom-Sozialbetreuer ist mit Bescheid zu erteilen, wenn
 - 1. die Verlässlichkeit der Rechtsträgerin oder des Rechtsträgers oder der für diese oder diesen handelnden Personen nachgewiesen ist;
-- 2. die von ihnen angebotene Ausbildung den in § 6 festgelegten Ausbildungsinhalten entspricht und an dieser Ausbildungseinrichtung nach bundesrechtlichen Vorschriften die Ausbildung zur Pflegehelferin oder zum Pflegehelfer sowie das Ausbildungsmodul „Unterstützung bei der Basisversorgung (UBV)“ angeboten werden darf;
+- 2. die von ihnen angebotene Ausbildung den in § 6 festgelegten Ausbildungsinhalten entspricht und an dieser Ausbildungseinrichtung nach bundesrechtlichen Vorschriften die Ausbildung zur Pflegeassistentin oder zum Pflegeassistenten sowie das Ausbildungsmodul „Unterstützung bei der Basisversorgung (UBV)“ angeboten werden darf;
 - 3. für die Vermittlung der Ausbildungsinhalte entsprechend fachlich und pädagogisch geeignetes Lehrpersonal zur Verfügung steht;
 - 4. eine fachlich und persönlich geeignete Ausbildungsleiterin oder ein fachlich und persönlich geeigneter Ausbildungsleiter und eine Stellvertreterin oder ein Stellvertreter ernannt wurden;
 - 5. für die Ausbildung geeignete Räumlichkeiten sowie entsprechende Lehrmittel zur Verfügung stehen und
@@ -58,20 +58,20 @@ language_status: "official"
 Die Ausbildung hat darauf abzuzielen, dass Diplom-Sozialbetreuerinnen oder Diplom-Sozialbetreuer auf Basis ihrer vertieften, wissenschaftlich fundierten Ausbildung und im Rahmen ihrer erworbenen Kompetenzen ihre Tätigkeiten in höherem Maße selbständig und eigenverantwortlich ausführen. Sie sollen befähigt werden, über die unmittelbaren Betreuungsaufgaben hinausgehend konzeptive und planerische Aufgaben betreffend die Gestaltung der Betreuungsarbeit wahrzunehmen, Mitarbeiterinnen oder Mitarbeiter in Fragen der Sozialbetreuung fachlich zu koordinieren und anzuleiten sowie das Dienstleistungsangebot der eigenen Organisation oder Einrichtung fachlich weiterzuentwickeln und Maßnahmen und Prozesse der Qualitätsentwicklung durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40015383","since":"2013-12-24"} -->
+<!-- {"label":"§ 5","id":"LBG40028598","since":"2025-09-27","amended_by":"LGBl. Nr. 74/2025"} -->
 
 **§ 5**
 **Ausbildung**
-(1) Die Ausbildung umfasst 1 800 Unterrichtseinheiten theoretische Ausbildung und 1 800 Stunden praktische Ausbildung. Die Ausbildung zur Pflegehelferin oder zum Pflegehelfer nach bundesrechtlichen Vorschriften sowie das Ausbildungsmodul „Unterstützung bei der Basisversorgung“ nach der Gesundheits- und Krankenpflege-Basisversorgungs-Ausbildungsverordnung für Diplom-Sozialbetreuerinnen oder Diplom-Sozialbetreuer mit dem Schwerpunkt Behindertenbegleitung bilden einen integrierten Bestandteil der jeweiligen Ausbildung.
+(1) Die Ausbildung umfasst 1 800 Unterrichtseinheiten theoretische Ausbildung und 1 800 Stunden praktische Ausbildung. Die Ausbildung zur Pflegeassistentin oder zum Pflegeassistenten nach bundesrechtlichen Vorschriften sowie das Ausbildungsmodul „Unterstützung bei der Basisversorgung“ nach der Gesundheits- und Krankenpflege-Basisversorgungs-Ausbildungsverordnung - GuK-BAV, BGBl. II Nr. 281/2006, in der Fassung der Verordnung BGBl. II Nr. 3/2025, für Diplom-Sozialbetreuerinnen oder Diplom-Sozialbetreuer mit dem Schwerpunkt Behindertenbegleitung bilden einen integrierten Bestandteil der jeweiligen Ausbildung.
 (2) Der Unterricht ist im jeweiligen Unterrichtsgegenstand von fachlich qualifizierten Lehrkräften (Ärztin oder Arzt, Psychologin oder Psychologe, Angehörige oder Angehöriger des gehobenen Dienstes für Gesundheits- und Krankenpflege, Diplom-Sozialbetreuerin oder Diplom-Sozialbetreuer, usw.) durchzuführen.
-(3) Für die Vermittlung der Ausbildung zur Pflegehelferin oder zum Pflegehelfer sind die in den bundesrechtlichen Vorschriften vorgesehenen Fach- und Lehrkräfte heranzuziehen.
-(4) Für die Vermittlung des Ausbildungsmoduls „Unterstützung bei der Basisversorgung“ sind die in der Gesundheits- und Krankenpflege-Basisversorgungs-Ausbildungsverordnung vorgesehenen Fach- und Lehrkräfte heranzuziehen.
+(3) Für die Vermittlung der Ausbildung zur Pflegeassistentin oder zum Pflegeassistenten sind die in den bundesrechtlichen Vorschriften vorgesehenen Fach- und Lehrkräfte heranzuziehen.
+(4) Für die Vermittlung des Ausbildungsmoduls „Unterstützung bei der Basisversorgung“ sind die in der Gesundheits- und Krankenpflege-Basisversorgungs-Ausbildungsverordnung - GuK-BAV, BGBl. II Nr. 281/2006, in der Fassung der Verordnung BGBl. II Nr. 3/2025, vorgesehenen Fach- und Lehrkräfte heranzuziehen.
 (5) Eine Unterrichtseinheit (UE) im Rahmen der theoretischen Ausbildung umfasst 50 Minuten.
 (6) Die regelmäßige Teilnahme an der theoretischen und praktischen Ausbildung ist verpflichtend. Es dürfen nicht mehr Fehlzeiten als 10% der gesamten Ausbildungsdauer und nicht mehr als 20% in einem der Wissensgebiete gemäß § 6 vorliegen.
 (7) Die Ausbildung ist auf einen Zeitraum von mindestens drei Jahren aufzuteilen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40015384","since":"2013-12-24"} -->
+<!-- {"label":"§ 6","id":"LBG40028599","since":"2025-09-27","amended_by":"LGBl. Nr. 74/2025"} -->
 
 **§ 6**
 **Theoretische Ausbildung**
@@ -83,9 +83,9 @@ Die theoretische Ausbildung hat folgende Ausbildungsinhalte und Unterrichtseinhe
 | Dieses Modul wird bereits auf Fachniveau abgeschlossen. |
 | 3. | Humanwissenschaftliche Grundbildung | 200 UE |
 | Aufbauend auf den Inhalten der Fachausbildung erfolgt in der Diplomausbildung eine Vertiefung und Erweiterung. |
-| 4. | Politische Bildung und Recht | 80 UE |
+| 4. | Politische Bildung und Recht | 80 UE (Schwerpunkt BB: 120 UE) |
 | Aufbauend auf den Inhalten der Fachausbildung erfolgt in der Diplomausbildung eine Vertiefung und Erweiterung. |
-| 5. | Medizin und Pflege | 480 UE |
+| 5. | Medizin und Pflege | 480 UE (Schwerpunkt BB: 120 UE) |
 | Dieses Modul wird bereits auf Fachniveau abgeschlossen. |
 | 6. | Lebens-, Sterbe- und Trauerbegleitung | 20 UE |
 | Dieses Modul wird bereits auf Fachniveau abgeschlossen. |
@@ -167,24 +167,24 @@ Die Rechtsträgerin oder der Rechtsträger der Ausbildungseinrichtung hat ein Ze
 (4) Die geprüften Personen haben das Recht, in ihr Prüfungsprotokoll Einsicht zu nehmen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40015391","since":"2013-12-24"} -->
+<!-- {"label":"§ 13","id":"LBG40028600","since":"2025-09-27","amended_by":"LGBl. Nr. 74/2025"} -->
 
 **§ 13**
 **Unterbrechung der Ausbildung**
 (1) Auszubildende können ihre Ausbildung bei Vorliegen besonders berücksichtigungswürdiger Umstände bis zu einem Jahr unterbrechen. Besonders berücksichtigungswürdige Umstände liegen vor:
-- 1. bei Bestehen eines Beschäftigungsverbotes aufgrund des Mutterschutzgesetzes 1979, BGBl. Nr. 221/1979, in der Fassung des Gesetzes BGBl. I Nr. 138/2013, und zwar auch dann, wenn die Auszubildenden nicht in einem Beschäftigungsverhältnis stehen;
+- 1. bei Bestehen eines Beschäftigungsverbotes aufgrund des Mutterschutzgesetzes 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024, und zwar auch dann, wenn die Auszubildenden nicht in einem Beschäftigungsverhältnis stehen;
 - 2. wenn österreichische Rechtsvorschriften einen Karenzurlaub vorsehen, und zwar auch dann, wenn die Auszubildenden nicht in einem Beschäftigungsverhältnis stehen;
-- 3. wenn der Präsenz- oder Ausbildungsdienst nach dem Wehrgesetz 2001, BGBl. I Nr. 146/2001, in der Fassung des Gesetzes BGBl. I Nr. 181/2013, oder der Zivildienst nach dem Zivildienstgesetz 1986, BGBl. Nr. 679/1986, in der Fassung des Gesetzes BGBl. I Nr. 163/2013, abgeleistet werden müssen;
+- 3. wenn der Präsenz- oder Ausbildungsdienst nach dem Wehrgesetz 2001 - WG 2001, BGBl. I Nr. 146/2001, in der Fassung des Gesetzes BGBl. I Nr. 50/2025, oder der Zivildienst nach dem Zivildienstgesetz 1986 - ZDG, BGBl. Nr. 679/1986, in der Fassung des Gesetzes BGBl. I Nr. 50/2025, abgeleistet werden müssen;
 - 4. bei schwerwiegenden gesundheitlichen, persönlichen oder familiären Gründen.
 (2) Über das Vorliegen eines besonders berücksichtigungswürdigen Umstandes entscheidet die Ausbildungsleiterin oder der Ausbildungsleiter. Vor der Entscheidung ist der oder dem Auszubildenden Gelegenheit zur Stellungnahme zu geben.
 (3) Die oder der Auszubildende ist nach Beendigung der Unterbrechung berechtigt, die Ausbildung zum ehestmöglichen Zeitpunkt fortzusetzen. Der Zeitpunkt der Fortsetzung ist von der Ausbildungsleiterin oder dem Ausbildungsleiter nach den bestehenden organisatorischen Möglichkeiten festzusetzen. Die Ausbildung ist in jenem Stand fortzusetzen, in dem sie unterbrochen wurde.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40015392","since":"2013-12-24"} -->
+<!-- {"label":"§ 14","id":"LBG40028601","since":"2025-09-27","amended_by":"LGBl. Nr. 74/2025"} -->
 
 **§ 14**
 **Anpassungslehrgang**
-(1) Teilnehmerinnen und Teilnehmer an Anpassungslehrgängen nach dem Burgenländischen Sozialbetreuungsberufegesetz - Bgld. SBBG, LGBl. Nr. 74/2007, in der Fassung des Gesetzes LGBl. Nr. 24/2011, sind zur Teilnahme am entsprechenden theoretischen Unterricht und an den notwendigen Praktika verpflichtet.
+(1) Teilnehmerinnen und Teilnehmer an Anpassungslehrgängen nach dem Burgenländischen Sozialbetreuungsberufegesetz - Bgld. SBBG, LGBl. Nr. 74/2007, in der Fassung des Gesetzes LGBl. Nr. 52/2025, sind zur Teilnahme am entsprechenden theoretischen Unterricht und an den notwendigen Praktika verpflichtet.
 (2) Sie dürfen im Rahmen ihrer Praktika nur zu Tätigkeiten herangezogen werden, die in unmittelbarem Zusammenhang mit den zu erwerbenden Fähigkeiten und Fertigkeiten stehen.
 (3) Die Leistungen der Teilnehmerinnen und Teilnehmer sind gemäß § 9 zu beurteilen.
 (4) Wird ein Anpassungslehrgang mit „nicht bestanden“ beurteilt, darf er höchstens einmal wiederholt werden. Nach erfolglosem Ausschöpfen der Wiederholungsmöglichkeit ist eine nochmalige Absolvierung des Anpassungslehrganges nicht zulässig.
@@ -205,15 +205,16 @@ Die Rechtsträgerin oder der Rechtsträger der Ausbildungseinrichtung hat ein Ze
 (8) Die Bestimmungen des § 12 über die Führung eines Protokolls gelten sinngemäß.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40015394","since":"2013-12-24"} -->
+<!-- {"label":"§ 16","id":"LBG40028602","since":"2025-09-27","amended_by":"LGBl. Nr. 74/2025"} -->
 
 **§ 16**
 **Fortbildung**
-Innerhalb von zwei Jahren nach Abschluss der Ausbildung oder des Anpassungslehrganges sind 32 Stunden Fortbildung zur Vertiefung der in der Ausbildung erworbenen Kenntnisse und Fähigkeiten zu absolvieren.
+Innerhalb von zwei Jahren nach Abschluss der Ausbildung oder des Anpassungslehrganges sind mindestens 32 Stunden Fortbildung zur Vertiefung der in der Ausbildung erworbenen Kenntnisse und Fähigkeiten zu absolvieren.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40015395","since":"2013-12-24"} -->
+<!-- {"label":"§ 17","id":"LBG40028603","since":"2025-09-27","amended_by":"LGBl. Nr. 74/2025"} -->
 
 **§ 17**
 **Inkrafttreten**
-Die Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(1) Die Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(2) § 2 Abs. 2, § 5 Abs. 1, 3 und 4, § 6 Z 4 und 5, § 13 Abs. 1, § 14 Abs. 1 sowie § 16 in der Fassung der Verordnung LGBl. Nr. 74/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
