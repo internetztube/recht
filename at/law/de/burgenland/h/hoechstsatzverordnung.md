@@ -13,13 +13,13 @@ language_status: "official"
 # Burgenländische Höchstsatzverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40027553","since":"2025-01-01","amended_by":"LGBl. Nr. 105/2024"} -->
+<!-- {"label":"§ 1","id":"LBG40028581","since":"2025-09-27","amended_by":"LGBl. Nr. 71/2025"} -->
 
 **§ 1**
 **Leistungen zur Sicherung des Lebensunterhalts und des Wohnbedarfs**
 (1) Der monatliche Höchstsatz für Leistungen der Sozialunterstützung beträgt
 - 1. für Alleinstehende und Alleinerziehende:
-    - pro Person 1.209,01 Euro
+    - pro Person 1.209,02 Euro
 - 2. für in Haushaltsgemeinschaft lebende volljährige Personen:
   - a) pro leistungsberechtigter Person 846,31 Euro
   - b) ab der dritten leistungsberechtigten volljährigen Person 544,06 Euro
@@ -44,10 +44,11 @@ Die Geldleistungen nach § 1 Abs. 1 gebühren zwölfmal pro Jahr, wobei alle Mon
 Der Höchstsatz nach § 1 Abs. 1 Z 1 erhöht sich mit dem gleichen Prozentsatz wie der Ausgleichszulagenrichtsatz nach § 293 Abs. 1 lit. a sublit. bb Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2024. Dadurch bedingt erhöhen sich die Höchstsätze nach § 1 Abs. 1 Z 2 bis 4.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40027554","since":"2025-01-01","amended_by":"LGBl. Nr. 105/2024"} -->
+<!-- {"label":"§ 4","id":"LBG40028582","since":"2025-09-27","amended_by":"LGBl. Nr. 71/2025"} -->
 
 **§ 4**
 **Inkrafttreten, Außerkrafttreten**
 (1) Diese Verordnung tritt rückwirkend mit 1. April 2024 in Kraft.
 (2) Gleichzeitig tritt die Burgenländische Mindeststandardverordnung - Bgld. MSV, LGBl. Nr. 80/2010, in der Fassung der Verordnung LGBl. Nr. 94/2023, außer Kraft.
 (3) § 1 in der Fassung der Verordnung LGBl. Nr. 105/2024 tritt mit 1. Jänner 2025 in Kraft.
+(4) § 1 in der Fassung der Verordnung LGBl. Nr. 71/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
