@@ -53,35 +53,35 @@ language_status: "official"
 Die theoretische und praktische Ausbildung hat darauf abzuzielen, Heimhelferinnen und Heimhelfer in die Lage zu versetzen, betreuungsbedürftigen Menschen bei der Haushaltsführung und den Aktivitäten des täglichen Lebens im Sinne einer Unterstützung von Eigenaktivitäten und der Hilfe zur Selbsthilfe beizustehen. Weiters sind die Heimhelferinnen oder Heimhelfer zu schulen, die Betreuung bei der Basisversorgung einschließlich der Einnahme und Anwendung von Arzneimitteln zu unterstützen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40012149","since":"2011-06-08"} -->
+<!-- {"label":"§ 5","id":"LBG40028583","since":"2025-09-27","amended_by":"LGBl. Nr. 72/2025"} -->
 
 **§ 5**
 **Stundenausmaß**
-(1) Die Ausbildung umfasst 200 Unterrichtseinheiten theoretische Ausbildung und 200 Stunden praktische Ausbildung. Das Ausbildungsmodul „Unterstützung bei der Basisversorgung“ nach der Gesundheits- und Krankenpflege-Basisversorgungs-Ausbildungsverordnung bildet einen integrierten Bestandteil der Ausbildung.
+(1) Die Ausbildung umfasst 200 Unterrichtseinheiten theoretische Ausbildung und 200 Stunden praktische Ausbildung. Das Ausbildungsmodul „Unterstützung bei der Basisversorgung“ nach der Gesundheits- und Krankenpflege-Basisversorgungs-Ausbildungsverordnung - GuK-BAV, BGBl. II Nr. 281/2006, in der Fassung der Verordnung BGBl. II Nr. 3/2025, bildet einen integrierten Bestandteil der Ausbildung.
 (2) Der Unterricht ist im jeweiligen Unterrichtsgegenstand von fachlich qualifizierten Lehrkräften (Ärztin oder Arzt, Psychologin oder Psychologe, Angehörige oder Angehöriger des gehobenen Dienstes für Gesundheits- und Krankenpflege, Diplom- oder Fachsozialbetreuerin oder Diplom- oder Fachsozialbetreuer, Heimhelferin oder Heimhelfer usw.) durchzuführen.
-(3) Für die Vermittlung des Ausbildungsmoduls „Unterstützung bei der Basisversorgung“ sind die in der Gesundheits- und Krankenpflege-Basisversorgung-Ausbildungsverordnung vorgesehenen Fach- und Lehrkräfte heranzuziehen.
+(3) Für die Vermittlung des Ausbildungsmoduls „Unterstützung bei der Basisversorgung“ sind die in der GuK-BAV vorgesehenen Fach- und Lehrkräfte heranzuziehen.
 (4) Eine Unterrichtseinheit (UE) im Rahmen der theoretischen Ausbildung umfasst 50 Minuten.
-(5) Die regelmäßige Teilnahme an der theoretischen und praktischen Ausbildung ist verpflichtend. Es dürfen nicht mehr Fehlzeiten als 10 vH der gesamten Ausbildungsdauer und nicht mehr als 20 vH in einem der Wissensgebiete gemäß § 6 vorliegen.
-(6) Die Ausbildung ist innerhalb eines Zeitraumes von 12 Monaten zu absolvieren.
+(5) Die regelmäßige Teilnahme an der theoretischen und praktischen Ausbildung ist verpflichtend. Es dürfen nicht mehr Fehlzeiten als 10% der gesamten Ausbildungsdauer und nicht mehr als 20% in einem der Wissensgebiete gemäß § 6 vorliegen.
+(6) Die Ausbildung ist innerhalb eines Zeitraumes von zwölf Monaten zu absolvieren.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40012150","since":"2011-06-08"} -->
+<!-- {"label":"§ 6","id":"LBG40028584","since":"2025-09-27","amended_by":"LGBl. Nr. 72/2025"} -->
 
 **§ 6**
 **Theoretische Ausbildung**
 (1) Die theoretische Ausbildung hat folgende Ausbildungsinhalte und folgende Unterrichtseinheiten aufzuweisen:
 | 1. | Dokumentation | 4 UE |
-| 2. | Ethik und Berufskunde | 8 UE |
-| 3. | Erste Hilfe | 20 UE |
+| 2. | Ethik und Berufskunde | 5 UE |
+| 3. | Erste Hilfe | 18 UE |
 | 4. | Grundzüge der angewandten Hygiene | 6 UE |
-| 5. | Grundpflege und Beobachtung (UBV) | 60 UE |
-| 6. | Grundzüge der Pharmakologie (UBV) | 20 UE |
+| 5. | Grundpflege und Beobachtung (UBV) | 73 UE |
+| 6. | Grundzüge der Pharmakologie (UBV) | 25 UE |
 | 7. | Grundzüge der angewandten Ernährungslehre und Diätkunde | 8 UE |
 | 8. | Grundzüge der Ergonomie und Mobilisation (UBV) | 20 UE |
-| 9. | Haushaltsführung | 12 UE |
-| 10. | Grundzüge der Gerontologie | 10 UE |
-| 11. | Grundzüge der Kommunikation und Konfliktbewältigung | 26 UE |
-| 12. | Grundzüge der sozialen Sicherheit | 6 UE |
+| 9. | Haushaltsführung | 8 UE |
+| 10. | Grundzüge der Gerontologie | 8 UE |
+| 11. | Grundzüge der Kommunikation und Konfliktbewältigung | 20 UE |
+| 12. | Grundzüge der sozialen Sicherheit | 5 UE |
 (2) In den einzelnen Unterrichtsgegenständen sind insbesondere folgende Lehrziele zu verfolgen:
 - 1. Dokumentation:
 Die Bedeutung einer prozessorientierten Arbeitsplanung kennen. Planungen im selbständigen Bereich der Heimhilfe durchführen können und die geplanten Maßnahmen umsetzen, dokumentieren und evaluieren können.
@@ -106,14 +106,14 @@ Die Zusammenhänge zwischen Individuum und Gesellschaft ausgehend vom persönlic
 - 11. Grundzüge der Kommunikation und Konfliktbewältigung:
 Gespräche erleben und erfahren und aus der Reflexion und persönlichen Erfahrung die Zusammenhänge von Kommunikation und Konflikt erkennen können, um Konfliktlösungen durch das Anwenden verschiedener Kommunikationsformen herbeiführen zu können.
 - 12. Grundzüge der sozialen Sicherheit:
-Die wichtigsten sozialrechtlichen Bestimmungen kennenlernen; berufsrelevante Grundlagen des Privatrechts und des öffentlichen Rechts kennen und deren Bedeutung für die eigene Berufspraxis verstehen sowie sozialhilferechtliche, schadenersatzrechtliche und sachwalterrechtliche Bestimmungen kennen und verstehen.
+Die wichtigsten sozialrechtlichen Bestimmungen kennenlernen; berufsrelevante Grundlagen des Privatrechts und des öffentlichen Rechts kennen und deren Bedeutung für die eigene Berufspraxis verstehen sowie sozialhilferechtliche, schadenersatzrechtliche und erwachsenenschutzrechtliche Bestimmungen kennen und verstehen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40012151","since":"2011-06-08"} -->
+<!-- {"label":"§ 7","id":"LBG40028585","since":"2025-09-27","amended_by":"LGBl. Nr. 72/2025"} -->
 
 **§ 7**
 **Praktische Ausbildung**
-(1) Die praktische Ausbildung umfasst 200 Stunden und hat die Praktikumsvorbereitung und Praktikumsreflexion zu beinhalten. Von den 200 Stunden sind 120 Stunden im ambulanten Bereich der Betreuung zu Hause und 80 Stunden in stationären oder teilstationären Einrichtungen gemäß §§ 35 und 36 Bgld. SHG 2000 zu absolvieren.
+(1) Die praktische Ausbildung umfasst 200 Stunden und hat die Praktikumsvorbereitung und Praktikumsreflexion zu beinhalten. Von den 200 Stunden sind 120 Stunden im ambulanten Bereich der Betreuung zu Hause und 80 Stunden in stationären oder teilstationären Einrichtungen gemäß § 4 Abs. 1 und 2 Burgenländisches Sozialhilfegesetz 2024 - Bgld. SHG 2024, LGBl. Nr. 30/2024, zu absolvieren.
 (2) Die Rechtsträgerin oder der Rechtsträger der Ausbildungseinrichtung hat dafür Sorge zu tragen, dass eine entsprechende Anzahl von Praktikumsplätzen zur Verfügung steht, sowie die praktische Ausbildung zu koordinieren und die Qualität des Praktikums sicherzustellen.
 (3) Die Ausbildungsteilnehmerinnen und Ausbildungsteilnehmer dürfen im Rahmen ihres Praktikums nur zu solchen Tätigkeiten herangezogen werden, die in unmittelbarem Zusammenhang mit dem zu erlernenden Beruf stehen und zur Erreichung der Ausbildungsziele erforderlich sind.
 (4) Jede Betreiberin oder jeder Betreiber einer Einrichtung, in der ein Praktikum absolviert wird, hat für jede Praktikantin oder jeden Praktikanten über die bei ihr oder ihm abgeleisteten Stunden eine schriftliche Bestätigung auszustellen. Diese hat insbesondere zu enthalten:
@@ -173,26 +173,27 @@ Die Rechtsträgerin oder der Rechtsträger der Ausbildungseinrichtung hat ein Ze
 (2) Das Protokoll ist von allen Mitgliedern der Prüfungskommission zu unterzeichnen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40012156","since":"2011-06-08"} -->
+<!-- {"label":"§ 12","id":"LBG40028586","since":"2025-09-27","amended_by":"LGBl. Nr. 72/2025"} -->
 
 **§ 12**
 **Anpassungslehrgang**
-(1) Teilnehmerinnen und Teilnehmer an Anpassungslehrgängen nach dem Bgld. SBBG sind zur Teilnahme am entsprechenden theoretischen Unterricht bzw. an den notwendigen Praktika verpflichtet.
+(1) Teilnehmerinnen und Teilnehmer an Anpassungslehrgängen nach dem Burgenländischen Sozialbetreuungsberufegesetz - Bgld. SBBG, LGBl. Nr. 74/2007, in der Fassung des Gesetzes LGBl. Nr. 52/2025, sind zur Teilnahme am entsprechenden theoretischen Unterricht bzw. an den notwendigen Praktika verpflichtet.
 (2) Sie dürfen im Rahmen ihrer Praktika nur zu Tätigkeiten herangezogen werden, die in unmittelbarem Zusammenhang mit den zu erwerbenden Fähigkeiten und Fertigkeiten stehen.
 (3) Die Leistungen der Teilnehmerinnen und Teilnehmer sind gemäß § 8 zu beurteilen.
 (4) Wird ein Anpassungslehrgang mit „nicht bestanden“ beurteilt, darf er höchstens einmal wiederholt werden. Nach erfolglosem Ausschöpfen der Wiederholungsmöglichkeit ist eine nochmalige Absolvierung des Anpassungslehrgangs nicht zulässig.
 (5) Über den erfolgreich absolvierten Anpassungslehrgang ist eine Bestätigung auszustellen, die die Beurteilung des Anpassungslehrgangs zu enthalten hat. Die Bestätigung ist von der Leitung der Heimhilfeausbildung zu unterzeichnen und mit dem Rundsiegel der Ausbildungseinrichtung zu versehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40012157","since":"2011-06-08"} -->
+<!-- {"label":"§ 13","id":"LBG40028587","since":"2025-09-27","amended_by":"LGBl. Nr. 72/2025"} -->
 
 **§ 13**
 **Fortbildung**
-Innerhalb von zwei Jahren nach Abschluss der Ausbildung oder des Anpassungslehrgangs sind 16 Stunden Fortbildung zur Vertiefung der in der Ausbildung erworbenen Kenntnisse und Fähigkeiten zu absolvieren.
+Innerhalb von zwei Jahren nach Abschluss der Ausbildung oder des Anpassungslehrgangs sind mindestens 16 Stunden Fortbildung zur Vertiefung der in der Ausbildung erworbenen Kenntnisse und Fähigkeiten zu absolvieren.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40012158","since":"2011-06-08"} -->
+<!-- {"label":"§ 14","id":"LBG40028588","since":"2025-09-27","amended_by":"LGBl. Nr. 72/2025"} -->
 
 **§ 14**
 **Inkrafttreten**
-Die Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(1) Die Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(2) § 5 Abs. 1, 3, 5 und 6, § 6 Abs. 1 und 2, § 7 Abs. 1, § 8 Abs. 5, § 12 Abs. 1 sowie § 13 in der Fassung der Verordnung LGBl. Nr. 72/2025 treten mit dem der Kundmachung folgenden Tag in Kraft. Ausbildungen, die bis einschließlich 3. Jänner 2025 begonnen wurden und zum Zeitpunkt des Inkrafttretens dieser Verordnung in der Fassung LGBl. Nr. 72/2025 noch nicht abgeschlossen sind, können nach den bis zu diesem Zeitpunkt geltenden Bestimmungen fortgesetzt und abgeschlossen werden.
