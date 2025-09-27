@@ -200,15 +200,15 @@ Jedem Mitglied der Landesregierung steht das Recht zu, nach Aussendung der Tages
 (2) Im Landesgesetzblatt zu verlautbarende Verordnungen und Kundmachungen der Landesregierung sind von dem nach der Referatseinteilung (§ 3) zuständigen Mitglied der Landesregierung zu unterfertigen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40027040","since":"2024-10-09"} -->
+<!-- {"label":"§ 17","id":"LBG40028579","since":"2025-09-27","amended_by":"LGBl. Nr. 70/2025"} -->
 
 **4. Abschnitt**
 **Pflichten und Rechte der Mitglieder der Landesregierung**
 **§ 17**
-**Amtsverschwiegenheit**
-(1) Die Sitzungen und damit zusammenhängende Beratungen der Landesregierung sind vertraulich. Die Mitglieder der Landesregierung sowie alle weiteren Anwesenden sind, soweit gesetzlich nichts anderes bestimmt ist, zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse einer Gebietskörperschaft oder der Parteien geboten erscheint (Amtsverschwiegenheit). Das Grundrecht auf Datenschutz ist einzuhalten. Die Amtsverschwiegenheit besteht für die Mitglieder der Landesregierung nicht gegenüber dem Landtag, wenn er derartige Auskünfte ausdrücklich verlangt (Art. 62 L-VG).
-(2) Die Pflicht zur Amtsverschwiegenheit besteht auch nach dem Ausscheiden aus der Landesregierung unverändert fort.
-(3) Zur Ermöglichung der Aussage als Zeuge vor einem Gericht oder einer Verwaltungsbehörde kann die Entbindung von der Amtsverschwiegenheit in den Angelegenheiten der mittelbaren Bundesverwaltung durch den Landeshauptmann und in den Angelegenheiten der Landesverwaltung durch Beschluss der Landesregierung verfügt werden.
+**Geheimhaltung**
+(1) Die Mitglieder der Landesregierung sowie alle weiteren Anwesenden unterliegen der Verpflichtung zur Geheimhaltung über alle ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen, soweit und solange deren Geheimhaltung zur Vorbereitung einer Entscheidung, zur Wahrung von Berufs-, Geschäfts- oder Betriebsgeheimnissen oder zur Wahrung überwiegender berechtigter Interessen eines anderen, insbesondere zur Wahrung des Rechts auf Schutz personenbezogener Daten, erforderlich ist.
+(2) Die Verpflichtung nach Abs. 1 besteht auch nach dem Ausscheiden aus der Landesregierung unverändert fort.
+(3) Zur Ermöglichung der Aussage als Zeuge vor einem Gericht oder einer Verwaltungsbehörde kann die Entbindung von der Verpflichtung zur Geheimhaltung in den Angelegenheiten der mittelbaren Bundesverwaltung durch den Landeshauptmann und in den Angelegenheiten der Landesverwaltung durch Beschluss der Landesregierung verfügt werden.
 
 ## § 18
 <!-- {"label":"§ 18","id":"LBG40027041","since":"2024-10-09"} -->
@@ -267,7 +267,7 @@ Die Landesregierung übt die Diensthoheit des Landes über die Bediensteten des 
 Die Abwicklung von Sitzungsangelegenheiten sowie sonstige Beurkundungs- und Unterschriftserfordernisse können nach Maßgabe der vorhandenen technischen Möglichkeiten im Rahmen der gesetzlichen Vorschriften in elektronischer Form erfolgen. In diesem Fall kann an die Stelle der Unterschrift ein Verfahren zum Nachweis der Identität des Genehmigenden und der Authentizität der Erledigung treten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40027047","since":"2024-10-09"} -->
+<!-- {"label":"§ 24","id":"LBG40028580","since":"2025-09-27","amended_by":"LGBl. Nr. 70/2025"} -->
 
 **8. Abschnitt**
 **Schlussbestimmungen**
@@ -275,3 +275,4 @@ Die Abwicklung von Sitzungsangelegenheiten sowie sonstige Beurkundungs- und Unte
 **Inkrafttreten, Außerkrafttreten**
 (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung, mit der die Geschäftsordnung der Burgenländischen Landesregierung erlassen wird (GeOL), LGBl. Nr. 35/2015, in der Fassung der Verordnung LGBl. Nr. 83/2023, außer Kraft.
+(3) Das Inhaltsverzeichnis und § 17 in der Fassung der Verordnung LGBl. Nr. 70/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
