@@ -171,7 +171,7 @@ Anm. 1: Art. 2 Z 4 der Novelle BGBl. I Nr. 98/2021 lautet: „In § 5 Abs. 2, 3 
 (3) Das Börseunternehmen hat entsprechend der Raschheit und Sicherheit und unter Bedachtnahme auf die internationale Entwicklung Regeln für die Abwicklung der Börsegeschäfte in Form der Allgemeinen Geschäftsbedingungen (§ 23) aufzustellen und Abwicklungsstellen einzurichten; bei allgemeinen Warenbörsen ist die Einrichtung von Abwicklungsstellen nicht verpflichtend. Das Börseunternehmen kann jedoch auch andere juristische Personen des Privatrechts zur Einrichtung von Abwicklungsstellen durch Vertrag verpflichten, wenn diese Gewähr für eine ordnungsmäßige Abwicklung der Börsegeschäfte bieten. Soweit Abwicklungsstellen für den börslichen Handel verpflichtet werden, sind diese berechtigt, in die in diesem Handel abgeschlossenen Börsegeschäfte einzutreten und die durch diesen Eintritt entstehenden Verpflichtungen, einschließlich der Lieferung und Abnahme von Wertpapieren, zu erfüllen; das Bankwesengesetz ist auf solche Abwicklungsstellen nicht anzuwenden, jedoch dürfen solche Abwicklungsstellen darüber hinaus keine Bankgeschäfte betreiben und nicht selbst am Börsehandel teilnehmen. Dasselbe gilt, soweit Abwicklungsstellen für den Handel eines von einem Börseunternehmen betriebenen MTF oder OTF verpflichtet werden, sowie für das Börseunternehmen, wenn es selbst eine Abwicklungsstelle einrichtet und als Abwicklungsstelle tätig ist. Die Abwicklungsstellen haben den Aufsichtsbehörden, dem Börseunternehmen und dem Börsekommissär alle für die Wahrnehmung ihrer Aufgaben erforderlichen Auskünfte über die Abwicklung und Erfüllung von Börsegeschäften zu erteilen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40263596","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 10","id":"NOR40270463","since":"2025-09-29","amended_by":"BGBl. I Nr. 48/2025"} -->
 
 **Belastbarkeit der Systeme und Notfallsicherungen**
 § 10. (1) Das Börseunternehmen hat seine operationale Resilienz entsprechend den in Kapitel II der Verordnung (EU) 2022/2554 festgelegten Anforderungen herzustellen und zu erhalten, um sicherzustellen, dass seine Handelssysteme belastbar sind und über ausreichende Kapazitäten für Spitzenvolumina an Aufträgen und Mitteilungen verfügen, in der Lage sind, unter extremen Stressbedingungen auf den Märkten einen ordnungsgemäßen Handel zu gewährleisten, vollständig geprüft sind, um zu gewährleisten, dass diese Bedingungen erfüllt sind, und wirksamen Vorkehrungen zur Fortführung der Geschäftstätigkeiten unterliegen, die IKT-Geschäftsfortführungsleitlinie und -pläne sowie IKT- Reaktions- und Wiederherstellungspläne gemäß Artikel 11 der Verordnung (EU) 2022/2554 einschließen, um im Fall von Störungen in seinen Handelssystemen die Kontinuität seines Geschäftsbetriebs zu gewährleisten.
@@ -183,7 +183,9 @@ Anm. 1: Art. 2 Z 4 der Novelle BGBl. I Nr. 98/2021 lautet: „In § 5 Abs. 2, 3 
 - 2. etwaige Anreize in Form von Rabatten oder sonstigem, die vom Börseunternehmen einem Börsemitglied dafür angeboten werden, dass es dem Markt regelmäßig und vorhersehbar Liquidität zuführt, und gegebenenfalls sonstige Rechte, die das Börsemitglied aufgrund seiner Teilnahme an dem in Abs. 2 Z 2 genannten System erwirbt.
 (4) Das Börseunternehmen hat zu überwachen und dafür zu sorgen, dass die Börsemitglieder den Anforderungen dieser rechtlich bindenden schriftlichen Vereinbarungen gemäß Abs. 2 Z 1 und Abs. 3 nachkommen. Das Börseunternehmen hat der FMA den Inhalt der rechtlich bindenden Vereinbarung mitzuteilen und auf Anfrage der FMA alle weiteren Informationen vorzulegen, die erforderlich sind, damit die FMA prüfen kann, ob das Börseunternehmen die Vorschriften dieses Absatzes einhält.
 (5) Das Börseunternehmen hat über wirksame Systeme, Verfahren und Vorkehrungen zu verfügen, um Aufträge abzulehnen, die die im Voraus festgelegten Grenzen für Volumina und Kurse überschreiten oder eindeutig irrtümlich zustande kamen.
-(6) Das Börseunternehmen muss in der Lage sein, den Handel vorübergehend einzustellen oder einzuschränken, wenn es kurzfristig zu einer erheblichen Preisbewegung bei einem Finanzinstrument auf diesem Markt oder einem benachbarten Markt kommt, und in Ausnahmefällen, jedes Geschäft zu stornieren, zu ändern oder zu berichtigen. Das Börseunternehmen hat sicherzustellen, dass die Parameter für die Einstellung des Handels so in geeigneter Weise austariert werden, dass der Liquidität bei den einzelnen Kategorien und Teilkategorien von Vermögenswerten, der Art des Marktmodells und der Art der Nutzer Rechnung getragen wird und die Möglichkeit besteht, wesentliche Störungen eines ordnungsgemäßen Handels zu unterbinden.
+(6) Das Börseunternehmen muss in der Lage sein, den Handel vorübergehend einzustellen oder einzuschränken, wenn eine Notfallsituation vorliegt oder es kurzfristig zu einer erheblichen Preisbewegung bei einem Finanzinstrument auf diesem Markt oder einem benachbarten Markt kommt, und in Ausnahmefällen, jedwedes Geschäft zu stornieren, zu ändern oder zu berichtigen. Das Börseunternehmen hat sicherzustellen, dass die Parameter für die Einstellung des Handels so in geeigneter Weise austariert werden, dass der Liquidität der einzelnen Kategorien und Teilkategorien von Vermögenswerten, der Art des Marktmodells und der Art der Nutzer Rechnung getragen wird und die Möglichkeit besteht, wesentliche Störungen eines ordnungsgemäßen Handels zu unterbinden.
+(6a) Das Börseunternehmen hat auf seiner Webseite Angaben zu den Umständen, die zur Einstellung oder Beschränkung des Handels führen, und die Grundsätze für die Festlegung der wichtigsten technischen Parameter, die dazu verwendet werden, zu veröffentlichen.
+(6b) Die FMA hat geeignete Maßnahmen, insbesondere durch die Ausübung ihrer Aufsichtsbefugnisse gemäß § 93 Abs. 2 Z 7 und 9 bis 12, zu ergreifen, um das normale Funktionieren der Märkte wiederherzustellen, wenn das Börseunternehmen den Handel gemäß Abs. 6 trotz erheblicher Kursbewegungen, die ein Finanzinstrument oder damit zusammenhängende Finanzinstrumente betreffen und zu marktstörenden Handelsbedingungen auf einem oder mehreren Märkten geführt haben, nicht einstellt oder beschränkt.
 (7) Das Börseunternehmen hat die Parameter für die Einstellung des Handels und wesentliche Änderungen an ihnen der FMA auf kohärente und vergleichbare Weise zu melden. Die FMA hat diese Meldung an ESMA weiterzuleiten. Bei Einstellung des Handels durch das Börseunternehmen, hat, sofern der Handel an dem durch das Börseunternehmen betriebenen geregelten Markt für die Liquidität in Bezug auf dieses Finanzinstrument maßgeblich ist, das Börseunternehmen über Systeme und Verfahren zu verfügen, die notwendig sind um sicherzustellen, dass es die FMA benachrichtigt, damit diese eine marktweite Reaktion koordinieren und entscheiden kann, ob es angemessen ist, den Handel an anderen Handelsplätzen, an denen das Finanzinstrument gehandelt wird, einzustellen, bis der Handel am Markt des Börseunternehmens wieder aufgenommen wird.
 (8) Das Börseunternehmen hat zu gewährleisten, dass seine Bestimmungen über Kollokationsdienste transparent, gerecht und nichtdiskriminierend sind.
 (9) Das Börseunternehmen hat der FMA auf Anfrage Daten in Bezug auf das Auftragsbuch zur Verfügung zu stellen und der FMA Zugang zum Auftragsbuch zu geben, so dass diese in der Lage ist, die Geschäfte zu überwachen.
@@ -219,18 +221,13 @@ Anm. 1: Art. 2 Z 4 der Novelle BGBl. I Nr. 98/2021 lautet: „In § 5 Abs. 2, 3 
 § 14. Das Börseunternehmen ist verpflichtet, Regelungen für die Tick-Größen bei Aktien, Aktienzertifikaten, börsengehandelten Fonds, Zertifikaten und anderen vergleichbaren Finanzinstrumenten sowie anderen Finanzinstrumenten zu erlassen. Das Börseunternehmen hat eine angemessene Größe der kleinstmöglichen Preisänderung bei den gehandelten Finanzinstrumenten festzulegen, um negative Auswirkungen auf die Marktintegrität und –liquidität zu verringern. Die Anwendung von Tick-Größen darf das Börseunternehmen nicht daran hindern, Aufträge mit großem Volumen beim Mittelwert zwischen den aktuellen Geld- und Briefkursen zusammenzuführen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40195537","since":"2018-01-03"} -->
+<!-- {"label":"§ 15","id":"NOR40270464","since":"2025-09-29","amended_by":"BGBl. I Nr. 48/2025"} -->
 
 § 15. (1) Die in § 14 genannten Systeme für die Tick-Größe haben folgende Voraussetzungen zu erfüllen:
 - 1. Sie müssen so austariert werden, dass sie das Liquiditätsprofil des Finanzinstruments auf verschiedenen Märkten widerspiegeln sowie den durchschnittlichen Geld-Brief-Spread, wobei berücksichtigt wird, dass es wünschenswert ist, angemessen stabile Preise zu ermöglichen, ohne die weitere Einengung der Spreads übermäßig zu beschränken,
 - 2. Sie müssen die Tick-Größe für jedes Finanzinstrument in geeigneter Weise anpassen.
+(1a) Das Börseunternehmen kann in Bezug auf Aktien mit einer internationalen Wertpapierkennnummer (ISIN), die außerhalb des EWR vergeben wurde, oder Aktien mit einer EWR-ISIN, die an einem Handelsplatz in einem Drittstaat in der Landeswährung oder in einer nicht dem EWR zuzuordnenden Währung gemäß Art. 23 Abs. 1 Buchstabe a der Verordnung (EU) Nr. 600/2014 gehandelt werden, für die der Handelsplatz, der in Bezug auf die Liquidität der wichtigste Markt ist, in einem Drittstaat liegt, die gleiche Tick-Größe vorsehen, die an diesem Handelsplatz gilt.
 (2) Bei der Festlegung der Mindestgröße ist insbesondere zu berücksichtigen, dass diese den Preisfindungsmechanismus und das Ziel eines angemessenen Order-Transaktions-Verhältnisses gemäß § 12 nicht beeinträchtigt.
-
-## § 16
-<!-- {"label":"§ 16","id":"NOR40195538","since":"2018-01-03"} -->
-
-**Synchronisierung von im Geschäftsverkehr verwendeten Uhren**
-§ 16. Das Börseunternehmen, alle Börsemitglieder und –besucher sind verpflichtet, die im Geschäftsverkehr verwendeten Uhren, die sie benutzen, um das Datum und die Uhrzeit von Ereignissen aufzuzeichnen, die gemeldet werden müssen, zu synchronisieren.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40270465","since":"2025-07-25","amended_by":"BGBl. I Nr. 48/2025"} -->
@@ -245,9 +242,9 @@ Anm. 1: Art. 2 Z 4 der Novelle BGBl. I Nr. 98/2021 lautet: „In § 5 Abs. 2, 3 
 (7) Abs. 1 bis 6 gelten ebenfalls, wenn die Aussetzung des Handels mit einem Finanzinstrument oder mit Derivaten gemäß § 1 Z 7 lit. d bis j WAG 2018, die mit diesem Finanzinstrument verbunden sind oder sich darauf beziehen, aufgehoben wird.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40244319","since":"2022-06-09","amended_by":"BGBl. I Nr. 69/2022"} -->
+<!-- {"label":"§ 18","id":"NOR40270466","since":"2025-09-29","amended_by":"BGBl. I Nr. 48/2025"} -->
 
-**Positionslimits und Positionsmanagementkontrollen bei Warenderivaten**
+**Positionslimits für Warenderivate und Positionsmanagementkontrollen bei Warenderivaten und Derivaten von Emissionszertifikaten**
 § 18. (1) Die FMA hat durch Verordnung in Übereinstimmung mit der von ESMA entwickelten Berechnungsmethodologie Positionslimits für die maximale Größe der Nettopositionen festzulegen, die eine Person gemäß § 1 Z 5 entweder jederzeit in Warenderivaten oder jederzeit in Derivaten auf landwirtschaftliche Erzeugnisse und kritischen oder signifikanten Derivaten, die an Handelsplätzen gehandelt werden, und in wirtschaftlich gleichwertigen OTCKontrakten halten darf. Warenderivate gelten als kritisch oder signifikant, wenn die Summe aller Nettopositionen der Halter von Endpositionen den Umfang ihrer offenen Positionen ausmacht und durchschnittlich mindestens 300 000 handelbare Einheiten in einem Zeitraum von einem Jahr beträgt. Die Positionslimits werden auf der Grundlage aller Positionen festgelegt, die von einer Person oder aggregiert auf Gruppenebene für diese Person gehalten werden, um
 - 1. Marktmissbrauch zu verhindern;
 - 2. zu geordneten Preisbildungs- und Abwicklungsbedingungen beizutragen; dies beinhaltet, marktverzerrende Positionen zu verhindern und insbesondere eine Konvergenz zwischen den Preisen von Derivaten im Monat der Lieferung und den Spotpreisen für die zugrundeliegende Ware sicherzustellen, ohne dass die Preisbildung am Markt für die zugrundeliegende Ware davon berührt wird.
@@ -260,13 +257,13 @@ Anm. 1: Art. 2 Z 4 der Novelle BGBl. I Nr. 98/2021 lautet: „In § 5 Abs. 2, 3 
 (3) Die FMA hat für kritische und signifikante Warenderivate und für Derivate auf landwirtschaftliche Erzeugnisse, die an Handelsplätzen gehandelt werden, Positionslimits festzulegen. Dabei hat die FMA die von ESMA entwickelte Berechnungsmethodologie anzuwenden. Die von der FMA festgelegten Positionslimits gelten auch für wirtschaftlich gleichwertige OTCKontrakte. Die FMA hat die Positionslimits im Falle erheblicher Änderungen am Markt, einschließlich der lieferbaren Menge oder der offenen Kontraktpositionen anhand der von ihr ermittelten lieferbaren Menge und offenen Kontraktpositionen zu überprüfen und die Positionslimits anhand der von ESMA entwickelten Methodologie neu zu berechnen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40244320","since":"2022-06-09","amended_by":"BGBl. I Nr. 69/2022"} -->
+<!-- {"label":"§ 19","id":"NOR40270467","since":"2025-09-29","amended_by":"BGBl. I Nr. 48/2025"} -->
 
 § 19. (1) Die FMA hat ESMA über die genauen Positionslimits, die sie anhand der von ESMA gemäß Art. 57 Abs. 3 der Richtlinie 2014/65/EU entwickelten Berechnungsmethodologie festzulegen beabsichtigt, zu konsultieren. Wurde ESMA konsultiert, hat die FMA die Positionslimits an die Stellungnahme von ESMA anzupassen oder jede wesentliche Abweichung davon ESMA gegenüber zu begründen und die Gründe für ihr Vorgehen zu veröffentlichen.
 (2) Werden Derivate auf landwirtschaftliche Erzeugnisse mit demselben Basiswert und denselben Eigenschaften an Handelsplätzen in mehreren Mitgliedstaaten in erheblichem Volumen oder werden kritische oder signifikante Derivate mit demselben Basiswert und denselben Eigenschaften an Handelsplätzen in mehreren Mitgliedstaaten gehandelt, ist die FMA die zentrale zuständige Behörde und hat das einheitliche Positionslimit festzulegen, wenn im Inland das größte Volumen dieser Derivate gehandelt wird. Das einheitliche Positionslimit hat für den gesamten Handel mit diesen Kontrakten zu gelten. Die FMA als zentrale zuständige Behörde hat im Hinblick auf das anzuwendende einheitliche Positionslimit und jede Überarbeitung dieses einheitlichen Positionslimits die zuständigen Behörden der anderen Handelsplätze, an denen diese Derivate auf landwirtschaftliche Erzeugnisse in erheblichen Volumina oder an denen diese kritischen oder signifikanten Derivate gehandelt werden, zu konsultieren. Bei Meinungsverschiedenheiten hat die FMA als zentrale zuständige Behörde ESMA, in Ausübung ihrer Befugnisse gemäß Art. 19 der Verordnung (EU) Nr. 1095/2010, zu kontaktieren, um diese beizulegen.
 (3) Die FMA hat mit den zuständigen Behörden der Handelsplätze, an denen Derivate gemäß Abs. 2 gehandelt werden und mit jenen, die für die Inhaber von Positionen in diesen Derivaten zuständig sind, zusammen zu arbeiten sowie einschlägige Daten auszutauschen, die für die Überwachung und Durchsetzung der einheitlichen Positionslimits erforderlich sind.
 (4) Werden im Inland erhebliche Volumina eines Derivates gemäß Abs. 2 gehandelt und wird die FMA von der zuständigen Behörde eines anderen Handelsplatzes als zentrale zuständige Behörde konsultiert, so hat die FMA im Falle einer Nichteinigung mit den zuständigen Behörden der anderen Handelsplätze der zentralen zuständigen Behörde zu begründen, warum aus ihrer Sicht die gemäß § 18 Abs. 1 festgelegten Voraussetzungen nicht erfüllt sind.
-(5) Wertpapierfirmen oder Marktbetreiber, die einen Handelsplatz betreiben, an dem Warenderivate gehandelt werden, haben Positionsmanagementkontrollen durchzuführen. Diese Kontrollen haben zumindest die Befugnis des Handelsplatzes zu umfassen,
+(5) Wertpapierfirmen oder Marktbetreiber, die einen Handelsplatz betreiben, an dem Warenderivate oder Derivate von Emissionszertifikaten gehandelt werden, haben Positionsmanagementkontrollen durchzuführen. Diese Kontrollen haben zumindest die Befugnis des Handelsplatzes zu umfassen,
 - 1. die offenen Kontraktpositionen jeder Person zu überwachen,
 - 2. von jeder Person Zugang zu Informationen, einschließlich aller einschlägigen Unterlagen, über Größe und Zweck einer eingegangenen Position oder offenen Forderung sowie Informationen über wirtschaftliche oder tatsächliche Eigentümer, etwaige Absprachen sowie über alle zugehörigen Vermögenswerte oder Verbindlichkeiten am Basismarkt zu erhalten, gegebenenfalls auch zu Positionen, die in Warenderivaten mit demselben Basiswert und denselben Eigenschaften an anderen Handelsplätzen und in wirtschaftlich gleichwertigen OTCKontrakten über Mitglieder und Teilnehmer gehalten werden,
 - 3. von jeder Person je nach Einzelfall die zeitweilige oder dauerhafte Auflösung oder Reduzierung einer Position zu verlangen und, falls der Betreffende dem nicht nachkommt, geeignete Maßnahmen zu ergreifen, um die Auflösung oder Reduzierung sicherzustellen, und
@@ -282,32 +279,38 @@ Anm. 1: Art. 2 Z 4 der Novelle BGBl. I Nr. 98/2021 lautet: „In § 5 Abs. 2, 3 
 - 2. Positionen, die von Personen unabhängig von deren Aufenthalt sowie ihrer Tätigkeit im Inland gehalten werden und die die Limits für Warenderivatkontrakte überschreiten, die von den zuständigen Behörden in anderen Mitgliedstaaten festgelegt wurden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40244321","since":"2022-06-09","amended_by":"BGBl. I Nr. 69/2022"} -->
+<!-- {"label":"§ 20","id":"NOR40270468","since":"2025-09-29","amended_by":"BGBl. I Nr. 48/2025"} -->
 
 **Nach Positionsinhaberkategorien aufgeschlüsselte Positionsmeldungen**
-§ 20. (1) Wertpapierfirmen oder Marktbetreiber, die Handelsplätze betreiben, an denen Warenderivate, Emissionszertifikate oder Derivate davon gehandelt werden, haben vorbehaltlich einer Verordnung gemäß Abs. 6
-- 1. einen wöchentlichen Bericht über die aggregierten Positionen, die von den unterschiedlichen Personenkategorien in den verschiedenen an ihrem Handelsplatz gehandelten Warenderivaten, Emissionszertifikaten oder Derivaten davon gehalten werden, zu veröffentlichen, der die Zahl der Kauf- und Verkaufspositionen nach diesen Kategorien, diesbezügliche Änderungen seit dem letzten Bericht, den Prozentsatz der gesamten offenen Kontraktpositionen jeder Kategorie sowie die Anzahl der Positionsinhaber in jeder Kategorie gemäß Abs. 4 enthält, und diesen Bericht der FMA und ESMA zu übermitteln, wenn sowohl die Zahl der Personen als auch ihre offenen Positionen Mindestschwellen überschreiten,
-- 2. der zuständigen Behörde eines Handelsplatzes in einem anderen Mitgliedstaat, an dem die Warenderivate oder Emissionszertifikate oder Derivate davon gehandet werden, oder
-- 3. der FMA mindestens einmal täglich eine vollständige Aufschlüsselung der Positionen aller Personen einschließlich der Börsemitglieder oder Börsebesucher und deren Kunden an diesem Handelsplatz zu übermitteln.
+§ 20. (1) Wertpapierfirmen oder Marktbetreiber, die Handelsplätze betreiben, an denen Warenderivate oder Derivate von Emissionszertifikaten gehandelt werden, haben vorbehaltlich einer Verordnung gemäß Abs. 6
+- 1. Folgendes zu veröffentlichen:
+  - a) im Fall von Handelsplätzen, an denen Optionen gehandelt werden, zwei wöchentliche Berichte, von denen einer Optionen ausklammert, mit den aggregierten Positionen, die von den unterschiedlichen Personenkategorien in den verschiedenen an ihrem Handelsplatz gehandelten Warenderivaten oder Derivaten von Emissionszertifikaten gehalten werden, und darin die Zahl der Kauf- und Verkaufspositionen nach diesen Kategorien, diesbezügliche Änderungen seit dem letzten Bericht, den Prozentsatz der gesamten offenen Kontraktpositionen für jede Kategorie sowie die Anzahl der Positionsinhaber in jeder Kategorie gemäß Abs. 4 oder
+  - b) für Handelsplätze, an denen keine Optionen gehandelt werden, einen wöchentlichen Bericht zu den in lit. a genannten Elementen, und
+- 2. mindestens einmal täglich eine vollständige Aufschlüsselung der Positionen aller Personen einschließlich der Börsemitglieder oder Börsebesucher und deren Kunden an diesem Handelsplatz
+  - a) der zuständigen Behörde eines Handelsplatzes in einem anderen Mitgliedstaat, an dem die Warenderivate oder Derivate von Emissionszertifikaten gehandelt werden, oder
+  - b) der FMA
+zu übermitteln.
 (1a) Die Positionsmeldepflichten in Abs. 1 gelten nicht für Wertpapiere im Sinne von § 1 Z 5 lit. c WAG 2018, die mit einer in § 1 Z 7 lit. j WAG 2018 genannten Ware oder einem dort aufgeführten Basiswert in Verbindung stehen.
-(2) Wertpapierfirmen, die außerhalb eines Handelsplatzes mit Warenderivaten, Emissionszertifikaten oder Derivaten davon handeln, haben vorbehaltlich einer Verordnung gemäß Abs. 6
-- 1. der FMA als zuständigen Behörde für die an einem inländischen Handelsplatz gehandelten Warenderivate oder Emissionszertifikate oder Derivate davon, oder
-- 2. der zentralen zuständigen Behörde, wenn die Warenderivate oder Emissionszertifikate oder Derivate davon an mehreren Handelsplätzen in mehr als einem Mitgliedstaat in erheblichen Volumina gehandelt werden,
-mindestens einmal täglich eine vollständige Aufschlüsselung ihrer Positionen in Warenderivaten oder Emissionszertifikaten oder Derivaten davon, die an einem Handelsplatz gehandelt werden, und in wirtschaftlich gleichwertigen OTC-Kontrakten sowie der Position ihrer Kunden und der Kunden dieser Kunden bis zum Endkunden gemäß Art. 26 der Verordnung (EU) Nr. 600/2014 und gemäß Art. 8 der Verordnung (EU) Nr. 1227/2011 zu übermitteln.
+(1b) Die Verpflichtung gemäß Abs. 1 Z 1 gilt nur, wenn sowohl die Zahl der Personen als auch ihre offenen Positionen Mindestschwellen überschreiten.
+(1c) Wertpapierfirmen oder Marktbetreiber, die einen Handelsplatz betreiben, an denen Warenderivate oder Derivate von Emissionszertifikaten gehandelt werden, haben die in Abs. 1 Z 1 genannten Berichte der FMA und ESMA zu übermitteln.
+(2) Wertpapierfirmen, die außerhalb eines Handelsplatzes mit Warenderivaten oder Derivaten von Emissionszertifikaten handeln, haben vorbehaltlich einer Verordnung gemäß Abs. 6
+- 1. der FMA als zuständiger Behörde für die an einem inländischen Handelsplatz gehandelten Warenderivate oder Derivate von Emissionszertifikaten oder
+- 2. der zentralen zuständigen Behörde, wenn die Warenderivate oder Derivate von Emissionszertifikaten an mehreren Handelsplätzen in mehr als einem Mitgliedstaat in erheblichen Volumina gehandelt werden,
+mindestens einmal täglich eine vollständige Aufschlüsselung ihrer Positionen in Warenderivaten oder Derivaten von Emissionszertifikaten, die an einem Handelsplatz gehandelt werden, und in wirtschaftlich gleichwertigen OTC-Kontrakten sowie der Position ihrer Kunden und der Kunden dieser Kunden bis zum Endkunden gemäß Art. 26 der Verordnung (EU) Nr. 600/2014 und gemäß Art. 8 der Verordnung (EU) Nr. 1227/2011 zu übermitteln.
 (3) Börsemitglieder oder Börsebesucher von geregelten Märkten und MTF sowie Kunden von OTF haben der Wertpapierfirma oder dem Marktbetreiber, die oder der den Handelsplatz betreibt, mindestens einmal täglich die Einzelheiten ihrer eigenen Positionen, die in an diesem Handelsplatz gehandelten Kontrakten gehalten werden, und der Positionen ihrer Kunden und der Kunden dieser Kunden bis zum Endkunden zu melden. Kunden und deren Kunden bis zum Endkunden haben den Meldepflichtigen im Wege der dargestellten Handels- und Meldekette die erforderlichen Informationen zur Verfügung zu stellen.
-(4) Inhaber einer Position in einem Warenderivat, einem Emissionszertifikat oder einem Derivat davon werden von der Wertpapierfirma oder dem Marktbetreiber, die oder der diesen Handelsplatz betreibt, je nach der Art ihrer Haupttätigkeit unter Berücksichtigung der geltenden Zulassungen einer der folgenden Kategorien zugeordnet:
+(4) Inhaber einer Position in einem Warenderivat oder einem Derivat von Emissionszertifikaten werden von der Wertpapierfirma oder dem Marktbetreiber, die oder der diesen Handelsplatz betreibt, je nach der Art ihrer Haupttätigkeit unter Berücksichtigung der geltenden Zulassungen einer der folgenden Kategorien zugeordnet:
 - 1. Wertpapierfirmen oder Kreditinstitute,
 - 2. Investmentfonds: ein Organismus für gemeinsame Anlagen in Wertpapieren (OGAW) im Sinne der Richtlinie 2009/65/EG oder ein Verwalter alternativer Investmentfonds im Sinne der Richtlinie 2011/61/EU,
 - 3. sonstige Finanzinstitute einschließlich Versicherungsunternehmen und Rückversicherungsunternehmen im Sinne der Richtlinie 2009/138/EG und Einrichtungen der betrieblichen Altersversorgung im Sinne der Richtlinie (EU) 2016/2341,
 - 4. Handelsunternehmen,
-- 5. Betreiber gemäß § 1 Z 21, mit der Verpflichtung zur Einhaltung der Anforderungen der Richtlinie 2003/87/EG, im Fall von Emissionszertifikaten oder Derivaten davon.
+- 5. Betreiber gemäß § 1 Z 21, mit der Verpflichtung zur Einhaltung der Anforderungen der Richtlinie 2003/87/EG, im Fall von Derivaten von Emissionszertifikaten.
 (5) Berichte gemäß Abs. 1 Z 1 haben die Anzahl der Kauf- und Verkaufspositionen nach Personenkategorien, diesbezügliche Änderungen seit dem letzten Bericht, den Prozentsatz der gesamten offenen Kontraktpositionen jeder Kategorie sowie die Anzahl der Personen in jeder Kategorie zu enthalten. Zudem unterscheiden die Berichte gemäß Abs. 1 und die in Abs. 2 genannten Aufschlüsselungen zwischen
 - 1. Positionen, die als solche Positionen identifiziert wurden, die objektiv messbar die unmittelbar mit einer Geschäftstätigkeit im Zusammenhang stehenden Risiken verringern, und
 - 2. anderen Positionen.
-(6) Die FMA kann durch Verordnung die ihr gegenüber bestehendenen Meldepflichten gemäß Abs. 1 und 2 für Positionen in bestimmten Warenderivaten, Emissionszertifikaten oder Derivaten davon aussetzen, wenn aufgrund des Emissionsvolumens ausgeschlossen ist, dass das Positionslimit überschritten wird.
+(6) Die FMA kann durch Verordnung die ihr gegenüber bestehenden Meldepflichten gemäß Abs. 1 und 2 für Positionen in bestimmten Warenderivaten oder Derivaten von Emissionszertifikaten aussetzen, wenn aufgrund des Emissionsvolumens ausgeschlossen ist, dass das Positionslimit überschritten wird.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40263598","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 21","id":"NOR40270469","since":"2025-09-29","amended_by":"BGBl. I Nr. 48/2025"} -->
 
 **2. Unterabschnitt**
 **Organisatorische Anforderungen**
@@ -320,7 +323,9 @@ mindestens einmal täglich eine vollständige Aufschlüsselung ihrer Positionen 
 - 5. wirksame Vorkehrungen zu treffen, die einen reibungslosen und rechtzeitigen Abschluss der innerhalb seiner Systeme ausgeführten Geschäfte gewährleisten;
 - 6. Maßnahmen zu treffen, um bei der Zulassung und fortlaufend über ausreichende Finanzmittel zu verfügen, um sein ordnungsgemäßes Funktionieren zu erleichtern, wobei der Art und dem Umfang dem an den geregelten Markt geschlossenen Geschäfte sowie dem Spektrum und der Höhe der Risiken, denen sie ausgesetzt sind, Rechnung zu tragen ist;
 - 7. Maßnahmen festzulegen, die eine regelmäßige Überprüfung der Einhaltung der Zulassungsanforderungen gemäß den §§ 39 bis 41 für die von ihnen zum Handel zugelassenen Finanzinstrumente ermöglichen;
-- 8. über eine interne Revision im Sinne des Art. 24 delegierten Verordnung (EU) 2017/565 zu verfügen.
+- 8. über eine interne Revision im Sinne des Art. 24 delegierten Verordnung (EU) 2017/565 zu verfügen;
+- 9. Vorkehrungen zu treffen, um sicherzustellen, dass es die in Art. 22b der Verordnung (EU) Nr. 600/2014 festgelegten Standards für die Datenqualität erfüllt;
+- 10. über mindestens drei aktive Mitglieder oder Nutzer zu verfügen, die die Möglichkeit haben, mit allen anderen zum Zwecke der Preisbildung in Verbindung zu treten.
 (2) Ein Marktbetreiber hat die Ausführung von Kundenaufträgen unter Einsatz des Eigenkapitals oder auf die Zusammenführung sich deckender Kundenaufträge zurückzugreifen zu unterlassen.
 (3) Die Börseunternehmen haben der FMA, jedoch bei allgemeinen Warenbörsen der Bundesministerin für Digitalisierung und Wirtschaftsstandort, unverzüglich jede Änderung in der Person eines Geschäftsleiters sowie jede sonstige Änderung der für die Konzessionserteilung gemäß § 4 maßgeblichen Umstände schriftlich anzuzeigen.
 
@@ -920,14 +925,8 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 (7) Die FMA hat jede Erteilung einer Konzession oder Bewilligung zum Betrieb eines MTF oder OTF an eine Wertpapierfirma oder einen Marktbetreiber ESMA mitzuteilen.
 (8) Bei der Entscheidung von Rechtsstreitigkeiten aus Geschäften, die über ein MTF abgeschlossen werden, ist der Einwand, dass dem Anspruch ein als Spiel oder Wette zu beurteilendes Differenzgeschäft zugrunde liegt, unstatthaft.
 
-## § 76
-<!-- {"label":"§ 76","id":"NOR40195598","since":"2018-01-03"} -->
-
-**Synchronisierung von im Geschäftsverkehr verwendeten Uhren**
-§ 76. Die Betreiber eines MTF und OTF sowie deren Handelsteilnehmer sind verpflichtet, die im Geschäftsverkehr verwendeten Uhren, die sie benutzen, um das Datum und die Uhrzeit von Ereignissen aufzuzeichnen, die gemeldet werden müssen, zu synchronisieren.
-
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40195599","since":"2018-01-03"} -->
+<!-- {"label":"§ 77","id":"NOR40270472","since":"2025-09-29","amended_by":"BGBl. I Nr. 48/2025"} -->
 
 **Besondere Anforderungen für MTF**
 § 77. (1) Die Betreiber eines MTF haben zusätzlich zur Einhaltung der Anforderungen der §§ 29 bis 34 sowie §§ 38 bis 44 WAG 2018 und des § 75 nichtdiskretionäre Regeln für die Ausführung der Aufträge im System festzulegen.
@@ -935,7 +934,7 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 - 1. angemessen für die Steuerung ihrer Risiken gerüstet zu sein, angemessene Vorkehrungen und Systeme zur Ermittlung aller für ihren Betrieb wesentlichen Risiken zu schaffen und wirksame Maßnahmen zur Begrenzung dieser Risiken zu treffen,
 - 2. über wirksame Vorkehrungen zu verfügen, die einen reibungslosen und rechtzeitigen Abschluss der innerhalb ihrer Systeme ausgeführten Geschäfte erleichtern, und
 - 3. bei der Zulassung und fortlaufend über ausreichende Finanzmittel zu verfügen, um das ordnungsgemäße Funktionieren des MTF zu erleichtern, wobei der Art und dem Umfang der an dem MTF abgeschlossenen Geschäfte sowie dem Spektrum und der Höhe der Risiken, denen sie ausgesetzt sind, Rechnung zu tragen ist.
-(3) Die §§ 47 bis 61, § 62 Abs. 1, 3 und 4, § 63 Abs. 1 bis 3, 5 und 6 sowie §§ 64 und 65 WAG 2018 gelten nicht für Geschäfte, die nach den für ein MTF geltenden Regeln zwischen dessen Börsemitgliedern oder Börsebesuchern oder zwischen dem MTF und seinen Börsemitgliedern oder Börsebesuchern in Bezug auf die Nutzung des MTF abgeschlossen werden. Die Börsemitglieder oder Börsebesucher des MTF haben allerdings den Verpflichtungen der §§ 47 bis 65 WAG 2018 in Bezug auf ihre Kunden nachzukommen, wenn sie im Namen ihrer Kunden deren Aufträge im Rahmen eines MTF ausführen.
+(3) Die §§ 47 bis 61, § 62 Abs. 1 und 3, § 63 Abs. 1 bis 3, 5 und 6 sowie §§ 64 und 65 WAG 2018 gelten nicht für Geschäfte, die nach den für ein MTF geltenden Regeln zwischen dessen Börsemitgliedern oder Börsebesuchern oder zwischen dem MTF und seinen Börsemitgliedern oder Börsebesuchern in Bezug auf die Nutzung des MTF abgeschlossen werden. Die Börsemitglieder oder Börsebesucher des MTF haben allerdings den Verpflichtungen der §§ 47 bis 65 WAG 2018 in Bezug auf ihre Kunden nachzukommen, wenn sie im Namen ihrer Kunden deren Aufträge im Rahmen eines MTF ausführen.
 (4) Die Betreiber eines MTF dürfen nicht Kundenaufträge unter Einsatz des Eigenkapitals ausführen oder auf die Zusammenführung sich deckender Kundenaufträge zurückgreifen.
 
 ## § 78
@@ -964,7 +963,7 @@ Bei dem System, bei dem gegenläufige Kundenaufträge eingehen, können die Betr
 (3) Die Betreiber eines OTF haben Vorkehrungen zu treffen, um sicherzustellen, dass die Definition der „Zusammenführung sich deckender Kundenaufträge“ in § 1 Z 23 erfüllt wird.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40270473","since":"2025-07-25","amended_by":"BGBl. I Nr. 48/2025"} -->
+<!-- {"label":"§ 80","id":"NOR40270494","since":"2025-09-29","amended_by":"BGBl. I Nr. 48/2025"} -->
 
 **2. Unterabschnitt**
 **Überwachung (MTF, OTF)**
@@ -1031,7 +1030,7 @@ zu erkennen;
 § 83. Kreditinstitute und im Rahmen der Dienstleistungsfreiheit gemäß § 17 oder über eine Zweigstelle gemäß § 19 im Inland tätige Wertpapierfirmen, die die Voraussetzungen eines systematischen Internalisierers im Sinne des § 1 Z 28 WAG 2018 erfüllen, haben diesen Umstand der FMA unverzüglich anzuzeigen. Die FMA hat die Information an die ESMA zu übermitteln.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40243386","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
+<!-- {"label":"§ 92","id":"NOR40270475","since":"2025-09-29","amended_by":"BGBl. I Nr. 48/2025"} -->
 
 **6. Abschnitt**
 **Aufsichtsbefugnisse**
@@ -1040,7 +1039,7 @@ zu erkennen;
 § 92. (1) Die Wertpapierbörsen und der dortige Handel sowie die von Börseunternehmen betriebenen MTF und OTF und der dortige Handel unterliegen der Aufsicht der FMA. Die FMA überwacht die Rechtmäßigkeit der Börseorganisation und der Beschlüsse der Organe des Börseunternehmens insbesondere im Wege des gemäß § 98 zu bestellenden Börsekommissärs. Die FMA beaufsichtigt die Betreiber von MTF und OTF sowie die von Börseunternehmen betriebenen Datenbereitstellungsdienste, die nach dem aufgrund von Art. 2 Abs. 3 der Verordnung (EU) Nr. 600/2014 erlassenen delegierten Rechtsakt der Aufsicht der FMA unterliegen. Die allgemeinen Warenbörsen und der dortige Handel unterliegen der Aufsicht der Bundesministerin für Digitalisierung und Wirtschaftsstandort. Die Aufsichtsbehörden haben die Einhaltung aller für Börsen geltenden Rechtsvorschriften zu überwachen. Dabei ist auf das volkswirtschaftliche Interesse an einem funktionsfähigen Börsewesen und auf die schutzwürdigen Interessen des anlagesuchenden Publikums Bedacht zu nehmen. Verletzt das Börseunternehmen Bestimmungen dieses Bundesgesetzes, einer auf Grund dieses Bundesgesetzes erlassenen Verordnung oder eines Bescheides, so haben die zuständigen Aufsichtsbehörden unbeschadet der bei Gefahr in Verzug gemäß § 93 Abs. 7 erforderlichen Maßnahmen dem Börseunternehmen unter Androhung einer Zwangsstrafe aufzutragen, den rechtmäßigen Zustand binnen jener Frist herzustellen, die im Hinblick auf die Umstände des Falles angemessen ist.
 (2) Die FMA hat unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben im Rahmen ihrer Aufsicht gemäß Abs. 1 die Einhaltung der Bestimmungen dieses Bundesgesetzes sowie einer aufgrund dieses Bundesgesetzes erlassenen Verordnung, der Verordnung (EU) Nr. 600/2014 und, soweit anwendbar, der Verordnung (EU) Nr. 575/2013, der Verordnung (EU) Nr. 1031/2010 sowie einer aufgrund einer dieser EU-Verordnungen oder der Richtlinie 2014/65/EU erlassenen delegierten Verordnung sowie eines für die Börseaufsicht relevanten technischen Standards im Sinne von Art. 10 bis 15 der Verordnung (EU) Nr. 1095/2010 zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktionierenden Börsewesen und auf die schutzwürdigen Interessen des anlagesuchenden Publikums Bedacht zu nehmen. Bei Vollziehung der genannten Bestimmungen hat die FMA der europäischen Konvergenz der Aufsichtsinstrumente und Aufsichtsverfahren Rechnung zu tragen. Zu diesem Zweck hat die FMA die Leitlinien, Empfehlungen und anderen von ESMA beschlossenen Maßnahmen anzuwenden. Die FMA kann von diesen Leitlinien und Empfehlungen abweichen, sofern dafür ein berechtigter Grund, insbesondere Widerspruch zu bundesgesetzlichen Vorschriften, vorliegt.
 (3) Die FMA hat ein Verzeichnis der inländischen geregelten Märkte zu führen und dieses der Europäischen Kommission, ESMA und den zuständigen Behörden der anderen Mitgliedstaaten zu übermitteln.
-(4) Die FMA kann als zuständige Behörde für den Titel II der Verordnung (EU) Nr. 600/2014 durch Verordnung Ausnahmen von der Vorhandelstransparenz gemäß Art. 4, 9 und Art. 18 Abs. 2 der Verordnung (EU) Nr. 600/2014 sowie Aufschub für die Nachhandelstransparenz gemäß Art. 7, 11, Art. 20 Abs. 2 und Art. 21 Abs. 4 der Verordnung (EU) Nr. 600/2014 gewähren.
+(4) Die FMA kann als zuständige Behörde für die Titel II und III der Verordnung (EU) Nr. 600/2014 durch Verordnung Ausnahmen von der Vorhandelstransparenz gemäß Art. 4 und 9 der Verordnung (EU) Nr. 600/2014 sowie Aufschub für die Nachhandelstransparenz gemäß Art. 7, Art. 11 Abs. 3, Art. 20 Abs. 2 und Art. 21 Abs. 4 und 4a der Verordnung (EU) Nr. 600/2014 gewähren.
 (5) Zur Aufsicht über jene Angelegenheiten der Wiener Börse, die keine sachliche Bindung an den Wertpapier- oder Warenhandel haben, ist die FMA im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort zuständig.
 
 ## § 93
@@ -1192,7 +1191,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 
 hat auf alle mit diesen Geschäften verbundenen Vergütungen, wie insbesondere Provisionen, keinen Anspruch. Die Rechtsunwirksamkeit der mit diesen Geschäften verbundenen Vereinbarungen zieht nicht die Rechtsunwirksamkeit des ganzen Geschäfts nach sich. Entgegenstehende Vereinbarungen sowie mit diesen Geschäften verbundene Bürgschaften und Garantien sind rechtsunwirksam.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40270478","since":"2025-07-25","amended_by":"BGBl. I Nr. 48/2025"} -->
+<!-- {"label":"§ 106","id":"NOR40270482","since":"2025-09-29","amended_by":"BGBl. I Nr. 48/2025"} -->
 
 § 106. (1) Wer
 - 1. in Bezug auf den Börsehandel gegen eine Überwachungspflicht gemäß § 7 Abs. 1 und 2 oder eine Mitteilungspflicht gemäß § 7 Abs. 4 Satz 1,
@@ -2361,7 +2360,7 @@ Die Informationen nach diesem Absatz haben auf den Websites der Stimmrechtsberat
 begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von bis zu 25 000 Euro zu bestrafen. Eine Bestrafung gemäß der Z 6 hat zu entfallen, sofern von der in § 185 Abs. 1 vorgesehenen Möglichkeit der öffentlichen Erklärung, warum die Entscheidung gefallen ist, eine oder mehrere Anforderungen gemäß den Z 1 oder 2 nicht zu erfüllen, Gebrauch gemacht wurde.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40270479","since":"2025-07-25","amended_by":"BGBl. I Nr. 48/2025"} -->
+<!-- {"label":"§ 190","id":"NOR40270483","since":"2025-09-29","amended_by":"BGBl. I Nr. 48/2025"} -->
 
 **6. Hauptstück**
 **Schlussbestimmungen**
@@ -2421,7 +2420,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 § 192. Das Börseunternehmen hat auf Antrag eines Emittenten mit Bescheid die Umreihung von Wertpapieren vom Amtlichen Handel an jener Wertpapierbörse, an der nach seiner Satzung bestimmte Wertpapiere nicht (mehr) gehandelt werden dürfen, in den Amtlichen Handel einer anderen inländischen Wertpapierbörse, an der ein weiterer Handel nach der Satzung des die andere Börse leitenden und verwaltenden Börseunternehmens zulässig ist, auszusprechen. Der Umreihungsbescheid löst für sich allein keine Prospekt- oder sonstigen Publizitätspflichten des Emittenten aus.
 
 ## § 192a
-<!-- {"label":"§ 192a","id":"NOR40263600","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 192a","id":"NOR40270480","since":"2025-09-29","amended_by":"BGBl. I Nr. 48/2025"} -->
 
 **Umsetzungshinweis**
 § 192a. (1) Mit dem Bundesgesetz BGBl. I Nr. 107/2017 wird die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 vom 31.03.2017 S. 500 umgesetzt.
@@ -2432,6 +2431,8 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 (6) Mit dem Bundesgesetz BGBl. I Nr. 69/2022 wird die Richtlinie (EU) 2021/338 zur Änderung der Richtlinie 2014/65/EU im Hinblick auf die Informationspflichten, die Produktüberwachung und die Positionslimits sowie der Richtlinien 2013/36/EU und (EU) 2019/878 im Hinblick auf ihre Anwendung auf Wertpapierfirmen, zur Förderung der wirtschaftlichen Erholung von der COVID19-Krise, ABl. L 68 vom 26.2.2021, S. 14 umgesetzt.
 (7) Das Bundesgesetz BGBl. I Nr. 69/2022 dient dem Wirksamwerden der Verordnung (EU) 2021/337 zur Änderung der Verordnung (EU) 2017/1129 im Hinblick auf den EUWiederaufbauprospekt und gezielte Anpassungen für Finanzintermediäre und der Richtlinie 2004/109/EG im Hinblick auf das einheitliche elektronische Berichtsformat für Jahresfinanzberichte zur Unterstützung der wirtschaftlichen Erholung von der COVID19-Krise; ABl. L 68 vom 26.2.2021, S. 1.
 (8) Das Bundesgesetz BGBl. I Nr. 112/2024 dient der Umsetzung der Richtlinie (EU) 2022/2556 zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU, 2013/36/EU, 2014/59/EU, 2014/65/EU, (EU) 2015/2366 und (EU) 2016/2341 hinsichtlich der digitalen operationalen Resilienz im Finanzsektor, ABl. Nr. L 333 vom 27.12.2022 S. 153.
+(Anm.: Abs. 9 wurde nicht vergeben)
+(10) Das Bundesgesetz BGBl. I Nr. 48/2025 dient der Umsetzung der Richtlinie (EU) 2024/790 zur Änderung der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente, ABl. Nr. L 2024/790 vom 08.03.2024 und dem Wirksamwerden der Verordnung (EU) 2024/791 zur Änderung der Verordnung (EU) Nr. 600/2014 in Bezug auf die Erhöhung der Datentransparenz, die Beseitigung von Hindernissen für die Entstehung konsolidierter Datenticker, die Optimierung der Handelspflichten und das Verbot der Annahme von Rückvergütungen für die Weiterleitung von Wertpapieraufträgen, ABl. Nr. L 2024/791 vom 08.03.2024.
 
 ## § 193
 <!-- {"label":"§ 193","id":"NOR40216692","since":"2019-06-10","amended_by":"BGBl. I Nr. 64/2019"} -->
