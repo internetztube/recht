@@ -734,7 +734,7 @@ sind die Sicherheitsbehörden ermächtigt, ihm mit Bescheid aufzuerlegen, zu ein
 § 52. Personenbezogene Daten dürfen von den Sicherheitsbehörden gemäß diesem Hauptstück nur verarbeitet werden, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben erforderlich ist. Ermächtigungen nach anderen Bundesgesetzen bleiben unberührt.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40271215","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 53","id":"NOR40271546","since":"2025-09-30","amended_by":"BGBl. I Nr. 54/2025"} -->
 
 **Zulässigkeit der Verarbeitung**
 § 53. (1) Die Sicherheitsbehörden dürfen personenbezogene Daten verarbeiten
@@ -759,7 +759,7 @@ sind die Sicherheitsbehörden ermächtigt, ihm mit Bescheid aufzuerlegen, zu ein
   - b) eines gefährlichen Angriffs (§ 16 Abs. 1 Z 1) oder
   - c) einer kriminellen Verbindung (§ 16 Abs. 1 Z 2) benötigen,
 - 4. über Namen, Anschrift und Nutzernummer eines bestimmten Anschlusses durch Bezugnahme auf ein von diesem Anschluss geführtes Gespräch durch Bezeichnung eines möglichst genauen Zeitraumes und der passiven Teilnehmernummer, wenn dies zur Erfüllung der ersten allgemeinen Hilfeleistungspflicht oder zur Abwehr gefährlicher Angriffe erforderlich ist.
-(3b) Ist auf Grund bestimmter Tatsachen anzunehmen, dass eine gegenwärtige Gefahr für das Leben, die Gesundheit oder die Freiheit eines Menschen besteht, sind die Sicherheitsbehörden zur Hilfeleistung oder Abwehr dieser Gefahr berechtigt, von Betreibern öffentlicher Telekommunikationsdienste Auskunft über Standortdaten und die internationale Mobilteilnehmerkennung (IMSI) der vom Gefährder oder von dem gefährdeten oder diesen begleitenden Menschen mitgeführten Endeinrichtung zu verlangen sowie technische Mittel zur Lokalisierung der Endeinrichtung einschließlich der Feststellung der dazugehörenden IMSI zum Einsatz zu bringen.
+(3b) Ist auf Grund bestimmter Tatsachen anzunehmen, dass eine gegenwärtige Gefahr für das Leben, die Gesundheit oder die Freiheit eines Menschen besteht, sind die Sicherheitsbehörden zur Hilfeleistung oder Abwehr dieser Gefahr berechtigt, von Betreibern öffentlicher Telekommunikationsdienste Auskunft über Standortdaten und die internationale Mobilteilnehmerkennung der vom Gefährder oder von dem gefährdeten oder diesen begleitenden Menschen mitgeführten Endeinrichtung zu verlangen sowie technische Mittel zur Lokalisierung der Endeinrichtung einschließlich der Feststellung der dazugehörenden internationalen Mobilteilnehmerkennung zum Einsatz zu bringen.
 (3c) In den Fällen der Abs. 3a und 3b trifft die Sicherheitsbehörde die Verantwortung für die rechtliche Zulässigkeit des Auskunftsbegehrens. Die ersuchte Stelle ist verpflichtet, die Auskünfte unverzüglich und im Fall des Abs. 3b gegen Ersatz der Kosten nach der Überwachungskostenverordnung – ÜKVO, BGBl. II Nr. 322/2004, zu erteilen. Im Falle des Abs. 3b hat die Sicherheitsbehörde dem Betreiber überdies unverzüglich, spätestens innerhalb von 24 Stunden eine schriftliche Dokumentation nachzureichen.
 (3d) Die Sicherheitsbehörden sind zur Vorbeugung und Abwehr gefährlicher Angriffe gegen die Umwelt berechtigt, von Behörden des Bundes, der Länder und Gemeinden Auskünfte über von diesen genehmigte Anlagen und Einrichtungen zu verlangen, bei denen wegen der Verwendung von Maschinen oder Geräten, der Lagerung, Verwendung oder Produktion von Stoffen, der Betriebsweise, der Ausstattung oder aus anderen Gründen besonders zu befürchten ist, dass im Falle einer Abweichung der Anlage oder Einrichtung von dem der Rechtsordnung entsprechenden Zustand eine Gefahr für das Leben, die Gesundheit mehrerer Menschen oder in großem Ausmaß eine Gefahr für Eigentum oder Umwelt entsteht. Die ersuchte Behörde ist verpflichtet, die Auskunft zu erteilen.
 (4) Abgesehen von den Fällen der Abs. 2 bis 3b und 3d sind die Sicherheitsbehörden für Zwecke des Abs. 1 berechtigt, personenbezogene Daten aus allen anderen verfügbaren Quellen durch Einsatz geeigneter Mittel, insbesondere durch Zugriff etwa auf im Internet öffentlich zugängliche Daten, zu verarbeiten.
@@ -1348,12 +1348,16 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2 500 Euro, im
 (3) (Verfassungsbestimmung) Eine Einschränkung seiner Befugnisse nach § 91c sowie seiner Rechte und Pflichten nach § 91d kann vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Mitglieder mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
 
 ## § 91b
-<!-- {"label":"§ 91b","id":"NOR40236094","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
+<!-- {"label":"§ 91b","id":"NOR40271547","since":"2025-09-30","amended_by":"BGBl. I Nr. 54/2025"} -->
 
 **Organisation**
 § 91b. (1) Der Rechtsschutzbeauftragte und seine Stellvertreter müssen besondere Kenntnisse und Erfahrungen auf dem Gebiet der Grund- und Freiheitsrechte aufweisen und mindestens fünf Jahre in einem Beruf tätig gewesen sein, in dem der Abschluss des Studiums der Rechtswissenschaften Berufsvoraussetzung ist. Richter und Staatsanwälte des Dienststandes, Rechtsanwälte, die in die Liste der Rechtsanwälte eingetragen sind, und andere Personen, die vom Amt eines Geschworenen oder Schöffen ausgeschlossen oder zu diesem nicht zu berufen sind (§§ 2 und 3 des Geschworenen- und Schöffengesetzes 1990) dürfen nicht bestellt werden.
+(1a) Der Rechtsschutzbeauftragte und seine Stellvertreter haben sich vor Beginn der Tätigkeit einer Vertrauenswürdigkeitsprüfung (§ 2a SNG) zu unterziehen, die alle fünf Jahre zu wiederholen ist. § 2a Abs. 8 zweiter und dritter Satz SNG gilt sinngemäß.
 (2) Die Bestellung des Rechtsschutzbeauftragten und seiner Stellvertreter erlischt bei Verzicht, im Todesfall oder mit Wirksamkeit der Neubestellung. Wenn ein Grund besteht, die volle Unbefangenheit des Rechtsschutzbeauftragten oder eines Stellvertreters in Zweifel zu ziehen, hat sich dieser des Einschreitens in der Sache zu enthalten.
-(3) Der Bundesminister für Inneres stellt dem Rechtsschutzbeauftragten und seinen Stellvertretern die zur Bewältigung der administrativen Tätigkeit notwendigen Personal- und Sacherfordernisse zur Verfügung, wobei diese den jeweiligen gesetzlichen Aufgaben adäquat anzupassen sind. Zur Gewährung der Unabhängigkeit sind dem Rechtsschutzbeauftragten Büroräumlichkeiten außerhalb des Raumverbundes der Generaldirektion für die öffentliche Sicherheit oder einer ihr nachgeordneten Sicherheitsbehörde zur Verfügung zu stellen. Dem Rechtsschutzbeauftragten und seinen Stellvertretern gebührt für die Erfüllung ihrer Aufgaben eine Entschädigung. Der Bundesminister für Inneres ist ermächtigt, mit Verordnung Pauschalsätze für die Bemessung dieser Entschädigung festzusetzen.
+(2a) Der Bundespräsident kann auf Vorschlag der Bundesregierung nach Anhörung des Rechtsschutzbeauftragten und seiner Stellvertreter den Rechtsschutzbeauftragten oder einen seiner Stellvertreter vorzeitig abberufen,
+- 1. wenn dieser mit seiner Funktion verbundene Pflichten grob verletzt hat oder dauernd vernachlässigt oder
+- 2. bei nachträglicher Unvereinbarkeit nach Abs. 1 oder 1a.
+(3) Der Bundesminister für Inneres stellt dem Rechtsschutzbeauftragten und seinen Stellvertretern die zur Bewältigung der administrativen Tätigkeit notwendigen Personal- und Sacherfordernisse sowie technischen Ressourcen zur Verfügung, wobei diese den jeweiligen gesetzlichen Aufgaben adäquat anzupassen sind; diese Personen haben sich vor Beginn der Tätigkeit einer Vertrauenswürdigkeitsprüfung (§ 2a SNG) zu unterziehen, die alle fünf Jahre zu wiederholen ist; § 2a Abs. 8 zweiter und dritter Satz SNG gilt sinngemäß. Zur Gewährung der Unabhängigkeit sind dem Rechtsschutzbeauftragten Büroräumlichkeiten außerhalb des Raumverbundes der Generaldirektion für die öffentliche Sicherheit oder einer ihr nachgeordneten Sicherheitsbehörde zur Verfügung zu stellen. Dem Rechtsschutzbeauftragten und seinen Stellvertretern gebührt für die Erfüllung ihrer Aufgaben eine Entschädigung. Der Bundesminister für Inneres ist ermächtigt, mit Verordnung Pauschalsätze für die Bemessung dieser Entschädigung festzusetzen.
 
 ## § 91c
 <!-- {"label":"§ 91c","id":"NOR40263027","since":"2024-07-23","amended_by":"BGBl. I Nr. 122/2024"} -->
@@ -1413,7 +1417,7 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 (3) Der Verpflichtete gemäß Abs. 2 hat die örtlich zuständige Sicherheitsbehörde zu informieren, sobald die Bildaufnahme an öffentlichen Orten dauerhaft beendet wird.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40271219","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 94","id":"NOR40271548","since":"2025-09-30","amended_by":"BGBl. I Nr. 54/2025"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1477,6 +1481,7 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 (55) § 36a Abs. 1a und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2022 treten mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft. Die Änderung des § 36a Abs. 2 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2022 treten mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft. § 94a in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2022 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (56) Das Inhaltsverzeichnis sowie § 13a Abs. 2a und 4, § 13b samt Überschrift, § 41 samt Überschrift, § 53 Abs. 3a und 3b, § 53a Abs. 5, § 54 Abs. 4b, § 57 Abs. 3, § 58e Abs. 2a, § 63 Abs. 3, § 75 Abs. 1, § 91c und § 92a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2024 treten mit Ablauf des Tages der Kundmachung in Kraft. Gleichzeitig tritt § 58 Abs. 3 außer Kraft.
 (57) § 53 Abs. 3, § 56 Abs. 1 Z 9, § 91a Abs. 1 und § 91d Abs. 1 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
+(58) § 53 Abs. 3b sowie § 91b Abs. 1a, 2a und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2025 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (___________
 Anm. 1: Als Zeitpunkt wurde der 7.3.2023 festgelegt, vgl. Durchführungsbeschluss (EU) 2023/201 der Europäischen Kommission.)
 
@@ -1493,7 +1498,7 @@ Anm. 1: Als Zeitpunkt wurde der 7.3.2023 festgelegt, vgl. Durchführungsbeschlus
 § 95. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40236096","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
+<!-- {"label":"§ 96","id":"NOR40271549","since":"2025-09-30","amended_by":"BGBl. I Nr. 54/2025"} -->
 
 **Übergangsbestimmungen**
 § 96. (1) Daten, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes aus früheren Ermittlungen bei den Sicherheitsbehörden aufbewahrt werden und die nach den Bestimmungen dieses Bundesgesetzes nicht hätten ermittelt werden dürfen, sind spätestens ein Jahr nach dem Inkrafttreten dieses Bundesgesetzes zu löschen.
@@ -1508,6 +1513,8 @@ Anm. 1: Als Zeitpunkt wurde der 7.3.2023 festgelegt, vgl. Durchführungsbeschlus
 (8) Daten, die auf Grundlage des § 53a Abs. 1 in der Fassung vor BGBl. I Nr. 5/2016 für den Personen- und Objektschutz bis zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 5/2016 verarbeitet wurden, dürfen auf Grundlage des § 53a Abs. 1a in der Fassung BGBl. I Nr. 5/2016 weiterverarbeitet sowie unter den Voraussetzungen des § 53a Abs. 5a in der Fassung BGBl. I Nr. 5/2016 auch im Informationsverbundsystem geführt werden.
 (9) § 91a Abs. 2 fünfter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2016 kommt bei Neu- oder Wiederbestellung eines Stellvertreters des Rechtsschutzbeauftragten nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 5/2016 zur Anwendung.
 (10) § 91a Abs. 2 dritter und vierter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2021 kommt bei Bestellungen des Rechtsschutzbeauftragten oder eines Stellvertreters nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 148/2021 zur Anwendung.
+(11) § 91b Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2025 kommt bei Bestellungen des Rechtsschutzbeauftragten oder eines Stellvertreters nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 54/2025 zur Anwendung.
+(12) § 91b Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2025 ist auf Personen, die im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 54/2025 bereits zur Bewältigung der administrativen Tätigkeit eingesetzt werden, mit der Maßgabe anzuwenden, dass die erstmalige Vertrauenswürdigkeitsprüfung innerhalb von sechs Monaten nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 54/2025 durchzuführen ist. § 2a Abs. 8 zweiter und dritter Satz SNG gelten sinngemäß.
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR40217795","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
