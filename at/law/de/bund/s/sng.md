@@ -40,10 +40,10 @@ language_status: "official"
 (9) Der Direktor sowie die Leiter der für Staatsschutz zuständigen Organisationseinheiten der Landespolizeidirektionen haben für ihren jeweiligen Zuständigkeitsbereich ein System zur Qualitätssicherung hinsichtlich der Bewertung wahrscheinlicher Gefährdungen sowie der damit verbundenen Maßnahmen einzurichten.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40236104","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
+<!-- {"label":"§ 2a","id":"NOR40271561","since":"2025-09-30","amended_by":"BGBl. I Nr. 54/2025"} -->
 
 **Vertrauenswürdigkeitsprüfung**
-§ 2a. (1) Vor Beginn der Tätigkeit muss sich jeder Bedienstete gemäß § 2 Abs. 7 sowie jeder sonstige Bedienstete des Bundesministeriums für Inneres, der mit dem Aufbau oder Betrieb der technischen Infrastruktur der Direktion betraut ist, einer Vertrauenswürdigkeitsprüfung für den Verfassungsschutz unterziehen (Vertrauenswürdigkeitsprüfung). Die Vertrauenswürdigkeitsprüfung ist die Abklärung der Vertrauenswürdigkeit eines Menschen anhand personenbezogener Daten, die Aufschluss darüber geben, ob Anhaltspunkte dafür bestehen, dass von dieser Person ein Risiko für den Verfassungsschutz ausgeht. Die Vertrauenswürdigkeitsprüfung umfasst die Verarbeitung und Überprüfung der in der Vertrauenswürdigkeitserklärung (Abs. 3) enthaltenen Informationen einschließlich einer mündlichen Erörterung mit dem Bediensteten.
+§ 2a. (1) Vor Beginn der Tätigkeit muss sich jeder Bedienstete gemäß § 2 Abs. 7 sowie jeder sonstige Bedienstete des Bundesministeriums für Inneres, der mit dem Aufbau oder Betrieb der technischen Infrastruktur der Direktion betraut ist, einer Vertrauenswürdigkeitsprüfung für den Verfassungsschutz unterziehen (Vertrauenswürdigkeitsprüfung). Die Vertrauenswürdigkeitsprüfung ist die Abklärung der Vertrauenswürdigkeit eines Menschen anhand personenbezogener Daten, die Aufschluss darüber geben, ob Anhaltspunkte dafür bestehen, dass von dieser Person ein Risiko für den Verfassungsschutz ausgeht. Die Vertrauenswürdigkeitsprüfung ist durch eine von den Aufgabenbereichen Staatsschutz und Nachrichtendienst organisatorisch getrennte Organisationseinheit der Direktion durchzuführen und umfasst die Verarbeitung und Überprüfung der in der Vertrauenswürdigkeitserklärung (Abs. 3) enthaltenen Informationen einschließlich einer mündlichen Erörterung mit dem Bediensteten.
 (2) Ein Mensch gilt jedenfalls als nicht vertrauenswürdig, wenn aus von ihm zu vertretenden Gründen die Feststellung des für die Vertrauenswürdigkeit maßgeblichen Sachverhalts nicht möglich war.
 (3) Die Vertrauenswürdigkeitsprüfung ist aufgrund einer Einwilligung sowie einer Erklärung des Bediensteten hinsichtlich seines Vorlebens und seiner gegenwärtigen Lebensumstände, einschließlich Informationen zu Eltern, Ehepartner, eingetragenem Partner, Lebenspartner sowie zu Personen über 18 Jahren, die mit dem Bediensteten in einem gemeinsamen Haushalt leben, durchzuführen (Vertrauenswürdigkeitserklärung). Darüber hinaus sind Name, Erreichbarkeitsdaten sowie Art der Beziehung zu zumindest drei Menschen anzugeben, die über Informationen verfügen, die eine Überprüfung der Angaben in der Vertrauenswürdigkeitserklärung ermöglichen, und bereit sind, darüber Auskunft zu erteilen (Referenzpersonen).
 (4) Der Bundesminister für Inneres hat die Themenbereiche, die Gegenstand der Vertrauenswürdigkeitsprüfung sind, und die in diesem Zusammenhang abzufragenden personenbezogenen Daten, die Aufschluss darüber geben, ob Anhaltspunkte dafür bestehen, dass von dem Bediensteten ein Risiko für den Verfassungsschutz ausgeht, mit Verordnung festzulegen. Dabei ist die Verhältnismäßigkeit zwischen den Interessen des Privat- und Familienlebens der Betroffenen gegenüber den zwingenden öffentlichen Interessen zu wahren. Die Verarbeitung von personenbezogenen Daten, aus denen religiöse oder weltanschauliche Überzeugungen hervorgehen, sowie von Gesundheitsdaten der Betroffenen darf nur vorgesehen werden, wenn dies für die Erreichung des Zwecks gemäß Abs. 1 unbedingt erforderlich ist. Die Verarbeitung anderer besonderer Kategorien personenbezogener Daten (§ 39 DSG) darf nicht vorgesehen werden.
@@ -86,7 +86,7 @@ language_status: "official"
 § 5. Soweit in diesem Bundesgesetz nicht Besonderes bestimmt ist, gilt das Sicherheitspolizeigesetz.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40266426","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
+<!-- {"label":"§ 6","id":"NOR40271562","since":"2025-09-30","amended_by":"BGBl. I Nr. 54/2025"} -->
 
 **2. Hauptstück**
 **Aufgaben auf dem Gebiet des Verfassungsschutzes**
@@ -96,10 +96,17 @@ language_status: "official"
 (3) Ein verfassungsgefährdender Angriff ist die Bedrohung von Rechtsgütern
 - 1. durch die rechtswidrige Verwirklichung des Tatbestandes einer nach §§ 278b bis 278g oder, soweit es der Verfügungsmacht einer terroristischen Vereinigung unterliegende Vermögensbestandteile betrifft, nach § 165 Abs. 3 StGB strafbaren Handlung;
 - 2. durch die rechtswidrige Verwirklichung des Tatbestandes einer nach §§ 274 Abs. 2 erster Fall, 279, 280, 283 Abs. 3 oder in § 278c StGB genannten strafbaren Handlung, sofern diese ideologisch oder religiös motiviert ist;
-- 3. durch die rechtswidrige Verwirklichung des Tatbestandes einer nach §§ 242, 246 oder 247a StGB, dem fünfzehnten Abschnitt des StGB oder nach dem VerbotsG strafbaren Handlung;
-- 4. durch die rechtswidrige und vorsätzliche Verwirklichung des Tatbestandes einer nach §§ 175, 177a, 177b StGB, §§ 79 bis 82 Außenwirtschaftsgesetz 2011 – AußWG 2011, BGBl. I Nr. 26/2011, § 7 Kriegsmaterialgesetz – KMG, BGBl. Nr. 540/1977, § 16 Sanktionengesetz 2024 – SanktG 2024, BGBl. I Nr. 5/2025, nach §§ 124, 316, 319 oder 320 StGB sowie nach dem sechzehnten Abschnitt des StGB strafbaren Handlung;
+- 3. durch die rechtswidrige Verwirklichung des Tatbestandes einer nach §§ 242, 246, 247a oder 247b StGB, dem fünfzehnten Abschnitt des StGB oder nach dem VerbotsG strafbaren Handlung;
+- 4. durch die rechtswidrige und vorsätzliche Verwirklichung des Tatbestandes einer nach §§ 175, 177a, 177b StGB, §§ 79 bis 82 Außenwirtschaftsgesetz 2011 – AußWG 2011, BGBl. I Nr. 26/2011, § 7 Kriegsmaterialgesetz – KMG, BGBl. Nr. 540/1977, § 16 Sanktionengesetz 2024 – SanktG 2024, BGBl. I Nr. 5/2025, nach § 50 Abs. 1a Waffengesetz – WaffG, BGBl. I Nr. 12/1997, nach § 25 Abs. 1 und 2 Investitionskontrollgesetz – InvKG, BGBl. I Nr. 87/2020, nach §§ 103, 124, 316, 319 oder 320 StGB sowie nach dem sechzehnten Abschnitt des StGB strafbaren Handlung;
 - 5. durch die rechtswidrige Verwirklichung des Tatbestandes einer nach §§ 118a, 119, 119a, 126a, 126b oder 126c StGB strafbaren Handlung gegen verfassungsmäßige Einrichtungen und ihre Handlungsfähigkeit (§ 22 Abs. 1 Z 2 SPG) sowie kritische Infrastrukturen (§ 22 Abs. 1 Z 6 SPG).
-(4) Ergibt sich im Rahmen der Wahrnehmung einer Aufgabe nach Abs. 1 oder 2 der Anfangsverdacht (§ 1 Abs. 3 StPO) hinsichtlich eines Vergehens, das kein verfassungsgefährdender Angriff gemäß Abs. 3 ist, kann die Berichterstattung nach § 100 StPO für jenen Zeitraum, für den die Ermächtigung für die Aufgabenerfüllung nach Abs. 1 oder 2 erteilt wurde, längstens jedoch für sechs Monate, aufgeschoben werden, wenn andernfalls die Erfüllung dieser Aufgabe gefährdet wäre. Die Gründe für den Aufschub sind zu dokumentieren.
+(4) Soweit ein überwiegendes Interesse an der Erfüllung der Aufgabe nach Abs. 1 oder 2 besteht, können die Organisationseinheiten gemäß § 1 Abs. 3
+- 1. nach Maßgabe des § 23 Abs. 2 Z 1 und 2 sowie Abs. 3 SPG davon Abstand nehmen, gefährlichen Angriffen (§ 16 Abs. 2 und 3 SPG) vorzubeugen oder ein Ende zu setzen, oder
+- 2. kriminalpolizeiliche Ermittlungen aufschieben, wenn mit dem Aufschub keine ernste Gefahr für Leben, Gesundheit, körperliche Unversehrtheit oder Freiheit Dritter verbunden ist.
+Die Gründe für den Aufschub oder die Abstandnahme sind zu dokumentieren. Im Fall der Z 2 ist der Staatsanwaltschaft unverzüglich gemäß § 100 StPO zu berichten.
+(5) Der Direktor kann die für den Aufgabenbereich Nachrichtendienst zuständige Organisationseinheit der Direktion zur Wahrnehmung einer Aufgabe nach Abs. 2 ermächtigen, wenn
+- 1. sich im Rahmen einer aufrechten erweiterten Gefahrenerforschung (Abs. 1) zugleich eine Aufgabe nach Abs. 2 stellt oder
+- 2. sich diese aufgrund von Informationen von Dienststellen inländischer Behörden, ausländischen Sicherheitsbehörden oder Sicherheitsorganisationen (§ 2 Abs. 2 und 3 PolKG), die einer Verarbeitungsbeschränkung im Sinne des § 9 PolKG unterliegen, ergibt
+und dies im Interesse einer raschen oder zweckmäßigen Aufgabenerfüllung liegt. Der Direktor hat den Leiter der Informationsschnittstelle gemäß § 2 Abs. 1 sowie den Rechtsschutzbeauftragten bei Beginn und Ende der Aufgabenwahrnehmung zu informieren.
 
 ## § 6a
 <!-- {"label":"§ 6a","id":"NOR40271220","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
@@ -141,18 +148,18 @@ language_status: "official"
 (3) Der Bescheid ist zu eigenen Handen zuzustellen. Soweit erforderlich, kann die Zustellung auch durch Organe des öffentlichen Sicherheitsdienstes erfolgen. Wer nicht durch Krankheit oder sonstige begründete Hindernisse vom Erscheinen abgehalten ist, hat der aufgetragenen Verpflichtung Folge zu leisten und kann zur Erfüllung der Meldeverpflichtung vorgeführt werden, wenn dies im Bescheid angedroht ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40236110","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
+<!-- {"label":"§ 9","id":"NOR40271563","since":"2025-09-30","amended_by":"BGBl. I Nr. 54/2025"} -->
 
 **3. Hauptstück**
 **Verarbeiten personenbezogener Daten auf dem Gebiet des Verfassungsschutzes**
 **Allgemeines**
-§ 9. (1) Die Organisationseinheiten gemäß § 1 Abs. 3 haben beim Verarbeiten (§ 36 Abs. 2 Z 2 des Datenschutzgesetzes – DSG, BGBl. I Nr. 165/1999) personenbezogener Daten die Verhältnismäßigkeit (§ 29 SPG) zu beachten. Die Verarbeitung besonderer Kategorien personenbezogener Daten im Sinne des § 39 DSG ist zulässig, soweit dies zur Erfüllung der Aufgaben unbedingt erforderlich ist; dabei sind angemessene Vorkehrungen zur Wahrung der Geheimhaltungsinteressen der Betroffenen zu treffen. Bei Ermittlungen von personenbezogenen Daten nach diesem Bundesgesetz ist ein Eingriff in das von § 157 Abs. 1 Z 2 bis 4 Strafprozessordnung – StPO, BGBl. Nr. 631/1975, geschützte Recht nicht zulässig. § 157 Abs. 2 StPO gilt sinngemäß.
+§ 9. (1) Die Organisationseinheiten gemäß § 1 Abs. 3 haben beim Verarbeiten (§ 36 Abs. 2 Z 2 des Datenschutzgesetzes – DSG, BGBl. I Nr. 165/1999) personenbezogener Daten die Verhältnismäßigkeit (§ 29 SPG) zu beachten. Die Verarbeitung besonderer Kategorien personenbezogener Daten im Sinne des § 39 DSG ist zulässig, soweit dies zur Erfüllung der Aufgaben unbedingt erforderlich ist; dabei sind angemessene Vorkehrungen zur Wahrung der Geheimhaltungsinteressen der Betroffenen zu treffen. Bei Ermittlungen von personenbezogenen Daten nach diesem Bundesgesetz ist ein Eingriff in das Verbot gemäß § 155 Abs. 1 Z 1 sowie das von § 157 Abs. 1 Z 2 bis 4 Strafprozessordnung – StPO, BGBl. Nr. 631/1975, geschützte Recht nicht zulässig. § 157 Abs. 2 StPO gilt sinngemäß.
 (2) Personenbezogene Daten dürfen von den Organisationseinheiten gemäß § 1 Abs. 3 gemäß diesem Hauptstück nur verarbeitet werden, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben erforderlich ist. Ermächtigungen nach anderen Bundesgesetzen, insbesondere die Bestimmungen des PolKG und des EUPolizeikooperationsgesetzes – EUPolKG, BGBl. I Nr. 132/2009, bleiben unberührt.
 (3) Protokollaufzeichnungen sind drei Jahre aufzubewahren und danach zu löschen.
 (4) Die Unterrichtungspflicht des § 45 Abs. 4 DSG gilt nicht, wenn die Erteilung dieser Information einem der in § 43 Abs. 4 DSG genannten Zwecke zuwiderliefe.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40271221","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 10","id":"NOR40271564","since":"2025-09-30","amended_by":"BGBl. I Nr. 54/2025"} -->
 
 **Ermittlungsdienst für Zwecke des Verfassungsschutzes**
 § 10. (1) Die Organisationseinheiten gemäß § 1 Abs. 3 dürfen personenbezogene Daten verarbeiten für
@@ -163,11 +170,11 @@ language_status: "official"
 - 5. die Gewinnung und Analyse von Informationen (§ 8).
 (2) Die Organisationseinheiten gemäß § 1 Abs. 3 dürfen Daten, die sie in Vollziehung von Bundes- oder Landesgesetzen rechtmäßig verarbeitet haben, für die Zwecke des Abs. 1 verarbeiten. Ein automationsunterstützter Datenabgleich im Sinne des § 141 StPO ist davon nicht umfasst. Bestehende Übermittlungsverbote bleiben unberührt.
 (3) Die Organisationseinheiten gemäß § 1 Abs. 3 sind berechtigt, von den Dienststellen der Gebietskörperschaften, den anderen Körperschaften des öffentlichen Rechtes und den von diesen betriebenen Anstalten Auskünfte zu verlangen, die sie zur Erfüllung ihrer Aufgaben nach Abs. 1 Z 1, 2, 3 und 5 benötigen. Eine Verweigerung der Auskunft ist nur zulässig, soweit andere öffentliche Interessen überwiegen oder eine über die in § 46 Abs. 1 BDG 1979 genannten Gründe hinausgehende sonstige gesetzliche Pflicht zur Geheimhaltung besteht.
-(4) Die Organisationseinheiten gemäß § 1 Abs. 3 sind im Einzelfall ermächtigt, für die Erfüllung ihrer Aufgaben nach Abs. 1 Z 1 und 2 personenbezogene Bilddaten zu verarbeiten, die Rechtsträger des öffentlichen oder privaten Bereichs mittels Einsatz von Bild- und Tonaufzeichnungsgeräten rechtmäßig ermittelt und den Sicherheitsbehörden übermittelt haben, wenn ansonsten die Aufgabenerfüllung gefährdet oder erheblich erschwert wäre. Dabei ist besonders darauf zu achten, dass Eingriffe in die Privatsphäre der Betroffenen die Verhältnismäßigkeit (§ 29 SPG) zum Anlass wahren. Nicht zulässig ist die Verarbeitung von personenbezogenen Bilddaten über nichtöffentliches Verhalten.
+(4) Die Organisationseinheiten gemäß § 1 Abs. 3 sind im Einzelfall ermächtigt, für die Erfüllung ihrer Aufgaben nach Abs. 1 Z 1 und 2 personenbezogene Bild- und Tondaten zu verarbeiten, die Rechtsträger des öffentlichen oder privaten Bereichs mittels Einsatz von Bild- und Tonaufzeichnungsgeräten rechtmäßig ermittelt und den Sicherheitsbehörden übermittelt haben, wenn ansonsten die Aufgabenerfüllung gefährdet oder erheblich erschwert wäre. Dabei ist besonders darauf zu achten, dass Eingriffe in die Privatsphäre der Betroffenen die Verhältnismäßigkeit (§ 29 SPG) zum Anlass wahren. Nicht zulässig ist die Verarbeitung von personenbezogenen Bilddaten über nichtöffentliches Verhalten.
 (5) Abgesehen von den Fällen der Abs. 2 bis 4 sowie den Ermittlungen nach § 11 sind die Organisationseinheiten gemäß § 1 Abs. 3 für Zwecke des Abs. 1 berechtigt, personenbezogene Daten aus allen anderen verfügbaren Quellen durch Einsatz geeigneter Mittel, insbesondere durch Zugriff etwa auf im Internet öffentlich zugängliche Daten, zu ermitteln und weiterzuverarbeiten. Abs. 2 zweiter Satz gilt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40238326","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
+<!-- {"label":"§ 11","id":"NOR40271574","since":"2025-09-30"} -->
 
 **Besondere Bestimmungen für die Ermittlungen**
 § 11. (1) Zur erweiterten Gefahrenerforschung (§ 6 Abs. 1) und zum vorbeugenden Schutz vor verfassungsgefährdenden Angriffen (§ 6 Abs. 2) ist die Ermittlung personenbezogener Daten nach Maßgabe des § 9 und unter den Voraussetzungen des § 14 zulässig durch
@@ -175,9 +182,11 @@ language_status: "official"
 - 2. verdeckte Ermittlung (§ 54 Abs. 3 und 3a SPG), wenn die Erfüllung der Aufgabe durch Einsatz anderer Ermittlungsmaßnahmen aussichtslos wäre;
 - 3. Einsatz von Bild- und Tonaufzeichnungsgeräten (§ 54 Abs. 4 SPG); dieser darf verdeckt erfolgen, wenn die Erfüllung der Aufgabe ansonsten aussichtslos wäre;
 - 4. Einsatz von Kennzeichenerkennungsgeräten (§ 54 Abs. 4b SPG) zum automatisierten Abgleich mit KFZ-Kennzeichen, die nach § 12 Abs. 1 verarbeitet werden;
-- 5. Einholen von Auskünften nach §§ 53 Abs. 3a Z 1 bis 3 und 53 Abs. 3b SPG zu einer Gruppierung nach § 6 Abs. 1 oder einem Betroffenen nach § 6 Abs. 2 sowie zu deren jeweiligen Kontakt- oder Begleitpersonen (§ 12 Abs. 1 Z 4) von Betreibern öffentlicher Telekommunikationsdienste (§ 160 Abs. 3 Z 1 Telekommunikationsgesetz 2021 – TKG 2021, BGBl. I Nr. 190/2021) und sonstigen Diensteanbietern (§ 3 Z 2 E-Commerce-Gesetz – ECG, BGBl. I Nr. 152/2001) sowie Einsatz technischer Mittel zur Lokalisierung von von diesen mitgeführten Endeinrichtungen, wenn die Erfüllung der Aufgabe durch Einsatz anderer Ermittlungsmaßnahmen aussichtslos wäre;
+- 5. Einholen von Auskünften nach §§ 53 Abs. 3a Z 1 bis 3 und 53 Abs. 3b SPG zu einer Gruppierung nach § 6 Abs. 1 oder einem Betroffenen nach § 6 Abs. 2 sowie zu deren jeweiligen Kontakt- oder Begleitpersonen (§ 12 Abs. 1 Z 4) von Betreibern öffentlicher Telekommunikationsdienste (§ 160 Abs. 3 Z 1 Telekommunikationsgesetz 2021 – TKG 2021, BGBl. I Nr. 190/2021) und sonstigen Diensteanbietern (§ 3 Z 2 E-Commerce-Gesetz – ECG, BGBl. I Nr. 152/2001) sowie Einsatz technischer Mittel zur Lokalisierung von von diesen mitgeführten Endeinrichtungen einschließlich der Feststellung der dazugehörenden internationalen Mobilteilnehmerkennung, wenn die Erfüllung der Aufgabe durch Einsatz anderer Ermittlungsmaßnahmen aussichtslos wäre;
 - 6. Einholen von Auskünften zu Kontaktdaten, Nummer und Art des Reisedokuments sowie Zahlungsinformationen eines Betroffenen nach § 6 Abs. 2, Datum der Buchung, Reiseverlauf, Reisestatus, Flugscheindaten, Zahl und Namen von Mitreisenden im Rahmen von Buchungen von Dienstleistungsunternehmen im Sektor der Personenbeförderung zu einer von ihnen erbrachten Leistung;
-- 7. Einholen von Auskünften über Verkehrsdaten (§ 160 Abs. 3 Z 6 TKG 2021), Zugangsdaten (§ 160 Abs. 3 Z 7 TKG 2021) und Standortdaten (§ 160 Abs. 3 Z 9 TKG 2021), die nicht einer Auskunft nach Abs. 1 Z 5 unterliegen, zu einer Gruppierung nach § 6 Abs. 1 oder einem Betroffenen nach § 6 Abs. 2 von Betreibern öffentlicher Telekommunikationsdienste (§ 160 Abs. 3 Z 1 TKG 2021) und sonstigen Diensteanbietern (§ 3 Z 2 ECG), wenn dies zur Vorbeugung eines verfassungsgefährdenden Angriffs, dessen Verwirklichung mit beträchtlicher Strafe (§ 17 SPG) bedroht ist, erforderlich erscheint und die Erfüllung der Aufgabe durch Einsatz anderer Ermittlungsmaßnahmen aussichtslos wäre. Eine Ermächtigung darf nur für jenen künftigen oder auch vergangenen Zeitraum erteilt werden, der zur Erreichung des Zwecks voraussichtlich erforderlich ist.
+- 7. Einholen von Auskünften über Verkehrsdaten (§ 160 Abs. 3 Z 6 TKG 2021), Zugangsdaten (§ 160 Abs. 3 Z 7 TKG 2021) und Standortdaten (§ 160 Abs. 3 Z 9 TKG 2021), die nicht einer Auskunft nach Abs. 1 Z 5 unterliegen, zu einer Gruppierung nach § 6 Abs. 1 oder einem Betroffenen nach § 6 Abs. 2 von Betreibern öffentlicher Telekommunikationsdienste (§ 160 Abs. 3 Z 1 TKG 2021) und sonstigen Diensteanbietern (§ 3 Z 2 ECG) sowie Einsatz technischer Mittel zur Erfassung von solchen Daten, wenn dies zur Vorbeugung eines verfassungsgefährdenden Angriffs, dessen Verwirklichung mit beträchtlicher Strafe (§ 17 SPG) bedroht ist, erforderlich erscheint und die Erfüllung der Aufgabe durch Einsatz anderer Ermittlungsmaßnahmen aussichtslos wäre.
+(Anm.: Z 8 tritt mit 1.10.2025 in Kraft)
+- 9. Überwachung von Nachrichten und Informationen (Z 8), die verschlüsselt gesendet, übermittelt oder empfangen werden, durch Einbringen eines Programms in ein Computersystem (§ 74 Abs. 1 Z 8 StGB) eines Betroffenen nach § 6 Abs. 2 unter Einsatz technischer Mittel und unter den Voraussetzungen der Z 8, wenn die Erfüllung der Aufgabe durch Einsatz anderer Ermittlungsmaßnahmen mit Ausnahme von Z 8 ansonsten aussichtslos wäre.
 Die Ermittlung ist zu beenden, sobald ihre Voraussetzungen wegfallen.
 (1a) In der für den Aufgabenbereich Nachrichtendienst zuständigen Organisationseinheit der Direktion können Ermittlungen gemäß Abs. 1 durch geeignete und besonders geschulte Bedienstete wahrgenommen werden.
 (2) In den Fällen des Abs. 1 Z 5 bis 7 ist die ersuchte Stelle verpflichtet, die Auskünfte zu erteilen. Der Ersatz von Kosten in den Fällen des Abs. 1 Z 5 hinsichtlich § 53 Abs. 3b SPG und des Abs. 1 Z 7 richtet sich nach der Überwachungskostenverordnung – ÜKVO, BGBl. II Nr. 322/2004.
@@ -237,13 +246,13 @@ __________________
 (Anm. 1: Art. 88 Z 12, BGBl. I Nr. 32/2018, lautet: „In § 13 Abs. 1 wird ... und im letzten Satz das Wort „Weiterverarbeitung“ durch das Wort „Verarbeitung“ ersetzt.“. Richtig wäre: „... und im vorletzten Satz ...“.)
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40236115","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
+<!-- {"label":"§ 14","id":"NOR40271575","since":"2025-09-30","amended_by":"BGBl. I Nr. 54/2025"} -->
 
 **4. Hauptstück**
 **Rechtsschutz auf dem Gebiet des Verfassungsschutzes**
 **Rechtsschutzbeauftragter**
 § 14. (1) Dem Rechtsschutzbeauftragten (§ 91a SPG) obliegt der besondere Rechtsschutz bei den Aufgaben nach § 6 Abs. 1 und 2 sowie die Kontrolle der Datenverarbeitungen nach § 12 Abs. 6.
-(2) Die Organisationseinheiten gemäß § 1 Abs. 3, denen sich eine Aufgabe gemäß § 6 Abs. 1 oder 2 stellt, haben vor der Durchführung der Aufgabe die Ermächtigung des Rechtsschutzbeauftragten im Wege des Bundesministers für Inneres einzuholen. Dasselbe gilt, wenn beabsichtigt ist, besondere Ermittlungsmaßnahmen nach § 11 zu setzen oder gemäß § 10 Abs. 4 ermittelte Daten weiterzuverarbeiten. Jede Einholung einer Ermächtigung ist entsprechend zu begründen, insbesondere sind darin die Gründe für den Einsatz einer Vertrauensperson (§ 11 Abs. 1 Z 2 iVm § 54 Abs. 3 und 3a SPG) anzuführen. Eine Ermächtigung ist zu begründen und darf nur in jenem Umfang und für jenen Zeitraum erteilt werden, der zur Erfüllung der Aufgabe voraussichtlich erforderlich ist, höchstens aber für die Dauer von sechs Monaten; Verlängerungen sind zulässig.
+(2) Die Organisationseinheiten gemäß § 1 Abs. 3, denen sich eine Aufgabe gemäß § 6 Abs. 1 oder 2 stellt, haben vor der Durchführung der Aufgabe die Ermächtigung des Rechtsschutzbeauftragten im Wege des Bundesministers für Inneres einzuholen. Dasselbe gilt, wenn beabsichtigt ist, besondere Ermittlungsmaßnahmen nach § 11 Abs. 1 Z 1 bis 7 zu setzen oder gemäß § 10 Abs. 4 ermittelte Daten weiterzuverarbeiten. Jede Einholung einer Ermächtigung ist entsprechend zu begründen, insbesondere sind darin die Gründe für den Einsatz einer Vertrauensperson (§ 11 Abs. 1 Z 2 iVm § 54 Abs. 3 und 3a SPG) anzuführen. Eine Ermächtigung ist zu begründen und darf nur in jenem Umfang und für jenen Zeitraum erteilt werden, der zur Erfüllung der Aufgabe voraussichtlich erforderlich ist, höchstens aber für die Dauer von sechs Monaten; Verlängerungen sind zulässig. Eine Ermächtigung gemäß § 11 Abs. 1 Z 7 darf nur für jenen künftigen oder auch vergangenen Zeitraum erteilt werden, der zur Erfüllung der Aufgabe voraussichtlich erforderlich ist.
 (3) Über die Erteilung der Ermächtigung zu Ermittlungsmaßnahmen gemäß § 11 Abs. 1 Z 2 iVm § 54 Abs. 3 und 3a SPG und § 11 Abs. 1 Z 7 entscheiden der Rechtsschutzbeauftragte und zwei seiner Stellvertreter mit Stimmenmehrheit (Rechtsschutzsenat). Bei Gefahr im Verzug kann der Rechtsschutzbeauftragte die Ermächtigung vorläufig erteilen. In diesem Fall hat er die dem Rechtsschutzsenat angehörenden Stellvertreter unverzüglich zu befassen; wird die Ermächtigung nicht bestätigt, ist die Ermittlungsmaßnahme sogleich zu beenden und die bislang ermittelten Daten sind zu löschen.
 
 ## § 15
@@ -255,6 +264,20 @@ __________________
 (3) In Verfahren über Beschwerden von Betroffenen einer Aufgabe nach § 6 Abs. 1 oder 2 vor der Datenschutzbehörde, den Verwaltungsgerichten sowie den Gerichtshöfen des öffentlichen Rechts kommt dem Rechtsschutzbeauftragten die Stellung einer mitbeteiligten Amtspartei zu.
 (4) Der Rechtsschutzbeauftragte erstattet dem Bundesminister für Inneres jährlich bis spätestens 31. März des Folgejahres einen Bericht über seine Tätigkeit und Wahrnehmungen im Rahmen seiner Aufgabenerfüllung nach diesem Bundesgesetz.
 
+## § 15b
+<!-- {"label":"§ 15b","id":"NOR40271582","since":"2025-09-30","amended_by":"BGBl. I Nr. 54/2025"} -->
+
+§ 15b. (1) Bei der Durchführung einer Ermittlungsmaßnahme gemäß § 11 Abs. 1 Z 9 ist technisch sicherzustellen, dass
+- 1. ausschließlich innerhalb des Bewilligungsumfangs und -zeitraums (§ 15a Abs. 3) gesendete, übermittelte oder empfangene Nachrichten und Informationen aus den in der Bewilligung festgelegten Applikationen überwacht werden können,
+- 2. an dem zu überwachenden Computersystem keine dauerhaften Beschädigungen eintreten und nur Veränderungen vorgenommen werden, die für die Nachrichtenüberwachung unerlässlich sind, und
+- 3. das eingebrachte Programm nach Beendigung der Ermittlungsmaßnahme entfernt oder funktionsunfähig wird.
+Das eingebrachte Programm ist nach dem Stand der Technik gegen unbefugte Nutzung zu schützen. Ermittelte Nachrichten und Informationen sind nach dem Stand der Technik gegen Veränderung, unbefugte Löschung und unbefugte Kenntnisnahme zu schützen.
+(2) Bei jedem Einsatz gemäß § 11 Abs. 1 Z 9 ist technisch sicherzustellen, dass
+- 1. die Art und der Zeitpunkt des Einsatzes technischer Mittel,
+- 2. der Zeitpunkt der Einbringung des Programms und
+- 3. die Angaben zur Identifizierung des zu überwachenden Computersystems und die daran vorgenommenen Veränderungen
+lückenlos dokumentiert werden; die Dokumentation ist nach dem Stand der Technik vor Veränderung, Verlust, Zerstörung oder Schädigung zu schützen. Die Protokollierungspflichten gemäß § 50 DSG bleiben unberührt.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40236117","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
 
@@ -264,25 +287,30 @@ __________________
 (3) Die Information kann mit Zustimmung des Rechtsschutzbeauftragten aufgeschoben werden, solange durch sie die Aufgabenerfüllung gefährdet wäre, und unterbleiben, wenn der Betroffene bereits nachweislich Kenntnis erlangt hat, die Information des Betroffenen unmöglich ist oder aus den Gründen des § 43 Abs. 4 DSG nicht erfolgen kann.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40236118","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
+<!-- {"label":"§ 17","id":"NOR40271589","since":"2025-09-30","amended_by":"BGBl. I Nr. 54/2025"} -->
 
 **Berichte über den Verfassungsschutz**
 § 17. (1) Die Direktion hat unter Einbeziehung der Tätigkeiten der für Staatsschutz zuständigen Organisationseinheiten der Landespolizeidirektionen jährlich einen Bericht zu erstellen, mit dem die Öffentlichkeit, unter Einhaltung von gesetzlichen Verschwiegenheitspflichten, über aktuelle und mögliche verfassungsschutzrelevante Entwicklungen informiert wird.
 (1a) Darüber hinaus erstattet die Direktion dem Bundesminister für Inneres jährlich bis spätestens 31. März des Folgejahres einen Bericht über die Wahrnehmung der Aufgaben nach diesem Bundesgesetz durch die Direktion und die für Staatsschutz zuständigen Organisationseinheiten der Landespolizeidirektionen. Der Bundesminister für Inneres hat diesen Bericht dem ständigen Unterausschuss des Ausschusses für innere Angelegenheiten zur Überprüfung von Maßnahmen zum Schutz der verfassungsmäßigen Einrichtungen und ihrer Handlungsfähigkeit (Ständiger Unterausschuss) zu übermitteln.
 (2) Der Bundesminister für Inneres hat dem Ständigen Unterausschuss in dessen Sitzungen über die Erfüllung der Aufgaben nach diesem Bundesgesetz, insbesondere über wesentliche Änderungen von die innere Sicherheit betreffenden Lagebildern, über einzelne Sachverhalte, die Gegenstand politischer Diskussionen oder öffentlicher Berichterstattung sind, oder über wesentliche Änderungen der Organisation oder der Aufgaben der Direktion zu berichten.
-(3) Über den Stand der Ausbildung nach § 2 Abs. 3, Maßnahmen zur Qualitätssicherung nach § 2 Abs. 5, Unterrichtungen nach § 8 Abs. 2 erster Satz sowie die Information Betroffener nach § 16 hat der Bundesminister für Inneres dem Ständigen Unterausschuss jedenfalls halbjährlich, über die personelle und finanzielle Ressourcenausstattung der Direktion im abgelaufenen Jahr jedenfalls jährlich zu berichten.
+(3) Über den Stand der Ausbildung nach § 2 Abs. 3, Maßnahmen zur Qualitätssicherung nach § 2 Abs. 5, Vorgehen nach § 6 Abs. 4 Z 1, Ermächtigungen nach § 6 Abs. 5, Unterrichtungen nach § 8 Abs. 2 erster Satz, die Durchführung von Ermittlungsmaßnahmen nach § 11 Abs. 1 Z 8 oder 9 sowie die Information Betroffener nach § 16 hat der Bundesminister für Inneres dem Ständigen Unterausschuss jedenfalls halbjährlich, über die personelle und finanzielle Ressourcenausstattung der Direktion im abgelaufenen Jahr jedenfalls jährlich zu berichten.
+(3a) Der Bundesminister für Inneres hat dem Ständigen Unterausschuss unverzüglich zu berichten, wenn die Anzahl der Fälle einer Überwachung von Nachrichten nach § 11 Abs. 1 Z 9 innerhalb eines Kalenderjahres 30 übersteigt.
+(3b) Der Bundesminister für Inneres hat dem Ständigen Unterausschuss
+- 1. vor der erstmaligen Inbetriebnahme eines Programms gemäß § 11 Abs. 1 Z 9 über dessen Anschaffungskosten sowie die standardisierende Leistungsbeschreibung und
+- 2. anschließend jährlich bis spätestens 31. März des Folgejahres über die innerhalb des vergangenen Kalenderjahres angefallenen Gesamtkosten im Zusammenhang mit der Überwachung von Nachrichten nach § 11 Abs. 1 Z 9
+zu berichten.
 (4) Den Bericht des Rechtsschutzbeauftragten gemäß § 15 Abs. 4 hat der Bundesminister für Inneres dem Ständigen Unterausschuss zu übermitteln.
 (5) Der Rechtsschutzbeauftragte hat dem Ständigen Unterausschuss für Auskünfte über wesentliche Entwicklungen zur Verfügung zu stehen; zudem steht es dem Rechtsschutzbeauftragten frei, in solchen Angelegenheiten jederzeit von sich aus an den Ständigen Unterausschuss heranzutreten. In einem solchen Fall hat er seine Absicht dem Vorsitzenden des Ständigen Unterausschusses mitzuteilen.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40271223","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 17a","id":"NOR40271585","since":"2025-09-30","amended_by":"BGBl. I Nr. 54/2025"} -->
 
 **4a. Hauptstück**
 **Unabhängige Kontrollkommission Verfassungsschutz**
 **Unabhängige Kontrollkommission Verfassungsschutz**
 § 17a. (1) Zum Zweck der Sicherstellung der gesetzmäßigen Aufgabenerfüllung der Organisationseinheiten gemäß § 1 Abs. 3 ist beim Bundesminister für Inneres eine unabhängige Kontrollkommission Verfassungsschutz (Kontrollkommission) eingerichtet. Dieser obliegt die begleitende Kontrolle der Tätigkeit der Organisationseinheiten gemäß § 1 Abs. 3. Angelegenheiten, die dem Rechtsschutz durch den Rechtsschutzbeauftragten (§§ 14 ff) oder einer sonstigen Rechtsschutzeinrichtung unterliegen, sind davon nicht umfasst; im Übrigen ist die operative Kontrolle von Einzelfällen frühestens nach Abschluss der Ermittlungen zulässig. Die Kontrollkommission kann aus eigenem oder über Ersuchen des Bundesministers für Inneres tätig werden.
 (2) (Verfassungsbestimmung) Die Kontrollkommission kann auch über Ersuchen des Ständigen Unterausschusses tätig werden. Wird ein Ersuchen des Ständigen Unterausschusses an den Vorsitzenden der Kontrollkommission gerichtet, hat die Kontrollkommission dem Ständigen Unterausschuss nach Möglichkeit binnen drei Monaten einen schriftlichen Bericht vorzulegen.
-(3) Die Kontrollkommission hat ihr zur Kenntnis gebrachten, nicht offenkundig unbegründeten Vorwürfen gegen die Tätigkeit der Organisationseinheiten gemäß § 1 Abs. 3 nachzugehen. Die Kontrollkommission erfüllt weder sicherheits- oder kriminalpolizeiliche, noch dienst- oder disziplinarbehördliche Aufgaben.
+(3) Die Kontrollkommission hat ihr zur Kenntnis gebrachten, nicht offenkundig unbegründeten Vorwürfen gegen die Tätigkeit der Organisationseinheiten gemäß § 1 Abs. 3 nachzugehen; zu diesem Zweck kann bei ihr ein internetbasiertes Hinweisgebersystem, über das die Vorwürfe auch anonym gemeldet werden können, eingerichtet werden. Die Kontrollkommission erfüllt weder sicherheits- oder kriminalpolizeiliche, noch dienst- oder disziplinarbehördliche Aufgaben.
 (4) Die Kontrollkommission besteht aus fünf Mitgliedern, von denen jeweils eines für die Dauer eines Jahres den Vorsitz ausübt und die sich jedes Jahr in der Vorsitzführung abwechseln. Die Mitglieder der Kontrollkommission sind bei der Besorgung ihrer Aufgaben unabhängig und weisungsfrei. Sie unterliegen der Pflicht zur Geheimhaltung im Sinne des § 46 BDG 1979 sowie den sonstigen Geheimhaltungspflichten, die im Zusammenhang mit der Wahrnehmung der Tätigkeiten der Organisationseinheiten gemäß § 1 Abs. 3 zur Anwendung kommen. Darüber hinaus sind sie nicht verpflichtet, die Identität einer Auskunftsperson preiszugeben oder in ihrer Funktion als Kontrollkommission wahrgenommenes gerichtlich strafbares Verhalten oder Dienstpflichtverletzungen anzuzeigen.
 (5) (Verfassungsbestimmung) Die Mitglieder der Kontrollkommission werden auf Vorschlag des Hauptausschusses vom Nationalrat in Anwesenheit von mindestens der Hälfte der Mitglieder mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen für eine Funktionsperiode von zehn Jahren gewählt; eine Wiederwahl ist unzulässig. Sie leisten vor Antritt ihres Amtes dem Bundespräsidenten die Angelobung. Bei Wegfall der Voraussetzungen (§ 17b Abs. 1 und 2) können die Mitglieder durch Beschluss des Nationalrats in Anwesenheit von mindestens der Hälfte der Mitglieder mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen abberufen werden.
 (6) Die Kontrollkommission entscheidet, sofern gesetzlich nichts anderes bestimmt ist, einstimmig, wobei eine Stimmenthaltung nicht zulässig ist, und hat nähere Regelungen zu ihrem Zusammenwirken, insbesondere über die Reihenfolge der Vorsitzenden, die Vertretung des Vorsitzenden im Verhinderungsfall und die Einberufung von Sitzungen, in einer Geschäftsordnung zu treffen.
@@ -329,7 +357,7 @@ __________________
 begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 000 Euro, im Wiederholungsfall mit Geldstrafe bis zu 4 600 Euro, im Falle ihrer Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu vier Wochen zu bestrafen. § 86 SPG gilt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40271225","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 18","id":"NOR40271586","since":"2025-09-30","amended_by":"BGBl. I Nr. 54/2025"} -->
 
 **Inkrafttreten**
 § 18. (1) Dieses Bundesgesetz tritt mit 1. Juli 2016 in Kraft.
@@ -342,6 +370,14 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 000 Euro, im
 (8) § 17a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2023 tritt nach Ablauf des Tages der Kundmachung in Kraft.
 (9) § 6 Abs. 3 Z 4 in der Fassung des Art. 8 des FATFPrüfungsanpassungsgesetzes 2024, BGBl. I Nr. 5/2025, tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (10) § 6a Abs. 2, § 10 Abs. 3, § 15 Abs. 1, § 17a Abs. 4 und § 17c Abs. 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
+(11) § 2a Abs. 1, § 6 Abs. 3 bis 5, § 9 Abs. 1, § 10 Abs. 4, § 11 Abs. 1 Z 5 und 7, § 14 Abs. 2, § 17 Abs. 3 sowie § 17a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2025 treten mit Ablauf des Tages der Kundmachung in Kraft. § 11 Abs. 1 Einleitungsteil und Z 8 sowie Abs. 2 und 3, § 14 Abs. 4, 5 und 6, § 15 Abs. 2 und 3, § 15a samt Überschrift, § 15b Abs. 3 bis 5 samt Überschrift, § 15c samt Überschrift, § 15d samt Überschrift, § 16 Abs. 2 und 3 sowie § 17 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2025 treten mit 1. Oktober 2025 in Kraft. § 11 Abs. 1 Z 9, § 15b Abs. 1 und 2 sowie § 17 Abs. 3a und 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2025 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft und finden erst Anwendung, wenn die technischen Voraussetzungen nach § 15b Abs. 1 und 2 für den Einsatz des Programms gemäß § 11 Abs. 1 Z 9 vorliegen. Der Umstand sowie der Zeitpunkt des Vorliegens dieser technischen Voraussetzungen sind vom Bundesminister für Inneres mit Verordnung kundzumachen.
+(12) Der Bundesminister für Inneres hat die Anwendung des mit BGBl. I Nr. 54/2025 eingeführten § 6 Abs. 5 drei Jahre nach dem Inkrafttreten zu evaluieren und dem Ständigen Unterausschuss über das Ergebnis zu berichten.
+
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR40271588","since":"2025-09-30","amended_by":"BGBl. I Nr. 54/2025"} -->
+
+**Außerkrafttreten**
+§ 18a. § 6 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2025 tritt mit Ablauf des 31. Dezember 2029 außer Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40180158","since":"2016-07-01"} -->
@@ -356,7 +392,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 000 Euro, im
 § 20. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40236120","since":"2021-07-27","amended_by":"BGBl. I Nr. 148/2021"} -->
+<!-- {"label":"§ 21","id":"NOR40271587","since":"2025-09-30","amended_by":"BGBl. I Nr. 54/2025"} -->
 
 **Übergangsbestimmungen**
 § 21. (1) Vor Inkrafttreten dieses Bundesgesetzes erteilte Ermächtigungen gemäß § 91c Abs. 3 SPG in der Fassung vor Inkrafttreten dieses Bundesgesetzes gelten als Ermächtigungen gemäß § 14 Abs. 2 und bleiben bis zum festgesetzten Zeitpunkt, längstens bis zum 31. Dezember 2016, weiterhin gültig; für diese gelten die Löschungsfristen nach § 13.
@@ -368,6 +404,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 000 Euro, im
 (7) Bedienstete der Organisationseinheiten gemäß § 1 Abs. 3, die im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 148/2021 eine Nebenbeschäftigung bei der Dienstbehörde gemeldet haben, haben die in § 2 Abs. 6 vorgesehene Genehmigung für Nebenbeschäftigungen unverzüglich, längstens binnen zwei Wochen nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 148/2021, bei der Dienstbehörde zu beantragen. Bis zur Entscheidung der Dienstbehörde darf der Bedienstete die Nebenbeschäftigung vorläufig ausüben. Im Übrigen kann die in § 2 Abs. 6 vorgesehene Genehmigung für Nebenbeschäftigungen bereits vor Beginn der Tätigkeit in einer Organisationseinheit gemäß § 1 Abs. 3 bei der Dienstbehörde beantragt werden.
 (8) Personenbezogene Daten, die vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 148/2021 von den Organisationseinheiten gemäß § 1 Abs. 3 für die Befugnisse gemäß § 49d und 49e SPG in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 148/2021 rechtmäßig verarbeitet wurden, dürfen nach Maßgabe des § 12 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2021 in der Datenverarbeitung gemäß § 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2021 verarbeitet werden. Abweichend von § 12 Abs. 3 zweiter Satz letzter Fall in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2021 sind diese Daten längstens nach drei Jahren zu löschen.
 (9) Vertrauenswürdigkeitsprüfungen gemäß § 2a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2021 können bereits mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 148/2021 vorgenommen werden.
+(10) Vertrauenswürdigkeitsprüfungen gemäß § 15c Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2025 können bereits mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes vorgenommen werden.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40180161","since":"2016-07-01"} -->
