@@ -36,7 +36,7 @@ language_status: "official"
 - 4. Vorauszahlungspflichtige: Jene natürlichen oder juristischen Personen, die die Voraussetzungen des § 9 Abs. 1 erfüllen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40267423","since":"2024-12-30","amended_by":"BGBl. II Nr. 387/2024"} -->
+<!-- {"label":"§ 3","id":"NOR40271754","since":"2025-09-30","amended_by":"BGBl. II Nr. 201/2025"} -->
 
 **2. Abschnitt**
 **Ist-Kostenverrechnung**
@@ -54,8 +54,11 @@ language_status: "official"
       - – Zweigstellen gemäß § 27 ZaDiG 2018 sind,
     - dd) gemäß § 22 Abs. 2 des E-Geldgesetzes 2010, die
       - – E-Geld-Institute gemäß § 3 Abs. 2 des E-Geldgesetzes 2010 sind oder
-      - – Zweigstellen gemäß § 9 des E-Geldgesetzes 2010 sind;
-- b) gemäß § 160 Abs. 1 Z 1 bis 3 BaSAG, die
+      - – Zweigstellen gemäß § 9 des E-Geldgesetzes 2010 sind,
+    - ee) gemäß § 23 KKG,
+      - – die Kreditdienstleister gemäß § 3 Z 8 KKG sind und nach diesem Bundesgesetz zur Erbringung von Kreditdienstleistungen berechtigt sind, oder
+      - – die Kreditdienstleistungserbringer gemäß § 3 Z 7 KKG, an die gemäß § 12 KKG Kreditdienstleistungen ausgelagert wurden;
+  - b) gemäß § 160 Abs. 1 Z 1 bis 3 BaSAG, die
     - aa) Institute gemäß § 2 Z 23 in Verbindung mit § 2 Z 2 BaSAG sind und aufgrund § 4 BWG Bankgeschäfte betreiben,
     - bb) Finanzholdinggesellschaften gemäß § 2 Z 9 BaSAG oder gemischte Finanzholdinggesellschaften gemäß § 2 Z 10 BaSAG sind, sofern sie Teil einer Kreditinstitutsgruppe gemäß § 30 BWG sind,
     - cc) EU-Zweigstellen gemäß § 2 Z 88 BaSAG sind, die nicht von abwicklungsrelevanten Wertpapierfirmen gemäß Z 3 lit. i eingerichtet sind;
@@ -84,7 +87,7 @@ verfügen; ferner die
     - cc) als Zentralverwahrer gemäß Art. 2 Abs. 1 Nr. 1 CSDR im Inland niedergelassen sind, einschließlich Zentralverwahrer gemäß Art. 12 Abs. 3 DLT-Pilot-Verordnung (Zentralverwahrer);
   - e) die als Clearingmitglied gemäß Art. 2 Nr. 14 EMIR an einer in lit. d genannten zentralen Gegenpartei teilnehmen (Clearingmitglieder);
   - f) die über eine Konzession als Betriebliche Vorsorgekasse gemäß § 18 Abs. 1 BMSVG, als Verwaltungsgesellschaft gemäß § 5 Abs. 1 InvFG 2011, als Kapitalanlagegesellschaft für Immobilien gemäß § 2 Abs. 1 ImmoInvFG oder als AIFM gemäß § 4 Abs. 1 AIFMG verfügen oder als AIFM gemäß § 1 Abs. 5 Z 1 AIFMG registriert sind, ferner gemäß § 36 Abs. 2 InvFG 2011 oder gemäß § 33 AIFMG errichtete Zweigstellen und Nicht-EU-AIFM gemäß § 39 Abs. 3 AIFMG (Verwalter kollektiver Portfolios);
-  - g) die im Inland über eine Zulassung als Administrator gemäß Art. 34 der BMR verfügen oder als Administrator gemäß Art. 34 der BMR registriert sind (Administratoren);
+  - g) die im Inland bei der FMA über eine Zulassung oder Registrierung als Administrator gemäß Art. 34 BMR verfügen (Administratoren);
   - h) die über eine Zulassung als Schwarmfinanzierungsdienstleister gemäß Art. 12 ECSPR verfügen (Schwarmfinanzierungsdienstleister);
   - i) die Wertpapierfirmen gemäß § 2 Z 3 BaSAG sind oder über eine EU-Zweigstelle gemäß § 2 Z 88 BaSAG tätige Drittlandsinstitute, die im Inland Wertpapierdienstleistungen und wertpapierbezogene Nebendienstleistungen erbringen (abwicklungsrelevante Wertpapierfirmen);
   - j) die Emittenten vermögenswertereferenzierter Token gemäß Art. 16 oder 17 MiCAR (Asset-referenced Token – ART), die Emittenten von E-Geld-Token gemäß Art. 48 MiCAR (E-Money Token – EMT), die Anbieter von Kryptowerte-Dienstleistungen gemäß Art. 59 und 60 MiCAR (Crypto-Asset Service Provider – CASP) oder mehreres davon nach Maßgabe von § 22 Abs. 2 MiCa-VVG sind (ART- und EMT-Emittenten sowie CASP);
@@ -215,7 +218,7 @@ festzusetzen.
 (3) Die Pauschale gemäß § 271 Abs. 4 in Verbindung mit Abs. 2 VAG 2016 beträgt für Kostenpflichtige gemäß § 3 Abs. 1 Z 2 lit. b 250 Euro.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40265530","since":"2024-09-30","amended_by":"BGBl. II Nr. 264/2024"} -->
+<!-- {"label":"§ 13","id":"NOR40271755","since":"2025-09-30","amended_by":"BGBl. II Nr. 201/2025"} -->
 
 **3. Abschnitt**
 **Rechnungskreis 3**
@@ -231,6 +234,7 @@ festzusetzen.
 - 8. Subrechnungskreis 8, dem die abwicklungsrelevanten Wertpapierfirmen gemäß § 3 Abs. 1 Z 3 lit. i zugeordnet sind;
 - 9. Subrechnungskreis 9, dem die ART- und EMT-Emittenten sowie CASP gemäß § 3 Abs. 1 Z 3 lit. j zugeordnet sind.
 (2) Schwarmfinanzierungsdienstleister gemäß § 3 Abs. 1 Z 3 lit. h bilden keinen eigenen Subrechnungskreis und sind direkt dem Rechnungskreis 3 zugeordnet.
+(3) Kosten eines Subrechnungskreises gemäß Abs. 1, dem Aufsichtsaufwand nach den in § 2 Abs. 3 FMABG genannten Aufsichtsgesetzen zugeordnet ist, für den jedoch im abzurechnenden FMA-Geschäftsjahr niemand die Voraussetzungen der Kostenpflicht erfüllt, sind als nicht direkt zurechenbare Kosten des Rechnungskreises Wertpapieraufsicht (§ 19 Abs. 1 Z 3 FMABG) zu behandeln. Der jeweilige Subrechnungskreis nimmt an der Verteilung dieser nicht direkt zurechenbaren Kosten nach Verhältniszahlen nicht teil.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40265531","since":"2024-09-30","amended_by":"BGBl. II Nr. 264/2024"} -->
@@ -310,10 +314,10 @@ Maßgeblich für die Gewichtung ist der jeweilige Berechtigungsumfang zum 31. De
 (4) Bei einem Kostenpflichtigen im Ausland, der über eine Zweigstelle im Inland tätig wird, treten an die Stelle seiner Umsatzerlöse die Umsatzerlöse, die seiner Zweigstelle zuzurechnen wären, wenn sie ein hundertprozentiges Tochterunternehmen des Kostenpflichtigen wäre. Unabhängig von einer bestehenden Zweigstelle gehören hierzu auch Umsatzerlöse, die im Wege der Niederlassungsfreiheit gemäß § 19 WAG 2018 in Österreich durch Heranziehung vertraglich gebundener Vermittler in Österreich erwirtschaftet werden.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40254028","since":"2023-09-01","amended_by":"BGBl. II Nr. 219/2023"} -->
+<!-- {"label":"§ 17a","id":"NOR40271756","since":"2025-09-30","amended_by":"BGBl. II Nr. 201/2025"} -->
 
 **Subrechnungskreis 8 (abwicklungsrelevante Wertpapierfirmen)**
-§ 17a. Die FMA hat die auf die Kostenpflichtigen gemäß § 13 Abs. 1 Z 8 im Einzelnen entfallenden Beiträge gerechnet nach dem Anteil der auf den einzelnen Kostenpflichtigen entfallenden Summe aus gehaltenen Kundengeldern (CMH) und verwahrten und verwalteten Vermögenswerten (ASA), die als Referenzdaten herangezogen werden, im Verhältnis zur Gesamtsumme von CMH und ASA aller abwicklungsrelevanten Wertpapierfirmen zu ermitteln.
+§ 17a. Die FMA hat die auf die Kostenpflichtigen gemäß § 13 Abs. 1 Z 8 im Einzelnen entfallenden Beiträge gerechnet nach dem Anteil der auf den einzelnen Kostenpflichtigen entfallenden Summe aus gehaltenen Kundengeldern (CMH) und verwahrten und verwalteten Vermögenswerten (ASA), die als Referenzdaten herangezogen werden, im Verhältnis zur Gesamtsumme von CMH und ASA aller abwicklungsrelevanten Wertpapierfirmen zu ermitteln, wobei die zum Jahresultimo des betreffenden FMA-Geschäftsjahres gemeldeten Referenzdaten heranzuziehen sind.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40196668","since":"2018-01-03","amended_by":"BGBl. II Nr. 223/2017"} -->
@@ -343,11 +347,11 @@ bis zum 30. Juni des Folgejahres zu übermitteln. Etwaige Fremdwährungsbeträge
 (3) Die FMA hat die auf die Kostenpflichtigen gemäß § 13 Abs. 1 Z 6 im Einzelnen entfallenden Beträge, gerechnet nach ihrem Anteil am Gesamtvolumen der eingehobenen Verwaltungskosten der Betrieblichen Vorsorgekassen, der eingehobenen Provisionserträge der Verwaltungsgesellschaften und Kapitalanlagegesellschaften für Immobilien und der Umsatzerlöse der AIFM aus der Verwaltung von AIF zu ermitteln. Der Anteil bemisst sich nach dem Verhältnis des Gesamtvolumens aller Verwaltungskosten, Provisionserträge oder Umsatzerlöse, die der einzelne Kostenpflichtige gemäß § 13 Abs. 1 Z 6 im betreffenden FMA-Geschäftsjahr eingehoben hat, abzüglich jener Erlöse, die nach § 17 Abs. 1 zu melden sind, zum Gesamtvolumen aller eingehobenen Verwaltungskosten, Provisionserträge und Umsatzerlöse, die alle Kostenpflichtigen gemäß § 13 Abs. 1 Z 6 im betreffenden FMA-Geschäftsjahr eingehoben haben. Bei registrierten AIFM sind hierbei nur 50 vH der eingehobenen Umsatzerträge zu berücksichtigen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40247018","since":"2022-09-15","amended_by":"BGBl. II Nr. 339/2022"} -->
+<!-- {"label":"§ 21","id":"NOR40271757","since":"2025-09-30","amended_by":"BGBl. II Nr. 201/2025"} -->
 
 **Subrechnungskreis 7 (Administratoren)**
-§ 21. (1) Die FMA hat die auf die Kostenpflichtigen gemäß § 13 Abs. 1 Z 7 im Einzelnen entfallenden Beträge gerechnet nach ihrem Anteil an der Gesamtanzahl der von allen Kostenpflichtigen gemäß § 13 Abs. 1 Z 7 bereitgestellten Referenzwerte zu ermitteln. Dabei sind sowohl hinsichtlich des Anteils des Kostenpflichtigen als auch hinsichtlich der Gesamtanzahl auch allein unterjährig bereitgestellte Referenzwerte zu berücksichtigen und sind diese nach der Art des bereitgestellten Referenzwertes zu gewichten: Ein nicht signifikanter Referenzwert ist mit dem Faktor 1,0 zu gewichten, ein signifikanter Referenzwert mit dem Faktor 1,1 und ein kritischer Referenzwert mit dem Faktor 2,0.
-(2) Maßgeblich für die Gewichtung gemäß Abs. 1 sind die Referenzwerte nach der Art, wie sie die FMA ihrer Aufsicht am 30. September des jeweiligen FMA-Geschäftsjahres auf Grund einer Nennung in einen Durchführungsrechtsakt gemäß Art. 20 Abs. 1 BMR, hilfsweise auf Grund einer Benachrichtigung gemäß Art. 24 Abs. 3 oder Art. 26 Abs. 2 BMR und wiederum hilfsweise auf Grund einer Einbeziehung in ein Zulassungs- oder Registrierungsverfahren gemäß Art. 34 BMR zugrunde zu legen hat. Bei Referenzwerten, die im Laufe des jeweiligen FMA-Geschäftsjahres bereits vor dem 30. September eingestellt worden sind, ist für die Gewichtung ihre Art zum Zeitpunkt der Einstellung maßgeblich.
+§ 21. (1) Die FMA hat die auf die Kostenpflichtigen gemäß § 13 Abs. 1 Z 7 im Einzelnen entfallenden Beträge gerechnet nach ihrem Anteil an der Gesamtanzahl der von allen Kostenpflichtigen gemäß § 13 Abs. 1 Z 7 bereitgestellten Referenzwerte zu ermitteln. Dabei sind sowohl hinsichtlich des Anteils des Kostenpflichtigen als auch hinsichtlich der Gesamtanzahl auch allein unterjährig bereitgestellte Referenzwerte zu berücksichtigen und nach der Art des bereitgestellten Referenzwertes zu gewichten: Ein Rohstoff-Referenzwert, der Anhang II zur BMR unterliegt, ein EU-Referenzwert für den klimabedingten Wandel oder ein Paris-abgestimmter EU-Referenzwert ist mit dem Faktor 1,0 zu gewichten, ein signifikanter Referenzwert mit dem Faktor 1,1 und ein kritischer Referenzwert gemäß Art. 20 Abs. 1 Buchstabe b in Verbindung mit Abs. 2 bis 5 BMR mit dem Faktor 2,0.
+(2) Maßgeblich für die Gewichtung gemäß Abs. 1 sind die Referenzwerte nach der Art, wie sie die FMA ihrer Aufsicht am 30. September des jeweiligen FMA-Geschäftsjahres zugrunde zu legen hat. Bei Referenzwerten, die im Laufe des jeweiligen FMA-Geschäftsjahres bereits vor dem 30. September eingestellt worden sind, ist für die Gewichtung ihre Art zum Zeitpunkt der Einstellung maßgeblich.
 
 ## § 21a
 <!-- {"label":"§ 21a","id":"NOR40265535","since":"2024-09-30","amended_by":"BGBl. II Nr. 264/2024"} -->
@@ -358,46 +362,47 @@ bis zum 30. Juni des Folgejahres zu übermitteln. Etwaige Fremdwährungsbeträge
 (3) Die FMA hat die auf die Kostenpflichtigen gemäß § 13 Abs. 1 Z 9 im Einzelnen entfallenden Beträge gerechnet nach ihrem Anteil am Gesamtbetrag aller gemäß Abs. 2 zu berücksichtigenden Bilanzsummen zu ermitteln. Der Anteil bemisst sich nach dem Verhältnis der gemäß Abs. 2 zu berücksichtigenden Bilanzsumme des jeweiligen Kostenpflichtigen zum Gesamtbetrag aller gemäß Abs. 2 zu berücksichtigenden Bilanzsummen der Kostenpflichtigen gemäß § 13 Abs. 1 Z 9.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40265538","since":"2024-09-30","amended_by":"BGBl. II Nr. 264/2024"} -->
+<!-- {"label":"§ 22","id":"NOR40271758","since":"2025-09-30","amended_by":"BGBl. II Nr. 201/2025"} -->
 
 **3. Hauptstück**
 **Schlussbestimmungen**
 **Verweise**
 § 22. (1) Für Verweise auf Bundesgesetze in dieser Verordnung gilt Folgendes:
-- 1. Soweit auf Bestimmungen des Finanzmarktaufsichtsbehördengesetzes – FMABG, BGBl. I Nr. 97/2001, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 anzuwenden;
-- 2. soweit auf Bestimmungen des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 anzuwenden;
+- 1. Soweit auf Bestimmungen des Finanzmarktaufsichtsbehördengesetzes – FMABG, BGBl. I Nr. 97/2001, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025 anzuwenden;
+- 2. soweit auf Bestimmungen des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2025 anzuwenden;
 - 3. soweit auf Bestimmungen des Zahlungsdienstegesetzes 2018 – ZaDiG 2018, BGBl. I Nr. 17/2018, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 anzuwenden;
-- 4. soweit auf Bestimmungen des E-Geldgesetzes 2010, BGBl. I Nr. 107/2010, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2023 anzuwenden;
-- 5. soweit auf Bestimmungen des Sanierungs- und Abwicklungsgesetzes – BaSAG, BGBl. I Nr. 98/2014, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 anzuwenden;
+- 4. soweit auf Bestimmungen des E-Geldgesetzes 2010, BGBl. I Nr. 107/2010, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2025 anzuwenden;
+- 5. soweit auf Bestimmungen des Sanierungs- und Abwicklungsgesetzes – BaSAG, BGBl. I Nr. 98/2014, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2025 anzuwenden;
 - 6. soweit auf Bestimmungen des Einlagensicherungs- und Anlegerentschädigungsgesetzes – ESAEG, BGBl. I Nr. 117/2015, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 anzuwenden;
-- 7. soweit auf Bestimmungen des Versicherungsaufsichtsgesetzes 2016 – VAG 2016, BGBl. I Nr. 34/2015, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024;
-- 8. soweit auf Bestimmungen des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 anzuwenden;
-- 9. soweit auf Bestimmungen des Börsegesetzes 2018 – BörseG 2018, BGBl. I Nr. 107/2017, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 anzuwenden;
-- 10. soweit auf Bestimmungen des Zentralen Gegenparteien-Vollzugsgesetzes – ZGVG, BGBl. I Nr. 97/2012, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2022 anzuwenden;
-- 11. soweit auf Bestimmungen des Zentralverwahrer-Vollzugsgesetzes – ZvVG, BGBl. I Nr. 69/2015, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 anzuwenden;
-- 12. soweit auf Bestimmungen des Investmentfondsgesetzes 2011 – InvFG 2011, BGBl. I Nr. 77/2011, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2024 anzuwenden;
-- 13. soweit auf Bestimmungen des Alternative Investmentfonds Manager-Gesetzes – AIFMG, BGBl. I Nr. 135/2013, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 anzuwenden;
-- 14. soweit auf Bestimmungen des Immobilien-Investmentfondsgesetzes – ImmoInvFG, BGBl. I Nr. 80/2003, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2022 anzuwenden;
-- 15. soweit auf Bestimmungen des Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetzes – BMSVG, BGBl. I Nr. 100/2002, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2024 anzuwenden;
+- 7. soweit auf Bestimmungen des Versicherungsaufsichtsgesetzes 2016 – VAG 2016, BGBl. I Nr. 34/2015, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 anzuwenden;
+- 8. soweit auf Bestimmungen des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025 anzuwenden;
+- 9. soweit auf Bestimmungen des Börsegesetzes 2018 – BörseG 2018, BGBl. I Nr. 107/2017, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025 anzuwenden;
+- 10. soweit auf Bestimmungen des Zentralen Gegenparteien-Vollzugsgesetzes – ZGVG, BGBl. I Nr. 97/2012, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2025 anzuwenden;
+- 11. soweit auf Bestimmungen des Zentralverwahrer-Vollzugsgesetzes – ZvVG, BGBl. I Nr. 69/2015, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2025 anzuwenden;
+- 12. soweit auf Bestimmungen des Investmentfondsgesetzes 2011 – InvFG 2011, BGBl. I Nr. 77/2011, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025 anzuwenden;
+- 13. soweit auf Bestimmungen des Alternative Investmentfonds Manager-Gesetzes – AIFMG, BGBl. I Nr. 135/2013, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2025 anzuwenden;
+- 14. soweit auf Bestimmungen des Immobilien-Investmentfondsgesetzes – ImmoInvFG, BGBl. I Nr. 80/2003, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2025 anzuwenden;
+- 15. soweit auf Bestimmungen des Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetzes – BMSVG, BGBl. I Nr. 100/2002, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2025 anzuwenden;
 - 16. soweit auf Bestimmungen des Pensionskassengesetzes – PKG, BGBl. Nr. 281/1990, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 anzuwenden;
 - 17. soweit auf Bestimmungen des Finanzkonglomerategesetzes – FKG, BGBl. I Nr. 70/2004, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 anzuwenden;
-- 18. soweit auf Bestimmungen des Finanzmarkt-Geldwäschegesetzes – FM-GwG, BGBl. I Nr. 118/2016, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021 anzuwenden;
+- 18. soweit auf Bestimmungen des Finanzmarkt-Geldwäschegesetzes – FM-GwG, BGBl. I Nr. 118/2016, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2024 anzuwenden;
 - 19. soweit auf Bestimmungen des Referenzwerte-Vollzugsgesetzes – RW-VG, BGBl. I Nr. 93/2017, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 198/2021 anzuwenden;
-- 20. soweit auf Bestimmungen des Schwarmfinanzierung-Vollzugsgesetzes, BGBl. I Nr. 225/2021, verwiesen wird, in dieser Verordnung Schwarmfinanzierung-VG genannt, ist dieses in seiner Stammfassung anzuwenden;
+- 20. soweit auf Bestimmungen des Schwarmfinanzierung-Vollzugsgesetzes, BGBl. I Nr. 225/2021, verwiesen wird, in dieser Verordnung Schwarmfinanzierung-VG genannt, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025 anzuwenden;
 - 21. soweit auf Bestimmungen des DLT-Verordnung-Vollzugsgesetzes – DLT-VVG, BGBl. I Nr. 63/2023, verwiesen wird, ist dieses in seiner Stammfassung anzuwenden;
-- 22. soweit auf Bestimmungen des MiCA-Verordnung-Vollzugsgesetzes – MiCA-VVG, BGBl. I Nr. 111/2024, verwiesen wird, ist dieses in seiner Stammfassung anzuwenden.
+- 22. soweit auf Bestimmungen des MiCA-Verordnung-Vollzugsgesetzes – MiCA-VVG, BGBl. I Nr. 111/2024, verwiesen wird, ist dieses in seiner Stammfassung anzuwenden;
+- 23. soweit auf Bestimmungen des Kreditdienstleister- und Kreditkäufergesetzes – KKG, BGBl. I Nr. 6/2025, verwiesen wird, ist dieses in seiner Stammfassung anzuwenden.
 (2) Für Verweise auf Unionsrecht in dieser Verordnung gilt Folgendes:
-- 1. Soweit auf Bestimmungen der Verordnung (EU) Nr. 575/2013, in dieser Verordnung CRR genannt, verwiesen wird, so ist die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Verordnung (EU) 2024/1623, ABl. Nr. L 2024/1623 vom 19.06.2024 anzuwenden;
-- 2. soweit auf Bestimmungen der Verordnung (EU) Nr. 909/2014, in dieser Verordnung CSDR genannt, verwiesen wird, so ist die Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und -abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1, in der Fassung der Verordnung (EU) 2023/2845, ABl. Nr. L 2023/2845 vom 27.12.2023 anzuwenden;
-- 3. soweit auf Bestimmungen der Verordnung (EU) Nr. 648/2012, in dieser Verordnung EMIR genannt, verwiesen wird, so ist die Verordnung (EU) Nr. 648/2012 über OTC-Derivate, zentrale Gegenparteien und Transaktionsregister, ABl. Nr. L 201 vom 27.07.2012 S. 1, in der Fassung der Verordnung (EU) 2021/168, ABl. Nr. L 49 vom 12.02.2021 S. 6, anzuwenden;
-- 4. soweit auf Bestimmungen der Verordnung (EU) Nr. 600/2014, in dieser Verordnung MiFIR genannt, verwiesen wird, so ist die Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, in der Fassung der Verordnung (EU) 2024/791, ABl. Nr. L 2024/791 vom 08.03.2024, anzuwenden;
-- 5. soweit auf Bestimmungen der Richtlinie 2014/65/EU, in dieser Verordnung MiFID II genannt, verwiesen wird, so ist die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, in der Fassung der Richtlinie (EU) 2024/790, ABl. Nr. L 2024/790 vom 08.03.2024, anzuwenden;
-- 6. soweit auf Bestimmungen der Delegierten Verordnung (EU) 2017/590, in dieser Verordnung Melde-RTS genannt, verwiesen wird, so ist die Delegierte Verordnung (EU) 2017/590 zur Ergänzung der Verordnung (EU) Nr. 600/2014 durch technische Regulierungsstandards für die Meldung von Geschäften an die zuständigen Behörden, ABl. Nr. L 87 vom 31.03.2017 S. 449, in der Fassung der Berichtigung ABl. Nr. L 250 vom 28.09.2017 S. 76, anzuwenden;
-- 7. soweit auf Bestimmungen der Verordnung (EU) 2016/1011, in dieser Verordnung BMR genannt, verwiesen wird, so ist die Verordnung (EU) 2016/1011 über Indizes, die bei Finanzinstrumenten und Finanzkontrakten als Referenzwert oder zur Messung der Wertentwicklung eines Investmentfonds verwendet werden, und zur Änderung der Richtlinien 2008/48/EG und 2014/17/EU sowie der Verordnung (EU) Nr. 596/2014, ABl. Nr. L 171 vom 29.06.2016 S. 1, in der Fassung der Verordnung (EU) 2023/2869, ABl. Nr. L 2023/2869 vom 20.12.2023, anzuwenden;
-- 8. soweit auf Bestimmungen der Verordnung (EU) 2020/1503, in dieser Verordnung ECSPR genannt, verwiesen wird, so ist die Verordnung (EU) 2020/1503 über Europäische Schwarmfinanzierungsdienstleister für Unternehmen und zur Änderung der Verordnung (EU) 2017/1129 und der Richtlinie (EU) 2019/1937, ABl. Nr. L 347 vom 20.10.2020 S. 1, in ihrer Stammfassung anzuwenden;
-- 9. soweit auf Bestimmungen der Verordnung (EU) 2019/2033, in dieser Verordnung IFR genannt, verwiesen wird, so ist die Verordnung (EU) 2019/2033 über Aufsichtsanforderungen an Wertpapierfirmen und zur Änderung der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 575/2013, (EU) Nr. 600/2014 und (EU) Nr. 806/2014, ABl. Nr. L 314 vom 05.12.2019 S. 1, in der Fassung der Verordnung (EU) 2023/2869, ABl. Nr. L 2023/2869 vom 20.12.2023, anzuwenden;
-- 10. soweit auf Bestimmungen der Verordnung (EU) 2022/858, in dieser Verordnung DLT-Pilot-Verordnung genannt, verwiesen wird, so ist die Verordnung (EU) 2022/858 über eine Pilotregelung für auf Distributed-Ledger-Technologie basierende Marktinfrastrukturen und zur Änderung der Verordnungen (EU) Nr. 600/2014 und (EU) Nr. 909/2014 sowie der Richtlinie 2014/65/EU, ABl. Nr. L 151 vom 02.06.2022 S. 1, in ihrer Stammfassung anzuwenden;
-- 11. soweit auf Bestimmungen der Verordnung (EU) 2023/1114, in dieser Verordnung MiCAR genannt, verwiesen wird, so ist die Verordnung (EU) 2023/1114 über Märkte für Kryptowerte und zur Änderung der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 1095/2010 sowie der Richtlinien 2013/36/EU und (EU) 2019/1937, ABl. Nr. L 150 vom 09.06.2023 S. 40, in der Fassung der Verordnung (EU) 2023/2869, ABl. Nr. L 2023/2869 vom 20.12.2023 anzuwenden.
+- 1. Soweit auf Bestimmungen der Verordnung (EU) Nr. 575/2013, in dieser Verordnung CRR genannt, verwiesen wird, ist die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Verordnung (EU) 2025/1215, ABl. Nr. L 2025/1215 vom 25.06.2025 anzuwenden;
+- 2. soweit auf Bestimmungen der Verordnung (EU) Nr. 909/2014, in dieser Verordnung CSDR genannt, verwiesen wird, ist die Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und -abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1, in der Fassung der Verordnung (EU) 2023/2845, ABl. Nr. L 2023/2845 vom 27.12.2023 anzuwenden;
+- 3. soweit auf Bestimmungen der Verordnung (EU) Nr. 648/2012, in dieser Verordnung EMIR genannt, verwiesen wird, ist die Verordnung (EU) Nr. 648/2012 über OTC-Derivate, zentrale Gegenparteien und Transaktionsregister, ABl. Nr. L 201 vom 27.07.2012 S. 1, in der Fassung der Verordnung (EU) 2025/1, ABl. Nr. L 2025/1 vom 08.01.2025, anzuwenden;
+- 4. soweit auf Bestimmungen der Verordnung (EU) Nr. 600/2014, in dieser Verordnung MiFIR genannt, verwiesen wird, ist die Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, in der Fassung der Verordnung (EU) 2024/2809, ABl. Nr. L 2024/2809 vom 14.11.2024, anzuwenden;
+- 5. soweit auf Bestimmungen der Richtlinie 2014/65/EU, in dieser Verordnung MiFID II genannt, verwiesen wird, ist die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, in der Fassung der Richtlinie (EU) 2024/2811, ABl. Nr. L 2024/2811 vom 14.11.2024, anzuwenden;
+- 6. soweit auf Bestimmungen der Delegierten Verordnung (EU) 2017/590, in dieser Verordnung Melde-RTS genannt, verwiesen wird, ist die Delegierte Verordnung (EU) 2017/590 zur Ergänzung der Verordnung (EU) Nr. 600/2014 durch technische Regulierungsstandards für die Meldung von Geschäften an die zuständigen Behörden, ABl. Nr. L 87 vom 31.03.2017 S. 449, in der Fassung der Berichtigung ABl. Nr. L 250 vom 28.09.2017 S. 76, anzuwenden;
+- 7. soweit auf Bestimmungen der Verordnung (EU) 2016/1011, in dieser Verordnung BMR genannt, verwiesen wird, ist die Verordnung (EU) 2016/1011 über Indizes, die bei Finanzinstrumenten und Finanzkontrakten als Referenzwert oder zur Messung der Wertentwicklung eines Investmentfonds verwendet werden, und zur Änderung der Richtlinien 2008/48/EG und 2014/17/EU sowie der Verordnung (EU) Nr. 596/2014, ABl. Nr. L 171 vom 29.06.2016 S. 1, in der Fassung der Verordnung (EU) 2025/914, ABl. Nr. L 2025/914 vom 19.05.2025, anzuwenden;
+- 8. soweit auf Bestimmungen der Verordnung (EU) 2020/1503, in dieser Verordnung ECSPR genannt, verwiesen wird, ist die Verordnung (EU) 2020/1503 über Europäische Schwarmfinanzierungsdienstleister für Unternehmen und zur Änderung der Verordnung (EU) 2017/1129 und der Richtlinie (EU) 2019/1937, ABl. Nr. L 347 vom 20.10.2020 S. 1, in ihrer Stammfassung anzuwenden;
+- 9. soweit auf Bestimmungen der Verordnung (EU) 2019/2033, in dieser Verordnung IFR genannt, verwiesen wird, ist die Verordnung (EU) 2019/2033 über Aufsichtsanforderungen an Wertpapierfirmen und zur Änderung der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 575/2013, (EU) Nr. 600/2014 und (EU) Nr. 806/2014, ABl. Nr. L 314 vom 05.12.2019 S. 1, in der Fassung der Verordnung (EU) 2023/2869, ABl. Nr. L 2023/2869 vom 20.12.2023, anzuwenden;
+- 10. soweit auf Bestimmungen der Verordnung (EU) 2022/858, in dieser Verordnung DLT-Pilot-Verordnung genannt, verwiesen wird, ist die Verordnung (EU) 2022/858 über eine Pilotregelung für auf Distributed-Ledger-Technologie basierende Marktinfrastrukturen und zur Änderung der Verordnungen (EU) Nr. 600/2014 und (EU) Nr. 909/2014 sowie der Richtlinie 2014/65/EU, ABl. Nr. L 151 vom 02.06.2022 S. 1, in ihrer Stammfassung anzuwenden;
+- 11. soweit auf Bestimmungen der Verordnung (EU) 2023/1114, in dieser Verordnung MiCAR genannt, verwiesen wird, ist die Verordnung (EU) 2023/1114 über Märkte für Kryptowerte und zur Änderung der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 1095/2010 sowie der Richtlinien 2013/36/EU und (EU) 2019/1937, ABl. Nr. L 150 vom 09.06.2023 S. 40, in der Fassung der Verordnung (EU) 2023/2869, ABl. Nr. L 2023/2869 vom 20.12.2023 anzuwenden.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40271759","since":"2025-09-17","amended_by":"BGBl. II Nr. 201/2025"} -->
