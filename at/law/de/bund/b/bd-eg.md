@@ -401,3 +401,8 @@ Hierbei ist auf den Ressourcen-, Ziel- und Leistungsplan der zuständigen hausha
 (2) Für den Übergang zur neuen Rechtslage gilt:
 - 1. Mit der Bestellung oder Betrauung des Bildungsdirektors oder der Bildungsdirektorin gemäß Art. 151 Abs. 61 B-VG endet die Funktion des Amtsführenden Präsidenten oder der Amtsführenden Präsidentin des Landesschulrates (des Stadtschulrates für Wien) sowie eines allenfalls bestellten Vizepräsidenten oder einer allenfalls bestellten Vizepräsidentin. Die §§ 7 bis 15 sind anzuwenden und es sind innerhalb eines Monats nach der Bestellung oder Betrauung die Funktionen der Leitung des Präsidialbereichs und des Bereichs Pädagogischer Dienst gemäß den §§ 18 und 19 auszuschreiben. Mit der Bestellung des Leiters oder der Leiterin des Präsidialbereichs endet die Funktion des Amtsdirektors oder der Amtsdirektorin des Landesschulrates (des Stadtschulrates für Wien).
 - 2. Wird der Amtsführende Präsident oder die Amtsführende Präsidentin des Landesschulrates (des Stadtschulrates für Wien) gemäß Art 151 Abs. 61 Z 1 B-VG mit der Funktion des Bildungsdirektors oder der Bildungsdirektorin betraut, sind die für den Amtsführenden Präsidenten oder die Amtsführende Präsidentin des Landesschulrates (des Stadtschulrates für Wien) jeweils geltenden landesgesetzlichen Bestimmungen über die Bezüge weiter anzuwenden und die Aufwendungen vom Land zu tragen.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR40271540","since":"2025-09-30","amended_by":"BGBl. I Nr. 53/2025"} -->
+
+§ 38. § 7 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2025 tritt mit 1. September 2025 in Kraft.
