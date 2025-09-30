@@ -2741,7 +2741,7 @@ Es beträgt:
 § 211b. Bei Bediensteten, bei denen das Besoldungsdienstalter nach § 12 GehG festgesetzt wird, sind Zeiten der Gerichtspraxis als Zeiten nach § 12 Abs. 3 GehG anrechenbar, soweit sie die Dauer nach § 5 Abs. 2 des Rechtspraktikantengesetzes (RPG), BGBl. Nr. 644/1987, überschreiten.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40270972","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 212","id":"NOR40271560","since":"2025-09-30","amended_by":"BGBl. I Nr. 54/2025"} -->
 
 **7. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2957,6 +2957,7 @@ anzuwenden und
 (83) § 2 Abs. 1 Z 5 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit 1. Juli 2025 in Kraft. § 2 Abs. 1 Z 5 in der Fassung vor dem genannten Bundesgesetz ist auf Personen, die bis spätestens 30. Juni 2025 einen Antrag auf Zulassung zur Gerichtspraxis gestellt und zum Zeitpunkt der Antragstellung alle Zulassungsvoraussetzungen nach § 1 Abs. 1 und § 2 des Rechtspraktikantengesetzes erfüllt haben, weiter anzuwenden; dies gilt auch im Fall späterer Unterbrechungen der Gerichtspraxis.
 (84) § 87a Abs. 1 und § 166l samt Überschrift in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit 1. Jänner 2026 in Kraft.
 (85) § 58 samt Überschrift und § 120 Abs. 4 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
+(83) § 66 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2025 tritt mit 1. Oktober 2025 in Kraft.
 
 ## § 212a
 <!-- {"label":"§ 212a","id":"NOR40168568","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
