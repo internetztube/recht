@@ -174,10 +174,10 @@ und dies im Interesse einer raschen oder zweckmäßigen Aufgabenerfüllung liegt
 (5) Abgesehen von den Fällen der Abs. 2 bis 4 sowie den Ermittlungen nach § 11 sind die Organisationseinheiten gemäß § 1 Abs. 3 für Zwecke des Abs. 1 berechtigt, personenbezogene Daten aus allen anderen verfügbaren Quellen durch Einsatz geeigneter Mittel, insbesondere durch Zugriff etwa auf im Internet öffentlich zugängliche Daten, zu ermitteln und weiterzuverarbeiten. Abs. 2 zweiter Satz gilt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40271574","since":"2025-09-30"} -->
+<!-- {"label":"§ 11","id":"NOR40271565","since":"2025-10-01","amended_by":"BGBl. I Nr. 54/2025"} -->
 
 **Besondere Bestimmungen für die Ermittlungen**
-§ 11. (1) Zur erweiterten Gefahrenerforschung (§ 6 Abs. 1) und zum vorbeugenden Schutz vor verfassungsgefährdenden Angriffen (§ 6 Abs. 2) ist die Ermittlung personenbezogener Daten nach Maßgabe des § 9 und unter den Voraussetzungen des § 14 zulässig durch
+§ 11. (1) Zur erweiterten Gefahrenerforschung (§ 6 Abs. 1) und zum vorbeugenden Schutz vor verfassungsgefährdenden Angriffen (§ 6 Abs. 2) ist die Ermittlung personenbezogener Daten nach Maßgabe des § 9 und unter den Voraussetzungen der §§ 14, 15a und 15b zulässig durch
 - 1. Observation (§ 54 Abs. 2 SPG), sofern die Observation ansonsten aussichtslos oder wesentlich erschwert wäre unter Einsatz technischer Mittel (§ 54 Abs. 2a SPG);
 - 2. verdeckte Ermittlung (§ 54 Abs. 3 und 3a SPG), wenn die Erfüllung der Aufgabe durch Einsatz anderer Ermittlungsmaßnahmen aussichtslos wäre;
 - 3. Einsatz von Bild- und Tonaufzeichnungsgeräten (§ 54 Abs. 4 SPG); dieser darf verdeckt erfolgen, wenn die Erfüllung der Aufgabe ansonsten aussichtslos wäre;
@@ -185,12 +185,12 @@ und dies im Interesse einer raschen oder zweckmäßigen Aufgabenerfüllung liegt
 - 5. Einholen von Auskünften nach §§ 53 Abs. 3a Z 1 bis 3 und 53 Abs. 3b SPG zu einer Gruppierung nach § 6 Abs. 1 oder einem Betroffenen nach § 6 Abs. 2 sowie zu deren jeweiligen Kontakt- oder Begleitpersonen (§ 12 Abs. 1 Z 4) von Betreibern öffentlicher Telekommunikationsdienste (§ 160 Abs. 3 Z 1 Telekommunikationsgesetz 2021 – TKG 2021, BGBl. I Nr. 190/2021) und sonstigen Diensteanbietern (§ 3 Z 2 E-Commerce-Gesetz – ECG, BGBl. I Nr. 152/2001) sowie Einsatz technischer Mittel zur Lokalisierung von von diesen mitgeführten Endeinrichtungen einschließlich der Feststellung der dazugehörenden internationalen Mobilteilnehmerkennung, wenn die Erfüllung der Aufgabe durch Einsatz anderer Ermittlungsmaßnahmen aussichtslos wäre;
 - 6. Einholen von Auskünften zu Kontaktdaten, Nummer und Art des Reisedokuments sowie Zahlungsinformationen eines Betroffenen nach § 6 Abs. 2, Datum der Buchung, Reiseverlauf, Reisestatus, Flugscheindaten, Zahl und Namen von Mitreisenden im Rahmen von Buchungen von Dienstleistungsunternehmen im Sektor der Personenbeförderung zu einer von ihnen erbrachten Leistung;
 - 7. Einholen von Auskünften über Verkehrsdaten (§ 160 Abs. 3 Z 6 TKG 2021), Zugangsdaten (§ 160 Abs. 3 Z 7 TKG 2021) und Standortdaten (§ 160 Abs. 3 Z 9 TKG 2021), die nicht einer Auskunft nach Abs. 1 Z 5 unterliegen, zu einer Gruppierung nach § 6 Abs. 1 oder einem Betroffenen nach § 6 Abs. 2 von Betreibern öffentlicher Telekommunikationsdienste (§ 160 Abs. 3 Z 1 TKG 2021) und sonstigen Diensteanbietern (§ 3 Z 2 ECG) sowie Einsatz technischer Mittel zur Erfassung von solchen Daten, wenn dies zur Vorbeugung eines verfassungsgefährdenden Angriffs, dessen Verwirklichung mit beträchtlicher Strafe (§ 17 SPG) bedroht ist, erforderlich erscheint und die Erfüllung der Aufgabe durch Einsatz anderer Ermittlungsmaßnahmen aussichtslos wäre.
-(Anm.: Z 8 tritt mit 1.10.2025 in Kraft)
+- 8. Überwachung von Nachrichten und Informationen eines Betroffenen nach § 6 Abs. 2, die über ein Kommunikationsnetz (§ 4 Z 1 TKG 2021) oder einen Dienst der Informationsgesellschaft (§ 1 Abs. 1 Z 2 Notifikationsgesetz 1999 – NotifG 1999, BGBl. I Nr. 183/1999) gesendet, übermittelt oder empfangen werden, wenn dies zur Vorbeugung eines verfassungsgefährdenden Angriffs, dessen Verwirklichung mit einer Freiheitsstrafe, deren Obergrenze mindestens zehn Jahre beträgt, bedroht ist, oder nach § 256 StGB erforderlich erscheint und die Erfüllung der Aufgabe durch Einsatz anderer Ermittlungsmaßnahmen aussichtslos wäre oder dies zur Durchführung einer Ermittlungsmaßnahme nach Z 9 unbedingt erforderlich ist;
 - 9. Überwachung von Nachrichten und Informationen (Z 8), die verschlüsselt gesendet, übermittelt oder empfangen werden, durch Einbringen eines Programms in ein Computersystem (§ 74 Abs. 1 Z 8 StGB) eines Betroffenen nach § 6 Abs. 2 unter Einsatz technischer Mittel und unter den Voraussetzungen der Z 8, wenn die Erfüllung der Aufgabe durch Einsatz anderer Ermittlungsmaßnahmen mit Ausnahme von Z 8 ansonsten aussichtslos wäre.
 Die Ermittlung ist zu beenden, sobald ihre Voraussetzungen wegfallen.
 (1a) In der für den Aufgabenbereich Nachrichtendienst zuständigen Organisationseinheit der Direktion können Ermittlungen gemäß Abs. 1 durch geeignete und besonders geschulte Bedienstete wahrgenommen werden.
-(2) In den Fällen des Abs. 1 Z 5 bis 7 ist die ersuchte Stelle verpflichtet, die Auskünfte zu erteilen. Der Ersatz von Kosten in den Fällen des Abs. 1 Z 5 hinsichtlich § 53 Abs. 3b SPG und des Abs. 1 Z 7 richtet sich nach der Überwachungskostenverordnung – ÜKVO, BGBl. II Nr. 322/2004.
-(3) Beim Einholen von Auskünften nach Abs. 1 Z 7 hat die Direktion der um Auskunft ersuchten Stelle die Verpflichtung nach Abs. 2 und ihren Umfang sowie die Verpflichtung, mit der Ermächtigung verbundene Tatsachen und Vorgänge gegenüber Dritten geheim zu halten, aufzutragen und die entsprechende Ermächtigung des Rechtsschutzsenats anzuführen.
+(2) In den Fällen des Abs. 1 Z 5 bis 8 ist die ersuchte Stelle verpflichtet, die Auskünfte zu erteilen und an der Überwachung von Nachrichten mitzuwirken. Der Ersatz von Kosten in den Fällen des Abs. 1 Z 5 hinsichtlich § 53 Abs. 3b SPG und des Abs. 1 Z 7 bis 8 richtet sich nach der Überwachungskostenverordnung – ÜKVO, BGBl. II Nr. 322/2004.
+(3) Beim Einholen von Auskünften nach Abs. 1 Z 5 und 7 und bei der Überwachung von Nachrichten nach Abs. 1 Z 8 hat die Direktion der ersuchten Stelle die Verpflichtung nach Abs. 2 und ihren Umfang sowie die Verpflichtung, mit der Ermächtigung oder gerichtlichen Bewilligung verbundene Tatsachen und Vorgänge gegenüber Dritten geheim zu halten, aufzutragen und die entsprechende Ermächtigung des Rechtsschutzsenats oder gerichtliche Bewilligung anzuführen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40236113","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
@@ -246,7 +246,7 @@ __________________
 (Anm. 1: Art. 88 Z 12, BGBl. I Nr. 32/2018, lautet: „In § 13 Abs. 1 wird ... und im letzten Satz das Wort „Weiterverarbeitung“ durch das Wort „Verarbeitung“ ersetzt.“. Richtig wäre: „... und im vorletzten Satz ...“.)
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40271575","since":"2025-09-30","amended_by":"BGBl. I Nr. 54/2025"} -->
+<!-- {"label":"§ 14","id":"NOR40271576","since":"2025-10-01","amended_by":"BGBl. I Nr. 54/2025"} -->
 
 **4. Hauptstück**
 **Rechtsschutz auf dem Gebiet des Verfassungsschutzes**
@@ -256,16 +256,36 @@ __________________
 (3) Über die Erteilung der Ermächtigung zu Ermittlungsmaßnahmen gemäß § 11 Abs. 1 Z 2 iVm § 54 Abs. 3 und 3a SPG und § 11 Abs. 1 Z 7 entscheiden der Rechtsschutzbeauftragte und zwei seiner Stellvertreter mit Stimmenmehrheit (Rechtsschutzsenat). Bei Gefahr im Verzug kann der Rechtsschutzbeauftragte die Ermächtigung vorläufig erteilen. In diesem Fall hat er die dem Rechtsschutzsenat angehörenden Stellvertreter unverzüglich zu befassen; wird die Ermächtigung nicht bestätigt, ist die Ermittlungsmaßnahme sogleich zu beenden und die bislang ermittelten Daten sind zu löschen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40271222","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 15","id":"NOR40271577","since":"2025-10-01","amended_by":"BGBl. I Nr. 54/2025"} -->
 
 **Rechte und Pflichten des Rechtsschutzbeauftragten**
 § 15. (1) Die Organisationseinheiten gemäß § 1 Abs. 3 haben dem Rechtsschutzbeauftragten bei der Wahrnehmung seiner Aufgaben jederzeit Einblick in alle erforderlichen Unterlagen und Aufzeichnungen sowie in die Datenverarbeitungen nach § 12 Abs. 1 und 1a zu gewähren, ihm auf Verlangen Abschriften (Ablichtungen) einzelner Aktenstücke unentgeltlich auszufolgen und alle erforderlichen Auskünfte zu erteilen; insofern kann ihm gegenüber eine gesetzliche Pflicht zur Geheimhaltung nicht geltend gemacht werden. Dies gilt jedoch nicht für Auskünfte über die Identität von Personen nach Maßgabe des § 162 StPO.
-(2) Dem Rechtsschutzbeauftragten ist jederzeit Gelegenheit zu geben, die Durchführung der in § 14 Abs. 2 genannten Maßnahmen zu überwachen und alle Räume zu betreten, in denen Aufnahmen oder sonstige Überwachungsergebnisse aufbewahrt werden. Darüber hinaus hat er im Rahmen seiner Aufgabenstellungen die Einhaltung der Pflicht zur Richtigstellung oder Löschung nach § 13 zu überwachen.
-(3) In Verfahren über Beschwerden von Betroffenen einer Aufgabe nach § 6 Abs. 1 oder 2 vor der Datenschutzbehörde, den Verwaltungsgerichten sowie den Gerichtshöfen des öffentlichen Rechts kommt dem Rechtsschutzbeauftragten die Stellung einer mitbeteiligten Amtspartei zu.
+(2) Dem Rechtsschutzbeauftragten ist jederzeit Gelegenheit zu geben, die Durchführung der in § 14 Abs. 2 und 5 genannten Maßnahmen zu überwachen und alle Räume zu betreten, in denen Aufnahmen oder sonstige Überwachungsergebnisse aufbewahrt werden. Darüber hinaus hat er im Rahmen seiner Aufgabenstellungen die Einhaltung der Pflicht zur Richtigstellung oder Löschung nach § 13 zu überwachen.
+(3) In Verfahren über Beschwerden von Betroffenen einer Aufgabe nach § 6 Abs. 1 oder 2 oder im Zusammenhang mit der Überwachung von Nachrichten ab Zustellung des Beschlusses des Bundesverwaltungsgerichtes (§ 15a Abs. 3) vor der Datenschutzbehörde, den Verwaltungsgerichten sowie den Gerichtshöfen des öffentlichen Rechts kommt dem Rechtsschutzbeauftragten die Stellung einer mitbeteiligten Amtspartei zu.
 (4) Der Rechtsschutzbeauftragte erstattet dem Bundesminister für Inneres jährlich bis spätestens 31. März des Folgejahres einen Bericht über seine Tätigkeit und Wahrnehmungen im Rahmen seiner Aufgabenerfüllung nach diesem Bundesgesetz.
 
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR40271578","since":"2025-10-01","amended_by":"BGBl. I Nr. 54/2025"} -->
+
+**Bewilligung der Überwachung von Nachrichten**
+§ 15a. (1) Die Direktion hat vor der Durchführung einer Ermittlungsmaßnahme gemäß § 11 Abs. 1 Z 8 oder 9 eine Bewilligung des nach der Geschäftsverteilung zuständigen Senats des Bundesverwaltungsgerichtes (§ 7 Abs. 1 BVwGG) mittels Antrag einzuholen. Bei Gefahr im Verzug kann die Bewilligung durch den nach der Geschäftsverteilung zuständigen Einzelrichter des Bundesverwaltungsgerichtes (§ 6 BVwGG) erfolgen.
+(2) Der Antrag auf Bewilligung hat zu enthalten:
+- 1. den Namen oder sonstige Identifizierungsmerkmale des Betroffenen nach § 6 Abs. 2 sowie allenfalls einen Hinweis darauf, dass es sich bei diesem um eine in § 155 Abs. 1 Z 1 oder § 157 Abs. 1 Z 2 bis 4 StPO angeführte Person handelt,
+- 2. die Ermächtigung des Rechtsschutzbeauftragten für die Aufgabe nach § 6 Abs. 2 und den Zeitraum, für den diese Ermächtigung erteilt wurde, die Befassung sowie allfällige Äußerung des Rechtsschutzbeauftragten (§ 14 Abs. 4),
+- 3. den befürchteten verfassungsgefährdenden Angriff (§ 11 Abs. 1 Z 8) sowie jene Tatsachen, aus denen sich ein begründeter Gefahrenverdacht für einen solchen Angriff (§ 6 Abs. 2) ergibt,
+- 4. sofern gemäß § 11 Abs. 1 Z 8 erforderlich die Tatsachen, aus denen sich ergibt, dass die Erfüllung der Aufgabe durch Einsatz anderer Ermittlungsmaßnahmen aussichtslos wäre,
+- 5. die Identifizierungsmerkmale der gemäß § 11 Abs. 1 Z 8 zu überwachenden technischen Einrichtung oder des gemäß § 11 Abs. 1 Z 9 zu überwachenden Computersystems,
+- 6. die begehrte Dauer der Überwachung,
+- 7. die Art der Nachrichtenübertragung,
+- 8. bei einer Überwachung gemäß § 11 Abs. 1 Z 9 zusätzlich die beabsichtigte Art des Einsatzes technischer Mittel für die Einbringung des Programms und die zu überwachenden Applikationen,
+- 9. allenfalls die Tatsachen, aus denen sich ergibt, dass Gefahr im Verzug gemäß Abs. 1 letzter Satz vorliegt, sowie
+- 10. sofern gemäß § 15d Abs. 1 letzter Satz erforderlich die besonders schwerwiegenden Gründe, die den Eingriff in das Verbot gemäß § 155 Abs. 1 Z 1 StPO oder die nach § 157 Abs. 1 Z 2 bis 4 StPO geschützten Rechte verhältnismäßig erscheinen lassen.
+§ 13 Abs. 3 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51/1991, gilt.
+(3) Eine Bewilligung darf nur in jenem Umfang und für jenen künftigen Zeitraum erteilt werden, der zur Erfüllung der Aufgabe voraussichtlich erforderlich ist, höchstens aber für die Dauer von drei Monaten; die Stellung eines erneuten Antrages zur Verlängerung der Maßnahme ist zulässig. Der Beschluss des Bundesverwaltungsgerichtes ist der Direktion sowie dem Rechtsschutzbeauftragten (§ 14 Abs. 5) zuzustellen.
+(4) Der Bundesminister für Inneres kann gegen den Beschluss des Bundesverwaltungsgerichtes Revision an den Verwaltungsgerichtshof erheben. Die Revisionsfrist beginnt mit der Zustellung des Beschlusses an die Direktion.
+
 ## § 15b
-<!-- {"label":"§ 15b","id":"NOR40271582","since":"2025-09-30","amended_by":"BGBl. I Nr. 54/2025"} -->
+<!-- {"label":"§ 15b","id":"NOR40271579","since":"2025-10-01","amended_by":"BGBl. I Nr. 54/2025"} -->
 
 § 15b. (1) Bei der Durchführung einer Ermittlungsmaßnahme gemäß § 11 Abs. 1 Z 9 ist technisch sicherzustellen, dass
 - 1. ausschließlich innerhalb des Bewilligungsumfangs und -zeitraums (§ 15a Abs. 3) gesendete, übermittelte oder empfangene Nachrichten und Informationen aus den in der Bewilligung festgelegten Applikationen überwacht werden können,
@@ -278,16 +298,33 @@ Das eingebrachte Programm ist nach dem Stand der Technik gegen unbefugte Nutzung
 - 3. die Angaben zur Identifizierung des zu überwachenden Computersystems und die daran vorgenommenen Veränderungen
 lückenlos dokumentiert werden; die Dokumentation ist nach dem Stand der Technik vor Veränderung, Verlust, Zerstörung oder Schädigung zu schützen. Die Protokollierungspflichten gemäß § 50 DSG bleiben unberührt.
 
+## § 15c
+<!-- {"label":"§ 15c","id":"NOR40271580","since":"2025-10-01","amended_by":"BGBl. I Nr. 54/2025"} -->
+
+**Besonderer Rechtsschutz bei der Überwachung von Nachrichten**
+§ 15c. (1) Gegen die Bewilligung des Bundesverwaltungsgerichtes (§ 15a Abs. 3) steht dem Rechtsschutzbeauftragten das Recht zu, beim Verwaltungsgerichtshof Revision zu erheben.
+(2) Der Rechtsschutzbeauftragte ist berechtigt, jederzeit die nach § 11 Abs. 1 Z 8 oder 9 ermittelten Nachrichten und Informationen direkt und vollumfänglich einzusehen und anzuhören, die Löschung von Nachrichten und Informationen oder Teilen von ihnen, insbesondere bei Überschreitung der Bewilligung, zu verlangen und sich von der ordnungsgemäßen Löschung zu überzeugen. Bei die Verhältnismäßigkeit betreffenden Bedenken (§ 14 Abs. 5) hat er unverzüglich einen begründeten Antrag auf Aufhebung der Bewilligung (§ 15a Abs. 1) beim nach der Geschäftsverteilung zuständigen Senat des Bundesverwaltungsgerichtes (§ 7 Abs. 1 BVwGG) zu stellen; gleichzeitig hat er den Antrag der Direktion zu übermitteln. Der Direktion kommt im Verfahren auf Aufhebung der Bewilligung das Recht zur Stellungnahme zu. Gegen die Aufhebung der Bewilligung ist eine Revision durch den Bundesminister für Inneres nicht zulässig.
+(3) Die Mitglieder des Bundesverwaltungsgerichtes, denen Anträge gemäß Abs. 2 oder § 15a Abs. 1 zugewiesen sind, sowie in diesen Angelegenheiten verwendete Bedienstete des Bundesverwaltungsgerichtes haben sich vor der Wahrnehmung dieser Angelegenheiten einer Vertrauenswürdigkeitsprüfung (§ 2a) zu unterziehen, die alle fünf Jahre zu wiederholen ist. § 2a Abs. 8 zweiter und dritter Satz gilt sinngemäß. Im Rahmen ihrer Aufgabenstellung nach diesem Bundesgesetz kommen diesen Mitgliedern des Bundesverwaltungsgerichtes die Rechte gemäß § 15 Abs. 1 und 2 erster Satz zu.
+(4) Das Bundesverwaltungsgericht erkennt über Anträge nach diesem Bundesgesetz unverzüglich ohne Durchführung einer mündlichen Verhandlung. Im Beschluss sind die wesentlichen Entscheidungsgründe anzuführen.
+(5) Die Kommunikation mit dem Bundesverwaltungsgericht oder sonstigen Rechtsschutzeinrichtungen im Zusammenhang mit einer Ermittlungsmaßnahme nach § 11 Abs. 1 Z 8 oder 9 oder einem diesbezüglichen Rechtsmittel hat über einen sicheren Kommunikationskanal zu erfolgen. Das Bundesverwaltungsgericht sowie sonstige Rechtsschutzeinrichtungen haben sämtliche damit in Zusammenhang stehende Daten getrennt vom sonstigen Aktenbestand zu verwahren und auf geeignete Art und Weise gegen unbefugte Einsichtnahme zu sichern.
+
+## § 15d
+<!-- {"label":"§ 15d","id":"NOR40271581","since":"2025-10-01","amended_by":"BGBl. I Nr. 54/2025"} -->
+
+**Schutz der geistlichen Amtsverschwiegenheit und von Berufsgeheimnissen bei der Überwachung von Nachrichten**
+§ 15d. (1) Über die Bewilligung der Überwachung von Nachrichten nach § 11 Abs. 1 Z 8 oder 9 von nicht der Berufs- oder geistlichen Amtsausübung gewidmeten Computersystemen einer in § 155 Abs. 1 Z 1 oder § 157 Abs. 1 Z 2 bis 4 StPO angeführten Person hat der nach der Geschäftsverteilung zuständige Senat des Bundesverwaltungsgerichtes (§ 7 Abs. 1 BVwGG) zu entscheiden. § 15a Abs. 1 letzter Satz kommt nicht zur Anwendung. Sofern es sich um ein auch der Berufs- oder geistlichen Amtsausübung gewidmetes Computersystem handelt, darf die Überwachung überdies nur bewilligt werden, wenn besonders schwerwiegende Gründe vorliegen, die diesen Eingriff verhältnismäßig erscheinen lassen.
+(2) Nachrichten und Informationen, die gemäß § 9 Abs. 1 dritter Satz nicht verarbeitet werden dürfen, sind unverzüglich zu löschen. § 15b Abs. 4 kommt nicht zur Anwendung.
+
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40236117","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
+<!-- {"label":"§ 16","id":"NOR40271583","since":"2025-10-01","amended_by":"BGBl. I Nr. 54/2025"} -->
 
 **Information Betroffener**
 § 16. (1) Nimmt der Rechtsschutzbeauftragte wahr, dass durch Verarbeiten personenbezogener Daten Rechte von Betroffenen einer Aufgabe nach § 6 Abs. 1 oder 2 oder im Rahmen der Datenverarbeitungen gemäß § 12 Abs. 1 und 1a verletzt worden sind, die von dieser Verarbeitung keine Kenntnis haben, so ist er zu deren Information oder, sofern eine solche aus den Gründen des § 43 Abs. 4 DSG nicht erfolgen kann, zur Erhebung einer Beschwerde an die Datenschutzbehörde nach § 90 SPG verpflichtet. In einem solchen Verfahren vor der Datenschutzbehörde ist auf § 43 Abs. 4 DSG über die Beschränkung des Auskunftsrechtes Bedacht zu nehmen.
-(2) Nach Ablauf der Zeit, für die die Ermächtigung erteilt wurde, ist der Betroffene einer Aufgabe nach § 6 Abs. 1 oder 2 von den Organisationseinheiten gemäß § 1 Abs. 3 über Grund, Art und Dauer sowie die Rechtsgrundlage der gesetzten Maßnahmen nachweislich zu informieren. Über die durchgeführte Information ist der Rechtsschutzbeauftragte in Kenntnis zu setzen.
-(3) Die Information kann mit Zustimmung des Rechtsschutzbeauftragten aufgeschoben werden, solange durch sie die Aufgabenerfüllung gefährdet wäre, und unterbleiben, wenn der Betroffene bereits nachweislich Kenntnis erlangt hat, die Information des Betroffenen unmöglich ist oder aus den Gründen des § 43 Abs. 4 DSG nicht erfolgen kann.
+(2) Nach Ablauf der Zeit, für die die Ermächtigung erteilt wurde, ist der Betroffene einer Aufgabe nach § 6 Abs. 1 oder 2 von den Organisationseinheiten gemäß § 1 Abs. 3 über Grund, Art und Dauer sowie die Rechtsgrundlage der gesetzten Maßnahmen, insbesondere die Durchführung einer Überwachung von Nachrichten nach § 11 Abs. 1 Z 8 oder 9, nachweislich zu informieren. Gemeinsam mit der Information über die Durchführung einer Überwachung von Nachrichten nach § 11 Abs. 1 Z 8 oder 9 ist dem Betroffenen der Beschluss des Bundesverwaltungsgerichtes (§ 15a Abs. 3) zuzustellen. Darüber hinaus sind über die Durchführung einer Überwachung von Nachrichten nach § 11 Abs. 1 Z 8 oder 9 auch jene Personen, an die oder von denen Nachrichten gesendet, übermittelt oder empfangen wurden, die gemäß § 15b Abs. 3 weiterverarbeitet wurden, nachweislich zu informieren, sofern ihre Identität bekannt oder ohne erheblichen Verfahrensaufwand feststellbar ist. Über die durchgeführte Information ist der Rechtsschutzbeauftragte in Kenntnis zu setzen.
+(3) Die Information gemäß Abs. 2 kann mit Zustimmung des Rechtsschutzbeauftragten aufgeschoben werden, solange durch sie die Aufgabenerfüllung gefährdet wäre, und unterbleiben, wenn die zu informierende Person bereits nachweislich Kenntnis erlangt hat, die Information unmöglich ist oder aus den Gründen des § 43 Abs. 4 DSG nicht erfolgen kann.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40271589","since":"2025-09-30","amended_by":"BGBl. I Nr. 54/2025"} -->
+<!-- {"label":"§ 17","id":"NOR40271584","since":"2025-10-01","amended_by":"BGBl. I Nr. 54/2025"} -->
 
 **Berichte über den Verfassungsschutz**
 § 17. (1) Die Direktion hat unter Einbeziehung der Tätigkeiten der für Staatsschutz zuständigen Organisationseinheiten der Landespolizeidirektionen jährlich einen Bericht zu erstellen, mit dem die Öffentlichkeit, unter Einhaltung von gesetzlichen Verschwiegenheitspflichten, über aktuelle und mögliche verfassungsschutzrelevante Entwicklungen informiert wird.
