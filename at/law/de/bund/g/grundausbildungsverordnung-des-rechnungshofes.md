@@ -67,7 +67,7 @@ language_status: "official"
 (2) Jede neue Mitarbeiterin und jeder neue Mitarbeiter hat zum nächstmöglichen Termin nach Dienstantritt die im Rahmen der Einführungsphase vorgesehenen IT-Schulungen zu absolvieren sowie die Einführungsveranstaltung des Rechnungshofes zu besuchen. Im Rahmen der Einführungsveranstaltung erfolgt insbesondere die Vorstellung der einzelnen Organisationseinheiten sowie der Aufgaben des Rechnungshofes.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40263801","since":"2024-07-17"} -->
+<!-- {"label":"§ 7","id":"NOR40271151","since":"2025-10-01","amended_by":"BGBl. II Nr. 168/2025"} -->
 
 **Theoretische Ausbildung**
 § 7. (1) Die theoretische Ausbildung für Prüferinnen und Prüfer der Verwendungs- bzw. Entlohnungsgruppe A1 bzw. v1 sowie der Verwendungsgruppe A2 in den Funktionsgruppen 7 und 8 bzw. der Entlohnungsgruppe v2 in den Bewertungsgruppen 5 und 6 setzt sich zusammen aus:
@@ -75,23 +75,22 @@ language_status: "official"
 - 2. der Absolvierung des Moduls Dienst- und Besoldungsrecht (im Ausmaß von 16 Unterrichtseinheiten) am Rechnungshof.
 (2) Der Universitätslehrgang Public Auditing gemäß Abs. 1 Z 1 vermittelt eine fundierte fachspezifische und praxisnahe Ausbildung für Prüferinnen und Prüfer der Institutionen der öffentlichen Finanzkontrolle. Er dauert drei Semester und umfasst 60 ECTS-Anrechnungspunkte. Davon entfallen auf folgende Module:
 | Modul | ECTS-Punkte |
-| Stellung und Funktion in der öffentlichen Finanzkontrolle | 1,5 |
-| Prüfungsprozesse und -standards in der öffentlichen Finanzkontrolle I | 1,5 |
-| Prüfungsprozesse und -standards in der öffentlichen Finanzkontrolle II | 3,0 |
-| Erhebungsmethoden in der öffentlichen Finanzkontrolle | 3,0 |
+| Stellung und Funktion der öffentlichen Finanzkontrolle | 2,0 |
+| Prüfungsprozesse und -standards in der öffentlichen Finanzkontrolle | 4,0 |
+| Datenanalyse und Künstliche Intelligenz in der öffentlichen Finanzkontrolle | 4,0 |
 | Prüfung des Rechnungswesens öffentlicher Haushalte | 8,0 |
 | Prüfungsrelevante Aspekte des IKS/Compliance/Wertemanagement | 3,0 |
 | Prüfungsrelevante Aspekte im Prozess- und Projektmanagement | 3,0 |
-| Public Management | 3,0 |
+| Public Management | 2,0 |
 | Rechtliche Grundlagen in der öffentlichen Finanzkontrolle | 5,0 |
 | Grundlagen des Finanzmanagements | 5,0 |
-| Management Skills in der öffentlichen Finanzkontrolle | 6,0 |
-| Evidence-based reporting | 1,5 |
-| Grundlagen der Ethik im Prüfungsprozess | 1,5 |
+| Soft Skills in der öffentlichen Finanzkontrolle | 5,0 |
+| Schreiben von Prüfberichten | 2,0 |
+| Grundlagen der Ethik im Prüfungsprozess | 2,0 |
 | Praxisprojekt | 10,0 |
 | Projektarbeit | 5,0 |
 | Summe | 60,0 |
-Der Studienplan für den Universitätslehrgang Public Auditing, Mitteilungsblatt 27. Stück, Nr. 127 vom 5. April 2017 ist einzuhalten.
+Der Studienplan für den Universitätslehrgang Public Auditing, Mitteilungsblatt der Wirtschaftsuniversität Wien, 17. Stück, Nr. 101 vom 29. Jänner 2025, ist einzuhalten.
 (3) Mitarbeiterinnen und Mitarbeiter der Verwendungsgruppe A2 in den Funktionsgruppen 1 bis 6 bzw. der Entlohnungsgruppe v2 in den Bewertungsgruppen 1 bis 4 haben den Basislehrgang für v2 an der Verwaltungsakademie des Bundes im Ausmaß von 80 Unterrichtseinheiten zu absolvieren. Davon entfallen auf folgende Fächer:
 | Fach | Unterrichtseinheiten |
 | Einführung | 8 |
@@ -175,7 +174,7 @@ Der Studienplan für den Universitätslehrgang Public Auditing, Mitteilungsblatt
 § 12. Aus Gründen der Zweckmäßigkeit können auch von anderen Bundesdienststellen oder von Einrichtungen außerhalb des Bundes organisierte Ausbildungsmodule in Anspruch genommen werden. Der erfolgreiche Besuch solcher Ausbildungsmodule kann auf die Grundausbildung nach den Grundsätzen des § 30 BDG 1979 angerechnet werden. Anrechnungen sowie der Prüfungserfolg sind im Zeugnis festzuhalten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40271152","since":"2025-07-26","amended_by":"BGBl. II Nr. 168/2025"} -->
+<!-- {"label":"§ 13","id":"NOR40271153","since":"2025-10-01","amended_by":"BGBl. II Nr. 168/2025"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 13. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt die Grundausbildungsverordnung des Rechnungshofes, BGBl. II Nr. 414/2003, außer Kraft.
