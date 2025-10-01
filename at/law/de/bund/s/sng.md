@@ -254,6 +254,9 @@ __________________
 § 14. (1) Dem Rechtsschutzbeauftragten (§ 91a SPG) obliegt der besondere Rechtsschutz bei den Aufgaben nach § 6 Abs. 1 und 2 sowie die Kontrolle der Datenverarbeitungen nach § 12 Abs. 6.
 (2) Die Organisationseinheiten gemäß § 1 Abs. 3, denen sich eine Aufgabe gemäß § 6 Abs. 1 oder 2 stellt, haben vor der Durchführung der Aufgabe die Ermächtigung des Rechtsschutzbeauftragten im Wege des Bundesministers für Inneres einzuholen. Dasselbe gilt, wenn beabsichtigt ist, besondere Ermittlungsmaßnahmen nach § 11 Abs. 1 Z 1 bis 7 zu setzen oder gemäß § 10 Abs. 4 ermittelte Daten weiterzuverarbeiten. Jede Einholung einer Ermächtigung ist entsprechend zu begründen, insbesondere sind darin die Gründe für den Einsatz einer Vertrauensperson (§ 11 Abs. 1 Z 2 iVm § 54 Abs. 3 und 3a SPG) anzuführen. Eine Ermächtigung ist zu begründen und darf nur in jenem Umfang und für jenen Zeitraum erteilt werden, der zur Erfüllung der Aufgabe voraussichtlich erforderlich ist, höchstens aber für die Dauer von sechs Monaten; Verlängerungen sind zulässig. Eine Ermächtigung gemäß § 11 Abs. 1 Z 7 darf nur für jenen künftigen oder auch vergangenen Zeitraum erteilt werden, der zur Erfüllung der Aufgabe voraussichtlich erforderlich ist.
 (3) Über die Erteilung der Ermächtigung zu Ermittlungsmaßnahmen gemäß § 11 Abs. 1 Z 2 iVm § 54 Abs. 3 und 3a SPG und § 11 Abs. 1 Z 7 entscheiden der Rechtsschutzbeauftragte und zwei seiner Stellvertreter mit Stimmenmehrheit (Rechtsschutzsenat). Bei Gefahr im Verzug kann der Rechtsschutzbeauftragte die Ermächtigung vorläufig erteilen. In diesem Fall hat er die dem Rechtsschutzsenat angehörenden Stellvertreter unverzüglich zu befassen; wird die Ermächtigung nicht bestätigt, ist die Ermittlungsmaßnahme sogleich zu beenden und die bislang ermittelten Daten sind zu löschen.
+(4) Die Direktion hat vor Beantragung der Bewilligung einer Ermittlungsmaßnahme nach § 11 Abs. 1 Z 8 oder 9 beim Bundesverwaltungsgericht den Rechtsschutzbeauftragten zu befassen und ihm Gelegenheit zur Äußerung binnen drei Werktagen, wobei Samstage nicht als Werktage gelten, zu geben. Der Antrag darf erst nach Ablauf dieser Frist oder Vorliegen einer entsprechenden Äußerung des Rechtsschutzbeauftragten an das Bundesverwaltungsgericht gestellt werden.
+(5) Dem Rechtsschutzbeauftragten obliegt außerdem die Prüfung der Bewilligung und begleitende Kontrolle der Durchführung einer in § 11 Abs. 1 Z 8 und 9 angeführten Ermittlungsmaßnahme (§ 15a bis § 15d), insbesondere die Prüfung, dass während der Durchführung die Bewilligung nicht überschritten wird und die Ermittlungsmaßnahme nur solange durchgeführt wird, als die Verhältnismäßigkeit gewahrt ist (§ 15c Abs. 2).
+(6) Die Direktion hat vor der erstmaligen Inbetriebnahme eines Programms gemäß § 11 Abs. 1 Z 9 den Bundesminister für Inneres zu verständigen. Dieser hat dem Rechtsschutzbeauftragten Gelegenheit zur Äußerung, ob das Programm den rechtlichen Anforderungen, insbesondere gemäß § 15b Abs. 1, entspricht, binnen drei Monaten zu geben. Der tatsächliche Einsatz des Programms darf erst nach Ablauf dieser Frist oder Vorliegen einer entsprechenden Äußerung des Rechtsschutzbeauftragten erfolgen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40271577","since":"2025-10-01","amended_by":"BGBl. I Nr. 54/2025"} -->
@@ -287,6 +290,7 @@ __________________
 ## § 15b
 <!-- {"label":"§ 15b","id":"NOR40271579","since":"2025-10-01","amended_by":"BGBl. I Nr. 54/2025"} -->
 
+**Besondere Bestimmungen für die Durchführung der Überwachung von Nachrichten**
 § 15b. (1) Bei der Durchführung einer Ermittlungsmaßnahme gemäß § 11 Abs. 1 Z 9 ist technisch sicherzustellen, dass
 - 1. ausschließlich innerhalb des Bewilligungsumfangs und -zeitraums (§ 15a Abs. 3) gesendete, übermittelte oder empfangene Nachrichten und Informationen aus den in der Bewilligung festgelegten Applikationen überwacht werden können,
 - 2. an dem zu überwachenden Computersystem keine dauerhaften Beschädigungen eintreten und nur Veränderungen vorgenommen werden, die für die Nachrichtenüberwachung unerlässlich sind, und
@@ -297,6 +301,12 @@ Das eingebrachte Programm ist nach dem Stand der Technik gegen unbefugte Nutzung
 - 2. der Zeitpunkt der Einbringung des Programms und
 - 3. die Angaben zur Identifizierung des zu überwachenden Computersystems und die daran vorgenommenen Veränderungen
 lückenlos dokumentiert werden; die Dokumentation ist nach dem Stand der Technik vor Veränderung, Verlust, Zerstörung oder Schädigung zu schützen. Die Protokollierungspflichten gemäß § 50 DSG bleiben unberührt.
+(3) Die Direktion hat die nach § 11 Abs. 1 Z 8 oder 9 ermittelten Nachrichten und Informationen zu prüfen und diejenigen weiterzuverarbeiten, die für die Vorbeugung jenes verfassungsgefährdenden Angriffs, für den die Maßnahme bewilligt wurde, erforderlich sind (§ 9 Abs. 1) oder nach Abs. 4 weiterverarbeitet werden dürfen. Alle anderen Nachrichten und Informationen sind unverzüglich zu löschen (§ 63 SPG).
+(4) Ergeben sich aus den ermittelten Nachrichten und Informationen Hinweise auf
+- 1. einen begründeten Gefahrenverdacht für einen anderen verfassungsgefährdenden Angriff als jenen, für den die Maßnahme bewilligt wurde, oder eine Gruppierung nach § 6 Abs. 1, hat die Direktion unverzüglich die Ermächtigung des Rechtsschutzbeauftragten für die Aufgabe nach § 6 Abs. 1 oder 2 einzuholen und diese Nachrichten und Informationen bis zum Vorliegen der Ermächtigung gesondert zu verwahren;
+- 2. ein geplantes (§ 16 Abs. 3 SPG) oder begangenes Verbrechen (§ 17 StGB), ausgenommen strafbare Handlungen nach dem sechsten Abschnitt des StGB, ist darüber die zuständige Sicherheitsbehörde oder Staatsanwaltschaft (§ 100 StPO) zu verständigen.
+Erteilt der Rechtsschutzbeauftragte die Ermächtigung gemäß Z 1 nicht, sind diese Nachrichten und Informationen zu löschen.
+(5) Der Bund haftet für vermögensrechtliche Nachteile, die durch die Durchführung einer Überwachung von Nachrichten nach diesem Bundesgesetz entstanden sind. Der Ersatzanspruch ist ausgeschlossen, wenn der Geschädigte die Durchführung der Ermittlungsmaßnahme vorsätzlich herbeigeführt hat. Weitergehende Ansprüche bleiben unberührt. Auf das Verfahren ist das Amtshaftungsgesetz, BGBl. Nr. 20/1949, anzuwenden.
 
 ## § 15c
 <!-- {"label":"§ 15c","id":"NOR40271580","since":"2025-10-01","amended_by":"BGBl. I Nr. 54/2025"} -->
@@ -337,7 +347,7 @@ lückenlos dokumentiert werden; die Dokumentation ist nach dem Stand der Technik
 - 2. anschließend jährlich bis spätestens 31. März des Folgejahres über die innerhalb des vergangenen Kalenderjahres angefallenen Gesamtkosten im Zusammenhang mit der Überwachung von Nachrichten nach § 11 Abs. 1 Z 9
 zu berichten.
 (4) Den Bericht des Rechtsschutzbeauftragten gemäß § 15 Abs. 4 hat der Bundesminister für Inneres dem Ständigen Unterausschuss zu übermitteln.
-(5) Der Rechtsschutzbeauftragte hat dem Ständigen Unterausschuss für Auskünfte über wesentliche Entwicklungen zur Verfügung zu stehen; zudem steht es dem Rechtsschutzbeauftragten frei, in solchen Angelegenheiten jederzeit von sich aus an den Ständigen Unterausschuss heranzutreten. In einem solchen Fall hat er seine Absicht dem Vorsitzenden des Ständigen Unterausschusses mitzuteilen.
+(5) Der Rechtsschutzbeauftragte hat dem Ständigen Unterausschuss für Auskünfte über wesentliche Entwicklungen, insbesondere seine Kontrolltätigkeit nach § 14 Abs. 6, zur Verfügung zu stehen; zudem steht es dem Rechtsschutzbeauftragten frei, in solchen Angelegenheiten jederzeit von sich aus an den Ständigen Unterausschuss heranzutreten. In einem solchen Fall hat er seine Absicht dem Vorsitzenden des Ständigen Unterausschusses mitzuteilen.
 
 ## § 17a
 <!-- {"label":"§ 17a","id":"NOR40271585","since":"2025-09-30","amended_by":"BGBl. I Nr. 54/2025"} -->
