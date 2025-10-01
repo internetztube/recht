@@ -878,7 +878,7 @@ gelegenen Gründen abweichend von Abs. 2 eine Meldepflicht verfügen, sofern dad
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 119/2016)
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40267037","since":"2025-01-01","amended_by":"BGBl. I Nr. 155/2024"} -->
+<!-- {"label":"§ 66","id":"NOR40271558","since":"2025-10-01","amended_by":"BGBl. I Nr. 54/2025"} -->
 
 **Gehalt des Richters**
 § 66.
@@ -901,7 +901,7 @@ Ein festes Gehalt gebührt:
 - 3. der Präsidentin oder dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 17 052,5 €,
 - 4. der Präsidentin oder dem Präsidenten des Bundesverwaltungsgerichts und des Bundesfinanzgerichts im Ausmaß von 14 120,3 €.
 (2) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach dem für die Vorrückung in höhere Bezüge maßgebenden Besoldungsdienstalter. Für die Vorrückungen ist § 8 Abs. 1 und 2 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, dass anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
-(3) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind bei Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft.
+(3) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind bei Richterinnen und Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz und des Bundesverwaltungsgerichts Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft.
 (4) Die Richterin oder der Richter der Gehaltsgruppe R 1a oder R 1b erreicht die Gehaltsstufe 4 nur dann, wenn sie oder er mindestens eine ihrem oder seinem Besoldungsdienstalter entsprechende Durchschnittsleistung erbringt.
 (5) Die Vorrückung des Richters wird aufgeschoben
 - 1. durch Einleitung eines Disziplinarverfahrens bis zu dessen Abschluß,
