@@ -191,7 +191,7 @@ kann bei Bedarf die Besorgung von Angelegenheiten der Gerichtsbarkeit übertrage
 (2) Sachverständige, Dolmetscher und Dolmetscherinnen sind verpflichtet, die ihnen ausschließlich aus ihrer Tätigkeit im Verfahren bekanntgewordenen Tatsachen geheim zu halten, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40146350","since":"2014-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40271554","since":"2025-10-01","amended_by":"BGBl. I Nr. 54/2025"} -->
 
 **3. Abschnitt**
 **Gang und Führung der Geschäfte des Bundesverwaltungsgerichtes**
@@ -203,6 +203,7 @@ kann bei Bedarf die Besorgung von Angelegenheiten der Gerichtsbarkeit übertrage
 - 4. die Einrichtung von Kammern und ihre Geschäftsgebiete sowie die in den einzelnen Kammern zusammengefassten Einzelrichter und Senate.
 (2) Der Präsident hat den Entwurf einer Geschäftsverteilung für das nächste Geschäftsverteilungsjahr vom 2. November bis einschließlich 25. November zur Einsicht aufzulegen (Einsichtsfrist). Jedes Mitglied des Bundesverwaltungsgerichtes ist berechtigt, während der Einsichtsfrist schriftliche Einwendungen gegen den Entwurf zu erheben. Die Einwendungen müssen eine Begründung und einen Abänderungsantrag enthalten. Der Geschäftsverteilungsausschuss hat vor dem Geschäftsverteilungsbeschluss über die Einwendungen zu beraten. Eine abgesonderte Beschlussfassung über die Einwendungen hat zu unterbleiben. Soweit der Geschäftsverteilungsbeschluss vom Entwurf abweicht oder Einwendungen nicht berücksichtigt, ist er zu begründen. Die Begründung ist möglichst bald nach der Beschlussfassung, jedenfalls jedoch in der Zeit vom 1. bis einschließlich 15. Februar zur Einsicht bereit zu halten.
 (3) Die Verteilung der Geschäfte nach Abs. 1 Z 3 hat so zu erfolgen, dass insgesamt eine möglichst gleichmäßige Auslastung aller Einzelrichter und Senate des Bundesverwaltungsgerichtes erreicht wird, wobei die Wahrnehmung von Vertretungsaufgaben oder von Aufgaben der Justizverwaltung entsprechend zu berücksichtigen ist, und dass eine die Rechtsschutzinteressen der Parteien wahrende Rechtspflege sichergestellt ist. Rechtssachen, in denen bereits eine mündliche Verhandlung stattgefunden hat, sind tunlichst bei jenem Einzelrichter oder Senat zu belassen, von dem sie bisher geführt worden sind.
+(3a) Rechtssachen nach dem Staatsschutz- und Nachrichtendienst-Gesetz (SNG), BGBl. I Nr. 5/2016, sind nur jenen Richterinnen und Richtern zuzuweisen, die als vertrauenswürdig nach Maßgabe einer zuvor durchgeführten Vertrauenswürdigkeitsprüfung nach § 15c Abs. 3 SNG gelten.
 (4) Wegen Veränderungen im Personalstand, wegen Überlastung oder zu geringer Beschäftigung einzelner Mitglieder oder Senate oder aus anderen wichtigen Gründen kann die Geschäftsverteilung vom Geschäftsverteilungsausschuss auch während des Geschäftsverteilungsjahres geändert werden. Diesfalls sollen Rechtssachen, in denen bereits eine mündliche Verhandlung stattgefunden hat, tunlichst vom bisherigen Einzelrichter oder Senat zu Ende geführt werden. Wenn möglich, sollen die Senate hiezu in derselben Zusammensetzung wie bisher zusammentreten.
 (5) Beschließt der Geschäftsverteilungsausschuss nötige Änderungen der Geschäftsverteilung im Sinne des Abs. 4 nicht innerhalb von sechs Wochen, so hat der Präsident diese Änderungen durch Erlassung einer vorläufigen Geschäftsverteilung vorzunehmen. In diesem Fall hat der Präsident unverzüglich den Geschäftsverteilungsausschuss zur Beschlussfassung über die endgültige Geschäftsverteilung zu einer Sitzung einzuberufen, die spätestens vier Wochen nach Erlassung der vorläufigen Geschäftsverteilung stattzufinden hat. Mit der Beschlussfassung über die endgültige Geschäftsverteilung tritt die vorläufige Geschäftsverteilung außer Kraft.
 (6) Hat der Geschäftsverteilungsausschuss bis zum Ablauf des Geschäftsverteilungsjahres keine Geschäftsverteilung beschlossen, so gilt die bisherige Geschäftsverteilung bis zur Beschlussfassung über eine neue Geschäftsverteilung weiter.
@@ -223,6 +224,14 @@ Die Geschäftsverteilungsübersicht ist durch Aushang an der Amtstafel zur öffe
 § 16. (1) Für jeden Einzelrichter und Senat ist eine Gerichtsabteilung zu eröffnen. Für den Präsidenten, den Vizepräsidenten, den Leiter der Evidenzstelle und den Leiter der Controllingstelle sind mit deren Zustimmung Gerichtsabteilungen zu eröffnen. Die Geschäftsverteilung des Bundesverwaltungsgerichtes hat auch Regelungen für die Vertretung der einzelnen Gerichtsabteilungen zu enthalten, wobei für den Leiter der Gerichtsabteilung eine ausreichende Zahl von Vertretern und die Reihenfolge, in der die Vertreter einzutreten haben, zu bestimmen sind.
 (2) In der Geschäftsverteilung ist auf Vorschlag des Präsidenten vorzusehen, dass die Gerichtsabteilungen (Einzelrichter und Senate) auf Grund des sachlichen Zusammenhangs ihrer Geschäfte zu Kammern zusammenzufassen sind. Die Kammervorsitzenden und ihre Stellvertreter werden vom Präsidenten nach Anhörung des Personalsenates für die Dauer von sechs Jahren bestellt und können vom Präsidenten jederzeit aus wichtigen dienstlichen Gründen abberufen werden. Die Bestellung bedarf der Zustimmung des betroffenen Mitglieds. Wird eine Kammer aufgelöst, so endet damit auch das Amt des Kammervorsitzenden und des Stellvertreters.
 (3) Der Kammervorsitzende hat die Kammer nach Maßgabe der Geschäftseinteilung für Justizverwaltungssachen zu leiten und unter der Verantwortung des Präsidenten bei voller Wahrung der richterlichen Unabhängigkeit auf eine möglichst einheitliche Rechtsprechung innerhalb der Kammer Bedacht zu nehmen. Der Kammervorsitzende hat den Präsidenten in den Angelegenheiten des § 18 Abs. 3 zu unterstützen. Der Kammervorsitzende hat dem Präsidenten und dem Leiter der Evidenzstelle über Erkenntnisse oder Beschlüsse, die von der bisherigen Rechtsprechung abweichen, zu berichten.
+
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR40271557","since":"2025-10-01","amended_by":"BGBl. I Nr. 54/2025"} -->
+
+**Rufbereitschaft und Journaldienst**
+§ 16a. (1) Beim Bundesverwaltungsgericht hat außerhalb der gerichtlichen Amtsstunden die erforderliche Anzahl an Richterinnen und Richtern Rufbereitschaft zu leisten. Die Einteilung der Richterinnen und Richter zur Rufbereitschaft hat der Geschäftsverteilungsausschuss so vorzunehmen, dass eine möglichst gleichmäßige Heranziehung der Richterinnen und Richter erfolgt. Die Einteilung kann von den betroffenen Richterinnen und Richtern einvernehmlich gegen vorherige Meldung an die Präsidentin oder den Präsidenten abgeändert werden.
+(2) Während der Rufbereitschaft hat die Richterin oder der Richter ihren oder seinen Aufenthalt so zu wählen, dass sie oder er unter Verwendung der zur Verfügung stehenden technischen Kommunikationsmittel jederzeit erreichbar ist und binnen kürzester Zeit anstelle der oder des sonst nach der Geschäftsverteilung zuständigen Richterin oder Richters außerhalb der gerichtlichen Amtsstunden anfallende Amtshandlungen vornehmen kann, mit deren Durchführung nicht bis zum Beginn der nächsten gerichtlichen Amtsstunden oder des nächsten Journaldienstes zugewartet werden kann.
+(3) Die Bundesministerin oder der Bundesminister für Justiz kann nach Maßgabe des durchschnittlichen Anfalls dringlicher Amtshandlungen anordnen, dass während bestimmter Zeiträume anstelle der Rufbereitschaft Journaldienst zu leisten ist. Während des Journaldienstes hat jede und jeder für den betreffenden Tag zur Rufbereitschaft eingeteilte Richterin oder Richter ihren oder seinen Dienst zu versehen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40146352","since":"2014-01-01"} -->
@@ -252,10 +261,16 @@ Die Geschäftsverteilungsübersicht ist durch Aushang an der Amtstafel zur öffe
 (2) In der Geschäftsordnung kann insbesondere festgelegt werden, wann (Amtsstunden) und wo (Dienststelle am Sitz, Außenstelle) Schriftsätze beim Bundesverwaltungsgericht eingebracht werden können. Schriftsätze, die im elektronischen Verkehr übermittelt oder im Wege des elektronischen Rechtsverkehrs eingebracht worden sind, gelten mit dem Tag ihrer Einbringung als eingebracht, und zwar auch dann, wenn sie nach dem Ende der Amtsstunden eingebracht wurden; allfällige Pflichten des Bundesverwaltungsgerichtes zur Vornahme bestimmter Handlungen werden diesfalls jedoch frühestens mit dem Wiederbeginn der Amtsstunden ausgelöst.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40146355","since":"2014-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40271555","since":"2025-10-01","amended_by":"BGBl. I Nr. 54/2025"} -->
 
 **Veröffentlichung**
-§ 20. Erkenntnisse und Beschlüsse, die nicht bloß verfahrensleitend sind, sind in anonymisierter Form im Rechtsinformationssystem des Bundes (RIS) zu veröffentlichen.
+§ 20. Erkenntnisse und nicht bloß verfahrensleitende Beschlüsse sind in anonymisierter Form im Rechtsinformationssystem des Bundes (RIS) zu veröffentlichen. Von dieser Veröffentlichungspflicht ausgenommen bleiben
+- 1. Erkenntnisse und Beschlüsse in Form von gekürzten Ausfertigungen im Sinne des § 29 Abs. 5 VwGVG und § 50 Abs. 2 iVm § 29 Abs. 5 VwGVG,
+- 2. Erkenntnisse und Beschlüsse, die im Zusammenhang mit einem anderen Erkenntnis oder Beschluss gleichlautend ergehen,
+- 3. Beschlüsse betreffend Einstellung oder Gegenstandslosigkeit des Verfahrens,
+- 4. Berichtigungsbeschlüsse gemäß § 62 Abs. 4 AVG,
+- 5. Beschlüsse über die Bestimmung der Gebühren der nichtamtlichen Sachverständigen, Dolmetscherinnen und Dolmetscher nach § 17 VwGVG iVm §§ 53a und 53b AVG sowie
+- 6. Beschlüsse über Anträge auf Erlassung einer Maßnahme nach § 11 Abs. 1 Z 8 oder 9 SNG.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40214141","since":"2019-07-01","amended_by":"BGBl. I Nr. 44/2019"} -->
