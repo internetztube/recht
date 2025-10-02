@@ -33,7 +33,8 @@ language_status: "official"
 § 3. Die Verwaltungsgesellschaft hat sich bei der Meldestelle vor erstmaliger Hinterlegung von Unterlagen nach § 129 Abs. 2 InvFG 2011 mittels unterfertigten Formulars anzumelden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40131219","since":"2011-09-01"} -->
+<!-- {"label":"§ 4","id":"NOR40271971","since":"2025-10-02","amended_by":"BGBl. II Nr. 207/2025"} -->
 
 **Inkrafttreten**
-§ 4. Diese Verordnung tritt mit 1. September 2011 in Kraft.
+§ 4. (1) Diese Verordnung tritt mit 1. September 2011 in Kraft.
+(2) § 1, § 2 Abs. 1 zweiter Satz, Abs. 2 und 3 sowie § 3 in der Fassung der Verordnung BGBl. II Nr. 207/2025 treten mit 1. November 2025 in Kraft und sind auf Übermittlungen anwendbar, die nach dem 31. Dezember 2026 erfolgen.
