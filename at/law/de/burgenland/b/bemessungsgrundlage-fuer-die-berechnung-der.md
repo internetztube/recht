@@ -45,11 +45,16 @@ language_status: "official"
 (6) Die im Jahr 2025 zu entrichtende Abgabe für Windkraft- und Photovoltaikanlagen wird gemäß § 22e Abs. 6 Bgld. RPG 2019 um 36,61% erhöht.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40025744","since":"2023-06-30"} -->
+<!-- {"label":"§ 3","id":"LBG40028609","since":"2025-10-11","amended_by":"LGBl. Nr. 76/2025"} -->
 
 **§ 3**
 **Inkrafttreten, Außerkrafttreten**
 (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-(2) Diese Verordnung tritt außer Kraft, wenn die Tarifförderung gemäß Bundesgesetz über die Förderung der Elektrizitätserzeugung aus erneuerbaren Energieträgern (Ökostromgesetz 2012 - ÖSG 2012), BGBl. I Nr. 75/2011, in der Fassung des Gesetzes BGBl. I Nr. 150/2021, unter folgende Sätze sinkt:
+(2) Diese Verordnung tritt außer Kraft, wenn die Tarifförderung gemäß Bundesgesetz über die Förderung der Elektrizitätserzeugung aus erneuerbaren Energieträgern (Ökostromgesetz 2012 - ÖSG 2012), BGBl. I Nr. 75/2011, in der Fassung des Bundesgesetzes BGBl. I Nr. 198/2023, unter folgende Sätze sinkt:
 - 1. bei Windkraftanlagen unter 6,8 Cent pro Megawatt
 - 2. bei Photovoltaikanlagen unter 7 Cent pro Hektar beanspruchter Fläche
+(3) In der Fassung der Verordnung LGBl. Nr. 76/2025 treten in Kraft:
+- 1. §§ 1, 2 Abs. 1 bis 3 mit 20. Dezember 2024,
+- 2. § 2 Abs. 4 mit 1. Jänner 2023,
+- 3. § 2 Abs. 5 mit 1. Jänner 2024 und
+- 4. § 3 Abs. 2 mit dem der Kundmachung folgenden Tag.
