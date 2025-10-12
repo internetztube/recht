@@ -13,7 +13,7 @@ language_status: "official"
 # Grenzkontrollgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40239029","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40239035","since":"2025-10-12","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **1. ABSCHNITT**
 **Begriffsbestimmungen**
@@ -139,7 +139,7 @@ einzusetzen und personenbezogene Daten zu verarbeiten, auch wenn es sich dabei u
 (5) An Grenzübergangsstellen, die nicht dem allgemeinen Grenzverkehr, sondern ausschließlich oder überwiegend den Interessen weniger dienen, ist die Grenzkontrolle von der Behörde mit Bescheid anzuordnen. Im Übrigen gelten die §§ 5a und 5b SPG mit der Maßgabe, dass die Verpflichtung zur Entrichtung der Überwachungsgebühren jene trifft, deren Interessen die Grenzübergangsstelle dient.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40271257","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 12a","id":"NOR40239030","since":"2025-10-12","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **Befugnisse der Organe des öffentlichen Sicherheitsdienstes**
 § 12a. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Personen einer Grenzkontrolle zu unterziehen, sofern Grund zur Annahme besteht, dass diese grenzkontrollpflichtig sind oder dass sie den Grenzübertritt unbefugt außerhalb von Grenzübergangsstellen vornehmen wollen oder vorgenommen haben. Diese Ermächtigung besteht bei Grenzübertritten an Grenzübergangsstellen innerhalb des Grenzkontrollbereiches, sonst an jener Stelle, an der ein Grenzkontrollpflichtiger angetroffen wird; sie besteht auch an jener Stelle, an der eine Person, die den Grenzübertritt unbefugt außerhalb einer Grenzübergangsstelle vornehmen will oder vorgenommen hat, auf frischer Tat betreten wird.
@@ -149,6 +149,7 @@ einzusetzen und personenbezogene Daten zu verarbeiten, auch wenn es sich dabei u
 - 1. die Authentizität der Reisedokumente mit Hilfe der der Behörde nach Maßgabe des § 22d Abs. 1 des Passgesetzes 1992 (PassG, BGBl. Nr. 839/1992) zur Verfügung gestellten Zertifikate und
 - 2. die Identität des Inhabers eines Reisedokuments oder Visums, sofern begründete Zweifel an dieser vorliegen, durch Vergleich der auf dem Datenträger, im Visa-Informationssystem (VIS) oder einer anderen zentralen Datenverarbeitung gespeicherten biometrischen Daten, mit Ausnahme der DNA, mit den direkt verfügbaren, abgleichbaren Merkmalen der zu kontrollierenden Person
 zu überprüfen. Jeder Betroffene ist verpflichtet, an dieser Identitätsüberprüfung mitzuwirken und die unmittelbare Durchsetzung dieser Maßnahme zu dulden. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, die von ihnen getroffenen Anordnungen nach Maßgabe des § 50 Abs. 2 und 3 SPG mit unmittelbarer Befehls- und Zwangsgewalt durchzusetzen.
+(3a) Außer den in Art. 11 Abs. 2 des Schengener Grenzkodex geregelten Fällen sind bei der Einreise und der Ausreise die Reisedokumente von Drittstaatsangehörigen, die im Besitz eines Aufenthaltstitels oder eines Visums für den längerfristigen Aufenthalt sind, abzustempeln. Ausgenommen hiervon sind die Reisedokumente von Drittstaatsangehörigen, die im Besitz einer Aufenthaltskarte gemäß der Freizügigkeitsrichtlinie sind.
 (4) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Reisedokumente sicherzustellen, bei denen Tatsachen die Annahme rechtfertigen,
 - 1. dass sie oder in ihnen enthaltene Visa gefälscht oder verfälscht sind oder
 - 2. dass sie dafür bestimmt seien, falsche Angaben über eine Person zu bekräftigen.
