@@ -248,6 +248,14 @@ zu verwenden.
 **Auskunftsrecht**
 § 43. Im Falle einer Auskunft nach § 44 DSG zu Daten, die ein anderer Mitgliedstaat eingegeben hat, richtet sich die Vorgehensweise nach Art. 67 Abs. 2 der SIS-VO Polizei und Justiz oder nach Art. 53 Abs. 2 der SIS-VO Grenze. Im Übrigen gelten die §§ 43 Abs. 4 und 44 Abs. 2 und Abs. 3 DSG.
 
+## § 43a
+<!-- {"label":"§ 43a","id":"NOR40239051","since":"2025-10-12","amended_by":"BGBl. I Nr. 206/2021"} -->
+
+**5a. Teil**
+**Einreise-/Ausreisesystem**
+**Zentrale Zugangsstelle**
+§ 43a. Der Bundesminister für Inneres übt die Funktion der zentralen Zugangsstelle im Sinne des Art. 29 Abs. 3 der EES-VO aus.
+
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40113895","since":"2010-01-01"} -->
 
