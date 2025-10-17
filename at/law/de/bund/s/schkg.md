@@ -79,8 +79,11 @@ wurden, hat diese mit einer lesbaren, dauerhaften und eindeutigen Kennzeichnung 
 § 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres betraut.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40227320","since":"2021-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40271955","since":"2025-10-17","amended_by":"BGBl. I Nr. 57/2025"} -->
 
 **Inkrafttreten**
 § 9. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2021 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
+(3) § 1 Abs. 2, § 4 Abs. 1 sowie § 5 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2025 treten mit dem gemäß § 62 Abs. 23 WaffG kundzumachenden Zeitpunkt in Kraft. (Anm. 1)
+(__________________
+Anm. 1: gemäß BGBl. II Nr. 96/2026: 28.4.2026)
