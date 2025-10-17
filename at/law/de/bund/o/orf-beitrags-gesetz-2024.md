@@ -28,10 +28,10 @@ language_status: "official"
 - 3. Betriebsstätte: Betriebsstätte im Sinne des § 4 KommStG 1993.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40255569","since":"2024-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40271872","since":"2025-10-17","amended_by":"BGBl. I Nr. 59/2025"} -->
 
 **Beitragspflicht im privaten Bereich**
-§ 3. (1) Für jede im Inland gelegene Adresse, an der zumindest eine volljährige Person mit Hauptwohnsitz (§ 2 Z 1) im Zentralen Melderegister eingetragen ist, ist der ORFBeitrag für jeden Kalendermonat zu entrichten.
+§ 3. (1) Für jede im Inland gelegene Adresse, an der zumindest eine Person, die das 18. Lebensjahr vollendet hat, mit Hauptwohnsitz (§ 2 Z 1) im Zentralen Melderegister eingetragen ist, ist der ORFBeitrag für jeden Kalendermonat zu entrichten.
 (2) Beitragsschuldner ist die im Zentralen Melderegister mit Hauptwohnsitz eingetragene Person. Sind an einer Adresse mehrere Personen mit Hauptwohnsitz eingetragen, so sind diese Personen Gesamtschuldner im Sinne des § 6 der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961. Der ORFBeitrag ist von den Gesamtschuldnern nur einmal zu entrichten.
 (3) Beitragsschuldner, die aufgrund des Wiener Übereinkommens über diplomatische Beziehungen, BGBl. Nr. 66/1966, Vorrechte genießen, und die an derselben Adresse mit diesen im gemeinsamen Haushalt lebenden Personen, haben den ORFBeitrag nicht zu entrichten.
 (4) Eine Beitragspflicht nach Abs. 1 besteht nicht, wenn für die Adresse eine Beitragspflicht nach § 4 oder eine Befreiung von der betrieblichen Beitragspflicht besteht, sofern eine an dieser Adresse mit Hauptwohnsitz gemeldete Person die Betriebsstätte entweder selbst betreibt oder die an dieser Adresse mit Hauptwohnsitz gemeldeten Personen Unterkünfte dieser Betriebsstätte in Anspruch nehmen.
@@ -97,7 +97,7 @@ Die Anzeige ist bis spätestens 15. April des darauffolgenden Kalenderjahres, in
 (6) Die An- und Abmeldung nach Abs. 1 ist von dem mit der Einbringung betrauten Rechtsträger zu registrieren.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40255577","since":"2024-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40271881","since":"2025-10-17","amended_by":"BGBl. I Nr. 59/2025"} -->
 
 **ORFBeitrags Service GmbH**
 § 10. (1) Die Erhebung des ORFBeitrags sowie sonstiger damit verbundener Abgaben, die Ermittlung aller Beitragsschuldner sowie die Entscheidung über die Befreiung von der Beitragspflicht obliegt der „ORFBeitrags Service GmbH“ (Gesellschaft) als mit behördlichen Aufgaben beliehenes Unternehmen.
@@ -109,7 +109,7 @@ Die Gesellschaft hat alle organisatorischen Vorkehrungen zu treffen, um ihre Auf
 (4) Die Gesellschaft hat die Bücher in Bezug auf die Aufgaben gemäß Abs. 2 Z 1 in einem gesonderten Rechnungskreis oder kostenrechnungsmäßig gesondert zu führen. Außerdem ist im Jahresabschluss der Gesellschaft dieser Aufgabenbereich in einem gesonderten Abschnitt auszuweisen.
 (5) Die Gesellschaft hat ihren Sitz in Wien. Der Erwerb von Anteilsrechten ist neben dem Österreichischen Rundfunk dem Bund, vertreten durch den Bundesminister für Finanzen, vorbehalten.
 (6) Der Bundesminister für Finanzen wird ermächtigt, betriebswirtschaftlich nötigen Kapitalerhöhungen bzw. Kapitalherabsetzungen zuzustimmen.
-(7) Die Gesellschaft kann für die Einbringung der Beiträge und sonstiger damit verbundener Abgaben maximal 2,2% der eingehobenen Beträge als Vergütung für die Einbringung und zur Deckung der damit verbundenen Aufwendungen einbehalten und hat gegenüber jenen Rechtsträgern, für die sie die Einbringung besorgt, vierteljährlich abzurechnen. In diesem Höchstbetrag ist die Umsatzsteuer nicht enthalten. Die Abrechnung ist auf Verlangen zu detaillieren.
+(7) Die Gesellschaft kann für die Einbringung der Beiträge und sonstiger damit verbundener Abgaben maximal 2,2% der eingehobenen Beträge als Vergütung für die Einbringung und zur Deckung der damit verbundenen Aufwendungen einbehalten und hat gegenüber dem Österreichischen Rundfunk monatlich, gegenüber den weiteren Rechtsträgern, für die sie die Einbringung besorgt, vierteljährlich abzurechnen. In diesem Höchstbetrag ist die Umsatzsteuer nicht enthalten. Die Abrechnung ist auf Verlangen zu detaillieren.
 (8) Abs. 7 ist, unbeschadet landesgesetzlich geregelter höherer Einhebungsvergütungen, auch auf die Einhebung von landesgesetzlich geregelten Abgaben und Beiträgen anzuwenden.
 (9) Die Gesellschaft hat ihre Betriebsführung an den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit auszurichten und ist nicht auf Gewinn gerichtet. Würde trotz Dotierung der betriebswirtschaftlich gebotenen Rücklagen und bei ausreichendem Eigenkapital im jeweiligen Geschäftsjahr aus der Geschäftstätigkeit nach Abs. 2 Z. 1 ein Gewinn erzielt werden, so ist dieser anteilig an die Rechtsträger, für die Beiträge und Abgaben eingehoben wurden, im Verhältnis der eingehobenen Beträge rückzuerstatten. Ein allfälliger Verlust im jeweiligen Geschäftsjahr ist von diesen Rechtsträgern ebenfalls im Verhältnis der eingehobenen Beträge zu tragen.
 (10) Eine Verwendung von nach § 17 Abs. 1a des Poststrukturgesetzes, BGBl. Nr. 201/1996, der Österreichischen Post Aktiengesellschaft oder der Telekom Austria Aktiengesellschaft zur Dienstleistung zugewiesenen Beamten bei der Gesellschaft ist zulässig. Die Gesellschaft hat der Österreichischen Post Aktiengesellschaft oder der Telekom Austria Aktiengesellschaft den gesamten Personalaufwand samt Nebenkosten für die bei ihr verwendeten Beamten zu ersetzen
@@ -128,7 +128,7 @@ Die Gesellschaft hat alle organisatorischen Vorkehrungen zu treffen, um ihre Auf
 (5) Die Rechte der Generalversammlung gemäß dem Gesetz über Gesellschaften mit beschränkter Haftung, BGBl. Nr. 58/1906, bleiben von Abs. 1 bis 4 unbeschadet.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40255579","since":"2024-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40271882","since":"2025-10-17","amended_by":"BGBl. I Nr. 59/2025"} -->
 
 **Allgemeine Verfahrensbestimmungen**
 § 12. (1) Soweit in diesem Bundesgesetz nichts Anderes bestimmt ist, sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51/1991, anzuwenden. Dies gilt nicht für die Erfüllung der in § 10 Abs. 2 Z 2 normierten Aufgaben.
@@ -137,6 +137,11 @@ Die Gesellschaft hat alle organisatorischen Vorkehrungen zu treffen, um ihre Auf
 - 2. der Beitragsschuldner einen Bescheid verlangt.
 Die mit Zahlungsaufforderung festgesetzten Beiträge sind binnen 14 Tagen ab Zustellung der Zahlungsaufforderung fällig. Die mit Bescheid festgesetzten Beiträge haben den Fälligkeitstag, der sich aus der Zahlungsaufforderung ergibt. Die Gesellschaft ist im Fall der Z 1 auch zur Ausstellung von Rückstandsausweisen im Sinne des § 17 berechtigt.
 (3) Gegen von der Gesellschaft nach diesem Bundesgesetz erlassene Bescheide kann Beschwerde an das Bundesverwaltungsgericht erhoben werden. Soweit in Bundesgesetzen der Gesellschaft in erster Instanz Aufgaben und Befugnisse zugewiesen sind, stehen diese auch dem Bundesverwaltungsgericht im Rahmen der Wahrnehmung seiner Aufgaben zu.
+(4) Bescheide nach Abs. 2 sind nach Maßgabe der technischen Möglichkeiten und Tunlichkeit vollständig automatisiert zu erledigen. Vollständig automatisiert erstellte Erledigungen bedürfen keiner Genehmigung im Sinne des § 18 Abs. 3 des Allgemeinen Verwaltungsverfahrengesetzes 1991 – AVG, BGBl. Nr. 51/1991. Ausfertigungen haben einen Hinweis auf die vollständig automatisierte Erstellung zu enthalten. Die Behörde ist berechtigt, einen Bescheid auch ohne Ermittlungsverfahren zu erlassen. § 45 Abs. 3 AVG gilt nicht.
+(5) Gegen einen nach Abs. 4 erlassenen Bescheid kann bei der Gesellschaft binnen zwei Wochen Einspruch erhoben werden. Der Bescheid tritt aufgrund des Einspruchs außer Kraft.
+(6) Von Amts wegen können Bescheide, die gemäß Abs. 4 vollständig automatisiert erstellt wurden, von der Gesellschaft innerhalb von zwei Monaten nach Erlassung aufgehoben oder abgeändert werden.
+(7) Die Gesellschaft darf die nach Abs. 1 bis 6 verarbeiteten Daten als Verantwortlicher (Art. 4 Z 7 DSGVO) ausschließlich zum Zweck der Erhebung des ORF-Beitrags und sonstiger damit verbundener Abgaben, der Entscheidung über Befreiungsanträge und der Erfassung aller Beitragsschuldner verwenden. Diese Daten sind längstens 15 Jahre aufzubewahren und nach Ablauf dieser Frist zu löschen.
+(8) Die Gesellschaft hat die vollständig automatisierte Erledigung von Angelegenheiten gemäß Abs. 4, einschließlich der nach den Art. 13 Abs. 2 lit. f der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (DSGVO), ABl. Nr. L 119 vom 04.05.2016 S. 1, zuletzt berichtigt durch ABl. Nr. L 74 vom 04.03.2021 S. 35 erforderlichen Informationen über die automatisierte Entscheidungsfindung im Internet und an der Amtstafel bekanntzumachen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40255580","since":"2023-09-09"} -->
@@ -175,7 +180,7 @@ Die mit Zahlungsaufforderung festgesetzten Beiträge sind binnen 14 Tagen ab Zus
 § 14a. Im Verfahren über Befreiungen nach § 4a sind die §§ 50, 51 und 53 der Anlage zum Fernmeldegebührengesetz (Fernmeldegebührenordnung), BGBl. Nr. 170/1970, anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40255585","since":"2024-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40271884","since":"2025-10-17","amended_by":"BGBl. I Nr. 59/2025"} -->
 
 **Einbringung von Beiträgen**
 § 17. (1) Rückständige Beiträge und sonstige damit verbundene Abgaben sind im Verwaltungsweg hereinzubringen. Zur Deckung des dadurch entstehenden Aufwandes kann die Gesellschaft einen Säumniszuschlag von 10% des rückständigen Betrages sowie allfällige tatsächlich entstandene Kosten der Betreibung vorschreiben. Die Gesellschaft ist zur Ausstellung von Rückstandsausweisen berechtigt.
@@ -189,7 +194,7 @@ Die mit Zahlungsaufforderung festgesetzten Beiträge sind binnen 14 Tagen ab Zus
 - 2. die Höhe des beim Beitragsschuldner einzutreibenden Betrages sowie
 - 3. den Zeitraum, auf der sich der einzutreibende Betrag bezieht.
 Der beauftragte Dritte darf die übermittelten Daten ausschließlich zum Zweck der Eintreibung des offenen Betrages verwenden und muss die übermittelten Daten nach Einstellung der Eintreibung und nach Ablauf der gesetzlichen Aufbewahrungs- und Dokumentationspflichten unverzüglich löschen.
-(8) Der mit dem Inkasso beauftragte Dritte im Sinne des Abs. 7 ist als Auftragsverarbeiter (Art. 4 Z 8 DSGVO) durch die Gesellschaft als Verantwortlicher (Art. 4 Z 7 DSGVO) damit zu beauftragen, dem beim Beitragsschuldner einzutreibenden Betrag im Wege des Inkassos einzubringen. Der Auftragsverarbeiter ist verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen.
+(8) Der mit dem Inkasso beauftragte Dritte im Sinne des Abs. 7 ist Verantwortlicher im Sinne des Art. 4 Z 7 DSGVO.
 (9) Die Gesellschaft hat den Beitragsschuldner auf Antrag binnen 14 Tagen ab Einlangen des Antrags über den von ihm im jeweils vorangegangenen Kalenderjahr entrichteten ORFBeitrag und damit verbundene weitere Abgaben mittels EMail bzw. wenn eine EMail-Adresse nicht vorliegt, mittels postalischem Schreiben, in aufgeschlüsselter Form zu informieren.
 
 ## § 18
@@ -217,12 +222,12 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2 180 Euro zu 
 § 20. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 13 Abs. 1 der Bundesminister für Inneres betraut, hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40255590","since":"2024-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40271885","since":"2025-10-17","amended_by":"BGBl. I Nr. 59/2025"} -->
 
 **Übergangsbestimmungen**
 § 21. (1) Die Firma der GIS Gebühren Info Service GmbH ist mit Wirkung zum 1. Jänner 2024 in ORFBeitrags Service GmbH zu ändern. Die Änderung der Firma ist in einer unverzüglich nach Kundmachung dieses Bundesgesetzes abzuhaltenden Generalversammlung zu beschließen.
 (1a) Wer bei Inkrafttreten dieses Bundesgesetzes als Rundfunkteilnehmer im Sinne des Rundfunkgebührengesetzes (RGG), BGBl. I Nr. 159/1999, mit seinem Hauptwohnsitz bei der Gesellschaft erfasst ist und nicht nach § 3 Abs. 5 RGG von den Rundfunkgebühren mit Bescheid befreit worden ist, gilt als Beitragsschuldner nach § 3 dieses Bundesgesetzes. In diesem Fall besteht keine Anmeldepflicht nach § 9 dieses Bundesgesetzes. Sind für eine Adresse zwei oder mehr Personen als Rundfunkteilnehmer nach dem RGG erfasst, besteht die Beitragspflicht nach § 3 dieses Bundesgesetzes nur einmal.
-(2) Beitragsschuldner nach Abs. 1a haben ab Inkrafttreten dieses Bundesgesetzes den ORFBeitrag nach den Bestimmungen dieses Bundesgesetzes zu entrichten. Für den Einzug der Rundfunkgebühren der Gesellschaft erteilte SEPALastschriftmandate gelten als für den Einzug des ORFBeitrags nach diesem Bundesgesetz erteilt. Für die Entrichtung der Rundfunkgebühren mit der Gesellschaft vereinbarte Zahlungsfristen gelten als für die Erhebung des ORFBeitrags nach diesem Bundesgesetz erteilt. Mit Ablauf des 31. Dezember 2025 gilt auch in diesen Fällen die Zahlungsfrist nach § 17 Abs. 4, sofern die Entrichtung der Beiträge nicht mittels SEPALastschriftmandat erfolgt.
+(2) Beitragsschuldner nach Abs. 1a haben ab Inkrafttreten dieses Bundesgesetzes den ORFBeitrag nach den Bestimmungen dieses Bundesgesetzes zu entrichten. Für den Einzug der Rundfunkgebühren der Gesellschaft erteilte SEPALastschriftmandate gelten als für den Einzug des ORFBeitrags nach diesem Bundesgesetz erteilt. Für die Entrichtung der Rundfunkgebühren mit der Gesellschaft vereinbarte Zahlungsfristen gelten als für die Erhebung des ORFBeitrags nach diesem Bundesgesetz erteilt. Mit Ablauf des 31. Dezember 2027 gilt auch in diesen Fällen die Zahlungsfrist nach § 17 Abs. 4, sofern die Entrichtung der Beiträge nicht mittels SEPALastschriftmandat erfolgt.
 (3) Wer bei Inkrafttreten dieses Bundesgesetzes Beitragsschuldner nach § 3 ist und nicht als Rundfunkteilnehmer nach dem RGG bei der Gesellschaft erfasst ist, hat der Gesellschaft bis spätestens 30. November 2023 unter Verwendung des von der Gesellschaft dafür bereitgestellten Formulars die Meldung nach § 9 zu erstatten. Die Beiträge für das Jahr 2024 sind im privaten Bereich binnen 14 Tagen ab Zahlungsaufforderung durch die Gesellschaft zu entrichten, sofern die Gesellschaft nicht die Entrichtung der Beiträge alle zwei oder sechs Monate gewährt hat.
 (4) Beitragsschuldner nach § 4 haben der Gesellschaft bis spätestens 15. April 2024 unter Verwendung des von der Gesellschaft dafür bereitgestellten Formulars die Meldung nach § 9 Abs. 2 Z 2 zu erstatten. Wer bei Inkrafttreten dieses Bundesgesetzes einen Sachverhalt nach § 9 Abs. 3 oder Abs. 4 erfüllt, hat der Gesellschaft bis spätestens 30. November 2023 die entsprechende Meldung zu erstatten.
 (5) Bei Inkrafttreten dieses Bundesgesetzes erlassene Bescheide, mit denen Rundfunkteilnehmer nach § 3 Abs. 5 RGG von den Rundfunkgebühren befreit wurden, gelten als Bescheide über die Befreiung von der Beitragspflicht im Sinne dieses Bundesgesetzes.
@@ -235,9 +240,15 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2 180 Euro zu 
 (12) Bis zum 31. Dezember 2026 ist vom Bundesminister für Finanzen gemeinsam mit der Gesellschaft eine Evaluierung der gemäß § 10 Abs. 7 festgesetzten Einbringungsvergütung vorzunehmen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40255591","since":"2023-09-09"} -->
+<!-- {"label":"§ 22","id":"NOR40271886","since":"2025-10-17","amended_by":"BGBl. I Nr. 59/2025"} -->
 
 **Inkrafttreten**
 § 22. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 1, 2, 4a, 5, 6, 9, 13, 14a, 15, 16, 18, 19, 20 sowie 21 Abs. 1 bis 5 und 9 mit 1. Jänner 2024 in Kraft.
 (2) Die §§ 1, 2, 4a, 9, 13, 14a, 18, 19, 20 sowie 21 Abs. 1 bis 5 und 9 in der Fassung BGBl. I Nr. 112/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
-(3) Die §§ 4a und 14a treten mit Ablauf des 31. Dezember 2025 außer Kraft. Die §§ 5 und 6 sowie die §§ 15 und 16 treten mit 1. Jänner 2026 in Kraft.
+(3) Die Überschrift des § 5, § 5 Abs. 1 und 2, § 6 samt Überschrift, die Überschrift zu § 15, § 15 Abs. 1 bis 3 und 5 bis 13 sowie § 16 samt Überschrift treten mit 1. Jänner 2026 in Kraft; gleichzeitig treten die §§ 4a und 14a samt Überschriften außer Kraft. § 5 Abs. 3 und § 15 Abs. 4 treten nicht in Kraft.
+(4) Für das In- und Außerkrafttreten der von der Novelle BGBl. I Nr. 59/2025 erfassten Bestimmungen gilt Folgendes:
+- 1. § 4 Abs. 1 und 2, § 8 Abs. 2 bis 4 und § 9 Abs. 5 treten mit 1. Jänner 2025 in Kraft.
+- 2. § 3 Abs. 1, § 10 Abs. 7, § 12 Abs. 4 bis 8, § 17 Abs. 8, § 21 Abs. 2 sowie § 22 Abs. 3 und 4 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+- 3. § 5 Abs. 3 bis 6 sowie § 15 Abs. 4 und 8a treten mit 1. Jänner 2026 in Kraft.
+- 4. § 5 Abs. 2a tritt mit 1. Jänner 2028 in Kraft.
+- 5. § 4 Abs. 1 und 2, § 5 Abs. 3 und 4, § 8 Abs. 2 bis 4 sowie § 9 Abs. 5 treten mit Ablauf des 31. Dezember 2027 außer Kraft; gleichzeitig treten § 4 Abs. 1 und 2, § 8 Abs. 2 bis 4 sowie § 9 Abs. 5 in der Fassung vor der Novelle BGBl. I Nr. 59/2025 wieder in Kraft.
