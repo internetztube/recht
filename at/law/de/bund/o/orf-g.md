@@ -1364,7 +1364,7 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (7) § 54a und § 54b sind auf vom Österreichischen Rundfunk angebotene audiovisuelle Mediendienste anzuwenden. Eine Verwaltungsübertretung begeht und ist von der Regulierungsbehörde mit Geldstrafe bis zu 50 000 Euro zu bestrafen, wer entgegen § 54a Abs. 1 in Verbindung mit Abs. 2 und 3 ohne Zustimmung des Österreichischen Rundfunks Inhalte in einem vom Österreichischen Rundfunk angebotenen audiovisuellem Mediendienst zu kommerziellen Zwecken verändert oder überblendet.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40271020","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 49","id":"NOR40271866","since":"2025-10-17","amended_by":"BGBl. I Nr. 58/2025"} -->
 
 **In-Kraft-Treten**
 § 49. (1) Der Titel und die Bestimmungen des § 20a, § 21 Abs. 1 Z 2, 3 und 5, § 22 Abs. 1 erster Satz und Abs. 2, § 23 Abs. 2 Z 2, 3 und 10, § 24, § 26, § 28, § 29b, § 30 Abs. 1 Z 2, § 44 und § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2001 treten mit 1. August 2001 in Kraft.
@@ -1395,7 +1395,8 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 - 3. § 50 Abs. 8 letzter Satz mit 1. Juli 2024.
 (23) § 20 Abs. 1 bis 1c, § 28 Abs. 3 bis 10, § 29 Abs. 6, § 30 Abs. 1 und Abs. 1a, § 30j, § 31 Abs. 19, 20 und 22 und § 45 Abs. 8 bis 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2025 treten mit Ablauf des der Kundmachung folgenden Tages in Kraft.
 (24) § 31 Abs. 14 und 20a in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit 1. August 2025 in Kraft. Gleichzeitig treten § 31 Abs. 13a und § 50 Abs. 17 außer Kraft.
-(24) § 6a Abs. 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
+(25) § 6a Abs. 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
+(26) § 14 Abs. 5a Z 4 und § 23 Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2025 treten mit 1. Jänner 2026 in Kraft.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40269684","since":"2025-08-01","amended_by":"BGBl. I Nr. 25/2025"} -->
