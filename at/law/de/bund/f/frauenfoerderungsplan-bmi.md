@@ -255,10 +255,11 @@ Für die Abgabe der Stellungnahme sind der oder dem Gleichbehandlungsbeauftragte
 § 25. Verweise auf Bundesgesetze beziehen sich auf die zum Zeitpunkt der Erlassung dieser Verordnung in Geltung befindliche Fassung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40260235","since":"2023-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR40272177","since":"2025-10-18","amended_by":"BGBl. II Nr. 221/2025"} -->
 
 **Inkrafttreten**
 § 26. (1) Diese Verordnung tritt mit 1. Jänner 2023 in Kraft. Gleichzeitig tritt die Verordnung des Bundesministers für Inneres betreffend Maßnahmen zur beruflichen Förderung von Frauen im Wirkungsbereich des Bundesministeriums für Inneres (Frauenförderungsplan – BMI), BGBl. II Nr. 65/2017, zuletzt geändert durch die Verordnung BGBl. II Nr. 565/2021, außer Kraft.
+(2) § 3 Abs. 2, § 19 Abs. 3 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 221/2025 treten mit 1. Jänner 2025 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40272178","since":"2025-01-01","amended_by":"BGBl. II Nr. 221/2025"} -->
