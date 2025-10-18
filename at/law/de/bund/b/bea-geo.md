@@ -55,10 +55,10 @@ language_status: "official"
 (3) Der Vorsitzende ist berechtigt, allgemein oder fallweise seinen Stellvertretern bestimmte Aufgaben zu übertragen. Die allgemeine Übertragung von Aufgaben kann auch in Form einer festen Geschäftsverteilung erfolgen; diese bedarf der Schriftform.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12102709","since":"1987-08-29"} -->
+<!-- {"label":"§ 4","id":"NOR40272172","since":"2025-10-18","amended_by":"BGBl. II Nr. 219/2025"} -->
 
 **Angelobung der Mitglieder**
-§ 4. Der Vorsitzende hat den Mitgliedern vor Antritt ihres Amtes durch Handschlag das Gelöbnis gewissenhafter und unparteiischer Amtsausübung und der Amtsverschwiegenheit abzunehmen. Die Tatsache der Angelobung ist in einer Niederschrift festzuhalten, die Teil einer Niederschrift über eine Verhandlung (§ 6 Abs. 6) sein kann.
+§ 4. Der Vorsitzende hat den Mitgliedern vor Antritt ihres Amtes durch Handschlag das Gelöbnis gewissenhafter und unparteiischer Amtsausübung und der Geheimhaltung abzunehmen. Die Tatsache der Angelobung ist in einer Niederschrift festzuhalten, die Teil einer Niederschrift über eine Verhandlung (§ 6 Abs. 6) sein kann.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12102710","since":"1987-08-29"} -->
