@@ -54,10 +54,10 @@ language_status: "official"
 (6) Der Präsident des Gerichtshofes hat den Vorsitzenden der Schlichtungsstelle sowie die Beisitzer unverzüglich mit Bescheid zu bestellen. Die Bestellung des Vorsitzenden und der Beisitzer ist jedem Streitteil bekanntzugeben.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40139067","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
+<!-- {"label":"§ 6","id":"NOR40272173","since":"2025-10-18","amended_by":"BGBl. II Nr. 219/2025"} -->
 
 **Angelobung**
-§ 6. Der Präsident des Gerichtshofes hat den Beisitzern vor Antritt ihres Amtes durch Handschlag das Gelöbnis gewissenhafter Ausübung ihres Amtes und der Amtsverschwiegenheit abzunehmen. Die Tatsache der Angelobung ist in einer Niederschrift festzuhalten.
+§ 6. Der Präsident des Gerichtshofes hat den Beisitzern vor Antritt ihres Amtes durch Handschlag das Gelöbnis gewissenhafter Ausübung ihres Amtes und der Geheimhaltung abzunehmen. Die Tatsache der Angelobung ist in einer Niederschrift festzuhalten.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40139068","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
