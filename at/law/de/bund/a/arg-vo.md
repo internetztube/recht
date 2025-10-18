@@ -32,7 +32,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40213905","since":"2019-04-16","amended_by":"BGBl. II Nr. 98/2019"} -->
+<!-- {"label":"Anl. 1","id":"NOR40272174","since":"2025-10-18","amended_by":"BGBl. II Nr. 220/2025"} -->
 
 **Anlage**
 **Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)**
@@ -543,6 +543,11 @@ Kontroll-, Regelungs- und Steuertätigkeiten im Zuge des Produktionsprozesses ei
 Wartung der Dampftrocknungsanlage und Qualitätskontrolle der in dieser Anlage durch überhitzten Wasserdampf erzeugten Produkte.
 - 57. Herstellung von Additiven für Reibbeläge
 Bedienen und Überwachen von Anlagen zum Aufschwefeln (Sulfidieren) und Schmelzen von Reaktionsgemischen, einschließlich diesen Verfahren vor- und nachgeschalteten und unbedingt notwendigen Prozessen, wie Kühlen, Trocknen, Mahlen, Mischen und Verpacken.
+- 58. Herstellung von medizinischen Probenentnahmesystemen insbesondere für Blut, Urin, Nasensekret und Speichel sowie von Venenverweilkanülen, Invitrodiagnostika und Laborartikeln aus Kunststoff, bei denen eine hohe Maßhaltigkeit und hohe Hygieneanforderungen notwendig sind, sowie deren Komponenten im Spritzgussverfahren und bei daran anschließenden Montageprozessen
+  - a) Produktion der Einzelkomponenten im Spritzgussverfahren
+Materialvorbereitung und –versorgung (Vorbereitung und Zuführung des Rohmaterials, Zugabe zusätzlicher Komponenten bzw. Additive); Erhitzen und Verflüssigen des Rohmaterials, Einspritzen in Spritzgusswerkzeug, Abkühlung; Entnahme der Einzelkomponenten; Qualitätskontrolle; Sterilisation; (Zwischen)Verpackung; Transport zur (Zwischen)Lagerung; Beendigung des Spritzgussprozesses; Montage von Einzelteilen.
+  - b) Montageprozess
+Zuführung und Vereinzelung der Einzelkomponenten; Komponentenvorbereitung; Zuführung, Dosierung, Verarbeitung und Trocknung der Additive; Zuführung weiterer Einzelkomponenten (insbesondere Kappen, Ringplättchen, Stopfen, Luer Adapter, Nadelschutzkomponenten); Evakuierung bei Blutentnahmeröhrchen; Fertigmontage; Etikettierung; sämtliche Qualitäts(zwischen)kontrollen; Sterilisation; Aufdruck Chargendaten; Folierung; Verpackung; Palettierung; Transport mit nachfolgender Sterilisation und Rücktransport; Lagerung.
 **X. Energieerzeugungs-, Versorgungs- und Entsorgungsanlagen**
 - 1. Anlagen zur Erzeugung, Fortleitung oder Verteilung von elektrischer Energie,
 von Stadt-, Spalt-, Erd- und Heizgas,
@@ -676,7 +681,7 @@ Der Auf- und Abbau der Szenenbilder; die Bild- und Tonaufnahme; die Filmentwickl
 Durchsehen; Expedition von Filmen.
 - 3. Lichtspieltheater
 Bedienung der Vorführanlage sowie die Beschäftigung des für die Durchführung des Kinobetriebes unbedingt erforderlichen Personals.
-- 4. Berufsbegleitende Fachhochschul- Studiengänge
+- 4. Berufsbegleitende Studiengänge von Fachhochschulen und Privatuniversitäten
 Alle Tätigkeiten, die zur Betreuung der Teilnehmer dieser Studiengänge unbedingt erforderlich sind, an Samstagen bis 18.00 Uhr sowie im Rahmen von Wochenend-Blockseminaren an höchstens zwei Sonntagen im Semester pro Studiengang von 8.00 bis 16.00 Uhr. Jedoch darf ein einzelner Arbeitnehmer zur Betreuung mehrerer Studiengänge insgesamt nur an höchstens sechs Sonntagen pro Jahr beschäftigt werden.
 **XV. Gesundheitswesen und Sanitärdienste**
 - 1. Heil- und Pflegeanstalten (Krankenanstalten), Kuranstalten Alle Tätigkeiten in Gesundheitsberufen und sonstige Tätigkeiten, die aus medizinischen Gründen zur Fortführung der Therapien und zur Aufrechterhaltung des Betriebes unbedingt erforderlich sind.
@@ -793,6 +798,8 @@ Folgende Tätigkeiten, soweit sie nicht an Werktagen vorgenommen werden können,
   - c) nicht schaltermäßiger Geld- und Devisenhandel;
   - d) Wertpapier- und Derivatehandel;
   - e) Anbieten und Durchführen von Tätigkeiten im Rahmen der Leitung und Verwaltung von Börsen, die im Zusammenhang mit dem Wertpapier- und Derivatehandel erforderlich sind.
+- 24a. Bankgeschäfte
+Unbedingt erforderliche Tätigkeiten an Feiertagen und Wochenenden, soweit diese nicht an Werktagen vorgenommen werden können, zur Einhaltung von Prüfpflichten, die sich aus der Verordnung (EU) 2024/886 vom 13. März 2024 zur Änderung der Verordnungen (EU) Nr. 260/2012 und (EU) 2021/1230 und der Richtlinien 98/26/EG und (EU) 2015/2366 im Hinblick auf Echtzeitüberweisungen in Euro, ABl. L, 2024/886, 19.3.2024, ergeben.
 - 25. Betrieb eines Call-Shops
 Geschäftsvermittlung in Form der Vermittlung von Internet- und Telekommunikationsdienstleistungen mit zugehöriger Beratung und Betreuung zwischen befugten Betreibern und Kunden.
 - 26. Fußpfleger, Kosmetiker und Masseure
