@@ -55,12 +55,13 @@ Die Meldung ist jeweils bis Ende Februar des Kalenderjahres, das der Verrichtung
 (2) Die BauarbeiterUrlaubs- und Abfertigungskasse hat alle Tätigkeiten, für die im § 1 Abs. 2 genannte Zuschläge zu entrichten sind, unter sinngemäßer Anwendung des Abs. 1 an den Dachverband der Sozialversicherungsträger zu melden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40219919","since":"2019-12-20","amended_by":"BGBl. II Nr. 413/2019"} -->
+<!-- {"label":"§ 6","id":"NOR40272280","since":"2025-10-23","amended_by":"BGBl. II Nr. 224/2025"} -->
 
 **In-Kraft-Treten**
 § 6. (1) Diese Verordnung tritt mit 1. Jänner 2007 in Kraft.
 (2) § 1 Abs. 2 und § 5 in der Fassung der Verordnung BGBl. II Nr. 201/2013 treten mit 1. September 2013 in Kraft.
 (3) § 5 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 413/2019 tritt mit 1. Jänner 2020 in Kraft.
+(4) Die §§ 1 Abs. 1 Z 5 und 4 in der Fassung der Verordnung BGBl. II Nr. 224/2025 treten mit 1. Jänner 2026 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40076341","since":"2007-01-01"} -->
