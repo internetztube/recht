@@ -728,7 +728,7 @@ soweit sie für die Umsetzung und Überwachung der Einhaltung von Art. 11 der Ri
 (2) Durch Verordnung kann der Landeshauptmann bzw. die Landeshauptfrau festlegen, dass sich andere Straßen als Bundesautobahnen und Bundesschnellstraßen (BStG 1971, BGBl. Nr. 286) aus Gründen der Verkehrssicherheit und wegen ihres Bauzustandes für die Befahrung durch eine Kraftfahrlinie eigenen (§ 7 Abs. 1 Z 4 lit. a).
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40270596","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
+<!-- {"label":"§ 47","id":"NOR40270600","since":"2025-10-24","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Strafbestimmungen**
 § 47. (1) Wer als Berechtigungsinhaber gegen die Bestimmungen des § 20 Abs. 1 und als Verkehrsleiter gegen die Bestimmungen des § 20 Abs. 1a verstößt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 726 Euro bis zu 7 267 Euro zu bestrafen.
@@ -737,7 +737,7 @@ soweit sie für die Umsetzung und Überwachung der Einhaltung von Art. 11 der Ri
 (4) Wer gegen die Bestimmungen der auf Grund des § 46 Abs. 1 Z 1 lit. c ergangenen Verordnungen verstößt und hierdurch die öffentliche Sicherheit gefährdet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit einer Geldstrafe von 726 Euro bis zu 7 267 Euro zu bestrafen.
 (5) Wer eine Kraftfahrlinie ohne die gemäß § 1 Abs. 3 erforderliche Berechtigung betreibt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit einer Geldstrafe von 2 180 Euro bis zu 7 267 Euro zu bestrafen.
 (6) Strafbar nach Abs. 1 ist der Berechtigungsinhaber auch dann, wenn er in § 20 Abs. 1 genannte Pflichten im Ausland verletzt. Örtlich zuständig ist diesfalls jene Behörde, in deren Sprengel der Lenker im Zuge einer Straßenkontrolle betreten wurde, sonst jene Behörde, in deren Sprengel der Grenzübertritt in das Bundesgebiet erfolgte.
-(7) Als vorläufige Sicherheit gemäß § 37a VStG, BGBl. Nr. 52/1991, kann bei Verdacht einer Übertretung nach Abs. 1 und 5 ein Betrag bis zu 7 267 Euro festgesetzt werden, bei Verdacht einer Übertretung nach Abs. 3 ein Betrag bis zu 726 Euro. Bei Verdacht einer Übertretung des Unternehmers gilt dabei der Lenker als Vertreter des Unternehmens, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei der Amtshandlung anwesend ist.
+(7) Bei Verdacht einer Übertretung des Unternehmers gilt für die Einhebung einer vorläufigen Sicherheit im Sinne des § 37a Verwaltungsstrafgesetz 1991 (VStG), BGBl. Nr. 52/1991, der Lenker als Vertreter des Unternehmens, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei der Amtshandlung anwesend ist.
 (8) Der Unternehmer haftet für die über die von ihm beschäftigten Lenker und Verkehrsleiter verhängten Geldstrafen, sonstige in Geld bemessene Unrechtsfolgen und die Verfahrenskosten zur ungeteilten Hand.
 (9) Wer als selbstständiger Kraftfahrer die Aufzeichnungs- oder Aufbewahrungspflicht gemäß § 61 verletzt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis 1 000 Euro, im Wiederholungsfall von 145 Euro bis 1 500 Euro zu bestrafen.
 (10) Wer als selbstständiger Kraftfahrer
