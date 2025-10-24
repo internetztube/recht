@@ -38,17 +38,17 @@ Organe des Fonds sind die Geschäftsführung, der Aufsichtsrat und zwei Rechnung
 Die Geschäftsführung des Fonds wird vom Aufsichtsrat bestellt. Der Fonds wird von der Geschäftsführung vertreten. Die Geschäftsführung führt alle Geschäfte des Fonds und kann sich dazu der Landesholding Burgenland GmbH oder einer ihrer verbundenen Gesellschaften bedienen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40027558","since":"2025-01-01"} -->
+<!-- {"label":"§ 4","id":"LBG40028626","since":"2025-10-24","amended_by":"LGBl. Nr. 78/2025"} -->
 
 **§ 4**
 **Aufsichtsrat**
-(1) Dem Aufsichtsrat gehören als Mitglieder mit beschließender Stimme an:
-- 1. das für Gemeindeangelegenheiten zuständige Mitglied der Landesregierung als Vorsitzende oder Vorsitzender,
-- 2. das für die Landesfinanzen zuständige Mitglied der Landesregierung und
+(1) Der Aufsichtsrat besteht aus drei Mitgliedern. Ihm gehören als Mitglieder mit beschließender Stimme an:
+- 1. das für Gemeindeangelegenheiten zuständige Mitglied der Landesregierung oder ein von ihm namhaft gemachtes anderes Mitglied der Landesregierung als Vorsitzende oder Vorsitzender,
+- 2. das für die Landesfinanzen zuständige Mitglied der Landesregierung oder ein von ihm namhaft gemachtes anderes Mitglied der Landesregierung und
 - 3. eine Vertreterin oder ein Vertreter der Landesholding Burgenland GmbH.
 (2) Dem Aufsichtsrat obliegen folgende Aufgaben:
 - 1. die Beschlussfassung über die Vermögensgebarung sowie die Genehmigung des Voranschlags für das folgende Kalenderjahr und des Rechnungsabschlusses des vergangenen Kalenderjahrs sowie
-- 2. der Abschluss von Vereinbarungen mit Gemeinden gemäß § 7.
+- 2. die Genehmigung von durch die Geschäftsführung abzuschließenden Vereinbarungen mit Gemeinden gemäß § 7.
 (3) Der Aufsichtsrat fasst seine Beschlüsse in nicht öffentlicher Sitzung mit einfacher Mehrheit und ist beschlussfähig, wenn mehr als die Hälfte seiner Mitglieder anwesend ist. Der Aufsichtsrat kann sich eine Geschäftsordnung geben. Der Aufsichtsrat ist von der oder dem Vorsitzenden nach Bedarf zu Sitzungen einzuberufen.
 
 ## § 5
@@ -61,11 +61,11 @@ Die Geschäftsführung des Fonds wird vom Aufsichtsrat bestellt. Der Fonds wird 
 (3) Die Rechnungsprüferinnen und Rechnungsprüfer haben der Geschäftsführung einen Bericht über das Ergebnis der Rechnungsprüfung vorzulegen. Die Prüfung des Jahresabschlusses hat derart zu erfolgen, dass der Bericht bis spätestens 30. Juni des auf das geprüfte Geschäftsjahr folgenden Jahres vom Aufsichtsrat zur Kenntnis genommen wird.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40027560","since":"2025-01-01"} -->
+<!-- {"label":"§ 6","id":"LBG40028627","since":"2025-10-24","amended_by":"LGBl. Nr. 78/2025"} -->
 
 **§ 6**
 **Beirat**
-(1) Bei der Landesholding Burgenland GmbH wird ein Beirat eingerichtet. Dem Beirat obliegt die fachliche Beratung des Aufsichtsrates des Fonds in Angelegenheiten von grundsätzlicher Bedeutung. Der Beirat wird bei Bedarf von der oder dem Vorsitzenden des Aufsichtsrates einberufen. Die Mitgliedschaft zum Beirat ist ein Ehrenamt.
+(1) Durch die Landesholding Burgenland GmbH wird ein Beirat des Fonds eingerichtet. Dem Beirat obliegt die fachliche Beratung des Aufsichtsrates des Fonds in Angelegenheiten von grundsätzlicher Bedeutung. Der Beirat wird bei Bedarf von der oder dem Vorsitzenden des Aufsichtsrates einberufen. Die Mitgliedschaft zum Beirat ist ein Ehrenamt.
 (2) Der Beirat besteht aus sieben Mitgliedern. Dem Beirat gehören an:
 - 1. vier Mitglieder auf Vorschlag der in der Landesregierung vertretenen politischen Parteien nach deren Stärkeverhältnis in der Landesregierung
 - 2. je eine Vertreterin oder ein Vertreter des Burgenländischen Gemeindebundes, des Österreichischen Städtebundes der Landesgruppe Burgenland und des Sozialdemokratischen Gemeindevertreterverbandes Burgenland.
@@ -100,14 +100,14 @@ Die Geschäftsführung des Fonds wird vom Aufsichtsrat bestellt. Der Fonds wird 
 - 2. Bestimmungen hinsichtlich der Kündigungsmöglichkeiten der Vereinbarung.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40027563","since":"2025-01-01"} -->
+<!-- {"label":"§ 9","id":"LBG40028628","since":"2025-10-24","amended_by":"LGBl. Nr. 78/2025"} -->
 
 **§ 9**
 **Mittel des Fonds**
 (1) Die Mittel des Fonds werden aufgebracht durch
 - 1. Erlöse aus der Bewirtschaftung des fondseigenen Vermögens, insbesondere durch Vermietung und Veräußerung von Liegenschaften und Gebäuden und
 - 2. Mittel des Landes Burgenland.
-(2) Das Land Burgenland dotiert den Fonds anlässlich seiner Einrichtung mit einem einmaligen Betrag in Höhe von fünf Millionen Euro.
+(2) Das Land Burgenland dotiert den Fonds einmalig mit einem Betrag in Höhe von bis zu fünf Millionen Euro. Die Zuzählung der Mittel erfolgt bedarfsorientiert nach Maßgabe der abzuschließenden Vereinbarungen gemäß § 7.
 
 ## § 10
 <!-- {"label":"§ 10","id":"LBG40027564","since":"2025-01-01"} -->
@@ -118,8 +118,9 @@ Die Geschäftsführung des Fonds wird vom Aufsichtsrat bestellt. Der Fonds wird 
 (2) Der Fonds hat der Landesregierung jederzeit auf Verlangen alle zur Ausübung der Gebarungskontrolle erforderlichen Auskünfte zu erteilen, Bücher, Belege und sonstige Behelfe vorzulegen und die Einschau zu ermöglichen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40027565","since":"2025-01-01"} -->
+<!-- {"label":"§ 11","id":"LBG40028629","since":"2025-10-24","amended_by":"LGBl. Nr. 78/2025"} -->
 
 **§ 11**
 **Inkrafttreten**
-Dieses Gesetz tritt mit 1. Jänner 2025 in Kraft.
+(1) Dieses Gesetz tritt mit 1. Jänner 2025 in Kraft.
+(2) § 4 Abs. 1 und 2, § 6 Abs. 1 und § 9 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 78/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
