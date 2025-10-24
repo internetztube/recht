@@ -347,10 +347,10 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
 (10) Wer als Inhaber einer ermächtigten Ausbildungsstätte seine Pflichten gemäß § 13a der Grundqualifikations- und Weiterbildungsverordnung – Berufskraftfahrer (GWB), BGBl. II Nr. 139/2008, in der jeweils geltenden Fassung, verletzt, begeht eine Verwaltungsübertretung und ist gemäß § 23 Abs. 10 des Güterbeförderungsgesetzes 1995 zu bestrafen.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR40073501","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
+<!-- {"label":"§ 15a","id":"NOR40270584","since":"2025-10-24","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Vorläufige Sicherheit**
-§ 15a. Als vorläufige Sicherheit im Sinne des § 37a VStG kann bei Verdacht einer Übertretung der Vorschriften über den grenzüberschreitenden Personenverkehr mit Kraftfahrzeugen (§§ 11 und 12) oder einer Zuwiderhandlung gemäß § 15 Abs. 1 Z 3, sowie Z 6 bis 8 ein Betrag bis zu 1 453 Euro festgesetzt werden. Bei Verdacht einer Übertretung des Unternehmers gilt dabei der Lenker als Vertreter des Unternehmers, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei den Amtshandlungen anwesend ist.
+§ 15a. Bei Verdacht einer Übertretung des Unternehmers gilt für die Einhebung einer vorläufigen Sicherheit im Sinne des § 37a VStG der Lenker als Vertreter des Unternehmers, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei den Amtshandlungen anwesend ist.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40229020","since":"2021-01-08","amended_by":"BGBl. I Nr. 13/2021"} -->
