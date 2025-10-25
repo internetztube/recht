@@ -13,7 +13,7 @@ language_status: "official"
 # Bestehende Gemeinden der Evangelischen Kirche
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40006961","since":"1961-10-20"} -->
+<!-- {"label":"Art. 1","id":"NOR40272346","since":"2025-10-25","amended_by":"BGBl. II Nr. 228/2025"} -->
 
 **I.**
 **Die Evangelische Kirche Augsburgischen und Helvetischen Bekenntnisses in Österreich.**
@@ -46,13 +46,13 @@ Sitz: Neufeld a. d. Leitha, Bgld;
 **Evangelische Pfarrgemeinde A. B. Eltendorf,**
 Sitz: Eltendorf 2, Bgld.
 dazugehörig:
-Evangelische Tochtergemeinde A. B. Heiligenkreuz im Burgenland,
+Evangelische Tochtergemeinde A.B. Heiligenkreuz im Lafnitztal
 Sitz: Heiligenkreuz, Bgld.
 Evangelische Tochtergemeinde A. B. Königsdorf,
 Sitz: Königsdorf, Bgld.
 Evangelische Tochtergemeinde A. B. Neustift bei Güssing,
 Sitz: Neustift bei Güssing, Bgld.
-Evangelische Tochtergemeinde A. B. Popendorf,
+Evangelische Tochtergemeinde A.B. Poppendorf,
 Sitz: Popendorf, Bgld.
 Evangelische Tochtergemeinde A. B. Zahling,
 Sitz: Zahling, Bgld.
@@ -168,7 +168,7 @@ Sitz: Rust, Bgld.
 Sitz: Siget i. d. Wart, Post Rotenturm a. d. Pinka, Bgld. dazugehörig:
 Evangelische Tochtergemeinde A. B. Jabing,
 Sitz: Jabing, Bez. Oberwart, Bgld.
-**Evangelische Pfarrgemeinde A. B. Stadt Schlaining,**
+**Evangelische Pfarrgemeinde A.B. Stadtschlaining,**
 Sitz: Stadt Schlaining, Bgld.
 dazugehörig:
 Evangelische Tochtergemeinde A. B. Bergwerk,
@@ -357,7 +357,7 @@ Sitz: Gosau 179, OÖ.
 Sitz: Hallein, Burgfried 220, Slzbg.
 **Evangelische Pfarrgemeinde A. B. Hallstatt,**
 Sitz: Hallstatt, Oberer Markt 167, OÖ.
-**Evangelische Pfarrgemeinde A. u. H. B. Innsbruck,**
+**Evangelische Pfarrgemeinde A.u.H.B. Innsbruck-Christuskirche,**
 Sitz: Innsbruck, Richard Wagner-Str. 4.
 **Evangelische Pfarrgemeinde A. u. H. B. Kufstein,**
 Sitz: Kufstein, Andreas Hofer-Str. 6.
@@ -510,9 +510,9 @@ Sitz: Wien II, Am Tabor 5.
 Sitz: Wien III, Schützeng. 13.
 **Evangelische Pfarrgemeinde A. B. Wien-Gumpendorf,**
 Sitz: Wien VI, Gumpendorfer Str. 129.
-**Evangelische Pfarrgemeinde A. B. Wien-Neubau,**
+**Evangelische Pfarrgemeinde A.B. Wien-Neubau/Fünfhaus,**
 Sitz: Wien VII, Neubaugürtel 26.
-**Evangelische Pfarrgemeinde A. B. Wien-Favoriten,**
+**Evangelische Pfarrgemeinde A.B. Wien-Favoriten-Christuskirche,**
 Sitz Wien X, Triester Str. 1.
 **Evangelische Pfarrgemeinde A. B. Wien-Simmering,**
 Sitz: Wien XI, Braunhuberg. 20.
@@ -531,7 +531,7 @@ Sitz: Wien XVIII, Martinstr. 25.
 Sitz: Wien XXI, Weisselg. 1.
 **Evangelische Pfarrgemeinde A. B. Wien-Donaustadt,**
 Sitz: Wien XXII, Erzherzog Karl-Str. 145.
-**Evangelische Pfarrgemeinde A. B. Liesing,**
+**Evangelische Pfarrgemeinde A.B. Wien-Liesing,**
 Sitz: Liesing, Dr. Andreas Zailer-G. 471.
 **Evangelische Pfarrgemeinde A. B. Bruck a. d. Leitha,**
 Sitz: Bruck a. d. Leitha, Hanuschstr. 10.
