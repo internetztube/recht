@@ -27,12 +27,12 @@ Die Bestellung der Naturschutzorgane erfolgt durch die Landesregierung.
 Die Bestellung der Naturschutzorgane erfolgt durch deren Beeidigung (§ 3) und durch Ausfolgung des Ausweises (§ 4) und des Dienstabzeichens (§ 5). Zum Zwecke des Nachweises ist die Beeidigung in geeigneter Weise zu beurkunden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12004291","since":"1992-01-08"} -->
+<!-- {"label":"§ 3","id":"LBG40028678","since":"2025-10-29","amended_by":"LGBl. Nr. 82/2025"} -->
 
 **§ 3**
 **Beeidigung**
 (1) Naturschutzorgane sind mit folgender Gelöbnisformel zu beeidigen:
-„Ich gelobe, die mir auf Grund von Rechtsvorschriften zugewiesenen Aufgaben gewissenhaft, unparteiisch und uneigennützig zu erfüllen, das Amtsgeheimnis zu wahren und die Belange des Naturschutzes nach bestem Wissen und Gewissen zu fördern.“
+„Ich gelobe, die mir auf Grund von Rechtsvorschriften zugewiesenen Aufgaben gewissenhaft, unparteiisch und uneigennützig zu erfüllen, Geheimhaltungspflichten zu wahren und die Belange des Naturschutzes nach bestem Wissen und Gewissen zu fördern.“
 Die Naturschutzorgane antworten unter Leistung eines Handschlages: „Ich gelobe“.
 (2) Ein Gelöbnis unter Bedingungen oder mit Zusätzen gilt als verweigert; die Beifügung einer religiösen Eidesformel ist zulässig.
 
@@ -59,11 +59,12 @@ Der Ausweis ist nach dem in der Anlage A enthaltenen Muster auszustellen.
 Wird die Bestellung widerrufen (§ 67 NG 1990), hat das Naturschutzorgan der Landesregierung den Ausweis und das Dienstabzeichen unverzüglich abzuliefern.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12004295","since":"1992-01-08"} -->
+<!-- {"label":"§ 7","id":"LBG40028679","since":"2025-10-29","amended_by":"LGBl. Nr. 82/2025"} -->
 
 **§ 7**
-**Außerkrafttreten**
-Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung der Burgenländischen Landesregierung vom 6. Dezember 1961 über die Bestellung und Beeidigung der Naturschutzorgane (2. Naturschutzverordnung), LGBl. Nr. 27/1961, außer Kraft.
+**Inkrafttreten, Außerkrafttreten**
+(1) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung der Burgenländischen Landesregierung vom 6. Dezember 1961 über die Bestellung und Beeidigung der Naturschutzorgane (2. Naturschutzverordnung), LGBl. Nr. 27/1961, außer Kraft.
+(2) § 3 Abs. 1, die Überschrift des § 7 und § 7 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 82/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40013955","since":"1992-01-08"} -->
