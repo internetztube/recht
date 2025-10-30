@@ -46,13 +46,13 @@ gemäß dieser Verordnung Daten für Zwecke gemäß Abs. 2 zu erheben.
 § 3. Die Erhebungen sind quartalsweise über das jeweils vorangegangene Quartal (Berichtsperiode) durchzuführen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40265576","since":"2024-10-01","amended_by":"BGBl. II Nr. 266/2024"} -->
+<!-- {"label":"§ 4","id":"NOR40272376","since":"2025-10-30","amended_by":"BGBl. II Nr. 233/2025"} -->
 
 **Erhebungsmasse, Statistische Einheiten**
 § 4. Statistische Einheiten im Sinne dieser Verordnung sind:
 - 1. Grundstücke, für die in den Berichtsperioden entgeltliche Markttransaktionen stattfinden;
 - 2. Häuser und Wohnungen, die in den Berichtsperioden entgeltlich an private Haushalte transferiert werden;
-- 3. Unternehmen gemäß Artikel 1 und 2 der Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft, die eine Tätigkeit gemäß Unterklasse C 16. 23-1, Unterklasse F 41.20-1 und Unterklasse G 47.52-0 des Anhanges zur Verordnung (EG) Nr. 1893/2006 zur Aufstellung der statistischen Systematik der Wirtschaftszweige NACE Revision 2 und zur Änderung der Verordnung (EWG) Nr. 3037/90 des Rates sowie einiger Verordnungen der EG über bestimmte Bereiche der Statistik regelmäßig sowie in der Absicht zur Erzielung eines Ertrages oder sonstigen wirtschaftlichen Vorteils ausüben und im Rahmen dieser Tätigkeiten an private Haushalte Waren verkaufen oder Dienstleistungen erbringen.
+- 3. Unternehmen gemäß Artikel 1 und 2 der Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft, die eine Tätigkeit gemäß Unterklasse C 16. 23-1, Unterklasse F 41.00-0 und Unterklasse G 47.52-0 des Anhanges zur Verordnung (EG) Nr. 1893/2006 zur Aufstellung der statistischen Systematik der Wirtschaftszweige NACE Revision 2 und zur Änderung der Verordnung (EWG) Nr. 3037/90 des Rates sowie einiger Verordnungen der EG über bestimmte Bereiche der Statistik regelmäßig sowie in der Absicht zur Erzielung eines Ertrages oder sonstigen wirtschaftlichen Vorteils ausüben und im Rahmen dieser Tätigkeiten an private Haushalte Waren verkaufen oder Dienstleistungen erbringen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40215500","since":"2019-07-02"} -->
@@ -154,14 +154,14 @@ Kostenersatz
 § 14. Soweit in dieser Verordnung personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40265579","since":"2024-10-01","amended_by":"BGBl. II Nr. 266/2024"} -->
+<!-- {"label":"§ 15","id":"NOR40272377","since":"2025-10-30","amended_by":"BGBl. II Nr. 233/2025"} -->
 
 **Verweisungen**
 § 15. Soweit in dieser Verordnung auf andere Rechtvorschriften verwiesen wird, sind diese in folgender Fassung anzuwenden:
 - 1. Verordnung (EU) Nr. 2016/792 über harmonisierte Verbraucherpreisindizes und den Häuserpreisindex sowie zur Aufhebung der Verordnung (EG) Nr. 2494/95 des Rates, ABl. Nr. L 135 vom 24.05.2016 S.11;
 - 2. Verordnung (EU) Nr. 1174/2011 über Durchsetzungsmaßnahmen zur Korrektur übermäßiger makroökonomischer Ungleichgewichte im Euro-Währungsgebiet, ABl. Nr. L 306 vom 23.11.2011 S. 8;
 - 3. Verordnung (EU) Nr. 1176/2011 über die Vermeidung und Korrektur makroökonomischer Ungleichgewichte, ABl. Nr. L 306 vom 23.11.2011 S. 25;
-- 4. Verordnung (EU) Nr. 549/2013 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Union, ABl. Nr. L 174 vom 21.5.2013, S. 1, zuletzt geändert durch die Delegierte Verordnung (EU) 2015/1342, ABl. Nr. L 207 vom 04.08.2015 S. 35;
+- 4. Verordnung (EU) Nr. 549/2013 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Union, ABl. Nr. L 174 vom 26.06.2013 S. 1, zuletzt geändert durch die Verordnung (EU) 2023/734, ABl. Nr. L 97 vom 05.04.2023 S. 1;
 - 5. Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft, ABl. Nr. L 76 vom 30.03.1993 S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1;
 - 6. Durchführungsverordnung (EU) 2020/1148 zur Festlegung der methodischen und technischen Spezifikationen nach der Verordnung (EU) 2016/792 des Europäischen Parlaments und des Rates im Hinblick auf harmonisierte Verbraucherpreisindizes und den Häuserpreisindex, ABl. Nr. L 252 vom 04.08.2020 S. 12, zuletzt geändert durch die Durchführungsverordnung (EU) 2023/1470, ABl. Nr. L 181 vom 18.07.2023 S. 1;
 - 7. Durchführungsverordnung (EU) 2023/1470 zur Festlegung der methodischen und technischen Spezifikationen nach der Verordnung (EU) 2016/792 des Europäischen Parlaments und des Rates im Hinblick auf den Häuserpreisindex und den Preisindex für selbst genutztes Wohneigentum und zur Änderung der Durchführungsverordnung (EU) 2020/1148 der Kommission, ABl. Nr. L 181 vom 18.07.2023 S. 1;
@@ -173,7 +173,8 @@ Kostenersatz
 - 13. Verordnung über die Erstellung von Verbraucherpreisindizes, BGBl. II Nr. 351/2003, in der Fassung BGBl. II Nr. 84/2024.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40265580","since":"2024-10-01","amended_by":"BGBl. II Nr. 266/2024"} -->
+<!-- {"label":"§ 16","id":"NOR40272378","since":"2025-10-30","amended_by":"BGBl. II Nr. 233/2025"} -->
 
 **Inkrafttreten**
-§ 16. § 1 Abs. 1, § 4 Z 3, § 11, § 13 samt Überschrift, § 15 und § 16 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 266/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+§ 16. (1) § 1 Abs. 1, § 4 Z 3, § 11, § 13 samt Überschrift, § 15 und § 16 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 266/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(2) Der Titel, § 4 Z 3 und § 15 Z 4 in der Fassung der Verordnung BGBl. II Nr. 233/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
