@@ -310,7 +310,7 @@ Die Meldungen gemäß dieser Ziffer sind mit Stand an den Meldestichtagen gemä�
 - 15. soweit auf Bestimmungen des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400/1988, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40269289","since":"2025-05-01","amended_by":"BGBl. II Nr. 83/2025"} -->
+<!-- {"label":"§ 17","id":"NOR40272436","since":"2025-10-31","amended_by":"BGBl. II Nr. 235/2025"} -->
 
 **Übergangs- und Schlussbestimmungen**
 § 17. (1) Diese Verordnung tritt mit 1. Jänner 2007 in Kraft. § 5 Abs. 1 Z 1 sowie die §§ 7 bis 14, ausgenommen § 9 Abs. 1 Z 4 in Verbindung mit § 10, und § 13 Abs. 1 Z 3 sind erstmalig auf Meldungen zum Stichtag 31. März 2008 anzuwenden.
@@ -343,6 +343,7 @@ eine Meldung gemäß § 6a Abs. 1 zu erstatten. Für den Zeitraum von 1. Juli bi
 (25) § 6a Abs. 2 Z 14 und 15 sowie die Anlage H in der Fassung der Verordnung BGBl. II Nr. 79/2023 treten mit 1. April 2023 in Kraft. Für den Berichtszeitraum 1. Jänner bis 31. März 2023 sowie für den Berichtszeitraum 1. April bis 30. Juni 2023 sind dazu getrennte Meldungen jeweils bis zum 45. Bankarbeitstag nach dem 30. Juni 2023 zu erstatten. Meldungen sind erstmals für den Berichtszeitraum 1. April bis 30. Juni 2023 gemäß § 6a sowie gemäß der Anlage H in der Fassung der Verordnung BGBl. II Nr. 79/2023 zu erstatten.
 (26) § 10 Abs. 1 und 2, § 14, § 14a Abs. 1, § 14c samt Überschrift und § 16a in der Fassung der Verordnung BGBl. II Nr. 144/2024 treten mit 1. Juli 2024 in Kraft und sind erstmals auf Meldungen zum 3. Quartal 2024 anzuwenden. § 5 Abs. 1 Z 1, § 6 Abs. 1, § 9, § 11 Abs. 1, § 13 und § 14a Abs. 2 Z 2 sowie die Anlagen A3b, B3b und C3b sowie D3b und E3b treten mit Ablauf des 30. Juni 2024 außer Kraft und sind letztmalig auf Meldungen zum 2. Quartal 2024 anzuwenden. § 10b Abs. 1 Z 2 in der Fassung der Verordnung BGBl. II Nr. 144/2024 tritt mit 31. Dezember 2024 in Kraft und ist auf ab diesem Datum zu erstattende Meldungen anzuwenden. § 14b Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 144/2024 tritt mit 31. Dezember 2024 in Kraft und ist erstmals auf Meldungen zu diesem Meldestichtag anzuwenden. Anlage I2b in der Fassung der Verordnung BGBl. II Nr. 144/2024 tritt mit 31. Dezember 2024 in Kraft und ist erstmals auf die Meldung zum Geschäftsjahr 2024 anzuwenden.
 (27) § 6a, § 16a Z 1, 2 und 7 bis 15 sowie die Anlage H in der Fassung der Verordnung BGBl. II Nr. 83/2025 treten mit 1. Juli 2025 in Kraft und sind erstmals auf Meldungen zum Meldestichtag 30. September 2025 anzuwenden. § 6a sowie die Anlage H in der Fassung der Verordnung BGBl. II Nr. 144/2024 sind letztmalig auf Meldungen zum Meldestichtag 30. Juni 2025 anzuwenden. Die Anlage A1a in der Fassung der Verordnung BGBl. II Nr. 83/2025 tritt mit Ablauf des Tages ihrer Kundmachung in Kraft und ist erstmals auf Meldungen zum Stichtag 31. März 2025 anzuwenden.
+(28) § 1 Abs. 1 Z 4 und 5, § 2 Abs. 4, § 7 Abs. 1, § 16a Z 1, 2, 7, 14 und 15 sowie die Anlage A1e in der Fassung der Verordnung BGBl. II Nr. 235/2025 treten mit 1. Jänner 2026 in Kraft und sind erstmals auf Meldungen zum Meldestichtag 31. März 2026 anzuwenden.
 (__________________
 Anm. 1: richtig wäre „§ 14a Abs. 2 vorletzter und letzter Satz“)
 
