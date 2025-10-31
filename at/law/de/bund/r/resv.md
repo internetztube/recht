@@ -34,7 +34,7 @@ language_status: "official"
 § 3. Meldungen zu einem Bilanzstichtag vor dem 1. Jänner 1995 sind nach der Reservenmeldungsverordnung, BGBl. Nr. 797/1993, in der Fassung der Kundmachung BGBl. Nr. 917/1993 zu erstatten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40121885","since":"2010-09-16","amended_by":"BGBl. II Nr. 297/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40272442","since":"2025-10-31","amended_by":"BGBl. II Nr. 235/2025"} -->
 
 § 4. (1) Diese Verordnung tritt mit 1. Jänner 1995 in Kraft. Mit dem Inkrafttreten dieser Verordnung tritt die Reservenmeldungsverordnung, BGBl. Nr. 797/1993, außer Kraft.
 (2) § 1 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 395/1998 tritt am 1. Juli 1999 in Kraft und ist auf die Meldung zu einem nach dem 30. Juni 1999 endenden Geschäftsjahr anzuwenden.
@@ -42,6 +42,7 @@ language_status: "official"
 (4) Diese Verordnung tritt (Anm.: idF BGBl. II Nr. 385/2001) mit 1. Jänner 2002 in Kraft und ist auf Meldungen zu einem nach dem 31. Dezember 2001 endenden Geschäftsjahr anzuwenden.
 (5) § 1 Abs. 1 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 469/2006 treten mit 1. Jänner 2008 in Kraft und sind auf Meldungen zu einem ab dem 31. Dezember 2007 endenden Geschäftsjahr anzuwenden.
 (6) § 1, § 2 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 297/2010 sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2010 enden.
+(7) Der Langtitel, § 1, § 2 Abs. 4 und § 3a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 235/2025 treten mit 1. Juli 2026 in Kraft und sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2025 enden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40121886","since":"2010-09-16","amended_by":"BGBl. II Nr. 297/2010"} -->
