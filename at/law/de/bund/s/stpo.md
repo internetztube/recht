@@ -4774,7 +4774,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40271089","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 514","id":"NOR40272236","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4851,6 +4851,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (55) Der Eintrag im Inhaltsverzeichnis zu § 196a, § 31 Abs. 1 Z 6 und 7, § 33 Abs. 2, § 196a samt Überschrift und § 393a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2024 treten mit 1. August 2024 in Kraft.
 (56) Die Einträge im Inhaltsverzeichnis zum 1. Abschnitt des 8. Hauptstücks, zu den §§ 115a bis 115l, zur Überschrift des 3. Teils, zu einem 10a. Hauptstück samt Überschrift, zu § 197a, § 197b und § 197c, § 1 Abs. 2, § 27, § 28 Abs. 2, § 31 Abs. 3 Z 6a und Abs. 6 Z 3, § 36 Abs. 2a, § 37 Abs. 4, § 47a Abs. 4a und 7, § 49 Abs. 1 Z 12 und 13, § 52 Abs. 1, Abs. 2 Z 4 und Abs. 3, § 53 Abs. 1, § 61 Abs. 2 Z 2 lit. a, § 66 Abs. 1 Z 1c, § 66b Abs. 1 lit. e, § 69 Abs. 3, § 71 Abs. 1, § 76 Abs. 6, § 77 Abs. 2, § 91 Abs. 2 und 3, § 100 Abs. 3a, § 102 Abs. 3, § 105 Abs. 3, § 108, die Überschrift des 1. Abschnitts des 8. Hauptstücks, § 109 Z 1 lit. a und b, Z 1a und Z 2a bis 2e, § 110 Abs. 1 Z 1, Abs. 3 und 4, § 111 Abs. 2 und 3, § 112 Abs. 1 und 2, § 112a Abs. 1, § 113 Abs. 2 und 4, § 114 Abs. 1, 1a und 2, § 115 Abs. 1, § 115a Abs. 1, § 115e Abs. 1 und 2, §§ 115f bis 115l samt Überschriften, § 116 Abs. 5, 6 und 7, § 126 Abs. 2a, 3a, 3b und 4, § 157 Abs. 1 Z 2 und Abs. 2, § 174 Abs. 1, die Überschrift des 3. Teils, § 190, § 195 Abs. 2,§ 196a Abs. 2, das 10a. Hauptstück, § 281 Abs. 1 Z 3, § 284 Abs. 2, § 286 Abs. 1 und 2, § 294 Abs. 5, § 296 Abs. 3, § 345 Abs. 1 Z 4, §§ 367 bis 369, § 373b, § 377, § 379, § 408 Abs. 2, § 444 Abs. 2, § 466 Abs. 3, § 468 Abs. 1 Z 3 und § 471 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 treten mit 1. Jänner 2025 in Kraft; gleichzeitig treten § 31 Abs. 1 Z 5, § 108a samt Überschrift und § 286 Abs. 1a außer Kraft.
 (57) § 47a Abs. 4, § 76 Abs. 2, § 115l Abs. 2, § 127 Abs. 1 und § 155 Abs. 1 Z 2 und Abs. 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
+(58) § 516 Abs. 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -4860,7 +4861,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (2) Soweit in diesem Gesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 516
-<!-- {"label":"§ 516","id":"NOR40267209","since":"2024-12-28","amended_by":"BGBl. I Nr. 157/2024"} -->
+<!-- {"label":"§ 516","id":"NOR40272235","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Übergangsbestimmungen**
 § 516. (1) Die durch das Strafprozessreformgesetz und das Bundesgesetz, BGBl. I Nr. 93/2007, geänderten Verfahrensbestimmungen dieses Bundesgesetzes sind in Strafverfahren nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines solchen Urteils ist jedoch im Sinne der neuen Verfahrensbestimmungen vorzugehen.
@@ -4877,7 +4878,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (10) Die Bestimmungen der § 32 Abs. 1 und Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 sind in Strafverfahren nicht anzuwenden, in denen vor ihrem Inkrafttreten Anklage eingebracht wurde. Die Bestimmung des § 108a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 ist in jenen Strafverfahren anzuwenden, die nach ihrem Inkrafttreten beginnen (§ 1 Abs. 2).
 (11) § 438 in der Fassung BGBl. I Nr. 71/2014 ist auf Betroffene nach § 21 Abs. 2 StGB bis zum 28. Februar 2027 anzuwenden.
 (12) § 196a und § 393a in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2024 sind auf Verfahren anzuwenden, in denen die in § 196a Abs. 1 und in § 393a Abs. 1 genannten verfahrensbeendenden Entscheidungen ab dem 1. Jänner 2024 rechtskräftig geworden sind. Ist in diesen Verfahren bereits über einen Beitrag zu den Kosten der Verteidigung nach § 393a StPO in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2022 entschieden worden, so kann ein neuerlicher Antrag auf Zuerkennung eines Beitrags zu den Kosten für die Verteidigung gestellt werden. Für die Entscheidung über diesen Antrag ist § 393a in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2024 anzuwenden, wobei bei der Festsetzung der Höhe des Beitrags zu den Kosten der Verteidigung der bereits zugesprochene Beitrag zu berücksichtigen ist. Für vor dem 1. Jänner 2024 rechtskräftig gewordene verfahrensbeendende Entscheidungen gilt weiterhin § 393a in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2022.
-(13) § 111 Abs. 2 und §§ 115f bis 115l in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 sind in jenen Strafverfahren anzuwenden, die ab dem 1. Jänner 2025 beginnen (§ 1 Abs. 2) sowie für alle Sicherstellungen gemäß § 111 Abs. 2 und Beschlagnahmen von Datenträgern und Daten (§ 109 Z 2a), die ab dem 1. Jänner 2025 angeordnet werden. In allen anderen Fällen gelten § 115i, § 115k und § 115l sinngemäß. § 126 Abs. 3a und § 127 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 sind auf Gutachtensaufträge anzuwenden, die nach dem 1. Jänner 2025 erteilt werden.
+(13) § 111 Abs. 2 und §§ 115f bis 115l in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 sind in jenen Strafverfahren anzuwenden, die ab dem 1. Jänner 2025 beginnen (§ 1 Abs. 2) sowie für alle Sicherstellungen gemäß § 111 Abs. 2 und Beschlagnahmen von Datenträgern und Daten (§ 109 Z 2a), die ab dem 1. Jänner 2025 angeordnet werden. In allen anderen Fällen gelten § 115i, § 115k und § 115l sinngemäß. § 126 Abs. 3a und Abs. 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 sind auf Gutachtensaufträge anzuwenden, die nach dem 1. Jänner 2025 erteilt werden.
 
 ## § 516a
 <!-- {"label":"§ 516a","id":"NOR40267210","since":"2024-12-28","amended_by":"BGBl. I Nr. 157/2024"} -->
