@@ -134,7 +134,7 @@ language_status: "official"
 (5) Die Staatsanwaltschaften und die Oberstaatsanwaltschaften haben unbeschadet der Verpflichtung nach Abs. 2 an Statistiken und automationsunterstützten Informationssystemen im Justizbereich durch Beistellung von Daten und Unterlagen mitzuwirken. Auch die Generalprokuratur hat gegebenenfalls einen Beitrag zu Statistiken und Informationssystemen zu leisten.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40202192","since":"2025-04-01","amended_by":"BGBl. I Nr. 83/2013"} -->
+<!-- {"label":"§ 10a","id":"NOR40270812","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Berichte über besondere Ermittlungsmaßnahmen**
 § 10a. (1) Über beabsichtigte Anordnungen einer optischen oder akustischen Überwachung von Personen nach § 136 Abs. 1 Z 2 und 3 StPO oder eines automationsunterstützten Datenabgleichs nach § 141 Abs. 2 und Abs. 3 StPO haben die Staatsanwaltschaften den Oberstaatsanwaltschaften zu berichten; § 8 Abs. 4 gilt entsprechend.
@@ -142,7 +142,7 @@ language_status: "official"
 - 1. die Anzahl der Fälle, in denen die optische oder akustische Überwachung von Personen oder ein automationsunterstützter Datenabgleich angeordnet wurde, sowie die Anzahl der von einer Überwachung betroffenen und der durch einen Datenabgleich ausgeforschten Personen,
 - 2. den Zeitraum der einzelnen Überwachungsmaßnahmen,
 - 3. die Anzahl der Fälle, in denen die in Abs. 2 genannten besonderen Ermittlungsmaßnahmen mit Erfolg durchgeführt wurden.
-(3) Die Oberstaatsanwaltschaften haben diese Berichte zu prüfen, sie gegebenenfalls richtigstellen zu lassen oder sonst erforderliche Verfügungen zu treffen. Sie haben dem Bundesministerium für Justiz eine Gesamtübersicht über besondere Ermittlungsmaßnahmen samt den Ausfertigungen der bewilligten Anordnungen im Sinne des Abs. 1 zu übermitteln.
+(3) Die Oberstaatsanwaltschaften haben diese Berichte zu prüfen, sie gegebenenfalls richtigstellen zu lassen oder sonst erforderliche Verfügungen zu treffen, und dem Bundesministerium für Justiz mit einer Gesamtübersicht über besondere Ermittlungsmaßnahmen samt den Ausfertigungen der bewilligten Anordnungen im Sinne des Abs. 1 zu übermitteln.
 (4) Der Bundesminister für Justiz hat auf Grundlage der Berichte der Staatsanwaltschaften und des Berichtes des Rechtsschutzbeauftragten alljährlich dem Nationalrat, dem Datenschutzrat und der Datenschutzbehörde einen Gesamtbericht über den Einsatz besonderer Ermittlungsmaßnahmen zu erstatten, soweit diese mit gerichtlicher Bewilligung durchgeführt wurden.
 
 ## § 29
@@ -338,7 +338,7 @@ Das Verfahren richtet sich nach den Bestimmungen der StPO, sofern im Gerichtsorg
 § 41. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40271088","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 42","id":"NOR40272237","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Inkrafttreten**
 § 42. (1) Dieses Bundesgesetz tritt mit 1. Juli 1986 in Kraft.
@@ -368,6 +368,7 @@ Das Verfahren richtet sich nach den Bestimmungen der StPO, sofern im Gerichtsorg
 (22) § 5 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 182/2023 tritt mit 17. Februar 2024 in Kraft.
 (23) § 8 Abs. 3, § 34 Abs. 2, § 36 samt Überschrift und § 36a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 treten mit 1. Jänner 2025 in Kraft; gleichzeitig entfällt § 35c samt Überschrift.
 (24) § 29b Abs. 6 und § 31 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
+(25) § 10a Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12014817","since":"1994-07-09","amended_by":"BGBl. Nr. 507/1994"} -->
