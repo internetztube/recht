@@ -13,7 +13,7 @@ language_status: "official"
 # Erneuerbaren-Ausbau-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40269262","since":"2025-05-24","amended_by":"BGBl. I Nr. 18/2025"} -->
+<!-- {"label":"§ 1","id":"NOR40272203","since":"2025-11-01","amended_by":"BGBl. I Nr. 69/2025"} -->
 
 **1. Teil**
 **Allgemeine Bestimmungen**
@@ -126,15 +126,15 @@ language_status: "official"
 (5) Soweit nicht anderes bestimmt ist, ist Regulierungsbehörde im Sinne dieses Bundesgesetzes die gemäß § 2 Abs. 1 des Energie-Control-Gesetzes, BGBl. I Nr. 110/2010, eingerichtete Energie-Control Austria für die Regulierung der Elektrizitäts- und Erdgaswirtschaft (EControl).
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40259280","since":"2024-01-01","amended_by":"BGBl. I Nr. 198/2023"} -->
+<!-- {"label":"§ 6","id":"NOR40272204","since":"2025-11-01","amended_by":"BGBl. I Nr. 69/2025"} -->
 
 **Nachhaltigkeitskriterien und Kriterien für Treibhausgaseinsparungen für flüssige Biobrennstoffe und Biomasse-Brennstoffe sowie erneuerbaren Wasserstoff nicht biogenen Ursprungs**
-§ 6. (1) Energie in Form von flüssigen Biobrennstoffen oder Biomasse-Brennstoffen wird für die in Z 1 und 2 genannten Zwecke nur dann berücksichtigt, wenn sie die Nachhaltigkeitsanforderungen und die Kriterien für Treibhausgaseinsparungen gemäß Abs. 2 und 3 erfüllt:
-- 1. Anrechnung auf den Beitrag der Republik Österreich gemäß Art. 3 Abs. 2 der Richtlinie (EU) 2018/2001,
-- 2. Erhalt von Förderungen nach diesem Bundesgesetz
-für Anlagen auf Basis von flüssigen Biobrennstoffen, für Anlagen auf Basis von festen Biomasse-Brennstoffen mit einer Gesamtfeuerungswärmeleistung von 20 MW und mehr und für Anlagen auf Basis von Biogas mit einer Gesamtfeuerungswärmeleistung von 2 MW und mehr.
+§ 6. (1) Energie aus flüssigen Biobrennstoffen oder Biomasse-Brennstoffen wird für die in Z 1 und 2 genannten Zwecke nur dann berücksichtigt, wenn sie die Nachhaltigkeitsanforderungen und die Kriterien für Treibhausgaseinsparungen gemäß Abs. 2 und 3 erfüllt:
+- 1. Anrechnung auf den Beitrag der Republik Österreich gemäß Art. 3 Abs. 2 und zu den in Art. 15a Abs. 1, Art. 22a Abs. 1, Art. 23 Abs. 1, Art. 24 Abs. 4 und Art. 25 Abs. 1 der Richtlinie (EU) 2018/2001 festgelegten Zielvorgaben,
+- 2. Erhalt von Förderungen nach diesem Bundesgesetz.
+Dies gilt für Anlagen auf Basis von flüssigen Biobrennstoffen, für Anlagen auf Basis von festen Biomasse-Brennstoffen mit einer Gesamtfeuerungswärmeleistung von 7,5 MW und mehr, für Anlagen auf Basis von gasförmigen Biomasse-Brennstoffen mit einer Gesamtfeuerungswärmeleistung von 2 MW und mehr sowie für Anlagen zur Erzeugung gasförmiger Biomasse-Brennstoffe mit einer durchschnittlichen Durchflussrate von mehr als 200 m³/h Methan-Äquivalent, gemessen bei Standardtemperatur- und Standarddruckbedingungen, nämlich 0 °C und 1 bar Luftdruck. Besteht der gasförmige Biomasse-Brennstoff aus einer Mischung aus Methan und nicht brennbarem anderen Gas, wird der zuvor genannte Schwellenwert für die Methan-Durchflussrate proportional zum Volumenanteil von Methan in der Mischung neu berechnet.
 (1a) Energie in Form von erneuerbarem Wasserstoff nicht biogenen Ursprungs wird für die in Abs. 1 Z 1 und 2 genannten Zwecke nur dann berücksichtigt, wenn sie die Nachhaltigkeitskriterien und die Kriterien für Treibhausgaseinsparungen gemäß Abs. 4 erfüllt.
-(2) Bei Verwendung landwirtschaftlicher Ausgangsstoffe für die Produktion von flüssigen Biobrennstoffen und Biomasse-Brennstoffen gelten die Anforderungen der Verordnung gemäß den §§ 6 Abs. 5, 22, 23 und 28 des Marktordnungsgesetzes 2007 (MOG 2007), BGBl. I Nr. 55, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019. Bei Verwendung forstwirtschaftlicher Ausgangsstoffe für die Produktion von flüssigen Biobrennstoffen und Biomasse-Brennstoffen gelten die Anforderungen der Verordnung gemäß § 16 Abs. 2 des Holzhandelsüberwachungsgesetzes (HolzHÜG), BGBl. I Nr. 178/2013, in der Fassung des Bundesgesetzes BGBl. I Nr. 167/2021. Bei Verwendung von biologisch abbaubaren Teilen von Reststoffen und Abfällen, darunter auch Industrie- und Haushaltsabfälle biologischen Ursprungs, gelten die Anforderungen des Abfallwirtschaftsgesetzes 2002, BGBl I Nr. 102/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2021, und der darauf beruhenden Verordnungen.
+(2) Bei Verwendung landwirtschaftlicher Ausgangsstoffe für die Produktion von flüssigen Biobrennstoffen und Biomasse-Brennstoffen gelten die Anforderungen der Verordnung gemäß den §§ 6 Abs. 5, 22, 23 und 28 des Marktordnungsgesetzes 2021 (MOG 2021), BGBl. I Nr. 55/2007, in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2022. Bei Verwendung forstwirtschaftlicher Ausgangsstoffe für die Produktion von flüssigen Biobrennstoffen und Biomasse-Brennstoffen gelten die Anforderungen der Verordnung gemäß § 16 Abs. 2 des Holzhandelsüberwachungsgesetzes (HolzHÜG), BGBl. I Nr. 178/2013, in der Fassung des Bundesgesetzes BGBl. I Nr. 167/2021. Bei Verwendung von biologisch abbaubaren Teilen von Reststoffen und Abfällen, darunter auch Industrie- und Haushaltsabfälle biologischen Ursprungs, gelten die Anforderungen des Abfallwirtschaftsgesetzes 2002 (AWG 2002), BGBl I Nr. 102/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2024, einschließlich der Abfallhierarchie gemäß § 1 Abs. 2a AWG 2002, und der darauf beruhenden Verordnungen.
 (3) Nähere Bestimmungen zu den Nachhaltigkeitskriterien und zu Kriterien für Treibhausgaseinsparungen von flüssigen Biobrennstoffen und Biomasse-Brennstoffen, die zur Erzeugung von erneuerbarem Strom, Wärme und Kälte oder erneuerbarem Gas eingesetzt werden, sind durch Verordnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft festzulegen. Dabei ist auf die in Abs. 2 genannten Verordnungen Bedacht zu nehmen. Die Verordnung kann Regelungen zur Überprüfung und Kontrolle der Einhaltung von Nachhaltigkeitskriterien und Treibhausgaseinsparungen vorsehen.
 (4) Nähere Bestimmungen zu den Anforderungen und Kriterien für die Herstellung von erneuerbarem Wasserstoff nicht biogenen Ursprungs sind durch Verordnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft, dem Bundesminister für Finanzen sowie dem Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft festzulegen. Die Verordnung kann Regelungen zur Überprüfung und Kontrolle der Einhaltung der Anforderungen und Kriterien vorsehen. Dabei ist insbesondere auf die Vorgaben der Richtlinie (EU) 2018/2001 und der darauf basierenden Durchführungsrechtsakte sowie delegierten Rechtsakte Bedacht zu nehmen.
 
@@ -299,6 +299,29 @@ Lit. bb gilt nicht für Vorhaben, für die zum Zeitpunkt des Inkrafttretens dies
 - 4. Störungen in der Vertragsabwicklung, Haftung und Rückabwicklung.
 (3) Die Allgemeinen Förderbedingungen sind von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie mit Bescheid zu genehmigen. Die Genehmigung ist erforderlichenfalls unter Vorschreibung von Auflagen, Bedingungen und Befristungen zu erteilen.
 (4) Die EAGFörderabwicklungsstelle ist verpflichtet, über Aufforderung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie die Allgemeinen Förderbedingungen zu ändern oder neu zu erstellen.
+
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR40272209","since":"2025-11-01","amended_by":"BGBl. I Nr. 69/2025"} -->
+
+**Marktprämie für 2026**
+§ 17a. (1) Bis zum Inkrafttreten einer neuen Verordnung gem. der §§ 18 Abs. 1, 31 Abs. 2, 33 Abs. 4, 35 Abs. 2, 36 Abs. 2, 38, 41 Abs. 2, 43, 44a Abs. 2, 44b Abs. 2, 44d, 47 Abs. 1, 49 Abs. 2, 50 Abs. 1 und 2, 51 Abs. 2 sowie 54 Abs. 4 gelten für das Jahr 2026 die Vorgaben der EAGMarktprämienverordnung, BGBl. II Nr. 369/2022, in der Fassung der Verordnung BGBl. II Nr. 77/2024, mit der Maßgabe, dass
+- 1. für das Kalenderjahr 2026 die Kalendertage, an denen die Frist für die Abgabe von Geboten für eine Ausschreibung abläuft (Gebotstermine) sowie das bei einem Gebotstermin zur Verfügung stehende Ausschreibungsvolumen wie folgt festgelegt werden:
+| Technologie | Gebotstermine | Ausschreibungsvolumen |
+| Photovoltaikanlagen | 17.03.2026 | 175 000 kWpeak |
+| 11.06.2026 | 175 000 kWpeak |
+| 24.09.2026 | 175 000 kWpeak |
+| 10.12.2026 | 175 000 kWpeak |
+| Anlagen auf Basis von Biomasse | 11.06.2026 | 7 500 kWel |
+| Windkraftanlagen | 24.03.2026 | 100 000 kW |
+| 23.06.2026 | 100 000 kW |
+| 21.10.2026 | 100 000 kW |
+| 16.12.2026 | 90 000 kW |
+| Gemeinsame Ausschreibung (Wind- und Wasserkraftanlagen) | 27.05.2026 | 20 000 kW |
+- 2. das von April bis Dezember 2026 zur Verfügung stehende Vergabevolumen für die auf Antrag gewährte Marktprämie wie folgt festgelegt wird:
+| Technologie | Vergabevolumen |
+| Wasserkraftanlagen | 90 000 kW |
+| Anlagen auf Basis von Biomasse | 7 500 kWel |
+| Anlagen auf Basis von Biogas | 1 500 kWel |
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40249498","since":"2022-12-31","amended_by":"BGBl. I Nr. 233/2022"} -->
@@ -715,11 +738,11 @@ verlängert werden, wenn der Bieter glaubhaft darlegt, dass die Ursachen für di
 (4) Förderanträge können frühestens 24 Monate vor Ablauf der Förderdauer nach den Bestimmungen des ÖSG 2012, des Ökostromgesetzes oder der auf Grundlage des Biomasseförderung-Grundsatzgesetzes erlassenen Landesausführungsgesetze eingebracht werden.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40249515","since":"2022-12-31","amended_by":"BGBl. I Nr. 233/2022"} -->
+<!-- {"label":"§ 53","id":"NOR40272205","since":"2025-11-01","amended_by":"BGBl. I Nr. 69/2025"} -->
 
 **Nachfolgeprämie für Anlagen auf Basis von Biogas**
 § 53. (1) Bestehende Anlagen auf Basis von Biogas, die die allgemeinen Fördervoraussetzungen gemäß § 10 erfüllen, können auf Antrag durch Marktprämie gefördert werden.
-(2) Abweichend von § 16 werden Nachfolgeprämien für Anlagen auf Basis von Biogas mit einer Engpassleistung über 250 kWel, die nicht mehr als 10 km Leitungslänge vom nächsten Anschlusspunkt an das Gasnetz entfernt sind, für 36 Monate gewährt, wobei eine einmalige Verlängerung um weitere 24 Monate auf Antrag gewährt werden kann, wenn der Fördernehmer glaubhaft darlegt, dass die Anlage innerhalb der ursprünglichen Dauer der Nachfolgeprämie aus Gründen, die nicht in seinem Einflussbereich liegen, nicht an das Gasnetz angeschlossen werden kann. Für alle übrigen Anlagen werden Nachfolgeprämien bis zum Ablauf des 30. Betriebsjahres der Anlage gewährt.
+(2) Abweichend von § 16 werden Nachfolgeprämien für Anlagen auf Basis von Biogas bis zum Ablauf des 30. Betriebsjahres der Anlage gewährt. Satz 1 gilt nicht für Anlagen auf Basis von Biogas mit einer Engpassleistung über 250 kWel, die nicht mehr als 10 km Leitungslänge vom nächsten Anschlusspunkt an das Gasnetz entfernt sind. Nachfolgeprämien für diese Anlagen werden abweichend von § 16 für 36 Monate gewährt, wobei für Anlagen mit Ablauf des Fördervertrags im Jahr 2026 eine einmalige Verlängerung um weitere 18 Monate auf Antrag gewährt werden kann. Eine Förderung durch Nachfolgeprämie endet aber jedenfalls mit Ablauf des 30. Betriebsjahres der Anlage.
 (3) Abweichend von § 47 Abs. 2 Z 1 und 2 hat sich der anzulegende Wert an den laufenden Kosten zu orientieren, die für den Betrieb dieser Anlagen erforderlich sind, wobei Abschreibungen und Verzinsungen für die Investition nicht zu berücksichtigen sind.
 (4) Förderanträge können frühestens 24 Monate vor Ablauf der Förderdauer nach den Bestimmungen des ÖSG 2012 oder des Ökostromgesetzes eingebracht werden.
 
@@ -835,7 +858,7 @@ Sofern die jährlichen Fördermittel von mindestens 5 Millionen Euro aufgrund vo
 (8) Die Anlage, sofern eine Erweiterung erfolgt, die erweiterte Anlage, ist innerhalb von zwölf Monaten nach Abschluss des Fördervertrages in Betrieb zu nehmen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40249526","since":"2022-12-31","amended_by":"BGBl. I Nr. 233/2022"} -->
+<!-- {"label":"§ 58","id":"NOR40272206","since":"2025-11-01","amended_by":"BGBl. I Nr. 69/2025"} -->
 
 **Verordnung für die Gewährung von Investitionszuschüssen**
 § 58. (1) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft in Übereinstimmung mit den Zielen und Grundsätzen dieses Bundesgesetzes mit Verordnung nähere Bestimmungen zur Durchführung und Abwicklung der Investitionsförderung festzulegen, einschließlich Bestimmungen betreffend
@@ -847,6 +870,17 @@ Sofern die jährlichen Fördermittel von mindestens 5 Millionen Euro aufgrund vo
 - 6. Auszahlung, Kontrolle, Einstellung und Rückzahlung der Förderung und
 - 7. den Inhalt der Förderverträge.
 (2) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie wird bei der Erstellung der Verordnung vom Energiebeirat (§ 20 des EnergieControl-Gesetzes) beraten.
+(3) Bis zum Inkrafttreten einer neuen Verordnung gem. Abs. 1 gelten für das Jahr 2026 die Vorgaben der EAGInvestitionszuschüsseverordnung-Strom, BGBl. II Nr. 64/2023, in der Fassung der Verordnung BGBl. II Nr. 76/2025, mit der Maßgabe, dass für das Kalenderjahr 2026 die Zeitfenster, in denen Anträge auf Förderung durch Investitionszuschuss bei der EAGFörderabwicklungsstelle eingebracht werden können (Fördercalls), und die bei einem Fördercall zur Verfügung stehenden Fördermittel wie folgt festgelegt werden:
+| Technologie | Fördercalls | Fördermittel |
+| Photovoltaikanlagen und Stromspeicher Kategorie A: bis 10 kWpeak Kategorie B: 10 kWpeak bis 20 kWpeak Kategorie C: 20 kWpeak bis 100 kWpeak Kategorie D: 100 kWpeak bis 1 000 kWpeak | Kategorie A und B: 23.4.2026 – 11.5.2026 Kategorie C und D: 23.4.2026 – 11.5.2026 | Kategorie A: 4 Mio. Euro Kategorie B: 4 Mio. Euro Kategorie C: 10 Mio. Euro Kategorie D: 10 Mio. Euro |
+| Kategorie A und B: 16.6.2026 – 30.6.2026 Kategorie C und D: 16.6.2026 – 30.6.2026 | Kategorie A: 2 Mio. Euro Kategorie B: 2 Mio. Euro Kategorie C: 4 Mio. Euro Kategorie D: 4 Mio. Euro |
+| Kategorie A und B: 08.10.2026 – 22.10.2026 Kategorie C und D: 08.10.2026 – 22.10.2026 | Kategorie A: 5 Mio. Euro Kategorie B: 5 Mio. Euro Kategorie C: 5 Mio. Euro Kategorie D: 5 Mio. Euro |
+| Wasserkraftanlagen gemäß § 56a Abs. 1 EAG (Engpassleistung bis 2 MW) | Kategorie A und B: 29.4.2026 – 3.6.2026 | Kategorie A: 1 Mio. Euro Kategorie B: 1,5 Mio. Euro |
+| Kategorie A und B: 23.9.2026 – 18.11.2026 | Kategorie A: 1 Mio. Euro Kategorie B: 1,5 Mio. Euro |
+| Windkraftanlagen (Engpassleistung von 20 kW bis 1 MW) | 28.4.2026 – 19.5.2026 | 0,5 Mio. Euro |
+| 1.9.2026 – 22.9.2026 | 0,5 Mio Euro |
+| Anlagen auf Basis von Biomasse (Engpassleistung bis 50 kWel) | 7.5.2026 – 21.5.2026 | 2 Mio. Euro |
+| 10.9.2026 – 24.9.2026 | 2 Mio. Euro |
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40259288","since":"2024-01-01","amended_by":"BGBl. I Nr. 198/2023"} -->
@@ -1027,7 +1061,7 @@ Ein Investitionszuschuss ist ausschließlich für die Errichtung der Gasaufberei
 (4) Die EAGFörderabwicklungsstelle hat der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie für jedes abgelaufene Kalenderjahr einen mit dem Prüfbericht und Bestätigungsvermerk eines Wirtschaftsprüfers versehenen Jahresabschluss samt Lagebericht bis zum 30. Juni des Folgejahres vorzulegen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40259292","since":"2024-01-01","amended_by":"BGBl. I Nr. 198/2023"} -->
+<!-- {"label":"§ 71","id":"NOR40272207","since":"2025-11-01","amended_by":"BGBl. I Nr. 69/2025"} -->
 
 **5. Teil**
 **Aufbringung und Verwaltung der Fördermittel**
@@ -1044,7 +1078,7 @@ Ein Investitionszuschuss ist ausschließlich für die Errichtung der Gasaufberei
 (2) Die Fördermittel für Förderungen nach dem 3. Teil dieses Bundesgesetzes werden aufgebracht:
 - 1. aus dem gemäß § 76 festgelegten Grüngas-Förderbeitrag;
 - 2. für Förderungen gemäß § 62 in einem Ausmaß von 50% aus der Erneuerbaren-Förderpauschale gemäß § 73 und dem gemäß § 75 festgelegten Erneuerbaren-Förderbeitrag, sofern diese eingehoben werden, andernfalls zumindest zu 50% aus Mitteln gemäß Z 3;
-- 3. aus allfälligen Bundesmitteln und Unionsmitteln;
+- 3. aus allfälligen Bundesmitteln und Unionsmitteln sowie Mitteln gemäß § 42 Abs. 2a ÖSG 2012;
 - 4. aus Zinsen der veranlagten Mittel nach diesem Absatz.
 (3) Den Netzbetreibern sind bei der Erfüllung ihrer Verpflichtungen nach diesem Teil entstehende Kosten nach Maßgabe der Grundsätze des § 59 ElWOG 2010 im Rahmen der Kostenermittlung anzuerkennen.
 
@@ -1495,7 +1529,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 10 000 Euro zu
 - 5. im Übrigen die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40269264","since":"2025-05-24","amended_by":"BGBl. I Nr. 18/2025"} -->
+<!-- {"label":"§ 103","id":"NOR40272208","since":"2025-11-01","amended_by":"BGBl. I Nr. 69/2025"} -->
 
 **Inkrafttreten**
 § 103. (1) (Verfassungsbestimmung) Die Bestimmungen dieses Bundesgesetzes treten, soweit nicht anderes bestimmt wird, mit dem der Kundmachung folgenden Tag in Kraft.
@@ -1519,6 +1553,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 10 000 Euro zu
 (12) Für das Inkrafttreten des Bundesgesetzes BGBl. I Nr. 18/2025 gilt Folgendes:
 - 1. (Verfassungsbestimmung) § 1 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 - 2. § 6a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(13) (Verfassungsbestimmung) Die §§ 1, 6, 17a samt Überschrift, 53, 58 und 71 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (_________________
 Anm. 1: gemäß BGBl. I Nr. 13/2022 ist der Zeitpunkt der 1.1.2022)
 
