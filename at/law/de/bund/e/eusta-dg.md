@@ -89,12 +89,17 @@ language_status: "official"
 **Gerichtliche Zuständigkeit für Ermittlungsverfahren der EUStA**
 § 10. In Ermittlungsverfahren der EUStA obliegen gerichtliche Entscheidungen dem Landesgericht, an dessen Sitz sich die Staatsanwaltschaft befindet, die für das Strafverfahren nach den §§ 20a, 25 bis 27 StPO, nach den §§ 197 und 198 des Finanzstrafgesetzes (FinStrG), BGBl. Nr. 21/1959, nach § 15 des Verbandsverantwortlichkeitsgesetzes (VbVG), BGBl. I Nr. 151/2005, oder nach § 29 des Jugendgerichtsgesetzes 1988 (JGG), BGBl. Nr. 599/1988, zuständig wäre. § 36 Abs. 2 und § 38 StPO sind anzuwenden.
 
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40270740","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
+
+**Teilnahme der EUStA unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung**
+§ 10a. Das Gericht hat der EUStA auf deren Antrag die Teilnahme an einer Verhandlung oder einer gerichtlichen Beweisaufnahme (§ 104 StPO) im Ermittlungsverfahren unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung zu ermöglichen, wenn der Dienstort des zuständigen Delegierten Europäischen Staatsanwalts außerhalb des Sprengels des zuständigen Gerichts liegt.
+
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40234515","since":"2021-05-29"} -->
+<!-- {"label":"§ 11","id":"NOR40270732","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Gerichtliche Zuständigkeit bei grenzüberschreitenden Ermittlungen nach Art. 31 EUStAVO**
-§ 11. (1) Abweichend von § 10 besteht keine gerichtliche Zuständigkeit im Inland, wenn eine Maßnahme in einem anderen teilnehmenden Mitgliedstaat durchgeführt werden soll und nach dessen Recht eine gerichtliche Bewilligung oder ein gerichtlicher Beschluss zur Durchführung der Maßnahme zu erwirken ist (Art. 31 Abs. 3 Unterabs. 1 EUStAVO).
-(2) Ist im Fall von grenzüberschreitenden Ermittlungen der EUStA eine Maßnahme im Bundesgebiet durchzuführen, so obliegt die gerichtliche Entscheidung oder Bewilligung gemäß Art. 31 Abs. 3 Unterabs. 1 erster Fall EUStAVO jenem Landesgericht, an dessen Sitz sich die Staatsanwaltschaft befindet, die nach § 46 Abs. 1 oder § 55c des Bundesgesetzes über die justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union (EUJZG), BGBl. I Nr. 36/2004, zuständig wäre.
+§ 11. Ist im Fall von grenzüberschreitenden Ermittlungen der EUStA eine Maßnahme im Bundesgebiet durchzuführen, und ist nach innerstaatlichem Recht eine gerichtliche Bewilligung oder ein gerichtlicher Beschluss zur Vollstreckung der Maßnahme erforderlich (Art. 31 Abs. 3 EUStAVO), so obliegt diese Entscheidung dem Landesgericht für Strafsachen Wien. Die innerstaatliche Entscheidung darf die Anordnung der Maßnahme samt Begründung nicht beurteilen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40234516","since":"2021-05-29"} -->
@@ -103,11 +108,12 @@ language_status: "official"
 § 12. Die EUStA kann nach Maßgabe des § 76 Abs. 1 bis 2a StPO die Unterstützung aller Behörden und öffentlichen Dienststellen des Bundes, der Länder und der Gemeinden sowie anderer durch Gesetz eingerichteter Körperschaften und Anstalten des öffentlichen Rechts unmittelbar in Anspruch nehmen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40234517","since":"2021-05-29"} -->
+<!-- {"label":"§ 13","id":"NOR40270733","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Rechtsschutzbeauftragter**
-§ 13. (1) Die EUStA hat im Ermittlungsverfahren den Rechtsschutzbeauftragten (§ 47a StPO) nicht um Ermächtigung zur Antragstellung nach § 147 Abs. 2 StPO zu ersuchen.
+§ 13. (1) Die EUStA hat im Ermittlungsverfahren den Rechtsschutzbeauftragten (§ 47a StPO) nicht um Ermächtigung zur Antragstellung nach § 115l Abs. 1 und § 147 Abs. 2 StPO zu ersuchen.
 (2) Dem Rechtsschutzbeauftragen steht ein Recht auf Einbringung eines Antrags auf Fortführung des Ermittlungsverfahrens in keinem Fall zu.
+(3) In Bezug auf Verfahren der EUStA besteht keine Pflicht des Rechtsschutzbeauftragten, der Bundesministerin für Justiz über seine Tätigkeit und seine Wahrnehmungen zu berichten.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40234518","since":"2021-05-29"} -->
@@ -122,12 +128,12 @@ language_status: "official"
 (4) Soll das Ermittlungsverfahren auf der Grundlage von mit dem Beschuldigten vereinbarten Bedingungen endgültig abgeschlossen werden (Art. 40 EUStAVO), sind die Bestimmungen über den Rücktritt von der Verfolgung nach innerstaatlichem Recht sinngemäß anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40234519","since":"2021-05-29"} -->
+<!-- {"label":"§ 15","id":"NOR40270734","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Haupt- und Rechtsmittelverfahren**
 § 15. (1) Dem Landesgericht als Schöffengericht obliegt das Hauptverfahren aufgrund einer Anklage der EUStA (Art. 36 EUStAVO).
 (2) Ein Einspruch gegen die Anklageschrift kann auch aus dem Grund erhoben werden (§ 212 Z 6 StPO), dass die Anklageschrift entgegen Art. 36 Abs. 3 EUStAVO ein Gericht im Inland anruft. Das Gericht kann derartige Bedenken gegen seine Zuständigkeit dem Oberlandesgericht mitteilen (§ 213 Abs. 6 StPO). Ruft die Anklageschrift entgegen Art. 36 Abs. 3 EUStAVO ein Gericht im Inland an, hat das Oberlandesgericht die Anklageschrift zurückzuweisen.
-(3) Die EUStA hat im Rechtsmittelverfahren vor dem OGH die Rechte der nationalen Staatsanwaltschaft.
+(3) Die EUStA hat im Rechtsmittelverfahren vor dem Obersten Gerichtshof die Rechte einer Beteiligten des Strafverfahrens.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40234520","since":"2021-05-29"} -->
@@ -136,18 +142,18 @@ language_status: "official"
 § 16. Wenn die Kosten der Durchführung einer Ermittlungsmaßnahme ein außergewöhnlich hohes Ausmaß erreichen, hat der Delegierte Europäische Staatsanwalt einen begründeten Antrag auf Kostenersatz an die EUStA zu stellen. Ein außergewöhnlich hohes Ausmaß ist jedenfalls anzunehmen, wenn die Kosten 100.000 Euro übersteigen. Die Entscheidung der EUStA, Kosten zu ersetzen, ist zum Akt zu nehmen oder im Akt zu dokumentieren.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40234521","since":"2021-05-29"} -->
+<!-- {"label":"§ 17","id":"NOR40270735","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **2. Abschnitt**
 **Internationale Zusammenarbeit**
 **Allgemeine Voraussetzungen**
-§ 17. Die EUStA hat lediglich die in diesem Abschnitt angeführten Bestimmungen des Auslieferungs- und Rechtshilfegesetzes (ARHG), BGBl. Nr. 529/1979, des EUJZG und des Island-Norwegen-Übergabegesetzes (INÜG), BGBl. I. Nr. 20/2020, sinngemäß anzuwenden.
+§ 17. Die EUStA hat lediglich die in diesem Abschnitt angeführten Bestimmungen des Auslieferungs- und Rechtshilfegesetzes (ARHG), BGBl. Nr. 529/1979, des EUJZG und des Island-Norwegen-Vereinigtes Königreich-Übergabegesetzes (INVÜG), BGBl. I. Nr. 20/2020, sinngemäß anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40234522","since":"2021-05-29"} -->
+<!-- {"label":"§ 18","id":"NOR40270736","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Anwendung von Bestimmungen über die Auslieferung und den (Europäischen) Haftbefehl**
-§ 18. In Verfahren der EUStA sind die Bestimmungen des I. Hauptstücks des ARHG und die §§ 68 bis 70 ARHG über die Erwirkung der Auslieferung, § 1 Abs. 2, die §§ 3, 4 sowie die Bestimmungen des 4. Abschnitts des II. Hauptstücks des EUJZG über die Erwirkung der Vollstreckung eines Europäischen Haftbefehls und die §§ 1, 4 und 6 bis 9 INÜG über die Auslieferung aus Island und Norwegen (Übergabe) sinngemäß anzuwenden; der Europäische Haftbefehl (§ 2 Z 1 EUJZG) und der Haftbefehl (§ 6 Abs. 1 INÜG) sind jedoch nicht vom Gericht zu bewilligen.
+§ 18. In Verfahren der EUStA sind die Bestimmungen des I. Hauptstücks des ARHG und die §§ 68 bis 70 ARHG über die Erwirkung der Auslieferung, § 1 Abs. 2, die §§ 3, 4 sowie die Bestimmungen des 4. Abschnitts des II. Hauptstücks des EUJZG über die Erwirkung der Vollstreckung eines Europäischen Haftbefehls und die §§ 1, 4 und 6 bis 9 INVÜG über die Auslieferung aus Island und Norwegen (Übergabe) sinngemäß anzuwenden; der Europäische Haftbefehl (§ 2 Z 1 EUJZG) und der Haftbefehl (§ 6 Abs. 1 INVÜG) sind jedoch nicht vom Gericht zu bewilligen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40234523","since":"2021-05-29"} -->
@@ -175,10 +181,10 @@ language_status: "official"
 (4) Beabsichtigt das Gericht, in einem anderen Mitgliedstaat die Überwachung einer Entscheidung über die Anwendung gelinderer Mittel zu erwirken, so sind die §§ 115 bis 121 EUJZG sinngemäß anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40234526","since":"2021-05-29"} -->
+<!-- {"label":"§ 22","id":"NOR40270737","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **3. Abschnitt**
-**Anwendung von Bestimmungen des StAG und des GebAG**
+**Anwendung von Bestimmungen des StAG, des GebAG und der Reisegebührenvorschrift 1955**
 **Anwendung von Bestimmungen des StAG**
 § 22. (1) Die Bestimmungen des Bundesgesetzes über die staatsanwaltschaftlichen Behörden (Staatsanwaltschaftsgesetz – StAG), BGBl. Nr. 164/1986, sind nur insoweit anzuwenden, als dies in diesem Bundesgesetz vorgesehen ist.
 (2) Die Bestimmungen des StAG über den Verkehr mit dem Gericht (§ 32 Abs. 1) und die Einsicht in Gerichtsakten (§ 33) sind anzuwenden. Der Ermittlungsakt ist sinngemäß nach § 34c StAG zu führen.
@@ -190,6 +196,12 @@ language_status: "official"
 
 **Anwendung von Bestimmungen des GebAG**
 § 23. Die §§ 23a und 52 des Gebührenanspruchsgesetzes (GebAG), BGBl. Nr. 136/1975, sind mit der Maßgabe anzuwenden, dass im Anwendungsbereich des § 23a GebAG die Bestimmung der Gebühren durch den Leiter der Staatsanwaltschaft zu erfolgen hat, die für das Strafverfahren zuständig wäre (§ 10).
+
+## § 23a
+<!-- {"label":"§ 23a","id":"NOR40270741","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
+
+**Anwendung von Bestimmungen der Reisegebührenvorschrift 1955**
+§ 23a. Ein Delegierter Europäischer Staatsanwalt hat nach Maßgabe der Reisegebührenvorschrift 1955, BGBl. Nr. 133/1955, Anspruch auf den Ersatz des Mehraufwandes, der ihm durch eine Dienstreise oder durch eine Dienstverrichtung im Dienstort entsteht. Der Anspruch ist ausgeschlossen, wenn die Dienstreise oder Dienstverrichtung lediglich der internen Funktionsweise der EUStA dient.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40234528","since":"2021-05-29"} -->
@@ -209,13 +221,20 @@ language_status: "official"
 (2) In anderen Bundesgesetzen enthaltene Bezugnahmen auf die Staatsanwaltschaft gelten auch als Bezugnahmen auf die EUStA, soweit sich aus diesem Bundesgesetz nichts anderes ergibt.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40234530","since":"2021-05-29"} -->
+<!-- {"label":"§ 26","id":"NOR40270738","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Inkrafttreten**
-§ 26. Dieses Bundesgesetz tritt mit dem seiner Kundmachung folgenden Tag in Kraft.
+§ 26. (1) Dieses Bundesgesetz tritt mit dem seiner Kundmachung folgenden Tag in Kraft.
+(2) § 10a samt Überschrift, die §§ 11, 13 Abs. 1 und 3, § 15 Abs. 3, die §§ 17, 18, § 23a samt Überschrift, die Überschrift des Dritten Abschnitts, § 26 Abs. 1, § 27 samt Überschrift und § 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40234531","since":"2021-05-29"} -->
+<!-- {"label":"§ 27","id":"NOR40270742","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
+
+**Übergangsbestimmungen**
+§ 27. § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2025 ist nicht in Verfahren anzuwenden, in denen der unterstützende Delegierte Europäische Staatsanwalt nach Art. 31 Abs. 3 der Verordnung (EU) 2017/1939 die gerichtliche Bewilligung bereits vor dem Inkrafttreten des genannten Bundesgesetzes beantragt hat.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40270739","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Vollziehung**
-§ 27. Mit der Vollziehung dieses Bundesgesetzes sind die Bundesministerin für Justiz, der Bundesminister für Inneres und der Bundesminister für Finanzen – je nach ihrem Wirkungsbereich – betraut.
+§ 28. Mit der Vollziehung dieses Bundesgesetzes sind die Bundesministerin für Justiz, der Bundesminister für Inneres und der Bundesminister für Finanzen – je nach ihrem Wirkungsbereich – betraut.
