@@ -25,7 +25,7 @@ language_status: "official"
 Der Bezug von pauschalem Kinderbetreuungsgeld als Konto schließt einen Bezug von Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens aus und umgekehrt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40255885","since":"2025-10-31","amended_by":"BGBl. I Nr. 115/2023"} -->
+<!-- {"label":"§ 2","id":"NOR40272465","since":"2025-11-01","amended_by":"BGBl. I Nr. 64/2025"} -->
 
 **Abschnitt 2**
 **Pauschales Kinderbetreuungsgeld als Konto**
@@ -39,7 +39,7 @@ Der Bezug von pauschalem Kinderbetreuungsgeld als Konto schließt einen Bezug vo
   - a) um österreichische Staatsbürger oder
   - b) Personen, denen Asyl nach dem Asylgesetz 2005 (AsylG 2005), BGBl. I Nr. 100, gewährt wurde, oder
   - c) Personen, denen der Status des subsidiär Schutzberechtigten nach dem Asylgesetz 2005 zuerkannt wurde und für die kein Anspruch auf Leistungen aus der Grundversorgung oder Mindestsicherung besteht und die unselbständig oder selbständig erwerbstätig sind, oder
-(Anm.: lit. d mit 31.10.2025 außer Kraft getreten)
+  - d) Personen, denen der Status der Vertriebenen nach § 62 Abs. 1 Asylgesetz in Verbindung mit der Verordnung der Bundesregierung über ein vorübergehendes Aufenthaltsrecht für aus der Ukraine Vertriebene (Vertriebenen-VO), BGBl. II Nr. 92/2022, zuerkannt wurde und die unselbständig oder selbständig erwerbstätig oder nachweislich beim Arbeitsmarktservice vorgemerkt sind. Vom Zusatzerfordernis der Erwerbstätigkeit und der Vormerkung beim Arbeitsmarktservice ausgenommen sind Personen bis zur Vollendung ihres 18. Lebensjahres und ab Vollendung ihres 65. Lebensjahres, Personen, deren Kind erheblich behindert (§ 8 Abs. 5 Familienlastenausgleichsgesetz 1967) ist, sowie Personen, bei denen aus besonders berücksichtigungswürdigen Gründen keine Vormerkung beim Arbeitsmarktservice erfolgt.
 Für nachgeborene Kinder wird das Kinderbetreuungsgeld rückwirkend gewährt. Gleiches gilt für Adoptiv- und Pflegekinder, rückwirkend bis zur Begründung des Mittelpunktes der Lebensinteressen im Bundesgebiet durch den Elternteil und das Kind. Als nachgeborene Kinder gelten jene Kinder, die nach dem Zeitpunkt der Erteilung des Aufenthaltstitels oder der Zuerkennung des Status des Asylberechtigten oder des subsidiär Schutzberechtigten an den zusammenführenden Fremden geboren werden.
 (2) Für ein Kind ist ein gleichzeitiger Bezug von Kinderbetreuungsgeld durch beide Elternteile ausgeschlossen.
 (3) In Zweifelsfällen hat das Vorrecht auf Kinderbetreuungsgeld derjenige Elternteil, der die Betreuung des Kindes, für das Kinderbetreuungsgeld bezogen wird, überwiegend durchführt.
@@ -129,12 +129,12 @@ Hat der verhinderte Elternteil bereits Kinderbetreuungsgeld für dieses Kind bez
 § 5d. Abweichend von § 2 Abs. 2 können die Eltern aus Anlass des erstmaligen Wechsels gleichzeitig Kinderbetreuungsgeld in der Dauer von bis zu 31 Tagen in Anspruch nehmen, wodurch sich die Anspruchsdauer um diese Tage reduziert.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40262514","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
+<!-- {"label":"§ 6","id":"NOR40272467","since":"2025-11-01","amended_by":"BGBl. I Nr. 64/2025"} -->
 
 **Ruhen**
 § 6. (1) Der Anspruch auf Kinderbetreuungsgeld ruht, sofern ein Anspruch auf Wochengeld gemäß § 162 ASVG oder Sonderwochengeld gemäß § 163 ASVG oder vergleichbare Leistungen nach anderen österreichischen oder ausländischen Rechtsvorschriften besteht, in der Höhe des Wochengeldes, des Sonderwochengeldes oder vergleichbarer Leistungen.
 (1a) Der Anspruch auf Kinderbetreuungsgeld ruht, sofern ein Anspruch auf eine Leistung gemäß § 102a des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder § 98 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, oder vergleichbare Leistungen nach anderen österreichischen oder ausländischen Rechtsvorschriften besteht, in der Höhe des Wochengeldes gemäß § 102a Abs. 5 GSVG.
-(2) Der Anspruch auf Kinderbetreuungsgeld für ein Kind ruht für den Vater nicht, sofern für die Mutter ein Anspruch gemäß Abs. 1 anlässlich der Geburt eines weiteren Kindes besteht.
+(2) Der Anspruch auf Kinderbetreuungsgeld für ein Kind ruht für den Vater nicht, sofern für die Mutter ein Anspruch gemäß Abs. l oder la anlässlich der Geburt eines weiteren Kindes besteht.
 (3) Der Anspruch auf Leistungen nach diesem Bundesgesetz ruht, sofern Anspruch auf ausländische Familienleistungen besteht, in der Höhe der ausländischen Leistungen. Der Differenzbetrag zwischen den ausländischen Familienleistungen und den Leistungen nach diesem Bundesgesetz wird nach Ende der ausländischen Familienleistungen auf die laufenden Leistungen nach diesem Bundesgesetz angerechnet. Das Ruhen und die Anrechnung erfolgen jedoch jeweils nur in der Höhe, in der sie nicht bereits eine andere österreichische Familienleistung zum Ruhen gebracht und auf diese angerechnet wurden.
 
 ## § 7
@@ -613,7 +613,7 @@ sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (24) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2009 tritt mit 1. Jänner 2010 in Kraft und ist auf Geburten nach dem 30. September 2009 anzuwenden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40269658","since":"2025-10-31","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 50","id":"NOR40272468","since":"2025-11-01","amended_by":"BGBl. I Nr. 64/2025"} -->
 
 § 50. (1) §§ 24a Abs. 1, 25 Abs. 2 und 3, 31 Abs. 4, 32 Abs. 1 und 3, 36 Abs. 2, 37 Abs. 1, 38 Abs. 2 und 3, 42 und 43 samt Überschriften sowie 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2011 treten mit 1. Jänner 2012 in Kraft.
 (2) §§ 8 Abs. 1 Z 2, 8b Abs. 1 Z 1 und 2, 24 Abs 1 Z 2 und Abs. 2 sowie 24a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2011 treten mit 1. Jänner 2012 in Kraft und sind für Geburten nach dem 31. Dezember 2011 anzuwenden.
@@ -644,7 +644,7 @@ sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (27) § 9 Abs. 3 und § 24 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 221/2021 treten mit 1. Jänner 2022 in Kraft.
 (28) § 31 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2022 tritt mit 1. Mai 2022 in Kraft.
 (29) Aus der Ukraine Vertriebene (§ 62 Asylgesetz 2005) haben während ihres Aufenthaltes im Bundesgebiet im Sinne der VertriebenenVO zumindest für die Zeit des bewaffneten Konflikts in der Ukraine den Mittelpunkt ihrer Lebensinteressen nach § 2 Abs. 1 Z 4 im Bundesgebiet.
-(Anm.: Abs. 30 mit 31.10.2025 außer Kraft getreten)
+(30) § 2 Abs. 1 Z 5 lit. c und d sowie § 50 Abs. 29 und 30 in der Fassung BGBl. I Nr. 154/2022 treten rückwirkend mit 12. März 2022 in Kraft und mit dem Tag der Beendigung des Aufenthaltsrechtes nach § 4 VertriebenenVO, spätestens jedoch mit 30. Juni 2026, außer Kraft.
 (31) § 3 Abs. 1a, § 24a Abs. 2a und § 24d Abs. 1 in der Fassung BGBl. I Nr. 174/2022 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft; die Anpassung hat erstmals für Bezugszeiträume ab 1. Jänner 2023 zu erfolgen.
 (32) § 2 Abs. 7 bis 8 und § 24e in der Fassung BGBl. I Nr. 174/2022 treten mit 1. Jänner 2023 in Kraft und sind für Geburten nach dem 31. Dezember 2022 anzuwenden.
 (33) § 2 Abs. 7 und § 24e in der Fassung BGBl. I Nr. 61/2022 treten mit 31. Dezember 2022 außer Kraft und sind für Geburten bis 31. Dezember 2022 weiter anzuwenden.
@@ -662,3 +662,4 @@ sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (45) § 50 Abs. 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2025 tritt mit 4. März 2025 in Kraft.
 (46) § 3 Abs. 1, § 24a Abs. 2 sowie § 24d Abs. 1 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit dem auf die Kundmachung folgenden Tag in Kraft und sind für Bezugszeiträume ab 1. Jänner 2025 anzuwenden. § 50 Abs. 47 in der Fassung des genannten Bundesgesetzes tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (47) § 3 Abs. 1a, § 24a Abs. 2a, § 24d Abs. 1 zweiter bis vierter Satz sowie § 33 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2025 kommen für die Kalenderjahre 2026 und 2027 nicht zur Anwendung.
+(48) § 2 Abs. 1 Z 5 lit. d, § 6 Abs. 2 und § 50 Abs. 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2025 treten mit 1. November 2025 in Kraft. § 2 Abs. 1 Z 5 lit. d ist auf Bezugszeiträume ab dem 1. November 2025 anzuwenden.
