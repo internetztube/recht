@@ -20,14 +20,26 @@ language_status: "official"
 (2) Die Führung des Strafregisters obliegt der Landespolizeidirektion Wien als Verantwortliche gemäß Art. 4 Z 7 in Verbindung mit Art. 24 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1.
 (3) Der Bundesminister für Inneres übt die Funktion des Auftragsverarbeiters gemäß Art. 4 Z 8 iVm Art. 28 Abs. 1 der Datenschutz-Grundverordnung aus. Er ist in dieser Funktion verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h Datenschutz-Grundverordnung wahrzunehmen. Zudem ist er berechtigt, weitere Auftragsverarbeiter in Anspruch zu nehmen.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40270711","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
+
+**Begriffsbestimmungen**
+§ 1a. Im Sinne dieses Bundesgesetzes bedeutet:
+- 1. „Verurteilung“ jedes Erkenntnis, mit dem wegen einer nach österreichischem Recht von den ordentlichen Gerichten nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631/1975, abzuurteilenden Handlung in einem den Grundsätzen des Artikels 6 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren über eine Person eine Strafe oder eine vorbeugende Maßnahme verhängt wird oder doch ein Schuldspruch ergeht;
+- 2. „ECRISTCN VO“ die Verordnung (EU) 2019/816 zur Einrichtung eines zentralisierten Systems für die Ermittlung der Mitgliedstaaten, in denen Informationen zu Verurteilungen von Drittstaatsangehörigen und Staatenlosen (ECRISTCN) vorliegen, zur Ergänzung des Europäischen Strafregisterinformationssystems und zur Änderung der Verordnung (EU) 2018/1726, ABl. Nr. L 135 vom 22.9.2019 S. 1;
+- 3. „ECRISTCN“ das nach Art. 1 lit. a der ECRISTCN VO einzurichtende System;
+- 4. „Drittstaatsangehöriger“ eine Person im Sinne des Art. 3 Z 7 der ECRISTCN VO;
+- 5. „Doppelstaatsangehöriger“ eine Person, die die Staatsangehörigkeit eines Mitgliedstaates der Europäischen Union und eines Drittstaats besitzt;
+- 6. „Vereinigtes Königreich“ das Vereinigte Königreich Großbritannien und Nordirland.
+
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40250248","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40270695","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Gegenstand der Aufnahme in das Strafregister**
 § 2. (1) In das Strafregister sind aufzunehmen:
 - 1. alle rechtskräftigen Verurteilungen durch inländische Strafgerichte sowie die auf Grund solcher Verurteilungen im Zusammenhang mit einer Übernahme der Überwachung oder der Vollstreckung getroffenen Entscheidungen ausländischer Strafgerichte;
 - 2. alle rechtskräftigen Verurteilungen österreichischer Staatsbürger und solcher Personen, die in Österreich ihren Wohnsitz oder gewöhnlichen Aufenthalt haben, durch ausländische Strafgerichte sowie die auf Grund solcher Verurteilungen im Zusammenhang mit einer Übernahme der Überwachung oder der Vollstreckung getroffenen Entscheidungen inländischer Strafgerichte;
-- 3. alle rechtskräftigen Verurteilungen durch ausländische Strafgerichte, zu deren gegenseitiger Mitteilung sich die vertragschließenden Staaten in dem Internationalen Abkommen vom 4. Mai 1910, RGBl. Nr. 116/1912, betreffend die Bekämpfung der Verbreitung unzüchtiger Veröffentlichungen, dem Internationalen Abkommen zur Bekämpfung der Falschmünzerei vom 20. April 1929, BGBl. Nr. 347/1931, dem Abkommen zur Beschränkung der Herstellung und zur Regelung der Verteilung der Betäubungsmittel vom 13. Juli 1931, BGBl. Nr. 198/1934 II, und dem Internationalen Abkommen zur Unterdrückung des Handels mit volljährigen Frauen vom 11. Oktober 1933, BGBl. Nr. 317/1936, verpflichtet haben;
+- 3. alle rechtskräftigen Verurteilungen durch ausländische Strafgerichte, zu deren gegenseitiger Mitteilung sich die vertragschließenden Staaten in dem Internationalen Abkommen vom 4. Mai 1910, RGBl. Nr. 116/1912, betreffend die Bekämpfung der Verbreitung unzüchtiger Veröffentlichungen, dem Internationalen Abkommen zur Bekämpfung der Falschmünzerei vom 20. April 1929, BGBl. Nr. 347/1931, und dem Internationalen Abkommen zur Unterdrückung des Handels mit volljährigen Frauen vom 11. Oktober 1933, BGBl. Nr. 317/1936, verpflichtet haben;
 - 4. alle sich auf eine der in den Z 1 bis 3 angeführten Verurteilungen beziehenden Entschließungen des Bundespräsidenten und Entscheidungen der inländischen ordentlichen Gerichte über
   - a) die nachträgliche Festsetzung einer Strafe;
   - b) die nachträgliche Bestellung eines Bewährungshelfers oder die Aufhebung der Bewährungshilfe;
@@ -47,33 +59,34 @@ language_status: "official"
 - 6. alle sich auf in das Strafregister aufgenommene Verurteilungen durch ausländische Strafgerichte beziehenden Entscheidungen, Verfügungen und Mitteilungen ausländischer Organe, die den in Z 4 und 5 genannten Entschließungen, Entscheidungen und Mitteilungen gleichstehen;
 - 7. die Anordnung der gerichtlichen Aufsicht gemäß § 52a StGB sowie Weisungen gemäß § 51 StGB, die einem wegen einer strafbaren Handlung gegen die sexuelle Integrität und Selbstbestimmung Verurteilten erteilt wurden;
 - 7a. die Anordnung der gerichtlichen Aufsicht nach § 52b StGB sowie Weisungen gemäß § 51 oder § 52b Abs. 4 StGB, die einem wegen terroristischer Vereinigung (§ 278b StGB), terroristischer Straftaten (§ 278c StGB), Terrorismusfinanzierung (§ 278d StGB) oder nach den §§ 278e bis 278g oder 282a StGB („terroristische Strafsachen“), wegen einer strafbaren Handlung nach dem Verbotsgesetz oder wegen staatsfeindlicher Verbindung (§ 246 StGB), staatsfeindlicher Bewegung (§ 247a StGB) oder religiös motivierter extremistischer Verbindung (§ 247b StGB), oder wegen einer strafbaren Handlung nach dem fünfundzwanzigsten Abschnitt des StGB Verurteilten erteilt wurden;
-- 8. rechtskräftige Tätigkeitsverbote gemäß § 220b StGB sowie gemäß vergleichbarer Bestimmungen anderer Mitgliedstaaten ausgesprochene Tätigkeitsverbote gemeinsam mit Daten gemäß § 3 Abs. 2 Z 1 bis 3;
-- 9. ausschließlich zum Zwecke der Übermittlung eines Anhangs zu einer Strafregisterauskunft (§ 9b) alle rechtskräftigen Verurteilungen österreichischer Staatsbürger durch Strafgerichte anderer Mitgliedstaaten der Europäischen Union, und zwar unabhängig davon, ob das zugrunde liegende Verhalten nach österreichischem Recht gerichtlich strafbar ist, und die mit den Verurteilungen zusammenhängenden Informationen, insbesondere zur Person des Verurteilten, zu Art und Inhalt der Verurteilung, und zu den im Zusammenhang mit der Verurteilung ausgesprochenen Tätigkeitsverboten.
+- 8. rechtskräftige Tätigkeitsverbote gemäß § 220b StGB sowie gemäß vergleichbarer Bestimmungen anderer Mitgliedstaaten der Europäischen Union oder des Vereinigten Königreichs ausgesprochene Tätigkeitsverbote gemeinsam mit Daten gemäß § 3 Abs. 2 Z 1 bis 3;
+- 9. ausschließlich zum Zwecke der Übermittlung eines Anhangs zu einer Strafregisterauskunft (§ 9b) alle rechtskräftigen Verurteilungen österreichischer Staatsbürger durch Strafgerichte anderer Mitgliedstaaten der Europäischen Union, oder des Vereinigten Königreichs und zwar unabhängig davon, ob das zugrunde liegende Verhalten nach österreichischem Recht gerichtlich strafbar ist, und die mit den Verurteilungen zusammenhängenden Informationen, insbesondere zur Person des Verurteilten, zu Art und Inhalt der Verurteilung, und zu den im Zusammenhang mit der Verurteilung ausgesprochenen Tätigkeitsverboten.
 (1a) Verurteilungen wegen einer strafbaren Handlung gegen die sexuelle Integrität und Selbstbestimmung, die nach Z 1 bis 3 in das Strafregister aufgenommen wurden, sind für Zwecke der Beauskunftung nach § 9a gesondert zu kennzeichnen. Ebenso sind die Eintragungen nach Abs. 1 Z 9 für die Zwecke des § 9b gesondert zu kennzeichnen.
 (1b) Verurteilungen wegen terroristischer oder staatsfeindlicher Strafsachen, Völkermord, Verbrechen gegen die Menschlichkeit oder Kriegsverbrechen (Z 7a), die nach Abs. 1 Z 1 bis 3 in das Strafregister aufgenommen wurden, sind für Zwecke der Beauskunftung nach § 9d gesondert zu kennzeichnen.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes gelten folgende Verurteilungen als getilgt und sind in das Strafregister nicht aufzunehmen:
 - a) alle vor dem 27. April 1945 erfolgten Verurteilungen durch inländische oder ausländische Strafgerichte, sofern sie nicht auf Todesstrafe oder lebenslange Freiheitsstrafe lauten;
 - b) alle vor dem 26. Oktober 1955 erfolgten Verurteilungen österreichischer Staatsbürger durch ausländische Strafgerichte zu nicht mehr als fünf Jahren Freiheitsstrafe;
 - c) alle vor dem 26. Oktober 1955 erfolgten Verurteilungen österreichischer Staatsbürger durch ausländische Militärgerichte.
-(3) Als Verurteilung im Sinne dieses Bundesgesetzes ist jedes Erkenntnis anzusehen, mit dem wegen einer nach österreichischem Recht von den ordentlichen Gerichten nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631 abzuurteilenden Handlung in einem den Grundsätzen des Artikels 6 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren über eine Person eine Strafe oder eine vorbeugende Maßnahme verhängt wird oder doch ein Schuldspruch ergeht.
+(Anm.: Abs. 3 aufgehoben durch Art. 1 Z 5, BGBl. I Nr. 65/2025)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40250249","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40270696","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Strafkarten**
 § 3. (1) Die Verurteilungen durch inländische Strafgerichte sind nach Eintritt der Rechtskraft von den ordentlichen Gerichten, die in erster Instanz erkannt haben, der Landespolizeidirektion Wien durch Übersendung von Strafkarten mitzuteilen.
 (2) Die Strafkarten haben folgende Angaben zu enthalten:
-- 1. die Bezeichnung und das Aktenzeichen des Strafgerichtes (erster Instanz);
-- 2. Vor- und Familiennamen sowie alle früher geführten Namen des Verurteilten, Tag und Ort seiner Geburt sein Geschlecht, seine Staatsangehörigkeit oder seine Staatsangehörigkeiten, seinen Wohnort und seine Anschrift;
+- 1. die Bezeichnung und das Aktenzeichen des Strafgerichtes (erster Instanz), die Aktenzahlen sämtlicher Abschlussberichte (§ 100 Abs. 2 Z 4 StPO) und die aktenführenden Behörden;
+- 2. Namen sowie alle früher geführten Namen, Aliasnamen oder Pseudonyme und sonstige Aliasdaten der verurteilten Person, Tag und Ort ihrer Geburt, ihr Geschlecht, ihre Staatsangehörigkeit oder Staatsangehörigkeiten oder Staatenlosigkeit, ihren Wohnort und ihre Anschrift;
 - 3. Vornamen der Eltern des Verurteilten;
 - 4. den Tag des Erkenntnisses erster Instanz und den Tag des Eintritts der Rechtskraft der Verurteilung;
 - 5. die Bezeichnung der strafbaren Handlung, derentwegen die Verurteilung erfolgt ist und die Zeit ihrer Begehung;
-- 6. alle vom Strafgericht ausgesprochenen Strafen, ausgenommen einen Verfall, oder die Angabe, daß keine Strafe ausgesprochen worden ist;
-alle vom Strafgericht ausgesprochenen mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen, im Falle des Ausspruches der Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher einschließlich der Angabe, ob die Unterbringung nach § 21 Abs. 1 oder 2 StGB angeordnet worden ist; die Feststellung, daß wegen einer Vorsatztat eine Freiheitsstrafe von mehr als einem Jahr verhängt worden ist; die Angabe, daß die Rechtsfolgen bedingt nachgesehen worden sind; die Angabe, daß ein Bewährungshelfer bestellt worden ist; bei einer in Tagessätzen festgesetzten Geldstrafe sind die Anzahl der Tagessätze und deren Höhe und bei bedingt nachgesehenen Strafen oder vorbeugenden Maßnahmen auch die Dauer der Probezeit, bei befristeten Strafen der Endtag der Frist anzuführen;
+- 6. alle vom Strafgericht ausgesprochenen Strafen, ausgenommen einen Verfall und eine Konfiskation, oder die Angabe, daß keine Strafe ausgesprochen worden ist;
+alle vom Strafgericht ausgesprochenen mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen, im Falle des Ausspruches der strafrechtlichen Unterbringung in einem forensisch-therapeutischen Zentrum einschließlich der Angabe, ob die Unterbringung nach § 21 Abs. 1 oder 2 StGB angeordnet worden ist; die Feststellung, daß wegen einer Vorsatztat eine Freiheitsstrafe von mehr als einem Jahr verhängt worden ist; die Angabe, daß die Rechtsfolgen bedingt nachgesehen worden sind; die Angabe, daß ein Bewährungshelfer bestellt worden ist; bei einer in Tagessätzen festgesetzten Geldstrafe sind die Anzahl der Tagessätze und deren Höhe und bei bedingt nachgesehenen Strafen oder vorbeugenden Maßnahmen auch die Dauer der Probezeit, bei befristeten Strafen der Endtag der Frist anzuführen;
 - 7. ob der Täter eine der Taten unter Einwirkung eines berauschenden Mittels oder eines Suchtmittels begangen hat;
 - 8. ob eine der Taten ein Verkehrsdelikt war;
 - 9. ob es sich um die erste Verurteilung handelt, oder die Zahl der früheren Verurteilungen, auf die deshalb Bedacht genommen wurde, weil sie wegen einer auf der gleichen schädlichen Neigung beruhenden strafbaren Handlung ergangen sind (§§ 33 Z 2 und 39 StGB);
-- 10. einen Ausspruch über den Ausschluss des Wahlrechts gemäß § 446a StPO.
+- 10. einen Ausspruch über den Ausschluss des Wahlrechts gemäß § 446a StPO;
+- 11. im Fall der Verurteilung eines Drittstaatsangehörigen oder eines Doppelstaatsangehörigen, ob die Tat eine im Anhang der Verordnung (EU) 2018/1240 über die Einrichtung eines Europäischen Reiseinformations- und -genehmigungssystems (ETIAS) und zur Änderung der Verordnungen (EU) 1077/2011, (EU) 515/2014, (EU) 2016/399, (EU) 2016/1624 und (EU) 2017/2226, ABl. Nr. L 236 vom 19.9.2018 S. 1, angeführte Straftat, die mit Freiheitsstrafe von mindestens drei Jahren bedroht ist, oder eine terroristische Straftat ist und die Verurteilung daher nach Art. 5 Abs. 1 lit. c der ECRISTCN VO zu kennzeichnen ist.
 (2a) Die Landespolizeidirektion Wien hat bei gekennzeichneten Verurteilungen gemäß § 2 Abs. 1a und 1b die vom ordentlichen Gericht gemäß Abs. 2 Z 2 mitgeteilten Daten über Wohnort und Anschrift alle 6 Monate ab Rechtskraft oder nach Verständigung über die Entlassung durch automationsunterstützte Abfrage im zentralen Melderegister zu überprüfen und erforderlichenfalls zu aktualisieren. Die Änderung der Wohnanschrift ist jener Sicherheitsbehörde, in deren Sprengel der Entlassene zuletzt Unterkunft genommen hat, und gemeinsam mit den Daten nach § 9a und § 9d jener, in deren Sprengel er gegenwärtig Unterkunft nimmt, bekanntzugeben.
 (3) Wurde bei der Verurteilung nach § 31 StGB auf eine frühere Verurteilung Bedacht genommen, so ist unter Hinweis auf § 31 StGB auch die frühere Verurteilung anzugeben (Abs. 2 Z 1 und 4).
 (4) Wurde jemand wegen einer Tat verurteilt, derentwegen er bereits im Ausland verurteilt worden ist, so ist unter Hinweis auf diese Tatsache auch die ausländische Verurteilung anzugeben.
@@ -136,7 +149,7 @@ alle vom Strafgericht ausgesprochenen mit Freiheitsentziehung verbundenen vorbeu
 (2) Zwischenstaatliche Vereinbarungen, nach denen Verurteilungen durch inländische Strafgerichte und die sich darauf beziehenden Entschließungen des Bundespräsidenten und rechtskräftige Entscheidungen inländischer Strafgerichte ausländischen Staaten ohne besonderes Verlangen mitzuteilen sind, bleiben unberührt.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40217828","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 9a","id":"NOR40270698","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Sonderauskünfte zu Sexualstraftätern und über Tätigkeitsverbote**
 § 9a. (1) Die Landespolizeidirektion Wien hat kostenfrei und wenn möglich im Wege des Datenfernverkehrs
@@ -144,7 +157,7 @@ alle vom Strafgericht ausgesprochenen mit Freiheitsentziehung verbundenen vorbeu
 - 2. Staatsanwaltschaften, Sicherheitsbehörden und Sicherheitsdienststellen für Zwecke der Strafverfolgung und der Überwachung der gerichtlichen Aufsicht und der Überprüfung von Tätigkeitsverboten,
 - 3. Strafvollzugsbehörden für Zwecke des Strafvollzugs,
 - 4. Sicherheitsbehörden und Sicherheitsdienststellen für Zwecke der Vorbeugung und Abwehr gefährlicher Angriffe und
-- 5. Gerichten, Staatsanwaltschaften und Sicherheitsbehörden eines Mitgliedstaates der Europäischen Union in Strafverfahren sowie
+- 5. Gerichten, Staatsanwaltschaften und Sicherheitsbehörden eines Mitgliedstaates der Europäischen Union oder des Vereinigten Königreichs in Strafverfahren sowie
 - 6. anderen ausländischen Gerichten, Staatsanwaltschaften und Sicherheitsbehörden in Strafverfahren nach Maßgabe der Bestimmungen des Kapitels V der Datenschutz-Grundverordnung
 Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Daten gemäß § 2 Abs. 1 Z 7 und 8 zu erteilen.
 (2) Nach Maßgabe besonderer gesetzlicher Regelungen hat die Landespolizeidirektion Wien Auskunft über die gemäß § 2 Abs. 1a gekennzeichneten Verurteilungen sowie über Daten gemäß § 2 Abs. 1 Z 7 und 8 zu erteilen:
@@ -153,18 +166,21 @@ Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Dat
 (3) Für Auskünfte gemäß Abs. 1 und 2 gelten die Auskunftsbeschränkungen des § 6 Tilgungsgesetz nicht.
 
 ## § 9b
-<!-- {"label":"§ 9b","id":"NOR40139466","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 9b","id":"NOR40270699","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
-**Anhang zu Strafregisterauskünften an andere Mitgliedstaaten der Europäischen Union**
-§ 9b. (1) Im Verhältnis zu den anderen Mitgliedstaaten der Europäischen Union ist der Auskunft aus dem Strafregister (§§ 9 und 9a) ein Anhang über alle gemäß § 2 Abs. 1 Z 9 aufgenommenen Daten anzuschließen. Die Auskunftserteilung erfolgt unter Verwendung des Formulars laut Anhang IX zum Bundesgesetz über die justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union (EU-JZG), BGBl. I Nr. 36/2004, idF BGBl. I Nr. 134/2011. Der Anschluss einer Übersetzung ist nicht erforderlich.
+**Anhang zur Strafregisterauskunft über Verurteilungen eines österreichischen Staatsbürgers an einen anderen Mitgliedstaat der Europäischen Union oder an das Vereinigte Königreich**
+§ 9b. (1) Im Verhältnis zu den anderen Mitgliedstaaten der Europäischen Union und zum Vereinigten Königreich ist der Auskunft aus dem Strafregister (§§ 9 und 9a) in Bezug auf einen österreichischen Staatsbürger ein Anhang über alle gemäß § 2 Abs. 1 Z 9 aufgenommenen Daten anzuschließen. Die Auskunftserteilung erfolgt:
+- 1. an Mitgliedstaaten der Europäischen Union unter Verwendung des Formblatts in Anhang IX zum EUJZG;
+- 2. an das Vereinigte Königreich unter Verwendung des Formblatts in Anhang 44, Kapitel 2 des Abkommens über Handel und Zusammenarbeit zwischen der Europäischen Union und der Europäischen Atomgemeinschaft einerseits und dem Vereinigten Königreich Großbritannien und Nordirland andererseits, ABl. Nr. L 149 vom 30.4.2021 S. 10.
+Der Anschluss einer Übersetzung ist nicht erforderlich.
 (2) Die Auskünfte sind unverzüglich, längstens aber innerhalb von zehn Arbeitstagen ab Eingang des Ersuchens zu erteilen. Benötigt die Landespolizeidirektion Wien weitere Informationen zur Identifizierung der Person, auf die sich das Ersuchen bezieht, so hat sie unverzüglich die Zentralbehörde des anfragenden Mitgliedstaates zu konsultieren, um die erbetene Auskunft innerhalb von zehn Arbeitstagen nach Erhalt der weiteren Informationen erteilen zu können.
-(3) Hat die Zentralbehörde des Urteilsstaats die Landespolizeidirektion Wien anlässlich der Übermittlung von Informationen aus dem Strafregister davon in Kenntnis gesetzt, dass diese nicht zu anderen Zwecken als jenen eines Strafverfahrens weitergeleitet werden dürfen, so ist die Auskunft entsprechend zu kennzeichnen. In einem solchen Fall ist der anfragende Mitgliedstaat hinsichtlich weiterer Informationen an den Urteilsstaat zu verweisen.
+(3) Hat die Zentralbehörde des Urteilsstaats die Landespolizeidirektion Wien anlässlich der Übermittlung von Informationen aus dem Strafregister davon in Kenntnis gesetzt, dass diese nicht zu anderen Zwecken als jenen eines Strafverfahrens weitergeleitet werden dürfen, so ist die Auskunft entsprechend zu kennzeichnen. In einem solchen Fall ist der anfragende Staat hinsichtlich weiterer Informationen an den Urteilsstaat zu verweisen.
 
 ## § 9c
-<!-- {"label":"§ 9c","id":"NOR40139467","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 9c","id":"NOR40270700","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
-**Einholung von Strafregisterauskünften aus den anderen Mitgliedstaaten der Europäischen Union**
-§ 9c. Die Landespolizeidirektion Wien hat Ersuchen inländischer Behörden um Einholung von Informationen aus dem Strafregister eines anderen Mitgliedstaates an die Zentralbehörde des Herkunftsstaats des Betroffenen zu übermitteln und die einlangenden Auskünfte an die anfragende Behörde weiterzuleiten.
+**Einholung einer Strafregisterauskunft aus einem anderen Mitgliedstaat der Europäischen Union oder aus dem Vereinigten Königreich**
+§ 9c. Die Landespolizeidirektion Wien hat Ersuchen inländischer Behörden um Einholung von Informationen aus dem Strafregister eines anderen Mitgliedstaates der Europäischen Union oder des Vereinigten Königreichs an die Zentralbehörde des Herkunftsstaats des Betroffenen oder des Urteilsstaates zu übermitteln und die einlangenden Auskünfte an die anfragende Behörde weiterzuleiten. Betrifft das Ersuchen einen Drittstaatsangehörigen oder einen Doppelstaatsangehörigen, hat die Landespolizeidirektion Wien zuvor im Wege des ECRISTCN festzustellen, ob und in welchem Mitgliedstaat der Europäischen Union Verurteilungen vorliegen.
 
 ## § 9d
 <!-- {"label":"§ 9d","id":"NOR40250255","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
@@ -184,7 +200,7 @@ Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Dat
 (3) Für Auskünfte gemäß Abs. 1 und 2 gelten die Auskunftsbeschränkungen des § 6 Tilgungsgesetz 1972 nicht.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40250251","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+<!-- {"label":"§ 10","id":"NOR40270701","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Strafregisterbescheinigungen**
 § 10. (1) Die Bürgermeister, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion, sowie die österreichischen Vertretungsbehörden im Ausland haben auf Antrag auf Grund der bei der Landespolizeidirektion Wien gesammelten Unterlagen Bescheinigungen über die im Strafregister enthaltenen Verurteilungen des Antragstellers mit Ausnahme von Daten gemäß § 2 Abs. 1 Z 7, 7a, 8 und Z 9 oder darüber auszustellen, daß das Strafregister keine solche Verurteilung enthält (Strafregisterbescheinigungen).
@@ -198,27 +214,30 @@ Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Dat
 - 2. in einem Sprengungsunternehmen (§ 132 GewO 1994), Pyrotechnikunternehmen (§ 107 GewO 1994), im Sicherheitsgewerbe (§ 129 GewO 1994) oder Waffengewerbe (§ 139 GewO 1994)
 benötigt wird.
 (2) Die örtliche Zuständigkeit zur Ausstellung dieser Bescheinigungen richtet sich nach dem Aufenthaltsort des Antragstellers.
+(2a) Wird ein Antrag auf Ausstellung der Strafregisterbescheinigung automationsunterstützt unter Inanspruchnahme der Funktion EID (§§ 4 bis 5 EGovernment-Gesetz – EGovG, BGBl. I Nr. 10/2004) und Nutzung der dafür vom Verantwortlichen des Strafregisters eingerichteten technischen Infrastruktur eingebracht, ist die Landespolizeidirektion Wien zuständig.
 (3) Der Antrag ist abzulehnen, wenn sich der Antragsteller über seine Person nicht auszuweisen vermag. Der Antrag ist weiters abzulehnen, wenn nach dem Antragsteller zum Zwecke der Aufenthaltsermittlung, Verhaftung oder Festnahme gefahndet wird.
 (4) Auskünfte gemäß Art. 15 der Datenschutz-Grundverordnung ergehen in Form einer Strafregisterbescheinigung.
 (5) Wo in bestehenden bundesgesetzlichen Vorschriften von Sitten-, Leumunds- oder Führungszeugnissen die Rede ist, treten an deren Stelle die in Abs. 1 genannten Bescheinigungen.
+(6) Nach Maßgabe der technischen Möglichkeiten können die Daten der Strafregisterbescheinigung zum Zweck der Überprüfung der Richtigkeit auch durch einen maschinenlesbaren Code auf der Strafregisterbescheinigung dargestellt werden.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40203068","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 10a","id":"NOR40270702","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
-**Strafregisterbescheinigungen für Staatsangehörige anderer Mitgliedstaaten der Europäischen Union**
-§ 10a. (1) Wird ein Antrag auf Ausstellung einer Strafregisterbescheinigung von einem Staatsangehörigen eines anderen Mitgliedstaates gestellt, so hat die zuständige Behörde nach § 10 vorzugehen. Auf Verlangen des Antragstellers hat sie die Landespolizeidirektion Wien darüber hinaus zwecks Abfragen aus dem Strafregister des Herkunftsstaates des Antragstellers mittels Formulars laut Anhang IX zum EU-JZG durch die Zentralbehörde des Herkunftsstaates des Antragstellers zu befassen. Die erfolgte Auskunft durch den Herkunftsstaat ist dem Betroffenen zu übermitteln.
+**Strafregisterbescheinigung für einen Staatsangehörigen eines anderen Mitgliedstaates der Europäischen Union oder des Vereinigten Königreichs**
+§ 10a. (1) Wird ein Antrag auf Ausstellung einer Strafregisterbescheinigung von einem Staatsangehörigen eines anderen Mitgliedstaates der Europäischen Union oder des Vereinigten Königreichs gestellt, so hat die zuständige Behörde nach § 10 vorzugehen. Auf Verlangen des Antragstellers hat sie die Landespolizeidirektion Wien darüber hinaus zwecks Abfragen aus dem Strafregister des Herkunftsstaates des Antragstellers mittels der in § 9b Abs. 1 Z 1 und 2 genannten Formblätter durch die Zentralbehörde des Herkunftsstaates des Antragstellers zu befassen. Die erfolgte Auskunft durch den Herkunftsstaat ist dem Betroffenen zu übermitteln.
 (2) Erfolgt seitens des Herkunftsstaates innerhalb von zwei Monaten ab dem Zeitpunkt des Auskunftsersuchens keine Reaktion, so ist der Betroffene von der Landespolizeidirektion Wien davon in Kenntnis zu setzen, dass vom angefragten Herkunftsstaat keine Informationen aus dem nationalen Strafregister übermittelt wurden.
 (3) Die nach § 10 für die Ausstellung einer Strafregisterbescheinigung zuständigen Behörden sind im Zusammenhang mit einem Auskunftsersuchen an den Herkunftsstaat, insbesondere bei der Feststellung der Identität der abgefragten Person, zur Mitwirkung verpflichtet. Die Zuständigkeit zur Mitwirkung richtet sich zunächst nach dem Hauptwohnsitz des Antragstellers im Inland, in Ermangelung eines solchen nach seinem Aufenthalt im Inland, dann nach seinem letzten Hauptwohnsitz im Inland und schließlich nach seinem letzten Aufenthalt im Inland.
 
 ## § 10b
-<!-- {"label":"§ 10b","id":"NOR40217829","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 10b","id":"NOR40270703","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
-**Beantwortung eines über die Zentralbehörde eines anderen Mitgliedstaates einlangenden Ersuchens um Information aus dem Strafregister**
+**Beantwortung eines über die Zentralbehörde eines anderen Mitgliedstaates der Europäischen Union oder des Vereinigten Königreichs einlangenden Ersuchens um Information aus dem Strafregister**
 § 10b. (1) Die Landespolizeidirektion Wien hat von Zentralbehörden der anderen Mitgliedstaaten übermittelte Ersuchen um Abfrage aus dem Strafregister zum Zwecke der Auskunft an den betroffenen österreichischen Staatsbürger innerhalb von zwanzig Arbeitstagen ab Eingang des Ersuchens zu beantworten. Die inhaltlichen Beschränkungen des § 10 Abs. 1 in Bezug auf Daten gemäß § 2 Abs. 1 Z 7 bis 9 und der in § 10 Abs. 3 zweiter Satz geregelte Ablehnungsgrund sind dabei zu berücksichtigen.
+(1a) Die Landespolizeidirektion Wien hat nach Abs. 1 vorzugehen, wenn von der Zentralbehörde des Vereinigten Königreichs ein Ersuchen um Information aus dem Strafregister zum Zweck der Auskunft an einen österreichischen Staatsbürger einlangt.
 (2) Wird von Zentralbehörden der anderen Mitgliedstaaten mit Zustimmung des Betroffenen um Abfragen aus dem Strafregister ersucht, weil dieser eine berufliche oder organisierte ehrenamtliche Tätigkeit ausüben will, die hauptsächlich die Beaufsichtigung, Betreuung, Erziehung, Pflege oder Ausbildung Minderjähriger oder die Pflege und Betreuung wehrloser Personen (§ 220b StGB) umfasst, so ist über die gemäß § 2 Abs. 1a gekennzeichneten Verurteilungen sowie Daten gemäß § 2 Abs. 1 Z 7 und 8 innerhalb von zehn Arbeitstagen ab Eingang des Ersuchens Auskunft zu erteilen. Die Ablehnungsgründe nach § 10 Abs. 3 und die Auskunftsbeschränkungen nach § 6 des Tilgungsgesetzes 1972 sind dabei nicht zu berücksichtigen. § 10 Abs. 1b und Abs. 1d sind nicht anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40250252","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+<!-- {"label":"§ 11","id":"NOR40270704","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Gemeinsame Bestimmungen für Auskünfte und Bescheinigungen**
 § 11. (1) Die Verurteilungen einer Person und die sich darauf beziehenden Entschließungen, Entscheidungen und Verfügungen (§ 2) dürfen in Auskünfte oder Bescheinigungen im Sinne der §§ 9, 9a, 9d und 10 nicht mehr aufgenommen werden, wenn seit dem Tode dieser Person fünf Jahre verstrichen sind oder diese Person das 90. Lebensjahr vollendet hat.
@@ -228,20 +247,20 @@ benötigt wird.
 „Im Strafregister der Republik Österreich – geführt von der Landespolizeidirektion Wien – scheint keine Verurteilung auf.“
 (4a) Sind im Strafregister keine Verurteilungen oder Einträge im Sinne des § 10 Abs. 1a und Abs. 1c enthalten, so hat die Auskunft bzw. Bescheinigung zu lauten: „Im Strafregister der Republik Österreich – geführt von der Landespolizeidirektion Wien – scheinen keine gemäß § 2 Abs. 1a Strafregistergesetz 1968 gekennzeichneten Verurteilungen wegen einer strafbaren Handlung gegen die sexuelle Integrität und Selbstbestimmung sowie keine Einträge gemäß § 2 Abs. 1 Z 7 und 8 Strafregistergesetz 1968 (gerichtliche Aufsicht bei Sexualstraftätern und sexuell motivierten Gewalttätern, entsprechende Weisungen oder Tätigkeitsverbote) auf.“
 (4b) Sind im Strafregister keine Verurteilungen oder Einträge im Sinne des § 10 Abs. 1e enthalten, so hat die Auskunft bzw. Bescheinigung zu lauten: „Im Strafregister der Republik Österreich – geführt von der Landespolizeidirektion Wien – scheinen keine gemäß § 2 Abs. 1b Strafregistergesetz 1968 gekennzeichneten Verurteilungen wegen einer strafbaren Handlung nach den §§ 278b bis 278g und 282a StGB sowie keine Einträge gemäß § 2 Abs. 1 Z 7a Strafregistergesetz 1968 (gerichtliche Aufsicht bei terroristischen und staatsfeindlichen Strafsachen sowie Völkermord, Verbrechen gegen die Menschlichkeit, Kriegsverbrechen, entsprechende Weisungen) auf.“
-(5) Strafregisterbescheinigungen, die auf Verlangen gemäß § 10a Abs. 1 2. Satz auf Grund der Informationen aus dem Strafregister der Republik Österreich ausgestellt werden, haben folgenden Hinweis zu enthalten: „Den Vorgaben des Rahmenbeschlusses 2009/315/JI über die Durchführung und den Inhalt des Austauschs von Informationen aus dem Strafregister zwischen den Mitgliedstaaten, ABl. L 93 vom 7.4.2009, folgend, wird aus Anlass Ihres Antrags auf Ausstellung einer Strafregisterbescheinigung gemäß § 10a Strafregistergesetz eine Auskunft aus dem Strafregister Ihres Herkunftsstaates eingeholt. Diese wird Ihnen vom Strafregisteramt der Landespolizeidirektion Wien gesondert übermittelt.“
-(6) Die nach den §§ 9c und 10a Abs. 1 von anderen Mitgliedstaaten der Europäischen Union erlangten personenbezogenen Daten dürfen nur zu dem Zweck verarbeitet werden, für den sie abgefragt wurden.
+(5) Strafregisterbescheinigungen, die auf Verlangen gemäß § 10a Abs. 1 2. Satz auf Grund der Informationen aus dem Strafregister der Republik Österreich ausgestellt werden, haben folgenden Hinweis zu enthalten: „Den Vorgaben des Rahmenbeschlusses 2009/315/JI über die Durchführung und den Inhalt des Austauschs von Informationen aus dem Strafregister zwischen den Mitgliedstaaten, ABl. L 93 vom 7.4.2009, bzw. des Abkommens über Handel und Zusammenarbeit zwischen der Europäischen Union und der Europäischen Atomgemeinschaft einerseits und dem Vereinigten Königreich Großbritannien und Nordirland andererseits folgend, wird aus Anlass Ihres Antrags auf Ausstellung einer Strafregisterbescheinigung gemäß § 10a Strafregistergesetz eine Auskunft aus dem Strafregister Ihres Herkunftsstaates eingeholt. Diese wird Ihnen vom Strafregisteramt der Landespolizeidirektion Wien gesondert übermittelt.“
+(6) Die nach den §§ 9c und 10a Abs. 1 von anderen Mitgliedstaaten der Europäischen Union oder vom Vereinigten Königreich erlangten personenbezogenen Daten dürfen nur zu dem Zweck verarbeitet werden, für den sie abgefragt wurden.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40154814","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 11a","id":"NOR40270705","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
-**Mitteilungen an Mitgliedstaaten der Europäischen Union**
-§ 11a. Die Landespolizeidirektion Wien hat die Zentralbehörde des Herkunftsstaates des Verurteilten und, sofern ihr bekannt ist, dass der Verurteilte die Staatsangehörigkeit mehrerer Mitgliedstaaten besitzt, die Zentralbehörden der betreffenden Herkunftsstaaten so schnell wie möglich von jeder deren Staatsangehörige betreffenden, im Strafregister eingetragenen Verurteilung sowie über spätere Änderungen oder Tilgungen bzw. über Löschungen der Einträge in Kenntnis zu setzen. Ersuchen der Zentralbehörde des Herkunftsstaates im Einzelfall um Übermittlung einer Abschrift des der Verurteilung zugrunde liegenden Urteils und um Erteilung zusätzlicher Auskünfte sind dem ordentlichen Gericht, das in erster Instanz erkannt hat, zur weiteren Veranlassung weiterzuleiten.
+**Mitteilungen an Mitgliedstaaten der Europäischen Union oder an das Vereinigte Königreich**
+§ 11a. Die Landespolizeidirektion Wien hat, sofern ihr bekannt ist, dass die verurteilte Person die Staatsangehörigkeit eines Mitgliedstaats der Europäischen Union oder des Vereinigten Königreichs besitzt, die Zentralbehörde des betreffenden Herkunftsstaats so schnell wie möglich von jeder deren Staatsangehörige betreffenden, im Strafregister eingetragenen Verurteilung sowie über spätere Änderungen oder Tilgungen bzw. über Löschungen der Einträge in Kenntnis zu setzen. Ersuchen der Zentralbehörde des Herkunftsstaats im Einzelfall um Übermittlung einer Abschrift des der Verurteilung zugrunde liegenden Urteils und um Erteilung zusätzlicher Auskünfte sind dem ordentlichen Gericht, das in erster Instanz erkannt hat, zur weiteren Veranlassung weiterzuleiten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40217831","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 12","id":"NOR40270706","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Aufbewahrung und Löschung von Strafregisterdaten**
-§ 12. (1) Nach Ablauf von zwei Jahren nach Eintritt der Tilgung sind die die getilgte Verurteilung und den Verurteilten betreffenden Daten im Strafregister zu löschen. Die Löschung von Tätigkeitsverboten nach § 220b StGB erfolgt nach der Mitteilung des ordentlichen Gerichtes über dessen rechtskräftig erfolgte Aufhebung. Von den übrigen Mitgliedstaaten ausgesprochene Tätigkeitsverbote gemäß § 2 Abs. 1 Z 8 sind über Mitteilung des Urteilsstaates, in Ermangelung einer solchen nach Ablauf von zehn Jahren ab Eintragung zu löschen.
+§ 12. (1) Nach Ablauf von zwei Jahren nach Eintritt der Tilgung sind die die getilgte Verurteilung und den Verurteilten betreffenden Daten im Strafregister zu löschen. Die Löschung von Tätigkeitsverboten nach § 220b StGB erfolgt nach der Mitteilung des ordentlichen Gerichtes über dessen rechtskräftig erfolgte Aufhebung. In einem anderen Mitgliedstaat der Europäischen Union oder im Vereinigten Königreich ausgesprochene Tätigkeitsverbote gemäß § 2 Abs. 1 Z 8 sind über Mitteilung des Urteilsstaates, in Ermangelung einer solchen nach Ablauf von zehn Jahren ab Eintragung zu löschen.
 (2) § 50 des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, gilt mit der Maßgabe, dass Protokolldaten drei Jahre lang aufzubewahren sind.
 
 ## § 13
@@ -270,8 +289,14 @@ benötigt wird.
 **Beschwerden**
 § 13c. Über Beschwerden gegen Bescheide nach diesem Bundesgesetz entscheidet das Landesverwaltungsgericht.
 
+## § 13d
+<!-- {"label":"§ 13d","id":"NOR40270714","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
+
+**Übermittlungen an Zentralbehörden der Mitgliedstaaten der Europäischen Union und des Vereinigten Königreichs**
+§ 13d. Die Übermittlungen der Landespolizeidirektion Wien an andere Zentralbehörden der Mitgliedstaaten der Europäischen Union und des Vereinigten Königreichs haben elektronisch unter Verwendung eines Standardformats zu erfolgen, das in den Durchführungsrechtsakten gemäß Art. 11b des Rahmenbeschlusses 2009/315/JI über die Durchführung und den Inhalt des Austauschs von Informationen aus dem Strafregister zwischen den Mitgliedstaaten, ABl. Nr. L 93 vom 7.4.2009 S. 23, von der Europäischen Kommission festzulegen ist. Können Übermittlungen ausnahmsweise nicht elektronisch stattfinden, so haben Übermittlungen in einer Form zu erfolgen, die einen schriftlichen Nachweis unter Bedingungen ermöglicht, die der empfangenden Zentralbehörde die Feststellung der Echtheit gestatten, wobei der Sicherheit der Übermittlung Rechnung zu tragen ist. Stehen die nationalen Systeme für die elektronische Übertragung für eine längere Zeit nicht zur Verfügung, so sind die anderen Zentralbehörden und die Europäische Kommission vom Ausfall zu verständigen.
+
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40250254","since":"2022-12-31","amended_by":"BGBl. I Nr. 223/2022"} -->
+<!-- {"label":"§ 14","id":"NOR40270707","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Schlußbestimmungen**
 § 14. (1) Dieses Bundesgesetz tritt mit 1. Oktober 1968 in Kraft.
@@ -295,25 +320,35 @@ benötigt wird.
 (14) § 1 Abs. 2 und 3, § 8 Abs. 1, 2 und 5, § 9 Abs. 1 Z 2a und 2b, § 9a Abs. 1 Z 5 und 6, § 10 Abs. 1a und 4, § 10a Abs. 1 und 3, § 10b Abs. 1 und 2, § 11 Abs. 6, § 12 samt Überschrift, § 13a samt Überschrift sowie § 14a Abs. 1 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (15) § 4 Abs. 5, § 9 Abs. 1 Z 3 und Z 4, die Überschrift zu § 9a, § 9a Abs. 1 Z 1 und Abs. 2, § 10b Abs. 2 erster und dritter Satz und § 12 Abs. 1 zweiter Satz in der Fassung des Dritten Gewaltschutzgesetzes, BGBl. I Nr. 105/2019, treten mit 1. Jänner 2020, § 10 Abs. 1c und Abs. 1d und § 11 Abs. 4a treten mit 1. Juli 2020 in Kraft.
 (16) § 2 Abs. 1 Z 7a und Abs. 1b, § 3 Abs. 2a, § 4 Abs. 5, § 9d samt Überschrift, § 10 Abs. 1, 1e und 1f, § 11 Abs. 1, 2 und 4b und § 13a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022 treten mit 1. März 2023 in Kraft.
-
-## § 14a
-<!-- {"label":"§ 14a","id":"NOR40203074","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
-
-**Übergangsbestimmung**
-§ 14a. (1) Die Bundespolizeidirektion Wien ist ermächtigt, mit Inkrafttreten dieses Bundesgesetzes (§ 14 Abs. 6) Übermittlungen gemäß § 4 Abs. 5 nachträglich zu erfassen und Kennzeichnungen gemäß § 2 Abs. 1a vorzunehmen.
-(2) Für die Dauer des Ausfalls des elektronischen Übermittlungswegs hat die Datenübermittlung in einer Form zu erfolgen, die die Erstellung einer schriftlichen Fassung unter Bedingungen ermöglicht, die dem Empfänger die Feststellung der Echtheit gestatten.
-
-## § 14b
-<!-- {"label":"§ 14b","id":"NOR40166673","since":"2015-04-01","amended_by":"BGBl. I Nr. 107/2014"} -->
-
-**Umsetzung von Richtlinien der Europäischen Union**
-§ 14b. § 10 Abs. 1a und 1b in der Fassung des Bundesgesetzes, BGBl. I Nr. 195/2013, und § 10b Abs. 2 in der Fassung des Bundesgesetzes, BGBl. I Nr. 107/2014, dienen der Umsetzung der Richtlinie 2011/93/EU zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornografie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI, ABl. Nr. L 335 vom 17.12.2011 S 1, in der Fassung der Berichtigung ABl. Nr. L 18 vom 21.01.2012 S 7.
+(17) § 3a samt Überschrift, § 9 Abs. 3, § 10b Abs. 1 und § 10c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2025 treten an dem von der Bundesministerin für Justiz im Bundesgesetzblatt II kundzumachenden Tag der Inbetriebnahme des ECRISTCN in Kraft. § 1a samt Überschrift, § 2 Abs. 1 Z 3, 8 und 9, § 3 Abs. 2 Z 1, 2, 6 und 11, § 9a Abs. 1 Z 5, § 9b Abs. 1 und 3 samt Überschrift, § 9c samt Überschrift, § 10 Abs. 2a, § 10 Abs. 6, § 10a Abs. 1 samt Überschrift, § 10b Abs. 1a samt Überschrift, § 11 Abs. 5 und 6, § 11a samt Überschrift, § 12 Abs. 1, § 13d samt Überschrift, § 15 Abs. 3 und 4 samt Überschrift, § 16, § 17 samt Überschrift und § 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2025 treten mit dem der Kundmachung folgenden Tag in Kraft. § 2 Abs. 3 und § 14a Abs. 2 treten mit Ablauf des Tages der Kundmachung außer Kraft.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12027829","since":"1974-01-01","amended_by":"BGBl. Nr. 101/1972"} -->
+<!-- {"label":"§ 15","id":"NOR40270708","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
+
+**Übergangsbestimmungen**
+§ 15. (1) Die Bundespolizeidirektion Wien ist ermächtigt, mit Inkrafttreten dieses Bundesgesetzes (§ 14 Abs. 6) Übermittlungen gemäß § 4 Abs. 5 nachträglich zu erfassen und Kennzeichnungen gemäß § 2 Abs. 1a vorzunehmen.
+(Anm.: Abs. 2 aufgehoben durch Art. 1 Z 33, BGBl. I Nr. 65/2025)
+(3) Die Aktenzahlen sämtlicher Abschlussberichte (§ 100 Abs. 2 Z 4 StPO) und die aktenführenden Behörden nach § 3 Abs. 2 Z 1, Aliasnamen oder Pseudonyme und sonstige Aliasdaten der verurteilten Person nach § 3 Abs. 2 Z 2 sowie Kennzeichnungen nach § 3 Abs. 2 Z 11 sind nach Maßgabe der Möglichkeiten der automationsunterstützten Übermittlung spätestens jedoch mit dem von der Bundesministerin für Justiz gemäß § 14 Abs. 17 kundzumachenden Tag der Inbetriebnahme des ECRISTCN dem Strafregisteramt mittels Strafkarte zu übermitteln.
+(4) Die Bundesministerin für Justiz ist befugt, mit Verordnung festzulegen, welche Straftaten die in § 3 Abs. 2 Z 11 genannten Voraussetzungen erfüllen. Die Landespolizeidirektion Wien ist befugt, Verurteilungen im Strafregister, die vor der Inbetriebnahme des ECRISTCN eingetragen wurden, anhand der in der Verordnung genannten Straftaten abzufragen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40270709","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
+
+**Umsetzung von Richtlinien der Europäischen Union**
+§ 16. (1) § 10 Abs. 1a und 1b in der Fassung des Bundesgesetzes, BGBl. I Nr. 195/2013, und § 10b Abs. 2 in der Fassung des Bundesgesetzes, BGBl. I Nr. 107/2014, dienen der Umsetzung der Richtlinie 2011/93/EU zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornografie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI, ABl. Nr. L 335 vom 17.12.2011 S 1, in der Fassung der Berichtigung ABl. Nr. L 18 vom 21.01.2012 S 7.
+(2) Dieses Bundesgesetz dient der Umsetzung des Rahmenbeschlusses 2009/315/JI über die Durchführung und den Inhalt des Austauschs von Informationen aus dem Strafregister zwischen den Mitgliedstaaten, ABl. Nr. L 93 vom 7.4.2009 S. 23, sowie der Richtlinie (EU) 2019/884 zur Änderung des Rahmenbeschlusses 2009/315/JI im Hinblick auf den Austausch von Informationen über Drittstaatsangehörige und auf das Europäische Strafregisterinformationssystem (ECRIS), sowie zur Ersetzung des Beschlusses 2009/316/JI, ABl. Nr. L 151 vom 7.6.2019 S. 143.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40270715","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
+
+**Verweisungen**
+§ 17. In diesem Bundesgesetz enthaltene Verweisungen auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40270710","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Vollziehungsklausel**
-§ 15. Mit der Vollziehung dieses Bundesgesetzes sind die Bundesministerien für Inneres und für Justiz, je nach ihrem Wirkungskreis, betraut.
+§ 18. Mit der Vollziehung dieses Bundesgesetzes sind die Bundesminister für Inneres und für Justiz, je nach ihrem Wirkungskreis, betraut.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40095520","since":"2007-12-29"} -->
