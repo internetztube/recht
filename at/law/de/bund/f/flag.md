@@ -72,14 +72,14 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (Anm.: Abs. 3 aufgehoben durch § 50a Abs. 7 idF BGBl. Nr. 511/1994)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40246419","since":"2025-10-31","amended_by":"BGBl. I Nr. 135/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40272259","since":"2025-11-01","amended_by":"BGBl. I Nr. 64/2025"} -->
 
 § 3. (1) Personen, die nicht österreichische Staatsbürger sind, haben nur dann Anspruch auf Familienbeihilfe, wenn sie sich nach §§ 8 und 9 des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, oder nach § 54 des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100/2005 idF BGBl. I Nr. 87/2012, rechtmäßig in Österreich aufhalten.
 (2) Anspruch auf Familienbeihilfe besteht für Kinder, die nicht österreichische Staatsbürger sind, sofern sie sich nach §§ 8 und 9 NAG oder nach § 54 AsylG 2005 rechtmäßig in Österreich aufhalten.
 (3) Abweichend von Abs. 1 haben Personen, denen Asyl nach dem Asylgesetz 2005 (AsylG 2005), BGBl. I Nr. 100, gewährt wurde, Anspruch auf Familienbeihilfe. Anspruch besteht auch für Kinder, denen nach dem Asylgesetz 2005 Asyl gewährt wurde.
 (4) Abweichend von Abs. 1 haben Personen, denen der Status des subsidiär Schutzberechtigten nach dem Asylgesetz 2005 zuerkannt wurde, Anspruch auf Familienbeihilfe, sofern sie keine Leistungen aus der Grundversorgung erhalten und unselbständig oder selbständig erwerbstätig sind. Anspruch besteht auch für Kinder, denen der Status des subsidiär Schutzberechtigten nach dem Asylgesetz 2005 zuerkannt wurde.
 (5) In den Fällen des Abs. 2, Abs. 3 letzter Satz und Abs. 4 letzter Satz wird für nachgeborene Kinder die Familienbeihilfe rückwirkend gewährt. Gleiches gilt für Adoptiv- und Pflegekinder, rückwirkend bis zur Begründung des Mittelpunktes der Lebensinteressen im Bundesgebiet (§ 2 Abs. 8) durch den Elternteil und das Kind. Als nachgeborene Kinder gelten jene Kinder, die nach dem Zeitpunkt der Erteilung des Aufenthaltstitels oder der Zuerkennung des Status des Asylberechtigten oder subsidiär Schutzberechtigten an den zusammenführenden Fremden geboren werden.
-(Anm.: Abs. 6 mit 31.10.2025 außer Kraft getreten)
+(6) Personen, denen aufgrund der Verordnung der Bundesregierung über ein vorübergehendes Aufenthaltsrecht für aus der Ukraine Vertriebene (Vertriebenen-VO), BGBl. II Nr. 92/2022, zuletzt geändert durch die Verordnung BGBl. II Nr. 27/2023, ein vorübergehendes Aufenthaltsrecht zukommt, haben Anspruch auf Familienbeihilfe, sofern sie in Österreich unselbständig oder selbständig erwerbstätig oder nachweislich bei einer regionalen Geschäftsstelle des Arbeitsmarktservice vorgemerkt sind. Anspruch besteht auch für Kinder, denen ein solches vorübergehendes Aufenthaltsrecht zukommt. Vom Zusatzerfordernis der Erwerbstätigkeit und der Vormerkung beim Arbeitsmarktservice ausgenommen sind Personen bis zur Vollendung ihres 18. Lebensjahres und ab Vollendung ihres 65. Lebensjahres, Personen, deren Kind erheblich behindert (§ 8 Abs. 5) ist, sowie Personen, bei denen aus besonders berücksichtigungswürdigen Gründen keine Vormerkung beim Arbeitsmarktservice erfolgt.
 (7) Personen, denen aufgrund der Vertriebenen-VO gemäß § 62 Abs. 1 Asylgesetz 2005 ein vorübergehendes Aufenthaltsrecht zukommt, haben zumindest für die Zeit des bewaffneten Konflikts in der Ukraine den Mittelpunkt ihrer Lebensinteressen nach § 2 Abs. 8 im Bundesgebiet.
 
 ## § 4
@@ -228,9 +228,9 @@ für 2024: 116,1 €
 für 2025: 121,4 €)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40124755","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 9","id":"NOR40272262","since":"2025-11-01","amended_by":"BGBl. I Nr. 64/2025"} -->
 
-§ 9. Zusätzlich zur Familienbeihilfe haben Personen unter folgenden Voraussetzungen (§§ 9a bis 9d) Anspruch auf einen Mehrkindzuschlag. Der Mehrkindzuschlag steht für jedes ständig im Bundesgebiet lebende dritte und weitere Kind zu, für das Familienbeihilfe gewährt wird. Ab 1. Jänner 2011 beträgt der Mehrkindzuschlag 20 € (Anm. 1) monatlich für das dritte und jedes weitere Kind.
+§ 9. Zusätzlich zur Familienbeihilfe haben Personen unter folgenden Voraussetzungen (§§ 9a bis 9c) Anspruch auf einen Mehrkindzuschlag. Der Mehrkindzuschlag steht für jedes ständig im Bundesgebiet lebende dritte und weitere Kind zu, für das Familienbeihilfe gewährt wird. Ab 1. Jänner 2011 beträgt der Mehrkindzuschlag 20 € (Anm. 1) monatlich für das dritte und jedes weitere Kind.
 (__________________
 Anm. 1: gemäß BGBl. II Nr. 413/2022 für 2023: 21,2 €
 gemäß BGBl. II Nr. 328/2023 für 2024: 23,3 €
@@ -838,7 +838,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (2) Für die Erhebung des Beitrages gemäß Abs. 1 ist das Finanzamt Österreich zuständig; die Bestimmungen des Grundsteuergesetzes 1955 finden sinngemäß Anwendung. Die Beiträge sind von dem Grundstückeigentümer zu entrichten.
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40249601","since":"2023-03-01","amended_by":"BGBl. I Nr. 226/2022"} -->
+<!-- {"label":"§ 46a","id":"NOR40272264","since":"2025-11-01","amended_by":"BGBl. I Nr. 64/2025"} -->
 
 **Abschnitt IIIa**
 **IT-Verfahren**
@@ -868,7 +868,11 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
   - c) in späterer Folge eine Meldung zur oder eine Abmeldung von der Sozialversicherung erfolgt,
   - d) und seit wann Krankengeld und Wochengeld bezogen werden, die für die Gewährung von Beihilfen Voraussetzung sind;
 - 2. eine Verknüpfung der in Abs. 1 genannten personenbezogenen Daten mit den Einkommensteuer- und Lohnsteuerdaten (Art, Umfang und Stand der Verfahren, Berechnungs- und Bemessungsgrundlagen sowie sonstige Bescheiddaten) der anspruchsberechtigten Person, des im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten und der Kinder zulässig;
-- 3. auf Anfragen des Finanzamtes Österreich durch die Arbeitsmarktverwaltung mitzuteilen, ob die anspruchsberechtigte Person, der im gemeinsamen Haushalt lebende Ehegatte oder Lebensgefährte oder die Kinder Leistungen aus der Arbeitslosenversicherung beziehen oder bezogen haben, und in späterer Folge, ob eine Leistung zuerkannt wird; die Anfrage hat mit der Angabe der Versicherungsnummer und des Namens zu erfolgen;
+- 3. mit dem Dachverband der Sozialversicherungsträger eine automatisierte Datenübermittlung betreffend die Personen, die beim Arbeitsmarktservice vorgemerkt sind bzw. waren und in späterer Folge, ob eine neue Vormerkung vorliegt oder eine Vormerkung beendet wurde, einzurichten. Vom Dachverband der Sozialversicherungsträger sind folgende Daten an das Finanzamt Österreich automatisiert zu übermitteln:
+  - a) die verschlüsselten bereichsspezifischen Personenkennzeichen des Tätigkeitsbereichs „Steuern und Abgaben“ (vbPK-SA gemäß § 9 E-GovG) der Personen, die beim Arbeitsmarktservice vorgemerkt sind bzw. waren, übergangsweise bis zur Ausstattung mit bereichsspezifischen Personenkennzeichen jedoch die Sozialversicherungsnummern der Personen, die beim Arbeitsmarktservice vorgemerkt sind bzw. waren,
+  - b) Beginndatum der Vormerkung beim Arbeitsmarktservice,
+  - c) Enddatum der Vormerkung beim Arbeitsmarktservice.
+Ändern sich in weiterer Folge die an das Finanzamt Österreich übermittelten Daten, sind vom Dachverband der Sozialversicherungsträger unaufgefordert die aktualisierten Daten an das Finanzamt Österreich zu übermitteln. Der Beginn und die Durchführung des Änderungsdienstes erfolgt nach Maßgabe der technisch-organisatorischen Möglichkeiten. Vormerkungen beim Arbeitsmarktservice, die vor dem 1. November 2025 oder zum Zeitpunkt der Meldung vor mehr als zehn Jahren endeten, sind nicht zu übermitteln.
 - 4. mit den Bildungseinrichtungen gemäß § 10 Abs. 1 des Bildungsdokumentationsgesetzes 2020 – BilDokG 2020 über den Datenverbund der Universitäten und Hochschulen gemäß § 10 BilDokG 2020 eine automatisierte Datenübermittlung mit dem Finanzamt Österreich als Datenempfänger einzurichten. In dessen Rahmen sind dem Datenverbund der Universitäten und Hochschulen vom Finanzamt Österreich die verschlüsselten bereichsspezifischen Personenkennzeichen des Tätigkeitsbereichs „Bildung und Forschung“ (vbPK-BF gemäß § 9 des EGovernment-Gesetzes – E-GovG) der Kinder, für die die Familienbeihilfe beantragt wurde oder gewährt wurde bzw. wird, zu übermitteln. Zu den übermittelten vbPK-BF sind über den Datenverbund der Universitäten und Hochschulen folgende Daten automatisiert zu verarbeiten:
     - a) die vbPK-BF der Kinder, für die die Familienbeihilfe beantragt wurde oder gewährt wurde bzw. wird,
     - b) Kennzeichnung, Beginndatum, Beendigungsdatum, Meldungen der Fortsetzung und Zulassungsstatus des Studiums bzw. der Studien,
@@ -1164,7 +1168,7 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40269654","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 55","id":"NOR40272446","since":"2025-11-01","amended_by":"BGBl. I Nr. 64/2025"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1256,7 +1260,7 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 (56) § 8a entfällt rückwirkend ab 1. Jänner 2019 mit folgenden Maßgaben:
 - 1. Die Nachzahlungen an Familienbeihilfe für Kinder, die sich ständig in Bulgarien, Deutschland, Estland, Griechenland, Italien, Kroatien, Lettland, Litauen, Malta, Polen, Portugal, Rumänien, Slowakei, Slowenien, Spanien, Tschechien, Ungarn oder Zypern aufgehalten haben oder aufhalten, erfolgen automationsunterstützt, soweit auf Grund der im Familienbeihilfenverfahren vorhandenen Daten eine Auszahlung durchführbar ist. Ist mangels Vorliegen von Daten keine Auszahlung durchführbar, ist ein Antrag zu stellen, wobei § 10 Abs. 3 keine Anwendung findet.
 - 2. Familienbeihilfenbeträge für Kinder, die sich ständig in Belgien, Dänemark, Finnland, Frankreich, Irland, Island, Luxemburg, Niederlande, Norwegen, Schweden, Schweiz oder dem Vereinigten Königreich aufgehalten haben oder aufhalten, gelten bis zum 30. Juni 2022 in Bezug auf die Höhe als rechtmäßig zuerkannt.
-(57) § 3 Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2022 treten rückwirkend mit 12. März 2022 in Kraft und mit dem Tag der Beendigung des Aufenthaltsrechtes nach § 4 Vertriebenen-VO, spätestens jedoch mit 31. Oktober 2025, außer Kraft.
+(57) § 3 Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2022 treten rückwirkend mit 12. März 2022 in Kraft und mit dem Tag der Beendigung des Aufenthaltsrechtes nach § 4 Vertriebenen-VO, spätestens jedoch mit 30. Juni 2026, außer Kraft.
 (58) § 8 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2022 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft und findet erstmals in Bezug auf den August 2023 Anwendung. § 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2022 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft; die Anpassung hat erstmals für Anspruchszeiträume ab dem Kalenderjahr 2023 zu erfolgen.
 (59) § 41 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2022 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft und ist erstmals in Bezug auf das Kalenderjahr 2025 anzuwenden. § 41 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2022 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft, ist auf die Kalenderjahre 2023 und 2024 anzuwenden und tritt mit Ablauf des 31. Dezember 2024 außer Kraft.
 (60) § 4 Abs. 2, § 8 Abs. 5 und 6, § 46a Abs. 1 Z 18 und § 46a Abs. 2 Z 7 und Z 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 226/2022 treten mit 1. März 2023 in Kraft.
@@ -1272,6 +1276,7 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 - 1. § 55 Abs. 68 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 - 2. § 5 Abs. 1, § 6 Abs. 3, § 8 Abs. 2 bis 4 und 8, § 9 sowie § 30n Abs. 1 treten mit 1. Jänner 2026 in Kraft.
 - 3. § 30c Abs. 1 bis 3, § 30d Abs. 3, § 30f Abs. 1 und Abs. 3 lit. a, § 30j Abs. 1 lit. b sowie § 30o Abs. 4 treten mit 1. September 2026 in Kraft und sind ab dem Schuljahr 2026/27 anzuwenden.
+(70) § 3 Abs. 6, § 9, § 46a Abs. 2 Z 3 sowie § 55 Abs. 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2025 treten mit 1. November 2025 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
