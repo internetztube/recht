@@ -13,7 +13,7 @@ language_status: "official"
 # Tilgungsgesetz 1972
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40138145","since":"2012-04-27","amended_by":"BGBl. I Nr. 29/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40270719","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Tilgung von Verurteilungen**
 § 1. (1) Die Tilgung gerichtlicher Verurteilungen tritt, sofern sie nicht ausgeschlossen ist (§ 5), mit Ablauf der Tilgungsfrist kraft Gesetzes ein.
@@ -21,7 +21,7 @@ language_status: "official"
 (3) Rechte dritter Personen, die sich auf die Verurteilung gründen, werden durch die Tilgung nicht berührt.
 (4) Ist eine Verurteilung getilgt, so gilt der Verurteilte fortan als gerichtlich unbescholten, soweit dem nicht eine andere noch ungetilgte Verurteilung entgegensteht. Er ist nicht verpflichtet, die getilgte Verurteilung anzugeben.
 (5) Eine getilgte Verurteilung darf weder in Strafregisterauskünfte und in Strafregisterbescheinigungen aufgenommen, noch darin auf irgendeine Art ersichtlich gemacht werden. Dies gilt nicht für Auskünfte gemäß §§ 9b und10a Strafregistergesetz.
-(6) Unter Verurteilungen sind in diesem Bundesgesetz auch Urteile zu verstehen, mit denen die Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 des Strafgesetzbuches angeordnet wird.
+(6) Unter Verurteilungen sind in diesem Bundesgesetz auch Urteile zu verstehen, mit denen die strafrechtliche Unterbringung in einem forensisch-therapeutischen Zentrum nach § 21 Abs. 1 des Strafgesetzbuches angeordnet wird.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12029049","since":"1974-01-01"} -->
@@ -32,7 +32,7 @@ language_status: "official"
 (3) Unter Geldstrafen sind in diesem Bundesgesetz jeweils auch Verfallsersatz- und Wertersatzstrafen zu verstehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12034504","since":"1990-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+<!-- {"label":"§ 3","id":"NOR40270720","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Tilgungsfrist bei einer einzigen Verurteilung**
 § 3. (1) Ist jemand nur einmal verurteilt worden, so beträgt die Tilgungsfrist
@@ -43,28 +43,28 @@ wenn er zu einer höchstens einjährigen Freiheitsstrafe oder nur zu einer Gelds
 - 3. zehn Jahre,
 wenn er zu einer Freiheitsstrafe von mehr als einem Jahr und höchstens drei Jahren verurteilt worden ist;
 - 4. fünfzehn Jahre,
-wenn er zu einer mehr als dreijährigen Freiheitsstrafe verurteilt oder seine Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 des Strafgesetzbuches angeordnet worden ist.
+wenn er zu einer mehr als dreijährigen Freiheitsstrafe verurteilt oder seine strafrechtliche Unterbringung in einem forensisch-therapeutischen Zentrum nach § 21 Abs. 1 des Strafgesetzbuches angeordnet worden ist.
 (2) Sind eine Freiheitsstrafe und eine Geldstrafe nebeneinander verhängt worden, so ist zur Berechnung der Tilgungsfrist die Ersatzfreiheitsstrafe zur Freiheitsstrafe hinzuzurechnen.
 (3) Bei Strafen die nicht auf ganze Monate lauten, ist der Monat mit dreißig Tagen zu berechnen.
 (4) Andere Strafen als Freiheits- oder Geldstrafen und vorbeugende Maßnahmen haben unbeschadet der Z 3 des Abs. 1 auf das Ausmaß der Tilgungsfristen keinen Einfluß.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40105170","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40270721","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Tilgungsfrist bei mehreren Verurteilungen**
 § 4. (1) Wird jemand rechtskräftig verurteilt, bevor eine oder mehrere frühere Verurteilungen getilgt sind, so tritt die Tilgung aller Verurteilungen nur gemeinsam ein.
 (2) Die Tilgungsfrist ist im Falle des Abs. 1 unter Zugrundelegung der Summe der in allen noch nicht getilgten Verurteilungen verhängten Strafen nach § 3 zu bestimmen, sie muß aber mindestens die nach § 3 bestimmte Einzelfrist, die am spätesten enden würde, um so viele Jahre übersteigen, als rechtskräftige und noch nicht getilgte Verurteilungen vorliegen. Die zuletzt rechtskräftig gewordene Verurteilung ist mitzuzählen.
 (3) Verurteilungen, bei denen die verhängte Freiheits- oder Ersatzfreiheitsstrafe oder deren Summe einen Monat nicht übersteigt, bewirken keine Verlängerung der Tilgungsfrist nach Abs. 2; ebensowenig werden ihre Tilgungsfristen durch andere Verurteilungen verlängert. Die Tilgung aller Verurteilungen tritt jedoch auch in diesem Fall nur gemeinsam ein (Abs. 1).
-(4) Die Tilgung der Anordnung der Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 des Strafgesetzbuches tritt unabhängig davon ein, ob andere Verurteilungen vorliegen. Eine solche Anordnung hindert weder die Tilgung anderer Verurteilungen, noch bewirkt sie eine Verlängerung der Tilgungsfrist nach Abs. 2; ebensowenig wird die Tilgungsfrist einer solchen Anordnung durch andere Verurteilungen verlängert.
+(4) Die Tilgung der Anordnung der strafrechtlichen Unterbringung in einem forensisch-therapeutischen Zentrum nach § 21 Abs. 1 des Strafgesetzbuches tritt unabhängig davon ein, ob andere Verurteilungen vorliegen. Eine solche Anordnung hindert weder die Tilgung anderer Verurteilungen, noch bewirkt sie eine Verlängerung der Tilgungsfrist nach Abs. 2; ebensowenig wird die Tilgungsfrist einer solchen Anordnung durch andere Verurteilungen verlängert.
 (4a) Eine Verlängerung der Tilgungsfrist gemäß § 4a hindert weder die Tilgung anderer Verurteilungen, noch bewirkt sie eine Verlängerung der Tilgungsfrist anderer noch nicht getilgter Verurteilungen nach Abs. 2.
 (5) Verurteilungen, die zueinander im Verhältnis des § 265 der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631, stehen, gelten für die Tilgung nicht als gesonderte Verurteilungen. Die Tilgungsfrist ist unter Zugrundelegung der Summe der verhängten Strafen nach § 3 zu bestimmen. Das gleiche gilt für Verurteilungen, die wegen derselben Tat im Inland und im Ausland erfolgt sind.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40269733","since":"2025-09-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 4a","id":"NOR40270718","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Tilgung von Verurteilungen wegen Sexualstraftaten**
-§ 4a. (1) Im Fall einer Verurteilung wegen einer strafbaren Handlung nach den §§ 201, 202, 205, 205a, 206, 207, 207a oder 207b StGB zu einer unbedingten Freiheitsstrafe oder im Fall einer Anordnung einer Unterbringung gemäß § 21 Abs. 1 StGB wegen einer solchen Tat verlängert sich die Tilgungsfrist (§ 3) um das Einfache.
-(2) Im Fall einer Verurteilung wegen einer sonstigen im 10. Abschnitt des Besonderen Teils des StGB bezeichneten strafbaren Handlung zu einer unbedingten Freiheitsstrafe oder im Fall einer Anordnung einer Unterbringung gemäß § 21 Abs. 1 StGB wegen einer solchen Tat verlängert sich die Tilgungsfrist (§ 3) um die Hälfte.
+§ 4a. (1) Im Fall einer Verurteilung wegen einer strafbaren Handlung nach den §§ 201, 202, 205, 205a, 206, 207, 207a oder 207b StGB zu einer unbedingten Freiheitsstrafe oder im Fall einer Anordnung einer strafrechtlichen Unterbringung gemäß § 21 Abs. 1 StGB wegen einer solchen Tat verlängert sich die Tilgungsfrist (§ 3) um das Einfache.
+(2) Im Fall einer Verurteilung wegen einer sonstigen im 10. Abschnitt des Besonderen Teils des StGB bezeichneten strafbaren Handlung zu einer unbedingten Freiheitsstrafe oder im Fall einer Anordnung einer strafrechtlichen Unterbringung gemäß § 21 Abs. 1 StGB wegen einer solchen Tat verlängert sich die Tilgungsfrist (§ 3) um die Hälfte.
 (3) Das erkennende Gericht hat auf Antrag des Verurteilten zu prüfen, ob unter Berücksichtigung der gesamten Umstände, insbesondere der Persönlichkeit des Täters und seiner Entwicklung die Verlängerung der Tilgung gemäß Abs. 1 oder 2 zu beenden ist. Ein solcher Antrag ist frühestens nach Ablauf der Tilgungsfrist nach § 3 zulässig. Wird der Antrag abgewiesen, so ist eine erneute Antragstellung erst nach Ablauf von fünf Jahren ab Rechtskraft der Entscheidung zulässig.
 
 ## § 5
@@ -75,7 +75,7 @@ wenn er zu einer mehr als dreijährigen Freiheitsstrafe verurteilt oder seine Un
 (2) Verurteilungen wegen einer im 10. Abschnitt des Besonderen Teils des StGB bezeichneten strafbaren Handlung zu einer Freiheitsstrafe von mehr als fünf Jahren werden nicht getilgt. Das erkennende Gericht hat auf Antrag des Verurteilten zu prüfen, ob unter Berücksichtigung der gesamten Umstände, insbesondere der Persönlichkeit des Täters und seiner Entwicklung die Tilgbarkeit auszusprechen ist. Ein solcher Antrag ist frühestens fünfzehn Jahre nach dem Beginn der Tilgungsfrist (§ 2) zulässig. Wird der Antrag abgewiesen, so ist eine erneute Antragstellung erst nach Ablauf von fünf Jahren ab Rechtskraft der Entscheidung zulässig.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40236064","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
+<!-- {"label":"§ 6","id":"NOR40272232","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Beschränkung der Auskunft**
 § 6. (1) Schon vor der Tilgung darf über Verurteilungen aus dem Strafregister bei Vorliegen der in den Abs. 2 und 3 genannten Voraussetzungen lediglich Auskunft erteilt werden
@@ -95,22 +95,22 @@ wenn er zu einer mehr als dreijährigen Freiheitsstrafe verurteilt oder seine Un
 (2) Die Beschränkung nach Abs. 1 tritt sofort mit Rechtskraft des Urteils ein, wenn
 - 1. keine strengere Strafe als eine höchstens dreimonatige Freiheitsstrafe verhängt worden ist,
 - 2. die Verurteilung nur wegen Straftaten erfolgt ist, die vor Vollendung des einundzwanzigsten Lebensjahres begangen wurden, und keine strengere Strafe als eine höchstens sechsmonatige Freiheitsstrafe verhängt worden ist, oder
-- 3. auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 des Strafgesetzbuches erkannt worden ist.
+- 3. auf strafrechtliche Unterbringung in einem forensisch-therapeutischen Zentrum nach § 21 Abs. 1 des Strafgesetzbuches erkannt worden ist.
 Bei Geldstrafen ist die Ersatzfreiheitsstrafe maßgebend, bei Verhängung einer Freiheitsstrafe und einer Geldstrafe sind Freiheitsstrafe und Ersatzfreiheitsstrafe zusammenzuzählen. Dabei ist ein Monat dreißig Tagen gleichzuhalten.
 (3) Übersteigt in den Fällen des Abs. 2 das Ausmaß der Freiheitsstrafe, der Ersatzfreiheitsstrafe oder deren Summe drei Monate (Z. 1), nicht aber sechs Monate, oder sechs Monate (Z. 2), nicht aber ein Jahr, so tritt die Beschränkung nach Abs. 1 erst ein, wenn seit dem Beginn der Tilgungsfrist, im Fall einer Strafe, die ganz oder zum Teil bedingt nachgesehen oder aus der der Verurteilte bedingt entlassen worden ist, aber seit Rechtskraft der bedingten Nachsicht oder dem Zeitpunkt der bedingten Entlassung drei Jahre verstrichen sind.
 (4) Ist über Verurteilungen nur beschränkte Auskunft zu erteilen, so dürfen sie außer für die im Abs. 1 bezeichneten Zwecke in Auskünfte aus dem Strafregister und in Strafregisterbescheinigungen nicht aufgenommen oder darin sonst in irgendeiner Art ersichtlich gemacht werden.
-(5) Der Verurteilte ist außerhalb der in Abs. 1 Z 1 bis 3 genannten Verfahren nicht verpflichtet, die Verurteilung anzugeben.
-(6) Urteile, in denen auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 des Strafgesetzbuches erkannt worden ist, unterliegen der Beschränkung der Auskunft auch dann, wenn über andere Verurteilungen unbeschränkt Auskunft zu erteilen ist. Ist jemand sonst mehrmals verurteilt worden, so sind die Bestimmungen der Abs. 1 bis 4 nur anzuwenden, wenn für jede der Verurteilungen die Voraussetzungen des Abs. 2 oder 3 erfüllt sind und die Zahl der Verurteilungen vier und die Summe der Freiheitsstrafen und Ersatzfreiheitsstrafen neun Monate, wenn es sich aber um Verurteilungen nur wegen Straftaten handelt, die vor Vollendung des einundzwanzigsten Lebensjahres begangen wurden, achtzehn Monate nicht übersteigt.
+(5) Der Verurteilte ist außerhalb der in Abs. 1 Z 1 bis 3 , 5 und 6a genannten Verfahren nicht verpflichtet, die Verurteilung anzugeben.
+(6) Urteile, in denen auf strafrechtliche Unterbringung in einem forensisch-therapeutischen Zentrum nach § 21 Abs. 1 des Strafgesetzbuches erkannt worden ist, unterliegen der Beschränkung der Auskunft auch dann, wenn über andere Verurteilungen unbeschränkt Auskunft zu erteilen ist. Ist jemand sonst mehrmals verurteilt worden, so sind die Bestimmungen der Abs. 1 bis 4 nur anzuwenden, wenn für jede der Verurteilungen die Voraussetzungen des Abs. 2 oder 3 erfüllt sind und die Zahl der Verurteilungen vier und die Summe der Freiheitsstrafen und Ersatzfreiheitsstrafen neun Monate, wenn es sich aber um Verurteilungen nur wegen Straftaten handelt, die vor Vollendung des einundzwanzigsten Lebensjahres begangen wurden, achtzehn Monate nicht übersteigt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40138147","since":"2012-04-27","amended_by":"BGBl. I Nr. 29/2012"} -->
+<!-- {"label":"§ 7","id":"NOR40270723","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Ausländische Verurteilungen**
 § 7. (1) Ausländische Verurteilungen stehen tilgungsrechtlich inländischen Verurteilungen gleich, wenn sie den Rechtsbrecher wegen einer Tat schuldig sprechen, die auch nach österreichischem Recht gerichtlich strafbar ist, und in einem den Grundsätzen des Art. 6 der Europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren ergangen sind.
 (2) Die Tilgungsfrist ausländischer Verurteilungen beginnt mit dem Tag, der sich ergibt, wenn man dem Tag ihrer Rechtskraft die Dauer der mit ihr ausgesprochenen Freiheits- oder Ersatzfreiheitsstrafe oder der Summe dieser Strafen hinzurechnet. Ist keine Freiheits- oder Ersatzfreiheitsstrafe verhängt worden, so beginnt die Tilgungsfrist mit Rechtskraft der Verurteilung.
 (3) Ausländische Verurteilungen gelten aber auch dann als getilgt, wenn sie nach dem Recht des Staates, in dem sie erfolgt sind, getilgt sind, sobald dies durch eine öffentliche Urkunde bescheinigt wird.
 (4) §§ 4a und 5 Abs. 2 gelten für ausländische Verurteilungen wegen solcher Taten sinngemäß. Abs. 3 gilt hingegen für derartige Verurteilungen nicht.
-(5) Die gemäß § 2 Abs. 1 Z 9 Strafregistergesetz gespeicherten Verurteilungen eines Mitgliedstaats der Europäischen Union und die damit zusammenhängenden Informationen sind über Mitteilung des Urteilsstaates zu löschen.
+(5) Die gemäß § 2 Abs. 1 Z 9 Strafregistergesetz gespeicherten Verurteilungen eines Mitgliedstaats der Europäischen Union oder des Vereinigten Königreichs Großbritannien und Nordirland und die damit zusammenhängenden Informationen sind über Mitteilung des Urteilsstaates zu löschen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12029055","since":"1974-01-01"} -->
@@ -121,7 +121,7 @@ Bei Geldstrafen ist die Ersatzfreiheitsstrafe maßgebend, bei Verhängung einer 
 (3) Auf Verurteilungen, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes nach den durch § 9 Abs. 2 Z 1 aufgehobenen bundesgesetzlichen Bestimmungen tilgbar sind, sind die dort genannten Bestimmungen weiterhin anzuwenden, falls im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits ein Tilgungsantrag gestellt war oder ein solcher Antrag binnen einem Jahr nach diesem Zeitpunkt gestellt wird und die Verurteilung nach diesem Bundesgesetz noch nicht getilgt ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40271871","since":"2025-10-17","amended_by":"BGBl. I Nr. 60/2025"} -->
+<!-- {"label":"§ 9","id":"NOR40272234","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Inkrafttreten und Aufhebung von Rechtsvorschriften**
 § 9. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1974 in Kraft.
@@ -139,7 +139,7 @@ Bei Geldstrafen ist die Ersatzfreiheitsstrafe maßgebend, bei Verhängung einer 
 (1l) § 6 Abs. 1 Z 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2020 tritt mit dem der Kundmachung des bezeichneten Bundesgesetzes folgenden Tag in Kraft.
 (1m) § 6 Abs. 1 Z 3 und 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2021 treten am 1. Dezember 2021 in Kraft.
 (1n) § 4a Abs. 1 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit 1. September 2025 in Kraft.
-(Anm.: Abs. 1o wurde nicht vergeben)
+(1o) Die § 1 Abs. 6, § 3 Abs. 1 Z 4, § 4 Abs. 4, § 4a Abs. 1 und 2, § 6 Abs. 2 Z 3, § 6 Abs. 5 und 6 sowie § 7 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (1p) § 6 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2025 tritt nach Ablauf von vier Monaten nach der Kundmachung dieses Bundesgesetzes mit dem nächstfolgenden Monatsersten in Kraft.
 (2) Mit Ablauf des 31. Dezember 1973 verlieren die folgenden bundesgesetzlichen Bestimmungen ihre Wirksamkeit:
 - 1. nach Maßgabe der Bestimmungen des § 8 das Tilgungsgesetz 1951, BGBl. Nr. 155, sowie alle Bestimmungen über die Tilgung von Verurteilungen durch Richterspruch in anderen Bundesgesetzen,
