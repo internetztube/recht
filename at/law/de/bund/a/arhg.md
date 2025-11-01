@@ -151,12 +151,16 @@ ist unzulässig.
 (3) Auch unter den Voraussetzungen des Abs. 2 ist eine Auslieferung dann unzulässig, wenn die auszuliefernde Person im Inland bereits rechtskräftig verurteilt, rechtskräftig freigesprochen oder aus anderen als den im § 9 Abs. 3 angeführten Gründen außer Verfolgung gesetzt worden ist. Im Fall des Abs. 2 Z 2 ist eine Auslieferung überdies dann unzulässig, wenn zu besorgen ist, daß die auszuliefernde Person durch eine Verurteilung im anderen Staat in der Gesamtauswirkung erheblich schlechter gestellt wäre als nach österreichischem Recht.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12031561","since":"1980-07-01"} -->
+<!-- {"label":"§ 17","id":"NOR40270725","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
-**Gerichtsbarkeit eines dritten Staates**
-§ 17. Eine Auslieferung ist unzulässig, wenn die auszuliefernde Person wegen der strafbaren Handlung
-- 1. von einem Gericht des Tatortstaates rechtskräftig freigesprochen oder sonst außer Verfolgung gesetzt worden ist, oder
-- 2. von einem Gericht eines dritten Staates rechtskräftig verurteilt worden ist und die Strafe ganz vollstreckt oder zur Gänze oder für den noch nicht vollstreckten Teil nachgesehen worden ist oder ihre Vollstreckbarkeit nach dem Recht des dritten Staates verjährt ist.
+**Verbot der Doppelbestrafung und -verfolgung – Anerkennung ausländischer Entscheidungen**
+§ 17. Eine Auslieferung ist unzulässig, wenn die auszuliefernde Person wegen derselben Tat von einem anderen Staat abgeurteilt wurde, die Republik Österreich zur Anerkennung des Urteils verpflichtet ist und eine Sanktion oder vorbeugende Maßnahme bereits vollstreckt worden ist, gerade vollstreckt wird oder für den noch nicht vollstreckten Teil bedingt nachgesehen wurde oder nach dem Recht des Urteilsstaates nicht mehr vollstreckt werden kann.
+
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR40270729","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
+
+**Verbot der Doppelbestrafung und -verfolgung – keine verpflichtende Anerkennung ausländischer Entscheidungen**
+§ 17a. Ist die Republik Österreich jedoch nicht zur Anerkennung des Urteils verpflichtet, so kann eine Auslieferung für unzulässig erklärt werden, wenn die betroffene Person wegen derselben Tat von einem anderen Staat, vom Internationalen Strafgerichtshof oder von einem anderen internationalen Gericht rechtskräftig abgeurteilt worden ist, die Strafe oder vorbeugende Maßnahme bereits vollstreckt worden ist, gerade vollstreckt wird oder nach dem Recht des Urteilsstaates oder dem für die Vollstreckung maßgeblichen völkerrechtlichen Übereinkommen nicht mehr vollstreckt werden kann, und eine neuerliche Verfolgung oder Vollstreckung nicht im Interesse der Rechtspflege oder aus spezial- und generalpräventiven Erwägungen geboten ist.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12031562","since":"1980-07-01"} -->
@@ -275,7 +279,7 @@ ist unzulässig.
 § 30. Auslieferungsersuchen sind vom Bundesministerium für Justiz unmittelbar der zuständigen Staatsanwaltschaft unter gleichzeitiger Unterrichtung der Oberstaatsanwaltschaft zur weiteren Verfügung zuzuleiten. Liegen Umstände zutage, die einer Auslieferung aus einem der in den §§ 2 und 3 Abs. 1 angeführten Gründe entgegenstehen, oder ist das Ersuchen zur gesetzmäßigen Behandlung ungeeignet, so hat der Bundesminister für Justiz das Ersuchen sogleich abzulehnen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40234371","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
+<!-- {"label":"§ 31","id":"NOR40270726","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Verfahren über die Zulässigkeit der Auslieferung**
 § 31. (1) Das Gericht hat die betroffene Person zum Auslieferungsersuchen zu vernehmen; § 29 Abs. 3 gilt sinngemäß. Ist die betroffene Person jugendlich, so ist dem gesetzlichen Vertreter (§ 38 Jugendgerichtsgesetz 1988) Gelegenheit zur Teilnahme an der Vernehmung und der Verhandlung zu geben, und es steht ihm das Recht der Äußerung zu. Über die Zulässigkeit der Auslieferung entscheidet das Gericht nach Maßgabe des § 33 mit Beschluss.
@@ -284,7 +288,7 @@ ist unzulässig.
 (3) Die betroffene Person muss in der Verhandlung durch einen Verteidiger vertreten sein (§ 61 Abs. 1 StPO). Ist die betroffene Person verhaftet, so ist ihre Vorführung zu veranlassen, es sei denn, sie hätte durch ihren Verteidiger auf die Anwesenheit ausdrücklich verzichtet. § 172 StPO ist sinngemäß anzuwenden.
 (4) Die Öffentlichkeit der Verhandlung kann außer in den in § 229 StPO angeführten Fällen ausgeschlossen werden, wenn zwischenstaatliche Beziehungen beeinträchtigt werden könnten. In der Verhandlung hat der Einzelrichter zunächst den Inhalt der bei Gericht eingelangten Unterlagen und den bisherigen Gang des Verfahrens zusammen zu fassen. Hierauf erhält der Staatsanwalt das Wort. Danach ist der betroffenen Person und ihrem Verteidiger Gelegenheit zu geben, zum Auslieferungsersuchen und zu den Ausführungen des Staatsanwaltes Stellung zu nehmen. Der betroffenen Person und ihrem Verteidiger gebührt jedenfalls das Recht der letzten Äußerung.
 (5) Der Beschluss über die Zulässigkeit der Auslieferung ist vom Einzelrichter zu verkünden und zu begründen. Er ist schriftlich auszufertigen und hat jedenfalls jene Sachverhalte zu bezeichnen, hinsichtlich deren die Auslieferung für zulässig oder unzulässig erklärt wird.
-(6) Meldet im Fall einer mündlichen Verkündung des Beschlusses die betroffene Person oder die Staatsanwaltschaft binnen drei Tagen eine Beschwerde an, so kann der Beschwerdeführer diese binnen vierzehn Tagen nach Zustellung der schriftlichen Ausfertigung näher ausführen. Die Beschwerde hat aufschiebende Wirkung. Die Bestimmungen über das Verfahren vor dem Rechtsmittelgericht (§ 89 StPO) gelten mit der Maßgabe, dass das Oberlandesgericht über die Beschwerde in einer öffentlichen mündlichen Verhandlung unter sinngemäßer Anwendung des § 294 Abs. 5 StPO zu entscheiden hat, es sei denn, dass sie gemäß § 89 Abs. 2 StPO als unzulässig zurückzuweisen ist oder dass einer der in § 89 Abs. 2a Z 1 bis 3 StPO genannten Umstände vorliegt. Das Oberlandesgericht hat seinen Beschluss unter Anschluss der Akten dem Bundesministerium für Justiz vorzulegen.
+(6) Meldet im Fall einer mündlichen Verkündung des Beschlusses die betroffene Person oder die Staatsanwaltschaft binnen drei Tagen eine Beschwerde an, so kann der Beschwerdeführer diese binnen vierzehn Tagen nach Zustellung der schriftlichen Ausfertigung näher ausführen. Die Beschwerde hat aufschiebende Wirkung. Die Bestimmungen über das Verfahren vor dem Rechtsmittelgericht (§ 89 StPO) gelten mit der Maßgabe, dass das Oberlandesgericht über die Beschwerde in einer öffentlichen mündlichen Verhandlung unter sinngemäßer Anwendung des § 294 Abs. 5 StPO zu entscheiden hat, wenn das Oberlandesgericht eine öffentliche mündliche Verhandlung zur Prüfung der Zulässigkeit der Auslieferung für notwendig erachtet. Eine öffentliche mündliche Verhandlung ist nicht durchzuführen, wenn die Beschwerde gemäß § 89 Abs. 2 StPO als unzulässig zurückzuweisen ist oder die Entscheidung aus den in § 89 Abs. 2a Z 1 bis 3 StPO genannten Gründen aufzuheben ist. Das Oberlandesgericht hat seinen Beschluss unter Anschluss der Akten dem Bundesministerium für Justiz vorzulegen.
 (7) Wird eine Beschwerde nicht erhoben, so hat das Gericht die Akten unmittelbar dem Bundesministerium für Justiz vorzulegen.
 
 ## § 32
@@ -799,7 +803,7 @@ erwirkt werden, so hat das im inländischen Verfahren zuständige Gericht auf An
 (Anm.: Abs. 4 jetzt § 78 Abs. 1)
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40258307","since":"2023-12-31","amended_by":"BGBl. I Nr. 182/2023"} -->
+<!-- {"label":"§ 78","id":"NOR40270727","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Inkrafttretens- und Übergangsbestimmungen zu Novellen ab dem Jahr 2018**
 § 78. (1) § 9a samt Überschrift, § 58a samt Überschrift, § 59a und § 71a treten mit 25. Mai 2018 in Kraft.
@@ -807,15 +811,17 @@ erwirkt werden, so hat das im inländischen Verfahren zuständige Gericht auf An
 (3) § 9 Abs. 2, § 9a Abs. 1, 2 und 4 Z 3, § 29 Abs. 1, Abs. 3 und 4, § 31 Abs. 1 und 1a, §§ 40 und 55 Abs. 4, § 58a, § 76 Abs. 1 und § 79 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I. Nr. 20/2020 treten mit 1. Juni 2020 in Kraft.
 (4) § 26 Abs. 1, § 31 Abs. 1a, § 64 Abs. 2 und § 65 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (5) § 9 Abs. 1 samt Überschrift, § 71a Abs. 1 und § 79 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 182/2023 treten mit 17. Februar 2024 in Kraft.
+(5) Die Überschriften zu den §§ 17, 17a sowie die §§ 17, 17a, § 31 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40258308","since":"2024-02-17","amended_by":"BGBl. I Nr. 182/2023"} -->
+<!-- {"label":"§ 79","id":"NOR40270728","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Umsetzung von Richtlinien der Europäischen Union**
 § 79. (1) Die §§ 9a, 58a, 71a und 78 Abs. 1 und 2 dienen der Umsetzung der Richtlinie (EU) 2016/680 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die zuständigen Behörden zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung sowie zum freien Datenverkehr und zur Aufhebung des Rahmenbeschlusses 2008/977/JI des Rates, ABl. Nr. L 119 vom 4.5.2016 S. 89.
 (2) Die §§ 10 bis 41 dienen der Umsetzung der Richtlinie (EU) 2016/800 über Verfahrensgarantien in Strafverfahren für Kinder, die Verdächtige oder beschuldigte Personen in Strafverfahren sind, ABl. Nr. L 132 vom 21.5.2016 S. 1.
 (3) § 29 Abs. 3 dient der Umsetzung der Richtlinie (EU) 2016/1919 über Prozesskostenhilfe für Verdächtige und beschuldigte Personen in Strafverfahren sowie für gesuchte Personen in Verfahren zur Vollstreckung eines Europäischen Haftbefehls, ABl. Nr. L 297 vom 4.11.2016 S. 1.
 (4) § 9 Abs. 1 sowie §§ 29, 31 und 32 dienen der Umsetzung der Richtlinie 2013/48/EU über das Recht auf Zugang zu einem Rechtsbeistand in Strafverfahren und in Verfahren zur Vollstreckung des Europäischen Haftbefehls sowie über das Recht auf Benachrichtigung eines Dritten bei Freiheitsentzug und das Recht auf Kommunikation mit Dritten und mit Konsularbehörden während des Freiheitsentzugs, ABl. Nr. L 294 vom 6.11.2013, S. 1.
+(5) § 9 Abs. 1 dient der Umsetzung der Richtlinie (EU) 2022/211 zur Änderung des Rahmenbeschlusses 2002/465/JI im Hinblick auf dessen Angleichung an die Unionsvorschriften über den Schutz personenbezogener Daten, ABl. Nr. L 37 vom 18.2.2022 S. 1, und der Richtlinie (EU) 2022/228 zur Änderung der Richtlinie 2014/41/EU im Hinblick auf deren Angleichung an die Unionsvorschriften über den Schutz personenbezogener Daten, ABl. Nr. L 39 vom 21.2.2022 S. 1.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40221800","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
