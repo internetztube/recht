@@ -1295,13 +1295,13 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (4) Kann die Abgabestelle eines Angehörigen im Sinn des Abs. 1 nicht mit geringfügigem Aufwand ermittelt werden oder ist er zu einer Äußerung nicht nur vorübergehend unfähig, so ist dieser Angehörige wie eine nicht aktenkundige Partei zu behandeln und von einer Verständigung desselben abzusehen.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR40270043","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 128","id":"NOR40272257","since":"2025-11-04","amended_by":"BGBl. I Nr. 74/2025"} -->
 
 **III. Änderung, Übertragung, Erneuerung und Beendigung der gerichtlichen Erwachsenenvertretung**
 § 128. (1) Die Vorschriften für das Verfahren zur Bestellung eines gerichtlichen Erwachsenenvertreters sind auch auf das Verfahren über die Erweiterung, Einschränkung, Übertragung, Erneuerung und Beendigung der gerichtlichen Erwachsenenvertretung anzuwenden, soweit im Folgenden nichts anderes bestimmt ist. Bei einer Einschränkung oder Beendigung der gerichtlichen Erwachsenenvertretung hat stets der Bund die Kosten endgültig zu tragen. § 125 gilt nur für den Beschluss über die Erweiterung der gerichtlichen Erwachsenenvertretung.
 (2) Das Gericht hat die in Abs. 1 genannten Verfahren auch auf Antrag des gerichtlichen Erwachsenenvertreters einzuleiten. Diesem kommen die Aufgaben des Rechtsbeistands im Verfahren (§ 119) zu. Im Verfahren über die Übertragung der gerichtlichen Erwachsenenvertretung kann das Gericht erforderlichenfalls einen vom bisherigen gerichtlichen Erwachsenenvertreter verschiedenen Vertreter für das Verfahren bestellen.
 (3) Das Gericht
-- 1. hat sich im Verfahren über die Erneuerung der Erwachsenenvertretung einen persönlichen Eindruck von der betroffenen Person zu verschaffen und kann, wenn es das für erforderlich hält, den Erwachsenenschutzverein mit der Abklärung beauftragen;
+- 1. hat sich im Verfahren über die Erneuerung der Erwachsenenvertretung einen persönlichen Eindruck von der betroffenen Person zu verschaffen und, wenn es das für erforderlich hält, die betroffene Person dies beantragt oder deren Betreuungsumfeld dies anregt, den Erwachsenenschutzverein mit der Abklärung zu beauftragen;
 - 2. hat im Verfahren über die Erweiterung der gerichtlichen Erwachsenenvertretung, wenn diese um die Zustimmung zu einzelnen oder Arten von medizinischen Behandlungen, um die Entscheidung über eine dauerhafte Änderung des Wohnortes oder um einzelne oder Arten von Angelegenheiten des außerordentlichen Wirtschaftsbetriebes erweitert werden soll, den Erwachsenenschutzverein mit der Abklärung zu beauftragen und sich einen persönlichen Eindruck von der betroffenen Person zu verschaffen und
 - 3. kann sich in allen anderen Verfahren, wenn es das für erforderlich hält, einen persönlichen Eindruck von der betroffenen Person verschaffen, einen Sachverständigen bestellen oder eine mündliche Verhandlung durchführen sowie, ausgenommen im Verfahren über die Übertragung der gerichtlichen Erwachsenenvertretung, den Erwachsenenschutzverein mit der Abklärung beauftragen.
 (4) Das Gericht hat die betroffene Person und den gerichtlichen Erwachsenenvertreter zumindest ein halbes Jahr vor dem in § 123 Abs. 1 Z 4 genannten Zeitpunkt über die bevorstehende Beendigung der Erwachsenvertretung zu informieren und auf die Möglichkeit einer Erneuerung hinzuweisen. Wurde vor dem in § 123 Abs. 1 Z 4 genannten Zeitpunkt ein Antrag auf Erneuerung gestellt oder das Verfahren über die Erneuerung von Amts wegen mit Beschluss eingeleitet, so bleibt die Bestellung des gerichtlichen Erwachsenenvertreters bis zur rechtskräftigen Entscheidung über die Erneuerung aufrecht. Über das Einbringen des Antrags ist eine Bestätigung auszustellen. Unterbleibt eine Erneuerung der gerichtlichen Erwachsenenvertretung, so hat das Gericht deren Beendigung durch Beschluss festzustellen.
@@ -2136,6 +2136,12 @@ Der Beglaubigungsvermerk ist entsprechend dem Antrag entweder auf der Papierurku
 
 **Inkrafttreten des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025**
 § 207s. § 146 Abs. 4 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
+
+## § 207t
+<!-- {"label":"§ 207t","id":"NOR40272258","since":"2025-11-04","amended_by":"BGBl. I Nr. 74/2025"} -->
+
+**Inkrafttreten und Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 74/2025**
+§ 207t. § 128 Abs. 3 Z 1 in der Fassung des Erwachsenenschutz-Anpassungsgesetz 2025, BGBl. I Nr. 74/2025, tritt mit Ablauf des Tages seiner Kundmachung im Bundesgesetzblatt in Kraft und ist auch auf alle zu diesem Zeitpunkt bereits eingerichteten gerichtlichen Erwachsenenvertretungen anzuwenden.
 
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40046836","since":"2005-01-01"} -->
