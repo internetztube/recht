@@ -1247,7 +1247,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (48) Für Drittstaatsangehörige, denen vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 145/2020 ein Aufenthaltstitel „Niederlassungsbewilligung – Angehöriger“ gemäß § 56 Abs. 1 erteilt wurde, gilt § 41a Abs. 7 sinngemäß mit der Maßgabe, dass anstelle der „Niederlassungsbewilligung“ die „Niederlassungsbewilligung – Angehöriger“ tritt.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40271235","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 82","id":"NOR40272193","since":"2025-11-04","amended_by":"BGBl. I Nr. 70/2025"} -->
 
 **In-Kraft-Treten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -1294,6 +1294,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (39) § 63 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2023 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (40) Die §§ 21 Abs. 2, 41a Abs. 7b und 11 sowie 46 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2024 treten mit 1. Oktober 2024 in Kraft.
 (41) § 35 Abs. 1a in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
+(42) Der Eintrag im Inhaltsverzeichnis zu § 68 sowie die §§ 4 Abs. 1, 68 und 69 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2025 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 (___________
 Anm. 1: Als Zeitpunkt wurde der 7. März 2023 festgelegt (vgl. Durchführungsbeschluss (EU) 2023/201 der Europäischen Kommission))
 
