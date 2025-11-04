@@ -426,7 +426,7 @@ Der Arbeitnehmer hat den Arbeitgeber unverzüglich über die Verkehrsbeschränku
 (Anm.: Abs. 3 mit 31.12.2024 außer Kraft getreten, vgl. BGBl. I Nr. 72/2020)
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40270650","since":"2025-07-25","amended_by":"BGBl. I Nr. 47/2025"} -->
+<!-- {"label":"§ 19","id":"NOR40272474","since":"2025-11-04","amended_by":"BGBl. I Nr. 77/2025"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum in Kraft.
@@ -491,6 +491,8 @@ Der Arbeitnehmer hat den Arbeitgeber unverzüglich über die Verkehrsbeschränku
 - 58. § 2h samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2024 tritt mit 1. Jänner 2025 in Kraft und ist auf ab diesem Zeitpunkt neu geschlossene Telearbeitsvereinbarungen sowie auf bestehende Vereinbarungen gemäß § 2h Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 110/2024 anzuwenden. § 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2024 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 - 59. § 11 Abs. 5, § 11a Abs. 6, § 13a Abs. 8 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 treten mit 1. April 2025 in Kraft. § 12 tritt mit Ablauf des 31. März 2025 mit der Maßgabe außer Kraft, dass diese Bestimmung weiter auf vor Ablauf des 31. März 2025 vereinbarte Freistellungen Anwendung findet, für die eine Förderung aus Mitteln der Arbeitslosenversicherung oder des Arbeitsmarktservice in Anspruch genommen wird. § 15a in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 - 60. § 14f in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2025 tritt mit dem 1. Jänner 2026 in Kraft.
+- 61. § 11 Abs. 1 und Abs. 1a sowie § 11a Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2025 treten mit 1. Jänner 2026 in Kraft.
+- 62. § 2j samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2025 tritt mit 1. Jänner 2026 in Kraft. Für zum Zeitpunkt des Inkrafttretens aufrechte Arbeitsverhältnisse gilt Abs. 1 mit der Maßgabe, dass die Information spätestens bis 28. Februar 2026 nach Inkrafttreten dieses Bundesgesetzes zu erfolgen hat. Das Auskunftsrecht nach Abs. 2 bezieht sich nicht auf Zeiträume, die vor Inkrafttreten des Bundesgesetzes BGBl. I. Nr. 77/2025 liegen.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz, § 7b Abs. 3 und 6, § 7f sowie des § 18b Abs. 1a letzter Satz der/die Bundesminister/in für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
