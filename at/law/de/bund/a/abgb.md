@@ -8344,7 +8344,7 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 § 1502. Der Verjährung kann weder im voraus entsagt, noch kann eine längere Verjährungsfrist, als durch die Gesetze bestimmt ist, bedungen werden.
 
 ## § 1503
-<!-- {"label":"§ 1503","id":"NOR40269691","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 1503","id":"NOR40272472","since":"2025-11-04","amended_by":"BGBl. I Nr. 75/2025"} -->
 
 **Fünftes Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Februar 2013**
@@ -8422,7 +8422,9 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 (24) § 20 Abs. 3 in der Fassung des DSABegleitgesetzes, BGBl. I Nr. 182/2023, tritt mit 17. Februar 2024 in Kraft. § 1490 tritt mit Ablauf des 16. Februar 2024 außer Kraft. Die anzuwendenden Bestimmungen in der Fassung des DSABegleitgesetzes wirken nicht auf Ansprüche zurück, die mit Ablauf des 16. Februar 2024 unter Anwendung des § 1490 in der bis dahin geltenden Fassung bereits verjährt sind.
 (25) § 1164a in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2024 tritt mit dem auf die Kundmachung folgenden Tag in Kraft und gilt für ab diesem Zeitpunkt abgeschlossene freie Dienstverträge.
 (26) § 1319b in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2024 tritt mit 1. Mai 2024 in Kraft und ist in dieser Fassung auf Schadensereignisse anzuwenden, die nach dem 30. April 2024 eintreten.
-(27) § 246 Abs. 1 Z 6 und § 275 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit 1. Juli 2025 in Kraft und sind auf alle ab diesem Zeitpunkt neu zu bestellenden und auf alle bereits eingerichteten gerichtlichen Erwachsenenvertretungen anzuwenden. § 274 Abs. 5 tritt mit Ablauf des 30. Juni 2025 außer Kraft.
+(27) § 246 Abs. 1 Z 6 und § 275 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit 1. Juli 2025 in Kraft und sind auf alle ab diesem Zeitpunkt neu zu bestellenden und auf alle bereits eingerichteten gerichtlichen Erwachsenenvertretungen anzuwenden. § 274 Abs. 5 tritt mit Ablauf des 30. Juni 2025 außer Kraft. § 275 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit Ablauf des 30. Juni 2028 außer Kraft; § 274 Abs. 5 und § 275 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2024 treten mit 1. Juli 2028 wieder in Kraft.
+(Anm.: Abs. 28 wurde nicht vergeben)
+(29) Die §§ 1159 Abs. 6 und 1164a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2025 treten mit 1. Jänner 2026 in Kraft. § 1159 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2025 gilt für zu diesem Zeitpunkt aufrechte freie Dienstverhältnisse mit der Maßgabe, dass eine mit Ablauf des 31. Dezember 2025 bestehende, von § 1159 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2025 abweichende Vereinbarung aufrecht bleibt. § 1164a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2025 gilt für ab diesem Zeitpunkt abgeschlossene freie Dienstverträge.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40065249","since":"2005-06-10"} -->

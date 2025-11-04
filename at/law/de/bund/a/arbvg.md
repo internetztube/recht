@@ -2934,7 +2934,7 @@ zu erfolgen hat.
 § 271. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 272
-<!-- {"label":"§ 272","id":"NOR40264546","since":"2024-07-20","amended_by":"BGBl. I Nr. 110/2024"} -->
+<!-- {"label":"§ 272","id":"NOR40272251","since":"2025-11-04","amended_by":"BGBl. I Nr. 75/2025"} -->
 
 **IX. Teil**
 **Wirksamkeitsbeginn und Vollziehung**
@@ -2990,6 +2990,7 @@ zu erfolgen hat.
 (37) § 92a Abs. 3 und § 105 Abs. 3 Z 1 lit. g) in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2022 treten mit 1. Juli 2022 in Kraft.
 (38) § 113 Abs. 2 Z 13 und 14, Abs. 4 Z 12 und 13, Abs. 5 Z 12 und 13, § 218 Abs. 3a, die Überschrift des VIII. Teiles, die Bezeichnung und Überschrift des 1. Hauptstückes des VIII. Teiles, § 258 Abs. 1 Einleitungsteil, Abs. 1 Z 1 und Abs. 3, § 259 Abs. 1 und 2, § 261 Abs. 1 und 3, § 262 samt Überschrift, die Bestimmungen des 2. und 3. Hauptstückes des VIII. Teiles sowie die Paragraphenbezeichnungen der §§ 271 und 272 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2023 treten mit 1. August 2023 in Kraft.
 (39) § 97 Abs. 1 Z 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2024 tritt mit 1. Jänner 2025 in Kraft.
+(40) § 1 Abs. 1 und Abs. 2 Z 1 sowie § 18 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2025 treten mit 1. Jänner 2026 in Kraft. Die zum 1. Jänner 2026 bestehende Kollektivvertragsfähigkeit von gesetzlichen Interessenvertretungen und freiwilligen Berufsvereinigungen der Arbeitnehmer erstreckt sich in ihrem fachlichen und räumlichen Wirkungsbereich auch auf freie Dienstnehmer gemäß § 4 Abs. 4 ASVG. Die zum 1. Jänner 2026 bestehende Kollektivvertragsfähigkeit von gesetzlichen Interessenvertretungen und freiwilligen Berufsvereinigungen der Arbeitgeber erstreckt sich in ihrem fachlichen und räumlichen Wirkungsbereich auch auf Dienstgeber freier Dienstnehmer gemäß § 4 Abs. 4 ASVG. Die zum 1. Jänner 2026 bestehende Kollektivvertragsfähigkeit von juristischen Personen öffentlichen Rechts gemäß § 7, von Vereinen gemäß § 4 Abs. 3 sowie von Arbeitgebern, denen die Kollektivvertragsfähigkeit durch Gesetz verliehen wurde, erstreckt sich auch auf die zu ihnen bestehenden freien Dienstverhältnisse gemäß § 4 Abs. 4 ASVG. Der Geltungsbereich der zum Zeitpunkt des Inkrafttretens geltenden Kollektivverträge bleibt unberührt, solange er nicht durch die Kollektivvertragsparteien abgeändert wird.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40062844","since":"2005-02-16"} -->
