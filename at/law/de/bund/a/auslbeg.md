@@ -744,7 +744,7 @@ beschäftigt.
 § 33b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40262622","since":"2024-07-05","amended_by":"BGBl. I Nr. 67/2024"} -->
+<!-- {"label":"§ 34","id":"NOR40272199","since":"2025-11-04","amended_by":"BGBl. I Nr. 70/2025"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -807,6 +807,7 @@ beschäftigt.
 (58) § 4 Abs. 3 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2022 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (59) Die §§ 12a und 13 Abs. 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (60) § 20e Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2024 treten mit 1. Oktober 2024 in Kraft.
+(61) Die §§ 2 Abs. 7, 4 Abs. 5, 12e samt Überschrift, 20d Abs. 1 samt Überschrift und Abs. 6 sowie § 32 Abs. 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2025 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40223617","since":"2020-07-01","amended_by":"BGBl. I Nr. 98/2020"} -->
