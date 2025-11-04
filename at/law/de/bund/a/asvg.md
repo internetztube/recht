@@ -12579,6 +12579,14 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 **Sonderbestimmung zur Pensionsanpassung 2026**
 § 815. (Verfassungsbestimmung) Die Anpassung für das Kalenderjahr 2026 von Leistungen, die vom Sonderpensionenbegrenzungsgesetz, BGBl. I Nr. 46/2014, erfasst sind, darf die Erhöhung nach § 814 Abs. 1 unter Heranziehung des Gesamtpensionseinkommens nach § 814 Abs. 2 und unter Berücksichtigung des § 814 Abs. 3 nicht überschreiten. Umfasst sind jedenfalls jene auf landesgesetzlichen Regelungen basierenden Leistungen, für die nach § 10 Abs. 6 BezBegrBVG, BGBl. I Nr. 64/1997, eine Befugnis zur Festlegung eines Sicherungsbeitrages besteht.
 
+## § 816
+<!-- {"label":"§ 816","id":"NOR40272323","since":"2025-11-04","amended_by":"BGBl. I Nr. 77/2025"} -->
+
+**Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 77/2025**
+§ 816. (1) Die §§ 42 Abs. 3 und 44 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2025 treten mit 1. Jänner 2026 in Kraft.
+(2) Die vom Versicherungsträger nach § 44 Abs. 3 in der am 31. Dezember 2025 geltenden Fassung festgesetzten Pauschalbeträge sind für den jeweiligen Erwerbszweig bis zur Neufestsetzung nach § 44 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2025 weiterhin anzuwenden.
+(3) Abweichend von § 68 Abs. 1 verjährt das Recht auf Feststellung der Verpflichtung zur Zahlung von Beiträgen, die auf die nach § 44 Abs. 3 in der am 31. Dezember 2025 geltenden Fassung festgesetzten Pauschalbeträge überschreitenden Trinkgelder entfallen, mit 1. Jänner 2026, wenn der Versicherungsträger bis 30. September 2026 Pauschalbeträge nach § 44 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2025 verlautbart. Dies gilt nicht für jene Erwerbszweige, für die eine entsprechende Verlautbarung nicht erfolgt. Gleiches gilt für die Verjährung des Rechts auf Einforderung der festgestellten Beitragsschulden nach § 68 Abs. 2.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
