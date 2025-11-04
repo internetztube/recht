@@ -945,7 +945,7 @@ Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln ihrer Mitg
 Anm. 1: gemäß BGBl. II Nr. 263/2025 für 2026: 26,85 €)
 
 ## § 31d
-<!-- {"label":"§ 31d","id":"NOR40264317","since":"2024-09-30","amended_by":"BGBl. I Nr. 105/2024"} -->
+<!-- {"label":"§ 31d","id":"NOR40272331","since":"2025-11-04","amended_by":"BGBl. I Nr. 71/2025"} -->
 
 **Elektronische Gesundheitsakte (ELGA)**
 § 31d. (1) Der Dachverband hat sich an der Einführung und Umsetzung der Elektronischen Gesundheitsakte (ELGA) zu beteiligen.
@@ -955,7 +955,7 @@ Anm. 1: gemäß BGBl. II Nr. 263/2025 für 2026: 26,85 €)
 (3) Der Dachverband hat im übertragenen Wirkungsbereich
 - 1. die Widerspruchstelle (§ 17 Abs. 2 Z 3 GTelG 2012)
 - 2. die Serviceline (§ 17 Abs. 2 Z 4 GTelG 2012) und
-- 3. bis zum 31. Dezember 2025 die Funktionen des Zugangsportals von ELGA, insbesondere jene zur Wahrung der ELGA Teilnehmer/innenrechte gemäß § 23 Abs. 1 GTelG 2012,
+- 3. bis längstens zum 31. Dezember 2026 die Funktionen des Zugangsportals von ELGA, insbesondere jene zur Wahrung der ELGA Teilnehmer/innenrechte gemäß § 23 Abs. 1 GTelG 2012,
 bereit zu stellen und zu betreiben oder betreiben zu lassen. Er ist dabei an die Weisungen des für das Gesundheitswesen zuständigen Bundesministers gebunden. Die Kundmachung der technisch-organisatorischen Spezifikationen nach § 28a GTelG 2012 darf rechtswirksam auch im Internet erfolgen.
 (4) Zur Sicherstellung der korrekten Ausübung der Widerspruchs- sowie Widerrufsrechte nach § 15 GTelG 2012 sowie der Teilnehmer/innen/rechte nach § 16 GTelG 2012 darf auch die Sozialversicherungsnummer verwendet werden.
 
@@ -12549,6 +12549,13 @@ bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere
 **Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 47/2025**
 § 812. (1) § 79b in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2025 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) Die §§ 40 Abs. 2 Z 2, 90 erster Satz, 92 Abs. 1 erster Satz, 100 Abs. 4, 105 Abs. 3a, 108h Abs. 1a, 143d Abs. 2 sowie 264 Abs. 1 Z 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2025 treten mit 1. Jänner 2026 in Kraft.
+
+## § 813
+<!-- {"label":"§ 813","id":"NOR40272326","since":"2025-11-04","amended_by":"BGBl. I Nr. 71/2025"} -->
+
+**Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 71/2025**
+§ 813. (1) § 31a Abs. 4 Z 9 und Z 10 in der Fassung BGBl. I Nr. 71/2025 tritt am 31. Dezember 2025 in Kraft.
+(2) § 31d Abs. 3 Z 3 in der Fassung BGBl. I Nr. 71/2025 tritt am auf die Kundmachung folgendem Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
