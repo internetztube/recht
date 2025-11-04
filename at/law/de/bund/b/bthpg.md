@@ -301,7 +301,7 @@ des sich nach § 5a Abs. 2 ergebenden Betrages für je 5,7 Tage der gemäß § 7
 § 10a. Die Bestimmungen über den Beitrag gemäß § 13a und § 91 Abs. 5 und 6 des Pensionsgesetzes 1965, BGBl. Nr. 340, sind auf die nach diesem Bundesgesetz gebührenden monatlich wiederkehrenden Leistungen anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40269811","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 11","id":"NOR40272267","since":"2025-11-04","amended_by":"BGBl. I Nr. 72/2025"} -->
 
 **Anpassung der Ruhe(Versorgungs)genüsse**
 § 11. (1) Die nach diesem Bundesgesetz gebührenden Ruhe- und Versorgungsbezüge sind zum selben Zeitpunkt und im selben Ausmaß wie die Pensionen in der gesetzlichen Pensionsversicherung anzupassen, wenn auf sie bereits
@@ -329,6 +329,7 @@ gebührenden und der Pensionsanpassung zum 1. Jänner 2021 unterliegenden Ruhe- 
 (10) § 775 Abs. 6 ASVG ist bei der Pensionsanpassung für das Jahr 2023 bei der erstmaligen Anpassung nach Abs. 1 sinngemäß anzuwenden.
 (11) § 790 ASVG ist sinngemäß anzuwenden.
 (12) § 807 ASVG ist sinngemäß anzuwenden.
+(13) § 814 ASVG ist sinngemäß anzuwenden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12094449","since":"1977-01-01","amended_by":"BGBl. Nr. 688/1976"} -->
