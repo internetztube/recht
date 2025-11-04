@@ -1465,10 +1465,10 @@ das Arbeitsverhältnis auflösen.
 (4) Das Erlöschen des Kollektivvertrages hat die Obereinigungskommission im Kataster der Kollektivverträge vorzumerken. Die Obereinigungskommission, die den Abschluss des Kollektivvertrages kundgemacht hat, hat auf Kosten der Kollektivvertragsparteien das Erlöschen des Kollektivvertrages binnen zwei Wochen nach Einlangen der Anzeige (Abs. 2) bzw. nach dem im Abs. 3 bezeichneten Tag im Verlautbarungsorgan des jeweiligen Landes kundzumachen. § 122 Abs. 4 und 5 ist entsprechend anzuwenden.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40232746","since":"2021-07-01"} -->
+<!-- {"label":"§ 127","id":"NOR40272483","since":"2025-11-04","amended_by":"BGBl. I Nr. 75/2025"} -->
 
 **Satzung**
-§ 127. (1) Auf Antrag einer kollektivvertragsfähigen Körperschaft (§ 118) kann durch Beschluss der Obereinigungskommission ausgesprochen werden, dass ein gehörig kundgemachter gültiger Kollektivvertrag, dem überwiegende Bedeutung zukommt, in allen oder in einzelnen seiner Bestimmungen, die die Rechtsverhältnisse zwischen den Arbeitgeberinnen und Arbeitgebern und den Arbeitnehmerinnen und Arbeitnehmern regeln, auch außerhalb seines Geltungsbereiches für solche Arbeitsverhältnisse maßgebend zu sein hat, die mit dem durch den Kollektivvertrag erfassten im Wesentlichen gleichartig und nicht schon durch einen Kollektivvertrag erfasst sind. Die in den Beschluss aufgenommenen Bestimmungen werden als Satzung bezeichnet.
+§ 127. (1) Auf Antrag einer kollektivvertragsfähigen Körperschaft (§ 118) kann durch Beschluss der Obereinigungskommission ausgesprochen werden, dass ein gehörig kundgemachter gültiger Kollektivvertrag, dem überwiegende Bedeutung zukommt, in allen oder in einzelnen seiner Bestimmungen, die die Rechtsverhältnisse zwischen den Arbeitgeberinnen und Arbeitgebern und den Arbeitnehmerinnen und Arbeitnehmern regeln, auch außerhalb seines Geltungsbereiches für solche Arbeitsverhältnisse maßgebend zu sein hat, die mit dem durch den Kollektivvertrag erfassten im Wesentlichen gleichartig und nicht schon durch einen Kollektivvertrag erfasst sind. Die in den Beschluss aufgenommenen Bestimmungen werden als Satzung bezeichnet. Ein Kollektivvertrag oder ein Teil eines solchen, der lediglich für Arbeitsverhältnisse gemäß § 1 Abs. 1 Z 1 gilt, darf auf die in § 3 Abs. 2 bezeichneten freien Dienstverhältnisse nur hinsichtlich der Mindestentgelte und Mindestbeträge für den Ersatz von Auslagen gesatzt werden.
 (2) Das Verfahren über die Festsetzung, Abänderung oder Aufhebung einer Satzung ist einzuleiten, wenn ein Antrag von einer kollektivvertragsfähigen Körperschaft (§§ 118 und 120) gestellt wird.
 (3) Im Beschluss sind der Inhalt, der Geltungsumfang, der Beginn der Wirksamkeit und die Geltungsdauer der Satzung festzusetzen.
 (4) Der Beschluss ist im Verlautbarungsorgan des jeweiligen Landes kundzumachen.
@@ -5079,7 +5079,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person der Täterin
 - 2. soweit sie dem Land zukommt, die Landesregierung.
 
 ## § 430
-<!-- {"label":"§ 430","id":"NOR40270680","since":"2025-07-25","amended_by":"BGBl. I Nr. 47/2025"} -->
+<!-- {"label":"§ 430","id":"NOR40272475","since":"2025-11-04","amended_by":"BGBl. I Nr. 76/2025"} -->
 
 **Inkrafttreten**
 § 430. (1) Dieses Bundesgesetz tritt mit 1. Juli 2021 in Kraft. Abweichend davon tritt § 107 mit 1. Oktober 2021 in Kraft und ist nur auf Kündigungen anzuwenden, die nach dem 30. September 2021 ausgesprochen werden.
