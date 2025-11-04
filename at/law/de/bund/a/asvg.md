@@ -12573,6 +12573,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (4) Bei Hinterbliebenenpensionen, für die sich am 31. Dezember 2025 durch die Anwendung des § 264 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt, ist abweichend von den Abs. 1 und 2 die mit dem Hundertsatz von 60 bemessene Pension mit dem Anpassungsfaktor für das Kalenderjahr 2026 zu vervielfachen.
 (5) Rechtsträger, die Leistungen nach Abs. 2 dritter und letzter Satz auszahlen, haben die Höhe dieser Leistungen dem zuständigen Pensionsversicherungsträger bis zum 31. Dezember 2025 im Wege der zu diesem Zweck beim Dachverband eingerichteten Meldeschiene mitzuteilen. Auf dieselbe Weise hat der Pensionsversicherungsträger sodann diesen Rechtsträgern das Gesamtpensionseinkommen nach Abs. 2 mitzuteilen.
 
+## § 815
+<!-- {"label":"§ 815","id":"NOR40272325","since":"2025-11-04","amended_by":"BGBl. I Nr. 73/2025"} -->
+
+**Sonderbestimmung zur Pensionsanpassung 2026**
+§ 815. (Verfassungsbestimmung) Die Anpassung für das Kalenderjahr 2026 von Leistungen, die vom Sonderpensionenbegrenzungsgesetz, BGBl. I Nr. 46/2014, erfasst sind, darf die Erhöhung nach § 814 Abs. 1 unter Heranziehung des Gesamtpensionseinkommens nach § 814 Abs. 2 und unter Berücksichtigung des § 814 Abs. 3 nicht überschreiten. Umfasst sind jedenfalls jene auf landesgesetzlichen Regelungen basierenden Leistungen, für die nach § 10 Abs. 6 BezBegrBVG, BGBl. I Nr. 64/1997, eine Befugnis zur Festlegung eines Sicherungsbeitrages besteht.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
