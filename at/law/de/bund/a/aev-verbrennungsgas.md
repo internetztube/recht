@@ -13,7 +13,7 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus der Reinigung von Verbrennungsgas
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40237918","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40272491","since":"2025-11-06","amended_by":"BGBl. II Nr. 236/2025"} -->
 
 § 1. (1) Im Sinne dieser Verordnung ist:
 - 1. Verbrennung(sprozess): Schnell ablaufende chemische Vereinigung von Stoffen mit Sauerstoff (Oxidation) unter Entwicklung von hoher Temperatur und Licht.
@@ -24,20 +24,14 @@ language_status: "official"
 - 6. Großfeuerungsanlage: Verbrennungsanlage, die in den Anwendungsbereich laut Anlage F fällt.
 - 7. Wässriges Kondensat: Bei der Kondensation von Wasserdampf entstehendes Wasser ausgenommen Niederschlagswasser (§ 1 Abs. 3 Z 25 Allgemeine Abwasseremissionsverordnung (AAEV), BGBl. Nr. 186/1996).
 - 8. Heizöl: Jedes flüssige Mineralölprodukt, das dazu dient, als Brennstoff verwendet zu werden.
-- 9. Abfall: Bewegliche Sache gemäß § 2 Abs. 1 und 2 Abfallwirtschaftsgesetz 2002, BGBl. I Nr. 102.
-- 10. Siedlungsabfälle:
-  - a) gemischte Abfälle und getrennt gesammelte Abfälle aus Haushalten, einschließlich Papier und Karton, Glas, Metall, Kunststoff, Bioabfälle, Holz, Textilien, Verpackungen, Elektro- und Elektronik-Altgeräte, Altbatterien und Altakkumulatoren sowie Sperrmüll, einschließlich Matratzen und Möbel;
-  - b) gemischte Abfälle und getrennt gesammelte Abfälle aus anderen Herkunftsbereichen, sofern diese Abfälle in ihrer Beschaffenheit und Zusammensetzung Abfällen aus Haushalten ähnlich sind;
-Siedlungsabfall umfasst keine Abfälle aus Produktion, Landwirtschaft, Forstwirtschaft, Fischerei, Klärgruben, Kanalisation und Kläranlagen, einschließlich Klärschlämme, Altfahrzeuge und aus Bau- und Abbruch.
+- 9. Abfall: Abfall gemäß § 2 des Abfallwirtschaftsgesetzes 2002 – AWG 2002, BGBl. I Nr. 102/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2024.
+- 10. Siedlungsabfälle: Abfälle gemäß § 2 Abs. 4 Z 2 AWG 2002.
 - 11. Wäsche von Verbrennungsgas Technisches Verfahren zur Reinigung von Verbrennungsgas unter Einsatz wässriger Medien, bei dessen Anwendung Abwasser anfällt.
 - 12. Kraftwerk: Technische Anlage, in der durch Umwandlung thermischer Energie elektrische oder mechanische Energie mit oder ohne Auskoppelung von Wärme erzeugt wird.
 - 13. Brennstoffwärmeleistung: Jene einer Anlage mit Brennstoffen stündlich zugeführte durchschnittliche, auf den unteren Heizwert bezogene Wärmemenge, die zum Erreichen der auslegungsmäßig vorgesehenen Anlagenleistung im Dauerbetrieb (Nennlast) erforderlich ist. Bei unbefeuerten Abhitzekesseln ergibt sich die Brennstoffwärmeleistung analog aus der mit dem heißen Verbrennungsgas zugeführten durchschnittlichen Wärmemenge. Die Brennstoffwärmeleistung wird in der Richtlinie 2010/75/EU über Industrieemissionen (integrierte Vermeidung und Verminderung der Umweltverschmutzung), ABl. Nr. L 334 vom 17.12.2010 S 17, in der Fassung der Berichtigung ABl. Nr. L 158 vom 19.06.2012 S 25, (IERL) mit dem gleichbedeutenden Begriff „Feuerungswärmeleistung“ bezeichnet und in Megawatt (MW) angegeben (§ 3 Z 10 des Emissionsschutzgesetzes für Kesselanlagen – EGK, BGBl. I Nr. 127/2013).
-(2) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser, das bei der Wäsche von Verbrennungsgas von Großfeuerungsanlagen anfällt, sowie wässrigem Kondensat, das in der Verbrennungsgaslinie von Großfeuerungsanlagen anfällt, in ein Fließgewässer sind die in Anlage A Spalte I festgelegten Emissionsbegrenzungen vorzuschreiben. Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus der Wäsche von Verbrennungsgas aller anderen Verbrennungsanlagen in ein Fließgewässer sind die in Anlage B Spalte I festgelegten Emissionsbegrenzungen vorzuschreiben.
-(3) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus der Wäsche von Verbrennungsgas nachstehend genannter Verbrennungsanlagen in ein Fließgewässer sind die in
-- 1. Anlage C für Anlagen zur Verbrennung von gemischtem Siedlungsabfall bzw.
-- 2. Anlage D für Anlagen zur Verbrennung von Abfall ausgenommen gemischtem Siedlungsabfall
-festgelegten frachtbezogenen Emissionsbegrenzungen zusätzlich zu den Emissionsbegrenzungen der Anlage B Spalte I vorzuschreiben. Dabei darf Abwasser aus Anlagen gemäß Z 1 und 2 nur eingeleitet werden, wenn es für die im Abwasser enthaltenen Reststoffe keine sonstige ordnungsgemäße, schadlose und mit nicht unverhältnismäßig hohem Aufwand (§ 21a Abs. 3 lit. a des Wasserrechtsgesetzes – WRG 1959, BGBl. Nr. 215/1959) verbundene Möglichkeit der Verwertung oder Beseitigung gibt.
-(4) Abwasser aus der Wäsche von Verbrennungsgas einer Verbrennungsanlage gemäß Abs. 2 erster Satz oder Abs. 3 darf grundsätzlich nicht in eine öffentliche Kanalisation eingeleitet werden. Bei unvermeidbarer Einleitung sind die in den Anlagen A und B jeweils Spalte II sowie – bei Anlagen gemäß Abs. 3 – die in den Anlagen C und D festgelegten Emissionsbegrenzungen vorzuschreiben. Abs. 3 zweiter Satz gilt sinngemäß. Bei der wasserrechtlichen Bewilligung einer sonstigen Einleitung von Abwasser aus der Wäsche von Verbrennungsgas einer Verbrennungsanlage in eine öffentliche Kanalisation sind die in Anlage B Spalte II festgelegten Emissionsbegrenzungen vorzuschreiben.
+(2) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser, das bei der Wäsche von Verbrennungsgas von Großfeuerungsanlagen anfällt, sowie wässrigem Kondensat, das in der Verbrennungsgaslinie von Großfeuerungsanlagen anfällt, in ein Fließgewässer sind die in Anlage A Spalte I festgelegten Emissionsbegrenzungen vorzuschreiben. Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus der Wäsche von Verbrennungsgas aller anderen Verbrennungsanlagen ausgenommen Anlagen, die Abs. 3 unterliegen in ein Fließgewässer sind die in Anlage B Spalte I festgelegten Emissionsbegrenzungen vorzuschreiben.
+(3) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus der Wäsche von Verbrennungsgas aus (Mit)-Verbrennungsanlagen für Abfälle, die in den Anwendungsbereich der Anlage D fallen, in ein Fließgewässer sind die in Anlage C festgelegten Emissionsbegrenzungen vorzuschreiben. Dabei darf Abwasser aus diesen Anlagen nur eingeleitet werden, wenn es für die im Abwasser enthaltenen Reststoffe keine sonstige ordnungsgemäße, schadlose und mit nicht unverhältnismäßig hohem Aufwand (§ 21a Abs. 3 lit. a Wasserrechtsgesetz 1959 – WRG 1959, BGBl. Nr. 215/1959) verbundene Möglichkeit der Verwertung oder Beseitigung gibt.
+(4) Abwasser aus der Wäsche von Verbrennungsgas einer Verbrennungsanlage gemäß Abs. 2 erster Satz oder Abs. 3 darf grundsätzlich nicht in eine öffentliche Kanalisation eingeleitet werden. Bei unvermeidbarer Einleitung sind die in den Anlagen A bis C jeweils in Spalte II festgelegten Emissionsbegrenzungen vorzuschreiben. Abs. 3 zweiter Satz gilt sinngemäß. Bei der wasserrechtlichen Bewilligung einer sonstigen Einleitung von Abwasser aus der Wäsche von Verbrennungsgas einer Verbrennungsanlage in eine öffentliche Kanalisation sind die in Anlage B Spalte II festgelegten Emissionsbegrenzungen vorzuschreiben.
 (5) Die Absätze 2 bis 4 gelten nicht für die Einleitung von
 - 1. Abwasser aus Kühlsystemen und Dampferzeugern (§ 4 Abs. 2 Z 4.1 AAEV),
 - 2. Abwasser aus Anlagen zur Wasseraufbereitung (§ 4 Abs. 2 Z 4.4 AAEV),
@@ -49,10 +43,11 @@ festgelegten frachtbezogenen Emissionsbegrenzungen zusätzlich zu den Emissionsb
 (6) Hinsichtlich der Anwendung der AAEV gilt Folgendes:
 - 1. Soweit diese Verordnung keine von der AAEV abweichende Regelung enthält, gilt die AAEV.
 - 2. Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus der Wäsche von Verbrennungsgas aus der Verbrennung von Abfällen sind in die Auswahl der maßgeblichen Abwasserparameter (§ 4 Abs. 1 AAEV) jedenfalls nachgenannte Parameter miteinzubeziehen:
-Abwasserdurchfluss, Temperatur, Abfiltrierbare Stoffe, pH-Wert, Arsen, Blei, Cadmium, Chrom-Gesamt, Kupfer, Nickel, Quecksilber, Thallium, Zink sowie Dioxine und Furane.
+Abwasserdurchfluss, Temperatur, Abfiltrierbare Stoffe, pH-Wert, Arsen, Blei, Cadmium, Chrom-Gesamt, Kupfer, Nickel, Quecksilber, Thallium, Zink sowie Polychlorierte Dibenzo-p-dioxine und -furane.
 - 3. Bei gemeinsamer Ableitung und Reinigung von Abwasser aus der Wäsche von Verbrennungsgas aus der Verbrennung von Abfällen mit sonstigem (Ab)Wasser (Abwassermischung) sind die Überwachungen gemäß § 4 Abs. 6 bis 8 vor Vermischung sowohl am Abwasserteilstrom aus der Wäsche von Verbrennungsgas wie auch an allen sonstigen an der Mischung beteiligten Teilströmen, die einem Herkunftsbereich gemäß § 4 Abs. 1 oder 2 AAEV zugeordnet werden können, durchzuführen. Die Festlegung der Emissionsbegrenzungen für die Einleitung der Abwassermischung sowie der höchstzulässigen Tagesfrachten (§ 6 AAEV) hat unter Anwendung von § 4 Abs. 6 AAEV (Mischungsrechnung) zu erfolgen; bei der Überwachung der Einleitung der Abwassermischung sind gleichfalls die Festlegungen gemäß § 4 Abs. 6 bis 8 anzuwenden.
 - 4. Bei einer Abwassermischung gemäß Z 3 ist im Rahmen der Eigenüberwachung zusätzlich zu den Überwachungen nach § 4 Abs. 6 bis 8 durch Erstellung einer Massenbilanz der Abwasserreinigungsanlage für die Inhaltsstoffe nach Z 2 nachzuweisen, dass die Emissionsbegrenzungen nach Anlage B am Abwasserteilstrom aus der Reinigung von Verbrennungsgas eingehalten werden (Art. 46 Abs. 4 IERL).
-(7) Sofern es bei einer rechtmäßig bestehenden Einleitung gemäß Abs. 2 bis 4 für die Einhaltung der Emissionsbegrenzungen der Anlagen A bis D erforderlich ist bzw. sofern bei einer beantragten Einleitung gemäß Abs. 2 bis 4 die Einhaltung der Emissionsbegrenzungen der Anhänge A bis F nicht durch andere Maßnahmen gewährleistet ist, können ua. folgende die wasserwirtschaftlichen Verhältnisse von Anlagen gemäß Abs. 2 bis 4 betreffende Maßnahmen entweder bei alleinigem oder bei kombiniertem Einsatz in Betracht gezogen werden (Stand der Vermeidungs-, Rückhalte- und Reinigungstechnik):
+- 5. Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus der Wäsche von Verbrennungsgas aus der Verbrennung von Abfällen in Anlagen gemäß § 1 Abs. 3 sind in die Auswahl der maßgeblichen Abwasserparameter (§ 4 Abs. 1 AAEV) jedenfalls nachgenannte Parameter miteinzubeziehen: Antimon und TOC.
+(7) Auf der Grundlage der Prüfung der Verhältnisse im Einzelfall sind folgende Maßnahmen des Standes der Vermeidungs-, Rückhalte- und Reinigungstechnik zu treffen:
 - 1. Erfassung und Ableitung belasteter Abwässer und Niederschlagswässer getrennt von unbelasteten Niederschlags- oder Kühlwässern in verschiedenen Abwassersystemen (Trennkanalisation); Bereithaltung von ausreichend bemessenen Einrichtungen zur Speicherung, Überwachung und erforderlichenfalls Reinigung von verunreinigtem Niederschlagswasser sowie Abwasser aus der Brandbekämpfung oder Störfällen;
 - 2. Einsatz schwefel-, halogen- und schwermetallarmer Brennstoffe;
 der Verbrennung vorgeschaltete weitestgehende Entfrachtung des Verbrennungsgutes von Schadstoffen, die sich im Verbrennungsgas wiederfinden und die die Wäsche von Verbrennungsgas belasten; der Verbrennung vorgeschaltete weitestgehende Zerkleinerung und Homogenisierung fester Brennstoffe;
@@ -60,33 +55,27 @@ der Verbrennung vorgeschaltete weitestgehende Entfrachtung des Verbrennungsgutes
 - 4. Weitestgehende Kreislaufführung des Waschwassers und der eingesetzten Waschchemikalien in der Wäsche von Verbrennungsgas; Verwendung von niedrigbelasteten Abwässern anderer Herkunftsbereiche (zB Kühlwasser, Wasser aus der Schlackenlöschung, gereinigtes Prozessabwasser oder Oberflächenabflusswasser) als Rohwasser für die Wäsche von Verbrennungsgas; weitestgehender Verzicht auf den Einsatz von Grundwasser (ausgenommen Uferfiltrat aus der unmittelbaren Nähe eines Fließgewässers) oder von Wasser aus Trinkwassersystemen als Rohwasser für die Wäsche von Verbrennungsgas;
 - 5. Verminderung der Emissionen von NOx und von organischen Verbindungen im Verbrennungsgas durch feuerungstechnische Maßnahmen; weitestgehende Verminderung der Belastung des Abwassers mit NOx und organischen Verbindungen durch der Wäsche von Verbrennungsgas vorgeschaltete Entstickungsanlagen; Verminderung der Belastung des Abwassers mit Ammoniak, Stickoxid und organischen Verbindungen infolge der Zugabe reduzierender Stickstoffverbindungen in den Verbrennungsgasstrom durch abgastechnische Maßnahmen;
 - 6. Bevorzugter Einsatz jener Verbrennungsgas- und Abwasserreinigungsverfahren, die verwertungsfähige Reststoffe liefern (zB Gips, Salz, Chlorwasserstoffsäure, Ammoniumsulfat);
-- 7. Einsatz physikalischer, chemischer oder physikalisch-chemischer Abwasserreinigungsverfahren wie Neutralisation, Strippung, Flockung, Fällung, Flotation, Sedimentation, Filtration, Adsorption, Ionentausch, chemische Oxidation, Kristallisation, im Einzelfall auch in Kombination mit biologischen Abwasserreinigungsverfahren;
+- 7. Einsatz physikalischer, chemischer oder physikalisch-chemischer Abwasserreinigungsverfahren wie Neutralisation, Strippung, Flockung, Fällung, Flotation, Sedimentation, Filtration, Umkehrosmose, Adsorption, Ionentausch, chemische Oxidation, Kristallisation, im Einzelfall auch in Kombination mit biologischen Abwasserreinigungsverfahren;
 - 8. Vom Abwasser gesonderte Erfassung und Verwertung der bei der Behandlung von Verbrennungsgas sowie bei der Abwasserreinigung anfallenden Rückstände oder deren externe Entsorgung (Abfallwirtschaftsgesetz 2002, BGBl. I Nr. 102).
+Es können andere Techniken eingesetzt werden, die ein mindestens gleichwertiges Umweltschutzniveau gewährleisten.
+(8) Sofern im Einzelfall aufgrund der Zusammensetzung der verbrannten Abfälle nicht ausgeschlossen werden kann, dass der jeweilige Parameter im (Ab)Wasser auftreten kann, ist die Messung folgender Parameter als BVT-Beobachtungsparameter (§ 3 Z 7 der Emissionsregisterverordnung 2017, BGBl. II Nr. 207/2017 in der Fassung der Verordnung BGBl. II Nr. 159/2024) mit der genannten Mindesthäufigkeit gemäß § 33 Abs. 3 WRG 1959 vorzuschreiben: Bei Abwasser aus Tätigkeiten entsprechend § 1 Abs. 3 ist der Parameter Molybdän als Gesamtgehalt monatlich zu messen. Die zwölf Einzelmesswerte sind zwischen 1.April und 30. April. des der Probenahme folgenden Kalenderjahres zu melden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40237919","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40272492","since":"2025-11-06","amended_by":"BGBl. II Nr. 236/2025"} -->
 
-§ 2. Durch folgende Parameter der Anlagen A bis D werden gefährliche Abwasserinhaltsstoffe gemäß § 33b Abs. 2 und 11 WRG 1959 erfasst: Toxizität, Abfiltrierbare Stoffe bei Abwasser aus der Wäsche von Verbrennungsgas aus der Verbrennung von Abfällen, Antimon, Arsen, Blei, Cadmium, Chrom – Gesamt, Cobalt, Kupfer, Nickel, Quecksilber, Thallium, Vanadium, Zink, Zinn, Ammonium, Cyanid – leicht freisetzbar, Sulfid, EOX, Phenolindex und Dioxine und Furane.
+§ 2. Durch folgende Parameter der Anlagen A bis C werden gefährliche Abwasserinhaltsstoffe gemäß § 33b Abs. 2 und 11 WRG 1959 erfasst: Toxizität, Abfiltrierbare Stoffe bei Abwasser aus der Wäsche von Verbrennungsgas aus der Verbrennung von Abfällen, Antimon, Arsen, Blei, Cadmium, Chrom – Gesamt, Cobalt, Kupfer, Nickel, Quecksilber, Thallium, Vanadium, Zink, Zinn, Ammonium, Cyanid – leicht freisetzbar, Sulfid, EOX, Phenolindex und Polychlorierte Dibenzo-p-dioxine und -furane.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40237920","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
+<!-- {"label":"§ 3","id":"NOR40272493","since":"2025-11-06","amended_by":"BGBl. II Nr. 236/2025"} -->
 
-§ 3. (1) Eine Einleitung gemäß § 1 Abs. 2 bis 4 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen. Die höchstzulässige Tagesfracht für einen Abwasserinhaltsstoff der Anlagen A oder B ergibt sich aus der Multiplikation der Emissionsbegrenzung mit der bei der wasserrechtlichen Bewilligung festzulegenden Größe der maximalen Tagesabwassermenge.
-(2) Bei einer Einleitung gemäß § 1 Abs. 3 Z 1 ergibt sich die höchstzulässige Tagesfracht eines Abwasserinhaltsstoffes der Anlage C durch Multiplikation der Emissionsbegrenzung mit der im wasserrechtlichen Bewilligungsbescheid festzulegenden maximalen Verbrennungskapazität einer Verbrennungsanlage gemäß § 1 Abs. 3 Z 1 (ausgedrückt in Tonnen Brennstoff pro Tag bei Volllast).
-(3) Bei einer Einleitung gemäß § 1 Abs. 3 Z 2 ergibt sich die höchstzulässige Tagesfracht eines Abwasserinhaltsstoffes
-- 1. der Anlage D Spalte I durch Multiplikation der Emissionsbegrenzung mit der im wasserrechtlichen Bewilligungsbescheid festzulegenden maximalen Verbrennungskapazität einer Verbrennungsanlage gemäß § 1 Abs. 3 Z 5 (ausgedrückt in Tonnen Abfall ausgenommen Müll pro Tag bei Volllast)
-- 2. der Anlage D Spalte II durch Multiplikation der Emissionsbegrenzung mit der im wasserrechtlichen Bewilligungsbescheid festzulegenden maximalen Chloridfracht (ausgedrückt in Kilogramm pro Tag), die bei maximaler Verbrennungskapazität einer Verbrennungsanlage gemäß § 1 Abs. 3 Z 5 aus dem Gaswäscher mit dem Abwasser abgeleitet werden darf.
-(4) Bei einer Einleitung aus einer Verbrennung unter Einsatz eines Gemisches von Brennstoffen gemäß § 1 Abs. 3 Z 1 und 2 ergibt sich die höchstzulässige Tagesfracht eines Abwasserinhaltsstoffes der Anlagen C und D durch Multiplikation der im wasserrechtlichen Bewilligungsbescheid festzulegenden maximalen Verbrennungskapazität der Verbrennungsanlage (ausgedrückt in Tonnen Brennstoffgemisch oder Brennstoff pro Tag bei Volllast) mit der wie folgt zu ermittelnden Emissionsbegrenzung:
-- 1. Werden bei einer Verbrennung mit mehreren in verschiedenen Verbrennungsanlagen gleichzeitig ablaufenden Verbrennungsprozessen gemäß § 1 Abs. 3 die Abwässer aus der Wäsche von Verbrennungsgas gemeinsam behandelt und abgeleitet, so ergibt sich bei der Abwassermischung die frachtbezogene Emissionsbegrenzung für einen Abwasserinhaltsstoff der Anlagen C und D durch eine auf die in die einzelnen Verbrennungsanlagen pro Tag maximal einzubringenden Brennstoffmengen bezogene Mischungsrechnung entsprechend § 4 Abs. 6 AAEV.
-- 2. Werden in einer Verbrennungsanlage gleichzeitig mehrere Brennstoffe gemäß § 1 Abs. 3 verbrannt, so ergibt sich die frachtbezogene Emissionsbegrenzung für einen Abwasserinhaltsstoff der Anlagen C und D durch Anwendung der Mischungsrechnung entsprechend § 4 Abs. 6 AAEV auf die in die Verbrennungsanlage pro Tag maximal einzubringenden Brennstoffmengen; beträgt dabei der Anteil eines Brennstoffes gemäß § 1 Abs. 3 weniger als 20 Masseprozent der Brennstoffmischung, so kann dieser Brennstoff bei der Mischungsrechnung unberücksichtigt bleiben.
-- 3. Werden in einer Verbrennungsanlage zeitlich aufeinander folgend verschiedenartige Brennstoffe gemäß § 1 Abs. 3 verbrannt, so sind die Emissionsbegrenzungen für einen Abwasserinhaltsstoff der Anlagen C und D jeweils für den in Frage kommenden Zeitraum einzuhalten (temporärer Teilstrom).
+§ 3. Eine Einleitung gemäß § 1 Abs. 2 bis 4 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen. Die höchstzulässige Tagesfracht für einen Abwasserinhaltsstoff der Anlagen A bis C ergibt sich aus der Multiplikation der Emissionsbegrenzung mit der bei der wasserrechtlichen Bewilligung festzulegenden Größe der maximalen Tagesabwassermenge.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40237921","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
+<!-- {"label":"§ 4","id":"NOR40272494","since":"2025-11-06","amended_by":"BGBl. II Nr. 236/2025"} -->
 
-§ 4. (1) Die Einhaltung einer Emissionsbegrenzung für einen Parameter der Anlagen A bis D ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung nachzuweisen.
+§ 4. (1) Die Einhaltung einer Emissionsbegrenzung für einen Parameter der Anlagen A bis C ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung nachzuweisen.
 (2) Für die Eigenüberwachung gilt:
-- 1. Sofern die Z 2 bis 4 nicht anderes bestimmen, gilt eine Emissionsbegrenzung gemäß den Anlagen A bis D als eingehalten, wenn bei fünf aufeinander folgenden Messungen vier Messwerte nicht größer sind als die Emissionsbegrenzung und lediglich ein Messwert die Emissionsbegrenzung um nicht mehr als 50% überschreitet („4 von 5“-Regel).
+- 1. Sofern die Z 2 bis 4 nicht anderes bestimmen, gilt eine Emissionsbegrenzung gemäß den Anlagen A bis C als eingehalten, wenn bei fünf aufeinander folgenden Messungen vier Messwerte nicht größer sind als die Emissionsbegrenzung und lediglich ein Messwert die Emissionsbegrenzung um nicht mehr als 50% überschreitet („4 von 5“-Regel).
 - 2. Beim Parameter Temperatur ist die „4 von 5“-Regel auf die Stichproben eines Tages anzuwenden; der höchste Messwert darf das 1,2fache der Emissionsbegrenzung nicht überschreiten.
 - 3. Beim Parameter pH-Wert ist die „4 von 5“-Regel auf die Stichproben eines Tages anzuwenden; der Emissionsbereich darf um nicht mehr als maximal 0,3 pH-Einheiten über- bzw. unterschritten werden.
 - 4. Bei kontinuierlicher Messung der Parameter Temperatur oder pH-Wert ist die „4 von 5“-Regel durch die 80%-Unterschreitung über die Abwasserablaufzeit eines Tages zu ersetzen.
@@ -95,8 +84,8 @@ der Verbrennung vorgeschaltete weitestgehende Entfrachtung des Verbrennungsgutes
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2 Z 1 bis 4.
 (4) Bei Abwasser aus der Wäsche von Gas aus der Verbrennung von Abfällen gilt abweichend von den Festlegungen des Abs. 2 für die Eigenüberwachung:
 - 1. Die Emissionsbegrenzung für den Parameter Abfiltrierbare Stoffe gilt als eingehalten, wenn bei 95% aller im Laufe eines Untersuchungsjahres durchgeführten Messungen die Messwerte nicht größer sind als die Emissionsbegrenzung und kein Messwert die Emissionsbegrenzung um mehr als 50% überschreitet.
-- 2. Die Emissionsbegrenzung für die Parameter Arsen, Blei, Cadmium, Chrom-Gesamt, Kupfer, Nickel, Quecksilber, Thallium oder Zink im Sinn der Anlagen A bis D gilt als eingehalten, wenn bei 95% aller im Laufe eines Untersuchungsjahres durchgeführten Messungen die Messwerte nicht größer sind als die Emissionsbegrenzung und kein Messwert die Emissionsbegrenzung um mehr als 50% überschreitet.
-- 3. Die Emissionsbegrenzung für den Parameter Dioxine und Furane gilt als eingehalten, wenn bei keiner im Laufe eines Untersuchungsjahres durchgeführten Messung der Messwert größer ist als die Emissionsbegrenzung.
+- 2. Die Emissionsbegrenzung für die Parameter Arsen, Blei, Cadmium, Chrom-Gesamt, Kupfer, Nickel, Quecksilber, Thallium oder Zink im Sinn der Anlagen A bis C gilt als eingehalten, wenn bei 95% aller im Laufe eines Untersuchungsjahres durchgeführten Messungen die Messwerte nicht größer sind als die Emissionsbegrenzung und kein Messwert die Emissionsbegrenzung um mehr als 50% überschreitet.
+- 3. Die Emissionsbegrenzung für den Parameter Polychlorierte Dibenzo-p-dioxine und -furane gilt als eingehalten, wenn bei keiner im Laufe eines Untersuchungsjahres durchgeführten Messung der Messwert größer ist als die Emissionsbegrenzung.
 (5) Bei Abwasser aus der Wäsche von Gas aus der Verbrennung von Abfällen gilt abweichend von den Festlegungen des Abs. 3 für die Fremdüberwachung:
 - 1. Die Emissionsbegrenzung für die Parameter Abfiltrierbare Stoffe, Arsen, Blei, Cadmium, Chrom-Gesamt, Kupfer, Nickel, Quecksilber, Thallium oder Zink gilt als eingehalten, wenn bei nicht mehr als einer Messung im Laufe eines Untersuchungsjahres der Messwert größer ist als die Emissionsbegrenzung und kein Messwert die Emissionsbegrenzung um mehr als 50% überschreitet. Ist die Häufigkeit der Messungen pro Untersuchungsjahr größer als 20, so gilt Abs. 4 Z 2.
 - 2. Die Emissionsbegrenzung für den Parameter Dioxine und Furane gilt als eingehalten, wenn bei keiner im Laufe eines Untersuchungsjahres durchführten Messung der Messwert größer ist als die Emissionsbegrenzung.
@@ -108,13 +97,14 @@ der Verbrennung vorgeschaltete weitestgehende Entfrachtung des Verbrennungsgutes
 - 2. kontinuierliche Messung bei den Parametern Temperatur und pH-Wert;
 - 3. tägliche Messung beim Parameter Abfiltrierbare Stoffe (365 Messungen pro Untersuchungsjahr);
 - 4. monatliche Messung bei den Parametern Arsen, Blei, Cadmium, Chrom-Gesamt, Kupfer, Nickel, Quecksilber, Thallium oder Zink (zwölf Messungen pro Untersuchungsjahr).
+- 5. Bei Abwasser aus der Wäsche von Gas aus der Verbrennung von Abfällen gemäß § 1 Abs. 3 ist zusätzlich zu Z 1 bis 4 eine monatliche Messung von Antimon, Molybdän, TOC und Polychlorierten Dibenzo-p-dioxinen und -furanen durchzuführen. Im Einzelfall kann die Überwachungshäufigkeit von Polychlorierten Dibenzo-p-dioxinen und -furanen auf mindestens einmal alles sechs Monate reduziert werden, wenn der Nachweis erbracht wird, dass die Emissionswerte eine ausreichende Stabilität aufweisen. Eine ausreichende Stabilität ist gegeben, wenn mindestens 80% der Messwerte eines Jahres (Mindestanzahl 12 Messungen) die Hälfte der jeweiligen im Bescheid auferlegten Emissionsbegrenzung unterschreiten und die Abweichung jedes Messergebnisses vom Mittelwert aller Messungen im Jahr maximal 10% der in der Verordnung festgelegten Emissionsbegrenzung beträgt.
 (7) Abweichend von § 7 Abs. 8 Z 1 AAEV gelten bei Abwasser aus der Wäsche von Gas aus der Verbrennung von Abfällen folgende Mindesthäufigkeiten im Rahmen der Fremdüberwachung:
 - 1. dreimonatliche Messung bei den Parametern Temperatur, Abfiltrierbare Stoffe, pH-Wert, Arsen, Blei, Cadmium, Chrom-Gesamt, Kupfer, Nickel, Quecksilber, Thallium oder Zink (vier Messungen pro Untersuchungsjahr);
-- 2. halbjährliche Messung des Parameters Dioxine und Furane (zwei Messungen pro Untersuchungsjahr); bei Inbetriebnahme einer neuen Verbrennungsanlage gemäß § 1 Abs. 3 Z 1 oder 2 vierteljährliche Messung im ersten Betriebsjahr (vier Messungen im ersten Betriebsjahr).
-(8) Probenahme und Analyse für einen Parameter der Anlagen A bis D sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen. Eine Prüfung von Einbau und Funktion der Geräte zur Überwachung von Abwassermenge, Temperatur und pH-Wert sowie zur Probenahme hat in jährlichen Intervallen im Rahmen der Eigenüberwachung zu erfolgen; eine Kalibrierung der Geräte für die Überwachung von Temperatur und pH-Wert an Hand von Parallelmessungen unter Verwendung der Referenzmethoden der Anlage A der MVW ist in dreijährlichen Intervallen von der Fremdüberwachung durchzuführen.
+- 2. halbjährliche Messung des Parameters Polychlorierte Dibenzo-p-dioxine und -furane (zwei Messungen pro Untersuchungsjahr); bei Inbetriebnahme einer neuen Verbrennungsanlage gemäß § 1 Abs. 3 vierteljährliche Messung im ersten Betriebsjahr (vier Messungen im ersten Betriebsjahr).
+(8) Probenahme und Analyse für einen Parameter der Anlagen A bis C sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen. Eine Prüfung von Einbau und Funktion der Geräte zur Überwachung von Abwassermenge, Temperatur und pH-Wert sowie zur Probenahme hat in jährlichen Intervallen im Rahmen der Eigenüberwachung zu erfolgen; eine Kalibrierung der Geräte für die Überwachung von Temperatur und pH-Wert an Hand von Parallelmessungen unter Verwendung der Referenzmethoden der Anlage A der MVW ist in dreijährlichen Intervallen von der Fremdüberwachung durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40237922","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
+<!-- {"label":"§ 5","id":"NOR40272495","since":"2025-11-06","amended_by":"BGBl. II Nr. 236/2025"} -->
 
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 2 bis 4 hat innerhalb von drei Jahren den Emissionsbegrenzungen der Anhänge A bis F zu entsprechen.
 (2) Diese Verordnung tritt am 28. Dezember 2002 in Kraft. Die Verordnung über die Begrenzung von Abwasseremissionen aus der Reinigung von Verbrennungsgas (AEV Verbrennungsgas), BGBl. Nr. 886/1995, tritt mit In-Kraft-Treten dieser Verordnung außer Kraft.
@@ -124,17 +114,24 @@ der Verbrennung vorgeschaltete weitestgehende Entfrachtung des Verbrennungsgutes
 - 1. Wurde für die Einleitung noch nie eine erstmalige generelle Anpassung gemäß § 33c WRG 1959 ausgelöst und handelt es sich nicht um eine Anlage gemäß § 33c Abs. 6 Z 1 oder Z 2 WRG 1959, so hat sie gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 innerhalb von fünf Jahren nach Inkrafttreten der Verordnung den Emissionsbegrenzungen der Anlagen B, C und D (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen. Wurde für die Einleitung noch nie eine erstmalige generelle Anpassung gemäß § 33c WRG 1959 ausgelöst und handelt es sich um eine Anlage gemäß § 33c Abs. 6 Z 1 oder Z 2 WRG 1959, so hat die Einleitung gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 innerhalb von vier Jahren nach der Veröffentlichung des Durchführungsbeschlusses der Kommission über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der IE-RL in Bezug auf Großfeuerungsanlagen (ABl. Nr. L 212 vom 17.8.2017, S 1) den Emissionsbegrenzungen der Anlagen A bis D (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 - 2. Wurde für die Einleitung bereits einmal eine generelle Anpassungspflicht gemäß § 33c Abs. 1 WRG 1959 ausgelöst und handelt es sich um eine Anlage gemäß § 33c Abs. 6 Z 1 oder Z 2 WRG 1959, so hat die Einleitung gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 innerhalb von vier Jahren nach der Veröffentlichung des Durchführungsbeschlusses der Kommission über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der IERL in Bezug auf Großfeuerungsanlagen den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (6) Abweichend von Abs. 5 endet die Anpassungsfrist für Verbrennungsanlagen, die in den Anwendungsbereich des Durchführungsbeschlusses der Kommission über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der IE-RL in Bezug auf die Abfallverbrennung (ABl.Nr. L 312/55 vom 3.12.2019, S 55) fallen, mit dem 3.12.2023.
+(7) § 1 Abs. 1 Z 9 und 10, Abs. 2 bis 4, Abs. 6 Z 2 und 5, Abs. 7 und 8, die §§ 2 und 3, § 4 Abs. 1, Abs. 2 Z 1, Abs. 4 Z 2, Abs. 5 Z 2, Abs. 6 Z 5 sowie Abs. 7 Z 2 und 8, § 5 Abs. 8, § 6 sowie die Anlagen A bis E in der Fassung der Verordnung BGBl. II Nr. 236/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(8) Für bei Inkrafttreten der Verordnung BGBl. II Nr. 236/2025 rechtmäßig bestehende Einleitungen gemäß § 1 Abs. 2 bis 4 gilt Folgendes:
+- 1. Einleitungen einer Anlage gemäß § 33c Abs. 6 Z 1 oder 2 WRG 1959 (IE-Richtlinien-Anlage) haben innerhalb von vier Jahren nach der Veröffentlichung des Durchführungsbeschlusses (EU) 2019/2010 über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der IE-RL in Bezug auf die Abfallverbrennung (ABl. Nr. L 312vom 03.12.2019 S. 55) den Emissionsbegrenzungen der Anlagen A bis C (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
+- 2. Für Einleitungen aller anderen Anlagen gilt:
+  - a) Wenn für die Einleitung noch nie eine erstmalige generelle Anpassungspflicht gemäß § 33c WRG 1959 ausgelöst wurde, hat die Einleitung innerhalb von fünf Jahren nach Inkrafttreten der Verordnung den Emissionsbegrenzungen der Anlagen B und C (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen;
+  - b) Wenn für die Einleitung bereits einmal eine generelle Anpassungspflicht gemäß § 33c WRG 1959 ausgelöst wurde, besteht keine Anpassungspflicht.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40237923","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
+<!-- {"label":"§ 6","id":"NOR40272496","since":"2025-11-06","amended_by":"BGBl. II Nr. 236/2025"} -->
 
 § 6. (1) Durch diese Verordnung wird die Richtlinie 2000/76/EG des Europäischen Parlamentes und des Rates vom 4. Dezember 2000 über die Verbrennung von Abfällen, ABl. Nr. L 332, vom 28. Dezember 2000, S. 91, umgesetzt.
 (2) Durch diese Verordnung werden die Vorgaben folgender Rechtsakte der Europäischen Union hinsichtlich Industrieemissionen umgesetzt:
 - 1. IERL,
 - 2. Durchführungsbeschluss 2017/1442 der Kommission vom 31. Juli 2017 über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der IERL in Bezug auf Großfeuerungsanlagen (ABl Nr. L 212/1).
+- 3. Durchführungsbeschluss (EU) 2019/2010 über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der IE-RL in Bezug auf die Abfallverbrennung (ABl. Nr. L 312 vom 03.12.2019 S 55).
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40237924","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
+<!-- {"label":"Anl. 1","id":"NOR40272497","since":"2025-11-06","amended_by":"BGBl. II Nr. 236/2025"} -->
 
 **Anlage A**
 **Emissionsbegrenzungen für Abwasser aus der Behandlung von Verbrennungsgas in Großfeuerungsanlagen (§ 1 Abs. 2 erster Satz und Abs. 4 zweiter Satz)**
@@ -170,10 +167,10 @@ der Verbrennung vorgeschaltete weitestgehende Entfrachtung des Verbrennungsgutes
 | Chemischer Sauerstoffbedarf CSB ber. als O2 g), i), n) | 90 mg/L p) | – |
 | Extrahierbare organisch gebundene Halogene EOX q) ber. als Cl | 0,1 mg/L | 0,1 mg/L |
 | Phenolindex ber. als Phenol | 0,3 mg/L | 0,3 mg/L |
-| Dioxine und Furane r) ber. als Toxizitätsäquivalente TE | 0,3 ng/L | 0,3 ng/L |
+| Polychlorierte Dibenzo-p-dioxine und -furane r) ber. als Toxizitätsäquivalente TE | 0,3 ng/L | 0,3 ng/L |
 - a) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
-- b) In Abhängigkeit vom Chlorid- und Sulfatgehalt des Abwassers darf die Fischeitoxizität GF,Ei nachstehende Werte nicht überschreiten:
-| Chlorid- und Sulfatgehalt des Abwassers in Gramm pro Liter | Fischeitoxizität GF,Ei, gemäß Anlage A Abschnitt II der MVW |
+- b) In Abhängigkeit von der Summe des Chlorid- und Sulfatgehaltes des Abwassers darf die Fischeitoxizität GF,Ei nachstehende Werte nicht überschreiten:
+| Summe des Chlorid- und Sulfatgehaltes des Abwassers in Gramm pro Liter | Fischeitoxizität GF,Ei, gemäß Anlage A Abschnitt II der MVW |
 | größer als | nicht größer als |
 | – | 8 | 2 |
 | 8 | 16 | 3 |
@@ -198,10 +195,10 @@ der Verbrennung vorgeschaltete weitestgehende Entfrachtung des Verbrennungsgutes
 - o) Bei Einsatz von ungebranntem Kalkstein in der Wäsche von Verbrennungsgas 50 mg/L.
 - p) Bei Einsatz von ungebranntem Kalkstein in der Wäsche von Verbrennungsgas 150 mg/L.
 - q) Die Festlegung für den Parameter EOX erübrigt Festlegungen für die Parameter AOX und POX.
-- r) Summe der Toxizitätsäquivalente aller Dioxine und Furane gemäß Anlage E. Die Vorschreibung dieses Parameters ist nur erforderlich bei Abwasser, das bei der Wäsche von Verbrennungsgas aus der Verbrennung von Abfall anfällt.
+- r) Summe der Toxizitätsäquivalente aller Polychlorierter Dibenzo-p-dioxine und -furane gemäß Anlage E. Die Vorschreibung dieses Parameters ist nur erforderlich bei Abwasser, das bei der Wäsche von Verbrennungsgas aus der Verbrennung von Abfall anfällt.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40237925","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
+<!-- {"label":"Anl. 2","id":"NOR40272498","since":"2025-11-06","amended_by":"BGBl. II Nr. 236/2025"} -->
 
 **Anlage B**
 **Emissionsbegrenzungen für Abwasser aus der Wäsche von Verbrennungsgas aller anderen Verbrennungsanlagen (§ 1 Abs. 2 zweiter Satz und Abs 4 zweiter und vierter Satz)**
@@ -240,10 +237,10 @@ der Verbrennung vorgeschaltete weitestgehende Entfrachtung des Verbrennungsgutes
 | Chemischer Sauerstoffbedarf CSB g), l), m) ber. als O2 | 90 mg/L o) | – |
 | Extrahierbare organisch gebundene Halogene EOX p) ber. als Cl | 0,1 mg/L | 0,1 mg/L |
 | Phenolindex ber. als Phenol | 0,3 mg/L | 0,3 mg/L |
-| Dioxine und Furane q) ber. als Toxizitätsäquivalente TE | 0,3 ng/L | 0,3 ng/L |
+| Polychlorierte Dibenzo-p-dioxine und -furane q) ber. als Toxizitätsäquivalente TE | 0,3 ng/L | 0,3 ng/L |
 - a) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
-- b) In Abhängigkeit vom Chlorid- und Sulfatgehalt des Abwassers darf die Fischeitoxizität GF,Ei nachstehende Werte nicht überschreiten:
-| Chlorid- und Sulfatgehalt des Abwassers in Gramm pro Liter | Fischeitoxizität GF,Ei gemäß Anlage A Abschnitt II der MVW |
+- b) In Abhängigkeit von der Summe des Chlorid- und Sulfatgehaltes des Abwassers darf die Fischeitoxizität GF,Ei nachstehende Werte nicht überschreiten:
+| Summe des Chlorid- und Sulfatgehaltes des Abwassers in Gramm pro Liter | Fischeitoxizität GF,Ei gemäß Anlage A Abschnitt II der MVW |
 | größer als | nicht größer als |
 | – | 8 | 2 |
 | 8 | 16 | 3 |
@@ -267,64 +264,52 @@ der Verbrennung vorgeschaltete weitestgehende Entfrachtung des Verbrennungsgutes
 - n) Bei Einsatz von ungebranntem Kalkstein in der Wäsche von Verbrennungsgas 50 mg/L.
 - o) Bei Einsatz von ungebranntem Kalkstein in der Wäsche von Verbrennungsgas 150 mg/L.
 - p) Die Festlegung für den Parameter EOX erübrigt Festlegungen für die Parameter AOX und POX.
-- q) Summe der Toxizitätsäquivalente aller Dioxine und Furane gemäß Anlage E. Die Vorschreibung dieses Parameters ist nur bei Abwasser gemäß § 1 Abs. 3 Z 1 und 2 erforderlich.
+- q) Summe der Toxizitätsäquivalente aller Polychlorierter Dibenzo-p-dioxine und -furane gemäß Anlage E. Die Vorschreibung dieses Parameters ist nur bei Abwasser aus der Verbrennung von Abfällen in Abfall(mit)verbrennungsanlagen erforderlich.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40237926","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
+<!-- {"label":"Anl. 3","id":"NOR40272499","since":"2025-11-06","amended_by":"BGBl. II Nr. 236/2025"} -->
 
 **Anlage C**
-**Frachtbezogene Emissionsbegrenzungen gemäß § 1 Abs. 3 Z 1 für Anlagen zur Verbrennung von gemischtem Siedlungsabfall bezogen auf die Tonne installierte Verbrennungskapazität für gemischten Siedlungsabfall**
-| Antimon ber. als Sb | 60 mg/t |
-| Arsen ber. als As | 30 mg/t |
-| Blei ber. als Pb | 30 mg/t |
-| Cadmium ber. als Cd | 15 mg/t |
-| Chrom – Gesamt ber. als Cr | 150 mg/t |
-| Cobalt ber. als Co | 150 mg/t |
-| Kupfer ber. als Cu | 150 mg/t |
-| Mangan ber. als Mn | 300 mg/t |
-| Nickel ber. als Ni | 150 mg/t |
-| Quecksilber ber. als Hg | 3 mg/t |
-| Thallium ber. als Tl | 30 mg/t |
-| Vanadium ber. als V | 150 mg/t |
-| Zink ber. als Zn | 300 mg/t |
-| Zinn ber. als Sn | 150 mg/t |
-| Sulfid ber. als S | 60 mg/t |
-| Extrahierbare organisch gebundene Halogene EOX ber. als Cl a) | 30 mg/t |
-| Dioxine und Furane ber. als Toxizitätsäquivalente TE | 90 ng/t |
-- a) Die Festlegung für den Parameter EOX erübrigt Festlegungen für die Parameter AOX und POX.
+**Emissionsbegrenzungen für Abwasser aus der nassen Reinigung (Wäsche) von Verbrennungsgas aus Abfall(mit)verbrennungsanlagen gemäß § 1 Abs. 3**
+| I) Anforderungen an Einleitungen in ein Fließgewässer II) Anforderungen an Einleitungen in eine öffentliche Kanalisation Allgemeine Parameter Temperatur 30 °C 35 °C Fischeitoxizität GF,Ei a) b) c) Abfiltrierbare Stoffe d) 30 mg/L 30 mg/L pH-Wert 6,5 – 8,5 6,5 – 9,5 Anorganische Parameter Antimon ber. als Sb 0,2 mg/L 0,2 mg/L Arsen ber. als As 0,05 mg/L 0,05 mg/L Blei ber. als Pb 0,06 mg/L 0,06 mg/L Cadmium ber. als Cd 0,03 mg/L 0,03 mg/L Chrom-Gesamt ber. als Cr 0,1 mg/L 0,1 mg/L Cobalt ber. als Co 0,5 mg/L 0,5 mg/L Kupfer ber. als Cu 0,15 mg/L 0,15 mg/L Mangan ber. als Mn 1,0 mg/L 1,0 mg/L Nickel ber. als Ni 0,15 mg/L 0,15 mg/L Quecksilber ber. als Hg 0,01 mg/L 0,01 mg/L Thallium ber. als Tl 0,03 mg/L 0,03 mg/L Zink ber. als Zn 0,5 mg/L 0,5 mg/L Zinn ber. als Sn 0,5 mg/L 0,5 mg/L Ammonium ber. als N 10 mg/L - e) Chlorid ber. als Cl f) f) Cyanid – leicht freisetzbar ber. als CN 0,1 mg/L 0,1 mg/L Fluorid ber. als F 20 mg/L 20 mg/L Stickstoff – Gesamter gebundener Stickstoff TNb ber. als N e), g) - h) - h) Phosphor-Gesamt ber. als P 2,0 mg/L – Sulfat ber. als SO4 2500 mg/L i) Sulfid ber. als S 0,2 mg/L 0,2 mg/L Sulfit ber. als SO3 20 mg/L 20 mg/L Organische Parameter Gesamter organisch gebundener Kohlenstoff TOC j) ber. als C 30 mg/L k) – Chemischer Sauerstoffbedarf CSB j) ber. als O2 90 mg/L l) – Extrahierbare organisch gebundene Halogene EOX m), ber. als Cl 0,1 mg/L 0,1 mg/L Phenolindex ber. als Phenol 0,3 mg/L 0,3 mg/L Polychlorierte Dibenzo-p-dioxine und -furane ber. als Toxizitätsäquivalente TE n) 0,05 ng/L 0,05 ng/L |
+- a) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- b) In Abhängigkeit von der Summe des Chlorid- und Sulfatgehaltes des Abwassers darf die Fischeitoxizität GF,Ei nachstehende Werte nicht überschreiten:
+| Summe des Chlorid- und Sulfatgehaltes des Abwassers in Gramm pro Liter Fischeitoxizität GF,Ei gemäß Anlage A Abschnitt II der MVW größer als nicht größer als – 8 2 8 16 3 16 24 4 24 32 5 32 40 6 40 48 7 48 56 8 usw. usw. |
+- c) Eine Einleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigung der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage verursachen (siehe AAEV Anlage A).
+- d) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
+- e) Die Emissionsbegrenzung ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
+- f) Derzeit kann keine Emissionsbegrenzung festgelegt werden.
+- g) Summe von Organisch gebundener Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff. Eine Festlegung für den Parameter TNb erübrigt eine gesonderte Festlegung für die Parameter Nitrit-Stickstoff oder Nitrat-Stickstoff.
+- h) Für Verbrennungsanlagen mit einer Brennstoffwärmeleistung von größer als 600 MW gilt eine Emissionsbegrenzung von 50 mg/L.
+- i) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- oder Kläranlagenbereich festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
+- j) Die Festlegung für die Parameter TOC und/oder CSB erübrigt eine Festlegung für den Parameter BSB5. Die Bestimmung des Parameters CSB kann durch den hohen Salzgehalt des Abwassers gestört werden. In einem solchen Fall ist ausschließlich der Parameter TOC für die Überwachung des Gehaltes an organischen Kohlenstoffverbindungen im Abwasser einzusetzen (§ 4 Abs. 1 AAEV).
+- k) Bei Einsatz von ungebranntem Kalkstein in der Wäsche von Verbrennungsgas 40 mg/L.
+- l) Bei Einsatz von ungebranntem Kalkstein in der Wäsche von Verbrennungsgas 120 mg/L.
+- m) Die Festlegung für den Parameter EOX erübrigt Festlegungen für die Parameter AOX und POX.
+- n) Summe der Toxizitätsäquivalente aller Polychlorierten Dibenzo-p-dioxine und -furane gemäß Anlage E.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40237927","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
+<!-- {"label":"Anl. 4","id":"NOR40272500","since":"2025-11-06","amended_by":"BGBl. II Nr. 236/2025"} -->
 
 **Anlage D**
-**Frachtbezogene Emissionsbegrenzungen gemäß § 1 Abs. 3 Z 2 für Anlagen zur Verbrennung von Abfall ausgenommen gemischter Siedlungsabfall**
-| I a) | II b) |
-| Antimon ber. als Sb | 60 mg/t | 8 mg/kg |
-| Arsen ber. als As | 30 mg/t | 4 mg/kg |
-| Blei ber. als Pb | 30 mg/t | 4 mg/kg |
-| Cadmium ber. als Cd | 15 mg/t | 2 mg/kg |
-| Chrom – Gesamt ber.als Cr | 150 mg/t | 20 mg/kg |
-| Cobalt ber. als Co | 150 mg/t | 20 mg/kg |
-| Kupfer ber. als Cu | 150 mg/t | 20 mg/kg |
-| Mangan ber. als Mn | 300 mg/t | 40 mg/kg |
-| Nickel ber. als Ni | 150 mg/t | 20 mg/kg |
-| Quecksilber ber. als Hg | 3 mg/t | 0,4 mg/kg |
-| Thallium ber. als Tl | 30 mg/t | 4 mg/kg |
-| Vanadium ber. als V | 150 mg/t | 20 mg/kg |
-| Zink ber.als Zn | 300 mg/t | 40 mg/kg |
-| Zinn ber. als Sn | 150 mg/t | 20 mg/kg |
-| Sulfid ber. als S | 60 mg/t | 8 mg/kg |
-| Extrahierbare. organisch gebundene Halogene EOX ber. als Cl c) | 30 mg/t | 4 mg/kg |
-| Dioxine und Furane ber. als Toxizitätsäquivalente TE | 90 ng/t | 12 ng/kg |
-- a) Die Emissionsbegrenzung bezieht sich auf die Tonne installierte Verbrennungskapazität für Abfall (ausgenommen gemischter Siedlungsabfall) mit einem mittleren Chloridgehalt des Abfalls von nicht größer als 0,75 Masseprozent. Der mittlere Chloridgehalt des Abfalls wird bestimmt als Quotient aus dem Gesamtchloridausstoß über Abwasser, Verbrennungsgas und feste Rückstände einer Verbrennungsanlage gemäß § 1 Abs. 3 Z 2 innerhalb jener sieben Tage, die dem Probenahmetag vorausgegangen sind, und der in diesem Zeitraum von sieben Tagen verbrannten Menge an Abfall.
-- b) Die Emissionsbegrenzung bezieht sich auf die mit dem Abwasser bei maximaler Verbrennungskapazität aus dem Wäscher von Verbrennungsgas abzuziehende Chloridmenge in Kilogramm. Sie gilt für die Verbrennung von Abfall (ausgenommen gemischter Siedlungsabfall) mit einem mittleren Chloridgehalt des Abfalls von größer als 0,75 Masseprozent.
-- c) Die Festlegung für den Parameter EOX erübrigt Festlegungen für die Parameter AOX und POX.
+**Anwendungsbereich der Regelungen betreffend Abfall(mit)verbrennungsanlagen gemäß § 1 Abs. 3**
+Abwassereinleitungen aus der Wäsche von Verbrennungsgas mit folgenden Tätigkeiten gemäß Anhang I der Richtlinie 2010/75/EU:
+5.2 Beseitigung oder Verwertung von Abfällen in Abfallverbrennungsanlagen:
+- a) für nicht gefährliche Abfälle mit einer Kapazität von über 3 t pro Stunde;
+- b) für gefährliche Abfälle mit einer Kapazität von über 10 t pro Tag.
+5.2 Beseitigung oder Verwertung von Abfällen in Abfallmitverbrennungsanlagen:
+- a) für nicht gefährliche Abfälle mit einer Kapazität von über 3 t pro Stunde;
+- b) für gefährliche Abfälle mit einer Kapazität von über 10 t pro Tag;
+deren Hauptzweck nicht die Produktion stofflicher Erzeugnisse ist und bei denen mindestens eine der folgenden Bedingungen erfüllt ist:
+- – es werden nur andere als folgende Abfälle verbrannt: pflanzliche Abfälle aus der Land- und Forstwirtschaft; pflanzliche Abfälle aus der Nahrungsmittelindustrie, falls die erzeugte Wärme genutzt wird; faserige pflanzliche Abfälle aus der Herstellung von natürlichem Zellstoff und aus der Herstellung von Papier aus Zellstoff, sofern sie am Herstellungsort mitverbrannt werden und die erzeugte Wärme genutzt wird; Korkabfälle; Holzabfälle mit Ausnahme von Holzabfällen, die infolge einer Behandlung mit Holzschutzmitteln oder infolge einer Beschichtung halogenorganische Verbindungen oder Schwermetalle enthalten können, und zu denen insbesondere solche Holzabfälle aus Bau- und Abbruchabfällen gehören (Artikel 3 Nummer 31 Buchstabe b der Richtlinie 2010/75/EU).
+- – mehr als 40 % der freigesetzten Wärme wird mit gefährlichen Abfällen erzeugt;
+- – es werden gemischte Siedlungsabfälle verbrannt.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40237928","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
+<!-- {"label":"Anl. 5","id":"NOR40272501","since":"2025-11-06","amended_by":"BGBl. II Nr. 236/2025"} -->
 
 **Anlage E**
-**Ermittlung der Toxizitätsäquivalente von Dioxinen und Furanen**
+**Ermittlung der Toxizitätsäquivalente von Polychlorierten Dibenzo-p-dioxinen und -furanen**
 In die Ermittlung der Dioxin- und Furan-Toxizitätsäquivalente (TE) sind die nachstehend genannten Einzelverbindungen mit ihren Toxizitätsäquivalent – Faktoren (TEF) einzubeziehen. Das Toxizitätsäquivalent einer Einzelverbindung ergibt sich durch Multiplikation der Massenkonzentration der Einzelverbindung mit ihrem TEF.
 | Einzelverbindung | TEF |
 | 2,3,7,8 – | Tetrachlordibenzodioxin (TCDD) | 1 |

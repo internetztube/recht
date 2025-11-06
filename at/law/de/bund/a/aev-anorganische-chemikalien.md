@@ -82,15 +82,16 @@ Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Barium (Nr. 8), Blei (Nr. 9)
 (4) Probenahme und Analyse für einen Parameter der Anhänge A bis C sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40265793","since":"2024-10-15","amended_by":"BGBl. II Nr. 276/2024"} -->
+<!-- {"label":"§ 5","id":"NOR40272504","since":"2025-11-06","amended_by":"BGBl. II Nr. 236/2025"} -->
 
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 1 bis 3 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anhänge A bis C (für einen sonstigen Parameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung des Anhangs A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
 (3) § 2, § 4 Abs. 4, Anhang A Pkt. 2.2, Pkt. 39, Anhang A Fußnoten b) und Fußnote b) Z 1 und Z 2, Fußnote h), Anhang B Pkt. 2.2, Pkt. 39, Anhang B Fußnoten b) und d), Anhang C Pkt. 2.2, Pkt. 39, Anhang C Fußnote b) und e) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anhang D außer Kraft.
 (4) § 1 Abs. 5, 7 und 9, § 2, § 4 Abs. 2 Z 4 sowie die Anhänge B und C in der Fassung der Verordnung BGBl. II Nr. 276/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(5) Anhang A Fußnote b Z 1 in der Fassung der Verordnung BGBl. II Nr. 236/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40214711","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"Anl. 1","id":"NOR40272505","since":"2025-11-06","amended_by":"BGBl. II Nr. 236/2025"} -->
 
 **Anhang A**
 **Emissionsbegrenzungen gemäß § 1 Abs. 1**
@@ -176,8 +177,8 @@ Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Barium (Nr. 8), Blei (Nr. 9)
 | 39. | Kohlenwasserstoff-Index | 5,0 mg/l | 10 mg/l |
 - a) Eine Einleitung gemäß § 1 Abs. 1 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
 - b) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen. Es gelten folgende Emissionsbegrenzungen:
-  - 1. Enthält das Abwasser Chlorid oder Sulfat, so darf in Abhängigkeit vom Chlorid- oder Sulfatgehalt die Fischeitoxizität GF,Ei nachstehende Werte nicht überschreiten:
-| Chlorid- oderSulfatgehalt des Abwassers (in Gramm proLiter) | Fischeitoxizität GF,Ei gemäß Methode in Anlage A Abschnitt II der MVW |
+  - 1. Enthält das Abwasser Chlorid oder Sulfat, so darf in Abhängigkeit von der Summe des Chlorid- und Sulfatgehaltes die Fischeitoxizität GF,Ei nachstehende Werte nicht überschreiten:
+| Summe des Chlorid- und Sulfatgehaltes des Abwassers (in Gramm pro Liter) | Fischeitoxizität GF,Ei gemäß Methode in Anlage A Abschnitt II der MVW |
 | größer als | nicht größer als |
 | 8 | 2 |
 | 8 | 16 | 3 |
