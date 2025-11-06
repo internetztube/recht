@@ -42,7 +42,7 @@ language_status: "official"
   - j) Fischverarbeitungsindustrie;
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40262655","since":"2024-06-19","amended_by":"BGBl. II Nr. 159/2024"} -->
+<!-- {"label":"§ 3","id":"NOR40272489","since":"2025-11-06","amended_by":"BGBl. II Nr. 236/2025"} -->
 
 **Begriffsbestimmungen**
 § 3. Im Sinne dieser Verordnung ist:
@@ -52,7 +52,7 @@ language_status: "official"
 - 4. ein Berichtsjahr: ein Kalenderjahr, auf das sich die gemeldeten Emissionsdaten beziehen;
 - 5. ein Berichtszyklus: jeweils sechs aufeinander folgende Berichtsjahre ab den Jahren 2009, 2015, 2021 und 2027;
 - 6. ein Messjahr: ein Kalenderjahr, in dem die registerpflichtige Person Emissionsdaten der prioritären Stoffe durch Einzelmessungen ermitteln muss.
-- 7. ein BVT-Beobachtungsparameter: ein (Ab)Wasserinhaltsstoff oder eine (Ab)Wassereigenschaft, für den bzw. die in einer Abwasseremissionsverordnung kein Grenzwert aber eine bestimmte Mindestmesshäufigkeit genannt ist.
+- 7. ein BVT-Beobachtungsparameter: ein (Ab)Wasserinhaltsstoff oder eine (Ab)Wassereigenschaft, für den bzw. die in einer Abwasseremissionsverordnung für IE-Richtlinien-Anlagen kein Grenzwert aber eine bestimmte Mindestmesshäufigkeit genannt ist.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40262656","since":"2024-06-19","amended_by":"BGBl. II Nr. 159/2024"} -->
@@ -110,7 +110,7 @@ zu messen.
 § 7. Für registerpflichtige Personen, die in den Jahren 2015 oder 2016 Jahresfrachten prioritärer Stoffe nach der EmRegV-OW durch Einzelmessungen ermittelt und ins EMREG-OW gemeldet haben, sind bis zum Berichtsjahr 2022 die Frachten jener Stoffe zu berechnen und zu melden, die zuletzt als Stoffe der Kategorie B nach der EmRegV-OW zu messen waren.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40262659","since":"2024-06-19","amended_by":"BGBl. II Nr. 159/2024"} -->
+<!-- {"label":"§ 8","id":"NOR40272490","since":"2025-11-06","amended_by":"BGBl. II Nr. 236/2025"} -->
 
 **Inkrafttreten; Außerkrafttreten**
 § 8. (1) Diese Verordnung tritt mit 1. Jänner 2018 in Kraft. Gleichzeitig tritt die EmRegV-OW, BGBl. II Nr. 29/2009, außer Kraft.
@@ -119,6 +119,7 @@ zu messen.
 (4) Anlage C in der Fassung der Verordnung BGBl. II Nr. 389/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (5) Anlage C in der Fassung der Verordnung BGBl. II Nr. 205/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (6) § 1 Z 3, § 3 Z 7, § 4 Abs. 1, § 5 Abs. 1, § 5 Abs. 4a, Abs. 5a, Abs. 8 und § 6 Abs. 5a in der Fassung der Verordnung BGBl. II Nr. 159/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(7) § 3 Z 7 in der Fassung der Verordnung BGBl. II Nr. 236/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40196196","since":"2018-01-01"} -->
