@@ -13,7 +13,7 @@ language_status: "official"
 # Abwasseremissionsverordnung Getränke
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40262646","since":"2024-06-19"} -->
+<!-- {"label":"§ 1","id":"NOR40272487","since":"2025-11-06","amended_by":"BGBl. II Nr. 236/2025"} -->
 
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben oder Anlagen mit den Tätigkeiten:
 - 1. Herstellen von Malz aus Getreide für Brauereien oder Brennereien;
@@ -74,7 +74,7 @@ sodass nicht mehr als 0,5 m³ Abwasser pro 100 Liter Erzeugnis (Tätigkeiten gem
   - d) durchschnittliche Konzentrations- und Frachtwerte von an der Messstelle jeweils relevanten Schadstoffen/Parametern und deren Schwankungsbreite wie zB Chemischer Sauerstoffbedarf (CSB) oder Gesamter organisch gebundener Kohlenstoff (TOC), Stickstoff-Komponenten, Phosphor, Chlorid;
   - e) Informationen über die zur Erfassung der vorgenannten Informationen implementierte Überwachungsstrategie.
 Es können andere Techniken eingesetzt werden, die ein mindestens gleichwertiges Umweltschutzniveau gewährleisten.
-(5) Sofern im Einzelfall nicht aufgrund der Zusammensetzung aller eingesetzten (ab)wasserrelevanten Roh-, Arbeits- und Hilfsstoffe und der (Ab)Wasser verursachenden Herstellungs-, Verarbeitungs-, Verwertungs- oder sonstigen Prozesse ausgeschlossen werden kann, dass der jeweilige Parameter entstehen oder im (Ab)Wasser auftreten kann, ist die Messung folgender Parameter als BVT-Beobachtungsparameter (§ 3 Z 7 Emissionsregisterverordnung 2017 – EmRegV-OW 2017, in der Fassung der Verordnung BGBl. II Nr. 389/2021) mit der genannten Mindesthäufigkeit gemäß § 33 Abs. 3 WRG 1959 vorzuschreiben:
+(5) Sofern im Einzelfall nicht aufgrund der Zusammensetzung aller eingesetzten (ab)wasserrelevanten Roh-, Arbeits- und Hilfsstoffe und der (Ab)Wasser verursachenden Herstellungs-, Verarbeitungs-, Verwertungs- oder sonstigen Prozesse ausgeschlossen werden kann, dass der jeweilige Parameter entstehen oder im (Ab)Wasser auftreten kann, ist die Messung folgender Parameter als BVT-Beobachtungsparameter (§ 3 Z 7 Emissionsregisterverordnung 2017 – EmRegV-OW 2017, in der Fassung der Verordnung BGBl. II Nr. 389/2021) für IE-Richtlinien-Anlagen mit der genannten Mindesthäufigkeit gemäß § 33 Abs. 3 WRG 1959 vorzuschreiben:
 monatliche Messung des Parameters Chlorid.
 
 ## § 2
@@ -108,7 +108,7 @@ Wenn der Nachweis erbracht wird, dass die Emissionswerte eine ausreichende Stabi
 (5) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40262650","since":"2024-06-19"} -->
+<!-- {"label":"§ 5","id":"NOR40272488","since":"2025-11-06","amended_by":"BGBl. II Nr. 236/2025"} -->
 
 § 5. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig treten die Verordnung über die Begrenzung von Abwasseremissionen aus Brauereien und Mälzereien, BGBl. Nr. 1074/1994, die Verordnung über die Begrenzung von Abwasseremissionen aus der Herstellung von Alkohol für Trinkzwecke und von alkoholischen Getränken, BGBl. Nr. 1076/1994 und die Verordnung über die Begrenzung von Abwasseremissionen aus der Herstellung von Erfrischungsgetränken und der Getränkeabfüllung, BGBl. Nr. 1077/1994, außer Kraft.
 (2) Für bei Inkrafttreten der Verordnung BGBl. II Nr. 159/2024 rechtmäßig bestehende Einleitungen gemäß § 1 Abs. 1 gilt im Sinne des § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 Folgendes:
@@ -116,6 +116,7 @@ Wenn der Nachweis erbracht wird, dass die Emissionswerte eine ausreichende Stabi
 - 2. Für Einleitungen aller anderen Anlagen gilt:
   - a) Wenn für die Einleitung noch nie eine erstmalige generelle Anpassungspflicht gemäß § 33c WRG 1959 ausgelöst wurde, hat die Einleitung innerhalb von fünf Jahren nach Inkrafttreten der Verordnung den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen;
   - b) Wenn für die Einleitung bereits einmal eine generelle Anpassungspflicht gemäß § 33c WRG 1959 ausgelöst wurde, besteht keine Anpassungspflicht.
+(3) § 1 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 236/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40262651","since":"2024-06-19"} -->
