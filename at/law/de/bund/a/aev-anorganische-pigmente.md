@@ -74,14 +74,15 @@ Barium (Nr. 5), Blei (Nr. 6), Cadmium (Nr. 7), Chrom – Gesamt (Nr. 8), Chrom �
 (4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40214725","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40272502","since":"2025-11-06","amended_by":"BGBl. II Nr. 236/2025"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
 (3) § 4 Abs. 4, Anlage A Pkt. 2, Anlage A Fußnoten a), b) und k) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
+(4) Anlage A Fußnote b in der Fassung der Verordnung BGBl. II Nr. 236/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40214726","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"Anl. 1","id":"NOR40272503","since":"2025-11-06","amended_by":"BGBl. II Nr. 236/2025"} -->
 
 **Anlage A**
 **Emissionsbegrenzungen gemäß § 1**
@@ -163,8 +164,8 @@ Barium (Nr. 5), Blei (Nr. 6), Cadmium (Nr. 7), Chrom – Gesamt (Nr. 8), Chrom �
 | Ethylbenzol BTXE |
 | f), n) |
 - a) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
-- b) Enthält das Abwasser Chlorid und/oder Sulfat, so darf in Abhängigkeit vom Chlorid- und/oder Sulfatgehalt die Fischeitoxizität GF,Ei nachstehende Werte nicht überschreiten:
-| Chlorid- und Sulfatgehalt des Abwassers (in Gramm pro Liter) | Fischeitoxizität GF,Ei gemäß Methode in Anlage A Abschnitt II der MVW) |
+- b) Enthält das Abwasser Chlorid und/oder Sulfat, so darf in Abhängigkeit von der Summe des Chlorid- und Sulfatgehaltes die Fischeitoxizität GF,Ei nachstehende Werte nicht überschreiten:
+| Summe des Chlorid- und Sulfatgehaltes des Abwassers (in Gramm pro Liter) | Fischeitoxizität GF,Ei gemäß Methode in Anlage A Abschnitt II der MVW) |
 | größer als | nicht größer als |
 | 8 | 2 |
 | 8 | 16 | 3 |
