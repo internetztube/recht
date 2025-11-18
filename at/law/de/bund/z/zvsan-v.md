@@ -175,10 +175,11 @@ language_status: "official"
 (4) Soweit in dieser Verordnung auf Bestimmungen der Verordnung (EU) Nr. 909/2014 verwiesen wird, ist die Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und -abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1, in ihrer Stammfassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40181935","since":"2016-07-01"} -->
+<!-- {"label":"§ 15","id":"NOR40272636","since":"2025-11-18","amended_by":"BGBl. II Nr. 242/2025"} -->
 
 **Inkrafttreten**
-§ 15. Diese Verordnung tritt mit 1. Juli 2016 in Kraft und ist auf Zentralverwahrer anzuwenden, die nach der Verordnung (EU) Nr. 909/2014 zugelassen worden sind.
+§ 15. (1) Diese Verordnung tritt mit 1. Juli 2016 in Kraft und ist auf Zentralverwahrer anzuwenden, die nach der Verordnung (EU) Nr. 909/2014 zugelassen worden sind.
+(2) § 1 Abs. 1, §§ 2, 3, 9, 13 und 14 in der Fassung der Verordnung BGBl. II Nr. 242/2025 treten mit 1. Jänner 2026 in Kraft. §§ 4 bis 8, §§ 10 bis 12 sowie die Anlage 1 und die Anlage 2 mit Ablauf des 31. Dezember 2025 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40181936","since":"2016-07-01"} -->
