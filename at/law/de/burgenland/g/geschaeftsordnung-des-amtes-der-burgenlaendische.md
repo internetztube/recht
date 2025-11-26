@@ -150,9 +150,10 @@ Für die Aktenführung und den Kanzleidienst gilt die vom Landesamtsdirektor zu 
 Die in dieser Verordnung verwendeten geschlechtsspezifischen Begriffe und Bezeichnungen schließen alle Geschlechter gleichermaßen ein.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40025821","since":"2023-10-01"} -->
+<!-- {"label":"§ 14","id":"LBG40028776","since":"2025-11-26","amended_by":"LGBl. Nr. 89/2025"} -->
 
 **§ 14**
 **Inkrafttreten, Außerkrafttreten**
 (1) Diese Verordnung tritt mit 1. Oktober 2023 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Landeshauptmannes von Burgenland vom 13. April 2016, mit der die Geschäftsordnung des Amtes der Burgenländischen Landesregierung erlassen wird (GeOA), LGBl. Nr. 36/2016, in der Fassung der Verordnung LGBl. Nr. 67/2019, außer Kraft.
+(3) § 4a Abs. 3 und 5, § 5 Abs. 2, § 10 Abs. 4 und § 13a in der Fassung der Verordnung LGBl. Nr. 89/2025 treten mit 1. Jänner 2026 in Kraft.
