@@ -271,7 +271,8 @@ language_status: "official"
 - 109. 9974 Prägraten am Großvenediger
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40264875","since":"2024-08-31"} -->
+<!-- {"label":"§ 3","id":"NOR40272871","since":"2025-11-26","amended_by":"BGBl. II Nr. 245/2025"} -->
 
 **Inkrafttreten**
 § 3. Diese Verordnung tritt nach Ablauf einer Woche nach dem auf die Kundmachung folgenden Tag in Kraft.
+(2) § 1 und § 2 jeweils samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 245/2025 treten mit 1. Dezember 2025 in Kraft.
