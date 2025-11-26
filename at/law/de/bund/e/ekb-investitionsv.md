@@ -100,9 +100,10 @@ zu erstellen.
 § 5. Bei Wirtschaftsgütern, für die der Absetzbetrag geltend gemacht wird, ist dieser im Anlageverzeichnis bzw. in der Anlagekartei auszuweisen. Die Verzeichnisse sind der Abgabenbehörde auf Verlangen vorzulegen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40253685","since":"2023-06-27"} -->
+<!-- {"label":"§ 6","id":"NOR40272868","since":"2025-11-26","amended_by":"BGBl. II Nr. 244/2025"} -->
 
 **Inkrafttreten und Schlussbestimmung**
-§ 6. Diese Verordnung ist anzuwenden auf
+§ 6. (1) Diese Verordnung ist anzuwenden auf
 - 1. Investitionen, für die (Teil-)Anschaffungs- oder (Teil-)Herstellungskosten nach dem 31. Dezember 2021 anfallen;
 - 2. Investitionsvorhaben, die nach dem 31. Dezember 2021 begonnen werden.
+(2) Der Titel, § 1, § 2 Abs. 1, 2 und 4 und § 4 Abs. 2 Z 4, jeweils in der Fassung der Verordnung BGBl. II Nr. 244/2025, treten mit 1. Juli 2025 in Kraft und sind ab dem Erhebungszeitraum 3 oder ab dem Kalenderjahr 2025 – für 2025 in Bezug auf das zweite bis vierte Quartal – anwendbar.
