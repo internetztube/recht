@@ -25,7 +25,7 @@ Die Geschäftseinteilung des Amtes der Burgenländischen Landesregierung wird in
 Die in dieser Verordnung verwendeten geschlechtsspezifischen Begriffe und Bezeichnungen schließen jeweils die männliche und weibliche Form gleichermaßen ein.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40026871","since":"2024-09-04","amended_by":"LGBl. Nr. 54/2024"} -->
+<!-- {"label":"§ 3","id":"LBG40028777","since":"2025-11-26","amended_by":"LGBl. Nr. 90/2025"} -->
 
 **§ 3**
 (1) Die Verordnung in der Fassung LGBl. Nr. 35/2016 tritt mit 1. Juli 2016 in Kraft.
@@ -42,6 +42,7 @@ Die in dieser Verordnung verwendeten geschlechtsspezifischen Begriffe und Bezeic
 (12) Die Anlage in der Fassung der Verordnung LGBl. Nr. 4/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (13) Die Anlage in der Fassung der Verordnung LGBl. Nr. 46/2024 tritt mit 1. September 2024 in Kraft.
 (14) Die Anlage in der Fassung der Verordnung LGBl. Nr. 54/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(15) Die Anlage in der Fassung der Verordnung LGBl. Nr. 90/2025 tritt mit 1. Jänner 2026 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40026872","since":"2024-09-04","amended_by":"LGBl. Nr. 54/2024"} -->
