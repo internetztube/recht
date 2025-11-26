@@ -267,7 +267,7 @@ Die Landesregierung übt die Diensthoheit des Landes über die Bediensteten des 
 Die Abwicklung von Sitzungsangelegenheiten sowie sonstige Beurkundungs- und Unterschriftserfordernisse können nach Maßgabe der vorhandenen technischen Möglichkeiten im Rahmen der gesetzlichen Vorschriften in elektronischer Form erfolgen. In diesem Fall kann an die Stelle der Unterschrift ein Verfahren zum Nachweis der Identität des Genehmigenden und der Authentizität der Erledigung treten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40028580","since":"2025-09-27","amended_by":"LGBl. Nr. 70/2025"} -->
+<!-- {"label":"§ 24","id":"LBG40028772","since":"2025-11-26","amended_by":"LGBl. Nr. 88/2025"} -->
 
 **8. Abschnitt**
 **Schlussbestimmungen**
@@ -276,3 +276,4 @@ Die Abwicklung von Sitzungsangelegenheiten sowie sonstige Beurkundungs- und Unte
 (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung, mit der die Geschäftsordnung der Burgenländischen Landesregierung erlassen wird (GeOL), LGBl. Nr. 35/2015, in der Fassung der Verordnung LGBl. Nr. 83/2023, außer Kraft.
 (3) Das Inhaltsverzeichnis und § 17 in der Fassung der Verordnung LGBl. Nr. 70/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(4) § 2 Abs. 3 in der Fassung der Verordnung LGBl. Nr. 88/2025 tritt mit 1. Jänner 2026 in Kraft.
