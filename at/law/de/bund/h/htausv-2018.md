@@ -128,8 +128,9 @@ sowie gemäß Art. 8 der Delegierten Verordnung (EU) 2017/583 erfüllt sind und 
 - 5. Delegierte Verordnung (EU) 2017/583 zur Ergänzung der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente durch technische Regulierungsstandards zu den Transparenzanforderungen für Handelsplätze und Wertpapierfirmen in Bezug auf Anleihen, strukturierte Finanzprodukte, Emissionszertifikate und Derivate, ABl. Nr. L 87 vom 31.03.2017 S. 229, in der Fassung der Berichtigung ABl. Nr. L 276 vom 26.10.2017 S. 78.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40210128","since":"2018-12-18","amended_by":"BGBl. II Nr. 332/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40272898","since":"2025-11-28","amended_by":"BGBl. II Nr. 254/2025"} -->
 
 **Inkrafttreten**
 § 8. (1) Diese Verordnung tritt mit 3. Jänner 2018 in Kraft.
 (2) § 5 Abs. 6 und § 7 Z 1 bis 3 und 5 in der Fassung der Verordnung BGBl. II Nr. 332/2018 treten mit 1. Jänner 2019 in Kraft.
+(3) § 2 Abs. 1, § 3 und § 7 in der Fassung der Verordnung BGBl. II Nr. 254/2025 treten mit 1. Dezember 2025 in Kraft. Die §§ 5 und 6 in der Fassung der Verordnung BGBl. II Nr. 332/2018 treten mit Ablauf des 30. November 2025 außer Kraft.
