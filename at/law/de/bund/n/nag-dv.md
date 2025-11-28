@@ -463,7 +463,7 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 (11) Für die Ausfertigung von Dokumenten, die auf Sicherheitspapier nach dem Muster der Anlage H ausgestellt werden, können bis zum Ablauf des 1. August 2021 auch von der Österreichischen Staatsdruckerei hergestellte Vordrucke auf Sicherheitspapier nach dem Muster der Anlage H in der Fassung vor der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 66/2021, verwendet werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40260375","since":"2024-02-16","amended_by":"BGBl. II Nr. 55/2024"} -->
+<!-- {"label":"§ 13","id":"NOR40272979","since":"2025-11-28","amended_by":"BGBl. II Nr. 262/2025"} -->
 
 **Inkrafttreten**
 § 13. (1) Diese Verordnung tritt am 1. Jänner 2006 in Kraft.
@@ -483,6 +483,7 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 (15) Die Promulgationsklausel, die §§ 6 Abs. 1, 7, 8 Z 7 lit. c, 9, die Überschriften zu Abschnitt 4a. und § 10a sowie die Anlage I in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 327/2022, treten mit Ablauf des Tages der Kundmachung, frühestens jedoch mit 1. Oktober 2022, in Kraft. Die §§ 9a Z 1 lit. a und 10c Abs. 1 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 327/2022, treten mit Ablauf des Tages der Kundmachung in Kraft.
 (16) Die Promulgationsklausel und § 10c Abs. 1 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 212/2023, treten mit Ablauf des Tages der Kundmachung in Kraft.
 (17) § 10c Abs. 1 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 55/2024, tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(18) § 2 Abs. 2 und 4 sowie § 8 Z 4, 6, 7, 9, 11 und 12 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 262/2025, treten mit Ablauf des Tages der Kundmachung, frühestens jedoch mit 1. Dezember 2025 in Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40221007","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
