@@ -26,17 +26,18 @@ language_status: "official"
 Mit dem Inkrafttreten dieser Verordnung treten die bisher erlassenen Beschlüsse der Landesregierung über die Erklärung, Übernahme oder Umlegung von Landesstraßen außer Kraft.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40019746","since":"2018-01-13","amended_by":"LGBl. Nr. 2/2018"} -->
+<!-- {"label":"§ 3","id":"LBG40028783","since":"2025-11-28","amended_by":"LGBl. Nr. 92/2025"} -->
 
 **§ 3**
-Die Anlagen 1 und 2 in der Fassung der Verordnung LGBl. Nr. 2/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(1) Die Anlagen 1 und 2 in der Fassung der Verordnung LGBl. Nr. 2/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(2) Die Anlagen 1 und 2 in der Fassung der Verordnung LGBl. Nr. 92/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40019744","since":"2018-01-13","amended_by":"LGBl. Nr. 2/2018"} -->
+<!-- {"label":"Anl. 1","id":"LBG40028784","since":"2025-11-28","amended_by":"LGBl. Nr. 92/2025"} -->
 
 **ANLAGE 1**
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"LBG40019745","since":"2018-01-13","amended_by":"LGBl. Nr. 2/2018"} -->
+<!-- {"label":"Anl. 2","id":"LBG40028785","since":"2025-11-28","amended_by":"LGBl. Nr. 92/2025"} -->
 
 **ANLAGE 2**
