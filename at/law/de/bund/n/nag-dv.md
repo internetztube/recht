@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Aufenthaltstitel (§ 8 Abs. 1 NAG) werden als Karte nach Maßgabe der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr. L 157 vom 15.06.2002 S. 1 in der Fassung der Änderung durch die Verordnung (EU) 2017/1954, ABl. Nr. L 286 vom 1.11.2017 S. 9, erteilt und sind nach dem Muster der Anlage A auszustellen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40207199","since":"2018-09-01","amended_by":"BGBl. II Nr. 229/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40272977","since":"2025-12-01","amended_by":"BGBl. II Nr. 262/2025"} -->
 
 **Aufenthaltstitel**
 § 2. (1) Ein Aufenthaltstitel zur Niederlassung kann erteilt werden als:
@@ -47,9 +47,10 @@ language_status: "official"
 - 8. „Student“ (§ 64 NAG);
 - 9. „Sozialdienstleistender“ (§ 66 NAG);
 - 10. „Freiwillige“ (§ 67 NAG);
-- 11. „Familiengemeinschaft“ (§ 69 NAG).
+- 11. „Grenzgänger“ (§ 68 NAG);
+- 12. „Familiengemeinschaft“ (§ 69 NAG).
 (3) Der Bezeichnung der Aufenthaltstitel sind gegebenenfalls der jeweilige Aufenthaltszweck (Abs. 2) und eine diesem entsprechende Information über den Zugang zum Arbeitsmarkt beizufügen.
-(4) Der Bezeichnung der Aufenthaltsbewilligung „Familiengemeinschaft“ ist an Stelle der Information über den Zugang zum Arbeitsmarkt ein Hinweis auf den Aufenthaltszweck der Aufenthaltsbewilligung des Drittstaatsangehörigen, von der die Aufenthaltsbewilligung „Familiengemeinschaft“ abgeleitet wird (§ 69 NAG), beizufügen.
+(4) Der Bezeichnung der Aufenthaltsbewilligung „Familiengemeinschaft“ ist auch ein Hinweis auf den Aufenthaltszweck der Aufenthaltsbewilligung des Drittstaatsangehörigen, von der die Aufenthaltsbewilligung „Familiengemeinschaft“ abgeleitet wird (§ 69 NAG), beizufügen.
 (5) Der Bezeichnung der Niederlassungsbewilligung „Forscher“, die an Teilnehmer eines Unions- oder multilateralen Programms mit Mobilitätsmaßnahmen ausgestellt werden oder für die eine Vereinbarung zwischen zwei oder mehreren Hochschuleinrichtungen gilt, ist ein Hinweis auf das betreffende Programm oder die Vereinbarung beizufügen.
 (6) Der Bezeichnung der Aufenthaltsbewilligung „Student“, die an Teilnehmer eines Unions- oder multilateralen Programms mit Mobilitätsmaßnahmen ausgestellt werden oder für die eine Vereinbarung zwischen zwei oder mehreren Hochschuleinrichtungen gilt, ist ein Hinweis auf das betreffende Programm oder die Vereinbarung beizufügen.
 
@@ -126,7 +127,7 @@ language_status: "official"
 (4) Im Fall eines Verlängerungsantrages auf Ausstellung eines weiteren Aufenthaltstitels „Daueraufenthalt – EU“ entfällt das Erfordernis der Vorlage der Urkunden und Nachweise gemäß Abs. 1 Z 3 bis 6.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40246948","since":"2022-10-01","amended_by":"BGBl. II Nr. 327/2022"} -->
+<!-- {"label":"§ 8","id":"NOR40272978","since":"2025-12-01","amended_by":"BGBl. II Nr. 262/2025"} -->
 
 **Weitere Urkunden und Nachweise für Aufenthaltsbewilligungen**
 § 8. Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung einer Aufenthaltsbewilligung folgende weitere Urkunden und Nachweise anzuschließen:
@@ -147,14 +148,14 @@ language_status: "official"
   - f) gegebenenfalls Nachweis über die Zulassung zu einem in Österreich reglementierten Beruf;
   - g) Firmenbuchauszug, der darlegt, dass der Arbeitgeber oder die aufnehmende Niederlassung eine echte Geschäftstätigkeit ausübt und sich nicht in Insolvenz befindet;
 - 3. für eine Aufenthaltsbewilligung „Betriebsentsandter“: Sicherungsbescheinigung oder Beschäftigungsbewilligung als Betriebsentsandter oder Nachweis, dass ein Fall des § 18 Abs. 3 Z 2 oder 3, Abs. 3a oder Abs. 12 AuslBG vorliegt;
-- 4. für eine Aufenthaltsbewilligung„Selbständiger“: schriftlicher Werkvertrag über die Leistung einer bestimmten selbständigen Tätigkeit, die länger als sechs Monate bestehen wird;
+- 4. für eine Aufenthaltsbewilligung „Selbständiger“: schriftlicher Werkvertrag über die Leistung einer bestimmten selbständigen Tätigkeit, die länger als sechs Monate bestehen wird;
 - 5. für eine Aufenthaltsbewilligung „Forscher-Mobilität“:
   - a) gültiger Aufenthaltstitel „Forscher“ eines anderen Mitgliedstaats;
   - b) die mit der Forschungseinrichtung (§ 71 Abs. 1 NAG) abgeschlossene Aufnahmevereinbarung (§ 43d NAG);
-- 6. für eine Aufenthaltsbewilligung„Sonderfälle unselbständiger Erwerbstätigkeit“:
+- 6. für eine Aufenthaltsbewilligung „Sonderfälle unselbständiger Erwerbstätigkeit“:
   - a) der dieser Tätigkeit zugrunde liegende Dienstvertrag;
   - b) erforderlichenfalls die Anzeigebestätigung des Arbeitsmarktservice nach dem Ausländerbeschäftigungsgesetz;
-- 7. für eine Aufenthaltsbewilligung„Schüler“:
+- 7. für eine Aufenthaltsbewilligung „Schüler“:
   - a) schriftliche Bestätigung der Schule oder der nichtschulischen Bildungseinrichtung über die Aufnahme des Schülers, sofern der Schüler nicht eine Pflichtschule besucht oder besuchen wird;
   - b) bei minderjährigen Schülern ein Nachweis über die Pflege und Erziehung des Schülers durch eine volljährige, in Österreich wohnhafte natürliche Person;
   - c) im Fall eines Verlängerungsantrages ein schriftlicher Nachweis der Schule oder der nichtschulischen Bildungseinrichtung über den Schulerfolg im vorangegangenen Unterrichtsjahr und in den Fällen des § 63 Abs. 1 Z 5 NAG darüber hinaus über die Aufnahme als ordentlicher Schüler;
@@ -164,15 +165,17 @@ language_status: "official"
   - c) im Fall eines erstmaligen Antrages nach § 64 Abs. 1 Z 7 NAG ein schriftlicher Nachweis über den erfolgreichen Abschluss eines Studiums gemäß § 64 Abs. 1 Z 2 NAG, einen Nachweis über die Aufnahme zu einer gesetzlich verpflichtenden fachlichen Ausbildung sowie im Fall eines Verlängerungsantrages einen Nachweis über einen angemessenen Ausbildungsfortschritt nach Maßgabe der der jeweiligen Ausbildung zugrundeliegenden gesetzlichen Vorschrift;
   - d) im Fall eines Verlängerungsantrages nach § 64 Abs. 4 NAG ein schriftlicher Nachweis über den erfolgreichen Abschluss eines Studiums oder einer Ausbildung gemäß § 64 Abs. 1 Z 2, 3, 5 oder 7 NAG;
   - e) gegebenenfalls Nachweis über die Teilnahme an einem Unions- oder multilateralen Programm mit Mobilitätsmaßnahmen oder das Vorliegen einer Vereinbarung zwischen zwei oder mehreren Hochschuleinrichtungen;
-- 9. für eine Aufenthaltsbewilligung„Sozialdienstleistender“:
+- 9. für eine Aufenthaltsbewilligung „Sozialdienstleistender“:
   - a) schriftliche Erklärung der Organisation über ihre Überparteilichkeit und Gemeinnützigkeit;
   - b) schriftliche Erklärung des Antragstellers, dass der zu erbringende Dienst nicht dem AuslBG unterliegt und bei einer überparteilichen und gemeinnützigen Organisation erbracht wird, die selbst keine Erwerbszwecke verfolgt;
   - c) Beschreibung der vom Antragsteller zu erbringenden Tätigkeit;
-  - d) Haftungserklärung der Organisation.
+  - d) Haftungserklärung der Organisation;
 - 10. für eine Aufenthaltsbewilligung „Freiwillige“:
   - a) die Vereinbarung über die Ableistung des Freiwilligendienstes mit der aufnehmenden Organisation;
   - b) gegebenenfalls Haftungserklärung der Organisation;
-- 11. Für eine Aufenthaltsbewilligung „Familiengemeinschaft“:
+- 11. für eine Aufenthaltsbewilligung „Grenzgänger“:
+  - a) Arbeitgebererklärung nach dem Ausländerbeschäftigungsgesetz;
+- 12. für eine Aufenthaltsbewilligung „Familiengemeinschaft“:
   - a) gegebenenfalls der Nachweis, dass sich der Antragsteller als Familienangehöriger des Inhabers der Aufenthaltsbewilligung „Forscher-Mobilität“ bereits im anderen Mitgliedstaat aufgehalten hat.
 
 ## § 9
