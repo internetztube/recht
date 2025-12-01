@@ -128,7 +128,7 @@ Kontrolle liegt bei einem Aktienanteil von 50 vH zuzüglich einer Aktie oder ein
 § 4a. Nominees und Nominee-Direktoren müssen angemessene, präzise und aktuelle Informationen über die Identität ihres Nominators und der wirtschaftlichen Eigentümer des Nominators erheben und diese sowie ihren Status dem Rechtsträger gegenüber offenzulegen sowie den Verpflichteten (§ 9 Abs. 1), wenn diese Sorgfaltspflichten gegenüber Kunden anwenden, und den in § 12 Abs. 1 genannten Behörden nach Aufforderung offenlegen. § 3 Abs. 1 bis 3 sind sinngemäß anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40266486","since":"2025-10-01","amended_by":"BGBl. I Nr. 151/2024"} -->
+<!-- {"label":"§ 5","id":"NOR40266487","since":"2025-12-01","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **Meldung der Daten durch die Rechtsträger**
 § 5. (1) Die Rechtsträger haben die folgenden Daten über ihre wirtschaftlichen Eigentümer und Nominee-Vereinbarungen (Treuhandschaftsverhältnisse) an die Bundesanstalt Statistik Österreich als Auftragsverarbeiterin der Registerbehörde zu melden:
@@ -164,6 +164,10 @@ Wenn ein Nominee, Nominee-Direktor oder Nominator verstorben ist, ist dies anzug
   - c) Bei Nominees, Nominee-Direktoren und Nominatoren, die Rechtsträger sind:
     - aa) sofern es sich bei dem Rechtsträger um einen Rechtsträger gemäß § 1 handelt, die Stammzahl;
     - bb) sofern es sich bei dem Rechtsträger um einen mit § 1 vergleichbaren Rechtsträger mit Sitz in einem anderen Mitgliedstaat oder einem Drittland handelt, den Namen und den Sitz des Rechtsträgers, die Rechtsform, die der Stammzahl und dem Stammregister entsprechenden Identifikatoren.
+- 3c. wenn eine Funktion (§ 2 Z 2 oder 3) bei einem Rechtsträger oder einem obersten Rechtsträger von einem Rechtsträger oder einem mit § 1 vergleichbaren Rechtsträger mit Sitz in einem anderen Mitgliedstaat oder einem Drittland wahrgenommen wird oder von einer Privatstiftung eine Substiftung errichtet wird, die folgenden Angaben:
+    - aa) sofern es sich bei dem Rechtsträger um einen Rechtsträger gemäß § 1 handelt oder bei einer Substiftung mit Sitz im Inland, die Stammzahl;
+    - bb) sofern es sich bei dem Rechtsträger oder bei der Substiftung um einen mit § 1 vergleichbaren Rechtsträger mit Sitz in einem anderen Mitgliedstaat oder einem Drittland handelt, den Namen und den Sitz des Rechtsträgers, die Rechtsform, die der Stammzahl und dem Stammregister entsprechenden Identifikatoren.
+Sofern es sich bei den Rechtsträgern, die eine Funktion (§ 2 Z 2 oder 3) bei einem Rechtsträger oder obersten Rechtsträger wahrnehmen, um inländische Rechtsträger gemäß § 1 Abs. 2 Z 12, 15 bis 18 handelt, sind die wirtschaftlichen Eigentümer dieser Rechtsträger nicht zu melden.
 - 4. bei Meldungen durch einen berufsmäßigen Parteienvertreter (§ 9 Abs. 1 Z 6 bis 10) die Angabe,
   - a) ob die wirtschaftlichen Eigentümer durch den berufsmäßigen Parteienvertreter gemäß den Anforderungen dieses Bundesgesetzes festgestellt und überprüft wurden,
   - b) ob ein Compliance-Package (§ 5a) übermittelt wird und bejahendenfalls, ob dessen Inhalt von allen Verpflichteten oder nur auf Anfrage eingesehen werden kann (eingeschränktes Compliance-Package). Im Falle eines eingeschränkten Compliance-Packages, gegebenenfalls ob bestimmten Verpflichteten Einsicht gewährt werden soll. Bei eingeschränkten Compliance-Packages ist anzugeben, ob der berechtigte Parteienvertreter oder der Rechtsträger oder beide Freigaben erteilen können;
@@ -253,7 +257,7 @@ von den jeweils zuständigen Behörden in den Fällen gemäß Z 1 und 2 unverzü
 § 8. Der Bundesminister für Finanzen hat die Bundesanstalt Statistik Österreich und die Bundesrechenzentrum GmbH mit der Errichtung, inklusive der Herstellung der erforderlichen Anbindungen, dem Betrieb und der Weiterentwicklung des Registers zu beauftragen. Die Kooperation zwischen Bundesanstalt Statistik Österreich und der Bundesrechenzentrum GmbH hat in Abstimmung mit dem Bundesminister für Finanzen zu erfolgen. Die Leistungen der Bundesanstalt Statistik Österreich sind gemäß § 32 des Bundesstatistikgesetzes 2000 und die Leistungen der Bundesrechenzentrum GmbH sind gemäß § 5 BRZ GmbH zu erbringen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40266495","since":"2025-10-01","amended_by":"BGBl. I Nr. 151/2024"} -->
+<!-- {"label":"§ 9","id":"NOR40266496","since":"2025-12-01","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **Einsicht der Verpflichteten in das Register**
 § 9. (1) Die nachfolgend Genannten gelten als Verpflichtete im Sinne dieses Bundesgesetzes und sind nach Maßgabe des Abs. 2 zur Einsicht in das Register berechtigt:
@@ -301,6 +305,7 @@ von den jeweils zuständigen Behörden in den Fällen gemäß Z 1 und 2 unverzü
   - g) Art und Umfang des wirtschaftlichen Interesses;
   - h) soweit verfügbar, die Angabe, dass ein wirtschaftlicher Eigentümer verstorben ist;
 - 6a. die Informationen gemäß § 5 Abs. 1 Z 3b über Nominee-Vereinbarungen (Treuhandschaftsverhältnisse);
+- 6b. die Informationen gemäß § 5 Abs. 1 Z 3c über Rechtsträger, die Funktionen gemäß § 2 Z 2 oder 3 wahrnehmen, und über Substiftungen;
 - 7. den Zeitpunkt der letzten Meldung und die Angabe, ob eine Befreiung von der Meldepflicht gemäß § 6 zur Anwendung gelangt;
 - 7a. die Angabe, ob die wirtschaftlichen Eigentümer durch einen berufsmäßigen Parteienvertreter festgestellt und überprüft wurden;
 - 7b. die Angabe, ob ein gültiges Compliance-Package für den Rechtsträger eingesehen werden kann;
@@ -336,7 +341,7 @@ Bei Vorliegen einer Auskunftssperre gemäß VerG enthält der Auszug anstelle de
 - 8. für den Rechtsträger wurde im Register die Angabe eingetragen, dass eine Sanktion gemäß SanktG eingetragen wurde.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40266497","since":"2025-10-01","amended_by":"BGBl. I Nr. 151/2024"} -->
+<!-- {"label":"§ 10","id":"NOR40266498","since":"2025-12-01","amended_by":"BGBl. I Nr. 151/2024"} -->
 
 **Einsicht bei Vorliegen eines berechtigten Interesses**
 § 10. (1) Natürliche Personen und Organisationen, die gemäß Abs. 2 oder 3 ein berechtigtes Interesse nachweisen können, können im elektronischen Wege Einsicht in das Register nehmen. Die Einsicht in das Register ist durch einen mit einer Amtssignatur der Registerbehörde versehenen Auszug zu gewähren, der folgende Angaben enthält:
@@ -347,7 +352,7 @@ Bei Vorliegen einer Auskunftssperre gemäß VerG enthält der Auszug anstelle de
   - c) die Ausübung einer Funktion vermittelt wird, wenn ein Fall des § 2 Z 2 lit. a bis d, des § 2 Z 3 lit. a sublit. aa bis cc oder des § 2 Z 3 lit. b sublit. aa bis cc vorliegt oder
   - d) Kontrolle vermittelt wird, wenn ein Fall des § 2 Z 1 lit. a aufgrund des Vorliegens von Kontrolle gegeben ist, ein Fall des § 2 Z 2 lit. e, des § 2 Z 3 lit. a sublit. dd oder des § 2 Z 3 lit. b sublit. dd vorliegt,
 - 3. die Informationen gemäß § 5 Abs. 1 Z 3b über Nominee-Vereinbarungen (Treuhandschaftsverhältnisse) und
-(Anm.: Z 4 tritt mit 1.12.2025 in Kraft)
+- 4. die Informationen gemäß § 5 Abs. 1 Z 3c über Rechtsträger, die Funktionen gemäß § 2 Z 2 oder 3 wahrnehmen und über Substiftungen.
 (2) Natürliche Personen und Organisationen können bei der Registerbehörde im elektronischen Wege einen Antrag auf Abfrage eines oder mehrerer konkreter Rechtsträger stellen, wobei das Vorliegen eines berechtigten Interesses nachzuweisen ist. Ein berechtigtes Interesse im Zusammenhang mit der Verhinderung der Geldwäscherei oder Terrorismusfinanzierung oder der Durchführung von unmittelbar anwendbarer Sanktionsmaßnahmen der Europäischen Union und Sanktionsmaßnahmen nach dem SanktG ist bei Angehörigen von journalistischen Berufen, Angehörigen der Wissenschaft, als auch von zivilgesellschaftlichen Organisationen anzunehmen, die einen Bezug zur Verhinderung der Geldwäsche, der Terrorismusfinanzierung oder der Umgehung von vorgenannten Sanktionsmaßnahmen aufweisen. Als Nachweis für das Vorliegen eines berechtigten Interesses gilt jedenfalls ein diesbezüglicher journalistischer oder wissenschaftlicher Beitrag oder eine Verpflichtung des Antragstellers im Statut oder im Mission-Statement zu diesbezüglichen Tätigkeiten oder konkrete erfolgreiche diesbezügliche Aktivitäten. Ein berechtigtes Interesse liegt zudem vor, wenn der Antragsteller selbst Verpflichteter gemäß der Richtlinie (EU) 2015/849 in der Fassung der Richtlinie (EU) 2018/843 ist und nicht bereits gemäß § 9 oder dem System zur Vernetzung der Register der wirtschaftlichen Eigentümer der Europäischen Union gemäß Art. 30 Abs. 10 sowie Art. 31 Abs. 9 der Richtlinie (EU) 2015/849 zur Einsicht berechtigt ist oder ein diesem entsprechender Verpflichteter mit Sitz in einem Drittland ist. Des Weiteren besteht ein berechtigtes Interesse, wenn der Antragsteller mit einem Rechtsträger eine Geschäftsbeziehung eingehen möchte, die für ihn aufgrund von wirtschaftlichen oder persönlichen Elementen geeignet ist, ein hinreichendes Interesse an der Person des wirtschaftlichen Eigentümers des Rechtsträgers zu begründen. Nach Genehmigung des Antrages ist dem Antragsteller per E-Mail ein Link zur Entrichtung des Nutzungsentgeltes und zum nachfolgenden Abruf des Auszuges zu übermitteln, der für die Dauer von vier Wochen gültig ist. Eine Ablehnung des Antrages durch die Registerbehörde hat mit Bescheid zu erfolgen. Über Beschwerden gegen Entscheidungen der Registerbehörde erkennt das Bundesverwaltungsgericht.
 (3) Bei der Antragstellung gemäß Abs. 2, bei Abruf von Auszügen gemäß Abs. 2 sowie bei jeder Verwendung des Benutzerkontos muss der Antragsteller seine Identität mittels elektronischem Identitätsnachweis (E-ID), gemäß EGovernment-Gesetz – E-GovG, nachweisen. Abweichend davon können Staatsbürger von Staaten, welche diesen Nachweis nicht umgesetzt haben und Verpflichtete, die keinen Zugang zum Register über das System zur Vernetzung der Register der wirtschaftlichen Eigentümer der Europäischen Union gemäß Art. 30 Abs. 10 sowie Art. 31 Abs. 9 der Richtlinie (EU) 2015/849 haben, einen schriftlichen Antrag an die Registerbehörde stellen, wobei die Identität in geeigneter Form nachzuweisen ist.
 (4) Im Falle der Antragstellung für oder durch eine Organisation hat die den Antrag stellende natürliche Person ihre Zugehörigkeit zu oder ihre Bevollmächtigung durch die Organisation nachzuweisen. Sollte die Zugehörigkeit zu einer Organisation oder die Bevollmächtigung durch die Organisation für diese natürliche Person enden, so hat die Organisation oder die den Antrag stellende natürliche Person dies der Registerbehörde unverzüglich mitzuteilen.
