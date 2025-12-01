@@ -38,7 +38,7 @@ language_status: "official"
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 25/2011)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40205586","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40272195","since":"2025-12-01","amended_by":"BGBl. I Nr. 70/2025"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Als Ausländer im Sinne dieses Bundesgesetzes gilt, wer nicht die österreichische Staatsbürgerschaft besitzt.
@@ -61,7 +61,7 @@ Arbeitsleistungen für die Gesellschaft erbringt, die typischerweise in einem Ar
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 25/2011)
 (5a) Als besondere Führungskräfte gelten Ausländer, die leitende Positionen auf der Vorstands- oder Geschäftsleitungsebene in international tätigen Konzernen oder Unternehmen innehaben oder international anerkannte Forscher sind und deren Beschäftigung der Erschließung oder dem Ausbau nachhaltiger Wirtschaftsbeziehungen oder der Schaffung oder Sicherung qualifizierter Arbeitsplätze im Bundesgebiet dient und die eine monatliche Bruttoentlohnung von durchwegs mindestens 120 vH der Höchstbeitragsgrundlage gemäß § 108 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes (ASVG) zuzüglich Sonderzahlungen erhalten.
 (6) EWR-Bürger sind Ausländer, die Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) sind.
-(7) Grenzgänger sind Ausländer, die ihren Wohnsitz in einem Nachbarstaat haben, in den sie täglich zurückkehren, und die sich zur Ausübung einer Erwerbstätigkeit in einem unmittelbar an diesen Staat grenzenden politischen Bezirk in Österreich oder in den Freistädten Eisenstadt oder Rust aufhalten.
+(7) Grenzgänger sind Ausländer, die ihren Wohnsitz in einem Nachbarstaat haben, in den sie regelmäßig zurückkehren, und die sich zur Ausübung einer Erwerbstätigkeit in einem unmittelbar an diesen Staat grenzenden politischen Bezirk in Österreich oder in den Freistädten Eisenstadt oder Rust aufhalten.
 (Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 72/2013)
 (9) Drittstaaten sind Staaten, die nicht Vertragspartei des EWR-Abkommens sind. Drittstaatsangehörige sind Ausländer, die nicht EWR-Bürger sind.
 (Anm.: Abs. 10 aufgehoben durch Art. 1 Z 2, BGBl. I Nr. 66/2017)
@@ -104,7 +104,7 @@ ohne Beschäftigungsbewilligung beschäftigt werden. Die Beschäftigung ist vom 
 (10) Die Anzeigebestätigung gemäß Abs. 5 ist zu widerrufen, wenn der Antragsteller anläßlich der Anzeige des Volontariates oder des Ferial- oder Berufspraktikums über wesentliche Tatsachen wissentlich falsche Angaben gemacht oder solche Tatsachen verschwiegen hat oder wenn der Ausländer Tätigkeiten verrichtet, die nicht einem Volontariat gemäß Abs. 5 oder Abs. 9 oder dem von der Bildungseinrichtung vorgeschriebenen Ferial- oder Berufspraktikum entsprechen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40253983","since":"2023-07-20","amended_by":"BGBl. I Nr. 84/2023"} -->
+<!-- {"label":"§ 4","id":"NOR40272196","since":"2025-12-01","amended_by":"BGBl. I Nr. 70/2025"} -->
 
 **Abschnitt II**
 **Beschäftigungsbewilligung**
@@ -140,7 +140,7 @@ es sei denn, er macht glaubhaft, dass die Kündigung oder die Ablehnung der Eins
 - 12. der Ausländer einer Personengruppe gemäß einer Verordnung nach Abs. 4 angehört oder
 - 13. der Ausländer über eine Aufenthaltsbewilligung „Familiengemeinschaft“ gemäß § 69 NAG verfügt.
 (4) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann durch Verordnung festlegen, dass für weitere Personengruppen, an deren Beschäftigung öffentliche oder gesamtwirtschaftliche Interessen bestehen, Beschäftigungsbewilligungen erteilt werden dürfen. Die Verordnung kann eine bestimmte Geltungsdauer der Beschäftigungsbewilligungen, einen Höchstrahmen für einzelne Gruppen und – sofern es die Lage und Entwicklung des Arbeitsmarktes zulässt – den Entfall der Arbeitsmarktprüfung im Einzelfall vorsehen.
-(5) Bei Vorliegen einer Bewilligung zur grenzüberschreitenden Überlassung gemäß § 16 Abs. 4 des Arbeitskräfteüberlassungsgesetzes oder gemäß § 40a Abs. 2 des Landarbeitsgesetzes 1984 entfallen die Arbeitsmarktprüfung nach Abs. 1 und die Anhörung des Regionalbeirates.
+(5) Bei Vorliegen einer Bewilligung zur grenzüberschreitenden Überlassung gemäß § 16 Abs. 4 des Arbeitskräfteüberlassungsgesetzes oder gemäß § 71 Abs. 2 des Landarbeitsgesetzes 2021 entfallen die Arbeitsmarktprüfung nach Abs. 1 und die Anhörung des Regionalbeirates.
 (6) Bei der Beschäftigung eines Gesellschafters gemäß § 2 Abs. 4 gilt Abs. 1 Z 2 nur dann als erfüllt, wenn die Beschäftigung die Lohn- und Arbeitsbedingungen inländischer Arbeitnehmer nicht gefährdet. Eine Gefährdung ist anzunehmen, wenn die Einkünfte des Gesellschafters, beginnend mit der Aufnahme seiner Tätigkeit, unter dem ortsüblichen Entgelt inländischer Arbeitnehmer liegen, die eine vergleichbare Tätigkeit ausüben.
 (7) Die Arbeitsmarktprüfung gemäß Abs. 1 und 2 entfällt bei
 (Anm.: Z 1 aufgehoben durch Art. 1 Z 9, BGBl. I Nr. 66/2017)
@@ -301,6 +301,15 @@ und sinngemäß die Voraussetzungen des § 4 Abs. 1 mit Ausnahme der Z 1 erfüll
 - 3. der Arbeitgeber ein unbefristetes Arbeitsverhältnis in Aussicht stellt und
 - 4. sinngemäß die Voraussetzungen des § 4 Abs. 1 mit Ausnahme der Z 1 erfüllt sind, wobei die Arbeitsmarktprüfung im Einzelfall entfällt.
 
+## § 12e
+<!-- {"label":"§ 12e","id":"NOR40272200","since":"2025-12-01","amended_by":"BGBl. I Nr. 70/2025"} -->
+
+**Grenzgänger**
+§ 12e. Ausländer werden zu einer Beschäftigung als Grenzgänger (§ 2 Abs. 7) zugelassen, wenn
+- 1. sie über einen Daueraufenthaltstitel eines Nachbarstaates von Österreich mit unbeschränktem Arbeitsmarktzugang verfügen,
+- 2. eine Beschäftigung bei einem Arbeitgeber mit Sitz im Bundesgebiet aufgenommen werden soll und
+- 3. sinngemäß die Voraussetzungen des § 4 Abs. 1 mit Ausnahme der Z 1 erfüllt sind.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40257949","since":"2023-12-31","amended_by":"BGBl. I Nr. 175/2023"} -->
 
@@ -438,24 +447,25 @@ in dem gleichen Unternehmen oder der gleichen Unternehmensgruppe beschäftigt wa
 § 20c. (1) Die Landesgeschäftsstelle des Arbeitsmarktservice Wien (Zentrale Ansprechstelle) hat vor Erteilung eines Aufenthaltsvisums zur Arbeitsuche die gemäß § 24a FPG vorgelegten Dokumente zu prüfen und der Vertretungsbehörde mitzuteilen, ob der Antragsteller die Voraussetzungen des § 12 iVm Anlage A erfüllt.
 
 ## § 20d
-<!-- {"label":"§ 20d","id":"NOR40245607","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
+<!-- {"label":"§ 20d","id":"NOR40272197","since":"2025-12-01","amended_by":"BGBl. I Nr. 70/2025"} -->
 
-**Zulassungsverfahren für „Rot-Weiß-Rot – Karte“, „Blaue Karte EU“ und „Niederlassungsbewilligung – Künstler“**
-§ 20d. (1) Besonders Hochqualifizierte, Fachkräfte, sonstige Schlüsselkräfte, Studienabsolventen und Stammmitarbeiter haben den Antrag auf eine „Rot-Weiß-Rot – Karte“, Schlüsselkräfte gemäß § 12c den Antrag auf eine „Blaue Karte EU“ und ausländische Künstler den Antrag auf eine „Niederlassungsbewilligung – Künstler“ gemeinsam mit einer schriftlichen Erklärung des Arbeitgebers, die im Antrag angegebenen Beschäftigungsbedingungen einzuhalten, bei der nach dem NAG zuständigen Behörde einzubringen. Der Antrag kann für den Ausländer und bei gleichzeitiger Antragstellung auch für dessen Familienangehörige (§ 2 Abs. 1 Z 9 NAG) vom beabsichtigten Arbeitgeber im Inland eingebracht werden. Die nach dem NAG zuständige Behörde hat den Antrag, sofern er nicht gemäß § 41 Abs. 3 Z 1 oder 2 NAG zurück- oder abzuweisen ist, unverzüglich an die nach dem Betriebssitz des Arbeitgebers zuständige regionale Geschäftsstelle des Arbeitsmarktservice zur Prüfung der jeweiligen Zulassungsvoraussetzungen zu übermitteln. Die regionale Geschäftsstelle hat in den Fällen der Z 3 und 5 die Arbeitsmarktprüfung zügig und bedarfsgerecht durchzuführen, in allen Fällen den Regionalbeirat anzuhören und binnen vier Wochen der nach dem NAG zuständigen Behörde – je nach Antrag – schriftlich zu bestätigen, dass die Voraussetzungen für die Zulassung
+**Zulassungsverfahren für „Rot-Weiß-Rot – Karte“, „Blaue Karte EU“, „Niederlassungsbewilligung – Künstler“ und Aufenthaltsbewilligung „Grenzgänger“**
+§ 20d. (1) Besonders Hochqualifizierte, Fachkräfte, sonstige Schlüsselkräfte, Studienabsolventen und Stammmitarbeiter haben den Antrag auf eine „Rot-Weiß-Rot – Karte“, Schlüsselkräfte gemäß § 12c den Antrag auf eine „Blaue Karte EU“, Grenzgänger den Antrag auf eine Aufenthaltsbewilligung „Grenzgänger“ und ausländische Künstler den Antrag auf eine „Niederlassungsbewilligung – Künstler“ gemeinsam mit einer schriftlichen Erklärung des Arbeitgebers, die im Antrag angegebenen Beschäftigungsbedingungen einzuhalten, bei der nach dem NAG zuständigen Behörde einzubringen. Der Antrag kann für den Ausländer und bei gleichzeitiger Antragstellung auch für dessen Familienangehörige (§ 2 Abs. 1 Z 9 NAG) vom beabsichtigten Arbeitgeber im Inland eingebracht werden. Die nach dem NAG zuständige Behörde hat den Antrag, sofern er nicht gemäß § 41 Abs. 3 oder § 68 Abs. 2 NAG zurück- oder abzuweisen ist, unverzüglich an die nach dem Betriebssitz des Arbeitgebers zuständige regionale Geschäftsstelle des Arbeitsmarktservice zur Prüfung der jeweiligen Zulassungsvoraussetzungen zu übermitteln. Die regionale Geschäftsstelle hat in den Fällen der Z 3, 5 und 7 die Arbeitsmarktprüfung zügig und bedarfsgerecht durchzuführen, in allen Fällen den Regionalbeirat anzuhören und binnen vier Wochen der nach dem NAG zuständigen Behörde – je nach Antrag – schriftlich zu bestätigen, dass die Voraussetzungen für die Zulassung
 - 1. als besonders Hochqualifizierter gemäß § 12,
 - 2. als Fachkraft gemäß § 12a,
 - 3. als Schlüsselkraft gemäß § 12b Z 1,
 - 4. als Schlüsselkraft gemäß § 12b Z 2 (Studienabsolvent),
 - 5. als Schlüsselkraft gemäß § 12c (Anwärter auf eine „Blaue Karte EU“),
-- 6. als Stammmitarbeiter gemäß § 12d oder
-- 7. als Künstler gemäß § 14
+- 6. als Stammmitarbeiter gemäß § 12d,
+- 7. als Grenzgänger gemäß § 12e oder
+- 8. als Künstler gemäß § 14
 erfüllt sind. Die Frist von vier Wochen verkürzt sich in den Fällen des § 50a Abs. 1 NAG auf 15 Tage. Die nach dem NAG zuständige Behörde hat die regionale Geschäftsstelle über die Erteilung des jeweiligen Aufenthaltstitels unter Angabe der Geltungsdauer zu verständigen. Bei Nichtvorliegen der Voraussetzungen hat die regionale Geschäftsstelle die Zulassung zu versagen und den diesbezüglichen Bescheid unverzüglich der nach dem NAG zuständigen Behörde zur Zustellung an den Arbeitgeber und den Ausländer zu übermitteln.
 (2) Die Zulassung gemäß Abs. 1 gilt für die Beschäftigung bei dem im Antrag angegebenen Arbeitgeber im gesamten Bundesgebiet. Die regionale Geschäftsstelle des Arbeitsmarktservice hat unverzüglich nach Beginn der Beschäftigung die Anmeldung zur Sozialversicherung zu überprüfen. Entspricht diese nicht den für die Zulassung maßgeblichen Voraussetzungen, ist die nach dem NAG zuständige Behörde zu verständigen (§ 28 Abs. 6 NAG). Bei einem Arbeitgeberwechsel vor Erteilung einer „Rot-Weiß-Rot – Karte plus“ (§ 41a NAG) ist Abs. 1 sinngemäß anzuwenden.
 (2a) Für Inhaber einer „Blauen Karte EU“ sind die Abs. 1 und 2 bei einem Arbeitgeberwechsel mit der Maßgabe anzuwenden, dass nach einer Beschäftigung von zwölf Monaten die Arbeitsmarktprüfung entfällt und die beantragte neue Beschäftigung sofort vorläufig aufgenommen werden kann. Liegt noch keine zwölfmonatige Beschäftigung vor, kann der Inhaber der „Blauen Karte EU“ nach Ablauf einer Frist von 30 Tagen ab Antragstellung die beantragte neue Beschäftigung vorläufig aufnehmen. Dies gilt auch für Anträge gemäß § 50a Abs. 1 NAG. Die Frist kann durch eine Mitteilung der regionalen Geschäftsstelle des Arbeitsmarktservice an den Antragsteller gehemmt werden, wenn die Prüfung durch den Antragsteller verzögert wurde.
 (3) Die Zulassung für eine Beschäftigung auf Arbeitsplätzen in einem von Streik oder Aussperrung betroffenen Betrieb oder in hauptsächlich zum Zwecke der Erleichterung der Einreise von Drittstaatsangehörigen gegründeten oder geführten Unternehmen ist zu versagen.
 (4) Für die Zulassung von selbständigen Schlüsselkräften gilt § 24.
 (5) Abweichend von Abs. 2 erster Satz ist die Beschäftigung von Fachkräften gemäß § 12a, die in einem Mangelberuf für bestimmte Bundesländer zugelassen werden, auf Betriebsstätten des Arbeitgebers in diesem Bundesland beschränkt. Die Erbringung von Arbeitsleistungen auf auswärtigen Arbeitsstellen iSd § 2 Abs. 3 des Arbeitsinspektionsgesetzes 1993 (ArbIG), BGBl. 27/1993 (Anm.: richtig: BGBl. Nr. 27/1993) ist zulässig.
-(6) Die zum Nachweis von Deutsch- oder Englischkenntnissen vorgelegten Sprachdiplome und Kurszeugnisse dürfen nicht älter als fünf Jahre sein. Für die Prüfung des monatlichen Bruttoentgelts gemäß § 12b und des Zulassungskriteriums Alter in den Anlagen A bis D ist der Zeitpunkt der Antragstellung maßgeblich.
+(6) Die zum Nachweis von Sprachkenntnissen vorgelegten Sprachdiplome und Kurszeugnisse dürfen nicht älter als fünf Jahre sein. Für die Prüfung des monatlichen Bruttoentgelts gemäß § 12b und des Zulassungskriteriums Alter in den Anlagen A bis D ist der Zeitpunkt der Antragstellung maßgeblich.
 (7) Die regionale Geschäftsstelle des Arbeitsmarktservice hat Inhabern einer „Blauen Karte EU“ vor einer Mitteilung an die Aufenthaltsbehörde, dass die Voraussetzungen für die „Blaue Karte EU“ nicht mehr erfüllt sind, eine Frist von zumindest sechs Monaten einzuräumen, innerhalb der sie zur Arbeitssuche berechtigt sind und einen Antrag auf eine neue „Blaue Karte EU“ oder einer „Rot-Weiß-Rot – Karte“ stellen können.
 (8) Ausländer, denen nach Maßgabe der Abs. 1 oder 2 eine „Blaue Karte EU“, eine „Rot-Weiß-Rot – Karte“ oder „Niederlassungsbewilligung – Künstler“ ausgestellt wurde, sind auch zur Ausübung einer selbständigen Erwerbstätigkeit berechtigt, wenn diese der Beschäftigung des Ausländers untergeordnet ist und alle gesetzlichen Erfordernisse für deren Ausübung erfüllt sind.
 
@@ -707,7 +717,7 @@ beschäftigt.
 (3) Die Stelle, die über ein Förderansuchen gemäß Abs. 1 entscheidet, hat vor der Bewilligung des Ansuchens eine Auskunft aus der Zentralen Verwaltungsstrafevidenz (§ 28b Abs. 5) einzuholen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40149364","since":"2014-01-01","amended_by":"BGBl. I Nr. 72/2013"} -->
+<!-- {"label":"§ 32","id":"NOR40272198","since":"2025-12-01","amended_by":"BGBl. I Nr. 70/2025"} -->
 
 **Abschnitt VIII**
 **Übergangsbestimmungen**
@@ -723,6 +733,7 @@ beschäftigt.
 (10) Verordnungen, die vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 25/2011 aufgrund des § 12a Abs. 2 erlassen wurden, gelten als Verordnungen gemäß § 14 Abs. 3 weiter.
 (11) Vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 72/2013 ausgestellte Arbeitserlaubnisse und Befreiungsscheine bleiben bis zum Ablauf ihrer jeweiligen Geltungsdauer gültig.
 (12) Verordnungen, die vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 72/2013 aufgrund des § 14 Abs. 3 erlassen wurden, gelten als Verordnungen gemäß § 4 Abs. 4 weiter.
+(13) Für Ausländer, die bereits laufend mit einer Beschäftigungsbewilligungsbewilligung als Grenzgänger beschäftigt sind und bis zum 31. Dezember 2025 erstmals eine Aufenthaltsbewilligung als Grenzgänger gemäß § 68 Abs. NAG beantragen, hat die regionalen Geschäftsstelle der nach dem NAG zuständigen Behörde das Vorliegen eines aufrechten Dienstverhältnisses zu bestätigen. Diese Bestätigung gilt als schriftliche Mitteilung im Sinne des § 68 Abs. 1 Z 2 NAG.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12097780","since":"1976-01-01"} -->
