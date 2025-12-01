@@ -102,10 +102,10 @@ In den Fällen der Z 1 und 2 ist die Nichtigerklärung nur binnen drei Jahren na
 § 3b. Ist aufgrund eines Erkenntnisses oder Beschlusses des Verwaltungsgerichtes des Landes das Verfahren von der Behörde fortzusetzen und wird dagegen Revision erhoben, hat die Behörde das Verfahren bis zur Entscheidung des Verwaltungsgerichtshofes auszusetzen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40171283","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 4","id":"NOR40272191","since":"2025-12-01","amended_by":"BGBl. I Nr. 70/2025"} -->
 
 **Örtliche Zuständigkeit im Inland**
-§ 4. (1) Die örtliche Zuständigkeit im Inland richtet sich nach dem Wohnsitz oder beabsichtigten Wohnsitz des Fremden. Ist der Fremde im Bundesgebiet nicht mehr aufhältig oder ist sein Aufenthalt unbekannt, ist jene Behörde zuständig, in deren Sprengel der Fremde zuletzt seinen Wohnsitz hatte oder in Ermangelung eines solchen, in deren Sprengel der Fremde zuletzt aufhältig war.
+§ 4. (1) Die örtliche Zuständigkeit im Inland richtet sich nach dem Wohnsitz oder beabsichtigten Wohnsitz des Fremden. Ist der Fremde im Bundesgebiet nicht mehr aufhältig oder ist sein Aufenthalt unbekannt, ist jene Behörde zuständig, in deren Sprengel der Fremde zuletzt seinen Wohnsitz hatte oder in Ermangelung eines solchen, in deren Sprengel der Fremde zuletzt aufhältig war. Für Grenzgänger (§ 2 Abs. 7 AuslBG), die eine Aufenthaltsbewilligung gemäß § 68 beantragen, richtet sich die örtliche Zuständigkeit im Inland nach dem Betriebssitz des Arbeitgebers.
 (2) Im Falle einer Beschwerde richtet sich die örtliche Zuständigkeit eines Verwaltungsgerichtes des Landes nach dem Sprengel, in dem die nach Abs. 1 zuständige Behörde ihren Sitz hat.
 
 ## § 5
@@ -1109,13 +1109,26 @@ Eine Haftungserklärung ist zulässig.
 - 4. gegebenenfalls Angaben zur Ausbildung, die der Freiwillige zur ordnungsgemäßen Ausübung seines Freiwilligendienstes erhält.
 (3) Entscheidungen über die Erteilung einer Aufenthaltsbewilligung als Freiwilliger sind von der zuständigen Niederlassungs- und Aufenthaltsbehörde unverzüglich, längstens jedoch binnen 90 Tagen zu treffen.
 
+## § 68
+<!-- {"label":"§ 68","id":"NOR40272194","since":"2025-12-01","amended_by":"BGBl. I Nr. 70/2025"} -->
+
+**Grenzgänger**
+§ 68. (1) Drittstaatsangehörigen, die wiederholt zwecks Ausübung einer unselbständigen Erwerbstätigkeit bei einem bestimmten Arbeitgeber ohne Begründung eines Wohnsitzes nach dem Meldegesetz einreisen (§ 2 Abs. 7 AuslBG), kann eine Aufenthaltsbewilligung als Grenzgänger erteilt werden, wenn
+- 1. sie die Voraussetzungen des 1. Teiles mit Ausnahme des § 11 Abs. 2 Z 2 und 4 erfüllen und
+- 2. eine schriftliche Mitteilung der regionalen Geschäftsstelle des Arbeitsmarktservice gemäß § 20d Abs. 1 Z 7 AuslBG vorliegt.
+(2) Von der Einholung einer schriftlichen Mitteilung der regionalen Geschäftsstelle des Arbeitsmarktservice ist abzusehen, wenn der Antrag
+- 1. wegen eines Formmangels oder Fehlens einer Voraussetzung gemäß §§ 19 bis 24 zurück- oder abzuweisen ist oder
+- 2. wegen Vorliegens zwingender Erteilungshindernisse gemäß § 11 Abs. 1 oder Fehlens von Erteilungsvoraussetzungen gemäß § 11 Abs. 2 Z 1 oder 5 abzuweisen ist.
+(3) Erwächst die negative Entscheidung der regionalen Geschäftsstelle des Arbeitsmarktservice gemäß § 20d Abs. 1 AuslBG über die Zulassung zur Beschäftigung als Grenzgänger in Rechtskraft, ist das Verfahren ohne weiteres einzustellen.
+(4) Der Aufenthaltstitel „Grenzgänger“ ist für die Dauer von einem Jahr auszustellen. Weist der Arbeitsvertrag eine kürzere Dauer auf, ist der Aufenthaltstitel für die Dauer des Arbeitsvertrages, die mindestens sechs Monate zu betragen hat, auszustellen.
+
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40205366","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 69","id":"NOR40272192","since":"2025-12-01","amended_by":"BGBl. I Nr. 70/2025"} -->
 
 **Familiengemeinschaft**
 § 69. (1) Familienangehörigen von Zusammenführenden (§ 2 Abs. 1 Z 10), die eine Aufenthaltsbewilligung besitzen, kann eine abgeleitete Aufenthaltsbewilligung erteilt werden, wenn sie die Voraussetzungen des 1. Teiles erfüllen. Die Geltungsdauer der Aufenthaltsbewilligung richtet sich nach der Geltungsdauer der Aufenthaltsbewilligung des Drittstaatsangehörigen.
 (1a) Abweichend von Abs. 1 erster Satz entfällt bei Familienangehörigen von Inhabern einer Aufenthaltsbewilligung als mobiler Forscher (§ 61) die Voraussetzung des § 11 Abs. 2 Z 2, wenn nachgewiesen wird, dass sie sich als Familienangehörige des Inhabers der Aufenthaltsbewilligung als mobiler Forscher bereits im anderen Mitgliedstaat aufgehalten haben.
-(2) Abs. 1 gilt nicht für Familienangehörige von Drittstaatsangehörigen, denen eine Aufenthaltsbewilligung für Betriebsentsandte (§ 59), für Selbständige (§ 60), für Schüler (§ 63), für Sonderfälle unselbständiger Erwerbstätigkeit (§ 62), sofern der Aufenthaltsbewilligung für Sonderfälle unselbständiger Erwerbstätigkeit eine Tätigkeit gemäß § 1 Z 10 AuslBVO zu Grunde liegt, für Sozialdienstleistende (§ 66) oder für Freiwillige (§ 67) erteilt wurde.
+(2) Abs. 1 gilt nicht für Familienangehörige von Drittstaatsangehörigen, denen eine Aufenthaltsbewilligung für Betriebsentsandte (§ 59), für Selbständige (§ 60), für Schüler (§ 63), für Sonderfälle unselbständiger Erwerbstätigkeit (§ 62), sofern der Aufenthaltsbewilligung für Sonderfälle unselbständiger Erwerbstätigkeit eine Tätigkeit gemäß § 1 Z 10 AuslBVO zu Grunde liegt, für Sozialdienstleistende (§ 66), für Freiwillige (§ 67) oder für Grenzgänger (§ 68) erteilt wurde.
 (3) Entscheidungen über die Erteilung einer Aufenthaltsbewilligung an Familienangehörige von Drittstaatsangehörigen mit einer Aufenthaltsbewilligung als unternehmensintern transferierter Arbeitnehmer (§ 58), einer Aufenthaltsbewilligung als mobiler unternehmensintern transferierter Arbeitnehmer (§ 58a) oder einer Aufenthaltsbewilligung als mobiler Forscher (§ 61) sind von der zuständigen Niederlassungs- und Aufenthaltsbehörde unverzüglich, längstens jedoch binnen acht Wochen zu treffen.
 
 ## § 70
