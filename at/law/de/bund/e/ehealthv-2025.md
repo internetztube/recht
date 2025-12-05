@@ -43,12 +43,12 @@ language_status: "official"
 (2) Sofern eine Verpflichtung gemäß § 2 Abs. 2 besteht, sind die dafür erforderlichen Terminologien verpflichtend zu verwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40268296","since":"2025-01-29"} -->
+<!-- {"label":"§ 4","id":"NOR40273157","since":"2025-12-05","amended_by":"BGBl. II Nr. 276/2025"} -->
 
 **3. Abschnitt**
 **Speicherverpflichtungen**
 **Allgemeine Speicherverpflichtung**
-§ 4. (1) eImpf-Gesundheitsdiensteanbieter gemäß § 2 Z 18 lit. a GTelG 2012 haben die Angaben gemäß § 24c Abs. 2 Z 1 GTelG 2012 betreffend COVID-19, Influenza, Affenpocken und Humane Papillomaviren (HPV) im zentralen Impfregister zu speichern.
+§ 4. (1) eImpf-Gesundheitsdiensteanbieter gemäß § 2 Z 18 lit. a GTelG 2012 haben die Angaben gemäß § 24c Abs. 2 Z 1 GTelG 2012 betreffend COVID-19, Influenza, Affenpocken, Humane Papillomaviren (HPV), Herpes Zoster und Pneumokokken im zentralen Impfregister zu speichern.
 (2) Über Abs. 1 hinaus dürfen
 - 1. eImpf-Gesundheitsdiensteanbieter gemäß § 2 Z 18 lit. a die Angaben gemäß § 24c Abs. 2 Z 1 in Verbindung mit Abs. 3 GTelG 2012 zu anderen als in Abs. 1 genannten Erkrankungen und
 - 2. eImpf-Gesundheitsdiensteanbieter gemäß § 2 Z 18 lit. b die Angaben gemäß § 24c Abs. 2 Z 2 zu den in § 5 Abs. 2 genannten Erkrankungen
@@ -430,12 +430,13 @@ im zentralen Impfregister speichern. Die im zentralen Impfregister gespeicherten
 (3) Die ELGA GmbH hat bis 31. Dezember 2028 die Umsetzung aller in § 24d Abs. 2 GTelG 2012 genannter Funktionalitäten sicherzustellen. Treten Umstände ein, die die fristgerechte Umsetzung einer Funktionalität unmöglich machen, trifft die ELGA GmbH eine Warnpflicht gegenüber dem für das Gesundheitswesen zuständigen Bundesminister oder der zuständigen Bundesministerin. Diese Warnung hat bis längstens 30. September 2028 zu erfolgen und bewirkt eine Verlängerung der Umsetzungsfrist bis zum 30. Juni 2029. Die Umsetzung hat durch die ELGA GmbH zu erfolgen. Die verzögerte Umsetzung von Funktionalitäten steht der Aufnahme des Vollbetriebs nicht entgegen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40268325","since":"2025-01-29"} -->
+<!-- {"label":"§ 33","id":"NOR40273158","since":"2025-12-05","amended_by":"BGBl. II Nr. 276/2025"} -->
 
 **7. Abschnitt**
 **Schlussbestimmungen**
 **In- und Außerkrafttreten**
-§ 33. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig treten die eHealth-Verordnung (eHealthV), BGBl. II Nr. 449/2020 und die Zugriffsberechtigungsverordnung (ZugriffsV), BGBl. II Nr. 300/2024 außer Kraft.
+§ 33. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig treten die eHealth-Verordnung (eHealthV), BGBl. II Nr. 449/2020 und die Zugriffsberechtigungsverordnung (ZugriffsV), BGBl. II Nr. 300/2024 außer Kraft.
+(2) § 4 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 276/2025 tritt mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40268326","since":"2025-01-29"} -->
