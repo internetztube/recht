@@ -170,16 +170,17 @@ Bei der Anordnung von Erprobungsflügen sind das zu erprobende Militärluftfahrz
 (5) Für Erprobungs- und Prüfflüge können das Hoheitszeichen und eine von § 2 Abs. 3 abweichende Dienstbezeichnung angebracht werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40102264","since":"2008-11-01"} -->
+<!-- {"label":"§ 13","id":"NOR40273194","since":"2025-12-11","amended_by":"BGBl. II Nr. 281/2025"} -->
 
-**7. Abschnitt**
+**8. Abschnitt**
 **Schlussbestimmungen**
 **Übergangsbestimmungen**
 § 13. Die vor Inkrafttreten dieser Verordnung ausgestellten Lufttüchtigkeits- und Betriebstüchtigkeitsbescheinigungen sowie Fallschirmprüfscheine gelten unabhängig von einem darauf vermerkten Gültigkeitsdatum als nach dieser Verordnung ausgestellt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40102265","since":"2008-11-01"} -->
+<!-- {"label":"§ 14","id":"NOR40273193","since":"2025-12-11","amended_by":"BGBl. II Nr. 281/2025"} -->
 
 **In- und Außerkrafttreten**
 § 14. (1) Diese Verordnung tritt mit 1. November 2008 in Kraft.
 (2) Mit Ablauf des 31. Oktober 2008 tritt die Militärluftfahrzeug-Kennzeichen-Verordnung, BGBl. Nr. 93/1984, außer Kraft.
+(3) § 1, § 2 Abs. 2, der 7. Abschnitt sowie die neuen Paragrafenbezeichnungen des § 14 und § 15, jeweils in der Fassung der Verordnung BGBl. II Nr. 281/2025, treten mit 1. Jänner 2026 in Kraft.
