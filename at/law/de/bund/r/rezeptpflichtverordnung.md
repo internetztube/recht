@@ -28,7 +28,7 @@ language_status: "official"
 § 2. Diese Verordnung tritt mit 1. Oktober 1973 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40265489","since":"2024-09-27","amended_by":"BGBl. II Nr. 261/2024"} -->
+<!-- {"label":"Anl. 1","id":"NOR40273195","since":"2025-12-11","amended_by":"BGBl. II Nr. 282/2025"} -->
 
 **Anlage**
 Die folgenden Listen für Humanarzneimittel und Veterinärarzneimittel enthalten unter Angabe des Rezeptpflichtstatus
@@ -127,8 +127,8 @@ Zeichenerklärung:
 | ACENOCOUMAROL | RP |
 | ACETAZOLAMID | RP |
 | ACETYLCYSTEIN | RP, R 65 |
-| /Dokumente/Bundesnormen/NOR40265489/hauptdokument.img1is.png -Acetyldigoxin | RP |
-| /Dokumente/Bundesnormen/NOR40265489/hauptdokument.img2is.png -Acetyldigoxin | RP |
+| /Dokumente/Bundesnormen/NOR40273195/hauptdokument.img1is.png -Acetyldigoxin | RP |
+| /Dokumente/Bundesnormen/NOR40273195/hauptdokument.img2is.png -Acetyldigoxin | RP |
 | Acetylsalicylsäure | RP, R 56, W 10 |
 | ACICLOVIR | NR, R 67 |
 | ACIPIMOX | RP |
@@ -139,6 +139,7 @@ Zeichenerklärung:
 | ACRIFLAVINIUM CHLORID | RP, R 29 |
 | ACRIVASTIN | RP |
 | ACTINOQUINOL | RP |
+| ADAGRASIB | NR |
 | ADALIMUMAB | NR |
 | ADAPALEN | RP |
 | ADEFOVIR | NR |
@@ -233,6 +234,7 @@ Zeichenerklärung:
 | APRACLONIDIN | RP |
 | APREMILAST | NR |
 | APREPITANT | NR |
+| APROCITENTAN | NR |
 | APROTININ | NR |
 | ARCITUMOMAB | NR |
 | ARGATROBAN | RP |
@@ -410,6 +412,7 @@ Zeichenerklärung:
 | CANGRELOR | NR |
 | CANRENOINSÄURE | NR |
 | CAPECITABIN | NR |
+| CAPIVASERTIB | NR |
 | CAPLACIZUMAB | NR |
 | CAPMATINIB | NR |
 | CAPREOMYCIN | NR |
@@ -436,6 +439,7 @@ Zeichenerklärung:
 | CASPOFUNGIN | NR |
 | CATRIDECACOG | NR |
 | CATUMAXOMAB | NR |
+| CEDAZURIDIN | NR |
 | CEFACLOR | NR |
 | CEFADROXIL | NR |
 | CEFALEXIN | NR |
@@ -597,6 +601,7 @@ Zeichenerklärung:
 | DAMOCTOCOG | NR |
 | DANAPAROID | RP, R 30 |
 | DANAZOL | RP |
+| DANICOPAN | NR |
 | DANTROLEN | RP |
 | DAPAGLIFLOZIN | NR |
 | DAPIPRAZOL | RP |
@@ -605,7 +610,7 @@ Zeichenerklärung:
 | DAPTOMYCIN | NR |
 | DARATUMUMAB | NR |
 | DARBEPOETIN ALFA | NR |
-| DARIDOREXANT | NR |
+| DARIDOREXANT | RP |
 | DARIFENACIN | RP |
 | DAROLUTAMID | NR |
 | DARUNAVIR | NR |
@@ -728,10 +733,13 @@ Zeichenerklärung:
 | ECULIZUMAB | NR |
 | EDOXABAN | RP |
 | EFALIZUMAB | NR |
+| EFANESOCTOCOG ALFA | NR |
 | EFAVIRENZ | NR |
+| EFBEMALENOGRASTIM ALFA | NR |
 | EFGARTIGIMOD | NR |
 | EFLORNITHIN | NR |
 | EFMOROCTOCOG ALFA | NR |
+| EISENCARBOXYMALTOSE | RP |
 | Eisen (III)-ammonium citrat | RPF |
 | als Diagnostikum | NR |
 | Eisen(III)-citrat-Hydrat (basisch) | NR |
@@ -742,10 +750,12 @@ Zeichenerklärung:
 | Chinin-Eisen-Citrat | RPF |
 | ELACESTRANT | NR |
 | ELADOCAGEN EXUPARVOVEC | NR |
+| ELAFIBRANOR | NR |
 | ELBASVIR | NR |
 | ELETRIPTAN | RP |
 | ELEXACAFTOR | NR |
 | ELOSULFASE ALFA | NR |
+| ELRANATAMAB | NR |
 | ELTROMBOPAG | NR |
 | ELUXADOLIN | RP |
 | ELVITEGRAVIR | NR |
@@ -760,12 +770,14 @@ Zeichenerklärung:
 | ENFLURAN | NR |
 | ENFORTUMAB VEDOTIN | NR |
 | ENFUVIRTID | NR |
+| ENMETAZOBACTAM | NR |
 | ENOXACIN | NR |
 | ENOXAPARIN | RP |
 | ENTACAPON | NR |
 | ENTECAVIR | NR |
 | ENTRECTINIB | NR |
 | ENZALUTAMID | NR |
+| EPCORITAMAB | NR |
 | Ephedrin | RP R 94, W 1 |
 | EPINASTIN | RP |
 | EPINEPHRIN | RP |
@@ -781,6 +793,7 @@ Zeichenerklärung:
 | EPTINEZUMAB | NR |
 | EPTOTERMIN ALFA | NR |
 | ERAVACYCLIN | NR |
+| ERDAFITINIB | NR |
 | ERDOSTEIN | RP |
 | ERENUMAB | NR |
 | ERGOCALCIFEROL | RP, R 27, R 29, W 16 |
@@ -821,10 +834,12 @@ Zeichenerklärung:
 | ETOPOSID | NR |
 | ETORICOXIB | NR |
 | ETRANACOGEN DEZAPARVOVEC | NR |
+| ETRASIMOD | NR |
 | ETRAVIRIN | NR |
 | EVEROLIMUS | NR |
 | EVINACUMAB | NR |
 | EVOLOCUMAB | NR |
+| EXAGAMGLOGENE AUTOTEMCEL | NR |
 | EXAMETAZIM | NR |
 | EXEMESTAN | NR |
 | EXENATIDE | NR |
@@ -844,8 +859,10 @@ Zeichenerklärung:
 | FENTICONAZOL | RP, R 29 |
 | FESOTERODIN | RP |
 | FEXOFENADIN | RPF |
+| FEZOLINETANT | NR |
 | FIBRINOGEN | NR |
 | FIBRINOLYSIN | RP |
+| FIDANACOGEN ELAPARVOVEC | NR |
 | FIDAXOMICIN | NR |
 | FILGOTINIB | NR |
 | FILGRASTIM | NR |
@@ -906,6 +923,7 @@ Zeichenerklärung:
 | FOSAMPRENAVIR | NR |
 | FOSAPREPITANT | NR |
 | FOSCARNET | NR |
+| FOSDENOPTERIN | NR |
 | FOSFOMYCIN | NR |
 | FOSINOPRIL | RP |
 | FOSPHENYTOIN | RP |
@@ -915,6 +933,7 @@ Zeichenerklärung:
 | FRAMYCETIN | NR |
 | FREMANEZUMAB | NR |
 | FROVATRIPTAN | RP |
+| FRUQUINTINIB | NR |
 | FULVESTRANT | NR |
 | Fumarsäureester | RP |
 | FUROSEMID | RP |
@@ -927,6 +946,7 @@ Zeichenerklärung:
 | GADODIAMID | NR |
 | GADOFOSVESET | NR |
 | GADOPENTETSÄURE | NR |
+| GADOPICLENOL | NR |
 | GADOTERIDOL | NR |
 | GADOTERSÄURE | NR |
 | GADOVERSETAMID | NR |
@@ -936,6 +956,7 @@ Zeichenerklärung:
 | GALLIUM (68GA) GOZETOTID | NR |
 | GALLOPAMIL | RP |
 | GALSULFASE | NR |
+| GANAXOLON | NR |
 | GANCICLOVIR | NR |
 | GANIRELIX | NR |
 | GEFAPIXANT | RP |
@@ -1056,10 +1077,13 @@ Zeichenerklärung:
 | INSULIN DETEMIR | RP |
 | INSULIN GLARGIN | RP |
 | INSULIN GLULISIN | RP |
+| INSULIN ICODEC | RP |
 | INSULIN LISPRO | RP |
 | INTERFERON ALFA | NR |
 | INTERFERON ALFACON-1 | NR |
 | INTERFERON BETA | NR |
+| INTERFERON BETA-1A | NR |
+| INTERFERON BETA-1B | NR |
 | INTERFERON GAMMA | NR |
 | IOBITRIDOL | NR |
 | IODAMID | NR |
@@ -1076,8 +1100,10 @@ Zeichenerklärung:
 | IOVERSOL | NR |
 | IOXAGLINSÄURE | NR |
 | IOXITALAMINSÄURE | NR |
+| IPIDACRIN | NR |
 | IPILIMUMAB | NR |
 | IPRATROPIUM BROMID | RP |
+| IPTACOPAN | NR |
 | IRBESARTAN | RP |
 | IRINOTECAN | NR |
 | ISATUXIMAB | NR |
@@ -1306,6 +1332,7 @@ Zeichenerklärung:
 | MIRABEGRON | RP |
 | MIRIKIZUMAB | NR |
 | MIRTAZAPIN | NR |
+| MIRVETUXIMAB SORAVTANSIN | NR |
 | MISOPROSTOL | NR |
 | MITAPIVAT | NR |
 | MITOBRONITOL | NR |
@@ -1321,6 +1348,7 @@ Zeichenerklärung:
 | MOLNUPIRAVIR | NR |
 | MOLSIDOMIN | RP |
 | Molybdate | RP, R 47 |
+| MOMELOTINIB | NR |
 | MOMETASON | NR |
 | Monochloressigsäure | RP |
 | MONTELUKAST | NR |
@@ -1429,6 +1457,7 @@ Zeichenerklärung:
 | OCTODRIN | RP |
 | OCTREOTID | RP |
 | ODEVIXIBAT | NR |
+| ODEVIXIBAT(Anm. 3) | NR |
 | OFATUMUMAB | NR |
 | OFLOXACIN | NR |
 | OLANZAPIN | NR |
@@ -1440,6 +1469,7 @@ Zeichenerklärung:
 | OLOPATADIN | RP |
 | OLSALAZIN | RP |
 | OMALIZUMAB | NR |
+| OMAVELOXOLON | NR |
 | OMEPRAZOL | RP |
 | OMOCONAZOL | RP, R 29 |
 | ONASEMNOGEN-ABEPARVOVEC | NR |
@@ -1505,11 +1535,14 @@ Zeichenerklärung:
 | PEGCETACOPLAN | NR |
 | PEGFILGRASTIM | NR |
 | Peginterferon alfa | NR |
+| PEGINTERFERON ALFA-2A | NR |
+| PEGINTERFERON ALFA-2B | NR |
 | PEGINTERFERON BETA-1A | NR |
 | PEGLOCTICASE | NR |
 | PEGUNIGALSIDASE | NR |
 | PEGVALIASE | NR |
 | PEGVISOMANT | NR |
+| PEGZILARGINASE | NR |
 | PEMBROLIZUMAB | NR |
 | PEMETREXED | NR |
 | PEMIGATINIB | NR |
@@ -1557,6 +1590,7 @@ Zeichenerklärung:
 | Phytosterin | RP |
 | PIBRENTASVIR | NR |
 | Picrinsäure | RP |
+| PIFLUFOLASTAT | NR |
 | Pilocarpin | RP |
 | PIMECROLIMUS | NR |
 | PIMOZID | RP |
@@ -1585,6 +1619,7 @@ Zeichenerklärung:
 | Podophyllotoxin | NR |
 | POLATUZUMAB | NR |
 | POLIDOCANOL | RP, R 14 |
+| POLIHEXANID | NR |
 | POLYESTRADIOL PHOSPHAT | RP |
 | POLYMYXIN B | NR |
 | Polystyrolsulfonsäure | RP |
@@ -1650,8 +1685,10 @@ Zeichenerklärung:
 | QUINAPRIL | RP |
 | QUINAPRILAT | RP |
 | QUINUPRISTIN | NR |
+| QUIZARTINIB | NR |
 | RABEPRAZOL | RP |
 | RACECADOTRIL | RP, R 100 |
+| rADAMTS13 | NR |
 | Radium-223-dichlorid | NR |
 | RALOXIFEN | NR |
 | RALTEGRAVIR | NR |
@@ -1683,6 +1720,7 @@ Zeichenerklärung:
 | RETIGABIN | RP |
 | RETINOL | RP, R 29, R 63, W 11 |
 | REVIPARIN | RP |
+| REZAFUNGIN | NR |
 | RIBAVIRIN | NR |
 | RIBOCICLIB | NR |
 | RIFABUTIN | NR |
@@ -1721,6 +1759,7 @@ Zeichenerklärung:
 | ROTIGOTIN | RP |
 | ROXADUSTAT | NR |
 | ROXITHROMYCIN | NR |
+| ROZANOLIXIZUMAB | NR |
 | RUCAPARIB | NR |
 | RUFINAMID | RP |
 | RUPATADIN | RP |
@@ -1749,6 +1788,7 @@ Zeichenerklärung:
 | SECUKINUMAB | NR |
 | SELEGILIN | NR |
 | Selensulfid | RP, R 37 |
+| SELEXIPAG | NR |
 | SELINEXOR | NR |
 | SELPERCATINIB | NR |
 | SELUMETINIB | NR |
@@ -1787,9 +1827,11 @@ Zeichenerklärung:
 | SORAFENIB | NR |
 | SOTAGLIFLOZIN | NR |
 | SOTALOL | RP |
+| SOTATERCEPT | NR |
 | SOTORASIB | NR |
 | SOTROVIMAB | NR |
 | SPAGLUMINSÄURE | RP |
+| SPARSENTAN | NR |
 | SPARTEIN | RP |
 | SPECTINOMYCIN | NR |
 | SPESOLIMAB | NR |
@@ -1831,6 +1873,7 @@ Zeichenerklärung:
 | SUSOCTOCOG ALFA | NR |
 | SUTIMLIMAB | NR |
 | SUXAMETHONIUM CHLORID | NR |
+| TABELECLEUCEL | NR |
 | TACALCITOL | RP |
 | TACROLIMUS | NR |
 | TADALAFIL | RP |
@@ -1924,6 +1967,7 @@ Zeichenerklärung:
 | TIROFIBAN | NR |
 | TIRZEPATID | NR |
 | TISAGENLECLEUCEL | NR |
+| TISLELIZUMAB | NR |
 | TISOPURIN | RP |
 | TIVOZANIB | NR |
 | TIXAGEVIMAB | NR |
@@ -1932,6 +1976,7 @@ Zeichenerklärung:
 | TOCILIZUMAB | NR |
 | TOCOFERSOLAN | RP |
 | TOFACITINIB | NR |
+| TOFERSEN | NR |
 | TOLAZOLIN | RP |
 | TOLCAPON | NR |
 | TOLFENAMINSÄURE | RP |
@@ -1987,6 +2032,7 @@ Zeichenerklärung:
 | TUROCTOCOG | NR |
 | TUROCTOCOG ALFA | NR |
 | TYROTHRICIN | NR, RP für äußerliche Anwendung und in Lutschtabletten |
+| UBLITUXIMAB | NR |
 | ULIPRISTAL | RP, R 98 |
 | UMECLIDINIUMBROMID | RP |
 | UNOPROSTON | RP |
@@ -1996,11 +2042,13 @@ Zeichenerklärung:
 | UROKINASE | RP |
 | URSODEOXYCHOLSÄURE | RP |
 | VABORBACTAM | NR |
+| VADADUSTAT | NR |
 | VALACICLOVIR | NR |
 | VALDECOXIB | NR |
 | VALGANCICLOVIR | NR |
 | VALPROINSÄURE | RP |
 | VALSARTAN | RP |
+| VAMOROLON | NR |
 | VANCOMYCIN | NR |
 | VANDETANIB | NR |
 | VARDENAFIL | RP |
@@ -2052,12 +2100,14 @@ Zeichenerklärung:
 | ZANUBRUTINIB | NR |
 | ZICONOTID | NR |
 | ZIDOVUDIN | NR |
+| ZILUCOPLAN | NR |
 | Zinkchlorid | RP, R 34, R 59 |
 | Zinkcitrat | RP, R 34, R 59 |
 | Zinksulfat | RP, R 34, R 59 |
 | Collyrium Zinci | RPF |
 | ZIPRASIDON | NR |
 | ZOFENOPRIL | RP |
+| ZOLBETUXIMAB | NR |
 | ZOLEDRONSÄURE | RP |
 | ZOLMITRIPTAN | RP |
 | ZOLPIDEM | NR |
@@ -2067,7 +2117,8 @@ Zeichenerklärung:
 | ZUCLOPENTHIXOL | RP |
 (___________
 Anm. 1: Z 2 der Novelle BGBl. II Nr. 60/2016 lautet: „Die Liste der Anlage A. Humanarzneimittel, Teil 2 human, wird an den entsprechenden alphabetischen Stellen wie folgt ergänzt: ... SOLIFENACIN RP ...“. Dieses Arzneimittel wurde bereits mit BGBl. II Nr. 182/2015 eingefügt.
-Anm. 2: Z 1 der Novelle BGBl. II Nr. 261/2024 lautet: „Die Liste der Anlage A. Humanarzneimittel, Teil 2 human, wird an den entsprechenden alphabetischen Stellen wie folgt ergänzt: … ITOPRID RP … RELUGOLIX NR …“. Diese Arzneimittel wurden bereits mit BGBl. II Nr. 109/2023 eingefügt.)
+Anm. 2: Z 1 der Novelle BGBl. II Nr. 261/2024 lautet: „Die Liste der Anlage A. Humanarzneimittel, Teil 2 human, wird an den entsprechenden alphabetischen Stellen wie folgt ergänzt: … ITOPRID RP … RELUGOLIX NR …“. Diese Arzneimittel wurden bereits mit BGBl. II Nr. 109/2023 eingefügt.
+Anm. 3: Z 1 der Novelle BGBl. II Nr. 282/2025 lautet: „Die Liste der Anlage A. Humanarzneimittel, Teil 2 human, wird an den entsprechenden alphabetischen Stellen wie folgt ergänzt: … ODEVIXIBAT …“. Dieses Arzneimittel wurden bereits mit BGBl. II Nr. 109/2023 eingefügt.)
 **Teil 3**
 **human**
 | Aconitum napellus | NR |
@@ -2324,6 +2375,7 @@ Anm. 2: Z 1 der Novelle BGBl. II Nr. 261/2024 lautet: „Die Liste der Anlage A.
 | Butylscopolaminiumbromid | RP |
 | CABERGOLIN | RP |
 | CAMBENDAZOL | RP |
+| CAPROMORELIN | RP |
 | CARAZOLOL | RP |
 | CARBETOCIN | RP |
 | CARBIMAZOL | RP |
@@ -2651,6 +2703,7 @@ Anm. 2: Z 1 der Novelle BGBl. II Nr. 261/2024 lautet: „Die Liste der Anlage A.
 | VALNEMULIN | NR |
 | VATINOXAN | NR |
 | VEDAPROFEN | RP |
+| VELAGLIFLOZIN | RP |
 | VETRABUTIN | RP |
 | Wismutverbindungen | RP |
 | XYLAZIN | RP |
