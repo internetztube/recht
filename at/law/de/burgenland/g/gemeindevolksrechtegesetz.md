@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Gemeindevolksrechtegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40005236","since":"2005-05-14","amended_by":"LGBl. Nr. 37/2005"} -->
+<!-- {"label":"§ 1","id":"LBG40028835","since":"2025-12-12","amended_by":"LGBl. Nr. 97/2025"} -->
 
 **I. Hauptstück**
 **Allgemeine Bestimmungen**
@@ -25,7 +25,7 @@ language_status: "official"
 - c) Bürgerinitiative,
 - d) Volksabstimmung,
 - e) Petitions- und Beschwerderecht.
-(2) Wahlen der Gemeindeorgane, konkrete Personalfragen, Gemeindeabgaben, Tarife und Angelegenheiten, die Bescheide erfordern, können nicht Gegenstand einer Volksbefragung, einer Bürgerinitiative sowie einer Volksabstimmung sein.
+(2) Wahlen der Gemeindeorgane, konkrete Personalfragen, Gemeindeabgaben, Tarife, Angelegenheiten, die Bescheide erfordern, sowie Volksabstimmungen nach diesem Gesetz können nicht Gegenstand einer Volksbefragung, einer Bürgerinitiative sowie einer Volksabstimmung sein.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40005237","since":"2005-05-14","amended_by":"LGBl. Nr. 37/2005"} -->
@@ -861,7 +861,7 @@ Für die in den §§ 8 Abs. 3 lit. b und c, 49 Abs. 1 lit. a und b, 50 Abs. 2 li
 (3) Bei Übertretungen nach Abs. 1 lit. e können die betreffenden Stimmzettel für verfallen erklärt werden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"LBG40028402","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
+<!-- {"label":"§ 68","id":"LBG40028836","since":"2025-12-12","amended_by":"LGBl. Nr. 97/2025"} -->
 
 **§ 68**
 **Inkrafttreten, Außerkrafttreten**
@@ -871,6 +871,7 @@ Für die in den §§ 8 Abs. 3 lit. b und c, 49 Abs. 1 lit. a und b, 50 Abs. 2 li
 (4) § 10 Abs. 1 und 5, § 12 Abs. 1, §§ 12a, 16 Abs. 1 und 3, §§ 17, 18, 18a und 19, die Überschrift zu § 20, § 20 Abs. 1, § 21 Abs. 2 bis 5, § 23 Abs. 4, § 28 Abs. 5, § 30 Abs. 3, 6 und 9, § 35 Abs. 2a und 6, § 36 Abs. 1 und 2, § 39 Abs. 2, § 53 Abs. 1 und 5, § 55 Abs. 1, §§ 55a, 58, 62 Abs. 1 und 3, § 65a sowie die Anlagen 1 bis 7 in der Fassung des Gesetzes LGBl. Nr. 104/2022 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (5) § 4 Abs. 2, § 10 Abs. 5, § 11 Abs. 3, § 11a Abs. 4, § 16 Abs. 1 und 2, § 18 Abs. 1, § 23 Abs. 1 und 4, § 24 Abs. 4, § 27 Abs. 2 und 4, § 28 Abs. 3, § 29 Abs. 1, 3 und 4, § 30 Abs. 4 und 8, § 35 Abs. 1 und 4, § 36 Abs. 1, § 37 Abs. 3, § 53 Abs. 5, § 54 Abs. 4, § 54a Abs. 5, § 55 Abs. 1, § 65a sowie die Anlagen 2, 4 und 6 in der Fassung des Gesetzes LGBl. Nr. 10/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (6) § 17 Abs. 4 und 5 sowie § 63 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft.
+(7) § 1 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 97/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40025228","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->

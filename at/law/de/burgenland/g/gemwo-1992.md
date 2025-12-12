@@ -13,7 +13,7 @@ language_status: "official"
 # Gemeindewahlordnung 1992
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12004384","since":"1992-07-01"} -->
+<!-- {"label":"§ 1","id":"LBG40028842","since":"2025-12-12","amended_by":"LGBl. Nr. 97/2025"} -->
 
 **I. Hauptstück**
 **Allgemeines**
@@ -21,13 +21,13 @@ language_status: "official"
 **Anwendungsbereich**
 (1) Die Mitglieder des Gemeinderates und Gemeindevorstandes (Stadtsenates) sowie der Bürgermeister sind in allen Gemeinden des Landes nach den Bestimmungen dieses Gesetzes zu wählen.
 (2) Die Mitglieder des Gemeinderates werden von der Gesamtheit der Wahlberechtigten der Gemeinde auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Verhältniswahlrechtes gewählt.
-(3) Der Bürgermeister wird außer in den Fällen des Abs. 4 von der Gesamtheit der Wahlberechtigten der Gemeinde auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Mehrheitswahlrechtes gewählt.
-(4) Der Bürgermeister wird in folgenden Fällen vom Gemeinderat aus der Mitte seiner Mitglieder gewählt:
+(3) Der Bürgermeister wird außer in den Fällen der Abs. 4 und 5 von der Gesamtheit der Wahlberechtigten der Gemeinde auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Mehrheitswahlrechtes gewählt.
+(4) Der Bürgermeister wird in folgenden Fällen vom Gemeinderat aus der Mitte seiner Mitglieder gemäß § 81 gewählt:
 - 1. wenn kein Wahlvorschlag für die Wahl des Bürgermeisters kundzumachen ist (§ 44 Abs. 6);
 - 2. wenn nur ein Wahlvorschlag für die Wahl des Bürgermeisters kundzumachen ist und der Wahlwerber nicht nach § 72 Abs. 5 als zum Bürgermeister gewählt gilt (§ 72 Abs. 6);
 - 3. wenn auf keine wahlwerbende Partei eines Wahlwerbers für die Wahl des Bürgermeisters ein Mandat zum Gemeinderat entfällt (§ 72 Abs. 7);
-- 4. wenn beide Wahlwerber, zwischen denen eine engere Wahl stattfindet, darauf verzichten, sich dieser Wahl zu stellen oder zwischen dem Tag der ersten Wahl und dem Tag der engeren Wahl sterben (§ 73 Abs. 5 und 6);
-- 5. wenn das Mandat des Bürgermeisters innerhalb eines Jahres vor dem frühestmöglichen Wahltag der allgemeinen Wahlen des Gemeinderates und des Bürgermeisters endet (§ 77 Abs. 3).
+- 4. wenn beide Wahlwerber, zwischen denen eine engere Wahl stattfindet, darauf verzichten, sich dieser Wahl zu stellen oder zwischen dem Tag der ersten Wahl und dem Tag der engeren Wahl sterben (§ 73 Abs. 5 und 6).
+(5) Endet das Mandat des Bürgermeisters innerhalb eines Jahres vor dem frühestmöglichen Wahltag der allgemeinen Wahlen des Gemeinderates und des Bürgermeisters (§ 77 Abs. 3), ist der Bürgermeister vom Gemeinderat gemäß § 81a zu wählen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40005742","since":"2005-09-27","amended_by":"LGBl. Nr. 80/2005"} -->
@@ -921,7 +921,7 @@ Der auf dem Stimmzettel an erster Stelle angeführte Wahlwerber erhält als Fakt
 (4) Wenn nach dieser Berechnung zwei oder mehrere wahlwerbende Gruppen auf einen Gemeinderatssitz denselben Anspruch haben, entscheidet das vom Wahlleiter zu ziehende Los.
 
 ## § 71
-<!-- {"label":"§ 71","id":"LBG40027770","since":"2025-02-19","amended_by":"LGBl. Nr. 10/2005"} -->
+<!-- {"label":"§ 71","id":"LBG40028843","since":"2025-12-12","amended_by":"LGBl. Nr. 97/2025"} -->
 
 **§ 71**
 **Verteilung der Mandate auf die Wahlwerber**
@@ -931,7 +931,7 @@ Der auf dem Stimmzettel an erster Stelle angeführte Wahlwerber erhält als Fakt
 (4) Die beiden restlichen der Partei zufallenden Mandate sind die Vorzugsstimmenmandate. Diese erhalten jene Wahlwerber, denen noch kein Mandat nach Abs. 3 zugewiesen wurde und deren Vorzugsstimmenzahlen größer sind als die der anderen Bewerber ihrer Partei, denen kein Mandat nach Abs. 3 oder 6 zugewiesen wurde. Bei gleichen Vorzugsstimmenzahlen gibt die Listenreihung den Ausschlag.
 (5) Wenn zwei Wahlwerber einer Partei die gleiche Zahl an Wahlpunkten haben, gibt die Listenreihung den Ausschlag.
 (6) Hat der Wahlwerber für die Wahl des Bürgermeisters mehr als die Hälfte der für die Wahl des Bürgermeisters abgegebenen gültigen Stimmen erreicht, oder ist er einer der in die engere Wahl gekommenen Wahlwerber oder gilt er nach § 72 Abs. 3 und 4 als zum Bürgermeister gewählt, so ist ihm jedenfalls zuerst ein Mandat zuzuweisen.
-(7) Wahlwerber, die für die Zuweisung eines Mandats nicht in Betracht kommen, gelten in der Reihenfolge der Größe der von ihnen erreichten Wahlpunkte (§ 66 Abs. 5) als Ersatzmitglieder. Das Ersatzmitglied mit den meisten Wahlpunkten (erstgereihtes Ersatzmitglied) gilt als Ersatzmitglied im Sinne des § 15a der Burgenländischen Gemeindeordnung 2003 - Bgld. GemO 2003, LGBl. Nr. 55/2003, in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 71/2021.
+(7) Wahlwerber, die für die Zuweisung eines Mandats nicht in Betracht kommen, gelten in der Reihenfolge der Größe der von ihnen erreichten Wahlpunkte (§ 66 Abs. 5) als Ersatzmitglieder. Das Ersatzmitglied mit den meisten Wahlpunkten (erstgereihtes Ersatzmitglied) gilt als erstes Ersatzmitglied im Sinne des § 15a der Burgenländischen Gemeindeordnung 2003 - Bgld. GemO 2003, LGBl. Nr. 55/2003, in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 71/2021.
 (8) Die Wahlakten der Gemeindewahlbehörde sind so lange aufzubewahren, bis das Ergebnis der zweitnächstfolgenden allgemeinen Gemeinderats- und Bürgermeisterwahl unanfechtbar feststeht und anschließend zu vernichten. Beilagen gemäß § 67 Abs. 2 Z 3b, 4 bis 6 oder gemäß § 99 Abs. 2 Z 3b, 4 bis 6 sind bereits zu vernichten, sobald das Ergebnis der Wahl unanfechtbar feststeht.
 
 ## § 72
@@ -1055,6 +1055,22 @@ Die Wahl zum Mitglied des Gemeinderates gilt als angenommen, sofern der Gewählt
 (2) Kommt bei der ersten Abstimmung die erforderliche Stimmenmehrheit nicht zustande, ist eine zweite Abstimmung vorzunehmen. Falls sich auch bei dieser nicht die nötige Stimmenmehrheit herausstellt, ist eine engere Wahl durchzuführen. Bei dieser haben sich die Wählenden auf die beiden Personen zu beschränken, die bei der zweiten Abstimmung die relativ meisten Stimmen erhielten. Bei Stimmengleichheit entscheidet das vom an Jahren jüngsten Mitglied des Gemeinderates zu ziehende Los, wer in die engere Wahl einzubeziehen ist. Jede Stimme, die bei der engeren Wahl auf andere Personen fällt, ist ungültig. Ergibt sich bei der engeren Wahl Stimmengleichheit, entscheidet das Los.
 (3) Lehnt der zum Bürgermeister Gewählte ausdrücklich die Annahme dieser Wahl ab, so ist die Wahl abzubrechen und binnen 14 Tagen neuerdings aufgrund derselben Bestimmungen zu veranlassen.
 
+## § 81a
+<!-- {"label":"§ 81a","id":"LBG40028850","since":"2025-12-12","amended_by":"LGBl. Nr. 97/2025"} -->
+
+**§ 81a**
+**Wahl des Bürgermeisters durch den Gemeinderat**
+(1) Die Vorsitzführung in der Sitzung des Gemeinderates zum Tagesordnungspunkt der Wahl des Bürgermeisters durch den Gemeinderat entspricht § 30 der Burgenländischen Gemeindeordnung 2003 - Bgld. GemO 2003, LGBl. Nr. 55/2003, in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 54/2025, bzw. § 8 Abs. 2 oder § 21 Abs. 1 Ruster Stadtrecht 2003-Ruster StR 2003, LGBl. Nr. 57/2003, in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 54/2025 bzw. § 8 Abs. 2 oder § 21 Abs. 1 Eisenstädter Stadtrecht 2003-EisStR 2003, LGBl. Nr. 56/2003, in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 54/2025. Der Vorsitzende hat zwei Vertrauenspersonen aus der Zahl der übrigen Mitglieder des Gemeinderates unter Berücksichtigung der Parteienverhältnisse der Wahl beizuziehen.
+(2) Jedes Gemeinderatsmitglied einer Gemeinderatspartei kann einen Wahlvorschlag für die Wahl des Bürgermeisters in der Sitzung des Gemeinderates dem Vorsitzenden vorlegen. Dieser prüft den Wahlvorschlag, ob die Voraussetzungen der Abs. 3 bis 5 vorliegen. Bei Vorliegen der Voraussetzungen ist der Wahlvorschlag durch den Vorsitzenden nach Anhörung der Vertrauenspersonen zuzulassen.
+(3) Jeder Wahlvorschlag hat
+- 1. die Bezeichnung der Gemeinderatspartei samt allfälliger Kurzbezeichnung und
+- 2. den Familiennamen, Vornamen, das Geburtsdatum, den Geburtsort, den Beruf, die Adresse (wahlrechtsbegründender Wohnsitz) sowie allfällige akademischer Grade des Wahlwerbers zu enthalten.
+(4) Der Wahlwerber, der für die Wahl des Bürgermeisters vorgeschlagen wird, muss hierzu seine Zustimmung schriftlich erklärt haben. Die Erklärung ist dem Wahlvorschlag anzuschließen.
+(5) Der Wahlwerber, der für die Wahl des Bürgermeisters vorgeschlagen wird, muss nicht dem Gemeinderat angehören, jedoch die österreichische Staatsbürgerschaft und die Wählbarkeit gemäß § 19 Abs. 1 besitzen. Der Wahlwerber muss zum Zeitpunkt seiner Wahl in die Gemeinde-Wählerevidenz eingetragen sein.
+(6) Wahlberechtigt sind alle anwesenden Gemeinderatsmitglieder. Die Wahl ist mittels Stimmzettel vorzunehmen. Bei der Prüfung der Stimmzettel ist nach § 81 Abs. 1 vorzugehen. Über die Gültigkeit oder Ungültigkeit der Stimmzettel entscheidet der Vorsitzende nach Anhörung der Vertrauenspersonen.
+(7) Als gewählt ist derjenige anzusehen, auf welchen mehr als die Hälfte der abgegebenen gültigen Stimmen entfällt. Eine engere Wahl ist durchzuführen, wenn bei der ersten Abstimmung nicht die erforderliche Stimmenmehrheit zustande kommt. Bei dieser haben sich die Wählenden auf die beiden Personen zu beschränken, die die meisten Stimmen erhielten. Bei Stimmengleichheit entscheidet das vom an Jahren jüngsten Mitglied des Gemeinderates zu ziehende Los, wer in die engere Wahl einzubeziehen ist. Jede Stimme, die bei der engeren Wahl auf andere Personen fällt, ist ungültig. Sollte auch bei der engeren Wahl keine absolute Mehrheit erreicht werden, ist eine neue Wahl binnen zwei Wochen durchzuführen. Dabei können vorgelegte Wahlvorschläge durch die Gemeinderatsmitglieder unter sinngemäßer Anwendung des Abs. 2 zurückgezogen und auch neue Wahlvorschläge vorgelegt werden.
+(8) Wird nur ein Wahlvorschlag zugelassen, dann erfolgt die Abstimmung über den einen zugelassenen Wahlwerber. Der Stimmzettel hat die Frage „Soll NN das Amt des Bürgermeisters bekleiden?“ und darunter die Worte „Ja“ und „Nein“ zu enthalten. Der Wahlwerber ist als gewählt anzusehen, wenn auf ihn mehr als die Hälfte der abgegebenen gültigen Stimmen entfällt. Gilt der Wahlwerber demnach nicht als zum Bürgermeister gewählt, so ist eine neue Wahl binnen zwei Wochen durchzuführen. Dabei kann der vorgelegte Wahlvorschlag unter sinngemäßer Anwendung des Abs. 2 zurückgezogen und auch neue Wahlvorschläge von den Gemeinderatsmitgliedern vorgelegt werden.
+
 ## § 82
 <!-- {"label":"§ 82","id":"LBG40024297","since":"2021-12-24","amended_by":"LGBl. Nr. 92/2021"} -->
 
@@ -1073,11 +1089,11 @@ Die Wahl zum Mitglied des Gemeinderates gilt als angenommen, sofern der Gewählt
 Über die Durchführung der Wahl des Gemeindevorstandes (Stadtsenates) ist eine Niederschrift aufzunehmen, die vom Leiter der Wahl sowie von sämtlichen anwesenden Mitgliedern des Gemeinderates zu unterfertigen und mit den Akten über die Wahl der Mitglieder des Gemeinderates bei der Gemeinde zu hinterlegen ist.
 
 ## § 84
-<!-- {"label":"§ 84","id":"LBG40015858","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 84","id":"LBG40028844","since":"2025-12-12","amended_by":"LGBl. Nr. 97/2025"} -->
 
 **§ 84**
 **Anfechtung der Vorstandswahl**
-(1) Die Wahl eines aus der Mitte der Mitglieder des Gemeinderates gewählten Bürgermeisters oder der sonstigen Mitglieder des Gemeindevorstandes (Stadtsenates) kann binnen acht Tagen nach der Wahl bei der zuständigen Bezirkswahlbehörde angefochten werden. Hiezu bedarf es eines Antrages von einem Zehntel der Mitglieder des Gemeinderates, mindestens aber von zwei Mitgliedern.
+(1) Die Wahl eines aus der Mitte der Mitglieder des Gemeinderates gewählten Bürgermeisters gemäß § 81, eines vom Gemeinderat gemäß § 81a gewählten Bürgermeisters oder der sonstigen Mitglieder des Gemeindevorstandes (Stadtsenates) kann binnen acht Tagen nach der Wahl bei der zuständigen Bezirkswahlbehörde angefochten werden. Hiezu bedarf es eines Antrages von einem Zehntel der Mitglieder des Gemeinderates, mindestens aber von zwei Mitgliedern.
 (2) (Anm.: entfallen mit LGBl. Nr. 79/2013)
 (3) Eine etwaige Anfechtung der Wahl des Gemeindevorstandes (Stadtsenates) hat keine aufschiebende Wirkung und steht daher der vorzunehmenden Angelobung und dem Antritt des Amtes nicht entgegen.
 
@@ -1127,20 +1143,20 @@ Die Wahl zum Mitglied des Gemeinderates gilt als angenommen, sofern der Gewählt
 - 3. im Falle des Abs. 2 mit der Verkündung des Abstimmungsergebnisses.
 
 ## § 89
-<!-- {"label":"§ 89","id":"LBG12004458","since":"1992-07-01"} -->
+<!-- {"label":"§ 89","id":"LBG40028848","since":"2025-12-12","amended_by":"LGBl. Nr. 97/2025"} -->
 
 **§ 89**
 **Amtsverlust des Bürgermeisters**
 (1) Ein von der Gesamtheit der Wahlberechtigten der Gemeinde gewählter Bürgermeister verliert unbeschadet der Bestimmungen des § 88 Abs. 1 sein Amt als Bürgermeister, wenn er durch Volksabstimmung (§ 92 ff) abgesetzt wird.
-(2) Ein vom Gemeinderat aus der Mitte seiner Mitglieder gewählter Bürgermeister verliert unbeschadet der Bestimmungen des § 88 Abs. 1 sein Amt als Bürgermeister, wenn ihm aufgrund eines schriftlichen Antrages, der vom Bürgermeister in die Tagesordnung der nächsten Gemeinderatssitzung aufzunehmen ist, vom Gemeinderat in geheimer Abstimmung das Mißtrauen ausgesprochen wird. Der Antrag muß von mindestens einem Viertel der Gemeinderatsmitglieder unterfertigt sein.
+(2) Ein vom Gemeinderat gemäß § 81 aus der Mitte seiner Mitglieder gewählter Bürgermeister oder ein vom Gemeinderat gemäß § 81a gewählter Bürgermeister verliert unbeschadet der Bestimmungen des § 88 Abs. 1 sein Amt als Bürgermeister, wenn ihm aufgrund eines schriftlichen Antrages, der vom Bürgermeister in die Tagesordnung der nächsten Gemeinderatssitzung aufzunehmen ist, vom Gemeinderat in geheimer Abstimmung das Misstrauen ausgesprochen wird. Der Antrag muß von mindestens einem Viertel der Gemeinderatsmitglieder unterfertigt sein.
 (3) Während der Beratung und Beschlußfassung über die Anträge nach Abs. 1 und 2 hat der Vizebürgermeister den Vorsitz zu führen. Der erste Vizebürgermeister hat im Falle der Annahme des Antrages nach Abs. 2 sogleich die Geschäfte zu übernehmen und die erforderlichen Maßnahmen zur Durchführung der Nachwahl des Bürgermeisters nach § 90 einzuleiten.
 
 ## § 90
-<!-- {"label":"§ 90","id":"LBG40021071","since":"2019-07-13","amended_by":"LGBl. Nr. 47/2019"} -->
+<!-- {"label":"§ 90","id":"LBG40028846","since":"2025-12-12","amended_by":"LGBl. Nr. 97/2025"} -->
 
 **§ 90**
 **Neubesetzung frei gewordener Ämter**
-(1) Endet das Amt eines vom Gemeinderat aus der Mitte seiner Mitglieder gewählten Bürgermeisters oder eines sonstigen Mitgliedes des Gemeindevorstandes (Stadtsenates) vorzeitig, so ist binnen vier Wochen eine Nachwahl für den restlichen Teil der Funktionsperiode vorzunehmen. Dies gilt auch für die Nachwahl des Bürgermeisters, dessen Amt innerhalb eines Jahres vor dem nach § 3 Abs. 2 Z 1 frühestmöglichen Wahltag endet.
+(1) Endet das Amt eines vom Gemeinderat gemäß § 81 aus der Mitte seiner Mitglieder gewählten Bürgermeisters, eines vom Gemeinderat gemäß § 81a gewählten Bürgermeisters oder eines sonstigen Mitgliedes des Gemeindevorstandes (Stadtsenates) vorzeitig, so ist binnen vier Wochen eine Nachwahl für den restlichen Teil der Funktionsperiode vorzunehmen. Dies gilt auch für die Nachwahl des Bürgermeisters, dessen Amt innerhalb eines Jahres vor dem nach § 3 Abs. 2 Z 1 frühestmöglichen Wahltag endet.
 (2) (Anm.: entfällt mit LGBl. Nr. 47/2019)
 (3) Für die Nachwahlen gelten die §§ 80 Abs. 4 und 81 bis 84 sinngemäß.
 
@@ -1429,7 +1445,7 @@ Die in diesem Gesetz geregelten Angelegenheiten sind, unbeschadet der Zuständig
 Durch dieses Gesetz wird die Richtlinie 2013/19/EU zur Anpassung der Richtlinie 94/80/EG über die Einzelheiten der Ausübung des aktiven und passiven Wahlrechts bei den Kommunalwahlen für Unionsbürger mit Wohnsitz in einem Mitgliedstaat, dessen Staatsangehörigkeit sie nicht besitzen, aufgrund des Beitritts der Republik Kroatien, ABl. Nr. L 158 vom 10.06.2013 S. 231, umgesetzt.
 
 ## § 110
-<!-- {"label":"§ 110","id":"LBG40028395","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
+<!-- {"label":"§ 110","id":"LBG40028847","since":"2025-12-12","amended_by":"LGBl. Nr. 97/2025"} -->
 
 **§ 110**
 **Inkrafttreten, Außerkrafttreten**
@@ -1447,6 +1463,8 @@ Durch dieses Gesetz wird die Richtlinie 2013/19/EU zur Anpassung der Richtlinie 
 (12) Das Inhaltsverzeichnis, § 5 Abs. 2 und 3, § 6 Abs. 3, § 8 Abs. 1, § 11 Abs. 1, 2, 4, 4a und 5, § 13 Abs. 2, die Überschrift zu § 14, § 14 Abs. 1 bis 3, §§ 15, 15a, 16 Abs. 1 und 2, § 18 Abs. 1, § 19 Abs. 1 und 4, § 21 Abs. 2, § 22 Abs. 1, § 23 Abs. 1, § 24 Abs. 1, § 25 Abs. 1, die Überschrift zu § 27, § 30a Abs. 2 bis 4, § 30b Abs. 1, 2, 6 bis 8, § 41 Abs. 1, § 44 Abs. 8, § 45 Abs. 1 und 2, § 46 Abs. 2 und 4, § 47 Abs. 3, § 49 Abs. 1, § 50 Abs. 1 und 2, § 51 Abs. 2, § 55 Abs. 1, 4 und 6, § 55a Abs. 1 bis 4, § 55b Abs. 1, §§ 55c, 55d, 57 Abs. 7, § 61 Abs. 2, § 62 Abs. 3, die Überschrift zu § 64, § 66 Abs. 1, 2a, 5 und 8, § 69 Abs. 1 und 2, §§ 71, 80 Abs. 5, § 82 Abs. 3, § 87 Abs. 1, § 94 Abs. 1 und 2, § 98 Abs. 1, die Überschrift zum VI. Hauptstück, § 104 Abs. 1 und 2, §§ 104a bis 104c, 107 sowie die Anlagen 1 und 2 in der Fassung des Gesetzes LGBl. Nr. 92/2021 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen §§ 30d und 52 Abs. 4 bis 6.
 (13) Das Inhaltsverzeichnis, § 5 Abs. 2, § 6 Abs. 4, § 7 Abs. 4, § 8 Abs. 4, § 10 Abs. 2, § 11 Abs. 4a und 5, § 13 Abs. 2, § 14 Abs. 1 und 2, § 15a Abs. 7, § 18 Abs. 1, § 19a Abs. 1, § 20 Abs. 6, § 21 Abs. 1, § 22 Abs. 1, § 23 Abs. 6, § 24 Abs. 1, § 27 Abs. 3, § 30a Abs. 2 und 3, § 30b Abs. 1, 2, 3, 4 und 9, § 30c Abs. 2, § 31 Abs. 4, § 38 Abs. 3, § 45 Abs. 5, § 46 Abs. 4, § 47 Abs. 3 und 4, § 50 Abs. 2, § 51 Abs. 2 und 4, § 52 Abs. 3, § 53 Abs. 1, 3 und 4, § 54 Abs. 2 und 3, § 55 Abs. 4, § 55a Abs. 3 und 3a, § 55c Abs. 1 und 3, § 57 Abs. 7, § 66 Abs. 1, 2a, 4, 7 und 8, § 67 Abs. 1, § 68 Abs. 4, § 71 Abs. 4, § 74 Abs. 8, § 80 Abs. 5, die Überschrift zu § 81, § 98 Abs. 1, 2a, 4 und 5, § 99 Abs. 1, 2 und 4, §§ 104, 104b und 107 sowie die Anlagen 1 und 2 in der Fassung des Gesetzes LGBl. Nr. 10/2025 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 55c Abs. 4.
 (14) § 23 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 58/2025 tritt mit 1. September 2025 in Kraft.
+(15) Das Inhaltsverzeichnis, § 1 Abs. 3, 4 und 5, § 71 Abs. 7 zweiter Satz, §§ 81a, 84 Abs. 1, § 89 Abs. 2 und § 90 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 97/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(16) § 71 Abs. 7 letzter Satz und § 87 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 97/2025 treten mit Ablauf des in der nächsten, im Landesgesetzblatt kundgemachten Verordnung der Landesregierung über die Ausschreibung der allgemeinen Wahlen des Gemeinderats und des Bürgermeisters im Land Burgenland festgelegten Wahltags in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40024259","since":"2021-12-24","amended_by":"LGBl. Nr. 92/2021"} -->

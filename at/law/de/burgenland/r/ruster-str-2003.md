@@ -142,14 +142,16 @@ Gemeindemitglieder sind jene österreichischen Staatsbürger, die im Stadtgebiet
 (2) In Sitzungen des Stadtsenats und der Ausschüsse besitzt das Ersatzmitglied keine Vertretungsbefugnis.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40004320","since":"2003-08-15"} -->
+<!-- {"label":"§ 8","id":"LBG40028824","since":"2025-12-12","amended_by":"LGBl. Nr. 97/2025"} -->
 
 **§ 8**
 **Bürgermeister und Stadtsenat**
 (1) Der Stadtsenat besteht aus dem Bürgermeister, dem ersten und zweiten Vizebürgermeister und den übrigen Stadtsenatsmitgliedern. Die Gesamtzahl seiner Mitglieder beträgt fünf. Der nach Abs. 3 dritter Satz nicht stimmberechtigte Bürgermeister ist in die Gesamtzahl nicht mitzuzählen.
 (2) Bei Verhinderung oder Erlöschen seines Amts wird der Bürgermeister durch die Vizebürgermeister nach der Reihenfolge ihrer Wahl vertreten.
 (3) Die Gemeinderatsparteien haben nach Maßgabe ihrer verhältnismäßigen Stärke Anspruch auf Vertretung im Stadtsenat. Gehört der Bürgermeister einer Gemeinderatspartei an, die Anspruch auf Vertretung im Stadtsenat hat, ist dieser in die letzte Zahl der Senatsmitglieder seiner Gemeinderatspartei einzurechnen. Wenn die Gemeinderatspartei, der der Bürgermeister angehört, keinen Anspruch auf Vertretung im Stadtsenat hat, so ist der Bürgermeister im Stadtsenat nicht stimmberechtigt. In diesem Fall ist er beratendes Mitglied des Stadtsenats. Der Bürgermeister führt aber in jedem Fall den Vorsitz im Stadtsenat.
+(3a) Ein Bürgermeister, der im Sinne des § 77 Abs. 3 zweiter Satz in Verbindung mit § 81a Gemeindewahlordnung 1992 - GemWO 1992, LGBl. Nr. 54/1992, in der jeweils geltenden Fassung, gewählt wurde, jedoch nicht dem Gemeinderat angehört, ist einem Bürgermeister, dessen Gemeinderatspartei keinen Anspruch auf Vertretung im Stadtsenat hat, gleichzusetzen.
 (4) Der Bürgermeister wird auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Mehrheitswahlrechts aller österreichischen Staatsbürger, die in der Stadt ihren Wohnsitz haben, und aller Angehörigen eines anderen Mitgliedsstaats der Europäischen Union, die in die Gemeinde-Wählerevidenz eingetragen sind, gewählt. Zum Bürgermeister kann nur ein Wahlwerber gewählt werden, auf dessen wahlwerbende Partei mindestens ein Mandat zum Gemeinderat entfällt und dieser ein Mandat zugewiesen erhält. Die Gemeindewahlordnung kann Ausnahmefälle bestimmen, in denen der Bürgermeister vom Gemeinderat aus der Mitte seiner Mitglieder gewählt wird.
+(4a) Abweichend von Abs. 4 kann in den Fällen des § 77 Abs. 3 zweiter Satz GemWO 1992 vom Gemeinderat jede Person zum Bürgermeister gewählt werden, die die Voraussetzungen des § 81a GemWO 1992 erfüllt. Diese Person gilt jener Gemeinderatspartei als zugerechnet, die im Wahlvorschlag gemäß § 81a Abs. 3 GemWO 1992 enthalten ist.
 (5) Der Bürgermeister und die übrigen Mitglieder des Stadtsenats werden auf die Funktionsdauer des Gemeinderats (§ 7) gewählt. Ihre Funktion beginnt mit ihrer Angelobung und endet, sofern gesetzlich nicht anderes bestimmt ist, mit der Angelobung des Bürgermeisters der neuen Funktionsperiode. Findet eine Gemeinderatswahl mangels Vorliegens eines Wahlvorschlags nicht statt, so endet die Funktionsperiode des Stadtsenats mit Ablauf des vorgesehenen Wahltags.
 (6) Die näheren Bestimmungen über die Wahl des Bürgermeisters (einschließlich Regelungen über den Wohnsitz) und der sonstigen Mitglieder des Stadtsenats sind durch die Gemeindewahlordnung zu treffen.
 
@@ -291,13 +293,13 @@ Die Mitglieder des Gemeinderats (Ersatzmitglieder nach § 7a) können in Angeleg
 (4) Der Bürgermeister hat dem Gemeinderat jährlich über die in seine Zuständigkeit fallenden Angelegenheiten des eigenen Wirkungsbereichs, insbesondere über Stipendien, Subventionen und anderen Zuwendungen sowie Personalangelegenheiten zu berichten.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40004329","since":"2003-08-15"} -->
+<!-- {"label":"§ 17","id":"LBG40028825","since":"2025-12-12","amended_by":"LGBl. Nr. 97/2025"} -->
 
 **§ 17**
 **Amtsenthebung**
 (1) Ein von der Gesamtheit der Wahlberechtigten der Stadt gewählter Bürgermeister verliert sein Amt als Bürgermeister, wenn er durch Volksabstimmung abgesetzt wird. Die Volksabstimmung ist durchzuführen, wenn sie der Gemeinderat aufgrund eines schriftlichen Antrags mit Zweidrittelmehrheit verlangt. Durch einen derartigen Beschluss ist der Bürgermeister an der ferneren Ausübung seines Amts nicht verhindert. Der Antrag auf Durchführung einer Volksabstimmung über die Absetzung des Bürgermeisters muss von mindestens einem Viertel der Gemeinderatsmitglieder unterfertigt sein.
 (2) Haben an der Volksabstimmung über die Absetzung des Bürgermeisters mindestens 40 % der zum Gemeinderat Wahlberechtigten teilgenommen und lautet mehr als die Hälfte der abgegebenen gültigen Stimmen auf „Ja“, so gilt der Bürgermeister mit Kundmachung des Abstimmungsergebnisses an der Amtstafel als abgesetzt.
-(3) Ein vom Gemeinderat aus der Mitte seiner Mitglieder gewählter Bürgermeister verliert sein Amt als Bürgermeister, wenn ihm aufgrund eines schriftlichen Antrags vom Gemeinderat in geheimer Abstimmung das Misstrauen ausgesprochen wird. Der Misstrauensantrag muss von mindestens einem Viertel der Gemeinderatsmitglieder unterfertigt sein.
+(3) Ein vom Gemeinderat aus der Mitte seiner Mitglieder oder gemäß § 8 Abs. 4a gewählter Bürgermeister verliert sein Amt als Bürgermeister, wenn ihm aufgrund eines schriftlichen Antrags vom Gemeinderat in geheimer Abstimmung das Misstrauen ausgesprochen wird. Der Misstrauensantrag muss von mindestens einem Viertel der Gemeinderatsmitglieder unterfertigt sein.
 (4) Der Bürgermeister hat einen Antrag nach Abs. 1 oder 3 in die Tagesordnung der nächsten Gemeinderatssitzung aufzunehmen. Während der Beratung und Beschlussfassung über diese Anträge hat der Vizebürgermeister den Vorsitz zu führen.
 (5) Die näheren Bestimmungen betreffend den Amtsverlust des Bürgermeisters enthält die Gemeindewahlordnung.
 
@@ -327,11 +329,11 @@ Die Mitglieder des Gemeinderats (Ersatzmitglieder nach § 7a) können in Angeleg
 (2) Der Bürgermeister darf hiebei weder den Voranschlag noch den Stellenplan, noch den Flächenwidmungsplan noch den Bebauungsplan ändern.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40018614","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
+<!-- {"label":"§ 21","id":"LBG40028826","since":"2025-12-12","amended_by":"LGBl. Nr. 97/2025"} -->
 
 **§ 21**
 **Verhinderung des Bürgermeisters**
-(1) Sind sowohl der Bürgermeister als auch alle Vizebürgermeister zur Ausübung ihres Amts nicht in der Lage, so kommt dem Stadtsenatsmitglied mit der längsten Funktionsdauer im Stadtsenat - mangels eines solchen dem Gemeinderat mit der längsten Funktionsdauer im Gemeinderat - jener Gemeinderatspartei, der der Bürgermeister angehört, die Funktion des Vertreters des Bürgermeisters zu. Bei gleicher Funktionsdauer ist das an Jahren älteste Stadtsenats- oder Gemeinderatsmitglied jener Gemeinderatspartei, der der Bürgermeister angehört, heranzuziehen.
+(1) Sind sowohl der Bürgermeister als auch alle Vizebürgermeister zur Ausübung ihres Amts nicht in der Lage, so kommt dem Stadtsenatsmitglied mit der längsten Funktionsdauer im Stadtsenat - mangels eines solchen dem Gemeinderat mit der längsten Funktionsdauer im Gemeinderat - jener Gemeinderatspartei, der der Bürgermeister angehört oder zugerechnet wird, die Funktion des Vertreters des Bürgermeisters zu. Bei gleicher Funktionsdauer ist das an Jahren älteste Stadtsenats- oder Gemeinderatsmitglied jener Gemeinderatspartei, der der Bürgermeister angehört oder zugerechnet wird, heranzuziehen.
 (2) Als Vorstand des Magistrats kann der Bürgermeister auch durch den Magistratsdirektor vertreten werden.
 
 ## § 22
@@ -351,11 +353,11 @@ Die Mitglieder des Stadtsenats haben den Bürgermeister in der Ausübung seiner 
 (3) Der Bürgermeister kann einzelne Gruppen von Angelegenheiten des übertragenen Wirkungsbereichs - unbeschadet seiner Verantwortlichkeit - wegen ihres sachlichen Zusammenhangs mit den Angelegenheiten des eigenen Wirkungsbereichs Mitgliedern des Stadtsenats zur Besorgung in seinem Namen übertragen. In diesen Angelegenheiten sind die betreffenden Mitlieder des Stadtsenats an die Weisungen des Bürgermeisters gebunden und nach § 45 Abs. 2 verantwortlich.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40018615","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
+<!-- {"label":"§ 24","id":"LBG40028827","since":"2025-12-12","amended_by":"LGBl. Nr. 97/2025"} -->
 
 **§ 24**
 **Stadtbezirksvorsteher und Stadtbezirksausschuss**
-(1) Für jeden Stadtbezirk (§ 2 Abs. 2) kann ein Stadtbezirksvorsteher bestellt werden. In jenem Stadtbezirk, in dem der Bürgermeister seinen Wohnsitz hat, kann entweder der Bürgermeister die Funktion des Stadtbezirksvorstehers selbst wahrnehmen oder kann der Bürgermeister ein im Stadtbezirk wohnhaftes Mitglied des Stadtsenats zum Stadtbezirksvorsteher bestellen. In allen anderen Stadtbezirken kann der Bürgermeister ein im betreffenden Stadtbezirk (§ 2 Abs. 2) wohnhaftes Mitglied des Gemeinderats zum Stadtbezirksvorsteher bestellen. Für den Fall, dass sich kein im Stadtbezirk wohnhaftes Mitglied des Gemeinderats bereit erklärt, diese Funktion zu übernehmen, kann der Bürgermeister eine Person, die das passive Wahlrecht zum Gemeinderat besitzt und ihren Wohnsitz in dem Stadtbezirk hat, für den sie bestellt wird, zum Stadtbezirksvorsteher bestellen.
+(1) Für jeden Stadtbezirk (§ 2 Abs. 2) kann ein Stadtbezirksvorsteher bestellt werden. In jenem Stadtbezirk, in dem der Bürgermeister seinen Wohnsitz hat, kann der Bürgermeister die Funktion des Stadtbezirksvorstehers selbst wahrnehmen. In allen anderen Stadtbezirken oder für den Fall, dass der Bürgermeister die Funktion des Stadtbezirksvorstehers nicht selbst wahrnimmt, kann nur eine Person zum Stadtbezirksvorstehers bestellt werden, die das passive Wahlrecht zum Gemeinderat besitzt und ihren Wohnsitz in dem Stadtbezirk hat, für den sie bestellt wird. Nach Möglichkeit ist ein im betreffenden Stadtbezirk (§ 2 Abs. 2) wohnhaftes Mitglied des Gemeinderats zu bestellen.
 (2) Der Stadtbezirksvorsteher wird vom Bürgermeister für die Dauer seiner Funktionsperiode bestellt. Der Stadtbezirksvorsteher kann vom Bürgermeister jederzeit abberufen werden. Die Bestellung oder Abberufung wird mit der Kundmachung nach Abs. 7 wirksam. Der Bürgermeister hat die Bestellung oder Abberufung des Stadtbezirksvorstehers vor der Kundmachung dem Gemeinderat zur Kenntnis zu bringen.
 (3) Zur Beratung und Unterstützung des Stadtbezirksvorstehers ist der Stadtbezirksausschuss berufen. Der Stadtbezirksausschuss besteht aus dem Stadtbezirksvorsteher als Vorsitzendem und weiteren vom Gemeinderat auf Grund eines Vorschlags der Gemeinderatsparteien zu bestellenden Mitgliedern. Die Zahl der Mitglieder des Stadtbezirksausschusses wird vom Gemeinderat bestimmt, wobei diese ungerade zu sein hat, drei nicht unterschreiten und die Hälfte der Zahl der Mitglieder des Gemeinderats nicht überschreiten darf. Der Stadtbezirksvorsteher und die weiteren Mitglieder des Stadtbezirksausschusses sind nach jeder Gemeinderatswahl neu zu bestellen. Die weiteren Mitglieder sind nach den Grundsätzen des Verhältniswahlrechts auf die Funktionsdauer des Gemeinderats zu bestellen, wobei das Ergebnis der letzten Gemeinderatswahl - in Stadtbezirken, die in einen oder in mehrere Wahlsprengel eingeteilt waren, das Wahlergebnis im betreffenden Stadtbezirk - maßgebend ist; dabei ist der Stadtbezirksvorsteher in die Zahl der der Gemeinderatspartei des Bürgermeisters zustehenden Mitglieder einzurechnen. Die Mitglieder des Stadtbezirksausschusses müssen ihren Wohnsitz im betreffenden Stadtbezirk haben. Die im Stadtbezirk wohnhaften Mitglieder des Gemeinderats können an den Sitzungen des Stadtbezirksausschusses mit beratender Stimme teilnehmen. Das Verfahren über die Einberufung und die Sitzungen des Stadtbezirksausschusses ist vom Gemeinderat festzulegen.
 (4) Der Stadtbezirksvorsteher hat den Bürgermeister bei seiner Amtsführung in jenen Angelegenheiten, die sich auf den Stadtbezirk beziehen, zu unterstützen. Er hat dem Bürgermeister über die kommunalen Erfordernisse des Stadtbezirks laufend zu berichten und ihm geeignet erscheinende Vorschläge zu erstatten.
@@ -383,7 +385,7 @@ Die Mitglieder des Stadtsenats haben den Bürgermeister in der Ausübung seiner 
 (4) Der Gemeindejugendreferent kann vom Bürgermeister jederzeit abberufen werden. Die Bestellung oder die Abberufung ist durch Anschlag an der Amtstafel kundzumachen und wird jeweils mit Beginn der Kundmachung wirksam. Der Bürgermeister hat die Bestellung und die Abberufung des Gemeindejugendreferenten vor der Kundmachung dem Gemeinderat zur Kenntnis zu bringen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40021564","since":"2020-01-01","amended_by":"LGBl. Nr. 72/2019"} -->
+<!-- {"label":"§ 26","id":"LBG40028828","since":"2025-12-12","amended_by":"LGBl. Nr. 97/2025"} -->
 
 **4. Abschnitt**
 **Magistrat**
@@ -400,6 +402,7 @@ Die Mitglieder des Stadtsenats haben den Bürgermeister in der Ausübung seiner 
 - 5. die Zuerkennung von Stipendien, Subventionen und anderen Zuwendungen bis höchstens 730 Euro im Einzelfall im Rahmen des Voranschlags unter Berücksichtigung der vom Gemeinderat festgelegten Richtlinien;
 - 6. der Abschluss von befristeten Miet- und Pachtverträgen mit Dauer von maximal sechs Monaten.
 (5) Werden nach Abs. 4 Z 2 oder 3 Rechtsgeschäfte abgeschlossen, deren Gegenstände in einem wirtschaftlichen oder funktionellen Zusammenhang stehen, so sind die jährlichen Entgelte hinsichtlich der Wertgrenze zusammenzuzählen.
+(6) Sofern eine Person gemäß § 8 Abs. 3a zum Bürgermeister gewählt wird, ist dem Magistrat mit dem Zeitpunkt der Angelobung dieses Bürgermeisters nur die in Abs. 4 Z 4 normierte Angelegenheit des eigenen Wirkungsbereiches der Stadt zur selbstständigen Erledigung vorbehalten.
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG40004339","since":"2003-08-15"} -->
@@ -409,6 +412,21 @@ Die Mitglieder des Stadtsenats haben den Bürgermeister in der Ausübung seiner 
 (1) Der Magistrat besteht aus dem Bürgermeister als Vorstand sowie dem Magistratsdirektor und den übrigen Bediensteten.
 (2) Dem Magistratsdirektor, der dem Bürgermeister unmittelbar unterstellt ist, obliegt die Leitung des inneren Dienstes des Magistrats. Ihm obliegen insbesondere die Dienstaufsicht über alle Abteilungen des Magistrats sowie die organisatorischen und personellen Maßnahmen, die eine gesetz- und zweckmäßige Verwaltung gewährleisten.
 (3) Der Magistratsdirektor muss ein rechtskundiger Verwaltungsbeamter sein.
+
+## § 27a
+<!-- {"label":"§ 27a","id":"LBG40028837","since":"2025-12-12","amended_by":"LGBl. Nr. 97/2025"} -->
+
+**§ 27a**
+**Amtstafel**
+(1) Es ist eine Amtstafel einzurichten, die für jede Person zugänglich sein muss.
+(2) Die Amtstafel ist so einzurichten, dass Kundmachungen
+- 1. in Papierform unmittelbar ersichtlich sind oder
+- 2. in elektronischer Form unmittelbar ersichtlich sind oder zur Abfrage bereitgehalten werden; dabei ist die Übersichtlichkeit (etwa durch Gliederung und Suchfunktionen) zu gewährleisten.
+In jedem Fall ist die dauerhafte Nachvollziehbarkeit der Kundmachungsdaten in inhaltlicher und zeitlicher Hinsicht sicherzustellen.
+(3) Dokumente, die gemäß Abs. 2 Z 2 in elektronischer Form ersichtlich gemacht oder zur Abfrage bereitgehalten werden, müssen mit einer elektronischen Signatur versehen sein und dürfen nach Erstellung der elektronischen Signatur nicht mehr geändert und während der Frist nach § 79 auch nicht mehr gelöscht werden.
+(4) Die Landesregierung ist ermächtigt, die Ausgestaltung, insbesondere in technischer wie auch inhaltlicher Form, sowie die Datensicherung der in Abs. 2 Z 2 angeführten elektronischen Amtstafel durch Verordnung zu regeln.
+(5) Bestehen sowohl eine elektronische als auch eine nichtelektronische Amtstafel, so ist vom Gemeinderat festzulegen, welche Amtstafel für Kundmachungen genützt werden soll. Bis zur Fassung eines anderslautenden Gemeinderatsbeschlusses sind die Kundmachungen auf der nichtelektronischen Amtstafel rechtsverbindlich.
+(6) Kundmachungen sind nach Möglichkeit zusätzlich auf der Homepage der Stadt zu veröffentlichen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"LBG40004340","since":"2003-08-15"} -->
@@ -459,12 +477,12 @@ Zur Prüfung der Gebarung der Stadt einschließlich der Gebarung der wirtschaftl
 (3) Die Bestimmungen über die Geschäftsführung des Gemeinderats gelten in sinngemäßer Anwendung für die Ersatzmitglieder nach § 7a.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40018620","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
+<!-- {"label":"§ 33","id":"LBG40028829","since":"2025-12-12","amended_by":"LGBl. Nr. 97/2025"} -->
 
 **§ 33**
 **Einberufung des Gemeinderats**
 (1) Der Gemeinderat wird zu einer Sitzung durch den Bürgermeister oder bei dessen Verhinderung durch seinen Stellvertreter, sooft es die Geschäfte erfordern, jedenfalls aber einmal in jedem Vierteljahr, einberufen.
-(2) Der Bürgermeister hat den Gemeinderat innerhalb von acht Tagen einzuberufen, wenn es wenigstens von einem Viertel der Gemeinderatsmitglieder oder von der Aufsichtsbehörde unter Bekanntgabe wenigstens eines Tagesordnungspunkts schriftlich verlangt wird. Diese Sitzung ist spätestens innerhalb von weiteren acht Tagen abzuhalten.
+(2) Der Bürgermeister hat den Gemeinderat einzuberufen, wenn es wenigstens von einem Viertel der Gemeinderatsmitglieder oder von der Aufsichtsbehörde unter Bekanntgabe wenigstens eines Tagesordnungspunkts schriftlich verlangt wird. Die Einberufung des Gemeinderats und die Abhaltung dieser Sitzung hat innerhalb von 16 Tagen ab Einlangen des Verlangens zu erfolgen, wobei die Bestimmungen des Abs. 3 einzuhalten sind.
 (3) Die Einberufung hat gegen Nachweis an die Mitglieder (Ersatzmitglieder nach § 7a) des Gemeinderats unter Bekanntgabe der Tagesordnung schriftlich und derart zu ergehen, dass sie spätestens am achten Tag vor der Sitzung jedem Mitglied (Ersatzmitglied nach § 7a) zukommt. Die Zustellung der Einberufung kann bei Abwesenheit des Mitglieds des Gemeinderats auch an jede volljährige Person, die im gleichen Haushalt lebt, erfolgen.
 (3a) Die Einberufung kann auch in jeder anderen technisch möglichen Weise, insbesondere elektronisch erfolgen, wenn das Mitglied (Ersatzmitglied nach § 7a) des Gemeinderats dieser Übertragungsart schriftlich zugestimmt hat. In diesem Fall genügt die Sendebestätigung als nachweisliche Zustellung.
 (4) Ist die Zustellung nach Abs. 3 nicht möglich, so ist die Einberufung beim Magistrat zu hinterlegen. Diese Hinterlegung ist durch schriftliche Mitteilung am Wohnsitz des Gemeinderatsmitglieds bekannt zu geben. Die Mitteilung ist in den Briefkasten einzuwerfen oder, wenn dies nicht möglich ist, an der Eingangstür zu befestigen.
@@ -518,11 +536,11 @@ Zur Prüfung der Gebarung der Stadt einschließlich der Gebarung der wirtschaftl
 (2) War der ordnungsgemäß einberufene Gemeinderat nicht beschlussfähig, kann unter Berufung hierauf für die gleichen Verhandlungsgegenstände eine neuerliche Sitzung einberufen werden. Eine solche Sitzung ist einzuberufen, wenn dies von mindestens einem Viertel der Gemeinderatsmitglieder oder von der Aufsichtsbehörde verlangt wird. Der Gemeinderat ist in diesem Falle beschlussfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist. Sind bei einer solchen Sitzung jedoch die Voraussetzungen des Abs. 1 erfüllt, so können auch andere Verhandlungsgegenstände durch einstimmigen Beschluss des Gemeinderats nachträglich auf die Tagesordnung gesetzt werden (§ 35 Abs. 2).
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40004351","since":"2003-08-15"} -->
+<!-- {"label":"§ 39","id":"LBG40028830","since":"2025-12-12","amended_by":"LGBl. Nr. 97/2025"} -->
 
 **§ 39**
 **Abstimmung**
-(1) Zu einem gültigen Beschluss ist, soweit dieses Verfassungsgesetz nicht anderes bestimmt, die einfache Mehrheit der in beschlussfähiger Anzahl anwesenden Stimmberechtigten erforderlich. Stimmenthaltung gilt als Ablehnung. Die Abstimmung erfolgt durch Erheben einer Hand. Wenn es der Gemeinderat beschließt oder wenn dies gesetzlich festgelegt ist, hat die Abstimmung geheim oder namentlich zu erfolgen. Bei Entscheidungen über finanzielle Angelegenheiten der Stadt und bei Gegenständen, die die Erlassung von Bescheiden zum Inhalt haben, ist eine geheime Abstimmung nicht zulässig. Der Vorsitzende stimmt zuletzt ab. Bei Stimmengleichheit gilt der Antrag als abgelehnt. Entsteht bei Entscheidungen, die die Erlassung von Bescheiden zum Gegenstand haben, Stimmengleichheit, so gilt als beschlossen, wofür der Vorsitzende gestimmt hat.
+(1) Zu einem gültigen Beschluss ist, soweit dieses Verfassungsgesetz nicht anderes bestimmt, die einfache Mehrheit der in beschlussfähiger Anzahl anwesenden Stimmberechtigten erforderlich. Stimmenthaltung gilt als Ablehnung. Die Abstimmung erfolgt durch Erheben einer Hand. Wenn es der Gemeinderat beschließt oder wenn dies gesetzlich festgelegt ist, hat die Abstimmung geheim oder namentlich zu erfolgen. Bei Entscheidungen über finanzielle Angelegenheiten der Stadt und bei Gegenständen, die die Erlassung von Bescheiden zum Inhalt haben, ist eine geheime Abstimmung nicht zulässig. Der Vorsitzende stimmt zuletzt ab. Bei Stimmengleichheit gilt der Antrag als abgelehnt. Entsteht bei Entscheidungen, die die Erlassung von Bescheiden zum Gegenstand haben, Stimmengleichheit, so gilt als beschlossen, wofür der Vorsitzende gestimmt hat. Einem Bürgermeister gemäß § 8 Abs. 4a kommt kein Stimmrecht im Gemeinderat zu. Dieser hat sich bei Entscheidungen, die die Erlassung von Bescheiden zum Gegenstand haben, gemäß § 21 vertreten zu lassen.
 (2) Wahlen und Abstimmungen über die Besetzung von Dienstposten dürfen nur mit Stimmzettel vorgenommen werden.
 (3) Alle Mitglieder haben ihr Stimmrecht persönlich auszuüben. Die Abgabe der Stimme erfolgt durch Bejahung oder Verneinung des Antrags ohne Begründung.
 
@@ -681,11 +699,11 @@ verlangt wird. Die Volksbefragung ist mit Verordnung des Gemeinderats anzuordnen
 Jedermann hat das Recht, Petitionen an die Stadt zu richten und bei den Organen der Stadt in Angelegenheiten des eigenen Wirkungsbereichs der Stadt Beschwerden zu erheben.
 
 ## § 53
-<!-- {"label":"§ 53","id":"LBG40004365","since":"2003-08-15"} -->
+<!-- {"label":"§ 53","id":"LBG40028831","since":"2025-12-12","amended_by":"LGBl. Nr. 97/2025"} -->
 
 **§ 53**
 **Gemeinsame Bestimmungen**
-(1) Wahlen der Stadtorgane, konkrete Personalfragen, Abgaben, Tarife und Angelegenheiten, die Bescheide erfordern, können nicht Gegenstand einer Gemeindeversammlung, einer Volksbefragung, einer Bürger-initiative sowie einer Volksabstimmung sein. § 17 Abs. 1 und 2 bleibt unberührt.
+(1) Wahlen der Stadtorgane, konkrete Personalfragen, Abgaben, Tarife und Angelegenheiten, die Bescheide erfordern, sowie Volksabstimmungen können nicht Gegenstand einer Gemeindeversammlung, einer Volksbefragung, einer Bürgerinitiative sowie einer Volksabstimmung sein. § 17 Abs. 1 und 2 bleibt unberührt.
 (2) Die näheren Bestimmungen über die Gemeindeversammlung, die Volksbefragung, die Bürgerinitiative, die Volksabstimmung sowie das Petitions- und Beschwerderecht enthält das Burgenländische Gemeindevolksrechtegesetz, LGBl. Nr. 55/1988, in der jeweils geltenden Fassung.
 
 ## § 54
@@ -900,11 +918,12 @@ Verpflichtungen zu erfüllen sowie die laufenden Ausgaben zu leisten, die bei sp
 (4) Wenn in Fällen äußerster Dringlichkeit bei Gefahr im Verzug die rechtzeitige Einholung eines Gemeinderatsbeschlusses ohne großen Schaden nicht möglich ist, darf der Bürgermeister nach Anhörung sämtlicher zur Verfügung stehender Mitglieder des Gemeinderats die dringend notwendigen Aufwendungen und Auszahlungen gemäß § 67 unter eigener Verantwortlichkeit anordnen, muss jedoch unverzüglich die nachträgliche Genehmigung des Gemeinderats erwirken.
 
 ## § 69
-<!-- {"label":"§ 69","id":"LBG40024561","since":"2023-01-01","amended_by":"LGBl. Nr. 18/2022"} -->
+<!-- {"label":"§ 69","id":"LBG40028832","since":"2025-12-12","amended_by":"LGBl. Nr. 97/2025"} -->
 
 **§ 69**
 **Aufnahme von Darlehen**
-(1) Darlehen dürfen nur für Auszahlungen aus der investiven Gebarung des Finanzierungsvoranschlags für im Nachweis der Investitionstätigkeit dargestellte Projekte aufgenommen werden, wenn eine anderweitige Bedeckung fehlt und die Verzinsung und Tilgung des aufzunehmenden Darlehens die Erfüllung der der Stadt obliegenden gesetzlichen Aufgaben und der privatrechtlichen Verpflichtungen nicht gefährdet.
+(1) Darlehen dürfen, ausgenommen des Abs. 1a, nur für Auszahlungen aus der investiven Gebarung des Finanzierungsvoranschlags für im Nachweis der Investitionstätigkeit dargestellte Projekte aufgenommen werden, wenn eine anderweitige Bedeckung fehlt und die Verzinsung und Tilgung des aufzunehmenden Darlehens die Erfüllung der der Stadt obliegenden gesetzlichen Aufgaben und der privatrechtlichen Verpflichtungen nicht gefährdet.
+(1a) Im Falle einer Haushaltskonsolidierung im Sinne des 6. Abschnitts der Gemeindehaushaltsordnung 2020 - GHO 2020, LGBl. Nr. 102/2019, in der Fassung der Verordnung LGBl. Nr. 65/2021, dürfen Darlehen auch für Auszahlungen der operativen Gebarung des Finanzierungsvoranschlags aufgenommen werden, wenn eine anderweitige Bedeckung fehlt und die Verzinsung und Tilgung des aufzunehmenden Darlehens die Erfüllung der der Stadt obliegenden gesetzlichen Aufgaben und der privatrechtlichen Verpflichtungen nicht gefährdet. Die Aufnahme von mehr als einem Darlehen innerhalb eines Zeitraumes von fünf Jahren ab erstmaliger Darlehensaufnahme ist unzulässig. Die Tilgung des aufzunehmenden Darlehens ist im Haushaltskonsolidierungskonzept gemäß § 58 GHO 2020 zu berücksichtigen.
 (2) Darlehen, die das nach dem Voranschlags- und Rechnungsquerschnitt zu ermittelnde Finanzierungssaldo (Maastricht-Ergebnis) nachteilig verändern, dürfen nur aufgenommen werden, wenn
 - 1. sie den Grundsätzen über die Haushaltskoordinierung entsprechen, die das nach der Vereinbarung zwischen dem Bund, den Ländern und den Gemeinden über einen Stabilitätspakt 2012 - ÖStP 2012, LGBl. Nr. 5/2013, eingerichtete Koordinationskomitee des Landes festlegt, und
 - 2. die Prüfung aller anderen Finanzierungsmöglichkeiten sie unumgänglich erscheinen lässt.
@@ -959,7 +978,7 @@ Verpflichtungen zu erfüllen sowie die laufenden Ausgaben zu leisten, die bei sp
 Alle Geschäftsfälle der Ergebnis-, Finanzierungs- und Vermögensrechnung sowie der nicht voranschlagswirksamen Gebarung der Gemeinde sind in zeit- und sachgeordneter Reihenfolge in der dem Voranschlag entsprechenden Ordnung festzuhalten. Die Buchführung ist so einzurichten, dass sie als Grundlage für die Prüfung der liquiden Mittel und für die Erstellung des Rechnungsabschlusses herangezogen werden kann.
 
 ## § 75
-<!-- {"label":"§ 75","id":"LBG40021577","since":"2020-01-01","amended_by":"LGBl. Nr. 72/2019"} -->
+<!-- {"label":"§ 75","id":"LBG40028833","since":"2025-12-12","amended_by":"LGBl. Nr. 97/2025"} -->
 
 **§ 75**
 **Prüfungsausschuss**
@@ -968,13 +987,13 @@ Alle Geschäftsfälle der Ergebnis-, Finanzierungs- und Vermögensrechnung sowie
 - 2. der in der Verwaltung der Stadt stehenden selbständigen Fonds und Stiftungen,
 - 3. der wirtschaftlichen Unternehmungen gemäß § 60 Abs. 1 und
 - 4. der Unternehmungen gemäß § 60 Abs. 2, die unter beherrschendem Einfluss der Stadt stehen.
-Zu diesem Zweck hat er aus seiner Mitte nach den Grundsätzen des § 31 Abs. 2 einen Prüfungsausschuss zu wählen, wobei diesem von jeder Gemeinderatspartei mindestens ein Mitglied anzugehören hat. Die restlichen Mitglieder sind nach den Grundsätzen der Verhältniswahl (Methode nach d'Hondt) zu bestellen. Gehört der Bürgermeister der stärksten Gemeinderatspartei an, so ist der Obmann des Prüfungsausschusses auf Vorschlag der zweitstärksten Gemeinderatspartei, der Obmannstellvertreter auf Vorschlag der stärksten Gemeinderatspartei zu bestellen. Gehört der Bürgermeister nicht der stärksten Gemeinderatspartei an, so ist der Obmann auf Vorschlag dieser Gemeinderatspartei und der Obmannstellvertreter auf Vorschlag der zweitstärksten Gemeinderatspartei zu bestellen. Der Prüfungsausschuss hat die Aufgabe festzustellen, ob die Gebarung den Gesetzen und sonstigen Vorschriften entspricht und ob sie wirtschaftlich, zweckmäßig, sparsam und richtig geführt wird. Mitglieder des Stadtsenats, der Kassenführer, der Stadtbezirksvorsteher, dem ein Anordnungsrecht (§ 68 Abs. 1 und 2) zusteht, und Gemeindebedienstete dürfen dem Prüfungsausschuss nicht angehören.
+Zu diesem Zweck hat er aus seiner Mitte nach den Grundsätzen des § 31 Abs. 2 einen Prüfungsausschuss zu wählen, wobei diesem von jeder Gemeinderatspartei mindestens ein Mitglied anzugehören hat. Die restlichen Mitglieder sind nach den Grundsätzen der Verhältniswahl (Methode nach d'Hondt) zu bestellen. Gehört der Bürgermeister der stärksten Gemeinderatspartei an oder ist dieser zuzurechnen, so ist der Obmann des Prüfungsausschusses auf Vorschlag der zweitstärksten Gemeinderatspartei, der Obmannstellvertreter auf Vorschlag der stärksten Gemeinderatspartei zu bestellen. Gehört der Bürgermeister nicht der stärksten Gemeinderatspartei an oder ist dieser zuzurechnen, so ist der Obmann auf Vorschlag dieser Gemeinderatspartei und der Obmannstellvertreter auf Vorschlag der zweitstärksten Gemeinderatspartei zu bestellen. Der Prüfungsausschuss hat die Aufgabe festzustellen, ob die Gebarung den Gesetzen und sonstigen Vorschriften entspricht und ob sie wirtschaftlich, zweckmäßig, sparsam und richtig geführt wird. Mitglieder des Stadtsenats, der Kassenführer, der Stadtbezirksvorsteher, dem ein Anordnungsrecht (§ 68 Abs. 1 und 2) zusteht, und Gemeindebedienstete dürfen dem Prüfungsausschuss nicht angehören.
 (2) Die Überprüfung ist - ausgenommen im Fall von Abs. 2a - mindestens vierteljährlich, außerdem bei jedem Wechsel in der Person des Bürgermeisters oder des Kassenführers vorzunehmen.
 (2a) Die Überprüfung von Unternehmungen gemäß § 60 Abs. 2, die unter beherrschendem Einfluss der Stadt stehen, durch den Prüfungsausschuss entfällt, wenn eine zumindest jährliche Überprüfung durch hiezu beruflich Befugte gesetzlich, vertraglich oder satzungsgemäß vorgesehen ist. In diesem Fall ist der Prüfbericht des beruflich Befugten nach dessen Erstellung dem Gemeinderat spätestens bei der Behandlung des Rechnungsabschlusses der Stadt vorzulegen.
 (3) Der Obmann des Prüfungsausschusses hat die Tagesordnung für die Prüfungsausschusssitzung festzusetzen, die Sitzung einzuberufen und den Vorsitz zu führen.
 (3a) Jedes Mitglied des Prüfungsausschusses hat das Recht, beim Obmann des Prüfungsausschusses schriftlich die Aufnahme eines Tagesordnungspunkts zu verlangen. Der Obmann des Prüfungsausschusses ist in diesem Fall verpflichtet, diesen Tagesordnungspunkt auf die Tagesordnung der nächstfolgenden Sitzung des Prüfungsausschusses zu setzen.
 (4) Die Mitglieder des Prüfungsausschusses haben das Recht, während der Sitzung in die verhandlungsgegenständlichen Akte in Papierform oder nach Möglichkeit elektronisch Einsicht zu nehmen.
-(4a) War der ordnungsgemäß einberufene Prüfungsausschuss nicht beschlussfähig, kann unter Berufung hierauf für die gleichen Verhandlungsgegenstände eine neuerliche Sitzung einberufen werden. Eine solche Sitzung ist einzuberufen, wenn dies von einem Mitglied des Prüfungsausschusses verlangt wird. Diese Sitzung ist vom Obmann des Prüfungsausschusses innerhalb von acht Tagen einzuberufen und innerhalb weiterer acht Tage abzuhalten. Der Prüfungsausschuss ist bei diesen Sitzungen beschlussfähig, sofern mindestens ein Mitglied des Prüfungsausschusses anwesend ist.
+(4a) War der ordnungsgemäß einberufene Prüfungsausschuss nicht beschlussfähig, sind die Bestimmungen des § 38 Abs. 2 mit der Maßgabe sinngemäß anzuwenden, dass eine solche Sitzung einzuberufen ist, wenn dies von einem Mitglied des Prüfungsausschusses verlangt wird und der Prüfungsausschuss in diesem Falle beschlussfähig ist, sofern mindestens ein Mitglied des Prüfungsausschusses anwesend ist.
 (5) Die mit der Führung der verhandlungsgegenständlichen Angelegenheiten betrauten Organe und Gemeindebediensteten sind verpflichtet den Prüfungsausschussmitgliedern jede gewünschte Auskunft zu geben.
 (6) Ein Tagesordnungspunkt kann nur dann vertagt werden, wenn der Prüfungsausschuss dies einstimmig beschließt.
 (7) Über das Ergebnis der Prüfung hat der Prüfungsausschuss dem Gemeinderat einen schriftlichen Bericht vorzulegen. Der Minderheit bleibt es unbenommen, ihre von der Mehrheit des Ausschusses abweichende Anschauung als Minderheitsbericht dem Gemeinderat vorzulegen. Vor der Vorlage des Prüfungsausschussberichts bzw. des Minderheitsberichts an den Gemeinderat ist dem Bürgermeister und dem Kassenführer (Stadtkassier) Gelegenheit zu geben, innerhalb von zwei Wochen eine schriftliche Äußerung abzugeben. Die Äußerung ist dem Bericht anzuschließen.
@@ -1208,7 +1227,7 @@ Die in diesem Gesetz verwendeten geschlechtsspezifischen Begriffe und Bezeichnun
 (4) Auf alle Maßnahmen, die das Haushaltsjahr 2019 betreffen, sind die Bestimmungen dieses Landesverfassungsgesetzes in der Fassung LGBl. Nr. 83/2016 anzuwenden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"LBG40028337","since":"2025-09-01","amended_by":"LGBl. Nr. 54/2025"} -->
+<!-- {"label":"§ 95","id":"LBG40028834","since":"2025-12-12","amended_by":"LGBl. Nr. 97/2025"} -->
 
 **§ 95**
 **Inkrafttreten und Außerkrafttreten von Bestimmungen**
@@ -1225,6 +1244,8 @@ Die in diesem Gesetz verwendeten geschlechtsspezifischen Begriffe und Bezeichnun
 (11) § 32 Abs. 4 und 5 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 14/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft.
 (12) § 69 Abs. 5 und § 71 Abs. 4 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 18/2022 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
 (13) Das Inhaltsverzeichnis, § 8a, § 9 Abs. 1, § 11 samt Überschrift, § 37 Abs. 2, § 50 Abs. 4 und § 95 Abs. 12 in der Fassung des Gesetzes LGBl. Nr. 54/2025 treten mit 1. September 2025 in Kraft.
+(14) Das Inhaltsverzeichnis, § 8 Abs. 3a und 4a, § 17 Abs. 3, § 21 Abs. 1, § 24 Abs. 1, § 26 Abs. 6, §§ 27a, 33 Abs. 2, § 39 Abs. 1, § 53 Abs. 1, § 69 Abs. 1 und 1a und § 75 Abs. 1 und 4a in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 97/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(15) § 7a in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 97/2025 tritt mit Ablauf des in der nächsten, im Landesgesetzblatt kundgemachten Verordnung der Landesregierung über die Ausschreibung der allgemeinen Wahlen des Gemeinderats und des Bürgermeisters im Land Burgenland festgelegten Wahltags in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"LBG40004305","since":"2003-08-15"} -->
