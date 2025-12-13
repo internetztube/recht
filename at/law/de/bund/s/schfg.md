@@ -13,7 +13,7 @@ language_status: "official"
 # Schifffahrtsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40270546","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
+<!-- {"label":"§ 1","id":"NOR40272799","since":"2025-12-13","amended_by":"BGBl. I Nr. 86/2025"} -->
 
 **1. Teil**
 **Allgemeine Bestimmungen**
@@ -21,7 +21,7 @@ language_status: "official"
 § 1. (1) Dieses Bundesgesetz gilt für öffentliche fließende Gewässer (§ 2 des Wasserrechtsgesetzes 1959, BGBl. Nr. 215) sowie für die in der Anlage 1 zu diesem Bundesgesetz angeführten öffentlichen Gewässer und Privatgewässer.
 (2) Dieses Bundesgesetz gilt für sonstige schiffbare Privatgewässer, soweit in den §§ 3 Abs. 2, 45 Abs. 2, 90 Abs. 2, 99 Abs. 2 und 116 Abs. 2 nichts anderes bestimmt ist.
 (3) Der 4. und 7. Teil gelten nach Maßgabe der §§ 74 bzw. 116 Abs. 1 auch für ausländische Binnengewässer.
-(4) Vom 2., 6. und 7. Teil gelten nur die § 5 Abs. 8, § 6 Abs. 2 bis 9, § 26 Abs. 3 und 4, § 37 Abs. 1 und 2, § 38 Abs. 1 bis 3 und 7a, § 42 Abs. 2 Z 3, 3a und 8, § 107, § 109 Abs. 7, § 118, § 125 sowie § 154 Abs. 6 für den Bodensee und den Alten Rhein von seiner Mündung bis zur Straßenbrücke Rheineck-Gaißau sowie für den Neuen Rhein von der Mündung in den Bodensee bis zur Straßenbrücke Hard-Fußach .
+(4) Vom 2., 6. und 7. Teil gelten nur die §§ 5 Abs. 8, 6 Abs. 2 bis 8, 13 Abs. 6, 26 Abs. 3 und 4, 37 Abs. 1 und 2, 38 Abs. 1 bis 3, 42 Abs. 2 Z 3 und 8, 107, 109 Abs. 7, 118, 125 und 154 Abs. 6 für den Bodensee und den Alten Rhein von seiner Mündung bis zur Straßenbrücke Rheineck-Gaissau sowie für den Neuen Rhein von der Mündung in den Bodensee bis zur Straßenbrücke Hard-Fussach.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40270547","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
@@ -362,10 +362,10 @@ verfügen sowie das 18. Lebensjahr vollendet haben. Im Fall von geführten Toure
 (3) Im Falle eines Einsatzes des Bundesheeres gemäß § 2 Abs. 1 lit. a oder b des Wehrgesetzes 2001 oder eines Einsatzes von Organen des öffentlichen Sicherheitsdienstes gemäß § 13 Abs. 5 haben die Organe der Schifffahrtsaufsicht die in Abs. 2 genannten Maßnahmen auf Ersuchen des zuständigen Militärkommandos oder der zuständigen Sicherheitsbehörde zu treffen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40208836","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
+<!-- {"label":"§ 23","id":"NOR40272800","since":"2025-12-13","amended_by":"BGBl. I Nr. 86/2025"} -->
 
 **Verordnungen, die nicht durch Schifffahrtszeichen kundgemacht werden**
-§ 23. (1) Läßt sich der Inhalt von Verordnungen durch Schifffahrtszeichen nicht ausdrücken oder widerspricht eine Kundmachung durch Schifffahrtszeichen den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit, so sind Verordnungen des Bundesministers für Verkehr, Innovation und Technologie im Bundesgesetzblatt, Verordnungen eines Landeshauptmannes im jeweiligen Landesgesetzblatt kundzumachen.
+§ 23. (1) Läßt sich der Inhalt von Verordnungen durch Schifffahrtszeichen nicht ausdrücken oder widerspricht eine Kundmachung durch Schifffahrtszeichen den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit, so sind Verordnungen des Bundesministers für Innovation, Mobilität und Infrastruktur im Bundesgesetzblatt, Verordnungen eines Landeshauptmannes im jeweiligen Landesgesetzblatt kundzumachen.
 (2) Verordnungen gemäß §§ 12 Abs. 1 und 16 Abs. 1 Z 1 bis 4 können abweichend von den Bestimmungen des Abs. 1 von der Behörde durch Anschlag an der Amtstafel kundgemacht werden, sofern die Geltungsdauer der Verordnung weniger als ein Jahr beträgt und der Verordnungsinhalt sich durch Schifffahrtszeichen nicht ausdrücken läßt. Solche Verordnungen treten, sofern darin kein späterer Zeitpunkt bestimmt ist, zwei Wochen nach dem Tag des Anschlages in Kraft; dieser Tag ist auf dem Anschlag zu vermerken. Der Anschlag muß, sofern die Geltungsdauer der Verordnung nicht früher endet, zwei Wochen ab Inkrafttreten der Verordnung an der Amtstafel belassen werden. Die Wirtschaftskammer Österreich ist zu benachrichtigen. In den Fällen des § 16 Abs. 2 Z 7 ist die Verordnung auch der betroffenen Ufergemeinde zur ortsüblichen Verlautbarung bekanntzugeben. Bezieht sich die Verordnung auf andere Gewässer als Wasserstraßen, so ist sie durch Anschlag an den Amtstafeln der betroffenen Ufergemeinden kundzumachen; die örtlich zuständige Landeskammer der Wirtschaftskammer Österreich ist zu benachrichtigen. Die Dienststellen der im § 38 Abs. 2 Z 2 genannten Organe sind gleichfalls zu verständigen.
 (3) Muß eine Verordnung gemäß Abs. 2 im Falle der Unaufschiebbarkeit, insbesondere bei Elementarereignissen, Unfällen, dringenden Arbeiten in den Gewässern oder an ihren Ufern, wegen eines Einsatzes des Bundesheeres gemäß § 2 Abs. 1 lit. a oder b des Wehrgesetzes 2001 oder eines Einsatzes von Organen des öffentlichen Sicherheitsdienstes gemäß § 13 Abs. 5, ausnahmsweise früher als zwei Wochen nach ihrer Kundmachung in Kraft treten, so ist darauf in der Verordnung ausdrücklich hinzuweisen und auf Wasserstraßen ihr Inhalt den Schiffsführern vor der Befahrung des Teiles der Wasserstraße, auf den sich die Verordnung bezieht, durch Aushändigung eines schriftlichen Fahrbefehles bekanntzugeben.
 (4) Der Fahrbefehl, der den Inhalt der Verordnung in gedrängter Form zu enthalten hat, ist von den Organen der Schifffahrtsaufsicht und im Falle einer Betrauung gemäß § 38 Abs. 7 auch von den Organen der Zollverwaltung an Plätzen, an denen Fahrzeuge üblicherweise anhalten müssen (zB Schleusen, Abfertigungsstellen für Grenzkontrollen), während der ersten zwei Wochen der Geltungsdauer der Verordnung gegen Übernahmsbestätigung auszuhändigen.
@@ -524,22 +524,22 @@ bestimmt; sie dienen nicht dem öffentlichen Verkehr.
 (6) Die Kosten der Aufstellung, Instandhaltung und Entfernung der Tafelzeichen sind von der Bundeswasserstraßenverwaltung zu tragen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40208839","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
+<!-- {"label":"§ 37","id":"NOR40272802","since":"2025-12-13","amended_by":"BGBl. I Nr. 86/2025"} -->
 
 **7. Hauptstück**
 **Behörden und Organe**
 **Behörden und ihre Zuständigkeit**
 § 37. (1) Behörden im Sinne dieses Teiles sind:
-- 1. der Bundesminister für Verkehr, Innovation und Technologie für Wasserstraßen, ausgenommen in die Landesvollziehung fallende;
+- 1. der Bundesminister für Innovation, Mobilität und Infrastruktur für Wasserstraßen, ausgenommen in die Landesvollziehung fallende;
 - 2. die Bezirksverwaltungsbehörde für alle nicht unter Z 1 fallenden Gewässer sowie für Verwaltungsstrafverfahren.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 96/2013)
-(3) Für die Erlassung von Verordnungen nach diesem Teil ist der Bundesminister für Verkehr, Innovation und Technologie zuständig, sofern in Abs. 5 nicht anderes bestimmt ist.
+(3) Für die Erlassung von Verordnungen nach diesem Teil ist der Bundesminister für Innovation, Mobilität und Infrastruktur zuständig, sofern in Abs. 5 nicht anderes bestimmt ist.
 (4) Erstreckt sich eine bewilligungspflichtige Veranstaltung über den Zuständigkeitsbereich von zwei oder mehr Bezirksverwaltungsbehörden, so ist zur Erteilung der Bewilligung gemäß § 18 Abs. 1 diejenige Bezirksverwaltungsbehörde zuständig, in deren Zuständigkeitsbereich die Veranstaltung beginnt; das Einvernehmen mit den übrigen in Betracht kommenden Bezirksverwaltungsbehörden ist herzustellen.
 (5) Soweit es sich nicht um Wasserstraßen oder um Grenzstrecken sonstiger Grenzgewässer handelt, ist für die Erlassung von Verordnungen gemäß § 17 Abs. 2 und 4 sowie von Verordnungen gemäß § 16 Abs. 2, deren Inhalt sich durch Schifffahrtszeichen ausdrücken läßt, der Landeshauptmann, für die Erlassung derartiger Verordnungen auf dem Neusiedlersee der Landeshauptmann von Burgenland zuständig.
 (6) Für Betrauungen gemäß § 41 Abs. 1 Z 6 ist der Landeshauptmann zuständig.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40270548","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
+<!-- {"label":"§ 38","id":"NOR40272803","since":"2025-12-13","amended_by":"BGBl. I Nr. 86/2025"} -->
 
 **Organe der Schifffahrtspolizei**
 § 38. (1) Schifffahrtspolizeiliche Aufgaben sind:
@@ -551,7 +551,7 @@ bestimmt; sie dienen nicht dem öffentlichen Verkehr.
 - 1. auf Wasserstraßen, ausgenommen in die Landesvollziehung fallende, den Organen der Schifffahrtsaufsicht;
 - 2. auf allen übrigen Gewässern den Organen des öffentlichen Sicherheitsdienstes.
 (3) Die in Abs. 2 genannten Organe sind in Wahrnehmung ihrer Aufgaben berechtigt, Fahrzeuge, Schwimmkörper, Schifffahrtsanlagen und schwimmende Anlagen zu betreten und den Schiffsführern, anderen an Bord von Fahrzeugen oder auf Schwimmkörpern befindlichen Personen, Personen, unter deren Obhut Fahrzeuge, Schwimmkörper, Schifffahrtsanlagen oder schwimmende Anlagen gestellt sind, Benützern von Schifffahrtsanlagen oder schwimmenden Anlagen oder anderen Benützern der Gewässer oder ihrer Ufer für den Einzelfall Anordnungen zu erteilen. Derartige Anordnungen können insbesondere getroffen werden, wenn es die Sicherheit der Schifffahrt oder von Personen, die Flüssigkeit des Verkehrs, die Ordnung an Bord oder beim Stilliegen oder die Überwachung der Einhaltung der oben genannten Verwaltungsvorschriften erfordern. Diese Anordnungen dürfen, wenn es die Sicherheit der Schifffahrt oder von Personen erfordert, von den Bestimmungen der auf Grund dieses Teiles erlassenen Verordnungen abweichen; sie können auch durch Zeigen geeigneter Schifffahrtszeichen gegeben werden.
-(4) Organe der Schifffahrtsaufsicht gemäß Abs. 2 Z 1 sind Bedienstete des Bundesministeriums für Verkehr, Innovation und Technologie, die mit schifffahrtspolizeilichen Aufgaben gemäß Abs. 1 betraut sind; sie führen Dienstausweise mit sich, die sie als Organe der Schifffahrsaufsicht ausweisen, und tragen Dienstbekleidung mit Dienstabzeichen. Die Ausgestaltung der Dienstausweise, der Dienstbekleidung und der Dienstabzeichen ist durch Verordnung festzulegen.
+(4) Organe der Schifffahrtsaufsicht gemäß Abs. 2 Z 1 sind Bedienstete des Bundesministeriums für Innovation, Mobilität und Infrastruktur, die mit schifffahrtspolizeilichen Aufgaben gemäß Abs. 1 betraut sind; sie führen Dienstausweise mit sich, die sie als Organe der Schifffahrsaufsicht ausweisen, und tragen Dienstbekleidung mit Dienstabzeichen. Die Ausgestaltung der Dienstausweise, der Dienstbekleidung und der Dienstabzeichen ist durch Verordnung festzulegen.
 (5) Zur Wahrnehmung der schifffahrtspolizeilichen Aufgaben auf Wasserstraßen sind Schifffahrtsaufsichten einzurichten; deren Sitz und Aufsichtsbereich sind durch Verordnung festzulegen.
 (6) Die Organe der Schifffahrtsaufsicht sind in Wahrnehmung ihrer Aufgaben berechtigt, erforderlichenfalls von den in den §§ 35, 36 und 37a VStG erwähnten Befugnissen unter den dort festgelegten Voraussetzungen Gebrauch zu machen. Im Falle der Widersetzlichkeit des Festzunehmenden haben die Organe des öffentlichen Sicherheitsdienstes den Organen der Schifffahrtsaufsicht auf deren Ersuchen Hilfe zu leisten.
 (7) Durch Verordnung können für Wasserstraßen außer den Organen der Schifffahrtsaufsicht auch Organe des öffentlichen Sicherheitsdienstes, Zollorgane, Angehörige des Bundesheeres oder der Heeresverwaltung sowie Bedienstete der Bundeswasserstraßenverwaltung mit bestimmten schifffahrtspolizeilichen Aufgaben betraut werden, sofern dies im Interesse der Zweckmäßigkeit und der Kostenersparnis gelegen ist und die Betrauten nach Art ihrer Ausbildung und Verwendung für die ihnen zu übertragenden Aufgaben geeignet sind. Die Betrauten sind berechtigt, Anordnungen gemäß Abs. 3 im Rahmen der ihnen übertragenen Aufgaben zu erteilen. Durch Verordnung ist eine besondere Kennzeichnung der betrauten Personen bzw. der von ihnen verwendeten Fahrzeuge festzulegen.
@@ -560,7 +560,7 @@ bestimmt; sie dienen nicht dem öffentlichen Verkehr.
 - 2. die erforderliche geistige und körperliche Eignung für die Führung eines Fahrzeugs bis zu 10 m Länge gemäß § 147 Abs. 2 besitzen;
 - 3. in den technischen Grundlagen der Schleusenanlagen sowie in der Handhabung der Bedienungs- und Signalisierungseinrichtungen unterwiesen wurden und die erforderlichen Kenntnisse und Fähigkeiten durch eine Prüfung nachgewiesen haben;
 - 4. mit den die Schifffahrt und die Reinhaltung der Gewässer betreffenden Verwaltungsvorschriften, soweit sie für die Ausübung ihres Dienstes in Betracht kommen, vertraut sind und dies durch eine behördliche Prüfung nachgewiesen haben.
-Die Bediensteten sind vom Bundesminister für Verkehr, Innovation und Technologie nach gemäß Z 3 und 4 bestandener Prüfung zu bestellen, auf ihre Dienstpflichten zu vereidigen und mit Dienstausweis und Dienstabzeichen zu versehen.
+Die Bediensteten sind vom Bundesminister für Innovation, Mobilität und Infrastruktur nach gemäß Z 3 und 4 bestandener Prüfung zu bestellen, auf ihre Dienstpflichten zu vereidigen und mit Dienstausweis und Dienstabzeichen zu versehen.
 (9) Während sie die Schleusenaufsicht ausüben, sind Bedienstete der gemäß Abs. 8 betrauten Unternehmen Hilfsorgane der Organe der Schifffahrtsaufsicht und an deren Weisungen gebunden. Sie sind berechtigt, Anordnungen gemäß Abs. 3 im Rahmen der ihnen übertragenen Aufgaben zu erteilen; diesen Anordnungen ist Folge zu leisten. Über Verlangen der Organe der Schifffahrtsaufsicht oder des Angewiesenen haben sie sich auszuweisen.
 (10) Durch Verordnung sind nähere Bestimmungen über die schifffahrtspolizeilichen Aufgaben im Rahmen der Schleusenaufsicht sowie Vorschriften über die Überprüfung der Voraussetzungen gemäß Abs. 8, die Bestellung und Abberufung, den Dienstausweis, insbesondere die daraus zu ersehenden Berechtigungen, und das Dienstabzeichen zu erlassen.
 (11) Für Kraftfahrzeuge gemäß § 2 Abs. 1 Z 1 des Kraftfahrgesetzes 1967 – KFG 1967, BGBl. Nr. 267/1967 in der jeweils geltenden Fassung, die für Zwecke der Schifffahrtsaufsicht zur Verwendung gelangen, gelten die Bestimmungen des § 20 Abs. 1 Z 4 KFG 1967.
@@ -649,10 +649,10 @@ Die Bediensteten sind vom Bundesminister für Verkehr, Innovation und Technologi
 (6) Die durch Organstrafverfügung eingehobenen Geldbeträge fließen der Gebietskörperschaft zu, die den Amtsaufwand der für schifffahrtspolizeiliche Aufgaben zuständigen Behörde (§ 37 Abs. 1) zu tragen hat, sofern dies der Bund ist, kommen die Geldbeträge dem Bundesministerium für Innovation, Mobilität und Infrastruktur zu.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40104760","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 43","id":"NOR40272806","since":"2025-12-13","amended_by":"BGBl. I Nr. 86/2025"} -->
 
 **Besondere Bestimmungen für das Verfahren**
-§ 43. (1) Ausländische Schifffahrtsunternehmen, deren Fahrzeuge auf österreichischen Wasserstraßen regelmäßig verkehren, können dem Bundesminister für Verkehr, Innovation und Technologie einen bevollmächtigten Vertreter mit dem Wohnsitz im Inland nennen, der als Vertreter im Sinne des § 10 AVG oder als Zustellungsbevollmächtigter im Sinne des § 9 des Zustellgesetzes, BGBl. Nr. 200/1982, gilt. Jeder Wechsel des Bevollmächtigten ist bekanntzugeben; für den Fall der vorübergehenden Abwesenheit des Bevollmächtigten hat dieser für einen Vertreter zu sorgen. Der Bundesminister für Verkehr, Innovation und Technologie hat Namen und Anschrift des Bevollmächtigten den nachgeordneten Behörden bekanntzugeben. Darüber hinaus kann einem ausländischen Schifffahrtsunternehmen im Wege des Schiffsführers eines Fahrzeuges des Unternehmens wirksam zugestellt werden.
+§ 43. (1) Ausländische Schifffahrtsunternehmen, deren Fahrzeuge auf österreichischen Wasserstraßen regelmäßig verkehren, können dem Bundesminister für Innovation, Mobilität und Infrastruktur einen bevollmächtigten Vertreter mit dem Wohnsitz im Inland nennen, der als Vertreter im Sinne des § 10 AVG oder als Zustellungsbevollmächtigter im Sinne des § 9 des Zustellgesetzes, BGBl. Nr. 200/1982, gilt. Jeder Wechsel des Bevollmächtigten ist bekanntzugeben; für den Fall der vorübergehenden Abwesenheit des Bevollmächtigten hat dieser für einen Vertreter zu sorgen. Der Bundesminister für Innovation, Mobilität und Infrastruktur hat Namen und Anschrift des Bevollmächtigten den nachgeordneten Behörden bekanntzugeben. Darüber hinaus kann einem ausländischen Schifffahrtsunternehmen im Wege des Schiffsführers eines Fahrzeuges des Unternehmens wirksam zugestellt werden.
 (2) Wurde gegen ein Besatzungsmitglied eines ausländischen Schifffahrtsunternehmens ein Verwaltungsstrafverfahren wegen einer Verwaltungsübertretung gemäß § 42 eingeleitet, so ist die in Abs. 1 genannte Person als Vertreter im Sinne des § 10 AVG bzw. als Zustellungsbevollmächtigter im Sinne des § 9 des Zustellgesetzes anzusehen. Jeder Schiffsführer eines Fahrzeuges des Unternehmens gilt als Zustellungsbevollmächtigter im Sinne des § 9 des Zustellgesetzes.
 (3) Die Bestimmungen der Abs. 1 und 2 gelten nicht, wenn ein ausländisches Schifffahrtsunternehmen (Abs. 1) oder ein Besatzungsmitglied (Abs. 2) im Einzelfall eine andere Person mit dem Wohnsitz im Inland als Vertreter im Sinne des § 10 AVG oder als Zustellungsbevollmächtigten im Sinne des § 9 des Zustellgesetzes bevollmächtigt.
 (4) Soweit es in zwischenstaatlichen Vereinbarungen auf Gegenseitigkeit vorgesehen ist, kann die Durchführung eines Verwaltungsstrafverfahrens gegen Besatzungsmitglieder ausländischer Fahrzeuge, die ihren Wohnsitz im Ausland haben, der zuständigen ausländischen Behörde unter Überlassung des Erhebungsmaterials abgetreten werden. Tritt auf Grund einer solchen Vereinbarung eine ausländische Behörde die Anzeige gegen ein Besatzungsmitglied, das den Hauptwohnsitz in Österreich hat, wegen einer im Ausland begangenen Übertretung gegen die die Schifffahrt betreffenden Verwaltungsvorschriften ab, so ist das Verwaltungsstrafverfahren durchzuführen, als ob die Übertretung im Inland begangen worden wäre.
@@ -1007,14 +1007,14 @@ werden.
 - 5. das Entstehen des Entgeltanspruches und den Zeitpunkt der Fälligkeit der Hafenentgelte.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40270552","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
+<!-- {"label":"§ 71","id":"NOR40272807","since":"2025-12-13","amended_by":"BGBl. I Nr. 86/2025"} -->
 
 **7. Hauptstück**
 **Behörden und Organe**
 **Behörden und ihre Zuständigkeit**
 § 71. (1) Behörde im Sinne dieses Teiles ist die Bezirksverwaltungsbehörde.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 96/2013)
-(3) Für die Erlassung von Verordnungen nach diesem Teil ist der Bundesminister für Verkehr, Innovation und Technologie zuständig, sofern in Abs. 4 nichts anderes bestimmt ist.
+(3) Für die Erlassung von Verordnungen nach diesem Teil ist der Bundesminister für Innovation, Mobilität und Infrastruktur zuständig, sofern in Abs. 4 nichts anderes bestimmt ist.
 (4) Für die Erlassung von Verordnungen gemäß § 53 Abs. 4 ist hinsichtlich der Wasserstraßen, ausgenommen in die Landesvollziehung fallende, derjenigen Teile der Donau, die nicht Wasserstraßen sind, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer der Landeshauptmann, hinsichtlich der übrigen Gewässer die Landesregierung zuständig.
 (5) Die Überwachung der Einhaltung der Bestimmungen dieses Teiles und der auf Grund dieses Teiles erlassenen Verordnungen obliegt den im § 38 Abs. 2 bestimmten Organen.
 (6) Die Bundesministerin bzw. der Bundesminister für Innovation, Mobilität und Infrastruktur ist benannte Behörde iSd Art. 4 der Richtlinie (EU) 2021/1187, dieser obliegen die Aufgaben nach dem Art. 4 und des Art. 7 dieser Richtlinie.
@@ -1188,7 +1188,7 @@ Die Einstellung des Betriebs sowie Änderungen, die die vorstehenden Merkmale be
 (4) Die Behörde hat im Falle des Ausschlusses von der Ausübung des Schifffahrtsgewerbes gemäß Abs. 1 die Nachsicht von diesem Ausschluss zu erteilen, wenn nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des Verurteilten die Begehung der gleichen oder einer ähnlichen Straftat bei Ausübung des Schifffahrtsgewerbes nicht zu erwarten ist. Die Nachsicht ist nicht zu erteilen, wenn andere Ausschlussgründe vorliegen als jene, für welche die Nachsicht erteilt werden soll.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40270556","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
+<!-- {"label":"§ 80","id":"NOR40272808","since":"2025-12-13","amended_by":"BGBl. I Nr. 86/2025"} -->
 
 **Fachliche Eignung – Befähigungsnachweis**
 § 80. (1) Die Voraussetzung der fachlichen Eignung (Befähigungsnachweis) ist erfüllt durch
@@ -1203,7 +1203,7 @@ Die Einstellung des Betriebs sowie Änderungen, die die vorstehenden Merkmale be
 - 2. zwei über Vorschlag der Wirtschaftskammer Österreich, Fachverband der Autobus-, Luftfahrt- und Schifffahrtsunternehmungen, Berufsgruppe Schifffahrt, berufenen Personen, die das betreffende Gewerbe als Gewerbeinhaber oder Pächter seit mindestens drei Jahren ohne Unterbrechung ausüben oder in diesem Gewerbe als Geschäftsführer oder leitender Angestellter ebensolange ohne Unterbrechung tätig sind, und
 - 3. zwei weiteren Fachleuten, von denen einer über Vorschlag der Kammer für Arbeiter und Angestellte zu bestellen ist.
 Die Bestellung erfolgt für fünf Jahre, Wiederbestellungen sind zulässig. Wurden Vorschläge nicht innerhalb einer Frist von vier Wochen erstattet, hat der Landeshauptmann die jeweilige Berufung nach Anhörung der säumigen Stelle vorzunehmen.
-(4) Der Bundesminister für Verkehr, Innovation und Technologie hat unter Bedachtnahme auf den jeweiligen Stand der Entwicklung des betreffenden Gewerbes, auf die von Personen, die die Leistungen des Gewerbes in Anspruch nehmen, üblicherweise gestellten Anforderungen, auf Gefahren für Leben, Gesundheit oder Eigentum, die von der Gewerbeausübung ausgehen, sowie auf die für die Gewerbeausübung geltenden besonderen Rechtsvorschriften, durch Verordnung folgendes festzulegen:
+(4) Der Bundesminister für Innovation, Mobilität und Infrastruktur hat unter Bedachtnahme auf den jeweiligen Stand der Entwicklung des betreffenden Gewerbes, auf die von Personen, die die Leistungen des Gewerbes in Anspruch nehmen, üblicherweise gestellten Anforderungen, auf Gefahren für Leben, Gesundheit oder Eigentum, die von der Gewerbeausübung ausgehen, sowie auf die für die Gewerbeausübung geltenden besonderen Rechtsvorschriften, durch Verordnung folgendes festzulegen:
 - 1. die Sachgebiete der Prüfung,
 - 2. die Form der Prüfung,
 - 3. den Inhalt der auszustellenden Bescheinigungen gemäß Abs. 1 Z 1 bis 3,
@@ -1273,19 +1273,19 @@ Die Bestellung erfolgt für fünf Jahre, Wiederbestellungen sind zulässig. Wurd
 § 85a. Die gemäß § 86 zuständige Behörde hat im Rahmen ihres Zuständigkeitsbereiches ein Verzeichnis über Konzessionen, Werkverkehre, gewerbsmäßige Schulungen von Schiffsführerinnen bzw. Schiffsführern mit Fahrzeugen, für die ein Befähigungsausweis erforderlich ist, und über gewerbsmäßiges Rafting zu führen. Dieses Verzeichnis hat das Unternehmen, die Anschrift, die Art der ausgeübten Schifffahrt, allfällige Beschränkungen, Zeitpunkt der Erteilung der schifffahrtsrechtlichen Bewilligung, Zeitpunkt der Aufnahme des Betriebes und allenfalls einen Hinweis auf die Beendigung des Betriebes zu enthalten. Die Daten über eine natürliche bzw. juristische Person sind 10 Jahre nach Beendigung des Betriebes zu löschen.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40151212","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
+<!-- {"label":"§ 86","id":"NOR40272809","since":"2025-12-13","amended_by":"BGBl. I Nr. 86/2025"} -->
 
 **3. Hauptstück**
 **Behörden und Organe**
 **Behörden und ihre Zuständigkeit**
 § 86. (1) Behörden im Sinne dieses Teiles sind
-- 1. der Bundesminister für Verkehr, Innovation und Technologie hinsichtlich der Unternehmen, die eine Konzession gemäß § 77 Abs. 1 auf Wasserstraßen, ausgenommen in die Landesvollziehung fallende, in mehr als einem Land ausüben oder ihrem Antrag zufolge ausüben wollen oder auf der Donau, dem Bodensee, dem Neusiedlersee oder den Grenzstrecken sonstiger Grenzgewässer eine unmittelbare Verbindung mit dem Ausland herstellen oder ihrem Antrag zufolge herstellen wollen;
+- 1. der Bundesminister für Innovation, Mobilität und Infrastruktur hinsichtlich der Unternehmen, die eine Konzession gemäß § 77 Abs. 1 auf Wasserstraßen, ausgenommen in die Landesvollziehung fallende, in mehr als einem Land ausüben oder ihrem Antrag zufolge ausüben wollen oder auf der Donau, dem Bodensee, dem Neusiedlersee oder den Grenzstrecken sonstiger Grenzgewässer eine unmittelbare Verbindung mit dem Ausland herstellen oder ihrem Antrag zufolge herstellen wollen;
 - 2. der Landeshauptmann für alle nicht in Z 1 genannten Angelegenheiten hinsichtlich Wasserstraßen, ausgenommen in die Landesvollziehung fallende, derjenigen Teile der Donau, die nicht Wasserstraßen sind, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer;
 - 3. der gemäß § 80 Abs. 2 zuständige Landeshauptmann für die Zulassung zur Eignungsprüfung (§ 80 Abs. 1 Z 1);
 - 4. die Landesregierung für Angelegenheiten hinsichtlich aller nicht in Z 2 genannten Gewässer;
 - 5. die Bezirksverwaltungsbehörde für die Durchführung von Verwaltungsstrafverfahren.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 96/2013)
-(3) Der Bundesminister für Verkehr, Innovation und Technologie kann, soweit er gemäß Abs. 1 Z 1 zuständig ist, im Einzelfall sowohl zur Vornahme von Amtshandlungen als auch zur Durchführung des Verwaltungsverfahrens einschließlich der Erlassung von Bescheiden, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis liegt, den örtlich zuständigen Landeshauptmann ermächtigen, der für diesen Fall an die Stelle des Bundesministers für Verkehr, Innovation und Technologie tritt.
+(3) Der Bundesminister für Innovation, Mobilität und Infrastruktur kann, soweit er gemäß Abs. 1 Z 1 zuständig ist, im Einzelfall sowohl zur Vornahme von Amtshandlungen als auch zur Durchführung des Verwaltungsverfahrens einschließlich der Erlassung von Bescheiden, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis liegt, den örtlich zuständigen Landeshauptmann ermächtigen, der für diesen Fall an die Stelle des Bundesministers für Innovation, Mobilität und Infrastruktur tritt.
 (4) Erstreckt sich die Konzessionsausübung eines Unternehmens, für dessen Angelegenheiten gemäß Abs. 1 Z 4 die Landesregierung zuständig ist, über mehrere Länder oder soll sie sich dem Antrag nach über mehrere Länder erstrecken, so hat die örtlich zuständige Landesregierung im Einvernehmen mit den anderen Landesregierungen vorzugehen.
 
 ## § 87
@@ -1363,12 +1363,12 @@ Diese Bestimmungen gelten sinngemäß auch für Fahrscheinverkäufer bzw. Fahrsc
 (2) Fahrzeuge, die nicht der Schiffseichpflicht gemäß § 91 unterliegen, können über Antrag geeicht werden.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40155144","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 93","id":"NOR40272810","since":"2025-12-13","amended_by":"BGBl. I Nr. 86/2025"} -->
 
 **2. Hauptstück**
 **Verfahren**
 **Allgemeine Bestimmungen**
-§ 93. (1) Die Eichung (Neueichung, Eichprüfung oder Nacheichung) erfolgt über Antrag des Verfügungsberechtigten durch eine vom Bundesminister für Verkehr, Innovation und Technologie mit Bescheid anerkannte Klassifikationsgesellschaft (§ 108 Abs. 2) oder einen Ingenieurkonsulenten für Maschinenbau (Schiffstechnik). Die Eichung ist gemäß den Bestimmungen dieses Teiles und der aufgrund dieses Teiles erlassenen Verordnungen durchzuführen. Die Kosten sind vom Verfügungsberechtigten zu tragen.
+§ 93. (1) Die Eichung (Neueichung, Eichprüfung oder Nacheichung) erfolgt über Antrag des Verfügungsberechtigten durch eine vom Bundesminister für Innovation, Mobilität und Infrastruktur mit Bescheid anerkannte Klassifikationsgesellschaft (§ 108 Abs. 2) oder einen Ingenieurkonsulenten für Maschinenbau (Schiffstechnik). Die Eichung ist gemäß den Bestimmungen dieses Teiles und der aufgrund dieses Teiles erlassenen Verordnungen durchzuführen. Die Kosten sind vom Verfügungsberechtigten zu tragen.
 (2) Die anerkannten Klassifikationsgesellschaften und die Ingenieurkonsulenten für Maschinenbau (Schiffstechnik) sind ermächtigt, über das Ergebnis der Eichung (Neueichung oder Nacheichung) gemäß Abs. 1 für das Schiffseichamt eine befristete Urkunde (Eichschein), getrennt für Fahrzeuge, die zur Güterbeförderung bestimmt sind, und solche, die nicht zur Güterbeförderung bestimmt sind, auszustellen. Über Antrag des Verfügungsberechtigten ist nach einer positiven Eichprüfung eine Verlängerung der Geltungsdauer zulässig.
 (2a) Die gemäß Abs. 2 ermächtigten Stellen dürfen Eichscheine nur für Fahrzeuge ausstellen,
 - 1. die in einem österreichischen Schiffsregister eingetragen sind oder
@@ -1401,17 +1401,17 @@ Bei Fahrzeugen, die nicht der Pflicht zur Eintragung in ein Schiffsregister unte
 (2) Durch Verordnung sind unter Bedachtnahme auf die Erfordernisse des § 94 Abs. 3 Vorschriften über die Durchführung der Überprüfung und Nacheichung von Fahrzeugen zu erlassen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40151213","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
+<!-- {"label":"§ 96","id":"NOR40272811","since":"2025-12-13","amended_by":"BGBl. I Nr. 86/2025"} -->
 
 **3. Hauptstück**
 **Behörden und Organe**
 **Behörden und ihre Zuständigkeit**
 § 96. (1) Behörden im Sinne dieses Teiles sind:
-- 1. der Bundesminister für Verkehr, Innovation und Technologie;
+- 1. der Bundesminister für Innovation, Mobilität und Infrastruktur;
 - 2. die Bezirksverwaltungsbehörde für Verwaltungsstrafverfahren.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 96/2013)
-(3) Das Kennzeichen des Bundesministers für Verkehr, Innovation und Technologie als Schiffseichamt ist „SWA“.
-(4) Für die Erlassung von Verordnungen nach diesem Teil ist der Bundesminister für Verkehr, Innovation und Technologie zuständig.
+(3) Das Kennzeichen des Bundesministers für Innovation, Mobilität und Infrastruktur als Schiffseichamt ist „SWA“.
+(4) Für die Erlassung von Verordnungen nach diesem Teil ist der Bundesminister für Innovation, Mobilität und Infrastruktur zuständig.
 (5) Die Überwachung der Einhaltung der Bestimmungen dieses Teiles und der auf Grund dieses Teiles erlassenen Verordnungen obliegt den im § 38 Abs. 2 bestimmten Organen.
 
 ## § 97
@@ -1551,26 +1551,26 @@ Bei Fahrzeugen, die nicht der Pflicht zur Eintragung in ein Schiffsregister unte
 § 107. Fahrzeuge müssen fahrtauglich sein. Jedes Fahrzeug muß in seinen Abmessungen, seiner Bauart, Festigkeit, Schwimmfähigkeit, Stabilität und Manövrierfähigkeit, seiner Einrichtung und Ausrüstung, der Konstruktion und Leistung seiner Antriebsmaschinen sowie der sonstigen mechanischen und elektrischen Anlagen so beschaffen und ausgestattet sein und sich in einem solchen Erhaltungszustand befinden, daß es im Hinblick auf den beabsichtigten Verwendungszweck und unter Berücksichtigung der Eigenart, der Verkehrsverhältnisse und der sonstigen Benützung des zu befahrenden Gewässers betriebs- und verkehrssicher ist, die Voraussetzungen des § 16 Abs. 1 Z 1, 3 und 4 unter Bedachtnahme auf die wirtschaftliche Verhältnismäßigkeit dem Stand der Technik entsprechend erfüllt und, sofern Arbeitnehmer an Bord beschäftigt sind, den Erfordernissen des Arbeitnehmerschutzes entspricht.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40240192","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 108","id":"NOR40272812","since":"2025-12-13","amended_by":"BGBl. I Nr. 86/2025"} -->
 
 **Untersuchung**
 § 108. (1) Die Untersuchung der Fahrtauglichkeit erfolgt durch die Behörde.
 (2) Die Behörde kann im Einzelfall zur Untersuchung gemäß Abs. 1
 - 1. anerkannte Klassifikationsgesellschaften gemäß Artikel 21 der Richtlinie (EU) 2016/1629,
-- 2. von der Bundesministerin bzw. vom Bundesminister für Verkehr, Innovation und Technologie mit Bescheid anerkannte sonst hiefür geeignete Einrichtungen oder
+- 2. von der Bundesministerin bzw. vom Bundesminister für Innovation, Mobilität und Infrastruktur mit Bescheid anerkannte sonst hiefür geeignete Einrichtungen oder
 - 3. Ziviltechnikerinnen bzw. Ziviltechniker für Schiffstechnik bzw. Maschinenbau (Schiffstechnik)
 als Sachverständige heranziehen, sofern dies im Interesse der Zweckmäßigkeit, Raschheit und Einfachheit gelegen ist. Abweichend davon sind für Untersuchungen gemäß § 109 Abs. 2 Z 1 bis 3 und 5 von Fahrzeugen, die unter die Zuständigkeitsbestimmung des § 113 Abs. 1 Z 1 fallen, sowie von Fahrgastschiffen, die unter die Zuständigkeitsbestimmung des § 113 Abs. 1 Z 2 fallen, die genannten Sachverständigen in jedem Fall heranzuziehen.
 (3) Für die Ausstellung von Gefahrgut-Zulassungszeugnissen gemäß § 103 Abs. 2 sind zur Untersuchung gemäß Abs. 1
-- 1. gemäß den Bestimmungen des Übereinkommens über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstraßen (ADN), BGBl. III Nr. 67/2008 in der geltenden Fassung, empfohlene Klassifikationsgesellschaften, die von der Bundesministerin bzw. vom Bundesminister für Verkehr, Innovation und Technologie mit Bescheid anerkannt wurden,
-- 2. von der Bundesministerin bzw. vom Bundesminister für Verkehr, Innovation und Technologie mit Bescheid als Untersuchungsstelle gemäß den Bestimmungen des ADN anerkannte sonst hiefür geeignete Einrichtungen oder
-- 3. von der Bundesministerin bzw. vom Bundesminister für Verkehr, Innovation und Technologie mit Bescheid als Untersuchungsstelle gemäß den Bestimmungen des ADN anerkannte Ziviltechnikerinnen bzw. Ziviltechniker für Schiffstechnik bzw. Maschinenbau (Schiffstechnik)
+- 1. gemäß den Bestimmungen des Übereinkommens über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstraßen (ADN), BGBl. III Nr. 67/2008 in der geltenden Fassung, empfohlene Klassifikationsgesellschaften, die von der Bundesministerin bzw. vom Bundesminister für Innovation, Mobilität und Infrastruktur mit Bescheid anerkannt wurden,
+- 2. von der Bundesministerin bzw. vom Bundesminister für Innovation, Mobilität und Infrastruktur mit Bescheid als Untersuchungsstelle gemäß den Bestimmungen des ADN anerkannte sonst hiefür geeignete Einrichtungen oder
+- 3. von der Bundesministerin bzw. vom Bundesminister für Innovation, Mobilität und Infrastruktur mit Bescheid als Untersuchungsstelle gemäß den Bestimmungen des ADN anerkannte Ziviltechnikerinnen bzw. Ziviltechniker für Schiffstechnik bzw. Maschinenbau (Schiffstechnik)
 als Sachverständige heranzuziehen.
 (Anm.: Abs. 4 aufgehoben durch Z 25, BGBl. I Nr. 230/2021)
 (5) Die Bestimmungen des Abs. 3 gelten nur für Fahrzeuge, deren Kiel nach dem 1. Jänner 1990 gelegt wurde.
 (6) Die Kosten für Mühewaltung und Sachaufwand der in Abs. 2 und 3 bezeichneten Einrichtungen bzw. Personen sind von der bzw. vom Verfügungsberechtigten des Fahrzeuges zu tragen.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40240189","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 109","id":"NOR40272813","since":"2025-12-13","amended_by":"BGBl. I Nr. 86/2025"} -->
 
 **Zweck und Art der Untersuchung**
 § 109. (1) Die Untersuchung dient
@@ -1591,7 +1591,7 @@ als Sachverständige heranzuziehen.
 (7) Durch Verordnung sind unter Bedachtnahme auf die Erfordernisse des § 107, insbesondere auf Verwendungszweck, Größe und Fahrgastanzahl bzw. Tragfähigkeit der Fahrzeuge sowie auf die Besonderheit der Gewässer Bestimmungen hinsichtlich der Art und Durchführung der Untersuchung der Fahrtauglichkeit von Fahrzeugen zu erlassen, insbesondere über deren Bau, Einrichtung und Ausrüstung, die Stellung der Fahrzeuge zur Untersuchung sowie über die Zeitabstände für Nachuntersuchungen gemäß Abs. 2 Z 2. In dieser Verordnung kann vorgesehen werden, daß die Untersuchung eines Fahrzeuges über Antrag des Verfügungsberechtigten durch die Behörde durchgeführt werden kann, in deren örtlichem Zuständigkeitsbereich sich der ständige Liegeplatz des Fahrzeuges befindet.
 (8) Durch Verordnung kann im Interesse der Sicherheit der Schifffahrt die Verwendung bestimmter Schiffbauteile oder Ausrüstungsteile an eine behördliche Bewilligung gebunden werden. Dabei sind im Interesse der Raschheit, Zweckmäßigkeit und Kostenersparnis Erleichterungen für den Fall vorzusehen, daß eine vergleichbare Bewilligung einer zuständigen ausländischen Stelle vorliegt.
 (9) Durch Verordnung können auf Fahrzeuge bezugnehmende ÖNORMEN (Normengesetz 1971) und elektrotechnische Sicherheitsvorschriften (Elektrotechnikgesetz 1992) ganz oder teilweise für verbindlich erklärt werden.
-(10) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann von einzelnen Bestimmungen der auf Grund dieses Teiles erlassenen Verordnungen Nachsicht erteilen, wenn durch geeignete Maßnahmen eine gleichwertige Sicherheit sowie die Erfordernisse des § 107 gewährleistet sind. Bei Fahrzeugen, für die ein Unionszeugnis ausgestellt werden soll, dürfen Abweichungen von den Bestimmungen der auf Grund dieses Teiles erlassenen Verordnungen nur zugelassen werden, wenn dafür ein Durchführungsrechtsakt nach Art. 25 der Richtlinie 2016/1629/EU vorliegt oder das Fahrtgebiet auf ein geografisch abgegrenztes Gebiet innerhalb Österreichs oder ein Hafengebiet eingeschränkt wird. Die Abweichungen bzw. das Fahrtgebiet, für welches es zugelassen ist, sind im Zeugnis des Fahrzeuges anzugeben.
+(10) Die Bundesministerin bzw. der Bundesminister für Innovation, Mobilität und Infrastruktur kann von einzelnen Bestimmungen der auf Grund dieses Teiles erlassenen Verordnungen Nachsicht erteilen, wenn durch geeignete Maßnahmen eine gleichwertige Sicherheit sowie die Erfordernisse des § 107 gewährleistet sind. Bei Fahrzeugen, für die ein Unionszeugnis ausgestellt werden soll, dürfen Abweichungen von den Bestimmungen der auf Grund dieses Teiles erlassenen Verordnungen nur zugelassen werden, wenn dafür ein Durchführungsrechtsakt nach Art. 25 der Richtlinie 2016/1629/EU vorliegt oder das Fahrtgebiet auf ein geografisch abgegrenztes Gebiet innerhalb Österreichs oder ein Hafengebiet eingeschränkt wird. Die Abweichungen bzw. das Fahrtgebiet, für welches es zugelassen ist, sind im Zeugnis des Fahrzeuges anzugeben.
 
 ## § 110
 <!-- {"label":"§ 110","id":"NOR40208853","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
@@ -1638,13 +1638,13 @@ erfasst werden und von der diese Daten an die europäische Schiffsdatenbank gem�
 (6) Den Abgabenbehörden des Bundes ist für Zwecke der Abgabenerhebung die jederzeitige Einsicht in das Verzeichnis der Zulassungsurkunden für Sportfahrzeuge im Wege des Datenfernverkehrs zu gewähren; die Abfrage darf nur unter Verwendung einer vollständigen Fahrzeugidentifikationsnummer oder einer Motoridentifikationsnummer oder eines vollständigen amtlichen Kennzeichens oder eines Namens eines Verfügungsberechtigten erfolgen.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40270560","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
+<!-- {"label":"§ 113","id":"NOR40272814","since":"2025-12-13","amended_by":"BGBl. I Nr. 86/2025"} -->
 
 **6. Hauptstück**
 **Behörden und Organe**
 **Behörden und ihre Zuständigkeit**
 § 113. (1) Behörden im Sinne dieses Teiles sind
-- 1. der Bundesminister für Verkehr, Innovation und Technologie für Fahrzeuge, die für den Einsatz auf Wasserstraßen bestimmt sind,
+- 1. der Bundesminister für Innovation, Mobilität und Infrastruktur für Fahrzeuge, die für den Einsatz auf Wasserstraßen bestimmt sind,
   - a) deren Länge (L) 20 m oder mehr beträgt,
   - b) deren Produkt aus Länge (L), Breite (B) und Tiefgang (T) 100 m³ oder mehr beträgt,
   - c) die zur Beförderung von mehr als 12 Fahrgästen bestimmt sind (Fahrgastschiffe),
@@ -1654,8 +1654,8 @@ erfasst werden und von der diese Daten an die europäische Schiffsdatenbank gem�
 - 3. die Bezirksverwaltungsbehörde für Verwaltungsstrafverfahren.
 - 4. Abweichend von Z 2 ist für die Ausstellung von Probekennzeichen die Behörde zuständig, in deren örtlichem Wirkungsbereich der Ort liegt, von dem aus die Antragstellerin oder der Antragsteller hauptsächlich über die Verwendung der Probekennzeichen verfügt.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 96/2013)
-(3) Der Bundesminister für Verkehr, Innovation und Technologie kann, soweit er gemäß Abs. 1 Z 1 zuständig ist, im Einzelfall sowohl zur Vornahme von Amtshandlungen als auch zur Durchführung des Verwaltungsverfahrens einschließlich der Erlassung von Bescheiden, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis liegt, nach Maßgabe der örtlichen Zuständigkeit den Landeshauptmann von Niederösterreich, den Landeshauptmann von Oberösterreich oder den Landeshauptmann von Wien ermächtigen, der für diesen Fall an die Stelle des Bundesministers für Verkehr, Innovation und Technologie tritt.
-(4) Für die Erlassung von Verordnungen nach diesem Teil ist der Bundesminister für Verkehr, Innovation und Technologie zuständig.
+(3) Der Bundesminister für Innovation, Mobilität und Infrastruktur kann, soweit er gemäß Abs. 1 Z 1 zuständig ist, im Einzelfall sowohl zur Vornahme von Amtshandlungen als auch zur Durchführung des Verwaltungsverfahrens einschließlich der Erlassung von Bescheiden, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis liegt, nach Maßgabe der örtlichen Zuständigkeit den Landeshauptmann von Niederösterreich, den Landeshauptmann von Oberösterreich oder den Landeshauptmann von Wien ermächtigen, der für diesen Fall an die Stelle des Bundesministers für Innovation, Mobilität und Infrastruktur tritt.
+(4) Für die Erlassung von Verordnungen nach diesem Teil ist der Bundesminister für Innovation, Mobilität und Infrastruktur zuständig.
 (5) Die Überwachung der Einhaltung der Bestimmungen dieses Teiles und der auf Grund dieses Teiles erlassenen Verordnungen obliegt den im § 38 Abs. 2 bestimmten Organen.
 
 ## § 114
@@ -1836,13 +1836,13 @@ ist die Gültigkeit des Befähigungszeugnisses für die Dauer von sechs Monaten,
 (2) Die näheren Bestimmungen über Form und Inhalt von Schifferdienstbuch und Bordbuch sind unter Bedachtnahme auf unionsrechtliche Rechtsakte und von internationalen Organisationen geschaffenen Richtlinien durch Verordnung festzulegen.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR40240206","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 128","id":"NOR40272815","since":"2025-12-13","amended_by":"BGBl. I Nr. 86/2025"} -->
 
 **Eintragung und Weiterleitung von Daten in Register und Verzeichnis**
 § 128. (1) Die erforderlichen Daten gemäß § 138 und § 153 sind möglichst im Wege der Datenfernübertragung zu übermitteln an:
-- 1. die Bundesministerin bzw. den Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, die Organe gemäß § 38 Abs. 2, die Organe der Schleusenaufsicht, die Organe des öffentlichen Sicherheitsdienstes, die Landeshauptfrauen bzw. Landeshauptmänner in mittelbarer Bundesverwaltung, die Bezirkshauptfrau bzw. der Bezirkshauptmann von Bregenz und die via donau – Österreichische Wasserstraßen-Gesellschaft mbH, soweit diese sie für die Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben benötigen;
+- 1. die Bundesministerin bzw. den Bundesminister für Innovation, Mobilität und Infrastruktur, die Organe gemäß § 38 Abs. 2, die Organe der Schleusenaufsicht, die Organe des öffentlichen Sicherheitsdienstes, die Landeshauptfrauen bzw. Landeshauptmänner in mittelbarer Bundesverwaltung, die Bezirkshauptfrau bzw. der Bezirkshauptmann von Bregenz und die via donau – Österreichische Wasserstraßen-Gesellschaft mbH, soweit diese sie für die Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben benötigen;
 - 2. Behörden anderer Staaten, sofern sich eine solche Verpflichtung aus diesem Bundesgesetz, aus unmittelbar anwendbarem Unionsrecht oder anderen zwischenstaatlichen Abkommen ergibt.
-(2) Die Einholung von Auskünften über in dem Register gemäß § 138, in den Registern anderer EWRStaaten sowie in den Registern von Drittländern und internationalen Organisationen, denen die Europäische Kommission gemäß Art. 25 Abs. 4 der Richtlinie 2017/2397/EU Zugang zum Register gemäß Art. 25 Abs. 2 der Richtlinie 2017/2397/EU gewährt, gespeicherten Daten sind von der Bundesministerin bzw. dem Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, den Organen gemäß § 38 Abs. 2, den Organen der Schleusenaufsicht, den Organen des öffentlichen Sicherheitsdienstes, den Landeshauptfrauen bzw. Landeshauptmänner in mittelbarer Bundesverwaltung, und der Bezirkshauptfrau bzw. dem Bezirkshauptmann von Bregenz durchzuführen. Sonstigen Personen oder Stellen kann bei Nachweis des rechtlichen Interesses an der Erteilung einer Auskunft über die in den genannten Registern gespeicherten Daten Auskunft durch die Bundesministerin bzw. den Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie erteilt werden. Die Einholung von Auskünften und die Auskunftserteilung sind im Wege der Datenfernverarbeitung über das von der Europäischen Kommission für Zwecke solcher Auskunftserteilungen eingerichtete Informationssystem gemäß Art. 25 Abs. 2 der Richtlinie 2017/2397/EU, in dem die nationalen Register der einzelnen Mitgliedstaaten zusammengeschlossen sind, durchzuführen.
+(2) Die Einholung von Auskünften über in dem Register gemäß § 138, in den Registern anderer EWRStaaten sowie in den Registern von Drittländern und internationalen Organisationen, denen die Europäische Kommission gemäß Art. 25 Abs. 4 der Richtlinie 2017/2397/EU Zugang zum Register gemäß Art. 25 Abs. 2 der Richtlinie 2017/2397/EU gewährt, gespeicherten Daten sind von der Bundesministerin bzw. dem Bundesminister für Innovation, Mobilität und Infrastruktur, den Organen gemäß § 38 Abs. 2, den Organen der Schleusenaufsicht, den Organen des öffentlichen Sicherheitsdienstes, den Landeshauptfrauen bzw. Landeshauptmänner in mittelbarer Bundesverwaltung, und der Bezirkshauptfrau bzw. dem Bezirkshauptmann von Bregenz durchzuführen. Sonstigen Personen oder Stellen kann bei Nachweis des rechtlichen Interesses an der Erteilung einer Auskunft über die in den genannten Registern gespeicherten Daten Auskunft durch die Bundesministerin bzw. den Bundesminister für Innovation, Mobilität und Infrastruktur erteilt werden. Die Einholung von Auskünften und die Auskunftserteilung sind im Wege der Datenfernverarbeitung über das von der Europäischen Kommission für Zwecke solcher Auskunftserteilungen eingerichtete Informationssystem gemäß Art. 25 Abs. 2 der Richtlinie 2017/2397/EU, in dem die nationalen Register der einzelnen Mitgliedstaaten zusammengeschlossen sind, durchzuführen.
 (3) Bei Nachweis des rechtlichen Interesses an der Erteilung einer Auskunft über die in den Verzeichnissen gemäß §153 gespeicherten Daten erfolgt die Auskunftserteilung durch die verzeichnisführende Behörde.
 
 ## § 129
@@ -1884,10 +1884,10 @@ ist die Gültigkeit des Befähigungszeugnisses für die Dauer von sechs Monaten,
 (6) Die näheren Bestimmungen über die Kriterien für die medizinische Tauglichkeit, über die Anforderungen an sachverständige Ärztinnen bzw. sachverständige Ärzte sowie über die Kosten für die Untersuchung und die Erstellung des Zeugnisses gemäß Abs. 1 sind durch Verordnung festzulegen.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR40270570","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
+<!-- {"label":"§ 132","id":"NOR40272816","since":"2025-12-13","amended_by":"BGBl. I Nr. 86/2025"} -->
 
 **Zulassung von Ausbildungsprogrammen**
-§ 132. (1) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann unter den Voraussetzungen des Abs. 2 Ausbildungsprogramme mit Bescheid anerkennen, die im Bundesgebiet von öffentlichen oder mit Öffentlichkeitsrecht ausgestatteten Schulen oder von Bildungseinrichtungen (zB das Wirtschaftsförderungsinstitut einer Wirtschaftskammer, das Berufsförderungsinstitut oder eine vergleichbare berufsbildende Einrichtung) durchgeführt werden und in deren Rahmen Zeugnisse erworben werden können, die die Erfüllung der für die Ausstellung von Unionsbefähigungszeugnissen für Mitglieder einer Decksmannschaft, Sachkundige für die Fahrgastschifffahrt und Sachkundige für Flüssigerdgas sowie Schiffsführerinnen und Schiffsführer und besondere Berechtigungen von Schiffsführerinnen und Schiffsführern erforderlichen Kenntnisse und Fertigkeiten nachweisen.
+§ 132. (1) Die Bundesministerin bzw. der Bundesminister für Innovation, Mobilität und Infrastruktur kann unter den Voraussetzungen des Abs. 2 Ausbildungsprogramme mit Bescheid anerkennen, die im Bundesgebiet von öffentlichen oder mit Öffentlichkeitsrecht ausgestatteten Schulen oder von Bildungseinrichtungen (zB das Wirtschaftsförderungsinstitut einer Wirtschaftskammer, das Berufsförderungsinstitut oder eine vergleichbare berufsbildende Einrichtung) durchgeführt werden und in deren Rahmen Zeugnisse erworben werden können, die die Erfüllung der für die Ausstellung von Unionsbefähigungszeugnissen für Mitglieder einer Decksmannschaft, Sachkundige für die Fahrgastschifffahrt und Sachkundige für Flüssigerdgas sowie Schiffsführerinnen und Schiffsführer und besondere Berechtigungen von Schiffsführerinnen und Schiffsführern erforderlichen Kenntnisse und Fertigkeiten nachweisen.
 (2) Die Voraussetzungen für die Zulassung eines Ausbildungsprogrammes sind durch Verordnung festzulegen.
 (3) Die Bewertung und Sicherung der Qualitätsstandards der Ausbildungsprogramme erfolgt im Rahmen des Qualitätssicherungssystems gemäß § 140.
 (4) Erfüllt ein gemäß Abs. 1 zugelassenes Ausbildungsprogramm nicht mehr die für die Zulassung erforderlichen Voraussetzungen, so ist die erteilte Zulassung mit Bescheid zu widerrufen.
@@ -1922,7 +1922,7 @@ Durch Verordnung sind nähere Bestimmungen über diese Voraussetzungen unter Ber
 (6) Ein von einer zuständigen Behörde eines anderen Mitgliedstaates der Europäischen Union gemäß der Richtlinie 2017/2397/EU und Anhang III der Durchführungsverordnung (EU) Nr. 182/2020 ausgestelltes Zeugnis über eine bestandene praktische Prüfung an einem Simulator ersetzt die praktische Prüfung gemäß Abs. 2.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR40270571","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
+<!-- {"label":"§ 135","id":"NOR40272817","since":"2025-12-13","amended_by":"BGBl. I Nr. 86/2025"} -->
 
 **Prüfungsorgan**
 § 135. (1) Das Prüfungsorgan zur Überprüfung der für die Ausstellung des Unionsbefähigungszeugnisses für Schiffsführerinnen bzw. Schiffsführer erforderlichen Kenntnisse und Fertigkeiten besteht aus einer rechtskundigen Prüferin bzw. einem rechtskundigen Prüfer, einer technischen Prüferin bzw. einem technischen Prüfer und einer nautischen Prüferin bzw. einem nautischen Prüfer, welche bzw. welcher auch die praktische Prüfung abnimmt.
@@ -1930,12 +1930,12 @@ Durch Verordnung sind nähere Bestimmungen über diese Voraussetzungen unter Ber
 (3) Zur Überprüfung der erforderlichen Kenntnisse und Fertigkeiten für die Ausstellung des Unionsbefähigungszeugnisses für Steuerleute, die noch nicht über die Befähigung als Matrosin bzw. Matrose verfügen, ist das Prüfungsorgan gemäß Abs. 2 heranzuziehen.
 (4) Zur Überprüfung der erforderlichen Kenntnisse und Fertigkeiten für die Ausstellung des Unionsbefähigungszeugnisses für Sachkundige für die Fahrgastschifffahrt und des Unionsbefähigungszeugnisses für Sachkundige für Flüssigerdgas sind sachkundige Prüferinnen bzw. Prüfer heranzuziehen, deren Qualifikation durch Verordnung festgelegt wird.
 (5) Zur Überprüfung der erforderlichen Kenntnisse und Fertigkeiten für die Berechtigung zum Befahren von Binnenwasserstraßenabschnitten mit besonderen Risiken ist eine nautische Prüferin bzw. ein nautischer Prüfer heranzuziehen.
-(6) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat aus den in ihrem Wirkungsbereich mit Angelegenheiten des Schifffahrtswesens befassten aktiven Bediensteten des rechtskundigen Dienstes und des höheren technischen Dienstes rechtskundige und technische Prüferinnen bzw. Prüfer zu bestellen. Reicht die Anzahl der technischen Prüferinnen und Prüfer des höheren technischen Dienstes nicht aus, dürfen als technische Prüferinnen und Prüfer bei Vorliegen der sonstigen Voraussetzungen auch Bedienstete des gehobenen technischen Dienstes bestellt werden. Reicht die Anzahl der Prüferinnen und Prüfer aus dem öffentlichen Dienst nicht aus, dürfen bei Vorliegen der sonstigen Voraussetzungen qualifizierte Personen, die nicht in einem Dienstverhältnis zur Republik Österreich stehen, als Prüferinnen und Prüfer bestellt werden.
+(6) Die Bundesministerin bzw. der Bundesminister für Innovation, Mobilität und Infrastruktur hat aus den in ihrem Wirkungsbereich mit Angelegenheiten des Schifffahrtswesens befassten aktiven Bediensteten des rechtskundigen Dienstes und des höheren technischen Dienstes rechtskundige und technische Prüferinnen bzw. Prüfer zu bestellen. Reicht die Anzahl der technischen Prüferinnen und Prüfer des höheren technischen Dienstes nicht aus, dürfen als technische Prüferinnen und Prüfer bei Vorliegen der sonstigen Voraussetzungen auch Bedienstete des gehobenen technischen Dienstes bestellt werden. Reicht die Anzahl der Prüferinnen und Prüfer aus dem öffentlichen Dienst nicht aus, dürfen bei Vorliegen der sonstigen Voraussetzungen qualifizierte Personen, die nicht in einem Dienstverhältnis zur Republik Österreich stehen, als Prüferinnen und Prüfer bestellt werden.
 (7) Als technische Prüferinnen und Prüfer gemäß Abs. 1 sind Bedienstete zu bestellen, die zumindest ein Befähigungszeugnis besitzen, das zur selbständigen Führung von Fahrzeugen mit einer Länge von mehr als 10 m berechtigt.
 (8) Als nautische Prüferinnen und Prüfer gemäß Abs. 1 sind Personen, die über ein dem angestrebten Berechtigungsumfang hinsichtlich der Fahrzeuglänge entsprechendes Befähigungszeugnis mit einer entsprechenden Erfahrung auf Fahrzeugen gemäß dem angestrebten Berechtigungsumfang verfügen, zu bestellen.
 (9) Die Zuordnung der Prüfungsgegenstände zu den einzelnen Fachprüferinnen und -prüfern ist entsprechend deren Qualifikation durch Verordnung festzulegen.
 (10) Die Bestellung zur Prüferin bzw. zum Prüfer darf höchstens für die Dauer von fünf Jahren erfolgen. Die Wiederbestellung ist zulässig.
-(11) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat ein Verzeichnis über die von ihr bzw. ihm bestellten Prüferinnen und Prüfer zu führen.
+(11) Die Bundesministerin bzw. der Bundesminister für Innovation, Mobilität und Infrastruktur hat ein Verzeichnis über die von ihr bzw. ihm bestellten Prüferinnen und Prüfer zu führen.
 (12) Bei schriftlichen oder computergestützten Prüfungen kann die Prüfungsaufsicht durch qualifizierte Aufsichtspersonen erfolgen. Eine qualifizierte Aufsichtsperson ist eine zur Beaufsichtigung von schriftlichen sowie computergestützten Prüfungen durch eine Prüferin bzw. einen Prüfer des jeweiligen Prüfungsorgans eingewiesene und geeignete Person.
 (13) Prüfungsteile, die in Form von Multiple Choice-Tests abgehalten werden, können von qualifizierten Aufsichtspersonen gemäß Abs. 12 ausgewertet werden, sofern der Test von einem Prüfungsorgan nach dieser Bestimmung ausgearbeitet wurde.
 (14) Prüferinnen, Prüfer und qualifizierte Aufsichtspersonen dürfen nicht befangen im Sinne des § 7 des Allgemeinen Verwaltungsverfahrensgesetzes – AVG 1991, BGBl. Nr. 51/1991, sein.
@@ -1958,10 +1958,10 @@ Durch Verordnung sind nähere Bestimmungen über diese Voraussetzungen unter Ber
 (2) Die Gültigkeit von Befähigungszeugnissen, die durch Zeitablauf ihre Gültigkeit verloren haben, kann ebenso unter den Voraussetzungen des Abs. 1 in Form der Ausstellung von neuen Zeugnissen verlängert werden.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40270573","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
+<!-- {"label":"§ 138","id":"NOR40272818","since":"2025-12-13","amended_by":"BGBl. I Nr. 86/2025"} -->
 
 **Register für Unionsbefähigungszeugnisse**
-§ 138. (1) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie führt ein Register der Unionsbefähigungszeugnisse, Schifferdienstbücher und Bordbücher, die unter ihrer bzw. seiner Zuständigkeit ausgestellt wurden, und gegebenenfalls auch der Urkunden, deren Gültigkeit verlängert wurde, die ausgesetzt oder entzogen oder die als verloren, gestohlen oder zerstört gemeldet wurden. Der Eintrag im Register stellt das Original dar.
+§ 138. (1) Die Bundesministerin bzw. der Bundesminister für Innovation, Mobilität und Infrastruktur führt ein Register der Unionsbefähigungszeugnisse, Schifferdienstbücher und Bordbücher, die unter ihrer bzw. seiner Zuständigkeit ausgestellt wurden, und gegebenenfalls auch der Urkunden, deren Gültigkeit verlängert wurde, die ausgesetzt oder entzogen oder die als verloren, gestohlen oder zerstört gemeldet wurden. Der Eintrag im Register stellt das Original dar.
 (2) Bei Unionsbefähigungszeugnissen werden im Register die im Unionsbefähigungszeugnis angeführten Daten, die Zustelladresse für ein schriftlich ausgefertigtes Unionsbefähigungszeugnis, die Kontaktdaten, der Status des Unionsbefähigungszeugnisses, die ausstellende Behörde sowie die Daten für die Nutzerverwaltung mit Zugangsdaten, Kontaktdaten und Berechtigungen der behördlichen Nutzer erfasst.
 (3) Bei Schifferdienstbüchern werden im Register der Name und die Nummer der Person, die über das Schifferdienstbuch verfügt, die Kontaktdaten, die Nummer des Schifferdienstbuches, das Ausstellungsdatum und die ausstellende Behörde erfasst.
 (4) Bei Bordbüchern werden im Register der Name des Fahrzeuges, die Einheitliche Europäische Schiffsnummer (ENINummer), die Nummer des Bordbuchs, das Ausstellungsdatum und die ausstellende Behörde erfasst.
@@ -2037,10 +2037,10 @@ Durch Verordnung sind nähere Bestimmungen über diese Voraussetzungen unter Ber
 Anm. 1: Art. 2 Z 6 der Novelle, BGBl. I Nr. 86/2025 lautet: „In [...] § 144, [...] wird jeweils die Wortfolge „für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie“ durch die Wortfolge „für Innovation, Mobilität und Infrastruktur“ ersetzt.“. Diese Anordnung konnte nicht eingearbeitet werden.)
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40240230","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 145","id":"NOR40272820","since":"2025-12-13","amended_by":"BGBl. I Nr. 86/2025"} -->
 
 **Anerkennung ausländischer Befähigungsausweise**
-§ 145. (1) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat bei Gewährleistung der Gegenseitigkeit im Einzelfall österreichischen Staatsangehörigen, die über ausländische, auf die Berechtigung zur selbstständigen Führung von Fahrzeugen lautende Ausweise verfügen, auf Antrag einen entsprechenden Befähigungsausweis gemäß diesem Hauptstück auszustellen, wenn jene zum Zeitpunkt des Erwerbs ihren Hauptwohnsitz gemäß § 1 Abs. 7 des Meldegesetzes 1991, BGBl. Nr. 9/1992, in dem Staat gehabt haben, der den ausländischen Befähigungsausweis ausgestellt hat, und wenn der ausländische Befähigungsausweis unter Voraussetzungen erlangt wurde, die den Anforderungen gemäß § 122 sowie § 146 bis § 148 entsprechen.
+§ 145. (1) Die Bundesministerin bzw. der Bundesminister für Innovation, Mobilität und Infrastruktur hat bei Gewährleistung der Gegenseitigkeit im Einzelfall österreichischen Staatsangehörigen, die über ausländische, auf die Berechtigung zur selbstständigen Führung von Fahrzeugen lautende Ausweise verfügen, auf Antrag einen entsprechenden Befähigungsausweis gemäß diesem Hauptstück auszustellen, wenn jene zum Zeitpunkt des Erwerbs ihren Hauptwohnsitz gemäß § 1 Abs. 7 des Meldegesetzes 1991, BGBl. Nr. 9/1992, in dem Staat gehabt haben, der den ausländischen Befähigungsausweis ausgestellt hat, und wenn der ausländische Befähigungsausweis unter Voraussetzungen erlangt wurde, die den Anforderungen gemäß § 122 sowie § 146 bis § 148 entsprechen.
 (2) Streckenzeugnisse gemäß den Empfehlungen internationaler Organisationen, die österreichische Streckenabschnitte enthalten, und Befähigungsausweise, deren eingetragener örtlicher Geltungsbereich österreichische Streckenabschnitte enthält, sind Streckenzeugnissen gemäß den auf Grund dieses Teils erlassenen Verordnungen gleichzuhalten.
 
 ## § 146
@@ -2083,19 +2083,19 @@ Durch Verordnung sind nähere Bestimmungen über diese Voraussetzungen unter Ber
 § 149. Bewerberinnen bzw. Bewerber welche bereits über einen gemäß § 146 eingeschränkten Befähigungsausweis oder einen Befähigungsausweis, für welchen eine zusätzliche Berechtigung gemäß § 120 Abs. 1 erworben werden soll, verfügen kann eine der Erweiterung des Berechtigungsumfangs dieses Ausweises dienende Prüfung auf die entsprechenden Fachgebiete der theoretischen Prüfung oder auf die praktische Prüfung eingeschränkt werden.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40240235","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 150","id":"NOR40272821","since":"2025-12-13","amended_by":"BGBl. I Nr. 86/2025"} -->
 
 **Prüfungsorgan**
 § 150. (1) Das Prüfungsorgan für das Kapitänspatent – Seen und Flüsse gemäß § 141 Abs. 1 Z 1 und das Schiffsführerpatent – AT gemäß § 141 Abs. 1 Z 2 besteht aus einer rechtskundigen Prüferin bzw. einem rechtskundigen Prüfer, einer technischen Prüferin bzw. einem technischen Prüfer und einer nautischen Prüferin bzw. einem nautischen Prüfer, welche bzw. welcher auch die praktische Prüfung abnimmt.
 (2) Das Prüfungsorgan für das Schiffsführerpatent – 20 m gemäß § 141 Abs. 1 Z 4 und das Schiffsführerpatent – 10 m gemäß § 141 Abs. 1 Z 5 besteht zumindest aus einer rechtskundigen Prüferin bzw. einem rechtskundigen Prüfer und einer technischen Prüferin bzw. einem technischen Prüfer. Die praktische Prüfung ist von einer technischen Prüferin bzw. einem technischen Prüfer, einer rechtlichen Prüferin bzw. einem rechtlichen Prüfer oder von einer nautischen Prüferin bzw. einem nautischen Prüfer abzunehmen.
 (3) Die Prüfung für das Streckenzeugnis – AT gemäß § 141 Abs. 1 Z 3 wird von einer nautischen Prüferin bzw. einem nautischen Prüfer abgenommen.
-(4) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und die Landeshauptfrauen bzw. Landeshauptmänner haben aus den in ihrem Wirkungsbereich mit Angelegenheiten des Schifffahrtswesens befassten aktiven Bediensteten des rechtskundigen Dienstes und des höheren technischen Dienstes rechtskundige und technische Prüferinnen bzw. Prüfer zu bestellen. Reicht die Anzahl der technischen Prüferinnen und Prüfer des höheren technischen Dienstes nicht aus, dürfen als technische Prüferinnen und Prüfer bei Vorliegen der sonstigen Voraussetzungen auch Bedienstete des gehobenen technischen Dienstes bestellt werden. Reicht die Anzahl der Prüferinnen und Prüfer aus dem öffentlichen Dienst nicht aus, dürfen bei Vorliegen der sonstigen Voraussetzungen qualifizierte Personen, die nicht in einem Dienstverhältnis zur Republik Österreich stehen, als Prüferinnen und Prüfer bestellt werden.
+(4) Die Bundesministerin bzw. der Bundesminister für Innovation, Mobilität und Infrastruktur und die Landeshauptfrauen bzw. Landeshauptmänner haben aus den in ihrem Wirkungsbereich mit Angelegenheiten des Schifffahrtswesens befassten aktiven Bediensteten des rechtskundigen Dienstes und des höheren technischen Dienstes rechtskundige und technische Prüferinnen bzw. Prüfer zu bestellen. Reicht die Anzahl der technischen Prüferinnen und Prüfer des höheren technischen Dienstes nicht aus, dürfen als technische Prüferinnen und Prüfer bei Vorliegen der sonstigen Voraussetzungen auch Bedienstete des gehobenen technischen Dienstes bestellt werden. Reicht die Anzahl der Prüferinnen und Prüfer aus dem öffentlichen Dienst nicht aus, dürfen bei Vorliegen der sonstigen Voraussetzungen qualifizierte Personen, die nicht in einem Dienstverhältnis zur Republik Österreich stehen, als Prüferinnen und Prüfer bestellt werden.
 (5) Als technische Prüferinnen und Prüfer gemäß Abs. 1 sind Bedienstete zu bestellen, die zumindest einen Befähigungsausweis besitzen, der zur selbständigen Führung von Fahrzeugen mit einer Länge von mehr als 10 m berechtigt.
 (6) Als technische Prüferinnen und Prüfer sowie als Prüferinnen und Prüfer für die praktische Prüfung gemäß Abs. 2 sind Bedienstete zu bestellen, die hinsichtlich der Fahrzeuglänge zumindest einen dem angestrebten Berechtigungsumfang entsprechenden Befähigungsausweis besitzen.
 (7) Als nautische Prüferinnen und Prüfer gemäß Abs. 1 sind Personen, die über ein dem angestrebten Berechtigungsumfang entsprechendes Befähigungszeugnis mit einer entsprechenden Erfahrung auf Fahrzeugen gemäß dem angestrebten Berechtigungsumfang verfügen, zu bestellen.
 (8) Die Zuordnung der Prüfungsgegenstände zu den einzelnen Fachprüferinnen und -prüfern ist entsprechend deren Qualifikation durch Verordnung festzulegen.
 (9) Die Bestellung zur Prüferin bzw. zum Prüfer darf höchstens für die Dauer von fünf Jahren erfolgen. Die Wiederbestellung ist zulässig.
-(10) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und die Landeshauptfrauen bzw. Landeshauptmänner haben Verzeichnisse über die von ihnen bestellten Prüferinnen und Prüfer zu führen.
+(10) Die Bundesministerin bzw. der Bundesminister für Innovation, Mobilität und Infrastruktur und die Landeshauptfrauen bzw. Landeshauptmänner haben Verzeichnisse über die von ihnen bestellten Prüferinnen und Prüfer zu führen.
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR40240236","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
@@ -2112,29 +2112,29 @@ Durch Verordnung sind nähere Bestimmungen über diese Voraussetzungen unter Ber
 (2) Die Verlängerung der Gültigkeit erfolgt in Form der Ausstellung eines neuen Befähigungsausweises gegen Rückgabe des Befähigungsausweises, dessen Gültigkeit befristet ist.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR40240238","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 153","id":"NOR40272822","since":"2025-12-13","amended_by":"BGBl. I Nr. 86/2025"} -->
 
 **Verzeichnis**
-§ 153. (1) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und die Landeshauptfrauen bzw. Landeshauptmänner haben Verzeichnisse der Befähigungsausweise, die unter ihrer Zuständigkeit ausgestellt werden, und gegebenenfalls auch der Urkunden, deren Gültigkeit verlängert wurde, die ausgesetzt oder entzogen oder die als verloren, gestohlen oder zerstört gemeldet wurden, zu führen.
+§ 153. (1) Die Bundesministerin bzw. der Bundesminister für Innovation, Mobilität und Infrastruktur und die Landeshauptfrauen bzw. Landeshauptmänner haben Verzeichnisse der Befähigungsausweise, die unter ihrer Zuständigkeit ausgestellt werden, und gegebenenfalls auch der Urkunden, deren Gültigkeit verlängert wurde, die ausgesetzt oder entzogen oder die als verloren, gestohlen oder zerstört gemeldet wurden, zu führen.
 (2) In einem Verzeichnis gemäß Abs. 1 werden die im Befähigungsausweis angeführten Daten, die Zustelladresse, die Kontaktdaten, der Status des Befähigungsausweises, die ausstellende Behörde sowie die Daten für die Nutzerverwaltung mit Zugangsdaten, Kontaktdaten und Berechtigungen der behördlichen Nutzer erfasst.
 (3) Daten gemäß Abs. 2, die für die Herstellung eines schriftlich ausgefertigten Ausweises erforderlich sind, können an die mit der schriftlichen Ausfertigung beauftragten Stellen und Behörden übermittelt werden.
 (4) Alle personenbezogenen Daten, die sich in dem in Abs. 1 genannten Verzeichnis befinden, dürfen nicht länger gespeichert werden, als es für die Zwecke erforderlich ist, zu denen die Daten erhoben wurden bzw. zu denen sie weiterverarbeitet werden. Sobald diese Daten für die betreffenden Zwecke nicht mehr benötigt werden, sind sie zu vernichten.
 (5) Unbeschadet des Abs. 4 sind personenbezogene Daten jedenfalls nach Mitteilung über das Ableben der betroffenen Person oder spätestens 10 Jahre nach Verlust der Gültigkeit einer Berechtigung zu löschen.
 
 ## § 154
-<!-- {"label":"§ 154","id":"NOR40240239","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 154","id":"NOR40272823","since":"2025-12-13","amended_by":"BGBl. I Nr. 86/2025"} -->
 
 **4. Hauptstück**
 **Behörden und Organe**
 **Behörden und ihre Zuständigkeit**
 § 154. (1) Behörden im Sinne dieses Teiles sind
-- 1. die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie für Unionsbefähigungszeugnisse sowie für Befähigungszeugnisse gemäß § 141 Abs. 1 Z 2 und Z 3;
+- 1. die Bundesministerin bzw. der Bundesminister für Innovation, Mobilität und Infrastruktur für Unionsbefähigungszeugnisse sowie für Befähigungszeugnisse gemäß § 141 Abs. 1 Z 2 und Z 3;
 - 2. die Landeshauptfrau bzw. der Landeshauptmann von Oberösterreich, Niederösterreich oder Wien nach freier Wahl für Befähigungszeugnisse gemäß § 141 Abs. 1 Z 4 und Z 5;
 - 3. eine Landeshauptfrau bzw. ein Landeshauptmann nach freier Wahl für Befähigungszeugnisse gemäß § 141 Abs. 1 Z 1 sowie für gemäß § 146 Abs. 1 Z 4 auf andere Gewässer als Wasserstraßen eingeschränkte Befähigungszeugnisse gemäß § 141 Abs. 1 Z 4 und Z 5;
 - 4. die Bezirksverwaltungsbehörde für Verwaltungsstrafverfahren.
-(2) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie ist für die Zulassung von Simulatoren gemäß § 139 zur Beurteilung von praktischen Befähigungen zuständig.
-(3) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie ist für die Bestellung sachverständiger Ärzte zur Begutachtung der medizinischen Tauglichkeit von Personen, die sich um ein Unionsbefähigungszeugnis gemäß § 131 Abs. 3 bis Abs. 5 bewerben, zuständig.
-(4) Für die Erlassung von Verordnungen nach diesem Teil ist die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zuständig.
+(2) Die Bundesministerin bzw. der Bundesminister für Innovation, Mobilität und Infrastruktur ist für die Zulassung von Simulatoren gemäß § 139 zur Beurteilung von praktischen Befähigungen zuständig.
+(3) Die Bundesministerin bzw. der Bundesminister für Innovation, Mobilität und Infrastruktur ist für die Bestellung sachverständiger Ärzte zur Begutachtung der medizinischen Tauglichkeit von Personen, die sich um ein Unionsbefähigungszeugnis gemäß § 131 Abs. 3 bis Abs. 5 bewerben, zuständig.
+(4) Für die Erlassung von Verordnungen nach diesem Teil ist die Bundesministerin bzw. der Bundesminister für Innovation, Mobilität und Infrastruktur zuständig.
 (5) Die Überwachung der Einhaltung der Bestimmungen dieses Teils und der auf Grund dieses Teils erlassenen Verordnungen obliegt den im § 38 Abs. 2 bestimmten Organen.
 (6) Die Eintragung der Kontrollvermerke in Schifferdienstbücher (§ 127 Abs. 1) obliegt den Organen gemäß § 38 Abs. 2.
 
@@ -2173,7 +2173,7 @@ Durch Verordnung sind nähere Bestimmungen über diese Voraussetzungen unter Ber
 § 157. Die nach den Bestimmungen der mit Bundesgesetz BGBl. Nr. 535/1978 auf Gesetzesstufe gestellten Schiffsführerschulenverordnung, BGBl. Nr. 353/1936, des Schiffahrtsgesetzes 1990, BGBl. Nr. 87/1989 in der Fassung des Bundesgesetzes BGBl. Nr. 429/1995, sowie des 8. Teils in der bis zum Inkrafttreten des Bundesgesetzes BGBl. I Nr. 180/2013 geltenden Fassung erteilten Bewilligungen ersetzen die Anzeige gemäß § 76 Abs. 3a.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR40270576","since":"2025-07-24","amended_by":"BGBl. I Nr. 35/2025"} -->
+<!-- {"label":"§ 158","id":"NOR40272824","since":"2025-12-13","amended_by":"BGBl. I Nr. 86/2025"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -2196,6 +2196,9 @@ Durch Verordnung sind nähere Bestimmungen über diese Voraussetzungen unter Ber
 (15) § 152b. samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt rückwirkend am 14. März 2020 in Kraft.
 (16) Das Inhaltsverzeichnis, § 1 Abs. 4, § 2 Z 11a., Z 15, Z 15a., Z 15b., Z 32, Z 42 bis 47, § 5 Abs. 2d letzter Satz, § 6 Abs. 3, § 14, § 24 Abs. 9 und 17, § 26 Abs. 1 letzter Halbsatz, § 31 Abs. 1, § 42 Abs. 2 Z 3, § 49 Abs. 1 Z 7, § 76 Abs. 3c, § 77 Abs. 1 Z 7, § 80 Abs. 2 Z 1 und 2, § 83 Abs. 3 und 5, § 99 Abs. 3, § 108 Abs. 5 und 6, § 109 Abs. 10, der 7. Teil, § 158 Abs. 16, § 162 Z 8 und § 163 Abs. 3 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 230/2021 treten mit 17. Jänner 2022 in Kraft.
 (17) Das Inhaltsverzeichnis, § 1 Abs. 4, § 2 Abs. 2, § 4a samt Überschrift, § 38 Abs. 8 Z 2, § 40, § 42 Abs. 4, 5 und 6, die §§ 47a, 47b, 48a, 49a sowie 49b jeweils samt Überschriften, § 58 Abs. 12, 12a und 14, § 71 Abs. 6, § 71a samt Überschrift, § 76 Abs. 1 Z 3 und Abs. 2, 77 Abs. 1 Z 3, § 78 Abs. 2 Z 1, § 80 Abs. 3, § 85a samt Überschrift, § 87a samt Überschrift, § 89 Abs. 3, § 112 Abs. 5, § 113 Abs. 1 Z 4, § 117 Abs. 2a und 4, § 132 Abs. 1, § 135 Abs. 2, § 137, § 138 Abs. 5, § 152 Abs. 1 sowie § 162 Z 7 bis 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2025 treten mit Ablauf des Tages der Kundmachung in Kraft. Auf Vorhaben im Anwendungsbereich der Richtlinie (EU) 2021/1187, für die ein Genehmigungsverfahren nach dem 3. Teil vor dem 10. August 2023 eingeleitet wurde, sind diese Änderungen nicht anzuwenden.
+(18) Für das Inkrafttreten des Art. 2 des Bundesgesetzes BGBl. I Nr. 86/2025 gilt Folgendes:
+- 1. § 23 Abs. 1, § 37 Abs. 1 Z 1 und Abs. 3, § 38 Abs. 4 und 8, § 43 Abs. 1, § 71 Abs. 3, § 80 Abs. 4, § 86 Abs. 1 Z 1 und Abs. 3, § 93 Abs. 1, § 96 Abs. 1 Z 1 sowie Abs. 3 und 4, § 108 Abs. 2 Z 2 und Abs. 3, § 109 Abs. 10, § 113 Abs. 1 Z 1 sowie Abs. 3 und 4, § 128 Abs. 1 Z 1 und Abs. 2, § 132 Abs. 1, § 135 Abs. 6 und 11, § 138 Abs. 1, § 144, § 145 Abs. 1, § 150 Abs. 4 und 10, § 153 Abs. 1, § 154 Abs. 1 Z 1 sowie Abs. 2, 3 und 4 sowie § 163 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
+- 2. § 29 Abs. 3, § 39 samt Überschrift und § 42 Abs. 4 treten mit 1. Jänner 2026 in Kraft.
 
 ## § 159
 <!-- {"label":"§ 159","id":"NOR40240216","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
@@ -2234,14 +2237,14 @@ Durch Verordnung sind nähere Bestimmungen über diese Voraussetzungen unter Ber
 - 10. die Richtlinie (EU) 2021/1187 über die Straffung von Maßnahmen zur rascheren Verwirklichung des transeuropäischen Verkehrsnetzes (TENV), ABl. Nr. L 258 vom 20.07.2021 S. 1.
 
 ## § 163
-<!-- {"label":"§ 163","id":"NOR40241222","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 163","id":"NOR40272825","since":"2025-12-13","amended_by":"BGBl. I Nr. 86/2025"} -->
 
 **Vollziehung**
-§ 163. (1) Mit der Vollziehung des 1., 5., 7. und 8. Teiles dieses Bundesgesetzes ist die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, soweit Organe des öffentlichen Sicherheitsdienstes zur Überwachung der Einhaltung der Bestimmungen heranzuziehen sind, im Einvernehmen mit dem Bundesminister für Inneres, betraut.
-(2) Mit der Vollziehung des 2. Teiles dieses Bundesgesetzes sind hinsichtlich Wasserstraßen, ausgenommen in die Landesvollziehung fallende, derjenigen Teile der Donau, die nicht Wasserstraßen sind, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, und zwar, soweit Angelegenheiten der Wasserreinhaltung berührt werden, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Landwirtschaft, Regionen und Tourismus, soweit militärische Angelegenheiten berührt werden, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Landesverteidigung, soweit Organe des öffentlichen Sicherheitsdienstes zur Erfüllung schifffahrtspolizeilicher Aufgaben heranzuziehen sind, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Inneres, soweit Zollorgane bzw. die Zollverwaltung mit der Vollziehung befasst sind, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen, bezüglich der §§ 28 Abs. 3 und 4 sowie 30 Abs. 2 im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Justiz, hinsichtlich der übrigen Gewässer die Landesregierungen, soweit Organe des öffentlichen Sicherheitsdienstes zur Erfüllung schifffahrtspolizeilicher Aufgaben heranzuziehen sind, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Inneres, bezüglich der §§ 28 Abs. 3 und 4 sowie 30 Abs. 2 im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Justiz, betraut. Die gemäß § 38 Abs. 7 vorgesehene Verordnung ist im Einvernehmen mit der obersten Dienstbehörde der ermächtigten Organe zu erlassen.
-(3) Mit der Vollziehung des 3. Teiles dieses Bundesgesetzes sind hinsichtlich Wasserstraßen, ausgenommen in die Landesvollziehung fallende, derjenigen Teile der Donau, die nicht Wasserstraßen sind, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, soweit militärische Angelegenheiten berührt werden, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Landesverteidigung, soweit Organe des öffentlichen Sicherheitsdienstes zur Überwachung der Einhaltung der Bestimmungen heranzuziehen sind, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Inneres, bezüglich der Entschädigung für vermögensrechtliche Nachteile im Zusammenhang mit Zwangsrechten (§§ 61 bis 65) im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Justiz, soweit Angelegenheiten des Gewässerschutzes berührt werden im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Landwirtschaft, Regionen und Tourismus, hinsichtlich der übrigen Gewässer die Landesregierungen, soweit Organe des öffentlichen Sicherheitsdienstes zur Überwachung der Einhaltung der Bestimmungen heranzuziehen sind, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Inneres, bezüglich der Entschädigung für vermögensrechtliche Nachteile im Zusammenhang mit Zwangsrechten (§§ 61 bis 65) im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Justiz, soweit Angelegenheiten des Gewässerschutzes berührt werden im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Landwirtschaft, Regionen und Tourismus, betraut.
-(4) Mit der Vollziehung des 4. Teiles dieses Bundesgesetzes sind hinsichtlich Wasserstraßen, ausgenommen in die Landesvollziehung fallende, derjenigen Teile der Donau, die nicht Wasserstraßen sind, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, hinsichtlich der übrigen Gewässer die Landesregierungen betraut.
-(5) Mit der Vollziehung des 6. Teiles dieses Bundesgesetzes ist die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, soweit Organe des öffentlichen Sicherheitsdienstes zur Überwachung der Einhaltung der Bestimmungen heranzuziehen sind, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Inneres, soweit Angelegenheiten des Gewässerschutzes berührt werden, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Landwirtschaft, Regionen und Tourismus betraut.
+§ 163. (1) Mit der Vollziehung des 1., 5., 7. und 8. Teiles dieses Bundesgesetzes ist die Bundesministerin bzw. der Bundesminister für Innovation, Mobilität und Infrastruktur, soweit Organe des öffentlichen Sicherheitsdienstes zur Überwachung der Einhaltung der Bestimmungen heranzuziehen sind, im Einvernehmen mit dem Bundesminister für Inneres, betraut.
+(2) Mit der Vollziehung des 2. Teiles dieses Bundesgesetzes sind hinsichtlich Wasserstraßen, ausgenommen in die Landesvollziehung fallende, derjenigen Teile der Donau, die nicht Wasserstraßen sind, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer die Bundesministerin bzw. der Bundesminister für Innovation, Mobilität und Infrastruktur, und zwar, soweit Angelegenheiten der Wasserreinhaltung berührt werden, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft, soweit militärische Angelegenheiten berührt werden, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Landesverteidigung, soweit Organe des öffentlichen Sicherheitsdienstes zur Erfüllung schifffahrtspolizeilicher Aufgaben heranzuziehen sind, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Inneres, soweit Zollorgane bzw. die Zollverwaltung mit der Vollziehung befasst sind, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen, bezüglich der §§ 28 Abs. 3 und 4 sowie 30 Abs. 2 im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Justiz, hinsichtlich der übrigen Gewässer die Landesregierungen, soweit Organe des öffentlichen Sicherheitsdienstes zur Erfüllung schifffahrtspolizeilicher Aufgaben heranzuziehen sind, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Inneres, bezüglich der §§ 28 Abs. 3 und 4 sowie 30 Abs. 2 im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Justiz, betraut. Die gemäß § 38 Abs. 7 vorgesehene Verordnung ist im Einvernehmen mit der obersten Dienstbehörde der ermächtigten Organe zu erlassen.
+(3) Mit der Vollziehung des 3. Teiles dieses Bundesgesetzes sind hinsichtlich Wasserstraßen, ausgenommen in die Landesvollziehung fallende, derjenigen Teile der Donau, die nicht Wasserstraßen sind, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer die Bundesministerin bzw. der Bundesminister für Innovation, Mobilität und Infrastruktur, soweit militärische Angelegenheiten berührt werden, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Landesverteidigung, soweit Organe des öffentlichen Sicherheitsdienstes zur Überwachung der Einhaltung der Bestimmungen heranzuziehen sind, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Inneres, bezüglich der Entschädigung für vermögensrechtliche Nachteile im Zusammenhang mit Zwangsrechten (§§ 61 bis 65) im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Justiz, soweit Angelegenheiten des Gewässerschutzes berührt werden im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft, hinsichtlich der übrigen Gewässer die Landesregierungen, soweit Organe des öffentlichen Sicherheitsdienstes zur Überwachung der Einhaltung der Bestimmungen heranzuziehen sind, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Inneres, bezüglich der Entschädigung für vermögensrechtliche Nachteile im Zusammenhang mit Zwangsrechten (§§ 61 bis 65) im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Justiz, soweit Angelegenheiten des Gewässerschutzes berührt werden im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft, betraut.
+(4) Mit der Vollziehung des 4. Teiles dieses Bundesgesetzes sind hinsichtlich Wasserstraßen, ausgenommen in die Landesvollziehung fallende, derjenigen Teile der Donau, die nicht Wasserstraßen sind, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer die Bundesministerin bzw. der Bundesminister für Innovation, Mobilität und Infrastruktur, hinsichtlich der übrigen Gewässer die Landesregierungen betraut.
+(5) Mit der Vollziehung des 6. Teiles dieses Bundesgesetzes ist die Bundesministerin bzw. der Bundesminister für Innovation, Mobilität und Infrastruktur, soweit Organe des öffentlichen Sicherheitsdienstes zur Überwachung der Einhaltung der Bestimmungen heranzuziehen sind, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Inneres, soweit Angelegenheiten des Gewässerschutzes berührt werden, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft betraut.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40240245","since":"2021-12-31","amended_by":"BGBl. I Nr. 230/2021"} -->
