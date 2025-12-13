@@ -755,7 +755,7 @@ beschäftigt.
 § 33b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40272199","since":"2025-11-04","amended_by":"BGBl. I Nr. 70/2025"} -->
+<!-- {"label":"§ 34","id":"NOR40272851","since":"2025-12-13","amended_by":"BGBl. I Nr. 87/2025"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -819,6 +819,7 @@ beschäftigt.
 (59) Die §§ 12a und 13 Abs. 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (60) § 20e Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2024 treten mit 1. Oktober 2024 in Kraft.
 (61) Die §§ 2 Abs. 7, 4 Abs. 5, 12e samt Überschrift, 20d Abs. 1 samt Überschrift und Abs. 6 sowie § 32 Abs. 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2025 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
+(62) § 5 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2025 tritt sechs Monate nach dem im Beschluss der Europäischen Kommission gemäß Art. 88 Abs. 1 der ETIASVerordnung festgelegten Tag in Kraft. Erlässt die Europäische Kommission gemäß Art. 83 Abs. 1 der ETIASVerordnung einen delegierten Rechtsakt nach Art. 89 der ETIASVerordnung, verlängert sich dieser Zeitraum von sechs Monaten um die im delegierten Rechtsakt jeweils angeführte Dauer.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40223617","since":"2020-07-01","amended_by":"BGBl. I Nr. 98/2020"} -->
