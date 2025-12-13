@@ -142,12 +142,12 @@ Die Verarbeitung besonderer Kategorien personenbezogener Daten (§ 39 DSG) ist n
 § 12. Begehrt jemand Auskunft über personenbezogene Daten, die zu Zwecken der Sicherheits- oder Kriminalpolizei von einer Sicherheitsorganisation oder einer ausländischen Sicherheitsbehörde übermittelt worden sind, so hat die Sicherheitsbehörde vor der Entscheidung über die Erteilung einer Auskunft nach den hiefür maßgeblichen Bestimmungen gemäß § 44 DSG der Sicherheitsorganisation oder der ausländischen Sicherheitsbehörde Gelegenheit zur Stellungnahme über das Vorliegen einer Voraussetzung gemäß § 43 Abs. 4 DSG zu geben. Eine nachgeordnete Sicherheitsbehörde hat diese im Wege der Zentralstelle einzuholen. Die Auskunft ist binnen drei Monaten ab Einlangen zu erteilen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12066131","since":"1997-10-01"} -->
+<!-- {"label":"§ 13","id":"NOR40272835","since":"2025-12-13","amended_by":"BGBl. I Nr. 87/2025"} -->
 
 **Erklärung zur Sicherheitsorganisation**
 § 13. Der Bundesminister für Inneres ist ermächtigt, durch Verordnung eine internationale Organisation, die der zwischenstaatlichen Zusammenarbeit von Behörden im Bereich der Aufgaben nach § 1 Abs. 1 dient, zur Sicherheitsorganisation zu erklären, wenn
 - 1. anzunehmen ist, daß die Zusammenarbeit mit dieser Organisation wesentlich zur Erfüllung der Aufgaben nach § 1 Abs. 1 beiträgt, und
-- 2. gegen eine solche Zusammenarbeit keine Bedenken aus den Gründen des § 8 Abs. 2 oder 3 bestehen.
+- 2. gegen eine solche Zusammenarbeit keine Bedenken aus den Gründen des § 8 Abs. 1 Z 2 oder Abs. 2 Z 2 bestehen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12066132","since":"1997-10-01"} -->
@@ -202,7 +202,7 @@ Die Verarbeitung besonderer Kategorien personenbezogener Daten (§ 39 DSG) ist n
 § 19. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40238330","since":"2021-10-29","amended_by":"BGBl. I Nr. 190/2021"} -->
+<!-- {"label":"§ 20","id":"NOR40272836","since":"2025-12-13","amended_by":"BGBl. I Nr. 87/2025"} -->
 
 **Inkrafttreten**
 § 20. (1) Dieses Bundesgesetz tritt mit 1. Oktober 1997 in Kraft. Das Verwenden personenbezogener Daten ist jedoch schon ab dem auf die Kundmachung folgenden Tag zulässig, soweit dies für die Vorbereitung der Inkraftsetzung des Übereinkommens vom 28. April 1995 über den Beitritt der Republik Österreich zum Schengener Durchführungsübereinkommen, BGBl. III Nr. 90/1997, erforderlich ist.
@@ -216,6 +216,7 @@ Die Verarbeitung besonderer Kategorien personenbezogener Daten (§ 39 DSG) ist n
 (9) § 2 Abs. 2 Z 1, § 5 Abs. 3 Z 1 und § 8a samt Überschrift sowie der Eintrag im Inhaltsverzeichnis zu § 8a in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2017 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (10) § 3 Abs. 2 Z 1, § 5 Abs. 1 Z 2 und Abs. 3 Z 1, § 7 Abs. 1 und 5, § 8, § 8a samt Überschrift und Eintrag im Inhaltsverzeichnis, § 9 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 11, § 12 sowie § 18 Z 1 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. Gleichzeitig tritt § 10 samt Überschrift und Eintrag im Inhaltsverzeichnis außer Kraft.
 (11) § 5 Abs. 3 Z 3 in der Fassung des Bundesgesetzes BGBl. I. Nr. 190/2021 (Anm.: richtig: BGBl. I Nr. 190/2021) tritt mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft.
+(12) § 13 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2025 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12066139","since":"1997-10-01"} -->
