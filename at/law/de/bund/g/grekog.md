@@ -13,7 +13,7 @@ language_status: "official"
 # Grenzkontrollgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40239035","since":"2025-10-12","amended_by":"BGBl. I Nr. 206/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40272840","since":"2025-12-13","amended_by":"BGBl. I Nr. 87/2025"} -->
 
 **1. ABSCHNITT**
 **Begriffsbestimmungen**
@@ -24,6 +24,7 @@ language_status: "official"
 (4a) Verordnung SIS-Grenze ist die Verordnung (EU) 2018/1861 über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS) im Bereich der Grenzkontrollen, zur Änderung des Übereinkommens zur Durchführung des Übereinkommens von Schengen und zur Änderung und Aufhebung der Verordnung (EG) Nr. 1987/2006, ABI. Nr. L 312 vom 07.12.2018 S. 14, in der Fassung der Verordnung (EU) 2019/817, ABl. Nr. L 135 vom 22.05.2019 S. 27.
 (5) Verordnung SIS-Rückkehr ist die Verordnung (EU) 2018/1860 über die Nutzung des Schengener Informationssystems für die Rückkehr illegal aufhältiger Drittstaatsangehöriger, ABl. Nr. L 312 vom 07.12.2018 S. 1.
 (5a) Freizügigkeitsrichtlinie ist die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG, 90/365/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77, in der Fassung der Verordnung (EU) Nr. 492/2011 über die Freizügigkeit der Arbeitnehmer innerhalb der Union, ABl. Nr. L 141 vom 27.05.2011 S. 1.
+(5c) EESVerordnung ist die Verordnung (EU) 2017/2226 über ein Einreise-/Ausreisesystem (EES) zur Erfassung der Ein- und Ausreisedaten sowie der Einreiseverweigerungsdaten von Drittstaatsangehörigen an den Außengrenzen der Mitgliedstaaten und zur Festlegung der Bedingungen für den Zugang zum EES zu Gefahrenabwehr- und Strafverfolgungszwecken und zur Änderung des Übereinkommens zur Durchführung des Übereinkommens von Schengen sowie der Verordnungen (EG) Nr. 767/2008 und (EU) Nr. 1077/2011, ABl. Nr. L 327 vom 09.12.2017 S. 20, zuletzt geändert durch die Verordnung (EU) 2021/1152, ABl. Nr. L 249 vom 14.07.2021 S. 15.
 (6) Vertragsstaat ist ein Staat, für den das Übereinkommen vom 28. April 1995 über den Beitritt Österreichs zum Schengener Durchführungsübereinkommen, BGBl. III Nr. 90/1997, in Kraft gesetzt ist.
 (7) Binnenflug ist ein Flug mit Start oder Ziel im Bundesgebiet, der ohne Zwischenlandung außerhalb eines Vertragsstaates sein Ziel oder seinen Start innerhalb der Vertragsstaaten hat.
 (8) Binnenschiffahrt sind regelmäßige Fährverbindungen ausschließlich von und nach dem Gebiet eines Vertragsstaates ohne Fahrtunterbrechung in Häfen von Staaten, die nicht Vertragsstaaten sind.
@@ -140,7 +141,7 @@ einzusetzen und personenbezogene Daten zu verarbeiten, auch wenn es sich dabei u
 (5) An Grenzübergangsstellen, die nicht dem allgemeinen Grenzverkehr, sondern ausschließlich oder überwiegend den Interessen weniger dienen, ist die Grenzkontrolle von der Behörde mit Bescheid anzuordnen. Im Übrigen gelten die §§ 5a und 5b SPG mit der Maßgabe, dass die Verpflichtung zur Entrichtung der Überwachungsgebühren jene trifft, deren Interessen die Grenzübergangsstelle dient.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40239030","since":"2025-10-12","amended_by":"BGBl. I Nr. 206/2021"} -->
+<!-- {"label":"§ 12a","id":"NOR40272842","since":"2025-12-13","amended_by":"BGBl. I Nr. 87/2025"} -->
 
 **Befugnisse der Organe des öffentlichen Sicherheitsdienstes**
 § 12a. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Personen einer Grenzkontrolle zu unterziehen, sofern Grund zur Annahme besteht, dass diese grenzkontrollpflichtig sind oder dass sie den Grenzübertritt unbefugt außerhalb von Grenzübergangsstellen vornehmen wollen oder vorgenommen haben. Diese Ermächtigung besteht bei Grenzübertritten an Grenzübergangsstellen innerhalb des Grenzkontrollbereiches, sonst an jener Stelle, an der ein Grenzkontrollpflichtiger angetroffen wird; sie besteht auch an jener Stelle, an der eine Person, die den Grenzübertritt unbefugt außerhalb einer Grenzübergangsstelle vornehmen will oder vorgenommen hat, auf frischer Tat betreten wird.
@@ -150,7 +151,7 @@ einzusetzen und personenbezogene Daten zu verarbeiten, auch wenn es sich dabei u
 - 1. die Authentizität der Reisedokumente mit Hilfe der der Behörde nach Maßgabe des § 22d Abs. 1 des Passgesetzes 1992 (PassG, BGBl. Nr. 839/1992) zur Verfügung gestellten Zertifikate und
 - 2. die Identität des Inhabers eines Reisedokuments oder Visums, sofern begründete Zweifel an dieser vorliegen, durch Vergleich der auf dem Datenträger, im Visa-Informationssystem (VIS) oder einer anderen zentralen Datenverarbeitung gespeicherten biometrischen Daten, mit Ausnahme der DNA, mit den direkt verfügbaren, abgleichbaren Merkmalen der zu kontrollierenden Person
 zu überprüfen. Jeder Betroffene ist verpflichtet, an dieser Identitätsüberprüfung mitzuwirken und die unmittelbare Durchsetzung dieser Maßnahme zu dulden. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, die von ihnen getroffenen Anordnungen nach Maßgabe des § 50 Abs. 2 und 3 SPG mit unmittelbarer Befehls- und Zwangsgewalt durchzusetzen.
-(3a) Außer den in Art. 11 Abs. 2 des Schengener Grenzkodex geregelten Fällen sind bei der Einreise und der Ausreise die Reisedokumente von Drittstaatsangehörigen, die im Besitz eines Aufenthaltstitels oder eines Visums für den längerfristigen Aufenthalt sind, abzustempeln. Ausgenommen hiervon sind die Reisedokumente von Drittstaatsangehörigen, die im Besitz einer Aufenthaltskarte gemäß der Freizügigkeitsrichtlinie sind.
+(3a) Außer in den Fällen des Art. 11 Abs. 2 des Schengener Grenzkodex sind bei der Einreise und der Ausreise die Reisedokumente von Drittstaatsangehörigen, die im Besitz eines von Österreich erteilten Aufenthaltstitels oder Visums für den längerfristigen Aufenthalt sind, abzustempeln. Ausgenommen hiervon sind die Reisedokumente von Drittstaatsangehörigen, die im Besitz einer Aufenthaltskarte gemäß der Freizügigkeitsrichtlinie sind.
 (4) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Reisedokumente sicherzustellen, bei denen Tatsachen die Annahme rechtfertigen,
 - 1. dass sie oder in ihnen enthaltene Visa gefälscht oder verfälscht sind oder
 - 2. dass sie dafür bestimmt seien, falsche Angaben über eine Person zu bekräftigen.
@@ -240,7 +241,7 @@ begeht, sofern die Tat nicht nach einer anderen Rechtsvorschrift mit einer stren
 (3) Die im Abs. 2 genannten und die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes auf Grund zwischenstaatlicher Vereinbarungen bestehenden Grenzübergänge sind, soweit dies gemäß § 5 in Betracht kommt, innerhalb von zwei Jahren ab dem Inkrafttreten dieses Bundesgesetzes mit den hiefür vorgesehenen Tafeln zu kennzeichnen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40271258","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 18","id":"NOR40272844","since":"2025-12-13","amended_by":"BGBl. I Nr. 87/2025"} -->
 
 **Inkrafttreten**
 § 18. (1) Dieses Bundesgesetz tritt am 1. September 1996 in Kraft.
@@ -258,6 +259,7 @@ begeht, sofern die Tat nicht nach einer anderen Rechtsvorschrift mit einer stren
 (11) § 12 Abs. 1 und § 12b sowie der Eintrag im Inhaltsverzeichnis zu § 12b in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2018 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (12) Die §§ 1 Abs. 4a und 5 sowie 15 Abs. 1a treten mit dem im Beschluss der Europäischen Kommission gemäß Art. 66 Abs. 2 der Verordnung SIS-Grenze festgelegten Tag in Kraft.(Anm. 1) Die §§ 1 Abs. 5a und 12a Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2021 treten mit dem im Beschluss der Europäischen Kommission gemäß Art. 66 Abs. 1 der Verordnung (EU) 2017/2226 über ein Einreise-/Ausreisesystem (EES) zur Erfassung der Ein- und Ausreisedaten sowie der Einreiseverweigerungsdaten von Drittstaatsangehörigen an den Außengrenzen der Mitgliedstaaten und zur Festlegung der Bedingungen für den Zugang zum EES zu Gefahrenabwehr- und Strafverfolgungszwecken und zur Änderung des Übereinkommens zur Durchführung des Übereinkommens von Schengen sowie der Verordnungen (EG) Nr. 767/2008 und (EU) Nr. 1077/2011, ABl. Nr. L 327 vom 09.12.2017 S. 20, in der Fassung der Verordnung (EU) 2018/1240, ABl. Nr. L 236 vom 19.09.2018 S. 1, festgelegten Tag in Kraft. (Anm. 2)
 (13) § 12a Abs. 7 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
+(14) § 1 Abs. 5b sowie § 15 Abs. 1 Z 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2025 treten mit dem im Beschluss der Europäischen Kommission gemäß Art. 88 Abs. 1 der ETIASVerordnung festgelegten Tag in Kraft. § 1 Abs. 5c sowie § 12a Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2025 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (___________
 Anm. 1: Als Zeitpunkt wurde der 7. März 2023 festgelegt, vgl. Durchführungsbeschluss (EU) 2023/201 der Europäischen Kommission.
 Anm. 2: Als Zeitpunkt wurde der 12. Oktober 2025 festgelegt, vgl. Durchführungsbeschluss (EU) 2025/1544 der Europäischen Kommission.)
