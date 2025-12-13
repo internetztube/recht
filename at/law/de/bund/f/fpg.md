@@ -1402,13 +1402,13 @@ notwendig und verhältnismäßig ist.
 (7) Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, sind drei Jahre lang aufzubewahren.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40202940","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 105","id":"NOR40272859","since":"2025-12-13","amended_by":"BGBl. I Nr. 87/2025"} -->
 
 **Verständigungspflichten**
 § 105. (1) Die Sicherheitsbehörden haben den Landespolizeidirektionen den Verdacht der Begehung einer gerichtlich strafbaren Handlung durch Fremde einschließlich der dafür relevanten Umstände mitzuteilen. Die Weiterleitung der Information an eine allenfalls zuständige weitere Instanz obliegt der Landespolizeidirektion.
 (2) Die Strafgerichte haben Erhebungen von Anklagen wegen vorsätzlich begangener strafbarer Handlungen, rechtskräftige Verurteilungen unter Anschluss der Urteilsausfertigung, die Verhängung und Aufhebung der Untersuchungshaft, die Strafvollzugsanstalten und die gerichtlichen Gefangenenhäuser den Antritt und das Ende einer Freiheitsstrafe von Fremden der Landespolizeidirektion mitzuteilen. Nach Maßgabe der technischen Möglichkeiten hat diese Mitteilung durch elektronische Übermittlung dieser Daten an die Landespolizeidirektion zu erfolgen (§ 15b Abs. 1 StVG). Der Landespolizeidirektion obliegt die Weiterleitung der Information an eine allenfalls zuständige weitere Instanz.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 87/2012)
-(4) Die Staatsbürgerschaftsbehörden haben der zuständigen Landespolizeidirektion die Verleihung der Staatsbürgerschaft an einen Fremden mitzuteilen.
+(4) Die Staatsbürgerschaftsbehörden haben der zuständigen Landespolizeidirektion den anders als durch § 7 des Staatsbürgerschaftsgesetzes 1985, BGBl. Nr. 311/1985, erfolgten Erwerb der Staatsbürgerschaft durch einen Fremden mitzuteilen.
 (5) Die Bezirksverwaltungsbehörden haben Anträge auf Namensänderung und die Zivilgerichte Anträge auf Adoptionen von Fremden der zuständigen Landespolizeidirektion mitzuteilen.
 (Anm.: Abs. 6 bis 9 aufgehoben durch BGBl. I Nr. 87/2012)
 (10) Die Führerscheinbehörden haben der zuständigen Landespolizeidirektion die Ausstellung eines Führerscheines an einen Fremden mitzuteilen.
@@ -1690,7 +1690,7 @@ in der Fassung des Bundesgesetzes BGBl I Nr. 70/2015.
 (Anm.: Abs. 35 mit Ablauf des 30.6.2021 außer Kraft getreten)
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40271256","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 126","id":"NOR40272861","since":"2025-12-13","amended_by":"BGBl. I Nr. 87/2025"} -->
 
 **In-Kraft-Treten**
 § 126. (1) Dieses Bundesgesetz mit Ausnahme des § 9 Abs. 1 tritt mit 1. Jänner 2006 in Kraft.
@@ -1721,6 +1721,7 @@ in der Fassung des Bundesgesetzes BGBl I Nr. 70/2015.
 (26) Die §§ 2 Abs. 4 Z 25 bis 27, 21 Abs. 2 Z 6 und 98 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2021 treten mit dem im Beschluss der Europäischen Kommission gemäß Art. 66 Abs. 2 der Verordnung SIS-Grenze festgelegten Tag in Kraft. § 106 in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2021 tritt mit dem Ablauf des Tages der Kundmachung in Kraft.(Anm. 1)
 (27) Die §§ 2 Abs. 4 Z 25 und 26, 15 Abs. 4, 19 Abs. 1 und 3, 24 Abs. 2 Z 2 und 3, 31 und 61 Abs. 1 sowie der Eintrag im Inhaltsverzeichnis zu § 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2022 treten mit 1. Oktober 2022 in Kraft.
 (28) § 99 Abs. 2a in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
+(29) § 2 Abs. 4 Z 26, 27, 28 und 29, § 5 Abs. 7, § 9 Abs. 4a, die Überschrift des 2. Abschnitts des 2. Hauptstücks, § 11c samt Überschrift, § 30a samt Überschrift, § 98 Abs. 8 sowie die Einträge im Inhaltsverzeichnis zum 2. Abschnitt des 2. Hauptstücks und zu § 11c und § 30a in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2025 treten mit dem im Beschluss der Europäischen Kommission gemäß Art. 88 Abs. 1 der ETIASVerordnung festgelegten Tag in Kraft. § 2 Abs. 4 Z 17a und 20, § 5 Abs. 1 Z 2 lit. a, § 11b Abs. 2, § 24 Abs. 2 Z 3 und 4 sowie § 125 Abs. 31 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2025 treten sechs Monate nach dem im Beschluss der Europäischen Kommission gemäß Art. 88 Abs. 1 der ETIASVerordnung festgelegten Tag in Kraft. Erlässt die Europäische Kommission gemäß Art. 83 Abs. 1 der ETIASVerordnung einen delegierten Rechtsakt nach Art. 89 der ETIASVerordnung, verlängert sich dieser Zeitraum von sechs Monaten um die im delegierten Rechtsakt jeweils angeführte Dauer. § 105 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2025 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (___________
 Anm. 1: Als Zeitpunkt wurde der 7. März 2023 festgelegt, vgl. Durchführungsbeschluss (EU) 2023/201 der Europäischen Kommission.)
 
