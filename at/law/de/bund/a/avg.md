@@ -780,7 +780,7 @@ language_status: "official"
 § 81. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40270755","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 82","id":"NOR40272703","since":"2025-12-13","amended_by":"BGBl. I Nr. 82/2025"} -->
 
 **Inkrafttreten**
 § 82. (1) § 78 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 866/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -820,6 +820,9 @@ language_status: "official"
 (24) § 21, § 33 Abs. 3, § 41 Abs. 2, § 43a, § 44, § 71 Abs. 1 Z 1 und Abs. 2 und § 78a Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2023 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 (25) § 55a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 (26) § 48 Z 3, die Überschrift zu § 53 und § 53 Abs. 3 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
+(27) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 82/2025 geschaffenen Rechtslage und den Übergang zu dieser gilt Folgendes:
+- 1. § 39a Abs. 1, § 44a Abs. 1, § 44b Abs. 1 und 3, § 44d Abs. 3, § 44e Abs. 3, § 44f Abs. 1 letzter Satz und Abs. 2 erster Satz, § 44g zweiter und dritter Satz, § 52 Abs. 2, die Absatzbezeichnung des § 52 Abs. 3 und § 76 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2025 treten mit 1. Jänner 2026 in Kraft. Gleichzeitig tritt § 44a Abs. 3 letzter Satz außer Kraft. Diese Rechtslage ist auf zum genannten Zeitpunkt anhängige Verfahren nicht anzuwenden, wenn bereits eine Kundmachung des Antrages oder der Anträge gemäß § 44a Abs. 1 erfolgt ist.
+- 2. Die Verfügbarkeit der Verlautbarung im Rechtsinformationssystem des Bundes gemäß § 41 Abs. 1 Z 1, § 44a Abs. 3 erster Satz, § 44c Abs. 1, § 44d Abs. 1 und § 44f Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2025 ist vom Bundeskanzler im Bundesgesetzblatt I kundzumachen. Mit dem Ablauf des Tages dieser Kundmachung treten § 41 Abs. 1, § 44a Abs. 2 Z 4 und Abs. 3 erster Satz, § 44c Abs. 1, § 44d Abs. 1 und § 44f Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2025 in Kraft. Gleichzeitig tritt § 44g erster Satz außer Kraft. Diese Rechtslage ist auf zum genannten Zeitpunkt anhängige Verfahren nicht anzuwenden, wenn bereits eine Kundmachung des Antrages oder der Anträge gemäß § 44a Abs. 1 in einer vor diesem Zeitpunkt maßgeblichen Fassung erfolgt ist.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40095853","since":"2008-01-05"} -->
