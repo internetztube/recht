@@ -741,7 +741,7 @@ und er dies der Behörde (§ 39) unter Bezugnahme auf dieses Bundesgesetz schrif
 § 64. Wer sich unter Berufung auf eine gemäß § 63c Abs. 1 erschlichene Staatsbürgerschaft, Bestätigung oder Urkunde soziale Leistungen, insbesondere Leistungen einer Kranken-, Unfall- oder Pensionsversicherung oder Leistungen aus dem Titel der Sozialhilfe, in Anspruch genommen hat, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer soziale Leistungen in Anspruch genommen hat, deren Wert 3 000 Euro übersteigt, ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR40271250","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 64a","id":"NOR40272849","since":"2025-12-13","amended_by":"BGBl. I Nr. 87/2025"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 64a. (1) § 37 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -786,6 +786,7 @@ Die Anzeige ist binnen neun Monaten ab Inkrafttreten dieser Bestimmung schriftli
 (36) § 14 Abs. 1 Z 5 tritt mit dem Monatsersten nach Kundmachung des Bundesgesetzes BGBl. I Nr. 49/2022 in Kraft.
 (37) § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit 1. Juli 2022 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft. Mit dem Außerkrafttreten des § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt § 22 Abs. 1 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 24/2020 wieder in Kraft.
 (38) § 39a Abs. 5 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
+(39) § 41 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2025 tritt mit dem im Beschluss der Europäischen Kommission gemäß Art. 88 Abs. 1 der ETIASVerordnung festgelegten Tag in Kraft.
 (_________________
 Anm. 1: gemäß BGBl. II Nr. 340/2023: 5.12.2023
 Anm. 2: gemäß Art. 1 Durchführungsbeschluss (EU) 2023/201: 7.3.2023)
