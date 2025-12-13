@@ -13,10 +13,10 @@ language_status: "official"
 # PNR-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40206149","since":"2018-08-17"} -->
+<!-- {"label":"§ 1","id":"NOR40272837","since":"2025-12-13","amended_by":"BGBl. I Nr. 87/2025"} -->
 
 **Anwendungsbereich**
-§ 1. (1) Dieses Bundesgesetz regelt die Verarbeitung von Fluggastdaten zur Vorbeugung, Verhinderung und Aufklärung von mit gerichtlicher Strafe bedrohten Handlungen gemäß § 165 Abs. 3 zweiter Fall, §§ 278b bis 278f und § 282a Strafgesetzbuch – StGB, BGBl. Nr. 60/1974, sowie solchen mit gerichtlicher Strafe bedrohten Handlungen, die einer der im Anhang angeführten Kategorien zuzuordnen und mit einer Freiheitsstrafe, deren Obergrenze mindestens drei Jahre beträgt, bedroht sind.
+§ 1. (1) Dieses Bundesgesetz regelt die Verarbeitung von Fluggastdaten zur Vorbeugung, Verhinderung und Aufklärung von mit gerichtlicher Strafe bedrohten Handlungen gemäß § 165 Abs. 3 zweiter Fall, §§ 278b bis 278g und § 282a Strafgesetzbuch – StGB, BGBl. Nr. 60/1974, sowie solchen mit gerichtlicher Strafe bedrohten Handlungen, die einer der im Anhang angeführten Kategorien zuzuordnen und mit einer Freiheitsstrafe, deren Obergrenze mindestens drei Jahre beträgt, bedroht sind.
 (2) Für die Verarbeitung von Fluggastdaten ist die Fluggastdatenzentralstelle (Passenger Information Unit – PIU) beim Bundesminister für Inneres eingerichtet.
 (3) Die Bestimmungen der Strafprozeßordnung 1975 – StPO, BGBl. Nr. 631/1975, bleiben unberührt.
 
@@ -140,11 +140,12 @@ innehaben.
 § 13. Durch dieses Bundesgesetz wird die Richtlinie (EU) 2016/681 über die Verwendung von Fluggastdatensätzen (PNR-Daten) zur Verhütung, Aufdeckung, Ermittlung und Verfolgung von terroristischen Straftaten und schwerer Kriminalität, ABl. Nr. L 119 vom 04.05.2016 S. 132 (PNR-RL), umgesetzt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40206162","since":"2018-08-17"} -->
+<!-- {"label":"§ 14","id":"NOR40272838","since":"2025-12-13","amended_by":"BGBl. I Nr. 87/2025"} -->
 
 **Inkrafttreten**
 § 14. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
+(3) § 1 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2025 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40206163","since":"2018-08-17"} -->
