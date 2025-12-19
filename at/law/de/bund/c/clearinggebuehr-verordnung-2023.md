@@ -52,11 +52,12 @@ language_status: "official"
 (2) Sobald die endgültige Abrechnung durch den Bilanzgruppenkoordinator auf Basis der tatsächlich gemessenen Energie von Erzeugung und Verbrauch („Zweites Clearing“) erfolgt, ist die Clearinggebühr für den gesamten Zeitraum, auf den sich das Zweite Clearing erstreckt, neu zu berechnen. Etwaige Differenzbeträge gegenüber den bisher für diesen Zeitraum durch den Bilanzgruppenkoordinator eingehobenen Beträgen sind in Rechnung zu stellen bzw. gutzuschreiben.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40255712","since":"2023-10-01"} -->
+<!-- {"label":"§ 6","id":"NOR40273646","since":"2025-12-19","amended_by":"BGBl. II Nr. 307/2025"} -->
 
 **In- und Außerkrafttreten**
 § 6. (1) Diese Verordnung tritt mit 1. Oktober 2023 in Kraft und gilt für gebührenpflichtige Umsätze ab diesem Datum.
 (2) Die Clearinggebühr-Verordnung 2021, BGBl. II Nr. 589/2020, tritt mit Ablauf des 30. September 2023 außer Kraft.
+(3) § 3 und § 7 in der Fassung der Verordnung BGBl. II Nr. 307/2025 treten mit 1. Jänner 2026 in Kraft.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40255713","since":"2023-10-01"} -->
