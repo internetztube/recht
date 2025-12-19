@@ -13,17 +13,31 @@ language_status: "official"
 # Forschungsprämienverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40265828","since":"2024-10-18","amended_by":"BGBl. II Nr. 281/2024"} -->
+<!-- {"label":"§ 1","id":"NOR40273602","since":"2025-12-19","amended_by":"BGBl. II Nr. 302/2025"} -->
 
 **1. Abschnitt**
 **Allgemeine Vorschriften**
-§ 1. (1) Der Geltendmachung einer Forschungsprämie sind Aufwendungen (Ausgaben) im Sinne der Abs. 2 und 3 im Bereich von Forschung und experimenteller Entwicklung (Anhang I) zu Grunde zu legen. Die Bestimmungen der § 6 Z 10 und § 20 Abs. 2 EStG 1988 sowie § 12 Abs. 2 KStG 1988 sind anzuwenden.
+§ 1. (1) Der Geltendmachung einer Forschungsprämie sind Aufwendungen (Ausgaben) im Sinne der Abs. 2, 2a und 3 im Bereich von Forschung und experimenteller Entwicklung (Anhang I) zu Grunde zu legen. Soweit sich aus den Abs. 2, 2a und 3 nichts anderes ergibt, sind Forschungsaufwendungen mit dem Betrag zu berücksichtigen, der nach den für die steuerliche Gewinnermittlung maßgebenden Vorschriften als tatsächliche Betriebsausgabe wirksam wird. Im Rahmen der steuerlichen Gewinnermittlung ausgeübte Wahlrechte, die die Höhe einer Betriebsausgabe bestimmen, sind auch für die Forschungsprämie maßgebend.
 (2) Aufwendungen (Ausgaben) zur Forschung und experimentellen Entwicklung (Anhang I, Teil A) sind:
 - 1. Löhne und Gehälter für in Forschung und experimenteller Entwicklung Beschäftigte einschließlich Arbeitgeberbeiträge zur Sozialversicherung, Wohnbauförderungsbeiträge und sonstige Personalaufwendungen (beispielsweise freiwillige Sozialleistungen) sowie Vergütungen für in Forschung und experimenteller Entwicklung Beschäftigte, die außerhalb eines Dienstverhältnisses tätig werden. Bei Beschäftigten, die nicht ausschließlich in Forschung und experimenteller Entwicklung tätig sind, werden die der Arbeitsleistung für Forschung und experimentelle Entwicklung entsprechenden Anteile an diesen Aufwendungen (Ausgaben) herangezogen.
-- 2. Unmittelbare Aufwendungen (Ausgaben) und unmittelbare Investitionen (einschließlich der Anschaffung von Grundstücken), soweit sie nachhaltig Forschung und experimenteller Entwicklung dienen.
+- 2. Unmittelbare Aufwendungen (Ausgaben), soweit sie Forschung und experimenteller Entwicklung dienen sowie unmittelbare Investitionen in aktivierungspflichtige Wirtschaftsgüter (einschließlich der Anschaffung von Grundstücken) nach Maßgabe des Abs. 2a.
 - 3. Finanzierungsaufwendungen (-ausgaben), soweit sie der Forschung und experimentellen Entwicklung zuzuordnen sind.
 - 4. Gemeinkosten, soweit sie der Forschung und experimentellen Entwicklung zuzuordnen sind.
 - 5. Für Einzelunternehmer, Mitunternehmer und unentgeltlich tätige Gesellschafter einer Kapitalgesellschaft ein Betrag von 50 Euro für jede im Wirtschaftsjahr geleistete Tätigkeitsstunde in begünstigter Forschung und experimenteller Entwicklung, maximal jedoch 86 000 Euro für jede Person pro Wirtschaftsjahr (fiktiver Unternehmerlohn). Voraussetzung dafür ist, dass die Tätigkeit auf Grundlage von Zeitaufzeichnungen mit aussagekräftiger Beschreibung nachgewiesen wird.
+(2a) Eine unmittelbare Investition in ein aktivierungspflichtiges Wirtschaftsgut kann in Höhe der Gesamtaufwendungen nach Maßgabe der Z 1 oder in Höhe der auf das Wirtschaftsjahr entfallenden Absetzung für Abnutzung (AfA) nach Maßgabe der Z 2 berücksichtigt werden.
+- 1. Für die Berücksichtigung der Gesamtaufwendungen gilt:
+  - a) Als Gesamtaufwendungen ist der Wert maßgebend, der im Jahr der Anschaffung oder Herstellung als AfA-Bemessungsgrundlage in Betracht kommt. Wird ein früher angeschafftes, hergestelltes oder eingelegtes Wirtschaftsgut erstmalig für Zwecke der Forschung und experimentellen Entwicklung verwendet, ist der Buchwert zu Beginn des Wirtschaftsjahres zu berücksichtigen.
+  - b) Das Wirtschaftsgut muss nach sorgfältiger Einschätzung zum Zeitpunkt des erstmaligen Einsatzes für Zwecke der Forschung und experimentellen Entwicklung dazu bestimmt sein, im Nachhaltigkeitszeitraum (lit. c) durchgehend derartigen Zwecken zu dienen.
+  - c) Der Nachhaltigkeitszeitraum beginnt mit dem Kalendermonat, der dem Tag der erstmaligen Nutzung für Zwecke der Forschung und experimentellen Entwicklung nachfolgt und endet mit dem Kalendermonat, an dem die Hälfte der für das betreffende Wirtschaftsgut bestehenden betriebsgewöhnlichen (Rest)Nutzungsdauer verstrichen ist; er beträgt aber jedenfalls nicht mehr als das Wirtschaftsjahr der erstmaligen Nutzung und die nachfolgenden neun Wirtschaftsjahre.
+  - d) Die Gesamtaufwendungen sind entsprechend jenem Nutzungseinsatz zu berücksichtigen, in dem das Wirtschaftsgut im Nachhaltigkeitszeitraum durchgehend Zwecken der Forschung und experimentellen Entwicklung dient. Davon abweichende Änderungen nach Ablauf des Nachhaltigkeitszeitraums sind unbeachtlich.
+  - e) Folgende Umstände führen zu einer Berichtigung gemäß lit. f und/oder lit. g, sofern sie vor Ablauf des Nachhaltigkeitszeitraums eingetreten und nicht als Auswirkung einer nachträglich eingetretenen Unwägbarkeit anzusehen sind:
+    - – Der Nutzungseinsatz für Zwecke der Forschung und experimentellen Entwicklung im Nachhaltigkeitszeitraum weicht um mehr als 25% von dem Nutzungseinsatz ab, der bisher der Prämienbemessung zu Grunde gelegt wurde.
+    - – Die Nutzung für Zwecke der Forschung und experimentellen Entwicklung wird beendet.
+  - f) Eine Berichtigung hat grundsätzlich im Rahmen der Berechnung der Forschungsprämie des Jahres, in dem eine Änderung gemäß lit. e eingetreten ist, durch einen Prämienzuschlag oder einen Prämienabschlag zu erfolgen. Soweit keine Forschungsprämie berücksichtigt wird oder ein Prämienabschlag die Höhe der für dieses Jahr zustehenden Forschungsprämie übersteigt, hat eine Berichtigung nach lit. g zu erfolgen. Für den Prämienzuschlag und abschlag gilt:
+    - – Bei einer Erhöhung der (anteiligen) Gesamtaufwendungen um mehr als 25% ist ein Prämienzuschlag, bei einer Verminderung der (anteiligen) Gesamtaufwendungen um mehr als 25% ist ein Prämienabschlag anzusetzen. Bei Beendigung der Nutzung für Zwecke der Forschung und experimentellen Entwicklung ist ein Prämienabschlag anzusetzen; dabei ist die AfA, die auf die Jahre dieser Nutzung insgesamt entfällt, als Zuschlag zu erfassen und der Prämienabschlag um diesen Zuschlag zu kürzen.
+    - – Der Prämienzuschlag oder Prämienabschlag ergibt sich für jedes Wirtschaftsgut aus der Veränderung der Bemessungsgrundlage multipliziert mit dem Prämienprozentsatz, der für das Jahr der Berücksichtigung maßgebend war. Sind von der Berichtigung im selben Jahr mehrere Wirtschaftsgüter betroffen, ergibt sich der insgesamt zu berücksichtigende Prämienzuschlag oder Prämienabschlag als Saldo aus den einzelnen Prämienzuschlägen bzw. Prämienabschlägen.
+  - g) Eine Berichtigung hat durch Änderung der Bemessungsgrundlage der Forschungsprämie des Jahres der Berücksichtigung der Investition zu erfolgen, wenn für das Jahr, in dem eine Änderung gemäß lit. e eingetreten ist, keine Forschungsprämie berücksichtigt wird. Wird für dieses Jahr eine Forschungsprämie berücksichtigt, übersteigt aber ein Prämienabschlag die Höhe dieser Forschungsprämie, hat eine diesen Übersteigungsbetrag erfassende Kürzung der Forschungsprämie des Jahres der Berücksichtigung der Investition im Wege einer Bemessungsgrundlagenkürzung zu erfolgen. Der zur Änderung Anlass gebende Sachverhalt stellt ein rückwirkendes Ereignis iSd § 295a BAO dar.
+- 2. Erfolgt keine Berücksichtigung der (anteiligen) Gesamtaufwendungen gemäß Z 1, können die Aufwendungen für ein abnutzbares Wirtschaftsgut in Höhe der auf das Wirtschaftsjahr entfallenden AfA insoweit berücksichtigt werden, als das Wirtschaftsgut unmittelbar für Zwecke der Forschung und experimentellen Entwicklung genutzt wird.
 (3) Aufwendungen (Ausgaben) für Forschung und experimentelle Entwicklung im Sinne dieser Verordnung, die gemäß § 108c Abs. 2 Z 2 EStG 1988 an Dritte außer Haus vergeben werden (externe Aufwendungen und Ausgaben für Forschung und experimentelle Entwicklung, Auftragsforschung), sind keine Aufwendungen (Ausgaben) für Forschung und experimentelle Entwicklung im Sinne des § 108c Abs. 2 Z 1 EStG 1988.
 (4) Die Aufwendungen (Ausgaben) für Forschung und experimentelle Entwicklung eines Wirtschaftsjahres sind in einem nach Maßgabe des Anhanges II zu dieser Verordnung erstellten Verzeichnis darzustellen. Das Verzeichnis hat die Ermittlung der Bemessungsgrundlage und die daraus ermittelte Forschungsprämie zu enthalten. Das Verzeichnis ist auf Verlangen der Abgabenbehörde vorzulegen.
 
@@ -130,7 +144,7 @@ language_status: "official"
 (2) Die FFG ist verpflichtet, im Zuge der Datenverarbeitung im Zusammenhang mit der Erstellung von Gutachten das Datengeheimnis zu wahren und sämtliche Mitarbeiter und Auftragnehmer vor Aufnahme ihrer Tätigkeit zur Wahrung dieses Datengeheimnisses gemäß § 6 Datenschutzgesetz (DSG), BGBl. I Nr. 165/1999, zu verpflichten.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40265832","since":"2024-10-18","amended_by":"BGBl. II Nr. 281/2024"} -->
+<!-- {"label":"§ 14","id":"NOR40273603","since":"2025-12-19","amended_by":"BGBl. II Nr. 302/2025"} -->
 
 **4. Abschnitt**
 **Inkrafttreten**
@@ -141,9 +155,11 @@ language_status: "official"
 - 2. Pro Person dürfen im gesamten abweichenden Wirtschaftsjahr 2023/2024 insgesamt höchstens 1.720 Tätigkeitsstunden berücksichtigt werden.
 - 3. Werden im gesamten abweichenden Wirtschaftsjahr 2023/2024 insgesamt höchstens 1.720 Tätigkeitsstunden geleistet, ergibt sich der pro Person zustehende Betrag als Summe der mit dem jeweiligen Jahreswert multiplizierten Tätigkeitsstunden der Kalenderjahre 2023 und 2024.
 - 4. Werden im gesamten abweichenden Wirtschaftsjahr 2023/2024 insgesamt mehr als 1.720 Tätigkeitsstunden geleistet, sind für die Ermittlung des zustehenden Betrages vorrangig die im Kalenderjahr 2024 geleisteten Tätigkeitsstunden zu berücksichtigen.
+(4) § 1 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 302/2025 ist auf alle offenen Fälle anzuwenden; davon abweichend ist bei Anträgen auf erstmalige Gutschrift oder Änderung einer Prämie, die nach dem 4. November 2025 und vor dem Tag der Kundmachung der Novelle gestellt werden, ein in § 20 Abs. 1 EStG 1988 oder § 12 Abs. 1 KStG 1988 vorgesehenes Abzugsverbot nicht maßgeblich.
+(5) § 1 Abs. 2 Z 2 und Abs. 2a, Anhang I, Teil B, Z 7a und Anhang III, Teil A, Punkt 3.1.6, 3.1.7 und 3.1.8, jeweils in der Fassung der Verordnung BGBl. II Nr. 302/2025, sind erstmalig auf Prämien für das Kalenderjahr 2026 anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40265833","since":"2024-10-18","amended_by":"BGBl. II Nr. 281/2024"} -->
+<!-- {"label":"Anl. 1","id":"NOR40273604","since":"2025-12-19","amended_by":"BGBl. II Nr. 302/2025"} -->
 
 **Anhang I**
 **Begriffsbestimmungen und Abgrenzungen**
@@ -163,6 +179,7 @@ Als Grundsatz gilt, dass Forschung und experimentelle Entwicklung (Z 1) aus Tät
 - 5. Industrielles Engineering und Umrüsten von Anlagen für den Produktionsprozess: Unter industriellem Engineering sind jene technischen Arbeiten zu verstehen, die notwendig werden, um den Produktionsprozess in Gang zu setzen. Grundsätzlich sind industrielles Engineering und das Umrüsten von Maschinen und Anlagen, einschließlich der Erstausrüstung für die Serienproduktion, Teil des Produktionsprozesses und nicht der Forschung und experimentellen Entwicklung (Teil A, Z 1) zuzuordnen. Ergibt sich jedoch aus diesem Prozess die Notwendigkeit zu weiteren Forschungs- und Entwicklungsarbeiten, wie etwa Entwicklungen an Maschinen und Werkzeugen, Entwicklungen zum Up-Scaling von Labor- und Versuchsanordnungen für die Produktion oder die Fertigungsüberleitung, Veränderungen in der Produktions- und Qualitätskontrolle oder die Entwicklung neuer Methoden und Standards, sind solche Arbeiten als Aufwendungen für Forschung und experimentelle Entwicklung (Teil A, Z 1) zu klassifizieren.
 - 6. Lizenzarbeiten: Administrative und juristische Arbeiten, die im Zusammenhang mit Lizenzen stehen, fallen nur dann unter Forschung und experimentelle Entwicklung (Teil A, Z 1), wenn sie in unmittelbarem Zusammenhang mit konkreten Forschungs- und Entwicklungsprojekten (Teil A, Z 1) stehen.
 - 7. Marktforschung: Marktforschung fällt grundsätzlich nicht unter Forschung und experimentelle Entwicklung (Teil A, Z 1). Werden grundlegend neue Methoden zur Gewinnung von Informationen systematisch erprobt oder neue Stichproben-, Erhebungs- oder Auswertungsverfahren entwickelt und getestet, sind diese Tätigkeiten der Forschung und experimentellen Entwicklung (Teil A, Z 1) zuzuordnen.
+- 7a. Marktnahe Forschung und experimentelle Entwicklung (FuE): Werden Produkte oder Materialien nach Vornahme der FuE-Aktivitäten, für die sie verwendet werden, ohne vorherige Eigennutzung kommerziell verwertet, sind nur solche Aufwendungen als FuE-Aufwendungen iSd § 1 Abs. 2 zu berücksichtigen, die allein durch die FuE und nicht auch durch die Vermarktung veranlasst sind.
 - 8. Nachbetreuung und Fehlerbehebung (“trouble shooting”): Nachbetreuung und “trouble shooting” (Störungssuche, Fehlerbehebung) sind ab dem Stadium der Versuchsproduktion der Vertriebstätigkeit zuzuordnen und können daher generell nicht unter Forschung und experimentelle Entwicklung (Teil A, Z 1) fallen.
 - 9. Patentarbeiten: Administrative und juristische Arbeiten, die im Zusammenhang mit Patenten stehen, fallen nur dann unter Forschung und experimentelle Entwicklung (Teil A, Z 1), wenn sie in unmittelbarem Zusammenhang mit konkreten Forschungs- und Entwicklungsprojekten (Teil A, Z 1) stehen.
 - 10. Pilotanlagen (Bau und Betrieb von): Pilotanlagen sind Anlagen, deren Hauptzweck darin besteht, weitere Erfahrungen, technisches Wissen und Informationen zu erzielen, die insbesondere als Grundlage für weitere Produktbeschreibungen und -spezifikationen dienen. Pilotanlagen fallen zur Gänze unter Forschung und experimentelle Entwicklung (Teil A, Z 1), solange der Hauptzweck Forschung und experimentelle Entwicklung (Teil A, Z 1) ist. Wird nach Abschluss der experimentellen Phase eine Pilotanlage auf normalen kommerziellen Betrieb umgestellt, gilt die Aktivität nicht mehr als Forschung und experimentelle Entwicklung (Teil A, Z 1), selbst wenn die Einrichtung weiterhin als Pilotanlage bezeichnet wird.
@@ -171,20 +188,20 @@ Als Grundsatz gilt, dass Forschung und experimentelle Entwicklung (Z 1) aus Tät
 - 13. Standardisierungsarbeiten: Standardisierungsarbeiten sind grundsätzlich keine Forschung und experimentelle Entwicklung (Teil A, Z 1). Dies gilt nicht in Fällen, in denen eine Forschungstätigkeit unter Einsatz wissenschaftlicher Methoden zum Zwecke der Standardisierung erfolgt.
 - 14. Software (Herstellung von): Software-Entwicklung ist unabhängig davon, ob sie Teil eines Projektes oder Endprodukt ist, nur dann der Forschung und experimentellen Entwicklung (Teil A, Z 1) zuzuordnen, wenn sie zu Problemlösungen beiträgt, die einen wissenschaftlichen und/oder technologischen Fortschritt darstellen. Das Ziel des Projektes muss in der Klärung bzw. Beseitigung einer wissenschaftlichen und/oder technologischen Unsicherheit bestehen. Dieses Ziel muss auf systematischer wissenschaftlicher Basis verfolgt werden. Die routinemäßige Herstellung von Software (Standard- und Individualsoftware) stellt keine Forschung und experimentelle Entwicklung (Teil A, Z 1) dar. Der Einsatz von Software für eine neue Anwendung bzw. einen neuen Zweck ist als solcher gleichfalls nicht der Forschung und experimentellen Entwicklung (Teil A, Z 1) zuzuordnen. Weicht eine derartige Anwendung signifikant von bisherigen Lösungen ab und löst sie ein Problem von allgemeiner Relevanz, ist sie der Forschung und experimentellen Entwicklung (Teil A, Z 1) zuzuordnen.
 Insbesondere sind folgende Software-Entwicklungen der Forschung und experimentellen Entwicklung (Teil A, Z 1) zuzuordnen:
-    - - die Entwicklung neuer Lehrsätze oder Algorithmen auf dem Gebiet der theoretischen Computerwissenschaften,
-    - - die Entwicklung von Betriebssystemen, Programmiersprachen, Datenverwaltungssystemen, Kommunikationssoftware, Zugangstechniken und Werkzeugen zur Software-Entwicklung (software development tools, embedded systems, ergonomische interfaces),
-    - - die Entwicklung von Internet-Technologien,
-    - - Forschung zu Methoden der Entwicklung, der Anwendung, des Schutzes und der Speicherung (Aufbewahrung) von Software,
-    - - Software-Entwicklungen, die allgemeine Fortschritte auf dem Gebiet der Erfassung, Übertragung, Speicherung, Abrufbarkeit, Verarbeitung, Integration und Darstellung sowie des Schutzes von Daten bewirken,
-    - - experimentelle Entwicklung, die darauf ausgerichtet ist, technologische Wissenslücken bei der Erarbeitung von Softwareprogrammen oder -systemen zu schließen,
-    - - Forschung und experimentelle Entwicklung (Teil A, Z 1) zu Software-Tools oder Software-Technologien in spezialisierten Einsatzbereichen (Bildbearbeitung, Präsentation geographischer und anderer Daten, Zeichenerkennung, künstliche Intelligenz, Visualisierung, Integration von Telemetrie- und Sensorikdaten, Aggregation oder Disaggregation zur Weiterverarbeitung, Simulation und andere Gebiete).
+    - – die Entwicklung neuer Lehrsätze oder Algorithmen auf dem Gebiet der theoretischen Computerwissenschaften,
+    - – die Entwicklung von Betriebssystemen, Programmiersprachen, Datenverwaltungssystemen, Kommunikationssoftware, Zugangstechniken und Werkzeugen zur Software-Entwicklung (software development tools, embedded systems, ergonomische interfaces),
+    - – die Entwicklung von Internet-Technologien,
+    - – Forschung zu Methoden der Entwicklung, der Anwendung, des Schutzes und der Speicherung (Aufbewahrung) von Software,
+    - – Software-Entwicklungen, die allgemeine Fortschritte auf dem Gebiet der Erfassung, Übertragung, Speicherung, Abrufbarkeit, Verarbeitung, Integration und Darstellung sowie des Schutzes von Daten bewirken,
+    - – experimentelle Entwicklung, die darauf ausgerichtet ist, technologische Wissenslücken bei der Erarbeitung von Softwareprogrammen oder -systemen zu schließen,
+    - – Forschung und experimentelle Entwicklung (Teil A, Z 1) zu Software-Tools oder Software-Technologien in spezialisierten Einsatzbereichen (Bildbearbeitung, Präsentation geographischer und anderer Daten, Zeichenerkennung, künstliche Intelligenz, Visualisierung, Integration von Telemetrie- und Sensorikdaten, Aggregation oder Disaggregation zur Weiterverarbeitung, Simulation und andere Gebiete).
 Insbesondere sind folgende Software-Entwicklungen nicht der Forschung und experimentellen Entwicklung (Teil A, Z 1) zuzuordnen:
-    - - Standardisierte Anwendersoftware und Informationssysteme, die bekannte Methoden und bereits existierende Softwaretools verwenden,
-    - - der Support von bereits existierenden Systemen,
-    - - die Anpassung von existierender Software ohne wesentliche Veränderung der Struktur oder des Ablaufes,
-    - - die Konvertierung und/oder Übersetzung von Computersprachen,
-    - - das Bereinigen von Programmfehlern,
-    - - die Vorbereitung von Nutzerhandbüchern und Dokumentationen.
+    - – Standardisierte Anwendersoftware und Informationssysteme, die bekannte Methoden und bereits existierende Softwaretools verwenden,
+    - – der Support von bereits existierenden Systemen,
+    - – die Anpassung von existierender Software ohne wesentliche Veränderung der Struktur oder des Ablaufes,
+    - – die Konvertierung und/oder Übersetzung von Computersprachen,
+    - – das Bereinigen von Programmfehlern,
+    - – die Vorbereitung von Nutzerhandbüchern und Dokumentationen.
 - 15. Versuchsproduktion (Probefertigung, Probebetrieb): Die Versuchsproduktion ist die Startphase der Serienproduktion und kann Produkt- und Verfahrensmodifikationen, Umschulungen des Personals auf neue Techniken und deren Einweisung in den Betrieb neuer Maschinen einschließen. Das Endprodukt dieses Vorganges muss wirtschaftlich verwertbar sein. Versuchsproduktion ist nicht der Forschung und experimentellen Entwicklung (Teil A, Z 1) zuzuordnen.
 - 16. Zugang zu wissenschaftlich-technischen Erkenntnissen: Aufwendungen für den Zugang zu wissenschaftlich-technischen Erkenntnissen fallen nur dann unter Forschung und experimentelle Entwicklung, wenn sie unmittelbar einem oder mehreren konkreten Forschungszielen zuzuordnen sind und nachhaltig der Forschung oder experimentellen Entwicklung dienen.
 
@@ -205,7 +222,7 @@ Insbesondere sind folgende Software-Entwicklungen nicht der Forschung und experi
 | Forschungsprämie gemäß § 108c EStG 1988“ |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40246694","since":"2022-08-10","amended_by":"BGBl. II Nr. 302/2022"} -->
+<!-- {"label":"Anl. 3","id":"NOR40273605","since":"2025-12-19","amended_by":"BGBl. II Nr. 302/2025"} -->
 
 **Anhang III**
 **A. Informationen an die FFG im Rahmen der Anforderung eines Jahres- oder Projektgutachtens**
@@ -232,8 +249,9 @@ Der FFG sind im Rahmen der an sie gerichteten Gutachtensanforderung jedenfalls f
     - 3.1.3. Methode bzw. Vorgangsweise
     - 3.1.4. Neuheit
     - 3.1.5. Gewichtung des einzelnen Forschungsschwerpunktes/Forschungsprojekts im Rahmen der gesamten bemessungsgrundlagenrelevanten Forschungstätigkeit (in % der gesamten bemessungsgrundlagenrelevanten Aufwendungen)
-    - 3.1.6. Gegebenenfalls: Mitteilung, dass für dasselbe Forschungsprojekt ein Projektgutachten angefordert wurde oder bereits vorliegt oder dass eine aufrechte Forschungsbestätigung gemäß § 118a BAO vorliegt.
-    - 3.1.7. Für die Anforderung eines Projektgutachtens: Voraussichtlicher Beginn und voraussichtliches Ende des Forschungsprojektes
+    - 3.1.6 Gegebenenfalls: Bekanntgabe der Anzahl der Forschungsprojekte, die einem Forschungsschwerpunkt zugeordnet wurden.
+    - 3.1.7. Gegebenenfalls: Mitteilung, dass für dasselbe Forschungsprojekt ein Projektgutachten angefordert wurde oder bereits vorliegt oder dass eine aufrechte Forschungsbestätigung gemäß § 118a BAO vorliegt.
+    - 3.1.8. Für die Anforderung eines Projektgutachtens: Voraussichtlicher Beginn und voraussichtliches Ende des Forschungsprojektes
 - 3.2. Informationen zu nicht zugeordneten Investitionen und sonstigen Aufwendungen/Ausgaben
 Soweit eine Zuordnung zu einzelnen Forschungsschwerpunkten/Forschungsprojekten nicht möglich oder zielführend ist:
     - 3.2.1. Beschreibung der Investitionen, die nachhaltig der Forschung und experimentellen Entwicklung dienen, mit Erläuterung der nachhaltigen Bedeutung für diese Zwecke
