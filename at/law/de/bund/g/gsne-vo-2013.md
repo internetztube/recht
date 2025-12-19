@@ -29,7 +29,7 @@ language_status: "official"
 - 4. Entgelt für sonstige Leistungen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40259215","since":"2025-01-01","amended_by":"BGBl. II Nr. 396/2023"} -->
+<!-- {"label":"§ 2","id":"NOR40273651","since":"2025-12-19","amended_by":"BGBl. II Nr. 306/2025"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieser Verordnung bezeichnet der Ausdruck
@@ -39,7 +39,7 @@ language_status: "official"
 - 3. „dynamisch zuordenbare Kapazitäten (DZK)“ eine Kapazität, die lediglich in Kombination mit spezifizierten Ein- bzw. Ausspeisepunkten als feste Kapazität angeboten werden kann, und eine Nutzung im Zusammenhang mit anderen Ein- bzw. Ausspeisepunkten bzw. dem virtuellen Handelspunkt nur auf unterbrechbarer Basis möglich ist (§ 3 Abs. 2 Z 2 Gas-Marktmodell-Verordnung 2012 (GMMO-VO 2012), BGBl. II Nr. 171/2012);
 - 4. „Einspeiser aus inländischer Produktion“ einen Produzenten von Erdgas aus inländischer Produktion, der dieses in ein Netz einspeist;
 - 5. „Energiemenge“ das Produkt aus Normvolumen und Verrechnungsbrennwert;
-- 5a. „kapazitätsbasiertes Netznutzungsentgelt“ ein Netznutzungsentgelt, das auf Basis vertraglich vereinbarter Kapazität verrechnet wird;
+- 5a. „kapazitätsbasiertes Netznutzungsentgelt“ ein Netznutzungsentgelt, das auf Basis vertraglich vereinbarter Kapazität verrechnet wird. Soweit nicht ausdrücklich etwas anderes festgelegt wird, ist ein kapazitätsbasiertes Netznutzungsentgelt auf zwei Kommastellen zu runden;
 - 6. „Kundenanlage“ eine an das Netz eines Netzbetreibers angeschlossene Anlage zur Erzeugung bzw. Verwendung von Erdgas eines Netzzugangsberechtigten;
 - 7. „Lastprofilzähler“ ein Messgerät, welches den tatsächlichen Lastgang im Stundenraster erfasst;
 - 8. „Leistungsmessung“ eine mit einem Lastprofilzähler durchgeführte Messung zur Ermittlung der höchsten stündlichen Belastung pro Monat;
@@ -57,12 +57,12 @@ language_status: "official"
 (2) Im Übrigen gelten die Begriffsbestimmungen gemäß § 7 GWG 2011, § 2 GMMO-VO 2012 und Artikel 2 der Verordnung (EG) Nr. 715/2009 über die Bedingungen für den Zugang zu den Erdgasfernleitungsnetzen und zur Aufhebung der Verordnung (EG) Nr. 1775/2005, ABl. Nr. L 211 vom 14.08.2009.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40262304","since":"2025-01-01","amended_by":"BGBl. II Nr. 138/2024"} -->
+<!-- {"label":"§ 3","id":"NOR40273653","since":"2025-12-19","amended_by":"BGBl. II Nr. 306/2025"} -->
 
 **2. Teil**
 **Systemnutzungsentgelte im Fernleitungsnetz**
 **Netznutzungsentgelt für Einspeiser und Entnehmer**
-§ 3. (1) Für das Netznutzungsentgelt für die Einspeisung in das bzw. für die Ausspeisung aus dem Fernleitungsnetz werden auf Grundlage der Referenzpreismethode sowie des Abschnittes zu mengenbasierten Fernleitungsentgelte gemäß Anlage 3 Entgelte bestimmt. Kapazitätsbasierte Netznutzungsentgelte sind, sofern nicht besonders ausgewiesen, in EUR/kWh/h pro Jahr und pro Ein- bzw. Ausspeisepunkt angegeben und sind vom Netzbenutzer auch dann zu entrichten, wenn die gebuchte Kapazität nicht oder nur teilweise nominiert wird. Mengenbasierte Netznutzungsentgelte sind, sofern nicht besonders ausgewiesen, in EUR/MWh und pro Ein- bzw. Ausspeisepunkt angegeben. Mengenbasierte Netznutzungsentgelte gelten für alle Arten der Kapazität (feste, frei zuordenbare Kapazität, unterbrechbare Kapazität, dynamisch zuordenbare Kapazitäten) in gleichem Ausmaß und werden auf Basis der tatsächlichen Nutzung von vertraglich vereinbarter Kapazität an den Netzbenutzer verrechnet.
+§ 3. (1) Für das Netznutzungsentgelt für die Einspeisung in das bzw. für die Ausspeisung aus dem Fernleitungsnetz werden auf Grundlage der Referenzpreismethode sowie des Abschnittes zu mengenbasierten Fernleitungsentgelte gemäß Anlage 3 Entgelte bestimmt. Kapazitätsbasierte Netznutzungsentgelte sind, sofern nicht besonders ausgewiesen, in EUR/kWh/h pro Jahr und pro Ein- bzw. Ausspeisepunkt angegeben und sind vom Netzbenutzer auch dann zu entrichten, wenn die gebuchte Kapazität nicht oder nur teilweise oder für den Transport von erneuerbarem oder kohlenstoffarmem Gas nominiert wird. Mengenbasierte Netznutzungsentgelte sind, sofern nicht besonders ausgewiesen, in EUR/MWh und pro Ein- bzw. Ausspeisepunkt angegeben. Mengenbasierte Netznutzungsentgelte gelten für alle Arten der Kapazität (feste, frei zuordenbare Kapazität, unterbrechbare Kapazität, dynamisch zuordenbare Kapazitäten) in gleichem Ausmaß und werden auf Basis der tatsächlichen Nutzung von vertraglich vereinbarter Kapazität an den Netzbenutzer verrechnet.
 (2) Das Netznutzungsentgelt für die Einspeisung in das Fernleitungsnetz für Verträge mit einer Laufzeit von einem Jahr oder länger wird für die folgenden Einspeisepunkte, bezogen auf die vertraglich vereinbarte Einspeiseleistung für feste, frei zuordenbare Einspeisekapazitäten, wie folgt bestimmt:
 - 1. Baumgarten: 1,37;
 - 2. Oberkappel: 1,37;
@@ -191,7 +191,7 @@ Die Fernleitungs- und Verteilernetzbetreiber sind verpflichtet sich wechselseiti
 Bereiche Burgenland, Kärnten, Niederösterreich, Oberösterreich, Salzburg, Steiermark, Tirol, Vorarlberg und Wien: 0,-- €
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40267226","since":"2025-01-01","amended_by":"BGBl. II Nr. 369/2024"} -->
+<!-- {"label":"§ 10","id":"NOR40273660","since":"2025-12-19","amended_by":"BGBl. II Nr. 306/2025"} -->
 
 **Netznutzungsentgelt für Endverbraucher und Netzbetreiber**
 § 10. (1) Für das von Endverbrauchern sowie von Netzbetreibern innerhalb von Netzbereichen zu entrichtende Netznutzungsentgelt im Verteilernetz gemäß § 73 Abs. 2 GWG 2011 werden Entgelte, bestimmt, die, sofern nicht besonders ausgewiesen, in Cent/kWh pro Zählpunkt für den Arbeitspreis bzw. Cent/kWh/h pro Jahr und pro Zählpunkt für den Leistungspreis oder als Pauschale in Cent/Monat pro Zählpunkt angegeben werden. Für Anlagen, die an die Netzebene 1 angeschlossen sind, gelten die Entgelte der Netzebene 2. Ein Wechsel von Netzebene 3 auf Netzebene 2 für bereits an das Netz angeschlossene Anlagen ist nur zulässig, wenn aufgrund einer für den Betrieb der Anlage notwendigen technischen Änderung nachweislich ein Übergabedruck größer 6 bar erforderlich wird.
@@ -213,28 +213,28 @@ Der fünffache Leistungspreis kommt bei einer kurzfristigen Leistungsüberschrei
 - 3. die vereinbarte Höchstleistung pro Zählpunkt größer als 50.000 kWh/h ist sowie
 - 4. die Messwerte dem Verteilernetzbetreiber online zur Verfügung stehen.
 (6c) Auf Antrag sind Anlagen, die Regelreserve auf Stromregelreservemärkten bereitstellen, an Tagen, an denen der Regelzonenführer gemäß § 23 Abs. 2 Z 6 ElWOG 2010 die angebotene Regelenergie abruft, unter sinngemäßer Anwendung des Abs. 6a abzurechnen. Die gemessene höchste stündliche Leistung der Tage, an denen Regelenergie abgerufen wird, ist bei der Ermittlung der monatlich gemessenen Höchstleistung nach Abs. 5 nicht zu berücksichtigen. Das Leistungsentgelt gem. Abs. 5 ist um jene Tage mit Regelenergieabruf anteilig zu reduzieren. Der Regelreserveanbieter hat dem Gasverteilernetzbetreiber, an dessen Netz die Anlage angeschlossen ist, die für die Verrechnung notwendigen Daten zu übermitteln.
-(7) Weicht die tatsächliche Abrechnungsperiode von einem Zeitraum von 365 bzw. 366 Tagen ab, sind die gemäß Abs. 4 zu durchlaufenden Zonen spezifisch auf die entsprechende Abrechnungsperiode gemäß dem anhand der Lastprofilverordnung ermittelten Lastprofil zu aliquotieren. Bei jeder Änderung der Netznutzungsentgelte ist eine Zonenaliquotierung und, wenn der Zählerstand nicht bekannt ist, eine rechnerische Verbrauchsabgrenzung vorzunehmen. Die Aliquotierung der Zonen sowie die rechnerische Verbrauchsabgrenzung sind bei der Verrechnung transparent und nachvollziehbar darzustellen. Der Netzbetreiber stellt im Internet ein Modell zur Darlegung der Berechnungsmethodik zur Verfügung, anhand dessen die Zonenaliquotierung und die rechnerische Verbrauchsabgrenzung nachvollzogen werden kann. Auf Kundenwunsch sind die Tages- und/oder Monatsverbräuche der letzten Abrechnungsperiode auf Basis der rechnerischen Verbrauchsabgrenzung elektronisch oder in Papierform dem Kunden zur Verfügung zu stellen.
+(7) Weicht die tatsächliche Abrechnungsperiode von einem Zeitraum von 365 bzw. 366 Tagen ab, sind die gemäß Abs. 4 zu durchlaufenden Zonen spezifisch auf die entsprechende Abrechnungsperiode gemäß dem anhand der Lastprofilverordnung ermittelten Lastprofil zu aliquotieren. Bei jeder Änderung der Netznutzungsentgelte ist eine Zonenaliquotierung und, wenn der Zählerstand nicht bekannt ist, eine rechnerische Verbrauchsabgrenzung vorzunehmen. Die Aliquotierung der Zonen sowie die rechnerische Verbrauchsabgrenzung sind bei der Verrechnung transparent und nachvollziehbar darzustellen. Der Netzbetreiber stellt im Internet ein Modell zur Darlegung der Berechnungsmethodik zur Verfügung, anhand dessen die Zonenaliquotierung und die rechnerische Verbrauchsabgrenzung nachvollzogen werden kann. Auf Kundenwunsch sind Kunden, deren Verbrauchsmessung auf Basis des § 3 Abs. 2 Lastprofilverordnung 2018 erfolgt, Monatsverbräuche der letzten Abrechnungsperiode auf Basis der rechnerischen Verbrauchsabgrenzung elektronisch oder in Papierform zur Verfügung zu stellen. Kunden, deren Verbrauchsmessung mit einem Lastprofilzähler, einem Verbrauchsaufzeichnungsmessgerät oder einem intelligenten Messgerät erfolgt, sind auf Kundenwunsch auch Tagesverbräuche zur Verfügung zu stellen.
 (8) Für das von Endverbrauchern sowie von Netzbetreibern innerhalb von Netzbereichen zu entrichtende Netznutzungsentgelt im Verteilernetz gemäß § 73 Abs. 2 GWG 2011 werden folgende Entgelte bestimmt:
 - 1. Netznutzungsentgelt für die Netzebene 2:
-/Dokumente/Bundesnormen/NOR40267226/hauptdokument.img1is.jpg
-/Dokumente/Bundesnormen/NOR40267226/hauptdokument.img2is.jpg
-/Dokumente/Bundesnormen/NOR40267226/hauptdokument.img3is.jpg
-/Dokumente/Bundesnormen/NOR40267226/hauptdokument.img4is.jpg
-/Dokumente/Bundesnormen/NOR40267226/hauptdokument.img5is.jpg
-/Dokumente/Bundesnormen/NOR40267226/hauptdokument.img6is.jpg
-/Dokumente/Bundesnormen/NOR40267226/hauptdokument.img7is.jpg
-/Dokumente/Bundesnormen/NOR40267226/hauptdokument.img8is.jpg
-/Dokumente/Bundesnormen/NOR40267226/hauptdokument.img9is.jpg
+/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img1is.jpg
+/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img2is.jpg
+/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img3is.jpg
+/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img4is.jpg
+/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img5is.jpg
+/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img6is.jpg
+/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img7is.jpg
+/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img8is.jpg
+/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img9is.jpg
 - 2. Netznutzungsentgelt für die Netzebene 3:
-/Dokumente/Bundesnormen/NOR40267226/hauptdokument.img10is.jpg
-/Dokumente/Bundesnormen/NOR40267226/hauptdokument.img11is.jpg
-/Dokumente/Bundesnormen/NOR40267226/hauptdokument.img12is.jpg
-/Dokumente/Bundesnormen/NOR40267226/hauptdokument.img13is.jpg
-/Dokumente/Bundesnormen/NOR40267226/hauptdokument.img14is.jpg
-/Dokumente/Bundesnormen/NOR40267226/hauptdokument.img15is.jpg
-/Dokumente/Bundesnormen/NOR40267226/hauptdokument.img16is.jpg
-/Dokumente/Bundesnormen/NOR40267226/hauptdokument.img17is.jpg
-/Dokumente/Bundesnormen/NOR40267226/hauptdokument.img18is.jpg
+/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img10is.jpg
+/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img11is.jpg
+/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img12is.jpg
+/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img13is.jpg
+/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img14is.jpg
+/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img15is.jpg
+/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img16is.jpg
+/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img17is.jpg
+/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img18is.jpg
 - 3. Netznutzungsentgelt für die Netzebenen 2 und 3 für öffentliche Anlagen, die zum Betanken von erdgasbetriebenen Fahrzeugen dienen, in den Netzbereichen Burgenland, Kärnten, Niederösterreich, Oberösterreich, Salzburg, Steiermark, Tirol, Vorarlberg und Wien:
   - a) Pauschale/Jahr 3 000 Euro/Jahr;
   - b) Arbeitspreis: 0,45 Cent/kWh.
@@ -451,7 +451,7 @@ Alle Rechnungen sind am 15. des dem Leistungserbringungsmonat folgenden Monats f
 (5) Die Multiplikatoren gemäß § 3 Abs. 9 Z 3 und Z 4 sind erstmals für day-ahead-Kapazitäten sowie für Rest of the Day- und Within Day-Produkte mit einem Laufzeitbeginn ab 1. Oktober 2017, 6 Uhr, anwendbar; bis zu diesem Zeitpunkt gilt der Multiplikator 1.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40269517","since":"2025-05-31","amended_by":"BGBl. II Nr. 102/2025"} -->
+<!-- {"label":"§ 21","id":"NOR40273671","since":"2025-12-19","amended_by":"BGBl. II Nr. 306/2025"} -->
 
 **Inkrafttreten**
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
@@ -483,6 +483,7 @@ Alle Rechnungen sind am 15. des dem Leistungserbringungsmonat folgenden Monats f
 (27) § 3 Abs. 2 bis Abs. 3a, Abs. 6 und Abs. 6 (Anm.: offensichtlich gemeint Abs. 5) sowie Abs. 8a bis Abs. 9a, § 4 Abs. 2, Abs. 2a, Abs. 6 und Abs. 7, § 7 Abs. 2, § 12 Abs. 4 und Abs. 5 sowie Anlage 3a, in der Fassung der GSNE-VO 2013 – 2. Novelle 2024, BGBl. II Nr. 138/2024, treten mit Beginn des Gastages 1. Jänner 2025 in Kraft.
 (28) § 10 Abs. 8 Z 1 bis 3, § 11 Abs. 2 und 3, § 12 Abs. 2, 4, 5 und 7, § 13 Abs. 1 bis 3, § 14 Abs. 7 Z 1 bis 3, § 17 Abs. 2 bis 6 sowie § 19 Z 1 bis 3, in der Fassung der Verordnung BGBl. II Nr. 369/2024, treten mit Beginn des Gastages 1. Jänner 2025 in Kraft.
 (29) § 3 Abs. 2 bis Abs. 3a, § 4 Abs. 2 Z 1 und 2, § 4 Abs. 2a, § 4 Abs. 6 Z 1 und 2, § 4 Abs. 7 Z 1 und 2, § 7 und § 18 Abs. 1 Z 1, 3 und 4, in der Fassung der GSNE-VO 2013 – 2. Novelle 2025, BGBl. II Nr. 102/2025, treten mit Beginn des Gastages 1. Jänner 2026 in Kraft. § 18 Abs. 1 Z 2, in der Fassung der GSNE-VO 2013 – 2. Novelle 2025, BGBl. II Nr. 102/2025, tritt mit dem der Kundmachung folgenden Gastag in Kraft.
+(30) § 7 Abs. 1 und 2, § 10 Abs. 8 Z 1 bis 3, § 11 Abs. 2 Z 1 bis 3, § 11 Abs. 3 Z 1 bis 8, § 12 Abs. 2, 4, 5 und 7, § 13 Abs. 2 Z 1 bis 4, § 13 Abs. 3, § 14 Abs. 7 Z 1 bis 3, § 17 Abs. 2 bis 6 sowie § 19 Z 1 bis 3, in der Fassung der Verordnung BGBl. II Nr. 306/2025, treten mit Beginn des Gastages 1. Jänner 2026 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40223692","since":"2021-01-01","amended_by":"BGBl. II Nr. 254/2020"} -->
