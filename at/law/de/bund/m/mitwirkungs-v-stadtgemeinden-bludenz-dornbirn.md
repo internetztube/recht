@@ -24,7 +24,7 @@ language_status: "official"
 (2) Ausgenommen von der Anwendung dieser Verordnung sind übersteigende Wohnungswerte im Sinne des § 33 des Bewertungsgesetzes 1955 und Grundbesitz, der bisher als land- und forstwirtschaftliches Vermögen oder als Betriebsgrundstück gemäß § 60 Abs. 1 Z 2 des Bewertungsgesetzes 1955 bewertet ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40226130","since":"2021-01-01","amended_by":"BGBl. II Nr. 373/2020"} -->
+<!-- {"label":"§ 3","id":"NOR40273606","since":"2025-12-19","amended_by":"BGBl. II Nr. 303/2025"} -->
 
 § 3. (1) Die Fassung der Verordnung BGBl. II Nr. 373/2020 tritt mit 1. Jänner 2021 in Kraft.
-(2) Diese Verordnung tritt mit Ablauf des 31. Dezember 2025 außer Kraft.
+(2) Diese Verordnung tritt mit Ablauf des 31. Dezember 2026 außer Kraft.
