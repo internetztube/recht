@@ -48,12 +48,13 @@ language_status: "official"
 (2) Sobald die endgültige Abrechnung durch den Bilanzgruppenkoordinator auf Basis der tatsächlich gemessenen Einspeisung und des tatsächlich gemessenen Verbrauchs („Zweites Clearing“) erfolgt, ist das Clearingentgelt für den gesamten Zeitraum, auf den sich das Zweite Clearing erstreckt, neu zu berechnen. Etwaige Differenzbeträge gegenüber den bisher für diesen Zeitraum durch den Bilanzgruppenkoordinator eingehobenen Beträgen sind in Rechnung zu stellen bzw. gutzuschreiben.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40267459","since":"2024-12-21","amended_by":"BGBl. II Nr. 399/2024"} -->
+<!-- {"label":"§ 6","id":"NOR40273649","since":"2025-12-19","amended_by":"BGBl. II Nr. 308/2025"} -->
 
 **In- und Außerkrafttreten**
 § 6. (1) Diese Verordnung tritt mit 1. Oktober 2023 06:00 Uhr in Kraft und gilt für entgeltpflichtige Umsätze ab diesem Zeitpunkt.
 (2) Die Erdgas-Clearingentgelt-Verordnung 2021, BGBl. II Nr. 590/2020, in der Fassung der Novelle 2022, BGBl. II Nr. 348/2022, tritt zu dem in Abs. 1 genannten Zeitpunkt außer Kraft.
 (3) Die §§ 3 und 7 in der Fassung der Novelle BGBl. II Nr. 399/2024 treten mit 1. Jänner 2025 06:00 Uhr in Kraft und gelten für entgeltpflichtige Umsätze ab diesem Zeitpunkt.
+(4) § 3 und § 7 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 308/2025 treten mit 1. Jänner 2026 6:00 Uhr in Kraft.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40267460","since":"2025-01-01","amended_by":"BGBl. II Nr. 399/2024"} -->
