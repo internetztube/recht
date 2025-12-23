@@ -19,12 +19,12 @@ language_status: "official"
 § 1. Zweck dieser Verordnung ist die Festlegung der für die schifffahrtspolizeiliche Verkehrsregelung, Überwachung oder Hilfeleistung auf Wasserstraßen, ausgenommen in die Landesvollziehung fallende, zu leistende Abgeltung für Personal- und Sachleistungen, die durch Organe des Bundes erbracht werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40185106","since":"2016-07-19"} -->
+<!-- {"label":"§ 2","id":"NOR40273757","since":"2025-12-23","amended_by":"BGBl. II Nr. 315/2025"} -->
 
 **Geltungsbereich**
 § 2. (1) Diese Verordnung gilt für Wasserstraßen, die nicht in die Landesvollziehung fallen.
 (2) Diese Verordnung gilt für die Festlegung und Tragung der Kosten
-- 1. der schifffahrtspolizeilichen Verkehrsregelung bei den Schleusen der Staustufen auf der Wasserstraße Donau,
+(Anm.: Z 1 aufgehoben durch BGBl. II Nr. 315/2025)
 - 2. der schifffahrtspolizeilichen Verkehrsregelung oder Überwachung durch Organe der Schifffahrtsaufsicht, die im Zuge der Errichtung, wesentlichen Änderung oder Beseitigung einer Schifffahrtsanlage oder einer sonstigen Anlage oder der Durchführung sonstiger Arbeiten in oder über Wasserstraßen oder im Zuge von Sondertransporten oder Veranstaltungen oder in Folge von Havarien auf Wasserstraßen unter den Voraussetzungen des § 29 Abs. 1 des Schifffahrtsgesetzes erforderlich ist,
 - 3. der schifffahrtspolizeilichen Verkehrsregelung durch schwimmende Fahrwasserzeichen, die aus Gründen der Sicherheit und Ordnung der Schifffahrt oder der Flüssigkeit des Verkehrs
   - a) wegen oder im Interesse einzelner natürlicher Personen, Personengesellschaften oder juristischer Personen,
@@ -34,7 +34,7 @@ angebracht werden müssen, sowie
 - 4. der Beistellung von Ausrüstungsgegenständen der Schifffahrtsaufsicht im Zuge der Hilfeleistung bei Havarien unter den Voraussetzungen des § 29 Abs. 7 des Schifffahrtsgesetzes.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40185107","since":"2016-07-19"} -->
+<!-- {"label":"§ 3","id":"NOR40273758","since":"2025-12-23","amended_by":"BGBl. II Nr. 315/2025"} -->
 
 **Zusammensetzung und Berechnung der Kosten**
 § 3. (1) Die Kosten gemäß § 2 Abs. 2 setzen sich zusammen aus
@@ -45,7 +45,7 @@ angebracht werden müssen, sowie
 - 5. den Kosten für den Sachaufwand für die Errichtung und laufende Instandhaltung von schwimmenden Fahrwasserzeichen gemäß § 2 Abs. 2 Z 3 sowie
 - 6. den Kosten für die Abnutzung von Ausrüstungsgegenständen der Schifffahrtsaufsicht im Zuge einer Beistellung gemäß § 2 Abs. 2 Z 4.
 (2) Die direkten Personalkosten gemäß Abs. 1 Z 1 betragen für die schifffahrtspolizeiliche Verkehrsregelung
-- 1. gemäß § 2 Abs. 2 Z 1 für jedes Kalenderjahr für jeweils 5,5 Mannjahre je Schleusenanlage 14 Monatsbezüge eines Beamten der Verwendungsgruppe A3, Funktionsgruppe 2, Gehaltsstufe 10,
+(Anm.: Z 1 aufgehoben durch BGBl. II Nr. 315/2025)
 - 2. gemäß § 2 Abs. 2 Z 2 für jede angefangene Stunde je Bediensteten der Schifffahrtsaufsicht 0,875 vH, für Zeiten zwischen 15:00 und 07:00 Uhr sowie an Samstagen, Sonn- und Feiertagen 1,75 vH, des Monatsbezuges eines Beamten der Verwendungsgruppe A3, Funktionsgruppe 3, Gehaltsstufe 10.
 Für die Bemessung sind jeweils die Bezugsansätze zugrunde zu legen, die mit 1. Jänner des Jahres gelten, auf das sich die Verrechnung bezieht.
 (3) Die Personalnebenkosten gemäß Abs. 1 Z 2 betragen 30 vH der direkten Personalkosten gemäß Abs. 2.
@@ -83,10 +83,10 @@ zu erhöhen.
 (14) Die Kosten für den Sachaufwand gemäß Abs. 1 Z 4, 5 und 6 sind auf Grundlage des von der Statistik Austria monatlich verlautbarten Verbraucherpreisindex 2010 oder eines an seine Stelle tretenden Index jährlich anzupassen. Ausgangsbasis für die Wertsicherung ist die für den Monat Jänner 2015 verlautbarte endgültige Indexzahl. Die Berechnung der Wertsicherung erfolgt einmal jährlich durch Vergleich des Indexstandes des Monats Jänner mit dem Indexstand des Basismonats. Die Erhöhung der Kosten für den Sachaufwand wird jeweils rückwirkend zum 1. Jänner wirksam. Veränderungen der Indexzahl nach oben oder unten bis einschließlich 5 % bleiben unberücksichtigt. Überschreitet die Veränderung 5 %, wird die gesamte Veränderung berücksichtigt. Die neue Indexzahl ist jeweils Ausgangsbasis für die Errechnung der weiteren Änderungen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40185108","since":"2016-07-19"} -->
+<!-- {"label":"§ 4","id":"NOR40273759","since":"2025-12-23","amended_by":"BGBl. II Nr. 315/2025"} -->
 
 **Fälligkeit und Abstattung der Kosten**
-§ 4. (1) Die Kosten gemäß § 2 Abs. 2 Z 1 werden dem Inhaber der schifffahrtsanlagenrechtlichen Bewilligung jährlich vorgeschrieben und sind in zwölf gleich hohen Teilbeträgen jeweils bis zum Ersten des Monats im Voraus zu entrichten.
+§ 4. (Anm.: Abs. 1 aufgehoben durch BGBl. II Nr. 315/2025)
 (2) Die Kosten gemäß § 2 Abs. 2 Z 2 werden dem Inhaber der schifffahrtsanlagenrechtlichen Bewilligung nach Abschluss der Arbeiten bzw. dem Inhaber der Veranstaltungs- oder Sondertransportbewilligung nach dem Ende der Veranstaltung bzw. nach Abschluss des Sondertransports vorgeschrieben.
 (3) Die Kosten gemäß § 2 Abs. 2 Z 3 werden
 - 1. in Fällen gemäß § 3 Abs. 6 nach erfolgter Errichtung des schwimmenden Fahrwasserzeichens;
