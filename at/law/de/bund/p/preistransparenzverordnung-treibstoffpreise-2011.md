@@ -30,6 +30,6 @@ language_status: "official"
 § 3. Die E-Control ist verpflichtet, die übermittelten Daten für die Dauer von mindestens einem Jahr aufzubewahren. Sie hat quartalsweise die gemeldeten Daten in einem zusammenfassenden Bericht an den Bundesminister für Wirtschaft, Familie und Jugend aufzubereiten, wobei insbesondere Preisentwicklungen und Häufigkeit der Preisänderungen sowie der Abfragen darzustellen sind. Dieser Bericht der E-Control ist auch dem Verein für Konsumenteninformation und der Bundesarbeitskammer unter Übermittlung der elektronischen Datengrundlagen zur Verfügung zu stellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40249579","since":"2022-12-24","amended_by":"BGBl. II Nr. 492/2022"} -->
+<!-- {"label":"§ 4","id":"NOR40274730","since":"2025-12-24","amended_by":"BGBl. II Nr. 320/2025"} -->
 
-§ 4. § 1 Abs. 2 dieser Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft und die übrigen Bestimmungen treten sieben Tage nach ihrer Kundmachung in Kraft. Die Datenbank wird bis zum 15. August 2011 als Probebetrieb geführt. Eine Strafbarkeit von Verstößen gegen die Bestimmungen dieser Verordnung besteht ab dem 16. August 2011. Die Verordnung tritt mit Ablauf des 31. Dezember 2025 außer Kraft.
+§ 4. § 1 Abs. 2 dieser Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft und die übrigen Bestimmungen treten sieben Tage nach ihrer Kundmachung in Kraft. Die Datenbank wird bis zum 15. August 2011 als Probebetrieb geführt. Eine Strafbarkeit von Verstößen gegen die Bestimmungen dieser Verordnung besteht ab dem 16. August 2011. Die Verordnung tritt mit Ablauf des 31. Dezember 2028 außer Kraft.
