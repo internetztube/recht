@@ -113,7 +113,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Ist die Anbringung des Vermerkes auf der Schrift selbst nicht möglich, muss die Gebührenentrichtung aus dem Verwaltungsakt nachvollziehbar sein. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40269446","since":"2025-07-01","amended_by":"BGBl. I Nr. 20/2025"} -->
+<!-- {"label":"§ 14","id":"NOR40273672","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -150,12 +150,13 @@ Tarifpost
 **4 Auszüge**
 (1)
 | 1. | Auszüge aus Amtsschriften und amtlich verwahrten Privatschriften im allgemeinen wie amtliche Abschriften; |
-| 2. | Auszüge, Abschriften aus Personenstandsbüchern, aus dem Partnerschaftsbuch, aus Registern, Matriken sowie Bescheinigungen über Geburten, Aufgebote, Trauungen, Eintragungen einer Partnerschaft und Sterbefälle von jedem Bogen feste Gebühr ……………………………………. | 11 Euro. |
+| 2. | Auszüge, Abschriften aus Personenstandsbüchern, aus Registern, Matriken sowie Bescheinigungen über Geburten, Aufgebote, Trauungen, Eintragungen einer Partnerschaft und Sterbefälle von jedem Bogen feste Gebühr ……………………………………. | 11 Euro. |
 | (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 144/2001) |
 (2) Werden zwei oder mehrere Geburts-, Trauungs- oder Sterbefälle oder Fälle der Eintragung einer Partnerschaft in einer Ausfertigung bestätigt, so ist die Gebühr von 11 Euro so oft zu entrichten, als Fälle bestätigt werden.
 (3) Auszüge, Abschriften und Bescheinigungen gemäß Abs. 1 Z 2, die von gesetzlich anerkannten Kirchen oder Religionsgesellschaften ausgestellt werden, sind gebührenfrei.
 (4) Auszüge, Abschriften und Bescheinigungen gemäß Abs. 1 Z 2, die für Zwecke der Verleihung oder der Erstreckung der Verleihung der österreichischen Staatsbürgerschaft ausgestellt werden, sind gebührenfrei; dies gilt auch für jene ausländischen Schriften, die in diesem Zusammenhang zum amtlichen Gebrauch vorgelegt werden.
 (5) Auszüge aus dem Register der wirtschaftlichen Eigentümer, für die ein Nutzungsentgelt gemäß § 17 Wirtschaftliche Eigentümer Registergesetz (WiEReG), BGBl. I Nr. 136/2017, in der geltenden Fassung, zu entrichten ist, sind gebührenfrei.
+(6) Ausländische Auszüge, Abschriften und Bescheinigungen gemäß Abs. 1 Z 2, die für Zwecke der An-, Um- oder Abmeldung eines Wohnsitzes oder zur Änderung von Daten im Zentralen Melderegister zum amtlichen Gebrauch vorgelegt werden, sind gebührenfrei.
 Tarifpost
 **5 Beilagen**
 (1) Beilagen, das sind Schriften und Druckwerke aller Art, wenn sie einer gebührenpflichtigen Eingabe (einem Protokoll) beigelegt werden, von jedem Bogen feste Gebühr ……………… 6 Euro,
@@ -165,7 +166,7 @@ jedoch nicht mehr als 36 Euro je Beilage.
 (3) Von der Beilagengebühr sind befreit
 - 1. Armutszeugnisse;
 - 2. die in- und ausländischen öffentlichen Kreditpapiere, deren Kupons und Talons und die geldvertretenden Papiere;
-- 3. Schriften und Druckwerke, die einem Ansuchen um Verleihung oder Erstreckung der Verleihung der österreichischen Staatsbürgerschaft oder einem Ansuchen um Erteilung oder Neuausstellung eines Aufenthaltstitels beigelegt werden;
+- 3. Schriften und Druckwerke, die einem Ansuchen um Verleihung oder Erstreckung der Verleihung der österreichischen Staatsbürgerschaft beigelegt werden;
 - 4. Schriften und Druckwerke, die einem Ansuchen um rückwirkende Anerkennung früherer Zeiträume als Teil des Umstellungszeitraumes gemäß der Verordnung (EU) 2018/848 über die ökologische/biologische Produktion und die Kennzeichnung von ökologischen/biologischen Erzeugnissen sowie zur Aufhebung der Verordnung (EG) 834/2007, ABl. Nr. L 150 vom 14.06.2018 S. 1, zuletzt geändert durch die Delegierte Verordnung (EU) 2022/474, ABl. Nr. L 98 S. 1, beigelegt werden;
 - 5. auf elektronischem Wege beigelegte Abschriften von Beilagen, die im selben Verfahren als Beilagen gemäß Abs. 1 gebührenpflichtiger Eingaben (Protokolle) beigelegt wurden.
 Tarifpost
@@ -187,14 +188,13 @@ Tarifpost
 - 1. Eingaben an die Gerichte nach Maßgabe der folgenden Bestimmungen:
   - a) Eingaben in Justizverwaltungsangelegenheiten sind nur dann von der Eingabengebühr befreit, wenn hiefür eine Justizverwaltungsgebühr vorgesehen ist;
   - b) von der Befreiung ausgenommen sind Eingaben an die Verwaltungsgerichte der Länder, das Bundesverwaltungsgericht und das Bundesfinanzgericht im Sinne des Art. 129 B-VG; der Bundesminister für Finanzen wird ermächtigt, für Eingaben einschließlich Beilagen an das Bundesverwaltungsgericht und das Bundesfinanzgericht sowie an die Verwaltungsgerichte der Länder durch Verordnung Pauschalgebühren festzulegen, sowie den Zeitpunkt des Entstehens der Gebührenschuld und die Art der Entrichtung der Pauschalgebühren zu regeln;
-  - 2. Gesuche um Erteilung von Unterstützungen und
-sonstige Eingaben im öffentlichen Fürsorgewesen;
+- 2. Gesuche um Erteilung von Unterstützungen und sonstige Eingaben an Verwaltungsbehörden und an die Verwaltungsgerichte im öffentlichen Fürsorgewesen;
 - 3. Gesuche um die Verleihung eines Stipendiums sowie Eingaben in Unterrichtsangelegenheiten (einschließlich Begründung und Beendigung des Schulverhältnisses) und in Prüfungsangelegenheiten öffentlicher oder mit dem Öffentlichkeitsrecht ausgestatteter Schulen, der Schulen im Sinne des Gesundheits- und Krankenpflegegesetzes, des Bundesgesetzes über die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, sowie der Akademien im Sinne des Bundesgesetzes über die Regelung der gehobenen medizinisch-technischen Dienste und der Hebammenakademien im Sinne des Hebammengesetzes, mit Ausnahme von Eingaben im Verfahren betreffend Eignungserklärung von Unterrichtsmitteln, Externistenprüfungen, Nostrifikation ausländischer Zeugnisse und Ersatzbestätigungen für verlorene Zeugnisse;
 - 4. Eingaben an Verwaltungsbehörden, außer an das Zollamt Österreich in den Fällen der Z 4a, und an die Verwaltungsgerichte der Länder, das Bundesverwaltungsgericht und das Bundesfinanzgericht in Abgabensachen;
 - 4a. Eingaben an das Zollamt Österreich und an das Bundesfinanzgericht in Angelegenheiten des Zollrechts oder der sonstigen Eingangs- oder Ausgangsabgaben;
 - 5. Eingaben in konsularischen Angelegenheiten an österreichische Vertretungsbehörden im Ausland;
 - 6. Eingaben (Ansuchen, Anträge) in Bewirtschaftungsangelegenheiten (zum Beispiel Ansuchen um Bezugscheine, Dringlichkeitsbescheinigungen, Kontingentscheine usw.);
-- 7. Eingaben im Verwaltungsstrafverfahren;
+- 7. Eingaben an Verwaltungsbehörden und an die Verwaltungsgerichte im Verwaltungsstrafverfahren;
 (Anm.: Z 8 aufgehoben durch BGBl. I Nr. 28/1999)
 - 9. Eingaben
   - a) um Befreiung vom ORFBeitrag gemäß § 4a des ORFBeitrags-Gesetzes 2024, BGBl. I Nr. 112/2023;
@@ -206,7 +206,7 @@ sonstige Eingaben im öffentlichen Fürsorgewesen;
 - 10. Ansuchen um Aufnahme in das öffentlich-rechtliche Dienstverhältnis und Eingaben öffentlich-rechtlich Bediensteter und ihrer Hinterbliebenen in Dienstrechtsangelegenheiten;
 - 11. Eingaben im Studien- und Prüfungswesen der hochschulischen postsekundären Bildungseinrichtungen im Sinne des § 1 Abs. 1 des Hochschul-Qualitätssicherungsgesetzes, BGBl. I Nr. 74/2011, und der kirchlichen theologischen Lehranstalten (Art. V § 1 des Konkordates zwischen dem Heiligen Stuhle und der Republik Österreich, BGBl. II Nr. 2/1934), einschließlich der Eingaben an diese Einrichtungen im Bereich der Studienberechtigung;
 - 12. Eingaben von Personen, die nicht durch berufsmäßige Parteienvertreter vertreten sind, um Anleitung zur Vornahme von Verfahrenshandlungen während eines Verfahrens;
-- 13. Eingaben von Zeugen und Auskunftspersonen zur Erlangung der gesetzlich vorgesehenen Zeugengebühren;
+- 13. Eingaben von Zeugen und Auskunftspersonen an Verwaltungsbehörden und an die Verwaltungsgerichte zur Erlangung der gesetzlich vorgesehenen Zeugengebühren;
 - 14. Verlustanzeigen;
 - 15. Anfragen um Bekanntgabe, welches Organ einer Gebietskörperschaft für eine bestimmte Angelegenheit zuständig ist;
 - 16. Anfragen über Ausbildungsmöglichkeiten;
@@ -234,7 +234,7 @@ Tarifpost
 | (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 144/2001) |
 | 4. | Protokolle (Niederschriften) über |
 | a) | eine Hauptversammlung einer Aktiengesellschaft vom ersten Bogen feste Gebühr ……………………………………………………….…. | 424 Euro, |
-| b) | eine Versammlung der Gesellschafter einer Gesellschaft mit beschränkter Haftung vom ersten Bogen feste Gebühr …………….… | 212 Euro. |
+| b) | eine Versammlung der Gesellschafter einer Gesellschaft mit beschränkter Haftung oder einer Flexiblen Kapitalgesellschaft vom ersten Bogen feste Gebühr …………….… | 212 Euro. |
 | (Anm.: lit c aufgehoben durch Art. I Z 15 BG, BGBl. Nr. 668/1976) |
 | 5. | Protokolle (Niederschriften) über Verlosungen oder Auslosungen von Wertpapieren vom ersten Bogen feste Gebühr ………………………….….. | 160 Euro; |
 | 6. | Protokolle über die Aufnahme eines Wechsel(Scheck)protestes, wenn sie vom Notar aufgenommen werden ………………………………………..… | 21 Euro. |
@@ -318,6 +318,7 @@ Tarifpost
 | 11. | Prioritätsbelege, je Beleg …………………………………………………………… | 111 Euro. |
 (2) Wird vom Patentamt zur Geltendmachung von Prioritätsrechten in anderen Ländern gleichzeitig die Herstellung mehrerer Abschriften (Prioritätsbelege) von Patentanmeldungen oder Gebrauchsmusteranmeldungen begehrt, so ist die Gebühr nur für eine Abschrift (Prioritätsbeleg) zu entrichten; auf der zweiten und jeder weiteren Abschrift ist vom Patentamt ein Vermerk über die Gebührenfreiheit nach dieser Bestimmung anzubringen.
 (3) Eingaben gemäß Abs. 1 Z 1 bis 9 und Eingaben um Ausstellung der in Abs. 1 Z 10 und 11 angeführten Schriften sind von der Gebührenpflicht des § 14 Tarifpost 6 Abs. 1 befreit. Beilagen, die einer gemäß Abs. 1 gebührenpflichtigen Eingabe oder Niederschrift beigelegt oder zu dieser nachgereicht werden, sind von der Gebührenpflicht des § 14 Tarifpost 5 befreit. Registerauszüge gemäß Abs. 1 Z 10 sind von der Gebührenpflicht des § 14 Tarifpost 4 Abs. 1 Z 2 und Abschriften von der Gebührenpflicht des § 14 Tarifpost 1 befreit.
+(4) Gebührenschuldner der in Abs. 1 Z 1 bis 9 genannten Schriften ist derjenige, in dessen Interesse der Antrag oder die Anmeldung eingebracht wird. Gebührenschuldner der in Abs. 1 Z 10 und 11 genannten Schriften ist derjenige, für den oder in dessen Interesse die Auszüge oder die Belege ausgestellt werden.
 Tarifpost
 **11 Waffendokumente**
 (1) Waffenbesitzkarte
@@ -384,7 +385,7 @@ Tarifpost
 - 17. Zeugnisse der Reisenden in Bergführerbüchern und in Trägerlegitimationen;
 - 18. Ursprungszeugnisse sowie auf Handelsrechnungen angebrachte Vidierungsvermerke, die von in- oder ausländischen Einfuhrbehörden bei der Eingangsabfertigung von Waren verlangt werden;
 - 19. Bestätigungen zum Nachweis, daß im Zollverfahren eine Gesamtsicherheit oder eine Befreiung von der Sicherheitsleistung bewilligt worden ist;
-- 20. An- und Abmeldevermerke, die von den Meldebehörden anläßlich der An- oder Abmeldung auf den Meldezetteln angebracht werden;
+- 20. Bestätigungen der Meldung gemäß § 3 Abs. 4 des Meldegesetzes 1991 (MeldeG), BGBl. Nr. 9/1992, in der jeweils geltenden Fassung, sowie ausländische Schriften, die für Zwecke der An-, Um- oder Abmeldung eines Wohnsitzes oder zur Änderung von Daten im Zentralen Melderegister zum amtlichen Gebrauch vorgelegt werden;
 - 21. Kursbesuchsbestätigungen, die von juristischen Personen im Sinne des § 4 des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, ausgestellt werden;
 - 22. Zeugnisse, die von gemäß § 40a KFG 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung, eingerichteten Zulassungsstellen in Erfüllung der ihnen übertragenen Aufgaben ausgestellt werden;
 - 23. Verschlußanerkenntnisse, die auf Grund zollrechtlicher Vorschriften vom Zollamt Österreich ausgestellt oder anerkannt werden;
@@ -394,10 +395,9 @@ Tarifpost
 - 27. Strafregisterbescheinigungen, die als Nachweis der persönlichen Eignung zur Verwendung als ehrenamtliche Sanitäter gemäß § 14 Abs. 1 Z 1 Sanitätergesetz dienen;
 - 28. Zeugnisse, die für Zwecke der Verleihung oder Erstreckung der Verleihung der österreichischen Staatsbürgerschaft ausgestellt werden;
 - 29. Diebstahls- und Verlustanzeigebestätigungen, die auch als Berechtigung verwendet werden können;
-- 30. Bestätigungen über die Antragstellung gemäß Artikel 18 Abs. 1 lit. b des Abkommens über den Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft (Austrittsabkommen).
+- 30. Zeugnisse über die Ablegung einer Dienstprüfung im öffentlichen Dienst.
 (3) Von den Verwaltungsabgaben des Bundes befreit sind
-- 1. Bestätigungen über die Antragstellung gemäß Artikel 18 Abs. 1 lit. b des Abkommens über den Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft (Austrittsabkommen);
-- 2. Strafregisterbescheinigungen, die aufgrund einer gebührenbefreiten Eingabe gemäß § 14 Tarifpost 6 Abs. 5 Z 28 ausgestellt werden.
+- 1. Bestätigungen der Meldung gemäß § 3 Abs. 4 MeldeG, in der jeweils geltenden Fassung.
 (Anm.: Tarifpost 15)
 **15. Zulassungsscheine und Überstellungsfahrtscheine (§§ 41 und 46 KFG, BGBl. Nr. 267, in der jeweils geltenden Fassung)**
 (1) Bescheinigungen, die von einer gemäß § 40a KFG 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung, eingerichteten Zulassungsstelle
@@ -682,7 +682,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt Österreich nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40268796","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"§ 33","id":"NOR40273691","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost
@@ -773,7 +773,7 @@ Tarifpost 21
 - 3. Zessionen von Forderungen zur Erfüllung eines Factoringvertrages;
 - 4. Zessionen der Exporteure von Forderungen aus Ausfuhrgeschäften, soweit dafür der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1981 übernommen hat;
 - 5. Zessionen von Forderungen, für die der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1981 übernommen hat, an den Bund nach Eintritt eines Haftungsfalles;
-- 6. Abtretungen von Anteilen an einer Gesellschaft mit beschränkter Haftung, Übertragungen von Aktien, Übertragungen von Geschäftsanteilen an einer Erwerbs- und Wirtschaftsgenossenschaft und Übertragungen der mit der Stellung eines Gesellschafters einer Personengesellschaft verbundenen Rechte und Pflichten.
+- 6. Abtretungen von Anteilen an einer Gesellschaft mit beschränkter Haftung oder an einer Flexiblen Kapitalgesellschaft, Übertragungen von Aktien, Übertragungen von Geschäftsanteilen an einer Erwerbs- und Wirtschaftsgenossenschaft und Übertragungen der mit der Stellung eines Gesellschafters einer Personengesellschaft verbundenen Rechte und Pflichten.
 - 7. Zessionen an Verbriefungsspezialgesellschaften.
 Tarifpost 22
 **Wechsel**
@@ -823,7 +823,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 sind bei der Ermittlung der Bemessungsgrundlage für die Tarifposten 5 und 9 des § 33 nicht zu berücksichtigen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40269449","since":"2025-05-31","amended_by":"BGBl. I Nr. 20/2025"} -->
+<!-- {"label":"§ 37","id":"NOR40273690","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 § 37. (1) § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 tritt am 1. September 1997 in Kraft.
 (2) Die festen Gebührensätze, § 2 Z 3, § 4, § 5 Abs. 2, § 14 Tarifpost 1 Abs. 1 Z 1 und Abs. 3, Tarifpost 6 Abs. 3, Tarifpost 6 Abs. 5 Z 3, Z 4, Z 4a, Z 8, Z 14, Z 17, Z 19, Tarifpost 11 und Tarifpost 14 Abs. 2 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997, treten mit 1. Dezember 1997 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 30. November 1997 verwirklicht werden. § 14 Tarifpost 1 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist auf Sachverhalte anzuwenden, die vor dem 1. Dezember 1997 verwirklicht wurden. Abweichend vom ersten Satz treten die Gebührensätze des § 14 Tarifpost 15 (Anm.: idF BGBl. I Nr. 103/1997) mit 1. März 1998 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 28. Februar 1998 verwirklicht werden. § 14 Tarifpost 6 Abs. 5 Z 22 tritt mit 1. März 1998 in Kraft und ersetzt Art. IV Z 1 des Bundesgesetzes, mit dem das Kraftfahrgesetz 1967 (19. KFG-Novelle), die 4. Kraftfahrgesetz-Novelle und das Gebührengesetz 1957 geändert werden, BGBl. I Nr. 103/1997.
@@ -888,6 +888,7 @@ sind bei der Ermittlung der Bemessungsgrundlage für die Tarifposten 5 und 9 des
 - 3. § 3 Abs. 2 Z 2 und § 34 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, treten mit 1. Oktober 2022 in Kraft.
 - 4. § 14 Tarifpost 5 Abs. 1, in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, tritt mit 1. Oktober 2022 in Kraft und ist auf Beilagen anzuwenden, die nach dem 30. September 2022 eingebracht werden.
 - 5. § 14 Tarifpost 12, Tarifpost 20, Tarifpost 21 und Tarifpost 22, in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, tritt mit 1. Oktober 2022 in Kraft und ist auf Ansuchen anzuwenden, die nach dem 30. September 2022 gestellt werden sowie auf Erledigungen anzuwenden, deren Ansuchen nach dem 30. September 2022 gestellt werden.
+- 6. § 14 Tarifpost 5 Abs. 1a tritt mit 20. Juli 2022 in Kraft und ist auf Beilagen anzuwenden, die nach dem 19. Juli 2022 eingebracht werden.
 (47)
 - 1. § 3 Abs. 2 Z 2, § 14 Tarifpost 5 Abs. 3 Z 3 und 4, § 14 Tarifpost 6 Abs. 3 lit. d, § 14 Tarifposten 23, 24 und 25 sowie § 31 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023, treten mit 1. Oktober 2023 in Kraft und sind auf Ansuchen anzuwenden, die nach dem 30. September 2023 gestellt werden sowie auf Erledigungen anzuwenden, deren Ansuchen nach dem 30. September2023 gestellt werden.
 - 2. § 3 Abs. 4 und 4a, § 11 Abs. 3, § 14 Tarifpost 6 Abs. 5 Z 1 lit. b und Abs. 5 Z 24, § 14 Tarifpost 8 Abs. 6, § 14 Tarifpost 11 Abs. 5, § 14 Tarifpost 14 Abs. 2 Z 30 und Abs. 3, § 14 Tarifpost 20 Abs. 1 Z 1a und Abs. 6 sowie § 33 Tarifpost 5 Abs. 5 Z 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023, treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
@@ -910,8 +911,18 @@ sind bei der Ermittlung der Bemessungsgrundlage für die Tarifposten 5 und 9 des
 - 5. Protokolle gemäß § 14 Tarifpost 7 Abs. 1 Z 4 bis 6, für die die Gebührenschuld nach dem 30. Juni 2025 entsteht;
 - 6. amtswegig ausgestellte Zeugnisse und Erledigungen, für die die Gebührenschuld nach dem 30. Juni 2025 entsteht sowie
 - 7. Amtshandlungen, für die die Gebührenschuld nach dem 30. Juni 2025 entsteht.
+(53) Für das Inkrafttreten der durch das Abgabenänderungsgesetz 2025, BGBl. I Nr. 97/2025, geänderten Bestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
+- 1. § 14 Tarifpost 4 Abs. 1 Z 2, Tarifpost 4 Abs. 6, Tarifpost 6 Abs. 5 Z 2, 7 und 13, Tarifpost 7 Abs. 1 Z 4 lit. b, Tarifpost 10 Abs. 4, Tarifpost 14 Abs. 2 Z 20 und 30 sowie Abs. 3 und § 33 Tarifpost 21 Abs. 2 Z 6, jeweils in der Fassung des genannten Bundesgesetzes, treten mit dem der Kundmachung folgenden Tag in Kraft.
+- 2. § 3 Abs. 2 Z 2, § 11 Abs. 1 Z 1 sowie § 14 Tarifpost 5 Abs. 2 Z 3, Tarifpost 6 Abs. 3 lit. a und c sowie Abs. 5 Z 24, 26 und 29 sowie Tarifpost 8, Tarifpost 14 Abs. 2 Z 24, Tarifpost 24 Abs. 1 Z 12, Abs. 3a sowie Abs. 6 Z 3 und 4 samt Überschrift sowie Tarifpost 25 Abs. 1 Z 3, Abs. 2, 3 und 8 sowie Tarifpost 26 und 27 samt Überschriften, jeweils in der Fassung des genannten Bundesgesetzes, treten mit 1. Jänner 2026 in Kraft und sind anzuwenden auf
+  - a) Eingaben und Ansuchen, die nach dem 31. Dezember 2025 gestellt werden,
+  - b) Zeugnisse und Erledigungen, deren Eingaben oder Ansuchen nach dem 31. Dezember 2025 errichtet werden sowie
+  - c) amtswegig ausgestellte Zeugnisse und Erledigungen, für die die Gebührenschuld nach dem 31. Dezember 2025 entsteht.
+- 3. § 14 Tarifpost 11 tritt mit dem vom Bundesminister für Inneres gemäß § 62 Abs. 23 WaffG im Bundesgesetzblatt kundgemachten Zeitpunkt in Kraft. (Anm. 2)
+- 4. § 14 Tarifpost 6 Abs. 5 Z 27, 28 und 30 sowie Tarifpost 14 Abs. 2 Z 27 tritt mit 1. Jänner 2026 außer Kraft.
+- 5. § 3 Abs. 4 und 4a, § 31 Abs. 1, § 33 Tarifpost 5 Abs. 5 Z 3 und Tarifpost 17 Abs. 3 sowie § 34 Abs. 1, jeweils in der Fassung des genannten Bundesgesetzes, treten mit 1. Jänner 2028 in Kraft. Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung das Inkrafttreten dieser Bestimmungen bis 1. Jänner 2029 zu verschieben, wenn die notwendigen technischen Voraussetzungen für die Vollziehung dieser Bestimmungen noch nicht gegeben sind. Die Verordnungen nach § 31 Abs. 1, § 34 Abs. 1 und § 37 Abs. 53 Z 5 können bereits ab dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 97/2025 folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit 1. Jänner 2028 zur Anwendung kommen.
 (__________________
-Anm. 1: gemäß BGBl. II Nr. 340/2023: 5.12.2023)
+Anm. 1: gemäß BGBl. II Nr. 340/2023: 5.12.2023
+Anm. 2: gemäß BGBl. II Nr. 96/2026: 28.4.2026)
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40246229","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
