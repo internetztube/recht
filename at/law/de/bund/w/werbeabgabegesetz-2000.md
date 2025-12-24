@@ -13,7 +13,7 @@ language_status: "official"
 # Werbeabgabegesetz 2000
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40013800","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 1","id":"NOR40273625","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Steuergegenstand**
 § 1. (1) Der Werbeabgabe unterliegen Werbeleistungen, soweit sie im Inland gegen Entgelt erbracht werden. Wird eine zum Empfang in Österreich bestimmte Werbeleistung in Hörfunk und Fernsehen vom Ausland aus verbreitet, dann gilt sie als im Inland erbracht.
@@ -21,6 +21,7 @@ language_status: "official"
 - 1. Die Veröffentlichung von Werbeeinschaltungen in Druckwerken im Sinne des Mediengesetzes.
 - 2. Die Veröffentlichung von Werbeeinschaltungen in Hörfunk und Fernsehen.
 - 3. Die Duldung der Benützung von Flächen und Räumen zur Verbreitung von Werbebotschaften.
+(2a) Tritt – zeitgleich oder in zeitlichem Zusammenhang – neben eine Verbreitung von Werbebotschaften gemäß Abs. 2 Z 3 eine Veröffentlichung derselben Werbebotschaft als Werbeeinschaltung in Fernsehen oder Hörfunk, und ist auf Grund der Zahl der potentiellen Werbeadressaten davon auszugehen, dass diese Werbeleistung weitaus überwiegend im Ausland verbreitet wird, dann gilt sie nicht als im Inland gegen Entgelt erbracht.
 (3) Nicht als Werbeleistung gilt die mediale Unterstützung gemäß § 17 Abs. 7 des Glückspielgesetzes.
 
 ## § 2
