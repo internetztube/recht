@@ -79,7 +79,7 @@ der Tag, an dem die Hinterlegung erfolgt, und der Tag der Wiederausfolgung werde
 (3) Kommt es zu einer Änderung der für die Steuerbemessung maßgeblichen Verhältnisse, so ist dies ab dem Tag der Änderung zu berücksichtigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40268813","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"§ 5","id":"NOR40273408","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Steuersatz**
 § 5. (1) Die Steuer beträgt je Monat bei
@@ -179,10 +179,6 @@ ermittelt wurden, maßgeblich. Unter Leistung des Verbrennungsmotors oder Elektr
 - 2. Personenkraftwagen und Kombinationskraftwagen 2,20 Euro;
 - 3. alle übrigen Kraftfahrzeuge 13 Euro.
 (7) Der Bundesminister für Finanzen ist ermächtigt, für bestimmte Gruppen von Kraftfahrzeugen mit ausländischem Kennzeichen die gemäß Abs. 6 anzuwendenden Steuersätze mit Verordnung zu erhöhen, um diese Kraftfahrzeuge einer Steuerbelastung zu unterwerfen, die der Belastung entspricht, welcher Kraftfahrzeuge mit inländischem Kennzeichen im Heimatstaat der Kraftfahrzeuge mit ausländischem Kennzeichen unterliegen. Hiebei ist auf alle Abgaben Bedacht zu nehmen, die in dem betreffenden Staat für die Benützung oder das Halten von Kraftfahrzeugen erhoben werden.
-(6)
-- 1. Beginnend mit 1. Jänner 2021 werden jährlich der Wert 115 Gramm pro Kilometer in Abs. 1 Z 2 lit. a sublit. bb um den Wert 3 und der Wert 65 Kilowatt in Abs. 1 Z 2 lit. a sublit. bb um den Wert 1 abgesenkt.
-- 2. Abweichend von lit. a wird der Bundesminister für Finanzen ermächtigt, einmal jährlich zum 1. Jänner des Folgejahres, durch Verordnung die Steuersätze und die Abzugsbeträge gemäß Abs. 1 anzupassen, um die Änderung der durchschnittlichen CO2-Emissionen auf Grund der technischen Entwicklung und der regulatorischen Vorgaben zu berücksichtigen; dabei ist auf ökologische und soziale Zielsetzungen Bedacht zu nehmen.
-- 3. Die gemäß Z 1 oder 2 angepassten Werte sind für jene Kraftfahrzeuge anzuwenden, die ab dem Wirksamwerden der Änderungen bis zum Wirksamwerden der Änderungen des Folgejahres erstmalig zugelassen werden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40258736","since":"2024-01-01","amended_by":"BGBl. I Nr. 201/2023"} -->
@@ -210,7 +206,7 @@ ermittelt wurden, maßgeblich. Unter Leistung des Verbrennungsmotors oder Elektr
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen des Kraftfahrzeugsteuergesetzes 1952, BGBl. Nr. 110, verwiesen, bezieht sich diese Verweisung auf die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40268814","since":"2025-03-19","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"§ 11","id":"NOR40273401","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Inkrafttreten und Vollziehung**
 § 11. (1) 1. Die §§ 1 bis 9 sind unter Berücksichtigung der durch das Bundesgesetz BGBl. Nr. 254/1993 getroffenen Änderungen (§ 2 Abs. 1 Z 12 und § 5 Abs. 1 Z 2) für die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 30. April 1993 anzuwenden.
@@ -229,6 +225,7 @@ ermittelt wurden, maßgeblich. Unter Leistung des Verbrennungsmotors oder Elektr
 - 12. § 2 Abs. 1 Z 9, § 5 Abs. 1 Z 2 lit. a und § 5 Abs. 2 Teilstrich 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, treten mit 1. Jänner 2023 in Kraft.
 - 13. § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 201/2023 tritt mit 1. Jänner 2024 in Kraft und ist erstmalig auf Steuererklärungen für das Kalenderjahr 2023 anzuwenden.
 - 14. § 1 Abs. 1 Z 1 lit. a und c (Anm.: lit a von Novelle nicht betroffen), § 2 Abs. 1 Z 9 und § 5, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025, treten mit Ablauf des 31. März 2025 in Kraft.
+- 15. § 5 Abs. 1 Z 1 lit. a und Abs. 3 Z 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2025, treten mit 1. Jänner 2027 in Kraft. § 5 Abs. 1 Z 2 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2025 tritt mit 1. Jänner 2026 in Kraft. § 5 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 tritt mit dem der Kundmachung folgenden Tag außer Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des § 8 der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## Art. 18
