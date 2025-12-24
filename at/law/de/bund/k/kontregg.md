@@ -55,7 +55,7 @@ language_status: "official"
 (9) Zu den Konten, Depots und Schließfächern dürfen die Ordnungsbegriffe des Kreditinstituts gespeichert werden (Ordnungsnummer und die Art der Ordnungsnummer).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40246333","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40273383","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Übermittlungen der meldepflichtigen Kredit- und Finanzinstitute**
 § 3. (1) Die meldepflichtigen Kredit- und Finanzinstitute haben die nach § 2 erforderlichen Daten laufend dem Kontenregister elektronisch zu übermitteln. Anstatt der in § 2 Abs. 1 Z 1 angeführten bPK SA ist diese als verschlüsseltes bereichsspezifisches Personenkennzeichen für Steuern und Abgaben (vbPK SA) von den meldepflichtigen Kredit- und Finanzinstituten zu übermitteln.
@@ -64,8 +64,9 @@ language_status: "official"
 (1c) Insoweit meldepflichtige Konten im Kreditgeschäft der Kreditinstitute und meldepflichtige Zahlungskonten von Finanzinstituten zur Erbringung von Zahlungsdiensten (§ 1 Abs. 1 Z 4 und 5) bestehen, beginnt die Übermittlungspflicht mit dem durch Verordnung festgelegtem Datum. Die erstmalige Übermittlung hat die Daten (§ 2) mit Stand zum 1. Jänner 2021 zu umfassen. Für die am 1. Jänner 2021 aufrechten Konten gilt dieser Tag als Tag der Eröffnung.
 (2) Zum Zweck der Datenübermittlung an das Kontenregister sind die meldepflichtigen Kredit- und Finanzinstitute berechtigt, wie Auftraggeber des öffentlichen Bereichs gemäß § 10 Abs. 2 EGovG die Ausstattung ihrer Datenanwendungen mit verschlüsselten bereichsspezifischen Personenkennzeichen für Steuern und Abgaben von der Stammzahlenregisterbehörde zu verlangen. Sofern es sich um Daten gemäß § 2 Abs. 1 Z 2 handelt, sind die meldepflichtigen Kredit- und Finanzinstitute berechtigt, diese Daten über das Unternehmensregister zu ermitteln. In diesem Zusammenhang anfallende Kosten inklusive jener der Stammzahlenregisterbehörde und der Bundesanstalt Statistik Österreich sind vom Kreditinstitut bzw. vom Finanzinstitut zu tragen.
 (3) Finanzinstitute im Sinne dieses Bundesgesetzes haben sich elektronisch zu registrieren, um die erforderlichen Berechtigungen für Übermittlungen an das Kontenregister zu erhalten.
-(4) Die Kontrolle der Einhaltung der Vorschriften der Abs. 1b und 1c obliegt dem zuständigen Finanzamt.
-(5) Die meldepflichtigen Kredit- und Finanzinstitute sind verpflichtet geeignete Kontrollmaßnahmen zu ergreifen, um die Einhaltung dieser Meldepflichten gemäß § 3 und die Vollständigkeit der Daten im Sinne von § 2 sicherzustellen.
+(4) Die Kontrolle der Einhaltung der Vorschriften des § 3 obliegt dem zuständigen Finanzamt. Hierbei sind die für die Erhebung der Abgaben geltenden Bestimmungen, wie insbesondere die Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961, sinngemäß anzuwenden. Die Meldungen gelten als Abgabenerklärungen.
+(5) Die meldepflichtigen Kredit- und Finanzinstitute sind verpflichtet geeignete Kontrollmaßnahmen zu ergreifen, um die Einhaltung dieser Meldepflichten gemäß § 3 und die Vollständigkeit der Daten im Sinne von § 2 sicherzustellen. Die meldepflichtigen Kredit- und Finanzinstitute berichten der zuständigen Abgabenbehördenach Aufforderung im Rahmen von Maßnahmen gemäß § 144, § 147 und § 153a BAO über die Kontrollmaßnahmen.
+(6) Meldepflichtige Kredit- und Finanzinstitute haben dem Bundesminister für Finanzen eine berichtigte Meldung elektronisch zu übermitteln, wenn sie vom zuständigen Finanzamt dazu aufgefordert werden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40266430","since":"2024-12-30","amended_by":"BGBl. I Nr. 5/2025"} -->
@@ -117,7 +118,7 @@ language_status: "official"
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 77/2016)
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40230829","since":"2021-01-23","amended_by":"BGBl. I Nr. 25/2021"} -->
+<!-- {"label":"§ 8","id":"NOR40273385","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **3. Teil**
 **Konteneinschau und Rechtsschutz**
@@ -126,18 +127,18 @@ language_status: "official"
 - 1. begründete Zweifel an der Richtigkeit der Angaben des Abgabepflichtigen bestehen, oder im Fall, dass der Abgabepflichtige trotz Aufforderung keine Angaben macht oder gemacht hat, Grund zur Annahme besteht, dass der Abgabepflichtige Angaben machen müsste, um Bestand und Umfang seiner Abgabepflicht offen zu legen,
 - 2. zu erwarten ist, dass die Auskunft geeignet ist, die Zweifel aufzuklären und
 - 3. zu erwarten ist, dass der mit der Auskunftserteilung verbundene Eingriff in die schutzwürdigen Geheimhaltungsinteressen des Kunden des Kreditinstitutes nicht außer Verhältnis zu dem Zweck der Ermittlungsmaßnahme steht.
-(2) Auskunftsverlangen bedürfen der Schriftform und sind vom Leiter der Abgabenbehörde zu unterfertigen. Auskunftsersuchen und ihre Begründung sind im Abgabenakt zu dokumentieren. Auskunftsverlangen der Finanzämter oder des Zollamtes können auch vom Fachbereichsleiter oder der Fachbereichsleiterin unterfertigt werden. Auskunftsverlangen des Amtes für Betrugsbekämpfung sind, soweit sie im Abgabenverfahren erfolgen, durch die Fachbereichsleiterin oder den Fachbereichsleiter der aktenführenden Abgabenbehörde zu unterfertigen.
+(2) Auskunftsverlangen bedürfen der Schriftform und sind vom Leiter der Abgabenbehörde zu unterfertigen. Auskunftsverlangen und ihre Begründung sind im Abgabenakt zu dokumentieren. Auskunftsverlangen des Finanzamtes Österreich oder des Zollamtes Österreich können auch vom Bereichsleiter unterfertigt werden. Auskunftsverlangen des Finanzamtes für Großbetriebe können auch vom Fachbereichsleiter unterfertigt werden. Auskunftsverlangen des Amtes für Betrugsbekämpfung sind, soweit sie im Abgabenverfahren erfolgen, durch den Fachbereichsleiter der aktenführenden Abgabenbehörde zu unterfertigen
 (3) Außerhalb einer Außenprüfung sind im Verfahren zur Veranlagung der Einkommensteuer, der Körperschaftsteuer und der Umsatzsteuer Auskunftsverlangen (Abs. 1) nicht zulässig, es sei denn, dass – nach Ausräumung von Zweifeln durch einen Ergänzungsauftrag nach § 161 Abs. 1 BAO – die Abgabenbehörde Bedenken gegen die Richtigkeit der Abgabenerklärung hat, Ermittlungen gemäß § 161 Abs. 2 BAO einleitet und der Abgabepflichtige vorher Gelegenheit zur Stellungnahme hatte. Die Würdigung der Stellungnahme ist aktenkundig zu machen. § 8 Abs. 1 gilt sinngemäß.
-(4) Wenn der Abgabepflichtige nicht Inhaber des Kontos, sondern vertretungsbefugt, Treugeber oder wirtschaftlicher Eigentümer ist, darf ein schriftliches Auskunftsverlangen erst dann gestellt werden, wenn der Inhaber des Kontos vorher Gelegenheit zur Stellungnahme hatte. Die Würdigung der Stellungnahme ist aktenkundig zu machen. § 8 Abs. 1 gilt sinngemäß.
+(4) Wenn der Abgabepflichtige oder Rechtsträger nicht Inhaber des Kontos, sondern vertretungsbefugt, Treugeber oder wirtschaftlicher Eigentümer ist, darf ein schriftliches Auskunftsverlangen erst dann gestellt werden, wenn der Inhaber des Kontos vorher Gelegenheit zur Stellungnahme hatte. Die Stellungnahme sowie deren Würdigung sind aktenkundig zu machen. § 8 Abs. 1 gilt sinngemäß.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40230830","since":"2021-01-23","amended_by":"BGBl. I Nr. 25/2021"} -->
+<!-- {"label":"§ 9","id":"NOR40273386","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Besonderer Rechtsschutz**
 § 9. (1) Das Bundesfinanzgericht entscheidet durch Einzelrichter mit Beschluss über die Bewilligung einer Konteneinschau.
 (2) Auskunftsverlangen (§ 8) bedürfen der Bewilligung durch das Bundesfinanzgericht. Dazu hat die Abgabenbehörde folgende Unterlagen elektronisch vorzulegen:
-- 1. als Nachweis betreffend die Wahrung des Parteiengehörs zu § 8 Abs. 1 Z 1 die Niederschrift über Anhörung des Abgabepflichtigen oder den diesbezüglichen Schriftverkehr, wenn es aus Gründen, die beim Abgabepflichtigen liegen, nicht zu einer Anhörung gekommen ist; in den Fällen des § 8 Abs. 4 auch die Würdigung der Stellungnahme der Person, die nicht Partei des Abgabenverfahrens ist,
-- 2. das gemäß § 8 Abs. 2 der Abgabenbehörde unterfertigte Auskunftsverlangen, und
+- 1. als Nachweis betreffend die Wahrung des Parteiengehörs zu § 8 Abs. 1 Z 1 die Niederschrift über Anhörung des Abgabepflichtigen oder Rechtsträgers oder den diesbezüglichen Schriftverkehr, wenn es aus Gründen, die beim Abgabepflichtigen oder dem Rechtsträger liegen, nicht zu einer Anhörung gekommen ist; in den Fällen des § 8 Abs. 4 auch die Würdigung der Stellungnahme der Person, die nicht Partei des Abgabenverfahrens ist,
+- 2. das gemäß § 8 Abs. 2 unterfertigte Auskunftsverlangen, und
 - 3. die Begründung.
 (3) Das Bundesfinanzgericht prüft auf Basis des vorgelegten Auskunftsverlangens das Vorliegen der Voraussetzungen für eine Konteneinschau nach diesem Gesetz. Die Entscheidung ist tunlichst binnen 3 Tagen zu treffen.
 (4) (Verfassungsbestimmung) Gegen den Beschluss des Bundesfinanzgerichts nach Abs. 1 kann ein Rekurs eingelegt werden, über den das Bundesfinanzgericht durch einen Senat entscheidet. § 288 BAO ist sinngemäß anzuwenden.
@@ -185,7 +186,7 @@ language_status: "official"
 § 14. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40271406","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 15","id":"NOR40273387","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Inkrafttreten**
 § 15. (1) § 2 Abs. 2 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 tritt mit 1. Jänner 2017 in Kraft.
@@ -199,6 +200,7 @@ language_status: "official"
 - 1. § 4 Abs. 1 Z 7 in der Fassung der Z 1 mit 30. Dezember 2024;
 - 2. § 4 Abs. 1 Z 7 in der Fassung der Z 2 mit 1. Jänner 2026.
 (9) § 10 Abs. 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
+(10) § 3 Abs. 4, 5 und 6, § 8, Abs. 2 und 4 und § 9 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2025, treten mit dem der Kundmachung folgenden Tag in Kraft. § 4 Abs. 1 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2025 tritt mit 1. Jänner 2026 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40230828","since":"2021-01-23"} -->
