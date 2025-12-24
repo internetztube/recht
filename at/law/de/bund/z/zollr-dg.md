@@ -115,7 +115,7 @@ Davon ausgenommen sind Anwendungsfälle des Art. 87 Abs. 4 des Zollkodex.
 § 6a. Die Zollbehörden können die operationelle Abwicklung bei der Bestätigung des Ausgangs im Sinn des § 7 Abs. 6 Z 1 Umsatzsteuergesetz bescheidmäßig ganz oder teilweise auf Antrag privaten Unternehmen übertragen, sofern diese die entsprechenden Voraussetzungen in Hinblick auf die technischen Anforderungen erfüllen. Die erforderlichen Voraussetzungen werden vom Bundesminister für Finanzen mit Verordnung festgesetzt. Zuständig für die bescheidmäßige Übertragung ist das Zollamt Österreich.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40254581","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 7","id":"NOR40273784","since":"2025-12-24","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Datenverarbeitung und Übermittlungspflichten**
 § 7. (1) Soweit es zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist, darf das Zollamt Österreich, die Zollorgane und der Bundesminister für Finanzen personenbezogene Daten verarbeiten, die ihnen im Rahmen ihrer Zuständigkeit entweder aufgrund gesetzlicher Verpflichtungen oder freiwillig überlassen oder sonst bei Vollziehung des Zollrechts und der Wahrnehmung ihrer Aufgaben gewonnen werden. Diese Ermächtigung umfasst auch die Verarbeitung dieser Daten zur Unterstützung von damit zusammenhängenden behördeninternen Verwaltungsabläufen, insbesondere die Dokumentation von Amtshandlungen, die Aufsicht sowie die Führung statistischer Aufzeichnungen. Die Verarbeitung personenbezogener Daten zu einem anderen Zweck als zu demjenigen, zu dem sie erhoben wurden, ist zulässig, wenn dies zur Erfüllung anderer gesetzlichen Aufgaben der Zollverwaltung oder zur Aufdeckung und Ermittlung von Zuwiderhandlungen gegen abgabenrechtliche Vorschriften erforderlich ist.
@@ -133,6 +133,7 @@ Davon ausgenommen sind Anwendungsfälle des Art. 87 Abs. 4 des Zollkodex.
 - c) außerhalb der genannten Örtlichkeiten hinsichtlich von Beförderungsmitteln, Waren und des öffentlichen Verhaltens von Personen nur dann, wenn die rechtlichen Voraussetzungen für eine Observation nach Abs. 4 gegeben sind.
 Eine über den Zeitraum von 48 Stunden hinausgehende Bildspeicherung darf nur dann erfolgen, wenn der Verdacht einer Zollzuwiderhandlung besteht und ein Verfahren eröffnet wird. Die Daten sind jedenfalls zu löschen, sobald sie für Zwecke der Betrugsbekämpfung einschließlich der strafrechtlichen Verfolgung nicht mehr benötigt werden. Eine Speicherung darf längstens bis zum rechtskräftigen Abschluss des Verfahrens erfolgen. In den Fällen der lit. a und b ist der Einsatz von Bildaufzeichnungsgeräten jedoch zuvor auf solche Weise anzukündigen, dass es einem möglichst weiten Kreis potentieller Betroffener bekannt wird.
 (5a) Das Zollamt Österreich und dessen Organe sind ermächtigt, zur Echtzeitüberwachung Bildübertragungsgeräte einzusetzen, sofern sie zum Einsatz von Bildaufzeichnungsgeräten befugt sind oder wenn dies für Zwecke der Betrugsbekämpfung (§ 4 Abs. 2 Z 15 ZollRDG) angemessen und erforderlich ist.
+(5b) Das Zollamt Österreich ist berechtigt, wenn dies auf Grund von konkreten Tatsachen im Einzelfall für die Zwecke der Betrugsbekämpfung (§ 4 Abs. 2 Z 15 ZollRDG) angemessen und erforderlich ist, Auskünfte über fahrzeugbezogene Echtzeitdaten (Live-Tracking) von Rechtsträgern des öffentlichen oder privaten Bereichs, sofern letzteren ein öffentlicher Versorgungsauftrag zukommt, zu verlangen, wenn diese bei der automatischen Überwachung der Einhaltung der Vorschriften über die Entrichtung der fahrleistungsabhängigen Maut erfasst werden.
 (6) Die Zollbehörden sind berechtigt, von den Betreibern öffentlicher Kommunikationsdienste und von Universaldiensten (Abschnitte 3 und 4 des Telekommunikationsgesetzes 2003-TKG 2003, BGBl. I Nr. 70/2003), die einen öffentlichen Telefondienst gemäß § 3 Z 16 TKG 2003 erbringen, Auskunft über Namen, Anschrift und Teilnehmernummer zu verlangen, wenn sie diese Daten als wesentliche Voraussetzung für die Erfüllung der ihnen nach diesem Bundesgesetz übertragenen Aufgaben benötigen. Die ersuchte Stelle ist verpflichtet, diese Auskunft unverzüglich zu erteilen.
 
 ## § 8
@@ -344,10 +345,11 @@ besondere Aufzeichnungspflichten.
 (3) Kann der Ausführer oder Lieferant der betroffenen Waren bei einer Nachschau zur Prüfung von Präferenznachweisen oder Lieferantenerklärungen das Zutreffen der Erfordernisse für die Anwendung der Zollpräferenzmaßnahmen nicht nachweisen, so gilt der Präferenznachweis oder die Lieferantenerklärung als zu Unrecht erteilt oder ausgestellt. Dies ist mit Bescheid festzustellen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40224230","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
+<!-- {"label":"§ 25","id":"NOR40273785","since":"2025-12-24","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Abgabenbehördliche Prüfungen**
 § 25. (1) Das Zollamt Österreich kann abgabenbehördliche Prüfungen (§§ 147 bis 151 der Bundesabgabenordnung) bei den in § 23 Abs. 1 genannten Personen und bei anderen Personen, bei welchen nach dem Unionsrecht Prüfungen zulässig sind, auch dann durchführen, wenn diese Personen nicht abgabepflichtig sind.
+(1a) Unbeschadet der Anwendungsfälle des § 148 Abs. 3 BAO darf für einen Zeitraum, für den eine Außenprüfung bereits vorgenommen worden ist, ein neuerlicher Prüfungsauftrag ohne Zustimmung des Abgabepflichtigen auch erteilt werden, wenn es sich um Abgaben handelt die auf Grund unmittelbar wirksamer Rechtsvorschriften der Europäischen Union zu erheben sind und die Prüfung aufgrund eines Amts- oder Rechtshilfeersuchens oder einer Mitteilung eines Organs der Europäischen Union erfolgen soll.
 (2) Bei Prüfungen nach Abs. 1 kommen dem Zollamt Österreich und dessen Organen die in den Abgabenvorschriften enthaltenen Befugnisse zu abgabenbehördlichen Prüfungen sowie die in diesem Abschnitt geregelten besonderen Befugnisse zu.
 (3) Das Zollamt Österreich kann das für die Erhebung der Umsatzsteuer eines bestimmten Abgabepflichtigen zuständige Finanzamt ersuchen, bei diesem eine Prüfung der Zahlungsfähigkeit (§ 147 Abs. 2 BAO) vorzunehmen. Nach Beendigung der Außenprüfung ist dem Zollamt Österreich eine Abschrift des Prüfungsberichts zu übermitteln.
 
@@ -395,13 +397,14 @@ besondere Aufzeichnungspflichten.
 - 4. den Verantwortlichen abzulehnen, wenn er den Erfordernissen der Nr. 2 nicht entspricht.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40218141","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 29","id":"NOR40273786","since":"2025-12-24","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Überwachung bei Verboten und Beschränkungen**
 § 29. (1) Das Zollamt Österreich und die Zollorgane haben an der Vollziehung von Verboten und Beschränkungen des Besitzes, der Verbringung oder der Verwendung von Waren im Verkehr über die Grenzen des Anwendungsgebietes nach Maßgabe der nachstehenden Absätze mitzuwirken, selbst wenn ihnen dies in den die einzelnen Verbote oder Beschränkungen betreffenden Rechtsvorschriften nicht eigens aufgetragen und der Bundesminister für Finanzen nicht zur Vollziehung dieser Rechtsvorschriften zuständig ist. Die Zuständigkeit zur Vollziehung der Rechtsvorschriften betreffend diese Verbote und Beschränkungen wird hiedurch nicht berührt. Sofern diese Rechtsvorschriften eine Zuständigkeit mehrerer Sicherheitsbehörden vorsehen, insbesondere dann, wenn der Besitz, die Verbringung oder die Verwendung der Waren eine allgemeine Gefahr (§ 16 Sicherheitspolizeigesetz SPG) darstellt, und soweit Zollorgane Maßnahmen nach den Abs. 2 bis 4 setzen, ist das Handeln der Zollorgane der Landespolizeidirektion jenes Bundeslandes zuzurechnen, in dem sie einschreiten.
 (2) Wird eine Ware, die einem Verbot oder er Beschränkung im Sinn des Abs. 1 unterliegt oder von der nach den Umständen des Falles anzunehmen ist, daß sie einem solchen Verbot oder einer solchen Beschränkung unterliegt, zu einem Zollverfahren angemeldet oder sonst bei Anwendung des Zollrechts entdeckt, so ist unbeschadet der Annahme der Anmeldung die unzulässige Verfügung über die Ware zu untersagen. Abweichende Regelungen der Aufgaben und Befugnisse der Zollverwaltung und ihrer Organe in diesen Fällen bleiben unberührt.
 (3) Im Fall des Absatzes 2 ist die jeweils zuständige Behörde unverzüglich zu verständigen. Das Zollamt Österreich und die befassten Zollorgane sind befugt, die zur Beweissicherung und zur Aufklärung des Falles notwendigen und keinen Aufschub duldenden Maßnahmen zu setzen sowie bei Gefahr im Verzug die Ware zu beschlagnahmen. § 26 Abs. 3 und 4 ist anzuwenden. Weitergehende gesetzliche Regelungen über die Zuständigkeit der Zollbehörden bei der Verfolgung von Zuwiderhandlungen gegen Verbote und Beschränkungen des Warenverkehrs bleiben unberührt.
 (4) Das Zollamt Österreich hat die Übertragung von Aufgaben zur Vollziehung der Rechtsvorschriften über Verbote und Beschränkungen auf einzelne Zollstellen kundzumachen. Die betroffenen Zollstellen haben die für die Durchführung der übertragenen Befugnisse erforderlichen Zulassungskriterien zu erfüllen und entsprechende Zulassungsverfahren einzuhalten.
+(5) Den Zollorganen stehen bei der Vollziehung der Verbote und Beschränkungen und der ihnen sonst zur Vollziehung übertragenen Aufgaben die durch Bundesrecht vorgesehenen Rechte und Pflichten der Organe der öffentlichen Aufsicht zu.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40178633","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
@@ -457,11 +460,12 @@ Die Einrichtung einer Zollstelle auf einem Flugplatz (Zollflugplatz) obliegt dem
 benutzbaren Verbindung stehen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40178637","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 34","id":"NOR40273787","since":"2025-12-24","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Vorgehen bei Zuwiderhandlungen gegen die der Zollverwaltung zur Vollziehung übertragenen Rechtsvorschriften**
 § 34. (1) Die Zollorgane haben, unbeschadet ihrer sonstigen Aufgaben, im Rahmen und nach Maßgabe der ihnen zur Vollziehung übertragenen Rechtsvorschriften auch Zuwiderhandlungen gegen diese Rechtsvorschriften zu verhindern, aufzudecken und deren nähere Umstände zu erforschen sowie erforderliche Maßnahmen zu setzen. Ihre Befugnisse richten sich dabei nach dem Finanzstrafgesetz, soweit sich nicht aus § 29 etwas anderes ergibt. Bei gerichtlich zu ahndenden Zollzuwiderhandlungen dürfen die Zollorgane bei Gefahr im Verzug Hausdurchsuchungen auch ohne richterlichen Befehl vornehmen.
-(2) Die Zollorgane sind ermächtigt, nach Maßgabe der §§ 37 und 37a VStG im Falle von Zuwiderhandlungen gegen die ihnen zur Vollziehung übertragenen Rechtsvorschriften vorläufige Sicherheiten bis zum Betrag von 180 Euro festzusetzen und einzuheben. Sie sind weiters ermächtigt, bei geringfügigen Verstößen mit Organstrafverfügung gemäß § 50 VStG Geldstrafen bis zu 120 Euro einzuheben.
+(2) Die Zollorgane sind ermächtigt, nach Maßgabe der § 37a VStG im Falle von Zuwiderhandlungen gegen die ihnen zur Vollziehung übertragenen Rechtsvorschriften vorläufige Sicherheiten festzusetzen und einzuheben.
+Zollorgane sind weiters ermächtigt, bei geringfügigen Verstößen mit Organstrafverfügung gemäß § 50 VStG Geldstrafen bis zu 120 Euro einzuheben, sofern in den Verwaltungsvorschriften nichts anderes bestimmt ist.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40139161","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
@@ -1279,7 +1283,7 @@ Die in Z 1 bis 3 genannten Daten werden für jede Person oder jedes Unternehmen 
 (2) Bei Vorliegen einer Ausschreibung gemäß der §§ 39 und 40 EUPolKG haben die befassten Zollorgane die zuständige Sicherheitsbehörde unverzüglich zu verständigen.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40271404","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 120","id":"NOR40273788","since":"2025-12-24","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Abschnitt H**
 **Inkrafttreten, Übergangs- und Schlußbestimmungen**
@@ -1336,6 +1340,7 @@ samt den zu diesen Bundesgesetzen jeweils ergangenen Verordnungen. Diese Rechtsv
 - – Wachebediensteten-Hilfeleistungsgesetz, BGBl. Nr. 177/1992,
 - – Bundes-Personalvertretungsgesetz.
 (9) § 8 und § 112 Abs. 1 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
+(10) § 25 Abs. 1a, § 29 Abs. 5, sowie § 34 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2025, treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 _________________________________
 *) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen. (Anm.: Das Neapel II-Übereinkommen ist mit 23.6.2009 in Kraft getreten (vgl. BGBl. III Nr. 80/2009).)
 
