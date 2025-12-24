@@ -80,7 +80,7 @@ Der Ausdruck „relevante Tätigkeit“ umfasst nicht die Tätigkeit eines Anbie
 - 4. für den der Plattformbetreiber im Meldezeitraum weniger als 30 relevante Tätigkeiten gemäß § 3 Abs. 1 Z 3 ermöglicht hat und der Gesamtbetrag der gezahlten oder gutgeschriebenen Vergütung 2 000 Euro nicht übersteigt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40246125","since":"2023-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40273340","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Sonstige Begriffsbestimmungen**
 § 6. Für Zwecke dieses Bundesgesetzes bedeutet der Ausdruck
@@ -93,14 +93,14 @@ Der Ausdruck „relevante Tätigkeit“ umfasst nicht die Tätigkeit eines Anbie
 - 7. „Mitgliedstaat“ einen Staat der Europäischen Union;
 - 8. „Rechtsträger“ eine juristische Person oder ein Rechtsgebilde;
 - 9. „staatlicher Rechtsträger“ die Regierung eines Staates, eine Gebietskörperschaft eines Staates oder eine Behörde oder Einrichtung, die sich im Alleineigentum eines Staates oder einer oder mehrerer Gebietskörperschaften befindet (jeweils ein „staatlicher Rechtsträger“);
-- 10. „staatlicher Identifizierungsdienst“ einen elektronischen Prozess, bereitgestellt von teilnehmenden Staaten oder der Europäischen Union für Zwecke der Bestätigung der steuerlichen Identität und Ansässigkeit des Anbieters;
+- 10. „Identifizierungsdienst“ ein elektronisches Verfahren, das ein teilnehmender Staat oder die Union einem meldenden Plattformbetreiber zur Feststellung der Identität und der steuerlichen Ansässigkeit eines Anbieters unentgeltlich zur Verfügung stellt.
 - 11. „Steueridentifikationsnummer“ die von einem Staat ausgestellte Identifikationsnummer eines Steuerpflichtigen (oder die funktionale Entsprechung, wenn keine Steueridentifikationsnummer vorhanden ist);
 - 12. „zuständige Behörde“ im Inland die in § 3 Abs. 1 EUAHG genannte Behörde und in einem anderen Staat die Behörde, die als solche von diesem Staat benannt worden ist;
 - 13. „verbundener Rechtsträger“ einen Rechtsträger eines anderen Rechtsträgers, wenn einer der beiden Rechtsträger den anderen beherrscht oder die beiden Rechtsträger der gleichen Beherrschung unterliegen, wobei Beherrschung unmittelbares oder mittelbares Eigentum an mehr als 50 % der Stimmrechte und des Wertes eines Rechtsträgers bedeutet. Bei einer mittelbaren Beteiligung wird die Erfüllung der Anforderung, dass mehr als 50 % des Eigentumsrechts am Kapital des anderen Rechtsträgers gehalten werden, durch Multiplikation der Beteiligungsquoten an den nachgeordneten Unternehmen ermittelt. Eine Person mit einer Stimmrechtsbeteiligung von mehr als 50 % gilt als Halter von 100 % der Stimmrechte;
 - 14. „Waren“ jegliche körperlichen Gegenstände;
 - 15. „teilnehmender Staat“
   - a) einen Mitgliedstaat
-  - b) ein Drittland, welches Vertragspartei eines internationalen Übereinkommens über die gegenseitige Amtshilfe in Steuersachen ist und mit dem eine bi- oder multilaterale internationale Vereinbarung zur Verpflichtung des automatischen Austauschs der in § 13 genannten Informationen besteht.
+  - b) ein Drittland, welches Vertragspartei eines internationalen Übereinkommens über die gegenseitige Amtshilfe in Steuersachen ist und mit dem eine bi- oder multilaterale internationale Vereinbarung zur Verpflichtung des automatischen Austauschs der in § 13 genannten Informationen besteht und der die Voraussetzungen des § 7 DPIOECDMCAA erfüllt. Der Bundesminister für Finanzen wird ermächtigt, im Einvernehmen mit dem Hauptausschuss des Nationalrates mit Verordnung festzulegen, welche Staaten als teilnehmende Staaten gemäß Z 15 gelten.
 - 16. „zentrales Register“ eine von der Europäischen Kommission eingerichtete zentrale Datenbank, in der die Informationen über die Freistellung im Sinne des § 4 Abs. 3 und die gemäß § 8 zu übermittelnden Informationen erfasst werden und diese den zuständigen Behörden aller Mitgliedstaaten zur Verfügung steht.
 
 ## § 7
@@ -144,10 +144,10 @@ Der Ausdruck „relevante Tätigkeit“ umfasst nicht die Tätigkeit eines Anbie
 (2) Ist der meldende Plattformbetreiber 30 Tage nach der zweiten Mahnung seiner Meldepflicht nicht nachgekommen, ist seine Registrierung bis spätestens 90 Tage nach der zweiten Mahnung zu widerrufen. Der Widerruf kann automatisiert erstellt und an die von ihm bekannt gegebene EMailadresse übermittelt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40246130","since":"2023-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40273341","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
 
-**Antrag auf Löschung aus dem zentralen Register**
-§ 11. Das Finanzamt Österreich hat die Löschung von in Österreich registrierten meldenden Plattformbetreibern aus dem zentralen Register (§ 6 Z 16) zu beantragen, wenn einer der folgenden Umstände vorliegt:
+**Löschung aus dem zentralen Register**
+§ 11. Das Finanzamt Österreich hat die Löschung von in Österreich registrierten meldenden Plattformbetreibern aus dem zentralen Register (§ 6 Z 16) vorzunehmen, wenn einer der folgenden Umstände vorliegt:
 - 1. der registrierte Plattformbetreiber hat mitgeteilt, dass er seine Tätigkeit als Plattformbetreiber nicht länger ausübt,
 - 2. es besteht Grund zur Annahme, dass der registrierte Plattformbetreiber seine Tätigkeit als Plattformbetreiber nicht länger ausübt,
 - 3. der registrierte Plattformbetreiber erfüllt die Voraussetzungen des § 4 Abs. 4 Z 2 nicht,
@@ -160,7 +160,7 @@ Der Ausdruck „relevante Tätigkeit“ umfasst nicht die Tätigkeit eines Anbie
 § 12. Wurde die Registrierung eines meldenden Plattformbetreibers widerrufen, ist eine erneute Registrierung nur unter der Bedingung zulässig, dass er in Bezug auf seine Verpflichtung, den Meldepflichten innerhalb der Union – einschließlich jeglicher noch ausstehender, nicht erfüllter Meldepflichten – nachzukommen, eine angemessene Sicherheitsleistung bietet. § 222 BAO ist sinngemäß anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40246132","since":"2023-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40273342","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **4. Abschnitt**
 **Meldepflichten**
@@ -187,7 +187,7 @@ Der Ausdruck „relevante Tätigkeit“ umfasst nicht die Tätigkeit eines Anbie
   - d) Firmenbuchnummer oder deren Äquivalent,
   - e) sofern vorhanden, die Mehrwertsteueridentifikationsnummer und
   - f) das Bestehen einer Betriebsstätte in einem oder mehreren teilnehmenden Staaten, über die relevante Tätigkeiten ausgeübt werden, einschließlich die Angabe des jeweiligen teilnehmenden Staates, sofern diese Information vorhanden ist.
-(2) Sofern für die Identifizierung des meldepflichtigen Anbieters ein staatlicher Identifizierungsdienst gemäß § 6 Z 10 in Anspruch genommen wurde, gelten die Meldepflichten nach Abs. 1 Z 5 lit. b bis e sowie Z 6 lit. b bis f durch die Angabe der Identifizierungsnummer als erfüllt.
+(2) Sofern für die Identifizierung des meldepflichtigen Anbieters ein Identifizierungsdienst gemäß § 6 Z 10 in Anspruch genommen wurde, gelten die Meldepflichten nach Abs. 1 Z 5 lit. b bis e sowie Z 6 lit. b bis f durch die Angabe der Kennung des Identifizierungsdienstes und des Mitgliedstaates/der Mitgliedstaaten der Ausstellung als erfüllt.
 (3) Zusätzlich zu den Informationen, die gemäß Abs. 1 zu melden sind, hat jeder meldende Plattformbetreiber für jeden meldepflichtigen Anbieter, der eine relevante Tätigkeit gemäß § 3 Abs. 1 Z 1 ausgeübt hat, folgende Informationen zu melden:
 - 1. die Anschrift für jede inserierte Immobilieneinheit und – sofern vorhanden – die jeweilige Grundbuchnummer oder eine gleichwertige Angabe nach dem nationalen Recht des Staates, in dem sie gelegen ist;
 - 2. die in jedem Quartal des Meldezeitraums insgesamt gezahlte oder gutgeschriebene Vergütung und die Zahl der relevanten Tätigkeiten, die in Bezug auf jede inserierte Immobilieneinheit erbracht wurden und
@@ -232,12 +232,12 @@ Der Ausdruck „relevante Tätigkeit“ umfasst nicht die Tätigkeit eines Anbie
 (2) Um festzustellen, ob ein Anbieter als freigestellter Anbieter gemäß § 5 Abs. 4 Z 3 und 4 einzustufen ist, kann sich ein meldender Plattformbetreiber auf seine verfügbaren Aufzeichnungen stützen. Ungeachtet dessen sind die Informationen gemäß § 13 Abs. 3 zu erheben.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40246137","since":"2023-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40273343","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Erhebung von Informationen**
 § 18. (1) Der Plattformbetreiber ist verpflichtet, alle anbieterbezogenen Informationen, die gemäß § 13 zu melden sind, zu erheben.
 (2) Abweichend von § 14 ist der meldende Plattformbetreiber nicht verpflichtet
-- 1. bei natürlichen Personen den Vor- und Nachnamen gemäß § 13 Abs. 1 Z 5 lit. a und bei Rechtsträgern den eingetragenen Namen gemäß § 13 Abs. 1 Z 6 lit. a zu erheben, wenn dem meldenden Plattformbetreiber eine direkte Bestätigung der Identität und der Ansässigkeit des Anbieters durch einen bereitgestellten staatlichen Identifizierungsdienst gemäß § 6 Z 10 vorliegt;
+- 1. die Informationselemente, die nach § 13 Abs. 1 zu erheben sind, zu melden, sofern er diese einer zuständigen Behörde meldet, die einen Identifizierungsdienst nutzt und sich zur Feststellung der Identität und jeglicher steuerlichen Ansässigkeit des Anbieters auf eine entsprechende direkte Bestätigung durch diesen stützt.
 - 2. die Steueridentifikationsnummer gemäß § 13 Abs. 1 Z 5 lit. c und Z 6 lit. c zu erheben, wenn der Ansässigkeitsstaat keine Steueridentifikationsnummer ausstellt oder keine Erhebung der Steueridentifikationsnummer, die dem Anbieter ausgestellt wurde, verlangt;
 - 3. die Firmenbuchnummer gemäß § 13 Abs. 1 Z 6 lit. d zu erheben, wenn der Ansässigkeitsstaat des Anbieters keine Firmenbuchnummer ausstellt.
 (3) Handelt es sich um einen freigestellten Anbieter gemäß § 5 Abs. 4 Z 3, hat der meldende Plattformbetreiber zusätzlich zu den in § 13 genannten Informationen Belege, Daten und Informationen darüber zu erheben, dass die inserierte Immobilieneinheit im Eigentum derselben Person steht.
@@ -365,7 +365,8 @@ Der Ausdruck „relevante Tätigkeit“ umfasst nicht die Tätigkeit eines Anbie
 § 34. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40246154","since":"2023-01-01"} -->
+<!-- {"label":"§ 35","id":"NOR40273344","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Inkrafttreten**
-§ 35. Dieses Bundesgesetz tritt mit 1. Jänner 2023 in Kraft.
+§ 35. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2023 in Kraft.
+(2) §§ 6, 11 und 13, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2025, sind erstmals ab dem 1. Jänner 2026 anzuwenden.
