@@ -13,19 +13,19 @@ language_status: "official"
 # Normverbrauchsabgabegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40230673","since":"2021-07-01","amended_by":"BGBl. I Nr. 18/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40273760","since":"2025-12-24","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Steuerbare Vorgänge**
 § 1. Der Normverbrauchsabgabe unterliegen die folgenden Vorgänge:
 - 1. Die Lieferung von bisher im Inland nicht zum Verkehr zugelassenen Kraftfahrzeugen, die ein Unternehmer (§ 2 UStG 1994) im Inland gegen Entgelt im Rahmen seines Unternehmens ausführt, ausgenommen die Lieferung an einen anderen Unternehmer zur gewerblichen Weiterveräußerung.
-- 2. Der innergemeinschaftliche Erwerb (Art. 1 UStG 1994) von Kraftfahrzeugen, ausgenommen der Erwerb durch befugte Fahrzeughändler zur Weiterlieferung.
+- 2. Der innergemeinschaftliche Erwerb (Art. 1 UStG 1994) von Kraftfahrzeugen, ausgenommen der Erwerb durch Unternehmer zur gewerblichen Weiterveräußerung.
   - 3. a) Die erstmalige Zulassung von Kraftfahrzeugen zum Verkehr im Inland, sofern die Steuerpflicht nicht bereits nach Z 1 oder Z 2 eingetreten ist oder nach Eintreten der Steuerpflicht eine Vergütung nach § 12 oder § 12a erfolgt ist.
   - b) Als erstmalige Zulassung gilt auch die Zulassung eines Fahrzeuges, das bereits im Inland zugelassen war, aber nicht der Normverbrauchsabgabe unterlag oder befreit war, sowie die Verwendung eines Fahrzeuges im Inland, wenn es nach dem Kraftfahrgesetz zuzulassen wäre, ausgenommen es wird ein Nachweis der Entrichtung der Normverbrauchsabgabe in jener Höhe erbracht, die im Zeitpunkt der erstmaligen Verwendung im Inland zu entrichten gewesen wäre.
 - 4. Die Lieferung, der Eigenverbrauch durch Entnahme (§ 3 Abs. 2 UStG 1994) und die Änderung der begünstigten Nutzung von nach § 3 Abs. 1 Z 2 und Abs. 3 befreiten Kraftfahrzeugen, weiters der Wegfall der Voraussetzungen für die Steuerbefreiung nach § 3 Abs. 4.
 Inland ist das Bundesgebiet, ausgenommen das Gebiet der Gemeinden Mittelberg und Jungholz.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40269622","since":"2025-07-01","amended_by":"BGBl. I Nr. 26/2025"} -->
+<!-- {"label":"§ 2","id":"NOR40273765","since":"2025-12-24","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Kraftfahrzeuge**
 § 2. (1) Als Kraftfahrzeuge gelten:
@@ -36,11 +36,11 @@ Inland ist das Bundesgebiet, ausgenommen das Gebiet der Gemeinden Mittelberg und
   - a) bei geschlossenem Aufbau (sog. Kastenwägen), wenn sich hinter der zweiten Sitzreihe eine klimadichte Trennwand befindet, in dem dahinter befindlichen Laderaum ein Würfel mit einer Seitenlänge von mindestens einem Meter Platz findet und die Seitenfenster im Laderaum verblecht sind oder
   - b) bei offenem Aufbau (sog. Pritschenwägen), wenn ein geschlossener Bereich für Passagiere und eine Ladefläche von der Art eines Lastkraftwagens (mit seitlich klappbaren Bordwänden, ohne Radkästen, auch abnehmbar oder kippbar) oder bei ausschließlich nach hinten klappbarer Bordwand eine Ladefläche, bei der die innere Länge auf dem Boden des für die Beförderung von Waren bestimmten Bereichs länger ist als 50% der Länge des Radstands und eine einfache Ausstattung, vorhanden sind,
 nicht als Kraftfahrzeuge, die ihrer Beschaffenheit nach hauptsächlich zur Personenbeförderung bestimmt sind.
-Ausgenommen sind jeweils historische Fahrzeuge gemäß § 2 Abs. 1 Z 43 Kraftfahrgesetz 1967.
+Ausgenommen sind jeweils Fahrzeuge, die als historische Fahrzeuge gemäß § 2 Abs. 1 Z 43 Kraftfahrgesetz 1967 genehmigt sind.
 (2) Die Einteilung der Kraftfahrzeuge in Klassen richtet sich nach § 3 Kraftfahrgesetz 1967, BGBl. Nr. 267/1967, in der jeweils geltenden Fassung. Für die Einordnung eines Kraftfahrzeuges in diese Klassen ist der Typenschein, der Einzelgenehmigungsbescheid oder die EG- bzw. EUÜbereinstimmungsbescheinigung, jeweils gemäß Abschnitt III des Kraftfahrgesetzes 1967, maßgeblich. Wurde für ein Kraftfahrzeug keine oder eine falsche Einordnung in einem entsprechenden Fahrzeugdokument vorgenommen, sind für die Einordnung die kraftfahrrechtlichen Vorschriften (§ 3 Kraftfahrgesetz 1967) sinngemäß anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40246201","since":"2022-09-01","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40273766","since":"2025-12-24","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Steuerbefreiungen**
 § 3. (1) Von der Normverbrauchsabgabe sind befreit
@@ -52,8 +52,8 @@ Ausgenommen sind jeweils historische Fahrzeuge gemäß § 2 Abs. 1 Z 43 Kraftfah
   - a) In jenen Fällen, in denen der Steuerschuldner ein Unternehmer ist, muss die Bescheinigung dem Unternehmer innerhalb von zwei Wochen ab Lieferung vorgelegt werden. Wird die Bescheinigung nicht innerhalb dieser Frist vorgelegt, geht die Steuerschuld auf den Empfänger der Leistung über. In diesem Fall hat der Unternehmer die Sperre des Kraftfahrzeuges in der Genehmigungsdatenbank nach § 30a Kraftfahrgesetz 1967 zu veranlassen und das zuständige Finanzamt über den Übergang der Steuerschuld in Kenntnis zu setzen. Das Finanzamt hat bei unberechtigter Inanspruchnahme der Befreiung den Steuerschuldner aufzufordern, eine Anmeldung über die zu entrichtende Normverbrauchsabgabe einzureichen. Wird das zuständige Finanzamt über den Übergang der Steuerschuld nicht in Kenntnis gesetzt, bleibt neben dem Empfänger der Leistung der Unternehmer Abgabenschuldner (Gesamtschuldner gemäß § 6 Abs. 1 BAO).
   - b) In allen übrigen Fällen muss die Bescheinigung innerhalb von zwei Wochen ab Zulassung dem zuständigen Finanzamt vorgelegt werden. Nachdem die Bescheinigung vorgelegt wurde, hat das Finanzamt die Sperre des Kraftfahrzeuges in der Genehmigungsdatenbank nach § 30a Kraftfahrgesetz 1967 zu veranlassen. Wird die Bescheinigung nicht vorgelegt, hat das Finanzamt der Person, die die Befreiung unberechtigt in Anspruch genommen hat, die Normverbrauchsabgabe vorzuschreiben. Die Steuerschuld entsteht mit Ablauf der Frist.
 Die Befreiung steht auch dann zu, wenn das Kraftfahrzeug nicht an den Menschen mit Behinderung, sondern zu Zwecken der Finanzierung an einen anderen Unternehmer geliefert wird. Der Bundesminister für Finanzen wird ermächtigt, das Verfahren zur Gewährung der Befreiung durch Verordnung näher zu regeln oder ein abweichendes Verfahren vorzusehen, wenn dadurch der Verwaltungsaufwand für Menschen mit Behinderung verringert wird.
-- 3. Vorgänge in Bezug auf Kraftfahrzeuge, die als Einsatzfahrzeuge zur Verwendung durch eine Gebietskörperschaft im Bereich des öffentlichen Sicherheitsdienstes oder der Justizwache sowie durch das Bundesheer zur Erfüllung seiner Aufgaben bestimmt sind.
-(3) Folgende Vorgänge in Bezug auf Kraftfahrzeuge sind von der Normverbrauchsabgabe im Wege der Vergütung (§ 12) befreit, wenn die vorwiegende Verwendung (mehr als 80%) für den begünstigten Zweck nachgewiesen wird:
+- 3. Vorgänge in Bezug auf Kraftfahrzeuge, die jeweils als Einsatzfahrzeuge zur Verwendung durch eine Gebietskörperschaft im Bereich des öffentlichen Sicherheitsdienstes, des Amtes für Betrugsbekämpfung oder der Justizwache sowie durch das Bundesheer zur Erfüllung seiner Aufgaben bestimmt sind.
+(3) Vorgänge in Bezug auf folgende Kraftfahrzeuge sind von der Normverbrauchsabgabe im Wege der Vergütung (§ 12) befreit, wenn die vorwiegende Verwendung (mehr als 80%) für den begünstigten Zweck nachgewiesen wird:
 - 1. Begleitfahrzeuge für Sondertransporte
 - 2. Fahrschulkraftfahrzeuge
 - 3. Miet-, Taxi- und Gästewagen
@@ -110,7 +110,7 @@ Auf Fahrzeuge, für die ein unwiderruflicher schriftlicher Kaufvertrag vor dem 1
 (9) Wird für ein Fahrzeug nach der Lieferung durch den Fahrzeughändler oder der erstmaligen Zulassung beim unmittelbar folgenden umsatzsteuerpflichtigen Rechtsgeschäft über das Kraftfahrzeug die Normverbrauchsabgabe für die Berechnung des Entgelts einbezogen, dann ist dem Erwerber des Fahrzeuges ein Betrag von 16,67% der Normverbrauchsabgabe zu vergüten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40119032","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
+<!-- {"label":"§ 7","id":"NOR40273769","since":"2025-12-24","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Entstehen der Steuerschuld**
 § 7. (1) Die Steuerschuld entsteht
@@ -119,7 +119,7 @@ Auf Fahrzeuge, für die ein unwiderruflicher schriftlicher Kaufvertrag vor dem 1
 - 2. im Falle der Zulassung nach § 1 Z 3 mit dem Tag der Zulassung oder bei der Verwendung eines Fahrzeuges im Inland, wenn es nach dem Kraftfahrgesetz zuzulassen wäre, mit dem Zeitpunkt der Einbringung in das Inland.
 (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 52/2009)
 (2) Abweichend von Abs. 1 Z 1 haben Unternehmer, die ihre Umsatzsteuer auf Grund der Bestimmungen des Umsatzsteuergesetzes 1994 nach den vereinnahmten Entgelten berechnen (Istbesteuerung), diese Besteuerungsart für Lieferungen auch auf die Normverbrauchsabgabe anzuwenden. § 17 UStG 1994 ist anzuwenden.
-(3) Im Fall der Änderung der Bemessungsgrundlage einer Lieferung oder des Durchschnittsverbrauchs entsteht die Steuerschuld mit Ablauf des Kalendermonats, in dem die Änderung eingetreten ist.
+(3) Im Fall der Änderung der Bemessungsgrundlage einer Lieferung oder des CO2Emissionswerts entsteht die Steuerschuld mit Ablauf des Kalendermonats, in dem die Änderung eingetreten ist.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40161298","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
@@ -158,15 +158,15 @@ Abweichend von Z 1 und 2 ist in jenen Fällen, in denen ein Fahrzeug im Inland o
 (4) Die Anmeldung gilt als Abgabenerklärung. Der Abgabenschuldner hat die Abgabe spätestens am Fälligkeitstag zu entrichten. Ein gemäß § 201 BAO festgesetzter Abgabenbetrag hat den in den Abs. 2 oder 3 genannten Fälligkeitstag.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40230677","since":"2021-07-01","amended_by":"BGBl. I Nr. 18/2021"} -->
+<!-- {"label":"§ 12","id":"NOR40273774","since":"2025-12-24","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Vergütung**
-§ 12. (1) Eine von einem Unternehmer zu entrichtende Abgabe ist dem Empfänger der Leistung auf Antrag zu vergüten, wenn
-- 1. feststeht, daß eine Zulassung zum Verkehr im Inland aus rechtlichen oder tatsächlichen Gründen nicht oder nicht mehr in Betracht kommt oder
-- 2. innerhalb von fünf Jahren ab der Lieferung tatsächlich keine Zulassung erfolgt ist oder
-- 3. eine Steuerbefreiung gemäß § 3 Abs. 3 vorliegt.
-(2) Voraussetzung für die Befreiung ist die Bekanntgabe der Fahrgestellnummer (der Fahrzeugidentifizierungsnummer) und die Sperre des Fahrzeuges in der Genehmigungsdatenbank nach § 30a KFG 1967.
-(3) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes in jenen Fällen, in denen der Antragsteller ein Unternehmer im Sinne des § 2 UStG 1994 ist, bei dem für die Erhebung der Umsatzsteuer des Antragstellers zuständigen Finanzamt gestellt werden, in allen anderen Fällen beim Finanzamt Österreich.
+§ 12. (1) Die Abgabe für einen unmittelbar vorangegangen Vorgang im Sinne des § 1 ist dem Empfänger der Leistung auf Antrag zu vergüten, wenn
+- 1. feststeht, dass eine Zulassung zum Verkehr im Inland aus rechtlichen oder tatsächlichen Gründen nicht oder nicht mehr in Betracht kommt oder
+- 2. nach der Lieferung oder dem innergemeinschaftlichen Erwerb tatsächlich keine Zulassung zum Verkehr im Inland erfolgt ist.
+(2) Die Abgabe für einen unmittelbar vorangegangen Vorgang im Sinne des § 1 ist dem Verwender des Fahrzeuges auf Antrag zu vergüten, wenn eine Steuerbefreiung gemäß § 3 Abs. 3 vorliegt.
+(3) Voraussetzung für die Befreiung ist die Bekanntgabe der Fahrgestellnummer (der Fahrzeugidentifizierungsnummer) und die Sperre des Fahrzeuges in der Genehmigungsdatenbank nach § 30a KFG 1967.
+(4) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes in jenen Fällen, in denen der Antragsteller ein Unternehmer im Sinne des § 2 UStG 1994 ist, bei dem für die Erhebung der Umsatzsteuer des Antragstellers zuständigen Finanzamt gestellt werden, in allen anderen Fällen beim Finanzamt Österreich.
 
 ## § 12a
 <!-- {"label":"§ 12a","id":"NOR40224252","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
@@ -195,7 +195,7 @@ Ist der Vorgang gemäß § 3 Abs. 4 Z 3 befreit, darf eine Zulassung nur dann vo
 § 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40269624","since":"2025-07-01","amended_by":"BGBl. I Nr. 26/2025"} -->
+<!-- {"label":"§ 15","id":"NOR40273782","since":"2025-12-24","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Inkrafttreten, Übergangsregelungen**
 § 15. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Dezember 1991 anzuwenden.
@@ -226,6 +226,7 @@ Ist der Vorgang gemäß § 3 Abs. 4 Z 3 befreit, darf eine Zulassung nur dann vo
 (26) § 2 Abs. 1 Z 2, § 3 Abs. 1 Z 2, § 3 Abs. 2 Z 2 lit. a, § 3 Abs. 3 Z 8 und § 13 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, treten mit 1. September 2022 in Kraft.
 (27) § 2 Abs. 1 Z 3 und 4 sowie § 6 Abs. 6, 7 und 8, jeweils in der Fassung des Bundesgesetztes BGBl. I Nr. 26/2025, treten mit 1. Juli 2025 in Kraft. § 6 Abs. 3 und 5 tritt mit Ablauf des 30. Juni 2025 außer Kraft. Auf Kraftfahrzeuge, für die ein unwiderruflicher schriftlicher Kaufvertrag vor dem 1. Juli 2025 abgeschlossen wurde und deren Lieferung gemäß § 1 Z 1 oder deren innergemeinschaftlicher Erwerb gemäß § 1 Z 2 vor dem 31. Dezember 2025 erfolgt, kann die bis zum 30. Juni 2025 geltende Rechtslage angewendet werden.
 Der Bundesminister für Finanzen hat im Jahr 2026 die Ausnahme bestimmter Kraftfahrzeuge gemäß § 2 Abs. 1 Z 4 vom Fahrzeugbegriff zu evaluieren. Auf Grundlage des Ergebnisses der Evaluierung hat die Bundesregierung zur Sicherstellung der Zielsetzung gegebenenfalls einen Vorschlag zur Anpassung der gesetzlichen Bestimmung dem Nationalrat vorzulegen.
+(28) § 1 Z 2, § 2 Abs. 1, § 3 Abs. 2 Z 3, § 3 Abs. 3, § 7 Abs. 3 und § 12, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2025, treten mit dem der Kundmachung folgenden Tag in Kraft. § 1 Z 4, § 4 Z 1, § 5 Abs. 1 und 2, § 7 Abs. 1 Z 1, § 9 Abs. 1 und 2, § 10 und § 11 Abs. 5, 6 und 7, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2025, treten mit 1. Jänner 2026 in Kraft. Ein Antrag auf Zuerkennung der Selbstberechnungsbefugnis (§ 11 Abs. 5) kann frühestens ab 1. Juli 2026 gestellt werden. § 1 Z 3, § 12a, § 12b, § 13 Abs. 1 und § 13 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2025, treten mit 1. Juli 2026 in Kraft.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40218525","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
@@ -255,3 +256,33 @@ Das Normverbrauchsabgabegesetz, zuletzt geändert durch BGBl. Nr. 681/1994, wird
 - 4. Z 1 bis 3 sind auf Vorgänge nach dem Inkrafttreten des Vertrages über den Beitritt Österreichs zur Europäischen Union *) anzuwenden.
 _______________________________
 *) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40273783","since":"2025-12-24","amended_by":"BGBl. I Nr. 98/2025"} -->
+
+**Anlage 1**
+| Anzahl der Monate im Leasingvertrag | Prozentsatz | Anzahl der Monate im Leasingvertrag | Prozentsatz |
+| 1 | 2 % | 25 | 34 % |
+| 2 | 4 % | 26 | 35 % |
+| 3 | 6 % | 27 | 36 % |
+| 4 | 8 % | 28 | 37 % |
+| 5 | 10 % | 29 | 38 % |
+| 6 | 12 % | 30 | 39 % |
+| 7 | 13,50 % | 31 | 40 % |
+| 8 | 15 % | 32 | 41 % |
+| 9 | 16,50 % | 33 | 42 % |
+| 10 | 18 % | 34 | 43 % |
+| 11 | 19,50 % | 35 | 44 % |
+| 12 | 21 % | 36 | 45 % |
+| 13 | 22 % | 37 | 45,75 % |
+| 14 | 23 % | 38 | 46,50 % |
+| 15 | 24 % | 39 | 47,25 % |
+| 16 | 25 % | 40 | 48,00 % |
+| 17 | 26 % | 41 | 48,75 % |
+| 18 | 27 % | 42 | 49,50 % |
+| 19 | 28 % | 43 | 50,25 % |
+| 20 | 29 % | 44 | 51 % |
+| 21 | 30 % | 45 | 51,75 % |
+| 22 | 31 % | 46 | 52,50 % |
+| 23 | 32 % | 47 | 53,25 % |
+| 24 | 33 % | 48 | 54 % |
