@@ -43,30 +43,33 @@ language_status: "official"
 (4) Die Nachschätzung wirkt vom Beginn jenes Kalenderjahres, das dem Kalenderjahr nachfolgt, in welchem erstmalig die Voraussetzungen für eine Nachschätzung im Sinne des Abs. 1 gegeben sind. Spätestens wirkt die Nachschätzung vom Beginn jenes Kalenderjahres, das dem Kalenderjahr nachfolgt, in welchem das zuständige Finanzamt von der Änderung der Ertragsfähigkeit Kenntnis erlangt hat.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40271130","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 4","id":"NOR40273413","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 § 4. (1) Der Bundesminister für Finanzen hat zu seiner Unterstützung und Beratung bei der Bodenschätzung einen Bundesschätzungsbeirat zu bilden.
 Dem Bundesschätzungsbeirat gehören an:
-- 1. ein vom Bundesminister für Finanzen beauftragter rechtskundiger Bundesbeamter als Vorsitzender sowie ein Beamter des höheren Bodenschätzungsdienstes für die technischen Belange des Bundesschätzungsbeirates;
+- 1. ein vom Bundesminister für Finanzen beauftragter rechtlich ausgebildeter Bundesbediensteter als Vorsitzender sowie ein Beamter des höheren Bodenschätzungsdienstes für die technischen Belange des Bundesschätzungsbeirates;
 - 2. zehn unter Bedachtnahme auf den Vorschlag der Präsidentenkonferenz der Landwirtschaftskammern Österreichs berufene Mitglieder, die über eingehende Sachkenntnis auf dem Gebiet der Landwirtschaft oder der Bodenkunde verfügen;
 - 3. jeweils ein berufenes Mitglied, unter Bedachtnahme auf den Vorschlag der Österreichischen Universitätenkonferenz, welches an einer anerkannten Universität oder höheren Bundeslehr- und Versuchsanstalt eine Lehrbefugnis auf dem Gebiet,
   - – der Bodenforschung;
   - – der Klimatologie
-ausübet oder als wissenschaftlicher Mitarbeiter tätig ist.
-Der Vorsitzende kann außerdem zu Beratungen weitere Experten beiziehen, soweit dies für die Beratungen zweckmäßig erscheint. Die Beiziehung ist jedenfalls vorzunehmen, solange dem Bewertungsbeirat eine in Z 3 letzter Satz genannte Person nicht angehört.
+ausübt oder als wissenschaftlicher Mitarbeiter tätig ist.
+Der Vorsitzende kann außerdem zu Beratungen weitere Experten beiziehen, soweit dies für die Beratungen zweckmäßig erscheint. Die Beiziehung ist jedenfalls vorzunehmen, solange dem Bewertungsbeirat eine in Z 3 letzter Satz genannte Person nicht angehört. (Anm. 1)
 (2) Das Bundesministerium für Finanzen hat zur Unterstützung und Beratung bei der Bodenschätzung für den Bereich jedes Bundeslandes einen Landesschätzungsbeirat zu bilden. Diesem gehören an:
-- 1. ein vom Bundesminister für Finanzen allgemein oder im einzelnen Fall beauftragter rechtskundiger Bundesbediensteter als Vorsitzender des jeweiligen Landesschätzungsbeirates,
+- 1. ein vom Bundesminister für Finanzen allgemein oder im einzelnen Fall beauftragter rechtskundiger Bundesbediensteter als Vorsitzender des jeweiligen Landesschätzungsbeirates, (Anm. 2)
 - 2. der technische Leiter der Bodenschätzung für das jeweilige Bundesland,
 - 3. drei unter Bedachtnahme auf den Vorschlag der zuständigen Landeslandwirtschaftskammer berufene Mitglieder, die die im Abs. 1 Z 3 vorgesehenen Voraussetzungen erfüllen. Eine gleichzeitige Mitgliedschaft im Bundesschätzungsbeirat und in Landesschätzungsbeiräten ist möglich.
 (3) Das Finanzamt Österreich hat im Einvernehmen mit dem Bundesministerium für Finanzen zur Durchführung der Bodenschätzung für bestimmte abgegrenzte örtliche Bereiche Schätzungsausschüsse nach Erfordernis zu bilden.
 Diesen gehören an:
-- 1. der Vorstand oder die Vorständin des zuständigen Finanzamtes (§ 1 Abs. 4) oder von ihm beauftragte rechtskundige Bedienstete des Finanzamtes als Leiter bzw. Leiterin des Schätzungsausschusses,
+- 1. der Vorstand oder die Vorständin des zuständigen Finanzamtes (§ 1 Abs. 4) oder von ihm beauftragte rechtlich ausgebildeter Bundesbediensteter des Finanzamtes Österreich als Leiter bzw. Leiterin des Schätzungsausschusses,
 - 2. ein Bediensteter des Bodenschätzungsdienstes als Stellvertreter des Leiters des Schätzungsausschusses für die technische Durchführung der Bodenschätzung,
 - 3. zwei unter Bedachtnahme auf den Vorschlag der zuständigen Landeslandwirtschaftskammer berufene Mitglieder, die die im Abs. 1 Z 3 vorgesehenen Voraussetzungen erfüllen; soweit von der Landeslandwirtschaftskammer keine Personen namhaft gemacht werden, ist von der Beiziehung solcher Mitglieder abzusehen,
 - 4. ein Bediensteter der Vermessungsbehörde für die vermessungstechnischen Belange; es sei denn, dass vermessungstechnische Arbeiten für den Schätzungsausschuss nicht erforderlich sind.
 (4) Die in den Abs. 1 bis 3 jeweils unter Z 3 berufenen Mitglieder üben ihre Funktionen ehrenamtlich aus.
-(5) Der Vorsitzende des Bundesschätzungsbeirates sowie die Vorsitzenden der Landesschätzungsbeiräte leiten die Verhandlungen jener Beiräte, für die sie bestellt wurden. Abstimmungen finden nicht statt. Ein Beirat ist funktionsfähig, wenn die in Abs. 1 und 2 jeweils unter Z 1 und 2 angeführten Mitglieder vollzählig, die in den gleichen Absätzen unter Z 3 angeführten Mitglieder zumindest zur Hälfte bei ordnungsgemäßer Ladung aller Mitglieder anwesend sind. Die Ladung ist ordnungsgemäß, wenn sie mindestens zwei Wochen vor dem Beratungstermin abgesendet wurde.
-(6) Der Bundesminister für Finanzen hat entsprechend den im Abs. 5 dargelegten Grundsätzen im Verordnungswege eine Geschäftsordnung für Bundesschätzungsbeirat, Landesschätzungsbeiräte und Schätzungsausschüsse zu erlassen und hiebei die Höhe der Entschädigung für den Aufwand, der dem in den Abs. 1 bis 3 jeweils unter Z 3 umschriebenen Personenkreis in Ausübung der Funktion notwendigerweise erwächst, festzusetzen.
+(5) Der Vorsitzende des Bundesschätzungsbeirates sowie die Vorsitzenden der Landesschätzungsbeiräte leiten die Verhandlungen jener Beiräte, für die sie bestellt wurden. Abstimmungen finden nicht statt. Ein Beirat ist funktionsfähig, wenn die in Abs. 1 Z 1 und in Abs. 2 Z 1 und 2 angeführten Mitglieder vollzählig, die in Abs. 1 Z 2 und in Abs. 2 Z 3 angeführten Mitglieder zumindest zur Hälfte bei ordnungsgemäßer Ladung aller Mitglieder anwesend sind. Die Ladung ist ordnungsgemäß, wenn sie mindestens zwei Wochen vor dem Beratungstermin abgesendet wurde.
+(6) Der Bundesminister für Finanzen hat entsprechend den im Abs. 5 dargelegten Grundsätzen im Verordnungswege eine Geschäftsordnung für Bundesschätzungsbeirat, Landesschätzungsbeiräte und Schätzungsausschüsse zu erlassen. Er kann hierbei auch für die in Abs. 1 Z 1, Abs. 2 Z 1 und 2 sowie Abs. 3 Z 1 und 2 genannten Personen die Möglichkeit vorsehen einen Vertreter zu bestellen. Die Verordnung kann auch Aufwandsentschädigung für Mitglieder der jeweiligen Ausschüsse festlegen, die nicht im Dienststand der Bundesfinanzverwaltung stehen. Die Aufwandsentschädigungen gebühren für Aufwände, die den Mitgliedern in Ausübung ihrer Funktion notwendigerweise erwachsen.
+(_________
+Anm. 1: Art. 11 Z 1 des Abgabenänderungsgesetzes 2025, BGBl. I Nr. 97/2025 lautet: „In § 4 Abs. 1 wird […] das Wort „Bewertungsbeitrat“ durch das Wort „Bundesschätzungsbeirat“ ersetzt.“. Diese Anweisung konnte nicht durchgeführt werden.
+Anm. 2: Art. 11 Z 3 des Abgabenänderungsgesetzes 2025, BGBl. I Nr. 97/2025 lautet: „In § 4 Abs. 2 Z 1 tritt an die Stelle der Wortfolge „rechtskundiger Bundesbeamter“ die Wortfolge „rechtlich ausgebildeter Bundesbediensteter“.“. Diese Anweisung konnte nicht durchgeführt werden.)
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40224275","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
@@ -169,15 +172,15 @@ getroffen und in den Schätzungsbüchern und den Schätzungskarten (§ 1 Abs. 3)
 (2) Die Bodenklimazahl gibt das Verhältnis der natürlichen Ertragsfähigkeit der in Betracht gezogenen Flächen zu der ertragsfähigsten Bodenfläche des Bundesgebietes mit der Wertzahl 100 an.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40217527","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 16a","id":"NOR40273414","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
 
-§ 16a. (1) Das Finanzamt Österreich ist berechtigt, außerhalb eines Abgabenverfahrens Auszüge und Abschriften (Kopien) der Schätzungsbücher und Musterstücksbeschreibungen sowie auszugsweise Abschriften (Kopien) der Schätzungskarten und die zugrunde gelegten Daten hinsichtlich der natürlichen Ertragsbedingungen (§ 1 Abs. 2 Z 2), auch in automationsunterstützter Form, abzugeben, soweit eine Abgabe nicht nach Abs. 2 beantragt werden kann. Hinsichtlich der Abgabe von Auszügen und Abschriften (Kopien) sowie von Daten ist § 1 Abs. 2 des Auskunftspflichtgesetzes anzuwenden.
+§ 16a. (1) Das Finanzamt Österreich ist berechtigt, außerhalb eines Abgabenverfahrens Auszüge und Abschriften (Kopien) der Schätzungsbücher und Musterstücksbeschreibungen sowie auszugsweise Abschriften (Kopien) der Schätzungskarten und die zugrunde gelegten Daten hinsichtlich der natürlichen Ertragsbedingungen (§ 1 Abs. 2 Z 2), auch in automationsunterstützter Form, abzugeben, soweit eine Abgabe nicht nach Abs. 2 beantragt werden kann. Die Abgabe von Auszügen und Abschriften (Kopien) sowie von Daten hat nicht zu erfolgen, wenn bzw. soweit sie die sonstige Tätigkeit des Organs wesentlich beeinträchtigen würde. Die Abgabe hat nicht zu erfolgen, wenn sie missbräuchlich oder mutwillig begehrt wird
 (2) Die Vermessungsbehörden haben auf Antrag Auszüge und Abschriften (Kopien) von Daten gemäß § 15 Abs. 1 bis 3 auch in Verbindung mit Bestandteilen des Grenz- oder Grundsteuerkatasters nach den Vorschriften des Vermessungsgesetzes abzugeben. Sie haben weiters Abgabenbehörden des Bundes die erforderliche Unterstützung bei der Vollziehung der in Abs. 1 geregelten Tätigkeiten zu gewähren.
 (3) Die Abgabe von Auszügen, Abschriften (Kopien) und Daten gemäß Abs. 1 und 2 und des Zugriffs darauf sowie die Gestattung der Weiterverwendung hat gegen angemessene Vergütung zu erfolgen. Die Festlegung der Vergütung und die Regelung der Bedingungen für eine Weiterverwendung obliegt dem Bundesministerium für Finanzen im Einvernehmen mit dem Bundesministerium für Wirtschaft, Familie und Jugend. Soweit die Daten ausschließlich aus dem Bereich der Abgabenbehörden des Bundes stammen, ist das Einvernehmen nicht erforderlich.
 (4) Unbeglaubigte amtliche Abschriften und Auszüge gemäß Abs. 1 und 2 sind von den Stempelgebühren befreit.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40271131","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 17","id":"NOR40273415","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 § 17. (1) Die Vorschriften des Bodenschätzungsgesetzes vom 16. Oktober 1934, Deutsches RGBl. I S. 1050, sowie die hiezu ergangenen Durchführungsvorschriften, insbesondere die Durchführungsbestimmungen zum Bodenschätzungsgesetz vom 12. Februar 1935, Deutsches RGBl. I S. 198, samt Berichtigung hiezu vom 22. Februar 1935, Deutsches RGBl. I S. 276, und die Verordnung über die Offenlegung der Ergebnisse der Bodenschätzung vom 31. Jänner 1936, Deutsches RGBl. I S. 120, werden unbeschadet der Bestimmungen der Absätze 2 bis 4 aufgehoben.
 (2) Die Bestimmungen der §§ 13 bis 16 dieses Bundesgesetzes finden auch für die nach den im Abs. 1 angeführten Rechtsvorschriften ermittelten Bodenschätzungsergebnisse Anwendung.
@@ -197,6 +200,7 @@ getroffen und in den Schätzungsbüchern und den Schätzungskarten (§ 1 Abs. 3)
 (12) § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2022 ist erstmals für Auflegungen anzuwenden, die nach dem 31. Dezember 2023 erfolgen.
 (13) § 2 und § 4 Abs. 1 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2024 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft. Die bei Inkrafttreten des Bundesgesetzes BGBl. I Nr. 135/2024 im Amt befindlichen Mitglieder des Bundesschätzungsbeirates bleiben bis zu deren Ausscheiden im Amt. Soweit aufgrund der in § 4 Abs. 1 Z 3 genannten Anzahl eine Nominierung nicht erfolgen kann und entsprechende Experten dem Beirat nicht angehören findet § 4 Abs. 1 letzter Satz Anwendung.
 (14) § 4 Abs. 4 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
+(15) §§ 4 und 16a Abs. 1, jeweils in der Fassung des Abgabenänderungsgesetzes 2025, BGBl. I Nr. 97/2025, treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40143639","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
