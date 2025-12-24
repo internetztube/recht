@@ -367,6 +367,8 @@ Die ersuchende Behörde übermittelt, soweit bekannt, Name und Anschrift jeder P
 (3) § 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 tritt mit 25. Mai 2018 in Kraft.
 (4) § 1 Abs. 1 und § 7 Abs. 6 treten mit 1. Juli 2020 in Kraft.
 (5) §§ 1, 2, 4, 4a, 5, 7, 7a, 10, 11, 12a, 12b, 15, 17, 19 und 19a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, treten mit 1. Jänner 2023 in Kraft.
+(6) §§ 1, 7, 7a und § 15, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2025, treten mit 1. Jänner 2026 in Kraft.
+(7) § 1 Abs. 1 und § 7 Abs. 9, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2025, treten mit 1. Jänner 2026 in Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40144742","since":"2013-01-01"} -->
