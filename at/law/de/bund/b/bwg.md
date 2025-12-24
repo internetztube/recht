@@ -1449,7 +1449,7 @@ Der Betrag ist unverzüglich nach Einlangen beim Empfängerinstitut am Verbrauch
 zu informieren, es sei denn, die FMA stimmt aus Gründen des Geschäftsgeheimnisses oder der Stabilität des Finanzsystems einer kürzeren Frist zu. Die Einleger erhalten die Möglichkeit, innerhalb einer Frist von drei Monaten nach Mitteilung der Verschmelzung oder der Umwandlung oder des ähnlichen Vorgangs ihre erstattungsfähigen Einlagen einschließlich aller aufgelaufenen Zinsen und Vorteile, soweit sie über die Deckungssumme gemäß § 7 Abs. 1 Z 5 ESAEG hinausgehen, höchstens jedoch den Betrag zum Zeitpunkt des Vorgangs, abzuheben oder auf ein anderes Kreditinstitut zu übertragen. Das CRR-Kreditinstitut darf für diese Abhebung oder Übertragung kein Entgelt einheben.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40270454","since":"2025-09-01","amended_by":"BGBl. I Nr. 37/2025"} -->
+<!-- {"label":"§ 38","id":"NOR40273370","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **IX. Bankgeheimnis**
 § 38. (1) Kreditinstitute, ihre Gesellschafter, Organmitglieder, Beschäftigte sowie sonst für Kreditinstitute tätige Personen dürfen Geheimnisse, die ihnen ausschließlich auf Grund der Geschäftsverbindungen mit Kunden oder auf Grund des § 75 Abs. 3 anvertraut oder zugänglich gemacht worden sind, nicht offenbaren oder verwerten (Bankgeheimnis). Die Geheimhaltungsverpflichtung gilt zeitlich unbegrenzt. Werden Organen von Behörden sowie der Oesterreichischen Nationalbank bei ihrer dienstlichen Tätigkeit Tatsachen bekannt, die dem Bankgeheimnis unterliegen, so dürfen sie diese Tatsachen nur dann veröffentlichen oder zugänglich machen, wenn sie nicht der Geheimhaltung gemäß § 6 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, unterliegen.
@@ -1463,13 +1463,14 @@ zu informieren, es sei denn, die FMA stimmt aus Gründen des Geschäftsgeheimnis
 - 7. soweit die Offenbarung zur Klärung von Rechtsangelegenheiten aus dem Verhältnis zwischen Kreditinstitut und Kunden erforderlich ist;
 - 8. hinsichtlich der Meldepflicht des § 25 Abs. 1 des Erbschafts- und Schenkungssteuergesetzes;
 - 9. im Fall der Verpflichtung zur Auskunftserteilung an die FMA gemäß dem WAG und dem BörseG;
-- 10. für Zwecke des automatischen Informationsaustausches von Informationen über Finanzkonten gemäß dem Gemeinsamer Meldestandard-Gesetz – GMSG, BGBl. I Nr. 116/2015;
+- 10. für Zwecke des automatischen Informationsaustausches von Informationen über Finanzkonten gemäß dem Gemeinsamer Meldestandard-Gesetz – GMSG, BGBl. I Nr. 116/2015 sowie zur Erfüllung der Sorgfalts- und Meldepflichten nach dem Krypto-Meldepflichtgesetz – Krypto-MPfG, BGBl. I Nr. 96/2025;
 - 11. gegenüber Abgabenbehörden des Bundes auf ein Auskunftsverlangen gemäß § 8 des Kontenregister- und Konteneinschaugesetzes – KontRegG, BGBl. I Nr. 116/2015;
 - 12. hinsichtlich der Übermittlungspflicht des § 3 KontRegG und der Auskunftserteilung nach § 4 KontRegG;
 - 13. Hinsichtlich der Meldepflicht der §§ 3 und 5 des Kapitalabfluss-Meldegesetzes, BGBl. I Nr. 116/2015;
 - 14. hinsichtlich der Informationsbereitstellung gemäß § 16 Abs. 6 FMGwG und des Informationsaustausches gemäß § 22 Abs. 2 und § 24 Abs. 6 FMGwG jeweils zur Verhinderung der Geldwäscherei oder Terrorismusfinanzierung;
 - 15. hinsichtlich der Übermittlungspflicht gemäß § 18a Abs. 8 des Umsatzsteuergesetzes 1994 – UStG 1994, BGBl. Nr. 663/1994, für die Zwecke von Art. 24b der Verordnung (EU) Nr. 904/2010;
-- 16. hinsichtlich der Informationsbereitstellung gemäß § 12 Abs. 2 und 3 des Sanktionengesetzes 2024 – SanktG 2024, BGBl. I Nr. 5/2025 und des Informationsaustausches gemäß § 12 Abs. 6, § 14 Abs. 2 und § 19 Abs. 4 SanktG 2024 jeweils zur Überwachung der Einhaltung von Sanktionsmaßnahmen.
+- 16. hinsichtlich der Informationsbereitstellung gemäß § 12 Abs. 2 und 3 des Sanktionengesetzes 2024 – SanktG 2024, BGBl. I Nr. 5/2025 und des Informationsaustausches gemäß § 12 Abs. 6, § 14 Abs. 2 und § 19 Abs. 4 SanktG 2024 jeweils zur Überwachung der Einhaltung von Sanktionsmaßnahmen;
+- 17. für Zwecke der Erfüllung der Meldepflicht sowie des automatischen Informationsaustausches von Meldungen gemäß dem EUMeldepflichtgesetz, BGBl. I Nr. 91/2019.
 (3) Ein Kreditinstitut kann sich auf das Bankgeheimnis insoweit nicht berufen, als die Offenbarung des Geheimnisses zur Feststellung seiner eigenen Abgabepflicht erforderlich ist.
 (4) Die Bestimmungen der Abs. 1 bis 3 gelten auch für Finanzinstitute und Unternehmen der Vertragsversicherung bezüglich § 75 Abs. 3 und für Sicherungseinrichtungen, ausgenommen die gemäß den §§ 93 bis 93b erforderliche Zusammenarbeit mit anderen Sicherungssystemen sowie Einlagensicherungseinrichtungen und Anlegerentschädigungssystemen.
 (5) (Verfassungsbestimmung) Die Abs. 1 bis 4 können vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Abgeordneten und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen abgeändert werden.
@@ -3590,7 +3591,7 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 (3) § 99b, § 99d Abs. 5 und § 103 Z 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40270459","since":"2025-07-24","amended_by":"BGBl. I Nr. 37/2025"} -->
+<!-- {"label":"§ 107","id":"NOR40273371","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3724,6 +3725,7 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 - 2. § 38 Abs. 2 Z 16 in der Fassung der Z 5 und § 79 Abs. 4a erster und zweiter Satz mit 1. Jänner 2026; gleichzeitig tritt § 79 Abs. 3 Z 5 außer Kraft.
 (117) § 21 Abs. 5, § 21b Abs. 1, § 33 Abs. 6, § 69 Abs. 1, § 79 Abs. 3 Z 7, § 98 Abs. 5d und § 105 Abs. 5 Z 2, Abs. 24 und 25 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2025 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (118) § 38 Abs. 1 zweiter und dritter Satz, § 69b Abs. 1 Z 5 und 7, § 77 Abs. 1 Z 1, § 103c Z 6 und § 103g Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2025 treten mit 1. September 2025 in Kraft.
+(119) § 38 Abs. 2 Z 10 und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2025 sind erstmals ab dem 1. Jänner 2026 anzuwenden.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
