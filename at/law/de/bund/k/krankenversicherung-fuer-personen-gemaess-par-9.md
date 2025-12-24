@@ -142,12 +142,12 @@ language_status: "official"
 - 3. die Verordnungen BGBl. Nr. 90/1962 über die Einbeziehung weiterer Gruppen von Personen in die Krankenversicherung, in der Fassung der Verordnungen BGBl. Nr. 172/1964 und 179/1968.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40268854","since":"2025-03-13","amended_by":"BGBl. II Nr. 47/2025"} -->
+<!-- {"label":"§ 8","id":"NOR40274670","since":"2025-12-24","amended_by":"BGBl. II Nr. 319/2025"} -->
 
 **Wirksamkeitsbeginn**
 § 8. (1) Diese Verordnung tritt mit 1. Jänner 1970 in Kraft.
 (2) Die §§ 1 Z 19 und 20, 2 Abs. 1 lit. n und o sowie Abs. 2 lit. k und l, 3 lit. m und n, 4 Abs. 1 und 2 lit. p und q, 5 Abs. 1a und 4a sowie 6 Abs. 8 in der Fassung der Verordnung BGBl. II Nr. 262/2010 treten mit dem Tag in Kraft, an dem § 75a (Aufwandersatz des Bundes für die in die Krankenversicherung einbezogenen Bezieher/innen von Leistungen der Bedarfsorientierten Mindestsicherung) (Anm.: ASVG) in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2010 in Kraft tritt.
-(3) Die §§ 3 sowie 6 Abs. 3 und 8 in der Fassung der Verordnung BGBl. II Nr. 419/2019 treten mit 1. Jänner 2020 in Kraft. § 1 Z 20 in der Fassung der Verordnung BGBl. II Nr. 419/2019 tritt mit 1. Jänner 2020 in Kraft und mit Ablauf des 31. Dezember 2025 außer Kraft.
+(3) Die §§ 3 sowie 6 Abs. 3 und 8 in der Fassung der Verordnung BGBl. II Nr. 419/2019 treten mit 1. Jänner 2020 in Kraft. § 1 Z 20 in der Fassung der Verordnung BGBl. II Nr. 419/2019 tritt mit 1. Jänner 2020 in Kraft und mit Ablauf des 31. Dezember 2026 außer Kraft.
 (4) § 5 Abs. 4a in der Fassung der Verordnung BGBl. II Nr. 529/2021 tritt mit 1. Jänner 2022 in Kraft.
 (5) Die §§ 1 Z 20 und 21, 2 Abs. 1 lit. m und 2 lit. j, 3 Abs. 1, 4 Abs. 1 und 2 lit. o, 5 Abs. 1 und 3 sowie 6 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 104/2022 treten mit dem auf die Kundmachung folgenden Tag in Kraft und mit Ablauf des 4. März 2025 außer Kraft. Die §§ 1 Z 20, 2 Abs. 1 lit. m und 2 lit. j, 3 Abs. 1, 4 Abs. 1 und 2 lit. o, 5 Abs. 1 und 3 sowie 6 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 529/2021 treten mit 5. März 2025 in Kraft.
 (6) Die §§ 1 Z 19, 20 und 21, 2 Abs. 1 lit. m und 2 lit. j, 3 Abs. 1, 4 Abs. 1 und 2 lit. o, 5 Abs. 1 und 3 sowie 6 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 47/2025 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 1 Z 21 tritt mit 31. Mai 2025 außer Kraft. Die §§ 1 Z 20, 2 Abs. 1 lit. m und 2 lit. j, 3 Abs. 1, 4 Abs. 1 und 2 lit. o, 5 Abs. 1 und 3 sowie 6 Abs. 4 in der am 5. März 2025 geltenden Fassung treten mit 1. Juni 2025 in Kraft.
