@@ -92,7 +92,7 @@ Art. 1a. (1) Das Verbringen eines Gegenstandes gemäß Art. 1 Abs. 3 gilt nicht 
 Art. 2. Wer im Inland ein neues Fahrzeug liefert, das bei der Lieferung in das übrige Gemeinschaftsgebiet gelangt, wird, wenn er nicht Unternehmer im Sinne des § 2 ist, für diese Lieferung wie ein Unternehmer behandelt. Dasselbe gilt, wenn der Lieferer eines neuen Fahrzeugs Unternehmer im Sinne des § 2 ist und die Lieferung nicht im Rahmen des Unternehmens ausführt.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40254358","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"Art. 3","id":"NOR40273706","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Lieferung**
 Art. 3. (1) Als Lieferung gegen Entgelt gilt:
@@ -109,7 +109,7 @@ Bei Wegfall der unter lit. a bis g genannten Bedingungen gilt die Verbringung in
 **Konsignationslagerregelung**
 (2) Das Verbringen eines Gegenstandes gemäß Abs. 1 im Rahmen einer Konsignationslagerregelung gilt nicht als Lieferung gegen Entgelt. Art. 1a ist sinngemäß anzuwenden.
 **Innergemeinschaftlicher Versandhandel**
-(3) Beim innergemeinschaftlichen Versandhandel gilt die Lieferung als dort ausgeführt, wo die Beförderung oder Versendung an den Abnehmer endet. Ein inngemeinschaftlicher Versandhandel liegt vor bei Lieferungen von Gegenständen, die durch den Lieferer oder für dessen Rechnung von einem anderen Mitgliedstaat als jenem, in dem die Beförderung oder Versendung (an den Abnehmer) endet, versandt oder befördert werden, einschließlich jene, an deren Beförderung oder Versendung der Lieferer indirekt beteiligt ist.
+(3) Beim innergemeinschaftlichen Versandhandel gilt die Lieferung als dort ausgeführt, wo die Beförderung oder Versendung an den Abnehmer endet. Ein innergemeinschaftlicher Versandhandel liegt vor bei Lieferungen von Gegenständen, die durch den Lieferer oder für dessen Rechnung von einem anderen Mitgliedstaat als jenem, in dem die Beförderung oder Versendung (an den Abnehmer) endet, versandt oder befördert werden, einschließlich jene, an deren Beförderung oder Versendung der Lieferer indirekt beteiligt ist.
 (4) Abs. 3 ist anzuwenden, wenn der Abnehmer
 - 1. nicht zu den in Art. 1 Abs. 2 Z 2 genannten Personen gehört oder
   - 2. a) ein Unternehmer ist, der nur steuerfreie Umsätze ausführt, die zum Ausschluß vom Vorsteuerabzug führen, oder
@@ -120,14 +120,14 @@ und als einer der in den lit. a bis d genannten Abnehmer weder die maßgebende E
 (5) Abs. 3 ist nicht anzuwenden, wenn
   - a) der Unternehmer sein Unternehmen in einem Mitgliedstaat betreibt und außerhalb dieses Mitgliedstaates keine Betriebstätte hat,
   - b) die Gegenstände in einen anderen Mitgliedstaat geliefert werden, und
-  - c) der Gesamtbetrag der Entgelte für diese Lieferungen und die sonstigen Leistungen gemäß Art. 3a Abs. 5 Z 1 den Betrag von 10 000 Euro im vorangegangen Kalenderjahr nicht und im laufenden Kalenderjahr noch nicht überstiegen hat.
+  - c) der Gesamtbetrag der Entgelte für diese Lieferungen und die sonstigen Leistungen gemäß Art. 3a Abs. 5 Z 1 den Betrag von 10 000 Euro im vorangegangenen Kalenderjahr nicht und im laufenden Kalenderjahr noch nicht überstiegen hat.
 (6) Der Unternehmer kann auf die Anwendung des Abs. 5 verzichten. Der Verzicht ist gegenüber dem Finanzamt innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum eines Kalenderjahres, in dem erstmals eine Lieferung im Sinne des Abs. 3 getätigt worden ist, schriftlich zu erklären. Er bindet den Lieferer mindestens für zwei Kalenderjahre. Die Erklärung kann nur mit Wirkung vom Beginn eines Kalenderjahres an widerrufen werden. Der Widerruf ist innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum dieses Kalenderjahres, in dem erstmals eine Lieferung im Sinne des Abs. 3 getätigt worden ist, gegenüber dem Finanzamt schriftlich zu erklären.
 (7) Die Abs. 3 bis 6 gelten nicht für die Lieferung neuer Fahrzeuge. Abs. 4 Z 2 und Abs. 5 gelten nicht für die Lieferung verbrauchsteuerpflichtiger Waren.
 Ort des innergemeinschaftlichen Erwerbs
 (8) Der innergemeinschaftliche Erwerb wird in dem Gebiet des Mitgliedstaates bewirkt, in dem sich der Gegenstand am Ende der Beförderung oder Versendung befindet. Verwendet der Erwerber gegenüber dem Lieferer eine ihm von einem anderen Mitgliedstaat erteilte Umsatzsteuer-Identifikationsnummer, so gilt der Erwerb solange in dem Gebiet dieses Mitgliedstaates als bewirkt, bis der Erwerber nachweist, daß der Erwerb durch den im ersten Satz bezeichneten Mitgliedstaat besteuert worden ist. Im Falle des Nachweises gilt § 16 sinngemäß.
 
 ## Art. 3a
-<!-- {"label":"Art. 3a","id":"NOR40263811","since":"2025-01-01","amended_by":"BGBl. I Nr. 113/2024"} -->
+<!-- {"label":"Art. 3a","id":"NOR40273707","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 Sonstige Leistung
 Art. 3a. (1) Die Beförderung eines Gegenstandes, die in dem Gebiet eines Mitgliedstaates beginnt und in dem Gebiete eines anderen Mitgliedstaates endet (innergemeinschaftliche Beförderung eines Gegenstandes), für einen Nichtunternehmer im Sinne des § 3a Abs. 5 Z 3, wird an dem Ort ausgeführt, an dem die Beförderung des Gegenstandes beginnt.
@@ -137,7 +137,7 @@ Art. 3a. (1) Die Beförderung eines Gegenstandes, die in dem Gebiet eines Mitgli
   - (5) 1. § 3a Abs. 13 lit. a ist nicht anzuwenden, wenn
     - a) der Unternehmer sein Unternehmen in einem Mitgliedstaat betreibt und außerhalb dieses Mitgliedstaates keine Betriebstätte hat,
     - b) die Leistung an einen Nichtunternehmer im Sinne des § 3a Abs. 5 Z 3 erbracht wird, der in einem anderen Mitgliedstaat seinen Wohnsitz, Sitz oder gewöhnlichen Aufenthalt hat, und
-    - c) der Gesamtbetrag der Entgelte für diese Leistungen und die Lieferungen gemäß Art. 3 Abs. 5 den Betrag von 10 000 Euro im vorangegangen Kalenderjahr nicht und im laufenden Kalenderjahr noch nicht überstiegen hat.
+    - c) der Gesamtbetrag der Entgelte für diese Leistungen und die Lieferungen gemäß Art. 3 Abs. 5 den Betrag von 10 000 Euro im vorangegangenen Kalenderjahr nicht und im laufenden Kalenderjahr noch nicht überstiegen hat.
   - 2. Der Unternehmer kann auf die Anwendung von Z 1 verzichten. Der Verzicht bindet ihn für mindestens zwei Kalenderjahre. Art. 3 Abs. 6 ist sinngemäß anzuwenden.
 
 ## Art. 4
