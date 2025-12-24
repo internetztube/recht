@@ -611,16 +611,6 @@ Anm. 1: Art. 3 Z 72 des Günstiger-Strom-Gesetzes, BGBl. I Nr. 91/2025 lautet: �
 - 3. hinsichtlich § 10 Abs. 1 zweiter Satz, § 37 Abs. 1, betreffend Gerichts- und Justizverwaltungsgebühren, die Bundesministerin für Justiz;
 - 4. hinsichtlich der übrigen Bestimmungen der Bundesminister für Wirtschaft, Energie und Tourismus.
 
-## § 45
-<!-- {"label":"§ 45","id":"NOR40124076","since":"2011-03-03"} -->
-
-**Vollziehung**
-§ 45. Mit der Vollziehung sind betraut:
-- 1. hinsichtlich § 1, § 6 Abs. 6, § 12 Abs. 1, 2 und 4, § 21 Abs. 1 sowie § 42 Abs. 1 die Bundesregierung;
-- 2. hinsichtlich § 10 Abs. 9 sowie § 43 Abs. 3 der Bundesminister für Finanzen;
-- 3. hinsichtlich § 10 Abs. 1 zweiter Satz die Bundesministerin für Justiz;
-- 4. hinsichtlich der übrigen Bestimmungen die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie.
-
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195194","since":"2017-07-27"} -->
 
