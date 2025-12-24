@@ -255,11 +255,11 @@ gilt § 8 Abs. 1 Z 3 sinngemäß, wobei in den Fällen der Z 2 und 3 auch § 14 
 - 4. in Kleinmengen von Apotheken auf Grund ärztlicher Verschreibung abgegeben wird.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40218914","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 15","id":"NOR40273617","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 § 15. (1) Der Inhaber des Verwendungsbetriebes ist verpflichtet, dem Zollamt Österreich jede Änderung der in den eingereichten Beschreibungen oder im Befundprotokoll angegebenen Verhältnisse anzuzeigen.
 (2) Die Anzeigen sind binnen drei Tagen, gerechnet vom Eintritt des anzuzeigenden Ereignisses, schriftlich zu erstatten. Das Befundprotokoll ist, soweit erforderlich, zu ergänzen.
-(3) Der Inhaber des Verwendungsbetriebes ist verpflichtet, den Freischein und die amtlichen Abschriften des Freischeins binnen zwei Wochen nach dem Ende des darin angegebenen Zeitraumes dem Zollamt Österreich zurückzugeben. Wenn das Recht, Alkohol auf Grund eines Freischeins unversteuert zu beziehen, schon vor dem Ende des im Freischein angegebenen Zeitraumes erloschen ist, so ist dieser binnen zwei Wochen, gerechnet vom Zeitpunkt des Erlöschens, zurückzugeben.
+(Anm.: Abs. 3 aufgehoben durch Art. 18 Z 1, BGBl. I Nr. 97/2025)
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40218915","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -271,7 +271,7 @@ gilt § 8 Abs. 1 Z 3 sinngemäß, wobei in den Fällen der Z 2 und 3 auch § 14 
 (4) Das Zollamt Österreich kann dem Inhaber eines Freischeins über schriftlichen Antrag gestatten, Alkohol an einen anderen Inhaber eines Freischeins oder ein Alkohollager abzugeben. Für Alkohol, der im Verwendungsbetrieb untergeht oder unter amtlicher Überwachung vernichtet wird, gilt § 82 sinngemäß. Solcher Alkohol gilt nicht als weggebracht.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40240787","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 17","id":"NOR40273618","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Vergällung**
 § 17. (1) Alkohol, der für die in § 4 Abs. 1 Z 2, 4, 5 und 8 genannten Zwecke verwendet werden soll, ist nach Maßgabe der Abs. 2 bis 5 zum menschlichen Genuss unbrauchbar zu machen (Vergällung).
@@ -291,7 +291,7 @@ gilt § 8 Abs. 1 Z 3 sinngemäß, wobei in den Fällen der Z 2 und 3 auch § 14 
 | f) | kosmetischen Mitteln oder Mitteln zur Geruchsverbesserung | 0,5 Kilogramm Phthalsäurediethylester oder 0,5 Kilogramm Thymol |
 | (Anm.: lit. g aufgehoben durch BGBl. I Nr. 142/2000) |
 | 3. | zu Reinigungs- und Desinfektionszwecken, sofern keine Heilwirkung beabsichtigt ist, und anderen gewerblichen Zwecken | 2,0 Liter Toluol oder 1,0 Liter Petroleumbenzin oder 1,0 Liter Karbolsäure |
-(6) Sind die im Abs. 5 zugelassenen Vergällungsmittel im Einzelfall nach den Anforderungen des Inhabers eines Freischeines ungeeignet, kann das Zollamt Österreich auf schriftlichen Antrag andere Vergällungsmittel mit Bescheid zulassen oder besondere Überwachungsmaßnahmen anordnen, wenn Gründe der Sicherung des Steueraufkommens oder des Gesundheitsschutzes nicht entgegenstehen.
+(6) Sind die im Abs. 5 zugelassenen Vergällungsmittel im Einzelfall nach den Anforderungen des Inhabers eines Freischeines oder eines Alkohollagers ungeeignet, kann das Zollamt Österreich auf schriftlichen Antrag andere Vergällungsmittel mit Bescheid zulassen oder besondere Überwachungsmaßnahmen anordnen, wenn Gründe der Sicherung des Steueraufkommens oder des Gesundheitsschutzes nicht entgegenstehen.
 (7) Soll Alkohol aus Mitgliedstaaten oder aus Drittländern bezogen werden, dem ein im Steuergebiet nicht zugelassenes Vergällungsmittel zugesetzt ist, gilt Abs. 6 sinngemäß.
 (8) Es ist verboten, einem vergällten Alkohol das Vergällungsmittel ganz oder teilweise zu entziehen oder dem Alkohol Stoffe beizufügen, die die Wirkung des Vergällungsmittels beeinträchtigen. Wird bei einem wiederholten Einsatz von Alkohol im Produktionsprozeß die Wirkung des Vergällungsmittels gemindert, ist er erneut zu vergällen. Das Zollamt Österreich kann Ausnahmen zulassen, wenn steuerliche Belange nicht beeinträchtigt werden.
 (9) Will der Inhaber eines Freischeines Waren herstellen, die keinen Alkohol enthalten und ist eine Vergällung nicht möglich, kann das Zollamt Österreich auf Antrag von einer Vergällung absehen.
@@ -904,16 +904,16 @@ bestimmt.
 - 7. Verstärkungsanlagen, die aus nicht mehr als drei Destillationsstufen (Böden) und einem Dephlegmator (Verstärker) bestehen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40218944","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 60","id":"NOR40273619","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Zulassung von einfachen Brenngeräten**
-§ 60. (1) Der Antrag auf Zulassung eines einfachen Brenngeräts ist durch dessen Eigentümer beim Zollamt Österreich schriftlich einzubringen. Der Antrag hat zu enthalten:
+§ 60. (1) Der Antrag auf Zulassung eines einfachen Brenngeräts ist durch dessen Eigentümer beim Zollamt Österreich elektronisch einzubringen. Fehlen jedoch die technischen Voraussetzungen zur elektronischen Übermittlung, kann der Antrag auch schriftlich erfolgen. Der Antrag hat zu enthalten:
 - 1. den Namen oder die Firma und die Anschrift des Antragstellers,
 - 2. den Aufbewahrungsort.
 (2) Dem Antrag sind ein Aufriß, eine Beschreibung des einfachen Brenngeräts sowie die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben anzuschließen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40240817","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 61","id":"NOR40273620","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 § 61. (1) Die Entscheidung über den Antrag auf Zulassung obliegt dem Zollamt Österreich. Sofern sich der Rauminhalt und der Füllraum der Brennblase des einfachen Brenngeräts den Unterlagen nach § 60 Abs. 2 nicht entnehmen lassen oder Zweifel an den Angaben in den Unterlagen bestehen, hat das Zollamt Österreich diese auf Kosten des Antragstellers festzustellen. Das Zollamt Österreich hat das Ergebnis der Überprüfung der eingereichten Beschreibungen in einer mit dem Antragsteller aufzunehmenden Niederschrift (Befundprotokoll) oder sonst in geeigneter Weise festzuhalten. Auf diese Beschreibungen kann in späteren Eingaben des Antragstellers Bezug genommen werden, soweit Änderungen der darin angegebenen Verhältnisse nicht eingetreten sind.
 (2) In dem Bescheid über die Zulassung des Brenngeräts sind
@@ -925,7 +925,7 @@ bestimmt.
 des einfachen Brenngeräts anzugeben.
 (3) Für Anträge des Eigentümers, eine Änderung des einfachen Brenngeräts oder des Aufbewahrungsortes zuzulassen, gilt Abs. 1 sinngemäß.
 (4) Der Bescheid, mit dem das einfache Brenngerät zugelassen worden ist, erlischt, wenn das einfache Brenngerät in einer Weise verändert wird, daß es den Angaben im Bescheid über seine Zulassung nicht mehr entspricht.
-(5) Der Eigentümer des einfachen Brenngeräts ist verpflichtet, dem Zollamt Österreich jede Änderung der im eingereichten Aufriss, in der eingereichten Beschreibung, in sonstigen Unterlagen gemäß § 60 Abs. 2 oder im Befundprotokoll angegebenen Verhältnisse, ausgenommen die vorübergehende Verwendung des einfachen Brenngeräts durch einen Abfindungsberechtigten an einem anderen Ort, innerhalb einer Woche, gerechnet vom Eintritt des anzuzeigenden Ereignisses, schriftlich anzuzeigen. Abs. 1 gilt sinngemäß.
+(5) Der Eigentümer des einfachen Brenngeräts ist verpflichtet, dem Zollamt Österreich jede Änderung der im eingereichten Aufriss, in der eingereichten Beschreibung, in sonstigen Unterlagen gemäß § 60 Abs. 2 oder im Befundprotokoll angegebenen Verhältnisse, ausgenommen die vorübergehende Verwendung des einfachen Brenngeräts durch einen Abfindungsberechtigten an einem anderen Ort, innerhalb einer Woche, gerechnet vom Eintritt des anzuzeigenden Ereignisses, elektronisch anzuzeigen. Fehlen jedoch die technischen Voraussetzungen zur elektronischen Übermittlung, kann die Anzeige auch schriftlich erfolgen. Abs. 1 gilt sinngemäß.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40240818","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
@@ -1189,20 +1189,20 @@ ersichtlich sind. § 71 Abs. 3 gilt sinngemäß.
 (3) Der Inhaber des Steuerlagers hat die untergegangenen oder vernichteten Erzeugnisse unverzüglich im Betriebsbuch aufzuzeichnen.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40240826","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 83","id":"NOR40273621","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
 
-§ 83. Der Inhaber eines Freischeins hat auf Verlangen des Zollamts Österreich für einen bestimmten Zeitraum aus den zu führenden Aufzeichnungen die Alkoholmengen rechnerisch zu ermitteln, die in dem Betrieb in Erzeugnissen aufgenommen, verwendet und aus dem Betrieb weggebracht wurden. § 81 Abs. 1 gilt sinngemäß.
+§ 83. Der Inhaber eines Freischeins hat auf Verlangen des Zollamts Österreich für einen bestimmten Zeitraum aus den zu führenden Aufzeichnungen die Alkoholmengen rechnerisch zu ermitteln, die in dem Betrieb in Erzeugnissen aufgenommen, verwendet und aus dem Betrieb weggebracht wurden. § 81 Abs. 1 bis 3 gilt sinngemäß.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40224202","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
+<!-- {"label":"§ 84","id":"NOR40273622","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Überwachungspflichtige Geräte**
-§ 84. Wer ein zugelassenes einfaches Brenngerät oder eine zur Herstellung von Alkohol geeignete amtlich gesicherte Vorrichtung zu anderen Zwecken als zum Herstellen von Alkohol verwenden will, hat dem Zollamt Österreich den Beginn und das voraussichtliche Ende der Benützung im Voraus schriftlich anzuzeigen.
+§ 84. Wer ein zugelassenes einfaches Brenngerät oder eine zur Herstellung von Alkohol geeignete amtlich gesicherte Vorrichtung zu anderen Zwecken als zum Herstellen von Alkohol verwenden will, hat dem Zollamt Österreich den Beginn und das voraussichtliche Ende der Benützung im Voraus elektronisch anzuzeigen. Fehlen jedoch die technischen Voraussetzungen zur elektronischen Übermittlung, kann die Anzeige auch schriftlich erfolgen.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40218959","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 85","id":"NOR40273623","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
 
-§ 85. (1) Wer eine geeignete und üblicherweise zur Herstellung von Alkohol verwendete Vorrichtung mit einem Rauminhalt von mehr als zwei Liter herstellt, erwirbt oder veräußert, hat dies dem Zollamt Österreich innerhalb einer Woche, gerechnet vom Eintritt des anzuzeigenden Ereignisses, schriftlich anzuzeigen.
+§ 85. (1) Wer eine geeignete und üblicherweise zur Herstellung von Alkohol verwendete Vorrichtung mit einem Rauminhalt von mehr als zwei Litern herstellt, erwirbt oder veräußert, hat dies dem Zollamt Österreich innerhalb einer Woche, gerechnet vom Eintritt des anzuzeigenden Ereignisses, elektronisch anzuzeigen. Fehlen jedoch die technischen Voraussetzungen zur elektronischen Übermittlung, kann die Anzeige auch schriftlich erfolgen.
 (2) Die Anzeige hat zu enthalten:
 - 1. den Tag des Erwerbes, der Veräußerung oder an dem die Herstellung abgeschlossen worden ist,
 - 2. die Bezeichnung der Vorrichtung und, wenn eine Vorrichtung neuer Art erstmals veräußert wird, eine Beschreibung,
@@ -1319,10 +1319,11 @@ Diese Verpflichtungen gelten bis zum Ablauf des 31. Dezember 2023 nicht, wenn di
 (8) §§ 1 bis 117 in der vor dem Bundesgesetz BGBl. I Nr. 227/2021 geltenden Fassung bleiben vorbehaltlich anderweitiger Regelungen in Abs. 6 weiterhin auf Erzeugnisse anwendbar, für die die Steuerschuld vor dem 13. Februar 2023 entstanden ist
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40254612","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 95","id":"NOR40273624","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 § 95. (1) § 8 Abs. 1 Z 3, § 8 Abs. 4 Z 3, § 11 Abs. 5 und 6, § 14 Abs. 5, die Bezeichnung von § 29, § 58 Abs. 1 und 2, § 93 Abs. 1 und 4, sowie § 94 Abs. 6, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023, treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 (2) § 93 Abs. 1 und 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023, sind auf Alkohol anwendbar, der ab dem 1. Jänner 2022 unter Abfindung hergestellt wurde.
+(3) § 17 Abs. 6, § 60 Abs. 1, § 61 Abs. 5, § 83 letzter Satz, § 84 samt Überschrift und § 85 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2025, treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft; zugleich entfällt § 15 Abs. 3. § 60 Abs. 1, § 61 Abs. 5, § 84 samt Überschrift und § 85 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2025, sind auf Anträge oder Anzeigen anwendbar, die ab dem 1. April 2026 beim Zollamt Österreich eingebracht werden.
 
 ## § 116n
 <!-- {"label":"§ 116n","id":"NOR40240848","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
