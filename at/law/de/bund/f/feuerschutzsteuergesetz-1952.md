@@ -73,7 +73,7 @@ language_status: "official"
 § 8. Mit der Vollziehung dieses Gesetzes ist das Bundesministerium für Finanzen betraut.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40217564","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 9","id":"NOR40273406","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Inkrafttreten**
 § 9. (1) Das Gesetz ist in seiner ursprünglichen Fassung am 1. April 1942 in Kraft getreten. Die durch die Verkehrsteuernovelle 1948, BGBl. Nr. 57/1948, bewirkten Änderungen sind am 1. April 1948 wirksam geworden.
@@ -86,3 +86,4 @@ language_status: "official"
 (8) § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2010 tritt mit 1. Juli 2010 in Kraft.
 (9) § 6 Abs. 4 dritter Satz in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
 (10) § 6 Abs. 2 und Abs. 4 dritter Satz, jeweils in der Fassung des Bundesgesetzes, BGBl. I Nr. 104/2019 treten mit 1. Juli 2020 in Kraft.
+(11) § 3 Abs. 4, § 5 Abs. 2 bis 5, § 6, § 7 und § 9 Abs. 11 zweiter Satz, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2025, treten mit 1. Jänner 2027 in Kraft. Die Verordnungen nach § 6 Abs. 6 und § 9 Abs. 11 können bereits ab dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 97/2025 folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit 1. Jänner 2027 zur Anwendung kommen.
