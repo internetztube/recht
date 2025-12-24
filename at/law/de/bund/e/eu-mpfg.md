@@ -13,12 +13,12 @@ language_status: "official"
 # EU-Meldepflichtgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40218649","since":"2020-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40273372","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **1. Teil**
 **Allgemeine Bestimmungen**
 **Umsetzung von Unionsrecht**
-§ 1. Mit diesem Bundesgesetz wird die Richtlinie (EU) 2018/822 zur Änderung der Richtlinie (EU) 2011/16 bezüglich des verpflichtenden automatischen Informationsaustausches im Bereich der Besteuerung über meldepflichtige grenzüberschreitende Gestaltungen, ABl. Nr. L 139 vom 05.06.2018 S. 1, in österreichisches Recht umgesetzt.
+§ 1. Mit diesem Bundesgesetz werden die Richtlinie (EU) 2018/822, ABl. Nr. L 139 vom 05.06.2018 S. 1, sowie die Richtlinie (EU) 2023/2226, ABl. Nr. L 2023/2226 vom 24.10.2023, zur Änderung der Richtlinie (EU) 2011/16 S. 1 bezüglich des verpflichtenden automatischen Informationsaustausches im Bereich der Besteuerung über meldepflichtige grenzüberschreitende Gestaltungen in österreichisches Recht umgesetzt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40218650","since":"2020-07-01"} -->
@@ -28,7 +28,7 @@ language_status: "official"
 (2) Soweit dieses Bundesgesetz nichts anderes bestimmt, finden das EU-Amtshilfegesetz – EU-AHG, BGBl. I Nr. 112/2012 und die Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961 sinngemäße Anwendung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40246194","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40273373","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Begriffsbestimmungen**
 § 3. Für die Zwecke dieses Bundesgesetzes bedeutet der Ausdruck
@@ -71,6 +71,7 @@ Für Zwecke dieser Ziffer wird eine Person, die in Bezug auf die Stimmrechte ode
 Falls mehr als eine Person gemäß den lit. a bis d an der Geschäftsleitung, der Kontrolle, dem Kapital oder den Gewinnen derselben Person beteiligt ist, gelten alle betroffenen Personen als verbundene Unternehmen.
 Falls dieselben Personen gemäß den lit. a bis d an der Geschäftsleitung, der Kontrolle, dem Kapital oder den Gewinnen von mehr als einer Person beteiligt sind, gelten alle betroffenen Personen als verbundene Unternehmen.“
 - 12. „zuständige Behörde“ ist aus österreichischer Sicht die in § 3 Abs. 1 EU-AHG genannte Behörde und aus Sicht eines anderen Mitgliedstaates die Behörde, die als solche von diesem Mitgliedstaat benannt worden ist.
+- 13. „Klient“ einen Intermediär oder relevanten Steuerpflichtigen, der im Zusammenhang mit einer meldepflichtigen grenzüberschreitenden Gestaltung Dienstleistungen, einschließlich Unterstützung, Beratung, Rechtsberatung oder Anleitung, von einem Intermediär erhält, der in Österreich einer gesetzlichen Verschwiegenheitspflicht unterliegt.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40218652","since":"2020-07-01"} -->
@@ -174,11 +175,11 @@ beteiligt, unterliegt jeder beteiligte Intermediär im Sinne des § 3 Z 3 der Me
 (2) Ein Intermediär ist von seiner Meldepflicht gemäß Abs. 1 nur dann befreit, wenn er den Nachweis erbringt, dass die ihm bekannten, in seinem Besitz oder unter seiner Kontrolle befindlichen Informationen gemäß § 16 oder § 17 bereits durch einen anderen beteiligten Intermediär im Sinne des § 3 Z 3 oder durch einen beteiligten Intermediär eines anderen Mitgliedstaates gemeldet worden sind. Er hat als Nachweis innerhalb von 30 Tagen ab dem Entstehen der Meldepflicht (§ 8) oder ab der Meldung durch den anderen beteiligten Intermediär die an diesen anderen beteiligten Intermediär vergebene Referenznummer an die österreichische zuständige Behörde gemäß § 18 Abs. 2 zu übermitteln.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40218659","since":"2020-07-01"} -->
+<!-- {"label":"§ 11","id":"NOR40273374","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Befreiung von der Meldepflicht**
-§ 11. (1) Ein Intermediär gemäß § 3 Z 3 ist von seiner Meldepflicht (§ 7) befreit, wenn er in Österreich einer gesetzlichen Verschwiegenheitspflicht unterliegt und der Intermediär von seiner Verschwiegenheitspflicht nicht entbunden worden ist. Das gilt nicht, wenn der Intermediär nicht im Rahmen der für seinen Beruf geltenden gesetzlichen Bestimmungen tätig wird.
-(2) Ist der Intermediär gemäß Abs. 1 von seiner Meldepflicht befreit, hat er unverzüglich einen anderen beteiligten Intermediär im Sinne des § 3 Z 3 oder eines anderen Mitgliedstaates von seiner Befreiung zu informieren.
+§ 11. (1) Ein Intermediär gemäß § 3 Z 3 ist von seiner Meldepflicht (§ 7) befreit, wenn er in Österreich einer gesetzlichen Verschwiegenheitspflicht nach der Notariatsordnung, RGBl. Nr. 75/1871, der Rechtsanwaltsordnung, BGBl. Nr. RGBl. Nr. 96/1868, oder dem Wirtschaftstreuhandberufsgesetz 2017, BGBl. I Nr. 137/2017, unterliegt und der Intermediär von seiner Verschwiegenheitspflicht nicht entbunden worden ist. Das gilt nicht, wenn der Intermediär nicht im Rahmen der für seinen Beruf geltenden gesetzlichen Bestimmungen tätig wird.
+(2) Ist der Intermediär gemäß Abs. 1 von seiner Meldepflicht befreit, hat er unverzüglich seine Klienten, sofern es sich bei diesen Klienten um Intermediäre im Sinne des § 3 Z 3 handelt, oder mangels solcher Intermediäre, den relevanten Steuerpflichtigen, sofern der Klient der relevante Steuerpflichtige im Sinne des § 3 Z 9 ist, von seiner Befreiung zu informieren.
 (3) Jeder gemäß Abs. 1 befreite Intermediär hat alle relevanten Steuerpflichtigen unverzüglich von seiner Befreiung und den Übergang der Meldepflicht (§ 12) zu informieren. Hierbei hat der Intermediär dem bzw. den jeweiligen relevanten Steuerpflichtigen alle ihm bekannten, in seinem Besitz oder unter seiner Kontrolle befindlichen den relevanten Steuerpflichtigen betreffenden Informationen (§ 16 oder § 17) über eine meldepflichtige Gestaltung mitzuteilen.
 (4) Der Intermediär hat über Aufforderung unverzüglich einen Nachweis über die erfolgte Information gemäß Abs. 2 oder 3 zu übermitteln.
 
@@ -224,26 +225,26 @@ zu melden, wobei der frühest mögliche Zeitpunkt maßgebend ist.
 (3) Ein relevanter Steuerpflichtiger ist nur dann von seiner Meldepflicht gemäß Abs. 1 oder 2 befreit, wenn er den Nachweis erbringt, dass die ihm bekannten, in seinem Besitz oder unter seiner Kontrolle befindlichen Informationen gemäß § 16 oder § 17 bereits durch einen anderen relevanten Steuerpflichtigen gemeldet worden sind. Er hat als Nachweis innerhalb von 30 Tagen ab dem Entstehen der Meldepflicht (§ 13) oder ab der Meldung durch den anderen relevanten Steuerpflichtigen die an diesen anderen relevanten Steuerpflichtigen vergebene Referenznummer an die österreichische zuständige Behörde gemäß § 18 Abs. 2 zu übermitteln.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40218664","since":"2020-07-01"} -->
+<!-- {"label":"§ 16","id":"NOR40273375","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **3. Hauptstück**
 **Inhalt und Form der Meldung**
 **Inhalt der Meldung einer meldepflichtigen Gestaltung**
 § 16. (1) Die Meldung einer meldepflichtigen Gestaltung hat Folgendes zu enthalten:
-- 1. Angaben zu allen beteiligten Intermediären und allen relevanten Steuerpflichtigen, einschließlich
+- 1. Angaben zu allen beteiligten Intermediären, ausgenommen jene, die nach § 11 Abs. 1 von der Meldepflicht befreit sind, und allen relevanten Steuerpflichtigen, einschließlich
   - a) Angaben zu deren Namen, Geburtsdatum, Geburtsort, steuerlicher Ansässigkeit und Steueridentifikationsnummer bei natürlichen Personen oder
   - b) Angaben zu deren Namen, Sitz oder Ort der Geschäftsleitung, steuerlicher Ansässigkeit und Steueridentifikationsnummer bei juristischen Personen oder Personenvereinigungen,
 - 2. die Angabe aller verbundenen Unternehmen des bzw. der relevanten Steuerpflichtigen,
 - 3. Einzelheiten zu den betroffenen Gestaltungsmerkmalen (§ 5 oder 6),
 - 4. eine Zusammenfassung des Inhalts der meldepflichtigen Gestaltung,
 - 5. sofern vorhanden eine Bezeichnung der meldepflichtigen Gestaltung, unter welcher die Gestaltung allgemein bekannt ist,
-- 6. eine abstrakte Beschreibung der relevanten Geschäftstätigkeiten, sofern diese Beschreibung nicht zur Preisgabe eines Handels-, Gewerbe- oder Berufsgeheimnisses oder eines Geschäftsverfahrens führt oder die Preisgabe dieser Informationen die öffentliche Ordnung verletzen würde,
+- 6. eine Beschreibung der relevanten Geschäftstätigkeiten, sowie alle sonstigen Informationen, die den zuständigen Behörden bei der Beurteilung eines Steuerrisikos helfen könnten, sofern diese weder zur Preisgabe eines Handels-, Gewerbe- oder Berufsgeheimnisses oder eines Geschäftsverfahrens noch zur Preisgabe von Informationen führen, die die öffentliche Ordnung verletzen würde,
 - 7. sofern vorhanden das Datum, an dem der erste Schritt zur Umsetzung der meldepflichtigen Gestaltung gemacht worden ist oder gemacht werden soll,
 - 8. Einzelheiten zu den nationalen Vorschriften, die die Grundlage der meldepflichtigen Gestaltung bilden,
 - 9. sofern vorhanden den Wert der meldepflichtigen Gestaltung,
 - 10. die Angabe des Mitgliedstaates der steuerlichen Ansässigkeit des bzw. der relevanten Steuerpflichtigen,
 - 11. die Angabe aller Mitgliedstaaten, die von der meldepflichtigen Gestaltung betroffen sind und
-- 12. Angaben zu allen anderen Personen, die von der meldepflichtigen Gestaltung betroffen sind oder potenziell betroffen sind, einschließlich des Mitgliedstaates ihrer steuerlichen Ansässigkeit.
+- 12. Angaben zu allen anderen Personen, die von der meldepflichtigen Gestaltung betroffen sind oder potenziell betroffen sind, einschließlich des Mitgliedstaates ihrer steuerlichen Ansässigkeit und ihrer von ihrem Ansässigkeitsmitgliedstaat erteilten Steueridentifikationsnummer.
 (2) Die Informationen gemäß Abs. 1 können in deutscher oder englischer Sprache übermittelt werden. Die Informationen gemäß Abs. 1 Z 3 bis 6 sind jedenfalls in englischer Sprache zu übermitteln.
 
 ## § 17
@@ -317,7 +318,9 @@ zu melden, wobei der frühest mögliche Zeitpunkt maßgebend ist.
 § 26. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40246198","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 27","id":"NOR40273376","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Inkrafttreten**
-§ 27. Dieses Bundesgesetz tritt mit 1. Juli 2020 in Kraft. § 7 Abs. 3 ist erstmals ab dem 1. Jänner 2023 anzuwenden.
+§ 27. (1) Dieses Bundesgesetz tritt mit 1. Juli 2020 in Kraft.
+(2) § 7 Abs. 3 ist erstmals ab dem 1. Jänner 2023 anzuwenden.
+(3) § 11 Abs. 1 und Abs. 2 und § 16 Abs. 1 Z 1, 6 und 12, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2025, sind erstmals ab dem 1. Jänner 2026 anzuwenden.
