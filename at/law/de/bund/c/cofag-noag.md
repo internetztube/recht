@@ -123,11 +123,12 @@ neu geordnet.
 (3) Zur Prüfung der mit einem Förderantrag begehrten Ansprüche durch die zuständige Abwicklungsstelle ist der Antragsteller verpflichtet, dieser ohne unnötigen Aufschub alle Auskünfte zu erteilen und diese aus eigenem über alle Änderungen zu informieren, die für die Beurteilung der begehrten Ansprüche von Bedeutung sein könnten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40263974","since":"2024-07-19"} -->
+<!-- {"label":"§ 10","id":"NOR40273776","since":"2025-12-24","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Fördervertrag**
 § 10. (1) Die Annahme eines Förderantrags durch den Bund hat durch förmliche schriftliche Erklärung oder durch Auszahlung der beantragten finanziellen Leistungen zu erfolgen.
 (2) Dem Antragsteller ist mitzuteilen, in welchem Umfang und aus welchen Gründen seinem Förderantrag auch nur teilweise nicht entsprochen wurde.
+(3) Der Bund kann aufgrund eines Fördervertrages zu gewährende finanzielle Leistungen mit fälligen Abgabenrückständen entsprechend §§ 1438ff ABGB aufrechnen. Die Forderungen müssen sich nach Maßgabe bestehender Vorschriften und Vereinbarungen richtig (unbestritten, klagbar oder behördlich festgestellt) und gleichartig (beides Geldforderungen) gegenüberstehen. Die Fälligkeit beider Forderungen muss bereits eingetreten sein und es dürfen der Aufrechnung keine sonstigen Hindernisse entgegenstehen. Für Zwecke der Durchführung der Aufrechnung sind die Abgabenbehörden verpflichtet, auf Anfrage die dafür erforderlichen Auskünfte zu erteilen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40263975","since":"2024-07-19"} -->
@@ -163,6 +164,13 @@ neu geordnet.
 Der Rückerstattungsanspruch vermindert sich um jene Beträge, die vom Vertragspartner darauf bereits an die COFAG oder den Bund geleistet wurden.
 (3) Der Vertragspartner kann gegen den Rückerstattungsanspruch mit seinen vollstreckbaren Ansprüchen aufrechnen, die ihm aus einem Fördervertrag gegen die COFAG oder aus welchem Rechtstitel auch immer gegen den Bund zustehen.
 
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40273779","since":"2025-12-24","amended_by":"BGBl. I Nr. 98/2025"} -->
+
+**Rückwirkendes Ereignis**
+§ 14a. (1) Die Festsetzung einer Rückerstattung stellt ein rückwirkendes Ereignis im Sinne des § 295a BAO für die Festsetzung der Einkommen- oder Körperschaftsteuer dar. Gleiches gilt für den Bescheid, mit dem die vollständige Entrichtung im Sinne des § 14 Abs. 2 letzter Satz festgestellt wird.
+(2) Zivilrechtliche Entscheidungen oder Vereinbarungen, die zu einer Änderung des Rückerstattungsanspruches führen, gelten ebenso als rückwirkendes Ereignis im Sinne des § 295a BAO. Zur Sicherstellung der Einhaltung der beihilfenrechtlichen Obergrenze gemäß der in § 2 Abs. 9 Z 16 genannten Verordnung ist bei der Überprüfung der Auswirkungen des rückwirkenden Ereignisses der gesamte Unternehmensverbund miteinzubeziehen. Als Unternehmensverbund gelten die verbundenen Unternehmen gemäß Art. 3 Abs. 3 des Anhangs I zur Verordnung (EU) Nr. 651/2014 (Allgemeine Gruppenfreistellungsverordnung – AGVO) mit Sitz oder Betriebsstätte in Österreich.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40263979","since":"2024-07-19"} -->
 
@@ -175,12 +183,13 @@ Der Rückerstattungsanspruch vermindert sich um jene Beträge, die vom Vertragsp
 (4) Abweichend von § 207 und § 208 BAO beträgt die Verjährungsfrist für den Rückerstattungsanspruch zehn Jahre und beginnt frühestens mit 1. August 2024 zu laufen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40263980","since":"2024-07-19"} -->
+<!-- {"label":"§ 16","id":"NOR40273777","since":"2025-12-24","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Verzinsung der Rückerstattung**
-§ 16. (1) Der Rückerstattungsbetrag ist ab dem Zeitpunkt der Auszahlung bis zur Bekanntgabe des Festsetzungsbescheides mit einem Zinssatz von zwei Prozentpunkten über dem Basiszinssatz pro Jahr zu verzinsen. Abweichend davon ist der Rückerstattungsbetrag ab dem Zeitpunkt der Auszahlung bis zur Entrichtung mit einem Zinssatz von einem Prozentpunkt über dem Basiszinssatz pro Jahr zu verzinsen, soweit es sich um einen Betrag gemäß § 14 Abs. 2 Z 2 handelt. Stundungs- und Aussetzungszinsen (§ 212, § 212a BAO) gehen dieser Verzinsung insoweit vor.
+§ 16. (1) Der Rückerstattungsbetrag ist ab dem Zeitpunkt der Auszahlung bis zur Bekanntgabe des Festsetzungsbescheides mit einem Zinssatz von zwei Prozentpunkten über dem Basiszinssatz pro Jahr zu verzinsen. Abweichend davon ist der Rückerstattungsbetrag ab dem Zeitpunkt der Auszahlung bis zur Entrichtung mit einem Zinssatz von einem Prozentpunkt über dem Basiszinssatz pro Jahr zu verzinsen, soweit es sich um einen Betrag gemäß § 14 Abs. 2 Z 2 handelt. Stundungs- und Aussetzungszinsen (§ 212, § 212a BAO) gehen dieser Verzinsung insoweit vor. Im Falle der Entrichtung von Beträgen gemäß § 14 Abs. 2 letzter Satz vor Bekanntgabe des Festsetzungs- oder Feststellungsbescheides erstreckt sich der Verzinsungszeitraum vom Zeitpunkt der Auszahlung bis zur Entrichtung dieser Beträge.
 (2) Im Fall mehrerer Auszahlungsteilbeträge ist jeder Teilbetrag ab dem Zeitpunkt der jeweiligen Zahlungsanweisung der BHAG zu verzinsen. Wurde nach der Zahlung des ersten Auszahlungsteilbetrages von der COFAG ein negativer Auszahlungsteilbetrag (§ 2 Abs. 6) oder ein Betrag aus einer Rückforderung bzw. eine Saldierung auf null nach Verrechnung (§ 2 Abs. 7) bekannt gegeben, beginnt die Verzinsung mit dem Zeitpunkt dieser Bekanntgabe.
 (3) Die Zinsen sind Nebenansprüche im Sinn des § 3 Abs. 2 BAO und mit Bescheid festzusetzen. Zinsen, die den Betrag von 50 Euro nicht erreichen, sind nicht festzusetzen.
+(4) Das Recht, Zinsen festzusetzen, verjährt gleichzeitig mit dem Recht auf Festsetzung der Rückerstattung (§ 15 Abs. 4).
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40263981","since":"2024-07-19"} -->
@@ -251,10 +260,11 @@ Der Rückerstattungsanspruch vermindert sich um jene Beträge, die vom Vertragsp
 § 24. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden. Dies gilt nicht für Verweise auf § 2 Abs. 2 Z 7, § 2a und § 3b Abs. 1 ABBAG-Gesetz sowie auf § 3 des Bundesgesetzes, mit dem Förderungen des Bundes aufgrund der COVID19-Pandemie an das steuerliche Wohlverhalten geknüpft werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40263989","since":"2024-07-19"} -->
+<!-- {"label":"§ 25","id":"NOR40273778","since":"2025-12-24","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Inkrafttreten**
-§ 25. Dieses Bundesgesetz tritt am Tag nach seiner Kundmachung in Kraft.
+§ 25. (1) Dieses Bundesgesetz tritt am Tag nach seiner Kundmachung in Kraft.
+(2) §§ 10 Abs. 3, 14a, 16 Abs. 1 letzter Satz und 16 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2025, sind erstmals ab dem 1. Jänner 2026 anzuwenden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40263990","since":"2024-07-19"} -->
