@@ -539,13 +539,15 @@ je nachdem, welcher Zeitraum kürzer ist.
 § 61. Der Ausdruck „spezifizierte Versicherungsgesellschaft“ bedeutet einen Rechtsträger, bei dem es sich um eine Versicherungsgesellschaft (oder die Holdinggesellschaft einer Versicherungsgesellschaft) handelt, die einen rückkaufsfähigen Versicherungsvertrag oder einen Rentenversicherungsvertrag abschließt oder zur Leistung von Zahlungen in Bezug auf einen solchen Vertrag verpflichtet ist.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40218477","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
+<!-- {"label":"§ 62","id":"NOR40273349","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **2. Abschnitt**
 **Der Begriff „nicht meldendes Finanzinstitut“**
 **Nicht meldendes Finanzinstitut**
 § 62. Der Ausdruck „nicht meldendes Finanzinstitut“ bedeutet ein Finanzinstitut, bei dem es sich um Folgendes handelt:
-- 1. einen staatlichen Rechtsträger, eine internationale Organisation oder eine Zentralbank, außer bei Zahlungen, die aus einer Verpflichtung in Zusammenhang mit gewerblichen Finanzaktivitäten stammen, die denen einer spezifizierten Versicherungsgesellschaft, eines Verwahr- oder eines Einlageninstituts entsprechen,
+- 1. einen staatlichen Rechtsträger, eine internationale Organisation oder eine Zentralbank, außer
+  - a) bei Zahlungen, die aus einer Verpflichtung in Zusammenhang mit gewerblichen Finanzaktivitäten stammen, die denen einer spezifizierten Versicherungsgesellschaft, eines Verwahr- oder eines Einlageninstituts entsprechen, oder
+  - b) bei der Führung digitaler Zentralbankwährungen für Kontoinhaber, bei denen es sich nicht um Finanzinstitute, staatliche Rechtsträger, internationale Organisationen oder Zentralbanken handelt.
 - 2. einen Altersvorsorgefonds mit breiter Beteiligung, einen Altersvorsorgefonds mit geringer Beteiligung, einen Pensionsfonds eines staatlichen Rechtsträgers, einer internationalen Organisation oder einer Zentralbank oder einen qualifizierten Kreditkartenanbieter,
 - 3. einen sonstigen Rechtsträger, bei dem ein geringes Risiko besteht, dass er zur Steuerhinterziehung missbraucht wird und der im Wesentlichen ähnliche Eigenschaften wie die in Z 1 und Z 2 genannten Rechtsträger aufweist, sofern sein Status als nicht meldendes Finanzinstitut dem Zweck dieses Gesetzes nicht entgegensteht. Der Bundesminister für Finanzen ist ermächtigt mit Verordnung festzulegen, welche Rechtsträger diese Voraussetzungen erfüllen.
 - 4. einen ausgenommenen Organismus für gemeinsame Anlagen oder
@@ -704,10 +706,10 @@ je nachdem, welcher Zeitraum kürzer ist.
   - d) die Eröffnung des Finanzkontos – außer für die Zwecke dieses Gesetzes – keine Bereitstellung neuer, zusätzlicher oder geänderter Kundeninformationen durch den Kontoinhaber erfordert.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40174227","since":"2016-01-01"} -->
+<!-- {"label":"§ 80","id":"NOR40273359","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Neukonto**
-§ 80. Der Ausdruck „Neukonto“ bedeutet ein von einem meldenden Finanzinstitut geführtes Finanzkonto, das am oder nach dem 1. Oktober 2016 eröffnet wird, sofern es nicht als bestehendes Konto gemäß § 79 Z 2 behandelt wird.
+§ 80. Der Ausdruck „Neukonto“ bedeutet ein von einem meldenden Finanzinstitut geführtes Finanzkonto, das am oder nach dem 1. Oktober 2016 eröffnet wird, sofern es nicht als bestehendes Konto gemäß § 79 Z 2 behandelt wird, oder, wenn das Konto ausschließlich kraft der Änderungen dieses Gesetzes als Finanzkonto behandelt wird, das am oder nach dem 1. Jänner 2026 eröffnet wird.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40174228","since":"2016-01-01"} -->
@@ -978,10 +980,16 @@ macht sich eines Finanzvergehens schuldig und ist mit Geldstrafe bis zu 200 000 
 (2) Wer die Tat nach Abs. 1 grob fahrlässig begeht, ist mit Geldstrafe bis zu 10 000 Euro zu bestrafen.
 
 ## § 108a
-<!-- {"label":"§ 108a","id":"NOR40218480","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
+<!-- {"label":"§ 108a","id":"NOR40273368","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
+
+**Verletzung der Pflichten der Kontoinhaber und der sonstigen Kunden**
+§ 108a. Wer vorsätzlich entgegen § 5a die erforderlichen Unterlagen und Informationen dem meldenden Finanzinstitut nicht, nicht richtig oder nicht vollständig zur Verfügung stellt, macht sich einer Finanzordnungswidrigkeit schuldig und ist mit einer Geldstrafe bis zu 5 000 Euro zu bestrafen.
+
+## § 108b
+<!-- {"label":"§ 108b","id":"NOR40273365","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Missbrauch**
-§ 108a. (1) Durch Missbrauch von Gestaltungsmöglichkeiten des privaten Rechts kann die Meldepflicht nicht umgangen werden.
+§ 108b. (1) Durch Missbrauch von Gestaltungsmöglichkeiten des privaten Rechts kann die Meldepflicht nicht umgangen werden.
 (2) Missbrauch liegt vor, wenn eine rechtliche Gestaltung, die einen oder mehrere Schritte umfassen kann, oder eine Abfolge rechtlicher Gestaltungen im Hinblick auf die wirtschaftliche Zielsetzung unangemessen ist. Unangemessen sind solche Gestaltungen, die unter Außerachtlassung der damit verbundenen Umgehung einer Meldung gemäß § 3 nicht mehr sinnvoll erscheinen, weil der wesentliche Zweck in der Vermeidung der Meldung gemäß § 3 besteht.
 (3) Wird ein meldendes Finanzinstitut von einem behördlich festgestellten „Missbrauch“ informiert, so ist die Meldung gemäß § 3 so zu erstellen, wie sie bei einer den wirtschaftlichen Vorgängen, Tatsachen und Verhältnissen angemessenen rechtlichen Gestaltung zu erstellen wäre.
 
@@ -1050,7 +1058,7 @@ macht sich eines Finanzvergehens schuldig und ist mit Geldstrafe bis zu 200 000 
 § 116. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40264227","since":"2024-07-20","amended_by":"BGBl. I Nr. 107/2024"} -->
+<!-- {"label":"§ 117","id":"NOR40273367","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2016 in Kraft.
@@ -1059,6 +1067,8 @@ macht sich eines Finanzvergehens schuldig und ist mit Geldstrafe bis zu 200 000 
 (4) § 4 Abs. 3, § 5 Abs. 2, § 11 Abs. 2, § 11 Abs. 3, § 15, § 22 Abs. 3 und § 111, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2019, treten mit 1. Jänner 2020 in Kraft.
 (5) § 3 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
 (6) § 7a und § 108 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(7) §§ 1, 1a, 3, 4, 4a, 5, 5a, 6, 46, 58, 59, 60, 61a, 61b, 61c, 61d, 61e, 61f, 72, 79, 87, 89, 107, 108 und 112, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2025, treten mit 1. Jänner 2026 in Kraft.
+(8) § 92 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2025 tritt mit 10. Juli 2027 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40189929","since":"2016-12-31"} -->
