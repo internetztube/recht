@@ -30,7 +30,7 @@ language_status: "official"
 (4) Die Zusammenarbeit nach dem Finanzstrafzusammenarbeitsgesetz (FinStrZG), BGBl I Nr. 105/2014, sowie die justizielle Zusammenarbeit nach dem Auslieferungs- und Rechtshilfegesetz (ARHG), BGBl. Nr. 529/1979, nach dem Bundesgesetz über die justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union (EUJZG), BGBl. I Nr. 36/2004, oder nach zwischenstaatlichen Vereinbarungen bleiben unberührt.(5) Soweit dieses Bundesgesetz nicht etwas anderes bestimmt, richtet sich die Beschaffung erbetener Informationen oder die Durchführung erbetener behördlicher Ermittlungen nach den Vorschriften des Amtshilfe-Durchführungsgesetzes – ADG, BGBl. I Nr. 102/2009.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40246208","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40273390","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieses Bundesgesetzes bedeutet der Ausdruck
@@ -60,7 +60,7 @@ language_status: "official"
   - a) sie werden von bzw. im Namen der Regierung oder der Steuerbehörde eines Mitgliedstaats oder einer gebiets- oder verwaltungsmäßigen Gliederungseinheit eines Mitgliedstaats, einschließlich der lokalen Behörden, erteilt bzw. getroffen, geändert oder erneuert, unabhängig davon, ob sie tatsächlich verwendet werden,
   - b) sie werden für eine bestimmte Person oder eine Gruppe von Personen erteilt bzw. getroffen, geändert oder erneuert, und diese Person oder Gruppe von Personen kann sich darauf berufen,
   - c) sie betreffen die Auslegung oder Anwendung einer Rechts- oder Verwaltungsvorschrift zur Handhabung oder Durchsetzung der Steuergesetze eines Mitgliedstaats oder seiner gebiets- oder verwaltungsmäßigen Gliederungseinheiten, einschließlich der lokalen Behörden,
-  - d) sie beziehen sich auf eine grenzüberschreitende Transaktion oder auf die Frage, ob durch die Tätigkeiten, denen eine Person in einem anderen Staat oder Gebiet nachgeht, eine Betriebsstätte gegründet wird oder nicht, und
+  - d) sie beziehen sich auf eine grenzüberschreitende Transaktion oder auf die Frage, ob durch die Tätigkeiten, denen eine Person in einem anderen Staat oder Gebiet nachgeht, eine Betriebsstätte gegründet wird oder nicht,, oder auf die Frage, ob eine natürliche Person in dem Mitgliedstaat, der den Vorbescheid erteilt, steuerlich ansässig ist oder nicht, und
   - e) sie werden vor den Transaktionen oder den Tätigkeiten in dem anderen Staat oder Gebiet, die möglicherweise als Gründung einer Betriebsstätte zu betrachten sind, oder vor Abgabe der Steuererklärung für den Zeitraum, in dem die Transaktion bzw. die Transaktionen oder Tätigkeiten erfolgten, erteilt bzw. getroffen, geändert oder erneuert.
 Die grenzüberschreitende Transaktion kann unter anderem Investitionen, die Bereitstellung von Waren, Dienstleistungen oder Kapital oder den Einsatz materieller oder immaterieller Güter umfassen, wobei der Empfänger des grenzüberschreitenden Vorbescheids nicht unmittelbar beteiligt sein muss;
 - 17. „Vorabverständigungen über die Verrechnungspreisgestaltung“ Vereinbarungen, Mitteilungen oder andere Instrumente oder andere Maßnahmen mit ähnlicher Wirkung – auch wenn sie im Zuge einer Steuerprüfung getroffen, geändert oder erneuert werden –, sofern sie die folgenden Voraussetzungen erfüllen:
@@ -69,16 +69,18 @@ Die grenzüberschreitende Transaktion kann unter anderem Investitionen, die Bere
   - c) sie legen im Vorfeld grenzüberschreitender Transaktionen zwischen verbundenen Unternehmen geeignete Kriterien zur Bestimmung der Verrechnungspreise für die betreffenden Transaktionen fest oder regeln die Zuweisung von Gewinnen an eine Betriebsstätte;
 - 18. „grenzüberschreitende Transaktion“
   - a) für Zwecke der Z 16 eine Transaktion oder Reihe von Transaktionen, bei der
-    - - nicht alle an der Transaktion oder Reihe von Transaktionen beteiligten Parteien in dem den grenzüberschreitenden Vorbescheid erteilenden, ändernden oder erneuernden Mitgliedstaat steuerlich ansässig sind,
-    - - eine der an der Transaktion oder Reihe von Transaktionen beteiligten Parteien gleichzeitig in mehreren Staaten oder Gebieten steuerlich ansässig ist,
-    - - eine der an der Transaktion oder Reihe von Transaktionen beteiligten Parteien über eine Betriebsstätte Geschäftstätigkeiten in einem anderen Staat oder Gebiet nachgeht und die Transaktion oder Reihe von Transaktionen Teil der Geschäftstätigkeiten der Betriebsstätte ist oder deren gesamte Geschäftstätigkeiten ausmachen. Bei einer grenzüberschreitenden Transaktion oder Reihe von grenzüberschreitenden Transaktionen kann es sich auch um Vorkehrungen handeln, die von einer Person in Bezug auf Geschäftstätigkeiten in einem anderen Staat oder Gebiet getroffen werden, denen sie über eine Betriebsstätte nachgeht, oder
-    - - es sich um eine Transaktion oder Reihe von Transaktionen handelt, die grenzübergreifende Auswirkungen haben;
+    - – nicht alle an der Transaktion oder Reihe von Transaktionen beteiligten Parteien in dem den grenzüberschreitenden Vorbescheid erteilenden, ändernden oder erneuernden Mitgliedstaat steuerlich ansässig sind,
+    - – eine der an der Transaktion oder Reihe von Transaktionen beteiligten Parteien gleichzeitig in mehreren Staaten oder Gebieten steuerlich ansässig ist,
+    - – eine der an der Transaktion oder Reihe von Transaktionen beteiligten Parteien über eine Betriebsstätte Geschäftstätigkeiten in einem anderen Staat oder Gebiet nachgeht und die Transaktion oder Reihe von Transaktionen Teil der Geschäftstätigkeiten der Betriebsstätte ist oder deren gesamte Geschäftstätigkeiten ausmachen. Bei einer grenzüberschreitenden Transaktion oder Reihe von grenzüberschreitenden Transaktionen kann es sich auch um Vorkehrungen handeln, die von einer Person in Bezug auf Geschäftstätigkeiten in einem anderen Staat oder Gebiet getroffen werden, denen sie über eine Betriebsstätte nachgeht, oder
+    - – es sich um eine Transaktion oder Reihe von Transaktionen handelt, die grenzübergreifende Auswirkungen haben;
   - b) für Zwecke der Z 17 eine Transaktion oder Reihe von Transaktionen, an denen verbundene Unternehmen beteiligt sind, die nicht alle im Gebiet ein und desselben Staates oder Gebiets steuerlich ansässig sind oder bei denen eine Transaktion oder Reihe von Transaktionen grenzübergreifende Auswirkungen hat bzw. haben;
 - 19. „verbundenes Unternehmen“ für Zwecke der Z 17, 18 lit. b und 21 ein Unternehmen, das unmittelbar oder mittelbar an der Geschäftsleitung, der Kontrolle oder dem Kapital eines anderen Unternehmens beteiligt ist oder ein Unternehmen, bei dem ein und dieselbe Person unmittelbar oder mittelbar an der Geschäftsleitung, der Kontrolle oder dem Kapital beider Unternehmen beteiligt ist;
 - 20. „Unternehmen“ für Zwecke der Z 17, 18 und 19 jede Form von Geschäftstätigkeit;
 - 21. „Verrechnungspreise“ für Zwecke der Z 17 Preise, zu denen ein Unternehmen materielle oder immaterielle Güter auf verbundene Unternehmen überträgt oder Dienstleistungen für ein verbundenes Unternehmen erbringt.
 - 22. „gemeinsame Prüfung“ bezeichnet behördliche Ermittlungen, die gemeinsam von den zuständigen Behörden von zwei oder mehr Mitgliedstaaten und in Bezug auf eine oder mehrere Personen von gemeinsamem oder ergänzendem Interesse für die zuständigen Behörden dieser Mitgliedstaaten durchgeführt werden.
 - 23. „Datenschutzverletzung“ bezeichnet eine Sicherheitsverletzung im Bereich der EUAmtshilfe, die infolge vorsätzlicher rechtswidriger Handlungen, einer Fahrlässigkeit oder eines Unfalls zur Vernichtung, zum Verlust oder zur Veränderung von Informationen oder zu einem Vorfall des unangemessenen oder unbefugten Zugangs zu bzw. der unangemessenen oder unbefugten Offenlegung oder Nutzung von Informationen, unter anderem von übermittelten, gespeicherten oder auf sonstige Weise verarbeiteten personenbezogenen Daten, führt. Eine Verletzung des Datenschutzes kann die Vertraulichkeit, Verfügbarkeit und Integrität der Daten betreffen.
+- 24. „Dividenden von Unternehmen, deren Anteile nicht in einem Bankdepotkonto verwahrt werden“ bezeichnet Dividenden oder sonstige in Österreich als Dividenden behandelte Einkünfte, die auf ein anderes Konto als ein Verwahrkonto im Sinne von § 73 Gemeinsamer Meldestandard-Gesetz – GMSG, BGBl. I. Nr. 116/2015, eingezahlt oder diesem gutgeschrieben werden.
+- 25. „Lebensversicherungsprodukte, die nicht von anderen Rechtsakten der Union über den Austausch von Informationen oder vergleichbare Maßnahmen erfasst sind“ sind für Zwecke des § 7 Abs. 1 Z 3 Versicherungsverträge, mit Ausnahme von rückkaufsfähigen Versicherungsverträgen, die gemäß § 77 GMSG, BGBl. I. Nr. 116/2015, meldepflichtig sind und bei denen Leistungen aus den Verträgen im Todesfall eines Versicherungsnehmers zu zahlen sind.
 (2) Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter.
 
 ## § 3
@@ -357,7 +359,7 @@ Die ersuchende Behörde übermittelt, soweit bekannt, Name und Anschrift jeder P
 § 21. Dieses Bundesgesetz steht der Anwendung bi- oder multilateraler Abkommen oder Verwaltungsübereinkommen mit anderen Mitgliedstaaten, die eine über den Rahmen der Amtshilferichtlinie hinausgehende umfassende Zusammenarbeit vorsehen, nicht entgegen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40246219","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 22","id":"NOR40273855","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Inkrafttreten**
 § 22. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2013 in Kraft. Zugleich tritt das EG-Amtshilfegesetz – EG-AHG, BGBl. Nr. 657/1994, außer Kraft. § 7 ist erstmals ab dem 1. Jänner 2015 anzuwenden.
