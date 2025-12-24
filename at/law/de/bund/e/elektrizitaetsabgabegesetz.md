@@ -96,7 +96,7 @@ Für Vorgänge nach dem 31. Dezember 2025 und vor dem 1. Jänner 2027 beträgt d
 § 6a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen und nicht anderes bestimmt wird, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40258735","since":"2024-01-01","amended_by":"BGBl. I Nr. 201/2023"} -->
+<!-- {"label":"§ 7","id":"NOR40273847","since":"2025-12-24","amended_by":"BGBl. I Nr. 95/2025"} -->
 
 **Inkrafttreten**
 § 7. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Mai 1996 anzuwenden.
@@ -118,6 +118,10 @@ Der Bundesminister für Finanzen hat eine Verschiebung dieses Zeitpunktes im Bun
 - 2. für Mengen an Bahnstrom nach § 2 Abs. 1 Z 5 3. Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, die nach § 2 Abs. 1 Z 5 erster Halbsatz in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2021 nicht erfasst werden.
 Soweit für nach § 2 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022 befreiten Bahnstrom die Abgabe bereits entrichtet wurde, erfolgt die Befreiung im Wege einer Vergütung an das Eisenbahnunternehmen unter Anwendung der für sonstige Vergütungsfälle vorgesehenen Verfahren. Abs. 8 zweiter und dritter Satz gilt sinngemäß.
 (15) § 5 Abs. 4 und § 7 Abs. 11 und 12, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 201/2023 treten mit 1. Jänner 2024 in Kraft. § 5 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 201/2023 ist erstmalig auf Abgabenerklärungen anzuwenden, die einen Veranlagungszeitraum betreffen, der nach dem 31. Dezember 2022 endet.
+(16) Abweichend von § 4 Abs. 2 beträgt die Abgabe für Vorgänge nach dem 31. Dezember 2025 und vor dem 1. Jänner 2027
+- 1. 0,001 Euro je kWh für die Lieferung von elektrischer Energie an natürliche Personen, die nach dem 31. Dezember 2025 die Voraussetzungen gemäß § 4 Abs. 1 Stromkostenzuschussgesetz, BGBl. I Nr. 156/2022 in der Fassung BGBl. I Nr. 199/2023 (SKZG) erfüllen,
+- 2. 0,0082 Euro je kWh für sonstige Lieferungen von elektrischer Energie sowie den Verbrauch von elektrischer Energie gemäß § 1 Abs. 1 Z 2.
+(17) Für Vorgänge nach dem 31. Dezember 2025 und vor dem 1. Jänner 2027 beträgt der Vergütungsbetrag abweichend von § 4 Abs. 3 zweiter Satz 0,0064 Euro je kWh. Für Vorgänge nach dem 31. Dezember 2024 und vor dem im ersten Satz genannten Zeitraum bleibt der Vergütungsanspruch nach § 4 Abs. 3 zweiter Satz für zum Steuersatz von 0,015 Euro je kWh (§ 4 Abs. 2) versteuerten Bahnstrom aufrecht.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12054997","since":"1996-06-01"} -->
