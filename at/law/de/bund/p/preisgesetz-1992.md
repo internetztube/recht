@@ -13,26 +13,25 @@ language_status: "official"
 # Preisgesetz 1992
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40093635","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 1","id":"NOR40273296","since":"2025-12-24","amended_by":"BGBl. I Nr. 92/2025"} -->
 
 **Artikel I**
 **(Verfassungsbestimmung)**
-(1) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie im Artikel II des Preisgesetzes 1992, BGBl. Nr. 145, in der Fassung der Z 2 bis 6 des Bundesgesetzes, mit dem das Preisgesetz 1992 geändert wird, BGBl. I Nr. 143/1998, enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von Bundesbehörden versehen werden.
-(Anm.: Abs. 2 und 3 durch Art. 2 § 2 Abs. 2 Z 41, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
-(4) Mit der Vollziehung dieses Artikels ist die Bundesregierung betraut.
+(1) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie im Artikel II des Preisgesetzes 1992, BGBl. Nr. 145, in der Fassung des Bundesgesetzes, mit dem das Preisgesetz 1992 geändert wird, BGBl. I Nr. 92/2025, enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von Bundesbehörden besorgt werden.
+(2) Mit der Vollziehung dieses Artikels ist die Bundesregierung betraut.
 
 ## Art. 2 § 1
-<!-- {"label":"Art. 2 § 1","id":"NOR40013093","since":"2000-08-10","amended_by":"BGBl. I Nr. 121/2000"} -->
+<!-- {"label":"Art. 2 § 1","id":"NOR40273297","since":"2025-12-24","amended_by":"BGBl. I Nr. 92/2025"} -->
 
 **Artikel II**
 **Geltungsbereich**
-§ 1. Die Preise für Sachgüter und Leistungen, ausgenommen für die Lieferung elektrischer Energie und Erdgas, unterliegen diesem Bundesgesetz. Es gilt aber nur insoweit, als nicht besondere bundesgesetzliche Vorschriften bestehen.
+§ 1. Die Preise für Sachgüter und Leistungen unterliegen diesem Bundesgesetz. Es gilt aber nur insoweit, als nicht besondere bundesgesetzliche und europarechtliche Vorschriften bestehen.
 
 ## Art. 2 § 2
-<!-- {"label":"Art. 2 § 2","id":"NOR40013094","since":"2000-08-10","amended_by":"BGBl. I Nr. 121/2000"} -->
+<!-- {"label":"Art. 2 § 2","id":"NOR40273298","since":"2025-12-24","amended_by":"BGBl. I Nr. 92/2025"} -->
 
 **Bestimmung von Preisen für Sachgüter und Leistungen**
-§ 2. (1) Für Sachgüter, für die Lenkungs- oder Bewirtschaftungsmaßnahmen gemäß den jeweils geltenden bundesgesetzlichen Vorschriften getroffen werden, ausgenommen für die Lieferung elektrischer Energie und Erdgas, kann die Behörde für die Dauer dieser Maßnahmen volkswirtschaftlich gerechtfertigte Preise bestimmen. Dies gilt auch für mit solchen Sachgütern zusammenhängende Nebenleistungen.
+§ 2. (1) Für Sachgüter, für die Lenkungs- oder Bewirtschaftungsmaßnahmen gemäß den jeweils geltenden bundesgesetzlichen und europarechtlichen Vorschriften getroffen werden, kann die Behörde für die Dauer dieser Maßnahmen volkswirtschaftlich gerechtfertigte Preise bestimmen. Dies gilt auch für mit solchen Sachgütern zusammenhängende Nebenleistungen.
 (2) Für Sachgüter und Leistungen, die keinen gesetzlichen Lenkungs- oder Bewirtschaftungsvorschriften unterliegen und bei denen eine Störung der Versorgung unmittelbar droht oder bereits eingetreten ist, können volkswirtschaftlich gerechtfertigte Preise bestimmt werden, sofern diese Störung
 - 1. keine saisonale Verknappungserscheinung darstellt und
 - 2. durch marktkonforme Maßnahmen nicht, nicht rechtzeitig oder nur mit unverhältnismäßigen Mitteln abgewendet oder behoben werden kann.
@@ -51,32 +50,42 @@ Eine solche Preisbestimmung ist nur während der Geltungsdauer einer Verordnung 
 (3) Der Bundesminister für Wirtschaft und Arbeit kann zur Sicherstellung einer volkswirtschaftlich erforderlichen, kostenorientierten und auf eine bestmögliche Kapazitätsauslastung gerichteten Tätigkeit der Fernwärmeversorgungsunternehmen durch Verordnung Tarifgrundsätze und Tarifstrukturen festlegen. Dabei ist die wirtschaftliche Nutzung der vorhandenen Energiequellen und ein gesamtwirtschaftlich optimaler Energieeinsatz anzustreben.
 
 ## Art. 2 § 4
-<!-- {"label":"Art. 2 § 4","id":"NOR40013096","since":"2000-08-10","amended_by":"BGBl. I Nr. 121/2000"} -->
+<!-- {"label":"Art. 2 § 4","id":"NOR40273299","since":"2025-12-24","amended_by":"BGBl. I Nr. 92/2025"} -->
 
-§ 4. Werden für im § 3 Abs. 2 genannte Sachgüter keine Preise bestimmt, so kann der Bundesminister für Wirtschaft und Arbeit Fernwärmeversorgungsunternehmen durch Verordnung oder Bescheid verpflichten, dem Bundesministerium für Wirtschaft und Arbeit regelmäßig jene betriebswirtschaftlichen Daten zu melden, die zur Überprüfung der volkswirtschaftlichen Rechtfertigung der jeweils geforderten Preise erforderlich sind.
+§ 4. Werden für im § 3 Abs. 2 genannte Sachgüter keine Preise bestimmt, so kann die Behörde Fernwärmeversorgungsunternehmen durch Verordnung oder Bescheid verpflichten, der Behörde regelmäßig jene betriebswirtschaftlichen Daten zu melden, die zur Überprüfung der volkswirtschaftlichen Rechtfertigung der jeweils geforderten Preise erforderlich sind.
 
 ## Art. 2 § 5
-<!-- {"label":"Art. 2 § 5","id":"NOR12078369","since":"1992-06-01"} -->
+<!-- {"label":"Art. 2 § 5","id":"NOR40273300","since":"2025-12-24","amended_by":"BGBl. I Nr. 92/2025"} -->
 
-§ 5. (1) Der Bundesminister für wirtschaftliche Angelegenheiten hat auf Antrag zu untersuchen, ob der von einem oder mehreren im Antrag zu bezeichnenden Unternehmen für ein Sachgut oder eine Leistung geforderte Preis oder eine vorgenommene Preiserhöhung die internationale Preisentwicklung bei dem betreffenden Sachgut oder bei der betreffenden Leistung, den allgemeinen Preisindex des betreffenden Wirtschaftszweiges oder die allgemeine Preiserhöhung dieses Wirtschaftszweiges in einem ungewöhnlichen Maße übersteigt.
+§ 5. (1) Die Behörde hat auf Antrag zu untersuchen, ob der von einem oder mehreren im Antrag zu bezeichnenden Unternehmen für ein Sachgut oder eine Leistung, mit Ausnahme von Strom und Gas, geforderte Preis oder eine vorgenommene Preiserhöhung die internationale Preisentwicklung bei dem betreffenden Sachgut oder bei der betreffenden Leistung, mit Ausnahme von Strom und Gas, den allgemeinen Preisindex des betreffenden Wirtschaftszweiges oder die allgemeine Preiserhöhung dieses Wirtschaftszweiges in einem ungewöhnlichen Maße übersteigt.
 (2) Anträge gemäß Abs. 1 können von jeder der im § 9 Abs. 2 genannten Stellen gestellt werden.
 (3) Für die auf Grund eines Antrages gemäß Abs. 1 durchzuführende Untersuchung gelten die Verfahrensbestimmungen des § 10 mit Ausnahme des Abs. 3 sinngemäß.
-(4) Der Bundesminister für wirtschaftliche Angelegenheiten kann das Ergebnis der Untersuchung gemäß Abs. 1 und der Begutachtung durch die Preiskommission unter Bedachtnahme auf § 13 im „Amtsblatt zur Wiener Zeitung“ veröffentlichen.
-(5) Läßt sich aus einer Untersuchung nach Abs. 1 schließen, daß ein oder mehrere Unternehmer eine ungerechtfertigte Preispolitik verfolgen, so kann die Behörde für die Dauer von sechs Monaten volkswirtschaftlich gerechtfertigte Preise bestimmen, wenn der festgestellte Mißstand durch marktkonforme Maßnahmen nicht beseitigt werden kann.
+(4) Die Behörde kann das Ergebnis der Untersuchung gemäß Abs. 1 und der Begutachtung durch die Preiskommission unter Bedachtnahme auf § 13 auf der Homepage des Bundesministeriums für Wirtschaft, Energie und Tourismus veröffentlichen.
+(5) Läßt sich aus einer Untersuchung nach Abs. 1 schließen, daß ein oder mehrere Unternehmer eine ungerechtfertigte Preispolitik verfolgen, so kann die Behörde nach Maßgabe besonderer bundesgesetzlicher und europarechtlicher Vorschriften für die Dauer von sechs Monaten volkswirtschaftlich gerechtfertigte Preise bestimmen, wenn der festgestellte Mißstand durch marktkonforme Maßnahmen nicht beseitigt werden kann.
 (6) Hat das Kartellgericht einen Mißbrauch einer marktbeherrschenden Stellung nach § 35 des Kartellgesetzes untersagt, so kann die Behörde für das betreffende Sachgut oder die betreffende Leistung für die Dauer von höchstens sechs Monaten einen volkswirtschaftlich gerechtfertigten Preis bestimmen, es sei denn, der betreffende Unternehmer beweist, daß der vom Kartellgericht festgestellte Mißbrauch nicht mehr vorliegt.
 
 ## Art. 2 § 5a
-<!-- {"label":"Art. 2 § 5a","id":"NOR12091571","since":"1999-04-02","amended_by":"BGBl. I Nr. 50/1999"} -->
+<!-- {"label":"Art. 2 § 5a","id":"NOR40273301","since":"2025-12-24","amended_by":"BGBl. I Nr. 92/2025"} -->
 
-§ 5a. (Verfassungsbestimmung) (1) Besteht bei Erdöl und seinen Derivaten auf Grund bestimmter, belegbarer Tatsachen Grund zur Annahme, daß der von einem oder mehreren Unternehmen dafür geforderte Preis oder eine vorgenommene Preiserhöhung die internationale Preisentwicklung in einem ungewöhnlichen Maße übersteigt, hat der Bundesminister für wirtschaftliche Angelegenheiten von Amts wegen zu untersuchen, ob der geforderte Preis oder die vorgenommene Preiserhöhung auf eine ungerechtfertigte Preispolitik eines oder mehrerer Unternehmen zurückzuführen ist.
-(2) Ergibt eine Untersuchung gemäß Abs. 1, daß der Preis oder die Preiserhöhung auf eine ungerechtfertigte Preispolitik zurückzuführen ist und hat diese volkswirtschaftlich nachteilige Auswirkungen, hat der Bundesminister für wirtschaftliche Angelegenheiten für die Dauer von sechs Monaten einen Höchstpreis zu bestimmen. Dieser hat sich an der Preisentwicklung in vergleichbaren europäischen Ländern unter Berücksichtigung allfälliger besonderer, im betreffenden Wirtschaftszweig bestehender volkswirtschaftlicher Verhältnisse zu orientieren und kann auch für einzelne Wirtschaftsstufen bestimmt werden; § 6 Abs. 3 gilt. Wenn sich die für die Preisbestimmung maßgeblichen Verhältnisse wesentlich ändern, ist die Preisbestimmung entsprechend zu ändern oder aufzuheben. Eine neuerliche Preisbestimmung ist zulässig.
-(3) Im Verfahren gemäß Abs. 1 und 2 sind § 10 Abs. 1 dritter Satz, §§ 11, 13, 14 und 15 sinngemäß anzuwenden. Ist ein Verfahren gemäß § 5 Abs. 1 bereits eingeleitet, hat der Bundesminister für wirtschaftliche Angelegenheiten allfällige Ergebnisse des Verfahrens dem Verfahren gemäß Abs. 1 und 2 zugrunde zu legen bzw. einzubeziehen.
+§ 5a. (Verfassungsbestimmung) (1) Besteht bei Erdöl und seinen Derivaten auf Grund bestimmter, belegbarer Tatsachen Grund zur Annahme, daß der von einem oder mehreren Unternehmen dafür geforderte Preis oder eine vorgenommene Preiserhöhung die internationale Preisentwicklung in einem ungewöhnlichen Maße übersteigt, hat die Behörde von Amts wegen zu untersuchen, ob der geforderte Preis oder die vorgenommene Preiserhöhung auf eine ungerechtfertigte Preispolitik eines oder mehrerer Unternehmen zurückzuführen ist.
+(2) Ergibt eine Untersuchung gemäß Abs. 1, daß der Preis oder die Preiserhöhung auf eine ungerechtfertigte Preispolitik zurückzuführen ist und hat diese volkswirtschaftlich nachteilige Auswirkungen, hat die Behörde für die Dauer von sechs Monaten einen Höchstpreis zu bestimmen. Dieser hat sich an der Preisentwicklung in vergleichbaren europäischen Ländern unter Berücksichtigung allfälliger besonderer, im betreffenden Wirtschaftszweig bestehender volkswirtschaftlicher Verhältnisse zu orientieren und kann auch für einzelne Wirtschaftsstufen bestimmt werden; § 6 Abs. 3 gilt. Wenn sich die für die Preisbestimmung maßgeblichen Verhältnisse wesentlich ändern, ist die Preisbestimmung entsprechend zu ändern oder aufzuheben. Eine neuerliche Preisbestimmung ist zulässig.
+(3) Im Verfahren gemäß Abs. 1 und 2 sind § 10 Abs. 1 dritter Satz, §§ 11, 13, 14 und 15 sinngemäß anzuwenden. Ist ein Verfahren gemäß § 5 Abs. 1 bereits eingeleitet, hat die Behörde allfällige Ergebnisse des Verfahrens dem Verfahren gemäß Abs. 1 und 2 zugrunde zu legen bzw. einzubeziehen.
+
+## Art. 2 § 5b
+<!-- {"label":"Art. 2 § 5b","id":"NOR40273311","since":"2025-12-24","amended_by":"BGBl. I Nr. 92/2025"} -->
+
+§ 5b. (Verfassungsbestimmung) (1) Besteht bei Strom und Gas auf Grund bestimmter, belegbarer Tatsachen Grund zur Annahme, dass der von einem oder mehreren Unternehmen dafür geforderte Preis oder eine vorgenommene Preiserhöhung die internationale Preisentwicklung in einem ungewöhnlichen Maße übersteigt, kann die E-Control von Amts wegen untersuchen, ob der geforderte Preis oder die vorgenommene Preiserhöhung auf eine ungerechtfertigte Preispolitik eines oder mehrerer Unternehmen zurückzuführen ist. Über Aufforderung der Bundesregierung im Wege des Bundesministers für Wirtschaft, Energie und Tourismus hat die E-Control eine solche Untersuchung vorzunehmen. § 5 kommt bei Strom und Gas nicht zur Anwendung.
+(2) Im Rahmen einer Untersuchung gemäß Abs. 1 hat die E-Control binnen drei Monaten zu prüfen, ob der Preis oder die Preiserhöhung auf eine ungerechtfertigte Preispolitik zurückzuführen ist und volkswirtschaftlich gravierende nachteilige Auswirkungen hat. Zu diesem Zweck kann sie die Preiskommission gemäß § 9, die Bundeswettbewerbsbehörde, die Wettbewerbskommission gemäß § 16 des Wettbewerbsgesetzes –WettbG, BGBl. I Nr. 62/2002, und den Energiebeirat gemäß § 20 des Energie-Control-Gesetzes – E-ControlG, BGBl. I Nr. 110/2010, anhören.
+(3) Die E-Control hat das Ergebnis ihrer Untersuchung dem Bundesminister für Wirtschaft, Energie und Tourismus mitzuteilen und auf ihrer Homepage zu veröffentlichen. Stellt sie einen Missstand im Sinne des Abs. 2 fest, hat sie zusammen mit dem Ergebnis der Untersuchung Vorschläge zu dessen Behebung dem Bundesminister für Wirtschaft, Energie und Tourismus zur Beratung in der Bundesregierung zu unterbreiten.
+(4) Auf Grund der Untersuchung und der Vorschläge gemäß Abs. 3 kann die Bundesregierung, soweit der festgestellte Missstand nicht durch marktkonforme Maßnahmen beseitigt werden kann, mit Verordnung unter Beachtung einschlägiger bundesgesetzlicher und europarechtlicher Vorschriften für die Dauer von höchstens sechs Monaten einen volkswirtschaftlich gerechtfertigten Preis bestimmen.
+(5) Ein volkswirtschaftlich gerechtfertigter Preis nach Abs. 4 hat sich an der Preisentwicklung in vergleichbaren europäischen Ländern unter Berücksichtigung allfälliger besonderer, im betreffenden Wirtschaftszweig bestehender volkswirtschaftlicher Verhältnisse zu orientieren. Wenn sich die für die Preisbestimmung maßgeblichen Verhältnisse wesentlich ändern, ist die Preisbestimmung entsprechend zu ändern oder aufzuheben.
+(6) § 6 Abs. 3, § 10 Abs. 1 und Abs. 1a, § 11, § 13, § 14 und § 15 sind sinngemäß anzuwenden. Die Bundesregierung kann Sachverständige, die E-Control und die Vertreter der nach § 9 eingerichteten Preiskommission beiziehen.
 
 ## Art. 2 § 6
-<!-- {"label":"Art. 2 § 6","id":"NOR12078370","since":"1992-06-01"} -->
+<!-- {"label":"Art. 2 § 6","id":"NOR40273302","since":"2025-12-24","amended_by":"BGBl. I Nr. 92/2025"} -->
 
-§ 6. (1) Preise sind im Sinne dieses Bundesgesetzes volkswirtschaftlich gerechtfertigt, wenn sie sowohl den bei der Erzeugung und im Vertrieb oder bei der Erbringung der Leistung jeweils bestehenden volkswirtschaftlichen Verhältnissen als auch der jeweiligen wirtschaftlichen Lage der Verbraucher oder Leistungsempfänger bestmöglich entsprechen.
-(2) Die Preise können als Höchst-, Fest- oder Mindestpreise bestimmt werden. Für ein Sachgut oder eine Leistung kann für dieselbe Wirtschaftsstufe sowohl ein Höchst- als auch ein Mindestpreis bestimmt werden (Preisband).
+§ 6. (1) Preise sind im Sinne dieses Bundesgesetzes volkswirtschaftlich gerechtfertigt, wenn sie sowohl den bei der Erzeugung und im Vertrieb oder bei der Erbringung der Leistung jeweils bestehenden volkswirtschaftlichen Verhältnissen inklusive der Sicherung von Arbeitsplätzen, des Investitionsbedarfs und der Versorgungssicherheit durch inländische Produktion als auch der jeweiligen wirtschaftlichen Lage der Verbraucher oder Leistungsempfänger bestmöglich entsprechen.
+(2) Die Preise können nach Maßgabe besonderer bundesgesetzlicher und europarechtlicher Vorschriften als Höchst-, Fest- oder Mindestpreise bestimmt werden. Für ein Sachgut oder eine Leistung kann für dieselbe Wirtschaftsstufe sowohl ein Höchst- als auch ein Mindestpreis bestimmt werden (Preisband).
 (3) Die Preisbestimmung kann auch unter Bedingungen und Vorschreibung von Auflagen erfolgen.
 
 ## Art. 2 § 7
@@ -86,11 +95,11 @@ Eine solche Preisbestimmung ist nur während der Geltungsdauer einer Verordnung 
 § 7. Entfallen in den Preisen von Sachgütern oder Leistungen enthaltene Steuern, Abgaben oder Zollbeträge sowie Ausgleichsabgabebeträge für landwirtschaftliche Erzeugnisse und deren Verarbeitungsprodukte ganz oder teilweise, so sind die Preise um diese Beträge herabzusetzen.
 
 ## Art. 2 § 8
-<!-- {"label":"Art. 2 § 8","id":"NOR40139201","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"Art. 2 § 8","id":"NOR40273303","since":"2025-12-24","amended_by":"BGBl. I Nr. 92/2025"} -->
 
 **Behörden**
-§ 8. (1) Für die Bestimmung volkswirtschaftlich gerechtfertigter Preise und für die Anordnung eines Preisstopps ist der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich der Arzneimittel im Sinne des Arzneimittelgesetzes der Bundesminister für Gesundheit, Sport und Konsumentenschutz zuständig.
-(2) Der Bundesminister für wirtschaftliche Angelegenheiten kann durch Verordnung oder im Einzelfall durch Bescheid alle oder einzelne Landeshauptmänner beauftragen, die ihm gemäß Abs. 1 zustehenden Befugnisse an seiner Stelle auszuüben, sofern die bei der Preisbestimmung zu berücksichtigenden Umstände in den einzelnen Bundesländern verschieden sind oder dies sonst im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist. Die Landeshauptmänner haben bei der Ausübung dieser Befugnisse anstelle der im § 9 Abs. 2 genannten Stellen die Landeskammer der gewerblichen Wirtschaft, die Kammer für Arbeiter und Angestellte und die Landwirtschaftskammer im jeweiligen Land zu hören. Mit dem Außerkrafttreten einer gemäß dem ersten Satz erlassenen Verordnung geht die Zuständigkeit zur Aufhebung von auf Grund dieser Verordnung erlassenen Preisverordnungen und Preisbescheiden der Landeshauptmänner auf den Bundesminister für wirtschaftliche Angelegenheiten über.
+§ 8. (1) Für die Bestimmung volkswirtschaftlich gerechtfertigter Preise und für die Anordnung eines Preisstopps ist hinsichtlich von Strom und Gas unter Maßgabe besonderer bundesgesetzlicher und europarechtlicher Vorschriften die Bundesregierung zuständig. Hinsichtlich der Arzneimittel im Sinne des Arzneimittelgesetzes ist die Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz zuständig, im Übrigen der Bundesminister für Wirtschaft, Energie und Tourismus.
+(2) Der Bundesminister für Wirtschaft, Energie und Tourismus kann durch Verordnung oder im Einzelfall durch Bescheid alle oder einzelne Landeshauptmänner beauftragen, die ihm gemäß Abs. 1 zustehenden Befugnisse an seiner Stelle auszuüben, sofern die bei der Preisbestimmung zu berücksichtigenden Umstände in den einzelnen Bundesländern verschieden sind oder dies sonst im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist. Die Landeshauptmänner haben bei der Ausübung dieser Befugnisse anstelle der im § 9 Abs. 2 genannten Stellen die Landeskammer der gewerblichen Wirtschaft, die Kammer für Arbeiter und Angestellte und die Landwirtschaftskammer im jeweiligen Land zu hören. Mit dem Außerkrafttreten einer gemäß dem ersten Satz erlassenen Verordnung geht die Zuständigkeit zur Aufhebung von auf Grund dieser Verordnung erlassenen Preisverordnungen und Preisbescheiden der Landeshauptmänner auf den Bundesminister für Wirtschaft, Energie und Tourismus über.
 (3) Die Preisbestimmung und die Anordnung eines Preisstopps für
 - 1. Sachgüter, die dem Marktordnungsgesetz 1985, BGBl. Nr. 210, in der jeweils geltenden Fassung oder dem Viehwirtschaftsgesetz 1983, BGBl. Nr. 621, in der jeweils geltenden Fassung unterliegen, für Zucker, Geflügel und Eier sowie für damit zusammenhängende Nebenleistungen, haben im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft,
 - 2. Sachgüter und Leistungen, deren Preis aus Finanzmitteln des Bundes gestützt wird oder bei denen zweckgebundene Einnahmen des Bundes eingehoben werden, im Einvernehmen mit dem Bundesminister für Finanzen
@@ -99,25 +108,31 @@ zu erfolgen.
 (5) Die Organe des öffentlichen Sicherheitsdienstes haben als Organe der Bezirksverwaltungsbehörde bei im Abs. 4 genannten Maßnahmen, soweit diese sich auf gemäß § 2 bestimmte Preise oder auf einen Preisstopp beziehen, mitzuwirken.
 
 ## Art. 2 § 9
-<!-- {"label":"Art. 2 § 9","id":"NOR12078373","since":"1992-06-01"} -->
+<!-- {"label":"Art. 2 § 9","id":"NOR40273304","since":"2025-12-24","amended_by":"BGBl. I Nr. 92/2025"} -->
 
 **Preiskommission**
-§ 9. (1) Beim Bundesministerium für wirtschaftliche Angelegenheiten und beim Bundesministerium für Gesundheit, Sport und Konsumentenschutz ist zur Beratung des Bundesministers für wirtschaftliche Angelegenheiten beziehungsweise des Bundesministers für Gesundheit, Sport und Konsumentenschutz in Preisbestimmungsverfahren und im Verfahren gemäß § 5 Abs. 1 je eine Preiskommission zu bilden.
-(2) Der Preiskommission beim Bundesministerium für wirtschaftliche Angelegenheiten haben außer dem Vorsitzenden anzugehören:
-- 1. je ein Vertreter des Bundesministeriums für Finanzen, für Land- und Forstwirtschaft und für Gesundheit, Sport und Konsumentenschutz;
-- 2. je ein Vertreter der Bundeskammer der gewerblichen Wirtschaft, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs und der Bundesarbeitskammer.
-(3) Der Preiskommission beim Bundesministerium für Gesundheit, Sport und Konsumentenschutz hat außer dem Vorsitzenden und je einem Vertreter der im Abs. 2 genannten Bundesministerien und Körperschaften auch ein Vertreter des Bundesministeriums für wirtschaftliche Angelegenheiten anzugehören.
+§ 9. (1) Beim Bundesministerium für Wirtschaft, Energie und Tourismus und beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz ist zur Beratung des Bundesministers für Wirtschaft, Energie und Tourismus beziehungsweise der Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz in Preisbestimmungsverfahren und im Verfahren gemäß § 5 Abs. 1 je eine Preiskommission zu bilden.
+(2) Der Preiskommission beim Bundesministerium für Wirtschaft, Energie und Tourismus haben außer dem Vorsitzenden anzugehören:
+- 1. je ein Vertreter des Bundesministeriums für Finanzen, für Land- und Forstwirtschaft und für Gesundheit, Sport und Konsumentenschutz;(Anm. 1)
+- 2. je ein Vertreter der Wirtschaftskammer Österreich, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, der Bundesarbeitskammer und des Österreichische Gewerkschaftsbundes.
+Bei Stimmengleichheit in der beim Bundesministerium für Wirtschaft, Energie und Tourismus eingerichteten Preiskommission nach Abs. 2 entscheidet die Stimme des Vorsitzenden der Preiskommission.
+(3) Der Preiskommission beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat außer dem Vorsitzenden und je einem Vertreter der im Abs. 2 genannten Bundesministerien und Körperschaften mit Ausnahme des Österreichischen Gewerkschaftsbundes auch ein Vertreter des Bundesministeriums für Wirtschaft, Energie und Tourismus anzugehören.
 (4) Für jeden Vertreter ist ein Ersatzmitglied zu bestellen. Die Vertreter der Bundesministerien und ihre Ersatzmitglieder sind von den zuständigen Bundesministern, die übrigen Vertreter und Ersatzmitglieder von den im Abs. 2 Z 2 bezeichneten Körperschaften zu bestellen. Für verschiedene Sachbereiche können verschiedene Vertreter und Ersatzmitglieder bestellt werden. Die Mitglieder und Ersatzmitglieder der Preiskommission sind, soweit sie nicht beamtete Vertreter sind, vom Vorsitzenden der Preiskommission zur gewissenhaften Erfüllung ihrer Obliegenheiten zu verpflichten.
-(5) Den Vorsitz in der Preiskommission beim Bundesministerium für wirtschaftliche Angelegenheiten hat der Bundesminister für wirtschaftliche Angelegenheiten, den Vorsitz in der Preiskommission beim Bundesministerium für Gesundheit, Sport und Konsumentenschutz der Bundesminister für Gesundheit, Sport und Konsumentenschutz zu führen. Der Bundesminister kann sich im Vorsitz durch einen Bediensteten seines Bundesministeriums vertreten lassen.
+(5) Den Vorsitz in der Preiskommission beim Bundesministerium für Wirtschaft, Energie und Tourismus hat der Bundesminister für Wirtschaft, Energie und Tourismus, den Vorsitz in der Preiskommission beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz die Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz zu führen. Der Bundesminister kann sich im Vorsitz durch einen Bediensteten seines Bundesministeriums vertreten lassen.
+(___________________
+Anm. 1: Art. 1 Z 13 der Novelle BGBl. I Nr. 92/2025 lautet: „In Artikel II § 9 Abs. 1, 2, 3 und 5 wird die Wortfolge „Bundesministerium für Gesundheit, Sport und Konsumentenschutz“ jeweils mit der Wortfolge „Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz“ ersetzt.“. Diese Anweisung konnte nicht durchgeführt werden.)
 
 ## Art. 2 § 10
-<!-- {"label":"Art. 2 § 10","id":"NOR12078374","since":"1992-06-01"} -->
+<!-- {"label":"Art. 2 § 10","id":"NOR40273305","since":"2025-12-24","amended_by":"BGBl. I Nr. 92/2025"} -->
 
 **Verfahrensbestimmungen**
-§ 10. (1) Preise können von Amts wegen oder auf Antrag bestimmt werden. Anträge sind bei der zuständigen Behörde einzubringen. Diese hat, soweit im Abs. 3 nicht anderes bestimmt ist, vor jeder Preisbestimmung ein Vorprüfungsverfahren durchzuführen, in dem die Partei zu hören und Vertretern der im § 9 Abs. 2 und 3 genannten Bundesministerien und Körperschaften Gelegenheit zur Stellungnahme zu geben ist.
+§ 10. (1) Preise können von Amts wegen, im Fall des § 5b Abs. 4 unter der Voraussetzung des Vorliegens einer Feststellung gemäß § 5b Abs. 3 und der entsprechenden Vorschläge gemäß § 5b Abs. 4 oder in den Fällen des § 8 Abs. 1 zweiter Satz auf Antrag bestimmt werden. Anträge sind bei der zuständigen Behörde einzubringen. Diese hat, soweit im Abs. 3 nicht anderes bestimmt ist, vor jeder Preisbestimmung ein Vorprüfungsverfahren durchzuführen, in dem die Partei zu hören und Vertretern der im § 9 Abs. 2 und 3 genannten Bundesministerien und Körperschaften Gelegenheit zur Stellungnahme zu geben ist.
+(1a) Werden Preise bestimmt, so erfolgt dies unter der Maßgabe der entsprechenden bundesgesetzlichen und europarechtlichen Bestimmungen, im Bereich Strom und Gas insbesondere unter Maßgabe der:
+- 1. der Richtlinie (EU) 2019/944 mit gemeinsamen Vorschriften für den Elektrizitätsbinnenmarkt und zur Änderung der Richtlinie 2012/27/EU, ABl. Nr. L 158 vom 14.6.2019 S. 125, in der Fassung der Richtlinie (EU) 2024/1711, ABl. Nr. L 2024/1711 vom 26.6.2024, und
+- 2. der Richtlinie (EU) 2024/1788 über gemeinsame Vorschriften für die Binnenmärkte für erneuerbares Gas, Erdgas und Wasserstoff, zur Änderung der Richtlinie (EU) 2023/1791 und zur Aufhebung der Richtlinie 2009/73/EG, ABl. Nr. L 2024/1788 vom 15.7.2024.
 (2) Nach Abschluß des Vorprüfungsverfahrens sind sämtliche Unterlagen der Preiskommission zur Begutachtung vorzulegen. Der Vorsitzende kann zur Beratung in der Preiskommission auch Sachverständige beiziehen.
 (3) Bei Gefahr im Verzug können die Anhörung der im § 9 Abs. 2 und 3 genannten Bundesministerien und Körperschaften sowie die Begutachtung durch die Preiskommission entfallen. Diese ist jedoch nachträglich unverzüglich mit der Angelegenheit zu befassen.
-(4) Werden Betriebsprüfungen vorgenommen, so sind die Unterlagen hierüber, wenn die Betriebsprüfung im Vorprüfungsverfahren vorgenommen wurde, außer im Fall des Abs. 3 den Vertretern der im § 9 Abs. 2 und 3 genannten Bundesministerien und Körperschaften, wenn die Betriebsprüfung aber im Verfahren vor der Preiskommission vorgenommen wurde, sowie im Fall des Abs. 3, den Mitgliedern der Preiskommission zur Stellungnahme zu übermitteln.
+(4) Werden Betriebsprüfungen vorgenommen, so sind die Unterlagen hierüber, wenn die Betriebsprüfung im Vorprüfungsverfahren vorgenommen wurde, außer im Fall des Abs. 3 und des § 5b den Vertretern der im § 9 Abs. 2 und 3 genannten Bundesministerien und Körperschaften, wenn die Betriebsprüfung aber im Verfahren vor der Preiskommission vorgenommen wurde, sowie im Fall des Abs. 3 und des § 5b, den Mitgliedern der Preiskommission zur Stellungnahme zu übermitteln.
 (5) Vertreter der überprüften Unternehmen können von der Behörde sowohl im Vorprüfungsverfahren als auch zur Preiskommission zur weiteren Auskunftserteilung vorgeladen werden.
 
 ## Art. 2 § 11
@@ -138,19 +153,19 @@ zu erfolgen.
 (2) Zum Kostenbeitrag gemäß Abs. 1 ist der Antragsteller verpflichtet. Mehrere Antragsteller haften als Gesamtschuldner.
 
 ## Art. 2 § 13
-<!-- {"label":"Art. 2 § 13","id":"NOR12078377","since":"1992-06-01"} -->
+<!-- {"label":"Art. 2 § 13","id":"NOR40273306","since":"2025-12-24","amended_by":"BGBl. I Nr. 92/2025"} -->
 
 **Verschwiegenheitspflicht**
-§ 13. Wer an einem Preisbestimmungsverfahren einschließlich des Verfahrens vor der Preiskommission, an einem Verfahren zur Anordnung eines Preisstopps oder an einem Verfahren über Anträge gemäß § 5 Abs. 1 teilnimmt, darf Amts-, Geschäfts- oder Betriebsgeheimnisse, die ihm in dieser Eigenschaft anvertraut oder zugänglich geworden sind, weder während des Verfahrens noch nach dessen Abschluß offenbaren oder verwerten.
+§ 13. Wer an einem Preisbestimmungsverfahren einschließlich des Verfahrens vor der Preiskommission, an einem Verfahren zur Anordnung eines Preisstopps oder an einem Verfahren über Anträge gemäß § 5 Abs. 1 teilnimmt, darf Geschäfts- oder Betriebsgeheimnisse, die ihm in dieser Eigenschaft anvertraut oder zugänglich geworden sind, weder während des Verfahrens noch nach dessen Abschluss offenbaren oder verwerten. Im Übrigen gilt § 46 des Beamten-Dienstrechtsgesetzes 1979 – BDG 1979, BGBl. Nr. 333/1979, sinngemäß, selbst wenn kein Dienstverhältnis zum Bund besteht.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR12078378","since":"1992-06-01"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR40273307","since":"2025-12-24","amended_by":"BGBl. I Nr. 92/2025"} -->
 
 **Kundmachung von Verordnungen**
-§ 14. Verordnungen auf Grund dieses Bundesgesetzes sind im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Sie treten, sofern nicht ein späterer Zeitpunkt für ihr Inkrafttreten bestimmt ist, mit Beginn des Tages ihrer Kundmachung in Kraft. Ist eine Kundmachung im „Amtsblatt zur Wiener Zeitung“ nicht oder nicht zeitgerecht möglich, so sind die Verordnungen in anderer geeigneter Weise insbesondere durch Rundfunk oder sonstige akustische Mittel oder Veröffentlichung in einem oder mehreren periodischen Medienwerken, die Anzeigen veröffentlichen, insbesondere in Tageszeitungen kundzumachen.
+§ 14. Verordnungen auf Grund dieses Bundesgesetzes sind im Bundesgesetzblatt kundzumachen, sofern es sich nicht um Verordnungen der Landeshauptleute handelt.
 
 ## Art. 2 § 15
-<!-- {"label":"Art. 2 § 15","id":"NOR12078379","since":"1992-06-01"} -->
+<!-- {"label":"Art. 2 § 15","id":"NOR40273308","since":"2025-12-24","amended_by":"BGBl. I Nr. 92/2025"} -->
 
 **Automationsunterstützter Datenverkehr**
 § 15. (1) Personenbezogene Daten, die
@@ -158,7 +173,7 @@ zu erfolgen.
 - 2. für die Anordnung eines Preisstopps oder
 - 3. für die Untersuchung auf Grund von Anträgen gemäß § 5 Abs. 1
 erforderlich sind oder die gemäß § 4 zu melden sind, dürfen automationsunterstützt ermittelt und verarbeitet werden.
-(2) Der Bundesminister für wirtschaftliche Angelegenheiten und der Bundesminister für Gesundheit, Sport und Konsumentenschutz sind ermächtigt, bearbeitete Daten, die für die Preisbestimmung, für einen Preisstopp oder für die Untersuchung auf Grund von Anträgen gemäß § 5 Abs. 1 erforderlich sind, zu übermitteln an:
+(2) Die jeweils zuständige Behörde ist ermächtigt, bearbeitete Daten, die für die Preisbestimmung, für einen Preisstopp oder für die Untersuchung auf Grund von Anträgen gemäß § 5 Abs. 1 erforderlich sind, zu übermitteln an:
 - 1. die Teilnehmer am Vorprüfungsverfahren,
 - 2. Sachverständige, die dem Verfahren beigezogen werden,
 - 3. die Mitglieder der Preiskommission,
@@ -169,7 +184,7 @@ soweit diese Daten von den Genannten für die Besorgung ihrer Aufgaben im Rahmen
 - 1. die Teilnehmer am Vorprüfungsverfahren,
 - 2. Sachverständige, die dem Verfahren beigezogen werden,
 - 3. ersuchte oder beauftragte Behörden (§ 55 AVG), soweit diese Daten von den Genannten für die Besorgung ihrer Aufgaben im Rahmen des jeweiligen Verfahrens benötigt werden, und
-- 4. den Bundesminister für wirtschaftliche Angelegenheiten.
+- 4. den Bundesminister für Wirtschaft, Energie und Tourismus.
 
 ## Art. 2 § 16
 <!-- {"label":"Art. 2 § 16","id":"NOR40013469","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -186,9 +201,9 @@ soweit diese Daten von den Genannten für die Besorgung ihrer Aufgaben im Rahmen
 (2) Bei Nichtweitergabe der Senkung von Steuern, Abgaben oder Zöllen sowie von Ausgleichsabgabebeträgen für landwirtschaftliche Erzeugnisse und deren Verarbeitungsprodukte kann das unzulässige Entgelt ganz oder teilweise für verfallen erklärt werden.
 
 ## Art. 2 § 18
-<!-- {"label":"Art. 2 § 18","id":"NOR12078382","since":"1992-06-01"} -->
+<!-- {"label":"Art. 2 § 18","id":"NOR40273309","since":"2025-12-24","amended_by":"BGBl. I Nr. 92/2025"} -->
 
-§ 18. (1) Wurde die Bestellung eines Geschäftsführers nach § 39 der Gewerbeordnung 1973 oder nach anderen Verwaltungsvorschriften angezeigt oder genehmigt, so ist der Geschäftsführer strafrechtlich verantwortlich und sind Geld- und Ersatzfreiheitsstrafen gegen ihn zu verhängen.
+§ 18. (1) Wurde die Bestellung eines Geschäftsführers nach § 39 der Gewerbeordnung 1994 oder nach anderen Verwaltungsvorschriften angezeigt oder genehmigt, so ist der Geschäftsführer strafrechtlich verantwortlich und sind Geld- und Ersatzfreiheitsstrafen gegen ihn zu verhängen.
 (2) Der Unternehmer ist neben dem Geschäftsführer strafbar, wenn er die Verwaltungsübertretung wissentlich duldet oder wenn er bei der Auswahl des Geschäftsführers es an der erforderlichen Sorgfalt hat fehlen lassen.
 (3) Die Abs. 1 und 2 gelten sinngemäß für den Fall der Anzeige oder Genehmigung der Bestellung eines Filialgeschäftsführers hinsichtlich der Betriebsstätte, für die er verantwortlich ist.
 (4) Der Unternehmer haftet für die über den Geschäftsführer oder Filialgeschäftsführer verhängten Geldstrafen, sonstige in Geld bemessene Unrechtsfolgen und die Verfahrenskosten zur ungeteilten Hand.
@@ -199,14 +214,13 @@ soweit diese Daten von den Genannten für die Besorgung ihrer Aufgaben im Rahmen
 § 19. Die Verletzung von Geheimnissen entgegen dem § 13 ist nach § 122 des Strafgesetzbuches zu bestrafen, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist.
 
 ## Art. 2 § 20
-<!-- {"label":"Art. 2 § 20","id":"NOR40139202","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"Art. 2 § 20","id":"NOR40273310","since":"2025-12-24","amended_by":"BGBl. I Nr. 92/2025"} -->
 
 **Schlußbestimmungen**
 § 20. (1) Dieses Bundesgesetz tritt mit dem ersten Tag des dritten Monats in Kraft, der auf seine Kundmachung folgt. Die §§ 1, 2 Abs. 1, 3 Abs. 2 und 3 und § 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/1998 treten mit 19. Februar 1999 in Kraft. Die §§ 1, 2 Abs. 1, 3 Abs. 2 und 3 und § 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2000 treten mit 10. August 2000 in Kraft. Art. II § 8 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (2) Gleichzeitig mit dem Inkrafttreten dieses Bundesgesetzes tritt das Preisgesetz, BGBl. Nr. 260/1976, zuletzt geändert durch die Preisgesetznovelle 1988, BGBl. Nr. 337, außer Kraft.
 (3) Auf bei Inkrafttreten dieses Bundesgesetzes anhängige Preisbestimmungsverfahren sowie auf Verwaltungsübertretungen, die vor dem Inkrafttreten dieses Bundesgesetzes begangen wurden, ist weiterhin das Preisgesetz anzuwenden.
-(4) Die Bundesgendarmerie, in Orten, in denen Bundespolizeibehörden bestehen, die Sicherheitsorgane dieser Behörden, haben über die Mitwirkungspflicht gemäß § 8 Abs. 5 hinaus in den ersten sechs Monaten ab Inkrafttreten dieses Bundesgesetzes als Organe der Bezirksverwaltungsbehörde bei der Vollziehung des § 16 durch Maßnahmen, die für die Einleitung und Durchführung von Verwaltungsstrafverfahren erforderlich sind, mitzuwirken.
-(5) § 3 Abs. 3 des Versorgungssicherungsgesetzes, BGBl. Nr. 282/1980, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 334/1988, tritt mit dem Inkrafttreten dieses Bundesgesetzes außer Kraft.
+(Anm.: Abs. 4 und 5 aufgehoben durch Art. 1 Z 25, BGBl. I Nr. 92/2025)
 
 ## Art. 2 § 21
 <!-- {"label":"Art. 2 § 21","id":"NOR12078385","since":"1992-06-01"} -->
