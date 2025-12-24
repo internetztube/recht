@@ -13,7 +13,7 @@ language_status: "official"
 # Führerscheingesetz-Durchführungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40156570","since":"2013-10-03","amended_by":"BGBl. II Nr. 290/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40274490","since":"2025-12-24","amended_by":"BGBl. II Nr. 318/2025"} -->
 
 **1. Abschnitt**
 **Merkmale und Eintragungen in den Führerschein**
@@ -28,7 +28,7 @@ language_status: "official"
 - 6. variable Laserbilder,
 - 7. sichtbare und transparente UV-Fluoreszenzfarbe und
 - 8. irisierender Druck.
-Führerscheine dürfen nur von einem von der Bundesministerin für Verkehr, Innovation und Technologie bestimmten Dienstleister hergestellt werden.
+Führerscheine dürfen nur von einem von dem Bundesminister für Innovation, Mobilität und Infrastruktur bestimmten Dienstleister hergestellt werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40264487","since":"2024-08-01","amended_by":"BGBl. II Nr. 210/2024"} -->
@@ -315,7 +315,7 @@ Es sind die Bescheinigungen von in EWR-Staaten niedergelassenen Einrichtungen de
 (2) Der umgeschriebene Führerschein ist von der Behörde einzubehalten und der Ausstellungsbehörde zu übermitteln. In besonders berücksichtigungswürdigen Fällen kann von der Übermittlung der Führerscheine abgesehen werden. Wird ein Führerschein nicht für alle darin eingetragenen Klassen umgeschrieben, so ist bei den umgeschriebenen Klassen der Vermerk „gilt nicht in Österreich“ anzubringen und der Führerschein dem Besitzer wieder auszuhändigen. Kann der Vermerk auf Grund der Beschaffenheit des Führerscheines nicht angebracht werden, so ist der Führerschein von der Behörde aufzubewahren und dem Besitzer bei einer etwaigen Wiederausreise oder Aufgabe des österreichischen Wohnsitzes (§ 5 Abs. 1 Z 1 FSG) diesem auf Antrag im Austausch gegen den österreichischen Führerschein wieder auszuhändigen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40264490","since":"2024-08-01","amended_by":"BGBl. II Nr. 210/2024"} -->
+<!-- {"label":"§ 11","id":"NOR40274492","since":"2025-12-24","amended_by":"BGBl. II Nr. 318/2025"} -->
 
 **4. Abschnitt**
 **Lenkberechtigung für die Klasse AM**
@@ -327,7 +327,7 @@ Es sind die Bescheinigungen von in EWR-Staaten niedergelassenen Einrichtungen de
 - 1.3. ausgewählte verkehrsrechtliche Vorschriften, wie insbesondere Vertrauensgrundsatz, Verkehrsunfälle, Fahrregeln, bevorzugte Straßenbenützer, Arm- und Lichtzeichen, Verkehrsleiteinrichtungen, allgemeine Vorschriften über den Fahrzeugverkehr, besondere Vorschriften über den Verkehr mit Motorfahrrädern, Fußgängerverkehr (Fußgängerzone, Wohnstraße), Eisenbahnkreuzungen, Berechtigung zum Lenken von Kraftfahrzeugen, Sondervorschriften für Krafträder, Pflichten des Lenkers, Verwendungspflicht für Sturzhelm, Fahrdynamik einspuriger Kraftfahrzeuge;
 - 2. Grundkenntnisse über Verhalten in konkreten Situationen, Erkennen und Vermeiden von Gefahren, Partnerkunde, Risikokompetenz gemäß Anlage 10a Z 2 Abschnitt 1.15 der KDV 1967 sowie
 - 3. spezifische Problemkreise der Altersgruppe der 15- und 16jährigen, wie Alkohol, Drogen, Freizeitverhalten mit Fahrzeugen (Gruppenverhalten), technische Manipulation am Fahrzeug und rechtliche Folgen, Unfallrisiko und Unfallverhalten von Jugendlichen, Umweltverhalten.
-(2) Die Kenntnisse sind im Rahmen einer Prüfung nachzuweisen. Die Prüfung hat an Hand der vom Bundesministerium für Verkehr, Innovation und Technologie genehmigten Prüfungsunterlagen in IT-unterstützer Form zu erfolgen. Die in Abs. 4 zweiter Satz genannte Person hat sich im Prüfungssystem mittels elektronischer Signatur anzumelden. Die Prüfung ist unter Aufsicht der Fahrschule, des ausbildenden Vereines der Kraftfahrzeuglenker oder der Schule von einer der in Abs. 4 zweiter Satz genannten Personen abzuhalten. Die Kenntnisse gelten als ausreichend, wenn zumindest 80 vH der Fragen richtig beantwortet werden. Eine Wiederholung der Prüfung darf frühestens in zwei Wochen erfolgen. Bei nachgewiesenen Manipulationen und/oder unzulässigen Unterstützungen des Kandidaten durch die die Aufsicht führende Person hat die Behörde dieser Person für mindestens zwei Jahre die Durchführung der Aufsichtstätigkeit zu untersagen.
+(2) Die Kenntnisse sind im Rahmen einer Prüfung nachzuweisen. Die Prüfung hat an Hand der vom Bundesministerium für Innovation, Mobilität und Infrastruktur genehmigten Prüfungsunterlagen in IT-unterstützer Form zu erfolgen. Die in Abs. 4 zweiter Satz genannte Person hat sich im Prüfungssystem mittels elektronischer Signatur anzumelden. Die Prüfung ist unter Aufsicht der Fahrschule, des ausbildenden Vereines der Kraftfahrzeuglenker oder der Schule von einer der in Abs. 4 zweiter Satz genannten Personen abzuhalten. Die Kenntnisse gelten als ausreichend, wenn zumindest 80 vH der Fragen richtig beantwortet werden. Eine Wiederholung der Prüfung darf frühestens in zwei Wochen erfolgen. Bei nachgewiesenen Manipulationen und/oder unzulässigen Unterstützungen des Kandidaten durch die die Aufsicht führende Person hat die Behörde dieser Person für mindestens zwei Jahre die Durchführung der Aufsichtstätigkeit zu untersagen.
 (3) Die Prüfung ist in Räumlichkeiten abzunehmen, die einen ordnungsgemäßen und störungsfreien Prüfungsablauf gewährleisten. § 3 Abs. 6 der Fahrprüfungsverordnung, BGBl. II Nr. 321/1997, in der Fassung der Verordnung BGBl. II Nr. 415/2020 ist sinngemäß anzuwenden.
 (4) Die theoretische Ausbildung gemäß § 18 Abs. 1 Z 2 FSG darf nur von folgenden Personen vorgenommen werden:
 - 1. Sachverständige gemäß § 34a FSG,
@@ -584,7 +584,7 @@ Die Kursbesuchsbestätigung hat Ort und Datum der Absolvierung des Verkehrscoach
 In diesen Preisen sind alle Zuschläge enthalten („Inklusivpreise“). Im Fall von fremdsprachigen Kursteilnehmern kann von der organisierenden Institution ein Dolmetscher beigezogen werden. Die Kosten dafür sind von dem oder den Kursteilnehmern zu tragen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40268440","since":"2025-02-14","amended_by":"BGBl. II Nr. 15/2025"} -->
+<!-- {"label":"§ 16","id":"NOR40274495","since":"2025-12-24","amended_by":"BGBl. II Nr. 318/2025"} -->
 
 **VIII. Abschnitt**
 **Inkrafttreten**
@@ -611,6 +611,7 @@ Führerscheine, die nicht dem § 1 und dem Muster der Anlage 1 in der Fassung BG
 (18) § 6 Abs. 2, § 7 Abs. 1 und § 9 Abs. 1 in der Fassung BGBl. II Nr. 570/2020 treten am 1. Jänner 2021 in Kraft; zugleich tritt § 2 Abs. 4 Z 112 und 113 außer Kraft.
 (19) § 2 Abs. 4, § 4, § 9 Abs. 1, § 11 Abs. 3, § 13e Abs. 3, § 15 Abs. 6 und die Anlagen 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 210/2024, treten am 1. August 2024 in Kraft. § 13a Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 210/2024 tritt mit Ablauf des Tages der Kundmachung der genannten Verordnung in Kraft.
 (20) § 9 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 15/2025 tritt am 1. März 2025 in Kraft.
+(21) § 6 Abs. 1 und 1a, § 13b Abs. 1 bis 5 (mit Ausnahme von Abs. 5 Z 3a) und § 13c Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 318/2025 treten am 1. Jänner 2026 in Kraft. § 13b Abs. 5 Z 3a tritt am 1. April 2026 in Kraft. Instruktoren, die vor dem Inkrafttreten des § 13b Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 318/2025 berechtigt waren Fahrsicherheitstrainings durchzuführen, dürfen diese Tätigkeit weiterhin ausüben. Anlässlich einer neuen Entscheidung der Kommission nach dem Ablauf von zehn Jahren nach Erteilung der Berechtigung gemäß § 13b Abs. 6 sind bei diesen Instruktoren nur die Anforderungen gemäß § 13b Abs. 4 Z 3 und 4 und – sofern der Bestellungszeitraum nach dem 31. Dezember 2029 endet – die Absolvierung der Weiterbildung gemäß § 13b Abs. 4a (neuerlich) zu überprüfen. Personen, die vor dem Inkrafttreten des § 13b Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 318/2025 berechtigt waren, die Ausbildung gemäß § 13b Abs. 4 Z 6 durchzuführen, dürfen diese jedenfalls weiterhin durchführen. Fahrsicherheitstrainings dürfen auf Übungsplätzen, auf denen bei Inkrafttreten des § 13b Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 318/2025 bereits Fahrsicherheitstrainings durchgeführt wurden und die den Anforderungen des § 13b Abs. 5 in der bis dahin geltenden Fassung entsprochen haben, weiterhin durchgeführt werden. Dies gilt nicht für die Eigenschaft der Rutschfläche gemäß § 13b Abs. 5 Z 3a. Anlässlich der neuerlichen Entscheidung der Kommission gemäß § 13b Abs. 6 vierter Satz ist die Überprüfung der Anforderungen anhand des § 13b Abs. 5 gemäß der Rechtslage, die vor Inkrafttreten des § 13b Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 318/2025 gegolten hat, vorzunehmen. Dies gilt auch, wenn ein Wechsel des Besitzers (Eigentümers) oder Betreibers dieses Übungsplatzes vorgenommen wird. Wird von einem Betreiber eines Übungsplatzes die Errichtung oder der Betrieb eines bislang noch nicht bestehenden Übungsplatzes an einem anderen Standort angestrebt, so hat dieser Übungsplatz den Anforderungen des § 13b Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 318/2025 zu entsprechen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40156576","since":"2013-11-01","amended_by":"BGBl. II Nr. 290/2013"} -->
