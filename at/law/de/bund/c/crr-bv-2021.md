@@ -155,7 +155,7 @@ Einer Kündigung von Geschäftsanteilen sind für die Zwecke der Vorabgenehmigun
 § 12. Der in Art. 469 Abs. 1 Buchstabe c der Verordnung (EU) Nr. 575/2013 genannte Prozentsatz wird hinsichtlich der Posten gemäß Art. 36 Abs. 1 Buchstabe c der Verordnung (EU) Nr. 575/2013, die vor dem 1. Jänner 2014 bestanden, ab dem Kalenderjahr 2022 mit 100 vH festgesetzt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40269279","since":"2025-05-01","amended_by":"BGBl. II Nr. 81/2025"} -->
+<!-- {"label":"§ 13","id":"NOR40274804","since":"2025-12-30","amended_by":"BGBl. II Nr. 327/2025"} -->
 
 **In- und Außerkrafttretensbestimmungen**
 § 13. (1) Diese Verordnung tritt mit 1. Jänner 2022 in Kraft.
@@ -164,3 +164,4 @@ Einer Kündigung von Geschäftsanteilen sind für die Zwecke der Vorabgenehmigun
 (4) Der Einleitungssatz des § 2 Abs. 1, § 2 Abs. 1 Z 3 bis 5, Abs. 2 und 4 Z 1 samt Überschrift sowie § 10 Abs. 2 Z 4 in der Fassung der Verordnung BGBl. II Nr. 336/2023 treten mit 1. Jänner 2024 in Kraft.
 (5) Die Überschrift des § 2, § 2 Abs. 1 Einleitungssatz, § 2 Abs. 1 Z 3 bis 5, Abs. 2 und 4 Z 1, die Überschrift des § 6, § 6 Abs. 1, die Überschrift des § 7 sowie § 10 in der Fassung der Verordnung BGBl. II Nr. 315/2024 treten mit 1. Jänner 2025 in Kraft.
 (6) §§ 4a und 4b samt Überschriften, § 10 Abs. 1 Z 1 und Abs. 2 Z 1, 3, 6 und 7 sowie § 13 Abs. 5 in der Fassung der Verordnung BGBl. II 81/2025 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(7) Die Überschrift des § 2, § 2 Abs. 1 Einleitungssatz, § 2 Abs. 1 Z 3 bis 5, Abs. 2 und 4 Z 1, § 4b sowie § 10 Abs. 1 Z 1 und 2 sowie Abs. 2 Z 1 in der Fassung der Verordnung BGBl. II Nr. 327/2025 treten mit 1. Jänner 2026 in Kraft.
