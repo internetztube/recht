@@ -53,6 +53,17 @@ Bis zur Erreichung der Klimaneutralität kommt dem Ziel der Sicherung der Energi
 (1) Die Zuständigkeit des Bundes wird durch die Bestimmungen dieses Gesetzes nicht berührt.
 (2) Auf die Planungen und die für die Raumplanung bedeutsamen Maßnahmen des Bundes und der benachbarten Bundesländer ist Bedacht zu nehmen.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"LBG40028929","since":"2025-12-30","amended_by":"LGBl. Nr. 106/2025"} -->
+
+**§ 2a**
+**Begriffsbestimmungen**
+(1) Im Sinne dieses Gesetzes und im Sinne der auf dieses Gesetz verweisenden Materiengesetze des Landes bezeichnet:
+- 1. Beschleunigungsgebiet für erneuerbare Energie: einen bestimmten Standort oder ein bestimmtes Gebiet an Land oder in Binnengewässern, der oder das nach den Bestimmungen des Burgenländischen Raumplanungsgesetzes 2019 als für die Errichtung von Anlagen zur Erzeugung von Energie aus erneuerbaren Quellen besonders geeignet ausgewiesen wurde;
+- 2. Energie aus erneuerbaren Quellen oder erneuerbare Energie: Energie aus erneuerbaren, nichtfossilen Energiequellen, das heißt Wind, Sonne (Solarthermie und Fotovoltaik) und geothermische Energie, Salzgradient-Energie, Umgebungsenergie, Gezeiten-, Wellen- und sonstige Meeresenergie, Wasserkraft, Energie aus Biomasse, Deponiegas, Klärgas und Biogas;
+- 3. Energiespeicher am selben Standort: eine Kombination aus einer Energiespeicheranlage und einer Anlage zur Erzeugung von erneuerbarer Energie, die an denselben Netzanschlusspunkt angeschlossen sind;
+(2) Auch sonstige in diesem Gesetz und in den darauf verweisenden Materiengesetzen des Landes verwendete Begriffe sind, soweit sie in der Richtlinie (EU) 2018/2001 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, ABl. Nr. L 328 vom 21.12.2018 S. 82, in der Fassung der Richtlinie (EU) 2023/2413, ABl. Nr. L 77 vom 31.10.2023 S. 1, vorkommen, im Sinne dieser Richtlinie zu verstehen.
+
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40021112","since":"2019-08-01"} -->
 
@@ -430,6 +441,22 @@ bewirkte Belastung des Landschaftsbildes erhebt das Land eine Abgabe auf alle Wi
 - 2. maximal zulässige Gesamthöhen.
 (6) Die Errichtung und der Betrieb von Windkraftanlagen in Vorrangzonen stellen ein überwiegendes öffentliches Interesse dar.
 (7) Die Errichtung und der Betrieb von Klein- und Kleinstwindkraftanlagen ist nur auf Flächen außerhalb des Ortsgebietes zulässig, die als Bauland-Betriebsgebiet oder Bauland-Industriegebiet gewidmet sind.
+
+## § 22g
+<!-- {"label":"§ 22g","id":"LBG40028930","since":"2025-12-30","amended_by":"LGBl. Nr. 106/2025"} -->
+
+**§ 22g**
+**Ausweisung von Beschleunigungsgebieten für erneuerbare Energien**
+(1) Die Landesregierung hat durch Verordnung für eine oder mehrere Arten erneuerbarer Energiequellen Beschleunigungsgebiete für erneuerbare Energie festzulegen.
+(2) Im Zuge der Ausweisung von Beschleunigungsgebieten sind ausreichend homogene Land- und Binnengewässergebiete festzulegen, in denen in Anbetracht der Besonderheiten des ausgewählten Gebiets die Nutzung einer bestimmten Art oder bestimmter Arten erneuerbarer Energie voraussichtlich keine erheblichen Umweltauswirkungen hat. Hiebei sind
+- 1. vorrangig künstliche und versiegelte Flächen wie Dächer und Fassaden von Gebäuden, Verkehrsinfrastrukturflächen und ihre unmittelbare Umgebung, Parkplätze, landwirtschaftliche Betriebe, Abfalldeponien, Industriestandorte, Bergwerke, künstliche Binnengewässer, Seen oder Reservoirs und unter Umständen kommunale Abwasserbehandlungsanlagen sowie vorbelastete Flächen, die nicht für die Landwirtschaft genutzt werden können, auszuwählen;
+- 2. Natura-2000-Gebiete und Gebiete, die im Rahmen nationaler Programme zum Schutz der Natur und der biologischen Vielfalt ausgewiesen sind, Hauptvogelzugrouten und andere Gebiete, die auf der Grundlage von Sensibilitätskarten und mit den unter Z 3 genannten Instrumenten ermittelt wurden, auszuschließen. Dies gilt nicht für künstliche und bebaute Flächen wie Dächer, Parkplätze oder Verkehrsinfrastruktur, die sich in diesen Gebieten befinden;
+- 3. alle geeigneten und verhältnismäßigen Instrumente und Datensätze (zB Sensibilitätskarten für Wildtiere) zu nutzen, um die Gebiete zu ermitteln, in denen keine erheblichen Umweltauswirkungen durch Anlagen zur Erzeugung von Energie aus erneuerbaren Quellen zu erwarten wären. Dabei sind die im Zusammenhang mit der Entwicklung eines kohärenten Natura-2000-Netzes verfügbaren Daten - sowohl in Bezug auf Lebensraumtypen und Arten gemäß der Richtlinie 92/43/EWG als auch in Bezug auf gemäß der Richtlinie 2009/147/EG geschützte Vögel und Gebiete - zu berücksichtigen.
+(3) Die Größe der Beschleunigungsgebiete für erneuerbare Energie ist unter Berücksichtigung der Besonderheiten und Anforderungen der Art oder Arten der Technologie, für die Beschleunigungsgebiete für erneuerbare Energie eingerichtet werden, festzulegen. Die Größe dieser Gebiete liegt im Ermessen der Landesregierung. Die Landesregierung hat hiebei sicherzustellen, dass die Gebiete zusammengenommen eine erhebliche Größe aufweisen und zur Verwirklichung der in der Richtlinie (EU) 2023/2413 dargelegten Ziele beitragen.
+(4) In der Verordnung sind geeignete Regeln für wirksame Minderungsmaßnahmen festzulegen, die bei der Errichtung von Anlagen zur Erzeugung erneuerbarer Energie und von Energiespeichern am selben Standort sowie der für den Anschluss solcher Anlagen und Speicher an das Netz erforderlichen Anlagen, zu ergreifen sind, um mögliche negative Umweltauswirkungen zu vermeiden oder, falls dies nicht möglich ist, gegebenenfalls erheblich zu verringern.
+(5) In den Erläuterungen zu der Verordnung ist auszuführen, welche Bewertung vorgenommen wurde, um die einzelnen ausgewiesenen Beschleunigungsgebiete für erneuerbare Energie gemäß Abs. 2 zu ermitteln und geeignete Minderungsmaßnahmen gemäß Abs. 4 festzulegen.
+(6) Die Landesregierung hat insbesondere im Rahmen der Aktualisierung des nationalen Energie- und Klimaplans (Art. 3 und Art. 14 der Verordnung (EU) 2018/1999) die Verordnung regelmäßig zu überprüfen und erforderlichenfalls zu aktualisieren.
+(7) Die Verordnung besteht aus dem Wortlaut und der planlichen Darstellung. Vor der Erlassung der Verordnung ist eine strategische Umweltprüfung durchzuführen. Die strategische Umweltprüfung ist dann nicht erforderlich, wenn für die im Beschleunigungsgebiet für erneuerbare Energie vorgesehene Nutzung des Gebietes bereits eine strategische Umweltprüfung durchgeführt wurde und die zugrundeliegende Verordnung die Anforderungen dieser Bestimmung erfüllt. Der Entwurf der Verordnung ist für die Dauer von vier Wochen zur Stellungnahme aufzulegen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"LBG40025544","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
@@ -1154,7 +1181,7 @@ Durch das vorliegende Gesetz werden folgende Richtlinien der Europäischen Gemei
 Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission und der Bestimmungen der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36 des Europäischen Parlaments und des Rates notifiziert (Notifikationsnummer 2019/116/A).
 
 ## § 59
-<!-- {"label":"§ 59","id":"LBG40028374","since":"2025-07-26","amended_by":"LGBl. Nr. 60/2025"} -->
+<!-- {"label":"§ 59","id":"LBG40028928","since":"2025-12-30","amended_by":"LGBl. Nr. 106/2025"} -->
 
 **§ 59**
 **Inkrafttreten, Außerkrafttreten**
@@ -1181,4 +1208,5 @@ Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/E
   - a) § 33 Abs. 7 mit dem der Kundmachung folgenden Tag und
   - b) § 44 mit 1. Jänner 2028.
 (15) § 9 und § 59 Abs. 13 und 14 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft.
-(15) § 24a Abs. 1, 2 und 8 treten mit 1. Jänner 2024 in Kraft.
+(16) § 24a Abs. 1, 2 und 8 in der Fassung des Gesetzes LGBl. Nr. 60/2025 treten mit 1. Jänner 2024 in Kraft.
+(17) Das Inhaltsverzeichnis, §§ 2a und 22g in der Fassung des Gesetzes LGBl. Nr. 106/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.

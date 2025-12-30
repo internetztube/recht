@@ -363,12 +363,15 @@ Die Landesregierung hat unter Berücksichtigung der jeweiligen Schutzerfordernis
 - b) bei Bestandaufstockungen zusätzlich eine weitgehende Übereinstimmung mit dem noch vorhandenen Wildbestand (ökologische, ethologische und taxonomische Eigenschaften) erreicht wird.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40027860","since":"2025-05-13","amended_by":"LGBl. Nr. 19/2025"} -->
+<!-- {"label":"§ 18","id":"LBG40028932","since":"2025-12-30","amended_by":"LGBl. Nr. 106/2025"} -->
 
 **§ 18**
 **Sonderbestimmungen zum Pflanzen- und Tierartenschutz**
 (1) Die §§ 14 Abs. 1 und 2, 15 a, 16 und 16a Abs. 1 und die auf Grund dieser Bestimmungen erlassenen Verordnungen finden auf Maßnahmen, die mit der Herstellung, dem Betrieb, der Instandsetzung oder der Wartung einer behördlich genehmigten Anlage notwendigerweise verbunden sind, keine Anwendung, soweit hiebei geschützte Pflanzen oder geschützte Tiere nicht absichtlich beeinträchtigt werden und die nachteilige Wirkung möglichst gering gehalten wird.
 (1a) Eine Tötung oder Störung im Sinne des § 16 Abs. 2 von nach Art. 12 Abs. 1 der FFH-Richtlinie und Art. 5 der VS-Richtlinie geschützten Arten gilt dann nicht als vorsätzlich, wenn sie im Zusammenhang mit der Ausführung von Projekten im Bereich erneuerbarer Energie außerhalb von Beschleunigungsgebieten im Sinne des Art. 15c Abs. 1 RED III RL erfolgt und dabei die erforderlichen Minderungsmaßnahmen getroffen werden, um damit verbundene Störungen so gering wie möglich zu halten.
+(1b) Ein Verstoß gegen das Tötungs- oder Störungsverbot im Sinne des § 16 Abs. 2 von nach Art. 12 Abs. 1 der FFH-Richtlinie und Art. 5 der VS-Richtlinie geschützten Arten liegt dann nicht vor, wenn der Eingriff im Zusammenhang mit der Ausführung von Projekten im Bereich erneuerbarer Energie erfolgt und mit Entscheidung nach § 50b Abs. 2 rechtskräftig festgestellt wurde, dass dieses
+- 1. in einem für Projekte der betreffenden Art ausgewiesenen Beschleunigungsgebiet umgesetzt wird und
+- 2. die in dem Beschleunigungsgebiet für Projekte der betreffenden Art zum Schutz der Tierarten im Sinne dieser Bestimmung festgelegten Regeln für Minderungsmaßnahmen erfüllt.
 (2) In einer Verordnung gemäß § 14 Abs. 3 hat die Landesregierung Ausnahmen von den Verboten, die der Herstellung oder dem Betrieb einer behördlich genehmigten Anlage wirtschaftlich unzumutbar entgegenstehen, vorzusehen.
 (3) Die Landesregierung kann auf Ansuchen im Einzelfall nach Maßgabe der folgenden Absätze Ausnahmen von den Bestimmungen der §§ 14 bis 16a und den auf Grund dieser Bestimmungen durch Verordnung erlassenen Verboten bewilligen, sofern
 - 1. es keine andere zufriedenstellende Lösung gibt und
@@ -511,12 +514,16 @@ Die Bewertung der Störungen und Verschlechterungen der natürlichen Lebensräum
 (7) Auf Maßnahmen, die mit dem Schutz, der Pflege und der Entwicklung des Europaschutzgebietes im Sinne des Entwicklungs- und Pflegeplanes des § 22 c Abs. 3 unmittelbar in Verbindung stehen oder hierfür erforderlich sind, finden Einschränkungen der Verordnungen gemäß § 22 b keine Anwendung.
 
 ## § 22e
-<!-- {"label":"§ 22e","id":"LBG40027864","since":"2025-05-13","amended_by":"LGBl. Nr. 19/2025"} -->
+<!-- {"label":"§ 22e","id":"LBG40028933","since":"2025-12-30","amended_by":"LGBl. Nr. 106/2025"} -->
 
 **§ 22e**
 **Naturverträglichkeitsprüfung (NVP)**
 (1) Für sämtliche Pläne oder Projekte innerhalb und außerhalb eines Europaschutzgebietes, die nicht unmittelbar mit der Verwaltung eines Europaschutzgebietes in Verbindung stehen oder hiefür nicht notwendig sind, und die ein solches Gebiet einzeln oder in Zusammenhang mit anderen Plänen oder Projekten im Sinne des § 22c Abs. 2 beeinträchtigen könnten (zB Pläne der Infrastruktur, Flächenwidmungspläne und dgl.), haben natürliche und juristische Personen, die solche Pläne oder Projekte erstellen, in Auftrag geben oder sonst verwirklichen wollen - unbeschadet des Abs. 5 - bei der Behörde einen Bewilligungsantrag einzubringen.
 (2) Die Behörde hat in einem Vorverfahren zu prüfen, ob es sich bei dem Plan oder Projekt um ein Vorhaben des Abs. 1 handelt. Die Betreiberin oder der Betreiber hat der Behörde sämtliche Unterlagen zur Verfügung zu stellen, die zur Beurteilung des Sachverhaltes und der Frage, ob es sich um ein Vorhaben gemäß Abs. 1 handelt, notwendig sind. Auf Antrag der Projektwerberin oder des Projektwerbers oder der Burgenländischen Landesumweltanwaltschaft hat die Behörde mit Bescheid festzustellen, ob es sich bei dem Plan oder dem Projekt um einen solchen bzw. ein solches gemäß Abs. 1 handelt. Diese Feststellung kann auch von Amts wegen erfolgen.
+(2a) Die Errichtung, Erweiterung oder wesentliche Änderung von Projekten im Bereich erneuerbarer Energie bedürfen keiner Naturverträglichkeitsprüfung und keiner Vorprüfung im Sinne der Abs. 1 und 2, wenn in einer Entscheidung nach § 50b Abs. 2 rechtskräftig festgestellt wurde, dass das Projekt
+- 1. in einem für Projekte der betreffenden Art ausgewiesenen Beschleunigungsgebiet umgesetzt wird,
+- 2. die in dem Beschleunigungsgebiet für Projekte der betreffenden Art zum Schutz von Europaschutzgebieten festgelegten Regeln für Minderungsmaßnahmen erfüllt und
+- 3. keine unvorhergesehenen Umweltauswirkungen im Sinne des § 50b Abs. 2 Z 3 auf Europaschutzgebiete haben wird oder diese durch die in der Verordnung zur Ausweisung des Beschleunigungsgebietes bereits festgelegten oder vom Antragsteller ergänzend vorgesehenen Maßnahmen gemindert werden können.
 (3) Die Behörde kann im Verfahren nach Abs. 1 die Betreiberin oder den Betreiber eines Planes oder Projektes auffordern, eine Naturverträglichkeitserklärung vorzulegen. Das Verfahren ist entsprechend dem Leitfaden (Anlage 1), der einen wesentlichen Bestandteil dieses Gesetzes bildet, durchzuführen.
 (4) Die Behörde hat Pläne oder Projekte gemäß Abs. 1 unter Anwendung des § 22d Abs. 1 bis 4 zu prüfen und nach Maßgabe dieser Bestimmung eine Entscheidung zu treffen. In Verfahren gemäß § 3 lit. d zweiter Fall (verpflichtende Maßnahmen auf Grund des Vertrages zwischen der Republik Österreich und der Republik Ungarn über die Regelung der wasserwirtschaftlichen Fragen im Grenzgebiet) ist ohne unnötigen Aufschub zu entscheiden.
 (5) Sind Flächenwidmungspläne Prüfungsgegenstand, hat die Behörde die Prüfung und Entscheidung im Sinne der Abs. 3 bis 5 im Rahmen des Verfahrens gemäß § 42 Abs. 8 und 9 Burgenländisches Raumplanungsgesetz 2019, LGBl. Nr. 49/2019, durchzuführen.
@@ -851,10 +858,10 @@ Bei der Bemessung der Höhe der Entschädigung sind wirtschaftliche Vorteile, di
 (7) Die Abs. 1 bis 5 gelten sinngemäß auch für das Anzeigeverfahren gemäß § 5a, sofern hiefür in letzterer Bestimmung nicht gesonderte Regelungen getroffen sind.
 
 ## § 50a
-<!-- {"label":"§ 50a","id":"LBG40027883","since":"2025-05-13","amended_by":"LGBl. Nr. 19/2025"} -->
+<!-- {"label":"§ 50a","id":"LBG40028934","since":"2025-12-30","amended_by":"LGBl. Nr. 106/2025"} -->
 
 **§ 50a**
-**Besondere Verfahrensbestimmungen für Anlagen erneuerbarer Energie, Fristen**
+**Besondere Verfahrensbestimmungen für Anlagen erneuerbarer Energie außerhalb von Beschleunigungsgebieten, Fristen**
 (1) Das Genehmigungsverfahren für Anlagen erneuerbarer Energie erstreckt sich auf alle behördlichen Stufen von der Bestätigung der Vollständigkeit nach Abs. 2 bis zur Mitteilung der endgültigen Entscheidung über das Ergebnis des Genehmigungsverfahrens durch die Behörde und umfasst:
 - 1. die Vollständigkeitsbestätigung nach Abs. 2,
 - 2. die Bewilligung solcher Vorhaben nach § 6,
@@ -879,11 +886,33 @@ Bei der Bemessung der Höhe der Entschädigung sind wirtschaftliche Vorteile, di
 (12) Wenn Anlagen erneuerbarer Energie Gegenstand einer Verträglichkeitsprüfung nach § 22e Abs. 4 sind, kann der Antragsteller zur Feststellung des erforderlichen Umfangs und des Detaillierungsgrades der nach Anlage 1 in die Naturverträglichkeitserklärung gemäß § 22e Abs. 3 aufzunehmenden Informationen der Behörde einen Entwurf für diesen Teil der Erklärung vorlegen. Die Behörde hat dem Antragsteller innerhalb eines Monats mitzuteilen, ob und welche zusätzlichen Informationen in die Naturverträglichkeitserklärung aufzunehmen sind. Die Behörde darf den Umfang aufzunehmender Informationen in der Folge nicht mehr erweitern.
 
 ## § 50b
-<!-- {"label":"§ 50b","id":"LBG40027884","since":"2025-05-13","amended_by":"LGBl. Nr. 19/2025"} -->
+<!-- {"label":"§ 50b","id":"LBG40028935","since":"2025-12-30","amended_by":"LGBl. Nr. 106/2025"} -->
 
 **§ 50b**
+**Besondere Verfahrensbestimmungen für Anlagen erneuerbarer Energie innerhalb von Beschleunigungsgebieten, Fristen**
+(1) Für Anlagen erneuerbarer Energie in Beschleunigungsgebieten gemäß § 22g Abs. 1 Burgenländisches Raumplanungsgesetzes 2019 - Bgld. RPG 2019, LGBl. Nr. 49/2019, in der geltenden Fassung, finden die Bestimmungen des § 50a Abs. 1, 2 und 10 sinngemäß Anwendung, abweichend gilt jedoch, dass die Frist der Behörde für die Beurteilung der Vollständigkeit des Ansuchens 30 Tage beträgt. Unbeschadet der Abs. 2 bis 5 hat die Behörde über Ansuchen für die Erteilung der Bewilligung für das Repowering von Anlagen zur Erzeugung erneuerbarer Energie, für neue Anlagen mit einer Stromerzeugungskapazität unter 150 kW, für Energiespeicher am selben Standort, einschließlich Anlagen zur Speicherung von Strom und Wärme, sowie für deren Netzanschluss, sofern sie in Beschleunigungsgebieten liegen, innerhalb von sechs Monaten ab Einlangen des Ansuchens (§ 73 Abs. 1 AVG) zu entscheiden.
+(2) Die Behörde muss auf Antrag oder von Amts wegen für Projekte erneuerbarer Energie ein Screening durchführen. Dabei ist mit Bescheid festzustellen, ob das Projekt
+- 1. in einem für Projekte der betreffenden Art ausgewiesenen Beschleunigungsgebiet umgesetzt wird,
+- 2. die in dem Beschleunigungsgebiet für Projekte der betreffenden Art festgelegten Regeln für Minderungsmaßnahmen erfüllt und
+- 3. auf Grund der ökologischen Sensibilität des Projektgebietes erheblich nachteilige Auswirkungen auf Europaschutzgebiete, die nach Art. 12 Abs. 1 der FFH-Richtlinie geschützten Arten oder die unter die Vogelschutz-Richtlinie fallenden Vogelarten haben wird, die bei der strategischen Umweltprüfung nach § 22g Abs. 7 Bgld. RPG 2019 und bei einer für die Verordnung gemäß § 22g Bgld. RPG 2019 durchgeführten Naturverträglichkeitsprüfung gemäß § 22e Abs. 1 iVm § 22d nicht ermittelt wurden (unvorhergesehene Umweltauswirkungen), bejahendenfalls, ob diese Auswirkungen durch die für das Beschleunigungsgebiet festgelegten oder vom Projektwerber ergänzend vorgesehenen Maßnahmen gemindert werden können.
+(3) Für die Prüfung nach Abs. 2 Z 3 gilt, dass
+- 1. sie hinsichtlich Umfangs und Prüftiefe auf ein Grobprüfung zu beschränken ist und die Feststellung des Eintretens unvorhergesehener Umweltauswirkungen nur erfolgen darf, wenn das Eintreten auf Grund eindeutiger Beweise mit hoher Wahrscheinlichkeit anzunehmen ist und die Auswirkungen durch Erfüllung der in der nach § 22g Abs. 4 Bgld. RPG 2019 erlassenen Verordnung festgelegten Minderungsmaßnahmen oder durch Erfüllung von im Projekt vorgesehenen weiteren Minderungsmaßnahmen nicht vermieden oder erheblich abgemindert werden können,
+- 2. beim Repowering von Anlagen nur jene Auswirkungen zu berücksichtigen sind, die sich durch die betreffende Änderung der bestehenden Anlagen ergeben, und
+- 3. beim Repowering bestehender Photovoltaikanlagen jedenfalls dann nicht vom Eintritt unvorhergesehener Umweltauswirkungen auszugehen ist, wenn dadurch keine zusätzlichen Flächen in Anspruch genommen werden und die betreffende Änderung jenen Umweltschutzmaßnahmen entspricht, die für die bestehende Anlage im Projekt vorgesehen oder von der Behörde bei der Genehmigung aufgetragen wurden.
+(4) Dem Antrag nach Abs. 2 sind anzuschließen:
+- 1. Angaben zu Art, Lage und Umfang des Projekts,
+- 2. Angaben über die Einhaltung der in dem Beschleunigungsgebiet festgelegten Regeln für Minderungsmaßnahmen,
+- 3. eine Beschreibung der Auswirkungen des Projekts auf Europaschutzgebiete, die nach Art. 12 Abs. 1 der FFH-Richtlinie geschützten Arten und die unter die Vogelschutz-Richtlinie fallenden Vogelarten sowie Angaben zu etwaigen zusätzlichen Minderungsmaßnahmen und deren Wirkung,
+- 4. auf Verlangen der Behörde zusätzliche zur Beurteilung des Vorliegens der Voraussetzungen nach Abs. 2 und 3 erforderliche Informationen.
+(5) Der Bescheid nach Abs. 2 ist innerhalb von 45 Tagen, bei Anlagen mit einer Engpassleistung unter 150 kW und bei Ansuchen auf Repowering von Anlagen zur Erzeugung erneuerbarer Energie innerhalb von 30 Tagen nach Vorliegen eines vollständigen Antrages nach Abs. 4 zu erlassen.
+(6) § 13a Bgld. ElWG 2006 ist sinngemäß anzuwenden.
+
+## § 50c
+<!-- {"label":"§ 50c","id":"LBG40028939","since":"2025-12-30","amended_by":"LGBl. Nr. 106/2025"} -->
+
+**§ 50c**
 **Veröffentlichung**
-Entscheidungen in Bewilligungsverfahren gemäß § 50a sind von der Behörde in geeigneter Form kundzumachen und jedenfalls zur öffentlichen Einsichtnahme aufzulegen sowie auf der Internetseite der Behörde zu veröffentlichen; die Entscheidungen sind als Download für acht Wochen bereitzustellen.
+Entscheidungen in Verfahren gemäß § 50a und § 50b sind von der Behörde in geeigneter Form kundzumachen und jedenfalls zur öffentlichen Einsichtnahme aufzulegen sowie auf der Internetseite der Behörde zu veröffentlichen; die Entscheidungen sind als Download für acht Wochen bereitzustellen.
 
 ## § 51
 <!-- {"label":"§ 51","id":"LBG40021024","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
@@ -908,11 +937,11 @@ Entscheidungen in Bewilligungsverfahren gemäß § 50a sind von der Behörde in 
 - 3. Die Maßnahmen sind selbst bewilligungsfähig nach den Bestimmungen dieses Gesetzes und den aufgrund dieses Gesetzes erlassenen Verordnungen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"LBG40021026","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
+<!-- {"label":"§ 52","id":"LBG40028936","since":"2025-12-30","amended_by":"LGBl. Nr. 106/2025"} -->
 
 **§ 52**
 **Verfahrensstellung der Gemeinden**
-In Bewilligungsverfahren nach den § 5 Abs. 2 und § 22e kommt den Gemeinden, in deren Gebiet das Vorhaben vorgesehen ist, zum Schutz der öffentlichen Interessen im Sinne des § 1 die Stellung von Parteien zu (§ 8 AVG). In diesen Fällen kann die Gemeinde zum Schutz der angeführten öffentlichen Interessen gegen Bescheide Beschwerde an das Landesverwaltungsgericht und Revision an den Verwaltungsgerichtshof erheben. Dieselben Rechte gelten für die Gemeinde auch in Verfahren über bewilligungspflichtige Vorhaben nach den Landschaftsschutzgebietsverordnungen (§ 23).
+In Bewilligungsverfahren nach den § 5 Abs. 2, § 22e und § 50b Abs. 2 kommt den Gemeinden, in deren Gebiet das Vorhaben vorgesehen ist, zum Schutz der öffentlichen Interessen im Sinne des § 1 die Stellung von Parteien zu (§ 8 AVG). In diesen Fällen kann die Gemeinde zum Schutz der angeführten öffentlichen Interessen gegen Bescheide Beschwerde an das Landesverwaltungsgericht und Revision an den Verwaltungsgerichtshof erheben. Dieselben Rechte gelten für die Gemeinde auch in Verfahren über bewilligungspflichtige Vorhaben nach den Landschaftsschutzgebietsverordnungen (§ 23).
 
 ## § 52a
 <!-- {"label":"§ 52a","id":"LBG40021673","since":"2019-12-01","amended_by":"LGBl. Nr. 89/2019"} -->
@@ -927,13 +956,13 @@ In Bewilligungsverfahren nach den § 5 Abs. 2 und § 22e kommt den Gemeinden, in
 - 2. binnen vier Wochen ab Verfahrenskundmachung oder Bereitstellung eines naturschutzfachlichen Sachverständigengutachtens eine schriftliche Stellungnahme zu dem Vorhaben oder den Sachverständigengutachten abgeben. Begründete Stellungnahmen sind bei der Entscheidung über Anträge gemäß Abs. 2 zu berücksichtigen.
 
 ## § 52b
-<!-- {"label":"§ 52b","id":"LBG40027868","since":"2025-05-13","amended_by":"LGBl. Nr. 19/2025"} -->
+<!-- {"label":"§ 52b","id":"LBG40028937","since":"2025-12-30","amended_by":"LGBl. Nr. 106/2025"} -->
 
 **§ 52b**
 **Rechtsmittelbefugnis von Umweltorganisationen**
 (1) Umweltorganisationen im Sinne des § 52a Abs. 1 haben das Recht,
-- 1. gegen Bescheide gemäß § 5, § 23 Abs. 7 und § 18 Abs. 1 (Ausnahmen von den artenschutzrechtlichen Verboten), sofern jeweils geschützte Tier- und Pflanzenarten betroffen sind, die in Anhang IV der FFH-Richtlinie aufgelistet sind, oder es sich um wildlebende Vogelarten gemäß den Anhängen der VS-Richtlinie handelt, und
-- 2. gegen Bescheide gemäß § 22e Abs. 1 und 2
+- 1. gegen Bescheide gemäß § 5, § 23 Abs. 7 und § 18 Abs. 1 (Ausnahmen von den artenschutzrechtlichen Verboten), sofern jeweils geschützte Tier- und Pflanzenarten betroffen sind, die in Anhang IV der FFH-Richtlinie aufgelistet sind, oder es sich um wildlebende Vogelarten gemäß Art. 1 der VS-Richtlinie handelt, und
+- 2. gegen Bescheide gemäß § 22e Abs. 1 und 2 sowie § 50b Abs. 2
 eine Beschwerde beim Landesverwaltungsgericht zu erheben, um einen möglichen Verstoß gegen die in Umsetzung der FFH-Richtlinie und VS-Richtlinie getroffenen Bestimmungen dieses Gesetzes geltend zu machen.
 (2) Die Bescheide im Sinne des Abs. 1 sind von der Behörde im elektronischen Informationssystem bereitzustellen. Mit dem Ablauf von zwei Wochen ab dem Tag der Bereitstellung gilt der Bescheid den berechtigten Umweltorganisationen als zugestellt.
 (3) Ab dem Tag der Bereitstellung eines Bescheides gemäß Abs. 1 Z 1 im elektronischen Informationssystem ist einer Umweltorganisation im Sinne des § 52a Abs. 1 für sechs Wochen Einsicht in den Verwaltungsakt zu gewähren. Auf das Recht zur Akteneinsicht ist im Zuge der Bereitstellung des Bescheides hinzuweisen.
@@ -1353,7 +1382,7 @@ Werden durch die Einleitung eines Verfahrens nach landesrechtlichen Vorschriften
 Soweit in diesem Gesetz auf landesgesetzliche Vorschriften, die Rote Liste, Richtlinien und Anhänge von Richtlinien verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 80
-<!-- {"label":"§ 80","id":"LBG40027874","since":"2025-05-13","amended_by":"LGBl. Nr. 19/2025"} -->
+<!-- {"label":"§ 80","id":"LBG40028938","since":"2025-12-30","amended_by":"LGBl. Nr. 106/2025"} -->
 
 **§ 80**
 **Inkrafttreten, Außerkrafttreten**
@@ -1372,6 +1401,7 @@ Soweit in diesem Gesetz auf landesgesetzliche Vorschriften, die Rote Liste, Rich
 (11) § 4 Abs. 1, § 5 Abs. 1 Z 1 und 2, § 5 Abs. 3 Z 11, § 6 Abs. 2 lit. c und Abs. 3 lit. a, § 11 Z 2, §§ 15, 17 Abs. 2, § 22e Abs. 2 und 5, § 24 Abs. 2, § 25 Abs. 3 lit. c, § 36 Abs. 1 und 3, § 37 Abs. 3, § 40 Abs. 1, § 48 Abs. 7, § 56 Abs. 1 und 2 Z 4, §§ 70, 71 Abs. 1, § 72 Abs. 1, § 81 Abs. 5, 10 und 11 in der Fassung des Gesetzes LGBl. Nr. 70/2020 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 69.
 (12) Das Inhaltsverzeichnis, die Abschnittsbezeichnung samt Überschrift zum XIV. Abschnitt, die Abschnittsbezeichnung zum XV. Abschnitt, § 5 Abs. 2 Z 1 lit. c, § 53 Abs. 2, § 75a Abs. 5, §§ 75b bis 75g und § 81 Abs. 18, 19, 20 in der Fassung des Gesetzes LGBl. Nr. 70/2020 treten mit 15. August 2021 in Kraft; gleichzeitig entfallen die §§ 78a und 81a.
 (13) Das Inhaltsverzeichnis, § 1 Abs. 3, §§ 3, 5 Abs. 3, § 5a Abs. 5, § 6 Abs. 1, 2, 3, 5 und 6, § 16a Abs. 1 und 3, § 16c Abs. 3, § 17 Abs. 5, § 18 Abs. 1a, § 19 Abs. 2, § 21a Abs. 2, § 22d Abs. 3a bis 3c und Abs. 5, § 22e Abs. 3, § 45 Abs. 1, § 46 Abs. 2, § 47 Abs. 5 und 6, §§ 50a, 50b, 52b Abs. 1 und 4, § 54 Abs. 2, § 55 Abs. 1, § 56 Abs. 4 und 5, § 75 Abs. 4 und 6, § 76a Abs. 4 sowie § 81 Abs. 11 und 15 in der Fassung des Gesetzes LGBl. Nr. 19/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(14) Das Inhaltsverzeichnis, § 18 Abs. 1b, § 22e Abs. 2a, die Überschrift des § 50a, §§ 50b, 50c, 52 und 52b Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 106/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 81
 <!-- {"label":"§ 81","id":"LBG40027875","since":"2025-05-13","amended_by":"LGBl. Nr. 19/2025"} -->

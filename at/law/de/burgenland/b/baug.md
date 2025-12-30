@@ -45,7 +45,7 @@ language_status: "official"
 - 22. Werbe- und Ankündigungseinrichtungen von Wählergruppen, die sich an der Wahlwerbung für die Wahl zu einem allgemeinen Vertretungskörper oder zu den satzungsgebenden Organen einer gesetzlichen beruflichen Vertretung, für die Wahl zum Europäischen Parlament, des Bundespräsidenten oder für Volksabstimmungen, Volksbegehren und Volksbefragungen auf Grund landes- oder bundesgesetzlicher Vorschriften beteiligen, innerhalb von sechs Wochen vor dem Wahltag oder dem Tag der Volksabstimmung, der Volksbefragung oder des Volksbegehrens bis spätestens zwei Wochen danach.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40027880","since":"2025-05-13","amended_by":"LGBl. Nr. 19/2025"} -->
+<!-- {"label":"§ 2","id":"LBG40028941","since":"2025-12-30","amended_by":"LGBl. Nr. 106/2025"} -->
 
 **§ 2**
 **Begriffsbestimmungen**
@@ -69,6 +69,8 @@ language_status: "official"
 (15) Solarenergieanlagen sind Anlagen zur Umwandlung von Sonnenenergie in thermische oder elektrische Energie, insbesondere Solarthermie- (Sonnenkollektoren) und Photovoltaikanlagen.
 (16) Photovoltaikanlagen sind Anlagen zur Umwandlung von Sonnenenergie in elektrische Energie mit allen dazugehörenden baulichen und elektrotechnischen Anlagenteilen, gegebenenfalls bis zum Netzanschlusspunkt.
 (17) Salzgradient-Energie ist Energie, die durch den Unterschied im Salzgehalt zwischen zwei Flüssigkeiten, beispielsweise Süßwasser und Salzwasser, erzeugt wird.
+(18) Beschleunigungsgebiet für erneuerbare Energie bezeichnet ein mit Verordnung gemäß § 22g Bgld. RPG 2019 ausgewiesenes Gebiet für erneuerbare Energien im Sinne des Art. 15c Abs. 1 der Richtlinie (EU) 2018/2001 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, ABl. Nr. L 328 vom 21.12.2018 S. 82, in der Fassung der Richtlinie (EU) 2023/2413, ABl. Nr. L 77 vom 31.10.2023 S. 1.
+(19) Energiespeicher am selben Standort bezeichnet eine Kombination aus einer Energiespeicheranlage und einer Anlage zur Erzeugung von erneuerbarer Energie, die an denselben Netzanschlusspunkt angeschlossen sind.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40020727","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
@@ -385,10 +387,10 @@ hat die Baubehörde die Baubewilligung - erforderlichenfalls unter Auflagen, Bed
 - 4. Sofern den Parteien gemäß Z 3 nicht bereits auf Grund des § 21 Abs. 1 Parteistellung zukommt, können sie im Bauverfahren die Einhaltung des im Flächenwidmungsplan festgelegten Auswirkungsbereichs gemäß Abs. 1 und die Voraussetzungen des Abs. 2 und 3 als subjektiv-öffentliches Recht im Verfahren geltend machen. Nach Abschluss des Verfahrens hat die Behörde den Bescheid einschließlich aller nachfolgenden Aktualisierungen und die Ergebnisse der vor der Bescheiderlassung durchgeführten Konsultationen sowie eine Erklärung, wie diese im Rahmen der Bescheiderlassung berücksichtigt wurden, im Internet kundzumachen. Werden im Rechtsmittelverfahren Einwendungen oder Gründe erstmals vorgebracht, sind diese nicht zulässig, wenn ihr erstmaliges Vorbringen im Rechtsmittelverfahren missbräuchlich oder unredlich ist.
 
 ## § 18b
-<!-- {"label":"§ 18b","id":"LBG40027885","since":"2025-05-13","amended_by":"LGBl. Nr. 19/2025"} -->
+<!-- {"label":"§ 18b","id":"LBG40028942","since":"2025-12-30","amended_by":"LGBl. Nr. 106/2025"} -->
 
 **§ 18b**
-**Besondere Verfahrensbestimmungen für Anlagen zur Erzeugung von erneuerbarer Energie**
+**Besondere Verfahrensbestimmungen für Anlagen zur Erzeugung erneuerbarer Energie außerhalb von Beschleunigungsgebieten**
 (1) Das Genehmigungsverfahren für Anlagen zur Erzeugung von erneuerbarer Energie erstreckt sich auf alle behördlichen Stufen von der Bestätigung der Vollständigkeit nach Abs. 2 bis zur Mitteilung der endgültigen Entscheidung über das Ergebnis des Genehmigungsverfahrens durch die Behörde und umfasst:
 - 1. die Vollständigkeitsbestätigung nach Abs. 2,
 - 2. das Bewilligungsverfahren nach § 17.
@@ -400,9 +402,18 @@ hat die Baubehörde die Baubewilligung - erforderlichenfalls unter Auflagen, Bed
 (7) § 13a Bgld. ElWG 2006 ist sinngemäß anzuwenden.
 
 ## § 18c
-<!-- {"label":"§ 18c","id":"LBG40027886","since":"2025-05-13","amended_by":"LGBl. Nr. 19/2025"} -->
+<!-- {"label":"§ 18c","id":"LBG40028943","since":"2025-12-30","amended_by":"LGBl. Nr. 106/2025"} -->
 
 **§ 18c**
+**Besondere Verfahrensbestimmungen für Anlagen zur Erzeugung erneuerbarer Energie innerhalb von Beschleunigungsgebieten**
+(1) Für Anlagen zur Erzeugung erneuerbarer Energie in Beschleunigungsgebieten finden die Bestimmungen des § 18b Abs. 1, 2 und 6 sinngemäß Anwendung, abweichend gilt jedoch, dass die Frist der Behörde für die Beurteilung der Vollständigkeit des Ansuchens 30 Tage beträgt. Die Behörde hat über das Ansuchen um die Erteilung einer Bewilligung für den Bau und den Betrieb von Anlagen zur Erzeugung von erneuerbarer Energie, für das Repowering von Anlagen zur Erzeugung erneuerbarer Energie, für neue Anlagen mit einer Stromerzeugungskapazität unter 100 kW, für Energiespeicher am selben Standort, einschließlich Anlagen zur Speicherung von Strom und Wärme, sowie für deren Netzanschluss, sofern sie in Beschleunigungsgebieten für erneuerbare Energie liegen, innerhalb von sechs Monaten ab Einlangen des Ansuchens (§ 73 Abs. 1 AVG) zu entscheiden.
+(2) § 13a Bgld. ElWG 2006 ist sinngemäß anzuwenden.
+(3) Die Behörde hat Bescheide nach Abs. 1 an der Amtstafel sowie auf der Internetseite der Behörde für die Dauer von mindestens vier Wochen kundzumachen.
+
+## § 18d
+<!-- {"label":"§ 18d","id":"LBG40028945","since":"2025-12-30","amended_by":"LGBl. Nr. 106/2025"} -->
+
+**§ 18d**
 **Sonderregelungen für Solarenergieanlagen**
 (1) Einer Baubewilligung bedürfen, soweit diese nicht nach § 1 Abs. 2 Z 7 vom Geltungsbereich dieses Gesetzes ausgenommen sind,
 - 1. die Anbringung oder Änderung von Solarenergieanlagen an baulichen Anlagen,
@@ -594,7 +605,7 @@ Eine Nichtigerklärung ist nur zulässig:
 (6) Die Strafgelder fließen der Gemeinde zu, in der die Übertretung begangen wurde.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40027881","since":"2025-05-13","amended_by":"LGBl. Nr. 19/2025"} -->
+<!-- {"label":"§ 35","id":"LBG40028944","since":"2025-12-30","amended_by":"LGBl. Nr. 106/2025"} -->
 
 **§ 35**
 **Inkrafttreten und Übergangsbestimmungen**
@@ -618,6 +629,7 @@ Eine Nichtigerklärung ist nur zulässig:
 (15) § 1 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 42/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (16) § 17 Abs. 3a bis c in der Fassung des Gesetzes LGBl. Nr. 97/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (17) Das Inhaltsverzeichnis, § 1 Abs. 2, § 2 Abs. 4 und 14 bis 17, §§ 18b, 18c und 36 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 19/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(18) Das Inhaltsverzeichnis, § 2 Abs. 18 und 19, die Überschrift des § 18b, §§ 18c und 18d in der Fassung des Gesetzes LGBl. Nr. 106/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 36
 <!-- {"label":"§ 36","id":"LBG40027882","since":"2025-05-13","amended_by":"LGBl. Nr. 19/2025"} -->
