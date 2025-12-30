@@ -6029,6 +6029,17 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (4) Bei Hinterbliebenenpensionen, für die sich am 31. Dezember 2025 durch die Anwendung des § 136 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt, ist abweichend von den Abs. 1 und 2 die mit dem Hundertsatz von 60 bemessene Pension mit dem Anpassungsfaktor für das Kalenderjahr 2026 zu vervielfachen.
 (5) Rechtsträger, die Leistungen nach Abs. 2 dritter und letzter Satz auszahlen, haben die Höhe dieser Leistungen dem zuständigen Pensionsversicherungsträger bis zum 31. Dezember 2025 im Wege der zu diesem Zweck beim Dachverband eingerichteten Meldeschiene mitzuteilen. Auf dieselbe Weise hat der Pensionsversicherungsträger sodann diesen Rechtsträgern das Gesamtpensionseinkommen nach Abs. 2 mitzuteilen.
 
+## § 417
+<!-- {"label":"§ 417","id":"NOR40275082","since":"2025-12-30","amended_by":"BGBl. I Nr. 104/2025"} -->
+
+**Reduktion der Überweisungsbeträge nach § 26 Abs. 2**
+§ 417. Abweichend von § 26 Abs. 2 sind die zu überweisenden Beträge in den Jahren 2026 bis 2030 um folgende Beträge zu reduzieren:
+- 1. 2026 64,7 Mio. €;
+- 2. 2027 67,2 Mio. €;
+- 3. 2028 69,3 Mio. €;
+- 4. 2029 70,8 Mio. €;
+- 5. 2030 73,5 Mio. €.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
