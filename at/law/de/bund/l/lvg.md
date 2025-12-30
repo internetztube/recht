@@ -408,7 +408,7 @@ an Dienstleistung entfallen.
 (7) Die Vorrückung einer Landesvertragslehrperson, die das in § 3 Abs. 2 Z 2 vorgeschriebene Masterstudium für das Lehramt im Dienstverhältnis nicht innerhalb von acht Jahren ab dem Zeitpunkt der erstmaligen Anstellung erfolgreich absolviert hat, wird, sofern die Person erstmals ab dem Schuljahr 2025/26 in ein Landeslehrpersonendienstverhältnis aufgenommen wurde, bis zum Abschluss des Masterstudiums für das Lehramt gehemmt.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40267076","since":"2025-09-01","amended_by":"BGBl. I Nr. 155/2024"} -->
+<!-- {"label":"§ 19","id":"NOR40274474","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Dienstzulagen für bestimmte Funktionen**
 § 19. (1) Einer Landesvertragslehrperson, die nach Absolvierung der einschlägigen Ausbildung mit der Wahrnehmung einer der folgenden Spezialfunktionen betraut ist, gebührt eine Dienstzulage:
@@ -431,7 +431,7 @@ an Dienstleistung entfallen.
 (9) Die Dienstzulage gemäß Abs. 1 Z 2 bis 6 beträgt jeweils 218,2 €.
 (10) Landesvertragslehrpersonen, auf die § 8 Abs. 17 Z 2 anzuwenden ist, gebührt eine Dienstzulage in Höhe von 436,3 €, ab einer Funktionsdauer von fünf Jahren in Höhe von 654,5 €.
 (10a) Einer Vertragslehrperson, die nach § 9 Abs. 4c oder 4d mit der Funktion Fachinspektion betraut ist, gebührt nach Maßgabe der eingerichteten Planstelle eine Dienstzulage und eine Vergütung. Für die Bemessung der Höhe der Dienstzulage und der Vergütung findet § 168 GehG Anwendung.
-(11) Bezüglich der Dienstzulagen gemäß Abs. 1 Z 1 bis 5 und gemäß Abs. 10 ist § 21 Abs. 1 VBG nicht anzuwenden. Wird die Landesvertragslehrperson nur mit einem Teil ihrer Unterrichtsverpflichtung in der Spezialfunktion „Sonder- und Heilpädagogik“ verwendet, so gebührt die Dienstzulage gemäß Abs. 1 Z 5 entsprechend dem Anteil der Verwendung im Bereich Sonder- und Heilpädagogik an der Unterrichtsverpflichtung.
+(11) Bezüglich der Dienstzulagen gemäß Abs. 1 Z 1 bis 4 und gemäß Abs. 10 ist § 21 Abs. 1 VBG nicht anzuwenden. Wird die Landesvertragslehrperson nur mit einem Teil ihrer Unterrichtsverpflichtung in der Spezialfunktion „Sonder- und Heilpädagogik“ verwendet, so gebührt die Dienstzulage gemäß Abs. 1 Z 5 entsprechend dem Anteil der Verwendung im Bereich Sonder- und Heilpädagogik an der Unterrichtsverpflichtung.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40267077","since":"2025-01-01","amended_by":"BGBl. I Nr. 155/2024"} -->
@@ -557,7 +557,7 @@ Auf die Achtjahresfrist ist § 32 Abs. 3 VBG sinngemäß anzuwenden.
 (4) Die Kündigungsfrist beträgt für beide Teile einen Monat und hat mit dem Ablauf eines Kalendermonates zu enden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40265410","since":"2024-09-01","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 26","id":"NOR40274483","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **3. Abschnitt**
 **Übergangsbestimmungen**
@@ -568,7 +568,7 @@ Auf die Achtjahresfrist ist § 32 Abs. 3 VBG sinngemäß anzuwenden.
 (1a) Die Bestimmungen dieses Abschnittes gelten für Landesvertragslehrpersonen, die vor dem Beginn des Schuljahres 2019/2020 in ein Dienstverhältnis als Landesvertragslehrperson aufgenommen werden, wenn nicht anlässlich ihrer Anstellung die Anwendung der Sonderbestimmungen für Vertragslehrpersonen im Pädagogischen Dienst schriftlich festgelegt worden ist (§ 2 Abs. 2).
 (1b) Die den Bestimmungen dieses Bundesgesetzes unterliegenden Landesvertragslehrpersonen werden in das durch Bundesgesetz BGBl. I Nr. 32/2015 neu geschaffene Besoldungssystem gemäß § 94a VBG in Verbindung mit den §§ 169c und 169d GehG übergeleitet.
 (2) Die im Sinne des Abs. 1 anzuwendenden gesetzlichen Vorschriften finden in ihrer jeweils geltenden Fassung (einschließlich der in den Novellen zu diesen Vorschriften sonst enthaltenen Bestimmungen), soweit sie für Bundesvertragslehrpersonen gelten, mit der Maßgabe Anwendung, daß
-- a) an die Stelle des Dienstverhältnisses zum Bund das Dienstverhältnis zu dem betreffenden Bundesland tritt; bei der Anwendung des § 90k Abs. 1 VBG sind die bei mehreren Bundesländern oder beim Bund zurückgelegten Zeiten zusammenzuzählen;
+- a) an die Stelle des Dienstverhältnisses zum Bund das Dienstverhältnis zu dem betreffenden Bundesland tritt; bei der Anwendung des § 90k VBG sind die bei mehreren Bundesländern oder beim Bund zurückgelegten Zeiten zusammenzuzählen;
 - b) sofern in diesen Vorschriften auf ein früheres oder gleichzeitiges Dienstverhältnis zu einem Bundesland Bezug genommen wird, an dessen Stelle ein früheres oder gleichzeitiges Dienstverhältnis zu einem anderen Bundesland oder zum Bund zu verstehen ist,
 - c) bezüglich der Erlassung von Verordnungen (Art. 14 Abs. 2 dritter Satz des Bundes-Verfassungsgesetzes in der Fassung von 1929) sich die Zuständigkeit nach § 33 Abs. 2 richtet,
 - d) sich die Zuständigkeit als Dienstgeber nach § 29 richtet,
@@ -639,7 +639,7 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 § 31. Auf Berufsschullehrpersonen, welche im Studienjahr 2017/18 die Ausbildung für das Bachelor-Studium „Lehramt an Berufsschulen“ im Rahmen des 180 ECTS-Lehramtsstudiums absolvieren, ist § 30 in der bis 31. August 2017 geltenden Fassung weiterhin anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40271004","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 32","id":"NOR40274484","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 § 32. (1) Dieses Bundesgesetz tritt am 1. September 1966 in Kraft.
 (2) Der Titel sowie § 1, § 2 Abs. 2 lit. d bis i und § 4 in der Fassung des Bundesgesetzes BGBl. Nr. 644/1994 treten mit 1. September 1994 in Kraft.
@@ -753,6 +753,11 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 3. § 2 Abs. 6 mit dem der Kundmachung folgenden Tag.
 (44) § 8 Abs. 17a in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit 1. September 2025 in Kraft. § 8 Abs. 17a in der Fassung der Dienstrechts-Novelle 2024, BGBl. Nr. 143/2024, tritt nicht in Kraft.
 (45) Die Überschrift zu § 10 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
+(46) In der Fassung der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, treten in Kraft:
+- 1. § 3 Abs. 5 sowie § 33 Abs. 1 und 2 mit 1. April 2025,
+- 2. § 2 Abs. 15 und 16 mit 1. Jänner 2026,
+- 3. § 18 Abs. 1, § 19 Abs. 8 bis 10, § 20 Abs. 2, § 21 Abs. 2, § 21b, § 22 Abs. 2, § 23 Abs. 4, § 24, § 24a Abs. 4 und 6 und § 24b Abs. 4 mit 1. Juli 2026,
+- 4. § 19 Abs. 11 und § 26 Abs. 2 lit. a mit dem der Kundmachung folgenden Tag.
 (______________
 Anm. 1: In Art. 7 der Novelle BGBl. I Nr. 205/2022 findet sich keine spezielle Anweisung zu § 15 Abs. 2 und 3, sondern nur der Entfall des gesamten § 15 (siehe Art. 7 Z 10). Diese Außerkrafttretensanordnung scheint ein redaktionelles Versehen zu sein.)
 

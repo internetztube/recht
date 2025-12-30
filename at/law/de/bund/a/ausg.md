@@ -551,7 +551,7 @@ keine Parteistellung.
 (4) Die für die Durchführung der Tests und für die wissenschaftliche Neu- und Weiterentwicklung von Testverfahren erforderlichen personenbezogenen Daten dürfen mit Hilfe automatisierter Verfahren verarbeitet werden. Diese Daten dürfen nur von den mit diesen Aufgaben betrauten Bediensteten oder einem Auftragsverarbeiter und nur für die angeführten Zwecke verwendet werden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40274663","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
+<!-- {"label":"§ 42","id":"NOR40274669","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Auswertung der Tests**
 § 42. (1) Soweit dies möglich ist, sind die Tests für die Auswertung zu anonymisieren.
@@ -1048,7 +1048,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 § 89. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40265325","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 90","id":"NOR40274668","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Inkrafttreten**
 § 90. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 28, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
@@ -1130,6 +1130,9 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 (17) § 5 Abs. 4, § 20 samt Überschrift und § 23 Abs. 1 in der Fassung der Dienstrechts-Novelle 2021, BGBl. I Nr. 136/2021, treten mit 1. September 2021 in Kraft.
 (18) § 88a Abs. 1 in der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (19) § 1 Abs. 1, § 2 Abs. 4, § 5 Abs. 4, § 6 Abs. 2, § 9 Abs. 1, § 23 Abs. 3, die Überschrift zu § 24, § 24 Abs. 1 und 2, § 25, § 26 Abs. 1 bis 4, § 28 Abs. 2, § 36a, § 44 Abs. 4 Z 1 lit. b, § 45, § 46 Abs. 1, § 72 Abs. 2, die Überschrift zu Unterabschnitt H und § 78 sowie der Entfall des § 5 Abs. 5, der Überschrift zu § 25 und § 28 Abs. 5 in der Fassung der Dienstrechts-Novelle 2024, BGBl. I Nr. 143/2024, treten mit dem der Kundmachung folgenden Tag in Kraft.
+(20) In der Fassung der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, treten in Kraft:
+- 1. § 3 samt Überschrift, § 5 Abs. 2 und 4, § 20 Abs. 1, § 23 Abs. 1, § 41 Abs. 1, § 42 Abs. 2 und 3, § 44 Abs. 1 und 4 Z 1 lit. b, § 49 Abs. 5, § 83 Abs. 6 und § 88a Abs. 1 und 3 mit 1. April 2025,
+- 2. der Entfall des § 42 Abs. 4 mit dem der Kundmachung folgenden Tag.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12105113","since":"1991-07-11","amended_by":"BGBl. Nr. 366/1991"} -->
