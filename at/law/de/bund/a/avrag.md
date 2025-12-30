@@ -189,12 +189,13 @@ schriftlich zu informieren. Diese Information kann auch durch Aushang an einer g
 (3) Bei Spaltungen im Sinne des Spaltungsgesetzes, Art. XIII des EU-Gesellschaftsrechtsänderungsgesetzes, BGBl. Nr. 304/1996, gilt als Veräußerer jene Gesellschaft, der die Verbindlichkeiten nach dem Spaltungsplan zuzuordnen sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40260834","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
+<!-- {"label":"§ 7","id":"NOR40273792","since":"2025-12-30","amended_by":"BGBl. I Nr. 111/2025"} -->
 
 **Benachteiligungsverbot**
 § 7. Arbeitnehmer, die eines der folgenden Rechte geltend machen, dürfen als Reaktion darauf weder gekündigt, noch entlassen oder auf andere Weise benachteiligt werden:
 - 1. Recht auf Freizügigkeit im Sinne des Art. 45 des Vertrages über die Arbeitsweise der Europäischen Union, der Art. 1 bis 10 der Verordnung (EU) Nr. 492/2011 über die Freizügigkeit der Arbeitnehmer, ABl. Nr. L 141 vom 27.05.2011 S. 1, sowie des Art. 1 der Richtlinie 2014/54/EU über Maßnahmen zur Erleichterung der Ausübung der Rechte, die Arbeitnehmern im Rahmen der Freizügigkeit zustehen, ABl. Nr. L 128 vom 30.04.2014 S. 8;
-- 2. die sich aus den Bestimmungen der §§ 2, 2i und 11b ergebenden Rechte.
+- 2. die sich aus den Bestimmungen der §§ 2, 2i und 11b ergebenden Rechte;
+- 3. zwingender Anspruch auf das nach Gesetz, Verordnung oder Kollektivvertrag zustehende Entgelt; dies gilt auch für Verfahren zur Durchsetzung dieses Anspruches.
 
 ## § 7a
 <!-- {"label":"§ 7a","id":"NOR40264613","since":"2024-07-20","amended_by":"BGBl. I Nr. 110/2024"} -->
@@ -426,7 +427,7 @@ Der Arbeitnehmer hat den Arbeitgeber unverzüglich über die Verkehrsbeschränku
 (Anm.: Abs. 3 mit 31.12.2024 außer Kraft getreten, vgl. BGBl. I Nr. 72/2020)
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40272474","since":"2025-11-04","amended_by":"BGBl. I Nr. 77/2025"} -->
+<!-- {"label":"§ 19","id":"NOR40273794","since":"2025-12-30","amended_by":"BGBl. I Nr. 111/2025"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum in Kraft.
@@ -493,8 +494,9 @@ Der Arbeitnehmer hat den Arbeitgeber unverzüglich über die Verkehrsbeschränku
 - 60. § 14f in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2025 tritt mit dem 1. Jänner 2026 in Kraft.
 - 61. § 11 Abs. 1 und Abs. 1a sowie § 11a Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2025 treten mit 1. Jänner 2026 in Kraft.
 - 62. § 2j samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2025 tritt mit 1. Jänner 2026 in Kraft. Für zum Zeitpunkt des Inkrafttretens aufrechte Arbeitsverhältnisse gilt Abs. 1 mit der Maßgabe, dass die Information spätestens bis 28. Februar 2026 nach Inkrafttreten dieses Bundesgesetzes zu erfolgen hat. Das Auskunftsrecht nach Abs. 2 bezieht sich nicht auf Zeiträume, die vor Inkrafttreten des Bundesgesetzes BGBl. I. Nr. 77/2025 liegen.
+- 63. Die §§ 18b und 18c samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2025 treten mit 1. Juli 2026 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich des § 2 Abs. 1 letzter Satz, § 7b Abs. 3 und 6, § 7f sowie des § 18b Abs. 1a letzter Satz der/die Bundesminister/in für Finanzen;
+- 1. hinsichtlich des § 2 Abs. 1 letzter Satz der/die Bundesminister/in für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
   - a) für Dienstverhältnisse zum Bund der/die Bundeskanzler/in,
   - b) für die übrigen Arbeitsverhältnisse der/die Bundesministerin für Arbeit, Soziales und Konsumentenschutz.
