@@ -779,14 +779,14 @@ erforderlich und verhältnismäßig ist (Geheimhaltung).
 (3) Eine durch Krankheit oder aus anderen stichhältigen Gründen verursachte Abwesenheit vom Dienst ist nicht als Urlaub anzusehen und hat eine Beeinträchtigung der Vorrückung nicht zur Folge.
 
 ## § 62a
-<!-- {"label":"§ 62a","id":"NOR12109793","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 62a","id":"NOR40274282","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Dienstbefreiung wegen Kuraufenthaltes und wegen Unterbringung in einem Genesungsheim**
 § 62a. (1) Dem Richter ist auf Antrag für die Dauer eines Kuraufenthaltes Dienstbefreiung zu gewähren, wenn
 - a) ein Sozialversicherungsträger oder ein Bundesamt für Soziales und Behindertenwesen die Kosten der Kur trägt oder einen Kurkostenbeitrag leistet und
 - b) die Kur in der Benützung einer Mineralquelle oder eines Moorbades oder im Aufenthalt in einem vorgeschriebenen Klima oder in der therapeutischen Anwendung von kaltem Wasser (sogenannte „Kneipp-Kuren“) besteht und ärztlich überwacht wird.
 (2) Bei der zeitlichen Einteilung der Dienstbefreiung ist auf zwingende dienstliche Gründe Rücksicht zu nehmen.
-(3) Dem Richter ist auf Antrag auch für die Dauer der Unterbringung in einem Genesungsheim Dienstbefreiung zu gewähren, wenn der Richter zur völligen Herstellung der Gesundheit von einem Sozialversicherungsträger oder einem Bundesamt für Soziales und Behindertenwesen nach einem chirurgischen Eingriff oder nach einer schweren Erkrankung in ein Genesungsheim eingewiesen wird und die Kosten des Aufenthaltes im Genesungsheim vom Sozialversicherungsträger oder vom Bundesamt für Soziales und Behindertenwesen satzungsgemäß getragen werden.
+(3) Dem Richter ist auf Antrag auch für die Dauer der Unterbringung in einer Krankenanstalt, die vorwiegend der Rehabilitation dient, Dienstbefreiung zu gewähren, wenn der Richter zur völligen Herstellung der Gesundheit von einem Sozialversicherungsträger oder einem Bundesamt für Soziales und Behindertenwesen nach einem chirurgischen Eingriff oder nach einer schweren Erkrankung in die Krankenanstalt eingewiesen wird und die Kosten des Aufenthaltes vom Sozialversicherungsträger oder vom Bundesamt für Soziales und Behindertenwesen satzungsgemäß getragen werden.
 (4) Eine Dienstbefreiung nach Abs. 1 und 3 gilt als eine durch Krankheit verursachte Abwesenheit vom Dienst.
 
 ## § 63
@@ -878,7 +878,7 @@ gelegenen Gründen abweichend von Abs. 2 eine Meldepflicht verfügen, sofern dad
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 119/2016)
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40271558","since":"2025-10-01","amended_by":"BGBl. I Nr. 54/2025"} -->
+<!-- {"label":"§ 66","id":"NOR40274283","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Gehalt des Richters**
 § 66.
@@ -920,6 +920,7 @@ Ein festes Gehalt gebührt:
 (10) Durch die Ernennung einer Richterin oder eines Richters zur Richterin oder zum Richter einer anderen Gehaltsgruppe ändert sich das Besoldungsdienstalter nicht. Bei einer Ernennung zur Richterin oder zum Richter der Gehaltsgruppe R 3 wird das Besoldungsdienstalter jedoch mit 17 Jahren und sechs Monaten im Zeitpunkt des Wirksamwerdens der Ernennung festgesetzt, wenn ihr oder sein Besoldungsdienstalter diese Dauer nicht überschreitet. In diesem Fall wird bei späterer Ernennung auf eine nicht der Gehaltsgruppe R 3 zugeordnete Planstelle das Besoldungsdienstalter wieder mit dem vor Wirksamwerden der Ernennung auf die Planstelle der Gehaltsgruppe R 3 erreichten Ausmaß festgesetzt, wobei die seitdem vergangene für die Vorrückung wirksame Zeit entsprechend zu berücksichtigen ist.
 (Anm.: Abs. 11 aufgehoben durch BGBl. I Nr. 65/2015)
 (12) Der Präsidentin oder dem Präsidenten eines Gerichtshofes erster Instanz gebührt statt des Gehalts nach Abs. 1 ein Gehalt im Ausmaß von 10 468,7 €. Dieses Gehalt erhöht sich ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten auf das Ausmaß von 11 213,5 €.
+(13) 4,15% des Monatsbezugs gelten als Abgeltung für zeitliche Mehrleistungen, für die ein Zuschlag im Sinne des § 68 Abs. 2 des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400/1988, gebührt, ohne dass es eines Nachweises der konkret erbrachten Überstunden bedarf.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40267038","since":"2025-01-01","amended_by":"BGBl. I Nr. 155/2024"} -->
@@ -1873,10 +1874,10 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 (2) Für die Dauer der Suspendierung darf der Richter auch Nebentätigkeiten nicht ausüben.
 
 ## § 147
-<!-- {"label":"§ 147","id":"NOR40134106","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 147","id":"NOR40274288","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Einstweilige Suspendierung**
-§ 147. In dringenden Fällen können sowohl der unmittelbar vorgesetzte Dienststellenleiterin oder Dienststellenleiter als auch die Leiterin oder der Leiter der Dienstbehörde die einstweilige Suspendierung verfügen; sie sind jedoch verpflichtet, die Sache gleichzeitig und unmittelbar an das zuständige Disziplinargericht zu verweisen, das ohne Verzug nach Anhörung des Disziplinaranwaltes über die Suspendierung zu entscheiden hat. Mit dieser Entscheidung tritt die einstweilige Suspendierung außer Kraft.
+§ 147. In dringenden Fällen können sowohl die unmittelbar vorgesetzte Dienststellenleiterin oder der unmittelbar vorgesetzte Dienststellenleiter als auch die Leiterin oder der Leiter der Dienstbehörde die einstweilige Suspendierung verfügen; sie sind jedoch verpflichtet, die Sache gleichzeitig und unmittelbar an das zuständige Disziplinargericht zu verweisen, das ohne Verzug nach Anhörung des Disziplinaranwaltes über die Suspendierung zu entscheiden hat. Mit dieser Entscheidung tritt die einstweilige Suspendierung außer Kraft.
 
 ## § 148
 <!-- {"label":"§ 148","id":"NOR40048452","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -2407,11 +2408,10 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 § 189. Die Bewerbungsgesuche und deren Auswertung sind vertraulich zu behandeln. Über sie ist gegen jedermann, dem gegenüber keine Verpflichtung zu einer amtlichen Mitteilung besteht, Stillschweigen zu beobachten. Nicht untersagt ist jedoch die Bekanntgabe der Namen und einer Reihung der Bewerber.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40267043","since":"2025-01-01","amended_by":"BGBl. I Nr. 155/2024"} -->
+<!-- {"label":"§ 190","id":"NOR40274293","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Gehalt des Staatsanwaltes**
 § 190.
-(1) Das Gehalt der Staatsanwältin oder des Staatsanwalts wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
 | in der Gehaltsstufe | in der Gehaltsgruppe |
 | St 1 | St 2 | St 3 |
 | Euro |
@@ -2457,6 +2457,7 @@ Ein festes Gehalt gebührt der Leiterin oder dem Leiter der Generalprokuratur im
 - 3. der Leiterin oder dem Leiter der Staatsanwaltschaft
   - a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 10 468,7 €
   - b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 11 213,5 €.
+(8) 4,15% des Monatsbezugs gelten als Abgeltung für zeitliche Mehrleistungen, für die ein Zuschlag im Sinne des § 68 Abs. 2 des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400/1988, gebührt, ohne dass es eines Nachweises der konkret erbrachten Überstunden bedarf.
 
 ## § 192
 <!-- {"label":"§ 192","id":"NOR40267044","since":"2025-01-01","amended_by":"BGBl. I Nr. 155/2024"} -->
@@ -2741,7 +2742,7 @@ Es beträgt:
 § 211b. Bei Bediensteten, bei denen das Besoldungsdienstalter nach § 12 GehG festgesetzt wird, sind Zeiten der Gerichtspraxis als Zeiten nach § 12 Abs. 3 GehG anrechenbar, soweit sie die Dauer nach § 5 Abs. 2 des Rechtspraktikantengesetzes (RPG), BGBl. Nr. 644/1987, überschreiten.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40271560","since":"2025-09-30","amended_by":"BGBl. I Nr. 54/2025"} -->
+<!-- {"label":"§ 212","id":"NOR40274299","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **7. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2958,6 +2959,15 @@ anzuwenden und
 (84) § 87a Abs. 1 und § 166l samt Überschrift in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit 1. Jänner 2026 in Kraft.
 (85) § 58 samt Überschrift und § 120 Abs. 4 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 (83) § 66 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2025 tritt mit 1. Oktober 2025 in Kraft.
+(Anm.: Abs. 86 wurde nicht vergeben)
+(87) In der Fassung der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, treten in Kraft:
+- 1. § 30 Abs. 3, § 178 Abs. 3 und § 207 Abs. 2 und 3 mit 1. April 2025,
+- 2. Artikel III Abs. 2, § 72 Abs. 3, § 76d Abs. 1 Z 1 und Abs. 4, § 76k samt Überschrift sowie § 76l mit 1. Jänner 2026,
+- 3. § 66 Abs. 1 und 12, § 67, § 68, § 168 Abs. 2, § 169a, § 170 Abs. 1, § 190 Abs. 1 und 7, § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 mit 1. Juli 2026,
+- 4. § 62a Abs. 3 und § 147 mit dem der Kundmachung folgenden Tag.
+(88) § 66 Abs. 13 und § 190 Abs. 8 in der Fassung der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, treten mit dem der Kundmachung folgenden Tag in Kraft und sind erstmalig anzuwenden, wenn
+- 1. die Einkommensteuer veranlagt wird, bei der Veranlagung für das Kalenderjahr 2026,
+- 2. die Einkommensteuer (Lohnsteuer) durch Abzug eingehoben oder durch Veranlagung festgesetzt wird, für Lohnzahlungszeiträume, die nach dem 31. Dezember 2025 enden.
 
 ## § 212a
 <!-- {"label":"§ 212a","id":"NOR40168568","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
