@@ -262,7 +262,7 @@ angetreten werden. In diesem Fall hat der Arbeitnehmer dies dem Arbeitgeber eins
 § 10. (1) Für Bedienstete, die in einem
 - 1. Dienstverhältnis zum Bund,
 - 2. in § 1 Abs. 1 Z 4 angeführten Dienstverhältnis,
-- 3. Dienstverhältnis gemäß § 1 Abs. 2 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86,
+- 3. Dienstverhältnis gemäß § 1 Abs. 2 des Vertragsbedienstetengesetzes 1948 – VBG, BGBl. Nr. 86/1948,
 stehen, gelten die Abweichungen der folgenden Absätze.
 (1a) Abschnitt 1a ist nicht anzuwenden.
 (2) § 2 Abs. 5 letzter Satz und § 5 Abs. 3 letzter Satz ist mit der Maßgabe anzuwenden, dass Karenz gewährt werden kann, sofern nicht zwingende dienstliche Gründe entgegenstehen.
