@@ -103,3 +103,8 @@ language_status: "official"
 <!-- {"label":"Art. 3 § 15","id":"NOR40229836","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 15. § 10 Abs. 1 bis 3 in der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, tritt mit 29. Jänner 2020 in Kraft.
+
+## Art. 3 § 16
+<!-- {"label":"Art. 3 § 16","id":"NOR40274694","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
+
+§ 16. § 10 Abs. 1 bis 3 in der Fassung der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, tritt mit 1. April 2025 in Kraft.
