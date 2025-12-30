@@ -987,7 +987,7 @@ vermindern oder erhöhen sich jeweils im Ausmaß der Änderung des Hauptmietzins
 (7) Soweit über das Benützungsentgelt für Grundstücke, Garagen oder PKW-Abstellplätze nicht eine privatrechtliche Vereinbarung getroffen ist, sind die Abs. 1, 2, 5 und 6 mit den nachstehenden Abweichungen anzuwenden. Das Benützungsentgelt ist
 - 1. für eine Garage in der Höhe des Zwanzigfachen,
 - 2. für einen PKW-Abstellplatz in der Höhe des Zehnfachen
-jenes Betrages festzusetzen, der von der Bundesministerin oder dem Bundesminister für Justiz im Bundesgesetzblatt jeweils als Kategoriebetrag für einen Quadratmeter Nutzfläche einer Wohnung erster Qualität verlautbart wird. Ist die Garage nicht beheizt oder der Abstellplatz nicht überdacht, ist ein Benützungsentgelt nur in der Höhe von 80 vH dieser Größe vorzuschreiben.
+jenes Betrages festzusetzen, der von der Bundesanstalt Statistik Österreich auf ihrer Website jeweils als Kategoriebetrag für einen Quadratmeter Nutzfläche einer Wohnung erster Qualität veröffentlicht wird. Ist die Garage nicht beheizt oder der Abstellplatz nicht überdacht, ist ein Benützungsentgelt nur in der Höhe von 80 vH dieser Größe vorzuschreiben.
 
 ## § 24b
 <!-- {"label":"§ 24b","id":"NOR40274334","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
@@ -2360,7 +2360,7 @@ Wird die Nachtdienststunde an einer im § 10 Abs. 5 BLVG angeführten Lehranstal
 - 3. Der Verbrauch ist auf Antrag zu bewilligen, wenn dem Verbrauch keine wichtigen dienstlichen Interessen entgegenstehen oder der Verbrauch ansonsten während der verbleibenden aktiven Dienstzeit nicht möglich wäre. Der Antrag kann nur bis 1. März des vorangehenden Unterrichtsjahres gestellt werden.
 - 4. Der Verbrauch hat in Form einer Freistellung von der regelmäßigen Lehrverpflichtung für ein ganzes Schuljahr im Ausmaß von 50 bis 100 vH der regelmäßigen Lehrverpflichtung zu erfolgen. Im Schuljahr, in dem der Lehrer in den Ruhestand versetzt wird oder übertritt, ist ein Verbrauch auch für einen Teil des Schuljahres zulässig.
 - 5. Für eine Freistellung im Ausmaß 100 vH der regelmäßigen Lehrverpflichtung sind 720 Wochen-Werteinheiten von der Gesamtgutschrift abzubuchen. Für eine anteilige Freistellung ist der entsprechende Anteil abzubuchen. Im Fall der Z 4 letzter Satz sind für einen Monat 60 Wochen-Werteinheiten und für einen Tag zwei Wochen-Werteinheiten abzubuchen.
-- 6. Während einer gänzlichen Freistellung ruht der Anspruch auf eine Dienstzulage nach den §§ 57 bis 59 oder auf eine Dienstzulage und eine Vergütung nach § 71.
+- 6. Während einer gänzlichen Freistellung ruht der Anspruch auf eine Dienstzulage nach den §§ 57 bis 59 oder auf eine Dienstzulage und eine Vergütung nach § 68.
 (16a) Vom Erfordernis der Nachbesetzung gemäß Abs. 16 Z 2 kann abgesehen werden, wenn aufgrund eines Rückgangs von Wochenstunden in einem Fach eine Nachbesetzung personalwirtschaftlich nicht sinnvoll ist.
 (17) Während einer gänzlichen Freistellung darf der Lehrer nicht zur Dienstleistung herangezogen werden. Während einer teilweisen Freistellung ist § 213 Abs. 7 zweiter Satz BDG 1979 sinngemäß anzuwenden.
 (18) Nicht durch Freistellung verbrauchte Wochen-Werteinheiten sind
@@ -5786,8 +5786,8 @@ Die ab dem Monat der Kundmachung des Bundesgesetzes BGBl. I Nr. 137/2023 zurück
 <!-- {"label":"§ 169g","id":"NOR40274444","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Vergleichsstichtag**
-§ 169g. (1) Der Vergleichsstichtag wird dadurch ermittelt, dass die Zeiten, die bei der Ermittlung des Vorrückungsstichtags voranzustellen waren oder bei Außerachtlassung der Altersgrenze von 18 Jahren voranzustellen gewesen wären, nach Maßgabe der Abs. 2 bis 6 dem Tag der Anstellung vorangestellt werden.
-(2) Für die Ermittlung des Vergleichsstichtags sind folgende Bestimmungen über den Vorrückungsstichtag nach Maßgabe der Abs. 3 bis 6 anzuwenden:
+§ 169g. (1) Der Vergleichsstichtag wird dadurch ermittelt, dass die Zeiten, die bei der Ermittlung des Vorrückungsstichtags voranzustellen waren oder bei Außerachtlassung der Altersgrenze von 18 Jahren voranzustellen gewesen wären, nach Maßgabe der Abs. 2 bis 4 dem Tag der Anstellung vorangestellt werden.
+(2) Für die Ermittlung des Vergleichsstichtags sind folgende Bestimmungen über den Vorrückungsstichtag nach Maßgabe der Abs. 3 und 4 anzuwenden:
 - 1. § 12 in der Fassung der 2. Dienstrechts-Novelle 2007, BGBl. I Nr. 96/2007,
 - 2. § 12a in der Fassung der Dienstrechts-Novelle 2011, BGBl. I Nr. 140/2011,
 - 3. § 113 in der Fassung der Dienstrechts-Novelle 2004, BGBl. I Nr. 176/2004,
