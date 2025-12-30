@@ -12624,6 +12624,13 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 - 4. 2029 412,4 Mio. €;
 - 5. 2030 429,8 Mio. €.
 
+## § 819
+<!-- {"label":"§ 819","id":"NOR40275024","since":"2025-12-30","amended_by":"BGBl. I Nr. 105/2025"} -->
+
+**Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 105/2025**
+§ 819. (1) Die §§ 16 Abs. 2b, 51d Abs. 3 Z 1, 90 erster Satz, 92 samt Überschrift, 123 Abs. 7, 7a, 9 und 10, 254 Überschrift, Abs. 6, Abs. 7 erster Satz und Z 2 sowie Abs. 8 erster Satz, 261c Abs. 1 erster Satz, 435 Abs. 1a und 814 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2025 treten mit 1. Jänner 2026 in Kraft.
+(2) § 123 Abs. 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2009 tritt mit Ablauf des 31. Dezember 2025 außer Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
