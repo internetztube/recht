@@ -19,6 +19,6 @@ language_status: "official"
 (2) Ein Zuwiderhandeln gegen das Verbot nach Abs. 1 gilt als ein Zuwiderhandeln gegen das Missbrauchsverbot nach § 5 KartG 2005. Die für das Missbrauchsverbot nach § 5 KartG geltenden Bestimmungen des KartG 2005, BGBl. I Nr. 61/2005, und des Wettbewerbsgesetzes, BGBl. I Nr. 62/2002, kommen in ihrer jeweils geltenden Fassung mit der Maßgabe, dass die Antragsbefugnisse beschränkt sind auf § 36 Abs. 4 Z 1 und 2 KartG 2005, entsprechend zur Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40263032","since":"2024-07-06"} -->
+<!-- {"label":"§ 2","id":"NOR40273289","since":"2025-12-30","amended_by":"BGBl. I Nr. 101/2025"} -->
 
-§ 2. Dieses Bundesgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2024 tritt an dem der Kundmachung folgenden Tag in Kraft und mit 31. Dezember 2027 außer Kraft und ist nur auf Einkaufs- oder Verkaufspreise und Geschäftsbedingungen, die nach Inkrafttreten dieses Bundesgesetzes gefordert werden, anzuwenden. Die Darlegungspflicht der sachlichen Rechtfertigung nach § 1 gilt für Verfahren von Verstößen gegen § 1, die bis zum 31.12.2027 beim Kartellgericht eingeleitet sind.
+§ 2. Dieses Bundesgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2024 tritt an dem der Kundmachung folgenden Tag in Kraft und mit 31. Dezember 2031 außer Kraft und ist nur auf Einkaufs- oder Verkaufspreise und Geschäftsbedingungen, die nach Inkrafttreten dieses Bundesgesetzes gefordert werden, anzuwenden. Die Darlegungspflicht der sachlichen Rechtfertigung nach § 1 gilt für Verfahren von Verstößen gegen § 1, die bis zum 31. Dezember 2031 beim Kartellgericht eingeleitet sind. Die Änderungen in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
