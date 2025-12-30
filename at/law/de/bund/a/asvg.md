@@ -12639,6 +12639,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 § 820. (1) Die §§ 351c Abs. 18, 705 Abs. 3 und 792 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2025 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) Sofern die Preise für die vom § 351c Abs. 18 erfassten Arzneispezialitäten im Jahr 2027 bis 1. Oktober 2027 und im Jahr 2029 bis 1. Oktober 2029 innerhalb des Preisbandes gesenkt werden, sind Streichungen für diese Arzneispezialitäten nach § 351f Abs. 1 aus gesundheitsökonomischen Gründen im Jahr 2027 bis 31. Dezember 2027 und im Jahr 2029 bis 31. Dezember 2029 ausgeschlossen.
 
+## § 821
+<!-- {"label":"§ 821","id":"NOR40275038","since":"2025-12-30","amended_by":"BGBl. I Nr. 107/2025"} -->
+
+**Schlussbestimmung zum Bundesgesetzes BGBl. I Nr. 107/2025**
+§ 821. Die §§ 11 Abs. 7, 35a Abs. 1 und Abs. 2, 42c samt Überschrift, 65 Abs. 3 sowie 67a Abs. 1 und Abs. 3 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2025 treten mit 1. Jänner 2026 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
