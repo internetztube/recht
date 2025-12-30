@@ -1473,7 +1473,7 @@ nach diesem Bundesgesetz übertragenen Tätigkeiten gilt als Dienstpflicht.
 § 105. Die in diesem Bundesgesetz enthaltenen Verweisungen auf andere Bundesgesetze gelten als Verweisung auf die jeweils geltende Fassung, soweit in den einzelnen Verweisungen nicht auf eine bestimmte Fassung verwiesen wird.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40265302","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 107","id":"NOR40274719","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Inkrafttreten**
 § 107. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 69, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
@@ -1506,6 +1506,7 @@ nach diesem Bundesgesetz übertragenen Tätigkeiten gilt als Dienstpflicht.
 - 1. der den § 78b betreffende Eintrag im Inhaltsverzeichnis, § 11 Abs. 5, § 78 Abs. 4 Z 9 und 10 und § 78b samt Überschrift mit 1. Jänner 2023,
 - 2. die die §§ 83 und 85 betreffenden Einträge im Inhaltsverzeichnis, § 89 Abs. 2 und 4, § 90 Abs. 1 und § 91 Abs. 1 mit dem der Kundmachung folgenden Tag.
 (18) § 2 Abs. 1, § 32 Z 2 sowie der Entfall des § 25 Abs. 5 in der Fassung der Dienstrechts-Novelle 2024, BGBl. I Nr. 143/2024, treten mit 1. Jänner 2025 in Kraft.
+(19) § 63 Abs. 1 Z 2, § 73 Abs. 1 Z 3 und Abs. 2, § 76 Abs. 3, § 90 Abs. 1 und 2, § 91 Abs. 4, § 92, § 101 Abs. 6 und § 108 Abs. 2 in der Fassung der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, treten mit 1. April 2025 in Kraft.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR40274720","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
