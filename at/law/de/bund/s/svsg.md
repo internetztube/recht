@@ -676,3 +676,9 @@ Ein gemeinsamer Rechnungskreis ist von der Hauptversammlung der Sozialversicheru
 - 3. 2028 121,4 Mio. €;
 - 4. 2029 124,2 Mio. €;
 - 5. 2030 129,1 Mio. €.
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR40275079","since":"2025-12-30","amended_by":"BGBl. I Nr. 105/2025"} -->
+
+**Schlussbestimmung zu Art. 6 des Bundesgesetzes BGBl. I Nr. 105/2025**
+§ 61. § 29 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2025 tritt mit 1. Jänner 2026 in Kraft.
