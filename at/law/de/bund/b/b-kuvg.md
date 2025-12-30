@@ -3387,6 +3387,17 @@ bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere
 **Schlussbestimmung zu Art. 28 des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025**
 § 294. Der Titel und § 136 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
+## § 295
+<!-- {"label":"§ 295","id":"NOR40275102","since":"2025-12-30","amended_by":"BGBl. I Nr. 104/2025"} -->
+
+**Überweisung zur Schaffung eines Gesundheitsreformfonds**
+§ 295. Die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau als Träger der Pensionsversicherung überweist bis 28. Februar des jeweiligen Jahres folgende Beträge zur Schaffung von Gesundheitsreformfonds an den Bund:
+- 1. 2026 19,2 Mio. €;
+- 2. 2027 19,6 Mio. €;
+- 3. 2028 20,1 Mio. €;
+- 4. 2029 20,7 Mio. €;
+- 5. 2030 21,7 Mio. €.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
