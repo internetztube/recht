@@ -6711,7 +6711,7 @@ sind beendet, wenn der Dachverband innerhalb von sechs Monaten ab der Übernahme
 (4) Zur Abgeltung der Ersatzansprüche nach Abs. 3 kann unter Bedachtnahme auf die Zahl der in Betracht kommenden Fälle und auf die Höhe der durchschnittlichen Kosten der medizinischen Gutachten die Zahlung von Pauschalbeträgen vereinbart werden.
 
 ## § 351c
-<!-- {"label":"§ 351c","id":"NOR40259101","since":"2024-01-01","amended_by":"BGBl. I Nr. 200/2023"} -->
+<!-- {"label":"§ 351c","id":"NOR40275028","since":"2025-12-30","amended_by":"BGBl. I Nr. 106/2025"} -->
 
 **Abschnitt V**
 **Erstattungskodex**
@@ -11475,7 +11475,7 @@ Nach Vorliegen der Information nach Z 2 hat der Bundesminister für Arbeit, Sozi
 § 704. Die §§ 31 Abs. 5 Z 20, 100 Abs. 3, 222 Abs. 1 Z 2 lit. c und d sowie Abs. 2 Z 2 lit. c und d, 253e Abs. 1 und 7, 270a, 276e, 300 Abs. 1 und 3, 302 Abs. 1 Z 1b, 303, 307a Abs. 2 und 5, 354 Z 5 und 6, 366 Abs. 4 und 368a sowie die Überschriften zu den §§ 253e, 270a und 276e in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2017 treten rückwirkend mit 1. Jänner 2017 in Kraft.
 
 ## § 705
-<!-- {"label":"§ 705","id":"NOR40259103","since":"2024-01-01","amended_by":"BGBl. I Nr. 200/2023"} -->
+<!-- {"label":"§ 705","id":"NOR40275029","since":"2025-12-30","amended_by":"BGBl. I Nr. 106/2025"} -->
 
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 49/2017**
 § 705. (1) Es treten in Kraft:
@@ -12349,7 +12349,7 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (2) Die Auswirkungen der Gleichstellung der klinisch-psychologischen Behandlung mit der ärztlichen Hilfe nach § 135 Abs. 1 Z 2 ASVG, § 91 Abs. 1 Z 2 GSVG, § 85 Abs. 1 Z 2 BSVG und § 63 Abs. 1 Z 2 BKUVG auf die Versorgung der Versicherten und ihrer anspruchsberechtigten Angehörigen sind laufend durch die Gesundheit Österreich GmbH zu evaluieren. Diese hat dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz bis 30. September 2025 einen Evaluierungsbericht vorzulegen.
 
 ## § 792
-<!-- {"label":"§ 792","id":"NOR40259110","since":"2024-01-01","amended_by":"BGBl. I Nr. 200/2023"} -->
+<!-- {"label":"§ 792","id":"NOR40275030","since":"2025-12-30","amended_by":"BGBl. I Nr. 106/2025"} -->
 
 **Schlussbestimmungen zu Art. 5 des Bundesgesetzes BGBl. I Nr. 200/2023**
 § 792. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2023 in Kraft:
@@ -12586,6 +12586,14 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 § 816. (1) Die §§ 42 Abs. 3 und 44 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2025 treten mit 1. Jänner 2026 in Kraft.
 (2) Die vom Versicherungsträger nach § 44 Abs. 3 in der am 31. Dezember 2025 geltenden Fassung festgesetzten Pauschalbeträge sind für den jeweiligen Erwerbszweig bis zur Neufestsetzung nach § 44 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2025 weiterhin anzuwenden.
 (3) Abweichend von § 68 Abs. 1 verjährt das Recht auf Feststellung der Verpflichtung zur Zahlung von Beiträgen, die auf die nach § 44 Abs. 3 in der am 31. Dezember 2025 geltenden Fassung festgesetzten Pauschalbeträge überschreitenden Trinkgelder entfallen, mit 1. Jänner 2026, wenn der Versicherungsträger bis 30. September 2026 Pauschalbeträge nach § 44 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2025 verlautbart. Dies gilt nicht für jene Erwerbszweige, für die eine entsprechende Verlautbarung nicht erfolgt. Gleiches gilt für die Verjährung des Rechts auf Einforderung der festgestellten Beitragsschulden nach § 68 Abs. 2.
+
+## § 817
+<!-- {"label":"§ 817","id":"NOR40275011","since":"2025-12-30","amended_by":"BGBl. I Nr. 103/2025"} -->
+
+**Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 103/2025**
+§ 817. (1) § 502 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2025 tritt mit 1. Jänner 2026 in Kraft.
+(2) Personen, die erst auf Grund des § 502 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2025 Anspruch auf eine Leistung aus der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz erhalten, gebührt diese Leistung ab 1. Jänner 2025, wenn der Antrag bis zum 31. Dezember 2026 gestellt wird, sonst ab dem auf die Antragstellung folgenden Monatsersten.
+(3) § 502 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2025 ist auf Antrag auch auf Leistungsansprüche anzuwenden, die am 31. Dezember 2025 bereits bestehen. Eine sich daraus ergebende Erhöhung der Leistungsansprüche gebührt ab 1. Jänner 2025, wenn der Antrag bis 31. Dezember 2026 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
