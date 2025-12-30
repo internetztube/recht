@@ -479,6 +479,12 @@ die §§ 25 Abs. 7 GSVG und 23 Abs. 12 BSVG sind in diesen Fällen nicht anzuwen
 **Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 47/2025 (18. Novelle)**
 § 39. Die §§ 4a, 5 Abs. 1, 7 Z 3a, 10 Abs. 3 und 13a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2025 treten mit 1. Jänner 2026 in Kraft.
 
+## § 40
+<!-- {"label":"§ 40","id":"NOR40274910","since":"2025-12-30","amended_by":"BGBl. I Nr. 105/2025"} -->
+
+**Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 105/2025**
+§ 40. Die §§ 4a Abs. 1 Z 2, Abs. 3 Z 2 und 3, Abs. 4 Z 2 und letzter Satz, Abs. 6 und Abs. 9 sowie 16 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2025 treten mit 1. Jänner 2026 in Kraft.
+
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40110395","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
