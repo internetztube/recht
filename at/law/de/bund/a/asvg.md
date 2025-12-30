@@ -12595,6 +12595,35 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (2) Personen, die erst auf Grund des § 502 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2025 Anspruch auf eine Leistung aus der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz erhalten, gebührt diese Leistung ab 1. Jänner 2025, wenn der Antrag bis zum 31. Dezember 2026 gestellt wird, sonst ab dem auf die Antragstellung folgenden Monatsersten.
 (3) § 502 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2025 ist auf Antrag auch auf Leistungsansprüche anzuwenden, die am 31. Dezember 2025 bereits bestehen. Eine sich daraus ergebende Erhöhung der Leistungsansprüche gebührt ab 1. Jänner 2025, wenn der Antrag bis 31. Dezember 2026 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
 
+## § 818
+<!-- {"label":"§ 818","id":"NOR40275012","since":"2025-12-30","amended_by":"BGBl. I Nr. 104/2025"} -->
+
+**Reduktion der Überweisungsbeträge nach § 73 Abs. 2“**
+§ 818. (1) Abweichend von § 73 Abs. 2 erster Satz sind die zu überweisenden Beträge in den Jahren 2026 bis 2030 um folgende Beträge zu reduzieren:
+- 1. 2026 360,6 Mio. €;
+- 2. 2027 375 Mio. €;
+- 3. 2028 390,7 Mio. €;
+- 4. 2029 406,5 Mio. €;
+- 5. 2030 423,6 Mio. €.
+(2) Abweichend von § 73 Abs. 2 zweiter Satz sind die zu überweisenden Beträge in den Jahren 2026 bis 2030 um folgende Beträge zu reduzieren:
+- 1. 2026 5,3 Mio. €;
+- 2. 2027 5,5 Mio. €;
+- 3. 2028 5,7 Mio. €;
+- 4. 2029 5,9 Mio. €;
+- 5. 2030 6,2 Mio. €.
+(3) Abweichend von § 73 Abs. 2 dritter Satz sind die zu überweisenden Beträge in den Jahren 2026 bis 2030 um folgende Beträge zu reduzieren:
+- 1. 2026 19,2 Mio. €;
+- 2. 2027 19,6 Mio. €;
+- 3. 2028 20,1 Mio. €;
+- 4. 2029 20,7 Mio. €;
+- 5. 2030 21,7 Mio. €.“
+(4) Die Pensionsversicherungsanstalt überweist bis 28. Februar des jeweiligen Jahres folgende Beträge zur Schaffung von Gesundheitsreformfonds an den Bund:
+- 1. 2026 365,9 Mio. €;
+- 2. 2027 380,5 Mio. €;
+- 3. 2028 396,4 Mio. €;
+- 4. 2029 412,4 Mio. €;
+- 5. 2030 429,8 Mio. €.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
