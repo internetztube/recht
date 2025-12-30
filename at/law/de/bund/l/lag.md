@@ -1333,14 +1333,15 @@ das Arbeitsverhältnis auflösen.
 (3) Zeugnisse der Arbeitnehmerin bzw. des Arbeitnehmers, die sich in der Verwahrung der Arbeitgeberin bzw. des Arbeitgebers befinden, sind ihr bzw. ihm auf Verlangen jederzeit auszufolgen.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40260847","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
+<!-- {"label":"§ 113","id":"NOR40273798","since":"2025-12-30","amended_by":"BGBl. I Nr. 111/2025"} -->
 
 **Abschnitt 12**
 **Sonstige arbeitsvertragliche Regelungen**
 **Freizügigkeit und Benachteiligungsverbot**
 § 113. Arbeitnehmerinnen bzw. Arbeitnehmer, die eines der folgenden Rechte geltend machen, dürfen als Reaktion darauf weder gekündigt, noch entlassen oder auf andere Weise benachteiligt werden:
 - 1. Recht auf Freizügigkeit im Sinne des Art. 45 des Vertrages über die Arbeitsweise der Europäischen Union, der Art. 1 bis 10 der Verordnung (EU) Nr. 492/2011 über die Freizügigkeit der Arbeitnehmer, ABl. Nr. L 141 vom 27.05.2011 S. 1, sowie des Art. 1 der Richtlinie 2014/54/EU über Maßnahmen zur Erleichterung der Ausübung der Rechte, die Arbeitnehmern im Rahmen der Freizügigkeit zustehen, ABl. Nr. L 128 vom 30.04.2014 S. 8;
-- 2. die sich aus den Bestimmungen der §§ 5 Abs. 2 und 3, 6 sowie § 12 Abs. 3 und 4 ergebenden Rechte.
+- 2. die sich aus den Bestimmungen der §§ 5 Abs. 2 und 3, 6 sowie § 12 Abs. 3 und 4 ergebenden Rechte;
+- 3. zwingender Anspruch auf das nach Gesetz, Verordnung oder Kollektivvertrag zustehende Entgelt; dies gilt auch für Verfahren zur Durchsetzung dieses Anspruches.
 
 ## § 114
 <!-- {"label":"§ 114","id":"NOR40232733","since":"2021-07-01"} -->
@@ -5079,7 +5080,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person der Täterin
 - 2. soweit sie dem Land zukommt, die Landesregierung.
 
 ## § 430
-<!-- {"label":"§ 430","id":"NOR40272475","since":"2025-11-04","amended_by":"BGBl. I Nr. 76/2025"} -->
+<!-- {"label":"§ 430","id":"NOR40273799","since":"2025-12-30","amended_by":"BGBl. I Nr. 111/2025"} -->
 
 **Inkrafttreten**
 § 430. (1) Dieses Bundesgesetz tritt mit 1. Juli 2021 in Kraft. Abweichend davon tritt § 107 mit 1. Oktober 2021 in Kraft und ist nur auf Kündigungen anzuwenden, die nach dem 30. September 2021 ausgesprochen werden.
@@ -5114,6 +5115,10 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person der Täterin
 (19) Das Inhaltsverzeichnis, § 3 samt Überschrift und § 127 Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2025 treten mit 1. Jänner 2026 in Kraft. Die zum 1. Jänner 2026 bestehende Kollektivvertragsfähigkeit von gesetzlichen Interessenvertretungen und freiwilligen Berufsvereinigungen der Arbeitnehmerinnen und Arbeitnehmer erstreckt sich in ihrem fachlichen und räumlichen Wirkungsbereich auch auf die in § 3 Abs. 2 bezeichneten freien Dienstnehmerinnen und Dienstnehmer, die zum 1. Jänner 2026 bestehende Kollektivvertragsfähigkeit von gesetzlichen Interessenvertretungen und freiwilligen Berufsvereinigungen der Arbeitgeberinnen und Arbeitgeber erstreckt sich in ihrem fachlichen und räumlichen Wirkungsbereich auch auf die Dienstgeberinnen und Dienstgeber von in § 3 Abs. 2 bezeichneten freien Dienstnehmerinnen und Dienstnehmern. Die zum 1. Jänner 2026 bestehende Kollektivvertragsfähigkeit von juristischen Personen öffentlichen Rechts gemäß § 120 sowie von Arbeitgeberinnen und Arbeitgebern, denen die Kollektivvertragsfähigkeit durch Gesetz verliehen wurde, erstreckt sich auch auf die die in § 3 Abs. 2 bezeichneten freien Dienstverhältnisse. Der Geltungsbereich der zum Zeitpunkt des Inkrafttretens geltenden Kollektivverträge bleibt unberührt, solange er nicht durch die Kollektivvertragsparteien abgeändert wird.
 (20) § 107 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2025 tritt mit 1. Jänner 2026 in Kraft und gilt für zu diesem Zeitpunkt aufrechte in § 3 Abs. 2 bezeichnete freie Dienstverhältnisse mit der Maßgabe, dass eine mit Ablauf des 31. Dezember 2025 bestehende, von § 107 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2025 abweichende Vereinbarung aufrecht bleibt.
 (21) § 58 Abs. 1, 2, 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2025 treten mit dem 1. Jänner 2026 in Kraft.
+(22) § 107 Abs. 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2025 tritt rückwirkend mit 1. Juli 2025 in Kraft. Im Zeitraum zwischen dem 1. Jänner 2018 und dem 30. Juni 2025 in den Kollektivvertrag neu aufgenommene, von den in Ausführung des § 28 Abs. 2 und 4 LAG 1984, BGBl. Nr. 287/1984 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2017 erlassenen Gesetzesbestimmungen oder von § 107 Abs. 2 und 4 LAG in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 111/2025 abweichende Regelungen bleiben, wenn sie in diesem Zeitraum ordnungsgemäß kundgemacht wurden, mit folgenden Einschränkungen und der Maßgabe, dass unbeschadet von Vereinbarungen im Sinne des § 10 Abs. 1 an die Stelle von Regelungen über Kündigungsfristen, die kürzer als zwei Wochen sind, Kündigungsfristen im Ausmaß von zwei Wochen treten, weiter aufrecht:
+- 1. Der Geltungsbereich einer derartigen abweichenden Regelung kann nach dem Zeitpunkt der ordnungsgemäßen Kundmachung des Kollektivvertrags nicht mehr ausgedehnt werden.
+- 2. Befristet vereinbarte abweichende Regelungen können durch Kollektivvertrag rechtswirksam auch nach dem 30. Juni 2025 verlängert werden.
+- 3. Sieht ein Kollektivvertrag rechtswirksam kürzere Kündigungsfristen und abweichende Kündigungstermine vor, können innerhalb desselben fachlichen und persönlichen Geltungsbereichs durch dieselben Kollektivvertragsparteien oder deren Rechtsnachfolger auch nach dem 30. Juni 2025 abweichende Regelungen von § 107 Abs. 2 und 4 festgelegt werden; diese dürfen jedoch für die Arbeitnehmerin bzw. den Arbeitnehmer nicht ungünstiger sein als die vorherige Regelung.
 
 ## § 431
 <!-- {"label":"§ 431","id":"NOR40233050","since":"2021-07-01"} -->
