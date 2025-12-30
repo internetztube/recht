@@ -8344,7 +8344,7 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 § 1502. Der Verjährung kann weder im voraus entsagt, noch kann eine längere Verjährungsfrist, als durch die Gesetze bestimmt ist, bedungen werden.
 
 ## § 1503
-<!-- {"label":"§ 1503","id":"NOR40272472","since":"2025-11-04","amended_by":"BGBl. I Nr. 75/2025"} -->
+<!-- {"label":"§ 1503","id":"NOR40273791","since":"2025-12-30","amended_by":"BGBl. I Nr. 111/2025"} -->
 
 **Fünftes Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Februar 2013**
@@ -8425,6 +8425,11 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 (27) § 246 Abs. 1 Z 6 und § 275 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit 1. Juli 2025 in Kraft und sind auf alle ab diesem Zeitpunkt neu zu bestellenden und auf alle bereits eingerichteten gerichtlichen Erwachsenenvertretungen anzuwenden. § 274 Abs. 5 tritt mit Ablauf des 30. Juni 2025 außer Kraft. § 275 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit Ablauf des 30. Juni 2028 außer Kraft; § 274 Abs. 5 und § 275 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2024 treten mit 1. Juli 2028 wieder in Kraft.
 (Anm.: Abs. 28 wurde nicht vergeben)
 (29) Die §§ 1159 Abs. 6 und 1164a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2025 treten mit 1. Jänner 2026 in Kraft. § 1159 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2025 gilt für zu diesem Zeitpunkt aufrechte freie Dienstverhältnisse mit der Maßgabe, dass eine mit Ablauf des 31. Dezember 2025 bestehende, von § 1159 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2025 abweichende Vereinbarung aufrecht bleibt. § 1164a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2025 gilt für ab diesem Zeitpunkt abgeschlossene freie Dienstverträge.
+(30) § 879a in der Fassung des Zivilrechtlichen Indexierungs-Anpassungsgesetzes, BGBl. I Nr. 110/2025, tritt mit 1. Jänner 2026 in Kraft und ist auch auf Verträge anzuwenden, die vor diesem Zeitpunkt geschlossen wurden.
+(30) § 1159 Abs. 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2025 tritt rückwirkend mit 1. Juli 2025 in Kraft. Im Zeitraum zwischen dem 1. Jänner 2018 und dem 30. Juni 2025 in den Kollektivvertrag neu aufgenommene, von § 1159 Abs. 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2017 abweichende Regelungen bleiben, wenn sie in diesem Zeitraum nach § 14 Abs. 3 des Arbeitsverfassungsgesetzes (ArbVG), BGBl. Nr. 22/1974, kundgemacht wurden, mit folgenden Einschränkungen und der Maßgabe, dass unbeschadet von Vereinbarungen im Sinne des § 1158 Abs. 2 an die Stelle von Regelungen über Kündigungsfristen, die kürzer als eine Woche sind, Kündigungsfristen im Ausmaß von einer Woche treten, weiter aufrecht:
+- 1. Der Geltungsbereich einer derartigen abweichenden Regelung kann nach dem Zeitpunkt der Kundmachung des Kollektivvertrags nach § 14 Abs. 3 ArbVG nicht mehr ausgedehnt werden.
+- 2. Befristet vereinbarte abweichende Regelungen können durch Kollektivvertrag rechtswirksam auch nach dem 30. Juni 2025 verlängert werden.
+- 3. Sieht ein Kollektivvertrag rechtswirksam kürzere Kündigungsfristen und abweichende Kündigungstermine vor, können innerhalb desselben fachlichen und persönlichen Geltungsbereichs durch dieselben Kollektivvertragsparteien oder deren Rechtsnachfolger auch nach dem 30. Juni 2025 abweichende Regelungen von § 1159 Abs. 2 und 4 festgelegt werden; diese dürfen jedoch für den Dienstnehmer nicht ungünstiger sein als die vorherige Regelung.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40065249","since":"2005-06-10"} -->
