@@ -807,7 +807,7 @@ und die Bestimmung des § 4 bezüglich der Bildung mehrerer Personalvertretungen
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, die Bundesministerin oder der Bundesminister für Bildung, sofern aber Landeslehrerinnen oder Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, die Bundesministerin oder der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40271010","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 45","id":"NOR40274620","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -908,6 +908,9 @@ Der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachaus
 - 3. § 9 Abs. 3 lit. m, § 13 Abs. 1 Z 2 lit. c, § 16 Abs. 2, § 20 Abs. 2 und 7, § 27 Abs. 2 und 6, § 37a Abs. 1 Z 1, § 41d Abs. 5 sowie § 42 mit dem der Kundmachung folgenden Tag;
 - 4. § 13 Abs. 1 Z 5 und 6 mit Ablauf der gesetzlichen Tätigkeitsdauer der im Zeitpunkt der Kundmachung dieses Gesetzes bestehenden Organe der Personalvertretung; auf die Vorbereitung und Durchführung der Wahl für die nächste gesetzliche Tätigkeitsperiode sind diese Bestimmungen anzuwenden.
 (51) § 26 Abs. 1 bis 5 und § 41 Abs. 3 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
+(52) In der Fassung der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, treten in Kraft:
+- 1. § 25 Abs. 4, 5 und 5a mit 1. Jänner 2023,
+- 2. § 11 Abs. 1 Z 6 und 8, § 13 Abs. 1 Z 3, Z 4, Z 6 und Z 7, § 35 Abs. 4 Z 1, § 36 Abs. 1, § 39 Abs. 1 und 5, § 41a, § 41b Abs. 1 bis 3, § 41d Abs. 3 und 4, § 41f, § 44 Abs. 2 und Artikel III mit 1. April 2025.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40053727","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
