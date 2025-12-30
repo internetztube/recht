@@ -587,10 +587,10 @@ Der Wiedereingliederungsplan muss bei der Gestaltung der Wiedereingliederungstei
 (2) § 12f GehG ist sinngemäß anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40267098","since":"2025-03-01","amended_by":"BGBl. I Nr. 155/2024"} -->
+<!-- {"label":"§ 22","id":"NOR40274519","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Nebengebühren, Zulagen und Vergütungen**
-§ 22. (1) Für die Nebengebühren, den Fahrtkostenzuschuss, die ökologische und nachhaltige Mobilitätsförderung für kurze Wegstrecken, die Jubiläumszuwendung und die Vergütung für Nebentätigkeit gelten die einschlägigen Bestimmungen für die Bundesbeamten sinngemäß. Die Jubiläumszuwendung für den teilbeschäftigten Vertragsbediensteten ist jedoch nach jenem Teil des seiner Einstufung entsprechenden Monatsentgeltes zu bemessen, der seinem durchschnittlichen Beschäftigungsausmaß in seinem bisherigen Dienstverhältnis entspricht. Dem Übertritt oder der Versetzung in den Ruhestand im Sinne des § 20c GehG ist das Enden des Dienstverhältnisses gleichzuhalten, wenn zum Zeitpunkt des Endens die Anspruchsvoraussetzungen auf eine Pensionsleistung nach § 253 oder § 253b in der am 31. Dezember 2003 geltenden Fassung in Verbindung mit § 607 Abs. 10 ASVG erfüllt sind. Die §§ 15a, 16 und 17 GehG sind auf alle Fälle von Teilbeschäftigungen anzuwenden. § 20c Abs. 6 des Gehaltsgesetzes 1956 ist auf Vertragsbedienstete nicht anzuwenden.
+§ 22. (1) Für die Nebengebühren, den Fahrtkostenzuschuss, die ökologische und nachhaltige Mobilitätsförderung für kurze Wegstrecken, die Jubiläumszuwendung und die Vergütung für Nebentätigkeit gelten die einschlägigen Bestimmungen für die Bundesbeamten sinngemäß. Die Jubiläumszuwendung für den teilbeschäftigten Vertragsbediensteten ist jedoch nach jenem Teil des seiner Einstufung entsprechenden Monatsentgeltes zu bemessen, der seinem durchschnittlichen Beschäftigungsausmaß in seinem bisherigen Dienstverhältnis entspricht. Dem Übertritt oder der Versetzung in den Ruhestand im Sinne des § 20c GehG ist das Enden des Dienstverhältnisses gleichzuhalten, wenn zum Zeitpunkt des Endens die Anspruchsvoraussetzungen auf eine Pensionsleistung nach § 253 in Verbindung mit § 617 Abs. 11 ASVG erfüllt sind. Die §§ 15a, 16 und 17 GehG sind auf alle Fälle von Teilbeschäftigungen anzuwenden. § 20c Abs. 6 des Gehaltsgesetzes 1956 ist auf Vertragsbedienstete nicht anzuwenden.
 (2) Den Vertragsbediensteten des Entlohnungsschemas I und des Entlohnungsschemas II gebührt eine Verwaltungsdienstzulage. Sie beträgt
 | in der Entlohnungsgruppe | Entlohnungsstufe | Euro |
 | p 1 bis p 5, e, d, c, b | 225,1 € |
@@ -638,13 +638,13 @@ tritt.
 (10) Dienstzeiten in Dienstverhältnissen zu einer Gebietskörperschaft sind, wenn zwischen Beendigung eines solchen Dienstverhältnisses und der Aufnahme jeweils nicht mehr als sechs Wochen verstrichen sind und das jeweilige Dienstverhältnis durch Kündigung seitens des Dienstgebers oder durch Zeitablauf aufgelöst wurde, der Dauer des Dienstverhältnisses im Sinne der Abs. 1 und 7 zuzurechnen.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR12109794","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 24a","id":"NOR40274520","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 § 24a. (1) Dem Vertragsbediensteten ist, sofern nicht zwingende dienstliche Gründe entgegenstehen, auf Antrag für die Dauer eines Kuraufenthaltes Dienstbefreiung zu gewähren, wenn
 - a) ein Sozialversicherungsträger oder ein Bundesamt für Soziales und Behindertenwesen die Kosten der Kur trägt oder einen Kurkostenbeitrag leistet und
 - b) die Kur in der Benützung einer Mineralquelle oder eines Moorbades oder im Aufenthalt in einem vorgeschriebenen Klima oder in der therapeutischen Anwendung von kaltem Wasser (sogenannte „Kneipp-Kur“) besteht und ärztlich überwacht wird.
-(2) Dem Vertragsbediensteten ist, sofern nicht zwingende dienstliche Gründe entgegenstehen, auf Antrag auch für die Dauer der Unterbringung in einem Genesungsheim Dienstbefreiung zu gewähren, wenn der Vertragsbedienstete zur völligen Herstellung der Gesundheit von einem Sozialversicherungsträger oder einem Bundesamt für Soziales und Behindertenwesen nach einem chirurgischen Eingriff oder nach einer schweren Erkrankung in ein Genesungsheim eingewiesen wird und die Kosten des Aufenthaltes im Genesungsheim vom Bundesamt für Soziales und Behindertenwesen oder vom Sozialversicherungsträger satzungsgemäß getragen werden.
-(3) Bei einem Vertragsbediensteten, der im Ausland bei einer österreichischen Dienststelle oder als Vertreter (Beobachter) Österreichs bei einer zwischenstaatlichen Organisation seinen Dienst versieht, gelten die Voraussetzungen der Abs. 1 und 2 auch dann als erfüllt, wenn nach einem Gutachten eines Sozialversicherungsträgers die ärztlichen Voraussetzungen für die Gewährung eines Kuraufenthaltes oder für die Einweisung in ein Genesungsheim vorliegen.
+(2) Dem Vertragsbediensteten ist, sofern nicht zwingende dienstliche Gründe entgegenstehen, auf Antrag auch für die Dauer der Unterbringung in einer Krankenanstalt, die vorwiegend der Rehabilitation dient, Dienstbefreiung zu gewähren, wenn der Vertragsbedienstete zur völligen Herstellung der Gesundheit von einem Sozialversicherungsträger oder einem Bundesamt für Soziales und Behindertenwesen nach einem chirurgischen Eingriff oder nach einer schweren Erkrankung in die Krankenanstalt eingewiesen wird und die Kosten des Aufenthaltes vom Bundesamt für Soziales und Behindertenwesen oder vom Sozialversicherungsträger satzungsgemäß getragen werden.
+(3) Bei einem Vertragsbediensteten, der im Ausland bei einer österreichischen Dienststelle oder als Vertreter (Beobachter) Österreichs bei einer zwischenstaatlichen Organisation seinen Dienst versieht, gelten die Voraussetzungen der Abs. 1 und 2 auch dann als erfüllt, wenn nach einem Gutachten eines Sozialversicherungsträgers die ärztlichen Voraussetzungen für die Gewährung eines Kuraufenthaltes oder für die Einweisung in eine Krankenanstalt, die vorwiegend der Rehabilitation dient, vorliegen.
 (4) Eine Dienstfreistellung nach Abs. 1 und 2 gilt als eine durch Krankheit verursachte Abwesenheit vom Dienst.
 
 ## § 24b
@@ -1336,7 +1336,7 @@ Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Ü
 (2) Ist eine Planstelle unvorhergesehen frei geworden und ist sie so rasch zu besetzen, dass zuvor ein Ausschreibungs- und Bewerbungsverfahren nicht mehr durchführbar ist, kann sie bis zum Ende des laufenden Unterrichtsjahres auch ohne Durchführung eines solchen Verfahrens besetzt werden. Solche Vertragslehrpersonen dürfen jedoch über das Ende des laufenden Unterrichtsjahres hinaus nur aufgrund des Ergebnisses eines Ausschreibungs- und Bewerbungsverfahrens gemäß Abs. 1 verwendet werden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40274524","since":"2025-09-01","amended_by":"BGBl. I Nr. 100/2025"} -->
+<!-- {"label":"§ 38","id":"NOR40274585","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Zuordnung**
 § 38. (1) Für Vertragsbedienstete im Pädagogischen Dienst (Vertragslehrpersonen) ist die Entlohnungsgruppe pd vorgesehen.
@@ -3023,10 +3023,10 @@ der Verwendungsgruppe K 4 die Entlohnungsgruppe gk4.
 (2) Die Verweildauer beträgt in den Entlohnungsstufen 1 bis 3 jeweils zwei Jahre, in den Entlohnungsstufen 4 bis 6 jeweils drei Jahre, in der Entlohnungsstufe 7 vier Jahre und in den Entlohnungsstufen 8 bis 11 jeweils fünf Jahre.
 
 ## § 63e
-<!-- {"label":"§ 63e","id":"NOR40267126","since":"2025-01-01","amended_by":"BGBl. I Nr. 155/2024"} -->
+<!-- {"label":"§ 63e","id":"NOR40274555","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Erschwernis- und Gefahrenzulage**
-§ 63e. Auf Grund der mit der Tätigkeit im Bereich der Gesundheits- und Krankenpflege verbundenen besonderen Erschwernisse und Gefahren erhalten die der Verwendungsgruppen gk3 und gk4 zugeordneten Bediensteten eine Erschwernis- und Gefahrenzulage von monatlich 169,4 Euro.
+§ 63e. Auf Grund der mit der Tätigkeit im Bereich der Gesundheits- und Krankenpflege verbundenen besonderen Erschwernisse und Gefahren erhalten die der Verwendungsgruppen gk3 und gk4 zugeordneten Bediensteten anstelle der in den §§ 19a und 19b GehG vorgesehenen Nebengebühren eine Erschwernis- und Gefahrenzulage von monatlich 175,0 Euro.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR12116829","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
@@ -4295,7 +4295,7 @@ festgesetzt wurde, ist die Mitteilung dahingehend abzuändern, dass die Festsetz
 Die ab dem Monat der Kundmachung des Bundesgesetzes BGBl. I Nr. 137/2023 zurückgelegte Dienstzeit ist in das in das Besoldungsdienstalter gemäß Z 1 oder 2 nicht einzurechnen.
 
 ## § 94c
-<!-- {"label":"§ 94c","id":"NOR40274571","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
+<!-- {"label":"§ 94c","id":"NOR40274621","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Vergleichsstichtag**
 § 94c. (1) Der Vergleichsstichtag wird dadurch ermittelt, dass die Zeiten, die bei der Ermittlung des Vorrückungsstichtags voranzustellen waren oder bei Außerachtlassung der Altersgrenze von 18 Jahren voranzustellen gewesen wären, nach Maßgabe der Abs. 2 bis 6 dem Tag der Anstellung vorangestellt werden.
@@ -4406,7 +4406,7 @@ ist mit Zustimmung der Bundeskanzlerin oder des Bundeskanzlers auf Antrag das Be
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40270969","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 100","id":"NOR40274575","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
@@ -4822,6 +4822,12 @@ Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 
 (117) § 100 Abs. 107 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (118) § 94b Abs. 4, 5, 9a und 10 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit 1. August 2025 in Kraft.
 (119) § 5c Abs. 1 Z 3, die Überschrift zu § 41a, § 48n Abs. 2 Z 2 und § 79 samt Überschrift in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
+(120) In der Fassung der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, treten in Kraft:
+- 1. § 1 Abs. 4, § 2a Abs. 1, § 2e Abs. 1a und 1b, § 35 Abs. 1 Z 1, § 36 Abs. 1 und 2, § 38 Abs. 5, § 40a Abs. 15, § 48a Abs. 1 Z 6, Abs. 3 Z 4, Z 5 und Z 7 lit. b, § 48r Abs. 3, 6, 8 und 9, § 48s Abs. 3, § 49f Abs. 8, § 58d Abs. 9, § 59 Abs. 2, § 78a Abs. 3 und Abs. 6 Z 2, § 79a Abs. 1 und 2, § 87 Abs. 2, § 94c Abs. 3 Z 3, § 94d Abs. 1, § 96b und § 97a mit 1. April 2025,
+- 2. § 94b Abs. 9a Z 1 und 2 mit 1. August 2025,
+- 3. Das Inhaltsverzeichnis, § 5 Abs. 1, § 5d Abs. 3, § 20d samt Überschrift, § 37 Abs. 13 und 14, § 84 Abs. 3f und 4c sowie § 90 Abs. 7 und 8 mit 1. Jänner 2026,
+- 4. § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 46 Abs. 1, § 46a Abs. 8 bis 11a, § 46b Abs. 3, § 46c Abs. 2, § 46e Abs. 2, § 46f, § 47 Abs. 4, § 47a, § 47b Abs. 2, § 47c Abs. 4 und 6, § 47d Abs. 4, § 48o Abs. 3 und 5, § 48p Abs. 2, § 48v Abs. 1, § 48w Abs. 1, § 49q Abs. 1 und 1a, § 49v Abs. 1, § 54a Abs. 4 und 4a, § 54e Abs. 1, § 56, § 56e Abs. 1, § 61, § 63d Abs. 1, § 63e in der Fassung der Z 42, § 71 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2, § 84c Abs. 2, § 90e Abs. 1, § 90o Abs. 2, § 90p Abs. 2 bis 9, § 90q, § 90r Abs. 1 sowie § 95 Abs. 1 und 2 mit 1. Juli 2026.
+- 5. § 22 Abs. 1, § 24a Abs. 2 und 3, § 38 Abs. 2d, § 63e in der Fassung der Z 43 und § 94c Abs. 1 und 2 mit dem der Kundmachung folgenden Tag.
 (________________
 Anm. 1: Endtermin verlängert:
 gemäß BGBl. II Nr. 136/2021 bis zum Ablauf des 31.5.2021);
