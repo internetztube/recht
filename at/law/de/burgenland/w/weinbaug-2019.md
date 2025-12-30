@@ -22,7 +22,7 @@ Ziel dieses Gesetzes ist es,
 - 2. den Weinbau im Burgenland im Rahmen der Bestimmungen der Europäischen Union Beschränkungen und Kontrollen zu unterwerfen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40026700","since":"2024-07-04","amended_by":"LGBl. Nr. 39/2024"} -->
+<!-- {"label":"§ 2","id":"LBG40028951","since":"2025-12-30","amended_by":"LGBl. Nr. 107/2025"} -->
 
 **§ 2**
 **Begriffsbestimmungen**
@@ -38,6 +38,8 @@ festgesetzten Weinbaufluren.
 (6) Weinbautreibende oder Weinbautreibender ist jede Person, die im Burgenland eine Weingartenfläche auf eigene Rechnung und Gefahr bewirtschaftet.
 (7) Das Nachpflanzen ist das Pflanzen von einzelnen Reben auf einer Weingartenfläche, wenn Reben ausgefallen sind.
 (8) Die Agrarmarkt Austria (AMA) ist die auf Grund des § 2 AMA-Gesetz 1992, BGBl. Nr. 376/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 209/2022, eingerichtete juristische Person des öffentlichen Rechts.
+(9) Weingärten sind Grundstücke oder Teile von Grundstücken, die mit Rebstöcken bepflanzt sind. Nicht gepflegte Weingärten sind Weingärten, in denen kein Rebschnitt und keine Pflegemaßnahmen erfolgen.
+(10) Das Roden ist die vollständige Beseitigung der Rebstöcke samt Wurzelwerk und der dazugehörigen Infrastruktur, die sich im Weingarten befindet.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40021689","since":"2020-01-01"} -->
@@ -125,13 +127,14 @@ festgesetzten Weinbaufluren.
 (4) Die Pflanzungen sind innerhalb eines Jahres nach Abschluss des Versuches zu roden, sofern die Sorte nicht in die Verordnung gemäß § 3 Abs. 6 aufgenommen ist und keine Neuanpflanzungsgenehmigung erteilt wurde.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40026704","since":"2024-07-04","amended_by":"LGBl. Nr. 39/2024"} -->
+<!-- {"label":"§ 10","id":"LBG40028952","since":"2025-12-30","amended_by":"LGBl. Nr. 107/2025"} -->
 
 **§ 10**
 **Überwachungsorgane, Pflichten der Weinbautreibenden**
 (1) Die Bezirksverwaltungsbehörde hat die Einhaltung dieses Gesetzes zu überwachen. Zu diesem Zweck kann sie insbesondere notwendige Auskünfte einholen, die Vorlage von Unterlagen verlangen, erforderliche Proben einschließlich ganzer Rebstöcke entnehmen sowie durch ihre Organe Grundstücke begehen und Nachmessungen vornehmen. Zu Begehungen können Organe der Gemeinde, der Landwirtschaftskammer sowie von der Bezirksverwaltungsbehörde beauftragte Personen beigezogen werden.
-(2) Die Weinbautreibenden sind verpflichtet, den Überwachungsorganen (Abs. 1) die geforderten Auskünfte zu erteilen und die Unterlagen hinsichtlich der Flächen, Pflanzrechte, Sorten oder Eigentumsverhältnisse vorzulegen, die Probenentnahme zu dulden, den Zutritt zu den Grundstücken zu gestatten und die Überwachungsorgane auf Verlangen bei Begehungen zu begleiten oder durch Personen, die mit den Betriebsverhältnissen vertraut sind, begleiten zu lassen.
+(2) Die Weinbautreibenden und die Verpflichteten des § 10 Abs. 4 sind verpflichtet, den Überwachungsorganen (Abs. 1) die geforderten Auskünfte zu erteilen und die Unterlagen hinsichtlich der Flächen, Pflanzrechte, Sorten oder Eigentumsverhältnisse vorzulegen, die Probenentnahme zu dulden, den Zutritt zu den Grundstücken zu gestatten und die Überwachungsorgane auf Verlangen bei Begehungen zu begleiten oder durch Personen, die mit den Betriebsverhältnissen vertraut sind, begleiten zu lassen.
 (3) Wer unbeschadet einer Bestrafung gemäß § 14 Abs. 3 oder 4 eine Pflanzung entgegen den Bestimmungen der § 3 Abs. 6, § 6 Abs. 3, § 8 Abs. 3 und § 9 Abs. 4 vorgenommen hat, diese nicht bewirtschaftet oder eine Rodung nicht, nicht vollständig oder nicht rechtzeitig durchgeführt hat, dem ist von der Bezirksverwaltungsbehörde - unter Festsetzung einer vier Monate nicht übersteigenden Frist - die Herstellung des gesetzmäßigen Zustandes oder vollständige Rodung dieser Pflanzung als Maßnahme anzuordnen.
+(4) Eigentümerinnen und Eigentümer haben Weingärten in solch einem Pflegezustand zu halten, dass das Auftreten von Pflanzenschädlingen verhindert und eine Beeinträchtigung von anderen Weingärten durch Pflanzenschädlinge hintangehalten werden kann. Nicht gepflegte Weingärten sind in einen entsprechenden Pflegezustand zu bringen oder zu roden. Werden die erforderlichen Pflege- oder Rodungsmaßnahmen innerhalb einer von der Behörde festzulegenden Frist nicht oder nicht vollständig durchgeführt, hat die Behörde die Rodung des Weingartens zu verfügen. Die Rodungsanordnung hat dingliche Wirkung. Kommt die Eigentümerin oder der Eigentümer dieser Anordnung binnen angemessener Frist nicht nach, so hat die Behörde die entsprechenden Maßnahmen auf ihre oder seine Kosten durchführen zu lassen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG40021697","since":"2020-01-01"} -->
@@ -167,7 +170,7 @@ Werden auf Grund von Vereinbarungen der Länder nach Artikel 15a B-VG in Angeleg
 (6) Gesamtauswertungen können amtlich veröffentlicht werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40026707","since":"2024-07-04","amended_by":"LGBl. Nr. 39/2024"} -->
+<!-- {"label":"§ 14","id":"LBG40028953","since":"2025-12-30","amended_by":"LGBl. Nr. 107/2025"} -->
 
 **§ 14**
 **Strafbestimmungen**
@@ -183,6 +186,7 @@ und nicht rodet, begeht eine Verwaltungsübertretung und ist mit einer Geldstraf
 (4) Wer entgegen den § 3 Abs. 2, §§ 6 und 7 die Gesamtheit der nicht genehmigten Anpflanzungen innerhalb von vier Monaten nach Ablauf der im Rodungsbescheid gesetzten Frist nicht rodet, ist mit einer Geldstrafe von 0,60 Euro je m² zu bestrafen. Die Strafe beträgt 1,2 Euro je m², wenn die nicht genehmigte Anpflanzung nicht im ersten Jahr nach Ablauf der Viermonatsfrist gerodet wird und sie beträgt 2 Euro je m², wenn die nicht genehmigte Anpflanzung nach dem ersten Jahr nach Ablauf der Viermonatsfrist nicht gerodet wird.
 (5) Wer eine erteilte Genehmigung für eine Wiederbepflanzung gemäß § 6 nicht innerhalb ihrer Gültigkeitsdauer zu mindestens 80% der genehmigten Auspflanzfläche in Anspruch nimmt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 250 Euro je nicht in Anspruch genommenem Hektar zu bestrafen, sofern die Nichtinanspruchnahme nicht auf höhere Gewalt zurückzuführen ist.
 (5a) Wer eine erteilte Genehmigung für eine Neuanpflanzung gemäß § 7 nicht innerhalb ihrer Gültigkeitsdauer zu mindestens 80% der genehmigten Auspflanzfläche in Anspruch nimmt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 500 Euro je nicht in Anspruch genommenem Hektar zu bestrafen, sofern die Nichtinanspruchnahme nicht auf höhere Gewalt zurückzuführen ist.
+(5b) Wer seiner Verpflichtung zur Pflege oder zur Vornahme der angeordneten Rodung gemäß § 10 Abs. 4 nicht nachkommt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 0,60 Euro je m² nicht gepflegter Fläche zu bestrafen.
 (6) Eine gesetzwidrige Rebpflanzung gilt bis zu ihrer Rodung auch dann als von ihrer Besitzerin oder ihrem Besitzer bewirtschaftet, wenn sie nicht bearbeitet wird.
 (7) Die Strafgelder fließen dem Land Burgenland zu.
 
@@ -207,10 +211,11 @@ Durch dieses Gesetz werden folgende Verordnungen der Europäischen Union ausgef�
 (4) Bescheide, die auf Grund des Weinbaugesetzes 2001 erlassen wurden, behalten ihre Gültigkeit.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40026708","since":"2024-07-04","amended_by":"LGBl. Nr. 39/2024"} -->
+<!-- {"label":"§ 17","id":"LBG40028954","since":"2025-12-30","amended_by":"LGBl. Nr. 107/2025"} -->
 
 **§ 17**
 **Inkrafttreten, Außerkrafttreten**
 (1) Dieses Gesetz tritt mit 1. Jänner 2020 in Kraft. Gleichzeitig treten die §§ 1 bis 10 und 12 bis 17 des Weinbaugesetzes 2001, LGBl. Nr. 61/2002, in der Fassung des Gesetzes LGBl. Nr. 63/2018, außer Kraft.
 (2) § 12 Abs. 3 und § 14 Abs. 2 treten mit 1. Jänner 2021 in Kraft.
 (3) § 2 Abs. 8, § 5 Abs. 5, § 6 Abs. 1, § 7 Abs. 1, § 10 Abs. 3, § 12 Abs. 1 bis 3, § 13 Abs. 2, § 14 Abs. 2, 2a, 2b, 3, 5 und 5a sowie § 17 Abs. 1 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(4) § 2 Abs. 9 und 10, § 10 Abs. 2 und 4 sowie § 14 Abs. 5b in der Fassung des Gesetzes LGBl. Nr. 107/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
