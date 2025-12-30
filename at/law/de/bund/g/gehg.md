@@ -775,7 +775,7 @@ bleiben außer Betracht. Liegen die Voraussetzungen der Z 1 für einen länger a
 (3) Ist im Zuge der Anmietung einer Wohnung im Sinne des § 21c Abs. 1 eine Kaution zu hinterlegen, kann dem Beamten auf seinen Antrag ein Vorschuss bis zur Höhe der ortsüblichen Kaution gezahlt werden. Diesen Vorschuss hat der Beamte in allen Fällen längstens binnen 30 Tagen nach Enden der Verwendung am ausländischen Dienstort oder, wenn das Mietverhältnis früher endet, binnen 30 Tagen nach Enden des Mietverhältnisses zur Gänze zurück zu zahlen. Die Rückzahlung des ausgezahlten Vorschusses zuzüglich allenfalls erzielter Zinserträge hat entweder in jener Währung zu erfolgen, in der die Kaution entrichtet wurde, oder, wenn dies unzweckmäßig ist, in Euro zum Gegenwert dieser Währung zum Zeitpunkt der Rückzahlung oder deren Fälligkeit. Kommt der Beamte der Rückzahlungspflicht innerhalb der jeweiligen Frist nicht oder nur teilweise nach, ist der aushaftende Betrag binnen kürzestmöglicher Zeit durch Abzug von den Bezügen des Beamten hereinzubringen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40265647","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 22","id":"NOR40274353","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Pensionsbeitrag**
 § 22. (1) Der Beamte, der Anwartschaft auf Pensionsversorgung hat und auf den Abschnitt XIV des Pensionsgesetzes 1965 nicht anzuwenden ist, hat, soweit gesetzlich nicht anderes bestimmt ist, für jeden Kalendermonat seiner ruhegenussfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
@@ -831,6 +831,7 @@ umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 und 2 angeführten Geldleistun
 - 4. Dienstfreistellung zur Begleitung von Kindern bei Rehabilitationsaufenthalt nach § 78f BDG 1979
 keinen Anspruch auf Bezüge hat, entfällt die Verpflichtung zur Leistung des Pensionsbeitrages. Für die Zeit eines Karenzurlaubes zur Pflege eines behinderten Kindes nach § 75c Abs. 1 Z 1 BDG 1979 ist der Pensionsbeitrag vom Ausgleichsfonds für Familienbeihilfen zu tragen und an die Bundesministerin oder den Bundesminister für Finanzen zu überweisen.
 (11) Rechtmäßig entrichtete Pensionsbeiträge kann der Beamte nicht zurückfordern. Hat der Beamte für die Zeit eines Karenzurlaubes Pensionsbeiträge entrichtet und erhält der Bund für diese Zeit oder einen Teil dieser Zeit einen Überweisungsbetrag nach den sozialversicherungsrechtlichen Bestimmungen, so ist der Überweisungsbetrag auf die in Betracht kommenden Monate gleichmäßig aufzuteilen. Die entrichteten Pensionsbeiträge sind dem Beamten insoweit zu erstatten, als sie durch die Teile des Überweisungsbetrages gedeckt sind.
+(11a) Beantragt eine Beamtin oder ein Beamter, die oder der zur Begründung eines Dienstverhältnisses im Sinne des § 1 Z 1 des EUBeamten-Sozialversicherungsgesetzes – EUBSVG, BGBl. I Nr. 7/1999, karenziert ist oder war, gemäß § 75a Abs. 3 BDG 1979 die Anrechnung der Zeit dieses Karenzurlaubs für die ruhegenussfähige Bundesdienstzeit, ist ein dafür beim Bund einlangender Geldbetrag („versicherungsmathematischer Gegenwert eines bei den Europäischen Gemeinschaften erworbenen Ruhegehaltsanspruchs“) der Einrichtung der Europäischen Union gleichmäßig auf die für die Anrechnung in Betracht kommenden Monate unter Berücksichtigung des Abs. 9a aufzuteilen. Für diese Zeit bereits entrichtete Pensionsbeiträge sind der Beamtin oder dem Beamten insofern zu erstatten, als sie durch die Teile des von der Einrichtung der Europäischen Union einlangenden Geldbetrages gedeckt sind. Ein allenfalls verbleibender Rest dieses Geldbetrages ist der Beamtin oder dem Beamten zu erstatten. Ein Antrag der Beamtin oder des Beamten im Sinne des § 12 Abs. 1 EUBSVG gilt als Antrag nach § 75a Abs. 3 BDG 1979.
 (12) Während der Rahmenzeit nach § 213a oder § 213b BDG 1979 in der bis zum 31. August 2007 geltenden Fassung bzw. § 78e BDG 1979 umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 und 2 angeführten Geldleistungen in derjenigen Höhe, wie sie sich aus § 12g Abs. 1 und 2 ergibt.
 (13) Die Zeit der Außerdienststellung gemäß Art. 147 Abs. 2 vierter Satz B-VG ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nur dann zu berücksichtigen, wenn der Beamte dies innerhalb des ersten Jahres der Außerdienststellung beantragt. In diesem Fall hat er Pensionsbeiträge von den durch die Außerdienststellung entfallenden Monatsbezügen und Sonderzahlungen zu entrichten.
 (13a) Auf Antrag einer Beamtin oder eines Beamten, die oder der Mitglied des Verfassungsgerichtshofes ist, umfasst die Bemessungsgrundlage für den Pensionsbeitrag auch die durch eine Herabsetzung der regelmäßigen Wochendienstzeit oder Auslastung entfallenen Bezüge und Sonderzahlungen. Ein solcher Antrag kann sich ganz oder teilweise auch auf die Zeit seit der Ernennung zum Mitglied beziehen.
@@ -922,7 +923,7 @@ in unmittelbarer Ausübung ihrer oder seiner dienstlichen Pflichten erleidet, un
 (6) Die Ansprüche der Beamtin oder des Beamten gegen die Täterin oder den Täter gehen, soweit sie vom Bund bezahlt werden, durch Legalzession auf den Bund über.
 
 ## § 23c
-<!-- {"label":"§ 23c","id":"NOR40265639","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 23c","id":"NOR40274354","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Besondere Hilfeleistungen an Hinterbliebene**
 § 23c. (1) Der Bund hat eine besondere Hilfeleistung auch an Hinterbliebene zu erbringen, wenn
@@ -931,7 +932,7 @@ in unmittelbarer Ausübung ihrer oder seiner dienstlichen Pflichten erleidet, un
 (2) Hinterbliebene im Sinne der §§ 23a bis 23f sind die Ehegattin, der Ehegatte, die eingetragene Partnerin, der eingetragene Partner und Kinder, für die die Beamtin oder der Beamte zu sorgen hatte, wenn ihnen durch den Tod der Beamtin oder des Beamten der Unterhalt entgangen ist.
 (3) Kommen mehrere Hinterbliebene der Beamtin oder des Beamten in Betracht, ist die einmalige Geldleistung zur ungeteilten Hand zu zahlen.
 (4) Der Bund erbringt eine einmalige Geldleistung an die Hinterbliebenen in der Höhe des 45-fachen Referenzbetrages gemäß § 3 Abs. 4. Bevorschusste Bestattungskosten sind von der Höhe der einmaligen Geldleistung in Abzug zu bringen.
-(5) Der Bund hat die besondere Hilfeleistung an Beamtinnen und Beamte oder Hinterbliebene auch zu erbringen, wenn die Beamtin oder der Beamte einen Dienst- oder Arbeitsunfall im Zuge einer Ausbildung erleidet, der sie oder er sich im Hinblick auf die Notwendigkeit unterzieht, im Rahmen seines Dienstes Gefahr aufzusuchen oder im Gefahrenbereich zu verbleiben. Sämtliche exekutivdienstliche Ausbildungsmaßnahmen nach Abschluss der für die jeweilige Verwendungsgruppe nach der Anlage 1 zum BDG 1979 erforderlichen Grundausbildung gelten als anspruchsbegründende Ausbildungen.
+(5) Der Bund hat die besondere Hilfeleistung an Beamtinnen und Beamte oder Hinterbliebene auch zu erbringen, wenn die Beamtin oder der Beamte einen Dienst- oder Arbeitsunfall im Zuge einer Ausbildung erleidet, der sie oder er sich im Hinblick auf die Notwendigkeit unterzieht, im Rahmen seines Dienstes Gefahr aufzusuchen oder im Gefahrenbereich zu verbleiben. Sämtliche exekutivdienstliche Ausbildungsmaßnahmen gelten als anspruchsbegründende Ausbildungen.
 
 ## § 23d
 <!-- {"label":"§ 23d","id":"NOR40206525","since":"2018-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
@@ -963,7 +964,7 @@ in unmittelbarer Ausübung ihrer oder seiner dienstlichen Pflichten erleidet, un
 (Anm.: Abs. 3 und 4 aufgehoben durch BGBl. Nr. 387/1986 Art. I Z 3)
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR40274333","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
+<!-- {"label":"§ 24a","id":"NOR40274355","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Vergütung für Dienst- und Naturalwohnungen**
 § 24a. (1) Der Beamte hat für eine Wohnung oder eine sonstige Räumlichkeit, die ihm nach § 80 BDG 1979 oder nach vergleichbaren gesetzlichen Bestimmungen überlassen oder zugewiesen worden ist, eine monatliche Vergütung zu leisten. Die Vergütung besteht aus der Grundvergütung und den auf die Wohnung oder die sonstige Räumlichkeit entfallenden Anteilen an den Betriebskosten und den öffentlichen Abgaben sowie an den Nebenkosten.
@@ -2301,7 +2302,7 @@ als Erzieher an Internatsschulen oder Schülerheimen des Bundes oder an gleichar
 (2) Der mit Leitungsaufgaben teilbetrauten Lehrperson (§ 213a Abs. 1 oder 2 BDG 1979) gebührt für die Dauer dieser Teilbetrauung eine Vergütung. Diese ist nach den Bestimmungen über die Dienstzulage nach § 57 und dem Ausmaß der Teilbetrauung zu bemessen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40274348","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
+<!-- {"label":"§ 61","id":"NOR40274386","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Vergütung für Mehrdienstleistung**
 § 61. (1) Überschreitet der Lehrer durch
@@ -5782,7 +5783,7 @@ festgesetzt wurde, ist der Bescheid von Amts wegen ohne Durchführung eines Ermi
 Die ab dem Monat der Kundmachung des Bundesgesetzes BGBl. I Nr. 137/2023 zurückgelegte Dienstzeit ist in das Besoldungsdienstalter gemäß Z 1 oder 2 nicht einzurechnen.
 
 ## § 169g
-<!-- {"label":"§ 169g","id":"NOR40274344","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
+<!-- {"label":"§ 169g","id":"NOR40274444","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Vergleichsstichtag**
 § 169g. (1) Der Vergleichsstichtag wird dadurch ermittelt, dass die Zeiten, die bei der Ermittlung des Vorrückungsstichtags voranzustellen waren oder bei Außerachtlassung der Altersgrenze von 18 Jahren voranzustellen gewesen wären, nach Maßgabe der Abs. 2 bis 6 dem Tag der Anstellung vorangestellt werden.
@@ -5881,7 +5882,7 @@ mit 1. Jänner 2025 um 3,5 v.H., mindestens jedoch um 82,40 € und höchstens u
 § 174a. Soweit dieses Bundesgesetz Mitwirkungsbefugnisse der Bundesregierung oder der Bundeskanzlerin oder des Bundeskanzlers bei Rechtsakten anderer Behörden vorsieht, beziehen sich diese nicht auf Rechtsakte der Bundespräsidentin oder des Bundespräsidenten, der Präsidentin oder des Präsidenten des Nationalrates, der Präsidentin oder des Präsidenten des Verfassungsgerichtshofes, der Präsidentin oder des Präsidenten des Verwaltungsgerichtshofes, der Präsidentin oder des Präsidenten des Rechnungshofes und der oder des Vorsitzenden der Volksanwaltschaft.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40269680","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 175","id":"NOR40274447","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -6390,6 +6391,14 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 1. § 28 Abs. 1 und 3, § 29 Abs. 2, § 30 Abs. 1, § 31 Abs. 2, § 34 Abs. 1 und 1a, § 40a Abs. 1, § 40b Abs. 2, § 40c Abs. 1, § 48 Abs. 1, § 48a Abs. 1, § 49 Abs. 2 und 2a, § 50 Abs. 3 und 4, § 52 Abs. 1, § 53b Abs. 1, § 54c Abs. 1 und 3, § 54d Abs. 2, § 55 Abs. 1, § 56, § 57 Abs. 2, § 58 Abs. 4, 6 und 9, § 59 Abs. 2, § 59a Abs. 1 bis 3 und Abs. 5a Z 2, § 59b, § 60 Abs. 1a, 3 und 4, § 60a Abs. 2, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1 und 2, § 62 Abs. 2, § 63 Abs. 2, § 63b Abs. 4 und 8, § 63d Abs. 1 und 2, § 63e, § 65 Abs. 1, § 66 Abs. 1, § 72, § 73 Abs. 2, § 74 Abs. 1, § 74a Abs. 1, § 75 Abs. 1 und 1a, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 86 Abs. 2, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 92 Abs. 1 und 1a, § 98 Abs. 2, § 101 Abs. 2 Z 2 bis 6, § 101a Abs. 5, § 109, § 110, § 111 Abs. 2, § 112 Abs. 1, § 115 Abs. 1, § 117a Abs. 2, § 117b Abs. 2, § 117c Abs. 1 und 3, § 117e Abs. 1 und 1a, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 138 Z 3, § 140 Abs. 1 und 3, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 164 Abs. 1, § 170a samt Überschrift und § 170b samt Überschrift mit 1. Jänner 2025;
 - 2. § 7 Abs. 1 mit dem der Kundmachung folgenden Tag.
 (114) § 169f Abs. 4, 5, 9a und 10 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit 1. August 2025 in Kraft.
+(115) In der Fassung der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, treten in Kraft:
+- 1. § 169 Abs. 3 bis 7 mit 1. Jänner 2023; Dienstzulagen und Vergütungen, die gänzlich oder teilweise freigestellten Personalvertreterinnen und Personalvertretern aufgrund ihrer Dienstfreistellung zugeflossen sind, sind nicht rückforderbar. Solche für Dienstfreistellungen im Zeitraum ab 1. Jänner 2023 erhaltene Dienstzulagen und Vergütungen sind auf die Ansprüche gemäß § 169 Abs. 3 bis 7 anzurechnen und bleiben in ihrer zuletzt gewährten Höhe solange gewahrt, bis der jährlich gemäß § 169 Abs. 3 bis 7 zustehende Betrag den bisher jährlich gewährten Betrag übersteigt;
+- 2. § 15 Abs. 2, 2a und 8, § 16a Abs. 3, § 17a Abs. 2, § 17b Abs. 4, § 18 Abs. 2, § 19a Abs. 2, § 19b Abs. 2, § 20a Abs. 2, § 20b Abs. 2, § 20d Abs. 2, § 21b Abs. 2, § 21g Abs. 3 und 4, § 21h Abs. 1, § 22a Abs. 3, Abs. 4 Z 2, Abs. 4a Z 2 und Abs. 5 Z 2, § 24 Abs. 1 und 2, § 24a Abs. 3, § 24b Abs. 7, § 25 Abs. 1, § 36b Abs. 1a, § 61 Abs. 19, § 61b Abs. 3, § 77a Abs. 1a, § 82 Abs. 3, § 94a Abs. 1a, § 112f Abs. 2, § 112h, § 113c Abs. 2, § 169g Abs. 3 Z 3, § 169h Abs. 1, § 171a und § 174a mit 1. April 2025,
+- 3. § 169f Abs. 9a Z 1 und 2 mit 1. August 2025,
+- 4. § 12e Abs. 1 Z 1, § 15a Abs. 1 Z 1, § 22 Abs. 3 Z 1, § 40b Abs. 5 Z 1, § 40c Abs. 4 Z 1, § 53b Abs. 4 Z 1, § 61 Abs. 12, § 83 Abs. 2 Z 1, § 112 Abs. 4 Z 1, § 116d Abs. 4 und § 170b samt Überschrift mit 1. Jänner 2026,
+- 5. § 23b mit 1. Jänner 2026; § 23b in der Fassung der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, ist auf alle Verfahren anzuwenden, in denen am 1. Jänner 2026 noch kein rechtskräftiger Bescheid ergangen ist;
+- 6. § 28 Abs. 1 und 3, § 29 Abs. 2, § 30 Abs. 1, § 31 Abs. 2, § 34 Abs. 1 und 1a, § 40a Abs. 1, § 40b Abs. 2, § 40c Abs. 1, § 48 Abs. 1, § 48a Abs. 1, § 49 Abs. 2 und 2a, § 50 Abs. 3 und 4, § 52 Abs. 1, § 53b Abs. 1, § 54c Abs. 1 und 3, § 54d Abs. 2, § 55 Abs. 1, § 56, § 57 Abs. 2, § 58 Abs. 4, 6 und 9, § 59 Abs. 2, § 59a Abs. 1 bis 3 und Abs. 5a Z 2, § 59b, § 60 Abs. 1a, 3 und 4, § 60a Abs. 2, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1 und 2, § 62 Abs. 2, § 63 Abs. 2, § 63b Abs. 4 und 8, § 63d Abs. 1 und 2, § 63e, § 65 Abs. 1, § 66 Abs. 1, § 72, § 73 Abs. 2, § 74 Abs. 1, § 74a Abs. 1, § 75 Abs. 1 und 1a, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 86 Abs. 2, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 92 Abs. 1 und 1a, § 98 Abs. 2, § 101 Abs. 2 Z 2 bis 6, § 101a Abs. 5, § 109, § 110, § 111 Abs. 2, § 112 Abs. 1, § 115 Abs. 1, § 117a Abs. 2, § 117b Abs. 2, § 117c Abs. 1 und 3, § 117e Abs. 1 und 1a, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 138 Z 3, § 140 Abs. 1 und 3, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 164 Abs. 1 und § 170a samt Überschrift mit 1. Juli 2026.
+- 7. § 22 Abs. 11a, § 23c Abs. 5, § 24a Abs. 7, § 61 Abs. 16 Z 6 sowie § 169g Abs. 1 und 2 mit dem der Kundmachung folgenden Tag.
 (________________
 Anm. 1: Endtermin verlängert:
 gemäß BGBl. II Nr. 136/2021 bis zum Ablauf des 31.5.2021);
@@ -6429,7 +6438,7 @@ gemäß BGBl. II Nr. 238/2021 bis zum Ablauf des 30.6.2021)
 (7) Entschädigungen nach den Abs. 1 bis 6 dürfen jeweils nur für die Dauer der Durchführung des Schulversuches gewährt werden.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40272114","since":"2025-01-01","amended_by":"BGBl. I Nr. 155/2024"} -->
+<!-- {"label":"Art. 4","id":"NOR40274449","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Artikel IV**
 **(Anm.: aus BGBl. Nr. 662/1977, zu § 48 Abs. 1, BGBl. Nr. 54/1956)**
@@ -6484,6 +6493,7 @@ gemäß BGBl. II Nr. 238/2021 bis zum Ablauf des 30.6.2021)
 (32) Abs. 3 in der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, tritt mit 1. Jänner 2023 in Kraft.
 (33) Abs. 3 in der Fassung der Dienstrechts-Novelle 2023, BGBl. I Nr. 166/2023, tritt mit 1. Jänner 2024 in Kraft.
 (34) Abs. 3 in der Fassung der 2. Dienstrechts-Novelle 2024, BGBl. I Nr. 155/2024, tritt mit 1. Jänner 2025 in Kraft.
+(35) Abs. 3 in der Fassung der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, tritt mit 1. Juli 2026 in Kraft.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161511","since":"1988-09-01"} -->
