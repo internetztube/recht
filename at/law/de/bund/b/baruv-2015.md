@@ -68,10 +68,11 @@ von der Registrierkassenpflicht nach § 131b BAO ausgenommen.
 (2) Dies gilt nicht für Umsätze für Personenbeförderungen, die mit Personenkraftwagen im Sinn des § 2 Abs. 1 Z 5 des Kraftfahrgesetzes 1967 – KFG 1967, BGBl. I Nr. 267/1967, in der Fassung BGBl. I Nr. 40/2016 oder in Kombinationskraftwagen im Sinn des § 2 Abs. 1 Z 6 KFG 1967, ausgeführt werden, die zu jedermanns Gebrauch an öffentlichen Orten bereitgehalten oder durch Zuhilfenahme von Fernmeldeeinrichtungen angefordert werden (mit Kraftfahrzeugen betriebenes Platzfuhrwerks-Gewerbe (Taxi-Gewerbe)) sowie für die Beförderung eines geschlossenen Teilnehmerkreises in Personenkraftwagen im Sinn des § 2 Abs. 1 Z 5 KFG 1967 oder in Kombinationskraftwagen im Sinn des § 2 Abs. 1 Z 6 KFG 1967 unter Beistellung des Lenkers auf Grund besonderer Aufträge (Mietwagen-Gewerbe).
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40185804","since":"2016-08-04","amended_by":"BGBl. II Nr. 209/2016"} -->
+<!-- {"label":"§ 9","id":"NOR40274672","since":"2025-12-30","amended_by":"BGBl. II Nr. 321/2025"} -->
 
 **Inkrafttreten**
 § 9. (1) Die Verordnung tritt mit 1. Jänner 2016 in Kraft. Gleichzeitig tritt die Verordnung des Bundesministers für Finanzen zur vereinfachten Losungsermittlung bei Bareingängen und Barausgängen – Barbewegungs-VO, BGBl. II Nr. 441/2006, außer Kraft.
 (2) Abweichend von Abs. 1 treten die §§ 4 und 5 für vor dem 1. Jänner 2016 in Betrieb genommene Warenausgabe- und Dienstleistungsautomaten mit 1. Jänner 2027 in Kraft.
 (3) § 2 Abs. 1, § 3 Abs. 2 und § 7 Abs. 1, jeweils in der Fassung des BGBl. II Nr. 209/2016, treten mit 1. Jänner 2016 in Kraft.“
 (4) Abweichend davon tritt § 7 Abs. 2 in der Fassung des BGBl. II Nr. 209/2016 am Tag nach der Kundmachung in Kraft.
+(5) § 2 Abs. 1 und § 10, jeweils in der Fassung der Verordnung BGBl. II Nr. 321/2025, treten am 1. Jänner 2026 in Kraft.
