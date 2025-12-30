@@ -665,3 +665,14 @@ Ein gemeinsamer Rechnungskreis ist von der Hauptversammlung der Sozialversicheru
 
 **Schlussbestimmung zu Art. 29 des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025**
 § 59. Das Inhaltsverzeichnis und die §§ 21, 45 Abs. 7 und 46 samt Überschrift in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR40275078","since":"2025-12-30","amended_by":"BGBl. I Nr. 104/2025"} -->
+
+**Überweisung zur Schaffung eines Gesundheitsreformfonds**
+§ 60. Die Sozialversicherungsanstalt der Selbstständigen als Träger der Pensionsversicherung überweist bis 28. Februar des jeweiligen Jahres folgende Beträge zur Schaffung von Gesundheitsreformfonds an den Bund:
+- 1. 2026 112,4 Mio. €;
+- 2. 2027 117,1 Mio. €;
+- 3. 2028 121,4 Mio. €;
+- 4. 2029 124,2 Mio. €;
+- 5. 2030 129,1 Mio. €.
