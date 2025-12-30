@@ -181,7 +181,7 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher Lärmeinwirkung verbunden sind, auch beschäftigt werden, wenn Tonschwellenaudiogramme im Rahmen der Untersuchungen gemäß § 50 Abs. 2 ASchG von qualifizierten Bediensteten der Träger der Unfallversicherung unter der Verantwortung eines Arztes durchgeführt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40266600","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
+<!-- {"label":"§ 11","id":"NOR40274805","since":"2025-12-30","amended_by":"BGBl. II Nr. 325/2025"} -->
 
 **Schlußbestimmungen**
 § 11. (1) § 5 Abs. 3 dieser Verordnung tritt mit 1. Februar 1997 in Kraft.
@@ -208,6 +208,7 @@ Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher L�
 (18) Der Titel der Verordnung, § 2 Abs. 3a Z 1, § 3b, § 5 Abs. 1 Z 1 und § 6 Abs. 7 in der Fassung der Verordnung BGBl. II Nr. 550/2020 treten mit Ablauf des Tages der Kundmachung in Kraft. § 6 Abs. 2a und 2b sowie Anlage 1 und Anlage 2 Teil I in der Fassung der Verordnung BGBl. II Nr. 550/2020 treten rückwirkend am 15. März 2020 in Kraft.
 (19) § 6 Abs. 2a und 2b sowie Anlage 1 und Anlage 2 Teil I in der Fassung der Verordnung BGBl. II Nr. 550/2020 gelten auch für Arbeitnehmerinnen und Arbeitnehmer in der Land- und Forstwirtschaft für Untersuchungen, die in den als Bundesverordnungen in Geltung stehenden Ausführungsverordnungen über die Gesundheitsüberwachung in der Land- und Forstwirtschaft zu den Landarbeitsordnungen, in Vorarlberg zum Land- und Forstarbeitsgesetz vorgesehen sind.
 (20) Der Titel, die § 2 Abs. 3 Z 2, § 3b Abs. 2, § 5 Abs. 1 Z 6, § 6 Abs. 7 und in Anlage 2 Teil IV die Ziffer 7 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 330/2024 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig treten § 6 Abs. 2a und 2b, in Anlage 1 der letzte Absatz und in Anlage 2 Teil I 1. Grundsätzliche Bestimmungen der letzte Absatz samt Überschrift außer Kraft.
+(21) Der Titel der Verordnung, § 5 Abs. 1 Z 6 und 7, § 8 Abs. 2, Anlage 1 Teil III und Anlage 2 Teil IV in der Fassung der Verordnung BGBl. II Nr. 325/2025 treten mit 1. Jänner 2026 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40266601","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
@@ -263,7 +264,7 @@ ____________________________
 3 Bei zeitlich begrenzten Saisonarbeiten, die kürzer als 1 Jahr dauern.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40274816","since":"2025-12-21","amended_by":"BGBl. II Nr. 339/2025"} -->
+<!-- {"label":"Anl. 2","id":"NOR40274817","since":"2025-12-30","amended_by":"BGBl. II Nr. 325/2025"} -->
 
 **Anlage 2**
 **Richtlinien zur Durchführung der ärztlichen Untersuchungen**
@@ -311,6 +312,8 @@ ____________________________
 - 4. Nachtarbeit
 - 5. Künstliche optische Strahlung
 - 6. Elektromagnetische Felder
+- 7. Reproduktionstoxische Arbeitsstoffe
+- 8. Natürliche UV-Strahlung
 **Teil V: Regressionsgleichungen und standardisierter Fragebogen**
 **Rohbaumwoll-, Rohhanf- oder Rohflachsstaub**
 **Teil I**
@@ -2056,10 +2059,10 @@ Männer: n = 4.928, 18 – 90 Jahre, 1,44 – 2,00 m
 | r2 | se |
 | FVC | = 11.606 + 8172H – 0.0339 A x H + 1.2869 In(A) | 0.594 | 0.628 |
 | FEV1 | = 8.125 + 6.212H – 0.0300 A x H + 0.9770 In(A) | 0.611 | 0.533 |
-| /Dokumente/Bundesnormen/NOR40274816/hauptdokument.img1is.png | = 1.798 + 2.311 In(H) + 0.0159A – 0,000248A2 | 0.312 | 0.269 |
-| /Dokumente/Bundesnormen/NOR40274816/hauptdokument.img2is.png | = 1.581 + 1.854 In(H) + 0.0213A – 0.000283A2 | 0.193 | 0.300 |
-| /Dokumente/Bundesnormen/NOR40274816/hauptdokument.img3is.png | = 1.490 + 1.290 In(H) + 0.0125A – 0.000218A2 | 0.206 | 0.314 |
-| /Dokumente/Bundesnormen/NOR40274816/hauptdokument.img4is.png | = 1.314 + 0.898In(H) – 0.0083A – 0.000026A2 | 0.396 | 0.231 |
+| /Dokumente/Bundesnormen/NOR40274817/hauptdokument.img1is.png | = 1.798 + 2.311 In(H) + 0.0159A – 0,000248A2 | 0.312 | 0.269 |
+| /Dokumente/Bundesnormen/NOR40274817/hauptdokument.img2is.png | = 1.581 + 1.854 In(H) + 0.0213A – 0.000283A2 | 0.193 | 0.300 |
+| /Dokumente/Bundesnormen/NOR40274817/hauptdokument.img3is.png | = 1.490 + 1.290 In(H) + 0.0125A – 0.000218A2 | 0.206 | 0.314 |
+| /Dokumente/Bundesnormen/NOR40274817/hauptdokument.img4is.png | = 1.314 + 0.898In(H) – 0.0083A – 0.000026A2 | 0.396 | 0.231 |
 | FEV1%FVC | = 101.99 – 1.191H2 – 3.962 In(A) | 0.257 | 5.45 |
 | TLC = (1.134 + 0.0053A)VC | se = 1.36se(VC) |
 **TABELLE 2**
@@ -2068,10 +2071,10 @@ Frauen: n= 6.633, 16 – 90 Jahre, 1,40 – 1,90 m
 | r2 | se |
 | FVC | = 10. 815 + 6.640H – 0.0408 A x H + 1.7293 In(A) | 0.658 | 0.450 |
 | FEV1 | = 6.995 +5.174H – 0.0314A x H + 1.0251 In (A) | 0.711 | 0.384 |
-| /Dokumente/Bundesnormen/NOR40274816/hauptdokument.img5is.png | = 1.832 + 1.838 In(H) + 0.0078A – 0.000172A2 | 0.391 | 0.236 |
-| /Dokumente/Bundesnormen/NOR40274816/hauptdokument.img6is.png | = 1.779 + 1.421 In(H) + 0.0096A – 0.000179A2 | 0.295 | 0.247 |
-| /Dokumente/Bundesnormen/NOR40274816/hauptdokument.img7is.png | = 1.561 + 1.177 In(H) + 0.0045A – 0.000140A2 | 0.304 | 0.268 |
-| /Dokumente/Bundesnormen/NOR40274816/hauptdokument.img8is.png | = 1.372 + 0.938 In(H) – 0.0152A – 0.000036A2 | 0.545 | 0.212 |
+| /Dokumente/Bundesnormen/NOR40274817/hauptdokument.img5is.png | = 1.832 + 1.838 In(H) + 0.0078A – 0.000172A2 | 0.391 | 0.236 |
+| /Dokumente/Bundesnormen/NOR40274817/hauptdokument.img6is.png | = 1.779 + 1.421 In(H) + 0.0096A – 0.000179A2 | 0.295 | 0.247 |
+| /Dokumente/Bundesnormen/NOR40274817/hauptdokument.img7is.png | = 1.561 + 1.177 In(H) + 0.0045A – 0.000140A2 | 0.304 | 0.268 |
+| /Dokumente/Bundesnormen/NOR40274817/hauptdokument.img8is.png | = 1.372 + 0.938 In(H) – 0.0152A – 0.000036A2 | 0.545 | 0.212 |
 | FEV1%FVC | = 118.993 – 3.0320H2 – 6.9053 In(A) | 0.249 | 5.318 |
 | TLC = (1.2413 + 0.0036A)VC | se 136se (VC) |
 | H = Größe [m], A = Alter[J] |
