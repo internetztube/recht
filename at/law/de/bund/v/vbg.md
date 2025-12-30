@@ -1352,6 +1352,7 @@ Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Ü
 (2c) Bei einer Verwendung in Unterrichtsgegenständen der Fachtheorie im Fachbereich der Wirtschaftspädagogik ist die Lehrbefähigung nachzuweisen durch
 - 1. den Erwerb eines Master- oder Diplomgrades gemäß § 87 Abs. 1 UG nach Abschluss eines polyvalenten Bachelor- und Masterstudiums oder eines polyvalenten Diplomstudiums, das für pädagogische und außerpädagogische Berufsfelder qualifiziert, im Ausmaß von mindestens 270 ECTS-Anrechnungspunkten und
 - 2. die nach dem Erwerb eines facheinschlägigen Mastergrades (Diplomgrades) zurückzulegende zweijährige fachlich geeignete Berufspraxis.
+(2d) Bei einer Verwendung an berufsbildenden mittleren und höheren Schulen in Unterrichtsgegenständen des naturwissenschaftlichen Fachbereichs kann die dem Unterrichtsgegenstand entsprechende Lehrbefähigung gemäß Abs. 2 Z 1 und 2 auch durch den Erwerb eines Bachelorgrades im Ausmaß von mindestens 180 ECTSAnrechnungspunkten und eines Mastergrades im Ausmaß von mindestens 60 ECTSAnrechnungspunkten im Fachbereich Naturwissenschaften (Umwelt) an der in § 1 Abs. 1 Z 9 Hochschulgesetz 2005 genannten Hochschule (Hochschule für Agrar- und Umweltpädagogik Wien) nachgewiesen werden.
 (3) Die Zuordnungsvoraussetzungen zur Entlohnungsgruppe pd werden auch erfüllt durch
 - 1. eine der Verwendung entsprechende abgeschlossene Hochschulbildung gemäß Z 1.12 der Anlage 1 bzw. § 235 BDG 1979,
 - 2. eine nach dem Erwerb des Mastergrades bzw. Diplomgrades zurückzulegende dreijährige fachlich geeignete Berufspraxis sowie
@@ -4298,8 +4299,8 @@ Die ab dem Monat der Kundmachung des Bundesgesetzes BGBl. I Nr. 137/2023 zurück
 <!-- {"label":"§ 94c","id":"NOR40274621","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Vergleichsstichtag**
-§ 94c. (1) Der Vergleichsstichtag wird dadurch ermittelt, dass die Zeiten, die bei der Ermittlung des Vorrückungsstichtags voranzustellen waren oder bei Außerachtlassung der Altersgrenze von 18 Jahren voranzustellen gewesen wären, nach Maßgabe der Abs. 2 bis 6 dem Tag der Anstellung vorangestellt werden.
-(2) Für die Ermittlung des Vergleichsstichtags sind folgende Bestimmungen über den Vorrückungsstichtag nach Maßgabe der Abs. 3 bis 6 anzuwenden:
+§ 94c. (1) Der Vergleichsstichtag wird dadurch ermittelt, dass die Zeiten, die bei der Ermittlung des Vorrückungsstichtags voranzustellen waren oder bei Außerachtlassung der Altersgrenze von 18 Jahren voranzustellen gewesen wären, nach Maßgabe der Abs. 2 bis 4 dem Tag der Anstellung vorangestellt werden.
+(2) Für die Ermittlung des Vergleichsstichtags sind folgende Bestimmungen über den Vorrückungsstichtag nach Maßgabe der Abs. 3 und 4 anzuwenden:
 - 1. § 26 in der Fassung der 2. Dienstrechts-Novelle 2007, BGBl. I Nr. 96/2007,
 - 2. § 15 in der Fassung der Dienstrechts-Novelle 2011, BGBl. I Nr. 140/2011,
 - 3. § 82 in der Fassung der Dienstrechts-Novelle 2004, BGBl. I Nr. 176/2004,
