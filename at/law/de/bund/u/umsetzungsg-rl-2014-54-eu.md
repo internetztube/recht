@@ -35,7 +35,7 @@ language_status: "official"
 § 3. Für die in § 2 genannten Bediensteten und Personen wird als Stelle zur Förderung der Gleichbehandlung und zur Unterstützung im Sinne des Art. 4 der Richtlinie 2014/54/EU das Bundeskanzleramt benannt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40229873","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 4","id":"NOR40274733","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **3. Abschnitt**
 **Schlussbestimmungen**
@@ -43,6 +43,7 @@ language_status: "official"
 § 4. (1) Dieses Bundesgesetz tritt mit 21. Mai 2016 in Kraft.
 (2) § 3 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, tritt mit 8. Jänner 2018 in Kraft.
 (3) § 3 in der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, tritt mit 29. Jänner 2020 in Kraft.
+(4) § 3 in der Fassung der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, tritt mit 1. April 2025 in Kraft.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40189594","since":"2016-05-21"} -->
