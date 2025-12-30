@@ -59,13 +59,14 @@ language_status: "official"
 (2) Der Bundesminister für Finanzen hat der Bundesministerin für Digitalisierung und Wirtschaftsstandort und der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung – unter Beachtung der datenschutzrechtlichen Regelungen – auf ihre Anfrage unter Verwendung einer elektronischen Schnittstelle soweit verfügbar Daten zu übermitteln, die für die Kontrolle des Zuschusses notwendig sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40234386","since":"2021-05-29","amended_by":"BGBl. I Nr. 95/2021"} -->
+<!-- {"label":"§ 5","id":"NOR40273284","since":"2025-12-30","amended_by":"BGBl. I Nr. 108/2025"} -->
 
 **Schlussbestimmungen**
-§ 5. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2025 außer Kraft.
-(1a) § 1 Abs. 3 letzter Satz in der Fassung des BGBl. I Nr. 110/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2025 außer Kraft.
-(1b) § 1 Abs. 3 letzter Satz in der Fassung des BGBl. I Nr. 167/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2025 außer Kraft.
-(1c) § 2 Abs. 1 letzter Satz in der Fassung des BGBl. I Nr. 52/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2025 außer Kraft.
-(1d) § 1 Abs. 3 letzter Satz in der Fassung des BGBl. I Nr. 95/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2025 außer Kraft.
+§ 5. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2029 außer Kraft.
+(1a) § 1 Abs. 3 letzter Satz in der Fassung des BGBl. I Nr. 110/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2029 außer Kraft.
+(1b) § 1 Abs. 3 letzter Satz in der Fassung des BGBl. I Nr. 167/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2029 außer Kraft.
+(1c) § 2 Abs. 1 letzter Satz in der Fassung des BGBl. I Nr. 52/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2029 außer Kraft.
+(1d) § 1 Abs. 3 letzter Satz in der Fassung des BGBl. I Nr. 95/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2029 außer Kraft.
+(1e) § 5 Abs. 1, 5 Abs. 1a, § 5 Abs. 1b, § 5 Abc. 1c und 5 Abs. 1d in der Fassung des BGBl. I Nr. 108/2025 treten mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2029 außer Kraft.
 (2) Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogenen Ausdrücke sind geschlechtsneutral zu verstehen.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Digitalisierung und Wirtschaftsstandort, hinsichtlich des § 3 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen und der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, betraut.
