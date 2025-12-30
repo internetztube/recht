@@ -3398,6 +3398,13 @@ bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere
 - 4. 2029 20,7 Mio. €;
 - 5. 2030 21,7 Mio. €.
 
+## § 296
+<!-- {"label":"§ 296","id":"NOR40275119","since":"2025-12-30","amended_by":"BGBl. I Nr. 105/2025"} -->
+
+**Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 105/2025**
+§ 296. (1) Die §§ 20b Abs. 3 Z 1, § 56 Abs. 6 und 6a sowie 144 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2025 treten mit xxx in Kraft.
+(2) § 56 Abs. 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2009 tritt mit Ablauf des 31. Dezember 2025 außer Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
