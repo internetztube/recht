@@ -661,7 +661,7 @@ liegen.
 (5) Soweit § 35 Abs. 3 eine Befreiung von den Stempelgebühren vorsieht, ist der Bundesminister für Finanzen und soweit diese Bestimmung eine Befreiung von den Bundesverwaltungsabgaben vorsieht, der Bundesminister für Arbeit im Einvernehmen mit dem Bundesminister für Finanzen mit der Vollziehung betraut.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40262513","since":"2024-07-05","amended_by":"BGBl. I Nr. 64/2024"} -->
+<!-- {"label":"§ 40","id":"NOR40274676","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 § 40. (1) Die §§ 3 Abs. 4, 6 und 7, 4 Abs. 2 Z 2, 4, 9 und 10, 4 Abs. 5 und 6, 5 Abs. 1 und 5, 8, 10 Abs. 4 und 6, 10a, 11, 12, 14 Abs. 1 und 4, 15 Abs. 2, 15c Abs. 2 bis 6, 15d Abs. 1, 19, 21, 22, 23 Abs. 2, 24, 25, 27, 29 Abs. 1, 35, 36, 37 Abs. 1, 39 Abs. 1 Z 4 lit. c und 38a sowie der Entfall der §§ 26 und 28, in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
 (2) § 36 und die Bezeichnung des früheren § 39 Abs. 6 als § 40 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -714,3 +714,6 @@ liegen.
 (32) § 15 Abs. 1, 1a, 1b und 3a, § 15a Abs. 1 und 2, § 15b Abs. 1, 3, 4 und 7, § 15f Abs. 1 und 1a, § 15m Abs. 1 und 2, § 15q Abs. 1 und § 23 Abs. 3, 4a und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 treten mit 1. November 2023 in Kraft und sind auf Mütter (Adoptiv- oder Pflegemütter) anzuwenden, deren Kinder ab diesem Tag geboren (adoptiert oder in unentgeltliche Pflege genommen) werden.
 (33) § 15h Abs. 1, § 15i, § 15l Abs. 1, § 15n Abs. 2 und § 23 Abs. 8, 11, 12, 16 und 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 treten mit 1. November 2023 in Kraft und sind auf Mütter (Adoptiv- oder Pflegemütter) anzuwenden, die die Absicht der Elternteilzeit ab dem 1. November 2023 ihrem Dienstgeber bekannt geben.
 (34) § 3 Abs. 3a, § 14 Abs. 3 und 4 und § 15f Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024 treten mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
+(35) In der Fassung der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, treten in Kraft:
+- 1. § 23 Abs. 13a mit 5. Juli 2024,
+- 2. § 18 mit dem der Kundmachung folgenden Tag.
