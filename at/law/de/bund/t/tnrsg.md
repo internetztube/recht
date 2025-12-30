@@ -578,7 +578,7 @@ begeht, sofern die Tat nicht nach anderen Verwaltungsbestimmungen mit strengerer
 (13) § 7 Abs. 2, 4, 5, 6, 8 und 11 in der Fassung BGBl. I Nr. 37/2018 tritt mit 20. Mai 2019 in Kraft. § 10b Abs. 3 Z 1 und Abs. 5 in der Fassung BGBl. I Nr. 37/2018 tritt mit 25. Mai 2018 in Kraft.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40270518","since":"2025-07-24","amended_by":"BGBl. I Nr. 36/2025"} -->
+<!-- {"label":"§ 18","id":"NOR40273292","since":"2025-12-30","amended_by":"BGBl. I Nr. 109/2025"} -->
 
 § 18. (1) Tabakerzeugnisse, die den Bestimmungen der §§ 4a bis 8 und den auf Grund dieser erlassenen Verordnungen nicht entsprechen, dürfen bis 30. September 2003 vermarktet werden.
 (2) In Abweichung zu Abs. 1 dürfen von Zigaretten verschiedene Tabakerzeugnisse, die den Bestimmungen der §§ 4a bis 8 und den auf Grund dieser erlassenen Verordnungen nicht entsprechen, bis 30. September 2004 vermarktet werden.
@@ -608,6 +608,7 @@ ist bis zum 20. Mai 2017 zulässig.
 (14) Bei neuartigen Tabakerzeugnissen hat die Meldung zur Zulassung gemäß § 10a spätestens sechs Monate vor dem beabsichtigten Inverkehrbringen zu erfolgen.
 (15) § 12 Abs. 1 Z 4 tritt mit 1. November 2019 in Kraft. § 13 a und § 13 b Abs. 4 treten mit 31. Oktober 2019 außer Kraft.
 (16) § 1 Z 13, § 5b Abs. 1 samt Überschrift, § 8b Abs. 6, § 18 Abs. 16 sowie § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2025 treten mit dem der Kundmachung folgenden Tag in Kraft. Erhitzte Tabakerzeugnisse, die den §§ 5b Abs. 1 und 8b Abs. 6 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 36/2025 nicht entsprechen und bereits vor Inkrafttreten dieses Bundesgesetzes in Verkehr gebracht wurden, dürfen noch bis zum Ablauf des 31. Mai 2026 verkauft werden.
+(17) § 1 Z 1c und § 10a samt Überschrift treten mit 1. Jänner 2026 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40200913","since":"2018-04-25","amended_by":"BGBl. I Nr. 13/2018"} -->
