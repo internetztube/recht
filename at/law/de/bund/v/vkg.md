@@ -255,7 +255,7 @@ angetreten werden. In diesem Fall hat der Arbeitnehmer dies dem Arbeitgeber eins
 § 9a. Der Arbeitnehmer kann bei Inanspruchnahme einer Karenz nach §§ 2, 3, 5, 6 oder 9 bis spätestens drei Monate vor Ende der Karenz seinen vorzeitigen Austritt aus dem Arbeitsverhältnis erklären. Dauert die Karenz weniger als drei Monate hat der Arbeitnehmer seinen vorzeitigen Austritt spätestens zwei Monate vor dem Ende der Karenz zu erklären.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40274706","since":"2024-07-05","amended_by":"BGBl. I Nr. 100/2025"} -->
+<!-- {"label":"§ 10","id":"NOR40274708","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Abschnitt 5**
 **Sonderbestimmungen für Bedienstete des öffentlichen Dienstes**
@@ -353,7 +353,7 @@ liegen.
 - 4. im übrigen der Bundesminister für Arbeit und Soziales, hinsichtlich der Befreiung von Bundesverwaltungsabgaben im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40262509","since":"2024-07-05","amended_by":"BGBl. I Nr. 64/2024"} -->
+<!-- {"label":"§ 14","id":"NOR40274707","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Inkrafttreten**
 § 14. (1) § 8 Abs. 2 bis 5, § 8 Abs. 6 zweiter Satz, § 9 Abs. 1, §§ 12 und 13 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -387,6 +387,9 @@ liegen.
 (22) § 2 Abs. 1, 1a und 5a, § 3 Abs. 1 und 2, § 4 Abs. 1, 3, 4 und 6a, § 7d samt Überschrift, § 8e Abs. 1 und 2, § 9 Abs. 1 und § 10 Abs. 6, 6a und 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023, treten mit 1. November 2023 in Kraft und sind auf Väter (Adoptiv- oder Pflegeväter) anzuwenden, deren Kinder ab diesem Zeitpunkt geboren (adoptiert oder in unentgeltliche Pflege genommen) werden.
 (23) § 8 Abs. 1, § 8a, § 8d Abs. 1, § 8f Abs. 2 und § 10 Abs. 10, 13, 14, 17 und 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 treten mit 1. November 2023 in Kraft und sind auf Väter (Adoptiv- oder Pflegeväter) anzuwenden, die die Absicht der Elternteilzeit ab dem 1. November 2023 ihrem Arbeitgeber bekannt geben.
 (24) § 7c in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024 tritt mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
+(25) In der Fassung der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, treten in Kraft:
+- 1. § 10 Abs. 9a mit 5. Juli 2024,
+- 2. § 10 Abs. 1 Z 3 mit dem der Kundmachung folgenden Tag.
 
 ## Art. 18
 <!-- {"label":"Art. 18","id":"NOR12104239","since":"1990-01-01"} -->
