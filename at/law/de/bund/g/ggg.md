@@ -1254,7 +1254,7 @@ Mit diesem Bundesgesetz wird die Richtlinie 2012/17/EU zur Änderung der Richtli
 § 1. Verordnungen zur Vollziehung dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Gleiches gilt für Richtlinien und sonstige organisatorische und technische Maßnahmen zur Vorbereitung der zeitgerechten Umsetzung dieses Bundesgesetzes. Die Verordnungen und Richtlinien dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Wirksamkeit gesetzt werden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40263867","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
+<!-- {"label":"Art. 6","id":"NOR40273744","since":"2025-12-30","amended_by":"BGBl. I Nr. 112/2025"} -->
 
 **ARTIKEL VI**
 **In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen**
@@ -1371,6 +1371,7 @@ Mit diesem Bundesgesetz wird die Richtlinie 2012/17/EU zur Änderung der Richtli
 - 81. Tarifpost 12 lit. c Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 182/2023 tritt mit 17. Februar 2024 in Kraft. § 31a ist auf Tarifpost 12 lit. c Z 1 mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung die für Dezember 2020 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex ist, wobei die Z 75 anzuwenden ist.
 - 82. §§ 25a bis 25c in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2024 treten am Tag nach der Verlautbarung in Kraft. Die Bestimmungen treten am 1. Juli 2026 außer Kraft, sind aber auf Fälle weiterhin anzuwenden, in denen der Grundbuchsantrag vor diesem Zeitpunkt bei Gericht einlangt, und im Fall des § 25a Abs. 3 unter den dort genannten Voraussetzungen auch danach. Die Einnahmenminderungen wirken sich nicht nachteilig auf die in der UG 13 ausgabenseitig zur Verfügung stehenden Budgetmittel aus.
 - 83. §§ 15 Abs. 6, 15a samt Überschrift, 18 Abs. 2 Z 1 und 19a in der Fassung der VerbandsklagenRichtlinie-Umsetzungs-Novelle, BGBl. I Nr. 85/2024, treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+- 84. Die Anmerkung 5 zur Tarifpost 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2025 tritt mit 1. Jänner 2026 in Kraft und ist auf Verfahren anzuwenden, bei denen die Klage nach dem 31. Dezember 2025 und vor dem 1. Jänner 2031 bei Gericht eingebracht wird. § 31a ist auf die mit Bundesgesetz BGBl. I Nr. 112/2025 geregelten Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung die für November 2024 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex ist. Die Anmerkung 5 zur Tarifpost 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2025 tritt mit Ablauf des 31. Dezember 2033 außer Kraft.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40137632","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
