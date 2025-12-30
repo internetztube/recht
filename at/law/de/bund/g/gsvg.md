@@ -5643,6 +5643,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 **Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 105/2025**
 § 423. Die §§ 61 samt Überschrift, 61a erster Satz, 83 Abs. 8, 132 Abs. 5, Abs. 6 erster Satz und Z 2 sowie Abs. 7 und 421 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2025 treten mit 1. Jänner 2026 in Kraft.
 
+## § 424
+<!-- {"label":"§ 424","id":"NOR40275053","since":"2025-12-30","amended_by":"BGBl. I Nr. 107/2025"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 107/2025**
+§ 424. Die §§ 7a und 229h in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2025 treten mit 1. Jänner 2026 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
