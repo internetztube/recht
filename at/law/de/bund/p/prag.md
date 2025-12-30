@@ -35,22 +35,23 @@ language_status: "official"
 (3) Abs. 1 und 2 gelten nicht für Versteigerungen sowie für Kunstgegenstände und Antiquitäten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12078389","since":"1992-06-01"} -->
+<!-- {"label":"§ 3","id":"NOR40273254","since":"2025-12-30","amended_by":"BGBl. I Nr. 102/2025"} -->
 
-§ 3. (1) Der Bundesminister für wirtschaftliche Angelegenheiten hat durch Verordnung anzuordnen, daß bestimmte Unternehmer die Preise ihrer typischen Leistungen auszuzeichnen haben, wenn dies zur Sicherung der Möglichkeit des raschen und einfachen Preisvergleichs oder aus sonstigem Interesse der Verbraucher erforderlich ist. Dies ist insbesondere dann anzunehmen, wenn eine Untersuchung gemäß § 5 des Preisgesetzes 1992 ergibt, daß mehrere Unternehmer eine ungerechtfertigte Preispolitik verfolgen (§ 5 Abs. 5 des Preisgesetzes 1992).
+§ 3. (1) Der Bundesminister für Wirtschaft, Energie und Tourismus hat durch Verordnung anzuordnen, daß bestimmte Unternehmer die Preise ihrer typischen Leistungen auszuzeichnen haben, wenn dies zur Sicherung der Möglichkeit des raschen und einfachen Preisvergleichs oder aus sonstigem Interesse der Verbraucher erforderlich ist. Dies ist insbesondere dann anzunehmen, wenn eine Untersuchung gemäß § 5 des Preisgesetzes 1992 ergibt, daß mehrere Unternehmer eine ungerechtfertigte Preispolitik verfolgen (§ 5 Abs. 5 des Preisgesetzes 1992).
 (2) Erbringen andere als die in einer Verordnung gemäß Abs. 1 genannten Unternehmer Leistungen, deren Preise gemäß dieser Verordnung auszuzeichnen sind, so haben auch diese Unternehmer die Preise dieser Leistungen auszuzeichnen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12078390","since":"1992-06-01"} -->
+<!-- {"label":"§ 4","id":"NOR40273255","since":"2025-12-30","amended_by":"BGBl. I Nr. 102/2025"} -->
 
 **Art der Auszeichnung**
 § 4. (1) Die Preise sichtbar ausgestellter Sachgüter sind so auszuzeichnen, daß ein durchschnittlich aufmerksamer Betrachter sie leicht lesen und zuordnen kann. Dies gilt auch für Sachgüter, die durch Automaten vertrieben werden.
+(1a) Die leichte Lesbarkeit der Preisauszeichnung wird in Regalen in Selbstbedienungsbetrieben vermutet, wenn der Verkaufspreis einer Schriftgröße von 8 Millimetern und der Grundpreis einer Schriftgröße von 4 Millimetern entspricht. Bei digitaler Preisauszeichnung wird die leichte Lesbarkeit des Grundpreises bei einer Schriftgröße von 3,5 Millimetern vermutet. Ist die Schriftgröße des Verkaufspreises größer als 8 Millimeter, so hat die Schriftgröße des Grundpreises 50% der Schriftgröße des Verkaufspreises zu betragen.
 (2) Die Preise anderer als im Abs. 1 genannter Sachgüter und von Leistungen sind durch Verzeichnisse auszuzeichnen. Die Preisverzeichnisse für Leistungen sind im Geschäftslokal deutlich sichtbar anzubringen. Die Preisverzeichnisse für Sachgüter können auch im Geschäftslokal aufgelegt oder dem Kunden zur Einsicht zur Verfügung gestellt werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12078391","since":"1992-06-01"} -->
+<!-- {"label":"§ 5","id":"NOR40273256","since":"2025-12-30","amended_by":"BGBl. I Nr. 102/2025"} -->
 
-§ 5. Der Bundesminister für wirtschaftliche Angelegenheiten hat durch Verordnung zu bestimmen, daß bestimmte Unternehmer die Preise für bestimmte Sachgüter und Leistungen so auszuzeichnen haben, daß sie sowohl innerhalb als auch von außerhalb der Betriebsstätte deutlich lesbar sind, wenn dies zweckmäßig ist, um den Kunden rechtzeitig vor seiner Entscheidung über den Erwerb des Sachgutes oder die Inanspruchnahme der Leistung über den Preis zu informieren.
+§ 5. Der Bundesminister für Wirtschaft, Energie und Tourismus hat durch Verordnung zu bestimmen, daß bestimmte Unternehmer die Preise für bestimmte Sachgüter und Leistungen so auszuzeichnen haben, daß sie sowohl innerhalb als auch von außerhalb der Betriebsstätte deutlich lesbar sind, wenn dies zweckmäßig ist, um den Kunden rechtzeitig vor seiner Entscheidung über den Erwerb des Sachgutes oder die Inanspruchnahme der Leistung über den Preis zu informieren.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12078392","since":"1992-06-01"} -->
@@ -91,11 +92,11 @@ language_status: "official"
 (3) Unternehmer, die Sachgüter anbieten, für deren Entsorgung sie gesondert Kosten verrechnen, haben auch diese in der in § 4 Abs. 1 bezeichneten Art auszuzeichnen.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40009456","since":"2000-09-01","amended_by":"BGBl. I Nr. 55/2000"} -->
+<!-- {"label":"§ 10a","id":"NOR40273257","since":"2025-12-30","amended_by":"BGBl. I Nr. 102/2025"} -->
 
 § 10a. (1) Bei Sachgütern, die nach Volumen, Gewicht, Länge oder Fläche angeboten werden, ist neben dem Verkaufspreis auch der Preis je Maßeinheit (Grundpreis) auszuzeichnen, sofern im Folgenden nicht anderes bestimmt ist.
 (2) Bei Sachgütern, die in Anwesenheit des Verbrauchers abgewogen oder abgemessen werden und die nicht vorher verpackt werden (in losem Zustand zum Verkauf angebotene Sachgüter), ist lediglich der Grundpreis auszuzeichnen.
-(3) Die Maßeinheit, auf die sich der Grundpreis bezieht, ist jeweils 1 Kilogramm, 1 Liter, 1 Meter, 1 Quadratmeter oder 1 Kubikmeter, sofern in einer Verordnung gemäß § 10c Abs. 3 nicht anderes bestimmt ist.
+(3) Die Maßeinheit, auf die sich der Grundpreis bezieht, ist jeweils 1 Kilogramm, 1 Liter, 1 Meter, 1 Quadratmeter oder 1 Kubikmeter, sofern in einer Verordnung gemäß § 10c Abs. 3 nicht anderes bestimmt ist. Die Bezugsgrößen sind innerhalb einer Betriebsstätte bei den jeweiligen Produktgruppen einheitlich auszuweisen.
 (4) Die Auszeichnung des Grundpreises kann entfallen, wenn dieser mit dem Verkaufspreis übereinstimmt.
 (5) Bei Sachgütern, bei denen das Abtropfgewicht anzugeben ist, ist der Grundpreis auf das angegebene Abtropfgewicht zu beziehen.
 
@@ -118,15 +119,15 @@ language_status: "official"
 sind zur Auszeichnung des Grundpreises im Sinne des § 10a nicht verpflichtet.
 
 ## § 10c
-<!-- {"label":"§ 10c","id":"NOR40009459","since":"2000-09-01","amended_by":"BGBl. I Nr. 55/2000"} -->
+<!-- {"label":"§ 10c","id":"NOR40273258","since":"2025-12-30","amended_by":"BGBl. I Nr. 102/2025"} -->
 
-§ 10c. (1) Der Bundesminister für Wirtschaft und Arbeit hat durch Verordnung Lebensmittel oder Gruppen von Lebensmitteln festzulegen, bei denen die Auszeichnung des Grundpreises im Sinne des § 10a nicht erforderlich ist, weil eine solche Grundpreisauszeichnung auf Grund der Beschaffenheit oder Zweckbestimmung der Sachgüter nicht sinnvoll oder geeignet ist, bei den Verbrauchern zu Verwechslungen zu führen.
-(2) Der Bundesminister für Wirtschaft und Arbeit hat durch Verordnung
+§ 10c. (1) Der Bundesminister für Wirtschaft, Energie und Tourismus hat durch Verordnung Lebensmittel oder Gruppen von Lebensmitteln festzulegen, bei denen die Auszeichnung des Grundpreises im Sinne des § 10a nicht erforderlich ist, weil eine solche Grundpreisauszeichnung auf Grund der Beschaffenheit oder Zweckbestimmung der Sachgüter nicht sinnvoll oder geeignet ist, bei den Verbrauchern zu Verwechslungen zu führen.
+(2) Der Bundesminister für Wirtschaft, Energie und Tourismus hat durch Verordnung
 - 1. andere Sachgüter als Lebensmittel,
 - 2. Sachgüter, die nach Stück angeboten werden,
 zu bezeichnen, bei denen der Grundpreis im Sinne des § 10a auszuzeichnen ist, wenn dies zur besseren Information der Verbraucher und für einen leichten und sicheren Preisvergleich durch die Verbraucher erforderlich ist.
-(3) Der Bundesminister für Wirtschaft und Arbeit kann durch Verordnung für Sachgüter, bei denen der Grundpreis im Sinne des § 10a auszuzeichnen ist, eine einzige andere Mengeneinheit als 1 Kilogramm, 1 Liter, 1 Meter, 1 Quadratmeter oder 1 Kubikmeter als Bezugsgröße für die Auszeichnung des Grundpreises festlegen, wenn diese andere Mengeneinheit für diese Sachgüter üblich ist und allgemein verwendet wird.
-(4) Der Bundesminister für Wirtschaft und Arbeit kann durch Verordnung neben den Unternehmern gemäß § 10b Abs. 3 weitere Unternehmer von der Pflicht zur Auszeichnung des Grundpreises im Sinne des § 10a ausnehmen, bei denen die Auszeichnung des Grundpreises auf Grund der Zahl der zum Verkauf angebotenen Erzeugnisse, der Verkaufsfläche, der Art des Verkaufsortes, der Bedingungen für bestimmte Handelsformen, bei denen das Erzeugnis für den Verbraucher nicht unmittelbar zugänglich ist, oder bestimmter Formen der Geschäftstätigkeit, wie bestimmte Arten mobiler Geschäfte, eine übermäßige Belastung für diese Unternehmen darstellen würde.
+(3) Der Bundesminister für Wirtschaft, Energie und Tourismus kann durch Verordnung für Sachgüter, bei denen der Grundpreis im Sinne des § 10a auszuzeichnen ist, eine einzige andere Mengeneinheit als 1 Kilogramm, 1 Liter, 1 Meter, 1 Quadratmeter oder 1 Kubikmeter als Bezugsgröße für die Auszeichnung des Grundpreises festlegen, wenn diese andere Mengeneinheit für diese Sachgüter üblich ist und allgemein verwendet wird.
+(4) Der Bundesminister für Wirtschaft, Energie und Tourismus kann durch Verordnung neben den Unternehmern gemäß § 10b Abs. 3 weitere Unternehmer von der Pflicht zur Auszeichnung des Grundpreises im Sinne des § 10a ausnehmen, bei denen die Auszeichnung des Grundpreises auf Grund der Zahl der zum Verkauf angebotenen Erzeugnisse, der Verkaufsfläche, der Art des Verkaufsortes, der Bedingungen für bestimmte Handelsformen, bei denen das Erzeugnis für den Verbraucher nicht unmittelbar zugänglich ist, oder bestimmter Formen der Geschäftstätigkeit, wie bestimmte Arten mobiler Geschäfte, eine übermäßige Belastung für diese Unternehmen darstellen würde.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12078397","since":"1992-06-01"} -->
@@ -151,10 +152,10 @@ zu bezeichnen, bei denen der Grundpreis im Sinne des § 10a auszuzeichnen ist, w
 (2) Die §§ 9 und 12 Abs. 2 gelten auch für Anbote und Kostenvoranschläge.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40009461","since":"2000-09-01","amended_by":"BGBl. I Nr. 55/2000"} -->
+<!-- {"label":"§ 14","id":"NOR40273259","since":"2025-12-30","amended_by":"BGBl. I Nr. 102/2025"} -->
 
 **Sonderregelungen**
-§ 14. Der Bundesminister für Wirtschaft und Arbeit hat durch Verordnung eine von den §§ 4 und 6 bis 8 abweichende Art oder einen von den §§ 9 bis 13 abweichenden Inhalt der Preisauszeichnung festzulegen, wenn
+§ 14. Der Bundesminister für Wirtschaft, Energie und Tourismus hat durch Verordnung eine von den §§ 4 und 6 bis 8 abweichende Art oder einen von den §§ 9 bis 13 abweichenden Inhalt der Preisauszeichnung festzulegen, wenn
 - 1. dies zur Ermöglichung eines leichten und sicheren Preisvergleichs erforderlich und nach der Übung des geschäftlichen Verkehrs tunlich ist oder
 - 2. die in den §§ 4 und 6 bis 12 vorgesehene Preisauszeichnung für die Unternehmer eine übermäßige Erschwerung wäre und ein leichter und sicherer Preisvergleich nicht nennenswert beeinträchtigt wird.
 
@@ -176,7 +177,7 @@ zu bezeichnen, bei denen der Grundpreis im Sinne des § 10a auszuzeichnen ist, w
 (3) Die mit der Überwachung der Einhaltung der Preisauszeichnungspflicht beauftragten Organe dürfen Geschäftsräume während der Öffnungszeiten betreten, um die zur Erfüllung ihrer Aufgabe notwendigen Erhebungen durchzuführen. Dabei ist jede nicht unbedingt notwendige Störung oder Behinderung des Geschäftsbetriebes oder Betriebsablaufes zu vermeiden. Unternehmer sind verpflichtet, die mit der Überwachung der Einhaltung der Preisauszeichnungspflicht beauftragten Organe zu unterstützen, auf Verlangen die für ihre Aufgabenerfüllung erforderlichen Auskünfte zu erteilen und gegebenenfalls Unterlagen über die Einhaltung des § 9a bereitzuhalten.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40245443","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
+<!-- {"label":"§ 17","id":"NOR40273260","since":"2025-12-30","amended_by":"BGBl. I Nr. 102/2025"} -->
 
 **Inkrafttreten**
 § 17. (1) Dieses Bundesgesetz tritt mit dem ersten Tag des dritten Monats in Kraft, der auf seine Kundmachung folgt.
@@ -190,6 +191,7 @@ zu bezeichnen, bei denen der Grundpreis im Sinne des § 10a auszuzeichnen ist, w
 (9) § 9 Abs. 5 und § 13 Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2011 treten mit dem Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
 (10) § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2016 tritt mit Ablauf eines Monats nach der Kundmachung in Kraft. § 7 zweiter und dritter Satz sind auch auf Verträge anzuwenden, die vor diesem Zeitpunkt abgeschlossen wurden. Gleichzeitig tritt § 8 außer Kraft.
 (11) Die §§ 9a, 16, 21 und 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(12) § 3 Abs. 1, § 4 Abs. 1a, § 5, § 10a Abs. 3, § 10c Abs. 1 bis 4, § 14 sowie § 20 Z 1 und Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. I 102/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12078404","since":"1992-06-01"} -->
@@ -207,12 +209,12 @@ zu bezeichnen, bei denen der Grundpreis im Sinne des § 10a auszuzeichnen ist, w
 (4) Hinsichtlich der Pflicht zur doppelten Währungsangabe im Sinne des Euro-Währungsangabengesetzes, BGBl. I Nr. 110/1999, in der jeweils geltenden Fassung findet weiterhin § 1 des Preisauszeichnungsgesetzes 1992 in der Stammfassung, BGBl. Nr. 146/1992, Anwendung.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12078406","since":"1992-06-01"} -->
+<!-- {"label":"§ 20","id":"NOR40273261","since":"2025-12-30","amended_by":"BGBl. I Nr. 102/2025"} -->
 
 **Vollziehung**
 § 20. Mit der Vollziehung dieses Bundesgesetzes ist
-- 1. hinsichtlich des § 19 Abs. 1 und 2 je nach ihrem Zuständigkeitsbereich der Bundesminister für Inneres und der Bundesminister für wirtschaftliche Angelegenheiten,
-- 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für wirtschaftliche Angelegenheiten
+- 1. hinsichtlich des § 19 Abs. 1 und 2 je nach ihrem Zuständigkeitsbereich der Bundesminister für Inneres und der Bundesminister für Wirtschaft, Energie und Tourismus,
+- 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für Wirtschaft, Energie und Tourismus
 betraut.
 
 ## § 21
