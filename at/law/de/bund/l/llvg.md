@@ -143,7 +143,7 @@ zu absolvieren.
 (6) Die Zeit der Freistellungen ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40267087","since":"2024-12-28","amended_by":"BGBl. I Nr. 155/2024"} -->
+<!-- {"label":"§ 8","id":"NOR40274499","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Dienstpflichten**
 § 8. (1) Die Landesvertragslehrperson ist zur gewissenhaften und engagierten Wahrnehmung der pädagogischen Kernaufgaben und zur sorgfältigen Erfüllung der sonstigen sich aus der lehramtlichen Stellung ergebenden Aufgaben verpflichtet.
@@ -186,7 +186,7 @@ Ein volle Lehrverpflichtung (§ 8 Abs. 3; §§ 43, 53, 55 und 57 LLDG 1985) ents
 - 3. zweiundzwanzig Wochenstunden (sowie zwei Wochenstunden im Sinne des Abs. 3 dritter Satz), wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte mindestens 60,000 Vollbeschäftigungsäquivalente beträgt.
 Eine Bestellung zur verwaltungsmäßigen Unterstützung und Vertretung der Schulleitung ist nur an einer selbständig geführten mittleren Schule zulässig, die mindestens acht Klassen aufweist und an der kein Abteilungsvorstand bestellt ist; eine Bestellung ist auch zulässig zur Unterstützung und Vertretung einer Schulleitung, wenn diese mehrere solcher Schulen umfasst und diese insgesamt mindestens acht Klassen aufweisen. Die Bestellung mehrerer Personen an einer Schule (zur Unterstützung und Vertretung einer Leitungsfunktion) ist unzulässig. Gruppen im Rahmen des Betreuungsteiles ganztägiger Schulformen und vergleichbarer Betreuungsteile sind bei der Ermittlung der Zahl der Klassen nicht zu berücksichtigen.
 (18) Landesvertragslehrpersonen, die die Zuordnungsvoraussetzungen durch den Erwerb des akademischen Grades Bachelor of Education (zur Erlangung eines der Verwendung entsprechenden Lehramtes) erfüllen, sind verpflichtet, binnen acht Jahren ab dem Zeitpunkt der erstmaligen Anstellung das auf ihr Bachelorstudium aufbauenden Masterstudiums erfolgreich abzuschließen. Im Falle des § 3 Abs. 5 ist die Verpflichtung innerhalb von acht Jahren ab Beendigung der Ausbildungsphase (§ 7 Abs. 3) zu erfüllen. Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG, einer Karenz nach dem MSchG oder dem VKG sind auf die Fristen nicht anzurechnen.
-(19) Bei Landesvertragslehrpersonen an Berufsschulen darf aus Gründen der Schulorganisation die Grenze des Abs. 5 überschritten werden. Das landesgesetzlich zuständige Organ kann für die Wahrnehmung von Tätigkeiten im Rahmen der Verbesserung der Eingliederung von benachteiligten Personen mit persönlichen Vermittlungshindernissen in das Berufsleben (§ 11a und § 11b des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 298/1990) und im Rahmen von Projekten der Qualitätssicherung die Unterrichtsverpflichtung um bis zu vier Wochenstunden vermindern; weiters können Beratungsstunden im Sinne des Abs. 4 für solche Tätigkeiten verwendet werden.
+(19) Bei Landesvertragslehrpersonen an Berufsschulen darf aus Gründen der Schulorganisation die Grenze des Abs. 5 überschritten werden. Das landesgesetzlich zuständige Organ kann für die Wahrnehmung von Tätigkeiten im Rahmen der Verbesserung der Eingliederung von benachteiligten Personen mit persönlichen Vermittlungshindernissen in das Berufsleben (§ 18 und § 19 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. I Nr. 42/2024) und im Rahmen von Projekten der Qualitätssicherung die Unterrichtsverpflichtung um bis zu vier Wochenstunden vermindern; weiters können Beratungsstunden im Sinne des Abs. 4 für solche Tätigkeiten verwendet werden.
 (20) Landesvertragslehrpersonen dürfen für Erziehertätigkeiten bis zum halben Ausmaß ihrer Unterrichtsverpflichtung herangezogen werden. Soweit in den folgenden Ziffern nicht anderes bestimmt wird, ist die Erziehertätigkeit je Beschäftigungsstunde in der Woche mit 0,6 Wochenstunden (an Sonn- und Feiertagen mit 0,9 Wochenstunden) auf die Unterrichtsverpflichtung anzurechnen.
 - 1. Der neunstündige Zeitraum eines dem dienstplanmäßigen Wecken der von der Vertragslehrperson zu betreuenden Jugendlichen vorangehenden Nachtdienstes ist mit 2,7 Wochenstunden auf die Unterrichtsverpflichtung anzurechnen.
 - 2. Abweichend von Z 1 ist ein Nachtdienst, der
@@ -429,13 +429,13 @@ an Dienstleistung entfallen.
 (2) Der Vertragslehrperson gebührt für die Leitung einer mehrtägigen Schulveranstaltung mit einer mindestens viertägigen Dauer eine Abgeltung von 261,5 €.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40249849","since":"2023-09-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 26","id":"NOR40274507","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Kündigung**
 § 26. (1) Ein Grund, der den Dienstgeber zur Kündigung berechtigt, liegt auch vor, wenn die Landesvertragslehrperson aus Gründen, die sie zu vertreten hat oder die in ihrer Person gelegen sind,
 - 1. das in § 3 Abs. 2 Z 2 vorgeschriebene Masterstudium nicht innerhalb von acht Jahren ab dem Zeitpunkt der erstmaligen Anstellung erfolgreich absolviert hat,
 - 2. das in § 3 Abs. 2 Z 2 vorgeschriebene Masterstudium in den Fällen des § 7 Abs. 2 Z 2 lit. c nicht innerhalb von acht Jahren ab der Beendigung der Ausbildungsphase erfolgreich absolviert hat,
-- 3. die ergänzende Lehramtsausbildung (§ 3 Abs. 3 Z 3) entgegen der gemäß § 3 Abs. 4 übernommenen Verpflichtung nicht innerhalb von acht Jahren ab Beginn des Dienstverhältnisses erfolgreich absolviert hat oder
+- 3. die ergänzende Lehramtsausbildung (§ 3 Abs. 3 Z 3 und Abs. 3a Z 3) entgegen der gemäß § 3 Abs. 4 übernommenen Verpflichtung nicht innerhalb von acht Jahren ab Beginn des Dienstverhältnisses erfolgreich absolviert hat oder
 - 4. das in § 7 Abs. 2 Z 2 lit. b oder c vorgeschriebene Studium nicht innerhalb von acht Jahren ab Beginn des Dienstverhältnisses erfolgreich absolviert hat.
 Auf die Achtjahresfrist ist § 32 Abs. 3 VBG sinngemäß anzuwenden.
 (2) Der Dienstgeber kann ein befristetes Dienstverhältnis im ersten Dienstjahr schriftlich kündigen, wenn die Landesvertragslehrperson den im allgemeinen erzielbaren angemessenen Arbeitserfolg trotz Ermahnungen nicht erreicht, sofern nicht die Entlassung in Frage kommt.
@@ -506,7 +506,7 @@ sowie § 22 Abs. 4 bis 6 des Land- und forstwirtschaftlichen Landeslehrpersonen-
 § 30. Mit dem Inkrafttreten dieses Bundesgesetzes wird das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, aufgehoben.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40271015","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 31","id":"NOR40274508","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 § 31. (1) Dieses Bundesgesetz tritt am 1. September 1969 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
@@ -589,6 +589,12 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 1. § 19 Abs. 1, § 20 Abs. 4 bis 7, § 21 Abs. 2, § 22 Abs. 2, § 23 Abs. 2, § 24 Abs. 4 und § 25 mit 1. Jänner 2025;
 - 2. § 8 Abs. 3 mit dem der Kundmachung folgenden Tag.
 (34) § 3 Abs. 3a, 4 und 8, § 7 Abs. 1 und 2 sowie die Überschrift zu § 10 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
+(35) In der Fassung der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, treten in Kraft:
+- 1. § 3 Abs. 6 in der Fassung der Z 7 sowie § 32 Abs. 1 und 2 mit 1. April 2025,
+- 2. § 3 Abs. 2, 2b, 3, 5, 6 in der Fassung der Z 6 und Abs. 8 mit 1. September 2025,
+- 3. § 2 Abs. 15 und 16 mit 1. Jänner 2026,
+- 4. § 19 Abs. 1, § 20 Abs. 4 bis 7, § 21 Abs. 2, § 22 Abs. 2, § 23 Abs. 2, § 24 Abs. 4 und § 25 mit 1. Juli 2026,
+- 5. § 8 Abs. 19 und § 26 Abs. 1 Z 3 mit dem der Kundmachung folgenden Tag.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40274509","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
