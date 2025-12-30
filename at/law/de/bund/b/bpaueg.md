@@ -156,7 +156,7 @@ im Jahr 2011 in Höhe von 14 082 900 Euro.
 § 14. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40249219","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 15","id":"NOR40274647","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **In-Kraft-Treten**
 § 15. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2007 in Kraft.
@@ -170,6 +170,7 @@ im Jahr 2011 in Höhe von 14 082 900 Euro.
 - 1. § 2 Abs. 4 und § 16 Z 1 mit 29. Jänner 2020,
 - 2. § 5 Abs. 3 mit dem der Kundmachung folgenden Tag.
 (9) § 5 Abs. 3 in der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(10) § 2 Abs. 4 und § 16 Z 1 in der Fassung der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, treten mit 1. April 2025 in Kraft.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40274648","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
