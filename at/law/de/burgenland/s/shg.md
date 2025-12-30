@@ -152,12 +152,13 @@ nicht oder nicht mehr in der Lage sind selbständig einen eigenen Haushalt zu f�
 (2) Auf Hilfeleistungen gemäß Abs. 1 Z 2 und 3 hat der Hilfesuchende einen Rechtsanspruch. Die Hilfe zum Lebensunterhalt gemäß Abs. 1 Z 1 und die Hilfe in besonderen Lebenslagen gemäß Abs. 1 Z 4 erbringt das Land als Träger von Privatrechten; auf diese Hilfeleistungen besteht kein Rechtsanspruch. Empfang, Form und Weise der Leistung sind unter Bedachtnahme auf ihre bestmögliche Wirksamkeit in der kostengünstigsten Weise zu bestimmen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40026452","since":"2024-10-01"} -->
+<!-- {"label":"§ 10","id":"LBG40028979","since":"2025-12-30","amended_by":"LGBl. Nr. 108/2025"} -->
 
 **§ 10**
 **Lebensunterhalt**
 (1) Der Hilfe suchenden Person kann Hilfe zum Lebensunterhalt nach Maßgabe der §§ 5 und 13 Bgld. SUG gewährt werden, soweit in diesem Gesetz nicht anderes bestimmt ist.
 (2) Bei stationärer Unterbringung in Einrichtungen gemäß § 15 Abs. 1 kann der Hilfe suchenden Person in den Monaten Juni und Dezember zusätzlich zur Leistung gemäß Abs. 1 eine Bekleidungsbeihilfe bis zur Höhe von 30% des Netto-Ausgleichszulagenrichtsatzes für Alleinstehende (§ 293 Abs. 1 lit. a sublit. bb Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2023) gewährt werden, sofern die Anschaffung von Kleidungsstücken nicht durch das Einkommen des Hilfeempfängers gemäß § 7 sichergestellt ist.
+(3) Bei der Bemessung der Hilfe zum Lebensunterhalt nach Maßgabe der Bestimmungen der §§ 5 und 13 Bgld. SUG sind Ersparnisse bis zu einem Freibetrag in Höhe des Sechsfachen des Höchstsatzes nach § 13 Abs. 2 Z 1 Bgld. SUG (Schonvermögen) zu berücksichtigen und nicht zu verwerten.
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG40026453","since":"2024-10-01"} -->
@@ -211,11 +212,11 @@ nicht oder nicht mehr in der Lage sind selbständig einen eigenen Haushalt zu f�
 (5) Es können durch den Träger der Sozialhilfe nur Kosten für Leistungen durch Einrichtungen gemäß Abs. 1 Z 1 und Organisationen, mit denen ein Vertragsverhältnis mit dem Land besteht, übernommen werden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40026457","since":"2024-10-01"} -->
+<!-- {"label":"§ 15","id":"LBG40028980","since":"2025-12-30","amended_by":"LGBl. Nr. 108/2025"} -->
 
 **§ 15**
 **Unterbringung in Einrichtungen**
-(1) Der Lebensbedarf kann mit Zustimmung des Hilfesuchenden (des gesetzlichen Vertreters oder Erwachsenenvertreters) durch stationäre Unterbringung in Einrichtungen, die über eine Bewilligung nach dem Bgld. SEG 2023 verfügen und mit denen eine Kostenvereinbarung nach § 27 Bgld. SEG 2023 abgeschlossen wurde oder in vergleichbaren bewilligten Einrichtungen anderer Bundesländer, wenn die Hilfe suchende Person auf Grund ihres körperlichen, intellektuellen oder seelischen Zustandes oder auf Grund der familiären und häuslichen Verhältnisse nicht imstande ist, ein selbständiges und unabhängiges Leben zu führen oder wenn sie besonderer Pflege bedarf.
+(1) Der Lebensbedarf kann mit Zustimmung des Hilfesuchenden (des gesetzlichen Vertreters oder Erwachsenenvertreters) durch stationäre Unterbringung in Einrichtungen, die über eine Bewilligung nach dem Bgld. SEG 2023 verfügen und mit denen eine Kostenvereinbarung nach § 27 Bgld. SEG 2023 abgeschlossen wurde oder in vergleichbaren bewilligten Einrichtungen anderer Bundesländer, gesichert werden, wenn die Hilfe suchende Person auf Grund ihres körperlichen, intellektuellen oder seelischen Zustandes oder auf Grund der familiären und häuslichen Verhältnisse nicht imstande ist, ein selbständiges und unabhängiges Leben zu führen oder wenn sie besonderer Pflege bedarf.
 (2) Es ist darauf Bedacht zu nehmen, dass vor Gewährung der Maßnahme der Unterbringung in einer Langzeitpflegeeinrichtung die mobile Pflege und Betreuung sowie die teilstationäre Pflege und Betreuung entsprechend den Pflege- und Betreuungserfordernissen des Hilfesuchenden ausgeschöpft wurden und die tatsächliche Notwendigkeit der Unterbringung vorliegt.
 (3) Die tatsächliche Notwendigkeit der Unterbringung wird bei Hilfesuchenden, die zumindest Pflegegeld der Stufe 4 beziehen, angenommen. Bei Personen, die nach den pflegegeldrechtlichen Bestimmungen ein Pflegegeld der Stufe 0 bis 3 oder von einem anderen Staat beziehen oder bei denen das Verfahren der Pflegegeldeinstufung noch nicht abgeschlossen ist, ist zur Beurteilung der tatsächlichen Notwendigkeit der Unterbringung sowie der Pflege- und Betreuungserfordernisse ein pflegerisches oder ärztliches, in schwerwiegenden medizinischen Fällen jedenfalls durch ein ärztliches Gutachten sowie im Falle einer sozialen Indikation ein sozialarbeiterisches Gutachten einzuholen.
 (4) Wenn Umstände im Sinne des Abs. 3 vorliegen, die eine sofortige Leistung zur Vermeidung oder Überwindung einer unmittelbar drohenden oder bereits bestehenden Notlage erforderlich machen, können die Kosten für die Unterbringung vorläufig auf Basis der Pflegegeldstufe 4 bis zur Wirksamkeit eines rechtskräftigen Pflegegeldbescheides oder bis zum Abschluss eines Pflegegelderhöhungsverfahrens vom Land übernommen werden; ab Wirksamkeit des rechtskräftigen Pflegegeldbescheides richtet sich die Kostenübernahme nach der tatsächlich festgestellten Pflegegeldstufe.
@@ -413,7 +414,7 @@ Die Gemeinden sind zur Mitwirkung bei der Wahrnehmung der sich aus diesem Gesetz
 Die Träger der freien Wohlfahrtspflege können nach Maßgabe ihrer Satzungen vom Land zur Mitarbeit in der Sozialhilfe eingeladen werden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG40026472","since":"2024-10-01"} -->
+<!-- {"label":"§ 30","id":"LBG40028981","since":"2025-12-30","amended_by":"LGBl. Nr. 108/2025"} -->
 
 **§ 30**
 **Sozialhilfe- und Chancengleichheitsbeirat**
@@ -430,6 +431,7 @@ Die Träger der freien Wohlfahrtspflege können nach Maßgabe ihrer Satzungen vo
 - 6. ein Vertreter des Arbeitsmarktservice Burgenland;
 - 7. vier von der Landesregierung bestellte Vertreter aus dem Kreise der bei Trägern der freien Wohlfahrtspflege tätigen, fachlich befähigten Personen;
 - 8. ein Vertreter des Österreichischen Behindertenrates.
+(3a) Unterstehen dem Vorsitzenden des Beirats auch die Angelegenheiten des Gemeindewesens, so hat die Landesregierung ein anderes Mitglied der Landesregierung gemäß Abs. 3 Z 2 als Stellvertreter zu bestellen.
 (4) Für jedes gemäß Abs. 3 Z 3 und 4 bestellte Mitglied ist in gleicher Weise ein Ersatzmitglied zu bestellen.
 (5) Die Funktionsperiode der gemäß Abs. 3 Z 3, 4, und 7 bestellten Mitglieder und Ersatzmitglieder endet mit dem Ablauf der Gesetzgebungsperiode des Landtages. Nach Ablauf der Funktionsperiode bleiben die bestellten Mitglieder und Ersatzmitglieder bis zu der ohne unnötigen Aufschub vorzunehmenden Neubestellung des Sozialhilfe- und Chancengleichheitsbeirates im Amt.
 (6) Vor dem Ablauf der Funktionsperiode nach Abs. 5 endet die Funktion der gemäß Abs. 3 Z 3, 4, und 7 bestellten Mitglieder und Ersatzmitglieder durch Verzicht, Tod oder Wegfall der Voraussetzungen für die Bestellung. Für den Rest der Funktionsperiode ist in einem solchen Fall ohne unnötigen Aufschub ein neues Mitglied und Ersatzmitglied zu bestellen.
@@ -653,20 +655,20 @@ Ansprüche auf Leistungen der Sozialhilfe dürfen weder gepfändet noch verpfän
 (8) Privatrechtliche Vereinbarungen über die Zuerkennung von Leistungen der Sozialhilfe, die auf Grund des Bgld. SHG 2000, LGBl. Nr. 5/2000, in der Fassung des Gesetzes LGBl. Nr. 70/2022, getroffen wurden, bleiben weiterhin in Geltung.
 
 ## § 49
-<!-- {"label":"§ 49","id":"LBG40026491","since":"2024-10-01"} -->
+<!-- {"label":"§ 49","id":"LBG40028982","since":"2025-12-30","amended_by":"LGBl. Nr. 108/2025"} -->
 
 **§ 49**
 **Verweise**
 (1) Soweit in diesem Gesetz auf bundesrechtliche Regelungen verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung zu verstehen:
-- 1. Allgemeines bürgerliches Gesetzbuch - ABGB, JGS Nr. 946/1811, in der Fassung des Bundesgesetzes BGBl. I Nr. 182/2023;
-- 2. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2023;
-- 3. Epidemiegesetzes 1950 - EpiG, BGBl. Nr. 186/1950, in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023;
+- 1. Allgemeines bürgerliches Gesetzbuch - ABGB, JGS Nr. 946/1811, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2025;
+- 2. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025;
+- 3. Epidemiegesetzes 1950 - EpiG, BGBl. Nr. 186/1950, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025;
 - 4. Hausbetreuungsgesetz - HBeG, BGBl. I Nr. 33/2007 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008;
-- 5. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2023;
-- 6. Finanzausgleichsgesetz 2024 - FAG 2024, BGBl. I Nr. 168/2023;
+- 5. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2025;
+- 6. Finanzausgleichsgesetz 2024 - FAG 2024, BGBl. I Nr. 168/2023, in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2024;
 - 7. Meldegesetz 1991 - MeldeG, BGBl. Nr. 9/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 160/2023;
-- 8. Niederlassungs- und Aufenthaltsgesetz - NAG, BGBl. I Nr. 100/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2023;
-- 9. Strafvollzugsgesetz - StVG, BGBl. Nr. 144/1969, in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022.
+- 8. Niederlassungs- und Aufenthaltsgesetz - NAG, BGBl. I Nr. 100/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025;
+- 9. Strafvollzugsgesetz - StVG, BGBl. Nr. 144/1969, in der Fassung BGBl. I Nr. 31/2025.
 (2) Verweise in diesem Gesetz auf landesrechtliche Regelungen sind - sofern keine besonderen Anordnungen getroffen wurden - als Verweise auf die jeweils geltende Fassung zu verstehen.
 
 ## § 50
@@ -682,7 +684,7 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Union umgesetzt
 - 5. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG, ABl. Nr. L 382 vom 28.10.2021 S. 1.
 
 ## § 51
-<!-- {"label":"§ 51","id":"LBG40026493","since":"2024-10-01"} -->
+<!-- {"label":"§ 51","id":"LBG40028983","since":"2025-12-30","amended_by":"LGBl. Nr. 108/2025"} -->
 
 **§ 51**
 **Inkrafttreten, Außerkrafttreten**
@@ -695,3 +697,4 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Union umgesetzt
 - 4. Burgenländische Richtsatzverordnung - Bgld. RSV, LGBl. Nr. 16/2011, in der Fassung der Verordnung LGBl. Nr. 102/2022;
 - 5. Verordnung über die Geschäftsordnung für den Sozialhilfebeirat, LGBl. Nr. 15/2000;
 - 6. Verordnung, mit der die Mindestanforderungen betreffend die baulichen Voraussetzungen, die Ausstattung und Größe der Gebäude und Räume sowie die zur Sicherung einer fachgerechten Sozialhilfe notwendigen therapeutischen und personellen Voraussetzungen für Wohn- und Tagesheime nach dem Burgenländischen Sozialhilfegesetz 2000 geregelt werden, LGBl. Nr. 13/2000, in der Fassung der Verordnung LGBl. Nr. 79/2008.
+(4) § 10 Abs. 3, § 15 Abs. 1, § 30 Abs. 3a und § 49 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 108/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.

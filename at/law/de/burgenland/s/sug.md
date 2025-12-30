@@ -109,19 +109,19 @@ Im Sinne dieses Gesetzes gilt als:
 (4) Bei Personen, die das 25. Lebensjahr vollendet haben, gilt die widerlegliche Vermutung der Selbsterhaltungsfähigkeit und darf eine Rechtsverfolgung gemäß Abs. 3 im Hinblick auf Unterhaltsansprüche nicht verlangt werden, wenn nicht die fehlende Selbsterhaltungsfähigkeit festgestellt ist. Die Verfolgung von Unterhaltsansprüchen gegenüber (geschiedenen) Ehegatten und eingetragenen Partnern nach Auflösung der eingetragenen Partnerschaft oder von titulierten Unterhaltsansprüchen ist grundsätzlich zumutbar.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40027152","since":"2024-11-01","amended_by":"LGBl. Nr. 72/2024"} -->
+<!-- {"label":"§ 8","id":"LBG40028984","since":"2025-12-30","amended_by":"LGBl. Nr. 108/2025"} -->
 
 **§ 8**
 **Einsatz des Einkommens**
 (1) Bei der Bemessung von Leistungen der Sozialunterstützung des Landes ist das Einkommen der Hilfe suchenden Person nach Maßgabe der folgenden Bestimmungen zu berücksichtigen. Zum Einkommen zählen alle Einkünfte, die der Hilfe suchenden Person in einem Kalendermonat tatsächlich zufließen. Die Landesregierung kann durch Verordnung nähere Vorschriften über den Einsatz des Einkommens aus selbstständiger Erwerbstätigkeit erlassen.
 (2) Nicht zum Einkommen zählen:
 - 1. Familienbeihilfen (§ 8 Familienlastenausgleichsgesetz 1967 - FLAG, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2024);
-- 2. Kinderabsetzbeträge (§ 33 Abs. 3 Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2024);
+- 2. Kinderabsetzbeträge (§ 33 Abs. 3 Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2025);
+- 2a. Kinderzuschläge gemäß § 104 EStG;
 - 3. Absetzbeträge für Alleinerziehende, Alleinverdienende und bestimmte Gruppen von Unterhalt leistenden Personen (§ 33 Abs. 4 EStG 1988);
 - 4. Pflegegelder nach bundesrechtlichen Vorschriften und andere pflegebezogene Geldleistungen;
 - 5. Förderungen nach dem Bgld. Familienförderungsgesetz, LGBl. Nr. 20/1992;
 - 6. finanzielle Abgeltungen durch das Arbeitsmarktservice (AMS) für einen tatsächlichen Mehraufwand, der aus der Teilnahme an einer Qualifizierungsmaßnahme resultiert;
-- 6a. Schulungszuschläge, die vom AMS während einer Maßnahme der Nach- und Umschulung sowie zur Wiedereingliederung in den Arbeitsmarkt geleistet werden;
 - 7. freiwillige Geldleistungen der freien Wohlfahrtspflege;
 - 8. Leistungen Dritter, die ohne rechtliche Verpflichtung erbracht werden, es sei denn, diese Leistungen werden bereits für einen ununterbrochenen Zeitraum von vier Monaten gewährt oder erreichen ein Ausmaß, sodass keine Leistungen der Sozialunterstützung mehr erforderlich wären;
 - 9. Heizkostenzuschüsse, die aus öffentlichen Mitteln gewährt werden;
@@ -206,7 +206,7 @@ Im Sinne dieses Gesetzes gilt als:
 (8) Die Leistung der Sozialunterstützung gemäß § 13 ist für jene Personen einzustellen, die wegen einer oder mehrerer mit Vorsatz begangener gerichtlich strafbarer Handlungen zu einer unbedingten Freiheitsstrafe oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme von mehr als sechs Monaten verurteilt wurden. Die Leistung ist nicht einzustellen, wenn die Freiheitsstrafe durch Anhaltung im elektronisch überwachten Hausarrest vollzogen wird.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40027155","since":"2024-11-01","amended_by":"LGBl. Nr. 72/2024"} -->
+<!-- {"label":"§ 13","id":"LBG40028985","since":"2025-12-30","amended_by":"LGBl. Nr. 108/2025"} -->
 
 **§ 13**
 **Höchstsätze für den Lebensunterhalt und den Wohnbedarf**
@@ -221,10 +221,6 @@ Im Sinne dieses Gesetzes gilt als:
   - pro Person 23%
 - 4. Zuschlag, für eine volljährige oder minderjährige Person mit Behinderungen zur weiteren Unterstützung des Lebensunterhalts 18%
 (3) Die Höchstsätze nach Abs. 2 Z 1 und 2 enthalten einen Grundbetrag zur Deckung des Wohnbedarfs im Ausmaß von 40%. Besteht kein oder ein geringerer Wohnbedarf oder ist dieser anderweitig gedeckt, so sind die jeweiligen Höchstsätze, die einen Grundbetrag zur Deckung des Wohnbedarfs enthalten, um diesen Anteil und somit höchstens um 40% zu kürzen. Das Land kann auf Antrag des Bezugsberechtigten oder von Amts wegen Leistungen zur Befriedigung des gesamten Wohnbedarfs bis zu 70% vom zustehenden Höchstsatz, welcher sich aus Abs. 2 ergibt, auch an Dritte erbringen.
-(3a) Bei Bezugsberechtigten, die im Auftrag des AMS eine Maßnahme der Nach- und Umschulung sowie zur Wiedereingliederung in den Arbeitsmarkt absolvieren und eine Beihilfe zur Deckung des Lebensunterhaltes beziehen, erhöhen sich die Höchstsätze gemäß Abs. 2 zur weiteren Unterstützung des Lebensunterhalts um einen monatlichen Zuschlag
-- 1. in Höhe von 149,4 Euro ab einer Maßnahmendauer von mindestens vier Monaten,
-- 2. in Höhe des zweifachen Betrages gemäß Z 1 ab einer Maßnahmendauer von mindestens zwölf Monaten,
-wenn kein Anspruch auf Leistungen nach dem Arbeitslosenversicherungsgesetz 1977 - AlVG besteht. Der Zuschlag ist jährlich mit dem Anpassungsfaktor gemäß § 108f ASVG zu vervielfachen und fließt nicht in die Bemessungsgrundlage für die Ermittlung der Begrenzung der Haushaltsleistung gemäß § 14 Abs. 1 ein.
 (4) Für volljährige Personen, die in stationären Einrichtungen gemäß §§ 13 und 17 Z 1 Bgld. SEG 2023, untergebracht sind, erfolgt die Leistung der Sozialunterstützung in Form einer pauschalen monatlichen Geld- oder Sachleistung zur Deckung der persönlichen Bedürfnisse in Höhe von 16% des Netto-Ausgleichzulagenrichtsatzes für Alleinstehende und Alleinerziehende gemäß Abs. 2 Z 1.
 (5) Bei Personen, die in einem gemeinsamen Haushalt leben, ohne dass zwischen ihnen Unterhaltsansprüche bestehen, wird das Vorliegen einer Bedarfsgemeinschaft gemäß § 4 Z 5 vermutet. Die Vermutung kann von der Hilfe suchenden Person im Ermittlungsverfahren widerlegt werden.
 (6) Die Höchstsätze nach Abs. 2 gebühren zwölfmal pro Jahr, wobei alle Monate mit 30 Tagen berechnet werden.
@@ -520,25 +516,25 @@ Die Behörde hat die tatsächlichen Einkommens- und Vermögensverhältnisse von 
 Soweit dieses Gesetz keine abweichenden Bestimmungen enthält, finden auf das Verfahren über die Gewährung von Leistungen der Sozialunterstützung die Bestimmungen des AVG Anwendung.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40027159","since":"2024-11-01","amended_by":"LGBl. Nr. 72/2024"} -->
+<!-- {"label":"§ 36","id":"LBG40028986","since":"2025-12-30","amended_by":"LGBl. Nr. 108/2025"} -->
 
 **§ 36**
 **Verweise**
 (1) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in nachstehender Fassung zu verstehen:
-- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2024;
-- 2. Arbeitslosenversicherungsgesetz 1977 - AlVG, BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2024;
+- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025;
+- 2. Arbeitslosenversicherungsgesetz 1977 - AlVG, BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2025;
 - 3. Bundespflegegeldgesetz - BPGG, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2024;
-- 4. Bundesbehindertengesetz - BBG, BGBl. Nr. 283/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 185/2022;
-- 5. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2024;
-- 6. Familienlastenausgleichsgesetz 1967 - FLAG, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2024;
+- 4. Bundesbehindertengesetz - BBG, BGBl. Nr. 283/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025;
+- 5. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2025;
+- 6. Familienlastenausgleichsgesetz 1967 - FLAG, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2025;
 - 7. Meldegesetz 1991 - MeldeG, BGBl. Nr. 9/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 160/2023;
 - 8. Integrationsgesetz - IntG, BGBl. I Nr. 68/2017, in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2022;
-- 9. Niederlassungs- und Aufenthaltsgesetz - NAG, BGBl. I Nr. 100/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2024;
-- 10. Strafvollzugsgesetz - StVG, BGBl. Nr. 144/1969, in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022;
-- 11. Finanzausgleichsgesetz 2024 - FAG 2024, BGBl. I Nr. 168/2023, in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2024;
+- 9. Niederlassungs- und Aufenthaltsgesetz - NAG, BGBl. I Nr. 100/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025;
+- 10. Strafvollzugsgesetz - StVG, BGBl. Nr. 144/1969, in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2025;
+- 11. Finanzausgleichsgesetz 2024 - FAG 2024, BGBl. I Nr. 168/2023, in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2024.
 - 12. Sozialhilfe-Statistikgesetz, BGBl. I Nr. 41/2019, in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2022;
-- 13. Bauern-Sozialversicherungsgesetz - BSVG, BGBl. Nr. 559/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2024;
-- 14. Beamten-Kranken- und Unfallversicherungsgesetz - B-KUVG, BGBl. Nr. 200/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2024.
+- 13. Bauern-Sozialversicherungsgesetz - BSVG, BGBl. Nr. 559/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2025;
+- 14. Beamten-Kranken- und Unfallversicherungsgesetz - B-KUVG, BGBl. Nr. 200/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025.
 (2) Verweise in diesem Gesetz auf landesrechtliche Regelungen sind - sofern keine besonderen Anordnungen getroffen wurden - als Verweise auf die jeweils geltende Fassung zu verstehen.
 
 ## § 37
@@ -566,7 +562,7 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Union umgesetzt
 (6) Privatrechtliche Vereinbarungen über die Zuerkennung von Leistungen der bedarfsorientierten Mindestsicherung, die auf Grund des Bgld. MSG, LGBl. Nr. 76/2010, in der jeweils geltenden Fassung des Gesetzes, getroffen wurden, treten mit Inkrafttreten dieses Gesetzes außer Kraft.
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40027160","since":"2024-11-01","amended_by":"LGBl. Nr. 72/2024"} -->
+<!-- {"label":"§ 39","id":"LBG40028987","since":"2025-12-30","amended_by":"LGBl. Nr. 108/2025"} -->
 
 **§ 39**
 **Inkrafttreten, Außerkrafttreten**
@@ -574,3 +570,4 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Union umgesetzt
 (2) Mit Inkrafttreten dieses Gesetzes tritt das Burgenländische Mindestsicherungsgesetz - Bgld. MSG, LGBl. Nr. 76/2010, in der Fassung des Gesetzes LGBl. Nr. 40/2018 und der Kundmachung LGBl. Nr. 82/2018, außer Kraft.
 (3) Verordnungen auf Grund dieses Gesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen auch rückwirkend, frühestens jedoch mit 1. April 2024 in Kraft gesetzt werden.
 (4) § 3 Abs. 8, §§ 4, 6 Abs. 3 und 5, § 8 Abs. 2, § 10 Abs. 4 und 5, § 12 Abs. 1, § 13 Abs. 3a, § 28 Abs. 4 und 5, die Überschrift zu § 31, § 32 Abs. 2, 4 und 6 sowie § 36 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 72/2024 treten mit 1. November 2024 in Kraft.
+(5) § 8 Abs. 2 sowie § 36 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 108/2025 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 8 Abs. 2 Z 6a und § 13 Abs. 3a.
