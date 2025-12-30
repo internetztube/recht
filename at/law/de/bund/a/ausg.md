@@ -557,7 +557,7 @@ keine Parteistellung.
 § 42. (1) Soweit dies möglich ist, sind die Tests für die Auswertung zu anonymisieren.
 (2) Das Bundeskanzleramt hat für die Auswertung der Tests ein Punktesystem auszuarbeiten und die Punktewerte nach den spezifischen Anforderungen der angestrebten Verwendung zu gewichten.
 (3) Die für die Durchführung und Auswertung der Tests erforderliche Schulung ist vom Bundeskanzleramt anzubieten.
-(4) Den zuständigen Organen der Personalvertretung ist Gelegenheit zu geben, eines ihrer Mitglieder zur Beobachtung der Auswertung jener Tests zu entsenden, die eine in ihren Vertretungsbereich fallende Verwendung betreffen.
+(Anm.: Abs. 4 aufgehoben durch Art. 13 Z 4, BGBl. I Nr. 100/2025)
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12105065","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
