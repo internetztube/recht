@@ -6760,6 +6760,7 @@ liegt.
 (15) Im Jahr 2023 ist das in Abs. 11 und 12 vorgesehene Verfahren zu den Stichtagen 1. Februar 2023, 30. Juni 2023 und 1. Oktober 2023 durchzuführen, wobei abweichend von Abs. 11 der Höchstpreis der wirkstoffgleichen Arzneispezialitäten 20% über dem Preis der günstigsten Arzneispezialität desselben Wirkstoffs liegen darf. Außerdem gilt zusätzlich, dass bei der Feststellung des Höchstpreises auf die günstigste, wirkstoffgleiche Arzneispezialität in der gleichen oder praktisch gleichen Darreichungsform in der Schlüsselstärke abzustellen ist. Liegt aber der Preis der günstigsten Arzneispezialität in der betroffenen Wirkstoffstärke unter dem Preis der günstigsten Arzneispezialität in der Schlüsselstärke, so darf der Höchstpreis 20% über dem Preis der günstigsten Arzneispezialität der betroffenen Wirkstoffstärke liegen. Als Schlüsselstärke gilt die Wirkstoffstärke, die bei Betrachtung über alle vertriebsberechtigten Unternehmen hinweg in Summe die meisten auf Rechnung der Krankenversicherungsträger abgegebenen Verordnungen aller Wirkstoffstärken gemäß maschineller Heilmittelabrechnung aufweist und somit auf Grund der Erfahrungen in der Praxis für eine Behandlung mit der betreffenden Arzneispezialität hauptsächlich angewendet wird.
 (16) Bei einer aufgrund von Abs. 15 durchzuführenden Preissenkung muss der Preis nur soweit abgesenkt werden bis der mit den Sozialversicherungsträgern verrechnete Preis (inklusive Umsatzsteuer) der Rezeptgebühr (§ 136 Abs. 3) zum 1. Februar entspricht. Arzneispezialitäten, deren mit den Sozialversicherungsträgern verrechneter Preis (inklusive Umsatzsteuer) die am 1. Februar 2023 geltende Rezeptgebühr nicht überschreitet, sind zur Feststellung des Höchstpreises heranzuziehen, jedoch von der Verpflichtung zur Preissenkung nach Abs. 15 ausgenommen.
 (17) Im Jahr 2025 ist das in Abs. 15 vorgesehene Verfahren zu den Stichtagen 1. Februar 2025, 30. Juni 2025 und 1. Oktober 2025 erneut durchzuführen. Abs. 16 ist mit der Maßgabe anzuwenden, dass die am 1. Februar 2025 geltende Rezeptgebühr zu berücksichtigen ist.
+(18) In den Jahren 2027 und 2029 ist das in Abs. 15 vorgesehene Verfahren zu den Stichtagen 1. Februar 2027, 30. Juni 2027, 1. Oktober 2027 bzw. 1. Februar 2029, 30. Juni 2029 und 1. Oktober 2029 erneut durchzuführen. Abs. 16 ist mit der Maßgabe anzuwenden, dass die am 1. Februar 2027 bzw. 1. Februar 2029 geltende Rezeptgebühr zu berücksichtigen ist.
 (____________________
 Anm. 1: Art. 1 Z 17 der Novelle BGBl. I Nr. 100/2018 wurde sinngemäß eingearbeitet.)
 
@@ -11484,7 +11485,7 @@ Nach Vorliegen der Information nach Z 2 hat der Bundesminister für Arbeit, Sozi
 - 3. mit 1. Mai 2017 die §§ 351c Abs. 6, Abs. 7 Z 2, Abs. 10 bis 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2017;
 - 4. mit 1. Jänner 2018 § 351c Abs. 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2017.
 (2) § 351c Abs. 6, 7 Z 2 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2017 sind auf Verfahren anzuwenden, in denen die Antragstellung durch das vertriebsberechtigte Unternehmen oder die Einleitung des Verfahrens durch den Hauptverband nach dem 1. April 2017 erfolgt.
-(3) § 351c Abs. 10 tritt mit 31. Dezember 2025 außer Kraft. § 351c Abs. 10 in der am 30. April 2017 geltenden Fassung tritt mit 1. Jänner 2026 in Kraft. Für Verfahren, in denen die Antragstellung durch das vertriebsberechtigte Unternehmen oder die Einleitung des Verfahrens durch den Dachverband vor dem 1. Jänner 2026 erfolgt, ist § 351c Abs. 10 in der am 31. Dezember 2025 geltenden Fassung weiterhin anzuwenden.
+(3) § 351c Abs. 10 tritt mit 31. Dezember 2029 außer Kraft. § 351c Abs. 10 in der am 30. April 2017 geltenden Fassung tritt mit 1. Jänner 2030 in Kraft. Für Verfahren, in denen die Antragstellung durch das vertriebsberechtigte Unternehmen oder die Einleitung des Verfahrens durch den Dachverband vor dem 1. Jänner 2030 erfolgt, ist § 351c Abs. 10 in der am 31. Dezember 2029 geltenden Fassung weiterhin anzuwenden.
 (4) Sofern die Preise für die vom § 351c Abs. 11 und 12 erfassten Arzneispezialitäten bis 1. Oktober 2017 beziehungsweise für die vom § 351c Abs. 13 erfassten Arzneispezialitäten bis 1. Oktober 2019 innerhalb des Preisbandes gesenkt werden, sind Streichungen für diese Arzneispezialitäten nach § 351f Abs. 1 aus gesundheitsökonomischen Gründen bis 1. Oktober 2020 ausgeschlossen.
 
 ## § 706
@@ -12355,7 +12356,7 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 § 792. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2023 in Kraft:
 - 1. mit dem auf die Kundmachung folgenden Tag die §§ 351c Abs. 15 und 17 sowie 705 Abs. 3;
 - 2. mit 1. Jänner 2024 die §§ 49 Abs. 3 Z 30, 50a samt Überschrift und 443 Abs. 1.
-(2) Die §§ 30a Abs. 1 Z 38 und 39 sowie 350 Abs. 1 Z 2 lit. c und Z 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2023 treten mit 1. Jänner 2024 in Kraft und mit Ablauf des 31. Dezember 2025 außer Kraft.
+(2) Die §§ 30a Abs. 1 Z 38 und 39 sowie 350 Abs. 1 Z 2 lit. c und Z 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2023 treten mit 1. Jänner 2024 in Kraft und mit Ablauf des 31. Dezember 2029 außer Kraft.
 (3) § 18a Abs. 2 Z 3 tritt mit Ablauf des 31. Dezember 2023 außer Kraft.
 (4) Sofern die Preise für die vom § 351c Abs. 17 erfassten Arzneispezialitäten bis 1. Oktober 2025 innerhalb des Preisbandes gesenkt werden, sind Streichungen für diese Arzneispezialitäten nach § 351f Abs. 1 aus gesundheitsökonomischen Gründen bis 31. Dezember 2025 ausgeschlossen.
 
@@ -12630,6 +12631,13 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 **Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 105/2025**
 § 819. (1) Die §§ 16 Abs. 2b, 51d Abs. 3 Z 1, 90 erster Satz, 92 samt Überschrift, 123 Abs. 7, 7a, 9 und 10, 254 Überschrift, Abs. 6, Abs. 7 erster Satz und Z 2 sowie Abs. 8 erster Satz, 261c Abs. 1 erster Satz, 435 Abs. 1a und 814 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2025 treten mit 1. Jänner 2026 in Kraft.
 (2) § 123 Abs. 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2009 tritt mit Ablauf des 31. Dezember 2025 außer Kraft.
+
+## § 820
+<!-- {"label":"§ 820","id":"NOR40275031","since":"2025-12-30","amended_by":"BGBl. I Nr. 106/2025"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 106/2025**
+§ 820. (1) Die §§ 351c Abs. 18, 705 Abs. 3 und 792 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2025 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(2) Sofern die Preise für die vom § 351c Abs. 18 erfassten Arzneispezialitäten im Jahr 2027 bis 1. Oktober 2027 und im Jahr 2029 bis 1. Oktober 2029 innerhalb des Preisbandes gesenkt werden, sind Streichungen für diese Arzneispezialitäten nach § 351f Abs. 1 aus gesundheitsökonomischen Gründen im Jahr 2027 bis 31. Dezember 2027 und im Jahr 2029 bis 31. Dezember 2029 ausgeschlossen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
