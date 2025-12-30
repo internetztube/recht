@@ -92,7 +92,7 @@ des ihm nach dem Gehaltsgesetz 1956 gebührenden Monatsbezuges mit Ausnahme der 
 (2) Einsätze, die nach dem Ablauf des 31. März 2001 verlängert werden, gelten mit dem Tag als abgelaufen, an dem der Einsatz ohne diese Verlängerung abgelaufen wäre.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40172091","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 9","id":"NOR40274723","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Inkrafttreten**
 § 9. (1) Dieses Bundesgesetz tritt mit 1. Juli 1992 in Kraft.
@@ -103,6 +103,9 @@ des ihm nach dem Gehaltsgesetz 1956 gebührenden Monatsbezuges mit Ausnahme der 
 (6) Die Aufhebung des § 1 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 tritt mit Ablauf des 31. Dezember 2002 in Kraft.
 (7) § 4 Abs. 2 und § 5 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 tritt mit 1. Jänner 2005 in Kraft.
 (8) Der Langtitel, § 1 Abs. 1, § 2 Abs. 1, § 2a Abs. 2, § 7a samt Überschrift und § 10, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015, treten mit 30. Juni 2015 in Kraft.
+(9) In der Fassung der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, treten in Kraft:
+- 1. § 1 Abs. 1 und § 10 mit 1. April 2025,
+- 2. § 1 Abs. 4 und § 5 Abs. 3 mit 1. Jänner 2026.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40274724","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
