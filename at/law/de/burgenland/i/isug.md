@@ -371,14 +371,6 @@ Auf Feuerungsanlagen im Sinne des § 2 Abs. 1 Z 1 sind die Bestimmungen des Kapi
 (3b) Die Behörde hat die Entscheidung über die getroffenen Maßnahmen zur endgültigen Einstellung der Tätigkeit gemäß Abs. 1 und 3a zur allgemeinen Einsicht während der Amtsstunden aufzulegen und im Internet auf ihrer Website für die Allgemeinheit abrufbar zu halten. Im Landesamtsblatt für das Burgenland ist auf die Auflage bei der Behörde und die Fundstelle im Internet hinzuweisen.
 (4) Durch einen Wechsel in der Person der auflassenden Anlageninhaberin oder des auflassenden Anlageninhabers wird die Wirksamkeit des bescheidmäßigen Auftrags gemäß Abs. 3 oder 3a nicht berührt.
 
-## § 12a
-<!-- {"label":"§ 12a","id":"LBG40028925","since":"2025-12-30"} -->
-
-**2a. Abschnitt Energieeffizienz**
-**§ 12a**
-**Industrieanlagen, Fernwärme- und Fernkältenetze; Kosten-Nutzen-Analyse**
-(Anm.: entfallen mit LGBl. Nr. 105/2025)
-
 ## § 13
 <!-- {"label":"§ 13","id":"LBG40023571","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
 
