@@ -992,6 +992,16 @@ gemäß BGBl. II Nr. 170/2023 ab 1.7.2023: 4,47 Euro)
 § 49j. (1) Die Änderungen des § 15a und des § 16 durch das 4. Mietrechtliche Inflationslinderungsgesetz, BGBl. I Nr. 12/2025, treten mit dem der Kundmachung folgenden Tag in Kraft.
 (2) § 16 Abs. 6 in der Fassung des 4. Mietrechtlichen Inflationslinderungsgesetzes, BGBl. I Nr. 12/2025, gilt für Valorisierungen nach der am 1. Juli 2023 mietrechtlich wirksam gewordenen Erhöhung (BGBl. II Nr. 170/2023). Die durch das 3. Mietrechtliche Inflationslinderungsgesetz, BGBl. I Nr. 176/2023, für den 1. April 2025 vorgesehene Veränderung der Beträge entfällt.
 
+## § 49k
+<!-- {"label":"§ 49k","id":"NOR40273697","since":"2025-12-31","amended_by":"BGBl. I Nr. 114/2025"} -->
+
+**Übergangsregelung zum 5. Mietrechtlichen Inflationslinderungsgesetz**
+§ 49k. (1) Die Änderungen der §§ 2, 16, 29 und 37 in der Fassung des 5. Mietrechtlichen Inflationslinderungsgesetzes, BGBl. I Nr. 114/2025, treten mit 1. Jänner 2026 in Kraft.
+(2) § 2 Abs. 1 in der Fassung des 5. Mietrechtlichen Inflationslinderungsgesetzes, BGBl. I Nr. 114/2025, ist auf Mietverträge anzuwenden, die nach dem 31. Dezember 2025 geschlossen werden.
+(3) § 16 Abs. 6 in der Fassung des 5. Mietrechtlichen Inflationslinderungsgesetzes, BGBl. I Nr. 114/2025, gilt für Valorisierungen nach der am 1. Juli 2023 mietrechtlich wirksam gewordenen Erhöhung (BGBl. II Nr. 170/2023).
+(4) § 29 in der Fassung des 5. Mietrechtlichen Inflationslinderungsgesetzes, BGBl. I Nr. 114/2025, ist auf Mietverträge anzuwenden, die nach dem 31. Dezember 2025 geschlossen oder vertraglich oder gesetzlich erneuert werden; für vor dem 1. Jänner 2026 vereinbarte Befristungen bleibt die bisherige Rechtslage weiter anwendbar.
+(5) § 37 Abs. 3 Z 17 in der Fassung des 5. Mietrechtlichen Inflationslinderungsgesetzes, BGBl. I Nr. 114/2025, ist auf Verfahren anzuwenden, die nach dem 31. Dezember 2025 anhängig gemacht werden.
+
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12032540","since":"1982-01-01"} -->
 
