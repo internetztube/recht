@@ -174,11 +174,11 @@ Diese Konfigurationen haben in den Räumlichkeiten der beim Dachverband eingeric
 zu übermitteln. Dabei ist die Aufnahmezahl durch eine mittels Einweg-Ableitung erstellte nicht rückrechenbare DatensatzID zu ersetzen und das Geburtsdatum gemäß § 6 Abs. 4 Z 1 lit. d durch Altersgruppen zu ersetzen.
 
 ## § 6c
-<!-- {"label":"§ 6c","id":"NOR40258950","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
+<!-- {"label":"§ 6c","id":"NOR40275041","since":"2025-12-31","amended_by":"BGBl. I Nr. 116/2025"} -->
 
 § 6c. (1) Der Dachverband hat
 - 1. die von den Leistungserbringerinnen und Leistungserbringern aus dem extramuralen ambulanten Bereich mit Kassenverträgen auf Grundlage der Honorarordnungen der Träger der Sozialversicherung und der Krankenfürsorgeanstalten dokumentierten medizinischen Leistungen auf einen von der/vom für das Gesundheitswesen zuständigen Bundesministerin/Bundesminister herausgegebenen Leistungskatalog überzuleiten,
-- 2. als Auftragsverarbeiter der Bundesministerin/des Bundesministers für Gesundheit und Frauen im Wege der bei ihm eingerichteten Pseudonymisierungsstelle (gemäß § 31 Abs. 4 Z 10 Allgemeines Sozialversicherungsgesetz, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung) innerhalb einer den Anforderungen des Datenschutzes und der Datensicherheit entsprechenden technischen Infrastruktur mittels des von der Bundesministerin/vom Bundesminister für Gesundheit und Frauen zur Verfügung gestellten Hardware Security Moduls (HSM)
+- 2. als Auftragsverarbeiter der/des für das Gesundheitswesen zuständigen Bundesministerin/ Bundesministers im Wege der bei ihm eingerichteten Pseudonymisierungsstelle (gemäß § 31 Abs. 4 Z 10 Allgemeines Sozialversicherungsgesetz, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung) innerhalb einer den Anforderungen des Datenschutzes und der Datensicherheit entsprechenden technischen Infrastruktur
   - a) aus dem bPK GHGD der Patientin/des Patienten ein nicht rückrechenbares Pseudonym,
   - b) für den extramuralen ambulanten Bereich aus dem Objektidentifikator (OID) des/der Leistungserbringers/Leistungserbringerin im eHealth-Verzeichnisdienst (eHVD) durch Einweg-Ableitung eine nicht rückrechenbare LeistungserbringerID,
   - c) für den extramuralen ambulanten Bereich aus der laufenden Abrechnungs- bzw. Laufnummer durch Einweg-Ableitung eine nicht rückrechenbare DatensatzID und
@@ -288,7 +288,7 @@ zu erlassen.
 (2) Bis zur Erlassung einer Verordnung gemäß § 7 Abs. 3 gilt die Krankenanstaltenkostenrechnungsverordnung (KRV), BGBl. Nr. 328/1977, als Bundesgesetz weiter.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40258953","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
+<!-- {"label":"§ 12","id":"NOR40275072","since":"2025-12-31","amended_by":"BGBl. I Nr. 116/2025"} -->
 
 § 12. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1997 in Kraft.
 (2) Die §§ 2 und 3, § 5 Abs. 1, die §§ 7 und 8 sowie der § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2003 treten mit 1. Jänner 2004 in Kraft und sind erstmals auf die für das Jahr 2004 im Jahr 2005 an den Bundesminister für Gesundheit zu legenden Berichte anzuwenden. Auf die im Jahr 2004 über das Jahr 2003 und auf die im Jahr 2004 gemäß § 3 Abs. 2 zu legenden Berichte sind die §§ 2 und 3, § 5 Abs. 1, die §§ 7 und 8 sowie der § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001 anzuwenden.
@@ -299,9 +299,10 @@ zu erlassen.
 (7) Die § 1, § 1a Abs. 1 und 2, § 2 Abs. 1 bis 4, § 3 Abs. 2, § 4 Abs. 1 Z 2, Abs. 3 und Abs. 5, § 5, § 5a, § 5b, § 6 Abs. 4, § 6a, § 6b, § 6c, § 6d, § 6g Z 2 und § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2017 sind erstmals auf die Datenmeldungen für das Berichtsjahr 2017 anzuwenden.
 (8) Die § 4 Abs. 2, 3 und 5, § 5a Abs. 1, 3 und 5, § 5c Abs. 1, § 6 Abs. 4 und 5, § 6c Abs. 1, 4 und 6 sowie § 6f Abs. 1 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 (9) Die §§ 4 Abs. 1 Z 1 und 2 und Abs. 5, 5 Abs. 2, 5a Abs. 1, 2, 4 und Abs. 7 Z 2, 5b, 5c Abs. 1, 6 Abs. 4, 6c Abs. 1, 2, 5 und Abs. 8 Z 2, 6d, 6e, 6f Abs. 1, 6g Z 1 und 2 sowie 8a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
-(10) Die § 1a Abs. 3, § 3 Abs. 2, § 4 Abs. 1 Z 2 bis 4, Abs. 3 bis 5, § 5, § 5a Abs. 1, § 5b, § 6, ausgenommen Abs.°3 Z°5, § 6a, § 6b, ausgenommen Abs.°1 Z 4, § 6c Abs. 1 und 2, § 6e und § 6g in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 treten mit 1. Jänner 2024 in Kraft.
+(10) Die § 1a Abs. 3, § 3 Abs. 2, § 4 Abs. 1 Z 2 bis 4, Abs. 3 bis 5, § 5, § 5a Abs. 1, § 5b, § 6, ausgenommen Abs. 3 Z 5, § 6a, § 6b, ausgenommen Abs. 1 Z 4, § 6c Abs. 1 und 2, § 6e und § 6g in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 treten mit 1. Jänner 2024 in Kraft.
 (11) Die §§ 6 Abs. 3 Z 5, 6b Abs. 1 Z 4 und § 9a treten mit 1. Jänner 2025 in Kraft.
 (12) Die §§ 5a Abs. 1 Z 1, 5a Abs. 2 bis Abs. 7, 6c Abs. 1 Z 2 lit. a und 6c Abs. 3 bis Abs. 8 treten mit 31. Dezember 2029 außer Kraft.
+(13) Der Kurztitel, die Abkürzung sowie § 1a Abs. 1 bis 3, § 2 Abs. 1, § 3 Abs. 1 und 2, § 4 Abs. 1, 2 und 4, § 5 Abs. 3a, § 5a Abs. 1 bis 4, Abs. 7 Z 3, § 5b, § 5c Abs. 1, § 6 Abs. 1, Abs. 3 und 4, Bezeichnung des § 6a, § 6a Abs. 1 und 3 bis 6, § 6b Z 1 und 2, § 6c Abs. 1 Z 1, Z 2 lit. a und Z 3, Abs. 2, 3 und 5, Abs. 8 Z 3, § 6d, § 6e Abs. 2a, § 6f, § 6g Z 1 und 1a, § 7 Abs. 2 bis 4, § 8 Abs. 1 und 2, § 8a, § 9 Abs. 3, § 9a Abs. 1 Z 1 und Abs. 2, § 12 Abs. 11 und 12 sowie § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2025 treten mit 1. Jänner 2026 in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40190688","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
