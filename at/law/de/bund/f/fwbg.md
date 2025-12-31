@@ -54,7 +54,7 @@ language_status: "official"
 (3) Die Organe der Bezirksverwaltungsbehörden haben bei den Amtshandlungen gemäß Abs. 2 beim Betreten des Betriebes oder der Lagerräume den Betriebsinhaber oder dessen Stellvertreter zu verständigen und darauf Bedacht zu nehmen, daß jede nicht unbedingt erforderliche Störung oder Behinderung des Betriebes vermieden wird. Die bei den Kontrollen erhaltenen Angaben dürfen nur für die Vollziehung des Abs. 1 verwendet werden.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40240056","since":"2022-01-01","amended_by":"BGBl. I Nr. 239/2021"} -->
+<!-- {"label":"§ 5a","id":"NOR40240057","since":"2025-12-31","amended_by":"BGBl. I Nr. 239/2021"} -->
 
 **2. Abschnitt**
 **Unlautere Handelspraktiken im Zusammenhang mit dem Verkauf von Agrar- und Lebensmittelerzeugnissen**
@@ -66,7 +66,7 @@ language_status: "official"
 - 3. Lieferanten, die einen Jahresumsatz von mehr als zehn Millionen Euro und höchstens 50 Millionen Euro haben, an Käufer, die einen Jahresumsatz von mehr als 50 Millionen Euro haben;
 - 4. Lieferanten, die einen Jahresumsatz von mehr als 50 Millionen Euro und höchstens 150 Millionen Euro haben, an Käufer, die einen Jahresumsatz von mehr als 150 Millionen Euro haben;
 - 5. Lieferanten, die einen Jahresumsatz von mehr als 150 Millionen Euro und höchstens 350 Millionen Euro haben, an Käufer, die einen Jahresumsatz von mehr als 350 Millionen Euro haben,
-- 6. Lieferanten, die einen Jahresumsatz von mehr als 350 Millionen Euro und höchstens 1 Milliarde Euro haben, an Käufer, die einen Jahresumsatz von mehr als 5 Milliarden Euro haben.
+(Anm.: Z 6 tritt mit Ablauf des 30.12.2025 außer Kraft)
 (3) Dieser Abschnitt gilt für Verkäufe, bei denen entweder der Lieferant oder der Käufer oder beide in der Europäischen Union niedergelassen sind. Dieser Abschnitt gilt auch für Dienstleistungen, die der Käufer für den Lieferanten erbringt, soweit diese Dienstleistungen in Anhang I oder Anhang II ausdrücklich genannt werden. Der in Abs. 2 Z 1 bis 5 genannte Jahresumsatz der Lieferanten und Käufer ist gemäß den einschlägigen Teilen des Anhangs der Empfehlung 2003/361/EG betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen, ABl. Nr. L 124 vom 20.5.2003 S. 36, insbesondere den Art. 3, 4 und 6, einschließlich der Begriffsbestimmungen für „eigenständiges Unternehmen“, „Partnerunternehmen“, „verbundenes Unternehmen“ und gemäß anderer mit dem Jahresumsatz zusammenhängender Inhalte dieser Empfehlung zu verstehen.
 (4) Ist der Käufer eine nationale, regionale oder lokale Behörde, eine Einrichtung des öffentlichen Rechts oder ein Verband, der aus einer oder mehreren dieser Behörden oder einer oder mehreren dieser Einrichtungen des öffentlichen Rechts besteht, so gelten die Vorschriften dieses Abschnitts für alle Lieferanten mit einem Jahresumsatz bis 350 Millionen Euro.
 (5) Dieser Abschnitt geht hinsichtlich der Zahlungsfristen § 459 des Unternehmensgesetzbuches – UGB, dRGBl. S 219/1897, vor.
