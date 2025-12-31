@@ -357,7 +357,7 @@ Diese Verordnung muss unter Angabe der Geltungsdauer und einer neuen Regelung je
 (3) Nicht berührt durch dieses Bundesgesetz werden Vorschriften über die Berufs(Fortbildungs)schulpflicht von Personen, die in der Land- oder Forstwirtschaft tätig sind oder in einem land- oder forstwirtschaftlichen Lehr- oder Ausbildungsverhältnis stehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40264652","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+<!-- {"label":"§ 30","id":"NOR40273741","since":"2025-12-31","amended_by":"BGBl. I Nr. 117/2025"} -->
 
 § 30. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 3 mit 1. Jänner 1963 in Kraft.
 (2) § 3 tritt mit 1. September 1966 in Kraft.
@@ -440,9 +440,12 @@ Diese Verordnung muss unter Angabe der Geltungsdauer und einer neuen Regelung je
 (30) § 28b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (31) § 11 Abs. 3, 4 und 6 sowie § 27 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (32) § 16 Abs. 1 und § 24 Abs. 3 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2024 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und sind nach Maßgabe der technischen Möglichkeiten anwendbar.
+(33) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2025 treten wie folgt in Kraft:
+- 1. § 24 Abs. 4 tritt mit 1. September 2026 in Kraft;
+- 2. § 31 Abs. 2 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40203806","since":"2019-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 31","id":"NOR40273742","since":"2025-12-31","amended_by":"BGBl. I Nr. 117/2025"} -->
 
 § 31. (1) Soweit Verordnungen auf Grund dieses Bundesgesetzes vom Bundesminister für Bildung, Wissenschaft und Forschung erlassen werden, hat er vorher die Bildungsdirektionen anzuhören. Bei der Erlassung von Verordnungen betreffend die Berufsschulpflicht und den Besuch der Berufsschule hat er im Einvernehmen mit dem Bundesminister für Digitalisierung und Wirtschaftsstandort vorzugehen.
-(2) Mit der Vollziehung dieses Bundesgesetzes ist, soweit nachstehend nicht anderes angeordnet wird, der Bundesminister für Bildung, Wissenschaft und Forschung, hinsichtlich des Abs. 1 zweiter Satz jedoch im Einvernehmen mit dem Bundesminister für Digitalisierung und Wirtschaftsstandort betraut. Mit der Vollziehung des § 24 Abs. 4 ist der Bundesminister für Finanzen betraut. Mit der Vollziehung des § 16 Abs. 5 ist der Bundesminister für Inneres betraut.
+(2) Mit der Vollziehung dieses Bundesgesetzes ist, soweit nachstehend nicht anderes angeordnet wird, der Bundesminister für Bildung, Wissenschaft und Forschung, hinsichtlich des Abs. 1 zweiter Satz jedoch im Einvernehmen mit dem Bundesminister für Digitalisierung und Wirtschaftsstandort betraut. Mit der Vollziehung des § 26 ist der Bundesminister für Finanzen betraut. Mit der Vollziehung des § 16 Abs. 5 ist der Bundesminister für Inneres betraut.
