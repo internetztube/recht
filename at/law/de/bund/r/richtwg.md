@@ -47,7 +47,7 @@ language_status: "official"
 (2) Der Richtwert ist bis spätestens 28. Februar 1994 für jedes Bundesland festzusetzen und wird mit 1. März 1994 wirksam.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40268860","since":"2025-03-19","amended_by":"BGBl. I Nr. 12/2025"} -->
+<!-- {"label":"§ 5","id":"NOR40273703","since":"2025-12-31","amended_by":"BGBl. I Nr. 114/2025"} -->
 
 **Wertsicherung der Richtwerte**
 § 5. (1) Für den Zeitraum vom 1. April 2019 bis zum 31. März 2022 gelten folgende Richtwerte:
@@ -61,11 +61,11 @@ language_status: "official"
 - 8. für das Bundesland Vorarlberg 8,92 Euro
 - 9. für das Bundesland Wien 5,81 Euro.
 Eine gesonderte Kundmachung dieser Richtwerte durch den Bundesminister für Justiz findet nicht statt.
-(2) Am 1. April 2022 und am 1. April 2023 vermindern oder erhöhen sich die in Abs. 1 angeführten Richtwerte in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Jahresdurchschnittswerts des Verbraucherpreisindex 2010 des jeweiligen Vorjahrs gegenüber dem Indexwert 116,3 (Durchschnittswert des Jahres 2018) ergibt. Am 1. April 2026 vermindern oder erhöhen sich die Richtwerte gegenüber dem letzten Änderungszeitpunkt in dem Maß, das der durchschnittlichen Veränderung des Verbraucherpreisindex 2010 oder des an seine Stelle tretenden Index in dem dem Valorisierungszeitpunkt vorangegangenen Jahr entspricht, wobei sich die Richtwerte aber um nicht mehr als fünf Prozent gegenüber dem letzten Änderungszeitpunkt erhöhen können. Die durchschnittliche Veränderung des Verbraucherpreisindex ergibt sich aus dem Vergleich der aufeinanderfolgenden Jahresdurchschnittswerte. Am 1. April 2027 und sodann jährlich vermindern oder erhöhen sich die Richtwerte gegenüber dem jeweils letzten Änderungszeitpunkt in dem Maß, das der durchschnittlichen jährlichen Veränderung des Verbraucherpreisindex 2010 oder des an seine Stelle tretenden Index in den drei dem Valorisierungszeitpunkt vorangegangenen Jahren entspricht. Sofern diese durchschnittliche jährliche Veränderung fünf Prozent übersteigt, ist der fünf Prozentpunkte übersteigende Teil nur zur Hälfte zu berücksichtigen. Bei der Berechnung der neuen Richtwerte sind Beträge, die einen halben Cent nicht übersteigen, auf den nächstniedrigeren ganzen Cent abzurunden und Beträge, die einen halben Cent übersteigen, auf den nächsthöheren ganzen Cent aufzurunden. Die neuen Beträge gelten jeweils ab dem 1. April des betreffenden Jahres. Die Bundesanstalt Statistik Österreich hat die geänderten Richtwerte und den Zeitpunkt, in dem die Richtwertänderung mietrechtlich wirksam wird, auf ihrer Website zu veröffentlichen.
-(Anm.: zu den Richtwerten vgl. BGBl. II Nr. 81/2023)
+(2) Am 1. April 2022 und am 1. April 2023 vermindern oder erhöhen sich die in Abs. 1 angeführten Richtwerte in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Jahresdurchschnittswerts des Verbraucherpreisindex 2010 des jeweiligen Vorjahrs gegenüber dem Indexwert 116,3 (Durchschnittswert des Jahres 2018) ergibt. Am 1. April 2026 und sodann jährlich vermindern oder erhöhen sich die Richtwerte gegenüber dem jeweils letzten Änderungszeitpunkt in dem Maß, das der durchschnittlichen Veränderung des Verbraucherpreisindex 2010 oder des an seine Stelle tretenden Index in dem dem Valorisierungszeitpunkt vorangegangenen Jahr entspricht. Die durchschnittliche Veränderung des Verbraucherpreisindex ergibt sich aus dem Vergleich der aufeinanderfolgenden Jahresdurchschnittswerte. Am 1. April 2026 können sich die Richtwerte aber um nicht mehr als ein Prozent und am 1. April 2027 um nicht mehr als zwei Prozent gegenüber dem jeweils letzten Änderungszeitpunkt erhöhen. Ab dem 1. April 2028 ist jeweils dann, wenn die durchschnittliche jährliche Veränderung des Verbraucherpreisindex 2010 oder des an seine Stelle tretenden Index in dem dem Valorisierungszeitpunkt vorangegangenen Jahr drei Prozent übersteigt, der drei Prozentpunkte übersteigende Teil nur zur Hälfte zu berücksichtigen. Bei der Berechnung der neuen Richtwerte sind Beträge, die einen halben Cent nicht übersteigen, auf den nächstniedrigeren ganzen Cent abzurunden und Beträge, die einen halben Cent übersteigen, auf den nächsthöheren ganzen Cent aufzurunden. Die neuen Beträge gelten jeweils ab dem 1. April des betreffenden Jahres. Die Bundesanstalt Statistik Österreich hat die geänderten Richtwerte und den Zeitpunkt, in dem die Richtwertänderung mietrechtlich wirksam wird, auf ihrer Website zu veröffentlichen.
+(Anm.: zu den Richtwerten ab 1.4.2023 vgl. BGBl. II Nr. 81/2023)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40268861","since":"2025-03-19","amended_by":"BGBl. I Nr. 12/2025"} -->
+<!-- {"label":"§ 10","id":"NOR40273704","since":"2025-12-31","amended_by":"BGBl. I Nr. 114/2025"} -->
 
 **II. Abschnitt**
 **Inkrafttreten, Vollzugsklausel**
@@ -73,6 +73,7 @@ Eine gesonderte Kundmachung dieser Richtwerte durch den Bundesminister für Just
 (1a) § 5 Abs. 1 und 2 in der Fassung der Wohnrechtsnovelle 2009, BGBl. I Nr. 25/2009, tritt mit 31. März 2009 in Kraft.
 (1b) § 5 Abs. 2 in der Fassung des 3. Mietrechtlichen Inflationslinderungsgesetzes, BGBl. I Nr. 176/2023, tritt mit dem der Kundmachung folgenden Tag in Kraft und gilt für die Höhe der Richtwerte ab dem 1. April 2025; für die Richtwerthöhe vor diesem Zeitpunkt gilt diese Bestimmung in ihrer früheren Fassung.
 (1c) § 5 Abs. 2 in der Fassung des 4. Mietrechtlichen Inflationslinderungsgesetzes, BGBl. I Nr. 12/2025, tritt mit dem der Kundmachung folgenden Tag in Kraft. Die durch das 3. Mietrechtliche Inflationslinderungsgesetz, BGBl. I Nr. 176/2023, für den 1. April 2025 vorgesehene Veränderung der Richtwerte entfällt.
+(1d) § 5 Abs. 2 in der Fassung des 5. Mietrechtlichen Inflationslinderungsgesetzes, BGBl. I Nr. 114/2025, tritt mit dem der Kundmachung folgenden Tag in Kraft und gilt für die Höhe der Richtwerte ab dem 1. April 2026.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 
 ## Art. 2 § 2
