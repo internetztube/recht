@@ -35,7 +35,7 @@ language_status: "official"
 § 2. Alle in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40185851","since":"2016-08-04","amended_by":"BGBl. II Nr. 210/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40274967","since":"2025-12-31","amended_by":"BGBl. II Nr. 336/2025"} -->
 
 **Abkürzungen und Begriffsbestimmungen**
 § 3. Im Sinne dieser Verordnung ist oder sind:
@@ -44,7 +44,7 @@ language_status: "official"
 - 3. Barumsatz: Umsätze im Sinne § 131b Abs. 1 Z 3 BAO
 - 4. Datenbank über Sicherheitseinrichtungen in Registrierkassen: Datenbank des Bundesministeriums für Finanzen, in der die in § 18 Abs. 2 genannten Daten betreffend die Sicherheitseinrichtungen in Registrierkassen und Kontrollen der Sicherheitseinrichtungen festgehalten werden
 - 5. Datenerfassungsprotokoll (DEP): eine im Speicher der Registrierkasse oder in einem externen Speicher mitlaufende Ereignisprotokolldatei, die in Echtzeit jeweils mit Belegerstellung vollständig, fortlaufend chronologisch die Barumsätze mit Beleginhalten dokumentiert
-- 5a. „eIDAS-VO“: Verordnung (EU) Nr. 910/2014 über die elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257/73 vom 28. August 2014
+- 5a. „eIDAS-VO“: Verordnung (EU) Nr. 910/2014 über die elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257/73 vom 28. August 2014 S 73, in der Fassung der Verordnung ABl. Nr. L 1183 vom 30. April 2024 S. 1
 - 6. Eingabestation: Einrichtung zur Erfassung von Barumsätzen, die mit einer Registrierkasse insbesondere zur Signierung und Dokumentation der Barumsätze verbunden ist
 - 7. Elektronische Aufzeichnung: vollständige, fortlaufend chronologisch geordnete Dokumentation von Bargeschäften in elektronischer Form
 - 8. Elektronische (kryptografische) Signatur: Daten in elektronischer Form, die anderen elektronischen Daten beigefügt oder logisch mit ihnen verbunden werden und die der Unterzeichner im Sinne des Art. 3 Z 9 eIDAS-VO zum Unterzeichnen im Sinne des Art. 3 Abs. 10 der eIDAS-VO verwendet
@@ -306,7 +306,7 @@ ohne unnötigen Aufschub bekannt zu geben.
 § 24. Die Organe der Abgabenbehörde sind berechtigt, die Übereinstimmung der im Gutachten ausgewiesenen Softwarekomponente laut § 21 Abs. 2 mit der im geschlossenen Gesamtsystem im Einsatz befindlichen Softwarekomponente zu überprüfen. Dazu muss das geschlossene Gesamtsystem eine Eingabemöglichkeit eines Startwertes zur lokalen Abfrage der Softwaresignaturwertes zur Verfügung stellen sowie den Softwaresignaturwert der Komponente berechnen und anzeigen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40231384","since":"2021-02-20","amended_by":"BGBl. II Nr. 83/2021"} -->
+<!-- {"label":"§ 25","id":"NOR40274968","since":"2025-12-31","amended_by":"BGBl. II Nr. 336/2025"} -->
 
 **5. Hauptstück Schlussbestimmungen**
 **Inkrafttreten bzw. Übergangsbestimmung**
@@ -315,6 +315,7 @@ ohne unnötigen Aufschub bekannt zu geben.
 (3) Abweichend von Abs. 1 und 2 treten die § 6, § 15, § 16, § 18, § 21 und § 22 mit 1. Juli 2016 in Kraft.
 (4) Diese Verordnung wurde gemäß der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, zuletzt geändert durch die Verordnung (EU) Nr. 1025/2012 zur europäischen Normung, zur Änderung der Richtlinien 89/686/EWG und 93/15/EWG sowie der Richtlinien 94/9/EG, 94/25/EG, 95/16/EG, 97/23/EG, 98/34/EG, 2004/22/EG, 2007/23/EG, 2009/23/EG und 2009/105/EG und zur Aufhebung des Beschlusses 87/95/EWG und des Beschlusses Nr. 1673/2006/EG, ABl. Nr. L 316 vom 14.11.2012 S. 12, bei der Europäischen Kommission unter der Notifikationsnummer 2015/515/A notifiziert.
 (5) Abweichend von § 9 Abs. 2 Z 4 sind auf Barumsätze betreffend Umsätze im Zeitraum nach dem 30. Juni 2020 und vor dem 1. Jänner 2022 der Betrag der Barzahlung getrennt nach Steuersätzen gemäß § 10 des Umsatzsteuergesetzes 1994, BGBl. Nr. 663/1994, in der jeweils geltenden Fassung, oder die davon abweichenden Steuersätze gemäß § 28 Abs. 52 UStG 1994 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2021 in die Signatur- bzw. Siegelerstellung einzubeziehen.
+(6) § 3 Z 5a in der Fassung des Bundesgesetzes BGBl. II Nr. 336/2025 tritt am Tag nach der Kundmachung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40185871","since":"2017-04-01","amended_by":"BGBl. II Nr. 210/2016"} -->
