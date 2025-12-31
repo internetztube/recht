@@ -104,16 +104,16 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (5) Bei Kontrollmessungen kann anstatt der Erfassung aller Stoffe eines Stoffgemisches entsprechend Abs. 2 Z 1 eine auf Leitkomponenten reduzierte Erfassung vorgenommen werden, wenn die Konzentrationsverhältnisse der Komponenten in der Luft untereinander gleich bleibend sind. Voraussetzung ist ausreichendes Vorwissen auf der Grundlage von Arbeitsbereichsanalysen, das sich auf Messungen der Konzentration der Komponenten gefährlicher Stoffe in der Luft am Arbeitsplatz stützt. Die Festlegung der Leitkomponenten hat unter Mitwirkung aller im Betrieb für den Arbeitnehmerschutz verantwortlichen Stellen zu erfolgen. Kriterien für die Auswahl einer oder mehrerer Leitkomponenten sind die Toxizität der bei der Arbeitsbereichsanalyse ermittelten Einzelstoffe, ihre Konzentrationsanteile in der Luft sowie ihre analytische Erfassbarkeit. Der Grenzwert für den aus einer bzw. mehreren Leitkomponenten ermittelten Bewertungsindex berechnet sich aus den Ergebnissen der bei der Arbeitsbereichsanalyse gewonnenen Erkenntnisse entsprechend den Anteilen der Leitkomponenten des Stoffgemisches in der Luft.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40266620","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
+<!-- {"label":"§ 8","id":"NOR40274758","since":"2025-12-31","amended_by":"BGBl. II Nr. 339/2025"} -->
 
 **Information der ArbeitnehmerInnen**
 § 8. (1) ArbeitnehmerInnen, die einen Arbeitstoff verwenden, für den ein Grenzwert besteht, sind über diese Tatsache zu informieren.
 (2) ArbeitnehmerInnen, die einen Arbeitstoff verwenden, der in Anhang I (Spalte 12) mit dem Hinweis „S“ versehen ist, sind darüber zu informieren, dass der Arbeitsstoff in weit überdurchschnittlichem Maß Überempfindlichkeitsreaktionen allergischer Art auslöst.
 (3) ArbeitnehmerInnen, die einen Arbeitstoff verwenden, der in Anhang I (Spalte 12) mit dem Hinweis „H“ versehen ist, sind darüber zu informieren, dass hinsichtlich des Arbeitsstoffes eine besondere Gefahr der Aufnahme durch die Haut besteht.
-(4) Arbeitnehmerinnen und Arbeitnehmer, die einen krebserzeugenden oder reproduktionstoxischen Arbeitsstoff verwenden, können darauf hingewiesen werden, dass sie sich nach Beendigung der Exposition fachärztlichen Gesundheitsuntersuchungen so lange unterziehen sollen, wie dies zur Sicherung ihrer Gesundheit nach Ansicht der untersuchenden Fachärztinnen oder Fachärzte jeweils erforderlich ist.
+(4) Arbeitnehmerinnen und Arbeitnehmer, die einen krebserzeugenden, keimzellmutagenen oder reproduktionstoxischen Arbeitsstoff verwenden, können darauf hingewiesen werden, dass sie sich nach Beendigung der Exposition fachärztlichen Gesundheitsuntersuchungen so lange unterziehen sollen, wie dies zur Sicherung ihrer Gesundheit nach Ansicht der untersuchenden Fachärztinnen oder Fachärzte jeweils erforderlich ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40135097","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
+<!-- {"label":"§ 9","id":"NOR40274759","since":"2025-12-31","amended_by":"BGBl. II Nr. 339/2025"} -->
 
 **Handhabung des Anhangs I**
 § 9. (1) In Anhang I werden MAK-Werte und TRK-Werte von Gasen, Dämpfen und flüchtigen Schwebstoffen angegeben:
@@ -127,43 +127,58 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (5) In Anhang I sind MAK-Werte und TRK-Werte für Schwebstoffe
 - 1. mit „E“ gekennzeichnet, wenn sie sich auf die einatembare Fraktion beziehen und
 - 2. mit „A“ gekennzeichnet, wenn sie sich auf die alveolengängige Fraktion beziehen.
-(6) In Anhang I (Spalte 4) sind fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe (Anhang VI)
+(6) In Anhang I (Spalte 4) sind fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe
 - 1. mit „F“ gekennzeichnet, wenn sie die Fruchtbarkeit beeinträchtigen können,
 - 2. mit „f“ gekennzeichnet, wenn sie vermutlich die Fruchtbarkeit beeinträchtigen können,
 - 3. mit“ D“ gekennzeichnet, wenn sie das Kind im Mutterleib schädigen können,
 - 4. mit „d“ gekennzeichnet, wenn sie vermutlich das Kind im Mutterleib schädigen können,
 - 5. mit „L“ gekennzeichnet, wenn sie Säuglinge über die Muttermilch schädigen können.
-(7) In Anhang I (Spalte 5) findet sich bei krebserzeugenden Arbeitsstoffen ein Verweis auf Anhang III (Liste krebserzeugender Arbeitsstoffe).
+(7) In Anhang I (Spalte 5) findet sich bei krebserzeugenden Arbeitsstoffen ein Verweis auf Arbeitsstoffe, die die Kriterien für die Einstufung als krebserzeugender Stoff nach Anhang I der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 353 vom 31.12.2008, S.1, in der jeweils geltenden Fassung, sowie auf Anhang III (Liste krebserzeugender Stoffgruppen und Stoffgemische) erfüllen.
 (8) In Anhang I werden TRK-Werte von Fasern als Konzentration in Fasern pro Kubikmetern (F/m3) angegeben. Eine Faser im Sinne des Anhangs I hat bei einem Verhältnis von Länge zu Durchmesser von größer als 3 : 1 eine Länge von mehr als fünf Mikrometer und einen Durchmesser von weniger als drei Mikrometer.
 (9) Wenn in Anhang I allgemein oder im Besonderen auf die Salze eines organischen Arbeitsstoffes Bezug genommen wird, ist, sofern nicht anderes angegeben, zur Beurteilung der Konzentration die Stammverbindung, von welcher das Salz abgeleitet ist, heranzuziehen.
 (10) Bei Arbeitsstoffen, die in der Luft sowohl als Schwebstoff als auch teilweise als Dampf vorliegen, bezieht sich der Grenzwert auf die Gesamtkonzentration des Stoffes als Schwebstoff und als Dampf. Die Grenzwerte für Kühlschmierstoffe bleiben unberührt.
+(11) In Anhang I (Spalte 13) findet sich ein Verweis auf Arbeitsstoffe, die die Kriterien für die Einstufung als keimzellmutagener Stoff nach Anhang I der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 353 vom 31.12.2008, S.1, in der jeweils geltenden Fassung, erfüllen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40198633","since":"2017-10-25","amended_by":"BGBl. II Nr. 288/2017"} -->
+<!-- {"label":"§ 10","id":"NOR40274760","since":"2025-12-31","amended_by":"BGBl. II Nr. 339/2025"} -->
 
 **2. Abschnitt**
-**Krebserzeugende und fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe**
+**Krebserzeugende, keimzellmutagene und reproduktionstoxische Arbeitsstoffe**
 **Einstufung und Unterteilung von krebserzeugenden Arbeitsstoffen**
 § 10. (1) Als krebserzeugend im Sinne des 4. Abschnittes des ASchG gelten jedenfalls Arbeitsstoffe, die
-- 1. in Anhang III (Liste krebserzeugender Arbeitsstoffe) oder Anhang V (Liste von Hölzern, deren Stäube als eindeutig krebserzeugend gelten) genannt sind oder
-- 2. nach den Bestimmungen des Chemikaliengesetzes 1996 oder des Pflanzenschutzmittelgesetzes 2011 als krebserzeugend einzustufen oder zu kennzeichnen sind oder die in Anhang I der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 353 S. 1, in der jeweils geltenden Fassung, genannten Kriterien für die Einstufung als karzinogener Stoff der Kategorie 1A oder 1B erfüllen.
+- 1. in in Anhang I/Stoffliste, Anhang III (Liste krebserzeugende Stoffgruppen und Stoffgemische) oder Anhang V (Liste von Hölzern, deren Stäube als eindeutig krebserzeugend gelten) genannt sind oder
+- 2. nach den Bestimmungen des Chemikaliengesetzes 1996 oder des Pflanzenschutzmittelgesetzes 2011 als krebserzeugend einzustufen oder zu kennzeichnen sind oder die in Anhang I der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 353 S. 1, in der jeweils geltenden Fassung, genannten Kriterien für die Einstufung als karzinogener Stoff erfüllen.
 (2) Krebserzeugende Arbeitsstoffe werden unterteilt in
-- 1. eindeutig krebserzeugende Arbeitsstoffe, das sind Arbeitsstoffe, die beim Menschen erfahrungsgemäß bösartige Geschwülste zu verursachen vermögen oder sich im Tierversuch als krebserzeugend erwiesen haben, und
-- 2. Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potenzial.
+- 1. eindeutig krebserzeugende Arbeitsstoffe, das sind Arbeitsstoffe, die bekanntermaßen (Kategorie 1A) oder wahrscheinlich (Kategorie 1B) beim Menschen karzinogen sind, und
+- 2. Arbeitsstoffe mit Verdacht auf karzinogene Wirkung beim Menschen (Kategorie 2).
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40198634","since":"2017-10-25","amended_by":"BGBl. II Nr. 288/2017"} -->
+<!-- {"label":"§ 10a","id":"NOR40274761","since":"2025-12-31","amended_by":"BGBl. II Nr. 339/2025"} -->
 
 **Einstufung und Unterteilung von fortpflanzungsgefährdenden (reproduktionstoxischen) Arbeitsstoffen**
 § 10a. (1) Als fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe im Sinne des 4. Abschnittes des ASchG gelten jedenfalls Arbeitsstoffe, die
-- 1. in Anhang VI (fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe) genannt sind oder
-- 2. nach den Bestimmungen des Chemikaliengesetzes 1996 oder des Pflanzenschutzmittelgesetzes 2011 als fortpflanzungsgefährdende Stoffe einzustufen und zu kennzeichnen sind oder die in Anhang I der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 353 S. 1, in der jeweils geltenden Fassung, genannten Kriterien für die Einstufung als reproduktionstoxischer Stoff der Kategorie 1A oder 1B erfüllen.
-(2) Fortpflanzungsgefährdende Stoffe werden unterteilt in:
-- 1. kann die Fruchtbarkeit beeinträchtigen,
-- 2. kann vermutlich die Fruchtbarkeit beeinträchtigen,
-- 3. kann das Kind im Mutterleib schädigen,
-- 4. kann vermutlich das Kind im Mutterleib schädigen,
-- 5. kann Säuglinge über die Muttermilch schädigen.
+- 1. in Anhang I/Stoffliste genannt sind oder
+- 2. nach den Bestimmungen des Chemikaliengesetzes 1996 oder des Pflanzenschutzmittelgesetzes 2011 als fortpflanzungsgefährdende Stoffe einzustufen und zu kennzeichnen sind oder die in Anhang I der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 353 S. 1, in der jeweils geltenden Fassung, genannten Kriterien für die Einstufung als reproduktionstoxischer Stofferfüllen.
+(2) Fortpflanzungsgefährdende Stoffe werden unterteilt in
+- 1. bekanntermaßen oder wahrscheinlich reproduktionstoxische Arbeitsstoffe (Kategorie 1A oder 1B):
+  - a. kann die Fruchtbarkeit beeinträchtigen,
+  - b. kann das Kind im Mutterleib schädigen,
+- 2. vermutlich reproduktionstoxische Arbeitsstoffe (Kategorie 2):
+  - a. kann vermutlich die Fruchtbarkeit beeinträchtigen,
+  - b. kann vermutlich das Kind im Mutterleib schädigen, und
+- 3. Arbeitsstoffe mit Wirkungen auf oder über die Laktation:
+  - a. kann Säuglinge über die Muttermilch schädigen.
+
+## § 10b
+<!-- {"label":"§ 10b","id":"NOR40274777","since":"2025-12-31","amended_by":"BGBl. II Nr. 339/2025"} -->
+
+**Einstufung und Unterteilung von erbgutverändernden (keimzellmutagenen) Arbeitsstoffen**
+§ 10b. (1) Als erbgutverändernde (keimzellmutagene) Arbeitsstoffe im Sinne des 4. Abschnittes des ASchG gelten jedenfalls Arbeitsstoffe, die
+- 1. in Anhang I (Spalte 13) genannt sind oder
+- 2. nach den Bestimmungen des Chemikaliengesetzes 1996 oder des Pflanzenschutzmittelgesetzes 2011 als fortpflanzungsgefährdende Stoffe einzustufen und zu kennzeichnen sind oder die in Anhang I der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 353 vom 31.12.2008, S. 1, in der jeweils geltenden Fassung, genannten Kriterien für die Einstufung als keimzellmutagener Stoff erfüllen.
+(2) Keimzellmutagene Arbeitsstoffe werden unterteilt in
+- 1. Arbeitsstoffe, die bekanntermaßen vererbbare Mutationen in Keimzellen von Menschen verursachen (Kategorie 1A oder 1B) und
+- 2. Arbeitsstoffe, die möglicherweise vererbbare Mutationen in Keimzellen von Menschen auslösen können (Kategorie 2).
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40020037","since":"2001-10-01"} -->
@@ -191,9 +206,9 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (2) Abs. 1 gilt nicht, wenn die Konzentration des Stoffes in einer Zubereitung unter 0,1 Gewichtsprozent beträgt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40266621","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
+<!-- {"label":"§ 13","id":"NOR40274762","since":"2025-12-31","amended_by":"BGBl. II Nr. 339/2025"} -->
 
-**Meldung eindeutig krebserzeugender und reproduktionstoxischer (Kategorie 1A und 1B) Arbeitsstoffe**
+**Meldung krebserzeugender, keimzellmutagener und reproduktionstoxischer Arbeitsstoffe der Kategorie 1A oder 1B**
 § 13. Die Meldung der beabsichtigten erstmaligen Verwendung gemäß § 42 Abs. 5 ASchG hat mindestens folgende Angaben zu enthalten:
 - 1. Name des Arbeitgebers/der Arbeitgeberin und Anschrift der Arbeitsstätte,
 - 2. voraussichtlich jährlich verwendete Mengen der betreffenden Stoffe und der Zubereitungen, in denen die betreffenden Stoffe enthalten sind,
@@ -203,22 +218,22 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 - 6. beabsichtigte Maßnahmen zur Gefahrenverhütung gemäß §§ 43 und 45 Abs. 5 ASchG.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40266622","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
+<!-- {"label":"§ 14","id":"NOR40274763","since":"2025-12-31","amended_by":"BGBl. II Nr. 339/2025"} -->
 
 **Schutz- oder Arbeitskleidung**
-§ 14. (1) ArbeitgeberInnen müssen den ArbeitnehmerInnen, für die die Gefahr einer Einwirkung von eindeutig krebserzeugenden oder reproduktionstoxischen (Kategorie 1A und 1B) Arbeitsstoffen besteht, zur Verfügung stellen:
+§ 14. (1) Arbeitgeberinnen bzw. Arbeitgeber müssen den Arbeitnehmerinnen bzw. Arbeitnehmern, für die die Gefahr einer Einwirkung von eindeutig krebserzeugenden, keimzellmutagenen oder reproduktionstoxischen Arbeitsstoffen der Kategorie 1A oder 1B besteht, zur Verfügung stellen:
 - 1. geeignete Schutzkleidung im Sinne der §§ 69 und 70 ASchG oder
 - 2. geeignete Arbeitskleidung im Sinne des § 71 Abs. 2 ASchG, sofern für die spezifischen chemischen Einwirkungen der verwendeten Arbeitsstoffe eine geeignete Schutzkleidung nicht erhältlich ist, und
 - 3. getrennte Aufbewahrungsmöglichkeiten für die Straßenkleidung einerseits und Arbeitskleidung oder persönliche Schutzausrüstung andererseits.
 (2) ArbeitgeberInnen müssen dafür sorgen, dass persönliche Schutzausrüstung nach jedem Gebrauch, erforderlichenfalls auch vor jedem Gebrauch, überprüft und gereinigt wird.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40266630","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
+<!-- {"label":"§ 14a","id":"NOR40274764","since":"2025-12-31","amended_by":"BGBl. II Nr. 339/2025"} -->
 
 **Unterweisung**
-§ 14a. (1) Arbeitnehmerinnen und Arbeitnehmer sind über die Eigenschaften von krebserzeugenden und reproduktionstoxischen Arbeitsstoffen und deren Auswirkungen auf die Gesundheit einschließlich der zusätzlichen Risiken durch Tabakkonsum zu informieren.
-(2) Die Unterweisung gemäß § 14 ASchG muss insbesondere neue oder veränderte Gefährdungen berücksichtigen, wenn Arbeitnehmerinnen und Arbeitnehmer neuen krebserzeugenden oder reproduktionstoxischen Arbeitsstoffen oder mehreren verschiedenen krebserzeugenden oder reproduktionstoxischen Arbeitsstoffen, auch solchen, die in gefährlichen Arzneimitteln enthalten sind, ausgesetzt sein können oder wenn sich die Umstände im Zusammenhang mit der Arbeit ändern.
-(3) Arbeitnehmerinnen und Arbeitnehmer im Gesundheitswesen (wie Kranken- und Kuranstalten, Ambulatorien, Arzt- und Zahnarztpraxen, Pflegeeinrichtungen, Einrichtungen zur psychosozialen Betreuung oder Suchtbekämpfung, Arbeitsplätze der mobilen Krankenbetreuung oder mobilen Pflege) sowie im Veterinärwesen, Apotheken und Labors, bei denen eine Exposition gegenüber krebserzeugenden oder reproduktionstoxischen Arbeitsstoffen besteht, sind regelmäßig zu unterweisen, jedenfalls wenn am jeweiligen Arbeitsplatz neuartige gefährliche Arzneimittel, die diese Arbeitsstoffe enthalten, verwendet werden.
+§ 14a. (1) Arbeitnehmerinnen und Arbeitnehmer sind über die Eigenschaften von krebserzeugenden, keimzellmutagenen und reproduktionstoxischen Arbeitsstoffen und deren Auswirkungen auf die Gesundheit einschließlich der zusätzlichen Risiken durch Tabakkonsum zu informieren.
+(2) Die Unterweisung gemäß § 14 ASchG muss insbesondere neue oder veränderte Gefährdungen berücksichtigen, wenn Arbeitnehmerinnen und Arbeitnehmer neuen krebserzeugenden, keimzellmutagenen oder reproduktionstoxischen Arbeitsstoffen oder mehreren verschiedenen krebserzeugenden, keimzellmutagenen oder reproduktionstoxischen Arbeitsstoffen, auch solchen, die in gefährlichen Arzneimitteln enthalten sind, ausgesetzt sein können oder wenn sich die Umstände im Zusammenhang mit der Arbeit ändern.
+(3) Arbeitnehmerinnen und Arbeitnehmer im Gesundheitswesen (wie Kranken- und Kuranstalten, Ambulatorien, Arzt- und Zahnarztpraxen, Pflegeeinrichtungen, Einrichtungen zur psychosozialen Betreuung oder Suchtbekämpfung, Arbeitsplätze der mobilen Krankenbetreuung oder mobilen Pflege) sowie im Veterinärwesen, Apotheken und Labors, bei denen eine Exposition gegenüber krebserzeugenden, keimzellmutagenen oder reproduktionstoxischen Arbeitsstoffen besteht, sind regelmäßig zu unterweisen, jedenfalls wenn am jeweiligen Arbeitsplatz neuartige gefährliche Arzneimittel, die diese Arbeitsstoffe enthalten, verwendet werden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40226245","since":"2020-09-03","amended_by":"BGBl. II Nr. 382/2020"} -->
@@ -337,85 +352,139 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 § 21. Dieser Abschnitt gilt für Arbeiten, bei denen Arbeitnehmer/innen Asbeststaub oder Staub von asbesthaltigen Materialien ausgesetzt sind oder sein können.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40079287","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+<!-- {"label":"§ 22","id":"NOR40274765","since":"2025-12-31","amended_by":"BGBl. II Nr. 339/2025"} -->
 
 **Meldung von Asbestarbeiten**
-§ 22. (1) Arbeitgeber/innen haben vor Beginn von Arbeiten nach § 21 dem zuständigen Arbeitsinspektorat den Ort (Anschrift), Beginn und Dauer der Arbeiten und alle Angaben nach § 13 schriftlich zu melden. Sofern es sich um Bauarbeiten im Sinne der BauV handelt, ist auch der Name der vorgesehenen Aufsichtsperson zu melden. Bei einer Änderung der Arbeitsbedingungen, durch die die Exposition gegenüber Asbeststaub oder Staub von asbesthaltigen Materialien erheblich zunehmen kann, muss eine neue Meldung erfolgen. Den Sicherheitsvertrauenspersonen und den Belegschaftsorganen ist Einsicht in die Meldung zu gewähren. Sind weder Sicherheitsvertrauenspersonen bestellt noch Belegschaftsorgane errichtet, ist den betroffenen Arbeitnehmern/innen Einsicht in die Meldung zu gewähren.
-(2) Abs. 1 gilt nicht für die folgenden in Z 1 bis 4 genannten Arbeiten, sofern Arbeitnehmer/innen dabei nur gelegentlichen Expositionen geringer Höhe (15.000 F/m³) ausgesetzt sind und sofern die Ermittlung und Beurteilung der Gefahren gemäß §§ 4 und 41 ASchG ergeben hat, dass der TRK-Wert für Asbest nicht überschritten wird:
+§ 22 (1) Arbeitgeberinnen bzw. Arbeitgeber haben vor Beginn von Arbeiten nach § 21 dem zuständigen Arbeitsinspektorat schriftlich zu melden:
+- 1. Name und Anschrift der Arbeitgeberin/des Arbeitgebers,
+- 2. Lage der Arbeitsstätte, Baustelle oder auswärtigen Arbeitsstelle und Angaben zum konkreten Arbeitsbereich, in denen die Arbeiten durchgeführt werden,
+- 3. Beginn und Dauer der Arbeiten,
+- 4. verwendete Asbestarten und Asbestmengen,
+- 5. Art der Arbeitsvorgänge unter Berücksichtigung der Schutz– und Dekontaminierungsmaßnahmen von Arbeitnehmerinnen bzw. Arbeitnehmern, die Art der Abfallentsorgung und bei Arbeiten in geschlossenen Räumen der Luftaustausch,
+- 6. Zahl der beteiligten Arbeitnehmerinnen bzw. Arbeitnehmern,
+- 7. eine Liste der voraussichtlich eingesetzten Arbeitnehmerinnen bzw. Arbeitnehmern und die individuellen Unterweisungsnachweise gemäß § 25a Abs. 4,
+- 8. das Datum der letzten Eignungs- oder Folgeuntersuchung, und
+- 9. die beabsichtigten Maßnahmen zur Minimierung der Exposition einschließlich einer Übersicht über die zu verwendende Ausrüstung.
+Z 8 muss nicht gemeldet werden, wenn dem Arbeitsinspektorat das Datum der letzten Eignungs- oder Folgeuntersuchung im Rahmen der Gesundheitsüberwachung gemäß § 52 Z 5 ASchG bekannt ist. Sofern es sich um Bauarbeiten im Sinne der BauV handelt, ist auch der Name der vorgesehenen Aufsichtsperson zu melden.
+(2) Bei einer Änderung der Arbeitsbedingungen, durch die die Exposition gegenüber Asbeststaub oder Staub von asbesthaltigen Materialien erheblich zunehmen kann, muss eine neue Meldung erfolgen.
+(3) Den Sicherheitsvertrauenspersonen und den Belegschaftsorganen ist Einsicht in die Meldung zu gewähren. Sind weder Sicherheitsvertrauenspersonen bestellt noch Belegschaftsorgane errichtet, ist den betroffenen Arbeitnehmerinnen bzw. Arbeitnehmern Einsicht in die Meldung zu gewähren.
+(4) Sofern Arbeitnehmerinnen bzw. Arbeitnehmer nur gelegentlichen Expositionen geringer Höhe ausgesetzt sind und die Ermittlung und Beurteilung der Gefahren gemäß §§ 4 und 41 ASchG ergeben hat, dass der TRK-Wert für Asbest nicht überschritten wird, ist eine Meldung gemäß Abs. 1 bei den folgenden Arbeitsvorgängen nicht erforderlich:
 - 1. kurze, nicht aufeinander folgende Wartungsarbeiten, bei denen nur an nicht brüchigen Materialien gearbeitet wird,
-- 2. Entfernung von intakten Materialien, in denen die Asbestfasern fest in einer Matrix gebunden sind, wobei diese Materialien nicht beschädigt werden,
+- 2. Entfernung von unbeschädigten Materialien, in denen die Asbestfasern fest in einer Matrix gebunden sind, wobei diese Materialien nicht beschädigt werden,
 - 3. Einkapselung und Einhüllung von asbesthaltigen Materialien in gutem Zustand oder
 - 4. Überwachung und Kontrolle der Luft und Probenahmen zur Feststellung des Vorhandenseins von Asbest in einem bestimmten Material.
-(3) Insbesondere bei den folgenden Arbeiten kann, wenn sie unter Einhaltung der Maßnahmen nach § 26 durchgeführt werden, davon ausgegangen werden, dass sie unter Abs. 2 fallen:
-- 1. Wartung und Reinigung von Standardheizkesseln,
-- 2. Rauchfangkehrerarbeiten bei asbesthältigen Schornsteinen,
-- 3. Bohren von Gerüstverankerungslöchern an Außenfassaden sowie Anbohren von Asbestzement-Fassadenplatten, Vorbereitungsarbeiten für Montagen bei Asbestzement-Platten,
-- 4. Ausbau, insbesondere von Dichtschnüren von Standardheizkesseln, von asbesthältigem Material aus Elektrospeicherheizgeräten, von asbesthaltigen Flachdichtungen, von asbesthaltigem Material bei Pumpen, Schiebern und sonstigen Armaturen, von asbesthaltigen Kupplungsscheiben, Scheibenbremsbelägen, Trommelbremsbelägen bei Kraftfahrzeugen sowie von Fensterrahmen und Türen mit asbesthaltigem Fugenkitt,
-- 5. zerstörungsfreier Ausbau von Asbestzement-Rohrleitungen, sowie
-- 6. Entfernen von einzelnen Asbestzement-Platten sowie von Vinyl-Asbestplatten (Flexplatten).
-(4) Arbeiten nach Abs. 2 sind gemäß § 95 Abs. 2 ASchG von der Anwendung des § 47 (Verzeichnis der Arbeitnehmer) und § 49 ASchG (Eignungs- und Folgeuntersuchungen) ausgenommen.
+
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR40274778","since":"2025-12-31","amended_by":"BGBl. II Nr. 339/2025"} -->
+
+**Gefahrenermittlung- und beurteilung sowie Festlegung von Schutzmaßnahmen zur Expositionsminimierung**
+§ 22a. (1) Arbeitgeberinnen bzw. Arbeitgeber müssen die Gefahren, denen die Arbeitnehmerinnen bzw. Arbeitnehmer durch Asbeststaub oder Staub von asbesthaltigen Materialien ausgesetzt sind, ermitteln und beurteilen. Dabei ist zu berücksichtigen, dass der Entfernung von Asbest oder asbesthaltigen Materialien Vorrang vor anderen Arten des Umgangs mit Asbest (der Behandlung von Asbest) einzuräumen ist.
+(2) Arbeitgeberinnen bzw. Arbeitgeber haben bei Arbeiten nach § 21 dafür zu sorgen, dass zusätzlich zu § 43 ASchG folgende Maßnahmen getroffen werden:
+- 1. Arbeitsverfahren sind so zu gestalten, dass kein Asbeststaub entsteht. Ist dies nicht möglich, ist die Freisetzung von Asbeststaub in die Luft durch nach dem Stand der Technik zu treffende Schutzmaßnahmen zu vermeiden.
+- 2. Alle Arbeitsbereiche, Arbeitsmittel und sonstige Ausrüstungen sind regelmäßig, möglichst mit saugenden Verfahren, zu reinigen und zu warten.
+- 3. Arbeitskleidung und persönliche Schutzausrüstung, die mit Asbest in Berührung gekommen sind, sowie Asbest, Asbeststaub freisetzendes oder asbesthaltiges Material und asbesthaltige Abfälle sind so rasch wie möglich in geeigneten geschlossenen Behältnissen, deren Kennzeichnung auf Asbest als Inhalt hinweist, aufzubewahren und ohne Staubentwicklung abzutransportieren. Behältnisse, in denen asbesthaltige Abfälle gesammelt werden, sind mit einem Hinweis auf ihren Inhalt zu kennzeichnen. Z 3 gilt nicht für asbesthaltige Abfälle aus bergbaulichen Tätigkeiten.
+- 4. Arbeitnehmerinnen bzw. Arbeitnehmer sind nach dem Stand der Technik geeigneten Dekontaminierungsverfahren zu unterziehen.
+- 5. Bei Arbeiten in geschlossenen Räumen ist für eine ausreichende Sauerstoffzufuhr in der Atemluft zu sorgen.
+- 6. Bauteile aus Asbestzement müssen möglichst zerstörungsfrei im Ganzen demontiert werden.
+- 7. Materialien, in denen Asbestfasern fest in einer Matrix gebunden sind, dürfen nur mit Handgeräten oder mit geeigneten, langsam laufenden, die Entstehung von Asbeststaub möglichst vermeidenden Arbeitsmitteln, die mit geeigneten filternden Absaugungen versehen sind, oder mit Arbeitsmitteln, die im Nassverfahren arbeiten, bearbeitet werden.
+- 8. Das Schneiden mittels Trennscheibe ist verboten.
+(3) Kann eine Grenzwertüberschreitung nicht durch andere Maßnahmen nach § 43 ASchG vermieden werden und ist das Tragen von individuellem Atemschutz erforderlich, ist die Verwendung auf ein absolutes zeitliches Minimum zu reduzieren. Während der Dauer der Arbeiten sind die für die Erholung der Arbeitnehmerinnen bzw. Arbeitnehmer erforderlichen Pausen je nach physischer und klimatischer Belastung festzulegen.
+(4) Wird der Grenzwert überschritten oder gibt es Grund zur Annahme, dass asbesthaltige Materialien, die vor den Arbeiten nicht ermittelt wurden, freigesetzt worden sind und dabei Staub entstanden ist, so sind die Arbeiten sofort einzustellen. Die Arbeiten in dem betroffenen Bereich sind erst fortzusetzen, nachdem für die betroffenen Arbeitnehmer geeignete Schutzmaßnahmen ergriffen worden sind. Die Ursachen der Grenzwertüberschreitung sind zu ermitteln und so bald wie möglich geeignete Abhilfemaßnahmen zu treffen. Zur Überprüfung der Wirksamkeit der Maßnahmen ist eine Grenzwert-Vergleichsmessung gemäß § 28 Abs. 3 durchzuführen.
+(5) Ergänzend zu den Maßnahmen nach § 14 haben Arbeitgeberinnen bzw. Arbeitgeber dafür zu sorgen, dass die mit Asbest verschmutzte Schutz- oder Arbeitskleidung innerbetrieblich gereinigt wird. Außerbetrieblich darf die Reinigung nur durch ein dafür speziell ausgestattetes Reinigungsunternehmen durchgeführt werden. In diesem Fall ist die verschmutzte Kleidung in geschlossenen Behältern zu befördern. Die Schutz- oder Arbeitskleidung darf nicht in Haushalte der Arbeitnehmerinnen bzw. Arbeitnehmer zur Reinigung mitgenommen werden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40079288","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+<!-- {"label":"§ 23","id":"NOR40274766","since":"2025-12-31","amended_by":"BGBl. II Nr. 339/2025"} -->
 
 **Arbeitsplan**
 § 23. (1) Vor Beginn von Abbrucharbeiten oder der Entfernung von Asbest oder asbesthaltigen Materialien (insbesondere aus Gebäuden, Bauten, Geräten und Anlagen, Tunnelbauten, Bergbauanlagen sowie aus Schiffen) ist ein schriftlicher Arbeitsplan zu erstellen und dem Sicherheits- und Gesundheitsschutzdokument anzuschließen. Auf Verlangen ist der Arbeitsplan dem zuständigen Arbeitsinspektorat vor Beginn der vorgesehenen Arbeiten zu übermitteln. Der Arbeitsplan hat insbesondere vorzusehen, dass
 - 1. Asbest oder asbesthaltige Materialien vor Anwendung der Abbruchtechniken entfernt werden, außer in den Fällen, in denen diese Entfernung für Arbeitnehmer/innen eine größere Gefahr verursachen würde, als wenn der Asbest oder die asbesthaltigen Materialien an Ort und Stelle verbleiben würden,
 - 2. erforderlichenfalls geeignete Atemschutzgeräte und andere persönliche Schutzausrüstung gemäß § 69 ASchG zur Verfügung gestellt werden,
-- 3. nach Abschluss der Abbruch- oder Sanierungsarbeiten geprüft wird, dass keine Gefährdung durch Asbest am Arbeitsplatz mehr besteht.
-(2) Auf Verlangen des zuständigen Arbeitsinspektorates hat der Arbeitsplan zusätzliche Angaben über die Eigenschaften der Ausrüstungen für den Schutz und die Dekontaminierung jener Arbeitnehmer/innen, die Arbeiten gemäß Abs. 1 durchführen, sowie für den Schutz sonstiger Arbeitnehmer/innen, die sich am Ort der Arbeiten oder in dessen Nähe aufhalten, zu enthalten.
+- 3. nach Abschluss der Abbruch- oder Sanierungsarbeiten geprüft wird, dass keine Gefährdung durch Asbest am Arbeitsplatz mehr besteht, bevor andere Tätigkeiten wieder aufgenommen werden.
+(2) Auf Verlangen des zuständigen Arbeitsinspektorates hat der Arbeitsplan zusätzliche Angaben über
+- 1. die Art und voraussichtliche Dauer der Arbeiten
+- 2. die Anschrift der Arbeitsstätte, Baustelle oder auswärtigen Arbeitsstelle,
+- 3. die angewendeten Arbeitsverfahren und
+- 4. die Eigenschaften der Ausrüstungen für den Schutz und die Dekontaminierung jener Arbeitnehmerinnen bzw. Arbeitnehmer, die Arbeiten gemäß Abs. 1 durchführen, sowie für den Schutz sonstiger Arbeitnehmerinnen bzw. Arbeitnehmer, die sich am Ort der Arbeiten oder in dessen Nähe aufhalten,
+zu enthalten.
 (3) Wenn Arbeiten gemäß Abs. 1 voraussichtlich länger als fünf Arbeitstage dauern, ist der Arbeitsplan am Arbeitsort zur Einsichtnahme aufzulegen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40079289","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+<!-- {"label":"§ 24","id":"NOR40274767","since":"2025-12-31","amended_by":"BGBl. II Nr. 339/2025"} -->
 
 **Messungen der Asbestkonzentration**
 § 24. (1) Für Messungen der Asbestfaserkonzentration gilt der 5. Abschnitt.
 (2) Die Fasern sind insbesondere zu zählen
-- 1. mit dem PCM (Phasenkontrastmikroskop), und zwar unter Anwendung des von der WHO (Weltgesundheitsorganisation) 1997 empfohlenen Verfahrens oder
-- 2. mit dem Rasterelektronenmikroskop (REM) oder
-- 3. mit einem anderen Verfahren, das zumindest zu gleichwertigen oder repräsentativeren Ergebnissen führt.
+- 1. durch Elektronenmikroskopie (EM) oder
+- 2. mit einem anderen Verfahren, das zumindest zu gleichwertigen oder repräsentativeren Ergebnissen führt. Bis zum 20. Dezember 2029 kann die Faserzählung noch durch Phasenkontrastmikroskopie (PCM) nach der 1997 von der Weltgesundheitsorganisation empfohlenen Methode oder nach einem anderen Verfahren durchgeführt werden, das zu gleichwertigen oder genaueren Ergebnissen führt.
 (3) Vor Probenahmen sind die Sicherheitsvertrauenspersonen oder die Belegschaftsorgane anzuhören. Sind weder Sicherheitsvertrauenspersonen noch Belegschaftsorgane bestellt, sind die betroffenen Arbeitnehmer/innen anzuhören.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40079290","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+<!-- {"label":"§ 25","id":"NOR40274768","since":"2025-12-31","amended_by":"BGBl. II Nr. 339/2025"} -->
 
-**Information und Unterweisung**
-§ 25. (1) Die Information der Arbeitnehmer/innen nach § 12 ASchG hat jedenfalls zu enthalten:
+**Information**
+§ 25. Die Information der Arbeitnehmer/innen nach § 12 ASchG hat jedenfalls zu enthalten:
 - 1. die Gefahren für die Gesundheit infolge einer Exposition gegenüber Asbeststaub oder Staub von asbesthaltigen Materialien,
 - 2. die vorgeschriebenen Grenzwerte und die Notwendigkeit der Überwachung der Luft,
 - 3. die Vorschriften über die Hygienemaßnahmen, einschließlich der Notwendigkeit, nicht zu rauchen,
 - 4. die erforderlichen Vorsichtsmaßnahmen in Bezug auf das Tragen und die Verwendung von Schutzausrüstung und Schutzkleidung,
 - 5. die besonderen Vorsichtsmaßnahmen, um die Asbestexposition so weit wie möglich zu verringern,
 - 6. den Hinweis, dass sich die Arbeitnehmer/innen nach Beendigung der Exposition lungenfachärztlichen Gesundheitsuntersuchungen so lange unterziehen sollen, wie dies zur Sicherung ihrer Gesundheit nach Ansicht der untersuchenden Fachärztinnen oder Fachärzte jeweils erforderlich ist.
-(2) Die Unterweisung der Arbeitnehmer/innen nach § 14 ASchG hat insbesondere Folgendes zu enthalten:
-- 1. Eigenschaften von Asbest und seine Auswirkungen auf die Gesundheit einschließlich der synergistischen Wirkung des Rauchens,
-- 2. Arten von Erzeugnissen oder Materialien, die Asbest enthalten können,
-- 3. Arbeiten, bei denen eine Asbestexposition auftreten kann und die Bedeutung von Vorkehrungen zur Expositionsminderung,
-- 4. sichere Arbeitsverfahren, Kontrollen und persönliche Schutzausrüstungen,
-- 5. Zweck, Angebot und Auswahl, Wirkungsgrenzen und richtiger Einsatz von Atemschutzausrüstungen,
-- 6. Dekontaminationsverfahren, Notfallverfahren und Abfallbeseitigung,
-- 7. erforderliche Eignungs- und Folgeuntersuchungen.
+
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40274779","since":"2025-12-31","amended_by":"BGBl. II Nr. 339/2025"} -->
+
+**Unterweisung**
+§ 25a. (1) Arbeitgeberinnen bzw. Arbeitgeber haben Arbeitnehmerinnen bzw. Arbeitnehmer, die Asbeststaub oder Staub asbesthaltiger Materialien ausgesetzt sind oder ausgesetzt sein können, vor Aufnahme der Tätigkeit und danach in regelmäßigen Abständen über die sichere Durchführung von Asbestarbeiten nach § 14 ASchG zu unterweisen. Darüber hinaus hat eine Unterweisung zu erfolgen, wenn ein zusätzlicher Schulungsbedarf festgestellt wird. Die Dauer der Unterweisung muss in einem angemessenen Verhältnis zu den Aufgaben der Arbeitnehmerinnen bzw. Arbeitnehmer stehen. Die Unterweisung ist von einer geeigneten Person durchzuführen.
+(2) Die Unterweisung gemäß Abs. 1 hat durch theoretische und praktische Übungen zu erfolgen und Folgendes zu umfassen:
+- 1. Arbeitnehmerschutzvorschriften, sonstige Rechtsvorschriften oder Richtlinien zur sicheren Durchführung von Asbestarbeiten,
+- 2. Eigenschaften von Asbest und seine Auswirkungen auf die Gesundheit einschließlich der synergistischen Wirkung des Rauchens,
+- 3. Arten von Erzeugnissen oder Materialien, die Asbest enthalten können,
+- 4. Arbeiten, bei denen eine Asbestexposition auftreten kann, und die Bedeutung von Vorkehrungen zur Expositionsminderung,
+- 5. sichere Arbeitsverfahren, Kontrollen und persönliche Schutzausrüstungen,
+- 6. Zweck, Angebot und Auswahl, Wirkungsgrenzen und richtige Verwendung von persönlicher Schutzausrüstung unter Berücksichtigung von Atemschutzausrüstungen,
+- 7. Vorgehensweise in Notfällen, bei Dekontaminationsverfahren und der Abfallbeseitigung sowie
+- 8. Anforderungen an Eignungs- und Folgeuntersuchungen gemäß der Verordnung über die Gesundheitsüberwachung am Arbeitsplatz (VGÜ), BGBl. II Nr. 27/1997, in der jeweils gültigen Fassung.
+Die Unterweisung ist so genau wie möglich an die fachlichen Kenntnisse und die Berufserfahrung der Arbeitnehmerinnen bzw. Arbeitnehmer und die damit verbundenen spezifischen Aufgaben und Arbeitsmethoden dieses Berufs anzupassen.
+(3) Arbeitnehmerinnen bzw. Arbeitnehmer, die Abbruch- oder Asbestsanierungsarbeiten durchführen, haben zusätzlich zu der Unterweisung nach Abs. 2 eine Schulung zum Einsatz technischer Geräte und Maschinen zur Eindämmung der Freisetzung und Ausbreitung von Asbestfasern bei Arbeitsverfahren zu absolvieren.
+(4) Den Arbeitnehmerinnen bzw. Arbeitnehmern ist eine Bestätigung über die erfolgreiche Absolvierung der Unterweisung auszustellen, die folgende Angaben zu enthalten hat:
+- 1. Name der Arbeitnehmerin/des Arbeitnehmers,
+- 2. Datum und Dauer der Unterweisung,
+- 2. Inhalt der Unterweisung,
+- 3. Sprache, in der die Unterweisung durchgeführt wurde,
+- 4. Name, Qualifikation und Kontaktdaten der Ausbildnerin/des Ausbildners oder der Einrichtung, die die Unterweisung durchgeführt hat.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40079291","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+<!-- {"label":"§ 26","id":"NOR40274769","since":"2025-12-31","amended_by":"BGBl. II Nr. 339/2025"} -->
 
-**Minimierung der Exposition**
-§ 26. (1) Bei Arbeiten nach § 21 müssen Arbeitgeber/innen dafür sorgen, dass zusätzlich zu den Maßnahmen nach § 43 ASchG folgende Maßnahmen getroffen werden:
-- 1. Alle Arbeitsbereiche und Arbeitsmittel sind regelmäßig, möglichst mit saugenden Verfahren, zu reinigen und zu warten;
-- 2. Arbeitskleidung und persönliche Schutzausrüstung, die mit Asbest in Berührung gekommen sind, sowie Asbest, Asbeststaub freisetzendes oder asbesthaltiges Material und asbesthaltige Abfälle sind, erforderlichenfalls nach geeigneter Behandlung und Verpackung, in geeigneten geschlossenen Behältnissen aufzubewahren und ohne Staubentwicklung abzutransportieren. Behältnisse, in denen asbesthaltige Abfälle gesammelt werden, sind mit einem Hinweis auf ihren Inhalt zu kennzeichnen.
-(2) Bei Arbeiten nach § 21 sind Arbeitsverfahren so zu gestalten, dass kein Asbeststaub entsteht. Ist dies nicht möglich, muss die Freisetzung von Asbeststaub in die Luft, soweit dies nach dem Stand der Technik möglich ist, vermieden werden. Bauteile aus Asbestzement müssen möglichst zerstörungsfrei im Ganzen demontiert werden. Materialien, in denen Asbestfasern fest in einer Matrix gebunden sind, dürfen nur mit Handgeräten oder mit geeigneten, langsam laufenden, die Entstehung von Asbeststaub möglichst vermeidenden Arbeitsmitteln, die mit geeigneten filternden Absaugungen versehen sind, oder mit Arbeitsmitteln, die im Nassverfahren arbeiten, bearbeitet werden. Das Schneiden mittels Trennscheibe ist verboten.
-(3) Kann eine Grenzwertüberschreitung nicht durch andere Maßnahmen nach § 43 ASchG vermieden werden und ist das Tragen individueller Atemschutzgeräte erforderlich, ist deren Verwendung auf ein absolutes zeitliches Minimum zu reduzieren. Während der Dauer der Arbeiten sind entsprechende Erholungszeiten je nach physischer und klimatischer Belastung festzulegen.
+**Ermächtigte Arbeitgeberinnen und Arbeitgeber für Abbruch- oder Asbestsanierungsarbeiten**
+§ 26. (1) Abbruch- oder Asbestsanierungsarbeiten dürfen nur von ermächtigten Arbeitgeberinnen bzw. Arbeitgebern durchgeführt werden. Arbeitgeberinnen bzw. Arbeitgeber gelten als ermächtigt, wenn sie geeignete Maßnahmen nach Abs. 2 nachweisen und in eine Liste nach Abs. 4 eingetragen sind.
+(2) Arbeitgeberinnen bzw. Arbeitgeber haben acht Wochen vor dem erstmaligen Beginn der Abbruch- oder Asbestsanierungsarbeiten dem/der für Arbeit zuständigen Bundesminister/Bundesministerin einen Nachweis für die Einhaltung geeigneter Maßnahmen zur Minimierung der Exposition von Arbeitnehmerinnen bzw. Arbeitnehmern unter Berücksichtigung der Vorgaben nach § 45 Abs. 4 ASchG vorzulegen:
+- 1. Die Zahl der Arbeitnehmerinnen bzw. Arbeitnehmer, die Asbeststaub oder asbesthaltigen Materialien ausgesetzt sind, ist so weit wie möglich zu beschränken.
+- 2. Arbeitsverfahren sind so zu gestalten, dass kein Asbeststaub entsteht. Ist dies nicht möglich, ist die Freisetzung von Asbeststaub durch geeignete Maßnahmen, wie Unterdrückung von Asbeststaub, Absaugen von Asbeststaub an der Quelle oder kontinuierliche Sedimentierung von in der Luft schwebenden Asbestfasern, zu verhindern. Arbeitnehmerinnen bzw. Arbeitnehmer sind nach dem Stand der Technik geeigneten Dekontaminierungsverfahren zu unterziehen. Bei Arbeiten in geschlossenen Räumen ist für eine ausreichende Sauerstoffzufuhr in der Atemluft zu sorgen.
+- 3. Für eine regelmäßige Reinigung und Wartung der Arbeitsbereiche und Ausrüstungen ist zu sorgen.
+- 4. Asbest, Staub freisetzendes asbesthaltiges Material und Abfälle sind in geeigneten, geschlossenen Behältnissen, deren Kennzeichnung auf Asbest als Inhalt hinweist, aufzubewahren und abzutransportieren.
+- 5. Vorlage der Bestätigungen über die positive Absolvierung der Unterweisung gemäß § 25a.
+- 6. Bekanntgabe von Namen und Anschrift der Arbeitgeberinnen bzw. Arbeitgeber, Telefonnummer und Email-Adresse.
+(3) Der/die für Arbeit zuständige Bundesminister/Bundesministerin hat zu prüfen, ob die Maßnahmen nach Abs. 2 gegeben sind.
+(4) Der/die für Arbeit zuständige Bundesminister/Bundesministerin hat eine Liste der ermächtigten Arbeitgeberinnen bzw. Arbeitgeber, die Abbruch- oder Asbestsanierungsarbeiten durchführen, zu erstellen und regelmäßig zu aktualisieren sowie im Internet zu veröffentlichen. Diese Liste hat zu enthalten: Name, Anschrift, Telefonnummer und Email-Adresse der Arbeitgeberinnen bzw. Arbeitgeber. In diese Liste sind alle Arbeitgeberinnen bzw. Arbeitgeber aufzunehmen, bei denen die Überprüfung gemäß Abs. 3 ergeben hat, dass die Voraussetzungen nach Abs. 2 erfüllt sind. Ergibt die Überprüfung, dass die zu setzenden Maßnahmen nicht ausreichend sind, sind die Arbeitgeberinnen bzw. Arbeitgeber zur Verbesserung derselben schriftlich aufzufordern. Werden die Voraussetzungen weiterhin nicht erfüllt, hat keine Aufnahme in die Liste zu erfolgen.
+(5) Arbeitgeberinnen bzw. Arbeitgeber haben nach Aufnahme der Abbruch- und Asbestsanierungsarbeiten allfällige Änderungen der Angaben in Abs. 2 Z 2 bis 6 und eine allfällige Beendigung der Tätigkeit zu melden.
+(6) Arbeitgeberinnen bzw. Arbeitgeber sind von der Liste nach Abs. 4 zu streichen, wenn
+- 1. die Voraussetzungen nach Abs. 1 nicht mehr vorliegen oder
+- 2. diese auf Grund einer Übertretung der geltenden Bestimmungen zu Asbest gemäß dem ASchG oder dieser Verordnung rechtskräftigt bestraft wurden oder
+- 3. innerhalb der letzten fünf Jahre keine Meldung gemäß § 22 erfolgte.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40079292","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+<!-- {"label":"§ 27","id":"NOR40274770","since":"2025-12-31","amended_by":"BGBl. II Nr. 339/2025"} -->
 
 **Besondere Arbeiten**
-§ 27. (1) Vor Beginn von Abbruch- oder Instandhaltungsarbeiten müssen Arbeitgeber/innen feststellen, ob und in welchem Umfang asbesthaltige Materialien enthalten sind. Dazu haben sie geeignete Vorkehrungen zu treffen und erforderlichenfalls die entsprechenden Informationen bei den Eigentümer/innen einzuholen.
-(2) Bei bestimmten Arbeiten (wie Abbruch-, Sanierungs-, Reparatur- oder Instandhaltungsarbeiten), bei denen trotz Vornahme aller in Frage kommenden Maßnahmen nach § 43 ASchG eine Grenzwertüberschreitung vorherzusehen ist, sind folgende zusätzliche Maßnahmen zu setzen:
+§ 27. (1) Vor Durchführung von Abbruch-, Instandhaltungs- oder Renovierungsarbeiten müssen Arbeitgeberinnen bzw. Arbeitgeber entsprechende Informationen bei den Eigentümern der betroffenen Räumlichkeiten, von anderen Arbeitgeberinnen bzw. Arbeitgeber oder über andere Quellen wie einschlägige Verzeichnisse einholen und geeignete Vorkehrungen treffen, um vermutlich asbesthaltige Materialien zu ermitteln. Sind derartige Informationen nicht verfügbar, haben Arbeitgeberinnen bzw. Arbeitgeber zu veranlassen, dass eine fachkundige Person prüft, ob asbesthaltiges Material vorhanden ist, und vor Beginn der Arbeiten das Ergebnis dieser Prüfung einzuholen.
+(2) Als fachkundige Personen gelten befugte Fachpersonen oder Fachanstalten im Sinn des § 2 Abs. 6 Z 6 lit. a des Abfallwirtschaftsgesetzes 2002 (AWG 2002), BGBl. I Nr. 102/2002, in der jeweils geltenden Fassung, und rückbaukundige Personen im Sinn des § 3 Z 19 der Recycling-Baustoffverordnung, BGBl. II Nr. 181/2015, in der jeweils geltenden Fassung, die Kenntnisse über Asbest aufweisen.
+(3) Die fachkundige Person hat im Rahmen einer Begehung Proben aus den Bauteilen zu entnehmen und im Anschluss zu analysieren, sofern nicht offensichtlich Asbest oder asbesthaltige Materialien in den betroffenen Räumlichkeiten enthalten sind.
+(4) Arbeitgeberinnen bzw. Arbeitgeber haben anderen Arbeitgeberinnen bzw. Arbeitgebern auf Verlangen die Ergebnisse der Prüfung nach Abs. 1 zur Verfügung zu stellen, wenn diese Arbeiten in den betreffenden Räumlichkeiten durchführen werden.
+(5) Bei bestimmten Arbeiten (wie Abbruch-, Sanierungs-, Reparatur- oder Instandhaltungsarbeiten), bei denen trotz Vornahme aller in Frage kommenden Maßnahmen nach § 43 ASchG eine Grenzwertüberschreitung vorherzusehen ist, sind folgende zusätzliche Maßnahmen zu setzen:
 - 1. Der Arbeitsbereich ist durch entsprechende Warnschilder zu kennzeichnen, die darauf hinweisen, dass der Grenzwert voraussichtlich überschritten wird.
 - 2. Der Arbeitsbereich ist abzugrenzen, dicht abzuschotten und darf nur über eine Schleusenanlage betreten werden. Weiters ist ein Unterdruck aufrecht zu erhalten und die Raumluft aus dem Arbeitsbereich abzusaugen und über geeignete Filter ins Freie abzuführen.
-- 3. Für Arbeitnehmer/innen ist entsprechende Schutzkleidung zur Verfügung zu stellen, um den Kontakt der Arbeitnehmer/innen mit Asbest zu vermeiden.
+- 3. Für Arbeitnehmer/innen ist entsprechende persönliche Schutzausrüstung zur Verfügung zu stellen, um den Kontakt der Arbeitnehmer/innen mit Asbest zu vermeiden.
 - 4. Die mit diesen Arbeiten beschäftigten Arbeitnehmer/innen sind mit Frischluftgeräten oder mit motorunterstützten Filtergeräten mit geeigneten Partikelfiltern unter Verwendung von Vollmasken oder mit gleichwertigen Kopfteilen auszurüsten.
 - 5. Nach Beendigung der Arbeiten ist noch im Arbeits- oder Schleusenbereich der den Schutzanzügen anhaftende Staub abzuwaschen oder abzusaugen. In der Schleuse ist für je höchstens fünf Arbeitnehmer/innen, die gleichzeitig ihre Arbeit beenden, eine Dusche vorzusehen.
 
@@ -568,28 +637,57 @@ Werden Arbeitsstoffe der Gefahrenklasse Ätz-/Reizwirkung auf die Haut (Gefahren
 (6) Abs. 1 bis Abs. 5 gilt nicht für Industriestaubsauger, die nur für die Abreinigung verwendet werden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40266637","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
-
-**Umsetzung von Rechtsakten der Europäischen Union**
-§ 33. Durch diese Verordnung wird die Richtlinie (EU) 2022/431 des Europäischen Parlaments und des Rates vom 9. März 2022 zur Änderung der Richtlinie 2004/37/EG über den Schutz der Arbeitnehmer gegen Gefährdung durch Exposition gegenüber Karzinogenen, Mutagenen oder reproduktionstoxischen Stoffen bei der Arbeit, ABl. L 88 vom 16.03.2022 S. 1, umgesetzt.
-
-## § 34
-<!-- {"label":"§ 34","id":"NOR40266623","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
+<!-- {"label":"§ 33","id":"NOR40274771","since":"2025-12-31","amended_by":"BGBl. II Nr. 339/2025"} -->
 
 **6. Abschnitt**
 **Übergangs- und Schlussbestimmungen**
+**Umsetzung von Rechtsakten der Europäischen Union**
+§ 33. Durch diese Verordnung werden folgende Richtlinien der Europäischen Union umgesetzt:
+- 1. Richtlinie (EU) 2022/431 zur Änderung der Richtlinie 2004/37/EG über den Schutz der Arbeitnehmer gegen Gefährdung durch Exposition gegenüber Karzinogenen, Mutagenen oder reproduktionstoxischen Stoffen bei der Arbeit, ABl. L 88 vom 16.03.2022 S. 1.
+- 2. Richtlinie (EU) 2023/2668 zur Änderung der Richtlinie 2009/148/EG über den Schutz der Arbeitnehmer gegen Gefährdung durch Asbest am Arbeitsplatz, ABl. Nr. L vom 30.11.2023 S.1.
+- 3. Richtlinie (EU) 2024/869 zur Änderung der Richtlinie 2004/37/EG und der Richtlinie 98/24/EG hinsichtlich der Grenzwerte für Blei und seine anorganischen Verbindungen sowie für Diisocyanate, ABl. Nr. L vom 19.03.2024 S.1.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR40274772","since":"2025-12-31","amended_by":"BGBl. II Nr. 339/2025"} -->
+
 **Übergangsbestimmungen**
 § 34. (1) Bescheidmäßige Vorschreibungen über Messungen bleiben unberührt.
 (2) Vor dem 1. Januar 2012 bereits genehmigte Absauganlagen, Entstauber und Arbeitsmittel mit integrierter Absaugung dürfen bis 1. Januar 2020 weiterverwendet werden, auch wenn sie die Bedingungen des § 15 Abs. 3 erster Satz iVm § 15 Abs. 2 Z 1 nicht erfüllen. Soweit es sich dabei jedoch um Reinluftanlagen (Unterdruckanlagen), Entstauber und Arbeitsmittel mit integrierter Absaugung handelt, darf die Konzentration des Holzstaubes in der rückgeführten Luft ein Zehntel des TRK-Wertes nicht überschreiten.
 (3) Vor dem 1. Januar 2012 bereits genehmigte Absauganlagen dürfen bis 1. Januar 2020 weiterverwendet werden, auch wenn sie die Bedingungen des § 17 Abs. 1 Z 2, 3 und 5 nicht erfüllen.
-(4) Abweichend von Anhang I (Stoffliste) beträgt der TRK-Wert für Chrom (VI)-Verbindungen bis zum 17. Jänner 2025
-- 1. für alle Arbeiten als Tagesmittelwert 0,02 mg/m³ einatembare Fraktion,
-- 2. für Schweiß- oder Plasmaschneidearbeiten oder ähnliche raucherzeugende Arbeitsverfahren als Tagesmittelwert 0,05 mg/m³ einatembare Fraktion.
-(5) Der Grenzwert für Trimethylamin in der Fassung BGBl. II Nr. 156/2021 tritt mit 20. Mai 2021 in Kraft.
-(6) Vor Inkrafttreten dieser Verordnung in der Fassung BGBl. II Nr. 156/2021 aufgrund des ASchG oder aufgrund des Arbeitnehmerschutzgesetzes, BGBl. Nr. 234/1972, erlassene Bescheide über dieselbetriebene Flurförderfahrzeuge in geschlossenen Räumen gelten bis zum 20. Februar 2023, im Untertage- und Tunnelbau bis 20. Februar 2026, unberührt weiter.
+(4) Der Grenzwert für Trimethylamin in der Fassung BGBl. II Nr. 156/2021 tritt mit 20. Mai 2021 in Kraft.
+(5) Vor Inkrafttreten dieser Verordnung in der Fassung BGBl. II Nr. 156/2021 aufgrund des ASchG oder aufgrund des Arbeitnehmerschutzgesetzes, BGBl. Nr. 234/1972, erlassene Bescheide über dieselbetriebene Flurförderfahrzeuge in geschlossenen Räumen gelten bis zum 20. Februar 2023, im Untertage- und Tunnelbau bis 20. Februar 2026, unberührt weiter.
+(Anm.: Abs. 6 wurde nicht vergeben)
+(7) Für die nachstehenden Arbeitsstoffe gelten bis 8. April 2026 abweichend von Anhang I/2025 in der Fassung BGBl. II Nr. 339/2025 folgende Grenzwerte:
+- 1. Diisocyanattoluole m-Tolylidendiisocyanat 2,4-Diisocyanattoluol 2,6-Diisocyanattoluol:
+  - a) als Tagesmittelwert 0,005 ppm (0,035 mg/m³),
+  - b) als Kurzzeitwert 0,02 ppm (0,14 mg/m³), 15 (Miw), 4x pro Schicht.
+- 2. Diphenylmethan-diisocyanat (alle Isomere): Diphenylmethan-4,4’-diisocyanat Diphenylmethan-2,2’-diisocyanat Diphenylmethan-2,4’-diisocyanat:
+  - a) als Tagesmittelwert 0,005 ppm (0,05 mg/m³),
+  - b) als Kurzzeitwert 0,01 ppm (0,1 mg/m³), 5 (Mow), 8x pro Schicht.
+- 3. Hexamethylen-1,6-diisocyanat:
+  - a) als Tagesmittelwert 0,005 ppm (0,035 mg/m³),
+  - b) als Kurzzeitwert 0,005 ppm (0,035 mg/m³), Mow.
+- 4. Isophorondiisocyanat:
+  - a) als Tagesmittelwert 0,005 ppm (0,046 mg/m³),
+  - b) als Kurzzeitwert 0,01 ppm (0,092 mg/m³), 5 (Mow), 8x pro Schicht.
+- 5. 4,4’-Methylendicyclohexyldiisocyanat:
+  - a) als Tagesmittelwert 0,005 ppm (0,054 mg/m³),
+  - b) als Kurzzeitwert 0,005 ppm (0,054 mg/m³), Mow.
+- 6. 1,5-Naphthylendiisocyanat:
+  - a) als Tagesmittelwert 0,05 mg/m³,
+  - b) als Kurzzeitwert 0,1 mg/m³, 5 (Mow), 8x pro Schicht.
+- 7. 2,5-(und 2,6-) Bis(isocyanatomethyl)- bicyclo[2.2.1]heptan:
+  - a) als Tagesmittelwert 0,005 ppm (0,04 mg/m³).
+- 8. 2,2,4-Trimethylhexamethylen1,6-diisocyanat:
+  - a) als Tagesmittelwert 0,005 ppm (0,04 mg/m³),
+  - b) als Kurzzeitwert 0,01 ppm (0,08 mg/m³), 15 (Miw), 4x pro Schicht.
+- 9. 2,4,4-Trimethylhexa-methylen1,6-diisocyanat:
+  - a) als Tagesmittelwert 0,005 ppm (0,04 mg/m³),
+  - b) als Kurzzeitwert 0,01 ppm (0,08 mg/m³), 15 (Miw), 4x pro Schicht.
+(8) Arbeitgeberinnen bzw. Arbeitgeber dürfen Abbruch- oder Asbestsanierungsarbeiten ohne Ermächtigung gemäß § 26 durchführen, wenn sie innerhalb von drei Monaten nach dem Inkrafttreten der Verordnung in der Fassung BGBl. II Nr. 339/2025 einen Antrag auf Ermächtigung stellen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40266624","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
+<!-- {"label":"§ 35","id":"NOR40274773","since":"2025-12-31","amended_by":"BGBl. II Nr. 339/2025"} -->
 
 **Schlussbestimmungen**
 § 35. (1) Gemäß § 125 Abs. 8 ASchG wird festgestellt, dass mit In-Kraft-Treten dieser Verordnung außer Kraft treten:
@@ -616,385 +714,22 @@ Werden Arbeitsstoffe der Gefahrenklasse Ätz-/Reizwirkung auf die Haut (Gefahren
 (20) Gemäß § 125 Abs. 7 ASchG wird festgestellt, dass § 81 Abs. 8 der gemäß § 107 Abs. 1 ASchG als Bundesgesetz geltenden Bestimmung der Allgemeinen Arbeitnehmerschutzverordnung (AAV) mit Inkrafttreten dieser Verordnung, BGBl. II Nr. 330/2024, außer Kraft tritt.
 (21) Gemäß § 125 Abs. 7 ASchG wird festgestellt, dass § 83 Abs. 2 und § 86 Abs. 6 der gemäß § 108 Abs. 2 ASchG als Bundesgesetz geltenden Bestimmungen der Allgemeinen Arbeitnehmerschutzverordnung (AAV) mit Inkrafttreten dieser Verordnung, BGBl. II Nr. 330/2024, außer Kraft treten.
 (22) Der Titel, das Inhaltsverzeichnis, § 8 Abs. 4, § 11a samt Überschrift, die Überschrift zu § 13, § 14 Abs. 1, § 14a samt Überschrift, der 4a. Abschnitt, §§ 33, 34 und 35, Anhang I/2024, Anhang III/2024 und Anhang VI/2024, die Bezeichnung des Anhangs V, in der Fassung der Verordnung BGBl. II Nr. 330/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(23) Der Titel, das Inhaltsverzeichnis, § 8 Abs. 4, § 9 Abs. 6, 7 und 11, die Bezeichnung und Überschrift des 2. Abschnitts, § 10, § 10a, § 10b samt Überschrift, die Überschrift zu § 13, § 14, § 14a, § 22 samt Überschrift, § 22a samt Überschrift, § 23 Abs. 1 Z 1 und Abs. 2, § 24 Abs. 2, § 25 samt Überschrift, § 25a samt Überschrift, § 26 samt Überschrift, § 27, § 33 samt Überschrift, § 34, § 35 Abs. 24, die Anhänge I/ 2025 und III/2025 sowie die Bezeichnung des V/2025 in der Fassung der Verordnung BGBl. II Nr. 339/2025 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anhang VI/2024 außer Kraft.
+(24) Gemäß § 125 Abs. 7 ASchG wird festgestellt, dass § 16 Abs. 1 der gemäß § 114 Abs. 4 Z 6 ASchG als Bundesgesetz geltenden Bestimmung der Allgemeinen Arbeitnehmerschutzverordnung (AAV) mit Inkrafttreten dieser Verordnung, BGBl. II Nr. 339/2025, außer Kraft tritt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40266625","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
+<!-- {"label":"Anl. 1","id":"NOR40274774","since":"2025-12-31","amended_by":"BGBl. II Nr. 339/2025"} -->
 
-**Anhang I/2024**
+**Anhang I/2025**
 **STOFFLISTE**
 **(MAK-Werte und TRK-Werte)**
-(Anm.: Anhang I/2024 als PDF dokumentiert)
+(Anm.: Anhang I/2025 als PDF dokumentiert)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40266626","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
+<!-- {"label":"Anl. 3","id":"NOR40274775","since":"2025-12-31","amended_by":"BGBl. II Nr. 339/2025"} -->
 
-**Anhang III/2024**
-**(LISTE KREBSERZEUGENDER ARBEITSSTOFFE)**
-**A Eindeutig als krebserzeugend ausgewiesene Arbeitsstoffe**
-**A1 Stoffe, die beim Menschen erfahrungsgemäß bösartige Geschwülste zu verursachen vermögen:**
-4-Aminobiphenyl und seine Salze
-Arsentrioxid und Arsenpentoxid, arsenige Säure, Arsensäure und ihre Salze, zB Bleiarsenat, Calciumarsenat
-Asbest (Chrysotil; Aktinolith, Amosit, Anthophyllit, Krokydolith, Tremolit) als Feinstaub und asbesthaltiger Feinstaub
-Benzidin und seine Salze
-Benzol
-Bis(chlormethyl)ether
-1,3 Butadien
-C.I. Pigment Black 25
-C.I. Pigment Yellow 157
-4-Chlor-o-toluidin
-Chromtrioxid (Chrom(VI)-oxid)
-2,2’-Dichlordiethylsulfid
-Erionit
-N-Methyl-bis(2-chlorethyl)amin
-Monochlordimethylether
-2-Naphthylamin und seine Salze
-Nickel (Stäube, Rauch oder Nebel von Nickelmetall, Nickellegierungen und Nickelverbindungen)
-Vinylchlorid
-Zinkchromat
-**A2 Stoffe, die sich bislang nur im Tierversuch als krebserzeugend erwiesen haben, und zwar unter Bedingungen, die der möglichen Exponierung des Menschen am Arbeitsplatz vergleichbar sind bzw. aus denen Vergleichbarkeit abgeleitet werden kann:**
-Acrylamid
-Acrylnitril
-1-Allyloxy-2,3-epoxypropan
-4-Aminoazobenzol
-o-Aminoazotoluol
-1-(2-Amino-5-chlorphenyl)-2,2,2-trifluor-1,1-ethandiol, Hydrochlorid
-6-Amino-2-ethoxynaphthalin
-3-Amino-9-ethylcarbazol
-4-Amino-3-fluorphenol
-2-Amino-4-nitrotoluol
-Ammoniumdichromat
-Anthrachinon
-Antimontrioxid
-Auramin und seine Salze
-Azobenzol
-Benz[a]anthrazen
-Benzo[b]fluoranthen
-Benzo[j]fluoranthen
-Benzo[k]fluoranthen
-Benzo[a]pyren
-Benzo[e]pyren
-Beryllium und seine Verbindungen
-Bleichromat
-Bleichromatmolybdatsulfatrot
-Bleisulfochromatgelb
-Bromethan
-Bromethen
-2-Butanonoxim
-2,4-Butansulton
-C.I. Basic Red 9
-C.I. Direct Black 38
-C.I. Direct Blue 6
-C.I. Direct Brown 95
-C.I. Direct Red 28
-C.I. Disperse Blue 1
-C.I. Pigment Yellow 34
-Cadmium und seine Verbindungen, Cadmiumchlorid, Cadmiumoxid,
-Cadmiumsulfat, Cadmiumsulfid und andere bioverfügbare Verbindungen
-Cadmiumcarbonat
-Cadmiumhydroxid
-Cadmiumnitrat
-p-Chloranilin
-p-Chlorbenzotrichlorid
-2-Chlor-1,3-butadien
-1-Chlor-2,3-epoxypropan (Epichlorhydrin)
-(2-Chlorethyl)(3-hydroxypropyl)ammoniumchlorid
-Chlorfluormethan
-N-Chlorformyl-morpholin
-Chlorierte Dibenzodioxine und -furane α-Chlortoluol; siehe auch auch α-Chlortoluole in Anhang III C Ziffer 5
-Chrom(VI)-Verbindungen (in Form von Stäuben, Rauch oder Nebel); als Beispiele seien genannt: Alkalichromate, Bleichromat, Calciumchromat, Chrom-III-chromat, Chromdioxidichlorid (Chromdioxychlorid, Chromoxychlorid, Chromylchlorid), Chromsäure, Chromsäureanhydrid, Strontiumchromat. Ausgenommen die in Wasser praktisch unlöslichen, wie zB Bariumchromat [aber zBZinkchromat in A 1].
-Chrysen
-Cobalt und seine Verbindungen
-Cobalt(II)-acetat
-Cobalt(II)-chlorid
-Cobalt(II)-carbonat
-Cobalt(II)-nitrat
-N,N’-Diacetyl-benzidin
-2,4-Diaminoanisol
-2,4-Diaminoanisolsulfat
-3,3`-Diaminobenzidin und seine Salze
-4,4`-Diaminodiphenylmethan
-2,6-Diaminotoluol
-Diazomethan
-Dibenz[a,h]anthracen
-Dibenzo[a,e]pyren
-Dibenzo[a,h]pyren
-Dibenzo[a,i]pyren
-Dibenzo[a,l]pyren
-1,2-Dibrom-3-chlorpropan
-1,2-Dibromethan
-2,3-Dibrom-1-propanol
-Dichloracetylen
-3,3’-Dichlorbenzidin und seine Salze
-1,4-Dichlorbenzol
-1,4-Dichlor-2-buten
-1,2-Dichlorethan
-1,2-Dichlorpropan
-1,3-Dichlor-2-propanol
-E- und Z-1,3-Dichlorpropen (cis- und trans-)
-α,α-Dichlortoluol; s. auch α-Chlortoluole in Anhang III C Ziffer 5
-1,2,3,4-Diepoxybutan
-Diethylsulfat
-Diglycidylresorcinether
-N-[6,9-Dihydro-9-[[2-hydroxy-1-(hydroxy-methyl)ethoxy]methyl]-6-oxo-1H-purin-2-yl]acetamid
-1,2-Dihydroxybenzol
-3,3’-Dimethoxybenzidin (o-Dianisidin) und seine Salze
-3,3’-Dimethylbenzidin (o-Tolidin) und seine Salze
-Dimethylcarbamidsäurechlorid
-3,3’-Dimethyl-4,4`-diaminodiphenylmethan
-1,1-Dimethylhydrazin
-1,2-Dimethylhydrazin
-Dimethylsulfamoylchlorid
-Dimethylsulfat
-Dinitrotoluole (Isomerengemische)
-1,4-Dioxan
-1,2-Epoxybutan
-1,2-Epoxypropan
-2,3-Epoxy-1-propanol
-R- 2,3 Epoxy-1-Propanol
-2,3 Epoxypropylmethacrylat
-Ethylcarbamat
-Ethyl-1-(2,4-dichlorphenyl)-5-(trichlormethyl)-1H-1,2,4-triazol-3-carboxylat
-Ethylenimin
-Ethylenoxid
-Formaldehyd
-Furan
-Galliumarsenid
-Glycidyltrimethylammoniumchlorid
-Hexachlorbenzol
-Hexamethylphosphorsäuretriamid
-O-hexyl-N-ethoxycarbonyl-thiocarbamat
-Hydrazin, Hydrazinsalze und Verbindungen (z. B. Hydrazinbis(3-carboxy-4-hydroxybenzolsulfonat), Hydrazin-tri-nitromethan)
-Hydrazobenzol
-6-Hydroxy-1-(3-isopropoxypropyl)-4-methyl-2-oxo-5-[4-(phenylazo)phenylazo]-1,2-dihydro-3-pyridincarbonitril
-(6-(4-Hydroxy-3-(2-methoxyphenylazo)-2-sulfonato-7-naphthylamino)-1,3,5-triazin-2,4-diyl)bis[(amino-1-methylethyl)-ammonium]format
-Indeno[1,2,3-cd]pyren
-Iodmethan (Methyliodid)
-O-Isobutyl-N-ethoxy-carbonylthiocarbamat
-Isobutylnitrit
-Isopren
-Isopropylbenzol
-Kaliumbromat
-p-Kresidin (2-Methoxy-5-methylanilin)
-2-Methoxyanilin
-Methylacrylamidoglykolat
-Methylacrylamidomethoxy-acetat
-Methylazoxymethylacetat
-4,4’-Methylen-bis(2-chloranilin) und seine Salze
-4,4’-Methylen-bis(N,N-dimethylanilin)
-(Methylenbis(4,1-phenylenazo(1-(3-(dimethylamino)propyl)-1,2-dihydro-6-hydroxy-4-methyl-2-oxopyridin-5,3-diyl)))-1,1’- dipyridiniumdichloriddihydrochlorid
-N,N’-Methylendimorpholin
-Methylhydrazin
-1-Methyl-3-nitro-1-nitrosoguanidin
-Methylphenylendiamin
-Michlers Keton
-1-Naphthylamin
-Nickeltetracarbonyl
-5-Nitroacenaphthen
-2-Nitroanisol
-4-Nitrobiphenyl
-Nitrofen
-2-Nitronaphthalin
-2-Nitropropan
-N-Nitrosodi-n-butylamin
-N-Nitrosodiethanolamin
-N-Nitrosodiethylamin
-N-Nitrosodimethylamin
-N-Nitrosodi-i-propylamin
-N-Nitrosodi-n-propylamin
-N-Nitrosoethylphenylamin
-N-Nitrosomethylethylamin
-N-Nitrosomethylphenylamin
-N-Nitrosomorpholin
-N-Nitrosopiperidin
-N-Nitrosopyrrolidin
-o-Nitrotoluol
-Oxiranmethanol
-4,4’-Oxydianilin
-Pentachlorphenol und seine Salze
-Phenolphthalein
-o-Phenylendiamin
-Phenylglycidylether
-Phenylhydrazin und seine Salze
-1,3-Propansulton
-β-Propiolacton
-Propylenimin
-Quinolin
-Safrol
-Styroloxid
-Sulfallat (ISO)
-2,3,7,8-Tetrachlordibenzo-p-dioxin
-Tetranitromethan
-Thioacetamid
-4,4`-Thiodianilin
-o-Toluidin und seine Salze
-Toluol-2,4-diammoniumsulfat
-2,4-Toluylendiamin
-2,3,4-Trichlor-1-buten
-Trichlorethen (Trichlorethylen)
-Trichlormethan
-Trichlorphenol und seine Salze
-1,2,3-Trichlorpropan
-α,α,α-Trichlortoluol (Benzotrichlorid); s. auch α-Chlortoluole in Anhang III C Ziffer 5
-2,4,5-Trimethylanilin
-2,4,5-Trimethylanilin-Hydrochlorid
-Trinatrium-(4’-(8-acetylamino-3,6-disulfonato-...-tetraolato-O,O’,O’’, O’’’)kupfer(II)
-4-Vinyl-1,2-cyclohexendiepoxid
-N-Vinyl-2-pyrrolidon
-**B Stoffe mit begründetem Verdacht auf krebserzeugendes Potential**
-Acetaldehyd
-Acetamid
-Acid Violet 49
-Aldrin
-Ammoniumnonadecafluordecanoat
-Anilin
-Anilin, Salze von
-Antu (ISO)
-Biphenyl-2-ylamin
-N,N-Bis(carboxymethyl)-glycin, Trinatrium-Salz
-6,6’-Bis(diazo-5,5′,6,6′-tetrahydro-5,5′-dioxo)[methylenbis(5-(6-diazo-5,6-dihydro-5-oxo-1-naphthylsulphonyloxy)-6-methyl-2-phenylen]di(naphthalen-1-sulfonat)
-4,4’'-Bis(N-carbamoyl-4-methylbenzolsulfonamid)diphenylmethan
-Bleiacetat, basisch
-Bleichromatoxid
-5-Brom-1,2,3-trifluorobenzol
-Brommethan
-1-Brom-2-methylpropylpropionat
-1,4-Butansulton
-2-Butenal
-1-n-Butoxy-2,3-epoxypropan
-1-tert-Butoxy-2,3-epoxypropan
-C.I. Basic Violet 3
-C.I. Disperse Yellow 3
-C.I. Solvent Yellow 14
-Carbaryl (ISO)
-Carbetamid (ISO)
-Captan (ISO)
-Chloracetaldehyd
-Chloralkane C10-13
-Chlordan (ISO)
-Chlordecon (ISO)
-Chlorethan
-(3-Chlor-2-hydroxypropyl)trimethylammoniumchlorid
-Chlorierte Biphenyle (technische Produkte)
-Chloriertes Camphen
-Chlormethan
-3-Chlor-2-methylpropen
-1-Chlor-2-nitrobenzol
-1-Chlor-4-nitrobenzol
-Chlorophen
-Chlorparaffine (bestimmte technische Produkte)
-3-Chlorpropen (Allylchlorid)
-Chlorpropham (ISO)
-Chlorthalonil (ISO)
-5-Chlor-o-toluidin
-Chlortoluron (ISO)
-Chromcarbonyl
-Cinidon-Ethyl (ISO)
-Cyanamid
-DDT (1,1,1-Trichlor-2,2 bis-(4-chlorphenyl)-ethan)
-2,2-Dibrom-2-nitroethanol
-2,2’-Dichlordiethylether
-1,1-Dichlorethen (Vinylidenchlorid)
-Dichlormethan
-1,2-Dichlormethoxyethan
-Dieldrin (ISO)
-Diethylcarbamidsäurechlorid
-1,1-Difluorethen
-Diglycidylether
-1,4-Dihydroxybenzol
-4-[4-(1,3-Dihydroxyprop-2-yl)-phenylamino]-1,8-dihydroxy-5-nitroanthrachinon
-2,4-Diisocyanattoluol
-2,6-Diisocyanattoluol
-N,N-Dimethylanilin
-N,N-Dimethylanilinium-tetrakis(pentafluorphenyl)borat
-Dimethylhydrogenphosphit
-Dimoxystrobin (ISO)
-Dinitrobenzol (alle Isomeren)
-Dinitronaphthaline (alle Isomeren)
-Diphenylmethan-4,4’-diisocyanat
-Diuron (ISO)
-Droloxifen
-Epoxiconazol (ISO)
-1,2-Epoxy-3-(tolyloxy)propan
-Fentin acetat (ISO)
-Fentin hydroxid (ISO)
-Flusilazol (ISO)
-Folpet (ISO)
-Furfurylalkohol
-2-Furymethanal
-Heptachlor (ISO)
-Heptachlorepoxid
-1,1,2,3,4,4-Hexachlor-1,3-butadien
-1,2,3,4,5,6-Hexachlorcyclohexan (techn. Gemisch aus α-HCH und β-HCH)
-Hydroxylamin und seine Salze (z. B. Hydroxylamindihydrogenphosphat, Hydroxylaminphosphat, Hydroxylammoniumhydrogensulfat, Hydroxylammoniumchlorid, Hydroxylammoniumnitrat, Hydroxylamin-4-methylbenzolsulfonat, Bis(hydroxylammonium)sulfat)
-N-Hydroxymethyl-2-chloracetamid
-Iprodion (ISO)
-Isopropylglycidylether
-Isoproturon (ISO)
-Kaliumtitanoxid
-Kresoxim-methyl (ISO)
-Lindan (ISO)
-Linuron (ISO)
-Mancozeb (ISO)
-Mepanipyrim
-(Z)-2-Methoxyimino-2-[2-(tritylamino)thiazol-4-yl]essigsäure
-4,4’-Methylenbis(2-ethylanilin)
-4-Methylpentanon-2
-Mirex
-Molinat (ISO)
-Molybdäntrioxid
-Moschus-Keton
-Moschus-Xylol
-Naphthalin
-1,5-Naphthylendiamin
-1-(1-Naphthylmethyl)-quinolinium-chlorid
-Natriumnonadecafluordecanoat
-2-Nitro-4-aminophenol
-Nitrobenzol
-1-Nitronaphthalin
-2-Nitro-p-phenylendiamin
-Nitropyrene (Mono-, Di-, Tri-, Tetra) (Isomere)
-5-Nitro-o-toluidin-Hydrochlorid
-Nonadecafluordecansäure
-Ozon
-Pentachlorethan
-Perfluornonansäure
-Perfluornonansäure und ihre Natriumsalze
-Perflournonansäure und ihre Ammoniumsalze
-Perfluoroctansäure und ihre Salze, z. B.: Kaliumperfluoroctansulfonat, Diethanolaminperfluor-octansulfonat, Ammoniumperfluoroctansulfonat, Lithiumperfluoroctansulfonat
-(4-Phenylbutyl)-phosphinsäure
-m-Phenylendiamin
-p-Phenylendiamin
-N-Phenyl-2-naphthylamin
-Profoxydim (ISO)
-Propyzamid (ISO)
-Pymetrozine (ISO)
-Tepraloxydim (ISO)
-1,1,2,2-Tetrachlorethan
-Tetrachlorethen
-Tetrachlormethan (R 10)
-Tetrahydrofurfuryl (R)-2-[4-(6- chlorchinoxalin-2-yloxy)- phenyloxy]propionat
-2,2’-((3,3’',5,5’'-Tetramethyl-(1,1’-biphenyl)-4,4’-diyl)-bis(oxymethylen))-bis-oxiran
-Tetrahydrofuran
-Thiacloprid (ISO)
-Thioharnstoff
-Titandioxid
-p-Toluidin
-p-Toluidin, Salze (z. B. p-Toluidiniumchlorid, p-Toluidinsulfat)
-m-Tolylidendiisocyanat
-Tribrommethan
-Tri-n-butylphosphat
-1,1,2-Trichlorethan
-Trichlorphenol
-3,5,5-Trimethyl-2-cyclo-hexen-1-on
-Trimethylphosphat
-2,4,7-Trinitrofluorenon
-2,4,6-Trinitrotoluol (und Isomeren in technischen Gemischen)
-Tris(2-chlorethyl)phosphate
-Vinclozolin (ISO)
-Vinylacetat
-2,4-Xylidin
-2,6-Xylidin
-**C Krebserzeugende Stoffgruppen und Stoffgemische**
+**Anhang III/2025**
+**Liste Krebserzeugende Stoffgruppen und Stoffgemische**
 - 1) Aromatenextrakte aus Erdöldestillaten gelten als eindeutig krebserzeugend.
 - 2) Arsen- oder teerhaltige Salben gelten als eindeutig krebserzeugend.
 - 3) Arzneimittel, denen ein gentoxischer therapeutischer Wirkungsmechanismus zugrunde liegt, wie insbesondere alkylierende Zytostatika, gelten als eindeutig krebserzeugend.
@@ -1018,9 +753,9 @@ Vinylacetat
 - 15) Arbeiten mit Mineralölen, die zuvor in Verbrennungsmotoren zur Schmierung oder Kühlung der beweglichen Teile des Motors verwendet wurden, gelten als eindeutig krebserzeugend.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40266627","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
+<!-- {"label":"Anl. 5","id":"NOR40274776","since":"2025-12-31","amended_by":"BGBl. II Nr. 339/2025"} -->
 
-**Anhang V/2024**
+**Anhang V/2025**
 **(LISTE VON HÖLZERN, DEREN STÄUBE ALS EINDEUTIG KREBSERZEUGEND GELTEN)**
 **(Hölzer gemäß IARC-Monographie, Vol 62, Wood Dust and Formaldehyd, Lyon 1995), eindeutig krebserzeugend sind insbesondere:**
 Afrikanisches Mahagony (Khaya)
@@ -1054,351 +789,3 @@ Ulme (Ulmus)
 Walnuss (Juglans)
 Weide (Salix)
 Weißbuche (Carpinus)
-
-## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40266628","since":"2024-12-03"} -->
-
-**Anhang VI/2024**
-**(LISTE FORTPFLANZUNGSGEFÄHRDENDER (REPRODUKTIONSTOXISCHER) ARBEITSSTOFFE)**
-**Eindeutig als fortpflanzungsgefährdend ausgewiesene Arbeitsstoffe**
-**Liste F: Kann die Fruchtbarkeit beeinträchtigen**
-Ammoniumdichromat
-Benomyl (ISO)
-Benzo[a]pyren
-1,2-Benzoldicarbonsäure, Di-C6–8-verzweigte Alkylester, C7-reich
-Bisphenol A
-Blei und seine Verbindungen außer Bleiarsenat, Bleichromat, Bleichromatoxid und Alylbleiverbindungen
-Boroxid
-Borsäure
-1-Brompropan
-2-Brompropan
-2-Butyryl-3-hydroxy-5-thiocyclohexan-3-yl-cyclohex-2-en-1-on
-Cadmiumchlorid
-Cadmiumfluorid
-Cadmiumsulfat
-Carbendazim (ISO)
-Chlorierte Biphenyle
-Cobalt und seine Verbindungen
-Cobalt(II)-acetat
-Cobalt(II)-chlorid
-Cobalt(II)-carbonat
-Cobalt(II)-nitrat
-1,2-Dibrom-3-chlorpropan
-Dibutylzinndichlorid, DBTC
-Dibutylzinndilaurat
-Diethylenglykoldimethylether
-N-[6,9-Dihydro-9-[[2-hydroxy-1-(hydroxy-methyl)ethoxy]methyl]-6-oxo-1H-purin-2-yl]-acetamid
-1,2-Dimethoxyethan, EGDME
-Dinatriumtetraborate
-Droloxifen
-2,3-Epoxypropan-1-ol,
-(R)-2,3-Epoxy-1-propanol
-2,3-Epoxypropylmethacrylat
-3-(1,2-Ethandiylacetale)-estra-5(10),9(11)-dien-3,17-dion, zyklisch
-2-Ethoxyethanol
-2-Ethoxyethylacetat
-4-Ethoxyphenyl(3-(4-fluor-3-phenoxyphenyl)-propyl)dimethylsilan, Silafluofen
-Ethylenoxid
-3-Ethyl-2-methyl-2-(3-methylbutyl)-1,3-oxazolidin
-Galliumarsenid
-4,4-Isobutylethyliden-diphenol
-Kaliumdichromat
-Ketoconazol
-Methoxyessigsäure
-2-Methoxyethanol
-2-Methoxyethylacetat
-2-Methyl-1-(4-methylthiophenyl)-2-morpholinopropan-1-on
-Natriumchromat
-Natriumdichromat
-Nitrobenzol
-Oxadiargyl (ISO)
-Dibutylphthalat
-Diisopentylphthalat
-Di-n-pentylphthalat
-Di-sec-octylphthalat
-Thiacloprid (ISO)
-Triadimenol
-1,2,4-Triazol
-Tri-n-butylzinnverbindungen Bis(tributylzinn)oxid, Tributylzinnbenzoat, Tributylzinnchlorid, Tributylzinnfluorid, Tributylzinnlinoleat, Tributylzinnmethacrylat, Tributylzinnnaphthenat
-1,2,3-Trichlorpropan
-Tris(2-chlorethyl)phosphat
-Vinclozolin (ISO)
-4-Vinyl-1,2-cyclohexendiepoxid
-**Liste D: Kann das Kind im Mutterleib schädigen**
-2-(2-Aminoethylamino)-ethanol, AEEA
-Ammoniumdichromat
-Ammoniumnonadecafluordecanoat
-Arsentrioxid und -pentoxid, arsenige Säure, Arsensäure und deren Salze
-Azafenidin (ISO)
-Benomyl (ISO)
-Benzo[a]pyren
-1,2-Benzoldicarbonsäure, Di-C7-11-verzweigte und lineare Alylester
-Binapacryl (ISO)
-Blei und seine Verbindungen
-Blei(II)-acetat
-Bleiacetat, basisch
-Bleiazid
-Bleichromat
-Bleichromatmolybdat-sulfatrot
-Blei(II)methansulfonat
-Bleisulfochromatgelb
-Bleitetraethyl
-Bleitetramethyl
-Boroxid
-Borsäure
-1-Brompropan
-C.I. Pigment Yellow 34
-Cadmiumchlorid
-Cadmiumfluorid
-Cadmiumsulfat
-Carbendazim (ISO)
-Carbetamid (ISO)
-Chinolin-8-ol
-Chlor-N,N-dimethyl-formiminiumchlorid
-Chlorierte Biphenyle
-Cycloheximid (ISO)
-Cyproconazol (ISO)
-Dibutylzinndichlorid, DBTC
-Dibutylzinndilaurat
-1,2-Diethoxyethan
-Diethylenglykoldimethylether
-N-[6,9-Dihydro-9-[[2-hydroxy-1-(hydroxy-methyl)ethoxy]methyl]-6-oxo-1H-purin-2-yl]-acetamid
-1,2-Dimethoxyethan, EGDME
-N,N-Dimethylacetamid
-N,N-(Dimethylamino)-thioacetamid-hydrochlorid
-Dimethylformamid
-Dinatriumtetraborate
-Dinocap (ISO)
-Dinoseb (ISO), seine Salze und Ester
-Dinoterb (ISO), seine Salze und Ester
-Di-n-octylzinnverbindungen
-Epoxiconazol (ISO)
-Etacelasil (ISO)
-2-Ethoxyethanol
-2-Ethoxyethylacetat
-2-Ethylhexansäure
-Ethylenthioharnstoff
-2-Ethylhexyl-3,5-bis(1,1-dimethylethyl)-4-hydroxy-phenyl methylthioacetat
-Fluazifop-butyl (ISO)
-Flumioxazin (ISO)
-Flusilazol (ISO)
-Formamid
-2-[2-hydroxy-3-(2-chlor-phenyl)carbamoyl-1-naphthylazo]-7-[2-hydroxy-3-(3-methyl-phenyl)carbamoyl-1-naphthylazo]fluoren-9-on
-Imidazol
-Kaliumdichromat
-Kalium-1-methyl-3-morpholinocarbonyl-4-[3-(1-methyl-3-morpholino-carbonyl-5-oxo-2-pyrazolin-4-yliden)-1-propenyl]¬pyrazol-5-olat
-Kohlenstoffmonoxid
-Linuron (ISO)
-Mancozeb (ISO)
-Methoxyessigsäure
-2-Methoxyethanol
-2-(2-Methoxyethoxy)-ethanol
-2-Methoxyethylacetat
-7-Methoxy-6-(3-morpholin-4-yl-propoxy)-3H-quinazolin-4-on
-2-Methoxypropanol-1
-2-Methoxypropylacetat-1
-N-Methylacetamid
-Methylazoxymethylacetat
-N-Methylformamid
-2-Methyl-1-(4-methylthiophenyl)-2-morpholinopropan-1-on
-N-Methyl-2-pyrrolidon
-Natriumchromat
-Natriumdichromat
-Natriumnonadecafluordecanoat
-Natriumperborat
-Nickelverbindungen (z. B. Nickeldichlorid, Nickeldifluorid)
-Nickelsulfat (Schleime und Schlämme, elektrolytische Kupferraffination, entkupfert)
-Nitrofen (ISO)
-Nonadecafluordecansäure
-Octabromdiphenylether
-Pentachlorphenol und seine Salze
-Perfluornonansäure
-Perfluornonansäure und ihre Natriumsalze und Ammoniumsalze
-Perfluoroctansäure und ihre Salze
-1,2-Benzoldicarbonsäure, Di-C6–8-verzweigte Alkylester, C7-reich
-1,2-Benzoldicarbonsäure Di-C7–11, verzweigte und lineare Alkylester
-Benzyl-n-butylphthalat
-Bis(2-methoxyethyl)-phthalat
-Dibutylphthalat
-Dicyclohexylphthalat
-Diisobutylphthalat
-Diisopentylphthalat
-Di-n-pentylphthalat
-Di-sec-octylphthalat
-Quecksilber und anorganische Quecksilberverbindungen
-Tellur und Tellurdioxid
-Tetrahydrofurfuryl (R)-2-[4-(6-chlorchinoxalin-2-yloxy)phenyloxy]propionat
-Tetrahydrothiopyran-3-carboxaldehyd
-Thiacloprid (ISO)
-Triadimenol
-1,2,4-Triazol
-Tridemorph (ISO)
-Triethylenglykol-Dimethylether, TEGDME
-Tri-n-butylzinnverbindungen Bis(tributylzinn)oxid, Tributylzinnbenzoat, Tributylzinnchlorid, Tributylzinnfluorid, Tributylzinnlinoleat, Tributylzinnmethacrylat, Tributylzinnnaphthenat
-Vinclozolin (ISO)
-Warfarin (ISO) und seine Isomere
-Zinnverbindungen, organische
-**Arbeitsstoffe mit begründetem Verdacht auf fortpflanzungsgefährdendes Potential**
-**Liste f: Kann vermutlich die Fruchtbarkeit beeinträchtigen**
-N-[2-(3-Acetyl-5-nitrothiophen-2-ylazo)-5-diethylaminophenyl]-acetamid
-Acrylamid
-1-Allyloxy-2,3-epoxypropan
-(R,S)-2-Amino-3,3-dimethylbutanamid
-2-(2-Aminoethylamino)-ethanol, AEEA
-2-{4-(2-Ammoniopropyl-amino)-6-[4-hydroxy-3-(5-methyl-2-methoxy-4-sulfamoylphenylazo)-2-sulfonatonaphth-7-ylamino]-1,3,5-triazin-2-ylamino}-2-aminopropyl-hydroformiat
-Ammoniumnonadecafluordecanoat
-Androsta-1,4,9(11)-trien-3,17-dion
-Arsentrioxid und -pentoxid, arsenige Säure, Arsensäure und deren Salze
-Azafenidin (ISO)
-Benfuracarb (ISO)
-1,2-Benzoldicarbonsäure Di-C7–11, verzweigte und lineare Alkylester
-Benzyl-2,4-dibrom-butanoat
-Bis(5cyclopenta-1,3-dienid-bis(2,6-difluor-3-(1H-pyrrol-1-yl)phenolid)titan(IV)
-Blei(II)-acetat
-Bleiacetat, basisch
-Bleiazid
-Bleichromat
-Bleichromatmolybdat-sulfatrot
-Blei(II)methansulfonat
-Bleisulfochromatgelb
-Bleitetraethyl
-Bleitetramethyl
-(R)-5-Brom-3-(1-methyl-2-pyrrolidinyl-methyl)-1H-indol
-Butroxydim (ISO)
-p-tert-Butylphenol
-2-(4-tert-Butylphenyl)-ethanol
-C.I. Pigment Yellow 34
-Cadmium
-Cadmiumoxid
-Cadmiumsulfid
-Chinomethionat (ISO)
-2-Chloracetamid
-p-Chlorbenzotrichlorid
-5-Chlor-1,3-dihydro-2H-indol-2-on
-2-Chlor-6-fluorphenol
-1-Chlor-2-nitrobenzol
-Chlorophen
-4-[(3-Chlorphenyl)(1H-imidazol-1-yl)methyl]-1,2-benzoldiamin-dihydrochlorid
-Chromtrioxid (Chrom(VI)-oxid)
-Cyanamid
-Cyclohexylamin
-trans-4-Cyclohexyl-L-prolin monohydrochlorid
-1-Cyclopropyl-6,7-difluor-1,4-dihydro-4-oxo-chinolin-3-carbonsäure
-Diammonium-1-hydroxy-2-(4-(4-carboxyphenylazo)-2,5-dimethoxyphenyl-azo)-7-amino-3-naphthalinsulfonat
-2,3-Dibrom-1-propanol
-1,2-Diethoxyethan
-N,N’-Dihexadecyl-N,N’-bis(2-Hydroxyethyl)-propandiamid
-(S)-2,3-Dihydro-1H-indol-2-carbonsäure
-Dimethylpropylenharnstoff
-Dinitrotoluole
-Dinoseb (ISO), seine Salze und Ester
-1,3-Diphenylguanidin
-Epoxiconazol (ISO)
-O,O’-(Ethenylmethyl-silylen)dioxim-4-methyl-2-pentanon
-Fenarimol (ISO)
-Glycidyltrimethylammoniumchlorid
-n-Hexan
-2-Hexanon
-2-Hydroxyethyl-picraminsäure
-Kohlenstoffdisulfid
-Linuron (ISO)
-Mirex
-Molinat (ISO)
-Natriumperborat
-Natriumnonadecafluordecanoat
-2-Nitro-4-methylsulfonyl-toluol
-o-Nitrotoluol
-Nonadecafluordecansäure
-Nonylphenol
-4-Nonylphenol, verzweigt
-Octabromdiphenylether
-Octamethylcyclotetrasiloxan
-3-Oxoandrost-4-en-17-β-carbonsäure
-4,4’-Oxydianilin
-Perfluornonansäure
-Perfluornonansäure und ihre Natriumsalze und Ammoniumsalze
-Phenolphthalein
-4,4’-(1,3-Phenylen-bis(1-methylethyliden))bis-phenol
-(R)-α-Phenylethyl-ammonium-(–)-(1R,2S)-(1,2-epoxypropyl) phosphonatmonohydrat
-Trans-4-phenyl-L-prolin
-Phoxim (ISO)
-Benzyl-n-butylphthalat
-Bis(2-methoxyethyl)-phthalat
-Diisobutylphthalat
-Piperazin und seine Salze
-3-(Piperazin-1-yl)-benzo-[d]isothiazolhydrochlorid
-Pymetrozine (ISO)
-Quecksilber(II)-chlorid
-Tellur und Tellurdioxid
-Tepraloxydim (ISO)
-5,6,12,13-Tetrachlor-anthra(2,1,9-def:6,5,10-d’e’f’)diisochinolin-1,3,8,10(2H,9H)-tetron
-Tetrahydrofurfuryl (R)-2-[4-(6-chlorchinoxalin-2-yloxy)phenyloxy]propionat
-2,4-Toluylendiamin
-Triammonium-4-[4-[7-(4-carboxylatoanilino)-1-hydroxy-3-sulfonato-2-naphthylazo]-2,5-dimeth-oxyphenylazo]benzoat
-Triethylenglykol-Dimethylether, TEGDME
-Valinamid
-**Liste d: Kann vermutlich das Kind im Mutterleib schädigen**
-Amitrol (ISO)
-Bromoxynil (ISO) und seine Salze
-Butroxydim (ISO)
-C.I. Direct Black 38
-C.I. Direct Blue 6
-C.I. Direct Red 28
-Cadmium
-Cadmiumoxid
-Cadmiumsulfid
-cis-1-(3-Chlorallyl)-3,5,7-triaza-1-azonia-adamantanchlorid
-α-Chlortoluol
-Chlortoluron (ISO)
-Cyanamid
-Dimoxystrobin (ISO)
-Ethylenoxid
-2-Ethylhexyl-2-ethylhexanoat
-Fenarimol (ISO)
-Fenpropimorph (ISO)
-Fentin acetat (ISO)
-Fentin hydroxid (ISO)
-Fluazifop-P-butyl (ISO)
-Ioxynil (ISO) und seine Salze
-Ioxynil Octanoat (ISO)
-Isoxaflutol (ISO)
-Kohlenstoffdisulfid
-Malachitgrün und seine Salze
-Maneb (ISO)
-Metconazol (ISO)
-2-Methyl-5-tert-butyl-thiophenol
-Methylisocyanat
-Mirex
-Myclobutanil (ISO)
-Nonylphenol
-4-Nonylphenol, verzweigt
-Oxadiargyl (ISO)
-Piperazin und seine Salze
-Profoxydim (ISO)
-Propylenthioharnstoff
-Pymetrozine (ISO)
-Silber-Zink-Zeolith (Zeolith, Linde Typ A, Oberfläche mit Silber- und Zinkionen modifiziert) [Dieser Eintrag betrifft Zeolith vom Typ LTA (Linde Typ A), dessen Oberfläche mit Silber- und Zinkionen mit einem Gehalt von Ag+ 0,5 %-6 %, Zn2 + 5 %-16 % und möglicherweise Phospor, NH4 +, Mg2 + und/oder Ca2 + jeweils 3 % modifiziert wurde.]
-Spiroxamin (ISO)
-Styrol
-Tebuconazol (ISO)
-Tepraloxydim (ISO)
-Tetrachlorethen
-Thioharnstoff
-Toluol
-Trichlormethan (R 20)
-1,3,5-Trioxan
-Vanadiumpentoxid
-**Arbeitsstoffe, die erwiesenermaßen das Kind schädigen können**
-**Liste L: Kann Säuglinge über die Muttermilch schädigen**
-Ammoniumnonadecafluordecanoat
-Blei und seine Verbindungen (außer Bleiarsenat, Bleichromat, Bleichromatoxid und Alkylbleiverbindungen)
-Chlorparaffine
-Fenarimol (ISO)
-Lindan (ISO)
-Mirex
-Natriumnonadecafluordecanoat
-Nonadecafluordecansäure
-Pentabromdiphenylether
-Perfluornonansäure und ihre Natriumsalze und Ammoniumsalze
-Perfluoroctansäure und ihre Salze
-Triadimenol (ISO)
