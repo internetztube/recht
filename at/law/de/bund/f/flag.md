@@ -1168,7 +1168,7 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40272446","since":"2025-11-01","amended_by":"BGBl. I Nr. 64/2025"} -->
+<!-- {"label":"§ 55","id":"NOR40274990","since":"2025-12-31","amended_by":"BGBl. I Nr. 115/2025"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1277,6 +1277,7 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 - 2. § 5 Abs. 1, § 6 Abs. 3, § 8 Abs. 2 bis 4 und 8, § 9 sowie § 30n Abs. 1 treten mit 1. Jänner 2026 in Kraft.
 - 3. § 30c Abs. 1 bis 3, § 30d Abs. 3, § 30f Abs. 1 und Abs. 3 lit. a, § 30j Abs. 1 lit. b sowie § 30o Abs. 4 treten mit 1. September 2026 in Kraft und sind ab dem Schuljahr 2026/27 anzuwenden.
 (70) § 3 Abs. 6, § 9, § 46a Abs. 2 Z 3 sowie § 55 Abs. 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2025 treten mit 1. November 2025 in Kraft.
+(71) § 39k Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2025 tritt mit 1. Oktober 2026 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
