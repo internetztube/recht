@@ -173,15 +173,6 @@ Aufsicht; erlaubt ist weiters das Abfangen und der Transport von Schmelze in Zin
 erlaubt nach 18 Monaten Ausbildung unter Aufsicht ist die Betreuung solcher Tiere;
 - 22. die industrielle Schlachtung von Tieren.
 
-## § 7a
-<!-- {"label":"§ 7a","id":"NOR40206701","since":"2018-09-01"} -->
-
-**Arbeiten unter Einwirkung von Tabakrauch in der Gastronomie**
-§ 7a. (1) Die Beschäftigung Jugendlicher in Räumen von Gastronomiebetrieben, in denen gemäß § 13a des Tabak- und Nichtraucherinnen- bzw. Nichtraucherschutzgesetzes (TNRSG), BGBl. Nr. 431/1995 in der Fassung BGBl. I Nr. 37/2018, das Rauchen gestattet ist und Jugendliche Einwirkungen von Tabakrauch unmittelbar ausgesetzt sind, ist höchstens bis zu einer Stunde täglich zulässig.
-(2) Im Rahmen der Arbeitsplatzevaluierung nach § 23 KJBG sind geeignete Maßnahmen festzulegen, die gewährleisten, dass der in Abs. 1 genannte Zeitraum eingehalten wird.
-(3) Abs. 1 gilt nicht für Jugendliche, deren Ausbildung im Gastronomiebetrieb vor dem 1. September 2018 begonnen hat, sofern zwingende räumliche oder organisatorische Gründe der Umsetzung von Abs. 1 entgegenstehen.
-(4) Wird ein Lehrling in einem Gastronomiebetrieb ausgebildet, in dem er in Räumen beschäftigt wird, in denen das Rauchen gestattet ist, und strebt er einen Wechsel in einen Lehrbetrieb an, in dem Rauchen verboten ist, so hat die Lehrlingsstelle der Wirtschaftskammer den Lehrling dabei zu beraten und zu unterstützen.
-
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12115119","since":"1999-01-01"} -->
 
@@ -203,7 +194,7 @@ erlaubt nach 18 Monaten Ausbildung unter Aufsicht ist die Betreuung solcher Tier
 § 10. Durch diese Verordnung wird die Richtlinie 94/33/EG über den Jugendarbeitsschutz, ABl. Nr. L 216/12 vom 20.8.1994, S. 12, in der Fassung der Änderungsrichtlinie 2014/27/EU zwecks ihrer Anpassung an die Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 65 vom 5.3.2014, S. 1, umgesetzt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40206700","since":"2018-08-31","amended_by":"BGBl. II Nr. 221/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40274792","since":"2025-12-31","amended_by":"BGBl. II Nr. 339/2025"} -->
 
 **Schluss- und Übergangsbestimmungen**
 § 11. (1) Diese Verordnung tritt mit 1. Jänner 1999 in Kraft.
@@ -213,3 +204,4 @@ erlaubt nach 18 Monaten Ausbildung unter Aufsicht ist die Betreuung solcher Tier
 (5) § 4 Abs. 2 Z 1 in der Fassung der Verordnung BGBl. II Nr. 179/2016 tritt mit dem der Kundmachung folgenden Monatsersten in Kraft.
 (6) § 9 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 241/2017 tritt am 1. Juli 2017 in Kraft.
 (7) § 7a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 221/2018 tritt mit 1. September 2018 in Kraft.
+(8) § 7a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 339/2025 tritt mit 31.12.2025 außer Kraft.
