@@ -285,7 +285,7 @@ Eine Kontrolle im Sinne von lit. a liegt vor, wenn der öffentliche Auftraggeber
 (6) Der öffentliche Auftraggeber hat die für die Ausnahme vom Geltungsbereich dieses Bundesgesetzes gemäß Abs. 1 bis 5 maßgeblichen Gründe schriftlich festzuhalten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40206712","since":"2018-08-21"} -->
+<!-- {"label":"§ 11","id":"NOR40272317","since":"2025-12-31","amended_by":"BGBl. I Nr. 121/2025"} -->
 
 **Gemeinsame grenzüberschreitende Auftragsvergabe mehrerer öffentlicher Auftraggeber**
 § 11. (1) Öffentliche Auftraggeber, die diesem Bundesgesetz unterliegen, können mit öffentlichen Auftraggebern gemäß Art. 2 Abs. 1 Z 1 der Richtlinie 2014/24/EU mit Sitz in einem anderen Mitgliedstaat der EU oder mit Sitz in einer sonstigen Vertragspartei des EWR-Abkommens vereinbaren, Vergabeverfahren gemeinsam durchzuführen. Sofern dies nicht bereits in einer im Einklang mit dem AEUV geschlossenen internationalen Übereinkunft oder Vereinbarung zwischen der Republik Österreich und anderen beteiligten Mitgliedstaaten der EU oder sonstigen Vertragsparteien des EWR-Abkommens geregelt ist, ist in der Vereinbarung zwischen den beteiligten öffentlichen Auftraggebern jedenfalls festzulegen:
@@ -303,7 +303,8 @@ den Regelungen des Sitzstaates der zentralen Beschaffungsstelle.
 - 1. die nationalen Vergaberegelungen des Sitzstaates des Rechtsträgers oder
 - 2. die nationalen Vergaberegelungen jenes Mitgliedstaates der EU oder jener Vertragspartei des EWR-Abkommens, in dem der Rechtsträger seine Tätigkeiten entfaltet.
 Diese Vereinbarung gilt, sofern dies im Gründungsakt des Rechtsträgers festgelegt wurde, unbefristet, oder kann auf einen bestimmten Zeitraum, auf bestimmte Arten von Aufträgen oder auf die Durchführung eines oder mehrerer Vergabeverfahren beschränkt werden.
-(4) Eine Vereinbarung gemäß Abs. 1 oder eine Gründung gemäß Abs. 3 darf nicht den Zweck verfolgen, die Anwendung von im Einklang mit dem Unionsrecht stehenden verbindlichen öffentlich-rechtlichen Regelungen zu umgehen, denen die beteiligten öffentlichen Auftraggeber in ihren Sitzstaaten unterliegen.
+(4) Abweichend zu Abs. 3 können die beteiligten öffentlichen Auftraggeber für Vergabeverfahren im Rahmen eines grenzüberschreitenden Vorhabens gemäß der Richtlinie (EU) 2021/1187 über die Straffung von Maßnahmen zur rascheren Verwirklichung des transeuropäischen Verkehrsnetzes (TEN-V), ABl. Nr. L 258 vom 20.07.2021 S. 1, nur die Anwendbarkeit der nationalen Vergaberegelungen gemäß Abs. 3 Z 1 vereinbaren. Abweichend dazu können die Republik Österreich und die anderen am Vorhaben beteiligten Mitgliedstaaten der EU bzw. die sonstigen Vertragsparteien des EWR-Abkommens vereinbaren, dass die nationalen Vergaberegelungen eines der beteiligten Mitgliedstaaten bzw. einer der beteiligten sonstigen Vertragsparteien des EWR-Abkommens anzuwenden sind.
+(5) Vereinbarungen oder Gründungen gemäß den Abs. 1, 3 oder 4 dürfen nicht den Zweck verfolgen, die Anwendung von im Einklang mit dem Unionsrecht stehenden verbindlichen öffentlich-rechtlichen Regelungen zu umgehen, denen die beteiligten öffentlichen Auftraggeber in ihren Sitzstaaten unterliegen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40206713","since":"2018-08-21"} -->
@@ -2379,7 +2380,7 @@ Eine Kontrolle im Sinne von lit. a liegt vor, wenn der öffentliche Sektorenauft
 (6) Der öffentliche Sektorenauftraggeber hat die für die Ausnahme vom Geltungsbereich dieses Bundesgesetzes gemäß Abs. 1 bis 5 maßgeblichen Gründe schriftlich festzuhalten.
 
 ## § 180
-<!-- {"label":"§ 180","id":"NOR40206881","since":"2018-08-21"} -->
+<!-- {"label":"§ 180","id":"NOR40272318","since":"2025-12-31","amended_by":"BGBl. I Nr. 121/2025"} -->
 
 **Gemeinsame grenzüberschreitende Auftragsvergabe mehrerer Sektorenauftraggeber**
 § 180. (1) Sektorenauftraggeber, die diesem Bundesgesetz unterliegen, können mit Sektorenauftraggebern gemäß Art. 4 der Richtlinie 2014/25/EU mit Sitz in einem anderen Mitgliedstaat der EU oder mit Sitz in einer sonstigen Vertragspartei des EWR-Abkommens vereinbaren, Vergabeverfahren gemeinsam durchzuführen. Sofern dies nicht bereits in einer im Einklang mit dem AEUV geschlossenen internationalen Übereinkunft oder Vereinbarung zwischen der Republik Österreich und anderen beteiligten Mitgliedstaaten der EU oder sonstigen Vertragsparteien des EWR-Abkommens geregelt ist, ist in der Vereinbarung zwischen den beteiligten Sektorenauftraggebern jedenfalls festzulegen:
@@ -2397,7 +2398,8 @@ den Regelungen des Sitzstaates der zentralen Beschaffungsstelle.
 - 1. die nationalen Vergaberegelungen des Sitzstaates des Rechtsträgers oder
 - 2. die nationalen Vergaberegelungen jenes Mitgliedstaates der EU oder jener Vertragspartei des EWR-Abkommens, in dem der Rechtsträger seine Tätigkeiten entfaltet.
 Diese Vereinbarung gilt, sofern dies im Gründungsakt des Rechtsträgers festgelegt wurde, unbefristet, oder kann auf einen bestimmten Zeitraum, auf bestimmte Arten von Aufträgen oder auf die Durchführung eines oder mehrerer Vergabeverfahren beschränkt werden.
-(4) Eine Vereinbarung gemäß Abs. 1 oder eine Gründung gemäß Abs. 3 darf nicht den Zweck verfolgen, die Anwendung von im Einklang mit dem Unionsrecht stehenden verbindlichen öffentlich-rechtlichen Regelungen zu umgehen, denen die beteiligten Sektorenauftraggeber in ihren Sitzstaaten unterliegen.
+(4) Abweichend zu Abs. 3 können die beteiligten Sektorenauftraggeber für Vergabeverfahren im Rahmen eines grenzüberschreitenden Vorhabens gemäß der Richtlinie (EU) 2021/1187 nur die Anwendbarkeit der nationalen Vergaberegelungen gemäß Abs. 3 Z 1 vereinbaren. Abweichend dazu können die Republik Österreich und die anderen am Vorhaben beteiligten Mitgliedstaaten der EU bzw. die sonstigen Vertragsparteien des EWR-Abkommens vereinbaren, dass die nationalen Vergaberegelungen eines der beteiligten Mitgliedstaaten bzw. einer der beteiligten sonstigen Vertragsparteien des EWR-Abkommens anzuwenden sind.
+(5) Vereinbarungen oder Gründungen gemäß den Abs. 1, 3 oder 4 dürfen nicht den Zweck verfolgen, die Anwendung von im Einklang mit dem Unionsrecht stehenden verbindlichen öffentlich-rechtlichen Regelungen zu umgehen, denen die beteiligten Sektorenauftraggeber in ihren Sitzstaaten unterliegen.
 
 ## § 181
 <!-- {"label":"§ 181","id":"NOR40206882","since":"2018-08-21"} -->
@@ -4616,7 +4618,7 @@ zu bestrafen.
 (3) Verwaltungsstrafen gemäß Abs. 1 und 2 sind von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, zu verhängen.
 
 ## § 376
-<!-- {"label":"§ 376","id":"NOR40207198","since":"2018-08-21"} -->
+<!-- {"label":"§ 376","id":"NOR40272319","since":"2025-12-31","amended_by":"BGBl. I Nr. 121/2025"} -->
 
 **Inkrafttretens-, Außerkrafttretens- und Übergangsvorschriften**
 § 376. (1) Dieses Bundesgesetz tritt mit Ausnahme der Einträge im Inhaltsverzeichnis zu den §§ 62, 66, 232, 237, 367 und 368 und der §§ 54 Abs. 2, 62 samt Überschrift, 66 samt Überschrift, 223 Abs. 2, 232 samt Überschrift, 237 samt Überschrift, 367 samt Überschrift, 368 samt Überschrift und des 2. Abschnittes von Anhang VIII samt Überschrift mit dem der Kundmachung folgenden Tag in Kraft. Zugleich tritt das Bundesvergabegesetz 2006 – BVergG 2006, BGBl. I Nr. 17/2006, außer Kraft.
@@ -4627,6 +4629,10 @@ zu bestrafen.
 - 1. Die §§ 48 Abs. 2, 126 Abs. 2, 217 Abs. 2 und 293 Abs. 2 treten mit 18. Oktober 2018 in Kraft; gleichzeitig treten die §§ 48 Abs. 2a und 217 Abs. 2a außer Kraft.
 - 2. Die §§ 47 Abs. 3, 59 samt Überschrift, 64 samt Überschrift, 183 Abs. 2, 214 Abs. 3, 229 samt Überschrift, 234 samt Überschrift, 356 Abs. 7 Z 2 und Abs. 8 treten mit 1. März 2019 in Kraft; gleichzeitig treten der Eintrag zu Anhang XXI im Inhaltsverzeichnis sowie Anhang XXI außer Kraft.
 - 3. Die im Zeitpunkt des In- bzw. Außerkrafttretens gemäß Z 1 bereits eingeleiteten Vergabeverfahren sind nach der zum Zeitpunkt der Einleitung des jeweiligen Vergabeverfahrens geltenden Rechtslage zu Ende zu führen. Die im Zeitpunkt des In- bzw. Außerkrafttretens gemäß Z 1 beim Bundesverwaltungsgericht anhängigen Verfahren sind vom Bundesverwaltungsgericht nach der zum Zeitpunkt der Einleitung des jeweiligen Vergabeverfahrens geltenden Rechtslage fortzuführen. Hinsichtlich der Vergabeverfahren, die zum Zeitpunkt gemäß Z 1 bereits beendet sind, richtet sich die Durchführung von Feststellungsverfahren nach der zum Zeitpunkt der Einleitung des jeweiligen Vergabeverfahrens geltenden Rechtslage.
+(6) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 121/2025 neu gefassten Bestimmungen gilt Folgendes:
+- 1. Die §§ 11 Abs. 4 und 5, 180 Abs. 4 und 5 sowie 382 treten mit dem der Kundmachung folgenden Tag in Kraft.
+- 2. Die im Zeitpunkt des Inkrafttretens gemäß Z 1 bereits eingeleiteten Vergabeverfahren sind nach der zum Zeitpunkt der Einleitung des jeweiligen Vergabeverfahrens geltenden Rechtslage zu Ende zu führen. Die im Zeitpunkt des Inkrafttretens gemäß Z 1 beim Bundesverwaltungsgericht anhängigen Verfahren sind vom Bundesverwaltungsgericht nach der zum Zeitpunkt der Einleitung des jeweiligen Vergabeverfahrens geltenden Rechtslage fortzuführen. Hinsichtlich der Vergabeverfahren, die zum Zeitpunkt gemäß Z 1 bereits beendet sind, richtet sich die Durchführung von Feststellungsverfahren nach der zum Zeitpunkt der Einleitung des jeweiligen Vergabeverfahrens geltenden Rechtslage.
+- 3. Bei Rechtsträgern gemäß § 11 Abs. 3 bzw. § 180 Abs. 3, die vor dem 9. August 2021 gegründet wurden und die Vergabeverfahren im Rahmen eines grenzüberschreitenden Vorhabens gemäß der Richtlinie (EU) 2021/1187 durchführen, gelten die für diese Rechtsträger vereinbarten anwendbaren nationalen Vergaberegelungen abweichend von den §§ 11 Abs. 4 bzw. 180 Abs. 4 weiter.
 
 ## § 377
 <!-- {"label":"§ 377","id":"NOR40207078","since":"2018-08-21"} -->
@@ -4672,7 +4678,7 @@ betraut.
 (2) Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 382
-<!-- {"label":"§ 382","id":"NOR40207083","since":"2018-08-21"} -->
+<!-- {"label":"§ 382","id":"NOR40272320","since":"2025-12-31","amended_by":"BGBl. I Nr. 121/2025"} -->
 
 **Bezugnahme auf Rechtsakte der Union**
 § 382. Durch dieses Bundesgesetz werden folgende Rechtsakte der Union umgesetzt bzw. berücksichtigt:
@@ -4700,6 +4706,7 @@ betraut.
 - 22. Durchführungsbeschluss (EU) 2016/1804 über die Durchführungsmodalitäten für die Anwendung der Artikel 34 und 35 der Richtlinie 2014/25/EU über die Vergabe von Aufträgen durch Auftraggeber im Bereich der Wasser-, Energie- und Verkehrsversorgung sowie der Postdienste, ABl. Nr. L 275 vom 12.10.2016 S. 39.
 - 23. Durchführungsbeschluss (EU) 2017/132 zur Anwendbarkeit von Artikel 34 der Richtlinie 2014/25/EU des Europäischen Parlaments und des Rates auf Verträge zur Bereitstellung von Flughafeninfrastruktur für den Frachtverkehr in Österreich, ABl. Nr. L 21 vom 26.01.2017 S. 105.
 - 24. Durchführungsbeschluss (EU) 2017/1870 über die Veröffentlichung der Fundstelle der europäischen Norm für die elektronische Rechnungsstellung und die Liste von Syntaxen gemäß der Richtlinie 2014/55/EU, ABl. Nr. L 266 vom 17.10.2017 S. 19.
+- 25. Richtlinie (EU) 2021/1187 über die Straffung von Maßnahmen zur rascheren Verwirklichung des transeuropäischen Verkehrsnetzes (TEN-V), ABl. Nr. L 258 vom 20.07.2021 S. 1.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40207084","since":"2018-08-21"} -->
