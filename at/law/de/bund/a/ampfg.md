@@ -148,7 +148,7 @@ language_status: "official"
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 3 Abs. 1 der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40272315","since":"2025-11-04","amended_by":"BGBl. I Nr. 76/2025"} -->
+<!-- {"label":"§ 10","id":"NOR40273456","since":"2025-12-31","amended_by":"BGBl. I Nr. 119/2025"} -->
 
 **Inkrafttreten**
 § 10. (1) Dieses Bundesgesetz tritt am 1. Jänner 1995 in Kraft.
@@ -238,6 +238,7 @@ language_status: "official"
 (83) § 1 Abs. 2 Z 11, § 2 Abs. 1, § 3 Abs. 1 Z 2 und § 6 samt Überschrift in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, treten mit 1. Jänner 2024 in Kraft. § 6 ist erstmals bei der Erstellung des Jahresabschlusses 2023 anzuwenden.
 (84) § 6b in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2024, tritt mit 1. September 2024 in Kraft.
 (85) § 1 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2025 tritt mit 1. Jänner 2026 in Kraft.
+(86) § 6c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2025 tritt mit 1. Jänner 2026 in Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40210724","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
