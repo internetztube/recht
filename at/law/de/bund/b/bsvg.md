@@ -1018,15 +1018,15 @@ mit dem Anpassungsfaktor (§ 45) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40275088","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2025"} -->
 
-**Jahresausgleich bei Anspruch auf Teilpension**
-§ 57. (1) Besteht in einem Kalenderjahr Anspruch auf Teilpension, so ist deren Höhe unter Berücksichtigung des während des gesamten Kalenderjahres erzielten Erwerbseinkommens – nach den in Betracht kommenden Bestimmungen über die Teilpension – von Amts wegen neu zu ermitteln, wenn der (die) Pensionsberechtigte in Kalendermonaten, in denen Anspruch auf Teilpension bestand, ein unterschiedlich hohes Erwerbseinkommen erzielte. Als monatlich erzieltes Erwerbseinkommen gilt dabei das durchschnittliche Erwerbseinkommen aus jenen Kalendermonaten, in denen Teilpensionsanspruch bestand.
-(2) Ist die gemäß Abs. 1 ermittelte Teilpension höher als die bereits ausgezahlte, so ist der Unterschiedsbetrag dem (der) Pensionsberechtigten zu erstatten; ist die gemäß Abs. 1 ermittelte Teilpension niedriger als die bereits ausgezahlte, so ist der Unterschiedsbetrag aufzurechnen (§ 67 Abs. 1 Z 5).
+**Jahresausgleich bei Anspruch auf Anteilspension**
+§ 57. (1) Besteht in einem Kalenderjahr Anspruch auf Anteilspension, so ist deren Höhe unter Berücksichtigung des während des gesamten Kalenderjahres erzielten Erwerbseinkommens – nach den in Betracht kommenden Bestimmungen über die Anteilspension – von Amts wegen neu zu ermitteln, wenn der (die) Pensionsberechtigte in Kalendermonaten, in denen Anspruch auf Anteilspension bestand, ein unterschiedlich hohes Erwerbseinkommen erzielte. Als monatlich erzieltes Erwerbseinkommen gilt dabei das durchschnittliche Erwerbseinkommen aus jenen Kalendermonaten, in denen Anteilspensionsanspruch bestand.
+(2) Ist die gemäß Abs. 1 ermittelte Anteilspension höher als die bereits ausgezahlte, so ist der Unterschiedsbetrag dem (der) Pensionsberechtigten zu erstatten; ist die gemäß Abs. 1 ermittelte Anteilspension niedriger als die bereits ausgezahlte, so ist der Unterschiedsbetrag aufzurechnen (§ 67 Abs. 1 Z 5).
 
 ## § 57a
 <!-- {"label":"§ 57a","id":"NOR40275089","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2025"} -->
 
 **Zusammentreffen eines Pensionsanspruches aus eigener Pensionsversicherung mit einem Anspruch auf Krankengeld aus der Allgemeinen Sozialversicherung**
-§ 57a. Trifft ein Pensionsanspruch aus eigener Pensionsversicherung, ausgenommen ein Anspruch auf Teilpension oder auf Alterspension, mit einem Anspruch auf Krankengeld zusammen, so ruht der Pensionsanspruch für die weitere Dauer des Krankengeldanspruches mit dem Betrag des Krankengeldes. Das Ruhen des Pensionsanspruches tritt auch dann ein, wenn während der Dauer der Verwirkung (§ 88 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes) oder Versagung (§ 142 des Allgemeinen Sozialversicherungsgesetzes) des Krankengeldanspruches die Pension anfällt oder wieder auflebt.
+§ 57a. Trifft ein Pensionsanspruch aus eigener Pensionsversicherung, ausgenommen ein Anspruch auf Anteilspension oder auf Alterspension, mit einem Anspruch auf Krankengeld zusammen, so ruht der Pensionsanspruch für die weitere Dauer des Krankengeldanspruches mit dem Betrag des Krankengeldes. Das Ruhen des Pensionsanspruches tritt auch dann ein, wenn während der Dauer der Verwirkung (§ 88 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes) oder Versagung (§ 142 des Allgemeinen Sozialversicherungsgesetzes) des Krankengeldanspruches die Pension anfällt oder wieder auflebt.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40006079","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -1277,7 +1277,10 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 - d) eine Pension nach dem in lit. c genannten Bundesgesetz bezieht, oder
 - e) in die Vorsorge nach dem Notarversorgungsgesetz einbezogen ist oder eine Pension nach dem Notarversicherungsgesetz 1972 oder dem Notarversorgungsgesetz bezieht oder
 - f) einer Berufsgruppe angehörte, die nach § 5 Abs. 1 auch von der Pflichtversicherung in der Krankenversicherung ausgenommen ist, und eine Alters-, Berufsunfähigkeits- oder Todesversorgungsleistung aus einer Einrichtung ihrer gesetzlichen beruflichen Vertretung bezieht. Besondere Pensionsleistungen nach den §§ 20c, 20d und 20e FSVG gelten als Versorgungsleistungen.
-(6a) Als Angehörige/r gilt auch eine mit der/dem Versicherten nicht verwandte Person, die seit mindestens zehn Monaten mit ihm/ihr in Hausgemeinschaft lebt und ihm/ihr seit dieser Zeit unentgeltlich den Haushalt führt, wenn eine/ein im gemeinsamen Haushalt lebende/r arbeitsfähige/r Ehegattin/Ehegatte oder eingetragene/r Partner/Partnerin nicht vorhanden ist. Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige/r geltende Person nicht mehr in der Lage ist, den Haushalt zu führen. Angehörige/r aus diesem Grund kann nur eine einzige Person sein.
+(6a) Als Angehörige/r gilt auch eine mit dem/der Versicherten nicht verwandte Person, die seit mindestens zehn Monaten mit ihm/ihr in Hausgemeinschaft lebt und
+  - a) sich der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach Abs. 4 erster Satz widmet, oder
+  - b) seit dieser Zeit unentgeltlich den Haushalt führt,
+wenn ein/e im gemeinsamen Haushalt lebende/r arbeitsfähige/r Ehegatte/Ehegattin oder eingetragene/r Partner/in nicht vorhanden ist. Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige/r geltende Person nicht mehr in der Lage ist, sich der Kindererziehung zu widmen (lit. a) oder den Haushalt zu führen (lit. b). Angehörige/r aus diesen Gründen (lit. a und b) kann nur eine einzige Person sein.
 (6b) Als Angehörige gelten auch Personen, die eine/n Versicherte/n mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter ganz überwiegender Beanspruchung ihrer Arbeitskraft nicht erwerbsmäßig in häuslicher Umgebung pflegen. Als Angehörige gelten die/der Ehegattin/Ehegatte, eingetragene Partnerin/Partner und Personen, die mit der pflegebedürftigen Person in gerader Linie oder bis zum vierten Grad der Seitenlinie verwandt oder verschwägert sind, ferner Wahl-, Stief- und Pflegekinder, Wahl-, Stief- und Pflegeeltern sowie Angehörige nach Abs. 6a.
 (7) Durch die Satzung kann nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers bestimmt werden, dass eine Person, die ihren Lebensunterhalt überwiegend aus dem Ertrag des Betriebes bestreitet und hauptberuflich keiner Beschäftigung außerhalb des Betriebes nachgeht oder die von einem nach § 4 Z 1 Pflichtversicherten überwiegend erhalten wird, den im Abs. 2 genannten Personen gleichgestellt ist.
 (8) Eine im Abs. 2 und Abs. 4 sowie Abs. 6a, 6b sowie 7 genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet, oder eine Pension auf Grund dieser Erwerbstätigkeit bezieht; dies gilt entsprechend für eine Beschäftigung bei einer internationalen Organisation und den Bezug einer Pension auf Grund dieser Beschäftigung.
@@ -2094,10 +2097,10 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 - 4. er zu dieser Erwerbstätigkeit durch die Rehabilitation in der Unfallversicherung oder in der Pensionsversicherung nach diesem Bundesgesetz befähigt wurde.
 Für die Feststellung des Eintrittes des Versicherungsfalles gilt § 104 Abs. 1 Z. 2 entsprechend.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 132/2005)
-(5) Bezieht eine Person, die Anspruch auf Erwerbsunfähigkeitspension hat, in einem Kalendermonat ein Erwerbseinkommen (§ 56), das den Betrag gemäß § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes übersteigt, so wandelt sich der Anspruch auf die gemäß § 130 ermittelte Pension für diesen Kalendermonat in einen Anspruch auf Teilpension.
-(6) Die Höhe der Teilpension wird wie folgt ermittelt:
+(5) Bezieht eine Person, die Anspruch auf Erwerbsunfähigkeitspension hat, in einem Kalendermonat ein Erwerbseinkommen (§ 56), das den Betrag gemäß § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes übersteigt, so wandelt sich der Anspruch auf die gemäß § 130 ermittelte Pension für diesen Kalendermonat in einen Anspruch auf Anteilspension.
+(6) Die Höhe der Anteilspension wird wie folgt ermittelt:
 - 1. Zunächst ist das Gesamteinkommen zu ermitteln, das ist die Summe aus der gemäß § 130 ermittelten Pension ohne den besonderen Steigerungsbetrag (§ 132) und dem Erwerbseinkommen.
-- 2. Die Teilpension gebührt in Höhe der gemäß § 130 ohne den besonderen Steigerungsbetrag (§ 132) ermittelten Pension, wenn das Gesamteinkommen 897,58 € (Anm. 1) nicht übersteigt; andernfalls ist die gemäß § 130 ohne den besonderen Steigerungsbetrag (§ 132) ermittelte Pension um einen Anrechnungsbetrag zu vermindern.
+- 2. Die Anteilspension gebührt in Höhe der gemäß § 130 ohne den besonderen Steigerungsbetrag (§ 132) ermittelten Pension, wenn das Gesamteinkommen 897,58 € (Anm. 1) nicht übersteigt; andernfalls ist die gemäß § 130 ohne den besonderen Steigerungsbetrag (§ 132) ermittelte Pension um einen Anrechnungsbetrag zu vermindern.
 - 3. Der Anrechnungsbetrag gemäß Z 2 setzt sich aus Teilen des Gesamteinkommens zusammen: Für Gesamteinkommensteile von
   - a) über 897,58 € (Anm. 1) bis 1 346,41 € (Anm. 2) sind 30%,
   - b) über 1 346,41 € (Anm. 2) bis 1 795,16 € (Anm. 3) sind 40% und
@@ -2105,41 +2108,14 @@ Für die Feststellung des Eintrittes des Versicherungsfalles gilt § 104 Abs. 1 
 dieser Gesamteinkommensteile anzurechnen.
 - 4. Der Anrechnungsbetrag darf jedoch weder 50% der gemäß § 130 ohne den besonderen Steigerungsbetrag (§ 132) ermittelten Pension noch das Erwerbseinkommen übersteigen.
 An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 47 mit dem Anpassungsfaktor (§ 45) vervielfachten Beträge.
-(7) Der Prozentsatz der Teilpension gemäß Abs. 6 ist erstmalig auf Grund des Pensionsantrages festzustellen. Neufeststellungen dieses Prozentsatzes erfolgen sodann
+(7) Der Prozentsatz der Anteilspension gemäß Abs. 6 ist erstmalig auf Grund des Pensionsantrages festzustellen. Neufeststellungen dieses Prozentsatzes erfolgen sodann
 - 1. aus Anlaß jeder Anpassung von Pensionen gemäß § 46;
 - 2. bei jeder Neuaufnahme einer Erwerbstätigkeit;
 - 3. auf besonderen Antrag des Pensionisten.
 (____________________
-Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 1 177,25 €
-gemäß BGBl. II Nr. 339/2017 für 2018: 1 196,09 €
-gemäß BGBl. II Nr. 329/2018 für 2019: 1 220,01 €
-gemäß BGBl. II Nr. 348/2019 für 2020: 1 241,97 €
-gemäß BGBl. II Nr. 576/2020 für 2021: 1 260,60 €
-gemäß BGBl. II Nr. 590/2021 für 2022: 1 283,29 €
-gemäß BGBl. II Nr. 459/2022 für 2023: 1 357,72 €
-gemäß BGBl. II Nr. 407/2023 für 2024: 1 489,42 €
-gemäß BGBl. II Nr. 417/2024 für 2025: 1 557,93 €
-gemäß BGBl. II Nr. 263/2025 für 2026: 1 599,99 €
-Anm. 2: für 2017: 1 765,94 €
-für 2018: 1 794,20 €
-für 2019: 1 830,08 €
-für 2020: 1 863,02 €
-für 2021: 1 890,97 €
-für 2022: 1 925,01 €
-für 2023: 2 036,66 €
-für 2024: 2 234,22 €
-für 2025: 2 336,99 €
-für 2026: 2 400,09 €
-Anm. 3: für 2017: 2 354,50 €
-für 2018: 2 392,17 €
-für 2019: 2 440,01 €
-für 2020: 2 483,93 €
-für 2021: 2 521,19 €
-für 2022: 2 566,57 €
-für 2023: 2 715,43 €
-für 2024: 2 978,83 €
-für 2025: 3 115,86 €
-für 2026: 3 199,99 €)
+Anm. 1: gemäß BGBl. II Nr. 263/2025 für 2026: 1 599,99 €
+Anm. 2: für 2026: 2 400,09 €
+Anm. 3: für 2026: 3 199,99 €)
 
 ## § 124
 <!-- {"label":"§ 124","id":"NOR40178522","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
@@ -5272,7 +5248,7 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 
 **Übergangsbestimmungen zur Hauptfeststellung 2014**
 § 337. (1) Personen, die am 31. März 2018 nicht der Pflichtversicherung in der Kranken- und Pensionsversicherung nach diesem Bundesgesetz unterliegen und nur durch das sozialversicherungsrechtliche Wirksamwerden der Hauptfeststellung der Einheitswerte für wirtschaftliche Einheiten des land- und forstwirtschaftlichen Vermögens zum 1. Jänner 2014 gemäß § 20c des Bewertungsgesetzes 1955 die Versicherungsgrenze von 1 500 Euro gemäß § 2 Abs. 2 dieses Bundesgesetzes erreichen oder überschreiten, bleiben weiterhin aus der Kranken- und Pensionsversicherung ausgenommen, solange nicht eine flächenmäßige Vergrößerung der am 31. März 2018 bewirtschafteten Betriebsfläche erfolgt. Gleiches gilt für Personen, die zum 31. März 2018 eine Korridorpension, eine Schwerarbeitspension oder eine vorzeitige Alterspension nach diesem oder einem anderen Bundesgesetz beziehen, hinsichtlich der für diese Pensionen maßgeblichen Grenze (§ 4 Abs. 6 Z 2 APG). Als flächenmäßige Vergrößerung ist dabei nur jener Sachverhalt anzusehen, bei dem die nach dem 31. März 2018 eingetretene Vergrößerung einen Ertragswert von zumindest 100 Euro erreicht oder übersteigt. Einer solchen flächenmäßigen Vergrößerung ist die Erhöhung des ideellen Anteils an einer bewirtschafteten Fläche gleichzuhalten.
-(1a) Wird die für die Umwandlung eines Anspruches auf Erwerbsunfähigkeitspension (§ 123 Abs. 5 dieses Bundesgesetzes, § 132 Abs. 5 GSVG) oder auf Invaliditäts-, Berufsunfähigkeits- oder Knappschaftsvollpension (§§ 254 Abs. 6, 271 Abs. 3 und 279 Abs. 2 ASVG) in eine Teilpension maßgebliche Einkommensgrenze nach § 5 Abs. 2 ASVG ausschließlich durch das sozialversicherungsrechtliche Wirksamwerden der Hauptfeststellung der Einheitswerte für wirtschaftliche Einheiten des land- und forstwirtschaftlichen Vermögens zum 1. Jänner 2014 (§ 20c des Bewertungsgesetzes 1955) erreicht oder überschritten, so unterbleibt die Umwandlung in eine Teilpension, solange nicht eine flächenmäßige Vergrößerung (Abs. 1 vorletzter und letzter Satz) der am 31. März 2018 bewirtschafteten Betriebsfläche erfolgt.
+(1a) Wird die für die Umwandlung eines Anspruches auf Erwerbsunfähigkeitspension (§ 123 Abs. 5 dieses Bundesgesetzes, § 132 Abs. 5 GSVG) oder auf Invaliditäts-, Berufsunfähigkeits- oder Knappschaftsvollpension (§§ 254 Abs. 6, 271 Abs. 3 und 279 Abs. 2 ASVG) in eine Anteilspension maßgebliche Einkommensgrenze nach § 5 Abs. 2 ASVG ausschließlich durch das sozialversicherungsrechtliche Wirksamwerden der Hauptfeststellung der Einheitswerte für wirtschaftliche Einheiten des land- und forstwirtschaftlichen Vermögens zum 1. Jänner 2014 (§ 20c des Bewertungsgesetzes 1955) erreicht oder überschritten, so unterbleibt die Umwandlung in eine Anteilspension, solange nicht eine flächenmäßige Vergrößerung (Abs. 1 vorletzter und letzter Satz) der am 31. März 2018 bewirtschafteten Betriebsfläche erfolgt.
 (2) Personen, die am 31. März 2018 der Pflichtversicherung in der Kranken- und Pensionsversicherung nach diesem Bundesgesetz unterliegen und nur durch das sozialversicherungsrechtliche Wirksamwerden der Hauptfeststellung der Einheitswerte für wirtschaftliche Einheiten des land- und forstwirtschaftlichen Vermögens zum 1. Jänner 2014 gemäß § 20c des Bewertungsgesetzes 1955 die Versicherungsgrenze von 1 500 Euro gemäß § 2 Abs. 2 dieses Bundesgesetzes unterschreiten, können bis zum 31. Dezember 2019 bei der Sozialversicherungsanstalt der Bauern beantragen, dass ihre Pflichtversicherung aufrecht bleibt, solange nicht eine flächenmäßige Verringerung der am 31. März 2018 bewirtschafteten Betriebsfläche erfolgt. Als flächenmäßige Verringerung ist dabei nur jener Sachverhalt anzusehen, bei dem die nach dem 31. März 2018 eingetretene Verringerung einen Ertragswert von zumindest 100 Euro erreicht oder übersteigt. Einer solchen flächenmäßigen Verringerung ist die Verringerung des ideellen Anteils an einer bewirtschafteten Fläche gleichzuhalten.
 
 ## § 338
@@ -6025,7 +6001,7 @@ bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere
 Auf den so ermittelten Erhöhungsbetrag ist § 46 Abs. 1a erster Satz entsprechend anzuwenden.
 (2) Das Gesamtpensionseinkommen einer Person ist die Summe aller ihrer Pensionen aus der gesetzlichen Pensionsversicherung, auf die nach den am 31. Dezember 2025 in Geltung gestandenen Vorschriften Anspruch bestand, jedoch vor Anwendung von Ruhens- und Wegfallsbestimmungen sowie der Bestimmungen nach § 51 Abs. 2 Z 2 dritter und vierter Satz. Ausgenommen sind Kinderzuschüsse, die Ausgleichszulage, der Bonus nach § 147a, befristete Pensionen, deren Anspruchsdauer mit Ablauf des 31. Dezember 2025 endet, sowie Hinterbliebenenpensionen, für die sich am 31. Dezember 2025 durch die Anwendung des § 136 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt. Als Teil des Gesamtpensionseinkommens gelten auch alle Leistungen, die vom Sonderpensionenbegrenzungsgesetz, BGBl. I Nr. 46/2014, erfasst sind, wenn die pensionsbeziehende Person am 31. Dezember 2025 darauf Anspruch hat und die Leistung nach dem jeweiligen Materiengesetz für das bzw. im Jahr 2026 anzupassen ist. Zum Gesamtpensionseinkommen sind heranzuziehen:
 - 1. eine Hinterbliebenenpension in der Höhe, in der sie im Dezember 2025 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer Erhöhung nach § 136 Abs. 6 oder einer Verminderung nach § 136 Abs. 6a gebührt hat;
-- 2. eine Invaliditäts(Berufsunfähigkeits)pension in der Höhe, in der sie im Dezember 2025 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer sich nach § 123 Abs. 5 und 6 ergebenden Teilpension gebührt hat.
+- 2. eine Invaliditäts(Berufsunfähigkeits)pension in der Höhe, in der sie im Dezember 2025 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer sich nach § 123 Abs. 5 und 6 ergebenden Anteilspension gebührt hat.
 Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach dem Bundestheaterpensionsgesetz, BGBl. Nr. 159/1958, und nach dem Bundesbahn-Pensionsgesetz, BGBl. I Nr. 86/2001, die im Dezember 2025 gebühren und der Pensionsanpassung zum 1. Jänner 2026 unterliegen.
 (3) Bezieht eine Person eine oder mehrere Pensionen aus der gesetzlichen Pensionsversicherung, die zum Gesamtpensionseinkommen nach Abs. 2 zählen, so ist jede einzelne Pension entweder mit dem Prozentsatz nach Abs. 1 Z 1 oder – im Fall des Abs. 1 Z 2 – mit jenem Prozentsatz zu erhöhen, der dem Anteil von 67,50 € am Gesamtpensionseinkommen entspricht.
 (4) Bei Hinterbliebenenpensionen, für die sich am 31. Dezember 2025 durch die Anwendung des § 136 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt, ist abweichend von den Abs. 1 und 2 die mit dem Hundertsatz von 60 bemessene Pension mit dem Anpassungsfaktor für das Kalenderjahr 2026 zu vervielfachen.
