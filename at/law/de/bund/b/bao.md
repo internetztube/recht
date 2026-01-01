@@ -708,16 +708,16 @@ von Abgabepflichtigen, die unter § 61 Abs. 1 Z 5 bis 8 fallen und denen noch ke
 - 6. die Erhebung der Einkommensteuer durch Abzug vom Arbeitslohn für Bezüge und Vorteile von Arbeitgebern ohne Betriebsstätte im Sinn des § 81 EStG 1988 im Inland sowie für die Entgegennahme und Bearbeitung von Lohnbescheinigungen gemäß § 84a Abs. 1 EStG 1988 (§ 47 Abs. 1 EStG 1988).
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40263541","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
+<!-- {"label":"§ 61","id":"NOR40274625","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Zuständigkeit des Finanzamtes für Großbetriebe**
 § 61. (1) Das Finanzamt für Großbetriebe ist in Bezug auf die in Abs. 2 und 3 genannten Angelegenheiten zuständig für
-- 1. Abgabepflichtige, die einen Gewerbebetrieb, eine Betriebsstätte oder einen wirtschaftlichen Geschäftsbetrieb unterhalten, wenn entweder die beiden zuletzt gemäß Abs. 5 bekannt gegebenen Umsatzerlöse (§ 189a Z 5 des Unternehmensgesetzbuches – UGB, dRGBl. S. 219/1897) oder die in den beiden zuletzt abgegebenen Steuererklärungen gemäß § 21 Abs. 4 UStG 1994 erklärten Umsätze gemäß § 1 Abs. 1 Z 1 UStG 1994 jeweils mehr als 10 Millionen Euro überschritten haben. Das Unterschreiten dieser Grenze ist unbeachtlich,
+- 1. Abgabepflichtige, die einen Gewerbebetrieb, eine Betriebsstätte oder einen wirtschaftlichen Geschäftsbetrieb unterhalten, wenn entweder die beiden zuletzt gemäß Abs. 5 bekannt gegebenen Umsatzerlöse (§ 189a Z 5 des Unternehmensgesetzbuches – UGB, dRGBl. S. 219/1897) oder die in den beiden zuletzt abgegebenen Steuererklärungen gemäß § 21 Abs. 4 UStG 1994 erklärten Umsätze gemäß § 1 Abs. 1 Z 1 UStG 1994 jeweils mehr als 12,5 Millionen Euro überschritten haben. Das Unterschreiten dieser Grenze ist unbeachtlich,
   - a) wenn ein Insolvenzverfahren mangels kostendeckenden Vermögens rechtskräftig nicht eröffnet wird,
   - b) wenn es zu einer Liquidation kommt,
   - c) wenn ein Konkursverfahren nach § 123a oder § 139 IO aufgehoben wird oder
   - d) bis zur rechtskräftigen Bestätigung eines Sanierungsplans.
-- 2. Körperschaften des öffentlichen Rechts, wenn die in den beiden zuletzt abgegebenen Steuererklärungen gemäß § 21 Abs. 4 UStG 1994 erklärten Umsätze gemäß § 1 Abs. 1 Z 1 UStG 1994 jeweils mehr als 10 Millionen Euro überschritten haben – in diesem Fall ist das Finanzamt für Großbetriebe auch für sämtliche Betriebe gewerblicher Art dieser Körperschaft des öffentlichen Rechts zuständig;
+- 2. Körperschaften des öffentlichen Rechts, wenn die in den beiden zuletzt abgegebenen Steuererklärungen gemäß § 21 Abs. 4 UStG 1994 erklärten Umsätze gemäß § 1 Abs. 1 Z 1 UStG 1994 jeweils mehr als 12,5 Millionen Euro überschritten haben – in diesem Fall ist das Finanzamt für Großbetriebe auch für sämtliche Betriebe gewerblicher Art dieser Körperschaft des öffentlichen Rechts zuständig;
 - 3. Geschäftseinheiten einer berichtspflichtigen multinationalen Unternehmensgruppe gemäß § 3 Abs. 1 des Verrechnungspreisdokumentationsgesetzes – VPDG, BGBl. I Nr. 77/2016;
 - 4. die Oesterreichische Nationalbank;
 - 5. alle Unternehmen, die der Aufsicht aufgrund eines der in § 2 des Finanzmarktaufsichtsbehördengesetzes – FMABG, BGBl. I Nr. 97/2001, genannten Bundesgesetze unterliegen;
@@ -869,13 +869,32 @@ Davon ausgenommen sind die Ernennung von Schiedsrichtern, die Einsetzung eines S
 (2) Ist zweifelhaft, wer zur Vertretung einer Verlassenschaft befugt ist, oder wer beim Wegfall einer juristischen Person oder eines dieser ähnlichen Gebildes oder eines sonst verbleibenden Vermögens vertretungsbefugt ist, gilt Abs. 1 sinngemäß.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40205331","since":"2018-07-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 83","id":"NOR40274626","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
-§ 83. (1) Die Parteien und ihre gesetzlichen Vertreter können sich, sofern nicht ihr persönliches Erscheinen ausdrücklich gefordert wird, durch natürliche voll handlungsfähige Personen, juristische Personen oder eingetragene Personengesellschaften vertreten lassen, die sich durch eine schriftliche Vollmacht auszuweisen haben.
-(2) Inhalt und Umfang der Vertretungsbefugnis des Bevollmächtigten richten sich nach der Vollmacht; hierüber sowie über den Bestand der Vertretungsbefugnis auftauchende Zweifel sind nach den Vorschriften des bürgerlichen Rechtes zu beurteilen. Die Abgabenbehörde hat die Behebung etwaiger Mängel unter sinngemäßer Anwendung der Bestimmungen des § 85 Abs. 2 von Amts wegen zu veranlassen.
-(3) Vor der Abgabenbehörde kann eine Vollmacht auch mündlich erteilt werden; hierüber ist eine Niederschrift aufzunehmen.
-(4) Die Abgabenbehörde kann von einer ausdrücklichen Vollmacht absehen, wenn es sich um die Vertretung durch amtsbekannte Angehörige (§ 25), Haushaltsangehörige oder Angestellte handelt und Zweifel über das Bestehen und den Umfang der Vertretungsbefugnis nicht obwalten.
-(5) Die Bestellung eines Bevollmächtigten schließt nicht aus, daß sich die Abgabenbehörde unmittelbar an den Vollmachtgeber selbst wendet oder daß der Vollmachtgeber im eigenen Namen Erklärungen abgibt.
+**Vollmachten**
+§ 83. (1) Die Parteien und ihre gesetzlichen Vertreter können sich, sofern nicht ihr persönliches Erscheinen ausdrücklich gefordert wird, vertreten lassen durch
+- 1. natürliche Personen, die volljährig und handlungsfähig sind und für die in keinem Bereich ein gerichtlicher Erwachsenenvertreter bestellt, eine gewählte oder gesetzliche Erwachsenenvertretung entstanden oder eine Vorsorgevollmacht wirksam ist;
+- 2. juristische Personen oder
+- 3. eingetragene Personengesellschaften.
+Die Bevollmächtigten haben die ihnen erteilte Vollmacht nachzuweisen. Inhalt und Umfang der Vertretungsbefugnis richten sich nach der Vollmacht; hierüber sowie über den Bestand der Vertretungsbefugnis auftauchende Zweifel sind nach den Vorschriften des bürgerlichen Rechts zu beurteilen. Die Abgabenbehörde hat die Behebung etwaiger Mängel unter sinngemäßer Anwendung des § 86 Abs. 1 von Amts wegen zu veranlassen.
+(2) Der Nachweis einer Vollmacht erfolgt
+(Anm.: Z 1 tritt in Kraft, wenn die technischen und organisatorischen Voraussetzungen vorliegen)
+- 2. durch Übermittlung oder Vorlage des händisch unterfertigten Originals.
+Solange die Abgabenbehörde nicht die Übermittlung oder Vorlage des Originaldokuments verlangt, reicht die Übermittlung oder Vorlage einer Kopie eines händisch unterfertigten Originaldokuments als Nachweis. Die Übermittlung dieser Kopie kann persönlich, postalisch oder im Verfahren FinanzOnline ausschließlich in der eigens dafür vorgesehenen Funktion bzw. in einem sonst mittels Gesetz oder Verordnung zugelassenen Verfahren erfolgen.
+(3) Eine Vollmacht kann vor der Abgabenbehörde auch mündlich erteilt werden; hierüber ist eine Niederschrift aufzunehmen.
+(4) Die Abgabenbehörde kann von einer ausdrücklichen Vollmacht absehen, wenn ein Angestellter der Partei handelt und kein Zweifel über das Bestehen und den Umfang der Vertretungsbefugnis besteht.
+(5) Die Bestellung eines Bevollmächtigten schließt nicht aus, dass sich die Abgabenbehörde unmittelbar an den Vollmachtgeber selbst wendet oder dass der Vollmachtgeber im eigenen Namen Erklärungen abgibt.
+
+## § 83a
+<!-- {"label":"§ 83a","id":"NOR40274627","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
+
+**Unentgeltliche Vertretung in FinanzOnline**
+§ 83a. (1) Eine Person im Sinn des § 83 Abs. 1 Z 1, die außer Einkünften aus nichtselbständiger Arbeit keine Einkünfte erzielt, die gemäß § 41 Abs. 1 EStG 1988 zu veranlagen sind, kann sich unentgeltlich von einer volljährigen und voll handlungsfähigen Person für sämtliche Handlungen im Verfahren FinanzOnline vertreten lassen. Eine solche Person darf höchstens vier Personen vertreten. Das Setzen von Vertretungshandlungen ist ausschließlich bei Verwendung des EID möglich.
+(2) Der Nachweis einer Vollmacht im Sinn des Abs. 1 erfolgt
+- 1. durch Übermittlung einer Vollmacht auf dem dafür vorgesehenen amtlichen Vordruck oder
+- 2. durch die Verwendung des EID nach den Bestimmungen des § 5 EGovG in Verbindung mit § 9 der Stammzahlenregisterbehördenverordnung 2022, BGBl. II Nr. 240/2022.
+Im Fall der Z 1 reicht die Übermittlung einer Kopie eines händisch unterfertigten Originaldokuments als Nachweis, solange die Abgabenbehörde nicht die Übermittlung des Originaldokuments verlangt. Die Übermittlung hat ausschließlich im Verfahren FinanzOnline in der eigens dafür vorgesehenen Funktion zu erfolgen.
+(3) Die Abgabenbehörde hat Personen als Bevollmächtigte abzulehnen, die eine Person aufgrund einer Vollmacht im Sinn des Abs. 1 vertritt, ohne die Voraussetzungen des Abs. 1 und 2 zu erfüllen. § 84 Abs. 1 letzter Satz und Abs. 2 ist anzuwenden.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR40115711","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
@@ -1386,7 +1405,7 @@ Wird durch einen anzeigepflichtigen Vorgang die Betragsgrenze der lit. a oder b 
 § 130. Sonstige Buchführungs- und Aufzeichnungspflichten werden durch die Bestimmungen der §§ 127 bis 129 nicht berührt.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40185994","since":"2016-08-02","amended_by":"BGBl. I Nr. 77/2016"} -->
+<!-- {"label":"§ 131","id":"NOR40274681","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 § 131. (1) Bücher, die gemäß den §§ 124 oder 125 zu führen sind oder die ohne gesetzliche Verpflichtung geführt werden, und Aufzeichnungen der in den §§ 126 bis 128 bezeichneten Art dürfen, wenn nicht anderes gesetzlich angeordnet ist, auch im Ausland geführt werden. Derartige Bücher und Aufzeichnungen sind auf Verlangen der Abgabenbehörde innerhalb angemessen festzusetzender Frist in das Inland zu bringen. Den Büchern und Aufzeichnungen zu Grunde zu legende Grundaufzeichnungen sind, wenn sie im Ausland geführt werden, innerhalb angemessener Frist in das Inland zu bringen und im Inland aufzubewahren; diese Verpflichtung entfällt hinsichtlich jener Vorgänge, die einem im Ausland gelegenen Betrieb, einer im Ausland gelegenen Betriebsstätte oder einem im Ausland gelegenen Grundbesitz zuzuordnen sind. Es muss gewährleistet sein, dass auch bei Führung der Bücher und Aufzeichnungen im Ausland die Erforschung der für die Erhebung der Abgaben wesentlichen tatsächlichen und rechtlichen Verhältnisse ohne Erschwernisse möglich ist.
 Die gemäß den §§ 124, 125 und 126 zu führenden Bücher und Aufzeichnungen sowie die ohne gesetzliche Verpflichtung geführten Bücher sind so zu führen, dass sie einem sachverständigen Dritten innerhalb angemessener Zeit einen Überblick über die Geschäftsvorfälle vermitteln können. Die einzelnen Geschäftsvorfälle sollen sich in ihrer Entstehung und Abwicklung verfolgen lassen. Dabei gelten insbesondere die folgenden Vorschriften:
@@ -1403,7 +1422,7 @@ Die gemäß den §§ 124, 125 und 126 zu führenden Bücher und Aufzeichnungen s
 (3) Zur Führung von Büchern und Aufzeichnungen können Datenträger verwendet werden, wenn die inhaltsgleiche, vollständige und geordnete Wiedergabe bis zum Ablauf der gesetzlichen Aufbewahrungsfrist jederzeit gewährleistet ist; die vollständige und richtige Erfassung und Wiedergabe aller Geschäftsvorfälle soll durch entsprechende Einrichtungen gesichert werden. Wer Eintragungen in dieser Form vorgenommen hat, muß, soweit er zur Einsichtgewährung verpflichtet ist, auf seine Kosten innerhalb angemessener Frist diejenigen Hilfsmittel zur Verfügung stellen, die notwendig sind, um die Unterlagen lesbar zu machen, und, soweit erforderlich, ohne Hilfsmittel lesbare, dauerhafte Wiedergaben beibringen. Werden dauerhafte Wiedergaben erstellt, so sind diese auf Datenträgern zur Verfügung zu stellen.
 (4) Der Bundesminister für Finanzen kann durch Verordnung Erleichterungen bei der Führung von Büchern und Aufzeichnungen, bei der Verwendung eines elektronischen Aufzeichnungssystems nach § 131b und bei der Belegerteilungsverpflichtung nach § 132a, wenn die Erfüllung dieser Verpflichtungen unzumutbar wäre und die ordnungsgemäße Ermittlung der Grundlagen der Abgabenerhebung dadurch nicht gefährdet wird, festlegen. Eine derartige Verordnung kann auch rückwirkend in Kraft gesetzt werden.
 Solche Erleichterungen sind nur zulässig:
-- 1. für Umsätze bis jeweils 30 000 Euro pro Kalenderjahr und Abgabepflichtigem (§ 77 Abs. 1), die ausgeführt werden
+- 1. für Umsätze bis jeweils 45 000 Euro pro Kalenderjahr und Abgabepflichtigem (§ 77 Abs. 1), die ausgeführt werden
   - a) von Haus zu Haus oder auf öffentlichen Wegen, Straßen, Plätzen oder anderen öffentlichen Orten, jedoch nicht in oder in Verbindung mit fest umschlossenen Räumlichkeiten,
   - b) in unmittelbarem Zusammenhang mit Hütten, wie insbesondere in Alm-, Berg-, Schi- und Schutzhütten,
   - c) in einem Buschenschank im Sinne des § 2 Abs. 1 Z 5 der Gewerbeordnung 1994, BGBl. Nr. 194/1994, wenn der Betrieb an nicht mehr als 14 Tagen im Kalenderjahr geöffnet ist,
@@ -2333,7 +2352,7 @@ Gutschriften sind nur insoweit zu verzinsen, als der Überschuss in der Voranmel
 (6) Soweit eine Abgabe nur deswegen als nicht entrichtet anzusehen ist, weil vor dem Ablauf einer zur Entrichtung einer anderen Abgabenschuldigkeit zur Verfügung stehenden Zahlungsfrist eine Verrechnung gemäß § 214 auf diese andere Abgabenschuldigkeit erfolgte, steht dem Abgabepflichtigen für die Entrichtung der erstgenannten Abgabe eine Nachfrist bis zum Ablauf der später endenden Zahlungsfrist für eine der genannten Abgaben zu.
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR40205351","since":"2019-07-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 211","id":"NOR40274683","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 § 211. (1) Unbeschadet besonderer landes- oder gemeinderechtlicher Vorschriften gelten Abgaben in nachstehend angeführten Fällen als entrichtet:
 - 1. bei Überweisung auf das Konto der empfangsberechtigten Kasse am Tag der Gutschrift;
@@ -2966,7 +2985,7 @@ so ist der angefochtene Bescheid nach jeder Richtung abzuändern, aufzuheben ode
 (3) Ein Mitglied des Senates, bei dem einer der im § 76 Abs. 1 aufgezählten Befangenheitsgründe zutrifft, hat hievon dem Senatsvorsitzenden Mitteilung zu machen.
 
 ## § 274
-<!-- {"label":"§ 274","id":"NOR40161291","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 274","id":"NOR40274691","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 § 274. (1) Über die Beschwerde hat eine mündliche Verhandlung stattzufinden,
 - 1. wenn es beantragt wird
@@ -2974,7 +2993,10 @@ so ist der angefochtene Bescheid nach jeder Richtung abzuändern, aufzuheben ode
   - b) im Vorlageantrag (§ 264),
   - c) in der Beitrittserklärung (§ 258 Abs. 1) oder
   - d) wenn ein Bescheid gemäß § 253 an die Stelle eines mit Bescheidbeschwerde angefochtenen Bescheides tritt, innerhalb eines Monates nach Bekanntgabe (§ 97) des späteren Bescheides, oder
-- 2. Wenn es der Einzelrichter bzw. der Berichterstatter für erforderlich hält.
+  - e) im Vorlagebericht (§ 265 Abs. 3), oder
+- 2. wenn es der Einzelrichter bzw. der Berichterstatter für erforderlich hält.
+Wird ein Antrag auf Durchführung einer mündlichen Verhandlung zurückgenommen, hat die Partei im Sinn des § 265 Abs. 5 das Recht, binnen zwei Wochen ab Kenntnis der Zurücknahme einen Antrag auf Durchführung einer mündlichen Verhandlung zu stellen, wenn sie auf die Antragstellung nicht bereits verzichtet hat.
+(1a) Das Verwaltungsgericht kann ungeachtet eines Antrages (Abs. 1) von einer mündlichen Verhandlung absehen, wenn die Akten erkennen lassen, dass die mündliche Erörterung eine weitere Klärung der Rechtssache nicht erwarten lässt, und einem Entfall der Verhandlung weder Art. 6 Abs. 1 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, noch Art. 47 der Charta der Grundrechte der Europäischen Union, ABl. Nr. C 83 vom 30.03.2010 S. 389, entgegenstehen. Über das Absehen von einer beantragten mündlichen Verhandlung hat das Verwaltungsgericht mit gesondertem Beschluss abzusprechen (§ 244). Die Parteien haben das Recht, binnen einer über Antrag verlängerbaren Frist von zwei Wochen ab Kenntnis des Beschlusses ihr bisheriges Vorbringen zu ergänzen.
 (2) Obliegt die Entscheidung über die Beschwerde dem Senat, so hat eine mündliche Verhandlung weiters stattzufinden,
 - 1. wenn es der Senatsvorsitzende für erforderlich hält oder
 - 2. wenn es der Senat auf Antrag eines Mitglieds beschließt.
