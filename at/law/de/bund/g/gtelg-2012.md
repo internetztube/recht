@@ -755,12 +755,31 @@ auf den eImpfpass zugreifen, nicht länger als 28 Tage zurückliegen.
 (5) Die zur Behebung von Fehlern im zentralen Impfregister gemäß Abs. 3 erforderlichen Daten sind von der eHealthServicestelle in personenbezogener Form bereitzustellen. Die Verarbeitung dieser Daten hat entsprechend dem Stand der Technik zu erfolgen. Im Falle einer Berichtigung aufgrund einer Analyse gemäß Abs. 2 Z 1 in Verbindung mit Abs. 3 ist der Bürger/die Bürgerin über Art, Umfang und Grund der Berichtigung zu informieren. Dieser Verpflichtung kann durch einen Protokolleintrag entsprochen werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40226805","since":"2020-10-15","amended_by":"BGBl. I Nr. 115/2020"} -->
+<!-- {"label":"§ 25","id":"NOR40264276","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2024"} -->
 
 **6. Abschnitt**
 **Schlussbestimmungen**
 **Verwaltungsstrafbestimmungen**
-§ 25. Wer entgegen § 16 Abs. 3 eine Person im Zugang zur medizinischen Versorgung oder hinsichtlich der Kostentragung schlechter stellt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 10 000 Euro zu bestrafen.
+§ 25. (1) Sofern die Tat nicht nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung, wer
+- 1. es entgegen § 3 Abs. 3 unterlässt, technisch zu gewährleisten, dass es keine Verwendung von Gesundheitsdaten außerhalb der zulässigen Rollen gibt, oder
+- 2. entgegen § 4 die Identifikation von Personen, deren Gesundheitsdaten übermittelt werden sollen, oder von Gesundheitsdiensteanbietern unterlässt, oder
+- 3. entgegen § 5 Abs. 1 Nachweis oder Prüfung der Rolle von Gesundheitsdiensteanbietern unterlässt, oder
+- 4. entgegen § 6 unterlässt, durch Datensicherheitsmaßnahmen die Vertraulichkeit von Gesundheitsdaten zu gewährleisten, oder
+- 5. entgegen § 7 Nachweis oder Prüfung der Integrität elektronischer Gesundheitsdaten unterlässt, oder
+- 6. die erleichterten Bedingungen gemäß § 27 in Anspruch nimmt, ohne die Voraussetzungen dafür zu erfüllen,
+und ist mit einer Geldstrafe bis zu 10 000 Euro zu bestrafen.
+(2) Sofern die Tat nicht nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung, wer
+- 1. entgegen § 16 Abs. 3 Personen im Zugang zur medizinischen Versorgung oder hinsichtlich der Kostentragung schlechter stellt, oder
+- 2. als ELGAGesundheitsdiensteanbieter ELGAGesundheitsdaten vorsätzlich verarbeitet, ohne dazu berechtigt zu sein, oder
+- 3. als Mitarbeiter/in der ELGA und eHealth-Supporteinrichtung ELGAGesundheitsdaten vorsätzlich verarbeitet, ohne dazu berechtigt zu sein, oder
+- 4. als Gesundheitsdiensteanbieter Angaben über Impfungen vorsätzlich verarbeitet, ohne dazu berechtigt zu sein, oder
+- 5. als Mitarbeiter/in der ELGA und eHealth-Supporteinrichtung Angaben über Impfungen vorsätzlich verarbeitet, ohne dazu berechtigt zu sein,
+und ist mit einer Geldstrafe bis zu 10 000 Euro zu bestrafen. Der Versuch ist strafbar.
+(3) Sofern die Tat nicht nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht ebenso eine Verwaltungsübertretung, wer es unterlässt
+- 1. entgegen § 13 Abs. 3, sofern sich aus den §§ 15 Abs. 2 und 16 Abs. 2 Z 2 nichts anderes ergibt, ELGAGesundheitsdaten in ELGA oder
+- 2. entgegen § 24c Abs. 2 Angaben über Impfungen in der eHealth-Anwendung eImpfpass
+zu speichern und ist mit einer Geldstrafe bis zu 3 630 Euro zu bestrafen. Sofern aus der Tat eine schwer wiegende Gefahr für Leib, Leben oder Gesundheit einer Person entstanden ist, ist der Täter/die Täterin mit Geldstrafe bis zu 21 800 Euro zu bestrafen.
+(4) Die Zuständigkeit der Datenschutzbehörde bleibt in den Fällen des Abs. 1 und Abs. 2 Z 2 bis 5 unberührt.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40273849","since":"2025-12-24","amended_by":"BGBl. I Nr. 94/2025"} -->
